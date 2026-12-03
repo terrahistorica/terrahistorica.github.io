@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mapa historyczna</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="../wspolne/styl.css">
+</head>
+<body>
+  <div id="map"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/@turf/turf@6.5.0/turf.min.js"></script>
+  <script src="../wspolne/silnik.js"></script>
+  <script>
+    MojaMapa.start({
+      klucz: 'mapa-historyczna',
+      tytul: 'Mapa historyczna',
+      podtytul: 'granice państw 1900–2019',
+      naglowek: 'link',
+      organizacje: [],
+      zakladki: ['malowanie', 'konflikt', 'punkty'],
+      lata: {
+        od: 1900, do: 2019, start: 1900, plik: 'lata/{rok}.geojson',
+        znaczniki: [1914, 1918, 1939, 1945, 1948, 1950, 1968, 1973, 1991]   // ważne lata zaznaczone na osi czasu
+      },
+      flagi: { folder: 'flagi/', indeks: 'flagi/flagi.json' },
+      obiekty: 'dane/obiekty.json',
+      koloryPanstw: 'dane/kolory-panstw.json',   // domyślne wypełnienia państw (przy pierwszym otwarciu mapy)
+      zestawy: true,         // panel „Zestawy” pod przyciskiem Edytor
+      obiektyOdZoomu: 5      // znaczniki, ruchy wojsk i deportacje widać od tego przybliżenia (2 = cały świat)
+    });
+  </script>
+</body>
+</html>

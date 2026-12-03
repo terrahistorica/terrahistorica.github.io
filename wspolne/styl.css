@@ -1,0 +1,388 @@
+:root {
+  --bg: #04050f;
+  --panel: #0c0f1f;
+  --panel-hover: #161a33;
+  --border: #1e2340;
+  --text: #e6e8f5;
+  --muted: #7b82a8;
+  --accent: #5b5bf0;
+}
+[hidden] { display: none !important; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+#map { height: 100vh; background: var(--bg); }
+#map.rysowanie, #map.rysowanie .leaflet-interactive { cursor: crosshair; }
+
+/* Kształty są klikalne tylko przy edycji i gumce */
+#map:not(.ksztalty-klikalne) .leaflet-ksztalty-pane .leaflet-interactive,
+#map:not(.ksztalty-klikalne) .leaflet-linie-pane .leaflet-interactive {
+  pointer-events: none !important;
+}
+/* Na innych mapach niż "Tylko kraje" tereny i strzałki są ukryte */
+#map.ukryj-ksztalty .leaflet-ksztalty-pane,
+#map.ukryj-ksztalty .leaflet-linie-pane,
+#map.ukryj-ksztalty .strzalka-glowa { display: none; }
+/* Mapa oddalona (cfg.obiektyOdZoomu): znaczniki, ruchy wojsk i deportacje są narysowane, ale niewidoczne
+   i nieklikalne; obiekt otwarty w oknie zostaje widoczny */
+#map.obiekty-ukryte .leaflet-linie-pane,
+#map.obiekty-ukryte .leaflet-punkty-pane,
+#map.obiekty-ukryte .leaflet-odnosniki-pane,
+#map.obiekty-ukryte .strzalka-glowa { visibility: hidden; }
+#map.obiekty-ukryte .obiekt-wyrozniony { visibility: visible; }
+
+.tytul {
+  position: absolute; top: 16px; left: 50%; transform: translateX(-50%);
+  z-index: 1000; background: var(--panel); border: 1px solid var(--border);
+  border-radius: 14px; padding: 12px 18px; text-align: center;
+}
+.tytul h1 { margin: 0; font-size: 18px; }
+.tytul p { margin: 2px 0 0; font-size: 12px; color: var(--muted); }
+.tytul .wstecz { display: inline-block; margin-top: 4px; font-size: 12px; color: var(--muted); text-decoration: none; }
+.tytul .wstecz:hover { color: var(--text); }
+/* Nagłówek ograniczony do linku „← wszystkie mapy” */
+.tytul.tylko-link { padding: 0; }
+.tytul.tylko-link .wstecz { display: block; margin: 0; padding: 9px 16px; font-size: 13px; color: var(--text); }
+.tytul.tylko-link:hover { background: var(--panel-hover); border-color: var(--accent); }
+
+.leaflet-bar { border: 1px solid var(--border) !important; border-radius: 10px; overflow: hidden; }
+.leaflet-bar a { background: var(--panel); color: var(--text); border-bottom: 1px solid var(--border); }
+.leaflet-bar a:hover { background: var(--panel-hover); color: #fff; }
+
+.leaflet-popup-content-wrapper, .leaflet-popup-tip {
+  background: var(--panel); color: var(--text); border: 1px solid var(--border);
+}
+.leaflet-popup-content-wrapper { border-radius: 12px; }
+.leaflet-popup-close-button { color: var(--muted) !important; }
+
+.leaflet-control-attribution { background: rgba(12,15,31,.8) !important; color: var(--muted) !important; }
+.leaflet-control-attribution a { color: var(--muted) !important; }
+.leaflet-interactive:focus { outline: none; }
+
+.ciemna-mapa { filter: invert(1) hue-rotate(200deg) brightness(0.85) contrast(0.9) saturate(0.5); }
+.leaflet-control-layers {
+  background: var(--panel) !important; color: var(--text);
+  border: 1px solid var(--border) !important; border-radius: 12px; padding: 4px 6px;
+}
+.leaflet-control-layers label { margin: 4px 0; cursor: pointer; }
+
+/* ===== EDYTOR ===== */
+/* przycisk Edytor, pod nim panel edytora i panel zestawów – razem nie wychodzą poza ekran (panele się przewijają) */
+#edytor {
+  position: absolute; top: 16px; left: 16px; z-index: 1000; width: 270px; font-size: 13px;
+  display: flex; flex-direction: column; max-height: calc(100vh - 40px);
+}
+#edytor-przycisk { align-self: flex-start; flex: none; }
+#edytor-przycisk, #warstwy-przycisk {
+  background: var(--panel); color: var(--text); border: 1px solid var(--border);
+  border-radius: 12px; padding: 10px 16px; font-size: 14px; cursor: pointer;
+}
+#edytor-przycisk:hover, #warstwy-przycisk:hover { background: var(--panel-hover); }
+#edytor-przycisk.otwarty, #warstwy-przycisk.otwarty { background: var(--accent); border-color: var(--accent); color: #fff; }
+.panel {
+  background: var(--panel); border: 1px solid var(--border);
+  border-radius: 14px; padding: 12px;
+}
+#edytor-panel { margin-top: 8px; flex: 0 1 auto; min-height: 120px; overflow-y: auto; }
+.zakladki, .narzedzia { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
+.btn {
+  background: #12162e; color: var(--text); border: 1px solid var(--border);
+  border-radius: 9px; padding: 7px 10px; cursor: pointer; font-size: 13px;
+}
+.btn:hover { background: var(--panel-hover); }
+.btn:disabled { opacity: .4; cursor: default; }
+.btn.aktywny { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn.niebezp { color: #ff8a8a; }
+.podpowiedz { margin: 6px 0 4px; color: var(--muted); line-height: 1.4; }
+.etykieta { display: block; margin: 10px 0 4px; color: var(--muted); font-size: 12px; }
+.paleta { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+.kolorek { width: 22px; height: 22px; border-radius: 6px; border: 1px solid #ffffff44; cursor: pointer; padding: 0; }
+input[type=color] { width: 100%; height: 32px; background: none; border: 1px solid var(--border); border-radius: 8px; padding: 2px; }
+input[type=range] { width: 100%; }
+select {
+  width: 100%; background: #12162e; color: var(--text);
+  border: 1px solid var(--border); border-radius: 8px; padding: 6px;
+}
+.podglad { height: 14px; border-radius: 6px; margin-top: 10px; border: 1px solid var(--border); }
+.stopka { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 12px; }
+
+/* Okno modalne (np. „Wyczyść dane mapy”) */
+.modal-tlo { position: fixed; inset: 0; z-index: 3000; background: rgb(0 0 0 / .6); display: flex; align-items: center; justify-content: center; }
+.modal { width: 340px; max-width: 90vw; max-height: 85vh; overflow-y: auto; font-size: 14px; }
+.modal code { background: #12162e; padding: 1px 5px; border-radius: 5px; }
+.modal-tytul { font-size: 16px; }
+.cz-opcja { display: flex; align-items: center; gap: 8px; padding: 6px 0; cursor: pointer; }
+.cz-opcja.puste { opacity: .4; cursor: default; }
+.cz-opcja small { margin-left: auto; color: var(--muted); }
+
+#edytor-panel:not([data-tryb="malowanie"]) .tylko-malowanie { display: none; }
+#edytor-panel:not([data-tryb="konflikt"]):not([data-tryb="szlaki"]) .tylko-konflikt { display: none; }
+/* „Operacje wojskowe” przy rysowaniu lub edycji obszaru: ustawienia wypełnienia zamiast grubości linii */
+#edytor-panel[data-tryb="konflikt"]:is([data-narzedzie="teren"], [data-wybrany="teren"]) .tylko-malowanie { display: block; }
+#edytor-panel[data-tryb="konflikt"]:is([data-narzedzie="teren"], [data-wybrany="teren"]) .tylko-konflikt { display: none; }
+/* aneksja / okupacja: wybór rodzaju i państwa zajmującego (styl obszaru wynika z rodzaju) */
+.tylko-zajecie { display: none; }
+#edytor-panel:is([data-narzedzie="zajecie"], [data-zajecie="1"]) .tylko-zajecie { display: block; }
+#edytor-panel[data-narzedzie="zajecie"] .tylko-konflikt { display: none; }
+.tylko-zajecie select { width: 100%; }
+.podpowiedz-mala { margin: 4px 0 0; font-size: 11px; color: #8f96c8; }
+
+#pasek-rysowania {
+  position: absolute; bottom: 24px; left: 50%; transform: translateX(-50%);
+  z-index: 1000; display: flex; gap: 8px;
+  background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 8px;
+}
+
+.uchwyt { background: #fff; border: 2px solid var(--accent); border-radius: 50%; box-sizing: border-box; cursor: grab; }
+.uchwyt.srodek { background: rgba(255,255,255,.35); border-style: dashed; }
+.strzalka-glowa { background: none; border: none; }
+
+/* ===== WARSTWY ORGANIZACJI ===== */
+#warstwy {
+  position: absolute; bottom: 24px; left: 16px; z-index: 1000;
+  display: flex; flex-direction: column; gap: 8px; align-items: flex-start; font-size: 13px;
+}
+#warstwy-lista { width: 210px; display: flex; flex-direction: column; gap: 4px; padding: 8px; }
+.warstwa-btn { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; }
+.warstwa-btn .ik { width: 22px; text-align: center; }
+.warstwa-btn small { margin-left: auto; color: var(--muted); }
+.warstwa-btn.aktywny small { color: #dfe3ff; }
+.ikona-wrap { background: none; border: none; }
+.ikona-org {
+  position: absolute; transform: translate(-50%, -50%);
+  width: var(--r, 16px); height: var(--r, 16px);
+  display: flex; align-items: center; justify-content: center;
+  background: rgba(12, 15, 31, .88); border: 1px solid #ffffff55; border-radius: 50%;
+  font-size: calc(var(--r, 16px) * .6); line-height: 1;
+}
+  /* ===== SZLAKI ===== */
+#map.ukryj-szlaki .szlak-linia { display: none; }
+#map:not(.ksztalty-klikalne) .leaflet-ksztalty-pane .szlak-linia.leaflet-interactive,
+#map:not(.ksztalty-klikalne) .leaflet-linie-pane .szlak-linia.leaflet-interactive { pointer-events: visiblePainted !important; }
+/* ===== OŚ CZASU ===== */
+#os-czasu {
+  position: absolute; top: 16px; left: 50%; transform: translateX(-50%);
+  z-index: 1000; display: flex; align-items: center; gap: 10px; padding: 8px 12px;
+}
+#os-czasu input[type=range] { width: clamp(160px, calc(100vw - 860px), 440px); margin: 4px 0; display: block; }
+/* znaczniki ważnych lat pod suwakiem */
+.os-tor { display: flex; flex-direction: column; }
+.os-znaczniki { position: relative; }
+.os-znaczniki:empty { display: none; }
+.os-znacznik {
+  position: absolute; transform: translateX(-50%); padding: 0 1px; border: none; background: none;
+  color: var(--muted); font-family: inherit; font-size: 10px; font-weight: 600; line-height: 12px; cursor: pointer; white-space: nowrap;
+}
+.os-znacznik::before {   /* kreska od suwaka do etykiety */
+  content: ''; position: absolute; left: 50%; bottom: 100%; width: 1px; height: var(--kreska, 4px); background: currentColor; opacity: 0.6;
+}
+.os-znacznik:hover { color: var(--text); }
+.os-znacznik.aktywny { color: var(--accent); }
+#rok-etykieta {
+  width: 76px; text-align: center; font: inherit; font-size: 18px; font-weight: 600;
+  background: transparent; color: var(--text); border: 1px solid transparent; border-radius: 8px; padding: 3px 4px;
+  -moz-appearance: textfield; appearance: textfield;
+}
+#rok-etykieta:hover { border-color: var(--border); }
+#rok-etykieta:focus { border-color: var(--accent); background: #12162e; outline: none; }
+#rok-etykieta::-webkit-outer-spin-button, #rok-etykieta::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+/* Mapa historyczna: tytuł i link w prawym górnym rogu */
+body:has(#os-czasu) .tytul { left: auto; right: 16px; transform: none; }
+/* ===== PANEL OBIEKTÓW: kategorie → podkategorie → obiekty (po prawej) ===== */
+#panel-obiektow { position: absolute; top: 118px; right: 16px; width: 320px; z-index: 1000; font-size: 13px; }
+body:has(.tytul.tylko-link) #panel-obiektow { top: 66px; }
+/* Cały nagłówek panelu jest przyciskiem zwijającym / rozwijającym */
+.po-naglowek {
+  display: flex; align-items: center; gap: 8px; width: 100%; padding: 0;
+  background: none; border: none; color: inherit; font: inherit; text-align: left; cursor: pointer;
+}
+.po-naglowek b { flex: 1; }
+.po-naglowek:hover b { color: #fff; }
+.po-naglowek:focus-visible { outline: 2px solid #aab0ff; outline-offset: 4px; border-radius: 6px; }
+.po-strzalka { color: var(--muted); font-size: 12px; transition: transform .15s; }
+:is(#panel-obiektow, #panel-zestawow).zwiniety .po-strzalka { transform: rotate(-90deg); }
+:is(#panel-obiektow, #panel-zestawow).zwiniety:hover { background: var(--panel-hover); }
+#po-rok { color: var(--muted); font-size: 12px; }
+.po-podpowiedz { margin-top: 6px; color: var(--muted); font-size: 12px; line-height: 1.4; }
+#po-lista { max-height: calc(100vh - 500px); min-height: 60px; overflow-y: auto; margin-top: 8px; padding-right: 2px; }
+/* przyciski rodzajów obiektów (włącz / wyłącz cały rodzaj) */
+.po-rodzaje { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 8px; }
+.po-rodzaj {
+  display: inline-flex; align-items: center; gap: 6px; padding: 4px 8px; border-radius: 999px; cursor: pointer;
+  background: #12162e; color: var(--muted); border: 1px solid var(--border); font: inherit; font-size: 12px;
+}
+.po-rodzaj span { text-decoration: line-through; text-decoration-color: #7b82a899; }
+.po-rodzaj small { color: var(--muted); font-size: 11px; }
+.po-rodzaj:hover { background: var(--panel-hover); }
+.po-rodzaj.aktywny { color: var(--text); border-color: var(--accent); background: #5b5bf02e; }
+.po-rodzaj.aktywny span { text-decoration: none; }
+.po-rodzaj.aktywny small { color: #c5c9ff; }
+.po-rodzaj-wszystkie { color: var(--text); border-style: dashed; }
+.po-rodzaj:focus-visible { outline: 2px solid #aab0ff; outline-offset: 1px; }
+/* przyciski „Włącz / Wyłącz wszystko” i wybór państwa */
+.po-narzedzia { display: flex; gap: 6px; margin-top: 8px; }
+.po-narzedzia .btn { flex: 1; padding: 5px 8px; font-size: 12px; }
+.po-panstwo { display: flex; align-items: center; gap: 8px; margin-top: 6px; font-size: 12px; color: var(--muted); }
+.po-panstwo select {
+  flex: 1; min-width: 0; font: inherit; font-size: 12px; color: var(--text); background: #12162e;
+  border: 1px solid var(--border); border-radius: 8px; padding: 4px 6px; cursor: pointer;
+}
+.po-panstwo.aktywny select { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+/* wyszukiwarka obiektów */
+.po-szukaj {
+  width: 100%; margin-top: 6px; font: inherit; font-size: 12px; color: var(--text); background: #12162e;
+  border: 1px solid var(--border); border-radius: 8px; padding: 5px 8px; outline: none;
+}
+.po-szukaj:focus { border-color: var(--accent); }
+.po-szukaj:not(:placeholder-shown) { border-color: var(--accent); }
+.po-szukaj.brak-wynikow { border-color: #e57373; }
+/* kategorie nadrzędne */
+.po-nad > .po-wiersz { font-weight: 700; font-size: 13.5px; }
+.po-nad + .po-nad, .po-kat + .po-nad { margin-top: 2px; border-top: 1px solid var(--border); padding-top: 2px; }
+.po-wiersz { display: flex; align-items: center; gap: 7px; padding: 4px 6px; border-radius: 8px; cursor: pointer; user-select: none; }
+.po-wiersz:hover { background: var(--panel-hover); }
+.po-kat > .po-wiersz { font-weight: 600; }
+.po-dzieci { margin: 1px 0 4px 15px; padding-left: 6px; border-left: 1px solid var(--border); }
+.po-rozwin { width: 10px; flex: none; color: var(--muted); font-size: 11px; text-align: center; }
+.po-nazwa { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.po-wiersz small { color: var(--muted); background: #ffffff14; border-radius: 8px; padding: 0 7px; font-weight: 400; }
+.po-wezel.wylaczony > .po-wiersz .po-nazwa, .po-wezel.wylaczony > .po-wiersz .po-kolor { opacity: .4; }
+.po-kolor { width: 11px; height: 11px; border-radius: 3px; flex: none; border: 1px solid #ffffff55; }
+.po-pusto { color: var(--muted); font-size: 12px; line-height: 1.4; padding: 6px; }
+/* przełącznik włącz / wyłącz */
+.przelacznik { position: relative; width: 28px; height: 16px; flex: none; cursor: pointer; }
+.przelacznik input { position: absolute; opacity: 0; width: 0; height: 0; }
+.przelacznik span { position: absolute; inset: 0; background: #2a3050; border-radius: 8px; transition: background .15s; }
+.przelacznik span::after {
+  content: ''; position: absolute; left: 2px; top: 2px; width: 12px; height: 12px; border-radius: 50%;
+  background: #9aa1c7; transition: transform .15s, background .15s;
+}
+.przelacznik input:checked + span { background: var(--accent); }
+.przelacznik input:checked + span::after { transform: translateX(12px); background: #fff; }
+.przelacznik input:focus-visible + span { outline: 2px solid #aab0ff; outline-offset: 1px; }
+/* legenda stylów obszarów */
+.po-legenda { margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--border); color: var(--muted); font-size: 11px; display: grid; gap: 4px; }
+.po-legenda i { display: inline-block; width: 18px; height: 11px; border-radius: 3px; vertical-align: -1px; margin-right: 7px; border: 1px solid #ffffff55; }
+.lg-pasy { background: repeating-linear-gradient(45deg, #c8cce8 0 3px, #c8cce833 3px 6px); }
+.lg-pelny { background: #c8cce899; }
+.lg-kratka { background: linear-gradient(#c8cce8 2px, transparent 2px) 0 0 / 6px 6px, linear-gradient(90deg, #c8cce8 2px, transparent 2px) 0 0 / 6px 6px, #c8cce833; }
+.lg-kropki { background: radial-gradient(circle at 3px 3px, #c8cce8 1.5px, transparent 2px) 0 0 / 6px 6px, #c8cce833; }
+.lg-panstwo { background: #9c27b08c; border: 2px solid #ce93d8 !important; }
+.lg-okupacja { background: #1e88e580; border: 2px solid #90caf9 !important; }
+.po-legenda i.lg-linia { border: none; border-radius: 0; background-color: transparent; }
+.lg-ruch { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='11'%3E%3Cline x1='1' y1='5.5' x2='12' y2='5.5' stroke='%23c8cce8' stroke-width='2.5'/%3E%3Cpolygon points='10.5,1 18,5.5 10.5,10' fill='%23c8cce8'/%3E%3C/svg%3E") no-repeat; }
+.lg-deportacja { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='11'%3E%3Cg fill='%23c8cce8'%3E%3Ccircle cx='2' cy='5.5' r='1.5'/%3E%3Ccircle cx='6.5' cy='5.5' r='1.5'/%3E%3Ccircle cx='11' cy='5.5' r='1.5'/%3E%3C/g%3E%3Cpolyline points='12.5,1.5 17,5.5 12.5,9.5' fill='none' stroke='%23c8cce8' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat; }
+/* ===== ZESTAWY OBIEKTÓW (panel pod przyciskiem Edytor) ===== */
+#panel-zestawow { margin-top: 8px; flex: 0 1 auto; min-height: 0; display: flex; flex-direction: column; }
+#ze-reszta { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; }
+#ze-ile { color: var(--muted); font-size: 12px; }
+#ze-lista { flex: 1 1 auto; min-height: 50px; max-height: 50vh; overflow-y: auto; margin-top: 8px; padding-right: 2px; }
+#edytor-panel:not([hidden]) ~ #panel-zestawow #ze-lista { max-height: 30vh; }
+#edytor-panel:not([hidden]) ~ #panel-zestawow .po-podpowiedz { display: none; }   /* przy otwartym edytorze mniej miejsca */
+#panel-zestawow .po-narzedzia .btn { padding: 5px 6px; }
+.ze-wlaczony > .po-wiersz .po-nazwa { color: #fff; font-weight: 700; }
+.ze-obiekt { font-size: 12.5px; }
+.ze-obiekt.inny-rok .po-nazwa, .ze-obiekt.inny-rok .po-kolor { opacity: .5; }
+.ze-usun {
+  flex: none; background: none; border: none; color: var(--muted); cursor: pointer;
+  padding: 0 2px; font-size: 12px; line-height: 1; visibility: hidden;
+}
+.po-wiersz:hover .ze-usun { visibility: visible; }
+.ze-usun:hover { color: #ff8a8a; }
+.ze-opis { color: var(--muted); font-size: 12px; line-height: 1.4; padding: 2px 6px 4px; white-space: pre-line; }
+.ze-akcje { display: flex; gap: 5px; flex-wrap: wrap; align-items: center; padding: 2px 6px 6px; }
+.ze-akcje .btn { padding: 4px 7px; font-size: 12px; }
+.ze-z-pliku { color: var(--muted); font-style: normal; font-size: 11px; }
+.ze-grupa {
+  margin-top: 8px; padding: 6px 6px 2px; border-top: 1px solid var(--border);
+  color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .04em;
+}
+.ze-formularz { display: grid; gap: 6px; margin: 4px 0; padding: 8px; border: 1px solid var(--accent); border-radius: 10px; background: #12162e; }
+.ze-formularz input, .ze-formularz textarea {
+  background: var(--panel); color: var(--text); border: 1px solid var(--border); border-radius: 8px;
+  padding: 6px 8px; font: inherit; font-size: 13px; resize: vertical;
+}
+.ze-formularz input:focus, .ze-formularz textarea:focus { outline: none; border-color: var(--accent); }
+.ze-formularz .ze-akcje { padding: 0; }
+/* informacja „mapa pokazuje tylko obiekty z zestawów” (panel zestawów i panel obiektów) */
+.ze-info {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 6px; margin-top: 8px; padding: 7px 9px;
+  border: 1px solid var(--accent); border-radius: 9px; background: #5b5bf01f; font-size: 12px; line-height: 1.4;
+}
+.ze-info .btn { padding: 4px 8px; font-size: 12px; }
+/* zestawy w oknie obiektu */
+.oo-zestawy { margin-top: 22px; padding-top: 14px; border-top: 1px solid var(--border); max-width: 70ch; }
+.oo-zestawy-info { color: var(--muted); font-size: 13.5px; line-height: 1.5; }
+.oo-zestawy-info b { color: var(--text); font-weight: 600; }
+.oo-zestawy .oo-akcje { margin-top: 10px; }
+.oo-menu {
+  display: flex; flex-direction: column; align-items: stretch; gap: 5px; margin-top: 10px; padding: 10px;
+  max-width: 380px; border: 1px solid var(--border); border-radius: 10px; background: #12162e; font-size: 13px;
+}
+.oo-menu > b { color: var(--muted); font-weight: 600; font-size: 12px; }
+.oo-menu .btn { display: flex; justify-content: space-between; gap: 12px; text-align: left; background: var(--panel); }
+.oo-menu .btn:hover { background: var(--panel-hover); border-color: var(--accent); }
+.oo-menu small { color: var(--muted); }
+.oo-menu .oo-brak { font-size: 12px; }
+
+/* dymek z nazwą obiektu */
+.leaflet-tooltip.dymek-obiektu { background: var(--panel); color: var(--text); border: 1px solid var(--border); box-shadow: 0 4px 14px #0007; font-weight: 600; }
+.leaflet-tooltip-top.dymek-obiektu::before { border-top-color: var(--border); }
+
+/* ===== OKNO Z OPISEM OBIEKTU (pół ekranu) ===== */
+#okno-obiektu {
+  position: fixed; top: 0; right: 0; bottom: 0; width: 50vw; min-width: 380px; max-width: 100vw; z-index: 2500;
+  box-sizing: border-box; overflow-y: auto; padding: 22px 30px 40px;
+  background: var(--panel); border-left: 1px solid var(--border); box-shadow: -14px 0 40px #0009;
+  animation: okno-wjazd .18s ease-out;
+}
+@keyframes okno-wjazd { from { transform: translateX(32px); opacity: 0; } to { transform: none; opacity: 1; } }
+.oo-pasek { display: flex; align-items: center; justify-content: space-between; gap: 10px; color: var(--muted); font-size: 13px; }
+.oo-kolor { display: inline-block; width: 11px; height: 11px; border-radius: 3px; margin-right: 8px; vertical-align: -1px; border: 1px solid #ffffff55; }
+#okno-obiektu h2 { margin: 14px 0 12px; font-size: 26px; line-height: 1.25; }
+.oo-meta { display: grid; grid-template-columns: max-content 1fr; gap: 5px 16px; margin: 0 0 18px; font-size: 14px; }
+.oo-meta dt { color: var(--muted); }
+.oo-meta dd { margin: 0; }
+.oo-opis { font-size: 15.5px; line-height: 1.7; max-width: 70ch; }
+.oo-opis p { margin: 0 0 14px; }
+.oo-brak { color: var(--muted); }
+.oo-akcje { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 18px; }
+.oo-edycja { margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--border); display: grid; gap: 12px; max-width: 70ch; }
+.oo-edycja label { display: grid; gap: 5px; color: var(--muted); font-size: 12px; }
+.oo-edycja input, .oo-edycja textarea {
+  background: #12162e; color: var(--text); border: 1px solid var(--border); border-radius: 8px;
+  padding: 7px 9px; font: inherit; font-size: 14px;
+}
+.oo-edycja input:focus, .oo-edycja textarea:focus { outline: none; border-color: var(--accent); }
+.oo-edycja textarea { resize: vertical; min-height: 140px; line-height: 1.5; }
+.oo-lata { color: var(--muted); font-size: 13px; }
+.oo-lata input { width: 84px; margin: 0 4px; }
+@media (max-width: 760px) {
+  #okno-obiektu { width: 100vw; min-width: 0; padding: 16px; }
+}
+
+/* ===== FLAGI PAŃSTW (wybór w menu kolorowania) ===== */
+#blok-flagi { margin-top: 4px; }
+#flaga-szukaj {
+  width: 100%; box-sizing: border-box; background: #12162e; color: var(--text);
+  border: 1px solid var(--border); border-radius: 8px; padding: 7px 9px; font: inherit; margin-top: 6px;
+}
+#flaga-szukaj:focus { outline: none; border-color: var(--accent); }
+#flagi-siatka {
+  display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px;
+  max-height: 240px; overflow-y: auto; padding: 2px; margin-bottom: 8px;
+}
+.flaga-karta {
+  display: flex; flex-direction: column; align-items: stretch; gap: 4px; padding: 5px;
+  background: #12162e; color: var(--text); border: 1px solid var(--border); border-radius: 9px;
+  cursor: pointer; font: inherit; font-size: 11px; text-align: center;
+}
+.flaga-karta:hover { background: var(--panel-hover); }
+.flaga-karta.aktywny { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent); }
+.flaga-karta img { width: 100%; height: 48px; object-fit: contain; background: #0c0f1f; border-radius: 4px; }
+.flaga-karta span { line-height: 1.2; }
+#flagi-wszystkie { width: 100%; }

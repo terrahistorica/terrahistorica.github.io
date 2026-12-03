@@ -1,0 +1,2465 @@
+{
+ "opis": "Domyślne wypełnienia państw mapy historycznej (klucz = kod państwa gw z plików lata/*.geojson). Wczytywane raz, przy pierwszym otwarciu mapy w przeglądarce, która nie ma jeszcze własnych wypełnień państw; potem można je zmieniać w edytorze. Format jak „kraje” w zapisie danych mapy.",
+ "kraje": {
+  "2": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "3": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "4": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "6": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "20": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "21": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "31": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "40": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "41": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "42": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "51": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "52": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "53": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "65": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "66": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "70": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "80": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "90": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "91": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "92": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "93": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "94": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "95": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "100": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "101": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "110": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "115": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "120": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "130": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "135": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "140": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "145": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "150": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "155": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "160": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "165": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "200": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "205": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "210": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "211": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "212": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "220": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "225": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "230": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "235": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "255": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "260": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "265": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "290": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "291": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "300": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "305": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "310": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "315": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "316": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "317": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "325": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "338": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "339": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "340": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "341": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "343": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "344": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "345": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "346": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "347": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "349": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "350": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "352": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "355": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "359": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "360": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "365": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "366": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "367": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "368": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "369": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "370": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "371": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "372": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "373": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "375": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "380": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "385": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "390": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "395": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "402": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "404": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "411": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "420": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "430": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "432": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "433": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "434": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "435": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "436": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "437": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "438": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "439": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "450": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "451": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "452": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "460": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "461": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "462": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "470": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "471": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "472": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "475": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "481": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "482": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "483": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "484": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "490": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "500": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "501": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "510": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "511": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "515": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "516": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "517": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "520": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "521": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "522": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "530": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "531": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "540": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "541": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "550": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "551": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "552": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "553": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "560": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "561": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "562": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "563": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "564": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "565": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "570": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "571": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "572": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "580": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "581": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "585": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "590": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "600": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "602": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "609": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "610": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "615": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "616": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "620": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "625": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "626": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "630": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "640": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "645": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "651": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "652": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "660": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "663": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "665": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "666": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "670": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "678": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "680": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "681": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "690": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "692": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "694": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "696": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "698": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "700": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "701": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "702": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "703": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "704": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "705": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "710": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "711": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "712": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "713": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "730": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "731": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "732": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "740": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "750": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "760": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "770": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "771": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "775": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "780": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "781": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "790": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "800": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "811": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "812": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "815": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "816": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "817": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "820": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "821": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "822": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "823": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "824": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "827": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "830": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "835": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "840": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "850": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "851": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "860": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "900": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "901": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "902": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "903": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "904": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "905": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "906": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "910": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "911": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "912": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "920": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "930": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "940": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "950": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "960": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "1201": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "3461": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "3462": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "4781": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "4783": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "4784": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "5200": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "5518": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "5519": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "6021": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "6511": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "6631": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "6801": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "6812": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "7020": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "7030": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "7351": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "7506": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "7708": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  }
+ }
+}

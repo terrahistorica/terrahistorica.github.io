@@ -1,0 +1,8794 @@
+{
+ "wersja": 2,
+ "opis": "Indeks gotowych obiektów mapy historycznej: kategorie, kształty pomocnicze (współrzędne [szer, dł]) i pliki z obiektami dla zakresów lat. Obiekty mają rok i rokDo; plik wczytuje się dla lat od–do. Lista „zestawy” to gotowe zestawy obiektów (tylko do odczytu na mapie): { id, nazwa, opis, obiekty: [{ id, rok, rokDo, nazwa }] } – elementy z pliku eksportu zestawów wkleja się tutaj.",
+ "nadrzedne": [
+  {
+   "id": "nad-wojsko",
+   "nazwa": "Operacje wojskowe",
+   "opis": "Kampanie i bitwy, okupacje, zbrodnie wojenne i deportacje."
+  },
+  {
+   "id": "nad-dyplomacja",
+   "nazwa": "Dyplomacja",
+   "opis": "Decyzje polityczne, traktaty, aneksje i zmiany granic oraz terytoria zależne."
+  },
+  {
+   "id": "nad-nauka",
+   "nazwa": "Nauka i Świat",
+   "opis": "Odkrycia naukowe, wynalazki i badania, zwłaszcza z dziedziny fizyki."
+  }
+ ],
+ "kategorie": [
+  {
+   "id": "wrzesien",
+   "nazwa": "Kampania wrześniowa 1939",
+   "opis": "Agresja III Rzeszy (1 września 1939), Słowacji i ZSRR (17 września) na Polskę – początek II wojny światowej w Europie. Zorganizowany opór regularnych wojsk polskich trwał do 6 października.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "zbrodnie-1939",
+   "nazwa": "Represje i zbrodnie w 1939 r.",
+   "opis": "Represje i zbrodnie III Rzeszy w 1939 roku poza samymi działaniami wojennymi.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "okupacja-pl",
+   "nazwa": "Okupacja ziem polskich w 1940 r.",
+   "opis": "Ziemie II Rzeczypospolitej podzielone między III Rzeszę i ZSRR: terror, wysiedlenia, deportacje i zbrodnie obu okupantów, a także rozwój Polskiego Państwa Podziemnego.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "psz",
+   "nazwa": "Polskie Siły Zbrojne na Zachodzie",
+   "opis": "Wojsko Polskie odtworzone we Francji po klęsce wrześniowej, a po upadku Francji – w Wielkiej Brytanii i na Bliskim Wschodzie. Rząd RP na uchodźstwie gen. Władysława Sikorskiego. Od sierpnia 1941 r. także Armia Polska w ZSRR gen. Władysława Andersa.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "zbrodnie-1940",
+   "nazwa": "Prześladowania i zbrodnie w 1940 r.",
+   "opis": "Zbrodnie i prześladowania Żydów, chorych i przeciwników politycznych w 1940 roku poza okupowanymi ziemiami polskimi.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "opor-1940",
+   "nazwa": "Ruch oporu w 1940 r.",
+   "opis": "Pierwsze akty oporu wobec okupacji niemieckiej w Europie Zachodniej i wsparcie konspiracji przez Wielką Brytanię.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "aneksje",
+   "nazwa": "Aneksje i rozbiór Czechosłowacji 1938–1939",
+   "opis": "Ekspansja terytorialna III Rzeszy i jej sąsiadów w latach 1938–1939: Anschluss Austrii, rozbiór Czechosłowacji, zajęcie Kłajpedy i Albanii.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "dyplomacja",
+   "nazwa": "Dyplomacja i wypowiedzenia wojny",
+   "opis": "Najważniejsze decyzje polityczne 1939 roku: gwarancje i sojusze, pakt Ribbentrop–Mołotow, wypowiedzenia wojny.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "zachod",
+   "nazwa": "Front zachodni i wojna na morzu",
+   "opis": "„Dziwna wojna” na lądzie i pierwsze miesiące wojny na morzu.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "zimowa",
+   "nazwa": "Wojna zimowa (ZSRR – Finlandia)",
+   "opis": "Agresja ZSRR na Finlandię rozpoczęta 30 listopada 1939 r.; wojna trwała do 13 marca 1940 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "norwegia",
+   "nazwa": "Zajęcie Danii i kampania norweska",
+   "opis": "Niemiecka operacja „Weserübung” (9 kwietnia 1940): błyskawiczne zajęcie Danii i dwumiesięczne walki w Norwegii z udziałem wojsk brytyjskich, francuskich i polskich. Alianci w odpowiedzi zajęli Islandię i Wyspy Owcze.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "zachod-1940",
+   "nazwa": "Kampania 1940 na Zachodzie",
+   "opis": "Niemiecka ofensywa na Holandię, Belgię, Luksemburg i Francję (10 maja – 25 czerwca 1940): „cięcie sierpem” przez Ardeny, ewakuacja spod Dunkierki, upadek Francji i podział jej terytorium.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "vichy",
+   "nazwa": "Francja Vichy i jej kolonie",
+   "opis": "Państwo Francuskie (État français) marszałka Philippe’a Pétaina z siedzibą w Vichy, kolaborujące z Niemcami, oraz kolonie, które w 1940 r. pozostały mu wierne.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "wolna-francja",
+   "nazwa": "Wolna Francja",
+   "opis": "Ruch gen. Charles’a de Gaulle’a, który nie uznał rozejmu i kontynuował walkę u boku Wielkiej Brytanii. Do końca 1940 r. przyłączyła się do niego Francuska Afryka Równikowa, Kamerun i kolonie na Pacyfiku.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "francja-aliancka",
+   "nazwa": "Francuska Afryka po stronie aliantów",
+   "opis": "Francuskie kolonie w Afryce Północnej i Zachodniej, które po lądowaniu aliantów w listopadzie 1942 r. przeszły pod władzę adm. Darlana, a potem gen. Girauda.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "anglia",
+   "nazwa": "Bitwa o Anglię i Blitz",
+   "opis": "Walka powietrzna nad Wielką Brytanią (10 lipca – 31 października 1940) – pierwsza przegrana Hitlera – oraz niemieckie nocne bombardowania brytyjskich miast od września 1940 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "aneksje-zsrr",
+   "nazwa": "Aneksje ZSRR w 1940 r.",
+   "opis": "Wykonanie tajnego protokołu paktu Ribbentrop–Mołotow: zajęcie i wcielenie do ZSRR Litwy, Łotwy i Estonii oraz odebranie Rumunii Besarabii i Północnej Bukowiny.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "rumunia",
+   "nazwa": "Rozbiór Wielkiej Rumunii",
+   "opis": "W 1940 r. Rumunia utraciła około jednej trzeciej terytorium i ludności: Besarabię i Północną Bukowinę na rzecz ZSRR, Północny Siedmiogród na rzecz Węgier i Południową Dobrudżę na rzecz Bułgarii. Klęska przyniosła upadek króla Karola II i dyktaturę gen. Iona Antonescu.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "grecja",
+   "nazwa": "Wojna grecko-włoska",
+   "opis": "Włoska agresja na Grecję z terenu Albanii (28 października 1940) zakończyła się klęską: Grecy odparli napastników i zajęli południową Albanię. Była to pierwsza wielka porażka państw Osi na lądzie.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "afryka",
+   "nazwa": "Afryka i Morze Śródziemne",
+   "opis": "Po przystąpieniu Włoch do wojny (10 czerwca 1940) walki objęły Morze Śródziemne oraz północną i wschodnią Afrykę: od włoskiego natarcia na Egipt i Somali Brytyjskie po brytyjskie zwycięstwa pod Tarentem i Sidi Barrani.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "morze-1940",
+   "nazwa": "Wojna na morzu w 1940 r.",
+   "opis": "Bitwa o Atlantyk: od 1940 r. niemieckie okręty podwodne działały z baz we Francji i Norwegii, a okręty nawodne i krążowniki pomocnicze polowały na alianckie statki na wszystkich oceanach.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "dyplomacja-1940",
+   "nazwa": "Dyplomacja w 1940 r.",
+   "opis": "Najważniejsze decyzje polityczne 1940 roku: zmiana rządu w Wielkiej Brytanii, wejście Włoch do wojny, pakt trzech, pomoc USA dla Wielkiej Brytanii i przygotowania Hitlera do wojny z ZSRR.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "chiny",
+   "nazwa": "Wojna chińsko-japońska w 1939 r.",
+   "opis": "Trzeci rok wojny chińsko-japońskiej (1937–1945): dalsze ofensywy Japonii w Chinach Środkowych i Południowych.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "chiny-1940",
+   "nazwa": "Wojna chińsko-japońska w 1940 r.",
+   "opis": "Czwarty rok wojny chińsko-japońskiej: Japonia utworzyła w Nankinie kolaboracyjny rząd Wang Jingweia, zdobyła Yichang i bombardowała Chongqing, a chińscy komuniści przeprowadzili ofensywę stu pułków.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "indochiny",
+   "nazwa": "Japonia w Indochinach",
+   "opis": "Wykorzystując klęskę Francji, Japonia wymusiła na władzach Indochin zamknięcie granicy z Chinami, a we wrześniu 1940 r. wkroczyła do Tonkinu. Słabość Francji wykorzystała też Tajlandia, wysuwając roszczenia terytorialne.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "chalchin",
+   "nazwa": "Konflikt nad Chałchin-Goł",
+   "opis": "Nieogłoszona wojna graniczna ZSRR i Mongolii z Japonią i Mandżukuo (maj–wrzesień 1939).",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "hiszpania",
+   "nazwa": "Koniec wojny domowej w Hiszpanii",
+   "opis": "Ostatnie miesiące wojny domowej (1936–1939), zakończonej 1 kwietnia 1939 r. zwycięstwem nacjonalistów gen. Francisco Franco.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "nauka-1939",
+   "nazwa": "Nauka i technika w 1939 r.",
+   "opis": "Odkrycia naukowe, wynalazki i wydarzenia z historii nauki i techniki w 1939 roku.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "katastrofy-1939",
+   "nazwa": "Katastrofy naturalne w 1939 r.",
+   "opis": "Trzęsienia ziemi i inne katastrofy naturalne w 1939 roku.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "nauka-1940",
+   "nazwa": "Nauka i technika w 1940 r.",
+   "opis": "Odkrycia naukowe i wydarzenia z historii nauki i techniki w 1940 roku.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "kultura-1940",
+   "nazwa": "Kultura w 1940 r.",
+   "opis": "Wydarzenia z historii kultury i sztuki w 1940 roku.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "imp-gb",
+   "nazwa": "Imperium brytyjskie",
+   "opis": "Terytoria zależne Wielkiej Brytanii: kolonie, protektoraty, kondominium i mandaty Ligi Narodów. Razem z dominiami imperium obejmowało około jednej czwartej lądów świata.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "imp-fr",
+   "nazwa": "Imperium francuskie",
+   "opis": "Kolonie, protektoraty i mandaty Francji – drugie co do wielkości imperium kolonialne świata.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "imp-it",
+   "nazwa": "Imperium włoskie",
+   "opis": "Posiadłości Królestwa Włoch w Afryce i na Morzu Egejskim. Od 1936 r. Etiopia, Erytrea i Somali tworzyły Włoską Afrykę Wschodnią.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "imp-jp",
+   "nazwa": "Imperium japońskie",
+   "opis": "Kolonie Cesarstwa Japonii, terytorium dzierżawione, państwa marionetkowe i ziemie chińskie pod okupacją.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "imp-pt",
+   "nazwa": "Imperium portugalskie",
+   "opis": "Kolonie Portugalii rządzonej przez António de Oliveirę Salazara. Zasady ich zarządu określał Akt kolonialny z 1930 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "imp-es",
+   "nazwa": "Posiadłości hiszpańskie",
+   "opis": "Protektorat i kolonie Hiszpanii w Afryce.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "imp-be",
+   "nazwa": "Posiadłości belgijskie",
+   "opis": "Kolonia i terytorium mandatowe Belgii w Afryce Środkowej.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "imp-nl",
+   "nazwa": "Posiadłości holenderskie",
+   "opis": "Kolonie Holandii w Azji Południowo-Wschodniej i w Ameryce Południowej.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "imp-us",
+   "nazwa": "Terytoria zależne USA",
+   "opis": "Terytoria, wspólnota i strefa kanału zależne od Stanów Zjednoczonych.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "imp-dom",
+   "nazwa": "Terytoria zależne dominiów",
+   "opis": "Terytoria administrowane przez dominia brytyjskie: Australię i Związek Południowej Afryki.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "imp-su",
+   "nazwa": "Państwa satelickie ZSRR",
+   "opis": "Państwa formalnie niepodległe, faktycznie kontrolowane przez Związek Radziecki.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-pl-1941",
+   "nazwa": "Okupacja ziem polskich w 1941 r.",
+   "opis": "Ziemie polskie pod okupacją niemiecką i – do czerwca 1941 r. – radziecką: getta, deportacje, zbrodnie, nowy podział administracyjny po ataku Niemiec na ZSRR oraz polskie podziemie.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "zbrodnie-1941",
+   "nazwa": "Zbrodnie i Holokaust w 1941 r.",
+   "opis": "Masowe zbrodnie 1941 roku poza ziemiami II Rzeczypospolitej: mordy Einsatzgruppen na okupowanych terenach ZSRR, pogromy, deportacje i obozy.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "opor-1941",
+   "nazwa": "Ruch oporu w 1941 r.",
+   "opis": "Strajki, powstania i partyzantka w okupowanej Europie w 1941 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "afryka-1941",
+   "nazwa": "Afryka Północna i Wschodnia w 1941 r.",
+   "opis": "Walki w Libii i Egipcie (operacja „Compass”, Rommel i Afrika Korps, oblężenie Tobruku, operacja „Crusader”) oraz kampania wschodnioafrykańska, która zakończyła istnienie Włoskiej Afryki Wschodniej.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "balkany-1941",
+   "nazwa": "Wojna na Bałkanach 1941",
+   "opis": "Niemiecka napaść na Jugosławię i Grecję, bitwa o Kretę oraz podział obu państw między okupantów.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "bliski-wschod-1941",
+   "nazwa": "Bliski Wschód w 1941 r.",
+   "opis": "Wojna brytyjsko-iracka, kampania w Syrii i Libanie przeciw siłom Vichy oraz anglo-radziecka inwazja na Iran.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "barbarossa",
+   "nazwa": "Wojna niemiecko-radziecka 1941",
+   "opis": "Operacja „Barbarossa” i walki na froncie wschodnim od 22 czerwca 1941 r.: kotły, blokada Leningradu, bitwa o Moskwę i radziecka kontrofensywa, okupacja zachodnich obszarów ZSRR.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "kontynuacyjna",
+   "nazwa": "Wojna kontynuacyjna (Finlandia – ZSRR)",
+   "opis": "Udział Finlandii w wojnie z ZSRR od czerwca 1941 r.: odzyskanie ziem utraconych w 1940 r. i zajęcie Karelii Wschodniej.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "morze-1941",
+   "nazwa": "Wojna na morzu w 1941 r.",
+   "opis": "Bitwy morskie, wojna podwodna na Atlantyku i pierwsze konwoje arktyczne do ZSRR w 1941 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "pacyfik-1941",
+   "nazwa": "Wojna na Pacyfiku 1941",
+   "opis": "Japoński atak na Pearl Harbor i ofensywa w Azji Południowo-Wschodniej w grudniu 1941 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "chiny-1941",
+   "nazwa": "Wojna chińsko-japońska w 1941 r.",
+   "opis": "Walki w Chinach w 1941 roku i konflikt między Kuomintangiem a komunistami.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "indochiny-1941",
+   "nazwa": "Indochiny i wojna francusko-tajlandzka 1941",
+   "opis": "Wojna francusko-tajlandzka, traktat tokijski i wkroczenie Japończyków do południowych Indochin w 1941 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "ameryka-1941",
+   "nazwa": "Wojna peruwiańsko-ekwadorska 1941",
+   "opis": "Konflikt graniczny Peru i Ekwadoru w 1941 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "dyplomacja-1941",
+   "nazwa": "Dyplomacja w 1941 r.",
+   "opis": "Pakty, porozumienia i wypowiedzenia wojny w 1941 roku.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-1941",
+   "nazwa": "Okupowana Europa w 1941 r.",
+   "opis": "Kraje i obszary Europy pod okupacją lub zwierzchnictwem III Rzeszy i jej sojuszników na koniec 1941 roku (bez ziem polskich, Bałkanów i ZSRR).",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "nauka-1941",
+   "nazwa": "Nauka i technika w 1941 r.",
+   "opis": "Odkrycia i wynalazki 1941 roku.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "kultura-1941",
+   "nazwa": "Kultura w 1941 r.",
+   "opis": "Wydarzenia kulturalne 1941 roku.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "katastrofy-1941",
+   "nazwa": "Katastrofy w 1941 r.",
+   "opis": "Katastrofy naturalne i pożary w 1941 roku.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "okupacja-pl-1942",
+   "nazwa": "Okupacja ziem polskich w 1942 r.",
+   "opis": "Ziemie polskie pod okupacją niemiecką w 1942 roku: podział administracyjny, Zagłada Żydów (akcja „Reinhardt”, obozy zagłady w Bełżcu, Sobiborze i Treblince, likwidacja gett), początek wysiedleń Zamojszczyzny oraz polskie i żydowskie podziemie.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "front-wschodni-1942",
+   "nazwa": "Wojna niemiecko-radziecka 1942",
+   "opis": "Wojna niemiecko-radziecka w 1942 roku: zimowa ofensywa Armii Czerwonej, walki o Leningrad, Krym i Charków, niemiecka ofensywa letnia na Stalingrad i Kaukaz, operacje „Uran” i „Mały Saturn”, a także ziemie ZSRR pod okupacją i linia frontu z końca roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "balkany-1942",
+   "nazwa": "Okupacja Bałkanów w 1942 r.",
+   "opis": "Podział okupowanej Jugosławii, Grecji i Albanii w 1942 roku, walki okupantów z partyzantami, zbrodnie na ludności i głód w Grecji.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "okupacja-europa-1942",
+   "nazwa": "Okupowana Europa w 1942 r.",
+   "opis": "Kraje i ziemie okupowane lub zaanektowane przez III Rzeszę, Włochy i Węgry w 1942 roku, w tym zajęcie południowej Francji w listopadzie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-1942",
+   "nazwa": "Afryka i Morze Śródziemne w 1942 r.",
+   "opis": "Walki w Libii i Egipcie (Gazala, Tobruk, El Alamein), oblężenie Malty i konwoje śródziemnomorskie, kampania madagaskarska, lądowanie aliantów we francuskiej Afryce Północnej i początek kampanii tunezyjskiej oraz zmiany terytorialne w Afryce w 1942 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "bliski-wschod-1942",
+   "nazwa": "Bliski Wschód w 1942 r.",
+   "opis": "Brytyjska i radziecka okupacja Iraku i Iranu oraz polityka mocarstw na Bliskim Wschodzie w 1942 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "pacyfik-1942",
+   "nazwa": "Wojna na Pacyfiku i w Azji Południowo-Wschodniej 1942",
+   "opis": "Japońskie podboje w Azji Południowo-Wschodniej i na Pacyfiku w 1942 roku (Malaje, Singapur, Holenderskie Indie Wschodnie, Filipiny, Birma), bitwy na Morzu Koralowym, pod Midway i o Guadalcanal, walki na Nowej Gwinei oraz zdobycze Tajlandii.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "chiny-1942",
+   "nazwa": "Wojna chińsko-japońska w 1942 r.",
+   "opis": "Walki w Chinach w 1942 roku (trzecia bitwa o Changsha, kampania Zhejiang–Jiangxi, obrona nad Saluinem) oraz okupowane Chiny i Hajnan.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "zbrodnie-1942",
+   "nazwa": "Zagłada, zbrodnie i represje w 1942 r.",
+   "opis": "Zagłada Żydów i inne masowe zbrodnie 1942 roku poza ziemiami II Rzeczypospolitej: deportacje z Europy Zachodniej i Środkowej, rzezie ludności cywilnej, zbrodnie japońskie w Azji oraz przesiedlenie ludności pochodzenia japońskiego w USA.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "opor-1942",
+   "nazwa": "Ruch oporu w 1942 r.",
+   "opis": "Zamachy, strajki i dywersja w okupowanej Europie w 1942 roku (bez ziem polskich i Bałkanów).",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "morze-1942",
+   "nazwa": "Wojna na morzu w 1942 r.",
+   "opis": "Bitwa o Atlantyk w okresie największych sukcesów U-Bootów, konwoje arktyczne do ZSRR i inne starcia na morzu poza Pacyfikiem i Morzem Śródziemnym.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "zachod-1942",
+   "nazwa": "Rajdy i bombardowania na Zachodzie w 1942 r.",
+   "opis": "Rajdy komandosów na wybrzeża okupowanej Europy, alianckie bombardowania Niemiec i okupowanej Francji, niemieckie naloty odwetowe na Anglię oraz dywersja w USA.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "dyplomacja-1942",
+   "nazwa": "Polityka i dyplomacja w 1942 r.",
+   "opis": "Konferencje, traktaty, deklaracje i wypowiedzenia wojny oraz najważniejsze decyzje polityczne 1942 roku.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "nauka-1942",
+   "nazwa": "Nauka i technika w 1942 r.",
+   "opis": "Odkrycia i wynalazki 1942 roku.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "kultura-1942",
+   "nazwa": "Kultura w 1942 r.",
+   "opis": "Wydarzenia kulturalne 1942 roku.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "katastrofy-1942",
+   "nazwa": "Katastrofy w 1942 r.",
+   "opis": "Katastrofy naturalne i przemysłowe, pożary i głód w 1942 roku.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "okupacja-pl-1943",
+   "nazwa": "Okupacja ziem polskich w 1943 r.",
+   "opis": "Ziemie polskie pod okupacją niemiecką w 1943 roku: podział administracyjny, ostatnia faza Zagłady (powstania w gettach warszawskim i białostockim, bunty w Treblince i Sobiborze, akcja „Erntefest”), wysiedlenia Zamojszczyzny, rzeź wołyńska oraz Armia Krajowa i inne podziemie.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "front-wschodni-1943",
+   "nazwa": "Wojna niemiecko-radziecka 1943",
+   "opis": "Wojna niemiecko-radziecka w 1943 roku: koniec bitwy stalingradzkiej, przełamanie blokady Leningradu, zimowe ofensywy Armii Czerwonej i kontrofensywa Mansteina, bitwa na łuku kurskim, bitwa o Dniepr i wyzwolenie Kijowa, a także ziemie ZSRR pod okupacją i linia frontu z końca roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "balkany-1943",
+   "nazwa": "Okupacja Bałkanów w 1943 r.",
+   "opis": "Podział okupowanej Jugosławii, Grecji i Albanii w 1943 roku i jego zmiany po kapitulacji Włoch, ofensywy wojsk Osi przeciw partyzantom Tity, zbrodnie na ludności oraz kampania dodekańska.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "okupacja-europa-1943",
+   "nazwa": "Okupowana Europa w 1943 r.",
+   "opis": "Ziemie okupowane, anektowane i zależne od III Rzeszy i jej sojuszników w Europie na koniec 1943 roku oraz zmiany w polityce okupacyjnej.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-1943",
+   "nazwa": "Afryka Północna w 1943 r.",
+   "opis": "Ostatnia faza wojny w Afryce Północnej: zajęcie Trypolisu, kampania tunezyjska zakończona kapitulacją wojsk Osi w maju 1943 roku oraz alianckie zarządy w Libii.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "wlochy-1943",
+   "nazwa": "Kampania włoska i upadek faszyzmu w 1943 r.",
+   "opis": "Inwazja aliantów na Sycylię i Półwysep Apeniński, obalenie Mussoliniego, kapitulacja Włoch i niemiecka operacja „Achse”, Włoska Republika Socjalna i niemieckie strefy operacyjne, wyzwolenie Korsyki oraz walki na Linii Zimowej.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "bliski-wschod-1943",
+   "nazwa": "Bliski Wschód w 1943 r.",
+   "opis": "Brytyjska i radziecka okupacja Iraku i Iranu, wypowiedzenia wojny państwom Osi oraz kryzys libański i niepodległość Libanu w 1943 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "pacyfik-1943",
+   "nazwa": "Wojna na Pacyfiku i w Azji Południowo-Wschodniej 1943",
+   "opis": "Koniec walk o Guadalcanal i Bunę, kampanie na Wyspach Salomona i Nowej Gwinei, odbicie Aleutów, desanty na Wyspach Gilberta i Nowej Brytanii, walki w Birmie, a także państwa marionetkowe utworzone przez Japonię i zdobycze Tajlandii.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "chiny-1943",
+   "nazwa": "Wojna chińsko-japońska w 1943 r.",
+   "opis": "Walki w Chinach w 1943 roku (bitwa w zachodnim Hubei), rząd Wang Jingweia po stronie Osi oraz okupowane Chiny, Hajnan i Kuangczouwan.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "zbrodnie-1943",
+   "nazwa": "Zagłada, zbrodnie i represje w 1943 r.",
+   "opis": "Zagłada Żydów i inne masowe zbrodnie 1943 roku poza ziemiami II Rzeczypospolitej: deportacje z Europy Zachodniej i Południowej oraz z Bałkanów, pacyfikacje na Białorusi, ujawnienie zbrodni katyńskiej, zbrodnie japońskie oraz radzieckie deportacje Karaczajów i Kałmuków.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "opor-1943",
+   "nazwa": "Ruch oporu w 1943 r.",
+   "opis": "Zamachy, strajki, sabotaż i akcje ratunkowe w okupowanej Europie i w samych Niemczech w 1943 roku (bez ziem polskich i Bałkanów).",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "morze-1943",
+   "nazwa": "Wojna na morzu w 1943 r.",
+   "opis": "Przełom w bitwie o Atlantyk – wielkie bitwy konwojowe wiosny 1943 roku – oraz starcia na morzach północnych.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "zachod-1943",
+   "nazwa": "Bombardowania i wojna powietrzna na Zachodzie w 1943 r.",
+   "opis": "Połączona ofensywa bombowa RAF i lotnictwa amerykańskiego przeciw Niemcom i ich sojusznikom: bitwa o Zagłębie Ruhry, nalot na zapory, Hamburg, Ploeszti, Schweinfurt, Peenemünde i bitwa powietrzna o Berlin.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "dyplomacja-1943",
+   "nazwa": "Polityka i dyplomacja w 1943 r.",
+   "opis": "Konferencje, traktaty, deklaracje i wypowiedzenia wojny, przewroty oraz najważniejsze wydarzenia polityczne i społeczne 1943 roku.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "katastrofy-1943",
+   "nazwa": "Katastrofy w 1943 r.",
+   "opis": "Katastrofy, wypadki i głód w 1943 roku.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "okupacja-pl-1944",
+   "nazwa": "Ziemie polskie w 1944 r.",
+   "opis": "Ziemie polskie w 1944 roku: wkroczenie Armii Czerwonej i akcja „Burza”, PKWN i spór o granicę wschodnią, powstanie warszawskie, likwidacja getta łódzkiego, zbrodnie okupantów, represje NKWD wobec AK oraz podział ziem polskich na koniec roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "front-wschodni-1944",
+   "nazwa": "Wojna niemiecko-radziecka 1944",
+   "opis": "Wojna niemiecko-radziecka w 1944 roku: zniesienie blokady Leningradu, wyzwolenie Ukrainy i Krymu, operacja „Bagration” i rozbicie Grupy Armii „Środek”, operacja lwowsko-sandomierska, wyjście Rumunii, Bułgarii i Finlandii z wojny, walki w krajach bałtyckich, na Węgrzech i w Prusach Wschodnich oraz linia frontu z końca roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "front-zachodni-1944",
+   "nazwa": "Front zachodni 1944 – od Normandii po Ardeny",
+   "opis": "Inwazja aliantów w Normandii i Prowansji, wyzwolenie Francji, Belgii i części Holandii, operacja „Market Garden”, walki na granicy Rzeszy oraz niemiecka ofensywa w Ardenach w 1944 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "balkany-1944",
+   "nazwa": "Bałkany w 1944 r.",
+   "opis": "Wojna na Bałkanach w 1944 roku: desant na Drvar, wyzwolenie Serbii i Belgradu, wycofanie się Niemców z Grecji i Albanii, lądowanie brytyjskie w Grecji i walki w Atenach oraz zmiany granic na koniec roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "okupacja-europa-1944",
+   "nazwa": "Okupowana Europa w 1944 r.",
+   "opis": "Ziemie okupowane, anektowane i zależne od III Rzeszy w Europie na koniec 1944 roku, niemiecka okupacja Węgier i tłumienie Słowackiego Powstania Narodowego.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-1944",
+   "nazwa": "Afryka w 1944 r.",
+   "opis": "Alianckie zarządy wojskowe w dawnych koloniach włoskich w Afryce w 1944 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "wlochy-1944",
+   "nazwa": "Kampania włoska w 1944 r.",
+   "opis": "Walki o Linię Gustawa i Monte Cassino, desant pod Anzio, zdobycie Rzymu i Florencji, natarcie na Linię Gotycką, Włoska Republika Socjalna, niemieckie zbrodnie na ludności oraz alianckie zarządy we Włoszech w 1944 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "bliski-wschod-1944",
+   "nazwa": "Bliski Wschód w 1944 r.",
+   "opis": "Brytyjska i radziecka okupacja Iraku i Iranu oraz wydarzenia polityczne na Bliskim Wschodzie w 1944 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "pacyfik-1944",
+   "nazwa": "Wojna na Pacyfiku i w Azji Południowo-Wschodniej 1944",
+   "opis": "Desanty na Wyspach Marshalla, Marianach i Palau, kampania na Nowej Gwinei, bitwy na Morzu Filipińskim i w zatoce Leyte, powrót Amerykanów na Filipiny, bitwy pod Imphalem i Kohimą oraz walki w północnej Birmie w 1944 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "chiny-1944",
+   "nazwa": "Wojna chińsko-japońska w 1944 r.",
+   "opis": "Japońska operacja „Ichi-Go”, ofensywa chińska nad Saluinem, rząd Wang Jingweia oraz okupowane Chiny w 1944 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "zbrodnie-1944",
+   "nazwa": "Zagłada, zbrodnie i represje w 1944 r.",
+   "opis": "Zagłada Żydów węgierskich i ostatnie deportacje z Europy Zachodniej i Południowej, niemieckie zbrodnie na ludności Francji, Włoch i Grecji oraz radzieckie deportacje narodów Kaukazu i Krymu w 1944 roku (bez ziem polskich).",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "opor-1944",
+   "nazwa": "Ruch oporu w 1944 r.",
+   "opis": "Akcje ruchu oporu, powstania i strajki w okupowanej Europie w 1944 roku (bez ziem polskich i Bałkanów).",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "morze-1944",
+   "nazwa": "Wojna na morzu w 1944 r.",
+   "opis": "Wojna na morzu poza wielkimi bitwami na Pacyfiku: ataki na pancernik „Tirpitz”, walka z U-Bootami i tragedie statków z jeńcami w 1944 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "zachod-1944",
+   "nazwa": "Bombardowania i wojna powietrzna w 1944 r.",
+   "opis": "Strategiczna ofensywa bombowa przeciw Niemcom i ich sojusznikom – „Wielki Tydzień”, naloty na Berlin, Ploeszti i zakłady paliwa syntetycznego – loty wahadłowe do ZSRR oraz niemiecki ostrzał Anglii i Belgii pociskami V-1 i V-2 w 1944 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "dyplomacja-1944",
+   "nazwa": "Polityka i dyplomacja w 1944 r.",
+   "opis": "Konferencje, traktaty, deklaracje i zerwania stosunków, przewroty i zmiany rządów oraz najważniejsze wydarzenia polityczne 1944 roku.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "katastrofy-1944",
+   "nazwa": "Katastrofy w 1944 r.",
+   "opis": "Katastrofy naturalne i przemysłowe, wypadki i głód w 1944 roku.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "nauka-1944",
+   "nazwa": "Nauka i technika w 1944 r.",
+   "opis": "Odkrycia i wynalazki 1944 roku.",
+   "nadrzedna": "nad-nauka"
+  }
+ ],
+ "panstwa": [
+  {
+   "nazwa": "Polska",
+   "gw": [
+    290
+   ]
+  },
+  {
+   "nazwa": "Niemcy",
+   "gw": [
+    255
+   ]
+  },
+  {
+   "nazwa": "ZSRR",
+   "gw": [
+    365
+   ]
+  },
+  {
+   "nazwa": "Wielka Brytania",
+   "gw": [
+    200
+   ]
+  },
+  {
+   "nazwa": "Francja",
+   "gw": [
+    220
+   ]
+  },
+  {
+   "nazwa": "Włochy",
+   "gw": [
+    325
+   ]
+  },
+  {
+   "nazwa": "Japonia",
+   "gw": [
+    740
+   ]
+  },
+  {
+   "nazwa": "Chiny",
+   "gw": [
+    710
+   ]
+  },
+  {
+   "nazwa": "Stany Zjednoczone",
+   "gw": [
+    2
+   ]
+  },
+  {
+   "nazwa": "Finlandia",
+   "gw": [
+    375
+   ]
+  },
+  {
+   "nazwa": "Norwegia",
+   "gw": [
+    385
+   ]
+  },
+  {
+   "nazwa": "Dania",
+   "gw": [
+    390
+   ]
+  },
+  {
+   "nazwa": "Holandia",
+   "gw": [
+    210
+   ]
+  },
+  {
+   "nazwa": "Belgia",
+   "gw": [
+    211
+   ]
+  },
+  {
+   "nazwa": "Luksemburg",
+   "gw": [
+    212
+   ]
+  },
+  {
+   "nazwa": "Czechosłowacja",
+   "gw": [
+    315
+   ]
+  },
+  {
+   "nazwa": "Słowacja",
+   "gw": []
+  },
+  {
+   "nazwa": "Węgry",
+   "gw": [
+    310
+   ]
+  },
+  {
+   "nazwa": "Rumunia",
+   "gw": [
+    360
+   ]
+  },
+  {
+   "nazwa": "Bułgaria",
+   "gw": [
+    355
+   ]
+  },
+  {
+   "nazwa": "Grecja",
+   "gw": [
+    350
+   ]
+  },
+  {
+   "nazwa": "Albania",
+   "gw": [
+    339
+   ]
+  },
+  {
+   "nazwa": "Jugosławia",
+   "gw": [
+    345
+   ]
+  },
+  {
+   "nazwa": "Turcja",
+   "gw": [
+    640
+   ]
+  },
+  {
+   "nazwa": "Hiszpania",
+   "gw": [
+    230
+   ]
+  },
+  {
+   "nazwa": "Portugalia",
+   "gw": [
+    235
+   ]
+  },
+  {
+   "nazwa": "Litwa",
+   "gw": [
+    368
+   ]
+  },
+  {
+   "nazwa": "Łotwa",
+   "gw": [
+    367
+   ]
+  },
+  {
+   "nazwa": "Estonia",
+   "gw": [
+    366
+   ]
+  },
+  {
+   "nazwa": "Austria",
+   "gw": [
+    305
+   ]
+  },
+  {
+   "nazwa": "Mongolia",
+   "gw": [
+    712
+   ]
+  },
+  {
+   "nazwa": "Tajlandia",
+   "gw": [
+    800
+   ]
+  },
+  {
+   "nazwa": "Islandia",
+   "gw": [
+    395
+   ]
+  },
+  {
+   "nazwa": "Szwecja",
+   "gw": [
+    380
+   ]
+  },
+  {
+   "nazwa": "Szwajcaria",
+   "gw": [
+    225
+   ]
+  },
+  {
+   "nazwa": "Egipt",
+   "gw": [
+    651
+   ]
+  },
+  {
+   "nazwa": "Etiopia",
+   "gw": [
+    530
+   ]
+  },
+  {
+   "nazwa": "Kanada",
+   "gw": [
+    20
+   ]
+  },
+  {
+   "nazwa": "Australia",
+   "gw": [
+    900
+   ]
+  },
+  {
+   "nazwa": "Chile",
+   "gw": [
+    155
+   ]
+  },
+  {
+   "nazwa": "Kuba",
+   "gw": [
+    40
+   ]
+  },
+  {
+   "nazwa": "Watykan",
+   "gw": []
+  },
+  {
+   "nazwa": "Iran",
+   "gw": [
+    630
+   ]
+  },
+  {
+   "nazwa": "Irak",
+   "gw": [
+    645
+   ]
+  },
+  {
+   "nazwa": "Peru",
+   "gw": [
+    135
+   ]
+  },
+  {
+   "nazwa": "Ekwador",
+   "gw": [
+    130
+   ]
+  },
+  {
+   "nazwa": "Nowa Zelandia",
+   "gw": [
+    920
+   ]
+  },
+  {
+   "nazwa": "Chorwacja",
+   "gw": []
+  },
+  {
+   "nazwa": "Meksyk",
+   "gw": [
+    70
+   ]
+  },
+  {
+   "nazwa": "Brazylia",
+   "gw": [
+    140
+   ]
+  },
+  {
+   "nazwa": "Filipiny",
+   "gw": [
+    840
+   ]
+  },
+  {
+   "nazwa": "Indie",
+   "gw": [
+    750
+   ]
+  },
+  {
+   "nazwa": "Boliwia",
+   "gw": [
+    145
+   ]
+  },
+  {
+   "nazwa": "Argentyna",
+   "gw": [
+    160
+   ]
+  },
+  {
+   "nazwa": "Liban",
+   "gw": [
+    660
+   ]
+  },
+  {
+   "nazwa": "Birma",
+   "gw": [
+    775
+   ]
+  },
+  {
+   "nazwa": "Wietnam",
+   "gw": [
+    815
+   ]
+  }
+ ],
+ "ksztalty": {
+  "sowiecka": [
+   [
+    56.5,
+    23.6
+   ],
+   [
+    54.25,
+    23.55
+   ],
+   [
+    53.95,
+    23.15
+   ],
+   [
+    53.88,
+    22.75
+   ],
+   [
+    53.75,
+    22.5
+   ],
+   [
+    53.6,
+    22.25
+   ],
+   [
+    53.45,
+    21.95
+   ],
+   [
+    53.23,
+    21.88
+   ],
+   [
+    53.05,
+    21.98
+   ],
+   [
+    52.85,
+    22.05
+   ],
+   [
+    52.7,
+    22.06
+   ],
+   [
+    52.66,
+    22.35
+   ],
+   [
+    52.45,
+    22.6
+   ],
+   [
+    52.3,
+    23.05
+   ],
+   [
+    52.15,
+    23.45
+   ],
+   [
+    52.08,
+    23.65
+   ],
+   [
+    51.85,
+    23.62
+   ],
+   [
+    51.55,
+    23.55
+   ],
+   [
+    51.2,
+    23.75
+   ],
+   [
+    50.95,
+    24.05
+   ],
+   [
+    50.6,
+    24.05
+   ],
+   [
+    50.45,
+    24.15
+   ],
+   [
+    50.35,
+    23.75
+   ],
+   [
+    50.25,
+    23.35
+   ],
+   [
+    50.1,
+    23
+   ],
+   [
+    49.95,
+    22.85
+   ],
+   [
+    49.8,
+    22.78
+   ],
+   [
+    49.8,
+    22.45
+   ],
+   [
+    49.81,
+    22.23
+   ],
+   [
+    49.56,
+    22.2
+   ],
+   [
+    49.47,
+    22.33
+   ],
+   [
+    49.3,
+    22.55
+   ],
+   [
+    49.15,
+    22.7
+   ],
+   [
+    49,
+    22.88
+   ],
+   [
+    47.5,
+    22.9
+   ],
+   [
+    47.5,
+    29.5
+   ],
+   [
+    56.5,
+    29.5
+   ]
+  ],
+  "gg": [
+   [
+    52.7,
+    22.06
+   ],
+   [
+    52.66,
+    22.35
+   ],
+   [
+    52.45,
+    22.6
+   ],
+   [
+    52.3,
+    23.05
+   ],
+   [
+    52.15,
+    23.45
+   ],
+   [
+    52.08,
+    23.65
+   ],
+   [
+    51.85,
+    23.62
+   ],
+   [
+    51.55,
+    23.55
+   ],
+   [
+    51.2,
+    23.75
+   ],
+   [
+    50.95,
+    24.05
+   ],
+   [
+    50.6,
+    24.05
+   ],
+   [
+    50.45,
+    24.15
+   ],
+   [
+    50.35,
+    23.75
+   ],
+   [
+    50.25,
+    23.35
+   ],
+   [
+    50.1,
+    23
+   ],
+   [
+    49.95,
+    22.85
+   ],
+   [
+    49.8,
+    22.78
+   ],
+   [
+    49.8,
+    22.45
+   ],
+   [
+    49.81,
+    22.23
+   ],
+   [
+    49.56,
+    22.2
+   ],
+   [
+    49.47,
+    22.33
+   ],
+   [
+    49.3,
+    22.55
+   ],
+   [
+    49.15,
+    22.7
+   ],
+   [
+    49,
+    22.88
+   ],
+   [
+    48.6,
+    22.9
+   ],
+   [
+    48.6,
+    19.65
+   ],
+   [
+    49.4,
+    19.65
+   ],
+   [
+    49.6,
+    19.65
+   ],
+   [
+    49.8,
+    19.62
+   ],
+   [
+    49.95,
+    19.55
+   ],
+   [
+    50.05,
+    19.6
+   ],
+   [
+    50.15,
+    19.75
+   ],
+   [
+    50.3,
+    19.8
+   ],
+   [
+    50.45,
+    19.65
+   ],
+   [
+    50.55,
+    19.5
+   ],
+   [
+    50.7,
+    19.1
+   ],
+   [
+    50.85,
+    19
+   ],
+   [
+    51,
+    19.3
+   ],
+   [
+    51.2,
+    19.55
+   ],
+   [
+    51.45,
+    19.55
+   ],
+   [
+    51.55,
+    19.75
+   ],
+   [
+    51.75,
+    19.85
+   ],
+   [
+    51.95,
+    19.75
+   ],
+   [
+    52.15,
+    19.75
+   ],
+   [
+    52.3,
+    19.95
+   ],
+   [
+    52.35,
+    20.4
+   ],
+   [
+    52.42,
+    20.75
+   ],
+   [
+    52.5,
+    21.1
+   ],
+   [
+    52.6,
+    21.6
+   ],
+   [
+    52.75,
+    21.95
+   ]
+  ],
+  "wilno": [
+   [
+    55.15,
+    25.2
+   ],
+   [
+    55.1,
+    25.75
+   ],
+   [
+    54.75,
+    25.95
+   ],
+   [
+    54.45,
+    25.75
+   ],
+   [
+    54.2,
+    25.2
+   ],
+   [
+    54.1,
+    24.6
+   ],
+   [
+    54.35,
+    24.3
+   ],
+   [
+    54.8,
+    24.5
+   ]
+  ],
+  "gdansk": [
+   [
+    54.47,
+    18.52
+   ],
+   [
+    54.4,
+    18.75
+   ],
+   [
+    54.37,
+    19
+   ],
+   [
+    54.35,
+    19.3
+   ],
+   [
+    54.18,
+    19.25
+   ],
+   [
+    54.08,
+    19.05
+   ],
+   [
+    54.15,
+    18.85
+   ],
+   [
+    54.2,
+    18.55
+   ],
+   [
+    54.33,
+    18.42
+   ],
+   [
+    54.45,
+    18.48
+   ]
+  ],
+  "ziemieCzeskie": [
+   [
+    51.5,
+    11.5
+   ],
+   [
+    51.5,
+    19.2
+   ],
+   [
+    50.2,
+    19.2
+   ],
+   [
+    49.55,
+    18.85
+   ],
+   [
+    49.38,
+    18.35
+   ],
+   [
+    49.15,
+    18.05
+   ],
+   [
+    48.95,
+    17.75
+   ],
+   [
+    48.85,
+    17.2
+   ],
+   [
+    48.62,
+    16.94
+   ],
+   [
+    48.3,
+    16.94
+   ],
+   [
+    48.3,
+    11.5
+   ]
+  ],
+  "protektorat": [
+   [
+    49.45,
+    12.85
+   ],
+   [
+    49.75,
+    13.05
+   ],
+   [
+    50.05,
+    13.3
+   ],
+   [
+    50.3,
+    13.75
+   ],
+   [
+    50.45,
+    14.2
+   ],
+   [
+    50.5,
+    14.7
+   ],
+   [
+    50.6,
+    15.15
+   ],
+   [
+    50.5,
+    15.55
+   ],
+   [
+    50.4,
+    16.05
+   ],
+   [
+    50.15,
+    16.45
+   ],
+   [
+    49.95,
+    16.6
+   ],
+   [
+    49.85,
+    16.95
+   ],
+   [
+    49.68,
+    17.15
+   ],
+   [
+    49.72,
+    17.45
+   ],
+   [
+    49.62,
+    17.8
+   ],
+   [
+    49.75,
+    18.1
+   ],
+   [
+    49.85,
+    18.25
+   ],
+   [
+    49.75,
+    18.42
+   ],
+   [
+    49.55,
+    18.6
+   ],
+   [
+    49.38,
+    18.35
+   ],
+   [
+    49.15,
+    18.05
+   ],
+   [
+    48.95,
+    17.75
+   ],
+   [
+    48.85,
+    17.2
+   ],
+   [
+    48.95,
+    16.85
+   ],
+   [
+    49,
+    16.4
+   ],
+   [
+    49.05,
+    15.9
+   ],
+   [
+    48.98,
+    15.35
+   ],
+   [
+    48.95,
+    14.75
+   ],
+   [
+    48.9,
+    14.45
+   ],
+   [
+    49.05,
+    13.95
+   ],
+   [
+    49.2,
+    13.55
+   ],
+   [
+    49.3,
+    13.2
+   ]
+  ],
+  "zaolzie": [
+   [
+    49.98,
+    18.28
+   ],
+   [
+    49.95,
+    18.6
+   ],
+   [
+    49.85,
+    18.95
+   ],
+   [
+    49.5,
+    18.9
+   ],
+   [
+    49.52,
+    18.6
+   ],
+   [
+    49.68,
+    18.42
+   ],
+   [
+    49.83,
+    18.32
+   ]
+  ],
+  "rus": [
+   [
+    49.6,
+    22.56
+   ],
+   [
+    49.08,
+    22.56
+   ],
+   [
+    48.88,
+    22.38
+   ],
+   [
+    48.62,
+    22.15
+   ],
+   [
+    48.38,
+    22.15
+   ],
+   [
+    47.5,
+    22.15
+   ],
+   [
+    47.5,
+    25.5
+   ],
+   [
+    49.6,
+    25.5
+   ]
+  ],
+  "arbitraz": [
+   [
+    48.08,
+    17.2
+   ],
+   [
+    48.3,
+    17.65
+   ],
+   [
+    48.22,
+    18.05
+   ],
+   [
+    48.3,
+    18.5
+   ],
+   [
+    48.25,
+    18.9
+   ],
+   [
+    48.3,
+    19.3
+   ],
+   [
+    48.45,
+    19.65
+   ],
+   [
+    48.5,
+    20
+   ],
+   [
+    48.72,
+    20.4
+   ],
+   [
+    48.75,
+    20.8
+   ],
+   [
+    48.8,
+    21.25
+   ],
+   [
+    48.72,
+    21.6
+   ],
+   [
+    48.62,
+    21.9
+   ],
+   [
+    48.68,
+    22.25
+   ],
+   [
+    48.55,
+    22.55
+   ],
+   [
+    48.45,
+    22.85
+   ],
+   [
+    48.2,
+    23.1
+   ],
+   [
+    47.3,
+    23.2
+   ],
+   [
+    47.3,
+    17.2
+   ]
+  ],
+  "klajpeda": [
+   [
+    56,
+    20.9
+   ],
+   [
+    55.97,
+    21.45
+   ],
+   [
+    55.65,
+    21.6
+   ],
+   [
+    55.4,
+    22
+   ],
+   [
+    55.05,
+    22
+   ],
+   [
+    55.05,
+    20.9
+   ]
+  ],
+  "hatay": [
+   [
+    36.95,
+    35.75
+   ],
+   [
+    36.95,
+    36.7
+   ],
+   [
+    36.6,
+    36.75
+   ],
+   [
+    36.2,
+    36.7
+   ],
+   [
+    35.8,
+    36.15
+   ],
+   [
+    35.85,
+    35.8
+   ],
+   [
+    36.3,
+    35.75
+   ]
+  ],
+  "mandzukuo": [
+   [
+    54,
+    115
+   ],
+   [
+    54,
+    136
+   ],
+   [
+    42.6,
+    131.2
+   ],
+   [
+    41.5,
+    128.3
+   ],
+   [
+    39.7,
+    124
+   ],
+   [
+    38.6,
+    121
+   ],
+   [
+    39.9,
+    119.7
+   ],
+   [
+    40.2,
+    119
+   ],
+   [
+    40.4,
+    118.3
+   ],
+   [
+    40.45,
+    117.5
+   ],
+   [
+    40.5,
+    117.2
+   ],
+   [
+    41,
+    116.3
+   ],
+   [
+    42.3,
+    116.1
+   ],
+   [
+    43.3,
+    116.6
+   ],
+   [
+    44.8,
+    117.3
+   ],
+   [
+    46.5,
+    116.4
+   ],
+   [
+    47.8,
+    115.6
+   ]
+  ],
+  "mengjiang": [
+   [
+    40.5,
+    117.2
+   ],
+   [
+    41,
+    116.3
+   ],
+   [
+    42.3,
+    116.1
+   ],
+   [
+    43.3,
+    116.6
+   ],
+   [
+    44.8,
+    117.3
+   ],
+   [
+    46.5,
+    116.4
+   ],
+   [
+    47.8,
+    115.6
+   ],
+   [
+    47,
+    109
+   ],
+   [
+    46,
+    109.5
+   ],
+   [
+    42.6,
+    109.6
+   ],
+   [
+    40.6,
+    109.7
+   ],
+   [
+    40.25,
+    110.2
+   ],
+   [
+    39.9,
+    111
+   ],
+   [
+    39.3,
+    112.3
+   ],
+   [
+    39.4,
+    113.8
+   ],
+   [
+    39.9,
+    115
+   ],
+   [
+    40.2,
+    115.5
+   ],
+   [
+    40.4,
+    116.3
+   ]
+  ],
+  "chinyPolnoc": [
+   [
+    40.45,
+    117.5
+   ],
+   [
+    40.4,
+    118.3
+   ],
+   [
+    40.2,
+    119
+   ],
+   [
+    39.9,
+    119.7
+   ],
+   [
+    38.5,
+    120.3
+   ],
+   [
+    37.9,
+    123
+   ],
+   [
+    34.5,
+    121.5
+   ],
+   [
+    32,
+    122.5
+   ],
+   [
+    30.8,
+    122.4
+   ],
+   [
+    30.25,
+    121
+   ],
+   [
+    30.1,
+    120.3
+   ],
+   [
+    30.5,
+    119.6
+   ],
+   [
+    30.6,
+    118.3
+   ],
+   [
+    30.3,
+    117
+   ],
+   [
+    29.4,
+    116.9
+   ],
+   [
+    28.45,
+    116.2
+   ],
+   [
+    28.6,
+    115.2
+   ],
+   [
+    28.9,
+    114.8
+   ],
+   [
+    29.3,
+    113.3
+   ],
+   [
+    29.4,
+    112.9
+   ],
+   [
+    30.6,
+    112.8
+   ],
+   [
+    31.2,
+    112.5
+   ],
+   [
+    31.8,
+    113.3
+   ],
+   [
+    32.2,
+    113.9
+   ],
+   [
+    32.5,
+    114.6
+   ],
+   [
+    33,
+    115.2
+   ],
+   [
+    34,
+    115.4
+   ],
+   [
+    34.55,
+    114.6
+   ],
+   [
+    34.85,
+    113.95
+   ],
+   [
+    35.15,
+    113
+   ],
+   [
+    35.2,
+    112.4
+   ],
+   [
+    35,
+    111
+   ],
+   [
+    35.6,
+    110.6
+   ],
+   [
+    36.1,
+    111
+   ],
+   [
+    36.5,
+    111.3
+   ],
+   [
+    37.5,
+    111.6
+   ],
+   [
+    38.6,
+    112.4
+   ],
+   [
+    39.3,
+    112.3
+   ],
+   [
+    39.4,
+    113.8
+   ],
+   [
+    39.9,
+    115
+   ],
+   [
+    40.2,
+    115.5
+   ],
+   [
+    40.4,
+    116.3
+   ],
+   [
+    40.5,
+    117.2
+   ]
+  ],
+  "kanton": [
+   [
+    23.8,
+    112.8
+   ],
+   [
+    23.9,
+    113.9
+   ],
+   [
+    23.1,
+    114.5
+   ],
+   [
+    22.6,
+    114
+   ],
+   [
+    22.4,
+    113.4
+   ],
+   [
+    22.9,
+    112.8
+   ]
+  ],
+  "hajnan": [
+   [
+    20.3,
+    108.5
+   ],
+   [
+    20.3,
+    111.2
+   ],
+   [
+    18,
+    111.2
+   ],
+   [
+    18,
+    108.5
+   ]
+  ],
+  "guangxi": [
+   [
+    23,
+    108
+   ],
+   [
+    23,
+    108.75
+   ],
+   [
+    21.6,
+    109
+   ],
+   [
+    21.45,
+    108.3
+   ],
+   [
+    22.2,
+    107.9
+   ]
+  ],
+  "kwantung": [
+   [
+    39.45,
+    121
+   ],
+   [
+    39.45,
+    122.3
+   ],
+   [
+    38.6,
+    122.3
+   ],
+   [
+    38.6,
+    121
+   ]
+  ],
+  "hongkong": [
+   [
+    22.57,
+    113.82
+   ],
+   [
+    22.57,
+    114.45
+   ],
+   [
+    22.15,
+    114.45
+   ],
+   [
+    22.15,
+    113.82
+   ]
+  ],
+  "makau": [
+   [
+    22.23,
+    113.5
+   ],
+   [
+    22.23,
+    113.62
+   ],
+   [
+    22.1,
+    113.62
+   ],
+   [
+    22.1,
+    113.5
+   ]
+  ],
+  "kuangczouwan": [
+   [
+    21.45,
+    110.1
+   ],
+   [
+    21.45,
+    110.7
+   ],
+   [
+    20.9,
+    110.7
+   ],
+   [
+    20.9,
+    110.1
+   ]
+  ],
+  "goa": [
+   [
+    15.85,
+    73.6
+   ],
+   [
+    15.85,
+    74.35
+   ],
+   [
+    14.88,
+    74.35
+   ],
+   [
+    14.88,
+    73.6
+   ]
+  ],
+  "kuwejt": [
+   [
+    30.1,
+    46.55
+   ],
+   [
+    30.05,
+    47.95
+   ],
+   [
+    29.75,
+    48.5
+   ],
+   [
+    28.5,
+    48.5
+   ],
+   [
+    28.5,
+    46.55
+   ]
+  ],
+  "dodekanez": [
+   [
+    37.6,
+    26.2
+   ],
+   [
+    37.6,
+    28.35
+   ],
+   [
+    35.3,
+    28.35
+   ],
+   [
+    35.3,
+    26.2
+   ]
+  ],
+  "kanalPanamski": [
+   [
+    9.42,
+    -79.98
+   ],
+   [
+    9.38,
+    -79.78
+   ],
+   [
+    9.05,
+    -79.48
+   ],
+   [
+    8.88,
+    -79.52
+   ],
+   [
+    8.92,
+    -79.62
+   ],
+   [
+    9.25,
+    -79.92
+   ]
+  ],
+  "hanko": [
+   [
+    59.98,
+    22.75
+   ],
+   [
+    59.98,
+    23.35
+   ],
+   [
+    59.75,
+    23.35
+   ],
+   [
+    59.75,
+    22.75
+   ]
+  ],
+  "alzacjaMozela": [
+   [
+    49.6,
+    5.95
+   ],
+   [
+    49.6,
+    8.4
+   ],
+   [
+    47.4,
+    8.4
+   ],
+   [
+    47.4,
+    7
+   ],
+   [
+    47.55,
+    6.95
+   ],
+   [
+    47.75,
+    6.85
+   ],
+   [
+    48,
+    6.95
+   ],
+   [
+    48.3,
+    7.05
+   ],
+   [
+    48.5,
+    7.12
+   ],
+   [
+    48.55,
+    6.95
+   ],
+   [
+    48.62,
+    6.75
+   ],
+   [
+    48.75,
+    6.55
+   ],
+   [
+    48.85,
+    6.3
+   ],
+   [
+    49.05,
+    6
+   ],
+   [
+    49.25,
+    5.95
+   ],
+   [
+    49.47,
+    5.95
+   ]
+  ],
+  "nordPdc": [
+   [
+    51.3,
+    1.4
+   ],
+   [
+    51.3,
+    3
+   ],
+   [
+    51,
+    4.4
+   ],
+   [
+    49.95,
+    4.4
+   ],
+   [
+    49.98,
+    4
+   ],
+   [
+    50.05,
+    3.5
+   ],
+   [
+    50.05,
+    3.1
+   ],
+   [
+    50.08,
+    2.7
+   ],
+   [
+    50.18,
+    2.3
+   ],
+   [
+    50.3,
+    1.9
+   ],
+   [
+    50.38,
+    1.55
+   ],
+   [
+    50.4,
+    1.3
+   ]
+  ],
+  "strefaOkupowana": [
+   [
+    52,
+    -6
+   ],
+   [
+    52,
+    9.5
+   ],
+   [
+    47.6,
+    9.5
+   ],
+   [
+    47.4,
+    7.2
+   ],
+   [
+    46.9,
+    6.6
+   ],
+   [
+    46.4,
+    6.1
+   ],
+   [
+    46.2,
+    5.98
+   ],
+   [
+    46.45,
+    5.65
+   ],
+   [
+    46.8,
+    5.5
+   ],
+   [
+    47.05,
+    5.45
+   ],
+   [
+    46.8,
+    4.85
+   ],
+   [
+    46.45,
+    4.12
+   ],
+   [
+    46.56,
+    3.33
+   ],
+   [
+    46.9,
+    2.6
+   ],
+   [
+    47.22,
+    2.07
+   ],
+   [
+    47.15,
+    1.3
+   ],
+   [
+    47.13,
+    0.99
+   ],
+   [
+    46.85,
+    0.75
+   ],
+   [
+    46.5,
+    0.7
+   ],
+   [
+    46.1,
+    0.55
+   ],
+   [
+    45.65,
+    0.25
+   ],
+   [
+    45.2,
+    0.05
+   ],
+   [
+    44.9,
+    -0.15
+   ],
+   [
+    44.5,
+    -0.2
+   ],
+   [
+    44.1,
+    -0.4
+   ],
+   [
+    43.89,
+    -0.45
+   ],
+   [
+    43.5,
+    -0.75
+   ],
+   [
+    43.16,
+    -1.2
+   ],
+   [
+    42.9,
+    -1.3
+   ],
+   [
+    42.9,
+    -6
+   ]
+  ],
+  "strefaWloska": [
+   [
+    43.86,
+    7.4
+   ],
+   [
+    43.86,
+    7.53
+   ],
+   [
+    43.75,
+    7.53
+   ],
+   [
+    43.75,
+    7.4
+   ]
+  ],
+  "eupen": [
+   [
+    50.78,
+    5.93
+   ],
+   [
+    50.78,
+    6.45
+   ],
+   [
+    50.12,
+    6.45
+   ],
+   [
+    50.12,
+    5.93
+   ]
+  ],
+  "siedmiogrod": [
+   [
+    48.4,
+    21
+   ],
+   [
+    48.4,
+    24.9
+   ],
+   [
+    47.62,
+    24.9
+   ],
+   [
+    47.35,
+    25.1
+   ],
+   [
+    47.1,
+    25.45
+   ],
+   [
+    46.85,
+    25.75
+   ],
+   [
+    46.6,
+    26.05
+   ],
+   [
+    46.3,
+    26.15
+   ],
+   [
+    45.95,
+    26.3
+   ],
+   [
+    45.72,
+    26.2
+   ],
+   [
+    45.75,
+    25.9
+   ],
+   [
+    45.82,
+    25.65
+   ],
+   [
+    46,
+    25.35
+   ],
+   [
+    46.18,
+    25.05
+   ],
+   [
+    46.38,
+    24.65
+   ],
+   [
+    46.5,
+    24.25
+   ],
+   [
+    46.62,
+    23.9
+   ],
+   [
+    46.7,
+    23.55
+   ],
+   [
+    46.8,
+    23.2
+   ],
+   [
+    46.88,
+    22.75
+   ],
+   [
+    46.85,
+    22.3
+   ],
+   [
+    46.78,
+    21.9
+   ],
+   [
+    46.7,
+    21
+   ]
+  ],
+  "albaniaGrecka": [
+   [
+    41.08,
+    20.75
+   ],
+   [
+    41,
+    20.48
+   ],
+   [
+    40.8,
+    20.38
+   ],
+   [
+    40.55,
+    20.42
+   ],
+   [
+    40.35,
+    20.32
+   ],
+   [
+    40.26,
+    20.22
+   ],
+   [
+    40.22,
+    20.05
+   ],
+   [
+    40.17,
+    19.88
+   ],
+   [
+    40.13,
+    19.75
+   ],
+   [
+    40.12,
+    19.4
+   ],
+   [
+    39.5,
+    19.4
+   ],
+   [
+    39.5,
+    21.5
+   ],
+   [
+    41.08,
+    21.5
+   ]
+  ],
+  "chinyPolnoc1940": [
+   [
+    40.45,
+    117.5
+   ],
+   [
+    40.4,
+    118.3
+   ],
+   [
+    40.2,
+    119
+   ],
+   [
+    39.9,
+    119.7
+   ],
+   [
+    38.5,
+    120.3
+   ],
+   [
+    37.9,
+    123
+   ],
+   [
+    34.5,
+    121.5
+   ],
+   [
+    32,
+    122.5
+   ],
+   [
+    30.8,
+    122.4
+   ],
+   [
+    30.25,
+    121
+   ],
+   [
+    30.1,
+    120.3
+   ],
+   [
+    30.5,
+    119.6
+   ],
+   [
+    30.6,
+    118.3
+   ],
+   [
+    30.3,
+    117
+   ],
+   [
+    29.4,
+    116.9
+   ],
+   [
+    28.45,
+    116.2
+   ],
+   [
+    28.6,
+    115.2
+   ],
+   [
+    28.9,
+    114.8
+   ],
+   [
+    29.3,
+    113.3
+   ],
+   [
+    29.4,
+    112.9
+   ],
+   [
+    30,
+    112.6
+   ],
+   [
+    30.3,
+    111.6
+   ],
+   [
+    30.55,
+    111.15
+   ],
+   [
+    30.85,
+    111.05
+   ],
+   [
+    31.15,
+    111.5
+   ],
+   [
+    31.35,
+    112.3
+   ],
+   [
+    31.8,
+    113.3
+   ],
+   [
+    32.2,
+    113.9
+   ],
+   [
+    32.5,
+    114.6
+   ],
+   [
+    33,
+    115.2
+   ],
+   [
+    34,
+    115.4
+   ],
+   [
+    34.55,
+    114.6
+   ],
+   [
+    34.85,
+    113.95
+   ],
+   [
+    35.15,
+    113
+   ],
+   [
+    35.2,
+    112.4
+   ],
+   [
+    35,
+    111
+   ],
+   [
+    35.6,
+    110.6
+   ],
+   [
+    36.1,
+    111
+   ],
+   [
+    36.5,
+    111.3
+   ],
+   [
+    37.5,
+    111.6
+   ],
+   [
+    38.6,
+    112.4
+   ],
+   [
+    39.3,
+    112.3
+   ],
+   [
+    39.4,
+    113.8
+   ],
+   [
+    39.9,
+    115
+   ],
+   [
+    40.2,
+    115.5
+   ],
+   [
+    40.4,
+    116.3
+   ],
+   [
+    40.5,
+    117.2
+   ]
+  ],
+  "galicja": [
+   [
+    50.55,
+    22.5
+   ],
+   [
+    50.5,
+    24.05
+   ],
+   [
+    50.3,
+    24.6
+   ],
+   [
+    50.1,
+    25.4
+   ],
+   [
+    49.8,
+    25.8
+   ],
+   [
+    49.65,
+    26.1
+   ],
+   [
+    49.6,
+    26.8
+   ],
+   [
+    47.4,
+    26.8
+   ],
+   [
+    47.4,
+    22.5
+   ]
+  ],
+  "bialystok": [
+   [
+    54.4,
+    23.55
+   ],
+   [
+    54.25,
+    23.55
+   ],
+   [
+    53.95,
+    23.15
+   ],
+   [
+    53.88,
+    22.75
+   ],
+   [
+    53.75,
+    22.5
+   ],
+   [
+    53.6,
+    22.25
+   ],
+   [
+    53.45,
+    21.95
+   ],
+   [
+    53.23,
+    21.88
+   ],
+   [
+    53.05,
+    21.98
+   ],
+   [
+    52.85,
+    22.05
+   ],
+   [
+    52.7,
+    22.06
+   ],
+   [
+    52.66,
+    22.35
+   ],
+   [
+    52.45,
+    22.6
+   ],
+   [
+    52.3,
+    23.05
+   ],
+   [
+    52.35,
+    23.6
+   ],
+   [
+    52.55,
+    24.4
+   ],
+   [
+    52.85,
+    24.85
+   ],
+   [
+    53.2,
+    25.05
+   ],
+   [
+    53.55,
+    24.7
+   ],
+   [
+    53.85,
+    24.35
+   ],
+   [
+    54.1,
+    24
+   ],
+   [
+    54.4,
+    23.9
+   ]
+  ],
+  "front1941": [
+   [
+    59.4,
+    27.9
+   ],
+   [
+    59.7,
+    28.2
+   ],
+   [
+    59.78,
+    29.05
+   ],
+   [
+    59.72,
+    29.5
+   ],
+   [
+    59.87,
+    29.95
+   ],
+   [
+    59.84,
+    30.18
+   ],
+   [
+    59.76,
+    30.35
+   ],
+   [
+    59.73,
+    30.6
+   ],
+   [
+    59.8,
+    30.85
+   ],
+   [
+    59.95,
+    31.02
+   ],
+   [
+    59.96,
+    31.25
+   ],
+   [
+    59.8,
+    31.2
+   ],
+   [
+    59.6,
+    31.5
+   ],
+   [
+    59.45,
+    32.05
+   ],
+   [
+    59.1,
+    31.75
+   ],
+   [
+    58.55,
+    31.35
+   ],
+   [
+    58.3,
+    31.55
+   ],
+   [
+    58,
+    31.55
+   ],
+   [
+    57.75,
+    32.2
+   ],
+   [
+    57.6,
+    32.8
+   ],
+   [
+    57.25,
+    32.95
+   ],
+   [
+    57,
+    32.7
+   ],
+   [
+    56.75,
+    33.8
+   ],
+   [
+    56.55,
+    34.9
+   ],
+   [
+    56.25,
+    35.5
+   ],
+   [
+    56,
+    35.6
+   ],
+   [
+    55.7,
+    35.95
+   ],
+   [
+    55.4,
+    36.5
+   ],
+   [
+    55.1,
+    36.35
+   ],
+   [
+    54.65,
+    36.05
+   ],
+   [
+    54.15,
+    35.7
+   ],
+   [
+    53.8,
+    36
+   ],
+   [
+    53.4,
+    36.4
+   ],
+   [
+    53,
+    36.95
+   ],
+   [
+    52.5,
+    37.4
+   ],
+   [
+    52.05,
+    37.4
+   ],
+   [
+    51.7,
+    37.3
+   ],
+   [
+    51.2,
+    37.1
+   ],
+   [
+    50.6,
+    36.9
+   ],
+   [
+    50.25,
+    37
+   ],
+   [
+    49.85,
+    36.85
+   ],
+   [
+    49.45,
+    37
+   ],
+   [
+    49.1,
+    37.55
+   ],
+   [
+    48.85,
+    37.75
+   ],
+   [
+    48.6,
+    38.15
+   ],
+   [
+    48.35,
+    38.6
+   ],
+   [
+    48.1,
+    38.95
+   ],
+   [
+    47.6,
+    39
+   ],
+   [
+    47.22,
+    39.15
+   ],
+   [
+    47,
+    39
+   ],
+   [
+    46.3,
+    37.5
+   ],
+   [
+    45.5,
+    36.6
+   ],
+   [
+    44,
+    36
+   ],
+   [
+    44,
+    29.5
+   ],
+   [
+    45.2,
+    28
+   ],
+   [
+    48,
+    22
+   ],
+   [
+    54.5,
+    19.5
+   ],
+   [
+    56,
+    20.5
+   ],
+   [
+    59.2,
+    22.5
+   ]
+  ],
+  "sewastopol1941": [
+   [
+    44.8,
+    33.4
+   ],
+   [
+    44.8,
+    33.7
+   ],
+   [
+    44.62,
+    33.9
+   ],
+   [
+    44.45,
+    33.8
+   ],
+   [
+    44.45,
+    33.4
+   ]
+  ],
+  "kercz1941": [
+   [
+    45.6,
+    35.25
+   ],
+   [
+    45.6,
+    36.8
+   ],
+   [
+    44.9,
+    36.8
+   ],
+   [
+    44.9,
+    35.25
+   ]
+  ],
+  "naddniestrze": [
+   [
+    48.5,
+    27.4
+   ],
+   [
+    48.72,
+    28.5
+   ],
+   [
+    48.68,
+    29.24
+   ],
+   [
+    48.33,
+    29.87
+   ],
+   [
+    48.04,
+    30.85
+   ],
+   [
+    47.57,
+    31.33
+   ],
+   [
+    46.97,
+    32
+   ],
+   [
+    46.6,
+    31.95
+   ],
+   [
+    46,
+    31
+   ],
+   [
+    46,
+    29
+   ],
+   [
+    48,
+    27
+   ]
+  ],
+  "wschodniaKarelia": [
+   [
+    60.45,
+    32.6
+   ],
+   [
+    60.55,
+    33.4
+   ],
+   [
+    60.8,
+    33.7
+   ],
+   [
+    60.9,
+    34.3
+   ],
+   [
+    61,
+    35.4
+   ],
+   [
+    61.3,
+    35.7
+   ],
+   [
+    62.2,
+    35.7
+   ],
+   [
+    62.85,
+    34.9
+   ],
+   [
+    63.05,
+    34.45
+   ],
+   [
+    63.3,
+    33.8
+   ],
+   [
+    63.55,
+    33.2
+   ],
+   [
+    63.85,
+    32.7
+   ],
+   [
+    64.3,
+    31.9
+   ],
+   [
+    65,
+    31.1
+   ],
+   [
+    65.8,
+    30.9
+   ],
+   [
+    66.7,
+    30.4
+   ],
+   [
+    66.7,
+    28
+   ],
+   [
+    61.2,
+    28
+   ]
+  ],
+  "jugNiemcy": [
+   [
+    46.9,
+    13.5
+   ],
+   [
+    46.9,
+    16
+   ],
+   [
+    46.68,
+    15.99
+   ],
+   [
+    46.55,
+    16.2
+   ],
+   [
+    46.42,
+    16.25
+   ],
+   [
+    46.35,
+    16.1
+   ],
+   [
+    46.15,
+    15.75
+   ],
+   [
+    45.87,
+    15.72
+   ],
+   [
+    45.85,
+    15.3
+   ],
+   [
+    46,
+    14.95
+   ],
+   [
+    46.12,
+    14.6
+   ],
+   [
+    46.2,
+    14.1
+   ],
+   [
+    46.4,
+    13.5
+   ]
+  ],
+  "jugWegry": [
+   [
+    46.95,
+    15.95
+   ],
+   [
+    46.95,
+    16.7
+   ],
+   [
+    46.6,
+    16.7
+   ],
+   [
+    46.3,
+    16.95
+   ],
+   [
+    46.22,
+    16.6
+   ],
+   [
+    46.3,
+    16.35
+   ],
+   [
+    46.42,
+    16.25
+   ],
+   [
+    46.55,
+    16.2
+   ],
+   [
+    46.68,
+    15.99
+   ]
+  ],
+  "baczka": [
+   [
+    46.25,
+    18.2
+   ],
+   [
+    46.25,
+    20.2
+   ],
+   [
+    45.85,
+    20.12
+   ],
+   [
+    45.5,
+    20.15
+   ],
+   [
+    45.15,
+    20.32
+   ],
+   [
+    45.25,
+    19.9
+   ],
+   [
+    45.25,
+    19.3
+   ],
+   [
+    45.55,
+    18.95
+   ],
+   [
+    45.62,
+    18.6
+   ],
+   [
+    45.75,
+    18.2
+   ]
+  ],
+  "lublana": [
+   [
+    46.2,
+    14.1
+   ],
+   [
+    46.12,
+    14.6
+   ],
+   [
+    46,
+    14.95
+   ],
+   [
+    45.85,
+    15.3
+   ],
+   [
+    45.87,
+    15.72
+   ],
+   [
+    45.7,
+    15.7
+   ],
+   [
+    45.45,
+    15.3
+   ],
+   [
+    45.45,
+    14.6
+   ],
+   [
+    45.55,
+    14.1
+   ],
+   [
+    45.9,
+    13.8
+   ]
+  ],
+  "dalmFiume": [
+   [
+    45.4,
+    14.4
+   ],
+   [
+    45.4,
+    14.9
+   ],
+   [
+    45.05,
+    14.9
+   ],
+   [
+    44.75,
+    14.8
+   ],
+   [
+    44.75,
+    14.35
+   ],
+   [
+    45.1,
+    14.3
+   ]
+  ],
+  "dalmPolnoc": [
+   [
+    44.2,
+    15.1
+   ],
+   [
+    44.05,
+    15.55
+   ],
+   [
+    43.85,
+    15.95
+   ],
+   [
+    43.65,
+    16.2
+   ],
+   [
+    43.55,
+    16.55
+   ],
+   [
+    43.48,
+    16.4
+   ],
+   [
+    43.6,
+    16
+   ],
+   [
+    43.75,
+    15.7
+   ],
+   [
+    43.95,
+    15.3
+   ],
+   [
+    44.1,
+    14.95
+   ]
+  ],
+  "dalmVis": [
+   [
+    43.1,
+    16
+   ],
+   [
+    43.1,
+    16.3
+   ],
+   [
+    42.98,
+    16.3
+   ],
+   [
+    42.98,
+    16
+   ]
+  ],
+  "dalmKorcula": [
+   [
+    43,
+    16.6
+   ],
+   [
+    43,
+    17.2
+   ],
+   [
+    42.88,
+    17.2
+   ],
+   [
+    42.88,
+    16.6
+   ]
+  ],
+  "kotor": [
+   [
+    42.55,
+    18.45
+   ],
+   [
+    42.55,
+    18.85
+   ],
+   [
+    42.33,
+    18.85
+   ],
+   [
+    42.38,
+    18.45
+   ]
+  ],
+  "czarnogora": [
+   [
+    43.4,
+    18.6
+   ],
+   [
+    43.55,
+    19.6
+   ],
+   [
+    43.2,
+    19.9
+   ],
+   [
+    42.95,
+    20.3
+   ],
+   [
+    42.75,
+    20.05
+   ],
+   [
+    42.55,
+    19.85
+   ],
+   [
+    42.25,
+    19.5
+   ],
+   [
+    41.85,
+    19.35
+   ],
+   [
+    42.1,
+    19
+   ],
+   [
+    42.33,
+    18.85
+   ],
+   [
+    42.55,
+    18.85
+   ],
+   [
+    42.7,
+    18.5
+   ]
+  ],
+  "kosowo": [
+   [
+    42.75,
+    20.05
+   ],
+   [
+    42.95,
+    20.3
+   ],
+   [
+    42.85,
+    20.8
+   ],
+   [
+    42.75,
+    21.25
+   ],
+   [
+    42.45,
+    21.45
+   ],
+   [
+    42.1,
+    21.25
+   ],
+   [
+    41.95,
+    21.12
+   ],
+   [
+    41.6,
+    21.07
+   ],
+   [
+    41.35,
+    20.82
+   ],
+   [
+    41.1,
+    20.7
+   ],
+   [
+    41.1,
+    20.3
+   ],
+   [
+    42.55,
+    19.85
+   ]
+  ],
+  "jugBulgaria": [
+   [
+    43.3,
+    22.4
+   ],
+   [
+    43.05,
+    22
+   ],
+   [
+    42.75,
+    21.75
+   ],
+   [
+    42.75,
+    21.25
+   ],
+   [
+    42.45,
+    21.45
+   ],
+   [
+    42.1,
+    21.25
+   ],
+   [
+    41.95,
+    21.12
+   ],
+   [
+    41.6,
+    21.07
+   ],
+   [
+    41.35,
+    20.82
+   ],
+   [
+    41,
+    20.75
+   ],
+   [
+    40.85,
+    20.95
+   ],
+   [
+    40.85,
+    23.3
+   ],
+   [
+    43.3,
+    23.3
+   ]
+  ],
+  "serbia": [
+   [
+    46.25,
+    20.2
+   ],
+   [
+    46.2,
+    21.5
+   ],
+   [
+    45.5,
+    22.5
+   ],
+   [
+    44.6,
+    22.8
+   ],
+   [
+    44.2,
+    22.7
+   ],
+   [
+    43.3,
+    22.4
+   ],
+   [
+    43.05,
+    22
+   ],
+   [
+    42.75,
+    21.75
+   ],
+   [
+    42.75,
+    21.25
+   ],
+   [
+    42.85,
+    20.8
+   ],
+   [
+    42.95,
+    20.3
+   ],
+   [
+    43.2,
+    19.9
+   ],
+   [
+    43.55,
+    19.6
+   ],
+   [
+    43.9,
+    19.35
+   ],
+   [
+    44.45,
+    19.15
+   ],
+   [
+    44.8,
+    19.35
+   ],
+   [
+    44.85,
+    20.35
+   ],
+   [
+    45.15,
+    20.32
+   ],
+   [
+    45.5,
+    20.15
+   ],
+   [
+    45.85,
+    20.12
+   ]
+  ],
+  "grecjaNiemMacedonia": [
+   [
+    41.5,
+    22.3
+   ],
+   [
+    41.5,
+    23.6
+   ],
+   [
+    41.2,
+    23.55
+   ],
+   [
+    40.95,
+    23.6
+   ],
+   [
+    40.78,
+    23.85
+   ],
+   [
+    40,
+    24.4
+   ],
+   [
+    39.9,
+    23
+   ],
+   [
+    40.3,
+    22.55
+   ],
+   [
+    40.65,
+    22.3
+   ]
+  ],
+  "grecjaEwros": [
+   [
+    42,
+    25.9
+   ],
+   [
+    41.6,
+    25.9
+   ],
+   [
+    41.15,
+    25.95
+   ],
+   [
+    40.75,
+    26.05
+   ],
+   [
+    40.6,
+    26.1
+   ],
+   [
+    40.6,
+    26.8
+   ],
+   [
+    42,
+    26.8
+   ]
+  ],
+  "grecjaBulgarska": [
+   [
+    42,
+    23.55
+   ],
+   [
+    41.2,
+    23.55
+   ],
+   [
+    40.95,
+    23.6
+   ],
+   [
+    40.78,
+    23.85
+   ],
+   [
+    40.4,
+    24.4
+   ],
+   [
+    40.35,
+    24.9
+   ],
+   [
+    40.35,
+    25.7
+   ],
+   [
+    40.75,
+    26.05
+   ],
+   [
+    41.15,
+    25.95
+   ],
+   [
+    41.6,
+    25.9
+   ],
+   [
+    42,
+    25.9
+   ]
+  ],
+  "kretaNiem": [
+   [
+    35.75,
+    23.3
+   ],
+   [
+    35.75,
+    25.45
+   ],
+   [
+    34.8,
+    25.45
+   ],
+   [
+    34.8,
+    23.3
+   ]
+  ],
+  "lesbos": [
+   [
+    39.45,
+    25.8
+   ],
+   [
+    39.45,
+    26.7
+   ],
+   [
+    38.95,
+    26.7
+   ],
+   [
+    38.95,
+    25.8
+   ]
+  ],
+  "chios": [
+   [
+    38.65,
+    25.8
+   ],
+   [
+    38.65,
+    26.2
+   ],
+   [
+    38.1,
+    26.2
+   ],
+   [
+    38.1,
+    25.8
+   ]
+  ],
+  "lemnos": [
+   [
+    40.1,
+    25
+   ],
+   [
+    40.1,
+    25.5
+   ],
+   [
+    39.75,
+    25.5
+   ],
+   [
+    39.75,
+    25
+   ]
+  ],
+  "cyrenajka": [
+   [
+    33.1,
+    19.9
+   ],
+   [
+    33.1,
+    25.3
+   ],
+   [
+    28.8,
+    25.3
+   ],
+   [
+    28.8,
+    19.9
+   ]
+  ],
+  "iranRadziecki": [
+   [
+    39.8,
+    44
+   ],
+   [
+    37.9,
+    44.2
+   ],
+   [
+    36.9,
+    45.2
+   ],
+   [
+    36.4,
+    46.5
+   ],
+   [
+    36.1,
+    48.3
+   ],
+   [
+    36,
+    49.8
+   ],
+   [
+    35.95,
+    51
+   ],
+   [
+    35.8,
+    52.5
+   ],
+   [
+    35.5,
+    54.5
+   ],
+   [
+    35.2,
+    56.5
+   ],
+   [
+    34.9,
+    58.5
+   ],
+   [
+    34.5,
+    61
+   ],
+   [
+    37.5,
+    61.5
+   ],
+   [
+    38.5,
+    57
+   ],
+   [
+    39.8,
+    48.5
+   ]
+  ],
+  "iranBrytyjski": [
+   [
+    35.3,
+    45.3
+   ],
+   [
+    34.6,
+    47.5
+   ],
+   [
+    33.8,
+    48.2
+   ],
+   [
+    32.5,
+    49.5
+   ],
+   [
+    30.8,
+    50.6
+   ],
+   [
+    29,
+    51
+   ],
+   [
+    28.5,
+    50.8
+   ],
+   [
+    29.5,
+    48
+   ],
+   [
+    31,
+    47.7
+   ],
+   [
+    32.5,
+    46.8
+   ],
+   [
+    34,
+    45.4
+   ]
+  ],
+  "malajePolnoc": [
+   [
+    7.5,
+    99.5
+   ],
+   [
+    7.5,
+    103
+   ],
+   [
+    4,
+    103.6
+   ],
+   [
+    4.2,
+    101.2
+   ],
+   [
+    4,
+    100.3
+   ],
+   [
+    6,
+    99.4
+   ]
+  ],
+  "sajaburi": [
+   [
+    20.27,
+    100.43
+   ],
+   [
+    19.9,
+    101.13
+   ],
+   [
+    19.88,
+    101.95
+   ],
+   [
+    19.4,
+    101.85
+   ],
+   [
+    18.7,
+    101.55
+   ],
+   [
+    18.2,
+    101.35
+   ],
+   [
+    17.85,
+    101.6
+   ],
+   [
+    17.5,
+    101
+   ],
+   [
+    19,
+    100.3
+   ]
+  ],
+  "czampasak": [
+   [
+    15.35,
+    105.45
+   ],
+   [
+    15.35,
+    105.8
+   ],
+   [
+    14.9,
+    105.85
+   ],
+   [
+    14.3,
+    105.82
+   ],
+   [
+    13.95,
+    105.85
+   ],
+   [
+    13.95,
+    105.2
+   ]
+  ],
+  "battambang": [
+   [
+    14.6,
+    102.3
+   ],
+   [
+    14.4,
+    104.5
+   ],
+   [
+    14.05,
+    104.5
+   ],
+   [
+    13.6,
+    103.8
+   ],
+   [
+    13.3,
+    103.6
+   ],
+   [
+    12.9,
+    104
+   ],
+   [
+    12.3,
+    103.6
+   ],
+   [
+    12,
+    102.6
+   ],
+   [
+    12.6,
+    102.3
+   ]
+  ],
+  "elOro": [
+   [
+    -3,
+    -80.4
+   ],
+   [
+    -3,
+    -79.3
+   ],
+   [
+    -3.95,
+    -79.3
+   ],
+   [
+    -3.95,
+    -80.4
+   ]
+  ],
+  "front1942": [
+   [
+    59.4,
+    27.9
+   ],
+   [
+    59.7,
+    28.2
+   ],
+   [
+    59.78,
+    29.05
+   ],
+   [
+    59.72,
+    29.5
+   ],
+   [
+    59.87,
+    29.95
+   ],
+   [
+    59.84,
+    30.18
+   ],
+   [
+    59.76,
+    30.35
+   ],
+   [
+    59.73,
+    30.6
+   ],
+   [
+    59.8,
+    30.85
+   ],
+   [
+    59.95,
+    31.02
+   ],
+   [
+    59.96,
+    31.25
+   ],
+   [
+    59.8,
+    31.2
+   ],
+   [
+    59.6,
+    31.5
+   ],
+   [
+    59.45,
+    32.05
+   ],
+   [
+    59.1,
+    31.75
+   ],
+   [
+    58.55,
+    31.35
+   ],
+   [
+    58.3,
+    31.55
+   ],
+   [
+    58.1,
+    31.45
+   ],
+   [
+    57.95,
+    31.55
+   ],
+   [
+    57.88,
+    31.9
+   ],
+   [
+    57.92,
+    32.3
+   ],
+   [
+    57.95,
+    32.7
+   ],
+   [
+    57.85,
+    33.1
+   ],
+   [
+    57.65,
+    33.25
+   ],
+   [
+    57.45,
+    33.05
+   ],
+   [
+    57.35,
+    32.6
+   ],
+   [
+    57.45,
+    32.15
+   ],
+   [
+    57.7,
+    31.95
+   ],
+   [
+    57.72,
+    31.6
+   ],
+   [
+    57.6,
+    31.35
+   ],
+   [
+    57.3,
+    31.25
+   ],
+   [
+    57.15,
+    31.3
+   ],
+   [
+    56.95,
+    30.95
+   ],
+   [
+    56.6,
+    30.6
+   ],
+   [
+    56.35,
+    30.3
+   ],
+   [
+    56.1,
+    30.5
+   ],
+   [
+    55.8,
+    30.95
+   ],
+   [
+    55.6,
+    31.4
+   ],
+   [
+    55.5,
+    31.8
+   ],
+   [
+    55.6,
+    32.4
+   ],
+   [
+    55.8,
+    32.75
+   ],
+   [
+    56,
+    32.9
+   ],
+   [
+    56.2,
+    33.05
+   ],
+   [
+    56.4,
+    33.4
+   ],
+   [
+    56.45,
+    33.9
+   ],
+   [
+    56.3,
+    34.35
+   ],
+   [
+    56.1,
+    34.5
+   ],
+   [
+    55.85,
+    34.7
+   ],
+   [
+    55.55,
+    35.25
+   ],
+   [
+    55.2,
+    35.1
+   ],
+   [
+    54.9,
+    34.95
+   ],
+   [
+    54.6,
+    34.6
+   ],
+   [
+    54.4,
+    34.3
+   ],
+   [
+    54.15,
+    34.1
+   ],
+   [
+    53.95,
+    34.4
+   ],
+   [
+    53.85,
+    35
+   ],
+   [
+    53.7,
+    35.6
+   ],
+   [
+    53.6,
+    36.1
+   ],
+   [
+    53.4,
+    36.35
+   ],
+   [
+    53.25,
+    36.75
+   ],
+   [
+    52.95,
+    36.9
+   ],
+   [
+    52.55,
+    37.3
+   ],
+   [
+    52.3,
+    37.45
+   ],
+   [
+    52.1,
+    37.8
+   ],
+   [
+    51.9,
+    38.4
+   ],
+   [
+    51.75,
+    38.95
+   ],
+   [
+    51.65,
+    39.2
+   ],
+   [
+    51.2,
+    39.15
+   ],
+   [
+    50.95,
+    39.4
+   ],
+   [
+    50.5,
+    40.05
+   ],
+   [
+    50.25,
+    40.15
+   ],
+   [
+    50,
+    39.95
+   ],
+   [
+    49.75,
+    39.7
+   ],
+   [
+    49.5,
+    39.9
+   ],
+   [
+    49.45,
+    40.3
+   ],
+   [
+    49.1,
+    40.55
+   ],
+   [
+    48.7,
+    40.8
+   ],
+   [
+    48.45,
+    41.1
+   ],
+   [
+    48.3,
+    41.5
+   ],
+   [
+    48.4,
+    41.85
+   ],
+   [
+    48.25,
+    42.3
+   ],
+   [
+    47.95,
+    42.55
+   ],
+   [
+    47.6,
+    42.6
+   ],
+   [
+    47.35,
+    42.75
+   ],
+   [
+    47.1,
+    42.7
+   ],
+   [
+    46.75,
+    43.1
+   ],
+   [
+    46.35,
+    43.6
+   ],
+   [
+    46,
+    44
+   ],
+   [
+    45.5,
+    44.4
+   ],
+   [
+    45,
+    44.7
+   ],
+   [
+    44.5,
+    44.9
+   ],
+   [
+    44,
+    45.1
+   ],
+   [
+    43.72,
+    45.05
+   ],
+   [
+    43.7,
+    44.75
+   ],
+   [
+    43.6,
+    44.5
+   ],
+   [
+    43.4,
+    44.25
+   ],
+   [
+    43.1,
+    44.3
+   ],
+   [
+    42.85,
+    44.1
+   ],
+   [
+    43,
+    43.5
+   ],
+   [
+    43.2,
+    42.7
+   ],
+   [
+    43.3,
+    42
+   ],
+   [
+    43.4,
+    41.5
+   ],
+   [
+    43.75,
+    40.8
+   ],
+   [
+    44.05,
+    40.2
+   ],
+   [
+    44.3,
+    39.7
+   ],
+   [
+    44.5,
+    39.1
+   ],
+   [
+    44.65,
+    38.4
+   ],
+   [
+    44.72,
+    37.85
+   ],
+   [
+    44.55,
+    37.45
+   ],
+   [
+    44.25,
+    36.6
+   ],
+   [
+    44,
+    35.5
+   ],
+   [
+    44,
+    29.5
+   ],
+   [
+    45.2,
+    28
+   ],
+   [
+    48,
+    22
+   ],
+   [
+    54.5,
+    19.5
+   ],
+   [
+    56,
+    20.5
+   ],
+   [
+    59.2,
+    22.5
+   ]
+  ],
+  "kociolStalingrad1942": [
+   [
+    48.95,
+    43.9
+   ],
+   [
+    48.95,
+    44.35
+   ],
+   [
+    48.85,
+    44.6
+   ],
+   [
+    48.7,
+    44.58
+   ],
+   [
+    48.55,
+    44.55
+   ],
+   [
+    48.45,
+    44.45
+   ],
+   [
+    48.5,
+    44.1
+   ],
+   [
+    48.6,
+    43.75
+   ],
+   [
+    48.75,
+    43.65
+   ]
+  ],
+  "strefaWloska1942": [
+   [
+    46.5,
+    5.95
+   ],
+   [
+    46.5,
+    8
+   ],
+   [
+    43.5,
+    8
+   ],
+   [
+    43,
+    6.5
+   ],
+   [
+    43.05,
+    5.68
+   ],
+   [
+    43.6,
+    5.7
+   ],
+   [
+    44.2,
+    5.5
+   ],
+   [
+    44.3,
+    4.72
+   ],
+   [
+    44.9,
+    4.88
+   ],
+   [
+    45.4,
+    4.85
+   ],
+   [
+    45.7,
+    5.05
+   ],
+   [
+    45.8,
+    5.4
+   ],
+   [
+    46,
+    5.8
+   ],
+   [
+    46.15,
+    5.95
+   ]
+  ],
+  "korsyka": [
+   [
+    43.1,
+    9.2
+   ],
+   [
+    43.1,
+    9.7
+   ],
+   [
+    41.3,
+    9.7
+   ],
+   [
+    41.3,
+    8.4
+   ],
+   [
+    42.4,
+    8.4
+   ]
+  ],
+  "tunezjaOs1942": [
+   [
+    37.6,
+    9.3
+   ],
+   [
+    37.6,
+    11.5
+   ],
+   [
+    32,
+    11.8
+   ],
+   [
+    30,
+    10.2
+   ],
+   [
+    30,
+    9.9
+   ],
+   [
+    33.6,
+    9.8
+   ],
+   [
+    34.4,
+    9.9
+   ],
+   [
+    35,
+    9.95
+   ],
+   [
+    35.6,
+    10
+   ],
+   [
+    36,
+    9.95
+   ],
+   [
+    36.4,
+    9.8
+   ],
+   [
+    36.75,
+    9.7
+   ],
+   [
+    37,
+    9.45
+   ],
+   [
+    37.25,
+    9.25
+   ]
+  ],
+  "cyrenajka1942": [
+   [
+    33.3,
+    16
+   ],
+   [
+    33.3,
+    25.3
+   ],
+   [
+    28.8,
+    25.3
+   ],
+   [
+    28.8,
+    20
+   ],
+   [
+    29.8,
+    17.5
+   ],
+   [
+    30.3,
+    16
+   ]
+  ],
+  "birmaWolna1942": [
+   [
+    28.6,
+    95.8
+   ],
+   [
+    28.6,
+    98.9
+   ],
+   [
+    27.6,
+    98.9
+   ],
+   [
+    26.4,
+    98
+   ],
+   [
+    26.3,
+    96.8
+   ],
+   [
+    26.6,
+    96
+   ],
+   [
+    25.4,
+    95.2
+   ],
+   [
+    24.6,
+    94.6
+   ],
+   [
+    24,
+    94.1
+   ],
+   [
+    23,
+    94
+   ],
+   [
+    21.8,
+    93.8
+   ],
+   [
+    21.8,
+    92.5
+   ],
+   [
+    24.8,
+    93.6
+   ],
+   [
+    27.4,
+    94.8
+   ]
+  ],
+  "kengtung": [
+   [
+    22.2,
+    99
+   ],
+   [
+    22.2,
+    100.3
+   ],
+   [
+    21.5,
+    101.2
+   ],
+   [
+    20.3,
+    100.2
+   ],
+   [
+    20.4,
+    99.3
+   ],
+   [
+    21,
+    98.9
+   ]
+  ],
+  "andamany": [
+   [
+    14,
+    92
+   ],
+   [
+    14,
+    94.2
+   ],
+   [
+    6.5,
+    94.2
+   ],
+   [
+    6.5,
+    92
+   ]
+  ],
+  "merauke": [
+   [
+    -5.5,
+    137.6
+   ],
+   [
+    -5.5,
+    141.1
+   ],
+   [
+    -9.3,
+    141.1
+   ],
+   [
+    -9.3,
+    137.6
+   ]
+  ],
+  "bismarck1942": [
+   [
+    -1.8,
+    146.4
+   ],
+   [
+    -1.8,
+    153.4
+   ],
+   [
+    -6.6,
+    153.4
+   ],
+   [
+    -6.6,
+    148.2
+   ],
+   [
+    -5.3,
+    148.2
+   ],
+   [
+    -2.5,
+    146.4
+   ]
+  ],
+  "bougainville1942": [
+   [
+    -4.9,
+    154.3
+   ],
+   [
+    -4.9,
+    155.7
+   ],
+   [
+    -6.4,
+    156
+   ],
+   [
+    -7,
+    156
+   ],
+   [
+    -7,
+    155.2
+   ],
+   [
+    -6,
+    154.3
+   ]
+  ],
+  "huon1942": [
+   [
+    -3.3,
+    143.3
+   ],
+   [
+    -3.9,
+    144.5
+   ],
+   [
+    -4.8,
+    145.6
+   ],
+   [
+    -5.5,
+    145.95
+   ],
+   [
+    -5.9,
+    146.9
+   ],
+   [
+    -6,
+    147.9
+   ],
+   [
+    -6.4,
+    148.2
+   ],
+   [
+    -7.2,
+    147.4
+   ],
+   [
+    -7.2,
+    146.8
+   ],
+   [
+    -6.6,
+    146.8
+   ],
+   [
+    -5.8,
+    146.3
+   ],
+   [
+    -5.6,
+    145.6
+   ],
+   [
+    -4.6,
+    144.8
+   ],
+   [
+    -3.9,
+    143.6
+   ],
+   [
+    -3.6,
+    143.2
+   ]
+  ],
+  "salomonyJp1942": [
+   [
+    -6.4,
+    155.4
+   ],
+   [
+    -6.4,
+    158.2
+   ],
+   [
+    -7.6,
+    159.9
+   ],
+   [
+    -8.75,
+    159.9
+   ],
+   [
+    -8.9,
+    157.2
+   ],
+   [
+    -7.3,
+    155.4
+   ]
+  ],
+  "front1943": [
+   [
+    59.4,
+    27.9
+   ],
+   [
+    59.7,
+    28.2
+   ],
+   [
+    59.78,
+    29.05
+   ],
+   [
+    59.72,
+    29.5
+   ],
+   [
+    59.87,
+    29.95
+   ],
+   [
+    59.84,
+    30.18
+   ],
+   [
+    59.76,
+    30.35
+   ],
+   [
+    59.73,
+    30.6
+   ],
+   [
+    59.8,
+    30.85
+   ],
+   [
+    59.82,
+    30.95
+   ],
+   [
+    59.83,
+    31.1
+   ],
+   [
+    59.78,
+    31.3
+   ],
+   [
+    59.6,
+    31.5
+   ],
+   [
+    59.45,
+    32.05
+   ],
+   [
+    59.1,
+    31.75
+   ],
+   [
+    58.55,
+    31.35
+   ],
+   [
+    58.3,
+    31.55
+   ],
+   [
+    58.1,
+    31.45
+   ],
+   [
+    57.95,
+    31.6
+   ],
+   [
+    57.6,
+    31.5
+   ],
+   [
+    57.3,
+    31.4
+   ],
+   [
+    57.15,
+    31.35
+   ],
+   [
+    56.9,
+    31
+   ],
+   [
+    56.6,
+    30.7
+   ],
+   [
+    56.42,
+    30.38
+   ],
+   [
+    56.3,
+    30.28
+   ],
+   [
+    56.15,
+    30.15
+   ],
+   [
+    56.18,
+    29.8
+   ],
+   [
+    56.3,
+    29.5
+   ],
+   [
+    56.2,
+    29.2
+   ],
+   [
+    56,
+    28.95
+   ],
+   [
+    55.8,
+    29.15
+   ],
+   [
+    55.6,
+    29.6
+   ],
+   [
+    55.42,
+    29.95
+   ],
+   [
+    55.3,
+    30.1
+   ],
+   [
+    55.25,
+    30.4
+   ],
+   [
+    55.1,
+    30.6
+   ],
+   [
+    54.85,
+    30.85
+   ],
+   [
+    54.6,
+    30.95
+   ],
+   [
+    54.42,
+    31.15
+   ],
+   [
+    54.1,
+    31.2
+   ],
+   [
+    53.8,
+    31.05
+   ],
+   [
+    53.5,
+    30.9
+   ],
+   [
+    53.2,
+    30.5
+   ],
+   [
+    53,
+    30.18
+   ],
+   [
+    52.8,
+    30.15
+   ],
+   [
+    52.55,
+    29.95
+   ],
+   [
+    52.3,
+    29.7
+   ],
+   [
+    52.1,
+    29.5
+   ],
+   [
+    51.95,
+    29.45
+   ],
+   [
+    51.75,
+    29
+   ],
+   [
+    51.5,
+    28.6
+   ],
+   [
+    51.3,
+    28.5
+   ],
+   [
+    51,
+    28.35
+   ],
+   [
+    50.75,
+    28.2
+   ],
+   [
+    50.45,
+    28.35
+   ],
+   [
+    50.25,
+    28.5
+   ],
+   [
+    50.05,
+    28.45
+   ],
+   [
+    49.92,
+    28.62
+   ],
+   [
+    49.7,
+    28.7
+   ],
+   [
+    49.55,
+    29
+   ],
+   [
+    49.5,
+    29.4
+   ],
+   [
+    49.6,
+    29.8
+   ],
+   [
+    49.85,
+    30.05
+   ],
+   [
+    49.95,
+    30.5
+   ],
+   [
+    49.97,
+    30.9
+   ],
+   [
+    49.95,
+    31.15
+   ],
+   [
+    49.75,
+    31.48
+   ],
+   [
+    49.55,
+    31.85
+   ],
+   [
+    49.48,
+    32
+   ],
+   [
+    49.35,
+    31.95
+   ],
+   [
+    49.15,
+    32.15
+   ],
+   [
+    48.9,
+    32.3
+   ],
+   [
+    48.62,
+    32.4
+   ],
+   [
+    48.4,
+    32.55
+   ],
+   [
+    48.2,
+    32.85
+   ],
+   [
+    48,
+    33.3
+   ],
+   [
+    47.9,
+    33.7
+   ],
+   [
+    47.75,
+    34.1
+   ],
+   [
+    47.6,
+    34.6
+   ],
+   [
+    47.45,
+    34.95
+   ],
+   [
+    47.2,
+    34.75
+   ],
+   [
+    47,
+    34.3
+   ],
+   [
+    46.95,
+    33.9
+   ],
+   [
+    46.8,
+    33.45
+   ],
+   [
+    46.65,
+    32.65
+   ],
+   [
+    46.5,
+    32.2
+   ],
+   [
+    46.45,
+    31.5
+   ],
+   [
+    45.95,
+    32.5
+   ],
+   [
+    46.05,
+    33.4
+   ],
+   [
+    46.17,
+    33.6
+   ],
+   [
+    46.15,
+    33.85
+   ],
+   [
+    46,
+    34.1
+   ],
+   [
+    45.88,
+    34.35
+   ],
+   [
+    45.88,
+    34.65
+   ],
+   [
+    45.95,
+    34.95
+   ],
+   [
+    45.7,
+    35.3
+   ],
+   [
+    45.5,
+    35.9
+   ],
+   [
+    45.47,
+    36.3
+   ],
+   [
+    45.38,
+    36.42
+   ],
+   [
+    45.35,
+    36.5
+   ],
+   [
+    45.3,
+    36.55
+   ],
+   [
+    45.1,
+    36.6
+   ],
+   [
+    44,
+    35.5
+   ],
+   [
+    44,
+    29.5
+   ],
+   [
+    45.2,
+    28
+   ],
+   [
+    48,
+    22
+   ],
+   [
+    54.5,
+    19.5
+   ],
+   [
+    56,
+    20.5
+   ],
+   [
+    59.2,
+    22.5
+   ]
+  ],
+  "wlochyNiem1943": [
+   [
+    42.37,
+    14.43
+   ],
+   [
+    42.25,
+    14.32
+   ],
+   [
+    42.1,
+    14.3
+   ],
+   [
+    41.95,
+    14.2
+   ],
+   [
+    41.8,
+    14.1
+   ],
+   [
+    41.65,
+    14
+   ],
+   [
+    41.5,
+    13.95
+   ],
+   [
+    41.35,
+    13.85
+   ],
+   [
+    41.22,
+    13.75
+   ],
+   [
+    41,
+    13.2
+   ],
+   [
+    41.5,
+    11.6
+   ],
+   [
+    42.45,
+    10.05
+   ],
+   [
+    43.1,
+    9.7
+   ],
+   [
+    43.5,
+    9.3
+   ],
+   [
+    44,
+    7.5
+   ],
+   [
+    44,
+    6
+   ],
+   [
+    48,
+    6
+   ],
+   [
+    48,
+    15
+   ],
+   [
+    44.5,
+    16
+   ],
+   [
+    42.5,
+    17.2
+   ]
+  ],
+  "ozav1943": [
+   [
+    47.2,
+    10.3
+   ],
+   [
+    47.2,
+    12.75
+   ],
+   [
+    46.45,
+    12.55
+   ],
+   [
+    46.2,
+    12.45
+   ],
+   [
+    46.05,
+    12.35
+   ],
+   [
+    45.95,
+    12
+   ],
+   [
+    45.95,
+    11.7
+   ],
+   [
+    45.85,
+    11.4
+   ],
+   [
+    45.75,
+    11.1
+   ],
+   [
+    45.7,
+    10.85
+   ],
+   [
+    45.85,
+    10.75
+   ],
+   [
+    45.95,
+    10.5
+   ],
+   [
+    46.25,
+    10.45
+   ],
+   [
+    46.55,
+    10.45
+   ],
+   [
+    46.85,
+    10.3
+   ]
+  ],
+  "ozak1943": [
+   [
+    47.2,
+    12.75
+   ],
+   [
+    47.2,
+    14.2
+   ],
+   [
+    46.2,
+    14.9
+   ],
+   [
+    45.6,
+    14.95
+   ],
+   [
+    44.4,
+    14.95
+   ],
+   [
+    44.4,
+    13.9
+   ],
+   [
+    45,
+    12.9
+   ],
+   [
+    45.6,
+    13.05
+   ],
+   [
+    45.75,
+    12.85
+   ],
+   [
+    45.9,
+    12.55
+   ],
+   [
+    46.05,
+    12.35
+   ],
+   [
+    46.2,
+    12.45
+   ],
+   [
+    46.45,
+    12.55
+   ]
+  ],
+  "sardynia": [
+   [
+    41.4,
+    7.9
+   ],
+   [
+    41.4,
+    9.9
+   ],
+   [
+    38.7,
+    9.9
+   ],
+   [
+    38.7,
+    7.9
+   ]
+  ],
+  "krolestwoPoludnia1943": [
+   [
+    41.6,
+    16
+   ],
+   [
+    41.3,
+    16.05
+   ],
+   [
+    41.1,
+    15.9
+   ],
+   [
+    40.95,
+    16.05
+   ],
+   [
+    40.85,
+    16.35
+   ],
+   [
+    40.78,
+    16.5
+   ],
+   [
+    40.65,
+    16.68
+   ],
+   [
+    40.42,
+    16.86
+   ],
+   [
+    40.2,
+    16.9
+   ],
+   [
+    39.6,
+    18
+   ],
+   [
+    39.7,
+    18.7
+   ],
+   [
+    40.8,
+    18.7
+   ],
+   [
+    41.6,
+    17
+   ]
+  ],
+  "fezzan": [
+   [
+    31,
+    9
+   ],
+   [
+    31,
+    11
+   ],
+   [
+    29.6,
+    13
+   ],
+   [
+    28.6,
+    16.5
+   ],
+   [
+    23,
+    19.5
+   ],
+   [
+    19,
+    19.5
+   ],
+   [
+    19,
+    9
+   ]
+  ],
+  "malajeTajskie1943": [
+   [
+    7.5,
+    99
+   ],
+   [
+    7.5,
+    103.8
+   ],
+   [
+    3.5,
+    103.8
+   ],
+   [
+    3.5,
+    99
+   ]
+  ],
+  "bismarck1943": [
+   [
+    -1.8,
+    146.4
+   ],
+   [
+    -1.8,
+    153.4
+   ],
+   [
+    -6.6,
+    153.4
+   ],
+   [
+    -6.6,
+    149.2
+   ],
+   [
+    -6.08,
+    149.2
+   ],
+   [
+    -6.08,
+    148.95
+   ],
+   [
+    -6.6,
+    148.95
+   ],
+   [
+    -6.6,
+    148.2
+   ],
+   [
+    -5.58,
+    148.2
+   ],
+   [
+    -5.58,
+    148.65
+   ],
+   [
+    -5.2,
+    148.65
+   ],
+   [
+    -5.2,
+    148.2
+   ],
+   [
+    -2.5,
+    146.4
+   ]
+  ],
+  "bougainville1943": [
+   [
+    -4.9,
+    154.3
+   ],
+   [
+    -4.9,
+    155.7
+   ],
+   [
+    -6.4,
+    156
+   ],
+   [
+    -7,
+    156
+   ],
+   [
+    -7,
+    155.2
+   ],
+   [
+    -6.38,
+    155.2
+   ],
+   [
+    -6.38,
+    155.3
+   ],
+   [
+    -6.1,
+    155.3
+   ],
+   [
+    -6.1,
+    154.85
+   ],
+   [
+    -6,
+    154.3
+   ]
+  ],
+  "huon1943": [
+   [
+    -3.3,
+    143.3
+   ],
+   [
+    -3.9,
+    144.5
+   ],
+   [
+    -4.8,
+    145.6
+   ],
+   [
+    -5.5,
+    145.95
+   ],
+   [
+    -5.9,
+    146.9
+   ],
+   [
+    -6.05,
+    147.45
+   ],
+   [
+    -6.12,
+    147.8
+   ],
+   [
+    -6.35,
+    147.6
+   ],
+   [
+    -6.05,
+    146.9
+   ],
+   [
+    -5.85,
+    146.25
+   ],
+   [
+    -5.65,
+    145.85
+   ],
+   [
+    -5.5,
+    145.55
+   ],
+   [
+    -4.6,
+    144.8
+   ],
+   [
+    -3.9,
+    143.6
+   ],
+   [
+    -3.6,
+    143.2
+   ]
+  ],
+  "salomonyJp1943": [
+   [
+    -6.4,
+    155.65
+   ],
+   [
+    -6.4,
+    157.9
+   ],
+   [
+    -7.5,
+    157.9
+   ],
+   [
+    -7.5,
+    156.5
+   ],
+   [
+    -7.25,
+    155.65
+   ]
+  ],
+  "wyzwolone1944": [
+   [
+    57,
+    20.8
+   ],
+   [
+    55.07,
+    22.55
+   ],
+   [
+    54.9,
+    22.5
+   ],
+   [
+    54.75,
+    22.45
+   ],
+   [
+    54.62,
+    22.35
+   ],
+   [
+    54.47,
+    22.3
+   ],
+   [
+    54.34,
+    22.4
+   ],
+   [
+    54.3,
+    22.55
+   ],
+   [
+    54.15,
+    22.62
+   ],
+   [
+    54,
+    22.68
+   ],
+   [
+    53.9,
+    22.7
+   ],
+   [
+    53.8,
+    22.55
+   ],
+   [
+    53.65,
+    22.42
+   ],
+   [
+    53.5,
+    22.05
+   ],
+   [
+    53.4,
+    21.95
+   ],
+   [
+    53.23,
+    21.88
+   ],
+   [
+    53.08,
+    21.6
+   ],
+   [
+    52.95,
+    21.45
+   ],
+   [
+    52.93,
+    21.28
+   ],
+   [
+    52.85,
+    21.25
+   ],
+   [
+    52.8,
+    21.3
+   ],
+   [
+    52.7,
+    21.12
+   ],
+   [
+    52.65,
+    20.95
+   ],
+   [
+    52.6,
+    20.8
+   ],
+   [
+    52.5,
+    20.75
+   ],
+   [
+    52.45,
+    20.85
+   ],
+   [
+    52.4,
+    20.95
+   ],
+   [
+    52.33,
+    21
+   ],
+   [
+    52.25,
+    21.045
+   ],
+   [
+    52.15,
+    21.08
+   ],
+   [
+    52,
+    21.12
+   ],
+   [
+    51.85,
+    21.2
+   ],
+   [
+    51.78,
+    21.12
+   ],
+   [
+    51.7,
+    21.05
+   ],
+   [
+    51.62,
+    21.15
+   ],
+   [
+    51.58,
+    21.45
+   ],
+   [
+    51.5,
+    21.75
+   ],
+   [
+    51.4,
+    21.8
+   ],
+   [
+    51.3,
+    21.85
+   ],
+   [
+    51.1,
+    21.85
+   ],
+   [
+    50.9,
+    21.85
+   ],
+   [
+    50.85,
+    21.75
+   ],
+   [
+    50.85,
+    21.5
+   ],
+   [
+    50.78,
+    21.25
+   ],
+   [
+    50.67,
+    21.05
+   ],
+   [
+    50.55,
+    20.85
+   ],
+   [
+    50.45,
+    20.75
+   ],
+   [
+    50.35,
+    20.85
+   ],
+   [
+    50.28,
+    21.05
+   ],
+   [
+    50.3,
+    21.2
+   ],
+   [
+    50.2,
+    21.3
+   ],
+   [
+    50.05,
+    21.35
+   ],
+   [
+    49.9,
+    21.42
+   ],
+   [
+    49.75,
+    21.52
+   ],
+   [
+    49.7,
+    21.65
+   ],
+   [
+    49.55,
+    21.68
+   ],
+   [
+    49.42,
+    21.7
+   ],
+   [
+    49.3,
+    21.6
+   ],
+   [
+    49.15,
+    21.62
+   ],
+   [
+    49,
+    21.7
+   ],
+   [
+    48.85,
+    21.75
+   ],
+   [
+    48.7,
+    21.65
+   ],
+   [
+    48.55,
+    21.55
+   ],
+   [
+    48.45,
+    21.2
+   ],
+   [
+    48.4,
+    20.7
+   ],
+   [
+    48.35,
+    20.3
+   ],
+   [
+    48.25,
+    19.9
+   ],
+   [
+    48.15,
+    19.5
+   ],
+   [
+    48.08,
+    19
+   ],
+   [
+    47.85,
+    18.85
+   ],
+   [
+    47.79,
+    18.74
+   ],
+   [
+    47.6,
+    18.6
+   ],
+   [
+    47.45,
+    18.5
+   ],
+   [
+    47.3,
+    18.4
+   ],
+   [
+    47.15,
+    18.3
+   ],
+   [
+    47,
+    18.05
+   ],
+   [
+    46.85,
+    17.8
+   ],
+   [
+    46.73,
+    17.3
+   ],
+   [
+    46.6,
+    17.25
+   ],
+   [
+    46.35,
+    17.25
+   ],
+   [
+    46.1,
+    17.3
+   ],
+   [
+    45.96,
+    17.45
+   ],
+   [
+    45.85,
+    17.8
+   ],
+   [
+    45.77,
+    18.15
+   ],
+   [
+    45.65,
+    18.5
+   ],
+   [
+    45.56,
+    18.93
+   ],
+   [
+    44.5,
+    19.5
+   ],
+   [
+    43.5,
+    30
+   ],
+   [
+    57,
+    30
+   ]
+  ],
+  "kresy1944": [
+   [
+    54.37,
+    22.79
+   ],
+   [
+    54.33,
+    23.05
+   ],
+   [
+    54.2,
+    23.35
+   ],
+   [
+    54.05,
+    23.5
+   ],
+   [
+    53.93,
+    23.52
+   ],
+   [
+    53.75,
+    23.6
+   ],
+   [
+    53.5,
+    23.67
+   ],
+   [
+    53.3,
+    23.85
+   ],
+   [
+    53.13,
+    23.93
+   ],
+   [
+    52.95,
+    23.95
+   ],
+   [
+    52.75,
+    23.92
+   ],
+   [
+    52.6,
+    23.65
+   ],
+   [
+    52.45,
+    23.35
+   ],
+   [
+    52.3,
+    23.15
+   ],
+   [
+    52.1,
+    23.62
+   ],
+   [
+    51.85,
+    23.62
+   ],
+   [
+    51.55,
+    23.55
+   ],
+   [
+    51.25,
+    23.67
+   ],
+   [
+    51.1,
+    23.88
+   ],
+   [
+    50.85,
+    24.1
+   ],
+   [
+    50.55,
+    24.08
+   ],
+   [
+    50.4,
+    24.05
+   ],
+   [
+    50.3,
+    23.75
+   ],
+   [
+    50.2,
+    23.35
+   ],
+   [
+    50.05,
+    23.1
+   ],
+   [
+    49.85,
+    22.95
+   ],
+   [
+    49.6,
+    22.75
+   ],
+   [
+    49.4,
+    22.55
+   ],
+   [
+    49.08,
+    22.57
+   ],
+   [
+    48.5,
+    22.6
+   ],
+   [
+    47.5,
+    22.6
+   ],
+   [
+    47.5,
+    29.5
+   ],
+   [
+    57,
+    29.5
+   ],
+   [
+    57,
+    23
+   ]
+  ],
+  "kurlandia1944": [
+   [
+    57.8,
+    20.4
+   ],
+   [
+    57.8,
+    22.95
+   ],
+   [
+    57.03,
+    23.3
+   ],
+   [
+    56.85,
+    23.2
+   ],
+   [
+    56.7,
+    23.1
+   ],
+   [
+    56.6,
+    22.85
+   ],
+   [
+    56.5,
+    22.55
+   ],
+   [
+    56.45,
+    22.2
+   ],
+   [
+    56.42,
+    21.85
+   ],
+   [
+    56.4,
+    21.5
+   ],
+   [
+    56.3,
+    21.2
+   ],
+   [
+    56.2,
+    21.03
+   ],
+   [
+    56.2,
+    20.4
+   ]
+  ],
+  "jugWolna1944": [
+   [
+    46.5,
+    17.6
+   ],
+   [
+    46.5,
+    23.2
+   ],
+   [
+    40.7,
+    23.2
+   ],
+   [
+    40.7,
+    20.3
+   ],
+   [
+    41.85,
+    19.25
+   ],
+   [
+    42.3,
+    18.45
+   ],
+   [
+    42.55,
+    17.95
+   ],
+   [
+    42.7,
+    16.7
+   ],
+   [
+    42.95,
+    15.9
+   ],
+   [
+    43.6,
+    15.6
+   ],
+   [
+    44,
+    14.9
+   ],
+   [
+    44.3,
+    15.15
+   ],
+   [
+    44.32,
+    15.45
+   ],
+   [
+    44.15,
+    15.85
+   ],
+   [
+    44.05,
+    16.15
+   ],
+   [
+    43.95,
+    16.45
+   ],
+   [
+    43.8,
+    16.75
+   ],
+   [
+    43.6,
+    17
+   ],
+   [
+    43.45,
+    17.25
+   ],
+   [
+    43.25,
+    17.55
+   ],
+   [
+    43.1,
+    17.7
+   ],
+   [
+    42.95,
+    17.95
+   ],
+   [
+    42.85,
+    18.25
+   ],
+   [
+    42.95,
+    18.5
+   ],
+   [
+    43.25,
+    18.85
+   ],
+   [
+    43.5,
+    19.2
+   ],
+   [
+    43.8,
+    19.35
+   ],
+   [
+    44,
+    19.5
+   ],
+   [
+    44.25,
+    19.35
+   ],
+   [
+    44.4,
+    19.15
+   ],
+   [
+    44.6,
+    19.2
+   ],
+   [
+    44.85,
+    19.35
+   ],
+   [
+    44.95,
+    19.25
+   ],
+   [
+    45.1,
+    19.22
+   ],
+   [
+    45.25,
+    19.3
+   ],
+   [
+    45.3,
+    19.1
+   ],
+   [
+    45.37,
+    19
+   ],
+   [
+    45.53,
+    19.05
+   ],
+   [
+    45.56,
+    18.95
+   ],
+   [
+    45.58,
+    18.7
+   ],
+   [
+    45.65,
+    18.45
+   ],
+   [
+    45.75,
+    18.2
+   ],
+   [
+    45.8,
+    17.9
+   ]
+  ],
+  "memel1944": [
+   [
+    55.85,
+    21
+   ],
+   [
+    55.85,
+    21.3
+   ],
+   [
+    55.62,
+    21.32
+   ],
+   [
+    55.58,
+    21.15
+   ],
+   [
+    55.6,
+    21
+   ]
+  ],
+  "aachen1944": [
+   [
+    51,
+    5.9
+   ],
+   [
+    51,
+    6.25
+   ],
+   [
+    50.9,
+    6.3
+   ],
+   [
+    50.82,
+    6.42
+   ],
+   [
+    50.7,
+    6.38
+   ],
+   [
+    50.62,
+    6.3
+   ],
+   [
+    50.5,
+    6.22
+   ],
+   [
+    50.5,
+    5.9
+   ]
+  ],
+  "budapeszt1944": [
+   [
+    47.6,
+    18.9
+   ],
+   [
+    47.6,
+    19.2
+   ],
+   [
+    47.42,
+    19.25
+   ],
+   [
+    47.38,
+    19
+   ],
+   [
+    47.45,
+    18.88
+   ]
+  ],
+  "kretaZach1944": [
+   [
+    35.75,
+    23.45
+   ],
+   [
+    35.75,
+    24.2
+   ],
+   [
+    35.15,
+    24.2
+   ],
+   [
+    35.15,
+    23.45
+   ]
+  ],
+  "wlochyNiem1944": [
+   [
+    43.95,
+    9.95
+   ],
+   [
+    43.98,
+    10.15
+   ],
+   [
+    44.05,
+    10.4
+   ],
+   [
+    44.12,
+    10.55
+   ],
+   [
+    44.18,
+    10.75
+   ],
+   [
+    44.2,
+    10.95
+   ],
+   [
+    44.25,
+    11.15
+   ],
+   [
+    44.27,
+    11.35
+   ],
+   [
+    44.26,
+    11.55
+   ],
+   [
+    44.28,
+    11.75
+   ],
+   [
+    44.32,
+    11.88
+   ],
+   [
+    44.4,
+    11.97
+   ],
+   [
+    44.5,
+    12.05
+   ],
+   [
+    44.57,
+    12.15
+   ],
+   [
+    44.62,
+    12.35
+   ],
+   [
+    45.3,
+    13.2
+   ],
+   [
+    45.6,
+    14
+   ],
+   [
+    48,
+    15
+   ],
+   [
+    48,
+    6
+   ],
+   [
+    43.5,
+    6
+   ],
+   [
+    43.5,
+    9.3
+   ]
+  ],
+  "krolestwo1944": [
+   [
+    40.62,
+    14.2
+   ],
+   [
+    40.78,
+    14.6
+   ],
+   [
+    40.95,
+    15.3
+   ],
+   [
+    41.15,
+    15.75
+   ],
+   [
+    41.38,
+    16.25
+   ],
+   [
+    41.6,
+    17.3
+   ],
+   [
+    40,
+    19
+   ],
+   [
+    36.3,
+    16
+   ],
+   [
+    36.3,
+    12
+   ],
+   [
+    38.4,
+    12
+   ],
+   [
+    39.5,
+    14.5
+   ]
+  ],
+  "colmar1944": [
+   [
+    48.35,
+    7.65
+   ],
+   [
+    48.2,
+    7.35
+   ],
+   [
+    48.12,
+    7.15
+   ],
+   [
+    47.95,
+    7.05
+   ],
+   [
+    47.8,
+    7.05
+   ],
+   [
+    47.78,
+    7.3
+   ],
+   [
+    47.75,
+    7.5
+   ],
+   [
+    47.8,
+    7.6
+   ],
+   [
+    48.35,
+    7.75
+   ]
+  ],
+  "alzacjaPln1944": [
+   [
+    49.25,
+    6.75
+   ],
+   [
+    49.25,
+    7.65
+   ],
+   [
+    49,
+    7.65
+   ],
+   [
+    48.98,
+    7.3
+   ],
+   [
+    49.05,
+    6.95
+   ],
+   [
+    49.1,
+    6.75
+   ]
+  ],
+  "lorient1944": [
+   [
+    47.85,
+    -3.6
+   ],
+   [
+    47.85,
+    -3.15
+   ],
+   [
+    47.6,
+    -3.15
+   ],
+   [
+    47.6,
+    -3.6
+   ]
+  ],
+  "stNazaire1944": [
+   [
+    47.45,
+    -2.6
+   ],
+   [
+    47.45,
+    -1.95
+   ],
+   [
+    47.15,
+    -1.95
+   ],
+   [
+    47.1,
+    -2.25
+   ],
+   [
+    47.2,
+    -2.6
+   ]
+  ],
+  "laRochelle1944": [
+   [
+    46.3,
+    -1.6
+   ],
+   [
+    46.3,
+    -1
+   ],
+   [
+    46.05,
+    -1
+   ],
+   [
+    46.05,
+    -1.6
+   ]
+  ],
+  "royan1944": [
+   [
+    46,
+    -1.45
+   ],
+   [
+    45.9,
+    -0.95
+   ],
+   [
+    45.6,
+    -0.8
+   ],
+   [
+    45.4,
+    -1.05
+   ],
+   [
+    45.4,
+    -1.25
+   ]
+  ],
+  "dunkierka1944": [
+   [
+    51.1,
+    2.1
+   ],
+   [
+    51.1,
+    2.6
+   ],
+   [
+    50.9,
+    2.6
+   ],
+   [
+    50.9,
+    2.1
+   ]
+  ],
+  "ardeny1944": [
+   [
+    50.45,
+    6.4
+   ],
+   [
+    50.4,
+    6.2
+   ],
+   [
+    50.38,
+    6
+   ],
+   [
+    50.36,
+    5.88
+   ],
+   [
+    50.3,
+    5.75
+   ],
+   [
+    50.27,
+    5.55
+   ],
+   [
+    50.2,
+    5.35
+   ],
+   [
+    50.15,
+    5.2
+   ],
+   [
+    50.05,
+    5.25
+   ],
+   [
+    50,
+    5.45
+   ],
+   [
+    50.04,
+    5.62
+   ],
+   [
+    50.06,
+    5.72
+   ],
+   [
+    50.03,
+    5.8
+   ],
+   [
+    49.98,
+    5.8
+   ],
+   [
+    49.93,
+    5.78
+   ],
+   [
+    49.88,
+    5.85
+   ],
+   [
+    49.85,
+    6
+   ],
+   [
+    49.85,
+    6.12
+   ],
+   [
+    49.8,
+    6.3
+   ],
+   [
+    49.78,
+    6.45
+   ],
+   [
+    50,
+    6.5
+   ],
+   [
+    50.45,
+    6.5
+   ]
+  ],
+  "holandiaNiem1944": [
+   [
+    51.65,
+    3
+   ],
+   [
+    51.66,
+    3.7
+   ],
+   [
+    51.62,
+    4.05
+   ],
+   [
+    51.65,
+    4.3
+   ],
+   [
+    51.68,
+    4.6
+   ],
+   [
+    51.72,
+    4.95
+   ],
+   [
+    51.75,
+    5.3
+   ],
+   [
+    51.82,
+    5.55
+   ],
+   [
+    51.88,
+    5.62
+   ],
+   [
+    51.96,
+    5.65
+   ],
+   [
+    51.97,
+    5.9
+   ],
+   [
+    51.9,
+    6.05
+   ],
+   [
+    51.85,
+    6.1
+   ],
+   [
+    51.75,
+    6
+   ],
+   [
+    51.7,
+    5.97
+   ],
+   [
+    51.55,
+    6.05
+   ],
+   [
+    51.37,
+    6.15
+   ],
+   [
+    51.25,
+    6.05
+   ],
+   [
+    51.19,
+    5.98
+   ],
+   [
+    51.1,
+    6
+   ],
+   [
+    51.1,
+    7.5
+   ],
+   [
+    53.8,
+    7.5
+   ],
+   [
+    53.8,
+    3
+   ]
+  ],
+  "finnmarkWsch1944": [
+   [
+    71.2,
+    28
+   ],
+   [
+    71.2,
+    31.5
+   ],
+   [
+    68.9,
+    31.5
+   ],
+   [
+    68.9,
+    28
+   ]
+  ],
+  "laponiaNiem1944": [
+   [
+    69.1,
+    20.5
+   ],
+   [
+    69.1,
+    23
+   ],
+   [
+    68.4,
+    23
+   ],
+   [
+    68.4,
+    20.5
+   ]
+  ],
+  "petsamo1944": [
+   [
+    70,
+    28.9
+   ],
+   [
+    70,
+    32
+   ],
+   [
+    69.05,
+    32
+   ],
+   [
+    68.95,
+    30.5
+   ],
+   [
+    69.05,
+    28.9
+   ]
+  ],
+  "porkkala1944": [
+   [
+    60.2,
+    24.1
+   ],
+   [
+    60.2,
+    24.6
+   ],
+   [
+    59.95,
+    24.6
+   ],
+   [
+    59.95,
+    24.1
+   ]
+  ],
+  "birmaWolna1944": [
+   [
+    28.6,
+    95.8
+   ],
+   [
+    28.6,
+    98.9
+   ],
+   [
+    27.6,
+    98.9
+   ],
+   [
+    26.4,
+    98
+   ],
+   [
+    25.2,
+    98
+   ],
+   [
+    24.6,
+    97.65
+   ],
+   [
+    24.15,
+    97.3
+   ],
+   [
+    24.05,
+    96.6
+   ],
+   [
+    23.95,
+    96.1
+   ],
+   [
+    23.5,
+    95.4
+   ],
+   [
+    23.15,
+    94.6
+   ],
+   [
+    22.5,
+    94.15
+   ],
+   [
+    21.8,
+    93.8
+   ],
+   [
+    21,
+    93
+   ],
+   [
+    20.6,
+    92.7
+   ],
+   [
+    20.6,
+    92.2
+   ],
+   [
+    21.8,
+    92.3
+   ],
+   [
+    24.8,
+    93.6
+   ],
+   [
+    27.4,
+    94.8
+   ]
+  ],
+  "leyteSamar1944": [
+   [
+    12.65,
+    124.2
+   ],
+   [
+    12.65,
+    125.95
+   ],
+   [
+    10.6,
+    125.95
+   ],
+   [
+    9.95,
+    125.3
+   ],
+   [
+    10.1,
+    124.85
+   ],
+   [
+    10.35,
+    124.3
+   ]
+  ],
+  "mindoro1944": [
+   [
+    12.6,
+    120.85
+   ],
+   [
+    12.6,
+    121.35
+   ],
+   [
+    12.15,
+    121.35
+   ],
+   [
+    12.15,
+    120.85
+   ]
+  ],
+  "wewak1944": [
+   [
+    -3,
+    142.75
+   ],
+   [
+    -3,
+    144.6
+   ],
+   [
+    -4.3,
+    144.6
+   ],
+   [
+    -4.3,
+    142.75
+   ]
+  ],
+  "rabaul1944": [
+   [
+    -2.2,
+    150
+   ],
+   [
+    -2.2,
+    153.5
+   ],
+   [
+    -5.1,
+    153.5
+   ],
+   [
+    -5.3,
+    152.5
+   ],
+   [
+    -5.3,
+    151.6
+   ],
+   [
+    -4.7,
+    151.6
+   ],
+   [
+    -4.1,
+    150.9
+   ]
+  ],
+  "hollandia1944": [
+   [
+    -1.7,
+    138.7
+   ],
+   [
+    -1.7,
+    141.05
+   ],
+   [
+    -3,
+    141.05
+   ],
+   [
+    -3,
+    138.7
+   ]
+  ],
+  "biak1944": [
+   [
+    -0.6,
+    134.7
+   ],
+   [
+    -0.6,
+    136.4
+   ],
+   [
+    -1.4,
+    136.4
+   ],
+   [
+    -1.4,
+    134.7
+   ]
+  ],
+  "sansapor1944": [
+   [
+    -0.25,
+    131.85
+   ],
+   [
+    -0.25,
+    132.55
+   ],
+   [
+    -0.6,
+    132.55
+   ],
+   [
+    -0.6,
+    131.85
+   ]
+  ],
+  "morotai1944": [
+   [
+    2.7,
+    128.1
+   ],
+   [
+    2.7,
+    128.75
+   ],
+   [
+    1.95,
+    128.75
+   ],
+   [
+    1.95,
+    128.1
+   ]
+  ],
+  "ichigoHenan1944": [
+   [
+    35,
+    111
+   ],
+   [
+    35.05,
+    113
+   ],
+   [
+    34.9,
+    114.2
+   ],
+   [
+    33.5,
+    114.5
+   ],
+   [
+    32.1,
+    114.3
+   ],
+   [
+    32.1,
+    113.6
+   ],
+   [
+    33.8,
+    112.7
+   ],
+   [
+    34.3,
+    111
+   ]
+  ],
+  "ichigoPoludnie1944": [
+   [
+    29.5,
+    112.4
+   ],
+   [
+    29.5,
+    113.8
+   ],
+   [
+    28,
+    113.6
+   ],
+   [
+    27,
+    113.3
+   ],
+   [
+    26,
+    112.4
+   ],
+   [
+    25.3,
+    111.1
+   ],
+   [
+    24.6,
+    110.1
+   ],
+   [
+    23.5,
+    109.35
+   ],
+   [
+    22.6,
+    108.9
+   ],
+   [
+    22.2,
+    108
+   ],
+   [
+    22.6,
+    107.5
+   ],
+   [
+    23.6,
+    108.3
+   ],
+   [
+    24.6,
+    108.8
+   ],
+   [
+    25.5,
+    109.8
+   ],
+   [
+    26.4,
+    110.9
+   ],
+   [
+    27.3,
+    111.9
+   ],
+   [
+    28.4,
+    112.2
+   ]
+  ]
+ },
+ "zestawy": [
+  {
+   "id": "kampania-wrzesniowa",
+   "nazwa": "Kampania Wrześniowa",
+   "obiekty": [
+    {
+     "id": "armia-3",
+     "rok": 1939,
+     "nazwa": "Niemiecka 3. Armia"
+    },
+    {
+     "id": "mlawa",
+     "rok": 1939,
+     "nazwa": "Bitwa pod Mławą"
+    },
+    {
+     "id": "guderian",
+     "rok": 1939,
+     "nazwa": "XIX Korpus Pancerny Guderiana"
+    },
+    {
+     "id": "armia-4",
+     "rok": 1939,
+     "nazwa": "Niemiecka 4. Armia"
+    },
+    {
+     "id": "napasc-niemiec",
+     "rok": 1939,
+     "nazwa": "Napaść Niemiec na Polskę – początek II wojny światowej"
+    },
+    {
+     "id": "obszar-gdansk",
+     "rok": 1939,
+     "nazwa": "Wolne Miasto Gdańsk – aneksja"
+    },
+    {
+     "id": "obszar-wcielone",
+     "rok": 1939,
+     "nazwa": "Ziemie polskie wcielone do III Rzeszy"
+    },
+    {
+     "id": "poczta-gdansk",
+     "rok": 1939,
+     "nazwa": "Obrona Poczty Polskiej w Gdańsku"
+    },
+    {
+     "id": "westerplatte",
+     "rok": 1939,
+     "nazwa": "Obrona Westerplatte"
+    },
+    {
+     "id": "bzura-ruch",
+     "rok": 1939,
+     "nazwa": "Polskie kontruderzenie nad Bzurą"
+    },
+    {
+     "id": "kampinos",
+     "rok": 1939,
+     "nazwa": "Przebicie do Warszawy przez Puszczę Kampinoską"
+    },
+    {
+     "id": "armia-8",
+     "rok": 1939,
+     "nazwa": "Niemiecka 8. Armia"
+    },
+    {
+     "id": "armia-10",
+     "rok": 1939,
+     "nazwa": "Niemiecka 10. Armia"
+    },
+    {
+     "id": "wielun",
+     "rok": 1939,
+     "nazwa": "Bombardowanie Wielunia"
+    },
+    {
+     "id": "mokra",
+     "rok": 1939,
+     "nazwa": "Bitwa pod Mokrą"
+    },
+    {
+     "id": "gliwice",
+     "rok": 1939,
+     "nazwa": "Prowokacja gliwicka"
+    },
+    {
+     "id": "opaski",
+     "rok": 1939,
+     "nazwa": "Nakaz noszenia opasek z gwiazdą Dawida w Generalnym Gubernatorstwie"
+    },
+    {
+     "id": "armia-14",
+     "rok": 1939,
+     "nazwa": "Niemiecka 14. Armia"
+    },
+    {
+     "id": "front-ukr-lwow",
+     "rok": 1939,
+     "nazwa": "Front Ukraiński – kierunek Lwów"
+    },
+    {
+     "id": "lwow",
+     "rok": 1939,
+     "nazwa": "Obrona Lwowa"
+    },
+    {
+     "id": "tomaszow",
+     "rok": 1939,
+     "nazwa": "Bitwa pod Tomaszowem Lubelskim"
+    },
+    {
+     "id": "obszar-zajete-zsrr",
+     "rok": 1939,
+     "nazwa": "„Wybory” do Zgromadzeń Ludowych i wcielenie wschodnich ziem polskich do ZSRR"
+    },
+    {
+     "id": "obszar-gg",
+     "rok": 1939,
+     "nazwa": "Generalne Gubernatorstwo"
+    },
+    {
+     "id": "front-ukr-luck",
+     "rok": 1939,
+     "nazwa": "Front Ukraiński – kierunek Łuck"
+    },
+    {
+     "id": "agresja-zsrr",
+     "rok": 1939,
+     "nazwa": "Agresja ZSRR na Polskę"
+    },
+    {
+     "id": "front-bial-brzesc",
+     "rok": 1939,
+     "nazwa": "Front Białoruski – kierunek Brześć"
+    },
+    {
+     "id": "front-bial-grodno",
+     "rok": 1939,
+     "nazwa": "Front Białoruski – kierunek Grodno"
+    },
+    {
+     "id": "front-bial-wilno",
+     "rok": 1939,
+     "nazwa": "Front Białoruski – kierunek Wilno"
+    },
+    {
+     "id": "brzesc",
+     "rok": 1939,
+     "nazwa": "Wspólna niemiecko-radziecka uroczystość w Brześciu"
+    },
+    {
+     "id": "brzesc-twierdza",
+     "rok": 1939,
+     "nazwa": "Obrona twierdzy brzeskiej"
+    },
+    {
+     "id": "wizna",
+     "rok": 1939,
+     "nazwa": "Obrona Wizny"
+    },
+    {
+     "id": "kock",
+     "rok": 1939,
+     "nazwa": "Bitwa pod Kockiem"
+    },
+    {
+     "id": "bzura",
+     "rok": 1939,
+     "nazwa": "Bitwa nad Bzurą"
+    },
+    {
+     "id": "wawer",
+     "rok": 1939,
+     "nazwa": "Zbrodnia w Wawrze"
+    },
+    {
+     "id": "beck-sejm",
+     "rok": 1939,
+     "nazwa": "Przemówienie Józefa Becka w Sejmie"
+    },
+    {
+     "id": "warszawa",
+     "rok": 1939,
+     "nazwa": "Obrona Warszawy"
+    },
+    {
+     "id": "szp",
+     "rok": 1939,
+     "nazwa": "Powstanie Służby Zwycięstwu Polski"
+    },
+    {
+     "id": "zadania-marzec",
+     "rok": 1939,
+     "nazwa": "Odrzucenie żądań niemieckich i mobilizacja alarmowa w Polsce"
+    },
+    {
+     "id": "mobilizacja",
+     "rok": 1939,
+     "nazwa": "Powszechna mobilizacja w Polsce"
+    },
+    {
+     "id": "kuty",
+     "rok": 1939,
+     "nazwa": "Ewakuacja władz Rzeczypospolitej do Rumunii"
+    }
+   ]
+  },
+  {
+   "id": "operacja-barbarossa",
+   "nazwa": "Operacja Barbarossa",
+   "obiekty": [
+    {
+     "id": "barbarossa-brzesc-1941",
+     "rok": 1941,
+     "nazwa": "Atak Niemiec na ZSRR (operacja „Barbarossa”)"
+    },
+    {
+     "id": "guderian-smolensk-1941",
+     "rok": 1941,
+     "nazwa": "2 Grupa Pancerna Guderiana – z Brześcia na Smoleńsk"
+    },
+    {
+     "id": "hoth-1941",
+     "rok": 1941,
+     "nazwa": "3 Grupa Pancerna Hotha – przez Wilno na Smoleńsk"
+    },
+    {
+     "id": "tajfun-moskwa-1941",
+     "rok": 1941,
+     "nazwa": "Operacja „Tajfun” – przez Wiaźmę na Moskwę"
+    },
+    {
+     "id": "zsrr-okupowane-1941",
+     "rok": 1941,
+     "nazwa": "Ziemie ZSRR pod okupacją niemiecką"
+    },
+    {
+     "id": "bialystok-minsk-1941",
+     "rok": 1941,
+     "nazwa": "Kocioł pod Białymstokiem i Mińskiem"
+    },
+    {
+     "id": "nkwd-berezwecz-1941",
+     "rok": 1941,
+     "nazwa": "Masakry więźniów w więzieniach NKWD na Kresach – Berezwecz"
+    },
+    {
+     "id": "rumbula-1941",
+     "rok": 1941,
+     "nazwa": "Masakra w Rumbuli"
+    },
+    {
+     "id": "gaa-polnoc-1941",
+     "rok": 1941,
+     "nazwa": "Grupa Armii „Północ” – na Leningrad"
+    },
+    {
+     "id": "blokada-leningradu-1941",
+     "rok": 1941,
+     "nazwa": "Początek blokady Leningradu"
+    },
+    {
+     "id": "tichwin-1941",
+     "rok": 1941,
+     "nazwa": "Bitwy pod Tichwinem"
+    },
+    {
+     "id": "tichwin-kontra-1941",
+     "rok": 1941,
+     "nazwa": "Radzieckie odbicie Tichwina"
+    },
+    {
+     "id": "tichwin-niemcy-1941",
+     "rok": 1941,
+     "nazwa": "Niemieckie natarcie na Tichwin"
+    },
+    {
+     "id": "droga-zycia-1941",
+     "rok": 1941,
+     "nazwa": "„Droga Życia” przez jezioro Ładoga"
+    },
+    {
+     "id": "wyborg-1941",
+     "rok": 1941,
+     "nazwa": "Odbicie Wyborga przez Finów"
+    },
+    {
+     "id": "fin-przesmyk-1941",
+     "rok": 1941,
+     "nazwa": "Natarcie fińskie na Przesmyku Karelskim"
+    },
+    {
+     "id": "fi41-odzyskane",
+     "rok": 1941,
+     "nazwa": "Ziemie odzyskane przez Finlandię"
+    },
+    {
+     "id": "karelia-wschodnia-1941",
+     "rok": 1941,
+     "nazwa": "Karelia Wschodnia pod okupacją fińską"
+    },
+    {
+     "id": "fin-swir-1941",
+     "rok": 1941,
+     "nazwa": "Armia Karelska – nad Świr"
+    },
+    {
+     "id": "fin-pietrozawodsk-1941",
+     "rok": 1941,
+     "nazwa": "Armia Karelska – na Pietrozawodsk i Miedwieżjegorsk"
+    },
+    {
+     "id": "pietrozawodsk-1941",
+     "rok": 1941,
+     "nazwa": "Zajęcie Pietrozawodska"
+    },
+    {
+     "id": "dervish-ruch-1941",
+     "rok": 1941,
+     "nazwa": "Konwój „Dervish” – z Islandii do Archangielska"
+    },
+    {
+     "id": "finlandia-wojna-1941",
+     "rok": 1941,
+     "nazwa": "Finlandia przystępuje do wojny z ZSRR"
+    },
+    {
+     "id": "hanko-ewakuacja-1941",
+     "rok": 1941,
+     "nazwa": "Ewakuacja radzieckiej bazy na Hanko"
+    },
+    {
+     "id": "deportacja-niemcy-nadwolzanscy-1941",
+     "rok": 1941,
+     "nazwa": "Deportacja Niemców nadwołżańskich"
+    },
+    {
+     "id": "armia11-krym-1941",
+     "rok": 1941,
+     "nazwa": "11 Armia – przez Besarabię nad Dniepr i na Krym"
+    },
+    {
+     "id": "rumuni-odessa-1941",
+     "rok": 1941,
+     "nazwa": "4 Armia rumuńska – oblężenie Odessy"
+    },
+    {
+     "id": "odessa-1941",
+     "rok": 1941,
+     "nazwa": "Obrona Odessy"
+    },
+    {
+     "id": "odessa-masakra-1941",
+     "rok": 1941,
+     "nazwa": "Masakra Żydów w Odessie"
+    },
+    {
+     "id": "sewastopol-1941",
+     "rok": 1941,
+     "nazwa": "Początek oblężenia Sewastopola"
+    },
+    {
+     "id": "naddniestrze-1941",
+     "rok": 1941,
+     "nazwa": "Naddniestrze pod okupacją rumuńską"
+    },
+    {
+     "id": "besarabia-1941",
+     "rok": 1941,
+     "nazwa": "Besarabia i Północna Bukowina – odzyskane przez Rumunię"
+    },
+    {
+     "id": "pl41-galicja",
+     "rok": 1941,
+     "nazwa": "Włączenie Galicji Wschodniej do Generalnego Gubernatorstwa i utworzenie okręgu białostockiego – Dystrykt Galicja"
+    },
+    {
+     "id": "pl41-wschod",
+     "rok": 1941,
+     "nazwa": "Ziemie wschodnie II RP w Komisariatach Rzeszy Ostland i Ukraina"
+    },
+    {
+     "id": "litwa-1941",
+     "rok": 1941,
+     "nazwa": "Litwa pod okupacją niemiecką"
+    },
+    {
+     "id": "lotwa-1941",
+     "rok": 1941,
+     "nazwa": "Łotwa pod okupacją niemiecką"
+    },
+    {
+     "id": "ix-fort-1941",
+     "rok": 1941,
+     "nazwa": "Masakra w IX forcie w Kownie"
+    },
+    {
+     "id": "estonia-1941",
+     "rok": 1941,
+     "nazwa": "Estonia pod okupacją niemiecką"
+    },
+    {
+     "id": "guderian-kijow-1941",
+     "rok": 1941,
+     "nazwa": "Guderian – na południe, do kotła kijowskiego"
+    },
+    {
+     "id": "kleist-lochwica-1941",
+     "rok": 1941,
+     "nazwa": "Kleist – z przyczółka pod Krzemieńczukiem do Łochwicy"
+    },
+    {
+     "id": "lochwica-1941",
+     "rok": 1941,
+     "nazwa": "Bitwa kijowska i okrążenie wojsk radzieckich na wschód od Kijowa – kocioł pod Łochwicą"
+    },
+    {
+     "id": "kijow-1941",
+     "rok": 1941,
+     "nazwa": "Bitwa kijowska i okrążenie wojsk radzieckich na wschód od Kijowa – Kijów"
+    },
+    {
+     "id": "babi-jar-1941",
+     "rok": 1941,
+     "nazwa": "Masakra w Babim Jarze"
+    },
+    {
+     "id": "dubno-1941",
+     "rok": 1941,
+     "nazwa": "Bitwa pancerna pod Dubnem, Łuckiem i Brodami"
+    },
+    {
+     "id": "nkwd-luck-1941",
+     "rok": 1941,
+     "nazwa": "Masakry więźniów w więzieniach NKWD na Kresach – Łuck"
+    },
+    {
+     "id": "nkwd-zloczow-1941",
+     "rok": 1941,
+     "nazwa": "Masakry więźniów w więzieniach NKWD na Kresach – Złoczów"
+    },
+    {
+     "id": "lwow-pogrom-1941",
+     "rok": 1941,
+     "nazwa": "Akt odnowienia państwa ukraińskiego i pogrom Żydów we Lwowie"
+    },
+    {
+     "id": "profesorowie-lwowscy-1941",
+     "rok": 1941,
+     "nazwa": "Mord na profesorach lwowskich"
+    },
+    {
+     "id": "nkwd-lwow-1941",
+     "rok": 1941,
+     "nazwa": "Masakry więźniów w więzieniach NKWD na Kresach – Lwów"
+    },
+    {
+     "id": "belzec-1941",
+     "rok": 1941,
+     "nazwa": "Początek budowy ośrodka zagłady w Bełżcu"
+    },
+    {
+     "id": "pl41-bialystok",
+     "rok": 1941,
+     "nazwa": "Włączenie Galicji Wschodniej do Generalnego Gubernatorstwa i utworzenie okręgu białostockiego – Okręg białostocki"
+    },
+    {
+     "id": "jedwabne-1941",
+     "rok": 1941,
+     "nazwa": "Mord na Żydach w Jedwabnem"
+    },
+    {
+     "id": "synagoga-bialystok-1941",
+     "rok": 1941,
+     "nazwa": "Spalenie Wielkiej Synagogi w Białymstoku i początek masowych egzekucji w Ponarach – Białystok"
+    },
+    {
+     "id": "ponary-1941",
+     "rok": 1941,
+     "nazwa": "Spalenie Wielkiej Synagogi w Białymstoku i początek masowych egzekucji w Ponarach – Ponary"
+    },
+    {
+     "id": "wiazma-1941",
+     "rok": 1941,
+     "nazwa": "Bitwa pod Moskwą – niemiecka ofensywa (operacja „Tajfun”) – kocioł pod Wiaźmą"
+    },
+    {
+     "id": "briansk-1941",
+     "rok": 1941,
+     "nazwa": "Bitwa pod Moskwą – niemiecka ofensywa (operacja „Tajfun”) – kocioł pod Briańskiem"
+    },
+    {
+     "id": "tula-1941",
+     "rok": 1941,
+     "nazwa": "Obrona Tuły"
+    },
+    {
+     "id": "kontra-kaluga-1941",
+     "rok": 1941,
+     "nazwa": "Kontrofensywa pod Moskwą – spod Tuły na Kaługę"
+    },
+    {
+     "id": "kontra-kalinin-1941",
+     "rok": 1941,
+     "nazwa": "Kontrofensywa Frontu Kalinińskiego"
+    },
+    {
+     "id": "tajfun-klin-1941",
+     "rok": 1941,
+     "nazwa": "Operacja „Tajfun” – przez Kalinin i Klin"
+    },
+    {
+     "id": "kalinin-1941",
+     "rok": 1941,
+     "nazwa": "Kalinin – zajęty i odbity"
+    },
+    {
+     "id": "kontra-klin-1941",
+     "rok": 1941,
+     "nazwa": "Kontrofensywa pod Moskwą – na Klin i Wołokołamsk"
+    },
+    {
+     "id": "kontrofensywa-moskwa-1941",
+     "rok": 1941,
+     "nazwa": "Kontrofensywa Armii Czerwonej pod Moskwą"
+    },
+    {
+     "id": "sikorski-stalin-1941",
+     "rok": 1941,
+     "nazwa": "Rozmowy Władysława Sikorskiego ze Stalinem i polsko-radziecka deklaracja o przyjaźni"
+    },
+    {
+     "id": "anders-lubianka-1941",
+     "rok": 1941,
+     "nazwa": "„Amnestia” dla Polaków w ZSRR i początek tworzenia Armii Polskiej gen. Andersa – zwolnienie gen. Andersa"
+    },
+    {
+     "id": "umowy-niem-radz-1941",
+     "rok": 1941,
+     "nazwa": "Niemiecko-radzieckie umowy graniczna i gospodarcza"
+    },
+    {
+     "id": "buzuluk-1941",
+     "rok": 1941,
+     "nazwa": "„Amnestia” dla Polaków w ZSRR i początek tworzenia Armii Polskiej gen. Andersa – Buzułuk"
+    },
+    {
+     "id": "ewakuacja-przemyslu-1941",
+     "rok": 1941,
+     "nazwa": "Ewakuacja przemysłu radzieckiego na wschód"
+    },
+    {
+     "id": "guderian-tula-1941",
+     "rok": 1941,
+     "nazwa": "Guderian – przez Orzeł na Tułę"
+    },
+    {
+     "id": "kleist-human-1941",
+     "rok": 1941,
+     "nazwa": "1 Grupa Pancerna Kleista – przez Dubno i Żytomierz"
+    },
+    {
+     "id": "deportacje-naddniestrze-1941",
+     "rok": 1941,
+     "nazwa": "Deportacje Żydów z Besarabii i Bukowiny do Naddniestrza"
+    },
+    {
+     "id": "wydalenie-kamieniec-1941",
+     "rok": 1941,
+     "nazwa": "Wydalenie „obcych” Żydów z Węgier do Kamieńca Podolskiego"
+    },
+    {
+     "id": "kamieniec-1941",
+     "rok": 1941,
+     "nazwa": "Masakra w Kamieńcu Podolskim"
+    },
+    {
+     "id": "kercz-teodozja-1941",
+     "rok": 1941,
+     "nazwa": "Desant kerczeńsko-teodozyjski"
+    },
+    {
+     "id": "kercz-desant-1941",
+     "rok": 1941,
+     "nazwa": "Desant kerczeński i teodozyjski"
+    },
+    {
+     "id": "rostow-1941",
+     "rok": 1941,
+     "nazwa": "Bitwa o Rostów"
+    },
+    {
+     "id": "rostow-kontra-1941",
+     "rok": 1941,
+     "nazwa": "Kontrnatarcie radzieckie pod Rostowem"
+    },
+    {
+     "id": "kleist-rostow-1941",
+     "rok": 1941,
+     "nazwa": "Kleist – do Rostowa nad Donem"
+    },
+    {
+     "id": "smolensk-1941",
+     "rok": 1941,
+     "nazwa": "Bitwa smoleńska"
+    },
+    {
+     "id": "rosienie-1941",
+     "rok": 1941,
+     "nazwa": "Bitwa pancerna pod Rosieniami"
+    },
+    {
+     "id": "csir-1941",
+     "rok": 1941,
+     "nazwa": "Włoski Korpus Ekspedycyjny w Rosji (CSIR)"
+    },
+    {
+     "id": "wegrzy-ukraina-1941",
+     "rok": 1941,
+     "nazwa": "Grupa Karpacka – Węgrzy na Ukrainie"
+    },
+    {
+     "id": "azow-1941",
+     "rok": 1941,
+     "nazwa": "Kocioł nad Morzem Azowskim"
+    },
+    {
+     "id": "dnieproges-1941",
+     "rok": 1941,
+     "nazwa": "Wysadzenie zapory Dnieproges"
+    },
+    {
+     "id": "perekop-1941",
+     "rok": 1941,
+     "nazwa": "Przełamanie Perekopu i wejście na Krym"
+    },
+    {
+     "id": "kujbyszew-1941",
+     "rok": 1941,
+     "nazwa": "Ewakuacja władz do Kujbyszewa i panika w Moskwie"
+    },
+    {
+     "id": "mozajsk-1941",
+     "rok": 1941,
+     "nazwa": "Linia Możajska i walki na polu Borodina"
+    },
+    {
+     "id": "jelnia-1941",
+     "rok": 1941,
+     "nazwa": "Operacja jelniańska – pierwsze udane kontrnatarcie radzieckie"
+    },
+    {
+     "id": "parada-1941",
+     "rok": 1941,
+     "nazwa": "Defilada 7 listopada na placu Czerwonym"
+    },
+    {
+     "id": "charkow-1941",
+     "rok": 1941,
+     "nazwa": "Zajęcie Charkowa"
+    }
+   ]
+  }
+ ],
+ "pliki": [
+  {
+   "od": 1939,
+   "do": 1939,
+   "plik": "obiekty/1939.json"
+  },
+  {
+   "od": 1939,
+   "do": 1940,
+   "plik": "obiekty/1939-1940.json"
+  },
+  {
+   "od": 1940,
+   "do": 1940,
+   "plik": "obiekty/1940.json"
+  },
+  {
+   "od": 1941,
+   "do": 1941,
+   "plik": "obiekty/1941.json"
+  },
+  {
+   "od": 1942,
+   "do": 1942,
+   "plik": "obiekty/1942.json"
+  },
+  {
+   "od": 1943,
+   "do": 1943,
+   "plik": "obiekty/1943.json"
+  },
+  {
+   "od": 1944,
+   "do": 1944,
+   "plik": "obiekty/1944.json"
+  }
+ ]
+}

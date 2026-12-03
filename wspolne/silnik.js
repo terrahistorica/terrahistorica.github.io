@@ -1,0 +1,3515 @@
+// =====================================================================
+//  Silnik map projektu „Moje mapy”
+//  Wspólny dla wszystkich map: buduje interfejs, mapę Leaflet, edytor,
+//  warstwy, a na mapie historycznej także oś czasu i panel obiektów.
+//  Użycie na stronie mapy:  MojaMapa.start({ ...ustawienia })
+// =====================================================================
+(() => {
+  'use strict';
+
+  // ===== Narzędzia ogólne =====
+  const ZNAKI_HTML = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+  const esc = tekst => String(tekst).replace(/[&<>"']/g, z => ZNAKI_HTML[z]);
+  const gdy = (warunek, html) => (warunek ? html : '');
+  // Tekst do wyszukiwania: małe litery, bez polskich znaków i akcentów („Łódź” → „lodz”)
+  const bezOgonkow = t => String(t).toLowerCase().replace(/ł/g, 'l').normalize('NFD').replace(/\p{M}/gu, '');
+
+  async function pobierzJson(adres) {
+    const odp = await fetch(adres);
+    if (!odp.ok) throw new Error(`HTTP ${odp.status}: ${adres}`);
+    return odp.json();
+  }
+
+  // Tworzy element DOM, np. el('button', { className: 'btn', onclick: f }, 'Tekst')
+  function el(tag, wlasciwosci = {}, ...dzieci) {
+    const e = document.createElement(tag);
+    for (const [k, v] of Object.entries(wlasciwosci)) {
+      if (v == null || v === false) continue;
+      if (k === 'dataset') Object.assign(e.dataset, v);
+      else if (k === 'style') Object.assign(e.style, v);
+      else if (k in e) e[k] = v;
+      else e.setAttribute(k, v);
+    }
+    e.append(...dzieci.filter(d => d != null && d !== false));
+    return e;
+  }
+
+  // Bezpieczny dostęp do pamięci przeglądarki (może być zablokowana lub pełna)
+  const pamiec = {
+    czytaj(klucz, domyslnie) {
+      try {
+        const tekst = localStorage.getItem(klucz);
+        return tekst == null ? domyslnie : JSON.parse(tekst);
+      } catch {
+        return domyslnie;
+      }
+    },
+    zapisz(klucz, wartosc) {
+      try { localStorage.setItem(klucz, JSON.stringify(wartosc)); } catch { /* brak miejsca albo blokada */ }
+    },
+    usun(klucz) {
+      try { localStorage.removeItem(klucz); } catch { /* blokada */ }
+    }
+  };
+
+  // Domyślne organizacje. Każda mapa wybiera, które chce (opcja "organizacje"),
+  // i może dodać własne (opcja "wlasneOrganizacje").
+  const ORGANIZACJE_DOMYSLNE = {
+    nato: {
+      nazwa: 'NATO', ikona: '🛡️',
+      kraje: ['ALB', 'BEL', 'BGR', 'CAN', 'HRV', 'CZE', 'DNK', 'EST', 'FIN', 'FRA', 'DEU', 'GRC', 'HUN', 'ISL', 'ITA', 'LVA',
+              'LTU', 'LUX', 'MNE', 'NLD', 'MKD', 'NOR', 'POL', 'PRT', 'ROU', 'SVK', 'SVN', 'ESP', 'SWE', 'TUR', 'GBR', 'USA']
+    },
+    brics: {
+      nazwa: 'BRICS+', ikona: '🔗',
+      kraje: ['BRA', 'RUS', 'IND', 'CHN', 'ZAF', 'EGY', 'ETH', 'IRN', 'SAU', 'ARE', 'IDN']
+    },
+    opec: {
+      nazwa: 'OPEC', ikona: '🛢️',
+      kraje: ['DZA', 'COG', 'GNQ', 'GAB', 'IRN', 'IRQ', 'KWT', 'LBY', 'NGA', 'SAU', 'VEN']
+    },
+    nuklearne: {
+      nazwa: 'Państwa atomowe', ikona: '☢️',
+      kraje: ['USA', 'RUS', 'GBR', 'FRA', 'CHN', 'IND', 'PAK', 'PRK', 'ISR']
+    },
+    ue: {
+      nazwa: 'UE', ikona: '⭐',
+      kraje: ['AUT', 'BEL', 'BGR', 'HRV', 'CYP', 'CZE', 'DNK', 'EST', 'FIN', 'FRA', 'DEU', 'GRC', 'HUN', 'IRL', 'ITA', 'LVA',
+              'LTU', 'LUX', 'MLT', 'NLD', 'POL', 'PRT', 'ROU', 'SVK', 'SVN', 'ESP', 'SWE']
+    }
+  };
+
+  const USTAWIENIA_DOMYSLNE = {
+    klucz: 'moja-mapa',            // pod tą nazwą zapisują się dane tej mapy w przeglądarce
+    tytul: 'Moja mapa',
+    podtytul: '',
+    naglowek: 'pelny',             // 'pelny' = tytuł, podtytuł i link; 'link' = tylko „← wszystkie mapy”
+    menu: '../index.html',         // adres strony głównej (pusty tekst = bez linku)
+    podklad: 'kraje',              // 'kraje' = granice państw z edytorem, 'szczegolowa' = drogi i miasta
+    dane: null,                    // plik ze stałymi punktami, np. 'dane.json'
+    zakladki: ['malowanie', 'konflikt', 'punkty'],
+    organizacje: null,             // null = wszystkie domyślne, [] = żadne
+    wlasneOrganizacje: {},
+    warstwyDanych: [],             // dodatkowe warstwy linii z plików
+    szlaki: null,                  // plik z domyślnymi, edytowalnymi szlakami
+    koloryPanstw: null,            // plik z domyślnymi wypełnieniami państw ({ kraje: { kod: styl } }), wczytywany raz,
+                                   // gdy mapa w tej przeglądarce nie ma jeszcze żadnych wypełnień państw
+    widok: { srodek: [25, 10], zoom: 2 },
+    lata: null,                    // { od, do, start, plik: 'lata/{rok}.geojson' } = oś czasu
+    flagi: null,                   // { folder: 'flagi/', indeks: 'flagi/flagi.json' } = wypełnianie flagami
+    obiekty: null,                 // indeks gotowych obiektów: kategorie, kształty pomocnicze i pliki z obiektami
+                                   // (każdy plik z zakresem lat; wczytywany dopiero dla roku, który go potrzebuje)
+    zestawy: false,                // true = panel „Zestawy” pod przyciskiem Edytor (ręcznie składane zestawy obiektów)
+    obiektyOdZoomu: null           // np. 5 = znaczniki, ruchy wojsk i deportacje widać dopiero od tego przybliżenia
+                                   // (są stale narysowane, przy oddaleniu tylko niewidoczne); null = widać zawsze
+  };
+  const ADRES_GRANIC = 'https://raw.githubusercontent.com/johan/world.geo.json/master/countries.geo.json';
+  const SVG_NS = 'http://www.w3.org/2000/svg';
+
+  // ===== Interfejs (tytuł, edytor, warstwy) =====
+  function wstrzyknijInterfejs(cfg) {
+    const ma = nazwa => cfg.zakladki.includes(nazwa);
+
+    const link = gdy(cfg.menu, `<a class="wstecz" href="${esc(cfg.menu)}">← wszystkie mapy</a>`);
+    const naglowek = cfg.naglowek === 'link'
+      ? gdy(cfg.menu, `<div class="tytul tylko-link">${link}</div>`)
+      : `<div class="tytul"><h1>${esc(cfg.tytul)}</h1>${gdy(cfg.podtytul, `<p>${esc(cfg.podtytul)}</p>`)}${link}</div>`;
+
+    const ZAKLADKI = [
+      ['malowanie', '🎨 Terytoria'],
+      ['konflikt', '⚔ Operacje wojskowe'],
+      ['szlaki', '🚢 Szlaki handlowe'],
+      ['punkty', '📍 Znaczniki']
+    ];
+    // Rysowanie obszaru wielokątem jest w zakładce „Operacje wojskowe”; mapa bez tej zakładki ma je w „Terytoriach”
+    const wielokat = ['teren', 'Obszar: wielokąt'];
+    const NARZEDZIA = {
+      malowanie: [['kraj', 'Wypełnij państwo'], ['prostokat', 'Obszar: prostokąt'], ['lasso', 'Obszar: odręcznie'],
+                  ...(ma('konflikt') ? [] : [wielokat]), ['edycja', 'Edytuj obiekt'], ['gumka', 'Usuń obiekt']],
+      konflikt: [['strzalka', 'Dodaj ruch wojsk'], ['deportacja', 'Dodaj deportację'], wielokat,
+                 ['zajecie', 'Aneksja / okupacja'], ['edycja', 'Edytuj obiekt'], ['gumka', 'Usuń obiekt']],
+      szlaki: [['szlak', 'Dodaj szlak'], ['edycja', 'Edytuj szlak'], ['gumka', 'Usuń szlak']],
+      punkty: [['punkt', 'Dodaj znacznik']]
+    };
+    const DODATKI = {
+      szlaki: `<button class="btn" id="szlak-nazwa">Właściwości szlaku</button>
+               <button class="btn" id="szlaki-domyslne">↺ Przywróć szlaki domyślne</button>`
+    };
+
+    const zakladki = ZAKLADKI.filter(([id]) => ma(id))
+      .map(([id, nazwa]) => `<button class="btn" data-zakladka="${id}">${nazwa}</button>`).join('');
+    const grupy = Object.entries(NARZEDZIA).filter(([z]) => ma(z)).map(([z, lista]) => `
+      <div class="narzedzia" data-dla="${z}" hidden>
+        ${lista.map(([n, nazwa]) => `<button class="btn" data-narzedzie="${n}">${nazwa}</button>`).join('')}
+        ${DODATKI[z] ?? ''}
+      </div>`).join('');
+
+    const blokFlag = gdy(cfg.flagi, `
+      <div id="blok-flagi" hidden>
+        <label class="etykieta"><input type="checkbox" id="flaga-auto" checked> Automatyczna flaga państwa (zależna od roku)</label>
+        <input type="search" id="flaga-szukaj" placeholder="Szukaj państwa, np. Francja…" autocomplete="off">
+        <div class="etykieta" id="flaga-licznik"></div>
+        <div id="flagi-siatka"></div>
+        <button class="btn" id="flagi-wszystkie" title="Każde państwo otrzymuje własną flagę, we wszystkich latach">🏳 Zastosuj flagi do wszystkich państw</button>
+      </div>`);
+
+    document.body.insertAdjacentHTML('afterbegin', `
+      ${naglowek}
+      <div id="edytor">
+        <button id="edytor-przycisk">✎ Edytor</button>
+        <div id="edytor-panel" class="panel" data-tryb="${cfg.zakladki[0]}" hidden>
+          <div class="zakladki">${zakladki}</div>
+          ${grupy}
+          <p class="podpowiedz" id="podpowiedz">Wybierz narzędzie powyżej.</p>
+
+          <span class="etykieta">Kolor</span>
+          <div class="paleta" id="paleta"></div>
+          <input type="color" id="kolor" value="#c0392b">
+          <span class="etykieta">Nasycenie</span>
+          <input type="range" id="nasycenie" min="0" max="100" value="100">
+
+          <div class="tylko-malowanie">
+            <span class="etykieta">Krycie wypełnienia</span>
+            <input type="range" id="krycie" min="10" max="100" value="75">
+            <span class="etykieta">Styl wypełnienia</span>
+            <select id="wzor">
+              <option value="jednolity">Jednolity</option>
+              <option value="pasy">Kreskowanie ukośne</option>
+              <option value="poziome">Kreskowanie poziome</option>
+              <option value="kratka">Siatka</option>
+              <option value="kropki">Kropkowanie</option>
+              ${gdy(cfg.flagi, '<option value="flaga">🏳 Flaga państwa</option>')}
+            </select>
+            <div id="blok-kolor2" hidden>
+              <label class="etykieta"><input type="checkbox" id="uzyj-kolor2"> <span id="etykieta-kolor2"></span></label>
+              <input type="color" id="kolor2" value="#f1c40f">
+            </div>
+            ${blokFlag}
+          </div>
+
+          <div class="tylko-konflikt">
+            <span class="etykieta">Grubość linii</span>
+            <input type="range" id="grubosc" min="1" max="10" value="4">
+            <label class="etykieta"><input type="checkbox" id="przerywana"> Linia przerywana</label>
+          </div>
+
+          ${gdy(ma('konflikt'), `
+          <div class="tylko-zajecie">
+            <span class="etykieta">Rodzaj zajęcia</span>
+            <select id="zajecie-rodzaj">
+              <option value="aneksja">Aneksja całego państwa (fiolet + flaga państwa zaanektowanego)</option>
+              <option value="czesc">Aneksja części terytorium (szary)</option>
+              <option value="okupacja">Okupacja (niebieski + flaga państwa okupowanego)</option>
+            </select>
+            <span class="etykieta">Państwo anektujące / okupujące</span>
+            <select id="zajecie-wladca"><option value="">— wybierz państwo —</option></select>
+            <p class="podpowiedz-mala">Zajęty obszar staje się na mapie częścią tego państwa.</p>
+          </div>`)}
+
+          <div class="podglad" id="podglad-koloru"></div>
+
+          <div class="stopka">
+            <button class="btn" id="cofnij" title="Ctrl+Z">↶ Cofnij</button>
+            <button class="btn" id="ponow" title="Ctrl+Y">↷ Ponów</button>
+            <button class="btn" id="usun-zaznaczony" hidden>Usuń zaznaczone</button>
+          </div>
+          <div class="stopka">
+            <button class="btn" id="eksport" title="Eksportuj wybrane dane tej mapy do pliku JSON">⬇ Eksportuj dane</button>
+            <button class="btn" id="import" title="Importuj dane mapy z pliku JSON">⬆ Importuj dane</button>
+            <input type="file" id="import-plik" accept=".json,application/json" hidden>
+            <button class="btn niebezp" id="wyczysc">🗑 Wyczyść dane…</button>
+          </div>
+        </div>
+        ${gdy(cfg.zestawy, '<div id="panel-zestawow" class="panel"></div>')}
+      </div>
+
+      <div id="pasek-rysowania" hidden>
+        <button class="btn aktywny" id="rys-zakoncz">✓ Zatwierdź</button>
+        <button class="btn" id="rys-cofnij">↶ Cofnij wierzchołek</button>
+        <button class="btn niebezp" id="rys-anuluj">✕ Anuluj</button>
+      </div>
+
+      <div id="warstwy">
+        <div id="warstwy-lista" class="panel" hidden></div>
+        <button id="warstwy-przycisk">☰ Warstwy</button>
+      </div>`);
+
+    if (!document.getElementById('map')) document.body.insertAdjacentHTML('beforeend', '<div id="map"></div>');
+  }
+
+  // ===== Start mapy =====
+  function start(ustawienia = {}) {
+    const cfg = { ...USTAWIENIA_DOMYSLNE, ...ustawienia };
+    cfg.wlasneOrganizacje ??= {};
+    cfg.warstwyDanych ??= [];
+
+    // Mapa szczegółowa nie ma granic krajów do malowania, więc ma tylko punkty
+    const szczegolowa = cfg.podklad === 'szczegolowa';
+    if (szczegolowa) Object.assign(cfg, { zakladki: ['punkty'], organizacje: [], wlasneOrganizacje: {} });
+    if (!cfg.zakladki?.length) cfg.zakladki = ['malowanie'];
+
+    document.title = cfg.tytul;
+    wstrzyknijInterfejs(cfg);
+
+    const $ = id => document.getElementById(id);
+    const KLUCZ = cfg.klucz;
+    const KOPIE = [-360, 0, 360];          // świat powtórzony w lewo i w prawo
+    const ORGANIZACJE = { ...ORGANIZACJE_DOMYSLNE, ...cfg.wlasneOrganizacje };
+    const kluczeOrg = [...new Set([...(cfg.organizacje ?? Object.keys(ORGANIZACJE_DOMYSLNE)), ...Object.keys(cfg.wlasneOrganizacje)])]
+      .filter(k => ORGANIZACJE[k]);
+
+    // ---------- Stan programu ----------
+    let narzedzie = null;
+    let wybrany = null;              // zaznaczony kształt: { id, dx }
+    let wybranyKraj = null;          // zaznaczony kraj (do zmiany koloru)
+    let rys = null;                  // rysowanie punkt po punkcie w toku
+    let zaznaczanie = null;          // zaznaczanie prostokątem / odręczne w toku
+    let edytorOtwarty = false;
+    let stylZapamietany = false;
+    let biezacyRok = null;
+    let rokDanychKrajow = null;      // rok, którego granice są obecnie w daneKraje
+    let FLAGI = null;                // dane flag (cfg.flagi.indeks)
+    let wybranaFlaga = null;         // flaga wybrana w siatce
+    let GOTOWE = null;               // gotowe obiekty z pliku (cfg.obiekty)
+    const gotoweKsztalty = [];       // gotowe obszary i ruchy wojsk (w formacie kształtów edytora)
+    const gotoweZnaczniki = [];
+    let odswiezPanelObiektow = null; // panel po prawej wpisuje tu swoją funkcję
+    let odswiezPanelZestawow = null; // panel zestawów (pod przyciskiem Edytor) wpisuje tu swoją funkcję
+    let przejdzDoRoku = null;        // oś czasu wpisuje tu funkcję zmiany roku
+    let obiektWOknie = null;
+    let zestawyZPliku = null;        // gotowe zestawy z indeksu obiektów (przeliczone do formatu stanu)
+    let filtrZestawow;               // undefined = do przeliczenia, null = żaden zestaw nie jest włączony, Set = id obiektów
+
+    const zapisany = pamiec.czytaj(KLUCZ, null) ?? {};
+    let stan = {
+      kraje: zapisany.kraje ?? {}, ksztalty: zapisany.ksztalty ?? [], punkty: zapisany.punkty ?? [],
+      zestawy: zapisany.zestawy ?? []       // własne zestawy obiektów: { id, nazwa, opis, obiekty: [{ id, nazwa, rok, rokDo }] }
+    };
+
+    function zapisz() {
+      filtrZestawow = undefined;
+      pamiec.zapisz(KLUCZ, stan);
+      planujOdswiezeniePanelu();
+    }
+    const noweId = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+
+    // ---------- Cofanie (Ctrl+Z) i ponawianie (Ctrl+Y) ----------
+    const cofnijStos = [];
+    const ponowStos = [];
+
+    function odswiezPrzyciskiHistorii() {
+      $('cofnij').disabled = !cofnijStos.length;
+      $('ponow').disabled = !ponowStos.length;
+    }
+    function zapamietaj() {
+      cofnijStos.push(JSON.stringify(stan));
+      if (cofnijStos.length > 100) cofnijStos.shift();
+      ponowStos.length = 0;
+      odswiezPrzyciskiHistorii();
+    }
+    function cofnij() {
+      if (!cofnijStos.length) return;
+      ponowStos.push(JSON.stringify(stan));
+      stan = JSON.parse(cofnijStos.pop());
+      przerysujWszystko();
+    }
+    function ponow() {
+      if (!ponowStos.length) return;
+      cofnijStos.push(JSON.stringify(stan));
+      stan = JSON.parse(ponowStos.pop());
+      przerysujWszystko();
+    }
+    function przerysujWszystko() {
+      filtrZestawow = undefined;
+      wybrany = null;
+      wybranyKraj = null;
+      uchwyty.clearLayers();
+      $('usun-zaznaczony').hidden = true;
+      warstwyKsztaltow.forEach(warstwy => warstwy.forEach(l => map.removeLayer(l)));
+      warstwyKsztaltow.clear();
+      usunWzoryFlag('fl-s-');
+      stan.ksztalty.forEach(narysujKsztalt);
+      gotoweKsztalty.forEach(narysujKsztalt);
+      Object.keys(warstwyKrajow).forEach(odswiezKraj);
+      narysujPunkty();
+      odswiezPodkladJesliTrzeba();
+      zamknijOkno();
+      zapisz();
+      odswiezPrzyciskiHistorii();
+    }
+
+    // ---------- Mapa ----------
+    const map = L.map('map', {
+      minZoom: 2,
+      zoomControl: false,
+      doubleClickZoom: false,
+      maxBounds: [[-85, -540], [85, 540]],
+      maxBoundsViscosity: 1.0
+    }).setView(cfg.widok.srodek, cfg.widok.zoom);
+    L.control.zoom({ position: 'bottomright' }).addTo(map);
+
+    map.createPane('kraje').style.zIndex = 410;
+    map.createPane('ksztalty').style.zIndex = 420;
+    map.createPane('linie').style.zIndex = 425;      // ruchy wojsk, deportacje i szlaki – zawsze nad obszarami
+    map.createPane('dane').style.zIndex = 430;
+    map.createPane('odnosniki').style.zIndex = 445;   // linie od rozsuniętych znaczników do ich miejsca
+    map.createPane('punkty').style.zIndex = 450;
+    const rendKraje = L.svg({ pane: 'kraje' }).addTo(map);
+    const rendKsztalty = L.svg({ pane: 'ksztalty' }).addTo(map);
+    const rendLinie = L.svg({ pane: 'linie' }).addTo(map);
+
+    const warstwyKsztaltow = new Map();               // id kształtu -> warstwy na mapie
+    const uchwyty = L.layerGroup().addTo(map);        // kropki do edycji kształtu
+    const podglad = L.layerGroup().addTo(map);        // podgląd rysowania
+    const grupaPunktow = L.layerGroup().addTo(map);   // znaczniki
+    const grupaOdnosnikow = L.layerGroup().addTo(map); // linie do miejsc rozsuniętych znaczników
+    const grupaIkon = L.layerGroup().addTo(map);      // ikony organizacji
+    const warstwyPunktow = new Map();                 // id znacznika -> jego kółka na mapie (wszystkie kopie świata)
+    const DYMEK = { sticky: true, className: 'dymek-obiektu' };
+
+    // Znaczniki, ruchy wojsk i deportacje widać dopiero od przybliżenia cfg.obiektyOdZoomu. Przy mniejszym są dalej
+    // narysowane – ukrywa je tylko klasa CSS – więc przy przybliżaniu nic nie trzeba wczytywać ani rysować od nowa.
+    // Przy otwartym edytorze nic nie jest ukrywane; obiekt otwarty w oknie widać zawsze (klasa obiekt-wyrozniony).
+    function odswiezUkrycieObiektow() {
+      if (!cfg.obiektyOdZoomu) return;
+      map.getContainer().classList.toggle('obiekty-ukryte', !edytorOtwarty && map.getZoom() < cfg.obiektyOdZoomu);
+    }
+    map.on('zoomend', odswiezUkrycieObiektow);
+    odswiezUkrycieObiektow();
+
+    function ustawWyroznienie() {
+      if (!cfg.obiektyOdZoomu) return;
+      map.getContainer().querySelectorAll('.obiekt-wyrozniony').forEach(e => e.classList.remove('obiekt-wyrozniony'));
+      if (!obiektWOknie) return;
+      const warstwy = [...(warstwyKsztaltow.get(obiektWOknie.id) ?? []), ...(warstwyPunktow.get(obiektWOknie.id) ?? [])];
+      for (const l of warstwy) l.getElement?.()?.classList.add('obiekt-wyrozniony');
+    }
+
+    // Po przewinięciu poza ±180° wracamy do głównej kopii świata
+    map.on('moveend', () => {
+      const c = map.getCenter();
+      if (Math.abs(c.lng) <= 180) return;
+      const przesuw = Math.sign(c.lng) * 360;
+      map.setView([c.lat, c.lng - przesuw], map.getZoom(), { animate: false });
+      if (wybrany) { wybrany.dx -= przesuw; pokazUchwyty(); }
+    });
+
+    // ---------- Kolory i wzory ----------
+    function hexToHsl(hex) {
+      const [r, g, b] = [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16) / 255);
+      const max = Math.max(r, g, b), min = Math.min(r, g, b);
+      const l = (max + min) / 2;
+      let h = 0, s = 0;
+      if (max !== min) {
+        const d = max - min;
+        s = l > 0.5 ? d / (2 - max - min) : d / (max + min);
+        if (max === r) h = (g - b) / d + (g < b ? 6 : 0);
+        else if (max === g) h = (b - r) / d + 2;
+        else h = (r - g) / d + 4;
+        h *= 60;
+      }
+      return [h, s * 100, l * 100];
+    }
+    // alfa (opcjonalnie): 0..1, żeby dostać kolor półprzezroczysty
+    function kolorZNasyceniem(hex, nasycenie, alfa) {
+      const [h, s, l] = hexToHsl(hex);
+      const czesc = `${Math.round(h)}, ${Math.round(s * nasycenie / 100)}%, ${Math.round(l)}%`;
+      return alfa !== undefined && alfa < 1 ? `hsla(${czesc}, ${alfa})` : `hsl(${czesc})`;
+    }
+
+    // k = kolor główny, k2 = drugi kolor (albo null). Bez drugiego koloru tłem jest blady kolor główny.
+    function budujWzor(id, wzor, k, k2) {
+      const tlo = k2
+        ? `<rect width="8" height="8" fill="${k2}"/>`
+        : `<rect width="8" height="8" fill="${k}" fill-opacity="0.25"/>`;
+      const WZORY = {
+        pasy: [' patternTransform="rotate(45)"', `<rect width="4" height="8" fill="${k}"/>`],
+        poziome: ['', `<rect width="8" height="${k2 ? 4 : 3}" fill="${k}"/>`],
+        kratka: ['', `<rect width="8" height="2" fill="${k}"/><rect width="2" height="8" fill="${k}"/>`],
+        kropki: ['', `<circle cx="4" cy="4" r="2" fill="${k}"/>`]
+      };
+      const [obrot, rysunek] = WZORY[wzor] ?? WZORY.kropki;
+      return `<pattern id="${id}" patternUnits="userSpaceOnUse" width="8" height="8"${obrot}>${tlo}${rysunek}</pattern>`;
+    }
+
+    function defsRend(rend) {
+      const svg = rend._container;
+      let defs = svg.querySelector('defs');
+      if (!defs) {
+        defs = document.createElementNS(SVG_NS, 'defs');
+        svg.prepend(defs);
+      }
+      return defs;
+    }
+
+    // ---------- Flagi państw ----------
+    // Flaga (id) kraju o danym kluczu w danym roku; gdy w tym roku jej nie ma – najbliższy okres
+    function flagaKraju(klucz, rok) {
+      const lista = FLAGI && klucz != null ? FLAGI.kraje[String(klucz).split('|')[0]] : null;
+      if (!lista?.length) return null;
+      rok ??= lista[0][0];
+      let naj = null, odl = Infinity;
+      for (const [od, doRoku, flaga] of lista) {
+        if (od <= rok && rok <= doRoku) return flaga;
+        const d = rok < od ? od - rok : rok - doRoku;
+        if (d < odl) { odl = d; naj = flaga; }
+      }
+      return naj;
+    }
+    const adresFlagi = id => `${cfg.flagi.folder}${id}.png`;
+
+    // Flaga do pokazania w stylu (st.flaga = 'auto' albo konkretne id)
+    function rozwiazFlage(st, klucz) {
+      if (st.wzor !== 'flaga' || !FLAGI) return null;
+      if (st.flaga && st.flaga !== 'auto') return st.flaga;
+      return flagaKraju(klucz, biezacyRok);
+    }
+
+    // Zakres [minSzer, minDł, maxSzer, maxDł] zagnieżdżonej tablicy punktów.
+    // lngLat = true dla GeoJSON ([dł, szer]), false dla kształtów edytora ([szer, dł]).
+    function zakresPunktow(wsp, lngLat) {
+      const z = [Infinity, Infinity, -Infinity, -Infinity];
+      const przejdz = t => {
+        if (typeof t[0] !== 'number') { t.forEach(przejdz); return; }
+        const [lat, lng] = lngLat ? [t[1], t[0]] : t;
+        z[0] = Math.min(z[0], lat);
+        z[1] = Math.min(z[1], lng);
+        z[2] = Math.max(z[2], lat);
+        z[3] = Math.max(z[3], lng);
+      };
+      przejdz(wsp);
+      return z;
+    }
+
+    // Flaga jest „przyklejona” do współrzędnych geograficznych: jej prostokąt to zakres obiektu
+    // przeliczony na piksele, odświeżany po zmianie przybliżenia.
+    const wzoryFlag = new Map();      // id wzoru -> { wzor, obraz, flaga, zakres }
+    function ustawWzorFlagi(w) {
+      const nw = map.latLngToLayerPoint([w.zakres[2], w.zakres[1]]);
+      const se = map.latLngToLayerPoint([w.zakres[0], w.zakres[3]]);
+      const szer = Math.max(1, se.x - nw.x), wys = Math.max(1, se.y - nw.y);
+      for (const [atr, wartosc] of Object.entries({ x: nw.x, y: nw.y, width: szer, height: wys })) w.wzor.setAttribute(atr, wartosc);
+      w.obraz.setAttribute('width', szer);
+      w.obraz.setAttribute('height', wys);
+      // Gdy kształt jest zbliżony do proporcji flagi – kadrowanie bez zniekształceń, inaczej rozciąganie
+      const proporcje = FLAGI?.wg?.[w.flaga]?.p ?? 0;
+      const rel = proporcje ? (szer / wys) / proporcje : 0;
+      w.obraz.setAttribute('preserveAspectRatio', rel >= 0.6 && rel <= 1.6 ? 'xMidYMid slice' : 'none');
+    }
+    function wypelnienieFlaga(rend, idWzoru, idFlagi, zakres) {
+      let w = wzoryFlag.get(idWzoru);
+      if (!w) {
+        const wzor = document.createElementNS(SVG_NS, 'pattern');
+        wzor.setAttribute('id', idWzoru);
+        wzor.setAttribute('patternUnits', 'userSpaceOnUse');
+        const obraz = document.createElementNS(SVG_NS, 'image');
+        obraz.setAttribute('x', 0);
+        obraz.setAttribute('y', 0);
+        wzor.append(obraz);
+        defsRend(rend).append(wzor);
+        w = { wzor, obraz, flaga: null, zakres };
+        wzoryFlag.set(idWzoru, w);
+      }
+      w.zakres = zakres;
+      if (w.flaga !== idFlagi) {
+        w.flaga = idFlagi;
+        w.obraz.setAttribute('href', adresFlagi(idFlagi));
+      }
+      ustawWzorFlagi(w);
+      return `url(#${idWzoru})`;
+    }
+    function usunWzoryFlag(prefiks) {
+      for (const [id, w] of wzoryFlag) {
+        if (id.startsWith(prefiks)) { w.wzor.remove(); wzoryFlag.delete(id); }
+      }
+    }
+    map.on('zoomend viewreset', () => wzoryFlag.forEach(ustawWzorFlagi));
+
+    // klucz = klucz kraju (dla flagi „auto”), kotwica = { id, zakres() } – obiekt, do którego przyklejamy flagę
+    function wypelnienie(rend, st, klucz, kotwica) {
+      const kolor = kolorZNasyceniem(st.kolor, st.nasycenie);
+      if (st.wzor === 'flaga') {
+        const flaga = rozwiazFlage(st, klucz);
+        return flaga && kotwica ? wypelnienieFlaga(rend, kotwica.id, flaga, kotwica.zakres()) : kolor;
+      }
+      if (st.wzor === 'jednolity') return kolor;
+      const kolor2 = st.kolor2 ? kolorZNasyceniem(st.kolor2, st.nasycenie) : null;
+      const bezpiecznie = t => t.replace(/[^a-z0-9]/gi, '_');
+      const id = `wz-${rend === rendKraje ? 'k' : 's'}-${st.wzor}-${bezpiecznie(kolor)}${kolor2 ? '-' + bezpiecznie(kolor2) : ''}`;
+      const defs = defsRend(rend);
+      if (!defs.querySelector(`#${id}`)) defs.insertAdjacentHTML('beforeend', budujWzor(id, st.wzor, kolor, kolor2));
+      return `url(#${id})`;
+    }
+
+    // ---------- Kraje ----------
+    const STYL_BAZOWY = { fillColor: '#12162e', fillOpacity: 1, color: '#4a5299', weight: 1 };
+    const warstwyKrajow = {};
+    const daneKraje = {};            // oryginalne granice krajów (do przycinania zaznaczeń i obszarów)
+
+    const kluczKraju = f => (cfg.lata ? String(f.id) : `${f.id ?? ''}|${f.properties.name}`);
+
+    // f = obiekt GeoJSON danej warstwy (do przyklejenia flagi do jego położenia)
+    function stylKraju(k, f) {
+      const p = stan.kraje[k];
+      const kotwica = f && { id: `fl-k-${f.fid}`, zakres: () => (f.zakres ??= zakresPunktow(f.geometry.coordinates, true)) };
+      const s = p
+        ? { fillColor: wypelnienie(rendKraje, p, k, kotwica), fillOpacity: p.krycie, color: '#4a5299', weight: 1 }
+        : { ...STYL_BAZOWY };
+      if (wybranyKraj === k) Object.assign(s, { color: '#ffffff', weight: 2.5, dashArray: '6 4' });
+      else s.dashArray = null;
+      return s;
+    }
+    function odswiezKraj(k) {
+      warstwyKrajow[k]?.forEach(l => l.setStyle(stylKraju(k, l.feature)));
+    }
+
+    // Kliknięcie kraju bez narzędzia: przybliżenie do jego największej części (bez biegunów)
+    function przyblizDoKraju(warstwa) {
+      const ll = warstwa.getLatLngs();
+      const wielokaty = Array.isArray(ll[0][0]) ? ll : [ll];
+      let b = warstwa.getBounds(), naj = -1;
+      for (const w of wielokaty) {
+        const bb = L.latLngBounds(w[0]);
+        const pole = (bb.getNorth() - bb.getSouth()) * (bb.getEast() - bb.getWest());
+        if (pole > naj) { naj = pole; b = bb; }
+      }
+      const bezpieczne = L.latLngBounds([Math.max(b.getSouth(), -80), b.getWest()], [Math.min(b.getNorth(), 80), b.getEast()]);
+      if (b.getEast() - b.getWest() > 300) map.flyTo(bezpieczne.getCenter(), 2, { duration: 0.8 });   // np. Antarktyda
+      else map.flyToBounds(bezpieczne, { padding: [40, 40], maxZoom: 6, duration: 0.8 });
+    }
+
+    const mapaKraje = L.geoJSON(null, {
+      pane: 'kraje',
+      renderer: rendKraje,
+      style: f => stylKraju(kluczKraju(f), f),
+      onEachFeature: (kraj, warstwa) => {
+        const k = kluczKraju(kraj);
+        (warstwyKrajow[k] ??= []).push(warstwa);
+
+        warstwa.on('mouseover', () => {
+          const s = stylKraju(k, kraj);
+          if (wybranyKraj !== k) Object.assign(s, { color: '#aab0ff', weight: 2 });
+          if (!stan.kraje[k]) s.fillColor = '#222a5c';
+          warstwa.setStyle(s);
+          warstwa.bringToFront();
+        });
+        warstwa.on('mouseout', () => warstwa.setStyle(stylKraju(k, kraj)));
+
+        warstwa.on('click', e => {
+          if (narzedzie === 'kraj') {
+            zapamietaj();
+            stan.kraje[k] = biezacyStyl();
+            odswiezKraj(k);
+            zapisz();
+          } else if (narzedzie === 'gumka' && stan.kraje[k]) {
+            zapamietaj();
+            delete stan.kraje[k];
+            odswiezKraj(k);
+            zapisz();
+          } else if (narzedzie === 'edycja') {
+            L.DomEvent.stopPropagation(e);
+            wybierzKraj(k);
+          } else if (narzedzie === null) {
+            przyblizDoKraju(warstwa);
+          }
+        });
+      }
+    });
+
+    const przesunWspolrzedne = (c, dx) => (typeof c[0] === 'number' ? [c[0] + dx, c[1]] : c.map(x => przesunWspolrzedne(x, dx)));
+    let licznikObiektow = 0;       // unikalny numer każdego narysowanego obiektu (do wzorów flag)
+    const kopiaSwiata = (dane, dx) => ({
+      type: 'FeatureCollection',
+      features: dane.features.map(f => ({
+        type: 'Feature',
+        fid: ++licznikObiektow,
+        id: f.id,
+        properties: f.properties,
+        geometry: { type: f.geometry.type, coordinates: przesunWspolrzedne(f.geometry.coordinates, dx) }
+      }))
+    });
+
+    // ---------- Obiekty: lata, kategorie i widoczność ----------
+    // Każdy dodany obiekt dostaje rok (rok) i ostatni rok pokazywania (rokDo) – domyślnie rok z osi czasu.
+    // Obiekty należą do kategorii (gotowe z pliku albo „Moje obiekty”) i typów (podkategorii).
+    let czasPanelu = null;
+    function planujOdswiezeniePanelu() {
+      if (!odswiezPanelObiektow && !odswiezPanelZestawow) return;
+      clearTimeout(czasPanelu);
+      czasPanelu = setTimeout(() => { odswiezPanelObiektow?.(); odswiezPanelZestawow?.(); }, 60);
+    }
+    const znacznikRoku = () => (cfg.lata ? { rok: biezacyRok, rokDo: biezacyRok } : {});
+
+    const TYPY_OBIEKTOW = {
+      znacznik: { nazwa: 'Znaczniki', jeden: 'Znacznik', ikona: '📍' },
+      obszar: { nazwa: 'Obszary', jeden: 'Obszar', ikona: '🗺' },
+      ruch: { nazwa: 'Ruchy wojsk', jeden: 'Ruch wojsk', ikona: '⚔' },
+      deportacja: { nazwa: 'Deportacje', jeden: 'Deportacja', ikona: '⛓' },
+      szlak: { nazwa: 'Szlaki handlowe', jeden: 'Szlak handlowy', ikona: '🚢' }
+    };
+    const TYP_KSZTALTU = { teren: 'obszar', strzalka: 'ruch', deportacja: 'deportacja', szlak: 'szlak' };
+    const LINIE_RYSOWANE = ['teren', 'strzalka', 'deportacja', 'szlak'];   // narzędzia rysujące punkt po punkcie
+    const typObiektu = s => TYP_KSZTALTU[s.typ] ?? 'znacznik';
+    const nazwaObiektu = s => s.nazwa || `${TYPY_OBIEKTOW[typObiektu(s)].jeden} bez nazwy`;
+    const katObiektu = s => (s.staly ? s.kat : 'moje');
+    const kolorObiektu = s => s.kolor || s.styl?.kolor || '#888';
+
+    // Widok panelu (zapamiętywany w przeglądarce): wyłączone kategorie nadrzędne (nad), kategorie (kat),
+    // podkategorie (pod) i gotowe obiekty (obj) oraz wybrane państwo (panstwo = pokaż tylko obiekty z nim związane)
+    const zapisanyWidok = pamiec.czytaj(`${KLUCZ}-widok`, null) ?? {};
+    const widokObiektow = {
+      nad: zapisanyWidok.nad ?? {}, kat: zapisanyWidok.kat ?? {}, pod: zapisanyWidok.pod ?? {}, obj: zapisanyWidok.obj ?? {},
+      panstwo: zapisanyWidok.panstwo ?? null,
+      zestawy: zapisanyWidok.zestawy ?? {},     // włączone zestawy (id -> true)
+      rodzaje: zapisanyWidok.rodzaje ?? {}      // wyłączone rodzaje obiektów (klucz -> false)
+    };
+    const zapiszWidok = () => pamiec.zapisz(`${KLUCZ}-widok`, widokObiektow);
+    const nadrzednaKategorii = id => GOTOWE?.kategorie.find(k => k.id === id)?.nadrzedna ?? null;
+
+    // Gotowy obszar zastąpiony własną kopią do edycji (kopia ma pole „zastepuje”) nie jest pokazywany
+    const zastapiony = s => s.staly && stan.ksztalty.some(x => x.zastepuje === s.id);
+
+    function wlaczonyWPanelu(s) {
+      if (zastapiony(s)) return false;
+      const k = katObiektu(s);
+      const nad = s.staly ? nadrzednaKategorii(k) : null;
+      if ((nad && widokObiektow.nad[nad] === false) || widokObiektow.kat[k] === false || widokObiektow.pod[`${k}|${typObiektu(s)}`] === false) return false;
+      return s.staly ? widokObiektow.obj[s.id] !== false : !s.ukryty;
+    }
+    function wRoku(s) {
+      if (!cfg.lata || s.rok == null) return true;
+      return biezacyRok != null && s.rok <= biezacyRok && biezacyRok <= (s.rokDo ?? s.rok);
+    }
+
+    // Państwa związane z obiektem: gotowe obiekty mają je w danych ("panstwa"), własne obiekty – według
+    // państw (z mapy bieżącego roku), w których leżą ich punkty. Nazwy i kody państw pochodzą z indeksu obiektów.
+    const panstwaWlasnych = new Map();     // id obiektu -> { klucz, nazwy }
+    function panstwaObiektu(s) {
+      if (s.staly) return s.panstwa ?? [];
+      const pts = s.lat != null ? [[s.lat, s.lng]] : (s.pkt ?? []);
+      const klucz = `${rokDanychKrajow}|${pts.length}|${pts[0]}|${pts.at(-1)}`;
+      const zapis = panstwaWlasnych.get(s.id);
+      if (zapis?.klucz === klucz) return zapis.nazwy;
+      const krok = Math.max(1, Math.ceil(pts.length / 12));      // do 12 próbek na kształt
+      const kody = new Set(pts.filter((_, i) => i % krok === 0).map(([lat, lng]) => krajWPunkcie(L.latLng(lat, lng))).filter(Boolean));
+      const nazwy = (GOTOWE?.panstwa ?? []).filter(p => p.gw.some(k => kody.has(String(k)))).map(p => p.nazwa);
+      panstwaWlasnych.set(s.id, { klucz, nazwy });
+      return nazwy;
+    }
+    const pasujeDoPanstwa = s => !widokObiektow.panstwo || panstwaObiektu(s).includes(widokObiektow.panstwo);
+
+    // ---------- Zestawy obiektów ----------
+    // Zestaw to ręcznie złożona lista obiektów, także z różnych lat. Własne zestawy są w stan.zestawy
+    // (zapisywane jak reszta danych mapy, z cofaniem). Obiekt w zestawie: { id, nazwa, rok, rokDo }, gdzie id to
+    // id obiektu na mapie: gotowy obiekt z pliku ma „g-” + id z pliku, własny – swoje id. Nazwa i lata są
+    // zapamiętane, żeby zestaw dało się pokazać także wtedy, gdy plik z obiektem nie jest jeszcze wczytany.
+    // Gotowe zestawy przychodzą z indeksu obiektów (lista "zestawy") i są tylko do odczytu.
+    // Gdy włączony jest jakiś zestaw, mapa pokazuje wyłącznie obiekty z włączonych zestawów (w ich latach),
+    // bez względu na przełączniki kategorii i filtr państwa w panelu po prawej.
+    function gotoweZestawy() {
+      if (!GOTOWE?.zestawy?.length) return [];
+      return (zestawyZPliku ??= GOTOWE.zestawy.filter(z => z?.id != null).map(z => ({
+        id: `g-${z.id}`, staly: true, nazwa: z.nazwa ?? String(z.id), opis: z.opis ?? '',
+        obiekty: (z.obiekty ?? []).map(o => (typeof o === 'object' ? o : { id: o })).filter(o => o && (o.id != null || o.wlasny != null))
+          .map(o => ({ id: o.wlasny != null ? String(o.wlasny) : `g-${o.id}`, nazwa: o.nazwa, rok: o.rok, rokDo: o.rokDo }))
+      })));
+    }
+    const wszystkieZestawy = () => [...stan.zestawy, ...gotoweZestawy()];
+    const wlaczoneZestawy = () => wszystkieZestawy().filter(z => widokObiektow.zestawy[z.id]);
+    function idyWlaczonychZestawow() {
+      if (filtrZestawow !== undefined) return filtrZestawow;
+      const wlaczone = wlaczoneZestawy();
+      return (filtrZestawow = wlaczone.length ? new Set(wlaczone.flatMap(z => z.obiekty.map(o => o.id))) : null);
+    }
+    const trybZestawow = () => idyWlaczonychZestawow() !== null;
+    // id, pod którymi obiekt może być w zestawie (własna kopia gotowej aneksji występuje pod id oryginału)
+    const idyObiektu = s => [s.id, s.zastepuje].filter(x => x != null);
+    const wZestawach = s => idyObiektu(s).some(id => idyWlaczonychZestawow().has(id));
+    const zestawyObiektu = s => { const idy = idyObiektu(s); return wszystkieZestawy().filter(z => z.obiekty.some(o => idy.includes(o.id))); };
+
+    // Rodzaje obiektów (przyciski pod nagłówkiem panelu obiektów): wyłączony rodzaj znika z mapy w całości –
+    // we wszystkich kategoriach, także we własnych obiektach i w włączonych zestawach
+    const RODZAJE_OBIEKTOW = [
+      { klucz: 'znacznik', nazwa: 'Znaczniki', ikona: '📍', opis: 'wszystkie znaczniki' },
+      { klucz: 'zajecie', nazwa: 'Terytoria przejęte', ikona: '🏴', opis: 'aneksje całych państw, aneksje części terytorium i okupacje' },
+      { klucz: 'obszar', nazwa: 'Kolonie i inne obszary', ikona: '🗺', opis: 'kolonie, protektoraty, mandaty, państwa marionetkowe i satelickie oraz pozostałe obszary' },
+      { klucz: 'ruch', nazwa: 'Ruchy wojsk', ikona: '⚔', opis: 'strzałki ruchów wojsk' },
+      { klucz: 'deportacja', nazwa: 'Deportacje', ikona: '⛓', opis: 'trasy deportacji ludności' },
+      { klucz: 'szlak', nazwa: 'Szlaki', ikona: '🚢', opis: 'szlaki handlowe' }
+    ];
+    const rodzajObiektu = s => (s.zajecie ? 'zajecie' : typObiektu(s));
+    const rodzajWlaczony = s => widokObiektow.rodzaje[rodzajObiektu(s)] !== false;
+
+    const widoczny = s => rodzajWlaczony(s) && (trybZestawow()
+      ? !zastapiony(s) && wZestawach(s) && wRoku(s)
+      : wlaczonyWPanelu(s) && wRoku(s) && pasujeDoPanstwa(s));
+
+    // Obiekt o danym id (własny albo gotowy z wczytanego już pliku); gotowy obiekt zastąpiony własną kopią – kopia
+    function znajdzObiekt(id) {
+      return stan.ksztalty.find(x => x.zastepuje === id) ?? stan.ksztalty.find(x => x.id === id) ?? stan.punkty.find(x => x.id === id)
+        ?? gotoweKsztalty.find(x => x.id === id) ?? gotoweZnaczniki.find(x => x.id === id) ?? null;
+    }
+    // Po każdej zmianie zestawów: zapis i – gdy zestawy filtrują mapę – przerysowanie obiektów
+    function zmianaZestawow() {
+      const przed = trybZestawow();
+      zapisz();
+      if (przed || trybZestawow()) przerysujObiekty();
+    }
+    function nowyZestaw(nazwa, opis = '', obiekty = []) {
+      const z = { id: noweId(), nazwa, opis, obiekty };
+      stan.zestawy.push(z);
+      return z;
+    }
+    const wpisZestawu = s => ({ id: s.zastepuje ?? s.id, nazwa: nazwaObiektu(s), rok: s.rok, rokDo: s.rokDo });
+    function dodajDoZestawu(idZestawu, s) {
+      const z = stan.zestawy.find(x => x.id === idZestawu);
+      const idy = idyObiektu(s);
+      if (!z || z.obiekty.some(o => idy.includes(o.id))) return;
+      zapamietaj();
+      z.obiekty.push(wpisZestawu(s));
+      zmianaZestawow();
+    }
+    function usunZZestawu(idZestawu, idy) {
+      const z = stan.zestawy.find(x => x.id === idZestawu);
+      if (!z) return;
+      zapamietaj();
+      z.obiekty = z.obiekty.filter(o => !idy.includes(o.id));
+      zmianaZestawow();
+    }
+    // Usunięte własne obiekty znikają też z zestawów (gotowe obiekty z plików zostają)
+    function oczyscZestawy() {
+      const istnieja = new Set([...stan.ksztalty, ...stan.punkty].map(x => x.id));
+      for (const z of stan.zestawy) z.obiekty = z.obiekty.filter(o => o.id.startsWith('g-') || istnieja.has(o.id));
+    }
+    function przelaczZestaw(id, wlaczony) {
+      if (wlaczony) widokObiektow.zestawy[id] = true;
+      else delete widokObiektow.zestawy[id];
+      zapiszWidok();
+      filtrZestawow = undefined;
+      przerysujObiekty();
+    }
+    function wylaczZestawy() {
+      widokObiektow.zestawy = {};
+      zapiszWidok();
+      filtrZestawow = undefined;
+      przerysujObiekty();
+    }
+    // Otwiera obiekt z zestawu: gdy jest z innego roku, najpierw przestawia oś czasu
+    const oczekujaceNaRok = [];
+    const poWczytaniuRoku = rok => (rokDanychKrajow === rok && biezacyRok === rok
+      ? Promise.resolve() : new Promise(r => oczekujaceNaRok.push({ rok, r })));
+    async function przejdzDoObiektu(p) {
+      let s = znajdzObiekt(p.id);
+      const od = s ? s.rok : p.rok;
+      const doRoku = s ? (s.rokDo ?? s.rok) : (p.rokDo ?? p.rok);
+      if (cfg.lata && przejdzDoRoku && od != null && !(biezacyRok >= od && biezacyRok <= doRoku)) {
+        przejdzDoRoku(od);
+        await poWczytaniuRoku(od);
+        s = znajdzObiekt(p.id);
+      }
+      if (!s) { alert(`Nie znaleziono obiektu „${p.nazwa ?? p.id}” – mógł zostać usunięty albo zmieniony w plikach.`); return; }
+      otworzOkno(s);
+      pokazNaMapie(s);
+    }
+
+    // Przerysowuje wszystkie obiekty (po zmianie roku albo widoczności)
+    function przerysujObiekty() {
+      filtrZestawow = undefined;
+      if (wybrany) {
+        const w = znajdz(wybrany.id);
+        if (!w || !widoczny(w)) wybierz(null);
+      }
+      przygotujObszaryGotowe();
+      stan.ksztalty.forEach(narysujKsztalt);
+      gotoweKsztalty.forEach(narysujKsztalt);
+      narysujPunkty();
+      odswiezPodkladJesliTrzeba();
+      planujOdswiezeniePanelu();
+    }
+
+    // ---------- Geometria gotowych obszarów ----------
+    // Obszar z pliku to państwa z mapy danego roku ("gw"), przycięte do kształtów ("przytnij")
+    // i pomniejszone o inne kształty ("odejmij"). Kształt to nazwa kształtu pomocniczego, lista punktów
+    // albo państwa { gw: [...], rok } – także z mapy innego roku (np. Finlandia 1939 minus Finlandia 1940).
+    // "rok" przy obszarze bierze państwa z mapy tego roku (np. Litwa z 1939 r. na mapie 1940 r.).
+    // geo może być też listą takich części – wtedy części są łączone w jeden obrys.
+    const geometrieObszarow = {};      // "id@rok" -> wielokąty ([szer, dł]) albo null
+    const granicePozostalychLat = new Map();   // rok -> { klucz kraju: obiekt GeoJSON } (granice innych lat)
+
+    function wielokatTurf(pts) {
+      const pierscien = pts.map(([lat, lng]) => [lng, lat]);
+      return turf.polygon([[...pierscien, pierscien[0]]]);
+    }
+    const doWielokatowEdytora = geometria => {
+      const wiele = geometria.type === 'Polygon' ? [geometria.coordinates] : geometria.type === 'MultiPolygon' ? geometria.coordinates : [];
+      return wiele.map(p => p.map(r => r.slice(0, -1).map(([lng, lat]) => [lat, lng])));
+    };
+    const krajeRoku = rok => (rok == null || rok === rokDanychKrajow ? daneKraje : granicePozostalychLat.get(rok) ?? {});
+    const panstwa = ({ gw = [], rok }) => gw.map(k => krajeRoku(rok)[String(k)]).filter(Boolean);
+    function obrysy(ksztalt) {
+      if (typeof ksztalt === 'string') {
+        const pts = GOTOWE?.ksztalty?.[ksztalt];
+        return pts ? [wielokatTurf(pts)] : [];
+      }
+      return Array.isArray(ksztalt) ? [wielokatTurf(ksztalt)] : panstwa(ksztalt);
+    }
+    function czescObszaru(g) {
+      const przytnij = (g.przytnij ?? []).flatMap(obrysy);
+      const odejmij = (g.odejmij ?? []).flatMap(obrysy);
+      const wynik = [];
+      for (const f of panstwa(g)) {
+        const czesci = przytnij.length ? przytnij.map(p => turf.intersect(f, p)).filter(Boolean) : [f];
+        for (let c of czesci) {
+          for (const o of odejmij) if (c) c = turf.difference(c, o);
+          if (c) wynik.push(c);
+        }
+      }
+      return wynik;
+    }
+    function geometriaObszaru(g) {
+      if (!g) return null;
+      try {
+        let czesci = (Array.isArray(g) ? g : [g]).flatMap(czescObszaru);
+        if (Array.isArray(g) && czesci.length > 1) czesci = [czesci.reduce((a, b) => turf.union(a, b) ?? a)];
+        const wynik = czesci.flatMap(c => doWielokatowEdytora(c.geometry));
+        return wynik.length ? wynik : null;
+      } catch (e) {
+        console.warn('Nie udało się wyliczyć obszaru:', e);
+        return null;
+      }
+    }
+    // Lata (inne niż bieżący), z których granic korzystają obszary widoczne w danym roku
+    function lataGranicObszarow(rok) {
+      const lata = new Set();
+      const zbierz = g => {
+        if (Array.isArray(g)) { g.forEach(zbierz); return; }
+        if (!g || typeof g !== 'object') return;
+        if (g.rok != null && g.rok !== rok) lata.add(g.rok);
+        [...(g.przytnij ?? []), ...(g.odejmij ?? [])].forEach(k => { if (k && typeof k === 'object' && !Array.isArray(k)) zbierz(k); });
+      };
+      for (const s of gotoweKsztalty) {
+        if (s.auto && s.rok <= rok && rok <= (s.rokDo ?? s.rok)) zbierz(s.zrodlo.geo);
+      }
+      return [...lata];
+    }
+    async function wczytajGraniceRoku(rok) {
+      if (granicePozostalychLat.has(rok)) return;
+      const kraje = await pobierzJson(cfg.lata.plik.replace('{rok}', rok));
+      const mapa = {};
+      for (const f of kraje.features) {
+        f.bbox = turf.bbox(f);
+        mapa[kluczKraju(f)] = f;
+      }
+      granicePozostalychLat.set(rok, mapa);
+    }
+    function przygotujObszaryGotowe() {
+      const mozna = GOTOWE && typeof turf !== 'undefined' && (!cfg.lata || rokDanychKrajow === biezacyRok);
+      for (const s of gotoweKsztalty) {
+        if (!s.auto) continue;
+        const klucz = `${s.id}@${cfg.lata ? biezacyRok : ''}`;
+        if (klucz in geometrieObszarow) s.wiele = geometrieObszarow[klucz];
+        else if (!mozna || !wRoku(s)) s.wiele = null;
+        else s.wiele = geometrieObszarow[klucz] = geometriaObszaru(s.zrodlo.geo);
+      }
+    }
+
+    // ---------- Odcinanie małych, odległych części krajów ----------
+    // Część kraju oddalona o więcej niż ODSTEP_STOPNI od reszty i mniejsza niż MIN_UDZIAL głównej
+    // grupy (np. Alaska dla USA) dostaje osobny obiekt, więc nie rozciąga flagi głównej części.
+    const ODSTEP_STOPNI = 4;
+    const MIN_UDZIAL = 0.35;
+
+    function opisCzesci(poly) {
+      const r = poly[0];
+      let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity, s = 0;
+      r.forEach((p, i) => {
+        const q = r[(i + 1) % r.length];
+        x0 = Math.min(x0, p[0]); x1 = Math.max(x1, p[0]);
+        y0 = Math.min(y0, p[1]); y1 = Math.max(y1, p[1]);
+        s += p[0] * q[1] - q[0] * p[1];
+      });
+      return { poly, x0, x1, y0, y1, pole: Math.abs(s / 2) * Math.cos((y0 + y1) / 2 * Math.PI / 180) };
+    }
+    function odstepCzesci(a, b) {
+      const dy = Math.max(0, a.y0 - b.y1, b.y0 - a.y1);
+      // uwzględnia linię zmiany daty
+      const dx = Math.min(...[-360, 0, 360].map(p => Math.max(0, a.x0 - (b.x1 + p), (b.x0 + p) - a.x1)));
+      return Math.max(dx, dy);
+    }
+    function rozdzielOdlegle(dane) {
+      const wynik = [];
+      for (const f of dane.features) {
+        const g = f.geometry;
+        if (g?.type !== 'MultiPolygon' || g.coordinates.length < 2) { wynik.push(f); continue; }
+        const czesci = g.coordinates.map(opisCzesci);
+        const rodzic = czesci.map((_, i) => i);
+        const korzen = i => { while (rodzic[i] !== i) { rodzic[i] = rodzic[rodzic[i]]; i = rodzic[i]; } return i; };
+        czesci.forEach((a, i) => {
+          for (let j = i + 1; j < czesci.length; j++) {
+            if (korzen(i) !== korzen(j) && odstepCzesci(a, czesci[j]) <= ODSTEP_STOPNI) rodzic[korzen(i)] = korzen(j);
+          }
+        });
+        const grupy = new Map();
+        czesci.forEach((c, i) => {
+          const gr = grupy.get(korzen(i)) ?? { czesci: [], pole: 0 };
+          gr.czesci.push(c.poly);
+          gr.pole += c.pole;
+          grupy.set(korzen(i), gr);
+        });
+        const lista = [...grupy.values()].sort((p, q) => q.pole - p.pole);
+        if (lista.length < 2) { wynik.push(f); continue; }
+        const [glownaGrupa, ...reszta] = lista;
+        const glowna = [...glownaGrupa.czesci];
+        const odlegle = [];
+        for (const gr of reszta) {
+          if (gr.pole >= glownaGrupa.pole * MIN_UDZIAL) glowna.push(...gr.czesci);
+          else odlegle.push(gr);
+        }
+        const kopia = (wielokaty, dodatkowy) => ({
+          type: 'Feature', id: f.id,
+          properties: dodatkowy ? { ...f.properties, dodatkowy: true } : { ...f.properties },
+          geometry: { type: 'MultiPolygon', coordinates: wielokaty }
+        });
+        wynik.push(kopia(glowna, false), ...odlegle.map(gr => kopia(gr.czesci, true)));
+      }
+      return { type: 'FeatureCollection', features: wynik };
+    }
+
+    // ---------- Podkład i granice krajów ----------
+    function dodajGraniceKrajow(kraje) {
+      for (const f of kraje.features) {
+        if (typeof turf !== 'undefined') f.bbox = turf.bbox(f);   // przyspiesza szukanie kraju w punkcie
+        daneKraje[kluczKraju(f)] = f;
+      }
+    }
+    async function wczytajPodklad() {
+      if (szczegolowa) {
+        // Mapa szczegółowa: drogi, miasta, granice prowincji (ciemna wersja OpenStreetMap)
+        L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { attribution: '© OpenStreetMap', className: 'ciemna-mapa' }).addTo(map);
+        return;
+      }
+      mapaKraje.addTo(map);
+      if (cfg.lata) return;                // na mapie historycznej granice przychodzą z plików lat
+      try {
+        const kraje = await pobierzJson(ADRES_GRANIC);
+        dodajGraniceKrajow(kraje);
+        podkladZrodlo = kraje;
+        narysujPodklad();
+      } catch (e) {
+        console.warn('Nie wczytano granic państw:', e.message);
+      }
+    }
+
+    // ---------- Obszary zaanektowane i okupowane jako część terytorium zajmującego państwa ----------
+    // Na mapie podkładowej obszar aneksji lub okupacji jest wycinany z dotychczasowego państwa i dołączany
+    // do państwa anektującego / okupującego (jego nazwa w dymku, jego kolor lub flaga przy wypełnieniu).
+    // Granice w daneKraje zostają oryginalne – z nich wycinane są obszary obiektów.
+    let podkladZrodlo = null;        // granice państw, z których rysowany jest podkład (bieżący rok)
+    let podpisZajec = null;          // stan zajęć, dla którego narysowano podkład
+    const podkladyZajec = new Map();  // "rok|podpis zajęć" -> podkład z wyciętymi i połączonymi zajęciami
+    const nazwaKraju = k => daneKraje[k]?.properties?.name ?? k?.split('|')[1] ?? String(k ?? '');
+
+    function obszarZajecia(s) {
+      const wiele = s.auto ? s.wiele : (s.pkt?.length >= 3 ? [[s.pkt]] : null);
+      return wiele?.length ? wiele : null;
+    }
+    // Zajęcia obowiązujące w bieżącym roku – niezależnie od włączenia obiektów w panelu (wyłączenie
+    // ukrywa tylko zaznaczenie obszaru); pomijany jest gotowy obszar zastąpiony własną kopią do edycji
+    function aktywneZajecia() {
+      return [...gotoweKsztalty, ...stan.ksztalty].filter(s => s.typ === 'teren' && s.zajecie?.wladca && wRoku(s)
+        && !zastapiony(s) && obszarZajecia(s));
+    }
+    const podpisAktywnychZajec = () => aktywneZajecia()
+      .map(s => `${s.id}:${s.zajecie.wladca}:${obszarZajecia(s).length}:${JSON.stringify(obszarZajecia(s)[0][0][0])}`).join('|');
+
+    function geojsonObszaru(wiele) {
+      const czesci = wiele.map(w => w.map(r => { const p = r.map(([lat, lng]) => [lng, lat]); return [...p, p[0]]; }));
+      return { type: 'Feature', properties: {}, geometry: { type: 'MultiPolygon', coordinates: czesci } };
+    }
+    // Prosty obszar: całe państwa z mapy bieżącego roku (bez przycinania) – wystarczy zmienić ich przynależność
+    const calePanstwa = s => {
+      const g = s.zrodlo?.geo;
+      return g && !Array.isArray(g) && g.rok == null && !g.przytnij?.length && !g.odejmij?.length ? (g.gw ?? []).map(String) : null;
+    };
+
+    function podkladZZajeciami(dane) {
+      const zajecia = typeof turf === 'undefined' ? [] : aktywneZajecia();
+      if (!zajecia.length) return dane;
+      const kraje = dane.features.map(f => ({ ...f, bbox: f.bbox ?? turf.bbox(f) }));
+      const dodane = [];
+      for (const s of zajecia) {
+        const { wladca } = s.zajecie;
+        const cale = calePanstwa(s);
+        let obszar = null, przeniesiono = false;
+        for (const f of kraje) {
+          const k = kluczKraju(f);
+          if (!f.geometry || k === wladca) continue;
+          if (cale) {
+            if (cale.includes(k)) { f.geometry = null; przeniesiono = true; }
+            continue;
+          }
+          obszar ??= { ...geojsonObszaru(obszarZajecia(s)) };
+          obszar.bbox ??= turf.bbox(obszar);
+          if (!bboxNakladaja(f.bbox, obszar.bbox)) continue;
+          try {
+            if (!turf.intersect(f, obszar)) continue;
+            const reszta = turf.difference(f, obszar);
+            f.geometry = reszta?.geometry ?? null;
+            if (f.geometry) f.bbox = turf.bbox(f);
+            przeniesiono = true;
+          } catch (e) {
+            console.warn('Nie udało się wyciąć obszaru z państwa:', s.id, e);
+          }
+        }
+        if (!przeniesiono) continue;                // obszar już należał do tego państwa
+        const geom = obszar?.geometry ?? geojsonObszaru(obszarZajecia(s)).geometry;
+        const wzor = daneKraje[wladca];
+        dodane.push({
+          type: 'Feature',
+          id: wzor?.id ?? wladca.split('|')[0],
+          properties: { ...(wzor?.properties ?? { name: nazwaKraju(wladca) }) },
+          geometry: geom
+        });
+      }
+      return { type: 'FeatureCollection', features: polaczZajecia(kraje.filter(f => f.geometry), dodane) };
+    }
+
+    // Państwo zajmujące i jego aneksje / okupacje tworzą jeden organizm: obszary, które się stykają (z państwem
+    // albo ze sobą nawzajem), są łączone w jeden obiekt mapy – z jedną flagą i jednym podświetleniem.
+    // Obszary niestykające się (np. Norwegia dla Niemiec) zostają osobnymi obiektami tego państwa.
+    // Kolonie i państwa zależne nie są zajęciami, więc nie są łączone.
+    function polaczZajecia(kraje, dodane) {
+      if (!dodane.length) return kraje;
+      const wgWladcy = new Map();
+      for (const f of dodane) {
+        const k = kluczKraju(f);
+        if (!wgWladcy.has(k)) wgWladcy.set(k, []);
+        wgWladcy.get(k).push(f);
+      }
+      const wynik = kraje.filter(f => !wgWladcy.has(kluczKraju(f)));
+      for (const [k, kawalki] of wgWladcy) {
+        const elementy = [...kraje.filter(f => kluczKraju(f) === k), ...kawalki];
+        try {
+          wynik.push(...scalStykajace(elementy));
+        } catch (e) {
+          console.warn('Nie udało się połączyć obszarów zajętych przez', nazwaKraju(k), e);
+          wynik.push(...elementy);
+        }
+      }
+      return wynik;
+    }
+    const wielokatyGeometrii = g => (g.type === 'Polygon' ? [g.coordinates] : g.type === 'MultiPolygon' ? g.coordinates : []);
+    // Suma obszarów (union scala wspólne granice), potem podział sumy na grupy: części sumy, w których leżą
+    // wielokąty stykających się obiektów, należą do jednej grupy. Wyspy obiektu zostają w jego grupie.
+    function scalStykajace(elementy) {
+      if (elementy.length < 2) return elementy;
+      let suma = elementy[0];
+      for (const f of elementy.slice(1)) suma = turf.union(suma, f) ?? suma;
+      const czesci = wielokatyGeometrii(suma.geometry).map(w => ({ w, bbox: turf.bbox(turf.polygon(w)) }));
+      const rodzic = elementy.map((_, i) => i);
+      const korzen = i => { while (rodzic[i] !== i) { rodzic[i] = rodzic[rodzic[i]]; i = rodzic[i]; } return i; };
+      const wlasciciel = czesci.map(() => -1);         // indeks obiektu, do którego należy część sumy
+      elementy.forEach((f, i) => {
+        for (const w of wielokatyGeometrii(f.geometry)) {
+          let pkt;
+          try { pkt = turf.pointOnFeature(turf.polygon(w)).geometry.coordinates; } catch { continue; }
+          const j = czesci.findIndex(c => pkt[0] >= c.bbox[0] && pkt[0] <= c.bbox[2] && pkt[1] >= c.bbox[1] && pkt[1] <= c.bbox[3]
+            && turf.booleanPointInPolygon(pkt, turf.polygon(c.w)));
+          if (j < 0) continue;
+          if (wlasciciel[j] < 0) wlasciciel[j] = i;
+          else rodzic[korzen(i)] = korzen(wlasciciel[j]);
+        }
+      });
+      const grupy = new Map();                          // korzeń -> wielokąty grupy
+      czesci.forEach((c, j) => {
+        const g = korzen(wlasciciel[j] < 0 ? 0 : wlasciciel[j]);
+        if (!grupy.has(g)) grupy.set(g, []);
+        grupy.get(g).push(c.w);
+      });
+      return [...grupy].map(([g, wielokaty]) => {
+        const f = { ...elementy[g], geometry: { type: 'MultiPolygon', coordinates: wielokaty } };
+        f.bbox = turf.bbox(f);
+        return f;
+      });
+    }
+
+    function narysujPodklad() {
+      if (!podkladZrodlo) return;
+      podpisZajec = podpisAktywnychZajec();
+      mapaKraje.clearLayers();
+      usunWzoryFlag('fl-k-');
+      for (const k of Object.keys(warstwyKrajow)) delete warstwyKrajow[k];
+      // wycinanie i łączenie zajęć trwa (ok. 0,5 s) – wynik zapamiętany dla roku i zestawu zajęć
+      const kluczPodkladu = `${rokDanychKrajow}|${podpisZajec}`;
+      let dane = podkladyZajec.get(kluczPodkladu);
+      if (!dane) {
+        dane = podkladZZajeciami(podkladZrodlo);
+        podkladyZajec.set(kluczPodkladu, dane);
+        if (podkladyZajec.size > 12) podkladyZajec.delete(podkladyZajec.keys().next().value);
+      }
+      // Przy flagach małe, odległe części kraju (np. Alaska) są osobnymi obiektami
+      if (cfg.flagi) dane = rozdzielOdlegle(dane);
+      KOPIE.forEach(dx => mapaKraje.addData(kopiaSwiata(dane, dx)));
+      if (cfg.lata) {
+        mapaKraje.eachLayer(l => {
+          const nazwa = l.feature?.properties?.name;
+          if (nazwa) l.bindTooltip(esc(nazwa), { sticky: true });
+        });
+      }
+      odswiezIkony();
+      odswiezListeWladcow();
+    }
+    // Po dodaniu, zmianie lub usunięciu aneksji / okupacji podkład jest rysowany od nowa
+    function odswiezPodkladJesliTrzeba() {
+      if (!podkladZrodlo || (cfg.lata && rokDanychKrajow !== biezacyRok)) return;
+      if (podpisAktywnychZajec() !== podpisZajec) narysujPodklad();
+    }
+
+    // ---------- Oś czasu (mapa historyczna) ----------
+    async function wczytajRok(rok) {
+      biezacyRok = rok;
+      przerysujObiekty();
+      const adres = cfg.lata.plik.replace('{rok}', rok);
+      let kraje;
+      try {
+        // granice roku i obiekty roku równolegle, potem granice innych lat potrzebne obszarom
+        [kraje] = await Promise.all([pobierzJson(adres), wczytajObiektyRoku(rok)]);
+        if (typeof turf !== 'undefined') {
+          await Promise.all(lataGranicObszarow(rok).map(r => wczytajGraniceRoku(r)
+            .catch(e => console.warn(`Nie wczytano granic ${r} r. dla obszarów:`, e.message))));
+        }
+      } catch (e) {
+        console.warn(`Nie wczytano roku ${rok}:`, e.message);
+        return;
+      }
+      if (biezacyRok !== rok) return;            // w międzyczasie wybrano inny rok
+      for (const k of Object.keys(daneKraje)) delete daneKraje[k];
+      wybranyKraj = null;
+      odswiezPrzyciskUsun();
+      dodajGraniceKrajow(kraje);
+      rokDanychKrajow = rok;
+      podkladZrodlo = kraje;
+      podpisZajec = null;                        // podkład tego roku jeszcze nie narysowany
+      przerysujObiekty();                        // obszary są wycinane z granic tego roku, potem rysowany jest podkład
+      for (let i = oczekujaceNaRok.length - 1; i >= 0; i--) {
+        if (oczekujaceNaRok[i].rok === rok) oczekujaceNaRok.splice(i, 1)[0].r();
+      }
+    }
+
+    // ---------- Kształty: obszary, ruchy wojsk i szlaki ----------
+    const znajdz = id => stan.ksztalty.find(s => s.id === id);
+    const przesun = (pts, dx) => pts.map(([lat, lng]) => [lat, lng + dx]);
+    function katStrzalki(a, b) {
+      const P = L.Projection.SphericalMercator;
+      const p1 = P.project(L.latLng(a)), p2 = P.project(L.latLng(b));
+      return Math.atan2(-(p2.y - p1.y), p2.x - p1.x) * 180 / Math.PI;
+    }
+
+    function klikKsztaltu(s, e, dx) {
+      // Gotowe obiekty z pliku można tylko oglądać (nie da się ich edytować ani usuwać gumką)
+      if (s.staly) {
+        // Wyjątek: gotową aneksję / okupację można edytować jako własną kopię (oryginał zostaje ukryty)
+        if (narzedzie === 'edycja' && s.zajecie) { L.DomEvent.stopPropagation(e); edytujKopieZajecia(s, dx); return; }
+        if ([null, 'edycja', 'gumka'].includes(narzedzie)) { L.DomEvent.stopPropagation(e); otworzOkno(s); }
+        return;
+      }
+      if (narzedzie === 'edycja') { L.DomEvent.stopPropagation(e); wybierz(s.id, dx); }
+      else if (narzedzie === 'gumka') { L.DomEvent.stopPropagation(e); usunKsztalt(s.id); }
+      else if (narzedzie === null) { L.DomEvent.stopPropagation(e); otworzOkno(s); }
+    }
+
+    function narysujKsztalt(s) {
+      warstwyKsztaltow.get(s.id)?.forEach(l => map.removeLayer(l));
+      warstwyKsztaltow.delete(s.id);
+      if (!widoczny(s) || (s.auto && !s.wiele?.length)) return;
+
+      const warstwy = [];
+      const st = s.styl;
+      const kolor = kolorZNasyceniem(st.kolor, st.nasycenie);
+      const zazn = wybrany?.id === s.id;
+      const dymek = esc(nazwaObiektu(s));
+      // Obszary leżą niżej; linie (ruchy, deportacje, szlaki) mają własną warstwę nad nimi, żeby obszar
+      // ich nie przykrywał – ani wizualnie, ani przy najechaniu i kliknięciu
+      const wspolne = s.typ === 'teren' ? { pane: 'ksztalty', renderer: rendKsztalty } : { pane: 'linie', renderer: rendLinie };
+
+      const deportacja = s.typ === 'deportacja';
+
+      for (const dx of KOPIE) {
+        if (s.typ === 'teren') {
+          const geom = s.auto ? s.wiele.map(w => w.map(r => przesun(r, dx))) : przesun(s.pkt, dx);
+          const obszar = L.polygon(geom, {
+            ...wspolne,
+            fillColor: wypelnienie(rendKsztalty, st, null, { id: `fl-s-${s.id}-${dx}`, zakres: () => zakresPunktow(geom, false) }),
+            fillOpacity: st.krycie,
+            color: zazn ? '#ffffff' : (s.kontur ?? kolor),
+            weight: zazn ? 2.5 : (s.kontur ? 2.5 : 1.5),
+            dashArray: zazn ? '6 4' : null
+          });
+          obszar.on('click', e => klikKsztaltu(s, e, dx));
+          obszar.bindTooltip(dymek, DYMEK);
+          warstwy.push(obszar.addTo(map));
+          continue;
+        }
+
+        // Linia (ruch wojsk, deportacja albo szlak): widoczna linia + szeroka, niewidoczna linia nad nią,
+        // która powiększa pole najechania i kliknięcia. Deportacja to łańcuch kropek z otwartym grotem.
+        const pts = przesun(s.pkt, dx);
+        const klasa = s.typ === 'szlak' ? 'szlak-linia' : '';
+        const kreska = deportacja ? `0.1 ${st.grubosc * 2 + 4}` : st.przerywana ? '10 8' : null;
+        if (deportacja) {
+          warstwy.push(L.polyline(pts, {
+            ...wspolne, interactive: false, color: kolor, weight: Math.max(1.5, st.grubosc / 3), opacity: 0.55, lineJoin: 'round'
+          }).addTo(map));
+        }
+        const linia = L.polyline(pts, {
+          ...wspolne, interactive: false, className: klasa,
+          color: kolor, weight: st.grubosc, opacity: 0.95, lineCap: 'round', lineJoin: 'round', dashArray: kreska
+        });
+        const pole = L.polyline(pts, {
+          ...wspolne, className: klasa,
+          color: kolor, opacity: 0, weight: Math.max(18, st.grubosc + 14), lineCap: 'round', lineJoin: 'round'
+        });
+        pole.on('click', e => klikKsztaltu(s, e, dx));
+        pole.on('mouseover', () => linia.setStyle({ weight: st.grubosc + 2 }));
+        pole.on('mouseout', () => linia.setStyle({ weight: st.grubosc }));
+        pole.bindTooltip(dymek, DYMEK);
+        warstwy.push(linia.addTo(map), pole.addTo(map));
+
+        if ((s.typ === 'strzalka' || deportacja) && pts.length >= 2) {
+          const [a, b] = pts.slice(-2);
+          const r = Math.round(12 + st.grubosc * 3);
+          const grot = deportacja
+            ? `<polyline points="4,3 19,11 4,19" fill="none" stroke="${kolor}" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>`
+            : `<polygon points="1,2 21,11 1,20 6,11" fill="${kolor}"/>`;
+          const glowa = L.marker(b, {
+            interactive: false,
+            icon: L.divIcon({
+              className: 'strzalka-glowa',
+              iconSize: [r, r],
+              iconAnchor: [r / 2, r / 2],
+              html: `<svg width="${r}" height="${r}" viewBox="0 0 22 22" style="transform:rotate(${katStrzalki(a, b)}deg)">${grot}</svg>`
+            })
+          });
+          warstwy.push(glowa.addTo(map));
+        }
+      }
+      warstwyKsztaltow.set(s.id, warstwy);
+      if (s.id === obiektWOknie?.id) ustawWyroznienie();
+    }
+
+    function usunKsztalt(id) {
+      const s = znajdz(id);
+      if (!s) return;
+      zapamietaj();
+      warstwyKsztaltow.get(id)?.forEach(l => map.removeLayer(l));
+      warstwyKsztaltow.delete(id);
+      usunWzoryFlag(`fl-s-${id}-`);
+      stan.ksztalty = stan.ksztalty.filter(x => x.id !== id);
+      oczyscZestawy();
+      if (wybrany?.id === id) wybierz(null);
+      zapisz();
+      // usunięta aneksja / okupacja: podkład od nowa, a zastąpiony gotowy obszar wraca na mapę
+      if (s.zajecie) przerysujObiekty();
+    }
+
+    function wybierz(id, dx = 0) {
+      if (wybranyKraj) {
+        const poprzedniKraj = wybranyKraj;
+        wybranyKraj = null;
+        odswiezKraj(poprzedniKraj);
+      }
+      const poprzedni = wybrany?.id;
+      wybrany = id ? { id, dx } : null;
+      stylZapamietany = false;
+      if (poprzedni && poprzedni !== id) {
+        const p = znajdz(poprzedni);
+        if (p) narysujKsztalt(p);
+      }
+      const s = id ? znajdz(id) : null;
+      if (s) {
+        narysujKsztalt(s);
+        wczytajStylDoUI(s.styl);
+      }
+      // typ zaznaczonego kształtu decyduje, które ustawienia stylu pokazuje panel (np. wypełnienie obszaru)
+      $('edytor-panel').dataset.wybrany = s?.typ ?? '';
+      $('edytor-panel').dataset.zajecie = s?.zajecie ? '1' : '';
+      if (s?.zajecie) wczytajZajecieDoUI(s.zajecie);
+      pokazUchwyty();
+      odswiezPrzyciskUsun();
+    }
+    function odswiezPrzyciskUsun() {
+      $('usun-zaznaczony').hidden = !(wybrany || (wybranyKraj && stan.kraje[wybranyKraj]));
+    }
+
+    // Zaznacza kraj do edycji koloru (klik w kraj narzędziem „Edytuj obiekt”)
+    function wybierzKraj(k) {
+      wybierz(null);
+      wybranyKraj = k;
+      stylZapamietany = false;
+      odswiezKraj(k);
+      if (stan.kraje[k]) wczytajStylDoUI(stan.kraje[k]);
+      odswiezPrzyciskUsun();
+    }
+
+    function usunZaznaczony() {
+      if (wybrany) { usunKsztalt(wybrany.id); return; }
+      if (wybranyKraj && stan.kraje[wybranyKraj]) {
+        zapamietaj();
+        delete stan.kraje[wybranyKraj];
+        odswiezKraj(wybranyKraj);
+        zapisz();
+        odswiezPrzyciskUsun();
+      }
+    }
+
+    // Kropki do zmiany obrysu zaznaczonego kształtu
+    function pokazUchwyty() {
+      uchwyty.clearLayers();
+      if (!wybrany) return;
+      const s = znajdz(wybrany.id);
+      if (!s || s.auto) return;       // obszary z zaznaczenia nie mają kropek (za dużo punktów)
+      const { dx } = wybrany;
+      const n = s.pkt.length;
+      const minPkt = s.typ === 'teren' ? 3 : 2;
+      const odswiezPozniej = () => setTimeout(pokazUchwyty, 0);
+
+      s.pkt.forEach(([lat, lng], i) => {
+        const m = L.marker([lat, lng + dx], { draggable: true, icon: L.divIcon({ className: 'uchwyt', iconSize: [14, 14] }) });
+        m.on('dragstart', zapamietaj);
+        m.on('drag', () => {
+          const ll = m.getLatLng();
+          s.pkt[i] = [ll.lat, ll.lng - dx];
+          narysujKsztalt(s);
+        });
+        m.on('dragend', () => { zapisz(); odswiezPozniej(); });
+        m.on('contextmenu', e => {
+          e.originalEvent.preventDefault();
+          if (s.pkt.length <= minPkt) return;
+          zapamietaj();
+          s.pkt.splice(i, 1);
+          narysujKsztalt(s);
+          zapisz();
+          odswiezPozniej();
+        });
+        uchwyty.addLayer(m);
+      });
+
+      const ileOdcinkow = s.typ === 'teren' ? n : n - 1;
+      for (let i = 0; i < ileOdcinkow; i++) {
+        const a = s.pkt[i], b = s.pkt[(i + 1) % n];
+        const srodek = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2];
+        const m = L.marker([srodek[0], srodek[1] + dx], { icon: L.divIcon({ className: 'uchwyt srodek', iconSize: [10, 10] }) });
+        m.on('click', () => {
+          zapamietaj();
+          s.pkt.splice(i + 1, 0, srodek);
+          narysujKsztalt(s);
+          zapisz();
+          odswiezPozniej();
+        });
+        uchwyty.addLayer(m);
+      }
+    }
+
+    // ---------- Rysowanie obszarów, ruchów wojsk i szlaków punkt po punkcie ----------
+    const pasekRysowania = $('pasek-rysowania');
+
+    function odswiezPodglad() {
+      podglad.clearLayers();
+      if (!rys) return;
+      const st = biezacyStyl();
+      const kolor = kolorZNasyceniem(st.kolor, st.nasycenie);
+      const opcje = { pane: 'ksztalty', renderer: rendKsztalty, color: kolor, weight: 2, dashArray: '6 6', fillColor: kolor, fillOpacity: 0.2, interactive: false };
+      for (const dx of KOPIE) {
+        const pts = przesun(rys.pkt, dx);
+        if (rys.typ === 'teren' && pts.length >= 3) L.polygon(pts, opcje).addTo(podglad);
+        else if (pts.length >= 2) L.polyline(pts, opcje).addTo(podglad);
+        pts.forEach(p => L.circleMarker(p, {
+          pane: 'punkty', radius: 4, color: '#fff', weight: 1.5, fillColor: kolor, fillOpacity: 1, interactive: false
+        }).addTo(podglad));
+      }
+    }
+
+    function anulujRysowanie() {
+      rys = null;
+      podglad.clearLayers();
+      pasekRysowania.hidden = true;
+    }
+
+    function zakonczRysowanie() {
+      if (!rys) return;
+      const min = rys.typ === 'teren' ? 3 : 2;
+      if (rys.pkt.length < min) { alert(`Za mało wierzchołków (minimum: ${min}).`); return; }
+      zapamietaj();
+      const s = { id: noweId(), typ: rys.typ, pkt: rys.pkt, styl: biezacyStyl(), ...znacznikRoku() };
+      if (s.typ === 'szlak') {
+        s.nazwa = prompt('Nazwa szlaku:')?.trim() || 'Nowy szlak';
+        s.opis = prompt('Opis (może być pusty):') ?? '';
+      }
+      stan.ksztalty.push(s);
+      narysujKsztalt(s);
+      zapisz();
+      anulujRysowanie();
+    }
+
+    $('rys-zakoncz').addEventListener('click', zakonczRysowanie);
+    $('rys-anuluj').addEventListener('click', anulujRysowanie);
+    $('rys-cofnij').addEventListener('click', () => {
+      if (!rys) return;
+      rys.pkt.pop();
+      odswiezPodglad();
+    });
+
+    // ---------- Zaznaczanie prostokątem i odręczne (przycinane do pierwszego napotkanego kraju) ----------
+    function krajWPunkcie(ll) {
+      if (typeof turf === 'undefined') return null;
+      const w = map.wrapLatLng(ll);
+      return Object.keys(daneKraje).find(k => turf.booleanPointInPolygon([w.lng, w.lat], daneKraje[k])) ?? null;
+    }
+    function sprawdzKraj(ll) {
+      if (zaznaczanie && !zaznaczanie.klucz) zaznaczanie.klucz = krajWPunkcie(ll);   // pierwszy napotkany kraj
+    }
+
+    map.on('mousedown', e => {
+      if (!['prostokat', 'lasso', 'zajecie'].includes(narzedzie) || e.originalEvent.button !== 0) return;
+      e.originalEvent.preventDefault();
+      const wr = map.wrapLatLng(e.latlng);
+      const opcje = {
+        pane: 'ksztalty', renderer: rendKsztalty, interactive: false,
+        color: '#ffffff', weight: 1.5, dashArray: '5 5', fillColor: '#ffffff', fillOpacity: 0.12
+      };
+      zaznaczanie = {
+        typ: narzedzie,
+        pkt: [e.latlng],
+        ostatni: e.latlng,
+        dx: Math.round((e.latlng.lng - wr.lng) / 360) * 360,
+        klucz: null,
+        podglad: (narzedzie === 'prostokat' ? L.rectangle([e.latlng, e.latlng], opcje) : L.polygon([e.latlng], opcje)).addTo(map)
+      };
+      sprawdzKraj(e.latlng);
+    });
+
+    map.on('mousemove', e => {
+      const z = zaznaczanie;
+      if (!z) return;
+      if (!z.klucz) {
+        // Sprawdzamy też punkty pośrednie, żeby szybki ruch myszy nie przeskoczył kraju
+        const a = map.latLngToContainerPoint(z.ostatni), b = map.latLngToContainerPoint(e.latlng);
+        const kroki = Math.min(40, Math.ceil(a.distanceTo(b) / 5));
+        for (let i = 1; i <= kroki && !z.klucz; i++) {
+          const t = i / kroki;
+          sprawdzKraj(L.latLng(z.ostatni.lat + (e.latlng.lat - z.ostatni.lat) * t, z.ostatni.lng + (e.latlng.lng - z.ostatni.lng) * t));
+        }
+      }
+      z.ostatni = e.latlng;
+      if (z.typ === 'lasso' || z.typ === 'zajecie') {
+        const lp = z.pkt.at(-1);
+        if (map.latLngToContainerPoint(lp).distanceTo(map.latLngToContainerPoint(e.latlng)) >= 3) {
+          z.pkt.push(e.latlng);
+          z.podglad.setLatLngs(z.pkt);
+        }
+      } else {
+        z.podglad.setBounds(L.latLngBounds(z.pkt[0], e.latlng));
+      }
+    });
+
+    function anulujZaznaczanie() {
+      if (!zaznaczanie) return;
+      map.removeLayer(zaznaczanie.podglad);
+      zaznaczanie = null;
+    }
+
+    const bboxNakladaja = (a, b) => !(a[0] > b[2] || a[2] < b[0] || a[1] > b[3] || a[3] < b[1]);
+    function przytnij(ksztalty, kraj) {
+      return ksztalty.flatMap(sh => {
+        const g = turf.intersect(sh, kraj)?.geometry;
+        if (!g) return [];
+        return g.type === 'Polygon' ? [g.coordinates] : g.coordinates;
+      });
+    }
+    function najlepszyKraj(ksztalty) {
+      const bb = turf.bbox(turf.featureCollection(ksztalty));
+      let najK = null, najA = 0;
+      for (const [k, f] of Object.entries(daneKraje)) {
+        if (f.bbox && !bboxNakladaja(f.bbox, bb)) continue;
+        try {
+          const w = przytnij(ksztalty, f);
+          if (!w.length) continue;
+          const a = turf.area({ type: 'Feature', properties: {}, geometry: { type: 'MultiPolygon', coordinates: w } });
+          if (a > najA) { najA = a; najK = k; }
+        } catch { /* nieudane przecięcie – pomijamy ten kraj */ }
+      }
+      return najK;
+    }
+
+    function zakonczZaznaczanie() {
+      const z = zaznaczanie;
+      if (!z) return;
+      zaznaczanie = null;
+      map.removeLayer(z.podglad);
+      if (z.typ === 'zajecie') { zakonczZajecie(z); return; }
+
+      if (typeof turf === 'undefined') { alert('Nie wczytała się biblioteka Turf (potrzebny internet). Odśwież stronę.'); return; }
+      if (!Object.keys(daneKraje).length) { alert('Granice państw jeszcze się nie wczytały. Spróbuj za chwilę.'); return; }
+
+      const { dx } = z;
+      try {
+        let ksztalty;
+        if (z.typ === 'prostokat') {
+          const b = L.latLngBounds(z.pkt[0], z.ostatni);
+          if (Math.abs(b.getEast() - b.getWest()) < 0.05 || Math.abs(b.getNorth() - b.getSouth()) < 0.05) return;
+          ksztalty = [turf.bboxPolygon([b.getWest() - dx, b.getSouth(), b.getEast() - dx, b.getNorth()])];
+        } else {
+          if (z.pkt.length < 3) return;
+          const pierscien = z.pkt.map(p => [p.lng - dx, p.lat]);
+          const wielokat = turf.polygon([[...pierscien, pierscien[0]]]);
+          if (turf.area(wielokat) < 1) return;
+          ksztalty = [wielokat];
+          try {
+            const rozbite = turf.unkinkPolygon(wielokat).features;
+            if (rozbite.length) ksztalty = rozbite;
+          } catch { /* kształt bez samoprzecięć */ }
+        }
+
+        const klucz = z.klucz || najlepszyKraj(ksztalty);
+        if (!klucz) { alert('W zaznaczonym obszarze nie ma żadnego państwa.'); return; }
+        const wielokaty = przytnij(ksztalty, daneKraje[klucz]);
+        if (!wielokaty.length) { alert('W zaznaczonym obszarze nie ma terytorium tego państwa.'); return; }
+
+        const wiele = wielokaty.map(w => w.map(pier => pier.slice(0, -1).map(([lng, lat]) => [lat, lng])));
+        zapamietaj();
+        const styl = biezacyStyl();
+        // Flaga „auto” = flaga kraju, na którym leży zaznaczenie (w roku z osi czasu)
+        if (styl.wzor === 'flaga' && (!styl.flaga || styl.flaga === 'auto')) styl.flaga = flagaKraju(klucz, biezacyRok) || 'auto';
+        // narzedzie: 'prostokat' albo 'lasso' – którym narzędziem zaznaczono obszar (wybór przy eksporcie danych)
+        const s = { id: noweId(), typ: 'teren', auto: true, narzedzie: z.typ, wiele, styl, ...znacznikRoku() };
+        stan.ksztalty.push(s);
+        narysujKsztalt(s);
+        zapisz();
+      } catch (e) {
+        console.error(e);
+        alert('Nie udało się przyciąć zaznaczenia do granic państwa. Spróbuj prostszego kształtu.');
+      }
+    }
+    document.addEventListener('mouseup', zakonczZaznaczanie);
+
+    // ---------- Aneksje i okupacje (zakładka „Operacje wojskowe”) ----------
+    // Obszar zajęcia to zwykły obszar edytora z polem zajecie: { rodzaj, wladca, panstwo }.
+    // Styl wynika z rodzaju; obszar jest na mapie podkładowej częścią państwa „wladca”.
+    const RODZAJE_ZAJECIA = {
+      aneksja: { nazwa: 'Aneksja', opis: 'aneksja całego państwa', kolor: '#9c27b0', krycie: 0.55, kontur: '#ce93d8' },
+      czesc: { nazwa: 'Aneksja części terytorium', opis: 'aneksja części terytorium', kolor: '#9e9e9e', krycie: 0.5, kontur: null },
+      okupacja: { nazwa: 'Okupacja', opis: 'okupacja', kolor: '#1e88e5', krycie: 0.5, kontur: '#90caf9' }
+    };
+    const nazwaZajecia = z => `${RODZAJE_ZAJECIA[z.rodzaj].nazwa}: ${nazwaKraju(z.panstwo)} → ${nazwaKraju(z.wladca)}`;
+    function ustawRodzajZajecia(s, rodzaj, wladca) {
+      const r = RODZAJE_ZAJECIA[rodzaj];
+      s.zajecie = { ...s.zajecie, rodzaj, wladca };
+      s.styl = { kolor: r.kolor, kolor2: null, nasycenie: 100, krycie: r.krycie, wzor: 'jednolity', flaga: 'auto', grubosc: 4, przerywana: false };
+      if (r.kontur) s.kontur = r.kontur;
+      else delete s.kontur;
+    }
+
+    // Lista państw bieżącego roku do wyboru państwa anektującego / okupującego
+    function odswiezListeWladcow() {
+      const sel = $('zajecie-wladca');
+      if (!sel) return;
+      const poprzedni = sel.value;
+      const kraje = Object.keys(daneKraje).map(k => [k, nazwaKraju(k)]).sort((a, b) => a[1].localeCompare(b[1], 'pl'));
+      sel.replaceChildren(new Option('— wybierz państwo —', ''), ...kraje.map(([k, n]) => new Option(n, k)));
+      ustawWladceWLiscie(poprzedni);
+    }
+    function ustawWladceWLiscie(k) {
+      const sel = $('zajecie-wladca');
+      if (k && ![...sel.options].some(o => o.value === k)) sel.append(new Option(nazwaKraju(k), k));
+      sel.value = k ?? '';
+    }
+    function wczytajZajecieDoUI(z) {
+      if (!$('zajecie-rodzaj')) return;
+      $('zajecie-rodzaj').value = z.rodzaj;
+      ustawWladceWLiscie(z.wladca);
+    }
+
+    // Klik w państwo = zajęcie całego państwa; obrysowanie (przytrzymany przycisk) = zajęcie części
+    // (przycięte do państwa, w którym zaczęto). Aneksja całego państwa zawsze obejmuje całe państwo.
+    function zakonczZajecie(z) {
+      if (typeof turf === 'undefined' || !Object.keys(daneKraje).length) { alert('Granice państw jeszcze się nie wczytały. Spróbuj za chwilę.'); return; }
+      const rodzaj = $('zajecie-rodzaj').value;
+      const wladca = $('zajecie-wladca').value;
+      if (!wladca) { alert('Najpierw wybierz w panelu edytora państwo anektujące lub okupujące.'); return; }
+      const b = L.latLngBounds(z.pkt);
+      const rozmiar = map.latLngToContainerPoint(b.getNorthEast()).distanceTo(map.latLngToContainerPoint(b.getSouthWest()));
+      const calosc = rodzaj === 'aneksja' || z.pkt.length < 3 || rozmiar < 12;
+      let klucz = krajWPunkcie(z.pkt[0]) ?? z.klucz;
+      let wiele;
+      try {
+        if (calosc) {
+          if (!klucz) { alert('Kliknij państwo na mapie.'); return; }
+          wiele = doWielokatowEdytora(daneKraje[klucz].geometry);
+        } else {
+          const pierscien = z.pkt.map(p => [p.lng - z.dx, p.lat]);
+          let ksztalty = [turf.polygon([[...pierscien, pierscien[0]]])];
+          try {
+            const rozbite = turf.unkinkPolygon(ksztalty[0]).features;
+            if (rozbite.length) ksztalty = rozbite;
+          } catch { /* kształt bez samoprzecięć */ }
+          klucz = z.klucz || najlepszyKraj(ksztalty);
+          if (!klucz) { alert('W obrysowanym obszarze nie ma żadnego państwa.'); return; }
+          wiele = przytnij(ksztalty, daneKraje[klucz]).map(w => w.map(pier => pier.slice(0, -1).map(([lng, lat]) => [lat, lng])));
+        }
+      } catch (e) {
+        console.error(e);
+        alert('Nie udało się wyznaczyć obszaru. Spróbuj prostszego kształtu.');
+        return;
+      }
+      if (!wiele?.length) { alert('W obrysowanym obszarze nie ma terytorium tego państwa.'); return; }
+      if (klucz === wladca) { alert('Państwo nie może zająć własnego terytorium – wybierz inne państwo anektujące lub okupujące.'); return; }
+      zapamietaj();
+      const s = { id: noweId(), typ: 'teren', auto: true, wiele, zajecie: { rodzaj, wladca, panstwo: klucz }, ...znacznikRoku() };
+      ustawRodzajZajecia(s, rodzaj, wladca);
+      s.nazwa = nazwaZajecia(s.zajecie);
+      stan.ksztalty.push(s);
+      narysujKsztalt(s);
+      zapisz();
+      odswiezPodkladJesliTrzeba();
+    }
+
+    // Zmiana rodzaju lub państwa zajmującego przy zaznaczonym obszarze (narzędzie „Edytuj obiekt”)
+    function zmianaZajecia() {
+      if (narzedzie !== 'edycja' || !wybrany) return;
+      const s = znajdz(wybrany.id);
+      if (!s?.zajecie) return;
+      const wladca = $('zajecie-wladca').value || s.zajecie.wladca;
+      if (wladca === s.zajecie.panstwo) {
+        alert('Państwo nie może zająć własnego terytorium.');
+        wczytajZajecieDoUI(s.zajecie);
+        return;
+      }
+      zapamietaj();
+      const automatycznaNazwa = s.nazwa === nazwaZajecia(s.zajecie);
+      ustawRodzajZajecia(s, $('zajecie-rodzaj').value, wladca);
+      if (automatycznaNazwa) s.nazwa = nazwaZajecia(s.zajecie);
+      wczytajStylDoUI(s.styl);
+      narysujKsztalt(s);
+      zapisz();
+      odswiezPodkladJesliTrzeba();
+      if (obiektWOknie?.id === s.id) otworzOkno(s);
+    }
+    if ($('zajecie-rodzaj')) {
+      $('zajecie-rodzaj').addEventListener('change', zmianaZajecia);
+      $('zajecie-wladca').addEventListener('change', zmianaZajecia);
+    }
+
+    // Gotowa aneksja / okupacja: edycja na własnej kopii, która zastępuje oryginał na mapie
+    // (usunięcie kopii przywraca oryginał)
+    function edytujKopieZajecia(s, dx) {
+      if (!s.wiele?.length) return;
+      if (!confirm(`„${nazwaObiektu(s)}” to gotowy obiekt mapy. Utworzyć jego kopię do edycji? Kopia zastąpi go na mapie, a jej usunięcie przywróci oryginał.`)) return;
+      zapamietaj();
+      const kopia = {
+        id: noweId(), typ: 'teren', auto: true, wiele: JSON.parse(JSON.stringify(s.wiele)),
+        nazwa: s.nazwa, opis: s.zrodlo?.opis ?? s.opis ?? '', styl: { ...s.styl }, zajecie: { ...s.zajecie },
+        zastepuje: s.id, rok: s.rok, rokDo: s.rokDo
+      };
+      if (s.kontur) kopia.kontur = s.kontur;
+      if (s.srodekFlagi) kopia.srodekFlagi = s.srodekFlagi;
+      stan.ksztalty.push(kopia);
+      zapisz();
+      przerysujObiekty();                  // oryginał znika z mapy, podkład się odświeża
+      wybierz(kopia.id, dx);
+    }
+
+    // ---------- Znaczniki ----------
+    // Znacznik z powiększonym polem klikalności: widoczne kółko + większe, przezroczyste kółko nad nim
+    function dodajZnacznik(grupa, latlng, wyglad, { dymek, klik, popup } = {}) {
+      const promien = wyglad.radius ?? 7;
+      const kolko = L.circleMarker(latlng, { pane: 'punkty', ...wyglad, radius: promien, interactive: false });
+      const pole = L.circleMarker(latlng, { pane: 'punkty', radius: 15, stroke: false, fillColor: '#000', fillOpacity: 0 });
+      if (dymek) pole.bindTooltip(dymek, { direction: 'top', offset: [0, -10], className: 'dymek-obiektu' });
+      if (popup) pole.bindPopup(popup);
+      if (klik) pole.on('click', klik);
+      pole.on('mouseover', () => kolko.setRadius(promien + 2));
+      pole.on('mouseout', () => kolko.setRadius(promien));
+      grupa.addLayer(kolko).addLayer(pole);
+      return { kolko, pole };
+    }
+
+    // Znaczniki leżące bardzo blisko siebie (np. kilka w jednym mieście) są na ekranie rozsuwane,
+    // żeby się nie zasłaniały; cienka linia z kropką prowadzi od znacznika do jego prawdziwego miejsca.
+    // Dane obiektów się nie zmieniają – rozsunięcie liczone jest od nowa po każdej zmianie przybliżenia.
+    const ODSTEP_ZNACZNIKOW = 22;        // najmniejsza odległość środków znaczników na ekranie (px)
+    const ROZSUWANIE_OD_ZOOMU = 4;       // na widoku całego świata znaczników jest za dużo, by je rozsunąć
+    const ODNOSNIK_OD_PX = 6;            // linia do prawdziwego miejsca dopiero przy wyraźnym przesunięciu
+    let rozsuwane = [];                  // [{ ll, kopie: [{ dx, kolko, pole }] }]
+
+    function rozsunZnaczniki() {
+      grupaOdnosnikow.clearLayers();
+      if (!rozsuwane.length) return;
+      const z = map.getZoom();
+      const prawdziwe = rozsuwane.map(r => map.project(r.ll, z));
+      const poz = prawdziwe.map(p => p.clone());
+      if (z >= ROZSUWANIE_OD_ZOOMU) {
+        // Pary, które po rozsunięciu mogą się zetknąć (na ekranie niedaleko siebie)
+        const pary = [];
+        for (let i = 0; i < poz.length; i++) {
+          for (let j = i + 1; j < poz.length; j++) {
+            if (Math.abs(poz[i].x - poz[j].x) < 150 && Math.abs(poz[i].y - poz[j].y) < 150) pary.push([i, j]);
+          }
+        }
+        // Odpychanie par znaczników, które na ekranie są bliżej niż ODSTEP_ZNACZNIKOW (wzajemny układ zostaje zachowany)
+        for (let krok = 0; krok < 300; krok++) {
+          let ruch = false;
+          for (const [i, j] of pary) {
+            let vx = poz[j].x - poz[i].x, vy = poz[j].y - poz[i].y;
+            const d = Math.hypot(vx, vy);
+            if (d >= ODSTEP_ZNACZNIKOW - 0.5) continue;
+            if (d < 0.01) { const kat = (i * 7 + j) * 2.39996; vx = Math.cos(kat); vy = Math.sin(kat); }   // ten sam punkt
+            else { vx /= d; vy /= d; }
+            const pol = (ODSTEP_ZNACZNIKOW - d) / 2;
+            poz[i].x -= vx * pol; poz[i].y -= vy * pol;
+            poz[j].x += vx * pol; poz[j].y += vy * pol;
+            ruch = true;
+          }
+          if (!ruch) break;
+        }
+      }
+      const kropki = new Set();
+      rozsuwane.forEach((r, i) => {
+        const przes = poz[i].subtract(prawdziwe[i]);
+        const dlugosc = Math.hypot(przes.x, przes.y);
+        for (const k of r.kopie) {
+          const ll = L.latLng(r.ll.lat, r.ll.lng + k.dx);
+          const pokaz = dlugosc > 0.5 ? map.unproject(map.project(ll, z).add(przes), z) : ll;
+          k.kolko.setLatLng(pokaz);
+          k.pole.setLatLng(pokaz);
+          if (dlugosc < ODNOSNIK_OD_PX) continue;
+          grupaOdnosnikow.addLayer(L.polyline([ll, pokaz], { pane: 'odnosniki', color: '#fff', weight: 1, opacity: 0.55, interactive: false }));
+          const klucz = `${ll.lat},${ll.lng}`;
+          if (!kropki.has(klucz)) {
+            kropki.add(klucz);
+            grupaOdnosnikow.addLayer(L.circleMarker(ll, { pane: 'odnosniki', radius: 2, stroke: false, fillColor: '#fff', fillOpacity: 0.85, interactive: false }));
+          }
+        }
+      });
+    }
+    map.on('zoomend', rozsunZnaczniki);
+
+    function narysujPunkty() {
+      grupaPunktow.clearLayers();
+      warstwyPunktow.clear();
+      rozsuwane = [];
+      for (const p of [...stan.punkty, ...gotoweZnaczniki]) {
+        if (!widoczny(p)) continue;
+        const wyglad = { color: p.staly ? '#0c0f1f' : '#dfe3ff', weight: p.staly ? 2 : 1.5, fillColor: p.kolor, fillOpacity: 0.95 };
+        const kopie = KOPIE.map(dx => ({
+          dx,
+          ...dodajZnacznik(grupaPunktow, [p.lat, p.lng + dx], wyglad, {
+            dymek: esc(nazwaObiektu(p)),
+            klik: e => {
+              if (![null, 'edycja', 'gumka'].includes(narzedzie)) return;   // narzędzia rysowania mają pierwszeństwo
+              L.DomEvent.stopPropagation(e);
+              otworzOkno(p);
+            }
+          })
+        }));
+        rozsuwane.push({ ll: L.latLng(p.lat, p.lng), kopie });
+        warstwyPunktow.set(p.id, kopie.flatMap(k => [k.kolko, k.pole]));
+      }
+      rozsunZnaczniki();
+      ustawWyroznienie();
+    }
+
+    // Dymki z punktów i warstw danych nie otwierają się w trakcie rysowania
+    map.on('popupopen', () => {
+      if ([...LINIE_RYSOWANE, 'prostokat', 'lasso'].includes(narzedzie)) map.closePopup();
+    });
+
+    // ---------- Kliknięcia w mapę ----------
+    map.on('click', e => {
+      if (LINIE_RYSOWANE.includes(narzedzie)) {
+        if (!rys) { rys = { typ: narzedzie, pkt: [] }; pasekRysowania.hidden = false; }
+        let lng;
+        if (!rys.pkt.length) {
+          lng = map.wrapLatLng(e.latlng).lng;
+        } else {
+          // kolejny punkt po tej samej stronie linii zmiany daty co poprzedni
+          const poprzedni = rys.pkt.at(-1)[1];
+          lng = poprzedni + ((((e.latlng.lng - poprzedni + 180) % 360) + 360) % 360 - 180);
+        }
+        rys.pkt.push([e.latlng.lat, lng]);
+        odswiezPodglad();
+      } else if (narzedzie === 'punkt') {
+        const nazwa = prompt('Nazwa znacznika:')?.trim();
+        if (!nazwa) return;
+        const opis = prompt('Opis (może być pusty):') ?? '';
+        const ll = map.wrapLatLng(e.latlng);
+        const st = biezacyStyl();
+        zapamietaj();
+        stan.punkty.push({ id: noweId(), nazwa, opis, lat: ll.lat, lng: ll.lng, kolor: kolorZNasyceniem(st.kolor, st.nasycenie), ...znacznikRoku() });
+        narysujPunkty();
+        zapisz();
+      } else if (narzedzie === 'edycja') {
+        wybierz(null);
+      }
+    });
+
+    // ---------- Okno z opisem obiektu (pół ekranu) ----------
+    const okno = el('div', { id: 'okno-obiektu', hidden: true, role: 'dialog', 'aria-modal': 'false' });
+    document.body.append(okno);
+
+    function granicePunktow(s) {
+      if (s.lat != null) return L.latLngBounds([[s.lat, s.lng], [s.lat, s.lng]]);
+      const pts = s.auto ? (s.wiele ?? []).flat(2) : (s.pkt ?? []);
+      return pts.length ? L.latLngBounds(pts) : null;
+    }
+    // Przybliża mapę do obiektu, zostawiając miejsce na otwarte okno i panele
+    function pokazNaMapie(s) {
+      const b = granicePunktow(s);
+      if (!b) return;
+      const prawo = okno.hidden ? 340 : okno.offsetWidth + 40;
+      map.flyToBounds(b, { paddingTopLeft: [300, 90], paddingBottomRight: [prawo, 60], maxZoom: s.lat != null ? 6 : 7, duration: 0.8 });
+    }
+    function zamknijOkno() {
+      okno.hidden = true;
+      okno.replaceChildren();
+      obiektWOknie = null;
+      ustawWyroznienie();
+    }
+    // Aktualna wersja własnego obiektu (po cofnięciu / ponowieniu obiekty w stanie są nowe)
+    function aktualnyObiekt(s) {
+      if (s.staly) return s;
+      return stan.ksztalty.find(x => x.id === s.id) ?? stan.punkty.find(x => x.id === s.id) ?? null;
+    }
+    const akapity = tekst => tekst.split(/\n\s*\n/).map(a => `<p>${esc(a.trim()).replace(/\n/g, '<br>')}</p>`).join('');
+
+    function otworzOkno(obiekt) {
+      const s = aktualnyObiekt(obiekt);
+      if (!s) { zamknijOkno(); return; }
+      obiektWOknie = s;
+      ustawWyroznienie();
+      const T = TYPY_OBIEKTOW[typObiektu(s)];
+      const z = s.zrodlo ?? s;
+      const kat = s.staly ? GOTOWE?.kategorie.find(k => k.id === s.kat) : null;
+      const meta = [];
+      if (z.data) meta.push(['Data', z.data]);
+      else if (s.rok != null) meta.push(['Lata', s.rokDo != null && s.rokDo !== s.rok ? `${s.rok}–${s.rokDo}` : String(s.rok)]);
+      if (z.zaleznyOd) meta.push(['Zależność', z.zaleznyOd + (z.status ? ` – ${z.status}` : '')]);
+      else if (s.zajecie && RODZAJE_ZAJECIA[s.zajecie.rodzaj]) {
+        meta.push(['Zależność', `${nazwaKraju(s.zajecie.wladca)} – ${RODZAJE_ZAJECIA[s.zajecie.rodzaj].opis}`]);
+      }
+      if (z.strona) meta.push([typObiektu(s) === 'deportacja' ? 'Sprawca' : 'Strona', z.strona]);
+      if (z.liczba) meta.push(['Liczba osób', z.liczba]);
+      const opis = String(z.opis ?? '').trim();
+      const edycja = !s.staly && edytorOtwarty;
+
+      okno.innerHTML = `
+        <div class="oo-pasek">
+          <span class="oo-typ"><i class="oo-kolor" style="background:${esc(kolorObiektu(s))}"></i>${T.ikona} ${T.jeden} · ${esc(kat ? kat.nazwa : 'Moje obiekty')}</span>
+          <button class="btn" data-akcja="zamknij" title="Zamknij (Esc)">✕</button>
+        </div>
+        <h2>${esc(nazwaObiektu(s))}</h2>
+        ${gdy(meta.length, `<dl class="oo-meta">${meta.map(([n, w]) => `<dt>${esc(n)}</dt><dd>${esc(w)}</dd>`).join('')}</dl>`)}
+        <div class="oo-opis">${opis ? akapity(opis) : `<p class="oo-brak">Brak opisu.${s.staly ? '' : ' Otwórz edytor, aby go dodać.'}</p>`}</div>
+        ${gdy(cfg.zestawy, blokZestawowOkna(s))}
+        ${gdy(edycja, `
+          <form class="oo-edycja" data-akcja="formularz">
+            <b>Edycja obiektu</b>
+            <label>Nazwa<input name="nazwa" maxlength="100"></label>
+            <label>Opis (pusta linia rozdziela akapity)<textarea name="opis" rows="9"></textarea></label>
+            ${gdy(cfg.lata, '<div class="oo-lata">Widoczny w latach <input type="number" name="od"> – <input type="number" name="do"></div>')}
+            <div class="oo-akcje">
+              <button class="btn aktywny" type="submit">Zapisz zmiany</button>
+              <button class="btn niebezp" type="button" data-akcja="usun">Usuń obiekt</button>
+            </div>
+          </form>`)}`;
+      okno.hidden = false;
+
+      const form = okno.querySelector('form');
+      if (!form) return;
+      form.elements.nazwa.value = s.nazwa ?? '';
+      form.elements.opis.value = s.opis ?? '';
+      if (cfg.lata) {
+        form.elements.od.value = s.rok ?? '';
+        form.elements.do.value = s.rok != null ? (s.rokDo ?? s.rok) : '';
+      }
+    }
+
+    function zapiszObiektZOkna(form) {
+      const o = obiektWOknie && aktualnyObiekt(obiektWOknie);
+      if (!o) { zamknijOkno(); return; }
+      zapamietaj();
+      const nazwa = form.elements.nazwa.value.trim();
+      if (nazwa) o.nazwa = nazwa;
+      else if (o.lat == null) delete o.nazwa;          // znacznik musi mieć nazwę
+      o.opis = form.elements.opis.value.trim();
+      if (cfg.lata) {
+        const od = parseInt(form.elements.od.value, 10);
+        const doRoku = parseInt(form.elements.do.value, 10);
+        if (Number.isNaN(od)) {
+          delete o.rok;
+          delete o.rokDo;
+        } else {
+          o.rok = Math.max(cfg.lata.od, Math.min(cfg.lata.do, od));
+          o.rokDo = Number.isNaN(doRoku) ? o.rok : Math.max(o.rok, Math.min(cfg.lata.do, doRoku));
+        }
+      }
+      zapisz();
+      przerysujObiekty();
+      if (widoczny(o)) otworzOkno(o);
+      else zamknijOkno();
+    }
+
+    function usunObiektZOkna() {
+      const o = obiektWOknie && aktualnyObiekt(obiektWOknie);
+      if (!o || !confirm(`Usunąć obiekt „${nazwaObiektu(o)}”?`)) return;
+      if (o.lat != null) {
+        zapamietaj();
+        stan.punkty = stan.punkty.filter(x => x.id !== o.id);
+        oczyscZestawy();
+        narysujPunkty();
+        zapisz();
+      } else {
+        usunKsztalt(o.id);
+      }
+      zamknijOkno();
+    }
+
+    // Zestawy w oknie obiektu: do których należy obiekt oraz przyciski „Dodaj do zestawu” i „Usuń z zestawu”
+    // (każdy rozwija listę zestawów do wyboru)
+    function blokZestawowOkna(s) {
+      const nalezy = zestawyObiektu(s);
+      const wlasne = nalezy.filter(z => !z.staly);
+      const nazwy = nalezy.map(z => `<b>${esc(z.nazwa)}</b>${z.staly ? ' <i class="ze-z-pliku">(z pliku)</i>' : ''}`).join(', ');
+      return `
+        <div class="oo-zestawy">
+          <div class="oo-zestawy-info">${nalezy.length ? `🗂 W zestawach: ${nazwy}` : '🗂 Obiekt nie należy do żadnego zestawu.'}</div>
+          <div class="oo-akcje">
+            <button class="btn" type="button" data-akcja="zestaw-dodaj">＋ Dodaj do zestawu</button>
+            <button class="btn" type="button" data-akcja="zestaw-usun"${wlasne.length ? '' : ' disabled title="Obiekt nie należy do żadnego z Twoich zestawów"'}>− Usuń z zestawu</button>
+          </div>
+          <div class="oo-menu" hidden></div>
+        </div>`;
+    }
+    function menuZestawowOkna(rodzaj) {
+      const menu = okno.querySelector('.oo-menu');
+      const s = obiektWOknie && aktualnyObiekt(obiektWOknie);
+      if (!menu || !s) return;
+      if (!menu.hidden && menu.dataset.rodzaj === rodzaj) { menu.hidden = true; return; }
+      const idy = idyObiektu(s);
+      const zawiera = z => z.obiekty.some(o => idy.includes(o.id));
+      const lista = stan.zestawy.filter(z => (rodzaj === 'dodaj') !== zawiera(z));
+      menu.dataset.rodzaj = rodzaj;
+      menu.replaceChildren(...[
+        el('b', { textContent: rodzaj === 'dodaj' ? 'Dodaj do zestawu:' : 'Usuń z zestawu:' }),
+        ...lista.map(z => el('button', { className: 'btn', type: 'button', dataset: { akcja: `zestaw-${rodzaj}-wybor`, zestaw: z.id } },
+          el('span', { textContent: z.nazwa }), el('small', { textContent: z.obiekty.length }))),
+        rodzaj === 'dodaj' && !lista.length && el('span', {
+          className: 'oo-brak', textContent: stan.zestawy.length ? 'Obiekt jest już we wszystkich Twoich zestawach.' : 'Nie masz jeszcze zestawów.'
+        }),
+        rodzaj === 'dodaj' && el('button', { className: 'btn', type: 'button', dataset: { akcja: 'zestaw-nowy' }, textContent: '＋ Nowy zestaw z tym obiektem…' })
+      ].filter(Boolean));
+      menu.hidden = false;
+    }
+    function akcjaZestawuOkna(akcja, cel) {
+      const s = obiektWOknie && aktualnyObiekt(obiektWOknie);
+      if (!s) return;
+      if (akcja === 'zestaw-dodaj' || akcja === 'zestaw-usun') { menuZestawowOkna(akcja.slice(7)); return; }
+      if (akcja === 'zestaw-dodaj-wybor') dodajDoZestawu(cel.dataset.zestaw, s);
+      else if (akcja === 'zestaw-usun-wybor') usunZZestawu(cel.dataset.zestaw, idyObiektu(s));
+      else if (akcja === 'zestaw-nowy') {
+        const nazwa = prompt('Nazwa nowego zestawu:')?.trim();
+        if (!nazwa) return;
+        zapamietaj();
+        nowyZestaw(nazwa, '', [wpisZestawu(s)]);
+        zmianaZestawow();
+      }
+      otworzOkno(s);
+    }
+
+    okno.addEventListener('click', e => {
+      const cel = e.target.closest('[data-akcja]');
+      const akcja = cel?.dataset.akcja;
+      if (akcja === 'zamknij') zamknijOkno();
+      else if (akcja === 'usun') usunObiektZOkna();
+      else if (akcja?.startsWith('zestaw-')) akcjaZestawuOkna(akcja, cel);
+    });
+    okno.addEventListener('submit', e => {
+      e.preventDefault();
+      zapiszObiektZOkna(e.target);
+    });
+
+    // Kliknięcie poza oknem (bez przeciągania mapy) zamyka je.
+    // Wyjątek: przycisk „Edytor”, który przełącza w oknie formularz edycji.
+    let poczatekKlikniecia = null;
+    document.addEventListener('pointerdown', e => {
+      const naZewnatrz = !okno.hidden && !okno.contains(e.target) && !e.target.closest?.('#edytor-przycisk');
+      poczatekKlikniecia = naZewnatrz ? { x: e.clientX, y: e.clientY } : null;
+    }, true);
+    document.addEventListener('pointerup', e => {
+      const p = poczatekKlikniecia;
+      poczatekKlikniecia = null;
+      if (p && Math.hypot(e.clientX - p.x, e.clientY - p.y) < 6) zamknijOkno();
+    }, true);
+
+    // Przełącznik włącz / wyłącz (panel obiektów i panel zestawów)
+    function przelacznik(wlaczony, zmiana) {
+      const pole = el('input', { type: 'checkbox', checked: wlaczony, onchange: () => zmiana(pole.checked) });
+      return el('label', { className: 'przelacznik', title: wlaczony ? 'Ukryj na mapie' : 'Pokaż na mapie', onclick: e => e.stopPropagation() }, pole, el('span'));
+    }
+
+    // ---------- Oś czasu i panel obiektów (mapa historyczna) ----------
+    if (cfg.lata) {
+      const { od: pierwszy, do: ostatni } = cfg.lata;
+      document.body.append(el('div', { id: 'os-czasu', className: 'panel' }));
+      $('os-czasu').innerHTML = `
+        <button class="btn" id="rok-wstecz" title="Rok wstecz">◀</button>
+        <div class="os-tor">
+          <input id="rok-suwak" type="range" min="${pierwszy}" max="${ostatni}" step="1">
+          <div class="os-znaczniki" id="os-znaczniki"></div>
+        </div>
+        <button class="btn" id="rok-dalej" title="Rok naprzód">▶</button>
+        <input id="rok-etykieta" type="number" min="${pierwszy}" max="${ostatni}" title="Kliknij i wpisz rok, potem Enter">`;
+
+      const suwak = $('rok-suwak');
+      const poleRoku = $('rok-etykieta');
+      let opoznienie = null;
+      // Znaczniki ważnych lat pod suwakiem (cfg.lata.znaczniki). Etykiety, które by na siebie
+      // nachodziły, trafiają do kolejnych rzędów; układ liczony od nowa przy zmianie szerokości.
+      const pasekZnacznikow = $('os-znaczniki');
+      const lataZnacznikow = [...new Set(cfg.lata.znaczniki ?? [])].filter(r => r >= pierwszy && r <= ostatni).sort((a, b) => a - b);
+      const KCIUK = 16, WYS_RZEDU = 12, ODSTEP = 3;
+      const etykiety = lataZnacznikow.map(r => el('button', {
+        type: 'button', className: 'os-znacznik', textContent: r, title: `Przejdź do ${r} r.`, onclick: () => ustawRok(r)
+      }));
+      pasekZnacznikow.append(...etykiety);
+      function ulozZnaczniki() {
+        const szer = suwak.offsetWidth;
+        if (!szer || !etykiety.length) return;
+        const konceRzedow = [];
+        etykiety.forEach((e, i) => {
+          const x = KCIUK / 2 + (lataZnacznikow[i] - pierwszy) / (ostatni - pierwszy) * (szer - KCIUK);
+          const w = e.offsetWidth;
+          let rzad = konceRzedow.findIndex(koniec => koniec + ODSTEP <= x - w / 2);
+          if (rzad < 0) rzad = konceRzedow.length;
+          konceRzedow[rzad] = x + w / 2;
+          e.style.left = `${x}px`;
+          e.style.top = `${rzad * WYS_RZEDU}px`;
+          e.style.setProperty('--kreska', `${rzad * WYS_RZEDU + 4}px`);
+        });
+        pasekZnacznikow.style.height = `${konceRzedow.length * WYS_RZEDU + 2}px`;
+      }
+      new ResizeObserver(ulozZnaczniki).observe(suwak);
+
+      const ustawRok = r => {
+        r = Math.max(pierwszy, Math.min(ostatni, r));
+        suwak.value = r;
+        poleRoku.value = r;
+        etykiety.forEach((e, i) => e.classList.toggle('aktywny', lataZnacznikow[i] === r));
+        clearTimeout(opoznienie);
+        opoznienie = setTimeout(() => wczytajRok(r), 120);
+      };
+      przejdzDoRoku = ustawRok;
+
+      suwak.addEventListener('input', () => ustawRok(+suwak.value));
+      poleRoku.addEventListener('focus', () => poleRoku.select());
+      poleRoku.addEventListener('change', () => {
+        const r = parseInt(poleRoku.value, 10);
+        ustawRok(Number.isNaN(r) ? +suwak.value : r);
+      });
+      poleRoku.addEventListener('keydown', e => {
+        if (e.key === 'Enter') poleRoku.blur();
+        else if (e.key === 'Escape') { poleRoku.value = suwak.value; poleRoku.blur(); }
+      });
+      $('rok-wstecz').addEventListener('click', () => ustawRok(+suwak.value - 1));
+      $('rok-dalej').addEventListener('click', () => ustawRok(+suwak.value + 1));
+
+      // ----- Panel po prawej: kategorie → podkategorie (typy) → obiekty, każdy poziom z przełącznikiem -----
+      const panel = el('div', { id: 'panel-obiektow', className: 'panel' });
+      panel.innerHTML = `
+        <button type="button" class="po-naglowek" id="po-naglowek" aria-expanded="true" aria-controls="po-reszta">
+          <b>Obiekty na mapie</b><span id="po-rok"></span><span class="po-strzalka" aria-hidden="true">▾</span>
+        </button>
+        <div id="po-reszta">
+          <div class="po-rodzaje" id="po-rodzaje" role="group" aria-label="Rodzaje obiektów"></div>
+          <div class="po-podpowiedz">Najedź na obiekt na mapie, aby zobaczyć jego nazwę. Kliknij go, aby przeczytać opis.</div>
+          <div class="ze-info" id="po-zestawy-info" hidden></div>
+          <div class="po-narzedzia">
+            <button type="button" class="btn" id="po-wlacz" title="Włącz wszystkie kategorie (np. „Terytoria zależne USA”)">Włącz wszystko</button>
+            <button type="button" class="btn" id="po-wylacz" title="Wyłącz wszystkie kategorie (np. „Terytoria zależne USA”)">Wyłącz wszystko</button>
+          </div>
+          <label class="po-panstwo" title="Pokaż tylko obiekty związane z wybranym państwem">
+            <span>Państwo</span><select id="po-panstwo"></select>
+          </label>
+          <input type="search" id="po-szukaj" class="po-szukaj" placeholder="Szukaj obiektu (nazwa, data, opis)…" autocomplete="off"
+                 title="Enter otwiera pierwszy znaleziony obiekt, Esc czyści pole">
+          <div id="po-lista"></div>
+          <div class="po-legenda">
+            <span><i class="lg lg-pasy"></i>kolonia, protektorat, mandat</span>
+            <span><i class="lg lg-pelny"></i>aneksja części terytorium</span>
+            <span><i class="lg lg-panstwo"></i>aneksja całego państwa (mała flaga państwa zaanektowanego)</span>
+            <span><i class="lg lg-okupacja"></i>okupacja (mała flaga państwa okupowanego)</span>
+            <span><i class="lg lg-kropki"></i>państwo marionetkowe lub satelickie</span>
+            <span><i class="lg lg-linia lg-ruch"></i>ruch wojsk</span>
+            <span><i class="lg lg-linia lg-deportacja"></i>deportacja ludności</span>
+            <small>Obszary zaanektowane i okupowane należą na mapie do państwa anektującego lub okupującego. Kolor kolonii i państw zależnych oznacza państwo, od którego zależą. Kolor strzałki oznacza stronę albo sprawcę.</small>
+          </div>
+        </div>`;
+      document.body.append(panel);
+      const lista = $('po-lista');
+      const rozwiniete = new Set();      // klucze rozwiniętych kategorii i podkategorii
+      const KOLEJNOSC_TYPOW = ['znacznik', 'obszar', 'ruch', 'deportacja', 'szlak'];
+
+      // Całe pole nagłówka zwija i rozwija panel (stan jest zapamiętywany)
+      const KLUCZ_ZWINIECIA = `${KLUCZ}-panel-zwiniety`;
+      const ustawZwiniecie = zwiniety => {
+        $('po-reszta').hidden = zwiniety;
+        panel.classList.toggle('zwiniety', zwiniety);
+        $('po-naglowek').setAttribute('aria-expanded', String(!zwiniety));
+        pamiec.zapisz(KLUCZ_ZWINIECIA, zwiniety);
+      };
+      $('po-naglowek').addEventListener('click', () => ustawZwiniecie(!$('po-reszta').hidden));
+      ustawZwiniecie(pamiec.czytaj(KLUCZ_ZWINIECIA, false) === true);
+
+      // Obiekty bieżącego roku (obszar bez geometrii w tym roku nie trafia do listy)
+      const wlasneWRoku = () => [...stan.punkty, ...stan.ksztalty].filter(wRoku);
+      const gotoweWRoku = () => [...gotoweZnaczniki, ...gotoweKsztalty].filter(s => wRoku(s) && !(s.auto && !s.wiele) && !zastapiony(s));
+
+      // Obiekty widoczne w bieżącym roku (i pasujące do wybranego państwa), pogrupowane:
+      // kategoria nadrzędna → kategoria → typ → lista. „Moje obiekty” są osobną kategorią na górze.
+      // Wyszukiwanie w panelu: każde słowo zapytania musi być początkiem jakiegoś słowa w nazwie, dacie, statusie,
+      // stronie, opisie obiektu albo w nazwie jego kategorii i kategorii nadrzędnej (bez względu na wielkość
+      // liter i polskie znaki). Zawęża tylko listę – nie mapę.
+      const poleSzukania = $('po-szukaj');
+      let slowaSzukania = [];
+      const naSlowa = t => bezOgonkow(t).replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+      // Odmiana: od słowa z zapytania (min. 5 liter) odcinamy końcowe samogłoski, by „kampania” znalazła
+      // też „kampanii”, a „Warszawa” – „Warszawie” (zostają co najmniej 4 litery)
+      const rdzen = w => {
+        if (w.length < 5 || /^\d+$/.test(w)) return w;
+        const r = w.replace(/[aeiouy]{1,2}$/, '');
+        return r.length >= 4 ? r : w.slice(0, 4);
+      };
+      function tekstDoSzukania(s) {
+        const z = s.zrodlo ?? s;
+        const kat = s.staly ? GOTOWE?.kategorie.find(k => k.id === s.kat) : null;
+        const nad = kat ? GOTOWE?.nadrzedne?.find(n => n.id === kat.nadrzedna) : null;
+        const t = () => ` ${naSlowa([nazwaObiektu(s), z.data, z.status, z.zaleznyOd, z.strona, z.opis,
+          kat?.nazwa ?? (s.staly ? '' : 'Moje obiekty'), nad?.nazwa].filter(Boolean).join(' '))}`;
+        return s.staly ? (s.szuk ??= t()) : t();     // własne obiekty mogą się zmieniać – bez zapamiętywania
+      }
+      const pasujeDoSzukania = s => !slowaSzukania.length || slowaSzukania.every(w => tekstDoSzukania(s).includes(` ${w}`));
+      let czasSzukania = null;
+      poleSzukania.addEventListener('input', () => {
+        clearTimeout(czasSzukania);
+        czasSzukania = setTimeout(() => {
+          slowaSzukania = naSlowa(poleSzukania.value).split(' ').filter(Boolean).map(rdzen);
+          lista.scrollTop = 0;
+          odswiezPanel();
+        }, 150);
+      });
+      poleSzukania.addEventListener('keydown', e => {
+        if (e.key === 'Escape' && poleSzukania.value) {
+          e.stopPropagation();
+          poleSzukania.value = '';
+          poleSzukania.dispatchEvent(new Event('input'));
+        } else if (e.key === 'Enter' && pierwszyWynik) {
+          otworzOkno(pierwszyWynik);
+          pokazNaMapie(pierwszyWynik);
+        }
+      });
+      let pierwszyWynik = null;          // pierwszy obiekt na liście wyników (Enter go otwiera)
+
+      function grupyObiektow() {
+        const doGrup = obiekty => {
+          const typy = {};
+          for (const s of obiekty) (typy[typObiektu(s)] ??= []).push(s);
+          return typy;
+        };
+        const filtr = s => pasujeDoPanstwa(s) && pasujeDoSzukania(s);
+        const moje = doGrup(wlasneWRoku().filter(filtr));
+        const gotowe = gotoweWRoku().filter(filtr);
+        const kategorie = [];
+        for (const k of GOTOWE?.kategorie ?? []) {
+          const typy = doGrup(gotowe.filter(s => s.kat === k.id));
+          if (Object.keys(typy).length) kategorie.push({ ...k, typy });
+        }
+        const nadrzedne = (GOTOWE?.nadrzedne ?? []).map(n => ({ ...n, kategorie: kategorie.filter(k => k.nadrzedna === n.id) }));
+        return {
+          moje: Object.keys(moje).length ? { id: 'moje', nazwa: 'Moje obiekty', opis: 'Obiekty dodane przez Ciebie w edytorze.', typy: moje } : null,
+          nadrzedne,
+          bezNadrzednej: kategorie.filter(k => !nadrzedne.some(n => n.id === k.nadrzedna))   // starszy format danych
+        };
+      }
+      const ileWKategorii = g => KOLEJNOSC_TYPOW.reduce((suma, t) => suma + (g.typy[t]?.length ?? 0), 0);
+
+      // Lista państw: tylko te, z którymi związany jest jakiś obiekt w bieżącym roku (z liczbą obiektów)
+      const wyborPanstwa = $('po-panstwo');
+      function odswiezWyborPanstwa() {
+        const obiekty = [...wlasneWRoku(), ...gotoweWRoku()];
+        const ile = new Map();
+        for (const s of obiekty) for (const p of panstwaObiektu(s)) ile.set(p, (ile.get(p) ?? 0) + 1);
+        const wybrane = widokObiektow.panstwo;
+        if (wybrane && !ile.has(wybrane)) ile.set(wybrane, 0);
+        const opcje = [...ile].sort((a, b) => a[0].localeCompare(b[0], 'pl'));
+        wyborPanstwa.replaceChildren(
+          el('option', { value: '', textContent: `Wszystkie państwa (${obiekty.length})` }),
+          ...opcje.map(([p, n]) => el('option', { value: p, textContent: `${p} (${n})` }))
+        );
+        wyborPanstwa.value = wybrane ?? '';
+        wyborPanstwa.closest('.po-panstwo').classList.toggle('aktywny', Boolean(wybrane));
+      }
+      wyborPanstwa.addEventListener('change', () => {
+        widokObiektow.panstwo = wyborPanstwa.value || null;
+        zapiszWidok();
+        przerysujObiekty();
+        odswiezPanel();
+      });
+
+      // Włącz / Wyłącz wszystko działają na kategorie drugiego rzędu (np. „Terytoria zależne USA”, „Moje obiekty”).
+      // Przełączniki kategorii nadrzędnych, podkategorii i pojedynczych obiektów zostają bez zmian.
+      $('po-wlacz').addEventListener('click', () => {
+        widokObiektow.kat = {};
+        zapiszWidok();
+        przerysujObiekty();
+        odswiezPanel();
+      });
+      $('po-wylacz').addEventListener('click', () => {
+        for (const k of GOTOWE?.kategorie ?? []) widokObiektow.kat[k.id] = false;
+        widokObiektow.kat.moje = false;
+        zapiszWidok();
+        przerysujObiekty();
+        odswiezPanel();
+      });
+
+      // Jeden wiersz drzewa. o: { klasa, klucz, wlaczony, zmiana, nazwa, tytul, ile, kolor, dzieci(), klik }
+      function wezel(o) {
+        // podczas wyszukiwania wszystkie gałęzie z wynikami są rozwinięte
+        const otwarty = Boolean(o.dzieci) && (slowaSzukania.length > 0 || rozwiniete.has(o.klucz));
+        const wiersz = el('div', { className: 'po-wiersz' },
+          el('span', { className: 'po-rozwin', textContent: o.dzieci ? (otwarty ? '▾' : '▸') : '' }),
+          przelacznik(o.wlaczony, o.zmiana),
+          o.kolor && el('span', { className: 'po-kolor', style: { background: o.kolor } }),
+          el('span', { className: 'po-nazwa', textContent: o.nazwa, title: o.tytul }),
+          o.ile != null && el('small', { textContent: o.ile })
+        );
+        wiersz.addEventListener('click', o.dzieci
+          ? () => { if (otwarty) rozwiniete.delete(o.klucz); else rozwiniete.add(o.klucz); odswiezPanel(); }
+          : o.klik);
+        return el('div', { className: `po-wezel ${o.klasa}${o.wlaczony && !o.przygaszony ? '' : ' wylaczony'}` },
+          wiersz,
+          otwarty && el('div', { className: 'po-dzieci' }, ...o.dzieci())
+        );
+      }
+
+      function zmienWidok(rodzaj, klucz, wlaczony) {
+        if (wlaczony) delete widokObiektow[rodzaj][klucz];
+        else widokObiektow[rodzaj][klucz] = false;
+        zapiszWidok();
+        przerysujObiekty();
+        odswiezPanel();
+      }
+      function zmienObiekt(s, wlaczony) {
+        if (s.staly) { zmienWidok('obj', s.id, wlaczony); return; }
+        zapamietaj();
+        s.ukryty = !wlaczony;
+        zapisz();
+        przerysujObiekty();
+        odswiezPanel();
+      }
+
+      // Przyciski rodzajów obiektów: klik włącza / wyłącza cały rodzaj, Ctrl+klik zostawia tylko ten rodzaj
+      // (drugi Ctrl+klik na jedynym włączonym rodzaju włącza wszystkie). Liczba = obiekty rodzaju w bieżącym roku.
+      const poleRodzajow = $('po-rodzaje');
+      function zmienRodzaje(klucz, tylkoTen) {
+        const r = widokObiektow.rodzaje;
+        const jedyny = RODZAJE_OBIEKTOW.every(x => (x.klucz === klucz) === (r[x.klucz] !== false));
+        if (tylkoTen) widokObiektow.rodzaje = jedyny ? {} : Object.fromEntries(RODZAJE_OBIEKTOW.filter(x => x.klucz !== klucz).map(x => [x.klucz, false]));
+        else if (r[klucz] === false) delete r[klucz];
+        else r[klucz] = false;
+        zapiszWidok();
+        przerysujObiekty();
+      }
+      function odswiezRodzaje() {
+        const ile = {};
+        for (const s of [...wlasneWRoku(), ...gotoweWRoku()]) ile[rodzajObiektu(s)] = (ile[rodzajObiektu(s)] ?? 0) + 1;
+        const wylaczone = RODZAJE_OBIEKTOW.filter(r => widokObiektow.rodzaje[r.klucz] === false).length;
+        poleRodzajow.replaceChildren(...[
+          ...RODZAJE_OBIEKTOW
+            .filter(r => r.klucz !== 'szlak' || ile.szlak || cfg.zakladki.includes('szlaki'))
+            .map(r => {
+              const wlaczony = widokObiektow.rodzaje[r.klucz] !== false;
+              return el('button', {
+                type: 'button', className: `po-rodzaj${wlaczony ? ' aktywny' : ''}`,
+                title: `${r.nazwa}: ${r.opis}. Kliknij, aby ${wlaczony ? 'ukryć' : 'pokazać'} na mapie cały ten rodzaj obiektów. Ctrl+klik – pokaż tylko ten rodzaj.`,
+                'aria-pressed': String(wlaczony),
+                onclick: e => zmienRodzaje(r.klucz, e.ctrlKey || e.metaKey)
+              }, el('span', { textContent: `${r.ikona} ${r.nazwa}` }), el('small', { textContent: ile[r.klucz] ?? 0 }));
+            }),
+          wylaczone > 0 && el('button', {
+            type: 'button', className: 'po-rodzaj po-rodzaj-wszystkie', textContent: '↺ Wszystkie',
+            title: 'Pokaż wszystkie rodzaje obiektów', onclick: () => { widokObiektow.rodzaje = {}; zapiszWidok(); przerysujObiekty(); }
+          })
+        ].filter(Boolean));
+      }
+
+      let nadrzedneRozwiniete = false;     // kategorie nadrzędne są na start rozwinięte
+      function odswiezPanel() {
+        const przewin = lista.scrollTop;
+        $('po-rok').textContent = biezacyRok != null ? `${biezacyRok} r.` : '';
+        odswiezWyborPanstwa();
+        odswiezRodzaje();
+        // włączone zestawy decydują o mapie zamiast przełączników tego panelu
+        const infoZestawow = $('po-zestawy-info');
+        const wlaczoneZ = trybZestawow() ? wlaczoneZestawy() : [];
+        infoZestawow.hidden = !wlaczoneZ.length;
+        if (wlaczoneZ.length) {
+          infoZestawow.replaceChildren(
+            el('span', { textContent: `Mapa pokazuje tylko obiekty z zestaw${wlaczoneZ.length > 1 ? 'ów' : 'u'}: ${wlaczoneZ.map(z => `„${z.nazwa}”`).join(', ')}. Przełączniki poniżej zaczną działać po wyłączeniu zestawów.` }),
+            el('button', { className: 'btn', type: 'button', textContent: 'Wyłącz zestawy', onclick: wylaczZestawy })
+          );
+        }
+        if (!nadrzedneRozwiniete && GOTOWE?.nadrzedne) {
+          GOTOWE.nadrzedne.forEach(n => rozwiniete.add(`nad:${n.id}`));
+          nadrzedneRozwiniete = true;
+        }
+        const szukam = slowaSzukania.length > 0;
+        const { moje, nadrzedne: wszystkieNadrzedne, bezNadrzednej } = grupyObiektow();
+        // podczas wyszukiwania kategorie nadrzędne bez wyników są ukryte
+        const nadrzedne = szukam ? wszystkieNadrzedne.filter(n => n.kategorie.length) : wszystkieNadrzedne;
+        const kategorieWKolejnosci = [...(moje ? [moje] : []), ...nadrzedne.flatMap(n => n.kategorie), ...bezNadrzednej];
+        const posortowane = g => KOLEJNOSC_TYPOW.flatMap(t => [...(g.typy[t] ?? [])].sort((a, b) => nazwaObiektu(a).localeCompare(nazwaObiektu(b), 'pl')));
+        pierwszyWynik = szukam ? (kategorieWKolejnosci.map(posortowane).find(l => l.length)?.[0] ?? null) : null;
+        poleSzukania.classList.toggle('brak-wynikow', szukam && !pierwszyWynik);
+
+        const wezlyKategorii = kategorie => kategorie.map(wezelKategorii);
+        const wezly = [
+          ...(moje ? [wezelKategorii(moje)] : []),
+          ...nadrzedne.map(n => wezel({
+            klasa: 'po-nad', klucz: `nad:${n.id}`, nazwa: n.nazwa, tytul: n.opis,
+            ile: n.kategorie.reduce((suma, k) => suma + ileWKategorii(k), 0),
+            wlaczony: widokObiektow.nad[n.id] !== false,
+            zmiana: wl => zmienWidok('nad', n.id, wl),
+            dzieci: () => (n.kategorie.length
+              ? wezlyKategorii(n.kategorie)
+              : [el('div', { className: 'po-pusto', textContent: widokObiektow.panstwo ? 'Brak obiektów związanych z wybranym państwem w tym roku.' : 'Brak obiektów w tym roku.' })])
+          })),
+          ...wezlyKategorii(bezNadrzednej)
+        ];
+        const pusto = !moje && !bezNadrzednej.length && nadrzedne.every(n => !n.kategorie.length);
+        if (pusto) {
+          wezly.push(el('div', {
+            className: 'po-pusto',
+            textContent: szukam
+              ? `Brak obiektów pasujących do „${poleSzukania.value.trim()}” w tym roku${widokObiektow.panstwo ? ` (filtr państwa: ${widokObiektow.panstwo})` : ''}.`
+              : widokObiektow.panstwo
+              ? `Brak obiektów związanych z państwem „${widokObiektow.panstwo}” w tym roku. Wybierz „Wszystkie państwa”, aby zobaczyć pozostałe.`
+              : `Brak obiektów w tym roku. Nowy obiekt dodany w edytorze zostanie przypisany do roku ${biezacyRok}.`
+          }));
+        }
+        lista.replaceChildren(...wezly);
+        lista.scrollTop = przewin;
+      }
+
+      // Kategoria → podkategorie (typy) → obiekty
+      function wezelKategorii(g) {
+        return wezel({
+          klasa: 'po-kat', klucz: g.id, nazwa: g.nazwa, tytul: g.opis,
+          ile: ileWKategorii(g),
+          wlaczony: widokObiektow.kat[g.id] !== false,
+          zmiana: wl => zmienWidok('kat', g.id, wl),
+          dzieci: () => KOLEJNOSC_TYPOW.filter(t => g.typy[t]).map(t => {
+            const kp = `${g.id}|${t}`;
+            const elementy = [...g.typy[t]].sort((a, b) => nazwaObiektu(a).localeCompare(nazwaObiektu(b), 'pl'));
+            return wezel({
+              klasa: 'po-pod', klucz: kp, nazwa: `${TYPY_OBIEKTOW[t].ikona} ${TYPY_OBIEKTOW[t].nazwa}`, ile: elementy.length,
+              wlaczony: widokObiektow.pod[kp] !== false,
+              zmiana: wl => zmienWidok('pod', kp, wl),
+              dzieci: () => elementy.map(s => wezel({
+                klasa: 'po-obj',
+                przygaszony: !rodzajWlaczony(s),       // cały rodzaj wyłączony przyciskiem nad listą
+                nazwa: nazwaObiektu(s),
+                tytul: `${nazwaObiektu(s)}${s.zrodlo?.data ? ` · ${s.zrodlo.data}` : ''} — kliknij, aby przeczytać opis`,
+                kolor: kolorObiektu(s),
+                wlaczony: s.staly ? widokObiektow.obj[s.id] !== false : !s.ukryty,
+                zmiana: wl => zmienObiekt(s, wl),
+                klik: () => { otworzOkno(s); pokazNaMapie(s); }
+              }))
+            });
+          })
+        });
+      }
+      odswiezPanelObiektow = odswiezPanel;
+
+      ustawRok(cfg.lata.start || pierwszy);
+    }
+
+    // ---------- Panel edytora ----------
+    const PODPOWIEDZI = {
+      kraj: 'Kliknij państwo, aby wypełnić je wybranym kolorem, stylem lub flagą.',
+      prostokat: 'Przeciągnij prostokąt. Zaznaczenie zostanie przycięte do pierwszego państwa, na które natrafi kursor, i nie obejmie kolejnego (można zacząć na morzu). Do obszarów spornych pasuje kreskowanie ukośne.',
+      lasso: 'Przytrzymaj przycisk myszy i narysuj dowolny kształt wokół obszaru. Po puszczeniu kształt zamknie się automatycznie i zostanie przycięty do pierwszego państwa, na które natrafi linia (można zacząć na morzu).',
+      teren: 'Klikaj kolejne wierzchołki obszaru. Zatwierdź przyciskiem lub klawiszem Enter. Ten obszar nie jest przycinany do granic państwa.',
+      edycja: 'Kliknij państwo lub obiekt, aby go zaznaczyć (biała przerywana ramka). Zmiany koloru, stylu i suwaków są widoczne od razu. Przy obiektach przeciągaj białe punkty, aby zmienić obrys; prawy przycisk myszy na punkcie usuwa wierzchołek. Delete usuwa wypełnienie państwa lub obiekt, Esc odznacza.',
+      gumka: 'Kliknij wypełnione państwo, obszar, ruch wojsk lub szlak, aby je usunąć.',
+      strzalka: 'Klikaj kolejne punkty trasy ruchu wojsk. Ostatni punkt otrzymuje grot. Zatwierdź przyciskiem lub klawiszem Enter.',
+      deportacja: 'Klikaj kolejne punkty trasy deportacji (od miejsca wywiezienia do miejsca zesłania). Deportacja jest rysowana łańcuchem kropek z otwartym grotem. Zatwierdź przyciskiem lub klawiszem Enter.',
+      punkt: 'Kliknij na mapie, aby dodać znacznik. Podasz jego nazwę i opis.',
+      szlak: 'Klikaj kolejne punkty szlaku (omijaj lądy). Zatwierdź przyciskiem lub klawiszem Enter, a następnie podaj nazwę i opis. Kolor, grubość i styl linii ustawiasz niżej.',
+      zajecie: 'Wybierz niżej rodzaj i państwo anektujące lub okupujące. Potem kliknij państwo, aby zająć je całe, albo – przy aneksji części terytorium i okupacji – przytrzymaj przycisk myszy i obrysuj zajmowaną część. Obszar zostanie włączony do terytorium wybranego państwa. Aby zmienić obszar (także gotowy), użyj „Edytuj obiekt”.'
+    };
+    const NARZEDZIA_RYSUJACE = ['kraj', 'prostokat', 'lasso', 'zajecie', ...LINIE_RYSOWANE, 'punkt', 'gumka'];
+
+    function ustawNarzedzie(n) {
+      if (rys) anulujRysowanie();
+      anulujZaznaczanie();
+      if (n !== 'edycja') wybierz(null);
+      narzedzie = n;
+      if (['prostokat', 'lasso', 'zajecie'].includes(n)) map.dragging.disable();
+      else map.dragging.enable();
+      document.querySelectorAll('[data-narzedzie]').forEach(b => b.classList.toggle('aktywny', b.dataset.narzedzie === n));
+      const kontener = map.getContainer();
+      kontener.classList.toggle('rysowanie', NARZEDZIA_RYSUJACE.includes(n));
+      // Bez narzędzia obiekty są klikalne (dymek z nazwą, okno z opisem)
+      kontener.classList.toggle('ksztalty-klikalne', [null, 'edycja', 'gumka'].includes(n));
+      $('edytor-panel').dataset.narzedzie = n ?? '';
+      $('podpowiedz').textContent = n ? PODPOWIEDZI[n] : 'Wybierz narzędzie powyżej.';
+    }
+
+    function ustawZakladke(z) {
+      ustawNarzedzie(null);
+      document.querySelectorAll('.zakladki [data-zakladka]').forEach(b => b.classList.toggle('aktywny', b.dataset.zakladka === z));
+      document.querySelectorAll('.narzedzia').forEach(g => { g.hidden = g.dataset.dla !== z; });
+      $('edytor-panel').dataset.tryb = z;
+    }
+
+    document.querySelectorAll('.zakladki [data-zakladka]').forEach(b => {
+      b.addEventListener('click', () => ustawZakladke(b.dataset.zakladka));
+    });
+    document.querySelectorAll('[data-narzedzie]').forEach(b => {
+      b.addEventListener('click', () => ustawNarzedzie(narzedzie === b.dataset.narzedzie ? null : b.dataset.narzedzie));
+    });
+
+    $('edytor-przycisk').addEventListener('click', () => {
+      const otwieramy = $('edytor-panel').hidden;
+      $('edytor-panel').hidden = !otwieramy;
+      $('edytor-przycisk').classList.toggle('otwarty', otwieramy);
+      edytorOtwarty = otwieramy;
+      odswiezUkrycieObiektow();
+      if (!otwieramy) ustawNarzedzie(null);
+      if (obiektWOknie) otworzOkno(obiektWOknie);   // pokaż / ukryj formularz edycji w oknie obiektu
+    });
+
+    function biezacyStyl() {
+      return {
+        kolor: $('kolor').value,
+        kolor2: $('uzyj-kolor2').checked ? $('kolor2').value : null,   // drugi kolor kreskowania / tło kropek i siatki
+        nasycenie: +$('nasycenie').value,
+        krycie: +$('krycie').value / 100,
+        wzor: $('wzor').value,
+        flaga: $('flaga-auto') && !$('flaga-auto').checked && wybranaFlaga ? wybranaFlaga : 'auto',
+        grubosc: +$('grubosc').value,
+        przerywana: $('przerywana').checked
+      };
+    }
+
+    // Pokazuje / ukrywa pola zależne od stylu wypełnienia
+    function odswiezBlokKolor2() {
+      const w = $('wzor').value;
+      $('blok-kolor2').hidden = ['jednolity', 'flaga'].includes(w);
+      if ($('blok-flagi')) $('blok-flagi').hidden = w !== 'flaga';
+      $('etykieta-kolor2').textContent = ['pasy', 'poziome'].includes(w)
+        ? 'Kolor dodatkowy kreskowania (zamiast bladego tła)'
+        : 'Kolor tła';
+      $('kolor2').disabled = !$('uzyj-kolor2').checked;
+    }
+
+    // Podgląd pokazuje prawdziwy wzór
+    function odswiezPodgladKoloru() {
+      const st = biezacyStyl();
+      const c1 = kolorZNasyceniem(st.kolor, st.nasycenie);
+      const c2 = st.kolor2 ? kolorZNasyceniem(st.kolor2, st.nasycenie) : null;
+      const tlo = c2 ?? kolorZNasyceniem(st.kolor, st.nasycenie, 0.25);
+      const flaga = st.flaga && st.flaga !== 'auto' ? st.flaga : null;
+      const grubosc = c2 ? 4 : 3;
+      const PODGLADY = {
+        flaga: () => (flaga && FLAGI
+          ? `url(${adresFlagi(flaga)}) center / 100% 100% no-repeat`
+          : 'linear-gradient(90deg, #ffffff 33%, #3a6fd8 33% 66%, #d8362f 66%)'),
+        pasy: () => `repeating-linear-gradient(45deg, ${c1} 0, ${c1} 4px, ${tlo} 4px, ${tlo} 8px)`,
+        poziome: () => `repeating-linear-gradient(0deg, ${c1} 0, ${c1} ${grubosc}px, ${tlo} ${grubosc}px, ${tlo} 8px)`,
+        kratka: () => `linear-gradient(${c1} 2px, transparent 2px) 0 0 / 8px 8px, linear-gradient(90deg, ${c1} 2px, transparent 2px) 0 0 / 8px 8px, ${tlo}`,
+        kropki: () => `radial-gradient(circle at 4px 4px, ${c1} 2px, transparent 2.5px) 0 0 / 8px 8px, ${tlo}`
+      };
+      const podgladKoloru = $('podglad-koloru');
+      podgladKoloru.style.background = PODGLADY[st.wzor]?.() ?? c1;
+      podgladKoloru.style.opacity = st.krycie;
+    }
+
+    function wczytajStylDoUI(st) {
+      $('kolor').value = st.kolor;
+      $('uzyj-kolor2').checked = Boolean(st.kolor2);
+      if (st.kolor2) $('kolor2').value = st.kolor2;
+      $('nasycenie').value = st.nasycenie;
+      $('krycie').value = Math.round(st.krycie * 100);
+      $('wzor').value = st.wzor;
+      if ($('flaga-auto')) {
+        const wlasna = st.flaga && st.flaga !== 'auto';
+        $('flaga-auto').checked = !wlasna;
+        wybranaFlaga = wlasna ? st.flaga : null;
+        odswiezZaznaczenieFlagi();
+      }
+      $('grubosc').value = st.grubosc;
+      $('przerywana').checked = st.przerywana;
+      odswiezBlokKolor2();
+      odswiezPodgladKoloru();
+    }
+
+    // Zmiana stylu w panelu od razu zmienia zaznaczony kształt albo kraj
+    function zmianaStylu() {
+      odswiezBlokKolor2();
+      odswiezPodgladKoloru();
+      if (narzedzie === 'edycja' && wybrany) {
+        const s = znajdz(wybrany.id);
+        if (s) {
+          if (!stylZapamietany) { zapamietaj(); stylZapamietany = true; }
+          s.styl = biezacyStyl();
+          narysujKsztalt(s);
+          zapisz();
+        }
+      } else if (narzedzie === 'edycja' && wybranyKraj) {
+        if (!stylZapamietany) { zapamietaj(); stylZapamietany = true; }
+        stan.kraje[wybranyKraj] = biezacyStyl();
+        odswiezKraj(wybranyKraj);
+        zapisz();
+        odswiezPrzyciskUsun();
+      }
+      if (rys) odswiezPodglad();
+    }
+    for (const id of ['kolor', 'uzyj-kolor2', 'kolor2', 'nasycenie', 'krycie', 'wzor', 'grubosc', 'przerywana', ...(cfg.flagi ? ['flaga-auto'] : [])]) {
+      $(id).addEventListener('input', zmianaStylu);
+      $(id).addEventListener('change', () => { stylZapamietany = false; });
+    }
+
+    // Klik w kolor z palety = kolor główny, Shift+klik = kolor dodatkowy (gdy styl go używa)
+    const PALETA = ['#c0392b', '#e67e22', '#f1c40f', '#27ae60', '#16a085', '#2980b9', '#5b5bf0', '#8e44ad', '#e84393', '#95a5a6', '#ecf0f1', '#2c3e50'];
+    $('paleta').append(...PALETA.map(k => el('button', {
+      className: 'kolorek',
+      title: `${k} (Shift+klik = kolor dodatkowy)`,
+      style: { background: k },
+      onclick: e => {
+        if (e.shiftKey && !$('blok-kolor2').hidden) {
+          $('kolor2').value = k;
+          $('uzyj-kolor2').checked = true;
+        } else {
+          $('kolor').value = k;
+        }
+        stylZapamietany = false;
+        zmianaStylu();
+        stylZapamietany = false;
+      }
+    })));
+
+    $('cofnij').addEventListener('click', cofnij);
+    $('ponow').addEventListener('click', ponow);
+    $('usun-zaznaczony').addEventListener('click', usunZaznaczony);
+
+    // ---------- Zapis i wczytywanie z pliku ----------
+    function pobierzPlikJson(nazwaPliku, dane) {
+      const tresc = JSON.stringify(dane, null, 2);
+      const a = el('a', { href: URL.createObjectURL(new Blob([tresc], { type: 'application/json' })), download: nazwaPliku });
+      document.body.append(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    }
+
+    // Okno z listą pól wyboru (eksport danych, eksport zestawów). opcje: [{ klucz, nazwa (HTML), ile, zaznaczona }];
+    // pusta opcja (ile = 0) jest wyłączona. Przycisk akcji działa, gdy coś jest zaznaczone; wykonaj(wybrane klucze).
+    function oknoWyboru({ id, tytul, opis, opcje, przycisk, wykonaj }) {
+      if ($(id)) return;
+      const tlo = el('div', { id, className: 'modal-tlo' });
+      tlo.innerHTML = `
+        <div class="panel modal">
+          <b class="modal-tytul">${esc(tytul)}</b>
+          <p class="podpowiedz">${opis}</p>
+          ${opcje.map((o, i) => `
+            <label class="cz-opcja${o.ile ? '' : ' puste'}">
+              <input type="checkbox" data-i="${i}"${o.ile ? '' : ' disabled'}${o.ile && o.zaznaczona ? ' checked' : ''}><span>${o.nazwa}</span><small>${o.ile}</small>
+            </label>`).join('')}
+          <div class="stopka">
+            <button class="btn" data-akcja="wszystko">Zaznacz wszystko</button>
+            <button class="btn aktywny" data-akcja="wykonaj">${esc(przycisk)}</button>
+            <button class="btn" data-akcja="anuluj">Anuluj</button>
+          </div>
+        </div>`;
+      document.body.append(tlo);
+      const pola = () => [...tlo.querySelectorAll('input[data-i]:not(:disabled)')];
+      const przyciskAkcji = tlo.querySelector('[data-akcja="wykonaj"]');
+      const odswiezPrzycisk = () => { przyciskAkcji.disabled = !pola().some(p => p.checked); };
+      const klawisz = e => { if (e.key === 'Escape') { e.stopPropagation(); zamknij(); } };
+      const zamknij = () => { tlo.remove(); document.removeEventListener('keydown', klawisz, true); };
+      document.addEventListener('keydown', klawisz, true);
+      tlo.addEventListener('change', odswiezPrzycisk);
+      tlo.addEventListener('click', e => {
+        if (e.target === tlo) { zamknij(); return; }
+        const akcja = e.target.closest('[data-akcja]')?.dataset.akcja;
+        if (akcja === 'anuluj') zamknij();
+        else if (akcja === 'wszystko') {
+          const wszystkie = pola().every(p => p.checked);
+          pola().forEach(p => { p.checked = !wszystkie; });
+          odswiezPrzycisk();
+        } else if (akcja === 'wykonaj') {
+          const wybrane = pola().filter(p => p.checked).map(p => opcje[+p.dataset.i].klucz);
+          if (!wybrane.length) return;
+          zamknij();
+          wykonaj(wybrane);
+        }
+      });
+      odswiezPrzycisk();
+    }
+
+    // ---------- Eksport danych mapy z wyborem rodzajów obiektów ----------
+    // wybor(s) mówi, które kształty należą do rodzaju. Obszary zaznaczone przed oznaczaniem narzędzia
+    // (bez pola „narzedzie”) mają osobną pozycję, widoczną tylko wtedy, gdy takie istnieją.
+    const ma = zakladka => cfg.zakladki.includes(zakladka);
+    const terenBezZajecia = s => s.typ === 'teren' && !s.zajecie;
+    const RODZAJE_EKSPORTU = [
+      { klucz: 'strzalki', nazwa: '⚔ Ruchy wojsk', ksztalty: s => s.typ === 'strzalka', pokaz: () => ma('konflikt') },
+      { klucz: 'kraje', nazwa: '🎨 Kolory państw', pokaz: () => !szczegolowa },
+      { klucz: 'prostokat', nazwa: '▭ Obszary: prostokąt', ksztalty: s => terenBezZajecia(s) && s.auto && s.narzedzie === 'prostokat', pokaz: () => !szczegolowa },
+      { klucz: 'lasso', nazwa: '✎ Obszary: odręcznie', ksztalty: s => terenBezZajecia(s) && s.auto && s.narzedzie === 'lasso', pokaz: () => !szczegolowa },
+      { klucz: 'zaznaczone', nazwa: '🗺 Obszary zaznaczone wcześniej (prostokąt lub odręcznie)', ksztalty: s => terenBezZajecia(s) && s.auto && !s.narzedzie, pokaz: () => false },
+      { klucz: 'wielokat', nazwa: '⬠ Obszary: wielokąt', ksztalty: s => terenBezZajecia(s) && !s.auto, pokaz: () => !szczegolowa },
+      { klucz: 'deportacje', nazwa: '⛓ Deportacje', ksztalty: s => s.typ === 'deportacja', pokaz: () => ma('konflikt') },
+      { klucz: 'zajecia', nazwa: '🏴 Aneksje i okupacje', ksztalty: s => s.typ === 'teren' && Boolean(s.zajecie), pokaz: () => ma('konflikt') },
+      { klucz: 'punkty', nazwa: '📍 Znaczniki', pokaz: () => ma('punkty') },
+      { klucz: 'szlaki', nazwa: '🚢 Szlaki handlowe', ksztalty: s => s.typ === 'szlak', pokaz: () => ma('szlaki') },
+      { klucz: 'zestawy', nazwa: '🗂 Zestawy obiektów', pokaz: () => Boolean(cfg.zestawy) }
+    ];
+    function ileWRodzaju(r) {
+      if (r.klucz === 'kraje') return Object.keys(stan.kraje).length;
+      if (r.klucz === 'punkty') return stan.punkty.length;
+      if (r.klucz === 'zestawy') return stan.zestawy.length;
+      return stan.ksztalty.filter(r.ksztalty).length;
+    }
+    function eksportujDane(klucze) {
+      const wybrane = RODZAJE_EKSPORTU.filter(r => klucze.includes(r.klucz));
+      const dostepne = RODZAJE_EKSPORTU.filter(r => ileWRodzaju(r) > 0);
+      // wszystko, co jest na mapie = pełny zapis (import zastępuje dane mapy); część = import dopisuje do obecnych danych
+      const calosc = dostepne.every(r => klucze.includes(r.klucz));
+      const dane = calosc ? stan : {
+        kraje: klucze.includes('kraje') ? stan.kraje : {},
+        ksztalty: stan.ksztalty.filter(s => wybrane.some(r => r.ksztalty?.(s))),
+        punkty: klucze.includes('punkty') ? stan.punkty : [],
+        zestawy: klucze.includes('zestawy') ? stan.zestawy : []
+      };
+      const zapis = { wersja: 1, mapa: KLUCZ, ...(calosc ? {} : { czesciowy: true, zawartosc: wybrane.map(r => r.nazwa.replace(/^\S+\s/, '')) }), dane };
+      const nazwa = calosc ? 'zapis' : wybrane.length === 1 ? `zapis-${wybrane[0].klucz}` : 'zapis-wybrane';
+      pobierzPlikJson(`${KLUCZ}-${nazwa}.json`, zapis);
+    }
+    $('eksport').addEventListener('click', () => oknoWyboru({
+      id: 'okno-eksportu',
+      tytul: 'Eksportuj dane',
+      opis: 'Zaznacz, co chcesz zapisać w pliku JSON. Plik z częścią danych przy imporcie zostanie dopisany do obecnych danych mapy, a plik ze wszystkim – zastąpi je.',
+      opcje: RODZAJE_EKSPORTU.map(r => ({ klucz: r.klucz, nazwa: esc(r.nazwa), ile: ileWRodzaju(r), zaznaczona: true }))
+        .filter((o, i) => o.ile > 0 || RODZAJE_EKSPORTU[i].pokaz()),
+      przycisk: '⬇ Eksportuj',
+      wykonaj: eksportujDane
+    }));
+
+    // Plik z częścią danych (eksport z wyborem): dopisywany do obecnych danych; obiekt o tym samym id
+    // jest zastępowany wersją z pliku
+    function scalDane(d) {
+      Object.assign(stan.kraje, d.kraje ?? {});
+      const scal = (lista, nowe) => {
+        for (const x of nowe ?? []) {
+          const i = x?.id != null ? lista.findIndex(y => y.id === x.id) : -1;
+          if (i >= 0) lista[i] = x;
+          else lista.push(x);
+        }
+      };
+      scal(stan.ksztalty, d.ksztalty);
+      scal(stan.punkty, d.punkty);
+      scal(stan.zestawy, d.zestawy);
+    }
+
+    // Plik z eksportu zestawów: zestawy są dopisywane do własnych (obecne zostają), a własne obiekty z pliku,
+    // których tu nie ma, wracają na mapę
+    function importujZestawy(o) {
+      const nowe = o.zestawy.filter(z => z && typeof z === 'object' && Array.isArray(z.obiekty));
+      if (!nowe.length) throw new Error('brak zestawów');
+      if (!confirm(`Dodać do Twoich zestawów ${nowe.length === 1 ? 'zestaw' : `${nowe.length} zestawy`} z pliku (${nowe.map(z => `„${z.nazwa ?? z.id}”`).join(', ')})? Obecne zestawy zostaną bez zmian (operację można cofnąć: Ctrl+Z).`)) return;
+      zapamietaj();
+      const istnieja = new Set([...stan.ksztalty, ...stan.punkty].map(x => x.id));
+      for (const w of Array.isArray(o.obiektyWlasne) ? o.obiektyWlasne : []) {
+        if (!w?.id || istnieja.has(w.id)) continue;
+        (w.lat != null ? stan.punkty : stan.ksztalty).push(w);
+        istnieja.add(w.id);
+      }
+      for (const z of nowe) {
+        const obiekty = z.obiekty.map(p => (typeof p === 'object' ? p : { id: p })).filter(p => p && (p.id != null || p.wlasny != null))
+          .map(p => ({ id: p.wlasny != null ? String(p.wlasny) : `g-${p.id}`, nazwa: p.nazwa, rok: p.rok, rokDo: p.rokDo }));
+        nowyZestaw(String(z.nazwa ?? z.id ?? 'Zestaw'), String(z.opis ?? ''), obiekty);
+      }
+      przerysujWszystko();
+    }
+    $('import').addEventListener('click', () => $('import-plik').click());
+    $('import-plik').addEventListener('change', async e => {
+      const plik = e.target.files[0];
+      e.target.value = '';
+      if (!plik) return;
+      try {
+        const o = JSON.parse(await plik.text());
+        if (Array.isArray(o?.zestawy) && !o.dane && !o.kraje && !o.ksztalty && !o.punkty) { importujZestawy(o); return; }
+        const d = o.dane ?? o;
+        const poprawne = d && typeof d === 'object' && (d.kraje || d.ksztalty || d.punkty || d.zestawy) &&
+          (!d.ksztalty || Array.isArray(d.ksztalty)) && (!d.punkty || Array.isArray(d.punkty)) && (!d.zestawy || Array.isArray(d.zestawy));
+        if (!poprawne) throw new Error('zły format');
+        if (o.czesciowy) {
+          const co = Array.isArray(o.zawartosc) && o.zawartosc.length ? ` (${o.zawartosc.join(', ')})` : '';
+          if (!confirm(`Plik zawiera część danych mapy${co}. Dodać je do obecnych danych? Pozostała zawartość mapy zostanie bez zmian, a obiekty o tym samym id zostaną zastąpione wersją z pliku (operację można cofnąć: Ctrl+Z).`)) return;
+          zapamietaj();
+          scalDane(d);
+          przerysujWszystko();
+          return;
+        }
+        if (!confirm('Zaimportować dane z pliku? Obecna zawartość tej mapy zostanie zastąpiona (operację można cofnąć: Ctrl+Z).')) return;
+        zapamietaj();
+        // starszy zapis bez zestawów nie usuwa obecnych zestawów
+        stan = { kraje: d.kraje ?? {}, ksztalty: d.ksztalty ?? [], punkty: d.punkty ?? [], zestawy: d.zestawy ?? stan.zestawy };
+        przerysujWszystko();
+      } catch {
+        alert('Nie udało się zaimportować pliku. Nieprawidłowy format danych mapy.');
+      }
+    });
+
+    // ---------- Klawiatura ----------
+    document.addEventListener('keydown', e => {
+      const klawisz = e.key.toLowerCase();
+      if ((e.ctrlKey || e.metaKey) && ['z', 'y'].includes(klawisz)) {
+        e.preventDefault();
+        if (klawisz === 'y' || e.shiftKey) ponow();
+        else if (rys?.pkt.length) { rys.pkt.pop(); odswiezPodglad(); }
+        else cofnij();
+        return;
+      }
+      if (['INPUT', 'SELECT', 'TEXTAREA'].includes(e.target.tagName)) return;
+      if (e.key === 'Enter' && rys) zakonczRysowanie();
+      else if (e.key === 'Escape') {
+        if (obiektWOknie) zamknijOkno();
+        else if (zaznaczanie) anulujZaznaczanie();
+        else if (rys) anulujRysowanie();
+        else if (wybrany || wybranyKraj) wybierz(null);
+      } else if (['Delete', 'Backspace'].includes(e.key) && (wybrany || wybranyKraj)) {
+        usunZaznaczony();
+      }
+    });
+
+    // ---------- Warstwy organizacji (kilka naraz) ----------
+    const aktywneOrg = new Set();
+    const listaOrg = $('warstwy-lista');
+
+    // Środek ciężkości największej części kraju
+    function srodekWarstwy(warstwa) {
+      const ll = warstwa.getLatLngs();
+      const wielokaty = Array.isArray(ll[0][0]) ? ll : [ll];
+      let wynik = null, naj = 0;
+      for (const [r] of wielokaty) {
+        let a = 0, cx = 0, cy = 0;
+        r.forEach((p, i) => {
+          const q = r[(i + 1) % r.length];
+          const f = p.lng * q.lat - q.lng * p.lat;
+          a += f;
+          cx += (p.lng + q.lng) * f;
+          cy += (p.lat + q.lat) * f;
+        });
+        a /= 2;
+        if (a !== 0 && Math.abs(a) > naj) {
+          naj = Math.abs(a);
+          wynik = [cy / (6 * a), cx / (6 * a)];
+        }
+      }
+      return wynik;
+    }
+
+    function odswiezIkony() {
+      grupaIkon.clearLayers();
+      const aktywne = kluczeOrg.filter(k => aktywneOrg.has(k));
+      if (!aktywne.length) return;
+      for (const [klucz, warstwy] of Object.entries(warstwyKrajow)) {
+        const iso = klucz.split('|')[0];
+        const ikony = aktywne.filter(k => ORGANIZACJE[k].kraje.includes(iso)).map(k => ORGANIZACJE[k].ikona);
+        if (!ikony.length) continue;
+        // Kilka ikon jednego kraju układamy obok siebie (do 3 w rzędzie)
+        const n = ikony.length;
+        const wiersze = Math.ceil(n / 3);
+        const html = ikony.map((ikona, i) => {
+          const w = Math.floor(i / 3);
+          const wWierszu = Math.min(3, n - w * 3);
+          const x = ((i % 3) - (wWierszu - 1) / 2) * 1.08;
+          const y = (w - (wiersze - 1) / 2) * 1.08;
+          return `<span class="ikona-org" style="left:calc(var(--r, 16px) * ${x});top:calc(var(--r, 16px) * ${y})">${ikona}</span>`;
+        }).join('');
+        for (const l of warstwy) {
+          const c = srodekWarstwy(l);
+          if (!c) continue;
+          L.marker(c, { interactive: false, keyboard: false, icon: L.divIcon({ className: 'ikona-wrap', iconSize: [0, 0], html }) }).addTo(grupaIkon);
+        }
+      }
+    }
+
+    const rozmiarIkon = () => map.getContainer().style.setProperty('--r', `${Math.min(34, 14 + (map.getZoom() - 2) * 5)}px`);
+    map.on('zoomend', rozmiarIkon);
+    rozmiarIkon();
+
+    // k = klucz organizacji (przełącza ją), null = wyłącz wszystkie, '*' = włącz / wyłącz wszystkie
+    function ustawOrg(k) {
+      if (k === null) aktywneOrg.clear();
+      else if (k === '*') {
+        if (aktywneOrg.size === kluczeOrg.length) aktywneOrg.clear();
+        else kluczeOrg.forEach(x => aktywneOrg.add(x));
+      } else if (aktywneOrg.has(k)) aktywneOrg.delete(k);
+      else aktywneOrg.add(k);
+
+      listaOrg.querySelectorAll('.warstwa-btn[data-org]').forEach(b => {
+        const klucz = b.dataset.org;
+        const wlaczony = klucz === '*'
+          ? kluczeOrg.length > 0 && aktywneOrg.size === kluczeOrg.length
+          : klucz ? aktywneOrg.has(klucz) : aktywneOrg.size === 0;
+        b.classList.toggle('aktywny', wlaczony);
+      });
+      odswiezIkony();
+    }
+
+    const przyciskWarstwy = (ikona, nazwa, wlasciwosci = {}, ile = null) => el('button', { className: 'btn warstwa-btn', ...wlasciwosci },
+      el('span', { className: 'ik', textContent: ikona }), nazwa, ile != null && el('small', { textContent: ile }));
+
+    if (!kluczeOrg.length && !cfg.warstwyDanych.length && !cfg.szlaki) $('warstwy').hidden = true;
+    if (kluczeOrg.length) {
+      const przyciski = [{ k: null, ikona: '✕', nazwa: 'Wyłącz wszystkie' }];
+      if (kluczeOrg.length > 1) przyciski.push({ k: '*', ikona: '✔', nazwa: 'Włącz wszystkie' });
+      przyciski.push(...kluczeOrg.map(k => ({ k, ikona: ORGANIZACJE[k].ikona, nazwa: ORGANIZACJE[k].nazwa, ile: ORGANIZACJE[k].kraje.length })));
+      listaOrg.append(...przyciski.map(o => przyciskWarstwy(o.ikona, o.nazwa, { dataset: { org: o.k ?? '' }, onclick: () => ustawOrg(o.k) }, o.ile)));
+      ustawOrg(null);
+    }
+
+    // ---------- Warstwy danych (linie z plików, np. szlaki) ----------
+    for (const def of cfg.warstwyDanych) {
+      const grupa = L.layerGroup();
+      let wczytane = null;          // obietnica wczytania (wczytujemy tylko raz)
+
+      const wczytaj = () => (wczytane ??= pobierzJson(def.plik).then(lista => {
+        for (const r of lista) {
+          const kolor = r.kolor || def.kolor || '#4fc3f7';
+          const grubosc = 1.2 + (r.waga || 1) * 1.1;
+          for (const dx of KOPIE) {
+            const linia = L.polyline(przesun(r.pkt, dx), {
+              pane: 'dane', color: kolor, weight: grubosc, opacity: 0.85,
+              lineCap: 'round', lineJoin: 'round', dashArray: r.przerywana ? '8 6' : null
+            });
+            linia.bindTooltip(esc(r.nazwa), { sticky: true });
+            linia.bindPopup(`<b>${esc(r.nazwa)}</b>${r.opis ? `<br>${esc(r.opis)}` : ''}`);
+            linia.on('mouseover', () => linia.setStyle({ weight: grubosc + 2, opacity: 1 }));
+            linia.on('mouseout', () => linia.setStyle({ weight: grubosc, opacity: 0.85 }));
+            grupa.addLayer(linia);
+          }
+        }
+      }).catch(e => {
+        wczytane = null;
+        console.warn(`Nie wczytano warstwy ${def.plik}:`, e.message);
+      }));
+
+      const przycisk = przyciskWarstwy(def.ikona || '▬', def.nazwa, {
+        onclick: async () => {
+          const wlaczona = map.hasLayer(grupa);
+          przycisk.classList.toggle('aktywny', !wlaczona);
+          if (wlaczona) map.removeLayer(grupa);
+          else { await wczytaj(); grupa.addTo(map); }
+        }
+      });
+      listaOrg.append(przycisk);
+      if (def.domyslnie) przycisk.click();
+    }
+
+    $('warstwy-przycisk').addEventListener('click', () => {
+      listaOrg.hidden = !listaOrg.hidden;
+      $('warstwy-przycisk').classList.toggle('otwarty', !listaOrg.hidden);
+    });
+
+    // ---------- Okno „Wyczyść dane mapy” ----------
+    function oknoCzyszczenia() {
+      if ($('okno-czyszczenia')) return;
+      const ile = {
+        punkty: stan.punkty.length,
+        kraje: Object.keys(stan.kraje).length,
+        tereny: stan.ksztalty.filter(s => s.typ === 'teren').length,
+        strzalki: stan.ksztalty.filter(s => s.typ === 'strzalka').length,
+        deportacje: stan.ksztalty.filter(s => s.typ === 'deportacja').length,
+        szlaki: stan.ksztalty.filter(s => s.typ === 'szlak').length,
+        zestawy: stan.zestawy.length
+      };
+      const KATEGORIE = [
+        ['punkty', '📍 Znaczniki'],
+        ['kraje', '🎨 Wypełnienia państw'],
+        ['tereny', '🗺 Obszary (zaznaczone i narysowane)'],
+        ['strzalki', '⚔ Ruchy wojsk'],
+        ['deportacje', '⛓ Deportacje'],
+        ['szlaki', '🚢 Szlaki handlowe'],
+        ...(cfg.zestawy ? [['zestawy', '🗂 Zestawy obiektów']] : [])
+      ];
+      const tlo = el('div', { id: 'okno-czyszczenia', className: 'modal-tlo' });
+      tlo.innerHTML = `
+        <div class="panel modal">
+          <b class="modal-tytul">Wyczyść dane mapy</b>
+          <p class="podpowiedz">Wybierz kategorie do usunięcia. Operację można cofnąć (Ctrl+Z).</p>
+          ${KATEGORIE.map(([k, nazwa]) => `
+            <label class="cz-opcja${ile[k] ? '' : ' puste'}">
+              <input type="checkbox" data-kat="${k}"${ile[k] ? '' : ' disabled'}><span>${nazwa}</span><small>${ile[k]}</small>
+            </label>`).join('')}
+          <div class="stopka">
+            <button class="btn" data-akcja="wszystko">Zaznacz wszystko</button>
+            <button class="btn niebezp" data-akcja="usun">Usuń zaznaczone</button>
+            <button class="btn" data-akcja="anuluj">Anuluj</button>
+          </div>
+        </div>`;
+      document.body.append(tlo);
+
+      const pola = () => [...tlo.querySelectorAll('input[data-kat]:not(:disabled)')];
+      const zamknij = () => tlo.remove();
+      tlo.addEventListener('click', e => {
+        if (e.target === tlo) { zamknij(); return; }
+        const akcja = e.target.closest('[data-akcja]')?.dataset.akcja;
+        if (akcja === 'anuluj') zamknij();
+        else if (akcja === 'wszystko') {
+          const wszystkie = pola().every(p => p.checked);
+          pola().forEach(p => { p.checked = !wszystkie; });
+        } else if (akcja === 'usun') {
+          const wybrane = pola().filter(p => p.checked).map(p => p.dataset.kat);
+          if (wybrane.length) {
+            zapamietaj();
+            if (wybrane.includes('punkty')) stan.punkty = [];
+            if (wybrane.includes('kraje')) stan.kraje = {};
+            const TYPY = { tereny: 'teren', strzalki: 'strzalka', deportacje: 'deportacja', szlaki: 'szlak' };
+            const doUsuniecia = wybrane.map(k => TYPY[k]).filter(Boolean);
+            if (doUsuniecia.length) stan.ksztalty = stan.ksztalty.filter(s => !doUsuniecia.includes(s.typ));
+            if (wybrane.includes('zestawy')) stan.zestawy = [];
+            oczyscZestawy();
+            przerysujWszystko();
+          }
+          zamknij();
+        }
+      });
+    }
+    $('wyczysc').addEventListener('click', oknoCzyszczenia);
+
+    // ---------- Flagi: wyszukiwarka i siatka ----------
+
+    function odswiezZaznaczenieFlagi() {
+      const siatka = $('flagi-siatka');
+      if (!siatka) return;
+      const auto = $('flaga-auto').checked;
+      siatka.querySelectorAll('.flaga-karta').forEach(b => b.classList.toggle('aktywny', !auto && b.dataset.id === wybranaFlaga));
+    }
+    function filtrujFlagi() {
+      if (!FLAGI) return;
+      const slowa = bezOgonkow($('flaga-szukaj').value.trim()).split(/\s+/).filter(Boolean);
+      let ile = 0;
+      for (const f of FLAGI.flagi) {
+        const pasuje = slowa.every(s => f.szuk.includes(s));
+        f.karta.hidden = !pasuje;
+        if (pasuje) ile++;
+      }
+      $('flaga-licznik').textContent = slowa.length && !ile ? 'Brak wyników' : `${slowa.length ? 'Znaleziono: ' : 'Dostępne flagi: '}${ile || ''}`;
+    }
+    function wybierzFlage(id) {
+      wybranaFlaga = id;
+      $('flaga-auto').checked = false;
+      odswiezZaznaczenieFlagi();
+      zmianaStylu();
+    }
+
+    async function wczytajFlagi() {
+      try {
+        FLAGI = await pobierzJson(cfg.flagi.indeks);
+      } catch (e) {
+        console.warn('Nie wczytano flag:', e.message);
+        return;
+      }
+      FLAGI.wg = {};
+      $('flagi-siatka').append(...FLAGI.flagi.map(f => {
+        FLAGI.wg[f.id] = f;
+        f.szuk = bezOgonkow(`${f.nazwa} ${f.alias ?? ''}`);
+        f.karta = el('button', { className: 'flaga-karta', title: f.nazwa, dataset: { id: f.id }, onclick: () => wybierzFlage(f.id) },
+          el('img', { loading: 'lazy', alt: '', src: adresFlagi(f.id) }),
+          el('span', { textContent: f.nazwa }));
+        return f.karta;
+      }));
+      filtrujFlagi();
+      odswiezZaznaczenieFlagi();
+      // Flagi już są: przemaluj kraje i kształty, które ich używają (także flagi aneksji)
+      Object.keys(warstwyKrajow).forEach(odswiezKraj);
+      [...stan.ksztalty, ...gotoweKsztalty].forEach(narysujKsztalt);
+    }
+
+    if (cfg.flagi) {
+      $('flaga-szukaj').addEventListener('input', filtrujFlagi);
+      $('flaga-szukaj').addEventListener('keydown', e => {
+        // Enter przy jednej znalezionej fladze wybiera ją
+        if (e.key !== 'Enter' || !FLAGI) return;
+        const widoczne = FLAGI.flagi.filter(f => !f.karta.hidden);
+        if (widoczne.length === 1) wybierzFlage(widoczne[0].id);
+      });
+      $('flagi-wszystkie').addEventListener('click', () => {
+        if (!FLAGI) return;
+        if (!confirm('Każde państwo otrzyma własną flagę (we wszystkich latach). Dotychczasowe wypełnienia państw zostaną zastąpione. Operację można cofnąć (Ctrl+Z). Kontynuować?')) return;
+        zapamietaj();
+        const st = { ...biezacyStyl(), wzor: 'flaga', flaga: 'auto' };
+        for (const gw of Object.keys(FLAGI.kraje)) stan.kraje[gw] = { ...st };
+        Object.keys(warstwyKrajow).forEach(odswiezKraj);
+        zapisz();
+      });
+      wczytajFlagi();
+    }
+
+    // ---------- Gotowe obiekty z plików (kategorie, znaczniki, obszary, ruchy wojsk, deportacje) ----------
+    // cfg.obiekty to indeks: { kategorie, ksztalty, pliki: [{ od, do, plik }] }. Plik z obiektami
+    // jest wczytywany dopiero wtedy, gdy wybrany rok mieści się w jego zakresie lat.
+    // (Starszy format z listą "obiekty" bezpośrednio w indeksie też działa.)
+    const TYP_GOTOWEGO = { ruch: 'strzalka', deportacja: 'deportacja', obszar: 'teren' };
+    function dodajGotowe(lista) {
+      for (const o of lista) {
+        const wspolne = { id: `g-${o.id}`, staly: true, zrodlo: o, kat: o.kat, nazwa: o.nazwa, opis: o.opis, rok: o.rok, rokDo: o.rokDo, panstwa: o.panstwa ?? [] };
+        if (o.typ === 'znacznik') {
+          gotoweZnaczniki.push({ ...wspolne, lat: o.lat, lng: o.lng, kolor: o.kolor || '#ffd740' });
+        } else if (TYP_GOTOWEGO[o.typ]) {
+          gotoweKsztalty.push({
+            ...wspolne,
+            typ: TYP_GOTOWEGO[o.typ],
+            auto: o.typ === 'obszar',
+            wiele: null,
+            pkt: o.pkt,
+            // aneksja / okupacja: obszar należy do państwa „wladca”, flaga państwa „panstwo” na środku
+            zajecie: o.rodzaj && o.wladcaGw != null
+              ? { rodzaj: o.rodzaj, wladca: String(o.wladcaGw), panstwo: o.panstwoGw != null ? String(o.panstwoGw) : null }
+              : null,
+            srodekFlagi: o.srodekFlagi,
+            kontur: o.kontur,             // wyraźny kontur w podanym kolorze
+            styl: {
+              kolor: o.kolor || '#ffffff', kolor2: o.kolor2 || null, nasycenie: 100,
+              krycie: o.krycie ?? 0.6, wzor: o.wzor || 'jednolity',
+              grubosc: o.grubosc || 5, przerywana: Boolean(o.przerywana)
+            }
+          });
+        }
+      }
+    }
+
+    const adresIndeksu = cfg.obiekty ? new URL(cfg.obiekty, location.href) : null;
+    const indeksGotowych = !cfg.obiekty ? Promise.resolve(null) : pobierzJson(adresIndeksu.href)
+      .then(indeks => {
+        GOTOWE = indeks;
+        indeks.kategorie ??= [];
+        dodajGotowe(indeks.obiekty ?? []);
+        return indeks;
+      })
+      .catch(e => {
+        console.warn(`Nie wczytano obiektów ${cfg.obiekty}:`, e.message);
+        return null;
+      });
+    const plikiGotowych = new Map();       // adres pliku -> obietnica wczytania
+
+    // rok = null: wszystkie pliki (mapa bez osi czasu)
+    async function wczytajObiektyRoku(rok) {
+      const indeks = await indeksGotowych;
+      if (!indeks?.pliki) return;
+      const pliki = indeks.pliki.filter(p => rok == null || (p.od <= rok && rok <= p.do));
+      await Promise.all(pliki.map(p => {
+        const adres = new URL(p.plik, adresIndeksu).href;
+        if (!plikiGotowych.has(adres)) {
+          plikiGotowych.set(adres, pobierzJson(adres)
+            .then(dane => dodajGotowe(dane.obiekty ?? []))
+            .catch(e => {
+              plikiGotowych.delete(adres);       // przy następnej zmianie roku spróbujemy ponownie
+              console.warn(`Nie wczytano obiektów ${p.plik}:`, e.message);
+            }));
+        }
+        return plikiGotowych.get(adres);
+      }));
+    }
+    // Mapa bez osi czasu wczytuje od razu wszystko (z osią czasu robi to wczytajRok)
+    if (cfg.obiekty && !cfg.lata) wczytajObiektyRoku(null).then(przerysujObiekty);
+
+    // ---------- Szlaki domyślne (z pliku), edytowalne w przeglądarce ----------
+    const KLUCZ_ZASIANE = `${KLUCZ}-zasiane`;
+    async function zasiejSzlaki() {
+      if (!cfg.szlaki) return;
+      const zasiane = pamiec.czytaj(KLUCZ_ZASIANE, []);
+      let lista;
+      try {
+        lista = await pobierzJson(cfg.szlaki);
+      } catch (e) {
+        console.warn(`Nie wczytano szlaków ${cfg.szlaki}:`, e.message);
+        return;
+      }
+      let dodano = false;
+      for (const r of lista) {
+        const id = `plik-${r.id}`;
+        if (zasiane.includes(id) || znajdz(id)) continue;
+        const s = {
+          id, typ: 'szlak', zrodlo: 'plik', nazwa: r.nazwa, opis: r.opis || '', pkt: r.pkt,
+          styl: { kolor: r.kolor || '#4fc3f7', kolor2: null, nasycenie: 100, krycie: 0.75, wzor: 'jednolity', grubosc: r.grubosc || 4, przerywana: Boolean(r.przerywana) }
+        };
+        stan.ksztalty.push(s);
+        zasiane.push(id);
+        narysujKsztalt(s);
+        dodano = true;
+      }
+      if (dodano) {
+        zapisz();
+        pamiec.zapisz(KLUCZ_ZASIANE, zasiane);
+      }
+    }
+
+    // ---------- Domyślne wypełnienia państw (z pliku) ----------
+    // Wczytywane raz na przeglądarkę i tylko wtedy, gdy mapa nie ma jeszcze żadnych wypełnień państw.
+    // Potem są zwykłymi danymi mapy: można je zmieniać i wyczyścić, a same już nie wracają.
+    const KLUCZ_KOLORY_ZASIANE = `${KLUCZ}-kolory-zasiane`;
+    async function zasiejKoloryPanstw() {
+      if (!cfg.koloryPanstw || pamiec.czytaj(KLUCZ_KOLORY_ZASIANE, false)) return;
+      let plik;
+      try {
+        plik = await pobierzJson(cfg.koloryPanstw);
+      } catch (e) {
+        console.warn(`Nie wczytano kolorów państw ${cfg.koloryPanstw}:`, e.message);
+        return;
+      }
+      pamiec.zapisz(KLUCZ_KOLORY_ZASIANE, true);
+      if (Object.keys(stan.kraje).length || !plik?.kraje || typeof plik.kraje !== 'object') return;
+      for (const [k, st] of Object.entries(plik.kraje)) if (st && typeof st === 'object') stan.kraje[k] = { ...st };
+      Object.keys(warstwyKrajow).forEach(odswiezKraj);
+      zapisz();
+    }
+
+    $('szlak-nazwa')?.addEventListener('click', () => {
+      const s = wybrany && znajdz(wybrany.id);
+      if (s?.typ !== 'szlak') { alert('Najpierw wybierz narzędzie „Edytuj szlak” i kliknij szlak.'); return; }
+      const nazwa = prompt('Nazwa szlaku:', s.nazwa || '');
+      if (nazwa === null) return;
+      const opis = prompt('Opis szlaku:', s.opis || '');
+      zapamietaj();
+      s.nazwa = nazwa.trim() || s.nazwa;
+      if (opis !== null) s.opis = opis;
+      narysujKsztalt(s);
+      zapisz();
+    });
+
+    $('szlaki-domyslne')?.addEventListener('click', () => {
+      if (!cfg.szlaki) { alert('Ta mapa nie ma domyślnych szlaków.'); return; }
+      if (!confirm('Przywrócić szlaki domyślne? Zmiany w szlakach wczytanych z pliku zostaną zastąpione. Szlaki dodane przez Ciebie pozostaną bez zmian.')) return;
+      zapamietaj();
+      stan.ksztalty = stan.ksztalty.filter(s => s.zrodlo !== 'plik');
+      pamiec.usun(KLUCZ_ZASIANE);
+      przerysujWszystko();
+      zasiejSzlaki();
+    });
+
+    // Przycisk w menu Warstwy: pokaż / ukryj szlaki
+    if (cfg.szlaki) {
+      const przycisk = przyciskWarstwy('🚢', 'Szlaki handlowe', {
+        onclick: () => {
+          const ukryte = map.getContainer().classList.toggle('ukryj-szlaki');
+          for (const s of stan.ksztalty) {
+            if (s.typ !== 'szlak') continue;
+            warstwyKsztaltow.get(s.id)?.forEach(l => {
+              const e = l.getElement?.();
+              if (e) e.style.display = ukryte ? 'none' : '';
+            });
+          }
+          przycisk.classList.toggle('aktywny', !ukryte);
+        }
+      });
+      przycisk.classList.add('aktywny');
+      listaOrg.append(przycisk);
+    }
+
+    // ---------- Stałe punkty z pliku tej mapy ----------
+    async function wczytajPunktyMapy() {
+      try {
+        const punkty = await pobierzJson(cfg.dane);
+        const grupa = L.layerGroup().addTo(map);
+        for (const p of punkty) {
+          for (const dx of KOPIE) {
+            dodajZnacznik(grupa, [p.lat, p.lng + dx], { color: '#8b8bff', fillColor: '#5b5bf0', fillOpacity: 0.9, weight: 2 },
+              { popup: `<b>${esc(p.nazwa)}</b><br>${esc(p.opis)}` });
+          }
+        }
+      } catch (e) {
+        console.warn(`Nie wczytano pliku z punktami ${cfg.dane}:`, e.message);
+      }
+    }
+
+    // ---------- Panel „Zestawy” (pod przyciskiem Edytor) ----------
+    // Lista zestawów: przełącznik (pokaż na mapie tylko obiekty włączonych zestawów), rozwinięcie z opisem,
+    // akcjami i obiektami. Klik w obiekt przestawia oś czasu na jego rok, otwiera opis i przybliża mapę.
+    if (cfg.zestawy) {
+      const panelZ = $('panel-zestawow');
+      panelZ.innerHTML = `
+        <button type="button" class="po-naglowek" id="ze-naglowek" aria-expanded="true" aria-controls="ze-reszta">
+          <b>🗂 Zestawy</b><span id="ze-ile"></span><span class="po-strzalka" aria-hidden="true">▾</span>
+        </button>
+        <div id="ze-reszta">
+          <div class="po-podpowiedz">Obiekt dodasz do zestawu przyciskiem w oknie jego opisu. Włączony zestaw sprawia, że mapa pokazuje tylko jego obiekty.</div>
+          <div class="po-narzedzia">
+            <button type="button" class="btn" id="ze-nowy" title="Utwórz nowy, pusty zestaw">＋ Nowy</button>
+            <button type="button" class="btn" id="ze-import" title="Wczytaj zestawy z pliku JSON (z eksportu zestawów)">⬆ Importuj</button>
+            <button type="button" class="btn" id="ze-eksport" title="Zapisz wybrane zestawy do pliku JSON">⬇ Eksportuj</button>
+          </div>
+          <div class="ze-info" id="ze-tryb" hidden></div>
+          <div id="ze-lista"></div>
+        </div>`;
+      const listaZ = $('ze-lista');
+      const rozwinieteZ = new Set();         // id rozwiniętych zestawów
+      let edytowany = null;                  // id zestawu w edycji, 'nowy' = tworzenie nowego
+      let szkic = null;                      // wpisywane w formularzu nazwa i opis (przetrwają odświeżenie panelu)
+      const lataDoczytane = new Map();       // rok -> 'wczytywanie' | 'gotowe' (pliki z obiektami spoza bieżącego roku)
+
+      const KLUCZ_ZWINIECIA_Z = `${KLUCZ}-zestawy-zwiniete`;
+      const ustawZwiniecieZ = zwiniety => {
+        $('ze-reszta').hidden = zwiniety;
+        panelZ.classList.toggle('zwiniety', zwiniety);
+        $('ze-naglowek').setAttribute('aria-expanded', String(!zwiniety));
+        pamiec.zapisz(KLUCZ_ZWINIECIA_Z, zwiniety);
+      };
+      $('ze-naglowek').addEventListener('click', () => ustawZwiniecieZ(!$('ze-reszta').hidden));
+      ustawZwiniecieZ(pamiec.czytaj(KLUCZ_ZWINIECIA_Z, false) === true);
+
+      const przyciskZ = (tekst, klik, klasa = '') => el('button', { className: `btn ${klasa}`, type: 'button', textContent: tekst, onclick: klik });
+      const lataWpisu = (s, p) => {
+        const od = s ? s.rok : p.rok, doRoku = s ? (s.rokDo ?? s.rok) : (p.rokDo ?? p.rok);
+        return od == null ? '' : doRoku != null && doRoku !== od ? `${od}–${doRoku}` : String(od);
+      };
+
+      // Gotowe obiekty z niewczytanych jeszcze plików (inne lata): wczytanie pliku ich roku, żeby pokazać nazwę i kolor
+      function doczytaj(p) {
+        if (!p.id.startsWith('g-') || p.rok == null || lataDoczytane.has(p.rok)) return;
+        lataDoczytane.set(p.rok, 'wczytywanie');
+        wczytajObiektyRoku(p.rok).finally(() => { lataDoczytane.set(p.rok, 'gotowe'); planujOdswiezeniePanelu(); });
+      }
+
+      function zapiszFormularz() {
+        const nazwa = szkic.nazwa.trim();
+        if (!nazwa) { alert('Podaj nazwę zestawu.'); return; }
+        zapamietaj();
+        if (edytowany === 'nowy') {
+          const z = nowyZestaw(nazwa, szkic.opis.trim());
+          rozwinieteZ.add(z.id);
+        } else {
+          const z = stan.zestawy.find(x => x.id === edytowany);
+          if (z) { z.nazwa = nazwa; z.opis = szkic.opis.trim(); }
+        }
+        edytowany = null;
+        szkic = null;
+        zmianaZestawow();
+        odswiezZestawy();
+      }
+      function anulujFormularz() {
+        edytowany = null;
+        szkic = null;
+        odswiezZestawy();
+      }
+      function otworzFormularz(id) {
+        const z = stan.zestawy.find(x => x.id === id);
+        edytowany = id;
+        szkic = { nazwa: z?.nazwa ?? '', opis: z?.opis ?? '', fokus: true };
+        if (z) rozwinieteZ.add(z.id);
+        ustawZwiniecieZ(false);
+        odswiezZestawy();
+      }
+      function formularzZestawu() {
+        const nazwa = el('input', { type: 'text', maxLength: 100, placeholder: 'Nazwa zestawu', value: szkic.nazwa, oninput: () => { szkic.nazwa = nazwa.value; } });
+        const opis = el('textarea', { rows: 3, placeholder: 'Opis (nieobowiązkowy)', value: szkic.opis, oninput: () => { szkic.opis = opis.value; } });
+        const form = el('form', {
+          className: 'ze-formularz',
+          onsubmit: e => { e.preventDefault(); zapiszFormularz(); },
+          onkeydown: e => { if (e.key === 'Escape') { e.stopPropagation(); anulujFormularz(); } }
+        },
+          el('b', { textContent: edytowany === 'nowy' ? 'Nowy zestaw' : 'Edycja zestawu' }), nazwa, opis,
+          el('div', { className: 'ze-akcje' },
+            el('button', { className: 'btn aktywny', type: 'submit', textContent: edytowany === 'nowy' ? 'Utwórz' : 'Zapisz' }),
+            przyciskZ('Anuluj', anulujFormularz)));
+        if (szkic.fokus) { szkic.fokus = false; setTimeout(() => nazwa.focus(), 0); }
+        return form;
+      }
+
+      function usunZestaw(z) {
+        if (!confirm(`Usunąć zestaw „${z.nazwa}”? Obiekty zostaną na mapie – znika tylko zestaw (operację można cofnąć: Ctrl+Z).`)) return;
+        zapamietaj();
+        stan.zestawy = stan.zestawy.filter(x => x.id !== z.id);
+        if (widokObiektow.zestawy[z.id]) { delete widokObiektow.zestawy[z.id]; zapiszWidok(); przerysujObiekty(); }
+        zmianaZestawow();
+      }
+      function kopiujZestaw(z) {
+        zapamietaj();
+        const kopia = nowyZestaw(`${z.nazwa} (kopia)`, z.opis ?? '', z.obiekty.map(p => ({ ...p })));
+        rozwinieteZ.add(kopia.id);
+        zmianaZestawow();
+      }
+
+      function wierszObiektu(z, p) {
+        const s = znajdzObiekt(p.id);
+        if (!s) doczytaj(p);
+        const brak = !s && (!p.id.startsWith('g-') || lataDoczytane.get(p.rok) === 'gotowe' || p.rok == null);
+        const nazwa = s ? nazwaObiektu(s) : `${p.nazwa ?? p.id.replace(/^g-/, '')}${brak ? ' (nie znaleziono)' : ''}`;
+        const lata = lataWpisu(s, p);
+        const wTymRoku = !cfg.lata || (s ? wRoku(s) : p.rok == null || (biezacyRok >= p.rok && biezacyRok <= (p.rokDo ?? p.rok)));
+        const wiersz = el('div', {
+          className: `po-wiersz ze-obiekt${wTymRoku ? '' : ' inny-rok'}`,
+          title: `${nazwa}${lata ? ` · ${lata}` : ''} — kliknij, aby ${wTymRoku ? '' : 'przejść do jego roku i '}przeczytać opis`
+        },
+          el('span', { className: 'po-kolor', style: { background: s ? kolorObiektu(s) : '#3a4066' } }),
+          el('span', { className: 'po-nazwa', textContent: nazwa }),
+          lata && el('small', { textContent: lata }),
+          !z.staly && el('button', {
+            className: 'ze-usun', type: 'button', title: 'Usuń z zestawu', textContent: '✕',
+            onclick: e => { e.stopPropagation(); usunZZestawu(z.id, [p.id]); }
+          }));
+        wiersz.addEventListener('click', () => przejdzDoObiektu(p));
+        return wiersz;
+      }
+
+      function wezelZestawu(z) {
+        if (edytowany === z.id) return formularzZestawu();
+        const otwarty = rozwinieteZ.has(z.id);
+        const wlaczony = Boolean(widokObiektow.zestawy[z.id]);
+        const wiersz = el('div', { className: 'po-wiersz', title: z.opis || z.nazwa },
+          el('span', { className: 'po-rozwin', textContent: otwarty ? '▾' : '▸' }),
+          przelacznik(wlaczony, wl => przelaczZestaw(z.id, wl)),
+          el('span', { className: 'po-nazwa', textContent: z.nazwa }),
+          el('small', { textContent: z.obiekty.length }));
+        wiersz.addEventListener('click', () => {
+          if (otwarty) rozwinieteZ.delete(z.id); else rozwinieteZ.add(z.id);
+          odswiezZestawy();
+        });
+        const dzieci = () => [
+          z.opis && el('div', { className: 'ze-opis', textContent: z.opis }),
+          el('div', { className: 'ze-akcje' }, ...(z.staly
+            ? [el('span', { className: 'ze-z-pliku', textContent: 'Zestaw z pliku (tylko do odczytu)' }), przyciskZ('⧉ Kopiuj do moich', () => kopiujZestaw(z))]
+            : [przyciskZ('✎ Edytuj', () => otworzFormularz(z.id)), przyciskZ('⧉ Kopiuj', () => kopiujZestaw(z)), przyciskZ('🗑 Usuń', () => usunZestaw(z), 'niebezp')])),
+          ...(z.obiekty.length
+            ? z.obiekty.map(p => wierszObiektu(z, p))
+            : [el('div', { className: 'po-pusto', textContent: 'Zestaw jest pusty. Kliknij obiekt na mapie albo na liście po prawej i użyj przycisku „Dodaj do zestawu”.' })])
+        ];
+        return el('div', { className: `po-wezel po-kat${wlaczony ? ' ze-wlaczony' : ''}` },
+          wiersz,
+          otwarty && el('div', { className: 'po-dzieci' }, ...dzieci()));
+      }
+
+      function odswiezZestawy() {
+        const przewin = listaZ.scrollTop;
+        const wlasne = stan.zestawy, gotowe = gotoweZestawy();
+        $('ze-ile').textContent = wlasne.length + gotowe.length ? String(wlasne.length + gotowe.length) : '';
+        const wlaczone = trybZestawow() ? wlaczoneZestawy() : [];
+        const tryb = $('ze-tryb');
+        tryb.hidden = !wlaczone.length;
+        if (wlaczone.length) {
+          tryb.replaceChildren(
+            el('span', { textContent: `Mapa pokazuje tylko obiekty z włączonych zestawów (${wlaczone.length}).` }),
+            przyciskZ('Wyłącz wszystkie', wylaczZestawy));
+        }
+        const wezly = [];
+        if (edytowany === 'nowy') wezly.push(formularzZestawu());
+        if (edytowany && edytowany !== 'nowy' && !wlasne.some(z => z.id === edytowany)) { edytowany = null; szkic = null; }
+        if (!wlasne.length && edytowany !== 'nowy') {
+          wezly.push(el('div', { className: 'po-pusto', textContent: 'Nie masz jeszcze zestawów. Kliknij „＋ Nowy” albo otwórz opis obiektu i użyj przycisku „Dodaj do zestawu”.' }));
+        }
+        wezly.push(...wlasne.map(wezelZestawu));
+        if (gotowe.length) wezly.push(el('div', { className: 'ze-grupa', textContent: 'Zestawy z plików' }), ...gotowe.map(wezelZestawu));
+        listaZ.replaceChildren(...wezly.filter(Boolean));
+        listaZ.scrollTop = przewin;
+      }
+      odswiezPanelZestawow = odswiezZestawy;
+
+      // Eksport: okno z wyborem zestawów, plik JSON gotowy do dopisania do listy "zestawy" w indeksie obiektów
+      const naId = t => bezOgonkow(t).replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+      function eksportujZestawy(wybrane) {
+        const uzyte = new Set((GOTOWE?.zestawy ?? []).map(z => String(z.id)));
+        const wlasneObiekty = new Map();
+        const zestawy = wybrane.map(z => {
+          let id = z.staly ? z.id.slice(2) : null;
+          if (!id) {
+            const baza = naId(z.nazwa) || 'zestaw';
+            id = baza;
+            for (let n = 2; uzyte.has(id); n++) id = `${baza}-${n}`;
+          }
+          uzyte.add(id);
+          const obiekty = z.obiekty.map(p => {
+            const s = znajdzObiekt(p.id);
+            const gotowy = p.id.startsWith('g-');
+            const wpis = gotowy ? { id: p.id.slice(2) } : { wlasny: p.id };
+            const od = s ? s.rok : p.rok, doRoku = s ? s.rokDo : p.rokDo;
+            if (od != null) wpis.rok = od;
+            if (doRoku != null && doRoku !== od) wpis.rokDo = doRoku;
+            wpis.nazwa = s ? nazwaObiektu(s) : (p.nazwa ?? '');
+            if (!gotowy) {
+              const w = stan.ksztalty.find(x => x.id === p.id) ?? stan.punkty.find(x => x.id === p.id);
+              if (w) wlasneObiekty.set(w.id, w);
+            }
+            return wpis;
+          });
+          return { id, nazwa: z.nazwa, ...(z.opis ? { opis: z.opis } : {}), obiekty };
+        });
+        const dane = {
+          wersja: 1,
+          mapa: KLUCZ,
+          opis: 'Zestawy obiektów. Aby dodać je do mapy na stałe, skopiuj elementy listy „zestawy” do listy „zestawy” w pliku dane/obiekty.json. ' +
+            'Obiekt z plików ma „id” (id z pliku z obiektami), obiekt dodany w edytorze ma „wlasny” – jego dane są w liście „obiektyWlasne”. ' +
+            'Ten plik można też wczytać przyciskiem „Importuj” w panelu zestawów.',
+          zestawy,
+          ...(wlasneObiekty.size ? { obiektyWlasne: [...wlasneObiekty.values()] } : {})
+        };
+        const nazwaPliku = zestawy.length === 1 ? `${KLUCZ}-zestaw-${zestawy[0].id}.json` : `${KLUCZ}-zestawy.json`;
+        pobierzPlikJson(nazwaPliku, dane);
+      }
+      function oknoEksportuZestawow() {
+        const zestawy = wszystkieZestawy();
+        if (!zestawy.length) { alert('Nie ma jeszcze żadnych zestawów do eksportu.'); return; }
+        oknoWyboru({
+          id: 'okno-eksportu-zestawow',
+          tytul: 'Eksportuj zestawy',
+          opis: 'Zaznacz zestawy do zapisania w pliku JSON. Listę „zestawy” z tego pliku można dopisać do listy „zestawy” w pliku <code>dane/obiekty.json</code> – staną się wtedy gotowymi zestawami mapy.',
+          opcje: zestawy.map(z => ({
+            klucz: z.id, ile: z.obiekty.length, zaznaczona: false,
+            nazwa: `${esc(z.nazwa)}${z.staly ? ' <i class="ze-z-pliku">(z pliku)</i>' : ''}`
+          })),
+          przycisk: '⬇ Eksportuj',
+          wykonaj: idy => eksportujZestawy(zestawy.filter(z => idy.includes(z.id)))
+        });
+      }
+
+      $('ze-nowy').addEventListener('click', () => otworzFormularz('nowy'));
+      $('ze-import').addEventListener('click', () => $('import-plik').click());
+      $('ze-eksport').addEventListener('click', oknoEksportuZestawow);
+      // gotowe zestawy z indeksu: po jego wczytaniu panel i (gdy któryś jest włączony) mapa od nowa
+      indeksGotowych.then(() => {
+        zestawyZPliku = null;
+        filtrZestawow = undefined;
+        if (gotoweZestawy().some(z => widokObiektow.zestawy[z.id])) przerysujObiekty();
+        else planujOdswiezeniePanelu();
+      });
+      odswiezZestawy();
+    }
+
+    // ---------- Start ----------
+    wczytajPodklad();
+    ustawZakladke(cfg.zakladki[0]);
+    odswiezBlokKolor2();
+    odswiezPodgladKoloru();
+    odswiezPrzyciskiHistorii();
+    stan.ksztalty.forEach(narysujKsztalt);
+    narysujPunkty();
+    zasiejSzlaki();
+    zasiejKoloryPanstw();
+    if (cfg.dane) wczytajPunktyMapy();
+  }
+
+  window.MojaMapa = { start };
+})();

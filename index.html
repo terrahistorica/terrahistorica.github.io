@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moje mapy</title>
+  <style>
+    :root { --bg:#04050f; --panel:#0c0f1f; --panel-hover:#161a33; --border:#1e2340; --text:#e6e8f5; --muted:#7b82a8; --accent:#5b5bf0; }
+    body { margin:0; background:var(--bg); color:var(--text); font-family:system-ui,-apple-system,"Segoe UI",sans-serif; }
+    main { max-width:720px; margin:0 auto; padding:56px 20px; }
+    h1 { margin:0 0 6px; font-size:28px; }
+    .opis { margin:0 0 28px; color:var(--muted); }
+    .lista { display:grid; gap:12px; }
+    .karta {
+      display:block; padding:16px 18px; background:var(--panel); border:1px solid var(--border);
+      border-radius:14px; color:var(--text); text-decoration:none;
+    }
+    .karta:hover { background:var(--panel-hover); border-color:var(--accent); }
+    .karta b { display:block; font-size:17px; margin-bottom:4px; }
+    .karta span { color:var(--muted); font-size:14px; }
+    .info { margin-top:32px; color:var(--muted); font-size:13px; line-height:1.6; }
+    code { background:#12162e; padding:2px 6px; border-radius:6px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Moje mapy</h1>
+    <p class="opis">Wybierz mapę, którą chcesz otworzyć.</p>
+
+    <div class="lista">
+      <a class="karta" href="mapa-glowna/index.html">
+        <b>Mapa główna</b>
+        <span>Interaktywna mapa świata z edytorem terytoriów</span>
+      </a>
+      <a class="karta" href="mapa-szczegolowa/index.html">
+        <b>Mapa szczegółowa</b>
+        <span>Drogi, miasta i granice prowincji, z własnymi punktami</span>
+      </a>
+      <a class="karta" href="mapa-szablon/index.html">
+        <b>Szablon mapy</b>
+        <span>Wzór do kopiowania przy nowych mapach</span>
+      </a>
+            <a class="karta" href="mapa-gospodarcza/index.html">
+        <b>Mapa gospodarcza</b>
+        <span>Szlaki handlowe, cieśniny, kanały</span>
+      </a>
+      <a class="karta" href="mapa-historyczna/index.html">
+        <b>Mapa historyczna</b>
+        <span>Granice państw w każdym roku 1900–2019, z flagami</span>
+      </a>
+      <!-- Nowa mapa: skopiuj poniższy blok i zmień adres oraz teksty
+      <a class="karta" href="nazwa-folderu/index.html">
+        <b>Tytuł</b>
+        <span>Krótki opis</span>
+      </a>
+      -->
+    </div>
+
+    <p class="info">
+      Nowa mapa: skopiuj folder <code>mapa-szablon</code>, zmień jego nazwę,
+      w jego <code>index.html</code> zmień <code>klucz</code>, tytuł i ustawienia,
+      a potem dopisz tu kartę z linkiem.
+    </p>
+  </main>
+</body>
+</html>
