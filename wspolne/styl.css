@@ -279,7 +279,7 @@ svg.sz { overflow: visible; }
   position: absolute; top: 16px; left: 50%; transform: translateX(-50%);
   z-index: 1000; display: flex; align-items: center; gap: 10px; padding: 8px 12px;
 }
-#os-czasu input[type=range] { width: clamp(160px, calc(100vw - 860px), 440px); margin: 4px 0; display: block; }
+#os-czasu input[type=range] { width: clamp(160px, calc(100vw - 1000px), 440px); margin: 4px 0; display: block; }
 /* znaczniki ważnych lat pod suwakiem */
 .os-tor { display: flex; flex-direction: column; }
 .os-znaczniki { position: relative; }
@@ -301,6 +301,16 @@ svg.sz { overflow: visible; }
 #rok-etykieta:hover { border-color: var(--border); }
 #rok-etykieta:focus { border-color: var(--accent); background: #12162e; outline: none; }
 #rok-etykieta::-webkit-outer-spin-button, #rok-etykieta::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+/* kwartały roku (I–IV) obok pola roku – widoczne tylko w latach podzielonych na kwartały */
+.os-kwartaly { display: flex; gap: 2px; padding: 2px; border: 1px solid var(--border); border-radius: 8px; }
+.os-kwartaly[hidden] { display: none; }
+.os-kwartal {
+  min-width: 30px; padding: 4px 6px; border: none; border-radius: 6px; background: transparent;
+  color: var(--muted); font: inherit; font-size: 13px; font-weight: 700; cursor: pointer;
+}
+.os-caly-rok { margin-right: 4px; }
+.os-kwartal:hover { color: var(--text); background: #ffffff14; }
+.os-kwartal.aktywny { color: #fff; background: var(--accent); }
 /* Mapa historyczna: tytuł i link w prawym górnym rogu */
 body:has(#os-czasu) .tytul { left: auto; right: 16px; transform: none; }
 /* ===== PANEL OBIEKTÓW: kategorie → podkategorie → obiekty (po prawej) ===== */

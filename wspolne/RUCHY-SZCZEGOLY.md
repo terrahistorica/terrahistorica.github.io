@@ -5,7 +5,7 @@ Okno z opisem każdego **gotowego ruchu wojsk** (strzałki z plików `dane/obiek
 | Zakładka | Co pokazuje |
 |---|---|
 | **Opis** | Nazwa (nagłówek), Data, Strona konfliktu, Rodzaj działań wojskowych, Trasa przemieszczania wojsk, Cel strategiczny, Rezultat działań, Opis |
-| **Szczegóły** | 20 pól: dowodzenie, siły, warunki, przygotowanie, straty (lista niżej) |
+| **Szczegóły** | 6 pól: dowodzenie, siły, teren, warunki, przygotowanie (lista niżej) |
 
 Pola, których nie wpiszesz, są pomijane w zakładce „Opis”, a w zakładce „Szczegóły” widać je jako „—”. Można więc uzupełniać ruchy po kolei, po kilka pól. Zakładki są tylko przy gotowych ruchach z plików – ruchy narysowane w edytorze mają zwykłe okno.
 
@@ -30,24 +30,10 @@ Wklej w obiekcie ruchu (`"typ": "ruch"`), np. pod linią `"opis": …,`. Pola `n
   "szczegoly": {
     "dowodztwo": "...",
     "podporzadkowanie": "...",
-    "sklad": "...",
     "stanOsobowy": "...",
-    "czolgi": "...",
-    "modeleCzolgow": "...",
-    "artyleria": "...",
-    "lotnictwo": "...",
-    "pojazdy": "...",
-    "wsparcie": "...",
-    "dystans": "...",
     "teren": "...",
-    "temperatura": "...",
     "warunki": "...",
-    "przygotowanie": "...",
-    "zaopatrzenie": "...",
-    "wyszkolenie": "...",
-    "morale": "...",
-    "stratyOsobowe": "...",
-    "stratySprzetowe": "..."
+    "przygotowanie": "..."
   },
 ```
 
@@ -76,28 +62,14 @@ Wklej w obiekcie ruchu (`"typ": "ruch"`), np. pod linią `"opis": …,`. Pola `n
 |---|---|---|
 | Dowództwo | `dowodztwo` | |
 | Podporządkowanie operacyjne | `podporzadkowanie` | |
-| Skład organizacyjny sił | `sklad` | |
 | Stan osobowy | `stanOsobowy` | liczba (`120000` → „120 000”) albo tekst |
-| Liczebność czołgów | `czolgi` | liczba albo tekst |
-| Modele i warianty czołgów | `modeleCzolgow` | |
-| Liczebność artylerii | `artyleria` | liczba albo tekst |
-| Liczebność lotnictwa | `lotnictwo` | liczba albo tekst |
-| Pozostałe pojazdy wojskowe | `pojazdy` | |
-| Wsparcie wojskowe | `wsparcie` | |
-| Dystans przemieszczania | `dystans` | liczba dostanie „km” (`450` → „450 km”) |
 | Ukształtowanie terenu | `teren` | |
-| Średnia temperatura powietrza | `temperatura` | liczba dostanie „°C” (`-8` → „-8 °C”) |
 | Warunki atmosferyczne | `warunki` | |
 | Poziom przygotowania operacyjnego | `przygotowanie` | |
-| Poziom zaopatrzenia | `zaopatrzenie` | |
-| Poziom wyszkolenia | `wyszkolenie` | |
-| Poziom morale | `morale` | |
-| Straty osobowe | `stratyOsobowe` | liczba albo tekst |
-| Straty sprzętowe | `stratySprzetowe` | |
 
 Wartość może być:
 - **tekstem** w cudzysłowie – pokazuje się dokładnie tak, jak wpiszesz,
-- **liczbą** bez cudzysłowu – zostanie ładnie sformatowana (tylko pola z jednostką: `dystans`, `temperatura`, dostają „km” / „°C”),
+- **liczbą** bez cudzysłowu – zostanie ładnie sformatowana (`120000` → „120 000”; pole z jednostką dostałoby ją automatycznie, ale obecnie żadne jej nie ma),
 - **listą** `["a", "b"]` – zostanie połączona przecinkami.
 
 Gdy nie masz danej informacji, **w ogóle nie dopisuj tego klucza**.

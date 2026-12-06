@@ -1,0 +1,3374 @@
+{
+ "od": 1939,
+ "do": 1939,
+ "kwartal": 2,
+ "obiekty": [
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "obszar-austria",
+   "kat": "aneksje",
+   "typ": "obszar",
+   "nazwa": "Austria (Ostmark)",
+   "data": "od 12–13 marca 1938",
+   "zaleznyOd": "III Rzesza",
+   "status": "aneksja do III Rzeszy (Anschluss)",
+   "kolor": "#9c27b0",
+   "geo": {
+    "gw": [
+     305
+    ]
+   },
+   "opis": "12 marca 1938 r. Wehrmacht wkroczył do Austrii, a 13 marca ogłoszono jej „zjednoczenie” z Rzeszą (Anschluss). Plebiscyt z 10 kwietnia 1938 r. przyniósł oficjalnie 99,7% głosów za.\n\nAustria przestała istnieć jako państwo; jako Ostmark (później Alpen- und Donau-Reichsgaue) stała się częścią III Rzeszy. Mapa z danymi z 1939 r. wciąż pokazuje ją jako osobny kraj – ten obszar oznacza faktyczny stan.",
+   "wzor": "jednolity",
+   "krycie": 0.55,
+   "srodekFlagi": [
+    47.55,
+    14.4
+   ],
+   "panstwa": [
+    "Niemcy",
+    "Austria"
+   ],
+   "rodzaj": "aneksja",
+   "wladcaGw": 255,
+   "panstwoGw": 305,
+   "kontur": "#ce93d8"
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "obszar-sudety",
+   "kat": "aneksje",
+   "typ": "obszar",
+   "nazwa": "Kraj Sudetów",
+   "data": "od 1–10 października 1938",
+   "zaleznyOd": "III Rzesza",
+   "status": "aneksja do III Rzeszy",
+   "kolor": "#9e9e9e",
+   "geo": {
+    "gw": [
+     315
+    ],
+    "przytnij": [
+     "ziemieCzeskie"
+    ],
+    "odejmij": [
+     "protektorat",
+     "zaolzie"
+    ]
+   },
+   "opis": "Na mocy układu monachijskiego (29/30 września 1938), podpisanego przez Hitlera, Mussoliniego, Chamberlaina i Daladiera bez udziału Czechosłowacji, Niemcy zajęły w dniach 1–10 października 1938 r. pograniczne tereny Czech i Moraw zamieszkane w większości przez Niemców sudeckich (ok. 29 tys. km²).\n\nCzechosłowacja straciła tu swoje główne fortyfikacje. Z większości terenów utworzono okręg Rzeszy Sudetenland z Konradem Henleinem na czele. Granice na mapie są przybliżone.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Niemcy",
+    "Włochy",
+    "Czechosłowacja"
+   ],
+   "rodzaj": "czesc",
+   "wladcaGw": 255
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "obszar-protektorat",
+   "kat": "aneksje",
+   "typ": "obszar",
+   "nazwa": "Protektorat Czech i Moraw",
+   "data": "od 15–16 marca 1939",
+   "zaleznyOd": "III Rzesza",
+   "status": "protektorat III Rzeszy",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     315
+    ],
+    "przytnij": [
+     "protektorat"
+    ],
+    "odejmij": [
+     "zaolzie"
+    ]
+   },
+   "opis": "W nocy z 14 na 15 marca 1939 r. prezydent Emil Hácha, zastraszony w Berlinie, zgodził się „oddać los narodu czeskiego w ręce Führera”. 15 marca Wehrmacht wkroczył do Pragi, a 16 marca Hitler ogłosił utworzenie Protektoratu Czech i Moraw.\n\nFormalnie zachowano czeski rząd i prezydenta, ale rzeczywista władza należała do protektora Rzeszy Konstantina von Neuratha. Po demonstracjach studenckich władze zamknęły 17 listopada 1939 r. czeskie szkoły wyższe. Granice na mapie są przybliżone.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Niemcy",
+    "Czechosłowacja"
+   ],
+   "rodzaj": "okupacja",
+   "wladcaGw": 255,
+   "panstwoGw": 315,
+   "kontur": "#90caf9"
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "obszar-slowacja",
+   "kat": "aneksje",
+   "typ": "obszar",
+   "nazwa": "Państwo Słowackie",
+   "data": "od 14 marca 1939",
+   "zaleznyOd": "III Rzesza",
+   "status": "państwo satelickie III Rzeszy",
+   "kolor": "#a7a7a7",
+   "geo": {
+    "gw": [
+     315
+    ],
+    "odejmij": [
+     "ziemieCzeskie",
+     "rus",
+     "arbitraz"
+    ]
+   },
+   "opis": "14 marca 1939 r. sejm w Bratysławie, pod naciskiem Hitlera, ogłosił niepodległość Słowacji. Na czele państwa stanął ks. Jozef Tiso (premier, od października 1939 prezydent).\n\nTraktat ochronny z Niemcami (marzec 1939) uzależnił Słowację od Rzeszy, a w jej zachodniej części stacjonowały wojska niemieckie. We wrześniu 1939 r. Słowacja wzięła udział w agresji na Polskę. Granice na mapie są przybliżone.",
+   "wzor": "kropki",
+   "krycie": 0.85,
+   "panstwa": [
+    "Niemcy",
+    "Czechosłowacja",
+    "Słowacja"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "obszar-rus",
+   "kat": "aneksje",
+   "typ": "obszar",
+   "nazwa": "Ruś Zakarpacka (Karpato-Ukraina)",
+   "data": "od 15–18 marca 1939",
+   "zaleznyOd": "Węgry",
+   "status": "aneksja do Węgier",
+   "kolor": "#9e9e9e",
+   "geo": {
+    "gw": [
+     315
+    ],
+    "przytnij": [
+     "rus"
+    ],
+    "odejmij": [
+     "arbitraz"
+    ]
+   },
+   "opis": "Autonomiczna od października 1938 r. Ruś Zakarpacka (premier ks. Augustyn Wołoszyn) ogłosiła 15 marca 1939 r. w Chuście niepodległość jako Karpato-Ukraina. Tego samego dnia zaatakowały ją wojska węgierskie, które w ciągu kilku dni opanowały region (dokładny dzień zakończenia walk różni się w opracowaniach o 1–2 dni).\n\nPolska i Węgry uzyskały wspólną granicę – we wrześniu 1939 r. tędy dziesiątki tysięcy polskich żołnierzy i uchodźców przeszły na Węgry. Granice na mapie są przybliżone.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Czechosłowacja",
+    "Węgry"
+   ],
+   "rodzaj": "czesc",
+   "wladcaGw": 310
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "obszar-arbitraz",
+   "kat": "aneksje",
+   "typ": "obszar",
+   "nazwa": "Ziemie przyznane Węgrom w I arbitrażu wiedeńskim",
+   "data": "od 2 listopada 1938",
+   "zaleznyOd": "Węgry",
+   "status": "aneksja do Węgier",
+   "kolor": "#9e9e9e",
+   "geo": {
+    "gw": [
+     315
+    ],
+    "przytnij": [
+     "arbitraz"
+    ]
+   },
+   "opis": "2 listopada 1938 r. ministrowie spraw zagranicznych Niemiec (Joachim von Ribbentrop) i Włoch (Galeazzo Ciano) przyznali Węgrom południowe pasmo Słowacji i Rusi Zakarpackiej – ok. 12 tys. km² z około milionem mieszkańców, w większości Węgrów. Do Węgier przeszły m.in. Koszyce, Komárno, Użhorod i Mukaczewo. Granice na mapie są przybliżone.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Niemcy",
+    "Włochy",
+    "Czechosłowacja",
+    "Słowacja",
+    "Węgry"
+   ],
+   "rodzaj": "czesc",
+   "wladcaGw": 310
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "obszar-zaolzie",
+   "kat": "aneksje",
+   "typ": "obszar",
+   "nazwa": "Zaolzie",
+   "data": "od 2 października 1938",
+   "zaleznyOd": "Polska",
+   "status": "przyłączone do Polski (do września 1939)",
+   "kolor": "#9e9e9e",
+   "geo": {
+    "gw": [
+     315
+    ],
+    "przytnij": [
+     "zaolzie"
+    ]
+   },
+   "opis": "Po układzie monachijskim Polska postawiła Czechosłowacji ultimatum (30 września 1938) i 2 października wojska gen. Władysława Bortnowskiego zajęły Zaolzie – sporną od 1920 r. część Śląska Cieszyńskiego (ok. 800 km²) z Karwiną, Trzyńcem i Bogumińskiem.\n\nDecyzja ta została źle przyjęta przez opinię międzynarodową. We wrześniu 1939 r. Zaolzie zajęli Niemcy i włączyli je do Rzeszy. Granice na mapie są przybliżone.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Polska",
+    "Czechosłowacja"
+   ],
+   "rodzaj": "czesc",
+   "wladcaGw": 290
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "obszar-klajpeda",
+   "kat": "aneksje",
+   "typ": "obszar",
+   "nazwa": "Aneksja Kłajpedy przez Niemcy",
+   "data": "22–23 marca 1939",
+   "zaleznyOd": "III Rzesza",
+   "status": "aneksja do III Rzeszy",
+   "kolor": "#9e9e9e",
+   "geo": {
+    "gw": [
+     368
+    ],
+    "przytnij": [
+     "klajpeda"
+    ]
+   },
+   "opis": "20 marca Ribbentrop postawił litewskiemu ministrowi spraw zagranicznych Juozasowi Urbšysowi ultimatum w sprawie oddania Okręgu Kłajpedy, zamieszkanego w dużej części przez Niemców. Litwa, nie mając sojuszników zdolnych do pomocy, podpisała 22 marca umowę o przekazaniu terytorium. 23 marca Hitler przypłynął do Kłajpedy na pokładzie okrętu „Deutschland”. Była to ostatnia bezkrwawa zdobycz terytorialna III Rzeszy przed wybuchem wojny, a Litwa straciła jedyny duży port morski.\n\nGranice na mapie są przybliżone.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Niemcy",
+    "Litwa"
+   ],
+   "zrodloInformacji": "dokument-1939",
+   "rodzaj": "czesc",
+   "wladcaGw": 255
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "obszar-albania",
+   "kat": "aneksje",
+   "typ": "obszar",
+   "nazwa": "Inwazja Włoch na Albanię",
+   "data": "7–16 kwietnia 1939",
+   "zaleznyOd": "Włochy",
+   "status": "okupacja włoska, unia personalna z Włochami",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     339
+    ]
+   },
+   "opis": "7 kwietnia wojska włoskie wylądowały w albańskich portach i w ciągu kilku dni opanowały kraj, a król Ahmed Zogu uciekł do Grecji. 12 kwietnia albańskie zgromadzenie, kontrolowane przez Włochów, uchwaliło unię z Italią, a 16 kwietnia król Wiktor Emanuel III przyjął koronę albańską. Inwazja wzmocniła pozycję Włoch na Bałkanach; historycy wiążą ją m.in. z ambicją Mussoliniego, by nie pozostawać w cieniu sukcesów Hitlera. W odpowiedzi 13 kwietnia Wielka Brytania i Francja udzieliły gwarancji Grecji i Rumunii.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Niemcy",
+    "Wielka Brytania",
+    "Francja",
+    "Włochy",
+    "Rumunia",
+    "Grecja",
+    "Albania"
+   ],
+   "zrodloInformacji": "dokument-1939",
+   "rodzaj": "okupacja",
+   "wladcaGw": 325,
+   "panstwoGw": 339,
+   "kontur": "#90caf9"
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "obszar-hatay",
+   "kat": "aneksje",
+   "typ": "obszar",
+   "nazwa": "Hatay (Sandżak Aleksandretty)",
+   "data": "od 29 czerwca 1939",
+   "zaleznyOd": "Turcja",
+   "status": "aneksja do Turcji",
+   "kolor": "#9e9e9e",
+   "geo": {
+    "gw": [
+     652
+    ],
+    "przytnij": [
+     "hatay"
+    ]
+   },
+   "opis": "Sandżak Aleksandretty należał do francuskiego mandatu Syrii. W 1938 r. powstało tu autonomiczne Państwo Hatay pod wpływem Turcji, a 29 czerwca 1939 r. jego parlament uchwalił przyłączenie do Turcji.\n\nFrancja zgodziła się na to, licząc na pozyskanie Turcji jako sojusznika przeciwko Niemcom; ostatnie oddziały francuskie wycofały się w lipcu 1939 r. Syria nigdy nie uznała tej zmiany. Granice na mapie są przybliżone.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Francja",
+    "Turcja"
+   ],
+   "rodzaj": "czesc",
+   "wladcaGw": 640
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "albania-ruch",
+   "kat": "aneksje",
+   "typ": "ruch",
+   "nazwa": "Włoskie lądowanie w Albanii",
+   "data": "7 kwietnia 1939",
+   "strona": "Włochy",
+   "pkt": [
+    [
+     40.64,
+     17.94
+    ],
+    [
+     41,
+     18.7
+    ],
+    [
+     41.31,
+     19.45
+    ],
+    [
+     41.33,
+     19.8
+    ]
+   ],
+   "kolor": "#76ff03",
+   "rodzajRuchu": "lotniczy",
+   "grubosc": 5,
+   "opis": "Włoskie siły ekspedycyjne gen. Alfreda Guzzoniego przepłynęły z Apulii przez Adriatyk i wylądowały w Durrës, Wlorze, Szengjinie i Sarandzie. Tirana została zajęta 8 kwietnia.",
+   "panstwa": [
+    "Włochy",
+    "Albania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "berlin",
+   "kat": "dyplomacja",
+   "typ": "znacznik",
+   "nazwa": "Pakt stalowy",
+   "data": "22 maja 1939",
+   "lat": 52.5117,
+   "lng": 13.3822,
+   "kolor": "#ffd740",
+   "symbol": "traktat",
+   "opis": "W Berlinie ministrowie spraw zagranicznych Niemiec i Włoch, Joachim von Ribbentrop i Galeazzo Ciano, podpisali układ o przyjaźni i sojuszu nazwany „paktem stalowym”. Obie strony zobowiązały się do wzajemnej pomocy wojskowej w razie wojny, bez zastrzeżenia, że ma to być wojna obronna. Sojusz formalnie związał faszystowskie Włochy z III Rzeszą. Mimo to we wrześniu 1939 roku Mussolini ogłosił „niewojowanie”, a do wojny przystąpił dopiero 10 czerwca 1940 roku.",
+   "panstwa": [
+    "Niemcy",
+    "Włochy"
+   ],
+   "zrodloInformacji": "dokument-1939"
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "nanchang",
+   "kat": "chiny",
+   "typ": "znacznik",
+   "nazwa": "Bitwa o Nanchang",
+   "data": "17 marca – 9 maja 1939",
+   "lat": 28.68,
+   "lng": 115.86,
+   "kolor": "#ff5252",
+   "symbol": "bitwa",
+   "opis": "Japońska 11. Armia zdobyła 27 marca Nanchang, ważny węzeł kolejowy i lotniczy w prowincji Jiangxi. Chińska kontrofensywa w kwietniu i maju nie zdołała odbić miasta.",
+   "panstwa": [
+    "Japonia",
+    "Chiny"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "zaoyang",
+   "kat": "chiny",
+   "typ": "znacznik",
+   "nazwa": "Bitwa o Suixian i Zaoyang",
+   "data": "1–24 maja 1939",
+   "lat": 32.13,
+   "lng": 112.75,
+   "kolor": "#ff5252",
+   "symbol": "bitwa",
+   "opis": "Japońska ofensywa w północnym Hubei miała rozbić chińskie wojska gen. Li Zongrena zagrażające Wuhanowi. Japończycy zajęli kilka miast, ale nie osiągnęli celu i wycofali się na pozycje wyjściowe.",
+   "panstwa": [
+    "Japonia",
+    "Chiny"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "chongqing",
+   "kat": "chiny",
+   "typ": "znacznik",
+   "nazwa": "Bombardowania Chongqingu",
+   "data": "od maja 1939",
+   "lat": 29.563,
+   "lng": 106.551,
+   "kolor": "#ff5252",
+   "symbol": "nalot",
+   "opis": "Chongqing był od 1938 r. tymczasową stolicą Republiki Chińskiej Czang Kaj-szeka. 3 i 4 maja 1939 r. japońskie lotnictwo przeprowadziło na miasto zmasowane naloty zapalające, zabijając kilka tysięcy cywilów. Bombardowania trwały w kolejnych latach.",
+   "panstwa": [
+    "Japonia",
+    "Chiny"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "tianjin",
+   "kat": "chiny",
+   "typ": "znacznik",
+   "nazwa": "Kryzys tiencinski",
+   "data": "czerwiec–lipiec 1939",
+   "lat": 39.12,
+   "lng": 117.2,
+   "kolor": "#ffd740",
+   "opis": "Od 14 czerwca 1939 r. Japończycy blokowali brytyjską i francuską koncesję w Tianjinie, żądając wydania podejrzanych o zabójstwo kolaboranta. Upokarzająca blokada zakończyła się porozumieniem Craigie–Arita (lipiec 1939), w którym Wielka Brytania uznała szczególną pozycję Japonii w okupowanych Chinach.",
+   "panstwa": [
+    "Wielka Brytania",
+    "Francja",
+    "Japonia",
+    "Chiny"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "nomonhan",
+   "kat": "chalchin",
+   "typ": "znacznik",
+   "nazwa": "Walki nad rzeką Chałchyn-Goł",
+   "data": "11 maja – 16 września 1939",
+   "lat": 47.75,
+   "lng": 118.65,
+   "kolor": "#ff5252",
+   "opis": "Na pograniczu Mongolii i marionetkowego państwa Mandżukuo doszło do starć wojsk japońskich z radziecko-mongolskimi, które przerodziły się w niewypowiedzianą wojnę. 20 sierpnia Armia Czerwona pod dowództwem Gieorgija Żukowa rozpoczęła ofensywę, okrążyła i rozbiła japońską 23. Dywizję Piechoty gen. Michitarō Komatsubary, wchodzącą w skład 6. Armii. Rozejm zawarto 15 września, a wszedł w życie 16 września, dzień przed wkroczeniem ZSRR do Polski. Według wielu historyków porażka skłoniła Japonię do porzucenia ekspansji na północ, choć na tę decyzję wpłynęły też wojna w Chinach i późniejsze embargo USA.",
+   "panstwa": [
+    "Polska",
+    "ZSRR",
+    "Japonia",
+    "Chiny",
+    "Stany Zjednoczone",
+    "Mongolia"
+   ],
+   "zrodloInformacji": "dokument-1939"
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "alicante",
+   "kat": "hiszpania",
+   "typ": "znacznik",
+   "nazwa": "Alicante – ostatni port Republiki",
+   "data": "28 marca – 1 kwietnia 1939",
+   "lat": 38.3452,
+   "lng": -0.481,
+   "kolor": "#42bcf0",
+   "symbol": "lancuch",
+   "opis": "Tysiące republikanów czekały w porcie Alicante na statki, które miały je ewakuować. Odpłynął tylko m.in. brytyjski Stanbrook z ok. 2,6 tys. uchodźców; pozostali trafili do niewoli nacjonalistów.",
+   "panstwa": [
+    "Wielka Brytania",
+    "Hiszpania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "burgos",
+   "kat": "hiszpania",
+   "typ": "znacznik",
+   "nazwa": "Zakończenie hiszpańskiej wojny domowej",
+   "data": "1 kwietnia 1939",
+   "lat": 42.3439,
+   "lng": -3.6969,
+   "kolor": "#ff5252",
+   "symbol": "wieniec",
+   "opis": "Po zajęciu Madrytu 28 marca gen. Franco ogłosił 1 kwietnia w ostatnim komunikacie wojennym koniec wojny. Wielka Brytania i Francja uznały jego rząd już 27 lutego, a Stany Zjednoczone 1 kwietnia. Trzyletni konflikt pochłonął według różnych szacunków od ok. 300 do ok. 500 tys. ofiar, a po zwycięstwie nacjonalistów nastąpiły masowe represje wobec republikanów. Dyktatura Franco przetrwała do jego śmierci w 1975 roku.",
+   "panstwa": [
+    "Wielka Brytania",
+    "Francja",
+    "Stany Zjednoczone",
+    "Hiszpania"
+   ],
+   "zrodloInformacji": "dokument-1939"
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-521",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Somali Brytyjskie",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "protektorat brytyjski",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     521
+    ]
+   },
+   "opis": "Somali Brytyjskie – protektorat brytyjski. Ośrodek administracyjny: Berbera.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "fr-615",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Algieria",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Francja",
+   "status": "terytorium francuskie (trzy departamenty i Terytoria Południowe)",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     615
+    ]
+   },
+   "opis": "Algieria – terytorium francuskie (trzy departamenty i Terytoria Południowe). Ośrodek administracyjny: Algier. Formalnie część Francji, zamieszkana przez blisko milion europejskich osadników.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "fr-616",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Tunezja",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Francja",
+   "status": "protektorat francuski (od 1881 r.) pod formalną władzą beja",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     616
+    ]
+   },
+   "opis": "Tunezja – protektorat francuski (od 1881 r.) pod formalną władzą beja. Ośrodek administracyjny: Tunis.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "fr-600",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Maroko Francuskie",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Francja",
+   "status": "protektorat francuski (od 1912 r.) pod formalną władzą sułtana Muhammada ibn Jusufa",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     600
+    ]
+   },
+   "opis": "Maroko Francuskie – protektorat francuski (od 1912 r.) pod formalną władzą sułtana Muhammada ibn Jusufa. Ośrodek administracyjny: Rabat.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "fr-652",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Syria",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Francja",
+   "status": "mandat Ligi Narodów pod zarządem francuskim",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     652
+    ]
+   },
+   "opis": "Syria – mandat Ligi Narodów pod zarządem francuskim. Ośrodek administracyjny: Damaszek. W lipcu 1939 r. Francja zawiesiła syryjską konstytucję i parlament, a w czerwcu oddała Turcji Hatay.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja",
+    "Turcja"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "fr-660",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Liban",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Francja",
+   "status": "mandat Ligi Narodów pod zarządem francuskim",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     660
+    ]
+   },
+   "opis": "Liban – mandat Ligi Narodów pod zarządem francuskim. Ośrodek administracyjny: Bejrut. We wrześniu 1939 r. Francja zawiesiła libańską konstytucję.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "fr-433",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Senegal",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Francja",
+   "status": "kolonia francuska w Francuskiej Afryce Zachodniej",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     433
+    ]
+   },
+   "opis": "Senegal – kolonia francuska w Francuskiej Afryce Zachodniej. Ośrodek administracyjny: Saint-Louis. W Dakarze mieściła się stolica całej Francuskiej Afryki Zachodniej.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "fr-432",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Sudan Francuski",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Francja",
+   "status": "kolonia francuska w Francuskiej Afryce Zachodniej",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     432
+    ]
+   },
+   "opis": "Sudan Francuski – kolonia francuska w Francuskiej Afryce Zachodniej. Ośrodek administracyjny: Bamako. Od 1932 r. obejmował też część zlikwidowanej kolonii Górna Wolta.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "fr-435",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Mauretania",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Francja",
+   "status": "kolonia francuska w Francuskiej Afryce Zachodniej",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     435
+    ]
+   },
+   "opis": "Mauretania – kolonia francuska w Francuskiej Afryce Zachodniej. Ośrodek administracyjny: Saint-Louis (poza granicami kolonii).",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "fr-436",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Niger",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Francja",
+   "status": "kolonia francuska w Francuskiej Afryce Zachodniej",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     436
+    ]
+   },
+   "opis": "Niger – kolonia francuska w Francuskiej Afryce Zachodniej. Ośrodek administracyjny: Niamey. Od 1932 r. obejmował też część zlikwidowanej kolonii Górna Wolta.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "fr-437",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Wybrzeże Kości Słoniowej",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Francja",
+   "status": "kolonia francuska w Francuskiej Afryce Zachodniej",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     437
+    ]
+   },
+   "opis": "Wybrzeże Kości Słoniowej – kolonia francuska w Francuskiej Afryce Zachodniej. Ośrodek administracyjny: Abidżan. Od 1932 r. obejmowało też większą część zlikwidowanej kolonii Górna Wolta.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "fr-438",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Gwinea Francuska",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Francja",
+   "status": "kolonia francuska w Francuskiej Afryce Zachodniej",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     438
+    ]
+   },
+   "opis": "Gwinea Francuska – kolonia francuska w Francuskiej Afryce Zachodniej. Ośrodek administracyjny: Konakry.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "fr-434",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Dahomej",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Francja",
+   "status": "kolonia francuska w Francuskiej Afryce Zachodniej",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     434
+    ]
+   },
+   "opis": "Dahomej – kolonia francuska w Francuskiej Afryce Zachodniej. Ośrodek administracyjny: Porto-Novo.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "fr-461",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Togo Francuskie",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Francja",
+   "status": "mandat Ligi Narodów pod zarządem francuskim",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     461
+    ]
+   },
+   "opis": "Togo Francuskie – mandat Ligi Narodów pod zarządem francuskim. Ośrodek administracyjny: Lomé.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "fr-471",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Kamerun Francuski",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Francja",
+   "status": "mandat Ligi Narodów pod zarządem francuskim",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     471
+    ]
+   },
+   "opis": "Kamerun Francuski – mandat Ligi Narodów pod zarządem francuskim. Ośrodek administracyjny: Jaunde.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "fr-481",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Gabon",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Francja",
+   "status": "kolonia francuska w Francuskiej Afryce Równikowej",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     481
+    ]
+   },
+   "opis": "Gabon – kolonia francuska w Francuskiej Afryce Równikowej. Ośrodek administracyjny: Libreville.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "fr-484",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Kongo Środkowe",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Francja",
+   "status": "kolonia francuska w Francuskiej Afryce Równikowej",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     484
+    ]
+   },
+   "opis": "Kongo Środkowe – kolonia francuska w Francuskiej Afryce Równikowej. Ośrodek administracyjny: Brazzaville. Brazzaville była stolicą całej Francuskiej Afryki Równikowej.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "fr-482",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Ubangi-Szari",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Francja",
+   "status": "kolonia francuska w Francuskiej Afryce Równikowej",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     482
+    ]
+   },
+   "opis": "Ubangi-Szari – kolonia francuska w Francuskiej Afryce Równikowej. Ośrodek administracyjny: Bangi.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "fr-483",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Czad",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Francja",
+   "status": "kolonia francuska w Francuskiej Afryce Równikowej",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     483
+    ]
+   },
+   "opis": "Czad – kolonia francuska w Francuskiej Afryce Równikowej. Ośrodek administracyjny: Fort-Lamy.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "fr-522",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Somali Francuskie",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Francja",
+   "status": "kolonia francuska",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     522
+    ]
+   },
+   "opis": "Somali Francuskie – kolonia francuska. Ośrodek administracyjny: Dżibuti. Port i początek kolei do Addis Abeby.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "fr-580",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Madagaskar",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Francja",
+   "status": "kolonia francuska",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     580
+    ]
+   },
+   "opis": "Madagaskar – kolonia francuska. Ośrodek administracyjny: Tananarywa.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "fr-585",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Reunion",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Francja",
+   "status": "kolonia francuska",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     585
+    ]
+   },
+   "opis": "Reunion – kolonia francuska. Ośrodek administracyjny: Saint-Denis.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "fr-815",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Wietnam (Tonkin, Annam, Kochinchina)",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Francja",
+   "status": "część Indochin Francuskich: Kochinchina była kolonią, Annam i Tonkin – protektoratami (cesarz Bảo Đại)",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     815
+    ]
+   },
+   "opis": "Wietnam (Tonkin, Annam, Kochinchina) – część Indochin Francuskich: Kochinchina była kolonią, Annam i Tonkin – protektoratami (cesarz Bảo Đại). Ośrodek administracyjny: Hanoi. Hanoi było stolicą całej Unii Indochińskiej. W 1939 r. władze rozwiązały legalne organizacje komunistyczne.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "fr-812",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Laos",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Francja",
+   "status": "protektorat francuski w Indochinach Francuskich",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     812
+    ]
+   },
+   "opis": "Laos – protektorat francuski w Indochinach Francuskich. Ośrodek administracyjny: Wientian.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "fr-811",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Kambodża",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Francja",
+   "status": "protektorat francuski w Indochinach Francuskich (król Sisowath Monivong)",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     811
+    ]
+   },
+   "opis": "Kambodża – protektorat francuski w Indochinach Francuskich (król Sisowath Monivong). Ośrodek administracyjny: Phnom Penh.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "fr-kuangczouwan",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Kuangczouwan",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Francja",
+   "status": "terytorium dzierżawione przez Francję od Chin (od 1898 r.)",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     710
+    ],
+    "przytnij": [
+     "kuangczouwan"
+    ]
+   },
+   "opis": "Kuangczouwan – terytorium dzierżawione przez Francję od Chin (od 1898 r.). Ośrodek administracyjny: Fort-Bayard.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja",
+    "Chiny"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "fr-120",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Gujana Francuska",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Francja",
+   "status": "kolonia francuska",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     120
+    ]
+   },
+   "opis": "Gujana Francuska – kolonia francuska. Ośrodek administracyjny: Kajenna. Znana z kolonii karnej (bagno); w 1938 r. zaprzestano zsyłania tu nowych skazańców.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "fr-1201",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Inini",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Francja",
+   "status": "terytorium francuskie wydzielone z Gujany w 1930 r.",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     1201
+    ]
+   },
+   "opis": "Inini – terytorium francuskie wydzielone z Gujany w 1930 r.. Słabo zaludnione wnętrze Gujany zamieszkane głównie przez ludność rdzenną.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "fr-65",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Gwadelupa",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Francja",
+   "status": "kolonia francuska",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     65
+    ]
+   },
+   "opis": "Gwadelupa – kolonia francuska. Ośrodek administracyjny: Basse-Terre.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "fr-66",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Martynika",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Francja",
+   "status": "kolonia francuska",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     66
+    ]
+   },
+   "opis": "Martynika – kolonia francuska. Ośrodek administracyjny: Fort-de-France.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "fr-930",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Nowa Kaledonia",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Francja",
+   "status": "kolonia francuska",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     930
+    ]
+   },
+   "opis": "Nowa Kaledonia – kolonia francuska. Ośrodek administracyjny: Numea. Ważne złoża niklu.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "fr-960",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Oceania Francuska",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Francja",
+   "status": "kolonia francuska (Tahiti i okoliczne archipelagi)",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     960
+    ]
+   },
+   "opis": "Oceania Francuska – kolonia francuska (Tahiti i okoliczne archipelagi). Ośrodek administracyjny: Papeete.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "jp-mengjiang",
+   "kat": "imp-jp",
+   "typ": "obszar",
+   "nazwa": "Mengjiang",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Japonia",
+   "status": "okupacja japońska – państwo marionetkowe Japonii w Mongolii Wewnętrznej (od 1 września 1939 r. jako Zjednoczony Autonomiczny Rząd Mengjiangu)",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     710
+    ],
+    "przytnij": [
+     "mengjiang"
+    ]
+   },
+   "opis": "Mengjiang – państwo marionetkowe Japonii w Mongolii Wewnętrznej (od 1 września 1939 r. jako Zjednoczony Autonomiczny Rząd Mengjiangu). Ośrodek administracyjny: Kałgan (Zhangjiakou). Na jego czele stał mongolski książę Demchugdongrub. Granice na mapie są przybliżone.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Japonia",
+    "Chiny",
+    "Mongolia"
+   ],
+   "rodzaj": "okupacja",
+   "wladcaGw": 740,
+   "panstwoGw": 710,
+   "kontur": "#90caf9"
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "jp-chiny-pod-okupacją-japońską",
+   "kat": "imp-jp",
+   "typ": "obszar",
+   "nazwa": "Chiny pod okupacją japońską",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Japonia",
+   "status": "okupacja japońska",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     710
+    ],
+    "przytnij": [
+     "chinyPolnoc",
+     "kanton",
+     "hajnan",
+     "guangxi"
+    ]
+   },
+   "opis": "Chiny pod okupacją japońską – okupacja japońska. W latach 1937–1939 Japonia zajęła Chiny Północne, dolną Jangcy z Szanghajem i Nankinem, Wuhan, Kanton, Hajnan, a pod koniec 1939 r. Nanning. Kontrolowała głównie miasta i linie kolejowe; na wsi działała partyzantka komunistyczna i nacjonalistyczna.\n\nOkupanci utworzyli kolaboracyjne władze: Rząd Tymczasowy w Pekinie (1937) i Rząd Zreformowany w Nankinie (1938); w 1939 r. trwały rozmowy z Wang Jingweiem o utworzeniu wspólnego rządu. Granice na mapie są przybliżone.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Japonia",
+    "Chiny"
+   ],
+   "rodzaj": "okupacja",
+   "wladcaGw": 740,
+   "panstwoGw": 710,
+   "srodekFlagi": [
+    34.5,
+    115.5
+   ],
+   "kontur": "#90caf9"
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "beck-londyn",
+   "kat": "dyplomacja",
+   "typ": "znacznik",
+   "nazwa": "Wizyta Józefa Becka w Londynie i wzajemne zobowiązania polsko-brytyjskie",
+   "data": "4–6 kwietnia 1939",
+   "lat": 51.5027,
+   "lng": -0.129,
+   "kolor": "#ffd740",
+   "symbol": "rozmowy",
+   "opis": "Minister Józef Beck prowadził w Londynie rozmowy z Chamberlainem i ministrem spraw zagranicznych lordem Halifaxem. 6 kwietnia ogłoszono komunikat, w którym jednostronne gwarancje brytyjskie zamieniono na tymczasowe porozumienie o wzajemnej pomocy. Obie strony zapowiedziały zawarcie stałego traktatu sojuszniczego. Formalny układ podpisano dopiero 25 sierpnia, na kilka dni przed wybuchem wojny.",
+   "zrodloInformacji": "dokument-1939",
+   "panstwa": [
+    "Polska",
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "hitler-28-kwietnia",
+   "kat": "dyplomacja",
+   "typ": "znacznik",
+   "nazwa": "Wypowiedzenie przez Hitlera deklaracji polsko-niemieckiej z 1934 roku",
+   "data": "28 kwietnia 1939",
+   "lat": 52.517,
+   "lng": 13.368,
+   "kolor": "#ffd740",
+   "symbol": "zerwanie",
+   "opis": "W przemówieniu w Reichstagu Hitler odpowiedział na apel prezydenta Roosevelta z połowy kwietnia, który wzywał do zapewnienia o nieatakowaniu kilkudziesięciu państw, i ostentacyjnie go wyśmiał. W tym samym wystąpieniu wypowiedział polsko-niemiecką deklarację o niestosowaniu przemocy z 1934 roku oraz brytyjsko-niemiecki układ morski z 1935 roku. Jako pretekst podał brytyjskie gwarancje dla Polski. Dla Warszawy był to jasny sygnał, że Niemcy szykują się do konfrontacji.",
+   "zrodloInformacji": "dokument-1939",
+   "panstwa": [
+    "Polska",
+    "Niemcy",
+    "Wielka Brytania",
+    "Stany Zjednoczone"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "wystawa-nowy-jork",
+   "kat": "nauka-1939",
+   "typ": "znacznik",
+   "nazwa": "Otwarcie Wystawy Światowej w Nowym Jorku",
+   "data": "30 kwietnia 1939",
+   "lat": 40.7466,
+   "lng": -73.8448,
+   "kolor": "#80cbc4",
+   "symbol": "kultura",
+   "opis": "Na terenie Flushing Meadows w Queens otwarto Wystawę Światową pod hasłem „Świat jutra”, która pokazywała nowe technologie, m.in. telewizję. Przemówienie otwierające prezydenta Franklina D. Roosevelta nadała telewizja NBC; uważa się go za pierwszego prezydenta USA pokazanego w telewizji. Swój pawilon miała także Polska, a stojący przed nim pomnik Władysława Jagiełły po wybuchu wojny pozostał w Nowym Jorku i od 1945 roku stoi w Central Parku. Wystawa trwała, z przerwą zimową, do października 1940 roku.",
+   "zrodloInformacji": "dokument-1939",
+   "panstwa": [
+    "Polska",
+    "Stany Zjednoczone"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "molotow-litwinow",
+   "kat": "dyplomacja",
+   "typ": "znacznik",
+   "nazwa": "Wiaczesław Mołotow zastępuje Maksima Litwinowa",
+   "data": "3 maja 1939",
+   "lat": 55.757,
+   "lng": 37.62,
+   "kolor": "#ffd740",
+   "opis": "Stalin odwołał komisarza ludowego spraw zagranicznych Maksima Litwinowa, zwolennika współpracy z Zachodem przeciw Niemcom, który był pochodzenia żydowskiego. Jego miejsce zajął Wiaczesław Mołotow, jeden z najbliższych współpracowników Stalina, który zachował też stanowisko szefa rządu. W Berlinie zmianę odczytano jako sygnał gotowości ZSRR do rozmów; historycy spierają się, czy Stalin już wtedy zamierzał porozumieć się z Hitlerem. Kilka miesięcy później Mołotow podpisał z Ribbentropem pakt o nieagresji.",
+   "zrodloInformacji": "dokument-1939",
+   "panstwa": [
+    "Niemcy",
+    "ZSRR",
+    "Litwa"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "beck-sejm",
+   "kat": "dyplomacja",
+   "typ": "znacznik",
+   "nazwa": "Przemówienie Józefa Becka w Sejmie",
+   "data": "5 maja 1939",
+   "lat": 52.2254,
+   "lng": 21.0285,
+   "kolor": "#ffd740",
+   "symbol": "mikrofon",
+   "opis": "Minister Beck odpowiedział w Sejmie na wystąpienie Hitlera z 28 kwietnia, odrzucając niemieckie żądania w sprawie Gdańska i eksterytorialnej drogi przez Pomorze. Podkreślił, że Polska chce pokoju, ale nie za każdą cenę. Przemówienie zakończył słowami, że w życiu ludzi, narodów i państw bezcenny jest tylko honor. Wystąpienie przyjęto owacją w Sejmie i szerokim poparciem społecznym, choć ocena całej polityki Becka do dziś budzi spory.",
+   "zrodloInformacji": "dokument-1939",
+   "panstwa": [
+    "Polska",
+    "Niemcy"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "st-louis",
+   "kat": "dyplomacja",
+   "typ": "znacznik",
+   "nazwa": "Rejs statku „St. Louis” z żydowskimi uchodźcami",
+   "data": "13 maja – 17 czerwca 1939",
+   "lat": 23.14,
+   "lng": -82.35,
+   "kolor": "#ffd740",
+   "opis": "13 maja z Hamburga wypłynął statek „St. Louis” z 937 pasażerami, w większości niemieckimi Żydami uciekającymi przed prześladowaniami. Po przypłynięciu do Hawany władze Kuby unieważniły pozwolenia na zejście na ląd, a przyjęcia pasażerów odmówiły też Stany Zjednoczone i Kanada. Statek wrócił do Europy i 17 czerwca przybił do Antwerpii, a pasażerów rozdzielono między Wielką Brytanię, Francję, Belgię i Holandię. Według Muzeum Pamięci Holokaustu w Waszyngtonie 254 z nich zginęło później w Holokauście, gdy Niemcy zajęli zachodnią Europę.",
+   "zrodloInformacji": "dokument-1939",
+   "panstwa": [
+    "Niemcy",
+    "Wielka Brytania",
+    "Francja",
+    "Stany Zjednoczone",
+    "Holandia",
+    "Belgia",
+    "Kanada",
+    "Kuba"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "biala-ksiega",
+   "kat": "dyplomacja",
+   "typ": "znacznik",
+   "nazwa": "Biała Księga w sprawie Palestyny",
+   "data": "17 maja 1939",
+   "lat": 31.7767,
+   "lng": 35.2345,
+   "kolor": "#ffd740",
+   "symbol": "kultura",
+   "opis": "Rząd brytyjski opublikował dokument nazywany Białą Księgą MacDonalda (od nazwiska ministra kolonii Malcolma MacDonalda), określający nową politykę w Mandacie Palestyny. Imigrację żydowską ograniczono do 75 tys. osób w ciągu pięciu lat, po czym miała zależeć od zgody Arabów; ograniczono też zakup ziemi przez Żydów. Rząd brytyjski uzasadniał to potrzebą poparcia świata arabskiego przed spodziewaną wojną. Ruch syjonistyczny ostro się sprzeciwił, wskazując, że dokument zamyka jedną z dróg ucieczki Żydów z Europy.",
+   "zrodloInformacji": "dokument-1939",
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-750",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Indie Brytyjskie",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska (wraz z państwami książęcymi)",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     750
+    ]
+   },
+   "opis": "Indie Brytyjskie – kolonia brytyjska (wraz z państwami książęcymi). Ośrodek administracyjny: Nowe Delhi. Rządzone przez wicekróla – w 1939 r. lorda Linlithgowa, który 3 września ogłosił przystąpienie Indii do wojny bez konsultacji z politykami indyjskimi. W proteście rządy Kongresu Narodowego w prowincjach podały się do dymisji.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-775",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Birma",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska (oddzielona od Indii w 1937 r.)",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     775
+    ]
+   },
+   "opis": "Birma – kolonia brytyjska (oddzielona od Indii w 1937 r.). Ośrodek administracyjny: Rangun. Ważne źródło ropy naftowej, ryżu i drewna tekowego.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-780",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Cejlon",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia koronna",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     780
+    ]
+   },
+   "opis": "Cejlon – kolonia koronna. Ośrodek administracyjny: Kolombo. Plantacje herbaty i kauczuku; od 1931 r. częściowy samorząd.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-781",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Malediwy",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "sułtanat pod protektoratem brytyjskim (od 1887 r.)",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     781
+    ]
+   },
+   "opis": "Malediwy – sułtanat pod protektoratem brytyjskim (od 1887 r.). Ośrodek administracyjny: Male.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-760",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Bhutan",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "królestwo zależne od Wielkiej Brytanii w polityce zagranicznej",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     760
+    ]
+   },
+   "opis": "Bhutan – królestwo zależne od Wielkiej Brytanii w polityce zagranicznej. Na mocy traktatu z Punakhi (1910) Bhutan zachował autonomię wewnętrzną, ale jego polityka zagraniczna była kierowana przez Brytyjczyków.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-821",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Sfederowane Państwa Malajskie",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "sułtanaty pod protektoratem brytyjskim (Perak, Selangor, Negeri Sembilan, Pahang)",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     821
+    ]
+   },
+   "opis": "Sfederowane Państwa Malajskie – sułtanaty pod protektoratem brytyjskim (Perak, Selangor, Negeri Sembilan, Pahang). Ośrodek administracyjny: Kuala Lumpur. Główne na świecie zagłębie kauczuku i cyny.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-822",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Niesfederowane Państwa Malajskie",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "sułtanaty pod protektoratem brytyjskim (Johor, Kedah, Perlis, Kelantan, Terengganu)",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     822
+    ]
+   },
+   "opis": "Niesfederowane Państwa Malajskie – sułtanaty pod protektoratem brytyjskim (Johor, Kedah, Perlis, Kelantan, Terengganu). Każdy z sułtanatów miał własnego doradcę brytyjskiego.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-827",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Osiedla Cieśninowe",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia koronna (Singapur, Penang, Malakka)",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     827
+    ]
+   },
+   "opis": "Osiedla Cieśninowe – kolonia koronna (Singapur, Penang, Malakka). Ośrodek administracyjny: Singapur. W 1938 r. otwarto w Singapurze wielką bazę Royal Navy, mającą chronić imperium na Dalekim Wschodzie.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-823",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Borneo Północne",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "protektorat brytyjski zarządzany przez Brytyjską Kompanię Północnego Borneo",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     823
+    ]
+   },
+   "opis": "Borneo Północne – protektorat brytyjski zarządzany przez Brytyjską Kompanię Północnego Borneo. Ośrodek administracyjny: Sandakan.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-824",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Sarawak",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "państwo pod protektoratem brytyjskim, rządzone przez „białych radżów” z rodu Brooke’ów",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     824
+    ]
+   },
+   "opis": "Sarawak – państwo pod protektoratem brytyjskim, rządzone przez „białych radżów” z rodu Brooke’ów. Ośrodek administracyjny: Kuching. W 1939 r. rządził radża Charles Vyner Brooke.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-835",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Brunei",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "sułtanat pod protektoratem brytyjskim",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     835
+    ]
+   },
+   "opis": "Brunei – sułtanat pod protektoratem brytyjskim. Ośrodek administracyjny: Brunei. Od 1906 r. administracją kierował brytyjski rezydent; w 1929 r. odkryto tu ropę naftową.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-hongkong",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Hongkong",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia koronna (z Nowymi Terytoriami dzierżawionymi od 1898 r.)",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     710
+    ],
+    "przytnij": [
+     "hongkong"
+    ]
+   },
+   "opis": "Hongkong – kolonia koronna (z Nowymi Terytoriami dzierżawionymi od 1898 r.). Ośrodek administracyjny: Wiktoria. Od upadku Kantonu (1938) kolonia graniczyła z terenami zajętymi przez Japończyków i przyjęła setki tysięcy chińskich uchodźców.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania",
+    "Japonia",
+    "Chiny"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-681",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Aden",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia koronna (od 1937 r., wcześniej część Indii Brytyjskich)",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     681
+    ]
+   },
+   "opis": "Aden – kolonia koronna (od 1937 r., wcześniej część Indii Brytyjskich). Ośrodek administracyjny: Aden. Strategiczny port i stacja węglowa na szlaku do Indii.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-6812",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Protektorat Wschodniego Adenu",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "protektorat brytyjski nad sułtanatami Hadramautu",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     6812
+    ]
+   },
+   "opis": "Protektorat Wschodniego Adenu – protektorat brytyjski nad sułtanatami Hadramautu. Ośrodek administracyjny: Al-Mukalla.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-694",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Katar",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "szejkanat pod protektoratem brytyjskim (od 1916 r.)",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     694
+    ]
+   },
+   "opis": "Katar – szejkanat pod protektoratem brytyjskim (od 1916 r.). Ośrodek administracyjny: Doha. W 1939 r. odkryto tu złoża ropy naftowej.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-696",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Wybrzeże Traktatowe (Szejkanaty Trucjalne)",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "szejkanaty pod protektoratem brytyjskim",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     696
+    ]
+   },
+   "opis": "Wybrzeże Traktatowe (Szejkanaty Trucjalne) – szejkanaty pod protektoratem brytyjskim. Traktaty rozejmowe z XIX w. i porozumienie z 1892 r. oddały Wielkiej Brytanii kontrolę nad polityką zagraniczną szejkanatów.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-kuwejt",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Kuwejt",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "szejkanat pod protektoratem brytyjskim (od 1899 r.)",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     645,
+     670
+    ],
+    "przytnij": [
+     "kuwejt"
+    ]
+   },
+   "opis": "Kuwejt – szejkanat pod protektoratem brytyjskim (od 1899 r.). Ośrodek administracyjny: Kuwejt. W 1938 r. odkryto pole naftowe Burgan – jedno z największych na świecie.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-665",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Palestyna",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "mandat Ligi Narodów pod zarządem brytyjskim",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     665
+    ]
+   },
+   "opis": "Palestyna – mandat Ligi Narodów pod zarządem brytyjskim. Ośrodek administracyjny: Jerozolima. W maju 1939 r. „Biała księga” ograniczyła imigrację żydowską do 75 tys. osób w ciągu pięciu lat. W tym samym roku dobiegło końca arabskie powstanie (1936–1939).",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-663",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Transjordania",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "emirat pod mandatem brytyjskim",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     663
+    ]
+   },
+   "opis": "Transjordania – emirat pod mandatem brytyjskim. Ośrodek administracyjny: Amman. Rządzony przez emira Abdullaha; armią (Legionem Arabskim) dowodził brytyjski oficer John Glubb.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-625",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Sudan Anglo-Egipski",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kondominium brytyjsko-egipskie (od 1899 r.), faktycznie pod zarządem brytyjskim",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     625
+    ]
+   },
+   "opis": "Sudan Anglo-Egipski – kondominium brytyjsko-egipskie (od 1899 r.), faktycznie pod zarządem brytyjskim. Ośrodek administracyjny: Chartum.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania",
+    "Egipt"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-352",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Cypr",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia koronna (od 1925 r.)",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     352
+    ]
+   },
+   "opis": "Cypr – kolonia koronna (od 1925 r.). Ośrodek administracyjny: Nikozja.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-338",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Malta",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     338
+    ]
+   },
+   "opis": "Malta – kolonia brytyjska. Ośrodek administracyjny: Valletta. Kluczowa baza Royal Navy na Morzu Śródziemnym.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-501",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Kenia",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia i protektorat brytyjski",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     501
+    ]
+   },
+   "opis": "Kenia – kolonia i protektorat brytyjski. Ośrodek administracyjny: Nairobi.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-500",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Uganda",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "protektorat brytyjski",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     500
+    ]
+   },
+   "opis": "Uganda – protektorat brytyjski. Ośrodek administracyjny: Entebbe.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-510",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Tanganika",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "mandat Ligi Narodów pod zarządem brytyjskim (dawna Niemiecka Afryka Wschodnia)",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     510
+    ]
+   },
+   "opis": "Tanganika – mandat Ligi Narodów pod zarządem brytyjskim (dawna Niemiecka Afryka Wschodnia). Ośrodek administracyjny: Dar es Salaam.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Niemcy",
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-511",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Zanzibar",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "sułtanat pod protektoratem brytyjskim (od 1890 r.)",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     511
+    ]
+   },
+   "opis": "Zanzibar – sułtanat pod protektoratem brytyjskim (od 1890 r.). Ośrodek administracyjny: Zanzibar.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-553",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Niasa",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "protektorat brytyjski",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     553
+    ]
+   },
+   "opis": "Niasa – protektorat brytyjski. Ośrodek administracyjny: Zomba.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-551",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Rodezja Północna",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "protektorat brytyjski",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     551
+    ]
+   },
+   "opis": "Rodezja Północna – protektorat brytyjski. Ośrodek administracyjny: Lusaka. Bogate złoża miedzi (Pas Miedziowy).",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-552",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Rodezja Południowa",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "samorządna kolonia brytyjska (od 1923 r.)",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     552
+    ]
+   },
+   "opis": "Rodezja Południowa – samorządna kolonia brytyjska (od 1923 r.). Ośrodek administracyjny: Salisbury. Władzę sprawowała biała mniejszość osadników.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-571",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Beczuana",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "protektorat brytyjski",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     571
+    ]
+   },
+   "opis": "Beczuana – protektorat brytyjski. Ośrodek administracyjny: Mafeking (poza granicami protektoratu).",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-570",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Basuto",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     570
+    ]
+   },
+   "opis": "Basuto – kolonia brytyjska. Ośrodek administracyjny: Maseru.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-572",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Suazi",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "protektorat brytyjski",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     572
+    ]
+   },
+   "opis": "Suazi – protektorat brytyjski. Ośrodek administracyjny: Mbabane.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-590",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Mauritius",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     590
+    ]
+   },
+   "opis": "Mauritius – kolonia brytyjska. Ośrodek administracyjny: Port Louis.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-475",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Nigeria",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia i protektorat brytyjski",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     475
+    ]
+   },
+   "opis": "Nigeria – kolonia i protektorat brytyjski. Ośrodek administracyjny: Lagos. Najludniejsza brytyjska posiadłość w Afryce, połączona z dwóch części w 1914 r.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-472",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Kamerun Brytyjski",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "mandat Ligi Narodów pod zarządem brytyjskim, administrowany wraz z Nigerią",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     472
+    ]
+   },
+   "opis": "Kamerun Brytyjski – mandat Ligi Narodów pod zarządem brytyjskim, administrowany wraz z Nigerią. Ośrodek administracyjny: Buea.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-452",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Złote Wybrzeże",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska (z Aszanti i Terytoriami Północnymi)",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     452
+    ]
+   },
+   "opis": "Złote Wybrzeże – kolonia brytyjska (z Aszanti i Terytoriami Północnymi). Ośrodek administracyjny: Akra. Największy na świecie producent kakao.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-462",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Togo Brytyjskie",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "mandat Ligi Narodów pod zarządem brytyjskim, administrowany wraz ze Złotym Wybrzeżem",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     462
+    ]
+   },
+   "opis": "Togo Brytyjskie – mandat Ligi Narodów pod zarządem brytyjskim, administrowany wraz ze Złotym Wybrzeżem.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-451",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Sierra Leone",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia i protektorat brytyjski",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     451
+    ]
+   },
+   "opis": "Sierra Leone – kolonia i protektorat brytyjski. Ośrodek administracyjny: Freetown.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-420",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Gambia",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia i protektorat brytyjski",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     420
+    ]
+   },
+   "opis": "Gambia – kolonia i protektorat brytyjski. Ośrodek administracyjny: Bathurst.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-31",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Bahamy",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     31
+    ]
+   },
+   "opis": "Bahamy – kolonia brytyjska. Ośrodek administracyjny: Nassau.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-51",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Jamajka",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     51
+    ]
+   },
+   "opis": "Jamajka – kolonia brytyjska. Ośrodek administracyjny: Kingston. W 1938 r. przez wyspę przetoczyła się fala strajków i zamieszek robotniczych.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-52",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Trynidad i Tobago",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     52
+    ]
+   },
+   "opis": "Trynidad i Tobago – kolonia brytyjska. Ośrodek administracyjny: Port of Spain. Ważny producent ropy naftowej.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-53",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Barbados",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     53
+    ]
+   },
+   "opis": "Barbados – kolonia brytyjska. Ośrodek administracyjny: Bridgetown.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-80",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Honduras Brytyjski",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     80
+    ]
+   },
+   "opis": "Honduras Brytyjski – kolonia brytyjska. Ośrodek administracyjny: Belize.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-110",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Gujana Brytyjska",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     110
+    ]
+   },
+   "opis": "Gujana Brytyjska – kolonia brytyjska. Ośrodek administracyjny: Georgetown.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-21",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Nowa Fundlandia",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "dominium pod zarządem brytyjskiej Komisji Rządowej (od 1934 r.)",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     21
+    ]
+   },
+   "opis": "Nowa Fundlandia – dominium pod zarządem brytyjskiej Komisji Rządowej (od 1934 r.). Ośrodek administracyjny: St. John’s. Z powodu bankructwa w czasie wielkiego kryzysu dominium zawiesiło samorząd i oddało władzę komisji mianowanej przez Londyn.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-950",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Fidżi",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     950
+    ]
+   },
+   "opis": "Fidżi – kolonia brytyjska. Ośrodek administracyjny: Suva.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "gb-940",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Wyspy Salomona",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "protektorat brytyjski",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     940
+    ]
+   },
+   "opis": "Wyspy Salomona – protektorat brytyjski. Ośrodek administracyjny: Tulagi.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "it-620",
+   "kat": "imp-it",
+   "typ": "obszar",
+   "nazwa": "Libia",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Włochy",
+   "status": "kolonia włoska",
+   "kolor": "#43a047",
+   "geo": {
+    "gw": [
+     620
+    ]
+   },
+   "opis": "Libia – kolonia włoska. Ośrodek administracyjny: Trypolis. Rządzona przez marsz. Italo Balbo. W styczniu 1939 r. cztery prowincje przybrzeżne formalnie włączono do Włoch metropolitalnych.\n\nWe wrześniu 1940 r. z Libii wyruszyła włoska ofensywa na Egipt, a w grudniu walki przeniosły się na jej terytorium.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Włochy"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "it-530",
+   "kat": "imp-it",
+   "typ": "obszar",
+   "nazwa": "Etiopia",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Włochy",
+   "status": "okupowana przez Włochy od 1936 r., część Włoskiej Afryki Wschodniej",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     530
+    ]
+   },
+   "opis": "Etiopia – okupowana przez Włochy od 1936 r., część Włoskiej Afryki Wschodniej. Ośrodek administracyjny: Addis Abeba. Addis Abeba była stolicą Włoskiej Afryki Wschodniej, rządzonej przez wicekróla – księcia Amedea d’Aosta. Cesarz Hajle Syllasje przebywał na emigracji w Wielkiej Brytanii, a w kraju trwała partyzantka.\n\nOd 1940 r. na północnym zachodzie kraju rozwijało się, wspierane przez Brytyjczyków, powstanie etiopskich patriotów; cesarz Hajle Syllasje przybył w lipcu 1940 r. do Chartumu.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Wielka Brytania",
+    "Włochy",
+    "Etiopia"
+   ],
+   "rodzaj": "okupacja",
+   "wladcaGw": 325,
+   "kontur": "#90caf9",
+   "panstwoGw": 530
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "it-531",
+   "kat": "imp-it",
+   "typ": "obszar",
+   "nazwa": "Erytrea",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Włochy",
+   "status": "kolonia włoska, gubernatorstwo Włoskiej Afryki Wschodniej",
+   "kolor": "#43a047",
+   "geo": {
+    "gw": [
+     531
+    ]
+   },
+   "opis": "Erytrea – kolonia włoska, gubernatorstwo Włoskiej Afryki Wschodniej. Ośrodek administracyjny: Asmara.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Włochy"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "it-5200",
+   "kat": "imp-it",
+   "typ": "obszar",
+   "nazwa": "Somali Włoskie",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Włochy",
+   "status": "kolonia włoska, gubernatorstwo Włoskiej Afryki Wschodniej",
+   "kolor": "#43a047",
+   "geo": {
+    "gw": [
+     5200
+    ]
+   },
+   "opis": "Somali Włoskie – kolonia włoska, gubernatorstwo Włoskiej Afryki Wschodniej. Ośrodek administracyjny: Mogadiszu.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Włochy"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "it-dodekanez-włoskie-wyspy-egejskie-",
+   "kat": "imp-it",
+   "typ": "obszar",
+   "nazwa": "Dodekanez (Włoskie Wyspy Egejskie)",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Włochy",
+   "status": "posiadłość włoska (zajęta w 1912 r., przyznana Włochom w 1923 r.)",
+   "kolor": "#43a047",
+   "geo": {
+    "gw": [
+     350
+    ],
+    "przytnij": [
+     "dodekanez"
+    ]
+   },
+   "opis": "Dodekanez (Włoskie Wyspy Egejskie) – posiadłość włoska (zajęta w 1912 r., przyznana Włochom w 1923 r.). Ośrodek administracyjny: Rodos. Obszar na mapie z danymi z 1939 r. jest zaznaczony jako część Grecji.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Włochy",
+    "Grecja"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "jp-730",
+   "kat": "imp-jp",
+   "typ": "obszar",
+   "nazwa": "Korea (Chōsen)",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Japonia",
+   "status": "kolonia japońska (od 1910 r.)",
+   "kolor": "#f4511e",
+   "geo": {
+    "gw": [
+     730
+    ]
+   },
+   "opis": "Korea (Chōsen) – kolonia japońska (od 1910 r.). Ośrodek administracyjny: Keijō (Seul). Gubernator generalny Jirō Minami prowadził przymusową asymilację; w listopadzie 1939 r. wydano dekret nakazujący Koreańczykom przyjmowanie japońskich nazwisk.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Japonia"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "jp-713",
+   "kat": "imp-jp",
+   "typ": "obszar",
+   "nazwa": "Tajwan",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Japonia",
+   "status": "kolonia japońska (od 1895 r.)",
+   "kolor": "#f4511e",
+   "geo": {
+    "gw": [
+     713
+    ]
+   },
+   "opis": "Tajwan – kolonia japońska (od 1895 r.). Ośrodek administracyjny: Taihoku (Tajpej).",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Japonia"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "jp-7351",
+   "kat": "imp-jp",
+   "typ": "obszar",
+   "nazwa": "Karafuto (południowy Sachalin)",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Japonia",
+   "status": "kolonia japońska (od 1905 r.)",
+   "kolor": "#f4511e",
+   "geo": {
+    "gw": [
+     7351
+    ]
+   },
+   "opis": "Karafuto (południowy Sachalin) – kolonia japońska (od 1905 r.). Ośrodek administracyjny: Toyohara.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Japonia"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "jp-kraj-kwantuński",
+   "kat": "imp-jp",
+   "typ": "obszar",
+   "nazwa": "Kraj Kwantuński",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Japonia",
+   "status": "terytorium dzierżawione przez Japonię (od 1905 r.)",
+   "kolor": "#f4511e",
+   "geo": {
+    "gw": [
+     710
+    ],
+    "przytnij": [
+     "kwantung"
+    ]
+   },
+   "opis": "Kraj Kwantuński – terytorium dzierżawione przez Japonię (od 1905 r.). Ośrodek administracyjny: Dairen i Ryojun (Port Artur). Od niego wzięła nazwę Armia Kwantuńska, która w 1931 r. zajęła Mandżurię.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Japonia",
+    "Chiny"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "jp-mandżukuo",
+   "kat": "imp-jp",
+   "typ": "obszar",
+   "nazwa": "Mandżukuo",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Japonia",
+   "status": "okupacja japońska – państwo marionetkowe Japonii (od 1932 r.)",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     710
+    ],
+    "przytnij": [
+     "mandzukuo"
+    ],
+    "odejmij": [
+     "kwantung"
+    ]
+   },
+   "opis": "Mandżukuo – państwo marionetkowe Japonii (od 1932 r.). Ośrodek administracyjny: Xinjing (Changchun). Formalnie cesarstwo z Puyi, ostatnim cesarzem Chin, na tronie; faktycznie rządzone przez Armię Kwantuńską. Granice na mapie są przybliżone.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Japonia",
+    "Chiny"
+   ],
+   "rodzaj": "okupacja",
+   "wladcaGw": 740,
+   "panstwoGw": 710,
+   "kontur": "#90caf9"
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "pt-540",
+   "kat": "imp-pt",
+   "typ": "obszar",
+   "nazwa": "Angola",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Portugalia",
+   "status": "kolonia portugalska",
+   "kolor": "#26a69a",
+   "geo": {
+    "gw": [
+     540
+    ]
+   },
+   "opis": "Angola – kolonia portugalska. Ośrodek administracyjny: Luanda.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Portugalia"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "pt-541",
+   "kat": "imp-pt",
+   "typ": "obszar",
+   "nazwa": "Mozambik",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Portugalia",
+   "status": "kolonia portugalska",
+   "kolor": "#26a69a",
+   "geo": {
+    "gw": [
+     541
+    ]
+   },
+   "opis": "Mozambik – kolonia portugalska. Ośrodek administracyjny: Lourenço Marques.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Portugalia"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "pt-404",
+   "kat": "imp-pt",
+   "typ": "obszar",
+   "nazwa": "Gwinea Portugalska",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Portugalia",
+   "status": "kolonia portugalska",
+   "kolor": "#26a69a",
+   "geo": {
+    "gw": [
+     404
+    ]
+   },
+   "opis": "Gwinea Portugalska – kolonia portugalska. Ośrodek administracyjny: Bolama.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Portugalia"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "pt-402",
+   "kat": "imp-pt",
+   "typ": "obszar",
+   "nazwa": "Wyspy Zielonego Przylądka",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Portugalia",
+   "status": "kolonia portugalska",
+   "kolor": "#26a69a",
+   "geo": {
+    "gw": [
+     402
+    ]
+   },
+   "opis": "Wyspy Zielonego Przylądka – kolonia portugalska. Ośrodek administracyjny: Praia.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Portugalia"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "pt-860",
+   "kat": "imp-pt",
+   "typ": "obszar",
+   "nazwa": "Timor Portugalski",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Portugalia",
+   "status": "kolonia portugalska (wschodnia część wyspy Timor)",
+   "kolor": "#26a69a",
+   "geo": {
+    "gw": [
+     860
+    ]
+   },
+   "opis": "Timor Portugalski – kolonia portugalska (wschodnia część wyspy Timor). Ośrodek administracyjny: Dili.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Portugalia"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "pt-makau",
+   "kat": "imp-pt",
+   "typ": "obszar",
+   "nazwa": "Makau",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Portugalia",
+   "status": "kolonia portugalska",
+   "kolor": "#26a69a",
+   "geo": {
+    "gw": [
+     710
+    ],
+    "przytnij": [
+     "makau"
+    ]
+   },
+   "opis": "Makau – kolonia portugalska. Ośrodek administracyjny: Makau.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Chiny",
+    "Portugalia"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "pt-indie-portugalskie-goa-",
+   "kat": "imp-pt",
+   "typ": "obszar",
+   "nazwa": "Indie Portugalskie (Goa)",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Portugalia",
+   "status": "kolonia portugalska (Goa, Daman i Diu)",
+   "kolor": "#26a69a",
+   "geo": {
+    "gw": [
+     750
+    ],
+    "przytnij": [
+     "goa"
+    ]
+   },
+   "opis": "Indie Portugalskie (Goa) – kolonia portugalska (Goa, Daman i Diu). Ośrodek administracyjny: Nova Goa (Panaji).",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Portugalia"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "es-602",
+   "kat": "imp-es",
+   "typ": "obszar",
+   "nazwa": "Maroko Hiszpańskie",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Hiszpania",
+   "status": "protektorat hiszpański (strefa północna, od 1912 r.)",
+   "kolor": "#fdd835",
+   "geo": {
+    "gw": [
+     602
+    ]
+   },
+   "opis": "Maroko Hiszpańskie – protektorat hiszpański (strefa północna, od 1912 r.). Ośrodek administracyjny: Tetuan. W lipcu 1936 r. stąd gen. Francisco Franco rozpoczął z Armią Afrykańską rebelię, która przerodziła się w wojnę domową.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Hiszpania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "es-610",
+   "kat": "imp-es",
+   "typ": "obszar",
+   "nazwa": "Sahara Hiszpańska i Ifni",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Hiszpania",
+   "status": "kolonie hiszpańskie (Ifni, Río de Oro, Saguia el-Hamra, Przylądek Juby)",
+   "kolor": "#fdd835",
+   "geo": {
+    "gw": [
+     610
+    ]
+   },
+   "opis": "Sahara Hiszpańska i Ifni – kolonie hiszpańskie (Ifni, Río de Oro, Saguia el-Hamra, Przylądek Juby). Ifni zostało zajęte przez Hiszpanów dopiero w 1934 r.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Hiszpania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "es-411",
+   "kat": "imp-es",
+   "typ": "obszar",
+   "nazwa": "Gwinea Hiszpańska",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Hiszpania",
+   "status": "kolonia hiszpańska (Fernando Póo i Río Muni)",
+   "kolor": "#fdd835",
+   "geo": {
+    "gw": [
+     411
+    ]
+   },
+   "opis": "Gwinea Hiszpańska – kolonia hiszpańska (Fernando Póo i Río Muni). Ośrodek administracyjny: Santa Isabel.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Hiszpania"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "be-490",
+   "kat": "imp-be",
+   "typ": "obszar",
+   "nazwa": "Kongo Belgijskie",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Belgia",
+   "status": "kolonia belgijska (od 1908 r., wcześniej Wolne Państwo Kongo króla Leopolda II)",
+   "kolor": "#c49a00",
+   "geo": {
+    "gw": [
+     490
+    ]
+   },
+   "opis": "Kongo Belgijskie – kolonia belgijska (od 1908 r., wcześniej Wolne Państwo Kongo króla Leopolda II). Ośrodek administracyjny: Léopoldville. Bogate złoża miedzi, kobaltu, diamentów i uranu (Katanga).\n\nPo kapitulacji Belgii w maju 1940 r. gubernator generalny Pierre Ryckmans pozostał wierny rządowi na uchodźstwie w Londynie. Kolonia dostarczała aliantom surowców (miedzi, cyny, uranu), a jej wojska (Force Publique) walczyły później z Włochami w Etiopii.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Belgia"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "be-515",
+   "kat": "imp-be",
+   "typ": "obszar",
+   "nazwa": "Ruanda-Urundi",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Belgia",
+   "status": "mandat Ligi Narodów pod zarządem belgijskim (dawna część Niemieckiej Afryki Wschodniej)",
+   "kolor": "#c49a00",
+   "geo": {
+    "gw": [
+     515
+    ]
+   },
+   "opis": "Ruanda-Urundi – mandat Ligi Narodów pod zarządem belgijskim (dawna część Niemieckiej Afryki Wschodniej). Ośrodek administracyjny: Usumbura.\n\nPo zajęciu Belgii przez Niemcy terytorium, zarządzane razem z Kongiem Belgijskim, podlegało rządowi belgijskiemu na uchodźstwie.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Niemcy",
+    "Belgia"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "nl-850",
+   "kat": "imp-nl",
+   "typ": "obszar",
+   "nazwa": "Holenderskie Indie Wschodnie",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Holandia",
+   "status": "kolonia holenderska",
+   "kolor": "#ff9800",
+   "geo": {
+    "gw": [
+     850
+    ]
+   },
+   "opis": "Holenderskie Indie Wschodnie – kolonia holenderska. Ośrodek administracyjny: Batawia. Jedna z najcenniejszych kolonii świata: ropa naftowa, kauczuk, cyna, cukier. Holandia ogłosiła we wrześniu 1939 r. neutralność.\n\nPo zajęciu Holandii przez Niemcy w maju 1940 r. władze kolonii (gubernator generalny Tjarda van Starkenborgh Stachouwer) pozostały wierne rządowi na uchodźstwie w Londynie i internowały mieszkających tu Niemców. Japonia naciskała na zwiększenie dostaw ropy naftowej i surowców.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Holandia"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "nl-115",
+   "kat": "imp-nl",
+   "typ": "obszar",
+   "nazwa": "Gujana Holenderska (Surinam)",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Holandia",
+   "status": "kolonia holenderska",
+   "kolor": "#ff9800",
+   "geo": {
+    "gw": [
+     115
+    ]
+   },
+   "opis": "Gujana Holenderska (Surinam) – kolonia holenderska. Ośrodek administracyjny: Paramaribo. Ważny producent boksytu.\n\nPo zajęciu Holandii przez Niemcy kolonia pozostała wierna rządowi na uchodźstwie; w 1941 r. ochronę kopalń boksytu przejęły wojska amerykańskie.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Holandia"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "us-3",
+   "kat": "imp-us",
+   "typ": "obszar",
+   "nazwa": "Alaska",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Stany Zjednoczone",
+   "status": "terytorium zorganizowane USA (od 1912 r.)",
+   "kolor": "#9575cd",
+   "geo": {
+    "gw": [
+     3
+    ]
+   },
+   "opis": "Alaska – terytorium zorganizowane USA (od 1912 r.). Ośrodek administracyjny: Juneau.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Stany Zjednoczone"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "us-4",
+   "kat": "imp-us",
+   "typ": "obszar",
+   "nazwa": "Hawaje",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Stany Zjednoczone",
+   "status": "terytorium USA (od 1898/1900 r.)",
+   "kolor": "#9575cd",
+   "geo": {
+    "gw": [
+     4
+    ]
+   },
+   "opis": "Hawaje – terytorium USA (od 1898/1900 r.). Ośrodek administracyjny: Honolulu. W Pearl Harbor znajdowała się ważna baza US Navy, a od 1940 r. główna baza Floty Pacyfiku.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Stany Zjednoczone"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "us-6",
+   "kat": "imp-us",
+   "typ": "obszar",
+   "nazwa": "Portoryko",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Stany Zjednoczone",
+   "status": "terytorium nieinkorporowane USA (od 1898 r.)",
+   "kolor": "#9575cd",
+   "geo": {
+    "gw": [
+     6
+    ]
+   },
+   "opis": "Portoryko – terytorium nieinkorporowane USA (od 1898 r.). Ośrodek administracyjny: San Juan.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Stany Zjednoczone"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "us-840",
+   "kat": "imp-us",
+   "typ": "obszar",
+   "nazwa": "Filipiny",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Stany Zjednoczone",
+   "status": "Wspólnota Filipin (od 1935 r.) pod zwierzchnictwem USA",
+   "kolor": "#9575cd",
+   "geo": {
+    "gw": [
+     840
+    ]
+   },
+   "opis": "Filipiny – Wspólnota Filipin (od 1935 r.) pod zwierzchnictwem USA. Ośrodek administracyjny: Manila. Prezydentem był Manuel Quezon; ustawa Tydingsa–McDuffiego zapowiadała pełną niepodległość w 1946 r.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Stany Zjednoczone"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "us-strefa-kanału-panamskiego",
+   "kat": "imp-us",
+   "typ": "obszar",
+   "nazwa": "Strefa Kanału Panamskiego",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Stany Zjednoczone",
+   "status": "terytorium pod zarządem USA (od 1903 r.)",
+   "kolor": "#9575cd",
+   "geo": {
+    "gw": [
+     95
+    ],
+    "przytnij": [
+     "kanalPanamski"
+    ]
+   },
+   "opis": "Strefa Kanału Panamskiego – terytorium pod zarządem USA (od 1903 r.). Ośrodek administracyjny: Balboa Heights. Kanał Panamski, otwarty w 1914 r., był strategicznym połączeniem Atlantyku z Pacyfikiem.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Stany Zjednoczone"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "dom-911",
+   "kat": "imp-dom",
+   "typ": "obszar",
+   "nazwa": "Papua",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Australia",
+   "status": "terytorium Australii (od 1906 r.)",
+   "kolor": "#00bcd4",
+   "geo": {
+    "gw": [
+     911
+    ]
+   },
+   "opis": "Papua – terytorium Australii (od 1906 r.). Ośrodek administracyjny: Port Moresby.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Australia"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "dom-912",
+   "kat": "imp-dom",
+   "typ": "obszar",
+   "nazwa": "Nowa Gwinea",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Australia",
+   "status": "mandat Ligi Narodów pod zarządem Australii (dawna Niemiecka Nowa Gwinea)",
+   "kolor": "#00bcd4",
+   "geo": {
+    "gw": [
+     912
+    ]
+   },
+   "opis": "Nowa Gwinea – mandat Ligi Narodów pod zarządem Australii (dawna Niemiecka Nowa Gwinea). Ośrodek administracyjny: Rabaul.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Niemcy",
+    "Australia"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "dom-565",
+   "kat": "imp-dom",
+   "typ": "obszar",
+   "nazwa": "Afryka Południowo-Zachodnia",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "Związek Południowej Afryki",
+   "status": "mandat Ligi Narodów pod zarządem Związku Południowej Afryki (dawna Niemiecka Afryka Południowo-Zachodnia)",
+   "kolor": "#bcaaa4",
+   "geo": {
+    "gw": [
+     565
+    ]
+   },
+   "opis": "Afryka Południowo-Zachodnia – mandat Ligi Narodów pod zarządem Związku Południowej Afryki (dawna Niemiecka Afryka Południowo-Zachodnia). Ośrodek administracyjny: Windhuk.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Niemcy"
+   ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "id": "su-712",
+   "kat": "imp-su",
+   "typ": "obszar",
+   "nazwa": "Mongolia",
+   "data": "stan w 1939 r.",
+   "zaleznyOd": "ZSRR",
+   "status": "Mongolska Republika Ludowa – państwo satelickie ZSRR",
+   "kolor": "#e53935",
+   "geo": {
+    "gw": [
+     712
+    ]
+   },
+   "opis": "Mongolia – Mongolska Republika Ludowa – państwo satelickie ZSRR. Ośrodek administracyjny: Ułan Bator. Rządzona przez Chorlogijna Czojbalsana (premier od 1939 r.), który z poparciem Moskwy przeprowadził w latach 1937–1939 krwawe czystki, m.in. wśród lamów buddyjskich. W 1939 r. armia mongolska walczyła u boku Armii Czerwonej nad Chałchin-Goł.",
+   "wzor": "kropki",
+   "krycie": 0.85,
+   "panstwa": [
+    "ZSRR",
+    "Mongolia"
+   ]
+  }
+ ]
+}

@@ -167,6 +167,14 @@ Wartość z kolumny **Klucz** wpisujesz w polu `"symbol"`. W edytorze te same sy
 | `odwrot` | Odwrót / ewakuacja | strzałka zawracająca: odwrót, wycofanie wojsk, ewakuacja (np. Dunkierka) |
 | `dynamit` | Sabotaż / dywersja | laski dynamitu z lontem: sabotaż, dywersja, wysadzenie, akcja minerska |
 | `wieniec` | Zwycięstwo / triumf | wieniec laurowy z gwiazdą: zwycięstwo, triumf, parada zwycięstwa |
+| `blokada` | Blokada morska / gospodarcza | okręt zatrzymany przed zaporą: blokada morska, blokada gospodarcza, odcięcie szlaków dostaw |
+| `bohater` | Bohater / czyn bohaterski | postać w pelerynie z gwiazdą: bohaterski czyn, poświęcenie, bohater narodowy |
+| `pobor` | Pobór / powołanie do wojska | karta powołania z hełmem: pobór wojskowy, powołanie rezerwistów, rejestracja poborowych |
+| `komandos` | Operacja specjalna / komandosi | sztylet ze skrzydłami: operacja specjalna, rajd komandosów, desant dywersyjny, tajna misja |
+| `jednostki` | Jednostki w gotowości / garnizon | oddział ze znakiem piechoty i flagą: przygotowane jednostki, garnizon, wojska na pozycjach (np. Brytyjczycy na Krecie) |
+| `zdobycie` | Zdobycie celu | strzała w tarczy celu: zdobycie miasta, obiektu lub zasobów, osiągnięcie celu operacji, zdobycz |
+| `okupacja` | Okupacja | obszar zakreskowany jak na mapach sztabowych: okupacja terytorium, strefa okupacyjna, administracja wojskowa |
+| `trzesienie` | Trzęsienie ziemi | pęknięty grunt i przechylony budynek: trzęsienie ziemi, tektoniczna klęska żywiołowa |
 
 ### Polityka i dyplomacja
 
@@ -215,6 +223,12 @@ Wartość z kolumny **Klucz** wpisujesz w polu `"symbol"`. W edytorze te same sy
 | `dwie-flagi` | Dwie flagi / stosunki dwustronne | flagi dwóch państw: umowa dwustronna, wizyta państwowa, nawiązanie stosunków, uznanie rządu |
 | `klucz` | Przekazanie / klucze do miasta | klucz: przekazanie władzy lub miasta, kluczowy punkt, otwarcie przejścia |
 | `wymiana` | Wymiana / umowa handlowa | dwie przeciwne strzałki: wymiana jeńców lub ludności, umowa handlowa, dwustronne dostawy |
+| `ucieczka` | Ucieczka | biegnąca postać z liniami ruchu: ucieczka (władcy, rządu, więźniów, ludności), zbiegostwo |
+| `zmiana-rzadu` | Zmiana w rządzie | postać w pętli wymiany: zastąpienie ministra lub premiera, dymisja i nowy gabinet, zmiana na stanowisku |
+| `zajecie-bez-walk` | Zajęcie bez walki | flaga na terytorium w przerywanym obrysie i gałązka oliwna: zajęcie terytorium przez wojsko bez walk, wkroczenie bez oporu |
+| `pomysl` | Pomysł / koncepcja | żarówka: pomysł, koncepcja, inicjatywa, projekt jeszcze niezrealizowany |
+| `cios-w-plecy` | Cios w plecy / zdrada | sztylet wbity w plecy: cios w plecy, zdrada sojusznika, nagła napaść na dotychczasowego partnera |
+| `abdykacja` | Abdykacja / zmiana władcy | pęknięta korona: abdykacja, śmierć lub obalenie władcy, przejęcie władzy przez nowy rząd |
 
 ### Zbrodnie i represje
 
@@ -228,6 +242,7 @@ Wartość z kolumny **Klucz** wpisujesz w polu `"symbol"`. W edytorze te same sy
 | `lancuch` | Niewola / praca przymusowa | łańcuch: niewola, praca przymusowa, zsyłka |
 | `szubienica` | Egzekucja | szubienica: egzekucje, wyroki śmierci |
 | `trumna` | Śmierć przywódcy / pogrzeb | trumna: śmierć przywódcy, pogrzeb, żałoba narodowa |
+| `komora-gazowa` | Komora gazowa / zagłada | budynek z kominem i hermetycznymi drzwiami: komora gazowa, obóz zagłady, masowa zagłada |
 
 ### Inne
 

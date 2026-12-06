@@ -3,12 +3,12 @@
 // Kod wyjścia 1 = są błędy (BŁĄD); ostrzeżenia (UWAGA) nie blokują. --geometria liczy też obrysy obszarów (wolniej).
 const fs = require('fs');
 const path = require('path');
-const { KORZEN, plikRoku, wczytajIndeks, wczytajRok, czytajJson, rozbierzArgumenty } = require('./wspolne');
+const { KORZEN, plikRoku, plikiKwartalow, wczytajIndeks, wczytajRok, czytajJson, rozbierzArgumenty } = require('./wspolne');
 
 const { poz, opcje } = rozbierzArgumenty(process.argv.slice(2));
 const rok = poz[0];
 if (!rok) { console.error('Użycie: node sprawdz.js <rok>'); process.exit(1); }
-if (!fs.existsSync(plikRoku(rok))) { console.error('Brak pliku roku', plikRoku(rok)); process.exit(1); }
+if (!fs.existsSync(plikRoku(rok)) && !plikiKwartalow(rok).length) { console.error('Brak pliku roku', plikRoku(rok)); process.exit(1); }
 const zasady = czytajJson(path.join(__dirname, 'zasady.json'));
 const idx = wczytajIndeks();
 const dane = wczytajRok(rok);
@@ -20,8 +20,10 @@ const turf = opcje.geometria ? require('@turf/turf') : null;
 // Katalog symboli znaczników (pole "symbol"; wspolne/symbole.js) – bez niego symbole nie są sprawdzane
 const SYMBOLE = (() => { try { return require(path.join(KORZEN, '..', 'wspolne', 'symbole.js')).symbole; } catch { return null; } })();
 // Dozwolone klucze w polu "szczegoly" ruchu wojsk (muszą się zgadzać z SZCZEGOLY_RUCHU w wspolne/silnik.js)
-const POLA_SZCZEGOLOW = ['dowodztwo', 'podporzadkowanie', 'sklad', 'stanOsobowy', 'czolgi', 'modeleCzolgow', 'artyleria', 'lotnictwo', 'pojazdy', 'wsparcie',
-  'dystans', 'teren', 'temperatura', 'warunki', 'przygotowanie', 'zaopatrzenie', 'wyszkolenie', 'morale', 'stratyOsobowe', 'stratySprzetowe'];
+const POLA_SZCZEGOLOW = ['dowodztwo', 'podporzadkowanie', 'stanOsobowy', 'teren', 'warunki', 'przygotowanie'];
+// Pola usunięte z menu szczegółów: dane w plikach mogą jeszcze być, ale mapa ich nie pokazuje (zgłaszane jako UWAGA)
+const POLA_SZCZEGOLOW_WYCOFANE = ['sklad', 'czolgi', 'modeleCzolgow', 'artyleria', 'lotnictwo', 'pojazdy', 'wsparcie', 'dystans', 'temperatura',
+  'zaopatrzenie', 'wyszkolenie', 'morale', 'stratyOsobowe', 'stratySprzetowe'];
 const POLA_RUCHU_TEKST = ['rodzajDzialan', 'trasa', 'celStrategiczny', 'rezultat'];
 // Katalog rodzajów ruchów wojsk (pole "rodzajRuchu"; wspolne/ruchy.js) – bez niego rodzaje nie są sprawdzane
 const RODZAJE_RUCHOW = (() => { try { return require(path.join(KORZEN, '..', 'wspolne', 'ruchy.js')).rodzaje; } catch { return null; } })();
@@ -147,7 +149,8 @@ for (const o of obiekty) {
   if (o.szczegoly != null) {
     if (typeof o.szczegoly !== 'object' || Array.isArray(o.szczegoly)) B(o, 'pole "szczegoly" musi być obiektem { ... } (patrz wspolne/RUCHY-SZCZEGOLY.md)');
     else for (const [k, w] of Object.entries(o.szczegoly)) {
-      if (!POLA_SZCZEGOLOW.includes(k)) B(o, `szczegoly: nieznane pole "${k}" (dozwolone: ${POLA_SZCZEGOLOW.join(', ')})`);
+      if (POLA_SZCZEGOLOW_WYCOFANE.includes(k)) U(o, `szczegoly.${k}: to pole nie jest już pokazywane w menu „Szczegóły” – można je usunąć`);
+      else if (!POLA_SZCZEGOLOW.includes(k)) B(o, `szczegoly: nieznane pole "${k}" (dozwolone: ${POLA_SZCZEGOLOW.join(', ')})`);
       else if (!(typeof w === 'string' || (typeof w === 'number' && Number.isFinite(w)) || (Array.isArray(w) && w.every(x => typeof x === 'string' || typeof x === 'number')))) B(o, `szczegoly.${k}: wartość musi być tekstem w cudzysłowie, liczbą albo listą ["…", "…"]`);
     }
   }
@@ -162,7 +165,7 @@ for (const [kolor, idyZn] of Object.entries(bezOpisu)) {
 if (turf) console.log(`Sprawdzono obrysy ${sprawdzoneObrysy} obszarów.`);
 const uzyte = new Set(obiekty.map(o => o.kat));
 for (const k of idx.kategorie) if (k.id.endsWith('-' + rok) && !uzyte.has(k.id)) uwagi.push(`kategoria ${k.id}: pusta (żadnego obiektu) – usuń ją albo dodaj obiekty`);
-if (!idx.pliki.some(p => p.plik === `obiekty/${rok}.json`)) bledy.push(`indeks: brak wpisu pliku obiekty/${rok}.json w "pliki"`);
+if (!idx.pliki.some(p => p.plik === `obiekty/${rok}.json` || (p.kwartal != null && p.od <= +rok && +rok <= p.do))) bledy.push(`indeks: brak wpisu pliku obiekty/${rok}.json w "pliki"`);
 
 const ile = {}; obiekty.forEach(o => { const k = o.typ + (o.zrodloInformacji ? ' (z dokumentu)' : ''); ile[k] = (ile[k] || 0) + 1; });
 console.log(`Rok ${rok}: ${obiekty.length} obiektów –`, Object.entries(ile).map(([k, v]) => `${k}: ${v}`).join(', '));

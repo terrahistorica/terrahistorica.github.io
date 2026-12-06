@@ -35,6 +35,9 @@ Rodzaj ruchu zmienia wygląd strzałki: **wzór linii** (ciągła, kreskowana, k
 | `przerzut` | Przerzut strategiczny | bardzo długie kreski, pełny grot |
 | `ewakuacja-morska` | Ewakuacja morska | kreska i kropka, romb na końcu |
 | `operacja-specjalna` | Operacja specjalna / komandosi | kropki i kreski, pusty grot |
+| `inwazja-pelnoskalowa` | Inwazja pełnoskalowa | linia ciągła, masywny grot z poprzeczką frontu |
+| `wkroczenie` | Wkroczenie bez walki | linia ciągła, otwarty grot |
+| `wielkie-natarcie` | Wielkie natarcie | linia ciągła, pełny grot z otwartą strzałką za nim (większe niż zwykłe `natarcie`) |
 
 Ruch bez rodzaju to zwykła strzałka (jak dotychczas). Dokładny opis każdego rodzaju pokazuje się po najechaniu na miniaturę i pod siatką.
 
@@ -78,7 +81,7 @@ Wszystko jest w `wspolne/ruchy.js`. Każdy rodzaj to wpis:
   nazwa: 'Odwrót / wycofanie',
   opis: 'kreskowana z otwartym grotem: odwrót, wycofanie wojsk',
   kreska: [2.2, 1.6],   // [kreska, przerwa, kreska, przerwa…] w wielokrotnościach grubości linii; null = ciągła
-  grot: 'otwarty'       // pelny | otwarty | podwojny | potrojny | pusty | poprzeczka | kolo | romb | krzyzyk
+  grot: 'otwarty'       // pelny | otwarty | podwojny | potrojny | pusty | poprzeczka | kolo | romb | krzyzyk | pelny-otwarty | front
 }
 ```
 

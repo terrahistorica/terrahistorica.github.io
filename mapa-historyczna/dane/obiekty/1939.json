@@ -454,9 +454,9 @@
    "id": "armia-3",
    "kat": "wrzesien",
    "typ": "ruch",
-   "nazwa": "Niemiecka 3. Armia",
-   "data": "1–16 września 1939",
-   "strona": "III Rzesza",
+   "nazwa": "Ofensywa 3. Armii z Prus Wschodnich na Warszawę",
+   "data": "1–15 września 1939 r. (bitwa pod Mławą 1–4 IX, przełamanie linii Narwi 6–7 IX, zamknięcie okrążenia Warszawy 15 IX)",
+   "strona": "III Rzesza (Wehrmacht, Heer, 3. Armia)",
    "pkt": [
     [
      53.45,
@@ -481,7 +481,19 @@
    ],
    "kolor": "#ffd600",
    "grubosc": 5,
-   "opis": "Armia gen. Georga von Küchlera z Grupy Armii „Północ” uderzyła z Prus Wschodnich. Zatrzymana na trzy dni pod Mławą, obeszła polskie pozycje, sforsowała Narew pod Różanem i podeszła pod Warszawę od wschodu (Praga), zamykając pierścień wokół stolicy.",
+   "opis": "1 września 1939 r. niemiecka 3. Armia rozpoczęła ofensywę z Prus Wschodnich. Główne uderzenie prowadziły I Korpus Armijny i Korpus Armijny „Wodrig”, wspierane przez Dywizję Pancerną „Kempf” i 1. Brygadę Kawalerii. Równocześnie XXI Korpus Armijny nacierał na Grudziądz, współdziałając z niemiecką 4. Armią. W dniach 1–2 września polska 20. Dywizja Piechoty odparła frontalne natarcia na umocnienia mławskie. Po przełamaniu obrony w rejonie Rzęgnowa dowództwo niemieckie przesunęło Dywizję Pancerną „Kempf” na wschodnie skrzydło. Zagrożenie oskrzydleniem zmusiło Armię „Modlin” do opuszczenia pozycji mławskiej w nocy z 3 na 4 września. Niemcy zajęli Przasnysz i Ciechanów, po czym skierowali główne siły ku Narwi. 5 września rozpoczęły się ciężkie walki o przedmoście różańskie, bronione przez oddziały polskiej 41. Rezerwowej Dywizji Piechoty. 6 września niemiecka 1. Dywizja Piechoty sforsowała Narew pod Chełstami, a 1. Brygada Kawalerii przeprawiła się pod Brzuzem. 7 września oddziały I Korpusu Armijnego przełamały również obronę w rejonie Pułtuska. Do 10 września czołowe jednostki Korpusu „Wodrig” przekroczyły Bug. 12 września Naczelne Dowództwo Wojsk Lądowych (OKH) nakazało 3. Armii odcięcie Warszawy od wschodu. W dniach 13–15 września niemieckie oddziały osiągnęły wschodnie przedpola stolicy. 15 września zamknęły wschodni odcinek pierścienia okrążenia, współdziałając z wojskami Grupy Armii „Południe”. I Korpus Armijny przystąpił do oblężenia Pragi, natomiast Korpus „Wodrig” kontynuował działania na południowy wschód od Warszawy. Stolica pozostawała w polskich rękach do podpisania kapitulacji 28 września.",
+   "rodzajDzialan": "Ofensywa",
+   "trasa": "Schematycznie: Prusy Wschodnie → Mława i Przasnysz → Ciechanów → Pułtusk i Różan → linia Bugu → Praga (Warszawa) i południowo-wschodnie Mazowsze",
+   "celStrategiczny": "Przełamanie obrony Armii „Modlin”, sforsowanie Narwi i Bugu, odcięcie polskich dróg odwrotu na wschód oraz okrążenie Warszawy we współdziałaniu z Grupą Armii „Południe”.",
+   "rezultat": "Przełamanie polskiej obrony granicznej i linii Narwi, opanowanie północnego Mazowsza oraz zamknięcie wschodniego odcinka okrążenia Warszawy bez zdobycia miasta.",
+   "szczegoly": {
+    "dowodztwo": "Gen. artylerii Georg von Küchler (3. Armia), gen. por. Walter Petzel (I Korpus Armijny), gen. por. Albert Wodrig (Korpus Armijny „Wodrig”), gen. por. Nikolaus von Falkenhorst (XXI Korpus Armijny), gen. mjr Werner Kempf (Dywizja Pancerna „Kempf”).",
+    "podporzadkowanie": "Grupa Armii „Północ” (Heeresgruppe Nord), dowodzona przez gen. płk. Fedora von Bocka, podlegająca OKH.",
+    "stanOsobowy": "",
+    "teren": "Północne Mazowsze, umocnienia mławskie i różańskie, podmokła dolina Mławki, kompleksy leśne, doliny Narwi i Bugu oraz zurbanizowane przedpola Warszawy.",
+    "warunki": "Gęsta mgła ograniczająca widoczność 1 września, silny opór na pozycjach umocnionych oraz konieczność pokonania przeszkód rzecznych.",
+    "przygotowanie": "Przedwojenna koncentracja sił w Prusach Wschodnich w ramach planu „Fall Weiss”. Główne zgrupowanie uderzeniowe obejmowało 1., 11., 12. i 61. Dywizję Piechoty, Dywizję Pancerną „Kempf” oraz 1. Brygadę Kawalerii. Ofensywę wspierało lotnictwo 1. Floty Powietrznej (Luftflotte 1)."
+   },
    "panstwa": [
     "Polska",
     "Niemcy"
@@ -493,9 +505,13 @@
    "id": "armia-4",
    "kat": "wrzesien",
    "typ": "ruch",
-   "nazwa": "Niemiecka 4. Armia",
-   "data": "1–5 września 1939",
-   "strona": "III Rzesza",
+    "nazwa": "Ofensywa 4. Armii przez korytarz pomorski",
+  "data": "1–5 września 1939 r. (połączenie z 3. Armią 3 IX, likwidacja głównych ognisk oporu 4–5 IX)",
+  "strona": "III Rzesza (Wehrmacht, Heer, 4. Armia)",
+  "rodzajDzialan": "ofensywa",
+  "trasa": "Pomorze Zachodnie → Chojnice i Sępólno Krajeńskie → Tuchola i dolina Brdy → Bory Tucholskie → Świecie, Nowe i Chełmno → połączenie z wojskami nacierającymi z Prus Wschodnich (kierunki schematyczne)",
+  "celStrategiczny": "Przecięcie korytarza pomorskiego, ustanowienie połączenia lądowego z Prusami Wschodnimi, rozbicie sił Armii „Pomorze” i odizolowanie polskiego Wybrzeża.",
+  "rezultat": "Przełamanie polskiej obrony, rozbicie 9. Dywizji Piechoty, ciężkie straty 27. Dywizji Piechoty i Pomorskiej Brygady Kawalerii, odcięcie Wybrzeża oraz otwarcie drogi do dalszej ofensywy.",
    "pkt": [
     [
      53.7,
@@ -516,12 +532,20 @@
    ],
    "kolor": "#ffd600",
    "grubosc": 5,
-   "opis": "Armia gen. Günthera von Kluge uderzyła z Pomorza Zachodniego przez „korytarz pomorski”. W Borach Tucholskich rozbiła część Armii „Pomorze” (1 września pod Krojantami szarżował 18. Pułk Ułanów Pomorskich), a po kilku dniach połączyła się z wojskami nacierającymi z Prus Wschodnich, odcinając polskie siły na Pomorzu.",
+    "opis": "1 września 1939 r. niemiecka 4. Armia rozpoczęła ofensywę z Pomorza Zachodniego w ramach planu „Fall Weiss”. Główne uderzenie prowadził XIX Korpus Armijny (zmotoryzowany), obejmujący 3. Dywizję Pancerną oraz 2. i 20. Dywizję Piechoty Zmotoryzowanej. Wspierały go II i III Korpus Armijny. Obrony korytarza pomorskiego podjęła się Armia „Pomorze” gen. dyw. Władysława Bortnowskiego. Niemiecka 3. Dywizja Pancerna wykorzystała lukę w ugrupowaniu polskiej 9. Dywizji Piechoty. Pod Krojantami 1 września oddziały 18. Pułku Ułanów Pomorskich szarżowały na niemiecką piechotę, osłaniając odwrót własnych wojsk. Podczas starcia poległ dowódca pułku, płk Kazimierz Mastalerz. Do 2 września Niemcy sforsowali Brdę i zbliżyli się do Wisły. Szybkie postępy XIX Korpusu spowodowały przejściowe niedobory paliwa i amunicji. Niemieckie jednostki odcięły drogi odwrotu znacznej części polskich sił w Borach Tucholskich. Równocześnie XXI Korpus Armijny niemieckiej 3. Armii nacierał z Prus Wschodnich na Grudziądz. Według powojennego opracowania armii amerykańskiej 3 września doszło do połączenia oddziałów obu armii w rejonie Nowego. 4 września Niemcy opanowali Grudziądz i kontynuowali likwidację polskich zgrupowań w okrążeniu. Część oddziałów Armii „Pomorze” przedostała się w kierunku Bydgoszczy i Torunia. Do 5 września zasadnicze cele ofensywy zostały osiągnięte, umożliwiając przerzut XIX Korpusu przez Prusy Wschodnie do dalszych działań przeciwko Polsce.",
    "panstwa": [
     "Polska",
     "Niemcy"
-   ]
-  },
+   ],
+   "szczegoly": {
+    "dowodztwo": "Gen. artylerii Günther von Kluge (4. Armia), gen. wojsk pancernych Heinz Guderian (XIX Korpus Armijny), gen. piechoty Adolf Strauß (II Korpus Armijny), gen. artylerii Curt Haase (III Korpus Armijny).",
+    "podporzadkowanie": "Grupa Armii „Północ” (Heeresgruppe Nord), dowodzona przez gen. płk. Fedora von Bocka.",
+    "stanOsobowy": "",
+    "teren": "Rozległe kompleksy leśne Borów Tucholskich, jeziora polodowcowe, doliny Brdy i Wisły, ograniczona sieć dróg oraz polskie umocnienia polowe.",
+    "warunki": "Gęsta mgła rankiem 1 września ograniczała widoczność. Zalesienie i przeszkody wodne utrudniały przemieszczanie wojsk zmotoryzowanych.",
+    "przygotowanie": "Koncentracja XIX Korpusu Armijnego na głównym kierunku przełamania, wsparcie artylerii, saperów i Luftwaffe oraz współdziałanie z XXI Korpusem Armijnym 3. Armii. Szybkość natarcia doprowadziła 2 września do przejściowego przerwania dostaw paliwa i amunicji części jednostek pancernych."
+    }
+},
   {
    "rok": 1939,
    "rokDo": 1939,
@@ -602,10 +626,14 @@
    "id": "armia-8",
    "kat": "wrzesien",
    "typ": "ruch",
-   "nazwa": "Niemiecka 8. Armia",
-   "data": "1–9 września 1939",
-   "strona": "III Rzesza",
-   "pkt": [
+    "nazwa": "Natarcie niemieckiej 8. Armii na Łódź",
+    "data": "1–9 września 1939 r. (walki nad Wartą 4–5 IX, zajęcie Łodzi 9 IX)",
+    "strona": "III Rzesza (Wehrmacht, Heer, 8. Armia oraz przydzielony pułk SS Leibstandarte Adolf Hitler)",
+    "rodzajDzialan": "ofensywa",
+    "trasa": "Kierunki schematyczne: Dolny Śląsk → Kalisz → rejon Uniejowa → Ozorków; Syców → Kępno → Sieradz → rejon Łodzi → Brzeziny",
+    "celStrategiczny": "Osłona północnego skrzydła 10. Armii nacierającej na Warszawę, przełamanie polskiej obrony nad Wartą i rozwinięcie ofensywy w kierunku Łodzi.",
+    "rezultat": "Przełamanie obrony nad Wartą, zajęcie Kalisza i Łodzi oraz wymuszenie odwrotu części Armii „Łódź”. Odsłonięcie północnego skrzydła umożliwiło polskie kontruderzenie nad Bzurą.",
+    "pkt": [
     [
      51.15,
      17.6
@@ -629,11 +657,19 @@
    ],
    "kolor": "#ffd600",
    "grubosc": 5,
-   "opis": "Armia gen. Johannesa Blaskowitza nacierała ze Śląska przez Kalisz i Sieradz na Łódź, zajętą 9 września. Jej długie, odsłonięte lewe skrzydło nad Bzurą stało się celem polskiego kontruderzenia.",
+    "opis": "1 września 1939 r. niemiecka 8. Armia rozpoczęła ofensywę ze Śląska w ramach planu „Fall Weiss”. Stanowiła północne skrzydło Grupy Armii „Południe” i osłaniała główne uderzenie 10. Armii. Jej zasadnicze siły tworzyły cztery dywizje piechoty zorganizowane w dwóch korpusach armijnych. XIII Korpus nacierał przez Kępno w kierunku Sieradza, natomiast X Korpus działał na północ od niego. Niemcy wykorzystali lukę pomiędzy obszarami obrony polskich armii „Poznań” i „Łódź”, rozwijając natarcie w korytarzu kalisko-łęczyckim. 1 września zajęli Kępno i Ostrzeszów, a następnego dnia forsowali Prosnę. W nocy z 3 na 4 września oddziały polskiej 25. Dywizji Piechoty opuściły rejon Kalisza. 4 września do miasta wkroczyły jednostki niemieckiej 30. Dywizji Piechoty. W dniach 4–5 września niemieckie oddziały stoczyły ciężkie walki z polską 10. Kaniowską Dywizją Piechoty nad Wartą w rejonie Sieradza. Przełamanie polskiej obrony 5 września umożliwiło dalsze natarcie w kierunku Łodzi. W dniach 6–7 września oddział wydzielony ppłk. Mariana Frydrycha z 25. Dywizji Piechoty udaremnił jednostkom niemieckiej 30. Dywizji Piechoty opanowanie przeprawy przez Wartę w Uniejowie. 8 września główne siły 8. Armii obeszły Łódź, osiągając rejony Ozorkowa i Brzezin. 9 września Wehrmacht opanował Łódź bez większych walk o miasto. Niemieckie rozpoznanie nie wykryło odpowiednio wcześnie koncentracji wycofujących się wojsk polskich na północ od Bzury. Tego samego dnia Armia „Poznań” gen. dyw. Tadeusza Kutrzeby uderzyła na odsłonięte skrzydło 8. Armii, rozpoczynając bitwę nad Bzurą.",
    "panstwa": [
     "Polska",
     "Niemcy"
-   ]
+   ],
+    "szczegoly": {
+    "dowodztwo": "Gen. piech. Johannes Blaskowitz (8. Armia), gen. art. Wilhelm Ulex (X Korpus Armijny), gen. kaw. Maximilian von Weichs (XIII Korpus Armijny), gen. por. Kurt von Briesen (30. Dywizja Piechoty), SS-Obergruppenführer Josef Dietrich (Leibstandarte SS Adolf Hitler).",
+    "podporzadkowanie": "Grupa Armii „Południe” gen. płk. Gerda von Rundstedta. Skład: X Korpus Armijny (24. i 30. DP), XIII Korpus Armijny (10. i 17. DP oraz Leibstandarte SS Adolf Hitler), jednostki armijne i graniczne. Podporządkowanie poszczególnych formacji zmieniało się podczas kampanii.",
+    "stanOsobowy": "Około 180 000 żołnierzy według opracowań historycznych przytaczających dziennik wojenny Franza Haldera. Dokładny stan faktyczny nieustalony.",
+    "teren": "Niziny południowej Wielkopolski i ziemi łódzkiej, doliny Prosny, Warty i Neru, polowe oraz żelbetowe umocnienia nad Wartą.",
+    "warunki": "Niski poziom wód i ograniczona skuteczność przygotowanych przez stronę polską zalewów obronnych wskutek letniej suszy.",
+    "przygotowanie": "Koncentracja wojsk przed rozpoczęciem inwazji w rejonie pomiędzy Trzebnicą a Kluczborkiem. Wsparcie artyleryjskie oraz lotnicze. Silne przygotowanie artyleryjskie podczas przełamywania obrony nad Wartą."
+    }
   },
   {
    "rok": 1939,
@@ -641,10 +677,14 @@
    "id": "armia-10",
    "kat": "wrzesien",
    "typ": "ruch",
-   "nazwa": "Niemiecka 10. Armia",
-   "data": "1–8 września 1939",
-   "strona": "III Rzesza",
-   "pkt": [
+   "nazwa": "Ofensywa niemieckiej 10. Armii na Warszawę i Radom",
+   "data": "1–12 września 1939 r. (natarcia na Warszawę 8–9 IX, walki w rejonie Radomia 8–12 IX)",
+   "strona": "III Rzesza (Wehrmacht, Heer, 10. Armia)",
+   "rodzajDzialan": "Ofensywa",
+    "trasa": "Śląsk niemiecki → Częstochowa → Piotrków Trybunalski → Tomaszów Mazowiecki → Warszawa; kierunek południowy: Śląsk niemiecki → Kielce → Iłża → Radom (schematycznie).",
+    "celStrategiczny": "Przełamanie polskiej obrony, rozbicie głównych sił Wojska Polskiego na zachód od Wisły, odcięcie dróg odwrotu i opanowanie przepraw wiślanych oraz Warszawy.",
+   "rezultat": "Przełamanie obrony Armii „Łódź” i północnego skrzydła Armii „Kraków”, rozbicie znacznej części Armii „Prusy”, zajęcie Kielc i Radomia oraz dotarcie do Warszawy. Niepowodzenie prób zdobycia stolicy z marszu.",
+    "pkt": [
     [
      50.95,
      18.35
@@ -668,11 +708,20 @@
    ],
    "kolor": "#ffd600",
    "grubosc": 5,
-   "opis": "Najsilniejsza armia niemiecka (gen. Walter von Reichenau), z większością jednostek pancernych i zmotoryzowanych. Przełamała obronę Armii „Łódź” i Armii „Kraków”, rozbiła Armię „Prusy” pod Radomiem i Iłżą, a 8 września jej 4. Dywizja Pancerna dotarła na przedmieścia Warszawy (Ochota), gdzie została odparta.",
+    "opis": "Niemiecka 10. Armia stanowiła główne zgrupowanie uderzeniowe Grupy Armii „Południe” w ramach planu „Fall Weiss”. Składała się z 13 dywizji: sześciu piechoty, dwóch pancernych, trzech lekkich i dwóch piechoty zmotoryzowanej. Dysponowała około 1192 czołgami, stanowiącymi około 44% nominalnego stanu niemieckich jednostek pancernych. Jej skrzydła osłaniały 8. i 14. Armia. Ofensywa rozpoczęła się 1 września uderzeniem ze Śląska na pozycje Armii „Łódź” i Armii „Kraków”. Tego dnia Wołyńska Brygada Kawalerii powstrzymała natarcie 4. Dywizji Pancernej pod Mokrą. W kolejnych dniach Niemcy przełamali polską obronę graniczną i rozbili znaczną część 7. Dywizji Piechoty w rejonie Częstochowy. W dniach 5–6 września XVI Korpus Armijny (zmotoryzowany) przełamał obronę północnego zgrupowania Armii „Prusy” pod Piotrkowem Trybunalskim i Tomaszowem Mazowieckim. Równocześnie 5 września 2. Dywizja Lekka zajęła Kielce. W nocy z 6 na 7 września dowództwo 10. Armii nakazało rozwinięcie pościgu w trzech zgrupowaniach w celu odcięcia polskiego odwrotu przez Wisłę. 8 września 4. Dywizja Pancerna osiągnęła przedmieścia Warszawy, natomiast inne jednostki armii zajęły Radom. Natarcia na Ochotę i Wolę przeprowadzone 8–9 września zostały odparte przez polskich obrońców. XIV i XV Korpus Armijny uczestniczyły w rozbiciu wycofujących się jednostek Armii „Prusy”, w tym jej południowego zgrupowania pod Iłżą. Do 12 września zasadnicze siły polskie pozostające w okrążeniu radomskim zostały rozbite lub zmuszone do kapitulacji, choć część żołnierzy przedostała się za Wisłę. Polska kontrofensywa nad Bzurą, rozpoczęta 9 września, zmusiła niemieckie dowództwo do skierowania części sił 10. Armii na pomoc 8. Armii.",
    "panstwa": [
     "Polska",
     "Niemcy"
-   ]
+   ],
+   "szczegoly": {
+    "dowodztwo": "Gen. artylerii Walter von Reichenau (dowódca armii), gen. mjr Friedrich Paulus (szef sztabu), gen. kawalerii Erich Hoepner (XVI Korpus), gen. kawalerii Hermann Hoth (XV Korpus), gen. piechoty Gustav von Wietersheim (XIV Korpus).",
+    "podporzadkowanie": "Grupa Armii „Południe” (gen. płk Gerd von Rundstedt).",
+    "stanOsobowy": "13 dywizji skupionych w pięciu korpusach (IV, XI, XIV, XV i XVI) oraz samodzielne jednostki armijne. Brak potwierdzonego łącznego stanu osobowego.",
+    "czolgi": "Około 1192 według nominalnego stanu na początku kampanii, w tym Pz.Kpfw. I, II, III, IV, 35(t) oraz wozy dowodzenia.",
+    "teren": "Wyżyna Krakowsko-Częstochowska, niziny środkowopolskie, Góry Świętokrzyskie, kompleksy leśne oraz doliny Warty, Widawki, Pilicy i Wisły.",
+    "warunki": "Przeszkody rzeczne, lokalne umocnienia, zatory komunikacyjne, opór polskich jednostek i wydłużające się linie zaopatrzenia.",
+    "przygotowanie": "Koncentracja siedmiu dywizji szybkich, wsparcie artylerii i Luftwaffe oraz przygotowanie operacyjne w ramach planu „Fall Weiss”."
+   }
   },
   {
    "rok": 1939,
@@ -680,9 +729,9 @@
    "id": "armia-14",
    "kat": "wrzesien",
    "typ": "ruch",
-   "nazwa": "Niemiecka 14. Armia",
-   "data": "1–20 września 1939",
-   "strona": "III Rzesza",
+   "nazwa": "Ofensywa niemieckiej 14. Armii w południowej Polsce",
+   "data": "1–28 września 1939 r. (ofensywa od 1 IX, walki pod Lwowem 12–21 IX, działania bojowe do 26 IX, wycofanie na linię demarkacyjną w ostatniej dekadzie września)",
+   "strona": "III Rzesza (Wehrmacht, Heer, 14. Armia)",
    "pkt": [
     [
      50,
@@ -711,7 +760,19 @@
    ],
    "kolor": "#ffd600",
    "grubosc": 5,
-   "opis": "Armia gen. Wilhelma Lista uderzyła z Górnego Śląska i ze Słowacji. Zajęła Kraków (6 września), następnie przez Tarnów, Rzeszów i Przemyśl doszła pod Lwów (od 12 września). Po wkroczeniu Armii Czerwonej przekazała rejon Lwowa Sowietom i wycofała się za San.",
+   "opis": "1 września 14. Armia rozpoczęła ofensywę z Górnego Śląska, Moraw i Słowacji przeciwko południowemu skrzydłu polskiej obrony. Jej oddziały przełamywały umocnienia graniczne w rejonie Pszczyny, Mikołowa i Węgierskiej Górki. Opór polskiej 10. Brygady Kawalerii płk. Stanisława Maczka opóźnił natarcie jednostek pancernych w Beskidach. 5 września OKH nakazało skierowanie 14. Armii przez San ku Lublinowi w celu pogłębienia okrążenia wojsk polskich. 6 września Niemcy zajęli opuszczony przez regularne oddziały Wojska Polskiego Kraków. 7 września wkroczyli do Tarnowa, a 9 września oddziały 4. Dywizji Lekkiej zajęły Rzeszów. W dniach 9–10 września jednostki niemieckie opanowały przeprawy przez San w rejonie Sanoka, Jarosławia i Radymna. 12 września oddziały 1. Dywizji Górskiej dotarły przez Sambor pod Lwów, lecz nie zdobyły miasta z marszu. 15 września Wehrmacht opanował Przemyśl po wycofaniu polskiej załogi. W dniach 15–16 września wojska polskie odniosły lokalne sukcesy w walkach pod Jaworowem. Formacje 14. Armii uczestniczyły następnie w obu bitwach pod Tomaszowem Lubelskim, zakończonych rozbiciem znacznych sił polskich. Po agresji ZSRR na Polskę 17 września wojska obu najeźdźców zbliżyły się do siebie pod Lwowem. 19 września doszło w rejonie miasta do krótkiego starcia niemiecko-sowieckiego. 20 września OKH nakazało zaprzestanie oblężenia Lwowa, a oddziały niemieckie rozpoczęły opuszczanie stanowisk. 22 września polski garnizon gen. Władysława Langnera skapitulował przed Armią Czerwoną. W ostatniej dekadzie września jednostki niemieckie wycofywały się na uzgodnioną linię demarkacyjną. Niemiecko-sowiecki traktat z 28 września pozostawił Lwów w sowieckiej strefie okupacyjnej, a Przemyśl podzielono wzdłuż Sanu.",
+   "rodzajDzialan": "Ofensywa, wycofanie",
+   "trasa": "Kierunki schematyczne: Górny Śląsk → Pszczyna → Kraków → Tarnów → Rzeszów → Jarosław → Zamość → Tomaszów Lubelski; Słowacja → Jordanów i Nowy Targ → Małopolska; wschodnia Słowacja → Dukla → Sanok → Sambor → Lwów; odrębny kierunek na Przemyśl; następnie wycofanie za San",
+   "celStrategiczny": "Rozbicie Armii „Kraków” i Armii „Karpaty”, oskrzydlenie polskich wojsk od południa, opanowanie przepraw na Sanie oraz odcięcie odwrotu polskich formacji na wschód.",
+   "rezultat": "Przełamanie polskiej obrony, zajęcie południowej Polski i udział w rozbiciu wojsk polskich pod Tomaszowem Lubelskim. Niepowodzenie prób zdobycia Lwowa. Wycofanie z obszarów przyznanych ZSRR.",
+   "szczegoly": {
+    "dowodztwo": "Gen. płk Wilhelm List (dowódca 14. Armii), gen. mjr Eberhard von Mackensen (szef sztabu), gen. piechoty Ernst Busch (VIII Korpus Armijny), gen. piechoty Eugen Ott (XVII Korpus Armijny), gen. piechoty Eugen Beyer (XVIII Korpus Armijny), gen. kawalerii Paul Ludwig Ewald von Kleist (XXII Korpus Armijny zmotoryzowany).",
+    "podporzadkowanie": "Grupa Armii „Południe” (Heeresgruppe Süd), gen. płk Gerd von Rundstedt; Naczelne Dowództwo Wojsk Lądowych (OKH).",
+    "stanOsobowy": "",
+    "teren": "Górny Śląsk, Beskidy, Tatry i Podhale, Pogórze Karpackie, doliny Wisły, Dunajca, Wisłoki i Sanu, Roztocze oraz Wyżyna Lwowska. Liczne przeszkody rzeczne, przełęcze i wąskie drogi górskie.",
+    "warunki": "",
+    "przygotowanie": "Koncentracja wojsk przed rozpoczęciem inwazji w ramach planu „Fall Weiss”. W składzie armii znajdowały się m.in. 2. i 5. Dywizja Pancerna, 4. Dywizja Lekka oraz 1., 2. i 3. Dywizja Górska."
+   },
    "panstwa": [
     "Polska",
     "Niemcy",

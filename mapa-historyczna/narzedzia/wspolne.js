@@ -14,8 +14,17 @@ function zapiszJson(p, o) { fs.mkdirSync(path.dirname(p), { recursive: true }); 
 const plikRoku = rok => path.join(DANE, 'obiekty', rok + '.json');
 const wczytajIndeks = () => czytajJson(INDEKS);
 const zapiszIndeks = o => zapiszJson(INDEKS, o);
+// Rok podzielony na kwartały (pliki 1939-I.json … 1939-IV.json, w indeksie z polem "kwartal"): obiekty trwające dłużej
+// niż kwartał są w plikach każdego z nich, więc odczyt łączy pliki i pomija powtórzone id. Zapis (zapiszRok) takiego roku
+// nie jest obsługiwany – edytuje się pliki kwartałów.
+const plikiKwartalow = rok => wczytajIndeks().pliki.filter(p => p.kwartal != null && p.od <= +rok && +rok <= p.do).map(p => path.join(DANE, p.plik));
 function wczytajRok(rok) {
   const p = plikRoku(rok);
+  if (!fs.existsSync(p) && plikiKwartalow(rok).length) {
+    const widziane = new Set(), obiekty = [];
+    for (const f of plikiKwartalow(rok)) for (const o of czytajJson(f).obiekty) if (!widziane.has(o.id)) { widziane.add(o.id); obiekty.push(o); }
+    return { od: +rok, do: +rok, obiekty };
+  }
   return fs.existsSync(p) ? czytajJson(p) : { od: +rok, do: +rok, obiekty: [] };
 }
 const zapiszRok = (rok, d) => zapiszJson(plikRoku(rok), d);
@@ -72,4 +81,5 @@ function zachowajWyglad(stare, nowe) {
   return ile;
 }
 
-module.exports = { KORZEN, DANE, INDEKS, KOPIE, ROBOCZE, czytajJson, zapiszJson, plikRoku, wczytajIndeks, zapiszIndeks, wczytajRok, zapiszRok, kopia, liniePliku, rozbierzArgumenty, bez, slug, rozwiazKategorie, zachowajWyglad };
+module.exports = {
+  plikiKwartalow, KORZEN, DANE, INDEKS, KOPIE, ROBOCZE, czytajJson, zapiszJson, plikRoku, wczytajIndeks, zapiszIndeks, wczytajRok, zapiszRok, kopia, liniePliku, rozbierzArgumenty, bez, slug, rozwiazKategorie, zachowajWyglad };

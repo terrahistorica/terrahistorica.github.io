@@ -9282,7 +9282,7 @@
     {
      "id": "armia-3",
      "rok": 1939,
-     "nazwa": "Niemiecka 3. Armia"
+     "nazwa": "Ofensywa 3. Armii z Prus Wschodnich na Warszawę"
     },
     {
      "id": "mlawa",
@@ -9367,7 +9367,7 @@
     {
      "id": "armia-14",
      "rok": 1939,
-     "nazwa": "Niemiecka 14. Armia"
+     "nazwa": "Ofensywa niemieckiej 14. Armii w południowej Polsce"
     },
     {
      "id": "front-ukr-lwow",
@@ -9957,7 +9957,32 @@
   {
    "od": 1939,
    "do": 1939,
+   "kwartal": 0,
    "plik": "obiekty/1939.json"
+  },
+  {
+   "od": 1939,
+   "do": 1939,
+   "kwartal": 1,
+   "plik": "obiekty/1939-I.json"
+  },
+  {
+   "od": 1939,
+   "do": 1939,
+   "kwartal": 2,
+   "plik": "obiekty/1939-II.json"
+  },
+  {
+   "od": 1939,
+   "do": 1939,
+   "kwartal": 3,
+   "plik": "obiekty/1939-III.json"
+  },
+  {
+   "od": 1939,
+   "do": 1939,
+   "kwartal": 4,
+   "plik": "obiekty/1939-IV.json"
   },
   {
    "od": 1940,

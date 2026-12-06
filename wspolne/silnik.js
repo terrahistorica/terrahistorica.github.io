@@ -138,7 +138,13 @@
     krzyzyk: k => `<path d="M5 5 L17 17 M17 5 L5 17" fill="none" stroke="${k}" stroke-width="4" stroke-linecap="round"/>`,
     poprzeczka: k => `<line x1="11" y1="1.5" x2="11" y2="20.5" stroke="${k}" stroke-width="4.4" stroke-linecap="round"/>`,
     kolo: k => `<circle cx="11" cy="11" r="6.4" fill="${k}"/>`,
-    romb: k => `<polygon points="1.5,11 11,3 20.5,11 11,19" fill="${k}"/>`
+    romb: k => `<polygon points="1.5,11 11,3 20.5,11 11,19" fill="${k}"/>`,
+    // pełny grot z otwartą strzałką za nim: natarcie większe niż zwykły atak
+    'pelny-otwarty': k => `<polygon points="9,2 21,11 9,20 12.5,11" fill="${k}"/>` +
+      `<polyline points="1.5,3.5 7.5,11 1.5,18.5" fill="none" stroke="${k}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`,
+    // masywny pełny grot z szeroką poprzeczką frontu za nim: pełnoskalowa inwazja
+    front: k => `<polygon points="8.5,0.5 21.5,11 8.5,21.5" fill="${k}"/>` +
+      `<rect x="1.5" y="1" width="4.4" height="20" rx="1.4" fill="${k}"/>`
   };
   const grotRuchu = (rodzaj, kolor) => (GROTY_RUCHOW[katalogRuchow()[rodzaj]?.grot] ?? GROTY_RUCHOW.pelny)(kolor);
   // Wzór linii rodzaju ruchu dla danej grubości (null = ciągła). Końce linii są zaokrąglone, więc kreska ma
@@ -383,6 +389,15 @@
     let rodzajNowego = '';           // rodzaj nowych ruchów wojsk (klucz z wspolne/ruchy.js; pusty = zwykła strzałka)
     let stylZapamietany = false;
     let biezacyRok = null;
+    // Rok może być podzielony na kwartały (pliki obiektów z polem "kwartal" w indeksie, np. 1939-I.json…1939-IV.json):
+    // przyciski I–IV na osi czasu wybierają kwartał, a obiekt trwający dłużej niż kwartał jest w plikach każdego z nich.
+    let biezacyKwartal = 0;              // domyślnie cały rok (I–IV); po zmianie roku znów 0
+    const latyKwartalne = new Set();     // lata podzielone na kwartały
+    const RZYMSKIE_KWARTALY = ['I', 'II', 'III', 'IV'];
+    // Kwartał 0 = cały rok bez podziału: obiekty z pliku całego roku (wpis indeksu z "kwartal": 0, np. 1939.json)
+    const kwartalnyRok = () => biezacyRok != null && latyKwartalne.has(biezacyRok);
+    let odswiezKwartaly = () => {};      // oś czasu wpisuje tu odświeżenie przycisków kwartałów
+    let przejdzDoKwartalu = null;        // oś czasu wpisuje tu funkcję zmiany kwartału
     let rokDanychKrajow = null;      // rok, którego granice są obecnie w daneKraje
     let FLAGI = null;                // dane flag (cfg.flagi.indeks)
     let wybranaFlaga = null;         // flaga wybrana w siatce
@@ -835,7 +850,9 @@
     }
     function wRoku(s) {
       if (!cfg.lata || s.rok == null) return true;
-      return biezacyRok != null && s.rok <= biezacyRok && biezacyRok <= (s.rokDo ?? s.rok);
+      if (!(biezacyRok != null && s.rok <= biezacyRok && biezacyRok <= (s.rokDo ?? s.rok))) return false;
+      // obiekt z plików kwartałów: tylko w kwartałach, w których pliku występuje (własne obiekty są w każdym)
+      return !s.kwartaly || !kwartalnyRok() || s.kwartaly.has(biezacyKwartal);
     }
 
     // Państwa związane z obiektem: gotowe obiekty mają je w danych ("panstwa"), własne obiekty – według
@@ -965,6 +982,7 @@
         s = znajdzObiekt(p.id);
       }
       if (!s) { alert(`Nie znaleziono obiektu „${p.nazwa ?? p.id}” – mógł zostać usunięty albo zmieniony w plikach.`); return; }
+      if (s.kwartaly && kwartalnyRok() && !s.kwartaly.has(biezacyKwartal) && przejdzDoKwartalu) przejdzDoKwartalu([...s.kwartaly].filter(k => k > 0).sort()[0] ?? 0);
       otworzOkno(s);
       pokazNaMapie(s);
     }
@@ -1324,7 +1342,9 @@
 
     // ---------- Oś czasu (mapa historyczna) ----------
     async function wczytajRok(rok) {
+      if (rok !== biezacyRok) biezacyKwartal = 0;     // nowy rok zawsze zaczyna od widoku całego roku (I–IV)
       biezacyRok = rok;
+      odswiezKwartaly();
       przerysujObiekty();
       const adres = cfg.lata.plik.replace('{rok}', rok);
       let kraje;
@@ -2079,14 +2099,10 @@
     // Druga karta okna gotowego ruchu wojsk: dane z pola "szczegoly" obiektu (instrukcja: wspolne/RUCHY-SZCZEGOLY.md).
     // [klucz w pliku, nazwa pokazywana, jednostka dopisywana do liczb]
     const SZCZEGOLY_RUCHU = [
-      ['dowodztwo', 'Dowództwo'], ['podporzadkowanie', 'Podporządkowanie operacyjne'], ['sklad', 'Skład organizacyjny sił'],
-      ['stanOsobowy', 'Stan osobowy'], ['czolgi', 'Liczebność czołgów'], ['modeleCzolgow', 'Modele i warianty czołgów'],
-      ['artyleria', 'Liczebność artylerii'], ['lotnictwo', 'Liczebność lotnictwa'], ['pojazdy', 'Pozostałe pojazdy wojskowe'],
-      ['wsparcie', 'Wsparcie wojskowe'], ['dystans', 'Dystans przemieszczania', 'km'], ['teren', 'Ukształtowanie terenu'],
-      ['temperatura', 'Średnia temperatura powietrza', '°C'], ['warunki', 'Warunki atmosferyczne'],
-      ['przygotowanie', 'Poziom przygotowania operacyjnego'], ['zaopatrzenie', 'Poziom zaopatrzenia'],
-      ['wyszkolenie', 'Poziom wyszkolenia'], ['morale', 'Poziom morale'],
-      ['stratyOsobowe', 'Straty osobowe'], ['stratySprzetowe', 'Straty sprzętowe']
+      ['dowodztwo', 'Dowództwo'], ['podporzadkowanie', 'Podporządkowanie operacyjne'],
+      ['stanOsobowy', 'Stan osobowy'],
+      ['teren', 'Ukształtowanie terenu'], ['warunki', 'Warunki atmosferyczne'],
+      ['przygotowanie', 'Poziom przygotowania operacyjnego']
     ];
     // Tekst, liczba albo lista (łączona przecinkami); puste = null
     function wartoscSzczegolu(w, jednostka) {
@@ -2123,7 +2139,7 @@
       if (z.liczba) meta.push(['Liczba osób', z.liczba]);
       const opis = String(z.opis ?? '').trim();
       const edycja = !s.staly && edytorOtwarty;
-      // Gotowy ruch wojsk ma dwie karty: „Opis” (data, strona, rodzaj działań, trasa, cel, rezultat, opis) i „Szczegóły” (20 pól: dowodzenie, siły, warunki, straty)
+      // Gotowy ruch wojsk ma dwie karty: „Opis” (data, strona, rodzaj działań, trasa, cel, rezultat, opis) i „Szczegóły” (6 pól: dowodzenie, siły, teren, warunki, przygotowanie)
       const szczegoly = typObiektu(s) === 'ruch' && (s.staly || z.szczegoly)
         ?SZCZEGOLY_RUCHU.map(([k, nazwa, jedn]) => [nazwa, wartoscSzczegolu(z.szczegoly?.[k], jedn)]) : null;
       if (idZakladkiOkna !== s.id) { idZakladkiOkna = s.id; zakladkaOkna = 'opis'; }
@@ -2544,7 +2560,8 @@
           <div class="os-znaczniki" id="os-znaczniki"></div>
         </div>
         <button class="btn" id="rok-dalej" title="Rok naprzód">▶</button>
-        <input id="rok-etykieta" type="number" min="${pierwszy}" max="${ostatni}" title="Kliknij i wpisz rok, potem Enter">`;
+        <input id="rok-etykieta" type="number" min="${pierwszy}" max="${ostatni}" title="Kliknij i wpisz rok, potem Enter">
+        <div class="os-kwartaly" id="os-kwartaly" role="group" aria-label="Kwartał roku" hidden></div>`;
 
       const suwak = $('rok-suwak');
       const poleRoku = $('rok-etykieta');
@@ -2585,6 +2602,29 @@
         opoznienie = setTimeout(() => wczytajRok(r), 120);
       };
       przejdzDoRoku = ustawRok;
+
+      // Kwartały roku (I–IV): przyciski widać tylko w latach, których pliki obiektów są podzielone na kwartały
+      const przyciskiKwartalow = ['I–IV', ...RZYMSKIE_KWARTALY].map((nazwa, k) => el('button', {
+        type: 'button', className: k ? 'os-kwartal' : 'os-kwartal os-caly-rok', textContent: nazwa,
+        title: k ? `${nazwa} kwartał (${['styczeń–marzec', 'kwiecień–czerwiec', 'lipiec–wrzesień', 'październik–grudzień'][k - 1]})` : 'Cały rok bez podziału na kwartały',
+        onclick: () => ustawKwartal(k)
+      }));
+      $('os-kwartaly').append(...przyciskiKwartalow);
+      odswiezKwartaly = () => {
+        $('os-kwartaly').hidden = !kwartalnyRok();
+        przyciskiKwartalow.forEach((b, i) => {
+          b.classList.toggle('aktywny', i === biezacyKwartal);
+          b.setAttribute('aria-pressed', String(i === biezacyKwartal));
+        });
+      };
+      function ustawKwartal(k) {
+        if (k === biezacyKwartal) return;
+        biezacyKwartal = k;
+        odswiezKwartaly();
+        if (kwartalnyRok()) przerysujObiekty();
+      }
+      przejdzDoKwartalu = ustawKwartal;
+      odswiezKwartaly();
 
       suwak.addEventListener('input', () => ustawRok(+suwak.value));
       poleRoku.addEventListener('focus', () => poleRoku.select());
@@ -2835,7 +2875,7 @@
       let nadrzedneRozwiniete = false;     // kategorie nadrzędne są na start rozwinięte
       function odswiezPanel() {
         const przewin = lista.scrollTop;
-        $('po-rok').textContent = biezacyRok != null ? `${biezacyRok} r.` : '';
+        $('po-rok').textContent = biezacyRok != null ? `${biezacyRok} r.${kwartalnyRok() ? `, ${biezacyKwartal === 0 ? 'cały rok' : `${RZYMSKIE_KWARTALY[biezacyKwartal - 1]} kwartał`}` : ''}` : '';
         odswiezWyborPanstwa();
         odswiezRodzaje();
         // włączone zestawy decydują o mapie zamiast przełączników tego panelu
@@ -2883,7 +2923,7 @@
               ? `Brak obiektów pasujących do „${poleSzukania.value.trim()}” w tym roku${widokObiektow.panstwo ? ` (filtr państwa: ${widokObiektow.panstwo})` : ''}.`
               : widokObiektow.panstwo
               ? `Brak obiektów związanych z państwem „${widokObiektow.panstwo}” w tym roku. Wybierz „Wszystkie państwa”, aby zobaczyć pozostałe.`
-              : `Brak obiektów w tym roku. Nowy obiekt dodany w edytorze zostanie przypisany do roku ${biezacyRok}.`
+              : `Brak obiektów w ${kwartalnyRok() && biezacyKwartal > 0 ? 'tym kwartale' : 'tym roku'}. Nowy obiekt dodany w edytorze zostanie przypisany do roku ${biezacyRok}.`
           }));
         }
         lista.replaceChildren(...wezly);
@@ -3640,14 +3680,24 @@
     // (Starszy format z listą "obiekty" bezpośrednio w indeksie też działa.)
     const TYP_GOTOWEGO = { ruch: 'strzalka', deportacja: 'deportacja', obszar: 'teren' };
     // plik = ścieżka pliku z obiektami (do podpowiedzi „co poprawić w pliku” przy zmianie wyglądu znacznika)
-    function dodajGotowe(lista, plik = null) {
+    // kwartal = numer kwartału pliku (1–4) albo null; obiekt o tym samym id z pliku innego kwartału nie jest dublowany –
+    // dostaje tylko kolejny kwartał w "kwartaly" (pierwsza wczytana wersja obiektu jest tą pokazywaną)
+    const gotoweWgId = new Map();
+    function dodajGotowe(lista, plik = null, kwartal = null) {
       for (const o of lista) {
-        const wspolne = { id: `g-${o.id}`, staly: true, zrodlo: o, kat: o.kat, nazwa: o.nazwa, opis: o.opis, rok: o.rok, rokDo: o.rokDo, panstwa: o.panstwa ?? [] };
+        if (kwartal != null) {
+          const juz = gotoweWgId.get(o.id);
+          if (juz) { juz.kwartaly.add(kwartal); continue; }
+        }
+        const wspolne = {
+          kwartaly: kwartal != null ? new Set([kwartal]) : null, id: `g-${o.id}`, staly: true, zrodlo: o, kat: o.kat, nazwa: o.nazwa, opis: o.opis, rok: o.rok, rokDo: o.rokDo, panstwa: o.panstwa ?? [] };
         if (o.typ === 'znacznik') {
           // symbol (klucz z wspolne/symbole.js) i rozmiar – opcjonalny wygląd zamiast zwykłego kółka
-          gotoweZnaczniki.push({ ...wspolne, lat: o.lat, lng: o.lng, kolor: o.kolor || '#ffd740', symbol: o.symbol || null, rozmiar: o.rozmiar, plik });
+          const nowy = { ...wspolne, lat: o.lat, lng: o.lng, kolor: o.kolor || '#ffd740', symbol: o.symbol || null, rozmiar: o.rozmiar, plik };
+          gotoweZnaczniki.push(nowy);
+          if (kwartal != null) gotoweWgId.set(o.id, nowy);
         } else if (TYP_GOTOWEGO[o.typ]) {
-          gotoweKsztalty.push({
+          const nowy = {
             ...wspolne,
             plik,
             typ: TYP_GOTOWEGO[o.typ],
@@ -3666,7 +3716,9 @@
               krycie: o.krycie ?? 0.6, wzor: o.wzor || 'jednolity',
               grubosc: o.grubosc || 5, przerywana: Boolean(o.przerywana)
             }
-          });
+          };
+          gotoweKsztalty.push(nowy);
+          if (kwartal != null) gotoweWgId.set(o.id, nowy);
         }
       }
     }
@@ -3681,6 +3733,8 @@
       .then(indeks => {
         GOTOWE = indeks;
         indeks.kategorie ??= [];
+        for (const p of indeks.pliki ?? []) if (p.kwartal != null) for (let r = p.od; r <= p.do; r++) latyKwartalne.add(r);
+        odswiezKwartaly();
         dodajGotowe(indeks.obiekty ?? [], sciezkaDanych(cfg.obiekty));
         return indeks;
       })
@@ -3699,7 +3753,7 @@
         const adres = new URL(p.plik, adresIndeksu).href;
         if (!plikiGotowych.has(adres)) {
           plikiGotowych.set(adres, pobierzJson(adres)
-            .then(dane => dodajGotowe(dane.obiekty ?? [], sciezkaDanych(cfg.obiekty.replace(/[^/]*$/, '') + p.plik)))
+            .then(dane => dodajGotowe(dane.obiekty ?? [], sciezkaDanych(cfg.obiekty.replace(/[^/]*$/, '') + p.plik), p.kwartal ?? null))
             .catch(e => {
               plikiGotowych.delete(adres);       // przy następnej zmianie roku spróbujemy ponownie
               console.warn(`Nie wczytano obiektów ${p.plik}:`, e.message);

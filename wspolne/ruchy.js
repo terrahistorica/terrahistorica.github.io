@@ -27,7 +27,7 @@
   else window.MojaMapaRuchy = katalog;                                           // przeglądarka (silnik.js)
 })({
   // Kształty grotów dostępne w polu "grot" (rysunki są w wspolne/silnik.js → GROTY_RUCHOW)
-  groty: ['pelny', 'otwarty', 'podwojny', 'potrojny', 'pusty', 'poprzeczka', 'kolo', 'romb', 'krzyzyk'],
+  groty: ['pelny', 'otwarty', 'podwojny', 'potrojny', 'pusty', 'poprzeczka', 'kolo', 'romb', 'krzyzyk', 'pelny-otwarty', 'front'],
 
   rodzaje: {
     'natarcie': {
@@ -147,6 +147,20 @@
     'operacja-specjalna': {
       nazwa: 'Operacja specjalna / komandosi', opis: 'kropki i kreski z pustym grotem: rajd komandosów, operacja specjalna',
       kreska: [1, 1.6, 3, 1.6], grot: 'pusty'
+    },
+
+    // ---------- inwazje i wkroczenia ----------
+    'inwazja-pelnoskalowa': {
+      nazwa: 'Inwazja pełnoskalowa', opis: 'linia ciągła z masywnym grotem i poprzeczką frontu: pełnoskalowa inwazja na państwo, uderzenie całością sił na szerokim froncie',
+      kreska: null, grot: 'front'
+    },
+    'wkroczenie': {
+      nazwa: 'Wkroczenie bez walki', opis: 'linia ciągła z otwartym grotem: wkroczenie wojsk bez oporu i bez walk, zajęcie terenu za zgodą lub bez reakcji przeciwnika',
+      kreska: null, grot: 'otwarty'
+    },
+    'wielkie-natarcie': {
+      nazwa: 'Wielkie natarcie', opis: 'linia ciągła z pełnym grotem wzmocnionym drugą strzałką: natarcie większe niż zwykły atak – wielka ofensywa, uderzenie głównymi siłami',
+      kreska: null, grot: 'pelny-otwarty'
     }
   }
 });
