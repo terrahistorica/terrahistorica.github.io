@@ -6085,9 +6085,9 @@
    "id": "guderian-smolensk-1941",
    "kat": "barbarossa",
    "typ": "ruch",
-   "nazwa": "2 Grupa Pancerna Guderiana – z Brześcia na Smoleńsk",
-   "data": "22 czerwca – 16 lipca 1941",
-   "strona": "Niemcy",
+   "nazwa": "Ofensywa 2. Grupy Pancernej od Brześcia do Smoleńska i Jelni",
+   "data": "22 czerwca – 20 lipca 1941",
+   "strona": "III Rzesza, Grupa Armii „Środek”, 2. Grupa Pancerna",
    "pkt": [
     [
      52.08,
@@ -6098,7 +6098,7 @@
      25.32
     ],
     [
-     53.14,
+     53.14, 
      29.22
     ],
     [
@@ -6112,7 +6112,16 @@
    ],
    "kolor": "#ffd600",
    "grubosc": 5,
-   "opis": "2 Grupa Pancerna gen. Heinza Guderiana, najsilniejsza z niemieckich grup pancernych, uderzyła 22 czerwca przez Bug po obu stronach Brześcia. Twierdza brzeska broniła się dłużej, niż przewidywali Niemcy, ale czołgi obeszły ją i ruszyły w głąb kraju szosą przez Kobryń i Słonim. 28 czerwca dotarły w rejon Mińska, zamykając od południa kocioł białostocko-miński, a jednocześnie posuwały się na wschód przez Bobrujsk nad Berezynę. Na początku lipca Guderian sforsował Dniepr pod Starym Bychowem i Szkłowem, omijając bronione Mohylew i Orszę. 16 lipca jego 29 Dywizja Zmotoryzowana wdarła się do Smoleńska, a inne oddziały zajęły przyczółek pod Jelnią, ponad 300 km od Moskwy. Przez kolejne tygodnie wojska Guderiana broniły się na wysuniętych pozycjach przed radzieckimi kontratakami, ponosząc wysokie straty. Tempo marszu zrobiło wrażenie na niemieckim dowództwie, ale dywizje pancerne były już mocno wyczerpane. W sierpniu Hitler polecił Guderianowi skręcić na południe, na Ukrainę, zamiast nacierać na Moskwę.",
+   "opis": "22 czerwca 1941 r., wraz z rozpoczęciem operacji „Barbarossa”, 2. Grupa Pancerna generała pułkownika Heinza Guderiana przekroczyła Bug na północ i południe od Brześcia, rozpoczynając natarcie przeciwko radzieckiemu Frontowi Zachodniemu. Formacja stanowiła południowe ramię ofensywy Grupy Armii „Środek” i dysponowała największym potencjałem pancernym spośród czterech niemieckich grup pancernych uczestniczących w inwazji. Głównym zadaniem Guderiana było okrążenie wojsk radzieckich we współdziałaniu z 3. Grupą Pancerną generała pułkownika Hermanna Hotha, nacierającą od północy. Oddziały pancerne ominęły twierdzę brzeską, której zdobycie powierzono przede wszystkim 45. Dywizji Piechoty, prowadzącej walki z obrońcami do 29 czerwca. 24 czerwca XLVII Korpus Armijny (zmotoryzowany) dotarł do Słonimia, gdzie napotkał radzieckie oddziały próbujące powstrzymać niemieckie natarcie i wydostać się z zagrożonego okrążeniem obszaru. 27 czerwca 17. Dywizja Pancerna osiągnęła południowe obrzeża Mińska, a następnego dnia wojska niemieckie opanowały miasto, doprowadzając do zamknięcia głównych sił radzieckich w kotle białostocko-mińskim. Równocześnie XXIV Korpus Armijny (zmotoryzowany) nacierał przez Słuck i 28 czerwca opanował Bobrujsk nad Berezyną. Do 4 lipca jego oddziały dotarły nad Dniepr w rejonie Rohaczowa i Starego Bychowa, gdzie napotkały silny opór przeciwnika. W dniach 10–11 lipca korpusy Guderiana sforsowały Dniepr w rejonach Starego Bychowa, Szkłowa i Kopysia, omijając główne radzieckie ośrodki obrony w Mohylewie i Orszy. Kontynuowanie ofensywy bez oczekiwania na nadciągające dywizje piechoty pozwoliło utrzymać tempo natarcia, lecz naraziło skrzydła oraz linie zaopatrzeniowe grupy pancernej na radzieckie kontrataki. W dniach 15–16 lipca 29. Dywizja Piechoty Zmotoryzowanej wkroczyła do Smoleńska i opanowała znaczną część miasta po obu stronach Dniepru. 20 lipca 10. Dywizja Pancerna zajęła Jelnię nad Desną, tworząc wysunięty przyczółek na wschód od Smoleńska. W kolejnych tygodniach powtarzające się radzieckie kontrataki, straty bojowe, awarie pojazdów oraz niedobory amunicji i części zamiennych stopniowo ograniczały zdolności ofensywne niemieckich dywizji. Pomimo rozbicia i okrążenia znacznych sił Armii Czerwonej Wehrmacht nie zdołał zniszczyć radzieckiego potencjału obronnego na kierunku moskiewskim. 21 sierpnia Hitler zdecydował o nadaniu pierwszeństwa działaniom na południu, co doprowadziło do skierowania głównych sił Guderiana w kierunku Ukrainy i ich późniejszego udziału w okrążeniu wojsk radzieckich pod Kijowem.",
+   "rodzajDzialan": "Ofensywa",
+    "trasa": "Pułkowo → Krasnoje Sieło → Ropsza",
+  "szczegoly": {
+  "dowodztwo": "gen. Iwan Masłiennikow",
+  "sklad": "oty.Odwód: 255. Dywizja Piechoty.",
+  "stanOsobowy": 12,
+  "czolgi": "Panzerkampfwagen I, Panzerkampfwagen II, Panzerkampfwagen III w wersjach uzbrojonych w armaty kalibru 37 i 50 mm, Panzerkampfwagen IV oraz wozy dowodzenia Panzerbefehlswagen.",
+  "modeleCzolgow": "Panzerkampfwagen I, Panzerkampfwagen II, Panzerkampfwagen III w wersjach uzbrojonych w armaty kalibru 37 i 50 mm, Panzerkampfwagen IV oraz wozy dowodzenia Panzerbefehlswagen."
+},
    "panstwa": [
     "Niemcy",
     "ZSRR",

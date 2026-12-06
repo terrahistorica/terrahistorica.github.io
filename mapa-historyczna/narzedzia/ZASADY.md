@@ -1,0 +1,77 @@
+# Zasady budowy roku na mapie historycznej
+
+Plik dla człowieka i dla Claude'a. Zasady stałe – nie trzeba ich powtarzać w prompcie. Stan bieżącej pracy: [STAN.md](STAN.md).
+
+## Układ plików
+
+| Co | Gdzie |
+|---|---|
+| Indeks (kategorie, państwa, kształty, spis plików lat) | `dane/obiekty.json` |
+| Obiekty roku | `dane/obiekty/<rok>.json` |
+| Źródła do importu (tekstowe, zwarte) | `zrodla/<rok>/` |
+| PDF kalendarium | `zrodla/Kalendarium_<rok>.pdf` (poza gitem) |
+| Słownik miejsc (nazwa → współrzędne), rośnie z roku na rok | `zrodla/miejsca.json` |
+| Wpisy wyciągnięte z PDF (robocze) | `narzedzia/robocze/wpisy-<rok>.json` |
+| Kopie zapasowe przed każdą zmianą | `dane/_kopie/RRRR-MM-DD-przed-<nazwa>/` |
+
+## Przebieg roku (etapy; po każdym `sprawdz.js`)
+
+1. **PDF → wpisy**: `node mapa-historyczna/narzedzia/pdf-wpisy.js "<plik.pdf>" <rok>`
+2. **Indeks**: `zrodla/<rok>/kategorie.txt` (`id | nazwa | opis | nadrzedna`) i ewentualnie `panstwa.txt` (`Nazwa | kod;kod`) → `node …/indeks-roku.js <rok>`
+3. **Wpisy z dokumentu** (znaczniki oraz ruchy i deportacje z PDF): `zrodla/<rok>/znaczniki.txt` → `node …/import-znacznikow.js <rok>` (najpierw `--sucho`)
+4. **Własne obiekty** (ruchy, deportacje, własne znaczniki): `zrodla/<rok>/ruchy.txt` → `node …/import-ruchow.js <rok>`; typ linii `ruch` / `dep` / `zn` (dla `zn` w polu „strona” symbol koloru albo puste)
+5. **Warstwa terytorialna (obszary)**: `node …/kopiuj-obszary.js <rok-1> <rok>`, potem poprawki z `zrodla/<rok>/obszary.txt` (`usun <id>` / `edytuj <id> {json}` / `dodaj {json}`) i nowe kształty w `zrodla/<rok>/ksztalty.json`
+6. **Kontrola**: `node …/sprawdz.js <rok> --geometria` – musi dać „Bez błędów”; ostrzeżenia (UWAGA) przejrzeć. `--geometria` liczy obrysy obszarów jak silnik mapy (pusty obrys = błąd).
+
+Kategorie w plikach źródłowych podaje się bez roku (`front-wschodni` → `front-wschodni-<rok>`); jeśli wersji rocznej nie ma, używana jest kategoria wspólna (np. `psz`, `imp-gb`, `wolna-francja`).
+7. Obejrzeć rok w przeglądarce (`mapa-historyczna/index.html`).
+
+Wszystkie skrypty są powtarzalne (idempotentne) – ponowne uruchomienie zastępuje obiekty, nie dubluje.
+
+## Ruchy wojsk i deportacje w PDF
+
+Wpis w kalendarium może być ruchem albo deportacją: wystarczą trzy dodatkowe pola (każde od nowej linii, jak `Nazwa:`):
+
+```
+Nazwa: Operacja wiślańsko-odrzańska
+Data: 12 stycznia – 3 lutego 1945
+Typ: Ruch wojsk
+Strona: ZSRR
+Trasa: Warszawa > Poznań > Kostrzyn nad Odrą
+Opis: (dowolnie długi, trafia na mapę 1:1)
+```
+
+- `Typ:` – `Ruch wojsk` (też: Ofensywa, Operacja, Natarcie, Desant, Odwrót) albo `Deportacja` (też: Wysiedlenie, Wypędzenie, Przesiedlenie, Marsz śmierci, Ewakuacja, Wywózka). Bez pola `Typ` wpis jest zwykłym znacznikiem, a `Miasto/region` nie jest potrzebne przy ruchu.
+- `Strona:` – kto wykonuje ruch/deportację; musi być kluczem z `zasady.json` → `koloryStron` (np. ZSRR, Niemcy, USA, Wielka Brytania, Polska, Japonia). Kolor strzałki wynika ze strony.
+- `Trasa:` – miejsca po kolei, rozdzielone `>` albo `→`. Nazwy ze słownika `zrodla/miejsca.json` wystarczą; nowe miejsca Claude uzupełnia współrzędnymi w `znaczniki.txt` (3. pole, np. `Seelow@52.53,14.38`).
+- W `znaczniki.txt` taki wpis ma zwykłą linię `nr | kategoria | | państwa`; 3. pole puste = trasa z PDF, z `>` = własna trasa, 5. pole = inna strona albo `#kolor`. Kilka strzałek z jednego wpisu: `nr.dopisek`.
+- Ruch/deportacja z PDF dostaje `zrodloInformacji: "dokument-<rok>"` – opis bez limitu zdań, `import-ruchow.js --czysc` go nie usuwa.
+
+## Opisy
+
+- **Wpisy z dokumentu** (`zrodloInformacji: "dokument-<rok>"`, znaczniki, ruchy i deportacje): nazwa, data i opis **1:1 z PDF**. Nie przepisywać z własnej wiedzy. Wpis z kilkoma miejscami → kilka znaczników: `nr.Miejsce` w `znaczniki.txt` (nazwa „<Nazwa> – <Miejsce>”).
+- **Własne ruchy, deportacje i znaczniki** (bez `zrodloInformacji`): opis maks. **3 zdania** (limit w `zasady.json`; sprawdza `sprawdz.js`).
+- **Obszary**: każdy ma opis maks. 3 zdania. Po `kopiuj-obszary.js` przejrzeć opisy, które nadal wspominają stary rok (skrypt pokazuje ich liczbę; `--pokaz-przestarzale` wypisuje je).
+- Nie zostawiać pustych kategorii (`sprawdz.js` ostrzega).
+
+## Kolory
+
+- **Ruchy**: stały kolor strony we wszystkich latach – `zasady.json` → `koloryStron` (np. Niemcy #ffd600, ZSRR #ff1744, Wielka Brytania/Francja/Kanada… #00e5ff, USA #e040fb, Polska #ffffff, Japonia #ff6d00). Nowa strona = dopisać do `zasady.json`. Grubość: ruch 5, deportacja 4.
+- **Znaczniki**: kolor wynika z kategorii (wojsko #ff5252, dyplomacja #ffd740, zbrodnie #b0bec5, opór #69f0ae, morze #40c4ff, katastrofy #ffab40, nauka #ea80fc); w 5. polu `znaczniki.txt` można podać symbol (`opor`, `zbrodnie`, `dyplomacja`, `morze`…) albo `#rrggbb`.
+- **Legenda** (⚙ Ustawienia → Legenda) liczy się sama z danych: kolory ruchów i deportacji opisuje polem `strona`, kolonii i marionetek – `zaleznyOd`. Tylko opisy kolorów znaczników są w indeksie: `dane/obiekty.json` → `legenda.znaczniki` (`"#rrggbb": "opis"`); nowy kolor znacznika dopisz tam i w `zasady.json` (`sprawdz.js` ostrzega o kolorze bez opisu). Ta sama strona = ta sama nazwa w polu `strona` (inaczej legenda pokaże dwie pozycje).
+- **Wygląd znacznika** (symbol zamiast kółka, np. `"symbol": "bitwa"`, opcjonalnie `"rozmiar": 1.35`): dopisuje go ręcznie użytkownik – instrukcja i lista kluczy w `wspolne/SYMBOLE.md`. Skrypty go nie nadają, ale przy ponownym imporcie przenoszą `symbol` i `rozmiar` na nową wersję obiektu o tym samym id; `sprawdz.js` sprawdza klucz i rozmiar. Nie nadawać symboli istniejącym znacznikom z własnej inicjatywy.
+- **Rodzaj ruchu wojsk** (wzór linii i grot strzałki, np. `"rodzajRuchu": "odwrot"`): pole opcjonalne w obiektach `"typ": "ruch"`, ustawiane ręcznie przez użytkownika – klucze i instrukcja w `wspolne/ruchy.js` i `wspolne/RUCHY.md`. Skrypty go nie nadają, ale przy ponownym imporcie przenoszą go na nową wersję obiektu o tym samym id; `sprawdz.js` sprawdza klucz.
+
+## Obszary i granice (warstwa terytorialna)
+
+- Mapy bazowe `lata/<rok>.geojson` (kody Gleditsch-Warda) **ignorują okupacje** – okupacje, aneksje i marionetki trzeba wycinać obiektami `obszar` (`geo: {gw, przytnij, odejmij}`), liczonymi w przeglądarce Turfem.
+- Stan obszarów = **31 grudnia danego roku**; id i kategoria z końcówką `-<rok>`.
+- `rodzaj`: `aneksja` (całe państwo, fiolet), `okupacja` (niebieski #1e88e5), `czesc` (aneksja terytorialna, szary); `wladcaGw` = okupant/aneksjonista (silnik scala obszar z jego terytorium), `panstwoGw` = państwo, którego dotyczy. Marionetki (kropki) i kolonie (pasy) nie są scalane. Okupowane Chiny (Mandżukuo, Mengjiang, reżim Wanga) = `okupacja` (wladcaGw 740, panstwoGw 710).
+- **Pułapka 1945**: mapa bazowa dzieli Niemcy (255) na 260/265 – obiekty z `gw: 255` muszą wskazywać nowe kody (sprawdz.js zgłosi to jako błąd).
+- Kształty pomocnicze (np. linie frontu) trzymane są w `dane/obiekty.json` → `ksztalty`; nowe przez `zrodla/<rok>/ksztalty.json` (nazwa → punkty [szer, dł]) i `indeks-roku.js`.
+
+## Zasady pracy (oszczędność)
+
+- Skrypty robią wszystko, co powtarzalne. Claude'owi zostaje tylko to, czego skrypt nie zna: współrzędne nowych miejsc, decyzje o zmianach terytorialnych, własne opisy.
+- Tekst z PDF nie przechodzi przez rozmowę – czyta go `pdf-wpisy.js`.
+- Nie rozszerzać istniejących obiektów na kolejne lata z własnej inicjatywy – tylko na polecenie.

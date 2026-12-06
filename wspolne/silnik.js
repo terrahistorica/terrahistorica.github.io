@@ -100,19 +100,117 @@
     obiekty: null,                 // indeks gotowych obiektów: kategorie, kształty pomocnicze i pliki z obiektami
                                    // (każdy plik z zakresem lat; wczytywany dopiero dla roku, który go potrzebuje)
     zestawy: false,                // true = panel „Zestawy” pod przyciskiem Edytor (ręcznie składane zestawy obiektów)
+    ustawienia: false,             // true = przycisk „⚙ Ustawienia” w miejscu linku „← wszystkie mapy” (link jest w oknie
+                                   // ustawień): legenda mapy oraz skróty klawiszowe z możliwością zmiany klawiszy
     obiektyOdZoomu: null           // np. 5 = znaczniki, ruchy wojsk i deportacje widać dopiero od tego przybliżenia
                                    // (są stale narysowane, przy oddaleniu tylko niewidoczne); null = widać zawsze
   };
   const ADRES_GRANIC = 'https://raw.githubusercontent.com/johan/world.geo.json/master/countries.geo.json';
   const SVG_NS = 'http://www.w3.org/2000/svg';
 
+  // ===== Symbole znaczników =====
+  // Katalog symboli jest w pliku wspolne/symbole.js (obok silnika) – wczytywany sam, strony map nie muszą
+  // go dołączać. Znacznik z polem "symbol" (klucz z katalogu) jest rysowany symbolem zamiast kółka.
+  // Instrukcja: wspolne/SYMBOLE.md.
+  const ADRES_SILNIKA = document.currentScript?.src;
+  // Dołącza plik z katalogiem leżący obok silnika (globalna = nazwa zmiennej, którą plik ustawia)
+  const wczytajKatalog = (plik, globalna) => new Promise(gotowe => {
+    if (window[globalna] || !ADRES_SILNIKA) { gotowe(); return; }
+    const s = document.createElement('script');
+    s.src = new URL(plik, ADRES_SILNIKA).href;
+    s.onload = s.onerror = () => gotowe();
+    document.head.append(s);
+  });
+  const wczytanieSymboli = wczytajKatalog('symbole.js', 'MojaMapaSymbole');
+  // Rodzaje ruchów wojsk (wspolne/ruchy.js, instrukcja: wspolne/RUCHY.md): wzór linii i kształt grotu strzałki
+  const wczytanieRuchow = wczytajKatalog('ruchy.js', 'MojaMapaRuchy');
+  const katalogRuchow = () => window.MojaMapaRuchy?.rodzaje ?? {};
+  const rodzajRuchuZnany = k => typeof k === 'string' && k !== '' && Object.hasOwn(katalogRuchow(), k);
+  // Groty strzałek w układzie 22 × 22, skierowane w prawo; środek (11, 11) leży na końcu trasy
+  const GROTY_RUCHOW = {
+    pelny: k => `<polygon points="1,2 21,11 1,20 6,11" fill="${k}"/>`,
+    otwarty: k => `<polyline points="4,3 19,11 4,19" fill="none" stroke="${k}" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>`,
+    podwojny: k => `<polyline points="1.5,3 10.5,11 1.5,19" fill="none" stroke="${k}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>` +
+      `<polyline points="10,3 19.5,11 10,19" fill="none" stroke="${k}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`,
+    potrojny: k => ['1,4 6,11 1,18', '7,3.5 12.5,11 7,18.5', '13,3 20,11 13,19']
+      .map(p => `<polyline points="${p}" fill="none" stroke="${k}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>`).join(''),
+    pusty: k => `<polygon points="3,3.5 19.5,11 3,18.5 7.5,11" fill="none" stroke="${k}" stroke-width="2.4" stroke-linejoin="round"/>`,
+    krzyzyk: k => `<path d="M5 5 L17 17 M17 5 L5 17" fill="none" stroke="${k}" stroke-width="4" stroke-linecap="round"/>`,
+    poprzeczka: k => `<line x1="11" y1="1.5" x2="11" y2="20.5" stroke="${k}" stroke-width="4.4" stroke-linecap="round"/>`,
+    kolo: k => `<circle cx="11" cy="11" r="6.4" fill="${k}"/>`,
+    romb: k => `<polygon points="1.5,11 11,3 20.5,11 11,19" fill="${k}"/>`
+  };
+  const grotRuchu = (rodzaj, kolor) => (GROTY_RUCHOW[katalogRuchow()[rodzaj]?.grot] ?? GROTY_RUCHOW.pelny)(kolor);
+  // Wzór linii rodzaju ruchu dla danej grubości (null = ciągła). Końce linii są zaokrąglone, więc kreska ma
+  // „długość − grubość”, a przerwa „przerwa + grubość” – dzięki temu widoczne kreski i przerwy mają zadane proporcje.
+  function kreskaRodzaju(rodzaj, grubosc) {
+    const wzor = katalogRuchow()[rodzaj]?.kreska;
+    if (!Array.isArray(wzor) || wzor.length < 2) return null;
+    return wzor.map((v, i) => (i % 2 === 0 ? Math.max(0.1, (v - 1) * grubosc) : (v + 1) * grubosc)).map(v => +v.toFixed(1)).join(' ');
+  }
+  // Miniatura rodzaju ruchu (linia ze wzorem i grotem) w kolorze currentColor – do siatki wyboru rodzaju.
+  // rodzaj '' = zwykła strzałka.
+  function svgRodzajuRuchu(rodzaj, szer = 56, wys = 22, grubosc = 2.6) {
+    const r = Math.min(wys - 2, Math.round(10 + grubosc * 2)), y = wys / 2;
+    const kreska = (rodzaj && kreskaRodzaju(rodzaj, grubosc)) || '';
+    return `<svg class="rz" width="${szer}" height="${wys}" viewBox="0 0 ${szer} ${wys}" aria-hidden="true">` +
+      `<line x1="3" y1="${y}" x2="${szer - r / 2 - 2}" y2="${y}" stroke="currentColor" stroke-width="${grubosc}" stroke-linecap="round"${kreska ? ` stroke-dasharray="${kreska}"` : ''}/>` +
+      `<svg x="${szer - r - 2}" y="${y - r / 2}" width="${r}" height="${r}" viewBox="0 0 22 22">${grotRuchu(rodzaj, 'currentColor')}</svg></svg>`;
+  }
+  // Siatka wyboru rodzaju ruchu: pierwszy przycisk = zwykła strzałka. Przyciski mają data-rodzaj-ruchu (pusty = zwykła strzałka);
+  // kolor miniatur dziedziczą z elementu nadrzędnego (CSS color).
+  function siatkaRuchow(wybrany) {
+    const przycisk = (klucz, nazwa, opis) => `<button type="button" class="rz-przycisk${(klucz || '') === (wybrany || '') ? ' aktywny' : ''}" data-rodzaj-ruchu="${esc(klucz)}"` +
+      ` title="${esc(nazwa)}${opis ? ` – ${esc(opis)}` : ''}${klucz ? ` (w pliku: &quot;rodzajRuchu&quot;: &quot;${esc(klucz)}&quot;)` : ''}">${svgRodzajuRuchu(klucz)}</button>`;
+    const rodzaje = Object.entries(katalogRuchow());
+    return `<div class="rz-siatka">${przycisk('', 'Zwykła strzałka', 'linia ciągła z pełnym grotem, bez rodzaju')}` +
+      `${rodzaje.map(([k, r]) => przycisk(k, r.nazwa ?? k, r.opis)).join('')}</div>`;
+  }
+  const katalogSymboli = () => window.MojaMapaSymbole?.symbole ?? {};
+  const symbolZnany = k => typeof k === 'string' && k !== '' && Object.hasOwn(katalogSymboli(), k);
+  const rozmiarSymbolu = () => window.MojaMapaSymbole?.rozmiar ?? 24;
+  // Wielkości do wyboru w edytorze (pole "rozmiar" znacznika = mnożnik wielkości)
+  const ROZMIARY_ZNACZNIKOW = [[0.75, 'Mały'], [1, 'Zwykły'], [1.35, 'Duży'], [1.75, 'Bardzo duży']];
+  // SVG symbolu: pod spodem ciemny obrys (ten sam rysunek, grubiej), na wierzchu rysunek w kolorze znacznika.
+  // kolor = null: kolor dziedziczony z otoczenia (CSS color), np. w siatce wyboru symboli.
+  function svgSymbolu(klucz, kolor, px) {
+    const rysunek = katalogSymboli()[klucz]?.rysunek ?? '';
+    return `<svg class="sz" viewBox="0 0 24 24" width="${px}" height="${px}"${kolor ? ` style="color:${esc(kolor)}"` : ''} aria-hidden="true">` +
+      `<g class="sz-obrys">${rysunek}</g><g class="sz-rys">${rysunek}</g></svg>`;
+  }
+  // Siatka wyboru symbolu (kółko + symbole z katalogu w grupach); wybrany = klucz albo null (kółko).
+  // Przyciski mają data-symbol (pusty = kółko); kolor symboli dziedziczą z elementu nadrzędnego.
+  function siatkaSymboli(wybrany, px = 22) {
+    const K = window.MojaMapaSymbole;
+    const przycisk = (klucz, nazwa, opis, ikona) => `<button type="button" class="sz-przycisk${(klucz || null) === (wybrany || null) ? ' aktywny' : ''}"` +
+      ` data-symbol="${esc(klucz)}" title="${esc(nazwa)}${opis ? ` – ${esc(opis)}` : ''}${klucz ? ` (w pliku: &quot;symbol&quot;: &quot;${esc(klucz)}&quot;)` : ''}">${ikona}</button>`;
+    const kolko = `<svg class="sz" viewBox="0 0 24 24" width="${px}" height="${px}" aria-hidden="true"><circle cx="12" cy="12" r="6.5" fill="currentColor" stroke="#0c0f1f" stroke-width="2"/></svg>`;
+    let html = `<div class="sz-siatka">${przycisk('', 'Kółko', 'domyślny wygląd znacznika', kolko)}</div>`;
+    if (!K?.symbole) return html + '<p class="podpowiedz-mala">Nie wczytano katalogu symboli (wspolne/symbole.js).</p>';
+    const grupy = (K.grupy ?? []).map(g => ({ ...g, symbole: [] }));
+    const grupaInne = () => grupy.find(g => g.id === 'inne') ?? grupy[grupy.push({ id: 'inne', nazwa: 'Inne', symbole: [] }) - 1];
+    for (const [k, d] of Object.entries(K.symbole)) (grupy.find(g => g.id === d.grupa) ?? grupaInne()).symbole.push([k, d]);
+    return html + grupy.filter(g => g.symbole.length).map(g => `<div class="sz-grupa">${esc(g.nazwa)}</div>` +
+      `<div class="sz-siatka">${g.symbole.map(([k, d]) => przycisk(k, d.nazwa ?? k, d.opis, svgSymbolu(k, null, px))).join('')}</div>`).join('');
+  }
+  // Dowolny kolor CSS (np. „hsl(…)” własnych znaczników) jako #rrggbb – do pola wyboru koloru
+  function kolorNaHex(kolor) {
+    const c = document.createElement('canvas').getContext('2d');
+    c.fillStyle = '#888888';
+    c.fillStyle = String(kolor ?? '');
+    return /^#[0-9a-f]{6}$/i.test(c.fillStyle) ? c.fillStyle : '#888888';
+  }
+
   // ===== Interfejs (tytuł, edytor, warstwy) =====
   function wstrzyknijInterfejs(cfg) {
     const ma = nazwa => cfg.zakladki.includes(nazwa);
 
-    const link = gdy(cfg.menu, `<a class="wstecz" href="${esc(cfg.menu)}">← wszystkie mapy</a>`);
+    // z ustawieniami link „← wszystkie mapy” przenosi się do okna ustawień, a jego miejsce zajmuje przycisk
+    const link = cfg.ustawienia
+      ? '<button type="button" class="wstecz" id="ustawienia-przycisk" title="Legenda mapy, skróty klawiszowe i link do wszystkich map">⚙ Ustawienia</button>'
+      : gdy(cfg.menu, `<a class="wstecz" href="${esc(cfg.menu)}">← wszystkie mapy</a>`);
     const naglowek = cfg.naglowek === 'link'
-      ? gdy(cfg.menu, `<div class="tytul tylko-link">${link}</div>`)
+      ? gdy(cfg.menu || cfg.ustawienia, `<div class="tytul tylko-link">${link}</div>`)
       : `<div class="tytul"><h1>${esc(cfg.tytul)}</h1>${gdy(cfg.podtytul, `<p>${esc(cfg.podtytul)}</p>`)}${link}</div>`;
 
     const ZAKLADKI = [
@@ -129,7 +227,7 @@
       konflikt: [['strzalka', 'Dodaj ruch wojsk'], ['deportacja', 'Dodaj deportację'], wielokat,
                  ['zajecie', 'Aneksja / okupacja'], ['edycja', 'Edytuj obiekt'], ['gumka', 'Usuń obiekt']],
       szlaki: [['szlak', 'Dodaj szlak'], ['edycja', 'Edytuj szlak'], ['gumka', 'Usuń szlak']],
-      punkty: [['punkt', 'Dodaj znacznik']]
+      punkty: [['punkt', 'Dodaj znacznik'], ['edycja-znacznika', 'Edytuj znacznik']]
     };
     const DODATKI = {
       szlaki: `<button class="btn" id="szlak-nazwa">Właściwości szlaku</button>
@@ -168,6 +266,16 @@
           <span class="etykieta">Nasycenie</span>
           <input type="range" id="nasycenie" min="0" max="100" value="100">
 
+          ${gdy(ma('punkty'), `
+          <div class="tylko-punkty">
+            <span class="etykieta">Symbol nowego znacznika</span>
+            <div class="sz-wybor" id="symbol-nowego"></div>
+            <span class="etykieta">Wielkość nowego znacznika</span>
+            <select id="rozmiar-nowego">
+              ${ROZMIARY_ZNACZNIKOW.map(([r, nazwa]) => `<option value="${r}"${r === 1 ? ' selected' : ''}>${nazwa}</option>`).join('')}
+            </select>
+          </div>`)}
+
           <div class="tylko-malowanie">
             <span class="etykieta">Krycie wypełnienia</span>
             <input type="range" id="krycie" min="10" max="100" value="75">
@@ -192,6 +300,13 @@
             <input type="range" id="grubosc" min="1" max="10" value="4">
             <label class="etykieta"><input type="checkbox" id="przerywana"> Linia przerywana</label>
           </div>
+
+          ${gdy(ma('konflikt'), `
+          <div class="tylko-ruch">
+            <span class="etykieta">Rodzaj nowego ruchu wojsk</span>
+            <div class="rz-wybor" id="ruch-siatka"></div>
+            <p class="podpowiedz-mala" id="ruch-rodzaj-opis"></p>
+          </div>`)}
 
           ${gdy(ma('konflikt'), `
           <div class="tylko-zajecie">
@@ -265,6 +380,7 @@
     let rys = null;                  // rysowanie punkt po punkcie w toku
     let zaznaczanie = null;          // zaznaczanie prostokątem / odręczne w toku
     let edytorOtwarty = false;
+    let rodzajNowego = '';           // rodzaj nowych ruchów wojsk (klucz z wspolne/ruchy.js; pusty = zwykła strzałka)
     let stylZapamietany = false;
     let biezacyRok = null;
     let rokDanychKrajow = null;      // rok, którego granice są obecnie w daneKraje
@@ -276,14 +392,18 @@
     let odswiezPanelObiektow = null; // panel po prawej wpisuje tu swoją funkcję
     let odswiezPanelZestawow = null; // panel zestawów (pod przyciskiem Edytor) wpisuje tu swoją funkcję
     let przejdzDoRoku = null;        // oś czasu wpisuje tu funkcję zmiany roku
+    let opisSkrotu = () => '';       // skróty klawiszowe wpisują tu funkcję: id komendy -> nazwa klawisza (do podpowiedzi)
+    let otworzLegende = null;        // okno ustawień wpisuje tu funkcję otwierającą je na zakładce „Legenda”
     let obiektWOknie = null;
+    let zakladkaOkna = 'opis', idZakladkiOkna = null;   // aktywna karta okna ruchu wojsk: 'opis' albo 'szczegoly'
     let zestawyZPliku = null;        // gotowe zestawy z indeksu obiektów (przeliczone do formatu stanu)
     let filtrZestawow;               // undefined = do przeliczenia, null = żaden zestaw nie jest włączony, Set = id obiektów
 
     const zapisany = pamiec.czytaj(KLUCZ, null) ?? {};
     let stan = {
       kraje: zapisany.kraje ?? {}, ksztalty: zapisany.ksztalty ?? [], punkty: zapisany.punkty ?? [],
-      zestawy: zapisany.zestawy ?? []       // własne zestawy obiektów: { id, nazwa, opis, obiekty: [{ id, nazwa, rok, rokDo }] }
+      zestawy: zapisany.zestawy ?? [],      // własne zestawy obiektów: { id, nazwa, opis, obiekty: [{ id, nazwa, rok, rokDo }] }
+      wyglad: zapisany.wyglad ?? {}         // wygląd gotowych znaczników zmieniony w tej przeglądarce: id -> { symbol, kolor, rozmiar }
     };
 
     function zapisz() {
@@ -652,7 +772,44 @@
     const typObiektu = s => TYP_KSZTALTU[s.typ] ?? 'znacznik';
     const nazwaObiektu = s => s.nazwa || `${TYPY_OBIEKTOW[typObiektu(s)].jeden} bez nazwy`;
     const katObiektu = s => (s.staly ? s.kat : 'moje');
-    const kolorObiektu = s => s.kolor || s.styl?.kolor || '#888';
+    const kolorObiektu = s => (s.lat != null ? wygladZnacznika(s).kolor : null) || (s.typ === 'strzalka' ? wygladRuchu(s).kolor : null) || s.kolor || s.styl?.kolor || '#888';
+
+    // Wygląd ruchu wojsk: rodzaj (klucz z wspolne/ruchy.js; '' = zwykła strzałka), kolor i grubość. Gotowy ruch z pliku
+    // może mieć je zmienione w tej przeglądarce (stan.wyglad[id]) – zmiana ma pierwszeństwo przed plikiem.
+    function wygladRuchu(s) {
+      const zm = s.staly ? stan.wyglad?.[s.id] : null;
+      const rodzaj = zm && 'rodzajRuchu' in zm ? zm.rodzajRuchu : s.rodzajRuchu;
+      return {
+        rodzaj: rodzajRuchuZnany(rodzaj) ? rodzaj : '',
+        kolor: zm?.kolor || s.styl?.kolor || '#888888',
+        grubosc: Number(zm?.grubosc) || s.styl?.grubosc || 4
+      };
+    }
+
+    // Wygląd znacznika: symbol (klucz z wspolne/symbole.js; null = kółko), kolor i rozmiar (mnożnik wielkości).
+    // Gotowy znacznik z pliku może mieć wygląd zmieniony w tej przeglądarce (stan.wyglad[id]) – zmiana ma
+    // pierwszeństwo przed polami z pliku; "symbol": "" w zmianie = kółko mimo symbolu w pliku.
+    const ostrzezoneSymbole = new Set();
+    function wygladZnacznika(p) {
+      const zm = p.staly ? stan.wyglad?.[p.id] : null;
+      const symbol = zm && 'symbol' in zm ? zm.symbol : p.symbol;
+      if (symbol && !symbolZnany(symbol) && window.MojaMapaSymbole && !ostrzezoneSymbole.has(symbol)) {
+        ostrzezoneSymbole.add(symbol);
+        console.warn(`Nieznany symbol znacznika „${symbol}” (np. w „${p.nazwa}”) – rysuję kółko. Klucze symboli: wspolne/symbole.js.`);
+      }
+      const rozmiar = Number(zm?.rozmiar ?? p.rozmiar ?? 1);
+      return {
+        symbol: symbolZnany(symbol) ? symbol : null,
+        kolor: zm?.kolor || p.kolor || '#ffd740',
+        rozmiar: rozmiar > 0 ? Math.min(4, Math.max(0.5, rozmiar)) : 1
+      };
+    }
+    // Mały symbol znacznika do list i nagłówka okna (null = obiekt bez symbolu – zwykły kwadracik koloru)
+    function ikonaObiektu(s, px = 14) {
+      if (s.lat == null) return null;
+      const w = wygladZnacznika(s);
+      return w.symbol ? svgSymbolu(w.symbol, w.kolor, px) : null;
+    }
 
     // Widok panelu (zapamiętywany w przeglądarce): wyłączone kategorie nadrzędne (nad), kategorie (kat),
     // podkategorie (pod) i gotowe obiekty (obj) oraz wybrane państwo (panstwo = pokaż tylko obiekty z nim związane)
@@ -1206,10 +1363,10 @@
     }
 
     function klikKsztaltu(s, e, dx) {
-      // Gotowe obiekty z pliku można tylko oglądać (nie da się ich edytować ani usuwać gumką)
+      // Gotowe obiekty z pliku można oglądać; edytuje się je na własnej kopii (oryginał zostaje ukryty), usunięcie
+      // kopii przywraca oryginał. Dotyczy obszarów (aneksje, okupacje, państwa satelickie, kolonie…), ruchów wojsk i deportacji.
       if (s.staly) {
-        // Wyjątek: gotową aneksję / okupację można edytować jako własną kopię (oryginał zostaje ukryty)
-        if (narzedzie === 'edycja' && s.zajecie) { L.DomEvent.stopPropagation(e); edytujKopieZajecia(s, dx); return; }
+        if (narzedzie === 'edycja' && mozeBycKopiowany(s)) { L.DomEvent.stopPropagation(e); edytujKopieGotowego(s, dx); return; }
         if ([null, 'edycja', 'gumka'].includes(narzedzie)) { L.DomEvent.stopPropagation(e); otworzOkno(s); }
         return;
       }
@@ -1224,7 +1381,9 @@
       if (!widoczny(s) || (s.auto && !s.wiele?.length)) return;
 
       const warstwy = [];
-      const st = s.styl;
+      // ruch wojsk: rodzaj, kolor i grubość mogą być zmienione w tej przeglądarce także w gotowym ruchu z pliku
+      const wr = s.typ === 'strzalka' ? wygladRuchu(s) : null;
+      const st = wr ? { ...s.styl, kolor: wr.kolor, grubosc: wr.grubosc } : s.styl;
       const kolor = kolorZNasyceniem(st.kolor, st.nasycenie);
       const zazn = wybrany?.id === s.id;
       const dymek = esc(nazwaObiektu(s));
@@ -1255,7 +1414,10 @@
         // która powiększa pole najechania i kliknięcia. Deportacja to łańcuch kropek z otwartym grotem.
         const pts = przesun(s.pkt, dx);
         const klasa = s.typ === 'szlak' ? 'szlak-linia' : '';
-        const kreska = deportacja ? `0.1 ${st.grubosc * 2 + 4}` : st.przerywana ? '10 8' : null;
+        // Rodzaj ruchu wojsk (wspolne/ruchy.js) decyduje o wzorze linii i grocie; bez rodzaju – zwykła strzałka
+        const rodzajRuchu = wr?.rodzaj || null;
+        const kreska = deportacja ? `0.1 ${st.grubosc * 2 + 4}`
+          : (rodzajRuchu && kreskaRodzaju(rodzajRuchu, st.grubosc)) || (st.przerywana ? '10 8' : null);
         if (deportacja) {
           warstwy.push(L.polyline(pts, {
             ...wspolne, interactive: false, color: kolor, weight: Math.max(1.5, st.grubosc / 3), opacity: 0.55, lineJoin: 'round'
@@ -1280,7 +1442,7 @@
           const r = Math.round(12 + st.grubosc * 3);
           const grot = deportacja
             ? `<polyline points="4,3 19,11 4,19" fill="none" stroke="${kolor}" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>`
-            : `<polygon points="1,2 21,11 1,20 6,11" fill="${kolor}"/>`;
+            : grotRuchu(rodzajRuchu, kolor);
           const glowa = L.marker(b, {
             interactive: false,
             icon: L.divIcon({
@@ -1308,8 +1470,8 @@
       oczyscZestawy();
       if (wybrany?.id === id) wybierz(null);
       zapisz();
-      // usunięta aneksja / okupacja: podkład od nowa, a zastąpiony gotowy obszar wraca na mapę
-      if (s.zajecie) przerysujObiekty();
+      // usunięta aneksja / okupacja albo kopia gotowego obiektu: podkład od nowa, a zastąpiony gotowy obiekt wraca na mapę
+      if (s.zajecie || s.zastepuje) przerysujObiekty();
     }
 
     function wybierz(id, dx = 0) {
@@ -1336,6 +1498,7 @@
       if (s?.zajecie) wczytajZajecieDoUI(s.zajecie);
       pokazUchwyty();
       odswiezPrzyciskUsun();
+      odswiezSiatkeRuchow();
     }
     function odswiezPrzyciskUsun() {
       $('usun-zaznaczony').hidden = !(wybrany || (wybranyKraj && stan.kraje[wybranyKraj]));
@@ -1441,6 +1604,7 @@
       if (rys.pkt.length < min) { alert(`Za mało wierzchołków (minimum: ${min}).`); return; }
       zapamietaj();
       const s = { id: noweId(), typ: rys.typ, pkt: rys.pkt, styl: biezacyStyl(), ...znacznikRoku() };
+      if (s.typ === 'strzalka' && rodzajRuchuZnany(rodzajNowego)) s.rodzajRuchu = rodzajNowego;
       if (s.typ === 'szlak') {
         s.nazwa = prompt('Nazwa szlaku:')?.trim() || 'Nowy szlak';
         s.opis = prompt('Opis (może być pusty):') ?? '';
@@ -1699,19 +1863,29 @@
       $('zajecie-wladca').addEventListener('change', zmianaZajecia);
     }
 
-    // Gotowa aneksja / okupacja: edycja na własnej kopii, która zastępuje oryginał na mapie
-    // (usunięcie kopii przywraca oryginał)
-    function edytujKopieZajecia(s, dx) {
-      if (!s.wiele?.length) return;
+    // Gotowy obszar (aneksja, okupacja, państwo satelickie, kolonia…), ruch wojsk albo deportacja:
+    // edycja na własnej kopii, która zastępuje oryginał na mapie (usunięcie kopii przywraca oryginał)
+    const mozeBycKopiowany = s => s.staly && !zastapiony(s)
+      && (s.typ === 'teren' ? Boolean(s.wiele?.length || s.pkt?.length >= 3) : s.pkt?.length >= 2);
+    // Pola opisowe z pliku, które kopia przenosi ze sobą (okno obiektu pokazuje je tak samo jak w oryginale)
+    const POLA_OPISOWE_KOPII = ['data', 'strona', 'zaleznyOd', 'status', 'liczba', 'rodzajDzialan', 'trasa', 'celStrategiczny', 'rezultat', 'szczegoly', 'zrodloInformacji'];
+
+    function edytujKopieGotowego(s, dx) {
       if (!confirm(`„${nazwaObiektu(s)}” to gotowy obiekt mapy. Utworzyć jego kopię do edycji? Kopia zastąpi go na mapie, a jej usunięcie przywróci oryginał.`)) return;
       zapamietaj();
+      const zrodlo = s.zrodlo ?? {};
       const kopia = {
-        id: noweId(), typ: 'teren', auto: true, wiele: JSON.parse(JSON.stringify(s.wiele)),
-        nazwa: s.nazwa, opis: s.zrodlo?.opis ?? s.opis ?? '', styl: { ...s.styl }, zajecie: { ...s.zajecie },
+        id: noweId(), typ: s.typ, styl: { ...s.styl }, nazwa: s.nazwa, opis: zrodlo.opis ?? s.opis ?? '',
         zastepuje: s.id, rok: s.rok, rokDo: s.rokDo
       };
+      if (s.typ === 'teren' && s.wiele?.length) { kopia.auto = true; kopia.wiele = JSON.parse(JSON.stringify(s.wiele)); }
+      else kopia.pkt = JSON.parse(JSON.stringify(s.pkt));
+      if (s.zajecie) kopia.zajecie = { ...s.zajecie };
       if (s.kontur) kopia.kontur = s.kontur;
       if (s.srodekFlagi) kopia.srodekFlagi = s.srodekFlagi;
+      if (s.typ === 'strzalka' && zrodlo.rodzajRuchu) kopia.rodzajRuchu = zrodlo.rodzajRuchu;
+      for (const p of POLA_OPISOWE_KOPII) if (zrodlo[p] != null) kopia[p] = JSON.parse(JSON.stringify(zrodlo[p]));
+      if (s.panstwa?.length) kopia.panstwa = [...s.panstwa];
       stan.ksztalty.push(kopia);
       zapisz();
       przerysujObiekty();                  // oryginał znika z mapy, podkład się odświeża
@@ -1719,16 +1893,30 @@
     }
 
     // ---------- Znaczniki ----------
-    // Znacznik z powiększonym polem klikalności: widoczne kółko + większe, przezroczyste kółko nad nim
-    function dodajZnacznik(grupa, latlng, wyglad, { dymek, klik, popup } = {}) {
-      const promien = wyglad.radius ?? 7;
-      const kolko = L.circleMarker(latlng, { pane: 'punkty', ...wyglad, radius: promien, interactive: false });
-      const pole = L.circleMarker(latlng, { pane: 'punkty', radius: 15, stroke: false, fillColor: '#000', fillOpacity: 0 });
-      if (dymek) pole.bindTooltip(dymek, { direction: 'top', offset: [0, -10], className: 'dymek-obiektu' });
+    // Znacznik z powiększonym polem klikalności: widoczne kółko (albo symbol) + większe, przezroczyste kółko nad nim.
+    // symbol = klucz z wspolne/symbole.js (rysowany w kolorze wyglad.fillColor), rozmiar = mnożnik wielkości.
+    function dodajZnacznik(grupa, latlng, wyglad, { dymek, klik, popup, symbol = null, rozmiar = 1 } = {}) {
+      let kolko, powieksz, polowa;
+      if (symbol) {
+        const px = Math.round(rozmiarSymbolu() * rozmiar);
+        polowa = px / 2;
+        kolko = L.marker(latlng, {
+          pane: 'punkty', interactive: false, keyboard: false,
+          icon: L.divIcon({ className: 'symbol-znacznika', iconSize: [px, px], html: svgSymbolu(symbol, wyglad.fillColor, px) })
+        });
+        powieksz = tak => kolko.getElement()?.classList.toggle('najechany', tak);
+      } else {
+        const promien = (wyglad.radius ?? 7) * rozmiar;
+        polowa = promien;
+        kolko = L.circleMarker(latlng, { pane: 'punkty', ...wyglad, radius: promien, interactive: false });
+        powieksz = tak => kolko.setRadius(promien + (tak ? 2 : 0));
+      }
+      const pole = L.circleMarker(latlng, { pane: 'punkty', radius: Math.max(15, polowa + 4), stroke: false, fillColor: '#000', fillOpacity: 0 });
+      if (dymek) pole.bindTooltip(dymek, { direction: 'top', offset: [0, -Math.max(10, polowa + 2)], className: 'dymek-obiektu' });
       if (popup) pole.bindPopup(popup);
       if (klik) pole.on('click', klik);
-      pole.on('mouseover', () => kolko.setRadius(promien + 2));
-      pole.on('mouseout', () => kolko.setRadius(promien));
+      pole.on('mouseover', () => powieksz(true));
+      pole.on('mouseout', () => powieksz(false));
       grupa.addLayer(kolko).addLayer(pole);
       return { kolko, pole };
     }
@@ -1799,13 +1987,16 @@
       rozsuwane = [];
       for (const p of [...stan.punkty, ...gotoweZnaczniki]) {
         if (!widoczny(p)) continue;
-        const wyglad = { color: p.staly ? '#0c0f1f' : '#dfe3ff', weight: p.staly ? 2 : 1.5, fillColor: p.kolor, fillOpacity: 0.95 };
+        const w = wygladZnacznika(p);
+        const wyglad = { color: p.staly ? '#0c0f1f' : '#dfe3ff', weight: p.staly ? 2 : 1.5, fillColor: w.kolor, fillOpacity: 0.95 };
         const kopie = KOPIE.map(dx => ({
           dx,
           ...dodajZnacznik(grupaPunktow, [p.lat, p.lng + dx], wyglad, {
             dymek: esc(nazwaObiektu(p)),
+            symbol: w.symbol,
+            rozmiar: w.rozmiar,
             klik: e => {
-              if (![null, 'edycja', 'gumka'].includes(narzedzie)) return;   // narzędzia rysowania mają pierwszeństwo
+              if (![null, 'edycja', 'gumka', 'edycja-znacznika'].includes(narzedzie)) return;   // narzędzia rysowania mają pierwszeństwo
               L.DomEvent.stopPropagation(e);
               otworzOkno(p);
             }
@@ -1844,7 +2035,11 @@
         const ll = map.wrapLatLng(e.latlng);
         const st = biezacyStyl();
         zapamietaj();
-        stan.punkty.push({ id: noweId(), nazwa, opis, lat: ll.lat, lng: ll.lng, kolor: kolorZNasyceniem(st.kolor, st.nasycenie), ...znacznikRoku() });
+        const nowy = { id: noweId(), nazwa, opis, lat: ll.lat, lng: ll.lng, kolor: kolorZNasyceniem(st.kolor, st.nasycenie), ...znacznikRoku() };
+        if (symbolZnany(symbolNowego)) nowy.symbol = symbolNowego;            // symbol i wielkość wybrane w zakładce „Znaczniki”
+        const rozmiar = +($('rozmiar-nowego')?.value ?? 1);
+        if (rozmiar > 0 && rozmiar !== 1) nowy.rozmiar = rozmiar;
+        stan.punkty.push(nowy);
         narysujPunkty();
         zapisz();
       } else if (narzedzie === 'edycja') {
@@ -1881,6 +2076,26 @@
     }
     const akapity = tekst => tekst.split(/\n\s*\n/).map(a => `<p>${esc(a.trim()).replace(/\n/g, '<br>')}</p>`).join('');
 
+    // Druga karta okna gotowego ruchu wojsk: dane z pola "szczegoly" obiektu (instrukcja: wspolne/RUCHY-SZCZEGOLY.md).
+    // [klucz w pliku, nazwa pokazywana, jednostka dopisywana do liczb]
+    const SZCZEGOLY_RUCHU = [
+      ['dowodztwo', 'Dowództwo'], ['podporzadkowanie', 'Podporządkowanie operacyjne'], ['sklad', 'Skład organizacyjny sił'],
+      ['stanOsobowy', 'Stan osobowy'], ['czolgi', 'Liczebność czołgów'], ['modeleCzolgow', 'Modele i warianty czołgów'],
+      ['artyleria', 'Liczebność artylerii'], ['lotnictwo', 'Liczebność lotnictwa'], ['pojazdy', 'Pozostałe pojazdy wojskowe'],
+      ['wsparcie', 'Wsparcie wojskowe'], ['dystans', 'Dystans przemieszczania', 'km'], ['teren', 'Ukształtowanie terenu'],
+      ['temperatura', 'Średnia temperatura powietrza', '°C'], ['warunki', 'Warunki atmosferyczne'],
+      ['przygotowanie', 'Poziom przygotowania operacyjnego'], ['zaopatrzenie', 'Poziom zaopatrzenia'],
+      ['wyszkolenie', 'Poziom wyszkolenia'], ['morale', 'Poziom morale'],
+      ['stratyOsobowe', 'Straty osobowe'], ['stratySprzetowe', 'Straty sprzętowe']
+    ];
+    // Tekst, liczba albo lista (łączona przecinkami); puste = null
+    function wartoscSzczegolu(w, jednostka) {
+      if (Array.isArray(w)) w = w.map(x => String(x).trim()).filter(Boolean).join(', ');
+      if (typeof w === 'number' && Number.isFinite(w)) return `${w.toLocaleString('pl-PL')}${jednostka ? ` ${jednostka}` : ''}`;
+      w = String(w ?? '').trim();
+      return w || null;
+    }
+
     function otworzOkno(obiekt) {
       const s = aktualnyObiekt(obiekt);
       if (!s) { zamknijOkno(); return; }
@@ -1896,19 +2111,44 @@
       else if (s.zajecie && RODZAJE_ZAJECIA[s.zajecie.rodzaj]) {
         meta.push(['Zależność', `${nazwaKraju(s.zajecie.wladca)} – ${RODZAJE_ZAJECIA[s.zajecie.rodzaj].opis}`]);
       }
-      if (z.strona) meta.push([typObiektu(s) === 'deportacja' ? 'Sprawca' : 'Strona', z.strona]);
+      if (z.strona) meta.push([{ deportacja: 'Sprawca', ruch: 'Strona konfliktu' }[typObiektu(s)] ?? 'Strona', z.strona]);
+      if (typObiektu(s) === 'ruch') {
+        const rodzajRuchu = wygladRuchu(s).rodzaj;
+        if (rodzajRuchu && !edytorOtwarty) meta.push(['Rodzaj ruchu', katalogRuchow()[rodzajRuchu].nazwa]);   // przy otwartym edytorze rodzaj pokazuje sekcja „Wygląd ruchu”
+        if (z.rodzajDzialan) meta.push(['Rodzaj działań wojskowych', z.rodzajDzialan]);
+        if (z.trasa) meta.push(['Trasa przemieszczania wojsk', z.trasa]);
+        if (z.celStrategiczny) meta.push(['Cel strategiczny', z.celStrategiczny]);
+        if (z.rezultat) meta.push(['Rezultat działań', z.rezultat]);
+      }
       if (z.liczba) meta.push(['Liczba osób', z.liczba]);
       const opis = String(z.opis ?? '').trim();
       const edycja = !s.staly && edytorOtwarty;
+      // Gotowy ruch wojsk ma dwie karty: „Opis” (data, strona, rodzaj działań, trasa, cel, rezultat, opis) i „Szczegóły” (20 pól: dowodzenie, siły, warunki, straty)
+      const szczegoly = typObiektu(s) === 'ruch' && (s.staly || z.szczegoly)
+        ?SZCZEGOLY_RUCHU.map(([k, nazwa, jedn]) => [nazwa, wartoscSzczegolu(z.szczegoly?.[k], jedn)]) : null;
+      if (idZakladkiOkna !== s.id) { idZakladkiOkna = s.id; zakladkaOkna = 'opis'; }
+      const naSzczegolach = Boolean(szczegoly) && zakladkaOkna === 'szczegoly';
 
       okno.innerHTML = `
         <div class="oo-pasek">
-          <span class="oo-typ"><i class="oo-kolor" style="background:${esc(kolorObiektu(s))}"></i>${T.ikona} ${T.jeden} · ${esc(kat ? kat.nazwa : 'Moje obiekty')}</span>
+          <span class="oo-typ"><span class="oo-ikona">${znaczekOkna(s)}</span>${T.ikona} ${T.jeden} · ${esc(kat ? kat.nazwa : 'Moje obiekty')}</span>
           <button class="btn" data-akcja="zamknij" title="Zamknij (Esc)">✕</button>
         </div>
         <h2>${esc(nazwaObiektu(s))}</h2>
-        ${gdy(meta.length, `<dl class="oo-meta">${meta.map(([n, w]) => `<dt>${esc(n)}</dt><dd>${esc(w)}</dd>`).join('')}</dl>`)}
-        <div class="oo-opis">${opis ? akapity(opis) : `<p class="oo-brak">Brak opisu.${s.staly ? '' : ' Otwórz edytor, aby go dodać.'}</p>`}</div>
+        ${gdy(szczegoly, `<div class="oo-karty" role="tablist">
+          <button type="button" role="tab" class="oo-karta${naSzczegolach ? '' : ' aktywna'}" data-akcja="karta" data-karta="opis">Opis</button>
+          <button type="button" role="tab" class="oo-karta${naSzczegolach ? ' aktywna' : ''}" data-akcja="karta" data-karta="szczegoly">Szczegóły</button>
+        </div>`)}
+        <div class="oo-panel" data-panel="opis"${naSzczegolach ? ' hidden' : ''}>
+          ${gdy(meta.length, `<dl class="oo-meta">${meta.map(([n, w]) => `<dt>${esc(n)}</dt><dd>${esc(w)}</dd>`).join('')}</dl>`)}
+          ${gdy(edytorOtwarty && s.lat != null, blokWygladu(s))}
+          ${gdy(edytorOtwarty && s.typ === 'strzalka', blokWygladuRuchu(s))}
+          <div class="oo-opis">${opis ? akapity(opis) : `<p class="oo-brak">Brak opisu.${s.staly ? '' : ' Otwórz edytor, aby go dodać.'}</p>`}</div>
+        </div>
+        ${gdy(szczegoly, `<div class="oo-panel" data-panel="szczegoly"${naSzczegolach ? '' : ' hidden'}>
+          <dl class="oo-meta oo-szczegoly">${(szczegoly ?? []).map(([n, w]) => `<dt>${esc(n)}</dt><dd${w ? '' : ' class="oo-brak"'}>${w ? esc(w) : '—'}</dd>`).join('')}</dl>
+          ${gdy((szczegoly ?? []).every(([, w]) => !w), '<p class="oo-brak">Dla tego ruchu nie podano jeszcze szczegółów.</p>')}
+        </div>`)}
         ${gdy(cfg.zestawy, blokZestawowOkna(s))}
         ${gdy(edycja, `
           <form class="oo-edycja" data-akcja="formularz">
@@ -1973,6 +2213,178 @@
       zamknijOkno();
     }
 
+    // ---------- Wygląd znacznika (sekcja okna znacznika przy otwartym edytorze) ----------
+    // Symbol, kolor i wielkość zmieniają się od razu (Ctrl+Z cofa). Własny znacznik zapisuje je w sobie
+    // (pola symbol, kolor, rozmiar); gotowy znacznik z pliku – w stan.wyglad, czyli tylko w tej przeglądarce,
+    // a sekcja podpowiada, co dopisać w pliku danych, żeby zmiana była na stałe (instrukcja: wspolne/SYMBOLE.md).
+    const znaczekOkna = s => ikonaObiektu(s, 16) ?? `<i class="oo-kolor" style="background:${esc(kolorObiektu(s))}"></i>`;
+
+    function blokWygladu(s) {
+      const w = wygladZnacznika(s);
+      const rozmiary = [...ROZMIARY_ZNACZNIKOW];
+      if (!rozmiary.some(([r]) => r === w.rozmiar)) rozmiary.push([w.rozmiar, `Własny (${w.rozmiar})`]);
+      return `
+        <section class="oo-wyglad">
+          <b>Wygląd znacznika</b>
+          <div class="sz-wybor" style="color:${esc(w.kolor)}">${siatkaSymboli(w.symbol, 26)}</div>
+          <div class="oo-wyglad-wiersz">
+            <label>Kolor<input type="color" data-wyglad="kolor" value="${kolorNaHex(w.kolor)}"></label>
+            <label>Wielkość<select data-wyglad="rozmiar">${rozmiary.map(([r, n]) => `<option value="${r}"${r === w.rozmiar ? ' selected' : ''}>${esc(n)}</option>`).join('')}</select></label>
+          </div>
+          <div class="oo-wyglad-stan">${stanWygladu(s)}</div>
+        </section>`;
+    }
+
+    // Pod wyborem wyglądu: skąd jest znacznik, a przy zmienionym gotowym – co i gdzie poprawić w pliku
+    function stanWygladu(s) {
+      const co = s.lat != null ? 'znacznik' : 'ruch';
+      if (!s.staly) return `<p class="podpowiedz-mala">Własny ${co} – wygląd zapisuje się razem z nim (w tej przeglądarce i w eksporcie danych).</p>`;
+      const info = `<p class="podpowiedz-mala">Gotowy ${co} z pliku – zmiana wyglądu zapisuje się tylko w tej przeglądarce (eksport danych: „Wygląd gotowych znaczników i ruchów”).</p>`;
+      const zm = stan.wyglad[s.id];
+      if (!zm) return info;
+      const { dopisz, usun } = zmianyDoPliku(zm);
+      const plik = s.plik ? `pliku <code>${esc(s.plik)}</code>` : 'pliku z obiektami tego roku';
+      return `${info}
+        <div class="oo-plik">
+          <div>Na stałe (u wszystkich): w ${plik} znajdź obiekt <code>"id": ${esc(JSON.stringify(s.zrodlo?.id ?? s.id))}</code>${dopisz.length ? ' i dopisz w nim (pole, które już jest, popraw):' : '.'}</div>
+          ${gdy(dopisz.length, `<pre>${esc(dopisz.join('\n'))}</pre>`)}
+          ${gdy(usun.length, `<div>Usuń z niego ${usun.map(p => `<code>"${p}"</code>`).join(' i ')} – wtedy wróci wygląd domyślny.</div>`)}
+          <div class="oo-akcje">
+            ${gdy(dopisz.length, '<button class="btn" type="button" data-akcja="wyglad-kopiuj">⧉ Kopiuj tekst do pliku</button>')}
+            <button class="btn" type="button" data-akcja="wyglad-z-pliku" title="Usuń zmianę z tej przeglądarki">↺ Wygląd z pliku</button>
+          </div>
+        </div>`;
+    }
+    // Linie do dopisania w pliku danych i pola do usunięcia (powrót do wyglądu domyślnego)
+    function zmianyDoPliku(zm) {
+      const dopisz = [], usun = [];
+      if ('symbol' in zm) { if (zm.symbol) dopisz.push(`"symbol": ${JSON.stringify(zm.symbol)},`); else usun.push('symbol'); }
+      if ('kolor' in zm) dopisz.push(`"kolor": ${JSON.stringify(zm.kolor)},`);
+      if ('rozmiar' in zm) { if (zm.rozmiar !== 1) dopisz.push(`"rozmiar": ${zm.rozmiar},`); else usun.push('rozmiar'); }
+      if ('rodzajRuchu' in zm) { if (zm.rodzajRuchu) dopisz.push(`"rodzajRuchu": ${JSON.stringify(zm.rodzajRuchu)},`); else usun.push('rodzajRuchu'); }
+      if ('grubosc' in zm) dopisz.push(`"grubosc": ${zm.grubosc},`);
+      return { dopisz, usun };
+    }
+
+    // ---------- Wygląd ruchu wojsk (sekcja okna ruchu przy otwartym edytorze) ----------
+    // Rodzaj (siatka z miniaturami), kolor i grubość zmieniają się od razu (Ctrl+Z cofa). Własny ruch zapisuje je w sobie
+    // (rodzajRuchu, styl.kolor, styl.grubosc); gotowy ruch z pliku – w stan.wyglad (tylko ta przeglądarka),
+    // a sekcja podpowiada, co dopisać w pliku danych (instrukcja: wspolne/RUCHY.md). Trasę zmienia „Edytuj obiekt”.
+    const GRUBOSCI_RUCHU = [1, 2, 3, 4, 5, 6, 8, 10];
+    function blokWygladuRuchu(s) {
+      const w = wygladRuchu(s);
+      const grubosci = GRUBOSCI_RUCHU.includes(w.grubosc) ? GRUBOSCI_RUCHU : [...GRUBOSCI_RUCHU, w.grubosc].sort((a, b) => a - b);
+      const opis = w.rodzaj ? `${katalogRuchow()[w.rodzaj].nazwa} – ${katalogRuchow()[w.rodzaj].opis ?? ''}` : 'Zwykła strzałka: linia ciągła z pełnym grotem.';
+      return `
+        <section class="oo-wyglad oo-wyglad-r">
+          <b>Wygląd ruchu wojsk</b>
+          <div class="rz-wybor" style="color:${esc(w.kolor)}">${siatkaRuchow(w.rodzaj)}</div>
+          <p class="podpowiedz-mala oo-rodzaj-opis">${esc(opis)}</p>
+          <div class="oo-wyglad-wiersz">
+            <label>Kolor<input type="color" data-wyglad-ruchu="kolor" value="${kolorNaHex(w.kolor)}"></label>
+            <label>Grubość linii<select data-wyglad-ruchu="grubosc">${grubosci.map(g => `<option value="${g}"${g === w.grubosc ? ' selected' : ''}>${g}</option>`).join('')}</select></label>
+          </div>
+          <div class="oo-wyglad-stan">${stanWygladu(s)}</div>
+        </section>`;
+    }
+    // Zmiana wyglądu ruchu (zmiana: { rodzajRuchu, kolor, grubosc }; rodzajRuchu '' = zwykła strzałka).
+    // ciagla = przeciąganie w wyborze koloru (jeden krok cofania).
+    function zmienWygladRuchu(o, zmiana, ciagla = false) {
+      if (!o || o.typ !== 'strzalka') return null;
+      if (!wygladZapamietany) { zapamietaj(); wygladZapamietany = ciagla; }
+      if (o.staly) {
+        // w stan.wyglad zostaje tylko to, co różni się od pliku
+        const zm = { ...stan.wyglad[o.id], ...zmiana };
+        const zr = o.zrodlo ?? {};
+        const zPliku = { rodzajRuchu: zr.rodzajRuchu || '', kolor: zr.kolor || o.styl.kolor, grubosc: zr.grubosc || o.styl.grubosc };
+        for (const k of Object.keys(zm)) if (String(zm[k] ?? '').toLowerCase() === String(zPliku[k] ?? '').toLowerCase()) delete zm[k];
+        if (Object.keys(zm).length) stan.wyglad[o.id] = zm;
+        else delete stan.wyglad[o.id];
+      } else {
+        if ('rodzajRuchu' in zmiana) { if (zmiana.rodzajRuchu) o.rodzajRuchu = zmiana.rodzajRuchu; else delete o.rodzajRuchu; }
+        if ('kolor' in zmiana) o.styl.kolor = zmiana.kolor;
+        if ('grubosc' in zmiana) o.styl.grubosc = zmiana.grubosc;
+        if (wybrany?.id === o.id) wczytajStylDoUI(o.styl);
+      }
+      zapisz();
+      narysujKsztalt(o);
+      return o;
+    }
+    // calosc = false: tylko kolor miniatur i informacja o pliku (pole koloru zostaje, można dalej przeciągać)
+    function odswiezWygladRuchuOkna(o, calosc = true) {
+      const sekcja = okno.querySelector('.oo-wyglad-r');
+      if (sekcja) {
+        if (calosc) sekcja.outerHTML = blokWygladuRuchu(o);
+        else {
+          sekcja.querySelector('.rz-wybor').style.color = wygladRuchu(o).kolor;
+          sekcja.querySelector('.oo-wyglad-stan').innerHTML = stanWygladu(o);
+        }
+      }
+      const znaczek = okno.querySelector('.oo-ikona');
+      if (znaczek) znaczek.innerHTML = znaczekOkna(o);
+      odswiezSiatkeRuchow();
+    }
+
+    // Zmiana wyglądu znacznika otwartego w oknie. ciagla = przeciąganie w wyborze koloru (jeden krok cofania).
+    let wygladZapamietany = false;
+    function zmienWyglad(zmiana, ciagla = false) {
+      const o = obiektWOknie && aktualnyObiekt(obiektWOknie);
+      if (!o || o.lat == null) return null;
+      if (!wygladZapamietany) { zapamietaj(); wygladZapamietany = ciagla; }
+      if (o.staly) {
+        // w stan.wyglad zostaje tylko to, co różni się od pliku
+        const zm = { ...stan.wyglad[o.id], ...zmiana };
+        const zPliku = { symbol: o.symbol || '', kolor: o.kolor || '', rozmiar: o.rozmiar ?? 1 };
+        for (const k of Object.keys(zm)) if (String(zm[k] ?? '').toLowerCase() === String(zPliku[k] ?? '').toLowerCase()) delete zm[k];
+        if (Object.keys(zm).length) stan.wyglad[o.id] = zm;
+        else delete stan.wyglad[o.id];
+      } else {
+        for (const [k, v] of Object.entries(zmiana)) {
+          if (v === '' || v == null || (k === 'rozmiar' && v === 1)) delete o[k];
+          else o[k] = v;
+        }
+      }
+      zapisz();
+      narysujPunkty();
+      return o;
+    }
+    // calosc = false: tylko kolor symboli w siatce i informacja o pliku (pole koloru zostaje, można dalej przeciągać)
+    function odswiezWygladOkna(o, calosc = true) {
+      const sekcja = okno.querySelector('.oo-wyglad');
+      if (sekcja) {
+        if (calosc) sekcja.outerHTML = blokWygladu(o);
+        else {
+          sekcja.querySelector('.sz-wybor').style.color = wygladZnacznika(o).kolor;
+          sekcja.querySelector('.oo-wyglad-stan').innerHTML = stanWygladu(o);
+        }
+      }
+      const znaczek = okno.querySelector('.oo-ikona');
+      if (znaczek) znaczek.innerHTML = znaczekOkna(o);
+    }
+    function przywrocWygladZPliku() {
+      const o = obiektWOknie && aktualnyObiekt(obiektWOknie);
+      if (!o?.staly || !stan.wyglad[o.id]) return;
+      zapamietaj();
+      delete stan.wyglad[o.id];
+      zapisz();
+      if (o.typ === 'strzalka') { narysujKsztalt(o); odswiezWygladRuchuOkna(o); return; }
+      narysujPunkty();
+      odswiezWygladOkna(o);
+    }
+    function kopiujWyglad(przycisk) {
+      const o = obiektWOknie && aktualnyObiekt(obiektWOknie);
+      const zm = o?.staly && stan.wyglad[o.id];
+      if (!zm) return;
+      const zaznacz = () => {
+        const pre = okno.querySelector('.oo-plik pre');
+        if (pre) getSelection().selectAllChildren(pre);
+        przycisk.textContent = 'Zaznaczono – skopiuj Ctrl+C';
+      };
+      const tekst = zmianyDoPliku(zm).dopisz.join('\n');
+      if (navigator.clipboard?.writeText) navigator.clipboard.writeText(tekst).then(() => { przycisk.textContent = '✓ Skopiowano'; }, zaznacz);
+      else zaznacz();
+    }
+
     // Zestawy w oknie obiektu: do których należy obiekt oraz przyciski „Dodaj do zestawu” i „Usuń z zestawu”
     // (każdy rozwija listę zestawów do wyboru)
     function blokZestawowOkna(s) {
@@ -2025,12 +2437,77 @@
       otworzOkno(s);
     }
 
+    const biezacyRuchWOknie = () => {
+      const o = obiektWOknie && aktualnyObiekt(obiektWOknie);
+      return o?.typ === 'strzalka' ? o : null;
+    };
     okno.addEventListener('click', e => {
+      const symbol = e.target.closest('.oo-wyglad [data-symbol]');
+      if (symbol) {
+        const o = zmienWyglad({ symbol: symbol.dataset.symbol });
+        if (o) odswiezWygladOkna(o);
+        return;
+      }
+      const rodzaj = e.target.closest('.oo-wyglad-r [data-rodzaj-ruchu]');
+      if (rodzaj) {
+        const o = zmienWygladRuchu(biezacyRuchWOknie(), { rodzajRuchu: rodzaj.dataset.rodzajRuchu });
+        if (o) odswiezWygladRuchuOkna(o);
+        return;
+      }
       const cel = e.target.closest('[data-akcja]');
       const akcja = cel?.dataset.akcja;
       if (akcja === 'zamknij') zamknijOkno();
+      else if (akcja === 'karta') {
+        zakladkaOkna = cel.dataset.karta;
+        okno.querySelectorAll('.oo-karta').forEach(k => k.classList.toggle('aktywna', k.dataset.karta === zakladkaOkna));
+        okno.querySelectorAll('.oo-panel').forEach(p => { p.hidden = p.dataset.panel !== zakladkaOkna; });
+      }
       else if (akcja === 'usun') usunObiektZOkna();
+      else if (akcja === 'wyglad-z-pliku') przywrocWygladZPliku();
+      else if (akcja === 'wyglad-kopiuj') kopiujWyglad(cel);
       else if (akcja?.startsWith('zestaw-')) akcjaZestawuOkna(akcja, cel);
+    });
+    // Kolor znacznika: podgląd na żywo w trakcie wybierania (najwyżej raz na klatkę), jeden krok cofania
+    let klatkaKoloru = null;
+    okno.addEventListener('input', e => {
+      if (e.target.dataset?.wyglad !== 'kolor') return;
+      const kolor = e.target.value;
+      cancelAnimationFrame(klatkaKoloru);
+      klatkaKoloru = requestAnimationFrame(() => {
+        const o = zmienWyglad({ kolor }, true);
+        if (o) odswiezWygladOkna(o, false);
+      });
+    });
+    // Wygląd ruchu wojsk: kolor na żywo (jak u znacznika), grubość po wyborze z listy
+    let klatkaKoloruRuchu = null;
+    okno.addEventListener('input', e => {
+      if (e.target.dataset?.wygladRuchu !== 'kolor') return;
+      const kolor = e.target.value;
+      cancelAnimationFrame(klatkaKoloruRuchu);
+      klatkaKoloruRuchu = requestAnimationFrame(() => {
+        const o = zmienWygladRuchu(biezacyRuchWOknie(), { kolor }, true);
+        if (o) odswiezWygladRuchuOkna(o, false);
+      });
+    });
+    okno.addEventListener('change', e => {
+      const poleRuchu = e.target.dataset?.wygladRuchu;
+      if (!poleRuchu) return;
+      cancelAnimationFrame(klatkaKoloruRuchu);
+      const o = zmienWygladRuchu(biezacyRuchWOknie(), poleRuchu === 'kolor' ? { kolor: e.target.value } : { grubosc: +e.target.value }, poleRuchu === 'kolor');
+      wygladZapamietany = false;
+      if (o) odswiezWygladRuchuOkna(o, poleRuchu !== 'kolor');
+    });
+    okno.addEventListener('change', e => {
+      const pole = e.target.dataset?.wyglad;
+      if (pole === 'kolor') {
+        cancelAnimationFrame(klatkaKoloru);
+        const o = zmienWyglad({ kolor: e.target.value }, true);
+        wygladZapamietany = false;
+        if (o) odswiezWygladOkna(o, false);
+      } else if (pole === 'rozmiar') {
+        const o = zmienWyglad({ rozmiar: +e.target.value });
+        if (o) odswiezWygladOkna(o);
+      }
     });
     okno.addEventListener('submit', e => {
       e.preventDefault();
@@ -2151,9 +2628,11 @@
             <span><i class="lg lg-linia lg-ruch"></i>ruch wojsk</span>
             <span><i class="lg lg-linia lg-deportacja"></i>deportacja ludności</span>
             <small>Obszary zaanektowane i okupowane należą na mapie do państwa anektującego lub okupującego. Kolor kolonii i państw zależnych oznacza państwo, od którego zależą. Kolor strzałki oznacza stronę albo sprawcę.</small>
+            ${gdy(cfg.ustawienia, '<button type="button" class="btn po-legenda-pelna" id="po-legenda-pelna" title="Kolory stron, sprawców deportacji, kolonii i znaczników oraz symbole">🗺 Pełna legenda</button>')}
           </div>
         </div>`;
       document.body.append(panel);
+      $('po-legenda-pelna')?.addEventListener('click', () => otworzLegende?.());
       const lista = $('po-lista');
       const rozwiniete = new Set();      // klucze rozwiniętych kategorii i podkategorii
       const KOLEJNOSC_TYPOW = ['znacznik', 'obszar', 'ruch', 'deportacja', 'szlak'];
@@ -2192,7 +2671,7 @@
         const z = s.zrodlo ?? s;
         const kat = s.staly ? GOTOWE?.kategorie.find(k => k.id === s.kat) : null;
         const nad = kat ? GOTOWE?.nadrzedne?.find(n => n.id === kat.nadrzedna) : null;
-        const t = () => ` ${naSlowa([nazwaObiektu(s), z.data, z.status, z.zaleznyOd, z.strona, z.opis,
+        const t = () => ` ${naSlowa([nazwaObiektu(s), z.data, z.status, z.zaleznyOd, z.strona, z.opis, z.rodzajDzialan, z.trasa, z.celStrategiczny, z.rezultat, wartoscSzczegolu(z.szczegoly?.dowodztwo),
           kat?.nazwa ?? (s.staly ? '' : 'Moje obiekty'), nad?.nazwa].filter(Boolean).join(' '))}`;
         return s.staly ? (s.szuk ??= t()) : t();     // własne obiekty mogą się zmieniać – bez zapamiętywania
       }
@@ -2287,7 +2766,8 @@
         const wiersz = el('div', { className: 'po-wiersz' },
           el('span', { className: 'po-rozwin', textContent: o.dzieci ? (otwarty ? '▾' : '▸') : '' }),
           przelacznik(o.wlaczony, o.zmiana),
-          o.kolor && el('span', { className: 'po-kolor', style: { background: o.kolor } }),
+          o.ikona ? el('span', { className: 'po-symbol', innerHTML: o.ikona })
+            : o.kolor && el('span', { className: 'po-kolor', style: { background: o.kolor } }),
           el('span', { className: 'po-nazwa', textContent: o.nazwa, title: o.tytul }),
           o.ile != null && el('small', { textContent: o.ile })
         );
@@ -2337,9 +2817,10 @@
             .filter(r => r.klucz !== 'szlak' || ile.szlak || cfg.zakladki.includes('szlaki'))
             .map(r => {
               const wlaczony = widokObiektow.rodzaje[r.klucz] !== false;
+              const skrot = opisSkrotu(`rodzaj-${r.klucz}`);
               return el('button', {
                 type: 'button', className: `po-rodzaj${wlaczony ? ' aktywny' : ''}`,
-                title: `${r.nazwa}: ${r.opis}. Kliknij, aby ${wlaczony ? 'ukryć' : 'pokazać'} na mapie cały ten rodzaj obiektów. Ctrl+klik – pokaż tylko ten rodzaj.`,
+                title: `${r.nazwa}: ${r.opis}. Kliknij, aby ${wlaczony ? 'ukryć' : 'pokazać'} na mapie cały ten rodzaj obiektów. Ctrl+klik – pokaż tylko ten rodzaj.${skrot ? ` Skrót: ${skrot}.` : ''}`,
                 'aria-pressed': String(wlaczony),
                 onclick: e => zmienRodzaje(r.klucz, e.ctrlKey || e.metaKey)
               }, el('span', { textContent: `${r.ikona} ${r.nazwa}` }), el('small', { textContent: ile[r.klucz] ?? 0 }));
@@ -2429,6 +2910,7 @@
                 nazwa: nazwaObiektu(s),
                 tytul: `${nazwaObiektu(s)}${s.zrodlo?.data ? ` · ${s.zrodlo.data}` : ''} — kliknij, aby przeczytać opis`,
                 kolor: kolorObiektu(s),
+                ikona: ikonaObiektu(s),
                 wlaczony: s.staly ? widokObiektow.obj[s.id] !== false : !s.ukryty,
                 zmiana: wl => zmienObiekt(s, wl),
                 klik: () => { otworzOkno(s); pokazNaMapie(s); }
@@ -2448,11 +2930,12 @@
       prostokat: 'Przeciągnij prostokąt. Zaznaczenie zostanie przycięte do pierwszego państwa, na które natrafi kursor, i nie obejmie kolejnego (można zacząć na morzu). Do obszarów spornych pasuje kreskowanie ukośne.',
       lasso: 'Przytrzymaj przycisk myszy i narysuj dowolny kształt wokół obszaru. Po puszczeniu kształt zamknie się automatycznie i zostanie przycięty do pierwszego państwa, na które natrafi linia (można zacząć na morzu).',
       teren: 'Klikaj kolejne wierzchołki obszaru. Zatwierdź przyciskiem lub klawiszem Enter. Ten obszar nie jest przycinany do granic państwa.',
-      edycja: 'Kliknij państwo lub obiekt, aby go zaznaczyć (biała przerywana ramka). Zmiany koloru, stylu i suwaków są widoczne od razu. Przy obiektach przeciągaj białe punkty, aby zmienić obrys; prawy przycisk myszy na punkcie usuwa wierzchołek. Delete usuwa wypełnienie państwa lub obiekt, Esc odznacza.',
+      edycja: 'Kliknij państwo lub obiekt, aby go zaznaczyć (biała przerywana ramka). Zmiany koloru, stylu i suwaków są widoczne od razu. Przy obiektach przeciągaj białe punkty, aby zmienić obrys; prawy przycisk myszy na punkcie usuwa wierzchołek. Delete usuwa wypełnienie państwa lub obiekt, Esc odznacza. Gotowy ruch wojsk, obszar lub państwo satelickie z pliku edytujesz na własnej kopii (program zapyta o jej utworzenie; usunięcie kopii przywraca oryginał). Rodzaj zaznaczonego ruchu wojsk zmienisz w siatce rodzajów (pod kolorem); bez narzędzia kliknij ruch, a w oknie po prawej zmienisz jego rodzaj, kolor i grubość.',
       gumka: 'Kliknij wypełnione państwo, obszar, ruch wojsk lub szlak, aby je usunąć.',
-      strzalka: 'Klikaj kolejne punkty trasy ruchu wojsk. Ostatni punkt otrzymuje grot. Zatwierdź przyciskiem lub klawiszem Enter.',
+      strzalka: 'Klikaj kolejne punkty trasy ruchu wojsk. Ostatni punkt otrzymuje grot. Zatwierdź przyciskiem lub klawiszem Enter. Rodzaj ruchu (wzór linii i grot) wybierz w siatce niżej – miniatury pokazują wygląd w bieżącym kolorze.',
       deportacja: 'Klikaj kolejne punkty trasy deportacji (od miejsca wywiezienia do miejsca zesłania). Deportacja jest rysowana łańcuchem kropek z otwartym grotem. Zatwierdź przyciskiem lub klawiszem Enter.',
-      punkt: 'Kliknij na mapie, aby dodać znacznik. Podasz jego nazwę i opis.',
+      punkt: 'Kliknij na mapie, aby dodać znacznik. Podasz jego nazwę i opis. Kolor wybierasz wyżej, a symbol i wielkość – niżej.',
+      'edycja-znacznika': 'Kliknij znacznik – własny albo gotowy z pliku. W jego oknie, w sekcji „Wygląd znacznika”, zmienisz symbol, kolor i wielkość (od razu, Ctrl+Z cofa); własnemu znacznikowi także nazwę, opis i lata.',
       szlak: 'Klikaj kolejne punkty szlaku (omijaj lądy). Zatwierdź przyciskiem lub klawiszem Enter, a następnie podaj nazwę i opis. Kolor, grubość i styl linii ustawiasz niżej.',
       zajecie: 'Wybierz niżej rodzaj i państwo anektujące lub okupujące. Potem kliknij państwo, aby zająć je całe, albo – przy aneksji części terytorium i okupacji – przytrzymaj przycisk myszy i obrysuj zajmowaną część. Obszar zostanie włączony do terytorium wybranego państwa. Aby zmienić obszar (także gotowy), użyj „Edytuj obiekt”.'
     };
@@ -2472,6 +2955,7 @@
       kontener.classList.toggle('ksztalty-klikalne', [null, 'edycja', 'gumka'].includes(n));
       $('edytor-panel').dataset.narzedzie = n ?? '';
       $('podpowiedz').textContent = n ? PODPOWIEDZI[n] : 'Wybierz narzędzie powyżej.';
+      odswiezSiatkeRuchow();
     }
 
     function ustawZakladke(z) {
@@ -2542,7 +3026,77 @@
       const podgladKoloru = $('podglad-koloru');
       podgladKoloru.style.background = PODGLADY[st.wzor]?.() ?? c1;
       podgladKoloru.style.opacity = st.krycie;
+      if ($('symbol-nowego')) $('symbol-nowego').style.color = c1;     // symbole do wyboru w kolorze nowego znacznika
+      if ($('ruch-siatka')) $('ruch-siatka').style.color = c1;         // miniatury rodzajów ruchu w kolorze nowego ruchu
     }
+
+    // Symbol nowych znaczników (zakładka „Znaczniki”), zapamiętywany w przeglądarce; pusty = kółko.
+    // Wybór symbolu włącza od razu narzędzie „Dodaj znacznik”.
+    let symbolNowego = String(pamiec.czytaj(`${KLUCZ}-symbol-nowego`, '') ?? '');
+    function odswiezSymbolNowego() {
+      const pole = $('symbol-nowego');
+      if (!pole) return;
+      pole.innerHTML = siatkaSymboli(symbolZnany(symbolNowego) ? symbolNowego : null, 20);
+      odswiezPodgladKoloru();
+    }
+    $('symbol-nowego')?.addEventListener('click', e => {
+      const b = e.target.closest('[data-symbol]');
+      if (!b) return;
+      symbolNowego = b.dataset.symbol;
+      pamiec.zapisz(`${KLUCZ}-symbol-nowego`, symbolNowego);
+      $('symbol-nowego').querySelectorAll('[data-symbol]').forEach(x => x.classList.toggle('aktywny', x === b));
+      if (narzedzie !== 'punkt') ustawNarzedzie('punkt');
+    });
+    wczytanieSymboli.then(() => {
+      if (!window.MojaMapaSymbole) console.warn('Nie wczytano wspolne/symbole.js – znaczniki z symbolami są rysowane jako kółka.');
+      odswiezSymbolNowego();
+      narysujPunkty();
+      planujOdswiezeniePanelu();
+      if (obiektWOknie) otworzOkno(obiektWOknie);
+    });
+
+    // ---------- Rodzaje ruchów wojsk (siatka w panelu edytora) ----------
+    // Tak jak symbol nowych znaczników: rodzaj nowych ruchów wybiera się w siatce (od razu widać wygląd strzałki
+    // w bieżącym kolorze), jest zapamiętywany w przeglądarce, a wybór włącza narzędzie „Dodaj ruch wojsk”.
+    // Przy zaznaczonym ruchu (narzędzie „Edytuj obiekt”) siatka pokazuje i zmienia rodzaj tego ruchu.
+    rodzajNowego = String(pamiec.czytaj(`${KLUCZ}-ruch-nowego`, '') ?? '');
+    function zaznaczonyRuch() {
+      const s = narzedzie === 'edycja' && wybrany ? znajdz(wybrany.id) : null;
+      return s?.typ === 'strzalka' ? s : null;
+    }
+    function odswiezSiatkeRuchow() {
+      const pole = $('ruch-siatka');
+      if (!pole) return;
+      const OPIS_ZWYKLEJ_STRZALKI = 'Zwykła strzałka: linia ciągła (albo przerywana, jeśli zaznaczysz „Linia przerywana”) z pełnym grotem.';
+      const s = zaznaczonyRuch();
+      const rodzaj = s ? wygladRuchu(s).rodzaj : (rodzajRuchuZnany(rodzajNowego) ? rodzajNowego : '');
+      const st = biezacyStyl();
+      pole.style.color = kolorZNasyceniem(st.kolor, st.nasycenie);
+      pole.innerHTML = siatkaRuchow(rodzaj);
+      $('ruch-rodzaj-opis').textContent = `${s ? 'Zaznaczony ruch: ' : ''}${rodzaj ? `${katalogRuchow()[rodzaj].nazwa} – ${katalogRuchow()[rodzaj].opis ?? ''}` : OPIS_ZWYKLEJ_STRZALKI}`;
+    }
+    $('ruch-siatka')?.addEventListener('click', e => {
+      const przycisk = e.target.closest('[data-rodzaj-ruchu]');
+      if (!przycisk) return;
+      const rodzaj = przycisk.dataset.rodzajRuchu;
+      const s = zaznaczonyRuch();
+      if (s) {
+        const o = zmienWygladRuchu(s, { rodzajRuchu: rodzaj });
+        if (o && obiektWOknie?.id === o.id) otworzOkno(o);
+      } else {
+        rodzajNowego = rodzaj;
+        pamiec.zapisz(`${KLUCZ}-ruch-nowego`, rodzajNowego);
+        if (narzedzie !== 'strzalka') ustawNarzedzie('strzalka');
+      }
+      odswiezSiatkeRuchow();
+    });
+    wczytanieRuchow.then(() => {
+      if (!window.MojaMapaRuchy) console.warn('Nie wczytano wspolne/ruchy.js – ruchy wojsk są rysowane jako zwykłe strzałki.');
+      odswiezSiatkeRuchow();
+      // ruchy narysowane przed wczytaniem katalogu mają jeszcze zwykłe groty
+      [...stan.ksztalty, ...gotoweKsztalty].filter(s => s.typ === 'strzalka' && (s.rodzajRuchu || stan.wyglad[s.id]?.rodzajRuchu)).forEach(narysujKsztalt);
+      if (obiektWOknie) otworzOkno(obiektWOknie);
+    });
 
     function wczytajStylDoUI(st) {
       $('kolor').value = st.kolor;
@@ -2682,12 +3236,14 @@
       { klucz: 'deportacje', nazwa: '⛓ Deportacje', ksztalty: s => s.typ === 'deportacja', pokaz: () => ma('konflikt') },
       { klucz: 'zajecia', nazwa: '🏴 Aneksje i okupacje', ksztalty: s => s.typ === 'teren' && Boolean(s.zajecie), pokaz: () => ma('konflikt') },
       { klucz: 'punkty', nazwa: '📍 Znaczniki', pokaz: () => ma('punkty') },
+      { klucz: 'wyglad', nazwa: '🔣 Wygląd gotowych znaczników i ruchów', pokaz: () => Boolean(cfg.obiekty) },
       { klucz: 'szlaki', nazwa: '🚢 Szlaki handlowe', ksztalty: s => s.typ === 'szlak', pokaz: () => ma('szlaki') },
       { klucz: 'zestawy', nazwa: '🗂 Zestawy obiektów', pokaz: () => Boolean(cfg.zestawy) }
     ];
     function ileWRodzaju(r) {
       if (r.klucz === 'kraje') return Object.keys(stan.kraje).length;
       if (r.klucz === 'punkty') return stan.punkty.length;
+      if (r.klucz === 'wyglad') return Object.keys(stan.wyglad).length;
       if (r.klucz === 'zestawy') return stan.zestawy.length;
       return stan.ksztalty.filter(r.ksztalty).length;
     }
@@ -2700,7 +3256,8 @@
         kraje: klucze.includes('kraje') ? stan.kraje : {},
         ksztalty: stan.ksztalty.filter(s => wybrane.some(r => r.ksztalty?.(s))),
         punkty: klucze.includes('punkty') ? stan.punkty : [],
-        zestawy: klucze.includes('zestawy') ? stan.zestawy : []
+        zestawy: klucze.includes('zestawy') ? stan.zestawy : [],
+        wyglad: klucze.includes('wyglad') ? stan.wyglad : {}
       };
       const zapis = { wersja: 1, mapa: KLUCZ, ...(calosc ? {} : { czesciowy: true, zawartosc: wybrane.map(r => r.nazwa.replace(/^\S+\s/, '')) }), dane };
       const nazwa = calosc ? 'zapis' : wybrane.length === 1 ? `zapis-${wybrane[0].klucz}` : 'zapis-wybrane';
@@ -2730,6 +3287,7 @@
       scal(stan.ksztalty, d.ksztalty);
       scal(stan.punkty, d.punkty);
       scal(stan.zestawy, d.zestawy);
+      if (d.wyglad && typeof d.wyglad === 'object') Object.assign(stan.wyglad, d.wyglad);
     }
 
     // Plik z eksportu zestawów: zestawy są dopisywane do własnych (obecne zostają), a własne obiekty z pliku,
@@ -2761,7 +3319,7 @@
         const o = JSON.parse(await plik.text());
         if (Array.isArray(o?.zestawy) && !o.dane && !o.kraje && !o.ksztalty && !o.punkty) { importujZestawy(o); return; }
         const d = o.dane ?? o;
-        const poprawne = d && typeof d === 'object' && (d.kraje || d.ksztalty || d.punkty || d.zestawy) &&
+        const poprawne = d && typeof d === 'object' && (d.kraje || d.ksztalty || d.punkty || d.zestawy || d.wyglad) &&
           (!d.ksztalty || Array.isArray(d.ksztalty)) && (!d.punkty || Array.isArray(d.punkty)) && (!d.zestawy || Array.isArray(d.zestawy));
         if (!poprawne) throw new Error('zły format');
         if (o.czesciowy) {
@@ -2774,8 +3332,11 @@
         }
         if (!confirm('Zaimportować dane z pliku? Obecna zawartość tej mapy zostanie zastąpiona (operację można cofnąć: Ctrl+Z).')) return;
         zapamietaj();
-        // starszy zapis bez zestawów nie usuwa obecnych zestawów
-        stan = { kraje: d.kraje ?? {}, ksztalty: d.ksztalty ?? [], punkty: d.punkty ?? [], zestawy: d.zestawy ?? stan.zestawy };
+        // starszy zapis bez zestawów (albo bez wyglądu gotowych znaczników) nie usuwa obecnych
+        stan = {
+          kraje: d.kraje ?? {}, ksztalty: d.ksztalty ?? [], punkty: d.punkty ?? [], zestawy: d.zestawy ?? stan.zestawy,
+          wyglad: d.wyglad && typeof d.wyglad === 'object' ? d.wyglad : stan.wyglad
+        };
         przerysujWszystko();
       } catch {
         alert('Nie udało się zaimportować pliku. Nieprawidłowy format danych mapy.');
@@ -2945,10 +3506,12 @@
         strzalki: stan.ksztalty.filter(s => s.typ === 'strzalka').length,
         deportacje: stan.ksztalty.filter(s => s.typ === 'deportacja').length,
         szlaki: stan.ksztalty.filter(s => s.typ === 'szlak').length,
-        zestawy: stan.zestawy.length
+        zestawy: stan.zestawy.length,
+        wyglad: Object.keys(stan.wyglad).length
       };
       const KATEGORIE = [
         ['punkty', '📍 Znaczniki'],
+        ...(cfg.obiekty ? [['wyglad', '🔣 Wygląd gotowych znaczników i ruchów (zmiany w tej przeglądarce)']] : []),
         ['kraje', '🎨 Wypełnienia państw'],
         ['tereny', '🗺 Obszary (zaznaczone i narysowane)'],
         ['strzalki', '⚔ Ruchy wojsk'],
@@ -2987,6 +3550,7 @@
           if (wybrane.length) {
             zapamietaj();
             if (wybrane.includes('punkty')) stan.punkty = [];
+            if (wybrane.includes('wyglad')) stan.wyglad = {};
             if (wybrane.includes('kraje')) stan.kraje = {};
             const TYPY = { tereny: 'teren', strzalki: 'strzalka', deportacje: 'deportacja', szlaki: 'szlak' };
             const doUsuniecia = wybrane.map(k => TYPY[k]).filter(Boolean);
@@ -3075,14 +3639,17 @@
     // jest wczytywany dopiero wtedy, gdy wybrany rok mieści się w jego zakresie lat.
     // (Starszy format z listą "obiekty" bezpośrednio w indeksie też działa.)
     const TYP_GOTOWEGO = { ruch: 'strzalka', deportacja: 'deportacja', obszar: 'teren' };
-    function dodajGotowe(lista) {
+    // plik = ścieżka pliku z obiektami (do podpowiedzi „co poprawić w pliku” przy zmianie wyglądu znacznika)
+    function dodajGotowe(lista, plik = null) {
       for (const o of lista) {
         const wspolne = { id: `g-${o.id}`, staly: true, zrodlo: o, kat: o.kat, nazwa: o.nazwa, opis: o.opis, rok: o.rok, rokDo: o.rokDo, panstwa: o.panstwa ?? [] };
         if (o.typ === 'znacznik') {
-          gotoweZnaczniki.push({ ...wspolne, lat: o.lat, lng: o.lng, kolor: o.kolor || '#ffd740' });
+          // symbol (klucz z wspolne/symbole.js) i rozmiar – opcjonalny wygląd zamiast zwykłego kółka
+          gotoweZnaczniki.push({ ...wspolne, lat: o.lat, lng: o.lng, kolor: o.kolor || '#ffd740', symbol: o.symbol || null, rozmiar: o.rozmiar, plik });
         } else if (TYP_GOTOWEGO[o.typ]) {
           gotoweKsztalty.push({
             ...wspolne,
+            plik,
             typ: TYP_GOTOWEGO[o.typ],
             auto: o.typ === 'obszar',
             wiele: null,
@@ -3092,6 +3659,7 @@
               ? { rodzaj: o.rodzaj, wladca: String(o.wladcaGw), panstwo: o.panstwoGw != null ? String(o.panstwoGw) : null }
               : null,
             srodekFlagi: o.srodekFlagi,
+            rodzajRuchu: o.typ === 'ruch' ? o.rodzajRuchu : undefined,   // klucz z wspolne/ruchy.js (wzór linii i grot)
             kontur: o.kontur,             // wyraźny kontur w podanym kolorze
             styl: {
               kolor: o.kolor || '#ffffff', kolor2: o.kolor2 || null, nasycenie: 100,
@@ -3104,11 +3672,16 @@
     }
 
     const adresIndeksu = cfg.obiekty ? new URL(cfg.obiekty, location.href) : null;
+    // Ścieżka pliku danych do pokazania człowiekowi: z folderem mapy, np. „mapa-historyczna/dane/obiekty/1944.json”
+    function sciezkaDanych(wzgledna) {
+      const folderMapy = decodeURIComponent(location.pathname.split('/').at(-2) ?? '');
+      return (folderMapy ? `${folderMapy}/` : '') + String(wzgledna).replace(/^\.\//, '');
+    }
     const indeksGotowych = !cfg.obiekty ? Promise.resolve(null) : pobierzJson(adresIndeksu.href)
       .then(indeks => {
         GOTOWE = indeks;
         indeks.kategorie ??= [];
-        dodajGotowe(indeks.obiekty ?? []);
+        dodajGotowe(indeks.obiekty ?? [], sciezkaDanych(cfg.obiekty));
         return indeks;
       })
       .catch(e => {
@@ -3126,7 +3699,7 @@
         const adres = new URL(p.plik, adresIndeksu).href;
         if (!plikiGotowych.has(adres)) {
           plikiGotowych.set(adres, pobierzJson(adres)
-            .then(dane => dodajGotowe(dane.obiekty ?? []))
+            .then(dane => dodajGotowe(dane.obiekty ?? [], sciezkaDanych(cfg.obiekty.replace(/[^/]*$/, '') + p.plik)))
             .catch(e => {
               plikiGotowych.delete(adres);       // przy następnej zmianie roku spróbujemy ponownie
               console.warn(`Nie wczytano obiektów ${p.plik}:`, e.message);
@@ -3238,8 +3811,8 @@
         const grupa = L.layerGroup().addTo(map);
         for (const p of punkty) {
           for (const dx of KOPIE) {
-            dodajZnacznik(grupa, [p.lat, p.lng + dx], { color: '#8b8bff', fillColor: '#5b5bf0', fillOpacity: 0.9, weight: 2 },
-              { popup: `<b>${esc(p.nazwa)}</b><br>${esc(p.opis)}` });
+            dodajZnacznik(grupa, [p.lat, p.lng + dx], { color: '#8b8bff', fillColor: p.kolor || '#5b5bf0', fillOpacity: 0.9, weight: 2 },
+              { popup: `<b>${esc(p.nazwa)}</b><br>${esc(p.opis)}`, symbol: symbolZnany(p.symbol) ? p.symbol : null, rozmiar: +p.rozmiar || 1 });
           }
         }
       } catch (e) {
@@ -3498,6 +4071,363 @@
       odswiezZestawy();
     }
 
+    // ---------- Ustawienia: legenda i skróty klawiszowe (cfg.ustawienia) ----------
+    // Przycisk „⚙ Ustawienia” w nagłówku otwiera okno z linkiem do wszystkich map, legendą i listą komend z klawiszami.
+    // Skrót to modyfikatory + kod fizycznego klawisza (e.code), np. "ArrowLeft", "Digit1", "Shift+KeyW" – działa tak samo
+    // przy każdym układzie klawiatury. Zmienione skróty są zapamiętywane w przeglądarce ("" = komenda bez skrótu).
+    // Skróty nie działają podczas pisania w polach tekstowych ani przy otwartym oknie (np. eksportu).
+    if (cfg.ustawienia) {
+      const KLUCZ_SKROTOW = `${KLUCZ}-skroty`;
+      let zmienioneSkroty = pamiec.czytaj(KLUCZ_SKROTOW, {}) ?? {};
+      const NAZWY_KLAWISZY = {
+        ArrowLeft: '←', ArrowRight: '→', ArrowUp: '↑', ArrowDown: '↓', Space: 'Spacja', Minus: '-', Equal: '=',
+        BracketLeft: '[', BracketRight: ']', Semicolon: ';', Quote: "'", Comma: ',', Period: '.', Slash: '/',
+        Backslash: '\\', Backquote: '`', PageUp: 'Page Up', PageDown: 'Page Down', Ctrl: 'Ctrl', Meta: 'Win/⌘'
+      };
+      const nazwaSkrotu = s => s.split('+').map(c => NAZWY_KLAWISZY[c] ?? c.replace(/^Key|^Digit/, '').replace(/^Numpad/, 'Num ')).join(' + ');
+      // klawisze, których używa już mapa (rysowanie, okna, cofanie)
+      const ZAREZERWOWANE = new Set(['Escape', 'Enter', 'Tab', 'Shift+Tab', 'Delete', 'Backspace',
+        'Ctrl+KeyZ', 'Ctrl+KeyY', 'Ctrl+Shift+KeyZ', 'Meta+KeyZ', 'Meta+KeyY', 'Meta+Shift+KeyZ']);
+      function skrotZdarzenia(e) {
+        if (['Control', 'Alt', 'Shift', 'Meta', 'AltGraph', 'CapsLock', 'OS'].includes(e.key)) return null;   // sam modyfikator
+        return [e.ctrlKey && 'Ctrl', e.altKey && 'Alt', e.shiftKey && 'Shift', e.metaKey && 'Meta', e.code || e.key].filter(Boolean).join('+');
+      }
+
+      // Komendy: { id, grupa, nazwa, klawisz (domyślny), wykonaj, powtarzaj (działa przy przytrzymaniu klawisza) }
+      const ustawRodzaje = rodzaje => { widokObiektow.rodzaje = rodzaje; zapiszWidok(); przerysujObiekty(); };
+      const KOMENDY = [];
+      if (cfg.lata) {
+        const rokOsi = () => +$('rok-suwak').value;
+        KOMENDY.push(
+          { id: 'rok-wstecz', grupa: 'Oś czasu', nazwa: 'Poprzedni rok', klawisz: 'ArrowLeft', powtarzaj: true, wykonaj: () => przejdzDoRoku?.(rokOsi() - 1) },
+          { id: 'rok-dalej', grupa: 'Oś czasu', nazwa: 'Następny rok', klawisz: 'ArrowRight', powtarzaj: true, wykonaj: () => przejdzDoRoku?.(rokOsi() + 1) },
+          ...RODZAJE_OBIEKTOW.filter(r => r.klucz !== 'szlak' || ma('szlaki')).map((r, i) => ({
+            id: `rodzaj-${r.klucz}`, grupa: 'Rodzaje obiektów na mapie', nazwa: `Pokaż / ukryj: ${r.nazwa.toLowerCase()}`, klawisz: `Digit${i + 1}`,
+            wykonaj: () => {
+              const ukryj = widokObiektow.rodzaje[r.klucz] !== false;
+              const rodzaje = { ...widokObiektow.rodzaje };
+              if (ukryj) rodzaje[r.klucz] = false; else delete rodzaje[r.klucz];
+              ustawRodzaje(rodzaje);
+              pokazKomunikat(`${r.ikona} ${r.nazwa}: ${ukryj ? 'ukryte' : 'widoczne'}`);
+            }
+          })),
+          { id: 'rodzaje-wlacz', grupa: 'Rodzaje obiektów na mapie', nazwa: 'Włącz wszystkie rodzaje', klawisz: 'KeyW',
+            wykonaj: () => { ustawRodzaje({}); pokazKomunikat('Wszystkie rodzaje obiektów: widoczne'); } },
+          { id: 'rodzaje-wylacz', grupa: 'Rodzaje obiektów na mapie', nazwa: 'Wyłącz wszystkie rodzaje', klawisz: 'Shift+KeyW',
+            wykonaj: () => { ustawRodzaje(Object.fromEntries(RODZAJE_OBIEKTOW.map(r => [r.klucz, false]))); pokazKomunikat('Wszystkie rodzaje obiektów: ukryte'); } },
+          { id: 'kategorie-wlacz', grupa: 'Kategorie w panelu obiektów', nazwa: 'Włącz wszystkie kategorie (przycisk „Włącz wszystko”)', klawisz: '',
+            wykonaj: () => { $('po-wlacz').click(); pokazKomunikat('Wszystkie kategorie: włączone'); } },
+          { id: 'kategorie-wylacz', grupa: 'Kategorie w panelu obiektów', nazwa: 'Wyłącz wszystkie kategorie (przycisk „Wyłącz wszystko”)', klawisz: '',
+            wykonaj: () => { $('po-wylacz').click(); pokazKomunikat('Wszystkie kategorie: wyłączone'); } }
+        );
+      }
+      if (cfg.zestawy) {
+        KOMENDY.push({
+          id: 'zestaw-dodaj', grupa: 'Zestawy', nazwa: 'Dodaj do zestawu (przy otwartym opisie obiektu)', klawisz: 'KeyD',
+          wykonaj: () => {
+            const menu = okno.querySelector('.oo-menu');
+            if (!obiektWOknie || !menu) { pokazKomunikat('Otwórz opis obiektu, aby dodać go do zestawu'); return; }
+            if (menu.hidden || menu.dataset.rodzaj !== 'dodaj') menuZestawowOkna('dodaj');
+            menu.querySelector('button')?.focus();      // Enter dodaje do wskazanego zestawu, Tab przechodzi do następnego
+          }
+        });
+      }
+      const skrotKomendy = k => zmienioneSkroty[k.id] ?? k.klawisz;
+      opisSkrotu = id => { const k = KOMENDY.find(x => x.id === id); return k && skrotKomendy(k) ? nazwaSkrotu(skrotKomendy(k)) : ''; };
+
+      // Krótki komunikat u góry ekranu (np. „📍 Znaczniki: ukryte”)
+      const komunikat = el('div', { id: 'komunikat-skrotu', className: 'panel', role: 'status', hidden: true });
+      document.body.append(komunikat);
+      let czasKomunikatu = null;
+      function pokazKomunikat(tekst) {
+        komunikat.textContent = tekst;
+        komunikat.hidden = false;
+        clearTimeout(czasKomunikatu);
+        czasKomunikatu = setTimeout(() => { komunikat.hidden = true; }, 1600);
+      }
+
+      // Podpowiedzi przy przyciskach osi czasu i przy rodzajach obiektów
+      function odswiezPodpowiedziSkrotow() {
+        if (cfg.lata) {
+          const s = id => (opisSkrotu(id) ? ` (${opisSkrotu(id)})` : '');
+          $('rok-wstecz').title = `Rok wstecz${s('rok-wstecz')}`;
+          $('rok-dalej').title = `Rok naprzód${s('rok-dalej')}`;
+        }
+        planujOdswiezeniePanelu();
+      }
+      odswiezPodpowiedziSkrotow();
+
+      // Wykonanie komendy. Faza przechwytywania: skrót wyprzedza klawiaturę mapy Leaflet (strzałki przesuwają mapę)
+      // i suwak roku (strzałki zmieniają rok o jeden – bez podwójnego kroku).
+      const pisanie = t => t.isContentEditable || ['TEXTAREA', 'SELECT'].includes(t.tagName)
+        || (t.tagName === 'INPUT' && !['range', 'checkbox', 'radio', 'button', 'color'].includes(t.type));
+      document.addEventListener('keydown', e => {
+        if (pisanie(e.target) || document.querySelector('.modal-tlo')) return;
+        const s = skrotZdarzenia(e);
+        const k = s && KOMENDY.find(x => skrotKomendy(x) === s);
+        if (!k) return;
+        e.preventDefault();
+        e.stopPropagation();
+        if (e.repeat && !k.powtarzaj) return;
+        k.wykonaj();
+      }, true);
+
+      // ----- Legenda (zakładka okna ustawień) -----
+      // Budowana z gotowych obiektów mapy, więc pokazuje kolory, które naprawdę są na mapie: ruchy wojsk (kolor =
+      // strona), deportacje (kolor = sprawca), kolonie i państwa zależne (kolor = państwo, od którego zależą),
+      // znaczniki (opisy kolorów z indeksu obiektów: "legenda": { "znaczniki": { "#rrggbb": "opis" } }), a do tego
+      // style terytoriów przejętych i symbole znaczników. Zakres: bieżący rok albo wszystkie lata.
+      const kolorLegendy = k => (/^#[0-9a-f]{6}$/i.test(String(k ?? '').trim()) ? String(k).trim().toLowerCase() : null);
+      // [{ kolor, ile, nazwy: [od najczęstszej] }], od najczęstszego koloru
+      function grupujKolory(lista, kolor, nazwa) {
+        const grupy = new Map();
+        for (const s of lista) {
+          const k = kolorLegendy(kolor(s));
+          if (!k) continue;
+          const g = grupy.get(k) ?? { kolor: k, ile: 0, nazwy: new Map() };
+          g.ile++;
+          const n = nazwa(s);
+          if (n) g.nazwy.set(n, (g.nazwy.get(n) ?? 0) + 1);
+          grupy.set(k, g);
+        }
+        return [...grupy.values()].sort((a, b) => b.ile - a.ile)
+          .map(g => ({ ...g, nazwy: [...g.nazwy].sort((a, b) => b[1] - a[1]).map(([n]) => n) }));
+      }
+      const WZ = 'class="lg-wz" viewBox="0 0 34 14" width="34" height="14" aria-hidden="true"';
+      const PROBKI = {
+        ruch: k => `<svg ${WZ}><line x1="2" y1="7" x2="24" y2="7" stroke="${k}" stroke-width="3"/><polygon points="22,1.5 33,7 22,12.5" fill="${k}"/></svg>`,
+        deportacja: k => `<svg ${WZ}><g fill="${k}"><circle cx="3" cy="7" r="2"/><circle cx="10" cy="7" r="2"/><circle cx="17" cy="7" r="2"/><circle cx="24" cy="7" r="2"/></g>` +
+          `<polyline points="27,2 32.5,7 27,12" fill="none" stroke="${k}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+        znacznik: k => `<svg ${WZ}><circle cx="17" cy="7" r="5.5" fill="${k}" stroke="#0c0f1f" stroke-width="1.5"/></svg>`,
+        odnosnik: () => `<svg ${WZ}><line x1="4" y1="11" x2="26" y2="4" stroke="#fff" stroke-opacity=".55"/><circle cx="4" cy="11" r="2" fill="#fff" fill-opacity=".85"/><circle cx="27" cy="4" r="3.5" fill="#ffd740" stroke="#0c0f1f"/></svg>`,
+        flaga: () => '<i class="lg-obszar" style="background:linear-gradient(90deg, #ffffff 33%, #3a6fd8 33% 66%, #d8362f 66%)"></i>',
+        pasy: k => `<i class="lg-obszar" style="background:repeating-linear-gradient(45deg, ${k} 0 3px, ${k}40 3px 6px)"></i>`,
+        kropki: k => `<i class="lg-obszar" style="background:radial-gradient(circle at 3px 3px, ${k} 1.5px, transparent 2px) 0 0 / 6px 6px, ${k}33"></i>`,
+        pelny: (k, kontur) => `<i class="lg-obszar" style="background:${k}8c${kontur ? `;border:2px solid ${kontur}` : ''}"></i>`,
+        symbol: klucz => `<span class="lg-sym">${svgSymbolu(klucz, '#dfe3ff', 20)}</span>`
+      };
+      const wierszLegendy = (probka, tekst, ile = null, { tytul = '', klasa = '' } = {}) =>
+        `<div class="lg-wiersz${klasa ? ` ${klasa}` : ''}"${tytul ? ` title="${esc(tytul)}"` : ''}>${probka}<span>${tekst}</span>${ile != null ? `<small>${ile}</small>` : ''}</div>`;
+      const MAKS_NAZW = 10;
+      const listaNazw = (nazwy, brak = 'bez opisu') => (nazwy.length
+        ? esc(nazwy.slice(0, MAKS_NAZW).join(', ')) + (nazwy.length > MAKS_NAZW ? ` <i>i ${nazwy.length - MAKS_NAZW} innych</i>` : '')
+        : `<i>${esc(brak)}</i>`);
+      const sekcjaLegendy = (tytul, opis, wiersze, klasa = '') => (wiersze.length
+        ? `<div class="lg-sekcja"><b>${tytul}</b>${opis ? `<p class="podpowiedz-mala">${opis}</p>` : ''}<div class="${klasa}">${wiersze.join('')}</div></div>`
+        : '');
+
+      function legendaHtml(wszystkieLata) {
+        const wZakresie = s => wszystkieLata || wRoku(s);
+        const z = s => s.zrodlo ?? {};
+        const ksztalty = gotoweKsztalty.filter(wZakresie);
+        const obszary = ksztalty.filter(s => s.typ === 'teren');
+        const rodzajZajecia = s => s.zajecie?.rodzaj ?? z(s).rodzaj ?? null;
+        const wolne = obszary.filter(s => !rodzajZajecia(s));
+        const wzorObszaru = s => s.styl?.wzor ?? 'jednolity';
+        const zalezne = lista => grupujKolory(lista, s => s.styl?.kolor, s => z(s).zaleznyOd || s.nazwa);
+        const znaczniki = gotoweZnaczniki.filter(wZakresie);
+        const opisyKolorow = Object.fromEntries(Object.entries(GOTOWE?.legenda?.znaczniki ?? {}).map(([k, v]) => [String(k).toLowerCase(), String(v)]));
+        const nazwaKategorii = id => GOTOWE?.kategorie.find(k => k.id === id)?.nazwa ?? id;
+
+        const ogolne = [
+          wierszLegendy(PROBKI.znacznik('#ffd740'), 'znacznik wydarzenia – kliknij, aby przeczytać opis (kolor = rodzaj wydarzenia, niżej)'),
+          wierszLegendy(PROBKI.odnosnik(), 'linia do prawdziwego miejsca znacznika, który został odsunięty od sąsiednich, żeby się nie zasłaniały'),
+          ...(cfg.flagi ? [wierszLegendy(PROBKI.flaga(), 'państwa są wypełnione flagą obowiązującą w wybranym roku')] : [])
+        ];
+        const ruchy = grupujKolory(ksztalty.filter(s => s.typ === 'strzalka'), s => s.styl?.kolor, s => z(s).strona)
+          .map(g => wierszLegendy(PROBKI.ruch(g.kolor), listaNazw(g.nazwy, 'strona nieopisana'), g.ile, { tytul: g.nazwy.join(', ') }));
+        const deportacje = grupujKolory(ksztalty.filter(s => s.typ === 'deportacja'), s => s.styl?.kolor, s => z(s).strona)
+          .map(g => wierszLegendy(PROBKI.deportacja(g.kolor), listaNazw(g.nazwy, 'sprawca nieopisany'), g.ile, { tytul: g.nazwy.join(', ') }));
+        const OPISY_ZAJEC = {
+          aneksja: 'aneksja całego państwa – obszar należy do państwa anektującego',
+          czesc: 'aneksja części terytorium – obszar należy do państwa anektującego',
+          okupacja: 'okupacja – obszar należy na mapie do okupanta'
+        };
+        const zajecia = Object.entries(RODZAJE_ZAJECIA).map(([klucz, r]) => {
+          const ile = obszary.filter(s => rodzajZajecia(s) === klucz).length;
+          return wierszLegendy(PROBKI.pelny(r.kolor, r.kontur), esc(OPISY_ZAJEC[klucz] ?? r.opis), ile, { klasa: ile ? '' : 'lg-brak' });
+        });
+        const kolonie = zalezne(wolne.filter(s => wzorObszaru(s) === 'pasy'))
+          .map(g => wierszLegendy(PROBKI.pasy(g.kolor), listaNazw(g.nazwy), g.ile, { tytul: g.nazwy.join(', ') }));
+        const marionetki = zalezne(wolne.filter(s => wzorObszaru(s) === 'kropki'))
+          .map(g => wierszLegendy(PROBKI.kropki(g.kolor), listaNazw(g.nazwy), g.ile, { tytul: g.nazwy.join(', ') }));
+        const inne = zalezne(wolne.filter(s => !['pasy', 'kropki'].includes(wzorObszaru(s))))
+          .map(g => wierszLegendy(PROBKI.pelny(g.kolor), listaNazw(g.nazwy), g.ile, { tytul: g.nazwy.join(', ') }));
+        const koloryZnacznikow = grupujKolory(znaczniki, s => wygladZnacznika(s).kolor, s => nazwaKategorii(s.kat))
+          .map(g => wierszLegendy(PROBKI.znacznik(g.kolor),
+            opisyKolorow[g.kolor] ? esc(opisyKolorow[g.kolor]) : `<i>kategorie:</i> ${listaNazw(g.nazwy.slice(0, 3))}`,
+            g.ile, { tytul: `Kategorie: ${g.nazwy.join(', ')}` }));
+
+        // Symbole znaczników: cały katalog, użyte w zakresie (gotowe i własne znaczniki) – z liczbą
+        const uzyte = new Map();
+        for (const s of [...znaczniki, ...stan.punkty.filter(wZakresie)]) {
+          const sym = wygladZnacznika(s).symbol;
+          if (sym) uzyte.set(sym, (uzyte.get(sym) ?? 0) + 1);
+        }
+        const katalog = window.MojaMapaSymbole;
+        const symbole = Object.entries(katalog?.symbole ?? {}).sort(([a], [b]) => (uzyte.get(b) ?? 0) - (uzyte.get(a) ?? 0))
+          .map(([k, d]) => wierszLegendy(PROBKI.symbol(k), `${esc(d.nazwa ?? k)} <code>${esc(k)}</code>`, uzyte.get(k) ?? null,
+            { tytul: d.opis ?? '', klasa: uzyte.has(k) ? 'lg-uzyty' : '' }));
+        const opisSymboli = uzyte.size
+          ? 'Kształt znacznika oznacza rodzaj wydarzenia, kolor – jak przy kółkach. Liczba = znaczniki z danym symbolem.'
+          : 'W tym zakresie żaden znacznik nie ma jeszcze symbolu. Symbol nadasz w edytorze (Znaczniki → Edytuj znacznik) albo w pliku danych – instrukcja: wspolne/SYMBOLE.md.';
+
+        const zakres = !cfg.lata ? 'na mapie' : wszystkieLata ? 'we wszystkich latach' : `w roku ${biezacyRok}`;
+        return `
+          <p class="podpowiedz-mala">Kolory gotowych obiektów użyte ${esc(zakres)}. Liczba z prawej to liczba obiektów. Własne obiekty mają kolory wybrane w edytorze.</p>
+          ${sekcjaLegendy('Oznaczenia ogólne', '', ogolne)}
+          ${sekcjaLegendy('⚔ Ruchy wojsk', 'Kolor strzałki to strona, która wykonuje ruch – taki sam we wszystkich latach.', ruchy)}
+          ${sekcjaLegendy('⛓ Deportacje', 'Łańcuch kropek z otwartym grotem; kolor to sprawca.', deportacje)}
+          ${sekcjaLegendy('🏴 Terytoria przejęte', 'Styl zależy od rodzaju zajęcia, nie od państwa – na mapie obszar staje się częścią państwa zajmującego.', zajecia)}
+          ${sekcjaLegendy('🗺 Kolonie, protektoraty, mandaty', 'Ukośne pasy w kolorze państwa, od którego terytorium zależy.', kolonie)}
+          ${sekcjaLegendy('🗺 Państwa marionetkowe i satelickie', 'Kropki w kolorze państwa, od którego zależą.', marionetki)}
+          ${sekcjaLegendy('🗺 Inne obszary', '', inne)}
+          ${sekcjaLegendy('📍 Znaczniki – kolory', 'Kolor kółka (albo symbolu) oznacza rodzaj wydarzenia.', koloryZnacznikow)}
+          ${sekcjaLegendy('🔣 Symbole znaczników', opisSymboli, symbole, 'lg-symbole')}`;
+      }
+
+      // Okno ustawień: zakładki „Legenda” i „Skróty klawiszowe” (ostatnio otwarta jest zapamiętywana)
+      const KLUCZ_ZAKLADKI_USTAWIEN = `${KLUCZ}-ustawienia-zakladka`;
+      let zakresLegendy = 'rok';
+      let numerLegendy = 0;
+      function oknoUstawien(zakladka = null) {
+        if ($('okno-ustawien')) { if (zakladka) $('okno-ustawien').querySelector(`[data-akcja="zakladka"][data-cel="${zakladka}"]`)?.click(); return; }
+        let czeka = null;                     // id komendy, dla której czekamy na nowy klawisz
+        const tlo = el('div', { id: 'okno-ustawien', className: 'modal-tlo' });
+        tlo.innerHTML = `
+          <div class="panel modal modal-ustawienia" role="dialog" aria-label="Ustawienia">
+            <div class="us-pasek">
+              <b class="modal-tytul">⚙ Ustawienia</b>
+              <button class="btn" type="button" data-akcja="zamknij" title="Zamknij (Esc)">✕</button>
+            </div>
+            ${gdy(cfg.menu, `<a class="btn us-link" href="${esc(cfg.menu)}">← Wszystkie mapy</a>`)}
+            ${gdy(KOMENDY.length, `
+              <div class="us-zakladki" role="tablist">
+                <button class="btn" type="button" role="tab" data-akcja="zakladka" data-cel="legenda">🗺 Legenda</button>
+                <button class="btn" type="button" role="tab" data-akcja="zakladka" data-cel="skroty">⌨ Skróty klawiszowe</button>
+              </div>`)}
+            <section class="us-strona" data-strona="legenda">
+              ${gdy(!KOMENDY.length, '<b class="us-sekcja">🗺 Legenda</b>')}
+              ${gdy(cfg.lata, `
+                <div class="lg-zakres">
+                  <span>Pokaż kolory użyte</span>
+                  <button class="btn" type="button" data-akcja="lg-zakres" data-zakres="rok">w roku <span class="lg-rok"></span></button>
+                  <button class="btn" type="button" data-akcja="lg-zakres" data-zakres="wszystko">we wszystkich latach</button>
+                </div>`)}
+              <div class="lg-tresc"></div>
+            </section>
+            ${gdy(KOMENDY.length, `
+              <section class="us-strona" data-strona="skroty">
+                <p class="podpowiedz">Kliknij klawisz przy komendzie i naciśnij nowy (może być z Ctrl, Alt lub Shift). Esc anuluje, ✕ usuwa skrót. Skróty nie działają podczas pisania w polach tekstowych.</p>
+                <div class="us-skroty"></div>
+                <p class="us-info" hidden></p>
+                <div class="stopka"><button class="btn" type="button" data-akcja="domyslne">↺ Przywróć domyślne skróty</button></div>
+              </section>`)}
+          </div>`;
+        document.body.append(tlo);
+        const lista = tlo.querySelector('.us-skroty');
+        const info = tlo.querySelector('.us-info');
+        const pokazInfo = tekst => { if (!info) return; info.textContent = tekst; info.hidden = !tekst; };
+
+        // Zakładki
+        function pokazZakladke(cel) {
+          if (!tlo.querySelector(`[data-strona="${cel}"]`)) cel = 'legenda';
+          tlo.querySelectorAll('[data-strona]').forEach(s => { s.hidden = s.dataset.strona !== cel; });
+          tlo.querySelectorAll('[data-akcja="zakladka"]').forEach(b => {
+            b.classList.toggle('aktywny', b.dataset.cel === cel);
+            b.setAttribute('aria-selected', String(b.dataset.cel === cel));
+          });
+          if (cel !== 'skroty' && czeka) { czeka = null; pokazInfo(''); odswiez(); }
+          pamiec.zapisz(KLUCZ_ZAKLADKI_USTAWIEN, cel);
+        }
+        // Legenda w wybranym zakresie; „wszystkie lata” najpierw wczytuje pliki obiektów pozostałych lat
+        async function pokazLegende() {
+          const pole = tlo.querySelector('.lg-tresc');
+          const numer = ++numerLegendy;
+          const wszystkie = !cfg.lata || zakresLegendy === 'wszystko';
+          tlo.querySelectorAll('[data-akcja="lg-zakres"]').forEach(b => b.classList.toggle('aktywny', b.dataset.zakres === zakresLegendy));
+          tlo.querySelectorAll('.lg-rok').forEach(e => { e.textContent = biezacyRok ?? ''; });
+          if (wszystkie && cfg.lata) {
+            pole.innerHTML = '<p class="podpowiedz">Wczytywanie obiektów wszystkich lat…</p>';
+            await wczytajObiektyRoku(null);
+          }
+          if (numer !== numerLegendy || !tlo.isConnected) return;   // w międzyczasie zmieniono zakres albo zamknięto okno
+          pole.innerHTML = legendaHtml(wszystkie);
+        }
+
+        function odswiez() {
+          if (!lista) return;
+          let grupa = null;
+          lista.replaceChildren(...KOMENDY.flatMap(k => {
+            const s = skrotKomendy(k);
+            const wiersz = el('div', { className: 'us-wiersz' },
+              el('span', { textContent: k.nazwa }),
+              el('button', {
+                type: 'button', className: `btn us-klawisz${czeka === k.id ? ' aktywny' : s ? '' : ' brak'}`,
+                textContent: czeka === k.id ? 'Naciśnij klawisz…' : s ? nazwaSkrotu(s) : 'brak',
+                title: 'Kliknij i naciśnij nowy klawisz', dataset: { akcja: 'zmien', komenda: k.id }
+              }),
+              el('button', { type: 'button', className: 'btn us-usun', textContent: '✕', title: 'Usuń skrót', disabled: !s, dataset: { akcja: 'usun', komenda: k.id } })
+            );
+            const naglowekGrupy = k.grupa !== grupa && el('div', { className: 'us-grupa', textContent: k.grupa });
+            grupa = k.grupa;
+            return [naglowekGrupy, wiersz].filter(Boolean);
+          }));
+        }
+        function ustawSkrot(id, s) {
+          const k = KOMENDY.find(x => x.id === id);
+          if (s === k.klawisz) delete zmienioneSkroty[id]; else zmienioneSkroty[id] = s;
+          pamiec.zapisz(KLUCZ_SKROTOW, zmienioneSkroty);
+        }
+
+        const klawisz = e => {
+          if (czeka) {
+            e.preventDefault();
+            e.stopPropagation();
+            if (e.key === 'Escape') { czeka = null; pokazInfo(''); odswiez(); return; }
+            const s = skrotZdarzenia(e);
+            if (!s) return;                   // sam Ctrl / Alt / Shift – czekamy na właściwy klawisz
+            if (ZAREZERWOWANE.has(s)) { pokazInfo(`Klawisza „${nazwaSkrotu(s)}” używa już mapa (rysowanie, zamykanie okien, cofanie). Wybierz inny.`); return; }
+            const inna = KOMENDY.find(x => x.id !== czeka && skrotKomendy(x) === s);
+            if (inna) ustawSkrot(inna.id, '');
+            ustawSkrot(czeka, s);
+            pokazInfo(inna ? `„${nazwaSkrotu(s)}” był przypisany do komendy „${inna.nazwa}” – ta komenda nie ma już skrótu.` : '');
+            czeka = null;
+            odswiez();
+            odswiezPodpowiedziSkrotow();
+            return;
+          }
+          if (e.key === 'Escape') { e.stopPropagation(); zamknij(); }
+        };
+        const zamknij = () => { tlo.remove(); document.removeEventListener('keydown', klawisz, true); $('ustawienia-przycisk')?.focus(); };
+        document.addEventListener('keydown', klawisz, true);
+        tlo.addEventListener('click', e => {
+          if (e.target === tlo) { zamknij(); return; }
+          const cel = e.target.closest('[data-akcja]');
+          const akcja = cel?.dataset.akcja;
+          if (akcja === 'zamknij') zamknij();
+          else if (akcja === 'zakladka') pokazZakladke(cel.dataset.cel);
+          else if (akcja === 'lg-zakres') { zakresLegendy = cel.dataset.zakres; pokazLegende(); }
+          else if (akcja === 'zmien') { czeka = czeka === cel.dataset.komenda ? null : cel.dataset.komenda; pokazInfo(''); odswiez(); }
+          else if (akcja === 'usun') { ustawSkrot(cel.dataset.komenda, ''); czeka = null; pokazInfo(''); odswiez(); odswiezPodpowiedziSkrotow(); }
+          else if (akcja === 'domyslne') {
+            zmienioneSkroty = {};
+            pamiec.usun(KLUCZ_SKROTOW);
+            czeka = null;
+            pokazInfo('Przywrócono domyślne skróty.');
+            odswiez();
+            odswiezPodpowiedziSkrotow();
+          }
+        });
+        odswiez();
+        pokazZakladke(zakladka ?? pamiec.czytaj(KLUCZ_ZAKLADKI_USTAWIEN, 'legenda'));
+        pokazLegende();
+        tlo.querySelector('[data-akcja="zamknij"]').focus();
+      }
+      $('ustawienia-przycisk')?.addEventListener('click', () => oknoUstawien());
+      otworzLegende = () => oknoUstawien('legenda');
+    }
+
     // ---------- Start ----------
     wczytajPodklad();
     ustawZakladke(cfg.zakladki[0]);
@@ -3508,7 +4438,7 @@
     narysujPunkty();
     zasiejSzlaki();
     zasiejKoloryPanstw();
-    if (cfg.dane) wczytajPunktyMapy();
+    if (cfg.dane) wczytanieSymboli.then(wczytajPunktyMapy);    // stałe punkty mogą mieć symbole
   }
 
   window.MojaMapa = { start };

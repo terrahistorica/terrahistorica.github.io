@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8">
+<title>Źródła danych gospodarczych 1900–2019</title>
+<style>
+  @page { size: A4; margin: 14mm 13mm 16mm 13mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", Calibri, Arial, sans-serif; font-size: 9.2pt; line-height: 1.38; color: #1d2733; margin: 0; }
+  a { color: #1f5fa8; text-decoration: none; }
+  h1 { font-size: 21pt; margin: 0 0 2mm; color: #12304f; letter-spacing: -0.2pt; }
+  h2 { font-size: 13.5pt; color: #12304f; border-bottom: 1.6pt solid #12304f; padding-bottom: 1mm; margin: 7mm 0 3mm; break-after: avoid; }
+  h3 { font-size: 10.6pt; color: #12304f; margin: 5mm 0 1.5mm; break-after: avoid; }
+  h4 { font-size: 9.6pt; margin: 3.5mm 0 1mm; color: #2c4a6b; break-after: avoid; }
+  p { margin: 0 0 2mm; }
+  .naglowek { border-left: 5pt solid #12304f; padding: 1mm 0 1mm 4mm; margin-bottom: 4mm; }
+  .podtytul { font-size: 11pt; color: #3d5672; margin-bottom: 1.5mm; }
+  .meta { font-size: 8.4pt; color: #5b6b7d; }
+  .ramka { background: #f1f5fa; border: 0.8pt solid #c9d6e5; border-radius: 3pt; padding: 3mm 4mm; margin: 2mm 0 3mm; }
+  .ramka ul { margin: 0; padding-left: 4.5mm; } .ramka li { margin-bottom: 1.2mm; }
+  ul.lista { margin: 0 0 2mm; padding-left: 4.5mm; } ul.lista li { margin-bottom: 1mm; }
+  .spis { columns: 2; column-gap: 8mm; font-size: 8.8pt; margin: 0; padding-left: 4.5mm; }
+  table { width: 100%; border-collapse: collapse; margin: 1mm 0 2mm; }
+  th { background: #12304f; color: #fff; font-weight: 600; text-align: left; padding: 1.3mm 1.6mm; font-size: 8.2pt; }
+  td { padding: 1.3mm 1.6mm; vertical-align: top; border-bottom: 0.6pt solid #d8e0ea; }
+  tbody tr:nth-child(even) td { background: #f7f9fc; }
+  tr { break-inside: avoid; }
+  thead { display: table-header-group; }
+  .tz { font-size: 8.2pt; }
+  .tz .kn { width: 31%; } .tz .kl { width: 13%; } .tz .kz { width: 35%; } .tz .kd { width: 21%; font-size: 7.8pt; }
+  .url { font-family: Consolas, "Courier New", monospace; font-size: 7.1pt; word-break: break-all; color: #1f5fa8; }
+  .brakurl { color: #777; font-family: inherit; font-style: italic; }
+  .uw { margin-top: 0.8mm; font-style: italic; color: #4a5a6c; font-size: 7.8pt; }
+  .gw { color: #c98a00; }
+  .czat { display: inline-block; font-size: 6.6pt; font-weight: 700; color: #6b3fa0; border: 0.7pt solid #6b3fa0; border-radius: 2pt; padding: 0 1mm; vertical-align: 1pt; }
+  .st { display: inline-block; margin-top: 0.8mm; font-size: 6.9pt; padding: 0.2mm 1.2mm; border-radius: 2pt; line-height: 1.3; }
+  .st-ok { background: #e3f3e6; color: #1e6b32; }
+  .st-blok { background: #fff2d6; color: #8a5a00; }
+  .st-czas, .st-brak { background: #ececec; color: #4d4d4d; }
+  .st-ksiazka { background: #eef0f6; color: #4a4f66; }
+  .nr { color: #6b84a0; font-weight: 600; margin-right: 1mm; }
+  .ile { font-size: 7.6pt; font-weight: 600; color: #fff; background: #6b84a0; border-radius: 6pt; padding: 0 1.6mm; vertical-align: 1pt; }
+  .opis { color: #3d5672; font-size: 8.6pt; }
+  .tw { font-size: 7.9pt; }
+  .tw td { padding: 1.1mm 1.3mm; } .tw th { font-size: 7.6pt; padding: 1.2mm 1.3mm; }
+  .tw .m { width: 16%; } .tw .z { width: 20%; } .tw .o { width: 16%; }
+  .pz { font-size: 9pt; margin-right: 0.8mm; }
+  .pz3 { color: #1e7a3c; } .pz2 { color: #2f7fbf; } .pz1 { color: #c98a00; } .pz0 { color: #b9b9b9; }
+  .legenda { font-size: 8pt; color: #3d5672; margin: 1mm 0 2mm; }
+  .legenda span { margin-right: 4mm; }
+  .tp { font-size: 8.1pt; } .tp .a { width: 25%; } .tp .b { width: 33%; } .tp .c { width: 30%; } .tp .d { width: 12%; }
+  .oc { font-size: 7.3pt; font-weight: 700; padding: 0.2mm 1.2mm; border-radius: 2pt; white-space: nowrap; }
+  .oc-błąd { background: #fde4e1; color: #a02a1a; } .oc-pominięcie, .oc-nieścisłość { background: #fff2d6; color: #8a5a00; }
+  .oc-uzupełnienie, .oc-doprecyzowanie { background: #e6eef8; color: #1f4f8a; }
+  .dwie { font-size: 8.3pt; } .dwie td:first-child { width: 22%; font-weight: 600; color: #2c4a6b; }
+  .nowa { break-before: page; }
+  .stat { display: flex; gap: 3mm; margin: 2mm 0 1mm; }
+  .stat div { flex: 1; background: #fff; border: 0.8pt solid #c9d6e5; border-radius: 3pt; padding: 2mm; text-align: center; }
+  .stat b { display: block; font-size: 15pt; color: #12304f; line-height: 1.1; }
+  .stat span { font-size: 7.6pt; color: #5b6b7d; }
+</style></head><body>
+
+<div class="naglowek">
+  <h1>Mapa gospodarcza świata 1900–2019</h1>
+  <div class="podtytul">Źródła danych, ocena założeń z rozmowy z ChatGPT i plan prac</div>
+  <div class="meta">Stan na 4 grudnia 2026 · 152 źródeł w 16 rozdziałach · 150 adresów sprawdzonych automatycznie 4 grudnia 2026</div>
+</div>
+
+<div class="stat">
+  <div><b>152</b><span>źródeł</span></div>
+  <div><b>47</b><span>kluczowych (★)</span></div>
+  <div><b>19</b><span>z rozmowy z ChatGPT</span></div>
+  <div><b>139</b><span>adresów odpowiada</span></div>
+  <div><b>9</b><span>blokuje automaty (strony istnieją)</span></div>
+  <div><b>2</b><span>chwilowo niedostępne</span></div>
+</div>
+
+<h2>1. Najważniejsze w skrócie</h2>
+<div class="ramka"><ul>
+  <li>Rozmowa z ChatGPT dobrze opisuje, <b>co</b> mapa gospodarcza może zawierać (25 punktów), ale opisuje <b>świat współczesny</b>: oś czasu od 1960 r., wskaźniki w większości dostępne dopiero po 1990–2000 r., organizacje wyłącznie współczesne.</li>
+  <li>Dla lat 1900–2019 da się zbudować <b>spójny rdzeń dla wszystkich państw</b>: PKB i ludność (Maddison), stal i energia (COW NMC), handel (Federico-Tena do 1938, TRADHIST do 2014), dług publiczny (MFW PFMH), technologie (CHAT), organizacje (COW IGO), granice (CShapes – z tymi samymi kodami GW co mapy projektu).</li>
+  <li><b>Najsłabiej pokryte są lata 1946–1959</b>: bazy historyczne kończą się zwykle na 1938 r., a współczesne zaczynają w 1960 r. Tu pomagają PWT (od 1950), MFW IFS (od 1948), TRADHIST i roczniki ONZ.</li>
+  <li>Część punktów czatu nie ma sensu przed 1990 r. (AI, 5G, e-commerce, startupy, IHDI, GII, roboty) – takie warstwy powinny pojawiać się dopiero od roku, w którym dane istnieją.</li>
+  <li>W czacie <b>brakuje gospodarki historycznej</b>: kolonii i imperiów, standardu złota i bloków walutowych, gospodarki wojennej, Wielkiego Kryzysu, gospodarek planowych i RWPG, dekolonizacji, kryzysów naftowych (rozdz. 2.3).</li>
+  <li><b>Błędy czatu</b>: zakłada React i Vite (projekt to statyczny HTML z Leafletem i wspólnym silnikiem), oś od 1960 r., USMCA i RCEP (obowiązują od 2020 i 2022 r.); nie zaznacza, że IEA jest w większości płatna, a OpenStreetMap i Natural Earth pokazują tylko stan dzisiejszy.</li>
+  <li><b>Weryfikacja</b>: z 150 adresów 139 odpowiada, 9 blokuje automatyczne sprawdzanie (strony istnieją), 2 było chwilowo niedostępnych (adresy oficjalne). Nieaktualne adresy poprawiono, zlikwidowane serwisy opisano w aneksie A.</li>
+</ul></div>
+
+<h3>Spis treści</h3>
+<ol class="spis">
+  <li>Najważniejsze w skrócie</li>
+  <li>Ocena rozmowy z ChatGPT</li>
+  <li>Co mapa powinna zawierać i od kiedy są dane</li>
+  <li>Źródła danych (16 rozdziałów)</li>
+  <li>Metodologia: jak łączyć dane z mapą</li>
+  <li>Etapy prac</li>
+  <li style="list-style:none">A. Źródła przeniesione lub niedostępne</li>
+  <li style="list-style:none">B. Metoda weryfikacji</li>
+</ol>
+
+<h2 class="nowa">2. Ocena rozmowy z ChatGPT</h2>
+<p>Rozmowa „Tworzenie mapy gospodarczej” zawiera 25 punktów: wskaźniki, strukturę gospodarki, handel, surowce, energetykę, rolnictwo, przemysł, transport, poziom życia, rynek pracy, finanse, technologię, organizacje, strefy wpływów, przedsiębiorstwa, turystykę, środowisko, stabilność, regiony, oś czasu, funkcje interaktywne, panel państwa, źródła danych, metadane i kolejność prac. Zakres tematyczny jest dobry i warto go zachować – poniżej to, co trzeba poprawić, żeby pasował do mapy 1900–2019.</p>
+
+<h3>2.1 Co jest trafne i warto zachować</h3>
+<ul class="lista"><li>Podział na <b>mapy tematyczne</b>, <b>profil państwa</b> (panel po kliknięciu) i <b>mapy zależności</b> (strzałki handlu, inwestycji).</li><li><b>Handel jako rdzeń projektu</b>: partnerzy, struktura towarowa, strzałki o grubości zależnej od wartości wymiany.</li><li>Osobne warstwy dla <b>wydobycia</b> i <b>przetwórstwa</b> surowców.</li><li>Obiekty infrastruktury z <b>rokiem uruchomienia, zamknięcia i statusem</b> – to dokładnie pozwala pokazać je na osi czasu, tak jak znaczniki w mapie historycznej.</li><li><b>Wpływy gospodarcze liczone z danych</b>, z kategoriami „wpływy mieszane”, „niezależność” i „brak danych”, bez przypisywania państw na siłę.</li><li><b>Kalendarium wydarzeń gospodarczych</b>: kryzysy, hiperinflacje, bankructwa państw, reformy walutowe, nacjonalizacje, transformacje.</li><li><b>Metadane każdej wartości</b> (źródło, jednostka, rok, status: dane, szacunek, prognoza), zasada „<b>brak danych to nie zero</b>”, rozróżnianie cen bieżących i stałych.</li><li><b>Symulacje</b> oznaczone jako symulacje; <b>gospodarka regionalna</b> (województwa, stany); <b>automatyczny import</b> zamiast ręcznego przepisywania – zgodnie z narzędziami mapy historycznej.</li></ul>
+
+<h3>2.2 Co jest błędne albo wymaga poprawki</h3>
+<table class="tp"><thead><tr><th>Twierdzenie czatu</th><th>Stan faktyczny</th><th>Co zrobić</th><th>Ocena</th></tr></thead><tbody>
+<tr><td class="a">„Budujesz stronę w React i Vite” (punkt 25)</td><td class="b">Projekt to statyczne strony HTML z Leafletem i Turfem, wspólnym silnikiem <i>wspolne/silnik.js</i> i danymi w plikach JSON.</td><td class="c">Etapy prac dopasować do obecnego silnika i skryptów Node (rozdz. 6).</td><td class="d"><span class="oc oc-błąd">błąd</span></td></tr><tr><td class="a">Oś czasu „od 1960 roku do współczesności” (punkt 20)</td><td class="b">Mapa obejmuje lata 1900–2019 (120 map granic w <i>lata/</i>).</td><td class="c">Rdzeń wskaźników budować od 1900 r. z baz historycznych (rozdz. 3 i 4).</td><td class="d"><span class="oc oc-błąd">błąd</span></td></tr><tr><td class="a">IEA jako źródło danych o energetyce</td><td class="b">Pełne bilanse IEA są płatne; bezpłatne są tylko skrócone zestawienia.</td><td class="c">Energy Institute (od 1965), OWID energy, Shift / Etemad (od 1900), COW NMC.</td><td class="d"><span class="oc oc-pominięcie">pominięcie</span></td></tr><tr><td class="a">OpenStreetMap i Natural Earth jako źródła infrastruktury i granic</td><td class="b">Oba pokazują tylko stan dzisiejszy, bez dat.</td><td class="c">OpenHistoricalMap, GEM i IAEA PRIS (daty uruchomienia), własne granice <i>lata/*.geojson</i>.</td><td class="d"><span class="oc oc-nieścisłość">nieścisłość</span></td></tr><tr><td class="a">HDI i IHDI jako miary poziomu życia</td><td class="b">HDI UNDP istnieje od 1990 r., IHDI od 2010 r.</td><td class="c">Dla 1900–1989 historyczny HDI L. Pradosa de la Escosury (1870–2020).</td><td class="d"><span class="oc oc-uzupełnienie">uzupełnienie</span></td></tr><tr><td class="a">23 organizacje gospodarcze (UE, USMCA, RCEP, BRICS, AIIB…)</td><td class="b">Prawie wszystkie powstały po 1960 r. USMCA weszła w życie w 2020 r., a RCEP w 2022 r. – obie są poza zakresem mapy (w 2019 r. obowiązywała NAFTA).</td><td class="c">Dodać bloki historyczne (rozdz. 2.3); USMCA i RCEP zastąpić NAFTA lub pominąć.</td><td class="d"><span class="oc oc-błąd">błąd</span></td></tr><tr><td class="a">„Niemal 16 tys. szeregów” w API Banku Światowego</td><td class="b">Prawda dla całego API (wszystkie bazy), ale sam WDI ma ok. 1,5 tys. wskaźników, w większości od 1960 r. lub później.</td><td class="c">Liczyć wskaźniki faktycznie dostępne dla danego okresu.</td><td class="d"><span class="oc oc-doprecyzowanie">doprecyzowanie</span></td></tr><tr><td class="a">„Ponad 6 tys. produktów” w Harvard Atlas</td><td class="b">To suma dwóch klasyfikacji: HS (ok. 5 tys., od 1995) i SITC (ok. 700, od 1962).</td><td class="c">Dla lat 1962–1994 tylko SITC; przed 1962 – Federico-Tena i roczniki.</td><td class="d"><span class="oc oc-doprecyzowanie">doprecyzowanie</span></td></tr><tr><td class="a">Cel: 300–500 wskaźników</td><td class="b">Realne dla lat 1990–2019. Dla 1900–1945 pełne pokrycie wszystkich państw ma kilkanaście–kilkadziesiąt wskaźników.</td><td class="c">Liczba warstw zależna od roku; brak danych pokazywać na szaro.</td><td class="d"><span class="oc oc-nieścisłość">nieścisłość</span></td></tr><tr><td class="a">Model wpływów: handel, FDI, technologia, surowce, dług, infrastruktura</td><td class="b">Dane o FDI i długu zagranicznym zaczynają się ok. 1970 r., inwestycje infrastrukturalne mocarstw – ok. 2000 r.</td><td class="c">1900–1945: przynależność kolonialna, udział w handlu, bloki walutowe; 1946–1989: bloki, RWPG, pomoc USA; od 1990: model z czatu.</td><td class="d"><span class="oc oc-uzupełnienie">uzupełnienie</span></td></tr><tr><td class="a">Terytoria sporne i zależne (Tajwan, Kosowo, Hongkong…)</td><td class="b">Trafne, ale w historii problem jest większy: kolonie, protektoraty, mandaty, państwa, które przestały istnieć.</td><td class="c">Zasady w rozdz. 5 (kody, granice, kolonie).</td><td class="d"><span class="oc oc-uzupełnienie">uzupełnienie</span></td></tr>
+</tbody></table>
+
+<h3>2.3 Czego w czacie brakuje – gospodarka lat 1900–1990</h3>
+<h4>Bloki, systemy i organizacje historyczne (warstwy obszarów z datami)</h4>
+<table class="dwie"><tbody><tr><td>Systemy walutowe</td><td>standard złota (do 1914, przywracany w latach 20., porzucany 1931–1936) · blok złota 1933–1936 · Łacińska Unia Monetarna 1865–1927 · Skandynawska Unia Monetarna 1873–1914 (formalnie do 1972) · strefa szterlingowa 1931–1972 · strefa franka (CFA od 1945) · system z Bretton Woods 1944–1971/73 · Europejski System Walutowy 1979 · strefa euro 1999</td></tr><tr><td>Preferencje i unie celne</td><td>preferencje imperialne z Ottawy 1932 · Benelux 1948 · GATT 1948–1994 · EWG 1958 · EFTA 1960 · LAFTA 1960 (ALADI 1980) · Wspólny Rynek Ameryki Środkowej 1960 · Pakt Andyjski 1969 · CARICOM 1973 · NAFTA 1994 · Mercosur 1991</td></tr><tr><td>Bloki polityczno-gospodarcze</td><td>imperia kolonialne (brytyjskie, francuskie, holenderskie, belgijskie, portugalskie, hiszpańskie, włoskie, japońskie, niemieckie do 1919) · Wielka Wschodnioazjatycka Strefa Współdobrobytu 1940–1945 · OEEC i Plan Marshalla 1948–1952 (OEEC → OECD 1961) · RWPG 1949–1991 · EWWiS 1952 · Ruch Państw Niezaangażowanych 1961</td></tr><tr><td>Organizacje surowcowe i finansowe</td><td>MFW i Bank Światowy 1945 · BIS 1930 · OPEC 1960 · OAPEC 1968 · międzynarodowe porozumienia surowcowe (cyna, kawa, kakao, cukier, pszenica – od lat 30.)</td></tr></tbody></table>
+<h4>Wydarzenia i zjawiska do kalendarium i warstw</h4>
+<table class="dwie"><tbody><tr><td>Gospodarka wojenna</td><td>produkcja zbrojeniowa 1914–1918 i 1939–1945 · Lend-Lease 1941–1945 · reparacje po I wojnie (plan Dawesa 1924, plan Younga 1929, moratorium Hoovera 1931) i po II wojnie · blokady morskie</td></tr><tr><td>Wielki Kryzys</td><td>1929–1933: spadek PKB i produkcji, bezrobocie, załamanie handlu o ok. dwie trzecie wartości, cła Smoot-Hawley 1930, odejście od złota</td></tr><tr><td>Hiperinflacje</td><td>Austria 1921–1922 · Niemcy 1922–1923 · Polska i Węgry 1923–1924 · ZSRR 1922–1924 · Grecja 1941–1944 · Węgry 1945–1946 (największa w historii) · Chiny 1947–1949 · Boliwia 1984–1985 · Argentyna i Peru 1989–1990 · Jugosławia 1992–1994 · Zimbabwe 2007–2008 · Wenezuela od 2016</td></tr><tr><td>Gospodarki planowe</td><td>ZSRR od 1928 (plany pięcioletnie), blok wschodni od 1945–1949, Chiny od 1953. Statystyka tych krajów podaje „dochód narodowy wytworzony” (NMP), nie PKB – do porównań używać rekonstrukcji (rozdz. 5).</td></tr><tr><td>Nacjonalizacje i dekolonizacja</td><td>ropa w Meksyku 1938 · Iran 1951 · Kanał Sueski 1956 · Kuba 1959–1960 · miedź w Chile 1971 · ropa w Libii, Iraku i Arabii Saudyjskiej 1971–1980 · dekolonizacja 1945–1975 i nowe waluty</td></tr><tr><td>Kryzysy po 1970</td><td>koniec Bretton Woods 1971 · kryzysy naftowe 1973 i 1979 · kryzys zadłużenia Ameryki Łacińskiej 1982 · transformacja 1989–1991 · kryzys azjatycki 1997 · Rosja 1998 · Argentyna 2001 · kryzys światowy 2008 · strefa euro 2010–2012</td></tr></tbody></table>
+
+<h2 class="nowa">3. Co mapa powinna zawierać i od kiedy są dane</h2>
+<p>Zakres z rozmowy z ChatGPT pogrupowany według rodzaju danych i uzupełniony o gospodarkę historyczną. Dla każdego okresu: dostępność danych i główne źródła (szczegóły w rozdziale 4).</p>
+<div class="legenda"><span><span class="pz pz3">●</span> pełne – większość państw</span><span><span class="pz pz2">◑</span> częściowe – główne państwa lub szacunki</span><span><span class="pz pz1">◔</span> szczątkowe – wybrane kraje, roczniki</span><span><span class="pz pz0">○</span> brak</span></div>
+<table class="tw"><thead><tr><th class="m">Moduł</th><th class="z">Zawartość</th><th class="o">1900–1945</th><th class="o">1946–1959</th><th class="o">1960–1989</th><th class="o">1990–2019</th></tr></thead><tbody>
+<tr><td class="m"><b>PKB i ludność</b></td><td class="z">PKB nominalne i PPP, per capita, wzrost, udział w świecie, ludność</td><td class="o"><span class="pz pz3">●</span>Maddison</td><td class="o"><span class="pz pz3">●</span>Maddison, PWT (od 1950)</td><td class="o"><span class="pz pz3">●</span>Bank Światowy, PWT</td><td class="o"><span class="pz pz3">●</span>Bank Światowy, MFW, PWT</td></tr><tr><td class="m"><b>Ceny i finanse publiczne</b></td><td class="z">inflacja, dług publiczny do PKB, dochody i wydatki państwa, podatki</td><td class="o"><span class="pz pz2">◑</span>JST, Clio-Infra, MFW PFMH</td><td class="o"><span class="pz pz2">◑</span>MFW PFMH, IFS (od 1948)</td><td class="o"><span class="pz pz3">●</span>MFW, Bank Światowy</td><td class="o"><span class="pz pz3">●</span>MFW WEO, OECD</td></tr><tr><td class="m"><b>Rynek pracy</b></td><td class="z">zatrudnienie wg sektorów, bezrobocie, płace, czas pracy</td><td class="o"><span class="pz pz1">◔</span>Mitchell, roczniki ILO (od 1935)</td><td class="o"><span class="pz pz2">◑</span>GGDC 10-Sector</td><td class="o"><span class="pz pz2">◑</span>GGDC, OECD</td><td class="o"><span class="pz pz3">●</span>ILOSTAT, Bank Światowy</td></tr><tr><td class="m"><b>Struktura gospodarki</b></td><td class="z">udział rolnictwa, przemysłu i usług w PKB i zatrudnieniu</td><td class="o"><span class="pz pz1">◔</span>GGDC Historical NA (wybrane kraje)</td><td class="o"><span class="pz pz2">◑</span>GGDC</td><td class="o"><span class="pz pz3">●</span>Bank Światowy, GGDC</td><td class="o"><span class="pz pz3">●</span>Bank Światowy, GGDC ETD</td></tr><tr><td class="m"><b>Handel – wartości i partnerzy</b></td><td class="z">eksport, import, bilans, strzałki do partnerów</td><td class="o"><span class="pz pz3">●</span>Federico-Tena (do 1938), TRADHIST, RICardo</td><td class="o"><span class="pz pz3">●</span>TRADHIST, COW Trade, MFW (od 1948)</td><td class="o"><span class="pz pz3">●</span>TRADHIST, MFW IMTS, Comtrade</td><td class="o"><span class="pz pz3">●</span>Comtrade, BACI</td></tr><tr><td class="m"><b>Handel – produkty</b></td><td class="z">czym kraje handlują (struktura towarowa)</td><td class="o"><span class="pz pz2">◑</span>Federico-Tena, roczniki Ligi Narodów</td><td class="o"><span class="pz pz1">◔</span>roczniki ONZ</td><td class="o"><span class="pz pz3">●</span>Harvard Atlas (SITC od 1962)</td><td class="o"><span class="pz pz3">●</span>Harvard Atlas, BACI (HS)</td></tr><tr><td class="m"><b>Umowy, cła, sankcje</b></td><td class="z">unie celne, umowy o wolnym handlu, cła, sankcje</td><td class="o"><span class="pz pz1">◔</span>opisowo; cła w TRADHIST</td><td class="o"><span class="pz pz2">◑</span>GATT, DESTA, TIES</td><td class="o"><span class="pz pz3">●</span>DESTA, GSDB, TIES</td><td class="o"><span class="pz pz3">●</span>WTO RTA, WITS, GSDB</td></tr><tr><td class="m"><b>Surowce</b></td><td class="z">wydobycie i rezerwy wg surowców i krajów</td><td class="o"><span class="pz pz2">◑</span>USGS DS140, Mitchell, Liga Narodów</td><td class="o"><span class="pz pz2">◑</span>USGS Minerals Yearbook</td><td class="o"><span class="pz pz3">●</span>USGS, BGS (od 1970)</td><td class="o"><span class="pz pz3">●</span>USGS, BGS</td></tr><tr><td class="m"><b>Energia</b></td><td class="z">produkcja, zużycie, miks, elektryczność</td><td class="o"><span class="pz pz2">◑</span>COW NMC, Etemad / Shift</td><td class="o"><span class="pz pz2">◑</span>COW NMC, ONZ (od 1950)</td><td class="o"><span class="pz pz3">●</span>Energy Institute (od 1965), OWID</td><td class="o"><span class="pz pz3">●</span>Energy Institute, Ember, EIA</td></tr><tr><td class="m"><b>Obiekty: elektrownie, kopalnie, rurociągi</b></td><td class="z">punkty i linie na mapie z datą uruchomienia i zamknięcia</td><td class="o"><span class="pz pz1">◔</span>OpenHistoricalMap, ręcznie</td><td class="o"><span class="pz pz2">◑</span>IAEA PRIS (od 1954), GEM</td><td class="o"><span class="pz pz3">●</span>GEM, IAEA PRIS</td><td class="o"><span class="pz pz3">●</span>GEM, PRIS, WRI</td></tr><tr><td class="m"><b>Rolnictwo</b></td><td class="z">uprawy, hodowla, plony, regiony rolnicze</td><td class="o"><span class="pz pz2">◑</span>roczniki IIA (1910–1947), HYDE</td><td class="o"><span class="pz pz1">◔</span>roczniki FAO, HYDE</td><td class="o"><span class="pz pz3">●</span>FAOSTAT (od 1961)</td><td class="o"><span class="pz pz3">●</span>FAOSTAT, USDA</td></tr><tr><td class="m"><b>Przemysł</b></td><td class="z">stal, samochody, statki, cement, wartość dodana branż</td><td class="o"><span class="pz pz2">◑</span>stal: COW (wszystkie państwa); inne: CHAT, Mitchell</td><td class="o"><span class="pz pz2">◑</span>COW, CHAT</td><td class="o"><span class="pz pz2">◑</span>UNIDO (od 1963), CHAT</td><td class="o"><span class="pz pz3">●</span>UNIDO, worldsteel, OICA</td></tr><tr><td class="m"><b>Transport</b></td><td class="z">koleje, floty handlowe, kanały, porty, lotnictwo</td><td class="o"><span class="pz pz2">◑</span>CHAT, Lloyd's Register</td><td class="o"><span class="pz pz2">◑</span>CHAT, Lloyd's Register</td><td class="o"><span class="pz pz3">●</span>CHAT, UNCTAD (od 1968)</td><td class="o"><span class="pz pz3">●</span>UNCTAD, Bank Światowy</td></tr><tr><td class="m"><b>Technologia</b></td><td class="z">telegraf, telefon, elektryczność, radio, TV, komputery, internet, patenty</td><td class="o"><span class="pz pz3">●</span>CHAT, WIPO</td><td class="o"><span class="pz pz3">●</span>CHAT, WIPO</td><td class="o"><span class="pz pz3">●</span>CHAT, ITU, WIPO</td><td class="o"><span class="pz pz3">●</span>ITU, WIPO, GII (od 2007)</td></tr><tr><td class="m"><b>Poziom życia</b></td><td class="z">historyczny HDI, długość życia, wykształcenie, ubóstwo, nierówności, płace realne</td><td class="o"><span class="pz pz2">◑</span>Prados de la Escosura, Clio-Infra, Moatsos, WID (część)</td><td class="o"><span class="pz pz2">◑</span>jw. + Barro-Lee (od 1950)</td><td class="o"><span class="pz pz3">●</span>jw. + SWIID (od 1960)</td><td class="o"><span class="pz pz3">●</span>UNDP HDI, Bank Światowy, WID</td></tr><tr><td class="m"><b>Finanse i waluty</b></td><td class="z">system walutowy, kursy, kryzysy, bankructwa państw, rezerwy złota</td><td class="o"><span class="pz pz2">◑</span>Reinhart-Rogoff, JST, Liga Narodów</td><td class="o"><span class="pz pz2">◑</span>IRR (od 1940), MFW IFS (od 1948)</td><td class="o"><span class="pz pz3">●</span>MFW IFS, BIS, Laeven-Valencia (od 1970)</td><td class="o"><span class="pz pz3">●</span>MFW IFS, BIS</td></tr><tr><td class="m"><b>Inwestycje i pomoc</b></td><td class="z">inwestycje zagraniczne (FDI), pomoc, przekazy emigrantów</td><td class="o"><span class="pz pz1">◔</span>opisowo</td><td class="o"><span class="pz pz2">◑</span>Greenbook (pomoc USA od 1946)</td><td class="o"><span class="pz pz2">◑</span>UNCTAD FDI (od 1970)</td><td class="o"><span class="pz pz3">●</span>UNCTAD, Bank Światowy</td></tr><tr><td class="m"><b>Organizacje i bloki</b></td><td class="z">członkostwo rok po roku, także bloki historyczne (rozdz. 2.3)</td><td class="o"><span class="pz pz3">●</span>COW IGO + bloki z rozdz. 2.3</td><td class="o"><span class="pz pz3">●</span>COW IGO</td><td class="o"><span class="pz pz3">●</span>COW IGO</td><td class="o"><span class="pz pz2">◑</span>COW IGO do 2014, dalej ręcznie</td></tr><tr><td class="m"><b>Strefy wpływów</b></td><td class="z">imperia, bloki, zależność handlowa i finansowa</td><td class="o"><span class="pz pz3">●</span>imperia kolonialne (CShapes, COLDAT) + handel</td><td class="o"><span class="pz pz2">◑</span>bloki, pomoc USA, RWPG</td><td class="o"><span class="pz pz2">◑</span>handel, pomoc, bloki</td><td class="o"><span class="pz pz3">●</span>handel, FDI, dług</td></tr><tr><td class="m"><b>Instytucje i stabilność</b></td><td class="z">ustrój, korupcja, wolność gospodarcza, ryzyko</td><td class="o"><span class="pz pz3">●</span>V-Dem</td><td class="o"><span class="pz pz3">●</span>V-Dem</td><td class="o"><span class="pz pz3">●</span>V-Dem, Fraser (od 1970)</td><td class="o"><span class="pz pz3">●</span>jw. + Heritage, CPI, WGI</td></tr><tr><td class="m"><b>Środowisko i katastrofy</b></td><td class="z">emisje CO₂ i gazów, użytkowanie ziemi, straty z katastrof</td><td class="o"><span class="pz pz2">◑</span>emisje: Global Carbon Budget, PRIMAP; HYDE; katastrofy szczątkowo</td><td class="o"><span class="pz pz2">◑</span>jw.</td><td class="o"><span class="pz pz3">●</span>jw. + EDGAR (od 1970); EM-DAT</td><td class="o"><span class="pz pz3">●</span>EDGAR, EM-DAT</td></tr><tr><td class="m"><b>Regiony</b></td><td class="z">PKB regionów, stany, województwa</td><td class="o"><span class="pz pz2">◑</span>Europa: Rosés-Wolf; USA: BEA (od 1929)</td><td class="o"><span class="pz pz2">◑</span>jw.</td><td class="o"><span class="pz pz2">◑</span>jw. + DOSE (od 1960)</td><td class="o"><span class="pz pz3">●</span>Eurostat, GUS BDL, DOSE</td></tr><tr><td class="m"><b>Przedsiębiorstwa</b></td><td class="z">największe firmy: przychody, zatrudnienie, siedziby</td><td class="o"><span class="pz pz1">◔</span>opisowo (największe koncerny epoki)</td><td class="o"><span class="pz pz2">◑</span>Fortune 500 – tylko USA (od 1955)</td><td class="o"><span class="pz pz2">◑</span>Fortune 500</td><td class="o"><span class="pz pz3">●</span>Fortune Global 500 (od 1995), Forbes</td></tr><tr><td class="m"><b>Turystyka i usługi</b></td><td class="z">turyści, przychody z turystyki, eksport usług</td><td class="o"><span class="pz pz0">○</span><span style="color:#999">brak</span></td><td class="o"><span class="pz pz1">◔</span>roczniki ONZ</td><td class="o"><span class="pz pz2">◑</span>usługi od 1980 (Atlas, UNCTAD)</td><td class="o"><span class="pz pz3">●</span>Bank Światowy WDI (od 1995)</td></tr><tr><td class="m"><b>Wskaźniki wyłącznie współczesne</b></td><td class="z">AI, 4G/5G, centra danych, startupy, e-commerce, roboty, GII, IHDI, ceny mieszkań do dochodów</td><td class="o"><span class="pz pz0">○</span><span style="color:#999">brak</span></td><td class="o"><span class="pz pz0">○</span><span style="color:#999">brak</span></td><td class="o"><span class="pz pz0">○</span><span style="color:#999">brak</span></td><td class="o"><span class="pz pz2">◑</span>od 1993–2015, zależnie od wskaźnika</td></tr>
+</tbody></table>
+
+<h2 class="nowa">4. Źródła danych</h2>
+<p>Wszystkie źródła, które znalazłem i sprawdziłem, w 16 rozdziałach tematycznych. <span class="gw">★</span> – źródło kluczowe dla mapy · <span class="czat">czat</span> – wymienione w rozmowie z ChatGPT · plakietka pod rodzajem dostępu – wynik sprawdzenia adresu 4 grudnia 2026. Adresy w PDF są klikalne.</p>
+<section class="zr">
+    <h3><span class="nr">4.1</span> Bazy wymienione w rozmowie z ChatGPT – zweryfikowane <span class="ile">20</span></h3>
+    <p class="opis">Wszystkie istnieją i są wiarygodne, ale prawie wszystkie zaczynają się dopiero w latach 1960–1995. Dla lat 1900–1959 trzeba je uzupełnić źródłami z kolejnych rozdziałów.</p>
+    <table class="tz"><thead><tr><th>Źródło i adres</th><th>Lata</th><th>Zawartość</th><th>Dostęp · weryfikacja</th></tr></thead><tbody><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>World Bank – World Development Indicators (WDI) i API</b> <span class="czat">czat</span><br><a href="https://data.worldbank.org" class="url">data.worldbank.org</a></td>
+      <td class="kl">1960–</td>
+      <td class="kz">PKB, DNB, handel, dług zagraniczny, ludność, energia, rolnictwo, edukacja; ok. 1,5 tys. wskaźników w WDI, ok. 16 tys. szeregów w API</td>
+      <td class="kd">bezpłatny, API<br><span class="st st-ok">odpowiada (w przeglądarce)</span></td></tr><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>IMF World Economic Outlook (WEO)</b> <span class="czat">czat</span><br><a href="https://www.imf.org/en/Publications/WEO/weo-database" class="url">www.imf.org/en/Publications/WEO/weo-database</a></td>
+      <td class="kl">1980–</td>
+      <td class="kz">PKB nominalne i PPP, wzrost, inflacja, bezrobocie, dług i deficyt, prognozy<div class="uw">Zawiera prognozy – oznaczać je jako prognozy, nie dane rzeczywiste.</div></td>
+      <td class="kd">bezpłatny<br><span class="st st-blok">blokuje automaty – strona istnieje</span></td></tr><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>IMF Data – portal (IFS, IMTS dawniej DOTS, BOP)</b><br><a href="https://data.imf.org" class="url">data.imf.org</a></td>
+      <td class="kl">1948–</td>
+      <td class="kz">stopy procentowe, kursy, rezerwy walutowe i złota (IFS), handel dwustronny (IMTS), bilans płatniczy<div class="uw">Najstarsze dane od 1948 r. tylko dla części krajów.</div></td>
+      <td class="kd">bezpłatny, API<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>UN Comtrade</b> <span class="czat">czat</span><br><a href="https://comtradeplus.un.org" class="url">comtradeplus.un.org</a></td>
+      <td class="kl">1962–</td>
+      <td class="kz">handel towarowy wg krajów, partnerów i produktów (SITC od 1962, HS od 1988)</td>
+      <td class="kd">bezpłatny z limitem, API (klucz)<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>Atlas of Economic Complexity (Harvard Growth Lab)</b> <span class="czat">czat</span><br><a href="https://atlas.hks.harvard.edu" class="url">atlas.hks.harvard.edu</a></td>
+      <td class="kl">SITC 1962–, HS 1995–</td>
+      <td class="kz">struktura eksportu, wskaźnik złożoności ECI, ok. 250 krajów; usługi od 1980<div class="uw">„Ponad 6 tys. produktów” z czatu to suma klasyfikacji HS (~5–5,6 tys.) i SITC (~700).</div></td>
+      <td class="kd">bezpłatny, pliki do pobrania<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>Observatory of Economic Complexity (OEC)</b> <span class="czat">czat</span><br><a href="https://oec.world" class="url">oec.world</a></td>
+      <td class="kl">1962–</td>
+      <td class="kz">wizualizacje handlu wg produktów i partnerów</td>
+      <td class="kd">częściowo płatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>FAOSTAT</b> <span class="czat">czat</span><br><a href="https://www.fao.org/faostat/en/" class="url">www.fao.org/faostat/en</a></td>
+      <td class="kl">1961–</td>
+      <td class="kz">produkcja rolna wg upraw i zwierząt, plony, powierzchnia, nawozy, handel rolny, bilanse żywnościowe; ponad 245 krajów i terytoriów</td>
+      <td class="kd">bezpłatny, API<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>USGS National Minerals Information Center</b> <span class="czat">czat</span><br><a href="https://www.usgs.gov/centers/national-minerals-information-center" class="url">www.usgs.gov/centers/national-minerals-information-center</a></td>
+      <td class="kl">1932– (Minerals Yearbook), wcześniej 1882–1931</td>
+      <td class="kz">światowa produkcja i rezerwy surowców mineralnych wg krajów (Minerals Yearbook, Mineral Commodity Summaries)</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>IEA – International Energy Agency</b> <span class="czat">czat</span><br><a href="https://www.iea.org/data-and-statistics" class="url">www.iea.org/data-and-statistics</a></td>
+      <td class="kl">1960 (OECD) / 1971–</td>
+      <td class="kz">bilanse energetyczne, elektryczność, ceny energii<div class="uw">Za darmo tylko „World Energy Balances Highlights” i zestawy WEO; pełne bilanse są płatne. Czat tego nie zaznaczył.</div></td>
+      <td class="kd">głównie płatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>ILOSTAT</b> <span class="czat">czat</span><br><a href="https://ilostat.ilo.org" class="url">ilostat.ilo.org</a></td>
+      <td class="kl">głównie 1990–</td>
+      <td class="kz">zatrudnienie wg sektorów, bezrobocie, płace, czas pracy</td>
+      <td class="kd">bezpłatny, API<br><span class="st st-blok">blokuje automaty – strona istnieje</span></td></tr><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>UNCTADstat</b> <span class="czat">czat</span><br><a href="https://unctadstat.unctad.org" class="url">unctadstat.unctad.org</a></td>
+      <td class="kl">handel 1948–, FDI 1970–</td>
+      <td class="kz">handel towarowy i usługowy, inwestycje zagraniczne (FDI), floty handlowe, porty</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>UNDP – Human Development Reports (HDI, IHDI)</b> <span class="czat">czat</span><br><a href="https://hdr.undp.org/data-center" class="url">hdr.undp.org/data-center</a></td>
+      <td class="kl">1990–</td>
+      <td class="kz">HDI, HDI skorygowany o nierówności, wskaźniki składowe<div class="uw">Dla lat 1900–1989 zastąpić historycznym HDI (Prados de la Escosura) – rozdz. 4.8.</div></td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>OECD Data Explorer</b> <span class="czat">czat</span><br><a href="https://data-explorer.oecd.org" class="url">data-explorer.oecd.org</a></td>
+      <td class="kl">1960/1970–</td>
+      <td class="kz">podatki (Revenue Statistics od 1965), R&amp;D (MSTI od 1981), rachunki narodowe, rynek pracy – głównie kraje OECD</td>
+      <td class="kd">bezpłatny, API<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>WIPO IP Statistics Data Center</b> <span class="czat">czat</span><br><a href="https://www.wipo.int/en/web/ip-statistics" class="url">www.wipo.int/en/web/ip-statistics</a></td>
+      <td class="kl">1883–</td>
+      <td class="kz">zgłoszenia i przyznane patenty, znaki towarowe wg urzędów i krajów<div class="uw">Szeregi historyczne od 1883 r. – jedno z niewielu źródeł z czatu, które obejmuje cały okres 1900–2019.</div></td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>ITU – statystyki telekomunikacji</b> <span class="czat">czat</span><br><a href="https://www.itu.int/en/ITU-D/Statistics/Pages/stat/default.aspx" class="url">www.itu.int/en/ITU-D/Statistics/Pages/stat/default.aspx</a></td>
+      <td class="kl">1960– (telefony), 1990– (internet)</td>
+      <td class="kz">linie telefoniczne, telefonia komórkowa, użytkownicy internetu</td>
+      <td class="kd">bezpłatny (część)<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>Global Energy Monitor – trackery infrastruktury</b> <span class="czat">czat</span><br><a href="https://globalenergymonitor.org" class="url">globalenergymonitor.org</a></td>
+      <td class="kl">stan obecny + rok uruchomienia</td>
+      <td class="kz">elektrownie węglowe i gazowe, kopalnie, rurociągi, gazociągi, terminale LNG ze współrzędnymi i statusem<div class="uw">Dzięki polom „rok uruchomienia/zamknięcia” można odtworzyć stan na dany rok (z grubsza od lat 50.).</div></td>
+      <td class="kd">bezpłatny (CC BY)<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>OpenStreetMap</b> <span class="czat">czat</span><br><a href="https://www.openstreetmap.org" class="url">www.openstreetmap.org</a></td>
+      <td class="kl">stan obecny</td>
+      <td class="kz">infrastruktura: porty, linie kolejowe, lotniska, zakłady<div class="uw">Tylko stan dzisiejszy; dla historii – OpenHistoricalMap (rozdz. 4.7).</div></td>
+      <td class="kd">bezpłatny (ODbL)<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>Natural Earth</b> <span class="czat">czat</span><br><a href="https://www.naturalearthdata.com" class="url">www.naturalearthdata.com</a></td>
+      <td class="kl">stan obecny</td>
+      <td class="kz">podkłady kartograficzne, granice, miasta, porty<div class="uw">Projekt ma już własne granice 1900–2019 (lata/*.geojson) – Natural Earth potrzebny najwyżej do warstw pomocniczych.</div></td>
+      <td class="kd">bezpłatny (domena publiczna)<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>Maddison Project Database 2023</b> <span class="czat">czat</span><br><a href="https://www.rug.nl/ggdc/historicaldevelopment/maddison/" class="url">www.rug.nl/ggdc/historicaldevelopment/maddison</a></td>
+      <td class="kl">1–2022</td>
+      <td class="kz">PKB per capita (dolary międzynarodowe 2011), ludność; 169 krajów<div class="uw">Podstawowe źródło PKB dla 1900–1950. Dane w granicach współczesnych państw (zasady w rozdz. 5 „Metodologia”).</div></td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>Our World in Data</b> <span class="czat">czat</span><br><a href="https://ourworldindata.org" class="url">ourworldindata.org</a></td>
+      <td class="kl">różnie, często 1800–</td>
+      <td class="kz">opracowane dane z setek źródeł (PKB, energia, CO₂, edukacja, ubóstwo…), wykresy i pliki CSV<div class="uw">Agregator – w metadanych mapy podawać pierwotne źródło, które OWID wskazuje przy każdym wskaźniku.</div></td>
+      <td class="kd">bezpłatny (CC BY)<br><span class="st st-ok">odpowiada</span></td></tr></tbody></table>
+  </section>
+<section class="zr">
+    <h3><span class="nr">4.2</span> Makroekonomia i PKB – długie szeregi (od 1900 r.) <span class="ile">14</span></h3>
+    <p class="opis">Rdzeń mapy dla lat sprzed 1960 r.: PKB, ludność, ceny, płace, wydajność.</p>
+    <table class="tz"><thead><tr><th>Źródło i adres</th><th>Lata</th><th>Zawartość</th><th>Dostęp · weryfikacja</th></tr></thead><tbody><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>Penn World Table 11.0</b><br><a href="https://www.rug.nl/ggdc/productivity/pwt/" class="url">www.rug.nl/ggdc/productivity/pwt</a></td>
+      <td class="kl">1950–2023</td>
+      <td class="kz">PKB realne (PPP), kapitał, zatrudnienie, godziny pracy, wydajność; 185 krajów (wydanie z 7.10.2025)</td>
+      <td class="kd">bezpłatny (CC BY)<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>Jordà-Schularick-Taylor Macrohistory Database</b><br><a href="https://www.macrohistory.net/database/" class="url">www.macrohistory.net/database</a></td>
+      <td class="kl">1870–2020</td>
+      <td class="kz">PKB, inflacja, stopy procentowe, kredyt, dług publiczny, ceny domów, stopy zwrotu, handel; 17–18 krajów rozwiniętych</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>Clio-Infra (IISG Amsterdam)</b><br><a href="https://clio-infra.eu" class="url">clio-infra.eu</a></td>
+      <td class="kl">1500–2010 (różnie)</td>
+      <td class="kz">85 zestawów: PKB, płace realne, wzrost ludzi, alfabetyzm, Gini, inflacja, długość życia, dług; do 224 krajów</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>Gapminder</b><br><a href="https://www.gapminder.org/data/" class="url">www.gapminder.org/data</a></td>
+      <td class="kl">1800–2100</td>
+      <td class="kz">PKB per capita, ludność, długość życia – szeregi uzupełnione szacunkami<div class="uw">Część wartości to interpolacje – dobre do porównań, słabsze jako „twarde” dane.</div></td>
+      <td class="kd">bezpłatny (CC BY)<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>GGDC – Historical National Accounts</b><br><a href="https://www.rug.nl/ggdc/historicaldevelopment/na/" class="url">www.rug.nl/ggdc/historicaldevelopment/na</a></td>
+      <td class="kl">ok. 1870–1950</td>
+      <td class="kz">historyczne rachunki narodowe (Smits, Woltjer, Ma), m.in. struktura PKB wg sektorów</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>GGDC – 10-Sector Database i Economic Transformation Database</b><br><a href="https://www.rug.nl/ggdc/structuralchange/" class="url">www.rug.nl/ggdc/structuralchange</a></td>
+      <td class="kl">1950–2012 / 1990–2018</td>
+      <td class="kz">wartość dodana i zatrudnienie w 10–12 sektorach; ok. 40–50 krajów</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>Long-Term Productivity Database (Banque de France)</b><br><a href="http://www.longtermproductivity.com" class="url">www.longtermproductivity.com</a></td>
+      <td class="kl">1890–</td>
+      <td class="kz">wydajność pracy na godzinę, TFP, intensywność kapitału, PKB per capita; ok. 17–23 krajów</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>Conference Board – Total Economy Database</b><br><a href="https://www.conference-board.org/topics/total-economy-database" class="url">www.conference-board.org/topics/total-economy-database</a></td>
+      <td class="kl">1950–</td>
+      <td class="kz">PKB, zatrudnienie, godziny, wydajność</td>
+      <td class="kd">bezpłatny po rejestracji<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>Bank of England – A Millennium of Macroeconomic Data</b><br><a href="https://www.bankofengland.co.uk/statistics/research-datasets" class="url">www.bankofengland.co.uk/statistics/research-datasets</a></td>
+      <td class="kl">1086–2016</td>
+      <td class="kz">ponad 130 szeregów dla Wielkiej Brytanii: PKB, ceny, płace, stopy, dług, handel</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>MeasuringWorth</b><br><a href="https://www.measuringworth.com" class="url">www.measuringworth.com</a></td>
+      <td class="kl">USA 1790–, UK 1270–</td>
+      <td class="kz">PKB, ceny, płace, kursy walut (wybrane kraje), siła nabywcza dawnych kwot</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>NBER Macrohistory Database</b><br><a href="https://www.nber.org/research/data/nber-macrohistory-database" class="url">www.nber.org/research/data/nber-macrohistory-database</a></td>
+      <td class="kl">ok. 1860–1950</td>
+      <td class="kz">tysiące szeregów miesięcznych/rocznych: produkcja, ceny, finanse – USA, UK, Francja, Niemcy</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada (w przeglądarce)</span></td></tr><tr>
+      <td class="kn"><b>Historicalstatistics.org (R. Edvinsson)</b><br><a href="https://www.historicalstatistics.org" class="url">www.historicalstatistics.org</a></td>
+      <td class="kl">1500–</td>
+      <td class="kz">przelicznik walut historycznych, historyczne kursy i ceny</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>Mitchell – International Historical Statistics (Palgrave)</b><br><a href="https://link.springer.com/referencework/10.1057/978-1-137-30568-8" class="url">link.springer.com/referencework/10.1057/978-1-137-30568-8</a></td>
+      <td class="kl">1750–2010</td>
+      <td class="kz">3 tomy (Europa; Ameryki; Afryka, Azja, Oceania): produkcja, handel, ceny, finanse, transport, ludność – najpełniejsze kompendium 1900–1950<div class="uw">Najlepsze źródło „wszystkiego” dla lat 1900–1950; dostęp przez biblioteki uczelniane.</div></td>
+      <td class="kd">płatny (biblioteki naukowe)<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>Historical Statistics of the United States (Millennial Edition)</b><br><a href="https://hsus.cambridge.org" class="url">hsus.cambridge.org</a></td>
+      <td class="kl">od czasów kolonialnych – 2000</td>
+      <td class="kz">pełna statystyka gospodarcza USA</td>
+      <td class="kd">płatny<br><span class="st st-ok">odpowiada</span></td></tr></tbody></table>
+  </section>
+<section class="zr">
+    <h3><span class="nr">4.3</span> Roczniki i kompendia historyczne (skany) – głównie 1900–1960 <span class="ile">14</span></h3>
+    <p class="opis">Dane dla lat, których nie ma w bazach elektronicznych. Wymagają ręcznego przepisywania – używać tylko tam, gdzie brakuje gotowych szeregów.</p>
+    <table class="tz"><thead><tr><th>Źródło i adres</th><th>Lata</th><th>Zawartość</th><th>Dostęp · weryfikacja</th></tr></thead><tbody><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>Statistical Yearbook of the League of Nations (Liga Narodów)</b><br><a href="https://libguides.northwestern.edu/league" class="url">libguides.northwestern.edu/league</a></td>
+      <td class="kl">1926–1944</td>
+      <td class="kz">produkcja, handel, ceny, finanse, ludność wszystkich państw i kolonii</td>
+      <td class="kd">bezpłatne skany (Northwestern, Archiwum Ligi w Genewie, istmat.org)<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>Archiwa Ligi Narodów – LONTAD (ONZ Genewa)</b><br><a href="https://archives.ungeneva.org/lontad" class="url">archives.ungeneva.org/lontad</a></td>
+      <td class="kl">1919–1946</td>
+      <td class="kz">pełne archiwum cyfrowe Ligi, w tym publikacje gospodarcze</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>UN Statistical Yearbook – wszystkie wydania (UN Digital Library)</b><br><a href="https://www.un.org/en/library/digitization-update-statistical-yearbook" class="url">www.un.org/en/library/digitization-update-statistical-yearbook</a></td>
+      <td class="kl">1948–</td>
+      <td class="kz">produkcja, handel, energia, transport, finanse wszystkich państw</td>
+      <td class="kd">bezpłatny (PDF)<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>UN Digital Library</b><br><a href="https://digitallibrary.un.org" class="url">digitallibrary.un.org</a></td>
+      <td class="kl">1946–</td>
+      <td class="kz">roczniki: statystyczny, demograficzny, handlu międzynarodowego, rachunków narodowych</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>The Statesman's Year-Book (Internet Archive)</b><br><a href="https://archive.org/search?query=statesman%27s+year-book" class="url">archive.org/search?query=statesman%27s+year-book</a></td>
+      <td class="kl">1864–</td>
+      <td class="kz">roczne opisy każdego państwa i kolonii: budżet, dług, handel, produkcja, koleje, flota</td>
+      <td class="kd">bezpłatne skany (wydania z domeny publicznej)<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>HathiTrust Digital Library</b><br><a href="https://www.hathitrust.org" class="url">www.hathitrust.org</a></td>
+      <td class="kl">różnie</td>
+      <td class="kz">skany roczników narodowych i międzynarodowych (np. International Yearbook of Agricultural Statistics 1910–1947)</td>
+      <td class="kd">bezpłatny (domena publiczna)<br><span class="st st-ok">odpowiada (w przeglądarce)</span></td></tr><tr>
+      <td class="kn"><b>Statistical Abstract of the United States – archiwum</b><br><a href="https://www.census.gov/library/publications/time-series/statistical_abstracts.html" class="url">www.census.gov/library/publications/time-series/statistical_abstracts.html</a></td>
+      <td class="kl">1878–2012</td>
+      <td class="kz">roczniki USA, także dane o świecie</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>DigiZeitschriften – Statistisches Jahrbuch für das Deutsche Reich</b><br><a href="https://www.digizeitschriften.de" class="url">www.digizeitschriften.de</a></td>
+      <td class="kl">1880–1941</td>
+      <td class="kz">roczniki Rzeszy Niemieckiej, w tym zestawienia międzynarodowe</td>
+      <td class="kd">bezpłatny (open access)<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>GUS – Centralna Biblioteka Statystyczna (biblioteka cyfrowa)</b><br><a href="https://cbs.stat.gov.pl" class="url">cbs.stat.gov.pl</a></td>
+      <td class="kl">1918–</td>
+      <td class="kz">skany roczników statystycznych II RP i PRL</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>GUS – Roczniki statystyczne (wydania bieżące i archiwalne)</b><br><a href="https://stat.gov.pl/obszary-tematyczne/roczniki-statystyczne/" class="url">stat.gov.pl/obszary-tematyczne/roczniki-statystyczne</a></td>
+      <td class="kl">1990– online</td>
+      <td class="kz">Rocznik Statystyczny RP, Mały Rocznik Statystyczny Polski, roczniki dziedzinowe</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>Polona (Biblioteka Narodowa)</b><br><a href="https://polona.pl" class="url">polona.pl</a></td>
+      <td class="kl">różnie</td>
+      <td class="kz">skany m.in. Małego Rocznika Statystycznego 1930–1939 i publikacji GUS</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>istmat.org</b><br><a href="https://istmat.org" class="url">istmat.org</a></td>
+      <td class="kl">1900–1990</td>
+      <td class="kz">skany statystyk Rosji i ZSRR (Narodnoje Choziajstwo SSSR) oraz roczników Ligi Narodów<div class="uw">Strona prywatna, ale zawiera skany oryginalnych publikacji – cytować oryginał.</div></td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>MOxLAD – Montevideo-Oxford Latin American Economic History Database</b><br><a href="https://moxlad.cienciassociales.edu.uy" class="url">moxlad.cienciassociales.edu.uy</a></td>
+      <td class="kl">1900–2010</td>
+      <td class="kz">gospodarka i społeczeństwo 20 krajów Ameryki Łacińskiej</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>Hitotsubashi University – Long-Term Economic Statistics / Asian Historical Statistics</b><br><a href="https://www.ier.hit-u.ac.jp/English/" class="url">www.ier.hit-u.ac.jp/English</a></td>
+      <td class="kl">1868– (Japonia), XX w. (Azja Wsch.)</td>
+      <td class="kz">historyczne rachunki narodowe Japonii, Tajwanu, Korei, Chin</td>
+      <td class="kd">bezpłatny (część)<br><span class="st st-ok">odpowiada</span></td></tr></tbody></table>
+  </section>
+<section class="zr">
+    <h3><span class="nr">4.4</span> Handel międzynarodowy, cła, umowy handlowe i sankcje <span class="ile">11</span></h3>
+    <p class="opis">Handel to według czatu „jedna z najważniejszych części projektu” – dla 1900–1960 bazy z czatu nie mają danych, dlatego kluczowe są poniższe.</p>
+    <table class="tz"><thead><tr><th>Źródło i adres</th><th>Lata</th><th>Zawartość</th><th>Dostęp · weryfikacja</th></tr></thead><tbody><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>Federico-Tena World Trade Historical Database</b><br><a href="https://www.uc3m.es/tradehist_db" class="url">www.uc3m.es/tradehist_db</a></td>
+      <td class="kl">1800–1938</td>
+      <td class="kz">eksport i import każdej jednostki politycznej, także kolonii (w granicach z epoki!), ceny 190 produktów, frachty, kursy<div class="uw">Idealne do mapy historycznej, bo jednostki odpowiadają ówczesnym granicom i koloniom.</div></td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>CEPII TRADHIST</b><br><a href="https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=32" class="url">www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=32</a></td>
+      <td class="kl">1827–2014</td>
+      <td class="kz">handel dwustronny (1,9 mln obserwacji), eksport/import ogółem, PKB nominalne, kursy, odległości, więzi kolonialne, cła<div class="uw">Najlepsze źródło do strzałek przepływów handlowych dla całego okresu.</div></td>
+      <td class="kd">bezpłatny (Etalab 2.0)<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>RICardo (Sciences Po)</b><br><a href="https://ricardo.medialab.sciences-po.fr" class="url">ricardo.medialab.sciences-po.fr</a></td>
+      <td class="kl">1787–1938</td>
+      <td class="kz">handel dwustronny wg ówczesnych jednostek politycznych</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>Correlates of War – Trade v4.0</b><br><a href="https://correlatesofwar.org/data-sets/bilateral-trade/" class="url">correlatesofwar.org/data-sets/bilateral-trade</a></td>
+      <td class="kl">1870–2014</td>
+      <td class="kz">handel dwustronny i ogółem, kody COW</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>CEPII BACI</b><br><a href="https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37" class="url">www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37</a></td>
+      <td class="kl">1995–</td>
+      <td class="kz">uzgodniony handel dwustronny wg produktów HS6 (poprawione dane Comtrade)</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>WTO Stats</b><br><a href="https://stats.wto.org" class="url">stats.wto.org</a></td>
+      <td class="kl">1948–</td>
+      <td class="kz">handel towarami i usługami, cła</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>WTO – Regional Trade Agreements Database</b><br><a href="https://rtais.wto.org" class="url">rtais.wto.org</a></td>
+      <td class="kl">1948–</td>
+      <td class="kz">umowy o wolnym handlu i unie celne z datami</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>DESTA – Design of Trade Agreements</b><br><a href="https://www.designoftradeagreements.org" class="url">www.designoftradeagreements.org</a></td>
+      <td class="kl">1948–</td>
+      <td class="kz">ok. 800 umów handlowych z członkami i treścią</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>WITS (World Bank) – cła</b><br><a href="https://wits.worldbank.org" class="url">wits.worldbank.org</a></td>
+      <td class="kl">1988–</td>
+      <td class="kz">stawki celne wg krajów i produktów</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>Global Sanctions Data Base (GSDB)</b><br><a href="https://globalsanctionsdatabase.com" class="url">globalsanctionsdatabase.com</a></td>
+      <td class="kl">1950–2023 (R4), wydanie 5 do 2025</td>
+      <td class="kz">ok. 1,5–1,8 tys. przypadków sankcji: handlowe, finansowe, podróżne, broń</td>
+      <td class="kd">bezpłatny (dla badań)<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>TIES – Threat and Imposition of Sanctions</b><br><a href="https://sanctions.web.unc.edu" class="url">sanctions.web.unc.edu</a></td>
+      <td class="kl">1945–2005</td>
+      <td class="kz">groźby i nałożenie sankcji (1412 przypadków)<div class="uw">Strona uczelni blokuje automatyczne sprawdzanie (403) – adres potwierdzony wyszukiwarką.</div></td>
+      <td class="kd">bezpłatny<br><span class="st st-blok">blokuje automaty – strona istnieje</span></td></tr></tbody></table>
+  </section>
+<section class="zr">
+    <h3><span class="nr">4.5</span> Surowce, energetyka i przemysł <span class="ile">15</span></h3>
+    <p class="opis">Dla lat przed 1965 r. dane energetyczne dają tylko rekonstrukcje historyczne (Etemad, Shift, COW).</p>
+    <table class="tz"><thead><tr><th>Źródło i adres</th><th>Lata</th><th>Zawartość</th><th>Dostęp · weryfikacja</th></tr></thead><tbody><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>Correlates of War – National Material Capabilities v7.0</b><br><a href="https://correlatesofwar.org/data-sets/national-material-capabilities/" class="url">correlatesofwar.org/data-sets/national-material-capabilities</a></td>
+      <td class="kl">1816–2022</td>
+      <td class="kz">produkcja żelaza i stali, zużycie energii, ludność, ludność miejska, wydatki wojskowe – wszystkie państwa<div class="uw">Jedyna seria stali i energii dla wszystkich państw przez cały okres 1900–2019.</div></td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>USGS – Historical Statistics for Mineral and Material Commodities (DS 140)</b><br><a href="https://www.usgs.gov/centers/national-minerals-information-center/historical-statistics-mineral-commodities-united" class="url">www.usgs.gov/centers/national-minerals-information-center/historical-statistics-mineral-commodities-united</a></td>
+      <td class="kl">ok. 1900–</td>
+      <td class="kz">długie szeregi produkcji, zużycia i cen ok. 90 surowców (USA + produkcja światowa)</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>BGS – World Mineral Statistics</b><br><a href="https://www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics/" class="url">www.bgs.ac.uk/mineralsuk/statistics/world-mineral-statistics</a></td>
+      <td class="kl">1970–</td>
+      <td class="kz">produkcja, import i eksport surowców wg krajów</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>The Shift Data Portal</b><br><a href="https://www.theshiftdataportal.org" class="url">www.theshiftdataportal.org</a></td>
+      <td class="kl">ok. 1900–</td>
+      <td class="kz">produkcja i zużycie energii wg krajów (szeregi historyczne m.in. wg Etemada)</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>Our World in Data – energy data (GitHub)</b><br><a href="https://github.com/owid/energy-data" class="url">github.com/owid/energy-data</a></td>
+      <td class="kl">1900– (część), 1965–</td>
+      <td class="kz">gotowy plik CSV: produkcja i zużycie energii, miks, elektryczność wg krajów</td>
+      <td class="kd">bezpłatny (CC BY)<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>Energy Institute – Statistical Review of World Energy</b><br><a href="https://www.energyinst.org/statistical-review" class="url">www.energyinst.org/statistical-review</a></td>
+      <td class="kl">1965–</td>
+      <td class="kz">ropa, gaz, węgiel, energia jądrowa, OZE, elektryczność – produkcja, zużycie, rezerwy, ceny (dawniej BP)</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada (w przeglądarce)</span></td></tr><tr>
+      <td class="kn"><b>EIA – International Energy Data</b><br><a href="https://www.eia.gov/international/" class="url">www.eia.gov/international</a></td>
+      <td class="kl">1980–</td>
+      <td class="kz">produkcja i zużycie energii wg krajów</td>
+      <td class="kd">bezpłatny, API<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>Ember – dane o elektryczności</b><br><a href="https://ember-energy.org/data/" class="url">ember-energy.org/data</a></td>
+      <td class="kl">2000–</td>
+      <td class="kz">produkcja energii elektrycznej wg źródeł</td>
+      <td class="kd">bezpłatny (CC BY)<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>UN Energy Statistics Database</b><br><a href="https://unstats.un.org/unsd/energystats/" class="url">unstats.un.org/unsd/energystats</a></td>
+      <td class="kl">1950–</td>
+      <td class="kz">produkcja, handel i zużycie energii wszystkich krajów</td>
+      <td class="kd">częściowo bezpłatny (UNdata)<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>IAEA PRIS – reaktory jądrowe</b><br><a href="https://pris.iaea.org" class="url">pris.iaea.org</a></td>
+      <td class="kl">1954–</td>
+      <td class="kz">każdy reaktor: lokalizacja, moc, data budowy, uruchomienia i wyłączenia<div class="uw">Idealne do warstwy „elektrownie jądrowe” z osią czasu.</div></td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>WRI – Global Power Plant Database</b><br><a href="https://datasets.wri.org/dataset/globalpowerplantdatabase" class="url">datasets.wri.org/dataset/globalpowerplantdatabase</a></td>
+      <td class="kl">stan 2021 + rok uruchomienia</td>
+      <td class="kz">ok. 35 tys. elektrowni z mocą, paliwem i współrzędnymi<div class="uw">Nieaktualizowana od 2021 r.</div></td>
+      <td class="kd">bezpłatny (CC BY)<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>worldsteel – Steel Statistical Yearbook</b><br><a href="https://worldsteel.org/data/" class="url">worldsteel.org/data</a></td>
+      <td class="kl">lata 70.–</td>
+      <td class="kz">produkcja stali surowej, zużycie, handel</td>
+      <td class="kd">bezpłatny (archiwum PDF)<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>UNIDO INDSTAT</b><br><a href="https://stat.unido.org" class="url">stat.unido.org</a></td>
+      <td class="kl">1963–</td>
+      <td class="kz">przemysł przetwórczy wg branż: wartość dodana, zatrudnienie, płace</td>
+      <td class="kd">częściowo bezpłatny<br><span class="st st-blok">blokuje automaty – strona istnieje</span></td></tr><tr>
+      <td class="kn"><b>OICA – produkcja pojazdów</b><br><a href="https://www.oica.net/production-statistics/" class="url">www.oica.net/production-statistics</a></td>
+      <td class="kl">ok. 1997–</td>
+      <td class="kz">produkcja samochodów wg krajów<div class="uw">Dla lat wcześniejszych – CHAT (rozdz. 4.10) i Mitchell.</div></td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>Etemad, Luciani – World Energy Production 1800–1985 (książka, 1991)</b><br><span class="url brakurl">brak adresu – książka</span></td>
+      <td class="kl">1800–1985</td>
+      <td class="kz">produkcja węgla, ropy, gazu i elektryczności wszystkich krajów – źródło wielu baz historycznych</td>
+      <td class="kd">książka (biblioteki)<br><span class="st st-ksiazka">książka – bez adresu</span></td></tr></tbody></table>
+  </section>
+<section class="zr">
+    <h3><span class="nr">4.6</span> Rolnictwo, leśnictwo i użytkowanie ziemi <span class="ile">4</span></h3>
+    <p class="opis">FAOSTAT zaczyna się w 1961 r.; wcześniejsze lata – roczniki IIA/FAO i rekonstrukcje.</p>
+    <table class="tz"><thead><tr><th>Źródło i adres</th><th>Lata</th><th>Zawartość</th><th>Dostęp · weryfikacja</th></tr></thead><tbody><tr>
+      <td class="kn"><b>USDA – Production, Supply and Distribution (PSD)</b><br><a href="https://apps.fas.usda.gov/psdonline/" class="url">apps.fas.usda.gov/psdonline</a></td>
+      <td class="kl">1960–</td>
+      <td class="kz">produkcja, handel i zapasy zbóż, oleistych, cukru, kawy, mięsa wg krajów</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>HYDE 3.3 – History Database of the Global Environment</b><br><a href="https://landuse.sites.uu.nl/hyde-project/" class="url">landuse.sites.uu.nl/hyde-project</a></td>
+      <td class="kl">10 000 p.n.e.–2023</td>
+      <td class="kz">siatka (grid): ludność, grunty orne, pastwiska, obszary miejskie<div class="uw">Pozwala pokazać „regiony rolnicze” dla każdego roku 1900–2019.</div></td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>FAO – Global Forest Resources Assessment</b><br><a href="https://fra-data.fao.org" class="url">fra-data.fao.org</a></td>
+      <td class="kl">1990–</td>
+      <td class="kz">powierzchnia lasów, wylesianie, pozyskanie drewna</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>International Yearbook of Agricultural Statistics (IIA Rzym)</b><br><a href="https://www.hathitrust.org" class="url">www.hathitrust.org</a></td>
+      <td class="kl">1910–1947</td>
+      <td class="kz">produkcja rolna wszystkich krajów przed FAO</td>
+      <td class="kd">skany (HathiTrust, biblioteki)<br><span class="st st-ok">odpowiada (w przeglądarce)</span></td></tr></tbody></table>
+  </section>
+<section class="zr">
+    <h3><span class="nr">4.7</span> Transport i infrastruktura (także historyczna) <span class="ile">11</span></h3>
+    <p class="opis">Warstwy obiektów na mapie: koleje, porty, kanały, kable, lotniska.</p>
+    <table class="tz"><thead><tr><th>Źródło i adres</th><th>Lata</th><th>Zawartość</th><th>Dostęp · weryfikacja</th></tr></thead><tbody><tr>
+      <td class="kn"><b>OpenHistoricalMap</b><br><a href="https://www.openhistoricalmap.org" class="url">www.openhistoricalmap.org</a></td>
+      <td class="kl">różnie</td>
+      <td class="kz">historyczna wersja OSM: obiekty z datami powstania i likwidacji</td>
+      <td class="kd">bezpłatny (CC0)<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>Cambridge CAMPOP – sieć kolejowa Wielkiej Brytanii (GIS)</b><br><a href="https://www.campop.geog.cam.ac.uk/research/projects/transport/data/railwaystationsandnetwork.html" class="url">www.campop.geog.cam.ac.uk/research/projects/transport/data/railwaystationsandnetwork.html</a></td>
+      <td class="kl">1807–1994</td>
+      <td class="kz">linie i stacje kolejowe z datami</td>
+      <td class="kd">bezpłatny (część)<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>J. Atack – koleje USA (GIS)</b><br><a href="https://my.vanderbilt.edu/jeremyatack/data-downloads/" class="url">my.vanderbilt.edu/jeremyatack/data-downloads</a></td>
+      <td class="kl">1826–1911</td>
+      <td class="kz">linie kolejowe USA wg lat</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>Lloyd's Register Heritage &amp; Education Centre</b><br><a href="https://heritage.lrfoundation.org.uk" class="url">heritage.lrfoundation.org.uk</a></td>
+      <td class="kl">1764–</td>
+      <td class="kz">rejestry statków i zestawienia flot handlowych wg bandery</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>UNCTAD – Review of Maritime Transport</b><br><a href="https://unctad.org/topic/transport-and-trade-logistics/review-of-maritime-transport" class="url">unctad.org/topic/transport-and-trade-logistics/review-of-maritime-transport</a></td>
+      <td class="kl">1968–</td>
+      <td class="kz">floty handlowe, przeładunki, porty kontenerowe</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>NGA – World Port Index</b><br><a href="https://msi.nga.mil/Publications/WPI" class="url">msi.nga.mil/Publications/WPI</a></td>
+      <td class="kl">stan obecny</td>
+      <td class="kz">ok. 3,7 tys. portów ze współrzędnymi i parametrami</td>
+      <td class="kd">bezpłatny<br><span class="st st-czas">nazwa serwera nie rozwiązała się z tej sieci – adres oficjalny</span></td></tr><tr>
+      <td class="kn"><b>Suez Canal Authority – statystyki żeglugi</b><br><a href="https://www.suezcanal.gov.eg" class="url">www.suezcanal.gov.eg</a></td>
+      <td class="kl">bieżące + raporty</td>
+      <td class="kz">liczba statków i tonaż (kanał od 1869 r.)</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>Panama Canal Authority</b><br><a href="https://pancanal.com" class="url">pancanal.com</a></td>
+      <td class="kl">1914–</td>
+      <td class="kz">przepływy statków i ładunków</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>EIA – World Oil Transit Chokepoints</b><br><a href="https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints" class="url">www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints</a></td>
+      <td class="kl">stan obecny</td>
+      <td class="kz">Ormuz, Malakka, Suez, Bab al-Mandab, Bosfor, Panama – przepływ ropy</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>Submarine Cable Map (TeleGeography)</b><br><a href="https://www.submarinecablemap.com" class="url">www.submarinecablemap.com</a></td>
+      <td class="kl">stan obecny + rok uruchomienia</td>
+      <td class="kz">kable podmorskie z trasami</td>
+      <td class="kd">bezpłatny (przeglądanie)<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>History of the Atlantic Cable &amp; Undersea Communications</b><br><a href="https://atlantic-cable.com" class="url">atlantic-cable.com</a></td>
+      <td class="kl">1850–</td>
+      <td class="kz">historia i mapy dawnych kabli telegraficznych</td>
+      <td class="kd">bezpłatny<br><span class="st st-blok">blokuje automaty – strona istnieje</span></td></tr></tbody></table>
+  </section>
+<section class="zr">
+    <h3><span class="nr">4.8</span> Poziom życia, nierówności, ludność, praca i migracje <span class="ile">17</span></h3>
+    <p class="opis">Dla 1900–1989 HDI z UNDP nie istnieje – zastępuje go indeks historyczny.</p>
+    <table class="tz"><thead><tr><th>Źródło i adres</th><th>Lata</th><th>Zawartość</th><th>Dostęp · weryfikacja</th></tr></thead><tbody><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>Historical / Augmented HDI – L. Prados de la Escosura</b><br><a href="https://ourworldindata.org/grapher/augmented-human-development-index" class="url">ourworldindata.org/grapher/augmented-human-development-index</a></td>
+      <td class="kl">1870–2020</td>
+      <td class="kz">historyczny wskaźnik rozwoju społecznego (porównywalny z HDI)</td>
+      <td class="kd">bezpłatny (pobieranie z OWID)<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>World Inequality Database (WID)</b><br><a href="https://wid.world" class="url">wid.world</a></td>
+      <td class="kl">1900– (część krajów), 1980– (wszystkie)</td>
+      <td class="kz">udziały najbogatszych w dochodzie i majątku, majątek narodowy</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>SWIID – Standardized World Income Inequality Database</b><br><a href="https://fsolt.org/swiid/" class="url">fsolt.org/swiid</a></td>
+      <td class="kl">1960–</td>
+      <td class="kz">współczynnik Giniego porównywalny między krajami</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>OECD – How Was Life? Volume II (Moatsos: skrajne ubóstwo)</b><br><a href="https://www.oecd.org/en/publications/how-was-life-volume-ii_3d96efc5-en.html" class="url">www.oecd.org/en/publications/how-was-life-volume-ii_3d96efc5-en.html</a></td>
+      <td class="kl">1820–2018</td>
+      <td class="kz">odsetek ludności w skrajnym ubóstwie wg krajów, nierówności</td>
+      <td class="kd">bezpłatny<br><span class="st st-blok">blokuje automaty – strona istnieje</span></td></tr><tr>
+      <td class="kn"><b>OECD – How Was Life? Volume I</b><br><a href="https://www.oecd.org/en/publications/how-was-life_9789264214262-en.html" class="url">www.oecd.org/en/publications/how-was-life_9789264214262-en.html</a></td>
+      <td class="kl">1820–2010</td>
+      <td class="kz">PKB, płace realne, wzrost, długość życia, edukacja, nierówności</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada (w przeglądarce)</span></td></tr><tr>
+      <td class="kn"><b>Global Price and Income History Group (UC Davis)</b><br><a href="https://gpih.ucdavis.edu" class="url">gpih.ucdavis.edu</a></td>
+      <td class="kl">do ok. 1950</td>
+      <td class="kz">płace, ceny, rozkład dochodów – setki krajów i regionów<div class="uw">Strona archiwalna, nieaktualizowana.</div></td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>Human Mortality Database</b><br><a href="https://www.mortality.org" class="url">www.mortality.org</a></td>
+      <td class="kl">różnie (od XIX w.)</td>
+      <td class="kz">tablice trwania życia ok. 40 krajów</td>
+      <td class="kd">bezpłatny po rejestracji<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>NCD-RisC – wzrost dorosłych wg roczników urodzenia</b><br><a href="https://ncdrisc.org" class="url">ncdrisc.org</a></td>
+      <td class="kl">urodzeni 1896–1996</td>
+      <td class="kz">średni wzrost – miara warunków życia w dzieciństwie</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>Barro-Lee / Lee-Lee – wykształcenie</b><br><a href="https://barrolee.github.io/BarroLeeDataSet/" class="url">barrolee.github.io/BarroLeeDataSet</a></td>
+      <td class="kl">1870–2010 (Lee-Lee), 1950–2015 (Barro-Lee)</td>
+      <td class="kz">lata nauki, odsetek z wykształceniem podstawowym/średnim/wyższym</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>UNESCO Institute for Statistics</b><br><a href="https://uis.unesco.org" class="url">uis.unesco.org</a></td>
+      <td class="kl">1970–</td>
+      <td class="kz">edukacja, wydatki na edukację, R&amp;D (od 1996)</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>UN World Population Prospects</b><br><a href="https://population.un.org/wpp/" class="url">population.un.org/wpp</a></td>
+      <td class="kl">1950–2100</td>
+      <td class="kz">ludność, struktura wieku, obciążenie demograficzne, prognozy</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>UN World Urbanization Prospects</b><br><a href="https://population.un.org/wup/" class="url">population.un.org/wup</a></td>
+      <td class="kl">1950–</td>
+      <td class="kz">ludność miejska, wielkie miasta</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>SEDAC – Historical Urban Population (Reba i in.)</b><br><a href="https://www.earthdata.nasa.gov/centers/sedac-daac" class="url">www.earthdata.nasa.gov/centers/sedac-daac</a></td>
+      <td class="kl">3700 p.n.e.–2000</td>
+      <td class="kz">ludność miast ze współrzędnymi<div class="uw">Serwis SEDAC wyłączono w kwietniu 2025 r.; zbiory przeniesiono do NASA Earthdata.</div></td>
+      <td class="kd">bezpłatny po rejestracji (Earthdata Login)<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>Ferenczi, Willcox – International Migrations (NBER, 1929)</b><br><a href="https://ideas.repec.org/b/nbr/nberbk/fere29-1.html" class="url">ideas.repec.org/b/nbr/nberbk/fere29-1.html</a></td>
+      <td class="kl">ok. 1820–1924</td>
+      <td class="kz">emigracja i imigracja wg krajów</td>
+      <td class="kd">bezpłatny (PDF)<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>UN DESA – International Migrant Stock</b><br><a href="https://www.un.org/development/desa/pd/content/international-migrant-stock" class="url">www.un.org/development/desa/pd/content/international-migrant-stock</a></td>
+      <td class="kl">1990–</td>
+      <td class="kz">liczba imigrantów wg kraju pochodzenia i pobytu</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>KNOMAD / World Bank – przekazy emigrantów</b><br><a href="https://www.worldbank.org/en/brief/2024/09/18/remittances-knomad" class="url">www.worldbank.org/en/brief/2024/09/18/remittances-knomad</a></td>
+      <td class="kl">1970– (część)</td>
+      <td class="kz">przekazy pieniężne wg krajów</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>ILO – archiwalne roczniki statystyki pracy (Labordoc)</b><br><a href="https://labordoc.ilo.org" class="url">labordoc.ilo.org</a></td>
+      <td class="kl">1935–</td>
+      <td class="kz">Year Book of Labour Statistics: zatrudnienie, płace, bezrobocie</td>
+      <td class="kd">bezpłatny (skany)<br><span class="st st-ok">odpowiada</span></td></tr></tbody></table>
+  </section>
+<section class="zr">
+    <h3><span class="nr">4.9</span> Finanse, waluty, dług publiczny, podatki, kryzysy, inwestycje i przedsiębiorstwa <span class="ile">14</span></h3>
+    
+    <table class="tz"><thead><tr><th>Źródło i adres</th><th>Lata</th><th>Zawartość</th><th>Dostęp · weryfikacja</th></tr></thead><tbody><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>IMF – Public Finances in Modern History / Historical Public Debt</b><br><a href="https://www.imf.org/external/datamapper/datasets/FPP" class="url">www.imf.org/external/datamapper/datasets/FPP</a></td>
+      <td class="kl">1800–2023</td>
+      <td class="kz">dług publiczny do PKB, dochody i wydatki państwa; 196 krajów (aktualizacja 02.2025)</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>IMF – Global Debt Database</b><br><a href="https://www.imf.org/external/datamapper/datasets/GDD" class="url">www.imf.org/external/datamapper/datasets/GDD</a></td>
+      <td class="kl">1950–</td>
+      <td class="kz">dług publiczny i prywatny (gospodarstwa, firmy)</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>Reinhart &amp; Rogoff – This Time Is Different (dane)</b><br><a href="https://rogoff.scholars.harvard.edu/time-different%E2%80%94data-files" class="url">rogoff.scholars.harvard.edu/time-different%E2%80%94data-files</a></td>
+      <td class="kl">1800–2010</td>
+      <td class="kz">kryzysy bankowe, walutowe, inflacyjne, bankructwa państw, dług, inflacja, kursy<div class="uw">Gotowe kalendarium kryzysów do osi czasu.</div></td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>Laeven &amp; Valencia – Systemic Banking Crises</b><br><a href="https://www.imf.org/en/Publications/WP/Issues/2018/09/14/Systemic-Banking-Crises-Revisited-46232" class="url">www.imf.org/en/Publications/WP/Issues/2018/09/14/Systemic-Banking-Crises-Revisited-46232</a></td>
+      <td class="kl">1970–2017</td>
+      <td class="kz">kryzysy bankowe, walutowe i zadłużeniowe z kosztami</td>
+      <td class="kd">bezpłatny<br><span class="st st-blok">blokuje automaty – strona istnieje</span></td></tr><tr>
+      <td class="kn"><b>Ilzetzki-Reinhart-Rogoff – reżimy kursowe</b><br><a href="https://www.ilzetzki.com/irr-data" class="url">www.ilzetzki.com/irr-data</a></td>
+      <td class="kl">1940–</td>
+      <td class="kz">system kursowy i waluta kotwicy każdego kraju</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>BIS Data Portal</b><br><a href="https://data.bis.org" class="url">data.bis.org</a></td>
+      <td class="kl">część od lat 40.–70.</td>
+      <td class="kz">stopy banków centralnych, kredyt, ceny nieruchomości, kursy efektywne</td>
+      <td class="kd">bezpłatny, API<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>Global Financial Data</b><br><a href="https://globalfinancialdata.com" class="url">globalfinancialdata.com</a></td>
+      <td class="kl">od XVIII w.</td>
+      <td class="kz">giełdy, obligacje, kursy, stopy – bardzo długie szeregi</td>
+      <td class="kd">płatny<br><span class="st st-blok">blokuje automaty – strona istnieje</span></td></tr><tr>
+      <td class="kn"><b>Hanke &amp; Krus – World Hyperinflation Table</b><br><a href="https://www.cato.org/sites/cato.org/files/pubs/pdf/workingpaper-8_1.pdf" class="url">www.cato.org/sites/cato.org/files/pubs/pdf/workingpaper-8_1.pdf</a></td>
+      <td class="kl">1795–2012</td>
+      <td class="kz">wszystkie hiperinflacje z datami i szczytową inflacją</td>
+      <td class="kd">bezpłatny (PDF)<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>Andersson &amp; Brambor – Financing the State</b><br><a href="https://snd.se/en/catalogue/dataset/snd1148-1" class="url">snd.se/en/catalogue/dataset/snd1148-1</a></td>
+      <td class="kl">1800–2012</td>
+      <td class="kz">dochody podatkowe i ich struktura; 31 krajów<div class="uw">Także ICPSR 38308 i QoG Data Finder (wersja 2.0).</div></td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>UNU-WIDER – Government Revenue Dataset</b><br><a href="https://www.wider.unu.edu/project/grd-government-revenue-dataset" class="url">www.wider.unu.edu/project/grd-government-revenue-dataset</a></td>
+      <td class="kl">1980–</td>
+      <td class="kz">dochody podatkowe do PKB wg rodzajów</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>World Gold Council – rezerwy złota</b><br><a href="https://www.gold.org/goldhub/data/gold-reserves-by-country" class="url">www.gold.org/goldhub/data/gold-reserves-by-country</a></td>
+      <td class="kl">dane bieżące i kwartalne</td>
+      <td class="kz">oficjalne rezerwy złota wg krajów<div class="uw">Dla lat wcześniejszych – IMF IFS (od 1948) i roczniki Ligi Narodów.</div></td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>UNCTAD – World Investment Report (FDI)</b><br><a href="https://unctad.org/topic/investment/world-investment-report" class="url">unctad.org/topic/investment/world-investment-report</a></td>
+      <td class="kl">1970/1990–</td>
+      <td class="kz">napływ i odpływ inwestycji zagranicznych, zasoby FDI</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>Fortune Global 500 / Fortune 500</b><br><a href="https://fortune.com/ranking/global500/" class="url">fortune.com/ranking/global500</a></td>
+      <td class="kl">1995– (Global), 1955– (USA)</td>
+      <td class="kz">największe przedsiębiorstwa: przychody, zyski, aktywa, zatrudnienie</td>
+      <td class="kd">częściowo płatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>Forbes Global 2000</b><br><a href="https://www.forbes.com/lists/global2000/" class="url">www.forbes.com/lists/global2000</a></td>
+      <td class="kl">2003–</td>
+      <td class="kz">największe spółki giełdowe</td>
+      <td class="kd">bezpłatny (przeglądanie)<br><span class="st st-ok">odpowiada</span></td></tr></tbody></table>
+  </section>
+<section class="zr">
+    <h3><span class="nr">4.10</span> Technologia i innowacje <span class="ile">3</span></h3>
+    
+    <table class="tz"><thead><tr><th>Źródło i adres</th><th>Lata</th><th>Zawartość</th><th>Dostęp · weryfikacja</th></tr></thead><tbody><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>CHAT – Cross-country Historical Adoption of Technology (NBER)</b><br><a href="https://www.nber.org/data/chat" class="url">www.nber.org/data/chat</a></td>
+      <td class="kl">1800–ok. 2000</td>
+      <td class="kz">ok. 104 technologie w 161 krajach: koleje, telegraf, telefony, samochody, elektryczność, radio, TV, komputery, statki parowe…<div class="uw">Kluczowe dla lat 1900–1990: daje produkcję i upowszechnienie technologii tam, gdzie nie ma innych danych. Na stronie NBER występuje jako „Historical Cross-Country Technology Adoption (HCCTA) Dataset”.</div></td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada (w przeglądarce)</span></td></tr><tr>
+      <td class="kn"><b>WIPO – Global Innovation Index</b><br><a href="https://www.wipo.int/web/global-innovation-index" class="url">www.wipo.int/web/global-innovation-index</a></td>
+      <td class="kl">2007–</td>
+      <td class="kz">indeks innowacyjności GII</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>IFR – World Robotics</b><br><a href="https://ifr.org/worldrobotics/" class="url">ifr.org/worldrobotics</a></td>
+      <td class="kl">1993–</td>
+      <td class="kz">roboty przemysłowe wg krajów</td>
+      <td class="kd">płatny (podsumowania bezpłatne)<br><span class="st st-ok">odpowiada</span></td></tr></tbody></table>
+  </section>
+<section class="zr">
+    <h3><span class="nr">4.11</span> Organizacje, bloki gospodarcze i strefy wpływów <span class="ile">3</span></h3>
+    <p class="opis">Czat wymienia tylko organizacje współczesne – dla 1900–1990 trzeba dodać bloki historyczne (rozdz. 2.3).</p>
+    <table class="tz"><thead><tr><th>Źródło i adres</th><th>Lata</th><th>Zawartość</th><th>Dostęp · weryfikacja</th></tr></thead><tbody><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>Correlates of War – Intergovernmental Organizations v3</b><br><a href="https://correlatesofwar.org/data-sets/IGOs/" class="url">correlatesofwar.org/data-sets/IGOs</a></td>
+      <td class="kl">1816–2014</td>
+      <td class="kz">członkostwo państw w 534 organizacjach międzyrządowych rok po roku<div class="uw">Gotowe dane do warstw organizacji z osią czasu (np. RWPG, EWG, EFTA, OPEC).</div></td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>WTO – członkowie i daty przystąpienia (GATT od 1948)</b><br><a href="https://www.wto.org/english/thewto_e/whatis_e/tif_e/org6_e.htm" class="url">www.wto.org/english/thewto_e/whatis_e/tif_e/org6_e.htm</a></td>
+      <td class="kl">1948–</td>
+      <td class="kz">lista członków GATT/WTO z datami</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>Foreign Assistance (USA) – Greenbook</b><br><a href="https://foreignassistance.gov/data" class="url">foreignassistance.gov/data</a></td>
+      <td class="kl">1946–</td>
+      <td class="kz">amerykańska pomoc gospodarcza i wojskowa wg krajów (m.in. Plan Marshalla)<div class="uw">Dawna lokalizacja na stronach USAID przestała działać w 2025 r.</div></td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada (w przeglądarce)</span></td></tr></tbody></table>
+  </section>
+<section class="zr">
+    <h3><span class="nr">4.12</span> Gospodarka a środowisko, katastrofy <span class="ile">4</span></h3>
+    
+    <table class="tz"><thead><tr><th>Źródło i adres</th><th>Lata</th><th>Zawartość</th><th>Dostęp · weryfikacja</th></tr></thead><tbody><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>Global Carbon Budget</b><br><a href="https://globalcarbonbudget.org" class="url">globalcarbonbudget.org</a></td>
+      <td class="kl">1750–</td>
+      <td class="kz">emisje CO₂ z paliw kopalnych i cementu wg krajów, emisje skumulowane</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>PRIMAP-hist (PIK Potsdam)</b><br><a href="https://zenodo.org/records/13752654" class="url">zenodo.org/records/13752654</a></td>
+      <td class="kl">1750–2023 (v2.6), 1750–2024 (v2.7)</td>
+      <td class="kz">wszystkie gazy cieplarniane wg krajów i sektorów</td>
+      <td class="kd">bezpłatny (v2.7 tylko niekomercyjnie)<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>EDGAR (Komisja Europejska)</b><br><a href="https://edgar.jrc.ec.europa.eu" class="url">edgar.jrc.ec.europa.eu</a></td>
+      <td class="kl">1970–</td>
+      <td class="kz">emisje gazów i zanieczyszczeń, także w siatce</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>EM-DAT – International Disaster Database</b><br><a href="https://www.emdat.be" class="url">www.emdat.be</a></td>
+      <td class="kl">1900– (systematycznie od 1988)</td>
+      <td class="kz">katastrofy naturalne i technologiczne: ofiary, straty gospodarcze<div class="uw">Straty gospodarcze często brakujące – szczególnie przed 1988 r.</div></td>
+      <td class="kd">bezpłatny po rejestracji (niekomercyjnie)<br><span class="st st-ok">odpowiada</span></td></tr></tbody></table>
+  </section>
+<section class="zr">
+    <h3><span class="nr">4.13</span> Stabilność, instytucje i ryzyko <span class="ile">6</span></h3>
+    
+    <table class="tz"><thead><tr><th>Źródło i adres</th><th>Lata</th><th>Zawartość</th><th>Dostęp · weryfikacja</th></tr></thead><tbody><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>V-Dem – Varieties of Democracy</b><br><a href="https://www.v-dem.net" class="url">www.v-dem.net</a></td>
+      <td class="kl">1789–</td>
+      <td class="kz">ustrój, praworządność, korupcja, swobody gospodarcze – setki wskaźników</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>Fraser Institute – Economic Freedom of the World</b><br><a href="https://www.fraserinstitute.org/economic-freedom" class="url">www.fraserinstitute.org/economic-freedom</a></td>
+      <td class="kl">1970– (część 1950–)</td>
+      <td class="kz">indeks wolności gospodarczej</td>
+      <td class="kd">bezpłatny<br><span class="st st-blok">blokuje automaty – strona istnieje</span></td></tr><tr>
+      <td class="kn"><b>Heritage Foundation – Index of Economic Freedom</b><br><a href="https://economicfreedom.heritage.org" class="url">economicfreedom.heritage.org</a></td>
+      <td class="kl">1995–</td>
+      <td class="kz">indeks wolności gospodarczej</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada (w przeglądarce)</span></td></tr><tr>
+      <td class="kn"><b>Transparency International – CPI</b><br><a href="https://www.transparency.org/en/cpi" class="url">www.transparency.org/en/cpi</a></td>
+      <td class="kl">1995–</td>
+      <td class="kz">postrzegany poziom korupcji</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>World Bank – Worldwide Governance Indicators</b><br><a href="https://www.worldbank.org/en/publication/worldwide-governance-indicators" class="url">www.worldbank.org/en/publication/worldwide-governance-indicators</a></td>
+      <td class="kl">1996–</td>
+      <td class="kz">stabilność polityczna, jakość regulacji, rządy prawa</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>Cross-National Time-Series Data Archive (CNTS)</b><br><a href="https://www.cntsdata.com" class="url">www.cntsdata.com</a></td>
+      <td class="kl">1815–</td>
+      <td class="kz">gospodarka, koleje, telefony, niepokoje polityczne – ponad 200 krajów</td>
+      <td class="kd">płatny<br><span class="st st-ok">odpowiada</span></td></tr></tbody></table>
+  </section>
+<section class="zr">
+    <h3><span class="nr">4.14</span> Gospodarka regionalna (województwa, stany, regiony) <span class="ile">6</span></h3>
+    
+    <table class="tz"><thead><tr><th>Źródło i adres</th><th>Lata</th><th>Zawartość</th><th>Dostęp · weryfikacja</th></tr></thead><tbody><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>Rosés-Wolf Database on Regional GDP (wersja 7, 2025)</b><br><a href="https://www.wiwi.hu-berlin.de/de/professuren/vwl/wg/roses-wolf-database-on-regional-gdp" class="url">www.wiwi.hu-berlin.de/de/professuren/vwl/wg/roses-wolf-database-on-regional-gdp</a></td>
+      <td class="kl">1900–2022 (lata wybrane)</td>
+      <td class="kz">PKB, ludność, zatrudnienie wg sektorów w regionach NUTS-2 Europy; pliki z granicami (shapefile)<div class="uw">Unikat: PKB regionów Europy od 1900 r. – pozwala przybliżyć mapę do regionów także w historii.</div></td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>DOSE – Database of Sub-national Economic Output</b><br><a href="https://www.nature.com/articles/s41597-023-02323-8" class="url">www.nature.com/articles/s41597-023-02323-8</a></td>
+      <td class="kl">1960–2020</td>
+      <td class="kz">PKB ok. 1,6 tys. regionów w 83 krajach</td>
+      <td class="kd">bezpłatny (Zenodo)<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>US BEA – dane regionalne</b><br><a href="https://www.bea.gov/data/by-place-states-territories" class="url">www.bea.gov/data/by-place-states-territories</a></td>
+      <td class="kl">1929–</td>
+      <td class="kz">dochód osobisty i PKB stanów USA</td>
+      <td class="kd">bezpłatny, API<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>NHGIS – spisy USA z granicami</b><br><a href="https://www.nhgis.org" class="url">www.nhgis.org</a></td>
+      <td class="kl">1790–</td>
+      <td class="kz">dane spisowe hrabstw i stanów z granicami historycznymi</td>
+      <td class="kd">bezpłatny po rejestracji<br><span class="st st-ok">odpowiada (w przeglądarce)</span></td></tr><tr>
+      <td class="kn"><b>Eurostat – statystyka regionalna</b><br><a href="https://ec.europa.eu/eurostat/web/regions-and-cities" class="url">ec.europa.eu/eurostat/web/regions-and-cities</a></td>
+      <td class="kl">2000– (część 1995–)</td>
+      <td class="kz">PKB, bezrobocie, płace regionów UE</td>
+      <td class="kd">bezpłatny, API<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>GUS – Bank Danych Lokalnych</b><br><a href="https://bdl.stat.gov.pl" class="url">bdl.stat.gov.pl</a></td>
+      <td class="kl">1995–</td>
+      <td class="kz">województwa, powiaty, gminy</td>
+      <td class="kd">bezpłatny, API<br><span class="st st-ok">odpowiada</span></td></tr></tbody></table>
+  </section>
+<section class="zr">
+    <h3><span class="nr">4.15</span> Granice, kody państw i kolonie – dopasowanie danych do map 1900–2019 <span class="ile">5</span></h3>
+    <p class="opis">Najważniejszy problem techniczny projektu: mapy bazowe używają kodów Gleditscha-Warda (GW), a bazy gospodarcze – kodów ISO3 i granic współczesnych.</p>
+    <table class="tz"><thead><tr><th>Źródło i adres</th><th>Lata</th><th>Zawartość</th><th>Dostęp · weryfikacja</th></tr></thead><tbody><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>CShapes 2.0 (ETH Zürich)</b><br><a href="https://icr.ethz.ch/data/cshapes/" class="url">icr.ethz.ch/data/cshapes</a></td>
+      <td class="kl">1886–2019</td>
+      <td class="kz">granice państw i terytoriów zależnych rok po roku, kody GW i COW</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>Gleditsch &amp; Ward – lista państw</b><br><a href="http://ksgleditsch.com/data-4.html" class="url">ksgleditsch.com/data-4.html</a></td>
+      <td class="kl">1816–</td>
+      <td class="kz">kody GW i daty istnienia państw – te same kody co w mapach projektu</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>countrycode – tablice przejścia kodów</b><br><a href="https://vincentarelbundock.github.io/countrycode/" class="url">vincentarelbundock.github.io/countrycode</a></td>
+      <td class="kl">–</td>
+      <td class="kz">przeliczanie ISO3 ↔ COW ↔ GW ↔ nazwy</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>COLDAT – Colonial Dates Dataset</b><br><a href="https://doi.org/10.7910/DVN/T9SDEW" class="url">doi.org/10.7910/DVN/T9SDEW</a></td>
+      <td class="kl">XV w.–XX w.</td>
+      <td class="kz">daty przynależności kolonii do 8 imperiów europejskich</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>ICOW Colonial History</b><br><a href="https://www.paulhensel.org/icowcol.html" class="url">www.paulhensel.org/icowcol.html</a></td>
+      <td class="kl">1816–</td>
+      <td class="kz">historia kolonialna i daty niepodległości terytoriów</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr></tbody></table>
+  </section>
+<section class="zr">
+    <h3><span class="nr">4.16</span> Agregatory i narzędzia automatycznego pobierania <span class="ile">5</span></h3>
+    <p class="opis">Ułatwiają skrypty importu (tak jak w mapie historycznej).</p>
+    <table class="tz"><thead><tr><th>Źródło i adres</th><th>Lata</th><th>Zawartość</th><th>Dostęp · weryfikacja</th></tr></thead><tbody><tr>
+      <td class="kn"><span class="gw" title="kluczowe">★</span> <b>DBnomics</b><br><a href="https://db.nomics.world" class="url">db.nomics.world</a></td>
+      <td class="kl">różnie</td>
+      <td class="kz">jedno API do danych MFW, Banku Światowego, OECD, Eurostatu i in.</td>
+      <td class="kd">bezpłatny, API<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>FRED (Fed St. Louis)</b><br><a href="https://fred.stlouisfed.org" class="url">fred.stlouisfed.org</a></td>
+      <td class="kl">różnie</td>
+      <td class="kz">setki tysięcy szeregów, także historyczne (NBER Macrohistory, BoE)</td>
+      <td class="kd">bezpłatny, API<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>UNdata</b><br><a href="https://data.un.org" class="url">data.un.org</a></td>
+      <td class="kl">różnie</td>
+      <td class="kz">wspólny dostęp do baz ONZ</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr><tr>
+      <td class="kn"><b>EH.Net – bazy historii gospodarczej</b><br><a href="https://eh.net/databases/" class="url">eh.net/databases</a></td>
+      <td class="kl">różnie</td>
+      <td class="kz">katalog historycznych baz danych</td>
+      <td class="kd">bezpłatny<br><span class="st st-czas">błąd serwera 502 podczas sprawdzania – adres oficjalny</span></td></tr><tr>
+      <td class="kn"><b>ESCoE – Historical Data</b><br><a href="https://www.escoe.ac.uk/research/historical-data/" class="url">www.escoe.ac.uk/research/historical-data</a></td>
+      <td class="kl">różnie</td>
+      <td class="kz">katalog historycznych danych UK i międzynarodowych</td>
+      <td class="kd">bezpłatny<br><span class="st st-ok">odpowiada</span></td></tr></tbody></table>
+  </section>
+
+<h2 class="nowa">5. Metodologia: jak łączyć dane z mapą</h2>
+<table class="dwie"><tbody><tr><td>Kody państw</td><td>Mapy używają kodów <b>Gleditscha-Warda (GW)</b>, a bazy gospodarcze – ISO3 (Bank Światowy, MFW, OWID), kodów COW albo własnych (Maddison). Potrzebna jedna tabela przejścia GW ↔ ISO3 ↔ COW ↔ nazwy (countrycode + lista G-W). Państwa, których dziś nie ma (Austro-Węgry, ZSRR, Jugosławia, Czechosłowacja, RFN i NRD, Wietnam Płn. i Płd.), mają kody GW, ale zwykle nie mają ISO3 – trzeba dla nich ustalić reguły.</td></tr><tr><td>Granice</td><td>Maddison, OWID i Bank Światowy podają dane w <b>granicach dzisiejszych</b> („Polska 1913” = obszar dzisiejszej Polski), a mapa pokazuje granice z epoki. Zasada: (1) jeśli źródło ma jednostki z epoki (Federico-Tena, RICardo, COW, CShapes) – używać ich; (2) jeśli tylko dzisiejsze – sumować lub dzielić według udziału ludności i oznaczać „w granicach współczesnych”. Nigdy nie przypisywać bez adnotacji.</td></tr><tr><td>Kolonie</td><td>Federico-Tena i roczniki Ligi Narodów podają kolonie osobno, Maddison zwykle nie. Kolonie bez danych pokazywać jako „brak danych”, nie wliczać do metropolii bez zaznaczenia.</td></tr><tr><td>Wartości i waluty</td><td>Odróżniać wartości nominalne od realnych. Handel przeliczać na USD po kursach z danego roku (TRADHIST, MeasuringWorth). PKB porównywać w dolarach międzynarodowych jednej bazy (Maddison: 2011, PWT: 2021) – nie mieszać baz cen w jednej warstwie.</td></tr><tr><td>Gospodarki planowe</td><td>NMP (dochód narodowy wytworzony) to nie PKB; ceny administracyjne i oficjalne kursy zawyżają wartości. Używać rekonstrukcji (Maddison) i oznaczać je jako szacunek.</td></tr><tr><td>Brak danych i szacunki</td><td>Brak danych = szary kolor, nie zero. Szacunki i interpolacje (np. Gapminder) oznaczać inaczej niż dane źródłowe. Prognoz na mapie nie będzie – oś kończy się na 2019 r.</td></tr><tr><td>Metadane wartości</td><td>kod GW · rok · wskaźnik · wartość · jednostka · źródło pierwotne (nie agregator) · status (dane, szacunek, interpolacja) · granice (z epoki / współczesne) · data pobrania.</td></tr><tr><td>Licencje</td><td>CC BY (OWID, PWT, GEM, Ember) – podać autora; Etalab 2.0 (TRADHIST); ODbL (OSM); tylko niekomercyjnie (EM-DAT, PRIMAP-hist v2.7, GSDB – do badań); płatne (IEA, Mitchell, Global Financial Data, CNTS) – tylko do weryfikacji, bez publikowania danych.</td></tr></tbody></table>
+
+<h2>6. Etapy prac</h2>
+<p>Kolejność wynika z dostępności danych: najpierw to, co ma pełne pokrycie 1900–2019, na końcu funkcje, które z tych danych korzystają. Wszystko w obecnym stosie: statyczne HTML, Leaflet, wspólny silnik i skrypty importu w Node – bez Reacta i Vite.</p>
+<table class="dwie"><tbody><tr><td>0. Fundament</td><td>Tabela kodów GW ↔ ISO3 ↔ COW; format plików wskaźników (rok → kod GW → wartość, status, źródło); w silniku warstwa kartogramu (kolorowanie państw wg wartości) na osi czasu 1900–2019 i szary kolor dla braku danych.</td></tr><tr><td>1. Rdzeń makro</td><td>PKB, PKB per capita i ludność (Maddison + PWT), dług publiczny (MFW PFMH), inflacja (Clio-Infra, JST, Bank Światowy). Skrypt importu CSV → JSON jak w mapie historycznej, kontrola na kilku latach.</td></tr><tr><td>2. Handel</td><td>Eksport i import ogółem oraz strzałki partnerów: Federico-Tena 1900–1938, TRADHIST do 2014, Comtrade 2015–2019; potem umowy handlowe i sankcje.</td></tr><tr><td>3. Produkcja</td><td>Stal i energia (COW NMC), technologie (CHAT), surowce (USGS), rolnictwo (IIA do 1947, FAOSTAT od 1961).</td></tr><tr><td>4. Organizacje i bloki</td><td>COW IGO + ręcznie bloki walutowe i historyczne z rozdz. 2.3 – jako obszary, podobnie jak „kolonie i inne obszary” w mapie historycznej.</td></tr><tr><td>5. Obiekty na mapie</td><td>Elektrownie jądrowe (PRIS), elektrownie i rurociągi (GEM), kanały, kable, porty – znaczniki z datami od–do, jak znaczniki w mapie historycznej.</td></tr><tr><td>6. Poziom życia i finanse</td><td>Historyczny HDI, długość życia, wykształcenie, ubóstwo, nierówności; systemy walutowe, kalendarium kryzysów (Reinhart-Rogoff, Laeven-Valencia, hiperinflacje).</td></tr><tr><td>7. Analityka</td><td>Porównywarka państw, rankingi i filtry dla danego roku, kartogramy anamorficzne, regiony, własne wskaźniki. Rankingi i filtry tylko na wskaźnikach spójnych w danym roku.</td></tr></tbody></table>
+
+<h2>Aneks A. Źródła przeniesione, zlikwidowane lub chwilowo niedostępne</h2>
+<table class="tp"><thead><tr><th>Źródło</th><th>Problem</th><th colspan="2">Co zrobiono</th></tr></thead><tbody>
+<tr><td class="a"><b>MOxLAD</b></td><td class="b">stary adres moxlad.fcs.edu.uy nie działa</td><td colspan="2">nowa domena moxlad.cienciassociales.edu.uy (sprawdzona)</td></tr><tr><td class="a"><b>SEDAC (Columbia University)</b></td><td class="b">serwis wyłączony w kwietniu 2025 r.</td><td colspan="2">zbiory przeniesione do NASA Earthdata, wymagane konto Earthdata Login</td></tr><tr><td class="a"><b>USAID – Greenbook</b></td><td class="b">strony USAID przestały działać w 2025 r.</td><td colspan="2">dane na foreignassistance.gov</td></tr><tr><td class="a"><b>Barro-Ursúa Macroeconomic Data</b></td><td class="b">strona z danymi zwraca błąd 404</td><td colspan="2">usunięte z listy; PKB zastępuje Maddison, a dla krajów rozwiniętych JST</td></tr><tr><td class="a"><b>EIA – International Energy Data</b></td><td class="b">stara ścieżka /international/data/world zwraca 404</td><td colspan="2">nowy adres eia.gov/international</td></tr><tr><td class="a"><b>Reinhart &amp; Rogoff</b></td><td class="b">dawna strona reinhartandrogoff.com</td><td colspan="2">dane na stronie K. Rogoffa (Harvard)</td></tr><tr><td class="a"><b>Andersson &amp; Brambor – Financing the State</b></td><td class="b">strona uniwersytetu w Lund przekierowuje na stronę wydziału</td><td colspan="2">dane w Swedish National Data Service (SND), także ICPSR 38308 i QoG</td></tr><tr><td class="a"><b>Lloyd's Register Heritage</b></td><td class="b">zmiana domeny (hec → heritage)</td><td colspan="2">nowy adres heritage.lrfoundation.org.uk</td></tr><tr><td class="a"><b>OWID – historyczny HDI</b></td><td class="b">wykres przemianowany</td><td colspan="2">nowy adres …/augmented-human-development-index</td></tr><tr><td class="a"><b>KNOMAD – przekazy emigrantów</b></td><td class="b">strona przeniesiona do Banku Światowego</td><td colspan="2">nowy adres na worldbank.org</td></tr><tr><td class="a"><b>NBER (Macrohistory, CHAT)</b></td><td class="b">w pierwszych sprawdzeniach serwer nie odpowiadał (limit czasu)</td><td colspan="2">w ostatnim sprawdzeniu oba adresy działają; NBER Macrohistory jest też w FRED</td></tr><tr><td class="a"><b>NGA – World Port Index</b></td><td class="b">nazwa msi.nga.mil nie rozwiązała się z sieci, z której sprawdzano</td><td colspan="2">adres oficjalny – sprawdzić ręcznie</td></tr><tr><td class="a"><b>EH.Net</b></td><td class="b">błąd serwera 502 podczas sprawdzania</td><td colspan="2">adres pozostawiony – katalog, nie baza pierwotna</td></tr><tr><td class="a"><b>WRI – Global Power Plant Database</b></td><td class="b">baza nieaktualizowana od 2021 r.</td><td colspan="2">zostawiona jako uzupełnienie GEM</td></tr>
+</tbody></table>
+
+<h2>Aneks B. Metoda weryfikacji</h2>
+<ul class="lista">
+  <li>4 grudnia 2026: każdy adres pobrano automatycznie (zapytanie GET z przekierowaniami, limit 25 s). Adresy bez poprawnej odpowiedzi otwarto ponownie w przeglądarce Chrome z wykonaniem skryptów i 7 s na ekrany zabezpieczeń.</li>
+  <li>„Blokuje automaty – strona istnieje” oznacza odpowiedź 403 z ekranem ochrony przed botami („Just a moment…”, „Access Denied”). To ochrona serwisu, nie brak strony – w zwykłej przeglądarce strona działa.</li>
+  <li>Zakresy lat, wersje i liczbę krajów najważniejszych baz potwierdzono w opisach wydawców i w wyszukiwarce: Maddison 2023, PWT 11.0, JST, Federico-Tena, TRADHIST, COW NMC v7.0, Rosés-Wolf v7, MFW PFMH (02.2025), CShapes 2.0, COW IGO v3, GSDB, TIES, CHAT, WIPO, Harvard Atlas, EM-DAT, PRIMAP-hist, Andersson-Brambor.</li>
+  <li>„Odpowiada” oznacza, że strona istnieje pod tym adresem – nie że każdy plik da się pobrać bez rejestracji. Zakresy lat mniej znanych baz pochodzą z opisów wydawców i mogą się zmieniać z kolejnymi wydaniami.</li>
+</ul>
+</body></html>

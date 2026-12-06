@@ -666,6 +666,120 @@
    "nazwa": "Nauka i technika w 1944 r.",
    "opis": "Odkrycia i wynalazki 1944 roku.",
    "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "okupacja-pl-1945",
+   "nazwa": "Ziemie polskie w 1945 r.",
+   "opis": "Ziemie polskie w 1945 roku: ofensywa wiślańsko-odrzańska i koniec okupacji niemieckiej, rozwiązanie AK, Rząd Tymczasowy i TRJN, represje NKWD i UB, podziemie antykomunistyczne, przesiedlenia oraz powstanie Ziem Odzyskanych.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "front-wschodni-1945",
+   "nazwa": "Wojna niemiecko-radziecka 1945",
+   "opis": "Ostatni rok wojny niemiecko-radzieckiej: oblężenie Budapesztu, ofensywa wiślańsko-odrzańska, zdobycie Prus Wschodnich, Pomorza i Śląska, bitwa o Wrocław, operacje wiedeńska, berlińska i praska oraz kapitulacja Niemiec.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "front-zachodni-1945",
+   "nazwa": "Front zachodni 1945 – od Ardenów po Łabę",
+   "opis": "Niemiecka ofensywa w Ardenach i Alzacji, przekroczenie Renu, okrążenie Zagłębia Ruhry, wyzwolenie Holandii, spotkanie nad Łabą i kapitulacje wojsk niemieckich na północnym zachodzie w 1945 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "balkany-1945",
+   "nazwa": "Bałkany i Adriatyk w 1945 r.",
+   "opis": "Wojna domowa w Grecji po wyjściu Niemców, front sremski, wyzwolenie Zagrzebia i tragedia w Bleiburgu, spór o Triest oraz powstanie nowej Jugosławii w 1945 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "wlochy-1945",
+   "nazwa": "Kampania włoska w 1945 r.",
+   "opis": "Ostatnie walki w Apeninach, wiosenna ofensywa aliantów, powstanie w północnych Włoszech, śmierć Mussoliniego i kapitulacja niemieckich wojsk we Włoszech w 1945 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "pacyfik-1945",
+   "nazwa": "Wojna na Pacyfiku i w Azji Południowo-Wschodniej 1945",
+   "opis": "Powrót Amerykanów na Luzon, bitwy o Iwo Jimę i Okinawę, naloty na Japonię, bomby atomowe, kampania w Birmie i na Borneo, wejście ZSRR do wojny, kapitulacja Japonii i początki rewolucji w Azji Południowo-Wschodniej w 1945 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "chiny-1945",
+   "nazwa": "Chiny w 1945 r.",
+   "opis": "Ostatnia japońska ofensywa w Chinach, chińska kontrofensywa, kapitulacja Japonii, rokowania w Chongqingu i misja Marshalla na tle narastającej wojny domowej w 1945 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "bliski-wschod-1945",
+   "nazwa": "Bliski Wschód w 1945 r.",
+   "opis": "Kryzys lewantyński i francuskie ostrzelanie Damaszku oraz kryzys azerbejdżański w Iranie w 1945 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "zbrodnie-1945",
+   "nazwa": "Zagłada, zbrodnie i represje w 1945 r.",
+   "opis": "Wyzwolenie obozów koncentracyjnych i marsze śmierci, zbrodnie na ludności cywilnej, wypędzenia Niemców, deportacje, rozliczenia z kolaborantami i pierwsze procesy zbrodniarzy wojennych w 1945 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "opor-1945",
+   "nazwa": "Ruch oporu w 1945 r.",
+   "opis": "Powstania i wystąpienia przeciw okupantom w ostatnich miesiącach wojny: powstanie praskie i wystąpienie Birmańskiej Armii Narodowej w 1945 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "morze-1945",
+   "nazwa": "Wojna na morzu w 1945 r.",
+   "opis": "Tragedie statków podczas ewakuacji Prus Wschodnich i Pomorza oraz zatonięcie USS Indianapolis w 1945 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "zachod-1945",
+   "nazwa": "Bombardowania i wojna powietrzna w 1945 r.",
+   "opis": "Niemiecka operacja Bodenplatte, naloty na Berlin, Drezno i Pforzheim, operacja Clarion, wielki nalot na Tokio oraz koniec ostrzału Anglii rakietami V-2 w 1945 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "dyplomacja-1945",
+   "nazwa": "Polityka i dyplomacja w 1945 r.",
+   "opis": "Konferencje w Jałcie i Poczdamie, utworzenie ONZ, kapitulacje, nowe rządy i granice, układy międzynarodowe oraz najważniejsze wydarzenia polityczne 1945 roku.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "katastrofy-1945",
+   "nazwa": "Katastrofy w 1945 r.",
+   "opis": "Głód w Holandii i Wietnamie oraz pomoc żywnościowa dla Holandii w 1945 roku.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "nauka-1945",
+   "nazwa": "Nauka i technika w 1945 r.",
+   "opis": "Odkrycia i wynalazki 1945 roku, w tym pierwsza próba jądrowa.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "okupacja-niemiec-1945",
+   "nazwa": "Okupacja Niemiec i Austrii 1945",
+   "opis": "Strefy okupacyjne czterech mocarstw w Niemczech i Austrii oraz sektory Berlina i Wiednia pod koniec 1945 roku.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-1945",
+   "nazwa": "Zarządy wojskowe w Europie 1945",
+   "opis": "Ziemie pod wojskowym zarządem mocarstw po zakończeniu wojny w Europie: Julijska Kraina, Dodekanez, Bornholm i Islandia, a także turecki Hatay w 1945 roku.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-azji-1945",
+   "nazwa": "Okupacja Japonii i Azji Wschodniej 1945",
+   "opis": "Okupacja Japonii przez aliantów, podział Korei, radziecka okupacja Mandżurii i Sachalinu, zwrot Tajwanu Chinom, podział Indochin i Republika Indonezji pod koniec 1945 roku.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-1945",
+   "nazwa": "Afryka w 1945 r.",
+   "opis": "Dawne kolonie włoskie pod brytyjską i francuską administracją wojskową w 1945 roku.",
+   "nadrzedna": "nad-wojsko"
   }
  ],
  "panstwa": [
@@ -1003,6 +1117,32 @@
    "nazwa": "Wietnam",
    "gw": [
     815
+   ]
+  },
+  {
+   "nazwa": "Arabia Saudyjska",
+   "gw": [
+    670
+   ]
+  },
+  {
+   "nazwa": "Syria",
+   "gw": [
+    652
+   ]
+  },
+  {
+   "nazwa": "Indonezja",
+   "gw": [
+    850
+   ]
+  },
+  {
+   "nazwa": "Korea",
+   "gw": [
+    730,
+    731,
+    732
    ]
   }
  ],
@@ -8088,6 +8228,1050 @@
     28.4,
     112.2
    ]
+  ],
+  "strefaBrytyjska1945": [
+   [
+    55.3,
+    7
+   ],
+   [
+    55.3,
+    11.6
+   ],
+   [
+    52,
+    11.8
+   ],
+   [
+    51.4,
+    10.6
+   ],
+   [
+    51.4,
+    9.93
+   ],
+   [
+    51.37,
+    9.75
+   ],
+   [
+    51.4,
+    9.58
+   ],
+   [
+    51.55,
+    9.55
+   ],
+   [
+    51.64,
+    9.42
+   ],
+   [
+    51.42,
+    9.2
+   ],
+   [
+    51.36,
+    8.95
+   ],
+   [
+    51.25,
+    8.62
+   ],
+   [
+    51.1,
+    8.62
+   ],
+   [
+    50.95,
+    8.45
+   ],
+   [
+    50.75,
+    8.12
+   ],
+   [
+    50.7,
+    8.12
+   ],
+   [
+    50.72,
+    7.8
+   ],
+   [
+    50.68,
+    7.45
+   ],
+   [
+    50.63,
+    7.23
+   ],
+   [
+    50.62,
+    7.05
+   ],
+   [
+    50.55,
+    6.9
+   ],
+   [
+    50.45,
+    6.7
+   ],
+   [
+    50.4,
+    6.45
+   ],
+   [
+    50.32,
+    6.4
+   ],
+   [
+    50.25,
+    6.1
+   ],
+   [
+    50.75,
+    5.5
+   ],
+   [
+    53.8,
+    6
+   ]
+  ],
+  "strefaAmerykanska1945": [
+   [
+    51.4,
+    9.93
+   ],
+   [
+    51.4,
+    10.6
+   ],
+   [
+    50.4,
+    12.5
+   ],
+   [
+    48.6,
+    14.2
+   ],
+   [
+    47,
+    13.5
+   ],
+   [
+    47,
+    10
+   ],
+   [
+    47.45,
+    9.95
+   ],
+   [
+    47.55,
+    9.98
+   ],
+   [
+    47.62,
+    10
+   ],
+   [
+    47.75,
+    10.1
+   ],
+   [
+    48,
+    10.1
+   ],
+   [
+    48.2,
+    10.08
+   ],
+   [
+    48.33,
+    10
+   ],
+   [
+    48.38,
+    9.9
+   ],
+   [
+    48.52,
+    9.7
+   ],
+   [
+    48.55,
+    9.4
+   ],
+   [
+    48.6,
+    9.1
+   ],
+   [
+    48.66,
+    8.85
+   ],
+   [
+    48.85,
+    8.6
+   ],
+   [
+    48.9,
+    8.4
+   ],
+   [
+    48.97,
+    8.25
+   ],
+   [
+    49.1,
+    8.35
+   ],
+   [
+    49.3,
+    8.47
+   ],
+   [
+    49.5,
+    8.45
+   ],
+   [
+    49.63,
+    8.4
+   ],
+   [
+    49.8,
+    8.4
+   ],
+   [
+    49.95,
+    8.35
+   ],
+   [
+    50.02,
+    8.2
+   ],
+   [
+    49.98,
+    7.95
+   ],
+   [
+    50.05,
+    7.78
+   ],
+   [
+    50.2,
+    7.9
+   ],
+   [
+    50.4,
+    7.99
+   ],
+   [
+    50.62,
+    8.05
+   ],
+   [
+    50.7,
+    8.12
+   ],
+   [
+    50.75,
+    8.12
+   ],
+   [
+    50.95,
+    8.45
+   ],
+   [
+    51.1,
+    8.62
+   ],
+   [
+    51.25,
+    8.62
+   ],
+   [
+    51.36,
+    8.95
+   ],
+   [
+    51.42,
+    9.2
+   ],
+   [
+    51.64,
+    9.42
+   ],
+   [
+    51.55,
+    9.55
+   ],
+   [
+    51.4,
+    9.58
+   ],
+   [
+    51.37,
+    9.75
+   ]
+  ],
+  "bremen1945": [
+   [
+    53.23,
+    8.48
+   ],
+   [
+    53.23,
+    9
+   ],
+   [
+    53.01,
+    9
+   ],
+   [
+    53.01,
+    8.48
+   ]
+  ],
+  "bremerhaven1945": [
+   [
+    53.62,
+    8.48
+   ],
+   [
+    53.62,
+    8.66
+   ],
+   [
+    53.49,
+    8.66
+   ],
+   [
+    53.49,
+    8.48
+   ]
+  ],
+  "berlinFR1945": [
+   [
+    52.66,
+    13.29
+   ],
+   [
+    52.65,
+    13.33
+   ],
+   [
+    52.62,
+    13.34
+   ],
+   [
+    52.58,
+    13.36
+   ],
+   [
+    52.55,
+    13.4
+   ],
+   [
+    52.535,
+    13.39
+   ],
+   [
+    52.535,
+    13.33
+   ],
+   [
+    52.55,
+    13.28
+   ],
+   [
+    52.58,
+    13.25
+   ],
+   [
+    52.62,
+    13.21
+   ],
+   [
+    52.64,
+    13.24
+   ]
+  ],
+  "berlinGB1945": [
+   [
+    52.62,
+    13.21
+   ],
+   [
+    52.58,
+    13.25
+   ],
+   [
+    52.55,
+    13.28
+   ],
+   [
+    52.535,
+    13.33
+   ],
+   [
+    52.535,
+    13.39
+   ],
+   [
+    52.52,
+    13.38
+   ],
+   [
+    52.51,
+    13.37
+   ],
+   [
+    52.49,
+    13.33
+   ],
+   [
+    52.47,
+    13.27
+   ],
+   [
+    52.46,
+    13.22
+   ],
+   [
+    52.45,
+    13.15
+   ],
+   [
+    52.45,
+    13.11
+   ],
+   [
+    52.53,
+    13.11
+   ],
+   [
+    52.57,
+    13.13
+   ],
+   [
+    52.6,
+    13.17
+   ]
+  ],
+  "berlinUS1945": [
+   [
+    52.52,
+    13.38
+   ],
+   [
+    52.51,
+    13.41
+   ],
+   [
+    52.5,
+    13.44
+   ],
+   [
+    52.48,
+    13.45
+   ],
+   [
+    52.45,
+    13.5
+   ],
+   [
+    52.4,
+    13.5
+   ],
+   [
+    52.38,
+    13.4
+   ],
+   [
+    52.39,
+    13.2
+   ],
+   [
+    52.4,
+    13.12
+   ],
+   [
+    52.45,
+    13.11
+   ],
+   [
+    52.45,
+    13.15
+   ],
+   [
+    52.46,
+    13.22
+   ],
+   [
+    52.47,
+    13.27
+   ],
+   [
+    52.49,
+    13.33
+   ],
+   [
+    52.51,
+    13.37
+   ]
+  ],
+  "austriaFR1945": [
+   [
+    47.85,
+    9.4
+   ],
+   [
+    47.85,
+    12.75
+   ],
+   [
+    47.58,
+    12.7
+   ],
+   [
+    47.45,
+    12.62
+   ],
+   [
+    47.3,
+    12.3
+   ],
+   [
+    47.22,
+    12.12
+   ],
+   [
+    47.07,
+    12.15
+   ],
+   [
+    46.6,
+    12.1
+   ],
+   [
+    46.6,
+    9.4
+   ]
+  ],
+  "austriaUS1945": [
+   [
+    47.58,
+    12.7
+   ],
+   [
+    47.85,
+    12.75
+   ],
+   [
+    48.2,
+    12.75
+   ],
+   [
+    48.57,
+    13.46
+   ],
+   [
+    48.31,
+    14.29
+   ],
+   [
+    48.23,
+    14.5
+   ],
+   [
+    48.04,
+    14.45
+   ],
+   [
+    47.85,
+    14.75
+   ],
+   [
+    47.7,
+    14.6
+   ],
+   [
+    47.62,
+    14.3
+   ],
+   [
+    47.55,
+    13.95
+   ],
+   [
+    47.5,
+    13.75
+   ],
+   [
+    47.45,
+    13.6
+   ],
+   [
+    47.35,
+    13.62
+   ],
+   [
+    47.25,
+    13.95
+   ],
+   [
+    47.1,
+    13.98
+   ],
+   [
+    47.03,
+    13.8
+   ],
+   [
+    47.05,
+    13.6
+   ],
+   [
+    47.08,
+    13.35
+   ],
+   [
+    47.1,
+    13.05
+   ],
+   [
+    47.12,
+    12.75
+   ],
+   [
+    47.1,
+    12.4
+   ],
+   [
+    47.22,
+    12.12
+   ],
+   [
+    47.3,
+    12.3
+   ],
+   [
+    47.45,
+    12.62
+   ]
+  ],
+  "austriaZSRR1945": [
+   [
+    48.57,
+    13.46
+   ],
+   [
+    48.31,
+    14.29
+   ],
+   [
+    48.23,
+    14.5
+   ],
+   [
+    48.04,
+    14.45
+   ],
+   [
+    47.85,
+    14.75
+   ],
+   [
+    47.8,
+    15.05
+   ],
+   [
+    47.78,
+    15.3
+   ],
+   [
+    47.7,
+    15.6
+   ],
+   [
+    47.62,
+    15.83
+   ],
+   [
+    47.52,
+    15.95
+   ],
+   [
+    47.35,
+    16.05
+   ],
+   [
+    47.1,
+    16.15
+   ],
+   [
+    46.95,
+    16.05
+   ],
+   [
+    46.83,
+    16.1
+   ],
+   [
+    46.8,
+    16.4
+   ],
+   [
+    47.8,
+    17.3
+   ],
+   [
+    48.9,
+    17.3
+   ],
+   [
+    49.1,
+    15
+   ],
+   [
+    48.8,
+    13.7
+   ]
+  ],
+  "wieden1945": [
+   [
+    48.33,
+    16.18
+   ],
+   [
+    48.33,
+    16.45
+   ],
+   [
+    48.25,
+    16.58
+   ],
+   [
+    48.12,
+    16.55
+   ],
+   [
+    48.11,
+    16.2
+   ],
+   [
+    48.2,
+    16.17
+   ]
+  ],
+  "strefaA1945": [
+   [
+    46.42,
+    13.48
+   ],
+   [
+    46.42,
+    13.65
+   ],
+   [
+    46.2,
+    13.72
+   ],
+   [
+    45.98,
+    13.7
+   ],
+   [
+    45.87,
+    13.8
+   ],
+   [
+    45.72,
+    13.83
+   ],
+   [
+    45.62,
+    13.9
+   ],
+   [
+    45.55,
+    13.82
+   ],
+   [
+    45.58,
+    13.72
+   ],
+   [
+    45.7,
+    13.62
+   ],
+   [
+    45.78,
+    13.52
+   ],
+   [
+    45.88,
+    13.46
+   ],
+   [
+    46.08,
+    13.47
+   ],
+   [
+    46.25,
+    13.42
+   ]
+  ],
+  "pola1945": [
+   [
+    44.95,
+    13.75
+   ],
+   [
+    44.95,
+    14
+   ],
+   [
+    44.8,
+    14
+   ],
+   [
+    44.75,
+    13.85
+   ],
+   [
+    44.82,
+    13.72
+   ]
+  ],
+  "julijskaB1945": [
+   [
+    46.45,
+    13.4
+   ],
+   [
+    46.4,
+    13.85
+   ],
+   [
+    46.1,
+    13.95
+   ],
+   [
+    45.95,
+    14.1
+   ],
+   [
+    45.78,
+    14.25
+   ],
+   [
+    45.58,
+    14.5
+   ],
+   [
+    45.36,
+    14.5
+   ],
+   [
+    45.2,
+    14.55
+   ],
+   [
+    44.45,
+    14.65
+   ],
+   [
+    44.4,
+    14.2
+   ],
+   [
+    44.9,
+    13.5
+   ],
+   [
+    45.5,
+    13.45
+   ],
+   [
+    45.8,
+    13.5
+   ]
+  ],
+  "bornholm1945": [
+   [
+    55.35,
+    14.6
+   ],
+   [
+    55.35,
+    15.25
+   ],
+   [
+    54.95,
+    15.25
+   ],
+   [
+    54.95,
+    14.6
+   ]
+  ],
+  "koreaPln1945": [
+   [
+    38,
+    123.5
+   ],
+   [
+    38,
+    131.5
+   ],
+   [
+    43.5,
+    131.5
+   ],
+   [
+    43.5,
+    123.5
+   ]
+  ],
+  "koreaPld1945": [
+   [
+    38,
+    123.5
+   ],
+   [
+    38,
+    131.5
+   ],
+   [
+    32.8,
+    131.5
+   ],
+   [
+    32.8,
+    123.5
+   ]
+  ],
+  "indochinyPln1945": [
+   [
+    16,
+    100
+   ],
+   [
+    16,
+    110.5
+   ],
+   [
+    23.6,
+    110.5
+   ],
+   [
+    23.6,
+    100
+   ]
+  ],
+  "jawaSumatra1945": [
+   [
+    6.2,
+    94.8
+   ],
+   [
+    6.2,
+    97.5
+   ],
+   [
+    4.2,
+    98.8
+   ],
+   [
+    2.6,
+    100.3
+   ],
+   [
+    1.5,
+    101.8
+   ],
+   [
+    0.8,
+    103.8
+   ],
+   [
+    -1,
+    104.8
+   ],
+   [
+    -2.6,
+    106.2
+   ],
+   [
+    -4.5,
+    108
+   ],
+   [
+    -5.6,
+    110
+   ],
+   [
+    -6.3,
+    112
+   ],
+   [
+    -6.7,
+    114.5
+   ],
+   [
+    -7.6,
+    114.5
+   ],
+   [
+    -8,
+    114.4
+   ],
+   [
+    -9,
+    114.42
+   ],
+   [
+    -9,
+    105
+   ],
+   [
+    -6.5,
+    104
+   ],
+   [
+    -3,
+    100
+   ],
+   [
+    0.5,
+    97.5
+   ],
+   [
+    3,
+    95
+   ]
+  ],
+  "riukiu1945": [
+   [
+    27.3,
+    122.5
+   ],
+   [
+    27.3,
+    131.5
+   ],
+   [
+    23.8,
+    131.5
+   ],
+   [
+    23.8,
+    122.5
+   ]
   ]
  },
  "zestawy": [
@@ -8754,16 +9938,26 @@
    ]
   }
  ],
+ "legenda": {
+  "_opis": "Opisy kolorów znaczników w legendzie mapy (⚙ Ustawienia → Legenda). Kolory jak w narzedzia/zasady.json → kolorZnacznika; nowy kolor dopisz w obu miejscach.",
+  "znaczniki": {
+   "#ff5252": "działania wojenne: bitwy, operacje, walki na frontach",
+   "#ffd740": "polityka i dyplomacja: układy, konferencje, wypowiedzenia wojny",
+   "#b0bec5": "zbrodnie, represje i okupacja",
+   "#367ef2": "represje, zbrodnie, zabójstwa i działania służb specjalnych (np. NKWD)",
+   "#69f0ae": "ruch oporu, polskie podziemie i Polskie Siły Zbrojne",
+   "#40c4ff": "wojna na morzu",
+   "#42bcf0": "wydarzenia na morzu",
+   "#ffab40": "katastrofy",
+   "#ea80fc": "nauka i technika",
+   "#80cbc4": "kultura"
+  }
+ },
  "pliki": [
   {
    "od": 1939,
    "do": 1939,
    "plik": "obiekty/1939.json"
-  },
-  {
-   "od": 1939,
-   "do": 1940,
-   "plik": "obiekty/1939-1940.json"
   },
   {
    "od": 1940,
@@ -8789,6 +9983,11 @@
    "od": 1944,
    "do": 1944,
    "plik": "obiekty/1944.json"
+  },
+  {
+   "od": 1945,
+   "do": 1945,
+   "plik": "obiekty/1945.json"
   }
  ]
 }
