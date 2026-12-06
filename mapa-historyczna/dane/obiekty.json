@@ -828,6 +828,54 @@
    "nazwa": "Wydarzenia morskie w 1946 r.",
    "opis": "Bunt indyjskich marynarzy i międzynarodowa konwencja o wielorybnictwie.",
    "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "chiny-1946",
+   "nazwa": "Chiny w 1946 r.",
+   "opis": "Wycofanie Armii Czerwonej z Mandżurii, walki o Mandżurię i Siping, ofensywy nacjonalistów w Jiangsu i pod Zhangjiakou oraz incydenty z udziałem wojsk amerykańskich w 1946 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "azja-1946",
+   "nazwa": "Azja Południowo-Wschodnia i Pacyfik w 1946 r.",
+   "opis": "Powrót Francuzów do Laosu i północnego Wietnamu, walki w Hajfongu i Hanoi, bitwa o Bandung, akcje holenderskie na Celebesie oraz alianckie siły okupacyjne w Japonii w 1946 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "bliski-wschod-1946",
+   "nazwa": "Bliski Wschód w 1946 r.",
+   "opis": "Wycofanie wojsk radzieckich i brytyjskich z Iranu, upadek Azerbejdżanu irańskiego i Republiki Mahabadzkiej, ewakuacja Francuzów z Syrii i Libanu oraz akcje brytyjskie w Egipcie i Palestynie w 1946 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "okupacja-niemiec-1946",
+   "nazwa": "Okupacja Niemiec i Austrii 1946",
+   "opis": "Strefy okupacyjne czterech mocarstw w Niemczech i Austrii oraz sektory Berlina i Wiednia pod koniec 1946 roku, z zapowiedzią połączenia stref amerykańskiej i brytyjskiej.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-1946",
+   "nazwa": "Zarządy wojskowe w Europie 1946",
+   "opis": "Julijska Kraina i Dodekanez pod wojskowym zarządem mocarstw oraz turecki Hatay pod koniec 1946 roku.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-azji-1946",
+   "nazwa": "Okupacja Japonii i Azji Wschodniej 1946",
+   "opis": "Okupacja Japonii, podział Korei, Sachalin Południowy włączony do ZSRR, Demokratyczna Republika Wietnamu i Republika Indonezji pod koniec 1946 roku.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-1946",
+   "nazwa": "Afryka w 1946 r.",
+   "opis": "Dawne kolonie włoskie pod brytyjską i francuską administracją wojskową w 1946 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "wplywy-1946",
+   "nazwa": "Strefy wpływów mocarstw 1946",
+   "opis": "Kraje formalnie niepodległe, ale pozostające w orbicie wpływów ZSRR, Wielkiej Brytanii i Stanów Zjednoczonych, oraz obszary kontrolowane przez komunistów chińskich pod koniec 1946 roku.",
+   "nadrzedna": "nad-dyplomacja"
   }
  ],
  "panstwa": [
@@ -9331,6 +9379,156 @@
    [
     23.8,
     122.5
+   ]
+  ],
+  "komunisciMandzuria1946": [
+   [
+    53.6,
+    121.3
+   ],
+   [
+    53.6,
+    134.8
+   ],
+   [
+    48.4,
+    135.1
+   ],
+   [
+    44.5,
+    131.2
+   ],
+   [
+    43.2,
+    130.2
+   ],
+   [
+    43.2,
+    128.5
+   ],
+   [
+    43.8,
+    127
+   ],
+   [
+    44.7,
+    125.8
+   ],
+   [
+    45.4,
+    124.2
+   ],
+   [
+    46.4,
+    122.7
+   ],
+   [
+    47.6,
+    121.4
+   ],
+   [
+    49.8,
+    120.2
+   ],
+   [
+    52.5,
+    120.9
+   ]
+  ],
+  "komunisciShaanxi1946": [
+   [
+    39.2,
+    107.5
+   ],
+   [
+    39,
+    110.5
+   ],
+   [
+    37.5,
+    111.1
+   ],
+   [
+    35.5,
+    110.3
+   ],
+   [
+    34.9,
+    108.8
+   ],
+   [
+    35,
+    106.8
+   ],
+   [
+    36.2,
+    105.7
+   ],
+   [
+    37.6,
+    106.3
+   ],
+   [
+    38.5,
+    106.7
+   ]
+  ],
+  "komunisciPolnoc1946": [
+   [
+    39.5,
+    112.5
+   ],
+   [
+    39,
+    114.5
+   ],
+   [
+    38,
+    116
+   ],
+   [
+    37.3,
+    118
+   ],
+   [
+    37.9,
+    119
+   ],
+   [
+    37,
+    120.6
+   ],
+   [
+    36.3,
+    120
+   ],
+   [
+    35.2,
+    119.4
+   ],
+   [
+    34.3,
+    118.3
+   ],
+   [
+    34.8,
+    116
+   ],
+   [
+    35.6,
+    114.5
+   ],
+   [
+    36.2,
+    112.5
+   ],
+   [
+    37.5,
+    111.8
+   ],
+   [
+    38.8,
+    111.8
    ]
   ]
  },

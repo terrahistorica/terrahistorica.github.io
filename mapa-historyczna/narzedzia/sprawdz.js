@@ -38,6 +38,8 @@ const zdania = tekst => tekst.replace(SKROTY, m => m.replace(/\./g, '')).replace
   .split(/(?<=[.!?…])["”)\]]?\s+(?=[A-ZĄĆĘŁŃÓŚŹŻ„"(\d])/).filter(s => s.trim()).length;
 const hex = s => /^#[0-9a-fA-F]{6}$/.test(s);
 const pkt = p => Array.isArray(p) && p.length === 2 && p.every(Number.isFinite) && Math.abs(p[0]) <= 90 && Math.abs(p[1]) <= 180;
+// Punkt trasy ruchu/deportacji: długość może wykraczać poza ±180° (np. 202° = 158° W) – trasa przez Pacyfik jest ciągła zamiast przeskakiwać przez całą mapę
+const pktTrasy = p => Array.isArray(p) && p.length === 2 && p.every(Number.isFinite) && Math.abs(p[0]) <= 90 && Math.abs(p[1]) <= 360;
 
 // Każde odwołanie do państw wybiera własny rok granic. Bez pola „rok” używa roku mapy,
 // także gdy jest maską wewnątrz obszaru z innego roku (np. Finlandia 1939 minus Finlandia 1940).
@@ -128,7 +130,7 @@ for (const o of obiekty) {
     if (o.symbol != null && SYMBOLE && !Object.hasOwn(SYMBOLE, o.symbol)) B(o, `nieznany symbol "${o.symbol}" (dostępne klucze: wspolne/symbole.js, lista w wspolne/SYMBOLE.md)`);
     if (o.rozmiar != null && !(typeof o.rozmiar === 'number' && o.rozmiar >= 0.5 && o.rozmiar <= 4)) B(o, `zły rozmiar ${JSON.stringify(o.rozmiar)} (liczba od 0.5 do 4, np. 1.35)`);
   } else if (o.typ === 'ruch' || o.typ === 'deportacja') {
-    if (!Array.isArray(o.pkt) || o.pkt.length < 2 || !o.pkt.every(pkt)) B(o, 'trasa: min. 2 poprawne punkty [szer,dł]');
+    if (!Array.isArray(o.pkt) || o.pkt.length < 2 || !o.pkt.every(pktTrasy)) B(o, 'trasa: min. 2 poprawne punkty [szer,dł]');
     if (!hex(o.kolor)) B(o, 'zły kolor');
     if (!o.strona) B(o, 'brak strony');
     else if (zasady.koloryStron[o.strona] && o.typ === 'ruch' && o.kolor.toLowerCase() !== zasady.koloryStron[o.strona].toLowerCase()) U(o, `kolor ${o.kolor} różni się od stałego koloru strony "${o.strona}" (${zasady.koloryStron[o.strona]})`);

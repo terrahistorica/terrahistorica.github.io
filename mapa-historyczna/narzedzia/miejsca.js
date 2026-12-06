@@ -38,7 +38,12 @@ class Miejsca {
       try { pkt.push(this.rozwiaz(c)); } catch (e) { if (/^Nieznane miejsce/.test(e.message)) nieznane.push(c); else throw e; }
     }
     if (nieznane.length) throw new Error(`nieznane miejsca w trasie: ${nieznane.join(', ')} – podaj je jako Nazwa@szer,dł`);
-    return pkt;
+    // Każdy kolejny punkt po tej samej stronie linii zmiany daty co poprzedni (jak w edytorze mapy):
+    // trasa przez Pacyfik (np. Pearl Harbor > Bikini) jest ciągła, a długość może wyjść poza ±180°.
+    return pkt.map(p => [...p]).map((p, i, t) => {
+      if (i) p[1] = +(t[i - 1][1] + ((((p[1] - t[i - 1][1] + 180) % 360) + 360) % 360 - 180)).toFixed(4);
+      return p;
+    });
   }
   zapisz() {
     if (!this.nowe.length) return;

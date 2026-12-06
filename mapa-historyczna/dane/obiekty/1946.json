@@ -1434,6 +1434,4502 @@
     "Francja"
    ],
    "zrodloInformacji": "dokument-1946"
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "hatay-1946",
+   "kat": "okupacja-europa-1946",
+   "typ": "obszar",
+   "nazwa": "Hatay",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Turcja",
+   "status": "aneksja do Turcji (od lipca 1939 r.)",
+   "kolor": "#9e9e9e",
+   "geo": {
+    "gw": [
+     652
+    ],
+    "przytnij": [
+     "hatay"
+    ]
+   },
+   "opis": "Sandżak Aleksandretty, przyłączony do Turcji w 1939 r. jako prowincja Hatay, pozostawał częścią Turcji. Syria, która w 1946 r. uzyskała pełną niepodległość po wycofaniu wojsk francuskich, nie uznawała tej aneksji.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Turcja",
+    "Francja"
+   ],
+   "rodzaj": "czesc",
+   "wladcaGw": 640
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "libia-1946",
+   "kat": "afryka-1946",
+   "typ": "obszar",
+   "nazwa": "Trypolitania i Cyrenajka pod zarządem brytyjskim",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "okupacja brytyjska – brytyjska administracja wojskowa (Cyrenajka od listopada 1942 r., Trypolitania od stycznia 1943 r.)",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     620
+    ],
+    "odejmij": [
+     "fezzan"
+    ]
+   },
+   "opis": "Trypolitania i Cyrenajka podlegały brytyjskiej administracji wojskowej, a los byłej kolonii włoskiej pozostawał przedmiotem sporu mocarstw. W 1946 r. Rada Ministrów Spraw Zagranicznych i konferencja paryska nie osiągnęły porozumienia, więc decyzję o przyszłości kolonii odłożono. Przywódca bractwa Senussich, emir Muhammad Idris, zabiegał u Brytyjczyków o samodzielność Cyrenajki.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Wielka Brytania",
+    "Włochy",
+    "Niemcy"
+   ],
+   "rodzaj": "okupacja",
+   "wladcaGw": 200,
+   "panstwoGw": 620,
+   "kontur": "#90caf9"
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "fezzan-1946",
+   "kat": "afryka-1946",
+   "typ": "obszar",
+   "nazwa": "Fezzan pod zarządem Wolnej Francji",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Francja (Rząd Tymczasowy)",
+   "status": "okupacja francuska – administracja wojskowa Wolnej Francji (od stycznia 1943 r.)",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     620
+    ],
+    "przytnij": [
+     "fezzan"
+    ]
+   },
+   "opis": "Fezzan, zdobyty w styczniu 1943 r. przez kolumnę gen. Philippe’a Leclerca nadciągającą z Czadu, pozostawał pod francuską administracją wojskową. Francja liczyła na włączenie go do swoich posiadłości w Afryce, a o przyszłości całej Libii miały zdecydować mocarstwa.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Francja",
+    "Włochy"
+   ],
+   "rodzaj": "okupacja",
+   "wladcaGw": 220,
+   "panstwoGw": 620,
+   "kontur": "#90caf9"
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "erytrea-1946",
+   "kat": "afryka-1946",
+   "typ": "obszar",
+   "nazwa": "Erytrea pod zarządem brytyjskim",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "okupacja brytyjska (administracja wojskowa)",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     531
+    ]
+   },
+   "opis": "Erytrea, dawna kolonia włoska, nadal podlegała brytyjskiej administracji wojskowej z siedzibą w Asmarze. Etiopia cesarza Hajle Syllasjego domagała się jej przyłączenia i część Erytrejczyków popierała to żądanie. O przyszłości kolonii włoskich miała zdecydować konferencja pokojowa.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Wielka Brytania",
+    "Włochy",
+    "Stany Zjednoczone"
+   ],
+   "rodzaj": "okupacja",
+   "wladcaGw": 200,
+   "panstwoGw": 531,
+   "kontur": "#90caf9"
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "somali-wloskie-1946",
+   "kat": "afryka-1946",
+   "typ": "obszar",
+   "nazwa": "Somali Włoskie pod zarządem brytyjskim",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "okupacja brytyjska (administracja wojskowa)",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     5200
+    ]
+   },
+   "opis": "Somali Włoskie podlegało brytyjskiej administracji wojskowej z siedzibą w Mogadiszu, która zarządzała też etiopskim Ogadenem. Rozwijał się Somalijski Klub Młodzieży, domagający się zjednoczenia wszystkich ziem somalijskich. O przyszłości kolonii miały zdecydować wielkie mocarstwa.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Wielka Brytania",
+    "Włochy",
+    "Etiopia"
+   ],
+   "rodzaj": "okupacja",
+   "wladcaGw": 200,
+   "panstwoGw": 5200,
+   "kontur": "#90caf9"
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ff-580-1946",
+   "kat": "wolna-francja",
+   "typ": "obszar",
+   "nazwa": "Madagaskar",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Francja (Rząd Tymczasowy)",
+   "status": "kolonia francuska; od października 1946 r. terytorium zamorskie Unii Francuskiej",
+   "kolor": "#ff5252",
+   "geo": {
+    "gw": [
+     580
+    ]
+   },
+   "opis": "Madagaskar – kolonia francuska, od 1946 r. terytorium zamorskie Unii Francuskiej. Ośrodek administracyjny: Tananarywa. W wyborach do francuskiego parlamentu w 1946 r. zwyciężyli kandydaci Demokratycznego Ruchu Odnowy Malgaskiej (MDRM), domagający się niepodległości wyspy.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja",
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-750-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Indie Brytyjskie",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska (wraz z państwami książęcymi)",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     750
+    ]
+   },
+   "opis": "W 1946 r. brytyjska misja gabinetowa przedstawiła plan federacji, a 16 sierpnia Liga Muzułmańska ogłosiła Dzień Akcji Bezpośredniej, po którym w Kalkucie zginęły tysiące ludzi. 2 września powstał rząd tymczasowy z Jawaharlalem Nehru, a 9 grudnia zebrało się Zgromadzenie Konstytucyjne, zbojkotowane przez Ligę.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-775-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Birma",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska – w 1945 r. odzyskana przez aliantów; administracja wojskowa, od 16 października rząd cywilny",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     775
+    ]
+   },
+   "opis": "Strajki policji i urzędników w 1946 r. podważyły rządy gubernatora Dormana-Smitha, który ustąpił w czerwcu. Jego następca Hubert Rance powołał we wrześniu radę wykonawczą z Aung Sanem, przywódcą Antyfaszystowskiej Ligi Wolności Ludu. Londyn przygotowywał rozmowy o niepodległości, zakończone porozumieniem w styczniu 1947 r.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-780-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Cejlon",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia koronna",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     780
+    ]
+   },
+   "opis": "Cejlon – kolonia koronna. Ośrodek administracyjny: Kolombo. Plantacje herbaty i kauczuku; od 1931 r. częściowy samorząd.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-781-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Malediwy",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "sułtanat pod protektoratem brytyjskim (od 1887 r.)",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     781
+    ]
+   },
+   "opis": "Malediwy – sułtanat pod protektoratem brytyjskim (od 1887 r.). Ośrodek administracyjny: Male.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-760-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Bhutan",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "królestwo zależne od Wielkiej Brytanii w polityce zagranicznej",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     760
+    ]
+   },
+   "opis": "Bhutan – królestwo zależne od Wielkiej Brytanii w polityce zagranicznej. Na mocy traktatu z Punakhi (1910) Bhutan zachował autonomię wewnętrzną, ale jego polityka zagraniczna była kierowana przez Brytyjczyków.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-681-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Aden",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia koronna (od 1937 r., wcześniej część Indii Brytyjskich)",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     681
+    ]
+   },
+   "opis": "Aden – kolonia koronna (od 1937 r., wcześniej część Indii Brytyjskich). Ośrodek administracyjny: Aden. Strategiczny port i stacja węglowa na szlaku do Indii.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-6812-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Protektorat Wschodniego Adenu",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "protektorat brytyjski nad sułtanatami Hadramautu",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     6812
+    ]
+   },
+   "opis": "Protektorat Wschodniego Adenu – protektorat brytyjski nad sułtanatami Hadramautu. Ośrodek administracyjny: Al-Mukalla.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-521-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Somali Brytyjskie",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "protektorat brytyjski",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     521
+    ]
+   },
+   "opis": "Somali Brytyjskie – protektorat brytyjski. Ośrodek administracyjny: Berbera.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-694-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Katar",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "szejkanat pod protektoratem brytyjskim (od 1916 r.)",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     694
+    ]
+   },
+   "opis": "Katar – szejkanat pod protektoratem brytyjskim (od 1916 r.). Ośrodek administracyjny: Doha. W 1939 r. odkryto tu złoża ropy naftowej.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-696-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Wybrzeże Traktatowe (Szejkanaty Trucjalne)",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "szejkanaty pod protektoratem brytyjskim",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     696
+    ]
+   },
+   "opis": "Wybrzeże Traktatowe (Szejkanaty Trucjalne) – szejkanaty pod protektoratem brytyjskim. Traktaty rozejmowe z XIX w. i porozumienie z 1892 r. oddały Wielkiej Brytanii kontrolę nad polityką zagraniczną szejkanatów.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-kuwejt-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Kuwejt",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "szejkanat pod protektoratem brytyjskim (od 1899 r.)",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     645,
+     670
+    ],
+    "przytnij": [
+     "kuwejt"
+    ]
+   },
+   "opis": "Kuwejt – szejkanat pod protektoratem brytyjskim (od 1899 r.). Ośrodek administracyjny: Kuwejt. W 1938 r. odkryto pole naftowe Burgan – jedno z największych na świecie.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-665-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Palestyna",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "mandat brytyjski (Mandat Palestyny); wzmożona przemoc żydowskiego podziemia",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     665
+    ]
+   },
+   "opis": "W „Czarną Sobotę”, 29 czerwca 1946 r., Brytyjczycy aresztowali tysiące działaczy żydowskich, a 22 lipca Irgun wysadził hotel King David w Jerozolimie, zabijając 91 osób. Od sierpnia internowano na Cyprze Żydów przechwyconych na statkach z uchodźcami. Londyn nie potrafił pogodzić roszczeń Żydów i Arabów.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-625-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Sudan Anglo-Egipski",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kondominium brytyjsko-egipskie (od 1899 r.), faktycznie pod zarządem brytyjskim",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     625
+    ]
+   },
+   "opis": "Sudan Anglo-Egipski – kondominium brytyjsko-egipskie (od 1899 r.), faktycznie pod zarządem brytyjskim. Ośrodek administracyjny: Chartum.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania",
+    "Egipt"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-352-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Cypr",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia koronna (od 1925 r.)",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     352
+    ]
+   },
+   "opis": "Cypr – kolonia koronna (od 1925 r.). Ośrodek administracyjny: Nikozja.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-338-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Malta",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     338
+    ]
+   },
+   "opis": "Malta – kolonia brytyjska. Ośrodek administracyjny: Valletta. Kluczowa baza Royal Navy na Morzu Śródziemnym.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-501-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Kenia",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia i protektorat brytyjski",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     501
+    ]
+   },
+   "opis": "Kenia – kolonia i protektorat brytyjski. Ośrodek administracyjny: Nairobi.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-500-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Uganda",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "protektorat brytyjski",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     500
+    ]
+   },
+   "opis": "Uganda – protektorat brytyjski. Ośrodek administracyjny: Entebbe.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-510-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Tanganika",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "terytorium powiernicze ONZ pod zarządem brytyjskim (od 13 grudnia 1946 r.; wcześniej mandat Ligi Narodów)",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     510
+    ]
+   },
+   "opis": "Tanganika – dawny mandat Ligi Narodów (dawna Niemiecka Afryka Wschodnia), od 13 grudnia 1946 r. terytorium powiernicze ONZ pod zarządem brytyjskim. Zgromadzenie Ogólne ONZ zatwierdziło tego dnia pierwsze umowy powiernicze, zobowiązujące zarządców do prowadzenia ludności ku samorządowi. Ośrodek administracyjny: Dar es Salaam.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Niemcy",
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-511-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Zanzibar",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "sułtanat pod protektoratem brytyjskim (od 1890 r.)",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     511
+    ]
+   },
+   "opis": "Zanzibar – sułtanat pod protektoratem brytyjskim (od 1890 r.). Ośrodek administracyjny: Zanzibar.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-553-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Niasa",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "protektorat brytyjski",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     553
+    ]
+   },
+   "opis": "Niasa – protektorat brytyjski. Ośrodek administracyjny: Zomba.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-551-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Rodezja Północna",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "protektorat brytyjski",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     551
+    ]
+   },
+   "opis": "Rodezja Północna – protektorat brytyjski. Ośrodek administracyjny: Lusaka. Bogate złoża miedzi (Pas Miedziowy).",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-552-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Rodezja Południowa",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "samorządna kolonia brytyjska (od 1923 r.)",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     552
+    ]
+   },
+   "opis": "Rodezja Południowa – samorządna kolonia brytyjska (od 1923 r.). Ośrodek administracyjny: Salisbury. Władzę sprawowała biała mniejszość osadników.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-571-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Beczuana",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "protektorat brytyjski",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     571
+    ]
+   },
+   "opis": "Beczuana – protektorat brytyjski. Ośrodek administracyjny: Mafeking (poza granicami protektoratu).",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-570-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Basuto",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     570
+    ]
+   },
+   "opis": "Basuto – kolonia brytyjska. Ośrodek administracyjny: Maseru.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-572-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Suazi",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "protektorat brytyjski",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     572
+    ]
+   },
+   "opis": "Suazi – protektorat brytyjski. Ośrodek administracyjny: Mbabane.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-590-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Mauritius",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     590
+    ]
+   },
+   "opis": "Mauritius – kolonia brytyjska. Ośrodek administracyjny: Port Louis.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-475-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Nigeria",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia i protektorat brytyjski",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     475
+    ]
+   },
+   "opis": "Nigeria – kolonia i protektorat brytyjski. Ośrodek administracyjny: Lagos. Najludniejsza brytyjska posiadłość w Afryce, połączona z dwóch części w 1914 r.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-472-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Kamerun Brytyjski",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "terytorium powiernicze ONZ pod zarządem brytyjskim (od 13 grudnia 1946 r.; wcześniej mandat Ligi Narodów)",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     472
+    ]
+   },
+   "opis": "Kamerun Brytyjski – dawny mandat Ligi Narodów (administrowany wraz z Nigerią), od 13 grudnia 1946 r. terytorium powiernicze ONZ pod zarządem brytyjskim. Zgromadzenie Ogólne ONZ zatwierdziło tego dnia pierwsze umowy powiernicze, zobowiązujące zarządców do prowadzenia ludności ku samorządowi. Ośrodek administracyjny: Buea.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-452-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Złote Wybrzeże",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska (z Aszanti i Terytoriami Północnymi)",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     452
+    ]
+   },
+   "opis": "Złote Wybrzeże – kolonia brytyjska (z Aszanti i Terytoriami Północnymi). Ośrodek administracyjny: Akra. Największy na świecie producent kakao.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-462-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Togo Brytyjskie",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "terytorium powiernicze ONZ pod zarządem brytyjskim (od 13 grudnia 1946 r.; wcześniej mandat Ligi Narodów)",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     462
+    ]
+   },
+   "opis": "Togo Brytyjskie – dawny mandat Ligi Narodów (administrowane wraz ze Złotym Wybrzeżem), od 13 grudnia 1946 r. terytorium powiernicze ONZ pod zarządem brytyjskim. Zgromadzenie Ogólne ONZ zatwierdziło tego dnia pierwsze umowy powiernicze, zobowiązujące zarządców do prowadzenia ludności ku samorządowi.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-451-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Sierra Leone",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia i protektorat brytyjski",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     451
+    ]
+   },
+   "opis": "Sierra Leone – kolonia i protektorat brytyjski. Ośrodek administracyjny: Freetown.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-420-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Gambia",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia i protektorat brytyjski",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     420
+    ]
+   },
+   "opis": "Gambia – kolonia i protektorat brytyjski. Ośrodek administracyjny: Bathurst.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-31-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Bahamy",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     31
+    ]
+   },
+   "opis": "Bahamy – kolonia brytyjska. Ośrodek administracyjny: Nassau.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-51-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Jamajka",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     51
+    ]
+   },
+   "opis": "Jamajka – kolonia brytyjska. Ośrodek administracyjny: Kingston. W 1938 r. przez wyspę przetoczyła się fala strajków i zamieszek robotniczych.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-52-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Trynidad i Tobago",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     52
+    ]
+   },
+   "opis": "Trynidad i Tobago – kolonia brytyjska. Ośrodek administracyjny: Port of Spain. Ważny producent ropy naftowej.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-53-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Barbados",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     53
+    ]
+   },
+   "opis": "Barbados – kolonia brytyjska. Ośrodek administracyjny: Bridgetown.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-80-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Honduras Brytyjski",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     80
+    ]
+   },
+   "opis": "Honduras Brytyjski – kolonia brytyjska. Ośrodek administracyjny: Belize.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-110-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Gujana Brytyjska",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     110
+    ]
+   },
+   "opis": "Gujana Brytyjska – kolonia brytyjska. Ośrodek administracyjny: Georgetown.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-21-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Nowa Fundlandia",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "dominium pod zarządem brytyjskiej Komisji Rządowej (od 1934 r.)",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     21
+    ]
+   },
+   "opis": "Nowa Fundlandia – dominium pod zarządem brytyjskiej Komisji Rządowej (od 1934 r.). Ośrodek administracyjny: St. John’s. Z powodu bankructwa w czasie wielkiego kryzysu dominium zawiesiło samorząd i oddało władzę komisji mianowanej przez Londyn.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-950-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Fidżi",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     950
+    ]
+   },
+   "opis": "Fidżi – kolonia brytyjska. Ośrodek administracyjny: Suva.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "gb-940-1946",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Wyspy Salomona",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "protektorat brytyjski",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     940
+    ]
+   },
+   "opis": "Wyspy Salomona – protektorat brytyjski. Dawny ośrodek administracyjny Tulagi został zniszczony w czasie walk, a na Guadalcanalu pozostały wielkie bazy amerykańskie. Ostatnie garnizony japońskie na Choiseul i Wyspach Shortland złożyły broń we wrześniu 1945 r.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "dodekanez-1946",
+   "kat": "okupacja-europa-1946",
+   "typ": "obszar",
+   "nazwa": "Dodekanez pod zarządem brytyjskim",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "okupacja brytyjska – Brytyjska Administracja Wojskowa (od maja 1945 r.); formalnie posiadłość włoska, przeznaczona dla Grecji",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     350
+    ],
+    "przytnij": [
+     "dodekanez"
+    ]
+   },
+   "opis": "Wyspy Dodekanezu pozostawały pod brytyjską administracją wojskową, a ich greccy mieszkańcy domagali się unii z Grecją. W 1946 r. mocarstwa uzgodniły na paryskich obradach przekazanie archipelagu Grecji. Traktat pokojowy z Włochami z lutego 1947 r. potwierdził tę decyzję.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Grecja",
+    "Wielka Brytania",
+    "Włochy",
+    "Niemcy"
+   ],
+   "rodzaj": "okupacja",
+   "wladcaGw": 200,
+   "panstwoGw": 325,
+   "kontur": "#90caf9"
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "jp-7351-1946",
+   "kat": "okupacja-azji-1946",
+   "typ": "obszar",
+   "nazwa": "Południowy Sachalin – włączony do ZSRR",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "ZSRR",
+   "status": "włączony do ZSRR dekretem z 2 lutego 1946 r. (radziecka okupacja od sierpnia 1945 r.)",
+   "kolor": "#9e9e9e",
+   "geo": {
+    "gw": [
+     7351
+    ],
+    "rok": 1945
+   },
+   "opis": "Po zajęciu japońskiej prefektury Karafuto w sierpniu 1945 r. Moskwa dekretem z 2 lutego 1946 r. włączyła Południowy Sachalin do ZSRR. Japońscy mieszkańcy wyspy czekali na repatriację, która ruszyła pod koniec 1946 r. Koreańczycy sprowadzeni do pracy przymusowej zostali na miejscu.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "ZSRR",
+    "Japonia",
+    "Korea"
+   ],
+   "rodzaj": "czesc",
+   "wladcaGw": 365,
+   "panstwoGw": 740,
+   "kontur": null
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "jp-kraj-kwantuński-1946",
+   "kat": "imp-su",
+   "typ": "obszar",
+   "nazwa": "Port Artur i Dalian – radziecka baza na Półwyspie Liaotung",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "ZSRR",
+   "status": "radziecka baza morska Port Artur (układ chińsko-radziecki z 14 sierpnia 1945 r.); Dalian formalnie wolnym portem",
+   "kolor": "#e53935",
+   "geo": {
+    "gw": [
+     710
+    ],
+    "przytnij": [
+     "kwantung"
+    ]
+   },
+   "opis": "W sierpniu 1945 r. Armia Czerwona zajęła japoński Kraj Kwantuński z Port Arturem i Dairenem (Dalianem). Układ chińsko-radziecki oddał ZSRR na 30 lat bazę morską w Port Arturze, wspólną z Chinami, a Dalian ogłoszono wolnym portem pod faktyczną kontrolą radziecką. Bazę zwrócono Chinom dopiero w 1955 r.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "ZSRR",
+    "Chiny",
+    "Japonia"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "pt-540-1946",
+   "kat": "imp-pt",
+   "typ": "obszar",
+   "nazwa": "Angola",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Portugalia",
+   "status": "kolonia portugalska",
+   "kolor": "#26a69a",
+   "geo": {
+    "gw": [
+     540
+    ]
+   },
+   "opis": "Angola – kolonia portugalska. Ośrodek administracyjny: Luanda.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Portugalia"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "pt-541-1946",
+   "kat": "imp-pt",
+   "typ": "obszar",
+   "nazwa": "Mozambik",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Portugalia",
+   "status": "kolonia portugalska",
+   "kolor": "#26a69a",
+   "geo": {
+    "gw": [
+     541
+    ]
+   },
+   "opis": "Mozambik – kolonia portugalska. Ośrodek administracyjny: Lourenço Marques.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Portugalia"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "pt-404-1946",
+   "kat": "imp-pt",
+   "typ": "obszar",
+   "nazwa": "Gwinea Portugalska",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Portugalia",
+   "status": "kolonia portugalska",
+   "kolor": "#26a69a",
+   "geo": {
+    "gw": [
+     404
+    ]
+   },
+   "opis": "Gwinea Portugalska – kolonia portugalska. Ośrodek administracyjny: Bolama.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Portugalia"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "pt-402-1946",
+   "kat": "imp-pt",
+   "typ": "obszar",
+   "nazwa": "Wyspy Zielonego Przylądka",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Portugalia",
+   "status": "kolonia portugalska",
+   "kolor": "#26a69a",
+   "geo": {
+    "gw": [
+     402
+    ]
+   },
+   "opis": "Wyspy Zielonego Przylądka – kolonia portugalska. Ośrodek administracyjny: Praia.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Portugalia"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "pt-makau-1946",
+   "kat": "imp-pt",
+   "typ": "obszar",
+   "nazwa": "Makau",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Portugalia",
+   "status": "kolonia portugalska",
+   "kolor": "#26a69a",
+   "geo": {
+    "gw": [
+     710
+    ],
+    "przytnij": [
+     "makau"
+    ]
+   },
+   "opis": "Makau – kolonia portugalska. Ośrodek administracyjny: Makau.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Chiny",
+    "Portugalia"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "pt-indie-portugalskie-goa--1946",
+   "kat": "imp-pt",
+   "typ": "obszar",
+   "nazwa": "Indie Portugalskie (Goa)",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Portugalia",
+   "status": "kolonia portugalska (Goa, Daman i Diu)",
+   "kolor": "#26a69a",
+   "geo": {
+    "gw": [
+     750
+    ],
+    "przytnij": [
+     "goa"
+    ]
+   },
+   "opis": "Indie Portugalskie (Goa) – kolonia portugalska (Goa, Daman i Diu). Ośrodek administracyjny: Nova Goa (Panaji).",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Portugalia"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "es-602-1946",
+   "kat": "imp-es",
+   "typ": "obszar",
+   "nazwa": "Maroko Hiszpańskie",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Hiszpania",
+   "status": "protektorat hiszpański (strefa północna, od 1912 r.)",
+   "kolor": "#fdd835",
+   "geo": {
+    "gw": [
+     602
+    ]
+   },
+   "opis": "Maroko Hiszpańskie – protektorat hiszpański (strefa północna, od 1912 r.). Ośrodek administracyjny: Tetuan. W lipcu 1936 r. stąd gen. Francisco Franco rozpoczął z Armią Afrykańską rebelię, która przerodziła się w wojnę domową.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Hiszpania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "es-610-1946",
+   "kat": "imp-es",
+   "typ": "obszar",
+   "nazwa": "Sahara Hiszpańska i Ifni",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Hiszpania",
+   "status": "kolonie hiszpańskie (Ifni, Río de Oro, Saguia el-Hamra, Przylądek Juby)",
+   "kolor": "#fdd835",
+   "geo": {
+    "gw": [
+     610
+    ]
+   },
+   "opis": "Sahara Hiszpańska i Ifni – kolonie hiszpańskie (Ifni, Río de Oro, Saguia el-Hamra, Przylądek Juby). Ifni zostało zajęte przez Hiszpanów dopiero w 1934 r.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Hiszpania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "es-411-1946",
+   "kat": "imp-es",
+   "typ": "obszar",
+   "nazwa": "Gwinea Hiszpańska",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Hiszpania",
+   "status": "kolonia hiszpańska (Fernando Póo i Río Muni)",
+   "kolor": "#fdd835",
+   "geo": {
+    "gw": [
+     411
+    ]
+   },
+   "opis": "Gwinea Hiszpańska – kolonia hiszpańska (Fernando Póo i Río Muni). Ośrodek administracyjny: Santa Isabel.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Hiszpania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "be-490-1946",
+   "kat": "imp-be",
+   "typ": "obszar",
+   "nazwa": "Kongo Belgijskie",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Belgia",
+   "status": "kolonia belgijska (od 1908 r., wcześniej Wolne Państwo Kongo króla Leopolda II)",
+   "kolor": "#c49a00",
+   "geo": {
+    "gw": [
+     490
+    ]
+   },
+   "opis": "Kongo Belgijskie – kolonia belgijska (od 1908 r., wcześniej Wolne Państwo Kongo króla Leopolda II). Ośrodek administracyjny: Léopoldville. Bogate złoża miedzi, kobaltu, diamentów i uranu (Katanga).",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Belgia"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "be-515-1946",
+   "kat": "imp-be",
+   "typ": "obszar",
+   "nazwa": "Ruanda-Urundi",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Belgia",
+   "status": "terytorium powiernicze ONZ pod zarządem belgijskim (od 13 grudnia 1946 r.; wcześniej mandat Ligi Narodów)",
+   "kolor": "#c49a00",
+   "geo": {
+    "gw": [
+     515
+    ]
+   },
+   "opis": "Ruanda-Urundi – dawny mandat Ligi Narodów (dawna część Niemieckiej Afryki Wschodniej), od 13 grudnia 1946 r. terytorium powiernicze ONZ pod zarządem belgijskim. Zgromadzenie Ogólne ONZ zatwierdziło tego dnia pierwsze umowy powiernicze, zobowiązujące zarządców do prowadzenia ludności ku samorządowi. Ośrodek administracyjny: Usumbura.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Niemcy",
+    "Belgia"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "nl-850-1946",
+   "kat": "imp-nl",
+   "typ": "obszar",
+   "nazwa": "Holenderskie Indie Wschodnie – ziemie poza Jawą i Sumatrą",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Holandia",
+   "status": "kolonia holenderska – po kapitulacji Japonii przywracana pod osłoną wojsk australijskich i brytyjskich (Holenderska Administracja Cywilna NICA)",
+   "kolor": "#ff9800",
+   "geo": {
+    "gw": [
+     850
+    ],
+    "odejmij": [
+     "jawaSumatra1945"
+    ]
+   },
+   "opis": "Poza Jawą i Sumatrą Holendrzy odbudowywali administrację kolonialną na Borneo, Celebesie, Molukach, Małych Wyspach Sundajskich i w Nowej Gwinei. W grudniu 1946 r. utworzono tu kontrolowane przez Holandię Państwo Indonezji Wschodniej. Na południowym Celebesie oddziały kapitana Raymonda Westerlinga rozpoczęły brutalną akcję przeciw republikanom.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Holandia",
+    "Indonezja",
+    "Australia",
+    "Japonia"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "nl-115-1946",
+   "kat": "imp-nl",
+   "typ": "obszar",
+   "nazwa": "Gujana Holenderska (Surinam)",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Holandia",
+   "status": "kolonia holenderska",
+   "kolor": "#ff9800",
+   "geo": {
+    "gw": [
+     115
+    ]
+   },
+   "opis": "Gujana Holenderska (Surinam) – kolonia holenderska. Ośrodek administracyjny: Paramaribo. Ważny producent boksytu.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Holandia"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "us-3-1946",
+   "kat": "imp-us",
+   "typ": "obszar",
+   "nazwa": "Alaska",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Stany Zjednoczone",
+   "status": "terytorium zorganizowane USA (od 1912 r.)",
+   "kolor": "#9575cd",
+   "geo": {
+    "gw": [
+     3
+    ]
+   },
+   "opis": "Alaska – terytorium zorganizowane USA (od 1912 r.). Ośrodek administracyjny: Juneau.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Stany Zjednoczone"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "us-4-1946",
+   "kat": "imp-us",
+   "typ": "obszar",
+   "nazwa": "Hawaje",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Stany Zjednoczone",
+   "status": "terytorium USA (od 1898/1900 r.)",
+   "kolor": "#9575cd",
+   "geo": {
+    "gw": [
+     4
+    ]
+   },
+   "opis": "Hawaje – terytorium USA (od 1898/1900 r.). Ośrodek administracyjny: Honolulu. W Pearl Harbor znajdowała się ważna baza US Navy, a od 1940 r. główna baza Floty Pacyfiku.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Stany Zjednoczone"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "us-6-1946",
+   "kat": "imp-us",
+   "typ": "obszar",
+   "nazwa": "Portoryko",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Stany Zjednoczone",
+   "status": "terytorium nieinkorporowane USA (od 1898 r.)",
+   "kolor": "#9575cd",
+   "geo": {
+    "gw": [
+     6
+    ]
+   },
+   "opis": "Portoryko – terytorium nieinkorporowane USA (od 1898 r.). Ośrodek administracyjny: San Juan.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Stany Zjednoczone"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "us-strefa-kanału-panamskiego-1946",
+   "kat": "imp-us",
+   "typ": "obszar",
+   "nazwa": "Strefa Kanału Panamskiego",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Stany Zjednoczone",
+   "status": "terytorium pod zarządem USA (od 1903 r.)",
+   "kolor": "#9575cd",
+   "geo": {
+    "gw": [
+     95
+    ],
+    "przytnij": [
+     "kanalPanamski"
+    ]
+   },
+   "opis": "Strefa Kanału Panamskiego – terytorium pod zarządem USA (od 1903 r.). Ośrodek administracyjny: Balboa Heights. Kanał Panamski, otwarty w 1914 r., był strategicznym połączeniem Atlantyku z Pacyfikiem.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Stany Zjednoczone"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "dom-911-1946",
+   "kat": "imp-dom",
+   "typ": "obszar",
+   "nazwa": "Papua",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Australia",
+   "status": "terytorium Australii (od 1906 r.)",
+   "kolor": "#00bcd4",
+   "geo": {
+    "gw": [
+     911
+    ]
+   },
+   "opis": "Papua – terytorium Australii (od 1906 r.). Ośrodek administracyjny: Port Moresby. Od 1942 r. Papua i Nowa Gwinea podlegały wspólnej australijskiej administracji wojskowej (ANGAU).",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Australia"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "dom-912-1946",
+   "kat": "imp-dom",
+   "typ": "obszar",
+   "nazwa": "Nowa Gwinea",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Australia",
+   "status": "terytorium powiernicze ONZ pod zarządem Australii (od 13 grudnia 1946 r.; wcześniej mandat Ligi Narodów)",
+   "kolor": "#00bcd4",
+   "geo": {
+    "gw": [
+     912
+    ]
+   },
+   "opis": "Nowa Gwinea – dawny mandat Ligi Narodów (dawna Niemiecka Nowa Gwinea), od 13 grudnia 1946 r. terytorium powiernicze ONZ pod zarządem Australii. Zgromadzenie Ogólne ONZ zatwierdziło tego dnia pierwsze umowy powiernicze, zobowiązujące zarządców do prowadzenia ludności ku samorządowi. Ośrodek administracyjny: Port Moresby (wspólna administracja z Papuą).",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Niemcy",
+    "Australia"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "dom-565-1946",
+   "kat": "imp-dom",
+   "typ": "obszar",
+   "nazwa": "Afryka Południowo-Zachodnia",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Związek Południowej Afryki",
+   "status": "mandat Ligi Narodów pod zarządem Związku Południowej Afryki; ONZ odrzuciła jego aneksję (14 grudnia 1946 r.)",
+   "kolor": "#bcaaa4",
+   "geo": {
+    "gw": [
+     565
+    ]
+   },
+   "opis": "Afryka Południowo-Zachodnia – dawna Niemiecka Afryka Południowo-Zachodnia pod zarządem Związku Południowej Afryki. W 1946 r. Pretoria zażądała włączenia mandatu do swojego terytorium, lecz 14 grudnia Zgromadzenie Ogólne ONZ odrzuciło ten wniosek i wezwało do objęcia go powiernictwem. Ośrodek administracyjny: Windhuk.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Niemcy"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "su-712-1946",
+   "kat": "imp-su",
+   "typ": "obszar",
+   "nazwa": "Mongolia",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "ZSRR",
+   "status": "Mongolska Republika Ludowa – państwo satelickie ZSRR; niepodległość uznana przez Chiny 5 stycznia 1946 r.",
+   "kolor": "#e53935",
+   "geo": {
+    "gw": [
+     712
+    ]
+   },
+   "opis": "Chiny uznały niepodległość Mongolii 5 stycznia 1946 r., po plebiscycie z października 1945 r. 27 lutego Ułan Bator podpisał z ZSRR układ o przyjaźni i wzajemnej pomocy na 20 lat. Krajem rządził marszałek Chorlogijn Czojbalsan, a gospodarka i armia zależały od Moskwy.",
+   "wzor": "kropki",
+   "krycie": 0.85,
+   "panstwa": [
+    "ZSRR",
+    "Mongolia"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "fa-615-1946",
+   "kat": "francja-aliancka",
+   "typ": "obszar",
+   "nazwa": "Algieria",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Francja (Rząd Tymczasowy)",
+   "status": "terytorium francuskie (trzy departamenty i Terytoria Południowe) – od listopada 1942 r. po stronie aliantów (adm. Darlan, potem gen. Giraud); od czerwca 1943 r. pod władzą Francuskiego Komitetu Wyzwolenia Narodowego, od 3 czerwca 1944 r. Rządu Tymczasowego Republiki Francuskiej",
+   "kolor": "#b39ddb",
+   "geo": {
+    "gw": [
+     615
+    ]
+   },
+   "opis": "Algieria – terytorium francuskie (trzy departamenty i Terytoria Południowe). Ośrodek administracyjny: Algier. 8 maja 1945 r. w Sétifie i Guelmie wybuchły zamieszki algierskich nacjonalistów, krwawo stłumione przez wojsko i milicje osadników, co kosztowało życie tysięcy muzułmanów.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "fa-616-1946",
+   "kat": "francja-aliancka",
+   "typ": "obszar",
+   "nazwa": "Tunezja",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Francja (Rząd Tymczasowy)",
+   "status": "protektorat francuski – po kapitulacji wojsk Osi (13 maja 1943 r.) cały kraj w rękach aliantów; od czerwca 1943 r. pod władzą Francuskiego Komitetu Wyzwolenia Narodowego, od 3 czerwca 1944 r. Rządu Tymczasowego Republiki Francuskiej",
+   "kolor": "#b39ddb",
+   "geo": {
+    "gw": [
+     616
+    ]
+   },
+   "opis": "Tunezja – protektorat francuski (od 1881 r.) pod formalną władzą beja. Ośrodek administracyjny: Tunis. Od maja 1943 r. bejem był Muhammad VIII al-Amin (Lamine Bej), osadzony przez Francuzów po usunięciu Moncefa Beja.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "fa-600-1946",
+   "kat": "francja-aliancka",
+   "typ": "obszar",
+   "nazwa": "Maroko Francuskie",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Francja (Rząd Tymczasowy)",
+   "status": "protektorat francuski (od 1912 r.) pod formalną władzą sułtana Muhammada ibn Jusufa – od listopada 1942 r. po stronie aliantów (adm. Darlan, potem gen. Giraud); od czerwca 1943 r. pod władzą Francuskiego Komitetu Wyzwolenia Narodowego, od 3 czerwca 1944 r. Rządu Tymczasowego Republiki Francuskiej",
+   "kolor": "#b39ddb",
+   "geo": {
+    "gw": [
+     600
+    ]
+   },
+   "opis": "Maroko Francuskie – protektorat francuski (od 1912 r.) pod formalną władzą sułtana Muhammada ibn Jusufa. Ośrodek administracyjny: Rabat. 11 stycznia 1944 r. nowo utworzona partia Istiklal ogłosiła manifest domagający się niepodległości Maroka.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "fa-433-1946",
+   "kat": "francja-aliancka",
+   "typ": "obszar",
+   "nazwa": "Senegal",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Francja (Rząd Tymczasowy)",
+   "status": "kolonia francuska w Francuskiej Afryce Zachodniej – od listopada 1942 r. po stronie aliantów (adm. Darlan, potem gen. Giraud); od czerwca 1943 r. pod władzą Francuskiego Komitetu Wyzwolenia Narodowego, od 3 czerwca 1944 r. Rządu Tymczasowego Republiki Francuskiej",
+   "kolor": "#b39ddb",
+   "geo": {
+    "gw": [
+     433
+    ]
+   },
+   "opis": "Senegal – kolonia francuska w Francuskiej Afryce Zachodniej. Ośrodek administracyjny: Saint-Louis.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "fa-432-1946",
+   "kat": "francja-aliancka",
+   "typ": "obszar",
+   "nazwa": "Sudan Francuski",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Francja (Rząd Tymczasowy)",
+   "status": "kolonia francuska w Francuskiej Afryce Zachodniej – od listopada 1942 r. po stronie aliantów (adm. Darlan, potem gen. Giraud); od czerwca 1943 r. pod władzą Francuskiego Komitetu Wyzwolenia Narodowego, od 3 czerwca 1944 r. Rządu Tymczasowego Republiki Francuskiej",
+   "kolor": "#b39ddb",
+   "geo": {
+    "gw": [
+     432
+    ]
+   },
+   "opis": "Sudan Francuski – kolonia francuska w Francuskiej Afryce Zachodniej. Ośrodek administracyjny: Bamako.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "fa-435-1946",
+   "kat": "francja-aliancka",
+   "typ": "obszar",
+   "nazwa": "Mauretania",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Francja (Rząd Tymczasowy)",
+   "status": "kolonia francuska w Francuskiej Afryce Zachodniej – od listopada 1942 r. po stronie aliantów (adm. Darlan, potem gen. Giraud); od czerwca 1943 r. pod władzą Francuskiego Komitetu Wyzwolenia Narodowego, od 3 czerwca 1944 r. Rządu Tymczasowego Republiki Francuskiej",
+   "kolor": "#b39ddb",
+   "geo": {
+    "gw": [
+     435
+    ]
+   },
+   "opis": "Mauretania – kolonia francuska w Francuskiej Afryce Zachodniej. Ośrodek administracyjny: Saint-Louis (poza granicami kolonii).",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "fa-436-1946",
+   "kat": "francja-aliancka",
+   "typ": "obszar",
+   "nazwa": "Niger",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Francja (Rząd Tymczasowy)",
+   "status": "kolonia francuska w Francuskiej Afryce Zachodniej – od listopada 1942 r. po stronie aliantów (adm. Darlan, potem gen. Giraud); od czerwca 1943 r. pod władzą Francuskiego Komitetu Wyzwolenia Narodowego, od 3 czerwca 1944 r. Rządu Tymczasowego Republiki Francuskiej",
+   "kolor": "#b39ddb",
+   "geo": {
+    "gw": [
+     436
+    ]
+   },
+   "opis": "Niger – kolonia francuska w Francuskiej Afryce Zachodniej. Ośrodek administracyjny: Niamey.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "fa-437-1946",
+   "kat": "francja-aliancka",
+   "typ": "obszar",
+   "nazwa": "Wybrzeże Kości Słoniowej",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Francja (Rząd Tymczasowy)",
+   "status": "kolonia francuska w Francuskiej Afryce Zachodniej – od listopada 1942 r. po stronie aliantów (adm. Darlan, potem gen. Giraud); od czerwca 1943 r. pod władzą Francuskiego Komitetu Wyzwolenia Narodowego, od 3 czerwca 1944 r. Rządu Tymczasowego Republiki Francuskiej",
+   "kolor": "#b39ddb",
+   "geo": {
+    "gw": [
+     437
+    ]
+   },
+   "opis": "Wybrzeże Kości Słoniowej – kolonia francuska w Francuskiej Afryce Zachodniej. Ośrodek administracyjny: Abidżan.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "fa-438-1946",
+   "kat": "francja-aliancka",
+   "typ": "obszar",
+   "nazwa": "Gwinea Francuska",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Francja (Rząd Tymczasowy)",
+   "status": "kolonia francuska w Francuskiej Afryce Zachodniej – od listopada 1942 r. po stronie aliantów (adm. Darlan, potem gen. Giraud); od czerwca 1943 r. pod władzą Francuskiego Komitetu Wyzwolenia Narodowego, od 3 czerwca 1944 r. Rządu Tymczasowego Republiki Francuskiej",
+   "kolor": "#b39ddb",
+   "geo": {
+    "gw": [
+     438
+    ]
+   },
+   "opis": "Gwinea Francuska – kolonia francuska w Francuskiej Afryce Zachodniej. Ośrodek administracyjny: Konakry.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "fa-434-1946",
+   "kat": "francja-aliancka",
+   "typ": "obszar",
+   "nazwa": "Dahomej",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Francja (Rząd Tymczasowy)",
+   "status": "kolonia francuska w Francuskiej Afryce Zachodniej – od listopada 1942 r. po stronie aliantów (adm. Darlan, potem gen. Giraud); od czerwca 1943 r. pod władzą Francuskiego Komitetu Wyzwolenia Narodowego, od 3 czerwca 1944 r. Rządu Tymczasowego Republiki Francuskiej",
+   "kolor": "#b39ddb",
+   "geo": {
+    "gw": [
+     434
+    ]
+   },
+   "opis": "Dahomej – kolonia francuska w Francuskiej Afryce Zachodniej. Ośrodek administracyjny: Porto-Novo.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "fa-461-1946",
+   "kat": "francja-aliancka",
+   "typ": "obszar",
+   "nazwa": "Togo Francuskie",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Francja (Rząd Tymczasowy)",
+   "status": "terytorium powiernicze ONZ pod zarządem francuskim (od 13 grudnia 1946 r.; wcześniej mandat Ligi Narodów)",
+   "kolor": "#b39ddb",
+   "geo": {
+    "gw": [
+     461
+    ]
+   },
+   "opis": "Togo Francuskie – dawny mandat Ligi Narodów, od 13 grudnia 1946 r. terytorium powiernicze ONZ pod zarządem francuskim. Zgromadzenie Ogólne ONZ zatwierdziło tego dnia pierwsze umowy powiernicze, zobowiązujące zarządców do prowadzenia ludności ku samorządowi. Ośrodek administracyjny: Lomé.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ff-471-1946",
+   "kat": "wolna-francja",
+   "typ": "obszar",
+   "nazwa": "Kamerun Francuski",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Francja (Rząd Tymczasowy)",
+   "status": "terytorium powiernicze ONZ pod zarządem francuskim (od 13 grudnia 1946 r.; wcześniej mandat Ligi Narodów)",
+   "kolor": "#ff5252",
+   "geo": {
+    "gw": [
+     471
+    ]
+   },
+   "opis": "Kamerun Francuski – dawny mandat Ligi Narodów, od 13 grudnia 1946 r. terytorium powiernicze ONZ pod zarządem francuskim. Zgromadzenie Ogólne ONZ zatwierdziło tego dnia pierwsze umowy powiernicze, zobowiązujące zarządców do prowadzenia ludności ku samorządowi. Ośrodek administracyjny: Jaunde.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ff-481-1946",
+   "kat": "wolna-francja",
+   "typ": "obszar",
+   "nazwa": "Gabon",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Francja (Rząd Tymczasowy)",
+   "status": "kolonia francuska w Francuskiej Afryce Równikowej – od 1940 r. w obozie Wolnej Francji; od czerwca 1943 r. pod władzą Francuskiego Komitetu Wyzwolenia Narodowego, od 3 czerwca 1944 r. Rządu Tymczasowego Republiki Francuskiej",
+   "kolor": "#ff5252",
+   "geo": {
+    "gw": [
+     481
+    ]
+   },
+   "opis": "Gabon – kolonia francuska w Francuskiej Afryce Równikowej. Ośrodek administracyjny: Libreville.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ff-484-1946",
+   "kat": "wolna-francja",
+   "typ": "obszar",
+   "nazwa": "Kongo Środkowe",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Francja (Rząd Tymczasowy)",
+   "status": "kolonia francuska w Francuskiej Afryce Równikowej – od 1940 r. w obozie Wolnej Francji; od czerwca 1943 r. pod władzą Francuskiego Komitetu Wyzwolenia Narodowego, od 3 czerwca 1944 r. Rządu Tymczasowego Republiki Francuskiej",
+   "kolor": "#ff5252",
+   "geo": {
+    "gw": [
+     484
+    ]
+   },
+   "opis": "Kongo Środkowe – kolonia francuska w Francuskiej Afryce Równikowej. Ośrodek administracyjny: Brazzaville. W Brazzaville, stolicy Wolnej Francji w latach 1940–1943, obradowała w styczniu i lutym 1944 r. konferencja, która zapowiedziała reformy w imperium kolonialnym, ale odrzuciła ideę niepodległości kolonii.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ff-482-1946",
+   "kat": "wolna-francja",
+   "typ": "obszar",
+   "nazwa": "Ubangi-Szari",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Francja (Rząd Tymczasowy)",
+   "status": "kolonia francuska w Francuskiej Afryce Równikowej – od 1940 r. w obozie Wolnej Francji; od czerwca 1943 r. pod władzą Francuskiego Komitetu Wyzwolenia Narodowego, od 3 czerwca 1944 r. Rządu Tymczasowego Republiki Francuskiej",
+   "kolor": "#ff5252",
+   "geo": {
+    "gw": [
+     482
+    ]
+   },
+   "opis": "Ubangi-Szari – kolonia francuska w Francuskiej Afryce Równikowej. Ośrodek administracyjny: Bangi.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ff-483-1946",
+   "kat": "wolna-francja",
+   "typ": "obszar",
+   "nazwa": "Czad",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Francja (Rząd Tymczasowy)",
+   "status": "kolonia francuska w Francuskiej Afryce Równikowej – od 1940 r. w obozie Wolnej Francji; od czerwca 1943 r. pod władzą Francuskiego Komitetu Wyzwolenia Narodowego, od 3 czerwca 1944 r. Rządu Tymczasowego Republiki Francuskiej",
+   "kolor": "#ff5252",
+   "geo": {
+    "gw": [
+     483
+    ]
+   },
+   "opis": "Czad – kolonia francuska w Francuskiej Afryce Równikowej. Ośrodek administracyjny: Fort-Lamy.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ff-522-1946",
+   "kat": "wolna-francja",
+   "typ": "obszar",
+   "nazwa": "Somali Francuskie",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Francja (Rząd Tymczasowy)",
+   "status": "kolonia francuska – od grudnia 1942 r. w obozie Wolnej Francji; od czerwca 1943 r. pod władzą Francuskiego Komitetu Wyzwolenia Narodowego, od 3 czerwca 1944 r. Rządu Tymczasowego Republiki Francuskiej",
+   "kolor": "#ff5252",
+   "geo": {
+    "gw": [
+     522
+    ]
+   },
+   "opis": "Somali Francuskie – kolonia francuska. Ośrodek administracyjny: Dżibuti.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ff-585-1946",
+   "kat": "wolna-francja",
+   "typ": "obszar",
+   "nazwa": "Reunion",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Francja (Rząd Tymczasowy)",
+   "status": "departament zamorski Francji (od 19 marca 1946 r.)",
+   "kolor": "#ff5252",
+   "geo": {
+    "gw": [
+     585
+    ]
+   },
+   "opis": "Reunion – od 19 marca 1946 r. departament zamorski Francji. Ustawa Césaire’a i Lépervanche’a przekształciła cztery stare kolonie (Gwadelupę, Martynikę, Reunion i Gujanę Francuską) w departamenty formalnie równe metropolitalnym. Ośrodek administracyjny: Saint-Denis.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "fa-120-1946",
+   "kat": "francja-aliancka",
+   "typ": "obszar",
+   "nazwa": "Gujana Francuska",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Francja (Rząd Tymczasowy)",
+   "status": "departament zamorski Francji (od 19 marca 1946 r.)",
+   "kolor": "#b39ddb",
+   "geo": {
+    "gw": [
+     120
+    ]
+   },
+   "opis": "Gujana Francuska – od 19 marca 1946 r. departament zamorski Francji. Ustawa Césaire’a i Lépervanche’a przekształciła cztery stare kolonie (Gwadelupę, Martynikę, Reunion i Gujanę Francuską) w departamenty formalnie równe metropolitalnym. Ośrodek administracyjny: Cayenne.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ff-65-1946",
+   "kat": "wolna-francja",
+   "typ": "obszar",
+   "nazwa": "Gwadelupa",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Francja (Rząd Tymczasowy)",
+   "status": "departament zamorski Francji (od 19 marca 1946 r.)",
+   "kolor": "#ff5252",
+   "geo": {
+    "gw": [
+     65
+    ]
+   },
+   "opis": "Gwadelupa – od 19 marca 1946 r. departament zamorski Francji. Ustawa Césaire’a i Lépervanche’a przekształciła cztery stare kolonie (Gwadelupę, Martynikę, Reunion i Gujanę Francuską) w departamenty formalnie równe metropolitalnym. Ośrodek administracyjny: Basse-Terre.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ff-66-1946",
+   "kat": "wolna-francja",
+   "typ": "obszar",
+   "nazwa": "Martynika",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Francja (Rząd Tymczasowy)",
+   "status": "departament zamorski Francji (od 19 marca 1946 r.)",
+   "kolor": "#ff5252",
+   "geo": {
+    "gw": [
+     66
+    ]
+   },
+   "opis": "Martynika – od 19 marca 1946 r. departament zamorski Francji. Ustawa Césaire’a i Lépervanche’a przekształciła cztery stare kolonie (Gwadelupę, Martynikę, Reunion i Gujanę Francuską) w departamenty formalnie równe metropolitalnym. Ośrodek administracyjny: Fort-de-France.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ff-930-1946",
+   "kat": "wolna-francja",
+   "typ": "obszar",
+   "nazwa": "Nowa Kaledonia",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Francja (Rząd Tymczasowy)",
+   "status": "kolonia francuska – od 1940 r. w obozie Wolnej Francji; od czerwca 1943 r. pod władzą Francuskiego Komitetu Wyzwolenia Narodowego, od 3 czerwca 1944 r. Rządu Tymczasowego Republiki Francuskiej",
+   "kolor": "#ff5252",
+   "geo": {
+    "gw": [
+     930
+    ]
+   },
+   "opis": "Nowa Kaledonia – kolonia francuska. Ośrodek administracyjny: Numea.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ff-960-1946",
+   "kat": "wolna-francja",
+   "typ": "obszar",
+   "nazwa": "Oceania Francuska",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Francja (Rząd Tymczasowy)",
+   "status": "kolonia francuska (Tahiti i okoliczne archipelagi) – od 1940 r. w obozie Wolnej Francji; od czerwca 1943 r. pod władzą Francuskiego Komitetu Wyzwolenia Narodowego, od 3 czerwca 1944 r. Rządu Tymczasowego Republiki Francuskiej",
+   "kolor": "#ff5252",
+   "geo": {
+    "gw": [
+     960
+    ]
+   },
+   "opis": "Oceania Francuska – kolonia francuska (Tahiti i okoliczne archipelagi). Ośrodek administracyjny: Papeete.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "petsamo-1946",
+   "kat": "kontynuacyjna",
+   "typ": "obszar",
+   "nazwa": "Petsamo – przyłączone do ZSRR",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "ZSRR",
+   "status": "cesja na rzecz ZSRR w rozejmie moskiewskim (19 września 1944 r.)",
+   "kolor": "#9e9e9e",
+   "geo": {
+    "gw": [
+     375
+    ],
+    "przytnij": [
+     "petsamo1944"
+    ]
+   },
+   "opis": "Obszar Petsamo z kopalniami niklu, odstąpiony ZSRR w rozejmie moskiewskim z września 1944 r., włączono do Obwodu Murmańskiego. Finlandia utraciła dostęp do Oceanu Arktycznego, a cesję potwierdził traktat paryski z 1947 r.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Finlandia",
+    "ZSRR"
+   ],
+   "rodzaj": "czesc",
+   "wladcaGw": 365
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "porkkala-1946",
+   "kat": "kontynuacyjna",
+   "typ": "obszar",
+   "nazwa": "Radziecka baza w Porkkali",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "ZSRR",
+   "status": "dzierżawa ZSRR na 50 lat (baza morska) – rozejm moskiewski z 19 września 1944 r.",
+   "kolor": "#e53935",
+   "geo": {
+    "gw": [
+     375
+    ],
+    "przytnij": [
+     "porkkala1944"
+    ]
+   },
+   "opis": "Na półwyspie Porkkala, wydzierżawionym ZSRR na 50 lat w rozejmie moskiewskim, działała radziecka baza morska i artyleryjska ok. 30 km od Helsinek. Pociągi z Helsinek na zachód przejeżdżały przez teren bazy w zaplombowanych wagonach. ZSRR zwrócił Porkkalę Finlandii dopiero w 1956 r.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "ZSRR",
+    "Finlandia"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "id": "niemcy-strefa-zsrr-1946",
+   "kat": "okupacja-niemiec-1946",
+   "nazwa": "Radziecka strefa okupacyjna Niemiec",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "ZSRR",
+   "status": "okupacja radziecka – Radziecka Administracja Wojskowa w Niemczech (SWAG) marsz. Gieorgija Żukowa",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     265
+    ],
+    "odejmij": [
+     "berlinUS1945",
+     "berlinGB1945",
+     "berlinFR1945"
+    ]
+   },
+   "opis": "W kwietniu 1946 r. pod naciskiem władz radzieckich połączono tu KPD i SPD w Socjalistyczną Partię Jedności Niemiec (SED), która wygrała wybory samorządowe i krajowe z jesieni 1946 r. Sowiecka Administracja Wojskowa prowadziła demontaż fabryk i pobierała reparacje z bieżącej produkcji. Strefa obejmowała Saksonię, Turyngię, Saksonię-Anhalt, Brandenburgię i Meklemburgię.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Niemcy",
+    "ZSRR"
+   ],
+   "rodzaj": "okupacja",
+   "wladcaGw": 365,
+   "panstwoGw": 255,
+   "kontur": "#90caf9"
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "id": "niemcy-strefa-us-1946",
+   "kat": "okupacja-niemiec-1946",
+   "nazwa": "Amerykańska strefa okupacyjna Niemiec",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Stany Zjednoczone",
+   "status": "okupacja amerykańska – Urząd Rządu Wojskowego USA (OMGUS)",
+   "kolor": "#1e88e5",
+   "geo": [
+    {
+     "gw": [
+      260
+     ],
+     "przytnij": [
+      "strefaAmerykanska1945"
+     ]
+    },
+    {
+     "gw": [
+      260
+     ],
+     "przytnij": [
+      "bremen1945",
+      "bremerhaven1945"
+     ]
+    }
+   ],
+   "opis": "Strefa amerykańska obejmowała Bawarię, Hesję i północną część Wirtembergii-Badenii oraz enklawę Bremy i Bremerhaven. 1 grudnia 1946 r. referenda w Hesji i Bawarii zatwierdziły konstytucje krajów związkowych. 2 grudnia w Nowym Jorku USA i Wielka Brytania podpisały porozumienie o połączeniu swoich stref w Bizonię od 1 stycznia 1947 r.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Niemcy",
+    "Stany Zjednoczone"
+   ],
+   "rodzaj": "okupacja",
+   "wladcaGw": 2,
+   "panstwoGw": 255,
+   "kontur": "#90caf9"
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "id": "niemcy-strefa-gb-1946",
+   "kat": "okupacja-niemiec-1946",
+   "nazwa": "Brytyjska strefa okupacyjna Niemiec",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "okupacja brytyjska – Komisja Kontroli dla Niemiec (sekcja brytyjska)",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     260
+    ],
+    "przytnij": [
+     "strefaBrytyjska1945"
+    ],
+    "odejmij": [
+     "bremen1945",
+     "bremerhaven1945"
+    ]
+   },
+   "opis": "Brytyjska strefa obejmowała Szlezwik-Holsztyn, Hamburg, Dolną Saksonię i Nadrenię Północną-Westfalię z Zagłębiem Ruhry, utworzoną w sierpniu 1946 r. Brytyjczycy utrzymywali wielkie obozy dla wysiedleńców i przyjmowali transporty Niemców wysiedlanych z Polski. Porozumienie z 2 grudnia 1946 r. przewidywało wspólną administrację gospodarczą ze strefą amerykańską od początku 1947 r.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Niemcy",
+    "Wielka Brytania",
+    "Polska"
+   ],
+   "rodzaj": "okupacja",
+   "wladcaGw": 200,
+   "panstwoGw": 255,
+   "kontur": "#90caf9"
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "id": "niemcy-strefa-fr-1946",
+   "kat": "okupacja-niemiec-1946",
+   "nazwa": "Francuska strefa okupacyjna Niemiec",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Francja",
+   "status": "okupacja francuska (strefa wydzielona w lipcu 1945 r.)",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     260
+    ],
+    "odejmij": [
+     "strefaBrytyjska1945",
+     "strefaAmerykanska1945"
+    ]
+   },
+   "opis": "Francuska strefa na południowym zachodzie – Badenia Południowa, Wirtembergia-Hohenzollern, Palatynat i Nadrenia – była obciążona kosztami utrzymania armii okupacyjnej. W sierpniu 1946 r. utworzono tu kraj Nadrenia-Palatynat. Francja dążyła do oderwania Zagłębia Saary i odmawiała wspólnej administracji ekonomicznej stref.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Niemcy",
+    "Francja"
+   ],
+   "rodzaj": "okupacja",
+   "wladcaGw": 220,
+   "panstwoGw": 255,
+   "kontur": "#90caf9"
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "id": "berlin-sektor-us-1946",
+   "kat": "okupacja-niemiec-1946",
+   "nazwa": "Berlin – sektor amerykański",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Stany Zjednoczone",
+   "status": "okupacja amerykańska – sektor Berlina pod Sojuszniczą Komendanturą (od lipca 1945 r.)",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     265
+    ],
+    "przytnij": [
+     "berlinUS1945"
+    ]
+   },
+   "opis": "Amerykanie objęli 4 lipca 1945 r. sześć południowo-zachodnich dzielnic Berlina, m.in. Zehlendorf, Steglitz, Tempelhof i Kreuzberg. Miastem zarządzała wspólnie Sojusznicza Komendantura czterech mocarstw. W Berlinie obradowała też Sojusznicza Rada Kontroli dla całych Niemiec.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Niemcy",
+    "Stany Zjednoczone"
+   ],
+   "rodzaj": "okupacja",
+   "wladcaGw": 2,
+   "panstwoGw": 255,
+   "kontur": "#90caf9"
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "id": "berlin-sektor-gb-1946",
+   "kat": "okupacja-niemiec-1946",
+   "nazwa": "Berlin – sektor brytyjski",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "okupacja brytyjska – sektor Berlina pod Sojuszniczą Komendanturą (od lipca 1945 r.)",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     265
+    ],
+    "przytnij": [
+     "berlinGB1945"
+    ]
+   },
+   "opis": "Brytyjski sektor Berlina obejmował zachodnie dzielnice: Spandau, Charlottenburg, Tiergarten i Wilmersdorf. 21 lipca 1945 r. Winston Churchill przyjął tu defiladę zwycięstwa wojsk brytyjskich.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Niemcy",
+    "Wielka Brytania"
+   ],
+   "rodzaj": "okupacja",
+   "wladcaGw": 200,
+   "panstwoGw": 255,
+   "kontur": "#90caf9"
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "id": "berlin-sektor-fr-1946",
+   "kat": "okupacja-niemiec-1946",
+   "nazwa": "Berlin – sektor francuski",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Francja",
+   "status": "okupacja francuska – sektor Berlina pod Sojuszniczą Komendanturą (od sierpnia 1945 r.)",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     265
+    ],
+    "przytnij": [
+     "berlinFR1945"
+    ]
+   },
+   "opis": "Francuzi otrzymali w sierpniu 1945 r. dwie północne dzielnice wydzielone z sektora brytyjskiego: Reinickendorf i Wedding. Francja, nieobecna na konferencji poczdamskiej, uzyskała równe prawa w Sojuszniczej Komendanturze.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Niemcy",
+    "Francja"
+   ],
+   "rodzaj": "okupacja",
+   "wladcaGw": 220,
+   "panstwoGw": 255,
+   "kontur": "#90caf9"
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "id": "austria-strefa-zsrr-1946",
+   "kat": "okupacja-niemiec-1946",
+   "nazwa": "Radziecka strefa okupacyjna Austrii",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "ZSRR",
+   "status": "okupacja radziecka (od kwietnia 1945 r.)",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     305
+    ],
+    "przytnij": [
+     "austriaZSRR1945"
+    ],
+    "odejmij": [
+     "wieden1945"
+    ]
+   },
+   "opis": "Armia Czerwona przejęła w czerwcu 1946 r. jako reparacje niemieckie mienie w swojej strefie i zarządzała nim w koncernie USIA. W tym samym miesiącu drugie porozumienie kontrolne rozszerzyło uprawnienia rządu kanclerza Leopolda Figla, ale wojska czterech mocarstw pozostały w kraju. Radziecka strefa obejmowała Dolną Austrię, Burgenland i część Górnej Austrii na północ od Dunaju.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Austria",
+    "ZSRR"
+   ],
+   "rodzaj": "okupacja",
+   "wladcaGw": 365,
+   "panstwoGw": 305,
+   "kontur": "#90caf9"
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "id": "austria-strefa-us-1946",
+   "kat": "okupacja-niemiec-1946",
+   "nazwa": "Amerykańska strefa okupacyjna Austrii",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Stany Zjednoczone",
+   "status": "okupacja amerykańska (od maja 1945 r.)",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     305
+    ],
+    "przytnij": [
+     "austriaUS1945"
+    ]
+   },
+   "opis": "Amerykanie okupowali kraj związkowy Salzburg i Górną Austrię na południe od Dunaju z Linzem. Wysokim komisarzem USA był gen. Mark Clark. W obozach strefy przebywały dziesiątki tysięcy uchodźców i ocalałych z Zagłady.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Austria",
+    "Stany Zjednoczone"
+   ],
+   "rodzaj": "okupacja",
+   "wladcaGw": 2,
+   "panstwoGw": 305,
+   "kontur": "#90caf9"
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "id": "austria-strefa-gb-1946",
+   "kat": "okupacja-niemiec-1946",
+   "nazwa": "Brytyjska strefa okupacyjna Austrii",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "okupacja brytyjska (od maja 1945 r.; Styria od lipca 1945 r.)",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     305
+    ],
+    "odejmij": [
+     "austriaFR1945",
+     "austriaUS1945",
+     "austriaZSRR1945",
+     "wieden1945"
+    ]
+   },
+   "opis": "Brytyjczycy okupowali Karyntię, Tyrol Wschodni i Styrię, którą w lipcu 1945 r. przejęli od wycofujących się wojsk radzieckich. W maju i czerwcu wydali z Karyntii Sowietom Kozaków, a Jugosławii chorwackich i słoweńskich uciekinierów. Wysokim komisarzem był gen. Richard McCreery.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Austria",
+    "Wielka Brytania"
+   ],
+   "rodzaj": "okupacja",
+   "wladcaGw": 200,
+   "panstwoGw": 305,
+   "kontur": "#90caf9"
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "id": "austria-strefa-fr-1946",
+   "kat": "okupacja-niemiec-1946",
+   "nazwa": "Francuska strefa okupacyjna Austrii",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Francja",
+   "status": "okupacja francuska (Tyrol od lipca 1945 r.)",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     305
+    ],
+    "przytnij": [
+     "austriaFR1945"
+    ]
+   },
+   "opis": "Francuzi okupowali Tyrol i Vorarlberg z siedzibą w Innsbrucku; wysokim komisarzem był gen. Antoine Béthouart. Tyrol, zajęty w maju przez Amerykanów, przekazano Francji w lipcu 1945 r.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Austria",
+    "Francja"
+   ],
+   "rodzaj": "okupacja",
+   "wladcaGw": 220,
+   "panstwoGw": 305,
+   "kontur": "#90caf9"
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "id": "wieden-1946",
+   "kat": "okupacja-niemiec-1946",
+   "nazwa": "Wiedeń pod zarządem czterech mocarstw",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "ZSRR, Stany Zjednoczone, Wielka Brytania i Francja",
+   "status": "okupacja czterech mocarstw – cztery sektory i wspólnie zarządzane śródmieście (Komendantura Sojusznicza)",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     305
+    ],
+    "przytnij": [
+     "wieden1945"
+    ]
+   },
+   "opis": "Wiedeń podzielono na cztery sektory, a śródmieście objął wspólny zarząd, patrolowany przez „czterech w jeepie”. Drugie porozumienie kontrolne z 28 czerwca 1946 r. pozwoliło rządowi Leopolda Figla stanowić prawa, które mocarstwa mogły zablokować tylko jednomyślnie. W stolicy wciąż brakowało żywności i opału.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Austria",
+    "ZSRR",
+    "Stany Zjednoczone",
+    "Wielka Brytania",
+    "Francja"
+   ],
+   "kontur": "#90caf9"
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "id": "julijska-strefa-a-1946",
+   "kat": "okupacja-europa-1946",
+   "nazwa": "Julijska Kraina – strefa A pod zarządem anglo-amerykańskim",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Stany Zjednoczone i Wielka Brytania",
+   "status": "okupacja anglo-amerykańska – Alianckie Rządy Wojskowe; formalnie terytorium włoskie, przeznaczone na Wolne Terytorium Triestu",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     325,
+     345
+    ],
+    "przytnij": [
+     "strefaA1945",
+     "pola1945"
+    ]
+   },
+   "opis": "Na zachód od linii Morgana – wokół Triestu, Gorycji i Poli – nadal rządziła anglo-amerykańska administracja wojskowa, a w 1946 r. dochodziło do demonstracji i incydentów z wojskami jugosłowiańskimi. Paryska konferencja pokojowa i Rada Ministrów Spraw Zagranicznych uzgodniły utworzenie Wolnego Terytorium Triestu pod ochroną ONZ. Pola i większa część Istrii miały przypaść Jugosławii.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Włochy",
+    "Jugosławia",
+    "Stany Zjednoczone",
+    "Wielka Brytania"
+   ],
+   "rodzaj": "okupacja",
+   "wladcaGw": 2,
+   "panstwoGw": 325,
+   "kontur": "#90caf9"
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "id": "julijska-strefa-b-1946",
+   "kat": "okupacja-europa-1946",
+   "nazwa": "Julijska Kraina – strefa B i Fiume pod administracją jugosłowiańską",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Jugosławia",
+   "status": "okupacja jugosłowiańska – administracja wojskowa Armii Jugosłowiańskiej (od maja 1945 r.); formalnie terytorium włoskie",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     345
+    ],
+    "przytnij": [
+     "julijskaB1945"
+    ],
+    "odejmij": [
+     "strefaA1945",
+     "pola1945"
+    ]
+   },
+   "opis": "Na wschód od linii Morgana – w większości Istrii, w Fiume (Rijece) i na wyspach Kwarneru – utrzymywała się jugosłowiańska administracja wojskowa. W 1946 r. uzgodniono utworzenie Wolnego Terytorium Triestu, którego strefa B miała pozostać pod zarządem jugosłowiańskim. Reszta Istrii i Rijeka miały przypaść Jugosławii.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Włochy",
+    "Jugosławia"
+   ],
+   "rodzaj": "okupacja",
+   "wladcaGw": 345,
+   "panstwoGw": 325,
+   "kontur": "#90caf9"
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "id": "japonia-okupacja-1946",
+   "kat": "okupacja-azji-1946",
+   "nazwa": "Japonia pod okupacją aliancką",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Stany Zjednoczone",
+   "status": "okupacja aliancka – Naczelny Dowódca Sił Sprzymierzonych (SCAP) gen. Douglas MacArthur, od września 1945 r.",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     740
+    ],
+    "odejmij": [
+     "riukiu1945"
+    ]
+   },
+   "opis": "Japonia pozostawała pod okupacją aliancką kierowaną przez gen. Douglasa MacArthura, który w 1946 r. prowadził demilitaryzację, czystki w polityce i reformę rolną. 3 listopada 1946 r. ogłoszono nową konstytucję, w której cesarz stał się symbolem państwa, a Japonia wyrzekła się wojny. W Tokio toczył się proces głównych zbrodniarzy wojennych.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Japonia",
+    "Stany Zjednoczone",
+    "Wielka Brytania",
+    "Australia"
+   ],
+   "rodzaj": "okupacja",
+   "wladcaGw": 2,
+   "panstwoGw": 740,
+   "kontur": "#90caf9"
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "id": "riukiu-1946",
+   "kat": "okupacja-azji-1946",
+   "nazwa": "Okinawa i Wyspy Riukiu pod zarządem wojskowym USA",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Stany Zjednoczone",
+   "status": "okupacja amerykańska – rząd wojskowy US Navy (od kwietnia 1945 r.), oddzielnie od reszty Japonii",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     740
+    ],
+    "przytnij": [
+     "riukiu1945"
+    ]
+   },
+   "opis": "Okinawę i południowe Riukiu Amerykanie zajęli wiosną 1945 r. i zarządzali nimi oddzielnie od reszty Japonii. Wyspa, zniszczona w bitwie, w której zginęła ok. jedna czwarta mieszkańców, stawała się największą bazą USA na zachodnim Pacyfiku.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Japonia",
+    "Stany Zjednoczone"
+   ],
+   "rodzaj": "okupacja",
+   "wladcaGw": 2,
+   "panstwoGw": 740,
+   "kontur": "#90caf9"
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "id": "korea-zsrr-1946",
+   "kat": "okupacja-azji-1946",
+   "nazwa": "Korea Północna pod okupacją radziecką",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "ZSRR",
+   "status": "okupacja radziecka – na północ od 38. równoleżnika (od sierpnia 1945 r.)",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     731
+    ]
+   },
+   "opis": "Na północ od 38. równoleżnika radziecka 25. Armia wspierała komitety ludowe zdominowane przez komunistów. W lutym 1946 r. Tymczasowy Ludowy Komitet Korei Północnej pod przewodnictwem Kim Ir Sena rozpoczął reformy, a w marcu przeprowadził reformę rolną. Radziecko-amerykańska Komisja Mieszana nie uzgodniła wspólnego rządu dla całego kraju.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Korea",
+    "ZSRR",
+    "Japonia"
+   ],
+   "rodzaj": "okupacja",
+   "wladcaGw": 365,
+   "panstwoGw": 731,
+   "kontur": "#90caf9"
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "id": "korea-us-1946",
+   "kat": "okupacja-azji-1946",
+   "nazwa": "Korea Południowa pod okupacją amerykańską",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Stany Zjednoczone",
+   "status": "okupacja amerykańska – Rząd Wojskowy Armii USA w Korei (od września 1945 r.)",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     732
+    ]
+   },
+   "opis": "Południe zarządzała amerykańska Armia Okupacyjna pod gen. Johnem Hodge’em, która nie uznała Koreańskiej Republiki Ludowej proklamowanej we wrześniu 1945 r. Jesienią 1946 r. strajk kolejarzy i powstanie w Taegu pokazały głębokie napięcia społeczne. W grudniu zebrało się tymczasowe zgromadzenie ustawodawcze.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Korea",
+    "Stany Zjednoczone",
+    "Japonia"
+   ],
+   "rodzaj": "okupacja",
+   "wladcaGw": 2,
+   "panstwoGw": 732,
+   "kontur": "#90caf9"
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "id": "ff-815-1946",
+   "kat": "wolna-francja",
+   "nazwa": "Kochinchina i południowy Annam – pod władzą francuską",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Francja (Rząd Tymczasowy)",
+   "status": "kolonia francuska (Kochinchina) i protektorat (Annam) – odzyskane od września 1945 r. z pomocą wojsk brytyjskich",
+   "kolor": "#ff5252",
+   "geo": {
+    "gw": [
+     815
+    ],
+    "odejmij": [
+     "indochinyPln1945"
+    ]
+   },
+   "opis": "Francuzi umocnili się w delcie Mekongu i na południowym wybrzeżu, walcząc z partyzantką Viet Minhu. 1 czerwca 1946 r. admirał d’Argenlieu proklamował w Sajgonie autonomiczną Republikę Kochinchiny, łamiąc ducha porozumienia z Ho Chi Minhem. W grudniu wojna ogarnęła całe Indochiny.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja",
+    "Wietnam",
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "id": "ff-812-1946",
+   "kat": "wolna-francja",
+   "nazwa": "Laos – pod władzą francuską",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Francja (Rząd Tymczasowy)",
+   "status": "protektorat francuski; od 27 sierpnia 1946 r. monarchia konstytucyjna w Unii Francuskiej",
+   "kolor": "#ff5252",
+   "geo": {
+    "gw": [
+     812
+    ]
+   },
+   "opis": "Wiosną 1946 r. wojska francuskie zajęły Thakhek, Wientian (24 kwietnia) i Luang Prabang (13 maja), a rząd Lao Issara uciekł do Tajlandii. 27 sierpnia podpisano porozumienie, które uczyniło Laos monarchią konstytucyjną w Unii Francuskiej. Tajlandia zwróciła Francji zajęte w 1941 r. prowincje Sayaboury i Champassak.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja",
+    "Tajlandia"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "id": "ff-811-1946",
+   "kat": "wolna-francja",
+   "nazwa": "Kambodża – pod władzą francuską",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Francja (Rząd Tymczasowy)",
+   "status": "protektorat francuski; od 7 stycznia 1946 r. autonomiczne królestwo w Unii Francuskiej",
+   "kolor": "#ff5252",
+   "geo": {
+    "gw": [
+     811
+    ]
+   },
+   "opis": "7 stycznia 1946 r. Francja uznała Kambodżę za autonomiczne królestwo w Unii Francuskiej pod rządami Norodoma Sihanouka. Tajlandia zwróciła w 1946 r. prowincje Battambang i Siem Reap zajęte w 1941 r.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja",
+    "Tajlandia",
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "id": "indonezja-republika-1946",
+   "kat": "okupacja-azji-1946",
+   "nazwa": "Republika Indonezji (Jawa, Madura i Sumatra)",
+   "data": "stan na 31 grudnia 1946",
+   "status": "republika proklamowana 17 sierpnia 1945 r.; stolica w Yogyakarcie; de facto uznana przez Holandię w Linggadjati (15 listopada 1946 r.)",
+   "kolor": "#ef5350",
+   "geo": {
+    "gw": [
+     850
+    ],
+    "przytnij": [
+     "jawaSumatra1945"
+    ]
+   },
+   "opis": "W styczniu 1946 r. rząd republiki przeniósł się z Dżakarty do Yogyakarty, broniąc się przed holenderskim powrotem. 15 listopada parafowano w Linggadjati porozumienie, w którym Holandia uznała de facto władzę Republiki na Jawie, Maduro i Sumatrze. Strony różnie interpretowały ustalenia, a w grudniu Holendrzy utworzyli własne Państwo Indonezji Wschodniej.",
+   "wzor": "jednolity",
+   "krycie": 0.3,
+   "panstwa": [
+    "Indonezja",
+    "Holandia",
+    "Wielka Brytania",
+    "Japonia"
+   ],
+   "kontur": "#ef9a9a"
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "id": "gb-malaje-1946",
+   "kat": "imp-gb",
+   "nazwa": "Malaje – Unia Malajska",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Unia Malajska (od 1 kwietnia 1946 r.) – protektorat i posiadłości brytyjskie pod gubernatorem",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     820
+    ]
+   },
+   "opis": "1 kwietnia 1946 r. Brytyjczycy utworzyli Unię Malajską, łączącą dziewięć państw malajskich oraz Penang i Malakę pod jednym gubernatorem. Plan odbierał władzę sułtanom, więc wywołał masowy sprzeciw Malajów i powstanie partii UMNO. Singapur oddzielono jako samodzielną kolonię koronną.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania",
+    "Japonia",
+    "Tajlandia"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "id": "gb-borneo-1946",
+   "kat": "imp-gb",
+   "nazwa": "Brytyjskie Borneo (Sarawak, Borneo Północne, Brunei)",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonie koronne (Sarawak, Borneo Północne) i protektorat (Brunei)",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     823,
+     824,
+     835
+    ]
+   },
+   "opis": "W lipcu 1946 r. rodzina Brooke’ów w Sarawaku i Brytyjska Kompania Borneo Północnego przekazały władzę koronie, a oba terytoria stały się koloniami koronnymi. Brunei pozostało brytyjskim protektoratem. Region odbudowywano po zniszczeniach wojny i okupacji japońskiej.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania",
+    "Australia",
+    "Japonia"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "id": "gb-hongkong-1946",
+   "kat": "imp-gb",
+   "nazwa": "Hongkong",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia koronna – rząd cywilny przywrócony 1 maja 1946 r.",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     710
+    ],
+    "przytnij": [
+     "hongkong"
+    ]
+   },
+   "opis": "1 maja 1946 r. administrację wojskową zastąpił rząd cywilny gubernatora Marka Younga, który wrócił z japońskiej niewoli. Brytyjczycy utrzymali kolonię mimo zabiegów Czang Kaj-szeka o jej zwrot Chinom. Ludność szybko rosła dzięki napływowi uchodźców z Chin ogarniętych wojną domową.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania",
+    "Chiny",
+    "Japonia"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "id": "pt-860-1946",
+   "kat": "imp-pt",
+   "nazwa": "Timor Portugalski",
+   "data": "stan na 31 grudnia 1946",
+   "zaleznyOd": "Portugalia",
+   "status": "kolonia portugalska – ponownie pod władzą Portugalii od września 1945 r.",
+   "kolor": "#26a69a",
+   "geo": {
+    "gw": [
+     860
+    ]
+   },
+   "opis": "Timor Portugalski – kolonia portugalska. Ośrodek administracyjny: Dili. Po kapitulacji Japonii Portugalia odzyskała kolonię wyniszczoną przez okupację, w czasie której zginęło kilkadziesiąt tysięcy mieszkańców.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Portugalia",
+    "Japonia",
+    "Australia"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 1946",
+   "id": "drw-1946",
+   "kat": "okupacja-azji-1946",
+   "nazwa": "Demokratyczna Republika Wietnamu (północ)",
+   "status": "republika proklamowana 2 września 1945 r.; od 6 marca 1946 r. „wolne państwo” w Unii Francuskiej; od 19 grudnia wojna z Francją",
+   "kolor": "#f48fb1",
+   "kontur": "#f8bbd0",
+   "geo": {
+    "gw": [
+     815
+    ],
+    "przytnij": [
+     "indochinyPln1945"
+    ]
+   },
+   "wzor": "jednolity",
+   "krycie": 0.3,
+   "panstwa": [
+    "Wietnam",
+    "Francja",
+    "Chiny"
+   ],
+   "opis": "Rząd Hồ Chí Minha kontrolował północ kraju, a po odejściu wojsk chińskich Francuzi wrócili w marcu 1946 r. do Hajfongu i Hanoi na mocy porozumienia uznającego Wietnam za „wolne państwo” w Unii Francuskiej. Rozmowy w Fontainebleau zawiodły, a po bombardowaniu Hajfongu w listopadzie Viet Minh uderzył 19 grudnia na Francuzów w Hanoi. Rozpoczęła się wojna indochińska."
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 1946",
+   "id": "su-290-1946",
+   "kat": "imp-su",
+   "nazwa": "Polska",
+   "zaleznyOd": "ZSRR",
+   "status": "państwo satelickie ZSRR – władza komunistów pod radziecką kontrolą",
+   "kolor": "#e53935",
+   "geo": {
+    "gw": [
+     290
+    ]
+   },
+   "wzor": "kropki",
+   "krycie": 0.85,
+   "panstwa": [
+    "Polska",
+    "ZSRR"
+   ],
+   "opis": "Władzę sprawował Tymczasowy Rząd Jedności Narodowej zdominowany przez komunistów, a w kraju stacjonowały wojska radzieckie i NKWD. Sfałszowane referendum z 30 czerwca 1946 r. i kampania przeciw PSL przygotowywały wybory ze stycznia 1947 r. Zbrojne podziemie antykomunistyczne zwalczały UB, KBW i NKWD."
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 1946",
+   "id": "su-360-1946",
+   "kat": "imp-su",
+   "nazwa": "Rumunia",
+   "zaleznyOd": "ZSRR",
+   "status": "państwo satelickie ZSRR – rząd Petru Grozy pod kontrolą komunistów i Armii Czerwonej",
+   "kolor": "#e53935",
+   "geo": {
+    "gw": [
+     360
+    ]
+   },
+   "wzor": "kropki",
+   "krycie": 0.85,
+   "panstwa": [
+    "Rumunia",
+    "ZSRR"
+   ],
+   "opis": "Od marca 1945 r. rządził gabinet Petru Grozy zdominowany przez komunistów i wsparty przez stacjonującą w kraju Armię Czerwoną. Wybory z 19 listopada 1946 r., przeprowadzone z masowymi nadużyciami, dały zwycięstwo Blokowi Partii Demokratycznych. Król Michał I pozostawał na tronie do końca 1947 r."
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 1946",
+   "id": "su-355-1946",
+   "kat": "imp-su",
+   "nazwa": "Bułgaria",
+   "zaleznyOd": "ZSRR",
+   "status": "państwo satelickie ZSRR – republika ludowa (od 15 września 1946 r.)",
+   "kolor": "#e53935",
+   "geo": {
+    "gw": [
+     355
+    ]
+   },
+   "wzor": "kropki",
+   "krycie": 0.85,
+   "panstwa": [
+    "Bułgaria",
+    "ZSRR"
+   ],
+   "opis": "Rządy sprawował komunistyczny Front Ojczyźniany, a w kraju stacjonowała Armia Czerwona. Po referendum z 8 września 1946 r. car Symeon II został pozbawiony tronu, a 15 września proklamowano republikę. Wybory z października dały komunistom większość, a w listopadzie premierem został Georgi Dimitrow."
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 1946",
+   "id": "wplyw-su-315-1946",
+   "kat": "wplywy-1946",
+   "nazwa": "Czechosłowacja",
+   "zaleznyOd": "ZSRR (strefa wpływów)",
+   "status": "demokracja parlamentarna w orbicie wpływów ZSRR",
+   "kolor": "#e53935",
+   "geo": {
+    "gw": [
+     315
+    ]
+   },
+   "wzor": "poziome",
+   "krycie": 0.55,
+   "panstwa": [
+    "Czechosłowacja",
+    "ZSRR"
+   ],
+   "opis": "Państwo pozostawało demokracją parlamentarną z prezydentem Edvardem Benešem, lecz kluczowe resorty, w tym spraw wewnętrznych, trzymali komuniści. W wyborach z 26 maja 1946 r. KSČ zdobyła 38% głosów, a Klement Gottwald stanął na czele rządu. Praga prowadziła politykę ścisłego sojuszu z ZSRR."
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 1946",
+   "id": "wplyw-su-310-1946",
+   "kat": "wplywy-1946",
+   "nazwa": "Węgry",
+   "zaleznyOd": "ZSRR (strefa wpływów)",
+   "status": "republika (od 1 lutego 1946 r.) pod kontrolą Sojuszniczej Komisji Kontroli",
+   "kolor": "#e53935",
+   "geo": {
+    "gw": [
+     310
+    ]
+   },
+   "wzor": "poziome",
+   "krycie": 0.55,
+   "panstwa": [
+    "Węgry",
+    "ZSRR"
+   ],
+   "opis": "1 lutego 1946 r. proklamowano republikę, a rząd Ferenca Nagya tworzyła koalicja z przewagą Partii Drobnych Rolników. Komuniści kontrolowali policję polityczną, a w kraju stacjonowała Armia Czerwona i kierowana przez ZSRR Sojusznicza Komisja Kontroli. 1 sierpnia 1946 r. wprowadzenie forinta zakończyło największą w historii hiperinflację."
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 1946",
+   "id": "wplyw-su-345-1946",
+   "kat": "wplywy-1946",
+   "nazwa": "Jugosławia",
+   "zaleznyOd": "ZSRR (strefa wpływów)",
+   "status": "Federalna Ludowa Republika Jugosławii – komunistyczny sojusznik ZSRR",
+   "kolor": "#e53935",
+   "geo": {
+    "gw": [
+     345
+    ]
+   },
+   "wzor": "poziome",
+   "krycie": 0.55,
+   "panstwa": [
+    "Jugosławia",
+    "ZSRR",
+    "Stany Zjednoczone"
+   ],
+   "opis": "31 stycznia 1946 r. uchwalono konstytucję Federalnej Ludowej Republiki Jugosławii wzorowaną na radzieckiej, a władzę utrwalał marszałek Tito, ściśle związany z Moskwą. Jugosławia wspierała komunistów w Grecji i dążyła do kontroli nad Albanią oraz Triestem. W sierpniu jej lotnictwo zestrzeliło nad Słowenią amerykański samolot transportowy, co zaostrzyło spór z USA."
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 1946",
+   "id": "wplyw-su-339-1946",
+   "kat": "wplywy-1946",
+   "nazwa": "Albania",
+   "zaleznyOd": "ZSRR (strefa wpływów)",
+   "status": "Ludowa Republika Albanii (od 11 stycznia 1946 r.)",
+   "kolor": "#e53935",
+   "geo": {
+    "gw": [
+     339
+    ]
+   },
+   "wzor": "poziome",
+   "krycie": 0.55,
+   "panstwa": [
+    "Albania",
+    "Jugosławia",
+    "ZSRR",
+    "Wielka Brytania"
+   ],
+   "opis": "11 stycznia 1946 r. proklamowano Ludową Republikę Albanii z Envrem Hodżą na czele rządu. Kraj był silnie związany z Jugosławią, a ZSRR stopniowo zwiększał tu wpływy. W październiku 1946 r. dwa brytyjskie niszczyciele wpadły na miny w Cieśninie Korfu, co zaostrzyło spór z Londynem."
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 1946",
+   "id": "wplyw-su-375-1946",
+   "kat": "wplywy-1946",
+   "nazwa": "Finlandia",
+   "zaleznyOd": "ZSRR (strefa wpływów)",
+   "status": "demokracja pod nadzorem Sojuszniczej Komisji Kontroli",
+   "kolor": "#e53935",
+   "geo": {
+    "gw": [
+     375
+    ],
+    "odejmij": [
+     "petsamo1944",
+     "porkkala1944"
+    ]
+   },
+   "wzor": "poziome",
+   "krycie": 0.55,
+   "panstwa": [
+    "Finlandia",
+    "ZSRR"
+   ],
+   "opis": "Finlandia, związana rozejmem z 1944 r., płaciła ZSRR wielkie reparacje, a radziecka Sojusznicza Komisja Kontroli pod Andriejem Żdanowem nadzorowała jej politykę. W marcu 1946 r. prezydentem został Juho Kusti Paasikivi, który prowadził ostrożną politykę dobrych stosunków z Moskwą. Komuniści weszli do rządu i kontrolowali policję."
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 1946",
+   "id": "wplyw-kpch-1946",
+   "kat": "wplywy-1946",
+   "nazwa": "Obszary kontrolowane przez komunistów chińskich (schematycznie)",
+   "zaleznyOd": "Chińscy komuniści",
+   "status": "wojna domowa – strefy kontrolowane przez Komunistyczną Partię Chin",
+   "kolor": "#c51162",
+   "geo": {
+    "gw": [
+     710
+    ],
+    "przytnij": [
+     "komunisciMandzuria1946",
+     "komunisciShaanxi1946",
+     "komunisciPolnoc1946"
+    ]
+   },
+   "wzor": "poziome",
+   "krycie": 0.55,
+   "panstwa": [
+    "Chiny",
+    "ZSRR"
+   ],
+   "opis": "Po wycofaniu Armii Czerwonej komuniści Mao Zedonga umocnili się na północy Mandżurii, w pasie Shaanxi–Gansu–Ningxia ze stolicą w Yan’anie oraz na wsi w północnych Chinach. Przejęli część japońskiej broni i zdobywali poparcie chłopów reformą rolną. Zasięgi pokazano schematycznie – nacjonaliści trzymali miasta i linie kolejowe, a front zmieniał się z miesiąca na miesiąc."
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 1946",
+   "id": "wplyw-gb-350-1946",
+   "kat": "wplywy-1946",
+   "nazwa": "Grecja",
+   "zaleznyOd": "Wielka Brytania (strefa wpływów)",
+   "status": "monarchia pod brytyjską protekcją, wojna domowa od marca 1946 r.",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     350
+    ],
+    "odejmij": [
+     "dodekanez"
+    ]
+   },
+   "wzor": "poziome",
+   "krycie": 0.55,
+   "panstwa": [
+    "Grecja",
+    "Wielka Brytania"
+   ],
+   "opis": "Grecja pozostawała pod brytyjską protekcją: wojska i misje szkoleniowe wspierały rząd w wojnie z komunistyczną partyzantką, która wybuchła w marcu 1946 r. Wybory z 31 marca zbojkotowała lewica, a plebiscyt z 1 września przywrócił na tron króla Jerzego II. Londyn zaczynał przekazywać ciężar pomocy Stanom Zjednoczonym."
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 1946",
+   "id": "wplyw-gb-645-1946",
+   "kat": "wplywy-1946",
+   "nazwa": "Irak",
+   "zaleznyOd": "Wielka Brytania (strefa wpływów)",
+   "status": "królestwo formalnie niepodległe, związane z Wielką Brytanią traktatem z 1930 r.",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     645
+    ],
+    "odejmij": [
+     "kuwejt"
+    ]
+   },
+   "wzor": "poziome",
+   "krycie": 0.55,
+   "panstwa": [
+    "Irak",
+    "Wielka Brytania"
+   ],
+   "opis": "Irak był formalnie niepodległy, ale brytyjskie bazy lotnicze w Habbaniji i Szajbie oraz kontrola nad ropą z Kirkuku zapewniały Londynowi wpływ na politykę regenta Abd al-Ilaha. W lipcu 1946 r. policja krwawo stłumiła strajk robotników naftowych w Kirkuku. Fala strajków i protestów kwestionowała układ z Wielką Brytanią."
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 1946",
+   "id": "wplyw-gb-651-1946",
+   "kat": "wplywy-1946",
+   "nazwa": "Egipt",
+   "zaleznyOd": "Wielka Brytania (strefa wpływów)",
+   "status": "królestwo formalnie niepodległe, brytyjskie wojska w strefie Kanału Sueskiego",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     651
+    ]
+   },
+   "wzor": "poziome",
+   "krycie": 0.55,
+   "panstwa": [
+    "Egipt",
+    "Wielka Brytania"
+   ],
+   "opis": "Egipt był formalnie niepodległy od 1922 r., lecz brytyjskie wojska nadal zajmowały strefę Kanału Sueskiego. 4 kwietnia 1946 r. Brytyjczycy opuścili Cytadelę w Kairze, ale rozmowy premiera Sidkiego z Bevinem o ewakuacji i przyszłości Sudanu rozbiły się pod koniec roku."
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 1946",
+   "id": "wplyw-gb-663-1946",
+   "kat": "wplywy-1946",
+   "nazwa": "Transjordania",
+   "zaleznyOd": "Wielka Brytania (strefa wpływów)",
+   "status": "królestwo niepodległe od 25 maja 1946 r., związane układem z Wielką Brytanią",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     663
+    ]
+   },
+   "wzor": "poziome",
+   "krycie": 0.55,
+   "panstwa": [
+    "Transjordania",
+    "Wielka Brytania"
+   ],
+   "opis": "Układ londyński z 22 marca 1946 r. zakończył brytyjski mandat, a 25 maja emir Abdullah został królem niepodległej Transjordanii. Wielka Brytania zachowała bazy wojskowe i opłacała Legion Arabski, dowodzony przez brytyjskich oficerów."
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 1946",
+   "id": "wplyw-us-840-1946",
+   "kat": "wplywy-1946",
+   "nazwa": "Filipiny",
+   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
+   "status": "republika niepodległa od 4 lipca 1946 r., silnie związana ze Stanami Zjednoczonymi",
+   "kolor": "#9575cd",
+   "geo": {
+    "gw": [
+     840
+    ]
+   },
+   "wzor": "poziome",
+   "krycie": 0.55,
+   "panstwa": [
+    "Filipiny",
+    "Stany Zjednoczone"
+   ],
+   "opis": "4 lipca 1946 r. Filipiny uzyskały niepodległość, a prezydentem został Manuel Roxas. Ustawa Bella o handlu uzależniała gospodarkę kraju od USA, a porozumienie o amerykańskich bazach wojskowych podpisano w 1947 r. Na Luzonie trwała rebelia chłopska Hukbalahap."
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 1946",
+   "id": "wplyw-us-670-1946",
+   "kat": "wplywy-1946",
+   "nazwa": "Arabia Saudyjska",
+   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
+   "status": "królestwo, partner USA w wydobyciu ropy",
+   "kolor": "#9575cd",
+   "geo": {
+    "gw": [
+     670
+    ],
+    "odejmij": [
+     "kuwejt"
+    ]
+   },
+   "wzor": "poziome",
+   "krycie": 0.55,
+   "panstwa": [
+    "Arabia Saudyjska",
+    "Stany Zjednoczone"
+   ],
+   "opis": "Królestwo Ibn Sauda wiązało się coraz ściślej ze Stanami Zjednoczonymi, które korzystały z bazy lotniczej w Dhahranie, a amerykańska spółka Aramco rozwijała wydobycie ropy. Zbliżenie zapoczątkowało spotkanie króla z Rooseveltem w lutym 1945 r."
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 1946",
+   "id": "wplyw-us-640-1946",
+   "kat": "wplywy-1946",
+   "nazwa": "Turcja",
+   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
+   "status": "republika szukająca oparcia w USA wobec nacisku ZSRR",
+   "kolor": "#9575cd",
+   "geo": {
+    "gw": [
+     640
+    ]
+   },
+   "wzor": "poziome",
+   "krycie": 0.55,
+   "panstwa": [
+    "Turcja",
+    "Stany Zjednoczone",
+    "ZSRR"
+   ],
+   "opis": "Moskwa domagała się zmiany statusu Cieśnin oraz rewizji granicy w rejonie Karsu i Ardahanu, więc Turcja szukała oparcia w Zachodzie. 5 kwietnia 1946 r. do Stambułu zawinął amerykański pancernik USS Missouri. W sierpniu USA odrzuciły radzieckie żądanie wspólnej obrony Cieśnin, a jesienią wysłały na Morze Śródziemne lotniskowiec."
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 1946",
+   "id": "gb-830-1946",
+   "kat": "imp-gb",
+   "nazwa": "Singapur",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia koronna (od 1 kwietnia 1946 r.)",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     830
+    ]
+   },
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "1 kwietnia 1946 r. Singapur wydzielono z Osiedli nad Cieśninami jako samodzielną kolonię koronną z własnym gubernatorem. Brytyjczycy utrzymywali tu największą bazę morską na Dalekim Wschodzie."
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ruch-wycofanie-armii-czerwonej-z-mandzurii-1946",
+   "kat": "chiny-1946",
+   "typ": "ruch",
+   "nazwa": "Wycofanie Armii Czerwonej z Mandżurii",
+   "data": "marzec – 3 maja 1946 r.",
+   "strona": "ZSRR",
+   "pkt": [
+    [
+     41.8,
+     123.43
+    ],
+    [
+     43.82,
+     125.32
+    ],
+    [
+     45.8,
+     126.53
+    ],
+    [
+     49.6,
+     117.43
+    ]
+   ],
+   "kolor": "#ff1744",
+   "grubosc": 5,
+   "opis": "Po kilkukrotnym przesuwaniu terminu wojska radzieckie opuściły w marcu Mukden, w połowie kwietnia Changchun, a pod koniec miesiąca Harbin; ewakuację Mandżurii zakończyły 3 maja 1946 r. Wycofując się, wywiozły do ZSRR wyposażenie mandżurskich fabryk jako „zdobycz wojenną”. Na opuszczane tereny wkraczali na wyścigi komuniści i nacjonaliści.",
+   "panstwa": [
+    "ZSRR",
+    "Chiny"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ruch-nacjonalisci-wkraczaja-do-poludniowej-mandzurii-1946",
+   "kat": "chiny-1946",
+   "typ": "ruch",
+   "nazwa": "Nacjonaliści wkraczają do południowej Mandżurii",
+   "data": "marzec 1946 r.",
+   "strona": "Chiny",
+   "pkt": [
+    [
+     39.93,
+     119.6
+    ],
+    [
+     41.12,
+     121.13
+    ],
+    [
+     41.8,
+     123.43
+    ]
+   ],
+   "kolor": "#ff80ab",
+   "grubosc": 5,
+   "opis": "Armie Kuomintangu, przerzucone wcześniej amerykańskimi statkami do Qinhuangdao, posuwały się wzdłuż kolei przez korytarz Liaoxi. Po odejściu Sowietów w marcu 1946 r. zajęły Mukden (Szenjang), główny ośrodek przemysłowy Mandżurii.",
+   "panstwa": [
+    "Chiny",
+    "ZSRR",
+    "Stany Zjednoczone"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ruch-komunisci-zdobywaja-changchun-1946",
+   "kat": "chiny-1946",
+   "typ": "ruch",
+   "nazwa": "Komuniści zdobywają Changchun",
+   "data": "14–18 kwietnia 1946 r.",
+   "strona": "Chińscy komuniści",
+   "pkt": [
+    [
+     43.84,
+     126.55
+    ],
+    [
+     43.82,
+     125.32
+    ]
+   ],
+   "kolor": "#c51162",
+   "grubosc": 5,
+   "opis": "Kilka dni po wyjściu Armii Czerwonej oddziały Demokratycznej Armii Zjednoczonej Północnego Wschodu Lin Biao rozbiły słabą załogę nacjonalistyczną i 18 kwietnia 1946 r. zajęły Changchun. 28 kwietnia komuniści weszli też do opuszczonego przez Sowietów Harbinu, który stał się ich główną bazą w Mandżurii.",
+   "panstwa": [
+    "Chiny",
+    "ZSRR"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ruch-bitwa-o-siping-i-zdobycie-changchunu-przez-nacjonalistow-1946",
+   "kat": "chiny-1946",
+   "typ": "ruch",
+   "nazwa": "Bitwa o Siping i zdobycie Changchunu przez nacjonalistów",
+   "data": "kwiecień – 23 maja 1946 r.",
+   "strona": "Chiny",
+   "pkt": [
+    [
+     41.8,
+     123.43
+    ],
+    [
+     42.29,
+     123.84
+    ],
+    [
+     43.17,
+     124.35
+    ],
+    [
+     43.82,
+     125.32
+    ]
+   ],
+   "kolor": "#ff80ab",
+   "grubosc": 5,
+   "opis": "Wyposażone przez Amerykanów armie nacjonalistyczne gen. Du Yuminga przez miesiąc szturmowały umocnione przez komunistów Siping. 18–19 maja obrońcy opuścili miasto, a 23 maja nacjonaliści zajęli Changchun. Dalszy pościg zatrzymał rozejm wynegocjowany na początku czerwca przez gen. George’a Marshalla.",
+   "panstwa": [
+    "Chiny"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ruch-odwrot-komunistow-za-sungari-1946",
+   "kat": "chiny-1946",
+   "typ": "ruch",
+   "nazwa": "Odwrót komunistów za Sungari",
+   "data": "19 maja – czerwiec 1946 r.",
+   "strona": "Chińscy komuniści",
+   "pkt": [
+    [
+     43.17,
+     124.35
+    ],
+    [
+     43.82,
+     125.32
+    ],
+    [
+     45.8,
+     126.53
+    ]
+   ],
+   "kolor": "#c51162",
+   "grubosc": 5,
+   "opis": "Po klęsce pod Siping Lin Biao wycofał swoje wojska na północ, za rzekę Sungari, i oparł się na Harbinie. Rozejm z czerwca 1946 r. pozwolił komunistom odbudować armię dzięki poborowi, reformie rolnej i broni przejętej po Japończykach. Linia Sungari stała się na wiele miesięcy granicą dwóch stref w Mandżurii.",
+   "panstwa": [
+    "Chiny"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ruch-przelamanie-okrazenia-na-srodkowych-rowninach-1946",
+   "kat": "chiny-1946",
+   "typ": "ruch",
+   "nazwa": "Przełamanie okrążenia na Środkowych Równinach",
+   "data": "26 czerwca – lipiec 1946 r.",
+   "strona": "Chińscy komuniści",
+   "pkt": [
+    [
+     31.75,
+     114.1
+    ],
+    [
+     33.53,
+     110.88
+    ]
+   ],
+   "kolor": "#c51162",
+   "grubosc": 5,
+   "opis": "26 czerwca 1946 r. armie nacjonalistyczne uderzyły na okrążone siły komunistyczne Li Xiannian na pograniczu Henanu i Hubei; dzień ten uznaje się za początek pełnoskalowej wojny domowej. Główne siły komunistów przebiły się na zachód, w góry na pograniczu z Shaanxi, ponosząc duże straty.",
+   "panstwa": [
+    "Chiny"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ruch-ofensywa-nacjonalistow-na-komunistyczny-polnocny-jiangsu-1946",
+   "kat": "chiny-1946",
+   "typ": "ruch",
+   "nazwa": "Ofensywa nacjonalistów na komunistyczny Północny Jiangsu",
+   "data": "lipiec – wrzesień 1946 r.",
+   "strona": "Chiny",
+   "pkt": [
+    [
+     32.06,
+     118.78
+    ],
+    [
+     32.39,
+     119.41
+    ],
+    [
+     33.58,
+     119.03
+    ]
+   ],
+   "kolor": "#ff80ab",
+   "grubosc": 5,
+   "opis": "W lipcu 1946 r. nacjonaliści ruszyli na komunistyczne obszary w Jiangsu i Anhui. Armia Su Yu odniosła w kampanii środkowojiangsuańskiej serię zwycięstw nad przeważającym przeciwnikiem, ale nie zatrzymała natarcia. We wrześniu nacjonaliści zajęli Huaiyin, stolicę komunistycznego okręgu Jiangsu–Anhui.",
+   "panstwa": [
+    "Chiny"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ruch-zdobycie-zhangjiakou-przez-nacjonalistow-1946",
+   "kat": "chiny-1946",
+   "typ": "ruch",
+   "nazwa": "Zdobycie Zhangjiakou przez nacjonalistów",
+   "data": "wrzesień – 11 października 1946 r.",
+   "strona": "Chiny",
+   "pkt": [
+    [
+     40.82,
+     111.65
+    ],
+    [
+     41.16,
+     114.7
+    ],
+    [
+     40.82,
+     114.88
+    ]
+   ],
+   "kolor": "#ff80ab",
+   "grubosc": 5,
+   "opis": "Wojska gen. Fu Zuoyi z Suiyuanu przerwały komunistyczne oblężenie Datongu, a następnie, współdziałając z armiami nacjonalistycznymi z rejonu Pekinu, uderzyły na Zhangjiakou od północy. 11 października 1946 r. zajęły miasto, najważniejszy ośrodek komunistów w północnych Chinach. Tego samego dnia Czang Kaj-szek zwołał Zgromadzenie Narodowe bez udziału komunistów, co przekreśliło mediację Marshalla.",
+   "panstwa": [
+    "Chiny"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ruch-zasadzka-na-konwoj-marines-pod-anping-1946",
+   "kat": "chiny-1946",
+   "typ": "ruch",
+   "nazwa": "Zasadzka na konwój marines pod Anping",
+   "data": "29 lipca 1946 r.",
+   "strona": "Stany Zjednoczone",
+   "pkt": [
+    [
+     39.13,
+     117.2
+    ],
+    [
+     39.62,
+     116.95
+    ]
+   ],
+   "kolor": "#e040fb",
+   "grubosc": 5,
+   "opis": "Konwój 1. Dywizji Piechoty Morskiej jadący z Tientsinu do Pekinu wpadł pod wsią Anping w zasadzkę oddziałów komunistycznych; kilku marines zginęło, a kilkunastu zostało rannych. Incydent podważył wiarę Waszyngtonu w powodzenie mediacji gen. Marshalla, a liczebność wojsk USA w Chinach systematycznie zmniejszano.",
+   "panstwa": [
+    "Stany Zjednoczone",
+    "Chiny"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ruch-atak-komunistycznych-partyzantow-na-litochoro-1946",
+   "kat": "konflikty-1946",
+   "typ": "ruch",
+   "nazwa": "Atak komunistycznych partyzantów na Litochoro",
+   "data": "30–31 marca 1946 r.",
+   "strona": "Grecka Armia Demokratyczna",
+   "pkt": [
+    [
+     40.09,
+     22.35
+    ],
+    [
+     40.1,
+     22.5
+    ]
+   ],
+   "kolor": "#8d6e63",
+   "grubosc": 5,
+   "opis": "W noc przed wyborami parlamentarnymi oddział komunistycznych partyzantów zaatakował posterunek żandarmerii w Litochoro u podnóża Olimpu. Atak uznaje się za początek greckiej wojny domowej. Jesienią 1946 r. rozproszone oddziały połączono w Demokratyczną Armię Grecji gen. Markosa Wafiadisa.",
+   "panstwa": [
+    "Grecja"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ruch-desant-w-hajfongu-i-powrot-francuzow-do-hanoi-1946",
+   "kat": "azja-1946",
+   "typ": "ruch",
+   "nazwa": "Desant w Hajfongu i powrót Francuzów do Hanoi",
+   "data": "6–18 marca 1946 r.",
+   "strona": "Francja",
+   "pkt": [
+    [
+     20.86,
+     106.68
+    ],
+    [
+     21.03,
+     105.85
+    ]
+   ],
+   "kolor": "#00e5ff",
+   "grubosc": 5,
+   "opis": "6 marca 1946 r. okręty z korpusem gen. Philippe’a Leclerca wpłynęły do Hajfongu, gdzie doszło do wymiany ognia z wojskami chińskimi. Tego samego dnia Ho Chi Minh podpisał z Francuzami porozumienie, a 18 marca oddziały Leclerca wkroczyły do Hanoi.",
+   "panstwa": [
+    "Francja",
+    "Wietnam",
+    "Chiny"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ruch-wycofanie-wojsk-chinskich-z-polnocnych-indochin-1946",
+   "kat": "azja-1946",
+   "typ": "ruch",
+   "nazwa": "Wycofanie wojsk chińskich z północnych Indochin",
+   "data": "od marca 1946 r.",
+   "strona": "Chiny",
+   "pkt": [
+    [
+     21.03,
+     105.85
+    ],
+    [
+     22.48,
+     103.97
+    ]
+   ],
+   "kolor": "#ff80ab",
+   "grubosc": 5,
+   "opis": "Na mocy układu chińsko-francuskiego z 28 lutego 1946 r. Chiny oddały Francuzom północ Indochin w zamian za zrzeczenie się przez Francję koncesji i praw eksterytorialnych w Chinach. Armie gen. Lu Hana w ciągu kilku miesięcy wróciły do Junnanu lub odpłynęły z Hajfongu.",
+   "panstwa": [
+    "Chiny",
+    "Francja",
+    "Wietnam"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ruch-francuska-rekonkwista-laosu-1946",
+   "kat": "azja-1946",
+   "typ": "ruch",
+   "nazwa": "Francuska rekonkwista Laosu",
+   "data": "21 marca – 13 maja 1946 r.",
+   "strona": "Francja",
+   "pkt": [
+    [
+     16.55,
+     104.75
+    ],
+    [
+     17.4,
+     104.8
+    ],
+    [
+     17.97,
+     102.61
+    ],
+    [
+     19.89,
+     102.14
+    ]
+   ],
+   "kolor": "#00e5ff",
+   "grubosc": 5,
+   "opis": "21 marca 1946 r. wojska francuskie rozbiły pod Thakhekiem siły rządu Lao Issara i ich wietnamskich sojuszników. 24 kwietnia zajęły Wientian, a 13 maja Luang Prabang; rząd Lao Issara schronił się w Tajlandii.",
+   "panstwa": [
+    "Francja",
+    "Wietnam",
+    "Tajlandia"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ruch-ostrzal-i-zajecie-hajfongu-1946",
+   "kat": "azja-1946",
+   "typ": "ruch",
+   "nazwa": "Ostrzał i zajęcie Hajfongu",
+   "data": "20–28 listopada 1946 r.",
+   "strona": "Francja",
+   "pkt": [
+    [
+     20.95,
+     107.08
+    ],
+    [
+     20.86,
+     106.68
+    ]
+   ],
+   "kolor": "#00e5ff",
+   "grubosc": 5,
+   "opis": "Spór o kontrolę ceł w porcie przerodził się 20 listopada 1946 r. w walki z Viet Minhem. 23 listopada krążownik Suffren i francuska artyleria ostrzelały wietnamskie dzielnice Hajfongu, zabijając tysiące cywilów, a Francuzi opanowali miasto. Starcie przesądziło o wybuchu wojny.",
+   "panstwa": [
+    "Francja",
+    "Wietnam"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ruch-uderzenie-viet-minhu-w-hanoi-i-odwrot-rzadu-do-viet-bac-1946",
+   "kat": "azja-1946",
+   "typ": "ruch",
+   "nazwa": "Uderzenie Viet Minhu w Hanoi i odwrót rządu do Việt Bắc",
+   "data": "19 grudnia 1946 r.",
+   "strona": "Wietnam",
+   "pkt": [
+    [
+     21.03,
+     105.85
+    ],
+    [
+     20.97,
+     105.78
+    ],
+    [
+     21.82,
+     105.21
+    ]
+   ],
+   "kolor": "#f48fb1",
+   "grubosc": 5,
+   "opis": "Wieczorem 19 grudnia 1946 r. siły Viet Minhu zaatakowały francuskie garnizony w Hanoi i innych miastach północy, rozpoczynając wojnę indochińską. Ho Chi Minh i rząd opuścili stolicę i przenieśli się w górzysty region Việt Bắc, a milicje broniły dzielnic Hanoi do lutego 1947 r.",
+   "panstwa": [
+    "Wietnam",
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ruch-morze-ognia-w-bandungu-odwrot-republikanow-1946",
+   "kat": "azja-1946",
+   "typ": "ruch",
+   "nazwa": "„Morze ognia w Bandungu” – odwrót republikanów",
+   "data": "23–24 marca 1946 r.",
+   "strona": "Indonezja",
+   "pkt": [
+    [
+     -6.91,
+     107.61
+    ],
+    [
+     -6.99,
+     107.63
+    ]
+   ],
+   "kolor": "#ffccbc",
+   "grubosc": 5,
+   "opis": "Na brytyjskie ultimatum nakazujące opuszczenie południowej części Bandungu republikańscy żołnierze i mieszkańcy podpalili swoje dzielnice i wycofali się na południe. Wydarzenie, zwane Bandung Lautan Api, stało się jednym z symboli indonezyjskiej rewolucji.",
+   "panstwa": [
+    "Indonezja",
+    "Wielka Brytania",
+    "Holandia"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ruch-wycofanie-wojsk-brytyjsko-indyjskich-z-indonezji-1946",
+   "kat": "azja-1946",
+   "typ": "ruch",
+   "nazwa": "Wycofanie wojsk brytyjsko-indyjskich z Indonezji",
+   "data": "do 30 listopada 1946 r.",
+   "strona": "Wielka Brytania",
+   "pkt": [
+    [
+     -6.21,
+     106.85
+    ],
+    [
+     1.29,
+     103.85
+    ]
+   ],
+   "kolor": "#00e5ff",
+   "grubosc": 5,
+   "opis": "Brytyjczycy, którzy przybyli do Indonezji, by rozbroić Japończyków, przekazywali swoje pozycje wojskom holenderskim. Ostatnie oddziały brytyjsko-indyjskie opuściły archipelag 30 listopada 1946 r., kilka dni po parafowaniu porozumienia w Linggadjati.",
+   "panstwa": [
+    "Wielka Brytania",
+    "Indonezja",
+    "Holandia"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ruch-akcja-oddzialow-westerlinga-na-poludniowym-celebesie-1946",
+   "kat": "azja-1946",
+   "typ": "ruch",
+   "nazwa": "Akcja oddziałów Westerlinga na południowym Celebesie",
+   "data": "od 11 grudnia 1946 r.",
+   "strona": "Holandia",
+   "pkt": [
+    [
+     -5.14,
+     119.41
+    ],
+    [
+     -5.4,
+     119.5
+    ]
+   ],
+   "kolor": "#ff9800",
+   "grubosc": 5,
+   "opis": "Specjalna jednostka kapitana Raymonda Westerlinga, wysłana do tłumienia republikańskiej partyzantki, rozpoczęła w grudniu 1946 r. pacyfikację wsi wokół Makasaru. W doraźnych egzekucjach zabito tysiące ludzi, a akcja trwała do lutego 1947 r.",
+   "panstwa": [
+    "Holandia",
+    "Indonezja"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ruch-przybycie-brytyjskich-sil-okupacyjnych-wspolnoty-do-japonii-1946",
+   "kat": "azja-1946",
+   "typ": "ruch",
+   "nazwa": "Przybycie Brytyjskich Sił Okupacyjnych Wspólnoty do Japonii",
+   "data": "luty – kwiecień 1946 r.",
+   "strona": "Australia",
+   "pkt": [
+    [
+     -33.87,
+     151.21
+    ],
+    [
+     34.25,
+     132.57
+    ]
+   ],
+   "kolor": "#00e5ff",
+   "grubosc": 5,
+   "opis": "Brytyjskie Siły Okupacyjne Wspólnoty Narodów (BCOF), złożone z oddziałów australijskich, brytyjskich, indyjskich i nowozelandzkich, objęły w 1946 r. strefę w zachodniej Japonii z prefekturą Hiroszima. Dowództwo, powierzone Australijczykom, mieściło się w Kure. W szczytowym okresie siły liczyły ok. 40 tys. żołnierzy.",
+   "panstwa": [
+    "Australia",
+    "Wielka Brytania",
+    "Indie",
+    "Nowa Zelandia",
+    "Japonia"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ruch-wycofanie-wojsk-brytyjskich-z-iranu-1946",
+   "kat": "bliski-wschod-1946",
+   "typ": "ruch",
+   "nazwa": "Wycofanie wojsk brytyjskich z Iranu",
+   "data": "do 2 marca 1946 r.",
+   "strona": "Wielka Brytania",
+   "pkt": [
+    [
+     31.32,
+     48.67
+    ],
+    [
+     30.51,
+     47.78
+    ]
+   ],
+   "kolor": "#00e5ff",
+   "grubosc": 5,
+   "opis": "Zgodnie z układem trójstronnym z 1942 r. wojska brytyjskie opuściły południowy Iran przed upływem terminu 2 marca 1946 r. Wycofanie kontrastowało z postawą ZSRR, który pozostawił wojska na północy kraju.",
+   "panstwa": [
+    "Wielka Brytania",
+    "Iran",
+    "Irak"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ruch-wycofanie-wojsk-radzieckich-z-iranu-1946",
+   "kat": "bliski-wschod-1946",
+   "typ": "ruch",
+   "nazwa": "Wycofanie wojsk radzieckich z Iranu",
+   "data": "marzec – maj 1946 r.",
+   "strona": "ZSRR",
+   "pkt": [
+    [
+     38.08,
+     46.29
+    ],
+    [
+     38.95,
+     45.63
+    ]
+   ],
+   "kolor": "#ff1744",
+   "grubosc": 5,
+   "opis": "Wbrew terminowi z 2 marca 1946 r. Armia Czerwona pozostała w północnym Iranie, a jej kolumny pancerne ruszyły w stronę Teheranu i granicy tureckiej. Pod presją USA i Rady Bezpieczeństwa ONZ oraz po porozumieniu z premierem Ghawamem w sprawie koncesji naftowej Sowieci wycofali wojska do początku maja.",
+   "panstwa": [
+    "ZSRR",
+    "Iran"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ruch-armia-iranska-wkracza-do-azerbejdzanu-1946",
+   "kat": "bliski-wschod-1946",
+   "typ": "ruch",
+   "nazwa": "Armia irańska wkracza do Azerbejdżanu",
+   "data": "10–13 grudnia 1946 r.",
+   "strona": "Iran",
+   "pkt": [
+    [
+     35.69,
+     51.39
+    ],
+    [
+     36.27,
+     50
+    ],
+    [
+     36.67,
+     48.49
+    ],
+    [
+     38.08,
+     46.29
+    ]
+   ],
+   "kolor": "#a5d6a7",
+   "grubosc": 5,
+   "opis": "Pod pretekstem nadzoru nad wyborami do parlamentu rząd Ghawama wysłał wojsko na północ. Pozbawiony radzieckiego wsparcia autonomiczny rząd Dżafara Piszewariego upadł, a 13 grudnia 1946 r. armia weszła do Tebrizu, gdzie doszło do krwawych rozliczeń z jego zwolennikami. Przywódcy Demokratycznej Partii Azerbejdżanu uciekli do ZSRR.",
+   "panstwa": [
+    "Iran",
+    "ZSRR"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ruch-koniec-republiki-mahabadzkiej-1946",
+   "kat": "bliski-wschod-1946",
+   "typ": "ruch",
+   "nazwa": "Koniec Republiki Mahabadzkiej",
+   "data": "15–17 grudnia 1946 r.",
+   "strona": "Iran",
+   "pkt": [
+    [
+     36.97,
+     46.1
+    ],
+    [
+     36.76,
+     45.72
+    ]
+   ],
+   "kolor": "#a5d6a7",
+   "grubosc": 5,
+   "opis": "Po upadku Azerbejdżanu kurdyjska republika została bez ochrony, a jej prezydent Kazi Muhammad poddał się wojskom irańskim, które 17 grudnia 1946 r. weszły do Mahabadu. Mustafa Barzani ze swoimi bojownikami wycofał się w góry, a w 1947 r. przedarł się do ZSRR.",
+   "panstwa": [
+    "Iran"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ruch-ewakuacja-wojsk-francuskich-z-syrii-1946",
+   "kat": "bliski-wschod-1946",
+   "typ": "ruch",
+   "nazwa": "Ewakuacja wojsk francuskich z Syrii",
+   "data": "do 17 kwietnia 1946 r.",
+   "strona": "Francja",
+   "pkt": [
+    [
+     33.51,
+     36.29
+    ],
+    [
+     33.89,
+     35.5
+    ]
+   ],
+   "kolor": "#00e5ff",
+   "grubosc": 5,
+   "opis": "Pod naciskiem ONZ i Wielkiej Brytanii Francja zgodziła się wycofać wojska z Lewantu. Ostatnie oddziały francuskie i brytyjskie opuściły Syrię 17 kwietnia 1946 r., w dniu obchodzonym odtąd jako Święto Ewakuacji.",
+   "panstwa": [
+    "Francja",
+    "Syria",
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ruch-wycofanie-wojsk-francuskich-z-libanu-1946",
+   "kat": "bliski-wschod-1946",
+   "typ": "ruch",
+   "nazwa": "Wycofanie wojsk francuskich z Libanu",
+   "data": "do 31 grudnia 1946 r.",
+   "strona": "Francja",
+   "pkt": [
+    [
+     33.89,
+     35.5
+    ],
+    [
+     43.3,
+     5.37
+    ]
+   ],
+   "kolor": "#00e5ff",
+   "grubosc": 5,
+   "opis": "Ostatnie wojska francuskie opuściły Liban 31 grudnia 1946 r., co zakończyło francuską obecność wojskową w krajach dawnego mandatu. Liban, niepodległy od 1943 r., uzyskał pełną suwerenność.",
+   "panstwa": [
+    "Francja",
+    "Liban"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ruch-brytyjczycy-opuszczaja-cytadele-w-kairze-1946",
+   "kat": "bliski-wschod-1946",
+   "typ": "ruch",
+   "nazwa": "Brytyjczycy opuszczają Cytadelę w Kairze",
+   "data": "4 kwietnia 1946 r.",
+   "strona": "Wielka Brytania",
+   "pkt": [
+    [
+     30.04,
+     31.24
+    ],
+    [
+     30.6,
+     32.27
+    ]
+   ],
+   "kolor": "#00e5ff",
+   "grubosc": 5,
+   "opis": "4 kwietnia 1946 r. brytyjski garnizon przekazał Egipcjanom kairską Cytadelę, zajmowaną od 1882 r. Do marca 1947 r. wojska brytyjskie wycofały się z Kairu i Aleksandrii do strefy Kanału Sueskiego, gdzie pozostały na mocy traktatu z 1936 r.",
+   "panstwa": [
+    "Wielka Brytania",
+    "Egipt"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ruch-operacja-agatha-czarna-sobota-w-palestynie-1946",
+   "kat": "bliski-wschod-1946",
+   "typ": "ruch",
+   "nazwa": "Operacja Agatha („Czarna Sobota”) w Palestynie",
+   "data": "29 czerwca 1946 r.",
+   "strona": "Wielka Brytania",
+   "pkt": [
+    [
+     31.78,
+     35.22
+    ],
+    [
+     32.08,
+     34.78
+    ],
+    [
+     32.82,
+     34.99
+    ]
+   ],
+   "kolor": "#00e5ff",
+   "grubosc": 5,
+   "opis": "Ok. 17 tys. brytyjskich żołnierzy i policjantów przeszukało siedzibę Agencji Żydowskiej w Jerozolimie, Tel Awiw i dziesiątki kibuców. Aresztowano ok. 2700 osób, w tym przywódców ruchu syjonistycznego, m.in. Moszego Szertoka. Odwetem był zamach Irgunu na hotel King David 22 lipca.",
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ruch-rejs-pancernika-uss-missouri-do-stambulu-1946",
+   "kat": "morze-1946",
+   "typ": "ruch",
+   "nazwa": "Rejs pancernika USS Missouri do Stambułu",
+   "data": "22 marca – 5 kwietnia 1946 r.",
+   "strona": "Stany Zjednoczone",
+   "pkt": [
+    [
+     40.7,
+     -74.02
+    ],
+    [
+     36.14,
+     -5.35
+    ],
+    [
+     41.01,
+     28.98
+    ]
+   ],
+   "kolor": "#e040fb",
+   "grubosc": 5,
+   "opis": "Pancernik, na którego pokładzie podpisano kapitulację Japonii, przywiózł do Stambułu prochy tureckiego ambasadora Münira Ertegüna. Wizytę odczytano jako demonstrację poparcia USA dla Turcji wobec radzieckich żądań w sprawie Cieśnin.",
+   "panstwa": [
+    "Stany Zjednoczone",
+    "Turcja",
+    "ZSRR"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ruch-operacja-crossroads-flota-doswiadczalna-na-atolu-bikini-1946",
+   "kat": "morze-1946",
+   "typ": "ruch",
+   "nazwa": "Operacja Crossroads – flota doświadczalna na atolu Bikini",
+   "data": "maj – lipiec 1946 r.",
+   "strona": "Stany Zjednoczone",
+   "pkt": [
+    [
+     21.35,
+     -157.95
+    ],
+    [
+     11.58,
+     -194.62
+    ]
+   ],
+   "kolor": "#e040fb",
+   "grubosc": 5,
+   "opis": "Do atolu Bikini ściągnięto ponad 90 okrętów-celów, w tym zdobyczne okręty japońskie i niemieckie, oraz ok. 40 tys. ludzi. Wybuchy bomb „Able” (1 lipca) i „Baker” (25 lipca) zatopiły lub skaziły większość floty doświadczalnej. Mieszkańców atolu wcześniej przesiedlono na inne wyspy.",
+   "panstwa": [
+    "Stany Zjednoczone",
+    "Japonia",
+    "Niemcy"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ruch-operacja-highjump-wyprawa-marynarki-wojennej-na-antarktyde-1946",
+   "kat": "morze-1946",
+   "typ": "ruch",
+   "nazwa": "Operacja Highjump – wyprawa marynarki wojennej na Antarktydę",
+   "data": "od 2 grudnia 1946 r.",
+   "strona": "Stany Zjednoczone",
+   "pkt": [
+    [
+     36.95,
+     -76.33
+    ],
+    [
+     8.95,
+     -79.57
+    ],
+    [
+     -78.5,
+     -164
+    ]
+   ],
+   "kolor": "#e040fb",
+   "grubosc": 5,
+   "opis": "Zespół 68 kontradm. Richarda Cruzena, z kontradm. Richardem Byrdem jako kierownikiem wyprawy – 13 okrętów, w tym lotniskowiec, i ok. 4700 ludzi – wyruszył w grudniu 1946 r. ku Antarktydzie. Wyprawa wykonała zdjęcia lotnicze znacznej części wybrzeża kontynentu i testowała sprzęt w warunkach polarnych.",
+   "panstwa": [
+    "Stany Zjednoczone"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ruch-incydent-w-ciesninie-korfu-1946",
+   "kat": "morze-1946",
+   "typ": "ruch",
+   "nazwa": "Incydent w Cieśninie Korfu",
+   "data": "22 października 1946 r.",
+   "strona": "Wielka Brytania",
+   "pkt": [
+    [
+     39.62,
+     19.92
+    ],
+    [
+     39.75,
+     19.97
+    ]
+   ],
+   "kolor": "#00e5ff",
+   "grubosc": 5,
+   "opis": "Zespół okrętów Royal Navy, który przepływał przez cieśninę, by zamanifestować prawo swobodnego przejścia, wpadł na pole minowe u wybrzeży Albanii. Niszczyciele HMS Saumarez i HMS Volage zostały ciężko uszkodzone, a zginęło 44 marynarzy. Spór zakończył się pierwszym wyrokiem Międzynarodowego Trybunału Sprawiedliwości w 1949 r.",
+   "panstwa": [
+    "Wielka Brytania",
+    "Albania",
+    "Grecja"
+   ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "id": "ruch-przewiezienie-2-korpusu-polskiego-z-wloch-do-wielkiej-brytanii-1946",
+   "kat": "psz",
+   "typ": "ruch",
+   "nazwa": "Przewiezienie 2. Korpusu Polskiego z Włoch do Wielkiej Brytanii",
+   "data": "od lata 1946 r.",
+   "strona": "Polska",
+   "pkt": [
+    [
+     43.62,
+     13.52
+    ],
+    [
+     40.85,
+     14.27
+    ],
+    [
+     53.41,
+     -2.99
+    ]
+   ],
+   "kolor": "#ffffff",
+   "grubosc": 5,
+   "opis": "Po decyzji rządu brytyjskiego o demobilizacji Polskich Sił Zbrojnych żołnierzy 2. Korpusu gen. Władysława Andersa przewożono statkami z Włoch do Wielkiej Brytanii. Tam wcielano ich do Polskiego Korpusu Przysposobienia i Rozmieszczenia, przygotowującego do życia cywilnego na emigracji. Tylko niewielka część zdecydowała się wrócić do komunistycznej Polski.",
+   "panstwa": [
+    "Polska",
+    "Wielka Brytania",
+    "Włochy"
+   ]
   }
  ]
 }
