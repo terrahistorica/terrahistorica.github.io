@@ -1013,6 +1013,23 @@
       rysunek: `
         <path d="M3 3 H21 V21 H3 Z"/>
         <path class="c" d="M8.1 3 L9.9 3 L3 9.9 L3 8.1 Z M14.1 3 L15.9 3 L3 15.9 L3 14.1 Z M20.1 3 L21 3 L21 3.9 L3.9 21 L3 21 L3 20.1 Z M21 8.1 L21 9.9 L9.9 21 L8.1 21 Z M21 14.1 L21 15.9 L15.9 21 L14.1 21 Z"/>`
+    },
+    'pytajnik': {
+      nazwa: 'Pytanie / niewiadoma', grupa: 'inne', opis: 'pytajnik: niewiadoma, niejasne okoliczności, wydarzenie sporne lub niepotwierdzone, nierozstrzygnięty los',
+      rysunek: `
+        <path d="M5.8 8 A6.2 6.2 0 1 1 12 14.2 L12 11 A3 3 0 1 0 9 8 Z"/>
+        <path d="M10.4 12 H13.6 V16.4 H10.4 Z"/>
+        <circle cx="12" cy="20.2" r="1.9"/>`
+    },
+    'wtopa': {
+      nazwa: 'Wpadka / fiasko / pudło', grupa: 'inne', opis: 'strzała wbita obok tarczy: wpadka, wtopa, fiasko, nieudana operacja, chybiony cel, błąd dowodzenia',
+      rysunek: `
+        <circle class="l" cx="9" cy="12" r="7.6"/>
+        <circle class="l" cx="9" cy="12" r="3.8"/>
+        <circle cx="9" cy="12" r="1.3"/>
+        <path class="l" d="M20.4 20 V7.4"/>
+        <path d="M18.4 18.4 L20.4 22.6 L22.4 18.4 Z"/>
+        <path class="l1" d="M20.4 7.4 L17.8 4 M20.4 7.4 L23 4 M20.4 10.8 L17.8 7.4 M20.4 10.8 L23 7.4"/>`
     }
   }
 });

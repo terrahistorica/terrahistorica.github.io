@@ -389,6 +389,7 @@ body:has(.tytul.tylko-link) #panel-obiektow { top: 66px; }
 .po-legenda { margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--border); color: var(--muted); font-size: 11px; display: grid; gap: 4px; }
 .po-legenda i { display: inline-block; width: 18px; height: 11px; border-radius: 3px; vertical-align: -1px; margin-right: 7px; border: 1px solid #ffffff55; }
 .lg-pasy { background: repeating-linear-gradient(45deg, #c8cce8 0 3px, #c8cce833 3px 6px); }
+.lg-utracone { background: repeating-linear-gradient(45deg, #8e24aa 0 3px, #8e24aa40 3px 6px); }
 .lg-pelny { background: #c8cce899; }
 .lg-kratka { background: linear-gradient(#c8cce8 2px, transparent 2px) 0 0 / 6px 6px, linear-gradient(90deg, #c8cce8 2px, transparent 2px) 0 0 / 6px 6px, #c8cce833; }
 .lg-kropki { background: radial-gradient(circle at 3px 3px, #c8cce8 1.5px, transparent 2px) 0 0 / 6px 6px, #c8cce833; }

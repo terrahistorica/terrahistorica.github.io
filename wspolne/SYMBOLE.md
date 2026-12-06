@@ -269,6 +269,8 @@ Wartość z kolumny **Klucz** wpisujesz w polu `"symbol"`. W edytorze te same sy
 | `lotnisko` | Lotnisko / pas startowy | pas startowy: lotnisko, baza lotnicza |
 | `wulkan` | Wulkan / erupcja | wybuch wulkanu: erupcja, klęska żywiołowa |
 | `kielek` | Utworzenie / początek | kiełek: utworzenie organizacji, urzędu lub władz, początek, zawiązanie |
+| `pytajnik` | Pytanie / niewiadoma | pytajnik: niewiadoma, niejasne okoliczności, wydarzenie sporne lub niepotwierdzone, nierozstrzygnięty los |
+| `wtopa` | Wpadka / fiasko / pudło | strzała wbita obok tarczy: wpadka, wtopa, fiasko, nieudana operacja, chybiony cel, błąd dowodzenia |
 
 ---
 

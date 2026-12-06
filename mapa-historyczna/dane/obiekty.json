@@ -780,6 +780,54 @@
    "nazwa": "Afryka w 1945 r.",
    "opis": "Dawne kolonie włoskie pod brytyjską i francuską administracją wojskową w 1945 roku.",
    "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "dyplomacja-1946",
+   "nazwa": "Polityka i dyplomacja w 1946 r.",
+   "opis": "Wybory, zmiany ustrojowe, niepodległość państw, instytucje i porozumienia międzynarodowe.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "konflikty-1946",
+   "nazwa": "Konflikty zbrojne w 1946 r.",
+   "opis": "Wojny domowe w Grecji i Chinach oraz początek pierwszej wojny indochińskiej.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "represje-1946",
+   "nazwa": "Represje, przemoc i rozliczenia w 1946 r.",
+   "opis": "Wysiedlenia, przemoc, praca przymusowa, fałszerstwa wyborcze i procesy dotyczące zbrodni wojennych.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "nauka-1946",
+   "nazwa": "Nauka i technika w 1946 r.",
+   "opis": "Prezentacja ENIAC, próby jądrowe i badania antarktyczne.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "katastrofy-1946",
+   "nazwa": "Katastrofy w 1946 r.",
+   "opis": "Trzęsienie ziemi i tsunami na północnym Pacyfiku.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "gospodarka-1946",
+   "nazwa": "Gospodarka w 1946 r.",
+   "opis": "Instytucje finansowe, reformy walutowe i strajki pracownicze.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "kultura-1946",
+   "nazwa": "Kultura i instytucje religijne w 1946 r.",
+   "opis": "Festiwal w Cannes, wejście w życie konstytucji UNESCO i konsystorz Piusa XII.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "morze-1946",
+   "nazwa": "Wydarzenia morskie w 1946 r.",
+   "opis": "Bunt indyjskich marynarzy i międzynarodowa konwencja o wielorybnictwie.",
+   "nadrzedna": "nad-wojsko"
   }
  ],
  "panstwa": [
@@ -1143,6 +1191,18 @@
     730,
     731,
     732
+   ]
+  },
+  {
+   "nazwa": "Transjordania",
+   "gw": [
+    663
+   ]
+  },
+  {
+   "nazwa": "Związek Południowej Afryki",
+   "gw": [
+    560
    ]
   }
  ],
@@ -9282,7 +9342,7 @@
     {
      "id": "armia-3",
      "rok": 1939,
-     "nazwa": "Ofensywa 3. Armii z Prus Wschodnich na Warszawę"
+     "nazwa": "Ofensywa niemieckiej 3. Armii z Prus Wschodnich"
     },
     {
      "id": "mlawa",
@@ -9292,12 +9352,12 @@
     {
      "id": "guderian",
      "rok": 1939,
-     "nazwa": "XIX Korpus Pancerny Guderiana"
+     "nazwa": "Natarcie XIX Korpusu Armijnego na Brześć"
     },
     {
      "id": "armia-4",
      "rok": 1939,
-     "nazwa": "Niemiecka 4. Armia"
+     "nazwa": "Ofensywa niemieckiej 4. Armii na Pomorzu"
     },
     {
      "id": "napasc-niemiec",
@@ -9327,22 +9387,22 @@
     {
      "id": "bzura-ruch",
      "rok": 1939,
-     "nazwa": "Polskie kontruderzenie nad Bzurą"
+     "nazwa": "Polska kontrofensywa nad Bzurą"
     },
     {
      "id": "kampinos",
      "rok": 1939,
-     "nazwa": "Przebicie do Warszawy przez Puszczę Kampinoską"
+     "nazwa": "Przebicie polskich oddziałów przez Puszczę Kampinoską"
     },
     {
      "id": "armia-8",
      "rok": 1939,
-     "nazwa": "Niemiecka 8. Armia"
+     "nazwa": "Ofensywa niemieckiej 8. Armii na Łódź"
     },
     {
      "id": "armia-10",
      "rok": 1939,
-     "nazwa": "Niemiecka 10. Armia"
+     "nazwa": "Ofensywa niemieckiej 10. Armii na Warszawę i Radom"
     },
     {
      "id": "wielun",
@@ -9362,17 +9422,17 @@
     {
      "id": "opaski",
      "rok": 1939,
-     "nazwa": "Nakaz noszenia opasek z gwiazdą Dawida w Generalnym Gubernatorstwie"
+     "nazwa": "Nakaz oznakowania Żydów w Generalnym Gubernatorstwie"
     },
     {
      "id": "armia-14",
      "rok": 1939,
-     "nazwa": "Ofensywa niemieckiej 14. Armii w południowej Polsce"
+     "nazwa": "Ofensywa niemieckiej 14. Armii na południu Polski"
     },
     {
      "id": "front-ukr-lwow",
      "rok": 1939,
-     "nazwa": "Front Ukraiński – kierunek Lwów"
+     "nazwa": "Natarcie 6. Armii Frontu Ukraińskiego na Lwów"
     },
     {
      "id": "lwow",
@@ -9382,7 +9442,7 @@
     {
      "id": "tomaszow",
      "rok": 1939,
-     "nazwa": "Bitwa pod Tomaszowem Lubelskim"
+     "nazwa": "Pierwsza bitwa pod Tomaszowem Lubelskim"
     },
     {
      "id": "obszar-zajete-zsrr",
@@ -9397,32 +9457,32 @@
     {
      "id": "front-ukr-luck",
      "rok": 1939,
-     "nazwa": "Front Ukraiński – kierunek Łuck"
+     "nazwa": "Natarcie 5. Armii Frontu Ukraińskiego na Wołyniu"
     },
     {
      "id": "agresja-zsrr",
      "rok": 1939,
-     "nazwa": "Agresja ZSRR na Polskę"
+     "nazwa": "Sowiecka napaść na Polskę"
     },
     {
      "id": "front-bial-brzesc",
      "rok": 1939,
-     "nazwa": "Front Białoruski – kierunek Brześć"
+     "nazwa": "Marsz 4. Armii Frontu Białoruskiego na Brześć"
     },
     {
      "id": "front-bial-grodno",
      "rok": 1939,
-     "nazwa": "Front Białoruski – kierunek Grodno"
+     "nazwa": "Natarcie Frontu Białoruskiego na Grodno"
     },
     {
      "id": "front-bial-wilno",
      "rok": 1939,
-     "nazwa": "Front Białoruski – kierunek Wilno"
+     "nazwa": "Natarcie Frontu Białoruskiego na Wilno"
     },
     {
      "id": "brzesc",
      "rok": 1939,
-     "nazwa": "Wspólna niemiecko-radziecka uroczystość w Brześciu"
+     "nazwa": "Niemiecko-sowiecka ceremonia w Brześciu"
     },
     {
      "id": "brzesc-twierdza",
@@ -9447,7 +9507,7 @@
     {
      "id": "wawer",
      "rok": 1939,
-     "nazwa": "Zbrodnia w Wawrze"
+     "nazwa": "Zbrodnia w Wawrze i Aninie"
     },
     {
      "id": "beck-sejm",
@@ -9467,7 +9527,7 @@
     {
      "id": "zadania-marzec",
      "rok": 1939,
-     "nazwa": "Odrzucenie żądań niemieckich i mobilizacja alarmowa w Polsce"
+     "nazwa": "Niemieckie żądania wobec Polski w marcu 1939 r."
     },
     {
      "id": "mobilizacja",
@@ -9477,7 +9537,7 @@
     {
      "id": "kuty",
      "rok": 1939,
-     "nazwa": "Ewakuacja władz Rzeczypospolitej do Rumunii"
+     "nazwa": "Przekroczenie granicy rumuńskiej przez władze RP"
     }
    ]
   },
@@ -9488,22 +9548,22 @@
     {
      "id": "barbarossa-brzesc-1941",
      "rok": 1941,
-     "nazwa": "Atak Niemiec na ZSRR (operacja „Barbarossa”)"
+     "nazwa": "Rozpoczęcie operacji „Barbarossa” i obrona twierdzy brzeskiej"
     },
     {
      "id": "guderian-smolensk-1941",
      "rok": 1941,
-     "nazwa": "2 Grupa Pancerna Guderiana – z Brześcia na Smoleńsk"
+     "nazwa": "Natarcie 2. Grupy Pancernej na Mińsk i Smoleńsk"
     },
     {
      "id": "hoth-1941",
      "rok": 1941,
-     "nazwa": "3 Grupa Pancerna Hotha – przez Wilno na Smoleńsk"
+     "nazwa": "Natarcie 3. Grupy Pancernej przez Mińsk i Witebsk"
     },
     {
      "id": "tajfun-moskwa-1941",
      "rok": 1941,
-     "nazwa": "Operacja „Tajfun” – przez Wiaźmę na Moskwę"
+     "nazwa": "Ofensywa Grupy Armii Środek na Moskwę (Tajfun)"
     },
     {
      "id": "zsrr-okupowane-1941",
@@ -9513,37 +9573,37 @@
     {
      "id": "bialystok-minsk-1941",
      "rok": 1941,
-     "nazwa": "Kocioł pod Białymstokiem i Mińskiem"
+     "nazwa": "Bitwa białostocko-mińska"
     },
     {
      "id": "nkwd-berezwecz-1941",
      "rok": 1941,
-     "nazwa": "Masakry więźniów w więzieniach NKWD na Kresach – Berezwecz"
+     "nazwa": "Zbrodnie NKWD w Berezweczu i podczas ewakuacji więźniów"
     },
     {
      "id": "rumbula-1941",
      "rok": 1941,
-     "nazwa": "Masakra w Rumbuli"
+     "nazwa": "Masakra Żydów w Rumbuli pod Rygą"
     },
     {
      "id": "gaa-polnoc-1941",
      "rok": 1941,
-     "nazwa": "Grupa Armii „Północ” – na Leningrad"
+     "nazwa": "Ofensywa Grupy Armii Północ ku Leningradowi"
     },
     {
      "id": "blokada-leningradu-1941",
      "rok": 1941,
-     "nazwa": "Początek blokady Leningradu"
+     "nazwa": "Blokada Leningradu"
     },
     {
      "id": "tichwin-1941",
      "rok": 1941,
-     "nazwa": "Bitwy pod Tichwinem"
+     "nazwa": "Walki o Tichwin"
     },
     {
      "id": "tichwin-kontra-1941",
      "rok": 1941,
-     "nazwa": "Radzieckie odbicie Tichwina"
+     "nazwa": "Radziecka kontrofensywa tichwińska"
     },
     {
      "id": "tichwin-niemcy-1941",
@@ -9553,17 +9613,17 @@
     {
      "id": "droga-zycia-1941",
      "rok": 1941,
-     "nazwa": "„Droga Życia” przez jezioro Ładoga"
+     "nazwa": "Transport zaopatrzenia i ewakuacja przez Ładogę"
     },
     {
      "id": "wyborg-1941",
      "rok": 1941,
-     "nazwa": "Odbicie Wyborga przez Finów"
+     "nazwa": "Odzyskanie Wyborga przez wojska fińskie"
     },
     {
      "id": "fin-przesmyk-1941",
      "rok": 1941,
-     "nazwa": "Natarcie fińskie na Przesmyku Karelskim"
+     "nazwa": "Fińska ofensywa na Przesmyku Karelskim"
     },
     {
      "id": "fi41-odzyskane",
@@ -9578,32 +9638,32 @@
     {
      "id": "fin-swir-1941",
      "rok": 1941,
-     "nazwa": "Armia Karelska – nad Świr"
+     "nazwa": "Natarcie fińskiej Armii Karelskiej na Świr"
     },
     {
      "id": "fin-pietrozawodsk-1941",
      "rok": 1941,
-     "nazwa": "Armia Karelska – na Pietrozawodsk i Miedwieżjegorsk"
+     "nazwa": "Natarcie fińskie na Pietrozawodsk i Powieniec"
     },
     {
      "id": "pietrozawodsk-1941",
      "rok": 1941,
-     "nazwa": "Zajęcie Pietrozawodska"
+     "nazwa": "Zajęcie Pietrozawodska przez Finlandię"
     },
     {
      "id": "dervish-ruch-1941",
      "rok": 1941,
-     "nazwa": "Konwój „Dervish” – z Islandii do Archangielska"
+     "nazwa": "Rejs pierwszego alianckiego konwoju arktycznego Dervish do Archangielska"
     },
     {
      "id": "finlandia-wojna-1941",
      "rok": 1941,
-     "nazwa": "Finlandia przystępuje do wojny z ZSRR"
+     "nazwa": "Przystąpienie Finlandii do wojny z ZSRR"
     },
     {
      "id": "hanko-ewakuacja-1941",
      "rok": 1941,
-     "nazwa": "Ewakuacja radzieckiej bazy na Hanko"
+     "nazwa": "Ewakuacja radzieckiego garnizonu Hanko"
     },
     {
      "id": "deportacja-niemcy-nadwolzanscy-1941",
@@ -9613,27 +9673,27 @@
     {
      "id": "armia11-krym-1941",
      "rok": 1941,
-     "nazwa": "11 Armia – przez Besarabię nad Dniepr i na Krym"
+     "nazwa": "Natarcie niemieckiej 11. Armii z Rumunii na Krym"
     },
     {
      "id": "rumuni-odessa-1941",
      "rok": 1941,
-     "nazwa": "4 Armia rumuńska – oblężenie Odessy"
+     "nazwa": "Natarcie i oblężenie Odessy przez rumuńską 4. Armię"
     },
     {
      "id": "odessa-1941",
      "rok": 1941,
-     "nazwa": "Obrona Odessy"
+     "nazwa": "Obrona i upadek Odessy"
     },
     {
      "id": "odessa-masakra-1941",
      "rok": 1941,
-     "nazwa": "Masakra Żydów w Odessie"
+     "nazwa": "Masakra ludności żydowskiej w Odessie"
     },
     {
      "id": "sewastopol-1941",
      "rok": 1941,
-     "nazwa": "Początek oblężenia Sewastopola"
+     "nazwa": "Obrona Sewastopola w 1941 r."
     },
     {
      "id": "naddniestrze-1941",
@@ -9668,7 +9728,7 @@
     {
      "id": "ix-fort-1941",
      "rok": 1941,
-     "nazwa": "Masakra w IX forcie w Kownie"
+     "nazwa": "Wielka akcja w getcie kowieńskim i masakra w IX Forcie"
     },
     {
      "id": "estonia-1941",
@@ -9678,62 +9738,62 @@
     {
      "id": "guderian-kijow-1941",
      "rok": 1941,
-     "nazwa": "Guderian – na południe, do kotła kijowskiego"
+     "nazwa": "Zwrot 2. Grupy Pancernej na południe ku Kijowowi"
     },
     {
      "id": "kleist-lochwica-1941",
      "rok": 1941,
-     "nazwa": "Kleist – z przyczółka pod Krzemieńczukiem do Łochwicy"
+     "nazwa": "Natarcie 1. Grupy Pancernej z przyczółka krzemieńczuckiego"
     },
     {
      "id": "lochwica-1941",
      "rok": 1941,
-     "nazwa": "Bitwa kijowska i okrążenie wojsk radzieckich na wschód od Kijowa – kocioł pod Łochwicą"
+     "nazwa": "Zamknięcie okrążenia Frontu Południowo-Zachodniego pod Łochwicą"
     },
     {
      "id": "kijow-1941",
      "rok": 1941,
-     "nazwa": "Bitwa kijowska i okrążenie wojsk radzieckich na wschód od Kijowa – Kijów"
+     "nazwa": "Zdobycie Kijowa przez Wehrmacht"
     },
     {
      "id": "babi-jar-1941",
      "rok": 1941,
-     "nazwa": "Masakra w Babim Jarze"
+     "nazwa": "Zagłada Żydów kijowskich w Babim Jarze"
     },
     {
      "id": "dubno-1941",
      "rok": 1941,
-     "nazwa": "Bitwa pancerna pod Dubnem, Łuckiem i Brodami"
+     "nazwa": "Bitwa pancerna w rejonie Łucka, Dubna i Brodów"
     },
     {
      "id": "nkwd-luck-1941",
      "rok": 1941,
-     "nazwa": "Masakry więźniów w więzieniach NKWD na Kresach – Łuck"
+     "nazwa": "Masakra więźniów NKWD w Łucku"
     },
     {
      "id": "nkwd-zloczow-1941",
      "rok": 1941,
-     "nazwa": "Masakry więźniów w więzieniach NKWD na Kresach – Złoczów"
+     "nazwa": "Zbrodnia NKWD w więzieniu w Złoczowie"
     },
     {
      "id": "lwow-pogrom-1941",
      "rok": 1941,
-     "nazwa": "Akt odnowienia państwa ukraińskiego i pogrom Żydów we Lwowie"
+     "nazwa": "Pogrom Żydów we Lwowie"
     },
     {
      "id": "profesorowie-lwowscy-1941",
      "rok": 1941,
-     "nazwa": "Mord na profesorach lwowskich"
+     "nazwa": "Mord profesorów lwowskich"
     },
     {
      "id": "nkwd-lwow-1941",
      "rok": 1941,
-     "nazwa": "Masakry więźniów w więzieniach NKWD na Kresach – Lwów"
+     "nazwa": "Zbrodnie więzienne NKWD we Lwowie"
     },
     {
      "id": "belzec-1941",
      "rok": 1941,
-     "nazwa": "Początek budowy ośrodka zagłady w Bełżcu"
+     "nazwa": "Decyzja o budowie ośrodka zagłady w Bełżcu"
     },
     {
      "id": "pl41-bialystok",
@@ -9743,27 +9803,27 @@
     {
      "id": "jedwabne-1941",
      "rok": 1941,
-     "nazwa": "Mord na Żydach w Jedwabnem"
+     "nazwa": "Zbrodnia w Jedwabnem"
     },
     {
      "id": "synagoga-bialystok-1941",
      "rok": 1941,
-     "nazwa": "Spalenie Wielkiej Synagogi w Białymstoku i początek masowych egzekucji w Ponarach – Białystok"
+     "nazwa": "Spalenie Wielkiej Synagogi w Białymstoku"
     },
     {
      "id": "ponary-1941",
      "rok": 1941,
-     "nazwa": "Spalenie Wielkiej Synagogi w Białymstoku i początek masowych egzekucji w Ponarach – Ponary"
+     "nazwa": "Rozpoczęcie masowych mordów w Ponarach"
     },
     {
      "id": "wiazma-1941",
      "rok": 1941,
-     "nazwa": "Bitwa pod Moskwą – niemiecka ofensywa (operacja „Tajfun”) – kocioł pod Wiaźmą"
+     "nazwa": "Bitwa pod Wiaźmą"
     },
     {
      "id": "briansk-1941",
      "rok": 1941,
-     "nazwa": "Bitwa pod Moskwą – niemiecka ofensywa (operacja „Tajfun”) – kocioł pod Briańskiem"
+     "nazwa": "Bitwa pod Orłem i Briańskiem"
     },
     {
      "id": "tula-1941",
@@ -9773,67 +9833,67 @@
     {
      "id": "kontra-kaluga-1941",
      "rok": 1941,
-     "nazwa": "Kontrofensywa pod Moskwą – spod Tuły na Kaługę"
+     "nazwa": "Radziecka kontrofensywa na kierunku Tuły i Kaługi"
     },
     {
      "id": "kontra-kalinin-1941",
      "rok": 1941,
-     "nazwa": "Kontrofensywa Frontu Kalinińskiego"
+     "nazwa": "Radziecka kontrofensywa Frontu Kalinińskiego"
     },
     {
      "id": "tajfun-klin-1941",
      "rok": 1941,
-     "nazwa": "Operacja „Tajfun” – przez Kalinin i Klin"
+     "nazwa": "Natarcie niemieckie na Kalinin i Klin"
     },
     {
      "id": "kalinin-1941",
      "rok": 1941,
-     "nazwa": "Kalinin – zajęty i odbity"
+     "nazwa": "Walki o Kalinin (Twer)"
     },
     {
      "id": "kontra-klin-1941",
      "rok": 1941,
-     "nazwa": "Kontrofensywa pod Moskwą – na Klin i Wołokołamsk"
+     "nazwa": "Radziecka kontrofensywa klińsko-sołniecznogorska"
     },
     {
      "id": "kontrofensywa-moskwa-1941",
      "rok": 1941,
-     "nazwa": "Kontrofensywa Armii Czerwonej pod Moskwą"
+     "nazwa": "Radziecka kontrofensywa pod Moskwą"
     },
     {
      "id": "sikorski-stalin-1941",
      "rok": 1941,
-     "nazwa": "Rozmowy Władysława Sikorskiego ze Stalinem i polsko-radziecka deklaracja o przyjaźni"
+     "nazwa": "Rozmowy Sikorskiego ze Stalinem i deklaracja polsko-sowiecka"
     },
     {
      "id": "anders-lubianka-1941",
      "rok": 1941,
-     "nazwa": "„Amnestia” dla Polaków w ZSRR i początek tworzenia Armii Polskiej gen. Andersa – zwolnienie gen. Andersa"
+     "nazwa": "Zwolnienie gen. Władysława Andersa z Łubianki"
     },
     {
      "id": "umowy-niem-radz-1941",
      "rok": 1941,
-     "nazwa": "Niemiecko-radzieckie umowy graniczna i gospodarcza"
+     "nazwa": "Niemiecko-radzieckie porozumienia graniczne, gospodarcze i przesiedleńcze"
     },
     {
      "id": "buzuluk-1941",
      "rok": 1941,
-     "nazwa": "„Amnestia” dla Polaków w ZSRR i początek tworzenia Armii Polskiej gen. Andersa – Buzułuk"
+     "nazwa": "Formowanie Armii Polskiej w ZSRR w rejonie Buzułuku"
     },
     {
      "id": "ewakuacja-przemyslu-1941",
      "rok": 1941,
-     "nazwa": "Ewakuacja przemysłu radzieckiego na wschód"
+     "nazwa": "Ewakuacja przemysłu ZSRR na wschód"
     },
     {
      "id": "guderian-tula-1941",
      "rok": 1941,
-     "nazwa": "Guderian – przez Orzeł na Tułę"
+     "nazwa": "Natarcie 2. Grupy Pancernej na Orzeł i Tułę"
     },
     {
      "id": "kleist-human-1941",
      "rok": 1941,
-     "nazwa": "1 Grupa Pancerna Kleista – przez Dubno i Żytomierz"
+     "nazwa": "Natarcie 1. Grupy Pancernej od Bugu do Dniepru"
     },
     {
      "id": "deportacje-naddniestrze-1941",
@@ -9843,37 +9903,37 @@
     {
      "id": "wydalenie-kamieniec-1941",
      "rok": 1941,
-     "nazwa": "Wydalenie „obcych” Żydów z Węgier do Kamieńca Podolskiego"
+     "nazwa": "Wydalenie Żydów z Węgier w okolice Kamieńca Podolskiego"
     },
     {
      "id": "kamieniec-1941",
      "rok": 1941,
-     "nazwa": "Masakra w Kamieńcu Podolskim"
+     "nazwa": "Masakra Żydów w Kamieńcu Podolskim"
     },
     {
      "id": "kercz-teodozja-1941",
      "rok": 1941,
-     "nazwa": "Desant kerczeńsko-teodozyjski"
+     "nazwa": "Radziecka operacja desantowa kerczeńsko-teodozyjska"
     },
     {
      "id": "kercz-desant-1941",
      "rok": 1941,
-     "nazwa": "Desant kerczeński i teodozyjski"
+     "nazwa": "Desant kerczeńsko-teodozyjski"
     },
     {
      "id": "rostow-1941",
      "rok": 1941,
-     "nazwa": "Bitwa o Rostów"
+     "nazwa": "Pierwsza bitwa o Rostów nad Donem"
     },
     {
      "id": "rostow-kontra-1941",
      "rok": 1941,
-     "nazwa": "Kontrnatarcie radzieckie pod Rostowem"
+     "nazwa": "Radziecka kontrofensywa rostowska"
     },
     {
      "id": "kleist-rostow-1941",
      "rok": 1941,
-     "nazwa": "Kleist – do Rostowa nad Donem"
+     "nazwa": "Natarcie 1. Armii Pancernej na Rostów nad Donem"
     },
     {
      "id": "smolensk-1941",
@@ -9888,52 +9948,1848 @@
     {
      "id": "csir-1941",
      "rok": 1941,
-     "nazwa": "Włoski Korpus Ekspedycyjny w Rosji (CSIR)"
+     "nazwa": "Przerzut i działania Włoskiego Korpusu Ekspedycyjnego w Rosji"
     },
     {
      "id": "wegrzy-ukraina-1941",
      "rok": 1941,
-     "nazwa": "Grupa Karpacka – Węgrzy na Ukrainie"
+     "nazwa": "Natarcie węgierskiej Grupy Karpackiej i Korpusu Szybkiego"
     },
     {
      "id": "azow-1941",
      "rok": 1941,
-     "nazwa": "Kocioł nad Morzem Azowskim"
+     "nazwa": "Bitwa nad Morzem Azowskim"
     },
     {
      "id": "dnieproges-1941",
      "rok": 1941,
-     "nazwa": "Wysadzenie zapory Dnieproges"
+     "nazwa": "Zniszczenie zapory Dnieproges przez władze radzieckie"
     },
     {
      "id": "perekop-1941",
      "rok": 1941,
-     "nazwa": "Przełamanie Perekopu i wejście na Krym"
+     "nazwa": "Przełamanie radzieckiej obrony Perekopu i Iszunia"
     },
     {
      "id": "kujbyszew-1941",
      "rok": 1941,
-     "nazwa": "Ewakuacja władz do Kujbyszewa i panika w Moskwie"
+     "nazwa": "Decyzja o ewakuacji władz ZSRR do Kujbyszewa"
     },
     {
      "id": "mozajsk-1941",
      "rok": 1941,
-     "nazwa": "Linia Możajska i walki na polu Borodina"
+     "nazwa": "Walki na możajskiej linii obrony Moskwy"
     },
     {
      "id": "jelnia-1941",
      "rok": 1941,
-     "nazwa": "Operacja jelniańska – pierwsze udane kontrnatarcie radzieckie"
+     "nazwa": "Radziecka operacja zaczepna pod Jelnią"
     },
     {
      "id": "parada-1941",
      "rok": 1941,
-     "nazwa": "Defilada 7 listopada na placu Czerwonym"
+     "nazwa": "Defilada wojskowa na placu Czerwonym w Moskwie"
     },
     {
      "id": "charkow-1941",
      "rok": 1941,
-     "nazwa": "Zajęcie Charkowa"
+     "nazwa": "Zdobycie Charkowa przez Wehrmacht"
+    }
+   ]
+  },
+  {
+   "id": "ladowanie-w-normandii",
+   "nazwa": "Lądowanie w Normandii",
+   "opis": "Przygotowania do operacji „Overlord”, desant morski i powietrzny 6 czerwca 1944 r. oraz kampania od przyczółków w Normandii do wyzwolenia Paryża. Zestaw uwzględnia też działania francuskiego ruchu oporu, niemieckie represje i deportacje z Drancy podczas walk o wyzwolenie Francji.",
+   "obiekty": [
+    {
+     "id": "druga-konferencja-waszyngtonska-1942",
+     "rok": 1942,
+     "nazwa": "Druga konferencja waszyngtońska Roosevelta i Churchilla"
+    },
+    {
+     "id": "decyzja-o-ladowaniu-w-afryce-1942",
+     "rok": 1942,
+     "nazwa": "Decyzja o lądowaniu w Afryce Północnej"
+    },
+    {
+     "id": "rajd-na-dieppe-1942",
+     "rok": 1942,
+     "nazwa": "Rajd na Dieppe (operacja „Jubilee”)"
+    },
+    {
+     "id": "ruch-rajd-na-dieppe-1942",
+     "rok": 1942,
+     "nazwa": "Operacja „Jubilee”: rajd na Dieppe"
+    },
+    {
+     "id": "konferencja-w-casablance-1943",
+     "rok": 1943,
+     "nazwa": "Konferencja w Casablance"
+    },
+    {
+     "id": "konferencja-trident-1943",
+     "rok": 1943,
+     "nazwa": "Konferencja „Trident” w Waszyngtonie"
+    },
+    {
+     "id": "dyrektywa-pointblank-1943",
+     "rok": 1943,
+     "nazwa": "Dyrektywa „Pointblank”"
+    },
+    {
+     "id": "konferencja-quadrant-1943",
+     "rok": 1943,
+     "nazwa": "Konferencja „Quadrant” w Quebecu"
+    },
+    {
+     "id": "konferencja-teheranska-1943",
+     "rok": 1943,
+     "nazwa": "Konferencja teherańska („Eureka”)"
+    },
+    {
+     "id": "eisenhower-dowodca-inwazji-1943",
+     "rok": 1943,
+     "nazwa": "Mianowanie Dwighta Eisenhowera dowódcą alianckich sił ekspedycyjnych"
+    },
+    {
+     "id": "deportacja-drancy-1944",
+     "rok": 1944,
+     "nazwa": "Deportacje z Drancy, 1944"
+    },
+    {
+     "id": "colossus-1944",
+     "rok": 1944,
+     "nazwa": "Uruchomienie Colossusa w Bletchley Park"
+    },
+    {
+     "id": "eisenhower-shaef-1944",
+     "rok": 1944,
+     "nazwa": "Utworzenie SHAEF"
+    },
+    {
+     "id": "nalot-na-wiezienie-w-amiens-1944",
+     "rok": 1944,
+     "nazwa": "Nalot na więzienie w Amiens („Jericho”)"
+    },
+    {
+     "id": "wielki-tydzien-1944",
+     "rok": 1944,
+     "nazwa": "Operacja „Argument” (Wielki Tydzień)"
+    },
+    {
+     "id": "dzienne-naloty-usaaf-na-berlin-1944",
+     "rok": 1944,
+     "nazwa": "Amerykańskie naloty dzienne na Berlin"
+    },
+    {
+     "id": "katastrofa-cwiczen-tiger-1944",
+     "rok": 1944,
+     "nazwa": "Katastrofa podczas ćwiczeń „Tiger”"
+    },
+    {
+     "id": "ofensywa-na-zaklady-paliwa-syntetycznego-1944",
+     "rok": 1944,
+     "nazwa": "Ofensywa bombowa przeciw niemieckiemu przemysłowi paliw syntetycznych"
+    },
+    {
+     "id": "ruch-desant-usa-normandia-1944",
+     "rok": 1944,
+     "nazwa": "Amerykański desant powietrznodesantowy na Cotentin"
+    },
+    {
+     "id": "ruch-desant-gb-normandia-1944",
+     "rok": 1944,
+     "nazwa": "Brytyjski desant powietrznodesantowy nad Orne (operacja „Tonga”)"
+    },
+    {
+     "id": "ladowanie-w-normandii-utah-1944",
+     "rok": 1944,
+     "nazwa": "Lądowanie w Normandii: Utah"
+    },
+    {
+     "id": "ruch-utah-1944",
+     "rok": 1944,
+     "nazwa": "Desant amerykański na plaży Utah"
+    },
+    {
+     "id": "ladowanie-w-normandii-omaha-1944",
+     "rok": 1944,
+     "nazwa": "Lądowanie w Normandii: Omaha"
+    },
+    {
+     "id": "ruch-omaha-1944",
+     "rok": 1944,
+     "nazwa": "Desant amerykański na plaży Omaha"
+    },
+    {
+     "id": "ladowanie-w-normandii-gold-1944",
+     "rok": 1944,
+     "nazwa": "Lądowanie w Normandii: Gold"
+    },
+    {
+     "id": "ruch-gold-1944",
+     "rok": 1944,
+     "nazwa": "Desant brytyjski na plaży Gold"
+    },
+    {
+     "id": "ladowanie-w-normandii-juno-1944",
+     "rok": 1944,
+     "nazwa": "Lądowanie w Normandii: Juno"
+    },
+    {
+     "id": "ruch-juno-1944",
+     "rok": 1944,
+     "nazwa": "Desant kanadyjski na plaży Juno"
+    },
+    {
+     "id": "ladowanie-w-normandii-sword-1944",
+     "rok": 1944,
+     "nazwa": "Lądowanie w Normandii: Sword"
+    },
+    {
+     "id": "ruch-sword-1944",
+     "rok": 1944,
+     "nazwa": "Desant brytyjski i francuski na plaży Sword"
+    },
+    {
+     "id": "bitwa-o-caen-1944",
+     "rok": 1944,
+     "nazwa": "Bitwa o Caen"
+    },
+    {
+     "id": "ruch-cherbourg-1944",
+     "rok": 1944,
+     "nazwa": "Natarcie VII Korpusu na Cherbourg"
+    },
+    {
+     "id": "zbrodnia-w-tulle-1944",
+     "rok": 1944,
+     "nazwa": "Zbrodnia w Tulle"
+    },
+    {
+     "id": "zbrodnia-w-oradour-1944",
+     "rok": 1944,
+     "nazwa": "Zbrodnia w Oradour-sur-Glane"
+    },
+    {
+     "id": "v-1-na-londyn-1944",
+     "rok": 1944,
+     "nazwa": "Początek niemieckiej kampanii V-1 przeciw Londynowi"
+    },
+    {
+     "id": "ruch-v1-londyn-1944",
+     "rok": 1944,
+     "nazwa": "Niemiecka kampania V-1 przeciw Wielkiej Brytanii"
+    },
+    {
+     "id": "cherbourg-wielka-burza-cherbourg-1944",
+     "rok": 1944,
+     "nazwa": "Zdobycie Cherbourga"
+    },
+    {
+     "id": "cherbourg-wielka-burza-mulberry-1944",
+     "rok": 1944,
+     "nazwa": "Wielki sztorm i zniszczenie portu Mulberry A"
+    },
+    {
+     "id": "ruch-epsom-1944",
+     "rok": 1944,
+     "nazwa": "Natarcie brytyjskie nad Odon (operacja „Epsom”)"
+    },
+    {
+     "id": "powstanie-w-vercors-1944",
+     "rok": 1944,
+     "nazwa": "Powstanie w Vercors"
+    },
+    {
+     "id": "ruch-goodwood-1944",
+     "rok": 1944,
+     "nazwa": "Natarcie pancerne na południowy wschód od Caen (operacja „Goodwood”)"
+    },
+    {
+     "id": "operacja-cobra-1944",
+     "rok": 1944,
+     "nazwa": "Operacja „Cobra”"
+    },
+    {
+     "id": "ruch-cobra-bretania-1944",
+     "rok": 1944,
+     "nazwa": "Operacja „Cobra” i pościg amerykański w Bretanii"
+    },
+    {
+     "id": "kontrnatarcie-pod-mortain-1944",
+     "rok": 1944,
+     "nazwa": "Kontrnatarcie pod Mortain („Lüttich”)"
+    },
+    {
+     "id": "ruch-luttich-1944",
+     "rok": 1944,
+     "nazwa": "Niemiecki kontratak pod Mortain (operacja „Lüttich”)"
+    },
+    {
+     "id": "ruch-falaise-kanada-1944",
+     "rok": 1944,
+     "nazwa": "Natarcie 1. Armii Kanadyjskiej na Falaise"
+    },
+    {
+     "id": "1-dywizja-pancerna-w-normandii-1944",
+     "rok": 1944,
+     "nazwa": "1. Dywizja Pancerna w bitwie o Normandię"
+    },
+    {
+     "id": "ruch-le-mans-argentan-1944",
+     "rok": 1944,
+     "nazwa": "Natarcie XV Korpusu na Le Mans i Argentan"
+    },
+    {
+     "id": "kociol-pod-falaise-1944",
+     "rok": 1944,
+     "nazwa": "Bitwa pod Falaise"
+    },
+    {
+     "id": "ruch-falaise-wyjscie-1944",
+     "rok": 1944,
+     "nazwa": "Próba odwrotu wojsk niemieckich z kotła Falaise"
+    },
+    {
+     "id": "ruch-1-dpanc-chambois-1944",
+     "rok": 1944,
+     "nazwa": "Działania 1. Dywizji Pancernej pod Chambois i Mont-Ormel"
+    },
+    {
+     "id": "wyzwolenie-paryza-1944",
+     "rok": 1944,
+     "nazwa": "Wyzwolenie Paryża"
+    },
+    {
+     "id": "ruch-leclerc-paryz-1944",
+     "rok": 1944,
+     "nazwa": "Marsz 2. Dywizji Pancernej na Paryż"
+    },
+    {
+     "id": "maille-1944",
+     "rok": 1944,
+     "nazwa": "Masakra ludności Maillé"
+    }
+   ]
+  },
+  {
+   "id": "kampania-francuska",
+   "nazwa": "Kampania Francuska",
+   "opis": "Kampania na Zachodzie w 1940 r. od ataku na Francję i Beneluks przez przełamanie pod Sedanem, ewakuację z Dunkierki oraz Fall Rot po rozejm i pierwsze następstwa klęski Francji. Wcześniejsze działania w Saarze i przerzut BEF stanowią wprowadzenie.",
+   "obiekty": [
+    {
+     "id": "saara-ruch",
+     "rok": 1939,
+     "nazwa": "Francuskie natarcie w Saarze"
+    },
+    {
+     "id": "bef",
+     "rok": 1939,
+     "nazwa": "Przerzut i rozmieszczenie Brytyjskiego Korpusu Ekspedycyjnego we Francji"
+    },
+    {
+     "id": "angers",
+     "rok": 1940,
+     "nazwa": "Rząd RP na uchodźstwie w Angers"
+    },
+    {
+     "id": "londyn-rzad",
+     "rok": 1940,
+     "nazwa": "Ewakuacja władz RP do Wielkiej Brytanii"
+    },
+    {
+     "id": "lagarde",
+     "rok": 1940,
+     "nazwa": "Bitwa 1. Dywizji Grenadierów pod Lagarde"
+    },
+    {
+     "id": "montbard",
+     "rok": 1940,
+     "nazwa": "Bitwa 10. Brygady Kawalerii Pancernej pod Montbard"
+    },
+    {
+     "id": "ewakuacja-psz",
+     "rok": 1940,
+     "nazwa": "Ewakuacja Polskich Sił Zbrojnych z Francji do Wielkiej Brytanii"
+    },
+    {
+     "id": "eben-emael",
+     "rok": 1940,
+     "nazwa": "Zdobycie fortu Eben-Emael"
+    },
+    {
+     "id": "rotterdam",
+     "rok": 1940,
+     "nazwa": "Bombardowanie Rotterdamu i kapitulacja głównych sił niderlandzkich"
+    },
+    {
+     "id": "hannut",
+     "rok": 1940,
+     "nazwa": "Bitwa pancerna pod Hannut"
+    },
+    {
+     "id": "sedan",
+     "rok": 1940,
+     "nazwa": "Przełamanie pod Sedanem i dotarcie nad kanał La Manche"
+    },
+    {
+     "id": "arras",
+     "rok": 1940,
+     "nazwa": "Kontratak aliancki pod Arras"
+    },
+    {
+     "id": "le-paradis",
+     "rok": 1940,
+     "nazwa": "Zbrodnia na brytyjskich jeńcach w Le Paradis"
+    },
+    {
+     "id": "paryz-1940",
+     "rok": 1940,
+     "nazwa": "Zajęcie Paryża przez Wehrmacht"
+    },
+    {
+     "id": "maginot",
+     "rok": 1940,
+     "nazwa": "Obejście i częściowe przełamanie Linii Maginota"
+    },
+    {
+     "id": "menton",
+     "rok": 1940,
+     "nazwa": "Włoska ofensywa w Alpach i zajęcie Menton"
+    },
+    {
+     "id": "gelb-holandia",
+     "rok": 1940,
+     "nazwa": "Natarcie 18. Armii na linię Grebbe"
+    },
+    {
+     "id": "gelb-rotterdam",
+     "rok": 1940,
+     "nazwa": "Natarcie 9. Dywizji Pancernej ku Rotterdamowi"
+    },
+    {
+     "id": "gelb-belgia",
+     "rok": 1940,
+     "nazwa": "Natarcie 6. Armii przez środkową Belgię"
+    },
+    {
+     "id": "dyle",
+     "rok": 1940,
+     "nazwa": "Alianckie rozwinięcie według planu Dyle–Breda"
+    },
+    {
+     "id": "sichelschnitt",
+     "rok": 1940,
+     "nazwa": "Niemieckie przełamanie przez Ardeny do kanału La Manche"
+    },
+    {
+     "id": "rommel-1940",
+     "rok": 1940,
+     "nazwa": "Szlak bojowy niemieckiej 7. Dywizji Pancernej we Francji"
+    },
+    {
+     "id": "dynamo-ruch",
+     "rok": 1940,
+     "nazwa": "Ewakuacja aliancka z Dunkierki (Dynamo)"
+    },
+    {
+     "id": "rot-zachod",
+     "rok": 1940,
+     "nazwa": "Natarcie Grupy Armii B przez zachodnią Francję"
+    },
+    {
+     "id": "rot-paryz",
+     "rok": 1940,
+     "nazwa": "Niemieckie natarcie na Paryż i Loarę"
+    },
+    {
+     "id": "guderian-1940",
+     "rok": 1940,
+     "nazwa": "Natarcie Grupy Pancernej Guderiana ku granicy szwajcarskiej"
+    },
+    {
+     "id": "tygrys",
+     "rok": 1940,
+     "nazwa": "Przełamanie umocnień w rejonie Saary (Tiger)"
+    },
+    {
+     "id": "alpy-wlosi",
+     "rok": 1940,
+     "nazwa": "Włoskie natarcie na francuskie Alpy i Menton"
+    },
+    {
+     "id": "wysiedlenia-alzacja",
+     "rok": 1940,
+     "nazwa": "Wysiedlenia z Alzacji i Mozeli"
+    },
+    {
+     "id": "vichy-1940",
+     "rok": 1940,
+     "nazwa": "Przekazanie władzy konstytucyjnej rządowi Philippe’a Pétaina"
+    },
+    {
+     "id": "apel-18-czerwca",
+     "rok": 1940,
+     "nazwa": "Apel Charles’a de Gaulle’a o kontynuowanie walki"
+    },
+    {
+     "id": "lancastria",
+     "rok": 1940,
+     "nazwa": "Zatonięcie statku Lancastria"
+    },
+    {
+     "id": "wlochy-wojna",
+     "rok": 1940,
+     "nazwa": "Wypowiedzenie wojny Francji i Wielkiej Brytanii przez Włochy"
+    },
+    {
+     "id": "mechelen",
+     "rok": 1940,
+     "nazwa": "Incydent w Maasmechelen"
+    },
+    {
+     "id": "atak-zachod",
+     "rok": 1940,
+     "nazwa": "Operacja Fall Gelb: niemiecka ofensywa na Zachodzie"
+    },
+    {
+     "id": "kapitulacja-belgii",
+     "rok": 1940,
+     "nazwa": "Kapitulacja armii belgijskiej"
+    },
+    {
+     "id": "fall-rot",
+     "rok": 1940,
+     "nazwa": "Operacja Fall Rot: druga faza kampanii francuskiej"
+    },
+    {
+     "id": "wyspy-normandzkie",
+     "rok": 1940,
+     "nazwa": "Niemiecka okupacja Wysp Normandzkich"
+    }
+   ]
+  },
+  {
+   "id": "bitwa-o-anglie",
+   "nazwa": "Bitwa o Anglię",
+   "opis": "Walka RAF z Luftwaffe nad Wielką Brytanią w 1940 r., plan inwazji „Lew morski”, naloty odwetowe oraz początkowa faza Blitzu.",
+   "obiekty": [
+    {
+     "id": "bentley-priory",
+     "rok": 1940,
+     "nazwa": "Bitwa o Anglię"
+    },
+    {
+     "id": "biggin-hill",
+     "rok": 1940,
+     "nazwa": "Niemiecka ofensywa powietrzna przeciw lotniskom RAF"
+    },
+    {
+     "id": "blitz-londyn",
+     "rok": 1940,
+     "nazwa": "Blitz: bombardowania Londynu i innych miast brytyjskich"
+    },
+    {
+     "id": "coventry",
+     "rok": 1940,
+     "nazwa": "Bombardowanie Coventry"
+    },
+    {
+     "id": "seelowe",
+     "rok": 1940,
+     "nazwa": "Dyrektywa nr 16 i przygotowania operacji „Seelöwe”"
+    },
+    {
+     "id": "luftflotte2",
+     "rok": 1940,
+     "nazwa": "Działania 2. Floty Powietrznej nad południowo-wschodnią Anglią"
+    },
+    {
+     "id": "luftflotte3",
+     "rok": 1940,
+     "nazwa": "Działania 3. Floty Powietrznej nad zachodnią i południową Anglią"
+    },
+    {
+     "id": "luftflotte5",
+     "rok": 1940,
+     "nazwa": "Naloty 5. Floty Powietrznej na północno-wschodnią Anglię"
+    },
+    {
+     "id": "raf-berlin",
+     "rok": 1940,
+     "nazwa": "Pierwszy brytyjski nalot odwetowy na Berlin"
+    },
+    {
+     "id": "churchill",
+     "rok": 1940,
+     "nazwa": "Objęcie urzędu premiera przez Winstona Churchilla"
+    },
+    {
+     "id": "arsenal-demokracji",
+     "rok": 1940,
+     "nazwa": "Przemówienie Roosevelta o arsenale demokracji"
+    },
+    {
+     "id": "apel-do-rozsadku",
+     "rok": 1940,
+     "nazwa": "Przemówienie Hitlera do Reichstagu i brytyjskie odrzucenie apelu"
+    }
+   ]
+  },
+  {
+   "id": "operacja-overlord",
+   "nazwa": "Operacja Overlord",
+   "opis": "Planowanie inwazji i działania wojskowe operacji „Overlord” od lądowania w Normandii przez walki o Caen i Cherbourg, przełamanie pod Avranches i kocioł pod Falaise po wyzwolenie Paryża.",
+   "obiekty": [
+    {
+     "id": "druga-konferencja-waszyngtonska-1942",
+     "rok": 1942,
+     "nazwa": "Druga konferencja waszyngtońska Roosevelta i Churchilla"
+    },
+    {
+     "id": "decyzja-o-ladowaniu-w-afryce-1942",
+     "rok": 1942,
+     "nazwa": "Decyzja o lądowaniu w Afryce Północnej"
+    },
+    {
+     "id": "rajd-na-dieppe-1942",
+     "rok": 1942,
+     "nazwa": "Rajd na Dieppe (operacja „Jubilee”)"
+    },
+    {
+     "id": "ruch-rajd-na-dieppe-1942",
+     "rok": 1942,
+     "nazwa": "Operacja „Jubilee”: rajd na Dieppe"
+    },
+    {
+     "id": "konferencja-w-casablance-1943",
+     "rok": 1943,
+     "nazwa": "Konferencja w Casablance"
+    },
+    {
+     "id": "konferencja-trident-1943",
+     "rok": 1943,
+     "nazwa": "Konferencja „Trident” w Waszyngtonie"
+    },
+    {
+     "id": "dyrektywa-pointblank-1943",
+     "rok": 1943,
+     "nazwa": "Dyrektywa „Pointblank”"
+    },
+    {
+     "id": "konferencja-quadrant-1943",
+     "rok": 1943,
+     "nazwa": "Konferencja „Quadrant” w Quebecu"
+    },
+    {
+     "id": "konferencja-teheranska-1943",
+     "rok": 1943,
+     "nazwa": "Konferencja teherańska („Eureka”)"
+    },
+    {
+     "id": "eisenhower-dowodca-inwazji-1943",
+     "rok": 1943,
+     "nazwa": "Mianowanie Dwighta Eisenhowera dowódcą alianckich sił ekspedycyjnych"
+    },
+    {
+     "id": "colossus-1944",
+     "rok": 1944,
+     "nazwa": "Uruchomienie Colossusa w Bletchley Park"
+    },
+    {
+     "id": "eisenhower-shaef-1944",
+     "rok": 1944,
+     "nazwa": "Utworzenie SHAEF"
+    },
+    {
+     "id": "wielki-tydzien-1944",
+     "rok": 1944,
+     "nazwa": "Operacja „Argument” (Wielki Tydzień)"
+    },
+    {
+     "id": "dzienne-naloty-usaaf-na-berlin-1944",
+     "rok": 1944,
+     "nazwa": "Amerykańskie naloty dzienne na Berlin"
+    },
+    {
+     "id": "katastrofa-cwiczen-tiger-1944",
+     "rok": 1944,
+     "nazwa": "Katastrofa podczas ćwiczeń „Tiger”"
+    },
+    {
+     "id": "ofensywa-na-zaklady-paliwa-syntetycznego-1944",
+     "rok": 1944,
+     "nazwa": "Ofensywa bombowa przeciw niemieckiemu przemysłowi paliw syntetycznych"
+    },
+    {
+     "id": "ruch-desant-usa-normandia-1944",
+     "rok": 1944,
+     "nazwa": "Amerykański desant powietrznodesantowy na Cotentin"
+    },
+    {
+     "id": "ruch-desant-gb-normandia-1944",
+     "rok": 1944,
+     "nazwa": "Brytyjski desant powietrznodesantowy nad Orne (operacja „Tonga”)"
+    },
+    {
+     "id": "ladowanie-w-normandii-utah-1944",
+     "rok": 1944,
+     "nazwa": "Lądowanie w Normandii: Utah"
+    },
+    {
+     "id": "ruch-utah-1944",
+     "rok": 1944,
+     "nazwa": "Desant amerykański na plaży Utah"
+    },
+    {
+     "id": "ladowanie-w-normandii-omaha-1944",
+     "rok": 1944,
+     "nazwa": "Lądowanie w Normandii: Omaha"
+    },
+    {
+     "id": "ruch-omaha-1944",
+     "rok": 1944,
+     "nazwa": "Desant amerykański na plaży Omaha"
+    },
+    {
+     "id": "ladowanie-w-normandii-gold-1944",
+     "rok": 1944,
+     "nazwa": "Lądowanie w Normandii: Gold"
+    },
+    {
+     "id": "ruch-gold-1944",
+     "rok": 1944,
+     "nazwa": "Desant brytyjski na plaży Gold"
+    },
+    {
+     "id": "ladowanie-w-normandii-juno-1944",
+     "rok": 1944,
+     "nazwa": "Lądowanie w Normandii: Juno"
+    },
+    {
+     "id": "ruch-juno-1944",
+     "rok": 1944,
+     "nazwa": "Desant kanadyjski na plaży Juno"
+    },
+    {
+     "id": "ladowanie-w-normandii-sword-1944",
+     "rok": 1944,
+     "nazwa": "Lądowanie w Normandii: Sword"
+    },
+    {
+     "id": "ruch-sword-1944",
+     "rok": 1944,
+     "nazwa": "Desant brytyjski i francuski na plaży Sword"
+    },
+    {
+     "id": "bitwa-o-caen-1944",
+     "rok": 1944,
+     "nazwa": "Bitwa o Caen"
+    },
+    {
+     "id": "ruch-cherbourg-1944",
+     "rok": 1944,
+     "nazwa": "Natarcie VII Korpusu na Cherbourg"
+    },
+    {
+     "id": "cherbourg-wielka-burza-cherbourg-1944",
+     "rok": 1944,
+     "nazwa": "Zdobycie Cherbourga"
+    },
+    {
+     "id": "cherbourg-wielka-burza-mulberry-1944",
+     "rok": 1944,
+     "nazwa": "Wielki sztorm i zniszczenie portu Mulberry A"
+    },
+    {
+     "id": "ruch-epsom-1944",
+     "rok": 1944,
+     "nazwa": "Natarcie brytyjskie nad Odon (operacja „Epsom”)"
+    },
+    {
+     "id": "ruch-goodwood-1944",
+     "rok": 1944,
+     "nazwa": "Natarcie pancerne na południowy wschód od Caen (operacja „Goodwood”)"
+    },
+    {
+     "id": "operacja-cobra-1944",
+     "rok": 1944,
+     "nazwa": "Operacja „Cobra”"
+    },
+    {
+     "id": "ruch-cobra-bretania-1944",
+     "rok": 1944,
+     "nazwa": "Operacja „Cobra” i pościg amerykański w Bretanii"
+    },
+    {
+     "id": "kontrnatarcie-pod-mortain-1944",
+     "rok": 1944,
+     "nazwa": "Kontrnatarcie pod Mortain („Lüttich”)"
+    },
+    {
+     "id": "ruch-luttich-1944",
+     "rok": 1944,
+     "nazwa": "Niemiecki kontratak pod Mortain (operacja „Lüttich”)"
+    },
+    {
+     "id": "ruch-falaise-kanada-1944",
+     "rok": 1944,
+     "nazwa": "Natarcie 1. Armii Kanadyjskiej na Falaise"
+    },
+    {
+     "id": "1-dywizja-pancerna-w-normandii-1944",
+     "rok": 1944,
+     "nazwa": "1. Dywizja Pancerna w bitwie o Normandię"
+    },
+    {
+     "id": "ruch-le-mans-argentan-1944",
+     "rok": 1944,
+     "nazwa": "Natarcie XV Korpusu na Le Mans i Argentan"
+    },
+    {
+     "id": "kociol-pod-falaise-1944",
+     "rok": 1944,
+     "nazwa": "Bitwa pod Falaise"
+    },
+    {
+     "id": "ruch-falaise-wyjscie-1944",
+     "rok": 1944,
+     "nazwa": "Próba odwrotu wojsk niemieckich z kotła Falaise"
+    },
+    {
+     "id": "ruch-1-dpanc-chambois-1944",
+     "rok": 1944,
+     "nazwa": "Działania 1. Dywizji Pancernej pod Chambois i Mont-Ormel"
+    },
+    {
+     "id": "wyzwolenie-paryza-1944",
+     "rok": 1944,
+     "nazwa": "Wyzwolenie Paryża"
+    },
+    {
+     "id": "ruch-leclerc-paryz-1944",
+     "rok": 1944,
+     "nazwa": "Marsz 2. Dywizji Pancernej na Paryż"
+    }
+   ]
+  },
+  {
+   "id": "inwazja-zachodnich-aliantow-na-niemcy",
+   "nazwa": "Inwazja zachodnich aliantów na Niemcy",
+   "opis": "Od wkroczenia zachodnich aliantów do Niemiec jesienią 1944 r. przez walki o Nadrenię, forsowanie Renu i okrążenie Ruhry po dotarcie nad Łabę i kapitulację Niemiec. Zestaw uwzględnia wyzwalanie obozów i ewakuacje więźniów związane z alianckim natarciem.",
+   "obiekty": [
+    {
+     "id": "wkroczenie-aliantow-do-niemiec-1944",
+     "rok": 1944,
+     "nazwa": "Wkroczenie wojsk zachodnich aliantów do Niemiec"
+    },
+    {
+     "id": "operacja-market-garden-eindhoven-1944",
+     "rok": 1944,
+     "nazwa": "Operacja Market Garden: Eindhoven"
+    },
+    {
+     "id": "operacja-market-garden-nijmegen-1944",
+     "rok": 1944,
+     "nazwa": "Operacja Market Garden: Nijmegen"
+    },
+    {
+     "id": "operacja-market-garden-arnhem-1944",
+     "rok": 1944,
+     "nazwa": "Operacja Market Garden: Arnhem i Oosterbeek"
+    },
+    {
+     "id": "bitwa-w-lesie-hurtgen-1944",
+     "rok": 1944,
+     "nazwa": "Bitwa w lesie Hürtgen"
+    },
+    {
+     "id": "bitwa-o-skalde-breskens-1944",
+     "rok": 1944,
+     "nazwa": "Bitwa o Skaldę: likwidacja przyczółka Breskens (Switchback)"
+    },
+    {
+     "id": "bitwa-o-skalde-walcheren-1944",
+     "rok": 1944,
+     "nazwa": "Bitwa o Skaldę: zdobycie Walcheren"
+    },
+    {
+     "id": "bitwa-o-akwizgran-1944",
+     "rok": 1944,
+     "nazwa": "Bitwa o Akwizgran"
+    },
+    {
+     "id": "bitwa-o-metz-1944",
+     "rok": 1944,
+     "nazwa": "Bitwa o Metz"
+    },
+    {
+     "id": "operacja-queen-1944",
+     "rok": 1944,
+     "nazwa": "Operacja Queen"
+    },
+    {
+     "id": "wyzwolenie-strasburga-1944",
+     "rok": 1944,
+     "nazwa": "Wyzwolenie Strasburga"
+    },
+    {
+     "id": "ofensywa-w-ardenach-saint-vith-1944",
+     "rok": 1944,
+     "nazwa": "Walki o Saint-Vith podczas ofensywy w Ardenach"
+    },
+    {
+     "id": "ofensywa-w-ardenach-celles-1944",
+     "rok": 1944,
+     "nazwa": "Zatrzymanie niemieckiej ofensywy pod Celles"
+    },
+    {
+     "id": "oblezenie-bastogne-1944",
+     "rok": 1944,
+     "nazwa": "Oblężenie Bastogne"
+    },
+    {
+     "id": "operacja-nordwind-1944",
+     "rok": 1944,
+     "nazwa": "Operacja Nordwind"
+    },
+    {
+     "id": "ruch-1-armia-usa-liege-1944",
+     "rok": 1944,
+     "nazwa": "Pościg 1. Armii USA przez Mons i Liège"
+    },
+    {
+     "id": "ruch-3-armia-metz-1944",
+     "rok": 1944,
+     "nazwa": "Działania 3. Armii USA od Verdun do Metzu"
+    },
+    {
+     "id": "ruch-mg-xxx-korpus-1944",
+     "rok": 1944,
+     "nazwa": "Natarcie XXX Korpusu w operacji „Market Garden”"
+    },
+    {
+     "id": "ruch-mg-arnhem-1944",
+     "rok": 1944,
+     "nazwa": "Desant brytyjskiej 1. Dywizji Powietrznodesantowej pod Arnhem"
+    },
+    {
+     "id": "ruch-mg-polska-brygada-1944",
+     "rok": 1944,
+     "nazwa": "Desant 1. Samodzielnej Brygady Spadochronowej pod Driel"
+    },
+    {
+     "id": "ruch-mg-101-1944",
+     "rok": 1944,
+     "nazwa": "Desant 101. Dywizji Powietrznodesantowej w Holandii"
+    },
+    {
+     "id": "ruch-mg-82-1944",
+     "rok": 1944,
+     "nazwa": "Desant 82. Dywizji Powietrznodesantowej pod Nijmegen"
+    },
+    {
+     "id": "ruch-walcheren-1944",
+     "rok": 1944,
+     "nazwa": "Desant na Walcheren (operacja „Infatuate”)"
+    },
+    {
+     "id": "ruch-peiper-1944",
+     "rok": 1944,
+     "nazwa": "Działania grupy bojowej Peipera w Ardenach"
+    },
+    {
+     "id": "ruch-5-armia-pancerna-1944",
+     "rok": 1944,
+     "nazwa": "Ofensywa niemieckiej 5. Armii Pancernej w Ardenach"
+    },
+    {
+     "id": "ruch-patton-bastogne-1944",
+     "rok": 1944,
+     "nazwa": "Odsiecz 3. Armii USA dla Bastogne"
+    },
+    {
+     "id": "ruch-celles-1944",
+     "rok": 1944,
+     "nazwa": "Kontratak aliancki pod Celles"
+    },
+    {
+     "id": "ruch-nordwind-1944",
+     "rok": 1944,
+     "nazwa": "Operacja „Nordwind”"
+    },
+    {
+     "id": "ruch-strasburg-1944",
+     "rok": 1944,
+     "nazwa": "Natarcie 2. Dywizji Pancernej na Strasburg"
+    },
+    {
+     "id": "ruch-belfort-miluza-1944",
+     "rok": 1944,
+     "nazwa": "Ofensywa 1. Armii francuskiej na Belfort i Miluzę"
+    },
+    {
+     "id": "bitwa-o-ardeny-1945",
+     "rok": 1945,
+     "nazwa": "Bitwa o Ardeny"
+    },
+    {
+     "id": "operacja-nordwind-1945",
+     "rok": 1945,
+     "nazwa": "Operacja „Nordwind”"
+    },
+    {
+     "id": "operacja-bodenplatte-1945",
+     "rok": 1945,
+     "nazwa": "Operacja „Bodenplatte”"
+    },
+    {
+     "id": "operacje-veritable-i-grenade-bitwa-o-nadrenie-1945",
+     "rok": 1945,
+     "nazwa": "Operacje Veritable i Grenade"
+    },
+    {
+     "id": "operacja-clarion-naloty-na-niemiecka-siec-transportowa-1945",
+     "rok": 1945,
+     "nazwa": "Operacja „Clarion”"
+    },
+    {
+     "id": "zdobycie-mostu-w-remagen-1945",
+     "rok": 1945,
+     "nazwa": "Zdobycie mostu Ludendorffa pod Remagen"
+    },
+    {
+     "id": "operacja-undertone-i-forsowanie-renu-pod-oppenheim-1945",
+     "rok": 1945,
+     "nazwa": "Operacja „Undertone” i przeprawa przez Ren pod Oppenheim"
+    },
+    {
+     "id": "operacje-plunder-i-varsity-przekroczenie-dolnego-renu-1945",
+     "rok": 1945,
+     "nazwa": "Operacje „Plunder” i „Varsity”"
+    },
+    {
+     "id": "okrazenie-zaglebia-ruhry-kociol-ruhry-1945",
+     "rok": 1945,
+     "nazwa": "Okrążenie i likwidacja kotła Ruhry"
+    },
+    {
+     "id": "wyzwolenie-wschodniej-i-polnocnej-holandii-1945",
+     "rok": 1945,
+     "nazwa": "Wyzwolenie wschodniej i północnej Holandii"
+    },
+    {
+     "id": "wyzwolenie-wschodniej-i-polnocnej-holandii-arnhem-1945",
+     "rok": 1945,
+     "nazwa": "Wyzwolenie Arnhem (operacja Anger)"
+    },
+    {
+     "id": "wyzwolenie-obozu-buchenwald-1945",
+     "rok": 1945,
+     "nazwa": "Wyzwolenie KL Buchenwald"
+    },
+    {
+     "id": "zbrodnia-w-gardelegen-1945",
+     "rok": 1945,
+     "nazwa": "Zbrodnia na więźniach w Gardelegen"
+    },
+    {
+     "id": "wyzwolenie-obozu-bergen-belsen-1945",
+     "rok": 1945,
+     "nazwa": "Wyzwolenie KL Bergen-Belsen"
+    },
+    {
+     "id": "spotkanie-nad-laba-dzien-laby-1945",
+     "rok": 1945,
+     "nazwa": "Spotkanie wojsk amerykańskich i sowieckich nad Łabą"
+    },
+    {
+     "id": "wyzwolenie-obozu-dachau-1945",
+     "rok": 1945,
+     "nazwa": "Wyzwolenie KL Dachau"
+    },
+    {
+     "id": "rzad-flensburski-karla-donitza-1945",
+     "rok": 1945,
+     "nazwa": "Rząd flensburski Karla Dönitza"
+    },
+    {
+     "id": "kapitulacja-wojsk-niemieckich-w-polnocno-zachodnich-niemczech-holandii-i-danii-1945",
+     "rok": 1945,
+     "nazwa": "Kapitulacja wojsk niemieckich w północno-zachodnich Niemczech, Holandii i Danii"
+    },
+    {
+     "id": "kapitulacja-wilhelmshaven-przed-1-dywizja-pancerna-1945",
+     "rok": 1945,
+     "nazwa": "Kapitulacja bazy Kriegsmarine w Wilhelmshaven"
+    },
+    {
+     "id": "wyzwolenie-obozu-mauthausen-gusen-1945",
+     "rok": 1945,
+     "nazwa": "Wyzwolenie kompleksu KL Mauthausen-Gusen"
+    },
+    {
+     "id": "bezwarunkowa-kapitulacja-niemiec-1945",
+     "rok": 1945,
+     "nazwa": "Bezwarunkowa kapitulacja Niemiec w Reims"
+    },
+    {
+     "id": "bezwarunkowa-kapitulacja-niemiec-berlin-karlshorst-1945",
+     "rok": 1945,
+     "nazwa": "Podpisanie aktu kapitulacji w Berlinie-Karlshorst"
+    },
+    {
+     "id": "ruch-likwidacja-worka-w-ardenach-3-armia-od-poludnia-1945",
+     "rok": 1945,
+     "nazwa": "Natarcie amerykańskiej 3. Armii od Bastogne ku Houffalize"
+    },
+    {
+     "id": "ruch-likwidacja-worka-w-ardenach-1-armia-od-polnocy-1945",
+     "rok": 1945,
+     "nazwa": "Natarcie amerykańskiej 1. Armii od północy w Ardenach"
+    },
+    {
+     "id": "ruch-operacja-sonnenwende-w-alzacji-natarcie-z-kotla-colmar-1945",
+     "rok": 1945,
+     "nazwa": "Niemieckie natarcie z kotła Colmar w kierunku Strasburga"
+    },
+    {
+     "id": "ruch-likwidacja-kotla-colmar-francuska-1-armia-od-poludnia-1945",
+     "rok": 1945,
+     "nazwa": "Natarcie francuskiego I Korpusu na południowe skrzydło kotła Colmar"
+    },
+    {
+     "id": "ruch-likwidacja-kotla-colmar-natarcie-od-polnocy-1945",
+     "rok": 1945,
+     "nazwa": "Północne natarcie na kocioł Colmar"
+    },
+    {
+     "id": "ruch-operacja-veritable-przez-las-reichswald-1945",
+     "rok": 1945,
+     "nazwa": "Operacja Veritable: natarcie przez Reichswald"
+    },
+    {
+     "id": "ruch-operacja-grenade-9-armia-przez-rur-1945",
+     "rok": 1945,
+     "nazwa": "Operacja Grenade: natarcie 9. Armii USA przez Rur"
+    },
+    {
+     "id": "ruch-operacja-lumberjack-1-armia-na-kolonie-1945",
+     "rok": 1945,
+     "nazwa": "Operacja Lumberjack: natarcie 1. Armii USA na Kolonię"
+    },
+    {
+     "id": "ruch-rajd-9-dywizji-pancernej-do-remagen-1945",
+     "rok": 1945,
+     "nazwa": "Zdobycie mostu Ludendorffa w Remagen przez 9. Dywizję Pancerną"
+    },
+    {
+     "id": "ruch-3-armia-przez-eifel-do-renu-1945",
+     "rok": 1945,
+     "nazwa": "Natarcie 3. Armii USA przez Eifel ku Renowi"
+    },
+    {
+     "id": "ruch-operacja-undertone-7-armia-przez-saare-i-palatynat-1945",
+     "rok": 1945,
+     "nazwa": "Operacja Undertone: natarcie 7. Armii USA przez Saarę i Palatynat"
+    },
+    {
+     "id": "ruch-3-armia-przez-hunsruck-do-oppenheim-1945",
+     "rok": 1945,
+     "nazwa": "Natarcie 3. Armii USA przez Hunsrück ku Oppenheim"
+    },
+    {
+     "id": "ruch-operacja-varsity-desant-17-dywizji-powietrznodesantowej-1945",
+     "rok": 1945,
+     "nazwa": "Operacja Varsity: desant amerykańskiej 17. Dywizji Powietrznodesantowej"
+    },
+    {
+     "id": "ruch-brytyjska-2-armia-przez-ren-na-breme-1945",
+     "rok": 1945,
+     "nazwa": "Natarcie brytyjskiej 2. Armii od Renu do Bremy"
+    },
+    {
+     "id": "ruch-brytyjski-viii-korpus-nad-labe-i-do-lubeki-1945",
+     "rok": 1945,
+     "nazwa": "Natarcie brytyjskiego VIII Korpusu od Łaby do Lubeki"
+    },
+    {
+     "id": "ruch-okrazenie-zaglebia-ruhry-9-armia-od-polnocy-1945",
+     "rok": 1945,
+     "nazwa": "Północne ramię okrążenia Zagłębia Ruhry"
+    },
+    {
+     "id": "ruch-okrazenie-zaglebia-ruhry-1-armia-z-remagen-1945",
+     "rok": 1945,
+     "nazwa": "Południowe ramię okrążenia Zagłębia Ruhry"
+    },
+    {
+     "id": "ruch-3-armia-przez-hesje-i-turyngie-do-czech-1945",
+     "rok": 1945,
+     "nazwa": "Natarcie 3. Armii USA przez Hesję i Turyngię do Czech"
+    },
+    {
+     "id": "ruch-1-armia-nad-labe-i-mulde-1945",
+     "rok": 1945,
+     "nazwa": "Natarcie 1. Armii USA ku Łabie i Muldzie"
+    },
+    {
+     "id": "ruch-9-armia-nad-labe-pod-magdeburgiem-1945",
+     "rok": 1945,
+     "nazwa": "Natarcie 9. Armii USA ku Łabie i Magdeburgowi"
+    },
+    {
+     "id": "ruch-7-armia-przez-bawarie-do-berchtesgaden-1945",
+     "rok": 1945,
+     "nazwa": "Natarcie 7. Armii USA przez Bawarię do Berchtesgaden"
+    },
+    {
+     "id": "ruch-7-armia-przez-innsbruck-na-przelecz-brennerska-1945",
+     "rok": 1945,
+     "nazwa": "Natarcie 103. Dywizji Piechoty USA przez Innsbruck ku Brennerowi"
+    },
+    {
+     "id": "ruch-francuska-1-armia-przez-badenie-i-wirtembergie-1945",
+     "rok": 1945,
+     "nazwa": "Natarcie francuskiej 1. Armii przez Badenię i Wirtembergię"
+    },
+    {
+     "id": "ruch-ii-korpus-kanadyjski-do-groningen-i-nad-morze-polnocne-1945",
+     "rok": 1945,
+     "nazwa": "Natarcie II Korpusu Kanadyjskiego w północno-wschodniej Holandii"
+    },
+    {
+     "id": "ruch-i-korpus-kanadyjski-arnhem-i-apeldoorn-1945",
+     "rok": 1945,
+     "nazwa": "Natarcie I Korpusu Kanadyjskiego na Arnhem i Apeldoorn"
+    },
+    {
+     "id": "ruch-1-dywizja-pancerna-z-holandii-do-wilhelmshaven-1945",
+     "rok": 1945,
+     "nazwa": "Natarcie 1. Dywizji Pancernej na Wilhelmshaven"
+    },
+    {
+     "id": "ruch-operacja-bodenplatte-uderzenie-na-lotniska-w-belgii-i-holandii-1945",
+     "rok": 1945,
+     "nazwa": "Operacja Bodenplatte"
+    },
+    {
+     "id": "deportacja-ewakuacja-buchenwaldu-1945",
+     "rok": 1945,
+     "nazwa": "Ewakuacja więźniów KL Buchenwald"
+    },
+    {
+     "id": "deportacja-marsz-smierci-z-dachau-ku-alpom-1945",
+     "rok": 1945,
+     "nazwa": "Marsz śmierci z KL Dachau w kierunku Alp"
+    },
+    {
+     "id": "deportacja-ewakuacja-obozu-neuengamme-na-statki-w-zatoce-lubeckiej-1945",
+     "rok": 1945,
+     "nazwa": "Ewakuacja więźniów Neuengamme na statki w Zatoce Lubeckiej"
+    },
+    {
+     "id": "zatopienie-cap-arcona-1945",
+     "rok": 1945,
+     "nazwa": "Katastrofa statków Cap Arcona i Thielbek"
+    },
+    {
+     "id": "wyzwolenie-obozu-w-oberlangen-1945",
+     "rok": 1945,
+     "nazwa": "Wyzwolenie kobiecego obozu jenieckiego Oberlangen"
+    },
+    {
+     "id": "bitwa-o-zamek-itter-1945",
+     "rok": 1945,
+     "nazwa": "Bitwa o zamek Itter"
+    },
+    {
+     "id": "misja-alsos-niemiecki-reaktor-w-haigerloch-1945",
+     "rok": 1945,
+     "nazwa": "Misja Alsos i przejęcie niemieckiego ośrodka badań jądrowych w Haigerloch"
+    },
+    {
+     "id": "ruch-xviii-korpus-powietrznodesantowy-na-st-vith-1945",
+     "rok": 1945,
+     "nazwa": "Natarcie XVIII Korpusu Powietrznodesantowego na St. Vith"
+    },
+    {
+     "id": "ruch-v-korpus-zdobycie-zapor-na-rurze-1945",
+     "rok": 1945,
+     "nazwa": "Natarcie V Korpusu na zapory na Rurze"
+    },
+    {
+     "id": "ruch-viii-korpus-natarcie-na-prum-1945",
+     "rok": 1945,
+     "nazwa": "Natarcie VIII Korpusu USA na Prüm"
+    },
+    {
+     "id": "ruch-xii-korpus-natarcie-na-bitburg-1945",
+     "rok": 1945,
+     "nazwa": "Natarcie XII Korpusu USA na Bitburg"
+    },
+    {
+     "id": "ruch-xx-korpus-przelamanie-orscholz-1945",
+     "rok": 1945,
+     "nazwa": "Przełamanie pozycji Orscholz przez XX Korpus"
+    },
+    {
+     "id": "ruch-operacja-flashpoint-9-armia-forsowanie-dolnego-renu-1945",
+     "rok": 1945,
+     "nazwa": "Operacja Flashpoint: forsowanie Renu przez 9. Armię USA"
+    },
+    {
+     "id": "ruch-operacja-varsity-desant-6-dywizji-powietrznodesantowej-1945",
+     "rok": 1945,
+     "nazwa": "Operacja Varsity: desant brytyjskiej 6. Dywizji Powietrznodesantowej"
+    },
+    {
+     "id": "ruch-rajd-task-force-baum-na-hammelburg-1945",
+     "rok": 1945,
+     "nazwa": "Rajd grupy Task Force Baum na Hammelburg"
+    },
+    {
+     "id": "ruch-7-armia-forsowanie-renu-pod-worms-1945",
+     "rok": 1945,
+     "nazwa": "Forsowanie Renu pod Worms przez XV Korpus"
+    },
+    {
+     "id": "ruch-likwidacja-kotla-w-harzu-1945",
+     "rok": 1945,
+     "nazwa": "Likwidacja niemieckiego zgrupowania w Harzu"
+    },
+    {
+     "id": "ruch-xv-korpus-natarcie-na-norymberge-1945",
+     "rok": 1945,
+     "nazwa": "Natarcie XV Korpusu na Norymbergę"
+    },
+    {
+     "id": "ruch-xx-korpus-i-xii-korpus-wzdluz-dunaju-na-linz-1945",
+     "rok": 1945,
+     "nazwa": "Natarcie 3. Armii USA wzdłuż Dunaju ku Linz i Enns"
+    },
+    {
+     "id": "ruch-6-dywizja-powietrznodesantowa-na-wismar-1945",
+     "rok": 1945,
+     "nazwa": "Natarcie brytyjskiej 6. Dywizji Powietrznodesantowej na Wismar"
+    },
+    {
+     "id": "ruch-7-dywizja-pancerna-na-hamburg-1945",
+     "rok": 1945,
+     "nazwa": "Natarcie brytyjskiej 7. Dywizji Pancernej na Hamburg"
+    },
+    {
+     "id": "ruch-v-korpus-16-dywizja-pancerna-na-pilzno-1945",
+     "rok": 1945,
+     "nazwa": "Natarcie V Korpusu USA na Pilzno"
+    }
+   ]
+  },
+  {
+   "id": "kampania-balkanska",
+   "nazwa": "Kampania bałkańska",
+   "opis": "Włoskie zajęcie Albanii jako wprowadzenie, wojna włosko-grecka, kampania państw Osi w Jugosławii i Grecji oraz bitwa o Kretę. Zestaw obejmuje też początek oporu i represje okupacyjne w 1941 r.",
+   "obiekty": [
+    {
+     "id": "albania-ruch",
+     "rok": 1939,
+     "nazwa": "Włoska inwazja na Albanię"
+    },
+    {
+     "id": "ochi",
+     "rok": 1940,
+     "nazwa": "Odrzucenie włoskiego ultimatum przez Grecję"
+    },
+    {
+     "id": "kalpaki",
+     "rok": 1940,
+     "nazwa": "Bitwa na linii Elaia–Kalamas"
+    },
+    {
+     "id": "pindos",
+     "rok": 1940,
+     "nazwa": "Bitwa w górach Pindos"
+    },
+    {
+     "id": "gjirokastra",
+     "rok": 1940,
+     "nazwa": "Ofensywa grecka w południowej Albanii"
+    },
+    {
+     "id": "suda",
+     "rok": 1940,
+     "nazwa": "Utworzenie brytyjskiej bazy na Krecie"
+    },
+    {
+     "id": "wl-epir",
+     "rok": 1940,
+     "nazwa": "Włoskie natarcie w Epirze na Janinę"
+    },
+    {
+     "id": "wl-julia",
+     "rok": 1940,
+     "nazwa": "Natarcie 3. Dywizji Alpejskiej Julia w górach Pindos"
+    },
+    {
+     "id": "gr-korcza",
+     "rok": 1940,
+     "nazwa": "Grecka ofensywa w kierunku Korczy i Pogradeca"
+    },
+    {
+     "id": "gr-epir",
+     "rok": 1940,
+     "nazwa": "Grecka kontrofensywa z Epiru ku Gjirokastrze i Tepelenie"
+    },
+    {
+     "id": "gr-wybrzeze",
+     "rok": 1940,
+     "nazwa": "Grecka ofensywa wzdłuż południowego wybrzeża Albanii"
+    },
+    {
+     "id": "dyrektywa-marita",
+     "rok": 1940,
+     "nazwa": "Dyrektywa nr 20 w sprawie operacji „Marita”"
+    },
+    {
+     "id": "bulgaria-pakt-1941",
+     "rok": 1941,
+     "nazwa": "Przystąpienie Bułgarii do paktu trzech"
+    },
+    {
+     "id": "zamach-belgrad-1941",
+     "rok": 1941,
+     "nazwa": "Wojskowy zamach stanu w Jugosławii"
+    },
+    {
+     "id": "atak-jugoslawia-1941",
+     "rok": 1941,
+     "nazwa": "Inwazja państw Osi na Jugosławię (operacja „25”)"
+    },
+    {
+     "id": "atak-grecja-1941",
+     "rok": 1941,
+     "nazwa": "Niemiecka inwazja na Grecję (operacja „Marita”)"
+    },
+    {
+     "id": "kreta-1941",
+     "rok": 1941,
+     "nazwa": "Bitwa o Kretę (operacja „Merkur”)"
+    },
+    {
+     "id": "zagrzeb-ndh-1941",
+     "rok": 1941,
+     "nazwa": "Proklamowanie Niezależnego Państwa Chorwackiego"
+    },
+    {
+     "id": "linia-metaxasa-1941",
+     "rok": 1941,
+     "nazwa": "Bitwa o Linię Metaxasa"
+    },
+    {
+     "id": "termopile-1941",
+     "rok": 1941,
+     "nazwa": "Walki odwrotowe pod Termopilami i Brallos"
+    },
+    {
+     "id": "powstanie-czarnogora-1941",
+     "rok": 1941,
+     "nazwa": "Powstanie przeciw okupacji włoskiej w Czarnogórze"
+    },
+    {
+     "id": "republika-uzycka-1941",
+     "rok": 1941,
+     "nazwa": "Republika Użycka"
+    },
+    {
+     "id": "kragujevac-1941",
+     "rok": 1941,
+     "nazwa": "Zbrodnia Wehrmachtu w Kragujevacu"
+    },
+    {
+     "id": "jasenovac-1941",
+     "rok": 1941,
+     "nazwa": "Utworzenie kompleksu obozowego Jasenovac"
+    },
+    {
+     "id": "niemcy-bulgaria-1941",
+     "rok": 1941,
+     "nazwa": "Przerzut niemieckiej 12. Armii do Bułgarii"
+    },
+    {
+     "id": "armia2-jugoslawia-1941",
+     "rok": 1941,
+     "nazwa": "Natarcie niemieckiej 2. Armii na Jugosławię"
+    },
+    {
+     "id": "kleist-belgrad-1941",
+     "rok": 1941,
+     "nazwa": "Natarcie 1. Grupy Pancernej na Belgrad"
+    },
+    {
+     "id": "banat-belgrad-1941",
+     "rok": 1941,
+     "nazwa": "Natarcie XLI Korpusu Zmotoryzowanego na Belgrad"
+    },
+    {
+     "id": "armia12-grecja-1941",
+     "rok": 1941,
+     "nazwa": "Natarcie niemieckiej 12. Armii na Grecję"
+    },
+    {
+     "id": "saloniki-1941",
+     "rok": 1941,
+     "nazwa": "Obejście Linii Metaxasa przez 2. Dywizję Pancerną"
+    },
+    {
+     "id": "wegrzy-baczka-1941",
+     "rok": 1941,
+     "nazwa": "Natarcie węgierskiej 3. Armii na Baczkę"
+    },
+    {
+     "id": "wlosi-dalmacja-1941",
+     "rok": 1941,
+     "nazwa": "Natarcie włoskiej 2. Armii w Słowenii i Dalmacji"
+    },
+    {
+     "id": "wlosi-kotor-1941",
+     "rok": 1941,
+     "nazwa": "Natarcie włoskie z Albanii na Czarnogórę i Kotor"
+    },
+    {
+     "id": "ewakuacja-grecja-1941",
+     "rok": 1941,
+     "nazwa": "Ewakuacja aliancka z Grecji (Demon)"
+    },
+    {
+     "id": "merkur-maleme-1941",
+     "rok": 1941,
+     "nazwa": "Desant niemiecki w rejonie Maleme i Chanii"
+    },
+    {
+     "id": "merkur-heraklion-1941",
+     "rok": 1941,
+     "nazwa": "Desant niemiecki pod Rethymno i Heraklionem"
+    },
+    {
+     "id": "sfakia-1941",
+     "rok": 1941,
+     "nazwa": "Odwrót i ewakuacja wojsk alianckich z Krety"
+    }
+   ]
+  },
+  {
+   "id": "operacja-bagration",
+   "nazwa": "Operacja Bagration",
+   "opis": "Ofensywa Armii Czerwonej przeciw Grupie Armii „Środek” latem 1944 r. od Witebska, Bobrujska i Mińska po działania pod Wilnem, Szawlami, Brześciem i Lublinem oraz walki na przedpolach Warszawy.",
+   "obiekty": [
+    {
+     "id": "operacja-bagration-witebsk-1944",
+     "rok": 1944,
+     "nazwa": "Operacja „Bagration”: kierunek witebski"
+    },
+    {
+     "id": "operacja-bagration-bobrujsk-1944",
+     "rok": 1944,
+     "nazwa": "Operacja „Bagration”: kierunek bobrujski"
+    },
+    {
+     "id": "operacja-bagration-minsk-1944",
+     "rok": 1944,
+     "nazwa": "Operacja „Bagration”: kierunek miński"
+    },
+    {
+     "id": "ofensywa-szawelska-szawle-1944",
+     "rok": 1944,
+     "nazwa": "Operacja szawelska: Szawle"
+    },
+    {
+     "id": "ofensywa-szawelska-tukums-1944",
+     "rok": 1944,
+     "nazwa": "Operacja szawelska: Tukums"
+    },
+    {
+     "id": "operacja-ostra-brama-1944",
+     "rok": 1944,
+     "nazwa": "Operacja „Ostra Brama”"
+    },
+    {
+     "id": "operacja-lubelsko-brzeska-lublin-1944",
+     "rok": 1944,
+     "nazwa": "Operacja lubelsko-brzeska: Lublin"
+    },
+    {
+     "id": "operacja-lubelsko-brzeska-brzesc-1944",
+     "rok": 1944,
+     "nazwa": "Operacja lubelsko-brzeska: Brześć"
+    },
+    {
+     "id": "utworzenie-pkwn-1944",
+     "rok": 1944,
+     "nazwa": "Utworzenie PKWN"
+    },
+    {
+     "id": "wyzwolenie-majdanka-1944",
+     "rok": 1944,
+     "nazwa": "Wyzwolenie KL Lublin (Majdanka)"
+    },
+    {
+     "id": "bitwa-pancerna-pod-wolominem-1944",
+     "rok": 1944,
+     "nazwa": "Bitwa pancerna pod Radzyminem i Wołominem"
+    },
+    {
+     "id": "bitwa-pod-studziankami-1944",
+     "rok": 1944,
+     "nazwa": "Bitwa pod Studziankami"
+    },
+    {
+     "id": "ruch-doppelkopf-1944",
+     "rok": 1944,
+     "nazwa": "Niemiecka kontrofensywa „Doppelkopf”"
+    },
+    {
+     "id": "ruch-bagration-1fn-1944",
+     "rok": 1944,
+     "nazwa": "Natarcie 1. Frontu Nadbałtyckiego na Witebsk i Połock"
+    },
+    {
+     "id": "ruch-bagration-3fb-1944",
+     "rok": 1944,
+     "nazwa": "Natarcie 3. Frontu Białoruskiego na Witebsk, Orszę i Mińsk"
+    },
+    {
+     "id": "ruch-bagration-2fb-1944",
+     "rok": 1944,
+     "nazwa": "Natarcie 2. Frontu Białoruskiego na Mohylew i Mińsk"
+    },
+    {
+     "id": "ruch-bagration-1fb-1944",
+     "rok": 1944,
+     "nazwa": "Natarcie prawego skrzydła 1. Frontu Białoruskiego na Bobrujsk i Mińsk"
+    },
+    {
+     "id": "ruch-odwrot-4-armii-1944",
+     "rok": 1944,
+     "nazwa": "Odwrót i okrążenie niemieckiej 4. Armii pod Mińskiem"
+    },
+    {
+     "id": "ruch-wilno-kowno-1944",
+     "rok": 1944,
+     "nazwa": "Ofensywy 3. Frontu Białoruskiego na Wilno i Kowno"
+    },
+    {
+     "id": "ruch-wolkowysk-bialystok-1944",
+     "rok": 1944,
+     "nazwa": "Ofensywa białostocka 2. Frontu Białoruskiego"
+    },
+    {
+     "id": "ruch-brzesc-siedlce-1944",
+     "rok": 1944,
+     "nazwa": "Natarcie prawego skrzydła 1. Frontu Białoruskiego na Brześć i Siedlce"
+    },
+    {
+     "id": "ruch-lublin-magnuszew-1944",
+     "rok": 1944,
+     "nazwa": "Natarcie lewego skrzydła 1. Frontu Białoruskiego na Lublin i Wisłę"
+    },
+    {
+     "id": "ruch-2-armia-pancerna-wolomin-1944",
+     "rok": 1944,
+     "nazwa": "Natarcie 2. Armii Pancernej na przedpole Warszawy"
+    },
+    {
+     "id": "ruch-radzymin-kontratak-1944",
+     "rok": 1944,
+     "nazwa": "Niemieckie kontrnatarcie pod Radzyminem i Wołominem"
+    },
+    {
+     "id": "deportacja-ak-wilno-kaluga-1944",
+     "rok": 1944,
+     "nazwa": "Internowanie i deportacja żołnierzy AK z Wileńszczyzny do Kaługi"
+    },
+    {
+     "id": "parada-pokonanych-1944",
+     "rok": 1944,
+     "nazwa": "Przemarsz niemieckich jeńców przez Moskwę"
+    }
+   ]
+  },
+  {
+   "id": "operacja-fall-blau",
+   "nazwa": "Operacja Fall Blau",
+   "opis": "Przygotowania do niemieckiej ofensywy letniej w 1942 r. i jej przebieg od Woroneża przez Don i Rostów ku Kaukazowi oraz Stalingradowi. Początek radzieckiej operacji „Uran” zamyka zestaw.",
+   "obiekty": [
+    {
+     "id": "oblezenie-sewastopola-1942",
+     "rok": 1942,
+     "nazwa": "Oblężenie Sewastopola"
+    },
+    {
+     "id": "dyrektywa-41-1942",
+     "rok": 1942,
+     "nazwa": "Dyrektywa nr 41 – plan letniej ofensywy niemieckiej (Fall Blau)"
+    },
+    {
+     "id": "operacja-trappenjagd-1942",
+     "rok": 1942,
+     "nazwa": "Operacja „Trappenjagd” – rozbicie Frontu Krymskiego"
+    },
+    {
+     "id": "druga-bitwa-o-charkow-1942",
+     "rok": 1942,
+     "nazwa": "Druga bitwa o Charków"
+    },
+    {
+     "id": "operacja-storfang-1942",
+     "rok": 1942,
+     "nazwa": "Operacja „Störfang” – ostateczny szturm Sewastopola"
+    },
+    {
+     "id": "fall-blau-1942",
+     "rok": 1942,
+     "nazwa": "Początek niemieckiej ofensywy letniej na południu ZSRR (Fall Blau)"
+    },
+    {
+     "id": "bitwa-stalingradzka-1942",
+     "rok": 1942,
+     "nazwa": "Bitwa stalingradzka"
+    },
+    {
+     "id": "zdobycie-rostowa-1942",
+     "rok": 1942,
+     "nazwa": "Zdobycie Rostowa nad Donem i dyrektywa nr 45"
+    },
+    {
+     "id": "operacja-edelweiss-1942",
+     "rok": 1942,
+     "nazwa": "Początek bitwy o Kaukaz (operacja „Edelweiss”)"
+    },
+    {
+     "id": "rozkaz-227-1942",
+     "rok": 1942,
+     "nazwa": "Rozkaz nr 227 „Ani kroku wstecz”"
+    },
+    {
+     "id": "niemcy-nad-wolga-1942",
+     "rok": 1942,
+     "nazwa": "Niemcy docierają do Wołgi – nalot na Stalingrad"
+    },
+    {
+     "id": "szturm-centrum-stalingradu-1942",
+     "rok": 1942,
+     "nazwa": "Szturm centrum Stalingradu i przeprawa 13. Dywizji Gwardii"
+    },
+    {
+     "id": "dzielnice-fabryczne-stalingradu-1942",
+     "rok": 1942,
+     "nazwa": "Walki o dzielnice fabryczne Stalingradu"
+    },
+    {
+     "id": "operacja-uran-1942",
+     "rok": 1942,
+     "nazwa": "Operacja „Uran” – okrążenie wojsk niemieckich pod Stalingradem"
+    },
+    {
+     "id": "bitwa-o-woronez-1942",
+     "rok": 1942,
+     "nazwa": "Bitwa o Woroneż"
+    },
+    {
+     "id": "flaga-na-elbrusie-1942",
+     "rok": 1942,
+     "nazwa": "Niemieccy strzelcy górscy zatykają flagę na Elbrusie"
+    },
+    {
+     "id": "bitwa-o-noworosyjsk-1942",
+     "rok": 1942,
+     "nazwa": "Bitwa o Noworosyjsk"
+    },
+    {
+     "id": "bitwa-pod-ordzonikidze-1942",
+     "rok": 1942,
+     "nazwa": "Bitwa pod Ordżonikidze – najdalszy punkt natarcia na Kaukazie"
+    },
+    {
+     "id": "ruch-charkow-z-wystepu-1942",
+     "rok": 1942,
+     "nazwa": "Południowe natarcie radzieckie na Charków"
+    },
+    {
+     "id": "ruch-charkow-z-wolczanska-1942",
+     "rok": 1942,
+     "nazwa": "Północne natarcie radzieckie na Charków"
+    },
+    {
+     "id": "ruch-fridericus-1942",
+     "rok": 1942,
+     "nazwa": "Operacja „Fridericus”"
+    },
+    {
+     "id": "ruch-trappenjagd-1942",
+     "rok": 1942,
+     "nazwa": "Operacja „Trappenjagd” na Półwyspie Kerczeńskim"
+    },
+    {
+     "id": "ruch-blau-woronez-1942",
+     "rok": 1942,
+     "nazwa": "Natarcie operacji „Blau” na Woroneż"
+    },
+    {
+     "id": "ruch-blau-stalingrad-1942",
+     "rok": 1942,
+     "nazwa": "Natarcie niemieckiej 6. Armii ku Stalingradowi"
+    },
+    {
+     "id": "ruch-blau-rostow-1942",
+     "rok": 1942,
+     "nazwa": "Natarcie Grupy Armii „A” na Rostów"
+    },
+    {
+     "id": "ruch-edelweiss-terek-1942",
+     "rok": 1942,
+     "nazwa": "Natarcie 1. Armii Pancernej ku Terekowi"
+    },
+    {
+     "id": "ruch-nalczyk-ordzonikidze-1942",
+     "rok": 1942,
+     "nazwa": "Natarcie Osi na Nalczyk i Ordżonikidze"
+    },
+    {
+     "id": "ruch-edelweiss-kuban-1942",
+     "rok": 1942,
+     "nazwa": "Natarcie 17. Armii przez Kubań na Noworosyjsk"
+    },
+    {
+     "id": "ruch-natarcie-na-tuapse-1942",
+     "rok": 1942,
+     "nazwa": "Natarcie 17. Armii na Tuapse"
+    },
+    {
+     "id": "ruch-wegrzy-nad-donem-1942",
+     "rok": 1942,
+     "nazwa": "Przemieszczenie węgierskiej 2. Armii nad Don"
+    },
+    {
+     "id": "ruch-wlosi-nad-donem-1942",
+     "rok": 1942,
+     "nazwa": "Przerzut włoskiej 8. Armii nad Don"
+    },
+    {
+     "id": "ruch-rumuni-nad-donem-1942",
+     "rok": 1942,
+     "nazwa": "Przerzut rumuńskiej 3. Armii nad Don"
+    },
+    {
+     "id": "ruch-uran-polnoc-1942",
+     "rok": 1942,
+     "nazwa": "Północne uderzenie operacji „Uran”"
+    },
+    {
+     "id": "ruch-uran-poludnie-1942",
+     "rok": 1942,
+     "nazwa": "Południowe uderzenie operacji „Uran”"
     }
    ]
   }
@@ -9941,48 +11797,24 @@
  "legenda": {
   "_opis": "Opisy kolorów znaczników w legendzie mapy (⚙ Ustawienia → Legenda). Kolory jak w narzedzia/zasady.json → kolorZnacznika; nowy kolor dopisz w obu miejscach.",
   "znaczniki": {
-   "#ff5252": "działania wojenne: bitwy, operacje, walki na frontach",
-   "#ffd740": "polityka i dyplomacja: układy, konferencje, wypowiedzenia wojny",
+   "#ff5252": "działania zbrojne: bitwy, operacje i walki na frontach",
+   "#ffd740": "polityka i dyplomacja: układy, porozumienia i wypowiedzenia wojny",
    "#b0bec5": "zbrodnie, represje i okupacja",
-   "#367ef2": "represje, zbrodnie, zabójstwa i działania służb specjalnych (np. NKWD)",
-   "#69f0ae": "ruch oporu, polskie podziemie i Polskie Siły Zbrojne",
-   "#40c4ff": "wojna na morzu",
+   "#367ef2": "represje, prowokacje, zbrodnie i działania służb specjalnych (np. NKWD)",
+   "#69f0ae": "ruch oporu, podziemie i Polskie Siły Zbrojne",
+   "#40c4ff": "wydarzenia na morzu",
    "#42bcf0": "wydarzenia na morzu",
-   "#ffab40": "katastrofy",
+   "#ffab40": "katastrofy i klęski",
    "#ea80fc": "nauka i technika",
-   "#80cbc4": "kultura"
+   "#80cbc4": "kultura i sport",
+   "#d4e157": "gospodarka i surowce"
   }
  },
  "pliki": [
   {
    "od": 1939,
    "do": 1939,
-   "kwartal": 0,
    "plik": "obiekty/1939.json"
-  },
-  {
-   "od": 1939,
-   "do": 1939,
-   "kwartal": 1,
-   "plik": "obiekty/1939-I.json"
-  },
-  {
-   "od": 1939,
-   "do": 1939,
-   "kwartal": 2,
-   "plik": "obiekty/1939-II.json"
-  },
-  {
-   "od": 1939,
-   "do": 1939,
-   "kwartal": 3,
-   "plik": "obiekty/1939-III.json"
-  },
-  {
-   "od": 1939,
-   "do": 1939,
-   "kwartal": 4,
-   "plik": "obiekty/1939-IV.json"
   },
   {
    "od": 1940,
@@ -10013,6 +11845,11 @@
    "od": 1945,
    "do": 1945,
    "plik": "obiekty/1945.json"
+  },
+  {
+   "od": 1946,
+   "do": 1946,
+   "plik": "obiekty/1946.json"
   }
  ]
 }

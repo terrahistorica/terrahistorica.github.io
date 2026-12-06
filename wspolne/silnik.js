@@ -2661,6 +2661,7 @@
           <div id="po-lista"></div>
           <div class="po-legenda">
             <span><i class="lg lg-pasy"></i>kolonia, protektorat, mandat</span>
+            <span><i class="lg lg-utracone"></i>zdobyte i utracone w ciągu roku (fioletowe pasy)</span>
             <span><i class="lg lg-pelny"></i>aneksja części terytorium</span>
             <span><i class="lg lg-panstwo"></i>aneksja całego państwa (mała flaga państwa zaanektowanego)</span>
             <span><i class="lg lg-okupacja"></i>okupacja (mała flaga państwa okupowanego)</span>
@@ -4276,7 +4277,9 @@
         const ksztalty = gotoweKsztalty.filter(wZakresie);
         const obszary = ksztalty.filter(s => s.typ === 'teren');
         const rodzajZajecia = s => s.zajecie?.rodzaj ?? z(s).rodzaj ?? null;
-        const wolne = obszary.filter(s => !rodzajZajecia(s));
+        // Obszar zdobyty w ciągu roku, ale utracony przed jego końcem ("utracone": true): fioletowe pasy, osobna sekcja legendy
+        const utracone = s => z(s).utracone === true;
+        const wolne = obszary.filter(s => !rodzajZajecia(s) && !utracone(s));
         const wzorObszaru = s => s.styl?.wzor ?? 'jednolity';
         const zalezne = lista => grupujKolory(lista, s => s.styl?.kolor, s => z(s).zaleznyOd || s.nazwa);
         const znaczniki = gotoweZnaczniki.filter(wZakresie);
@@ -4301,6 +4304,8 @@
           const ile = obszary.filter(s => rodzajZajecia(s) === klucz).length;
           return wierszLegendy(PROBKI.pelny(r.kolor, r.kontur), esc(OPISY_ZAJEC[klucz] ?? r.opis), ile, { klasa: ile ? '' : 'lg-brak' });
         });
+        const zdobyteUtracone = grupujKolory(obszary.filter(utracone), s => s.styl?.kolor, s => s.nazwa)
+          .map(g => wierszLegendy(PROBKI.pasy(g.kolor), listaNazw(g.nazwy), g.ile, { tytul: g.nazwy.join(', ') }));
         const kolonie = zalezne(wolne.filter(s => wzorObszaru(s) === 'pasy'))
           .map(g => wierszLegendy(PROBKI.pasy(g.kolor), listaNazw(g.nazwy), g.ile, { tytul: g.nazwy.join(', ') }));
         const marionetki = zalezne(wolne.filter(s => wzorObszaru(s) === 'kropki'))
@@ -4333,6 +4338,7 @@
           ${sekcjaLegendy('⚔ Ruchy wojsk', 'Kolor strzałki to strona, która wykonuje ruch – taki sam we wszystkich latach.', ruchy)}
           ${sekcjaLegendy('⛓ Deportacje', 'Łańcuch kropek z otwartym grotem; kolor to sprawca.', deportacje)}
           ${sekcjaLegendy('🏴 Terytoria przejęte', 'Styl zależy od rodzaju zajęcia, nie od państwa – na mapie obszar staje się częścią państwa zajmującego.', zajecia)}
+          ${sekcjaLegendy('🟣 Zdobyte i utracone w ciągu roku', 'Fioletowe ukośne pasy: teren zajęty w tym roku, ale utracony przed jego końcem (granice na mapie pokazują stan z końca roku).', zdobyteUtracone)}
           ${sekcjaLegendy('🗺 Kolonie, protektoraty, mandaty', 'Ukośne pasy w kolorze państwa, od którego terytorium zależy.', kolonie)}
           ${sekcjaLegendy('🗺 Państwa marionetkowe i satelickie', 'Kropki w kolorze państwa, od którego zależą.', marionetki)}
           ${sekcjaLegendy('🗺 Inne obszary', '', inne)}

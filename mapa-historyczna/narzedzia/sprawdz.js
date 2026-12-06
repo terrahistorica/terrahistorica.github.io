@@ -136,8 +136,14 @@ for (const o of obiekty) {
   } else if (o.typ === 'obszar') {
     sprawdzObszar(o);
     if (!hex(o.kolor)) B(o, 'zły kolor');
+    if (o.utracone != null) {
+      if (o.utracone !== true) B(o, 'pole "utracone" przyjmuje tylko wartość true (obszar zdobyty w ciągu roku i utracony przed jego końcem)');
+      else if (o.wzor !== 'pasy') U(o, 'obszar "utracone" ma mieć wzór "pasy" (kreskowanie ukośne) i kolor fioletowy');
+      if (o.rodzaj != null) B(o, 'obszar "utracone" nie może mieć pola "rodzaj" – nie zmienia granic na mapie');
+    }
     if (o.data && /31 grudnia (\d{4})/.test(o.data) && !o.data.includes(rok)) U(o, `data "${o.data}" – inny rok niż ${rok}`);
   } else B(o, `nieznany typ "${o.typ}"`);
+  if (o.typ !== 'obszar' && o.utracone != null) U(o, 'pole "utracone" działa tylko w obszarach');
   if (o.typ !== 'znacznik' && (o.symbol != null || o.rozmiar != null)) U(o, 'pola "symbol" i "rozmiar" działają tylko w znacznikach');
   if (o.typ !== 'ruch' && [...POLA_RUCHU_TEKST, 'szczegoly'].some(p => o[p] != null)) U(o, `pola ${[...POLA_RUCHU_TEKST, 'szczegoly'].map(p => `"${p}"`).join(', ')} działają tylko w ruchach wojsk`);
   if (o.rodzajRuchu != null) {

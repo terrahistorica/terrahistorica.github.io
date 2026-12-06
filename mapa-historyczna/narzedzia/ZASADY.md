@@ -53,7 +53,8 @@ Opis: (dowolnie długi, trafia na mapę 1:1)
 - **Własne ruchy, deportacje i znaczniki** (bez `zrodloInformacji`): opis maks. **3 zdania** (limit w `zasady.json`; sprawdza `sprawdz.js`).
 - **Obszary**: każdy ma opis maks. 3 zdania. Po `kopiuj-obszary.js` przejrzeć opisy, które nadal wspominają stary rok (skrypt pokazuje ich liczbę; `--pokaz-przestarzale` wypisuje je).
 - Nie zostawiać pustych kategorii (`sprawdz.js` ostrzega).
-- **Rok podzielony na kwartały (1939)**: wzorcem jest `dane/obiekty/1939.json`; po edycji obiektów uruchom `node mapa-historyczna/narzedzia/synchronizuj-kwartaly.js 1939` (najpierw z `--sucho`), który przepisze zmiany do plików `1939-I … IV.json`. Nowe obiekty: `--nowe`, usunięte: `--usun`.
+- **Terytoria zdobyte i utracone w ciągu roku**: obiekt `typ: obszar` z `"utracone": true`, `"wzor": "pasy"`, kolor fioletowy `#8e24aa`, bez pola `rodzaj` (nie zmienia granic z końca roku), kategoria `zdobyte-utracone-<rok>`. Legenda ma dla nich osobną sekcję. Zasięgi rysować schematycznie (`geo` z `przytnij`/`odejmij`) i tak to opisać. Przykłady: `utracone-*-1939` w `1939.json`.
+- **Rok podzielony na kwartały** (obecnie żaden – podział 1939 usunięto 2026-12-06): wzorcem jest plik całego roku (w indeksie `"kwartal": 0`); po edycji obiektów uruchom `node mapa-historyczna/narzedzia/synchronizuj-kwartaly.js 1939` (najpierw z `--sucho`), który przepisze zmiany do plików `1939-I … IV.json`. Nowe obiekty: `--nowe`, usunięte: `--usun`.
 
 ## Kolory
 
