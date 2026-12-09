@@ -3,7 +3,7 @@
 //   typ | strona | nazwa | data | kategoria | trasa | państwa;oddzielone;średnikiem | opis | [kolor #rrggbb]
 //   • typ    – ruch (strzałka), dep (deportacja, linia kropkowana) albo zn (własny znacznik)
 //   • strona – ruch/dep: klucz z zasady.json → koloryStron (kolor strony jest stały we wszystkich latach);
-//              zn: symbol koloru (wojsko|dyplomacja|zbrodnie|opor|morze|katastrofy|nauka), #rrggbb albo puste (= kolor kategorii)
+//              zn: klucz z zasady.json → kolorZnacznika, #rrggbb z legendy albo puste (= kolor kategorii)
 //   • kategoria – bez roku (front-wschodni => front-wschodni-1945) albo kategoria wspólna (psz, imp-gb…)
 //   • trasa  – punkty rozdzielone ">": miejsce ze słownika, Nazwa@szer,dł albo szer,dł  (np. Warszawa > Poznań > 52.4,14.5);
 //              dla zn – jedno miejsce

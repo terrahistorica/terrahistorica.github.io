@@ -876,6 +876,2910 @@
    "nazwa": "Strefy wpływów mocarstw 1946",
    "opis": "Kraje formalnie niepodległe, ale pozostające w orbicie wpływów ZSRR, Wielkiej Brytanii i Stanów Zjednoczonych, oraz obszary kontrolowane przez komunistów chińskich pod koniec 1946 roku.",
    "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "chiny-1947",
+   "nazwa": "Chiny w 1947 r.",
+   "opis": "Zdobycie Yan’anu przez nacjonalistów, ofensywy Lin Biao w Mandżurii, przejście armii Liu Bochenga przez Żółtą Rzekę i marsz w góry Dabie, bitwy w Shandongu oraz zdobycie Shijiazhuangu w 1947 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "azja-1947",
+   "nazwa": "Indochiny i Indonezja w 1947 r.",
+   "opis": "Walki o Hanoi i Huế, francuska operacja Léa przeciw Việt Bắc oraz holenderska „akcja policyjna” na Jawie, Sumatrze i Madurze w 1947 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "kaszmir-1947",
+   "nazwa": "Wojna o Kaszmir i państwa książęce 1947",
+   "opis": "Najazd plemion pasztuńskich na Kaszmir, indyjski most powietrzny do Śrinagaru, walki pod Baramullą, Mirpurem i Jhangarem oraz zajęcie Junagadh po podziale Indii w 1947 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "europa-1947",
+   "nazwa": "Konflikty i wojska w Europie 1947",
+   "opis": "Wojna domowa w Grecji, Grupa Operacyjna „Wisła” przeciw UPA oraz wycofanie wojsk radzieckich z Bułgarii i alianckich z Włoch w 1947 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "afryka-1947",
+   "nazwa": "Afryka w 1947 r.",
+   "opis": "Dawne kolonie włoskie pod brytyjską i francuską administracją wojskową, wycofanie wojsk brytyjskich z Kairu i Aleksandrii oraz tłumienie powstania na Madagaskarze w 1947 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "ameryka-1947",
+   "nazwa": "Ameryka Łacińska w 1947 r.",
+   "opis": "Wojna domowa w Paragwaju w 1947 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "okupacja-niemiec-1947",
+   "nazwa": "Okupacja Niemiec i Austrii 1947",
+   "opis": "Strefy okupacyjne czterech mocarstw w Niemczech i Austrii, połączone w Bizonię strefy amerykańska i brytyjska, Saara oddzielona od strefy francuskiej oraz sektory Berlina i Wiednia pod koniec 1947 roku.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-1947",
+   "nazwa": "Zarządy wojskowe w Europie 1947",
+   "opis": "Wolne Terytorium Triestu ze strefami A i B oraz turecki Hatay pod koniec 1947 roku.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-azji-1947",
+   "nazwa": "Okupacja Japonii i Azji Wschodniej 1947",
+   "opis": "Okupacja Japonii i Riukiu, podział Korei, Sachalin Południowy w ZSRR oraz obszary Demokratycznej Republiki Wietnamu i Republiki Indonezji pod koniec 1947 roku.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "podzial-indii-1947",
+   "nazwa": "Podział Indii Brytyjskich 1947",
+   "opis": "Pakistan oddzielony od Indii 15 sierpnia 1947 r., sporny Kaszmir oraz Hajdarabad, który nie przystąpił do żadnego z dominiów, pod koniec 1947 roku.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "wplywy-1947",
+   "nazwa": "Strefy wpływów mocarstw 1947",
+   "opis": "Kraje formalnie niepodległe, ale pozostające w orbicie wpływów ZSRR, Wielkiej Brytanii i Stanów Zjednoczonych, oraz obszary kontrolowane przez komunistów chińskich i greckich pod koniec 1947 roku.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "dyplomacja-1947",
+   "nazwa": "Polityka i dyplomacja w 1947 r.",
+   "opis": "Decyzje polityczne, wybory, konstytucje, traktaty i działalność organizacji międzynarodowych ujęte w kalendarium 1947 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "represje-1947",
+   "nazwa": "Represje, przemoc i rozliczenia w 1947 r.",
+   "opis": "Prześladowania, zamachy, przymusowe przesiedlenia i procesy ujęte w kalendarium 1947 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "nauka-1947",
+   "nazwa": "Nauka i technika w 1947 r.",
+   "opis": "Badania, odkrycia, wynalazki i instytucje naukowe ujęte w kalendarium 1947 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "katastrofy-1947",
+   "nazwa": "Katastrofy w 1947 r.",
+   "opis": "Klęski żywiołowe, epidemie i katastrofy przemysłowe ujęte w kalendarium 1947 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "gospodarka-1947",
+   "nazwa": "Gospodarka w 1947 r.",
+   "opis": "Handel, finanse, polityka gospodarcza i przemysł ujęte w kalendarium 1947 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "kultura-1947",
+   "nazwa": "Kultura, sport i religia w 1947 r.",
+   "opis": "Wydarzenia kulturalne, sportowe i religijne ujęte w kalendarium 1947 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "morze-1947",
+   "nazwa": "Wydarzenia morskie w 1947 r.",
+   "opis": "Wyprawy na morzu ujęte w kalendarium 1947 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "dyplomacja-1948",
+   "nazwa": "Polityka i dyplomacja w 1948 r.",
+   "opis": "Decyzje polityczne, wybory, konstytucje, traktaty i działalność organizacji międzynarodowych ujęte w kalendarium 1948 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "konflikty-1948",
+   "nazwa": "Konflikty zbrojne i wojsko w 1948 r.",
+   "opis": "Wojny, operacje wojskowe i wydarzenia związane z siłami zbrojnymi ujęte w kalendarium 1948 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "represje-1948",
+   "nazwa": "Represje, przemoc i rozliczenia w 1948 r.",
+   "opis": "Prześladowania, zamachy, przymusowe przesiedlenia i procesy ujęte w kalendarium 1948 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "nauka-1948",
+   "nazwa": "Nauka i technika w 1948 r.",
+   "opis": "Badania, odkrycia, wynalazki i instytucje naukowe ujęte w kalendarium 1948 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "katastrofy-1948",
+   "nazwa": "Katastrofy w 1948 r.",
+   "opis": "Klęski żywiołowe, epidemie i katastrofy przemysłowe ujęte w kalendarium 1948 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "gospodarka-1948",
+   "nazwa": "Gospodarka w 1948 r.",
+   "opis": "Handel, finanse, polityka gospodarcza i przemysł ujęte w kalendarium 1948 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "kultura-1948",
+   "nazwa": "Kultura, sport i religia w 1948 r.",
+   "opis": "Wydarzenia kulturalne, sportowe i religijne ujęte w kalendarium 1948 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "dyplomacja-1949",
+   "nazwa": "Polityka i dyplomacja w 1949 r.",
+   "opis": "Decyzje polityczne, wybory, konstytucje, traktaty i działalność organizacji międzynarodowych ujęte w kalendarium 1949 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "konflikty-1949",
+   "nazwa": "Konflikty zbrojne i wojsko w 1949 r.",
+   "opis": "Wojny, operacje wojskowe i wydarzenia związane z siłami zbrojnymi ujęte w kalendarium 1949 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "represje-1949",
+   "nazwa": "Represje, przemoc i rozliczenia w 1949 r.",
+   "opis": "Prześladowania, zamachy, przymusowe przesiedlenia i procesy ujęte w kalendarium 1949 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "nauka-1949",
+   "nazwa": "Nauka i technika w 1949 r.",
+   "opis": "Badania, odkrycia, wynalazki i instytucje naukowe ujęte w kalendarium 1949 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "katastrofy-1949",
+   "nazwa": "Katastrofy w 1949 r.",
+   "opis": "Klęski żywiołowe, epidemie i katastrofy przemysłowe ujęte w kalendarium 1949 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "gospodarka-1949",
+   "nazwa": "Gospodarka w 1949 r.",
+   "opis": "Handel, finanse, polityka gospodarcza i przemysł ujęte w kalendarium 1949 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "kultura-1949",
+   "nazwa": "Kultura, sport i religia w 1949 r.",
+   "opis": "Wydarzenia kulturalne, sportowe i religijne ujęte w kalendarium 1949 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "dyplomacja-1950",
+   "nazwa": "Polityka i dyplomacja w 1950 r.",
+   "opis": "Decyzje polityczne, wybory, konstytucje, traktaty i działalność organizacji międzynarodowych ujęte w kalendarium 1950 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "konflikty-1950",
+   "nazwa": "Konflikty zbrojne i wojsko w 1950 r.",
+   "opis": "Wojny, operacje wojskowe i wydarzenia związane z siłami zbrojnymi ujęte w kalendarium 1950 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "represje-1950",
+   "nazwa": "Represje, przemoc i rozliczenia w 1950 r.",
+   "opis": "Prześladowania, zamachy, przymusowe przesiedlenia i procesy ujęte w kalendarium 1950 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "nauka-1950",
+   "nazwa": "Nauka i technika w 1950 r.",
+   "opis": "Badania, odkrycia, wynalazki i instytucje naukowe ujęte w kalendarium 1950 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "katastrofy-1950",
+   "nazwa": "Katastrofy w 1950 r.",
+   "opis": "Klęski żywiołowe, epidemie i katastrofy przemysłowe ujęte w kalendarium 1950 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "gospodarka-1950",
+   "nazwa": "Gospodarka w 1950 r.",
+   "opis": "Handel, finanse, polityka gospodarcza i przemysł ujęte w kalendarium 1950 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "kultura-1950",
+   "nazwa": "Kultura, sport i religia w 1950 r.",
+   "opis": "Wydarzenia kulturalne, sportowe i religijne ujęte w kalendarium 1950 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "wojna-koreanska-1950",
+   "nazwa": "Wojna koreańska w 1950 r.",
+   "opis": "Wybuch wojny, działania sił ONZ i pierwsze ofensywy chińskie ujęte w kalendarium 1950 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "dyplomacja-1951",
+   "nazwa": "Polityka i dyplomacja w 1951 r.",
+   "opis": "Decyzje polityczne, wybory, konstytucje, traktaty i działalność organizacji międzynarodowych ujęte w kalendarium 1951 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "konflikty-1951",
+   "nazwa": "Konflikty zbrojne i wojsko w 1951 r.",
+   "opis": "Wojny, operacje wojskowe i wydarzenia związane z siłami zbrojnymi ujęte w kalendarium 1951 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "wojna-koreanska-1951",
+   "nazwa": "Wojna koreańska w 1951 r.",
+   "opis": "Walki, dowództwo i rokowania rozejmowe ujęte w kalendarium 1951 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "represje-1951",
+   "nazwa": "Represje, przemoc i rozliczenia w 1951 r.",
+   "opis": "Prześladowania, zamachy, przymusowe przesiedlenia i procesy ujęte w kalendarium 1951 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "nauka-1951",
+   "nazwa": "Nauka i technika w 1951 r.",
+   "opis": "Badania, odkrycia, wynalazki i instytucje naukowe ujęte w kalendarium 1951 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "katastrofy-1951",
+   "nazwa": "Katastrofy w 1951 r.",
+   "opis": "Klęski żywiołowe i katastrofy ujęte w kalendarium 1951 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "gospodarka-1951",
+   "nazwa": "Gospodarka w 1951 r.",
+   "opis": "Handel, finanse, polityka gospodarcza, rynek pracy i przemysł ujęte w kalendarium 1951 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "kultura-1951",
+   "nazwa": "Kultura, sport i religia w 1951 r.",
+   "opis": "Wydarzenia kulturalne, sportowe i religijne ujęte w kalendarium 1951 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "dyplomacja-1952",
+   "nazwa": "Polityka i dyplomacja w 1952 r.",
+   "opis": "Decyzje polityczne, wybory, konstytucje, traktaty i działalność organizacji międzynarodowych ujęte w kalendarium 1952 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "konflikty-1952",
+   "nazwa": "Konflikty zbrojne i wojsko w 1952 r.",
+   "opis": "Wojny, operacje wojskowe i wydarzenia związane z siłami zbrojnymi ujęte w kalendarium 1952 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "wojna-koreanska-1952",
+   "nazwa": "Wojna koreańska w 1952 r.",
+   "opis": "Walki, dowództwo i rokowania rozejmowe ujęte w kalendarium 1952 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "represje-1952",
+   "nazwa": "Represje, przemoc i rozliczenia w 1952 r.",
+   "opis": "Prześladowania, zamachy, przymusowe przesiedlenia i procesy ujęte w kalendarium 1952 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "nauka-1952",
+   "nazwa": "Nauka i technika w 1952 r.",
+   "opis": "Badania, odkrycia, wynalazki i instytucje naukowe ujęte w kalendarium 1952 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "katastrofy-1952",
+   "nazwa": "Katastrofy w 1952 r.",
+   "opis": "Klęski żywiołowe i katastrofy ujęte w kalendarium 1952 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "gospodarka-1952",
+   "nazwa": "Gospodarka w 1952 r.",
+   "opis": "Handel, finanse, polityka gospodarcza, rynek pracy i przemysł ujęte w kalendarium 1952 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "kultura-1952",
+   "nazwa": "Kultura, sport i religia w 1952 r.",
+   "opis": "Wydarzenia kulturalne, sportowe i religijne ujęte w kalendarium 1952 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "dyplomacja-1953",
+   "nazwa": "Polityka i dyplomacja w 1953 r.",
+   "opis": "Decyzje polityczne, wybory, konstytucje, traktaty i działalność organizacji międzynarodowych ujęte w kalendarium 1953 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "konflikty-1953",
+   "nazwa": "Konflikty zbrojne i wojsko w 1953 r.",
+   "opis": "Wojny, operacje wojskowe i wydarzenia związane z siłami zbrojnymi ujęte w kalendarium 1953 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "wojna-koreanska-1953",
+   "nazwa": "Wojna koreańska w 1953 r.",
+   "opis": "Walki, dowództwo i rokowania rozejmowe ujęte w kalendarium 1953 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "represje-1953",
+   "nazwa": "Represje, przemoc i rozliczenia w 1953 r.",
+   "opis": "Prześladowania, zamachy, przymusowe przesiedlenia i procesy ujęte w kalendarium 1953 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "nauka-1953",
+   "nazwa": "Nauka i technika w 1953 r.",
+   "opis": "Badania, odkrycia, wynalazki i instytucje naukowe ujęte w kalendarium 1953 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "katastrofy-1953",
+   "nazwa": "Katastrofy w 1953 r.",
+   "opis": "Klęski żywiołowe i katastrofy ujęte w kalendarium 1953 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "gospodarka-1953",
+   "nazwa": "Gospodarka w 1953 r.",
+   "opis": "Handel, finanse, polityka gospodarcza, rynek pracy i przemysł ujęte w kalendarium 1953 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "kultura-1953",
+   "nazwa": "Kultura, sport i religia w 1953 r.",
+   "opis": "Wydarzenia kulturalne, sportowe i religijne ujęte w kalendarium 1953 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "dyplomacja-1954",
+   "nazwa": "Polityka i dyplomacja w 1954 r.",
+   "opis": "Decyzje polityczne, wybory, konstytucje, traktaty i działalność organizacji międzynarodowych ujęte w kalendarium 1954 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "konflikty-1954",
+   "nazwa": "Konflikty zbrojne i wojsko w 1954 r.",
+   "opis": "Wojny, operacje wojskowe i wydarzenia związane z siłami zbrojnymi ujęte w kalendarium 1954 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "represje-1954",
+   "nazwa": "Represje, przemoc i rozliczenia w 1954 r.",
+   "opis": "Prześladowania, zamachy, przymusowe przesiedlenia i procesy ujęte w kalendarium 1954 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "nauka-1954",
+   "nazwa": "Nauka i technika w 1954 r.",
+   "opis": "Badania, odkrycia, wynalazki i instytucje naukowe ujęte w kalendarium 1954 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "katastrofy-1954",
+   "nazwa": "Katastrofy w 1954 r.",
+   "opis": "Klęski żywiołowe i katastrofy ujęte w kalendarium 1954 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "gospodarka-1954",
+   "nazwa": "Gospodarka w 1954 r.",
+   "opis": "Handel, finanse, polityka gospodarcza, rynek pracy i przemysł ujęte w kalendarium 1954 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "kultura-1954",
+   "nazwa": "Kultura, sport i religia w 1954 r.",
+   "opis": "Wydarzenia kulturalne, sportowe i religijne ujęte w kalendarium 1954 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "dyplomacja-1955",
+   "nazwa": "Polityka i dyplomacja w 1955 r.",
+   "opis": "Decyzje polityczne, wybory, konstytucje, traktaty i działalność organizacji międzynarodowych ujęte w kalendarium 1955 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "konflikty-1955",
+   "nazwa": "Konflikty zbrojne i wojsko w 1955 r.",
+   "opis": "Wojny, operacje wojskowe i wydarzenia związane z siłami zbrojnymi ujęte w kalendarium 1955 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "represje-1955",
+   "nazwa": "Represje, przemoc i rozliczenia w 1955 r.",
+   "opis": "Prześladowania, zamachy, przymusowe przesiedlenia i procesy ujęte w kalendarium 1955 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "nauka-1955",
+   "nazwa": "Nauka i technika w 1955 r.",
+   "opis": "Badania, odkrycia, wynalazki i instytucje naukowe ujęte w kalendarium 1955 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "katastrofy-1955",
+   "nazwa": "Katastrofy w 1955 r.",
+   "opis": "Klęski żywiołowe i katastrofy ujęte w kalendarium 1955 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "gospodarka-1955",
+   "nazwa": "Gospodarka w 1955 r.",
+   "opis": "Handel, finanse, polityka gospodarcza, rynek pracy i przemysł ujęte w kalendarium 1955 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "kultura-1955",
+   "nazwa": "Kultura, sport i religia w 1955 r.",
+   "opis": "Wydarzenia kulturalne, sportowe i religijne ujęte w kalendarium 1955 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "chiny-1948",
+   "nazwa": "Chiny w 1948 r.",
+   "opis": "Odzyskanie Yan’anu, zdobycie Luoyangu, Kaifengu i Jinanu, kampania Liaoshen w Mandżurii, początek kampanii Huaihai i Pingjin oraz obszary kontrolowane przez komunistów pod koniec 1948 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "bliski-wschod-1948",
+   "nazwa": "Wojna o Palestynę 1948",
+   "opis": "Wojna domowa w Palestynie, inwazja armii arabskich po proklamowaniu Izraela 14 maja 1948 r., operacje Danny, Joaw, Hiram i Chorew, Strefa Gazy i Zachodni Brzeg pod kontrolą Egiptu i Transjordanii oraz zamach stanu w Jemenie w 1948 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "kaszmir-1948",
+   "nazwa": "Wojna o Kaszmir i Hajdarabad 1948",
+   "opis": "Walki o Jhangar, Rajouri, Skardu, Kargil i przełęcz Zoji La, most powietrzny do Leh oraz indyjska operacja Polo przeciw Hajdarabadowi w 1948 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "azja-1948",
+   "nazwa": "Azja Południowo-Wschodnia i Korea 1948",
+   "opis": "Drugie holenderskie uderzenie na Republikę Indonezji, bunt w Madiunie, walki w Indochinach i Birmie, powstanie w Yeosu oraz wycofanie wojsk radzieckich z Korei Północnej w 1948 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "europa-1948",
+   "nazwa": "Konflikty i wojska w Europie 1948",
+   "opis": "Wojna domowa w Grecji z operacjami Avgi i Koronis w górach Grammos oraz most powietrzny do Berlina podczas radzieckiej blokady w 1948 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "ameryka-1948",
+   "nazwa": "Ameryka Łacińska w 1948 r.",
+   "opis": "Wojna domowa w Kostaryce i inwazja zwolenników Calderóna z Nikaragui w 1948 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "okupacja-niemiec-1948",
+   "nazwa": "Okupacja Niemiec i Austrii 1948",
+   "opis": "Strefy okupacyjne czterech mocarstw w Niemczech i Austrii, Saara związana z Francją oraz zablokowane przez ZSRR zachodnie sektory Berlina pod koniec 1948 roku.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-1948",
+   "nazwa": "Zarządy wojskowe w Europie 1948",
+   "opis": "Wolne Terytorium Triestu ze strefami A i B oraz turecki Hatay pod koniec 1948 roku.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-azji-1948",
+   "nazwa": "Okupacja Japonii i Azji Wschodniej 1948",
+   "opis": "Okupacja Japonii i Riukiu, Sachalin Południowy w ZSRR oraz obszary Demokratycznej Republiki Wietnamu i Republiki Indonezji pod koniec 1948 roku.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "podzial-indii-1948",
+   "nazwa": "Kaszmir podzielony linią frontu 1948",
+   "opis": "Części księstwa Dżammu i Kaszmir kontrolowane przez Indie oraz przez Azad Kaszmir i Pakistan pod koniec 1948 roku.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "wplywy-1948",
+   "nazwa": "Strefy wpływów mocarstw 1948",
+   "opis": "Kraje formalnie niepodległe, ale pozostające w orbicie wpływów ZSRR, Wielkiej Brytanii i Stanów Zjednoczonych, oraz obszary kontrolowane przez komunistów chińskich i greckich pod koniec 1948 roku.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-1948",
+   "nazwa": "Dawne kolonie włoskie 1948",
+   "opis": "Libia, Erytrea i Somali pod brytyjską i francuską administracją wojskową, których losu nie rozstrzygnęły cztery mocarstwa, pod koniec 1948 roku.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "dyplomacja-1956",
+   "nazwa": "Polityka i dyplomacja w 1956 r.",
+   "opis": "Decyzje polityczne, wybory, konstytucje, traktaty i działalność organizacji międzynarodowych ujęte w kalendarium 1956 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "konflikty-1956",
+   "nazwa": "Konflikty zbrojne i wojsko w 1956 r.",
+   "opis": "Wojny, operacje wojskowe i wydarzenia związane z siłami zbrojnymi ujęte w kalendarium 1956 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "represje-1956",
+   "nazwa": "Represje, przemoc i rozliczenia w 1956 r.",
+   "opis": "Prześladowania, protesty, zamachy, przymusowe przesiedlenia i procesy ujęte w kalendarium 1956 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "katastrofy-1956",
+   "nazwa": "Katastrofy w 1956 r.",
+   "opis": "Klęski żywiołowe, epidemie oraz katastrofy techniczne i przemysłowe ujęte w kalendarium 1956 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "gospodarka-1956",
+   "nazwa": "Gospodarka w 1956 r.",
+   "opis": "Handel, finanse, polityka gospodarcza, rynek pracy i infrastruktura ujęte w kalendarium 1956 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "kultura-1956",
+   "nazwa": "Kultura, sport i religia w 1956 r.",
+   "opis": "Wydarzenia kulturalne, sportowe i religijne ujęte w kalendarium 1956 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "dyplomacja-1957",
+   "nazwa": "Polityka i dyplomacja w 1957 r.",
+   "opis": "Decyzje polityczne, wybory, konstytucje, traktaty i działalność organizacji międzynarodowych ujęte w kalendarium 1957 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "konflikty-1957",
+   "nazwa": "Konflikty zbrojne i wojsko w 1957 r.",
+   "opis": "Wojny, operacje wojskowe i wydarzenia związane z siłami zbrojnymi ujęte w kalendarium 1957 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "represje-1957",
+   "nazwa": "Represje, przemoc i rozliczenia w 1957 r.",
+   "opis": "Prześladowania, protesty, zamachy, przymusowe przesiedlenia i procesy ujęte w kalendarium 1957 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "nauka-1957",
+   "nazwa": "Nauka i technika w 1957 r.",
+   "opis": "Badania, odkrycia, wynalazki, wyprawy naukowe i loty kosmiczne ujęte w kalendarium 1957 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "katastrofy-1957",
+   "nazwa": "Katastrofy w 1957 r.",
+   "opis": "Klęski żywiołowe, epidemie oraz katastrofy techniczne i przemysłowe ujęte w kalendarium 1957 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "gospodarka-1957",
+   "nazwa": "Gospodarka w 1957 r.",
+   "opis": "Handel, finanse, polityka gospodarcza, rynek pracy i infrastruktura ujęte w kalendarium 1957 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "kultura-1957",
+   "nazwa": "Kultura, sport i religia w 1957 r.",
+   "opis": "Wydarzenia kulturalne, sportowe i religijne ujęte w kalendarium 1957 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "dyplomacja-1958",
+   "nazwa": "Polityka i dyplomacja w 1958 r.",
+   "opis": "Decyzje polityczne, wybory, konstytucje, traktaty i działalność organizacji międzynarodowych ujęte w kalendarium 1958 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "konflikty-1958",
+   "nazwa": "Konflikty zbrojne i wojsko w 1958 r.",
+   "opis": "Wojny, operacje wojskowe i wydarzenia związane z siłami zbrojnymi ujęte w kalendarium 1958 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "represje-1958",
+   "nazwa": "Represje, przemoc i rozliczenia w 1958 r.",
+   "opis": "Prześladowania, protesty, zamachy, przymusowe przesiedlenia i procesy ujęte w kalendarium 1958 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "nauka-1958",
+   "nazwa": "Nauka i technika w 1958 r.",
+   "opis": "Badania, odkrycia, wynalazki, wyprawy naukowe i loty kosmiczne ujęte w kalendarium 1958 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "katastrofy-1958",
+   "nazwa": "Katastrofy w 1958 r.",
+   "opis": "Klęski żywiołowe, epidemie oraz katastrofy techniczne i przemysłowe ujęte w kalendarium 1958 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "gospodarka-1958",
+   "nazwa": "Gospodarka w 1958 r.",
+   "opis": "Handel, finanse, polityka gospodarcza, rynek pracy i infrastruktura ujęte w kalendarium 1958 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "kultura-1958",
+   "nazwa": "Kultura, sport i religia w 1958 r.",
+   "opis": "Wydarzenia kulturalne, sportowe i religijne ujęte w kalendarium 1958 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "morze-1958",
+   "nazwa": "Wydarzenia morskie w 1958 r.",
+   "opis": "Żegluga, wyprawy i spory na morzu ujęte w kalendarium 1958 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "dyplomacja-1959",
+   "nazwa": "Polityka i dyplomacja w 1959 r.",
+   "opis": "Decyzje polityczne, wybory, konstytucje, traktaty i działalność organizacji międzynarodowych ujęte w kalendarium 1959 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "konflikty-1959",
+   "nazwa": "Konflikty zbrojne i wojsko w 1959 r.",
+   "opis": "Wojny, operacje wojskowe i wydarzenia związane z siłami zbrojnymi ujęte w kalendarium 1959 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "represje-1959",
+   "nazwa": "Represje, przemoc i rozliczenia w 1959 r.",
+   "opis": "Prześladowania, protesty, zamachy, przymusowe przesiedlenia i procesy ujęte w kalendarium 1959 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "nauka-1959",
+   "nazwa": "Nauka i technika w 1959 r.",
+   "opis": "Badania, odkrycia, wynalazki, wyprawy naukowe i loty kosmiczne ujęte w kalendarium 1959 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "katastrofy-1959",
+   "nazwa": "Katastrofy w 1959 r.",
+   "opis": "Klęski żywiołowe, epidemie oraz katastrofy techniczne i przemysłowe ujęte w kalendarium 1959 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "gospodarka-1959",
+   "nazwa": "Gospodarka w 1959 r.",
+   "opis": "Handel, finanse, polityka gospodarcza, rynek pracy i infrastruktura ujęte w kalendarium 1959 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "kultura-1959",
+   "nazwa": "Kultura, sport i religia w 1959 r.",
+   "opis": "Wydarzenia kulturalne, sportowe i religijne ujęte w kalendarium 1959 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "dyplomacja-1960",
+   "nazwa": "Polityka i dyplomacja w 1960 r.",
+   "opis": "Decyzje polityczne, wybory, konstytucje, traktaty i działalność organizacji międzynarodowych ujęte w kalendarium 1960 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "konflikty-1960",
+   "nazwa": "Konflikty zbrojne i wojsko w 1960 r.",
+   "opis": "Wojny, operacje wojskowe i wydarzenia związane z siłami zbrojnymi ujęte w kalendarium 1960 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "represje-1960",
+   "nazwa": "Represje, przemoc i rozliczenia w 1960 r.",
+   "opis": "Prześladowania, protesty, zamachy, przymusowe przesiedlenia i procesy ujęte w kalendarium 1960 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "nauka-1960",
+   "nazwa": "Nauka i technika w 1960 r.",
+   "opis": "Badania, odkrycia, wynalazki, wyprawy naukowe i loty kosmiczne ujęte w kalendarium 1960 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "katastrofy-1960",
+   "nazwa": "Katastrofy w 1960 r.",
+   "opis": "Klęski żywiołowe, epidemie oraz katastrofy techniczne i przemysłowe ujęte w kalendarium 1960 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "gospodarka-1960",
+   "nazwa": "Gospodarka w 1960 r.",
+   "opis": "Handel, finanse, polityka gospodarcza, rynek pracy i infrastruktura ujęte w kalendarium 1960 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "kultura-1960",
+   "nazwa": "Kultura, sport i religia w 1960 r.",
+   "opis": "Wydarzenia kulturalne, sportowe i religijne ujęte w kalendarium 1960 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "dyplomacja-1961",
+   "nazwa": "Polityka i dyplomacja w 1961 r.",
+   "opis": "Decyzje polityczne, wybory, konstytucje, traktaty i działalność organizacji międzynarodowych ujęte w kalendarium 1961 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "konflikty-1961",
+   "nazwa": "Konflikty zbrojne i wojsko w 1961 r.",
+   "opis": "Wojny, operacje wojskowe i wydarzenia związane z siłami zbrojnymi ujęte w kalendarium 1961 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "represje-1961",
+   "nazwa": "Represje, przemoc i rozliczenia w 1961 r.",
+   "opis": "Prześladowania, protesty, zamachy, przymusowe przesiedlenia i procesy ujęte w kalendarium 1961 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "nauka-1961",
+   "nazwa": "Nauka i technika w 1961 r.",
+   "opis": "Badania, odkrycia, wynalazki, wyprawy naukowe i loty kosmiczne ujęte w kalendarium 1961 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "katastrofy-1961",
+   "nazwa": "Katastrofy w 1961 r.",
+   "opis": "Klęski żywiołowe, epidemie oraz katastrofy techniczne i przemysłowe ujęte w kalendarium 1961 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "gospodarka-1961",
+   "nazwa": "Gospodarka w 1961 r.",
+   "opis": "Handel, finanse, polityka gospodarcza, rynek pracy i infrastruktura ujęte w kalendarium 1961 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "dyplomacja-1962",
+   "nazwa": "Polityka i dyplomacja w 1962 r.",
+   "opis": "Decyzje polityczne, wybory, konstytucje, traktaty i działalność organizacji międzynarodowych ujęte w kalendarium 1962 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "konflikty-1962",
+   "nazwa": "Konflikty zbrojne i wojsko w 1962 r.",
+   "opis": "Wojny, operacje wojskowe i wydarzenia związane z siłami zbrojnymi ujęte w kalendarium 1962 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "represje-1962",
+   "nazwa": "Represje, przemoc i rozliczenia w 1962 r.",
+   "opis": "Prześladowania, protesty, zamachy, przymusowe przesiedlenia i procesy ujęte w kalendarium 1962 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "nauka-1962",
+   "nazwa": "Nauka i technika w 1962 r.",
+   "opis": "Badania, odkrycia, wynalazki, wyprawy naukowe i loty kosmiczne ujęte w kalendarium 1962 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "katastrofy-1962",
+   "nazwa": "Katastrofy w 1962 r.",
+   "opis": "Klęski żywiołowe, epidemie oraz katastrofy techniczne i przemysłowe ujęte w kalendarium 1962 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "gospodarka-1962",
+   "nazwa": "Gospodarka w 1962 r.",
+   "opis": "Handel, finanse, polityka gospodarcza, rynek pracy i infrastruktura ujęte w kalendarium 1962 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "kultura-1962",
+   "nazwa": "Kultura, sport i religia w 1962 r.",
+   "opis": "Wydarzenia kulturalne, sportowe i religijne ujęte w kalendarium 1962 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "dyplomacja-1963",
+   "nazwa": "Polityka i dyplomacja w 1963 r.",
+   "opis": "Decyzje polityczne, wybory, konstytucje, traktaty i działalność organizacji międzynarodowych ujęte w kalendarium 1963 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "konflikty-1963",
+   "nazwa": "Konflikty zbrojne i wojsko w 1963 r.",
+   "opis": "Wojny, operacje wojskowe i wydarzenia związane z siłami zbrojnymi ujęte w kalendarium 1963 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "represje-1963",
+   "nazwa": "Represje, przemoc i rozliczenia w 1963 r.",
+   "opis": "Prześladowania, protesty, zamachy, przymusowe przesiedlenia i procesy ujęte w kalendarium 1963 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "nauka-1963",
+   "nazwa": "Nauka i technika w 1963 r.",
+   "opis": "Badania, odkrycia, wynalazki, wyprawy naukowe i loty kosmiczne ujęte w kalendarium 1963 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "katastrofy-1963",
+   "nazwa": "Katastrofy w 1963 r.",
+   "opis": "Klęski żywiołowe, epidemie oraz katastrofy techniczne i przemysłowe ujęte w kalendarium 1963 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "gospodarka-1963",
+   "nazwa": "Gospodarka w 1963 r.",
+   "opis": "Handel, finanse, polityka gospodarcza, rynek pracy i infrastruktura ujęte w kalendarium 1963 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "kultura-1963",
+   "nazwa": "Kultura, sport i religia w 1963 r.",
+   "opis": "Wydarzenia kulturalne, sportowe i religijne ujęte w kalendarium 1963 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "dyplomacja-1964",
+   "nazwa": "Polityka i dyplomacja w 1964 r.",
+   "opis": "Decyzje polityczne, wybory, konstytucje, traktaty i działalność organizacji międzynarodowych ujęte w kalendarium 1964 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "konflikty-1964",
+   "nazwa": "Konflikty zbrojne i wojsko w 1964 r.",
+   "opis": "Wojny, operacje wojskowe i wydarzenia związane z siłami zbrojnymi ujęte w kalendarium 1964 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "represje-1964",
+   "nazwa": "Represje, przemoc i rozliczenia w 1964 r.",
+   "opis": "Prześladowania, protesty, zamachy, przymusowe przesiedlenia i procesy ujęte w kalendarium 1964 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "nauka-1964",
+   "nazwa": "Nauka i technika w 1964 r.",
+   "opis": "Badania, odkrycia, wynalazki, wyprawy naukowe i loty kosmiczne ujęte w kalendarium 1964 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "katastrofy-1964",
+   "nazwa": "Katastrofy w 1964 r.",
+   "opis": "Klęski żywiołowe, epidemie oraz katastrofy techniczne i przemysłowe ujęte w kalendarium 1964 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "gospodarka-1964",
+   "nazwa": "Gospodarka w 1964 r.",
+   "opis": "Handel, finanse, polityka gospodarcza, rynek pracy i infrastruktura ujęte w kalendarium 1964 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "kultura-1964",
+   "nazwa": "Kultura, sport i religia w 1964 r.",
+   "opis": "Wydarzenia kulturalne, sportowe i religijne ujęte w kalendarium 1964 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "dyplomacja-1965",
+   "nazwa": "Polityka i dyplomacja w 1965 r.",
+   "opis": "Decyzje polityczne, wybory, konstytucje, traktaty i działalność organizacji międzynarodowych ujęte w kalendarium 1965 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "konflikty-1965",
+   "nazwa": "Konflikty zbrojne i wojsko w 1965 r.",
+   "opis": "Wojny, operacje wojskowe i wydarzenia związane z siłami zbrojnymi ujęte w kalendarium 1965 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "represje-1965",
+   "nazwa": "Represje, przemoc i rozliczenia w 1965 r.",
+   "opis": "Prześladowania, protesty, zamachy, przymusowe przesiedlenia i procesy ujęte w kalendarium 1965 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "nauka-1965",
+   "nazwa": "Nauka i technika w 1965 r.",
+   "opis": "Badania, odkrycia, wynalazki, wyprawy naukowe i loty kosmiczne ujęte w kalendarium 1965 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "katastrofy-1965",
+   "nazwa": "Katastrofy w 1965 r.",
+   "opis": "Klęski żywiołowe, epidemie oraz katastrofy techniczne i przemysłowe ujęte w kalendarium 1965 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "gospodarka-1965",
+   "nazwa": "Gospodarka w 1965 r.",
+   "opis": "Handel, finanse, polityka gospodarcza, rynek pracy i infrastruktura ujęte w kalendarium 1965 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "kultura-1965",
+   "nazwa": "Kultura, sport i religia w 1965 r.",
+   "opis": "Wydarzenia kulturalne, sportowe i religijne ujęte w kalendarium 1965 r.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "chiny-1949",
+   "nazwa": "Chiny w 1949 r.",
+   "opis": "Koniec kampanii Huaihai i Pingjin, forsowanie Jangcy, zdobycie Nankinu, Szanghaju, Wuhanu, Kantonu, Chongqingu i Chengdu, marsz do Sinkiangu, nieudany desant na Jinmen, ucieczka rządu Republiki Chińskiej na Tajwan oraz ostatnie bastiony nacjonalistów pod koniec 1949 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "bliski-wschod-1949",
+   "nazwa": "Koniec wojny o Palestynę 1949",
+   "opis": "Operacja Uwda i zajęcie Umm Raszrasz, ewakuacja kotła pod Faludżą, wycofanie armii irackiej oraz Strefa Gazy i Zachodni Brzeg pod kontrolą Egiptu i Jordanii po rozejmach z 1949 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "azja-1949",
+   "nazwa": "Azja Południowo-Wschodnia i Korea 1949",
+   "opis": "Powszechny atak na Yogyakartę, wycofanie Holendrów z Yogyakarty, powstanie Karenów w Birmie, wycofanie wojsk USA z Korei i ucieczka wojsk nacjonalistów chińskich do Tonkinu w 1949 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "europa-1949",
+   "nazwa": "Koniec wojny domowej w Grecji 1949",
+   "opis": "Rajdy partyzantów na Naousę, Karpenisi i Florinę, operacja Peristera na Peloponezie oraz operacja Pyrsos w masywach Witsi i Grammos, która zakończyła wojnę domową w 1949 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "ameryka-1949",
+   "nazwa": "Ameryka Łacińska w 1949 r.",
+   "opis": "Wojna domowa w Boliwii w 1949 roku.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "okupacja-niemiec-1949",
+   "nazwa": "Niemcy i Austria 1949",
+   "opis": "Republika Federalna Niemiec pod statutem okupacyjnym, Saara związana z Francją, zachodnie sektory Berlina oraz strefy okupacyjne Austrii i Wiednia pod koniec 1949 roku.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-1949",
+   "nazwa": "Zarządy wojskowe w Europie 1949",
+   "opis": "Wolne Terytorium Triestu ze strefami A i B oraz turecki Hatay pod koniec 1949 roku.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-azji-1949",
+   "nazwa": "Okupacja Japonii i Azji Wschodniej 1949",
+   "opis": "Okupacja Japonii i Riukiu, Sachalin Południowy w ZSRR oraz obszary Demokratycznej Republiki Wietnamu pod koniec 1949 roku.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "podzial-indii-1949",
+   "nazwa": "Kaszmir po rozejmie 1949",
+   "opis": "Części księstwa Dżammu i Kaszmir kontrolowane przez Indie oraz przez Azad Kaszmir i Pakistan według linii przerwania ognia z 1949 roku.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "wplywy-1949",
+   "nazwa": "Strefy wpływów mocarstw 1949",
+   "opis": "Kraje formalnie niepodległe, ale pozostające w orbicie wpływów ZSRR, Wielkiej Brytanii i Stanów Zjednoczonych pod koniec 1949 roku.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-1949",
+   "nazwa": "Dawne kolonie włoskie 1949",
+   "opis": "Libia, Erytrea i Somali pod brytyjską i francuską administracją wojskową, o których przyszłości zdecydowało Zgromadzenie Ogólne ONZ 21 listopada 1949 roku.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-1950",
+   "nazwa": "Afryka i likwidacja dawnych kolonii włoskich",
+   "opis": "Administracje przejściowe w Libii i Erytrei oraz terytorium powiernicze Somalii.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1950",
+   "nazwa": "Bliski Wschód w 1950 r.",
+   "opis": "Zarząd Egiptu w Strefie Gazy i przyłączenie Zachodniego Brzegu do Jordanii.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "chiny-1950",
+   "nazwa": "Chiny i Tajwan w 1950 r.",
+   "opis": "Republika Chińska na Tajwanie i wyspach przybrzeżnych oraz ostatnie operacje wojny domowej.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "okupacja-azji-1950",
+   "nazwa": "Okupacje i obszary kontroli w Azji",
+   "opis": "Administracja okupacyjna Japonii, rejon Czamdo oraz przybliżony zasięg kontroli w Indochinach.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-1950",
+   "nazwa": "Okupacje i zmiany terytorialne w Europie",
+   "opis": "Przejściowe administracje i rozstrzygnięcia terytorialne utrzymane w 1950 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1950",
+   "nazwa": "Okupacja Niemiec i Austrii w 1950 r.",
+   "opis": "Statut okupacyjny RFN, status Saary i sektory Berlina oraz strefy okupacyjne Austrii.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "podzial-indii-1950",
+   "nazwa": "Kaszmir po podziale Indii",
+   "opis": "Obszary kontrolowane przez Indie i Pakistan po rozejmie i wytyczeniu linii przerwania ognia w 1949 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "wplywy-1950",
+   "nazwa": "Strefy wpływów w 1950 r.",
+   "opis": "Zależności polityczne i wojskowe utrzymane w Europie, Azji i na Bliskim Wschodzie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "indochiny-1950",
+   "nazwa": "Wojna indochińska w 1950 r.",
+   "opis": "Ruchy wojsk na północy Wietnamu poza jesienną kampanią graniczną zaznaczoną w kalendarium.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "azja-1950",
+   "nazwa": "Konflikty w Birmie i Indonezji",
+   "opis": "Działania rządu birmańskiego przeciw siłom kareńskim oraz operacje indonezyjskie na Molukach.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "konflikty-1966",
+   "nazwa": "Konflikty i działania zbrojne 1966",
+   "opis": "Konflikty i działania zbrojne w kalendarium roku 1966.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "dyplomacja-1966",
+   "nazwa": "Polityka i dyplomacja 1966",
+   "opis": "Polityka i dyplomacja w kalendarium roku 1966.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "nauka-1966",
+   "nazwa": "Nauka i technika 1966",
+   "opis": "Nauka i technika w kalendarium roku 1966.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "gospodarka-1966",
+   "nazwa": "Gospodarka i surowce 1966",
+   "opis": "Gospodarka i surowce w kalendarium roku 1966.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "kultura-1966",
+   "nazwa": "Kultura i sport 1966",
+   "opis": "Kultura i sport w kalendarium roku 1966.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "represje-1966",
+   "nazwa": "Represje, prowokacje i zbrodnie 1966",
+   "opis": "Represje, prowokacje i zbrodnie w kalendarium roku 1966.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "opor-1966",
+   "nazwa": "Opór, protesty i działalność obywatelska 1966",
+   "opis": "Opór, protesty i działalność obywatelska w kalendarium roku 1966.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "katastrofy-1966",
+   "nazwa": "Katastrofy i klęski 1966",
+   "opis": "Katastrofy i klęski w kalendarium roku 1966.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "represje-1967",
+   "nazwa": "Represje, prowokacje i zbrodnie 1967",
+   "opis": "Represje, prowokacje i zbrodnie w kalendarium roku 1967.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "konflikty-1967",
+   "nazwa": "Konflikty i działania zbrojne 1967",
+   "opis": "Konflikty i działania zbrojne w kalendarium roku 1967.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "dyplomacja-1967",
+   "nazwa": "Polityka i dyplomacja 1967",
+   "opis": "Polityka i dyplomacja w kalendarium roku 1967.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "katastrofy-1967",
+   "nazwa": "Katastrofy i klęski 1967",
+   "opis": "Katastrofy i klęski w kalendarium roku 1967.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "opor-1967",
+   "nazwa": "Opór, protesty i działalność obywatelska 1967",
+   "opis": "Opór, protesty i działalność obywatelska w kalendarium roku 1967.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "morze-1967",
+   "nazwa": "Wydarzenia na morzu 1967",
+   "opis": "Wydarzenia na morzu w kalendarium roku 1967.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "kultura-1967",
+   "nazwa": "Kultura i sport 1967",
+   "opis": "Kultura i sport w kalendarium roku 1967.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "nauka-1967",
+   "nazwa": "Nauka i technika 1967",
+   "opis": "Nauka i technika w kalendarium roku 1967.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "gospodarka-1967",
+   "nazwa": "Gospodarka i surowce 1967",
+   "opis": "Gospodarka i surowce w kalendarium roku 1967.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "dyplomacja-1968",
+   "nazwa": "Polityka i dyplomacja 1968",
+   "opis": "Polityka i dyplomacja w kalendarium roku 1968.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "represje-1968",
+   "nazwa": "Represje, prowokacje i zbrodnie 1968",
+   "opis": "Represje, prowokacje i zbrodnie w kalendarium roku 1968.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "konflikty-1968",
+   "nazwa": "Konflikty i działania zbrojne 1968",
+   "opis": "Konflikty i działania zbrojne w kalendarium roku 1968.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "morze-1968",
+   "nazwa": "Wydarzenia na morzu 1968",
+   "opis": "Wydarzenia na morzu w kalendarium roku 1968.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "kultura-1968",
+   "nazwa": "Kultura i sport 1968",
+   "opis": "Kultura i sport w kalendarium roku 1968.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "opor-1968",
+   "nazwa": "Opór, protesty i działalność obywatelska 1968",
+   "opis": "Opór, protesty i działalność obywatelska w kalendarium roku 1968.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "nauka-1968",
+   "nazwa": "Nauka i technika 1968",
+   "opis": "Nauka i technika w kalendarium roku 1968.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "gospodarka-1968",
+   "nazwa": "Gospodarka i surowce 1968",
+   "opis": "Gospodarka i surowce w kalendarium roku 1968.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "katastrofy-1968",
+   "nazwa": "Katastrofy i klęski 1968",
+   "opis": "Katastrofy i klęski w kalendarium roku 1968.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "opor-1969",
+   "nazwa": "Opór, protesty i działalność obywatelska 1969",
+   "opis": "Opór, protesty i działalność obywatelska w kalendarium roku 1969.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "dyplomacja-1969",
+   "nazwa": "Polityka i dyplomacja 1969",
+   "opis": "Polityka i dyplomacja w kalendarium roku 1969.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "morze-1969",
+   "nazwa": "Wydarzenia na morzu 1969",
+   "opis": "Wydarzenia na morzu w kalendarium roku 1969.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "nauka-1969",
+   "nazwa": "Nauka i technika 1969",
+   "opis": "Nauka i technika w kalendarium roku 1969.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "konflikty-1969",
+   "nazwa": "Konflikty i działania zbrojne 1969",
+   "opis": "Konflikty i działania zbrojne w kalendarium roku 1969.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "represje-1969",
+   "nazwa": "Represje, prowokacje i zbrodnie 1969",
+   "opis": "Represje, prowokacje i zbrodnie w kalendarium roku 1969.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "katastrofy-1969",
+   "nazwa": "Katastrofy i klęski 1969",
+   "opis": "Katastrofy i klęski w kalendarium roku 1969.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "gospodarka-1969",
+   "nazwa": "Gospodarka i surowce 1969",
+   "opis": "Gospodarka i surowce w kalendarium roku 1969.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "kultura-1969",
+   "nazwa": "Kultura i sport 1969",
+   "opis": "Kultura i sport w kalendarium roku 1969.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "konflikty-1970",
+   "nazwa": "Konflikty i działania zbrojne 1970",
+   "opis": "Konflikty i działania zbrojne w kalendarium roku 1970.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "nauka-1970",
+   "nazwa": "Nauka i technika 1970",
+   "opis": "Nauka i technika w kalendarium roku 1970.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "represje-1970",
+   "nazwa": "Represje, prowokacje i zbrodnie 1970",
+   "opis": "Represje, prowokacje i zbrodnie w kalendarium roku 1970.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "dyplomacja-1970",
+   "nazwa": "Polityka i dyplomacja 1970",
+   "opis": "Polityka i dyplomacja w kalendarium roku 1970.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "kultura-1970",
+   "nazwa": "Kultura i sport 1970",
+   "opis": "Kultura i sport w kalendarium roku 1970.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "opor-1970",
+   "nazwa": "Opór, protesty i działalność obywatelska 1970",
+   "opis": "Opór, protesty i działalność obywatelska w kalendarium roku 1970.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "katastrofy-1970",
+   "nazwa": "Katastrofy i klęski 1970",
+   "opis": "Katastrofy i klęski w kalendarium roku 1970.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "gospodarka-1970",
+   "nazwa": "Gospodarka i surowce 1970",
+   "opis": "Gospodarka i surowce w kalendarium roku 1970.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "konflikty-1971",
+   "nazwa": "Konflikty i działania zbrojne 1971",
+   "opis": "Konflikty i działania zbrojne w kalendarium roku 1971.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "nauka-1971",
+   "nazwa": "Nauka i technika 1971",
+   "opis": "Nauka i technika w kalendarium roku 1971.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "dyplomacja-1971",
+   "nazwa": "Polityka i dyplomacja 1971",
+   "opis": "Polityka i dyplomacja w kalendarium roku 1971.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "opor-1971",
+   "nazwa": "Opór, protesty i działalność obywatelska 1971",
+   "opis": "Opór, protesty i działalność obywatelska w kalendarium roku 1971.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "gospodarka-1971",
+   "nazwa": "Gospodarka i surowce 1971",
+   "opis": "Gospodarka i surowce w kalendarium roku 1971.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "represje-1971",
+   "nazwa": "Represje, prowokacje i zbrodnie 1971",
+   "opis": "Represje, prowokacje i zbrodnie w kalendarium roku 1971.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "katastrofy-1971",
+   "nazwa": "Katastrofy i klęski 1971",
+   "opis": "Katastrofy i klęski w kalendarium roku 1971.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "morze-1971",
+   "nazwa": "Wydarzenia na morzu 1971",
+   "opis": "Wydarzenia na morzu w kalendarium roku 1971.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "dyplomacja-1972",
+   "nazwa": "Polityka i dyplomacja 1972",
+   "opis": "Polityka i dyplomacja w kalendarium roku 1972.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "konflikty-1972",
+   "nazwa": "Konflikty i działania zbrojne 1972",
+   "opis": "Konflikty i działania zbrojne w kalendarium roku 1972.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "represje-1972",
+   "nazwa": "Represje, prowokacje i zbrodnie 1972",
+   "opis": "Represje, prowokacje i zbrodnie w kalendarium roku 1972.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "kultura-1972",
+   "nazwa": "Kultura i sport 1972",
+   "opis": "Kultura i sport w kalendarium roku 1972.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "gospodarka-1972",
+   "nazwa": "Gospodarka i surowce 1972",
+   "opis": "Gospodarka i surowce w kalendarium roku 1972.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "nauka-1972",
+   "nazwa": "Nauka i technika 1972",
+   "opis": "Nauka i technika w kalendarium roku 1972.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "opor-1972",
+   "nazwa": "Opór, protesty i działalność obywatelska 1972",
+   "opis": "Opór, protesty i działalność obywatelska w kalendarium roku 1972.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "katastrofy-1972",
+   "nazwa": "Katastrofy i klęski 1972",
+   "opis": "Katastrofy i klęski w kalendarium roku 1972.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "dyplomacja-1973",
+   "nazwa": "Polityka i dyplomacja 1973",
+   "opis": "Polityka i dyplomacja w kalendarium roku 1973.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "opor-1973",
+   "nazwa": "Opór, protesty i działalność obywatelska 1973",
+   "opis": "Opór, protesty i działalność obywatelska w kalendarium roku 1973.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "represje-1973",
+   "nazwa": "Represje, prowokacje i zbrodnie 1973",
+   "opis": "Represje, prowokacje i zbrodnie w kalendarium roku 1973.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "katastrofy-1973",
+   "nazwa": "Katastrofy i klęski 1973",
+   "opis": "Katastrofy i klęski w kalendarium roku 1973.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "gospodarka-1973",
+   "nazwa": "Gospodarka i surowce 1973",
+   "opis": "Gospodarka i surowce w kalendarium roku 1973.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "nauka-1973",
+   "nazwa": "Nauka i technika 1973",
+   "opis": "Nauka i technika w kalendarium roku 1973.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "konflikty-1973",
+   "nazwa": "Konflikty i działania zbrojne 1973",
+   "opis": "Konflikty i działania zbrojne w kalendarium roku 1973.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "kultura-1973",
+   "nazwa": "Kultura i sport 1973",
+   "opis": "Kultura i sport w kalendarium roku 1973.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "opor-1974",
+   "nazwa": "Opór, protesty i działalność obywatelska 1974",
+   "opis": "Opór, protesty i działalność obywatelska w kalendarium roku 1974.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "dyplomacja-1974",
+   "nazwa": "Polityka i dyplomacja 1974",
+   "opis": "Polityka i dyplomacja w kalendarium roku 1974.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "morze-1974",
+   "nazwa": "Wydarzenia na morzu 1974",
+   "opis": "Wydarzenia na morzu w kalendarium roku 1974.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "katastrofy-1974",
+   "nazwa": "Katastrofy i klęski 1974",
+   "opis": "Katastrofy i klęski w kalendarium roku 1974.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "konflikty-1974",
+   "nazwa": "Konflikty i działania zbrojne 1974",
+   "opis": "Konflikty i działania zbrojne w kalendarium roku 1974.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "gospodarka-1974",
+   "nazwa": "Gospodarka i surowce 1974",
+   "opis": "Gospodarka i surowce w kalendarium roku 1974.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "nauka-1974",
+   "nazwa": "Nauka i technika 1974",
+   "opis": "Nauka i technika w kalendarium roku 1974.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "dyplomacja-1975",
+   "nazwa": "Polityka i dyplomacja 1975",
+   "opis": "Polityka i dyplomacja w kalendarium roku 1975.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "katastrofy-1975",
+   "nazwa": "Katastrofy i klęski 1975",
+   "opis": "Katastrofy i klęski w kalendarium roku 1975.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "konflikty-1975",
+   "nazwa": "Konflikty i działania zbrojne 1975",
+   "opis": "Konflikty i działania zbrojne w kalendarium roku 1975.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "nauka-1975",
+   "nazwa": "Nauka i technika 1975",
+   "opis": "Nauka i technika w kalendarium roku 1975.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "represje-1975",
+   "nazwa": "Represje, prowokacje i zbrodnie 1975",
+   "opis": "Represje, prowokacje i zbrodnie w kalendarium roku 1975.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "morze-1975",
+   "nazwa": "Wydarzenia na morzu 1975",
+   "opis": "Wydarzenia na morzu w kalendarium roku 1975.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "opor-1975",
+   "nazwa": "Opór, protesty i działalność obywatelska 1975",
+   "opis": "Opór, protesty i działalność obywatelska w kalendarium roku 1975.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "gospodarka-1975",
+   "nazwa": "Gospodarka i surowce 1975",
+   "opis": "Gospodarka i surowce w kalendarium roku 1975.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "dyplomacja-1976",
+   "nazwa": "Polityka i dyplomacja 1976",
+   "opis": "Polityka i dyplomacja w kalendarium roku 1976.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "gospodarka-1976",
+   "nazwa": "Gospodarka i surowce 1976",
+   "opis": "Gospodarka i surowce w kalendarium roku 1976.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "konflikty-1976",
+   "nazwa": "Konflikty i działania zbrojne 1976",
+   "opis": "Konflikty i działania zbrojne w kalendarium roku 1976.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "nauka-1976",
+   "nazwa": "Nauka i technika 1976",
+   "opis": "Nauka i technika w kalendarium roku 1976.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "katastrofy-1976",
+   "nazwa": "Katastrofy i klęski 1976",
+   "opis": "Katastrofy i klęski w kalendarium roku 1976.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "represje-1976",
+   "nazwa": "Represje, prowokacje i zbrodnie 1976",
+   "opis": "Represje, prowokacje i zbrodnie w kalendarium roku 1976.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "opor-1976",
+   "nazwa": "Opór, protesty i działalność obywatelska 1976",
+   "opis": "Opór, protesty i działalność obywatelska w kalendarium roku 1976.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "kultura-1976",
+   "nazwa": "Kultura i sport 1976",
+   "opis": "Kultura i sport w kalendarium roku 1976.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "opor-1977",
+   "nazwa": "Opór, protesty i działalność obywatelska 1977",
+   "opis": "Opór, protesty i działalność obywatelska w kalendarium roku 1977.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "dyplomacja-1977",
+   "nazwa": "Polityka i dyplomacja 1977",
+   "opis": "Polityka i dyplomacja w kalendarium roku 1977.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "konflikty-1977",
+   "nazwa": "Konflikty i działania zbrojne 1977",
+   "opis": "Konflikty i działania zbrojne w kalendarium roku 1977.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "morze-1977",
+   "nazwa": "Wydarzenia na morzu 1977",
+   "opis": "Wydarzenia na morzu w kalendarium roku 1977.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "nauka-1977",
+   "nazwa": "Nauka i technika 1977",
+   "opis": "Nauka i technika w kalendarium roku 1977.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "katastrofy-1977",
+   "nazwa": "Katastrofy i klęski 1977",
+   "opis": "Katastrofy i klęski w kalendarium roku 1977.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "represje-1977",
+   "nazwa": "Represje, prowokacje i zbrodnie 1977",
+   "opis": "Represje, prowokacje i zbrodnie w kalendarium roku 1977.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "gospodarka-1977",
+   "nazwa": "Gospodarka i surowce 1977",
+   "opis": "Gospodarka i surowce w kalendarium roku 1977.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "kultura-1977",
+   "nazwa": "Kultura i sport 1977",
+   "opis": "Kultura i sport w kalendarium roku 1977.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "dyplomacja-1978",
+   "nazwa": "Polityka i dyplomacja 1978",
+   "opis": "Polityka i dyplomacja w kalendarium roku 1978.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "opor-1978",
+   "nazwa": "Opór, protesty i działalność obywatelska 1978",
+   "opis": "Opór, protesty i działalność obywatelska w kalendarium roku 1978.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "katastrofy-1978",
+   "nazwa": "Katastrofy i klęski 1978",
+   "opis": "Katastrofy i klęski w kalendarium roku 1978.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "represje-1978",
+   "nazwa": "Represje, prowokacje i zbrodnie 1978",
+   "opis": "Represje, prowokacje i zbrodnie w kalendarium roku 1978.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "nauka-1978",
+   "nazwa": "Nauka i technika 1978",
+   "opis": "Nauka i technika w kalendarium roku 1978.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "konflikty-1978",
+   "nazwa": "Konflikty i działania zbrojne 1978",
+   "opis": "Konflikty i działania zbrojne w kalendarium roku 1978.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "morze-1978",
+   "nazwa": "Wydarzenia na morzu 1978",
+   "opis": "Wydarzenia na morzu w kalendarium roku 1978.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "gospodarka-1978",
+   "nazwa": "Gospodarka i surowce 1978",
+   "opis": "Gospodarka i surowce w kalendarium roku 1978.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "dyplomacja-1979",
+   "nazwa": "Polityka i dyplomacja 1979",
+   "opis": "Polityka i dyplomacja w kalendarium roku 1979.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "konflikty-1979",
+   "nazwa": "Konflikty i działania zbrojne 1979",
+   "opis": "Konflikty i działania zbrojne w kalendarium roku 1979.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "opor-1979",
+   "nazwa": "Opór, protesty i działalność obywatelska 1979",
+   "opis": "Opór, protesty i działalność obywatelska w kalendarium roku 1979.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "kultura-1979",
+   "nazwa": "Kultura i sport 1979",
+   "opis": "Kultura i sport w kalendarium roku 1979.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "nauka-1979",
+   "nazwa": "Nauka i technika 1979",
+   "opis": "Nauka i technika w kalendarium roku 1979.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "gospodarka-1979",
+   "nazwa": "Gospodarka i surowce 1979",
+   "opis": "Gospodarka i surowce w kalendarium roku 1979.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "katastrofy-1979",
+   "nazwa": "Katastrofy i klęski 1979",
+   "opis": "Katastrofy i klęski w kalendarium roku 1979.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "represje-1979",
+   "nazwa": "Represje, prowokacje i zbrodnie 1979",
+   "opis": "Represje, prowokacje i zbrodnie w kalendarium roku 1979.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "gospodarka-1980",
+   "nazwa": "Gospodarka i surowce 1980",
+   "opis": "Gospodarka i surowce w kalendarium roku 1980.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "dyplomacja-1980",
+   "nazwa": "Polityka i dyplomacja 1980",
+   "opis": "Polityka i dyplomacja w kalendarium roku 1980.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "represje-1980",
+   "nazwa": "Represje, prowokacje i zbrodnie 1980",
+   "opis": "Represje, prowokacje i zbrodnie w kalendarium roku 1980.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "kultura-1980",
+   "nazwa": "Kultura i sport 1980",
+   "opis": "Kultura i sport w kalendarium roku 1980.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "konflikty-1980",
+   "nazwa": "Konflikty i działania zbrojne 1980",
+   "opis": "Konflikty i działania zbrojne w kalendarium roku 1980.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "opor-1980",
+   "nazwa": "Opór, protesty i działalność obywatelska 1980",
+   "opis": "Opór, protesty i działalność obywatelska w kalendarium roku 1980.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "morze-1980",
+   "nazwa": "Wydarzenia na morzu 1980",
+   "opis": "Wydarzenia na morzu w kalendarium roku 1980.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "nauka-1980",
+   "nazwa": "Nauka i technika 1980",
+   "opis": "Nauka i technika w kalendarium roku 1980.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "katastrofy-1980",
+   "nazwa": "Katastrofy i klęski 1980",
+   "opis": "Katastrofy i klęski w kalendarium roku 1980.",
+   "nadrzedna": "nad-nauka"
+  },
+  {
+   "id": "afryka-1951",
+   "nazwa": "Administracje i powiernictwo w Afryce",
+   "opis": "Zarząd brytyjski Erytrei oraz terytorium powiernicze Somalii.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1951",
+   "nazwa": "Bliski Wschód w 1951 r.",
+   "opis": "Gaza, Zachodni Brzeg i brytyjska obecność wojskowa nad Kanałem Sueskim.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "chiny-1951",
+   "nazwa": "Chiny, Tajwan i Tybet w 1951 r.",
+   "opis": "Obszary pod kontrolą Republiki Chińskiej oraz ruchy wojsk w Tybecie i na pograniczu Birmy.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "okupacja-azji-1951",
+   "nazwa": "Okupacje i obszary kontroli w Azji",
+   "opis": "Administracja okupacyjna Japonii oraz obszary kontroli w Tybecie i Indochinach.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-1951",
+   "nazwa": "Okupacje i zmiany terytorialne w Europie",
+   "opis": "Przejściowe administracje i rozstrzygnięcia terytorialne utrzymane w 1951 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1951",
+   "nazwa": "Niemcy i Austria pod nadzorem alianckim",
+   "opis": "Statut okupacyjny RFN, status Saary, sektory Berlina oraz strefy okupacyjne Austrii.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "podzial-indii-1951",
+   "nazwa": "Kaszmir po podziale Indii",
+   "opis": "Obszary pod kontrolą Indii i Pakistanu po wytyczeniu linii przerwania ognia w 1949 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "wplywy-1951",
+   "nazwa": "Strefy wpływów w 1951 r.",
+   "opis": "Zależności polityczne i wojskowe w Europie, Azji i na Bliskim Wschodzie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "indochiny-1951",
+   "nazwa": "Wojna indochińska w 1951 r.",
+   "opis": "Działania wojsk francuskich i Viet Minhu na północy Wietnamu.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "afryka-1952",
+   "nazwa": "Afryka w 1952 r.",
+   "opis": "Administracje terytorialne i terytoria powiernicze w Afryce.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1952",
+   "nazwa": "Bliski Wschód w 1952 r.",
+   "opis": "Zmiany terytorialne i administracja na Bliskim Wschodzie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "chiny-1952",
+   "nazwa": "Chiny, Tajwan i Tybet w 1952 r.",
+   "opis": "Obszary kontroli i ruchy wojsk w Chinach, Tybecie i wokół Tajwanu.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "okupacja-azji-1952",
+   "nazwa": "Okupacje i obszary kontroli w Azji w 1952 r.",
+   "opis": "Administracje i obszary kontroli w Azji.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-1952",
+   "nazwa": "Okupacje i zmiany terytorialne w Europie w 1952 r.",
+   "opis": "Administracje i rozstrzygnięcia terytorialne w Europie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1952",
+   "nazwa": "Niemcy i Austria pod nadzorem alianckim w 1952 r.",
+   "opis": "Status Niemiec, Saary i sektory Berlina oraz administracja Austrii.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "podzial-indii-1952",
+   "nazwa": "Kaszmir po podziale Indii w 1952 r.",
+   "opis": "Obszary pod kontrolą Indii i Pakistanu.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "wplywy-1952",
+   "nazwa": "Strefy wpływów w 1952 r.",
+   "opis": "Zależności polityczne i wojskowe.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "indochiny-1952",
+   "nazwa": "Indochiny w 1952 r.",
+   "opis": "Obszary kontroli i ruchy wojsk w Indochinach.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "afryka-1953",
+   "nazwa": "Afryka w 1953 r.",
+   "opis": "Administracje terytorialne i terytoria powiernicze w Afryce.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1953",
+   "nazwa": "Bliski Wschód w 1953 r.",
+   "opis": "Zmiany terytorialne i administracja na Bliskim Wschodzie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "chiny-1953",
+   "nazwa": "Chiny, Tajwan i Tybet w 1953 r.",
+   "opis": "Obszary kontroli i ruchy wojsk w Chinach, Tybecie i wokół Tajwanu.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "okupacja-azji-1953",
+   "nazwa": "Okupacje i obszary kontroli w Azji w 1953 r.",
+   "opis": "Administracje i obszary kontroli w Azji.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-1953",
+   "nazwa": "Okupacje i zmiany terytorialne w Europie w 1953 r.",
+   "opis": "Administracje i rozstrzygnięcia terytorialne w Europie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1953",
+   "nazwa": "Niemcy i Austria pod nadzorem alianckim w 1953 r.",
+   "opis": "Status Niemiec, Saary i sektory Berlina oraz administracja Austrii.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "podzial-indii-1953",
+   "nazwa": "Kaszmir po podziale Indii w 1953 r.",
+   "opis": "Obszary pod kontrolą Indii i Pakistanu.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "wplywy-1953",
+   "nazwa": "Strefy wpływów w 1953 r.",
+   "opis": "Zależności polityczne i wojskowe.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "indochiny-1953",
+   "nazwa": "Indochiny w 1953 r.",
+   "opis": "Obszary kontroli i ruchy wojsk w Indochinach.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "afryka-1954",
+   "nazwa": "Afryka w 1954 r.",
+   "opis": "Administracje terytorialne i terytoria powiernicze w Afryce.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1954",
+   "nazwa": "Bliski Wschód w 1954 r.",
+   "opis": "Zmiany terytorialne i administracja na Bliskim Wschodzie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "chiny-1954",
+   "nazwa": "Chiny, Tajwan i Tybet w 1954 r.",
+   "opis": "Obszary kontroli i ruchy wojsk w Chinach, Tybecie i wokół Tajwanu.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "okupacja-azji-1954",
+   "nazwa": "Okupacje i obszary kontroli w Azji w 1954 r.",
+   "opis": "Administracje i obszary kontroli w Azji.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-1954",
+   "nazwa": "Okupacje i zmiany terytorialne w Europie w 1954 r.",
+   "opis": "Administracje i rozstrzygnięcia terytorialne w Europie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1954",
+   "nazwa": "Niemcy i Austria pod nadzorem alianckim w 1954 r.",
+   "opis": "Status Niemiec, Saary i sektory Berlina oraz administracja Austrii.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "podzial-indii-1954",
+   "nazwa": "Kaszmir po podziale Indii w 1954 r.",
+   "opis": "Obszary pod kontrolą Indii i Pakistanu.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "wplywy-1954",
+   "nazwa": "Strefy wpływów w 1954 r.",
+   "opis": "Zależności polityczne i wojskowe.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "indochiny-1954",
+   "nazwa": "Indochiny w 1954 r.",
+   "opis": "Obszary kontroli i ruchy wojsk w Indochinach.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "afryka-1955",
+   "nazwa": "Afryka w 1955 r.",
+   "opis": "Administracje terytorialne i terytoria powiernicze w Afryce.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1955",
+   "nazwa": "Bliski Wschód w 1955 r.",
+   "opis": "Zmiany terytorialne i administracja na Bliskim Wschodzie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "chiny-1955",
+   "nazwa": "Chiny, Tajwan i Tybet w 1955 r.",
+   "opis": "Obszary kontroli i ruchy wojsk w Chinach, Tybecie i wokół Tajwanu.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "okupacja-azji-1955",
+   "nazwa": "Okupacje i obszary kontroli w Azji w 1955 r.",
+   "opis": "Administracje i obszary kontroli w Azji.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-1955",
+   "nazwa": "Okupacje i zmiany terytorialne w Europie w 1955 r.",
+   "opis": "Administracje i rozstrzygnięcia terytorialne w Europie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1955",
+   "nazwa": "Niemcy i Austria pod nadzorem alianckim w 1955 r.",
+   "opis": "Status Niemiec, Saary i sektory Berlina oraz administracja Austrii.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "podzial-indii-1955",
+   "nazwa": "Kaszmir po podziale Indii w 1955 r.",
+   "opis": "Obszary pod kontrolą Indii i Pakistanu.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "wplywy-1955",
+   "nazwa": "Strefy wpływów w 1955 r.",
+   "opis": "Zależności polityczne i wojskowe.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "indochiny-1955",
+   "nazwa": "Indochiny w 1955 r.",
+   "opis": "Obszary kontroli i ruchy wojsk w Indochinach.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "afryka-1956",
+   "nazwa": "Afryka w 1956 r.",
+   "opis": "Administracje terytorialne i terytoria powiernicze w Afryce.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1956",
+   "nazwa": "Bliski Wschód w 1956 r.",
+   "opis": "Zmiany terytorialne i administracja na Bliskim Wschodzie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "chiny-1956",
+   "nazwa": "Chiny, Tajwan i Tybet w 1956 r.",
+   "opis": "Obszary kontroli i ruchy wojsk w Chinach, Tybecie i wokół Tajwanu.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "okupacja-azji-1956",
+   "nazwa": "Okupacje i obszary kontroli w Azji w 1956 r.",
+   "opis": "Administracje i obszary kontroli w Azji.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-1956",
+   "nazwa": "Okupacje i zmiany terytorialne w Europie w 1956 r.",
+   "opis": "Administracje i rozstrzygnięcia terytorialne w Europie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1956",
+   "nazwa": "Niemcy i Austria pod nadzorem alianckim w 1956 r.",
+   "opis": "Status Niemiec, Saary i sektory Berlina oraz administracja Austrii.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "podzial-indii-1956",
+   "nazwa": "Kaszmir po podziale Indii w 1956 r.",
+   "opis": "Obszary pod kontrolą Indii i Pakistanu.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "wplywy-1956",
+   "nazwa": "Strefy wpływów w 1956 r.",
+   "opis": "Zależności polityczne i wojskowe.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "indochiny-1956",
+   "nazwa": "Indochiny w 1956 r.",
+   "opis": "Obszary kontroli i ruchy wojsk w Indochinach.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "afryka-1957",
+   "nazwa": "Afryka w 1957 r.",
+   "opis": "Administracje terytorialne i terytoria powiernicze w Afryce.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1957",
+   "nazwa": "Bliski Wschód w 1957 r.",
+   "opis": "Zmiany terytorialne i administracja na Bliskim Wschodzie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "chiny-1957",
+   "nazwa": "Chiny, Tajwan i Tybet w 1957 r.",
+   "opis": "Obszary kontroli i ruchy wojsk w Chinach, Tybecie i wokół Tajwanu.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "okupacja-azji-1957",
+   "nazwa": "Okupacje i obszary kontroli w Azji w 1957 r.",
+   "opis": "Administracje i obszary kontroli w Azji.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-1957",
+   "nazwa": "Okupacje i zmiany terytorialne w Europie w 1957 r.",
+   "opis": "Administracje i rozstrzygnięcia terytorialne w Europie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1957",
+   "nazwa": "Niemcy i Austria pod nadzorem alianckim w 1957 r.",
+   "opis": "Status Niemiec, Saary i sektory Berlina oraz administracja Austrii.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "podzial-indii-1957",
+   "nazwa": "Kaszmir po podziale Indii w 1957 r.",
+   "opis": "Obszary pod kontrolą Indii i Pakistanu.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "wplywy-1957",
+   "nazwa": "Strefy wpływów w 1957 r.",
+   "opis": "Zależności polityczne i wojskowe.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "indochiny-1957",
+   "nazwa": "Indochiny w 1957 r.",
+   "opis": "Obszary kontroli i ruchy wojsk w Indochinach.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "afryka-1958",
+   "nazwa": "Afryka w 1958 r.",
+   "opis": "Administracje terytorialne i terytoria powiernicze w Afryce.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1958",
+   "nazwa": "Bliski Wschód w 1958 r.",
+   "opis": "Zmiany terytorialne i administracja na Bliskim Wschodzie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "chiny-1958",
+   "nazwa": "Chiny, Tajwan i Tybet w 1958 r.",
+   "opis": "Obszary kontroli i ruchy wojsk w Chinach, Tybecie i wokół Tajwanu.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "okupacja-azji-1958",
+   "nazwa": "Okupacje i obszary kontroli w Azji w 1958 r.",
+   "opis": "Administracje i obszary kontroli w Azji.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-1958",
+   "nazwa": "Okupacje i zmiany terytorialne w Europie w 1958 r.",
+   "opis": "Administracje i rozstrzygnięcia terytorialne w Europie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1958",
+   "nazwa": "Niemcy i Austria pod nadzorem alianckim w 1958 r.",
+   "opis": "Status Niemiec, Saary i sektory Berlina oraz administracja Austrii.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "podzial-indii-1958",
+   "nazwa": "Kaszmir po podziale Indii w 1958 r.",
+   "opis": "Obszary pod kontrolą Indii i Pakistanu.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "wplywy-1958",
+   "nazwa": "Strefy wpływów w 1958 r.",
+   "opis": "Zależności polityczne i wojskowe.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "indochiny-1958",
+   "nazwa": "Indochiny w 1958 r.",
+   "opis": "Obszary kontroli i ruchy wojsk w Indochinach.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "afryka-1959",
+   "nazwa": "Afryka w 1959 r.",
+   "opis": "Administracje terytorialne i terytoria powiernicze w Afryce.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1959",
+   "nazwa": "Bliski Wschód w 1959 r.",
+   "opis": "Zmiany terytorialne i administracja na Bliskim Wschodzie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "chiny-1959",
+   "nazwa": "Chiny, Tajwan i Tybet w 1959 r.",
+   "opis": "Obszary kontroli i ruchy wojsk w Chinach, Tybecie i wokół Tajwanu.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "okupacja-azji-1959",
+   "nazwa": "Okupacje i obszary kontroli w Azji w 1959 r.",
+   "opis": "Administracje i obszary kontroli w Azji.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-1959",
+   "nazwa": "Okupacje i zmiany terytorialne w Europie w 1959 r.",
+   "opis": "Administracje i rozstrzygnięcia terytorialne w Europie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1959",
+   "nazwa": "Niemcy i Austria pod nadzorem alianckim w 1959 r.",
+   "opis": "Status Niemiec, Saary i sektory Berlina oraz administracja Austrii.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "podzial-indii-1959",
+   "nazwa": "Kaszmir po podziale Indii w 1959 r.",
+   "opis": "Obszary pod kontrolą Indii i Pakistanu.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "wplywy-1959",
+   "nazwa": "Strefy wpływów w 1959 r.",
+   "opis": "Zależności polityczne i wojskowe.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "indochiny-1959",
+   "nazwa": "Indochiny w 1959 r.",
+   "opis": "Obszary kontroli i ruchy wojsk w Indochinach.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "afryka-1960",
+   "nazwa": "Afryka w 1960 r.",
+   "opis": "Administracje terytorialne i terytoria powiernicze w Afryce.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1960",
+   "nazwa": "Bliski Wschód w 1960 r.",
+   "opis": "Zmiany terytorialne i administracja na Bliskim Wschodzie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "chiny-1960",
+   "nazwa": "Chiny, Tajwan i Tybet w 1960 r.",
+   "opis": "Obszary kontroli i ruchy wojsk w Chinach, Tybecie i wokół Tajwanu.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "okupacja-azji-1960",
+   "nazwa": "Okupacje i obszary kontroli w Azji w 1960 r.",
+   "opis": "Administracje i obszary kontroli w Azji.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-1960",
+   "nazwa": "Okupacje i zmiany terytorialne w Europie w 1960 r.",
+   "opis": "Administracje i rozstrzygnięcia terytorialne w Europie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1960",
+   "nazwa": "Niemcy i Austria pod nadzorem alianckim w 1960 r.",
+   "opis": "Status Niemiec, Saary i sektory Berlina oraz administracja Austrii.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "podzial-indii-1960",
+   "nazwa": "Kaszmir po podziale Indii w 1960 r.",
+   "opis": "Obszary pod kontrolą Indii i Pakistanu.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "wplywy-1960",
+   "nazwa": "Strefy wpływów w 1960 r.",
+   "opis": "Zależności polityczne i wojskowe.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "indochiny-1960",
+   "nazwa": "Indochiny w 1960 r.",
+   "opis": "Obszary kontroli i ruchy wojsk w Indochinach.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "afryka-1961",
+   "nazwa": "Afryka w 1961 r.",
+   "opis": "Administracje terytorialne i terytoria powiernicze w Afryce.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1961",
+   "nazwa": "Bliski Wschód w 1961 r.",
+   "opis": "Zmiany terytorialne i administracja na Bliskim Wschodzie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "chiny-1961",
+   "nazwa": "Chiny, Tajwan i Tybet w 1961 r.",
+   "opis": "Obszary kontroli i ruchy wojsk w Chinach, Tybecie i wokół Tajwanu.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "okupacja-azji-1961",
+   "nazwa": "Okupacje i obszary kontroli w Azji w 1961 r.",
+   "opis": "Administracje i obszary kontroli w Azji.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-1961",
+   "nazwa": "Okupacje i zmiany terytorialne w Europie w 1961 r.",
+   "opis": "Administracje i rozstrzygnięcia terytorialne w Europie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1961",
+   "nazwa": "Niemcy i Austria pod nadzorem alianckim w 1961 r.",
+   "opis": "Status Niemiec, Saary i sektory Berlina oraz administracja Austrii.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "podzial-indii-1961",
+   "nazwa": "Kaszmir po podziale Indii w 1961 r.",
+   "opis": "Obszary pod kontrolą Indii i Pakistanu.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "wplywy-1961",
+   "nazwa": "Strefy wpływów w 1961 r.",
+   "opis": "Zależności polityczne i wojskowe.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "indochiny-1961",
+   "nazwa": "Indochiny w 1961 r.",
+   "opis": "Obszary kontroli i ruchy wojsk w Indochinach.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "afryka-1962",
+   "nazwa": "Afryka w 1962 r.",
+   "opis": "Administracje terytorialne i terytoria powiernicze w Afryce.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1962",
+   "nazwa": "Bliski Wschód w 1962 r.",
+   "opis": "Zmiany terytorialne i administracja na Bliskim Wschodzie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "chiny-1962",
+   "nazwa": "Chiny, Tajwan i Tybet w 1962 r.",
+   "opis": "Obszary kontroli i ruchy wojsk w Chinach, Tybecie i wokół Tajwanu.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "okupacja-azji-1962",
+   "nazwa": "Okupacje i obszary kontroli w Azji w 1962 r.",
+   "opis": "Administracje i obszary kontroli w Azji.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-1962",
+   "nazwa": "Okupacje i zmiany terytorialne w Europie w 1962 r.",
+   "opis": "Administracje i rozstrzygnięcia terytorialne w Europie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1962",
+   "nazwa": "Niemcy i Austria pod nadzorem alianckim w 1962 r.",
+   "opis": "Status Niemiec, Saary i sektory Berlina oraz administracja Austrii.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "podzial-indii-1962",
+   "nazwa": "Kaszmir po podziale Indii w 1962 r.",
+   "opis": "Obszary pod kontrolą Indii i Pakistanu.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "wplywy-1962",
+   "nazwa": "Strefy wpływów w 1962 r.",
+   "opis": "Zależności polityczne i wojskowe.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "indochiny-1962",
+   "nazwa": "Indochiny w 1962 r.",
+   "opis": "Obszary kontroli i ruchy wojsk w Indochinach.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "afryka-1963",
+   "nazwa": "Afryka w 1963 r.",
+   "opis": "Administracje terytorialne i terytoria powiernicze w Afryce.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1963",
+   "nazwa": "Bliski Wschód w 1963 r.",
+   "opis": "Zmiany terytorialne i administracja na Bliskim Wschodzie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "chiny-1963",
+   "nazwa": "Chiny, Tajwan i Tybet w 1963 r.",
+   "opis": "Obszary kontroli i ruchy wojsk w Chinach, Tybecie i wokół Tajwanu.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "okupacja-azji-1963",
+   "nazwa": "Okupacje i obszary kontroli w Azji w 1963 r.",
+   "opis": "Administracje i obszary kontroli w Azji.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-1963",
+   "nazwa": "Okupacje i zmiany terytorialne w Europie w 1963 r.",
+   "opis": "Administracje i rozstrzygnięcia terytorialne w Europie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1963",
+   "nazwa": "Niemcy i Austria pod nadzorem alianckim w 1963 r.",
+   "opis": "Status Niemiec, Saary i sektory Berlina oraz administracja Austrii.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "podzial-indii-1963",
+   "nazwa": "Kaszmir po podziale Indii w 1963 r.",
+   "opis": "Obszary pod kontrolą Indii i Pakistanu.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "wplywy-1963",
+   "nazwa": "Strefy wpływów w 1963 r.",
+   "opis": "Zależności polityczne i wojskowe.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "indochiny-1963",
+   "nazwa": "Indochiny w 1963 r.",
+   "opis": "Obszary kontroli i ruchy wojsk w Indochinach.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "afryka-1964",
+   "nazwa": "Afryka w 1964 r.",
+   "opis": "Administracje terytorialne i terytoria powiernicze w Afryce.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1964",
+   "nazwa": "Bliski Wschód w 1964 r.",
+   "opis": "Zmiany terytorialne i administracja na Bliskim Wschodzie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "chiny-1964",
+   "nazwa": "Chiny, Tajwan i Tybet w 1964 r.",
+   "opis": "Obszary kontroli i ruchy wojsk w Chinach, Tybecie i wokół Tajwanu.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "okupacja-azji-1964",
+   "nazwa": "Okupacje i obszary kontroli w Azji w 1964 r.",
+   "opis": "Administracje i obszary kontroli w Azji.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-1964",
+   "nazwa": "Okupacje i zmiany terytorialne w Europie w 1964 r.",
+   "opis": "Administracje i rozstrzygnięcia terytorialne w Europie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1964",
+   "nazwa": "Niemcy i Austria pod nadzorem alianckim w 1964 r.",
+   "opis": "Status Niemiec, Saary i sektory Berlina oraz administracja Austrii.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "podzial-indii-1964",
+   "nazwa": "Kaszmir po podziale Indii w 1964 r.",
+   "opis": "Obszary pod kontrolą Indii i Pakistanu.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "wplywy-1964",
+   "nazwa": "Strefy wpływów w 1964 r.",
+   "opis": "Zależności polityczne i wojskowe.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "indochiny-1964",
+   "nazwa": "Indochiny w 1964 r.",
+   "opis": "Obszary kontroli i ruchy wojsk w Indochinach.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "afryka-1965",
+   "nazwa": "Afryka w 1965 r.",
+   "opis": "Administracje terytorialne i terytoria powiernicze w Afryce.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1965",
+   "nazwa": "Bliski Wschód w 1965 r.",
+   "opis": "Zmiany terytorialne i administracja na Bliskim Wschodzie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "chiny-1965",
+   "nazwa": "Chiny, Tajwan i Tybet w 1965 r.",
+   "opis": "Obszary kontroli i ruchy wojsk w Chinach, Tybecie i wokół Tajwanu.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "okupacja-azji-1965",
+   "nazwa": "Okupacje i obszary kontroli w Azji w 1965 r.",
+   "opis": "Administracje i obszary kontroli w Azji.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-1965",
+   "nazwa": "Okupacje i zmiany terytorialne w Europie w 1965 r.",
+   "opis": "Administracje i rozstrzygnięcia terytorialne w Europie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1965",
+   "nazwa": "Niemcy i Austria pod nadzorem alianckim w 1965 r.",
+   "opis": "Status Niemiec, Saary i sektory Berlina oraz administracja Austrii.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "podzial-indii-1965",
+   "nazwa": "Kaszmir po podziale Indii w 1965 r.",
+   "opis": "Obszary pod kontrolą Indii i Pakistanu.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "wplywy-1965",
+   "nazwa": "Strefy wpływów w 1965 r.",
+   "opis": "Zależności polityczne i wojskowe.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "indochiny-1965",
+   "nazwa": "Indochiny w 1965 r.",
+   "opis": "Obszary kontroli i ruchy wojsk w Indochinach.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "afryka-1966",
+   "nazwa": "Afryka w 1966 r.",
+   "opis": "Administracje terytorialne i terytoria powiernicze w Afryce.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1966",
+   "nazwa": "Bliski Wschód w 1966 r.",
+   "opis": "Zmiany terytorialne i administracja na Bliskim Wschodzie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "chiny-1966",
+   "nazwa": "Chiny, Tajwan i Tybet w 1966 r.",
+   "opis": "Obszary kontroli i ruchy wojsk w Chinach, Tybecie i wokół Tajwanu.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "okupacja-azji-1966",
+   "nazwa": "Okupacje i obszary kontroli w Azji w 1966 r.",
+   "opis": "Administracje i obszary kontroli w Azji.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-1966",
+   "nazwa": "Okupacje i zmiany terytorialne w Europie w 1966 r.",
+   "opis": "Administracje i rozstrzygnięcia terytorialne w Europie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1966",
+   "nazwa": "Niemcy i Austria pod nadzorem alianckim w 1966 r.",
+   "opis": "Status Niemiec, Saary i sektory Berlina oraz administracja Austrii.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "podzial-indii-1966",
+   "nazwa": "Kaszmir po podziale Indii w 1966 r.",
+   "opis": "Obszary pod kontrolą Indii i Pakistanu.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "wplywy-1966",
+   "nazwa": "Strefy wpływów w 1966 r.",
+   "opis": "Zależności polityczne i wojskowe.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "indochiny-1966",
+   "nazwa": "Indochiny w 1966 r.",
+   "opis": "Obszary kontroli i ruchy wojsk w Indochinach.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "afryka-1967",
+   "nazwa": "Afryka w 1967 r.",
+   "opis": "Administracje terytorialne i terytoria powiernicze w Afryce.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1967",
+   "nazwa": "Bliski Wschód w 1967 r.",
+   "opis": "Zmiany terytorialne i administracja na Bliskim Wschodzie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "chiny-1967",
+   "nazwa": "Chiny, Tajwan i Tybet w 1967 r.",
+   "opis": "Obszary kontroli i ruchy wojsk w Chinach, Tybecie i wokół Tajwanu.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "okupacja-azji-1967",
+   "nazwa": "Okupacje i obszary kontroli w Azji w 1967 r.",
+   "opis": "Administracje i obszary kontroli w Azji.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-1967",
+   "nazwa": "Okupacje i zmiany terytorialne w Europie w 1967 r.",
+   "opis": "Administracje i rozstrzygnięcia terytorialne w Europie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1967",
+   "nazwa": "Niemcy i Austria pod nadzorem alianckim w 1967 r.",
+   "opis": "Status Niemiec, Saary i sektory Berlina oraz administracja Austrii.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "podzial-indii-1967",
+   "nazwa": "Kaszmir po podziale Indii w 1967 r.",
+   "opis": "Obszary pod kontrolą Indii i Pakistanu.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "wplywy-1967",
+   "nazwa": "Strefy wpływów w 1967 r.",
+   "opis": "Zależności polityczne i wojskowe.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "indochiny-1967",
+   "nazwa": "Indochiny w 1967 r.",
+   "opis": "Obszary kontroli i ruchy wojsk w Indochinach.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "afryka-1968",
+   "nazwa": "Afryka w 1968 r.",
+   "opis": "Administracje terytorialne i terytoria powiernicze w Afryce.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1968",
+   "nazwa": "Bliski Wschód w 1968 r.",
+   "opis": "Zmiany terytorialne i administracja na Bliskim Wschodzie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "chiny-1968",
+   "nazwa": "Chiny, Tajwan i Tybet w 1968 r.",
+   "opis": "Obszary kontroli i ruchy wojsk w Chinach, Tybecie i wokół Tajwanu.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "okupacja-azji-1968",
+   "nazwa": "Okupacje i obszary kontroli w Azji w 1968 r.",
+   "opis": "Administracje i obszary kontroli w Azji.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-1968",
+   "nazwa": "Okupacje i zmiany terytorialne w Europie w 1968 r.",
+   "opis": "Administracje i rozstrzygnięcia terytorialne w Europie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1968",
+   "nazwa": "Niemcy i Austria pod nadzorem alianckim w 1968 r.",
+   "opis": "Status Niemiec, Saary i sektory Berlina oraz administracja Austrii.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "podzial-indii-1968",
+   "nazwa": "Kaszmir po podziale Indii w 1968 r.",
+   "opis": "Obszary pod kontrolą Indii i Pakistanu.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "wplywy-1968",
+   "nazwa": "Strefy wpływów w 1968 r.",
+   "opis": "Zależności polityczne i wojskowe.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "indochiny-1968",
+   "nazwa": "Indochiny w 1968 r.",
+   "opis": "Obszary kontroli i ruchy wojsk w Indochinach.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "afryka-1969",
+   "nazwa": "Afryka w 1969 r.",
+   "opis": "Administracje terytorialne i terytoria powiernicze w Afryce.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1969",
+   "nazwa": "Bliski Wschód w 1969 r.",
+   "opis": "Zmiany terytorialne i administracja na Bliskim Wschodzie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "chiny-1969",
+   "nazwa": "Chiny, Tajwan i Tybet w 1969 r.",
+   "opis": "Obszary kontroli i ruchy wojsk w Chinach, Tybecie i wokół Tajwanu.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "okupacja-azji-1969",
+   "nazwa": "Okupacje i obszary kontroli w Azji w 1969 r.",
+   "opis": "Administracje i obszary kontroli w Azji.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-1969",
+   "nazwa": "Okupacje i zmiany terytorialne w Europie w 1969 r.",
+   "opis": "Administracje i rozstrzygnięcia terytorialne w Europie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1969",
+   "nazwa": "Niemcy i Austria pod nadzorem alianckim w 1969 r.",
+   "opis": "Status Niemiec, Saary i sektory Berlina oraz administracja Austrii.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "podzial-indii-1969",
+   "nazwa": "Kaszmir po podziale Indii w 1969 r.",
+   "opis": "Obszary pod kontrolą Indii i Pakistanu.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "wplywy-1969",
+   "nazwa": "Strefy wpływów w 1969 r.",
+   "opis": "Zależności polityczne i wojskowe.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "indochiny-1969",
+   "nazwa": "Indochiny w 1969 r.",
+   "opis": "Obszary kontroli i ruchy wojsk w Indochinach.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "afryka-1970",
+   "nazwa": "Afryka w 1970 r.",
+   "opis": "Administracje terytorialne i terytoria powiernicze w Afryce.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1970",
+   "nazwa": "Bliski Wschód w 1970 r.",
+   "opis": "Zmiany terytorialne i administracja na Bliskim Wschodzie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "chiny-1970",
+   "nazwa": "Chiny, Tajwan i Tybet w 1970 r.",
+   "opis": "Obszary kontroli i ruchy wojsk w Chinach, Tybecie i wokół Tajwanu.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "okupacja-azji-1970",
+   "nazwa": "Okupacje i obszary kontroli w Azji w 1970 r.",
+   "opis": "Administracje i obszary kontroli w Azji.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-1970",
+   "nazwa": "Okupacje i zmiany terytorialne w Europie w 1970 r.",
+   "opis": "Administracje i rozstrzygnięcia terytorialne w Europie.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1970",
+   "nazwa": "Niemcy i Austria pod nadzorem alianckim w 1970 r.",
+   "opis": "Status Niemiec, Saary i sektory Berlina oraz administracja Austrii.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "podzial-indii-1970",
+   "nazwa": "Kaszmir po podziale Indii w 1970 r.",
+   "opis": "Obszary pod kontrolą Indii i Pakistanu.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "wplywy-1970",
+   "nazwa": "Strefy wpływów w 1970 r.",
+   "opis": "Zależności polityczne i wojskowe.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "indochiny-1970",
+   "nazwa": "Indochiny w 1970 r.",
+   "opis": "Obszary kontroli i ruchy wojsk w Indochinach.",
+   "nadrzedna": "nad-wojsko"
   }
  ],
  "panstwa": [
@@ -888,7 +3792,9 @@
   {
    "nazwa": "Niemcy",
    "gw": [
-    255
+    255,
+    260,
+    265
    ]
   },
   {
@@ -1212,7 +4118,9 @@
   {
    "nazwa": "Wietnam",
    "gw": [
-    815
+    815,
+    816,
+    817
    ]
   },
   {
@@ -1252,6 +4160,747 @@
    "gw": [
     560
    ]
+  },
+  {
+   "nazwa": "Pakistan",
+   "gw": [
+    770
+   ]
+  },
+  {
+   "nazwa": "Paragwaj",
+   "gw": [
+    150
+   ]
+  },
+  {
+   "nazwa": "Tajwan",
+   "gw": [
+    713
+   ]
+  },
+  {
+   "nazwa": "Madagaskar",
+   "gw": [
+    580
+   ]
+  },
+  {
+   "nazwa": "Palestyna",
+   "gw": [
+    665,
+    6511,
+    6631
+   ]
+  },
+  {
+   "nazwa": "Ghana",
+   "gw": [
+    452
+   ]
+  },
+  {
+   "nazwa": "Senegal",
+   "gw": [
+    433
+   ]
+  },
+  {
+   "nazwa": "Mali",
+   "gw": [
+    432
+   ]
+  },
+  {
+   "nazwa": "Malaje",
+   "gw": [
+    820
+   ]
+  },
+  {
+   "nazwa": "Cejlon",
+   "gw": [
+    780
+   ]
+  },
+  {
+   "nazwa": "Kostaryka",
+   "gw": [
+    94
+   ]
+  },
+  {
+   "nazwa": "Kolumbia",
+   "gw": [
+    100
+   ]
+  },
+  {
+   "nazwa": "Izrael",
+   "gw": [
+    666
+   ]
+  },
+  {
+   "nazwa": "Wenezuela",
+   "gw": [
+    101
+   ]
+  },
+  {
+   "nazwa": "Irlandia",
+   "gw": [
+    205
+   ]
+  },
+  {
+   "nazwa": "Laos",
+   "gw": [
+    812
+   ]
+  },
+  {
+   "nazwa": "Bhutan",
+   "gw": [
+    760
+   ]
+  },
+  {
+   "nazwa": "Kambodża",
+   "gw": [
+    811
+   ]
+  },
+  {
+   "nazwa": "Nigeria",
+   "gw": [
+    475
+   ]
+  },
+  {
+   "nazwa": "Libia",
+   "gw": [
+    620
+   ]
+  },
+  {
+   "nazwa": "Nepal",
+   "gw": [
+    790
+   ]
+  },
+  {
+   "nazwa": "Urugwaj",
+   "gw": [
+    165
+   ]
+  },
+  {
+   "nazwa": "Tybet",
+   "gw": [
+    711
+   ]
+  },
+  {
+   "nazwa": "Somalia",
+   "gw": [
+    520,
+    5200
+   ]
+  },
+  {
+   "nazwa": "Wyspy Marshalla",
+   "gw": []
+  },
+  {
+   "nazwa": "Wyspy Świętego Tomasza i Książęca",
+   "gw": []
+  },
+  {
+   "nazwa": "Bermudy",
+   "gw": []
+  },
+  {
+   "nazwa": "Saara",
+   "gw": []
+  },
+  {
+   "nazwa": "Papua i Nowa Gwinea",
+   "gw": [
+    910
+   ]
+  },
+  {
+   "nazwa": "Sudan",
+   "gw": [
+    625
+   ]
+  },
+  {
+   "nazwa": "Jordania",
+   "gw": [
+    663
+   ]
+  },
+  {
+   "nazwa": "Kenia",
+   "gw": [
+    501
+   ]
+  },
+  {
+   "nazwa": "Bangladesz",
+   "gw": [
+    771
+   ]
+  },
+  {
+   "nazwa": "Gwatemala",
+   "gw": [
+    90
+   ]
+  },
+  {
+   "nazwa": "Portoryko",
+   "gw": [
+    6
+   ]
+  },
+  {
+   "nazwa": "Erytrea",
+   "gw": [
+    531
+   ]
+  },
+  {
+   "nazwa": "Tunezja",
+   "gw": [
+    616
+   ]
+  },
+  {
+   "nazwa": "Maroko",
+   "gw": [
+    600
+   ]
+  },
+  {
+   "nazwa": "Malediwy",
+   "gw": [
+    781
+   ]
+  },
+  {
+   "nazwa": "Federacja Rodezji i Niasy",
+   "gw": [
+    550
+   ]
+  },
+  {
+   "nazwa": "Honduras",
+   "gw": [
+    91
+   ]
+  },
+  {
+   "nazwa": "Haiti",
+   "gw": [
+    41
+   ]
+  },
+  {
+   "nazwa": "Algieria",
+   "gw": [
+    615
+   ]
+  },
+  {
+   "nazwa": "Panama",
+   "gw": [
+    95
+   ]
+  },
+  {
+   "nazwa": "Cypr",
+   "gw": [
+    352
+   ]
+  },
+  {
+   "nazwa": "Sudan Południowy",
+   "gw": [
+    626
+   ]
+  },
+  {
+   "nazwa": "Jemen",
+   "gw": [
+    678
+   ]
+  },
+  {
+   "nazwa": "Nikaragua",
+   "gw": [
+    93
+   ]
+  },
+  {
+   "nazwa": "Kiribati",
+   "gw": []
+  },
+  {
+   "nazwa": "Federacja Indii Zachodnich",
+   "gw": []
+  },
+  {
+   "nazwa": "Katanga",
+   "gw": []
+  },
+  {
+   "nazwa": "Samoa Zachodnie",
+   "gw": []
+  },
+  {
+   "nazwa": "Wyspy Cooka",
+   "gw": []
+  },
+  {
+   "nazwa": "Singapur",
+   "gw": [
+    830
+   ]
+  },
+  {
+   "nazwa": "Sahara Hiszpańska",
+   "gw": [
+    609,
+    610
+   ]
+  },
+  {
+   "nazwa": "Trynidad i Tobago",
+   "gw": [
+    52
+   ]
+  },
+  {
+   "nazwa": "Gwinea",
+   "gw": [
+    438
+   ]
+  },
+  {
+   "nazwa": "Republika Środkowoafrykańska",
+   "gw": [
+    482
+   ]
+  },
+  {
+   "nazwa": "Demokratyczna Republika Konga",
+   "gw": [
+    490
+   ]
+  },
+  {
+   "nazwa": "Benin",
+   "gw": [
+    434
+   ]
+  },
+  {
+   "nazwa": "Burkina Faso",
+   "gw": [
+    439
+   ]
+  },
+  {
+   "nazwa": "Malawi",
+   "gw": [
+    553
+   ]
+  },
+  {
+   "nazwa": "Liberia",
+   "gw": [
+    450
+   ]
+  },
+  {
+   "nazwa": "Rwanda",
+   "gw": [
+    517
+   ]
+  },
+  {
+   "nazwa": "Kamerun",
+   "gw": [
+    471,
+    472
+   ]
+  },
+  {
+   "nazwa": "Togo",
+   "gw": [
+    461
+   ]
+  },
+  {
+   "nazwa": "Niger",
+   "gw": [
+    436
+   ]
+  },
+  {
+   "nazwa": "Wybrzeże Kości Słoniowej",
+   "gw": [
+    437
+   ]
+  },
+  {
+   "nazwa": "Czad",
+   "gw": [
+    483
+   ]
+  },
+  {
+   "nazwa": "Republika Konga",
+   "gw": [
+    484
+   ]
+  },
+  {
+   "nazwa": "Gabon",
+   "gw": [
+    481
+   ]
+  },
+  {
+   "nazwa": "Kuwejt",
+   "gw": [
+    690
+   ]
+  },
+  {
+   "nazwa": "Namibia",
+   "gw": [
+    565
+   ]
+  },
+  {
+   "nazwa": "Mauretania",
+   "gw": [
+    435
+   ]
+  },
+  {
+   "nazwa": "Angola",
+   "gw": [
+    540
+   ]
+  },
+  {
+   "nazwa": "Sierra Leone",
+   "gw": [
+    451
+   ]
+  },
+  {
+   "nazwa": "Dominikana",
+   "gw": [
+    42
+   ]
+  },
+  {
+   "nazwa": "Republika Południowej Afryki",
+   "gw": [
+    560
+   ]
+  },
+  {
+   "nazwa": "Zambia",
+   "gw": [
+    551
+   ]
+  },
+  {
+   "nazwa": "Tanganika",
+   "gw": [
+    510
+   ]
+  },
+  {
+   "nazwa": "Burundi",
+   "gw": [
+    516
+   ]
+  },
+  {
+   "nazwa": "Jamajka",
+   "gw": [
+    51
+   ]
+  },
+  {
+   "nazwa": "Jemen Północny",
+   "gw": [
+    678
+   ]
+  },
+  {
+   "nazwa": "Uganda",
+   "gw": [
+    500
+   ]
+  },
+  {
+   "nazwa": "Brunei",
+   "gw": [
+    835
+   ]
+  },
+  {
+   "nazwa": "Malezja",
+   "gw": [
+    820,
+    823,
+    824
+   ]
+  },
+  {
+   "nazwa": "Bahamy",
+   "gw": [
+    31
+   ]
+  },
+  {
+   "nazwa": "Gwinea Bissau",
+   "gw": [
+    404
+   ]
+  },
+  {
+   "nazwa": "Salwador",
+   "gw": [
+    92
+   ]
+  },
+  {
+   "nazwa": "Macedonia Północna",
+   "gw": [
+    343
+   ]
+  },
+  {
+   "nazwa": "Zanzibar",
+   "gw": [
+    511
+   ]
+  },
+  {
+   "nazwa": "Zimbabwe",
+   "gw": [
+    552
+   ]
+  },
+  {
+   "nazwa": "Tanzania",
+   "gw": [
+    510,
+    511
+   ]
+  },
+  {
+   "nazwa": "Malta",
+   "gw": [
+    338
+   ]
+  },
+  {
+   "nazwa": "Mozambik",
+   "gw": [
+    541
+   ]
+  },
+  {
+   "nazwa": "Gambia",
+   "gw": [
+    420
+   ]
+  },
+  {
+   "nazwa": "Barbados",
+   "gw": [
+    53
+   ]
+  },
+  {
+   "nazwa": "Belize",
+   "gw": [
+    80
+   ]
+  },
+  {
+   "nazwa": "Gujana",
+   "gw": [
+    110
+   ]
+  },
+  {
+   "nazwa": "Surinam",
+   "gw": [
+    115
+   ]
+  },
+  {
+   "nazwa": "Gujana Francuska",
+   "gw": [
+    120
+   ]
+  },
+  {
+   "nazwa": "Republika Zielonego Przylądka",
+   "gw": [
+    402
+   ]
+  },
+  {
+   "nazwa": "Gwinea Równikowa",
+   "gw": [
+    411
+   ]
+  },
+  {
+   "nazwa": "Dżibuti",
+   "gw": [
+    522
+   ]
+  },
+  {
+   "nazwa": "Lesotho",
+   "gw": [
+    570
+   ]
+  },
+  {
+   "nazwa": "Botswana",
+   "gw": [
+    571
+   ]
+  },
+  {
+   "nazwa": "Suazi",
+   "gw": [
+    572
+   ]
+  },
+  {
+   "nazwa": "Komory",
+   "gw": [
+    581
+   ]
+  },
+  {
+   "nazwa": "Mauritius",
+   "gw": [
+    590
+   ]
+  },
+  {
+   "nazwa": "Jemen Południowy",
+   "gw": [
+    680,
+    6801
+   ]
+  },
+  {
+   "nazwa": "Bahrajn",
+   "gw": [
+    692
+   ]
+  },
+  {
+   "nazwa": "Katar",
+   "gw": [
+    694
+   ]
+  },
+  {
+   "nazwa": "Zjednoczone Emiraty Arabskie",
+   "gw": [
+    696
+   ]
+  },
+  {
+   "nazwa": "Oman",
+   "gw": [
+    698
+   ]
+  },
+  {
+   "nazwa": "Afganistan",
+   "gw": [
+    700
+   ]
+  },
+  {
+   "nazwa": "Timor Wschodni",
+   "gw": [
+    860
+   ]
+  },
+  {
+   "nazwa": "Wyspy Salomona",
+   "gw": [
+    940
+   ]
+  },
+  {
+   "nazwa": "Fidżi",
+   "gw": [
+    950
+   ]
+  },
+  {
+   "nazwa": "Polinezja Francuska",
+   "gw": [
+    960
+   ]
+  },
+  {
+   "nazwa": "Dominika",
+   "gw": []
+  },
+  {
+   "nazwa": "Grenada",
+   "gw": []
+  },
+  {
+   "nazwa": "Nauru",
+   "gw": []
+  },
+  {
+   "nazwa": "Niue",
+   "gw": []
+  },
+  {
+   "nazwa": "Saint Lucia",
+   "gw": []
+  },
+  {
+   "nazwa": "Seszele",
+   "gw": []
+  },
+  {
+   "nazwa": "Tonga",
+   "gw": []
+  },
+  {
+   "nazwa": "Tuvalu",
+   "gw": []
+  },
+  {
+   "nazwa": "Vanuatu",
+   "gw": []
   }
  ],
  "ksztalty": {
@@ -9530,6 +13179,2716 @@
     38.8,
     111.8
    ]
+  ],
+  "saara1947": [
+   [
+    49.47,
+    6.35
+   ],
+   [
+    49.52,
+    6.58
+   ],
+   [
+    49.56,
+    6.8
+   ],
+   [
+    49.64,
+    6.95
+   ],
+   [
+    49.62,
+    7.15
+   ],
+   [
+    49.55,
+    7.3
+   ],
+   [
+    49.42,
+    7.42
+   ],
+   [
+    49.3,
+    7.42
+   ],
+   [
+    49.17,
+    7.32
+   ],
+   [
+    49.1,
+    7.1
+   ],
+   [
+    49.14,
+    6.95
+   ],
+   [
+    49.2,
+    6.82
+   ],
+   [
+    49.25,
+    6.66
+   ],
+   [
+    49.38,
+    6.54
+   ]
+  ],
+  "wttA1947": [
+   [
+    45.8,
+    13.57
+   ],
+   [
+    45.82,
+    13.67
+   ],
+   [
+    45.76,
+    13.78
+   ],
+   [
+    45.7,
+    13.84
+   ],
+   [
+    45.64,
+    13.89
+   ],
+   [
+    45.6,
+    13.87
+   ],
+   [
+    45.595,
+    13.78
+   ],
+   [
+    45.59,
+    13.72
+   ],
+   [
+    45.59,
+    13.62
+   ],
+   [
+    45.7,
+    13.58
+   ]
+  ],
+  "wttB1947": [
+   [
+    45.595,
+    13.62
+   ],
+   [
+    45.59,
+    13.72
+   ],
+   [
+    45.595,
+    13.78
+   ],
+   [
+    45.6,
+    13.87
+   ],
+   [
+    45.55,
+    13.93
+   ],
+   [
+    45.47,
+    13.97
+   ],
+   [
+    45.39,
+    13.9
+   ],
+   [
+    45.34,
+    13.78
+   ],
+   [
+    45.31,
+    13.62
+   ],
+   [
+    45.3,
+    13.45
+   ],
+   [
+    45.45,
+    13.42
+   ],
+   [
+    45.53,
+    13.48
+   ]
+  ],
+  "hajdarabad1947": [
+   [
+    20.9,
+    75.3
+   ],
+   [
+    20.4,
+    76.6
+   ],
+   [
+    19.9,
+    77.8
+   ],
+   [
+    19.9,
+    78.6
+   ],
+   [
+    19.6,
+    79.3
+   ],
+   [
+    18.9,
+    79.95
+   ],
+   [
+    18.2,
+    80.4
+   ],
+   [
+    17.6,
+    81.2
+   ],
+   [
+    17.2,
+    81
+   ],
+   [
+    16.8,
+    80.4
+   ],
+   [
+    16.3,
+    79.3
+   ],
+   [
+    16,
+    78.2
+   ],
+   [
+    15.9,
+    77.5
+   ],
+   [
+    15.3,
+    76.6
+   ],
+   [
+    15.6,
+    76
+   ],
+   [
+    16.2,
+    76.3
+   ],
+   [
+    17,
+    76.4
+   ],
+   [
+    17.6,
+    76.25
+   ],
+   [
+    18.1,
+    75.95
+   ],
+   [
+    18.6,
+    75.4
+   ],
+   [
+    19.2,
+    74.9
+   ],
+   [
+    19.8,
+    74.65
+   ],
+   [
+    20.3,
+    74.7
+   ]
+  ],
+  "dseGrecja1947": [
+   [
+    40.8,
+    21.05
+   ],
+   [
+    40.8,
+    21.45
+   ],
+   [
+    40.45,
+    21.4
+   ],
+   [
+    40.05,
+    21.3
+   ],
+   [
+    39.6,
+    21.45
+   ],
+   [
+    39.2,
+    21.75
+   ],
+   [
+    38.95,
+    21.75
+   ],
+   [
+    39,
+    21.35
+   ],
+   [
+    39.5,
+    21.05
+   ],
+   [
+    39.95,
+    20.85
+   ],
+   [
+    40.25,
+    20.65
+   ],
+   [
+    40.55,
+    20.8
+   ]
+  ],
+  "komunisciMandzuria1947": [
+   [
+    53.8,
+    119.5
+   ],
+   [
+    53.8,
+    126
+   ],
+   [
+    51,
+    128
+   ],
+   [
+    49.5,
+    131
+   ],
+   [
+    48.6,
+    135.3
+   ],
+   [
+    46,
+    135
+   ],
+   [
+    44.5,
+    131.5
+   ],
+   [
+    42.4,
+    130.8
+   ],
+   [
+    41.5,
+    128.2
+   ],
+   [
+    40,
+    124.3
+   ],
+   [
+    39,
+    121.6
+   ],
+   [
+    39.8,
+    121.3
+   ],
+   [
+    40.9,
+    121
+   ],
+   [
+    41.5,
+    120
+   ],
+   [
+    42.2,
+    119
+   ],
+   [
+    43.2,
+    117.5
+   ],
+   [
+    45,
+    116.5
+   ],
+   [
+    47,
+    115.5
+   ],
+   [
+    49.5,
+    116.5
+   ],
+   [
+    50.5,
+    119
+   ]
+  ],
+  "nacjonalisciMandzuria1947": [
+   [
+    39.9,
+    119.4
+   ],
+   [
+    40.6,
+    120.4
+   ],
+   [
+    41.3,
+    120.8
+   ],
+   [
+    41.6,
+    122.1
+   ],
+   [
+    42.3,
+    123.1
+   ],
+   [
+    43,
+    123.9
+   ],
+   [
+    43.8,
+    124.8
+   ],
+   [
+    44.1,
+    125.4
+   ],
+   [
+    44.05,
+    126.8
+   ],
+   [
+    43.6,
+    126.8
+   ],
+   [
+    43.3,
+    125.5
+   ],
+   [
+    42.5,
+    124.5
+   ],
+   [
+    41.9,
+    124.2
+   ],
+   [
+    41.2,
+    123.5
+   ],
+   [
+    40.5,
+    122.7
+   ],
+   [
+    39.6,
+    121.8
+   ],
+   [
+    39.3,
+    120
+   ]
+  ],
+  "komunisciShaanxi1947": [
+   [
+    39,
+    109.5
+   ],
+   [
+    39.3,
+    111.2
+   ],
+   [
+    38.5,
+    112
+   ],
+   [
+    37.4,
+    111.9
+   ],
+   [
+    36.6,
+    111.2
+   ],
+   [
+    36.4,
+    110.5
+   ],
+   [
+    36.9,
+    109.9
+   ],
+   [
+    37.5,
+    108.6
+   ],
+   [
+    38.3,
+    108.4
+   ]
+  ],
+  "komunisciPolnoc1947": [
+   [
+    40.5,
+    114.6
+   ],
+   [
+    39.8,
+    115.8
+   ],
+   [
+    39,
+    116.2
+   ],
+   [
+    38.5,
+    117.5
+   ],
+   [
+    38,
+    117.6
+   ],
+   [
+    37.5,
+    117
+   ],
+   [
+    36.5,
+    116.5
+   ],
+   [
+    35.5,
+    116.8
+   ],
+   [
+    34.8,
+    116
+   ],
+   [
+    34.6,
+    114.9
+   ],
+   [
+    35,
+    113.6
+   ],
+   [
+    35.1,
+    112.5
+   ],
+   [
+    34.9,
+    111
+   ],
+   [
+    35.4,
+    110.5
+   ],
+   [
+    36.2,
+    111
+   ],
+   [
+    37.3,
+    112.3
+   ],
+   [
+    38.2,
+    112.9
+   ],
+   [
+    39.2,
+    113.4
+   ],
+   [
+    40,
+    113.9
+   ]
+  ],
+  "komunisciShandong1947": [
+   [
+    37.75,
+    120
+   ],
+   [
+    37.55,
+    121.3
+   ],
+   [
+    37.45,
+    122.7
+   ],
+   [
+    36.9,
+    122.6
+   ],
+   [
+    36.6,
+    121
+   ],
+   [
+    36.35,
+    120.7
+   ],
+   [
+    36.3,
+    120.2
+   ],
+   [
+    36.7,
+    119.6
+   ],
+   [
+    37.1,
+    119.4
+   ]
+  ],
+  "komunisciDabie1947": [
+   [
+    32.4,
+    114.3
+   ],
+   [
+    32.3,
+    116.3
+   ],
+   [
+    31.6,
+    117
+   ],
+   [
+    30.6,
+    116.6
+   ],
+   [
+    30.4,
+    115.4
+   ],
+   [
+    30.8,
+    114.4
+   ],
+   [
+    31.5,
+    114
+   ]
+  ],
+  "komunisciYuxi1947": [
+   [
+    34.4,
+    111
+   ],
+   [
+    34.3,
+    112.7
+   ],
+   [
+    33.6,
+    113
+   ],
+   [
+    33,
+    112.5
+   ],
+   [
+    33.2,
+    111
+   ]
+  ],
+  "komunisciYuWanSu1947": [
+   [
+    34.5,
+    115.2
+   ],
+   [
+    34.3,
+    116.8
+   ],
+   [
+    33.4,
+    117.1
+   ],
+   [
+    33.2,
+    115.6
+   ]
+  ],
+  "riSumatra1947": [
+   [
+    6,
+    95
+   ],
+   [
+    5.9,
+    97.6
+   ],
+   [
+    4,
+    99
+   ],
+   [
+    2.7,
+    100.5
+   ],
+   [
+    1.5,
+    102
+   ],
+   [
+    0.6,
+    103.8
+   ],
+   [
+    -1,
+    104.4
+   ],
+   [
+    -2.4,
+    105
+   ],
+   [
+    -3.6,
+    105.9
+   ],
+   [
+    -5,
+    106
+   ],
+   [
+    -6,
+    105.9
+   ],
+   [
+    -5.9,
+    104.5
+   ],
+   [
+    -3,
+    100.9
+   ],
+   [
+    0,
+    98.8
+   ],
+   [
+    2.5,
+    95.8
+   ]
+  ],
+  "riJawa1947": [
+   [
+    -6.8,
+    109.55
+   ],
+   [
+    -6.7,
+    111
+   ],
+   [
+    -6.65,
+    111.5
+   ],
+   [
+    -6.85,
+    112.1
+   ],
+   [
+    -7.15,
+    112.25
+   ],
+   [
+    -7.6,
+    112.35
+   ],
+   [
+    -8,
+    112.3
+   ],
+   [
+    -8.5,
+    112.3
+   ],
+   [
+    -8.3,
+    110.5
+   ],
+   [
+    -7.85,
+    109.9
+   ],
+   [
+    -7.75,
+    109.45
+   ],
+   [
+    -7.3,
+    109.45
+   ]
+  ],
+  "riBanten1947": [
+   [
+    -5.85,
+    105.95
+   ],
+   [
+    -5.9,
+    106.45
+   ],
+   [
+    -6.5,
+    106.45
+   ],
+   [
+    -7,
+    106.35
+   ],
+   [
+    -6.95,
+    105.2
+   ],
+   [
+    -6.6,
+    105.15
+   ]
+  ],
+  "nlMedan1947": [
+   [
+    4.4,
+    98
+   ],
+   [
+    4.3,
+    98.4
+   ],
+   [
+    3.6,
+    99.6
+   ],
+   [
+    3.1,
+    100.2
+   ],
+   [
+    2.7,
+    99.95
+   ],
+   [
+    2.75,
+    99.3
+   ],
+   [
+    2.9,
+    98.9
+   ],
+   [
+    3.2,
+    98.4
+   ],
+   [
+    3.7,
+    97.95
+   ]
+  ],
+  "nlPalembang1947": [
+   [
+    -2.2,
+    104.2
+   ],
+   [
+    -2.3,
+    105.2
+   ],
+   [
+    -3.3,
+    105.2
+   ],
+   [
+    -3.6,
+    104.3
+   ],
+   [
+    -3.1,
+    103.9
+   ]
+  ],
+  "nlPadang1947": [
+   [
+    -0.55,
+    100
+   ],
+   [
+    -0.6,
+    100.5
+   ],
+   [
+    -1.2,
+    100.6
+   ],
+   [
+    -1.3,
+    100.1
+   ]
+  ],
+  "nlSemarang1947": [
+   [
+    -6.6,
+    110
+   ],
+   [
+    -6.6,
+    110.9
+   ],
+   [
+    -7.3,
+    110.8
+   ],
+   [
+    -7.35,
+    110.2
+   ]
+  ],
+  "komunisci1948": [
+   [
+    46.5,
+    112
+   ],
+   [
+    42.2,
+    113.6
+   ],
+   [
+    41,
+    113.5
+   ],
+   [
+    40.45,
+    112.9
+   ],
+   [
+    39.9,
+    112.2
+   ],
+   [
+    39.4,
+    111.15
+   ],
+   [
+    38.95,
+    110.75
+   ],
+   [
+    38.55,
+    110.25
+   ],
+   [
+    38.05,
+    109.95
+   ],
+   [
+    37.75,
+    109
+   ],
+   [
+    37.65,
+    107.65
+   ],
+   [
+    37,
+    107.05
+   ],
+   [
+    36.3,
+    107.2
+   ],
+   [
+    35.6,
+    107.55
+   ],
+   [
+    35.15,
+    108.4
+   ],
+   [
+    35.35,
+    109.3
+   ],
+   [
+    35.25,
+    109.9
+   ],
+   [
+    34.85,
+    110.35
+   ],
+   [
+    34.55,
+    110.6
+   ],
+   [
+    34,
+    110.95
+   ],
+   [
+    33.3,
+    111.4
+   ],
+   [
+    32.55,
+    111.6
+   ],
+   [
+    32.15,
+    112.2
+   ],
+   [
+    32.3,
+    113.3
+   ],
+   [
+    32.45,
+    114.2
+   ],
+   [
+    32.55,
+    115.2
+   ],
+   [
+    32.75,
+    116.3
+   ],
+   [
+    33.05,
+    117.1
+   ],
+   [
+    33.1,
+    117.7
+   ],
+   [
+    32.85,
+    118.4
+   ],
+   [
+    32.7,
+    119.3
+   ],
+   [
+    32.45,
+    120
+   ],
+   [
+    32.3,
+    121.3
+   ],
+   [
+    33.5,
+    123
+   ],
+   [
+    37.5,
+    123.5
+   ],
+   [
+    38.3,
+    121.8
+   ],
+   [
+    39.6,
+    124
+   ],
+   [
+    41,
+    126.5
+   ],
+   [
+    42.5,
+    130.8
+   ],
+   [
+    44,
+    133
+   ],
+   [
+    48.5,
+    135.5
+   ],
+   [
+    53.7,
+    124
+   ],
+   [
+    50,
+    117
+   ],
+   [
+    48,
+    116
+   ]
+  ],
+  "nacjonalisciPekin1948": [
+   [
+    40.15,
+    115.95
+   ],
+   [
+    40.2,
+    116.75
+   ],
+   [
+    39.6,
+    117.5
+   ],
+   [
+    39.15,
+    117.95
+   ],
+   [
+    38.9,
+    117.7
+   ],
+   [
+    39,
+    117.05
+   ],
+   [
+    39.45,
+    116.5
+   ],
+   [
+    39.6,
+    116
+   ]
+  ],
+  "nacjonalisciTaiyuan1948": [
+   [
+    38.1,
+    112.35
+   ],
+   [
+    38.05,
+    112.85
+   ],
+   [
+    37.65,
+    112.85
+   ],
+   [
+    37.6,
+    112.3
+   ]
+  ],
+  "nacjonalisciDatong1948": [
+   [
+    40.25,
+    113.1
+   ],
+   [
+    40.25,
+    113.5
+   ],
+   [
+    39.95,
+    113.5
+   ],
+   [
+    39.95,
+    113.1
+   ]
+  ],
+  "nacjonalisciQingdao1948": [
+   [
+    36.45,
+    120
+   ],
+   [
+    36.4,
+    120.75
+   ],
+   [
+    35.9,
+    120.5
+   ],
+   [
+    35.95,
+    119.95
+   ]
+  ],
+  "nacjonalisciAnyang1948": [
+   [
+    36.2,
+    114.2
+   ],
+   [
+    36.2,
+    114.5
+   ],
+   [
+    35.95,
+    114.5
+   ],
+   [
+    35.95,
+    114.2
+   ]
+  ],
+  "nacjonalisciXinxiang1948": [
+   [
+    35.4,
+    113.75
+   ],
+   [
+    35.4,
+    114.05
+   ],
+   [
+    35.2,
+    114.05
+   ],
+   [
+    35.2,
+    113.75
+   ]
+  ],
+  "dseGrecja1948": [
+   [
+    40.85,
+    21
+   ],
+   [
+    40.85,
+    21.45
+   ],
+   [
+    40.6,
+    21.5
+   ],
+   [
+    40.45,
+    21.3
+   ],
+   [
+    40.3,
+    21.15
+   ],
+   [
+    40.15,
+    20.95
+   ],
+   [
+    40.1,
+    20.7
+   ],
+   [
+    40.3,
+    20.65
+   ],
+   [
+    40.55,
+    20.8
+   ]
+  ],
+  "nacjonalisciXichang1949": [
+   [
+    28.9,
+    101.6
+   ],
+   [
+    28.9,
+    103
+   ],
+   [
+    27,
+    103
+   ],
+   [
+    27,
+    101.6
+   ]
+  ],
+  "nacjonalisciZhoushan1949": [
+   [
+    30.35,
+    122
+   ],
+   [
+    30.35,
+    122.75
+   ],
+   [
+    29.85,
+    122.75
+   ],
+   [
+    29.85,
+    122
+   ]
+  ],
+  "nacjonalisciJinmen1949": [
+   [
+    24.52,
+    118.22
+   ],
+   [
+    24.52,
+    118.5
+   ],
+   [
+    24.38,
+    118.5
+   ],
+   [
+    24.38,
+    118.22
+   ]
+  ],
+  "frontKoreanski1950": [
+   [
+    37.89,
+    124.4
+   ],
+   [
+    37.91,
+    126.35
+   ],
+   [
+    37.94,
+    126.61
+   ],
+   [
+    37.96,
+    126.79
+   ],
+   [
+    38.01,
+    127
+   ],
+   [
+    38.12,
+    127.29
+   ],
+   [
+    38.05,
+    127.56
+   ],
+   [
+    38.03,
+    127.87
+   ],
+   [
+    38.13,
+    128.13
+   ],
+   [
+    38.1,
+    128.47
+   ],
+   [
+    38.13,
+    128.75
+   ],
+   [
+    38.13,
+    130.3
+   ],
+   [
+    43.5,
+    130.3
+   ],
+   [
+    43.5,
+    124
+   ]
+  ],
+  "czamdo1950": [
+   [
+    31.95,
+    96.65
+   ],
+   [
+    32.15,
+    97.75
+   ],
+   [
+    31.6,
+    98.65
+   ],
+   [
+    30.65,
+    98.95
+   ],
+   [
+    30.35,
+    97.45
+   ],
+   [
+    30.75,
+    96.65
+   ]
+  ],
+  "vietBac1950": [
+   [
+    23.8,
+    102
+   ],
+   [
+    23.8,
+    106.9
+   ],
+   [
+    22.75,
+    108.25
+   ],
+   [
+    21.4,
+    107.82
+   ],
+   [
+    20.65,
+    106.64
+   ],
+   [
+    20.15,
+    104.7
+   ],
+   [
+    20.7,
+    103
+   ],
+   [
+    21.95,
+    101.45
+   ]
+  ],
+  "deltaRzekiCzerwonej1950": [
+   [
+    21.32,
+    105.3
+   ],
+   [
+    21.7,
+    106.02
+   ],
+   [
+    21.3,
+    107.53
+   ],
+   [
+    20.4,
+    107.53
+   ],
+   [
+    19.95,
+    106.45
+   ],
+   [
+    20.18,
+    105.93
+   ],
+   [
+    20.55,
+    105.4
+   ],
+   [
+    20.94,
+    105.25
+   ]
+  ],
+  "mongCai1950": [
+   [
+    21.67,
+    107.8
+   ],
+   [
+    21.7,
+    108.18
+   ],
+   [
+    21.38,
+    108.27
+   ],
+   [
+    21.36,
+    107.83
+   ]
+  ],
+  "frontKoreanski1951": [
+   [
+    37.79,
+    123.8
+   ],
+   [
+    37.78,
+    126.38
+   ],
+   [
+    37.832,
+    126.668
+   ],
+   [
+    37.921,
+    126.669
+   ],
+   [
+    37.968,
+    126.682
+   ],
+   [
+    37.989,
+    126.761
+   ],
+   [
+    38.015,
+    126.84
+   ],
+   [
+    38.098,
+    126.898
+   ],
+   [
+    38.201,
+    126.984
+   ],
+   [
+    38.244,
+    127.057
+   ],
+   [
+    38.273,
+    127.144
+   ],
+   [
+    38.318,
+    127.274
+   ],
+   [
+    38.298,
+    127.307
+   ],
+   [
+    38.31,
+    127.399
+   ],
+   [
+    38.293,
+    127.462
+   ],
+   [
+    38.32,
+    127.511
+   ],
+   [
+    38.384,
+    127.619
+   ],
+   [
+    38.365,
+    127.706
+   ],
+   [
+    38.326,
+    127.805
+   ],
+   [
+    38.315,
+    127.901
+   ],
+   [
+    38.273,
+    128.1
+   ],
+   [
+    38.29,
+    128.157
+   ],
+   [
+    38.352,
+    128.246
+   ],
+   [
+    38.416,
+    128.308
+   ],
+   [
+    38.471,
+    128.34
+   ],
+   [
+    38.595,
+    128.381
+   ],
+   [
+    38.61,
+    130.3
+   ],
+   [
+    43.5,
+    130.3
+   ],
+   [
+    43.5,
+    123.8
+   ]
+  ],
+  "hoaBinh1951": [
+   [
+    20.78,
+    105.3
+   ],
+   [
+    20.86,
+    105.27
+   ],
+   [
+    20.93,
+    105.35
+   ],
+   [
+    20.94,
+    105.58
+   ],
+   [
+    20.86,
+    105.61
+   ],
+   [
+    20.79,
+    105.45
+   ]
+  ],
+  "strefaSueska1951": [
+   [
+    29.88,
+    32.43
+   ],
+   [
+    29.88,
+    32.67
+   ],
+   [
+    30.36,
+    32.53
+   ],
+   [
+    30.66,
+    32.44
+   ],
+   [
+    31.31,
+    32.42
+   ],
+   [
+    31.31,
+    32.18
+   ],
+   [
+    30.65,
+    32.16
+   ],
+   [
+    30.33,
+    32.25
+   ]
+  ],
+  "tayBac1952": [
+   [
+    22.92,
+    102.2
+   ],
+   [
+    22.75,
+    103.75
+   ],
+   [
+    22.14,
+    104.65
+   ],
+   [
+    21.5,
+    105.14
+   ],
+   [
+    21.03,
+    105.51
+   ],
+   [
+    20.71,
+    105.47
+   ],
+   [
+    20.77,
+    104.91
+   ],
+   [
+    21.02,
+    104.1
+   ],
+   [
+    21.12,
+    103.63
+   ],
+   [
+    21.47,
+    103.32
+   ],
+   [
+    21.78,
+    103.4
+   ],
+   [
+    22.13,
+    103.33
+   ],
+   [
+    22.38,
+    102.45
+   ],
+   [
+    22.38,
+    102.02
+   ]
+  ],
+  "naSan1952": [
+   [
+    21.19,
+    103.98
+   ],
+   [
+    21.24,
+    103.96
+   ],
+   [
+    21.3,
+    103.98
+   ],
+   [
+    21.28,
+    104.07
+   ],
+   [
+    21.22,
+    104.07
+   ]
+  ],
+  "amami1953": [
+   [
+    26.995,
+    127.6
+   ],
+   [
+    26.995,
+    129.8
+   ],
+   [
+    29,
+    130.3
+   ],
+   [
+    29,
+    127.6
+   ]
+  ],
+  "samNeua1953": [
+   [
+    20.48,
+    103.14
+   ],
+   [
+    20.8,
+    103.16
+   ],
+   [
+    20.9,
+    104.4
+   ],
+   [
+    20.24,
+    104.6
+   ],
+   [
+    20.1,
+    103.92
+   ],
+   [
+    20.18,
+    103.28
+   ]
+  ],
+  "dienBien1953": [
+   [
+    21.31,
+    102.96
+   ],
+   [
+    21.46,
+    102.96
+   ],
+   [
+    21.52,
+    103.06
+   ],
+   [
+    21.43,
+    103.13
+   ],
+   [
+    21.28,
+    103.1
+   ]
+  ],
+  "laiChau1953": [
+   [
+    22.38,
+    102
+   ],
+   [
+    22.38,
+    103.43
+   ],
+   [
+    21.82,
+    103.86
+   ],
+   [
+    21.24,
+    103.68
+   ],
+   [
+    20.94,
+    103.1
+   ],
+   [
+    21.12,
+    102.49
+   ],
+   [
+    21.69,
+    102.1
+   ]
+  ],
+  "hajfong1954": [
+   [
+    20.68,
+    106.5
+   ],
+   [
+    20.92,
+    106.43
+   ],
+   [
+    21.05,
+    106.71
+   ],
+   [
+    21.06,
+    107.28
+   ],
+   [
+    20.85,
+    107.44
+   ],
+   [
+    20.5,
+    107.23
+   ],
+   [
+    20.5,
+    106.67
+   ]
+  ],
+  "caMau1954": [
+   [
+    9.45,
+    104.74
+   ],
+   [
+    9.55,
+    105.14
+   ],
+   [
+    9.26,
+    105.38
+   ],
+   [
+    8.49,
+    105.17
+   ],
+   [
+    8.49,
+    104.63
+   ],
+   [
+    9.05,
+    104.53
+   ]
+  ],
+  "quyNhon1954": [
+   [
+    14.18,
+    108.79
+   ],
+   [
+    14.58,
+    108.7
+   ],
+   [
+    15.11,
+    108.75
+   ],
+   [
+    15.19,
+    109.03
+   ],
+   [
+    13.93,
+    109.48
+   ],
+   [
+    13.62,
+    109.36
+   ],
+   [
+    13.65,
+    109.01
+   ]
+  ],
+  "phongsali1954": [
+   [
+    21.2,
+    101.7
+   ],
+   [
+    21.85,
+    101.65
+   ],
+   [
+    22.56,
+    101.95
+   ],
+   [
+    22.5,
+    102.43
+   ],
+   [
+    21.79,
+    102.67
+   ],
+   [
+    21.27,
+    102.43
+   ]
+  ],
+  "synajGrudzien1956": [
+   [
+    31.45,
+    33.18
+   ],
+   [
+    31.04,
+    33.17
+   ],
+   [
+    30.41,
+    33.15
+   ],
+   [
+    29.81,
+    33.08
+   ],
+   [
+    29.59,
+    32.79
+   ],
+   [
+    29.4,
+    32.74
+   ],
+   [
+    29.05,
+    32.96
+   ],
+   [
+    28.68,
+    33.13
+   ],
+   [
+    28.29,
+    33.4
+   ],
+   [
+    27.62,
+    34.06
+   ],
+   [
+    27.45,
+    34.7
+   ],
+   [
+    27.45,
+    35.6
+   ],
+   [
+    31.45,
+    35.6
+   ]
+  ],
+  "bizerta1957": [
+   [
+    37.3,
+    9.78
+   ],
+   [
+    37.3,
+    9.95
+   ],
+   [
+    37.18,
+    9.95
+   ],
+   [
+    37.1,
+    9.78
+   ],
+   [
+    37.14,
+    9.7
+   ],
+   [
+    37.23,
+    9.71
+   ]
+  ],
+  "ifni1959": [
+   [
+    29.53,
+    -10.28
+   ],
+   [
+    29.5,
+    -10.1
+   ],
+   [
+    29.36,
+    -10.06
+   ],
+   [
+    29.26,
+    -10.14
+   ],
+   [
+    29.27,
+    -10.32
+   ]
+  ],
+  "katanga1960": [
+   [
+    -10.1,
+    21.5
+   ],
+   [
+    -8.75,
+    22.6
+   ],
+   [
+    -8.2,
+    23.57
+   ],
+   [
+    -7.55,
+    24.3
+   ],
+   [
+    -6.4,
+    25.25
+   ],
+   [
+    -5.65,
+    25.85
+   ],
+   [
+    -4.8,
+    26.8
+   ],
+   [
+    -5,
+    28.2
+   ],
+   [
+    -5,
+    29.9
+   ],
+   [
+    -14.2,
+    31
+   ],
+   [
+    -14.2,
+    21.5
+   ]
+  ],
+  "kasaiPoludniowe1960": [
+   [
+    -6.52,
+    23.05
+   ],
+   [
+    -5.86,
+    23.19
+   ],
+   [
+    -5.78,
+    23.78
+   ],
+   [
+    -6.15,
+    24.14
+   ],
+   [
+    -6.72,
+    24.04
+   ],
+   [
+    -7,
+    23.49
+   ]
+  ],
+  "akrotiri1960": [
+   [
+    34.55,
+    32.85
+   ],
+   [
+    34.72,
+    32.84
+   ],
+   [
+    34.72,
+    32.93
+   ],
+   [
+    34.65,
+    33.02
+   ],
+   [
+    34.54,
+    33.02
+   ]
+  ],
+  "dhekelia1960": [
+   [
+    34.93,
+    33.7
+   ],
+   [
+    35.13,
+    33.78
+   ],
+   [
+    35.13,
+    33.87
+   ],
+   [
+    35.01,
+    33.83
+   ],
+   [
+    34.95,
+    33.82
+   ]
+  ],
+  "kamerunPolnocny1961": [
+   [
+    6.9,
+    8
+   ],
+   [
+    6.9,
+    11
+   ],
+   [
+    6.3,
+    11
+   ],
+   [
+    6.3,
+    16
+   ],
+   [
+    14.5,
+    16
+   ],
+   [
+    14.5,
+    8
+   ]
+  ],
+  "rowninaDzbanow1961": [
+   [
+    19.05,
+    102.62
+   ],
+   [
+    19.65,
+    102.58
+   ],
+   [
+    20.19,
+    103.03
+   ],
+   [
+    20.32,
+    103.65
+   ],
+   [
+    19.79,
+    104
+   ],
+   [
+    19.21,
+    103.85
+   ],
+   [
+    18.89,
+    103.41
+   ]
+  ],
+  "elisabethvilleOnuc1962": [
+   [
+    -11.43,
+    27.5
+   ],
+   [
+    -11.51,
+    27.65
+   ],
+   [
+    -11.67,
+    27.69
+   ],
+   [
+    -11.81,
+    27.61
+   ],
+   [
+    -11.9,
+    27.47
+   ],
+   [
+    -11.78,
+    27.34
+   ],
+   [
+    -11.62,
+    27.31
+   ],
+   [
+    -11.48,
+    27.37
+   ]
+  ],
+  "mersElKebir1962": [
+   [
+    35.747,
+    -0.742
+   ],
+   [
+    35.753,
+    -0.689
+   ],
+   [
+    35.708,
+    -0.674
+   ],
+   [
+    35.699,
+    -0.728
+   ]
+  ],
+  "jemenRojalisci1962": [
+   [
+    16.86,
+    43.04
+   ],
+   [
+    17.31,
+    43.62
+   ],
+   [
+    17.31,
+    44.56
+   ],
+   [
+    16.77,
+    45.46
+   ],
+   [
+    16.43,
+    45.57
+   ],
+   [
+    16.24,
+    44.92
+   ],
+   [
+    16.04,
+    44.47
+   ],
+   [
+    16.25,
+    44.14
+   ],
+   [
+    16.13,
+    43.7
+   ],
+   [
+    16.31,
+    43.33
+   ]
+  ],
+  "kokkina1964": [
+   [
+    35.186,
+    32.6
+   ],
+   [
+    35.187,
+    32.621
+   ],
+   [
+    35.171,
+    32.623
+   ],
+   [
+    35.165,
+    32.612
+   ],
+   [
+    35.169,
+    32.602
+   ]
+  ],
+  "singapur1965": [
+   [
+    1.324,
+    103.643
+   ],
+   [
+    1.305,
+    103.647
+   ],
+   [
+    1.259,
+    103.798
+   ],
+   [
+    1.259,
+    103.841
+   ],
+   [
+    1.32,
+    103.96
+   ],
+   [
+    1.377,
+    103.996
+   ],
+   [
+    1.408,
+    103.895
+   ],
+   [
+    1.445,
+    103.805
+   ],
+   [
+    1.427,
+    103.708
+   ],
+   [
+    1.401,
+    103.676
+   ]
+  ],
+  "jerozolimaWschod1967": [
+   [
+    31.884,
+    35.207
+   ],
+   [
+    31.884,
+    35.23
+   ],
+   [
+    31.851,
+    35.231
+   ],
+   [
+    31.838,
+    35.246
+   ],
+   [
+    31.803,
+    35.263
+   ],
+   [
+    31.758,
+    35.252
+   ],
+   [
+    31.725,
+    35.235
+   ],
+   [
+    31.732,
+    35.208
+   ],
+   [
+    31.761,
+    35.201
+   ],
+   [
+    31.796,
+    35.201
+   ],
+   [
+    31.845,
+    35.2
+   ]
+  ],
+  "biafraRdzen1967": [
+   [
+    6.282,
+    6.742
+   ],
+   [
+    6.369,
+    6.898
+   ],
+   [
+    6.368,
+    7.23
+   ],
+   [
+    6.222,
+    7.473
+   ],
+   [
+    6.199,
+    7.733
+   ],
+   [
+    6.055,
+    7.991
+   ],
+   [
+    5.81,
+    8.06
+   ],
+   [
+    5.539,
+    8.11
+   ],
+   [
+    5.213,
+    8.051
+   ],
+   [
+    4.899,
+    8.004
+   ],
+   [
+    4.624,
+    7.683
+   ],
+   [
+    4.554,
+    7.263
+   ],
+   [
+    4.581,
+    7.119
+   ],
+   [
+    4.685,
+    6.868
+   ],
+   [
+    4.689,
+    6.591
+   ],
+   [
+    4.907,
+    6.471
+   ],
+   [
+    5.313,
+    6.59
+   ],
+   [
+    5.693,
+    6.655
+   ],
+   [
+    5.997,
+    6.754
+   ]
+  ],
+  "biafraRdzen1968": [
+   [
+    6.12,
+    6.83
+   ],
+   [
+    6.248,
+    7.035
+   ],
+   [
+    6.229,
+    7.3
+   ],
+   [
+    6.099,
+    7.565
+   ],
+   [
+    5.917,
+    7.707
+   ],
+   [
+    5.688,
+    7.747
+   ],
+   [
+    5.52,
+    7.652
+   ],
+   [
+    5.362,
+    7.541
+   ],
+   [
+    5.285,
+    7.365
+   ],
+   [
+    5.333,
+    7.174
+   ],
+   [
+    5.415,
+    7.097
+   ],
+   [
+    5.52,
+    7.099
+   ],
+   [
+    5.585,
+    6.925
+   ],
+   [
+    5.735,
+    6.786
+   ],
+   [
+    5.899,
+    6.825
+   ]
+  ],
+  "biafraRdzen1969": [
+   [
+    6.027,
+    6.855
+   ],
+   [
+    6.055,
+    7.07
+   ],
+   [
+    5.982,
+    7.194
+   ],
+   [
+    5.803,
+    7.302
+   ],
+   [
+    5.648,
+    7.281
+   ],
+   [
+    5.541,
+    7.201
+   ],
+   [
+    5.449,
+    7.113
+   ],
+   [
+    5.46,
+    6.937
+   ],
+   [
+    5.564,
+    6.861
+   ],
+   [
+    5.693,
+    6.78
+   ],
+   [
+    5.866,
+    6.784
+   ]
+  ],
+  "kambodzaPolnocnyWschod1970": [
+   [
+    14.55,
+    105.97
+   ],
+   [
+    14.58,
+    107.57
+   ],
+   [
+    14.15,
+    107.75
+   ],
+   [
+    13.2,
+    107.78
+   ],
+   [
+    12.68,
+    107.68
+   ],
+   [
+    12.29,
+    107.52
+   ],
+   [
+    12.13,
+    106.98
+   ],
+   [
+    12.29,
+    106.48
+   ],
+   [
+    12.57,
+    106.18
+   ],
+   [
+    13.13,
+    106.2
+   ],
+   [
+    13.55,
+    106.14
+   ],
+   [
+    13.96,
+    106.03
+   ]
+  ],
+  "zufarGory1970": [
+   [
+    17.98,
+    52.46
+   ],
+   [
+    18.25,
+    52.98
+   ],
+   [
+    18.11,
+    53.79
+   ],
+   [
+    17.71,
+    54.64
+   ],
+   [
+    17.3,
+    55.17
+   ],
+   [
+    17.12,
+    54.96
+   ],
+   [
+    17.115,
+    54.7
+   ],
+   [
+    17.17,
+    54.45
+   ],
+   [
+    17.17,
+    54.21
+   ],
+   [
+    17.12,
+    53.99
+   ],
+   [
+    16.98,
+    53.78
+   ],
+   [
+    16.88,
+    53.46
+   ],
+   [
+    16.78,
+    53.15
+   ],
+   [
+    16.71,
+    52.89
+   ],
+   [
+    16.79,
+    52.58
+   ]
   ]
  },
  "zestawy": [
@@ -11997,11 +18356,9 @@
   "znaczniki": {
    "#ff5252": "działania zbrojne: bitwy, operacje i walki na frontach",
    "#ffd740": "polityka i dyplomacja: układy, porozumienia i wypowiedzenia wojny",
-   "#b0bec5": "zbrodnie, represje i okupacja",
    "#367ef2": "represje, prowokacje, zbrodnie i działania służb specjalnych (np. NKWD)",
-   "#69f0ae": "ruch oporu, podziemie i Polskie Siły Zbrojne",
+   "#69f0ae": "ruch oporu, podziemie, Polska Walcząca i Polskie Siły Zbrojne",
    "#40c4ff": "wydarzenia na morzu",
-   "#42bcf0": "wydarzenia na morzu",
    "#ffab40": "katastrofy i klęski",
    "#ea80fc": "nauka i technika",
    "#80cbc4": "kultura i sport",
@@ -12048,6 +18405,226 @@
    "od": 1946,
    "do": 1946,
    "plik": "obiekty/1946.json"
+  },
+  {
+   "od": 1947,
+   "do": 1947,
+   "plik": "obiekty/1947.json"
+  },
+  {
+   "od": 1948,
+   "do": 1948,
+   "plik": "obiekty/1948.json"
+  },
+  {
+   "od": 1949,
+   "do": 1949,
+   "plik": "obiekty/1949.json"
+  },
+  {
+   "od": 1950,
+   "do": 1950,
+   "plik": "obiekty/1950.json"
+  },
+  {
+   "od": 1951,
+   "do": 1951,
+   "plik": "obiekty/1951.json"
+  },
+  {
+   "od": 1952,
+   "do": 1952,
+   "plik": "obiekty/1952.json"
+  },
+  {
+   "od": 1953,
+   "do": 1953,
+   "plik": "obiekty/1953.json"
+  },
+  {
+   "od": 1954,
+   "do": 1954,
+   "plik": "obiekty/1954.json"
+  },
+  {
+   "od": 1955,
+   "do": 1955,
+   "plik": "obiekty/1955.json"
+  },
+  {
+   "od": 1956,
+   "do": 1956,
+   "plik": "obiekty/1956.json"
+  },
+  {
+   "od": 1957,
+   "do": 1957,
+   "plik": "obiekty/1957.json"
+  },
+  {
+   "od": 1958,
+   "do": 1958,
+   "plik": "obiekty/1958.json"
+  },
+  {
+   "od": 1959,
+   "do": 1959,
+   "plik": "obiekty/1959.json"
+  },
+  {
+   "od": 1960,
+   "do": 1960,
+   "plik": "obiekty/1960.json"
+  },
+  {
+   "od": 1961,
+   "do": 1961,
+   "plik": "obiekty/1961.json"
+  },
+  {
+   "od": 1962,
+   "do": 1962,
+   "plik": "obiekty/1962.json"
+  },
+  {
+   "od": 1963,
+   "do": 1963,
+   "plik": "obiekty/1963.json"
+  },
+  {
+   "od": 1964,
+   "do": 1964,
+   "plik": "obiekty/1964.json"
+  },
+  {
+   "od": 1965,
+   "do": 1965,
+   "plik": "obiekty/1965.json"
+  },
+  {
+   "od": 1966,
+   "do": 1966,
+   "plik": "obiekty/1966.json"
+  },
+  {
+   "od": 1967,
+   "do": 1967,
+   "plik": "obiekty/1967.json"
+  },
+  {
+   "od": 1968,
+   "do": 1968,
+   "plik": "obiekty/1968.json"
+  },
+  {
+   "od": 1969,
+   "do": 1969,
+   "plik": "obiekty/1969.json"
+  },
+  {
+   "od": 1970,
+   "do": 1970,
+   "plik": "obiekty/1970.json"
+  },
+  {
+   "od": 1971,
+   "do": 1971,
+   "plik": "obiekty/1971.json"
+  },
+  {
+   "od": 1972,
+   "do": 1972,
+   "plik": "obiekty/1972.json"
+  },
+  {
+   "od": 1973,
+   "do": 1973,
+   "plik": "obiekty/1973.json"
+  },
+  {
+   "od": 1974,
+   "do": 1974,
+   "plik": "obiekty/1974.json"
+  },
+  {
+   "od": 1975,
+   "do": 1975,
+   "plik": "obiekty/1975.json"
+  },
+  {
+   "od": 1976,
+   "do": 1976,
+   "plik": "obiekty/1976.json"
+  },
+  {
+   "od": 1977,
+   "do": 1977,
+   "plik": "obiekty/1977.json"
+  },
+  {
+   "od": 1978,
+   "do": 1978,
+   "plik": "obiekty/1978.json"
+  },
+  {
+   "od": 1979,
+   "do": 1979,
+   "plik": "obiekty/1979.json"
+  },
+  {
+   "od": 1980,
+   "do": 1980,
+   "plik": "obiekty/1980.json"
+  },
+  {
+   "od": 1981,
+   "do": 1981,
+   "plik": "obiekty/1981.json"
+  },
+  {
+   "od": 1982,
+   "do": 1982,
+   "plik": "obiekty/1982.json"
+  },
+  {
+   "od": 1983,
+   "do": 1983,
+   "plik": "obiekty/1983.json"
+  },
+  {
+   "od": 1984,
+   "do": 1984,
+   "plik": "obiekty/1984.json"
+  },
+  {
+   "od": 1985,
+   "do": 1985,
+   "plik": "obiekty/1985.json"
+  },
+  {
+   "od": 1986,
+   "do": 1986,
+   "plik": "obiekty/1986.json"
+  },
+  {
+   "od": 1987,
+   "do": 1987,
+   "plik": "obiekty/1987.json"
+  },
+  {
+   "od": 1988,
+   "do": 1988,
+   "plik": "obiekty/1988.json"
+  },
+  {
+   "od": 1989,
+   "do": 1989,
+   "plik": "obiekty/1989.json"
+  },
+  {
+   "od": 1990,
+   "do": 1990,
+   "plik": "obiekty/1990.json"
   }
  ]
 }

@@ -9,7 +9,7 @@
 //   • miejsce   – znacznik: patrz miejsca.js (Nazwa / Nazwa@szer,dł / szer,dł)
 //                 ruch/deportacja: puste = trasa z PDF; "A > B@szer,dł > C" = własna trasa (zastępuje trasę z PDF);
 //                 bez ">" = współrzędne nowych miejsc z trasy PDF, np. "Kostrzyn@52.59,14.65; Seelow@52.53,14.38"
-//   • kolor     – znacznik: wojsko|dyplomacja|zbrodnie|opor|morze|katastrofy|nauka albo #rrggbb
+//   • kolor     – znacznik: klucz z zasady.json → kolorZnacznika albo #rrggbb z legendy
 //                 ruch/deportacja: #rrggbb albo strona z zasady.json (zastępuje pole "Strona" z PDF)
 // Użycie: node mapa-historyczna/narzedzia/import-znacznikow.js 1945 [--sucho]
 const fs = require('fs');

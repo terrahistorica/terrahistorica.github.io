@@ -59,7 +59,7 @@ Opis: (dowolnie długi, trafia na mapę 1:1)
 ## Kolory
 
 - **Ruchy**: stały kolor strony we wszystkich latach – `zasady.json` → `koloryStron` (np. Niemcy #ffd600, ZSRR #ff1744, Wielka Brytania/Francja/Kanada… #00e5ff, USA #e040fb, Polska #ffffff, Japonia #ff6d00). Nowa strona = dopisać do `zasady.json`. Grubość: ruch 5, deportacja 4.
-- **Znaczniki**: kolor wynika z kategorii (wojsko #ff5252, dyplomacja #ffd740, zbrodnie #b0bec5, opór #69f0ae, morze #40c4ff, katastrofy #ffab40, nauka #ea80fc); w 5. polu `znaczniki.txt` można podać symbol (`opor`, `zbrodnie`, `dyplomacja`, `morze`…) albo `#rrggbb`.
+- **Znaczniki** mają kolor głównego tematu wydarzenia. Represje, prowokacje i zbrodnie mają kolor `#367ef2`, dyplomacja i porozumienia `#ffd740`, opór i Polska Walcząca `#69f0ae`, działania zbrojne `#ff5252`, wydarzenia na morzu `#40c4ff`, katastrofy i klęski `#ffab40`, nauka i technika `#ea80fc`, kultura i sport `#80cbc4`, a gospodarka i surowce `#d4e157`. W 5. polu `znaczniki.txt` można podać nazwę koloru z `zasady.json` lub kod `#rrggbb` z legendy. Puste pole wybiera kolor domyślny kategorii.
 - **Legenda** (⚙ Ustawienia → Legenda) liczy się sama z danych: kolory ruchów i deportacji opisuje polem `strona`, kolonii i marionetek – `zaleznyOd`. Tylko opisy kolorów znaczników są w indeksie: `dane/obiekty.json` → `legenda.znaczniki` (`"#rrggbb": "opis"`); nowy kolor znacznika dopisz tam i w `zasady.json` (`sprawdz.js` ostrzega o kolorze bez opisu). Ta sama strona = ta sama nazwa w polu `strona` (inaczej legenda pokaże dwie pozycje).
 - **Wygląd znacznika** (symbol zamiast kółka, np. `"symbol": "bitwa"`, opcjonalnie `"rozmiar": 1.35`): dopisuje go ręcznie użytkownik – instrukcja i lista kluczy w `wspolne/SYMBOLE.md`. Skrypty go nie nadają, ale przy ponownym imporcie przenoszą `symbol` i `rozmiar` na nową wersję obiektu o tym samym id; `sprawdz.js` sprawdza klucz i rozmiar. Nie nadawać symboli istniejącym znacznikom z własnej inicjatywy.
 - **Rodzaj ruchu wojsk** (wzór linii i grot strzałki, np. `"rodzajRuchu": "odwrot"`): pole opcjonalne w obiektach `"typ": "ruch"`, ustawiane ręcznie przez użytkownika – klucze i instrukcja w `wspolne/ruchy.js` i `wspolne/RUCHY.md`. Skrypty go nie nadają, ale przy ponownym imporcie przenoszą go na nową wersję obiektu o tym samym id; `sprawdz.js` sprawdza klucz.
@@ -71,6 +71,10 @@ Opis: (dowolnie długi, trafia na mapę 1:1)
 - `rodzaj`: `aneksja` (całe państwo, fiolet), `okupacja` (niebieski #1e88e5), `czesc` (aneksja terytorialna, szary); `wladcaGw` = okupant/aneksjonista (silnik scala obszar z jego terytorium), `panstwoGw` = państwo, którego dotyczy. Marionetki (kropki) i kolonie (pasy) nie są scalane. Okupowane Chiny (Mandżukuo, Mengjiang, reżim Wanga) = `okupacja` (wladcaGw 740, panstwoGw 710).
 - **Pułapka 1945**: mapa bazowa dzieli Niemcy (255) na 260/265 – obiekty z `gw: 255` muszą wskazywać nowe kody (sprawdz.js zgłosi to jako błąd).
 - Kształty pomocnicze (np. linie frontu) trzymane są w `dane/obiekty.json` → `ksztalty`; nowe przez `zrodla/<rok>/ksztalty.json` (nazwa → punkty [szer, dł]) i `indeks-roku.js`.
+
+## Tryb z ChatGPT (oszczędność limitu Claude'a)
+
+Pliki źródłowe roku (`obszary.txt`, `ruchy.txt`, `ksztalty.json`, dodatki do kategorii/państw/stron) może przygotować ChatGPT. Instrukcja dla użytkownika: [INSTRUKCJA-CHATGPT.md](INSTRUKCJA-CHATGPT.md); prompt formatu: [chatgpt-prompt.txt](chatgpt-prompt.txt); skrypty: `eksport-dla-chatgpt.js <rok>` (dane dla ChatGPT) i `wczytaj-odpowiedz.js <rok> <plik> [--dopisz] [--ponownie]` (rozdziela odpowiedź na pliki i uruchamia potok). Gdy użytkownik napisze „sprawdź i dopracuj <rok>”: uruchom `sprawdz.js <rok> --geometria`, przejrzyj fakty i kształty, popraw błędy i dopisz „Decyzje terytorialne 31.12.<rok>” do STAN.md (zasila sekcję 4 danych na następny rok). Zmiana formatu plików źródłowych wymaga aktualizacji `chatgpt-prompt.txt`.
 
 ## Zasady pracy (oszczędność)
 

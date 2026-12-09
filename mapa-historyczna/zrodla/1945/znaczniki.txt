@@ -13,8 +13,8 @@
 11 | zachod | Eindhoven@51.44,5.47 | Niemcy;Belgia;Holandia;Wielka Brytania;Stany Zjednoczone
 12 | front-wschodni | Székesfehérvár@47.19,18.41 | Niemcy;ZSRR;Węgry
 13 | dyplomacja | Manzanar@36.73,-118.15 | Stany Zjednoczone;Japonia
-14 | pacyfik | Akyab@20.15,92.90 | Wielka Brytania;Japonia;Birma;Indie
-15 | pacyfik | Zatoka Lingayen@16.20,120.25 | Japonia;Stany Zjednoczone;Filipiny
+14 | pacyfik | Akyab@20.15,92.90 | Wielka Brytania;Japonia;Birma;Indie | morze
+15 | pacyfik | Zatoka Lingayen@16.20,120.25 | Japonia;Stany Zjednoczone;Filipiny | morze
 16 | pacyfik | Clark Field@15.19,120.56 | Stany Zjednoczone;Japonia;Filipiny
 17 | pacyfik | Morze Południowochińskie@14.00,112.00 | Stany Zjednoczone;Japonia;Wietnam;Chiny | morze
 18 | zbrodnie | Sybin@45.80,24.15 | Rumunia;ZSRR;Niemcy
@@ -22,7 +22,7 @@
 19.Magnuszew | front-wschodni | Magnuszew@51.75,21.40 | ZSRR;Niemcy;Polska
 20 | front-wschodni | Wystruć@54.64,21.79 | ZSRR;Niemcy;Polska
 20.Elbląg | front-wschodni | Elbląg@54.16,19.40 | ZSRR;Niemcy;Polska
-21 | dyplomacja | Berlin@52.52,13.40 | Niemcy
+21 | dyplomacja | Berlin@52.52,13.40 | Niemcy | wojsko
 22 | front-wschodni | Warszawa@52.23,21.01 | ZSRR;Polska;Niemcy
 23 | zbrodnie | Oświęcim@50.03,19.18 | Niemcy;Polska
 24 | zbrodnie | Budapeszt | ZSRR;Węgry
@@ -48,13 +48,13 @@
 41 | dyplomacja | Berlin | Niemcy
 42 | pacyfik | Cabanatuan@15.49,120.97 | Stany Zjednoczone;Filipiny;Japonia
 43 | front-wschodni | Kienitz@52.65,14.62 | ZSRR;Niemcy
-44 | front-zachodni | Sainte-Marie-aux-Mines@48.24,7.17 | Stany Zjednoczone;Francja
+44 | front-zachodni | Sainte-Marie-aux-Mines@48.24,7.17 | Stany Zjednoczone;Francja | represje
 45 | zbrodnie | Jantarnyj@54.88,19.94 | Niemcy;ZSRR;Polska;Węgry
 46 | front-wschodni | Wałcz@53.27,16.47 | Polska;ZSRR;Niemcy
 47 | front-wschodni | Kostrzyn nad Odrą@52.59,14.65 | ZSRR;Niemcy;Polska
-48 | pacyfik | Tarakan@3.30,117.63 | Australia;Japonia;Stany Zjednoczone
-48.Labuan | pacyfik | Labuan@5.28,115.24 | Australia;Japonia;Wielka Brytania
-48.Balikpapan | pacyfik | Balikpapan@-1.27,116.83 | Australia;Japonia;Holandia;Indonezja
+48 | pacyfik | Tarakan@3.30,117.63 | Australia;Japonia;Stany Zjednoczone | morze
+48.Labuan | pacyfik | Labuan@5.28,115.24 | Australia;Japonia;Wielka Brytania | morze
+48.Balikpapan | pacyfik | Balikpapan@-1.27,116.83 | Australia;Japonia;Holandia;Indonezja | morze
 48.Sandakan | zbrodnie | Sandakan@5.84,118.12 | Japonia;Australia;Wielka Brytania
 49 | zbrodnie | Bytom@50.35,18.92 | ZSRR;Polska;Niemcy
 50 | zachod | Berlin | Stany Zjednoczone;Niemcy
@@ -73,19 +73,19 @@
 61 | dyplomacja | Wielkie Jezioro Gorzkie@30.35,32.45 | Stany Zjednoczone;Egipt;Etiopia;Arabia Saudyjska
 62 | front-wschodni | Wrocław@51.11,17.04 | ZSRR;Niemcy;Polska
 63 | front-wschodni | Stargard@53.34,15.05 | Niemcy;ZSRR;Polska
-64 | pacyfik | Tokio@35.68,139.69 | Stany Zjednoczone;Japonia
+64 | pacyfik | Tokio@35.68,139.69 | Stany Zjednoczone;Japonia | morze
 65 | pacyfik | Corregidor@14.38,120.58 | Stany Zjednoczone;Japonia;Filipiny
 66 | front-wschodni | Štúrovo@47.80,18.72 | Niemcy;ZSRR;Węgry;Słowacja
 67 | front-wschodni | Pieniężno@54.17,20.12 | ZSRR;Niemcy;Polska
 68 | wlochy | Monte Belvedere@44.18,10.83 | Stany Zjednoczone;Niemcy;Włochy;Brazylia
-69 | pacyfik | Iwo Jima@24.78,141.32 | Stany Zjednoczone;Japonia
+69 | pacyfik | Iwo Jima@24.78,141.32 | Stany Zjednoczone;Japonia | morze
 70 | dyplomacja | Meksyk@19.43,-99.13 | Meksyk;Stany Zjednoczone;Argentyna
 71 | zachod | Kassel@51.31,9.48 | Stany Zjednoczone;Wielka Brytania;Niemcy
 72 | dyplomacja | Ankara@39.93,32.86 | Turcja;Niemcy;Japonia;Egipt;Syria;Liban;Arabia Saudyjska
 73 | zachod | Pforzheim@48.89,8.70 | Wielka Brytania;Niemcy
 74 | zbrodnie | Bergen-Belsen@52.76,9.91 | Niemcy;Holandia
-75 | dyplomacja | Kair@30.04,31.24 | Egipt;Niemcy;Japonia;Wielka Brytania
-76 | pacyfik | Puerto Princesa@9.74,118.74 | Stany Zjednoczone;Japonia;Filipiny
+75 | dyplomacja | Kair@30.04,31.24 | Egipt;Niemcy;Japonia;Wielka Brytania | represje
+76 | pacyfik | Puerto Princesa@9.74,118.74 | Stany Zjednoczone;Japonia;Filipiny | morze
 77 | front-wschodni | Kołobrzeg@54.18,15.58 | Polska;ZSRR;Niemcy
 78 | dyplomacja | Bukareszt@44.43,26.10 | Rumunia;ZSRR;Wielka Brytania;Stany Zjednoczone
 79 | front-wschodni | Balaton@46.85,17.75 | Niemcy;ZSRR;Węgry;Bułgaria;Jugosławia
@@ -94,7 +94,7 @@
 82 | pacyfik | Hanoi | Japonia;Francja;Wietnam
 83 | zachod | Tokio | Stany Zjednoczone;Japonia
 84 | front-wschodni | Ostrawa@49.84,18.29 | ZSRR;Czechosłowacja;Niemcy;Polska
-85 | pacyfik | Zamboanga@6.91,122.07 | Stany Zjednoczone;Japonia;Filipiny
+85 | pacyfik | Zamboanga@6.91,122.07 | Stany Zjednoczone;Japonia;Filipiny | morze
 86 | dyplomacja | Szczecin@53.43,14.55 | Polska;Niemcy;ZSRR
 87 | front-wschodni | Gdynia@54.52,18.53 | ZSRR;Polska;Niemcy
 87.Gdańsk | front-wschodni | Gdańsk@54.35,18.65 | ZSRR;Polska;Niemcy
@@ -106,7 +106,7 @@
 92 | zachod | Kopenhaga@55.68,12.57 | Wielka Brytania;Dania;Niemcy
 93 | dyplomacja | Kair | Egipt;Irak;Liban;Arabia Saudyjska;Syria
 94 | front-zachodni | Wesel@51.66,6.62 | Wielka Brytania;Stany Zjednoczone;Niemcy;Kanada
-95 | pacyfik | Okinawa@26.50,127.95 | Stany Zjednoczone;Japonia;Wielka Brytania
+95 | pacyfik | Okinawa@26.50,127.95 | Stany Zjednoczone;Japonia;Wielka Brytania | morze
 96 | zachod | Londyn@51.51,-0.13 | Niemcy;Wielka Brytania
 96.Antwerpia | zachod | Antwerpia@51.22,4.40 | Niemcy;Belgia
 97 | opor | Rangun@16.84,96.17 | Birma;Japonia;Wielka Brytania
@@ -135,15 +135,15 @@
 115 | front-wschodni | Halbe@52.12,13.71 | ZSRR;Niemcy
 116 | front-zachodni | Torgau@51.56,13.01 | Stany Zjednoczone;ZSRR;Niemcy
 117 | dyplomacja | San Francisco@37.78,-122.42 | Stany Zjednoczone;Polska;ZSRR;Wielka Brytania;Francja;Chiny
-118 | wlochy | Mediolan@45.46,9.19 | Włochy;Niemcy
-118.Giulino di Mezzegra | wlochy | Giulino di Mezzegra@46.00,9.18 | Włochy
+118 | wlochy | Mediolan@45.46,9.19 | Włochy;Niemcy | opor
+118.Giulino di Mezzegra | wlochy | Giulino di Mezzegra@46.00,9.18 | Włochy | represje
 119 | wlochy | Caserta@41.07,14.33 | Niemcy;Wielka Brytania;Stany Zjednoczone;Włochy | dyplomacja
 120 | zbrodnie | Dachau@48.27,11.47 | Stany Zjednoczone;Niemcy;Polska
 121 | katastrofy | Haga@52.08,4.31 | Holandia;Wielka Brytania;Stany Zjednoczone;Niemcy;Polska
 122 | zbrodnie | Ravensbrück@53.19,13.17 | Niemcy;ZSRR;Polska
 123 | front-wschodni | Führerbunker@52.51,13.38 | Niemcy;ZSRR
 124 | balkany | Triest@45.65,13.78 | Jugosławia;Wielka Brytania;Nowa Zelandia;Włochy
-125 | pacyfik | Rangun | Wielka Brytania;Japonia;Birma;Indie
+125 | pacyfik | Rangun | Wielka Brytania;Japonia;Birma;Indie | morze
 126 | dyplomacja | Flensburg@54.78,9.44 | Niemcy;Wielka Brytania
 127 | front-zachodni | Wrzosowisko Lüneburskie@53.10,10.30 | Niemcy;Wielka Brytania;Holandia;Dania | dyplomacja
 128 | front-zachodni | Wilhelmshaven@53.53,8.11 | Polska;Kanada;Niemcy
@@ -163,7 +163,7 @@
 140 | chiny | Nanning@22.82,108.32 | Chiny;Japonia;Stany Zjednoczone
 141 | zbrodnie | Lienz@46.83,12.77 | Wielka Brytania;ZSRR;Austria
 142 | bliski-wschod | Damaszek@33.51,36.29 | Francja;Wielka Brytania;Syria;Liban
-142.Bejrut | bliski-wschod | Bejrut@33.89,35.50 | Francja;Wielka Brytania;Liban
+142.Bejrut | bliski-wschod | Bejrut@33.89,35.50 | Francja;Wielka Brytania;Liban | dyplomacja
 143 | zbrodnie | Postoloprty@50.35,13.69 | Czechosłowacja;Niemcy
 143.Przerów | zbrodnie | Przerów@49.45,17.45 | Czechosłowacja;Niemcy;Węgry;Słowacja
 144 | zbrodnie | Brno@49.20,16.61 | Czechosłowacja;Niemcy;Austria
@@ -175,26 +175,26 @@
 148.Warszawa | dyplomacja | Warszawa | Polska;ZSRR
 149 | pacyfik | Waszyngton | Stany Zjednoczone;Japonia
 150 | zbrodnie | Moskwa (Dom Związków)@55.757,37.619 | ZSRR;Polska
-151 | front-wschodni | Moskwa (Plac Czerwony)@55.754,37.621 | ZSRR | dyplomacja
-152 | dyplomacja | Berlin | Niemcy;Stany Zjednoczone;Wielka Brytania;ZSRR;Francja;Austria
+151 | front-wschodni | Moskwa (Plac Czerwony)@55.754,37.621 | ZSRR | wojsko
+152 | dyplomacja | Berlin | Niemcy;Stany Zjednoczone;Wielka Brytania;ZSRR;Francja;Austria | wojsko
 153 | dyplomacja | Londyn | Wielka Brytania
 154 | okupacja-pl | Augustów@53.85,23.00 | Polska;ZSRR | zbrodnie
 155 | nauka | Trinity@33.68,-106.48 | Stany Zjednoczone
 156 | dyplomacja | Poczdam@52.40,13.07 | Stany Zjednoczone;ZSRR;Wielka Brytania;Polska;Niemcy
 157 | pacyfik | Toungoo@18.94,96.43 | Wielka Brytania;Japonia;Birma;Indie
-158 | pacyfik | Kure@34.25,132.57 | Stany Zjednoczone;Japonia;Wielka Brytania
+158 | pacyfik | Kure@34.25,132.57 | Stany Zjednoczone;Japonia;Wielka Brytania | morze
 159 | dyplomacja | Poczdam | Stany Zjednoczone;Wielka Brytania;Chiny;Japonia
 160 | morze | Wrak USS Indianapolis@12.03,134.80 | Stany Zjednoczone;Japonia
-161 | okupacja-pl | Warszawa | Polska | dyplomacja
+161 | okupacja-pl | Warszawa | Polska | opor
 162 | pacyfik | Hiroszima@34.39,132.45 | Stany Zjednoczone;Japonia
 163 | dyplomacja | Londyn | Stany Zjednoczone;Wielka Brytania;Francja;ZSRR;Niemcy
 164 | pacyfik | Harbin@45.80,126.53 | ZSRR;Japonia;Chiny;Mongolia
 164.Mukden | pacyfik | Mukden@41.80,123.43 | ZSRR;Japonia;Chiny
 165 | pacyfik | Nagasaki@32.75,129.88 | Stany Zjednoczone;Japonia
 166 | pacyfik | Toyohara@46.96,142.73 | ZSRR;Japonia
-166.Szumszu | pacyfik | Szumszu@50.75,156.35 | ZSRR;Japonia
+166.Szumszu | pacyfik | Szumszu@50.75,156.35 | ZSRR;Japonia | morze
 167 | zbrodnie | Kraków | Polska
-168 | dyplomacja | Hanoi | Wietnam;Japonia;Francja
+168 | dyplomacja | Hanoi | Wietnam;Japonia;Francja | opor
 169 | dyplomacja | Moskwa | Chiny;ZSRR;Mongolia
 170 | pacyfik | Tokio | Japonia;Stany Zjednoczone;Wielka Brytania;ZSRR;Chiny | dyplomacja
 171 | dyplomacja | 38. równoleżnik@38.00,127.00 | Stany Zjednoczone;ZSRR;Japonia;Korea
@@ -206,7 +206,7 @@
 177 | pacyfik | Zatoka Tokijska@35.35,139.75 | Japonia;Stany Zjednoczone;Wielka Brytania;ZSRR;Chiny | dyplomacja
 178 | dyplomacja | Hanoi | Wietnam;Francja;Chiny;Wielka Brytania;Stany Zjednoczone
 179 | okupacja-pl | Warszawa | Polska | opor
-180 | dyplomacja | Ottawa@45.42,-75.70 | Kanada;ZSRR;Wielka Brytania
+180 | dyplomacja | Ottawa@45.42,-75.70 | Kanada;ZSRR;Wielka Brytania | represje
 181 | chiny | Nankin@32.06,118.78 | Chiny;Japonia
 182 | okupacja-pl | Radom@51.40,21.15 | Polska | opor
 183 | dyplomacja | Londyn | Stany Zjednoczone;ZSRR;Wielka Brytania;Francja;Chiny
@@ -215,8 +215,8 @@
 186 | pacyfik | Singapur@1.29,103.85 | Wielka Brytania;Japonia | dyplomacja
 187 | pacyfik | Hongkong@22.28,114.16 | Wielka Brytania;Japonia;Chiny | dyplomacja
 188 | zbrodnie | Lüneburg@53.25,10.41 | Wielka Brytania;Niemcy
-189 | dyplomacja | Fresnes@48.75,2.33 | Francja;Norwegia
-189.Oslo | dyplomacja | Oslo | Norwegia
+189 | dyplomacja | Fresnes@48.75,2.33 | Francja;Norwegia | represje
+189.Oslo | dyplomacja | Oslo | Norwegia | represje
 190 | dyplomacja | Buenos Aires@-34.60,-58.38 | Argentyna
 191 | dyplomacja | Ułan Bator@47.92,106.92 | Mongolia;Chiny;ZSRR
 192 | dyplomacja | Paryż@48.86,2.35 | Francja
@@ -227,15 +227,15 @@
 197 | pacyfik | Manila | Filipiny;Stany Zjednoczone;Japonia | zbrodnie
 198 | dyplomacja | Budapeszt | Węgry;ZSRR
 199 | dyplomacja | Delhi@28.66,77.24 | Indie;Wielka Brytania;Japonia
-200 | bliski-wschod | Tebriz@38.08,46.29 | Iran;ZSRR;Wielka Brytania;Stany Zjednoczone
+200 | bliski-wschod | Tebriz@38.08,46.29 | Iran;ZSRR;Wielka Brytania;Stany Zjednoczone | dyplomacja
 201 | dyplomacja | Belgrad | Jugosławia
 202 | dyplomacja | Warszawa | Polska
 203 | zbrodnie | Dachau | Stany Zjednoczone;Niemcy
-204 | dyplomacja | Berlin | Niemcy;Polska;Czechosłowacja;Węgry;Austria;Stany Zjednoczone;ZSRR;Wielka Brytania;Francja
+204 | dyplomacja | Berlin | Niemcy;Polska;Czechosłowacja;Węgry;Austria;Stany Zjednoczone;ZSRR;Wielka Brytania;Francja | represje
 205 | zbrodnie | Norymberga@49.45,11.08 | Niemcy;Stany Zjednoczone;Wielka Brytania;Francja;ZSRR
 206 | dyplomacja | Wiedeń | Austria
 207 | okupacja-pl | Warszawa | Polska | dyplomacja
 208 | dyplomacja | Tokio | Japonia;Stany Zjednoczone
 209 | chiny | Chongqing | Chiny;Stany Zjednoczone | dyplomacja
 210 | dyplomacja | Moskwa | Stany Zjednoczone;Wielka Brytania;ZSRR
-211 | dyplomacja | Waszyngton | Stany Zjednoczone
+211 | dyplomacja | Waszyngton | Stany Zjednoczone | gospodarka
