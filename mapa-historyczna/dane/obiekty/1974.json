@@ -1254,13 +1254,630 @@
   {
    "rok": 1974,
    "rokDo": 1974,
+   "id": "gb-80-1974",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Honduras Brytyjski",
+   "data": "stan na 31 grudnia 1974",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     80
+    ]
+   },
+   "opis": "Honduras Brytyjski – kolonia brytyjska. Ośrodek administracyjny: Belize.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "id": "gb-940-1974",
+   "kat": "imp-gb",
+   "typ": "obszar",
+   "nazwa": "Wyspy Salomona",
+   "data": "stan na 31 grudnia 1974",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "protektorat brytyjski",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     940
+    ]
+   },
+   "opis": "Wyspy Salomona – protektorat brytyjski. Dawny ośrodek administracyjny Tulagi został zniszczony w czasie walk, a na Guadalcanalu pozostały wielkie bazy amerykańskie. Ostatnie garnizony japońskie na Choiseul i Wyspach Shortland złożyły broń we wrześniu 1945 r.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "id": "pt-540-1974",
+   "kat": "imp-pt",
+   "typ": "obszar",
+   "nazwa": "Angola",
+   "data": "stan na 31 grudnia 1974",
+   "zaleznyOd": "Portugalia",
+   "status": "Portugalska prowincja zamorska objęta od 1961 r. zbrojnymi wystąpieniami przeciw rządom kolonialnym.",
+   "kolor": "#26a69a",
+   "geo": {
+    "gw": [
+     540
+    ]
+   },
+   "opis": "Po wystąpieniach w Luandzie walki rozszerzyły się w północnej Angoli. Portugalia zwiększyła liczebność wojska, zachowując administrację prowincji.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Portugalia"
+   ]
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "id": "pt-541-1974",
+   "kat": "imp-pt",
+   "typ": "obszar",
+   "nazwa": "Mozambik – rząd przejściowy",
+   "data": "stan na 31 grudnia 1974",
+   "zaleznyOd": "Portugalia",
+   "status": "Na mocy porozumienia z Lusaki powstał rząd przejściowy z udziałem FRELIMO i Portugalii.",
+   "kolor": "#26a69a",
+   "geo": {
+    "gw": [
+     541
+    ]
+   },
+   "opis": "Portugalia objęła Mozambik ustrojem prowincji zamorskiej. Władza nad terytorium pozostała w rękach administracji portugalskiej.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Portugalia"
+   ]
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "id": "pt-402-1974",
+   "kat": "imp-pt",
+   "typ": "obszar",
+   "nazwa": "Wyspy Zielonego Przylądka",
+   "data": "stan na 31 grudnia 1974",
+   "zaleznyOd": "Portugalia",
+   "status": "Prowincja zamorska Portugalii po reformie konstytucyjnej z czerwca 1951 r.",
+   "kolor": "#26a69a",
+   "geo": {
+    "gw": [
+     402
+    ]
+   },
+   "opis": "Portugalia zaliczyła archipelag do prowincji zamorskich. Wyspy nadal podlegały władzom w Lizbonie.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Portugalia"
+   ]
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "id": "pt-makau-1974",
+   "kat": "imp-pt",
+   "typ": "obszar",
+   "nazwa": "Makau",
+   "data": "stan na 31 grudnia 1974",
+   "zaleznyOd": "Portugalia",
+   "status": "Prowincja zamorska Portugalii po reformie konstytucyjnej z czerwca 1951 r.",
+   "kolor": "#26a69a",
+   "geo": {
+    "gw": [
+     710
+    ],
+    "przytnij": [
+     "makau"
+    ]
+   },
+   "opis": "Makau objęła portugalska reforma statusu posiadłości zamorskich. Administracja pozostała w rękach Portugalii.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Chiny",
+    "Portugalia"
+   ]
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "id": "es-609-1974",
+   "kat": "imp-es",
+   "typ": "obszar",
+   "nazwa": "Sahara Hiszpańska",
+   "data": "stan na 31 grudnia 1974",
+   "zaleznyOd": "Hiszpania",
+   "status": "Prowincja zamorska Hiszpanii, odrębna od Ifni.",
+   "kolor": "#fdd835",
+   "geo": {
+    "gw": [
+     609
+    ]
+   },
+   "opis": "Sahara Hiszpańska pozostawała odrębną hiszpańską prowincją zamorską po przekazaniu Ifni Maroku w czerwcu 1969 r.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Hiszpania"
+   ]
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "id": "nl-115-1974",
+   "kat": "imp-nl",
+   "typ": "obszar",
+   "nazwa": "Surinam – autonomiczny kraj Królestwa Niderlandów",
+   "data": "stan na 31 grudnia 1974",
+   "zaleznyOd": "Holandia",
+   "status": "Autonomia wewnętrzna na podstawie Karty Królestwa obowiązującej od 29 grudnia 1954 r.",
+   "kolor": "#ff9800",
+   "geo": {
+    "gw": [
+     115
+    ]
+   },
+   "opis": "Karta potwierdziła autonomię wewnętrzną Surinamu. Sprawy wspólne, w tym politykę zagraniczną i obronę, pozostawiono na szczeblu Królestwa Niderlandów.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Holandia"
+   ]
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "id": "us-6-1974",
+   "kat": "imp-us",
+   "typ": "obszar",
+   "nazwa": "Portoryko",
+   "data": "stan na 31 grudnia 1974",
+   "zaleznyOd": "Stany Zjednoczone",
+   "status": "Terytorium nieinkorporowane USA z autonomią wewnętrzną na mocy konstytucji od 25 lipca 1952 r.",
+   "kolor": "#9575cd",
+   "geo": {
+    "gw": [
+     6
+    ]
+   },
+   "opis": "Po zatwierdzeniu tekstu przez Kongres Stanów Zjednoczonych i przyjęciu zmian przez Portoryko weszła w życie lokalna konstytucja. Wprowadzono ustrój Estado Libre Asociado.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Portoryko",
+    "Stany Zjednoczone"
+   ]
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "id": "us-strefa-kanału-panamskiego-1974",
+   "kat": "imp-us",
+   "typ": "obszar",
+   "nazwa": "Strefa Kanału Panamskiego",
+   "data": "stan na 31 grudnia 1974",
+   "zaleznyOd": "Stany Zjednoczone",
+   "status": "terytorium pod zarządem USA (od 1903 r.)",
+   "kolor": "#9575cd",
+   "geo": {
+    "gw": [
+     95
+    ],
+    "przytnij": [
+     "kanalPanamski"
+    ]
+   },
+   "opis": "Strefa Kanału Panamskiego – terytorium pod zarządem USA (od 1903 r.). Ośrodek administracyjny: Balboa Heights. Kanał Panamski, otwarty w 1914 r., był strategicznym połączeniem Atlantyku z Pacyfikiem.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Stany Zjednoczone"
+   ]
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "id": "dom-565-1974",
+   "kat": "afryka-1974",
+   "typ": "obszar",
+   "nazwa": "Namibia – faktyczny zarząd RPA po zniesieniu mandatu",
+   "data": "stan na 31 grudnia 1974",
+   "zaleznyOd": "Republika Południowej Afryki (faktyczna administracja)",
+   "status": "RPA utrzymywała faktyczny zarząd. MTS orzekł w opinii doradczej z 21 czerwca 1971 r., że jej dalsza obecność w Namibii jest nielegalna.",
+   "kolor": "#bcaaa4",
+   "geo": {
+    "gw": [
+     565
+    ]
+   },
+   "opis": "Obszar przedstawia faktyczny zarząd. Formalny mandat został zakończony decyzją Zgromadzenia Ogólnego ONZ w 1966 r.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Namibia",
+    "Republika Południowej Afryki"
+   ]
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "id": "su-712-1974",
+   "kat": "imp-su",
+   "typ": "obszar",
+   "nazwa": "Mongolia",
+   "data": "stan na 31 grudnia 1974",
+   "zaleznyOd": "ZSRR",
+   "status": "Mongolska Republika Ludowa – państwo satelickie ZSRR",
+   "kolor": "#e53935",
+   "geo": {
+    "gw": [
+     712
+    ]
+   },
+   "opis": "Mongolska Republika Ludowa marszałka Chorlogijna Czojbalsana rozpoczęła w 1948 r. pierwszy plan pięcioletni wzorowany na radzieckich. Kraj był całkowicie zależny od ZSRR gospodarczo i militarnie, a jego niepodległość uznawały tylko państwa bloku radzieckiego i Chiny. Trwała kampania przeciw buddyjskiemu duchowieństwu i tradycyjnej kulturze.",
+   "wzor": "kropki",
+   "krycie": 0.85,
+   "panstwa": [
+    "ZSRR",
+    "Mongolia"
+   ]
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "id": "ff-522-1974",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Francuskie Terytorium Afarów i Isów",
+   "data": "stan na 31 grudnia 1974",
+   "zaleznyOd": "Francja",
+   "status": "Francuskie terytorium zamorskie pod nową nazwą i ze zmienionym statutem od lipca 1967 r.",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     522
+    ]
+   },
+   "opis": "Dawne Somali Francuskie pozostało we Francji po referendum. Ustawa z lipca zmieniła nazwę i ustrój terytorium.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "id": "ff-585-1974",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Reunion",
+   "data": "stan na 31 grudnia 1974",
+   "zaleznyOd": "Francja",
+   "status": "departament zamorski Francji (od 19 marca 1946 r.)",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     585
+    ]
+   },
+   "opis": "Reunion – od 19 marca 1946 r. departament zamorski Francji. Ustawa Césaire’a i Lépervanche’a przekształciła cztery stare kolonie (Gwadelupę, Martynikę, Reunion i Gujanę Francuską) w departamenty formalnie równe metropolitalnym. Ośrodek administracyjny: Saint-Denis.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "id": "fa-120-1974",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Gujana Francuska",
+   "data": "stan na 31 grudnia 1974",
+   "zaleznyOd": "Francja",
+   "status": "departament zamorski Francji (od 19 marca 1946 r.)",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     120
+    ]
+   },
+   "opis": "Gujana Francuska – od 19 marca 1946 r. departament zamorski Francji. Ustawa Césaire’a i Lépervanche’a przekształciła cztery stare kolonie (Gwadelupę, Martynikę, Reunion i Gujanę Francuską) w departamenty formalnie równe metropolitalnym. Ośrodek administracyjny: Cayenne.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "id": "ff-65-1974",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Gwadelupa",
+   "data": "stan na 31 grudnia 1974",
+   "zaleznyOd": "Francja",
+   "status": "departament zamorski Francji (od 19 marca 1946 r.)",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     65
+    ]
+   },
+   "opis": "Gwadelupa – od 19 marca 1946 r. departament zamorski Francji. Ustawa Césaire’a i Lépervanche’a przekształciła cztery stare kolonie (Gwadelupę, Martynikę, Reunion i Gujanę Francuską) w departamenty formalnie równe metropolitalnym. Ośrodek administracyjny: Basse-Terre.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "id": "ff-66-1974",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Martynika",
+   "data": "stan na 31 grudnia 1974",
+   "zaleznyOd": "Francja",
+   "status": "departament zamorski Francji (od 19 marca 1946 r.)",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     66
+    ]
+   },
+   "opis": "Martynika – od 19 marca 1946 r. departament zamorski Francji. Ustawa Césaire’a i Lépervanche’a przekształciła cztery stare kolonie (Gwadelupę, Martynikę, Reunion i Gujanę Francuską) w departamenty formalnie równe metropolitalnym. Ośrodek administracyjny: Fort-de-France.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "id": "ff-930-1974",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Nowa Kaledonia",
+   "data": "stan na 31 grudnia 1974",
+   "zaleznyOd": "Francja",
+   "status": "terytorium zamorskie Unii Francuskiej (od 1946 r.)",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     930
+    ]
+   },
+   "opis": "Nowa Kaledonia – terytorium zamorskie Unii Francuskiej. Ośrodek administracyjny: Numea.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "id": "ff-960-1974",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Oceania Francuska",
+   "data": "stan na 31 grudnia 1974",
+   "zaleznyOd": "Francja",
+   "status": "terytorium zamorskie Unii Francuskiej (od 1946 r.; Tahiti i okoliczne archipelagi)",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     960
+    ]
+   },
+   "opis": "Oceania Francuska – terytorium zamorskie Unii Francuskiej (Tahiti i okoliczne archipelagi). Ośrodek administracyjny: Papeete.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "typ": "obszar",
+   "id": "berlin-sektor-us-1974",
+   "kat": "okupacja-niemiec-1974",
+   "nazwa": "Berlin – sektor amerykański",
+   "data": "stan na 31 grudnia 1974",
+   "zaleznyOd": "Stany Zjednoczone",
+   "status": "okupacja amerykańska – sektor Berlina Zachodniego; blokada zniesiona 12 maja 1949 r.",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     265
+    ],
+    "przytnij": [
+     "berlinUS1945"
+    ]
+   },
+   "opis": "12 maja 1949 r., po porozumieniu mocarstw zawartym w Nowym Jorku, ZSRR zniósł blokadę Berlina, a most powietrzny działał jeszcze do 30 września, gromadząc zapasy. W czasie blokady przewieziono do miasta ok. 2,3 mln ton zaopatrzenia, a w wypadkach zginęło kilkudziesięciu lotników. Zachodnie sektory, zarządzane przez magistrat Ernsta Reutera, nie weszły formalnie do Republiki Federalnej Niemiec, ale związały się z nią gospodarczo.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Niemcy",
+    "Stany Zjednoczone"
+   ],
+   "rodzaj": "okupacja",
+   "wladcaGw": 2,
+   "panstwoGw": 255,
+   "kontur": "#90caf9"
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "typ": "obszar",
+   "id": "berlin-sektor-gb-1974",
+   "kat": "okupacja-niemiec-1974",
+   "nazwa": "Berlin – sektor brytyjski",
+   "data": "stan na 31 grudnia 1974",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "okupacja brytyjska – sektor Berlina Zachodniego; blokada zniesiona 12 maja 1949 r.",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     265
+    ],
+    "przytnij": [
+     "berlinGB1945"
+    ]
+   },
+   "opis": "Brytyjski sektor z lotniskiem Gatow pozostał jednym z trzech sektorów Berlina Zachodniego, nadzorowanych od grudnia 1948 r. przez komendanturę trzech mocarstw zachodnich bez udziału ZSRR. Po zniesieniu blokady 12 maja 1949 r. kolejarze z zachodnich sektorów strajkowali przez ponad miesiąc przeciw zarządowi kolei podporządkowanemu władzom wschodnim. Wznowiono dostawy lądowe z zachodnich Niemiec.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Niemcy",
+    "Wielka Brytania"
+   ],
+   "rodzaj": "okupacja",
+   "wladcaGw": 200,
+   "panstwoGw": 255,
+   "kontur": "#90caf9"
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "typ": "obszar",
+   "id": "berlin-sektor-fr-1974",
+   "kat": "okupacja-niemiec-1974",
+   "nazwa": "Berlin – sektor francuski",
+   "data": "stan na 31 grudnia 1974",
+   "zaleznyOd": "Francja",
+   "status": "okupacja francuska – sektor Berlina Zachodniego; blokada zniesiona 12 maja 1949 r.",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     265
+    ],
+    "przytnij": [
+     "berlinFR1945"
+    ]
+   },
+   "opis": "Francuski sektor z nowym lotniskiem Tegel obejmował północne dzielnice Reinickendorf i Wedding. Po zniesieniu blokady 12 maja 1949 r. wznowiono ruch drogowy i kolejowy z zachodnimi Niemcami przez strefę radziecką. Francuska komendantura, jak brytyjska i amerykańska, zachowała najwyższą władzę w sektorze, choć bieżące rządy sprawował magistrat Berlina Zachodniego.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Niemcy",
+    "Francja"
+   ],
+   "rodzaj": "okupacja",
+   "wladcaGw": 220,
+   "panstwoGw": 255,
+   "kontur": "#90caf9"
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "typ": "obszar",
+   "id": "gb-borneo-1974",
+   "kat": "imp-gb",
+   "nazwa": "Brunei – sułtanat pod protektoratem brytyjskim",
+   "data": "stan na 31 grudnia 1974",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Brunei pozostało brytyjskim protektoratem po utworzeniu Federacji Malezji.",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     835
+    ]
+   },
+   "opis": "Sabah i Sarawak dołączyły do Malezji we wrześniu 1963 r.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Brunei",
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "typ": "obszar",
+   "id": "gb-hongkong-1974",
+   "kat": "imp-gb",
+   "nazwa": "Hongkong",
+   "data": "stan na 31 grudnia 1974",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia koronna – od października 1949 r. na granicy z Chińską Republiką Ludową",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     710
+    ],
+    "przytnij": [
+     "hongkong"
+    ]
+   },
+   "opis": "W październiku 1949 r. Armia Ludowo-Wyzwoleńcza dotarła do granicy Hongkongu, ale nie zaatakowała kolonii. Brytyjczycy wzmocnili garnizon do ok. 30 tys. żołnierzy, a do miasta napłynęły setki tysięcy uchodźców z kontynentu. Londyn przygotowywał uznanie nowego rządu w Pekinie, by zachować kolonię i interesy handlowe.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania",
+    "Chiny",
+    "Japonia"
+   ]
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "typ": "obszar",
+   "id": "pt-860-1974",
+   "kat": "imp-pt",
+   "nazwa": "Timor Portugalski",
+   "data": "stan na 31 grudnia 1974",
+   "zaleznyOd": "Portugalia",
+   "status": "Prowincja zamorska Portugalii po reformie konstytucyjnej z czerwca 1951 r.",
+   "kolor": "#26a69a",
+   "geo": {
+    "gw": [
+     860
+    ]
+   },
+   "opis": "Timor Portugalski objęła reforma statusu posiadłości zamorskich. Wschodnia część wyspy pozostała pod władzą Portugalii.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Portugalia",
+    "Japonia",
+    "Australia"
+   ]
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
    "typ": "obszar",
    "data": "stan na 31 grudnia 1974",
    "id": "su-290-1974",
    "kat": "imp-su",
-   "nazwa": "Polska",
+   "nazwa": "Polska Rzeczpospolita Ludowa",
    "zaleznyOd": "ZSRR",
-   "status": "państwo satelickie ZSRR – rządy PZPR; od 6 listopada 1949 r. marsz. Konstanty Rokossowski ministrem obrony narodowej",
+   "status": "PRL w Układzie Warszawskim. Od grudnia 1970 r. na czele PZPR stał Edward Gierek.",
    "kolor": "#e53935",
    "geo": {
     "gw": [
@@ -1273,7 +1890,7 @@
     "Polska",
     "ZSRR"
    ],
-   "opis": "W 1949 r. Polska weszła do Rady Wzajemnej Pomocy Gospodarczej, utworzonej w styczniu w Moskwie przez państwa bloku radzieckiego. 6 listopada 1949 r. ministrem obrony narodowej i marszałkiem Polski mianowano radzieckiego marszałka Konstantego Rokossowskiego, a dowództwa w wojsku obsadzali oficerowie radzieccy. W listopadzie Gomułkę usunięto z KC PZPR, a represje wobec Kościoła i opozycji nasilały się."
+   "opis": "Zmiany we władzach PZPR przyniosły większą swobodę polityki wewnętrznej. Grudniowa umowa z ZSRR uregulowała dalsze stacjonowanie wojsk radzieckich w Polsce."
   },
   {
    "rok": 1974,
@@ -1308,7 +1925,7 @@
    "kat": "imp-su",
    "nazwa": "Bułgaria",
    "zaleznyOd": "ZSRR",
-   "status": "państwo satelickie ZSRR – Ludowa Republika Bułgarii pod rządami Georgiego Dimitrowa",
+   "status": "Państwo satelickie ZSRR. Na czele partii stał Todor Żiwkow, a premierem był Anton Jugow.",
    "kolor": "#e53935",
    "geo": {
     "gw": [
@@ -1321,7 +1938,7 @@
     "Bułgaria",
     "ZSRR"
    ],
-   "opis": "2 lipca 1949 r. zmarł pod Moskwą Georgi Dimitrow, premierem został Wasił Kołarow, a w partii rosły wpływy Wyłka Czerwenkowa. W grudniu w pokazowym procesie skazano na śmierć i stracono wicepremiera Trajczo Kostowa, oskarżonego o szpiegostwo i titoizm. Bułgaria przystąpiła w styczniu 1949 r. do Rady Wzajemnej Pomocy Gospodarczej."
+   "opis": "Żiwkow stał na czele Bułgarskiej Partii Komunistycznej od 1954 r., a Jugow objął urząd premiera w 1956 r. Bułgaria pozostała w Układzie Warszawskim."
   },
   {
    "rok": 1974,
@@ -1332,7 +1949,7 @@
    "kat": "imp-su",
    "nazwa": "Węgry",
    "zaleznyOd": "ZSRR",
-   "status": "państwo satelickie ZSRR – Węgierska Republika Ludowa (konstytucja z 20 sierpnia 1949 r.)",
+   "status": "Węgry w bloku radzieckim pod rządem Jánosa Kádára, ustanowionym po interwencji w listopadzie 1956 r.",
    "kolor": "#e53935",
    "geo": {
     "gw": [
@@ -1345,7 +1962,54 @@
     "Węgry",
     "ZSRR"
    ],
-   "opis": "W lutym 1949 r. kardynała Józsefa Mindszentyego skazano w procesie pokazowym na dożywocie, a w maju odbyły się wybory z jedną listą Frontu Ludowego. 20 sierpnia 1949 r. uchwalono konstytucję Węgierskiej Republiki Ludowej, wzorowaną na radzieckiej. 15 października stracono byłego ministra spraw wewnętrznych László Rajka, skazanego w procesie pokazowym za rzekome szpiegostwo na rzecz Tity."
+   "opis": "Rząd Imre Nagya ogłosił neutralność i wystąpienie z Układu Warszawskiego. Po radzieckiej interwencji władzę przejął rząd Kádára, który utrzymał Węgry w Układzie Warszawskim."
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 1974",
+   "id": "dom-760-1974",
+   "kat": "imp-dom",
+   "nazwa": "Bhutan",
+   "zaleznyOd": "Indie",
+   "status": "Niepodległe Królestwo Bhutanu, członek ONZ od września 1971 r., nadal związane z Indiami traktatem z 1949 r.",
+   "kolor": "#ff8a65",
+   "geo": {
+    "gw": [
+     760
+    ]
+   },
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Indie",
+    "Wielka Brytania"
+   ],
+   "opis": "8 sierpnia 1949 r. w Dardżylingu Bhutan podpisał z Indiami traktat o przyjaźni, w którym zgodził się kierować się radami Indii w polityce zagranicznej. Indie zwróciły mu niewielki obszar Dewangiri i podwyższyły coroczne subsydium. Królem był Jigme Wangchuck."
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 1974",
+   "id": "ff-581-1974",
+   "kat": "imp-fr",
+   "nazwa": "Komory",
+   "zaleznyOd": "Francja",
+   "status": "terytorium zamorskie Francji z autonomią administracyjną (od 1946 r.), wydzielone z Madagaskaru",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     581
+    ]
+   },
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ],
+   "opis": "Komory, od 1912 r. zarządzane wraz z Madagaskarem, otrzymały w 1946 r. autonomię administracyjną jako odrębne terytorium zamorskie Francji. Ośrodek administracyjny: Dzaoudzi na Majotcie."
   },
   {
    "rok": 1974,
@@ -1356,7 +2020,7 @@
    "kat": "imp-su",
    "nazwa": "Czechosłowacja",
    "zaleznyOd": "ZSRR",
-   "status": "państwo satelickie ZSRR – władza komunistów po przewrocie lutowym (25 lutego 1948 r.)",
+   "status": "Od 1 stycznia 1969 r. Czechosłowacja była federacją republiki czeskiej i słowackiej. Wojska radzieckie nadal stacjonowały na jej terytorium.",
    "kolor": "#e53935",
    "geo": {
     "gw": [
@@ -1369,7 +2033,115 @@
     "Czechosłowacja",
     "ZSRR"
    ],
-   "opis": "W styczniu 1949 r. Czechosłowacja współtworzyła Radę Wzajemnej Pomocy Gospodarczej i rozpoczęła pierwszy plan pięcioletni. Władze zaostrzyły walkę z Kościołem katolickim: w czerwcu internowano arcybiskupa praskiego Josefa Berana, a przeciwników ustroju osadzano w obozach pracy przymusowej. Ustawa z lutego 1949 r. o jednolitych spółdzielniach rolniczych zapoczątkowała kolektywizację wsi."
+   "opis": "Federalizacja była zmianą ustroju wewnętrznego. W kwietniu Gustáv Husák zastąpił Alexandra Dubčeka na czele partii komunistycznej."
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 1974",
+   "id": "su-339-1974",
+   "kat": "imp-su",
+   "nazwa": "Albania",
+   "zaleznyOd": "ZSRR",
+   "status": "państwo komunistyczne – po zerwaniu stosunków z ZSRR (grudzień 1961 r.); sojusz z ChRL. We wrześniu 1968 r. Albania formalnie wystąpiła z Układu Warszawskiego.",
+   "kolor": "#e53935",
+   "geo": {
+    "gw": [
+     339
+    ]
+   },
+   "wzor": "kropki",
+   "krycie": 0.85,
+   "panstwa": [
+    "Albania",
+    "ZSRR",
+    "Jugosławia"
+   ],
+   "opis": "11 czerwca 1949 r. stracono Koçiego Xoxe, byłego ministra spraw wewnętrznych, oskarżonego o spisek na rzecz Jugosławii. Albania przystąpiła w lutym do Rady Wzajemnej Pomocy Gospodarczej, a ZSRR zastąpił Jugosławię jako jej protektor i dostawca pomocy. Jesienią Brytyjczycy i Amerykanie rozpoczęli tajną operację Valuable, przerzucając do kraju albańskich emigrantów, z których większość schwytano lub zabito."
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 1974",
+   "id": "su-731-1974",
+   "kat": "imp-su",
+   "nazwa": "Koreańska Republika Ludowo-Demokratyczna",
+   "zaleznyOd": "ZSRR",
+   "status": "KRLD wspierana przez ChRL i ZSRR. Linia demarkacyjna ustalona w rozejmie z 27 lipca 1953 r.",
+   "kolor": "#e53935",
+   "geo": {
+    "gw": [
+     731
+    ]
+   },
+   "wzor": "kropki",
+   "krycie": 0.85,
+   "panstwa": [
+    "Korea",
+    "ZSRR",
+    "Chiny"
+   ],
+   "opis": "Dowództwo Koreańskiej Armii Ludowej i Chińskich Ochotników Ludowych zawarło rozejm z Dowództwem ONZ. Obrys przedstawia terytorium po północnej stronie linii demarkacyjnej, poza szczegółowym podziałem wysp."
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 1974",
+   "id": "gaza-1974",
+   "kat": "bliski-wschod-1974",
+   "nazwa": "Strefa Gazy pod okupacją izraelską",
+   "zaleznyOd": "Izrael (okupacja)",
+   "status": "Strefa Gazy pozostawała od czerwca 1967 r. pod izraelską okupacją wojskową.",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     6511
+    ],
+    "rok": 1966
+   },
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "rodzaj": "okupacja",
+   "wladcaGw": 666,
+   "panstwoGw": 665,
+   "panstwa": [
+    "Palestyna",
+    "Izrael",
+    "Egipt"
+   ],
+   "opis": "Strefa znajdowała się wcześniej pod administracją egipską. Użyto ostatniego odrębnego obrysu GW z 1966 r."
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 1974",
+   "id": "zachodni-brzeg-1974",
+   "kat": "bliski-wschod-1974",
+   "nazwa": "Zachodni Brzeg pod okupacją izraelską",
+   "zaleznyOd": "Izrael (okupacja)",
+   "status": "Zachodni Brzeg zdobyty przez Izrael w czerwcu 1967 r. znalazł się pod jego okupacją wojskową.",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     6631
+    ],
+    "rok": 1966
+   },
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "rodzaj": "okupacja",
+   "wladcaGw": 666,
+   "panstwoGw": 665,
+   "panstwa": [
+    "Palestyna",
+    "Izrael",
+    "Jordania"
+   ],
+   "opis": "Wschodnią Jerozolimę i część najbliższych okolic, gdzie Izrael rozszerzył stosowanie własnego prawa, wskazano osobną nakładką."
   },
   {
    "rok": 1974,
@@ -1380,7 +2152,7 @@
    "kat": "imp-su",
    "nazwa": "Niemiecka Republika Demokratyczna",
    "zaleznyOd": "ZSRR",
-   "status": "Państwo satelickie ZSRR, związane z Polską układem zgorzeleckim z 6 lipca 1950 r.",
+   "status": "NRD pozostawała w bloku wschodnim. W 1972 r. weszło w życie czterostronne porozumienie w sprawie Berlina, a RFN i NRD podpisały układ podstawowy.",
    "kolor": "#e53935",
    "geo": {
     "gw": [
@@ -1398,32 +2170,370 @@
     "Niemcy",
     "ZSRR"
    ],
-   "opis": "W lipcu 1950 r. NRD podpisała z Polską układ uznający granicę na Odrze i Nysie Łużyckiej. Radziecka Komisja Kontroli nadal sprawowała nadzór nad władzami NRD, a zachodnie sektory Berlina pozostały pod zarządem mocarstw zachodnich."
+   "opis": "Władze NRD zamknęły przejścia i rozpoczęły budowę muru. Zachodnie sektory Berlina pozostały pod zarządem mocarstw zachodnich."
   },
   {
    "rok": 1974,
    "rokDo": 1974,
    "typ": "obszar",
    "data": "stan na 31 grudnia 1974",
-   "id": "su-339-1974",
-   "kat": "imp-su",
-   "nazwa": "Albania",
-   "zaleznyOd": "ZSRR",
-   "status": "państwo komunistyczne – po wystąpieniu z Układu Warszawskiego (wrzesień 1968 r.); sojusz z ChRL",
-   "kolor": "#e53935",
+   "id": "dom-910-1974",
+   "kat": "imp-dom",
+   "nazwa": "Terytorium Papui i Nowej Gwinei",
+   "zaleznyOd": "Australia",
+   "status": "Papua-Nowa Gwinea uzyskała samorząd wewnętrzny 1 grudnia 1973 r. Australia nadal odpowiadała za część spraw państwowych.",
+   "kolor": "#00bcd4",
    "geo": {
     "gw": [
-     339
+     910
     ]
    },
-   "wzor": "kropki",
-   "krycie": 0.85,
+   "wzor": "pasy",
+   "krycie": 0.75,
    "panstwa": [
-    "Albania",
-    "ZSRR",
-    "Jugosławia"
+    "Australia",
+    "Papua i Nowa Gwinea"
    ],
-   "opis": "11 czerwca 1949 r. stracono Koçiego Xoxe, byłego ministra spraw wewnętrznych, oskarżonego o spisek na rzecz Jugosławii. Albania przystąpiła w lutym do Rady Wzajemnej Pomocy Gospodarczej, a ZSRR zastąpił Jugosławię jako jej protektor i dostawca pomocy. Jesienią Brytyjczycy i Amerykanie rozpoczęli tajną operację Valuable, przerzucając do kraju albańskich emigrantów, z których większość schwytano lub zabito."
+   "opis": "Ustawa australijskiego parlamentu z 1949 r. połączyła administracyjnie Terytorium Papui i powiernicze Terytorium Nowej Gwinei w jedno Terytorium Papui i Nowej Gwinei, zachowując odrębny status prawny obu części. Ośrodek administracyjny: Port Moresby."
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 1974",
+   "id": "bazy-brytyjskie-cypr-1974",
+   "kat": "imp-gb",
+   "nazwa": "Akrotiri i Dhekelia – brytyjskie obszary bazowe (schematycznie)",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Brytyjskie terytoria suwerennych baz od ustanowienia Republiki Cypryjskiej w sierpniu 1960 r.",
+   "kolor": "#ff6f91",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "geo": {
+    "gw": [
+     352
+    ],
+    "przytnij": [
+     "akrotiri1960",
+     "dhekelia1960"
+    ]
+   },
+   "panstwa": [
+    "Cypr",
+    "Wielka Brytania"
+   ],
+   "opis": "Traktat o ustanowieniu Republiki Cypryjskiej pozostawił pod zwierzchnictwem Wielkiej Brytanii dwa wydzielone obszary. Ich obrysy zostały uogólnione."
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "typ": "obszar",
+   "data": "1974",
+   "id": "synaj-okupowany-1974",
+   "kat": "bliski-wschod-1974",
+   "nazwa": "Synaj pod okupacją izraelską",
+   "zaleznyOd": "Izrael (okupacja)",
+   "status": "Po porozumieniu Synaj I izraelskie siły wycofały się ze strefy przy Kanale Sueskim na wschód.",
+   "rodzaj": "okupacja",
+   "wladcaGw": 666,
+   "panstwoGw": 651,
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     651
+    ],
+    "rok": 1966,
+    "odejmij": [
+     {
+      "gw": [
+       651
+      ],
+      "rok": 1967
+     },
+     "synajPasEgipt1974",
+     "synajStrefaONZ1974"
+    ]
+   },
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Egipt",
+    "Izrael"
+   ],
+   "opis": "Schemat odróżnia strefę egipską i pas rozdzielenia wojsk od nadal okupowanej części Synaju."
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "typ": "obszar",
+   "data": "1974",
+   "id": "golan-okupowany-1974",
+   "kat": "bliski-wschod-1974",
+   "nazwa": "Wzgórza Golan pod okupacją izraelską",
+   "zaleznyOd": "Izrael (okupacja)",
+   "status": "Izrael utrzymał część Golanu zajętego w 1967 r. poza strefą rozdzielenia, którą nadzoruje UNDOF.",
+   "rodzaj": "okupacja",
+   "wladcaGw": 666,
+   "panstwoGw": 652,
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     652
+    ],
+    "rok": 1966,
+    "odejmij": [
+     {
+      "gw": [
+       652
+      ],
+      "rok": 1967
+     },
+     "kunajtiraStrefa1974"
+    ]
+   },
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Syria",
+    "Izrael"
+   ],
+   "opis": "Schemat odejmuje ograniczoną strefę syryjskiej administracji i rozdzielenia wojsk wokół Al-Kunajtiry."
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "typ": "obszar",
+   "data": "1974",
+   "id": "cypr-polnoc-kontrola-1974",
+   "kat": "bliski-wschod-1974",
+   "nazwa": "Północny Cypr – kontrola turecka i tureckocypryjska",
+   "zaleznyOd": "Turcja i lokalne władze tureckocypryjskie",
+   "status": "Po działaniach z lipca i sierpnia 1974 r. siły tureckie utrzymały północ wyspy. UNFICYP nadzoruje strefę buforową.",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     352
+    ],
+    "przytnij": [
+     "cyprPolnoc1974"
+    ],
+    "odejmij": [
+     "dhekelia1960"
+    ]
+   },
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Cypr",
+    "Turcja",
+    "Grecja"
+   ],
+   "opis": "Schemat linii rozejmowej z sierpnia, bez dokładnych granic strefy buforowej. Kokkina jest pokazana oddzielnie.",
+   "rodzaj": "okupacja",
+   "wladcaGw": 640,
+   "panstwoGw": 352
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "id": "ruch-wycofanie-sil-z-zachodniego-brzegu-kanalu-sueskiego-1974",
+   "kat": "konflikty-1974",
+   "typ": "ruch",
+   "nazwa": "Wycofanie sił z zachodniego brzegu Kanału Sueskiego",
+   "data": "styczeń–marzec 1974 r.",
+   "strona": "Izrael",
+   "pkt": [
+    [
+     30.31,
+     32.17
+    ],
+    [
+     30.4,
+     32.99
+    ]
+   ],
+   "kolor": "#448aff",
+   "grubosc": 5,
+   "opis": "Wojska izraelskie opuściły przyczółek i przesunęły się na wschód od strefy rozdzielenia.",
+   "panstwa": [
+    "Egipt",
+    "Izrael"
+   ]
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "id": "ruch-poszerzenie-tureckiej-strefy-kontroli-na-cyprze-1974",
+   "kat": "konflikty-1974",
+   "typ": "ruch",
+   "nazwa": "Poszerzenie tureckiej strefy kontroli na Cyprze",
+   "data": "sierpień 1974 r.",
+   "strona": "Turcja",
+   "pkt": [
+    [
+     35.2,
+     33.373
+    ],
+    [
+     35.124,
+     33.94
+    ]
+   ],
+   "kolor": "#7e6a51",
+   "grubosc": 5,
+   "opis": "W drugiej fazie działań wojska tureckie zajęły tereny na wschód od Nikozji w kierunku Famagusty.",
+   "panstwa": [
+    "Cypr",
+    "Turcja",
+    "Grecja"
+   ]
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "id": "przejecie-wysp-paracelskich-przez-chrl-1974",
+   "kat": "konflikty-1974",
+   "typ": "znacznik",
+   "nazwa": "Przejęcie Wysp Paracelskich przez ChRL",
+   "data": "styczeń 1974 r.",
+   "lat": 16.52,
+   "lng": 111.62,
+   "kolor": "#ff5252",
+   "opis": "ChRL objęła faktyczną kontrolę nad archipelagiem po starciu z Republiką Wietnamu. Roszczenia do wysp pozostały sporne.",
+   "panstwa": [
+    "Chiny",
+    "Wietnam"
+   ]
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "typ": "obszar",
+   "data": "1974",
+   "id": "aouzou-libia-1974",
+   "kat": "afryka-1974",
+   "nazwa": "Pas Aouzou – libijska kontrola (schematycznie)",
+   "zaleznyOd": "Libia (faktyczna kontrola)",
+   "status": "Libia zajęła sporny pas w północnym Czadzie w 1973 r.",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     483
+    ],
+    "przytnij": [
+     "pasAouzou1984"
+    ]
+   },
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Czad",
+    "Libia"
+   ],
+   "opis": "Kształt przybliża pas między liniami analizowanymi w sprawie granicznej. Nie wyznacza wszystkich pozycji libijskich w Czadzie.",
+   "rodzaj": "okupacja",
+   "wladcaGw": 620,
+   "panstwoGw": 483
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "typ": "obszar",
+   "id": "dk-3901-1974",
+   "kat": "imp-dk",
+   "nazwa": "Grenlandia",
+   "zaleznyOd": "Dania",
+   "status": "część Królestwa Danii (od 1953 r.)",
+   "kolor": "#c2185b",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     3901
+    ]
+   },
+   "panstwa": [
+    "Dania",
+    "Grenlandia"
+   ],
+   "data": "stan na 31 grudnia 1974",
+   "opis": "Konstytucja Danii z 1953 r. zniosła status kolonii i włączyła Grenlandię do królestwa. Na wyspie działały amerykańskie bazy wojskowe, m.in. Thule."
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "typ": "obszar",
+   "id": "gb-2001-1974",
+   "kat": "imp-gb",
+   "nazwa": "Falklandy",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska (od 1833 r.), sporna z Argentyną",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     2001
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Argentyna"
+   ],
+   "data": "stan na 31 grudnia 1974",
+   "opis": "Wielka Brytania zarządza wyspami od 1833 r., a Argentyna uznaje je za swoje terytorium pod nazwą Malwiny."
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "typ": "obszar",
+   "id": "gb-935-1974",
+   "kat": "imp-gb",
+   "nazwa": "Nowe Hebrydy",
+   "zaleznyOd": "Wielka Brytania i Francja",
+   "status": "kondominium brytyjsko-francuskie (od 1906 r.)",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     935
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Francja",
+    "Vanuatu"
+   ],
+   "data": "stan na 31 grudnia 1974",
+   "opis": "Wyspami wspólnie zarządzały Wielka Brytania i Francja, utrzymując osobne administracje, sądy i szkoły."
+  },
+  {
+   "rok": 1974,
+   "rokDo": 1974,
+   "typ": "obszar",
+   "id": "dom-sikkim-1974",
+   "kat": "imp-dom",
+   "nazwa": "Sikkim",
+   "zaleznyOd": "Indie",
+   "status": "państwo stowarzyszone z Indiami (od 1974 r.)",
+   "kolor": "#ff8a65",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     750
+    ],
+    "przytnij": [
+     "sikkim"
+    ]
+   },
+   "panstwa": [
+    "Indie",
+    "Sikkim"
+   ],
+   "data": "stan na 31 grudnia 1974",
+   "opis": "Traktat z 1950 r. oddał Indiom politykę zagraniczną, obronę i łączność Sikkimu. Po protestach w 1973 r. Indie ograniczyły władzę czogjala."
   }
  ]
 }

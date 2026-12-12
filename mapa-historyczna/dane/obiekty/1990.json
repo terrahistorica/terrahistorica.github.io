@@ -5,13 +5,283 @@
   {
    "rok": 1990,
    "rokDo": 1990,
+   "id": "pt-makau-1990",
+   "kat": "imp-pt",
+   "typ": "obszar",
+   "nazwa": "Makau",
+   "data": "stan na 31 grudnia 1990",
+   "zaleznyOd": "Portugalia",
+   "status": "Makau pozostawało pod administracją portugalską. Deklaracja z 13 kwietnia 1987 r. przewidywała zmianę zwierzchnictwa w grudniu 1999 r.",
+   "kolor": "#26a69a",
+   "geo": {
+    "gw": [
+     710
+    ],
+    "przytnij": [
+     "makau"
+    ]
+   },
+   "opis": "Makau objęła portugalska reforma statusu posiadłości zamorskich. Administracja pozostała w rękach Portugalii.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Chiny",
+    "Portugalia"
+   ]
+  },
+  {
+   "rok": 1990,
+   "rokDo": 1990,
+   "id": "us-6-1990",
+   "kat": "imp-us",
+   "typ": "obszar",
+   "nazwa": "Portoryko",
+   "data": "stan na 31 grudnia 1990",
+   "zaleznyOd": "Stany Zjednoczone",
+   "status": "Terytorium nieinkorporowane USA z autonomią wewnętrzną na mocy konstytucji od 25 lipca 1952 r.",
+   "kolor": "#9575cd",
+   "geo": {
+    "gw": [
+     6
+    ]
+   },
+   "opis": "Po zatwierdzeniu tekstu przez Kongres Stanów Zjednoczonych i przyjęciu zmian przez Portoryko weszła w życie lokalna konstytucja. Wprowadzono ustrój Estado Libre Asociado.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Portoryko",
+    "Stany Zjednoczone"
+   ]
+  },
+  {
+   "rok": 1990,
+   "rokDo": 1990,
+   "id": "ff-585-1990",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Reunion",
+   "data": "stan na 31 grudnia 1990",
+   "zaleznyOd": "Francja",
+   "status": "departament zamorski Francji (od 19 marca 1946 r.)",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     585
+    ]
+   },
+   "opis": "Reunion – od 19 marca 1946 r. departament zamorski Francji. Ustawa Césaire’a i Lépervanche’a przekształciła cztery stare kolonie (Gwadelupę, Martynikę, Reunion i Gujanę Francuską) w departamenty formalnie równe metropolitalnym. Ośrodek administracyjny: Saint-Denis.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1990,
+   "rokDo": 1990,
+   "id": "fa-120-1990",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Gujana Francuska",
+   "data": "stan na 31 grudnia 1990",
+   "zaleznyOd": "Francja",
+   "status": "departament zamorski Francji (od 19 marca 1946 r.)",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     120
+    ]
+   },
+   "opis": "Gujana Francuska – od 19 marca 1946 r. departament zamorski Francji. Ustawa Césaire’a i Lépervanche’a przekształciła cztery stare kolonie (Gwadelupę, Martynikę, Reunion i Gujanę Francuską) w departamenty formalnie równe metropolitalnym. Ośrodek administracyjny: Cayenne.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1990,
+   "rokDo": 1990,
+   "id": "ff-65-1990",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Gwadelupa",
+   "data": "stan na 31 grudnia 1990",
+   "zaleznyOd": "Francja",
+   "status": "departament zamorski Francji (od 19 marca 1946 r.)",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     65
+    ]
+   },
+   "opis": "Gwadelupa – od 19 marca 1946 r. departament zamorski Francji. Ustawa Césaire’a i Lépervanche’a przekształciła cztery stare kolonie (Gwadelupę, Martynikę, Reunion i Gujanę Francuską) w departamenty formalnie równe metropolitalnym. Ośrodek administracyjny: Basse-Terre.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1990,
+   "rokDo": 1990,
+   "id": "ff-66-1990",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Martynika",
+   "data": "stan na 31 grudnia 1990",
+   "zaleznyOd": "Francja",
+   "status": "departament zamorski Francji (od 19 marca 1946 r.)",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     66
+    ]
+   },
+   "opis": "Martynika – od 19 marca 1946 r. departament zamorski Francji. Ustawa Césaire’a i Lépervanche’a przekształciła cztery stare kolonie (Gwadelupę, Martynikę, Reunion i Gujanę Francuską) w departamenty formalnie równe metropolitalnym. Ośrodek administracyjny: Fort-de-France.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1990,
+   "rokDo": 1990,
+   "id": "ff-930-1990",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Nowa Kaledonia",
+   "data": "stan na 31 grudnia 1990",
+   "zaleznyOd": "Francja",
+   "status": "Porozumienia z Matignon i Oudinot ustanowiły okres przejściowy i przewidywały konsultację w sprawie samostanowienia.",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     930
+    ]
+   },
+   "opis": "Nowa Kaledonia – terytorium zamorskie Unii Francuskiej. Ośrodek administracyjny: Numea.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1990,
+   "rokDo": 1990,
+   "id": "ff-960-1990",
+   "kat": "imp-fr",
+   "typ": "obszar",
+   "nazwa": "Oceania Francuska",
+   "data": "stan na 31 grudnia 1990",
+   "zaleznyOd": "Francja",
+   "status": "terytorium zamorskie Unii Francuskiej (od 1946 r.; Tahiti i okoliczne archipelagi)",
+   "kolor": "#4a7bd8",
+   "geo": {
+    "gw": [
+     960
+    ]
+   },
+   "opis": "Oceania Francuska – terytorium zamorskie Unii Francuskiej (Tahiti i okoliczne archipelagi). Ośrodek administracyjny: Papeete.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Francja"
+   ]
+  },
+  {
+   "rok": 1990,
+   "rokDo": 1990,
+   "typ": "obszar",
+   "id": "gb-hongkong-1990",
+   "kat": "imp-gb",
+   "nazwa": "Hongkong",
+   "data": "stan na 31 grudnia 1990",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Kolonia brytyjska. Wspólna deklaracja Chin i Wielkiej Brytanii z grudnia 1984 r. przewidywała zmianę zwierzchnictwa 1 lipca 1997 r.",
+   "kolor": "#ff6f91",
+   "geo": {
+    "gw": [
+     710
+    ],
+    "przytnij": [
+     "hongkong"
+    ]
+   },
+   "opis": "W październiku 1949 r. Armia Ludowo-Wyzwoleńcza dotarła do granicy Hongkongu, ale nie zaatakowała kolonii. Brytyjczycy wzmocnili garnizon do ok. 30 tys. żołnierzy, a do miasta napłynęły setki tysięcy uchodźców z kontynentu. Londyn przygotowywał uznanie nowego rządu w Pekinie, by zachować kolonię i interesy handlowe.",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Wielka Brytania",
+    "Chiny",
+    "Japonia"
+   ]
+  },
+  {
+   "rok": 1990,
+   "rokDo": 1990,
+   "typ": "obszar",
+   "id": "pt-860-1990",
+   "kat": "okupacja-azji-1990",
+   "nazwa": "Timor Wschodni – indonezyjska aneksja i trwający opór",
+   "data": "stan na 31 grudnia 1990",
+   "zaleznyOd": "Indonezja (okupacja)",
+   "status": "Indonezja ogłosiła aneksję 17 lipca 1976 r. ONZ wzywała do wycofania wojsk. Na wyspie trwał opór.",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     860
+    ],
+    "rok": 1976
+   },
+   "opis": "Mapa bazowa scaliła Timor Wschodni z Indonezją. Użyto ostatniego osobnego obrysu GW i zachowano rozróżnienie między aneksją a oporem.",
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Timor Wschodni",
+    "Indonezja",
+    "Portugalia"
+   ],
+   "rodzaj": "okupacja",
+   "wladcaGw": 850,
+   "panstwoGw": 860
+  },
+  {
+   "rok": 1990,
+   "rokDo": 1990,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 1990",
+   "id": "dom-760-1990",
+   "kat": "imp-dom",
+   "nazwa": "Bhutan",
+   "zaleznyOd": "Indie",
+   "status": "Niepodległe Królestwo Bhutanu, członek ONZ od września 1971 r., nadal związane z Indiami traktatem z 1949 r.",
+   "kolor": "#ff8a65",
+   "geo": {
+    "gw": [
+     760
+    ]
+   },
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "panstwa": [
+    "Indie",
+    "Wielka Brytania"
+   ],
+   "opis": "8 sierpnia 1949 r. w Dardżylingu Bhutan podpisał z Indiami traktat o przyjaźni, w którym zgodził się kierować się radami Indii w polityce zagranicznej. Indie zwróciły mu niewielki obszar Dewangiri i podwyższyły coroczne subsydium. Królem był Jigme Wangchuck."
+  },
+  {
+   "rok": 1990,
+   "rokDo": 1990,
    "typ": "obszar",
    "data": "stan na 31 grudnia 1990",
    "id": "su-339-1990",
    "kat": "imp-su",
    "nazwa": "Albania",
    "zaleznyOd": "ZSRR",
-   "status": "państwo komunistyczne w izolacji; w grudniu 1990 r. zalegalizowano partie opozycyjne",
+   "status": "Państwo komunistyczne po zerwaniu z ZSRR w 1961 r. i wystąpieniu z Układu Warszawskiego w 1968 r. ChRL zakończyła wsparcie gospodarcze i wojskowe w 1978 r.",
    "kolor": "#e53935",
    "geo": {
     "gw": [
@@ -26,6 +296,599 @@
     "Jugosławia"
    ],
    "opis": "11 czerwca 1949 r. stracono Koçiego Xoxe, byłego ministra spraw wewnętrznych, oskarżonego o spisek na rzecz Jugosławii. Albania przystąpiła w lutym do Rady Wzajemnej Pomocy Gospodarczej, a ZSRR zastąpił Jugosławię jako jej protektor i dostawca pomocy. Jesienią Brytyjczycy i Amerykanie rozpoczęli tajną operację Valuable, przerzucając do kraju albańskich emigrantów, z których większość schwytano lub zabito."
+  },
+  {
+   "rok": 1990,
+   "rokDo": 1990,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 1990",
+   "id": "su-731-1990",
+   "kat": "imp-su",
+   "nazwa": "Koreańska Republika Ludowo-Demokratyczna",
+   "zaleznyOd": "ZSRR",
+   "status": "KRLD wspierana przez ChRL i ZSRR. Linia demarkacyjna ustalona w rozejmie z 27 lipca 1953 r.",
+   "kolor": "#e53935",
+   "geo": {
+    "gw": [
+     731
+    ]
+   },
+   "wzor": "kropki",
+   "krycie": 0.85,
+   "panstwa": [
+    "Korea",
+    "ZSRR",
+    "Chiny"
+   ],
+   "opis": "Dowództwo Koreańskiej Armii Ludowej i Chińskich Ochotników Ludowych zawarło rozejm z Dowództwem ONZ. Obrys przedstawia terytorium po północnej stronie linii demarkacyjnej, poza szczegółowym podziałem wysp."
+  },
+  {
+   "rok": 1990,
+   "rokDo": 1990,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 1990",
+   "id": "gaza-1990",
+   "kat": "bliski-wschod-1990",
+   "nazwa": "Strefa Gazy pod okupacją izraelską",
+   "zaleznyOd": "Izrael (okupacja)",
+   "status": "Strefa Gazy pozostawała pod izraelską okupacją. W grudniu 1987 r. wybuchła pierwsza intifada.",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     6511
+    ],
+    "rok": 1966
+   },
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "rodzaj": "okupacja",
+   "wladcaGw": 666,
+   "panstwoGw": 665,
+   "panstwa": [
+    "Palestyna",
+    "Izrael",
+    "Egipt"
+   ],
+   "opis": "Strefa znajdowała się wcześniej pod administracją egipską. Użyto ostatniego odrębnego obrysu GW z 1966 r."
+  },
+  {
+   "rok": 1990,
+   "rokDo": 1990,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 1990",
+   "id": "zachodni-brzeg-1990",
+   "kat": "bliski-wschod-1990",
+   "nazwa": "Zachodni Brzeg pod okupacją izraelską",
+   "zaleznyOd": "Izrael (okupacja)",
+   "status": "Zachodni Brzeg nadal pozostawał pod okupacją. W listopadzie Palestyńska Rada Narodowa ogłosiła powstanie Państwa Palestyna.",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     6631
+    ],
+    "rok": 1966
+   },
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "rodzaj": "okupacja",
+   "wladcaGw": 666,
+   "panstwoGw": 665,
+   "panstwa": [
+    "Palestyna",
+    "Izrael",
+    "Jordania"
+   ],
+   "opis": "Wschodnią Jerozolimę i część najbliższych okolic, gdzie Izrael rozszerzył stosowanie własnego prawa, wskazano osobną nakładką."
+  },
+  {
+   "rok": 1990,
+   "rokDo": 1990,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 1990",
+   "id": "bazy-brytyjskie-cypr-1990",
+   "kat": "imp-gb",
+   "nazwa": "Akrotiri i Dhekelia – brytyjskie obszary bazowe (schematycznie)",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Brytyjskie terytoria suwerennych baz od ustanowienia Republiki Cypryjskiej w sierpniu 1960 r.",
+   "kolor": "#ff6f91",
+   "wzor": "pasy",
+   "krycie": 0.75,
+   "geo": {
+    "gw": [
+     352
+    ],
+    "przytnij": [
+     "akrotiri1960",
+     "dhekelia1960"
+    ]
+   },
+   "panstwa": [
+    "Cypr",
+    "Wielka Brytania"
+   ],
+   "opis": "Traktat o ustanowieniu Republiki Cypryjskiej pozostawił pod zwierzchnictwem Wielkiej Brytanii dwa wydzielone obszary. Ich obrysy zostały uogólnione."
+  },
+  {
+   "rok": 1990,
+   "rokDo": 1990,
+   "typ": "obszar",
+   "data": "1990",
+   "id": "golan-okupowany-1990",
+   "kat": "bliski-wschod-1990",
+   "nazwa": "Wzgórza Golan pod okupacją izraelską",
+   "zaleznyOd": "Izrael (okupacja)",
+   "status": "Izrael rozszerzył stosowanie swojego prawa na okupowaną część Golanu w grudniu 1981 r. Rada Bezpieczeństwa ONZ uznała tę decyzję za nieważną.",
+   "rodzaj": "okupacja",
+   "wladcaGw": 666,
+   "panstwoGw": 652,
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     652
+    ],
+    "rok": 1966,
+    "odejmij": [
+     {
+      "gw": [
+       652
+      ],
+      "rok": 1967
+     },
+     "kunajtiraStrefa1974"
+    ]
+   },
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Syria",
+    "Izrael"
+   ],
+   "opis": "Schemat odejmuje ograniczoną strefę syryjskiej administracji i rozdzielenia wojsk wokół Al-Kunajtiry."
+  },
+  {
+   "rok": 1990,
+   "rokDo": 1990,
+   "typ": "obszar",
+   "data": "1990",
+   "id": "cypr-polnoc-kontrola-1990",
+   "kat": "bliski-wschod-1990",
+   "nazwa": "Cypr Północny – jednostronnie proklamowana republika",
+   "zaleznyOd": "Władze tureckocypryjskie, wsparcie Turcji",
+   "status": "15 listopada 1983 r. proklamowano Turecką Republikę Cypru Północnego. Rada Bezpieczeństwa ONZ uznała deklarację za nieważną.",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     352
+    ],
+    "przytnij": [
+     "cyprPolnoc1974"
+    ],
+    "odejmij": [
+     "dhekelia1960"
+    ]
+   },
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Cypr",
+    "Turcja",
+    "Grecja"
+   ],
+   "opis": "Nakładka przedstawia faktyczną strefę kontroli według przybliżonej linii z 1974 r.",
+   "rodzaj": "okupacja",
+   "wladcaGw": 640,
+   "panstwoGw": 352
+  },
+  {
+   "rok": 1990,
+   "rokDo": 1990,
+   "typ": "obszar",
+   "data": "1990",
+   "id": "sahara-maroko-1990",
+   "kat": "afryka-1990",
+   "nazwa": "Sahara Zachodnia – obszar na zachód od wału (schematycznie)",
+   "zaleznyOd": "Maroko (zarząd i roszczenie)",
+   "status": "Po ukończeniu głównych odcinków wału Maroko sprawowało faktyczną administrację na zachód od niego.",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     609
+    ],
+    "rok": 1975
+   },
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Saara",
+    "Sahara Hiszpańska",
+    "Maroko",
+    "Mauretania"
+   ],
+   "opis": "Schemat linii wału wyznacza ogólny zasięg kontroli. Status całego terytorium pozostaje sporny.",
+   "rodzaj": "okupacja",
+   "wladcaGw": 600,
+   "panstwoGw": 609
+  },
+  {
+   "rok": 1990,
+   "rokDo": 1990,
+   "typ": "obszar",
+   "data": "1990",
+   "id": "liban-oddzialy-haddada-1990",
+   "kat": "bliski-wschod-1990",
+   "nazwa": "Południowy Liban – ośrodek Armii Południowego Libanu",
+   "zaleznyOd": "Izrael i Armia Południowego Libanu",
+   "status": "Po śmierci Saada Haddada milicję objął Antoine Lahad. Utrzymała pozycje w rejonie Mardż Ujun.",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     660
+    ],
+    "przytnij": [
+     "marjayoun1978"
+    ]
+   },
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Liban",
+    "Izrael"
+   ],
+   "opis": "Maska wskazuje jeden z głównych ośrodków w rejonie Mardż Ujun. Nie obejmuje wszystkich pozycji ani strefy UNIFIL.",
+   "rodzaj": "okupacja",
+   "wladcaGw": 666,
+   "panstwoGw": 660
+  },
+  {
+   "rok": 1990,
+   "rokDo": 1990,
+   "typ": "obszar",
+   "data": "1990",
+   "id": "afganistan-interwencja-1990",
+   "kat": "imp-su",
+   "nazwa": "Afganistan – rząd Nadżibullaha po wycofaniu wojsk ZSRR",
+   "zaleznyOd": "ZSRR",
+   "status": "Wycofywanie regularnych wojsk radzieckich zakończyło się 15 lutego 1989 r. Rząd w Kabulu utrzymał się, korzystał z dalszego wsparcia ZSRR i walczył z mudżahedinami.",
+   "kolor": "#e53935",
+   "geo": {
+    "gw": [
+     700
+    ]
+   },
+   "wzor": "kropki",
+   "krycie": 0.85,
+   "panstwa": [
+    "Afganistan",
+    "ZSRR"
+   ],
+   "opis": "Nakładka przedstawia geograficzny zasięg państwa, którego rząd wspierał ZSRR. Terytorialna kontrola rządu i sił zbrojnych zmieniała się."
+  },
+  {
+   "rok": 1990,
+   "rokDo": 1990,
+   "typ": "obszar",
+   "data": "1990",
+   "id": "liban-kontrola-izraelska-1990",
+   "kat": "bliski-wschod-1990",
+   "nazwa": "Południowy Liban – strefa bezpieczeństwa Izraela i SLA (schematycznie)",
+   "zaleznyOd": "Izrael (kontrola wojskowa)",
+   "status": "Strefa kontroli Izraela i Armii Południowego Libanu utrzymała się po zakończeniu głównej fazy wojny domowej w 1990 r. Obrys przedstawia przybliżony zasięg.",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     660
+    ],
+    "przytnij": [
+     "libanStrefa1985"
+    ],
+    "odejmij": [
+     "marjayoun1978"
+    ]
+   },
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Liban",
+    "Izrael",
+    "Palestyna"
+   ],
+   "opis": "Schemat głównego pasa przygranicznego. Część pozycji wokół Mardż Ujun pokazano oddzielnie.",
+   "rodzaj": "okupacja",
+   "wladcaGw": 666,
+   "panstwoGw": 660
+  },
+  {
+   "rok": 1990,
+   "rokDo": 1990,
+   "typ": "obszar",
+   "data": "1990",
+   "id": "aouzou-libia-1990",
+   "kat": "afryka-1990",
+   "nazwa": "Pas Aouzou – libijska kontrola (schematycznie)",
+   "zaleznyOd": "Libia (faktyczna kontrola)",
+   "status": "Libia nadal sprawowała faktyczną kontrolę. W 1990 r. sprawa trafiła do Międzynarodowego Trybunału Sprawiedliwości.",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     483
+    ],
+    "przytnij": [
+     "pasAouzou1984"
+    ]
+   },
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Czad",
+    "Libia"
+   ],
+   "opis": "Kształt przybliża pas między liniami analizowanymi w sprawie granicznej. Nie wyznacza wszystkich pozycji libijskich w Czadzie.",
+   "rodzaj": "okupacja",
+   "wladcaGw": 620,
+   "panstwoGw": 483
+  },
+  {
+   "rok": 1990,
+   "rokDo": 1990,
+   "typ": "obszar",
+   "data": "1990",
+   "id": "kuwejt-okupacja-iracka-1990",
+   "kat": "bliski-wschod-1990",
+   "nazwa": "Kuwejt – okupacja iracka",
+   "zaleznyOd": "Irak (faktyczna kontrola wojskowa)",
+   "status": "Irak zaatakował Kuwejt 2 sierpnia 1990 r. Rada Bezpieczeństwa ONZ uznała ogłoszoną przez Irak aneksję za nieważną. Okupacja trwała na koniec roku.",
+   "kolor": "#1e88e5",
+   "geo": {
+    "gw": [
+     690
+    ]
+   },
+   "wzor": "jednolity",
+   "krycie": 0.5,
+   "panstwa": [
+    "Kuwejt",
+    "Irak"
+   ],
+   "opis": "Nakładka oznacza okupację państwa, którego granice i suwerenność nadal uznawała ONZ. Wyzwolenie Kuwejtu nastąpiło na początku 1991 r.",
+   "rodzaj": "okupacja",
+   "wladcaGw": 645,
+   "panstwoGw": 690,
+   "kontur": "#90caf9"
+  },
+  {
+   "rok": 1990,
+   "rokDo": 1990,
+   "id": "zjednoczenie-niemiec-1990",
+   "kat": "dyplomacja-1990",
+   "typ": "znacznik",
+   "nazwa": "Zjednoczenie Niemiec",
+   "data": "03.10.1990",
+   "lat": 52.52,
+   "lng": 13.4,
+   "kolor": "#ffd740",
+   "opis": "NRD przystąpiła do RFN. Zawieszono wykonywanie uprawnień czterech mocarstw.",
+   "panstwa": [
+    "Niemcy"
+   ]
+  },
+  {
+   "rok": 1990,
+   "rokDo": 1990,
+   "id": "traktat-potwierdzajacy-granice-polsko-niemiecka-1990",
+   "kat": "dyplomacja-1990",
+   "typ": "znacznik",
+   "nazwa": "Traktat potwierdzający granicę polsko-niemiecką",
+   "data": "14.11.1990",
+   "lat": 52.23,
+   "lng": 21.01,
+   "kolor": "#ffd740",
+   "opis": "Polska i zjednoczone Niemcy podpisały traktat potwierdzający istniejącą granicę.",
+   "panstwa": [
+    "Polska",
+    "Niemcy"
+   ]
+  },
+  {
+   "rok": 1990,
+   "rokDo": 1990,
+   "id": "powstanie-republiki-jemenu-1990",
+   "kat": "dyplomacja-1990",
+   "typ": "znacznik",
+   "nazwa": "Powstanie Republiki Jemenu",
+   "data": "22.05.1990",
+   "lat": 12.789,
+   "lng": 45.034,
+   "kolor": "#ffd740",
+   "opis": "Jemen Północny i Południowy połączyły się. Uroczystość odbyła się w Adenie, a stolicą nowego państwa została Sana.",
+   "panstwa": [
+    "Jemen",
+    "Jemen Północny",
+    "Jemen Południowy"
+   ]
+  },
+  {
+   "rok": 1990,
+   "rokDo": 1990,
+   "id": "niepodleglosc-namibii-1990",
+   "kat": "dyplomacja-1990",
+   "typ": "znacznik",
+   "nazwa": "Niepodległość Namibii",
+   "data": "21.03.1990",
+   "lat": -22.56,
+   "lng": 17.08,
+   "kolor": "#ffd740",
+   "opis": "Zakończył się okres przejściowy pod nadzorem ONZ. Walvis Bay i pobliskie wyspy pozostawały pod kontrolą RPA do 1994 r.",
+   "panstwa": [
+    "Namibia",
+    "Republika Południowej Afryki"
+   ]
+  },
+  {
+   "rok": 1990,
+   "rokDo": 1990,
+   "id": "walvis-bay-pozostaje-pod-kontrola-rpa-1990",
+   "kat": "dyplomacja-1990",
+   "typ": "znacznik",
+   "nazwa": "Walvis Bay pozostaje pod kontrolą RPA",
+   "data": "21.03.1990",
+   "lat": -22.957,
+   "lng": 14.505,
+   "kolor": "#ffd740",
+   "opis": "Po uzyskaniu niepodległości przez Namibię port nadal pozostawał pod kontrolą RPA. Porozumienie o jego przekazaniu weszło w życie w 1994 r.",
+   "panstwa": [
+    "Namibia",
+    "Republika Południowej Afryki"
+   ]
+  },
+  {
+   "rok": 1990,
+   "rokDo": 1990,
+   "id": "irak-zajmuje-kuwejt-1990",
+   "kat": "konflikty-1990",
+   "typ": "znacznik",
+   "nazwa": "Irak zajmuje Kuwejt",
+   "data": "02.08.1990",
+   "lat": 29.38,
+   "lng": 47.99,
+   "kolor": "#ff5252",
+   "opis": "Inwazja zapoczątkowała okupację Kuwejtu. Rada Bezpieczeństwa ONZ potępiła inwazję tego samego dnia.",
+   "panstwa": [
+    "Irak",
+    "Kuwejt"
+   ]
+  },
+  {
+   "rok": 1990,
+   "rokDo": 1990,
+   "id": "litwa-przywraca-niepodleglosc-aktem-rady-najwyzszej-1990",
+   "kat": "dyplomacja-1990",
+   "typ": "znacznik",
+   "nazwa": "Litwa przywraca niepodległość aktem Rady Najwyższej",
+   "data": "11.03.1990",
+   "lat": 54.69,
+   "lng": 25.28,
+   "kolor": "#ffd740",
+   "opis": "Rada Najwyższa przyjęła akt przywrócenia niepodległości państwa litewskiego.",
+   "panstwa": [
+    "Litwa",
+    "ZSRR"
+   ]
+  },
+  {
+   "rok": 1990,
+   "rokDo": 1990,
+   "id": "estonia-oglasza-okres-przejsciowy-do-niepodleglosci-1990",
+   "kat": "dyplomacja-1990",
+   "typ": "znacznik",
+   "nazwa": "Estonia ogłasza okres przejściowy do niepodległości",
+   "data": "30.03.1990",
+   "lat": 59.44,
+   "lng": 24.75,
+   "kolor": "#ffd740",
+   "opis": "Rada Najwyższa określiła okres przejściowy do przywrócenia niepodległości.",
+   "panstwa": [
+    "Estonia",
+    "ZSRR"
+   ]
+  },
+  {
+   "rok": 1990,
+   "rokDo": 1990,
+   "id": "lotewska-deklaracja-przywrocenia-niepodleglosci-1990",
+   "kat": "dyplomacja-1990",
+   "typ": "znacznik",
+   "nazwa": "Łotewska deklaracja przywrócenia niepodległości",
+   "data": "04.05.1990",
+   "lat": 56.95,
+   "lng": 24.11,
+   "kolor": "#ffd740",
+   "opis": "Rada Najwyższa ogłosiła przywrócenie niepodległości i rozpoczęcie okresu przejściowego.",
+   "panstwa": [
+    "Łotwa",
+    "ZSRR"
+   ]
+  },
+  {
+   "rok": 1990,
+   "rokDo": 1990,
+   "id": "koniec-dwuwladzy-w-libanie-1990",
+   "kat": "konflikty-1990",
+   "typ": "znacznik",
+   "nazwa": "Koniec dwuwładzy w Libanie",
+   "data": "13.10.1990",
+   "lat": 33.833,
+   "lng": 35.543,
+   "kolor": "#ff5252",
+   "opis": "Upadł konkurencyjny rząd Michela Aouna. Na południu kraju pozostawała strefa kontroli Izraela i Armii Południowego Libanu.",
+   "panstwa": [
+    "Liban",
+    "Syria"
+   ]
+  },
+  {
+   "rok": 1990,
+   "rokDo": 1990,
+   "id": "onz-potwierdza-koniec-powiernictwa-nad-czescia-wysp-pacyfiku-1990",
+   "kat": "dyplomacja-1990",
+   "typ": "znacznik",
+   "nazwa": "ONZ potwierdza koniec powiernictwa nad częścią wysp Pacyfiku",
+   "data": "22.12.1990",
+   "lat": 40.749,
+   "lng": -73.968,
+   "kolor": "#ffd740",
+   "opis": "Rezolucja 683 objęła Wyspy Marshalla, Sfederowane Stany Mikronezji i Mariany Północne. Powiernictwo Palau trwało nadal.",
+   "panstwa": [
+    "Wyspy Marshalla",
+    "Stany Zjednoczone"
+   ]
+  },
+  {
+   "rok": 1990,
+   "rokDo": 1990,
+   "typ": "obszar",
+   "id": "dk-3901-1990",
+   "kat": "imp-dk",
+   "nazwa": "Grenlandia",
+   "zaleznyOd": "Dania",
+   "status": "autonomiczne terytorium Danii (od 1979 r.)",
+   "kolor": "#c2185b",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     3901
+    ]
+   },
+   "panstwa": [
+    "Dania",
+    "Grenlandia"
+   ],
+   "data": "stan na 31 grudnia 1990",
+   "opis": "Od 1979 r. Grenlandia ma własny parlament i rząd, a Dania odpowiada za politykę zagraniczną i obronę. W 1985 r. wyspa wystąpiła ze Wspólnot Europejskich."
+  },
+  {
+   "rok": 1990,
+   "rokDo": 1990,
+   "typ": "obszar",
+   "id": "gb-2001-1990",
+   "kat": "imp-gb",
+   "nazwa": "Falklandy",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "brytyjskie terytorium zależne, sporne z Argentyną",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     2001
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Argentyna"
+   ],
+   "data": "stan na 31 grudnia 1990",
+   "opis": "Wielka Brytania zarządza wyspami od 1833 r., a Argentyna uznaje je za swoje terytorium pod nazwą Malwiny."
   }
  ]
 }

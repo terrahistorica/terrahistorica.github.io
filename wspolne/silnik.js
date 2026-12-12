@@ -373,6 +373,7 @@
     wstrzyknijInterfejs(cfg);
 
     const $ = id => document.getElementById(id);
+    const waskiEkran = () => matchMedia('(max-width: 760px), (max-height: 500px)').matches;   // telefon (też poziomo) – jak @media w styl.css
     const KLUCZ = cfg.klucz;
     const KOPIE = [-360, 0, 360];          // świat powtórzony w lewo i w prawo
     const ORGANIZACJE = { ...ORGANIZACJE_DOMYSLNE, ...cfg.wlasneOrganizacje };
@@ -2591,7 +2592,12 @@
         });
         pasekZnacznikow.style.height = `${konceRzedow.length * WYS_RZEDU + 2}px`;
       }
-      new ResizeObserver(ulozZnaczniki).observe(suwak);
+      // Na telefonie przyciski i panele stoją pod osią czasu, a jej wysokość zależy od rzędów etykiet i kwartałów:
+      // dolna krawędź osi trafia do zmiennej CSS --os-dol (styl.css, blok „TELEFON”). Liczona po ułożeniu
+      // etykiet, a nie osobnym obserwatorem osi (Safari zgłaszał wtedy „ResizeObserver loop”).
+      const osCzasu = $('os-czasu');
+      const ustawOsDol = () => document.documentElement.style.setProperty('--os-dol', `${Math.round(osCzasu.getBoundingClientRect().bottom)}px`);
+      new ResizeObserver(() => { ulozZnaczniki(); ustawOsDol(); }).observe(suwak);
 
       const ustawRok = r => {
         r = Math.max(pierwszy, Math.min(ostatni, r));
@@ -2612,6 +2618,7 @@
       $('os-kwartaly').append(...przyciskiKwartalow);
       odswiezKwartaly = () => {
         $('os-kwartaly').hidden = !kwartalnyRok();
+        ustawOsDol();
         przyciskiKwartalow.forEach((b, i) => {
           b.classList.toggle('aktywny', i === biezacyKwartal);
           b.setAttribute('aria-pressed', String(i === biezacyKwartal));
@@ -2678,16 +2685,16 @@
       const rozwiniete = new Set();      // klucze rozwiniętych kategorii i podkategorii
       const KOLEJNOSC_TYPOW = ['znacznik', 'obszar', 'ruch', 'deportacja', 'szlak'];
 
-      // Całe pole nagłówka zwija i rozwija panel (stan jest zapamiętywany)
-      const KLUCZ_ZWINIECIA = `${KLUCZ}-panel-zwiniety`;
+      // Całe pole nagłówka zwija i rozwija panel. Po otwarciu mapy panel jest zwinięty (na telefonie zasłaniałby mapę),
+      // a na wąskim ekranie rozwinięcie go zwija panel „Zestawy”, żeby nie nachodziły na siebie.
       const ustawZwiniecie = zwiniety => {
         $('po-reszta').hidden = zwiniety;
         panel.classList.toggle('zwiniety', zwiniety);
         $('po-naglowek').setAttribute('aria-expanded', String(!zwiniety));
-        pamiec.zapisz(KLUCZ_ZWINIECIA, zwiniety);
+        if (!zwiniety && waskiEkran() && $('ze-reszta')?.hidden === false) $('ze-naglowek').click();
       };
       $('po-naglowek').addEventListener('click', () => ustawZwiniecie(!$('po-reszta').hidden));
-      ustawZwiniecie(pamiec.czytaj(KLUCZ_ZWINIECIA, false) === true);
+      ustawZwiniecie(true);
 
       // Obiekty bieżącego roku (obszar bez geometrii w tym roku nie trafia do listy)
       const wlasneWRoku = () => [...stan.punkty, ...stan.ksztalty].filter(wRoku);
@@ -3021,6 +3028,8 @@
       odswiezUkrycieObiektow();
       if (!otwieramy) ustawNarzedzie(null);
       if (obiektWOknie) otworzOkno(obiektWOknie);   // pokaż / ukryj formularz edycji w oknie obiektu
+      // na telefonie edytor zajmuje całą szerokość – rozwinięty panel obiektów by go zasłonił
+      if (otwieramy && waskiEkran() && $('po-reszta')?.hidden === false) $('po-naglowek').click();
     });
 
     function biezacyStyl() {
@@ -3800,19 +3809,34 @@
     // ---------- Domyślne wypełnienia państw (z pliku) ----------
     // Wczytywane raz na przeglądarkę i tylko wtedy, gdy mapa nie ma jeszcze żadnych wypełnień państw.
     // Potem są zwykłymi danymi mapy: można je zmieniać i wyczyścić, a same już nie wracają.
+    // Wyjątek: kody dopisane do pliku później (nieznane przy poprzednim zasiewie) dostają domyślny styl,
+    // jeśli mapa ma już wypełnienia, a dla tych kodów nie ma własnego.
     const KLUCZ_KOLORY_ZASIANE = `${KLUCZ}-kolory-zasiane`;
     async function zasiejKoloryPanstw() {
-      if (!cfg.koloryPanstw || pamiec.czytaj(KLUCZ_KOLORY_ZASIANE, false)) return;
+      if (!cfg.koloryPanstw) return;
+      const zasiane = pamiec.czytaj(KLUCZ_KOLORY_ZASIANE, false);
       let plik;
       try {
         plik = await pobierzJson(cfg.koloryPanstw);
       } catch (e) {
-        console.warn(`Nie wczytano kolorów państw ${cfg.koloryPanstw}:`, e.message);
+        if (!zasiane) console.warn(`Nie wczytano kolorów państw ${cfg.koloryPanstw}:`, e.message);
         return;
       }
-      pamiec.zapisz(KLUCZ_KOLORY_ZASIANE, true);
-      if (Object.keys(stan.kraje).length || !plik?.kraje || typeof plik.kraje !== 'object') return;
-      for (const [k, st] of Object.entries(plik.kraje)) if (st && typeof st === 'object') stan.kraje[k] = { ...st };
+      if (!plik?.kraje || typeof plik.kraje !== 'object') return;
+      const kody = Object.keys(plik.kraje);
+      // Starszy zapis „true” nie pamięta listy kodów: nowe są wtedy tylko te z pola „dopisane” pliku
+      const znane = Array.isArray(zasiane) ? new Set(zasiane)
+        : zasiane ? new Set(kody.filter(k => !(plik.dopisane ?? []).includes(k))) : null;
+      pamiec.zapisz(KLUCZ_KOLORY_ZASIANE, kody);
+      const mapaMaKolory = Object.keys(stan.kraje).length > 0;
+      if (znane ? !mapaMaKolory : mapaMaKolory) return;
+      let zmiana = false;
+      for (const [k, st] of Object.entries(plik.kraje)) {
+        if (!st || typeof st !== 'object' || (znane && (znane.has(k) || stan.kraje[k]))) continue;
+        stan.kraje[k] = { ...st };
+        zmiana = true;
+      }
+      if (!zmiana) return;
       Object.keys(warstwyKrajow).forEach(odswiezKraj);
       zapisz();
     }
@@ -3900,15 +3924,15 @@
       let szkic = null;                      // wpisywane w formularzu nazwa i opis (przetrwają odświeżenie panelu)
       const lataDoczytane = new Map();       // rok -> 'wczytywanie' | 'gotowe' (pliki z obiektami spoza bieżącego roku)
 
-      const KLUCZ_ZWINIECIA_Z = `${KLUCZ}-zestawy-zwiniete`;
+      // Po otwarciu mapy zwinięty; na wąskim ekranie rozwinięcie zwija panel „Obiekty na mapie”
       const ustawZwiniecieZ = zwiniety => {
         $('ze-reszta').hidden = zwiniety;
         panelZ.classList.toggle('zwiniety', zwiniety);
         $('ze-naglowek').setAttribute('aria-expanded', String(!zwiniety));
-        pamiec.zapisz(KLUCZ_ZWINIECIA_Z, zwiniety);
+        if (!zwiniety && waskiEkran() && $('po-reszta')?.hidden === false) $('po-naglowek').click();
       };
       $('ze-naglowek').addEventListener('click', () => ustawZwiniecieZ(!$('ze-reszta').hidden));
-      ustawZwiniecieZ(pamiec.czytaj(KLUCZ_ZWINIECIA_Z, false) === true);
+      ustawZwiniecieZ(true);
 
       const przyciskZ = (tekst, klik, klasa = '') => el('button', { className: `btn ${klasa}`, type: 'button', textContent: tekst, onclick: klik });
       const lataWpisu = (s, p) => {

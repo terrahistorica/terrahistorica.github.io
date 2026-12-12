@@ -1,5 +1,11 @@
 {
- "opis": "Domyślne wypełnienia państw mapy historycznej (klucz = kod państwa gw z plików lata/*.geojson). Wczytywane raz, przy pierwszym otwarciu mapy w przeglądarce, która nie ma jeszcze własnych wypełnień państw; potem można je zmieniać w edytorze. Format jak „kraje” w zapisie danych mapy.",
+ "opis": "Domyślne wypełnienia państw mapy historycznej (klucz = kod państwa gw z plików lata/*.geojson). Wczytywane raz, przy pierwszym otwarciu mapy w przeglądarce, która nie ma jeszcze własnych wypełnień państw; potem można je zmieniać w edytorze. Format jak „kraje” w zapisie danych mapy. Kody z listy „dopisane” (dodane do pliku później) dostaje też mapa, która zasiała kolory wcześniej – o ile nie ma dla nich własnego stylu.",
+ "dopisane": [
+  "3901",
+  "2001",
+  "935",
+  "6701"
+ ],
  "kraje": {
   "2": {
    "kolor": "#c0392b",
@@ -2241,6 +2247,16 @@
    "grubosc": 4,
    "przerywana": false
   },
+  "935": {
+   "kolor": "#a1887f",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
   "940": {
    "kolor": "#c0392b",
    "kolor2": null,
@@ -2281,6 +2297,16 @@
    "grubosc": 4,
    "przerywana": false
   },
+  "2001": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
   "3461": {
    "kolor": "#c0392b",
    "kolor2": null,
@@ -2292,6 +2318,16 @@
    "przerywana": false
   },
   "3462": {
+   "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "3901": {
    "kolor": "#c0392b",
    "kolor2": null,
    "nasycenie": 100,
@@ -2383,6 +2419,16 @@
   },
   "6631": {
    "kolor": "#c0392b",
+   "kolor2": null,
+   "nasycenie": 100,
+   "krycie": 0.75,
+   "wzor": "flaga",
+   "flaga": "auto",
+   "grubosc": 4,
+   "przerywana": false
+  },
+  "6701": {
+   "kolor": "#7cb342",
    "kolor2": null,
    "nasycenie": 100,
    "krycie": 0.75,

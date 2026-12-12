@@ -3274,6 +3274,9 @@
    "geo": {
     "gw": [
      385
+    ],
+    "odejmij": [
+     "svalbard"
     ]
    },
    "opis": "Władzę sprawował komisarz Rzeszy Josef Terboven, opierając się na partii Nasjonal Samling Vidkuna Quislinga. Pozostałe partie rozwiązano we wrześniu 1940 r., a ministrowie z Nasjonal Samling kierowali resortami pod nadzorem Niemców. 4 marca 1941 r. brytyjscy komandosi zniszczyli fabryki tranu na Lofotach (operacja „Claymore”) i zdobyli części maszyny szyfrującej Enigma. 27 grudnia przeprowadzili rajd na Vågsøy, który przekonał Hitlera o groźbie inwazji i skłonił go do wzmocnienia garnizonu w Norwegii. Po „strajku mlecznym” Terboven ogłosił we wrześniu 1941 r. stan wyjątkowy w Oslo, a związkowców Viggo Hansteena i Rolfa Wickstrøma rozstrzelano. Król Haakon VII i rząd przebywali na emigracji w Londynie. Norweska flota handlowa, jedna z największych na świecie, służyła aliantom.",
@@ -9429,11 +9432,7 @@
    "kolor": "#ff6f91",
    "geo": {
     "gw": [
-     645,
-     670
-    ],
-    "przytnij": [
-     "kuwejt"
+     690
     ]
    },
    "opis": "Kuwejt – szejkanat pod protektoratem brytyjskim (od 1899 r.). Ośrodek administracyjny: Kuwejt. W 1938 r. odkryto pole naftowe Burgan – jedno z największych na świecie.",
@@ -11609,6 +11608,130 @@
    "panstwa": [
     "Francja"
    ]
+  },
+  {
+   "rok": 1941,
+   "rokDo": 1941,
+   "typ": "obszar",
+   "id": "gb-692-1941",
+   "kat": "imp-gb",
+   "nazwa": "Bahrajn",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "szejkanat pod ochroną brytyjską (układy z 1880 i 1892 r.)",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     692
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Bahrajn"
+   ],
+   "data": "stan na 31 grudnia 1941",
+   "opis": "Na mocy układów z 1880 i 1892 r. Wielka Brytania prowadziła politykę zagraniczną Bahrajnu. Władzę wewnętrzną sprawowała dynastia Al Chalifa. Od 1932 r. wydobywano tu ropę naftową."
+  },
+  {
+   "rok": 1941,
+   "rokDo": 1941,
+   "typ": "obszar",
+   "id": "dk-3901-1941",
+   "kat": "imp-dk",
+   "nazwa": "Grenlandia",
+   "zaleznyOd": "Dania",
+   "status": "kolonia duńska; po zajęciu Danii przez Niemcy pod zarządem miejscowych gubernatorów",
+   "kolor": "#c2185b",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     3901
+    ]
+   },
+   "panstwa": [
+    "Dania",
+    "Grenlandia"
+   ],
+   "data": "stan na 31 grudnia 1941",
+   "opis": "Po zajęciu Danii przez Niemcy w kwietniu 1940 r. wyspą zarządzali miejscowi gubernatorzy. Układ z 1941 r. pozwolił Stanom Zjednoczonym budować tu bazy wojskowe."
+  },
+  {
+   "rok": 1941,
+   "rokDo": 1941,
+   "typ": "obszar",
+   "id": "gb-2001-1941",
+   "kat": "imp-gb",
+   "nazwa": "Falklandy",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska (od 1833 r.), sporna z Argentyną",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     2001
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Argentyna"
+   ],
+   "data": "stan na 31 grudnia 1941",
+   "opis": "Wielka Brytania zarządza wyspami od 1833 r., a Argentyna uznaje je za swoje terytorium pod nazwą Malwiny."
+  },
+  {
+   "rok": 1941,
+   "rokDo": 1941,
+   "typ": "obszar",
+   "id": "gb-935-1941",
+   "kat": "imp-gb",
+   "nazwa": "Nowe Hebrydy",
+   "zaleznyOd": "Wielka Brytania i Francja",
+   "status": "kondominium brytyjsko-francuskie (od 1906 r.)",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     935
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Francja",
+    "Vanuatu"
+   ],
+   "data": "stan na 31 grudnia 1941",
+   "opis": "Wyspami wspólnie zarządzały Wielka Brytania i Francja, utrzymując osobne administracje, sądy i szkoły."
+  },
+  {
+   "rok": 1941,
+   "rokDo": 1941,
+   "typ": "obszar",
+   "id": "gb-sikkim-1941",
+   "kat": "imp-gb",
+   "nazwa": "Sikkim",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "królestwo pod protektoratem brytyjskim (od 1890 r.)",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     750
+    ],
+    "przytnij": [
+     "sikkim"
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Indie"
+   ],
+   "data": "stan na 31 grudnia 1941",
+   "opis": "Konwencja brytyjsko-chińska z 1890 r. uznała Sikkim za protektorat Wielkiej Brytanii. Władzę sprawował czogjal (król) pod nadzorem brytyjskiego rezydenta politycznego."
   }
  ]
 }

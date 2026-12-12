@@ -1266,35 +1266,6 @@
   {
    "rok": 1960,
    "rokDo": 1960,
-   "id": "hatay-1960",
-   "kat": "okupacja-europa-1960",
-   "typ": "obszar",
-   "nazwa": "Hatay",
-   "data": "stan na 31 grudnia 1960",
-   "zaleznyOd": "Turcja",
-   "status": "aneksja do Turcji (od lipca 1939 r.)",
-   "kolor": "#9e9e9e",
-   "geo": {
-    "gw": [
-     652
-    ],
-    "przytnij": [
-     "hatay"
-    ]
-   },
-   "opis": "Sandżak Aleksandretty, przyłączony do Turcji w 1939 r. jako prowincja Hatay, pozostawał częścią Turcji. Syria, która w 1946 r. uzyskała pełną niepodległość po wycofaniu wojsk francuskich, nie uznawała tej aneksji.",
-   "wzor": "jednolity",
-   "krycie": 0.5,
-   "panstwa": [
-    "Turcja",
-    "Francja"
-   ],
-   "rodzaj": "czesc",
-   "wladcaGw": 640
-  },
-  {
-   "rok": 1960,
-   "rokDo": 1960,
    "id": "gb-781-1960",
    "kat": "imp-gb",
    "typ": "obszar",
@@ -1420,11 +1391,7 @@
    "kolor": "#ff6f91",
    "geo": {
     "gw": [
-     645,
-     670
-    ],
-    "przytnij": [
-     "kuwejt"
+     690
     ]
    },
    "opis": "Kuwejt – szejkanat pod protektoratem brytyjskim (od 1899 r.). Ośrodek administracyjny: Kuwejt. W 1938 r. odkryto pole naftowe Burgan – jedno z największych na świecie.",
@@ -1825,36 +1792,6 @@
    "panstwa": [
     "Wielka Brytania"
    ]
-  },
-  {
-   "rok": 1960,
-   "rokDo": 1960,
-   "id": "jp-7351-1960",
-   "kat": "okupacja-azji-1960",
-   "typ": "obszar",
-   "nazwa": "Południowy Sachalin – włączony do ZSRR",
-   "data": "stan na 31 grudnia 1960",
-   "zaleznyOd": "ZSRR",
-   "status": "Południowy Sachalin pod zarządem ZSRR także po deklaracji radziecko-japońskiej z 1956 r.",
-   "kolor": "#9e9e9e",
-   "geo": {
-    "gw": [
-     7351
-    ],
-    "rok": 1945
-   },
-   "opis": "W grudniu weszła w życie wspólna deklaracja kończąca stan wojny i przywracająca stosunki dyplomatyczne. Porozumienie nie zmieniło administracji południowego Sachalinu.",
-   "wzor": "jednolity",
-   "krycie": 0.5,
-   "panstwa": [
-    "ZSRR",
-    "Japonia",
-    "Korea"
-   ],
-   "rodzaj": "czesc",
-   "wladcaGw": 365,
-   "panstwoGw": 740,
-   "kontur": null
   },
   {
    "rok": 1960,
@@ -2379,35 +2316,6 @@
   {
    "rok": 1960,
    "rokDo": 1960,
-   "id": "petsamo-1960",
-   "kat": "kontynuacyjna",
-   "typ": "obszar",
-   "nazwa": "Petsamo – przyłączone do ZSRR",
-   "data": "stan na 31 grudnia 1960",
-   "zaleznyOd": "ZSRR",
-   "status": "cesja na rzecz ZSRR – rozejm moskiewski (19 września 1944 r.), potwierdzona traktatem paryskim (10 lutego 1947 r.)",
-   "kolor": "#9e9e9e",
-   "geo": {
-    "gw": [
-     375
-    ],
-    "przytnij": [
-     "petsamo1944"
-    ]
-   },
-   "opis": "Obszar Petsamo z kopalniami niklu, odstąpiony ZSRR w rozejmie moskiewskim z września 1944 r., włączono do obwodu murmańskiego. Traktat pokojowy podpisany w Paryżu 10 lutego 1947 r. potwierdził cesję, a Finlandia utraciła dostęp do Oceanu Arktycznego.",
-   "wzor": "jednolity",
-   "krycie": 0.5,
-   "panstwa": [
-    "Finlandia",
-    "ZSRR"
-   ],
-   "rodzaj": "czesc",
-   "wladcaGw": 365
-  },
-  {
-   "rok": 1960,
-   "rokDo": 1960,
    "typ": "obszar",
    "id": "berlin-sektor-us-1960",
    "kat": "okupacja-niemiec-1960",
@@ -2617,31 +2525,6 @@
    "rokDo": 1960,
    "typ": "obszar",
    "data": "stan na 31 grudnia 1960",
-   "id": "drw-1960",
-   "kat": "okupacja-azji-1960",
-   "nazwa": "Demokratyczna Republika Wietnamu – strefa północna",
-   "status": "Demokratyczna Republika Wietnamu objęła w maju administrację Hajfongu i końcową część północnej strefy.",
-   "kolor": "#f48fb1",
-   "kontur": "#f8bbd0",
-   "geo": {
-    "gw": [
-     816
-    ]
-   },
-   "wzor": "jednolity",
-   "krycie": 0.3,
-   "panstwa": [
-    "Wietnam",
-    "Francja",
-    "Chiny"
-   ],
-   "opis": "Wojska Unii Francuskiej zakończyły wycofywanie z północy w maju. Tymczasowa linia demarkacyjna z 1954 r. nadal oddzielała strefy wietnamskie."
-  },
-  {
-   "rok": 1960,
-   "rokDo": 1960,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1960",
    "id": "su-290-1960",
    "kat": "imp-su",
    "nazwa": "Polska Rzeczpospolita Ludowa",
@@ -2714,109 +2597,6 @@
    "rokDo": 1960,
    "typ": "obszar",
    "data": "stan na 31 grudnia 1960",
-   "id": "wplyw-su-375-1960",
-   "kat": "wplywy-1960",
-   "nazwa": "Finlandia",
-   "zaleznyOd": "ZSRR (strefa wpływów)",
-   "status": "Finlandia związana układem o przyjaźni z ZSRR. Porkkala wróciła pod zarząd Finlandii w styczniu 1956 r.",
-   "kolor": "#e53935",
-   "geo": {
-    "gw": [
-     375
-    ],
-    "odejmij": [
-     "petsamo1944"
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Finlandia",
-    "ZSRR"
-   ],
-   "opis": "26 stycznia ZSRR zwrócił Finlandii teren dawnej dzierżawy w Porkkali. Dwustronny układ o przyjaźni nadal obowiązywał."
-  },
-  {
-   "rok": 1960,
-   "rokDo": 1960,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1960",
-   "id": "wplyw-us-840-1960",
-   "kat": "wplywy-1960",
-   "nazwa": "Filipiny",
-   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
-   "status": "Republika Filipin związana z USA traktatem o wzajemnej obronie obowiązującym od 27 sierpnia 1952 r.",
-   "kolor": "#9575cd",
-   "geo": {
-    "gw": [
-     840
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Filipiny",
-    "Stany Zjednoczone"
-   ],
-   "opis": "W sierpniu w Manili wymieniono dokumenty ratyfikacyjne traktatu z 1951 r. Porozumienie o bazach amerykańskich z 1947 r. nadal obowiązywało."
-  },
-  {
-   "rok": 1960,
-   "rokDo": 1960,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1960",
-   "id": "wplyw-us-670-1960",
-   "kat": "wplywy-1960",
-   "nazwa": "Arabia Saudyjska",
-   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
-   "status": "królestwo, partner USA w wydobyciu ropy",
-   "kolor": "#9575cd",
-   "geo": {
-    "gw": [
-     670
-    ],
-    "odejmij": [
-     "kuwejt"
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Arabia Saudyjska",
-    "Stany Zjednoczone"
-   ],
-   "opis": "Królestwo Ibn Sauda wiązało się z USA przez koncern Aramco i bazę lotniczą w Dhahranie, a w 1948 r. odkryto pole naftowe Ghawar, największe na świecie. Mimo wrogości wobec Izraela Ibn Saud wysłał do Palestyny tylko niewielki kontyngent i nie zerwał więzów z Waszyngtonem. Trwała budowa rurociągu Tapline do Libanu."
-  },
-  {
-   "rok": 1960,
-   "rokDo": 1960,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1960",
-   "id": "wplyw-us-640-1960",
-   "kat": "wplywy-1960",
-   "nazwa": "Turcja",
-   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
-   "status": "Turcja w NATO i w pakcie bagdadzkim od 1955 r.",
-   "kolor": "#9575cd",
-   "geo": {
-    "gw": [
-     640
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Turcja",
-    "Stany Zjednoczone",
-    "ZSRR"
-   ],
-   "opis": "Turcja zawarła z Irakiem układ obronny tworzący pakt bagdadzki. Jej dotychczasowe członkostwo w NATO nadal obowiązywało."
-  },
-  {
-   "rok": 1960,
-   "rokDo": 1960,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1960",
    "id": "gb-830-1960",
    "kat": "imp-gb",
    "nazwa": "Państwo Singapur – samorząd wewnętrzny",
@@ -2834,70 +2614,6 @@
     "Wielka Brytania"
    ],
    "opis": "Nowy ustrój zapewnił Singapurowi własne zgromadzenie i rząd Lee Kuan Yewa. Wielka Brytania zachowała odpowiedzialność między innymi za obronę i sprawy zagraniczne."
-  },
-  {
-   "rok": 1960,
-   "rokDo": 1960,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1960",
-   "id": "wtt-strefa-a-1960",
-   "kat": "okupacja-europa-1960",
-   "nazwa": "Triest i dawna strefa A pod administracją Włoch",
-   "zaleznyOd": "Włochy",
-   "status": "Włoska administracja cywilna od października 1954 r. na podstawie memorandum londyńskiego.",
-   "kolor": "#b0bec5",
-   "kontur": null,
-   "geo": {
-    "gw": [
-     325,
-     345
-    ],
-    "przytnij": [
-     "wttA1947"
-    ]
-   },
-   "wzor": "jednolity",
-   "krycie": 0.5,
-   "rodzaj": null,
-   "wladcaGw": null,
-   "panstwa": [
-    "Włochy",
-    "Jugosławia"
-   ],
-   "opis": "Memorandum z 5 października zakończyło anglo-amerykański zarząd wojskowy. Włochy objęły administrację Triestu i większej części dawnej strefy A.",
-   "panstwoGw": null
-  },
-  {
-   "rok": 1960,
-   "rokDo": 1960,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1960",
-   "id": "wtt-strefa-b-1960",
-   "kat": "okupacja-europa-1960",
-   "nazwa": "Dawna strefa B Triestu pod administracją Jugosławii",
-   "zaleznyOd": "Jugosławia",
-   "status": "Jugosłowiańska administracja cywilna na podstawie memorandum londyńskiego.",
-   "kolor": "#b0bec5",
-   "kontur": null,
-   "geo": {
-    "gw": [
-     325,
-     345
-    ],
-    "przytnij": [
-     "wttB1947"
-    ]
-   },
-   "wzor": "jednolity",
-   "krycie": 0.5,
-   "rodzaj": null,
-   "wladcaGw": null,
-   "panstwa": [
-    "Włochy",
-    "Jugosławia"
-   ],
-   "opis": "Memorandum londyńskie zakończyło administrację wojskową i przewidziało niewielką korektę zasięgu obu stref. Końcowy status granicy uregulowano później.",
-   "panstwoGw": null
   },
   {
    "rok": 1960,
@@ -2922,57 +2638,6 @@
     "ZSRR"
    ],
    "opis": "Rząd Imre Nagya ogłosił neutralność i wystąpienie z Układu Warszawskiego. Po radzieckiej interwencji władzę przejął rząd Kádára, który utrzymał Węgry w Układzie Warszawskim."
-  },
-  {
-   "rok": 1960,
-   "rokDo": 1960,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1960",
-   "id": "wplyw-us-350-1960",
-   "kat": "wplywy-1960",
-   "nazwa": "Grecja",
-   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
-   "status": "Królestwo Grecji w NATO od 18 lutego 1952 r.",
-   "kolor": "#9575cd",
-   "geo": {
-    "gw": [
-     350
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Grecja",
-    "Stany Zjednoczone",
-    "Wielka Brytania"
-   ],
-   "opis": "Grecja dołączyła do NATO wraz z Turcją. Kontynuowała współpracę wojskową ze Stanami Zjednoczonymi."
-  },
-  {
-   "rok": 1960,
-   "rokDo": 1960,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1960",
-   "id": "kaszmir-pakistanski-1960",
-   "kat": "podzial-indii-1960",
-   "nazwa": "Azad Kaszmir i Gilgit – pod kontrolą propakistańską (schematycznie)",
-   "status": "część księstwa Dżammu i Kaszmir pod kontrolą Azad Kaszmiru i Pakistanu – linia rozejmu z 27 lipca 1949 r.",
-   "kolor": "#43a047",
-   "kontur": "#a5d6a7",
-   "geo": {
-    "gw": [
-     7708
-    ],
-    "rok": 1948
-   },
-   "wzor": "pasy",
-   "krycie": 0.6,
-   "panstwa": [
-    "Pakistan",
-    "Indie"
-   ],
-   "opis": "Po przerwaniu ognia 1 stycznia 1949 r. zachodnia część księstwa pozostała pod władzą rządu Azad Kaszmiru w Muzaffarabadzie, a porozumienie z Karaczi z 27 lipca wytyczyło linię rozejmu nadzorowaną przez obserwatorów ONZ. Wcześniej, w kwietniu 1949 r., rząd Azad Kaszmiru oddał Pakistanowi sprawy obrony i polityki zagranicznej oraz zarząd Gilgitu i Baltistanu. Pakistan nadal domagał się plebiscytu w całym księstwie.",
-   "zaleznyOd": "Pakistan"
   },
   {
    "rok": 1960,
@@ -3100,55 +2765,6 @@
    "rokDo": 1960,
    "typ": "obszar",
    "data": "stan na 31 grudnia 1960",
-   "id": "wplyw-us-732-1960",
-   "kat": "wplywy-1960",
-   "nazwa": "Republika Korei",
-   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
-   "status": "Republika Korei na południe od linii rozejmu. Traktat obronny z USA obowiązuje od listopada 1954 r.",
-   "kolor": "#9575cd",
-   "geo": {
-    "gw": [
-     732
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Korea",
-    "Stany Zjednoczone"
-   ],
-   "opis": "Po wymianie dokumentów ratyfikacyjnych w Waszyngtonie układ obronny USA i Republiki Korei wszedł w życie 17 listopada."
-  },
-  {
-   "rok": 1960,
-   "rokDo": 1960,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1960",
-   "id": "kaszmir-indyjski-1960",
-   "kat": "podzial-indii-1960",
-   "nazwa": "Dżammu i Kaszmir – pod kontrolą Indii",
-   "zaleznyOd": "Indie",
-   "status": "Część Dżammu i Kaszmiru pod kontrolą Indii, o szczególnej pozycji ustrojowej sprecyzowanej w układzie delhijskim z 1952 r.",
-   "kolor": "#ff8a65",
-   "geo": {
-    "gw": [
-     7506
-    ],
-    "rok": 1948
-   },
-   "wzor": "pasy",
-   "krycie": 0.6,
-   "panstwa": [
-    "Indie",
-    "Pakistan"
-   ],
-   "opis": "Rząd Indii i władze Dżammu i Kaszmiru uzgodniły zakres autonomii, pozostawiając stanowi część własnych kompetencji. Linia przerwania ognia z 1949 r. nadal rozdzielała obszary pozostające pod kontrolą Indii i Pakistanu."
-  },
-  {
-   "rok": 1960,
-   "rokDo": 1960,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1960",
    "id": "gaza-1960",
    "kat": "bliski-wschod-1960",
    "nazwa": "Strefa Gazy pod administracją Egiptu",
@@ -3236,59 +2852,6 @@
    "rokDo": 1960,
    "typ": "obszar",
    "data": "stan na 31 grudnia 1960",
-   "id": "roc-tajwan-1960",
-   "kat": "chiny-1960",
-   "nazwa": "Tajwan – siedziba rządu Republiki Chińskiej",
-   "zaleznyOd": "Republika Chińska",
-   "status": "Siedziba władz Republiki Chińskiej. Traktat obronny z USA wszedł w życie w marcu 1955 r.",
-   "kolor": "#3949ab",
-   "kontur": "#9fa8da",
-   "geo": {
-    "gw": [
-     713
-    ]
-   },
-   "wzor": "jednolity",
-   "krycie": 0.45,
-   "panstwa": [
-    "Chiny",
-    "Tajwan"
-   ],
-   "opis": "Wojska Republiki Chińskiej utrzymały Tajwan, Peskadory, Jinmen i Mazu. Po utracie Yijiangshan i ewakuacji Dachen pozycje u wybrzeży prowincji Zhejiang przejęła ChRL."
-  },
-  {
-   "rok": 1960,
-   "rokDo": 1960,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1960",
-   "id": "roc-wyspy-1960",
-   "kat": "chiny-1960",
-   "nazwa": "Jinmen – wyspa pod kontrolą Republiki Chińskiej",
-   "zaleznyOd": "Republika Chińska",
-   "status": "Jinmen pod kontrolą Republiki Chińskiej w trakcie drugiego kryzysu w cieśninie.",
-   "kolor": "#3949ab",
-   "kontur": "#9fa8da",
-   "geo": {
-    "gw": [
-     710
-    ],
-    "przytnij": [
-     "nacjonalisciJinmen1949"
-    ]
-   },
-   "wzor": "jednolity",
-   "krycie": 0.45,
-   "panstwa": [
-    "Chiny",
-    "Tajwan"
-   ],
-   "opis": "W sierpniu ChRL rozpoczęła ostrzał Jinmen. Republika Chińska utrzymywała zaopatrzenie wyspy, korzystając z pomocy USA."
-  },
-  {
-   "rok": 1960,
-   "rokDo": 1960,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1960",
    "id": "nl-851-1960",
    "kat": "imp-nl",
    "nazwa": "Nowa Gwinea Holenderska",
@@ -3337,57 +2900,6 @@
    "rokDo": 1960,
    "typ": "obszar",
    "data": "stan na 31 grudnia 1960",
-   "id": "tybet-chrl-1960",
-   "kat": "okupacja-azji-1960",
-   "nazwa": "Tybet pod zwierzchnictwem ChRL",
-   "zaleznyOd": "Chiny",
-   "status": "Zwierzchnictwo ChRL. W marcu 1959 r. rozwiązano dotychczasowe władze lokalne Tybetu.",
-   "kolor": "#1e88e5",
-   "kontur": "#90caf9",
-   "wzor": "jednolity",
-   "krycie": 0.5,
-   "geo": {
-    "gw": [
-     711
-    ],
-    "rok": 1950
-   },
-   "panstwa": [
-    "Tybet",
-    "Chiny"
-   ],
-   "opis": "Po powstaniu w Lhasie i ucieczce Dalajlamy do Indii władze ChRL rozwiązały dotychczasowy rząd Tybetu. Jego funkcje przejął Komitet Przygotowawczy Tybetańskiego Regionu Autonomicznego."
-  },
-  {
-   "rok": 1960,
-   "rokDo": 1960,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1960",
-   "id": "erytrea-federacja-1960",
-   "kat": "afryka-1960",
-   "nazwa": "Erytrea – autonomiczna część federacji z Etiopią",
-   "zaleznyOd": "Etiopia",
-   "status": "Autonomiczna jednostka pod zwierzchnictwem korony etiopskiej od września 1952 r.",
-   "kolor": "#ff8a65",
-   "wzor": "pasy",
-   "krycie": 0.75,
-   "geo": {
-    "gw": [
-     531
-    ],
-    "rok": 1952
-   },
-   "panstwa": [
-    "Erytrea",
-    "Etiopia"
-   ],
-   "opis": "11 września ogłoszono federację przewidzianą rezolucją ONZ. Brytyjska administracja przekazała władzę, a Erytrea miała własną konstytucję i instytucje wewnętrzne."
-  },
-  {
-   "rok": 1960,
-   "rokDo": 1960,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1960",
    "id": "federacja-rodezji-niasy-1960",
    "kat": "imp-gb",
    "nazwa": "Federacja Rodezji i Niasy",
@@ -3406,85 +2918,6 @@
     "Wielka Brytania"
    ],
    "opis": "Konstytucja federacji weszła w życie 3 września 1953 r. Połączyła samorządną kolonię Rodezję Południową oraz protektoraty Rodezję Północną i Niasę, pozostawiając odrębne administracje tych terytoriów."
-  },
-  {
-   "rok": 1960,
-   "rokDo": 1960,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1960",
-   "id": "panstwo-wietnamu-poludnie-1960",
-   "kat": "indochiny-1960",
-   "nazwa": "Republika Wietnamu – strefa południowa",
-   "zaleznyOd": "Władze Republiki Wietnamu",
-   "status": "Republika Wietnamu pod rządami Ngô Đình Diệma po wycofaniu francuskiego korpusu ekspedycyjnego.",
-   "kolor": "#4a7bd8",
-   "geo": {
-    "gw": [
-     817
-    ]
-   },
-   "wzor": "jednolity",
-   "krycie": 0.3,
-   "panstwa": [
-    "Wietnam",
-    "Francja"
-   ],
-   "opis": "Francja rozwiązała swoje naczelne dowództwo w Indochinach w kwietniu. Republika Wietnamu utrzymała administrację obszaru na południe od tymczasowej linii demarkacyjnej."
-  },
-  {
-   "rok": 1960,
-   "rokDo": 1960,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1960",
-   "id": "bizerte-baza-francuska-1960",
-   "kat": "afryka-1960",
-   "nazwa": "Bizerta – francuska baza w Tunezji (schematycznie)",
-   "zaleznyOd": "Francja (baza wojskowa)",
-   "status": "Francuska baza pozostała po wycofaniu innych wojsk francuskich z Tunezji w 1958 r.",
-   "kolor": "#4a7bd8",
-   "wzor": "pasy",
-   "krycie": 0.55,
-   "geo": {
-    "gw": [
-     616
-    ],
-    "przytnij": [
-     "bizerta1957"
-    ]
-   },
-   "panstwa": [
-    "Tunezja",
-    "Francja"
-   ],
-   "opis": "Porozumienie z czerwca przewidywało opuszczenie przez Francję pozostałych garnizonów w Tunezji. Status Bizerty pozostawiono do odrębnego rozstrzygnięcia."
-  },
-  {
-   "rok": 1960,
-   "rokDo": 1960,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1960",
-   "id": "zra-1960",
-   "kat": "bliski-wschod-1960",
-   "nazwa": "Zjednoczona Republika Arabska",
-   "zaleznyOd": "Wspólne władze w Kairze",
-   "status": "Unia Egiptu i Syrii ustanowiona w lutym 1958 r.",
-   "kolor": "#edb75d",
-   "wzor": "jednolity",
-   "krycie": 0.3,
-   "geo": {
-    "gw": [
-     651,
-     652
-    ],
-    "odejmij": [
-     "hatay"
-    ]
-   },
-   "panstwa": [
-    "Egipt",
-    "Syria"
-   ],
-   "opis": "Egipt i Syria połączyły się pod prezydenturą Gamala Abdela Nasera. Mapa pokazuje oba człony unii."
   },
   {
    "rok": 1960,
@@ -3541,60 +2974,6 @@
     "Maroko"
    ],
    "opis": "Po walkach 1957–1958 Hiszpania zachowała kontrolę nad Sidi Ifni i jego bezpośrednim otoczeniem. Obrys przedstawia przybliżony zasięg garnizonu."
-  },
-  {
-   "rok": 1960,
-   "rokDo": 1960,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1960",
-   "id": "katanga-secesja-1960",
-   "kat": "afryka-1960",
-   "nazwa": "Katanga – secesja (schematycznie)",
-   "zaleznyOd": "Władze Moïsego Czombego",
-   "status": "Secesja od 11 lipca 1960 r. Władze w Élisabethville zachowały odrębną administrację.",
-   "kolor": "#f2a55f",
-   "wzor": "jednolity",
-   "krycie": 0.55,
-   "geo": {
-    "gw": [
-     490
-    ],
-    "przytnij": [
-     "katanga1960"
-    ]
-   },
-   "panstwa": [
-    "Demokratyczna Republika Konga",
-    "Katanga",
-    "Belgia"
-   ],
-   "opis": "Po niepodległości Konga władze Katangi ogłosiły secesję pod kierownictwem Moïsego Czombego. ONZ nie uznała Katangi jako niezależnego państwa."
-  },
-  {
-   "rok": 1960,
-   "rokDo": 1960,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1960",
-   "id": "kasai-poludniowe-1960",
-   "kat": "afryka-1960",
-   "nazwa": "Kasai Południowe – ośrodek secesji wokół Bakwangi (schematycznie)",
-   "zaleznyOd": "Władze Alberta Kalonjiego",
-   "status": "Odrębne władze górniczego Kasai Południowego od sierpnia 1960 r.",
-   "kolor": "#e6c46b",
-   "wzor": "jednolity",
-   "krycie": 0.55,
-   "geo": {
-    "gw": [
-     490
-    ],
-    "przytnij": [
-     "kasaiPoludniowe1960"
-    ]
-   },
-   "panstwa": [
-    "Demokratyczna Republika Konga"
-   ],
-   "opis": "Albert Kalonji ustanowił w Bakwandze odrębne władze. Ofensywa kongijskiej armii oraz walki zbrojne nie doprowadziły w 1960 r. do likwidacji secesji."
   },
   {
    "rok": 1960,
@@ -3815,6 +3194,130 @@
    "panstwa": [
     "Laos"
    ]
+  },
+  {
+   "rok": 1960,
+   "rokDo": 1960,
+   "typ": "obszar",
+   "id": "gb-692-1960",
+   "kat": "imp-gb",
+   "nazwa": "Bahrajn",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "szejkanat pod ochroną brytyjską (układy z 1880 i 1892 r.)",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     692
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Bahrajn"
+   ],
+   "data": "stan na 31 grudnia 1960",
+   "opis": "Na mocy układów z 1880 i 1892 r. Wielka Brytania prowadziła politykę zagraniczną Bahrajnu. Władzę wewnętrzną sprawowała dynastia Al Chalifa. Od 1932 r. wydobywano tu ropę naftową."
+  },
+  {
+   "rok": 1960,
+   "rokDo": 1960,
+   "typ": "obszar",
+   "id": "dk-3901-1960",
+   "kat": "imp-dk",
+   "nazwa": "Grenlandia",
+   "zaleznyOd": "Dania",
+   "status": "część Królestwa Danii (od 1953 r.)",
+   "kolor": "#c2185b",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     3901
+    ]
+   },
+   "panstwa": [
+    "Dania",
+    "Grenlandia"
+   ],
+   "data": "stan na 31 grudnia 1960",
+   "opis": "Konstytucja Danii z 1953 r. zniosła status kolonii i włączyła Grenlandię do królestwa. Na wyspie działały amerykańskie bazy wojskowe, m.in. Thule."
+  },
+  {
+   "rok": 1960,
+   "rokDo": 1960,
+   "typ": "obszar",
+   "id": "gb-2001-1960",
+   "kat": "imp-gb",
+   "nazwa": "Falklandy",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska (od 1833 r.), sporna z Argentyną",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     2001
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Argentyna"
+   ],
+   "data": "stan na 31 grudnia 1960",
+   "opis": "Wielka Brytania zarządza wyspami od 1833 r., a Argentyna uznaje je za swoje terytorium pod nazwą Malwiny."
+  },
+  {
+   "rok": 1960,
+   "rokDo": 1960,
+   "typ": "obszar",
+   "id": "gb-935-1960",
+   "kat": "imp-gb",
+   "nazwa": "Nowe Hebrydy",
+   "zaleznyOd": "Wielka Brytania i Francja",
+   "status": "kondominium brytyjsko-francuskie (od 1906 r.)",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     935
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Francja",
+    "Vanuatu"
+   ],
+   "data": "stan na 31 grudnia 1960",
+   "opis": "Wyspami wspólnie zarządzały Wielka Brytania i Francja, utrzymując osobne administracje, sądy i szkoły."
+  },
+  {
+   "rok": 1960,
+   "rokDo": 1960,
+   "typ": "obszar",
+   "id": "dom-sikkim-1960",
+   "kat": "imp-dom",
+   "nazwa": "Sikkim",
+   "zaleznyOd": "Indie",
+   "status": "królestwo pod protektoratem Indii (traktat z 1950 r.)",
+   "kolor": "#ff8a65",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     750
+    ],
+    "przytnij": [
+     "sikkim"
+    ]
+   },
+   "panstwa": [
+    "Indie",
+    "Sikkim"
+   ],
+   "data": "stan na 31 grudnia 1960",
+   "opis": "Traktat z 1950 r. oddał Indiom politykę zagraniczną, obronę i łączność Sikkimu. Czogjal zachował władzę wewnętrzną."
   }
  ]
 }

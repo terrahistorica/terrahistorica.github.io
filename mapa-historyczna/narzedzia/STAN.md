@@ -1,6 +1,16 @@
-# Stan pracy – lata 1947–1965 (granice i ruchy gotowe do 1949)
+# Stan pracy – lata 1947–2019 (granice i ruchy gotowe do 1949, statusy do 2019)
 
 Aktualizowany po każdym etapie. Po `/clear` wystarczy napisać „kontynuuj” – Claude czyta ten plik i [ZASADY.md](ZASADY.md).
+
+## Porządki statusów i map bazowych (2026-12-10) – obowiązują dla 1900–1904 i 1939–2019
+
+**Zasada (od użytkownika): specjalny status obszaru tylko dla okupacji (w tym aneksji), państw satelickich, kolonii, protektoratów, mandatów i terytoriów zamorskich.** Bez stref wpływów, NATO, UE, sojuszy, autonomii, stref sporów, frontów wojen domowych, separatystów bez okupanta i nakładek na państwa niepodległe. Sekcje niżej opisują stan sprzed porządków – tam, gdzie się z tym nie zgadzają, wygrywa ta sekcja.
+
+- **Mapy bazowe** poprawia [popraw-mapy-bazowe.js](popraw-mapy-bazowe.js): zawsze czyta oryginały z commita `c83faa2` (`git show`), więc można go puszczać wielokrotnie (`--proba`, `--lata 1958-1960`). W 1914–1918 tylko wypełnianie dziur (`WOJNA`), bez zmian granic. Nowe kody: **3901 Grenlandia**, **2001 Falklandy**, **935 Nowe Hebrydy/Vanuatu**, **6701 Królestwo Hidżazu** (1919–1925); kształty z [terytoria-uzupelniajace.geojson](terytoria-uzupelniajace.geojson). Arabia Saudów (670) widoczna od 1900 z nazwami epok (Dżabal Szammar → Nadżd → Nadżd i Hasa → Sułtanat Nadżdu → Hidżaz i Nadżd → Arabia Saudyjska). Kuwejt, Bahrajn, Katar, Aden i Hadramaut, Komory, Polinezja, Bougainville, Svalbard (od 1925), Kuryle, Dodekanez, Istria, Hatay i inne dziury wypełnione. Zmiany w ciągu roku przeniesione na stan z 31.12 (m.in. Panama 1903, Norwegia 1905, Bośnia 1908, Togo 1919–1922, Erytrea 1952, Hawaje 1959, **ZRA 1958–1960** – Syria scalona z Egiptem, Kamerun 1961, Malezja 1963, **Singapur 1965**, Jemen Płd. 1967, Bangladesz 1971, Synaj 1973–1978, RFN 1990, rozpad ZSRR i Jugosławii 1991, Timor 1999–2001, Sudan Płd. 2011).
+- **Obiekty** porządkuje [robocze/porzadki-statusow.js](robocze/porzadki-statusow.js) (powtarzalny; kopia: `dane/_kopie/2026-12-10-przed-porzadkami/`). Usunięte m.in.: wszystkie `wplyw-*`, `nato-*`, `ue-*`, Zachodni Brzeg – obszar A/Jerycho/Hebron/Jerozolima Wsch., Kaszmir od 1949, Tajwan (`roc-*`), DRW i Wietnam Płd., Tybet od 1952, ZRA, Tanzania, Malezja, Somaliland, Puntland, Naddniestrze, Czeczenia, Kurdystan iracki, ISIS, Libia/Jemen/Syria (strefy wojny domowej), Bośnia (encje), autonomie (Gagauzja, Aceh, Bougainville), Hongkong i Makau po zwrocie, „niepodległości” 1991, aneksje sprzed lat (Hatay, Petsamo, Sachalin od 1946). Zostały jako okupacje (`rodzaj` + `wladcaGw`): Gaza, Zachodni Brzeg, Synaj, Golan, Liban Płd., Cypr Płn., Sahara Zachodnia, Karabach, Abchazja i Osetia od 2008, Krym i Donbas, strefa turecka w Syrii, Kuwejt 1990, Irak 2003, Kambodża 1979–1988; zarządy ONZ bez `rodzaj` (Kosowo 1999–2007, Slawonia Wsch., UNTEA, UNTAC, Timor 1999–2001). Afganistan 1979–1990 jako satelita ZSRR (`imp-su`).
+- **Nowe obiekty**: Grenlandia (`dk-3901`, kategoria `imp-dk`), Falklandy (`gb-2001`), Nowe Hebrydy (`gb-935`, do 1979), Sikkim (`gb-sikkim` do 1946, `dom-sikkim` 1947–1974, kształt `sikkim`), Bahrajn 1939–1970, a w 1900–1904 Kuwejt, Bahrajn, Aden, Hadramaut, Komory, Polinezja (1900–1902), protektorat Johor.
+- **Silnik**: `zasiejKoloryPanstw` dopisuje kolory nowych kodów (`dopisane` w `kolory-panstw.json`) także w mapach, które już mają zapisane style – bez nadpisywania istniejących.
+- **Nie zrobione**: przejścia w 1914–1918 (Hidżaz 1916–1918 i Al-Hasa nadal osmańskie, Dodekanez grecki, Kuwejt 1914 częściowo osmański), Monachium i Wiedeń 1938, północny Czad 1983–1987, Kastelorizo, Zadar, Tanger, Gibraltar (za małe lub brak kształtu), flagi Vanuatu i Hidżazu, Falklandy i Vanuatu w zgrubnym obrysie. Do decyzji: Jugosławia, Albania i Czechosłowacja 1946–1947 były „wpływami” ZSRR i zostały usunięte – można je dodać jako satelity.
 
 ## Rok 1947 – 261 obiektów
 
@@ -59,6 +69,33 @@ Kopie sprzed zmian: `dane/_kopie/2026-12-07-przed-*-1948*` i `dane/_kopie/2026-1
 | 1965 | 51 | 70 |
 
 Przypisania miejsc, kategorii i kolorów są w `zrodla/<rok>/znaczniki.txt`. Wszystkie lata są podpięte w `dane/obiekty.json` i przeszły `sprawdz.js <rok> --geometria` bez błędów i ostrzeżeń.
+
+## Sprawdzenie 1971–2019 (2026-12-10) – warstwa terytorialna z ChatGPT
+
+Lata 1971–2019 wczytane z odpowiedzi ChatGPT (statusy, bez ruchów). `sprawdz.js --geometria` dawał „Bez błędów” przed poprawkami i daje po nich. Poprawki robi skrypt [robocze/poprawki-1971-2019.js](robocze/poprawki-1971-2019.js), działając bezpośrednio na `dane/obiekty/<rok>.json`. **Po każdym ponownym wczytaniu któregoś z tych lat (`--ponownie`) uruchom go jeszcze raz.** Skrypt jest powtarzalny. Kopia sprzed poprawek: `dane/_kopie/2026-12-10-przed-sprawdzeniem-1971-2019/`. Opisów i statusów nie poprawiano.
+
+- **Usunięte nakładki na w pełni niepodległe państwa** (zaleznyOd = własne władze): ZEA (`gb-696`), Singapur (`gb-830`), Malezja, Tanzania, Jemen Południowy i zjednoczony, Bangladesz od 1972 (1971 zostaje, bo mapa bazowa ma go jeszcze w Pakistanie), Wietnam od 1976, Kambodża 1975–1978, 1989–1991 i od 1993, Afganistan 1992–1995 i od 2001, Libia 2011–2013, Serbia i Czarnogóra, Macedonia Północna, KRLD od 1991, dawne satelity 1989–1990 (Polska, Węgry, Czechosłowacja, Bułgaria, Rumunia) i Mongolia 1990–1991, strefy Triestu od 1977 (Osimo).
+- **Skrócone okresy**: Bhutan (`dom-760`) do 2006 (nowy traktat z Indiami z II 2007), Zufar do 1974 (koniec powstania XII 1975), Czeczenia do 2008 (koniec operacji antyterrorystycznej IV 2009).
+- **Timor Wschodni 1979–1990**: cały obszar pod administracją Indonezji (`pt-860`, obrys `{gw:[860], rok:1976}`); usunięty `timor-kontrola-indonezja` z tych lat. Podział FRETILIN/Indonezja zostaje tylko w 1975–1978.
+- **Kuwejt 1990**: okupacja według słownika (`rodzaj: okupacja`, władca 645, państwo 690). **Afganistan 1979–1991**: strefa wpływów ZSRR (#e53935, „ZSRR (strefa wpływów)”).
+- **Pas Aouzou**: dodany od 1973 r. (kopie obiektu z 1984 r.), kiedy Libia go zajęła.
+- Usunięte 61 kategorii, które po poprawkach zostały puste (m.in. `afryka-1994…2019`, `indochiny-1976…2019`).
+
+Do decyzji użytkownika – **rozstrzygnięte 2026-12-10: NATO, UE, strefy konfliktów i autonomie usunięte** (patrz sekcja o porządkach na górze):
+- **NATO i UE** (`nato-rozszerzenie-*`, `nato-albania-chorwacja`, `nato-czarnogora`, `ue-*`, kategoria `sojusze-<rok>`): mapa pokazuje tylko państwa przyjęte od 1999/2004 r., a starych członków nie. Polska wygląda więc inaczej niż Niemcy, a wzór „poziome” myli się ze strefami wpływów. Do usunięcia albo uzupełnienia o wszystkich członków.
+- Strefy konfliktów jako „sporne” na całe państwo lub region (Darfur, Republika Środkowoafrykańska, Bośnia 1992–1994, Somalia, Ituri, UNIFIL) oraz autonomie (Gagauzja, Aceh, Bougainville, encje Bośni, Brčko) zostały, choć słownik statusów ich nie przewiduje.
+
+Braki w granicach (nie dodane; Sikkim i Walvis Bay dodane 2026-12-10): bantustany RPA (Transkei 1976, Bophuthatswana 1977, Venda 1979, Ciskei 1981; do 1994), Sikkim jako protektorat Indii 1971–1974, Walvis Bay przy RPA 1990–1993, libijska kontrola północnego Czadu 1983–1987, Siachen pod kontrolą Indii od 1984 (obrys pakistańskiego Kaszmiru go obejmuje), obecność syryjska w Libanie 1976–2005.
+
+## Decyzje terytorialne 31.12.2019 (stan końcowy)
+
+Nieaktualne od 2026-12-10: wpływy USA, Kaszmir, Tajwan, Tybet, Hongkong i Makau, Kurdystan, strefy w Syrii, Jemenie i Libii, Somaliland, Puntland, Dżubaland, Abyei, Mali, Bakassi, Naddniestrze, obszar A/Jerycho/Hebron/Jerozolima Wsch. i Farmy Szeba zostały usunięte.
+
+- **Europa**: Krym (`ukraina-krym`, mapa bazowa od 2014 r. ma go w Rosji) i Donbas jako sporne; Naddniestrze, Abchazja, Osetia Południowa, Kosowo (gw 347, sporne), Cypr Północny i bazy brytyjskie na Cyprze; Petsamo, Południowy Sachalin i Hatay jako dawne aneksje.
+- **Bliski Wschód**: Zachodni Brzeg (obszary A, Jerycho, Hebron, Jerozolima Wschodnia), Gaza (Hamas), Golan (okupacja) ze strefą rozdzielenia i Farmami Szeba; Kurdystan iracki; Syria (SDF, strefa turecka, opozycja); Jemen (Huti, władze Hadiego, STC w Adenie); Libia (wschód i zachód).
+- **Afryka**: Sahara Zachodnia (na zachód i wschód od wału), Somaliland, Puntland, Dżubaland, Abyei, Kordofan Płd. i Nil Błękitny, północne Mali, Sudan Południowy (konflikt), Bakassi (Kamerun).
+- **Azja**: Tajwan i Jinmen (sporne), Tybet, Hongkong i Makau (SAR), Kaszmir (Dżammu i Kaszmir oraz Ladakh od X 2019, Azad Kaszmir i Gilgit), Górski Karabach z okolicami, Czeczenia usunięta od 2009.
+- **Terytoria zależne**: Portoryko, departamenty i terytoria Francji (Gujana, Gwadelupa, Martynika, Reunion, Nowa Kaledonia, Polinezja); wpływy USA: Grecja, Turcja, Arabia Saudyjska, Republika Korei, Filipiny.
 
 ## Decyzje terytorialne 31.12.1965 (do kontynuacji w 1966; ze sprawdzenia 1957–1965)
 

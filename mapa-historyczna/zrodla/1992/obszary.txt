@@ -1,0 +1,29 @@
+usun rosja-niepodleglosc-1991
+usun ukraina-niepodleglosc-1991
+usun bialorus-niepodleglosc-1991
+usun moldawia-niepodleglosc-1991
+usun armenia-niepodleglosc-1991
+usun gruzja-niepodleglosc-1991
+usun azerbejdzan-niepodleglosc-1991
+usun turkmenistan-niepodleglosc-1991
+usun tadzykistan-niepodleglosc-1991
+usun kirgistan-niepodleglosc-1991
+usun uzbekistan-niepodleglosc-1991
+usun kazachstan-niepodleglosc-1991
+usun slowenia-niepodleglosc-1991
+usun chorwacja-niepodleglosc-1991
+usun macedonia-niepodleglosc-1991
+usun litwa-akt-niepodleglosci-1991
+usun lotwa-deklaracja-niepodleglosci-1991
+usun estonia-okres-przejsciowy-1991
+usun su-712-1991
+edytuj wtt-strefa-b-1991 {"geo":{"gw":[344,349],"przytnij":["wttB1947"]}}
+edytuj afganistan-interwencja-1991 {"nazwa":"Afganistan – Islamskie Państwo Afganistanu","kat":"sporne-1992","zaleznyOd":"Władze Islamskiego Państwa Afganistanu","status":"Po upadku rządu Nadżibullaha w kwietniu porozumienie z Peszawaru ustanowiło rząd przejściowy. Walki między frakcjami trwały.","opis":"Obrys państwa pokazuje jego zasięg międzynarodowy. Władza rządu w Kabulu nie obejmowała równomiernie całego kraju."}
+edytuj kambodza-strefa-polnocno-wschodnia-1991 {"nazwa":"Kambodża – okres przejściowy pod nadzorem ONZ","zaleznyOd":"Najwyższa Rada Narodowa i UNTAC","status":"Rada Bezpieczeństwa powołała UNTAC 28 lutego. Lokalna administracja i uzbrojone frakcje zachowały część dotychczasowych struktur podczas wdrażania porozumień."}
+edytuj krajina-1991 {"nazwa":"Republika Serbskiej Krajiny – obszary pod kontrolą lokalnych władz","geo":{"gw":[344],"przytnij":["krajinaSzkic1991","krajinaWsch1992","krajinaZach1992"]},"status":"W lutym do RSK dołączyły dwa obszary slawońskie. Na mocy planu Vance’a UNPROFOR rozmieścił się w trzech obszarach chronionych.","opis":"Trzy przybliżone obszary odtwarzają Krajiny i Slawonię, odrębne od dokładnego obrysu obszarów chronionych ONZ."}
+edytuj wplyw-us-840-1991 {"status":"Traktat o wzajemnej obronie pozostawał w mocy. W 1992 r. USA zakończyły stałe korzystanie z dotychczasowych baz, w tym Subic Bay."}
+dodaj {"data":"1992","id":"bosnia-wojna-1992","kat":"sporne-1992","nazwa":"Bośnia i Hercegowina – niepodległość i podział faktycznej kontroli","zaleznyOd":"Władze Bośni i Hercegowiny oraz miejscowe władze wojskowe","status":"Po referendum i uznaniu w 1992 r. Bośnia i Hercegowina przystąpiła do ONZ 22 maja. Wojna ograniczała kontrolę władz centralnych.","kolor":"#a47c57","geo":{"gw":[346]},"wzor":"pasy","krycie":0.38,"panstwa":["Bośnia i Hercegowina"],"opis":"Na obrysie państwa oznaczono, że kontrola była sporna. Dokładne zasięgi poszczególnych stron zmieniały się."}
+dodaj {"data":"1992","id":"naddniestrze-1992","kat":"sporne-1992","nazwa":"Naddniestrze – faktyczna administracja separatystyczna","zaleznyOd":"Lokalne władze w Tyraspolu, wsparcie Rosji","status":"Rozejm z 21 lipca utrwalił odrębny zarząd lokalny i powołał wspólną komisję kontroli.","kolor":"#a47e50","geo":{"gw":[359],"przytnij":["naddniestrze1992"]},"wzor":"pasy","krycie":0.6,"panstwa":["Mołdawia","Rosja"],"opis":"Schemat pasa nad Dniestrem, w tym okolic Bender. Część gmin nie podlegała władzom w Tyraspolu."}
+dodaj {"data":"1992","id":"osetia-poludniowa-1992","kat":"sporne-1992","nazwa":"Osetia Południowa – sporna kontrola","zaleznyOd":"Lokalne władze osetyjskie i władze Gruzji","status":"Rozejm z Soczi z 24 czerwca zakończył główną fazę walk. W regionie działały wspólne siły pokojowe.","kolor":"#a47e50","geo":{"gw":[372],"przytnij":["osetiaPoludniowa1992"]},"wzor":"pasy","krycie":0.6,"panstwa":["Gruzja","Rosja"],"opis":"Przybliżony zasięg dawnego obwodu autonomicznego. W ramach obrysu istniały odrębne obszary kontroli."}
+dodaj {"data":"1992","id":"abchazja-1992","kat":"sporne-1992","nazwa":"Abchazja – obszar wojny i sporu o status","zaleznyOd":"Władze Gruzji i lokalne władze abchaskie","status":"Od sierpnia trwała wojna gruzińsko-abchaska. Kontrola terytorium była podzielona.","kolor":"#a47e50","geo":{"gw":[372],"przytnij":["abchazja1992"]},"wzor":"pasy","krycie":0.6,"panstwa":["Gruzja"],"opis":"Wydzielono przybliżony obszar historycznej Abchazji. Zasięg przybliża region, a nie linię frontu."}
+dodaj {"data":"1992","id":"irak-kurdystan-1992","kat":"sporne-1992","nazwa":"Kurdystan iracki – faktyczna autonomia","zaleznyOd":"Kurdyjskie władze regionalne","status":"Po wycofaniu irackiej administracji z części północy w 1991 r. w maju 1992 r. odbyły się wybory do parlamentu regionalnego.","kolor":"#a47e50","geo":{"gw":[645],"przytnij":["kurdystan1992"]},"wzor":"pasy","krycie":0.6,"panstwa":["Irak"],"opis":"Schemat głównego obszaru autonomii. Pominięto odrębne roszczenia do obszarów spornych, w tym Kirkuku."}

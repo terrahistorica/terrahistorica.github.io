@@ -5120,11 +5120,7 @@
    "kolor": "#ff6f91",
    "geo": {
     "gw": [
-     645,
-     670
-    ],
-    "przytnij": [
-     "kuwejt"
+     690
     ]
    },
    "opis": "Kuwejt – szejkanat pod protektoratem brytyjskim (od 1899 r.). Ośrodek administracyjny: Kuwejt. W 1938 r. odkryto pole naftowe Burgan – jedno z największych na świecie.",
@@ -6645,6 +6641,130 @@
     "ZSRR",
     "Mongolia"
    ]
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "typ": "obszar",
+   "id": "gb-692",
+   "kat": "imp-gb",
+   "nazwa": "Bahrajn",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "szejkanat pod ochroną brytyjską (układy z 1880 i 1892 r.)",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     692
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Bahrajn"
+   ],
+   "data": "stan w 1939 r.",
+   "opis": "Na mocy układów z 1880 i 1892 r. Wielka Brytania prowadziła politykę zagraniczną Bahrajnu. Władzę wewnętrzną sprawowała dynastia Al Chalifa. Od 1932 r. wydobywano tu ropę naftową."
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "typ": "obszar",
+   "id": "dk-3901",
+   "kat": "imp-dk",
+   "nazwa": "Grenlandia",
+   "zaleznyOd": "Dania",
+   "status": "kolonia duńska",
+   "kolor": "#c2185b",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     3901
+    ]
+   },
+   "panstwa": [
+    "Dania",
+    "Grenlandia"
+   ],
+   "data": "stan w 1939 r.",
+   "opis": "Grenlandia była kolonią Danii, a handel z wyspą pozostawał monopolem państwa duńskiego. Większość mieszkańców stanowili Inuici."
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "typ": "obszar",
+   "id": "gb-2001",
+   "kat": "imp-gb",
+   "nazwa": "Falklandy",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska (od 1833 r.), sporna z Argentyną",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     2001
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Argentyna"
+   ],
+   "data": "stan w 1939 r.",
+   "opis": "Wielka Brytania zarządza wyspami od 1833 r., a Argentyna uznaje je za swoje terytorium pod nazwą Malwiny."
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "typ": "obszar",
+   "id": "gb-935",
+   "kat": "imp-gb",
+   "nazwa": "Nowe Hebrydy",
+   "zaleznyOd": "Wielka Brytania i Francja",
+   "status": "kondominium brytyjsko-francuskie (od 1906 r.)",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     935
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Francja",
+    "Vanuatu"
+   ],
+   "data": "stan w 1939 r.",
+   "opis": "Wyspami wspólnie zarządzały Wielka Brytania i Francja, utrzymując osobne administracje, sądy i szkoły."
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "typ": "obszar",
+   "id": "gb-sikkim",
+   "kat": "imp-gb",
+   "nazwa": "Sikkim",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "królestwo pod protektoratem brytyjskim (od 1890 r.)",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     750
+    ],
+    "przytnij": [
+     "sikkim"
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Indie"
+   ],
+   "data": "stan w 1939 r.",
+   "opis": "Konwencja brytyjsko-chińska z 1890 r. uznała Sikkim za protektorat Wielkiej Brytanii. Władzę sprawował czogjal (król) pod nadzorem brytyjskiego rezydenta politycznego."
   }
  ]
 }

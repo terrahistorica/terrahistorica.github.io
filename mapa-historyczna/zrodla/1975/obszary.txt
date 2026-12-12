@@ -1,0 +1,15 @@
+usun pt-540-1974
+usun pt-541-1974
+usun pt-402-1974
+usun nl-115-1974
+usun ff-581-1974
+usun dom-910-1974
+usun laos-neutralisci-pathet-1974
+edytuj drw-1974 {"geo":{"gw":[816],"rok":1974},"status":"Demokratyczna Republika Wietnamu do formalnego zjednoczenia w 1976 r."}
+edytuj panstwo-wietnamu-poludnie-1974 {"nazwa":"Republika Wietnamu Południowego – Tymczasowy Rząd Rewolucyjny","zaleznyOd":"Tymczasowy Rząd Rewolucyjny","status":"Po upadku Sajgonu 30 kwietnia Tymczasowy Rząd Rewolucyjny objął administrację na południu.","geo":{"gw":[817],"rok":1974},"opis":"Osobny obrys południa zachowano do formalnego zjednoczenia Wietnamu w 1976 r."}
+edytuj kambodza-strefa-polnocno-wschodnia-1974 {"nazwa":"Kambodża – rządy Czerwonych Khmerów","zaleznyOd":"Czerwoni Khmerzy","status":"Republika Khmerów upadła po zajęciu Phnom Penh 17 kwietnia 1975 r.","geo":{"gw":[811]},"opis":"Władze Czerwonych Khmerów objęły cały kraj, a w miastach rozpoczęły przymusowe wysiedlenia."}
+edytuj es-609-1974 {"nazwa":"Sahara Zachodnia – odchodzący zarząd Hiszpanii i sporne przejęcie","status":"Deklaracja madrycka zapoczątkowała przekazywanie administracji Maroku i Mauretanii. Hiszpania formalnie zakończyła obecność w lutym 1976 r.","opis":"Obrys nie rozdziela lokalnej obecności marokańskiej, mauretańskiej, hiszpańskiej i Frontu Polisario."}
+edytuj cypr-polnoc-kontrola-1974 {"status":"W lutym 1975 r. proklamowano Tureckie Państwo Federacyjne Cypru. Północ i południe oddziela strefa buforowa UNFICYP."}
+edytuj synaj-okupowany-1974 {"status":"We wrześniu 1975 r. uzgodniono drugie rozdzielenie sił. Nakładka przedstawia schemat wcześniejszej linii, przed zasadniczym zakończeniem wdrażania w 1976 r."}
+edytuj pt-860-1974 {"kat":"okupacja-azji-1975","nazwa":"Timor Wschodni – obszar sporu po proklamacji niepodległości","zaleznyOd":"FRETILIN i lokalne władze timorskie","status":"FRETILIN proklamował niepodległość 28 listopada. Po inwazji 7 grudnia Indonezja przejęła główne miasta, a opór trwał na pozostałym obszarze.","geo":{"gw":[860],"odejmij":["timorDili1975","timorBaucau1975"]},"opis":"Obrys poza zaznaczonymi ośrodkami indonezyjskimi. Nie jest granicą faktycznej kontroli FRETILIN.","kolor":"#4d9763","panstwa":["Timor Wschodni","Indonezja","Portugalia"]}
+dodaj {"data":"1975","id":"timor-kontrola-indonezja-1975","kat":"okupacja-azji-1975","nazwa":"Timor Wschodni – indonezyjska kontrola wokół Dili i Baucau (schematycznie)","zaleznyOd":"Indonezja (kontrola wojskowa)","status":"Indonezja przejęła Dili i Baucau podczas grudniowej inwazji.","kolor":"#8a6ab0","geo":{"gw":[860],"przytnij":["timorDili1975","timorBaucau1975"]},"wzor":"pasy","krycie":0.6,"panstwa":["Timor Wschodni","Indonezja","Portugalia"],"opis":"Maski wskazują początkowe ośrodki kontroli, bez rekonstrukcji wszystkich zmian w grudniu."}

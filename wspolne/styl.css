@@ -409,6 +409,49 @@ body:has(.tytul.tylko-link) #panel-obiektow { top: 66px; }
 .ze-wlaczony > .po-wiersz .po-nazwa { color: #fff; font-weight: 700; }
 .ze-obiekt { font-size: 12.5px; }
 .ze-obiekt.inny-rok .po-nazwa, .ze-obiekt.inny-rok .po-kolor { opacity: .5; }
+/* ===== TELEFON (szerokość do 760 px albo wysokość do 500 px, czyli też telefon obrócony poziomo;
+   ta sama granica co waskiEkran() w silnik.js) =====
+   Oś czasu na całą szerokość u góry, pod nią „Edytor” i „⚙ Ustawienia”, niżej obok siebie nagłówki „Zestawy”
+   (lewa połowa) i „Obiekty na mapie” (prawa). Treść rozwiniętego panelu otwiera się pod nagłówkami na całą
+   szerokość i przewija w granicach ekranu, więc oba nagłówki są zawsze odkryte. Otwarty edytor zajmuje całą
+   szerokość (zestawy są wtedy pod nim, jak na komputerze).
+   --os-dol (dolną krawędź osi czasu) ustawia silnik.js, bo wysokość osi zależy od rzędów etykiet lat. */
+@media (max-width: 760px), (max-height: 500px) {
+  body:has(#os-czasu) {
+    --pod-osia: calc(var(--os-dol, 100px) + 8px);      /* wiersz „Edytor” / „⚙ Ustawienia” */
+    --rzad-paneli: calc(var(--pod-osia) + 49px);       /* wiersz nagłówków (przycisk Edytor 41 px + odstęp) */
+    --pod-panelami: calc(var(--rzad-paneli) + 50px);   /* treść rozwiniętego panelu (nagłówek 43 px + odstęp) */
+  }
+  body:has(#os-czasu) #os-czasu { top: 8px; left: 8px; right: 8px; transform: none; gap: 6px; padding: 6px 8px; }
+  body:has(#os-czasu) .os-tor { flex: 1 1 auto; min-width: 0; }
+  body:has(#os-czasu) #os-czasu input[type=range] { width: 100%; }
+  body:has(#os-czasu) .tytul { top: var(--pod-osia); right: 8px; }
+  body:has(#os-czasu) #edytor {
+    top: var(--pod-osia); left: 8px; width: calc(50% - 12px);
+    max-height: calc(100vh - var(--pod-osia) - 8px); max-height: calc(100dvh - var(--pod-osia) - 8px);
+  }
+  body:has(#os-czasu) #edytor:has(#edytor-panel:not([hidden])) { width: auto; right: 8px; z-index: 1001; }
+  body:has(#os-czasu) #edytor { pointer-events: none; }            /* puste miejsce obok przycisku Edytor nie zasłania „⚙ Ustawienia” */
+  body:has(#os-czasu) #edytor > * { pointer-events: auto; }
+  body:has(#os-czasu) #panel-obiektow { top: var(--rzad-paneli); right: 8px; width: calc(50% - 12px); box-sizing: border-box; }
+  #po-rok { display: none; }                         /* w połowie szerokości mieści się sam tytuł (rok jest na osi) */
+  body:has(#os-czasu) #po-reszta,
+  body:has(#os-czasu) #edytor:not(:has(#edytor-panel:not([hidden]))) #ze-reszta {
+    position: fixed; left: 8px; right: 8px; top: var(--pod-panelami); z-index: 1002; box-sizing: border-box;
+    max-height: calc(100vh - var(--pod-panelami) - 8px); max-height: calc(100dvh - var(--pod-panelami) - 8px);
+    overflow-y: auto; background: var(--panel); border: 1px solid var(--accent); border-radius: 14px; padding: 4px 12px 12px;
+  }
+  #po-lista, #ze-lista { max-height: none; }         /* przewija się cała rozwinięta treść, nie sama lista */
+  :is(#panel-obiektow, #panel-zestawow):not(.zwiniety) { border-color: var(--accent); }
+  /* iPhone (Safari) przybliża stronę po dotknięciu pola z czcionką poniżej 16 px i jej nie oddala */
+  input:not([type=range], [type=checkbox], [type=radio], [type=color], #rok-etykieta), select, textarea { font-size: 16px !important; }
+  /* Safari rysuje natywną listę rozwijaną na jasnym tle – jasny napis był nieczytelny; własne tło i strzałka */
+  select, .po-panstwo select {
+    -webkit-appearance: none; appearance: none; background-color: #12162e; padding-right: 26px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23c8cce8' stroke-width='1.5'/%3E%3C/svg%3E");
+    background-repeat: no-repeat; background-position: right 9px center;
+  }
+}
 .ze-usun {
   flex: none; background: none; border: none; color: var(--muted); cursor: pointer;
   padding: 0 2px; font-size: 12px; line-height: 1; visibility: hidden;

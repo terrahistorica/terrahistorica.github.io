@@ -1438,35 +1438,6 @@
   {
    "rok": 1946,
    "rokDo": 1946,
-   "id": "hatay-1946",
-   "kat": "okupacja-europa-1946",
-   "typ": "obszar",
-   "nazwa": "Hatay",
-   "data": "stan na 31 grudnia 1946",
-   "zaleznyOd": "Turcja",
-   "status": "aneksja do Turcji (od lipca 1939 r.)",
-   "kolor": "#9e9e9e",
-   "geo": {
-    "gw": [
-     652
-    ],
-    "przytnij": [
-     "hatay"
-    ]
-   },
-   "opis": "Sandżak Aleksandretty, przyłączony do Turcji w 1939 r. jako prowincja Hatay, pozostawał częścią Turcji. Syria, która w 1946 r. uzyskała pełną niepodległość po wycofaniu wojsk francuskich, nie uznawała tej aneksji.",
-   "wzor": "jednolity",
-   "krycie": 0.5,
-   "panstwa": [
-    "Turcja",
-    "Francja"
-   ],
-   "rodzaj": "czesc",
-   "wladcaGw": 640
-  },
-  {
-   "rok": 1946,
-   "rokDo": 1946,
    "id": "libia-1946",
    "kat": "afryka-1946",
    "typ": "obszar",
@@ -1852,11 +1823,7 @@
    "kolor": "#ff6f91",
    "geo": {
     "gw": [
-     645,
-     670
-    ],
-    "przytnij": [
-     "kuwejt"
+     690
     ]
    },
    "opis": "Kuwejt – szejkanat pod protektoratem brytyjskim (od 1899 r.). Ośrodek administracyjny: Kuwejt. W 1938 r. odkryto pole naftowe Burgan – jedno z największych na świecie.",
@@ -2594,36 +2561,6 @@
   {
    "rok": 1946,
    "rokDo": 1946,
-   "id": "jp-7351-1946",
-   "kat": "okupacja-azji-1946",
-   "typ": "obszar",
-   "nazwa": "Południowy Sachalin – włączony do ZSRR",
-   "data": "stan na 31 grudnia 1946",
-   "zaleznyOd": "ZSRR",
-   "status": "włączony do ZSRR dekretem z 2 lutego 1946 r. (radziecka okupacja od sierpnia 1945 r.)",
-   "kolor": "#9e9e9e",
-   "geo": {
-    "gw": [
-     7351
-    ],
-    "rok": 1945
-   },
-   "opis": "Po zajęciu japońskiej prefektury Karafuto w sierpniu 1945 r. Moskwa dekretem z 2 lutego 1946 r. włączyła Południowy Sachalin do ZSRR. Japońscy mieszkańcy wyspy czekali na repatriację, która ruszyła pod koniec 1946 r. Koreańczycy sprowadzeni do pracy przymusowej zostali na miejscu.",
-   "wzor": "jednolity",
-   "krycie": 0.5,
-   "panstwa": [
-    "ZSRR",
-    "Japonia",
-    "Korea"
-   ],
-   "rodzaj": "czesc",
-   "wladcaGw": 365,
-   "panstwoGw": 740,
-   "kontur": null
-  },
-  {
-   "rok": 1946,
-   "rokDo": 1946,
    "id": "jp-kraj-kwantuński-1946",
    "kat": "imp-su",
    "typ": "obszar",
@@ -2924,9 +2861,6 @@
    "geo": {
     "gw": [
      850
-    ],
-    "odejmij": [
-     "jawaSumatra1945"
     ]
    },
    "opis": "Poza Jawą i Sumatrą Holendrzy odbudowywali administrację kolonialną na Borneo, Celebesie, Molukach, Małych Wyspach Sundajskich i w Nowej Gwinei. W grudniu 1946 r. utworzono tu kontrolowane przez Holandię Państwo Indonezji Wschodniej. Na południowym Celebesie oddziały kapitana Raymonda Westerlinga rozpoczęły brutalną akcję przeciw republikanom.",
@@ -3683,35 +3617,6 @@
   {
    "rok": 1946,
    "rokDo": 1946,
-   "id": "petsamo-1946",
-   "kat": "kontynuacyjna",
-   "typ": "obszar",
-   "nazwa": "Petsamo – przyłączone do ZSRR",
-   "data": "stan na 31 grudnia 1946",
-   "zaleznyOd": "ZSRR",
-   "status": "cesja na rzecz ZSRR w rozejmie moskiewskim (19 września 1944 r.)",
-   "kolor": "#9e9e9e",
-   "geo": {
-    "gw": [
-     375
-    ],
-    "przytnij": [
-     "petsamo1944"
-    ]
-   },
-   "opis": "Obszar Petsamo z kopalniami niklu, odstąpiony ZSRR w rozejmie moskiewskim z września 1944 r., włączono do Obwodu Murmańskiego. Finlandia utraciła dostęp do Oceanu Arktycznego, a cesję potwierdził traktat paryski z 1947 r.",
-   "wzor": "jednolity",
-   "krycie": 0.5,
-   "panstwa": [
-    "Finlandia",
-    "ZSRR"
-   ],
-   "rodzaj": "czesc",
-   "wladcaGw": 365
-  },
-  {
-   "rok": 1946,
-   "rokDo": 1946,
    "id": "porkkala-1946",
    "kat": "kontynuacyjna",
    "typ": "obszar",
@@ -4181,6 +4086,7 @@
    "kolor": "#1e88e5",
    "geo": {
     "gw": [
+     325,
      345
     ],
     "przytnij": [
@@ -4339,9 +4245,6 @@
    "geo": {
     "gw": [
      815
-    ],
-    "odejmij": [
-     "indochinyPln1945"
     ]
    },
    "opis": "Francuzi umocnili się w delcie Mekongu i na południowym wybrzeżu, walcząc z partyzantką Viet Minhu. 1 czerwca 1946 r. admirał d’Argenlieu proklamował w Sajgonie autonomiczną Republikę Kochinchiny, łamiąc ducha porozumienia z Ho Chi Minhem. W grudniu wojna ogarnęła całe Indochiny.",
@@ -4401,35 +4304,6 @@
     "Tajlandia",
     "Wielka Brytania"
    ]
-  },
-  {
-   "rok": 1946,
-   "rokDo": 1946,
-   "typ": "obszar",
-   "id": "indonezja-republika-1946",
-   "kat": "okupacja-azji-1946",
-   "nazwa": "Republika Indonezji (Jawa, Madura i Sumatra)",
-   "data": "stan na 31 grudnia 1946",
-   "status": "republika proklamowana 17 sierpnia 1945 r.; stolica w Yogyakarcie; de facto uznana przez Holandię w Linggadjati (15 listopada 1946 r.)",
-   "kolor": "#ef5350",
-   "geo": {
-    "gw": [
-     850
-    ],
-    "przytnij": [
-     "jawaSumatra1945"
-    ]
-   },
-   "opis": "W styczniu 1946 r. rząd republiki przeniósł się z Dżakarty do Yogyakarty, broniąc się przed holenderskim powrotem. 15 listopada parafowano w Linggadjati porozumienie, w którym Holandia uznała de facto władzę Republiki na Jawie, Maduro i Sumatrze. Strony różnie interpretowały ustalenia, a w grudniu Holendrzy utworzyli własne Państwo Indonezji Wschodniej.",
-   "wzor": "jednolity",
-   "krycie": 0.3,
-   "panstwa": [
-    "Indonezja",
-    "Holandia",
-    "Wielka Brytania",
-    "Japonia"
-   ],
-   "kontur": "#ef9a9a"
   },
   {
    "rok": 1946,
@@ -4541,34 +4415,6 @@
    "rokDo": 1946,
    "typ": "obszar",
    "data": "stan na 31 grudnia 1946",
-   "id": "drw-1946",
-   "kat": "okupacja-azji-1946",
-   "nazwa": "Demokratyczna Republika Wietnamu (północ)",
-   "status": "republika proklamowana 2 września 1945 r.; od 6 marca 1946 r. „wolne państwo” w Unii Francuskiej; od 19 grudnia wojna z Francją",
-   "kolor": "#f48fb1",
-   "kontur": "#f8bbd0",
-   "geo": {
-    "gw": [
-     815
-    ],
-    "przytnij": [
-     "indochinyPln1945"
-    ]
-   },
-   "wzor": "jednolity",
-   "krycie": 0.3,
-   "panstwa": [
-    "Wietnam",
-    "Francja",
-    "Chiny"
-   ],
-   "opis": "Rząd Hồ Chí Minha kontrolował północ kraju, a po odejściu wojsk chińskich Francuzi wrócili w marcu 1946 r. do Hajfongu i Hanoi na mocy porozumienia uznającego Wietnam za „wolne państwo” w Unii Francuskiej. Rozmowy w Fontainebleau zawiodły, a po bombardowaniu Hajfongu w listopadzie Viet Minh uderzył 19 grudnia na Francuzów w Hanoi. Rozpoczęła się wojna indochińska."
-  },
-  {
-   "rok": 1946,
-   "rokDo": 1946,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1946",
    "id": "su-290-1946",
    "kat": "imp-su",
    "nazwa": "Polska",
@@ -4635,340 +4481,6 @@
     "ZSRR"
    ],
    "opis": "Rządy sprawował komunistyczny Front Ojczyźniany, a w kraju stacjonowała Armia Czerwona. Po referendum z 8 września 1946 r. car Symeon II został pozbawiony tronu, a 15 września proklamowano republikę. Wybory z października dały komunistom większość, a w listopadzie premierem został Georgi Dimitrow."
-  },
-  {
-   "rok": 1946,
-   "rokDo": 1946,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1946",
-   "id": "wplyw-su-315-1946",
-   "kat": "wplywy-1946",
-   "nazwa": "Czechosłowacja",
-   "zaleznyOd": "ZSRR (strefa wpływów)",
-   "status": "demokracja parlamentarna w orbicie wpływów ZSRR",
-   "kolor": "#e53935",
-   "geo": {
-    "gw": [
-     315
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Czechosłowacja",
-    "ZSRR"
-   ],
-   "opis": "Państwo pozostawało demokracją parlamentarną z prezydentem Edvardem Benešem, lecz kluczowe resorty, w tym spraw wewnętrznych, trzymali komuniści. W wyborach z 26 maja 1946 r. KSČ zdobyła 38% głosów, a Klement Gottwald stanął na czele rządu. Praga prowadziła politykę ścisłego sojuszu z ZSRR."
-  },
-  {
-   "rok": 1946,
-   "rokDo": 1946,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1946",
-   "id": "wplyw-su-310-1946",
-   "kat": "wplywy-1946",
-   "nazwa": "Węgry",
-   "zaleznyOd": "ZSRR (strefa wpływów)",
-   "status": "republika (od 1 lutego 1946 r.) pod kontrolą Sojuszniczej Komisji Kontroli",
-   "kolor": "#e53935",
-   "geo": {
-    "gw": [
-     310
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Węgry",
-    "ZSRR"
-   ],
-   "opis": "1 lutego 1946 r. proklamowano republikę, a rząd Ferenca Nagya tworzyła koalicja z przewagą Partii Drobnych Rolników. Komuniści kontrolowali policję polityczną, a w kraju stacjonowała Armia Czerwona i kierowana przez ZSRR Sojusznicza Komisja Kontroli. 1 sierpnia 1946 r. wprowadzenie forinta zakończyło największą w historii hiperinflację."
-  },
-  {
-   "rok": 1946,
-   "rokDo": 1946,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1946",
-   "id": "wplyw-su-345-1946",
-   "kat": "wplywy-1946",
-   "nazwa": "Jugosławia",
-   "zaleznyOd": "ZSRR (strefa wpływów)",
-   "status": "Federalna Ludowa Republika Jugosławii – komunistyczny sojusznik ZSRR",
-   "kolor": "#e53935",
-   "geo": {
-    "gw": [
-     345
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Jugosławia",
-    "ZSRR",
-    "Stany Zjednoczone"
-   ],
-   "opis": "31 stycznia 1946 r. uchwalono konstytucję Federalnej Ludowej Republiki Jugosławii wzorowaną na radzieckiej, a władzę utrwalał marszałek Tito, ściśle związany z Moskwą. Jugosławia wspierała komunistów w Grecji i dążyła do kontroli nad Albanią oraz Triestem. W sierpniu jej lotnictwo zestrzeliło nad Słowenią amerykański samolot transportowy, co zaostrzyło spór z USA."
-  },
-  {
-   "rok": 1946,
-   "rokDo": 1946,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1946",
-   "id": "wplyw-su-339-1946",
-   "kat": "wplywy-1946",
-   "nazwa": "Albania",
-   "zaleznyOd": "ZSRR (strefa wpływów)",
-   "status": "Ludowa Republika Albanii (od 11 stycznia 1946 r.)",
-   "kolor": "#e53935",
-   "geo": {
-    "gw": [
-     339
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Albania",
-    "Jugosławia",
-    "ZSRR",
-    "Wielka Brytania"
-   ],
-   "opis": "11 stycznia 1946 r. proklamowano Ludową Republikę Albanii z Envrem Hodżą na czele rządu. Kraj był silnie związany z Jugosławią, a ZSRR stopniowo zwiększał tu wpływy. W październiku 1946 r. dwa brytyjskie niszczyciele wpadły na miny w Cieśninie Korfu, co zaostrzyło spór z Londynem."
-  },
-  {
-   "rok": 1946,
-   "rokDo": 1946,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1946",
-   "id": "wplyw-su-375-1946",
-   "kat": "wplywy-1946",
-   "nazwa": "Finlandia",
-   "zaleznyOd": "ZSRR (strefa wpływów)",
-   "status": "demokracja pod nadzorem Sojuszniczej Komisji Kontroli",
-   "kolor": "#e53935",
-   "geo": {
-    "gw": [
-     375
-    ],
-    "odejmij": [
-     "petsamo1944",
-     "porkkala1944"
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Finlandia",
-    "ZSRR"
-   ],
-   "opis": "Finlandia, związana rozejmem z 1944 r., płaciła ZSRR wielkie reparacje, a radziecka Sojusznicza Komisja Kontroli pod Andriejem Żdanowem nadzorowała jej politykę. W marcu 1946 r. prezydentem został Juho Kusti Paasikivi, który prowadził ostrożną politykę dobrych stosunków z Moskwą. Komuniści weszli do rządu i kontrolowali policję."
-  },
-  {
-   "rok": 1946,
-   "rokDo": 1946,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1946",
-   "id": "wplyw-kpch-1946",
-   "kat": "wplywy-1946",
-   "nazwa": "Obszary kontrolowane przez komunistów chińskich (schematycznie)",
-   "zaleznyOd": "Chińscy komuniści",
-   "status": "wojna domowa – strefy kontrolowane przez Komunistyczną Partię Chin",
-   "kolor": "#c51162",
-   "geo": {
-    "gw": [
-     710
-    ],
-    "przytnij": [
-     "komunisciMandzuria1946",
-     "komunisciShaanxi1946",
-     "komunisciPolnoc1946"
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Chiny",
-    "ZSRR"
-   ],
-   "opis": "Po wycofaniu Armii Czerwonej komuniści Mao Zedonga umocnili się na północy Mandżurii, w pasie Shaanxi–Gansu–Ningxia ze stolicą w Yan’anie oraz na wsi w północnych Chinach. Przejęli część japońskiej broni i zdobywali poparcie chłopów reformą rolną. Zasięgi pokazano schematycznie – nacjonaliści trzymali miasta i linie kolejowe, a front zmieniał się z miesiąca na miesiąc."
-  },
-  {
-   "rok": 1946,
-   "rokDo": 1946,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1946",
-   "id": "wplyw-gb-350-1946",
-   "kat": "wplywy-1946",
-   "nazwa": "Grecja",
-   "zaleznyOd": "Wielka Brytania (strefa wpływów)",
-   "status": "monarchia pod brytyjską protekcją, wojna domowa od marca 1946 r.",
-   "kolor": "#ff6f91",
-   "geo": {
-    "gw": [
-     350
-    ],
-    "odejmij": [
-     "dodekanez"
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Grecja",
-    "Wielka Brytania"
-   ],
-   "opis": "Grecja pozostawała pod brytyjską protekcją: wojska i misje szkoleniowe wspierały rząd w wojnie z komunistyczną partyzantką, która wybuchła w marcu 1946 r. Wybory z 31 marca zbojkotowała lewica, a plebiscyt z 1 września przywrócił na tron króla Jerzego II. Londyn zaczynał przekazywać ciężar pomocy Stanom Zjednoczonym."
-  },
-  {
-   "rok": 1946,
-   "rokDo": 1946,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1946",
-   "id": "wplyw-gb-645-1946",
-   "kat": "wplywy-1946",
-   "nazwa": "Irak",
-   "zaleznyOd": "Wielka Brytania (strefa wpływów)",
-   "status": "królestwo formalnie niepodległe, związane z Wielką Brytanią traktatem z 1930 r.",
-   "kolor": "#ff6f91",
-   "geo": {
-    "gw": [
-     645
-    ],
-    "odejmij": [
-     "kuwejt"
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Irak",
-    "Wielka Brytania"
-   ],
-   "opis": "Irak był formalnie niepodległy, ale brytyjskie bazy lotnicze w Habbaniji i Szajbie oraz kontrola nad ropą z Kirkuku zapewniały Londynowi wpływ na politykę regenta Abd al-Ilaha. W lipcu 1946 r. policja krwawo stłumiła strajk robotników naftowych w Kirkuku. Fala strajków i protestów kwestionowała układ z Wielką Brytanią."
-  },
-  {
-   "rok": 1946,
-   "rokDo": 1946,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1946",
-   "id": "wplyw-gb-651-1946",
-   "kat": "wplywy-1946",
-   "nazwa": "Egipt",
-   "zaleznyOd": "Wielka Brytania (strefa wpływów)",
-   "status": "królestwo formalnie niepodległe, brytyjskie wojska w strefie Kanału Sueskiego",
-   "kolor": "#ff6f91",
-   "geo": {
-    "gw": [
-     651
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Egipt",
-    "Wielka Brytania"
-   ],
-   "opis": "Egipt był formalnie niepodległy od 1922 r., lecz brytyjskie wojska nadal zajmowały strefę Kanału Sueskiego. 4 kwietnia 1946 r. Brytyjczycy opuścili Cytadelę w Kairze, ale rozmowy premiera Sidkiego z Bevinem o ewakuacji i przyszłości Sudanu rozbiły się pod koniec roku."
-  },
-  {
-   "rok": 1946,
-   "rokDo": 1946,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1946",
-   "id": "wplyw-gb-663-1946",
-   "kat": "wplywy-1946",
-   "nazwa": "Transjordania",
-   "zaleznyOd": "Wielka Brytania (strefa wpływów)",
-   "status": "królestwo niepodległe od 25 maja 1946 r., związane układem z Wielką Brytanią",
-   "kolor": "#ff6f91",
-   "geo": {
-    "gw": [
-     663
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Transjordania",
-    "Wielka Brytania"
-   ],
-   "opis": "Układ londyński z 22 marca 1946 r. zakończył brytyjski mandat, a 25 maja emir Abdullah został królem niepodległej Transjordanii. Wielka Brytania zachowała bazy wojskowe i opłacała Legion Arabski, dowodzony przez brytyjskich oficerów."
-  },
-  {
-   "rok": 1946,
-   "rokDo": 1946,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1946",
-   "id": "wplyw-us-840-1946",
-   "kat": "wplywy-1946",
-   "nazwa": "Filipiny",
-   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
-   "status": "republika niepodległa od 4 lipca 1946 r., silnie związana ze Stanami Zjednoczonymi",
-   "kolor": "#9575cd",
-   "geo": {
-    "gw": [
-     840
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Filipiny",
-    "Stany Zjednoczone"
-   ],
-   "opis": "4 lipca 1946 r. Filipiny uzyskały niepodległość, a prezydentem został Manuel Roxas. Ustawa Bella o handlu uzależniała gospodarkę kraju od USA, a porozumienie o amerykańskich bazach wojskowych podpisano w 1947 r. Na Luzonie trwała rebelia chłopska Hukbalahap."
-  },
-  {
-   "rok": 1946,
-   "rokDo": 1946,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1946",
-   "id": "wplyw-us-670-1946",
-   "kat": "wplywy-1946",
-   "nazwa": "Arabia Saudyjska",
-   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
-   "status": "królestwo, partner USA w wydobyciu ropy",
-   "kolor": "#9575cd",
-   "geo": {
-    "gw": [
-     670
-    ],
-    "odejmij": [
-     "kuwejt"
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Arabia Saudyjska",
-    "Stany Zjednoczone"
-   ],
-   "opis": "Królestwo Ibn Sauda wiązało się coraz ściślej ze Stanami Zjednoczonymi, które korzystały z bazy lotniczej w Dhahranie, a amerykańska spółka Aramco rozwijała wydobycie ropy. Zbliżenie zapoczątkowało spotkanie króla z Rooseveltem w lutym 1945 r."
-  },
-  {
-   "rok": 1946,
-   "rokDo": 1946,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1946",
-   "id": "wplyw-us-640-1946",
-   "kat": "wplywy-1946",
-   "nazwa": "Turcja",
-   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
-   "status": "republika szukająca oparcia w USA wobec nacisku ZSRR",
-   "kolor": "#9575cd",
-   "geo": {
-    "gw": [
-     640
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Turcja",
-    "Stany Zjednoczone",
-    "ZSRR"
-   ],
-   "opis": "Moskwa domagała się zmiany statusu Cieśnin oraz rewizji granicy w rejonie Karsu i Ardahanu, więc Turcja szukała oparcia w Zachodzie. 5 kwietnia 1946 r. do Stambułu zawinął amerykański pancernik USS Missouri. W sierpniu USA odrzuciły radzieckie żądanie wspólnej obrony Cieśnin, a jesienią wysłały na Morze Śródziemne lotniskowiec."
   },
   {
    "rok": 1946,
@@ -5930,6 +5442,130 @@
     "Wielka Brytania",
     "Włochy"
    ]
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "id": "gb-692-1946",
+   "kat": "imp-gb",
+   "nazwa": "Bahrajn",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "szejkanat pod ochroną brytyjską (układy z 1880 i 1892 r.)",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     692
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Bahrajn"
+   ],
+   "data": "stan na 31 grudnia 1946",
+   "opis": "Na mocy układów z 1880 i 1892 r. Wielka Brytania prowadziła politykę zagraniczną Bahrajnu. Władzę wewnętrzną sprawowała dynastia Al Chalifa. Od 1932 r. wydobywano tu ropę naftową."
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "id": "dk-3901-1946",
+   "kat": "imp-dk",
+   "nazwa": "Grenlandia",
+   "zaleznyOd": "Dania",
+   "status": "kolonia duńska",
+   "kolor": "#c2185b",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     3901
+    ]
+   },
+   "panstwa": [
+    "Dania",
+    "Grenlandia"
+   ],
+   "data": "stan na 31 grudnia 1946",
+   "opis": "Grenlandia pozostawała kolonią Danii. Na mocy układu z 1951 r. Stany Zjednoczone utrzymywały tu bazy wojskowe, m.in. Thule."
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "id": "gb-2001-1946",
+   "kat": "imp-gb",
+   "nazwa": "Falklandy",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska (od 1833 r.), sporna z Argentyną",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     2001
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Argentyna"
+   ],
+   "data": "stan na 31 grudnia 1946",
+   "opis": "Wielka Brytania zarządza wyspami od 1833 r., a Argentyna uznaje je za swoje terytorium pod nazwą Malwiny."
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "id": "gb-935-1946",
+   "kat": "imp-gb",
+   "nazwa": "Nowe Hebrydy",
+   "zaleznyOd": "Wielka Brytania i Francja",
+   "status": "kondominium brytyjsko-francuskie (od 1906 r.)",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     935
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Francja",
+    "Vanuatu"
+   ],
+   "data": "stan na 31 grudnia 1946",
+   "opis": "Wyspami wspólnie zarządzały Wielka Brytania i Francja, utrzymując osobne administracje, sądy i szkoły."
+  },
+  {
+   "rok": 1946,
+   "rokDo": 1946,
+   "typ": "obszar",
+   "id": "gb-sikkim-1946",
+   "kat": "imp-gb",
+   "nazwa": "Sikkim",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "królestwo pod protektoratem brytyjskim (od 1890 r.)",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     750
+    ],
+    "przytnij": [
+     "sikkim"
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Indie"
+   ],
+   "data": "stan na 31 grudnia 1946",
+   "opis": "Konwencja brytyjsko-chińska z 1890 r. uznała Sikkim za protektorat Wielkiej Brytanii. Władzę sprawował czogjal (król) pod nadzorem brytyjskiego rezydenta politycznego."
   }
  ]
 }

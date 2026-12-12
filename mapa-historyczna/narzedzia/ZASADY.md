@@ -66,6 +66,7 @@ Opis: (dowolnie długi, trafia na mapę 1:1)
 
 ## Obszary i granice (warstwa terytorialna)
 
+- **Specjalny status (obiekt `obszar`) tylko dla: okupacji i aneksji, państw satelickich i marionetkowych, kolonii, protektoratów, mandatów, terytoriów zamorskich i zarządów ONZ.** Nie dodawać stref wpływów, NATO/UE/sojuszy, terytoriów spornych, autonomii, separatystów bez obcej okupacji, stref wojny domowej ani nakładek na państwa niepodległe (decyzja użytkownika z 2026-12-10). Połączenia i rozpady państw poprawia się w mapach bazowych przez [popraw-mapy-bazowe.js](popraw-mapy-bazowe.js), nie nakładką.
 - Mapy bazowe `lata/<rok>.geojson` (kody Gleditsch-Warda) **ignorują okupacje** – okupacje, aneksje i marionetki trzeba wycinać obiektami `obszar` (`geo: {gw, przytnij, odejmij}`), liczonymi w przeglądarce Turfem.
 - Stan obszarów = **31 grudnia danego roku**; id i kategoria z końcówką `-<rok>`.
 - `rodzaj`: `aneksja` (całe państwo, fiolet), `okupacja` (niebieski #1e88e5), `czesc` (aneksja terytorialna, szary); `wladcaGw` = okupant/aneksjonista (silnik scala obszar z jego terytorium), `panstwoGw` = państwo, którego dotyczy. Marionetki (kropki) i kolonie (pasy) nie są scalane. Okupowane Chiny (Mandżukuo, Mengjiang, reżim Wanga) = `okupacja` (wladcaGw 740, panstwoGw 710).

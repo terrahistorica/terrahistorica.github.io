@@ -1,0 +1,13 @@
+usun gb-901-1900
+usun gb-902-1900
+usun gb-903-1900
+usun gb-904-1900
+usun gb-905-1900
+usun gb-906-1900
+dodaj {"id":"australia-federacja-1901","kat":"imp-dom","nazwa":"Związek Australijski","zaleznyOd":"Wielka Brytania","status":"1 stycznia sześć kolonii utworzyło samorządną federację w ramach imperium brytyjskiego.","kolor":"#00bcd4","krycie":0.75,"wzor":"pasy","geo":{"gw":[900]},"panstwa":["Australia","Wielka Brytania"],"data":"stan na 31 grudnia 1901","opis":"Podkład pokazuje federację jednym kodem. Terytoria zależne Australii są rozpatrywane oddzielnie."}
+dodaj {"id":"fr-483-1901","kat":"imp-fr","nazwa":"Terytorium wojskowe Czadu","zaleznyOd":"Francja","status":"Dekret z 1900 r. utworzył francuskie terytorium wojskowe. Władza nad obszarem przedstawionym na podkładzie była niejednolita.","kolor":"#4a7bd8","krycie":0.75,"wzor":"pasy","geo":{"gw":[483]},"panstwa":["Francja","Czad"],"data":"stan na 31 grudnia 1901","opis":"Dekret z 1900 r. utworzył francuskie terytorium wojskowe. Władza nad obszarem przedstawionym na podkładzie była niejednolita."}
+edytuj fr-484-1900 {"nazwa":"Kongo Francuskie i obszary nad Ubangi","status":"Francja utrzymała zarząd Konga Francuskiego i obszarów nad Ubangi. Czad ma już odrębny kod podkładu.","opis":"Podkład nie odtwarza zasięgu lokalnej kontroli w głębi kontynentu."}
+edytuj us-840-1900 {"status":"Od 4 lipca William Howard Taft kierował amerykańskim zarządem cywilnym w spacyfikowanych prowincjach. W pozostałych okręgach utrzymano władzę wojskową.","opis":"Nakładka obejmuje archipelag bez granic obszarów mieszanej administracji."}
+edytuj ok-40-1900 {"status":"Kuba pozostawała pod wojskowym zarządem USA. W 1901 r. przyjęto konstytucję i włączono do niej postanowienia poprawki Platta.","opis":"Przekazanie władzy kubańskiemu rządowi nastąpiło w następnym roku."}
+edytuj gb-452-1900 {"status":"Brytyjskie rozporządzenia z 1901 r. określiły administrację Złotego Wybrzeża, Aszanti i Terytoriów Północnych. Zmiany dla Aszanti i północnego protektoratu weszły w życie 1 stycznia 1902 r."}
+edytuj chiny-interwencja-1900 {"nazwa":"Pekin i Tiencin – ograniczona obecność międzynarodowa (schemat)","status":"Protokół z 7 września umożliwił wycofanie głównych sił z Pekinu. Pozostawiono osłonę dzielnicy poselskiej i określone uprawnienia wojskowe, a Tiencin nadal miał zarząd przejściowy.","geo":{"gw":[710],"przytnij":["legacjePekin1901","tianjinMiasto1900"]},"opis":"Schematy zaznaczają dzielnicę poselską i obszar Tiencinu, bez rekonstruowania granic koncesji i wszystkich uprawnionych garnizonów."}

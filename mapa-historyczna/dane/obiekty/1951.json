@@ -1338,35 +1338,6 @@
   {
    "rok": 1951,
    "rokDo": 1951,
-   "id": "hatay-1951",
-   "kat": "okupacja-europa-1951",
-   "typ": "obszar",
-   "nazwa": "Hatay",
-   "data": "stan na 31 grudnia 1951",
-   "zaleznyOd": "Turcja",
-   "status": "aneksja do Turcji (od lipca 1939 r.)",
-   "kolor": "#9e9e9e",
-   "geo": {
-    "gw": [
-     652
-    ],
-    "przytnij": [
-     "hatay"
-    ]
-   },
-   "opis": "Sandżak Aleksandretty, przyłączony do Turcji w 1939 r. jako prowincja Hatay, pozostawał częścią Turcji. Syria, która w 1946 r. uzyskała pełną niepodległość po wycofaniu wojsk francuskich, nie uznawała tej aneksji.",
-   "wzor": "jednolity",
-   "krycie": 0.5,
-   "panstwa": [
-    "Turcja",
-    "Francja"
-   ],
-   "rodzaj": "czesc",
-   "wladcaGw": 640
-  },
-  {
-   "rok": 1951,
-   "rokDo": 1951,
    "id": "erytrea-1951",
    "kat": "afryka-1951",
    "typ": "obszar",
@@ -1569,11 +1540,7 @@
    "kolor": "#ff6f91",
    "geo": {
     "gw": [
-     645,
-     670
-    ],
-    "przytnij": [
-     "kuwejt"
+     690
     ]
    },
    "opis": "Kuwejt – szejkanat pod protektoratem brytyjskim (od 1899 r.). Ośrodek administracyjny: Kuwejt. W 1938 r. odkryto pole naftowe Burgan – jedno z największych na świecie.",
@@ -2228,36 +2195,6 @@
    "panstwa": [
     "Wielka Brytania"
    ]
-  },
-  {
-   "rok": 1951,
-   "rokDo": 1951,
-   "id": "jp-7351-1951",
-   "kat": "okupacja-azji-1951",
-   "typ": "obszar",
-   "nazwa": "Południowy Sachalin – włączony do ZSRR",
-   "data": "stan na 31 grudnia 1951",
-   "zaleznyOd": "ZSRR",
-   "status": "Zarząd ZSRR w ramach obwodu sachalińskiego. Traktat pokojowy z 1951 r. zawierał zrzeczenie się roszczeń przez Japonię.",
-   "kolor": "#9e9e9e",
-   "geo": {
-    "gw": [
-     7351
-    ],
-    "rok": 1945
-   },
-   "opis": "Traktat podpisany w San Francisco przewidywał zrzeczenie się przez Japonię praw do południowego Sachalinu i Kuryli. ZSRR, który administrował tymi obszarami, odmówił podpisania traktatu. Traktat wszedł w życie w 1952 r.",
-   "wzor": "jednolity",
-   "krycie": 0.5,
-   "panstwa": [
-    "ZSRR",
-    "Japonia",
-    "Korea"
-   ],
-   "rodzaj": "czesc",
-   "wladcaGw": 365,
-   "panstwoGw": 740,
-   "kontur": null
   },
   {
    "rok": 1951,
@@ -3247,35 +3184,6 @@
   {
    "rok": 1951,
    "rokDo": 1951,
-   "id": "petsamo-1951",
-   "kat": "kontynuacyjna",
-   "typ": "obszar",
-   "nazwa": "Petsamo – przyłączone do ZSRR",
-   "data": "stan na 31 grudnia 1951",
-   "zaleznyOd": "ZSRR",
-   "status": "cesja na rzecz ZSRR – rozejm moskiewski (19 września 1944 r.), potwierdzona traktatem paryskim (10 lutego 1947 r.)",
-   "kolor": "#9e9e9e",
-   "geo": {
-    "gw": [
-     375
-    ],
-    "przytnij": [
-     "petsamo1944"
-    ]
-   },
-   "opis": "Obszar Petsamo z kopalniami niklu, odstąpiony ZSRR w rozejmie moskiewskim z września 1944 r., włączono do obwodu murmańskiego. Traktat pokojowy podpisany w Paryżu 10 lutego 1947 r. potwierdził cesję, a Finlandia utraciła dostęp do Oceanu Arktycznego.",
-   "wzor": "jednolity",
-   "krycie": 0.5,
-   "panstwa": [
-    "Finlandia",
-    "ZSRR"
-   ],
-   "rodzaj": "czesc",
-   "wladcaGw": 365
-  },
-  {
-   "rok": 1951,
-   "rokDo": 1951,
    "id": "porkkala-1951",
    "kat": "kontynuacyjna",
    "typ": "obszar",
@@ -3629,26 +3537,11 @@
    "zaleznyOd": "Francja",
    "status": "Państwo stowarzyszone w Unii Francuskiej. Wojska francuskie zajęły Hòa Bình w listopadzie 1951 r.",
    "kolor": "#4a7bd8",
-   "geo": [
-    {
-     "gw": [
-      815
-     ],
-     "odejmij": [
-      "indochinyPln1945"
-     ]
-    },
-    {
-     "gw": [
-      815
-     ],
-     "przytnij": [
-      "deltaRzekiCzerwonej1950",
-      "mongCai1950",
-      "hoaBinh1951"
-     ]
-    }
-   ],
+   "geo": {
+    "gw": [
+     815
+    ]
+   },
    "opis": "Władze Państwa Wietnamu i wojska francuskie utrzymały główne ośrodki delty Rzeki Czerwonej. W listopadzie siły francuskie obsadziły Hòa Bình, a w grudniu Viet Minh rozpoczął kontrofensywę. Obrys północnych obszarów kontroli jest schematyczny.",
    "wzor": "pasy",
    "krycie": 0.75,
@@ -3818,39 +3711,6 @@
    "rokDo": 1951,
    "typ": "obszar",
    "data": "stan na 31 grudnia 1951",
-   "id": "drw-1951",
-   "kat": "okupacja-azji-1951",
-   "nazwa": "Demokratyczna Republika Wietnamu – główne obszary kontroli Viet Minhu na północy (schematycznie)",
-   "status": "Rząd Hồ Chí Minha utrzymał zaplecze w Việt Bắc. W grudniu Viet Minh rozpoczął walki o odzyskanie Hòa Bình.",
-   "kolor": "#f48fb1",
-   "kontur": "#f8bbd0",
-   "geo": {
-    "gw": [
-     815
-    ],
-    "przytnij": [
-     "vietBac1950"
-    ],
-    "odejmij": [
-     "deltaRzekiCzerwonej1950",
-     "mongCai1950",
-     "hoaBinh1951"
-    ]
-   },
-   "wzor": "jednolity",
-   "krycie": 0.3,
-   "panstwa": [
-    "Wietnam",
-    "Francja",
-    "Chiny"
-   ],
-   "opis": "Próby zmiany układu sił w delcie i na jej obrzeżach nie doprowadziły do zdobycia głównych miast przez Viet Minh. Po listopadowym zajęciu Hòa Bình przez Francuzów walki o ten rejon trwały do końca roku."
-  },
-  {
-   "rok": 1951,
-   "rokDo": 1951,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1951",
    "id": "su-290-1951",
    "kat": "imp-su",
    "nazwa": "Polska",
@@ -3917,190 +3777,6 @@
     "ZSRR"
    ],
    "opis": "Po śmierci Georgiego Dimitrowa w 1949 r. Wyłko Czerwenkow stanął na czele partii komunistycznej, a w następnym roku objął także urząd premiera. Bułgaria pozostawała związana z ZSRR politycznie i gospodarczo."
-  },
-  {
-   "rok": 1951,
-   "rokDo": 1951,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1951",
-   "id": "wplyw-su-375-1951",
-   "kat": "wplywy-1951",
-   "nazwa": "Finlandia",
-   "zaleznyOd": "ZSRR (strefa wpływów)",
-   "status": "republika pod silnym wpływem ZSRR – układ o przyjaźni, współpracy i pomocy wzajemnej (6 kwietnia 1948 r.)",
-   "kolor": "#e53935",
-   "geo": {
-    "gw": [
-     375
-    ],
-    "odejmij": [
-     "petsamo1944",
-     "porkkala1944"
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Finlandia",
-    "ZSRR"
-   ],
-   "opis": "Finlandia, związana z ZSRR układem YYA z 1948 r., spłacała reparacje wojenne dostawami statków i maszyn. W sierpniu 1949 r. strajk w Kemi zakończył się starciami z policją, w których zginęły dwie osoby, a rząd Karla-Augusta Fagerholma oskarżył komunistów o wywoływanie niepokojów. Mimo nacisków Moskwy Finlandia zachowała system parlamentarny."
-  },
-  {
-   "rok": 1951,
-   "rokDo": 1951,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1951",
-   "id": "wplyw-gb-645-1951",
-   "kat": "wplywy-1951",
-   "nazwa": "Irak",
-   "zaleznyOd": "Wielka Brytania (strefa wpływów)",
-   "status": "królestwo związane z Wielką Brytanią traktatem z 1930 r.",
-   "kolor": "#ff6f91",
-   "geo": {
-    "gw": [
-     645
-    ],
-    "odejmij": [
-     "kuwejt"
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Irak",
-    "Wielka Brytania"
-   ],
-   "opis": "W styczniu 1949 r. premierem ponownie został Nuri as-Said, który w lutym kazał stracić przywódców Komunistycznej Partii Iraku, m.in. Jusufa Salmana Jusufa (Fahda). Armia iracka wycofała się wiosną z Palestyny, przekazując swoje pozycje Legionowi Arabskiemu, ale Irak nie podpisał rozejmu z Izraelem. Brytyjczycy zachowali bazy lotnicze w Habbaniji i Szajbie."
-  },
-  {
-   "rok": 1951,
-   "rokDo": 1951,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1951",
-   "id": "wplyw-gb-651-1951",
-   "kat": "bliski-wschod-1951",
-   "nazwa": "Strefa Kanału Sueskiego – brytyjska obecność wojskowa (schematycznie)",
-   "zaleznyOd": "Wielka Brytania (obecność wojskowa)",
-   "status": "Wojska brytyjskie w strefie kanału mimo jednostronnego wypowiedzenia traktatu przez Egipt w październiku 1951 r.",
-   "kolor": "#ff6f91",
-   "geo": {
-    "gw": [
-     651
-    ],
-    "przytnij": [
-     "strefaSueska1951"
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Egipt",
-    "Wielka Brytania"
-   ],
-   "opis": "Egipt wypowiedział traktat anglo-egipski z 1936 r. Wielka Brytania odrzuciła jednostronne wypowiedzenie i pozostawiła wojska w strefie kanału. Zwierzchnictwo nad tym terytorium należało do Egiptu."
-  },
-  {
-   "rok": 1951,
-   "rokDo": 1951,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1951",
-   "id": "wplyw-gb-663-1951",
-   "kat": "wplywy-1951",
-   "nazwa": "Jordania",
-   "zaleznyOd": "Wielka Brytania (strefa wpływów)",
-   "status": "Jordania związana układem z Wielką Brytanią, po przyłączeniu Zachodniego Brzegu w kwietniu 1950 r.",
-   "kolor": "#ff6f91",
-   "geo": {
-    "gw": [
-     663
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Jordania",
-    "Transjordania",
-    "Wielka Brytania",
-    "Izrael"
-   ],
-   "opis": "Władze jordańskie włączyły Zachodni Brzeg do państwa 24 kwietnia 1950 r. Wielka Brytania uznała połączenie obu brzegów, a w Jerozolimie uznała jordańską władzę faktyczną z zastrzeżeniem ostatecznego statusu miasta."
-  },
-  {
-   "rok": 1951,
-   "rokDo": 1951,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1951",
-   "id": "wplyw-us-840-1951",
-   "kat": "wplywy-1951",
-   "nazwa": "Filipiny",
-   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
-   "status": "Republika niepodległa z bazami USA na mocy układu z 1947 r. i podpisanym w 1951 r. traktatem obronnym.",
-   "kolor": "#9575cd",
-   "geo": {
-    "gw": [
-     840
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Filipiny",
-    "Stany Zjednoczone"
-   ],
-   "opis": "30 sierpnia Filipiny i Stany Zjednoczone podpisały traktat o wzajemnej obronie. Umowa weszła w życie w 1952 r."
-  },
-  {
-   "rok": 1951,
-   "rokDo": 1951,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1951",
-   "id": "wplyw-us-670-1951",
-   "kat": "wplywy-1951",
-   "nazwa": "Arabia Saudyjska",
-   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
-   "status": "królestwo, partner USA w wydobyciu ropy",
-   "kolor": "#9575cd",
-   "geo": {
-    "gw": [
-     670
-    ],
-    "odejmij": [
-     "kuwejt"
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Arabia Saudyjska",
-    "Stany Zjednoczone"
-   ],
-   "opis": "Królestwo Ibn Sauda wiązało się z USA przez koncern Aramco i bazę lotniczą w Dhahranie, a w 1948 r. odkryto pole naftowe Ghawar, największe na świecie. Mimo wrogości wobec Izraela Ibn Saud wysłał do Palestyny tylko niewielki kontyngent i nie zerwał więzów z Waszyngtonem. Trwała budowa rurociągu Tapline do Libanu."
-  },
-  {
-   "rok": 1951,
-   "rokDo": 1951,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1951",
-   "id": "wplyw-us-640-1951",
-   "kat": "wplywy-1951",
-   "nazwa": "Turcja",
-   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
-   "status": "Republika wspierana przez USA. W 1951 r. przyjęto protokół w sprawie przystąpienia Turcji do NATO.",
-   "kolor": "#9575cd",
-   "geo": {
-    "gw": [
-     640
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Turcja",
-    "Stany Zjednoczone",
-    "ZSRR"
-   ],
-   "opis": "Amerykańska pomoc wojskowa zapoczątkowana doktryną Trumana zacieśniła współpracę obu państw. Turcja przystąpiła do NATO w 1952 r."
   },
   {
    "rok": 1951,
@@ -4244,57 +3920,6 @@
     "ZSRR"
    ],
    "opis": "W lutym 1949 r. kardynała Józsefa Mindszentyego skazano w procesie pokazowym na dożywocie, a w maju odbyły się wybory z jedną listą Frontu Ludowego. 20 sierpnia 1949 r. uchwalono konstytucję Węgierskiej Republiki Ludowej, wzorowaną na radzieckiej. 15 października stracono byłego ministra spraw wewnętrznych László Rajka, skazanego w procesie pokazowym za rzekome szpiegostwo na rzecz Tity."
-  },
-  {
-   "rok": 1951,
-   "rokDo": 1951,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1951",
-   "id": "wplyw-us-350-1951",
-   "kat": "wplywy-1951",
-   "nazwa": "Grecja",
-   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
-   "status": "Monarchia wspierana przez USA. W 1951 r. przyjęto protokół w sprawie przystąpienia Grecji do NATO.",
-   "kolor": "#9575cd",
-   "geo": {
-    "gw": [
-     350
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Grecja",
-    "Stany Zjednoczone",
-    "Wielka Brytania"
-   ],
-   "opis": "Grecja korzystała z amerykańskiej pomocy wojskowej po zakończeniu wojny domowej. Procedura przyjęcia do NATO rozpoczęła się w 1951 r. i została zakończona w 1952 r."
-  },
-  {
-   "rok": 1951,
-   "rokDo": 1951,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1951",
-   "id": "kaszmir-pakistanski-1951",
-   "kat": "podzial-indii-1951",
-   "nazwa": "Azad Kaszmir i Gilgit – pod kontrolą propakistańską (schematycznie)",
-   "status": "część księstwa Dżammu i Kaszmir pod kontrolą Azad Kaszmiru i Pakistanu – linia rozejmu z 27 lipca 1949 r.",
-   "kolor": "#43a047",
-   "kontur": "#a5d6a7",
-   "geo": {
-    "gw": [
-     7708
-    ],
-    "rok": 1948
-   },
-   "wzor": "pasy",
-   "krycie": 0.6,
-   "panstwa": [
-    "Pakistan",
-    "Indie"
-   ],
-   "opis": "Po przerwaniu ognia 1 stycznia 1949 r. zachodnia część księstwa pozostała pod władzą rządu Azad Kaszmiru w Muzaffarabadzie, a porozumienie z Karaczi z 27 lipca wytyczyło linię rozejmu nadzorowaną przez obserwatorów ONZ. Wcześniej, w kwietniu 1949 r., rząd Azad Kaszmiru oddał Pakistanowi sprawy obrony i polityki zagranicznej oraz zarząd Gilgitu i Baltistanu. Pakistan nadal domagał się plebiscytu w całym księstwie.",
-   "zaleznyOd": "Pakistan"
   },
   {
    "rok": 1951,
@@ -4449,59 +4074,6 @@
    "rokDo": 1951,
    "typ": "obszar",
    "data": "stan na 31 grudnia 1951",
-   "id": "wplyw-us-732-1951",
-   "kat": "wplywy-1951",
-   "nazwa": "Republika Korei",
-   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
-   "status": "Republika Korei wspierana przez siły ONZ pod dowództwem Stanów Zjednoczonych. Zasięg kontroli pod koniec 1951 r. jest przybliżony.",
-   "kolor": "#9575cd",
-   "geo": {
-    "gw": [
-     731,
-     732
-    ],
-    "odejmij": [
-     "frontKoreanski1951"
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Korea",
-    "Stany Zjednoczone"
-   ],
-   "opis": "Po wiosennych walkach siły ONZ utrzymały Seul i przesunęły front na wschodzie na północ od 38. równoleżnika. Jesienne działania ukształtowały front, który stał się podstawą uzgodnień z 27 listopada."
-  },
-  {
-   "rok": 1951,
-   "rokDo": 1951,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1951",
-   "id": "kaszmir-indyjski-1951",
-   "kat": "podzial-indii-1951",
-   "nazwa": "Dżammu i Kaszmir – pod kontrolą Indii",
-   "zaleznyOd": "Indie",
-   "status": "część księstwa Dżammu i Kaszmir pod kontrolą Indii – po przerwaniu ognia (1 stycznia 1949 r.) i porozumieniu karaczijskim (27 lipca 1949 r.)",
-   "kolor": "#ff8a65",
-   "geo": {
-    "gw": [
-     7506
-    ],
-    "rok": 1948
-   },
-   "wzor": "pasy",
-   "krycie": 0.6,
-   "panstwa": [
-    "Indie",
-    "Pakistan"
-   ],
-   "opis": "Przerwanie ognia od 1 stycznia 1949 r., wynegocjowane przez komisję ONZ, zakończyło pierwszą wojnę indyjsko-pakistańską. 27 lipca 1949 r. w Karaczi wytyczono linię rozejmu nadzorowaną przez wojskowych obserwatorów ONZ, a plebiscyt, przewidziany rezolucją komisji z 5 stycznia, nigdy się nie odbył. W czerwcu maharadża Hari Singh przekazał władzę synowi Karanowi Singhowi, a rządy sprawował premier szejk Abdullah."
-  },
-  {
-   "rok": 1951,
-   "rokDo": 1951,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1951",
    "id": "gaza-1951",
    "kat": "bliski-wschod-1951",
    "nazwa": "Strefa Gazy pod kontrolą Egiptu",
@@ -4613,59 +4185,6 @@
     "ZSRR"
    ],
    "opis": "W lipcu 1950 r. NRD podpisała z Polską układ uznający granicę na Odrze i Nysie Łużyckiej. Radziecka Komisja Kontroli nadal sprawowała nadzór nad władzami NRD, a zachodnie sektory Berlina pozostały pod zarządem mocarstw zachodnich."
-  },
-  {
-   "rok": 1951,
-   "rokDo": 1951,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1951",
-   "id": "roc-tajwan-1951",
-   "kat": "chiny-1951",
-   "nazwa": "Tajwan – siedziba rządu Republiki Chińskiej",
-   "zaleznyOd": "Republika Chińska",
-   "status": "Siedziba władz Republiki Chińskiej, pod stanem wojennym i osłoną amerykańskich patroli po wybuchu wojny koreańskiej.",
-   "kolor": "#3949ab",
-   "kontur": "#9fa8da",
-   "geo": {
-    "gw": [
-     713
-    ]
-   },
-   "wzor": "jednolity",
-   "krycie": 0.45,
-   "panstwa": [
-    "Chiny",
-    "Tajwan"
-   ],
-   "opis": "Rząd Republiki Chińskiej działał w Tajpej. Po wybuchu wojny koreańskiej Stany Zjednoczone skierowały okręty Siódmej Floty do patrolowania Cieśniny Tajwańskiej."
-  },
-  {
-   "rok": 1951,
-   "rokDo": 1951,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1951",
-   "id": "roc-wyspy-1951",
-   "kat": "chiny-1951",
-   "nazwa": "Jinmen – wyspa pod kontrolą Republiki Chińskiej",
-   "zaleznyOd": "Republika Chińska",
-   "status": "Wyspa Jinmen pozostała pod kontrolą władz w Tajpej po utracie innych pozycji przybrzeżnych w 1950 r.",
-   "kolor": "#3949ab",
-   "kontur": "#9fa8da",
-   "geo": {
-    "gw": [
-     710
-    ],
-    "przytnij": [
-     "nacjonalisciJinmen1949"
-    ]
-   },
-   "wzor": "jednolity",
-   "krycie": 0.45,
-   "panstwa": [
-    "Chiny",
-    "Tajwan"
-   ],
-   "opis": "W maju wojska Republiki Chińskiej opuściły archipelag Zhoushan. Utrzymały Jinmen oraz inne wyspy przybrzeżne, w tym Matsu, które na mapie nie są osobno zaznaczone."
   },
   {
    "rok": 1951,
@@ -5741,6 +5260,130 @@
     "Singapur",
     "Malaje"
    ]
+  },
+  {
+   "rok": 1951,
+   "rokDo": 1951,
+   "typ": "obszar",
+   "id": "gb-692-1951",
+   "kat": "imp-gb",
+   "nazwa": "Bahrajn",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "szejkanat pod ochroną brytyjską (układy z 1880 i 1892 r.)",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     692
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Bahrajn"
+   ],
+   "data": "stan na 31 grudnia 1951",
+   "opis": "Na mocy układów z 1880 i 1892 r. Wielka Brytania prowadziła politykę zagraniczną Bahrajnu. Władzę wewnętrzną sprawowała dynastia Al Chalifa. Od 1932 r. wydobywano tu ropę naftową."
+  },
+  {
+   "rok": 1951,
+   "rokDo": 1951,
+   "typ": "obszar",
+   "id": "dk-3901-1951",
+   "kat": "imp-dk",
+   "nazwa": "Grenlandia",
+   "zaleznyOd": "Dania",
+   "status": "kolonia duńska",
+   "kolor": "#c2185b",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     3901
+    ]
+   },
+   "panstwa": [
+    "Dania",
+    "Grenlandia"
+   ],
+   "data": "stan na 31 grudnia 1951",
+   "opis": "Grenlandia pozostawała kolonią Danii. Na mocy układu z 1951 r. Stany Zjednoczone utrzymywały tu bazy wojskowe, m.in. Thule."
+  },
+  {
+   "rok": 1951,
+   "rokDo": 1951,
+   "typ": "obszar",
+   "id": "gb-2001-1951",
+   "kat": "imp-gb",
+   "nazwa": "Falklandy",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska (od 1833 r.), sporna z Argentyną",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     2001
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Argentyna"
+   ],
+   "data": "stan na 31 grudnia 1951",
+   "opis": "Wielka Brytania zarządza wyspami od 1833 r., a Argentyna uznaje je za swoje terytorium pod nazwą Malwiny."
+  },
+  {
+   "rok": 1951,
+   "rokDo": 1951,
+   "typ": "obszar",
+   "id": "gb-935-1951",
+   "kat": "imp-gb",
+   "nazwa": "Nowe Hebrydy",
+   "zaleznyOd": "Wielka Brytania i Francja",
+   "status": "kondominium brytyjsko-francuskie (od 1906 r.)",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     935
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Francja",
+    "Vanuatu"
+   ],
+   "data": "stan na 31 grudnia 1951",
+   "opis": "Wyspami wspólnie zarządzały Wielka Brytania i Francja, utrzymując osobne administracje, sądy i szkoły."
+  },
+  {
+   "rok": 1951,
+   "rokDo": 1951,
+   "typ": "obszar",
+   "id": "dom-sikkim-1951",
+   "kat": "imp-dom",
+   "nazwa": "Sikkim",
+   "zaleznyOd": "Indie",
+   "status": "królestwo pod protektoratem Indii (traktat z 1950 r.)",
+   "kolor": "#ff8a65",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     750
+    ],
+    "przytnij": [
+     "sikkim"
+    ]
+   },
+   "panstwa": [
+    "Indie",
+    "Sikkim"
+   ],
+   "data": "stan na 31 grudnia 1951",
+   "opis": "Traktat z 1950 r. oddał Indiom politykę zagraniczną, obronę i łączność Sikkimu. Czogjal zachował władzę wewnętrzną."
   }
  ]
 }

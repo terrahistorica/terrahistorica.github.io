@@ -972,35 +972,6 @@
   {
    "rok": 1969,
    "rokDo": 1969,
-   "id": "hatay-1969",
-   "kat": "okupacja-europa-1969",
-   "typ": "obszar",
-   "nazwa": "Hatay",
-   "data": "stan na 31 grudnia 1969",
-   "zaleznyOd": "Turcja",
-   "status": "aneksja do Turcji (od lipca 1939 r.)",
-   "kolor": "#9e9e9e",
-   "geo": {
-    "gw": [
-     652
-    ],
-    "przytnij": [
-     "hatay"
-    ]
-   },
-   "opis": "Sandżak Aleksandretty, przyłączony do Turcji w 1939 r. jako prowincja Hatay, pozostawał częścią Turcji. Syria, która w 1946 r. uzyskała pełną niepodległość po wycofaniu wojsk francuskich, nie uznawała tej aneksji.",
-   "wzor": "jednolity",
-   "krycie": 0.5,
-   "panstwa": [
-    "Turcja",
-    "Francja"
-   ],
-   "rodzaj": "czesc",
-   "wladcaGw": 640
-  },
-  {
-   "rok": 1969,
-   "rokDo": 1969,
    "id": "gb-694-1969",
    "kat": "imp-gb",
    "typ": "obszar",
@@ -1135,36 +1106,6 @@
    "panstwa": [
     "Wielka Brytania"
    ]
-  },
-  {
-   "rok": 1969,
-   "rokDo": 1969,
-   "id": "jp-7351-1969",
-   "kat": "okupacja-azji-1969",
-   "typ": "obszar",
-   "nazwa": "Południowy Sachalin – włączony do ZSRR",
-   "data": "stan na 31 grudnia 1969",
-   "zaleznyOd": "ZSRR",
-   "status": "Południowy Sachalin pod zarządem ZSRR także po deklaracji radziecko-japońskiej z 1956 r.",
-   "kolor": "#9e9e9e",
-   "geo": {
-    "gw": [
-     7351
-    ],
-    "rok": 1945
-   },
-   "opis": "W grudniu weszła w życie wspólna deklaracja kończąca stan wojny i przywracająca stosunki dyplomatyczne. Porozumienie nie zmieniło administracji południowego Sachalinu.",
-   "wzor": "jednolity",
-   "krycie": 0.5,
-   "panstwa": [
-    "ZSRR",
-    "Japonia",
-    "Korea"
-   ],
-   "rodzaj": "czesc",
-   "wladcaGw": 365,
-   "panstwoGw": 740,
-   "kontur": null
   },
   {
    "rok": 1969,
@@ -1593,35 +1534,6 @@
   {
    "rok": 1969,
    "rokDo": 1969,
-   "id": "petsamo-1969",
-   "kat": "kontynuacyjna",
-   "typ": "obszar",
-   "nazwa": "Petsamo – przyłączone do ZSRR",
-   "data": "stan na 31 grudnia 1969",
-   "zaleznyOd": "ZSRR",
-   "status": "cesja na rzecz ZSRR – rozejm moskiewski (19 września 1944 r.), potwierdzona traktatem paryskim (10 lutego 1947 r.)",
-   "kolor": "#9e9e9e",
-   "geo": {
-    "gw": [
-     375
-    ],
-    "przytnij": [
-     "petsamo1944"
-    ]
-   },
-   "opis": "Obszar Petsamo z kopalniami niklu, odstąpiony ZSRR w rozejmie moskiewskim z września 1944 r., włączono do obwodu murmańskiego. Traktat pokojowy podpisany w Paryżu 10 lutego 1947 r. potwierdził cesję, a Finlandia utraciła dostęp do Oceanu Arktycznego.",
-   "wzor": "jednolity",
-   "krycie": 0.5,
-   "panstwa": [
-    "Finlandia",
-    "ZSRR"
-   ],
-   "rodzaj": "czesc",
-   "wladcaGw": 365
-  },
-  {
-   "rok": 1969,
-   "rokDo": 1969,
    "typ": "obszar",
    "id": "berlin-sektor-us-1969",
    "kat": "okupacja-niemiec-1969",
@@ -1828,31 +1740,6 @@
    "rokDo": 1969,
    "typ": "obszar",
    "data": "stan na 31 grudnia 1969",
-   "id": "drw-1969",
-   "kat": "okupacja-azji-1969",
-   "nazwa": "Demokratyczna Republika Wietnamu – strefa północna",
-   "status": "Demokratyczna Republika Wietnamu objęła w maju administrację Hajfongu i końcową część północnej strefy.",
-   "kolor": "#f48fb1",
-   "kontur": "#f8bbd0",
-   "geo": {
-    "gw": [
-     816
-    ]
-   },
-   "wzor": "jednolity",
-   "krycie": 0.3,
-   "panstwa": [
-    "Wietnam",
-    "Francja",
-    "Chiny"
-   ],
-   "opis": "Wojska Unii Francuskiej zakończyły wycofywanie z północy w maju. Tymczasowa linia demarkacyjna z 1954 r. nadal oddzielała strefy wietnamskie."
-  },
-  {
-   "rok": 1969,
-   "rokDo": 1969,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1969",
    "id": "su-290-1969",
    "kat": "imp-su",
    "nazwa": "Polska Rzeczpospolita Ludowa",
@@ -1925,196 +1812,6 @@
    "rokDo": 1969,
    "typ": "obszar",
    "data": "stan na 31 grudnia 1969",
-   "id": "wplyw-su-375-1969",
-   "kat": "wplywy-1969",
-   "nazwa": "Finlandia",
-   "zaleznyOd": "ZSRR (strefa wpływów)",
-   "status": "Finlandia związana układem o przyjaźni z ZSRR. Porkkala wróciła pod zarząd Finlandii w styczniu 1956 r.",
-   "kolor": "#e53935",
-   "geo": {
-    "gw": [
-     375
-    ],
-    "odejmij": [
-     "petsamo1944"
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Finlandia",
-    "ZSRR"
-   ],
-   "opis": "26 stycznia ZSRR zwrócił Finlandii teren dawnej dzierżawy w Porkkali. Dwustronny układ o przyjaźni nadal obowiązywał."
-  },
-  {
-   "rok": 1969,
-   "rokDo": 1969,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1969",
-   "id": "wplyw-us-840-1969",
-   "kat": "wplywy-1969",
-   "nazwa": "Filipiny",
-   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
-   "status": "Republika Filipin związana z USA traktatem o wzajemnej obronie obowiązującym od 27 sierpnia 1952 r.",
-   "kolor": "#9575cd",
-   "geo": {
-    "gw": [
-     840
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Filipiny",
-    "Stany Zjednoczone"
-   ],
-   "opis": "W sierpniu w Manili wymieniono dokumenty ratyfikacyjne traktatu z 1951 r. Porozumienie o bazach amerykańskich z 1947 r. nadal obowiązywało."
-  },
-  {
-   "rok": 1969,
-   "rokDo": 1969,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1969",
-   "id": "wplyw-us-670-1969",
-   "kat": "wplywy-1969",
-   "nazwa": "Arabia Saudyjska",
-   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
-   "status": "królestwo, partner USA w wydobyciu ropy",
-   "kolor": "#9575cd",
-   "geo": {
-    "gw": [
-     670
-    ],
-    "odejmij": [
-     "kuwejt"
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Arabia Saudyjska",
-    "Stany Zjednoczone"
-   ],
-   "opis": "Królestwo Ibn Sauda wiązało się z USA przez koncern Aramco i bazę lotniczą w Dhahranie, a w 1948 r. odkryto pole naftowe Ghawar, największe na świecie. Mimo wrogości wobec Izraela Ibn Saud wysłał do Palestyny tylko niewielki kontyngent i nie zerwał więzów z Waszyngtonem. Trwała budowa rurociągu Tapline do Libanu."
-  },
-  {
-   "rok": 1969,
-   "rokDo": 1969,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1969",
-   "id": "wplyw-us-640-1969",
-   "kat": "wplywy-1969",
-   "nazwa": "Turcja",
-   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
-   "status": "Turcja w NATO i w pakcie bagdadzkim od 1955 r.",
-   "kolor": "#9575cd",
-   "geo": {
-    "gw": [
-     640
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Turcja",
-    "Stany Zjednoczone",
-    "ZSRR"
-   ],
-   "opis": "Turcja zawarła z Irakiem układ obronny tworzący pakt bagdadzki. Jej dotychczasowe członkostwo w NATO nadal obowiązywało."
-  },
-  {
-   "rok": 1969,
-   "rokDo": 1969,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1969",
-   "id": "gb-830-1969",
-   "kat": "okupacja-azji-1969",
-   "nazwa": "Singapur – niepodległa republika",
-   "zaleznyOd": "Republika Singapuru",
-   "status": "Niepodległe państwo od 9 sierpnia 1965 r. po wystąpieniu z Federacji Malezji.",
-   "kolor": "#4d9763",
-   "geo": {
-    "gw": [
-     830
-    ]
-   },
-   "wzor": "jednolity",
-   "krycie": 0.75,
-   "panstwa": [
-    "Singapur"
-   ],
-   "opis": "Mapa bazowa od 1966 r. ponownie wydziela Singapur w osobnym obrysie."
-  },
-  {
-   "rok": 1969,
-   "rokDo": 1969,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1969",
-   "id": "wtt-strefa-a-1969",
-   "kat": "okupacja-europa-1969",
-   "nazwa": "Triest i dawna strefa A pod administracją Włoch",
-   "zaleznyOd": "Włochy",
-   "status": "Włoska administracja cywilna od października 1954 r. na podstawie memorandum londyńskiego.",
-   "kolor": "#b0bec5",
-   "kontur": null,
-   "geo": {
-    "gw": [
-     325,
-     345
-    ],
-    "przytnij": [
-     "wttA1947"
-    ]
-   },
-   "wzor": "jednolity",
-   "krycie": 0.5,
-   "rodzaj": null,
-   "wladcaGw": null,
-   "panstwa": [
-    "Włochy",
-    "Jugosławia"
-   ],
-   "opis": "Memorandum z 5 października zakończyło anglo-amerykański zarząd wojskowy. Włochy objęły administrację Triestu i większej części dawnej strefy A.",
-   "panstwoGw": null
-  },
-  {
-   "rok": 1969,
-   "rokDo": 1969,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1969",
-   "id": "wtt-strefa-b-1969",
-   "kat": "okupacja-europa-1969",
-   "nazwa": "Dawna strefa B Triestu pod administracją Jugosławii",
-   "zaleznyOd": "Jugosławia",
-   "status": "Jugosłowiańska administracja cywilna na podstawie memorandum londyńskiego.",
-   "kolor": "#b0bec5",
-   "kontur": null,
-   "geo": {
-    "gw": [
-     325,
-     345
-    ],
-    "przytnij": [
-     "wttB1947"
-    ]
-   },
-   "wzor": "jednolity",
-   "krycie": 0.5,
-   "rodzaj": null,
-   "wladcaGw": null,
-   "panstwa": [
-    "Włochy",
-    "Jugosławia"
-   ],
-   "opis": "Memorandum londyńskie zakończyło administrację wojskową i przewidziało niewielką korektę zasięgu obu stref. Końcowy status granicy uregulowano później.",
-   "panstwoGw": null
-  },
-  {
-   "rok": 1969,
-   "rokDo": 1969,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1969",
    "id": "su-310-1969",
    "kat": "imp-su",
    "nazwa": "Węgry",
@@ -2133,57 +1830,6 @@
     "ZSRR"
    ],
    "opis": "Rząd Imre Nagya ogłosił neutralność i wystąpienie z Układu Warszawskiego. Po radzieckiej interwencji władzę przejął rząd Kádára, który utrzymał Węgry w Układzie Warszawskim."
-  },
-  {
-   "rok": 1969,
-   "rokDo": 1969,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1969",
-   "id": "wplyw-us-350-1969",
-   "kat": "wplywy-1969",
-   "nazwa": "Grecja",
-   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
-   "status": "Królestwo Grecji w NATO od 18 lutego 1952 r.",
-   "kolor": "#9575cd",
-   "geo": {
-    "gw": [
-     350
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Grecja",
-    "Stany Zjednoczone",
-    "Wielka Brytania"
-   ],
-   "opis": "Grecja dołączyła do NATO wraz z Turcją. Kontynuowała współpracę wojskową ze Stanami Zjednoczonymi."
-  },
-  {
-   "rok": 1969,
-   "rokDo": 1969,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1969",
-   "id": "kaszmir-pakistanski-1969",
-   "kat": "podzial-indii-1969",
-   "nazwa": "Azad Kaszmir i Gilgit – pod kontrolą propakistańską (schematycznie)",
-   "status": "Obszar pod administracją pakistańską po wycofaniu wojsk na wcześniejsze pozycje zgodnie z deklaracją taszkencką.",
-   "kolor": "#43a047",
-   "kontur": "#a5d6a7",
-   "geo": {
-    "gw": [
-     7708
-    ],
-    "rok": 1948
-   },
-   "wzor": "pasy",
-   "krycie": 0.6,
-   "panstwa": [
-    "Pakistan",
-    "Indie"
-   ],
-   "opis": "Obrys przedstawia schematycznie linię rozejmową z 1949 r. Nie wytycza granicy porozumienia Chin z Pakistanem z 1963 r.",
-   "zaleznyOd": "Pakistan"
   },
   {
    "rok": 1969,
@@ -2311,69 +1957,19 @@
    "rokDo": 1969,
    "typ": "obszar",
    "data": "stan na 31 grudnia 1969",
-   "id": "wplyw-us-732-1969",
-   "kat": "wplywy-1969",
-   "nazwa": "Republika Korei",
-   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
-   "status": "Republika Korei na południe od linii rozejmu. Traktat obronny z USA obowiązuje od listopada 1954 r.",
-   "kolor": "#9575cd",
-   "geo": {
-    "gw": [
-     732
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Korea",
-    "Stany Zjednoczone"
-   ],
-   "opis": "Po wymianie dokumentów ratyfikacyjnych w Waszyngtonie układ obronny USA i Republiki Korei wszedł w życie 17 listopada."
-  },
-  {
-   "rok": 1969,
-   "rokDo": 1969,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1969",
-   "id": "kaszmir-indyjski-1969",
-   "kat": "podzial-indii-1969",
-   "nazwa": "Dżammu i Kaszmir – pod kontrolą Indii",
-   "zaleznyOd": "Indie",
-   "status": "Część Dżammu i Kaszmiru pod kontrolą Indii, o szczególnej pozycji ustrojowej sprecyzowanej w układzie delhijskim z 1952 r.",
-   "kolor": "#ff8a65",
-   "geo": {
-    "gw": [
-     7506
-    ],
-    "rok": 1948
-   },
-   "wzor": "pasy",
-   "krycie": 0.6,
-   "panstwa": [
-    "Indie",
-    "Pakistan"
-   ],
-   "opis": "Obrys przedstawia schematycznie linię rozejmową z 1949 r. Wycofanie do wcześniejszych pozycji po wojnie z 1965 r. przeprowadzono w lutym 1966 r."
-  },
-  {
-   "rok": 1969,
-   "rokDo": 1969,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1969",
    "id": "gaza-1969",
    "kat": "bliski-wschod-1969",
    "nazwa": "Strefa Gazy pod okupacją izraelską",
    "zaleznyOd": "Izrael (okupacja)",
    "status": "Strefa Gazy pozostawała od czerwca 1967 r. pod izraelską okupacją wojskową.",
-   "kolor": "#8a6ab0",
-   "kontur": "#90caf9",
+   "kolor": "#1e88e5",
    "geo": {
     "gw": [
      6511
     ],
     "rok": 1966
    },
-   "wzor": "pasy",
+   "wzor": "jednolity",
    "krycie": 0.5,
    "rodzaj": "okupacja",
    "wladcaGw": 666,
@@ -2395,18 +1991,14 @@
    "nazwa": "Zachodni Brzeg pod okupacją izraelską",
    "zaleznyOd": "Izrael (okupacja)",
    "status": "Zachodni Brzeg zdobyty przez Izrael w czerwcu 1967 r. znalazł się pod jego okupacją wojskową.",
-   "kolor": "#8a6ab0",
-   "kontur": null,
+   "kolor": "#1e88e5",
    "geo": {
     "gw": [
      6631
     ],
-    "rok": 1966,
-    "odejmij": [
-     "jerozolimaWschod1967"
-    ]
+    "rok": 1966
    },
-   "wzor": "pasy",
+   "wzor": "jednolity",
    "krycie": 0.5,
    "rodzaj": "okupacja",
    "wladcaGw": 666,
@@ -2452,83 +2044,6 @@
    "rokDo": 1969,
    "typ": "obszar",
    "data": "stan na 31 grudnia 1969",
-   "id": "roc-tajwan-1969",
-   "kat": "chiny-1969",
-   "nazwa": "Tajwan – siedziba rządu Republiki Chińskiej",
-   "zaleznyOd": "Republika Chińska",
-   "status": "Siedziba władz Republiki Chińskiej. Traktat obronny z USA wszedł w życie w marcu 1955 r.",
-   "kolor": "#3949ab",
-   "kontur": "#9fa8da",
-   "geo": {
-    "gw": [
-     713
-    ]
-   },
-   "wzor": "jednolity",
-   "krycie": 0.45,
-   "panstwa": [
-    "Chiny",
-    "Tajwan"
-   ],
-   "opis": "Wojska Republiki Chińskiej utrzymały Tajwan, Peskadory, Jinmen i Mazu. Po utracie Yijiangshan i ewakuacji Dachen pozycje u wybrzeży prowincji Zhejiang przejęła ChRL."
-  },
-  {
-   "rok": 1969,
-   "rokDo": 1969,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1969",
-   "id": "roc-wyspy-1969",
-   "kat": "chiny-1969",
-   "nazwa": "Jinmen – wyspa pod kontrolą Republiki Chińskiej",
-   "zaleznyOd": "Republika Chińska",
-   "status": "Jinmen pod kontrolą Republiki Chińskiej w trakcie drugiego kryzysu w cieśninie.",
-   "kolor": "#3949ab",
-   "kontur": "#9fa8da",
-   "geo": {
-    "gw": [
-     710
-    ],
-    "przytnij": [
-     "nacjonalisciJinmen1949"
-    ]
-   },
-   "wzor": "jednolity",
-   "krycie": 0.45,
-   "panstwa": [
-    "Chiny",
-    "Tajwan"
-   ],
-   "opis": "W sierpniu ChRL rozpoczęła ostrzał Jinmen. Republika Chińska utrzymywała zaopatrzenie wyspy, korzystając z pomocy USA."
-  },
-  {
-   "rok": 1969,
-   "rokDo": 1969,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1969",
-   "id": "nl-851-1969",
-   "kat": "okupacja-azji-1969",
-   "nazwa": "Irian Zachodni – prowincja Indonezji",
-   "zaleznyOd": "Indonezja",
-   "status": "W lipcu i sierpniu 1969 r. władze indonezyjskie przeprowadziły Akt Wolnego Wyboru wśród wyznaczonych przedstawicieli. Zgromadzenie Ogólne ONZ przyjęło do wiadomości raport sekretarza generalnego.",
-   "kolor": "#4d9763",
-   "geo": {
-    "gw": [
-     851
-    ]
-   },
-   "wzor": "jednolity",
-   "krycie": 0.75,
-   "panstwa": [
-    "Indonezja",
-    "Holandia"
-   ],
-   "opis": "Nakładka przedstawia faktyczną administrację Indonezji. Reprezentatywność i swoboda procedury były kwestionowane."
-  },
-  {
-   "rok": 1969,
-   "rokDo": 1969,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1969",
    "id": "dom-910-1969",
    "kat": "imp-dom",
    "nazwa": "Terytorium Papui i Nowej Gwinei",
@@ -2547,81 +2062,6 @@
     "Papua i Nowa Gwinea"
    ],
    "opis": "Ustawa australijskiego parlamentu z 1949 r. połączyła administracyjnie Terytorium Papui i powiernicze Terytorium Nowej Gwinei w jedno Terytorium Papui i Nowej Gwinei, zachowując odrębny status prawny obu części. Ośrodek administracyjny: Port Moresby."
-  },
-  {
-   "rok": 1969,
-   "rokDo": 1969,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1969",
-   "id": "tybet-chrl-1969",
-   "kat": "okupacja-azji-1969",
-   "nazwa": "Tybet – utworzenie Tybetańskiego Regionu Autonomicznego",
-   "zaleznyOd": "Chiny",
-   "status": "Tybetański Region Autonomiczny ustanowiono w ChRL we wrześniu 1965 r.",
-   "kolor": "#1e88e5",
-   "kontur": "#90caf9",
-   "wzor": "jednolity",
-   "krycie": 0.5,
-   "geo": {
-    "gw": [
-     711
-    ],
-    "rok": 1950
-   },
-   "panstwa": [
-    "Tybet",
-    "Chiny"
-   ],
-   "opis": "Schemat posługuje się historycznym obrysem Tybetu z mapy 1950. Dokładne granice nowej jednostki administracyjnej różniły się od tego obrysu."
-  },
-  {
-   "rok": 1969,
-   "rokDo": 1969,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1969",
-   "id": "erytrea-federacja-1969",
-   "kat": "afryka-1969",
-   "nazwa": "Erytrea – prowincja Etiopii po zniesieniu federacji",
-   "zaleznyOd": "Etiopia",
-   "status": "W listopadzie 1962 r. Etiopia zniosła federalną autonomię Erytrei i włączyła ją jako prowincję.",
-   "kolor": "#ff8a65",
-   "wzor": "jednolity",
-   "krycie": 0.75,
-   "geo": {
-    "gw": [
-     531
-    ],
-    "rok": 1952
-   },
-   "panstwa": [
-    "Erytrea",
-    "Etiopia"
-   ],
-   "opis": "Nakładka pokazuje granice byłej jednostki federacji, której status uległ zmianie."
-  },
-  {
-   "rok": 1969,
-   "rokDo": 1969,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1969",
-   "id": "panstwo-wietnamu-poludnie-1969",
-   "kat": "indochiny-1969",
-   "nazwa": "Republika Wietnamu – strefa południowa",
-   "zaleznyOd": "Władze Republiki Wietnamu",
-   "status": "Rząd Nguyễn Văn Thiệu walczył z siłami komunistycznymi. W czerwcu 1969 r. powstał konkurencyjny Tymczasowy Rząd Rewolucyjny Republiki Wietnamu Południowego.",
-   "kolor": "#4a7bd8",
-   "geo": {
-    "gw": [
-     817
-    ]
-   },
-   "wzor": "jednolity",
-   "krycie": 0.3,
-   "panstwa": [
-    "Wietnam",
-    "Francja"
-   ],
-   "opis": "Obrys przedstawia całe terytorium Republiki Wietnamu. Zależna od miejscowości i zmienna kontrola poszczególnych sił nie ma osobnych granic."
   },
   {
    "rok": 1969,
@@ -2655,162 +2095,6 @@
    "rok": 1969,
    "rokDo": 1969,
    "typ": "obszar",
-   "data": "stan na 31 grudnia 1969",
-   "id": "laos-neutralisci-pathet-1969",
-   "kat": "indochiny-1969",
-   "nazwa": "Laos – strefy Pathet Lao na północy (schematycznie)",
-   "zaleznyOd": "Pathet Lao i sprzymierzeńcy",
-   "status": "Pathet Lao utrzymało północne ośrodki, ale jesienią 1969 r. siły rządowe odzyskały większą część Równiny Dzbanów.",
-   "kolor": "#f48fb1",
-   "wzor": "jednolity",
-   "krycie": 0.4,
-   "geo": {
-    "gw": [
-     812
-    ],
-    "przytnij": [
-     "samNeua1953",
-     "phongsali1954"
-    ]
-   },
-   "panstwa": [
-    "Laos",
-    "Wietnam",
-    "ZSRR"
-   ],
-   "opis": "Pokazano orientacyjne strefy na północy. Równinę Dzbanów wydzielono ze względu na zmianę faktycznej kontroli."
-  },
-  {
-   "rok": 1969,
-   "rokDo": 1969,
-   "typ": "obszar",
-   "data": "1969",
-   "id": "jemen-rojalistyczny-1969",
-   "kat": "bliski-wschod-1969",
-   "nazwa": "Jemen Północny – ośrodki rojalistyczne na północy (schematycznie)",
-   "zaleznyOd": "Rojaliści imama Muhammada al-Badra",
-   "status": "Oblężenie Sany zakończyło się w lutym 1968 r. Rojaliści utrzymali część obszarów północnych i kontynuowali walkę.",
-   "kolor": "#b08d42",
-   "geo": {
-    "gw": [
-     678
-    ],
-    "przytnij": [
-     "jemenRojalisci1962"
-    ]
-   },
-   "wzor": "pasy",
-   "krycie": 0.48,
-   "panstwa": [
-    "Jemen Północny",
-    "Arabia Saudyjska"
-   ],
-   "opis": "Schemat obejmuje orientacyjny obszar aktywności rojalistów na północy po przerwaniu oblężenia."
-  },
-  {
-   "rok": 1969,
-   "rokDo": 1969,
-   "typ": "obszar",
-   "data": "1969",
-   "id": "malezja-federacja-1969",
-   "kat": "okupacja-azji-1969",
-   "nazwa": "Federacja Malezji – Malaje, Sabah i Sarawak",
-   "zaleznyOd": "Federacja Malezji",
-   "status": "Po odłączeniu Singapuru 9 sierpnia 1965 r. federacja obejmowała Malaje, Sabah i Sarawak.",
-   "kolor": "#5b87aa",
-   "geo": {
-    "gw": [
-     820
-    ]
-   },
-   "wzor": "jednolity",
-   "krycie": 0.55,
-   "panstwa": [
-    "Malezja",
-    "Malaje"
-   ],
-   "opis": "Mapa bazowa od 1966 r. oddziela Malaje, Sabah i Sarawak od niepodległego Singapuru."
-  },
-  {
-   "rok": 1969,
-   "rokDo": 1969,
-   "typ": "obszar",
-   "data": "1969",
-   "id": "rodezja-poludniowa-1969",
-   "kat": "afryka-1969",
-   "nazwa": "Rodezja – rząd Iana Smitha po jednostronnej deklaracji",
-   "zaleznyOd": "Rząd Iana Smitha (faktyczna kontrola)",
-   "status": "Rząd Iana Smitha sprawował faktyczną władzę. W maju 1968 r. Rada Bezpieczeństwa ONZ rozszerzyła sankcje wobec Rodezji.",
-   "kolor": "#ad8050",
-   "geo": {
-    "gw": [
-     552
-    ]
-   },
-   "wzor": "pasy",
-   "krycie": 0.55,
-   "panstwa": [
-    "Zimbabwe",
-    "Wielka Brytania"
-   ],
-   "opis": "Wielka Brytania utrzymała zwierzchnictwo prawne. Rząd Rodezji nie uzyskał uznania dzięki jednostronnej deklaracji."
-  },
-  {
-   "rok": 1969,
-   "rokDo": 1969,
-   "typ": "obszar",
-   "data": "1969",
-   "id": "tanzania-unia-1969",
-   "kat": "afryka-1969",
-   "nazwa": "Tanzania – unia Tanganiki i Zanzibaru",
-   "zaleznyOd": "Zjednoczona Republika Tanzanii",
-   "status": "Tanganika i Zanzibar utworzyły wspólne państwo 26 kwietnia 1964 r. Nazwa Tanzania weszła do użycia w tym samym roku.",
-   "kolor": "#4d9763",
-   "geo": {
-    "gw": [
-     510
-    ]
-   },
-   "wzor": "jednolity",
-   "krycie": 0.45,
-   "panstwa": [
-    "Tanzania",
-    "Tanganika",
-    "Zanzibar"
-   ],
-   "opis": "Wspólny obrys odzwierciedla unię. Zanzibar zachował autonomię wewnętrzną."
-  },
-  {
-   "rok": 1969,
-   "rokDo": 1969,
-   "typ": "obszar",
-   "data": "1969",
-   "id": "kokkina-enklawa-1969",
-   "kat": "bliski-wschod-1969",
-   "nazwa": "Cypr – enklawa tureckocypryjska w Kokkina (schematycznie)",
-   "zaleznyOd": "Lokalne władze tureckocypryjskie",
-   "status": "Po walkach w Tyllirii w sierpniu 1964 r. enklawa tureckocypryjska w tym rejonie ograniczała się do Kokkina.",
-   "kolor": "#b58a4c",
-   "geo": {
-    "gw": [
-     352
-    ],
-    "przytnij": [
-     "kokkina1964"
-    ]
-   },
-   "wzor": "pasy",
-   "krycie": 0.65,
-   "panstwa": [
-    "Cypr",
-    "Turcja"
-   ],
-   "opis": "Nakładka orientacyjnie wskazuje wieś i jej najbliższe otoczenie na obszarze Republiki Cypryjskiej."
-  },
-  {
-   "rok": 1969,
-   "rokDo": 1969,
-   "typ": "obszar",
    "data": "1969",
    "id": "synaj-okupowany-1969",
    "kat": "bliski-wschod-1969",
@@ -2820,7 +2104,7 @@
    "rodzaj": "okupacja",
    "wladcaGw": 666,
    "panstwoGw": 651,
-   "kolor": "#8a6ab0",
+   "kolor": "#1e88e5",
    "geo": {
     "gw": [
      651
@@ -2835,8 +2119,8 @@
      }
     ]
    },
-   "wzor": "pasy",
-   "krycie": 0.65,
+   "wzor": "jednolity",
+   "krycie": 0.5,
    "panstwa": [
     "Egipt",
     "Izrael"
@@ -2856,7 +2140,7 @@
    "rodzaj": "okupacja",
    "wladcaGw": 666,
    "panstwoGw": 652,
-   "kolor": "#8a6ab0",
+   "kolor": "#1e88e5",
    "geo": {
     "gw": [
      652
@@ -2871,119 +2155,13 @@
      }
     ]
    },
-   "wzor": "pasy",
-   "krycie": 0.65,
+   "wzor": "jednolity",
+   "krycie": 0.5,
    "panstwa": [
     "Syria",
     "Izrael"
    ],
    "opis": "Obrys wyznacza różnica geometrii Syrii w GW z 1966 i 1967 r. Pokazuje przybliżony zasięg okupacji."
-  },
-  {
-   "rok": 1969,
-   "rokDo": 1969,
-   "typ": "obszar",
-   "data": "czerwiec 1969 r.",
-   "id": "jerozolima-wschodnia-1969",
-   "kat": "bliski-wschod-1969",
-   "nazwa": "Jerozolima Wschodnia – rozszerzenie izraelskiej administracji (schematycznie)",
-   "zaleznyOd": "Izrael (faktyczna administracja)",
-   "status": "Pod koniec czerwca 1967 r. Izrael rozszerzył stosowanie swojego prawa i administracji na Jerozolimę Wschodnią i okolicę. Zgromadzenie Ogólne ONZ wezwało do cofnięcia tych działań.",
-   "kolor": "#ab779c",
-   "geo": {
-    "gw": [
-     6631
-    ],
-    "rok": 1966,
-    "przytnij": [
-     "jerozolimaWschod1967"
-    ]
-   },
-   "wzor": "pasy",
-   "krycie": 0.7,
-   "panstwa": [
-    "Palestyna",
-    "Izrael",
-    "Jordania"
-   ],
-   "opis": "Przybliżony zasięg aktu administracyjnego w granicach obrysu Zachodniego Brzegu według GW z 1966 r."
-  },
-  {
-   "rok": 1969,
-   "rokDo": 1969,
-   "typ": "obszar",
-   "data": "1969",
-   "id": "biafra-secesja-1969",
-   "kat": "afryka-1969",
-   "nazwa": "Biafra – główny obszar secesji (schematycznie)",
-   "zaleznyOd": "Władze Chukwuemeki Odumegwu Ojukwu",
-   "status": "Wojska federalne zajęły Umuahię w kwietniu. U schyłku roku obszar Biafry ograniczył się do rejonu Owerri, Orlu i Uli.",
-   "kolor": "#b77b45",
-   "geo": {
-    "gw": [
-     475
-    ],
-    "przytnij": [
-     "biafraRdzen1969"
-    ]
-   },
-   "wzor": "pasy",
-   "krycie": 0.65,
-   "panstwa": [
-    "Nigeria"
-   ],
-   "opis": "Jest to orientacyjny obrys głównego obszaru secesji przed upadkiem Biafry w styczniu 1970 r. Linia frontu w grudniu szybko się zmieniała."
-  },
-  {
-   "rok": 1969,
-   "rokDo": 1969,
-   "typ": "obszar",
-   "data": "30 listopada 1969 r.",
-   "id": "jemen-poludniowy-niepodlegly-1969",
-   "kat": "bliski-wschod-1969",
-   "nazwa": "Ludowa Republika Jemenu Południowego",
-   "zaleznyOd": "Ludowa Republika Jemenu Południowego",
-   "status": "Po zakończeniu brytyjskiego zwierzchnictwa 30 listopada 1967 r. Aden i pozostałe terytoria utworzyły niepodległe państwo.",
-   "kolor": "#4d9763",
-   "geo": {
-    "gw": [
-     680
-    ]
-   },
-   "wzor": "jednolity",
-   "krycie": 0.5,
-   "panstwa": [
-    "Jemen Południowy",
-    "Wielka Brytania"
-   ],
-   "opis": "Mapa bazowa od 1968 r. ma osobny kod niepodległego Jemenu Południowego. Obrys nie wydziela przybrzeżnych wysp."
-  },
-  {
-   "rok": 1969,
-   "rokDo": 1969,
-   "typ": "obszar",
-   "data": "1969",
-   "id": "rownina-dzbanow-rzadowa-1969",
-   "kat": "indochiny-1969",
-   "nazwa": "Laos – Równina Dzbanów po ofensywie sił rządowych (schematycznie)",
-   "zaleznyOd": "Siły Królestwa Laosu i oddziały Vang Pao",
-   "status": "Podczas ofensywy w drugiej połowie 1969 r. siły rządowe zajęły znaczną część Równiny Dzbanów. Pathet Lao i wojska północnowietnamskie ponownie ruszyły do ofensywy w 1970 r.",
-   "kolor": "#8c9255",
-   "geo": {
-    "gw": [
-     812
-    ],
-    "przytnij": [
-     "rowninaDzbanow1961"
-    ]
-   },
-   "wzor": "pasy",
-   "krycie": 0.55,
-   "panstwa": [
-    "Laos",
-    "Wietnam"
-   ],
-   "opis": "Maska pokazuje w przybliżeniu obszar równiny, gdzie zmieniła się kontrola."
   },
   {
    "rok": 1969,
@@ -3163,6 +2341,130 @@
     "Surinam",
     "Holandia"
    ]
+  },
+  {
+   "rok": 1969,
+   "rokDo": 1969,
+   "typ": "obszar",
+   "id": "gb-692-1969",
+   "kat": "imp-gb",
+   "nazwa": "Bahrajn",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "szejkanat pod ochroną brytyjską (układy z 1880 i 1892 r.)",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     692
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Bahrajn"
+   ],
+   "data": "stan na 31 grudnia 1969",
+   "opis": "Na mocy układów z 1880 i 1892 r. Wielka Brytania prowadziła politykę zagraniczną Bahrajnu. Władzę wewnętrzną sprawowała dynastia Al Chalifa. Od 1932 r. wydobywano tu ropę naftową."
+  },
+  {
+   "rok": 1969,
+   "rokDo": 1969,
+   "typ": "obszar",
+   "id": "dk-3901-1969",
+   "kat": "imp-dk",
+   "nazwa": "Grenlandia",
+   "zaleznyOd": "Dania",
+   "status": "część Królestwa Danii (od 1953 r.)",
+   "kolor": "#c2185b",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     3901
+    ]
+   },
+   "panstwa": [
+    "Dania",
+    "Grenlandia"
+   ],
+   "data": "stan na 31 grudnia 1969",
+   "opis": "Konstytucja Danii z 1953 r. zniosła status kolonii i włączyła Grenlandię do królestwa. Na wyspie działały amerykańskie bazy wojskowe, m.in. Thule."
+  },
+  {
+   "rok": 1969,
+   "rokDo": 1969,
+   "typ": "obszar",
+   "id": "gb-2001-1969",
+   "kat": "imp-gb",
+   "nazwa": "Falklandy",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska (od 1833 r.), sporna z Argentyną",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     2001
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Argentyna"
+   ],
+   "data": "stan na 31 grudnia 1969",
+   "opis": "Wielka Brytania zarządza wyspami od 1833 r., a Argentyna uznaje je za swoje terytorium pod nazwą Malwiny."
+  },
+  {
+   "rok": 1969,
+   "rokDo": 1969,
+   "typ": "obszar",
+   "id": "gb-935-1969",
+   "kat": "imp-gb",
+   "nazwa": "Nowe Hebrydy",
+   "zaleznyOd": "Wielka Brytania i Francja",
+   "status": "kondominium brytyjsko-francuskie (od 1906 r.)",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     935
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Francja",
+    "Vanuatu"
+   ],
+   "data": "stan na 31 grudnia 1969",
+   "opis": "Wyspami wspólnie zarządzały Wielka Brytania i Francja, utrzymując osobne administracje, sądy i szkoły."
+  },
+  {
+   "rok": 1969,
+   "rokDo": 1969,
+   "typ": "obszar",
+   "id": "dom-sikkim-1969",
+   "kat": "imp-dom",
+   "nazwa": "Sikkim",
+   "zaleznyOd": "Indie",
+   "status": "królestwo pod protektoratem Indii (traktat z 1950 r.)",
+   "kolor": "#ff8a65",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     750
+    ],
+    "przytnij": [
+     "sikkim"
+    ]
+   },
+   "panstwa": [
+    "Indie",
+    "Sikkim"
+   ],
+   "data": "stan na 31 grudnia 1969",
+   "opis": "Traktat z 1950 r. oddał Indiom politykę zagraniczną, obronę i łączność Sikkimu. Czogjal zachował władzę wewnętrzną."
   }
  ]
 }

@@ -1,0 +1,8 @@
+usun ff-522-1976
+edytuj wtt-strefa-a-1976 {"nazwa":"Triest i dawna strefa A we Włoszech","status":"Traktat z Osimo, obowiązujący od 1977 r., potwierdził granicę włosko-jugosłowiańską."}
+edytuj wtt-strefa-b-1976 {"nazwa":"Dawna strefa B Triestu w Jugosławii","status":"Traktat z Osimo, obowiązujący od 1977 r., potwierdził przynależność do Jugosławii."}
+edytuj us-strefa-kanału-panamskiego-1976 {"status":"Strefa pozostawała pod zarządem USA. Traktaty z września 1977 r. przewidywały zniesienie strefy w 1979 r. i późniejsze przekazanie kanału."}
+edytuj pt-860-1976 {"geo":{"gw":[860],"rok":1976,"odejmij":["timorDili1975","timorBaucau1975"]},"opis":"Mapa bazowa scaliła Timor Wschodni z Indonezją. Użyto ostatniego osobnego obrysu GW i zachowano rozróżnienie między aneksją a oporem."}
+edytuj timor-kontrola-indonezja-1976 {"geo":{"gw":[860],"rok":1976,"przytnij":["timorDili1975","timorBaucau1975"]}}
+edytuj erytrea-federacja-1976 {"status":"Etiopia nadal uważała Erytreę za prowincję. Fronty niepodległościowe przejęły część terytorium, a władze etiopskie utrzymały m.in. Asmarę i port Assab.","opis":"Obrys dawnej prowincji, bez szczegółowych linii kontroli z wojny erytrejskiej."}
+dodaj {"data":"1977","id":"ogaden-kontrola-somalijska-1977","kat":"afryka-1977","nazwa":"Ogaden – główna strefa zajęta przez siły somalijskie (schematycznie)","zaleznyOd":"Somalia i Front Wyzwolenia Somalii Zachodniej","status":"W 1977 r. siły somalijskie zajęły znaczną część Ogadenu, w tym rejon Dżidżigi. Harar i Dire Dawa pozostały pod kontrolą Etiopii.","kolor":"#aa7758","geo":{"gw":[530],"przytnij":["ogaden1977"]},"wzor":"pasy","krycie":0.6,"panstwa":["Etiopia","Somalia"],"opis":"Maska nie odtwarza szczegółowych linii frontu. Pokazuje główny obszar działań w obrębie Etiopii."}

@@ -254,6 +254,12 @@
    "nadrzedna": "nad-dyplomacja"
   },
   {
+   "id": "imp-dk",
+   "nazwa": "Terytoria zależne Danii",
+   "opis": "Grenlandia – do 1953 r. kolonia Danii, potem część królestwa z autonomią od 1979 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
    "id": "imp-us",
    "nazwa": "Terytoria zależne USA",
    "opis": "Terytoria, wspólnota i strefa kanału zależne od Stanów Zjednoczonych.",
@@ -872,12 +878,6 @@
    "nadrzedna": "nad-wojsko"
   },
   {
-   "id": "wplywy-1946",
-   "nazwa": "Strefy wpływów mocarstw 1946",
-   "opis": "Kraje formalnie niepodległe, ale pozostające w orbicie wpływów ZSRR, Wielkiej Brytanii i Stanów Zjednoczonych, oraz obszary kontrolowane przez komunistów chińskich pod koniec 1946 roku.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
    "id": "chiny-1947",
    "nazwa": "Chiny w 1947 r.",
    "opis": "Zdobycie Yan’anu przez nacjonalistów, ofensywy Lin Biao w Mandżurii, przejście armii Liu Bochenga przez Żółtą Rzekę i marsz w góry Dabie, bitwy w Shandongu oraz zdobycie Shijiazhuangu w 1947 roku.",
@@ -935,12 +935,6 @@
    "id": "podzial-indii-1947",
    "nazwa": "Podział Indii Brytyjskich 1947",
    "opis": "Pakistan oddzielony od Indii 15 sierpnia 1947 r., sporny Kaszmir oraz Hajdarabad, który nie przystąpił do żadnego z dominiów, pod koniec 1947 roku.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "wplywy-1947",
-   "nazwa": "Strefy wpływów mocarstw 1947",
-   "opis": "Kraje formalnie niepodległe, ale pozostające w orbicie wpływów ZSRR, Wielkiej Brytanii i Stanów Zjednoczonych, oraz obszary kontrolowane przez komunistów chińskich i greckich pod koniec 1947 roku.",
    "nadrzedna": "nad-dyplomacja"
   },
   {
@@ -1403,12 +1397,6 @@
    "id": "podzial-indii-1948",
    "nazwa": "Kaszmir podzielony linią frontu 1948",
    "opis": "Części księstwa Dżammu i Kaszmir kontrolowane przez Indie oraz przez Azad Kaszmir i Pakistan pod koniec 1948 roku.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "wplywy-1948",
-   "nazwa": "Strefy wpływów mocarstw 1948",
-   "opis": "Kraje formalnie niepodległe, ale pozostające w orbicie wpływów ZSRR, Wielkiej Brytanii i Stanów Zjednoczonych, oraz obszary kontrolowane przez komunistów chińskich i greckich pod koniec 1948 roku.",
    "nadrzedna": "nad-dyplomacja"
   },
   {
@@ -1880,18 +1868,6 @@
    "nadrzedna": "nad-dyplomacja"
   },
   {
-   "id": "podzial-indii-1949",
-   "nazwa": "Kaszmir po rozejmie 1949",
-   "opis": "Części księstwa Dżammu i Kaszmir kontrolowane przez Indie oraz przez Azad Kaszmir i Pakistan według linii przerwania ognia z 1949 roku.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "wplywy-1949",
-   "nazwa": "Strefy wpływów mocarstw 1949",
-   "opis": "Kraje formalnie niepodległe, ale pozostające w orbicie wpływów ZSRR, Wielkiej Brytanii i Stanów Zjednoczonych pod koniec 1949 roku.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
    "id": "afryka-1949",
    "nazwa": "Dawne kolonie włoskie 1949",
    "opis": "Libia, Erytrea i Somali pod brytyjską i francuską administracją wojskową, o których przyszłości zdecydowało Zgromadzenie Ogólne ONZ 21 listopada 1949 roku.",
@@ -1931,18 +1907,6 @@
    "id": "okupacja-niemiec-1950",
    "nazwa": "Okupacja Niemiec i Austrii w 1950 r.",
    "opis": "Statut okupacyjny RFN, status Saary i sektory Berlina oraz strefy okupacyjne Austrii.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "podzial-indii-1950",
-   "nazwa": "Kaszmir po podziale Indii",
-   "opis": "Obszary kontrolowane przez Indie i Pakistan po rozejmie i wytyczeniu linii przerwania ognia w 1949 r.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "wplywy-1950",
-   "nazwa": "Strefy wpływów w 1950 r.",
-   "opis": "Zależności polityczne i wojskowe utrzymane w Europie, Azji i na Bliskim Wschodzie.",
    "nadrzedna": "nad-dyplomacja"
   },
   {
@@ -2217,8 +2181,8 @@
   },
   {
    "id": "konflikty-1971",
-   "nazwa": "Konflikty i działania zbrojne 1971",
-   "opis": "Konflikty i działania zbrojne w kalendarium roku 1971.",
+   "nazwa": "Wojny i konflikty (1971)",
+   "opis": "Wojny i konflikty w 1971 r.",
    "nadrzedna": "nad-wojsko"
   },
   {
@@ -2229,8 +2193,8 @@
   },
   {
    "id": "dyplomacja-1971",
-   "nazwa": "Polityka i dyplomacja 1971",
-   "opis": "Polityka i dyplomacja w kalendarium roku 1971.",
+   "nazwa": "Dyplomacja i zmiany ustrojowe (1971)",
+   "opis": "Dyplomacja i zmiany ustrojowe w 1971 r.",
    "nadrzedna": "nad-dyplomacja"
   },
   {
@@ -2265,14 +2229,14 @@
   },
   {
    "id": "dyplomacja-1972",
-   "nazwa": "Polityka i dyplomacja 1972",
-   "opis": "Polityka i dyplomacja w kalendarium roku 1972.",
+   "nazwa": "Dyplomacja i zmiany ustrojowe (1972)",
+   "opis": "Dyplomacja i zmiany ustrojowe w 1972 r.",
    "nadrzedna": "nad-dyplomacja"
   },
   {
    "id": "konflikty-1972",
-   "nazwa": "Konflikty i działania zbrojne 1972",
-   "opis": "Konflikty i działania zbrojne w kalendarium roku 1972.",
+   "nazwa": "Wojny i konflikty (1972)",
+   "opis": "Wojny i konflikty w 1972 r.",
    "nadrzedna": "nad-wojsko"
   },
   {
@@ -2313,8 +2277,8 @@
   },
   {
    "id": "dyplomacja-1973",
-   "nazwa": "Polityka i dyplomacja 1973",
-   "opis": "Polityka i dyplomacja w kalendarium roku 1973.",
+   "nazwa": "Dyplomacja i zmiany ustrojowe (1973)",
+   "opis": "Dyplomacja i zmiany ustrojowe w 1973 r.",
    "nadrzedna": "nad-dyplomacja"
   },
   {
@@ -2349,8 +2313,8 @@
   },
   {
    "id": "konflikty-1973",
-   "nazwa": "Konflikty i działania zbrojne 1973",
-   "opis": "Konflikty i działania zbrojne w kalendarium roku 1973.",
+   "nazwa": "Wojny i konflikty (1973)",
+   "opis": "Wojny i konflikty w 1973 r.",
    "nadrzedna": "nad-wojsko"
   },
   {
@@ -2367,8 +2331,8 @@
   },
   {
    "id": "dyplomacja-1974",
-   "nazwa": "Polityka i dyplomacja 1974",
-   "opis": "Polityka i dyplomacja w kalendarium roku 1974.",
+   "nazwa": "Dyplomacja i zmiany ustrojowe (1974)",
+   "opis": "Dyplomacja i zmiany ustrojowe w 1974 r.",
    "nadrzedna": "nad-dyplomacja"
   },
   {
@@ -2385,8 +2349,8 @@
   },
   {
    "id": "konflikty-1974",
-   "nazwa": "Konflikty i działania zbrojne 1974",
-   "opis": "Konflikty i działania zbrojne w kalendarium roku 1974.",
+   "nazwa": "Wojny i konflikty (1974)",
+   "opis": "Wojny i konflikty w 1974 r.",
    "nadrzedna": "nad-wojsko"
   },
   {
@@ -2403,8 +2367,8 @@
   },
   {
    "id": "dyplomacja-1975",
-   "nazwa": "Polityka i dyplomacja 1975",
-   "opis": "Polityka i dyplomacja w kalendarium roku 1975.",
+   "nazwa": "Dyplomacja i zmiany ustrojowe (1975)",
+   "opis": "Dyplomacja i zmiany ustrojowe w 1975 r.",
    "nadrzedna": "nad-dyplomacja"
   },
   {
@@ -2415,8 +2379,8 @@
   },
   {
    "id": "konflikty-1975",
-   "nazwa": "Konflikty i działania zbrojne 1975",
-   "opis": "Konflikty i działania zbrojne w kalendarium roku 1975.",
+   "nazwa": "Wojny i konflikty (1975)",
+   "opis": "Wojny i konflikty w 1975 r.",
    "nadrzedna": "nad-wojsko"
   },
   {
@@ -2451,8 +2415,8 @@
   },
   {
    "id": "dyplomacja-1976",
-   "nazwa": "Polityka i dyplomacja 1976",
-   "opis": "Polityka i dyplomacja w kalendarium roku 1976.",
+   "nazwa": "Dyplomacja i zmiany ustrojowe (1976)",
+   "opis": "Dyplomacja i zmiany ustrojowe w 1976 r.",
    "nadrzedna": "nad-dyplomacja"
   },
   {
@@ -2463,8 +2427,8 @@
   },
   {
    "id": "konflikty-1976",
-   "nazwa": "Konflikty i działania zbrojne 1976",
-   "opis": "Konflikty i działania zbrojne w kalendarium roku 1976.",
+   "nazwa": "Wojny i konflikty (1976)",
+   "opis": "Wojny i konflikty w 1976 r.",
    "nadrzedna": "nad-wojsko"
   },
   {
@@ -2505,14 +2469,14 @@
   },
   {
    "id": "dyplomacja-1977",
-   "nazwa": "Polityka i dyplomacja 1977",
-   "opis": "Polityka i dyplomacja w kalendarium roku 1977.",
+   "nazwa": "Dyplomacja i zmiany ustrojowe (1977)",
+   "opis": "Dyplomacja i zmiany ustrojowe w 1977 r.",
    "nadrzedna": "nad-dyplomacja"
   },
   {
    "id": "konflikty-1977",
-   "nazwa": "Konflikty i działania zbrojne 1977",
-   "opis": "Konflikty i działania zbrojne w kalendarium roku 1977.",
+   "nazwa": "Wojny i konflikty (1977)",
+   "opis": "Wojny i konflikty w 1977 r.",
    "nadrzedna": "nad-wojsko"
   },
   {
@@ -2553,8 +2517,8 @@
   },
   {
    "id": "dyplomacja-1978",
-   "nazwa": "Polityka i dyplomacja 1978",
-   "opis": "Polityka i dyplomacja w kalendarium roku 1978.",
+   "nazwa": "Dyplomacja i zmiany ustrojowe (1978)",
+   "opis": "Dyplomacja i zmiany ustrojowe w 1978 r.",
    "nadrzedna": "nad-dyplomacja"
   },
   {
@@ -2583,8 +2547,8 @@
   },
   {
    "id": "konflikty-1978",
-   "nazwa": "Konflikty i działania zbrojne 1978",
-   "opis": "Konflikty i działania zbrojne w kalendarium roku 1978.",
+   "nazwa": "Wojny i konflikty (1978)",
+   "opis": "Wojny i konflikty w 1978 r.",
    "nadrzedna": "nad-wojsko"
   },
   {
@@ -2601,14 +2565,14 @@
   },
   {
    "id": "dyplomacja-1979",
-   "nazwa": "Polityka i dyplomacja 1979",
-   "opis": "Polityka i dyplomacja w kalendarium roku 1979.",
+   "nazwa": "Dyplomacja i zmiany ustrojowe (1979)",
+   "opis": "Dyplomacja i zmiany ustrojowe w 1979 r.",
    "nadrzedna": "nad-dyplomacja"
   },
   {
    "id": "konflikty-1979",
-   "nazwa": "Konflikty i działania zbrojne 1979",
-   "opis": "Konflikty i działania zbrojne w kalendarium roku 1979.",
+   "nazwa": "Wojny i konflikty (1979)",
+   "opis": "Wojny i konflikty w 1979 r.",
    "nadrzedna": "nad-wojsko"
   },
   {
@@ -2655,8 +2619,8 @@
   },
   {
    "id": "dyplomacja-1980",
-   "nazwa": "Polityka i dyplomacja 1980",
-   "opis": "Polityka i dyplomacja w kalendarium roku 1980.",
+   "nazwa": "Dyplomacja i zmiany ustrojowe (1980)",
+   "opis": "Dyplomacja i zmiany ustrojowe w 1980 r.",
    "nadrzedna": "nad-dyplomacja"
   },
   {
@@ -2673,8 +2637,8 @@
   },
   {
    "id": "konflikty-1980",
-   "nazwa": "Konflikty i działania zbrojne 1980",
-   "opis": "Konflikty i działania zbrojne w kalendarium roku 1980.",
+   "nazwa": "Wojny i konflikty (1980)",
+   "opis": "Wojny i konflikty w 1980 r.",
    "nadrzedna": "nad-wojsko"
   },
   {
@@ -2738,18 +2702,6 @@
    "nadrzedna": "nad-dyplomacja"
   },
   {
-   "id": "podzial-indii-1951",
-   "nazwa": "Kaszmir po podziale Indii",
-   "opis": "Obszary pod kontrolą Indii i Pakistanu po wytyczeniu linii przerwania ognia w 1949 r.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "wplywy-1951",
-   "nazwa": "Strefy wpływów w 1951 r.",
-   "opis": "Zależności polityczne i wojskowe w Europie, Azji i na Bliskim Wschodzie.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
    "id": "indochiny-1951",
    "nazwa": "Wojna indochińska w 1951 r.",
    "opis": "Działania wojsk francuskich i Viet Minhu na północy Wietnamu.",
@@ -2768,12 +2720,6 @@
    "nadrzedna": "nad-dyplomacja"
   },
   {
-   "id": "chiny-1952",
-   "nazwa": "Chiny, Tajwan i Tybet w 1952 r.",
-   "opis": "Obszary kontroli i ruchy wojsk w Chinach, Tybecie i wokół Tajwanu.",
-   "nadrzedna": "nad-wojsko"
-  },
-  {
    "id": "okupacja-azji-1952",
    "nazwa": "Okupacje i obszary kontroli w Azji w 1952 r.",
    "opis": "Administracje i obszary kontroli w Azji.",
@@ -2789,18 +2735,6 @@
    "id": "okupacja-niemiec-1952",
    "nazwa": "Niemcy i Austria pod nadzorem alianckim w 1952 r.",
    "opis": "Status Niemiec, Saary i sektory Berlina oraz administracja Austrii.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "podzial-indii-1952",
-   "nazwa": "Kaszmir po podziale Indii w 1952 r.",
-   "opis": "Obszary pod kontrolą Indii i Pakistanu.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "wplywy-1952",
-   "nazwa": "Strefy wpływów w 1952 r.",
-   "opis": "Zależności polityczne i wojskowe.",
    "nadrzedna": "nad-dyplomacja"
   },
   {
@@ -2822,12 +2756,6 @@
    "nadrzedna": "nad-dyplomacja"
   },
   {
-   "id": "chiny-1953",
-   "nazwa": "Chiny, Tajwan i Tybet w 1953 r.",
-   "opis": "Obszary kontroli i ruchy wojsk w Chinach, Tybecie i wokół Tajwanu.",
-   "nadrzedna": "nad-wojsko"
-  },
-  {
    "id": "okupacja-azji-1953",
    "nazwa": "Okupacje i obszary kontroli w Azji w 1953 r.",
    "opis": "Administracje i obszary kontroli w Azji.",
@@ -2843,18 +2771,6 @@
    "id": "okupacja-niemiec-1953",
    "nazwa": "Niemcy i Austria pod nadzorem alianckim w 1953 r.",
    "opis": "Status Niemiec, Saary i sektory Berlina oraz administracja Austrii.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "podzial-indii-1953",
-   "nazwa": "Kaszmir po podziale Indii w 1953 r.",
-   "opis": "Obszary pod kontrolą Indii i Pakistanu.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "wplywy-1953",
-   "nazwa": "Strefy wpływów w 1953 r.",
-   "opis": "Zależności polityczne i wojskowe.",
    "nadrzedna": "nad-dyplomacja"
   },
   {
@@ -2876,39 +2792,15 @@
    "nadrzedna": "nad-dyplomacja"
   },
   {
-   "id": "chiny-1954",
-   "nazwa": "Chiny, Tajwan i Tybet w 1954 r.",
-   "opis": "Obszary kontroli i ruchy wojsk w Chinach, Tybecie i wokół Tajwanu.",
-   "nadrzedna": "nad-wojsko"
-  },
-  {
    "id": "okupacja-azji-1954",
    "nazwa": "Okupacje i obszary kontroli w Azji w 1954 r.",
    "opis": "Administracje i obszary kontroli w Azji.",
    "nadrzedna": "nad-dyplomacja"
   },
   {
-   "id": "okupacja-europa-1954",
-   "nazwa": "Okupacje i zmiany terytorialne w Europie w 1954 r.",
-   "opis": "Administracje i rozstrzygnięcia terytorialne w Europie.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
    "id": "okupacja-niemiec-1954",
    "nazwa": "Niemcy i Austria pod nadzorem alianckim w 1954 r.",
    "opis": "Status Niemiec, Saary i sektory Berlina oraz administracja Austrii.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "podzial-indii-1954",
-   "nazwa": "Kaszmir po podziale Indii w 1954 r.",
-   "opis": "Obszary pod kontrolą Indii i Pakistanu.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "wplywy-1954",
-   "nazwa": "Strefy wpływów w 1954 r.",
-   "opis": "Zależności polityczne i wojskowe.",
    "nadrzedna": "nad-dyplomacja"
   },
   {
@@ -2942,27 +2834,9 @@
    "nadrzedna": "nad-dyplomacja"
   },
   {
-   "id": "okupacja-europa-1955",
-   "nazwa": "Okupacje i zmiany terytorialne w Europie w 1955 r.",
-   "opis": "Administracje i rozstrzygnięcia terytorialne w Europie.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
    "id": "okupacja-niemiec-1955",
    "nazwa": "Niemcy i Austria pod nadzorem alianckim w 1955 r.",
    "opis": "Status Niemiec, Saary i sektory Berlina oraz administracja Austrii.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "podzial-indii-1955",
-   "nazwa": "Kaszmir po podziale Indii w 1955 r.",
-   "opis": "Obszary pod kontrolą Indii i Pakistanu.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "wplywy-1955",
-   "nazwa": "Strefy wpływów w 1955 r.",
-   "opis": "Zależności polityczne i wojskowe.",
    "nadrzedna": "nad-dyplomacja"
   },
   {
@@ -2984,39 +2858,15 @@
    "nadrzedna": "nad-dyplomacja"
   },
   {
-   "id": "chiny-1956",
-   "nazwa": "Chiny, Tajwan i Tybet w 1956 r.",
-   "opis": "Obszary kontroli i ruchy wojsk w Chinach, Tybecie i wokół Tajwanu.",
-   "nadrzedna": "nad-wojsko"
-  },
-  {
    "id": "okupacja-azji-1956",
    "nazwa": "Okupacje i obszary kontroli w Azji w 1956 r.",
    "opis": "Administracje i obszary kontroli w Azji.",
    "nadrzedna": "nad-dyplomacja"
   },
   {
-   "id": "okupacja-europa-1956",
-   "nazwa": "Okupacje i zmiany terytorialne w Europie w 1956 r.",
-   "opis": "Administracje i rozstrzygnięcia terytorialne w Europie.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
    "id": "okupacja-niemiec-1956",
    "nazwa": "Niemcy i Austria pod nadzorem alianckim w 1956 r.",
    "opis": "Status Niemiec, Saary i sektory Berlina oraz administracja Austrii.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "podzial-indii-1956",
-   "nazwa": "Kaszmir po podziale Indii w 1956 r.",
-   "opis": "Obszary pod kontrolą Indii i Pakistanu.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "wplywy-1956",
-   "nazwa": "Strefy wpływów w 1956 r.",
-   "opis": "Zależności polityczne i wojskowe.",
    "nadrzedna": "nad-dyplomacja"
   },
   {
@@ -3038,21 +2888,9 @@
    "nadrzedna": "nad-dyplomacja"
   },
   {
-   "id": "chiny-1957",
-   "nazwa": "Chiny, Tajwan i Tybet w 1957 r.",
-   "opis": "Obszary kontroli i ruchy wojsk w Chinach, Tybecie i wokół Tajwanu.",
-   "nadrzedna": "nad-wojsko"
-  },
-  {
    "id": "okupacja-azji-1957",
    "nazwa": "Okupacje i obszary kontroli w Azji w 1957 r.",
    "opis": "Administracje i obszary kontroli w Azji.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "okupacja-europa-1957",
-   "nazwa": "Okupacje i zmiany terytorialne w Europie w 1957 r.",
-   "opis": "Administracje i rozstrzygnięcia terytorialne w Europie.",
    "nadrzedna": "nad-dyplomacja"
   },
   {
@@ -3060,24 +2898,6 @@
    "nazwa": "Niemcy i Austria pod nadzorem alianckim w 1957 r.",
    "opis": "Status Niemiec, Saary i sektory Berlina oraz administracja Austrii.",
    "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "podzial-indii-1957",
-   "nazwa": "Kaszmir po podziale Indii w 1957 r.",
-   "opis": "Obszary pod kontrolą Indii i Pakistanu.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "wplywy-1957",
-   "nazwa": "Strefy wpływów w 1957 r.",
-   "opis": "Zależności polityczne i wojskowe.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "indochiny-1957",
-   "nazwa": "Indochiny w 1957 r.",
-   "opis": "Obszary kontroli i ruchy wojsk w Indochinach.",
-   "nadrzedna": "nad-wojsko"
   },
   {
    "id": "afryka-1958",
@@ -3104,34 +2924,10 @@
    "nadrzedna": "nad-dyplomacja"
   },
   {
-   "id": "okupacja-europa-1958",
-   "nazwa": "Okupacje i zmiany terytorialne w Europie w 1958 r.",
-   "opis": "Administracje i rozstrzygnięcia terytorialne w Europie.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
    "id": "okupacja-niemiec-1958",
    "nazwa": "Niemcy i Austria pod nadzorem alianckim w 1958 r.",
    "opis": "Status Niemiec, Saary i sektory Berlina oraz administracja Austrii.",
    "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "podzial-indii-1958",
-   "nazwa": "Kaszmir po podziale Indii w 1958 r.",
-   "opis": "Obszary pod kontrolą Indii i Pakistanu.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "wplywy-1958",
-   "nazwa": "Strefy wpływów w 1958 r.",
-   "opis": "Zależności polityczne i wojskowe.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "indochiny-1958",
-   "nazwa": "Indochiny w 1958 r.",
-   "opis": "Obszary kontroli i ruchy wojsk w Indochinach.",
-   "nadrzedna": "nad-wojsko"
   },
   {
    "id": "afryka-1959",
@@ -3146,21 +2942,9 @@
    "nadrzedna": "nad-dyplomacja"
   },
   {
-   "id": "chiny-1959",
-   "nazwa": "Chiny, Tajwan i Tybet w 1959 r.",
-   "opis": "Obszary kontroli i ruchy wojsk w Chinach, Tybecie i wokół Tajwanu.",
-   "nadrzedna": "nad-wojsko"
-  },
-  {
    "id": "okupacja-azji-1959",
    "nazwa": "Okupacje i obszary kontroli w Azji w 1959 r.",
    "opis": "Administracje i obszary kontroli w Azji.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "okupacja-europa-1959",
-   "nazwa": "Okupacje i zmiany terytorialne w Europie w 1959 r.",
-   "opis": "Administracje i rozstrzygnięcia terytorialne w Europie.",
    "nadrzedna": "nad-dyplomacja"
   },
   {
@@ -3170,28 +2954,10 @@
    "nadrzedna": "nad-dyplomacja"
   },
   {
-   "id": "podzial-indii-1959",
-   "nazwa": "Kaszmir po podziale Indii w 1959 r.",
-   "opis": "Obszary pod kontrolą Indii i Pakistanu.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "wplywy-1959",
-   "nazwa": "Strefy wpływów w 1959 r.",
-   "opis": "Zależności polityczne i wojskowe.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
    "id": "indochiny-1959",
    "nazwa": "Indochiny w 1959 r.",
    "opis": "Obszary kontroli i ruchy wojsk w Indochinach.",
    "nadrzedna": "nad-wojsko"
-  },
-  {
-   "id": "afryka-1960",
-   "nazwa": "Afryka w 1960 r.",
-   "opis": "Administracje terytorialne i terytoria powiernicze w Afryce.",
-   "nadrzedna": "nad-dyplomacja"
   },
   {
    "id": "bliski-wschod-1960",
@@ -3200,21 +2966,9 @@
    "nadrzedna": "nad-dyplomacja"
   },
   {
-   "id": "chiny-1960",
-   "nazwa": "Chiny, Tajwan i Tybet w 1960 r.",
-   "opis": "Obszary kontroli i ruchy wojsk w Chinach, Tybecie i wokół Tajwanu.",
-   "nadrzedna": "nad-wojsko"
-  },
-  {
    "id": "okupacja-azji-1960",
    "nazwa": "Okupacje i obszary kontroli w Azji w 1960 r.",
    "opis": "Administracje i obszary kontroli w Azji.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "okupacja-europa-1960",
-   "nazwa": "Okupacje i zmiany terytorialne w Europie w 1960 r.",
-   "opis": "Administracje i rozstrzygnięcia terytorialne w Europie.",
    "nadrzedna": "nad-dyplomacja"
   },
   {
@@ -3224,28 +2978,10 @@
    "nadrzedna": "nad-dyplomacja"
   },
   {
-   "id": "podzial-indii-1960",
-   "nazwa": "Kaszmir po podziale Indii w 1960 r.",
-   "opis": "Obszary pod kontrolą Indii i Pakistanu.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "wplywy-1960",
-   "nazwa": "Strefy wpływów w 1960 r.",
-   "opis": "Zależności polityczne i wojskowe.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
    "id": "indochiny-1960",
    "nazwa": "Indochiny w 1960 r.",
    "opis": "Obszary kontroli i ruchy wojsk w Indochinach.",
    "nadrzedna": "nad-wojsko"
-  },
-  {
-   "id": "afryka-1961",
-   "nazwa": "Afryka w 1961 r.",
-   "opis": "Administracje terytorialne i terytoria powiernicze w Afryce.",
-   "nadrzedna": "nad-dyplomacja"
   },
   {
    "id": "bliski-wschod-1961",
@@ -3254,21 +2990,9 @@
    "nadrzedna": "nad-dyplomacja"
   },
   {
-   "id": "chiny-1961",
-   "nazwa": "Chiny, Tajwan i Tybet w 1961 r.",
-   "opis": "Obszary kontroli i ruchy wojsk w Chinach, Tybecie i wokół Tajwanu.",
-   "nadrzedna": "nad-wojsko"
-  },
-  {
    "id": "okupacja-azji-1961",
    "nazwa": "Okupacje i obszary kontroli w Azji w 1961 r.",
    "opis": "Administracje i obszary kontroli w Azji.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "okupacja-europa-1961",
-   "nazwa": "Okupacje i zmiany terytorialne w Europie w 1961 r.",
-   "opis": "Administracje i rozstrzygnięcia terytorialne w Europie.",
    "nadrzedna": "nad-dyplomacja"
   },
   {
@@ -3278,28 +3002,10 @@
    "nadrzedna": "nad-dyplomacja"
   },
   {
-   "id": "podzial-indii-1961",
-   "nazwa": "Kaszmir po podziale Indii w 1961 r.",
-   "opis": "Obszary pod kontrolą Indii i Pakistanu.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "wplywy-1961",
-   "nazwa": "Strefy wpływów w 1961 r.",
-   "opis": "Zależności polityczne i wojskowe.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
    "id": "indochiny-1961",
    "nazwa": "Indochiny w 1961 r.",
    "opis": "Obszary kontroli i ruchy wojsk w Indochinach.",
    "nadrzedna": "nad-wojsko"
-  },
-  {
-   "id": "afryka-1962",
-   "nazwa": "Afryka w 1962 r.",
-   "opis": "Administracje terytorialne i terytoria powiernicze w Afryce.",
-   "nadrzedna": "nad-dyplomacja"
   },
   {
    "id": "bliski-wschod-1962",
@@ -3308,21 +3014,9 @@
    "nadrzedna": "nad-dyplomacja"
   },
   {
-   "id": "chiny-1962",
-   "nazwa": "Chiny, Tajwan i Tybet w 1962 r.",
-   "opis": "Obszary kontroli i ruchy wojsk w Chinach, Tybecie i wokół Tajwanu.",
-   "nadrzedna": "nad-wojsko"
-  },
-  {
    "id": "okupacja-azji-1962",
    "nazwa": "Okupacje i obszary kontroli w Azji w 1962 r.",
    "opis": "Administracje i obszary kontroli w Azji.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "okupacja-europa-1962",
-   "nazwa": "Okupacje i zmiany terytorialne w Europie w 1962 r.",
-   "opis": "Administracje i rozstrzygnięcia terytorialne w Europie.",
    "nadrzedna": "nad-dyplomacja"
   },
   {
@@ -3332,28 +3026,10 @@
    "nadrzedna": "nad-dyplomacja"
   },
   {
-   "id": "podzial-indii-1962",
-   "nazwa": "Kaszmir po podziale Indii w 1962 r.",
-   "opis": "Obszary pod kontrolą Indii i Pakistanu.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "wplywy-1962",
-   "nazwa": "Strefy wpływów w 1962 r.",
-   "opis": "Zależności polityczne i wojskowe.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
    "id": "indochiny-1962",
    "nazwa": "Indochiny w 1962 r.",
    "opis": "Obszary kontroli i ruchy wojsk w Indochinach.",
    "nadrzedna": "nad-wojsko"
-  },
-  {
-   "id": "afryka-1963",
-   "nazwa": "Afryka w 1963 r.",
-   "opis": "Administracje terytorialne i terytoria powiernicze w Afryce.",
-   "nadrzedna": "nad-dyplomacja"
   },
   {
    "id": "bliski-wschod-1963",
@@ -3362,21 +3038,9 @@
    "nadrzedna": "nad-dyplomacja"
   },
   {
-   "id": "chiny-1963",
-   "nazwa": "Chiny, Tajwan i Tybet w 1963 r.",
-   "opis": "Obszary kontroli i ruchy wojsk w Chinach, Tybecie i wokół Tajwanu.",
-   "nadrzedna": "nad-wojsko"
-  },
-  {
    "id": "okupacja-azji-1963",
    "nazwa": "Okupacje i obszary kontroli w Azji w 1963 r.",
    "opis": "Administracje i obszary kontroli w Azji.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "okupacja-europa-1963",
-   "nazwa": "Okupacje i zmiany terytorialne w Europie w 1963 r.",
-   "opis": "Administracje i rozstrzygnięcia terytorialne w Europie.",
    "nadrzedna": "nad-dyplomacja"
   },
   {
@@ -3386,28 +3050,10 @@
    "nadrzedna": "nad-dyplomacja"
   },
   {
-   "id": "podzial-indii-1963",
-   "nazwa": "Kaszmir po podziale Indii w 1963 r.",
-   "opis": "Obszary pod kontrolą Indii i Pakistanu.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "wplywy-1963",
-   "nazwa": "Strefy wpływów w 1963 r.",
-   "opis": "Zależności polityczne i wojskowe.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
    "id": "indochiny-1963",
    "nazwa": "Indochiny w 1963 r.",
    "opis": "Obszary kontroli i ruchy wojsk w Indochinach.",
    "nadrzedna": "nad-wojsko"
-  },
-  {
-   "id": "afryka-1964",
-   "nazwa": "Afryka w 1964 r.",
-   "opis": "Administracje terytorialne i terytoria powiernicze w Afryce.",
-   "nadrzedna": "nad-dyplomacja"
   },
   {
    "id": "bliski-wschod-1964",
@@ -3416,21 +3062,9 @@
    "nadrzedna": "nad-dyplomacja"
   },
   {
-   "id": "chiny-1964",
-   "nazwa": "Chiny, Tajwan i Tybet w 1964 r.",
-   "opis": "Obszary kontroli i ruchy wojsk w Chinach, Tybecie i wokół Tajwanu.",
-   "nadrzedna": "nad-wojsko"
-  },
-  {
    "id": "okupacja-azji-1964",
    "nazwa": "Okupacje i obszary kontroli w Azji w 1964 r.",
    "opis": "Administracje i obszary kontroli w Azji.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "okupacja-europa-1964",
-   "nazwa": "Okupacje i zmiany terytorialne w Europie w 1964 r.",
-   "opis": "Administracje i rozstrzygnięcia terytorialne w Europie.",
    "nadrzedna": "nad-dyplomacja"
   },
   {
@@ -3440,28 +3074,10 @@
    "nadrzedna": "nad-dyplomacja"
   },
   {
-   "id": "podzial-indii-1964",
-   "nazwa": "Kaszmir po podziale Indii w 1964 r.",
-   "opis": "Obszary pod kontrolą Indii i Pakistanu.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "wplywy-1964",
-   "nazwa": "Strefy wpływów w 1964 r.",
-   "opis": "Zależności polityczne i wojskowe.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
    "id": "indochiny-1964",
    "nazwa": "Indochiny w 1964 r.",
    "opis": "Obszary kontroli i ruchy wojsk w Indochinach.",
    "nadrzedna": "nad-wojsko"
-  },
-  {
-   "id": "afryka-1965",
-   "nazwa": "Afryka w 1965 r.",
-   "opis": "Administracje terytorialne i terytoria powiernicze w Afryce.",
-   "nadrzedna": "nad-dyplomacja"
   },
   {
    "id": "bliski-wschod-1965",
@@ -3470,39 +3086,15 @@
    "nadrzedna": "nad-dyplomacja"
   },
   {
-   "id": "chiny-1965",
-   "nazwa": "Chiny, Tajwan i Tybet w 1965 r.",
-   "opis": "Obszary kontroli i ruchy wojsk w Chinach, Tybecie i wokół Tajwanu.",
-   "nadrzedna": "nad-wojsko"
-  },
-  {
    "id": "okupacja-azji-1965",
    "nazwa": "Okupacje i obszary kontroli w Azji w 1965 r.",
    "opis": "Administracje i obszary kontroli w Azji.",
    "nadrzedna": "nad-dyplomacja"
   },
   {
-   "id": "okupacja-europa-1965",
-   "nazwa": "Okupacje i zmiany terytorialne w Europie w 1965 r.",
-   "opis": "Administracje i rozstrzygnięcia terytorialne w Europie.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
    "id": "okupacja-niemiec-1965",
    "nazwa": "Niemcy i Austria pod nadzorem alianckim w 1965 r.",
    "opis": "Status Niemiec, Saary i sektory Berlina oraz administracja Austrii.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "podzial-indii-1965",
-   "nazwa": "Kaszmir po podziale Indii w 1965 r.",
-   "opis": "Obszary pod kontrolą Indii i Pakistanu.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "wplywy-1965",
-   "nazwa": "Strefy wpływów w 1965 r.",
-   "opis": "Zależności polityczne i wojskowe.",
    "nadrzedna": "nad-dyplomacja"
   },
   {
@@ -3524,39 +3116,15 @@
    "nadrzedna": "nad-dyplomacja"
   },
   {
-   "id": "chiny-1966",
-   "nazwa": "Chiny, Tajwan i Tybet w 1966 r.",
-   "opis": "Obszary kontroli i ruchy wojsk w Chinach, Tybecie i wokół Tajwanu.",
-   "nadrzedna": "nad-wojsko"
-  },
-  {
    "id": "okupacja-azji-1966",
    "nazwa": "Okupacje i obszary kontroli w Azji w 1966 r.",
    "opis": "Administracje i obszary kontroli w Azji.",
    "nadrzedna": "nad-dyplomacja"
   },
   {
-   "id": "okupacja-europa-1966",
-   "nazwa": "Okupacje i zmiany terytorialne w Europie w 1966 r.",
-   "opis": "Administracje i rozstrzygnięcia terytorialne w Europie.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
    "id": "okupacja-niemiec-1966",
    "nazwa": "Niemcy i Austria pod nadzorem alianckim w 1966 r.",
    "opis": "Status Niemiec, Saary i sektory Berlina oraz administracja Austrii.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "podzial-indii-1966",
-   "nazwa": "Kaszmir po podziale Indii w 1966 r.",
-   "opis": "Obszary pod kontrolą Indii i Pakistanu.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "wplywy-1966",
-   "nazwa": "Strefy wpływów w 1966 r.",
-   "opis": "Zależności polityczne i wojskowe.",
    "nadrzedna": "nad-dyplomacja"
   },
   {
@@ -3578,39 +3146,15 @@
    "nadrzedna": "nad-dyplomacja"
   },
   {
-   "id": "chiny-1967",
-   "nazwa": "Chiny, Tajwan i Tybet w 1967 r.",
-   "opis": "Obszary kontroli i ruchy wojsk w Chinach, Tybecie i wokół Tajwanu.",
-   "nadrzedna": "nad-wojsko"
-  },
-  {
    "id": "okupacja-azji-1967",
    "nazwa": "Okupacje i obszary kontroli w Azji w 1967 r.",
    "opis": "Administracje i obszary kontroli w Azji.",
    "nadrzedna": "nad-dyplomacja"
   },
   {
-   "id": "okupacja-europa-1967",
-   "nazwa": "Okupacje i zmiany terytorialne w Europie w 1967 r.",
-   "opis": "Administracje i rozstrzygnięcia terytorialne w Europie.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
    "id": "okupacja-niemiec-1967",
    "nazwa": "Niemcy i Austria pod nadzorem alianckim w 1967 r.",
    "opis": "Status Niemiec, Saary i sektory Berlina oraz administracja Austrii.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "podzial-indii-1967",
-   "nazwa": "Kaszmir po podziale Indii w 1967 r.",
-   "opis": "Obszary pod kontrolą Indii i Pakistanu.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "wplywy-1967",
-   "nazwa": "Strefy wpływów w 1967 r.",
-   "opis": "Zależności polityczne i wojskowe.",
    "nadrzedna": "nad-dyplomacja"
   },
   {
@@ -3632,39 +3176,15 @@
    "nadrzedna": "nad-dyplomacja"
   },
   {
-   "id": "chiny-1968",
-   "nazwa": "Chiny, Tajwan i Tybet w 1968 r.",
-   "opis": "Obszary kontroli i ruchy wojsk w Chinach, Tybecie i wokół Tajwanu.",
-   "nadrzedna": "nad-wojsko"
-  },
-  {
    "id": "okupacja-azji-1968",
    "nazwa": "Okupacje i obszary kontroli w Azji w 1968 r.",
    "opis": "Administracje i obszary kontroli w Azji.",
    "nadrzedna": "nad-dyplomacja"
   },
   {
-   "id": "okupacja-europa-1968",
-   "nazwa": "Okupacje i zmiany terytorialne w Europie w 1968 r.",
-   "opis": "Administracje i rozstrzygnięcia terytorialne w Europie.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
    "id": "okupacja-niemiec-1968",
    "nazwa": "Niemcy i Austria pod nadzorem alianckim w 1968 r.",
    "opis": "Status Niemiec, Saary i sektory Berlina oraz administracja Austrii.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "podzial-indii-1968",
-   "nazwa": "Kaszmir po podziale Indii w 1968 r.",
-   "opis": "Obszary pod kontrolą Indii i Pakistanu.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "wplywy-1968",
-   "nazwa": "Strefy wpływów w 1968 r.",
-   "opis": "Zależności polityczne i wojskowe.",
    "nadrzedna": "nad-dyplomacja"
   },
   {
@@ -3686,39 +3206,15 @@
    "nadrzedna": "nad-dyplomacja"
   },
   {
-   "id": "chiny-1969",
-   "nazwa": "Chiny, Tajwan i Tybet w 1969 r.",
-   "opis": "Obszary kontroli i ruchy wojsk w Chinach, Tybecie i wokół Tajwanu.",
-   "nadrzedna": "nad-wojsko"
-  },
-  {
    "id": "okupacja-azji-1969",
    "nazwa": "Okupacje i obszary kontroli w Azji w 1969 r.",
    "opis": "Administracje i obszary kontroli w Azji.",
    "nadrzedna": "nad-dyplomacja"
   },
   {
-   "id": "okupacja-europa-1969",
-   "nazwa": "Okupacje i zmiany terytorialne w Europie w 1969 r.",
-   "opis": "Administracje i rozstrzygnięcia terytorialne w Europie.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
    "id": "okupacja-niemiec-1969",
    "nazwa": "Niemcy i Austria pod nadzorem alianckim w 1969 r.",
    "opis": "Status Niemiec, Saary i sektory Berlina oraz administracja Austrii.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "podzial-indii-1969",
-   "nazwa": "Kaszmir po podziale Indii w 1969 r.",
-   "opis": "Obszary pod kontrolą Indii i Pakistanu.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "wplywy-1969",
-   "nazwa": "Strefy wpływów w 1969 r.",
-   "opis": "Zależności polityczne i wojskowe.",
    "nadrzedna": "nad-dyplomacja"
   },
   {
@@ -3740,21 +3236,9 @@
    "nadrzedna": "nad-dyplomacja"
   },
   {
-   "id": "chiny-1970",
-   "nazwa": "Chiny, Tajwan i Tybet w 1970 r.",
-   "opis": "Obszary kontroli i ruchy wojsk w Chinach, Tybecie i wokół Tajwanu.",
-   "nadrzedna": "nad-wojsko"
-  },
-  {
    "id": "okupacja-azji-1970",
    "nazwa": "Okupacje i obszary kontroli w Azji w 1970 r.",
    "opis": "Administracje i obszary kontroli w Azji.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "okupacja-europa-1970",
-   "nazwa": "Okupacje i zmiany terytorialne w Europie w 1970 r.",
-   "opis": "Administracje i rozstrzygnięcia terytorialne w Europie.",
    "nadrzedna": "nad-dyplomacja"
   },
   {
@@ -3764,22 +3248,1360 @@
    "nadrzedna": "nad-dyplomacja"
   },
   {
-   "id": "podzial-indii-1970",
-   "nazwa": "Kaszmir po podziale Indii w 1970 r.",
-   "opis": "Obszary pod kontrolą Indii i Pakistanu.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
-   "id": "wplywy-1970",
-   "nazwa": "Strefy wpływów w 1970 r.",
-   "opis": "Zależności polityczne i wojskowe.",
-   "nadrzedna": "nad-dyplomacja"
-  },
-  {
    "id": "indochiny-1970",
    "nazwa": "Indochiny w 1970 r.",
    "opis": "Obszary kontroli i ruchy wojsk w Indochinach.",
    "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "afryka-1971",
+   "nazwa": "Afryka (1971)",
+   "opis": "Afryka w 1971 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1971",
+   "nazwa": "Bliski Wschód (1971)",
+   "opis": "Bliski Wschód w 1971 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-azji-1971",
+   "nazwa": "Administracja i kontrola terytorialna w Azji (1971)",
+   "opis": "Administracja i kontrola terytorialna w Azji w 1971 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1971",
+   "nazwa": "Status Niemiec i Berlina (1971)",
+   "opis": "Status Niemiec i Berlina w 1971 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "indochiny-1971",
+   "nazwa": "Indochiny (1971)",
+   "opis": "Indochiny w 1971 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "afryka-1972",
+   "nazwa": "Afryka (1972)",
+   "opis": "Afryka w 1972 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1972",
+   "nazwa": "Bliski Wschód (1972)",
+   "opis": "Bliski Wschód w 1972 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1972",
+   "nazwa": "Status Niemiec i Berlina (1972)",
+   "opis": "Status Niemiec i Berlina w 1972 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "indochiny-1972",
+   "nazwa": "Indochiny (1972)",
+   "opis": "Indochiny w 1972 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "afryka-1973",
+   "nazwa": "Afryka (1973)",
+   "opis": "Afryka w 1973 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1973",
+   "nazwa": "Bliski Wschód (1973)",
+   "opis": "Bliski Wschód w 1973 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1973",
+   "nazwa": "Status Niemiec i Berlina (1973)",
+   "opis": "Status Niemiec i Berlina w 1973 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "indochiny-1973",
+   "nazwa": "Indochiny (1973)",
+   "opis": "Indochiny w 1973 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "afryka-1974",
+   "nazwa": "Afryka (1974)",
+   "opis": "Afryka w 1974 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1974",
+   "nazwa": "Bliski Wschód (1974)",
+   "opis": "Bliski Wschód w 1974 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1974",
+   "nazwa": "Status Niemiec i Berlina (1974)",
+   "opis": "Status Niemiec i Berlina w 1974 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-1975",
+   "nazwa": "Afryka (1975)",
+   "opis": "Afryka w 1975 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1975",
+   "nazwa": "Bliski Wschód (1975)",
+   "opis": "Bliski Wschód w 1975 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-azji-1975",
+   "nazwa": "Administracja i kontrola terytorialna w Azji (1975)",
+   "opis": "Administracja i kontrola terytorialna w Azji w 1975 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1975",
+   "nazwa": "Status Niemiec i Berlina (1975)",
+   "opis": "Status Niemiec i Berlina w 1975 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "indochiny-1975",
+   "nazwa": "Indochiny (1975)",
+   "opis": "Indochiny w 1975 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "afryka-1976",
+   "nazwa": "Afryka (1976)",
+   "opis": "Afryka w 1976 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1976",
+   "nazwa": "Bliski Wschód (1976)",
+   "opis": "Bliski Wschód w 1976 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-azji-1976",
+   "nazwa": "Administracja i kontrola terytorialna w Azji (1976)",
+   "opis": "Administracja i kontrola terytorialna w Azji w 1976 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1976",
+   "nazwa": "Status Niemiec i Berlina (1976)",
+   "opis": "Status Niemiec i Berlina w 1976 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-1977",
+   "nazwa": "Afryka (1977)",
+   "opis": "Afryka w 1977 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1977",
+   "nazwa": "Bliski Wschód (1977)",
+   "opis": "Bliski Wschód w 1977 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-azji-1977",
+   "nazwa": "Administracja i kontrola terytorialna w Azji (1977)",
+   "opis": "Administracja i kontrola terytorialna w Azji w 1977 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1977",
+   "nazwa": "Status Niemiec i Berlina (1977)",
+   "opis": "Status Niemiec i Berlina w 1977 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-1978",
+   "nazwa": "Afryka (1978)",
+   "opis": "Afryka w 1978 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1978",
+   "nazwa": "Bliski Wschód (1978)",
+   "opis": "Bliski Wschód w 1978 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-azji-1978",
+   "nazwa": "Administracja i kontrola terytorialna w Azji (1978)",
+   "opis": "Administracja i kontrola terytorialna w Azji w 1978 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1978",
+   "nazwa": "Status Niemiec i Berlina (1978)",
+   "opis": "Status Niemiec i Berlina w 1978 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "indochiny-1978",
+   "nazwa": "Indochiny (1978)",
+   "opis": "Indochiny w 1978 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "afryka-1979",
+   "nazwa": "Afryka (1979)",
+   "opis": "Afryka w 1979 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1979",
+   "nazwa": "Bliski Wschód (1979)",
+   "opis": "Bliski Wschód w 1979 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-azji-1979",
+   "nazwa": "Administracja i kontrola terytorialna w Azji (1979)",
+   "opis": "Administracja i kontrola terytorialna w Azji w 1979 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1979",
+   "nazwa": "Status Niemiec i Berlina (1979)",
+   "opis": "Status Niemiec i Berlina w 1979 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "indochiny-1979",
+   "nazwa": "Indochiny (1979)",
+   "opis": "Indochiny w 1979 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "afryka-1980",
+   "nazwa": "Afryka (1980)",
+   "opis": "Afryka w 1980 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1980",
+   "nazwa": "Bliski Wschód (1980)",
+   "opis": "Bliski Wschód w 1980 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-azji-1980",
+   "nazwa": "Administracja i kontrola terytorialna w Azji (1980)",
+   "opis": "Administracja i kontrola terytorialna w Azji w 1980 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1980",
+   "nazwa": "Status Niemiec i Berlina (1980)",
+   "opis": "Status Niemiec i Berlina w 1980 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-1981",
+   "nazwa": "Afryka (1981)",
+   "opis": "Afryka w 1981 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1981",
+   "nazwa": "Bliski Wschód (1981)",
+   "opis": "Bliski Wschód w 1981 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-azji-1981",
+   "nazwa": "Administracja i kontrola terytorialna w Azji (1981)",
+   "opis": "Administracja i kontrola terytorialna w Azji w 1981 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1981",
+   "nazwa": "Status Niemiec i Berlina (1981)",
+   "opis": "Status Niemiec i Berlina w 1981 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "dyplomacja-1981",
+   "nazwa": "Dyplomacja i zmiany ustrojowe (1981)",
+   "opis": "Dyplomacja i zmiany ustrojowe w 1981 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "konflikty-1981",
+   "nazwa": "Wojny i konflikty (1981)",
+   "opis": "Wojny i konflikty w 1981 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "afryka-1982",
+   "nazwa": "Afryka (1982)",
+   "opis": "Afryka w 1982 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1982",
+   "nazwa": "Bliski Wschód (1982)",
+   "opis": "Bliski Wschód w 1982 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-azji-1982",
+   "nazwa": "Administracja i kontrola terytorialna w Azji (1982)",
+   "opis": "Administracja i kontrola terytorialna w Azji w 1982 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1982",
+   "nazwa": "Status Niemiec i Berlina (1982)",
+   "opis": "Status Niemiec i Berlina w 1982 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "dyplomacja-1982",
+   "nazwa": "Dyplomacja i zmiany ustrojowe (1982)",
+   "opis": "Dyplomacja i zmiany ustrojowe w 1982 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "konflikty-1982",
+   "nazwa": "Wojny i konflikty (1982)",
+   "opis": "Wojny i konflikty w 1982 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "afryka-1983",
+   "nazwa": "Afryka (1983)",
+   "opis": "Afryka w 1983 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1983",
+   "nazwa": "Bliski Wschód (1983)",
+   "opis": "Bliski Wschód w 1983 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-azji-1983",
+   "nazwa": "Administracja i kontrola terytorialna w Azji (1983)",
+   "opis": "Administracja i kontrola terytorialna w Azji w 1983 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1983",
+   "nazwa": "Status Niemiec i Berlina (1983)",
+   "opis": "Status Niemiec i Berlina w 1983 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "dyplomacja-1983",
+   "nazwa": "Dyplomacja i zmiany ustrojowe (1983)",
+   "opis": "Dyplomacja i zmiany ustrojowe w 1983 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "konflikty-1983",
+   "nazwa": "Wojny i konflikty (1983)",
+   "opis": "Wojny i konflikty w 1983 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "afryka-1984",
+   "nazwa": "Afryka (1984)",
+   "opis": "Afryka w 1984 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1984",
+   "nazwa": "Bliski Wschód (1984)",
+   "opis": "Bliski Wschód w 1984 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-azji-1984",
+   "nazwa": "Administracja i kontrola terytorialna w Azji (1984)",
+   "opis": "Administracja i kontrola terytorialna w Azji w 1984 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1984",
+   "nazwa": "Status Niemiec i Berlina (1984)",
+   "opis": "Status Niemiec i Berlina w 1984 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "dyplomacja-1984",
+   "nazwa": "Dyplomacja i zmiany ustrojowe (1984)",
+   "opis": "Dyplomacja i zmiany ustrojowe w 1984 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "konflikty-1984",
+   "nazwa": "Wojny i konflikty (1984)",
+   "opis": "Wojny i konflikty w 1984 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "afryka-1985",
+   "nazwa": "Afryka (1985)",
+   "opis": "Afryka w 1985 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1985",
+   "nazwa": "Bliski Wschód (1985)",
+   "opis": "Bliski Wschód w 1985 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-azji-1985",
+   "nazwa": "Administracja i kontrola terytorialna w Azji (1985)",
+   "opis": "Administracja i kontrola terytorialna w Azji w 1985 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1985",
+   "nazwa": "Status Niemiec i Berlina (1985)",
+   "opis": "Status Niemiec i Berlina w 1985 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "indochiny-1985",
+   "nazwa": "Indochiny (1985)",
+   "opis": "Indochiny w 1985 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "dyplomacja-1985",
+   "nazwa": "Dyplomacja i zmiany ustrojowe (1985)",
+   "opis": "Dyplomacja i zmiany ustrojowe w 1985 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "konflikty-1985",
+   "nazwa": "Wojny i konflikty (1985)",
+   "opis": "Wojny i konflikty w 1985 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "afryka-1986",
+   "nazwa": "Afryka (1986)",
+   "opis": "Afryka w 1986 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1986",
+   "nazwa": "Bliski Wschód (1986)",
+   "opis": "Bliski Wschód w 1986 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-azji-1986",
+   "nazwa": "Administracja i kontrola terytorialna w Azji (1986)",
+   "opis": "Administracja i kontrola terytorialna w Azji w 1986 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1986",
+   "nazwa": "Status Niemiec i Berlina (1986)",
+   "opis": "Status Niemiec i Berlina w 1986 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "dyplomacja-1986",
+   "nazwa": "Dyplomacja i zmiany ustrojowe (1986)",
+   "opis": "Dyplomacja i zmiany ustrojowe w 1986 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "konflikty-1986",
+   "nazwa": "Wojny i konflikty (1986)",
+   "opis": "Wojny i konflikty w 1986 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "afryka-1987",
+   "nazwa": "Afryka (1987)",
+   "opis": "Afryka w 1987 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1987",
+   "nazwa": "Bliski Wschód (1987)",
+   "opis": "Bliski Wschód w 1987 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-azji-1987",
+   "nazwa": "Administracja i kontrola terytorialna w Azji (1987)",
+   "opis": "Administracja i kontrola terytorialna w Azji w 1987 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1987",
+   "nazwa": "Status Niemiec i Berlina (1987)",
+   "opis": "Status Niemiec i Berlina w 1987 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "dyplomacja-1987",
+   "nazwa": "Dyplomacja i zmiany ustrojowe (1987)",
+   "opis": "Dyplomacja i zmiany ustrojowe w 1987 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "konflikty-1987",
+   "nazwa": "Wojny i konflikty (1987)",
+   "opis": "Wojny i konflikty w 1987 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "afryka-1988",
+   "nazwa": "Afryka (1988)",
+   "opis": "Afryka w 1988 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1988",
+   "nazwa": "Bliski Wschód (1988)",
+   "opis": "Bliski Wschód w 1988 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-azji-1988",
+   "nazwa": "Administracja i kontrola terytorialna w Azji (1988)",
+   "opis": "Administracja i kontrola terytorialna w Azji w 1988 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1988",
+   "nazwa": "Status Niemiec i Berlina (1988)",
+   "opis": "Status Niemiec i Berlina w 1988 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "dyplomacja-1988",
+   "nazwa": "Dyplomacja i zmiany ustrojowe (1988)",
+   "opis": "Dyplomacja i zmiany ustrojowe w 1988 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "konflikty-1988",
+   "nazwa": "Wojny i konflikty (1988)",
+   "opis": "Wojny i konflikty w 1988 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "afryka-1989",
+   "nazwa": "Afryka (1989)",
+   "opis": "Afryka w 1989 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1989",
+   "nazwa": "Bliski Wschód (1989)",
+   "opis": "Bliski Wschód w 1989 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-azji-1989",
+   "nazwa": "Administracja i kontrola terytorialna w Azji (1989)",
+   "opis": "Administracja i kontrola terytorialna w Azji w 1989 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-niemiec-1989",
+   "nazwa": "Status Niemiec i Berlina (1989)",
+   "opis": "Status Niemiec i Berlina w 1989 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "dyplomacja-1989",
+   "nazwa": "Dyplomacja i zmiany ustrojowe (1989)",
+   "opis": "Dyplomacja i zmiany ustrojowe w 1989 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "konflikty-1989",
+   "nazwa": "Wojny i konflikty (1989)",
+   "opis": "Wojny i konflikty w 1989 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "afryka-1990",
+   "nazwa": "Afryka (1990)",
+   "opis": "Afryka w 1990 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1990",
+   "nazwa": "Bliski Wschód (1990)",
+   "opis": "Bliski Wschód w 1990 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-azji-1990",
+   "nazwa": "Administracja i kontrola terytorialna w Azji (1990)",
+   "opis": "Administracja i kontrola terytorialna w Azji w 1990 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "dyplomacja-1990",
+   "nazwa": "Dyplomacja i zmiany ustrojowe (1990)",
+   "opis": "Dyplomacja i zmiany ustrojowe w 1990 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "konflikty-1990",
+   "nazwa": "Wojny i konflikty (1990)",
+   "opis": "Wojny i konflikty w 1990 r.",
+   "nadrzedna": "nad-wojsko"
+  },
+  {
+   "id": "afryka-1991",
+   "nazwa": "Afryka (1991)",
+   "opis": "Afryka w 1991 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1991",
+   "nazwa": "Bliski Wschód (1991)",
+   "opis": "Bliski Wschód w 1991 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-azji-1991",
+   "nazwa": "Administracja i kontrola terytorialna w Azji (1991)",
+   "opis": "Administracja i kontrola terytorialna w Azji w 1991 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-1992",
+   "nazwa": "Afryka (1992)",
+   "opis": "Afryka w 1992 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1992",
+   "nazwa": "Bliski Wschód (1992)",
+   "opis": "Bliski Wschód w 1992 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-azji-1992",
+   "nazwa": "Administracja i kontrola terytorialna w Azji (1992)",
+   "opis": "Administracja i kontrola terytorialna w Azji w 1992 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-1992",
+   "nazwa": "Zmiany terytorialne w Europie (1992)",
+   "opis": "Zmiany terytorialne w Europie w 1992 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-1993",
+   "nazwa": "Afryka (1993)",
+   "opis": "Afryka w 1993 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-1994",
+   "nazwa": "Afryka (1994)",
+   "opis": "Afryka w 1994 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-1995",
+   "nazwa": "Afryka (1995)",
+   "opis": "Afryka w 1995 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-1996",
+   "nazwa": "Afryka (1996)",
+   "opis": "Afryka w 1996 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-1997",
+   "nazwa": "Afryka (1997)",
+   "opis": "Afryka w 1997 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-1998",
+   "nazwa": "Afryka (1998)",
+   "opis": "Afryka w 1998 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-1999",
+   "nazwa": "Afryka (1999)",
+   "opis": "Afryka w 1999 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-2000",
+   "nazwa": "Afryka (2000)",
+   "opis": "Afryka w 2000 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-2001",
+   "nazwa": "Afryka (2001)",
+   "opis": "Afryka w 2001 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-2002",
+   "nazwa": "Afryka (2002)",
+   "opis": "Afryka w 2002 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-2003",
+   "nazwa": "Afryka (2003)",
+   "opis": "Afryka w 2003 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-2004",
+   "nazwa": "Afryka (2004)",
+   "opis": "Afryka w 2004 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-2005",
+   "nazwa": "Afryka (2005)",
+   "opis": "Afryka w 2005 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-2006",
+   "nazwa": "Afryka (2006)",
+   "opis": "Afryka w 2006 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-2007",
+   "nazwa": "Afryka (2007)",
+   "opis": "Afryka w 2007 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-2008",
+   "nazwa": "Afryka (2008)",
+   "opis": "Afryka w 2008 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-2009",
+   "nazwa": "Afryka (2009)",
+   "opis": "Afryka w 2009 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-2010",
+   "nazwa": "Afryka (2010)",
+   "opis": "Afryka w 2010 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-2011",
+   "nazwa": "Afryka (2011)",
+   "opis": "Afryka w 2011 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-2012",
+   "nazwa": "Afryka (2012)",
+   "opis": "Afryka w 2012 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-2013",
+   "nazwa": "Afryka (2013)",
+   "opis": "Afryka w 2013 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-2014",
+   "nazwa": "Afryka (2014)",
+   "opis": "Afryka w 2014 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-2015",
+   "nazwa": "Afryka (2015)",
+   "opis": "Afryka w 2015 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-2016",
+   "nazwa": "Afryka (2016)",
+   "opis": "Afryka w 2016 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-2017",
+   "nazwa": "Afryka (2017)",
+   "opis": "Afryka w 2017 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-2018",
+   "nazwa": "Afryka (2018)",
+   "opis": "Afryka w 2018 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "afryka-2019",
+   "nazwa": "Afryka (2019)",
+   "opis": "Afryka w 2019 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1993",
+   "nazwa": "Bliski Wschód (1993)",
+   "opis": "Bliski Wschód w 1993 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-azji-1993",
+   "nazwa": "Administracja i kontrola terytorialna w Azji (1993)",
+   "opis": "Administracja i kontrola terytorialna w Azji w 1993 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-1993",
+   "nazwa": "Zmiany terytorialne w Europie (1993)",
+   "opis": "Zmiany terytorialne w Europie w 1993 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1994",
+   "nazwa": "Bliski Wschód (1994)",
+   "opis": "Bliski Wschód w 1994 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-azji-1994",
+   "nazwa": "Administracja i kontrola terytorialna w Azji (1994)",
+   "opis": "Administracja i kontrola terytorialna w Azji w 1994 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-1994",
+   "nazwa": "Zmiany terytorialne w Europie (1994)",
+   "opis": "Zmiany terytorialne w Europie w 1994 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1995",
+   "nazwa": "Bliski Wschód (1995)",
+   "opis": "Bliski Wschód w 1995 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-azji-1995",
+   "nazwa": "Administracja i kontrola terytorialna w Azji (1995)",
+   "opis": "Administracja i kontrola terytorialna w Azji w 1995 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-1995",
+   "nazwa": "Zmiany terytorialne w Europie (1995)",
+   "opis": "Zmiany terytorialne w Europie w 1995 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1996",
+   "nazwa": "Bliski Wschód (1996)",
+   "opis": "Bliski Wschód w 1996 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-azji-1996",
+   "nazwa": "Administracja i kontrola terytorialna w Azji (1996)",
+   "opis": "Administracja i kontrola terytorialna w Azji w 1996 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-1996",
+   "nazwa": "Zmiany terytorialne w Europie (1996)",
+   "opis": "Zmiany terytorialne w Europie w 1996 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1997",
+   "nazwa": "Bliski Wschód (1997)",
+   "opis": "Bliski Wschód w 1997 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-azji-1997",
+   "nazwa": "Administracja i kontrola terytorialna w Azji (1997)",
+   "opis": "Administracja i kontrola terytorialna w Azji w 1997 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-1997",
+   "nazwa": "Zmiany terytorialne w Europie (1997)",
+   "opis": "Zmiany terytorialne w Europie w 1997 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1998",
+   "nazwa": "Bliski Wschód (1998)",
+   "opis": "Bliski Wschód w 1998 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-azji-1998",
+   "nazwa": "Administracja i kontrola terytorialna w Azji (1998)",
+   "opis": "Administracja i kontrola terytorialna w Azji w 1998 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-1998",
+   "nazwa": "Zmiany terytorialne w Europie (1998)",
+   "opis": "Zmiany terytorialne w Europie w 1998 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-1999",
+   "nazwa": "Bliski Wschód (1999)",
+   "opis": "Bliski Wschód w 1999 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-azji-1999",
+   "nazwa": "Administracja i kontrola terytorialna w Azji (1999)",
+   "opis": "Administracja i kontrola terytorialna w Azji w 1999 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-1999",
+   "nazwa": "Zmiany terytorialne w Europie (1999)",
+   "opis": "Zmiany terytorialne w Europie w 1999 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-2000",
+   "nazwa": "Bliski Wschód (2000)",
+   "opis": "Bliski Wschód w 2000 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-azji-2000",
+   "nazwa": "Administracja i kontrola terytorialna w Azji (2000)",
+   "opis": "Administracja i kontrola terytorialna w Azji w 2000 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-2000",
+   "nazwa": "Zmiany terytorialne w Europie (2000)",
+   "opis": "Zmiany terytorialne w Europie w 2000 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-2001",
+   "nazwa": "Bliski Wschód (2001)",
+   "opis": "Bliski Wschód w 2001 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-azji-2001",
+   "nazwa": "Administracja i kontrola terytorialna w Azji (2001)",
+   "opis": "Administracja i kontrola terytorialna w Azji w 2001 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-2001",
+   "nazwa": "Zmiany terytorialne w Europie (2001)",
+   "opis": "Zmiany terytorialne w Europie w 2001 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-2002",
+   "nazwa": "Bliski Wschód (2002)",
+   "opis": "Bliski Wschód w 2002 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-2002",
+   "nazwa": "Zmiany terytorialne w Europie (2002)",
+   "opis": "Zmiany terytorialne w Europie w 2002 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-2003",
+   "nazwa": "Bliski Wschód (2003)",
+   "opis": "Bliski Wschód w 2003 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-2003",
+   "nazwa": "Zmiany terytorialne w Europie (2003)",
+   "opis": "Zmiany terytorialne w Europie w 2003 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-2004",
+   "nazwa": "Bliski Wschód (2004)",
+   "opis": "Bliski Wschód w 2004 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-2004",
+   "nazwa": "Zmiany terytorialne w Europie (2004)",
+   "opis": "Zmiany terytorialne w Europie w 2004 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-2005",
+   "nazwa": "Bliski Wschód (2005)",
+   "opis": "Bliski Wschód w 2005 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-2005",
+   "nazwa": "Zmiany terytorialne w Europie (2005)",
+   "opis": "Zmiany terytorialne w Europie w 2005 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-2006",
+   "nazwa": "Bliski Wschód (2006)",
+   "opis": "Bliski Wschód w 2006 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-2006",
+   "nazwa": "Zmiany terytorialne w Europie (2006)",
+   "opis": "Zmiany terytorialne w Europie w 2006 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-2007",
+   "nazwa": "Bliski Wschód (2007)",
+   "opis": "Bliski Wschód w 2007 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-2007",
+   "nazwa": "Zmiany terytorialne w Europie (2007)",
+   "opis": "Zmiany terytorialne w Europie w 2007 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-2008",
+   "nazwa": "Bliski Wschód (2008)",
+   "opis": "Bliski Wschód w 2008 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-2008",
+   "nazwa": "Zmiany terytorialne w Europie (2008)",
+   "opis": "Zmiany terytorialne w Europie w 2008 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-2009",
+   "nazwa": "Bliski Wschód (2009)",
+   "opis": "Bliski Wschód w 2009 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-2009",
+   "nazwa": "Zmiany terytorialne w Europie (2009)",
+   "opis": "Zmiany terytorialne w Europie w 2009 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-2010",
+   "nazwa": "Bliski Wschód (2010)",
+   "opis": "Bliski Wschód w 2010 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-2010",
+   "nazwa": "Zmiany terytorialne w Europie (2010)",
+   "opis": "Zmiany terytorialne w Europie w 2010 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-2011",
+   "nazwa": "Bliski Wschód (2011)",
+   "opis": "Bliski Wschód w 2011 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-2011",
+   "nazwa": "Zmiany terytorialne w Europie (2011)",
+   "opis": "Zmiany terytorialne w Europie w 2011 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-2012",
+   "nazwa": "Bliski Wschód (2012)",
+   "opis": "Bliski Wschód w 2012 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-2012",
+   "nazwa": "Zmiany terytorialne w Europie (2012)",
+   "opis": "Zmiany terytorialne w Europie w 2012 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-2013",
+   "nazwa": "Bliski Wschód (2013)",
+   "opis": "Bliski Wschód w 2013 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-2013",
+   "nazwa": "Zmiany terytorialne w Europie (2013)",
+   "opis": "Zmiany terytorialne w Europie w 2013 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-2014",
+   "nazwa": "Bliski Wschód (2014)",
+   "opis": "Bliski Wschód w 2014 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-2014",
+   "nazwa": "Zmiany terytorialne w Europie (2014)",
+   "opis": "Zmiany terytorialne w Europie w 2014 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-2015",
+   "nazwa": "Bliski Wschód (2015)",
+   "opis": "Bliski Wschód w 2015 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-2015",
+   "nazwa": "Zmiany terytorialne w Europie (2015)",
+   "opis": "Zmiany terytorialne w Europie w 2015 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-2016",
+   "nazwa": "Bliski Wschód (2016)",
+   "opis": "Bliski Wschód w 2016 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-2016",
+   "nazwa": "Zmiany terytorialne w Europie (2016)",
+   "opis": "Zmiany terytorialne w Europie w 2016 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-2017",
+   "nazwa": "Bliski Wschód (2017)",
+   "opis": "Bliski Wschód w 2017 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-2017",
+   "nazwa": "Zmiany terytorialne w Europie (2017)",
+   "opis": "Zmiany terytorialne w Europie w 2017 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-2018",
+   "nazwa": "Bliski Wschód (2018)",
+   "opis": "Bliski Wschód w 2018 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-2018",
+   "nazwa": "Zmiany terytorialne w Europie (2018)",
+   "opis": "Zmiany terytorialne w Europie w 2018 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "bliski-wschod-2019",
+   "nazwa": "Bliski Wschód (2019)",
+   "opis": "Bliski Wschód w 2019 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-europa-2019",
+   "nazwa": "Zmiany terytorialne w Europie (2019)",
+   "opis": "Zmiany terytorialne w Europie w 2019 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-1900",
+   "nazwa": "Okupacja i kontrola wojskowa (1900)",
+   "opis": "Okupacja i kontrola wojskowa w 1900 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "statusy-1900",
+   "nazwa": "Zarząd i autonomia (1900)",
+   "opis": "Zarząd i autonomia w 1900 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "imperium-niemieckie-1900",
+   "nazwa": "Cesarstwo Niemieckie (1900)",
+   "opis": "Cesarstwo Niemieckie w 1900 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "austro-wegry-1900",
+   "nazwa": "Austro-Węgry (1900)",
+   "opis": "Austro-Węgry w 1900 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "imperium-rosyjskie-1900",
+   "nazwa": "Imperium Rosyjskie (1900)",
+   "opis": "Imperium Rosyjskie w 1900 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-1901",
+   "nazwa": "Okupacja i kontrola wojskowa (1901)",
+   "opis": "Okupacja i kontrola wojskowa w 1901 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "statusy-1901",
+   "nazwa": "Zarząd i autonomia (1901)",
+   "opis": "Zarząd i autonomia w 1901 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "imperium-niemieckie-1901",
+   "nazwa": "Cesarstwo Niemieckie (1901)",
+   "opis": "Cesarstwo Niemieckie w 1901 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "austro-wegry-1901",
+   "nazwa": "Austro-Węgry (1901)",
+   "opis": "Austro-Węgry w 1901 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "imperium-rosyjskie-1901",
+   "nazwa": "Imperium Rosyjskie (1901)",
+   "opis": "Imperium Rosyjskie w 1901 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "statusy-1902",
+   "nazwa": "Zarząd i autonomia (1902)",
+   "opis": "Zarząd i autonomia w 1902 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "imperium-niemieckie-1902",
+   "nazwa": "Cesarstwo Niemieckie (1902)",
+   "opis": "Cesarstwo Niemieckie w 1902 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-1902",
+   "nazwa": "Okupacja i kontrola wojskowa (1902)",
+   "opis": "Okupacja i kontrola wojskowa w 1902 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "austro-wegry-1902",
+   "nazwa": "Austro-Węgry (1902)",
+   "opis": "Austro-Węgry w 1902 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "imperium-rosyjskie-1902",
+   "nazwa": "Imperium Rosyjskie (1902)",
+   "opis": "Imperium Rosyjskie w 1902 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "statusy-1903",
+   "nazwa": "Zarząd i autonomia (1903)",
+   "opis": "Zarząd i autonomia w 1903 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "imperium-niemieckie-1903",
+   "nazwa": "Cesarstwo Niemieckie (1903)",
+   "opis": "Cesarstwo Niemieckie w 1903 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-1903",
+   "nazwa": "Okupacja i kontrola wojskowa (1903)",
+   "opis": "Okupacja i kontrola wojskowa w 1903 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "austro-wegry-1903",
+   "nazwa": "Austro-Węgry (1903)",
+   "opis": "Austro-Węgry w 1903 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "imperium-rosyjskie-1903",
+   "nazwa": "Imperium Rosyjskie (1903)",
+   "opis": "Imperium Rosyjskie w 1903 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "statusy-1904",
+   "nazwa": "Zarząd i autonomia (1904)",
+   "opis": "Zarząd i autonomia w 1904 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "imperium-niemieckie-1904",
+   "nazwa": "Cesarstwo Niemieckie (1904)",
+   "opis": "Cesarstwo Niemieckie w 1904 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "okupacja-1904",
+   "nazwa": "Okupacja i kontrola wojskowa (1904)",
+   "opis": "Okupacja i kontrola wojskowa w 1904 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "austro-wegry-1904",
+   "nazwa": "Austro-Węgry (1904)",
+   "opis": "Austro-Węgry w 1904 r.",
+   "nadrzedna": "nad-dyplomacja"
+  },
+  {
+   "id": "imperium-rosyjskie-1904",
+   "nazwa": "Imperium Rosyjskie (1904)",
+   "opis": "Imperium Rosyjskie w 1904 r.",
+   "nadrzedna": "nad-dyplomacja"
   }
  ],
  "panstwa": [
@@ -3855,6 +4677,12 @@
    "nazwa": "Dania",
    "gw": [
     390
+   ]
+  },
+  {
+   "nazwa": "Grenlandia",
+   "gw": [
+    3901
    ]
   },
   {
@@ -4090,6 +4918,10 @@
    "gw": [
     750
    ]
+  },
+  {
+   "nazwa": "Sikkim",
+   "gw": []
   },
   {
    "nazwa": "Boliwia",
@@ -4900,7 +5732,159 @@
   },
   {
    "nazwa": "Vanuatu",
-   "gw": []
+   "gw": [
+    935
+   ]
+  },
+  {
+   "nazwa": "Rosja",
+   "gw": [
+    365
+   ]
+  },
+  {
+   "nazwa": "Ukraina",
+   "gw": [
+    369
+   ]
+  },
+  {
+   "nazwa": "Białoruś",
+   "gw": [
+    370
+   ]
+  },
+  {
+   "nazwa": "Mołdawia",
+   "gw": [
+    359
+   ]
+  },
+  {
+   "nazwa": "Armenia",
+   "gw": [
+    371
+   ]
+  },
+  {
+   "nazwa": "Gruzja",
+   "gw": [
+    372
+   ]
+  },
+  {
+   "nazwa": "Azerbejdżan",
+   "gw": [
+    373
+   ]
+  },
+  {
+   "nazwa": "Turkmenistan",
+   "gw": [
+    701
+   ]
+  },
+  {
+   "nazwa": "Tadżykistan",
+   "gw": [
+    702
+   ]
+  },
+  {
+   "nazwa": "Kirgistan",
+   "gw": [
+    703
+   ]
+  },
+  {
+   "nazwa": "Uzbekistan",
+   "gw": [
+    704
+   ]
+  },
+  {
+   "nazwa": "Kazachstan",
+   "gw": [
+    705
+   ]
+  },
+  {
+   "nazwa": "Słowenia",
+   "gw": [
+    349
+   ]
+  },
+  {
+   "nazwa": "Bośnia i Hercegowina",
+   "gw": [
+    346
+   ]
+  },
+  {
+   "nazwa": "Czechy",
+   "gw": [
+    316
+   ]
+  },
+  {
+   "nazwa": "Kosowo",
+   "gw": [
+    347
+   ]
+  },
+  {
+   "nazwa": "Serbia",
+   "gw": [
+    340
+   ]
+  },
+  {
+   "nazwa": "Czarnogóra",
+   "gw": [
+    341
+   ]
+  },
+  {
+   "nazwa": "Nowa Fundlandia",
+   "gw": [
+    21
+   ]
+  },
+  {
+   "nazwa": "Transwal",
+   "gw": [
+    563
+   ]
+  },
+  {
+   "nazwa": "Wolne Państwo Orania",
+   "gw": [
+    564
+   ]
+  },
+  {
+   "nazwa": "Wolne Państwo Kongo",
+   "gw": [
+    490
+   ]
+  },
+  {
+   "nazwa": "Austro-Węgry",
+   "gw": [
+    300
+   ]
+  },
+  {
+   "nazwa": "Buchara",
+   "gw": [
+    7020
+   ]
+  },
+  {
+   "nazwa": "Chiwa",
+   "gw": [
+    7030
+   ]
   }
  ],
  "ksztalty": {
@@ -15889,6 +16873,4610 @@
     16.79,
     52.58
    ]
+  ],
+  "bangladesz1971": [
+   [
+    19,
+    85
+   ],
+   [
+    29,
+    85
+   ],
+   [
+    29,
+    96
+   ],
+   [
+    19,
+    96
+   ]
+  ],
+  "synajPrzyczolekN1973": [
+   [
+    31.28,
+    32.29
+   ],
+   [
+    31.26,
+    32.39
+   ],
+   [
+    31.05,
+    32.42
+   ],
+   [
+    30.91,
+    32.48
+   ],
+   [
+    30.75,
+    32.47
+   ],
+   [
+    30.61,
+    32.43
+   ],
+   [
+    30.57,
+    32.35
+   ],
+   [
+    30.65,
+    32.25
+   ],
+   [
+    30.96,
+    32.24
+   ]
+  ],
+  "synajPrzyczolekS1973": [
+   [
+    30.41,
+    32.34
+   ],
+   [
+    30.45,
+    32.49
+   ],
+   [
+    30.27,
+    32.61
+   ],
+   [
+    30.12,
+    32.67
+   ],
+   [
+    29.93,
+    32.65
+   ],
+   [
+    29.95,
+    32.49
+   ],
+   [
+    30.11,
+    32.4
+   ],
+   [
+    30.29,
+    32.3
+   ]
+  ],
+  "suezZachod1973": [
+   [
+    30.56,
+    32.32
+   ],
+   [
+    30.53,
+    32.16
+   ],
+   [
+    30.41,
+    32.07
+   ],
+   [
+    30.25,
+    32.03
+   ],
+   [
+    30.1,
+    31.99
+   ],
+   [
+    29.93,
+    32
+   ],
+   [
+    29.83,
+    32.13
+   ],
+   [
+    29.89,
+    32.34
+   ],
+   [
+    30.01,
+    32.44
+   ],
+   [
+    30.22,
+    32.39
+   ],
+   [
+    30.47,
+    32.36
+   ]
+  ],
+  "golanWysuniety1973": [
+   [
+    33.36,
+    35.81
+   ],
+   [
+    33.34,
+    36.03
+   ],
+   [
+    33.25,
+    36.06
+   ],
+   [
+    33.18,
+    36
+   ],
+   [
+    33.095,
+    35.94
+   ],
+   [
+    33.065,
+    35.82
+   ],
+   [
+    33.17,
+    35.75
+   ]
+  ],
+  "cyprPolnoc1974": [
+   [
+    35.08,
+    32.81
+   ],
+   [
+    35.1,
+    32.885
+   ],
+   [
+    35.055,
+    32.98
+   ],
+   [
+    35.069,
+    33.095
+   ],
+   [
+    35.084,
+    33.201
+   ],
+   [
+    35.132,
+    33.291
+   ],
+   [
+    35.177,
+    33.375
+   ],
+   [
+    35.155,
+    33.49
+   ],
+   [
+    35.113,
+    33.665
+   ],
+   [
+    35.07,
+    33.79
+   ],
+   [
+    35.078,
+    33.9
+   ],
+   [
+    35.11,
+    34.07
+   ],
+   [
+    35.75,
+    35
+   ],
+   [
+    35.94,
+    33.58
+   ],
+   [
+    35.53,
+    32.65
+   ],
+   [
+    35.22,
+    32.63
+   ]
+  ],
+  "synajPasEgipt1974": [
+   [
+    31.32,
+    32.17
+   ],
+   [
+    31.32,
+    32.43
+   ],
+   [
+    31.05,
+    32.4
+   ],
+   [
+    30.8,
+    32.49
+   ],
+   [
+    30.6,
+    32.43
+   ],
+   [
+    30.4,
+    32.5
+   ],
+   [
+    30.2,
+    32.63
+   ],
+   [
+    29.94,
+    32.68
+   ],
+   [
+    29.89,
+    32.47
+   ],
+   [
+    30.29,
+    32.25
+   ],
+   [
+    30.87,
+    32.18
+   ]
+  ],
+  "synajStrefaONZ1974": [
+   [
+    31.29,
+    32.31
+   ],
+   [
+    31.29,
+    32.52
+   ],
+   [
+    31,
+    32.52
+   ],
+   [
+    30.74,
+    32.59
+   ],
+   [
+    30.52,
+    32.56
+   ],
+   [
+    30.34,
+    32.64
+   ],
+   [
+    30.14,
+    32.78
+   ],
+   [
+    29.89,
+    32.8
+   ],
+   [
+    29.89,
+    32.57
+   ],
+   [
+    30.19,
+    32.45
+   ],
+   [
+    30.42,
+    32.37
+   ],
+   [
+    30.73,
+    32.34
+   ],
+   [
+    30.94,
+    32.3
+   ]
+  ],
+  "kunajtiraStrefa1974": [
+   [
+    33.36,
+    35.79
+   ],
+   [
+    33.32,
+    35.88
+   ],
+   [
+    33.24,
+    35.88
+   ],
+   [
+    33.14,
+    35.875
+   ],
+   [
+    33.07,
+    35.85
+   ],
+   [
+    32.94,
+    35.82
+   ],
+   [
+    32.83,
+    35.81
+   ],
+   [
+    32.72,
+    35.75
+   ],
+   [
+    32.72,
+    35.72
+   ],
+   [
+    32.9,
+    35.76
+   ],
+   [
+    33.03,
+    35.784
+   ],
+   [
+    33.107,
+    35.791
+   ],
+   [
+    33.14,
+    35.79
+   ],
+   [
+    33.24,
+    35.829
+   ],
+   [
+    33.31,
+    35.784
+   ]
+  ],
+  "timorDili1975": [
+   [
+    -8.37,
+    125.4
+   ],
+   [
+    -8.42,
+    125.74
+   ],
+   [
+    -8.67,
+    125.68
+   ],
+   [
+    -8.67,
+    125.47
+   ]
+  ],
+  "timorBaucau1975": [
+   [
+    -8.32,
+    126.29
+   ],
+   [
+    -8.32,
+    126.58
+   ],
+   [
+    -8.6,
+    126.56
+   ],
+   [
+    -8.59,
+    126.32
+   ]
+  ],
+  "synajEgipt1976": [
+   [
+    31.31,
+    32.15
+   ],
+   [
+    31.31,
+    32.54
+   ],
+   [
+    31.09,
+    32.52
+   ],
+   [
+    30.88,
+    32.59
+   ],
+   [
+    30.58,
+    32.57
+   ],
+   [
+    30.32,
+    32.69
+   ],
+   [
+    30.07,
+    32.78
+   ],
+   [
+    29.81,
+    32.87
+   ],
+   [
+    29.44,
+    33.09
+   ],
+   [
+    29.13,
+    33.21
+   ],
+   [
+    28.82,
+    33.31
+   ],
+   [
+    28.62,
+    33.2
+   ],
+   [
+    28.56,
+    32.94
+   ],
+   [
+    29.5,
+    32.47
+   ],
+   [
+    30.03,
+    32.27
+   ],
+   [
+    30.74,
+    32.14
+   ]
+  ],
+  "synajUnef1976": [
+   [
+    31.3,
+    32.46
+   ],
+   [
+    31.3,
+    32.65
+   ],
+   [
+    31.04,
+    32.7
+   ],
+   [
+    30.79,
+    32.77
+   ],
+   [
+    30.56,
+    32.76
+   ],
+   [
+    30.28,
+    32.91
+   ],
+   [
+    30.04,
+    33.02
+   ],
+   [
+    29.77,
+    33.16
+   ],
+   [
+    29.46,
+    33.33
+   ],
+   [
+    29.12,
+    33.4
+   ],
+   [
+    28.74,
+    33.49
+   ],
+   [
+    28.61,
+    33.23
+   ],
+   [
+    28.85,
+    33.17
+   ],
+   [
+    29.15,
+    33.03
+   ],
+   [
+    29.55,
+    32.8
+   ],
+   [
+    29.91,
+    32.66
+   ],
+   [
+    30.21,
+    32.55
+   ],
+   [
+    30.69,
+    32.46
+   ]
+  ],
+  "ogaden1977": [
+   [
+    9.86,
+    43.18
+   ],
+   [
+    9.73,
+    44.22
+   ],
+   [
+    8.65,
+    46.9
+   ],
+   [
+    7.89,
+    47.21
+   ],
+   [
+    6.79,
+    46.98
+   ],
+   [
+    5.29,
+    45.3
+   ],
+   [
+    4.9,
+    43.58
+   ],
+   [
+    5.29,
+    42.6
+   ],
+   [
+    6.28,
+    41.8
+   ],
+   [
+    7.51,
+    42.09
+   ],
+   [
+    8.41,
+    42.27
+   ],
+   [
+    9.01,
+    42.51
+   ],
+   [
+    9.45,
+    42.58
+   ]
+  ],
+  "marjayoun1978": [
+   [
+    33.36,
+    35.49
+   ],
+   [
+    33.42,
+    35.57
+   ],
+   [
+    33.386,
+    35.67
+   ],
+   [
+    33.21,
+    35.65
+   ],
+   [
+    33.22,
+    35.557
+   ],
+   [
+    33.27,
+    35.5
+   ]
+  ],
+  "synajZwroty1979": [
+   [
+    31.54,
+    32.1
+   ],
+   [
+    31.54,
+    34.07
+   ],
+   [
+    31.03,
+    34.04
+   ],
+   [
+    30.91,
+    33.69
+   ],
+   [
+    30.67,
+    33.63
+   ],
+   [
+    30.35,
+    33.6
+   ],
+   [
+    30.04,
+    33.55
+   ],
+   [
+    29.63,
+    33.6
+   ],
+   [
+    29.25,
+    33.78
+   ],
+   [
+    28.73,
+    33.92
+   ],
+   [
+    28.37,
+    33.82
+   ],
+   [
+    28.11,
+    33.62
+   ],
+   [
+    27.91,
+    33.21
+   ],
+   [
+    29.28,
+    32.13
+   ],
+   [
+    30.49,
+    31.9
+   ]
+  ],
+  "synajZwroty1980": [
+   [
+    31.54,
+    32.1
+   ],
+   [
+    31.54,
+    34.06
+   ],
+   [
+    31.08,
+    34.05
+   ],
+   [
+    30.78,
+    34.03
+   ],
+   [
+    30.47,
+    34.04
+   ],
+   [
+    30.11,
+    34.04
+   ],
+   [
+    29.74,
+    34.1
+   ],
+   [
+    29.43,
+    34.12
+   ],
+   [
+    29.09,
+    34.13
+   ],
+   [
+    28.73,
+    34.22
+   ],
+   [
+    28.28,
+    34.2
+   ],
+   [
+    27.73,
+    34.28
+   ],
+   [
+    27.48,
+    33.2
+   ],
+   [
+    29.28,
+    32.13
+   ],
+   [
+    30.49,
+    31.9
+   ]
+  ],
+  "iranFrontPoludnie1980": [
+   [
+    31.47,
+    47.76
+   ],
+   [
+    31.47,
+    48.35
+   ],
+   [
+    31.195,
+    48.34
+   ],
+   [
+    30.74,
+    48.423
+   ],
+   [
+    30.45,
+    48.235
+   ],
+   [
+    30.39,
+    48.125
+   ],
+   [
+    30.48,
+    47.99
+   ],
+   [
+    30.75,
+    47.87
+   ]
+  ],
+  "iranFrontZachod1980": [
+   [
+    34.7,
+    45.46
+   ],
+   [
+    34.7,
+    45.68
+   ],
+   [
+    34.53,
+    45.76
+   ],
+   [
+    34.36,
+    45.78
+   ],
+   [
+    34.27,
+    45.61
+   ],
+   [
+    34.34,
+    45.43
+   ]
+  ],
+  "iranFrontPoludnie1981": [
+   [
+    31.45,
+    47.76
+   ],
+   [
+    31.45,
+    48.29
+   ],
+   [
+    31.14,
+    48.24
+   ],
+   [
+    30.71,
+    48.235
+   ],
+   [
+    30.46,
+    48.21
+   ],
+   [
+    30.393,
+    48.14
+   ],
+   [
+    30.48,
+    47.98
+   ],
+   [
+    30.75,
+    47.87
+   ]
+  ],
+  "libanIzrael1982": [
+   [
+    33.91,
+    35.27
+   ],
+   [
+    33.845,
+    35.49
+   ],
+   [
+    33.794,
+    35.66
+   ],
+   [
+    33.69,
+    35.785
+   ],
+   [
+    33.559,
+    35.88
+   ],
+   [
+    33.44,
+    35.875
+   ],
+   [
+    33.21,
+    35.79
+   ],
+   [
+    32.96,
+    35.66
+   ],
+   [
+    32.93,
+    35.08
+   ],
+   [
+    33.18,
+    34.98
+   ],
+   [
+    33.58,
+    35.02
+   ]
+  ],
+  "libanAwali1983": [
+   [
+    33.58,
+    35.04
+   ],
+   [
+    33.573,
+    35.438
+   ],
+   [
+    33.601,
+    35.56
+   ],
+   [
+    33.605,
+    35.733
+   ],
+   [
+    33.518,
+    35.901
+   ],
+   [
+    33.325,
+    35.9
+   ],
+   [
+    33.02,
+    35.79
+   ],
+   [
+    32.9,
+    35.07
+   ],
+   [
+    33.2,
+    34.99
+   ]
+  ],
+  "pasAouzou1984": [
+   [
+    24.55,
+    14.4
+   ],
+   [
+    24.75,
+    20
+   ],
+   [
+    23.36,
+    24.5
+   ],
+   [
+    18.49,
+    24.5
+   ],
+   [
+    18.75,
+    24
+   ],
+   [
+    20.62,
+    20.2
+   ],
+   [
+    21.21,
+    18.75
+   ],
+   [
+    21.68,
+    17.42
+   ],
+   [
+    22.08,
+    16.58
+   ],
+   [
+    22.48,
+    15.46
+   ],
+   [
+    22.95,
+    14.8
+   ]
+  ],
+  "libanStrefa1985": [
+   [
+    33.17,
+    35.04
+   ],
+   [
+    33.194,
+    35.21
+   ],
+   [
+    33.159,
+    35.34
+   ],
+   [
+    33.22,
+    35.48
+   ],
+   [
+    33.29,
+    35.505
+   ],
+   [
+    33.385,
+    35.54
+   ],
+   [
+    33.438,
+    35.65
+   ],
+   [
+    33.397,
+    35.78
+   ],
+   [
+    33.255,
+    35.86
+   ],
+   [
+    33.01,
+    35.83
+   ],
+   [
+    32.94,
+    35.12
+   ],
+   [
+    33.04,
+    35.02
+   ]
+  ],
+  "faw1986": [
+   [
+    30.2,
+    48.23
+   ],
+   [
+    30.21,
+    48.55
+   ],
+   [
+    30.05,
+    48.68
+   ],
+   [
+    29.8,
+    48.84
+   ],
+   [
+    29.72,
+    48.52
+   ],
+   [
+    29.9,
+    48.265
+   ]
+  ],
+  "saharaWalZachod1987": [
+   [
+    28.33,
+    -18.48
+   ],
+   [
+    28.33,
+    -8.12
+   ],
+   [
+    27.73,
+    -8.52
+   ],
+   [
+    27.35,
+    -8.72
+   ],
+   [
+    27.1,
+    -9.33
+   ],
+   [
+    26.78,
+    -9.72
+   ],
+   [
+    26.4,
+    -9.95
+   ],
+   [
+    26.1,
+    -10.04
+   ],
+   [
+    25.91,
+    -10.55
+   ],
+   [
+    25.49,
+    -11.15
+   ],
+   [
+    25.45,
+    -11.88
+   ],
+   [
+    24.65,
+    -11.99
+   ],
+   [
+    24.27,
+    -12.38
+   ],
+   [
+    23.87,
+    -12.57
+   ],
+   [
+    23.76,
+    -13.21
+   ],
+   [
+    23.39,
+    -13.6
+   ],
+   [
+    22.83,
+    -14.13
+   ],
+   [
+    22.27,
+    -14.73
+   ],
+   [
+    22.06,
+    -15.55
+   ],
+   [
+    21.74,
+    -16.37
+   ],
+   [
+    21.54,
+    -16.91
+   ],
+   [
+    21.47,
+    -17.23
+   ],
+   [
+    20.55,
+    -18.48
+   ]
+  ],
+  "krajinaSzkic1991": [
+   [
+    43.85,
+    15.48
+   ],
+   [
+    44.11,
+    15.38
+   ],
+   [
+    44.76,
+    15.36
+   ],
+   [
+    45.08,
+    15.48
+   ],
+   [
+    45.21,
+    15.98
+   ],
+   [
+    45.44,
+    16.08
+   ],
+   [
+    45.43,
+    16.48
+   ],
+   [
+    45.09,
+    16.47
+   ],
+   [
+    44.77,
+    16.32
+   ],
+   [
+    44.07,
+    16.32
+   ],
+   [
+    43.86,
+    16.13
+   ]
+  ],
+  "karabachRdzen1991": [
+   [
+    40.36,
+    46.6
+   ],
+   [
+    40.35,
+    46.95
+   ],
+   [
+    40.1,
+    47.02
+   ],
+   [
+    39.88,
+    46.99
+   ],
+   [
+    39.53,
+    47.22
+   ],
+   [
+    39.45,
+    47.04
+   ],
+   [
+    39.6,
+    46.79
+   ],
+   [
+    39.91,
+    46.62
+   ],
+   [
+    40.11,
+    46.59
+   ]
+  ],
+  "naddniestrze1992": [
+   [
+    48.18,
+    28.61
+   ],
+   [
+    48.17,
+    29.03
+   ],
+   [
+    47.81,
+    29.19
+   ],
+   [
+    47.51,
+    29.16
+   ],
+   [
+    47.39,
+    29.36
+   ],
+   [
+    47.07,
+    29.48
+   ],
+   [
+    46.92,
+    29.4
+   ],
+   [
+    46.75,
+    29.45
+   ],
+   [
+    46.62,
+    29.89
+   ],
+   [
+    46.54,
+    30.05
+   ],
+   [
+    46.75,
+    30.04
+   ],
+   [
+    47.06,
+    29.97
+   ],
+   [
+    47.65,
+    29.69
+   ],
+   [
+    47.95,
+    29.36
+   ],
+   [
+    48.24,
+    29.14
+   ]
+  ],
+  "osetiaPoludniowa1992": [
+   [
+    42.73,
+    43.53
+   ],
+   [
+    42.62,
+    44.22
+   ],
+   [
+    42.42,
+    44.57
+   ],
+   [
+    42.18,
+    44.56
+   ],
+   [
+    42.13,
+    44.33
+   ],
+   [
+    42.19,
+    44.03
+   ],
+   [
+    42.14,
+    43.86
+   ],
+   [
+    42.29,
+    43.64
+   ],
+   [
+    42.53,
+    43.56
+   ]
+  ],
+  "abchazja1992": [
+   [
+    43.65,
+    39.85
+   ],
+   [
+    43.72,
+    40.46
+   ],
+   [
+    43.35,
+    41.02
+   ],
+   [
+    43.19,
+    41.82
+   ],
+   [
+    42.92,
+    42.22
+   ],
+   [
+    42.68,
+    42.1
+   ],
+   [
+    42.53,
+    41.65
+   ],
+   [
+    42.37,
+    41.53
+   ],
+   [
+    42.47,
+    40.92
+   ],
+   [
+    43.01,
+    40.02
+   ]
+  ],
+  "kurdystan1992": [
+   [
+    37.41,
+    42.33
+   ],
+   [
+    37.56,
+    44.02
+   ],
+   [
+    37.49,
+    45.62
+   ],
+   [
+    36.67,
+    46.19
+   ],
+   [
+    35.08,
+    46.24
+   ],
+   [
+    34.92,
+    45.64
+   ],
+   [
+    35.37,
+    45.38
+   ],
+   [
+    35.59,
+    44.92
+   ],
+   [
+    36.08,
+    43.76
+   ],
+   [
+    36.51,
+    43.28
+   ],
+   [
+    37.01,
+    43.07
+   ]
+  ],
+  "krajinaWsch1992": [
+   [
+    45.93,
+    18.55
+   ],
+   [
+    45.93,
+    19.22
+   ],
+   [
+    45.2,
+    19.33
+   ],
+   [
+    45.09,
+    19.1
+   ],
+   [
+    45.2,
+    18.8
+   ],
+   [
+    45.51,
+    18.75
+   ],
+   [
+    45.53,
+    18.52
+   ]
+  ],
+  "krajinaZach1992": [
+   [
+    45.57,
+    17.09
+   ],
+   [
+    45.56,
+    17.37
+   ],
+   [
+    45.32,
+    17.49
+   ],
+   [
+    45.16,
+    17.31
+   ],
+   [
+    45.08,
+    16.98
+   ],
+   [
+    45.31,
+    16.93
+   ]
+  ],
+  "karabachOkolice1993": [
+   [
+    40.36,
+    45.55
+   ],
+   [
+    40.46,
+    45.97
+   ],
+   [
+    40.27,
+    46.6
+   ],
+   [
+    40.16,
+    47.02
+   ],
+   [
+    39.96,
+    47.1
+   ],
+   [
+    39.69,
+    47.27
+   ],
+   [
+    39.31,
+    47.4
+   ],
+   [
+    39.04,
+    46.85
+   ],
+   [
+    38.89,
+    46.55
+   ],
+   [
+    39.42,
+    46.18
+   ],
+   [
+    39.87,
+    45.9
+   ]
+  ],
+  "gazaKatif1994": [
+   [
+    31.236,
+    34.205
+   ],
+   [
+    31.286,
+    34.228
+   ],
+   [
+    31.326,
+    34.263
+   ],
+   [
+    31.367,
+    34.288
+   ],
+   [
+    31.42,
+    34.339
+   ],
+   [
+    31.432,
+    34.364
+   ],
+   [
+    31.394,
+    34.363
+   ],
+   [
+    31.353,
+    34.321
+   ],
+   [
+    31.32,
+    34.295
+   ],
+   [
+    31.275,
+    34.285
+   ],
+   [
+    31.235,
+    34.249
+   ]
+  ],
+  "gazaErez1994": [
+   [
+    31.572,
+    34.466
+   ],
+   [
+    31.604,
+    34.499
+   ],
+   [
+    31.563,
+    34.561
+   ],
+   [
+    31.537,
+    34.533
+   ],
+   [
+    31.548,
+    34.493
+   ]
+  ],
+  "gazaNetzarim1994": [
+   [
+    31.459,
+    34.365
+   ],
+   [
+    31.499,
+    34.395
+   ],
+   [
+    31.461,
+    34.445
+   ],
+   [
+    31.437,
+    34.41
+   ]
+  ],
+  "gazaDarom1994": [
+   [
+    31.424,
+    34.343
+   ],
+   [
+    31.44,
+    34.368
+   ],
+   [
+    31.423,
+    34.398
+   ],
+   [
+    31.401,
+    34.375
+   ]
+  ],
+  "jerycho1994": [
+   [
+    31.829,
+    35.402
+   ],
+   [
+    31.872,
+    35.396
+   ],
+   [
+    31.899,
+    35.433
+   ],
+   [
+    31.894,
+    35.482
+   ],
+   [
+    31.861,
+    35.494
+   ],
+   [
+    31.819,
+    35.458
+   ],
+   [
+    31.824,
+    35.42
+   ]
+  ],
+  "czeczenia1994": [
+   [
+    43.99,
+    44.76
+   ],
+   [
+    44.04,
+    45.46
+   ],
+   [
+    43.99,
+    45.93
+   ],
+   [
+    43.74,
+    46.21
+   ],
+   [
+    43.5,
+    46.22
+   ],
+   [
+    43.17,
+    46.48
+   ],
+   [
+    42.75,
+    46.38
+   ],
+   [
+    42.58,
+    45.74
+   ],
+   [
+    42.76,
+    45.12
+   ],
+   [
+    43.13,
+    44.94
+   ],
+   [
+    43.4,
+    45.13
+   ],
+   [
+    43.64,
+    44.78
+   ]
+  ],
+  "osloDzenin1995": [
+   [
+    32.431,
+    35.266
+   ],
+   [
+    32.431,
+    35.334
+   ],
+   [
+    32.484,
+    35.334
+   ],
+   [
+    32.484,
+    35.266
+   ]
+  ],
+  "osloNablus1995": [
+   [
+    32.199,
+    35.216
+   ],
+   [
+    32.199,
+    35.3
+   ],
+   [
+    32.25,
+    35.3
+   ],
+   [
+    32.25,
+    35.216
+   ]
+  ],
+  "osloTulkarm1995": [
+   [
+    32.284,
+    35.006
+   ],
+   [
+    32.284,
+    35.057
+   ],
+   [
+    32.341,
+    35.057
+   ],
+   [
+    32.341,
+    35.006
+   ]
+  ],
+  "osloKalkilja1995": [
+   [
+    32.174,
+    34.959
+   ],
+   [
+    32.174,
+    35.008
+   ],
+   [
+    32.203,
+    35.008
+   ],
+   [
+    32.203,
+    34.959
+   ]
+  ],
+  "osloRamallah1995": [
+   [
+    31.877,
+    35.174
+   ],
+   [
+    31.877,
+    35.242
+   ],
+   [
+    31.942,
+    35.242
+   ],
+   [
+    31.942,
+    35.174
+   ]
+  ],
+  "osloBetlejem1995": [
+   [
+    31.675,
+    35.166
+   ],
+   [
+    31.675,
+    35.223
+   ],
+   [
+    31.726,
+    35.223
+   ],
+   [
+    31.726,
+    35.166
+   ]
+  ],
+  "daytonRsZach1995": [
+   [
+    45.36,
+    16
+   ],
+   [
+    45.37,
+    18.89
+   ],
+   [
+    44.86,
+    18.72
+   ],
+   [
+    44.83,
+    18.51
+   ],
+   [
+    44.73,
+    18.21
+   ],
+   [
+    44.68,
+    17.92
+   ],
+   [
+    44.55,
+    17.68
+   ],
+   [
+    44.49,
+    17.46
+   ],
+   [
+    44.35,
+    17.14
+   ],
+   [
+    44.24,
+    17.04
+   ],
+   [
+    44.42,
+    16.78
+   ],
+   [
+    44.59,
+    16.79
+   ],
+   [
+    44.71,
+    16.51
+   ],
+   [
+    44.86,
+    16.28
+   ],
+   [
+    45.05,
+    16.25
+   ]
+  ],
+  "daytonRsWsch1995": [
+   [
+    45.11,
+    18.54
+   ],
+   [
+    45.16,
+    19.5
+   ],
+   [
+    44.56,
+    19.91
+   ],
+   [
+    43.99,
+    19.58
+   ],
+   [
+    43.35,
+    19.42
+   ],
+   [
+    42.41,
+    19.01
+   ],
+   [
+    42.43,
+    18.26
+   ],
+   [
+    42.72,
+    17.97
+   ],
+   [
+    43.03,
+    18.01
+   ],
+   [
+    43.34,
+    18.12
+   ],
+   [
+    43.61,
+    18.28
+   ],
+   [
+    43.77,
+    18.43
+   ],
+   [
+    43.79,
+    18.62
+   ],
+   [
+    43.6,
+    18.75
+   ],
+   [
+    43.59,
+    18.93
+   ],
+   [
+    43.74,
+    19.03
+   ],
+   [
+    43.82,
+    18.84
+   ],
+   [
+    44.04,
+    18.49
+   ],
+   [
+    44.25,
+    18.62
+   ],
+   [
+    44.38,
+    18.86
+   ],
+   [
+    44.58,
+    18.91
+   ],
+   [
+    44.72,
+    18.74
+   ],
+   [
+    44.84,
+    18.64
+   ]
+  ],
+  "gagauzjaRdzen1995": [
+   [
+    46.43,
+    28.46
+   ],
+   [
+    46.49,
+    28.73
+   ],
+   [
+    46.34,
+    28.85
+   ],
+   [
+    46.11,
+    29.03
+   ],
+   [
+    45.93,
+    28.91
+   ],
+   [
+    45.99,
+    28.64
+   ],
+   [
+    46.31,
+    28.55
+   ]
+  ],
+  "gagauzjaWulkan1995": [
+   [
+    45.605,
+    28.28
+   ],
+   [
+    45.605,
+    28.452
+   ],
+   [
+    45.728,
+    28.452
+   ],
+   [
+    45.728,
+    28.28
+   ]
+  ],
+  "taliban1996": [
+   [
+    35.3,
+    59.9
+   ],
+   [
+    35.2,
+    62.2
+   ],
+   [
+    34.96,
+    63.85
+   ],
+   [
+    34.58,
+    64.7
+   ],
+   [
+    33.65,
+    66.1
+   ],
+   [
+    33.36,
+    67.43
+   ],
+   [
+    33.78,
+    68.44
+   ],
+   [
+    34.1,
+    69.02
+   ],
+   [
+    34.68,
+    69
+   ],
+   [
+    34.87,
+    69.3
+   ],
+   [
+    35.02,
+    70.05
+   ],
+   [
+    35.49,
+    71.64
+   ],
+   [
+    34.75,
+    72.4
+   ],
+   [
+    32.51,
+    72.32
+   ],
+   [
+    27.2,
+    66.2
+   ],
+   [
+    28,
+    59.8
+   ]
+  ],
+  "kivuAfdl1996": [
+   [
+    0.02,
+    28.76
+   ],
+   [
+    -0.78,
+    28.72
+   ],
+   [
+    -1.4,
+    28.53
+   ],
+   [
+    -2.08,
+    28.52
+   ],
+   [
+    -2.75,
+    28.45
+   ],
+   [
+    -3.65,
+    28.78
+   ],
+   [
+    -4.18,
+    29.03
+   ],
+   [
+    -4.35,
+    30.05
+   ],
+   [
+    -1.22,
+    30.1
+   ],
+   [
+    0.02,
+    29.7
+   ]
+  ],
+  "hebron1997": [
+   [
+    31.505,
+    35.067
+   ],
+   [
+    31.556,
+    35.066
+   ],
+   [
+    31.56,
+    35.117
+   ],
+   [
+    31.546,
+    35.139
+   ],
+   [
+    31.503,
+    35.128
+   ]
+  ],
+  "afganistanPolnocnyWschod1998": [
+   [
+    36.26,
+    68.8
+   ],
+   [
+    36.55,
+    69.06
+   ],
+   [
+    36.95,
+    69
+   ],
+   [
+    37.75,
+    68.72
+   ],
+   [
+    38.4,
+    72
+   ],
+   [
+    37.55,
+    75.2
+   ],
+   [
+    36.5,
+    75.3
+   ],
+   [
+    35.57,
+    71.22
+   ],
+   [
+    35.31,
+    70.23
+   ],
+   [
+    35.06,
+    69.6
+   ],
+   [
+    35.23,
+    69.24
+   ],
+   [
+    35.56,
+    69.31
+   ],
+   [
+    35.91,
+    69.76
+   ]
+  ],
+  "kongoRcd1998": [
+   [
+    2.55,
+    29.3
+   ],
+   [
+    2.65,
+    31
+   ],
+   [
+    -6.3,
+    31
+   ],
+   [
+    -7.26,
+    29.72
+   ],
+   [
+    -6.48,
+    28.28
+   ],
+   [
+    -5,
+    27.47
+   ],
+   [
+    -3.73,
+    27.18
+   ],
+   [
+    -1.95,
+    27.38
+   ],
+   [
+    -0.4,
+    27.13
+   ],
+   [
+    0.92,
+    27.92
+   ],
+   [
+    1.97,
+    28.5
+   ]
+  ],
+  "puntlandRdzen1998": [
+   [
+    12.25,
+    48.95
+   ],
+   [
+    12.25,
+    52.4
+   ],
+   [
+    7.09,
+    51.83
+   ],
+   [
+    6.68,
+    49.05
+   ],
+   [
+    6.85,
+    47.55
+   ],
+   [
+    7.92,
+    47.48
+   ],
+   [
+    9.03,
+    47.73
+   ],
+   [
+    10.22,
+    48.67
+   ],
+   [
+    11.28,
+    48.5
+   ]
+  ],
+  "kongoRcdPolnoc1999": [
+   [
+    4.96,
+    24.7
+   ],
+   [
+    5.41,
+    31.7
+   ],
+   [
+    -0.55,
+    31.7
+   ],
+   [
+    -0.78,
+    29.52
+   ],
+   [
+    -0.24,
+    28.32
+   ],
+   [
+    0.12,
+    26.64
+   ],
+   [
+    1.14,
+    25.39
+   ],
+   [
+    2.5,
+    24.84
+   ]
+  ],
+  "kongoMlc1999": [
+   [
+    5.59,
+    16.9
+   ],
+   [
+    5.55,
+    25
+   ],
+   [
+    3.56,
+    24.83
+   ],
+   [
+    2.5,
+    24.27
+   ],
+   [
+    2.47,
+    23.01
+   ],
+   [
+    1.74,
+    22.58
+   ],
+   [
+    1.62,
+    20.78
+   ],
+   [
+    1.03,
+    19.1
+   ],
+   [
+    2.22,
+    17.41
+   ]
+  ],
+  "brcko2000": [
+   [
+    44.735,
+    18.66
+   ],
+   [
+    44.758,
+    18.557
+   ],
+   [
+    44.879,
+    18.555
+   ],
+   [
+    44.965,
+    18.67
+   ],
+   [
+    44.93,
+    18.876
+   ],
+   [
+    44.83,
+    18.897
+   ],
+   [
+    44.756,
+    18.828
+   ]
+  ],
+  "szeba2000": [
+   [
+    33.28,
+    35.655
+   ],
+   [
+    33.307,
+    35.686
+   ],
+   [
+    33.325,
+    35.74
+   ],
+   [
+    33.309,
+    35.789
+   ],
+   [
+    33.276,
+    35.775
+   ],
+   [
+    33.275,
+    35.705
+   ]
+  ],
+  "erytreaTsz2001": [
+   [
+    14.51043,
+    36.51078
+   ],
+   [
+    14.27,
+    36.542
+   ],
+   [
+    14.317,
+    36.643
+   ],
+   [
+    14.328,
+    36.827
+   ],
+   [
+    14.261,
+    36.999
+   ],
+   [
+    14.288,
+    37.075
+   ],
+   [
+    14.425,
+    37.125
+   ],
+   [
+    14.452,
+    37.287
+   ],
+   [
+    14.356,
+    37.392
+   ],
+   [
+    14.114,
+    37.532
+   ],
+   [
+    14.103,
+    37.572
+   ],
+   [
+    14.884,
+    37.91
+   ],
+   [
+    14.721,
+    38.04
+   ],
+   [
+    14.677,
+    38.263
+   ],
+   [
+    14.521,
+    38.335
+   ],
+   [
+    14.418,
+    38.45
+   ],
+   [
+    14.5,
+    38.893
+   ],
+   [
+    14.589,
+    39.012
+   ],
+   [
+    14.655,
+    39.023
+   ],
+   [
+    14.644,
+    39.095
+   ],
+   [
+    14.6,
+    39.152
+   ],
+   [
+    14.485,
+    39.21
+   ],
+   [
+    14.474,
+    39.264
+   ],
+   [
+    14.512,
+    39.483
+   ],
+   [
+    14.566,
+    39.53
+   ],
+   [
+    14.493,
+    39.703
+   ],
+   [
+    14.514,
+    39.779
+   ],
+   [
+    14.432,
+    39.905
+   ],
+   [
+    14.47,
+    40.117
+   ],
+   [
+    14.425,
+    40.272
+   ],
+   [
+    14.282,
+    40.434
+   ],
+   [
+    14.22,
+    40.553
+   ],
+   [
+    14.153,
+    40.801
+   ],
+   [
+    13.866,
+    41.075
+   ],
+   [
+    13.612,
+    41.219
+   ],
+   [
+    13.237,
+    41.759
+   ],
+   [
+    12.885,
+    41.953
+   ],
+   [
+    12.725,
+    42.216
+   ],
+   [
+    12.469,
+    42.399
+   ],
+   [
+    12.529,
+    42.457
+   ],
+   [
+    12.504,
+    42.536
+   ],
+   [
+    12.42594,
+    42.62365
+   ],
+   [
+    12.57842,
+    42.60014
+   ],
+   [
+    12.86751,
+    42.39428
+   ],
+   [
+    12.97218,
+    42.27125
+   ],
+   [
+    13.04125,
+    42.12541
+   ],
+   [
+    13.29371,
+    42.00173
+   ],
+   [
+    13.40959,
+    41.90702
+   ],
+   [
+    13.76082,
+    41.39868
+   ],
+   [
+    14.01083,
+    41.25202
+   ],
+   [
+    14.31532,
+    40.96132
+   ],
+   [
+    14.46506,
+    40.57249
+   ],
+   [
+    14.64036,
+    40.33858
+   ],
+   [
+    14.69397,
+    40.13716
+   ],
+   [
+    14.67534,
+    39.96281
+   ],
+   [
+    14.73064,
+    39.84094
+   ],
+   [
+    14.72594,
+    39.69984
+   ],
+   [
+    14.78728,
+    39.5709
+   ],
+   [
+    14.76835,
+    39.42877
+   ],
+   [
+    14.7109,
+    39.3524
+   ],
+   [
+    14.84119,
+    39.20632
+   ],
+   [
+    14.87963,
+    39.01364
+   ],
+   [
+    14.83704,
+    38.88664
+   ],
+   [
+    14.70214,
+    38.78341
+   ],
+   [
+    14.65036,
+    38.53215
+   ],
+   [
+    14.80565,
+    38.45318
+   ],
+   [
+    14.86485,
+    38.39025
+   ],
+   [
+    14.91554,
+    38.17428
+   ],
+   [
+    15.07007,
+    38.04004
+   ],
+   [
+    15.10875,
+    37.91109
+   ],
+   [
+    15.09216,
+    37.82205
+   ],
+   [
+    15.00995,
+    37.7174
+   ],
+   [
+    14.56486,
+    37.52003
+   ],
+   [
+    14.67026,
+    37.34183
+   ],
+   [
+    14.67769,
+    37.20333
+   ],
+   [
+    14.61662,
+    37.00352
+   ],
+   [
+    14.54129,
+    36.92477
+   ],
+   [
+    14.54123,
+    36.62818
+   ]
+  ],
+  "bakassi2002": [
+   [
+    4.745,
+    8.448
+   ],
+   [
+    4.681,
+    8.55
+   ],
+   [
+    4.518,
+    8.646
+   ],
+   [
+    4.415,
+    8.64
+   ],
+   [
+    4.432,
+    8.453
+   ],
+   [
+    4.492,
+    8.441
+   ],
+   [
+    4.634,
+    8.43
+   ]
+  ],
+  "ituri2003": [
+   [
+    3.9,
+    29.24
+   ],
+   [
+    3.5,
+    31.12
+   ],
+   [
+    1.24,
+    31.13
+   ],
+   [
+    -0.14,
+    30.23
+   ],
+   [
+    0.61,
+    28.96
+   ],
+   [
+    1.83,
+    28.3
+   ],
+   [
+    3,
+    28.4
+   ]
+  ],
+  "darfur2003": [
+   [
+    20.05,
+    22.72
+   ],
+   [
+    20.08,
+    26.06
+   ],
+   [
+    15.38,
+    26.05
+   ],
+   [
+    12.25,
+    27.53
+   ],
+   [
+    10.45,
+    27.26
+   ],
+   [
+    9.46,
+    26.33
+   ],
+   [
+    8.65,
+    24.7
+   ],
+   [
+    8.85,
+    21.6
+   ],
+   [
+    15.75,
+    21.55
+   ]
+  ],
+  "aceh2005": [
+   [
+    6.5,
+    94.2
+   ],
+   [
+    6.5,
+    98.55
+   ],
+   [
+    4.3,
+    98.57
+   ],
+   [
+    3.77,
+    98.07
+   ],
+   [
+    3.16,
+    98.2
+   ],
+   [
+    2.5,
+    98.06
+   ],
+   [
+    2.22,
+    97.88
+   ],
+   [
+    2.1,
+    95.3
+   ],
+   [
+    3.09,
+    93.9
+   ]
+  ],
+  "libanLitani2006": [
+   [
+    33.36,
+    35.04
+   ],
+   [
+    33.38,
+    35.24
+   ],
+   [
+    33.36,
+    35.38
+   ],
+   [
+    33.37,
+    35.51
+   ],
+   [
+    33.42,
+    35.63
+   ],
+   [
+    33.423,
+    35.86
+   ],
+   [
+    33.12,
+    35.9
+   ],
+   [
+    32.94,
+    35.48
+   ],
+   [
+    32.99,
+    35
+   ]
+  ],
+  "somaliaPoludnie2006": [
+   [
+    5.65,
+    46.17
+   ],
+   [
+    5.3,
+    48.73
+   ],
+   [
+    2.12,
+    47.02
+   ],
+   [
+    -2.65,
+    42.21
+   ],
+   [
+    -2.75,
+    40.5
+   ],
+   [
+    1.81,
+    40.75
+   ],
+   [
+    3.32,
+    42.12
+   ],
+   [
+    4.3,
+    43.72
+   ]
+  ],
+  "abyei2008": [
+   [
+    9.37,
+    27.5
+   ],
+   [
+    10.49,
+    27.51
+   ],
+   [
+    10.5,
+    29.03
+   ],
+   [
+    9.65,
+    29.15
+   ],
+   [
+    9.44,
+    28.47
+   ]
+  ],
+  "abyeiArbitraz2009": [
+   [
+    10.166667,
+    27.833333
+   ],
+   [
+    10.166667,
+    29
+   ],
+   [
+    9.509,
+    29
+   ],
+   [
+    9.483,
+    28.687
+   ],
+   [
+    9.311,
+    28.573
+   ],
+   [
+    9.32,
+    28.29
+   ],
+   [
+    9.448,
+    27.94
+   ],
+   [
+    9.581,
+    27.69
+   ],
+   [
+    9.762,
+    27.833333
+   ]
+  ],
+  "sudanKordofan2011": [
+   [
+    12.6,
+    28.8
+   ],
+   [
+    12.68,
+    32.13
+   ],
+   [
+    10.22,
+    32.68
+   ],
+   [
+    9.54,
+    30.1
+   ],
+   [
+    9.57,
+    29.3
+   ],
+   [
+    10.4,
+    28.52
+   ]
+  ],
+  "sudanNilBlekitny2011": [
+   [
+    12.28,
+    33.05
+   ],
+   [
+    12.3,
+    34.9
+   ],
+   [
+    10.01,
+    34.92
+   ],
+   [
+    9.37,
+    33.47
+   ],
+   [
+    10.36,
+    33.09
+   ]
+  ],
+  "maliPolnoc2012": [
+   [
+    26,
+    -14
+   ],
+   [
+    26,
+    6
+   ],
+   [
+    14.7,
+    6
+   ],
+   [
+    14.54,
+    0.6
+   ],
+   [
+    14.81,
+    -2.36
+   ],
+   [
+    15.15,
+    -3.65
+   ],
+   [
+    15.05,
+    -5.43
+   ],
+   [
+    16,
+    -6.45
+   ],
+   [
+    17,
+    -8.2
+   ],
+   [
+    17.6,
+    -14
+   ]
+  ],
+  "syriaWojnaPolnoc2012": [
+   [
+    37.1,
+    35.8
+   ],
+   [
+    37.2,
+    38.2
+   ],
+   [
+    36.73,
+    38.25
+   ],
+   [
+    36.08,
+    37.88
+   ],
+   [
+    35.55,
+    36.93
+   ],
+   [
+    35.52,
+    36.04
+   ],
+   [
+    36.31,
+    35.91
+   ]
+  ],
+  "syriaAfrin2012": [
+   [
+    36.75,
+    36.54
+   ],
+   [
+    36.77,
+    37.07
+   ],
+   [
+    36.5,
+    37.02
+   ],
+   [
+    36.28,
+    36.94
+   ],
+   [
+    36.28,
+    36.61
+   ],
+   [
+    36.5,
+    36.43
+   ]
+  ],
+  "syriaKobani2012": [
+   [
+    37.07,
+    38.03
+   ],
+   [
+    37.1,
+    38.68
+   ],
+   [
+    36.8,
+    38.63
+   ],
+   [
+    36.7,
+    38.16
+   ],
+   [
+    36.8,
+    38.03
+   ]
+  ],
+  "syriaDzazira2012": [
+   [
+    37.4,
+    39.96
+   ],
+   [
+    37.6,
+    42.4
+   ],
+   [
+    36.62,
+    42.41
+   ],
+   [
+    36.58,
+    41.64
+   ],
+   [
+    36.68,
+    40.86
+   ],
+   [
+    36.77,
+    40.32
+   ]
+  ],
+  "rutshuru2012": [
+   [
+    -1.1,
+    28.89
+   ],
+   [
+    -1.09,
+    29.57
+   ],
+   [
+    -1.3,
+    29.68
+   ],
+   [
+    -1.54,
+    29.67
+   ],
+   [
+    -1.61,
+    29.11
+   ],
+   [
+    -1.43,
+    28.97
+   ]
+  ],
+  "maliKidal2013": [
+   [
+    21.1,
+    -0.65
+   ],
+   [
+    21.7,
+    4.59
+   ],
+   [
+    18.79,
+    4.56
+   ],
+   [
+    17.31,
+    2.5
+   ],
+   [
+    17.41,
+    0.82
+   ],
+   [
+    19.1,
+    0.07
+   ]
+  ],
+  "sudanWalkiPolnoc2013": [
+   [
+    8.1,
+    28.5
+   ],
+   [
+    10.45,
+    29.3
+   ],
+   [
+    11.28,
+    32.16
+   ],
+   [
+    10.65,
+    33.85
+   ],
+   [
+    8.49,
+    33.9
+   ],
+   [
+    7.49,
+    31.12
+   ]
+  ],
+  "sudanWalkiBor2013": [
+   [
+    6.5,
+    31.12
+   ],
+   [
+    7.83,
+    31.51
+   ],
+   [
+    7.95,
+    33.9
+   ],
+   [
+    6.58,
+    33.4
+   ],
+   [
+    5.35,
+    32.64
+   ],
+   [
+    5.78,
+    31.16
+   ]
+  ],
+  "dzubaland2013": [
+   [
+    3.97,
+    41.9
+   ],
+   [
+    3.32,
+    43
+   ],
+   [
+    1.68,
+    42.92
+   ],
+   [
+    0.83,
+    43.81
+   ],
+   [
+    -0.13,
+    44.42
+   ],
+   [
+    -2.65,
+    42.97
+   ],
+   [
+    -2.7,
+    40.9
+   ],
+   [
+    2.65,
+    40.89
+   ]
+  ],
+  "donbasDonieck2014": [
+   [
+    48.35,
+    37.93
+   ],
+   [
+    48.28,
+    38.39
+   ],
+   [
+    48.11,
+    38.67
+   ],
+   [
+    48.03,
+    39
+   ],
+   [
+    47.73,
+    38.93
+   ],
+   [
+    47.09,
+    38.54
+   ],
+   [
+    47,
+    38.08
+   ],
+   [
+    47.22,
+    38.04
+   ],
+   [
+    47.53,
+    37.88
+   ],
+   [
+    47.69,
+    37.6
+   ],
+   [
+    48.07,
+    37.57
+   ],
+   [
+    48.22,
+    37.73
+   ]
+  ],
+  "donbasLugansk2014": [
+   [
+    48.69,
+    39.19
+   ],
+   [
+    48.74,
+    39.48
+   ],
+   [
+    48.71,
+    40.13
+   ],
+   [
+    48.14,
+    40.1
+   ],
+   [
+    47.84,
+    39.47
+   ],
+   [
+    47.9,
+    39.05
+   ],
+   [
+    48.09,
+    38.72
+   ],
+   [
+    48.3,
+    38.49
+   ],
+   [
+    48.44,
+    38.66
+   ],
+   [
+    48.38,
+    38.86
+   ],
+   [
+    48.6,
+    38.91
+   ]
+  ],
+  "isilRdzen2014": [
+   [
+    36.58,
+    37.97
+   ],
+   [
+    36.67,
+    39.61
+   ],
+   [
+    36.28,
+    40.9
+   ],
+   [
+    36.56,
+    42.45
+   ],
+   [
+    36.73,
+    43.32
+   ],
+   [
+    36.39,
+    43.73
+   ],
+   [
+    35.96,
+    43.62
+   ],
+   [
+    35.34,
+    43.49
+   ],
+   [
+    35.03,
+    43.86
+   ],
+   [
+    34.43,
+    43.58
+   ],
+   [
+    34.15,
+    42.83
+   ],
+   [
+    34,
+    41.7
+   ],
+   [
+    34.11,
+    40.84
+   ],
+   [
+    34.5,
+    39.97
+   ],
+   [
+    34.96,
+    38.84
+   ],
+   [
+    35.47,
+    38.07
+   ]
+  ],
+  "isilAnbar2014": [
+   [
+    34.24,
+    41
+   ],
+   [
+    34.36,
+    42.18
+   ],
+   [
+    33.73,
+    42.84
+   ],
+   [
+    33.55,
+    43.79
+   ],
+   [
+    33.13,
+    43.94
+   ],
+   [
+    32.98,
+    43.5
+   ],
+   [
+    33.2,
+    42.45
+   ],
+   [
+    32.85,
+    41.25
+   ],
+   [
+    33.2,
+    40.56
+   ]
+  ],
+  "kirkuk2014": [
+   [
+    35.58,
+    44.07
+   ],
+   [
+    35.68,
+    44.42
+   ],
+   [
+    35.56,
+    44.61
+   ],
+   [
+    35.34,
+    44.55
+   ],
+   [
+    35.31,
+    44.34
+   ],
+   [
+    35.39,
+    44.13
+   ]
+  ],
+  "libiaWsch2014": [
+   [
+    32.78,
+    19.65
+   ],
+   [
+    33.65,
+    22
+   ],
+   [
+    33.5,
+    25.9
+   ],
+   [
+    30.3,
+    25.77
+   ],
+   [
+    30.12,
+    23.01
+   ],
+   [
+    30.5,
+    20.1
+   ]
+  ],
+  "libiaZach2014": [
+   [
+    33.58,
+    10.8
+   ],
+   [
+    33.62,
+    15.78
+   ],
+   [
+    31.25,
+    15.9
+   ],
+   [
+    31.19,
+    13.3
+   ],
+   [
+    31.6,
+    11.02
+   ]
+  ],
+  "jemenHuti2014": [
+   [
+    17.32,
+    42.98
+   ],
+   [
+    17.71,
+    44.64
+   ],
+   [
+    16.27,
+    45.3
+   ],
+   [
+    15.43,
+    44.87
+   ],
+   [
+    14.93,
+    44.36
+   ],
+   [
+    14.79,
+    43.03
+   ],
+   [
+    15.54,
+    42.88
+   ]
+  ],
+  "donbasDebalcewe2015": [
+   [
+    48.231,
+    38.215
+   ],
+   [
+    48.412,
+    38.223
+   ],
+   [
+    48.378,
+    38.446
+   ],
+   [
+    48.207,
+    38.472
+   ]
+  ],
+  "jemenHuti2015": [
+   [
+    17.52,
+    42.71
+   ],
+   [
+    17.71,
+    44.78
+   ],
+   [
+    16.77,
+    45.55
+   ],
+   [
+    15.53,
+    45.32
+   ],
+   [
+    14.58,
+    44.76
+   ],
+   [
+    13.88,
+    44.05
+   ],
+   [
+    13.95,
+    43.07
+   ],
+   [
+    15.27,
+    42.73
+   ]
+  ],
+  "jemenHadi2015": [
+   [
+    14.77,
+    44.65
+   ],
+   [
+    15.07,
+    45.07
+   ],
+   [
+    15.21,
+    46.6
+   ],
+   [
+    14.62,
+    46.76
+   ],
+   [
+    13.54,
+    46.24
+   ],
+   [
+    12.35,
+    45.59
+   ],
+   [
+    12.21,
+    43.05
+   ],
+   [
+    13.26,
+    43.36
+   ],
+   [
+    13.52,
+    44.09
+   ]
+  ],
+  "syriaKurdPolaczenie2015": [
+   [
+    37.15,
+    38.52
+   ],
+   [
+    37.33,
+    40.76
+   ],
+   [
+    36.81,
+    40.77
+   ],
+   [
+    36.63,
+    39.88
+   ],
+   [
+    36.59,
+    39.02
+   ],
+   [
+    36.65,
+    38.53
+   ]
+  ],
+  "isilPalmyra2015": [
+   [
+    35.44,
+    38
+   ],
+   [
+    35.46,
+    39.11
+   ],
+   [
+    34.72,
+    40.07
+   ],
+   [
+    34.27,
+    39.53
+   ],
+   [
+    34.24,
+    38.12
+   ],
+   [
+    34.54,
+    37.83
+   ]
+  ],
+  "irakOdzyskane2015": [
+   [
+    36.36,
+    41.51
+   ],
+   [
+    36.57,
+    41.76
+   ],
+   [
+    36.55,
+    42.13
+   ],
+   [
+    36.31,
+    42.13
+   ],
+   [
+    36.21,
+    41.88
+   ]
+  ],
+  "libiaSyrta2016": [
+   [
+    31.31,
+    15.51
+   ],
+   [
+    31.83,
+    15.53
+   ],
+   [
+    31.77,
+    17.08
+   ],
+   [
+    31.05,
+    17.12
+   ],
+   [
+    31.04,
+    16.14
+   ]
+  ],
+  "syriaIdlib2016": [
+   [
+    36.36,
+    35.87
+   ],
+   [
+    36.3,
+    36.69
+   ],
+   [
+    36.09,
+    36.95
+   ],
+   [
+    35.8,
+    37.02
+   ],
+   [
+    35.33,
+    36.74
+   ],
+   [
+    35.46,
+    36.05
+   ],
+   [
+    35.87,
+    35.82
+   ]
+  ],
+  "syriaManbidz2016": [
+   [
+    36.61,
+    37.67
+   ],
+   [
+    36.76,
+    37.98
+   ],
+   [
+    36.6,
+    38.35
+   ],
+   [
+    36.34,
+    38.11
+   ],
+   [
+    36.38,
+    37.8
+   ]
+  ],
+  "syriaTarcza2016": [
+   [
+    36.83,
+    36.91
+   ],
+   [
+    37.08,
+    38.09
+   ],
+   [
+    36.6,
+    38.05
+   ],
+   [
+    36.46,
+    37.67
+   ],
+   [
+    36.47,
+    37.28
+   ],
+   [
+    36.6,
+    37.02
+   ]
+  ],
+  "irakAnbarWsch2016": [
+   [
+    33.91,
+    42.59
+   ],
+   [
+    34.06,
+    43.46
+   ],
+   [
+    33.97,
+    44.12
+   ],
+   [
+    32.8,
+    44.15
+   ],
+   [
+    32.81,
+    43.42
+   ],
+   [
+    33.18,
+    42.65
+   ]
+  ],
+  "sudanEkwatoria2016": [
+   [
+    5.32,
+    29.52
+   ],
+   [
+    5.41,
+    31.9
+   ],
+   [
+    4.77,
+    32.96
+   ],
+   [
+    3.32,
+    33.02
+   ],
+   [
+    3.31,
+    30.01
+   ],
+   [
+    4.38,
+    28.42
+   ]
+  ],
+  "syriaSdf2017": [
+   [
+    36.66,
+    38.17
+   ],
+   [
+    36.67,
+    41.25
+   ],
+   [
+    36.85,
+    42.4
+   ],
+   [
+    36.2,
+    42.45
+   ],
+   [
+    35.27,
+    41.22
+   ],
+   [
+    35.32,
+    40.5
+   ],
+   [
+    35.65,
+    40.11
+   ],
+   [
+    35.92,
+    39.41
+   ],
+   [
+    35.85,
+    38.9
+   ],
+   [
+    36.07,
+    38.61
+   ],
+   [
+    36.52,
+    38.16
+   ]
+  ],
+  "isilEufrat2017": [
+   [
+    35.2,
+    40.39
+   ],
+   [
+    35.46,
+    40.83
+   ],
+   [
+    35.26,
+    41.52
+   ],
+   [
+    34.72,
+    41.7
+   ],
+   [
+    34.32,
+    41.06
+   ],
+   [
+    34.47,
+    40.49
+   ],
+   [
+    34.62,
+    40.32
+   ]
+  ],
+  "syriaAlBab2017": [
+   [
+    36.57,
+    37.23
+   ],
+   [
+    36.53,
+    37.64
+   ],
+   [
+    36.3,
+    37.66
+   ],
+   [
+    36.27,
+    37.46
+   ],
+   [
+    36.45,
+    37.26
+   ]
+  ],
+  "isilEufrat2018": [
+   [
+    34.83,
+    40.86
+   ],
+   [
+    34.72,
+    41.08
+   ],
+   [
+    34.51,
+    41.13
+   ],
+   [
+    34.37,
+    40.96
+   ],
+   [
+    34.39,
+    40.69
+   ],
+   [
+    34.61,
+    40.68
+   ]
+  ],
+  "ladakh2019": [
+   [
+    35.91,
+    75.61
+   ],
+   [
+    36.08,
+    80.8
+   ],
+   [
+    31.91,
+    80.92
+   ],
+   [
+    32.24,
+    76.93
+   ],
+   [
+    33.12,
+    76.55
+   ],
+   [
+    33.64,
+    75.94
+   ],
+   [
+    34.13,
+    75.46
+   ],
+   [
+    34.42,
+    75.41
+   ],
+   [
+    34.77,
+    75.35
+   ]
+  ],
+  "bougainville2019": [
+   [
+    -5,
+    154.15
+   ],
+   [
+    -4.82,
+    155.51
+   ],
+   [
+    -5.89,
+    156.32
+   ],
+   [
+    -7.54,
+    156.38
+   ],
+   [
+    -7.57,
+    155.24
+   ],
+   [
+    -6.49,
+    154.53
+   ]
+  ],
+  "syriaPas2019": [
+   [
+    37.17,
+    38.87
+   ],
+   [
+    37.16,
+    40.31
+   ],
+   [
+    36.77,
+    40.24
+   ],
+   [
+    36.55,
+    39.76
+   ],
+   [
+    36.54,
+    39.08
+   ]
+  ],
+  "jemenAden2019": [
+   [
+    12.7,
+    44.82
+   ],
+   [
+    12.95,
+    44.82
+   ],
+   [
+    13.04,
+    45.1
+   ],
+   [
+    12.85,
+    45.21
+   ],
+   [
+    12.61,
+    45.04
+   ]
+  ],
+  "libiaFezzan2019": [
+   [
+    28.72,
+    12.35
+   ],
+   [
+    28.82,
+    16.75
+   ],
+   [
+    27.58,
+    17.64
+   ],
+   [
+    25.77,
+    17.42
+   ],
+   [
+    25.77,
+    14.07
+   ],
+   [
+    26.74,
+    12.33
+   ]
+  ],
+  "crete1900": [
+   [
+    34.67,
+    23.27
+   ],
+   [
+    35.8,
+    23.26
+   ],
+   [
+    35.83,
+    26.45
+   ],
+   [
+    34.73,
+    26.46
+   ]
+  ],
+  "darfurSultan1900": [
+   [
+    8.9,
+    21.6
+   ],
+   [
+    19.9,
+    21.8
+   ],
+   [
+    19.8,
+    25.9
+   ],
+   [
+    16.1,
+    26.19
+   ],
+   [
+    12.33,
+    26.83
+   ],
+   [
+    9.69,
+    26.74
+   ]
+  ],
+  "pekinMiasto1900": [
+   [
+    39.855,
+    116.295
+   ],
+   [
+    40.015,
+    116.286
+   ],
+   [
+    40.015,
+    116.55
+   ],
+   [
+    39.846,
+    116.556
+   ]
+  ],
+  "tianjinMiasto1900": [
+   [
+    39.061,
+    117.075
+   ],
+   [
+    39.205,
+    117.07
+   ],
+   [
+    39.212,
+    117.326
+   ],
+   [
+    39.055,
+    117.328
+   ]
+  ],
+  "mandzuria1900": [
+   [
+    52.93,
+    118.82
+   ],
+   [
+    54.1,
+    124.4
+   ],
+   [
+    54.2,
+    133.7
+   ],
+   [
+    51.8,
+    135.17
+   ],
+   [
+    45.54,
+    135.66
+   ],
+   [
+    43.22,
+    131.16
+   ],
+   [
+    40.8,
+    126.1
+   ],
+   [
+    39,
+    123.67
+   ],
+   [
+    38.21,
+    121.1
+   ],
+   [
+    39.23,
+    119.78
+   ],
+   [
+    40.37,
+    119.7
+   ],
+   [
+    41.82,
+    119.5
+   ],
+   [
+    43.3,
+    121.02
+   ],
+   [
+    45.1,
+    119.24
+   ],
+   [
+    47.62,
+    119.63
+   ]
+  ],
+  "weihaiwei1900": [
+   [
+    37.33,
+    121.89
+   ],
+   [
+    37.58,
+    121.88
+   ],
+   [
+    37.61,
+    122.34
+   ],
+   [
+    37.35,
+    122.36
+   ]
+  ],
+  "jiaozhou1900": [
+   [
+    35.94,
+    119.99
+   ],
+   [
+    36.32,
+    119.95
+   ],
+   [
+    36.36,
+    120.45
+   ],
+   [
+    35.92,
+    120.49
+   ]
+  ],
+  "legacjePekin1901": [
+   [
+    39.895,
+    116.394
+   ],
+   [
+    39.914,
+    116.394
+   ],
+   [
+    39.914,
+    116.437
+   ],
+   [
+    39.895,
+    116.437
+   ]
+  ],
+  "acre1903": [
+   [
+    -6.45,
+    -74.7
+   ],
+   [
+    -6.45,
+    -64.7
+   ],
+   [
+    -12.6,
+    -64.7
+   ],
+   [
+    -12.6,
+    -74.7
+   ]
+  ],
+  "guantanamo1903": [
+   [
+    19.875,
+    -75.257
+   ],
+   [
+    19.961,
+    -75.256
+   ],
+   [
+    19.966,
+    -75.091
+   ],
+   [
+    19.883,
+    -75.092
+   ]
+  ],
+  "mandzuriaJaponia1904": [
+   [
+    38.02,
+    120.3
+   ],
+   [
+    41.18,
+    121.43
+   ],
+   [
+    41.51,
+    122.78
+   ],
+   [
+    41.3,
+    124.29
+   ],
+   [
+    40.46,
+    124.59
+   ],
+   [
+    39.35,
+    123.8
+   ],
+   [
+    38.2,
+    123.75
+   ]
+  ],
+  "portArtur1904": [
+   [
+    38.62,
+    121.07
+   ],
+   [
+    38.92,
+    121.03
+   ],
+   [
+    38.96,
+    121.39
+   ],
+   [
+    38.7,
+    121.45
+   ]
+  ],
+  "czumbi1904": [
+   [
+    27.28,
+    88.82
+   ],
+   [
+    27.58,
+    88.82
+   ],
+   [
+    27.65,
+    89.07
+   ],
+   [
+    27.33,
+    89.17
+   ]
+  ],
+  "sikkim": [
+   [
+    28.13,
+    88.62
+   ],
+   [
+    28.1,
+    88.83
+   ],
+   [
+    27.95,
+    88.88
+   ],
+   [
+    27.85,
+    88.75
+   ],
+   [
+    27.65,
+    88.88
+   ],
+   [
+    27.45,
+    88.76
+   ],
+   [
+    27.3,
+    88.66
+   ],
+   [
+    27.13,
+    88.52
+   ],
+   [
+    27.08,
+    88.3
+   ],
+   [
+    27.13,
+    88.1
+   ],
+   [
+    27.3,
+    88.02
+   ],
+   [
+    27.5,
+    88
+   ],
+   [
+    27.75,
+    88.1
+   ],
+   [
+    27.95,
+    88.14
+   ],
+   [
+    28.1,
+    88.45
+   ]
+  ],
+  "svalbard": [
+   [
+    81,
+    10
+   ],
+   [
+    81,
+    35
+   ],
+   [
+    74,
+    35
+   ],
+   [
+    74,
+    10
+   ]
   ]
  },
  "zestawy": [
@@ -18625,6 +24213,176 @@
    "od": 1990,
    "do": 1990,
    "plik": "obiekty/1990.json"
+  },
+  {
+   "od": 1991,
+   "do": 1991,
+   "plik": "obiekty/1991.json"
+  },
+  {
+   "od": 1992,
+   "do": 1992,
+   "plik": "obiekty/1992.json"
+  },
+  {
+   "od": 1993,
+   "do": 1993,
+   "plik": "obiekty/1993.json"
+  },
+  {
+   "od": 1994,
+   "do": 1994,
+   "plik": "obiekty/1994.json"
+  },
+  {
+   "od": 1995,
+   "do": 1995,
+   "plik": "obiekty/1995.json"
+  },
+  {
+   "od": 1996,
+   "do": 1996,
+   "plik": "obiekty/1996.json"
+  },
+  {
+   "od": 1997,
+   "do": 1997,
+   "plik": "obiekty/1997.json"
+  },
+  {
+   "od": 1998,
+   "do": 1998,
+   "plik": "obiekty/1998.json"
+  },
+  {
+   "od": 1999,
+   "do": 1999,
+   "plik": "obiekty/1999.json"
+  },
+  {
+   "od": 2000,
+   "do": 2000,
+   "plik": "obiekty/2000.json"
+  },
+  {
+   "od": 2001,
+   "do": 2001,
+   "plik": "obiekty/2001.json"
+  },
+  {
+   "od": 2002,
+   "do": 2002,
+   "plik": "obiekty/2002.json"
+  },
+  {
+   "od": 2003,
+   "do": 2003,
+   "plik": "obiekty/2003.json"
+  },
+  {
+   "od": 2004,
+   "do": 2004,
+   "plik": "obiekty/2004.json"
+  },
+  {
+   "od": 2005,
+   "do": 2005,
+   "plik": "obiekty/2005.json"
+  },
+  {
+   "od": 2006,
+   "do": 2006,
+   "plik": "obiekty/2006.json"
+  },
+  {
+   "od": 2007,
+   "do": 2007,
+   "plik": "obiekty/2007.json"
+  },
+  {
+   "od": 2008,
+   "do": 2008,
+   "plik": "obiekty/2008.json"
+  },
+  {
+   "od": 2009,
+   "do": 2009,
+   "plik": "obiekty/2009.json"
+  },
+  {
+   "od": 2010,
+   "do": 2010,
+   "plik": "obiekty/2010.json"
+  },
+  {
+   "od": 2011,
+   "do": 2011,
+   "plik": "obiekty/2011.json"
+  },
+  {
+   "od": 2012,
+   "do": 2012,
+   "plik": "obiekty/2012.json"
+  },
+  {
+   "od": 2013,
+   "do": 2013,
+   "plik": "obiekty/2013.json"
+  },
+  {
+   "od": 2014,
+   "do": 2014,
+   "plik": "obiekty/2014.json"
+  },
+  {
+   "od": 2015,
+   "do": 2015,
+   "plik": "obiekty/2015.json"
+  },
+  {
+   "od": 2016,
+   "do": 2016,
+   "plik": "obiekty/2016.json"
+  },
+  {
+   "od": 2017,
+   "do": 2017,
+   "plik": "obiekty/2017.json"
+  },
+  {
+   "od": 2018,
+   "do": 2018,
+   "plik": "obiekty/2018.json"
+  },
+  {
+   "od": 2019,
+   "do": 2019,
+   "plik": "obiekty/2019.json"
+  },
+  {
+   "od": 1900,
+   "do": 1900,
+   "plik": "obiekty/1900.json"
+  },
+  {
+   "od": 1901,
+   "do": 1901,
+   "plik": "obiekty/1901.json"
+  },
+  {
+   "od": 1902,
+   "do": 1902,
+   "plik": "obiekty/1902.json"
+  },
+  {
+   "od": 1903,
+   "do": 1903,
+   "plik": "obiekty/1903.json"
+  },
+  {
+   "od": 1904,
+   "do": 1904,
+   "plik": "obiekty/1904.json"
   }
  ]
 }

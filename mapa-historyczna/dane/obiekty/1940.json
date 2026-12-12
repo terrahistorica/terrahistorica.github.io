@@ -388,11 +388,7 @@
    "kolor": "#ff6f91",
    "geo": {
     "gw": [
-     645,
-     670
-    ],
-    "przytnij": [
-     "kuwejt"
+     690
     ]
    },
    "opis": "Kuwejt – szejkanat pod protektoratem brytyjskim (od 1899 r.). Ośrodek administracyjny: Kuwejt. W 1938 r. odkryto pole naftowe Burgan – jedno z największych na świecie.",
@@ -2954,6 +2950,9 @@
    "geo": {
     "gw": [
      385
+    ],
+    "odejmij": [
+     "svalbard"
     ]
    },
    "opis": "Po zakończeniu walk 10 czerwca 1940 r. Norwegię oddano pod zarząd komisarza Rzeszy Josefa Terbovena. Król Haakon VII i rząd Johana Nygaardsvolda kontynuowali walkę z Londynu, a norweska flota handlowa – jedna z największych na świecie – służyła aliantom.\n\n25 września 1940 r. Terboven rozwiązał Radę Administracyjną, zdelegalizował wszystkie partie poza faszystowską Nasjonal Samling Vidkuna Quislinga i powołał „ministrów komisarycznych”, w większości z jej szeregów. Rozwijał się ruch oporu.",
@@ -9627,6 +9626,130 @@
    ],
    "strona": "Stany Zjednoczone (administracja Franklina D. Roosevelta); Wielka Brytania (rząd Winstona Churchilla)",
    "rodzajWydarzenia": "Polityka"
+  },
+  {
+   "rok": 1940,
+   "rokDo": 1940,
+   "typ": "obszar",
+   "id": "gb-692-1940",
+   "kat": "imp-gb",
+   "nazwa": "Bahrajn",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "szejkanat pod ochroną brytyjską (układy z 1880 i 1892 r.)",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     692
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Bahrajn"
+   ],
+   "data": "stan w 1940 r.",
+   "opis": "Na mocy układów z 1880 i 1892 r. Wielka Brytania prowadziła politykę zagraniczną Bahrajnu. Władzę wewnętrzną sprawowała dynastia Al Chalifa. Od 1932 r. wydobywano tu ropę naftową."
+  },
+  {
+   "rok": 1940,
+   "rokDo": 1940,
+   "typ": "obszar",
+   "id": "dk-3901-1940",
+   "kat": "imp-dk",
+   "nazwa": "Grenlandia",
+   "zaleznyOd": "Dania",
+   "status": "kolonia duńska; po zajęciu Danii przez Niemcy pod zarządem miejscowych gubernatorów",
+   "kolor": "#c2185b",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     3901
+    ]
+   },
+   "panstwa": [
+    "Dania",
+    "Grenlandia"
+   ],
+   "data": "stan w 1940 r.",
+   "opis": "Po zajęciu Danii przez Niemcy w kwietniu 1940 r. wyspą zarządzali miejscowi gubernatorzy. Układ z 1941 r. pozwolił Stanom Zjednoczonym budować tu bazy wojskowe."
+  },
+  {
+   "rok": 1940,
+   "rokDo": 1940,
+   "typ": "obszar",
+   "id": "gb-2001-1940",
+   "kat": "imp-gb",
+   "nazwa": "Falklandy",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska (od 1833 r.), sporna z Argentyną",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     2001
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Argentyna"
+   ],
+   "data": "stan w 1940 r.",
+   "opis": "Wielka Brytania zarządza wyspami od 1833 r., a Argentyna uznaje je za swoje terytorium pod nazwą Malwiny."
+  },
+  {
+   "rok": 1940,
+   "rokDo": 1940,
+   "typ": "obszar",
+   "id": "gb-935-1940",
+   "kat": "imp-gb",
+   "nazwa": "Nowe Hebrydy",
+   "zaleznyOd": "Wielka Brytania i Francja",
+   "status": "kondominium brytyjsko-francuskie (od 1906 r.)",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     935
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Francja",
+    "Vanuatu"
+   ],
+   "data": "stan w 1940 r.",
+   "opis": "Wyspami wspólnie zarządzały Wielka Brytania i Francja, utrzymując osobne administracje, sądy i szkoły."
+  },
+  {
+   "rok": 1940,
+   "rokDo": 1940,
+   "typ": "obszar",
+   "id": "gb-sikkim-1940",
+   "kat": "imp-gb",
+   "nazwa": "Sikkim",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "królestwo pod protektoratem brytyjskim (od 1890 r.)",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     750
+    ],
+    "przytnij": [
+     "sikkim"
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Indie"
+   ],
+   "data": "stan w 1940 r.",
+   "opis": "Konwencja brytyjsko-chińska z 1890 r. uznała Sikkim za protektorat Wielkiej Brytanii. Władzę sprawował czogjal (król) pod nadzorem brytyjskiego rezydenta politycznego."
   }
  ]
 }

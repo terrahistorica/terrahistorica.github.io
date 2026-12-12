@@ -308,7 +308,8 @@
      385
     ],
     "odejmij": [
-     "finnmarkWsch1944"
+     "finnmarkWsch1944",
+     "svalbard"
     ]
    },
    "opis": "Norwegią rządził komisarz Rzeszy Josef Terboven przy współudziale kolaboracyjnego rządu Vidkuna Quislinga. Po wkroczeniu Armii Czerwonej do Kirkenes (25 października 1944 r.) wycofujący się Niemcy przymusowo ewakuowali i spalili niemal cały Finnmark i północny Troms. Wyzwolony wschodni skrawek Finnmarku przejęła w listopadzie norweska misja wojskowa rządu emigracyjnego.",
@@ -513,7 +514,8 @@
     "odejmij": [
      "wlochyNiem1944",
      "sardynia",
-     "krolestwo1944"
+     "krolestwo1944",
+     "ozak1943"
     ]
    },
    "opis": "Ziemie zdobyte przez aliantów w 1944 r. – od Linii Gustawa po Linię Gotycką, z Rzymem (4 czerwca) i Florencją (sierpień) – podlegały Rządowi Wojskowemu Aliantów. W czerwcu 1944 r. marszałka Badoglio zastąpił na czele rządu Ivanoe Bonomi, a władzę w imieniu króla Wiktora Emanuela III przejął jako namiestnik książę Humbert. Sycylię, Sardynię i południowe prowincje przekazano w lutym 1944 r. administracji rządu włoskiego.",
@@ -1783,11 +1785,7 @@
    "kolor": "#ff6f91",
    "geo": {
     "gw": [
-     645,
-     670
-    ],
-    "przytnij": [
-     "kuwejt"
+     690
     ]
    },
    "opis": "Kuwejt – szejkanat pod protektoratem brytyjskim (od 1899 r.). Ośrodek administracyjny: Kuwejt. W 1938 r. odkryto pole naftowe Burgan – jedno z największych na świecie.",
@@ -19208,6 +19206,130 @@
    ],
    "strona": "USA (projekt Manhattan, zakłady Hanford)",
    "rodzajWydarzenia": "Nauka i technologia"
+  },
+  {
+   "rok": 1944,
+   "rokDo": 1944,
+   "typ": "obszar",
+   "id": "gb-692-1944",
+   "kat": "imp-gb",
+   "nazwa": "Bahrajn",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "szejkanat pod ochroną brytyjską (układy z 1880 i 1892 r.)",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     692
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Bahrajn"
+   ],
+   "data": "stan na 31 grudnia 1944",
+   "opis": "Na mocy układów z 1880 i 1892 r. Wielka Brytania prowadziła politykę zagraniczną Bahrajnu. Władzę wewnętrzną sprawowała dynastia Al Chalifa. Od 1932 r. wydobywano tu ropę naftową."
+  },
+  {
+   "rok": 1944,
+   "rokDo": 1944,
+   "typ": "obszar",
+   "id": "dk-3901-1944",
+   "kat": "imp-dk",
+   "nazwa": "Grenlandia",
+   "zaleznyOd": "Dania",
+   "status": "kolonia duńska; po zajęciu Danii przez Niemcy pod zarządem miejscowych gubernatorów",
+   "kolor": "#c2185b",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     3901
+    ]
+   },
+   "panstwa": [
+    "Dania",
+    "Grenlandia"
+   ],
+   "data": "stan na 31 grudnia 1944",
+   "opis": "Po zajęciu Danii przez Niemcy w kwietniu 1940 r. wyspą zarządzali miejscowi gubernatorzy. Układ z 1941 r. pozwolił Stanom Zjednoczonym budować tu bazy wojskowe."
+  },
+  {
+   "rok": 1944,
+   "rokDo": 1944,
+   "typ": "obszar",
+   "id": "gb-2001-1944",
+   "kat": "imp-gb",
+   "nazwa": "Falklandy",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska (od 1833 r.), sporna z Argentyną",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     2001
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Argentyna"
+   ],
+   "data": "stan na 31 grudnia 1944",
+   "opis": "Wielka Brytania zarządza wyspami od 1833 r., a Argentyna uznaje je za swoje terytorium pod nazwą Malwiny."
+  },
+  {
+   "rok": 1944,
+   "rokDo": 1944,
+   "typ": "obszar",
+   "id": "gb-935-1944",
+   "kat": "imp-gb",
+   "nazwa": "Nowe Hebrydy",
+   "zaleznyOd": "Wielka Brytania i Francja",
+   "status": "kondominium brytyjsko-francuskie (od 1906 r.)",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     935
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Francja",
+    "Vanuatu"
+   ],
+   "data": "stan na 31 grudnia 1944",
+   "opis": "Wyspami wspólnie zarządzały Wielka Brytania i Francja, utrzymując osobne administracje, sądy i szkoły. Na wyspie Espiritu Santo stacjonowały wojska amerykańskie."
+  },
+  {
+   "rok": 1944,
+   "rokDo": 1944,
+   "typ": "obszar",
+   "id": "gb-sikkim-1944",
+   "kat": "imp-gb",
+   "nazwa": "Sikkim",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "królestwo pod protektoratem brytyjskim (od 1890 r.)",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     750
+    ],
+    "przytnij": [
+     "sikkim"
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Indie"
+   ],
+   "data": "stan na 31 grudnia 1944",
+   "opis": "Konwencja brytyjsko-chińska z 1890 r. uznała Sikkim za protektorat Wielkiej Brytanii. Władzę sprawował czogjal (król) pod nadzorem brytyjskiego rezydenta politycznego."
   }
  ]
 }

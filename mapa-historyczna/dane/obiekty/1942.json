@@ -1058,6 +1058,9 @@
    "geo": {
     "gw": [
      385
+    ],
+    "odejmij": [
+     "svalbard"
     ]
    },
    "opis": "1 lutego 1942 r. Niemcy mianowali Vidkuna Quislinga ministrem-prezydentem Norwegii, choć rzeczywistą władzę zachował komisarz Rzeszy Josef Terboven. Próby nazyfikacji szkół i Kościoła wywołały masowy opór: tysiące nauczycieli odmówiło wstąpienia do narzuconego związku, około tysiąca z nich aresztowano, a część wysłano do pracy przymusowej w Kirkenes. Biskupi Kościoła Norwegii złożyli urzędy, a w ich ślady poszła większość duchownych. Po zastrzeleniu dwóch funkcjonariuszy gestapo w kwietniu 1942 r. Niemcy zrównali z ziemią wieś Telavåg. 26 listopada 1942 r. z Oslo wypłynął statek „Donau” z 532 Żydami deportowanymi do Auschwitz. Z norweskich fiordów niemieckie okręty i samoloty atakowały konwoje arktyczne do ZSRR.",
@@ -2566,11 +2569,7 @@
    "kolor": "#ff6f91",
    "geo": {
     "gw": [
-     645,
-     670
-    ],
-    "przytnij": [
-     "kuwejt"
+     690
     ]
    },
    "opis": "Kuwejt – szejkanat pod protektoratem brytyjskim (od 1899 r.). Ośrodek administracyjny: Kuwejt. W 1938 r. odkryto pole naftowe Burgan – jedno z największych na świecie.",
@@ -16111,6 +16110,130 @@
    ],
    "trasa": "Rumunia → Gubernatorstwo Naddniestrza",
    "rodzajWydarzenia": "deportacja"
+  },
+  {
+   "rok": 1942,
+   "rokDo": 1942,
+   "typ": "obszar",
+   "id": "gb-692-1942",
+   "kat": "imp-gb",
+   "nazwa": "Bahrajn",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "szejkanat pod ochroną brytyjską (układy z 1880 i 1892 r.)",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     692
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Bahrajn"
+   ],
+   "data": "stan na 31 grudnia 1942",
+   "opis": "Na mocy układów z 1880 i 1892 r. Wielka Brytania prowadziła politykę zagraniczną Bahrajnu. Władzę wewnętrzną sprawowała dynastia Al Chalifa. Od 1932 r. wydobywano tu ropę naftową."
+  },
+  {
+   "rok": 1942,
+   "rokDo": 1942,
+   "typ": "obszar",
+   "id": "dk-3901-1942",
+   "kat": "imp-dk",
+   "nazwa": "Grenlandia",
+   "zaleznyOd": "Dania",
+   "status": "kolonia duńska; po zajęciu Danii przez Niemcy pod zarządem miejscowych gubernatorów",
+   "kolor": "#c2185b",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     3901
+    ]
+   },
+   "panstwa": [
+    "Dania",
+    "Grenlandia"
+   ],
+   "data": "stan na 31 grudnia 1942",
+   "opis": "Po zajęciu Danii przez Niemcy w kwietniu 1940 r. wyspą zarządzali miejscowi gubernatorzy. Układ z 1941 r. pozwolił Stanom Zjednoczonym budować tu bazy wojskowe."
+  },
+  {
+   "rok": 1942,
+   "rokDo": 1942,
+   "typ": "obszar",
+   "id": "gb-2001-1942",
+   "kat": "imp-gb",
+   "nazwa": "Falklandy",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska (od 1833 r.), sporna z Argentyną",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     2001
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Argentyna"
+   ],
+   "data": "stan na 31 grudnia 1942",
+   "opis": "Wielka Brytania zarządza wyspami od 1833 r., a Argentyna uznaje je za swoje terytorium pod nazwą Malwiny."
+  },
+  {
+   "rok": 1942,
+   "rokDo": 1942,
+   "typ": "obszar",
+   "id": "gb-935-1942",
+   "kat": "imp-gb",
+   "nazwa": "Nowe Hebrydy",
+   "zaleznyOd": "Wielka Brytania i Francja",
+   "status": "kondominium brytyjsko-francuskie (od 1906 r.)",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     935
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Francja",
+    "Vanuatu"
+   ],
+   "data": "stan na 31 grudnia 1942",
+   "opis": "Wyspami wspólnie zarządzały Wielka Brytania i Francja, utrzymując osobne administracje, sądy i szkoły. Na wyspie Espiritu Santo stacjonowały wojska amerykańskie."
+  },
+  {
+   "rok": 1942,
+   "rokDo": 1942,
+   "typ": "obszar",
+   "id": "gb-sikkim-1942",
+   "kat": "imp-gb",
+   "nazwa": "Sikkim",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "królestwo pod protektoratem brytyjskim (od 1890 r.)",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     750
+    ],
+    "przytnij": [
+     "sikkim"
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Indie"
+   ],
+   "data": "stan na 31 grudnia 1942",
+   "opis": "Konwencja brytyjsko-chińska z 1890 r. uznała Sikkim za protektorat Wielkiej Brytanii. Władzę sprawował czogjal (król) pod nadzorem brytyjskiego rezydenta politycznego."
   }
  ]
 }

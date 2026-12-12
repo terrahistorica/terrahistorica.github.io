@@ -1,6 +1,6 @@
 # Budowa roku z pomocą ChatGPT – instrukcja krok po kroku
 
-Cel: ChatGPT (Pro) pisze pliki źródłowe roku (granice, okupacje, strefy wpływów, ruchy wojsk), a skrypty je wczytują i sprawdzają. Claude jest potrzebny dopiero do poprawek i końcowego przeglądu.
+Cel: ChatGPT (Pro) pisze pliki źródłowe roku (granice, okupacje, satelity, kolonie, ruchy wojsk), a skrypty je wczytują i sprawdzają. Claude jest potrzebny dopiero do poprawek i końcowego przeglądu.
 
 Wszystkie polecenia uruchamiaj w terminalu z **głównego folderu repozytorium** (`moja-mapa`, nie `mapa-historyczna`). Pliki pomocnicze lądują w `mapa-historyczna/narzedzia/robocze/chatgpt/`.
 

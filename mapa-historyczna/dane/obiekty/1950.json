@@ -1349,35 +1349,6 @@
   {
    "rok": 1950,
    "rokDo": 1950,
-   "id": "hatay-1950",
-   "kat": "okupacja-europa-1950",
-   "typ": "obszar",
-   "nazwa": "Hatay",
-   "data": "stan na 31 grudnia 1950",
-   "zaleznyOd": "Turcja",
-   "status": "aneksja do Turcji (od lipca 1939 r.)",
-   "kolor": "#9e9e9e",
-   "geo": {
-    "gw": [
-     652
-    ],
-    "przytnij": [
-     "hatay"
-    ]
-   },
-   "opis": "Sandżak Aleksandretty, przyłączony do Turcji w 1939 r. jako prowincja Hatay, pozostawał częścią Turcji. Syria, która w 1946 r. uzyskała pełną niepodległość po wycofaniu wojsk francuskich, nie uznawała tej aneksji.",
-   "wzor": "jednolity",
-   "krycie": 0.5,
-   "panstwa": [
-    "Turcja",
-    "Francja"
-   ],
-   "rodzaj": "czesc",
-   "wladcaGw": 640
-  },
-  {
-   "rok": 1950,
-   "rokDo": 1950,
    "id": "libia-1950",
    "kat": "afryka-1950",
    "typ": "obszar",
@@ -1644,11 +1615,7 @@
    "kolor": "#ff6f91",
    "geo": {
     "gw": [
-     645,
-     670
-    ],
-    "przytnij": [
-     "kuwejt"
+     690
     ]
    },
    "opis": "Kuwejt – szejkanat pod protektoratem brytyjskim (od 1899 r.). Ośrodek administracyjny: Kuwejt. W 1938 r. odkryto pole naftowe Burgan – jedno z największych na świecie.",
@@ -2303,36 +2270,6 @@
    "panstwa": [
     "Wielka Brytania"
    ]
-  },
-  {
-   "rok": 1950,
-   "rokDo": 1950,
-   "id": "jp-7351-1950",
-   "kat": "okupacja-azji-1950",
-   "typ": "obszar",
-   "nazwa": "Południowy Sachalin – włączony do ZSRR",
-   "data": "stan na 31 grudnia 1950",
-   "zaleznyOd": "ZSRR",
-   "status": "część ZSRR – obwód sachaliński (od 2 stycznia 1947 r.); włączony dekretem z 2 lutego 1946 r.",
-   "kolor": "#9e9e9e",
-   "geo": {
-    "gw": [
-     7351
-    ],
-    "rok": 1945
-   },
-   "opis": "Południowy Sachalin, włączony do ZSRR dekretem z 2 lutego 1946 r., od 2 stycznia 1947 r. tworzył wraz z północną częścią wyspy i Kurylami obwód sachaliński. Trwała masowa repatriacja japońskich mieszkańców, których miejsce zajmowali osadnicy z ZSRR. Koreańczycy sprowadzeni do pracy przymusowej zostali na miejscu.",
-   "wzor": "jednolity",
-   "krycie": 0.5,
-   "panstwa": [
-    "ZSRR",
-    "Japonia",
-    "Korea"
-   ],
-   "rodzaj": "czesc",
-   "wladcaGw": 365,
-   "panstwoGw": 740,
-   "kontur": null
   },
   {
    "rok": 1950,
@@ -3322,35 +3259,6 @@
   {
    "rok": 1950,
    "rokDo": 1950,
-   "id": "petsamo-1950",
-   "kat": "kontynuacyjna",
-   "typ": "obszar",
-   "nazwa": "Petsamo – przyłączone do ZSRR",
-   "data": "stan na 31 grudnia 1950",
-   "zaleznyOd": "ZSRR",
-   "status": "cesja na rzecz ZSRR – rozejm moskiewski (19 września 1944 r.), potwierdzona traktatem paryskim (10 lutego 1947 r.)",
-   "kolor": "#9e9e9e",
-   "geo": {
-    "gw": [
-     375
-    ],
-    "przytnij": [
-     "petsamo1944"
-    ]
-   },
-   "opis": "Obszar Petsamo z kopalniami niklu, odstąpiony ZSRR w rozejmie moskiewskim z września 1944 r., włączono do obwodu murmańskiego. Traktat pokojowy podpisany w Paryżu 10 lutego 1947 r. potwierdził cesję, a Finlandia utraciła dostęp do Oceanu Arktycznego.",
-   "wzor": "jednolity",
-   "krycie": 0.5,
-   "panstwa": [
-    "Finlandia",
-    "ZSRR"
-   ],
-   "rodzaj": "czesc",
-   "wladcaGw": 365
-  },
-  {
-   "rok": 1950,
-   "rokDo": 1950,
    "id": "porkkala-1950",
    "kat": "kontynuacyjna",
    "typ": "obszar",
@@ -3704,25 +3612,11 @@
    "zaleznyOd": "Francja",
    "status": "Państwo stowarzyszone w Unii Francuskiej, uznane przez Stany Zjednoczone i Wielką Brytanię w 1950 r.",
    "kolor": "#4a7bd8",
-   "geo": [
-    {
-     "gw": [
-      815
-     ],
-     "odejmij": [
-      "indochinyPln1945"
-     ]
-    },
-    {
-     "gw": [
-      815
-     ],
-     "przytnij": [
-      "deltaRzekiCzerwonej1950",
-      "mongCai1950"
-     ]
-    }
-   ],
+   "geo": {
+    "gw": [
+     815
+    ]
+   },
    "opis": "W lutym 1950 r. USA i Wielka Brytania uznały Państwo Wietnamu, na którego czele stał Bảo Đại. Na północy Francuzi zachowali główne ośrodki delty Rzeki Czerwonej, w tym Hanoi i Hajfong, a także Móng Cái. Obrys na południu oznacza przybliżoną strefę administracji z pominięciem rozproszonych enklaw Viet Minhu.",
    "wzor": "pasy",
    "krycie": 0.75,
@@ -3892,38 +3786,6 @@
    "rokDo": 1950,
    "typ": "obszar",
    "data": "stan na 31 grudnia 1950",
-   "id": "drw-1950",
-   "kat": "okupacja-azji-1950",
-   "nazwa": "Demokratyczna Republika Wietnamu – główne obszary kontroli Viet Minhu na północy (schematycznie)",
-   "status": "Rząd Hồ Chí Minha utrzymał zaplecze w Việt Bắc i po jesiennej kampanii kontrolował większość granicy z Chinami.",
-   "kolor": "#f48fb1",
-   "kontur": "#f8bbd0",
-   "geo": {
-    "gw": [
-     815
-    ],
-    "przytnij": [
-     "vietBac1950"
-    ],
-    "odejmij": [
-     "deltaRzekiCzerwonej1950",
-     "mongCai1950"
-    ]
-   },
-   "wzor": "jednolity",
-   "krycie": 0.3,
-   "panstwa": [
-    "Wietnam",
-    "Francja",
-    "Chiny"
-   ],
-   "opis": "ChRL i ZSRR uznały Demokratyczną Republikę Wietnamu w styczniu 1950 r. Jesienią Viet Minh zdobył szereg posterunków przy granicy chińskiej, otwierając szlak zaopatrzenia z Chin. Schemat pokazuje główne zaplecze północne i wyłącza obszary delty oraz Móng Cái kontrolowane przez Francuzów."
-  },
-  {
-   "rok": 1950,
-   "rokDo": 1950,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1950",
    "id": "su-290-1950",
    "kat": "imp-su",
    "nazwa": "Polska",
@@ -3990,187 +3852,6 @@
     "ZSRR"
    ],
    "opis": "2 lipca 1949 r. zmarł pod Moskwą Georgi Dimitrow, premierem został Wasił Kołarow, a w partii rosły wpływy Wyłka Czerwenkowa. W grudniu w pokazowym procesie skazano na śmierć i stracono wicepremiera Trajczo Kostowa, oskarżonego o szpiegostwo i titoizm. Bułgaria przystąpiła w styczniu 1949 r. do Rady Wzajemnej Pomocy Gospodarczej."
-  },
-  {
-   "rok": 1950,
-   "rokDo": 1950,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1950",
-   "id": "wplyw-su-375-1950",
-   "kat": "wplywy-1950",
-   "nazwa": "Finlandia",
-   "zaleznyOd": "ZSRR (strefa wpływów)",
-   "status": "republika pod silnym wpływem ZSRR – układ o przyjaźni, współpracy i pomocy wzajemnej (6 kwietnia 1948 r.)",
-   "kolor": "#e53935",
-   "geo": {
-    "gw": [
-     375
-    ],
-    "odejmij": [
-     "petsamo1944",
-     "porkkala1944"
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Finlandia",
-    "ZSRR"
-   ],
-   "opis": "Finlandia, związana z ZSRR układem YYA z 1948 r., spłacała reparacje wojenne dostawami statków i maszyn. W sierpniu 1949 r. strajk w Kemi zakończył się starciami z policją, w których zginęły dwie osoby, a rząd Karla-Augusta Fagerholma oskarżył komunistów o wywoływanie niepokojów. Mimo nacisków Moskwy Finlandia zachowała system parlamentarny."
-  },
-  {
-   "rok": 1950,
-   "rokDo": 1950,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1950",
-   "id": "wplyw-gb-645-1950",
-   "kat": "wplywy-1950",
-   "nazwa": "Irak",
-   "zaleznyOd": "Wielka Brytania (strefa wpływów)",
-   "status": "królestwo związane z Wielką Brytanią traktatem z 1930 r.",
-   "kolor": "#ff6f91",
-   "geo": {
-    "gw": [
-     645
-    ],
-    "odejmij": [
-     "kuwejt"
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Irak",
-    "Wielka Brytania"
-   ],
-   "opis": "W styczniu 1949 r. premierem ponownie został Nuri as-Said, który w lutym kazał stracić przywódców Komunistycznej Partii Iraku, m.in. Jusufa Salmana Jusufa (Fahda). Armia iracka wycofała się wiosną z Palestyny, przekazując swoje pozycje Legionowi Arabskiemu, ale Irak nie podpisał rozejmu z Izraelem. Brytyjczycy zachowali bazy lotnicze w Habbaniji i Szajbie."
-  },
-  {
-   "rok": 1950,
-   "rokDo": 1950,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1950",
-   "id": "wplyw-gb-651-1950",
-   "kat": "wplywy-1950",
-   "nazwa": "Egipt",
-   "zaleznyOd": "Wielka Brytania (strefa wpływów)",
-   "status": "królestwo z wojskami brytyjskimi w strefie Kanału Sueskiego; rozejm z Izraelem (24 lutego 1949 r.)",
-   "kolor": "#ff6f91",
-   "geo": {
-    "gw": [
-     651
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Egipt",
-    "Wielka Brytania"
-   ],
-   "opis": "24 lutego 1949 r. na Rodos Egipt podpisał z Izraelem pierwszy z układów rozejmowych, zachowując Strefę Gazy, a jego brygada z kotła pod Faludżą wróciła do kraju. 12 lutego 1949 r. agenci policji zastrzelili w Kairze założyciela Bractwa Muzułmańskiego Hasana al-Bannę. Brytyjskie wojska nadal stacjonowały w strefie Kanału Sueskiego."
-  },
-  {
-   "rok": 1950,
-   "rokDo": 1950,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1950",
-   "id": "wplyw-gb-663-1950",
-   "kat": "wplywy-1950",
-   "nazwa": "Jordania",
-   "zaleznyOd": "Wielka Brytania (strefa wpływów)",
-   "status": "Jordania związana układem z Wielką Brytanią, po przyłączeniu Zachodniego Brzegu w kwietniu 1950 r.",
-   "kolor": "#ff6f91",
-   "geo": {
-    "gw": [
-     663
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Jordania",
-    "Transjordania",
-    "Wielka Brytania",
-    "Izrael"
-   ],
-   "opis": "Władze jordańskie włączyły Zachodni Brzeg do państwa 24 kwietnia 1950 r. Wielka Brytania uznała połączenie obu brzegów, a w Jerozolimie uznała jordańską władzę faktyczną z zastrzeżeniem ostatecznego statusu miasta."
-  },
-  {
-   "rok": 1950,
-   "rokDo": 1950,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1950",
-   "id": "wplyw-us-840-1950",
-   "kat": "wplywy-1950",
-   "nazwa": "Filipiny",
-   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
-   "status": "republika niepodległa od 4 lipca 1946 r.; amerykańskie bazy na mocy układu z 14 marca 1947 r.",
-   "kolor": "#9575cd",
-   "geo": {
-    "gw": [
-     840
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Filipiny",
-    "Stany Zjednoczone"
-   ],
-   "opis": "W wyborach z listopada 1949 r., naznaczonych oszustwami i przemocą, prezydent Elpidio Quirino pokonał José Laurela. Partyzanci Hukbalahap nasilili ataki na Luzonie i w kwietniu 1949 r. zabili w zasadzce wdowę po prezydencie Quezonie, Aurorę Quezon. Filipiny pozostawały związane z USA układami o bazach i handlu."
-  },
-  {
-   "rok": 1950,
-   "rokDo": 1950,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1950",
-   "id": "wplyw-us-670-1950",
-   "kat": "wplywy-1950",
-   "nazwa": "Arabia Saudyjska",
-   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
-   "status": "królestwo, partner USA w wydobyciu ropy",
-   "kolor": "#9575cd",
-   "geo": {
-    "gw": [
-     670
-    ],
-    "odejmij": [
-     "kuwejt"
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Arabia Saudyjska",
-    "Stany Zjednoczone"
-   ],
-   "opis": "Królestwo Ibn Sauda wiązało się z USA przez koncern Aramco i bazę lotniczą w Dhahranie, a w 1948 r. odkryto pole naftowe Ghawar, największe na świecie. Mimo wrogości wobec Izraela Ibn Saud wysłał do Palestyny tylko niewielki kontyngent i nie zerwał więzów z Waszyngtonem. Trwała budowa rurociągu Tapline do Libanu."
-  },
-  {
-   "rok": 1950,
-   "rokDo": 1950,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1950",
-   "id": "wplyw-us-640-1950",
-   "kat": "wplywy-1950",
-   "nazwa": "Turcja",
-   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
-   "status": "republika pod parasolem USA (doktryna Trumana)",
-   "kolor": "#9575cd",
-   "geo": {
-    "gw": [
-     640
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Turcja",
-    "Stany Zjednoczone",
-    "ZSRR"
-   ],
-   "opis": "Turcja otrzymywała pomoc wojskową w ramach doktryny Trumana i gospodarczą z planu Marshalla, a w sierpniu 1949 r. przyjęto ją do Rady Europy. W marcu 1949 r. jako pierwsze państwo o większości muzułmańskiej uznała Izrael. Rząd zabiegał o przyjęcie do utworzonego w kwietniu Paktu Północnoatlantyckiego, na razie bezskutecznie."
   },
   {
    "rok": 1950,
@@ -4314,57 +3995,6 @@
     "ZSRR"
    ],
    "opis": "W lutym 1949 r. kardynała Józsefa Mindszentyego skazano w procesie pokazowym na dożywocie, a w maju odbyły się wybory z jedną listą Frontu Ludowego. 20 sierpnia 1949 r. uchwalono konstytucję Węgierskiej Republiki Ludowej, wzorowaną na radzieckiej. 15 października stracono byłego ministra spraw wewnętrznych László Rajka, skazanego w procesie pokazowym za rzekome szpiegostwo na rzecz Tity."
-  },
-  {
-   "rok": 1950,
-   "rokDo": 1950,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1950",
-   "id": "wplyw-us-350-1950",
-   "kat": "wplywy-1950",
-   "nazwa": "Grecja",
-   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
-   "status": "monarchia pod protekcją USA; koniec wojny domowej (październik 1949 r.)",
-   "kolor": "#9575cd",
-   "geo": {
-    "gw": [
-     350
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Grecja",
-    "Stany Zjednoczone",
-    "Wielka Brytania"
-   ],
-   "opis": "W sierpniu 1949 r. armia rządowa gen. Aleksandrosa Papagosa w operacji Pyrsos zdobyła masywy Witsi i Grammos, a resztki Demokratycznej Armii Grecji uciekły do Albanii. 16 października 1949 r. komuniści ogłosili zawieszenie broni, co zakończyło wojnę domową, w której zginęło ok. 150 tys. ludzi. Do zwycięstwa rządu przyczyniły się pomoc amerykańska i zamknięcie przez Jugosławię w lipcu granicy dla partyzantów."
-  },
-  {
-   "rok": 1950,
-   "rokDo": 1950,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1950",
-   "id": "kaszmir-pakistanski-1950",
-   "kat": "podzial-indii-1950",
-   "nazwa": "Azad Kaszmir i Gilgit – pod kontrolą propakistańską (schematycznie)",
-   "status": "część księstwa Dżammu i Kaszmir pod kontrolą Azad Kaszmiru i Pakistanu – linia rozejmu z 27 lipca 1949 r.",
-   "kolor": "#43a047",
-   "kontur": "#a5d6a7",
-   "geo": {
-    "gw": [
-     7708
-    ],
-    "rok": 1948
-   },
-   "wzor": "pasy",
-   "krycie": 0.6,
-   "panstwa": [
-    "Pakistan",
-    "Indie"
-   ],
-   "opis": "Po przerwaniu ognia 1 stycznia 1949 r. zachodnia część księstwa pozostała pod władzą rządu Azad Kaszmiru w Muzaffarabadzie, a porozumienie z Karaczi z 27 lipca wytyczyło linię rozejmu nadzorowaną przez obserwatorów ONZ. Wcześniej, w kwietniu 1949 r., rząd Azad Kaszmiru oddał Pakistanowi sprawy obrony i polityki zagranicznej oraz zarząd Gilgitu i Baltistanu. Pakistan nadal domagał się plebiscytu w całym księstwie.",
-   "zaleznyOd": "Pakistan"
   },
   {
    "rok": 1950,
@@ -4519,59 +4149,6 @@
    "rokDo": 1950,
    "typ": "obszar",
    "data": "stan na 31 grudnia 1950",
-   "id": "wplyw-us-732-1950",
-   "kat": "wplywy-1950",
-   "nazwa": "Republika Korei",
-   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
-   "status": "Republika Korei wspierana przez siły ONZ pod dowództwem Stanów Zjednoczonych.",
-   "kolor": "#9575cd",
-   "geo": {
-    "gw": [
-     731,
-     732
-    ],
-    "odejmij": [
-     "frontKoreanski1950"
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Korea",
-    "Stany Zjednoczone"
-   ],
-   "opis": "W czerwcu 1950 r. wojska północnokoreańskie wkroczyły do Republiki Korei, której przyszły z pomocą siły ONZ pod dowództwem USA. Po jesiennej ofensywie i odwrocie ich front przebiegał pod koniec roku w pobliżu 38. równoleżnika. Obrys pokazuje schematycznie zasięg kontroli Południa w tym dniu."
-  },
-  {
-   "rok": 1950,
-   "rokDo": 1950,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1950",
-   "id": "kaszmir-indyjski-1950",
-   "kat": "podzial-indii-1950",
-   "nazwa": "Dżammu i Kaszmir – pod kontrolą Indii",
-   "zaleznyOd": "Indie",
-   "status": "część księstwa Dżammu i Kaszmir pod kontrolą Indii – po przerwaniu ognia (1 stycznia 1949 r.) i porozumieniu karaczijskim (27 lipca 1949 r.)",
-   "kolor": "#ff8a65",
-   "geo": {
-    "gw": [
-     7506
-    ],
-    "rok": 1948
-   },
-   "wzor": "pasy",
-   "krycie": 0.6,
-   "panstwa": [
-    "Indie",
-    "Pakistan"
-   ],
-   "opis": "Przerwanie ognia od 1 stycznia 1949 r., wynegocjowane przez komisję ONZ, zakończyło pierwszą wojnę indyjsko-pakistańską. 27 lipca 1949 r. w Karaczi wytyczono linię rozejmu nadzorowaną przez wojskowych obserwatorów ONZ, a plebiscyt, przewidziany rezolucją komisji z 5 stycznia, nigdy się nie odbył. W czerwcu maharadża Hari Singh przekazał władzę synowi Karanowi Singhowi, a rządy sprawował premier szejk Abdullah."
-  },
-  {
-   "rok": 1950,
-   "rokDo": 1950,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1950",
    "id": "gaza-1950",
    "kat": "bliski-wschod-1950",
    "nazwa": "Strefa Gazy pod kontrolą Egiptu",
@@ -4683,59 +4260,6 @@
     "ZSRR"
    ],
    "opis": "W lipcu 1950 r. NRD podpisała z Polską układ uznający granicę na Odrze i Nysie Łużyckiej. Radziecka Komisja Kontroli nadal sprawowała nadzór nad władzami NRD, a zachodnie sektory Berlina pozostały pod zarządem mocarstw zachodnich."
-  },
-  {
-   "rok": 1950,
-   "rokDo": 1950,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1950",
-   "id": "roc-tajwan-1950",
-   "kat": "chiny-1950",
-   "nazwa": "Tajwan – siedziba rządu Republiki Chińskiej",
-   "zaleznyOd": "Republika Chińska",
-   "status": "Siedziba władz Republiki Chińskiej, pod stanem wojennym i osłoną amerykańskich patroli po wybuchu wojny koreańskiej.",
-   "kolor": "#3949ab",
-   "kontur": "#9fa8da",
-   "geo": {
-    "gw": [
-     713
-    ]
-   },
-   "wzor": "jednolity",
-   "krycie": 0.45,
-   "panstwa": [
-    "Chiny",
-    "Tajwan"
-   ],
-   "opis": "Rząd Republiki Chińskiej działał w Tajpej. Po wybuchu wojny koreańskiej Stany Zjednoczone skierowały okręty Siódmej Floty do patrolowania Cieśniny Tajwańskiej."
-  },
-  {
-   "rok": 1950,
-   "rokDo": 1950,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1950",
-   "id": "roc-wyspy-1950",
-   "kat": "chiny-1950",
-   "nazwa": "Jinmen – wyspa pod kontrolą Republiki Chińskiej",
-   "zaleznyOd": "Republika Chińska",
-   "status": "Wyspa Jinmen pozostała pod kontrolą władz w Tajpej po utracie innych pozycji przybrzeżnych w 1950 r.",
-   "kolor": "#3949ab",
-   "kontur": "#9fa8da",
-   "geo": {
-    "gw": [
-     710
-    ],
-    "przytnij": [
-     "nacjonalisciJinmen1949"
-    ]
-   },
-   "wzor": "jednolity",
-   "krycie": 0.45,
-   "panstwa": [
-    "Chiny",
-    "Tajwan"
-   ],
-   "opis": "W maju wojska Republiki Chińskiej opuściły archipelag Zhoushan. Utrzymały Jinmen oraz inne wyspy przybrzeżne, w tym Matsu, które na mapie nie są osobno zaznaczone."
   },
   {
    "rok": 1950,
@@ -6095,6 +5619,130 @@
    "panstwa": [
     "Indonezja"
    ]
+  },
+  {
+   "rok": 1950,
+   "rokDo": 1950,
+   "typ": "obszar",
+   "id": "gb-692-1950",
+   "kat": "imp-gb",
+   "nazwa": "Bahrajn",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "szejkanat pod ochroną brytyjską (układy z 1880 i 1892 r.)",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     692
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Bahrajn"
+   ],
+   "data": "stan na 31 grudnia 1950",
+   "opis": "Na mocy układów z 1880 i 1892 r. Wielka Brytania prowadziła politykę zagraniczną Bahrajnu. Władzę wewnętrzną sprawowała dynastia Al Chalifa. Od 1932 r. wydobywano tu ropę naftową."
+  },
+  {
+   "rok": 1950,
+   "rokDo": 1950,
+   "typ": "obszar",
+   "id": "dk-3901-1950",
+   "kat": "imp-dk",
+   "nazwa": "Grenlandia",
+   "zaleznyOd": "Dania",
+   "status": "kolonia duńska",
+   "kolor": "#c2185b",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     3901
+    ]
+   },
+   "panstwa": [
+    "Dania",
+    "Grenlandia"
+   ],
+   "data": "stan na 31 grudnia 1950",
+   "opis": "Grenlandia pozostawała kolonią Danii. Na mocy układu z 1951 r. Stany Zjednoczone utrzymywały tu bazy wojskowe, m.in. Thule."
+  },
+  {
+   "rok": 1950,
+   "rokDo": 1950,
+   "typ": "obszar",
+   "id": "gb-2001-1950",
+   "kat": "imp-gb",
+   "nazwa": "Falklandy",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska (od 1833 r.), sporna z Argentyną",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     2001
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Argentyna"
+   ],
+   "data": "stan na 31 grudnia 1950",
+   "opis": "Wielka Brytania zarządza wyspami od 1833 r., a Argentyna uznaje je za swoje terytorium pod nazwą Malwiny."
+  },
+  {
+   "rok": 1950,
+   "rokDo": 1950,
+   "typ": "obszar",
+   "id": "gb-935-1950",
+   "kat": "imp-gb",
+   "nazwa": "Nowe Hebrydy",
+   "zaleznyOd": "Wielka Brytania i Francja",
+   "status": "kondominium brytyjsko-francuskie (od 1906 r.)",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     935
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Francja",
+    "Vanuatu"
+   ],
+   "data": "stan na 31 grudnia 1950",
+   "opis": "Wyspami wspólnie zarządzały Wielka Brytania i Francja, utrzymując osobne administracje, sądy i szkoły."
+  },
+  {
+   "rok": 1950,
+   "rokDo": 1950,
+   "typ": "obszar",
+   "id": "dom-sikkim-1950",
+   "kat": "imp-dom",
+   "nazwa": "Sikkim",
+   "zaleznyOd": "Indie",
+   "status": "królestwo pod protektoratem Indii (traktat z 1950 r.)",
+   "kolor": "#ff8a65",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     750
+    ],
+    "przytnij": [
+     "sikkim"
+    ]
+   },
+   "panstwa": [
+    "Indie",
+    "Sikkim"
+   ],
+   "data": "stan na 31 grudnia 1950",
+   "opis": "Traktat z 1950 r. oddał Indiom politykę zagraniczną, obronę i łączność Sikkimu. Czogjal zachował władzę wewnętrzną."
   }
  ]
 }

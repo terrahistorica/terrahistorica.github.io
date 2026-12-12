@@ -1,0 +1,2941 @@
+{
+ "od": 1902,
+ "do": 1902,
+ "obiekty": [
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "us-3-1902",
+   "kat": "imp-us",
+   "nazwa": "Dystrykt Alaski",
+   "zaleznyOd": "Stany Zjednoczone",
+   "status": "Alaska pozostawała dystryktem Stanów Zjednoczonych po zakupie od Rosji.",
+   "kolor": "#9575cd",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     3
+    ]
+   },
+   "panstwa": [
+    "Stany Zjednoczone"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Kongres ustanowił administrację cywilną w 1884 r."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "us-4-1902",
+   "kat": "imp-us",
+   "nazwa": "Terytorium Hawajów",
+   "zaleznyOd": "Stany Zjednoczone",
+   "status": "Ustawa organiczna z 1900 r. ustanowiła Terytorium Hawajów po aneksji archipelagu w 1898 r.",
+   "kolor": "#9575cd",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     4
+    ]
+   },
+   "panstwa": [
+    "Stany Zjednoczone"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Ustawa organiczna z 1900 r. ustanowiła Terytorium Hawajów po aneksji archipelagu w 1898 r."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "us-6-1902",
+   "kat": "imp-us",
+   "nazwa": "Portoryko",
+   "zaleznyOd": "Stany Zjednoczone",
+   "status": "Po cesji przez Hiszpanię ustawa Forakera ustanowiła administrację cywilną USA w 1900 r.",
+   "kolor": "#9575cd",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     6
+    ]
+   },
+   "panstwa": [
+    "Stany Zjednoczone",
+    "Portoryko"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Po cesji przez Hiszpanię ustawa Forakera ustanowiła administrację cywilną USA w 1900 r."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "dom-20-1902",
+   "kat": "imp-dom",
+   "nazwa": "Dominium Kanady",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Kanada była samorządnym dominium od konfederacji z 1867 r.",
+   "kolor": "#bcaaa4",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     20
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Kanada"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Kanada była samorządnym dominium od konfederacji z 1867 r."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-21-1902",
+   "kat": "imp-gb",
+   "nazwa": "Nowa Fundlandia",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Nowa Fundlandia była odrębną brytyjską kolonią z odpowiedzialnym rządem, poza Dominium Kanady.",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     21
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Nowa Fundlandia"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Nowa Fundlandia była odrębną brytyjską kolonią z odpowiedzialnym rządem, poza Dominium Kanady."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-31-1902",
+   "kat": "imp-gb",
+   "nazwa": "Bahamy",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Brytyjska kolonia koronna na Bahamach.",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     31
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Bahamy"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Brytyjska kolonia koronna na Bahamach."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-51-1902",
+   "kat": "imp-gb",
+   "nazwa": "Jamajka",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Brytyjska kolonia koronna.",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     51
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Jamajka"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Brytyjska kolonia koronna."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-52-1902",
+   "kat": "imp-gb",
+   "nazwa": "Trynidad i Tobago",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Trynidad i Tobago wchodziły w skład jednej brytyjskiej kolonii.",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     52
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Trynidad i Tobago"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Trynidad i Tobago wchodziły w skład jednej brytyjskiej kolonii."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-53-1902",
+   "kat": "imp-gb",
+   "nazwa": "Barbados",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Brytyjska kolonia z własnym zgromadzeniem.",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     53
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Barbados"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Brytyjska kolonia z własnym zgromadzeniem."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "fr-65-1902",
+   "kat": "imp-fr",
+   "nazwa": "Gwadelupa",
+   "zaleznyOd": "Francja",
+   "status": "Francuska kolonia na Antylach.",
+   "kolor": "#4a7bd8",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     65
+    ]
+   },
+   "panstwa": [
+    "Francja"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Francuska kolonia na Antylach."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "fr-66-1902",
+   "kat": "imp-fr",
+   "nazwa": "Martynika",
+   "zaleznyOd": "Francja",
+   "status": "Francuska kolonia na Antylach.",
+   "kolor": "#4a7bd8",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     66
+    ]
+   },
+   "panstwa": [
+    "Francja"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Francuska kolonia na Antylach."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-80-1902",
+   "kat": "imp-gb",
+   "nazwa": "Honduras Brytyjski",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Honduras Brytyjski pozostawał kolonią koronną.",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     80
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Belize"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Honduras Brytyjski pozostawał kolonią koronną."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-110-1902",
+   "kat": "imp-gb",
+   "nazwa": "Gujana Brytyjska",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Kolonia brytyjska powstała z połączenia Demerary, Essequibo i Berbice.",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     110
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Gujana"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Kolonia brytyjska powstała z połączenia Demerary, Essequibo i Berbice."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "nl-115-1902",
+   "kat": "imp-nl",
+   "nazwa": "Surinam",
+   "zaleznyOd": "Niderlandy",
+   "status": "Kolonia niderlandzka w Ameryce Południowej.",
+   "kolor": "#d39155",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     115
+    ]
+   },
+   "panstwa": [
+    "Holandia",
+    "Surinam"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Kolonia niderlandzka w Ameryce Południowej."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "fr-120-1902",
+   "kat": "imp-fr",
+   "nazwa": "Gujana Francuska",
+   "zaleznyOd": "Francja",
+   "status": "Kolonia francuska w Ameryce Południowej.",
+   "kolor": "#4a7bd8",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     120
+    ]
+   },
+   "panstwa": [
+    "Francja",
+    "Gujana Francuska"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Kolonia francuska w Ameryce Południowej."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-338-1902",
+   "kat": "imp-gb",
+   "nazwa": "Malta",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Brytyjska kolonia koronna na Morzu Śródziemnym.",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     338
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Malta"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Brytyjska kolonia koronna na Morzu Śródziemnym."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "dep-355-1902",
+   "kat": "statusy-1902",
+   "nazwa": "Księstwo Bułgarii",
+   "zaleznyOd": "Władze Księstwa Bułgarii, zwierzchnictwo Imperium Osmańskiego",
+   "status": "Samorządne księstwo trybutarne pod nominalnym zwierzchnictwem osmańskim.",
+   "kolor": "#a2976c",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     355
+    ]
+   },
+   "panstwa": [
+    "Bułgaria",
+    "Turcja"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Po unii z Rumelią Wschodnią księstwo faktycznie administrowało również tym obszarem."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "dep-395-1902",
+   "kat": "statusy-1902",
+   "nazwa": "Islandia pod zwierzchnictwem Danii",
+   "zaleznyOd": "Dania",
+   "status": "Islandia pozostawała w państwie duńskim. Konstytucja z 1874 r. przyznała Althingowi kompetencje ustawodawcze.",
+   "kolor": "#a2976c",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     395
+    ]
+   },
+   "panstwa": [
+    "Islandia",
+    "Dania"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Islandia pozostawała w państwie duńskim. Konstytucja z 1874 r. przyznała Althingowi kompetencje ustawodawcze."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "pt-402-1902",
+   "kat": "imp-pt",
+   "nazwa": "Wyspy Zielonego Przylądka",
+   "zaleznyOd": "Portugalia",
+   "status": "Kolonia portugalska na Atlantyku.",
+   "kolor": "#a373bb",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     402
+    ]
+   },
+   "panstwa": [
+    "Portugalia",
+    "Republika Zielonego Przylądka"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Kolonia portugalska na Atlantyku."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "pt-404-1902",
+   "kat": "imp-pt",
+   "nazwa": "Gwinea Portugalska",
+   "zaleznyOd": "Portugalia",
+   "status": "Kolonia portugalska odrębna administracyjnie od Wysp Zielonego Przylądka.",
+   "kolor": "#a373bb",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     404
+    ]
+   },
+   "panstwa": [
+    "Portugalia",
+    "Gwinea Bissau"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Kolonia portugalska odrębna administracyjnie od Wysp Zielonego Przylądka."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "es-411-1902",
+   "kat": "imp-es",
+   "nazwa": "Hiszpańskie posiadłości w Zatoce Gwinejskiej",
+   "zaleznyOd": "Hiszpania",
+   "status": "Hiszpania administrowała posiadłościami wyspiarskimi i zgłaszała tytuł do Río Muni, którego zasięg sprecyzowano w 1900 r.",
+   "kolor": "#d6a049",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     411
+    ]
+   },
+   "panstwa": [
+    "Hiszpania",
+    "Gwinea Równikowa"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Hiszpania administrowała posiadłościami wyspiarskimi i zgłaszała tytuł do Río Muni, którego zasięg sprecyzowano w 1900 r."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-420-1902",
+   "kat": "imp-gb",
+   "nazwa": "Gambia",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Brytyjska kolonia przy ujściu Gambii i protektorat w głębi doliny.",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     420
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Gambia"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Mapa bazowa nie rozróżnia części kolonialnej i protektoratu."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "fr-430-1902",
+   "kat": "imp-fr",
+   "nazwa": "Afryka Zachodnia Francuska – pozostałe terytoria (schemat)",
+   "zaleznyOd": "Francja",
+   "status": "Federacja utworzona w 1895 r. i obszary ekspansji administracji francuskiej w głębi kontynentu.",
+   "kolor": "#4a7bd8",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     430
+    ]
+   },
+   "panstwa": [
+    "Francja",
+    "Mali",
+    "Mauretania",
+    "Niger",
+    "Burkina Faso"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Kod zbiorczy obejmuje część późniejszej federacji. Obrys wykracza poza teren sprawnej administracji w 1900 r."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "fr-433-1902",
+   "kat": "imp-fr",
+   "nazwa": "Senegal",
+   "zaleznyOd": "Francja",
+   "status": "Kolonia w ramach Afryki Zachodniej Francuskiej.",
+   "kolor": "#4a7bd8",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     433
+    ]
+   },
+   "panstwa": [
+    "Francja",
+    "Senegal"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Kolonia w ramach Afryki Zachodniej Francuskiej."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "fr-434-1902",
+   "kat": "imp-fr",
+   "nazwa": "Dahomej",
+   "zaleznyOd": "Francja",
+   "status": "Kolonia francuska, związana od 1899 r. z administracją Afryki Zachodniej Francuskiej.",
+   "kolor": "#4a7bd8",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     434
+    ]
+   },
+   "panstwa": [
+    "Francja",
+    "Benin"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Kolonia francuska, związana od 1899 r. z administracją Afryki Zachodniej Francuskiej."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "fr-437-1902",
+   "kat": "imp-fr",
+   "nazwa": "Wybrzeże Kości Słoniowej",
+   "zaleznyOd": "Francja",
+   "status": "Francuska kolonia w Afryce Zachodniej.",
+   "kolor": "#4a7bd8",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     437
+    ]
+   },
+   "panstwa": [
+    "Francja",
+    "Wybrzeże Kości Słoniowej"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Francuska kolonia w Afryce Zachodniej."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "fr-438-1902",
+   "kat": "imp-fr",
+   "nazwa": "Gwinea Francuska",
+   "zaleznyOd": "Francja",
+   "status": "Francuska kolonia w Afryce Zachodniej.",
+   "kolor": "#4a7bd8",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     438
+    ]
+   },
+   "panstwa": [
+    "Francja",
+    "Gwinea"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Francuska kolonia w Afryce Zachodniej."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-451-1902",
+   "kat": "imp-gb",
+   "nazwa": "Sierra Leone",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Brytyjska kolonia na wybrzeżu i protektorat w głębi lądu od 1896 r.",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     451
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Sierra Leone"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Jeden kod obejmuje kolonię i protektorat."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-452-1902",
+   "kat": "imp-gb",
+   "nazwa": "Złote Wybrzeże, Aszanti i Terytoria Północne",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Od 1 stycznia obowiązywał odrębny zarząd nad kolonią Złotego Wybrzeża, anektowanym Aszanti i protektoratem Terytoriów Północnych.",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     452
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Ghana"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Podkład łączy trzy obszary o różnych podstawach prawnych."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "de-460-1902",
+   "kat": "imperium-niemieckie-1902",
+   "nazwa": "Togo Niemieckie",
+   "zaleznyOd": "Cesarstwo Niemieckie",
+   "status": "Niemiecki protektorat kolonialny ustanowiony w 1884 r.",
+   "kolor": "#78909c",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     460
+    ]
+   },
+   "panstwa": [
+    "Niemcy",
+    "Togo"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Niemiecki protektorat kolonialny ustanowiony w 1884 r."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "de-470-1902",
+   "kat": "imperium-niemieckie-1902",
+   "nazwa": "Kamerun Niemiecki",
+   "zaleznyOd": "Cesarstwo Niemieckie",
+   "status": "Niemiecki protektorat kolonialny ustanowiony w 1884 r.",
+   "kolor": "#78909c",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     470
+    ]
+   },
+   "panstwa": [
+    "Niemcy",
+    "Kamerun"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Niemiecki protektorat kolonialny ustanowiony w 1884 r."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "fr-481-1902",
+   "kat": "imp-fr",
+   "nazwa": "Gabon Francuski",
+   "zaleznyOd": "Francja",
+   "status": "Posiadłość francuska związana z administracją Konga Francuskiego.",
+   "kolor": "#4a7bd8",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     481
+    ]
+   },
+   "panstwa": [
+    "Francja",
+    "Gabon"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Posiadłość francuska związana z administracją Konga Francuskiego."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "fr-484-1902",
+   "kat": "imp-fr",
+   "nazwa": "Kongo Francuskie i obszary nad Ubangi",
+   "zaleznyOd": "Francja",
+   "status": "Francja utrzymała zarząd Konga Francuskiego i obszarów nad Ubangi. Czad ma już odrębny kod podkładu.",
+   "kolor": "#4a7bd8",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     484
+    ]
+   },
+   "panstwa": [
+    "Francja",
+    "Republika Konga",
+    "Republika Środkowoafrykańska",
+    "Czad"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Podkład nie odtwarza zasięgu lokalnej kontroli w głębi kontynentu."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "dep-490-1902",
+   "kat": "statusy-1902",
+   "nazwa": "Wolne Państwo Kongo",
+   "zaleznyOd": "Leopold II",
+   "status": "Wolne Państwo Kongo pozostawało pod odrębnym, osobistym zwierzchnictwem Leopolda II.",
+   "kolor": "#c39757",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     490
+    ]
+   },
+   "panstwa": [
+    "Belgia",
+    "Wolne Państwo Kongo",
+    "Demokratyczna Republika Konga"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Leopold II był odrębnie władcą państwa kongijskiego i królem Belgów. Kongo nie było jeszcze kolonią belgijską."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-500-1902",
+   "kat": "imp-gb",
+   "nazwa": "Protektorat Ugandy",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "W 1902 r. część wcześniejszej prowincji wschodniej przeszła do Protektoratu Afryki Wschodniej. Oba obszary pozostały pod protekcją brytyjską.",
+   "kolor": "#ff6f91",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     500
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Uganda"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Brytyjski protektorat obejmował Bugandę, której ustrój określiło porozumienie z 1900 r."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-501-1902",
+   "kat": "imp-gb",
+   "nazwa": "Protektorat Afryki Wschodniej",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "W 1902 r. do protektoratu wcielono wcześniejszą wschodnią prowincję Ugandy.",
+   "kolor": "#ff6f91",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     501
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Kenia"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Brytyjski protektorat od 1895 r. na obszarze późniejszej Kenii."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "de-510-1902",
+   "kat": "imperium-niemieckie-1902",
+   "nazwa": "Niemiecka Afryka Wschodnia",
+   "zaleznyOd": "Cesarstwo Niemieckie",
+   "status": "Niemieckie terytorium kolonialne obejmowało obszary dzisiejszej kontynentalnej Tanzanii, Rwandy i Burundi.",
+   "kolor": "#78909c",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     510
+    ]
+   },
+   "panstwa": [
+    "Niemcy",
+    "Tanganika",
+    "Rwanda",
+    "Burundi"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Zasięg faktycznej niemieckiej administracji w głębi kraju nie był jednolity."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-511-1902",
+   "kat": "imp-gb",
+   "nazwa": "Sułtanat Zanzibaru",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Sułtanat pozostawał pod protektoratem brytyjskim od 1890 r.",
+   "kolor": "#ff6f91",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     511
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Zanzibar"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Sułtanat pozostawał pod protektoratem brytyjskim od 1890 r."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-521-1902",
+   "kat": "imp-gb",
+   "nazwa": "Somali Brytyjskie",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Brytyjski protektorat na północnym wybrzeżu Somali.",
+   "kolor": "#ff6f91",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     521
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Somalia"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Brytyjski protektorat na północnym wybrzeżu Somali."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "fr-522-1902",
+   "kat": "imp-fr",
+   "nazwa": "Somali Francuskie",
+   "zaleznyOd": "Francja",
+   "status": "Kolonia Francuskie Wybrzeże Somali, zarządzana z Dżibuti.",
+   "kolor": "#4a7bd8",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     522
+    ]
+   },
+   "panstwa": [
+    "Francja",
+    "Dżibuti"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Kolonia Francuskie Wybrzeże Somali, zarządzana z Dżibuti."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "it-531-1902",
+   "kat": "imp-it",
+   "nazwa": "Erytrea Włoska",
+   "zaleznyOd": "Włochy",
+   "status": "Włoska kolonia utworzona w 1890 r.",
+   "kolor": "#43a047",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     531
+    ]
+   },
+   "panstwa": [
+    "Włochy",
+    "Erytrea"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Włoska kolonia utworzona w 1890 r."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "pt-540-1902",
+   "kat": "imp-pt",
+   "nazwa": "Angola Portugalska",
+   "zaleznyOd": "Portugalia",
+   "status": "Posiadłość portugalska obejmująca Angolę i Kabindę.",
+   "kolor": "#a373bb",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     540
+    ]
+   },
+   "panstwa": [
+    "Portugalia",
+    "Angola"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Zarząd w głębi lądu miał nierównomierny zasięg."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "pt-541-1902",
+   "kat": "imp-pt",
+   "nazwa": "Mozambik Portugalski",
+   "zaleznyOd": "Portugalia",
+   "status": "Posiadłość portugalska. W części regionów administrację sprawowały spółki koncesyjne.",
+   "kolor": "#a373bb",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     541
+    ]
+   },
+   "panstwa": [
+    "Portugalia",
+    "Mozambik"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Posiadłość portugalska. W części regionów administrację sprawowały spółki koncesyjne."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-552-1902",
+   "kat": "imp-gb",
+   "nazwa": "Rodezja Południowa",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Terytorium brytyjskie administrowane przez Brytyjską Kompanię Południowoafrykańską.",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     552
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Zimbabwe"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Terytorium brytyjskie administrowane przez Brytyjską Kompanię Południowoafrykańską."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-553-1902",
+   "kat": "imp-gb",
+   "nazwa": "Protektorat Brytyjskiej Afryki Środkowej",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Brytyjski protektorat na obszarze późniejszego Niasy.",
+   "kolor": "#ff6f91",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     553
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Malawi"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Brytyjski protektorat na obszarze późniejszego Niasy."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-561-1902",
+   "kat": "imp-gb",
+   "nazwa": "Kolonia Przylądkowa",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Brytyjska kolonia z odpowiedzialnym rządem. Obejmowała także dawną kolonię Beczuany Brytyjskiej.",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     561
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Brytyjska kolonia z odpowiedzialnym rządem. Obejmowała także dawną kolonię Beczuany Brytyjskiej."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-562-1902",
+   "kat": "imp-gb",
+   "nazwa": "Natal",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Samorządna kolonia brytyjska obejmująca Zululand.",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     562
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Samorządna kolonia brytyjska obejmująca Zululand."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "sp-563-1902",
+   "kat": "imp-gb",
+   "nazwa": "Kolonia Transwalu",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Po pokoju z 31 maja Transwal pozostał kolonią brytyjską.",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     563
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Transwal"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Traktat kończący wojnę ustanowił brytyjskie zwierzchnictwo i zapowiedział późniejszy samorząd."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "sp-564-1902",
+   "kat": "imp-gb",
+   "nazwa": "Kolonia Rzeki Oranje",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Po pokoju z 31 maja dawne Wolne Państwo Orania pozostało kolonią brytyjską.",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     564
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Wolne Państwo Orania"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Brytyjska administracja zastąpiła władzę republiki burskiej po zawarciu pokoju."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "de-565-1902",
+   "kat": "imperium-niemieckie-1902",
+   "nazwa": "Niemiecka Afryka Południowo-Zachodnia",
+   "zaleznyOd": "Cesarstwo Niemieckie",
+   "status": "Niemiecki protektorat kolonialny.",
+   "kolor": "#78909c",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     565
+    ]
+   },
+   "panstwa": [
+    "Niemcy",
+    "Namibia"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Niemiecki protektorat kolonialny."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-570-1902",
+   "kat": "imp-gb",
+   "nazwa": "Basutoland",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Basutoland pozostawał pod bezpośrednim zarządem brytyjskim po odłączeniu od Kolonii Przylądkowej w 1884 r.",
+   "kolor": "#ff6f91",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     570
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Lesotho"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Basutoland pozostawał pod bezpośrednim zarządem brytyjskim po odłączeniu od Kolonii Przylądkowej w 1884 r."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-571-1902",
+   "kat": "imp-gb",
+   "nazwa": "Protektorat Beczuany",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Brytyjski protektorat od 1885 r., odrębny od dawnych posiadłości przyłączonych do Kolonii Przylądkowej.",
+   "kolor": "#ff6f91",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     571
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Botswana"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Brytyjski protektorat od 1885 r., odrębny od dawnych posiadłości przyłączonych do Kolonii Przylądkowej."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "sp-572-1902",
+   "kat": "statusy-1902",
+   "nazwa": "Suazi – miejscowy rząd i zwierzchnictwo w czasie wojny burskiej",
+   "zaleznyOd": "Władze Suazi i zwierzchnictwo przypisane Transwalowi",
+   "status": "Układy z lat 90. przewidywały administrację transwalską. Wojna ograniczyła jej wykonywanie, a miejscowa monarchia trwała.",
+   "kolor": "#a2976c",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     572
+    ]
+   },
+   "panstwa": [
+    "Suazi",
+    "Transwal",
+    "Wielka Brytania"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Przedstawiono status niejednoznaczny w czasie wojny, przed przejęciem zarządu przez Brytyjczyków."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "fr-580-1902",
+   "kat": "imp-fr",
+   "nazwa": "Madagaskar Francuski",
+   "zaleznyOd": "Francja",
+   "status": "Francuska kolonia od 1896 r. po wcześniejszym ustanowieniu protektoratu.",
+   "kolor": "#4a7bd8",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     580
+    ]
+   },
+   "panstwa": [
+    "Francja",
+    "Madagaskar"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Francuska kolonia od 1896 r. po wcześniejszym ustanowieniu protektoratu."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "fr-585-1902",
+   "kat": "imp-fr",
+   "nazwa": "Réunion",
+   "zaleznyOd": "Francja",
+   "status": "Francuska kolonia na Oceanie Indyjskim.",
+   "kolor": "#4a7bd8",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     585
+    ]
+   },
+   "panstwa": [
+    "Francja"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Francuska kolonia na Oceanie Indyjskim."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-590-1902",
+   "kat": "imp-gb",
+   "nazwa": "Mauritius",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Kolonia brytyjska na Oceanie Indyjskim.",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     590
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Mauritius"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Kolonia brytyjska na Oceanie Indyjskim."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "es-610-1902",
+   "kat": "imp-es",
+   "nazwa": "Río de Oro",
+   "zaleznyOd": "Hiszpania",
+   "status": "Hiszpańskie roszczenie kolonialne i przyczółki na wybrzeżu Sahary.",
+   "kolor": "#d6a049",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     610
+    ]
+   },
+   "panstwa": [
+    "Hiszpania",
+    "Sahara Hiszpańska"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Zasięg obrysu nie odpowiada jednolitemu zarządowi wnętrza pustyni."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "fr-615-1902",
+   "kat": "imp-fr",
+   "nazwa": "Algieria Francuska",
+   "zaleznyOd": "Francja",
+   "status": "Francuskie departamenty na północy i obszary o odrębnym zarządzie na południu.",
+   "kolor": "#4a7bd8",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     615
+    ]
+   },
+   "panstwa": [
+    "Francja",
+    "Algieria"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Podkład łączy rejony o różnych formach administracji."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "fr-616-1902",
+   "kat": "imp-fr",
+   "nazwa": "Protektorat Tunezji",
+   "zaleznyOd": "Francja",
+   "status": "Protektorat francuski z bejem pozostającym formalnie u władzy.",
+   "kolor": "#4a7bd8",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     616
+    ]
+   },
+   "panstwa": [
+    "Francja",
+    "Tunezja"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Protektorat francuski z bejem pozostającym formalnie u władzy."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "sp-625-1902",
+   "kat": "imp-gb",
+   "nazwa": "Sudan Anglo-Egipski",
+   "zaleznyOd": "Wielka Brytania i Egipt (kondominium)",
+   "status": "W kondominium brytyjsko-egipskim obowiązywało porozumienie z 1899 r. W 1902 r. układ z Etiopią określił przebieg części granicy.",
+   "kolor": "#ff6f91",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     625
+    ],
+    "odejmij": [
+     "darfurSultan1900"
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Egipt",
+    "Sudan"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Sułtanat Darfuru oddzielono schematycznie. W obrębie nowej granicy pozostawały kwestie wykonawcze."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "ok-651-1902",
+   "kat": "okupacja-1902",
+   "nazwa": "Egipt – chedywat pod brytyjską okupacją",
+   "zaleznyOd": "Wielka Brytania (faktyczna kontrola), Imperium Osmańskie (nominalne zwierzchnictwo)",
+   "status": "Chedywat pozostawał nominalnie pod zwierzchnictwem osmańskim i pod faktyczną okupacją brytyjską od 1882 r.",
+   "kolor": "#1e88e5",
+   "krycie": 0.54,
+   "wzor": "jednolity",
+   "geo": {
+    "gw": [
+     651
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Egipt",
+    "Turcja"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Chedywat pozostawał nominalnie pod zwierzchnictwem osmańskim i pod faktyczną okupacją brytyjską od 1882 r."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "at-3461-1902",
+   "kat": "austro-wegry-1902",
+   "nazwa": "Bośnia pod administracją Austro-Węgier",
+   "zaleznyOd": "Austro-Węgry",
+   "status": "Austro-Węgry administrowały Bośnią od 1878 r., przy zachowaniu nominalnego zwierzchnictwa osmańskiego.",
+   "kolor": "#52b7c8",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     3461
+    ]
+   },
+   "panstwa": [
+    "Austro-Węgry",
+    "Bośnia i Hercegowina",
+    "Turcja"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Austro-Węgry administrowały Bośnią od 1878 r., przy zachowaniu nominalnego zwierzchnictwa osmańskiego."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "at-3462-1902",
+   "kat": "austro-wegry-1902",
+   "nazwa": "Hercegowina pod administracją Austro-Węgier",
+   "zaleznyOd": "Austro-Węgry",
+   "status": "Austro-Węgry administrowały Hercegowiną od 1878 r., przy zachowaniu nominalnego zwierzchnictwa osmańskiego.",
+   "kolor": "#52b7c8",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     3462
+    ]
+   },
+   "panstwa": [
+    "Austro-Węgry",
+    "Bośnia i Hercegowina",
+    "Turcja"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Austro-Węgry administrowały Hercegowiną od 1878 r., przy zachowaniu nominalnego zwierzchnictwa osmańskiego."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-4781-1902",
+   "kat": "imp-gb",
+   "nazwa": "Kolonia Lagos",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Kolonia Lagos i obszary jej zaplecza pozostawały odrębne od Protektoratu Nigerii Południowej.",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     4781
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Nigeria"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Kod obejmuje również część obszarów sąsiadujących z samą wyspą Lagos."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-4783-1902",
+   "kat": "imp-gb",
+   "nazwa": "Protektorat Nigerii Południowej",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Brytyjski protektorat uruchomiony w 1900 r. po przejęciu zadań spółki królewskiej.",
+   "kolor": "#ff6f91",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     4783
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Nigeria"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Brytyjski protektorat uruchomiony w 1900 r. po przejęciu zadań spółki królewskiej."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-4784-1902",
+   "kat": "imp-gb",
+   "nazwa": "Protektorat Nigerii Północnej",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Protektorat ogłoszony w 1900 r. Faktyczna kontrola władz brytyjskich nie obejmowała jeszcze całego obszaru.",
+   "kolor": "#ff6f91",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     4784
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Nigeria"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Protektorat ogłoszony w 1900 r. Faktyczna kontrola władz brytyjskich nie obejmowała jeszcze całego obszaru."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "it-5200-1902",
+   "kat": "imp-it",
+   "nazwa": "Somali Włoskie – protektoraty i dzierżawy",
+   "zaleznyOd": "Włochy",
+   "status": "Włoska strefa kolonialna obejmowała protektoraty sułtanatów i dzierżawione obszary Benadiru.",
+   "kolor": "#43a047",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     5200
+    ]
+   },
+   "panstwa": [
+    "Włochy",
+    "Somalia"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Przybliżony obrys obejmuje także obszary poza bezpośrednią administracją włoską."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-5518-1902",
+   "kat": "imp-gb",
+   "nazwa": "Rodezja Północno-Wschodnia",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Brytyjski obszar zależny pod administracją Brytyjskiej Kompanii Południowoafrykańskiej.",
+   "kolor": "#ff6f91",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     5518
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Zambia"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Brytyjski obszar zależny pod administracją Brytyjskiej Kompanii Południowoafrykańskiej."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-5519-1902",
+   "kat": "imp-gb",
+   "nazwa": "Rodezja Północno-Zachodnia",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Brytyjski obszar zależny pod administracją Brytyjskiej Kompanii Południowoafrykańskiej.",
+   "kolor": "#ff6f91",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     5519
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Zambia"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Brytyjski obszar zależny pod administracją Brytyjskiej Kompanii Południowoafrykańskiej."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-696-1902",
+   "kat": "imp-gb",
+   "nazwa": "Wybrzeże Traktatowe",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Władcy poszczególnych szejkanatów byli związani brytyjskimi układami morskimi i układami wyłącznymi.",
+   "kolor": "#ff6f91",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     696
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Zjednoczone Emiraty Arabskie"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Brytyjska ochrona nie stanowiła jednolitego zarządu wewnętrznego szejkanatów."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "jp-713-1902",
+   "kat": "imp-jp",
+   "nazwa": "Tajwan pod administracją Japonii",
+   "zaleznyOd": "Japonia",
+   "status": "Tajwan znalazł się pod władzą Japonii po cesji w traktacie z Shimonoseki z 1895 r.",
+   "kolor": "#f4511e",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     713
+    ]
+   },
+   "panstwa": [
+    "Japonia",
+    "Chiny",
+    "Tajwan"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Tajwan znalazł się pod władzą Japonii po cesji w traktacie z Shimonoseki z 1895 r."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-750-1902",
+   "kat": "imp-gb",
+   "nazwa": "Indie Brytyjskie i państwa książęce",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Podkład łączy prowincje Indii Brytyjskich, Birmę i terytoria książęce o zróżnicowanym stopniu samorządu.",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     750
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Indie",
+    "Birma"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Jedna nakładka odzwierciedla zwierzchnictwo brytyjskie, bez wydzielania wewnętrznych granic poszczególnych księstw."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-780-1902",
+   "kat": "imp-gb",
+   "nazwa": "Cejlon Brytyjski",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Brytyjska kolonia koronna na wyspie Cejlon.",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     780
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Cejlon"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Brytyjska kolonia koronna na wyspie Cejlon."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-781-1902",
+   "kat": "imp-gb",
+   "nazwa": "Sułtanat Malediwów",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Sułtanat pozostawał pod brytyjską ochroną od 1887 r. z własnym zarządem wewnętrznym.",
+   "kolor": "#ff6f91",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     781
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Malediwy"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Sułtanat pozostawał pod brytyjską ochroną od 1887 r. z własnym zarządem wewnętrznym."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "fr-811-1902",
+   "kat": "imp-fr",
+   "nazwa": "Protektorat Kambodży",
+   "zaleznyOd": "Francja",
+   "status": "Kambodża była protektoratem w ramach Unii Indochińskiej.",
+   "kolor": "#4a7bd8",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     811
+    ]
+   },
+   "panstwa": [
+    "Francja",
+    "Kambodża"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Kambodża była protektoratem w ramach Unii Indochińskiej."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "fr-812-1902",
+   "kat": "imp-fr",
+   "nazwa": "Protektorat Laosu",
+   "zaleznyOd": "Francja",
+   "status": "Francja zarządzała laotańską częścią Indochin po układach z Syjamem z 1893 r.",
+   "kolor": "#4a7bd8",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     812
+    ]
+   },
+   "panstwa": [
+    "Francja",
+    "Laos"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Francja zarządzała laotańską częścią Indochin po układach z Syjamem z 1893 r."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "fr-815-1902",
+   "kat": "imp-fr",
+   "nazwa": "Francuskie Indochiny – Kochinchina, Annam i Tonkin",
+   "zaleznyOd": "Francja",
+   "status": "Kolonia Kochinchiny oraz protektoraty Annamu i Tonkinu należały do Unii Indochińskiej.",
+   "kolor": "#4a7bd8",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     815
+    ]
+   },
+   "panstwa": [
+    "Francja",
+    "Wietnam"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Kod zbiorczy nie wydziela granic protektoratów i kolonii."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-821-1902",
+   "kat": "imp-gb",
+   "nazwa": "Sfederowane Państwa Malajskie",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Perak, Selangor, Negeri Sembilan i Pahang utworzyły w 1896 r. federację pod ochroną brytyjską.",
+   "kolor": "#ff6f91",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     821
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Malaje"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Perak, Selangor, Negeri Sembilan i Pahang utworzyły w 1896 r. federację pod ochroną brytyjską."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-822-1902",
+   "kat": "imp-gb",
+   "nazwa": "Johor",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Sułtanat zachował własny zarząd. Układ z 1885 r. ograniczał jego politykę zewnętrzną.",
+   "kolor": "#ff6f91",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     822
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Malaje"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Kod 822 w roczniku 1900 obejmuje Johor. Północne państwa malajskie pozostawały wówczas pod zwierzchnictwem Syjamu."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-823-1902",
+   "kat": "imp-gb",
+   "nazwa": "Borneo Północne",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Ochrona brytyjska od 1888 r. nad obszarem zarządzanym przez Kompanię Brytyjskiego Borneo Północnego.",
+   "kolor": "#ff6f91",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     823
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Malezja"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Ochrona brytyjska od 1888 r. nad obszarem zarządzanym przez Kompanię Brytyjskiego Borneo Północnego."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-824-1902",
+   "kat": "imp-gb",
+   "nazwa": "Sarawak",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Sarawak rządzony przez dynastię Brooke pozostawał pod ochroną brytyjską od 1888 r.",
+   "kolor": "#ff6f91",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     824
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Malezja"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Sarawak rządzony przez dynastię Brooke pozostawał pod ochroną brytyjską od 1888 r."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-827-1902",
+   "kat": "imp-gb",
+   "nazwa": "Osiedla Cieśninowe",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Brytyjska kolonia koronna skupiała m.in. Singapur, Penang i Malakkę.",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     827
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Malaje",
+    "Singapur"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Brytyjska kolonia koronna skupiała m.in. Singapur, Penang i Malakkę."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-835-1902",
+   "kat": "imp-gb",
+   "nazwa": "Protektorat Brunei",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Brunei pozostawało brytyjskim protektoratem od 1888 r., zachowując instytucję sułtana.",
+   "kolor": "#ff6f91",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     835
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Brunei"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Brunei pozostawało brytyjskim protektoratem od 1888 r., zachowując instytucję sułtana."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "us-840-1902",
+   "kat": "imp-us",
+   "nazwa": "Filipiny pod zarządem Stanów Zjednoczonych",
+   "zaleznyOd": "Stany Zjednoczone",
+   "status": "Ustawa organiczna ustaliła cywilne instytucje pod zwierzchnictwem USA w 1902 r. Konflikty lokalne trwały po oficjalnym zakończeniu głównej wojny.",
+   "kolor": "#9575cd",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     840
+    ]
+   },
+   "panstwa": [
+    "Stany Zjednoczone",
+    "Filipiny"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Obrys pokazuje archipelag objęty zarządem kolonialnym USA."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "nl-850-1902",
+   "kat": "imp-nl",
+   "nazwa": "Indie Wschodnie Niderlandzkie",
+   "zaleznyOd": "Niderlandy",
+   "status": "Niderlandzki zarząd kolonialny obejmował znaczną część archipelagu indonezyjskiego.",
+   "kolor": "#d39155",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     850
+    ]
+   },
+   "panstwa": [
+    "Holandia",
+    "Indonezja"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Obrys terytorium jest szerszy niż zasięg jednolitej władzy kolonialnej. W Acehu trwał opór."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "pt-860-1902",
+   "kat": "imp-pt",
+   "nazwa": "Timor Portugalski",
+   "zaleznyOd": "Portugalia",
+   "status": "Portugalskie posiadłości na wschodzie Timoru wraz z enklawą Oecusse.",
+   "kolor": "#a373bb",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     860
+    ]
+   },
+   "panstwa": [
+    "Portugalia",
+    "Timor Wschodni"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Delimitacja granicy z częścią niderlandzką pozostawała niepełna."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-911-1902",
+   "kat": "imp-gb",
+   "nazwa": "Nowa Gwinea Brytyjska",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "W 1902 r. wydano listy patentowe otwierające przekazanie posiadłości Australii. Pełny zarząd Związku Australijskiego wprowadzono w 1906 r.",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     911
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Papua i Nowa Gwinea"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Posiadłość brytyjska w południowo-wschodniej części Nowej Gwinei."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "de-912-1902",
+   "kat": "imperium-niemieckie-1902",
+   "nazwa": "Nowa Gwinea Niemiecka",
+   "zaleznyOd": "Cesarstwo Niemieckie",
+   "status": "Niemiecki protektorat kolonialny obejmował m.in. Ziemię Cesarza Wilhelma i Archipelag Bismarcka.",
+   "kolor": "#78909c",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     912
+    ]
+   },
+   "panstwa": [
+    "Niemcy",
+    "Papua i Nowa Gwinea"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Kod nie przedstawia wszystkich niemieckich posiadłości wyspiarskich na Pacyfiku."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-920-1902",
+   "kat": "imp-gb",
+   "nazwa": "Kolonia Nowej Zelandii",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Brytyjska kolonia samorządna, pozostająca poza federacją australijską.",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     920
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Nowa Zelandia"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Brytyjska kolonia samorządna, pozostająca poza federacją australijską."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "fr-930-1902",
+   "kat": "imp-fr",
+   "nazwa": "Nowa Kaledonia i dependencje",
+   "zaleznyOd": "Francja",
+   "status": "Kolonia francuska na południowym Pacyfiku.",
+   "kolor": "#4a7bd8",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     930
+    ]
+   },
+   "panstwa": [
+    "Francja"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Kolonia francuska na południowym Pacyfiku."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-940-1902",
+   "kat": "imp-gb",
+   "nazwa": "Brytyjskie Wyspy Salomona",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Protektorat brytyjski powiększony po porozumieniu z Niemcami z 1899 r.",
+   "kolor": "#ff6f91",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     940
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Wyspy Salomona"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Bougainville i Buka pozostawały po stronie niemieckiej."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-950-1902",
+   "kat": "imp-gb",
+   "nazwa": "Fidżi",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Brytyjska kolonia koronna od 1874 r.",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     950
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Fidżi"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Brytyjska kolonia koronna od 1874 r."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "ru-7020-1902",
+   "kat": "imperium-rosyjskie-1902",
+   "nazwa": "Emirat Buchary",
+   "zaleznyOd": "Imperium Rosyjskie",
+   "status": "Emirat pod rosyjskim protektoratem z zachowanym zarządem wewnętrznym.",
+   "kolor": "#ff7043",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     7020
+    ]
+   },
+   "panstwa": [
+    "Rosja",
+    "Buchara"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Emirat pod rosyjskim protektoratem z zachowanym zarządem wewnętrznym."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "ru-7030-1902",
+   "kat": "imperium-rosyjskie-1902",
+   "nazwa": "Chanat Chiwy",
+   "zaleznyOd": "Imperium Rosyjskie",
+   "status": "Rosyjski protektorat po układzie narzuconym w 1873 r.",
+   "kolor": "#ff7043",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     7030
+    ]
+   },
+   "panstwa": [
+    "Rosja",
+    "Chiwa"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Rosyjski protektorat po układzie narzuconym w 1873 r."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "norwegia-unia-1902",
+   "kat": "statusy-1902",
+   "nazwa": "Królestwo Norwegii w unii ze Szwecją",
+   "zaleznyOd": "Wspólny monarcha Szwecji i Norwegii",
+   "status": "Norwegia pozostawała w unii personalnej ze Szwecją, zachowując własną konstytucję i instytucje.",
+   "kolor": "#a2976c",
+   "krycie": 0.55,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     380
+    ],
+    "przytnij": [
+     {
+      "gw": [
+       385
+      ],
+      "rok": 1918
+     }
+    ]
+   },
+   "panstwa": [
+    "Norwegia",
+    "Szwecja"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Przybliżony obrys Norwegii uzyskano przez przycięcie do jej późniejszej geometrii."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "finlandia-ksiestwo-1902",
+   "kat": "imperium-rosyjskie-1902",
+   "nazwa": "Wielkie Księstwo Finlandii",
+   "zaleznyOd": "Imperium Rosyjskie",
+   "status": "Wielkie Księstwo należało do Imperium Rosyjskiego. Manifest lutowy z 1899 r. ograniczył odrębność ustawodawczą.",
+   "kolor": "#ff7043",
+   "krycie": 0.55,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     365
+    ],
+    "przytnij": [
+     {
+      "gw": [
+       375
+      ],
+      "rok": 1918
+     }
+    ]
+   },
+   "panstwa": [
+    "Finlandia",
+    "Rosja"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Obrys przybliżony granicami Finlandii z rocznika 1918."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "kreta-autonomia-1902",
+   "kat": "statusy-1902",
+   "nazwa": "Państwo Kreteńskie",
+   "zaleznyOd": "Miejscowy rząd i nadzór mocarstw",
+   "status": "Kreta miała własną autonomiczną administrację od 1898 r. pod nominalnym zwierzchnictwem osmańskim.",
+   "kolor": "#a2976c",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     640
+    ],
+    "przytnij": [
+     "crete1900"
+    ]
+   },
+   "panstwa": [
+    "Grecja",
+    "Turcja"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Wyspa znajdowała się pod administracją wysokiego komisarza Jerzego."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "cypr-brytyjski-1902",
+   "kat": "imp-gb",
+   "nazwa": "Cypr – brytyjska administracja",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Wielka Brytania administrowała Cyprem od 1878 r., przy zachowaniu nominalnego zwierzchnictwa osmańskiego.",
+   "kolor": "#ff6f91",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     640
+    ],
+    "przytnij": [
+     {
+      "gw": [
+       352
+      ],
+      "rok": 1918
+     }
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Cypr",
+    "Turcja"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Wielka Brytania administrowała Cyprem od 1878 r., przy zachowaniu nominalnego zwierzchnictwa osmańskiego."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "darfur-sultanat-1902",
+   "kat": "statusy-1902",
+   "nazwa": "Sułtanat Darfuru",
+   "zaleznyOd": "Sułtan Ali Dinar",
+   "status": "Po upadku państwa mahdystów Darfurem faktycznie rządził sułtan Ali Dinar.",
+   "kolor": "#a2976c",
+   "krycie": 0.55,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     625
+    ],
+    "przytnij": [
+     "darfurSultan1900"
+    ]
+   },
+   "panstwa": [
+    "Sudan"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Schemat odrębnej faktycznej administracji wewnątrz obrysu Sudanu."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "hongkong-kolonia-1902",
+   "kat": "imp-gb",
+   "nazwa": "Hongkong pod administracją brytyjską",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Kolonia brytyjska obejmowała cedowane części oraz Nowe Terytoria dzierżawione od 1898 r.",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     710
+    ],
+    "przytnij": [
+     "hongkong"
+    ]
+   },
+   "panstwa": [
+    "Chiny",
+    "Wielka Brytania"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Istniejąca maska przybliża cały Hongkong, bez rozdzielenia części cedowanych i dzierżawionych."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "makau-zarzad-1902",
+   "kat": "imp-pt",
+   "nazwa": "Makau pod administracją portugalską",
+   "zaleznyOd": "Portugalia",
+   "status": "Portugalia administrowała Makau na podstawie ustaleń traktatu z 1887 r.",
+   "kolor": "#a373bb",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     710
+    ],
+    "przytnij": [
+     "makau"
+    ]
+   },
+   "panstwa": [
+    "Chiny",
+    "Portugalia"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Maska przybliża terytorium pod administracją portugalską."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "kwantung-dzierzawa-1902",
+   "kat": "imperium-rosyjskie-1902",
+   "nazwa": "Kwantung – rosyjska dzierżawa",
+   "zaleznyOd": "Imperium Rosyjskie",
+   "status": "Rosja dzierżawiła Port Artur, Dalny i sąsiednie terytorium na podstawie układu z 1898 r.",
+   "kolor": "#ff7043",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     710
+    ],
+    "przytnij": [
+     "kwantung"
+    ]
+   },
+   "panstwa": [
+    "Chiny",
+    "Rosja"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Rosja dzierżawiła Port Artur, Dalny i sąsiednie terytorium na podstawie układu z 1898 r."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "kuangczouwan-dzierzawa-1902",
+   "kat": "imp-fr",
+   "nazwa": "Kuang-czou-wan – francuska dzierżawa",
+   "zaleznyOd": "Francja",
+   "status": "Francja administrowała dzierżawionym obszarem Kuang-czou-wanu.",
+   "kolor": "#4a7bd8",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     710
+    ],
+    "przytnij": [
+     "kuangczouwan"
+    ]
+   },
+   "panstwa": [
+    "Chiny",
+    "Francja"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Francja administrowała dzierżawionym obszarem Kuang-czou-wanu."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "jiaozhou-dzierzawa-1902",
+   "kat": "imperium-niemieckie-1902",
+   "nazwa": "Jiaozhou – niemiecka dzierżawa",
+   "zaleznyOd": "Cesarstwo Niemieckie",
+   "status": "Niemcy dzierżawiły od 1898 r. obszar w rejonie zatoki Jiaozhou i Qingdao.",
+   "kolor": "#78909c",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     710
+    ],
+    "przytnij": [
+     "jiaozhou1900"
+    ]
+   },
+   "panstwa": [
+    "Chiny",
+    "Niemcy"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Schemat dzierżawy wokół zatoki, bez rysowania granicy strefy neutralnej."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "weihaiwei-dzierzawa-1902",
+   "kat": "imp-gb",
+   "nazwa": "Weihaiwei – brytyjska dzierżawa",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "Wielka Brytania dzierżawiła od 1898 r. Weihaiwei wraz z sąsiednim obszarem.",
+   "kolor": "#ff6f91",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     710
+    ],
+    "przytnij": [
+     "weihaiwei1900"
+    ]
+   },
+   "panstwa": [
+    "Chiny",
+    "Wielka Brytania"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Przybliżony zasięg brytyjskiej dzierżawy."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "chiny-interwencja-1902",
+   "kat": "statusy-1902",
+   "nazwa": "Pekin – dzielnica poselstw (schemat)",
+   "zaleznyOd": "Zarząd i osłona państw posiadających poselstwa",
+   "status": "Po zniesieniu zarządu przejściowego Tiencinu pozostały uprawnienia mocarstw przewidziane w protokole z 1901 r., w tym dla dzielnicy poselskiej w Pekinie.",
+   "kolor": "#a2976c",
+   "krycie": 0.54,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     710
+    ],
+    "przytnij": [
+     "legacjePekin1901"
+    ]
+   },
+   "panstwa": [
+    "Chiny",
+    "Wielka Brytania",
+    "Francja",
+    "Niemcy",
+    "Rosja",
+    "Japonia",
+    "Stany Zjednoczone",
+    "Austro-Węgry",
+    "Włochy"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Schemat dzielnicy poselskiej. Pozostałe koncesje miejskie nie mają własnego obrysu."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "mandzuria-rosja-1902",
+   "kat": "okupacja-1902",
+   "nazwa": "Mandżuria – rosyjska okupacja (schemat)",
+   "zaleznyOd": "Imperium Rosyjskie (kontrola wojskowa)",
+   "status": "W kwietniu Rosja i Chiny uzgodniły etapowe wycofanie Rosjan. Pod koniec roku istotna część Mandżurii nadal pozostawała pod rosyjską kontrolą wojskową.",
+   "kolor": "#1e88e5",
+   "krycie": 0.54,
+   "wzor": "jednolity",
+   "geo": {
+    "gw": [
+     710
+    ],
+    "przytnij": [
+     "mandzuria1900"
+    ],
+    "odejmij": [
+     "kwantung"
+    ]
+   },
+   "panstwa": [
+    "Chiny",
+    "Rosja"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Obrys przybliża region objęty nierównomierną okupacją. Nie rekonstruuje poszczególnych etapów wycofania."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "australia-federacja-1902",
+   "kat": "imp-dom",
+   "nazwa": "Związek Australijski",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "1 stycznia sześć kolonii utworzyło samorządną federację w ramach imperium brytyjskiego.",
+   "kolor": "#00bcd4",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     900
+    ]
+   },
+   "panstwa": [
+    "Australia",
+    "Wielka Brytania"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Podkład pokazuje federację jednym kodem. Terytoria zależne Australii są rozpatrywane oddzielnie."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "fr-483-1902",
+   "kat": "imp-fr",
+   "nazwa": "Terytorium wojskowe Czadu",
+   "zaleznyOd": "Francja",
+   "status": "Dekret z 1900 r. utworzył francuskie terytorium wojskowe. Władza nad obszarem przedstawionym na podkładzie była niejednolita.",
+   "kolor": "#4a7bd8",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     483
+    ]
+   },
+   "panstwa": [
+    "Francja",
+    "Czad"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Dekret z 1900 r. utworzył francuskie terytorium wojskowe. Władza nad obszarem przedstawionym na podkładzie była niejednolita."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-690-1902",
+   "kat": "imp-gb",
+   "nazwa": "Kuwejt",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "szejkanat pod ochroną brytyjską (układ z 1899 r.), formalnie w granicach Imperium Osmańskiego",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     690
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Kuwejt"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Szejk Mubarak as-Sabah oddał w 1899 r. Wielkiej Brytanii kontrolę nad polityką zagraniczną Kuwejtu. Imperium Osmańskie nadal uważało szejkanat za część swojego terytorium."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-692-1902",
+   "kat": "imp-gb",
+   "nazwa": "Bahrajn",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "szejkanat pod ochroną brytyjską (układy z 1880 i 1892 r.)",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     692
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Bahrajn"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Na mocy układów z 1880 i 1892 r. Wielka Brytania prowadziła politykę zagraniczną Bahrajnu. Władzę wewnętrzną sprawowała dynastia Al Chalifa."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-681-1902",
+   "kat": "imp-gb",
+   "nazwa": "Aden i Protektorat Adenu",
+   "zaleznyOd": "Wielka Brytania (Indie Brytyjskie)",
+   "status": "port zarządzany z Bombaju i protektorat nad okolicznymi sułtanatami",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     681
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Jemen"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Port Aden był zarządzany jako część Indii Brytyjskich. Okoliczne sułtanaty i szejkanaty związały się z Wielką Brytanią układami o ochronie."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-6812-1902",
+   "kat": "imp-gb",
+   "nazwa": "Hadramaut i Mahra",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "sułtanaty pod ochroną brytyjską (układy od 1888 r.)",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     6812
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Jemen"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Sułtanaty Hadramautu i Mahry podpisały z Wielką Brytanią układy o ochronie. Brytyjczycy nie prowadzili tu bezpośredniego zarządu."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "fr-581-1902",
+   "kat": "imp-fr",
+   "nazwa": "Komory",
+   "zaleznyOd": "Francja",
+   "status": "Majotta – kolonia (od 1843 r.), pozostałe wyspy – protektorat (od 1886 r.)",
+   "kolor": "#4a7bd8",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     581
+    ]
+   },
+   "panstwa": [
+    "Francja",
+    "Komory"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Francja zajęła Majottę w 1843 r., a nad pozostałymi wyspami archipelagu ustanowiła protektorat w 1886 r."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "dk-3901-1902",
+   "kat": "imp-dk",
+   "nazwa": "Grenlandia",
+   "zaleznyOd": "Dania",
+   "status": "kolonia duńska",
+   "kolor": "#c2185b",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     3901
+    ]
+   },
+   "panstwa": [
+    "Dania",
+    "Grenlandia"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Grenlandia była kolonią Danii, a handel z wyspą pozostawał monopolem państwa duńskiego. Większość mieszkańców stanowili Inuici."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-2001-1902",
+   "kat": "imp-gb",
+   "nazwa": "Falklandy",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska (od 1833 r.), sporna z Argentyną",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     2001
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Argentyna"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Wielka Brytania zarządza wyspami od 1833 r., a Argentyna uznaje je za swoje terytorium pod nazwą Malwiny."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-935-1902",
+   "kat": "imp-gb",
+   "nazwa": "Nowe Hebrydy",
+   "zaleznyOd": "Wielka Brytania i Francja",
+   "status": "wspólny nadzór brytyjsko-francuskiej komisji morskiej (od 1887 r.)",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     935
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Francja",
+    "Vanuatu"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Wielka Brytania i Francja nadzorowały wyspy przez wspólną komisję marynarki wojennej. Rywalizowali tu osadnicy i misjonarze obu państw."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "gb-sikkim-1902",
+   "kat": "imp-gb",
+   "nazwa": "Sikkim",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "królestwo pod protektoratem brytyjskim (od 1890 r.)",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     750
+    ],
+    "przytnij": [
+     "sikkim"
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Indie"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Konwencja brytyjsko-chińska z 1890 r. uznała Sikkim za protektorat Wielkiej Brytanii. Władzę sprawował czogjal (król) pod nadzorem brytyjskiego rezydenta politycznego."
+  },
+  {
+   "rok": 1902,
+   "rokDo": 1902,
+   "typ": "obszar",
+   "id": "fr-960-1902",
+   "kat": "imp-fr",
+   "nazwa": "Francuskie Posiadłości Oceanii",
+   "zaleznyOd": "Francja",
+   "status": "Posiadłości Francji na Tahiti i innych archipelagach Polinezji były objęte francuskim zarządem kolonialnym.",
+   "kolor": "#4a7bd8",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     960
+    ]
+   },
+   "panstwa": [
+    "Francja",
+    "Polinezja Francuska"
+   ],
+   "data": "stan na 31 grudnia 1902",
+   "opis": "Posiadłości Francji na Tahiti i innych archipelagach Polinezji były objęte francuskim zarządem kolonialnym."
+  }
+ ]
+}

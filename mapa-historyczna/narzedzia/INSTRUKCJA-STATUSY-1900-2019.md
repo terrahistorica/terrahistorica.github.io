@@ -1,6 +1,6 @@
 # Statusy państw i granice 1900–2019 – instrukcja krok po kroku
 
-Cel: dla każdego roku 1900–2019 ustawić warstwę terytorialną: kolonie, protektoraty, mandaty, dominia, państwa satelickie, strefy wpływów, okupacje, aneksje i sporne terytoria. Pracuje ChatGPT, skrypty wczytują i sprawdzają. Ruchów wojsk i znaczników tu nie robisz. Opisy są wstępne i krótkie, bo później zastąpisz je zweryfikowanymi.
+Cel: dla każdego roku 1900–2019 ustawić warstwę terytorialną: kolonie, terytoria zamorskie, protektoraty, mandaty, dominia, państwa satelickie, okupacje i aneksje (bez stref wpływów, sojuszy i terytoriów spornych – decyzja z 2026-12-10). Pracuje ChatGPT, skrypty wczytują i sprawdzają. Ruchów wojsk i znaczników tu nie robisz. Opisy są wstępne i krótkie, bo później zastąpisz je zweryfikowanymi.
 
 Ten plik uzupełnia [INSTRUKCJA-CHATGPT.md](INSTRUKCJA-CHATGPT.md) (jeden rok od początku do końca, w tym poprawki po błędach). Prompt dla ChatGPT: [chatgpt-prompt-statusy.txt](chatgpt-prompt-statusy.txt). Polecenia uruchamiaj w terminalu w głównym folderze repozytorium (`moja-mapa`).
 
@@ -31,7 +31,7 @@ Co pokazuje mapa bazowa: każdy rok ma ok. 150–180 państw **i terytoriów z w
 4. Do plików projektu wgraj `mapa-historyczna/narzedzia/chatgpt-prompt-statusy.txt`.
 5. Wybierz najmocniejszy tryb z rozumowaniem dostępny w Pro (Thinking / Pro).
 6. **Plan zmian (najtańszy sposób na uniknięcie błędów).** W nowym czacie wyślij osobno dla każdej dekady (1900–1909, 1910–1919, … 2010–2019):
-   > Podaj chronologicznie wszystkie zmiany statusu państw i granic w latach 1900–1909 (zmieniaj dekadę): niepodległość kolonii, mandaty i protektoraty, aneksje, okupacje, państwa satelickie, zmiany stref wpływów, rozpady i połączenia państw, terytoria sporne. Dla każdej zmiany: rok i data, terytorium, stary i nowy status. Na końcu wypisz lata, w których NIC się nie zmieniło. Pisz tylko to, czego jesteś pewien; resztę oznacz jako niepewne.
+   > Podaj chronologicznie wszystkie zmiany statusu państw i granic w latach 1900–1909 (zmieniaj dekadę): niepodległość kolonii, mandaty i protektoraty, aneksje, okupacje, państwa satelickie, rozpady i połączenia państw. Dla każdej zmiany: rok i data, terytorium, stary i nowy status. Na końcu wypisz lata, w których NIC się nie zmieniło. Pisz tylko to, czego jesteś pewien; resztę oznacz jako niepewne.
    Zapisz każdą odpowiedź w `mapa-historyczna/narzedzia/robocze/chatgpt/plan-<dekada>.txt`. Posłuży do wychwytywania pomyłek i do pomijania lat „pustych”.
 
 ---
@@ -76,7 +76,7 @@ i wczytaj go tą samą komendą. Skrypt skopiuje obszary z poprzedniego roku. Te
 
 Procedura identyczna jak w etapie A, z trzema różnicami:
 - **Bez `--ponownie`** (te lata nie mają jeszcze plików).
-- W kroku 2 dopisz do wiadomości: „Pamiętaj o rozpadzie ZSRR i Jugosławii, Kosowie, Palestynie, Saharze Zachodniej, Cyprze Północnym, Abchazji, Osetii Południowej, Naddniestrzu, Krymie i Donbasie (od 2014 r.), Tajwanie i terytoriach zamorskich. Statusy faktyczne i sporne opisz kategorią sporne-<rok>.”
+- W kroku 2 dopisz do wiadomości: „Pamiętaj o rozpadzie ZSRR i Jugosławii, okupowanych terytoriach (Palestyna, Sahara Zachodnia, Cypr Północny, Abchazja i Osetia Południowa od 2008 r., Krym i Donbas od 2014 r.) i terytoriach zamorskich. Terytoriów spornych i państw nieuznawanych bez obcej okupacji nie dodawaj.”
 - Granice państw rysuje mapa bazowa. Obszarami opisujesz tylko to, czego ona nie pokazuje: kontrolę faktyczną, okupacje, spory i terytoria zależne.
 
 ---
@@ -92,7 +92,7 @@ Najpierw **rok 1900** (jedyny rok bez poprzednika):
    ```
    Wynik (lista obszarów 1939) skopiuj do pliku tekstowego.
 3. Nowy czat. Załącz `dane-1900.txt` i plik z listą 1939. Wyślij:
-   > Rok 1900 – rok startowy, sekcja 1 jest pusta. Zbuduj pełny stan z 31 grudnia 1900 r.: dla każdego kodu z sekcji 3, który nie był w pełni niepodległy, dodaj obiekt (kolonie, protektoraty, strefy wpływów, państwa zależne). Dołączona lista z 1939 r. służy tylko jako wzór formatu i nazw, nie przenoś jej stanu. Przygotuj część 1: Afryka i Ameryki. Pliki: obszary.txt, ksztalty.json (jeśli potrzebne), kategorie-dodatek.txt (nowe kategorie imperiów: imp-de, imp-ot, imp-at, imp-ru itd.), uwagi.txt.
+   > Rok 1900 – rok startowy, sekcja 1 jest pusta. Zbuduj pełny stan z 31 grudnia 1900 r.: dla każdego kodu z sekcji 3, który nie był w pełni niepodległy, dodaj obiekt (kolonie, protektoraty, państwa zależne). Dołączona lista z 1939 r. służy tylko jako wzór formatu i nazw, nie przenoś jej stanu. Przygotuj część 1: Afryka i Ameryki. Pliki: obszary.txt, ksztalty.json (jeśli potrzebne), kategorie-dodatek.txt (nowe kategorie imperiów: imp-de, imp-ot, imp-at, imp-ru itd.), uwagi.txt.
    Potem: „Część 2: Azja, Oceania i Europa. Tylko obszary.txt i uwagi.txt, kategorie z części 1 już zadeklarowane.”
 4. Zapisz jako `odpowiedz-1900-1.txt` i `odpowiedz-1900-2.txt`. Wczytaj:
    ```

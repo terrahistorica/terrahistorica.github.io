@@ -5,35 +5,6 @@
   {
    "rok": 1947,
    "rokDo": 1947,
-   "id": "hatay-1947",
-   "kat": "okupacja-europa-1947",
-   "typ": "obszar",
-   "nazwa": "Hatay",
-   "data": "stan na 31 grudnia 1947",
-   "zaleznyOd": "Turcja",
-   "status": "aneksja do Turcji (od lipca 1939 r.)",
-   "kolor": "#9e9e9e",
-   "geo": {
-    "gw": [
-     652
-    ],
-    "przytnij": [
-     "hatay"
-    ]
-   },
-   "opis": "Sandżak Aleksandretty, przyłączony do Turcji w 1939 r. jako prowincja Hatay, pozostawał częścią Turcji. Syria, która w 1946 r. uzyskała pełną niepodległość po wycofaniu wojsk francuskich, nie uznawała tej aneksji.",
-   "wzor": "jednolity",
-   "krycie": 0.5,
-   "panstwa": [
-    "Turcja",
-    "Francja"
-   ],
-   "rodzaj": "czesc",
-   "wladcaGw": 640
-  },
-  {
-   "rok": 1947,
-   "rokDo": 1947,
    "id": "libia-1947",
    "kat": "afryka-1947",
    "typ": "obszar",
@@ -373,11 +344,7 @@
    "kolor": "#ff6f91",
    "geo": {
     "gw": [
-     645,
-     670
-    ],
-    "przytnij": [
-     "kuwejt"
+     690
     ]
    },
    "opis": "Kuwejt – szejkanat pod protektoratem brytyjskim (od 1899 r.). Ośrodek administracyjny: Kuwejt. W 1938 r. odkryto pole naftowe Burgan – jedno z największych na świecie.",
@@ -1082,36 +1049,6 @@
   {
    "rok": 1947,
    "rokDo": 1947,
-   "id": "jp-7351-1947",
-   "kat": "okupacja-azji-1947",
-   "typ": "obszar",
-   "nazwa": "Południowy Sachalin – włączony do ZSRR",
-   "data": "stan na 31 grudnia 1947",
-   "zaleznyOd": "ZSRR",
-   "status": "część ZSRR – obwód sachaliński (od 2 stycznia 1947 r.); włączony dekretem z 2 lutego 1946 r.",
-   "kolor": "#9e9e9e",
-   "geo": {
-    "gw": [
-     7351
-    ],
-    "rok": 1945
-   },
-   "opis": "Południowy Sachalin, włączony do ZSRR dekretem z 2 lutego 1946 r., od 2 stycznia 1947 r. tworzył wraz z północną częścią wyspy i Kurylami obwód sachaliński. Trwała masowa repatriacja japońskich mieszkańców, których miejsce zajmowali osadnicy z ZSRR. Koreańczycy sprowadzeni do pracy przymusowej zostali na miejscu.",
-   "wzor": "jednolity",
-   "krycie": 0.5,
-   "panstwa": [
-    "ZSRR",
-    "Japonia",
-    "Korea"
-   ],
-   "rodzaj": "czesc",
-   "wladcaGw": 365,
-   "panstwoGw": 740,
-   "kontur": null
-  },
-  {
-   "rok": 1947,
-   "rokDo": 1947,
    "id": "jp-kraj-kwantuński-1947",
    "kat": "imp-su",
    "typ": "obszar",
@@ -1409,29 +1346,11 @@
    "zaleznyOd": "Holandia",
    "status": "kolonia holenderska – administracja wojskowa i cywilna oraz państwa federalne tworzone przez Holendrów",
    "kolor": "#ff9800",
-   "geo": [
-    {
-     "gw": [
-      850
-     ],
-     "odejmij": [
-      "riSumatra1947",
-      "riJawa1947",
-      "riBanten1947"
-     ]
-    },
-    {
-     "gw": [
-      850
-     ],
-     "przytnij": [
-      "nlMedan1947",
-      "nlPalembang1947",
-      "nlPadang1947",
-      "nlSemarang1947"
-     ]
-    }
-   ],
+   "geo": {
+    "gw": [
+     850
+    ]
+   },
    "opis": "Holendrzy kontrolowali Borneo, Celebes, Moluki, Małe Wyspy Sundajskie i Nową Gwineę, gdzie działało utworzone w grudniu 1946 r. Państwo Indonezji Wschodniej. Po „akcji policyjnej” z lipca–sierpnia 1947 r. zajęli też najbogatsze części Jawy i Sumatry, a w grudniu powołali Państwo Wschodniej Sumatry. 9 grudnia 1947 r. żołnierze holenderscy zamordowali kilkuset mężczyzn we wsi Rawagede na Jawie.",
    "wzor": "pasy",
    "krycie": 0.75,
@@ -2186,35 +2105,6 @@
   {
    "rok": 1947,
    "rokDo": 1947,
-   "id": "petsamo-1947",
-   "kat": "kontynuacyjna",
-   "typ": "obszar",
-   "nazwa": "Petsamo – przyłączone do ZSRR",
-   "data": "stan na 31 grudnia 1947",
-   "zaleznyOd": "ZSRR",
-   "status": "cesja na rzecz ZSRR – rozejm moskiewski (19 września 1944 r.), potwierdzona traktatem paryskim (10 lutego 1947 r.)",
-   "kolor": "#9e9e9e",
-   "geo": {
-    "gw": [
-     375
-    ],
-    "przytnij": [
-     "petsamo1944"
-    ]
-   },
-   "opis": "Obszar Petsamo z kopalniami niklu, odstąpiony ZSRR w rozejmie moskiewskim z września 1944 r., włączono do obwodu murmańskiego. Traktat pokojowy podpisany w Paryżu 10 lutego 1947 r. potwierdził cesję, a Finlandia utraciła dostęp do Oceanu Arktycznego.",
-   "wzor": "jednolity",
-   "krycie": 0.5,
-   "panstwa": [
-    "Finlandia",
-    "ZSRR"
-   ],
-   "rodzaj": "czesc",
-   "wladcaGw": 365
-  },
-  {
-   "rok": 1947,
-   "rokDo": 1947,
    "id": "porkkala-1947",
    "kat": "kontynuacyjna",
    "typ": "obszar",
@@ -2773,9 +2663,6 @@
    "geo": {
     "gw": [
      815
-    ],
-    "odejmij": [
-     "indochinyPln1945"
     ]
    },
    "opis": "Francuzi trzymali miasta i drogi delty Mekongu, ale na wsi działała partyzantka Viet Minhu dowodzona przez Nguyễn Bình. Szukając alternatywy dla Hồ Chí Minha, wysoki komisarz Émile Bollaert i były cesarz Bảo Đại uzgodnili wstępnie 7 grudnia 1947 r. w Zatoce Hạ Long zasady jedności i niepodległości Wietnamu w Unii Francuskiej. Republika Kochinchiny pozostawała odrębnym tworem pod kontrolą francuską.",
@@ -2835,43 +2722,6 @@
     "Tajlandia",
     "Wielka Brytania"
    ]
-  },
-  {
-   "rok": 1947,
-   "rokDo": 1947,
-   "typ": "obszar",
-   "id": "indonezja-republika-1947",
-   "kat": "okupacja-azji-1947",
-   "nazwa": "Republika Indonezji – po pierwszej akcji policyjnej (schematycznie)",
-   "data": "stan na 31 grudnia 1947",
-   "status": "republika ze stolicą w Yogyakarcie; po holenderskiej ofensywie (21 lipca – 5 sierpnia 1947 r.) ograniczona linią van Mooka",
-   "kolor": "#ef5350",
-   "geo": {
-    "gw": [
-     850
-    ],
-    "przytnij": [
-     "riSumatra1947",
-     "riJawa1947",
-     "riBanten1947"
-    ],
-    "odejmij": [
-     "nlMedan1947",
-     "nlPalembang1947",
-     "nlPadang1947",
-     "nlSemarang1947"
-    ]
-   },
-   "opis": "21 lipca 1947 r. Holendrzy rozpoczęli „akcję policyjną” (operację Product) i zajęli plantacje oraz porty Jawy i Sumatry, a potem Madurę. Przerwanie ognia, wezwane przez Radę Bezpieczeństwa ONZ, ustaliło tzw. linię van Mooka, a republice zostały środkowa Jawa z Yogyakartą, część wschodniej, Banten i interior Sumatry. Od 8 grudnia na pokładzie USS Renville trwały rozmowy pod nadzorem Komitetu Dobrych Usług ONZ.",
-   "wzor": "jednolity",
-   "krycie": 0.3,
-   "panstwa": [
-    "Indonezja",
-    "Holandia",
-    "Wielka Brytania",
-    "Japonia"
-   ],
-   "kontur": "#ef9a9a"
   },
   {
    "rok": 1947,
@@ -2983,34 +2833,6 @@
    "rokDo": 1947,
    "typ": "obszar",
    "data": "stan na 31 grudnia 1947",
-   "id": "drw-1947",
-   "kat": "okupacja-azji-1947",
-   "nazwa": "Demokratyczna Republika Wietnamu – obszary Viet Minhu (schematycznie)",
-   "status": "wojna z Francją (od 19 grudnia 1946 r.); rząd w Việt Bắc, Francuzi trzymają miasta i drogi",
-   "kolor": "#f48fb1",
-   "kontur": "#f8bbd0",
-   "geo": {
-    "gw": [
-     815
-    ],
-    "przytnij": [
-     "indochinyPln1945"
-    ]
-   },
-   "wzor": "jednolity",
-   "krycie": 0.3,
-   "panstwa": [
-    "Wietnam",
-    "Francja",
-    "Chiny"
-   ],
-   "opis": "Po bitwie o Hanoi rząd Hồ Chí Minha wycofał się w lutym 1947 r. w góry Việt Bắc, a Francuzi opanowali miasta i drogi delty Rzeki Czerwonej. Viet Minh kontrolował większość wsi północy i środkowego Annamu, prowadząc wojnę partyzancką. Jesienią francuska operacja Léa nie zdołała zniszczyć jego kierownictwa w Việt Bắc."
-  },
-  {
-   "rok": 1947,
-   "rokDo": 1947,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1947",
    "id": "su-290-1947",
    "kat": "imp-su",
    "nazwa": "Polska",
@@ -3077,297 +2899,6 @@
     "ZSRR"
    ],
    "opis": "23 września 1947 r. stracono przywódcę opozycyjnego Bułgarskiego Ludowego Związku Chłopskiego Nikołę Petkowa, a jego partię rozwiązano. 4 grudnia 1947 r. uchwalono konstytucję wzorowaną na radzieckiej, zwaną „konstytucją Dimitrowa”. Po wejściu w życie traktatu pokojowego wojska radzieckie opuściły kraj w grudniu 1947 r."
-  },
-  {
-   "rok": 1947,
-   "rokDo": 1947,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1947",
-   "id": "wplyw-su-315-1947",
-   "kat": "wplywy-1947",
-   "nazwa": "Czechosłowacja",
-   "zaleznyOd": "ZSRR (strefa wpływów)",
-   "status": "demokracja parlamentarna w orbicie ZSRR – odmowa udziału w planie Marshalla (lipiec 1947 r.)",
-   "kolor": "#e53935",
-   "geo": {
-    "gw": [
-     315
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Czechosłowacja",
-    "ZSRR"
-   ],
-   "opis": "W lipcu 1947 r. rząd Klementa Gottwalda pod naciskiem Stalina wycofał zgodę na udział w paryskiej konferencji planu Marshalla. Komuniści kontrolowali policję, a jesienią narastał ich konflikt z partiami demokratycznymi, m.in. o władzę na Słowacji. Kraj pozostawał formalnie demokracją parlamentarną z prezydentem Edvardem Benešem."
-  },
-  {
-   "rok": 1947,
-   "rokDo": 1947,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1947",
-   "id": "wplyw-su-345-1947",
-   "kat": "wplywy-1947",
-   "nazwa": "Jugosławia",
-   "zaleznyOd": "ZSRR (strefa wpływów)",
-   "status": "Federalna Ludowa Republika Jugosławii – komunistyczny sojusznik ZSRR, siedziba Kominformu",
-   "kolor": "#e53935",
-   "geo": {
-    "gw": [
-     345
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Jugosławia",
-    "ZSRR",
-    "Stany Zjednoczone"
-   ],
-   "opis": "Belgrad stał się siedzibą Biura Informacyjnego Partii Komunistycznych (Kominformu), utworzonego we wrześniu 1947 r. w Szklarskiej Porębie. W sierpniu Tito podpisał z Bułgarią w Bledzie porozumienie o ścisłej współpracy, planując federację bałkańską, a Albanię traktował jak przyszłą republikę związkową. Traktat paryski przyznał Jugosławii Istrię, Rijekę i Zadar."
-  },
-  {
-   "rok": 1947,
-   "rokDo": 1947,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1947",
-   "id": "wplyw-su-339-1947",
-   "kat": "wplywy-1947",
-   "nazwa": "Albania",
-   "zaleznyOd": "ZSRR (strefa wpływów)",
-   "status": "Ludowa Republika Albanii (od 11 stycznia 1946 r.)",
-   "kolor": "#e53935",
-   "geo": {
-    "gw": [
-     339
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Albania",
-    "Jugosławia",
-    "ZSRR",
-    "Wielka Brytania"
-   ],
-   "opis": "Albania była gospodarczo i politycznie podporządkowana Jugosławii, z którą łączyły ją od 1946 r. unia celna i wspólna waluta. Wielka Brytania wniosła spór o miny w Cieśninie Korfu do Rady Bezpieczeństwa ONZ, skąd w 1947 r. trafił do Międzynarodowego Trybunału Sprawiedliwości. Rząd Envera Hodży wspierał greckich komunistów w wojnie domowej."
-  },
-  {
-   "rok": 1947,
-   "rokDo": 1947,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1947",
-   "id": "wplyw-su-375-1947",
-   "kat": "wplywy-1947",
-   "nazwa": "Finlandia",
-   "zaleznyOd": "ZSRR (strefa wpływów)",
-   "status": "republika pod silnym wpływem ZSRR; traktat pokojowy z 10 lutego 1947 r.",
-   "kolor": "#e53935",
-   "geo": {
-    "gw": [
-     375
-    ],
-    "odejmij": [
-     "petsamo1944",
-     "porkkala1944"
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Finlandia",
-    "ZSRR"
-   ],
-   "opis": "Traktat pokojowy podpisany w Paryżu 10 lutego 1947 r. potwierdził utratę Karelii i Petsamo oraz dzierżawę Porkkali dla ZSRR. Po jego wejściu w życie Sojusznicza Komisja Kontroli opuściła kraj we wrześniu 1947 r. Pod naciskiem Moskwy Finlandia odmówiła w lipcu udziału w planie Marshalla."
-  },
-  {
-   "rok": 1947,
-   "rokDo": 1947,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1947",
-   "id": "wplyw-kpch-1947",
-   "kat": "wplywy-1947",
-   "nazwa": "Obszary kontrolowane przez komunistów chińskich (schematycznie)",
-   "zaleznyOd": "Chińscy komuniści",
-   "status": "wojna domowa – komunistyczne kontrofensywy; strefy kontrolowane przez KPCh",
-   "kolor": "#c51162",
-   "geo": {
-    "gw": [
-     710
-    ],
-    "przytnij": [
-     "komunisciMandzuria1947",
-     "komunisciShaanxi1947",
-     "komunisciPolnoc1947",
-     "komunisciShandong1947",
-     "komunisciDabie1947",
-     "komunisciYuxi1947",
-     "komunisciYuWanSu1947"
-    ],
-    "odejmij": [
-     "nacjonalisciMandzuria1947",
-     "kwantung"
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Chiny",
-    "ZSRR"
-   ],
-   "opis": "W 1947 r. komuniści przeszli do natarcia: w Mandżurii armie Lin Biao zepchnęły nacjonalistów do miast wzdłuż kolei Changchun–Mukden–Jinzhou, a w czerwcu wojska Liu Bochenga i Deng Xiaopinga przekroczyły Żółtą Rzekę i założyły bazę w górach Dabie. W marcu nacjonaliści zajęli Yan’an, ale Peng Dehuai utrzymał północne Shaanxi, a w listopadzie komuniści zdobyli Shijiazhuang. Zasięgi pokazano schematycznie – nacjonaliści wciąż trzymali większość dużych miast i linii kolejowych."
-  },
-  {
-   "rok": 1947,
-   "rokDo": 1947,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1947",
-   "id": "wplyw-gb-645-1947",
-   "kat": "wplywy-1947",
-   "nazwa": "Irak",
-   "zaleznyOd": "Wielka Brytania (strefa wpływów)",
-   "status": "królestwo formalnie niepodległe, związane z Wielką Brytanią traktatem z 1930 r.",
-   "kolor": "#ff6f91",
-   "geo": {
-    "gw": [
-     645
-    ],
-    "odejmij": [
-     "kuwejt"
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Irak",
-    "Wielka Brytania"
-   ],
-   "opis": "Irak pozostawał związany z Wielką Brytanią traktatem z 1930 r., a brytyjskie bazy lotnicze w Habbaniji i Szajbie zapewniały Londynowi wpływ na politykę regenta Abd al-Ilaha. Pod koniec 1947 r. rząd Saliha Dżabra przygotowywał rewizję układu, która miała ograniczyć brytyjską obecność wojskową. Opozycja i ulica domagały się całkowitego zerwania z Wielką Brytanią."
-  },
-  {
-   "rok": 1947,
-   "rokDo": 1947,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1947",
-   "id": "wplyw-gb-651-1947",
-   "kat": "wplywy-1947",
-   "nazwa": "Egipt",
-   "zaleznyOd": "Wielka Brytania (strefa wpływów)",
-   "status": "królestwo formalnie niepodległe, brytyjskie wojska w strefie Kanału Sueskiego",
-   "kolor": "#ff6f91",
-   "geo": {
-    "gw": [
-     651
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Egipt",
-    "Wielka Brytania"
-   ],
-   "opis": "W 1947 r. wojska brytyjskie wycofały się z Kairu i Delty Nilu do strefy Kanału Sueskiego, ale odmawiały całkowitej ewakuacji. Latem premier Mahmud an-Nukraszi bezskutecznie wniósł spór o wycofanie Brytyjczyków i przyszłość Sudanu do Rady Bezpieczeństwa ONZ. Jesienią kraj nawiedziła epidemia cholery."
-  },
-  {
-   "rok": 1947,
-   "rokDo": 1947,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1947",
-   "id": "wplyw-gb-663-1947",
-   "kat": "wplywy-1947",
-   "nazwa": "Transjordania",
-   "zaleznyOd": "Wielka Brytania (strefa wpływów)",
-   "status": "królestwo niepodległe od 25 maja 1946 r., związane układem z Wielką Brytanią",
-   "kolor": "#ff6f91",
-   "geo": {
-    "gw": [
-     663
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Transjordania",
-    "Wielka Brytania"
-   ],
-   "opis": "Król Abdullah I rządził Transjordanią w ścisłym sojuszu z Wielką Brytanią, która utrzymywała tu bazy i opłacała Legion Arabski pod dowództwem Johna Glubba (Glubb Paszy). Po uchwaleniu przez ONZ podziału Palestyny 29 listopada 1947 r. Abdullah zabiegał o przyłączenie jej arabskiej części."
-  },
-  {
-   "rok": 1947,
-   "rokDo": 1947,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1947",
-   "id": "wplyw-us-840-1947",
-   "kat": "wplywy-1947",
-   "nazwa": "Filipiny",
-   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
-   "status": "republika niepodległa od 4 lipca 1946 r.; amerykańskie bazy na mocy układu z 14 marca 1947 r.",
-   "kolor": "#9575cd",
-   "geo": {
-    "gw": [
-     840
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Filipiny",
-    "Stany Zjednoczone"
-   ],
-   "opis": "14 marca 1947 r. Filipiny podpisały z USA układ o bazach wojskowych na 99 lat, m.in. Clark Field i Subic Bay, a w referendum z 11 marca przyjęły poprawkę o równych prawach Amerykanów w eksploatacji zasobów kraju. Gospodarkę wiązała z USA ustawa Bella o handlu. Rząd prezydenta Manuela Roxasa walczył na Luzonie z chłopską rebelią Hukbalahap."
-  },
-  {
-   "rok": 1947,
-   "rokDo": 1947,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1947",
-   "id": "wplyw-us-670-1947",
-   "kat": "wplywy-1947",
-   "nazwa": "Arabia Saudyjska",
-   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
-   "status": "królestwo, partner USA w wydobyciu ropy",
-   "kolor": "#9575cd",
-   "geo": {
-    "gw": [
-     670
-    ],
-    "odejmij": [
-     "kuwejt"
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Arabia Saudyjska",
-    "Stany Zjednoczone"
-   ],
-   "opis": "Królestwo Ibn Sauda wiązało się coraz ściślej z USA, które korzystały z bazy lotniczej w Dhahranie. W 1947 r. rozpoczęto budowę Transarabskiego Rurociągu (Tapline) z pól naftowych Aramco do libańskiego portu Sydon. Ibn Saud sprzeciwiał się jednak amerykańskiemu poparciu dla podziału Palestyny."
-  },
-  {
-   "rok": 1947,
-   "rokDo": 1947,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1947",
-   "id": "wplyw-us-640-1947",
-   "kat": "wplywy-1947",
-   "nazwa": "Turcja",
-   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
-   "status": "republika pod parasolem USA (doktryna Trumana)",
-   "kolor": "#9575cd",
-   "geo": {
-    "gw": [
-     640
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Turcja",
-    "Stany Zjednoczone",
-    "ZSRR"
-   ],
-   "opis": "W ramach doktryny Trumana z 12 marca 1947 r. Turcja otrzymała 100 mln dolarów pomocy wojskowej, a do kraju przybyła amerykańska misja doradcza. Pomoc miała umożliwić oparcie się radzieckim żądaniom w sprawie Cieśnin oraz Karsu i Ardahanu. Turcję zaproszono też do udziału w planie Marshalla."
   },
   {
    "rok": 1947,
@@ -3510,62 +3041,6 @@
     "ZSRR"
    ],
    "opis": "Wiosną 1947 r. komuniści oskarżyli przywódców Partii Drobnych Rolników o spisek: w lutym Sowieci aresztowali Bélę Kovácsa, a w czerwcu premier Ferenc Nagy został zmuszony do pozostania na emigracji. Wybory z 31 sierpnia 1947 r., sfałszowane m.in. za pomocą „niebieskich kartek”, uczyniły komunistów najsilniejszą partią. Do końca roku rozbito i rozwiązano kolejne partie opozycyjne, a w kraju nadal stacjonowała Armia Czerwona."
-  },
-  {
-   "rok": 1947,
-   "rokDo": 1947,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1947",
-   "id": "wplyw-us-350-1947",
-   "kat": "wplywy-1947",
-   "nazwa": "Grecja",
-   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
-   "status": "monarchia pod protekcją USA (doktryna Trumana, 12 marca 1947 r.); wojna domowa",
-   "kolor": "#9575cd",
-   "geo": {
-    "gw": [
-     350
-    ],
-    "odejmij": [
-     "dseGrecja1947"
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Grecja",
-    "Stany Zjednoczone",
-    "Wielka Brytania"
-   ],
-   "opis": "12 marca 1947 r. prezydent Harry Truman ogłosił doktrynę pomocy dla wolnych narodów i uzyskał od Kongresu 300 mln dolarów dla Grecji, przejmując od Wielkiej Brytanii rolę jej głównego protektora. Amerykańska misja wojskowa i gospodarcza wspierała armię rządową w wojnie domowej z komunistami. 27 grudnia 1947 r., po proklamowaniu przez partyzantów rządu Markosa Wafiadisa, zdelegalizowano Komunistyczną Partię Grecji."
-  },
-  {
-   "rok": 1947,
-   "rokDo": 1947,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1947",
-   "id": "wplyw-dse-1947",
-   "kat": "wplywy-1947",
-   "nazwa": "Obszary kontrolowane przez Demokratyczną Armię Grecji (schematycznie)",
-   "zaleznyOd": "Grecka Armia Demokratyczna",
-   "status": "wojna domowa – górskie rejony pod kontrolą komunistycznej partyzantki; Tymczasowy Rząd Demokratyczny (od 24 grudnia 1947 r.)",
-   "kolor": "#8d6e63",
-   "geo": {
-    "gw": [
-     350
-    ],
-    "przytnij": [
-     "dseGrecja1947"
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Grecja",
-    "Albania",
-    "Jugosławia"
-   ],
-   "opis": "Komunistyczna Demokratyczna Armia Grecji gen. Markosa Wafiadisa opierała się na górach Grammos, Witsi i Pindos przy granicy z Albanią i Jugosławią, skąd otrzymywała broń i posiłki. 24 grudnia 1947 r. proklamowała Tymczasowy Rząd Demokratyczny, a następnego dnia zaatakowała Konicę, by zdobyć dla niego siedzibę. Zasięg pokazano schematycznie – partyzanci kontrolowali głównie wsie górskie, a armia rządowa miasta i doliny."
   },
   {
    "rok": 1947,
@@ -6404,6 +5879,130 @@
     "Rumunia"
    ],
    "zrodloInformacji": "dokument-1947"
+  },
+  {
+   "rok": 1947,
+   "rokDo": 1947,
+   "typ": "obszar",
+   "id": "gb-692-1947",
+   "kat": "imp-gb",
+   "nazwa": "Bahrajn",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "szejkanat pod ochroną brytyjską (układy z 1880 i 1892 r.)",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     692
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Bahrajn"
+   ],
+   "data": "stan na 31 grudnia 1947",
+   "opis": "Na mocy układów z 1880 i 1892 r. Wielka Brytania prowadziła politykę zagraniczną Bahrajnu. Władzę wewnętrzną sprawowała dynastia Al Chalifa. Od 1932 r. wydobywano tu ropę naftową."
+  },
+  {
+   "rok": 1947,
+   "rokDo": 1947,
+   "typ": "obszar",
+   "id": "dk-3901-1947",
+   "kat": "imp-dk",
+   "nazwa": "Grenlandia",
+   "zaleznyOd": "Dania",
+   "status": "kolonia duńska",
+   "kolor": "#c2185b",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     3901
+    ]
+   },
+   "panstwa": [
+    "Dania",
+    "Grenlandia"
+   ],
+   "data": "stan na 31 grudnia 1947",
+   "opis": "Grenlandia pozostawała kolonią Danii. Na mocy układu z 1951 r. Stany Zjednoczone utrzymywały tu bazy wojskowe, m.in. Thule."
+  },
+  {
+   "rok": 1947,
+   "rokDo": 1947,
+   "typ": "obszar",
+   "id": "gb-2001-1947",
+   "kat": "imp-gb",
+   "nazwa": "Falklandy",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska (od 1833 r.), sporna z Argentyną",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     2001
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Argentyna"
+   ],
+   "data": "stan na 31 grudnia 1947",
+   "opis": "Wielka Brytania zarządza wyspami od 1833 r., a Argentyna uznaje je za swoje terytorium pod nazwą Malwiny."
+  },
+  {
+   "rok": 1947,
+   "rokDo": 1947,
+   "typ": "obszar",
+   "id": "gb-935-1947",
+   "kat": "imp-gb",
+   "nazwa": "Nowe Hebrydy",
+   "zaleznyOd": "Wielka Brytania i Francja",
+   "status": "kondominium brytyjsko-francuskie (od 1906 r.)",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     935
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Francja",
+    "Vanuatu"
+   ],
+   "data": "stan na 31 grudnia 1947",
+   "opis": "Wyspami wspólnie zarządzały Wielka Brytania i Francja, utrzymując osobne administracje, sądy i szkoły."
+  },
+  {
+   "rok": 1947,
+   "rokDo": 1947,
+   "typ": "obszar",
+   "id": "dom-sikkim-1947",
+   "kat": "imp-dom",
+   "nazwa": "Sikkim",
+   "zaleznyOd": "Indie",
+   "status": "królestwo związane z Indiami umową z 1947 r.",
+   "kolor": "#ff8a65",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     750
+    ],
+    "przytnij": [
+     "sikkim"
+    ]
+   },
+   "panstwa": [
+    "Indie",
+    "Sikkim"
+   ],
+   "data": "stan na 31 grudnia 1947",
+   "opis": "Po odejściu Brytyjczyków Indie przejęły ich zobowiązania wobec Sikkimu. Czogjal zachował władzę wewnętrzną."
   }
  ]
 }

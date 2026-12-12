@@ -1497,35 +1497,6 @@
   {
    "rok": 1949,
    "rokDo": 1949,
-   "id": "hatay-1949",
-   "kat": "okupacja-europa-1949",
-   "typ": "obszar",
-   "nazwa": "Hatay",
-   "data": "stan na 31 grudnia 1949",
-   "zaleznyOd": "Turcja",
-   "status": "aneksja do Turcji (od lipca 1939 r.)",
-   "kolor": "#9e9e9e",
-   "geo": {
-    "gw": [
-     652
-    ],
-    "przytnij": [
-     "hatay"
-    ]
-   },
-   "opis": "Sandżak Aleksandretty, przyłączony do Turcji w 1939 r. jako prowincja Hatay, pozostawał częścią Turcji. Syria, która w 1946 r. uzyskała pełną niepodległość po wycofaniu wojsk francuskich, nie uznawała tej aneksji.",
-   "wzor": "jednolity",
-   "krycie": 0.5,
-   "panstwa": [
-    "Turcja",
-    "Francja"
-   ],
-   "rodzaj": "czesc",
-   "wladcaGw": 640
-  },
-  {
-   "rok": 1949,
-   "rokDo": 1949,
    "id": "libia-1949",
    "kat": "afryka-1949",
    "typ": "obszar",
@@ -1819,11 +1790,7 @@
    "kolor": "#ff6f91",
    "geo": {
     "gw": [
-     645,
-     670
-    ],
-    "przytnij": [
-     "kuwejt"
+     690
     ]
    },
    "opis": "Kuwejt – szejkanat pod protektoratem brytyjskim (od 1899 r.). Ośrodek administracyjny: Kuwejt. W 1938 r. odkryto pole naftowe Burgan – jedno z największych na świecie.",
@@ -2478,36 +2445,6 @@
    "panstwa": [
     "Wielka Brytania"
    ]
-  },
-  {
-   "rok": 1949,
-   "rokDo": 1949,
-   "id": "jp-7351-1949",
-   "kat": "okupacja-azji-1949",
-   "typ": "obszar",
-   "nazwa": "Południowy Sachalin – włączony do ZSRR",
-   "data": "stan na 31 grudnia 1949",
-   "zaleznyOd": "ZSRR",
-   "status": "część ZSRR – obwód sachaliński (od 2 stycznia 1947 r.); włączony dekretem z 2 lutego 1946 r.",
-   "kolor": "#9e9e9e",
-   "geo": {
-    "gw": [
-     7351
-    ],
-    "rok": 1945
-   },
-   "opis": "Południowy Sachalin, włączony do ZSRR dekretem z 2 lutego 1946 r., od 2 stycznia 1947 r. tworzył wraz z północną częścią wyspy i Kurylami obwód sachaliński. Trwała masowa repatriacja japońskich mieszkańców, których miejsce zajmowali osadnicy z ZSRR. Koreańczycy sprowadzeni do pracy przymusowej zostali na miejscu.",
-   "wzor": "jednolity",
-   "krycie": 0.5,
-   "panstwa": [
-    "ZSRR",
-    "Japonia",
-    "Korea"
-   ],
-   "rodzaj": "czesc",
-   "wladcaGw": 365,
-   "panstwoGw": 740,
-   "kontur": null
   },
   {
    "rok": 1949,
@@ -3495,35 +3432,6 @@
   {
    "rok": 1949,
    "rokDo": 1949,
-   "id": "petsamo-1949",
-   "kat": "kontynuacyjna",
-   "typ": "obszar",
-   "nazwa": "Petsamo – przyłączone do ZSRR",
-   "data": "stan na 31 grudnia 1949",
-   "zaleznyOd": "ZSRR",
-   "status": "cesja na rzecz ZSRR – rozejm moskiewski (19 września 1944 r.), potwierdzona traktatem paryskim (10 lutego 1947 r.)",
-   "kolor": "#9e9e9e",
-   "geo": {
-    "gw": [
-     375
-    ],
-    "przytnij": [
-     "petsamo1944"
-    ]
-   },
-   "opis": "Obszar Petsamo z kopalniami niklu, odstąpiony ZSRR w rozejmie moskiewskim z września 1944 r., włączono do obwodu murmańskiego. Traktat pokojowy podpisany w Paryżu 10 lutego 1947 r. potwierdził cesję, a Finlandia utraciła dostęp do Oceanu Arktycznego.",
-   "wzor": "jednolity",
-   "krycie": 0.5,
-   "panstwa": [
-    "Finlandia",
-    "ZSRR"
-   ],
-   "rodzaj": "czesc",
-   "wladcaGw": 365
-  },
-  {
-   "rok": 1949,
-   "rokDo": 1949,
    "id": "porkkala-1949",
    "kat": "kontynuacyjna",
    "typ": "obszar",
@@ -3880,9 +3788,6 @@
    "geo": {
     "gw": [
      815
-    ],
-    "odejmij": [
-     "indochinyPln1945"
     ]
    },
    "opis": "Układy elizejskie z 8 marca 1949 r. uznały niepodległość Państwa Wietnamu w ramach Unii Francuskiej, przy czym Francja zachowała kontrolę nad armią i polityką zagraniczną. 4 czerwca Kochinchinę przyłączono do Państwa Wietnamu, a 14 czerwca Bảo Đại objął funkcję szefa państwa. Na wsiach południa i w środkowym Annamie nadal działała partyzantka Viet Minhu.",
@@ -4053,34 +3958,6 @@
    "rokDo": 1949,
    "typ": "obszar",
    "data": "stan na 31 grudnia 1949",
-   "id": "drw-1949",
-   "kat": "okupacja-azji-1949",
-   "nazwa": "Demokratyczna Republika Wietnamu – obszary Viet Minhu (schematycznie)",
-   "status": "wojna z Francją; rząd Hồ Chí Minha w Việt Bắc, Francuzi trzymają miasta i drogi",
-   "kolor": "#f48fb1",
-   "kontur": "#f8bbd0",
-   "geo": {
-    "gw": [
-     815
-    ],
-    "przytnij": [
-     "indochinyPln1945"
-    ]
-   },
-   "wzor": "jednolity",
-   "krycie": 0.3,
-   "panstwa": [
-    "Wietnam",
-    "Francja",
-    "Chiny"
-   ],
-   "opis": "W 1949 r. Viet Minh rozbudowywał regularne dywizje gen. Võ Nguyên Giápa i prowadził wojnę partyzancką, kontrolując większość wsi północy i środkowego Annamu. Zwycięstwo komunistów w Chinach dało mu w grudniu 1949 r. wspólną granicę z sojusznikiem, który mógł dostarczać broń i szkolić żołnierzy. Zasięg pokazano schematycznie – Francuzi trzymali miasta, deltę Rzeki Czerwonej i główne drogi."
-  },
-  {
-   "rok": 1949,
-   "rokDo": 1949,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1949",
    "id": "su-290-1949",
    "kat": "imp-su",
    "nazwa": "Polska",
@@ -4147,187 +4024,6 @@
     "ZSRR"
    ],
    "opis": "2 lipca 1949 r. zmarł pod Moskwą Georgi Dimitrow, premierem został Wasił Kołarow, a w partii rosły wpływy Wyłka Czerwenkowa. W grudniu w pokazowym procesie skazano na śmierć i stracono wicepremiera Trajczo Kostowa, oskarżonego o szpiegostwo i titoizm. Bułgaria przystąpiła w styczniu 1949 r. do Rady Wzajemnej Pomocy Gospodarczej."
-  },
-  {
-   "rok": 1949,
-   "rokDo": 1949,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1949",
-   "id": "wplyw-su-375-1949",
-   "kat": "wplywy-1949",
-   "nazwa": "Finlandia",
-   "zaleznyOd": "ZSRR (strefa wpływów)",
-   "status": "republika pod silnym wpływem ZSRR – układ o przyjaźni, współpracy i pomocy wzajemnej (6 kwietnia 1948 r.)",
-   "kolor": "#e53935",
-   "geo": {
-    "gw": [
-     375
-    ],
-    "odejmij": [
-     "petsamo1944",
-     "porkkala1944"
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Finlandia",
-    "ZSRR"
-   ],
-   "opis": "Finlandia, związana z ZSRR układem YYA z 1948 r., spłacała reparacje wojenne dostawami statków i maszyn. W sierpniu 1949 r. strajk w Kemi zakończył się starciami z policją, w których zginęły dwie osoby, a rząd Karla-Augusta Fagerholma oskarżył komunistów o wywoływanie niepokojów. Mimo nacisków Moskwy Finlandia zachowała system parlamentarny."
-  },
-  {
-   "rok": 1949,
-   "rokDo": 1949,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1949",
-   "id": "wplyw-gb-645-1949",
-   "kat": "wplywy-1949",
-   "nazwa": "Irak",
-   "zaleznyOd": "Wielka Brytania (strefa wpływów)",
-   "status": "królestwo związane z Wielką Brytanią traktatem z 1930 r.",
-   "kolor": "#ff6f91",
-   "geo": {
-    "gw": [
-     645
-    ],
-    "odejmij": [
-     "kuwejt"
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Irak",
-    "Wielka Brytania"
-   ],
-   "opis": "W styczniu 1949 r. premierem ponownie został Nuri as-Said, który w lutym kazał stracić przywódców Komunistycznej Partii Iraku, m.in. Jusufa Salmana Jusufa (Fahda). Armia iracka wycofała się wiosną z Palestyny, przekazując swoje pozycje Legionowi Arabskiemu, ale Irak nie podpisał rozejmu z Izraelem. Brytyjczycy zachowali bazy lotnicze w Habbaniji i Szajbie."
-  },
-  {
-   "rok": 1949,
-   "rokDo": 1949,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1949",
-   "id": "wplyw-gb-651-1949",
-   "kat": "wplywy-1949",
-   "nazwa": "Egipt",
-   "zaleznyOd": "Wielka Brytania (strefa wpływów)",
-   "status": "królestwo z wojskami brytyjskimi w strefie Kanału Sueskiego; rozejm z Izraelem (24 lutego 1949 r.)",
-   "kolor": "#ff6f91",
-   "geo": {
-    "gw": [
-     651
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Egipt",
-    "Wielka Brytania"
-   ],
-   "opis": "24 lutego 1949 r. na Rodos Egipt podpisał z Izraelem pierwszy z układów rozejmowych, zachowując Strefę Gazy, a jego brygada z kotła pod Faludżą wróciła do kraju. 12 lutego 1949 r. agenci policji zastrzelili w Kairze założyciela Bractwa Muzułmańskiego Hasana al-Bannę. Brytyjskie wojska nadal stacjonowały w strefie Kanału Sueskiego."
-  },
-  {
-   "rok": 1949,
-   "rokDo": 1949,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1949",
-   "id": "wplyw-gb-663-1949",
-   "kat": "wplywy-1949",
-   "nazwa": "Jordania",
-   "zaleznyOd": "Wielka Brytania (strefa wpływów)",
-   "status": "Haszymidzkie Królestwo Jordanii (nazwa od 1949 r.) w sojuszu z Wielką Brytanią; rozejm z Izraelem (3 kwietnia 1949 r.)",
-   "kolor": "#ff6f91",
-   "geo": {
-    "gw": [
-     663
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Jordania",
-    "Transjordania",
-    "Wielka Brytania",
-    "Izrael"
-   ],
-   "opis": "3 kwietnia 1949 r. Transjordania podpisała na Rodos rozejm z Izraelem, oddając mu Wadi Ara w zamian za uznanie swojej kontroli nad resztą Zachodniego Brzegu. Kraj przyjął nazwę Haszymidzkie Królestwo Jordanii, a mieszkańcy Zachodniego Brzegu otrzymali w grudniu prawo do obywatelstwa jordańskiego. Legion Arabski, finansowany i dowodzony przez Brytyjczyków, pozostał podstawą władzy króla Abdullaha I."
-  },
-  {
-   "rok": 1949,
-   "rokDo": 1949,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1949",
-   "id": "wplyw-us-840-1949",
-   "kat": "wplywy-1949",
-   "nazwa": "Filipiny",
-   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
-   "status": "republika niepodległa od 4 lipca 1946 r.; amerykańskie bazy na mocy układu z 14 marca 1947 r.",
-   "kolor": "#9575cd",
-   "geo": {
-    "gw": [
-     840
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Filipiny",
-    "Stany Zjednoczone"
-   ],
-   "opis": "W wyborach z listopada 1949 r., naznaczonych oszustwami i przemocą, prezydent Elpidio Quirino pokonał José Laurela. Partyzanci Hukbalahap nasilili ataki na Luzonie i w kwietniu 1949 r. zabili w zasadzce wdowę po prezydencie Quezonie, Aurorę Quezon. Filipiny pozostawały związane z USA układami o bazach i handlu."
-  },
-  {
-   "rok": 1949,
-   "rokDo": 1949,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1949",
-   "id": "wplyw-us-670-1949",
-   "kat": "wplywy-1949",
-   "nazwa": "Arabia Saudyjska",
-   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
-   "status": "królestwo, partner USA w wydobyciu ropy",
-   "kolor": "#9575cd",
-   "geo": {
-    "gw": [
-     670
-    ],
-    "odejmij": [
-     "kuwejt"
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Arabia Saudyjska",
-    "Stany Zjednoczone"
-   ],
-   "opis": "Królestwo Ibn Sauda wiązało się z USA przez koncern Aramco i bazę lotniczą w Dhahranie, a w 1948 r. odkryto pole naftowe Ghawar, największe na świecie. Mimo wrogości wobec Izraela Ibn Saud wysłał do Palestyny tylko niewielki kontyngent i nie zerwał więzów z Waszyngtonem. Trwała budowa rurociągu Tapline do Libanu."
-  },
-  {
-   "rok": 1949,
-   "rokDo": 1949,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1949",
-   "id": "wplyw-us-640-1949",
-   "kat": "wplywy-1949",
-   "nazwa": "Turcja",
-   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
-   "status": "republika pod parasolem USA (doktryna Trumana)",
-   "kolor": "#9575cd",
-   "geo": {
-    "gw": [
-     640
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Turcja",
-    "Stany Zjednoczone",
-    "ZSRR"
-   ],
-   "opis": "Turcja otrzymywała pomoc wojskową w ramach doktryny Trumana i gospodarczą z planu Marshalla, a w sierpniu 1949 r. przyjęto ją do Rady Europy. W marcu 1949 r. jako pierwsze państwo o większości muzułmańskiej uznała Izrael. Rząd zabiegał o przyjęcie do utworzonego w kwietniu Paktu Północnoatlantyckiego, na razie bezskutecznie."
   },
   {
    "rok": 1949,
@@ -4470,57 +4166,6 @@
     "ZSRR"
    ],
    "opis": "W lutym 1949 r. kardynała Józsefa Mindszentyego skazano w procesie pokazowym na dożywocie, a w maju odbyły się wybory z jedną listą Frontu Ludowego. 20 sierpnia 1949 r. uchwalono konstytucję Węgierskiej Republiki Ludowej, wzorowaną na radzieckiej. 15 października stracono byłego ministra spraw wewnętrznych László Rajka, skazanego w procesie pokazowym za rzekome szpiegostwo na rzecz Tity."
-  },
-  {
-   "rok": 1949,
-   "rokDo": 1949,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1949",
-   "id": "wplyw-us-350-1949",
-   "kat": "wplywy-1949",
-   "nazwa": "Grecja",
-   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
-   "status": "monarchia pod protekcją USA; koniec wojny domowej (październik 1949 r.)",
-   "kolor": "#9575cd",
-   "geo": {
-    "gw": [
-     350
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Grecja",
-    "Stany Zjednoczone",
-    "Wielka Brytania"
-   ],
-   "opis": "W sierpniu 1949 r. armia rządowa gen. Aleksandrosa Papagosa w operacji Pyrsos zdobyła masywy Witsi i Grammos, a resztki Demokratycznej Armii Grecji uciekły do Albanii. 16 października 1949 r. komuniści ogłosili zawieszenie broni, co zakończyło wojnę domową, w której zginęło ok. 150 tys. ludzi. Do zwycięstwa rządu przyczyniły się pomoc amerykańska i zamknięcie przez Jugosławię w lipcu granicy dla partyzantów."
-  },
-  {
-   "rok": 1949,
-   "rokDo": 1949,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1949",
-   "id": "kaszmir-pakistanski-1949",
-   "kat": "podzial-indii-1949",
-   "nazwa": "Azad Kaszmir i Gilgit – pod kontrolą propakistańską (schematycznie)",
-   "status": "część księstwa Dżammu i Kaszmir pod kontrolą Azad Kaszmiru i Pakistanu – linia rozejmu z 27 lipca 1949 r.",
-   "kolor": "#43a047",
-   "kontur": "#a5d6a7",
-   "geo": {
-    "gw": [
-     7708
-    ],
-    "rok": 1948
-   },
-   "wzor": "pasy",
-   "krycie": 0.6,
-   "panstwa": [
-    "Pakistan",
-    "Indie"
-   ],
-   "opis": "Po przerwaniu ognia 1 stycznia 1949 r. zachodnia część księstwa pozostała pod władzą rządu Azad Kaszmiru w Muzaffarabadzie, a porozumienie z Karaczi z 27 lipca wytyczyło linię rozejmu nadzorowaną przez obserwatorów ONZ. Wcześniej, w kwietniu 1949 r., rząd Azad Kaszmiru oddał Pakistanowi sprawy obrony i polityki zagranicznej oraz zarząd Gilgitu i Baltistanu. Pakistan nadal domagał się plebiscytu w całym księstwie.",
-   "zaleznyOd": "Pakistan"
   },
   {
    "rok": 1949,
@@ -4670,55 +4315,6 @@
    "rokDo": 1949,
    "typ": "obszar",
    "data": "stan na 31 grudnia 1949",
-   "id": "wplyw-us-732-1949",
-   "kat": "wplywy-1949",
-   "nazwa": "Republika Korei",
-   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
-   "status": "republika pod protekcją USA; wojska amerykańskie wycofane do 29 czerwca 1949 r., pozostała misja doradcza",
-   "kolor": "#9575cd",
-   "geo": {
-    "gw": [
-     732
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Korea",
-    "Stany Zjednoczone"
-   ],
-   "opis": "Do 29 czerwca 1949 r. Stany Zjednoczone wycofały z Korei swoje wojska, pozostawiając Koreańską Wojskową Grupę Doradczą (KMAG) i lekkie uzbrojenie dla armii Republiki Korei. 26 czerwca zamordowano przywódcę nacjonalistów Kim Ku, rywala prezydenta Syngmana Rhee. Na 38. równoleżniku, m.in. na półwyspie Ongjin, dochodziło do krwawych starć z wojskami Północy."
-  },
-  {
-   "rok": 1949,
-   "rokDo": 1949,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1949",
-   "id": "kaszmir-indyjski-1949",
-   "kat": "podzial-indii-1949",
-   "nazwa": "Dżammu i Kaszmir – pod kontrolą Indii",
-   "zaleznyOd": "Indie",
-   "status": "część księstwa Dżammu i Kaszmir pod kontrolą Indii – po przerwaniu ognia (1 stycznia 1949 r.) i porozumieniu karaczijskim (27 lipca 1949 r.)",
-   "kolor": "#ff8a65",
-   "geo": {
-    "gw": [
-     7506
-    ],
-    "rok": 1948
-   },
-   "wzor": "pasy",
-   "krycie": 0.6,
-   "panstwa": [
-    "Indie",
-    "Pakistan"
-   ],
-   "opis": "Przerwanie ognia od 1 stycznia 1949 r., wynegocjowane przez komisję ONZ, zakończyło pierwszą wojnę indyjsko-pakistańską. 27 lipca 1949 r. w Karaczi wytyczono linię rozejmu nadzorowaną przez wojskowych obserwatorów ONZ, a plebiscyt, przewidziany rezolucją komisji z 5 stycznia, nigdy się nie odbył. W czerwcu maharadża Hari Singh przekazał władzę synowi Karanowi Singhowi, a rządy sprawował premier szejk Abdullah."
-  },
-  {
-   "rok": 1949,
-   "rokDo": 1949,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1949",
    "id": "gaza-1949",
    "kat": "bliski-wschod-1949",
    "nazwa": "Strefa Gazy pod kontrolą Egiptu",
@@ -4830,124 +4426,6 @@
     "ZSRR"
    ],
    "opis": "7 października 1949 r. Rada Ludowa ogłosiła się Izbą Ludową i proklamowała Niemiecką Republikę Demokratyczną ze stolicą w Berlinie Wschodnim. Prezydentem został Wilhelm Pieck, a premierem Otto Grotewohl, ale faktyczną władzę sprawowała SED, w której rosła pozycja Waltera Ulbrichta. Radziecką Administrację Wojskową zastąpiła Radziecka Komisja Kontroli, a w kraju pozostały wojska radzieckie."
-  },
-  {
-   "rok": 1949,
-   "rokDo": 1949,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1949",
-   "id": "roc-tajwan-1949",
-   "kat": "chiny-1949",
-   "nazwa": "Tajwan – siedziba rządu Republiki Chińskiej",
-   "zaleznyOd": "Republika Chińska",
-   "status": "siedziba rządu Republiki Chińskiej (od 7 grudnia 1949 r.); stan wojenny od 20 maja 1949 r.",
-   "kolor": "#3949ab",
-   "kontur": "#9fa8da",
-   "geo": {
-    "gw": [
-     713
-    ],
-    "rok": 1950
-   },
-   "wzor": "jednolity",
-   "krycie": 0.45,
-   "panstwa": [
-    "Chiny",
-    "Tajwan"
-   ],
-   "opis": "7 grudnia 1949 r. rząd Republiki Chińskiej postanowił przenieść się do Tajpej, a 10 grudnia odleciał tam z Chengdu Czang Kaj-szek. Na wyspę ewakuowano ponad milion żołnierzy i cywilów, rezerwy złota oraz zbiory Muzeum Pałacowego. Gubernator Chen Cheng wprowadził 20 maja 1949 r. stan wojenny, a także nowego dolara tajwańskiego i obniżkę czynszów dzierżawnych."
-  },
-  {
-   "rok": 1949,
-   "rokDo": 1949,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1949",
-   "id": "roc-hajnan-1949",
-   "kat": "chiny-1949",
-   "nazwa": "Hajnan – pod kontrolą Republiki Chińskiej",
-   "zaleznyOd": "Republika Chińska",
-   "status": "wyspa w rękach nacjonalistów; w górach interioru komunistyczna partyzantka",
-   "kolor": "#3949ab",
-   "kontur": "#9fa8da",
-   "geo": {
-    "gw": [
-     710
-    ],
-    "przytnij": [
-     "hajnan"
-    ]
-   },
-   "wzor": "jednolity",
-   "krycie": 0.45,
-   "panstwa": [
-    "Chiny"
-   ],
-   "opis": "Na Hajnan wycofały się z Guangdongu resztki armii nacjonalistycznych, a obronę wyspy powierzono gen. Xue Yue. W górzystym interiorze od lat działała komunistyczna partyzantka Feng Baiju. Po drugiej stronie cieśniny Qiongzhou wojska Lin Biao przygotowywały desant."
-  },
-  {
-   "rok": 1949,
-   "rokDo": 1949,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1949",
-   "id": "roc-xichang-1949",
-   "kat": "chiny-1949",
-   "nazwa": "Xichang – ostatni bastion nacjonalistów na kontynencie (schematycznie)",
-   "zaleznyOd": "Republika Chińska",
-   "status": "ostatni rejon kontynentu w rękach wojsk Republiki Chińskiej",
-   "kolor": "#3949ab",
-   "kontur": "#9fa8da",
-   "geo": {
-    "gw": [
-     710
-    ],
-    "przytnij": [
-     "nacjonalisciXichang1949"
-    ]
-   },
-   "wzor": "jednolity",
-   "krycie": 0.45,
-   "panstwa": [
-    "Chiny"
-   ],
-   "opis": "Po upadku Chengdu 27 grudnia 1949 r. ostatnie wojska nacjonalistów na kontynencie skupiły się wokół Xichangu w prowincji Xikang, dokąd przybył gen. Hu Zongnan. Wcześniej, 9 grudnia, na stronę komunistów przeszli przywódcy Yunnanu i Xikangu, Lu Han i Liu Wenhui, oraz generałowie syczuańscy Deng Xihou i Pan Wenhua. Zasięg pokazano schematycznie."
-  },
-  {
-   "rok": 1949,
-   "rokDo": 1949,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1949",
-   "id": "roc-wyspy-1949",
-   "kat": "chiny-1949",
-   "nazwa": "Zhoushan i Jinmen – wyspy w rękach nacjonalistów",
-   "zaleznyOd": "Republika Chińska",
-   "status": "wyspy przybrzeżne pod kontrolą Republiki Chińskiej",
-   "kolor": "#3949ab",
-   "kontur": "#9fa8da",
-   "geo": [
-    {
-     "gw": [
-      710
-     ],
-     "przytnij": [
-      "nacjonalisciZhoushan1949"
-     ]
-    },
-    {
-     "gw": [
-      710
-     ],
-     "przytnij": [
-      "nacjonalisciJinmen1949"
-     ]
-    }
-   ],
-   "wzor": "jednolity",
-   "krycie": 0.45,
-   "panstwa": [
-    "Chiny",
-    "Tajwan"
-   ],
-   "opis": "Nacjonaliści utrzymali archipelag Zhoushan u ujścia Jangcy, skąd ich flota i lotnictwo blokowały Szanghaj, a także wyspy Jinmen i Matsu u wybrzeży Fujianu. 25–27 października 1949 r. obrońcy Jinmen rozbili w bitwie pod Guningtou desant ok. 9 tys. żołnierzy komunistycznych. Zwycięstwo powstrzymało plany szybkiej inwazji na Tajwan."
   },
   {
    "rok": 1949,
@@ -6147,6 +5625,130 @@
    "panstwa": [
     "Boliwia"
    ]
+  },
+  {
+   "rok": 1949,
+   "rokDo": 1949,
+   "typ": "obszar",
+   "id": "gb-692-1949",
+   "kat": "imp-gb",
+   "nazwa": "Bahrajn",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "szejkanat pod ochroną brytyjską (układy z 1880 i 1892 r.)",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     692
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Bahrajn"
+   ],
+   "data": "stan na 31 grudnia 1949",
+   "opis": "Na mocy układów z 1880 i 1892 r. Wielka Brytania prowadziła politykę zagraniczną Bahrajnu. Władzę wewnętrzną sprawowała dynastia Al Chalifa. Od 1932 r. wydobywano tu ropę naftową."
+  },
+  {
+   "rok": 1949,
+   "rokDo": 1949,
+   "typ": "obszar",
+   "id": "dk-3901-1949",
+   "kat": "imp-dk",
+   "nazwa": "Grenlandia",
+   "zaleznyOd": "Dania",
+   "status": "kolonia duńska",
+   "kolor": "#c2185b",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     3901
+    ]
+   },
+   "panstwa": [
+    "Dania",
+    "Grenlandia"
+   ],
+   "data": "stan na 31 grudnia 1949",
+   "opis": "Grenlandia pozostawała kolonią Danii. Na mocy układu z 1951 r. Stany Zjednoczone utrzymywały tu bazy wojskowe, m.in. Thule."
+  },
+  {
+   "rok": 1949,
+   "rokDo": 1949,
+   "typ": "obszar",
+   "id": "gb-2001-1949",
+   "kat": "imp-gb",
+   "nazwa": "Falklandy",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska (od 1833 r.), sporna z Argentyną",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     2001
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Argentyna"
+   ],
+   "data": "stan na 31 grudnia 1949",
+   "opis": "Wielka Brytania zarządza wyspami od 1833 r., a Argentyna uznaje je za swoje terytorium pod nazwą Malwiny."
+  },
+  {
+   "rok": 1949,
+   "rokDo": 1949,
+   "typ": "obszar",
+   "id": "gb-935-1949",
+   "kat": "imp-gb",
+   "nazwa": "Nowe Hebrydy",
+   "zaleznyOd": "Wielka Brytania i Francja",
+   "status": "kondominium brytyjsko-francuskie (od 1906 r.)",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     935
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Francja",
+    "Vanuatu"
+   ],
+   "data": "stan na 31 grudnia 1949",
+   "opis": "Wyspami wspólnie zarządzały Wielka Brytania i Francja, utrzymując osobne administracje, sądy i szkoły."
+  },
+  {
+   "rok": 1949,
+   "rokDo": 1949,
+   "typ": "obszar",
+   "id": "dom-sikkim-1949",
+   "kat": "imp-dom",
+   "nazwa": "Sikkim",
+   "zaleznyOd": "Indie",
+   "status": "królestwo związane z Indiami umową z 1947 r.",
+   "kolor": "#ff8a65",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     750
+    ],
+    "przytnij": [
+     "sikkim"
+    ]
+   },
+   "panstwa": [
+    "Indie",
+    "Sikkim"
+   ],
+   "data": "stan na 31 grudnia 1949",
+   "opis": "Po odejściu Brytyjczyków Indie przejęły ich zobowiązania wobec Sikkimu. Czogjal zachował władzę wewnętrzną."
   }
  ]
 }

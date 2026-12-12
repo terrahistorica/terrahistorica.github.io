@@ -1394,35 +1394,6 @@
   {
    "rok": 1948,
    "rokDo": 1948,
-   "id": "hatay-1948",
-   "kat": "okupacja-europa-1948",
-   "typ": "obszar",
-   "nazwa": "Hatay",
-   "data": "stan na 31 grudnia 1948",
-   "zaleznyOd": "Turcja",
-   "status": "aneksja do Turcji (od lipca 1939 r.)",
-   "kolor": "#9e9e9e",
-   "geo": {
-    "gw": [
-     652
-    ],
-    "przytnij": [
-     "hatay"
-    ]
-   },
-   "opis": "Sandżak Aleksandretty, przyłączony do Turcji w 1939 r. jako prowincja Hatay, pozostawał częścią Turcji. Syria, która w 1946 r. uzyskała pełną niepodległość po wycofaniu wojsk francuskich, nie uznawała tej aneksji.",
-   "wzor": "jednolity",
-   "krycie": 0.5,
-   "panstwa": [
-    "Turcja",
-    "Francja"
-   ],
-   "rodzaj": "czesc",
-   "wladcaGw": 640
-  },
-  {
-   "rok": 1948,
-   "rokDo": 1948,
    "id": "libia-1948",
    "kat": "afryka-1948",
    "typ": "obszar",
@@ -1716,11 +1687,7 @@
    "kolor": "#ff6f91",
    "geo": {
     "gw": [
-     645,
-     670
-    ],
-    "przytnij": [
-     "kuwejt"
+     690
     ]
    },
    "opis": "Kuwejt – szejkanat pod protektoratem brytyjskim (od 1899 r.). Ośrodek administracyjny: Kuwejt. W 1938 r. odkryto pole naftowe Burgan – jedno z największych na świecie.",
@@ -2402,36 +2369,6 @@
   {
    "rok": 1948,
    "rokDo": 1948,
-   "id": "jp-7351-1948",
-   "kat": "okupacja-azji-1948",
-   "typ": "obszar",
-   "nazwa": "Południowy Sachalin – włączony do ZSRR",
-   "data": "stan na 31 grudnia 1948",
-   "zaleznyOd": "ZSRR",
-   "status": "część ZSRR – obwód sachaliński (od 2 stycznia 1947 r.); włączony dekretem z 2 lutego 1946 r.",
-   "kolor": "#9e9e9e",
-   "geo": {
-    "gw": [
-     7351
-    ],
-    "rok": 1945
-   },
-   "opis": "Południowy Sachalin, włączony do ZSRR dekretem z 2 lutego 1946 r., od 2 stycznia 1947 r. tworzył wraz z północną częścią wyspy i Kurylami obwód sachaliński. Trwała masowa repatriacja japońskich mieszkańców, których miejsce zajmowali osadnicy z ZSRR. Koreańczycy sprowadzeni do pracy przymusowej zostali na miejscu.",
-   "wzor": "jednolity",
-   "krycie": 0.5,
-   "panstwa": [
-    "ZSRR",
-    "Japonia",
-    "Korea"
-   ],
-   "rodzaj": "czesc",
-   "wladcaGw": 365,
-   "panstwoGw": 740,
-   "kontur": null
-  },
-  {
-   "rok": 1948,
-   "rokDo": 1948,
    "id": "jp-kraj-kwantuński-1948",
    "kat": "imp-su",
    "typ": "obszar",
@@ -2729,29 +2666,11 @@
    "zaleznyOd": "Holandia",
    "status": "kolonia holenderska – administracja holenderska i tworzone przez nią państwa federalne",
    "kolor": "#ff9800",
-   "geo": [
-    {
-     "gw": [
-      850
-     ],
-     "odejmij": [
-      "riSumatra1947",
-      "riJawa1947",
-      "riBanten1947"
-     ]
-    },
-    {
-     "gw": [
-      850
-     ],
-     "przytnij": [
-      "nlMedan1947",
-      "nlPalembang1947",
-      "nlPadang1947",
-      "nlSemarang1947"
-     ]
-    }
-   ],
+   "geo": {
+    "gw": [
+     850
+    ]
+   },
    "opis": "W 1948 r. Holendrzy tworzyli na zajętych ziemiach kolejne państwa federalne, m.in. Pasundan na Jawie Zachodniej i Madurę, przygotowując Stany Zjednoczone Indonezji bez udziału republiki. Od 19 grudnia 1948 r. w drugiej „akcji policyjnej” zajęli Yogyakartę i większość miast republiki na Jawie i Sumatrze. 24 grudnia Rada Bezpieczeństwa ONZ wezwała do przerwania ognia i uwolnienia przywódców republiki.",
    "wzor": "pasy",
    "krycie": 0.75,
@@ -3506,35 +3425,6 @@
   {
    "rok": 1948,
    "rokDo": 1948,
-   "id": "petsamo-1948",
-   "kat": "kontynuacyjna",
-   "typ": "obszar",
-   "nazwa": "Petsamo – przyłączone do ZSRR",
-   "data": "stan na 31 grudnia 1948",
-   "zaleznyOd": "ZSRR",
-   "status": "cesja na rzecz ZSRR – rozejm moskiewski (19 września 1944 r.), potwierdzona traktatem paryskim (10 lutego 1947 r.)",
-   "kolor": "#9e9e9e",
-   "geo": {
-    "gw": [
-     375
-    ],
-    "przytnij": [
-     "petsamo1944"
-    ]
-   },
-   "opis": "Obszar Petsamo z kopalniami niklu, odstąpiony ZSRR w rozejmie moskiewskim z września 1944 r., włączono do obwodu murmańskiego. Traktat pokojowy podpisany w Paryżu 10 lutego 1947 r. potwierdził cesję, a Finlandia utraciła dostęp do Oceanu Arktycznego.",
-   "wzor": "jednolity",
-   "krycie": 0.5,
-   "panstwa": [
-    "Finlandia",
-    "ZSRR"
-   ],
-   "rodzaj": "czesc",
-   "wladcaGw": 365
-  },
-  {
-   "rok": 1948,
-   "rokDo": 1948,
    "id": "porkkala-1948",
    "kat": "kontynuacyjna",
    "typ": "obszar",
@@ -4035,9 +3925,6 @@
    "geo": {
     "gw": [
      815
-    ],
-    "odejmij": [
-     "indochinyPln1945"
     ]
    },
    "opis": "5 czerwca 1948 r. w Zatoce Hạ Long wysoki komisarz Émile Bollaert i były cesarz Bảo Đại podpisali deklarację, w której Francja uznała niepodległość Wietnamu w ramach Unii Francuskiej. Tymczasowy rząd centralny powierzono gen. Nguyễn Văn Xuânowi, ale Kochinchina formalnie pozostawała francuską kolonią, a Bảo Đại czekał w Europie na konkretne ustępstwa. Na wsiach delty Mekongu działała partyzantka Viet Minhu.",
@@ -4097,43 +3984,6 @@
     "Tajlandia",
     "Wielka Brytania"
    ]
-  },
-  {
-   "rok": 1948,
-   "rokDo": 1948,
-   "typ": "obszar",
-   "id": "indonezja-republika-1948",
-   "kat": "okupacja-azji-1948",
-   "nazwa": "Republika Indonezji – po drugiej akcji policyjnej (schematycznie)",
-   "data": "stan na 31 grudnia 1948",
-   "status": "republika – po zajęciu Yogyakarty przez Holendrów (19 grudnia 1948 r.) przywódcy w niewoli, Rząd Wyjątkowy na Sumatrze, wojna partyzancka",
-   "kolor": "#ef5350",
-   "geo": {
-    "gw": [
-     850
-    ],
-    "przytnij": [
-     "riSumatra1947",
-     "riJawa1947",
-     "riBanten1947"
-    ],
-    "odejmij": [
-     "nlMedan1947",
-     "nlPalembang1947",
-     "nlPadang1947",
-     "nlSemarang1947"
-    ]
-   },
-   "opis": "Układ z Renville z 17 stycznia 1948 r. zatwierdził linię van Mooka, a we wrześniu republika stłumiła komunistyczny bunt w Madiunie. 19 grudnia 1948 r. Holendrzy rozpoczęli drugą „akcję policyjną” (operację Kraai), zajęli Yogyakartę i uwięzili prezydenta Sukarno i wiceprezydenta Hattę. Szafruddin Prawiranegara utworzył na Sumatrze Rząd Wyjątkowy, a armia gen. Sudirmana przeszła do wojny partyzanckiej, więc pokazany zasięg jest umowny.",
-   "wzor": "jednolity",
-   "krycie": 0.3,
-   "panstwa": [
-    "Indonezja",
-    "Holandia",
-    "Wielka Brytania",
-    "Japonia"
-   ],
-   "kontur": "#ef9a9a"
   },
   {
    "rok": 1948,
@@ -4245,34 +4095,6 @@
    "rokDo": 1948,
    "typ": "obszar",
    "data": "stan na 31 grudnia 1948",
-   "id": "drw-1948",
-   "kat": "okupacja-azji-1948",
-   "nazwa": "Demokratyczna Republika Wietnamu – obszary Viet Minhu (schematycznie)",
-   "status": "wojna z Francją; rząd Hồ Chí Minha w Việt Bắc, Francuzi trzymają miasta i drogi",
-   "kolor": "#f48fb1",
-   "kontur": "#f8bbd0",
-   "geo": {
-    "gw": [
-     815
-    ],
-    "przytnij": [
-     "indochinyPln1945"
-    ]
-   },
-   "wzor": "jednolity",
-   "krycie": 0.3,
-   "panstwa": [
-    "Wietnam",
-    "Francja",
-    "Chiny"
-   ],
-   "opis": "Viet Minh rozbudowywał regularną armię gen. Võ Nguyên Giápa i prowadził wojnę partyzancką w całym Wietnamie, kontrolując większość wsi północy i środkowego Annamu. W lipcu 1948 r. jego batalion szturmował francuski posterunek Phu Tong Hoa przy drodze kolonialnej nr 3 w prowincji Bắc Kạn. Zasięg pokazano schematycznie – Francuzi trzymali miasta, deltę Rzeki Czerwonej i główne drogi."
-  },
-  {
-   "rok": 1948,
-   "rokDo": 1948,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1948",
    "id": "su-290-1948",
    "kat": "imp-su",
    "nazwa": "Polska",
@@ -4339,221 +4161,6 @@
     "ZSRR"
    ],
    "opis": "18 marca 1948 r. Bułgaria zawarła traktat o przyjaźni z ZSRR, w sierpniu wcielono socjaldemokratów do partii komunistycznej, a grudniowy zjazd przyjął nazwę Bułgarskiej Partii Komunistycznej. Po potępieniu Tity przez Kominform Georgi Dimitrow porzucił plany federacji bałkańskiej z Jugosławią. Upaństwowiony pod koniec 1947 r. przemysł podporządkowano planowaniu, a na wsi tworzono spółdzielnie na wzór kołchozów."
-  },
-  {
-   "rok": 1948,
-   "rokDo": 1948,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1948",
-   "id": "wplyw-su-375-1948",
-   "kat": "wplywy-1948",
-   "nazwa": "Finlandia",
-   "zaleznyOd": "ZSRR (strefa wpływów)",
-   "status": "republika pod silnym wpływem ZSRR – układ o przyjaźni, współpracy i pomocy wzajemnej (6 kwietnia 1948 r.)",
-   "kolor": "#e53935",
-   "geo": {
-    "gw": [
-     375
-    ],
-    "odejmij": [
-     "petsamo1944",
-     "porkkala1944"
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Finlandia",
-    "ZSRR"
-   ],
-   "opis": "6 kwietnia 1948 r. Finlandia podpisała z ZSRR układ o przyjaźni, współpracy i pomocy wzajemnej (YYA), zobowiązujący ją do obrony własnego terytorium przed atakiem Niemiec lub ich sojuszników. Wiosną obawiano się komunistycznego przewrotu na wzór praskiego, a komunistycznego ministra spraw wewnętrznych Yrjö Leino odwołano. Po lipcowych wyborach komuniści znaleźli się poza rządem, a premierem został socjaldemokrata Karl-August Fagerholm."
-  },
-  {
-   "rok": 1948,
-   "rokDo": 1948,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1948",
-   "id": "wplyw-kpch-1948",
-   "kat": "wplywy-1948",
-   "nazwa": "Obszary kontrolowane przez komunistów chińskich (schematycznie)",
-   "zaleznyOd": "Chińscy komuniści",
-   "status": "wojna domowa – komuniści opanowali Mandżurię i większość północnych Chin",
-   "kolor": "#c51162",
-   "geo": {
-    "gw": [
-     710
-    ],
-    "przytnij": [
-     "komunisci1948"
-    ],
-    "odejmij": [
-     "nacjonalisciPekin1948",
-     "nacjonalisciTaiyuan1948",
-     "nacjonalisciDatong1948",
-     "nacjonalisciQingdao1948",
-     "nacjonalisciAnyang1948",
-     "nacjonalisciXinxiang1948",
-     "kwantung"
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Chiny",
-    "ZSRR"
-   ],
-   "opis": "W 1948 r. komuniści przejęli inicjatywę: w kwietniu odzyskali Yan’an, zdobyli Luoyang, Kaifeng i Jinan, a w kampanii Liaoshen (wrzesień–listopad) armie Lin Biao zajęły całą Mandżurię. W listopadzie w kampanii Huaihai zdobyli Xuzhou i okrążyli armię Du Yuminga, a w grudniu odcięli Pekin i Tiencin oraz zajęli Zhangjiakou. Zasięg pokazano schematycznie – nacjonaliści trzymali jeszcze Pekin, Tiencin, Taiyuan, Datong, Qingdao i kilka innych miast."
-  },
-  {
-   "rok": 1948,
-   "rokDo": 1948,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1948",
-   "id": "wplyw-gb-645-1948",
-   "kat": "wplywy-1948",
-   "nazwa": "Irak",
-   "zaleznyOd": "Wielka Brytania (strefa wpływów)",
-   "status": "królestwo związane z Wielką Brytanią traktatem z 1930 r.; w stanie wojny z Izraelem",
-   "kolor": "#ff6f91",
-   "geo": {
-    "gw": [
-     645
-    ],
-    "odejmij": [
-     "kuwejt"
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Irak",
-    "Wielka Brytania"
-   ],
-   "opis": "15 stycznia 1948 r. rząd Saliha Dżabra podpisał w Portsmouth nowy traktat z Wielką Brytanią, ale masowe protesty w Bagdadzie (al-Wathba) zmusiły go do dymisji, a układu nie ratyfikowano. W maju armia iracka wkroczyła do Palestyny i zajęła rejon Dżeninu i Nablusu. Brytyjczycy zachowali bazy lotnicze w Habbaniji i Szajbie na mocy dawnego traktatu."
-  },
-  {
-   "rok": 1948,
-   "rokDo": 1948,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1948",
-   "id": "wplyw-gb-651-1948",
-   "kat": "wplywy-1948",
-   "nazwa": "Egipt",
-   "zaleznyOd": "Wielka Brytania (strefa wpływów)",
-   "status": "królestwo z wojskami brytyjskimi w strefie Kanału Sueskiego; w stanie wojny z Izraelem",
-   "kolor": "#ff6f91",
-   "geo": {
-    "gw": [
-     651
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Egipt",
-    "Wielka Brytania"
-   ],
-   "opis": "15 maja 1948 r. armia egipska wkroczyła do Palestyny, ale po początkowych postępach została w październiku i grudniu odrzucona przez Izraelczyków, a jej brygada utknęła w okrążeniu pod Faludżą. 28 grudnia 1948 r. członek Bractwa Muzułmańskiego zamordował premiera Mahmuda an-Nukrasziego, który wcześniej zdelegalizował Bractwo. Brytyjskie wojska nadal stacjonowały w strefie Kanału Sueskiego."
-  },
-  {
-   "rok": 1948,
-   "rokDo": 1948,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1948",
-   "id": "wplyw-gb-663-1948",
-   "kat": "wplywy-1948",
-   "nazwa": "Transjordania",
-   "zaleznyOd": "Wielka Brytania (strefa wpływów)",
-   "status": "królestwo w sojuszu z Wielką Brytanią (traktat z 15 marca 1948 r.); w stanie wojny z Izraelem",
-   "kolor": "#ff6f91",
-   "geo": {
-    "gw": [
-     663
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Transjordania",
-    "Wielka Brytania"
-   ],
-   "opis": "15 marca 1948 r. Transjordania podpisała nowy traktat sojuszniczy z Wielką Brytanią, która nadal finansowała Legion Arabski dowodzony przez Glubb Paszę. W maju Legion zajął Stare Miasto Jerozolimy, utrzymał Latrun i opanował arabską część Palestyny na zachód od Jordanu. 1 grudnia 1948 r. konferencja w Jerychu wezwała do unii tych ziem z Transjordanią pod władzą króla Abdullaha I."
-  },
-  {
-   "rok": 1948,
-   "rokDo": 1948,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1948",
-   "id": "wplyw-us-840-1948",
-   "kat": "wplywy-1948",
-   "nazwa": "Filipiny",
-   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
-   "status": "republika niepodległa od 4 lipca 1946 r.; amerykańskie bazy na mocy układu z 14 marca 1947 r.",
-   "kolor": "#9575cd",
-   "geo": {
-    "gw": [
-     840
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Filipiny",
-    "Stany Zjednoczone"
-   ],
-   "opis": "Po śmierci prezydenta Manuela Roxasa 15 kwietnia 1948 r. urząd objął wiceprezydent Elpidio Quirino. Ogłoszona przez niego amnestia dla partyzantów Hukbalahap i rozmowy z ich przywódcą Luisem Tarukiem załamały się w sierpniu, po czym walki na Luzonie wybuchły na nowo. Filipiny pozostawały związane z USA układami o bazach i handlu."
-  },
-  {
-   "rok": 1948,
-   "rokDo": 1948,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1948",
-   "id": "wplyw-us-670-1948",
-   "kat": "wplywy-1948",
-   "nazwa": "Arabia Saudyjska",
-   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
-   "status": "królestwo, partner USA w wydobyciu ropy",
-   "kolor": "#9575cd",
-   "geo": {
-    "gw": [
-     670
-    ],
-    "odejmij": [
-     "kuwejt"
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Arabia Saudyjska",
-    "Stany Zjednoczone"
-   ],
-   "opis": "Królestwo Ibn Sauda wiązało się z USA przez koncern Aramco i bazę lotniczą w Dhahranie, a w 1948 r. odkryto pole naftowe Ghawar, największe na świecie. Mimo wrogości wobec Izraela Ibn Saud wysłał do Palestyny tylko niewielki kontyngent i nie zerwał więzów z Waszyngtonem. Trwała budowa rurociągu Tapline do Libanu."
-  },
-  {
-   "rok": 1948,
-   "rokDo": 1948,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1948",
-   "id": "wplyw-us-640-1948",
-   "kat": "wplywy-1948",
-   "nazwa": "Turcja",
-   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
-   "status": "republika pod parasolem USA (doktryna Trumana)",
-   "kolor": "#9575cd",
-   "geo": {
-    "gw": [
-     640
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Turcja",
-    "Stany Zjednoczone",
-    "ZSRR"
-   ],
-   "opis": "Turcja otrzymywała amerykańską pomoc wojskową w ramach doktryny Trumana, a w lipcu 1948 r. podpisała umowę o udziale w planie Marshalla. Amerykańscy doradcy modernizowali armię oraz budowali drogi i lotniska. Rządząca Republikańska Partia Ludowa, rywalizująca z opozycyjną Partią Demokratyczną, łagodziła politykę wobec religii."
   },
   {
    "rok": 1948,
@@ -4696,62 +4303,6 @@
     "ZSRR"
    ],
    "opis": "W czerwcu 1948 r. komuniści wchłonęli socjaldemokratów, tworząc Węgierską Partię Pracujących pod przywództwem Mátyása Rákosiego, a w lipcu ustąpił prezydent Zoltán Tildy. Upaństwowiono szkoły wyznaniowe, a 26 grudnia 1948 r. aresztowano prymasa Węgier, kardynała Józsefa Mindszentyego. W kraju nadal stacjonowała Armia Czerwona."
-  },
-  {
-   "rok": 1948,
-   "rokDo": 1948,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1948",
-   "id": "wplyw-us-350-1948",
-   "kat": "wplywy-1948",
-   "nazwa": "Grecja",
-   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
-   "status": "monarchia pod protekcją USA (doktryna Trumana, 12 marca 1947 r.); wojna domowa",
-   "kolor": "#9575cd",
-   "geo": {
-    "gw": [
-     350
-    ],
-    "odejmij": [
-     "dseGrecja1948"
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Grecja",
-    "Stany Zjednoczone",
-    "Wielka Brytania"
-   ],
-   "opis": "Amerykańska misja wojskowa gen. Jamesa Van Fleeta szkoliła i zaopatrywała armię rządową, która wiosną 1948 r. oczyściła z partyzantów Rumelię (operacja Avgi). Latem w operacji Koronis po ciężkich walkach wyparto Demokratyczną Armię Grecji z gór Grammos, ale ta utrzymała się w masywie Witsi. Grecja korzystała też z pomocy gospodarczej planu Marshalla."
-  },
-  {
-   "rok": 1948,
-   "rokDo": 1948,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1948",
-   "id": "wplyw-dse-1948",
-   "kat": "wplywy-1948",
-   "nazwa": "Obszary kontrolowane przez Demokratyczną Armię Grecji (schematycznie)",
-   "zaleznyOd": "Grecka Armia Demokratyczna",
-   "status": "wojna domowa – górskie rejony przy granicy z Albanią i Jugosławią pod kontrolą komunistycznej partyzantki",
-   "kolor": "#8d6e63",
-   "geo": {
-    "gw": [
-     350
-    ],
-    "przytnij": [
-     "dseGrecja1948"
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Grecja",
-    "Albania",
-    "Jugosławia"
-   ],
-   "opis": "Po klęsce w górach Grammos latem 1948 r. Demokratyczna Armia Grecji gen. Markosa Wafiadisa przeszła do masywu Witsi, odparła tam rządową ofensywę, a jesienią ponownie wkroczyła w Grammos. Rozłam Tito–Stalin osłabiał jej zaplecze w Jugosławii, a w kierownictwie narastał spór między Markosem a sekretarzem generalnym KKE Nikosem Zachariadisem. Zasięg pokazano schematycznie – oddziały partyzanckie działały też w Pindosie, Rumelii i na Peloponezie."
   },
   {
    "rok": 1948,
@@ -4920,30 +4471,6 @@
     "ZSRR"
    ],
    "opis": "Po sierpniowych wyborach do Najwyższego Zgromadzenia Ludowego proklamowano 9 września 1948 r. Koreańską Republikę Ludowo-Demokratyczną z premierem Kim Ir Senem, która rościła sobie prawo do całego półwyspu. ZSRR uznał ją w październiku i do 25 grudnia wycofał swoje wojska, zostawiając doradców i uzbrojoną przez siebie armię. Państwo budowano na wzór radziecki, opierając się na reformie rolnej i upaństwowieniu przemysłu z 1946 r."
-  },
-  {
-   "rok": 1948,
-   "rokDo": 1948,
-   "typ": "obszar",
-   "data": "stan na 31 grudnia 1948",
-   "id": "wplyw-us-732-1948",
-   "kat": "wplywy-1948",
-   "nazwa": "Republika Korei",
-   "zaleznyOd": "Stany Zjednoczone (strefa wpływów)",
-   "status": "republika proklamowana 15 sierpnia 1948 r. po wyborach pod nadzorem ONZ; wojska USA w kraju do czerwca 1949 r.",
-   "kolor": "#9575cd",
-   "geo": {
-    "gw": [
-     732
-    ]
-   },
-   "wzor": "poziome",
-   "krycie": 0.55,
-   "panstwa": [
-    "Korea",
-    "Stany Zjednoczone"
-   ],
-   "opis": "Po wyborach z 10 maja 1948 r., nadzorowanych przez komisję ONZ i bojkotowanych przez lewicę, 15 sierpnia proklamowano Republikę Korei z prezydentem Syngmanem Rhee, a amerykański rząd wojskowy zakończył działalność. 12 grudnia 1948 r. Zgromadzenie Ogólne ONZ uznało ją za jedyny prawowity rząd w Korei. Na wyspie Czedżu i w prowincji Jeolla armia i policja krwawo tłumiły komunistyczne powstania."
   },
   {
    "rok": 1948,
@@ -6749,6 +6276,130 @@
     "Kostaryka",
     "Nikaragua"
    ]
+  },
+  {
+   "rok": 1948,
+   "rokDo": 1948,
+   "typ": "obszar",
+   "id": "gb-692-1948",
+   "kat": "imp-gb",
+   "nazwa": "Bahrajn",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "szejkanat pod ochroną brytyjską (układy z 1880 i 1892 r.)",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     692
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Bahrajn"
+   ],
+   "data": "stan na 31 grudnia 1948",
+   "opis": "Na mocy układów z 1880 i 1892 r. Wielka Brytania prowadziła politykę zagraniczną Bahrajnu. Władzę wewnętrzną sprawowała dynastia Al Chalifa. Od 1932 r. wydobywano tu ropę naftową."
+  },
+  {
+   "rok": 1948,
+   "rokDo": 1948,
+   "typ": "obszar",
+   "id": "dk-3901-1948",
+   "kat": "imp-dk",
+   "nazwa": "Grenlandia",
+   "zaleznyOd": "Dania",
+   "status": "kolonia duńska",
+   "kolor": "#c2185b",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     3901
+    ]
+   },
+   "panstwa": [
+    "Dania",
+    "Grenlandia"
+   ],
+   "data": "stan na 31 grudnia 1948",
+   "opis": "Grenlandia pozostawała kolonią Danii. Na mocy układu z 1951 r. Stany Zjednoczone utrzymywały tu bazy wojskowe, m.in. Thule."
+  },
+  {
+   "rok": 1948,
+   "rokDo": 1948,
+   "typ": "obszar",
+   "id": "gb-2001-1948",
+   "kat": "imp-gb",
+   "nazwa": "Falklandy",
+   "zaleznyOd": "Wielka Brytania",
+   "status": "kolonia brytyjska (od 1833 r.), sporna z Argentyną",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     2001
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Argentyna"
+   ],
+   "data": "stan na 31 grudnia 1948",
+   "opis": "Wielka Brytania zarządza wyspami od 1833 r., a Argentyna uznaje je za swoje terytorium pod nazwą Malwiny."
+  },
+  {
+   "rok": 1948,
+   "rokDo": 1948,
+   "typ": "obszar",
+   "id": "gb-935-1948",
+   "kat": "imp-gb",
+   "nazwa": "Nowe Hebrydy",
+   "zaleznyOd": "Wielka Brytania i Francja",
+   "status": "kondominium brytyjsko-francuskie (od 1906 r.)",
+   "kolor": "#ff6f91",
+   "krycie": 0.75,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     935
+    ]
+   },
+   "panstwa": [
+    "Wielka Brytania",
+    "Francja",
+    "Vanuatu"
+   ],
+   "data": "stan na 31 grudnia 1948",
+   "opis": "Wyspami wspólnie zarządzały Wielka Brytania i Francja, utrzymując osobne administracje, sądy i szkoły."
+  },
+  {
+   "rok": 1948,
+   "rokDo": 1948,
+   "typ": "obszar",
+   "id": "dom-sikkim-1948",
+   "kat": "imp-dom",
+   "nazwa": "Sikkim",
+   "zaleznyOd": "Indie",
+   "status": "królestwo związane z Indiami umową z 1947 r.",
+   "kolor": "#ff8a65",
+   "krycie": 0.6,
+   "wzor": "pasy",
+   "geo": {
+    "gw": [
+     750
+    ],
+    "przytnij": [
+     "sikkim"
+    ]
+   },
+   "panstwa": [
+    "Indie",
+    "Sikkim"
+   ],
+   "data": "stan na 31 grudnia 1948",
+   "opis": "Po odejściu Brytyjczyków Indie przejęły ich zobowiązania wobec Sikkimu. Czogjal zachował władzę wewnętrzną."
   }
  ]
 }
