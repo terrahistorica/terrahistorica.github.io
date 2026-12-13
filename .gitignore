@@ -1,6 +1,8 @@
 # Nie wysyłać na GitHub: ustawienia Claude i kopie zapasowe danych
 .claude/
 mapa-historyczna/dane/_kopie/
+wspolne/_kopie/
+*.bak
 desktop.ini
 Thumbs.db
 

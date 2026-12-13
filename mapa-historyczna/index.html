@@ -20,6 +20,7 @@
       podtytul: 'granice państw 1900–2019',
       naglowek: 'link',
       organizacje: [],
+      organizacjePlik: 'dane/organizacje.json',
       zakladki: ['malowanie', 'konflikt', 'punkty'],
       lata: {
         od: 1900, do: 2019, start: 1900, plik: 'lata/{rok}.geojson',
@@ -28,9 +29,12 @@
       flagi: { folder: 'flagi/', indeks: 'flagi/flagi.json' },
       obiekty: 'dane/obiekty.json',
       koloryPanstw: 'dane/kolory-panstw.json',   // domyślne wypełnienia państw (przy pierwszym otwarciu mapy)
-      zestawy: true,         // panel „Zestawy” pod przyciskiem Edytor
+      zestawy: true,         // panel „Zestawy” pod panelem „Obiekty na mapie”
       ustawienia: true,      // przycisk „⚙ Ustawienia” (link do wszystkich map, legenda, skróty klawiszowe) zamiast „← wszystkie mapy”
-      obiektyOdZoomu: 5      // znaczniki, ruchy wojsk i deportacje widać od tego przybliżenia (2 = cały świat)
+      obiektyOdZoomu: 5,     // znaczniki, ruchy wojsk i deportacje widać od tego przybliżenia (2 = cały świat)
+      podklady: true,        // przycisk „🗺 Podkład” (brak / fizyczna / fizyczna szczegółowa) – każdy podkład ma własny wygląd i kolory państw
+      kopieSwiata: 'widoczne' // rysuje kopie świata (lewą/prawą) tylko, gdy są w widoku. Powrót do stanu sprzed zmiany: 'wszystkie'
+                              // (albo tymczasowo adres …/index.html?kopie=wszystkie)
     });
   </script>
 </body>

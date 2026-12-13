@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Moje mapy</title>
+  <title>Atlas Historii Świata</title>
   <style>
     :root { --bg:#04050f; --panel:#0c0f1f; --panel-hover:#161a33; --border:#1e2340; --text:#e6e8f5; --muted:#7b82a8; --accent:#5b5bf0; }
     body { margin:0; background:var(--bg); color:var(--text); font-family:system-ui,-apple-system,"Segoe UI",sans-serif; }
@@ -17,17 +17,20 @@
     }
     .karta:hover { background:var(--panel-hover); border-color:var(--accent); }
     .karta b { display:block; font-size:17px; margin-bottom:4px; }
+    .karta b:last-child { margin-bottom:0; }
     .karta span { color:var(--muted); font-size:14px; }
-    .info { margin-top:32px; color:var(--muted); font-size:13px; line-height:1.6; }
-    code { background:#12162e; padding:2px 6px; border-radius:6px; }
   </style>
 </head>
 <body>
   <main>
-    <h1>Moje mapy</h1>
+    <h1>Atlas Historii Świata</h1>
     <p class="opis">Wybierz mapę, którą chcesz otworzyć.</p>
 
     <div class="lista">
+      <a class="karta" href="mapa-historyczna/index.html">
+        <b>Mapa Historyczna</b>
+      </a>
+      <!-- Na razie ukryte – żeby przywrócić mapę, przenieś jej blok przed ten komentarz
       <a class="karta" href="mapa-glowna/index.html">
         <b>Mapa główna</b>
         <span>Interaktywna mapa świata z edytorem terytoriów</span>
@@ -40,14 +43,12 @@
         <b>Szablon mapy</b>
         <span>Wzór do kopiowania przy nowych mapach</span>
       </a>
-            <a class="karta" href="mapa-gospodarcza/index.html">
+      <a class="karta" href="mapa-gospodarcza/index.html">
         <b>Mapa gospodarcza</b>
         <span>Szlaki handlowe, cieśniny, kanały</span>
       </a>
-      <a class="karta" href="mapa-historyczna/index.html">
-        <b>Mapa historyczna</b>
-        <span>Granice państw w każdym roku 1900–2019, z flagami</span>
-      </a>
+      -->
+      <!-- Opis pod tytułem karty (opcjonalny): <span>Krótki opis</span> -->
       <!-- Nowa mapa: skopiuj poniższy blok i zmień adres oraz teksty
       <a class="karta" href="nazwa-folderu/index.html">
         <b>Tytuł</b>
@@ -56,11 +57,6 @@
       -->
     </div>
 
-    <p class="info">
-      Nowa mapa: skopiuj folder <code>mapa-szablon</code>, zmień jego nazwę,
-      w jego <code>index.html</code> zmień <code>klucz</code>, tytuł i ustawienia,
-      a potem dopisz tu kartę z linkiem.
-    </p>
   </main>
 </body>
 </html>

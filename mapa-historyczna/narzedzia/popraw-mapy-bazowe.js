@@ -5,8 +5,10 @@
 // Zawsze liczy od oryginałów z gita (commit ORYGINAL), więc można go uruchamiać wielokrotnie
 // po zmianie listy POPRAWKI – wynik zależy tylko od tej listy.
 // W latach 1914–1918 robi wyłącznie uzupełnienia dziur i brakujących lądów (bez przesuwania granic).
+// Na koniec każdy rok przechodzi doprecyzowanie granic i wybrzeży według Natural Earth 1:10 mln
+// (doprecyzuj-granice.js, ok. 8 s na rok); --bez-doprecyzowania je pomija (szybki podgląd samych poprawek).
 //
-// Użycie: node mapa-historyczna/narzedzia/popraw-mapy-bazowe.js [--proba] [--lata 1900-1932]
+// Użycie: node mapa-historyczna/narzedzia/popraw-mapy-bazowe.js [--proba] [--lata 1900-1932] [--bez-doprecyzowania]
 'use strict';
 const fs = require('fs');
 const path = require('path');
@@ -18,6 +20,7 @@ const ORYGINAL = 'c83faa2';                       // commit z nietkniętymi mapa
 const WOJNA = [1914, 1918];                       // lata bez przesuwania granic
 const argv = process.argv.slice(2);
 const PROBA = argv.includes('--proba');
+const DOPRECYZUJ = !argv.includes('--bez-doprecyzowania');
 const zakresArg = (argv[argv.indexOf('--lata') + 1] || '').match(/^(\d{4})(?:-(\d{4}))?$/);
 const OD = argv.includes('--lata') && zakresArg ? +zakresArg[1] : 1900;
 const DO = argv.includes('--lata') && zakresArg ? +(zakresArg[2] || zakresArg[1]) : 2019;
@@ -326,22 +329,32 @@ function wykonaj(op, mapa, rok) {
 }
 
 // ---------- Przebieg ----------
-let zmienione = 0;
-for (let rok = OD; rok <= DO; rok++) {
-  const mapa = JSON.parse(JSON.stringify(oryginal(rok)));
-  const log = [];
-  for (const op of POPRAWKI) {
-    if (rok < op.lata[0] || rok > op.lata[1]) continue;
-    const wojna = rok >= WOJNA[0] && rok <= WOJNA[1];
-    if (wojna && !['wypelnij', 'dodaj', 'wypelnijJak'].includes(op.typ)) continue;
-    const km = wykonaj(op, mapa, rok);
-    if (km > 0) log.push(`${op.typ} ${op.z ? op.z.join('+') + '→' : ''}${op.kod ?? 'jak ' + op.rok}: ${Math.round(km)} km²`);
+(async () => {
+  const { doprecyzujGranice } = DOPRECYZUJ ? require('./doprecyzuj-granice') : {};
+  let zmienione = 0;
+  for (let rok = OD; rok <= DO; rok++) {
+    let mapa = JSON.parse(JSON.stringify(oryginal(rok)));
+    const log = [];
+    for (const op of POPRAWKI) {
+      if (rok < op.lata[0] || rok > op.lata[1]) continue;
+      const wojna = rok >= WOJNA[0] && rok <= WOJNA[1];
+      if (wojna && !['wypelnij', 'dodaj', 'wypelnijJak'].includes(op.typ)) continue;
+      const km = wykonaj(op, mapa, rok);
+      if (km > 0) log.push(`${op.typ} ${op.z ? op.z.join('+') + '→' : ''}${op.kod ?? 'jak ' + op.rok}: ${Math.round(km)} km²`);
+    }
+    usunPuste(mapa);
+    if (!log.length && !DOPRECYZUJ) continue;
+    for (const f of mapa.features) f.geometry = turf.truncate(f, { precision: 3, mutate: true }).geometry;
+    if (DOPRECYZUJ) {
+      const wynik = await doprecyzujGranice(mapa);
+      mapa = wynik.mapa;
+      const s = wynik.staty;
+      log.push(`doprecyzowanie: ${s.calych} jednostek w całości, ${s.dzielonych} kawałków podzielonych granicą, ` +
+        `${s.paskow + s.luk} pasków i luk przyłączonych` + (wynik.bezZmian.length ? `, bez zmian: ${wynik.bezZmian.join('; ')}` : ''));
+    }
+    zmienione++;
+    console.log(`${rok}: ${log.join('; ')}`);
+    if (!PROBA) fs.writeFileSync(path.join(KORZEN, 'lata', `${rok}.geojson`), JSON.stringify(mapa));
   }
-  usunPuste(mapa);
-  if (!log.length) continue;
-  for (const f of mapa.features) f.geometry = turf.truncate(f, { precision: 3, mutate: true }).geometry;
-  zmienione++;
-  console.log(`${rok}: ${log.join('; ')}`);
-  if (!PROBA) fs.writeFileSync(path.join(KORZEN, 'lata', `${rok}.geojson`), JSON.stringify(mapa));
-}
-console.log(PROBA ? `Próba: zmieniłoby się ${zmienione} map.` : `Zapisano ${zmienione} map.`);
+  console.log(PROBA ? `Próba: zmieniłoby się ${zmienione} map.` : `Zapisano ${zmienione} map.`);
+})().catch(e => { console.error(e); process.exit(1); });

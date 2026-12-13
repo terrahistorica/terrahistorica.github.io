@@ -74,10 +74,11 @@ body {
 .leaflet-control-layers label { margin: 4px 0; cursor: pointer; }
 
 /* ===== EDYTOR ===== */
-/* przycisk Edytor, pod nim panel edytora i panel zestawów – razem nie wychodzą poza ekran (panele się przewijają) */
+/* przycisk Edytor, pod nim panel edytora i przycisk „Podkład” (na telefonie także panel zestawów) – razem nie wychodzą poza
+   ekran ani nie zachodzą na przycisk „Warstwy” w lewym dolnym rogu (panele się przewijają) */
 #edytor {
   position: absolute; top: 16px; left: 16px; z-index: 1000; width: 270px; font-size: 13px;
-  display: flex; flex-direction: column; max-height: calc(100vh - 40px);
+  display: flex; flex-direction: column; max-height: calc(100vh - 96px);
 }
 #edytor-przycisk { align-self: flex-start; flex: none; }
 #edytor-przycisk, #warstwy-przycisk {
@@ -257,12 +258,41 @@ svg.sz { overflow: visible; }
   position: absolute; bottom: 24px; left: 16px; z-index: 1000;
   display: flex; flex-direction: column; gap: 8px; align-items: flex-start; font-size: 13px;
 }
-#warstwy-lista { width: 210px; display: flex; flex-direction: column; gap: 4px; padding: 8px; }
+#warstwy-lista { width: 230px; display: flex; flex-direction: column; gap: 4px; padding: 8px; max-height: calc(100vh - 215px); overflow-y: auto; }
 .warstwa-btn { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; }
 .warstwa-btn .ik { width: 22px; text-align: center; }
 .warstwa-btn small { margin-left: auto; color: var(--muted); }
 .warstwa-btn.aktywny small { color: #dfe3ff; }
 .ikona-wrap { background: none; border: none; }
+
+/* ===== PODKŁAD MAPY (przycisk pod przyciskiem „Edytor”, panel nad przyciskiem; na telefonie w prawym dolnym rogu) ===== */
+.pk {
+  display: flex; flex-direction: column; align-items: flex-end; gap: 8px;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 13px; color: var(--text);
+}
+.pk-przycisk {
+  display: flex; align-items: center; gap: 7px;
+  background: var(--panel); color: var(--text); border: 1px solid var(--border);
+  border-radius: 12px; padding: 8px 12px; font: inherit; cursor: pointer;
+}
+.pk-przycisk:hover { background: var(--panel-hover); }
+.pk-przycisk.otwarty { background: var(--accent); border-color: var(--accent); color: #fff; }
+/* wysokość: od dołu przycisk i przybliżanie (ok. 140 px), u góry miejsce na nagłówek „Obiekty na mapie” */
+.pk-panel { width: 270px; max-height: calc(100vh - 270px); max-height: calc(100dvh - 270px); overflow-y: auto; box-sizing: border-box; line-height: 1.4; }
+.pk-pasek { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.pk-pasek .btn { padding: 3px 8px; }
+.pk-wybor { display: flex; flex-direction: column; gap: 4px; margin-top: 10px; }
+.pk-wybor .btn { display: flex; align-items: center; gap: 9px; text-align: left; }
+.pk .ik { width: 18px; text-align: center; }
+/* w kolumnie #edytor: przycisk tej samej wielkości co „Edytor”, panel nad nim (przycisk tuż pod „Edytor” gdy edytor zamknięty) */
+.pk.pk-w-edytorze { flex: 0 1 auto; min-height: 0; margin-top: 8px; align-items: flex-start; flex-direction: column-reverse; width: 270px; }
+.pk-w-edytorze .pk-przycisk { padding: 10px 16px; font-size: 14px; flex: none; }
+.pk-w-edytorze .pk-panel { max-height: none; min-height: 0; flex: 0 1 auto; }
+.pk-sekcja { margin-top: 14px; padding-top: 10px; border-top: 1px solid var(--border); font-weight: 600; }
+.pk-pole { display: grid; gap: 3px; margin-top: 10px; color: var(--muted); font-size: 12px; }
+.pk-pole > span { display: flex; justify-content: space-between; gap: 8px; }
+.pk-pole output { color: var(--text); font-variant-numeric: tabular-nums; }
+.pk-kolor input[type=color] { height: 28px; }
 .ikona-org {
   position: absolute; transform: translate(-50%, -50%);
   width: var(--r, 16px); height: var(--r, 16px);
@@ -316,10 +346,23 @@ body:has(#os-czasu) .tytul { left: auto; right: 16px; transform: none; }
 /* ===== PANEL OBIEKTÓW: kategorie → podkategorie → obiekty (po prawej) ===== */
 #panel-obiektow { position: absolute; top: 118px; right: 16px; width: 320px; z-index: 1000; font-size: 13px; }
 body:has(.tytul.tylko-link) #panel-obiektow { top: 66px; }
+/* Prawa kolumna: „Obiekty na mapie” i pod nim „Zestawy”, obie tej samej szerokości. Na telefonie kolumna nie ma własnego pudełka
+   (panele układa blok @media na końcu pliku), więc tu rządzi tylko szeroki ekran – ta sama granica co waskiEkran() w silnik.js. */
+#panele-prawe { display: contents; }
+@media (min-width: 761px) and (min-height: 501px) {
+  #panele-prawe {
+    display: flex; flex-direction: column; position: absolute; top: 118px; right: 16px; width: 346px; z-index: 1000;
+    max-height: calc(100vh - 134px); overflow-y: auto; scrollbar-width: thin; font-size: 13px;
+  }
+  body:has(.tytul.tylko-link) #panele-prawe { top: 66px; max-height: calc(100vh - 82px); }
+  #panele-prawe > #panel-obiektow { position: static; width: auto; flex: none; z-index: auto; }
+  /* nagłówek „Zestawy” zostaje na dole kolumny także wtedy, gdy rozwinięte „Obiekty na mapie” sięgają poza ekran */
+  #panele-prawe > #panel-zestawow { flex: none; position: sticky; bottom: 0; z-index: 1; }
+}
 /* Cały nagłówek panelu jest przyciskiem zwijającym / rozwijającym */
 .po-naglowek {
   display: flex; align-items: center; gap: 8px; width: 100%; padding: 0;
-  background: none; border: none; color: inherit; font: inherit; text-align: left; cursor: pointer;
+  background: none; border: none; color: inherit; font: inherit; line-height: 17px; text-align: left; cursor: pointer;
 }
 .po-naglowek b { flex: 1; }
 .po-naglowek:hover b { color: #fff; }
@@ -398,7 +441,7 @@ body:has(.tytul.tylko-link) #panel-obiektow { top: 66px; }
 .po-legenda i.lg-linia { border: none; border-radius: 0; background-color: transparent; }
 .lg-ruch { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='11'%3E%3Cline x1='1' y1='5.5' x2='12' y2='5.5' stroke='%23c8cce8' stroke-width='2.5'/%3E%3Cpolygon points='10.5,1 18,5.5 10.5,10' fill='%23c8cce8'/%3E%3C/svg%3E") no-repeat; }
 .lg-deportacja { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='11'%3E%3Cg fill='%23c8cce8'%3E%3Ccircle cx='2' cy='5.5' r='1.5'/%3E%3Ccircle cx='6.5' cy='5.5' r='1.5'/%3E%3Ccircle cx='11' cy='5.5' r='1.5'/%3E%3C/g%3E%3Cpolyline points='12.5,1.5 17,5.5 12.5,9.5' fill='none' stroke='%23c8cce8' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat; }
-/* ===== ZESTAWY OBIEKTÓW (panel pod przyciskiem Edytor) ===== */
+/* ===== ZESTAWY OBIEKTÓW (panel pod „Obiekty na mapie”; na telefonie pod przyciskiem Edytor) ===== */
 #panel-zestawow { margin-top: 8px; flex: 0 1 auto; min-height: 0; display: flex; flex-direction: column; }
 #ze-reszta { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; }
 #ze-ile { color: var(--muted); font-size: 12px; }
