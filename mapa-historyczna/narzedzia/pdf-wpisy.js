@@ -92,7 +92,7 @@ function brakujacePola(w) {
   return wymagane.filter(k => !w[k]).map(k => nazwy[k]);
 }
 
-module.exports = { wpisyZLinii, rodzajWpisu };
+module.exports = { wpisyZLinii, rodzajWpisu, linieZPdf };
 if (require.main === module) (async () => {
   const { poz } = rozbierzArgumenty(process.argv.slice(2));
   if (poz.length < 2) { console.error('Użycie: node pdf-wpisy.js "<plik.pdf>" <rok>'); process.exit(1); }

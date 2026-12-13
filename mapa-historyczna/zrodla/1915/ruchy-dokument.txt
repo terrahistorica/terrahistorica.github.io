@@ -1,0 +1,85 @@
+# nr | strona | region | trasa | państwa
+1 | Turcja | bliski-wschod | Beer Szewa@31.25,34.79 > Audża al-Hafir@30.87,34.43 > Nakhl@29.91,33.75 > Ismailia@30.59,32.27 | Turcja;Egipt;Izrael
+2 | Austro-Węgry | europa | Humenné@48.93,21.91 > Przełęcz Łupkowska@49.21,22.07 > Baligród@49.34,22.30 > Sanok@49.56,22.21 | Austro-Węgry;Niemcy;Rosja;Polska;Słowacja;Ukraina
+3 | Indie | bliski-wschod | Karaczi@24.85,66.99 > 22.00,62.00 > ~GULFIN > Basra@30.51,47.80 | Indie;Irak;Iran
+4 | Wielka Brytania | europa | 56.05,-2.60 > 55.50,0.00 > Dogger Bank@54.90,2.50 | Wielka Brytania;Niemcy
+5 | Niemcy | europa | Ełk@53.82,22.36 > Suwałki@54.10,22.93 > Augustów@53.84,23.00 | Niemcy;Rosja;Polska
+6 | Kanada | europa | Salisbury Plain@51.20,-1.80 > Avonmouth@51.50,-2.72 > 51.30,-3.80 > 50.80,-5.70 > 49.60,-6.20 > 48.00,-5.50 > 47.20,-3.00 > Saint-Nazaire@47.27,-2.20 | Kanada;Wielka Brytania;Francja
+7 | Niemcy | europa | Szczytno@53.56,21.00 > Chorzele@53.26,20.92 > Przasnysz@53.02,20.88 | Niemcy;Rosja;Polska
+8 | Wielka Brytania | europa | 39.90,25.80 > Dardanele@40.03,26.22 > Kilitbahir@40.15,26.38 | Wielka Brytania;Francja;Turcja
+9 | Rosja | europa | Ciechanów@52.88,20.62 > Krasne@52.98,20.70 > Przasnysz@53.02,20.88 | Rosja;Niemcy;Polska
+10 | Niemcy | afryka | Kigoma@-4.88,29.62 > -6.20,29.50 | Niemcy;Tanzania;Demokratyczna Republika Konga
+11 | Związek Południowej Afryki | afryka | Kuruman@-27.46,23.43 > -26.00,21.00 > Stampriet@-24.35,18.45 > Kabus@-23.90,18.20 | Związek Południowej Afryki;Botswana;Namibia
+12 | Wielka Brytania | europa | Béthune@50.53,2.64 > Richebourg@50.58,2.70 > Neuve-Chapelle@50.59,2.77 | Wielka Brytania;Indie;Francja;Niemcy
+13 | Portugalia | afryka | Moçâmedes@-15.20,12.15 > Humbe@-16.65,14.90 > N'Giva@-17.05,15.73 | Portugalia;Angola;Namibia
+14 | Rosja | europa | Baligród@49.34,22.30 > Cisna@49.23,22.33 > Łupków@49.21,22.07 | Rosja;Austro-Węgry;Polska;Słowacja
+15 | Villiści | ameryki | Irapuato@20.68,-101.35 > Salamanca@20.57,-101.20 > Celaya@20.52,-100.81 > Irapuato@20.68,-101.34 > León@21.12,-101.68 | Meksyk
+16 | Kanada | europa | Béthune@50.53,2.64 > Hazebrouck@50.72,2.54 > Poperinge@50.85,2.73 > Ypres@50.85,2.89 | Kanada;Francja;Belgia
+17 | Nowa Zelandia | europa | Aleksandria@31.20,29.90 > ~ALEXLEM > Mudros@39.88,25.27 | Nowa Zelandia;Egipt;Grecja
+18 | Francja | afryka | Edéa@3.80,10.13 > Eséka@3.65,10.77 > Ngwe@3.75,11.15 > Kele@3.80,11.35 | Francja;Wielka Brytania;Kamerun;Niemcy
+19 | Wielka Brytania | afryka | Yola@9.21,12.46 > Benue@9.25,12.90 > Garoua@9.30,13.40 | Wielka Brytania;Nigeria;Kamerun
+20 | Związek Południowej Afryki | afryka | Aus@-26.67,16.26 > Berseba@-26.00,17.75 > Gibeon@-25.14,17.70 | Związek Południowej Afryki;Namibia
+21 | Niemcy | europa | Poelkapelle@50.92,2.99 > Langemark@50.91,2.92 > Pilkem@50.89,2.87 > Steenstraat@50.92,2.85 | Niemcy;Belgia;Francja
+22 | Australia | europa | Mudros@39.88,25.27 > 40.00,25.90 > 40.22,26.15 > Zatoka Anzac@40.25,26.28 | Australia;Nowa Zelandia;Turcja;Grecja
+23 | Wielka Brytania | europa | Mudros@39.88,25.27 > 39.95,25.90 > Seddülbahir@40.04,26.19 | Wielka Brytania;Turcja;Grecja
+24 | Francja | bliski-wschod | Mudros@39.88,25.27 > 39.93,25.90 > Kum Kale@40.00,26.20 > Cape Helles@40.04,26.18 | Francja;Turcja;Grecja
+25 | Australia | europa | 39.95,26.05 > Kilitbahir@40.15,26.38 > 40.40,26.75 > Marmara@40.70,27.50 | Australia;Turcja
+26 | Niemcy | europa | Tylża@55.07,21.88 > Kłajpeda@55.71,21.13 > Połąga@55.92,21.07 > Libawa@56.52,21.01 | Niemcy;Litwa;Łotwa;Rosja
+27 | Związek Południowej Afryki | afryka | Swakopmund@-22.68,14.53 > Riet@-22.55,15.30 > Karibib@-21.94,15.85 > Windhuk@-22.56,17.08 | Związek Południowej Afryki;Namibia
+28 | Rosja | bliski-wschod | Başkale@38.04,44.02 > Wan@38.50,43.40 | Rosja;Turcja;Armenia
+29 | Niemcy | europa | Gorlice@49.66,21.16 > Jasło@49.75,21.47 > Rzeszów@50.04,21.99 > Jarosław@50.02,22.68 > Przemyśl@49.78,22.77 | Niemcy;Austro-Węgry;Rosja;Polska;Ukraina
+30 | Nowa Zelandia | europa | Zatoka Anzac@40.25,26.28 > 40.15,26.05 > Cape Helles@40.03,26.17 | Nowa Zelandia;Turcja
+31 | Francja | europa | Carency@50.38,2.70 > Souchez@50.37,2.76 > Givenchy-en-Gohelle@50.39,2.79 | Francja;Niemcy
+32 | Wielka Brytania | europa | Neuve-Chapelle@50.59,2.77 > Aubers@50.62,2.82 > Fromelles@50.61,2.85 | Wielka Brytania;Francja;Niemcy
+33 | Nowa Zelandia | europa | Aleksandria@31.20,29.90 > ~ALEXLEM > 40.00,25.90 > 40.22,26.15 > Zatoka Anzac@40.25,26.28 | Nowa Zelandia;Egipt;Grecja;Turcja
+34 | Wielka Brytania | europa | Le Touret@50.56,2.69 > Festubert@50.55,2.73 > Rue d'Ouvert@50.54,2.76 | Wielka Brytania;Indie;Francja;Niemcy
+35 | Wielka Brytania | europa | 39.85,26.00 > Kilitbahir@40.15,26.38 > 40.50,27.00 > 40.80,28.00 > Konstantynopol@41.00,28.95 > Bosfor@41.20,29.10 | Wielka Brytania;Turcja
+36 | Włochy | europa | Cormons@45.96,13.47 > Gorycja@45.94,13.62 > Monfalcone@45.81,13.53 | Włochy;Austro-Węgry;Słowenia
+37 | Niemcy | europa | Jarosław@50.02,22.68 > Radymno@49.94,22.80 > Przemyśl@49.78,22.77 | Niemcy;Austro-Węgry;Polska;Ukraina
+38 | Wielka Brytania | bliski-wschod | Al-Kurna@31.01,47.43 > Qalat Salih@31.52,47.27 > Amara@31.84,47.15 | Wielka Brytania;Indie;Irak;Turcja
+39 | Wielka Brytania | swiat | Southampton@50.90,-1.40 > 50.20,-2.00 > 47.00,-8.00 > 37.00,-14.00 > 15.00,-20.00 > 0.00,-5.00 > -20.00,5.00 > -33.00,16.00 > Kapsztad@-33.92,18.42 > Elisabethville@-11.66,27.48 > Albertville@-5.93,29.20 | Wielka Brytania;Związek Południowej Afryki;Demokratyczna Republika Konga;Tanzania
+40 | Austro-Węgry | europa | Gródek@49.65,23.65 > Wereszyca@49.73,23.82 > Lwów@49.84,24.03 | Austro-Węgry;Rosja;Ukraina
+41 | Wielka Brytania | afryka | Kisumu@-0.09,34.77 > -0.80,33.20 > Bukoba@-1.33,31.81 > -0.90,33.00 > Kisumu@-0.09,34.76 | Wielka Brytania;Kenia;Tanzania;Uganda
+42 | Włochy | europa | Cormons@45.96,13.47 > Gorycja@45.94,13.62 > Doberdò@45.85,13.56 | Włochy;Austro-Węgry;Słowenia
+43 | Wielka Brytania | bliski-wschod | Basra@30.51,47.80 > Al-Kurna@31.01,47.43 > Nasirijja@31.05,46.26 | Wielka Brytania;Indie;Irak;Turcja
+44 | Francja | afryka | Garoua@9.30,13.40 > Adamawa@8.00,13.50 > Ngaoundéré@7.32,13.58 | Francja;Wielka Brytania;Kamerun;Niemcy
+45 | Związek Południowej Afryki | afryka | Omaruru@-21.43,15.94 > Otavi@-19.65,17.33 > Tsumeb@-19.25,17.72 > Khorab@-19.45,17.60 | Związek Południowej Afryki;Namibia
+46 | Wielka Brytania | afryka | Wyspa Mafia@-7.85,39.80 > -7.85,39.45 > Rufidżi@-7.80,39.30 | Wielka Brytania;Niemcy;Tanzania
+47 | Niemcy | europa | Przasnysz@53.02,20.88 > Różan@52.86,21.43 > Pułtusk@52.70,21.08 > Narew@52.43,21.10 | Niemcy;Rosja;Polska
+48 | Niemcy | europa | Biłgoraj@50.54,22.72 > Zamość@50.72,23.25 > Krasnystaw@50.98,23.17 > Chełm@51.14,23.47 | Niemcy;Austro-Węgry;Rosja;Polska
+49 | Włochy | europa | Cormons@45.96,13.47 > Sagrado@45.87,13.50 > Doberdò@45.84,13.56 | Włochy;Austro-Węgry;Słowenia
+50 | Rosja | bliski-wschod | Tatvan@38.50,42.28 > Ahlat@38.75,42.48 > Wan@38.50,43.40 > Doğubayazıt@39.55,44.08 | Rosja;Turcja;Armenia
+51 | Stany Zjednoczone | ameryki | Cap-Haïtien@19.76,-72.20 > 20.10,-72.90 > Môle-Saint-Nicolas@19.85,-73.40 > 19.30,-73.00 > 18.80,-72.70 > Port-au-Prince@18.56,-72.35 | Stany Zjednoczone;Haiti
+52 | Rosja | europa | Warszawa@52.23,21.01 > Siedlce@52.17,22.29 > Brześć@52.10,23.70 | Rosja;Polska;Białoruś
+53 | Wielka Brytania | europa | Mudros@39.88,25.27 > 39.70,25.50 > 40.00,25.90 > 40.30,26.05 > Zatoka Suvla@40.36,26.25 | Wielka Brytania;Turcja;Grecja
+54 | Niemcy | europa | Tylża@55.07,21.88 > Jurbork@55.08,22.77 > Kowno@54.90,23.89 | Niemcy;Rosja;Litwa
+55 | Australia | europa | Zatoka Anzac@40.25,26.28 > 40.265,26.305 > Chunuk Bair@40.275,26.320 | Australia;Nowa Zelandia;Wielka Brytania;Turcja
+56 | Niemcy | europa | Libawa@56.52,21.00 > 57.60,21.20 > Cieśnina Irbe@57.80,21.90 > 57.50,22.80 > 57.30,23.60 | Niemcy;Rosja;Łotwa;Estonia
+57 | Nowa Fundlandia | swiat | Devonport@50.36,-4.15 > ~ATLGIB > ~MED > ~MEDE > Aleksandria@31.20,29.90 > ~ALEXLEM > Mudros@39.88,25.27 > 39.70,25.50 > 40.00,25.90 > 40.30,26.05 > Suvla@40.36,26.25 | Nowa Fundlandia;Wielka Brytania;Egipt;Grecja;Turcja
+58 | Wielka Brytania | bliski-wschod | Amara@31.84,47.15 > Es Sinn@32.40,46.60 > Kut al-Amara@32.50,45.83 | Wielka Brytania;Indie;Irak;Turcja
+59 | Niemcy | europa | Kowno@54.90,23.89 > Jewje@54.70,24.90 > Wilno@54.69,25.28 | Niemcy;Rosja;Litwa
+60 | Kanada | europa | Folkestone@51.08,1.17 > Boulogne-sur-Mer@50.73,1.60 > Saint-Omer@50.75,2.25 > Cassel@50.80,2.49 > Hazebrouck@50.72,2.54 | Kanada;Wielka Brytania;Francja
+61 | Nowa Zelandia | europa | Zatoka Anzac@40.25,26.28 > 40.00,25.90 > Mudros@39.88,25.27 | Nowa Zelandia;Turcja;Grecja
+62 | Wielka Brytania | europa | Vermelles@50.48,2.74 > Loos-en-Gohelle@50.45,2.79 > Hulluch@50.46,2.83 | Wielka Brytania;Francja;Niemcy
+63 | Francja | europa | Suippes@49.13,4.53 > Souain@49.15,4.50 > Tahure@49.27,4.58 | Francja;Niemcy
+64 | Rosja | bliski-wschod | Baku@40.40,49.85 > Anzali@37.47,49.46 > Kazwin@36.27,50.00 > Hamadan@34.80,48.52 > Kom@34.64,50.88 > Teheran@35.69,51.39 | Rosja;Azerbejdżan;Iran
+65 | Wielka Brytania | afryka | Edéa@3.80,10.13 > Eséka@3.65,10.77 > Wum Biagas@3.60,11.20 > Jaunde@3.87,11.52 | Wielka Brytania;Francja;Kamerun;Niemcy
+66 | Francja | europa | Mudros@39.88,25.27 > 39.60,24.20 > 39.85,23.45 > 40.35,22.85 > Saloniki@40.64,22.94 | Francja;Wielka Brytania;Grecja
+67 | Niemcy | europa | Belgrad@44.82,20.46 > Smederevska Palanka@44.37,20.96 > Jagodina@43.98,21.26 > Kruševac@43.58,21.33 | Niemcy;Austro-Węgry;Serbia
+68 | Bułgaria | europa | Strumica@41.44,22.64 > Wełes@41.72,21.78 > Skopje@42.00,21.43 | Bułgaria;Serbia;Macedonia Północna
+69 | Bułgaria | europa | Widin@43.99,22.88 > Zaječar@43.90,22.28 > Knjaževac@43.57,22.26 > Nisz@43.32,21.90 | Bułgaria;Serbia
+70 | Villiści | ameryki | Chihuahua@28.64,-106.07 > Casas Grandes@30.37,-107.95 > Agua Prieta@31.33,-109.55 | Meksyk;Stany Zjednoczone
+71 | Włochy | europa | Bovec@46.34,13.55 > Tolmin@46.18,13.73 > Gorycja@45.94,13.62 > Doberdò@45.85,13.56 | Włochy;Austro-Węgry;Słowenia
+72 | Francja | europa | Saloniki@40.64,22.94 > Gevgelija@41.14,22.50 > Demir Kapija@41.41,22.25 > Krivolak@41.47,22.07 | Francja;Wielka Brytania;Grecja;Macedonia Północna
+73 | Wielka Brytania | afryka | Ngaoundéré@7.32,13.58 > Banyo@6.75,11.82 | Wielka Brytania;Francja;Kamerun
+74 | Wielka Brytania | bliski-wschod | Kut al-Amara@32.50,45.83 > Azizija@32.90,45.07 > Ktezyfon@33.09,44.58 | Wielka Brytania;Indie;Irak;Turcja
+75 | Nowa Zelandia | europa | Mudros@39.88,25.27 > 40.00,25.90 > Zatoka Anzac@40.25,26.28 | Nowa Zelandia;Grecja;Turcja
+76 | Indie | swiat | Marsylia@43.28,5.35 > 40.50,7.00 > 38.00,10.60 > 36.30,13.00 > 35.00,17.50 > ~MED > ~MEDE > ~SUEZ > ~REDSEA > 12.00,47.00 > 12.50,52.00 > 17.00,58.50 > 21.50,61.00 > ~GULFIN > Basra@30.51,47.80 | Indie;Francja;Egipt;Irak
+77 | Wielka Brytania | afryka | Sollum@31.57,25.17 > 31.60,26.20 > Marsa Matruh@31.36,27.23 | Wielka Brytania;Egipt;Libia
+78 | Turcja | bliski-wschod | Ktezyfon@33.09,44.58 > Lajj@32.95,44.80 > Azizija@32.90,45.07 > Kut al-Amara@32.50,45.83 | Turcja;Wielka Brytania;Indie;Irak
+79 | Serbia | europa | Prisztina@42.67,21.17 > Peć@42.66,20.29 > Szkodra@42.07,19.51 > Lezhë@41.78,19.64 > Durrës@41.32,19.45 > Valona@40.47,19.49 | Serbia;Czarnogóra;Albania;Kosowo
+80 | Francja | europa | Krivolak@41.47,22.07 > Kosturino@41.40,22.70 > Gevgelija@41.14,22.50 > Saloniki@40.64,22.94 | Francja;Wielka Brytania;Bułgaria;Macedonia Północna;Grecja
+81 | Wielka Brytania | afryka | Marsa Matruh@31.35,27.23 > Wadi Hasheifat@31.15,26.95 > Wadi Senab@31.10,26.45 | Wielka Brytania;Egipt;Libia
+82 | Wielka Brytania | europa | Zatoka Suvla@40.36,26.25 > Zatoka Anzac@40.25,26.28 > 40.00,25.90 > Mudros@39.88,25.27 | Wielka Brytania;Australia;Nowa Zelandia;Turcja;Grecja
+83 | Wielka Brytania | afryka | Marsa Matruh@31.35,27.23 > Dżabal Medwa@31.28,27.12 > Wadi Majid@31.20,27.00 | Wielka Brytania;Egipt
+84 | Wielka Brytania | europa | Cape Helles@40.04,26.18 > 39.95,25.90 > Mudros@39.88,25.27 | Wielka Brytania;Francja;Turcja;Grecja

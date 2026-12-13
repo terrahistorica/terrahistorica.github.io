@@ -76,7 +76,11 @@ function zachowajWyglad(stare, nowe) {
     if (!s) continue;
     const pola = POLA_WYGLADU.filter(p => s[p] != null && o[p] == null);
     for (const p of pola) o[p] = s[p];
-    if (pola.length) ile++;
+    // Grubość ruchu/deportacji: import zawsze ustawia domyślną (zasady.json), więc starą, ustawioną wcześniej
+    // (np. dopasuj-wyglad.js albo edytorem) przenosimy, gdy różni się od świeżej domyślnej.
+    let grub = false;
+    if ((o.typ === 'ruch' || o.typ === 'deportacja') && s.grubosc != null && s.grubosc !== o.grubosc) { o.grubosc = s.grubosc; grub = true; }
+    if (pola.length || grub) ile++;
   }
   return ile;
 }

@@ -1,0 +1,50 @@
+# nr | strona | region | trasa | państwa
+1 | Rosja | europa | Wałka@57.77,26.02 > Ryga@56.95,24.11 | Rosja;Łotwa;Estonia
+2 | Rosja | europa | Charków@49.99,36.23 > Sumy@50.91,34.80 > Czernihów@51.49,31.29 > Kijów@50.45,30.52 | Rosja;Ukraina
+3 | Czechosłowacja | europa | Morawska Ostrawa@49.84,18.29 > Bogumin@49.90,18.36 > Karwina@49.86,18.54 > Cieszyn@49.75,18.63 > Skoczów@49.80,18.78 | Czechosłowacja;Polska
+4 | Biali | europa | Złatoust@55.17,59.67 > Ufa@54.74,55.97 > Bielebiej@54.12,54.13 > Bugulma@54.54,52.79 > Bugurusłan@53.66,52.43 | Rosja
+5 | Wielka Brytania | bliski-wschod | Merw@37.60,61.83 > Aszchabad@37.95,58.38 > Kuczan@37.10,58.50 > Meszhed@36.30,59.60 | Wielka Brytania;Turkmenistan;Iran
+6 | Australia | bliski-wschod | Moascar@30.58,32.31 > Zagazig@30.59,31.50 | Australia;Egipt
+7 | Nowa Zelandia | europa | Kolonia@50.94,6.96 > Bruksela@50.85,4.35 > Rouen@49.44,1.10 > Hawr@49.49,0.11 > 50.00,-1.00 > Southampton@50.90,-1.40 | Nowa Zelandia;Niemcy;Belgia;Francja;Wielka Brytania
+8 | Stany Zjednoczone | ameryki | Hampton Roads@37.00,-76.30 > 30.00,-76.00 > 24.50,-74.80 > 20.50,-73.80 > 19.70,-73.50 > 19.30,-73.20 > 18.80,-72.70 > Port-au-Prince@18.56,-72.35 | Stany Zjednoczone;Haiti
+9 | Grecja | europa | Odessa@46.48,30.73 > 46.10,30.40 > Akerman@46.19,30.34 | Grecja;Ukraina;Mołdawia;Rumunia
+10 | Polska | europa | Nancy@48.69,6.18 > Frankfurt nad Menem@50.11,8.68 > Drezno@51.05,13.74 > Kąkolewo@51.85,16.65 > Krotoszyn@51.69,17.43 > Ostrów Wielkopolski@51.65,17.81 > Warszawa@52.23,21.01 | Polska;Francja;Niemcy
+11 | Australia | swiat | Portsmouth@50.80,-1.10 > 50.40,-1.30 > 49.80,-4.00 > ~ATLGIB > ~MED > ~MEDE > ~SUEZ > ~REDSEA > Aden@12.78,45.03 > 12.00,52.00 > 10.50,58.00 > 7.00,72.00 > Kolombo@6.93,79.85 > 5.80,88.00 > ~MALACCA > Singapur@1.25,103.80 > ~SINGDARW > Darwin@-12.46,130.84 > ~DARWTHU > Thursday Island@-10.58,142.22 > ~THUBRIS > Townsville@-19.25,146.85 > -24.00,153.50 > Brisbane@-27.47,153.03 > Sydney@-33.86,151.21 | Australia;Wielka Brytania;Malta;Egipt;Jemen;Cejlon;Singapur;Indonezja
+12 | Polska | europa | Lida@53.89,25.30 > Oszmiana@54.42,25.93 > Wilno@54.69,25.28 | Polska;Litwa;Białoruś
+13 | Finlandia | europa | Rajakontu@61.40,31.30 > Witele@61.00,32.90 > Ołoniec@60.98,32.97 | Finlandia;Rosja
+14 | Australia | swiat | Portsmouth@50.80,-1.10 > 50.40,-1.30 > 49.80,-4.00 > ~ATLGIB > ~MED > ~MEDE > ~SUEZ > ~REDSEA > 12.00,47.00 > 12.00,52.00 > 10.50,58.00 > 7.00,72.00 > 5.90,80.00 > ~INDFREM > Fremantle@-32.06,115.74 > ~FREMSYD > Sydney@-33.86,151.21 | Australia;Wielka Brytania;Egipt;Cejlon
+15 | Rosja | europa | Bugurusłan@53.66,52.43 > Bugulma@54.54,52.79 > Bielebiej@54.12,54.13 > Ufa@54.74,55.97 | Rosja
+16 | Afganistan | azja | Bagh@34.12,71.10 > Landi Kotal@34.10,71.16 | Afganistan;Indie;Pakistan
+17 | Litwa | europa | Wiłkomierz@55.25,24.77 > Szyrwinty@55.05,24.95 > Giedrojcie@55.00,25.20 | Litwa;Niemcy
+18 | Indie | azja | Peszawar@34.01,71.58 > Dżamrud@34.00,71.37 > Landi Kotal@34.10,71.16 > Dakka@34.22,71.00 | Indie;Afganistan;Pakistan
+19 | Polska | europa | Przemyśl@49.78,22.77 > Gródek@49.65,23.65 > Lwów@49.84,24.03 > Stryj@49.26,23.85 > Halicz@49.12,24.72 > Stanisławów@48.92,24.71 | Polska;Ukraina
+20 | Grecja | bliski-wschod | Pireus@37.94,23.64 > 37.90,24.40 > 38.00,26.20 > 38.40,26.60 > Smyrna@38.43,27.14 | Grecja;Turcja
+21 | Węgry | europa | Miskolc@48.10,20.78 > Koszyce@48.72,21.26 > Preszów@49.00,21.24 | Węgry;Czechosłowacja;Słowacja
+22 | Estonia | europa | Võru@57.84,27.00 > Petseri@57.82,27.62 > Psków@57.82,28.33 | Estonia;Rosja
+23 | Indie | azja | Wana@32.30,69.57 > Mir Ali Khel@31.95,69.62 > Fort Sandeman@31.35,69.45 | Indie;Pakistan;Afganistan
+24 | Indie | azja | Peszawar@34.01,71.58 > Kohat@33.59,71.44 > Thal@33.37,70.55 | Indie;Pakistan;Afganistan
+25 | Ukraina | europa | Czortków@49.02,25.80 > Buczacz@49.06,25.40 > Brzeżany@49.44,24.94 | Ukraina;Polska
+26 | Stany Zjednoczone | ameryki | El Paso@31.78,-106.44 > Rio Grande@31.755,-106.46 > Ciudad Juárez@31.70,-106.48 | Stany Zjednoczone;Meksyk
+27 | Estonia | europa | Cēsis@57.31,25.27 > Inčukalns@57.10,24.69 > Jugla@56.99,24.27 > Ryga@56.95,24.11 | Estonia;Łotwa
+28 | Węgry | europa | Preszów@49.00,21.24 > Koszyce@48.72,21.26 > Miskolc@48.10,20.78 | Węgry;Czechosłowacja;Słowacja
+29 | Polska | europa | Brzeżany@49.44,24.94 > Tarnopol@49.55,25.59 > Zbrucz@49.62,26.10 | Polska;Ukraina
+30 | Biali | europa | Donbas@48.00,37.80 > Charków@49.99,36.23 > Kursk@51.73,36.19 > Orzeł@52.97,36.07 | Rosja;Ukraina
+31 | Ukraina | europa | Czortków@49.02,25.80 > Husiatyń@49.12,26.18 > Podole@49.20,27.00 | Ukraina;Polska
+32 | Rumunia | europa | Oradea@47.07,21.92 > Szolnok@47.17,20.20 > Budapeszt@47.50,19.04 | Rumunia;Węgry
+33 | Polska | europa | Baranowicze@53.13,26.02 > Stołpce@53.48,26.73 > Mińsk@53.90,27.56 | Polska;Białoruś
+34 | Ukraina | europa | Kamieniec Podolski@48.68,26.58 > Winnica@49.23,28.47 > Fastów@50.08,29.92 > Kijów@50.45,30.52 | Ukraina
+35 | Wielka Brytania | europa | Koivisto@60.20,28.80 > 60.00,29.40 > Kronsztad@59.99,29.77 | Wielka Brytania;Rosja;Finlandia
+36 | Litwa | europa | Jeziorosy@55.73,26.25 > Smalvos@55.88,26.25 > Iłłukszte@55.99,26.34 > Dźwina@56.10,26.40 | Litwa;Łotwa
+37 | Wielka Brytania | europa | Archangielsk@64.54,40.54 > 65.30,38.50 > Kiem@64.95,34.60 > Murmańsk@68.97,33.09 > 70.60,32.00 > 71.20,15.00 > 66.00,5.00 > 60.00,0.00 > 56.50,-1.80 | Wielka Brytania;Rosja;Norwegia
+38 | Włochy | europa | Ronchi@45.83,13.51 > Triest@45.65,13.78 > Postojna@45.77,14.21 > Fiume@45.33,14.44 | Włochy;Słowenia;Chorwacja
+39 | Biali | europa | Jelgawa@56.65,23.72 > Olaine@56.78,23.94 > Ryga@56.95,24.11 | Łotwa;Niemcy;Rosja
+40 | Biali | europa | Narwa@59.38,28.20 > Gatczyna@59.57,30.12 > Krasne Sioło@59.73,30.09 > Carskie Sioło@59.72,30.40 > Pułkowo@59.77,30.32 | Rosja;Estonia
+41 | Chiny | chiny | Kałgan@40.77,114.88 > Erlian@43.65,111.97 > Urga@47.92,106.92 | Chiny;Mongolia
+42 | Wielka Brytania | afryka | Southampton@50.90,-1.40 > 50.30,-1.50 > 49.80,-4.00 > ~ATLGIB > ~MED > ~MEDE > ~SUEZ > ~REDSEA > Aden@12.78,45.03 > Berbera@10.44,45.01 | Wielka Brytania;Egipt;Jemen;Somalia
+43 | Francja | bliski-wschod | Aleppo@36.20,37.15 > Antep@37.06,37.38 | Francja;Turcja;Syria
+44 | Łotwa | europa | Ryga@56.95,24.05 > Olaine@56.78,23.94 > Jelgawa@56.65,23.72 | Łotwa;Niemcy
+45 | Polska | europa | Tajga@56.07,85.62 > Klukwiennaja@56.20,87.60 > Krasnojarsk@56.01,92.85 | Polska;Rosja
+46 | Ukraina | europa | Jelizawetgrad@48.51,32.26 > Zołotonosza@49.68,32.04 > Jampol@48.23,28.27 | Ukraina
+47 | Czechosłowacja | azja | Irkuck@52.29,104.30 > Czyta@52.03,113.50 > Harbin@45.75,126.64 > Władywostok@43.12,131.89 | Czechosłowacja;Rosja;Chiny
+48 | Rosja | azja | Kazalinsk@45.77,62.10 > Czimbaj@42.95,59.77 > Chiwa@41.38,60.36 | Rosja;Chiwa;Uzbekistan;Turkmenistan;Kazachstan
+49 | Indie | azja | Tank@32.22,70.38 > Ahnai Tangi@32.20,69.95 > Barari Tangi@32.40,69.80 | Indie;Pakistan

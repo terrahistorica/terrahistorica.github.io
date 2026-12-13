@@ -38,6 +38,12 @@ Rodzaj ruchu zmienia wygląd strzałki: **wzór linii** (ciągła, kreskowana, k
 | `inwazja-pelnoskalowa` | Inwazja pełnoskalowa | linia ciągła, masywny grot z poprzeczką frontu |
 | `wkroczenie` | Wkroczenie bez walki | linia ciągła, otwarty grot |
 | `wielkie-natarcie` | Wielkie natarcie | linia ciągła, pełny grot z otwartą strzałką za nim (większe niż zwykłe `natarcie`) |
+| `szlak-morski` | Szlak handlowy morski | długie kreski, skrzynka towaru na końcu |
+| `szlak-ladowy` | Szlak handlowy lądowy | kreska i kropka, skrzynka towaru na końcu |
+| `kolej` | Kolej / magistrala | linia ciągła z ciemnymi „podkładami” (nakładka), stacja na końcu |
+| `rurociag` | Rurociąg / gazociąg | linia ciągła z ciemnym rdzeniem (nakładka), kropla na końcu |
+
+Ostatnie cztery rodzaje służą warstwie **Gospodarka** (menu **Warstwy**), ale można ich używać też w zwykłych ruchach.
 
 Ruch bez rodzaju to zwykła strzałka (jak dotychczas). Dokładny opis każdego rodzaju pokazuje się po najechaniu na miniaturę i pod siatką.
 
@@ -81,8 +87,14 @@ Wszystko jest w `wspolne/ruchy.js`. Każdy rodzaj to wpis:
   nazwa: 'Odwrót / wycofanie',
   opis: 'kreskowana z otwartym grotem: odwrót, wycofanie wojsk',
   kreska: [2.2, 1.6],   // [kreska, przerwa, kreska, przerwa…] w wielokrotnościach grubości linii; null = ciągła
-  grot: 'otwarty'       // pelny | otwarty | podwojny | potrojny | pusty | poprzeczka | kolo | romb | krzyzyk | pelny-otwarty | front
+  grot: 'otwarty'       // pelny | otwarty | podwojny | potrojny | pusty | poprzeczka | kolo | romb | krzyzyk | pelny-otwarty | front | towar | kropla | stacja
 }
+```
+
+Opcjonalne pole `nakladka` rysuje na linii drugą, węższą linię (tak powstają „podkłady” kolei i rdzeń rurociągu):
+
+```js
+nakladka: { kolor: '#0c0f1f', szer: 0.5, kreska: [1.2, 1.2] }   // szer – ułamek grubości linii; kreska jak wyżej, null = ciągła
 ```
 
 - Nowy rodzaj: skopiuj wpis, nadaj mu nowy klucz (małe litery, cyfry, myślniki), zmień pola. Pojawi się w siatce po odświeżeniu (**Ctrl+F5**).

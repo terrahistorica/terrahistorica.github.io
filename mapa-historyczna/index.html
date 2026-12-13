@@ -12,6 +12,7 @@
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="https://unpkg.com/@turf/turf@6.5.0/turf.min.js"></script>
+  <script src="../wspolne/potencjal.js"></script>
   <script src="../wspolne/silnik.js"></script>
   <script>
     MojaMapa.start({
@@ -21,6 +22,10 @@
       naglowek: 'link',
       organizacje: [],
       organizacjePlik: 'dane/organizacje.json',
+      warstwyObiektow: 'dane/gospodarka.json',   // menu „Warstwy” → Gospodarka (złoża, fabryki, elektrownie, szlaki, koleje, rurociągi);
+                                                 // plik generuje narzedzia/robocze/gospodarka.js
+      potencjal: 'dane/potencjal.json',          // przycisk „📊 Potencjał” obok „Warstwy” (lata z pliku, na razie 1939–1943);
+                                                 // plik generuje narzedzia/robocze/potencjal.js z arkusza xlsx
       zakladki: ['malowanie', 'konflikt', 'punkty'],
       lata: {
         od: 1900, do: 2019, start: 1900, plik: 'lata/{rok}.geojson',

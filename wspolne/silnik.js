@@ -117,6 +117,10 @@
     organizacje: null,             // null = wszystkie domyślne, [] = żadne
     wlasneOrganizacje: {},
     warstwyDanych: [],             // dodatkowe warstwy linii z plików
+    warstwyObiektow: null,         // plik z warstwami obiektów (np. 'dane/gospodarka.json'): { warstwy: [...], obiekty: [...] } –
+                                   // znaczniki i ruchy włączane w menu „Warstwy”, z danymi w dymku (pole "gospodarka")
+    potencjal: null,               // plik porównania potencjału państw (np. 'dane/potencjal.json' z narzedzia/robocze/potencjal.js):
+                                   // przycisk „📊 Potencjał” obok „Warstwy”, widoczny w latach, które ma plik; okno rysuje wspolne/potencjal.js
     szlaki: null,                  // plik z domyślnymi, edytowalnymi szlakami
     koloryPanstw: null,            // plik z domyślnymi wypełnieniami państw ({ kraje: { kod: styl } }), wczytywany raz,
                                    // gdy mapa w tej przeglądarce nie ma jeszcze żadnych wypełnień państw
@@ -209,11 +213,32 @@
       `<polyline points="1.5,3.5 7.5,11 1.5,18.5" fill="none" stroke="${k}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`,
     // masywny pełny grot z szeroką poprzeczką frontu za nim: pełnoskalowa inwazja
     front: k => `<polygon points="8.5,0.5 21.5,11 8.5,21.5" fill="${k}"/>` +
-      `<rect x="1.5" y="1" width="4.4" height="20" rx="1.4" fill="${k}"/>`
+      `<rect x="1.5" y="1" width="4.4" height="20" rx="1.4" fill="${k}"/>`,
+    // skrzynia z małym grotem: szlak handlowy, przewóz towarów
+    towar: k => `<rect x="1.5" y="4" width="13" height="14" rx="1.6" fill="${k}"/>` +
+      `<path d="M3.5 8.6 H12.5 M3.5 13.4 H12.5" stroke="#0c0f1f" stroke-width="1.4"/>` +
+      `<polygon points="15.5,5 21.5,11 15.5,17" fill="${k}"/>`,
+    // kropla skierowana do przodu: rurociąg (ropa, gaz)
+    kropla: k => `<path d="M21.5 11 C16.5 6.6 12.6 3.4 8 3.4 A7.6 7.6 0 0 0 8 18.6 C12.6 18.6 16.5 15.4 21.5 11 Z" fill="${k}"/>` +
+      `<circle cx="8" cy="11" r="2.6" fill="#0c0f1f"/>`,
+    // kółko z jasnym środkiem: stacja końcowa linii kolejowej
+    stacja: k => `<circle cx="11" cy="11" r="7" fill="#ffffff" stroke="${k}" stroke-width="3.6"/>`
   };
   const grotRuchu = (rodzaj, kolor) => (GROTY_RUCHOW[katalogRuchow()[rodzaj]?.grot] ?? GROTY_RUCHOW.pelny)(kolor);
   // Wzór linii rodzaju ruchu dla danej grubości (null = ciągła). Końce linii są zaokrąglone, więc kreska ma
   // „długość − grubość”, a przerwa „przerwa + grubość” – dzięki temu widoczne kreski i przerwy mają zadane proporcje.
+  // Nakładka rodzaju ruchu (pole "nakladka" w wspolne/ruchy.js): druga, węższa linia rysowana na wierzchu –
+  // np. ciemne kreski na linii kolejowej albo ciemny środek rury. { kolor, szer (ułamek grubości), kreska (wielokrotności
+  // grubości, końce proste) } – zwraca { kolor, grubosc, kreska } dla danej grubości linii albo null.
+  function nakladkaRodzaju(rodzaj, grubosc) {
+    const n = katalogRuchow()[rodzaj]?.nakladka;
+    if (!n) return null;
+    const g = Math.max(1, grubosc * (n.szer ?? 0.5));
+    return {
+      kolor: n.kolor ?? '#0c0f1f', grubosc: +g.toFixed(1),
+      kreska: Array.isArray(n.kreska) && n.kreska.length >= 2 ? n.kreska.map(v => +(v * grubosc).toFixed(1)).join(' ') : null
+    };
+  }
   function kreskaRodzaju(rodzaj, grubosc) {
     const wzor = katalogRuchow()[rodzaj]?.kreska;
     if (!Array.isArray(wzor) || wzor.length < 2) return null;
@@ -224,8 +249,10 @@
   function svgRodzajuRuchu(rodzaj, szer = 56, wys = 22, grubosc = 2.6) {
     const r = Math.min(wys - 2, Math.round(10 + grubosc * 2)), y = wys / 2;
     const kreska = (rodzaj && kreskaRodzaju(rodzaj, grubosc)) || '';
+    const nak = rodzaj ? nakladkaRodzaju(rodzaj, grubosc * 1.5) : null;
     return `<svg class="rz" width="${szer}" height="${wys}" viewBox="0 0 ${szer} ${wys}" aria-hidden="true">` +
-      `<line x1="3" y1="${y}" x2="${szer - r / 2 - 2}" y2="${y}" stroke="currentColor" stroke-width="${grubosc}" stroke-linecap="round"${kreska ? ` stroke-dasharray="${kreska}"` : ''}/>` +
+      `<line x1="3" y1="${y}" x2="${szer - r / 2 - 2}" y2="${y}" stroke="currentColor" stroke-width="${nak ? grubosc * 1.5 : grubosc}" stroke-linecap="round"${kreska ? ` stroke-dasharray="${kreska}"` : ''}/>` +
+      (nak ? `<line x1="5" y1="${y}" x2="${szer - r / 2 - 4}" y2="${y}" stroke="${nak.kolor}" stroke-width="${nak.grubosc}"${nak.kreska ? ` stroke-dasharray="${nak.kreska}"` : ''}/>` : '') +
       `<svg x="${szer - r - 2}" y="${y - r / 2}" width="${r}" height="${r}" viewBox="0 0 22 22">${grotRuchu(rodzaj, 'currentColor')}</svg></svg>`;
   }
   // Siatka wyboru rodzaju ruchu: pierwszy przycisk = zwykła strzałka. Przyciski mają data-rodzaj-ruchu (pusty = zwykła strzałka);
@@ -417,7 +444,10 @@
 
       <div id="warstwy">
         <div id="warstwy-lista" class="panel" hidden></div>
-        <button id="warstwy-przycisk">☰ Warstwy</button>
+        <div class="warstwy-rzad">
+          <button id="warstwy-przycisk">☰ Warstwy</button>
+          ${gdy(cfg.potencjal, '<button type="button" id="potencjal-przycisk" hidden>📊 Potencjał<span class="tylko-szeroki"> państw</span></button>')}
+        </div>
       </div>`);
 
     if (!document.getElementById('map')) document.body.insertAdjacentHTML('beforeend', '<div id="map"></div>');
@@ -1140,7 +1170,7 @@
     // zapamiętane, żeby zestaw dało się pokazać także wtedy, gdy plik z obiektem nie jest jeszcze wczytany.
     // Gotowe zestawy przychodzą z indeksu obiektów (lista "zestawy") i są tylko do odczytu.
     // Gdy włączony jest jakiś zestaw, mapa pokazuje wyłącznie obiekty z włączonych zestawów (w ich latach),
-    // bez względu na przełączniki kategorii i filtr państwa w panelu po prawej.
+    // bez względu na przełączniki kategorii i filtr państwa w panelu po prawej (wyjątek: rodzaje terytorialne, patrz widoczny()).
     function gotoweZestawy() {
       if (!GOTOWE?.zestawy?.length) return [];
       return (zestawyZPliku ??= GOTOWE.zestawy.filter(z => z?.id != null).map(z => ({
@@ -1175,9 +1205,52 @@
     const rodzajObiektu = s => (s.zajecie ? 'zajecie' : typObiektu(s));
     const rodzajWlaczony = s => widokObiektow.rodzaje[rodzajObiektu(s)] !== false;
 
-    const widoczny = s => rodzajWlaczony(s) && (trybZestawow()
-      ? !zastapiony(s) && wZestawach(s) && wRoku(s)
+    // Włączony zestaw filtruje mapę, ale rodzaje terytorialne – „Kolonie i inne obszary” oraz „Terytoria przejęte” (aneksje,
+    // okupacje, kontrole wojskowe) – zostają cały czas włączone: ich obiekty (w bieżącym roku) są widoczne niezależnie od zestawów,
+    // kategorii i filtra państwa, więc tło terytorialne nie znika po włączeniu zestawu.
+    const RODZAJE_TERYTORIALNE = new Set(['obszar', 'zajecie']);
+    // Obiekty warstw (np. gospodarka: złoża, fabryki, szlaki) pokazuje przełącznik warstwy w menu „Warstwy” – niezależnie
+    // od zestawów, rodzajów, kategorii i filtra państwa w panelu „Obiekty na mapie” (w panelu ich nie ma)
+    const aktywneWarstwyObiektow = new Set(pamiec.czytaj(`${KLUCZ}-warstwy-obiektow`, []));
+    const przyciskiWarstwObiektow = new Map();     // id warstwy ('*' = cała grupa) -> przycisk w menu „Warstwy”
+    const widoczny = s => s.warstwa ? aktywneWarstwyObiektow.has(s.warstwa) && wRoku(s) && !zastapiony(s) : rodzajWlaczony(s) && (trybZestawow()
+      ? !zastapiony(s) && wRoku(s) && (RODZAJE_TERYTORIALNE.has(rodzajObiektu(s)) || wZestawach(s))
       : wlaczonyWPanelu(s) && wRoku(s) && pasujeDoPanstwa(s));
+
+    // ---------- Dane obiektów warstw (pole "gospodarka") ----------
+    // "gospodarka": lista okresów [{ od, do, wielkosc, produkcja, kto, odbiorcy: [[nazwa, %], …], wskazniki: [[nazwa, wartość], …], uwaga }]
+    // (albo jeden taki obiekt). Pokazywany jest okres obejmujący bieżący rok. Etykiety pól daje definicja warstwy ("etykiety").
+    const WARSTWY_OBIEKTOW = new Map();     // id warstwy -> definicja z pliku warstw
+    const ETYKIETY_DOMYSLNE = { wielkosc: 'Wielkość', produkcja: 'Produkcja', kto: 'Eksploatuje', odbiorcy: 'Odbiorcy', wskazniki: 'Inne wskaźniki' };
+    function okresDanych(s) {
+      const g = s.zrodlo?.gospodarka;
+      if (!g) return null;
+      const okresy = Array.isArray(g) ? g : [g];
+      const r = biezacyRok;
+      return okresy.find(o => r == null || ((o.od ?? -Infinity) <= r && r <= (o.do ?? Infinity)))
+        ?? okresy.reduce((naj, o) => (r != null && Math.abs((o.od ?? r) - r) < Math.abs((naj.od ?? r) - r) ? o : naj), okresy[0]);
+    }
+    // Treść danych (bez nazwy): tabelka pól, odbiorcy z paskami udziałów, wskaźniki
+    function htmlDanychWarstwy(s) {
+      const d = okresDanych(s);
+      if (!d) return '';
+      const et = { ...ETYKIETY_DOMYSLNE, ...(WARSTWY_OBIEKTOW.get(s.warstwa)?.etykiety ?? {}) };
+      const pola = ['wielkosc', 'produkcja', 'kto'].filter(k => d[k]).map(k => `<dt>${esc(et[k])}</dt><dd>${esc(d[k])}</dd>`).join('');
+      const odbiorcy = (d.odbiorcy ?? []).filter(o => Array.isArray(o) && o.length >= 2);
+      const naj = Math.max(1, ...odbiorcy.map(([, p]) => Number(p) || 0));
+      const htmlOdbiorcow = odbiorcy.length ? `<div class="dg-sekcja">${esc(et.odbiorcy)}</div><div class="dg-odbiorcy">${odbiorcy.map(([n, p]) =>
+        `<span class="dg-n">${esc(n)}</span><span class="dg-pasek"><i style="width:${Math.round((Number(p) || 0) / naj * 100)}%"></i></span><span class="dg-p">${typeof p === 'number' ? `${p}%` : esc(p)}</span>`).join('')}</div>` : '';
+      const wskazniki = (d.wskazniki ?? []).filter(w => Array.isArray(w) && w.length >= 2);
+      const htmlWsk = wskazniki.length ? `<div class="dg-sekcja">${esc(et.wskazniki)}</div><dl class="dg-pola">${wskazniki.map(([n, w]) => `<dt>${esc(n)}</dt><dd>${esc(w)}</dd>`).join('')}</dl>` : '';
+      const okres = d.od != null || d.do != null ? `dane dla lat ${d.od ?? '…'}–${d.do ?? '…'}` : '';
+      return `${pola ? `<dl class="dg-pola">${pola}</dl>` : ''}${htmlOdbiorcow}${htmlWsk}` +
+        `<div class="dg-stopka">${esc([okres, d.uwaga ?? 'wartości przybliżone'].filter(Boolean).join(' · '))}</div>`;
+    }
+    function dymekWarstwy(s) {
+      const def = WARSTWY_OBIEKTOW.get(s.warstwa);
+      return `<div class="dg"><div class="dg-tytul">${esc(nazwaObiektu(s))}</div>` +
+        `${def ? `<div class="dg-warstwa">${esc(def.ikona ?? '')} ${esc(def.nazwa ?? '')}</div>` : ''}${htmlDanychWarstwy(s)}</div>`;
+    }
 
     // Obiekt o danym id (własny albo gotowy z wczytanego już pliku); gotowy obiekt zastąpiony własną kopią – kopia
     function znajdzObiekt(id) {
@@ -1637,6 +1710,7 @@
     async function wczytajRok(rok) {
       if (rok !== biezacyRok) biezacyKwartal = 0;     // nowy rok zawsze zaczyna od widoku całego roku (I–IV)
       biezacyRok = rok;
+      document.dispatchEvent(new CustomEvent('mojamapa:rok', { detail: { rok } }));   // np. przycisk „📊 Potencjał” (wspolne/potencjal.js)
       odswiezKwartaly();
       przerysujObiekty();
       const adres = cfg.lata.plik.replace('{rok}', rok);
@@ -1700,7 +1774,8 @@
       const st = wr ? { ...s.styl, kolor: wr.kolor, grubosc: wr.grubosc } : s.styl;
       const kolor = kolorZNasyceniem(st.kolor, st.nasycenie);
       const zazn = wybrany?.id === s.id;
-      const dymek = esc(nazwaObiektu(s));
+      const dymek = s.warstwa ? dymekWarstwy(s) : esc(nazwaObiektu(s));
+      const opcjeDymka = s.warstwa ? { ...DYMEK, className: 'dymek-obiektu dymek-gosp' } : DYMEK;
       // Obszary leżą niżej; linie (ruchy, deportacje, szlaki) mają własną warstwę nad nimi, żeby obszar
       // ich nie przykrywał – ani wizualnie, ani przy najechaniu i kliknięciu
       const wspolne = s.typ === 'teren' ? { pane: 'ksztalty', renderer: rendKsztalty } : { pane: 'linie', renderer: rendLinie };
@@ -1728,7 +1803,8 @@
         // Linia (ruch wojsk, deportacja albo szlak): widoczna linia + szeroka, niewidoczna linia nad nią,
         // która powiększa pole najechania i kliknięcia. Deportacja to łańcuch kropek z otwartym grotem.
         const pts = przesun(s.pkt, dx);
-        const klasa = s.typ === 'szlak' ? 'szlak-linia' : '';
+        // obiekt warstwy (włączonej w menu „Warstwy”) widać też przy małym przybliżeniu (cfg.obiektyOdZoomu)
+        const klasa = [s.typ === 'szlak' ? 'szlak-linia' : '', s.warstwa ? 'obiekt-warstwy' : ''].filter(Boolean).join(' ');
         // Rodzaj ruchu wojsk (wspolne/ruchy.js) decyduje o wzorze linii i grocie; bez rodzaju – zwykła strzałka
         const rodzajRuchu = wr?.rodzaj || null;
         const kreska = deportacja ? `0.1 ${st.grubosc * 2 + 4}`
@@ -1746,11 +1822,19 @@
           ...wspolne, className: klasa,
           color: kolor, opacity: 0, weight: Math.max(18, st.grubosc + 14), lineCap: 'round', lineJoin: 'round'
         });
+        // nakładka rodzaju ruchu (np. podkłady kolejowe, środek rury) – nad linią, pod polem najechania
+        const nak = rodzajRuchu ? nakladkaRodzaju(rodzajRuchu, st.grubosc) : null;
+        const linia2 = nak && L.polyline(pts, {
+          ...wspolne, interactive: false, className: klasa,
+          color: nak.kolor, weight: nak.grubosc, opacity: 0.95, lineCap: 'butt', lineJoin: 'round', dashArray: nak.kreska
+        });
         pole.on('click', e => klikKsztaltu(s, e, dx));
         pole.on('mouseover', () => linia.setStyle({ weight: st.grubosc + 2 }));
         pole.on('mouseout', () => linia.setStyle({ weight: st.grubosc }));
-        pole.bindTooltip(dymek, DYMEK);
-        warstwy.push(linia.addTo(map), pole.addTo(map));
+        pole.bindTooltip(dymek, opcjeDymka);
+        warstwy.push(linia.addTo(map));
+        if (linia2) warstwy.push(linia2.addTo(map));
+        warstwy.push(pole.addTo(map));
 
         if ((s.typ === 'strzalka' || deportacja) && pts.length >= 2) {
           const [a, b] = pts.slice(-2);
@@ -1761,7 +1845,7 @@
           const glowa = L.marker(b, {
             interactive: false,
             icon: L.divIcon({
-              className: 'strzalka-glowa',
+              className: s.warstwa ? 'strzalka-glowa obiekt-warstwy' : 'strzalka-glowa',
               iconSize: [r, r],
               iconAnchor: [r / 2, r / 2],
               html: `<svg width="${r}" height="${r}" viewBox="0 0 22 22" style="transform:rotate(${katStrzalki(a, b)}deg)">${grot}</svg>`
@@ -2210,24 +2294,25 @@
     // ---------- Znaczniki ----------
     // Znacznik z powiększonym polem klikalności: widoczne kółko (albo symbol) + większe, przezroczyste kółko nad nim.
     // symbol = klucz z wspolne/symbole.js (rysowany w kolorze wyglad.fillColor), rozmiar = mnożnik wielkości.
-    function dodajZnacznik(grupa, latlng, wyglad, { dymek, klik, popup, symbol = null, rozmiar = 1 } = {}) {
+    // klasa = dodatkowa klasa CSS (np. 'obiekt-warstwy'), klasaDymka = dodatkowa klasa dymka (np. 'dymek-gosp')
+    function dodajZnacznik(grupa, latlng, wyglad, { dymek, klik, popup, symbol = null, rozmiar = 1, klasa = '', klasaDymka = '' } = {}) {
       let kolko, powieksz, polowa;
       if (symbol) {
         const px = Math.round(rozmiarSymbolu() * rozmiar);
         polowa = px / 2;
         kolko = L.marker(latlng, {
           pane: 'punkty', interactive: false, keyboard: false,
-          icon: L.divIcon({ className: 'symbol-znacznika', iconSize: [px, px], html: svgSymbolu(symbol, wyglad.fillColor, px) })
+          icon: L.divIcon({ className: `symbol-znacznika${klasa ? ` ${klasa}` : ''}`, iconSize: [px, px], html: svgSymbolu(symbol, wyglad.fillColor, px) })
         });
         powieksz = tak => kolko.getElement()?.classList.toggle('najechany', tak);
       } else {
         const promien = (wyglad.radius ?? 7) * rozmiar;
         polowa = promien;
-        kolko = L.circleMarker(latlng, { pane: 'punkty', ...wyglad, radius: promien, interactive: false });
+        kolko = L.circleMarker(latlng, { pane: 'punkty', ...wyglad, radius: promien, interactive: false, ...(klasa ? { className: klasa } : {}) });
         powieksz = tak => kolko.setRadius(promien + (tak ? 2 : 0));
       }
-      const pole = L.circleMarker(latlng, { pane: 'punkty', radius: Math.max(15, polowa + 4), stroke: false, fillColor: '#000', fillOpacity: 0 });
-      if (dymek) pole.bindTooltip(dymek, { direction: 'top', offset: [0, -Math.max(10, polowa + 2)], className: 'dymek-obiektu' });
+      const pole = L.circleMarker(latlng, { pane: 'punkty', radius: Math.max(15, polowa + 4), stroke: false, fillColor: '#000', fillOpacity: 0, ...(klasa ? { className: klasa } : {}) });
+      if (dymek) pole.bindTooltip(dymek, { direction: 'top', offset: [0, -Math.max(10, polowa + 2)], className: `dymek-obiektu${klasaDymka ? ` ${klasaDymka}` : ''}` });
       if (popup) pole.bindPopup(popup);
       if (klik) pole.on('click', klik);
       pole.on('mouseover', () => powieksz(true));
@@ -2307,7 +2392,9 @@
         const kopie = KOPIE.map(dx => ({
           dx,
           ...dodajZnacznik(grupaPunktow, [p.lat, p.lng + dx], wyglad, {
-            dymek: esc(nazwaObiektu(p)),
+            dymek: p.warstwa ? dymekWarstwy(p) : esc(nazwaObiektu(p)),
+            klasa: p.warstwa ? 'obiekt-warstwy' : '',
+            klasaDymka: p.warstwa ? 'dymek-gosp' : '',
             symbol: w.symbol,
             rozmiar: w.rozmiar,
             klik: e => {
@@ -2439,6 +2526,7 @@
       const T = TYPY_OBIEKTOW[typObiektu(s)];
       const z = s.zrodlo ?? s;
       const kat = s.staly ? GOTOWE?.kategorie.find(k => k.id === s.kat) : null;
+      const defWarstwy = s.warstwa ? WARSTWY_OBIEKTOW.get(s.warstwa) : null;
       const meta = [];
       if (z.data) meta.push(['Data', z.data]);
       else if (s.rok != null) meta.push(['Lata', s.rokDo != null && s.rokDo !== s.rok ? `${s.rok}–${s.rokDo}` : String(s.rok)]);
@@ -2447,7 +2535,10 @@
         meta.push(['Zależność', `${nazwaKraju(s.zajecie.wladca)} – ${RODZAJE_ZAJECIA[s.zajecie.rodzaj].opis}`]);
       }
       if (z.strona) meta.push([{ deportacja: 'Sprawca', ruch: 'Strona konfliktu' }[typObiektu(s)] ?? 'Strona', z.strona]);
-      if (typObiektu(s) === 'ruch') {
+      if (typObiektu(s) === 'ruch' && s.warstwa) {
+        const rodzajRuchu = wygladRuchu(s).rodzaj;
+        if (rodzajRuchu && !edytorOtwarty) meta.push(['Rodzaj', katalogRuchow()[rodzajRuchu].nazwa]);
+      } else if (typObiektu(s) === 'ruch') {
         const rodzajRuchu = wygladRuchu(s).rodzaj;
         if (rodzajRuchu && !edytorOtwarty) meta.push(['Rodzaj ruchu', katalogRuchow()[rodzajRuchu].nazwa]);   // przy otwartym edytorze rodzaj pokazuje sekcja „Wygląd ruchu”
         if (z.rodzajDzialan) meta.push(['Rodzaj działań wojskowych', z.rodzajDzialan]);
@@ -2461,14 +2552,16 @@
       const opisDokumentu = String(dokument?.tekst ?? '').trim();
       const edycja = !s.staly && edytorOtwarty;
       // Gotowy ruch wojsk ma dwie karty: „Opis” (data, strona, rodzaj działań, trasa, cel, rezultat, opis) i „Szczegóły” (6 pól: dowodzenie, siły, teren, warunki, przygotowanie)
-      const szczegoly = typObiektu(s) === 'ruch' && (s.staly || z.szczegoly)
+      const szczegoly = typObiektu(s) === 'ruch' && !s.warstwa && (s.staly || z.szczegoly)
         ?SZCZEGOLY_RUCHU.map(([k, nazwa, jedn]) => [nazwa, wartoscSzczegolu(z.szczegoly?.[k], jedn)]) : null;
       if (idZakladkiOkna !== s.id) { idZakladkiOkna = s.id; zakladkaOkna = 'opis'; }
       const naSzczegolach = Boolean(szczegoly) && zakladkaOkna === 'szczegoly';
 
       okno.innerHTML = `
         <div class="oo-pasek">
-          <span class="oo-typ"><span class="oo-ikona">${znaczekOkna(s)}</span>${T.ikona} ${T.jeden} · ${esc(kat ? kat.nazwa : 'Moje obiekty')}</span>
+          <span class="oo-typ"><span class="oo-ikona">${znaczekOkna(s)}</span>${defWarstwy
+            ? `${esc(defWarstwy.ikona ?? '')} ${esc(defWarstwy.nazwa ?? '')} · ${esc(defWarstwy.grupa ?? 'Warstwa')}`
+            : `${T.ikona} ${T.jeden} · ${esc(kat ? kat.nazwa : 'Moje obiekty')}`}</span>
           <button class="btn" data-akcja="zamknij" title="Zamknij (Esc)">✕</button>
         </div>
         <h2>${esc(nazwaObiektu(s))}</h2>
@@ -2480,6 +2573,7 @@
           ${gdy(meta.length, `<dl class="oo-meta">${meta.map(([n, w]) => `<dt>${esc(n)}</dt><dd>${esc(w)}</dd>`).join('')}</dl>`)}
           ${gdy(edytorOtwarty && s.lat != null, blokWygladu(s))}
           ${gdy(edytorOtwarty && s.typ === 'strzalka', blokWygladuRuchu(s))}
+          ${gdy(s.warstwa && okresDanych(s), `<div class="dg dg-okno">${s.warstwa ? htmlDanychWarstwy(s) : ''}</div>`)}
           <div class="oo-opis">
             ${opis ? akapity(opis) : ''}
             ${opisDokumentu ? `${akapity(opisDokumentu)}<p><small>${esc(dokument.plik)}, s. ${esc(dokument.strona)}</small></p>` : ''}
@@ -3025,7 +3119,7 @@
 
       // Obiekty bieżącego roku (obszar bez geometrii w tym roku nie trafia do listy)
       const wlasneWRoku = () => [...stan.punkty, ...stan.ksztalty].filter(wRoku);
-      const gotoweWRoku = () => [...gotoweZnaczniki, ...gotoweKsztalty].filter(s => wRoku(s) && !(s.auto && !s.wiele) && !zastapiony(s));
+      const gotoweWRoku = () => [...gotoweZnaczniki, ...gotoweKsztalty].filter(s => !s.warstwa && wRoku(s) && !(s.auto && !s.wiele) && !zastapiony(s));
 
       // Obiekty widoczne w bieżącym roku (i pasujące do wybranego państwa), pogrupowane:
       // kategoria nadrzędna → kategoria → typ → lista. „Moje obiekty” są osobną kategorią na górze.
@@ -3219,7 +3313,7 @@
         infoZestawow.hidden = !wlaczoneZ.length;
         if (wlaczoneZ.length) {
           infoZestawow.replaceChildren(
-            el('span', { textContent: `Mapa pokazuje tylko obiekty z zestaw${wlaczoneZ.length > 1 ? 'ów' : 'u'}: ${wlaczoneZ.map(z => `„${z.nazwa}”`).join(', ')}. Przełączniki poniżej zaczną działać po wyłączeniu zestawów.` }),
+            el('span', { textContent: `Mapa pokazuje tylko obiekty z zestaw${wlaczoneZ.length > 1 ? 'ów' : 'u'}: ${wlaczoneZ.map(z => `„${z.nazwa}”`).join(', ')} (oraz kolonie, okupacje i inne obszary). Przełączniki poniżej zaczną działać po wyłączeniu zestawów.` }),
             el('button', { className: 'btn', type: 'button', textContent: 'Wyłącz zestawy', onclick: wylaczZestawy })
           );
         }
@@ -3783,6 +3877,7 @@
       : ORGANIZACJE[k].kraje.length;
 
     function odswiezIkony() {
+      odswiezPrzyciskiWarstwObiektow();
       grupaIkon.clearLayers();
       // Organizacja bez państw członkowskich w tym roku jest ukryta; gdy nie zostaje żadna, znikają też „Wyłącz / Włącz wszystkie”
       let widoczne = 0;
@@ -3843,7 +3938,10 @@
     const przyciskWarstwy = (ikona, nazwa, wlasciwosci = {}, ile = null) => el('button', { className: 'btn warstwa-btn', ...wlasciwosci },
       el('span', { className: 'ik', textContent: ikona }), nazwa, ile != null && el('small', { textContent: ile, dataset: { licznik: wlasciwosci.dataset?.org ?? '' } }));
 
-    if (!kluczeOrg.length && !cfg.warstwyDanych.length && !cfg.szlaki && !cfg.organizacjePlik) $('warstwy').hidden = true;
+    if (!kluczeOrg.length && !cfg.warstwyDanych.length && !cfg.szlaki && !cfg.organizacjePlik && !cfg.warstwyObiektow) {
+      if (cfg.potencjal) $('warstwy-przycisk').hidden = true;     // w rogu zostaje sam przycisk „📊 Potencjał”
+      else $('warstwy').hidden = true;
+    }
     const zbudujPrzyciskiOrg = () => {
       if (!kluczeOrg.length) return;
       const przyciski = [{ k: null, ikona: '✕', nazwa: 'Wyłącz wszystkie' }];
@@ -3862,6 +3960,71 @@
         zbudujPrzyciskiOrg();
       }).catch(e => console.warn(`Nie wczytano organizacji ${cfg.organizacjePlik}:`, e.message));
     } else zbudujPrzyciskiOrg();
+
+    // ---------- Warstwy obiektów (cfg.warstwyObiektow, np. gospodarka) ----------
+    // Plik: { warstwy: [{ id, nazwa, ikona, grupa, opis, etykiety }], obiekty: [...] } – obiekty jak w plikach lat
+    // (znaczniki i ruchy) z polem "warstwa" = id warstwy. Przełączniki są w menu „Warstwy” pod nagłówkiem grupy,
+    // z liczbą obiektów w bieżącym roku (warstwa bez obiektów w danym roku jest ukryta). Stan zapamiętuje przeglądarka.
+    const obiektyWarstw = () => [...gotoweZnaczniki, ...gotoweKsztalty].filter(s => s.warstwa);
+    function odswiezPrzyciskiWarstwObiektow() {
+      if (!przyciskiWarstwObiektow.size) return;
+      const ile = new Map();
+      for (const s of obiektyWarstw()) if (wRoku(s)) ile.set(s.warstwa, (ile.get(s.warstwa) ?? 0) + 1);
+      let widoczne = 0;
+      for (const [id, b] of przyciskiWarstwObiektow) {
+        if (id === '*') continue;
+        const n = ile.get(id) ?? 0;
+        b.querySelector('small').textContent = n;
+        b.hidden = n === 0;
+        b.classList.toggle('aktywny', aktywneWarstwyObiektow.has(id));
+        if (n) widoczne++;
+      }
+      const wszystkie = przyciskiWarstwObiektow.get('*');
+      if (wszystkie) {
+        const ids = [...WARSTWY_OBIEKTOW.keys()];
+        wszystkie.classList.toggle('aktywny', ids.length > 0 && ids.every(id => aktywneWarstwyObiektow.has(id)));
+        wszystkie.hidden = !widoczne;
+        listaOrg.querySelectorAll('.warstwy-grupa').forEach(n => { n.hidden = !widoczne; });
+      }
+    }
+    function ustawWarstweObiektow(id) {
+      const ids = [...WARSTWY_OBIEKTOW.keys()];
+      if (id === '*') {
+        if (ids.every(x => aktywneWarstwyObiektow.has(x))) aktywneWarstwyObiektow.clear();
+        else ids.forEach(x => aktywneWarstwyObiektow.add(x));
+      } else if (aktywneWarstwyObiektow.has(id)) aktywneWarstwyObiektow.delete(id);
+      else aktywneWarstwyObiektow.add(id);
+      pamiec.zapisz(`${KLUCZ}-warstwy-obiektow`, [...aktywneWarstwyObiektow]);
+      odswiezPrzyciskiWarstwObiektow();
+      przerysujObiekty();
+    }
+    if (cfg.warstwyObiektow) {
+      pobierzJson(cfg.warstwyObiektow).then(dane => {
+        const defs = (dane.warstwy ?? []).filter(w => w?.id);
+        for (const w of defs) WARSTWY_OBIEKTOW.set(w.id, w);
+        dodajGotowe((dane.obiekty ?? []).filter(o => WARSTWY_OBIEKTOW.has(o.warstwa)), sciezkaDanych(cfg.warstwyObiektow));
+        // przełączniki zapamiętane dla warstw, których już nie ma w pliku, są pomijane
+        for (const id of [...aktywneWarstwyObiektow]) if (!WARSTWY_OBIEKTOW.has(id)) aktywneWarstwyObiektow.delete(id);
+        const grupy = [...new Set(defs.map(w => w.grupa ?? 'Warstwy'))];
+        for (const g of grupy) {
+          listaOrg.append(el('div', { className: 'warstwy-grupa', textContent: g }));
+          if (grupy.length === 1 && defs.length > 1) {
+            const b = przyciskWarstwy('✔', `Cała warstwa „${g}”`, { onclick: () => ustawWarstweObiektow('*'), title: 'Włącz / wyłącz wszystkie warstwy tej grupy' });
+            przyciskiWarstwObiektow.set('*', b);
+            listaOrg.append(b);
+          }
+          for (const w of defs.filter(x => (x.grupa ?? 'Warstwy') === g)) {
+            // licznik bez data-licznik (ten atrybut mają liczniki organizacji)
+            const b = przyciskWarstwy(w.ikona ?? '•', w.nazwa ?? w.id, { onclick: () => ustawWarstweObiektow(w.id), title: w.opis ?? '' });
+            b.append(el('small', { textContent: '0' }));
+            przyciskiWarstwObiektow.set(w.id, b);
+            listaOrg.append(b);
+          }
+        }
+        odswiezPrzyciskiWarstwObiektow();
+        przerysujObiekty();
+      }).catch(e => console.warn(`Nie wczytano warstw obiektów ${cfg.warstwyObiektow}:`, e.message));
+    }
 
     // ---------- Warstwy danych (linie z plików, np. szlaki) ----------
     for (const def of cfg.warstwyDanych) {
@@ -4060,7 +4223,8 @@
           if (juz) { juz.kwartaly.add(kwartal); continue; }
         }
         const wspolne = {
-          kwartaly: kwartal != null ? new Set([kwartal]) : null, id: `g-${o.id}`, staly: true, zrodlo: o, kat: o.kat, nazwa: o.nazwa, opis: o.opis, rok: o.rok, rokDo: o.rokDo, panstwa: o.panstwa ?? [] };
+          kwartaly: kwartal != null ? new Set([kwartal]) : null, id: `g-${o.id}`, staly: true, zrodlo: o, kat: o.kat, nazwa: o.nazwa, opis: o.opis, rok: o.rok, rokDo: o.rokDo, panstwa: o.panstwa ?? [],
+          warstwa: o.warstwa ?? null };   // warstwa = obiekt z pliku warstw (cfg.warstwyObiektow), włączany w menu „Warstwy”
         if (o.typ === 'znacznik') {
           // symbol (klucz z wspolne/symbole.js) i rozmiar – opcjonalny wygląd zamiast zwykłego kółka
           const nowy = { ...wspolne, lat: o.lat, lng: o.lng, kolor: o.kolor || '#ffd740', symbol: o.symbol || null, rozmiar: o.rozmiar, plik };
@@ -4770,7 +4934,7 @@
       function legendaHtml(wszystkieLata) {
         const wZakresie = s => wszystkieLata || wRoku(s);
         const z = s => s.zrodlo ?? {};
-        const ksztalty = gotoweKsztalty.filter(wZakresie);
+        const ksztalty = gotoweKsztalty.filter(s => !s.warstwa && wZakresie(s));   // obiekty warstw (gospodarka) mają własne menu
         const obszary = ksztalty.filter(s => s.typ === 'teren');
         const rodzajZajecia = s => s.zajecie?.rodzaj ?? z(s).rodzaj ?? null;
         // Obszar zdobyty w ciągu roku, ale utracony przed jego końcem ("utracone": true): fioletowe pasy, osobna sekcja legendy
@@ -4778,7 +4942,7 @@
         const wolne = obszary.filter(s => !rodzajZajecia(s) && !utracone(s));
         const wzorObszaru = s => s.styl?.wzor ?? 'jednolity';
         const zalezne = lista => grupujKolory(lista, s => s.styl?.kolor, s => (z(s).zaleznyOd ? ogolneNazwy(z(s).zaleznyOd) : bezNawiasow(s.nazwa)), s => z(s).zaleznyOd || s.nazwa);
-        const znaczniki = gotoweZnaczniki.filter(wZakresie);
+        const znaczniki = gotoweZnaczniki.filter(s => !s.warstwa && wZakresie(s));
         const opisyKolorow = Object.fromEntries(Object.entries(GOTOWE?.legenda?.znaczniki ?? {}).map(([k, v]) => [String(k).toLowerCase(), String(v)]));
         const nazwaKategorii = id => GOTOWE?.kategorie.find(k => k.id === id)?.nazwa ?? id;
 
@@ -4985,6 +5149,10 @@
     }
 
     // ---------- Start ----------
+    if (cfg.potencjal) {                       // porównanie potencjału państw – okno w osobnym pliku wspolne/potencjal.js
+      if (window.MojaMapaPotencjal) window.MojaMapaPotencjal.start({ plik: cfg.potencjal, przycisk: $('potencjal-przycisk'), rok: () => biezacyRok, flagi: cfg.flagi?.folder ?? null, klucz: KLUCZ });
+      else console.warn('cfg.potencjal: index.html nie wczytuje wspolne/potencjal.js – przycisk „Potencjał” pominięty');
+    }
     wczytajPodklad();
     ustawZakladke(cfg.zakladki[0]);
     odswiezBlokKolor2();

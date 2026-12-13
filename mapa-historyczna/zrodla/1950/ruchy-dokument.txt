@@ -1,0 +1,54 @@
+# nr | strona | region | trasa | państwa
+1 | Chińscy komuniści | chiny | Xuwen@20.33,110.17 > Przylądek Lingao@19.92,109.68 | Chiny
+2 | Indonezja | azja | Surabaja@-7.25,112.75 > Jeneponto@-5.68,119.73 > Makassar@-5.14,119.41 | Indonezja
+3 | Republika Chińska | chiny | Haikou@20.04,110.34 > Yulin@18.22,109.52 > Kaohsiung@22.62,120.27 | Chiny;Tajwan
+4 | Republika Chińska | chiny | Zhoushan@30.00,122.10 > Keelung@25.13,121.74 | Chiny;Tajwan
+5 | Australia | azja | Richmond@-33.60,150.78 > Darwin@-12.46,130.84 > Changi@1.36,103.99 | Australia;Singapur;Malaje
+6 | Birma | azja | Kengtung@21.29,99.60 > Tachileik@20.45,99.88 | Birma;Chiny
+7 | Korea Północna | korea | Yeoncheon@38.10,127.07 > Uijeongbu@37.74,127.05 > Seul@37.57,126.98 | Korea
+8 | Stany Zjednoczone | korea | Itazuke@33.59,130.45 > Pusan@35.10,129.04 > Daejeon@36.35,127.38 > Osan@37.15,127.07 | Stany Zjednoczone;Japonia;Korea
+9 | Kanada | swiat | Esquimalt@48.43,-123.43 > Pearl Harbor@21.35,-157.97 > Sasebo@33.17,129.72 | Kanada;Japonia;Stany Zjednoczone
+10 | Stany Zjednoczone | korea | Osaka@34.69,135.20 > Pusan@35.10,129.04 > Gyeongju@35.84,129.21 > Pohang@36.03,129.37 | Stany Zjednoczone;Japonia;Korea
+11 | Stany Zjednoczone | korea | Pyeongtaek@36.99,127.09 > Cheonan@36.81,127.15 > Jochiwon@36.60,127.30 > Daejeon@36.35,127.38 | Stany Zjednoczone;Korea
+12 | Indonezja | azja | Makassar@-5.14,119.41 > -6.50,121.00 > -5.00,126.00 > Namlea@-3.26,127.09 | Indonezja
+13 | Australia | azja | Amberley@-27.64,152.71 > Darwin@-12.46,130.84 > Tengah@1.39,103.71 | Australia;Singapur;Malaje
+14 | Stany Zjednoczone | korea | Zatoka Tokijska@35.30,139.75 > 33.20,136.30 > 32.70,133.30 > Cieśnina Shimonoseki@33.95,130.93 > Pohang@36.03,129.37 | Stany Zjednoczone;Japonia;Korea
+15 | Stany Zjednoczone | korea | Fort Lewis@47.08,-122.58 > ~PACN > ~TSUG > Pusan@35.10,129.04 | Stany Zjednoczone;Japonia;Korea
+16 | Republika Chińska | azja | Tachileik@20.45,99.88 > Mong Hsat@20.52,99.26 | Birma;Chiny
+17 | Stany Zjednoczone | chiny | Keelung@25.13,121.74 > 24.50,120.00 > 23.00,119.30 | Stany Zjednoczone;Tajwan;Chiny
+18 | Chińscy komuniści | chiny | Pulu@36.00,81.70 > 35.00,81.30 > Ngari@32.50,80.10 | Chiny;Tybet
+19 | Australia | korea | Sydney@-33.86,151.21 > -28.00,154.50 > -10.60,142.20 > 5.00,125.00 > Hongkong@22.30,114.17 > 24.50,119.50 > 30.00,125.00 > Pusan@35.10,129.04 | Australia;Hongkong;Korea
+20 | Wielka Brytania | korea | Hongkong@22.30,114.17 > 24.50,119.50 > 30.00,125.00 > Pusan@35.10,129.04 | Wielka Brytania;Hongkong;Korea
+21 | Stany Zjednoczone | korea | San Juan@18.47,-66.10 > Colón@9.36,-79.90 > Balboa@8.95,-79.57 > 12.00,-100.00 > 21.00,-158.00 > 25.00,170.00 > ~JAPKORS > Pusan@35.10,129.04 | Stany Zjednoczone;Portoryko;Panama;Korea
+22 | Stany Zjednoczone | korea | Sasebo@33.17,129.72 > 34.00,126.00 > 36.80,125.40 > Wolmido@37.47,126.60 | Stany Zjednoczone;Korea
+23 | Filipiny | korea | Manila@14.60,120.98 > 20.00,121.00 > 26.00,125.00 > 31.50,128.50 > Pusan@35.10,129.04 | Filipiny;Korea
+24 | Turcja | korea | Iskenderun@36.59,36.17 > ~SUEZ > ~REDSEA > ~INDOC > ~MALACCA > Singapur@1.25,103.80 > ~SCSKOR > Pusan@35.10,129.04 | Turcja;Korea
+25 | Australia | korea | Kure@34.24,132.56 > Shimonoseki@33.95,130.93 > Pusan@35.10,129.04 | Australia;Japonia;Korea
+26 | Indonezja | azja | Namlea@-3.26,127.09 > Hitu Lama@-3.55,128.15 | Indonezja
+27 | Francja | indochiny | Hanoi@21.03,105.85 > Thái Nguyên@21.59,105.83 | Francja;Wietnam
+28 | Wielka Brytania | korea | Southampton@50.90,-1.40 > ~EUSING > Singapur@1.25,103.80 > ~SCSKOR > Pusan@35.10,129.04 | Wielka Brytania;Korea
+29 | Tajlandia | korea | Sattahip@12.67,100.90 > 9.00,103.20 > ~SCSKOR > Pusan@35.10,129.04 | Tajlandia;Korea
+30 | Korea Południowa | korea | Yangyang@38.07,128.62 > Kosong@38.38,128.47 > Tongchon@38.91,127.90 > Wonsan@39.15,127.45 | Korea
+31 | Francja | indochiny | Cao Bằng@22.67,106.26 > Đông Khê@22.43,106.43 > Cốc Xá@22.35,106.50 > Thất Khê@22.25,106.47 | Francja;Wietnam
+32 | Stany Zjednoczone | korea | Kaesong@37.97,126.55 > Kumchon@38.17,126.45 > Sariwon@38.51,125.76 > Pjongjang@39.02,125.75 | Stany Zjednoczone;Korea
+33 | Chińscy komuniści | chiny | Garze@31.62,99.99 > Dege@31.80,98.58 > Czamdo@31.14,97.17 | Chiny;Tybet
+34 | Stany Zjednoczone | korea | Inczon@37.46,126.63 > 35.50,125.60 > 34.20,126.50 > 34.80,129.50 > 37.50,130.00 > Wonsan@39.15,127.45 | Stany Zjednoczone;Korea
+35 | Australia | korea | Iwakuni@34.15,132.24 > Pohang@36.03,129.37 | Australia;Japonia;Korea
+36 | Chińscy komuniści | korea | Andong@40.12,124.38 > Unsan@39.95,125.80 | Chiny;Korea
+37 | Stany Zjednoczone | korea | Kimpo@37.56,126.80 > Sukchon@39.41,125.63 > Sunchon@39.42,125.90 | Stany Zjednoczone;Korea
+38 | Francja | korea | Marsylia@43.30,5.36 > 38.00,8.50 > 36.30,13.00 > 34.00,24.00 > ~MEDE > ~SUEZ > ~REDSEA > ~INDOC > ~MALACCA > Singapur@1.25,103.80 > Vũng Tàu@10.35,107.08 > ~SCSKOR > Pusan@35.10,129.04 | Francja;Wietnam;Korea
+39 | Holandia | korea | Rotterdam@51.95,4.05 > ~CHAN > ~ATLGIB > ~MED > ~MEDE > ~SUEZ > ~REDSEA > ~INDOC > ~MALACCA > Singapur@1.25,103.80 > ~SCSKOR > Pusan@35.10,129.04 | Holandia;Korea
+40 | Stany Zjednoczone | korea | Pusan@35.10,129.04 > 36.50,130.00 > 38.50,129.80 > Iwon@40.30,128.65 | Stany Zjednoczone;Korea
+41 | Chińscy komuniści | korea | Jinan@36.67,117.00 > Mukden@41.80,123.43 > Ji'an@41.12,126.18 > Zbiornik Czangdzin@40.40,127.20 | Chiny;Korea
+42 | Grecja | korea | Eleusis@38.07,23.55 > Bagdad@33.31,44.37 > Karaczi@24.86,67.00 > Kalkuta@22.57,88.36 > Bangkok@13.75,100.50 > Hongkong@22.30,114.17 > Okinawa@26.20,127.65 > Daegu@35.87,128.60 | Grecja;Korea
+43 | Grecja | korea | Pireus@37.94,23.64 > ~SUEZ > ~REDSEA > ~INDOC > ~MALACCA > Singapur@1.25,103.80 > ~SCSKOR > Pusan@35.10,129.04 | Grecja;Korea
+44 | RPA | korea | Iruma@35.84,139.41 > Pusan@35.10,129.04 > Pjongjang@39.02,125.75 | Związek Południowej Afryki;Japonia;Korea
+45 | Australia | korea | Pohang@36.03,129.37 > Hamhung@39.92,127.54 | Australia;Korea
+46 | Kanada | korea | Seattle@47.60,-122.34 > ~PACN > Yokohama@35.45,139.64 > Kobe@34.69,135.20 > Shimonoseki@33.95,130.93 > Pusan@35.10,129.04 | Kanada;Japonia;Korea
+47 | Stany Zjednoczone | korea | Anju@39.62,125.66 > Pjongjang@39.02,125.75 > Sariwon@38.51,125.76 > Kaesong@37.97,126.55 > Munsan@37.86,126.79 | Stany Zjednoczone;Korea
+48 | Stany Zjednoczone | korea | Yudam-ni@40.52,127.07 > Hagaru-ri@40.45,127.27 > Koto-ri@40.18,127.40 > Hungnam@39.83,127.62 | Stany Zjednoczone;Korea
+49 | Australia | korea | Hamhung@39.92,127.54 > Pusan@35.10,129.04 | Australia;Korea
+50 | Nowa Zelandia | korea | Wellington@-41.29,174.78 > -28.00,172.50 > -10.00,158.00 > 8.00,140.00 > 20.00,132.00 > 26.00,126.50 > 31.50,127.20 > Pusan@35.10,129.04 | Nowa Zelandia;Korea
+51 | Stany Zjednoczone | korea | Hungnam@39.83,127.62 > 38.00,129.80 > 36.00,130.10 > Pusan@35.10,129.04 | Stany Zjednoczone;Korea
+52 | Belgia | korea | Antwerpia@51.27,4.30 > ~CHAN > ~ATLGIB > ~MED > ~MEDE > ~SUEZ > ~REDSEA > ~INDOC > ~MALACCA > Singapur@1.25,103.80 > ~SCSKOR > Pusan@35.10,129.04 | Belgia;Luksemburg;Korea
+53 | Chińscy komuniści | korea | Yeoncheon@38.10,127.07 > Uijeongbu@37.74,127.05 > Seul@37.57,126.98 | Chiny;Korea

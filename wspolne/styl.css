@@ -34,6 +34,8 @@ body {
 #map.obiekty-ukryte .leaflet-odnosniki-pane,
 #map.obiekty-ukryte .strzalka-glowa { visibility: hidden; }
 #map.obiekty-ukryte .obiekt-wyrozniony { visibility: visible; }
+/* obiekty warstw z menu „Warstwy” (np. gospodarka) – włączone świadomie, więc widoczne przy każdym przybliżeniu */
+#map.obiekty-ukryte .obiekt-warstwy { visibility: visible; }
 
 .tytul {
   position: absolute; top: 16px; left: 50%; transform: translateX(-50%);
@@ -541,6 +543,26 @@ body:has(.tytul.tylko-link) #panel-obiektow { top: 66px; }
 .leaflet-tooltip.dymek-obiektu { background: var(--panel); color: var(--text); border: 1px solid var(--border); box-shadow: 0 4px 14px #0007; font-weight: 600; }
 .leaflet-tooltip-top.dymek-obiektu::before { border-top-color: var(--border); }
 
+/* ===== DANE OBIEKTÓW WARSTW (dymek i okno: złoża, fabryki, elektrownie, szlaki…) ===== */
+.leaflet-tooltip.dymek-gosp { white-space: normal; width: 300px; padding: 8px 10px; font-weight: 400; }
+.dg { font-size: 12px; line-height: 1.35; }
+.dg-tytul { font-weight: 700; font-size: 13px; }
+.dg-warstwa { color: var(--muted); font-size: 11px; margin: 1px 0 4px; }
+.dg-pola { display: grid; grid-template-columns: auto 1fr; gap: 2px 8px; margin: 4px 0 0; }
+.dg-pola dt { color: var(--muted); }
+.dg-pola dd { margin: 0; }
+.dg-sekcja { margin-top: 6px; color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .03em; }
+.dg-odbiorcy { display: grid; grid-template-columns: minmax(0, auto) 1fr auto; gap: 2px 6px; align-items: center; margin-top: 2px; }
+.dg-odbiorcy .dg-n { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 150px; }
+.dg-pasek { height: 6px; background: #ffffff14; border-radius: 3px; overflow: hidden; min-width: 40px; }
+.dg-pasek i { display: block; height: 100%; background: #d4e157; border-radius: 3px; }
+.dg-odbiorcy .dg-p { font-variant-numeric: tabular-nums; text-align: right; }
+.dg-stopka { margin-top: 6px; color: var(--muted); font-size: 10.5px; font-style: italic; }
+.dg-okno { margin: 6px 0 10px; padding: 8px 10px; border: 1px solid var(--border); border-radius: 8px; background: #ffffff08; }
+.dg-okno .dg-odbiorcy .dg-n { max-width: 220px; }
+#warstwy-lista .warstwy-grupa { margin: 8px 2px 2px; padding-top: 6px; border-top: 1px solid var(--border); color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .04em; }
+#warstwy-lista .warstwy-grupa:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+
 /* ===== OKNO Z OPISEM OBIEKTU (pół ekranu) ===== */
 #okno-obiektu {
   position: fixed; top: 0; right: 0; bottom: 0; width: 50vw; min-width: 380px; max-width: 100vw; z-index: 2500;
@@ -602,3 +624,111 @@ body:has(.tytul.tylko-link) #panel-obiektow { top: 66px; }
 .flaga-karta img { width: 100%; height: 48px; object-fit: contain; background: #0c0f1f; border-radius: 4px; }
 .flaga-karta span { line-height: 1.2; }
 #flagi-wszystkie { width: 100%; }
+/* ===== POTENCJAŁ PAŃSTW (okno z wspolne/potencjal.js, przycisk obok „☰ Warstwy”) ===== */
+.warstwy-rzad { display: flex; align-items: center; gap: 8px; }
+#potencjal-przycisk {
+  background: var(--panel); color: var(--text); border: 1px solid var(--border);
+  border-radius: 12px; padding: 10px 16px; font-size: 14px; cursor: pointer; white-space: nowrap;
+}
+#potencjal-przycisk:hover { background: var(--panel-hover); border-color: var(--accent); }
+.pt-okno { width: 920px; max-width: 94vw; max-height: 88vh; box-sizing: border-box; padding: 14px 16px; font-size: 13px; }
+.pt-pasek { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 10px; }
+.pt-pasek .modal-tytul { margin-right: auto; }
+.pt-lata { display: flex; gap: 4px; }
+.pt-lata .btn { padding: 5px 10px; font-variant-numeric: tabular-nums; }
+.pt-lata.pt-nieczynne { opacity: .35; pointer-events: none; }
+.pt-widoki { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0; }
+.pt-widoki .btn { flex: 1 1 auto; }
+.pt-filtry { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; margin-bottom: 12px; }
+.pt-filtr { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 12px; }
+.pt-filtr select { width: auto; min-width: 260px; font-size: 13px; }
+.pt-legenda { display: flex; flex-wrap: wrap; gap: 4px 14px; color: var(--muted); font-size: 12px; }
+.pt-legenda > span { display: inline-flex; align-items: center; gap: 6px; }
+.pt-znak { display: inline-block; flex: none; width: 11px; height: 11px; border-radius: 3px; }
+.pt-naglowek { font-size: 14px; }
+.pt-naglowek span { color: var(--muted); font-size: 12.5px; margin-left: 4px; }
+.pt-zakres { margin: 3px 0 14px; color: var(--muted); font-size: 11.5px; line-height: 1.4; }
+/* ranking: poziome słupki ≤ 24 px, zaokrąglony koniec danych, prosty przy osi; liczba na końcu słupka */
+.pt-ranking { display: flex; flex-direction: column; gap: 2px; }
+.pt-wiersz { display: grid; grid-template-columns: 180px 1fr; align-items: center; gap: 10px; padding: 3px 6px; border-radius: 6px; cursor: pointer; }
+.pt-wiersz:hover, .pt-wiersz:focus-visible { background: #ffffff0d; outline: none; }
+.pt-wiersz:hover .pt-slupek, .pt-wiersz:focus-visible .pt-slupek { filter: brightness(1.18); }
+.pt-kraj { display: flex; align-items: center; gap: 8px; min-width: 0; }
+.pt-kraj > span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pt-flaga { flex: none; width: 21px; height: 14px; object-fit: cover; border-radius: 2px; box-shadow: 0 0 0 1px #ffffff26; vertical-align: middle; }
+.pt-bez-flagi { display: inline-block; background: #ffffff14; }
+.pt-tor { display: flex; align-items: center; gap: 6px; min-width: 0; }
+.pt-slupek { display: block; flex: none; height: 14px; border-radius: 0 4px 4px 0; }
+.pt-wartosc { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.pt-brak, .pt-podpowiedz, .pt-pusto { margin: 10px 0 0; color: var(--muted); font-size: 12px; line-height: 1.45; }
+/* suma według stron: jeden pasek 28 px podzielony na strony, udział w środku części */
+.pt-suma { margin: 0 0 16px; }
+.pt-suma-tytul { margin-bottom: 6px; font-size: 12.5px; }
+.pt-suma-tytul span { color: var(--muted); }
+.pt-segmenty { display: flex; gap: 2px; height: 28px; }
+.pt-segment { display: flex; align-items: center; min-width: 3px; padding-left: 8px; box-sizing: border-box; border-radius: 4px; color: #fff; font-size: 12px; font-weight: 600; white-space: nowrap; }
+.pt-segment:focus-visible { outline: 2px solid #fff; outline-offset: 1px; }
+.pt-legenda-sumy { margin-top: 6px; }
+.pt-legenda-sumy b { color: var(--text); font-weight: 600; }
+/* państwa obok siebie */
+.pt-chipy { gap: 6px; }
+.pt-filtr-etykieta { width: 100%; color: var(--muted); font-size: 12px; }
+.pt-chip { display: inline-flex; align-items: center; gap: 6px; padding: 5px 9px; font-size: 12.5px; }
+.pt-tabela-ramka { overflow-x: auto; }
+.pt-tabela { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+.pt-tabela th, .pt-tabela td { padding: 6px 8px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+.pt-tabela thead th { color: var(--muted); font-weight: 600; white-space: nowrap; }
+.pt-obok thead th { color: var(--text); }
+.pt-obok thead th > span { margin-left: 6px; }
+.pt-obok thead small { display: flex; align-items: center; gap: 5px; margin-top: 3px; color: var(--muted); font-size: 11px; font-weight: 400; }
+.pt-obok tbody th { width: 190px; font-weight: 500; }
+.pt-obok tbody th small, .pt-w-latach thead small { display: block; color: var(--muted); font-size: 11px; font-weight: 400; }
+.pt-obok td { min-width: 150px; font-variant-numeric: tabular-nums; }
+.pt-grupa th { padding-top: 16px; color: var(--muted); font-size: 11px; font-weight: 400; text-transform: uppercase; letter-spacing: .04em; }
+.pt-mini { display: block; height: 4px; margin-top: 4px; border-radius: 2px; background: #ffffff10; }
+.pt-mini > span { display: block; height: 100%; border-radius: 2px; }
+.pt-max .pt-liczba { font-weight: 700; }
+.pt-puste { color: var(--muted); }
+.pt-opis td { line-height: 1.45; font-variant-numeric: normal; }
+/* zmiany w latach */
+.pt-w-latach td { min-width: 88px; font-variant-numeric: tabular-nums; }
+.pt-w-latach tbody th { font-weight: 500; }
+.pt-poza { color: #ffffff38; }
+.pt-zakresy { margin: 6px 0 0; padding-left: 18px; color: var(--muted); font-size: 11.5px; line-height: 1.5; }
+/* źródła i braki */
+.pt-zrodla tbody th { width: 170px; font-weight: 600; }
+.pt-zrodla td { line-height: 1.45; }
+.pt-zrodla td:last-child { width: 230px; color: var(--muted); }
+.pt-stopka { margin: 14px 0 0; color: var(--muted); font-size: 11px; line-height: 1.45; }
+/* dymek: wartość najpierw, kreska w kolorze strony zamiast pola */
+.pt-dymek {
+  position: fixed; z-index: 3100; max-width: 330px; padding: 8px 10px; pointer-events: none;
+  background: #161a33; border: 1px solid var(--border); border-radius: 10px; box-shadow: 0 6px 20px #0009;
+  font-size: 12px; line-height: 1.45;
+}
+.pt-dymek b { font-size: 14px; }
+.pt-d-szary { color: var(--muted); }
+.pt-d-linia { display: inline-block; width: 14px; height: 3px; margin-right: 6px; border-radius: 2px; vertical-align: middle; }
+/* liczby z opisów: kilka liczb w komórce, pod każdą zakres drobnym drukiem; przedziały „od–do” –
+   pasek pełny do dolnej liczby, jaśniejszy (ten sam kolor strony) do górnej */
+.pt-wpis { display: block; }
+.pt-wpis + .pt-wpis { margin-top: 6px; }
+.pt-uwaga { display: block; margin-top: 1px; color: var(--muted); font-size: 11px; font-weight: 400; line-height: 1.3; font-variant-numeric: normal; }
+.pt-kraj .pt-uwaga { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pt-slupki { display: flex; flex: none; height: 14px; }
+.pt-slupki .pt-slupek { height: 100%; }
+.pt-slupki .pt-slupek:not(:last-child) { border-radius: 0; }
+.pt-slupek-zakres { flex: 1 1 auto; opacity: .42; }
+.pt-mini { display: flex; }
+.pt-mini > .pt-mini-zakres { opacity: .42; border-radius: 0 2px 2px 0; }
+.pt-mini > span:has(+ .pt-mini-zakres) { border-radius: 2px 0 0 2px; }
+.pt-przelacz { padding: 4px 10px; font-size: 12px; text-transform: none; letter-spacing: 0; }
+.pt-opis-zrodlowy th, .pt-opis-zrodlowy td { font-size: 12px; }
+@media (max-width: 760px) {
+  .tylko-szeroki { display: none; }
+  .pt-okno { max-width: 96vw; max-height: 90vh; padding: 12px; }
+  .pt-wiersz { grid-template-columns: 116px 1fr; gap: 8px; }
+  .pt-filtr { width: 100%; }
+  .pt-filtr select { flex: 1; min-width: 0; }
+  .pt-widoki .btn { padding: 6px 8px; font-size: 12px; }
+}

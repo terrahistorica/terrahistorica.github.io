@@ -244,6 +244,33 @@ Wartość z kolumny **Klucz** wpisujesz w polu `"symbol"`. W edytorze te same sy
 | `trumna` | Śmierć przywódcy / pogrzeb | trumna: śmierć przywódcy, pogrzeb, żałoba narodowa |
 | `komora-gazowa` | Komora gazowa / zagłada | budynek z kominem i hermetycznymi drzwiami: komora gazowa, obóz zagłady, masowa zagłada |
 
+### Gospodarka i zasoby
+
+Symbole warstwy **Gospodarka** (menu **Warstwy**): złoża i kopalnie, zakłady zbrojeniowe i przemysłowe, elektrownie, cieśniny i kanały. Można ich używać też w zwykłych znacznikach.
+
+| Klucz | Nazwa | Rysunek |
+|---|---|---|
+| `szyb-naftowy` | Szyb naftowy / pole naftowe | wieża wiertnicza: złoża i wydobycie ropy naftowej, pole naftowe |
+| `gaz` | Gaz ziemny | płomień: złoża i wydobycie gazu ziemnego, gazownia |
+| `wegiel` | Węgiel / zagłębie węglowe | wagonik pełen bryłek węgla: kopalnie i złoża węgla, zagłębie węglowe |
+| `ruda` | Rudy metali | bryła rudy z ziarnami metalu: złoża rud żelaza, miedzi, boksytu, niklu, cyny i innych metali |
+| `diament` | Diamenty / kamienie szlachetne | oszlifowany diament: złoża diamentów i kamieni szlachetnych |
+| `uran` | Uran / surowce promieniotwórcze | beczka ze znakiem promieniowania: złoża i kopalnie uranu |
+| `fabryka-czolgow` | Fabryka czołgów i pojazdów | hala fabryczna z czołgiem: zakłady produkujące czołgi, działa samobieżne, pojazdy wojskowe |
+| `fabryka-samolotow` | Fabryka samolotów | hangar z samolotem: wytwórnie samolotów i silników lotniczych |
+| `stocznia` | Stocznia okrętowa | dźwig nad kadłubem statku: stocznie budujące okręty wojenne i statki |
+| `amunicja` | Fabryka broni i amunicji | trzy pociski: zakłady zbrojeniowe, arsenały, produkcja broni strzeleckiej, dział i amunicji |
+| `elektrownia-cieplna` | Elektrownia cieplna (węgiel, gaz, ropa) | budynek z kominami i błyskawicą: elektrownia węglowa, gazowa lub olejowa, elektrociepłownia |
+| `elektrownia-wodna` | Elektrownia wodna / zapora | zapora z wodą i błyskawicą: hydroelektrownia, zapora wodna |
+| `elektrownia-jadrowa` | Elektrownia jądrowa | chłodnia kominowa z parą i kopuła reaktora: elektrownia atomowa |
+| `ciesnina` | Cieśnina strategiczna | wąskie przejście między lądami ze strzałką żeglugi: cieśnina, wąskie gardło szlaków morskich |
+| `kanal` | Kanał żeglugowy | prosty kanał między brzegami ze śluzą: kanał morski lub śródlądowy (Sueski, Panamski, Kiloński…) |
+| `huta` | Huta / kombinat metalurgiczny | kadź wylewająca stal do formy z iskrami: huty stali, żelaza i aluminium, kombinaty metalurgiczne |
+| `fabryka-samochodow` | Fabryka samochodów i maszyn | hala fabryczna z samochodem: fabryki samochodów, ciągników, maszyn i urządzeń |
+| `zaklady-chemiczne` | Zakłady chemiczne / rafineria | dwie kolumny z rurami i kolba: zakłady chemiczne, azotowe, syntezy paliw, rafinerie |
+| `elektrownia-wiatrowa` | Elektrownia wiatrowa | turbina wiatrowa z trzema łopatami: farma wiatrowa na lądzie lub na morzu |
+| `elektrownia-sloneczna` | Elektrownia słoneczna | słońce nad panelem fotowoltaicznym: elektrownia słoneczna (fotowoltaiczna lub termiczna) |
+
 ### Inne
 
 | Klucz | Nazwa | Rysunek |

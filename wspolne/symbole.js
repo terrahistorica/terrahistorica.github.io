@@ -30,6 +30,7 @@
     { id: 'wojsko', nazwa: 'Działania zbrojne' },
     { id: 'polityka', nazwa: 'Polityka i dyplomacja' },
     { id: 'represje', nazwa: 'Zbrodnie i represje' },
+    { id: 'gospodarka', nazwa: 'Gospodarka i zasoby' },
     { id: 'inne', nazwa: 'Inne' }
   ],
 
@@ -1030,6 +1031,156 @@
         <path class="l" d="M20.4 20 V7.4"/>
         <path d="M18.4 18.4 L20.4 22.6 L22.4 18.4 Z"/>
         <path class="l1" d="M20.4 7.4 L17.8 4 M20.4 7.4 L23 4 M20.4 10.8 L17.8 7.4 M20.4 10.8 L23 7.4"/>`
+    },
+    // ---------- Gospodarka i zasoby (warstwa „Gospodarka” w menu Warstwy) ----------
+    'szyb-naftowy': {
+      nazwa: 'Szyb naftowy / pole naftowe', grupa: 'gospodarka', opis: 'wieża wiertnicza: złoża i wydobycie ropy naftowej, pole naftowe',
+      rysunek: `
+        <path class="l" d="M7.6 21 L10.9 3.2 M16.4 21 L13.1 3.2"/>
+        <path class="l1" d="M8.9 14.4 H15.1 M9.9 9 H14.1 M8.9 14.4 L14.1 9 M15.1 14.4 L9.9 9 M8 19.6 L15.1 14.4 M16 19.6 L8.9 14.4"/>
+        <path d="M2.6 20.2 H21.4 V22.8 H2.6 Z M9.8 1.2 H14.2 V3.8 H9.8 Z"/>`
+    },
+    'gaz': {
+      nazwa: 'Gaz ziemny', grupa: 'gospodarka', opis: 'płomień: złoża i wydobycie gazu ziemnego, gazownia',
+      rysunek: `
+        <path d="M12 1.4 C13 5.4 18.8 8.4 18.8 14.8 A6.8 6.8 0 0 1 5.2 14.8 C5.2 11.2 7 9.2 8.4 7.2 C8.6 9.6 9.6 10.8 10.9 11.4 C10.4 7.8 11.1 4.4 12 1.4 Z"/>
+        <path class="b" d="M12 12.4 C13.7 14.3 15.2 15.6 15.2 17.9 A3.2 3.2 0 0 1 8.8 17.9 C8.8 15.8 10.5 14.5 12 12.4 Z"/>`
+    },
+    'wegiel': {
+      nazwa: 'Węgiel / zagłębie węglowe', grupa: 'gospodarka', opis: 'wagonik pełen bryłek węgla: kopalnie i złoża węgla, zagłębie węglowe',
+      rysunek: `
+        <circle cx="6.8" cy="8.2" r="2.7"/><circle cx="12" cy="6.8" r="3.2"/><circle cx="17.2" cy="8" r="2.9"/>
+        <path d="M2.2 11.2 H21.8 L19.2 18.6 H4.8 Z"/>
+        <path class="c" d="M4.2 13.6 H19.8 V14.8 H4.2 Z"/>
+        <circle cx="7.6" cy="20.8" r="2"/><circle cx="16.4" cy="20.8" r="2"/>`
+    },
+    'ruda': {
+      nazwa: 'Rudy metali', grupa: 'gospodarka', opis: 'bryła rudy z ziarnami metalu: złoża rud żelaza, miedzi, boksytu, niklu, cyny i innych metali',
+      rysunek: `
+        <path d="M2.4 18.4 L5.2 9.4 L10.8 4.8 L18.4 6.4 L21.8 13.6 L18.8 20.4 L6.8 21 Z"/>
+        <circle class="b" cx="9.2" cy="11.2" r="1.5"/><circle class="b" cx="15.2" cy="10" r="1.15"/><circle class="b" cx="13.6" cy="16" r="1.7"/><circle class="b" cx="7.6" cy="16.8" r="1"/><circle class="b" cx="18.2" cy="14.4" r="0.9"/>`
+    },
+    'diament': {
+      nazwa: 'Diamenty / kamienie szlachetne', grupa: 'gospodarka', opis: 'oszlifowany diament: złoża diamentów i kamieni szlachetnych',
+      rysunek: `
+        <path d="M6.2 3.4 H17.8 L22.2 9 L12 21.6 L1.8 9 Z"/>
+        <path class="c" d="M2.4 8.4 H21.6 V9.6 H2.4 Z M8.4 9.6 H9.6 L12.4 19.4 L11.8 20.2 Z M14.4 9.6 H15.6 L12.6 18.8 L12.2 17.6 Z"/>`
+    },
+    'uran': {
+      nazwa: 'Uran / surowce promieniotwórcze', grupa: 'gospodarka', opis: 'beczka ze znakiem promieniowania: złoża i kopalnie uranu',
+      rysunek: `
+        <path d="M5.2 4.6 C5.2 2.8 18.8 2.8 18.8 4.6 V20.6 C18.8 22.4 5.2 22.4 5.2 20.6 Z"/>
+        <path class="c" d="M5.2 7.4 H18.8 V8.4 H5.2 Z M5.2 18.8 H18.8 V19.8 H5.2 Z"/>
+        <path class="c" d="M12.53 12.69 L13.75 10.57 A3.5 3.5 0 0 1 15.5 13.6 L13.05 13.6 A1.05 1.05 0 0 0 12.53 12.69 Z M10.95 13.6 L8.5 13.6 A3.5 3.5 0 0 1 10.25 10.57 L11.47 12.69 A1.05 1.05 0 0 0 10.95 13.6 Z M12.53 14.51 L13.75 16.63 A3.5 3.5 0 0 1 10.25 16.63 L11.47 14.51 A1.05 1.05 0 0 0 12.53 14.51 Z"/>`
+    },
+    'fabryka-czolgow': {
+      nazwa: 'Fabryka czołgów i pojazdów', grupa: 'gospodarka', opis: 'hala fabryczna z czołgiem: zakłady produkujące czołgi, działa samobieżne, pojazdy wojskowe',
+      rysunek: `
+        <path d="M1.8 21.8 V9.2 L6.8 12.2 V9.2 L11.8 12.2 V9.2 L16.8 12.2 V2.6 H21 V21.8 Z"/>
+        <path class="c" d="M4 18 H18.2 L16.8 20.4 H5.4 Z M7.4 14.6 H12.8 V17.2 H7.4 Z M12.8 15.4 H18.4 V16.4 H12.8 Z"/>`
+    },
+    'fabryka-samolotow': {
+      nazwa: 'Fabryka samolotów', grupa: 'gospodarka', opis: 'hangar z samolotem: wytwórnie samolotów i silników lotniczych',
+      rysunek: `
+        <path d="M1.6 21.8 V12 A10.4 9 0 0 1 22.4 12 V21.8 Z"/>
+        <path class="c" d="M11.3 9.4 H12.7 V20.6 H11.3 Z M4.6 14.4 L11.3 12.8 V15.2 L4.6 16 Z M19.4 14.4 L12.7 12.8 V15.2 L19.4 16 Z M8.6 20.4 L11.3 18.8 V20.6 Z M15.4 20.4 L12.7 18.8 V20.6 Z"/>`
+    },
+    'stocznia': {
+      nazwa: 'Stocznia okrętowa', grupa: 'gospodarka', opis: 'dźwig nad kadłubem statku: stocznie budujące okręty wojenne i statki',
+      rysunek: `
+        <path class="l" d="M4.6 21 V3.2 H19.8 M4.6 6.6 L8 3.2 M17.2 3.2 V8.2"/>
+        <path d="M15.6 8.2 H18.8 V10 H15.6 Z"/>
+        <path d="M8 13.6 H22.8 L20.4 18.8 H9.6 Z"/>
+        <path class="l1" d="M1.5 22.2 q2.625 -1.4 5.25 0 t5.25 0 t5.25 0 t5.25 0"/>`
+    },
+    'amunicja': {
+      nazwa: 'Fabryka broni i amunicji', grupa: 'gospodarka', opis: 'trzy pociski: zakłady zbrojeniowe, arsenały, produkcja broni strzeleckiej, dział i amunicji',
+      rysunek: `
+        <path d="M3 21.8 V12 C3 9 4.2 7 5.6 5.6 C7 7 8.2 9 8.2 12 V21.8 Z"/>
+        <path d="M9.4 21.8 V9.6 C9.4 6.4 10.6 4.2 12 2.6 C13.4 4.2 14.6 6.4 14.6 9.6 V21.8 Z"/>
+        <path d="M15.8 21.8 V12 C15.8 9 17 7 18.4 5.6 C19.8 7 21 9 21 12 V21.8 Z"/>
+        <path class="c" d="M3 16.4 H8.2 V17.6 H3 Z M9.4 14.6 H14.6 V15.8 H9.4 Z M15.8 16.4 H21 V17.6 H15.8 Z"/>`
+    },
+    'elektrownia-cieplna': {
+      nazwa: 'Elektrownia cieplna (węgiel, gaz, ropa)', grupa: 'gospodarka', opis: 'budynek z kominami i błyskawicą: elektrownia węglowa, gazowa lub olejowa, elektrociepłownia',
+      rysunek: `
+        <path d="M1.8 21.8 V11.4 H7.6 V3.6 H10.4 V11.4 H13.4 V2.2 H16.2 V11.4 H22.2 V21.8 Z"/>
+        <path class="c" d="M13.4 12.8 L8.8 18.2 H11.6 L10.6 21.4 L15.6 15.6 H12.6 L14.4 12.8 Z"/>`
+    },
+    'elektrownia-wodna': {
+      nazwa: 'Elektrownia wodna / zapora', grupa: 'gospodarka', opis: 'zapora z wodą i błyskawicą: hydroelektrownia, zapora wodna',
+      rysunek: `
+        <path d="M8.6 2.6 H12.6 L16.6 21.8 H6.2 Z"/>
+        <path class="l1" d="M1.2 8 q1.7 -1.3 3.4 0 t3.4 0 M1.2 12.4 q1.7 -1.3 3.4 0 t3.4 0 M1.2 16.8 q1.7 -1.3 3.4 0 t3.4 0"/>
+        <path d="M21.2 6.6 L17.6 12.8 H20 L18.8 18.4 L23 11.2 H20.6 L22.2 6.6 Z"/>`
+    },
+    'elektrownia-jadrowa': {
+      nazwa: 'Elektrownia jądrowa', grupa: 'gospodarka', opis: 'chłodnia kominowa z parą i kopuła reaktora: elektrownia atomowa',
+      rysunek: `
+        <path d="M1.8 21.8 C3.4 17 3.8 12.6 2.8 8 H11 C10 12.6 10.4 17 12 21.8 Z"/>
+        <path d="M13.4 21.8 V15 A4.7 4.7 0 0 1 22.8 15 V21.8 Z"/>
+        <path class="l1" d="M5 6 C4.2 4.6 5.8 3.6 5 1.8 M8.8 6 C8 4.6 9.6 3.6 8.8 1.8"/>`
+    },
+    'ciesnina': {
+      nazwa: 'Cieśnina strategiczna', grupa: 'gospodarka', opis: 'wąskie przejście między lądami ze strzałką żeglugi: cieśnina, wąskie gardło szlaków morskich',
+      rysunek: `
+        <path d="M1.6 1.8 H22.4 V7.2 C19 7.2 16.8 9.4 12 9.4 C7.2 9.4 5 7.2 1.6 7.2 Z"/>
+        <path d="M1.6 22.2 H22.4 V16.8 C19 16.8 16.8 14.6 12 14.6 C7.2 14.6 5 16.8 1.6 16.8 Z"/>
+        <path class="l1" d="M2.4 12 H18.6"/>
+        <path d="M18 9.6 L22.6 12 L18 14.4 Z"/>`
+    },
+    'kanal': {
+      nazwa: 'Kanał żeglugowy', grupa: 'gospodarka', opis: 'prosty kanał między brzegami ze śluzą: kanał morski lub śródlądowy (Sueski, Panamski, Kiloński…)',
+      rysunek: `
+        <path d="M1.6 2.6 H22.4 V8 H1.6 Z M1.6 16 H22.4 V21.4 H1.6 Z"/>
+        <path class="l" d="M8.8 8.6 L11 12 L8.8 15.4 M15.2 8.6 L13 12 L15.2 15.4"/>
+        <path class="l1" d="M2 12 H5.6 M18.4 12 H22"/>`
+    },
+    'huta': {
+      nazwa: 'Huta / kombinat metalurgiczny', grupa: 'gospodarka', opis: 'kadź wylewająca płynny metal do wlewnicy: huta stali, żelaza, aluminium lub miedzi, kombinat metalurgiczny',
+      rysunek: `
+        <path d="M2.4 3 H14.2 L16.4 4.4 L13.6 5.4 L12.4 11.6 H4.2 Z"/>
+        <path class="l1" d="M8.3 3 V0.8"/>
+        <path class="l" d="M15.4 5.6 C16.6 8.6 15.4 11.8 16.2 15.4"/>
+        <path d="M9.6 16.6 H22.6 V21.8 H9.6 Z"/>
+        <path class="c" d="M11.2 16.6 H21 V18.4 H11.2 Z"/>
+        <circle cx="19.6" cy="13.4" r="0.95"/><circle cx="12.6" cy="14" r="0.8"/><circle cx="21.4" cy="10.8" r="0.7"/>
+        <path d="M1.6 21.8 V14.6 H7.6 V21.8 Z"/>`
+    },
+    'fabryka-samochodow': {
+      nazwa: 'Fabryka samochodów i maszyn', grupa: 'gospodarka', opis: 'hala fabryczna z samochodem: zakłady samochodowe, ciągników, lokomotyw i maszyn',
+      rysunek: `
+        <path d="M1.8 21.8 V9.2 L6.8 12.2 V9.2 L11.8 12.2 V9.2 L16.8 12.2 V2.6 H21 V21.8 Z"/>
+        <path class="c" d="M4 18.8 V16.6 L6.4 16 L8.8 13.6 H13.8 L16.2 16 L18.6 16.6 V18.8 Z"/>
+        <path class="b" d="M9.4 14.4 H13.3 L14.8 16 H8 Z"/>
+        <circle class="c" cx="7.4" cy="19.2" r="1.5"/><circle class="c" cx="15.4" cy="19.2" r="1.5"/>`
+    },
+    'zaklady-chemiczne': {
+      nazwa: 'Zakłady chemiczne / rafineria', grupa: 'gospodarka', opis: 'kolumny destylacyjne z rurami i kolba: zakłady chemiczne, rafineria, synteza paliw, nawozy, kauczuk syntetyczny',
+      rysunek: `
+        <path d="M2.2 21.8 V6.4 A2.4 2.4 0 0 1 7 6.4 V21.8 Z"/>
+        <path d="M8.8 21.8 V3.8 A2.2 2.2 0 0 1 13.2 3.8 V21.8 Z"/>
+        <path class="l1" d="M7 9.4 H8.8 M13.2 7 H17.8 V10.4"/>
+        <path d="M16.4 10.4 H19.2 V13.4 L22.8 21.8 H12.8 L16.4 13.4 Z"/>
+        <path class="c" d="M2.2 12.4 H7 V13.6 H2.2 Z M8.8 10.2 H13.2 V11.4 H8.8 Z M14.6 18 H21 L22 20.4 H13.6 Z"/>`
+    },
+    'elektrownia-wiatrowa': {
+      nazwa: 'Elektrownia wiatrowa / farma wiatrowa', grupa: 'gospodarka', opis: 'turbina wiatrowa z trzema łopatami: elektrownia i farma wiatrowa (lądowa lub morska)',
+      rysunek: `
+        <path d="M10.6 9.6 H13.4 L14.4 21.6 H9.6 Z"/>
+        <path d="M10.9 8.2 L12 0.6 L13.1 8.2 Z M12.55 7.25 L18.6 12 L11.45 9.15 Z M11.45 7.25 L5.4 12 L12.55 9.15 Z"/>
+        <circle cx="12" cy="8.2" r="1.8"/>
+        <circle class="c" cx="12" cy="8.2" r="0.7"/>
+        <path d="M6 21.2 H18 V22.8 H6 Z"/>`
+    },
+    'elektrownia-sloneczna': {
+      nazwa: 'Elektrownia słoneczna', grupa: 'gospodarka', opis: 'słońce nad panelem fotowoltaicznym: elektrownia słoneczna (fotowoltaiczna lub skupiająca)',
+      rysunek: `
+        <circle cx="6.5" cy="5.5" r="2.6"/>
+        <path class="l1" d="M6.5 0.6 V1.8 M6.5 9.2 V10.4 M1.6 5.5 H2.8 M10.2 5.5 H11.4 M3 2 L3.9 2.9 M9.1 8.1 L10 9 M10 2 L9.1 2.9 M3.9 8.1 L3 9"/>
+        <path d="M7 11.4 H22.2 L19.6 18.6 H3.4 Z"/>
+        <path class="c" d="M5 14.6 H21 L20.7 15.4 H4.7 Z M11.7 11.4 H12.5 L10.3 18.6 H9.5 Z M16.9 11.4 H17.7 L15.5 18.6 H14.7 Z"/>
+        <path d="M11.4 18.6 H13.4 V21.2 H11.4 Z M7.6 21 H17.2 V22.6 H7.6 Z"/>`
     }
   }
 });

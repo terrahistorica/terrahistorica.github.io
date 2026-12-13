@@ -19,6 +19,7 @@
 //             grubości linii (np. [2.2, 1.6] = kreskowana, [1, 1.8] = kropki);
 //             null = linia ciągła,
 //    grot   – kształt końca strzałki: 'pelny', 'otwarty', 'podwojny', 'poprzeczka', 'kolo', 'romb'.
+//    nakladka – (opcjonalnie) druga, węższa linia na wierzchu: { kolor, szer, kreska } – np. tory, rura.
 //  Klucz rodzaju (np. odwrot) to nazwa używana w plikach danych – po zmianie klucza
 //  ruchy ze starym kluczem wrócą do zwykłej strzałki.
 // =====================================================================
@@ -27,7 +28,7 @@
   else window.MojaMapaRuchy = katalog;                                           // przeglądarka (silnik.js)
 })({
   // Kształty grotów dostępne w polu "grot" (rysunki są w wspolne/silnik.js → GROTY_RUCHOW)
-  groty: ['pelny', 'otwarty', 'podwojny', 'potrojny', 'pusty', 'poprzeczka', 'kolo', 'romb', 'krzyzyk', 'pelny-otwarty', 'front'],
+  groty: ['pelny', 'otwarty', 'podwojny', 'potrojny', 'pusty', 'poprzeczka', 'kolo', 'romb', 'krzyzyk', 'pelny-otwarty', 'front', 'towar', 'kropla', 'stacja'],
 
   rodzaje: {
     'natarcie': {
@@ -161,6 +162,25 @@
     'wielkie-natarcie': {
       nazwa: 'Wielkie natarcie', opis: 'linia ciągła z pełnym grotem wzmocnionym drugą strzałką: natarcie większe niż zwykły atak – wielka ofensywa, uderzenie głównymi siłami',
       kreska: null, grot: 'pelny-otwarty'
+    },
+
+    // ---------- gospodarka (warstwa „Gospodarka” w menu Warstwy) ----------
+    // "nakladka": druga, węższa linia na wierzchu – { kolor, szer (ułamek grubości), kreska (wielokrotności grubości) }
+    'szlak-morski': {
+      nazwa: 'Szlak handlowy morski', opis: 'długie kreski zakończone skrzynią z grotem: morski szlak handlowy, przewóz towarów statkami',
+      kreska: [5, 1.4], grot: 'towar'
+    },
+    'szlak-ladowy': {
+      nazwa: 'Szlak handlowy lądowy / droga', opis: 'kreska i kropka zakończone skrzynią z grotem: lądowy szlak handlowy, droga, trakt karawanowy',
+      kreska: [3, 1.2, 1, 1.2], grot: 'towar'
+    },
+    'kolej': {
+      nazwa: 'Linia kolejowa', opis: 'gruba linia z ciemnymi poprzecznymi kreskami (jak tory na mapie) i stacją na końcu: linia kolejowa, magistrala',
+      kreska: null, grot: 'stacja', nakladka: { kolor: '#0c0f1f', szer: 0.5, kreska: [1.2, 1.2] }
+    },
+    'rurociag': {
+      nazwa: 'Rurociąg (ropa / gaz)', opis: 'gruba linia z ciemnym środkiem (rura) i kroplą na końcu: ropociąg, gazociąg',
+      kreska: null, grot: 'kropla', nakladka: { kolor: '#0c0f1f', szer: 0.34, kreska: null }
     }
   }
 });
