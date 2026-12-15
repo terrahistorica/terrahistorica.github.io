@@ -116,6 +116,9 @@
     zakladki: ['malowanie', 'konflikt', 'punkty'],
     organizacje: null,             // null = wszystkie domyślne, [] = żadne
     wlasneOrganizacje: {},
+    organizacjeZPliku: null,       // które organizacje brać z pliku "organizacjePlik": lista kluczy (np. ['opec', 'efta']); null = wszystkie
+    panstwa: null,                 // plik z informacjami o państwach (np. 'dane/panstwa.json'): kliknięcie państwa bez narzędzia otwiera
+                                   // okno z informacjami – takie jak okno obiektu – zamiast przybliżać mapę (instrukcja: wspolne/PANSTWA.md)
     warstwyDanych: [],             // dodatkowe warstwy linii z plików
     warstwyObiektow: null,         // plik z warstwami obiektów (np. 'dane/gospodarka.json'): { warstwy: [...], obiekty: [...] } –
                                    // znaczniki i ruchy włączane w menu „Warstwy”, z danymi w dymku (pole "gospodarka")
@@ -129,6 +132,15 @@
     flagi: null,                   // { folder: 'flagi/', indeks: 'flagi/flagi.json' } = wypełnianie flagami
     obiekty: null,                 // indeks gotowych obiektów: kategorie, kształty pomocnicze i pliki z obiektami
                                    // (każdy plik z zakresem lat; wczytywany dopiero dla roku, który go potrzebuje)
+    gotoweTypy: null,              // rodzaje gotowych obiektów wczytywanych z cfg.obiekty, np. ['obszar'] = tylko kolonie, aneksje,
+                                   // okupacje i inne terytoria (bez wydarzeń, ruchów wojsk i deportacji); null = wszystkie.
+                                   // Gotowe zestawy: tylko te, których wszystkie obiekty są tych rodzajów (pole "typy" zestawu)
+    ruchyWojsk: true,              // false = mapa bez ruchów wojsk i deportacji: bez tych narzędzi w edytorze, rodzajów w panelu
+                                   // obiektów, pozycji eksportu i wpisów w legendzie
+    warstwyObiektowWlaczone: false, // true = przy pierwszym otwarciu mapy wszystkie warstwy z cfg.warstwyObiektow są włączone
+    mapy: null,                    // przełącznik map pod osią czasu: [{ klucz, nazwa, ikona, adres, opis }] (klucz = cfg.klucz mapy;
+                                   // ta z kluczem bieżącej mapy jest zaznaczona). Przejście przenosi rok, kwartał, widok i podkład
+                                   // w adresie (?rok=1939&kw=2&widok=52.1,19.4,5&podklad=fizyczna) – mapa docelowa zaczyna od nich
     zestawy: false,                // true = panel „Zestawy” pod panelem „Obiekty na mapie” (na telefonie pod przyciskiem Edytor); ręcznie składane zestawy obiektów
     ustawienia: false,             // true = przycisk „⚙ Ustawienia” w miejscu linku „← wszystkie mapy” (link jest w oknie
                                    // ustawień): legenda mapy oraz skróty klawiszowe z możliwością zmiany klawiszy
@@ -311,9 +323,21 @@
       ? gdy(cfg.menu || cfg.ustawienia, `<div class="tytul tylko-link">${link}</div>`)
       : `<div class="tytul"><h1>${esc(cfg.tytul)}</h1>${gdy(cfg.podtytul, `<p>${esc(cfg.podtytul)}</p>`)}${link}</div>`;
 
+    // Przełącznik map (cfg.mapy) – pod osią czasu, na środku. Odnośnik do innej mapy dostaje przy kliknięciu
+    // bieżący rok, kwartał, widok i podkład (start → adresZmianyMapy)
+    const mapy = (cfg.mapy ?? []).filter(m => m?.adres && m?.nazwa);
+    const zawartoscMapy = m => `<span class="zm-ikona" aria-hidden="true">${esc(m.ikona ?? '🗺')}</span><span class="zm-nazwa">${esc(m.nazwa)}</span>`;
+    const przelacznikMap = gdy(mapy.length > 1, `
+      <nav id="zmiana-mapy" aria-label="Zmiana mapy">
+        ${mapy.map(m => (m.klucz === cfg.klucz
+          ? `<span class="zm-mapa aktywna" aria-current="page" title="${esc(m.opis ?? m.nazwa)} – otwarta">${zawartoscMapy(m)}</span>`
+          : `<a class="zm-mapa" href="${esc(m.adres)}" data-adres="${esc(m.adres)}" title="Przełącz na: ${esc(m.opis ?? m.nazwa)} (ten sam rok, widok i podkład)">${zawartoscMapy(m)}</a>`)).join('')}
+      </nav>`);
+
+    const bezRuchow = cfg.ruchyWojsk === false;
     const ZAKLADKI = [
       ['malowanie', '🎨 Terytoria'],
-      ['konflikt', '⚔ Operacje wojskowe'],
+      ['konflikt', bezRuchow ? '🏴 Aneksje i okupacje' : '⚔ Operacje wojskowe'],
       ['szlaki', '🚢 Szlaki handlowe'],
       ['punkty', '📍 Znaczniki']
     ];
@@ -322,7 +346,7 @@
     const NARZEDZIA = {
       malowanie: [['kraj', 'Wypełnij państwo'], ['prostokat', 'Obszar: prostokąt'], ['lasso', 'Obszar: odręcznie'],
                   ...(ma('konflikt') ? [] : [wielokat]), ['edycja', 'Edytuj obiekt'], ['gumka', 'Usuń obiekt']],
-      konflikt: [['strzalka', 'Dodaj ruch wojsk'], ['deportacja', 'Dodaj deportację'], wielokat,
+      konflikt: [...(bezRuchow ? [] : [['strzalka', 'Dodaj ruch wojsk'], ['deportacja', 'Dodaj deportację']]), wielokat,
                  ['zajecie', 'Aneksja / okupacja'], ['edycja', 'Edytuj obiekt'], ['gumka', 'Usuń obiekt']],
       szlaki: [['szlak', 'Dodaj szlak'], ['edycja', 'Edytuj szlak'], ['gumka', 'Usuń szlak']],
       punkty: [['punkt', 'Dodaj znacznik'], ['edycja-znacznika', 'Edytuj znacznik']]
@@ -351,6 +375,7 @@
 
     document.body.insertAdjacentHTML('afterbegin', `
       ${naglowek}
+      ${przelacznikMap}
       <div id="edytor">
         <button id="edytor-przycisk">✎ Edytor</button>
         <div id="edytor-panel" class="panel" data-tryb="${cfg.zakladki[0]}" hidden>
@@ -399,7 +424,7 @@
             <label class="etykieta"><input type="checkbox" id="przerywana"> Linia przerywana</label>
           </div>
 
-          ${gdy(ma('konflikt'), `
+          ${gdy(ma('konflikt') && !bezRuchow, `
           <div class="tylko-ruch">
             <span class="etykieta">Rodzaj nowego ruchu wojsk</span>
             <div class="rz-wybor" id="ruch-siatka"></div>
@@ -459,6 +484,26 @@
     cfg.wlasneOrganizacje ??= {};
     cfg.warstwyDanych ??= [];
 
+    // Stan przekazany przez przełącznik map (cfg.mapy): ?rok=1939&kw=2&widok=52.1,19.4,5&podklad=fizyczna – mapa zaczyna
+    // od tego roku, kwartału, widoku i podkładu. Parametry są potem usuwane z adresu (inne, np. ?kopie=, zostają).
+    const PARAMETRY_STANU = ['rok', 'kw', 'widok', 'podklad'];
+    const adresStrony = new URL(location.href);
+    const parametry = adresStrony.searchParams;
+    const rokZAdresu = parseInt(parametry.get('rok'), 10);
+    if (cfg.lata && rokZAdresu >= cfg.lata.od && rokZAdresu <= cfg.lata.do) cfg.lata = { ...cfg.lata, start: rokZAdresu };
+    let kwartalZAdresu = cfg.lata ? parseInt(parametry.get('kw'), 10) : 0;   // 1–4; zużywany przy pierwszym wczytaniu roku
+    if (!(kwartalZAdresu >= 1 && kwartalZAdresu <= 4)) kwartalZAdresu = 0;
+    const [latZAdresu, lngZAdresu, zoomZAdresu] = (parametry.get('widok') ?? '').split(',').map(v => (v.trim() === '' ? NaN : Number(v)));
+    if ([latZAdresu, lngZAdresu, zoomZAdresu].every(Number.isFinite)) {
+      cfg.widok = { srodek: [Math.max(-85, Math.min(85, latZAdresu)), lngZAdresu], zoom: zoomZAdresu };
+    }
+    const podkladZAdresu = parametry.get('podklad');
+    if (PARAMETRY_STANU.some(p => parametry.has(p))) {
+      PARAMETRY_STANU.forEach(p => parametry.delete(p));
+      const reszta = parametry.toString();
+      try { history.replaceState(history.state, '', `${adresStrony.pathname}${reszta ? `?${reszta}` : ''}${adresStrony.hash}`); } catch { /* np. file:// */ }
+    }
+
     // Mapa szczegółowa nie ma granic krajów do malowania, więc ma tylko punkty
     const szczegolowa = cfg.podklad === 'szczegolowa';
     if (szczegolowa) Object.assign(cfg, { zakladki: ['punkty'], organizacje: [], wlasneOrganizacje: {} });
@@ -509,6 +554,11 @@
     let opisSkrotu = () => '';       // skróty klawiszowe wpisują tu funkcję: id komendy -> nazwa klawisza (do podpowiedzi)
     let otworzLegende = null;        // okno ustawień wpisuje tu funkcję otwierającą je na zakładce „Legenda”
     let obiektWOknie = null;
+    let krajWOknie = null;           // klucz państwa, którego informacje pokazuje okno (cfg.panstwa)
+    let zakladkaKraju = null;        // nazwa otwartej zakładki okna państwa (null = pierwsza); zostaje przy zmianie roku, inne państwo zaczyna od pierwszej
+    let warstwaKrajuWOknie = null;   // kliknięta część tego państwa na mapie (do przycisku „Przybliż do państwa”)
+    let INFO_PANSTW = null;          // informacje o państwach z pliku cfg.panstwa: { klucz państwa: [wpisy] }
+    let ZRODLA_PANSTW = {};          // wspólne opisy źródeł z tego pliku: wpis podaje je jako "@klucz"
     let zakladkaOkna = 'opis', idZakladkiOkna = null;   // aktywna karta okna ruchu wojsk: 'opis' albo 'szczegoly'
     let zestawyZPliku = null;        // gotowe zestawy z indeksu obiektów (przeliczone do formatu stanu)
     let filtrZestawow;               // undefined = do przeliczenia, null = żaden zestaw nie jest włączony, Set = id obiektów
@@ -806,6 +856,11 @@
     }
     const wygladPodkladu = (p = aktywnyPodklad) => ({ ...PODKLADY[p].wyglad, ...wygladPodkladow[p] });
     const zapiszPodklad = () => pamiec.zapisz(KLUCZ_PODKLADU, { wybrany: aktywnyPodklad, wyglad: wygladPodkladow });
+    // podkład przeniesiony z innej mapy przełącznikiem map (?podklad=) staje się wybranym podkładem tej mapy
+    if (podkladyWlaczone && podkladZAdresu && Object.hasOwn(PODKLADY, podkladZAdresu) && podkladZAdresu !== aktywnyPodklad) {
+      aktywnyPodklad = podkladZAdresu;
+      zapiszPodklad();
+    }
 
     // Przełącza stan.kraje na kolory aktywnego podkładu (kolory poprzedniego odkłada do stan.krajePodkladow)
     function dopasujKrajeDoPodkladu() {
@@ -981,15 +1036,21 @@
         ? { fillColor: wypelnienie(rendKraje, p, k, kotwica), fillOpacity: p.krycie * w.krajeKrycie / 100, ...granica }
         : { ...STYL_BAZOWY, fillOpacity: w.tloKrycie / 100, ...granica };
       if (wybranyKraj === k) Object.assign(s, { color: '#ffffff', weight: 2.5, opacity: 1, dashArray: '6 4' });
-      else s.dashArray = null;
+      else {
+        s.dashArray = null;
+        if (krajWOknie === k) Object.assign(s, { color: '#ffffff', weight: 2.5, opacity: 1 });   // państwo otwarte w oknie informacji
+      }
       return s;
     }
     function odswiezKraj(k) {
       warstwyKrajow[k]?.forEach(l => l.setStyle(stylKraju(k, l.feature)));
     }
+    const krajNaWierzch = k => warstwyKrajow[k]?.forEach(l => l.bringToFront());
 
-    // Kliknięcie kraju bez narzędzia: przybliżenie do jego największej części (bez biegunów)
-    function przyblizDoKraju(warstwa) {
+    // Przybliżenie do największej części kraju (bez biegunów): kliknięcie kraju bez narzędzia, a na mapach z oknem
+    // informacji o państwie (cfg.panstwa) – przycisk w tym oknie
+    // zOknem = zostaw miejsce na otwarte okno informacji i panele (przycisk „Przybliż do państwa” w oknie państwa)
+    function przyblizDoKraju(warstwa, zOknem = false) {
       const ll = warstwa.getLatLngs();
       const wielokaty = Array.isArray(ll[0][0]) ? ll : [ll];
       let b = warstwa.getBounds(), naj = -1;
@@ -1000,7 +1061,9 @@
       }
       const bezpieczne = L.latLngBounds([Math.max(b.getSouth(), -80), b.getWest()], [Math.min(b.getNorth(), 80), b.getEast()]);
       if (b.getEast() - b.getWest() > 300) map.flyTo(bezpieczne.getCenter(), 2, { duration: 0.8 });   // np. Antarktyda
-      else map.flyToBounds(bezpieczne, { padding: [40, 40], maxZoom: 6, duration: 0.8 });
+      else if (zOknem && !okno.hidden && !waskiEkran()) {
+        map.flyToBounds(bezpieczne, { paddingTopLeft: [300, 90], paddingBottomRight: [okno.offsetWidth + 40, 60], maxZoom: 6, duration: 0.8 });
+      } else map.flyToBounds(bezpieczne, { padding: [40, 40], maxZoom: 6, duration: 0.8 });
     }
 
     const mapaKraje = L.geoJSON(null, {
@@ -1013,13 +1076,16 @@
 
         warstwa.on('mouseover', () => {
           const s = stylKraju(k, kraj);
-          if (wybranyKraj !== k) Object.assign(s, { color: '#aab0ff', weight: 2, opacity: 1 });
+          if (wybranyKraj !== k && krajWOknie !== k) Object.assign(s, { color: '#aab0ff', weight: 2, opacity: 1 });
           // państwo bez koloru: na ciemnym tle jaśniejszy granat, na przezroczystym (podkład z kafelkami) – lekka poświata
           if (!stan.kraje[k]) Object.assign(s, s.fillOpacity >= 0.5 ? { fillColor: '#222a5c' } : { fillColor: '#ffffff', fillOpacity: 0.15 });
           warstwa.setStyle(s);
           warstwa.bringToFront();
         });
-        warstwa.on('mouseout', () => warstwa.setStyle(stylKraju(k, kraj)));
+        warstwa.on('mouseout', () => {
+          warstwa.setStyle(stylKraju(k, kraj));
+          if (krajWOknie && krajWOknie !== k) krajNaWierzch(krajWOknie);   // obrys państwa z okna zostaje nad sąsiadami
+        });
 
         warstwa.on('click', e => {
           if (narzedzie === 'kraj') {
@@ -1036,7 +1102,9 @@
             L.DomEvent.stopPropagation(e);
             wybierzKraj(k);
           } else if (narzedzie === null) {
-            przyblizDoKraju(warstwa);
+            // z plikiem informacji o państwach klik otwiera okno państwa (przybliżenie jest w nim pod przyciskiem)
+            if (cfg.panstwa) { L.DomEvent.stopPropagation(e); otworzOknoKraju(k, warstwa); }
+            else przyblizDoKraju(warstwa);
           }
         });
       }
@@ -1171,9 +1239,12 @@
     // Gotowe zestawy przychodzą z indeksu obiektów (lista "zestawy") i są tylko do odczytu.
     // Gdy włączony jest jakiś zestaw, mapa pokazuje wyłącznie obiekty z włączonych zestawów (w ich latach),
     // bez względu na przełączniki kategorii i filtr państwa w panelu po prawej (wyjątek: rodzaje terytorialne, patrz widoczny()).
+    // Przy cfg.gotoweTypy tylko zestawy, których wszystkie obiekty są dozwolonego rodzaju (pole "typy" z narzedzia/robocze/zestawy.js;
+    // zestaw bez tego pola jest wtedy pomijany, bo nie wiadomo, co zawiera)
+    const zestawDozwolony = z => !cfg.gotoweTypy || (Array.isArray(z.typy) && z.typy.length > 0 && z.typy.every(t => cfg.gotoweTypy.includes(t)));
     function gotoweZestawy() {
       if (!GOTOWE?.zestawy?.length) return [];
-      return (zestawyZPliku ??= GOTOWE.zestawy.filter(z => z?.id != null).map(z => ({
+      return (zestawyZPliku ??= GOTOWE.zestawy.filter(z => z?.id != null && zestawDozwolony(z)).map(z => ({
         id: `g-${z.id}`, staly: true, nazwa: z.nazwa ?? String(z.id), opis: z.opis ?? '',
         obiekty: (z.obiekty ?? []).map(o => (typeof o === 'object' ? o : { id: o })).filter(o => o && (o.id != null || o.wlasny != null))
           .map(o => ({ id: o.wlasny != null ? String(o.wlasny) : `g-${o.id}`, nazwa: o.nazwa, rok: o.rok, rokDo: o.rokDo }))
@@ -1201,7 +1272,7 @@
       { klucz: 'ruch', nazwa: 'Ruchy wojsk', ikona: '⚔', opis: 'strzałki ruchów wojsk' },
       { klucz: 'deportacja', nazwa: 'Deportacje', ikona: '⛓', opis: 'trasy deportacji ludności' },
       { klucz: 'szlak', nazwa: 'Szlaki', ikona: '🚢', opis: 'szlaki handlowe' }
-    ];
+    ].filter(r => cfg.ruchyWojsk !== false || !['ruch', 'deportacja'].includes(r.klucz));   // mapa bez ruchów wojsk i deportacji
     const rodzajObiektu = s => (s.zajecie ? 'zajecie' : typObiektu(s));
     const rodzajWlaczony = s => widokObiektow.rodzaje[rodzajObiektu(s)] !== false;
 
@@ -1211,7 +1282,9 @@
     const RODZAJE_TERYTORIALNE = new Set(['obszar', 'zajecie']);
     // Obiekty warstw (np. gospodarka: złoża, fabryki, szlaki) pokazuje przełącznik warstwy w menu „Warstwy” – niezależnie
     // od zestawów, rodzajów, kategorii i filtra państwa w panelu „Obiekty na mapie” (w panelu ich nie ma)
-    const aktywneWarstwyObiektow = new Set(pamiec.czytaj(`${KLUCZ}-warstwy-obiektow`, []));
+    // null = ta przeglądarka nie zapisała jeszcze wyboru warstw (przy cfg.warstwyObiektowWlaczone włączone są wtedy wszystkie)
+    const zapisaneWarstwyObiektow = pamiec.czytaj(`${KLUCZ}-warstwy-obiektow`, null);
+    const aktywneWarstwyObiektow = new Set(Array.isArray(zapisaneWarstwyObiektow) ? zapisaneWarstwyObiektow : []);
     const przyciskiWarstwObiektow = new Map();     // id warstwy ('*' = cała grupa) -> przycisk w menu „Warstwy”
     const widoczny = s => s.warstwa ? aktywneWarstwyObiektow.has(s.warstwa) && wRoku(s) && !zastapiony(s) : rodzajWlaczony(s) && (trybZestawow()
       ? !zastapiony(s) && wRoku(s) && (RODZAJE_TERYTORIALNE.has(rodzajObiektu(s)) || wZestawach(s))
@@ -1668,6 +1741,7 @@
       }
       odswiezIkony();
       odswiezListeWladcow();
+      if (krajWOknie) krajNaWierzch(krajWOknie);     // obrys państwa z okna informacji nad sąsiadami
     }
     // Po dodaniu, zmianie lub usunięciu aneksji / okupacji podkład jest rysowany od nowa
     function odswiezPodkladJesliTrzeba() {
@@ -1709,6 +1783,8 @@
 
     async function wczytajRok(rok) {
       if (rok !== biezacyRok) biezacyKwartal = 0;     // nowy rok zawsze zaczyna od widoku całego roku (I–IV)
+      if (kwartalZAdresu && rok === cfg.lata.start) biezacyKwartal = kwartalZAdresu;   // kwartał z przełącznika map (raz, na starcie)
+      kwartalZAdresu = 0;
       biezacyRok = rok;
       document.dispatchEvent(new CustomEvent('mojamapa:rok', { detail: { rok } }));   // np. przycisk „📊 Potencjał” (wspolne/potencjal.js)
       odswiezKwartaly();
@@ -1735,6 +1811,8 @@
       podkladZrodlo = kraje;
       podpisZajec = null;                        // podkład tego roku jeszcze nie narysowany
       przerysujObiekty();                        // obszary są wycinane z granic tego roku, potem rysowany jest podkład
+      // okno państwa: informacje z nowego roku, a gdy państwa w tym roku nie ma – zamknięcie
+      if (krajWOknie) { if (daneKraje[krajWOknie]) otworzOknoKraju(krajWOknie); else zamknijOkno(); }
       for (let i = oczekujaceNaRok.length - 1; i >= 0; i--) {
         if (oczekujaceNaRok[i].rok === rok) oczekujaceNaRok.splice(i, 1)[0].r();
       }
@@ -2493,7 +2571,17 @@
       okno.hidden = true;
       okno.replaceChildren();
       obiektWOknie = null;
+      ustawKrajWOknie(null);
+      zakladkaKraju = null;
       ustawWyroznienie();
+    }
+    // Państwo otwarte w oknie informacji ma biały obrys (stylKraju); warstwa = kliknięta część państwa (do przybliżenia)
+    function ustawKrajWOknie(k, warstwa = null) {
+      const poprzedni = krajWOknie;
+      krajWOknie = k;
+      warstwaKrajuWOknie = k ? (warstwa ?? (poprzedni === k ? warstwaKrajuWOknie : null)) : null;
+      if (poprzedni && poprzedni !== k) odswiezKraj(poprzedni);
+      if (k) { odswiezKraj(k); krajNaWierzch(k); }
     }
     // Aktualna wersja własnego obiektu (po cofnięciu / ponowieniu obiekty w stanie są nowe)
     function aktualnyObiekt(s) {
@@ -2522,6 +2610,7 @@
       const s = aktualnyObiekt(obiekt);
       if (!s) { zamknijOkno(); return; }
       obiektWOknie = s;
+      ustawKrajWOknie(null);
       ustawWyroznienie();
       const T = TYPY_OBIEKTOW[typObiektu(s)];
       const z = s.zrodlo ?? s;
@@ -2606,6 +2695,86 @@
         form.elements.od.value = s.rok ?? '';
         form.elements.do.value = s.rok != null ? (s.rokDo ?? s.rok) : '';
       }
+    }
+
+    // ---------- Okno z informacjami o państwie (cfg.panstwa) ----------
+    // Kliknięcie państwa bez narzędzia otwiera to samo okno co obiekty. Treść pochodzi z pliku cfg.panstwa:
+    // { panstwa: { "<kod państwa>": [{ od, do, nazwa, dane: [["Stolica", "Warszawa"], …], opis, zrodlo, zakladki }] } } – wpis
+    // obowiązuje w latach od–do (bez nich: zawsze); pierwszy pasujący do roku mapy wygrywa. Pola dane / opis / zrodlo wpisu
+    // to pierwszy widok („Ogólne”); zakladki: [{ nazwa, dane, opis, zrodlo }] to kolejne karty u góry okna.
+    // zrodlo zaczynające się od @ wskazuje tekst z pola zrodla pliku (jeden opis źródeł dla wielu państw).
+    // Instrukcja: wspolne/PANSTWA.md.
+    function wpisPanstwa(k) {
+      const lista = INFO_PANSTW?.[k] ?? INFO_PANSTW?.[String(k).split('|')[0]];
+      if (!lista) return null;
+      const rok = cfg.lata ? biezacyRok : null;
+      return [lista].flat().find(w => w && typeof w === 'object'
+        && (rok == null || ((w.od ?? -Infinity) <= rok && rok <= (w.do ?? Infinity)))) ?? null;
+    }
+    function otworzOknoKraju(k, warstwa = null) {
+      if (!daneKraje[k]) { zamknijOkno(); return; }
+      obiektWOknie = null;
+      ustawWyroznienie();
+      if (krajWOknie !== k) zakladkaKraju = null;     // nowe państwo zawsze otwiera się na pierwszym widoku
+      ustawKrajWOknie(k, warstwa);
+      const w = wpisPanstwa(k);
+      // karty: pierwsza z pól samego wpisu, kolejne z pola zakladki; pusta karta dodatkowa jest pomijana
+      const karta = (z, nazwa) => ({
+        nazwa: String(nazwa ?? '').trim(),
+        dane: (Array.isArray(z?.dane) ? z.dane : [])
+          .map(p => (Array.isArray(p) ? [String(p[0] ?? '').trim(), wartoscSzczegolu(p[1])] : []))
+          .filter(([etykieta, wartosc]) => etykieta && wartosc),
+        opis: String(z?.opis ?? '').trim(),
+        zrodlo: wartoscSzczegolu(typeof z?.zrodlo === 'string' && z.zrodlo.startsWith('@') ? ZRODLA_PANSTW[z.zrodlo.slice(1)] : z?.zrodlo)
+      });
+      const dodatkowe = (Array.isArray(w?.zakladki) ? w.zakladki : [])
+        .filter(z => z && typeof z === 'object').map(z => karta(z, z.nazwa))
+        .filter(z => z.nazwa && (z.dane.length || z.opis));
+      const karty = [karta(w, dodatkowe.length ? (w?.nazwaZakladki ?? 'Ogólne') : ''), ...dodatkowe];
+      const aktywna = Math.max(0, karty.findIndex(z => z.nazwa === zakladkaKraju));
+      const panel = (z, i) => `
+        <div class="oo-panel" data-panel="kraj-${i}"${karty.length > 1 ? ' role="tabpanel"' : ''}${i === aktywna ? '' : ' hidden'}>
+          ${gdy(z.dane.length, `<dl class="oo-meta oo-kraj">${z.dane.map(([n, wartosc]) => `<dt>${esc(n)}</dt><dd>${esc(wartosc)}</dd>`).join('')}</dl>`)}
+          <div class="oo-opis">
+            ${z.opis ? akapity(z.opis) : ''}
+            ${z.opis || z.dane.length ? '' : '<p class="oo-brak">Brak informacji o tym państwie.</p>'}
+          </div>
+          ${gdy(z.zrodlo, `<p class="oo-zrodlo">Źródła: ${esc(z.zrodlo)}</p>`)}
+        </div>`;
+      okno.innerHTML = `
+        <div class="oo-pasek">
+          <span class="oo-typ">🏳 Państwo${cfg.lata && biezacyRok != null ? ` · ${biezacyRok} r.` : ''}</span>
+          <button class="btn" data-akcja="zamknij" title="Zamknij (Esc)">✕</button>
+        </div>
+        <h2>${esc(String(w?.nazwa ?? '').trim() || nazwaKraju(k))}</h2>
+        ${gdy(karty.length > 1, `<div class="oo-karty oo-karty-kraju" role="tablist">${karty.map((z, i) => `
+          <button type="button" role="tab" aria-selected="${i === aktywna}" class="oo-karta${i === aktywna ? ' aktywna' : ''}" data-akcja="karta" data-karta="kraj-${i}">${esc(z.nazwa)}</button>`).join('')}
+        </div>`)}
+        ${karty.map(panel).join('')}
+        <div class="oo-akcje"><button class="btn" type="button" data-akcja="przybliz-kraj" title="Przybliż mapę do tego państwa">🔍 Przybliż do państwa</button></div>`;
+      okno.hidden = false;
+    }
+    // Przybliżenie z okna państwa: do klikniętej części, a gdy podkład narysowano od nowa (np. po zmianie roku) –
+    // do głównej części państwa na kopii świata najbliższej środkowi widoku
+    function przyblizDoKrajuZOkna() {
+      if (!krajWOknie) return;
+      let warstwa = warstwaKrajuWOknie && map.hasLayer(warstwaKrajuWOknie) ? warstwaKrajuWOknie : null;
+      if (!warstwa) {
+        const srodek = map.getCenter().lng;
+        const odleglosc = l => Math.abs(l.getBounds().getCenter().lng - srodek) + (l.feature?.properties?.dodatkowy ? 1000 : 0);
+        warstwa = [...(warstwyKrajow[krajWOknie] ?? [])].sort((a, b) => odleglosc(a) - odleglosc(b))[0];
+      }
+      if (!warstwa) return;
+      if (waskiEkran()) zamknijOkno();        // na telefonie okno zasłania całą mapę
+      przyblizDoKraju(warstwa, true);
+    }
+    if (cfg.panstwa) {
+      // bez pliku (albo z pustym) okno też działa – pokazuje nazwę państwa i „Brak informacji”
+      pobierzJson(cfg.panstwa).then(d => {
+        INFO_PANSTW = d?.panstwa && typeof d.panstwa === 'object' ? d.panstwa : {};
+        ZRODLA_PANSTW = d?.zrodla && typeof d.zrodla === 'object' ? d.zrodla : {};
+        if (krajWOknie) otworzOknoKraju(krajWOknie);
+      }).catch(e => console.warn(`Nie wczytano informacji o państwach ${cfg.panstwa}:`, e.message));
     }
 
     function zapiszObiektZOkna(form) {
@@ -2893,10 +3062,17 @@
       const akcja = cel?.dataset.akcja;
       if (akcja === 'zamknij') zamknijOkno();
       else if (akcja === 'karta') {
-        zakladkaOkna = cel.dataset.karta;
-        okno.querySelectorAll('.oo-karta').forEach(k => k.classList.toggle('aktywna', k.dataset.karta === zakladkaOkna));
-        okno.querySelectorAll('.oo-panel').forEach(p => { p.hidden = p.dataset.panel !== zakladkaOkna; });
+        const karta = cel.dataset.karta;
+        if (krajWOknie) zakladkaKraju = cel.textContent.trim();   // okno państwa pamięta kartę po nazwie
+        else zakladkaOkna = karta;
+        okno.querySelectorAll('.oo-karta').forEach(k => {
+          k.classList.toggle('aktywna', k.dataset.karta === karta);
+          if (k.hasAttribute('aria-selected')) k.setAttribute('aria-selected', k.dataset.karta === karta);
+        });
+        okno.querySelectorAll('.oo-panel').forEach(p => { p.hidden = p.dataset.panel !== karta; });
+        if (krajWOknie) okno.scrollTop = 0;
       }
+      else if (akcja === 'przybliz-kraj') przyblizDoKrajuZOkna();
       else if (akcja === 'usun') usunObiektZOkna();
       else if (akcja === 'wyglad-z-pliku') przywrocWygladZPliku();
       else if (akcja === 'wyglad-kopiuj') kopiujWyglad(cel);
@@ -3091,9 +3267,10 @@
             <span><i class="lg lg-panstwo"></i>aneksja całego państwa (mała flaga państwa zaanektowanego)</span>
             <span><i class="lg lg-okupacja"></i>okupacja (mała flaga państwa okupowanego)</span>
             <span><i class="lg lg-kropki"></i>państwo marionetkowe lub satelickie</span>
+            ${gdy(cfg.ruchyWojsk !== false, `
             <span><i class="lg lg-linia lg-ruch"></i>ruch wojsk</span>
-            <span><i class="lg lg-linia lg-deportacja"></i>deportacja ludności</span>
-            <small>Obszary zaanektowane i okupowane należą na mapie do państwa anektującego lub okupującego. Kolor kolonii i państw zależnych oznacza państwo, od którego zależą. Kolor strzałki oznacza stronę albo sprawcę.</small>
+            <span><i class="lg lg-linia lg-deportacja"></i>deportacja ludności</span>`)}
+            <small>Obszary zaanektowane i okupowane należą na mapie do państwa anektującego lub okupującego. Kolor kolonii i państw zależnych oznacza państwo, od którego zależą.${gdy(cfg.ruchyWojsk !== false, ' Kolor strzałki oznacza stronę albo sprawcę.')}</small>
             ${gdy(cfg.ustawienia, '<button type="button" class="btn po-legenda-pelna" id="po-legenda-pelna" title="Kolory stron, sprawców deportacji, kolonii i znaczników oraz symbole">🗺 Pełna legenda</button>')}
           </div>
         </div>`;
@@ -3323,8 +3500,9 @@
         }
         const szukam = slowaSzukania.length > 0;
         const { moje, nadrzedne: wszystkieNadrzedne, bezNadrzednej } = grupyObiektow();
-        // podczas wyszukiwania kategorie nadrzędne bez wyników są ukryte
-        const nadrzedne = szukam ? wszystkieNadrzedne.filter(n => n.kategorie.length) : wszystkieNadrzedne;
+        // podczas wyszukiwania kategorie nadrzędne bez wyników są ukryte; na mapie z wybranymi rodzajami gotowych obiektów
+        // (cfg.gotoweTypy, np. same terytoria) puste kategorie nadrzędne są ukryte zawsze (np. „Nauka i Świat” ma same znaczniki)
+        const nadrzedne = szukam || cfg.gotoweTypy ? wszystkieNadrzedne.filter(n => n.kategorie.length) : wszystkieNadrzedne;
         const kategorieWKolejnosci = [...(moje ? [moje] : []), ...nadrzedne.flatMap(n => n.kategorie), ...bezNadrzednej];
         const posortowane = g => KOLEJNOSC_TYPOW.flatMap(t => [...(g.typy[t] ?? [])].sort((a, b) => nazwaObiektu(a).localeCompare(nazwaObiektu(b), 'pl')));
         pierwszyWynik = szukam ? (kategorieWKolejnosci.map(posortowane).find(l => l.length)?.[0] ?? null) : null;
@@ -3698,13 +3876,13 @@
     const ma = zakladka => cfg.zakladki.includes(zakladka);
     const terenBezZajecia = s => s.typ === 'teren' && !s.zajecie;
     const RODZAJE_EKSPORTU = [
-      { klucz: 'strzalki', nazwa: '⚔ Ruchy wojsk', ksztalty: s => s.typ === 'strzalka', pokaz: () => ma('konflikt') },
+      { klucz: 'strzalki', nazwa: '⚔ Ruchy wojsk', ksztalty: s => s.typ === 'strzalka', pokaz: () => ma('konflikt') && cfg.ruchyWojsk !== false },
       { klucz: 'kraje', get nazwa() { return `🎨 Kolory państw${podkladyWlaczone ? ` (podkład „${PODKLADY[aktywnyPodklad].nazwa}”)` : ''}`; }, pokaz: () => !szczegolowa },
       { klucz: 'prostokat', nazwa: '▭ Obszary: prostokąt', ksztalty: s => terenBezZajecia(s) && s.auto && s.narzedzie === 'prostokat', pokaz: () => !szczegolowa },
       { klucz: 'lasso', nazwa: '✎ Obszary: odręcznie', ksztalty: s => terenBezZajecia(s) && s.auto && s.narzedzie === 'lasso', pokaz: () => !szczegolowa },
       { klucz: 'zaznaczone', nazwa: '🗺 Obszary zaznaczone wcześniej (prostokąt lub odręcznie)', ksztalty: s => terenBezZajecia(s) && s.auto && !s.narzedzie, pokaz: () => false },
       { klucz: 'wielokat', nazwa: '⬠ Obszary: wielokąt', ksztalty: s => terenBezZajecia(s) && !s.auto, pokaz: () => !szczegolowa },
-      { klucz: 'deportacje', nazwa: '⛓ Deportacje', ksztalty: s => s.typ === 'deportacja', pokaz: () => ma('konflikt') },
+      { klucz: 'deportacje', nazwa: '⛓ Deportacje', ksztalty: s => s.typ === 'deportacja', pokaz: () => ma('konflikt') && cfg.ruchyWojsk !== false },
       { klucz: 'zajecia', nazwa: '🏴 Aneksje i okupacje', ksztalty: s => s.typ === 'teren' && Boolean(s.zajecie), pokaz: () => ma('konflikt') },
       { klucz: 'punkty', nazwa: '📍 Znaczniki', pokaz: () => ma('punkty') },
       { klucz: 'wyglad', nazwa: '🔣 Wygląd gotowych znaczników i ruchów', pokaz: () => Boolean(cfg.obiekty) },
@@ -3832,7 +4010,7 @@
       if (['INPUT', 'SELECT', 'TEXTAREA'].includes(e.target.tagName)) return;
       if (e.key === 'Enter' && rys) zakonczRysowanie();
       else if (e.key === 'Escape') {
-        if (obiektWOknie) zamknijOkno();
+        if (obiektWOknie || krajWOknie) zamknijOkno();
         else if (zaznaczanie) anulujZaznaczanie();
         else if (rys) anulujRysowanie();
         else if (wybrany || wybranyKraj) wybierz(null);
@@ -3954,6 +4132,7 @@
       // Organizacje z pliku (członkostwo w latach) – dopisywane do wbudowanych
       pobierzJson(cfg.organizacjePlik).then(lista => {
         for (const [k, o] of Object.entries(lista)) {
+          if (cfg.organizacjeZPliku && !cfg.organizacjeZPliku.includes(k)) continue;   // mapa bierze tylko wybrane organizacje
           ORGANIZACJE[k] = o;   // plik ma pierwszeństwo przed wbudowaną listą o tym samym kluczu
           if (!kluczeOrg.includes(k)) kluczeOrg.push(k);
         }
@@ -4002,6 +4181,7 @@
       pobierzJson(cfg.warstwyObiektow).then(dane => {
         const defs = (dane.warstwy ?? []).filter(w => w?.id);
         for (const w of defs) WARSTWY_OBIEKTOW.set(w.id, w);
+        if (cfg.warstwyObiektowWlaczone && !Array.isArray(zapisaneWarstwyObiektow)) defs.forEach(w => aktywneWarstwyObiektow.add(w.id));
         dodajGotowe((dane.obiekty ?? []).filter(o => WARSTWY_OBIEKTOW.has(o.warstwa)), sciezkaDanych(cfg.warstwyObiektow));
         // przełączniki zapamiętane dla warstw, których już nie ma w pliku, są pomijane
         for (const id of [...aktywneWarstwyObiektow]) if (!WARSTWY_OBIEKTOW.has(id)) aktywneWarstwyObiektow.delete(id);
@@ -4258,18 +4438,26 @@
     }
 
     const adresIndeksu = cfg.obiekty ? new URL(cfg.obiekty, location.href) : null;
-    // Ścieżka pliku danych do pokazania człowiekowi: z folderem mapy, np. „mapa-historyczna/dane/obiekty/1944.json”
+    // Ścieżka pliku danych do pokazania człowiekowi: od folderu z mapami, np. „mapa-historyczna/dane/obiekty/1944.json”
+    // (także dla danych innej mapy, np. „../mapa-historyczna/dane/…” w mapie historyczno-gospodarczej)
     function sciezkaDanych(wzgledna) {
-      const folderMapy = decodeURIComponent(location.pathname.split('/').at(-2) ?? '');
-      return (folderMapy ? `${folderMapy}/` : '') + String(wzgledna).replace(/^\.\//, '');
+      try {
+        const baza = new URL('../', location.href).pathname;
+        const pelna = new URL(String(wzgledna), location.href).pathname;
+        return decodeURIComponent(pelna.startsWith(baza) ? pelna.slice(baza.length) : pelna.replace(/^\//, ''));
+      } catch {
+        return String(wzgledna);
+      }
     }
+    // Rodzaje gotowych obiektów wczytywanych z cfg.obiekty (cfg.gotoweTypy; null = wszystkie). Nie dotyczy warstw (cfg.warstwyObiektow).
+    const gotowyDozwolony = o => !cfg.gotoweTypy || cfg.gotoweTypy.includes(o?.typ);
     const indeksGotowych = !cfg.obiekty ? Promise.resolve(null) : pobierzJson(adresIndeksu.href)
       .then(indeks => {
         GOTOWE = indeks;
         indeks.kategorie ??= [];
         for (const p of indeks.pliki ?? []) if (p.kwartal != null) for (let r = p.od; r <= p.do; r++) latyKwartalne.add(r);
         odswiezKwartaly();
-        dodajGotowe(indeks.obiekty ?? [], sciezkaDanych(cfg.obiekty));
+        dodajGotowe((indeks.obiekty ?? []).filter(gotowyDozwolony), sciezkaDanych(cfg.obiekty));
         return indeks;
       })
       .catch(e => {
@@ -4287,7 +4475,7 @@
         const adres = new URL(p.plik, adresIndeksu).href;
         if (!plikiGotowych.has(adres)) {
           plikiGotowych.set(adres, pobierzJson(adres)
-            .then(dane => dodajGotowe(dane.obiekty ?? [], sciezkaDanych(cfg.obiekty.replace(/[^/]*$/, '') + p.plik), p.kwartal ?? null))
+            .then(dane => dodajGotowe((dane.obiekty ?? []).filter(gotowyDozwolony), sciezkaDanych(cfg.obiekty.replace(/[^/]*$/, '') + p.plik), p.kwartal ?? null))
             .catch(e => {
               plikiGotowych.delete(adres);       // przy następnej zmianie roku spróbujemy ponownie
               console.warn(`Nie wczytano obiektów ${p.plik}:`, e.message);
@@ -4693,6 +4881,33 @@
       odswiezZestawy();
     }
 
+    // ---------- Przełącznik map (cfg.mapy) ----------
+    // Odnośnik do innej mapy dostaje tuż przed przejściem bieżący rok (z suwaka), kwartał, środek i przybliżenie mapy
+    // oraz podkład – mapa docelowa zaczyna od nich (odczyt na początku start()). Granice lat, flagi i obiekty mają w obu
+    // mapach te same adresy, więc po przełączeniu przeglądarka bierze je z pamięci podręcznej.
+    function adresZmianyMapy(adres) {
+      const u = new URL(adres, location.href);
+      const rok = cfg.lata ? Number($('rok-suwak')?.value ?? biezacyRok) : null;
+      if (Number.isFinite(rok)) u.searchParams.set('rok', rok);
+      if (rok === biezacyRok && kwartalnyRok() && biezacyKwartal) u.searchParams.set('kw', biezacyKwartal);
+      const c = map.getCenter();
+      u.searchParams.set('widok', `${c.lat.toFixed(4)},${c.lng.toFixed(4)},${map.getZoom()}`);
+      if (podkladyWlaczone) u.searchParams.set('podklad', aktywnyPodklad);
+      return u.href;
+    }
+    const odnosnikiMap = [...document.querySelectorAll('#zmiana-mapy a[data-adres]')];
+    for (const a of odnosnikiMap) {
+      const odswiezAdres = () => { a.href = adresZmianyMapy(a.dataset.adres); };
+      // także przed otwarciem w nowej karcie (środkowy przycisk, menu kontekstowe) – adres jest już aktualny
+      for (const zdarzenie of ['pointerdown', 'focus', 'mouseenter', 'contextmenu', 'click']) a.addEventListener(zdarzenie, odswiezAdres);
+    }
+    // następna mapa z listy (skrót klawiszowy)
+    const nastepnaMapa = () => {
+      const lista = (cfg.mapy ?? []).filter(m => m?.adres && m?.nazwa);
+      const cel = lista[(lista.findIndex(m => m.klucz === cfg.klucz) + 1) % lista.length];
+      if (cel && cel.klucz !== cfg.klucz) location.href = adresZmianyMapy(cel.adres);
+    };
+
     // ---------- Ustawienia: legenda i skróty klawiszowe (cfg.ustawienia) ----------
     // Przycisk „⚙ Ustawienia” w nagłówku otwiera okno z linkiem do wszystkich map, legendą i listą komend z klawiszami.
     // Skrót to modyfikatory + kod fizycznego klawisza (e.code), np. "ArrowLeft", "Digit1", "Shift+KeyW" – działa tak samo
@@ -4760,6 +4975,12 @@
           wykonaj: () => { nastepnyPodklad(); pokazKomunikat(`🗺 Podkład: ${PODKLADY[aktywnyPodklad].nazwa}`); }
         });
       }
+      if (odnosnikiMap.length) {
+        KOMENDY.push({
+          id: 'mapa-nastepna', grupa: 'Mapy', nazwa: 'Przełącz mapę (przycisk pod osią czasu; ten sam rok, widok i podkład)', klawisz: 'KeyM',
+          wykonaj: nastepnaMapa
+        });
+      }
       const skrotKomendy = k => zmienioneSkroty[k.id] ?? k.klawisz;
       opisSkrotu = id => { const k = KOMENDY.find(x => x.id === id); return k && skrotKomendy(k) ? nazwaSkrotu(skrotKomendy(k)) : ''; };
 
@@ -4780,6 +5001,10 @@
           const s = id => (opisSkrotu(id) ? ` (${opisSkrotu(id)})` : '');
           $('rok-wstecz').title = `Rok wstecz${s('rok-wstecz')}`;
           $('rok-dalej').title = `Rok naprzód${s('rok-dalej')}`;
+        }
+        for (const a of odnosnikiMap) {
+          a.dataset.tytul ??= a.title;
+          a.title = `${a.dataset.tytul}${opisSkrotu('mapa-nastepna') ? ` – skrót: ${opisSkrotu('mapa-nastepna')}` : ''}`;
         }
         odswiezPanelPodkladu();            // podpowiedź przycisku „🗺 Podkład” ze skrótem
         planujOdswiezeniePanelu();

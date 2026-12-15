@@ -7,6 +7,8 @@
 // W latach 1914–1918 robi wyłącznie uzupełnienia dziur i brakujących lądów (bez przesuwania granic).
 // Na koniec każdy rok przechodzi doprecyzowanie granic i wybrzeży według Natural Earth 1:10 mln
 // (doprecyzuj-granice.js, ok. 8 s na rok); --bez-doprecyzowania je pomija (szybki podgląd samych poprawek).
+// Lata po OSTATNI_ORYGINAL (2020–2026) nie mają własnych oryginałów: dostają kopię gotowej mapy z roku OSTATNI_ORYGINAL
+// (granice państw bez zmian; okupacje i inne statusy pokazują obiekty „obszar” w dane/obiekty/<rok>.json).
 //
 // Użycie: node mapa-historyczna/narzedzia/popraw-mapy-bazowe.js [--proba] [--lata 1900-1932] [--bez-doprecyzowania]
 'use strict';
@@ -18,12 +20,14 @@ const turf = require('@turf/turf');
 const KORZEN = path.join(__dirname, '..');
 const ORYGINAL = 'c83faa2';                       // commit z nietkniętymi mapami bazowymi
 const WOJNA = [1914, 1918];                       // lata bez przesuwania granic
+const OSTATNI_ORYGINAL = 2019;                    // ostatni rok z własną mapą bazową w commicie ORYGINAL
+const OSTATNI_ROK = 2026;                         // lata OSTATNI_ORYGINAL+1 … OSTATNI_ROK = kopie mapy z roku OSTATNI_ORYGINAL
 const argv = process.argv.slice(2);
 const PROBA = argv.includes('--proba');
 const DOPRECYZUJ = !argv.includes('--bez-doprecyzowania');
 const zakresArg = (argv[argv.indexOf('--lata') + 1] || '').match(/^(\d{4})(?:-(\d{4}))?$/);
 const OD = argv.includes('--lata') && zakresArg ? +zakresArg[1] : 1900;
-const DO = argv.includes('--lata') && zakresArg ? +(zakresArg[2] || zakresArg[1]) : 2019;
+const DO = argv.includes('--lata') && zakresArg ? +(zakresArg[2] || zakresArg[1]) : OSTATNI_ROK;
 
 // ---------- Kształty pomocnicze [dł, szer] ----------
 const W = {
@@ -332,7 +336,15 @@ function wykonaj(op, mapa, rok) {
 (async () => {
   const { doprecyzujGranice } = DOPRECYZUJ ? require('./doprecyzuj-granice') : {};
   let zmienione = 0;
+  let ostatnia = null;               // tekst gotowej mapy roku OSTATNI_ORYGINAL (z tego przebiegu albo z pliku)
   for (let rok = OD; rok <= DO; rok++) {
+    if (rok > OSTATNI_ORYGINAL) {     // lata bez własnej mapy bazowej: kopia ostatniej
+      ostatnia ??= fs.readFileSync(path.join(KORZEN, 'lata', `${OSTATNI_ORYGINAL}.geojson`), 'utf8');
+      zmienione++;
+      console.log(`${rok}: kopia mapy ${OSTATNI_ORYGINAL}`);
+      if (!PROBA) fs.writeFileSync(path.join(KORZEN, 'lata', `${rok}.geojson`), ostatnia);
+      continue;
+    }
     let mapa = JSON.parse(JSON.stringify(oryginal(rok)));
     const log = [];
     for (const op of POPRAWKI) {
@@ -354,7 +366,9 @@ function wykonaj(op, mapa, rok) {
     }
     zmienione++;
     console.log(`${rok}: ${log.join('; ')}`);
-    if (!PROBA) fs.writeFileSync(path.join(KORZEN, 'lata', `${rok}.geojson`), JSON.stringify(mapa));
+    const tekst = JSON.stringify(mapa);
+    if (rok === OSTATNI_ORYGINAL) ostatnia = tekst;
+    if (!PROBA) fs.writeFileSync(path.join(KORZEN, 'lata', `${rok}.geojson`), tekst);
   }
   console.log(PROBA ? `Próba: zmieniłoby się ${zmienione} map.` : `Zapisano ${zmienione} map.`);
 })().catch(e => { console.error(e); process.exit(1); });

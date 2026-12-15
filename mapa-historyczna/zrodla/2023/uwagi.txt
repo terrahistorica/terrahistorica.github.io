@@ -1,0 +1,9 @@
+Stan na 31 grudnia 2023 r.
+
+- Rok zbudowany na podstawie 2019 r. (prośba z 2026-12-15): mapa bazowa jest kopią mapy 2019, a obszary statusów skopiowano z 2022 r. i zmieniono według zrodla/2023/obszary.txt. Znaczników i ruchów z 2019 r. nie kopiowano.
+- Statusy poza Ukrainą zaktualizowane dla tego roku (prośba z 2026-12-15 „zaktualizuj wszystkie specialne statusy na świecie”; teksty i obrysy: narzedzia/robocze/statusy-2020-2026.js). Bez zmian zostały opisy ogólne: Portoryko, Reunion, Gujana Francuska, Gwadelupa, Martynika, Falklandy, bazy Akrotiri i Dhekelia, Krym, Grenlandia.
+- Strefa turecka w północnej Syrii: obrys bez zmian zasięgu, ale geo zapisane jako lista części, żeby mapa połączyła nakładające się schematyczne kształty w jeden obrys. W 2019 r. i wcześniej (obiekt jako jeden zapis) wypełnienie ma w miejscach nałożenia dziury i kliknięcie tam nie otwiera obiektu.
+- Górski Karabach usunięty: po ofensywie z 19–20 września 2023 r. region przeszedł pod kontrolę Azerbejdżanu, a władze ormiańskie ogłosiły samorozwiązanie.
+- Nie dodano (za małe na obrys albo poza zasadami statusów): pozycji Azerbejdżanu w głębi Armenii (od 2021 r.), tureckich baz w irackim Kurdystanie, bazy At-Tanf, Naddniestrza, obszarów M23 w Kiwu. Przegląd okupacji: https://en.wikipedia.org/wiki/List_of_military_occupations
+- Ukraina: jeden obszar okupacji poza Krymem według linii frontu z 31 grudnia 2023 r. Kształty ukrainaOkupacja2023 tworzy narzedzia/robocze/ukraina-okupacja.js z migawki DeepStateMap (wpis historii nr 1704057558, 2023-12-31 21:19 UTC). Pas „status nieznany” (szara strefa, 496 km²) nie jest liczony jako okupowany. Krym ma osobny obiekt, bez zmian. Źródło https://deepstatemap.live
+- Liczby z danych źródłowych: okupowane poza Krymem 81340 km², Krym 27176 km², razem 17,98% Ukrainy. W granicach mapy bazowej obszar ma 79554 km² (różnica wynika z uproszczonego przebiegu granicy i wybrzeża na mapie bazowej; kieszenie poniżej 5 km² pominięto).

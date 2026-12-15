@@ -18,17 +18,23 @@
     MojaMapa.start({
       klucz: 'mapa-historyczna',
       tytul: 'Mapa historyczna',
-      podtytul: 'granice państw 1900–2019',
+      podtytul: 'granice państw 1900–2026',
       naglowek: 'link',
+      // przełącznik map pod osią czasu (ta sama lista w mapa-historyczno-gospodarcza/index.html); przejście zachowuje rok, widok i podkład
+      mapy: [
+        { klucz: 'mapa-historyczna', nazwa: 'Historyczna', ikona: '🏛', adres: '../mapa-historyczna/index.html', opis: 'Mapa historyczna' },
+        { klucz: 'mapa-historyczno-gospodarcza', nazwa: 'Gospodarcza', ikona: '🏭', adres: '../mapa-historyczno-gospodarcza/index.html', opis: 'Mapa historyczno-gospodarcza' }
+      ],
       organizacje: [],
       organizacjePlik: 'dane/organizacje.json',
+      panstwa: 'dane/panstwa.json',              // kliknięcie państwa otwiera okno z informacjami o nim (instrukcja: wspolne/PANSTWA.md)
       warstwyObiektow: 'dane/gospodarka.json',   // menu „Warstwy” → Gospodarka (złoża, fabryki, elektrownie, szlaki, koleje, rurociągi);
                                                  // plik generuje narzedzia/robocze/gospodarka.js
       potencjal: 'dane/potencjal.json',          // przycisk „📊 Potencjał” obok „Warstwy” (lata z pliku, na razie 1939–1943);
                                                  // plik generuje narzedzia/robocze/potencjal.js z arkusza xlsx
       zakladki: ['malowanie', 'konflikt', 'punkty'],
       lata: {
-        od: 1900, do: 2019, start: 1900, plik: 'lata/{rok}.geojson',
+        od: 1900, do: 2026, start: 1900, plik: 'lata/{rok}.geojson',   // 2020–2026: mapa bazowa = kopia 2019 (narzedzia/popraw-mapy-bazowe.js)
         znaczniki: [1914, 1918, 1939, 1945, 1948, 1950, 1968, 1973, 1991]   // ważne lata zaznaczone na osi czasu
       },
       flagi: { folder: 'flagi/', indeks: 'flagi/flagi.json' },

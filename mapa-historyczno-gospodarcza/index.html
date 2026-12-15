@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mapa historyczno-gospodarcza</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="../wspolne/styl.css">
+</head>
+<body>
+  <div id="map"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/@turf/turf@6.5.0/turf.min.js"></script>
+  <script src="../wspolne/potencjal.js"></script>
+  <script src="../wspolne/silnik.js"></script>
+  <script>
+    // Mapa historyczno-gospodarcza: to samo co mapa historyczna (granice 1900–2026, kolonie i terytoria przejęte, podkłady,
+    // warstwy, organizacje gospodarcze, potencjał państw), ale bez wydarzeń, ruchów wojsk i deportacji. Dane bierze z folderu
+    // mapa-historyczna (bez kopiowania) – poprawki granic, kolonii i warstwy „Gospodarka” od razu są widoczne na obu mapach.
+    // Własne dane w przeglądarce (kolory państw, własne obiekty, zestawy, włączone warstwy) są osobne – klucz poniżej.
+    const DANE = '../mapa-historyczna/';
+    MojaMapa.start({
+      klucz: 'mapa-historyczno-gospodarcza',
+      tytul: 'Mapa historyczno-gospodarcza',
+      podtytul: 'granice państw i kolonie 1900–2026, gospodarka 1900–2019',
+      naglowek: 'link',
+      // przełącznik map pod osią czasu (ta sama lista w mapa-historyczna/index.html); przejście zachowuje rok, widok i podkład
+      mapy: [
+        { klucz: 'mapa-historyczna', nazwa: 'Historyczna', ikona: '🏛', adres: '../mapa-historyczna/index.html', opis: 'Mapa historyczna' },
+        { klucz: 'mapa-historyczno-gospodarcza', nazwa: 'Gospodarcza', ikona: '🏭', adres: '../mapa-historyczno-gospodarcza/index.html', opis: 'Mapa historyczno-gospodarcza' }
+      ],
+      organizacje: [],
+      organizacjePlik: DANE + 'dane/organizacje.json',
+      // z pliku organizacji (24) ta mapa pokazuje tylko gospodarcze; polityczne i wojskowe (NATO, Układ Warszawski, sojusze
+      // obu wojen światowych, SEATO, CENTO, ANZUS, Liga Arabska, WNP, SzOW, państwa atomowe) zostają na mapie historycznej
+      organizacjeZPliku: ['ue', 'opec', 'rwpg', 'efta', 'g7', 'nafta', 'mercosur', 'asean', 'gcc', 'brics'],
+      panstwa: DANE + 'dane/panstwa-gospodarcza.json',   // kliknięcie państwa otwiera okno z informacjami o nim (instrukcja: wspolne/PANSTWA.md);
+                                                         // własny plik (pusty): informacje o państwach z dane/panstwa.json pokazuje tylko mapa historyczna
+      warstwyObiektow: DANE + 'dane/gospodarka.json',   // menu „Warstwy” → Gospodarka (złoża, fabryki, elektrownie, szlaki, koleje, rurociągi)
+      warstwyObiektowWlaczone: true,                     // przy pierwszym otwarciu wszystkie warstwy „Gospodarka” są włączone
+      potencjal: DANE + 'dane/potencjal.json',           // przycisk „📊 Potencjał” obok „Warstwy” (lata z pliku)
+      zakladki: ['malowanie', 'konflikt', 'punkty'],     // „konflikt” bez ruchów wojsk = zakładka „🏴 Aneksje i okupacje”
+      lata: {
+        od: 1900, do: 2026, start: 1900, plik: DANE + 'lata/{rok}.geojson',   // warstwa „Gospodarka” ma dane do 2019 r.
+        znaczniki: [1914, 1918, 1929, 1939, 1945, 1950, 1973, 1991, 2008]   // ważne lata gospodarcze na osi czasu
+      },
+      flagi: { folder: DANE + 'flagi/', indeks: DANE + 'flagi/flagi.json' },
+      obiekty: DANE + 'dane/obiekty.json',
+      gotoweTypy: ['obszar'],      // z gotowych obiektów tylko obszary: kolonie, protektoraty, mandaty, aneksje, okupacje, państwa satelickie
+                                   // (bez znaczników wydarzeń, ruchów wojsk i deportacji); gotowe zestawy – tylko terytorialne
+      ruchyWojsk: false,           // bez ruchów wojsk i deportacji także w edytorze, panelu obiektów i legendzie
+      koloryPanstw: DANE + 'dane/kolory-panstw.json',
+      zestawy: true,
+      ustawienia: true,
+      obiektyOdZoomu: 5,
+      podklady: true,              // brak / fizyczna / fizyczna szczegółowa – jak na mapie historycznej
+      kopieSwiata: 'widoczne'
+    });
+  </script>
+</body>
+</html>

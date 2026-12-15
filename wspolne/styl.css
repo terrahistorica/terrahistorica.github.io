@@ -345,6 +345,25 @@ svg.sz { overflow: visible; }
 .os-kwartal.aktywny { color: #fff; background: var(--accent); }
 /* Mapa historyczna: tytuł i link w prawym górnym rogu */
 body:has(#os-czasu) .tytul { left: auto; right: 16px; transform: none; }
+/* ===== PRZEŁĄCZNIK MAP (cfg.mapy): pod osią czasu, na środku; --os-dol (dolną krawędź osi) ustawia silnik.js ===== */
+#zmiana-mapy {
+  position: absolute; top: calc(var(--os-dol, 70px) + 8px); left: 50%; transform: translateX(-50%); z-index: 1000;
+  display: flex; gap: 2px; padding: 3px; background: var(--panel); border: 1px solid var(--border); border-radius: 12px;
+  font-size: 13px; box-shadow: 0 4px 14px #0006;
+}
+.zm-mapa {
+  display: flex; align-items: center; gap: 7px; padding: 6px 12px; border-radius: 9px;
+  color: var(--muted); font-weight: 600; text-decoration: none; white-space: nowrap; line-height: 18px;
+}
+.zm-ikona { font-size: 15px; }
+a.zm-mapa:hover { color: var(--text); background: #ffffff14; }
+a.zm-mapa:focus-visible { outline: 2px solid #aab0ff; outline-offset: 1px; }
+.zm-mapa.aktywna { color: #fff; background: var(--accent); cursor: default; }
+/* średnia szerokość: same ikony (nazwy w podpowiedzi), żeby nie zachodził na panele po bokach */
+@media (max-width: 999px) {
+  .zm-nazwa { display: none; }
+  .zm-mapa { padding: 6px 10px; }
+}
 /* ===== PANEL OBIEKTÓW: kategorie → podkategorie → obiekty (po prawej) ===== */
 #panel-obiektow { position: absolute; top: 118px; right: 16px; width: 320px; z-index: 1000; font-size: 13px; }
 body:has(.tytul.tylko-link) #panel-obiektow { top: 66px; }
@@ -471,6 +490,10 @@ body:has(.tytul.tylko-link) #panel-obiektow { top: 66px; }
   body:has(#os-czasu) .os-tor { flex: 1 1 auto; min-width: 0; }
   body:has(#os-czasu) #os-czasu input[type=range] { width: 100%; }
   body:has(#os-czasu) .tytul { top: var(--pod-osia); right: 8px; }
+  /* przełącznik map: w rzędzie „Edytor” / „⚙ Ustawienia”, na środku, tej samej wysokości co przyciski */
+  body:has(#os-czasu) #zmiana-mapy { top: var(--pod-osia); }
+  .zm-mapa { padding: 8px 11px; }
+  .zm-nazwa { display: none; }
   body:has(#os-czasu) #edytor {
     top: var(--pod-osia); left: 8px; width: calc(50% - 12px);
     max-height: calc(100vh - var(--pod-osia) - 8px); max-height: calc(100dvh - var(--pod-osia) - 8px);
@@ -585,6 +608,12 @@ body:has(.tytul.tylko-link) #panel-obiektow { top: 66px; }
 .oo-karta:hover { color: var(--text); }
 .oo-karta.aktywna { color: var(--text); border-bottom-color: var(--accent); }
 .oo-szczegoly { font-size: 15px; gap: 9px 22px; grid-template-columns: minmax(8em, 15em) 1fr; }
+/* okno państwa: kilka kart obok siebie (zawijane na wąskim oknie), tabelka z etykietami o stałej szerokości, źródła drobnym drukiem */
+.oo-karty-kraju { flex-wrap: wrap; row-gap: 0; }
+.oo-karty-kraju .oo-karta { padding: 8px 13px; }
+.oo-kraj { font-size: 14.5px; gap: 8px 20px; grid-template-columns: minmax(8em, 16em) 1fr; }
+.oo-kraj dd { overflow-wrap: anywhere; }
+.oo-zrodlo { margin: 18px 0 0; padding-top: 12px; border-top: 1px solid var(--border); color: var(--muted); font-size: 12.5px; line-height: 1.55; max-width: 70ch; }
 .oo-opis { font-size: 15.5px; line-height: 1.7; max-width: 70ch; }
 .oo-opis p { margin: 0 0 14px; }
 .oo-brak { color: var(--muted); }
@@ -601,6 +630,7 @@ body:has(.tytul.tylko-link) #panel-obiektow { top: 66px; }
 .oo-lata input { width: 84px; margin: 0 4px; }
 @media (max-width: 760px) {
   #okno-obiektu { width: 100vw; min-width: 0; padding: 16px; }
+  .oo-kraj { grid-template-columns: minmax(6.5em, 42%) 1fr; gap: 7px 14px; }
 }
 
 /* ===== FLAGI PAŃSTW (wybór w menu kolorowania) ===== */
