@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mapa geograficzna</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="../wspolne/styl.css">
+</head>
+<body>
+  <div id="map"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/@turf/turf@6.5.0/turf.min.js"></script>
+  <script src="../wspolne/silnik.js"></script>
+  <script>
+    // Mapa geograficzna: współczesny świat – granice państw z 2026 r. (bez osi czasu, menu „Warstwy” i zestawów), podkład fizyczny, informacje o państwach,
+    // terytoria zależne i okupacja na Ukrainie (gotowe obszary 2026 r.). Bez wydarzeń, ruchów wojsk, deportacji i warstwy „Gospodarka”.
+    // Dane bierze z folderu mapa-historyczna (bez kopiowania) – poprawki granic i informacji o państwach z 2026 r. są od razu widoczne
+    // na wszystkich mapach. Własne dane w przeglądarce (kolory państw, własne obiekty, zestawy) są osobne – klucz poniżej.
+    const DANE = '../mapa-historyczna/';
+    const ROK = 2026;
+    MojaMapa.start({
+      klucz: 'mapa-geograficzna',
+      tytul: 'Mapa geograficzna',
+      podtytul: 'granice państw 2026',
+      naglowek: 'link',
+      // przełącznik map (ta sama lista w mapa-historyczna/index.html i mapa-historyczno-gospodarcza/index.html);
+      // przejście z innej mapy zachowuje widok i podkład (rok tutaj jest zawsze 2026)
+      mapy: [
+        { klucz: 'mapa-historyczna', nazwa: 'Historyczna', ikona: '🏛', adres: '../mapa-historyczna/index.html', opis: 'Mapa historyczna' },
+        { klucz: 'mapa-historyczno-gospodarcza', nazwa: 'Gospodarcza', ikona: '🏭', adres: '../mapa-historyczno-gospodarcza/index.html', opis: 'Mapa historyczno-gospodarcza' },
+        { klucz: 'mapa-geograficzna', nazwa: 'Geograficzna', ikona: '🌍', adres: '../mapa-geograficzna/index.html', opis: 'Mapa geograficzna' }
+      ],
+      organizacje: [],             // bez menu „Warstwy” (brak organizacji i warstw obiektów)
+      panstwa: DANE + 'dane/panstwa.json',               // kliknięcie państwa otwiera okno z informacjami (dane 2026 r., instrukcja: wspolne/PANSTWA.md)
+      zakladki: ['malowanie', 'punkty'],
+      lata: { od: ROK, do: ROK, start: ROK, plik: DANE + 'lata/{rok}.geojson' },   // jeden rok = granice 2026 bez widocznej osi czasu
+      flagi: { folder: DANE + 'flagi/', indeks: DANE + 'flagi/flagi.json' },
+      obiekty: DANE + 'dane/obiekty.json',
+      gotoweTypy: ['obszar'],      // z gotowych obiektów tylko obszary: terytoria zależne, okupacja (bez znaczników i ruchów)
+      ruchyWojsk: false,
+      koloryPanstw: DANE + 'dane/kolory-panstw.json',
+      zestawy: false,              // bez panelu „Zestawy”
+      ustawienia: true,
+      obiektyOdZoomu: 5,
+      podklady: true,              // brak / fizyczna / fizyczna szczegółowa
+      podkladStart: 'fizyczna',    // przy pierwszym otwarciu – mapa fizyczna (potem zapamiętany wybór)
+      kopieSwiata: 'widoczne'
+    });
+  </script>
+</body>
+</html>

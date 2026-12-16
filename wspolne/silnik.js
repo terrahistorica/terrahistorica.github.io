@@ -119,6 +119,8 @@
     organizacjeZPliku: null,       // które organizacje brać z pliku "organizacjePlik": lista kluczy (np. ['opec', 'efta']); null = wszystkie
     panstwa: null,                 // plik z informacjami o państwach (np. 'dane/panstwa.json'): kliknięcie państwa bez narzędzia otwiera
                                    // okno z informacjami – takie jak okno obiektu – zamiast przybliżać mapę (instrukcja: wspolne/PANSTWA.md)
+    handel: null,                  // folder z plikami handlu (np. 'dane/handel/': indeks.json + handel-<rok>.json) dla zakładek
+                                   // okna państwa z polem typ: 'handel' (Eksport | Import, towary i partnerzy; wspolne/PANSTWA.md)
     warstwyDanych: [],             // dodatkowe warstwy linii z plików
     warstwyObiektow: null,         // plik z warstwami obiektów (np. 'dane/gospodarka.json'): { warstwy: [...], obiekty: [...] } –
                                    // znaczniki i ruchy włączane w menu „Warstwy”, z danymi w dymku (pole "gospodarka")
@@ -128,7 +130,8 @@
     koloryPanstw: null,            // plik z domyślnymi wypełnieniami państw ({ kraje: { kod: styl } }), wczytywany raz,
                                    // gdy mapa w tej przeglądarce nie ma jeszcze żadnych wypełnień państw
     widok: { srodek: [25, 10], zoom: 2 },
-    lata: null,                    // { od, do, start, plik: 'lata/{rok}.geojson' } = oś czasu
+    lata: null,                    // { od, do, start, plik: 'lata/{rok}.geojson' } = oś czasu; od = do (jeden rok, np. mapa geograficzna)
+                                   // = granice tego roku bez widocznej osi czasu
     flagi: null,                   // { folder: 'flagi/', indeks: 'flagi/flagi.json' } = wypełnianie flagami
     obiekty: null,                 // indeks gotowych obiektów: kategorie, kształty pomocnicze i pliki z obiektami
                                    // (każdy plik z zakresem lat; wczytywany dopiero dla roku, który go potrzebuje)
@@ -148,6 +151,7 @@
                                    // (są stale narysowane, przy oddaleniu tylko niewidoczne); null = widać zawsze
     podklady: false,               // true = przycisk „🗺 Podkład” (prawy dolny róg): brak / fizyczna / fizyczna szczegółowa;
                                    // każdy podkład ma własny wygląd i własne kolory państw (patrz PODKLADY niżej)
+    podkladStart: 'brak',          // podkład przy pierwszym otwarciu mapy w przeglądarce (potem zapamiętany wybór użytkownika)
     kopieSwiata: 'wszystkie'       // 'wszystkie' = świat zawsze w 3 kopiach (lewa, środkowa, prawa) – stan sprzed optymalizacji;
                                    // 'widoczne' = rysowane tylko kopie, które są (albo zaraz będą) w widoku – mniej SVG, szybsza mapa.
                                    // Adres ?kopie=wszystkie albo ?kopie=widoczne nadpisuje to ustawienie (do porównań)
@@ -559,6 +563,7 @@
     let warstwaKrajuWOknie = null;   // kliknięta część tego państwa na mapie (do przycisku „Przybliż do państwa”)
     let INFO_PANSTW = null;          // informacje o państwach z pliku cfg.panstwa: { klucz państwa: [wpisy] }
     let ZRODLA_PANSTW = {};          // wspólne opisy źródeł z tego pliku: wpis podaje je jako "@klucz"
+    let handelKierunek = 'eksport', handelTowar = null;   // zakładka „Handel” okna państwa: Eksport/Import i rozwinięty towar (kod HS)
     let zakladkaOkna = 'opis', idZakladkiOkna = null;   // aktywna karta okna ruchu wojsk: 'opis' albo 'szczegoly'
     let zestawyZPliku = null;        // gotowe zestawy z indeksu obiektów (przeliczone do formatu stanu)
     let filtrZestawow;               // undefined = do przeliczenia, null = żaden zestaw nie jest włączony, Set = id obiektów
@@ -847,7 +852,9 @@
     const podkladyWlaczone = Boolean(cfg.podklady) && !szczegolowa;
     const KLUCZ_PODKLADU = `${KLUCZ}-podklad`;
     const zapisanyPodklad = podkladyWlaczone ? (pamiec.czytaj(KLUCZ_PODKLADU, null) ?? {}) : {};
-    let aktywnyPodklad = podkladyWlaczone && Object.hasOwn(PODKLADY, zapisanyPodklad.wybrany) ? zapisanyPodklad.wybrany : 'brak';
+    let aktywnyPodklad = !podkladyWlaczone ? 'brak'
+      : Object.hasOwn(PODKLADY, zapisanyPodklad.wybrany) ? zapisanyPodklad.wybrany
+      : Object.hasOwn(PODKLADY, cfg.podkladStart) ? cfg.podkladStart : 'brak';
     const wygladPodkladow = {};      // podkład -> zmienione pola wyglądu (tylko te, które różnią się od domyślnych)
     for (const [k, p] of Object.entries(PODKLADY)) {
       const z = zapisanyPodklad.wyglad?.[k];
@@ -2715,12 +2722,16 @@
       if (!daneKraje[k]) { zamknijOkno(); return; }
       obiektWOknie = null;
       ustawWyroznienie();
-      if (krajWOknie !== k) zakladkaKraju = null;     // nowe państwo zawsze otwiera się na pierwszym widoku
+      if (krajWOknie !== k) { zakladkaKraju = null; handelTowar = null; }   // nowe państwo zawsze otwiera się na pierwszym widoku
       ustawKrajWOknie(k, warstwa);
       const w = wpisPanstwa(k);
       // karty: pierwsza z pól samego wpisu, kolejne z pola zakladki; pusta karta dodatkowa jest pomijana
       const karta = (z, nazwa) => ({
         nazwa: String(nazwa ?? '').trim(),
+        handel: z?.typ === 'handel' && Boolean(cfg.handel),   // zakładka „Handel”: treść z plików cfg.handel
+        // wykres kołowy nad tabelką: { tytul, jednostka, czesci: [[nazwa, liczba]], reszta } (wspolne/PANSTWA.md)
+        wykres: Array.isArray(z?.wykres?.czesci) && z.wykres.czesci.some(c => Array.isArray(c) && c[1] > 0)
+          ? { ...z.wykres, czesci: z.wykres.czesci.filter(c => Array.isArray(c) && Number.isFinite(+c[1])).map(c => [String(c[0]), +c[1]]) } : null,
         dane: (Array.isArray(z?.dane) ? z.dane : [])
           .map(p => (Array.isArray(p) ? [String(p[0] ?? '').trim(), wartoscSzczegolu(p[1])] : []))
           .filter(([etykieta, wartosc]) => etykieta && wartosc),
@@ -2729,15 +2740,17 @@
       });
       const dodatkowe = (Array.isArray(w?.zakladki) ? w.zakladki : [])
         .filter(z => z && typeof z === 'object').map(z => karta(z, z.nazwa))
-        .filter(z => z.nazwa && (z.dane.length || z.opis));
+        .filter(z => z.nazwa && (z.dane.length || z.opis || z.handel || z.wykres));
       const karty = [karta(w, dodatkowe.length ? (w?.nazwaZakladki ?? 'Ogólne') : ''), ...dodatkowe];
       const aktywna = Math.max(0, karty.findIndex(z => z.nazwa === zakladkaKraju));
       const panel = (z, i) => `
         <div class="oo-panel" data-panel="kraj-${i}"${karty.length > 1 ? ' role="tabpanel"' : ''}${i === aktywna ? '' : ' hidden'}>
+          ${z.wykres ? wykresZakladki(z.wykres) : ''}
           ${gdy(z.dane.length, `<dl class="oo-meta oo-kraj">${z.dane.map(([n, wartosc]) => `<dt>${esc(n)}</dt><dd>${esc(wartosc)}</dd>`).join('')}</dl>`)}
+          ${z.handel ? `<div class="handel">${trescHandlu(k)}</div>` : ''}
           <div class="oo-opis">
             ${z.opis ? akapity(z.opis) : ''}
-            ${z.opis || z.dane.length ? '' : '<p class="oo-brak">Brak informacji o tym państwie.</p>'}
+            ${z.opis || z.dane.length || z.handel || z.wykres ? '' : '<p class="oo-brak">Brak informacji o tym państwie.</p>'}
           </div>
           ${gdy(z.zrodlo, `<p class="oo-zrodlo">Źródła: ${esc(z.zrodlo)}</p>`)}
         </div>`;
@@ -2768,6 +2781,162 @@
       if (waskiEkran()) zamknijOkno();        // na telefonie okno zasłania całą mapę
       przyblizDoKraju(warstwa, true);
     }
+
+    // ---------- Zakładka „Handel” okna państwa (zakładka z typ: 'handel', pliki z folderu cfg.handel) ----------
+    // indeks.json: { lata: [...], kody: { "<rok>": { "<kod mapy>": "ISO3" } } } (generuje handel-indeks.js);
+    // handel-<rok>.json: { kraje: { ISO3: { eksport|import: { suma, dobra: [{ kod, wartosc, partnerzy: [[ISO3, w]], pozostali }] } } },
+    // nazwyKrajow, towary }. Indeks i pliki roczne są pobierane przy pierwszym użyciu i zostają w pamięci.
+    const handelWczytywane = new Set();      // klucze ('indeks' albo rok), których pobieranie już ruszyło
+    const handelGotowe = new Map();          // klucz -> wczytany plik (null po błędzie – wtedy „brak danych”)
+    function wczytajHandel(klucz, adres) {
+      if (handelWczytywane.has(klucz)) return;
+      handelWczytywane.add(klucz);
+      // indeks zawsze świeży (mały, a po dodaniu roku zmienia się pod tym samym adresem); pliki roczne mogą być z pamięci przeglądarki
+      pobierzJson(cfg.handel + adres + (klucz === 'indeks' ? `?t=${Date.now()}` : ''))
+        .then(d => { handelGotowe.set(klucz, d); }, e => { handelGotowe.set(klucz, null); console.warn(`Nie wczytano danych handlu ${adres}:`, e.message); })
+        .then(odswiezHandel);
+    }
+    // kwoty po polsku: 13,1 mld USD / 901 mln USD
+    function kwotaUSD(v) {
+      const f = (x, c) => x.toLocaleString('pl-PL', { minimumFractionDigits: c, maximumFractionDigits: c });
+      if (v >= 1e12) return `${f(v / 1e12, 2)} bln USD`;
+      if (v >= 1e9) return `${f(v / 1e9, 1)} mld USD`;
+      if (v >= 1e6) return `${f(v / 1e6, v >= 1e7 ? 0 : 1)} mln USD`;
+      if (v >= 1e3) return `${f(v / 1e3, 0)} tys. USD`;
+      return `${f(v, 0)} USD`;
+    }
+    const udzialProc = (v, suma) => (!suma ? '—' : v > 0 && v / suma < 0.005 ? '<1%' : `${Math.round(v / suma * 100)}%`);
+    // Wykres kołowy (pierścień) w SVG: czesci = [{ nazwa, wartosc, kolor, opis, akcja: { akcja, kod } }]; wycinki z 2-px przerwą
+    // w kolorze panelu, dymek z opisem (title), opcjonalny podpis w środku. Kolory: paleta kategorii sprawdzona na ciemnym
+    // tle okna (#0c0f1f), najwyżej 7 barw – dalsze części idą do szarej „reszty”.
+    const KOLORY_WYKRESU = ['#338ced', '#e76624', '#00a888', '#d28e05', '#e24d8b', '#0aac23', '#9887ef'];
+    const KOLOR_RESZTY = '#4b5274';
+    function wykresKolowy(czesci, srodek = '') {
+      const R = 70, r = 42, C = 80;
+      const suma = czesci.reduce((a, c) => a + Math.max(0, c.wartosc), 0);
+      if (!(suma > 0)) return '';
+      const punkt = (kat, promien) => [(C + promien * Math.sin(kat)).toFixed(2), (C - promien * Math.cos(kat)).toFixed(2)];
+      let kat = 0;
+      const wycinki = czesci.filter(c => c.wartosc > 0).map(c => {
+        const ulamek = c.wartosc / suma, k0 = kat, k1 = kat + ulamek * 2 * Math.PI;
+        kat = k1;
+        const akcja = c.akcja ? ` data-akcja="${c.akcja.akcja}" data-kod="${esc(c.akcja.kod)}"` : '';
+        const dymek = `<title>${esc(c.opis ?? c.nazwa)}</title>`;
+        if (ulamek > 0.9999) {
+          return `<circle class="wk-wycinek"${akcja} cx="${C}" cy="${C}" r="${(R + r) / 2}" fill="none" style="stroke:${c.kolor}">${dymek}</circle>`;
+        }
+        const duzy = k1 - k0 > Math.PI ? 1 : 0;
+        const [x0, y0] = punkt(k0, R), [x1, y1] = punkt(k1, R), [x2, y2] = punkt(k1, r), [x3, y3] = punkt(k0, r);
+        return `<path class="wk-wycinek"${akcja} fill="${c.kolor}" d="M${x0} ${y0}A${R} ${R} 0 ${duzy} 1 ${x1} ${y1}L${x2} ${y2}A${r} ${r} 0 ${duzy} 0 ${x3} ${y3}Z">${dymek}</path>`;
+      }).join('');
+      const podpis = srodek ? `<text class="wk-srodek" x="${C}" y="${C + 4}" text-anchor="middle">${esc(srodek)}</text>` : '';
+      return `<svg class="wk-kolo" viewBox="0 0 160 160" role="img" aria-label="Wykres kołowy">${wycinki}${podpis}</svg>`;
+    }
+    // Wykres z pola wykres zakładki: { tytul, jednostka: '%', czesci: [[nazwa, liczba]], reszta } – dla „%” brakująca do 100
+    // część dostaje nazwę z pola reszta; legenda podaje wartości z pliku (bez przeliczania)
+    function wykresZakladki(w) {
+      const czesci = w.czesci.map(([nazwa, wartosc], i) => ({ nazwa, wartosc, kolor: KOLORY_WYKRESU[i] ?? KOLOR_RESZTY }));
+      const suma = czesci.reduce((a, c) => a + c.wartosc, 0);
+      if (w.jednostka === '%' && w.reszta && suma < 99.95) czesci.push({ nazwa: w.reszta, wartosc: 100 - suma, kolor: KOLOR_RESZTY, reszta: true });
+      const jedn = w.jednostka === '%' ? '%' : w.jednostka ? ` ${w.jednostka}` : '';
+      const liczba = v => `${v.toLocaleString('pl-PL', { maximumFractionDigits: 1 })}${jedn}`;
+      czesci.forEach(c => { c.opis = `${c.nazwa}: ${liczba(c.wartosc)}`; });
+      const legenda = czesci.map(c => `
+        <li${c.reszta ? ' class="wk-reszta"' : ''}><i style="background:${c.kolor}"></i><span>${esc(c.nazwa)}</span><b>${esc(liczba(c.wartosc))}</b></li>`).join('');
+      return `<div class="wk">
+        ${gdy(w.tytul, `<div class="wk-tytul">${esc(w.tytul)}</div>`)}
+        <div class="wk-uklad">${wykresKolowy(czesci)}<ul class="wk-legenda">${legenda}</ul></div>
+      </div>`;
+    }
+    function trescHandlu(k) {
+      const brak = tekst => `<p class="oo-brak handel-brak">${esc(tekst)}</p>`;
+      if (!handelGotowe.has('indeks')) { wczytajHandel('indeks', 'indeks.json'); return brak('Wczytywanie danych handlu…'); }
+      const indeks = handelGotowe.get('indeks');
+      const lata = (indeks?.lata ?? []).map(Number).sort((a, b) => a - b);
+      if (!lata.length) return brak('brak danych');
+      const rok = biezacyRok ?? lata[lata.length - 1];
+      if (rok < lata[0]) return brak('brak danych (Atlas Harvardu od 1995)');
+      const rokDanych = lata.filter(r => r <= rok).pop();
+      const iso = indeks.kody?.[rokDanych]?.[String(k).split('|')[0]];
+      if (!iso) return brak('brak danych');
+      if (!handelGotowe.has(rokDanych)) { wczytajHandel(rokDanych, `handel-${rokDanych}.json`); return brak('Wczytywanie danych handlu…'); }
+      const plik = handelGotowe.get(rokDanych);
+      const kierunek = plik?.kraje?.[iso]?.[handelKierunek];
+      const przelacznik = `<div class="handel-przelacznik" role="group">${[['eksport', 'Eksport'], ['import', 'Import']].map(([w, n]) => `
+        <button type="button" class="btn${w === handelKierunek ? ' aktywny' : ''}" data-akcja="handel-kierunek" data-kierunek="${w}" aria-pressed="${w === handelKierunek}">${n}</button>`).join('')}</div>`;
+      // dane starsze niż rok na osi: wyraźne ostrzeżenie, żeby nie brać ich za stan bieżący
+      const ostrzezenie = gdy(rokDanych !== rok, `<div class="handel-ostrzezenie" role="note">⚠ <b>Dane z ${rokDanych} r., nie z ${rok} r.</b>
+        Najnowszy rok w Atlasie Harvardu to ${rokDanych} – kierunki i wartości handlu mogą nie oddawać sytuacji z ${rok} r.</div>`);
+      if (!kierunek || !kierunek.dobra?.length) return przelacznik + ostrzezenie + brak('brak danych');
+      const eksport = handelKierunek === 'eksport';
+      const nazwaKrajuH = i => plik.nazwyKrajow?.[i] ?? i;
+      const nazwaTowaru = g => plik.towary?.[g.kod] ?? `towar ${g.kod}`;
+      const N = KOLORY_WYKRESU.length;
+      const dobra = kierunek.dobra.slice(0, 10);
+      // towary: 7 największych w kolorach, reszta (8.–10. i wszystkie dalsze) w szarym wycinku „pozostałe towary”
+      const resztaTowarow = Math.max(0, kierunek.suma - dobra.slice(0, N).reduce((a, g) => a + g.wartosc, 0));
+      const opisCzesci = (nazwa, v, suma) => `${nazwa}: ${kwotaUSD(v)} (${udzialProc(v, suma)})`;
+      const kolo = wykresKolowy([
+        ...dobra.slice(0, N).map((g, i) => ({ wartosc: g.wartosc, kolor: KOLORY_WYKRESU[i],
+          opis: opisCzesci(nazwaTowaru(g), g.wartosc, kierunek.suma), akcja: { akcja: 'handel-towar', kod: g.kod } })),
+        { wartosc: resztaTowarow, kolor: KOLOR_RESZTY, opis: opisCzesci('pozostałe towary', resztaTowarow, kierunek.suma) }
+      ], eksport ? 'eksport' : 'import');
+      const towary = dobra.map((g, i) => {
+        const otwarty = g.kod === handelTowar;
+        const partnerzy = (g.partnerzy ?? []).slice(0, 10);
+        const wiersz = (nazwa, v, kolor, pozostale = false) => `
+          <li class="handel-partner${pozostale ? ' handel-pozostale' : ''}">
+            <i style="background:${kolor}"></i>
+            <span class="handel-kraj">${esc(nazwa)}</span>
+            <span class="handel-kwota">${kwotaUSD(v)}</span>
+            <span class="handel-udzial">${esc(udzialProc(v, g.wartosc))}</span>
+          </li>`;
+        let rozwiniecie = '';
+        if (otwarty) {
+          // partnerzy: 7 największych w kolorach, 8.–10. i „pozostali” razem w szarym wycinku
+          const resztaKrajow = partnerzy.slice(N).reduce((a, p) => a + p[1], 0) + Math.max(0, g.pozostali ?? 0);
+          const koloPartnerow = wykresKolowy([
+            ...partnerzy.slice(0, N).map(([p, v], j) => ({ wartosc: v, kolor: KOLORY_WYKRESU[j], opis: opisCzesci(nazwaKrajuH(p), v, g.wartosc) })),
+            { wartosc: resztaKrajow, kolor: KOLOR_RESZTY, opis: opisCzesci('pozostałe kraje', resztaKrajow, g.wartosc) }
+          ]);
+          rozwiniecie = `<div class="handel-partnerzy">
+            <div class="handel-podpis">${eksport ? 'Eksport tego towaru — dokąd' : 'Import tego towaru — skąd'} (${partnerzy.length} ${eksport ? 'największych odbiorców' : 'największych dostawców'})</div>
+            <div class="wk-uklad">${koloPartnerow}
+              <ul class="handel-partnerzy-lista">
+                ${partnerzy.map(([p, v], j) => wiersz(nazwaKrajuH(p), v, KOLORY_WYKRESU[j] ?? KOLOR_RESZTY)).join('')}
+                ${gdy(g.pozostali > 0, wiersz('pozostałe kraje', g.pozostali, KOLOR_RESZTY, true))}
+              </ul>
+            </div>
+          </div>`;
+        }
+        return `
+          <div class="handel-towar${otwarty ? ' otwarty' : ''}">
+            <button type="button" class="handel-towar-przycisk" data-akcja="handel-towar" data-kod="${esc(g.kod)}" aria-expanded="${otwarty}"${i >= N ? ' title="Na wykresie w części „pozostałe towary”"' : ''}>
+              <i class="handel-znak" style="background:${KOLORY_WYKRESU[i] ?? KOLOR_RESZTY}"></i>
+              <span class="handel-nazwa">${esc(nazwaTowaru(g))} <small>· ${esc(g.kod)}</small></span>
+              <b class="handel-wartosc">${kwotaUSD(g.wartosc)}</b>
+              <span class="handel-udzial">${esc(udzialProc(g.wartosc, kierunek.suma))}</span>
+              <span class="handel-strzalka" aria-hidden="true">${otwarty ? '⌄' : '›'}</span>
+            </button>
+            ${rozwiniecie}
+          </div>`;
+      }).join('');
+      return `${przelacznik}${ostrzezenie}
+        <div class="wk-uklad handel-gora">${kolo}
+          <div class="handel-podsumowanie">
+            <div class="handel-ogolem">Ogółem: <b>${kwotaUSD(kierunek.suma)}</b> <span class="handel-rok">${rokDanych}</span></div>
+            <div class="handel-reszta-opis"><i style="background:${KOLOR_RESZTY}"></i>pozostałe towary: ${kwotaUSD(resztaTowarow)} (${esc(udzialProc(resztaTowarow, kierunek.suma))})</div>
+            <div class="handel-reszta-opis">kolory wycinków = znaczniki na liście niżej</div>
+          </div>
+        </div>
+        <div class="handel-podpis">Główne towary (HS, 4 cyfry) – kliknij towar albo wycinek, żeby zobaczyć ${eksport ? 'odbiorców' : 'dostawców'}:</div>
+        <div class="handel-lista">${towary}</div>`;
+    }
+    function odswiezHandel() {
+      const pojemnik = krajWOknie && okno.querySelector('.handel');
+      if (pojemnik) pojemnik.innerHTML = trescHandlu(krajWOknie);
+    }
+
     if (cfg.panstwa) {
       // bez pliku (albo z pustym) okno też działa – pokazuje nazwę państwa i „Brak informacji”
       pobierzJson(cfg.panstwa).then(d => {
@@ -3072,6 +3241,13 @@
         okno.querySelectorAll('.oo-panel').forEach(p => { p.hidden = p.dataset.panel !== karta; });
         if (krajWOknie) okno.scrollTop = 0;
       }
+      else if (akcja === 'handel-kierunek') {
+        if (handelKierunek !== cel.dataset.kierunek) { handelKierunek = cel.dataset.kierunek; handelTowar = null; odswiezHandel(); }
+      }
+      else if (akcja === 'handel-towar') {
+        handelTowar = handelTowar === cel.dataset.kod ? null : cel.dataset.kod;   // jeden towar otwarty naraz
+        odswiezHandel();
+      }
       else if (akcja === 'przybliz-kraj') przyblizDoKrajuZOkna();
       else if (akcja === 'usun') usunObiektZOkna();
       else if (akcja === 'wyglad-z-pliku') przywrocWygladZPliku();
@@ -3147,7 +3323,10 @@
     // ---------- Oś czasu i panel obiektów (mapa historyczna) ----------
     if (cfg.lata) {
       const { od: pierwszy, do: ostatni } = cfg.lata;
-      document.body.append(el('div', { id: 'os-czasu', className: 'panel' }));
+      // Jeden rok (od = do, np. mapa geograficzna): oś czasu jest ukryta. Element zostaje w dokumencie, bo układ paneli
+      // (styl.css: body:has(#os-czasu)) liczy od niego miejsce – ukryta oś zajmuje tylko górny margines (ustawOsDol)
+      const jedenRok = pierwszy === ostatni;
+      document.body.append(el('div', { id: 'os-czasu', className: 'panel', hidden: jedenRok }));
       $('os-czasu').innerHTML = `
         <button class="btn" id="rok-wstecz" title="Rok wstecz">◀</button>
         <div class="os-tor">
@@ -3190,7 +3369,8 @@
       // dolna krawędź osi trafia do zmiennej CSS --os-dol (styl.css, blok „TELEFON”). Liczona po ułożeniu
       // etykiet, a nie osobnym obserwatorem osi (Safari zgłaszał wtedy „ResizeObserver loop”).
       const osCzasu = $('os-czasu');
-      const ustawOsDol = () => document.documentElement.style.setProperty('--os-dol', `${Math.round(osCzasu.getBoundingClientRect().bottom)}px`);
+      // ukryta oś (jeden rok): 8 px, żeby przełącznik map i rząd przycisków stały przy górnej krawędzi jak inne przyciski
+      const ustawOsDol = () => document.documentElement.style.setProperty('--os-dol', `${jedenRok ? 8 : Math.round(osCzasu.getBoundingClientRect().bottom)}px`);
       new ResizeObserver(() => { ulozZnaczniki(); ustawOsDol(); }).observe(suwak);
 
       const ustawRok = r => {
@@ -4543,8 +4723,9 @@
       const mapaMaKolory = Object.keys(stan.kraje).length > 0;
       if (znane ? !mapaMaKolory : mapaMaKolory) return;
       let zmiana = false;
-      // kody dopisane do pliku trafiają też do kolorów pozostałych podkładów (tych, które mają już jakieś kolory)
-      const zestawy = [stan.kraje, ...(znane ? Object.values(stan.krajePodkladow ?? {}).filter(z => Object.keys(z).length) : [])];
+      // kody dopisane do pliku trafiają też do kolorów pozostałych podkładów (tych, które mają już jakieś kolory);
+      // pierwszy zasiew wypełnia też puste kolory pozostałych podkładów (mapa z cfg.podkladStart innym niż „brak”)
+      const zestawy = [stan.kraje, ...Object.values(stan.krajePodkladow ?? {}).filter(z => (znane ? Object.keys(z).length > 0 : !Object.keys(z).length))];
       for (const [k, st] of Object.entries(plik.kraje)) {
         if (!st || typeof st !== 'object' || znane?.has(k)) continue;
         for (const kraje of zestawy) {
