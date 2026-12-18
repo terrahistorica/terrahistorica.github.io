@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mapa historyczno-gospodarcza</title>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-  <link rel="stylesheet" href="../wspolne/styl.css?v=2026-12-16-handel2024"><!-- ?v= wymusza pobranie nowej wersji (zmieniać po większych zmianach) -->
+  <link rel="stylesheet" href="../wspolne/styl.css?v=2026-12-17-nieuznane"><!-- ?v= wymusza pobranie nowej wersji (zmieniać po większych zmianach) -->
+  <link rel="stylesheet" href="../wspolne/atlas.css?v=2026-12-18-tlo">
 </head>
 <body>
   <div id="map"></div>
@@ -13,7 +14,8 @@
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="https://unpkg.com/@turf/turf@6.5.0/turf.min.js"></script>
   <script src="../wspolne/potencjal.js"></script>
-  <script src="../wspolne/silnik.js?v=2026-12-16-handel2024"></script>
+  <script src="../wspolne/silnik.js?v=2026-12-18-atlas"></script>
+  <script src="../wspolne/atlas.js?v=2026-12-18-tlo"></script>
   <script>
     // Mapa historyczno-gospodarcza: to samo co mapa historyczna (granice 1900–2026, kolonie i terytoria przejęte, podkłady,
     // warstwy, organizacje gospodarcze, potencjał państw), ale bez wydarzeń, ruchów wojsk i deportacji. Dane bierze z folderu
@@ -21,11 +23,13 @@
     // Własne dane w przeglądarce (kolory państw, własne obiekty, zestawy, włączone warstwy) są osobne – klucz poniżej.
     const DANE = '../mapa-historyczna/';
     MojaMapa.start({
+      interfejsAtlasu: window.interfejsAtlasu,
+      grupujGospodarke: true,
       klucz: 'mapa-historyczno-gospodarcza',
       tytul: 'Mapa historyczno-gospodarcza',
       podtytul: 'granice państw i kolonie 1900–2026, gospodarka 1900–2019',
       naglowek: 'link',
-      // przełącznik map pod osią czasu (ta sama lista w mapa-historyczna/index.html i mapa-geograficzna/index.html); przejście zachowuje rok, widok i podkład
+      // przełącznik map w nagłówku (ta sama lista w mapa-historyczna/index.html i mapa-geograficzna/index.html); przejście zachowuje rok, widok i podkład
       mapy: [
         { klucz: 'mapa-historyczna', nazwa: 'Historyczna', ikona: '🏛', adres: '../mapa-historyczna/index.html', opis: 'Mapa historyczna' },
         { klucz: 'mapa-historyczno-gospodarcza', nazwa: 'Gospodarcza', ikona: '🏭', adres: '../mapa-historyczno-gospodarcza/index.html', opis: 'Mapa historyczno-gospodarcza' },
@@ -36,7 +40,7 @@
       // z pliku organizacji (24) ta mapa pokazuje tylko gospodarcze; polityczne i wojskowe (NATO, Układ Warszawski, sojusze
       // obu wojen światowych, SEATO, CENTO, ANZUS, Liga Arabska, WNP, SzOW, państwa atomowe) zostają na mapie historycznej
       organizacjeZPliku: ['ue', 'opec', 'rwpg', 'efta', 'g7', 'nafta', 'mercosur', 'asean', 'gcc', 'brics'],
-      panstwa: DANE + 'dane/panstwa-gospodarcza.json?v=2026-12-16-handel2024',   // kliknięcie państwa otwiera okno z informacjami o nim (instrukcja: wspolne/PANSTWA.md);
+      panstwa: DANE + 'dane/panstwa-gospodarcza.json?v=2026-12-17-nieuznane',   // kliknięcie państwa otwiera okno z informacjami o nim (instrukcja: wspolne/PANSTWA.md);
                                                          // własny plik: karty z zakładkami Ogólne/Gospodarka/Struktura/Handel/Zasoby (generuje narzedzia/robocze/panstwa/gospodarcza.js)
       handel: 'dane/handel/',                            // zakładka „Handel” okna państwa (Atlas Harvardu): pliki tej mapy, nie z DANE;
                                                          // nowy rok: handel-<rok>.json do folderu + node .../robocze/panstwa/handel-indeks.js

@@ -143,6 +143,12 @@ for (const o of obiekty) {
       else if (o.wzor !== 'pasy') U(o, 'obszar "utracone" ma mieć wzór "pasy" (kreskowanie ukośne) i kolor fioletowy');
       if (o.rodzaj != null) B(o, 'obszar "utracone" nie może mieć pola "rodzaj" – nie zmienia granic na mapie');
     }
+    if (o.nieuznane != null) {
+      if (o.nieuznane !== true) B(o, 'pole "nieuznane" przyjmuje tylko wartość true (państwo nieuznane lub obszar de facto)');
+      else if (o.wzor !== 'pasy' || !o.kolor2) U(o, 'obszar "nieuznane" ma mieć wzór "pasy" z dwoma kolorami (czerwony #e53935 i żółty #fdd835)');
+      if (o.rodzaj != null) B(o, 'obszar "nieuznane" nie może mieć pola "rodzaj" – zostaje częścią państwa z mapy bazowej');
+    }
+    if (o.kolor2 != null && !hex(o.kolor2)) B(o, 'zły kolor2');
     if (o.data && /31 grudnia (\d{4})/.test(o.data) && !o.data.includes(rok)) U(o, `data "${o.data}" – inny rok niż ${rok}`);
   } else B(o, `nieznany typ "${o.typ}"`);
   if (o.typ !== 'obszar' && o.utracone != null) U(o, 'pole "utracone" działa tylko w obszarach');
@@ -165,7 +171,9 @@ for (const o of obiekty) {
   if (o.typ === 'znacznik' && hex(o.kolor) && opisyKolorow && !opisyKolorow.has(o.kolor.toLowerCase())) (bezOpisu[o.kolor.toLowerCase()] ??= []).push(o.id);
   const wlasny = !o.zrodloInformacji;
   if (wlasny && typeof o.opis === 'string' && o.typ !== 'obszar' && zdania(o.opis) > zasady.maxZdanWlasnegoOpisu) U(o, `własny opis ma ok. ${zdania(o.opis)} zdań (limit ${zasady.maxZdanWlasnegoOpisu})`);
-  if (o.typ === 'obszar' && typeof o.opis === 'string' && zdania(o.opis) > zasady.maxZdanWlasnegoOpisu) U(o, `opis obszaru ma ok. ${zdania(o.opis)} zdań (limit ${zasady.maxZdanWlasnegoOpisu})`);
+  // obszar "nieuznane": drugi akapit to tekst historyczny od użytkownika – limit dotyczy tylko pierwszego (własnego) akapitu
+  const opisWlasny = o.typ === 'obszar' && typeof o.opis === 'string' ? (o.nieuznane ? o.opis.split(/\n\s*\n/)[0] : o.opis) : null;
+  if (opisWlasny != null && zdania(opisWlasny) > zasady.maxZdanWlasnegoOpisu) U(o, `opis obszaru ma ok. ${zdania(opisWlasny)} zdań (limit ${zasady.maxZdanWlasnegoOpisu})`);
 }
 for (const [kolor, idyZn] of Object.entries(bezOpisu)) {
   uwagi.push(`kolor znacznika ${kolor} (${idyZn.length} szt., np. ${idyZn[0]}) nie ma opisu w legendzie – dopisz go w dane/obiekty.json → legenda.znaczniki`);

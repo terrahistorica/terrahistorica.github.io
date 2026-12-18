@@ -1,0 +1,1358 @@
+{
+ "opis": "Warstwa „Ludy” mapy geograficznej (menu „Warstwy”). Generuje mapa-historyczna/narzedzia/robocze/ludy/ludy.js z plików dane-<lud>.js – nie edytować ręcznie.",
+ "warstwy": [
+  {
+   "grupa": "Ludy",
+   "id": "dajakowie",
+   "nazwa": "Dajakowie",
+   "ikona": "🛖",
+   "opis": "Dajakowie – rdzenne ludy z głębi Borneo"
+  }
+ ],
+ "obiekty": [
+  {
+   "id": "dajakowie-obszar",
+   "typ": "obszar",
+   "warstwa": "dajakowie",
+   "nazwa": "Dajakowie",
+   "kolor": "#8E3B2F",
+   "krycie": 0.4,
+   "kontur": "#5C1F17",
+   "geo": [
+    {
+     "gw": [
+      850
+     ],
+     "przytnij": [
+      [
+       [
+        0.9,
+        109.6
+       ],
+       [
+        2,
+        110.5
+       ],
+       [
+        4.6,
+        116
+       ],
+       [
+        2.5,
+        116.9
+       ],
+       [
+        -0.3,
+        116.3
+       ],
+       [
+        -2.77,
+        115.48
+       ],
+       [
+        -2.75,
+        114.25
+       ],
+       [
+        -2.3,
+        112.9
+       ],
+       [
+        -1.5,
+        110.6
+       ],
+       [
+        -0.1,
+        110
+       ]
+      ]
+     ]
+    },
+    {
+     "gw": [
+      820
+     ],
+     "przytnij": [
+      [
+       [
+        1.67,
+        109.85
+       ],
+       [
+        1.45,
+        110.3
+       ],
+       [
+        1.24,
+        111.46
+       ],
+       [
+        2.3,
+        111.82
+       ],
+       [
+        3,
+        113.3
+       ],
+       [
+        4.18,
+        114.32
+       ],
+       [
+        3.98,
+        115.62
+       ],
+       [
+        0.8,
+        113
+       ],
+       [
+        1,
+        110
+       ]
+      ]
+     ]
+    }
+   ],
+   "dymek": "Dajakowie to zbiorcza nazwa ponad 200 rdzennych ludów z głębi Borneo (Indonezja, Malezja, Brunei), mówiących dziesiątkami języków austronezyjskich. Znani z domów długich, uprawy ryżu w lesie i tkanin ikat, dziś walczą głównie o prawa do ziemi i lasu.",
+   "opis": "Dajakowie to zbiorcza nazwa ponad 200 rdzennych ludów z głębi Borneo (Indonezja, Malezja, Brunei), mówiących dziesiątkami języków austronezyjskich. Znani z domów długich, uprawy ryżu w lesie i tkanin ikat, dziś walczą głównie o prawa do ziemi i lasu.\n\n5 ciekawostek\n• Język ma'anyan z Kalimantanu jest bliskim krewnym języka malgaskiego z Madagaskaru.\n• Dom długi w Sungai Utik ma 214 m długości i mieszka w nim ok. 300 osób.\n• Nazwa „Palangka Raya” łączy słowo ngaju palangka („święte miejsce”) z sanskryckim raya („rozległy”).\n• Spotkanie pokojowe w Tumbang Anoi w 1894 r. trwało 2–3 miesiące i zakończyło epokę polowań na głowy.\n• Gawai Dayak (1 czerwca) jest świętem państwowym w Sarawaku od 1965 r. Obchodzą je Dajakowie wszystkich wyznań.",
+   "nazwaZakladki": "Ogólne",
+   "zakladki": [
+    {
+     "nazwa": "Nazwa",
+     "dane": [
+      [
+       "Autonim",
+       "nie ma jednej wspólnej nazwy własnej. Ludzie określają się nazwą swojej grupy (Iban, Bidayuh, Ngaju, Kenyah, Kayan, Kanayatn i inne). Od początku XX wieku słowo „Dayak” jest też przyjętą nazwą wspólną."
+      ],
+      [
+       "Nazwy zewnętrzne",
+       "Dayak, Dyak, Dajak (pisownia holenderska), po polsku Dajakowie. W Sarawaku grupy z głębi lądu nazywa się urzędowo także Orang Ulu („ludzie z górnego biegu rzek”)."
+      ],
+      [
+       "Uwaga",
+       "słowo „Dayak” pochodzi od malajskiego określenia mieszkańców interioru i pierwotnie było pogardliwe („dzicy”). Część osób woli formę „Daya”, ale dziś nazwa jest powszechnie używana z dumą."
+      ],
+      [
+       "Podgrupy",
+       "od ok. 200 do ponad 400, zależnie od klasyfikacji (indonezyjski spis z 2010 r. wymienia 268). Najważniejsze: Iban, Bidayuh, Kanayatn, Ngaju, Ot Danum, Ma'anyan, Lawangan, Kenyah, Kayan, Bahau, Kelabit, Lun Bawang (Lundayeh), Penan, Punan, Benuaq, Tunjung, Dajakowie Meratus."
+      ]
+     ]
+    },
+    {
+     "nazwa": "Gdzie i ilu",
+     "dane": [
+      [
+       "Kraje",
+       "Indonezja (Kalimantan Zachodni, Środkowy, Wschodni, Północny i Południowy), Malezja (głównie Sarawak, nieliczni w Sabahu) i Brunei."
+      ],
+      [
+       "Środowisko",
+       "wilgotny las równikowy w głębi Borneo, doliny wielkich rzek (Kapuas, Rajang, Baram, Barito, Kahayan, Mahakam), wzgórza i wyżyny do ok. 1200 m n.p.m., torfowiska na południu. Coraz więcej Dajaków mieszka w miastach: Pontianak, Palangka Raya, Kuching, Samarinda."
+      ],
+      [
+       "Liczebność łącznie",
+       "ok. 3,5–5 mln. W literaturze szacunki wahają się od 2 do ponad 8 mln, bo nie ma jednej definicji, kto jest Dajakiem, a spisy liczą ludzi różnymi metodami."
+      ],
+      [
+       "Indonezja",
+       "2,2–3,3 mln (spis z 2010 r., różne opracowania)."
+      ],
+      [
+       "Malezja",
+       "1,0–1,2 mln (2020), w tym Ibanowie ok. 720 tys., Bidayuh 200–210 tys., Orang Ulu ok. 150 tys."
+      ],
+      [
+       "Brunei",
+       "20–25 tys., głównie Ibanowie."
+      ],
+      [
+       "W przeszłości",
+       "brak wiarygodnych danych sprzed XX wieku. Udział Dajaków w ludności Kalimantanu spadał z powodu napływu migrantów. Przykład: Kalimantan Środkowy urósł z ok. 200 tys. mieszkańców w 1930 r. do ok. 2 mln w 2006 r., głównie dzięki migracji."
+      ]
+     ]
+    },
+    {
+     "nazwa": "Język",
+     "opis": "Nie ma jednego języka dajackiego. Jest ich od kilkudziesięciu do ponad 100, zależnie od tego, co uznaje się za osobny język, a co za dialekt.",
+     "dane": [
+      [
+       "Rodzina",
+       "austronezyjska. Główne podgrupy: malajska (iban, kanayatn), lądowo-dajacka (bidayuh), barito (ngaju, ma'anyan, ot danum), kayan-murik, kenyah oraz północnosarawacka (kelabit, lun bawang)."
+      ],
+      [
+       "Liczba mówiących",
+       "największe są iban (ok. 0,7–0,8 mln) i ngaju (0,4–0,8 mln). Większość Dajaków mówi też po indonezyjsku albo malajsku."
+      ],
+      [
+       "Zagrożenie",
+       "bardzo zróżnicowane. Iban i ngaju są stosunkowo silne. Bidayuh jest zagrożony, bo dzieci coraz rzadziej go używają. Wiele małych języków jest poważnie zagrożonych, a w 2023 r. cztery języki Sarawaku (seru, pegu, bliun, lelak) uznano za wymarłe."
+      ]
+     ]
+    },
+    {
+     "nazwa": "Życie",
+     "dane": [
+      [
+       "Gospodarka tradycyjnie",
+       "uprawa ryżu górskiego metodą żarową. Pole zakłada się w wypalonym lesie, a po kilku latach zostawia, żeby las odrósł. Do tego ogrody leśne z drzewami owocowymi (tembawang), kauczuk, zbieranie rattanu, żywic i drewna agarowego, rybołówstwo rzeczne i łowiectwo. Penan byli dawniej koczowniczymi zbieraczami palmy sagowej."
+      ],
+      [
+       "Gospodarka dziś",
+       "małe plantacje kauczuku i palmy olejowej, praca na plantacjach, w kopalniach i przy wyrębie lasu, administracja, szkolnictwo, turystyka. Wielu ludzi wyjeżdża do miast, a Ibanowie także do Malezji kontynentalnej."
+      ],
+      [
+       "Mieszkanie",
+       "tradycyjny dom długi na palach ma różne nazwy: rumah betang (Indonezja), rumah panjai (Iban), lamin (Kalimantan Wschodni), uma (Kayan). Składa się z rzędu mieszkań rodzinnych (bilik), wspólnej krytej galerii (ruai) i otwartego tarasu. Może mieć ponad 200 m długości i kilkuset mieszkańców. Do domu należy jego własne terytorium z polami i lasem."
+      ],
+      [
+       "Osadnictwo dziś",
+       "wiele wsi składa się z domów jednorodzinnych, a nowe domy długie buduje się z betonu, z prądem i drogą dojazdową. Tryb życia jest osiadły. Dawniej koczownicze grupy Penan zostały w XX wieku w większości osiedlone."
+      ]
+     ]
+    },
+    {
+     "nazwa": "Wierzenia",
+     "dane": [
+      [
+       "Tradycyjnie",
+       "animizm, czyli wiara w duchy przodków, lasu i rzek. Ibanowie wróżyli z lotu ptaków. W Kalimantanie Środkowym tradycyjna religia nazywa się Kaharingan. Od 1980 r. jest urzędowo zaliczana do hinduizmu (jako Hindu Kaharingan), ale jej wyznawcy zabiegają o uznanie jej za odrębną religię."
+      ]
+     ],
+     "opis": "Najważniejsze obrzędy:\n• tiwah u Ngaju: uroczysty powtórny pochówek, podczas którego kości zmarłych przenosi się do rzeźbionego domku sandung,\n• gawai u Ibanów: święta ryżu i duchów,\n• Naik Dango u Kanayatn: święto żniw,\n• hudoq u Bahau i Modang: taniec w maskach,\n• nyobeng u Bidayuh: rytualne obmycie dawnych czaszek trofeów, dziś symbol pokoju.\n\nWspólne święto Gawai Dayak obchodzi się 1 czerwca w Sarawaku (od 1965 r.).\n\nDziś: w Indonezji ok. 30–33% Dajaków to katolicy, 30–32% muzułmanie, ok. 30% protestanci, a ok. 5% wyznaje Kaharingan lub hinduizm. Dawniej przejście na islam oznaczało zwykle przyjęcie tożsamości malajskiej lub banjarskiej. W Sarawaku zdecydowana większość Dajaków to chrześcijanie. Wiele osób łączy chrześcijaństwo z dawnymi zwyczajami, np. prawem zwyczajowym (adat) i świętami żniw."
+    },
+    {
+     "nazwa": "Społeczeństwo",
+     "dane": [
+      [
+       "Rodzina",
+       "pokrewieństwo liczy się po obu rodzicach, a podstawą jest rodzina zajmująca jedno mieszkanie (bilik). Większość grup nie ma klanów."
+      ],
+      [
+       "Przywództwo",
+       "dom długi prowadzi naczelnik (u Ibanów tuai rumah), a okręgami wodzowie (penghulu). W Kalimantanie Środkowym państwo uznaje tradycyjnych przywódców zwanych damang. Prawo zwyczajowe (adat) nadal reguluje sprawy ziemi, małżeństw i sporów. Działa też ogólnodajacka organizacja Majelis Adat Dayak Nasional."
+      ],
+      [
+       "Hierarchia",
+       "Kenyah i Kayan dzielili się dawniej na arystokrację, ludzi wolnych i niewolników. Ibanowie byli bardziej egalitarni."
+      ],
+      [
+       "Role płci i wieku",
+       "kobiety były tradycyjnie tkaczkami i rolniczkami, a mistrzynie tkactwa cieszyły się dużym prestiżem. Mężczyźni wyruszali w podróże po zarobek i sławę (u Ibanów bejalai). Starszyzna strzeże adat. Dziś małżonków wybiera się zwykle samodzielnie."
+      ]
+     ]
+    },
+    {
+     "nazwa": "Sztuka",
+     "opis": "Tkaniny ikat pua kumbu (Iban), wyroby z koralików (Orang Ulu), kapelusze z liści. Tatuaże, np. ibański wzór „bunga terung” i tatuaże dłoni kobiet Kayan; dziś odradzają je młodzi ludzie. Wydłużone płatki uszu, dziś noszone głównie przez najstarsze pokolenie. Lutnia sape, gongi, taniec ngajat. Rzeźby: słupy sapundu, domki sandung, figury dzioborożca. Plecionki z rattanu, miecz mandau."
+    },
+    {
+     "nazwa": "Historia",
+     "dane": [
+      [
+       "ok. 40 tys. lat temu",
+       "pierwsi ludzie w jaskiniach Niah (nie są to bezpośredni przodkowie Dajaków)."
+      ],
+      [
+       "3000–4500 lat temu",
+       "przybywają ludy austronezyjskie, przodkowie dzisiejszych Dajaków."
+      ],
+      [
+       "XIV wiek (według tradycji ok. 1389 r.)",
+       "po najazdach z Jawy upada królestwo Nan Sarunai ludu Ma'anyan (wiadomo o tym z przekazów ustnych)."
+      ],
+      [
+       "XV–XIX wiek",
+       "na wybrzeżu powstają muzułmańskie sułtanaty (Brunei, Banjar, Kutai, Sambas, Pontianak), które handlują z interiorem produktami leśnymi."
+      ],
+      [
+       "1839–1841",
+       "James Brooke przybywa do Sarawaku i zaczynają się rządy „białych radżów”. Południe wyspy przechodzi pod kontrolę Holendrów."
+      ],
+      [
+       "1894 (od maja do lipca)",
+       "pokój w Tumbang Anoi. Ok. 1000 przedstawicieli ze 152 grup kończy wojny między grupami, polowania na głowy i niewolnictwo. Lokalnie polowania zdarzały się jeszcze do lat 40. XX wieku."
+      ],
+      [
+       "1924",
+       "porozumienie pokojowe w Kapit między Ibanami a Kenyah."
+      ],
+      [
+       "1957",
+       "powstaje prowincja Kalimantan Środkowy z większością dajacką. Pierwszym gubernatorem zostaje Dajak Tjilik Riwut, a stolicą nowo założona Palangka Raya."
+      ],
+      [
+       "1963–1965",
+       "Sarawak wchodzi do Malezji. Od 1965 r. Gawai Dayak jest tam świętem państwowym."
+      ],
+      [
+       "lata 70.–90.",
+       "masowy wyrąb lasów, plantacje i przesiedlanie ludzi z innych wysp (transmigracja). Od 1987 r. Penan i Kayan blokują drogi, którymi wywozi się drewno."
+      ],
+      [
+       "1997–2001",
+       "krwawe konflikty z migrantami z Madury (Sanggau Ledo, Sambas, Sampit). Ofiarami byli głównie Madurowie. Zginęło od ok. 1200 osób (dane oficjalne) do nawet 8000 (szacunki nieoficjalne), a ok. 160 tys. osób musiało opuścić domy. O przyczynach (spór o ziemię i pracę, polityka migracyjna) wciąż się dyskutuje."
+      ],
+      [
+       "od 2019",
+       "spory o ziemię wokół budowy nowej stolicy Indonezji (Nusantara, Kalimantan Wschodni) i o wyrąb lasów w Sarawaku. Rosną ruchy odrodzenia kultury."
+      ]
+     ]
+    },
+    {
+     "nazwa": "Dziś",
+     "dane": [
+      [
+       "Prawa",
+       "w Indonezji ziemie zwyczajowe są słabo chronione przez prawo, a formalne uznanie lasu zwyczajowego trwa latami. W Malezji o prawa do ziemi zwyczajowej (Native Customary Rights) toczy się wiele procesów."
+      ],
+      [
+       "Autonomia",
+       "Dajacy nie mają autonomii terytorialnej, ale mają silną pozycję polityczną w Kalimantanie Środkowym i Zachodnim oraz w Sarawaku."
+      ],
+      [
+       "Zagrożenia",
+       "wyrąb lasów, plantacje palmy olejowej, kopalnie, tamy, budowa nowej stolicy, zanik języków."
+      ],
+      [
+       "Ruchy odrodzenia",
+       "blokady i procesy w obronie lasów (np. Penan w regionie Baram w 2025 r.), mapowanie ziem zwyczajowych, nauka języków, powrót muzyki sape i tatuaży, festiwale (Gawai, Naik Dango, Isen Mulang), muzea. Przykładem jest społeczność Sungai Utik (nagroda Equator Prize 2019 i Nagroda Gulbenkiana dla Ludzkości 2024). Opinie są podzielone: część organizacji dajackich popiera budowę nowej stolicy."
+      ]
+     ]
+    },
+    {
+     "nazwa": "Źródła",
+     "opis": "Minority Rights Group – https://minorityrights.org/communities/dayak/\nUNESCO, Niah – https://whc.unesco.org/en/list/1014\nMongabay, Sungai Utik – https://news.mongabay.com/2019/07/indigenous-iban-community-defends-rainforests-but-awaits-lands-rights-recognition/\nSpringer, Tumbang Anoi – https://link.springer.com/chapter/10.1007/978-981-99-1995-6_4\nHuman Rights Watch, Kalimantan 2001 – https://www.hrw.org/legacy/backgrounder/asia/borneo0228.htm\nBorneo Post / DOSM, ludność Sarawaku 2020 – https://www.dosm.gov.my/portal-main/downloads-log?id=1085"
+    }
+   ]
+  },
+  {
+   "id": "dajakowie-miasto-kuching",
+   "typ": "obszar",
+   "warstwa": "dajakowie",
+   "nazwa": "Kuching – ludność mieszana",
+   "kolor": "#8E3B2F",
+   "kolor2": "#D9A066",
+   "wzor": "pasy",
+   "krycie": 0.5,
+   "geo": {
+    "gw": [
+     820
+    ],
+    "przytnij": [
+     [
+      [
+       1.55,
+       110.5197
+      ],
+      [
+       1.5851,
+       110.5163
+      ],
+      [
+       1.6188,
+       110.506
+      ],
+      [
+       1.6498,
+       110.4894
+      ],
+      [
+       1.677,
+       110.4671
+      ],
+      [
+       1.6994,
+       110.4399
+      ],
+      [
+       1.716,
+       110.4088
+      ],
+      [
+       1.7262,
+       110.3751
+      ],
+      [
+       1.7297,
+       110.34
+      ],
+      [
+       1.7262,
+       110.3049
+      ],
+      [
+       1.716,
+       110.2712
+      ],
+      [
+       1.6994,
+       110.2401
+      ],
+      [
+       1.677,
+       110.2129
+      ],
+      [
+       1.6498,
+       110.1906
+      ],
+      [
+       1.6188,
+       110.174
+      ],
+      [
+       1.5851,
+       110.1637
+      ],
+      [
+       1.55,
+       110.1603
+      ],
+      [
+       1.5149,
+       110.1637
+      ],
+      [
+       1.4812,
+       110.174
+      ],
+      [
+       1.4502,
+       110.1906
+      ],
+      [
+       1.423,
+       110.2129
+      ],
+      [
+       1.4006,
+       110.2401
+      ],
+      [
+       1.384,
+       110.2712
+      ],
+      [
+       1.3738,
+       110.3049
+      ],
+      [
+       1.3703,
+       110.34
+      ],
+      [
+       1.3738,
+       110.3751
+      ],
+      [
+       1.384,
+       110.4088
+      ],
+      [
+       1.4006,
+       110.4399
+      ],
+      [
+       1.423,
+       110.4671
+      ],
+      [
+       1.4502,
+       110.4894
+      ],
+      [
+       1.4812,
+       110.506
+      ],
+      [
+       1.5149,
+       110.5163
+      ]
+     ]
+    ]
+   },
+   "opis": "Miasto z ludnością mieszaną: Dajakowie mieszkają tu obok innych grup. Zaznaczone kołem o promieniu ok. 20 km."
+  },
+  {
+   "id": "dajakowie-miasto-pontianak",
+   "typ": "obszar",
+   "warstwa": "dajakowie",
+   "nazwa": "Pontianak – ludność mieszana",
+   "kolor": "#8E3B2F",
+   "kolor2": "#D9A066",
+   "wzor": "pasy",
+   "krycie": 0.5,
+   "geo": {
+    "gw": [
+     850
+    ],
+    "przytnij": [
+     [
+      [
+       -0.03,
+       109.5097
+      ],
+      [
+       0.0051,
+       109.5062
+      ],
+      [
+       0.0388,
+       109.496
+      ],
+      [
+       0.0698,
+       109.4794
+      ],
+      [
+       0.097,
+       109.457
+      ],
+      [
+       0.1194,
+       109.4298
+      ],
+      [
+       0.136,
+       109.3988
+      ],
+      [
+       0.1462,
+       109.3651
+      ],
+      [
+       0.1497,
+       109.33
+      ],
+      [
+       0.1462,
+       109.2949
+      ],
+      [
+       0.136,
+       109.2612
+      ],
+      [
+       0.1194,
+       109.2302
+      ],
+      [
+       0.097,
+       109.203
+      ],
+      [
+       0.0698,
+       109.1806
+      ],
+      [
+       0.0388,
+       109.164
+      ],
+      [
+       0.0051,
+       109.1538
+      ],
+      [
+       -0.03,
+       109.1503
+      ],
+      [
+       -0.0651,
+       109.1538
+      ],
+      [
+       -0.0988,
+       109.164
+      ],
+      [
+       -0.1298,
+       109.1806
+      ],
+      [
+       -0.157,
+       109.203
+      ],
+      [
+       -0.1794,
+       109.2302
+      ],
+      [
+       -0.196,
+       109.2612
+      ],
+      [
+       -0.2062,
+       109.2949
+      ],
+      [
+       -0.2097,
+       109.33
+      ],
+      [
+       -0.2062,
+       109.3651
+      ],
+      [
+       -0.196,
+       109.3988
+      ],
+      [
+       -0.1794,
+       109.4298
+      ],
+      [
+       -0.157,
+       109.457
+      ],
+      [
+       -0.1298,
+       109.4794
+      ],
+      [
+       -0.0988,
+       109.496
+      ],
+      [
+       -0.0651,
+       109.5062
+      ]
+     ]
+    ]
+   },
+   "opis": "Miasto z ludnością mieszaną: Dajakowie mieszkają tu obok innych grup. Zaznaczone kołem o promieniu ok. 20 km."
+  },
+  {
+   "id": "dajakowie-miasto-palangka-raya",
+   "typ": "obszar",
+   "warstwa": "dajakowie",
+   "nazwa": "Palangka Raya – ludność mieszana",
+   "kolor": "#8E3B2F",
+   "kolor2": "#D9A066",
+   "wzor": "pasy",
+   "krycie": 0.5,
+   "geo": {
+    "gw": [
+     850
+    ],
+    "przytnij": [
+     [
+      [
+       -2.21,
+       114.0998
+      ],
+      [
+       -2.1749,
+       114.0963
+      ],
+      [
+       -2.1412,
+       114.0861
+      ],
+      [
+       -2.1102,
+       114.0695
+      ],
+      [
+       -2.083,
+       114.0471
+      ],
+      [
+       -2.0606,
+       114.0199
+      ],
+      [
+       -2.044,
+       113.9888
+      ],
+      [
+       -2.0338,
+       113.9551
+      ],
+      [
+       -2.0303,
+       113.92
+      ],
+      [
+       -2.0338,
+       113.8849
+      ],
+      [
+       -2.044,
+       113.8512
+      ],
+      [
+       -2.0606,
+       113.8201
+      ],
+      [
+       -2.083,
+       113.7929
+      ],
+      [
+       -2.1102,
+       113.7705
+      ],
+      [
+       -2.1412,
+       113.7539
+      ],
+      [
+       -2.1749,
+       113.7437
+      ],
+      [
+       -2.21,
+       113.7402
+      ],
+      [
+       -2.2451,
+       113.7437
+      ],
+      [
+       -2.2788,
+       113.7539
+      ],
+      [
+       -2.3098,
+       113.7705
+      ],
+      [
+       -2.337,
+       113.7929
+      ],
+      [
+       -2.3594,
+       113.8201
+      ],
+      [
+       -2.376,
+       113.8512
+      ],
+      [
+       -2.3862,
+       113.8849
+      ],
+      [
+       -2.3897,
+       113.92
+      ],
+      [
+       -2.3862,
+       113.9551
+      ],
+      [
+       -2.376,
+       113.9888
+      ],
+      [
+       -2.3594,
+       114.0199
+      ],
+      [
+       -2.337,
+       114.0471
+      ],
+      [
+       -2.3098,
+       114.0695
+      ],
+      [
+       -2.2788,
+       114.0861
+      ],
+      [
+       -2.2451,
+       114.0963
+      ]
+     ]
+    ]
+   },
+   "opis": "Miasto z ludnością mieszaną: Dajakowie mieszkają tu obok innych grup. Zaznaczone kołem o promieniu ok. 20 km."
+  },
+  {
+   "id": "dajakowie-miasto-samarinda",
+   "typ": "obszar",
+   "warstwa": "dajakowie",
+   "nazwa": "Samarinda – ludność mieszana",
+   "kolor": "#8E3B2F",
+   "kolor2": "#D9A066",
+   "wzor": "pasy",
+   "krycie": 0.5,
+   "geo": {
+    "gw": [
+     850
+    ],
+    "przytnij": [
+     [
+      [
+       -0.5,
+       117.3297
+      ],
+      [
+       -0.4649,
+       117.3262
+      ],
+      [
+       -0.4312,
+       117.316
+      ],
+      [
+       -0.4002,
+       117.2994
+      ],
+      [
+       -0.373,
+       117.277
+      ],
+      [
+       -0.3506,
+       117.2498
+      ],
+      [
+       -0.334,
+       117.2188
+      ],
+      [
+       -0.3238,
+       117.1851
+      ],
+      [
+       -0.3203,
+       117.15
+      ],
+      [
+       -0.3238,
+       117.1149
+      ],
+      [
+       -0.334,
+       117.0812
+      ],
+      [
+       -0.3506,
+       117.0502
+      ],
+      [
+       -0.373,
+       117.023
+      ],
+      [
+       -0.4002,
+       117.0006
+      ],
+      [
+       -0.4312,
+       116.984
+      ],
+      [
+       -0.4649,
+       116.9738
+      ],
+      [
+       -0.5,
+       116.9703
+      ],
+      [
+       -0.5351,
+       116.9738
+      ],
+      [
+       -0.5688,
+       116.984
+      ],
+      [
+       -0.5998,
+       117.0006
+      ],
+      [
+       -0.627,
+       117.023
+      ],
+      [
+       -0.6494,
+       117.0502
+      ],
+      [
+       -0.666,
+       117.0812
+      ],
+      [
+       -0.6762,
+       117.1149
+      ],
+      [
+       -0.6797,
+       117.15
+      ],
+      [
+       -0.6762,
+       117.1851
+      ],
+      [
+       -0.666,
+       117.2188
+      ],
+      [
+       -0.6494,
+       117.2498
+      ],
+      [
+       -0.627,
+       117.277
+      ],
+      [
+       -0.5998,
+       117.2994
+      ],
+      [
+       -0.5688,
+       117.316
+      ],
+      [
+       -0.5351,
+       117.3262
+      ]
+     ]
+    ]
+   },
+   "opis": "Miasto z ludnością mieszaną: Dajakowie mieszkają tu obok innych grup. Zaznaczone kołem o promieniu ok. 20 km."
+  },
+  {
+   "id": "dajakowie-punkt-1",
+   "typ": "znacznik",
+   "warstwa": "dajakowie",
+   "nazwa": "Tumbang Anoi",
+   "lat": -0.72,
+   "lng": 113.32,
+   "kolor": "#E9A46B",
+   "data": "1894",
+   "opis": "Wieś nad górnym Kahayanem, gdzie zawarto pokój kończący polowania na głowy. Stoi tu zabytkowy dom długi.\n\nRodzaj: miejsce wydarzenia. Pewność położenia: niska (przedział: 0,6–0,9° S, 113,2–113,5° E)."
+  },
+  {
+   "id": "dajakowie-punkt-2",
+   "typ": "znacznik",
+   "warstwa": "dajakowie",
+   "nazwa": "Palangka Raya",
+   "lat": -2.21,
+   "lng": 113.92,
+   "kolor": "#E9A46B",
+   "data": "od 1957",
+   "opis": "Stolica Kalimantanu Środkowego, ośrodek kultury Ngaju i religii Kaharingan.\n\nRodzaj: miasto. Pewność położenia: wysoka."
+  },
+  {
+   "id": "dajakowie-punkt-3",
+   "typ": "znacznik",
+   "warstwa": "dajakowie",
+   "nazwa": "Wielka Jaskinia Niah",
+   "lat": 3.81,
+   "lng": 113.78,
+   "kolor": "#E9A46B",
+   "data": "ok. 40 tys. lat temu – dziś",
+   "opis": "Na liście UNESCO od 2024 r. Prehistoria regionu i tradycyjne zbieranie gniazd salangan.\n\nRodzaj: stanowisko archeologiczne. Pewność położenia: wysoka."
+  },
+  {
+   "id": "dajakowie-punkt-4",
+   "typ": "znacznik",
+   "warstwa": "dajakowie",
+   "nazwa": "Borneo Cultures Museum",
+   "lat": 1.556,
+   "lng": 110.344,
+   "kolor": "#E9A46B",
+   "data": "od 2022",
+   "opis": "Największe muzeum Malezji, duże zbiory sztuki dajackiej.\n\nRodzaj: muzeum. Pewność położenia: wysoka."
+  },
+  {
+   "id": "dajakowie-punkt-5",
+   "typ": "znacznik",
+   "warstwa": "dajakowie",
+   "nazwa": "Sarawak Cultural Village",
+   "lat": 1.75,
+   "lng": 110.32,
+   "kolor": "#E9A46B",
+   "data": "współcześnie",
+   "opis": "Domy długie Ibanów, Bidayuh i Orang Ulu u stóp góry Santubong.\n\nRodzaj: skansen. Pewność położenia: średnia."
+  },
+  {
+   "id": "dajakowie-punkt-6",
+   "typ": "znacznik",
+   "warstwa": "dajakowie",
+   "nazwa": "Sungai Utik",
+   "lat": 1.05,
+   "lng": 112.45,
+   "kolor": "#E9A46B",
+   "symbol": "dom-dlugi",
+   "data": "od 1978",
+   "opis": "Dom długi Ibanów o długości 214 m, wzór ochrony lasu przez społeczność. Leży ok. 70 km na północ od Putussibau.\n\nRodzaj: dom długi. Pewność położenia: niska (przedział: 0,95–1,20° N, 112,3–112,6° E)."
+  },
+  {
+   "id": "dajakowie-punkt-7",
+   "typ": "znacznik",
+   "warstwa": "dajakowie",
+   "nazwa": "Kapit",
+   "lat": 2.02,
+   "lng": 112.93,
+   "kolor": "#E9A46B",
+   "data": "1924",
+   "opis": "Pokój między Ibanami a Kenyah.\n\nRodzaj: miejsce wydarzenia. Pewność położenia: wysoka."
+  },
+  {
+   "id": "dajakowie-punkt-8",
+   "typ": "znacznik",
+   "warstwa": "dajakowie",
+   "nazwa": "Bario",
+   "lat": 3.73,
+   "lng": 115.46,
+   "kolor": "#E9A46B",
+   "data": "dziś",
+   "opis": "Centrum Kelabitów na wyżynie, znane z ryżu górskiego.\n\nRodzaj: osada. Pewność położenia: wysoka."
+  },
+  {
+   "id": "dajakowie-punkt-9",
+   "typ": "znacznik",
+   "warstwa": "dajakowie",
+   "nazwa": "Long Nawang (Apo Kayan)",
+   "lat": 1.9,
+   "lng": 114.9,
+   "kolor": "#E9A46B",
+   "data": "XIX–XX w.",
+   "opis": "Dawne centrum ziem Kenyah.\n\nRodzaj: osada. Pewność położenia: średnia (przedział: 1,8–2,0° N, 114,8–115,0° E)."
+  },
+  {
+   "id": "dajakowie-punkt-10",
+   "typ": "znacznik",
+   "warstwa": "dajakowie",
+   "nazwa": "Sampit",
+   "lat": -2.53,
+   "lng": 112.95,
+   "kolor": "#E9A46B",
+   "data": "2001",
+   "opis": "Jedno z miejsc konfliktu dajacko-madurskiego z lat 1997–2001 (tu w 2001 r.). Liczby ofiar i spory o przyczyny – w karcie „Historia” obszaru Dajaków.\n\nRodzaj: miejsce wydarzenia. Pewność położenia: wysoka."
+  },
+  {
+   "id": "dajakowie-punkt-11",
+   "typ": "znacznik",
+   "warstwa": "dajakowie",
+   "nazwa": "Sebujit (Bengkayang)",
+   "lat": 1.1,
+   "lng": 109.8,
+   "kolor": "#E9A46B",
+   "data": "dziś",
+   "opis": "Obrzęd nyobeng u Bidayuh.\n\nRodzaj: miejsce rytuału. Pewność położenia: niska (przedział: 0,9–1,3° N, 109,6–110,0° E)."
+  },
+  {
+   "id": "dajakowie-punkt-12",
+   "typ": "znacznik",
+   "warstwa": "dajakowie",
+   "nazwa": "Rumah Radakng, Pontianak",
+   "lat": -0.04,
+   "lng": 109.32,
+   "kolor": "#E9A46B",
+   "symbol": "dom-dlugi",
+   "data": "współcześnie",
+   "opis": "Duża replika domu długiego, miejsce festiwali.\n\nRodzaj: centrum kultury. Pewność położenia: średnia."
+  },
+  {
+   "id": "dajakowie-punkt-13",
+   "typ": "znacznik",
+   "warstwa": "dajakowie",
+   "nazwa": "Loksado",
+   "lat": -2.77,
+   "lng": 115.48,
+   "kolor": "#E9A46B",
+   "data": "dziś",
+   "opis": "Dajakowie Meratus i ich domy wspólnotowe (balai).\n\nRodzaj: osada. Pewność położenia: średnia."
+  },
+  {
+   "id": "dajakowie-punkt-14",
+   "typ": "znacznik",
+   "warstwa": "dajakowie",
+   "nazwa": "Iban (Temburong, Brunei)",
+   "lat": 4.7,
+   "lng": 115.15,
+   "kolor": "#E9A46B",
+   "symbol": "dom-dlugi",
+   "opis": "Ibanowie w głębi lądu dystryktu Temburong. W Brunei żyje 20–25 tys. Dajaków, głównie Ibanów.\n\nRodzaj: osadnictwo. Pewność położenia: niska (przedział: 4,6–4,8° N, 115,1–115,2° E)."
+  },
+  {
+   "id": "dajakowie-szlak-1",
+   "typ": "ruch",
+   "warstwa": "dajakowie",
+   "nazwa": "Ekspansja Ibanów (XVI–XIX w.)",
+   "pkt": [
+    [
+     0.85,
+     112.15
+    ],
+    [
+     1.03,
+     111.83
+    ],
+    [
+     1.24,
+     111.46
+    ],
+    [
+     2.02,
+     112.93
+    ],
+    [
+     4.18,
+     114.32
+    ]
+   ],
+   "kolor": "#F2C14E",
+   "grubosc": 3,
+   "przerywana": true,
+   "data": "XVI–XIX w.",
+   "opis": "Danau Sentarum → Lubok Antu → Sri Aman → Kapit → Marudi. Migracja w poszukiwaniu ziemi pod uprawę."
+  },
+  {
+   "id": "dajakowie-szlak-2",
+   "typ": "ruch",
+   "warstwa": "dajakowie",
+   "nazwa": "Przesiedlenia Kenyah i Kayan (XX w.) – na górny Baram",
+   "pkt": [
+    [
+     1.9,
+     114.9
+    ],
+    [
+     3.3,
+     115
+    ]
+   ],
+   "kolor": "#E8875A",
+   "grubosc": 3,
+   "przerywana": true,
+   "data": "XX w.",
+   "opis": "Long Nawang → górny Baram."
+  },
+  {
+   "id": "dajakowie-szlak-3",
+   "typ": "ruch",
+   "warstwa": "dajakowie",
+   "nazwa": "Przesiedlenia Kenyah i Kayan (XX w.) – na środkowy Mahakam",
+   "pkt": [
+    [
+     1.9,
+     114.9
+    ],
+    [
+     0,
+     115.5
+    ]
+   ],
+   "kolor": "#E8875A",
+   "grubosc": 3,
+   "przerywana": true,
+   "data": "XX w.",
+   "opis": "Osobna gałąź: Long Nawang → środkowy Mahakam."
+  },
+  {
+   "id": "dajakowie-szlak-4",
+   "typ": "ruch",
+   "warstwa": "dajakowie",
+   "nazwa": "Rzeczny szlak handlowy: górny Kapuas → Pontianak",
+   "pkt": [
+    [
+     0.84,
+     112.93
+    ],
+    [
+     -0.03,
+     109.33
+    ]
+   ],
+   "kolor": "#6EC6E6",
+   "grubosc": 3,
+   "przerywana": true,
+   "data": "XV–XIX w.",
+   "opis": "Produkty leśne płynące do sułtanatów na wybrzeżu. Górny Kapuas zaznaczony przy Putussibau (punkt przybliżony)."
+  },
+  {
+   "id": "dajakowie-szlak-5",
+   "typ": "ruch",
+   "warstwa": "dajakowie",
+   "nazwa": "Rzeczny szlak handlowy: górny Kahayan → Banjarmasin",
+   "pkt": [
+    [
+     -0.72,
+     113.32
+    ],
+    [
+     -3.32,
+     114.59
+    ]
+   ],
+   "kolor": "#6EC6E6",
+   "grubosc": 3,
+   "przerywana": true,
+   "data": "XV–XIX w.",
+   "opis": "Produkty leśne płynące do sułtanatów na wybrzeżu. Górny Kahayan zaznaczony przy Tumbang Anoi (punkt przybliżony)."
+  },
+  {
+   "id": "dajakowie-szlak-6",
+   "typ": "ruch",
+   "warstwa": "dajakowie",
+   "nazwa": "Rzeczny szlak handlowy: górny Mahakam → Samarinda",
+   "pkt": [
+    [
+     0.6,
+     115.1
+    ],
+    [
+     -0.5,
+     117.15
+    ]
+   ],
+   "kolor": "#6EC6E6",
+   "grubosc": 3,
+   "przerywana": true,
+   "data": "XV–XIX w.",
+   "opis": "Produkty leśne płynące do sułtanatów na wybrzeżu. Górny Mahakam zaznaczony przy Long Bagun (punkt przybliżony)."
+  },
+  {
+   "id": "dajakowie-szlak-7",
+   "typ": "ruch",
+   "warstwa": "dajakowie",
+   "nazwa": "Migracje zarobkowe: Kuching → Johor Bahru",
+   "pkt": [
+    [
+     1.55,
+     110.34
+    ],
+    [
+     1.49,
+     103.74
+    ]
+   ],
+   "kolor": "#B39DDB",
+   "grubosc": 3,
+   "przerywana": true,
+   "data": "współcześnie",
+   "opis": "Współczesne migracje zarobkowe. Ibanowie wracają tą drogą na Gawai."
+  },
+  {
+   "id": "dajakowie-napis-1",
+   "typ": "napis",
+   "warstwa": "dajakowie",
+   "nazwa": "Dajakowie",
+   "lat": 0.5,
+   "lng": 113.5,
+   "wielkosc": "duzy",
+   "odZoomu": 4,
+   "doZoomu": 8
+  },
+  {
+   "id": "dajakowie-napis-2",
+   "typ": "napis",
+   "warstwa": "dajakowie",
+   "nazwa": "Iban",
+   "lat": 1.5,
+   "lng": 112,
+   "wielkosc": "maly",
+   "odZoomu": 6
+  },
+  {
+   "id": "dajakowie-napis-3",
+   "typ": "napis",
+   "warstwa": "dajakowie",
+   "nazwa": "Bidayuh",
+   "lat": 1.2,
+   "lng": 110.4,
+   "wielkosc": "maly",
+   "odZoomu": 6
+  },
+  {
+   "id": "dajakowie-napis-4",
+   "typ": "napis",
+   "warstwa": "dajakowie",
+   "nazwa": "Kanayatn",
+   "lat": 0.5,
+   "lng": 109.9,
+   "wielkosc": "maly",
+   "odZoomu": 6
+  },
+  {
+   "id": "dajakowie-napis-5",
+   "typ": "napis",
+   "warstwa": "dajakowie",
+   "nazwa": "Ngaju",
+   "lat": -1.8,
+   "lng": 113.6,
+   "wielkosc": "maly",
+   "odZoomu": 6
+  },
+  {
+   "id": "dajakowie-napis-6",
+   "typ": "napis",
+   "warstwa": "dajakowie",
+   "nazwa": "Ot Danum",
+   "lat": -0.3,
+   "lng": 112.9,
+   "wielkosc": "maly",
+   "odZoomu": 6
+  },
+  {
+   "id": "dajakowie-napis-7",
+   "typ": "napis",
+   "warstwa": "dajakowie",
+   "nazwa": "Ma'anyan",
+   "lat": -2.1,
+   "lng": 115.1,
+   "wielkosc": "maly",
+   "odZoomu": 6
+  },
+  {
+   "id": "dajakowie-napis-8",
+   "typ": "napis",
+   "warstwa": "dajakowie",
+   "nazwa": "Kenyah/Kayan",
+   "lat": 2.3,
+   "lng": 114.8,
+   "wielkosc": "maly",
+   "odZoomu": 6
+  },
+  {
+   "id": "dajakowie-napis-9",
+   "typ": "napis",
+   "warstwa": "dajakowie",
+   "nazwa": "Kelabit/Lun Bawang",
+   "lat": 3.8,
+   "lng": 115.5,
+   "wielkosc": "maly",
+   "odZoomu": 6
+  },
+  {
+   "id": "dajakowie-napis-10",
+   "typ": "napis",
+   "warstwa": "dajakowie",
+   "nazwa": "Penan",
+   "lat": 3.3,
+   "lng": 114.8,
+   "wielkosc": "maly",
+   "odZoomu": 6
+  },
+  {
+   "id": "dajakowie-napis-11",
+   "typ": "napis",
+   "warstwa": "dajakowie",
+   "nazwa": "Benuaq/Tunjung",
+   "lat": -0.3,
+   "lng": 115.8,
+   "wielkosc": "maly",
+   "odZoomu": 6
+  },
+  {
+   "id": "dajakowie-napis-12",
+   "typ": "napis",
+   "warstwa": "dajakowie",
+   "nazwa": "Meratus",
+   "lat": -2.7,
+   "lng": 115.5,
+   "wielkosc": "maly",
+   "odZoomu": 6
+  }
+ ]
+}

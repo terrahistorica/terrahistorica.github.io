@@ -5,22 +5,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mapa geograficzna</title>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-  <link rel="stylesheet" href="../wspolne/styl.css">
+  <link rel="stylesheet" href="../wspolne/styl.css?v=2026-12-18-ludy">
+  <link rel="stylesheet" href="../wspolne/atlas.css?v=2026-12-18-tlo">
 </head>
 <body>
   <div id="map"></div>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="https://unpkg.com/@turf/turf@6.5.0/turf.min.js"></script>
-  <script src="../wspolne/silnik.js"></script>
+  <script src="../wspolne/silnik.js?v=2026-12-18-atlas"></script>
+  <script src="../wspolne/atlas.js?v=2026-12-18-tlo"></script>
   <script>
-    // Mapa geograficzna: współczesny świat – granice państw z 2026 r. (bez osi czasu, menu „Warstwy” i zestawów), podkład fizyczny, informacje o państwach,
+    // Mapa geograficzna: współczesny świat – granice państw z 2026 r. (bez osi czasu i zestawów; w menu „Warstwy” tylko „Ludy”), podkład fizyczny, informacje o państwach,
     // terytoria zależne i okupacja na Ukrainie (gotowe obszary 2026 r.). Bez wydarzeń, ruchów wojsk, deportacji i warstwy „Gospodarka”.
     // Dane bierze z folderu mapa-historyczna (bez kopiowania) – poprawki granic i informacji o państwach z 2026 r. są od razu widoczne
     // na wszystkich mapach. Własne dane w przeglądarce (kolory państw, własne obiekty, zestawy) są osobne – klucz poniżej.
     const DANE = '../mapa-historyczna/';
     const ROK = 2026;
     MojaMapa.start({
+      interfejsAtlasu: window.interfejsAtlasu,
       klucz: 'mapa-geograficzna',
       tytul: 'Mapa geograficzna',
       podtytul: 'granice państw 2026',
@@ -32,7 +35,11 @@
         { klucz: 'mapa-historyczno-gospodarcza', nazwa: 'Gospodarcza', ikona: '🏭', adres: '../mapa-historyczno-gospodarcza/index.html', opis: 'Mapa historyczno-gospodarcza' },
         { klucz: 'mapa-geograficzna', nazwa: 'Geograficzna', ikona: '🌍', adres: '../mapa-geograficzna/index.html', opis: 'Mapa geograficzna' }
       ],
-      organizacje: [],             // bez menu „Warstwy” (brak organizacji i warstw obiektów)
+      organizacje: [],             // bez organizacji w menu „Warstwy”
+      // warstwa „Ludy” (menu „Warstwy”): obszary, miejsca, szlaki i podpisy ludów – plik generuje
+      // ../mapa-historyczna/narzedzia/robocze/ludy/ludy.js z plików dane-<lud>.js
+      warstwyObiektow: 'dane/ludy.json?v=2026-12-18',
+      warstwyObiektowWlaczone: true,   // przy pierwszym otwarciu ludy są włączone (potem zapamiętany wybór)
       panstwa: DANE + 'dane/panstwa.json',               // kliknięcie państwa otwiera okno z informacjami (dane 2026 r., instrukcja: wspolne/PANSTWA.md)
       zakladki: ['malowanie', 'punkty'],
       lata: { od: ROK, do: ROK, start: ROK, plik: DANE + 'lata/{rok}.geojson' },   // jeden rok = granice 2026 bez widocznej osi czasu

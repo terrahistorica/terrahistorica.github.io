@@ -229,6 +229,7 @@ Wartość z kolumny **Klucz** wpisujesz w polu `"symbol"`. W edytorze te same sy
 | `pomysl` | Pomysł / koncepcja | żarówka: pomysł, koncepcja, inicjatywa, projekt jeszcze niezrealizowany |
 | `cios-w-plecy` | Cios w plecy / zdrada | sztylet wbity w plecy: cios w plecy, zdrada sojusznika, nagła napaść na dotychczasowego partnera |
 | `abdykacja` | Abdykacja / zmiana władcy | pęknięta korona: abdykacja, śmierć lub obalenie władcy, przejęcie władzy przez nowy rząd |
+| `panstwo-satelickie` | Państwo satelickie / zależne | mały krążek na orbicie dużego: państwo satelickie, marionetkowe, protektorat, państwo zależne od mocarstwa |
 
 ### Zbrodnie i represje
 
@@ -270,6 +271,11 @@ Symbole warstwy **Gospodarka** (menu **Warstwy**): złoża i kopalnie, zakłady 
 | `zaklady-chemiczne` | Zakłady chemiczne / rafineria | dwie kolumny z rurami i kolba: zakłady chemiczne, azotowe, syntezy paliw, rafinerie |
 | `elektrownia-wiatrowa` | Elektrownia wiatrowa | turbina wiatrowa z trzema łopatami: farma wiatrowa na lądzie lub na morzu |
 | `elektrownia-sloneczna` | Elektrownia słoneczna | słońce nad panelem fotowoltaicznym: elektrownia słoneczna (fotowoltaiczna lub termiczna) |
+| `magazyn` | Magazyn / skład surowców | hala magazynowa z bramą i skrzyniami: magazyny, składy surowców i towarów, zapasy strategiczne |
+| `warsztat` | Warsztat / mały zakład | koło zębate: warsztat, manufaktura, mały zakład przemysłowy, rzemiosło |
+| `kobalt` | Kobalt / metale akumulatorowe | ogniwo z błyskawicą: złoża i kopalnie kobaltu, litu i niklu, czyli metali do stopów i akumulatorów |
+| `metale-rzadkie` | Metale ziem rzadkich | trzy kryształy na skale: złoża metali ziem rzadkich i innych rzadkich pierwiastków |
+| `firma-zagraniczna` | Firma zagraniczna / kapitał obcy | fabryka pod globusem: inwestycja zagraniczna, filia obcego koncernu, kapitał zagraniczny, koncesja |
 
 ### Inne
 
@@ -277,6 +283,7 @@ Symbole warstwy **Gospodarka** (menu **Warstwy**): złoża i kopalnie, zakłady 
 |---|---|---|
 | `katastrofa` | Katastrofa / klęska | trójkąt ostrzegawczy: katastrofa, klęska żywiołowa, epidemia |
 | `nauka` | Nauka / odkrycie | kolba laboratoryjna |
+| `dom-dlugi` | Dom długi / lud | długi dom na palach z rzędem drzwi: dom długi, wspólnota, rdzenny lud, osada tradycyjna |
 | `kultura` | Kultura / oświata | otwarta książka |
 | `przemysl` | Przemysł / gospodarka | fabryka z kominem |
 | `gwiazda` | Ważne wydarzenie | gwiazda |

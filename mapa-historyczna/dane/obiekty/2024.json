@@ -170,33 +170,32 @@
    "typ": "obszar",
    "data": "stan na 31 grudnia 2024",
    "id": "zachodni-brzeg-2024",
-   "kat": "bliski-wschod-2024",
+   "kat": "nieuznane",
    "nazwa": "Zachodni Brzeg – okupacja i zróżnicowana administracja po Oslo II",
    "zaleznyOd": "Izrael i Autonomia Palestyńska (zróżnicowane kompetencje)",
    "status": "19 lipca Międzynarodowy Trybunał Sprawiedliwości uznał w opinii doradczej dalszą obecność Izraela na okupowanym terytorium palestyńskim za bezprawną. 18 września Zgromadzenie Ogólne ONZ zażądało jej zakończenia w ciągu 12 miesięcy. Izrael uznał w ciągu roku za ziemię państwową największy obszar od porozumień z Oslo.",
-   "kolor": "#1e88e5",
+   "kolor": "#e53935",
    "geo": {
     "gw": [
      6631
     ],
     "rok": 1966
    },
-   "wzor": "jednolity",
-   "krycie": 0.5,
-   "rodzaj": "okupacja",
-   "wladcaGw": 666,
-   "panstwoGw": 665,
+   "wzor": "pasy",
+   "krycie": 0.8,
    "panstwa": [
     "Palestyna",
     "Izrael",
     "Jordania"
    ],
-   "opis": "Pozostała część Zachodniego Brzegu łączy obszary o różnych kompetencjach. Nakładka nie utożsamia całości ze strefą C.",
+   "opis": "Pozostała część Zachodniego Brzegu łączy obszary o różnych kompetencjach. Nakładka nie utożsamia całości ze strefą C.\n\nFatah, założony w 1959 r. m.in. przez Jasira Arafata, przez dekady dominował w OWP, a po porozumieniach z Oslo (1993–1995) stał się trzonem Autonomii Palestyńskiej. Po utracie Gazy w czerwcu 2007 r. prezydent Mahmud Abbas rozwiązał rząd jedności i powołał w Ramallah gabinet Salama Fajjada, co utrwaliło podział na dwa odrębne ośrodki władzy. Autonomia ma jednak ograniczoną władzę: w pełni zarządza tylko strefą A z głównymi miastami, w strefie B dzieli władzę z Izraelem, a strefa C, obejmująca ok. 60% Zachodniego Brzegu, pozostaje pod pełną kontrolą izraelską. Wschodnią Jerozolimę Izrael anektował, a na Zachodnim Brzegu powstały setki osiedli i placówek, w których mieszka ok. pół miliona osadników. Abbas sprawuje urząd od 2005 r., a od 2006 r. nie odbyły się żadne wybory, co mocno podważa legitymację Autonomii wśród Palestyńczyków. Kolejne próby pojednania z Hamasem, m.in. w Kairze w 2011 i 2017 r. oraz w Pekinie w 2024 r., nie doprowadziły do zjednoczenia administracji. Na arenie międzynarodowej Autonomia pozostaje uznanym reprezentantem Palestyny, a we wrześniu 2025 r. państwo palestyńskie uznały m.in. Francja, Wielka Brytania, Kanada i Australia.",
    "opisZDokumentu": {
     "tekst": "Palestyna przed pierwszą wojną światową należała do Imperium Osmańskiego. Deklaracja Balfoura z 2 listopada 1917 roku dotyczyła ustanowienia żydowskiej siedziby narodowej i ochrony praw cywilnych oraz religijnych społeczności nieżydowskich. Po wojnie Palestyna znalazła się pod administracją Wielkiej Brytanii, której mandat Liga Narodów zatwierdziła w 1922 roku. Mandat wszedł w życie 29 września 1923 roku. Palestyńscy Arabowie rozwijali organizacje polityczne i domagali się samostanowienia. Rosnąca imigracja żydowska, spory o ziemię i polityka brytyjska zwiększały napięcia. Powstanie arabskie w latach 1936–1939 spotkało się z rozległymi represjami. Rezolucja Zgromadzenia Ogólnego ONZ nr 181 (II) z 29 listopada 1947 roku zalecała podział Palestyny na dwa państwa, lecz planu nie zrealizowano zgodnie z założeniami. Po zakończeniu mandatu w maju 1948 roku powstał Izrael, natomiast planowane państwo arabskie nie zostało ustanowione. Wojna spowodowała masowe wysiedlenia i ucieczkę Palestyńczyków. Zachodni Brzeg znalazł się pod władzą Jordanii, a Strefa Gazy pod administracją egipską. W 1967 roku oba obszary zajęły wojska izraelskie. Organizacja Wyzwolenia Palestyny proklamowała Państwo Palestyna 15 listopada 1988 roku, a porozumienia z Oslo umożliwiły ograniczony samorząd w latach dziewięćdziesiątych. Rezolucja 67/19 z 29 listopada 2012 roku przyznała Palestynie w ONZ status państwa obserwatora niebędącego członkiem. Do końca 2019 roku nie osiągnięto pełnej palestyńskiej kontroli nad terytorium ani ostatecznego rozwiązania konfliktu.",
     "plik": "Terra_Historica_Kolonializm_i_dekolonizacja_1900-2019_001-122.pdf",
     "strona": 40
-   }
+   },
+   "kolor2": "#fdd835",
+   "nieuznane": true
   },
   {
    "rok": 2024,
@@ -274,11 +273,11 @@
    "typ": "obszar",
    "data": "stan na 31 grudnia 2024",
    "id": "cypr-polnoc-kontrola-2024",
-   "kat": "bliski-wschod-2024",
+   "kat": "nieuznane",
    "nazwa": "Cypr Północny – jednostronnie proklamowana republika",
    "zaleznyOd": "Władze tureckocypryjskie, wsparcie Turcji",
    "status": "Negocjacje zjednoczeniowe pozostawały zawieszone od 2017 r.: strona tureckocypryjska żądała uznania suwerennej równości, a grecko-cypryjska federacji. Wyspa pozostawała podzielona wzdłuż strefy buforowej ONZ, a Cypr Północny uznawała tylko Turcja.",
-   "kolor": "#1e88e5",
+   "kolor": "#e53935",
    "geo": {
     "gw": [
      352
@@ -290,22 +289,21 @@
      "dhekelia1960"
     ]
    },
-   "wzor": "jednolity",
-   "krycie": 0.5,
+   "wzor": "pasy",
+   "krycie": 0.8,
    "panstwa": [
     "Cypr",
     "Turcja",
     "Grecja"
    ],
-   "opis": "Nakładka przedstawia faktyczną strefę kontroli według przybliżonej linii z 1974 r.",
-   "rodzaj": "okupacja",
-   "wladcaGw": 640,
-   "panstwoGw": 352,
+   "opis": "Nakładka przedstawia faktyczną strefę kontroli według przybliżonej linii z 1974 r.\n\nTurecka Republika Cypru Północnego powstała po tureckiej interwencji wojskowej z lipca i sierpnia 1974 r. Interwencja była odpowiedzią na zamach stanu poparty przez grecką juntę, którego celem było enosis, czyli przyłączenie wyspy do Grecji. W dwóch fazach operacji armia turecka zajęła około 36% wyspy, a linia rozejmu, zwana zieloną linią, przecięła na pół stolicę Nikozję. Wojna wywołała masowe przesiedlenia: około 160–200 tys. Greków cypryjskich uciekło na południe, a dziesiątki tysięcy Turków cypryjskich przeniosły się na północ. W 1975 r. ogłoszono Turecko-Cypryjskie Państwo Federacyjne, a 15 listopada 1983 r. proklamowano niepodległą TRCP, którą do dziś uznaje wyłącznie Turcja. Po stronie północnej znalazła się Famagusta z dzielnicą Warosza, która przez dziesięciolecia była ogrodzonym miastem-widmem i częściowo otwarto ją dopiero w 2020 r. W 2004 r. Turcy cypryjscy poparli w referendum plan zjednoczenia ONZ (plan Annana), ale Grecy cypryjscy go odrzucili, więc do UE wstąpiła formalnie cała wyspa, a na północy prawo unijne pozostaje zawieszone.",
    "opisZDokumentu": {
     "tekst": "W 1878 roku Wielka Brytania uzyskała prawo administrowania Cyprem na podstawie porozumienia z Imperium Osmańskim. Wyspa pozostawała formalnie pod osmańskim zwierzchnictwem do brytyjskiej aneksji w 1914 roku. Turcja uznała tę zmianę w traktacie lozańskim z 1923 roku. W 1925 roku Cypr stał się kolonią koronną. Brytyjskie władze rozwijały administrację i infrastrukturę, wykorzystując położenie strategiczne wyspy. Wśród Greków cypryjskich rosło poparcie dla enosis, czyli zjednoczenia z Grecją. Część Turków cypryjskich popierała podział wyspy. W 1955 roku organizacja EOKA rozpoczęła walkę zbrojną przeciw brytyjskim rządom. Porozumienia zuryskie i londyńskie z 1959 roku przewidywały powstanie wspólnej republiki. Brytyjska ustawa Cyprus Act z 1960 roku ustanowiła podstawy prawne zakończenia zależności. Cypr uzyskał niepodległość 16 sierpnia 1960 roku. Pierwszym prezydentem został Makarios III, a wiceprezydentem Fazıl Küçük. Wielka Brytania zachowała suwerenne obszary baz Akrotiri i Dhekelia. Spory między społecznościami, zamach stanu i interwencja Turcji w 1974 roku doprowadziły do podziału faktycznej kontroli nad wyspą. Podział ten utrzymywał się do końca 2019 roku.",
     "plik": "Terra_Historica_Kolonializm_i_dekolonizacja_1900-2019_001-122.pdf",
     "strona": 44
-   }
+   },
+   "kolor2": "#fdd835",
+   "nieuznane": true
   },
   {
    "rok": 2024,
@@ -313,34 +311,36 @@
    "typ": "obszar",
    "data": "stan na 31 grudnia 2024",
    "id": "sahara-maroko-2024",
-   "kat": "afryka-2024",
-   "nazwa": "Sahara Zachodnia – zarząd Maroka i spór z Frontem Polisario",
+   "kat": "nieuznane",
+   "nazwa": "Sahara Zachodnia – obszar marokański na zachód od muru",
    "zaleznyOd": "Maroko (zarząd i roszczenie)",
    "status": "Francja uznała w lipcu marokański plan autonomii za jedyną podstawę rozwiązania sporu. 4 października Trybunał Sprawiedliwości UE unieważnił umowy handlową i rybacką UE z Marokiem w zakresie obejmującym Saharę Zachodnią.",
-   "kolor": "#1e88e5",
+   "kolor": "#e53935",
    "geo": {
     "gw": [
      609
     ],
-    "rok": 1975
+    "rok": 1975,
+    "odejmij": [
+     "saharaWschodMuru1987"
+    ]
    },
-   "wzor": "jednolity",
-   "krycie": 0.5,
+   "wzor": "pasy",
+   "krycie": 0.8,
    "panstwa": [
     "Saara",
     "Sahara Hiszpańska",
     "Maroko",
     "Mauretania"
    ],
-   "opis": "Obrys obejmuje całe terytorium Sahary Zachodniej. Maroko kontroluje około 80% terytorium – część na zachód od wału obronnego – a pas na wschód od niego pozostaje pod kontrolą Frontu Polisario.",
-   "rodzaj": "okupacja",
-   "wladcaGw": 600,
-   "panstwoGw": 609,
+   "opis": "Około 80% terytorium na zachód od muru, pod zarządem Maroka. Przebieg muru jest schematyczny. Status całego terytorium pozostaje sporny.\n\nSahara Hiszpańska była kolonią do 1975 r., kiedy po „zielonym marszu” porozumienia madryckie podzieliły ją między Maroko na północy i Mauretanię na południu. Front Polisario 27 lutego 1976 r. proklamował Saharyjską Arabską Republikę Demokratyczną i rozpoczął wojnę partyzancką, a w 1979 r. Mauretania się wycofała i jej część zajęło Maroko. W latach 1980–1987 Maroko zbudowało w kilku etapach około 2700-kilometrowy mur z piasku i kamieni, otoczony polami minowymi, który przecina terytorium z północy na południe. Na zachód od muru, czyli na około 80% obszaru, Maroko kontroluje wybrzeże, miasta Al-Ujun i Dachlę oraz złoża fosfatów w Bu Kraa. Polisario kontroluje wąski, słabo zaludniony pas na wschodzie z Bir Lahlu i Tifariti, a rząd SADR i większość saharyjskich uchodźców przebywają w obozach pod Tinduf w Algierii. Rozejm z 1991 r. miał prowadzić do referendum nadzorowanego przez misję ONZ MINURSO, które nigdy się nie odbyło, a w listopadzie 2020 r. Polisario zerwało rozejm. W ostatnich latach marokański plan autonomii poparły m.in. USA, Hiszpania i Francja, a w październiku 2025 r. Rada Bezpieczeństwa ONZ uznała go za podstawę negocjacji, podczas gdy SADR pozostaje członkiem Unii Afrykańskiej.",
    "opisZDokumentu": {
     "tekst": "Hiszpania ustanowiła protektorat nad częścią atlantyckiego wybrzeża Sahary w 1884 roku. W kolejnych dekadach rozszerzała kontrolę na wnętrze pustynnego terytorium. W 1958 roku Sahara Hiszpańska uzyskała status hiszpańskiej prowincji. Odkrycie złóż fosforytów w Bu Craa zwiększyło gospodarcze znaczenie kolonii. ONZ umieściła ją na liście terytoriów niesamodzielnych w 1963 roku. Front Polisario powstał w 1973 roku i domagał się niepodległości. W opinii doradczej z 16 października 1975 roku Międzynarodowy Trybunał Sprawiedliwości stwierdził istnienie pewnych historycznych więzi prawnych, lecz nie więzi suwerenności terytorialnej wykluczających samostanowienie. W listopadzie 1975 roku Maroko zorganizowało Zielony Marsz. Porozumienie madryckie z 14 listopada 1975 roku dotyczyło przekazania administracji, lecz nie przenosiło suwerenności nad Saharą Zachodnią. Hiszpania powiadomiła ONZ o zakończeniu swojej obecności 26 lutego 1976 roku. Front Polisario proklamował Saharyjską Arabską Republikę Demokratyczną 27 lutego. Mauretania wycofała się z konfliktu w 1979 roku, a Maroko przejęło kontrolę nad większością terytorium. Rezolucja Rady Bezpieczeństwa ONZ 690 z 1991 roku ustanowiła misję MINURSO. Zawieszenie broni z września 1991 roku miało umożliwić przeprowadzenie referendum. Do końca 2019 roku referendum nie przeprowadzono, a ONZ nadal klasyfikowała Saharę Zachodnią jako terytorium niesamodzielne.",
     "plik": "Terra_Historica_Kolonializm_i_dekolonizacja_1900-2019_001-122.pdf",
     "strona": 20
-   }
+   },
+   "kolor2": "#fdd835",
+   "nieuznane": true
   },
   {
    "rok": 2024,
@@ -348,11 +348,11 @@
    "typ": "obszar",
    "data": "stan na 31 grudnia 2024",
    "id": "osetia-poludniowa-2024",
-   "kat": "okupacja-europa-2024",
+   "kat": "nieuznane",
    "nazwa": "Osetia Południowa – sporna kontrola",
    "zaleznyOd": "Władze południowoosetyjskie, wsparcie Rosji",
    "status": "Osetia Południowa pozostawała poza kontrolą Gruzji, a jej niepodległość uznawały Rosja i kilka innych państw. Stacjonowały w niej wojska rosyjskie.",
-   "kolor": "#1e88e5",
+   "kolor": "#e53935",
    "geo": {
     "gw": [
      372
@@ -361,16 +361,15 @@
      "osetiaPoludniowa1992"
     ]
    },
-   "wzor": "jednolity",
-   "krycie": 0.5,
+   "wzor": "pasy",
+   "krycie": 0.8,
    "panstwa": [
     "Gruzja",
     "Rosja"
    ],
-   "opis": "Przybliżony zasięg dawnego obwodu autonomicznego.",
-   "rodzaj": "okupacja",
-   "wladcaGw": 365,
-   "panstwoGw": 372
+   "opis": "Przybliżony zasięg dawnego obwodu autonomicznego.\n\nObwód autonomiczny Osetii Południowej utworzono w 1922 r. w ramach Gruzji, a pod koniec lat 80. jego osetyjska większość zaczęła dążyć do zjednoczenia z Osetią Północną w Rosji. Tbilisi zlikwidowało autonomię w 1990 r., co wywołało wojnę 1991–1992 zakończoną porozumieniem w Soczi i wprowadzeniem rosyjsko-gruzińsko-osetyjskich sił pokojowych. Przez kolejne 16 lat region przypominał szachownicę: wsie osetyjskie kontrolowali separatyści, a gruzińskie enklawy, np. Tamaraszeni i Kurta na północ od Cchinwali, podlegały Tbilisi. Od 2006 r. Gruzja utrzymywała tam nawet własną, alternatywną administrację osetyjską Dmitrija Sanakojewa. W nocy z 7 na 8 sierpnia 2008 r. Gruzja zaatakowała Cchinwali, co sprowokowało pełną interwencję Rosji i pięciodniową wojnę. Siły osetyjskie i rosyjskie zajęły wtedy wszystkie gruzińskie enklawy oraz rejon Achalgori, a wiele gruzińskich wsi spalono i wyludniono, przez co region stał się zwartym obszarem. Rosja uznała jego niepodległość 26 sierpnia 2008 r., utrzymuje tam bazę wojskową i stopniowo przesuwa płoty graniczne w głąb Gruzji, a temat referendum o przyłączeniu do Rosji regularnie wraca.",
+   "kolor2": "#fdd835",
+   "nieuznane": true
   },
   {
    "rok": 2024,
@@ -378,11 +377,11 @@
    "typ": "obszar",
    "data": "stan na 31 grudnia 2024",
    "id": "abchazja-2024",
-   "kat": "okupacja-europa-2024",
+   "kat": "nieuznane",
    "nazwa": "Abchazja – faktyczna administracja władz abchaskich",
    "zaleznyOd": "Władze abchaskie, wsparcie Rosji",
    "status": "W listopadzie protesty przeciw umowie inwestycyjnej z Rosją doprowadziły do ustąpienia Asłana Bżanii. Abchazja pozostawała poza kontrolą Gruzji, z rosyjską bazą wojskową.",
-   "kolor": "#1e88e5",
+   "kolor": "#e53935",
    "geo": {
     "gw": [
      372
@@ -391,15 +390,14 @@
      "abchazja1992"
     ]
    },
-   "wzor": "jednolity",
-   "krycie": 0.5,
+   "wzor": "pasy",
+   "krycie": 0.8,
    "panstwa": [
     "Gruzja"
    ],
-   "opis": "Obrys regionu w granicach dawnej republiki autonomicznej.",
-   "rodzaj": "okupacja",
-   "wladcaGw": 365,
-   "panstwoGw": 372
+   "opis": "Obrys regionu w granicach dawnej republiki autonomicznej.\n\nW czasach radzieckich Abchazja była republiką autonomiczną w ramach Gruzji, a sami Abchazowie stanowili w niej mniejszość, ok. 18% mieszkańców wobec ok. 45% Gruzinów. Wojna 1992–1993 wybuchła po wkroczeniu gruzińskiej Gwardii Narodowej do Suchumi. Zakończyła się we wrześniu 1993 r. zdobyciem miasta przez Abchazów, których wspierali ochotnicy z Kaukazu Północnego i Rosja. Z regionu wypędzono prawie całą ludność gruzińską, ok. 200–250 tys. osób, co OBWE i wiele państw uznały za czystkę etniczną. Faktyczną granicę wyznaczyła rzeka Inguri, ale górna część wąwozu Kodori została pod kontrolą Tbilisi, które w 2006 r. umieściło tam „prawowity” rząd Abchazji, aż do zajęcia wąwozu przez Abchazów w sierpniu 2008 r. Po wojnie pięciodniowej Rosja uznała niepodległość Abchazji 26 sierpnia 2008 r., a za nią kilka innych państw, m.in. Nikaragua, Wenezuela i Nauru. Region ze stolicą w Suchumi jest dziś niemal całkowicie zależny od Rosji finansowo i wojskowo (baza w Gudaucie), choć w 2024 r. protesty przeciw umowie inwestycyjnej z Rosją doprowadziły do dymisji prezydenta Asłana Bżanii.",
+   "kolor2": "#fdd835",
+   "nieuznane": true
   },
   {
    "rok": 2024,
@@ -407,32 +405,31 @@
    "typ": "obszar",
    "data": "stan na 31 grudnia 2024",
    "id": "gaza-2024",
-   "kat": "bliski-wschod-2024",
+   "kat": "nieuznane",
    "nazwa": "Strefa Gazy – izraelska kontrola wojskowa i administracja Hamasu",
    "zaleznyOd": "Izrael (kontrola wojskowa części obszaru), Hamas (administracja pozostałej części)",
    "status": "Wojska izraelskie wkroczyły w maju do Rafah i zajęły pas wzdłuż granicy z Egiptem (korytarz filadelfijski), a ponadto utrzymywały korytarz Necarim przecinający Strefę Gazy. Hamas zachował władzę na pozostałych obszarach, a rozejmu do końca roku nie zawarto.",
-   "kolor": "#1e88e5",
+   "kolor": "#e53935",
    "geo": {
     "gw": [
      6511
     ],
     "rok": 1966
    },
-   "wzor": "jednolity",
-   "krycie": 0.5,
+   "wzor": "pasy",
+   "krycie": 0.8,
    "panstwa": [
     "Palestyna",
     "Izrael"
    ],
-   "opis": "Obrys obejmuje całą Strefę Gazy; nie pokazuje zmiennego podziału na części kontrolowane przez wojska izraelskie i przez Hamas.",
-   "rodzaj": "okupacja",
-   "wladcaGw": 666,
-   "panstwoGw": 665,
+   "opis": "Obrys obejmuje całą Strefę Gazy; nie pokazuje zmiennego podziału na części kontrolowane przez wojska izraelskie i przez Hamas.\n\nHamas, islamistyczny ruch powstały w 1987 r. podczas pierwszej intifady, wygrał w styczniu 2006 r. wybory do Palestyńskiej Rady Legislacyjnej, po czym Izrael i Zachód zbojkotowały jego rząd. Po upadku rządu jedności, w czerwcu 2007 r., bojownicy Hamasu w kilkudniowych walkach wyparli siły Fatahu ze Strefy Gazy i przejęli pełnię władzy na tym skrawku ziemi o powierzchni ok. 365 km². Izrael i Egipt odpowiedziały blokadą, a w kolejnych latach doszło do kilku wojen, m.in. w latach 2008–2009, 2012, 2014 i 2021. 7 października 2023 r. Hamas zaatakował południowy Izrael, zabijając ok. 1200 osób i uprowadzając ok. 250, co wywołało izraelską wojnę, w której zginęły dziesiątki tysięcy Palestyńczyków, a większość zabudowy Gazy legła w gruzach. Od października 2025 r. obowiązuje rozejm, ale sprawa rozbrojenia Hamasu wciąż nie została rozwiązana, a armia izraelska nadal kontroluje znaczną część Strefy. Druga faza planu pokojowego przewiduje rozbrojenie Hamasu i przekazanie codziennej administracji technokratycznemu Narodowemu Komitetowi Administracji Gazy, powołanemu w styczniu 2026 r. na podstawie rezolucji RB ONZ 2803. Hamas ogłosił w lipcu 2026 r. rozwiązanie swojego rządu, jednak według analityków dzięki instytucjom cywilnym wciąż trzyma w ręku zarząd Strefą.",
    "opisZDokumentu": {
     "tekst": "Palestyna przed pierwszą wojną światową należała do Imperium Osmańskiego. Deklaracja Balfoura z 2 listopada 1917 roku dotyczyła ustanowienia żydowskiej siedziby narodowej i ochrony praw cywilnych oraz religijnych społeczności nieżydowskich. Po wojnie Palestyna znalazła się pod administracją Wielkiej Brytanii, której mandat Liga Narodów zatwierdziła w 1922 roku. Mandat wszedł w życie 29 września 1923 roku. Palestyńscy Arabowie rozwijali organizacje polityczne i domagali się samostanowienia. Rosnąca imigracja żydowska, spory o ziemię i polityka brytyjska zwiększały napięcia. Powstanie arabskie w latach 1936–1939 spotkało się z rozległymi represjami. Rezolucja Zgromadzenia Ogólnego ONZ nr 181 (II) z 29 listopada 1947 roku zalecała podział Palestyny na dwa państwa, lecz planu nie zrealizowano zgodnie z założeniami. Po zakończeniu mandatu w maju 1948 roku powstał Izrael, natomiast planowane państwo arabskie nie zostało ustanowione. Wojna spowodowała masowe wysiedlenia i ucieczkę Palestyńczyków. Zachodni Brzeg znalazł się pod władzą Jordanii, a Strefa Gazy pod administracją egipską. W 1967 roku oba obszary zajęły wojska izraelskie. Organizacja Wyzwolenia Palestyny proklamowała Państwo Palestyna 15 listopada 1988 roku, a porozumienia z Oslo umożliwiły ograniczony samorząd w latach dziewięćdziesiątych. Rezolucja 67/19 z 29 listopada 2012 roku przyznała Palestynie w ONZ status państwa obserwatora niebędącego członkiem. Do końca 2019 roku nie osiągnięto pełnej palestyńskiej kontroli nad terytorium ani ostatecznego rozwiązania konfliktu.",
     "plik": "Terra_Historica_Kolonializm_i_dekolonizacja_1900-2019_001-122.pdf",
     "strona": 40
-   }
+   },
+   "kolor2": "#fdd835",
+   "nieuznane": true
   },
   {
    "rok": 2024,
@@ -2005,6 +2002,119 @@
    ],
    "zrodloInformacji": "dokument-ruchy-2024",
    "rodzajRuchu": "natarcie"
+  },
+  {
+   "rok": 2024,
+   "rokDo": 2024,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 2024",
+   "id": "nieuznane-naddniestrze-2024",
+   "kat": "nieuznane",
+   "nazwa": "Naddniestrze – nieuznana Naddniestrzańska Republika Mołdawska",
+   "zaleznyOd": "Władze w Tyraspolu, wsparcie Rosji",
+   "status": "Wojna z 1992 r. zakończyła się rozejmem. Region na wschód od Dniestru i miasto Bendery pozostały poza kontrolą Mołdawii, a w regionie stacjonowały wojska rosyjskie.",
+   "kolor": "#e53935",
+   "kolor2": "#fdd835",
+   "wzor": "pasy",
+   "krycie": 0.8,
+   "nieuznane": true,
+   "geo": {
+    "gw": [
+     359
+    ],
+    "przytnij": [
+     "naddniestrze1992"
+    ]
+   },
+   "panstwa": [
+    "Mołdawia",
+    "Rosja"
+   ],
+   "opis": "Wąski pas Mołdawii na wschód od Dniestru oraz miasto Bendery na zachodnim brzegu. Obrys według jednostek administracyjnych.\n\nNaddniestrzańska Republika Mołdawska ogłosiła odrębność we wrześniu 1990 r. Zrobiły to rosyjskojęzyczne elity przemysłowe lewego brzegu Dniestru, które sprzeciwiały się uznaniu rumuńskiego za język urzędowy i obawiały się zjednoczenia Mołdawii z Rumunią. Wiosną i latem 1992 r. wybuchła wojna z Mołdawią, którą rozstrzygnęła interwencja rosyjskiej 14. Armii pod dowództwem gen. Aleksandra Lebiedzia. Najkrwawsze walki toczyły się o Bendery na prawym brzegu, które separatyści utrzymali, natomiast kilka wsi na lewym brzegu w rejonie Dubăsari (m.in. Cocieri i Coșnița) zostało przy Kiszyniowie. Rozejm z lipca 1992 r. ustanowił strefę bezpieczeństwa z trójstronnymi siłami pokojowymi, a w regionie wciąż stacjonuje rosyjski kontyngent, który pilnuje ogromnego składu amunicji w Kołbasnej. Państwo ma własną walutę, flagę z sierpem i młotem oraz gospodarkę opartą na hucie w Rybnicy, elektrowni w Kuczurhanie i przez lata niemal darmowym rosyjskim gazie, ale nie uznaje go żadne państwo członkowskie ONZ. Ukraina wstrzymała tranzyt rosyjskiego gazu od 1 stycznia 2025 r., po czym gospodarka regionu skurczyła się w 2025 r. o blisko 18%, a Moskwa zareagowała dekretem z 15 maja 2026 r., który ułatwił dorosłym mieszkańcom zdobycie rosyjskiego obywatelstwa. Urząd prezydenta po rządzącym od 2016 r. Wadimie Krasnosielskim przejął Witalij Niagu, na którego w wyborach 13 grudnia 2026 r. oddano 72,77% głosów."
+  },
+  {
+   "rok": 2024,
+   "rokDo": 2024,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 2024",
+   "id": "nieuznane-somaliland-2024",
+   "kat": "nieuznane",
+   "nazwa": "Somaliland – nieuznana republika",
+   "zaleznyOd": "Władze w Hargejsie",
+   "status": "Somaliland ogłosił niepodległość 18 maja 1991 r. w granicach dawnego Somali Brytyjskiego.",
+   "kolor": "#e53935",
+   "kolor2": "#fdd835",
+   "wzor": "pasy",
+   "krycie": 0.8,
+   "nieuznane": true,
+   "geo": {
+    "gw": [
+     521
+    ],
+    "rok": 1959
+   },
+   "panstwa": [
+    "Somalia"
+   ],
+   "opis": "Dawne Somali Brytyjskie, czyli północny zachód Somalii. Wschodnie regiony Sool i Sanaag są sporne z Puntlandem.\n\nSomaliland zajmuje terytorium dawnego protektoratu Somali Brytyjskie, które 26 czerwca 1960 r. uzyskało niepodległość, ale po pięciu dniach połączyło się z dawną Somalią Włoską w Republikę Somalii. Rozczarowanie dominacją południa i represje reżimu Siada Barre wobec klanu Isaaq doprowadziły w latach 80. do partyzantki Somalijskiego Ruchu Narodowego (SNM), na co armia odpowiedziała m.in. zbombardowaniem Hargejsy w 1988 r. Po upadku Barre ogłoszono 18 maja 1991 r. przywrócenie niepodległości, a stolicą została Hargejsa. W przeciwieństwie do pogrążonego w wojnie domowej południa Somaliland zbudował względnie stabilne państwo z własną walutą, armią i wyborami, w których władza kilka razy pokojowo przechodziła w ręce opozycji. Wschodnie regiony Sool i Sanaag zamieszkują jednak głównie klany Harti, związane z Puntlandem, a w 2023 r. lokalne milicje SSC-Khaatumo wyparły armię Somalilandu z Las Anod. Przez ponad trzy dekady żadne państwo ONZ nie uznawało Somalilandu, aż do 26 grudnia 2025 r., kiedy pierwszym państwem, które formalnie uznało jego niepodległość, został Izrael. W kwietniu 2026 r. nominację na pierwszego izraelskiego ambasadora w Somalilandzie otrzymał Michael Lotem, natomiast Waszyngton nadal uznaje granice Somalii, co Departament Stanu potwierdził w czerwcowym raporcie dla Kongresu."
+  },
+  {
+   "rok": 2024,
+   "rokDo": 2024,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 2024",
+   "id": "nieuznane-puntland-2024",
+   "kat": "nieuznane",
+   "nazwa": "Puntland – autonomiczne państwo",
+   "zaleznyOd": "Władze w Garoowe",
+   "status": "W 2024 r. Puntland przestał uznawać władze federalne w Mogadiszu, ale nie ogłosił niepodległości.",
+   "kolor": "#e53935",
+   "kolor2": "#fdd835",
+   "wzor": "pasy",
+   "krycie": 0.8,
+   "nieuznane": true,
+   "geo": {
+    "gw": [
+     520
+    ],
+    "przytnij": [
+     "puntland1998"
+    ]
+   },
+   "panstwa": [
+    "Somalia"
+   ],
+   "opis": "Północno-wschodni róg Somalii: regiony Bari i Nugaal oraz północny Mudug. Roszczenia do Sool i Sanaag nie są pokazane.\n\nPuntland ogłosił autonomię 1 sierpnia 1998 r. na konferencji w Garowe. Zebrali się tam przywódcy klanów z rodziny Harti (głównie Majeerteen, a także Dhulbahante i Warsangeli), którzy wobec rozpadu Somalii postanowili stworzyć własną administrację. Pierwszym prezydentem został płk Abdullahi Yusuf Ahmed, który w 2004 r. stanął na czele federalnego rządu przejściowego całej Somalii. W odróżnieniu od Somalilandu Puntland nie dąży do niepodległości, lecz uważa się za autonomiczny stan federalnej Somalii, ze stolicą w Garowe i głównym portem w Bosaso. Roszczenia do regionów Sool, Sanaag i Cayn, oparte na pokrewieństwie klanowym, od lat prowadzą do starć granicznych z Somalilandem. W latach 2008–2012 wybrzeże Puntlandu było głównym zapleczem somalijskich piratów, a od przełomu 2024 i 2025 r. tutejsze siły prowadzą w górach Cal Miskaad ofensywę przeciw somalijskiej filii Państwa Islamskiego. Po odrzuceniu poprawek konstytucyjnych w 2024 r. Garowe zerwało współpracę z rządem federalnym, a w 2026 r. spór przerodził się w konfrontację zbrojną: w czerwcu i lipcu ACLED odnotował siedem starć między siłami Puntlandu a oddziałami wiernymi Mogadiszowi, a w sierpniu obóz wojsk federalnych w Galkayo przeszedł w ręce sił Puntlandu."
+  },
+  {
+   "rok": 2024,
+   "rokDo": 2024,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 2024",
+   "id": "nieuznane-sahara-polisario-2024",
+   "kat": "nieuznane",
+   "nazwa": "Sahara Zachodnia – strefa Polisario na wschód od muru",
+   "zaleznyOd": "Front Polisario (Saharyjska Arabska Republika Demokratyczna)",
+   "status": "W listopadzie 2020 r., po starciu w Guerguerat, Polisario wypowiedziało zawieszenie broni.",
+   "kolor": "#e53935",
+   "kolor2": "#fdd835",
+   "wzor": "pasy",
+   "krycie": 0.8,
+   "nieuznane": true,
+   "geo": {
+    "gw": [
+     609
+    ],
+    "rok": 1975,
+    "przytnij": [
+     "saharaWschodMuru1987"
+    ]
+   },
+   "panstwa": [
+    "Maroko",
+    "Sahara Hiszpańska"
+   ],
+   "opis": "Wąski pas na wschód i południe od marokańskiego muru, około 20% terytorium. Przebieg muru jest schematyczny.\n\nSahara Hiszpańska była kolonią do 1975 r., kiedy po „zielonym marszu” porozumienia madryckie podzieliły ją między Maroko na północy i Mauretanię na południu. Front Polisario 27 lutego 1976 r. proklamował Saharyjską Arabską Republikę Demokratyczną i rozpoczął wojnę partyzancką, a w 1979 r. Mauretania się wycofała i jej część zajęło Maroko. W latach 1980–1987 Maroko zbudowało w kilku etapach około 2700-kilometrowy mur z piasku i kamieni, otoczony polami minowymi, który przecina terytorium z północy na południe. Na zachód od muru, czyli na około 80% obszaru, Maroko kontroluje wybrzeże, miasta Al-Ujun i Dachlę oraz złoża fosfatów w Bu Kraa. Polisario kontroluje wąski, słabo zaludniony pas na wschodzie z Bir Lahlu i Tifariti, a rząd SADR i większość saharyjskich uchodźców przebywają w obozach pod Tinduf w Algierii. Rozejm z 1991 r. miał prowadzić do referendum nadzorowanego przez misję ONZ MINURSO, które nigdy się nie odbyło, a w listopadzie 2020 r. Polisario zerwało rozejm. W ostatnich latach marokański plan autonomii poparły m.in. USA, Hiszpania i Francja, a w październiku 2025 r. Rada Bezpieczeństwa ONZ uznała go za podstawę negocjacji, podczas gdy SADR pozostaje członkiem Unii Afrykańskiej."
   }
  ]
 }

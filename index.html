@@ -45,12 +45,12 @@
     }
     svg.ikona { width:1.25em; height:1.25em; flex:none; fill:none; stroke:currentColor; stroke-width:1.75; stroke-linecap:round; stroke-linejoin:round; }
     .schowek { position:absolute; width:0; height:0; overflow:hidden; }
-    .srodek { width:min(1376px, 100% - 48px); margin-inline:auto; }
+    .srodek { width:min(1728px, 100% - 48px); margin-inline:auto; }
 
     /* ── pasek górny ───────────────────────────────────────────── */
     .pasek {
       height:78px; flex:none; display:flex; align-items:center; justify-content:space-between; gap:16px;
-      padding:0 clamp(20px, 7.92vw, 152px);
+      padding:0 max(24px, (100% - 1728px) / 2);   /* brzegi paska równo z kartami */
       background:rgba(6,15,27,.78); border-bottom:1px solid var(--linia);
       -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px);
     }
@@ -64,9 +64,10 @@
     a.menu-pozycja:hover, a.stopka-link:hover { color:var(--zloto); }
 
     /* ── nagłówek ──────────────────────────────────────────────── */
-    .wstep { text-align:center; padding:44px 0 38px; }
+    /* kolejność: tytuł, pod nim napis „Interaktywny atlas świata” w kreskach, potem podtytuł */
+    .wstep { text-align:center; padding:26px 0 36px; }
     .nadtytul {
-      display:flex; align-items:center; justify-content:center; gap:20px; margin:0;
+      display:flex; align-items:center; justify-content:center; gap:20px; margin:8px 0 0;
       font-size:12.5px; font-weight:600; letter-spacing:.27em; text-transform:uppercase; color:var(--zloto-2);
     }
     /* kreski po bokach napisu (gasną na zewnątrz) i romby na ich końcach */
@@ -78,15 +79,17 @@
     }
     .nadtytul span::before { left:-25px; } .nadtytul span::after { right:-22px; }
     h1 {
-      margin:11px 0 0; font-family:var(--szeryf); font-weight:700; font-size:clamp(56px, 5.21vw, 100px); line-height:1.02; letter-spacing:-.045em;
+      margin:0; font-family:var(--szeryf); font-weight:700; font-size:clamp(56px, 6.67vw, 128px); line-height:1.02; letter-spacing:-.045em;
       color:var(--tekst); text-shadow:0 4px 34px rgba(4,9,18,.7);
     }
     .podtytul { margin:13px 0 0; font-size:clamp(16px, 1.6vw, 19.7px); color:var(--tekst-2); }
 
     /* ── karty map ─────────────────────────────────────────────── */
-    .karty { display:grid; grid-template-columns:repeat(3, minmax(0, 437px)); justify-content:center; gap:32px; }
+    /* karty w rzędzie po 5 (na węższych ekranach po 3, 2 i 1); niepełny ostatni rząd jest wyśrodkowany */
+    .karty { --odstep:24px; --w-rzedzie:5; display:flex; flex-wrap:wrap; justify-content:center; gap:var(--odstep); }
     .karta {
-      --akcent:#efc686; --akcent-rgb:239,198,134; --tlo-karty:#0c141f; --znaczek:max(40px, 12.42cqw);
+      --akcent:#efc686; --akcent-rgb:239,198,134; --tlo-karty:#0c141f; --znaczek:max(38px, 13.5cqw);
+      flex:0 1 calc((100% - (var(--w-rzedzie) - 1) * var(--odstep)) / var(--w-rzedzie)); max-width:437px;
       container-type:inline-size; position:relative; display:flex; flex-direction:column; overflow:hidden;
       background:var(--tlo-karty); border:1px solid rgba(var(--akcent-rgb), .4); border-radius:18px;
       color:inherit; text-decoration:none;
@@ -96,30 +99,37 @@
     .karta--gospodarcza { --akcent:#8dd6dd; --akcent-rgb:141,214,221; --tlo-karty:#091722; }
     .karta--geograficzna { --akcent:#f0b5ad; --akcent-rgb:226,190,205; --tlo-karty:#171520; }
     .karta--geograficzna .znaczek { color:#ead5d8; }
+    .karta--gra { --akcent:#a9bbfb; --akcent-rgb:150,172,240; --tlo-karty:#0b1426; }
+    .karta--quizy { --akcent:#9fdcb4; --akcent-rgb:150,214,178; --tlo-karty:#0a1a1b; }
+    .karta--quizy .znaczek { background:rgba(8,22,22,.45); box-shadow:none; }   /* w projekcie: sam pierścień, ilustracja prześwituje */
     a.karta:hover, a.karta:focus-visible {
       transform:translateY(-4px); border-color:rgba(var(--akcent-rgb), .85);
       box-shadow:0 26px 54px -20px rgba(0,0,0,.85), 0 0 34px -10px rgba(var(--akcent-rgb), .38);
     }
     a:focus-visible { outline:2px solid var(--zloto); outline-offset:3px; }
 
-    .obraz { position:relative; aspect-ratio:435 / 334; flex:none; }
-    .obraz img { display:block; width:100%; height:100%; object-fit:cover; }
-    .obraz::after { content:""; position:absolute; inset:0; background:linear-gradient(to bottom, rgba(0,0,0,0) 84%, var(--tlo-karty) 100%); }
-    /* znaczek z ikoną leży dokładnie tam, gdzie na ilustracji – pozycja w jednostkach szerokości karty (cqw) */
-    .znaczki { position:absolute; z-index:1; left:calc(10.92cqw - var(--znaczek) / 2); top:calc(11cqw - var(--znaczek) / 2); display:flex; align-items:center; }
+    /* ilustracja (proporcje 435×334 / 325×250) u góry, pod nią pas tła karty na tytuł; dół ilustracji (79% wysokości pola)
+       płynnie przechodzi w tło */
+    .obraz { position:relative; aspect-ratio:326 / 316; flex:none; }
+    .obraz img { display:block; width:100%; height:auto; }
+    .obraz::after { content:""; position:absolute; inset:0; background:linear-gradient(to bottom, rgba(0,0,0,0) 60%, var(--tlo-karty) 79%); }
+    /* znaczek z ikoną: miejsce i rozmiar jak w projekcie graficznym (środek 37 px, średnica 44 px przy karcie 326 px),
+       w jednostkach szerokości karty (cqw). Ilustracje nie mają już wtopionych znaczków – rysuje je tylko HTML. */
+    .znaczki { position:absolute; z-index:1; left:calc(11.35cqw - var(--znaczek) / 2); top:calc(11.35cqw - var(--znaczek) / 2); display:flex; align-items:center; }
     .znaczek {
       width:var(--znaczek); height:var(--znaczek); flex:none; display:grid; place-items:center; border-radius:50%;
-      background:#131a29; border:1px solid rgba(var(--akcent-rgb), .6); color:var(--akcent); font-size:max(18px, 4.9cqw);
+      background:#131a29; border:1px solid rgba(var(--akcent-rgb), .6); color:var(--akcent); font-size:max(18px, 5.3cqw);
       box-shadow:0 4px 14px rgba(0,0,0,.35);
     }
     .znaczek .ikona { stroke-width:1.6; }
+    /* rozmiary w cqw (procent szerokości karty) – tekst rośnie i maleje razem z kartą */
     .karta h2 {
-      position:absolute; z-index:1; left:32px; right:32px; bottom:9px; margin:0;
-      font-family:var(--szeryf-2); font-weight:400; font-size:32px; line-height:39px; letter-spacing:-.012em; color:#fff;
+      position:absolute; z-index:1; left:7.4cqw; right:7.4cqw; bottom:0; margin:0;
+      font-family:var(--szeryf-2); font-weight:400; font-size:clamp(22px, 9.2cqw, 32px); line-height:1.17; letter-spacing:-.012em; color:#fff;
       text-shadow:0 2px 16px rgba(4,9,18,.75);
     }
-    .tresc { flex:1; display:flex; flex-direction:column; padding:2px 32px 32px; }
-    .tresc p { margin:0 0 24px; font-size:17.5px; line-height:27px; color:var(--tekst-2); }
+    .tresc { flex:1; display:flex; flex-direction:column; padding:3.6cqw 7.4cqw 7.4cqw; }
+    .tresc p { margin:0 0 22px; font-size:clamp(14.5px, 4.8cqw, 17.5px); line-height:1.55; color:var(--tekst-2); }
     .przycisk {
       margin-top:auto; height:50px; display:flex; align-items:center; justify-content:center; gap:10px; border-radius:9px;
       background:var(--akcent); color:#17202c; font-size:15.5px; font-weight:700; letter-spacing:.005em;
@@ -142,21 +152,12 @@
 
     /* ── mniejsze ekrany ───────────────────────────────────────── */
     @media (max-height:860px) and (min-width:1021px) {
-      .wstep { padding:30px 0 30px; }
-      h1 { margin-top:14px; font-size:clamp(56px, 4.6vw, 84px); }
-      .podtytul { margin-top:16px; }
+      .wstep { padding:18px 0 28px; }
+      h1 { font-size:clamp(56px, 5.6vw, 108px); }
       .stopka { padding-top:26px; }
     }
-    @media (max-width:1260px) {
-      .karty { gap:22px; }
-      .karta h2 { left:24px; right:24px; font-size:28px; line-height:34px; }
-      .tresc { padding:2px 24px 24px; }
-      .tresc p { font-size:16px; line-height:25px; margin-bottom:20px; }
-    }
-    @media (max-width:1020px) {
-      .karty { grid-template-columns:repeat(2, minmax(0, 437px)); }
-      .karta:last-child:nth-child(odd) { grid-column:1 / -1; justify-self:center; width:min(100%, 437px); }   /* samotna karta w ostatnim rzędzie – na środku */
-    }
+    @media (max-width:1400px) { .karty { --w-rzedzie:3; } }
+    @media (max-width:1020px) { .karty { --w-rzedzie:2; } }
     @media (max-width:680px) {
       .srodek { width:min(1376px, 100% - 32px); }
       .pasek { height:64px; }
@@ -167,9 +168,10 @@
       .nadtytul { font-size:11px; letter-spacing:.2em; gap:14px; }
       .nadtytul::before, .nadtytul::after { width:34px; }
       .nadtytul span::before { left:-18px; } .nadtytul span::after { right:-15px; }
-      h1 { font-size:clamp(44px, 14vw, 64px); margin-top:14px; }
-      .podtytul { margin-top:16px; }
-      .karty { grid-template-columns:minmax(0, 437px); }
+      h1 { font-size:clamp(44px, 14vw, 64px); }
+      .nadtytul { margin-top:10px; }
+      .podtytul { margin-top:14px; }
+      .karty { --w-rzedzie:1; }
       .stopka-dol { flex-direction:column; gap:8px; }
     }
     @media (prefers-reduced-motion:reduce) { .karta, .przycisk { transition:none; } a.karta:hover, a.karta:focus-visible { transform:none; } }
@@ -211,15 +213,32 @@
 
   <main class="srodek">
     <section class="wstep">
-      <p class="nadtytul"><span>Interaktywny atlas świata</span></p>
       <h1>Terra Historica</h1>
-      <p class="podtytul">Wybierz mapę i odkrywaj świat z różnych perspektyw.</p>
+      <p class="nadtytul"><span>Interaktywny atlas świata</span></p>
+      <p class="podtytul">Granice państw, szlaki handlowe i rywalizacja mocarstw.</p>
     </section>
 
     <div class="karty">
+      <a class="karta karta--gra" href="gra-mocarstwa/index.html">
+        <div class="obraz">
+          <img src="strona-glowna/karta-gra.jpg" width="435" height="334" alt="">
+          <div class="znaczki"><span class="znaczek">
+            <svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l4.5 4L12 4l4.5 7L21 7l-2 11H5z"/><path d="M5 21h14"/></svg>
+          </span></div>
+          <h2>Gra mocarstw</h2>
+        </div>
+        <div class="tresc">
+          <p>Kieruj mocarstwem i&nbsp;rywalizuj o&nbsp;wpływy w&nbsp;strategicznych regionach świata.</p>
+          <span class="przycisk">
+            <svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>
+            Rozpocznij grę
+          </span>
+        </div>
+      </a>
+
       <a class="karta karta--historyczna" href="mapa-historyczna/index.html">
         <div class="obraz">
-          <img src="strona-glowna/karta-historyczna.jpg" width="435" height="334" alt="">
+          <img src="strona-glowna/karta-historyczna.jpg" width="325" height="250" alt="">
           <div class="znaczki"><span class="znaczek">
             <svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 3.5 8h17z"/><path d="M6 11v6M10 11v6M14 11v6M18 11v6"/><path d="M4.5 19h15M3 21.5h18"/></svg>
           </span></div>
@@ -236,7 +255,7 @@
 
       <a class="karta karta--gospodarcza" href="mapa-historyczno-gospodarcza/index.html">
         <div class="obraz">
-          <img src="strona-glowna/karta-gospodarcza.jpg" width="435" height="334" alt="">
+          <img src="strona-glowna/karta-gospodarcza.jpg" width="325" height="250" alt="">
           <div class="znaczki"><span class="znaczek">
             <svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V10l5 3.5V10l5 3.5V4h4l1 6h3v11z"/><path d="M7 17h1.5M11.250 17h1.5M15.5 17h1.5"/></svg>
           </span></div>
@@ -267,6 +286,25 @@
           </span>
         </div>
       </a>
+
+      <!-- Quizów jeszcze nie ma – karta tylko wyglądem. Żeby włączyć: zamień <div class="karta … nieczynne" …> na
+           <a class="karta karta--quizy" href="quizy/index.html">, zamykające </div> karty na </a> i usuń title/aria-disabled. -->
+      <div class="karta karta--quizy nieczynne" title="Quizy – wkrótce" aria-disabled="true">
+        <div class="obraz">
+          <img src="strona-glowna/karta-quizy.jpg" width="325" height="250" alt="">
+          <div class="znaczki"><span class="znaczek">
+            <svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
+          </span></div>
+          <h2>Quizy</h2>
+        </div>
+        <div class="tresc">
+          <p>Sprawdź swoją wiedzę z historii, geografii i gospodarki świata.</p>
+          <span class="przycisk">
+            <svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg>
+            Wybierz quiz
+          </span>
+        </div>
+      </div>
 
       <!-- Nowa mapa: skopiuj cały blok <a class="karta karta--historyczna" …> … </a>, zmień adres, teksty i obrazek
            (ilustracja 435×334 px w folderze strona-glowna). Kolor karty ustawia klasa karta--… w stylach na górze pliku.

@@ -6575,13 +6575,13 @@
    "rok": 1939,
    "rokDo": 1939,
    "id": "jp-mandżukuo",
-   "kat": "imp-jp",
+   "kat": "nieuznane",
    "typ": "obszar",
    "nazwa": "Mandżukuo",
    "data": "stan w 1939 r.",
    "zaleznyOd": "Japonia",
    "status": "okupacja japońska – państwo marionetkowe Japonii (od 1932 r.)",
-   "kolor": "#1e88e5",
+   "kolor": "#e53935",
    "geo": {
     "gw": [
      710
@@ -6593,22 +6593,20 @@
      "kwantung"
     ]
    },
-   "opis": "Mandżukuo – państwo marionetkowe Japonii (od 1932 r.). Ośrodek administracyjny: Xinjing (Changchun). Formalnie cesarstwo z Puyi, ostatnim cesarzem Chin, na tronie; faktycznie rządzone przez Armię Kwantuńską. Granice na mapie są przybliżone.",
-   "wzor": "jednolity",
-   "krycie": 0.5,
+   "opis": "Mandżukuo – państwo marionetkowe Japonii (od 1932 r.). Ośrodek administracyjny: Xinjing (Changchun). Formalnie cesarstwo z Puyi, ostatnim cesarzem Chin, na tronie; faktycznie rządzone przez Armię Kwantuńską. Granice na mapie są przybliżone.\n\nPo incydencie mukdeńskim 18 września 1931 r. japońska Armia Kwantuńska w ciągu kilku miesięcy zajęła trzy północno-wschodnie prowincje Chin. 1 marca 1932 r. proklamowano tam państwo Mandżukuo ze stolicą w Xinjing (Changchun), na którego czele postawiono ostatniego cesarza Chin Puyi, od 1934 r. tytułowanego cesarzem Mandżukuo. Raport komisji Lyttona uznał państwo za twór japoński, w odpowiedzi na co Japonia w 1933 r. wystąpiła z Ligi Narodów. Na początku 1933 r. Japończycy zajęli prowincję Rehe, a rozejm w Tanggu z maja tego roku utworzył strefę zdemilitaryzowaną na południe od Wielkiego Muru. Faktyczna władza należała do Armii Kwantuńskiej i japońskich urzędników, którzy rozbudowali przemysł ciężki, kopalnie w Fushun, hutnictwo w Anshan i sieć kolejową, a pod Harbinem działała Jednostka 731 prowadząca eksperymenty na ludziach. Mandżukuo uznały m.in. Japonia, Niemcy i Włochy, a na jego granicach dochodziło do starć ze Związkiem Radzieckim, z bitwą nad Chałchyn-Goł w 1939 r. włącznie. 9 sierpnia 1945 r. Armia Czerwona rozpoczęła ofensywę, która w ciągu kilkunastu dni rozbiła Armię Kwantuńską, zakończyła istnienie Mandżukuo i doprowadziła do pojmania Puyi.",
+   "wzor": "pasy",
+   "krycie": 0.8,
    "panstwa": [
     "Japonia",
     "Chiny"
    ],
-   "rodzaj": "okupacja",
-   "wladcaGw": 740,
-   "panstwoGw": 710,
-   "kontur": "#90caf9",
    "opisZDokumentu": {
     "tekst": "Chiny nigdy nie zostały w całości przekształcone w kolonię jednego mocarstwa. Pierwsza wojna opiumowa zakończyła się traktatem nankińskim z 1842 roku, który odstępował Wielkiej Brytanii wyspę Hongkong. W 1860 roku przekazano jej także południową część półwyspu Koulun. W 1898 roku Wielka Brytania uzyskała dzierżawę Nowych Terytoriów na 99 lat. Portugalia utrzymywała administrację Makau, której status uregulowano układem z 1887 roku. Nierównoprawne traktaty otworzyły porty na handel zagraniczny i przyznały cudzoziemcom przywileje eksterytorialne. Inne mocarstwa uzyskiwały koncesje i dzierżawy. Interwencja międzynarodowa przeciw powstaniu bokserów w 1900 roku doprowadziła do narzucenia protokołu z 1901 roku. Po upadku cesarstwa w 1912 roku obce przywileje utrzymywały się nadal. Japonia zajęła Mandżurię w 1931 roku, a w 1932 roku utworzyła zależne Mandżukuo. Pełnoskalowa wojna chińsko-japońska rozpoczęła się w 1937 roku. Większość dawnych zagranicznych przywilejów zniesiono do połowy XX wieku. Japonia utraciła zdobycze w 1945 roku. Na podstawie deklaracji z 1984 roku Hongkong przekazano Chińskiej Republice Ludowej 1 lipca 1997 roku. Portugalia przekazała Makau 20 grudnia 1999 roku na podstawie wspólnej deklaracji z 1987 roku.",
     "plik": "Terra_Historica_Kolonializm_i_dekolonizacja_1900-2019_001-122.pdf",
     "strona": 30
-   }
+   },
+   "kolor2": "#fdd835",
+   "nieuznane": true
   },
   {
    "rok": 1939,
@@ -7385,6 +7383,36 @@
    ],
    "data": "stan w 1939 r.",
    "opis": "Konwencja brytyjsko-chińska z 1890 r. uznała Sikkim za protektorat Wielkiej Brytanii. Władzę sprawował czogjal (król) pod nadzorem brytyjskiego rezydenta politycznego."
+  },
+  {
+   "rok": 1939,
+   "rokDo": 1939,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 1939",
+   "id": "nieuznane-tybet-1939",
+   "kat": "nieuznane",
+   "nazwa": "Tybet – faktycznie niezależny",
+   "zaleznyOd": "Rząd w Lhasie (dalajlama)",
+   "status": "W 1913 r. XIII Dalajlama ogłosił niezależność od Chin. Chiny jej nie uznały i uważały Tybet za część swojego terytorium.",
+   "kolor": "#e53935",
+   "kolor2": "#fdd835",
+   "wzor": "pasy",
+   "krycie": 0.8,
+   "nieuznane": true,
+   "geo": {
+    "gw": [
+     711,
+     710
+    ],
+    "przytnij": [
+     "tybet1913"
+    ]
+   },
+   "panstwa": [
+    "Tybet",
+    "Chiny"
+   ],
+   "opis": "Tybet centralny i zachodni (Lhasa, Szigace) oraz zachodnia część Kham, w przybliżeniu dzisiejszy Tybetański Region Autonomiczny. Wschodni Kham i Amdo pozostawały pod Chinami.\n\nPo rewolucji Xinhai, która obaliła dynastię Qing, wojska chińskie zostały wyparte z Lhasy, a XIII Dalajlama po powrocie w 1913 r. wydał proklamację uważaną przez Tybetańczyków za deklarację niepodległości. Na konferencji w Simli (1913–1914) Wielka Brytania i Tybet uzgodniły m.in. linię McMahona, ale Chiny nie ratyfikowały porozumienia, a niepodległości Tybetu formalnie nie uznało żadne mocarstwo. Granicę z Chinami wyznaczyły walki w Kham w latach 1917–1918 i 1930–1932, po których Lhasa utrzymała zachodnią część tej krainy z Czamdo, a wschodni Kham i Amdo pozostały w rękach chińskich generałów. Państwem rządził rząd Ganden Phodrang z Dalajlamą i radą ministrów Kaszag, opierający się na klasztorach i arystokracji, z własną walutą, znaczkami, paszportami i niewielką armią. Po śmierci XIII Dalajlamy w 1933 r. władzę sprawowali regenci, a jego następcę odnaleziono w 1937 r. w Amdo, pod władzą chińskiego watażki Ma Bufanga. W październiku 1950 r. Chińska Armia Ludowo-Wyzwoleńcza rozbiła armię tybetańską pod Czamdo, otwierając sobie drogę w głąb kraju. W maju 1951 r. tybetańska delegacja podpisała w Pekinie „Porozumienie 17 punktów”, a jesienią tego roku chińskie wojska wkroczyły do Lhasy, co zakończyło okres faktycznej niezależności."
   }
  ]
 }

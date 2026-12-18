@@ -681,11 +681,11 @@
    "typ": "obszar",
    "data": "1989",
    "id": "cypr-polnoc-kontrola-1989",
-   "kat": "bliski-wschod-1989",
+   "kat": "nieuznane",
    "nazwa": "Cypr Północny – jednostronnie proklamowana republika",
    "zaleznyOd": "Władze tureckocypryjskie, wsparcie Turcji",
    "status": "15 listopada 1983 r. proklamowano Turecką Republikę Cypru Północnego. Rada Bezpieczeństwa ONZ uznała deklarację za nieważną.",
-   "kolor": "#1e88e5",
+   "kolor": "#e53935",
    "geo": {
     "gw": [
      352
@@ -697,22 +697,21 @@
      "dhekelia1960"
     ]
    },
-   "wzor": "jednolity",
-   "krycie": 0.5,
+   "wzor": "pasy",
+   "krycie": 0.8,
    "panstwa": [
     "Cypr",
     "Turcja",
     "Grecja"
    ],
-   "opis": "Nakładka przedstawia faktyczną strefę kontroli według przybliżonej linii z 1974 r.",
-   "rodzaj": "okupacja",
-   "wladcaGw": 640,
-   "panstwoGw": 352,
+   "opis": "Nakładka przedstawia faktyczną strefę kontroli według przybliżonej linii z 1974 r.\n\nTurecka Republika Cypru Północnego powstała po tureckiej interwencji wojskowej z lipca i sierpnia 1974 r. Interwencja była odpowiedzią na zamach stanu poparty przez grecką juntę, którego celem było enosis, czyli przyłączenie wyspy do Grecji. W dwóch fazach operacji armia turecka zajęła około 36% wyspy, a linia rozejmu, zwana zieloną linią, przecięła na pół stolicę Nikozję. Wojna wywołała masowe przesiedlenia: około 160–200 tys. Greków cypryjskich uciekło na południe, a dziesiątki tysięcy Turków cypryjskich przeniosły się na północ. W 1975 r. ogłoszono Turecko-Cypryjskie Państwo Federacyjne, a 15 listopada 1983 r. proklamowano niepodległą TRCP, którą do dziś uznaje wyłącznie Turcja. Po stronie północnej znalazła się Famagusta z dzielnicą Warosza, która przez dziesięciolecia była ogrodzonym miastem-widmem i częściowo otwarto ją dopiero w 2020 r. W 2004 r. Turcy cypryjscy poparli w referendum plan zjednoczenia ONZ (plan Annana), ale Grecy cypryjscy go odrzucili, więc do UE wstąpiła formalnie cała wyspa, a na północy prawo unijne pozostaje zawieszone.",
    "opisZDokumentu": {
     "tekst": "W 1878 roku Wielka Brytania uzyskała prawo administrowania Cyprem na podstawie porozumienia z Imperium Osmańskim. Wyspa pozostawała formalnie pod osmańskim zwierzchnictwem do brytyjskiej aneksji w 1914 roku. Turcja uznała tę zmianę w traktacie lozańskim z 1923 roku. W 1925 roku Cypr stał się kolonią koronną. Brytyjskie władze rozwijały administrację i infrastrukturę, wykorzystując położenie strategiczne wyspy. Wśród Greków cypryjskich rosło poparcie dla enosis, czyli zjednoczenia z Grecją. Część Turków cypryjskich popierała podział wyspy. W 1955 roku organizacja EOKA rozpoczęła walkę zbrojną przeciw brytyjskim rządom. Porozumienia zuryskie i londyńskie z 1959 roku przewidywały powstanie wspólnej republiki. Brytyjska ustawa Cyprus Act z 1960 roku ustanowiła podstawy prawne zakończenia zależności. Cypr uzyskał niepodległość 16 sierpnia 1960 roku. Pierwszym prezydentem został Makarios III, a wiceprezydentem Fazıl Küçük. Wielka Brytania zachowała suwerenne obszary baz Akrotiri i Dhekelia. Spory między społecznościami, zamach stanu i interwencja Turcji w 1974 roku doprowadziły do podziału faktycznej kontroli nad wyspą. Podział ten utrzymywał się do końca 2019 roku.",
     "plik": "Terra_Historica_Kolonializm_i_dekolonizacja_1900-2019_001-122.pdf",
     "strona": 44
-   }
+   },
+   "kolor2": "#fdd835",
+   "nieuznane": true
   },
   {
    "rok": 1989,
@@ -720,34 +719,36 @@
    "typ": "obszar",
    "data": "1989",
    "id": "sahara-maroko-1989",
-   "kat": "afryka-1989",
-   "nazwa": "Sahara Zachodnia – obszar na zachód od wału (schematycznie)",
+   "kat": "nieuznane",
+   "nazwa": "Sahara Zachodnia – obszar marokański na zachód od muru",
    "zaleznyOd": "Maroko (zarząd i roszczenie)",
    "status": "Po ukończeniu głównych odcinków wału Maroko sprawowało faktyczną administrację na zachód od niego.",
-   "kolor": "#1e88e5",
+   "kolor": "#e53935",
    "geo": {
     "gw": [
      609
     ],
-    "rok": 1975
+    "rok": 1975,
+    "odejmij": [
+     "saharaWschodMuru1987"
+    ]
    },
-   "wzor": "jednolity",
-   "krycie": 0.5,
+   "wzor": "pasy",
+   "krycie": 0.8,
    "panstwa": [
     "Saara",
     "Sahara Hiszpańska",
     "Maroko",
     "Mauretania"
    ],
-   "opis": "Schemat linii wału wyznacza ogólny zasięg kontroli. Status całego terytorium pozostaje sporny.",
-   "rodzaj": "okupacja",
-   "wladcaGw": 600,
-   "panstwoGw": 609,
+   "opis": "Około 80% terytorium na zachód od muru, pod zarządem Maroka. Przebieg muru jest schematyczny. Status całego terytorium pozostaje sporny.\n\nSahara Hiszpańska była kolonią do 1975 r., kiedy po „zielonym marszu” porozumienia madryckie podzieliły ją między Maroko na północy i Mauretanię na południu. Front Polisario 27 lutego 1976 r. proklamował Saharyjską Arabską Republikę Demokratyczną i rozpoczął wojnę partyzancką, a w 1979 r. Mauretania się wycofała i jej część zajęło Maroko. W latach 1980–1987 Maroko zbudowało w kilku etapach około 2700-kilometrowy mur z piasku i kamieni, otoczony polami minowymi, który przecina terytorium z północy na południe. Na zachód od muru, czyli na około 80% obszaru, Maroko kontroluje wybrzeże, miasta Al-Ujun i Dachlę oraz złoża fosfatów w Bu Kraa. Polisario kontroluje wąski, słabo zaludniony pas na wschodzie z Bir Lahlu i Tifariti, a rząd SADR i większość saharyjskich uchodźców przebywają w obozach pod Tinduf w Algierii. Rozejm z 1991 r. miał prowadzić do referendum nadzorowanego przez misję ONZ MINURSO, które nigdy się nie odbyło, a w listopadzie 2020 r. Polisario zerwało rozejm. W ostatnich latach marokański plan autonomii poparły m.in. USA, Hiszpania i Francja, a w październiku 2025 r. Rada Bezpieczeństwa ONZ uznała go za podstawę negocjacji, podczas gdy SADR pozostaje członkiem Unii Afrykańskiej.",
    "opisZDokumentu": {
     "tekst": "Hiszpania ustanowiła protektorat nad częścią atlantyckiego wybrzeża Sahary w 1884 roku. W kolejnych dekadach rozszerzała kontrolę na wnętrze pustynnego terytorium. W 1958 roku Sahara Hiszpańska uzyskała status hiszpańskiej prowincji. Odkrycie złóż fosforytów w Bu Craa zwiększyło gospodarcze znaczenie kolonii. ONZ umieściła ją na liście terytoriów niesamodzielnych w 1963 roku. Front Polisario powstał w 1973 roku i domagał się niepodległości. W opinii doradczej z 16 października 1975 roku Międzynarodowy Trybunał Sprawiedliwości stwierdził istnienie pewnych historycznych więzi prawnych, lecz nie więzi suwerenności terytorialnej wykluczających samostanowienie. W listopadzie 1975 roku Maroko zorganizowało Zielony Marsz. Porozumienie madryckie z 14 listopada 1975 roku dotyczyło przekazania administracji, lecz nie przenosiło suwerenności nad Saharą Zachodnią. Hiszpania powiadomiła ONZ o zakończeniu swojej obecności 26 lutego 1976 roku. Front Polisario proklamował Saharyjską Arabską Republikę Demokratyczną 27 lutego. Mauretania wycofała się z konfliktu w 1979 roku, a Maroko przejęło kontrolę nad większością terytorium. Rezolucja Rady Bezpieczeństwa ONZ 690 z 1991 roku ustanowiła misję MINURSO. Zawieszenie broni z września 1991 roku miało umożliwić przeprowadzenie referendum. Do końca 2019 roku referendum nie przeprowadzono, a ONZ nadal klasyfikowała Saharę Zachodnią jako terytorium niesamodzielne.",
     "plik": "Terra_Historica_Kolonializm_i_dekolonizacja_1900-2019_001-122.pdf",
     "strona": 20
-   }
+   },
+   "kolor2": "#fdd835",
+   "nieuznane": true
   },
   {
    "rok": 1989,
@@ -2378,6 +2379,36 @@
    ],
    "zrodloInformacji": "dokument-ruchy-1989",
    "rodzajRuchu": "przerzut"
+  },
+  {
+   "rok": 1989,
+   "rokDo": 1989,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 1989",
+   "id": "nieuznane-sahara-polisario-1989",
+   "kat": "nieuznane",
+   "nazwa": "Sahara Zachodnia – strefa Polisario na wschód od muru",
+   "zaleznyOd": "Front Polisario (Saharyjska Arabska Republika Demokratyczna)",
+   "status": "Maroko ukończyło mur w 1987 r., a walki trwały wzdłuż niego.",
+   "kolor": "#e53935",
+   "kolor2": "#fdd835",
+   "wzor": "pasy",
+   "krycie": 0.8,
+   "nieuznane": true,
+   "geo": {
+    "gw": [
+     609
+    ],
+    "rok": 1975,
+    "przytnij": [
+     "saharaWschodMuru1987"
+    ]
+   },
+   "panstwa": [
+    "Maroko",
+    "Sahara Hiszpańska"
+   ],
+   "opis": "Wąski pas na wschód i południe od marokańskiego muru, około 20% terytorium. Przebieg muru jest schematyczny.\n\nSahara Hiszpańska była kolonią do 1975 r., kiedy po „zielonym marszu” porozumienia madryckie podzieliły ją między Maroko na północy i Mauretanię na południu. Front Polisario 27 lutego 1976 r. proklamował Saharyjską Arabską Republikę Demokratyczną i rozpoczął wojnę partyzancką, a w 1979 r. Mauretania się wycofała i jej część zajęło Maroko. W latach 1980–1987 Maroko zbudowało w kilku etapach około 2700-kilometrowy mur z piasku i kamieni, otoczony polami minowymi, który przecina terytorium z północy na południe. Na zachód od muru, czyli na około 80% obszaru, Maroko kontroluje wybrzeże, miasta Al-Ujun i Dachlę oraz złoża fosfatów w Bu Kraa. Polisario kontroluje wąski, słabo zaludniony pas na wschodzie z Bir Lahlu i Tifariti, a rząd SADR i większość saharyjskich uchodźców przebywają w obozach pod Tinduf w Algierii. Rozejm z 1991 r. miał prowadzić do referendum nadzorowanego przez misję ONZ MINURSO, które nigdy się nie odbyło, a w listopadzie 2020 r. Polisario zerwało rozejm. W ostatnich latach marokański plan autonomii poparły m.in. USA, Hiszpania i Francja, a w październiku 2025 r. Rada Bezpieczeństwa ONZ uznała go za podstawę negocjacji, podczas gdy SADR pozostaje członkiem Unii Afrykańskiej."
   }
  ]
 }

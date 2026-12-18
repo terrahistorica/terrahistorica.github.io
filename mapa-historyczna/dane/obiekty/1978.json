@@ -2166,11 +2166,11 @@
    "typ": "obszar",
    "data": "1978",
    "id": "cypr-polnoc-kontrola-1978",
-   "kat": "bliski-wschod-1978",
+   "kat": "nieuznane",
    "nazwa": "Północny Cypr – kontrola turecka i tureckocypryjska",
    "zaleznyOd": "Turcja i lokalne władze tureckocypryjskie",
    "status": "W lutym 1975 r. proklamowano Tureckie Państwo Federacyjne Cypru. Północ i południe oddziela strefa buforowa UNFICYP.",
-   "kolor": "#1e88e5",
+   "kolor": "#e53935",
    "geo": {
     "gw": [
      352
@@ -2182,22 +2182,21 @@
      "dhekelia1960"
     ]
    },
-   "wzor": "jednolity",
-   "krycie": 0.5,
+   "wzor": "pasy",
+   "krycie": 0.8,
    "panstwa": [
     "Cypr",
     "Turcja",
     "Grecja"
    ],
-   "opis": "Schemat linii rozejmowej z sierpnia, bez dokładnych granic strefy buforowej. Kokkina jest pokazana oddzielnie.",
-   "rodzaj": "okupacja",
-   "wladcaGw": 640,
-   "panstwoGw": 352,
+   "opis": "Schemat linii rozejmowej z sierpnia, bez dokładnych granic strefy buforowej. Kokkina jest pokazana oddzielnie.\n\nTurecka Republika Cypru Północnego powstała po tureckiej interwencji wojskowej z lipca i sierpnia 1974 r. Interwencja była odpowiedzią na zamach stanu poparty przez grecką juntę, którego celem było enosis, czyli przyłączenie wyspy do Grecji. W dwóch fazach operacji armia turecka zajęła około 36% wyspy, a linia rozejmu, zwana zieloną linią, przecięła na pół stolicę Nikozję. Wojna wywołała masowe przesiedlenia: około 160–200 tys. Greków cypryjskich uciekło na południe, a dziesiątki tysięcy Turków cypryjskich przeniosły się na północ. W 1975 r. ogłoszono Turecko-Cypryjskie Państwo Federacyjne, a 15 listopada 1983 r. proklamowano niepodległą TRCP, którą do dziś uznaje wyłącznie Turcja. Po stronie północnej znalazła się Famagusta z dzielnicą Warosza, która przez dziesięciolecia była ogrodzonym miastem-widmem i częściowo otwarto ją dopiero w 2020 r. W 2004 r. Turcy cypryjscy poparli w referendum plan zjednoczenia ONZ (plan Annana), ale Grecy cypryjscy go odrzucili, więc do UE wstąpiła formalnie cała wyspa, a na północy prawo unijne pozostaje zawieszone.",
    "opisZDokumentu": {
     "tekst": "W 1878 roku Wielka Brytania uzyskała prawo administrowania Cyprem na podstawie porozumienia z Imperium Osmańskim. Wyspa pozostawała formalnie pod osmańskim zwierzchnictwem do brytyjskiej aneksji w 1914 roku. Turcja uznała tę zmianę w traktacie lozańskim z 1923 roku. W 1925 roku Cypr stał się kolonią koronną. Brytyjskie władze rozwijały administrację i infrastrukturę, wykorzystując położenie strategiczne wyspy. Wśród Greków cypryjskich rosło poparcie dla enosis, czyli zjednoczenia z Grecją. Część Turków cypryjskich popierała podział wyspy. W 1955 roku organizacja EOKA rozpoczęła walkę zbrojną przeciw brytyjskim rządom. Porozumienia zuryskie i londyńskie z 1959 roku przewidywały powstanie wspólnej republiki. Brytyjska ustawa Cyprus Act z 1960 roku ustanowiła podstawy prawne zakończenia zależności. Cypr uzyskał niepodległość 16 sierpnia 1960 roku. Pierwszym prezydentem został Makarios III, a wiceprezydentem Fazıl Küçük. Wielka Brytania zachowała suwerenne obszary baz Akrotiri i Dhekelia. Spory między społecznościami, zamach stanu i interwencja Turcji w 1974 roku doprowadziły do podziału faktycznej kontroli nad wyspą. Podział ten utrzymywał się do końca 2019 roku.",
     "plik": "Terra_Historica_Kolonializm_i_dekolonizacja_1900-2019_001-122.pdf",
     "strona": 44
-   }
+   },
+   "kolor2": "#fdd835",
+   "nieuznane": true
   },
   {
    "rok": 1978,

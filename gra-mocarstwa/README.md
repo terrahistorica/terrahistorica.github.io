@@ -1,0 +1,113 @@
+# Mocarstwa – gra strategiczna
+
+Turowa gra o potęgę na mapie świata: działy państwa, surowce, sklep, wywiad i dyplomacja. Jedna tura = jeden kwartał.
+
+## Jak uruchomić
+W VS Code kliknij prawym przyciskiem `gra-mocarstwa/index.html` → **Open with Live Server**.
+(Dwuklik w plik nie zadziała – przeglądarka nie wczyta wtedy mapy.)
+
+## Zasady w skrócie (wersja 14)
+- **Wojna pozycyjna** (`ZASADY.pozycyjna`): front sam rusza się o połowę wolniej (`ZASADY.wojna.tempo` 110) – o wyniku decydują rozkazy. Na każdym froncie raz na turę wybiera się postawę: natarcie (+15% siły przy ruchu frontu, co turę −5 tys. żołnierzy, bez okopów), równowaga albo obrona (+25% siły, co turę nowy poziom okopów, ale front nie pójdzie na korzyść broniącego się). Okopy: do 3 poziomów po +10% obrony; ostrzał artyleryjski burzy poziom, własny szturm (ofensywa, uderzenie pancerne, kontratak) albo przejście do natarcia porzuca okopy, poza obroną słabną o poziom na turę, po zdobyciu terytorium buduje się je od nowa. Wyczerpanie natarcia: przy froncie +100 nacierający ma o 30% mniej siły. Okno wojny pokazuje postawy, okopy, udział sojuszników i spodziewany ruch frontu na koniec tury.
+- **Desant morski** przesuwa front o 25 (było 45). **Sojusznicy** walczący z tym samym wrogiem liczą się w 50% we wszystkich działaniach, także w ofensywie powietrznej i wsparciu floty.
+- **Rozbudowa budynków:** każdy budynek ma 4 poziomy. Nowy to poziom 1: 60% pełnej wartości za 60% ceny; rozbudowa podnosi go do 100%, 150% i 225% (`ZASADY.rozbudowa`). Rozbudowa działa od razu, jeden poziom na turę na budynek (Sklep → Budowa albo kliknięcie znacznika na mapie). Liczby na liście `BUDYNKI` to pełna wartość (poziom 2). Sabotaż i nalot zabierają rozbudowanemu budynkowi jeden poziom, zdobyty budynek zachowuje poziom.
+- **Minimum wojsk:** nic nie zbije armii poniżej 100 tys. żołnierzy, floty poniżej 5 okrętów i lotnictwa poniżej 40 samolotów (`ZASADY.minWojsko`).
+- **Dywersje:** trzy operacje tajne – w armii (−50 tys. żołnierzy), we flocie (−5 okrętów) i w lotnictwie (−20 samolotów). Naprawiony błąd: dywersja nic nie odejmowała armii liczącej 250 tys. żołnierzy lub mniej, a sabotaż państwu bez budynków z PKB na poziomie startowym.
+- **Działania na froncie:** oprócz ofensywy front przesuwają: ostrzał artyleryjski (pewny mały krok), uderzenie pancerne (ryzykowne: +25 albo −8), ofensywa powietrzna i wsparcie floty (przewaga w lotnictwie albo flocie, od −10 do +20) oraz kontratak (tylko gdy przegrywasz, najwyżej do punktu wyjścia). Ostrzał i uderzenie pancerne wymagają granicy lądowej. Okno wojny pokazuje spodziewany ruch frontu (`Z.prognozaAtaku`).
+- **Sojusze dają więcej** (`ZASADY.sojusz`): każdy sojusznik z traktatu to +5% siły wojsk (do +15%) i obce operacje tajne trudniejsze o 4 pkt proc.; sojusznik sprzedaje surowce 15% taniej (przy bardzo złych relacjach może odmówić), a słabszy technologicznie co turę nadrabia.
+- **Staż umów** (`ZASADY.staz`): co 4 tury trwania umowa handlowa daje +1% podatków więcej (do +4%), a relacje partnerów handlowych i sojuszników rosną o 2.
+- **Pakt o nieagresji** (`ZASADY.pakt`): umowa na 8 tur, relacje +10 od razu i +2 co turę. Wojnę można wypowiedzieć mimo paktu, ale kosztuje to 5% poparcia i 10 punktów relacji ze wszystkimi mocarstwami. Komputer paktów nie łamie.
+- **Zadania:** usunięte zostały małe zadania do zrobienia w 1–2 tury (Inwestycja, Partnerzy handlowi, Czyste ręce, Suwerenność, Pomoc zagraniczna).
+- **Kontrakty surowcowe (zamiast kart):** surowce kupuje się od państw-eksporterów (okno „Kontrakty”). Wybierasz dostawcę, ilość na turę i czas: 4, 8 albo 12 tur (−5% i −10% ceny). Cena jest stała przez cały kontrakt i zależy od relacji: od 60 taniej o 10%, 20–59 cena bazowa, poniżej 20 drożej o 15%, poniżej −20 odmowa. Umowa handlowa z dostawcą to −10%, twój satelita sprzedaje ci 25% taniej i nigdy nie odmawia. Pierwsza dostawa wyrusza od razu, potem co turę; każda jest płatna przy wysyłce i dociera turę później. Liczby: `ZASADY.kontrakty`.
+- **Podaż jest wspólna:** każdy eksporter ma stałą liczbę jednostek na turę dla wszystkich kupców razem – kto pierwszy podpisze, ten ma. Kto ile eksportuje, zapisuje plik `scenariusze/eksport.js` (poziomy 1–10 przy terytoriach, **do ręcznej poprawki**). Poziomy to proporcje; łączną podaż surowca gra ustawia sama: liczba mocarstw × `ZASADY.kontrakty.podaz`.
+- **Limit kontraktów:** 3 na start, +1 za każde 20 placówek dyplomatycznych, +2 za port, +1 za każdą umowę handlową.
+- **Co psuje dostawy:** zablokowany szlak morski wstrzymuje dostawy zza morza (nie płacisz, czas kontraktu biegnie), sąsiad lądowy dostarcza mimo blokady; blokada portów albo cieśniny to +50% ceny i tura dłużej; dostawca w stanie wojny przysyła połowę. Nieopłacona dostawa przepada, druga z rzędu zrywa kontrakt. Zerwanie kosztuje wartość 2 dostaw i 15 punktów relacji; wojna między stronami kończy kontrakt bez kary.
+- **Eksport mocarstw:** mocarstwo sprzedaje tylko to, co samo wystawi ze swoich magazynów (zakładka „Eksport”: ilość na turę i lista państw, którym nie sprzedaje). Kupcy sami podpisują kontrakty, sprzedawca dostaje całą zapłatę. Zwykły eksporter dostaje połowę ceny.
+- **Czarny rynek:** najwyżej 5 jednostek jednego surowca raz na turę za 2× cenę, dostawa w następnej turze.
+- **Zwykłe państwa** (nie mocarstwa) nie podpisują kontraktów: kupują na rynku krajowym i nie zabierają podaży.
+- **Złoża mocarstw:** plik `scenariusze/zloza.js` (**do ręcznej poprawki**) podaje wielkość złoża każdego mocarstwa dla każdego surowca: 0 brak, 1 ubogie, 2 małe, 3 średnie, 4 bogate, 5 ogromne. Kopalnia wydobywa odpowiednio 50 / 75 / 100 / 125 / 150% zwykłej ilości (`ZASADY.zloza`), a bez złoża nie da się jej zbudować. Start zostaje równy – złoże samo nic nie daje.
+- **Zdobyte złoża:** kto zdobędzie terytorium eksportera, przejmuje jego eksport. Mocarstwo dostaje połowę tego eksportu co turę do magazynów i może odtąd budować kopalnie tego surowca.
+- **Kontyngent:** patron może poprosić państwo satelickie o wojska – 50 tys. żołnierzy, 5 okrętów i 20 samolotów (po jednym kroku) służy w jego armii 6 tur, potem wraca. Satelita na ten czas słabnie o tyle samo. Bunt, uwolnienie albo przewrót odsyłają wojska od razu (`ZASADY.kontyngent`).
+- **Wynik wojny na mapie:** na terytorium każdego walczącego państwa stoi znacznik skrzyżowanych mieczy (zielony – wygrywa, żółty – wyrównana, czerwony – przegrywa). Po kliknięciu: z kim walczy, wynik frontu, zajęte i stracone terytoria.
+- **Okupacja zależna od frontu:** front +40/100 oznacza, że nacierający okupuje 40% spornego terytorium (zakreskowana część za linią frontu). Obrońca od razu traci tę część dochodów z terytorium, okupant dostaje połowę (`ZASADY.okupacja`). Przy 100 pada to samo terytorium. Całe zajęte terytoria też są zakreskowane.
+- **Państwa satelickie:** w oknie wojny można zaproponować pokój z zapisem o zależności (pokonany zostaje twoim satelitą) albo samemu oddać się w zależność. Satelita oddaje patronowi 20% podatków, wychodzi z sojuszy, nie zawiera nowych i nie wypowiada wojen; patron i satelita bronią się nawzajem; każdy satelita to +3 potęgi patrona. Koniec zależności: bunt (wojna z patronem), uwolnienie przez patrona, upadek patrona albo przewrót. Komputer przyjmuje zależność dopiero po klęskach (front około −50, utrata terytorium albo dużo słabsze wojsko). Liczby: `ZASADY.satelita`.
+- **Ultimatum i koncesje** (🤝 Dyplomacja → „Ultimatum” albo panel państwa): gdy twoja siła jest co najmniej 1,3× większa od obrony celu (z sojusznikami i premią obrońcy), możesz pod groźbą ataku żądać koncesji na 8 tur: **gospodarczej** (10% jego podatków + do 8 000 t / 80 kg najcenniejszego surowca), **politycznej** (zrywa sojusze i nie zawiera nowych, rosną obce wpływy, twoja dyplomacja +1/2 kroku) albo **wojskowej** (każdy rodzaj jego wojsk −1/2 kroku, bazy: twoja siła +10%, on bez premii obrońcy przeciw tobie). Samo ultimatum: relacje −15; odmowa: relacje −25 i powód do wojny na 3 tury (wypowiedzenie jej nie obniża poparcia). Jedno na turę, to samo państwo raz na 6 tur. Liczby: `ZASADY.koncesje`, opisy: `KONCESJE`.
+- **Finansowanie opozycji** (Sklep → Operacje tajne): 60 mln $ na turę, poparcie rządu w państwie celu spada co turę o około 1,5% × skuteczność (twój wywiad zagraniczny przeciw jego kontrwywiadowi). Szansa wykrycia 3–40% na turę (relacje −40, koniec finansowania). Gdy poparcie spadnie do 35%, co turę jest 25% szansy na przewrót: nowy rząd zrywa sojusze i zależność od patrona, kończy wojnę ze sponsorem i wiąże się z nim (relacje +60). Najwyżej 2 państwa naraz. Liczby: `ZASADY.opozycja`.
+- **Mapa i sterowanie.** Domyślny atlas polityczny pokazuje siatkę geograficzną i nazwy państw. Gra dobiera podpisy do skali mapy. Róża wiatrów przenosi widok do stolicy. Przycisk warstw obok legendy przełącza kolejno atlas, mapę fizyczną szczegółową, fizyczną i widok bez podkładu. Przeglądarka zachowuje ostatni wybór. Tylko dwa widoki fizyczne potrzebują połączenia z Esri.
+- **Panele.** Kliknięcie nazwy państwa na górnym pasku pokazuje lub chowa jego statystyki. Kliknięcie obcego terytorium otwiera panel z działaniami wobec tego państwa. Nagłówki działów i dziennika zwijają ich zawartość. Na małych ekranach oba panele są początkowo schowane. Kliknięcie zapasów otwiera magazyn w sklepie. Pasek u dołu prowadzi do kontraktów, sklepu, wojska, dyplomacji i rankingu.
+- **Umowy handlowe:** każda daje +8% podatków, miejsce na jeden kontrakt surowcowy więcej i kontrakty u tego partnera tańsze o 10%. Handel płynie szlakiem morskim – blokada szlaku zmniejsza dochód z umów o połowę. Liczby: `ZASADY.podatkiUmowa`, `ZASADY.handel`, `ZASADY.kontrakty`.
+- **Firmy zagraniczne** (Sklep → Infrastruktura albo „Inwestuj” przy państwie): 450 mln $ (każda kolejna +15%), bez surowców, budowa 2 tury. Inwestor dostaje +8 mld $ PKB (zwykła firma: 5), gospodarz +3 mld $. Potrzebne relacje co najmniej 0; najwyżej 5 firm, po 2 w jednym państwie. Gospodarz przejmuje firmę (nacjonalizacja), gdy wybuchnie między nimi wojna albo relacje spadną do −30. Liczby: `ZASADY.inwestycje`.
+- **Szlaki morskie:** 11 tras (`SZLAKI` w `js/logika.js`); każde państwo korzysta ze szlaku najbliższego swojej stolicy. Flota (jedna operacja na turę) może **zablokować szlak** na 3 tury – wszyscy jego użytkownicy oprócz blokującego i jego sojuszników płacą za surowce masowe +50% (dopłata idzie do blokującego), czekają na dostawy turę dłużej i mają o połowę mniejszy dochód z umów; relacje z każdym z nich −8 – albo **przejmować statki**: zabrać najcenniejszy transport płynący szlakiem. Szansa blokady zależy od przewagi nad najsilniejszą flotą korzystającą ze szlaku, a przejęcia – nad flotą państwa, do którego płynie transport. Okradzione państwo przez 3 tury pływa w konwojach i nie da się mu zabrać kolejnego transportu. Liczby: `ZASADY.szlaki`.
+- **Znaczniki na mapie** wyglądają jak na mapie historycznej: symbol + kolor, nazwa po najechaniu, opis po kliknięciu (stolice, budynki, kopalnie, firmy zagraniczne, cieśniny, kanały, szlaki, blokady). Spis: przycisk „Legenda” na mapie. Który obiekt ma jaki symbol i kolor – `ZNAKI` w `js/logika.js`; rysunki symboli – `../wspolne/symbole.js` (instrukcja: `../wspolne/SYMBOLE.md`). Przycisk „Obiekty” obok legendy chowa i pokazuje wszystkie znaczniki oraz szlaki morskie (granice, okupacja i fronty zostają); wybór zapamiętuje przeglądarka.
+- **Start:** wszystkie państwa zaczynają równo: 250 tys. żołnierzy, 500 agentów, 1000 funkcjonariuszy kontrwywiadu, PKB 30 mld $, 50 placówek dyplomatycznych, 50 tys. naukowców, 50% poparcia, bez korupcji i obcych wpływów. Przed grą każdy wybiera jeden z 5 wylosowanych zestawów bonusów (każdy zmienia wszystkie działy): 3 odkryte i 2 zakryte „high risk high reward”. Każde państwo, którym można grać, ma dwa stałe bonusy i jedną zdolność specjalną (np. Chiny: korupcja zawsze 0%, Izrael: +20 agentów co turę) – przypisanie jest w `scenariusze/bonusy-stale.js`, a działanie zdolności w `js/logika.js` (lista `ZDOLNOSCI`).
+- **Tura (kwartał):** podatki (około 1% PKB) → dostawy z kontraktów (płatne co turę) → sklep (rozwój działów, infrastruktura, operacje tajne) → dyplomacja.
+- **Pieniądze** są w milionach i miliardach dolarów.
+- **Surowce:** masowe liczone w tonach (1 jednostka = 1000 t), cenne w kilogramach (1 jednostka = 10 kg). Źródła: kontrakty, własne kopalnie, czarny rynek, pomoc i negocjacje.
+- **Sklep:** pełne kroki działów można kupować wiele razy w turze; do tego tanie programy (1/5 kroku za samą gotówkę, po jednym na dział w turze). Operacje tajne ponad limit są droższe o 50% każda.
+- **Bank złota:** złoto odłożone w banku drożeje o 7,5% co turę; premia liczy się tylko przy sprzedaży z banku.
+- **Małe budynki** (10 typów, 40–80 mln $ za poziom 1, gotowe w 1 turę, bez odkupu; liczby niżej to pełna wartość, nowy budynek daje 60%): mała kopalnia (połowa wydobycia dużej, do 4 sztuk), warsztat (+2 mld $ PKB), skład surowców (+5 000 t pojemności) – do 5 sztuk; koszary, stocznia, lotnisko wojskowe, uczelnia techniczna, szpital, konsulat generalny, ośrodek wywiadu – po jednym, każdy co turę dodaje 1/10 kroku swojego działu. Mały budynek to pół punktu potęgi. Lista: `Z.BUDYNKI` (wpisy z `maly: true`).
+- **Wydobycie:** duża kopalnia daje co turę 4 000 t węgla albo 3 000 t ropy, gazu lub rudy, albo 15 kg uranu, kobaltu lub metali rzadkich (złoto: 10 kg); mała – połowę tego.
+- **Dobre relacje:** każde państwo z relacjami +40 lub lepszymi daje +2% podatków (liczy się najwyżej 6) i nie nęka operacjami wojskowymi; umowa handlowa przy relacjach +60 jest warta półtorej. Liczby: `ZASADY.przyjazn`.
+- **Sojusz z warunkami:** przycisk „Sojusz” otwiera negocjacje – do sojuszu można dołożyć zapłatę (pieniądze, surowce, przywileje handlowe, czyli stały dochód z podatków) albo zażądać jej od drugiej strony. Komputer przy słabych relacjach chce ok. 25 mln $ za każdy brakujący punkt relacji.
+- **Fronty na mapie:** w czasie wojny strzałki pokazują miejsce styku walczących państw i kierunek natarcia (długość = postęp frontu, przerywany obrys = front morski).
+- **Sojusznik:** raz na 4 tury można poprosić go o pomoc (🆘 w Dyplomacji) – da 10% skarbca (najwyżej 300 mln $) i 5 000 t brakującego surowca, a w czasie wojny wypowie wojnę twoim wrogom. Liczby: `ZASADY.prosba`.
+- **Uran i kobalt** (Sklep → Surowce → Przerób, każdy projekt raz na turę): energetyka jądrowa (30 kg uranu → PKB +5 mld $), głowica jądrowa (80 kg uranu → +10% siły w obronie, najwyżej 3), stopy kobaltu (30 kg → każdy rodzaj wojsk +1/5 kroku), akumulatory (30 kg kobaltu → technologia +1/2 kroku). Lista: `Z.PRZEROB`.
+- **Łupy wojenne:** kto zdobywa terytorium, przejmuje połowę stojących tam budynków (najcenniejsze) i 15% skarbca pokonanego; kto zajmie całe państwo, bierze też jego zapasy i złoto z banku. Liczby: `ZASADY.lupy`.
+- **Budynki na mapie:** gotowy budynek gracz stawia kliknięciem na swojej ziemi; utrata terytorium = utrata stojących tam budynków.
+- **Wojsko:** trzy osobne rodzaje wojsk – wojska lądowe (żołnierze), marynarka wojenna (okręty) i lotnictwo (samoloty). Lądowe zużywają co turę rudę żelaza, flota i lotnictwo – ropę.
+- **Front:** przy granicy lądowej liczą się wojska lądowe (70%) i lotnictwo (30%); przez morze – flota (50%), lotnictwo (30%), lądowe (20%). Wagi są w `ZASADY.front`.
+- **Operacje specjalne** (przycisk 🎖️ Wojsko; jedna na turę dla każdego rodzaju wojsk, także bez wojny): rajd komandosów, misja stabilizacyjna (lądowe); blokada portów, przechwycenie transportu, blokada szlaku morskiego, przejmowanie statków, desant morski – tylko w czasie wojny (flota); most powietrzny, zwiad lotniczy, nalot z zaskoczenia (lotnictwo). Szansa zależy od przewagi w danym rodzaju wojsk (60% przy równych siłach); wrogie operacje są jawne i psują relacje. Operacje mają się opłacać: rajd przynosi łup (10% skarbca celu, najwyżej 400 mln $, i do 8 000 t jego najcenniejszego zapasu), dopłatę z blokady morskiej (4 tury) dostaje blokujący, misja daje też 2 placówki dyplomatyczne, nalot z zaskoczenia niszczy budynek i obniża PKB oraz poparcie. Lista i liczby: `Z.SPECJALNE`, `ZASADY.specjalne`.
+- **Ochrona prewencyjna** (okno 🎖️ Wojsko): tarcza za 120 mln $ odpiera jeden dowolny atak – operację tajną, wrogą operację specjalną albo działanie wojenne (ofensywę, nalot, rakiety); napastnik płaci, ponosi straty i zostaje ujawniony. Działa 4 tury, naraz najwyżej 3, każda kolejna +50% ceny. Inne państwa jej nie widzą (chyba że zrobią zwiad lotniczy). Nie chroni przed wypowiedzeniem wojny ani przed zwykłym ruchem frontu na koniec tury. Liczby: `ZASADY.ochrona`.
+- **Działania wojenne:** ofensywa, ostrzał artyleryjski, uderzenie pancerne, ofensywa powietrzna, wsparcie floty, kontratak, nalot na infrastrukturę, uderzenie rakietowe na armię – każde raz na turę przeciw każdemu wrogowi (naloty i rakiety: twoje lotnictwo przeciw lotnictwu wroga).
+- **Tempo:** dostawa z kontraktu dociera turę po wysłaniu, budowa 1–2 tury, krok rozwoju działu 160 mln $ × poziom (surowce rosną co dwa poziomy), front przesuwa się szybciej, częstsze spory graniczne; oprócz katastrof zdarzają się dobre wydarzenia (nowe złoże, boom eksportowy, przełom naukowy…).
+- **Wydarzenia losowe:** dobre (✨) oraz katastrofy lokalne (trzęsienie ziemi, huragan, powódź, tornado, susza, epidemia) i globalne (kryzys naftowy, recesja, zator w cieśninie, pandemia, krach złota).
+- **Surowce:** masowe w tonach (węgiel, ropa naftowa, gaz ziemny, ruda żelaza), cenne w kilogramach (uran, metale rzadkie, kobalt, złoto). Obywatele i wojsko zużywają je co turę; resztą gracz rozporządza sam (rozwój, budowa, sprzedaż, handel, mobilizacja).
+- **Dyplomacja:** sojusze, wojny, umowy handlowe, pomoc, negocjacje (pieniądze, surowce, przywileje, blokady cieśnin).
+- **Wojna:** bez wojsk na mapie – co turę porównywana jest siła wojska; front przesuwa się do 100 i pada terytorium (potem front wraca do 0 i walka toczy się o następne). Gdy państwa nie mają wspólnej granicy, nie ma czego zajmować: kto doprowadzi front do 100, wygrywa wojnę – pokonany kapituluje, płaci kontrybucję i zostaje państwem satelickim zwycięzcy.
+- **Zadania i zwycięstwo:** każde mocarstwo (gracze i 22 państwa grywalne sterowane przez komputer) dostaje w pierwszej turze jedno zadanie główne za 30 pkt i 5 małych za 8–12 pkt. Zadania są trudne i wymagają wojska: każde zadanie główne obejmuje udane operacje bojowe (rajd, blokada, przechwycenie, nalot z zaskoczenia, desant albo działanie wojenne), misje lub zwiady, a co najmniej 2 z 5 małych zadań są wojskowe (wymiana zamienia wojskowe na wojskowe). Wygrywa ten, kto pierwszy wykona zadania warte razem 60 pkt – gra kończy się od razu, w środku tury. Nowych zadań nie ma; małe można wymienić na inne za pieniądze (100 mln $, każda kolejna wymiana o 50% drożej). Reszta świata zadań nie ma i wygrać nie może. Liczby są w `ZASADY.zadania`, lista zadań w `Z.ZADANIA` (`js/logika.js`).
+- **Potęga** (⭐) to już tylko ranking, nie warunek zwycięstwa. Budynki dają najwyżej 10 punktów potęgi.
+
+**Jednostki to tylko wygląd.** W środku gra liczy „krokami” (np. wojsko: krok = 50 tys. żołnierzy, pieniądze: 1 = 10 mln $, surowce: 1 = 1000 t albo 10 kg). Przeliczniki są na górze `js/logika.js` (`DZIALY…jedn`, `Z.MLN`, `Z.ilosc`).
+
+Scenariusze (1936, 2026) dają tylko mapę. Każde państwo zaczyna z tej samej pozycji: bez sojuszy, bez wojen i z neutralnymi relacjami (przełącznik `ROWNY_START` w `narzedzia/scenariusze.py` przywraca start jak w rzeczywistości). Sojusze można zawierać w trakcie gry.
+
+## Tryby gry
+- z komputerem (wszystkie niewybrane państwa gra AI); grać można 22 państwami (w scenariuszu 1936 – 16 z nich, które wtedy istniały), lista `grywalne` jest w `narzedzia/scenariusze.py`,
+- kilku graczy na jednym komputerze – każdy wybiera swoje państwo,
+- online – w planie (patrz niżej).
+
+## Pliki
+| Plik | Co robi |
+|---|---|
+| `index.html` | strona gry |
+| `gra.css` | wygląd i układy dla różnych rozmiarów ekranu. Gra korzysta z kroju DM Sans ze strony głównej, a w samodzielnej kopii może użyć czcionki systemowej |
+| `js/ikony.js` | ikony działań, działów i surowców w interfejsie |
+| `vendor/leaflet/` | lokalna biblioteka mapowa Leaflet 1.9.4 wraz z licencją BSD-2-Clause |
+| `js/logika.js` | **zasady gry**. Na górze listy: `DZIALY`, `SUROWCE`, `BUDYNKI`, `ZNAKI` (symbole i kolory znaczników), `OPERACJE`, `SPECJALNE`, `SZLAKI`, `CIESNINY` i `ZASADY` – tu zmieniasz ceny, koszty i balans |
+| `js/ai.js` | decyzje państw komputera |
+| `js/mapa.js` | rysowanie mapy (Leaflet): kolory państw (jasność i nasycenie: `JASNOSC` na górze pliku; kolor mórz: `--morze` w `gra.css`), znaczniki, szlaki, fronty, okupacja, podkłady (`PODKLADY`), legenda |
+| `js/symbole.js` | kopia katalogu symboli `../wspolne/symbole.js`. Gdy obok gry jest folder `wspolne`, gra bierze symbole stamtąd; kopia jest po to, żeby gra działała też sama (np. jako strona). Po zmianie symboli we `wspolne` skopiuj plik tutaj |
+| `js/interfejs.js` | menu, panele, okna |
+| `scenariusze/bonusy-stale.js` | **stałe bonusy i zdolności specjalne państw – edytujesz ręcznie** |
+| `scenariusze/eksport.js` | **kto eksportuje jaki surowiec (kontrakty) – szkic do ręcznej poprawki**; poziomy 1–10 przy terytoriach |
+| `scenariusze/zloza.js` | **złoża mocarstw (wydajność kopalń) – szacunek do ręcznej poprawki**; wielkości 0–5 |
+| `scenariusze/1936.js`, `2026.js` | dane scenariuszy (tworzy je `narzedzia/scenariusze.py`) |
+| `mapy/*.geojson` | uproszczone granice terytoriów |
+| `narzedzia/` | generator map i scenariuszy (Python + shapely) oraz `testy.js` – testy gry |
+| `_kopie/` | kopie starszych wersji gry (nie idą na GitHub) |
+
+## Testy
+W terminalu VS Code, w folderze `gra-mocarstwa`:
+
+```
+node narzedzia/testy.js
+```
+
+Sprawdza zasady (zdolności państw, kontrakty, złoża, bank złota, sklep, dyplomację, wojnę), rozgrywa całe partie komputer kontra komputer i „klika losowo” jako trzech graczy, szukając błędów. Na końcu powinno być: `✔ Wszystkie … sprawdzeń przeszło.` Dłuższa wersja: `node narzedzia/testy.js dlugi`. Warto uruchomić po każdej zmianie w `js/logika.js` albo `js/ai.js`.
+
+## Zapis
+W menu gry (☰) są dwa wyjścia: „Zapisz i wyjdź do menu” oraz „Zamknij bez zapisywania (porzuć partię)” – wtedy zapis jest usuwany i partii nie da się kontynuować. Tło menu głównego to `grafika/menu.jpg`.
+
+Gra zapisuje się sama po każdej turze (w przeglądarce). W menu ☰ można zapisać grę do pliku `.json` i wczytać ją później.
+
+## Przygotowanie pod grę online
+`logika.js` nie dotyka strony, a cały stan gry to jeden obiekt JSON. Każda zmiana idzie przez `Mocarstwa.akcja(stan, państwo, akcja)`, a losowość ma ziarno zapisane w stanie. Dzięki temu później serwer (Node.js) uruchomi ten sam plik zasad, a gracze będą tylko wysyłać akcje.

@@ -1181,6 +1181,61 @@
         <path d="M7 11.4 H22.2 L19.6 18.6 H3.4 Z"/>
         <path class="c" d="M5 14.6 H21 L20.7 15.4 H4.7 Z M11.7 11.4 H12.5 L10.3 18.6 H9.5 Z M16.9 11.4 H17.7 L15.5 18.6 H14.7 Z"/>
         <path d="M11.4 18.6 H13.4 V21.2 H11.4 Z M7.6 21 H17.2 V22.6 H7.6 Z"/>`
+    },
+    magazyn: {
+      nazwa: 'Magazyn / skład surowców', grupa: 'gospodarka', opis: 'hala magazynowa z bramą i skrzyniami: magazyny, składy surowców i towarów, zapasy strategiczne',
+      rysunek: `
+        <path d="M2.4 9.6 L12 3.2 L21.6 9.6 V21.6 H2.4 Z"/>
+        <path class="c" d="M6.6 12.2 H17.4 V21.6 H6.6 Z"/>
+        <path d="M8 17.2 H11.4 V20.6 H8 Z M12.6 17.2 H16 V20.6 H12.6 Z M10.3 13.4 H13.7 V16.2 H10.3 Z"/>
+        <path class="c" d="M10.4 6.9 H13.6 V8.3 H10.4 Z"/>`
+    },
+    warsztat: {
+      nazwa: 'Warsztat / mały zakład', grupa: 'gospodarka', opis: 'koło zębate: warsztat, manufaktura, mały zakład przemysłowy, rzemiosło',
+      rysunek: `
+        <path d="M9.7 1.3 L11.0 3.9 L13.0 3.9 L14.3 1.3 L17.9 2.9 L17.1 5.5 L18.5 6.9 L21.1 6.1 L22.7 9.7 L20.1 11.0 L20.1 13.0 L22.7 14.3 L21.1 17.9 L18.5 17.1 L17.1 18.5 L17.9 21.1 L14.3 22.7 L13.0 20.1 L11.0 20.1 L9.7 22.7 L6.1 21.1 L6.9 18.5 L5.5 17.1 L2.9 17.9 L1.3 14.3 L3.9 13.0 L3.9 11.0 L1.3 9.7 L2.9 6.1 L5.5 6.9 L6.9 5.5 L6.1 2.9 Z"/>
+        <circle cx="12" cy="12" r="7.6"/>
+        <circle class="c" cx="12" cy="12" r="3.3"/>`
+    },
+    kobalt: {
+      nazwa: 'Kobalt / metale akumulatorowe', grupa: 'gospodarka', opis: 'ogniwo z błyskawicą: złoża i kopalnie kobaltu, litu i niklu, czyli metali do stopów i akumulatorów',
+      rysunek: `
+        <path d="M9 2.2 H15 V5.4 H9 Z"/>
+        <path d="M5.4 5 H18.6 V22 H5.4 Z"/>
+        <path class="c" d="M13.4 7.6 L8.6 14.2 H11.6 L10.4 19.6 L15.4 12.6 H12.4 Z"/>`
+    },
+    'metale-rzadkie': {
+      nazwa: 'Metale ziem rzadkich', grupa: 'gospodarka', opis: 'trzy kryształy na skale: złoża metali ziem rzadkich i innych rzadkich pierwiastków',
+      rysunek: `
+        <path d="M12 1.6 L15.4 6.6 V18.6 H8.6 V6.6 Z"/>
+        <path d="M5 8.4 L7.6 11.4 V18.6 H2.6 V11.6 Z M19 9.6 L21.4 12.4 V18.6 H16.4 V12.6 Z"/>
+        <path class="c" d="M11.6 6.4 H12.4 V18.6 H11.6 Z M4.7 11.4 H5.4 V18.6 H4.7 Z M18.6 12.4 H19.3 V18.6 H18.6 Z"/>
+        <path d="M1.4 18.6 H22.6 V22 H1.4 Z"/>`
+    },
+    'firma-zagraniczna': {
+      nazwa: 'Firma zagraniczna / kapitał obcy', grupa: 'gospodarka', opis: 'fabryka pod globusem: inwestycja zagraniczna, filia obcego koncernu, kapitał zagraniczny, koncesja',
+      rysunek: `
+        <path d="M1.6 22 V14.4 L6.8 17.2 V14.4 L12 17.2 V14.4 L17.2 17.2 V13.2 H22.4 V22 Z"/>
+        <path class="c" d="M3.8 19 H5.8 V20.6 H3.8 Z M9 19 H11 V20.6 H9 Z M14.2 19 H16.2 V20.6 H14.2 Z"/>
+        <circle class="l1" cx="10" cy="6.6" r="5"/>
+        <path class="l1" d="M5 6.6 H15 M10 1.6 C7.4 4.2 7.4 9 10 11.6 C12.6 9 12.6 4.2 10 1.6"/>`
+    },
+    'panstwo-satelickie': {
+      nazwa: 'Państwo satelickie / zależne', grupa: 'polityka', opis: 'mały krążek na orbicie dużego: państwo satelickie, marionetkowe, protektorat, państwo zależne od mocarstwa',
+      rysunek: `
+        <circle class="l1" cx="10" cy="14" r="9.2"/>
+        <circle cx="10" cy="14" r="5.6"/>
+        <path class="c" d="M10 10.6 L10.9 12.9 L13.3 13 L11.4 14.5 L12.1 16.9 L10 15.5 L7.9 16.9 L8.6 14.5 L6.7 13 L9.1 12.9 Z"/>
+        <circle cx="17.3" cy="8.4" r="3.4"/>
+        <circle class="c" cx="17.3" cy="8.4" r="1.2"/>`
+    },
+    'dom-dlugi': {
+      nazwa: 'Dom długi / lud', grupa: 'inne', opis: 'długi dom na palach z rzędem drzwi: dom długi, wspólnota, rdzenny lud, osada tradycyjna',
+      rysunek: `
+        <path d="M1.2 10.2 L4.6 5.4 H19.4 L22.8 10.2 Z"/>
+        <path d="M2.8 11 H21.2 V15.6 H2.8 Z"/>
+        <path class="c" d="M5.2 12 H6.6 V15.6 H5.2 Z M9.3 12 H10.7 V15.6 H9.3 Z M13.3 12 H14.7 V15.6 H13.3 Z M17.4 12 H18.8 V15.6 H17.4 Z"/>
+        <path class="l1" d="M4 15.6 V20.6 M8 15.6 V20.6 M12 15.6 V20.6 M16 15.6 V20.6 M20 15.6 V20.6 M2.4 18.4 H21.6"/>`
     }
   }
 });

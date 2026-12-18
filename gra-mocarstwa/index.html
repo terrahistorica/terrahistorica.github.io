@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mocarstwa – gra strategiczna</title>
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="gra.css">
+</head>
+<body>
+  <div id="map"></div>
+  <div id="zrodlo-mapy" hidden></div>   <!-- skąd pochodzi podkład mapy (kafelki) -->
+
+  <!-- Interfejs w trakcie gry (ukryty w menu) -->
+  <div id="gra-ui" hidden>
+    <header class="pasek" id="pasek"></header>
+    <nav id="rozkazy" aria-label="Działania w turze"></nav>
+    <button id="centrum" title="Wyśrodkuj na swojej stolicy" aria-label="Wyśrodkuj na swojej stolicy">
+      <svg viewBox="-40 -40 80 80" aria-hidden="true">
+        <circle r="27"/><circle r="24" stroke-dasharray="1 3.19"/>
+        <path d="M-19-19 0-6 19-19 6 0 19 19 0 6-19 19-6 0Z"/>
+        <path d="M0-29 5-5 32 0 5 5 0 32-5 5-32 0-5-5Z"/>
+        <path fill="currentColor" d="M0 0V-29L5-5ZM0 0H32L5 5ZM0 0V32L-5 5ZM0 0H-32L-5-5Z"/>
+        <circle r="3"/><text y="-30" text-anchor="middle" fill="currentColor" stroke="none">N</text>
+      </svg>
+    </button>
+    <div class="baner" id="baner" hidden></div>
+    <div class="panel panel-teren" id="panel-teren" hidden></div>
+    <div class="panel dziennik" id="dziennik">
+      <div class="naglowek">
+        <button id="dziennik-naglowek" aria-expanded="true" aria-controls="dziennik-lista">Dziennik wydarzeń</button>
+        <button class="maly" id="dziennik-filtr" aria-pressed="false">Wszystko</button>
+      </div>
+      <div class="lista" id="dziennik-lista"></div>
+    </div>
+  </div>
+
+  <div class="mysli" id="mysli" hidden><div>⏳ Inne państwa wykonują ruchy…</div></div>
+  <div class="komunikaty" id="komunikaty" role="status"></div>
+
+  <script src="vendor/leaflet/leaflet.js"></script>
+  <!-- Symbole znaczników – te same co na mapie historycznej. Najpierw kopia z gry (js/symbole.js), potem wspólny
+       katalog map (moja-mapa/wspolne/symbole.js): gdy jest obok, zastępuje kopię, więc zmiany w nim widać też w grze. -->
+  <script src="js/symbole.js"></script>
+  <script src="../wspolne/symbole.js" onerror="this.remove()"></script>
+  <!-- Scenariusze (dane; 1936.js i 2026.js tworzy narzedzia/scenariusze.py) -->
+  <script src="scenariusze/1936.js"></script>
+  <script src="scenariusze/2026.js"></script>
+  <script src="scenariusze/bonusy-stale.js"></script>   <!-- stałe bonusy państw – ten plik edytujesz ręcznie -->
+  <script src="scenariusze/eksport.js"></script>        <!-- kto eksportuje jaki surowiec (kontrakty) – do ręcznej poprawki -->
+  <script src="scenariusze/zloza.js"></script>          <!-- złoża mocarstw (wydajność kopalń) – do ręcznej poprawki -->
+  <!-- Zasady gry, sztuczna inteligencja, mapa, interfejs -->
+  <script src="js/logika.js"></script>
+  <script src="js/ai.js"></script>
+  <script src="js/ikony.js"></script>
+  <script src="js/mapa.js"></script>
+  <script src="js/interfejs.js"></script>
+</body>
+</html>

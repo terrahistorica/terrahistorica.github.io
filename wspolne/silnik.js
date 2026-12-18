@@ -668,6 +668,29 @@
     const grupaOdnosnikow = L.layerGroup().addTo(map); // linie do miejsc rozsuniętych znaczników
     const grupaIkon = L.layerGroup().addTo(map);      // ikony organizacji
     const warstwyPunktow = new Map();                 // id znacznika -> jego kółka na mapie (wszystkie kopie świata)
+
+    // Podpisy na mapie: obiekty "typ": "napis" z pliku warstw (cfg.warstwyObiektow), np. nazwa ludu i jego podgrup.
+    // Pola: nazwa, lat, lng, wielkosc ('duzy' – rozstrzelone wersaliki | 'maly'), kolor, odZoomu / doZoomu (zakres przybliżeń).
+    // Widoczne, gdy ich warstwa jest włączona w menu „Warstwy”; nie reagują na mysz (nie zasłaniają obszarów).
+    map.createPane('napisy').style.zIndex = 440;
+    map.getPane('napisy').style.pointerEvents = 'none';
+    const gotoweNapisy = [];
+    const grupaNapisow = L.layerGroup().addTo(map);
+    function narysujNapisy() {
+      grupaNapisow.clearLayers();
+      const z = map.getZoom();
+      for (const s of gotoweNapisy) {
+        if (!widoczny(s) || z < (s.odZoomu ?? 0) || z > (s.doZoomu ?? Infinity)) continue;
+        const html = `<span class="napis-mapy-tekst napis-${s.wielkosc === 'duzy' ? 'duzy' : 'maly'}"${s.kolor ? ` style="color:${esc(s.kolor)}"` : ''}>${esc(s.nazwa ?? '')}</span>`;
+        for (const dx of KOPIE_WSZYSTKIE) {
+          grupaNapisow.addLayer(L.marker([s.lat, s.lng + dx], {
+            pane: 'napisy', interactive: false, keyboard: false,
+            icon: L.divIcon({ className: 'napis-mapy', html, iconSize: null })
+          }));
+        }
+      }
+    }
+    map.on('zoomend', () => { if (gotoweNapisy.length) narysujNapisy(); });   // napisy dochodzą dopiero z wczytanego pliku warstw
     const DYMEK = { sticky: true, className: 'dymek-obiektu' };
 
     // Znaczniki, ruchy wojsk i deportacje widać dopiero od przybliżenia cfg.obiektyOdZoomu. Przy mniejszym są dalej
@@ -961,7 +984,8 @@
       };
       odswiezPanelPodkladu = () => {
         const p = PODKLADY[aktywnyPodklad], w = wygladPodkladu();
-        przycisk.innerHTML = `<span class="ik">🗺</span>${esc(p.nazwa)}`;
+        if (cfg.interfejsAtlasu) przycisk.dataset.wariant = p.nazwa;
+        else przycisk.innerHTML = `<span class="ik">🗺</span>${esc(p.nazwa)}`;
         const skrot = opisSkrotu('podklad-nastepny');
         przycisk.title = `Podkład mapy i jego wygląd${skrot ? ` (następny podkład: ${skrot})` : ''}`;
         panel.querySelectorAll('[data-podklad]').forEach(b => b.classList.toggle('aktywny', b.dataset.podklad === aktywnyPodklad));
@@ -1012,7 +1036,7 @@
       // Szeroki ekran: pod przyciskiem „Edytor” (w kolumnie #edytor, za jego panelem); wąski: róg mapy nad przybliżaniem
       const umiescPodklad = () => {
         const kolumna = $('edytor');
-        if (kolumna && !waskiEkran()) {
+        if (kolumna && (cfg.interfejsAtlasu || !waskiEkran())) {
           kontrolka.remove();
           kolumna.append(kontener);
           kontener.classList.add('pk-w-edytorze');
@@ -1329,7 +1353,9 @@
     function dymekWarstwy(s) {
       const def = WARSTWY_OBIEKTOW.get(s.warstwa);
       return `<div class="dg"><div class="dg-tytul">${esc(nazwaObiektu(s))}</div>` +
-        `${def ? `<div class="dg-warstwa">${esc(def.ikona ?? '')} ${esc(def.nazwa ?? '')}</div>` : ''}${htmlDanychWarstwy(s)}</div>`;
+        `${def ? `<div class="dg-warstwa">${esc(def.ikona ?? '')} ${esc(def.nazwa ?? '')}</div>` : ''}${htmlDanychWarstwy(s)}` +
+        // "dymek": krótki opis w dymku (np. lud na warstwie „Ludy”); pełny tekst jest w oknie po kliknięciu
+        `${s.zrodlo?.dymek ? `<div class="dg-dymek">${esc(s.zrodlo.dymek)}</div>` : ''}</div>`;
     }
 
     // Obiekt o danym id (własny albo gotowy z wczytanego już pliku); gotowy obiekt zastąpiony własną kopią – kopia
@@ -1412,6 +1438,7 @@
       stan.ksztalty.forEach(narysujKsztalt);
       gotoweKsztalty.forEach(narysujKsztalt);
       narysujPunkty();
+      narysujNapisy();
       odswiezPodkladJesliTrzeba();
       planujOdswiezeniePanelu();
     }
@@ -1880,7 +1907,7 @@
           });
           obszar.kryciePodstawowe = st.krycie;     // suwak krycia obszarów w panelu podkładu mnoży to krycie
           obszar.on('click', e => klikKsztaltu(s, e, dx));
-          obszar.bindTooltip(dymek, DYMEK);
+          obszar.bindTooltip(dymek, opcjeDymka);
           warstwy.push(obszar.addTo(map));
           continue;
         }
@@ -2464,14 +2491,23 @@
         }
       });
     }
-    map.on('zoomend', rozsunZnaczniki);
+    // Przy małej skali zmiana przybliżenia zmienia także skład grup.
+    const grupujPunkty = () => cfg.grupujGospodarke && cfg.interfejsAtlasu?.grupuj
+      && aktywneWarstwyObiektow.size && map.getZoom() < 5;
+    let grupowano = false;
+    map.on('zoomend', () => {
+      if (grupowano || grupujPunkty()) narysujPunkty();
+      else rozsunZnaczniki();
+    });
 
     function narysujPunkty() {
       grupaPunktow.clearLayers();
       warstwyPunktow.clear();
       rozsuwane = [];
-      for (const p of [...stan.punkty, ...gotoweZnaczniki]) {
-        if (!widoczny(p)) continue;
+      let punkty = [...stan.punkty, ...gotoweZnaczniki].filter(p => widoczny(p));
+      grupowano = Boolean(grupujPunkty());
+      if (grupowano) punkty = cfg.interfejsAtlasu.grupuj(map, punkty, KOPIE, grupaPunktow, warstwyPunktow);
+      for (const p of punkty) {
         const w = wygladZnacznika(p);
         const wyglad = { color: p.staly ? '#0c0f1f' : '#dfe3ff', weight: p.staly ? 2 : 1.5, fillColor: w.kolor, fillOpacity: 0.95 };
         const kopie = KOPIE.map(dx => ({
@@ -2652,6 +2688,17 @@
         ?SZCZEGOLY_RUCHU.map(([k, nazwa, jedn]) => [nazwa, wartoscSzczegolu(z.szczegoly?.[k], jedn)]) : null;
       if (idZakladkiOkna !== s.id) { idZakladkiOkna = s.id; zakladkaOkna = 'opis'; }
       const naSzczegolach = Boolean(szczegoly) && zakladkaOkna === 'szczegoly';
+      // Dodatkowe karty gotowego obiektu z pola "zakladki": [{ nazwa, dane: [[etykieta, wartość]], opis, zrodlo }] – format jak
+      // w oknie państwa (wspolne/PANSTWA.md); pierwsza karta to zwykły „Opis” (np. lud na warstwie „Ludy”: Nazwa, Język, Historia…)
+      const karty = !szczegoly && s.staly && Array.isArray(z.zakladki) ? z.zakladki
+        .filter(k => k && typeof k === 'object' && String(k.nazwa ?? '').trim())
+        .map((k, i) => ({
+          klucz: `z${i}`, nazwa: String(k.nazwa).trim(), opis: String(k.opis ?? '').trim(), zrodlo: wartoscSzczegolu(k.zrodlo),
+          dane: (Array.isArray(k.dane) ? k.dane : []).map(p => (Array.isArray(p) ? [String(p[0] ?? '').trim(), wartoscSzczegolu(p[1])] : []))
+            .filter(([n, w]) => n && w)
+        })) : [];
+      const kartaWlasna = karty.find(k => k.klucz === zakladkaOkna) ? zakladkaOkna : 'opis';
+      const naOpisie = !naSzczegolach && kartaWlasna === 'opis';
 
       okno.innerHTML = `
         <div class="oo-pasek">
@@ -2665,7 +2712,11 @@
           <button type="button" role="tab" class="oo-karta${naSzczegolach ? '' : ' aktywna'}" data-akcja="karta" data-karta="opis">Opis</button>
           <button type="button" role="tab" class="oo-karta${naSzczegolach ? ' aktywna' : ''}" data-akcja="karta" data-karta="szczegoly">Szczegóły</button>
         </div>`)}
-        <div class="oo-panel" data-panel="opis"${naSzczegolach ? ' hidden' : ''}>
+        ${gdy(karty.length, `<div class="oo-karty oo-karty-kraju" role="tablist">
+          <button type="button" role="tab" class="oo-karta${naOpisie ? ' aktywna' : ''}" data-akcja="karta" data-karta="opis">${esc(z.nazwaZakladki ?? 'Opis')}</button>
+          ${karty.map(k => `<button type="button" role="tab" class="oo-karta${k.klucz === kartaWlasna ? ' aktywna' : ''}" data-akcja="karta" data-karta="${k.klucz}">${esc(k.nazwa)}</button>`).join('')}
+        </div>`)}
+        <div class="oo-panel" data-panel="opis"${naOpisie ? '' : ' hidden'}>
           ${gdy(meta.length, `<dl class="oo-meta">${meta.map(([n, w]) => `<dt>${esc(n)}</dt><dd>${esc(w)}</dd>`).join('')}</dl>`)}
           ${gdy(edytorOtwarty && s.lat != null, blokWygladu(s))}
           ${gdy(edytorOtwarty && s.typ === 'strzalka', blokWygladuRuchu(s))}
@@ -2680,6 +2731,11 @@
           <dl class="oo-meta oo-szczegoly">${(szczegoly ?? []).map(([n, w]) => `<dt>${esc(n)}</dt><dd${w ? '' : ' class="oo-brak"'}>${w ? esc(w) : '—'}</dd>`).join('')}</dl>
           ${gdy((szczegoly ?? []).every(([, w]) => !w), '<p class="oo-brak">Dla tego ruchu nie podano jeszcze szczegółów.</p>')}
         </div>`)}
+        ${karty.map(k => `<div class="oo-panel" data-panel="${k.klucz}"${k.klucz === kartaWlasna ? '' : ' hidden'}>
+          ${gdy(k.dane.length, `<dl class="oo-meta oo-kraj">${k.dane.map(([n, w]) => `<dt>${esc(n)}</dt><dd>${esc(w)}</dd>`).join('')}</dl>`)}
+          ${gdy(k.opis, `<div class="oo-opis">${akapity(k.opis)}</div>`)}
+          ${gdy(k.zrodlo, `<p class="oo-zrodlo">Źródła: ${esc(k.zrodlo)}</p>`)}
+        </div>`).join('')}
         ${gdy(cfg.zestawy, blokZestawowOkna(s))}
         ${gdy(edycja, `
           <form class="oo-edycja" data-akcja="formularz">
@@ -2738,7 +2794,8 @@
         opis: String(z?.opis ?? '').trim(),
         zrodlo: wartoscSzczegolu(typeof z?.zrodlo === 'string' && z.zrodlo.startsWith('@') ? ZRODLA_PANSTW[z.zrodlo.slice(1)] : z?.zrodlo)
       });
-      const dodatkowe = (Array.isArray(w?.zakladki) ? w.zakladki : [])
+      // rok bez wpisu państwa (np. przed 2000 na mapie gospodarczej): przy cfg.handel sama zakładka „Handel”
+      const dodatkowe = (Array.isArray(w?.zakladki) ? w.zakladki : !w && cfg.handel ? [{ nazwa: 'Handel', typ: 'handel' }] : [])
         .filter(z => z && typeof z === 'object').map(z => karta(z, z.nazwa))
         .filter(z => z.nazwa && (z.dane.length || z.opis || z.handel || z.wykres));
       const karty = [karta(w, dodatkowe.length ? (w?.nazwaZakladki ?? 'Ogólne') : ''), ...dodatkowe];
@@ -2854,9 +2911,11 @@
       const indeks = handelGotowe.get('indeks');
       const lata = (indeks?.lata ?? []).map(Number).sort((a, b) => a - b);
       if (!lata.length) return brak('brak danych');
-      const rok = biezacyRok ?? lata[lata.length - 1];
-      if (rok < lata[0]) return brak('brak danych (Atlas Harvardu od 1995)');
-      const rokDanych = lata.filter(r => r <= rok).pop();
+      const ostatni = lata[lata.length - 1];
+      const rok = biezacyRok ?? ostatni;
+      // rok po ostatnim pliku → ostatni dostępny (z ostrzeżeniem niżej); rok bez pliku (przed pierwszym albo w luce) → brak danych
+      const rokDanych = rok > ostatni ? ostatni : lata.includes(rok) ? rok : null;
+      if (rokDanych == null) return brak('brak danych');
       const iso = indeks.kody?.[rokDanych]?.[String(k).split('|')[0]];
       if (!iso) return brak('brak danych');
       if (!handelGotowe.has(rokDanych)) { wczytajHandel(rokDanych, `handel-${rokDanych}.json`); return brak('Wczytywanie danych handlu…'); }
@@ -2869,6 +2928,17 @@
         Najnowszy rok w Atlasie Harvardu to ${rokDanych} – kierunki i wartości handlu mogą nie oddawać sytuacji z ${rok} r.</div>`);
       if (!kierunek || !kierunek.dobra?.length) return przelacznik + ostrzezenie + brak('brak danych');
       const eksport = handelKierunek === 'eksport';
+      // klasyfikacja towarów (pole klasyfikacja pliku; pliki od 1995 bez pola są w HS); przy roku sąsiadującym
+      // z inną klasyfikacją (1994/1995) krótka uwaga, że listy towarów nie są wprost porównywalne
+      const klasyfikacjaRoku = r => (r === rokDanych ? plik.klasyfikacja : indeks.klasyfikacje?.[r]) ?? (r >= 1995 ? 'HS' : '');
+      const klasyfikacja = klasyfikacjaRoku(rokDanych);
+      const poz = lata.indexOf(rokDanych);
+      const [przed, po] = [lata[poz - 1], lata[poz + 1]];
+      const granica = przed != null && klasyfikacjaRoku(przed) !== klasyfikacja ? [przed, rokDanych]
+        : po != null && klasyfikacjaRoku(po) !== klasyfikacja ? [rokDanych, po] : null;
+      const uwagaKlasyfikacji = granica && klasyfikacjaRoku(granica[0]) && klasyfikacjaRoku(granica[1])
+        ? `<div class="handel-podpis handel-klasyfikacja" role="note">ℹ Lista towarów przed ${granica[1]} r. jest w klasyfikacji ${esc(klasyfikacjaRoku(granica[0]))},
+          od ${granica[1]} r. w ${esc(klasyfikacjaRoku(granica[1]))} – kategorie nie są wprost porównywalne.</div>` : '';
       const nazwaKrajuH = i => plik.nazwyKrajow?.[i] ?? i;
       const nazwaTowaru = g => plik.towary?.[g.kod] ?? `towar ${g.kod}`;
       const N = KOLORY_WYKRESU.length;
@@ -2924,12 +2994,13 @@
       return `${przelacznik}${ostrzezenie}
         <div class="wk-uklad handel-gora">${kolo}
           <div class="handel-podsumowanie">
-            <div class="handel-ogolem">Ogółem: <b>${kwotaUSD(kierunek.suma)}</b> <span class="handel-rok">${rokDanych}</span></div>
+            <div class="handel-ogolem">Ogółem: <b>${kwotaUSD(kierunek.suma)}</b> <span class="handel-rok">${rokDanych}${klasyfikacja ? ` · ${esc(klasyfikacja)}` : ''}</span></div>
             <div class="handel-reszta-opis"><i style="background:${KOLOR_RESZTY}"></i>pozostałe towary: ${kwotaUSD(resztaTowarow)} (${esc(udzialProc(resztaTowarow, kierunek.suma))})</div>
             <div class="handel-reszta-opis">kolory wycinków = znaczniki na liście niżej</div>
           </div>
         </div>
-        <div class="handel-podpis">Główne towary (HS, 4 cyfry) – kliknij towar albo wycinek, żeby zobaczyć ${eksport ? 'odbiorców' : 'dostawców'}:</div>
+        ${uwagaKlasyfikacji}
+        <div class="handel-podpis">Główne towary (${esc(klasyfikacja || 'HS')}, 4 cyfry) – kliknij towar albo wycinek, żeby zobaczyć ${eksport ? 'odbiorców' : 'dostawców'}:</div>
         <div class="handel-lista">${towary}</div>`;
     }
     function odswiezHandel() {
@@ -3239,7 +3310,7 @@
           if (k.hasAttribute('aria-selected')) k.setAttribute('aria-selected', k.dataset.karta === karta);
         });
         okno.querySelectorAll('.oo-panel').forEach(p => { p.hidden = p.dataset.panel !== karta; });
-        if (krajWOknie) okno.scrollTop = 0;
+        if (krajWOknie || /^z\d+$/.test(karta) || obiektWOknie?.zrodlo?.zakladki) okno.scrollTop = 0;   // długie karty: od góry
       }
       else if (akcja === 'handel-kierunek') {
         if (handelKierunek !== cel.dataset.kierunek) { handelKierunek = cel.dataset.kierunek; handelTowar = null; odswiezHandel(); }
@@ -3443,6 +3514,7 @@
           <div class="po-legenda">
             <span><i class="lg lg-pasy"></i>kolonia, protektorat, mandat</span>
             <span><i class="lg lg-utracone"></i>zdobyte i utracone w ciągu roku (fioletowe pasy)</span>
+            <span><i class="lg lg-nieuznane"></i>państwo nieuznane lub obszar de facto (czerwono-żółte pasy)</span>
             <span><i class="lg lg-pelny"></i>aneksja części terytorium</span>
             <span><i class="lg lg-panstwo"></i>aneksja całego państwa (mała flaga państwa zaanektowanego)</span>
             <span><i class="lg lg-okupacja"></i>okupacja (mała flaga państwa okupowanego)</span>
@@ -4585,7 +4657,10 @@
         const wspolne = {
           kwartaly: kwartal != null ? new Set([kwartal]) : null, id: `g-${o.id}`, staly: true, zrodlo: o, kat: o.kat, nazwa: o.nazwa, opis: o.opis, rok: o.rok, rokDo: o.rokDo, panstwa: o.panstwa ?? [],
           warstwa: o.warstwa ?? null };   // warstwa = obiekt z pliku warstw (cfg.warstwyObiektow), włączany w menu „Warstwy”
-        if (o.typ === 'znacznik') {
+        if (o.typ === 'napis') {
+          // podpis na mapie (tylko z pliku warstw – patrz narysujNapisy)
+          if (o.warstwa) gotoweNapisy.push({ ...wspolne, lat: o.lat, lng: o.lng, wielkosc: o.wielkosc, kolor: o.kolor, odZoomu: o.odZoomu, doZoomu: o.doZoomu });
+        } else if (o.typ === 'znacznik') {
           // symbol (klucz z wspolne/symbole.js) i rozmiar – opcjonalny wygląd zamiast zwykłego kółka
           const nowy = { ...wspolne, lat: o.lat, lng: o.lng, kolor: o.kolor || '#ffd740', symbol: o.symbol || null, rozmiar: o.rozmiar, plik };
           gotoweZnaczniki.push(nowy);
@@ -4803,7 +4878,7 @@
     if (cfg.zestawy) {
       const panelZ = $('panel-zestawow');
       // Szeroki ekran: pod „Obiekty na mapie” w prawej kolumnie (ta sama szerokość); telefon: pod przyciskiem Edytor, w lewej połowie
-      const umiescPanelZestawow = () => ($('panele-prawe') && !waskiEkran() ? $('panele-prawe') : $('edytor')).append(panelZ);
+      const umiescPanelZestawow = () => ($('panele-prawe') && (cfg.interfejsAtlasu || !waskiEkran()) ? $('panele-prawe') : $('edytor')).append(panelZ);
       umiescPanelZestawow();
       matchMedia('(max-width: 760px), (max-height: 500px)').addEventListener('change', umiescPanelZestawow);
       panelZ.innerHTML = `
@@ -5323,6 +5398,7 @@
         odnosnik: () => `<svg ${WZ}><line x1="4" y1="11" x2="26" y2="4" stroke="#fff" stroke-opacity=".55"/><circle cx="4" cy="11" r="2" fill="#fff" fill-opacity=".85"/><circle cx="27" cy="4" r="3.5" fill="#ffd740" stroke="#0c0f1f"/></svg>`,
         flaga: () => '<i class="lg-obszar" style="background:linear-gradient(90deg, #ffffff 33%, #3a6fd8 33% 66%, #d8362f 66%)"></i>',
         pasy: k => `<i class="lg-obszar" style="background:repeating-linear-gradient(45deg, ${k} 0 3px, ${k}40 3px 6px)"></i>`,
+        pasy2: (k, k2) => `<i class="lg-obszar" style="background:repeating-linear-gradient(45deg, ${k} 0 3px, ${k2} 3px 6px)"></i>`,
         kropki: k => `<i class="lg-obszar" style="background:radial-gradient(circle at 3px 3px, ${k} 1.5px, transparent 2px) 0 0 / 6px 6px, ${k}33"></i>`,
         pelny: (k, kontur) => `<i class="lg-obszar" style="background:${k}8c${kontur ? `;border:2px solid ${kontur}` : ''}"></i>`,
         symbol: klucz => `<span class="lg-sym">${svgSymbolu(klucz, '#dfe3ff', 20)}</span>`
@@ -5345,7 +5421,9 @@
         const rodzajZajecia = s => s.zajecie?.rodzaj ?? z(s).rodzaj ?? null;
         // Obszar zdobyty w ciągu roku, ale utracony przed jego końcem ("utracone": true): fioletowe pasy, osobna sekcja legendy
         const utracone = s => z(s).utracone === true;
-        const wolne = obszary.filter(s => !rodzajZajecia(s) && !utracone(s));
+        // Państwo nieuznane lub obszar de facto ("nieuznane": true): czerwono-żółte pasy, osobna sekcja legendy
+        const nieuznane = s => z(s).nieuznane === true;
+        const wolne = obszary.filter(s => !rodzajZajecia(s) && !utracone(s) && !nieuznane(s));
         const wzorObszaru = s => s.styl?.wzor ?? 'jednolity';
         const zalezne = lista => grupujKolory(lista, s => s.styl?.kolor, s => (z(s).zaleznyOd ? ogolneNazwy(z(s).zaleznyOd) : bezNawiasow(s.nazwa)), s => z(s).zaleznyOd || s.nazwa);
         const znaczniki = gotoweZnaczniki.filter(s => !s.warstwa && wZakresie(s));
@@ -5372,6 +5450,10 @@
         });
         const zdobyteUtracone = grupujKolory(obszary.filter(utracone), s => s.styl?.kolor, s => bezNawiasow(s.nazwa))
           .map(g => wierszLegendy(PROBKI.pasy(g.kolor), listaNazw(g.nazwy), g.ile, { tytul: g.nazwy.join(', ') }));
+        const listaNieuznanych = obszary.filter(s => nieuznane(s) && !rodzajZajecia(s));
+        const drugiKolor = k => listaNieuznanych.find(s => kolorLegendy(s.styl?.kolor) === k)?.styl?.kolor2 || `${k}40`;
+        const panstwaNieuznane = grupujKolory(listaNieuznanych, s => s.styl?.kolor, s => bezNawiasow(s.nazwa).split(' – ')[0])
+          .map(g => wierszLegendy(PROBKI.pasy2(g.kolor, drugiKolor(g.kolor)), listaNazw(g.nazwy), g.ile, { tytul: g.nazwy.join(', ') }));
         const kolonie = zalezne(wolne.filter(s => wzorObszaru(s) === 'pasy'))
           .map(g => wierszLegendy(PROBKI.pasy(g.kolor), listaNazw(g.nazwy), g.ile, { tytul: g.nazwy.join(', ') }));
         const marionetki = zalezne(wolne.filter(s => wzorObszaru(s) === 'kropki'))
@@ -5405,6 +5487,7 @@
           ${sekcjaLegendy('⛓ Deportacje', 'Łańcuch kropek z otwartym grotem; kolor to sprawca.', deportacje)}
           ${sekcjaLegendy('🏴 Terytoria przejęte', 'Styl zależy od rodzaju zajęcia, nie od państwa – na mapie obszar staje się częścią państwa zajmującego.', zajecia)}
           ${sekcjaLegendy('🟣 Zdobyte i utracone w ciągu roku', 'Fioletowe ukośne pasy: teren zajęty w tym roku, ale utracony przed jego końcem (granice na mapie pokazują stan z końca roku).', zdobyteUtracone)}
+          ${sekcjaLegendy('🟥 Państwa nieuznane i obszary de facto', 'Czerwono-żółte ukośne pasy: władze bez uznania międzynarodowego (albo uznane przez nieliczne państwa), które faktycznie kontrolowały terytorium.', panstwaNieuznane)}
           ${sekcjaLegendy('🗺 Kolonie, protektoraty, mandaty', 'Ukośne pasy w kolorze państwa, od którego terytorium zależy.', kolonie)}
           ${sekcjaLegendy('🗺 Państwa marionetkowe i satelickie', 'Kropki w kolorze państwa, od którego zależą.', marionetki)}
           ${sekcjaLegendy('🗺 Inne obszary', '', inne)}
@@ -5568,6 +5651,7 @@
     narysujPunkty();
     zasiejSzlaki();
     zasiejKoloryPanstw();
+    cfg.interfejsAtlasu?.({ map, cfg, odswiezPunkty: narysujPunkty, widokDomyslny: USTAWIENIA_DOMYSLNE.widok });
     if (cfg.dane) wczytanieSymboli.then(wczytajPunktyMapy);    // stałe punkty mogą mieć symbole
   }
 

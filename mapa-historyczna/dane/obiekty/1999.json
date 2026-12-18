@@ -362,11 +362,11 @@
    "typ": "obszar",
    "data": "1999",
    "id": "cypr-polnoc-kontrola-1999",
-   "kat": "bliski-wschod-1999",
+   "kat": "nieuznane",
    "nazwa": "Cypr Północny – jednostronnie proklamowana republika",
    "zaleznyOd": "Władze tureckocypryjskie, wsparcie Turcji",
    "status": "15 listopada 1983 r. proklamowano Turecką Republikę Cypru Północnego. Rada Bezpieczeństwa ONZ uznała deklarację za nieważną.",
-   "kolor": "#1e88e5",
+   "kolor": "#e53935",
    "geo": {
     "gw": [
      352
@@ -378,22 +378,21 @@
      "dhekelia1960"
     ]
    },
-   "wzor": "jednolity",
-   "krycie": 0.5,
+   "wzor": "pasy",
+   "krycie": 0.8,
    "panstwa": [
     "Cypr",
     "Turcja",
     "Grecja"
    ],
-   "opis": "Nakładka przedstawia faktyczną strefę kontroli według przybliżonej linii z 1974 r.",
-   "rodzaj": "okupacja",
-   "wladcaGw": 640,
-   "panstwoGw": 352,
+   "opis": "Nakładka przedstawia faktyczną strefę kontroli według przybliżonej linii z 1974 r.\n\nTurecka Republika Cypru Północnego powstała po tureckiej interwencji wojskowej z lipca i sierpnia 1974 r. Interwencja była odpowiedzią na zamach stanu poparty przez grecką juntę, którego celem było enosis, czyli przyłączenie wyspy do Grecji. W dwóch fazach operacji armia turecka zajęła około 36% wyspy, a linia rozejmu, zwana zieloną linią, przecięła na pół stolicę Nikozję. Wojna wywołała masowe przesiedlenia: około 160–200 tys. Greków cypryjskich uciekło na południe, a dziesiątki tysięcy Turków cypryjskich przeniosły się na północ. W 1975 r. ogłoszono Turecko-Cypryjskie Państwo Federacyjne, a 15 listopada 1983 r. proklamowano niepodległą TRCP, którą do dziś uznaje wyłącznie Turcja. Po stronie północnej znalazła się Famagusta z dzielnicą Warosza, która przez dziesięciolecia była ogrodzonym miastem-widmem i częściowo otwarto ją dopiero w 2020 r. W 2004 r. Turcy cypryjscy poparli w referendum plan zjednoczenia ONZ (plan Annana), ale Grecy cypryjscy go odrzucili, więc do UE wstąpiła formalnie cała wyspa, a na północy prawo unijne pozostaje zawieszone.",
    "opisZDokumentu": {
     "tekst": "W 1878 roku Wielka Brytania uzyskała prawo administrowania Cyprem na podstawie porozumienia z Imperium Osmańskim. Wyspa pozostawała formalnie pod osmańskim zwierzchnictwem do brytyjskiej aneksji w 1914 roku. Turcja uznała tę zmianę w traktacie lozańskim z 1923 roku. W 1925 roku Cypr stał się kolonią koronną. Brytyjskie władze rozwijały administrację i infrastrukturę, wykorzystując położenie strategiczne wyspy. Wśród Greków cypryjskich rosło poparcie dla enosis, czyli zjednoczenia z Grecją. Część Turków cypryjskich popierała podział wyspy. W 1955 roku organizacja EOKA rozpoczęła walkę zbrojną przeciw brytyjskim rządom. Porozumienia zuryskie i londyńskie z 1959 roku przewidywały powstanie wspólnej republiki. Brytyjska ustawa Cyprus Act z 1960 roku ustanowiła podstawy prawne zakończenia zależności. Cypr uzyskał niepodległość 16 sierpnia 1960 roku. Pierwszym prezydentem został Makarios III, a wiceprezydentem Fazıl Küçük. Wielka Brytania zachowała suwerenne obszary baz Akrotiri i Dhekelia. Spory między społecznościami, zamach stanu i interwencja Turcji w 1974 roku doprowadziły do podziału faktycznej kontroli nad wyspą. Podział ten utrzymywał się do końca 2019 roku.",
     "plik": "Terra_Historica_Kolonializm_i_dekolonizacja_1900-2019_001-122.pdf",
     "strona": 44
-   }
+   },
+   "kolor2": "#fdd835",
+   "nieuznane": true
   },
   {
    "rok": 1999,
@@ -401,34 +400,36 @@
    "typ": "obszar",
    "data": "1999",
    "id": "sahara-maroko-1999",
-   "kat": "afryka-1999",
-   "nazwa": "Sahara Zachodnia – obszar na zachód od wału (schematycznie)",
+   "kat": "nieuznane",
+   "nazwa": "Sahara Zachodnia – obszar marokański na zachód od muru",
    "zaleznyOd": "Maroko (zarząd i roszczenie)",
    "status": "Maroko sprawowało zarząd na zachód od wału. 6 września weszło w życie zawieszenie broni nadzorowane przez MINURSO.",
-   "kolor": "#1e88e5",
+   "kolor": "#e53935",
    "geo": {
     "gw": [
      609
     ],
-    "rok": 1975
+    "rok": 1975,
+    "odejmij": [
+     "saharaWschodMuru1987"
+    ]
    },
-   "wzor": "jednolity",
-   "krycie": 0.5,
+   "wzor": "pasy",
+   "krycie": 0.8,
    "panstwa": [
     "Saara",
     "Sahara Hiszpańska",
     "Maroko",
     "Mauretania"
    ],
-   "opis": "Schemat linii wału wyznacza ogólny zasięg kontroli. Status całego terytorium pozostaje sporny.",
-   "rodzaj": "okupacja",
-   "wladcaGw": 600,
-   "panstwoGw": 609,
+   "opis": "Około 80% terytorium na zachód od muru, pod zarządem Maroka. Przebieg muru jest schematyczny. Status całego terytorium pozostaje sporny.\n\nSahara Hiszpańska była kolonią do 1975 r., kiedy po „zielonym marszu” porozumienia madryckie podzieliły ją między Maroko na północy i Mauretanię na południu. Front Polisario 27 lutego 1976 r. proklamował Saharyjską Arabską Republikę Demokratyczną i rozpoczął wojnę partyzancką, a w 1979 r. Mauretania się wycofała i jej część zajęło Maroko. W latach 1980–1987 Maroko zbudowało w kilku etapach około 2700-kilometrowy mur z piasku i kamieni, otoczony polami minowymi, który przecina terytorium z północy na południe. Na zachód od muru, czyli na około 80% obszaru, Maroko kontroluje wybrzeże, miasta Al-Ujun i Dachlę oraz złoża fosfatów w Bu Kraa. Polisario kontroluje wąski, słabo zaludniony pas na wschodzie z Bir Lahlu i Tifariti, a rząd SADR i większość saharyjskich uchodźców przebywają w obozach pod Tinduf w Algierii. Rozejm z 1991 r. miał prowadzić do referendum nadzorowanego przez misję ONZ MINURSO, które nigdy się nie odbyło, a w listopadzie 2020 r. Polisario zerwało rozejm. W ostatnich latach marokański plan autonomii poparły m.in. USA, Hiszpania i Francja, a w październiku 2025 r. Rada Bezpieczeństwa ONZ uznała go za podstawę negocjacji, podczas gdy SADR pozostaje członkiem Unii Afrykańskiej.",
    "opisZDokumentu": {
     "tekst": "Hiszpania ustanowiła protektorat nad częścią atlantyckiego wybrzeża Sahary w 1884 roku. W kolejnych dekadach rozszerzała kontrolę na wnętrze pustynnego terytorium. W 1958 roku Sahara Hiszpańska uzyskała status hiszpańskiej prowincji. Odkrycie złóż fosforytów w Bu Craa zwiększyło gospodarcze znaczenie kolonii. ONZ umieściła ją na liście terytoriów niesamodzielnych w 1963 roku. Front Polisario powstał w 1973 roku i domagał się niepodległości. W opinii doradczej z 16 października 1975 roku Międzynarodowy Trybunał Sprawiedliwości stwierdził istnienie pewnych historycznych więzi prawnych, lecz nie więzi suwerenności terytorialnej wykluczających samostanowienie. W listopadzie 1975 roku Maroko zorganizowało Zielony Marsz. Porozumienie madryckie z 14 listopada 1975 roku dotyczyło przekazania administracji, lecz nie przenosiło suwerenności nad Saharą Zachodnią. Hiszpania powiadomiła ONZ o zakończeniu swojej obecności 26 lutego 1976 roku. Front Polisario proklamował Saharyjską Arabską Republikę Demokratyczną 27 lutego. Mauretania wycofała się z konfliktu w 1979 roku, a Maroko przejęło kontrolę nad większością terytorium. Rezolucja Rady Bezpieczeństwa ONZ 690 z 1991 roku ustanowiła misję MINURSO. Zawieszenie broni z września 1991 roku miało umożliwić przeprowadzenie referendum. Do końca 2019 roku referendum nie przeprowadzono, a ONZ nadal klasyfikowała Saharę Zachodnią jako terytorium niesamodzielne.",
     "plik": "Terra_Historica_Kolonializm_i_dekolonizacja_1900-2019_001-122.pdf",
     "strona": 20
-   }
+   },
+   "kolor2": "#fdd835",
+   "nieuznane": true
   },
   {
    "rok": 1999,
@@ -500,30 +501,28 @@
    "typ": "obszar",
    "data": "1999",
    "id": "karabach-1999",
-   "kat": "okupacja-europa-1999",
+   "kat": "nieuznane",
    "nazwa": "Górski Karabach – proklamowana republika",
    "zaleznyOd": "Lokalne władze ormiańskie i władze Azerbejdżanu",
    "status": "W maju weszło w życie zawieszenie broni. Lokalny zarząd ormiański pozostał w regionie, a Azerbejdżan zachował międzynarodowo uznane roszczenie do jego terytorium.",
-   "kolor": "#1e88e5",
+   "kolor": "#e53935",
    "geo": {
     "gw": [
      373
     ],
-    "rok": 1992,
     "przytnij": [
-     "karabachRdzen1991"
+     "karabachRdzen1994"
     ]
    },
-   "wzor": "jednolity",
-   "krycie": 0.5,
+   "wzor": "pasy",
+   "krycie": 0.8,
    "panstwa": [
     "Azerbejdżan",
     "Armenia"
    ],
-   "opis": "Nakładka pokazuje schematycznie rdzeń regionu objętego proklamacją. Sąsiednie rejony objęte walkami nie mają dokładnych obrysów w tym roczniku.",
-   "rodzaj": "okupacja",
-   "wladcaGw": 371,
-   "panstwoGw": 373
+   "opis": "Dawny Górnokarabaski Obwód Autonomiczny w części kontrolowanej przez Ormian (schematycznie). Siedem otaczających rejonów to osobny obiekt.\n\nGórnokarabachski Obwód Autonomiczny z ormiańską większością należał do Azerbejdżańskiej SRR, a w 1988 r. jego mieszkańcy zażądali przyłączenia do Armenii. W wojnie zakończonej rozejmem w Biszkeku w maju 1994 r. siły ormiańskie zajęły cały obwód oraz siedem otaczających go rejonów azerbejdżańskich (Agdam i Fuzuli tylko częściowo), co zmusiło do ucieczki ok. 600 tys. Azerbejdżan. Powstała tam Republika Górskiego Karabachu (od 2017 r. Republika Artsachu) ze stolicą w Stepanakercie, której nie uznało żadne państwo, nawet Armenia. W wojnie jesienią 2020 r. Azerbejdżan odbił południowe rejony oraz Hadrut i Szuszę, a na mocy rozejmu z 10 listopada odzyskał też Agdam, Kelbadżar i Laczyn. Z Karabachu został zmniejszony rdzeń połączony z Armenią korytarzem laczyńskim, którego pilnowało ok. 2 tys. rosyjskich żołnierzy. Od grudnia 2022 r. Azerbejdżan blokował korytarz, a 19–20 września 2023 r. przeprowadził błyskawiczną ofensywę, po której władze Artsachu skapitulowały i podpisały dekret o rozwiązaniu republiki z dniem 1 stycznia 2024 r. Niemal cała ormiańska ludność, ponad 100 tys. osób, uciekła w ciągu kilku dni do Armenii, co zakończyło ponad 30 lat istnienia tego państwa.",
+   "kolor2": "#fdd835",
+   "nieuznane": true
   },
   {
    "rok": 1999,
@@ -531,32 +530,31 @@
    "typ": "obszar",
    "data": "1999",
    "id": "karabach-okolice-1999",
-   "kat": "okupacja-europa-1999",
-   "nazwa": "Górski Karabach – okolice objęte rozszerzoną kontrolą (schemat)",
+   "kat": "nieuznane",
+   "nazwa": "Górski Karabach – 7 rejonów wokół dawnego obwodu (z korytarzem laczyńskim)",
    "zaleznyOd": "Siły ormiańskie (faktyczna kontrola)",
    "status": "Majowy rozejm utrwalił faktyczną kontrolę sił ormiańskich nad znaczną częścią zajętych rejonów, pozostających w granicach Azerbejdżanu.",
-   "kolor": "#1e88e5",
+   "kolor": "#e53935",
    "geo": {
     "gw": [
      373
     ],
     "przytnij": [
-     "karabachOkolice1993"
+     "karabachArm1994"
     ],
     "odejmij": [
-     "karabachRdzen1991"
+     "karabachRdzen1994"
     ]
    },
-   "wzor": "jednolity",
-   "krycie": 0.5,
+   "wzor": "pasy",
+   "krycie": 0.8,
    "panstwa": [
     "Azerbejdżan",
     "Armenia"
    ],
-   "opis": "Kształt obejmuje umowny obszar między rejonami Kelbadżaru i granicą z Iranem. Nie wynika z cyfrowej rekonstrukcji linii frontu.",
-   "rodzaj": "okupacja",
-   "wladcaGw": 371,
-   "panstwoGw": 373
+   "opis": "Rejony Kelbadżar, Laczyn, Kubatły, Zangelan i Dżebrail w całości oraz zachodnie części Agdamu i Fizuli. Korytarz laczyński łączył Karabach z Armenią. Linia styczności z 1994 r. jest schematyczna.\n\nGórnokarabachski Obwód Autonomiczny z ormiańską większością należał do Azerbejdżańskiej SRR, a w 1988 r. jego mieszkańcy zażądali przyłączenia do Armenii. W wojnie zakończonej rozejmem w Biszkeku w maju 1994 r. siły ormiańskie zajęły cały obwód oraz siedem otaczających go rejonów azerbejdżańskich (Agdam i Fuzuli tylko częściowo), co zmusiło do ucieczki ok. 600 tys. Azerbejdżan. Powstała tam Republika Górskiego Karabachu (od 2017 r. Republika Artsachu) ze stolicą w Stepanakercie, której nie uznało żadne państwo, nawet Armenia. W wojnie jesienią 2020 r. Azerbejdżan odbił południowe rejony oraz Hadrut i Szuszę, a na mocy rozejmu z 10 listopada odzyskał też Agdam, Kelbadżar i Laczyn. Z Karabachu został zmniejszony rdzeń połączony z Armenią korytarzem laczyńskim, którego pilnowało ok. 2 tys. rosyjskich żołnierzy. Od grudnia 2022 r. Azerbejdżan blokował korytarz, a 19–20 września 2023 r. przeprowadził błyskawiczną ofensywę, po której władze Artsachu skapitulowały i podpisały dekret o rozwiązaniu republiki z dniem 1 stycznia 2024 r. Niemal cała ormiańska ludność, ponad 100 tys. osób, uciekła w ciągu kilku dni do Armenii, co zakończyło ponad 30 lat istnienia tego państwa.",
+   "kolor2": "#fdd835",
+   "nieuznane": true
   },
   {
    "rok": 1999,
@@ -2024,6 +2022,211 @@
    ],
    "zrodloInformacji": "dokument-ruchy-1999",
    "rodzajRuchu": "przegrupowanie"
+  },
+  {
+   "rok": 1999,
+   "rokDo": 1999,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 1999",
+   "id": "nieuznane-naddniestrze-1999",
+   "kat": "nieuznane",
+   "nazwa": "Naddniestrze – nieuznana Naddniestrzańska Republika Mołdawska",
+   "zaleznyOd": "Władze w Tyraspolu, wsparcie Rosji",
+   "status": "Wojna z 1992 r. zakończyła się rozejmem. Region na wschód od Dniestru i miasto Bendery pozostały poza kontrolą Mołdawii, a w regionie stacjonowały wojska rosyjskie.",
+   "kolor": "#e53935",
+   "kolor2": "#fdd835",
+   "wzor": "pasy",
+   "krycie": 0.8,
+   "nieuznane": true,
+   "geo": {
+    "gw": [
+     359
+    ],
+    "przytnij": [
+     "naddniestrze1992"
+    ]
+   },
+   "panstwa": [
+    "Mołdawia",
+    "Rosja"
+   ],
+   "opis": "Wąski pas Mołdawii na wschód od Dniestru oraz miasto Bendery na zachodnim brzegu. Obrys według jednostek administracyjnych.\n\nNaddniestrzańska Republika Mołdawska ogłosiła odrębność we wrześniu 1990 r. Zrobiły to rosyjskojęzyczne elity przemysłowe lewego brzegu Dniestru, które sprzeciwiały się uznaniu rumuńskiego za język urzędowy i obawiały się zjednoczenia Mołdawii z Rumunią. Wiosną i latem 1992 r. wybuchła wojna z Mołdawią, którą rozstrzygnęła interwencja rosyjskiej 14. Armii pod dowództwem gen. Aleksandra Lebiedzia. Najkrwawsze walki toczyły się o Bendery na prawym brzegu, które separatyści utrzymali, natomiast kilka wsi na lewym brzegu w rejonie Dubăsari (m.in. Cocieri i Coșnița) zostało przy Kiszyniowie. Rozejm z lipca 1992 r. ustanowił strefę bezpieczeństwa z trójstronnymi siłami pokojowymi, a w regionie wciąż stacjonuje rosyjski kontyngent, który pilnuje ogromnego składu amunicji w Kołbasnej. Państwo ma własną walutę, flagę z sierpem i młotem oraz gospodarkę opartą na hucie w Rybnicy, elektrowni w Kuczurhanie i przez lata niemal darmowym rosyjskim gazie, ale nie uznaje go żadne państwo członkowskie ONZ. Ukraina wstrzymała tranzyt rosyjskiego gazu od 1 stycznia 2025 r., po czym gospodarka regionu skurczyła się w 2025 r. o blisko 18%, a Moskwa zareagowała dekretem z 15 maja 2026 r., który ułatwił dorosłym mieszkańcom zdobycie rosyjskiego obywatelstwa. Urząd prezydenta po rządzącym od 2016 r. Wadimie Krasnosielskim przejął Witalij Niagu, na którego w wyborach 13 grudnia 2026 r. oddano 72,77% głosów."
+  },
+  {
+   "rok": 1999,
+   "rokDo": 1999,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 1999",
+   "id": "nieuznane-abchazja-1999",
+   "kat": "nieuznane",
+   "nazwa": "Abchazja – faktyczna administracja władz abchaskich",
+   "zaleznyOd": "Władze abchaskie, wsparcie Rosji",
+   "status": "Po porozumieniu moskiewskim z 1994 r. wzdłuż Inguri stały siły pokojowe WNP, a rozejm obserwowała misja ONZ (UNOMIG).",
+   "kolor": "#e53935",
+   "kolor2": "#fdd835",
+   "wzor": "pasy",
+   "krycie": 0.8,
+   "nieuznane": true,
+   "geo": {
+    "gw": [
+     372
+    ],
+    "przytnij": [
+     "abchazja1992"
+    ],
+    "odejmij": [
+     "kodori1993"
+    ]
+   },
+   "panstwa": [
+    "Gruzja",
+    "Rosja"
+   ],
+   "opis": "Północno-zachodni róg Gruzji od rzeki Inguri do granicy z Rosją. Górny wąwóz Kodori pozostawał do 2008 r. w rękach Gruzji (zasięg schematyczny).\n\nW czasach radzieckich Abchazja była republiką autonomiczną w ramach Gruzji, a sami Abchazowie stanowili w niej mniejszość, ok. 18% mieszkańców wobec ok. 45% Gruzinów. Wojna 1992–1993 wybuchła po wkroczeniu gruzińskiej Gwardii Narodowej do Suchumi. Zakończyła się we wrześniu 1993 r. zdobyciem miasta przez Abchazów, których wspierali ochotnicy z Kaukazu Północnego i Rosja. Z regionu wypędzono prawie całą ludność gruzińską, ok. 200–250 tys. osób, co OBWE i wiele państw uznały za czystkę etniczną. Faktyczną granicę wyznaczyła rzeka Inguri, ale górna część wąwozu Kodori została pod kontrolą Tbilisi, które w 2006 r. umieściło tam „prawowity” rząd Abchazji, aż do zajęcia wąwozu przez Abchazów w sierpniu 2008 r. Po wojnie pięciodniowej Rosja uznała niepodległość Abchazji 26 sierpnia 2008 r., a za nią kilka innych państw, m.in. Nikaragua, Wenezuela i Nauru. Region ze stolicą w Suchumi jest dziś niemal całkowicie zależny od Rosji finansowo i wojskowo (baza w Gudaucie), choć w 2024 r. protesty przeciw umowie inwestycyjnej z Rosją doprowadziły do dymisji prezydenta Asłana Bżanii."
+  },
+  {
+   "rok": 1999,
+   "rokDo": 1999,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 1999",
+   "id": "nieuznane-osetia-poludniowa-1999",
+   "kat": "nieuznane",
+   "nazwa": "Osetia Południowa – nieuznana republika",
+   "zaleznyOd": "Władze w Cchinwali, wsparcie Rosji",
+   "status": "Region pozostawał poza kontrolą Gruzji, ale wsie osetyjskie i gruzińskie tworzyły szachownicę stref kontroli.",
+   "kolor": "#e53935",
+   "kolor2": "#fdd835",
+   "wzor": "pasy",
+   "krycie": 0.8,
+   "nieuznane": true,
+   "geo": {
+    "gw": [
+     372
+    ],
+    "przytnij": [
+     "osetiaPoludniowa1992"
+    ],
+    "odejmij": [
+     "achalgori1992"
+    ]
+   },
+   "panstwa": [
+    "Gruzja",
+    "Rosja"
+   ],
+   "opis": "Obszar wokół Cchinwali w środku północnej Gruzji. Do 2008 r. kontrola była mozaiką wsi, której mapa nie oddaje, a rejon Achalgori pozostawał przy Gruzji (zasięg schematyczny).\n\nObwód autonomiczny Osetii Południowej utworzono w 1922 r. w ramach Gruzji, a pod koniec lat 80. jego osetyjska większość zaczęła dążyć do zjednoczenia z Osetią Północną w Rosji. Tbilisi zlikwidowało autonomię w 1990 r., co wywołało wojnę 1991–1992 zakończoną porozumieniem w Soczi i wprowadzeniem rosyjsko-gruzińsko-osetyjskich sił pokojowych. Przez kolejne 16 lat region przypominał szachownicę: wsie osetyjskie kontrolowali separatyści, a gruzińskie enklawy, np. Tamaraszeni i Kurta na północ od Cchinwali, podlegały Tbilisi. Od 2006 r. Gruzja utrzymywała tam nawet własną, alternatywną administrację osetyjską Dmitrija Sanakojewa. W nocy z 7 na 8 sierpnia 2008 r. Gruzja zaatakowała Cchinwali, co sprowokowało pełną interwencję Rosji i pięciodniową wojnę. Siły osetyjskie i rosyjskie zajęły wtedy wszystkie gruzińskie enklawy oraz rejon Achalgori, a wiele gruzińskich wsi spalono i wyludniono, przez co region stał się zwartym obszarem. Rosja uznała jego niepodległość 26 sierpnia 2008 r., utrzymuje tam bazę wojskową i stopniowo przesuwa płoty graniczne w głąb Gruzji, a temat referendum o przyłączeniu do Rosji regularnie wraca."
+  },
+  {
+   "rok": 1999,
+   "rokDo": 1999,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 1999",
+   "id": "nieuznane-somaliland-1999",
+   "kat": "nieuznane",
+   "nazwa": "Somaliland – nieuznana republika",
+   "zaleznyOd": "Władze w Hargejsie",
+   "status": "Somaliland ogłosił niepodległość 18 maja 1991 r. w granicach dawnego Somali Brytyjskiego.",
+   "kolor": "#e53935",
+   "kolor2": "#fdd835",
+   "wzor": "pasy",
+   "krycie": 0.8,
+   "nieuznane": true,
+   "geo": {
+    "gw": [
+     521
+    ],
+    "rok": 1959
+   },
+   "panstwa": [
+    "Somalia"
+   ],
+   "opis": "Dawne Somali Brytyjskie, czyli północny zachód Somalii. Wschodnie regiony Sool i Sanaag są sporne z Puntlandem.\n\nSomaliland zajmuje terytorium dawnego protektoratu Somali Brytyjskie, które 26 czerwca 1960 r. uzyskało niepodległość, ale po pięciu dniach połączyło się z dawną Somalią Włoską w Republikę Somalii. Rozczarowanie dominacją południa i represje reżimu Siada Barre wobec klanu Isaaq doprowadziły w latach 80. do partyzantki Somalijskiego Ruchu Narodowego (SNM), na co armia odpowiedziała m.in. zbombardowaniem Hargejsy w 1988 r. Po upadku Barre ogłoszono 18 maja 1991 r. przywrócenie niepodległości, a stolicą została Hargejsa. W przeciwieństwie do pogrążonego w wojnie domowej południa Somaliland zbudował względnie stabilne państwo z własną walutą, armią i wyborami, w których władza kilka razy pokojowo przechodziła w ręce opozycji. Wschodnie regiony Sool i Sanaag zamieszkują jednak głównie klany Harti, związane z Puntlandem, a w 2023 r. lokalne milicje SSC-Khaatumo wyparły armię Somalilandu z Las Anod. Przez ponad trzy dekady żadne państwo ONZ nie uznawało Somalilandu, aż do 26 grudnia 2025 r., kiedy pierwszym państwem, które formalnie uznało jego niepodległość, został Izrael. W kwietniu 2026 r. nominację na pierwszego izraelskiego ambasadora w Somalilandzie otrzymał Michael Lotem, natomiast Waszyngton nadal uznaje granice Somalii, co Departament Stanu potwierdził w czerwcowym raporcie dla Kongresu."
+  },
+  {
+   "rok": 1999,
+   "rokDo": 1999,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 1999",
+   "id": "nieuznane-puntland-1999",
+   "kat": "nieuznane",
+   "nazwa": "Puntland – autonomiczne państwo",
+   "zaleznyOd": "Władze w Garoowe",
+   "status": "W sierpniu 1998 r. Puntland ogłosił się autonomicznym państwem w ramach przyszłej federalnej Somalii.",
+   "kolor": "#e53935",
+   "kolor2": "#fdd835",
+   "wzor": "pasy",
+   "krycie": 0.8,
+   "nieuznane": true,
+   "geo": {
+    "gw": [
+     520
+    ],
+    "przytnij": [
+     "puntland1998"
+    ]
+   },
+   "panstwa": [
+    "Somalia"
+   ],
+   "opis": "Północno-wschodni róg Somalii: regiony Bari i Nugaal oraz północny Mudug. Roszczenia do Sool i Sanaag nie są pokazane.\n\nPuntland ogłosił autonomię 1 sierpnia 1998 r. na konferencji w Garowe. Zebrali się tam przywódcy klanów z rodziny Harti (głównie Majeerteen, a także Dhulbahante i Warsangeli), którzy wobec rozpadu Somalii postanowili stworzyć własną administrację. Pierwszym prezydentem został płk Abdullahi Yusuf Ahmed, który w 2004 r. stanął na czele federalnego rządu przejściowego całej Somalii. W odróżnieniu od Somalilandu Puntland nie dąży do niepodległości, lecz uważa się za autonomiczny stan federalnej Somalii, ze stolicą w Garowe i głównym portem w Bosaso. Roszczenia do regionów Sool, Sanaag i Cayn, oparte na pokrewieństwie klanowym, od lat prowadzą do starć granicznych z Somalilandem. W latach 2008–2012 wybrzeże Puntlandu było głównym zapleczem somalijskich piratów, a od przełomu 2024 i 2025 r. tutejsze siły prowadzą w górach Cal Miskaad ofensywę przeciw somalijskiej filii Państwa Islamskiego. Po odrzuceniu poprawek konstytucyjnych w 2024 r. Garowe zerwało współpracę z rządem federalnym, a w 2026 r. spór przerodził się w konfrontację zbrojną: w czerwcu i lipcu ACLED odnotował siedem starć między siłami Puntlandu a oddziałami wiernymi Mogadiszowi, a w sierpniu obóz wojsk federalnych w Galkayo przeszedł w ręce sił Puntlandu."
+  },
+  {
+   "rok": 1999,
+   "rokDo": 1999,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 1999",
+   "id": "nieuznane-czeczenia-1999",
+   "kat": "nieuznane",
+   "nazwa": "Czeczeńska Republika Iczkerii",
+   "zaleznyOd": "Władze separatystyczne w Groznym",
+   "status": "Jesienią 1999 r. Rosja rozpoczęła drugą wojnę czeczeńską, a na koniec roku trwało oblężenie Groznego.",
+   "kolor": "#e53935",
+   "kolor2": "#fdd835",
+   "wzor": "pasy",
+   "krycie": 0.8,
+   "nieuznane": true,
+   "geo": {
+    "gw": [
+     365
+    ],
+    "przytnij": [
+     "czeczenia1991"
+    ]
+   },
+   "panstwa": [
+    "Rosja"
+   ],
+   "opis": "Cała republika Czeczenii. Żadne państwo członkowskie ONZ jej nie uznało.\n\nW listopadzie 1991 r. gen. Dżochar Dudajew ogłosił niepodległość Czeczeńskiej Republiki Iczkerii, a w 1992 r. Inguszetia oddzieliła się i została w składzie Rosji. W latach 1991–1994 republika była faktycznie niezależna, ale pogrążała się w chaosie, przestępczości i konflikcie z uzbrojoną przez Moskwę opozycją. W grudniu 1994 r. Rosja rozpoczęła pierwszą wojnę czeczeńską, w której szturm Groznego na przełomie 1994 i 1995 r. przyniósł ogromne straty, a w kwietniu 1996 r. zginął Dudajew. W sierpniu 1996 r. separatyści odbili Grozny, a porozumienia w Chasawjurcie odłożyły kwestię statusu republiki do 2001 r. W 1997 r. prezydentem wybrano Asłana Maschadowa, lecz państwo szybko rozpadło się na strefy wpływów polowych komendantów, z falą porwań i rosnącymi wpływami radykalnych islamistów. Najazd bojowników Szamila Basajewa na Dagestan w sierpniu 1999 r. i seria zamachów na bloki mieszkalne w Rosji, przypisanych przez Moskwę Czeczenom, dały pretekst do drugiej wojny, rozpoczętej jesienią 1999 r. Na początku 2000 r. Grozny padł, Kreml powierzył władzę Achmatowi Kadyrowowi, a rząd Iczkerii przetrwał już tylko na emigracji."
+  },
+  {
+   "rok": 1999,
+   "rokDo": 1999,
+   "typ": "obszar",
+   "data": "stan na 31 grudnia 1999",
+   "id": "nieuznane-sahara-polisario-1999",
+   "kat": "nieuznane",
+   "nazwa": "Sahara Zachodnia – strefa Polisario na wschód od muru",
+   "zaleznyOd": "Front Polisario (Saharyjska Arabska Republika Demokratyczna)",
+   "status": "Od 6 września 1991 r. obowiązywało zawieszenie broni nadzorowane przez misję ONZ (MINURSO).",
+   "kolor": "#e53935",
+   "kolor2": "#fdd835",
+   "wzor": "pasy",
+   "krycie": 0.8,
+   "nieuznane": true,
+   "geo": {
+    "gw": [
+     609
+    ],
+    "rok": 1975,
+    "przytnij": [
+     "saharaWschodMuru1987"
+    ]
+   },
+   "panstwa": [
+    "Maroko",
+    "Sahara Hiszpańska"
+   ],
+   "opis": "Wąski pas na wschód i południe od marokańskiego muru, około 20% terytorium. Przebieg muru jest schematyczny.\n\nSahara Hiszpańska była kolonią do 1975 r., kiedy po „zielonym marszu” porozumienia madryckie podzieliły ją między Maroko na północy i Mauretanię na południu. Front Polisario 27 lutego 1976 r. proklamował Saharyjską Arabską Republikę Demokratyczną i rozpoczął wojnę partyzancką, a w 1979 r. Mauretania się wycofała i jej część zajęło Maroko. W latach 1980–1987 Maroko zbudowało w kilku etapach około 2700-kilometrowy mur z piasku i kamieni, otoczony polami minowymi, który przecina terytorium z północy na południe. Na zachód od muru, czyli na około 80% obszaru, Maroko kontroluje wybrzeże, miasta Al-Ujun i Dachlę oraz złoża fosfatów w Bu Kraa. Polisario kontroluje wąski, słabo zaludniony pas na wschodzie z Bir Lahlu i Tifariti, a rząd SADR i większość saharyjskich uchodźców przebywają w obozach pod Tinduf w Algierii. Rozejm z 1991 r. miał prowadzić do referendum nadzorowanego przez misję ONZ MINURSO, które nigdy się nie odbyło, a w listopadzie 2020 r. Polisario zerwało rozejm. W ostatnich latach marokański plan autonomii poparły m.in. USA, Hiszpania i Francja, a w październiku 2025 r. Rada Bezpieczeństwa ONZ uznała go za podstawę negocjacji, podczas gdy SADR pozostaje członkiem Unii Afrykańskiej."
   }
  ]
 }
