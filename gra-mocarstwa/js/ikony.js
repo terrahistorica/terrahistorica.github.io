@@ -28,7 +28,9 @@ window.IkonyGry = (() => {
     stabilnosc: 'M12 2v18M6 21h12M3 6h18M6 6l-4 9q4 4 8 0ZM18 6l-4 9q4 4 8 0Z',
     wplywy: 'M12 2a10 10 0 1 0 .01 0ZM2 12h20M12 2q-9 10 0 20 9-10 0-20Z',
     zamknij: 'M5 5l14 14m0-14L5 19',
-    ukryj: 'M5 12h14'
+    ukryj: 'M5 12h14',
+    sprzet: 'M3 15h18l-2 4H5ZM6 15v-4h10l2 4M10 11V8h4M14 9.5h8M6 19a1 1 0 1 0 .01 0m6 0a1 1 0 1 0 .01 0m6 0a1 1 0 1 0 .01 0',   // czołg
+    zbrojenia: 'M3 21V9h3v3h3V9h3v3h3V9h3v12ZM3 21h18M10 21v-4a2 2 0 0 1 4 0v4'                                         // fortyfikacja
   };
   Object.assign(znaki, { wywiadZ: znaki.tajne, wywiadW: znaki.tarcza, gospodarka: znaki.budowa, korupcja: znaki.skarb });
   const ikona = k => `<svg class="ik-ui" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="${znaki[k]}"/></svg>`;

@@ -197,18 +197,6 @@ body :is(.panel, #okno-obiektu) :is(select, textarea, input:not([type=color], [t
 #map .leaflet-control-zoom a:hover, #atlas-swiat:hover { background: var(--panel-hover); }
 #map .leaflet-control-attribution { background: #07101cc9; color: var(--muted); font-size: 10px; }
 #map .leaflet-control-attribution a { color: #d4e5f2; }
-.atlas-grupowanie {
-  display: flex; align-items: center; gap: 7px; padding: 5px 0 8px; order: -1;
-  color: var(--muted); font-size: 12px; cursor: pointer;
-}
-.atlas-grupowanie input { width: 16px; height: 16px; }
-.atlas-grupa {
-  display: grid; place-items: center; border-radius: 50%; box-sizing: border-box;
-  background: #11283a; border: 2px solid #efc67d; color: #ffdfa3; font: 700 13px var(--font);
-  box-shadow: 0 2px 6px #030e19aa, 0 0 0 3px #10253aa1, inset 0 2px 8px #fff2;
-}
-.atlas-grupa:is(:hover, :focus-visible) { background: var(--zloto); color: var(--bg); }
-#map.rysowanie .atlas-grupa { pointer-events: none; }
 .podpowiedz-mala { color: var(--muted); font-size: 12px; }
 .sz-przycisk, .rz-przycisk { background: var(--panel-2); }
 .us-info, .oo-plik, .sz-przycisk.aktywny, .rz-przycisk.aktywny { background: #e6bd771a; }

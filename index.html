@@ -174,6 +174,23 @@
       .karty { --w-rzedzie:1; }
       .stopka-dol { flex-direction:column; gap:8px; }
     }
+    /* ── bez przewijania (20.12.2026): od 900 px szerokości strona mieści się na ekranie – karty zawsze w jednym rzędzie,
+       ich szerokość ogranicza też wysokość ekranu (karta jest ok. 1,75 raza wyższa niż szeroka); telefony przewijają jak dawniej */
+    @media (min-width:900px) {
+      html, body { height:100%; overflow:hidden; }
+      body { height:100dvh; min-height:0; }
+      main.srodek { flex:1; min-height:0; display:flex; flex-direction:column; }
+      .karty-pole { flex:1; min-height:0; container-type:size; }
+      .karty { display:grid; grid-auto-flow:column; justify-content:center; align-content:start;
+        grid-auto-columns:min(437px, (100cqw - 4 * var(--odstep)) / 5, 100cqh / 1.75); }
+      .karta { max-width:none; }   /* w siatce wszystkie karty mają wysokość najwyższej */
+    }
+    @media (min-width:900px) and (max-height:760px) {
+      .wstep { padding:8px 0 16px; }
+      h1 { font-size:clamp(44px, 5vw, 84px); }
+      .podtytul { margin-top:6px; }
+      .stopka { padding:14px 0 10px; }
+    }
     @media (prefers-reduced-motion:reduce) { .karta, .przycisk { transition:none; } a.karta:hover, a.karta:focus-visible { transform:none; } }
   </style>
 </head>
@@ -218,7 +235,7 @@
       <p class="podtytul">Granice państw, szlaki handlowe i rywalizacja mocarstw.</p>
     </section>
 
-    <div class="karty">
+    <div class="karty-pole"><div class="karty">   <!-- karty-pole: pole na karty – według niego liczy się wielkość kart (bez przewijania) -->
       <a class="karta karta--gra" href="gra-mocarstwa/index.html">
         <div class="obraz">
           <img src="strona-glowna/karta-gra.jpg" width="435" height="334" alt="">
@@ -309,7 +326,7 @@
       <!-- Nowa mapa: skopiuj cały blok <a class="karta karta--historyczna" …> … </a>, zmień adres, teksty i obrazek
            (ilustracja 435×334 px w folderze strona-glowna). Kolor karty ustawia klasa karta--… w stylach na górze pliku.
            Mapy ukryte (nadal działają pod swoim adresem): mapa-glowna/index.html, mapa-szczegolowa/index.html, mapa-szablon/index.html -->
-    </div>
+    </div></div>
   </main>
 
   <footer class="stopka srodek">

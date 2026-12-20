@@ -6,7 +6,7 @@
   <title>Mapa historyczna</title>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <link rel="stylesheet" href="../wspolne/styl.css">
-  <link rel="stylesheet" href="../wspolne/atlas.css?v=2026-12-18-tlo">
+  <link rel="stylesheet" href="../wspolne/atlas.css?v=2026-12-19-bez-grup">
 </head>
 <body>
   <div id="map"></div>
@@ -14,12 +14,12 @@
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="https://unpkg.com/@turf/turf@6.5.0/turf.min.js"></script>
   <script src="../wspolne/potencjal.js"></script>
-  <script src="../wspolne/silnik.js?v=2026-12-18-atlas"></script>
-  <script src="../wspolne/atlas.js?v=2026-12-18-tlo"></script>
+  <script src="../wspolne/silnik.js?v=2026-12-19-bez-grup"></script>
+  <script src="../wspolne/atlas.js?v=2026-12-19-bez-grup"></script>
   <script>
     MojaMapa.start({
       interfejsAtlasu: window.interfejsAtlasu,
-      grupujGospodarke: true,
+      punktyWarstwOdZoomu: 5,
       klucz: 'mapa-historyczna',
       tytul: 'Mapa historyczna',
       podtytul: 'granice państw 1900–2026',

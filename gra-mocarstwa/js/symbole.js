@@ -239,6 +239,23 @@
         <path class="c" d="M5.6 13.2 H18.4 V16.2 H5.6 Z"/>
         <path d="M17 13.6 H23.6 V15.8 H17 Z"/>`
     },
+    'smiglowiec': {
+      nazwa: 'Śmigłowiec', grupa: 'wojsko', opis: 'śmigłowiec z wirnikiem: desant powietrzny, ewakuacja, zakłady śmigłowców',
+      rysunek: `
+        <path class="l" d="M2 4 H22"/>
+        <path d="M11.1 4 H12.9 V7.6 H11.1 Z"/>
+        <path d="M4.8 12.4 C4.8 9.6 7.2 7.6 10.4 7.6 H12.8 C15.8 7.6 17.4 9.8 17.4 12.8 V14.6 C17.4 15.8 16.6 16.6 15.4 16.6 H8.4 C6.4 16.6 4.8 14.8 4.8 12.4 Z"/>
+        <path class="c" d="M6.8 11.8 C7 10.2 8.2 9.4 9.8 9.4 H10.6 V12.6 H6.8 Z"/>
+        <path d="M17 10.8 H22.2 V12.6 H17 Z"/><path d="M20.6 7.8 H22.6 V12.6 H20.6 Z"/>
+        <path class="l" d="M5.6 20 H18.4 M9 16.6 V20 M14.6 16.6 V20"/>`
+    },
+    'okop': {
+      nazwa: 'Okopy', grupa: 'wojsko', opis: 'linia okopów z przedpiersiem: okopy, linia frontu, wojna pozycyjna',
+      rysunek: `
+        <path d="M1.4 10.6 H5.8 L8.2 14.2 H11 L13.4 10.6 H16.2 L18.6 14.2 H22.6 V17.4 H17 L14.6 13.8 L12.6 17.4 H6.6 L4.4 13.8 H1.4 Z"/>
+        <path class="c" d="M2.6 6.4 C3.6 5 5.4 5 6.4 6.4 C7.4 5 9.2 5 10.2 6.4 C11.2 5 13 5 14 6.4 C15 5 16.8 5 17.8 6.4 C18.8 5 20.6 5 21.6 6.4 V8.6 H2.6 Z"/>
+        <path class="l" d="M2.2 20.8 H21.8"/>`
+    },
     'karabin': {
       nazwa: 'Broń / walki piechoty', grupa: 'wojsko', opis: 'karabin: walki piechoty, uzbrojenie, zbrojenia',
       rysunek: `
@@ -394,6 +411,19 @@
       rysunek: `
         <circle class="l" cx="12" cy="12" r="7.5"/>
         <circle cx="12" cy="12" r="3.4"/>`
+    },
+    'miasto-panorama': {
+      nazwa: 'Miasto (panorama)', grupa: 'polityka', opis: 'panorama bloków z oknami: miasto, ośrodek miejski, aglomeracja',
+      rysunek: `
+        <path d="M1.8 21.8 V11.2 H7.2 V3.6 H13.8 V8 H18.8 V13.4 H22.2 V21.8 Z"/>
+        <path class="c" d="M3.4 13.6 H5.4 V15.4 H3.4 Z M3.4 17.4 H5.4 V19.2 H3.4 Z M8.8 6 H10.2 V7.8 H8.8 Z M10.8 6 H12.2 V7.8 H10.8 Z M8.8 10 H10.2 V11.8 H8.8 Z M10.8 10 H12.2 V11.8 H10.8 Z M8.8 14 H10.2 V15.8 H8.8 Z M10.8 14 H12.2 V15.8 H10.8 Z M9.6 18.4 H11.4 V21.8 H9.6 Z M15.2 10.4 H17.2 V12.2 H15.2 Z M15.2 14.4 H17.2 V16.2 H15.2 Z M15.2 18.4 H17.2 V20.2 H15.2 Z M19.6 15.6 H21 V17.4 H19.6 Z"/>`
+    },
+    'stolica-panorama': {
+      nazwa: 'Stolica (miasto z koroną)', grupa: 'polityka', opis: 'panorama bloków z koroną nad nimi: stolica państwa, miasto stołeczne',
+      rysunek: `
+        <path d="M6.2 7.6 L5.4 2.4 L8.8 4.8 L12 1.4 L15.2 4.8 L18.6 2.4 L17.8 7.6 Z"/>
+        <path d="M1.8 21.8 V14.2 H6.4 V9.6 H13.2 V12.4 H17.8 V15.4 H22.2 V21.8 Z"/>
+        <path class="c" d="M3.2 16.4 H5 V18 H3.2 Z M7.9 11.6 H9.3 V13.2 H7.9 Z M10.3 11.6 H11.7 V13.2 H10.3 Z M7.9 15 H9.3 V16.6 H7.9 Z M10.3 15 H11.7 V16.6 H10.3 Z M9 18.6 H10.6 V21.8 H9 Z M14.6 14.4 H16.4 V16 H14.6 Z M14.6 18 H16.4 V19.6 H14.6 Z M19.2 17.4 H20.8 V19 H19.2 Z"/>`
     },
     'korona': {
       nazwa: 'Monarchia / koronacja', grupa: 'polityka', opis: 'korona',

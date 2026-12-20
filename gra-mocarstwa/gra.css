@@ -636,3 +636,180 @@ td .opis .znacznik { margin: 2px 4px 0 0; }
 .postawy { margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--border); }
 .postawy button { margin-left: 4px; }
 .postawy .opis { margin-top: 4px; }
+
+/* ---- Panel wojen (prawa strona, pod różą wiatrów; nad dziennikiem) ---- */
+.wojny-panel {
+  right: var(--odstep); top: calc(var(--panel-top) + 82px); width: min(330px, 30vw);
+  max-height: max(110px, calc(100dvh - var(--panel-top) - 82px - 32vh - var(--dol) - 22px));
+  display: flex; flex-direction: column;
+}
+.wojny-panel .naglowek { display: flex; align-items: center; padding: 6px 10px; }
+#wojny-naglowek { display: flex; align-items: center; gap: 7px; padding: 5px 2px; font-weight: 700; }
+#wojny-naglowek[aria-expanded=false] svg:last-child { transform: rotate(180deg); }
+.wojny-panel .lista { overflow: auto; padding: 0 8px 8px; }
+.wojny-panel.zwiniety { width: auto; }
+.wojny-panel.zwiniety .lista { display: none; }
+.wojna-wiersz { display: block; width: 100%; text-align: left; padding: 6px 8px; margin-top: 5px; font-size: 12.5px; line-height: 1.35; border-radius: 8px; white-space: normal; }
+.wojna-wiersz.moja { border-color: var(--zloty); }
+.wojna-wiersz .strony { display: block; font-weight: 600; }
+.wojna-wiersz .wynik { display: block; }
+.skala-mala { display: block; position: relative; height: 4px; margin-top: 5px; border-radius: 3px; background: linear-gradient(90deg, #ae4c52,#62404c 49.8%,#bbccda 50%,#24565c 50.2%,#36ab83); }
+.skala-mala::after { content: ''; position: absolute; top: 50%; left: var(--postep); width: 7px; height: 7px; transform: translate(-50%,-50%) rotate(45deg); background: var(--zloty); }
+@media (max-width: 1200px) { .wojny-panel { width: 290px; } }
+@media (max-width: 900px), (max-height: 530px) {
+  .wojny-panel { top: calc(var(--panel-top) + 56px); width: min(300px, 100vw - 16px); max-height: calc(100dvh - var(--panel-top) - var(--dol) - 140px); }
+}
+
+/* ---- Sklep → Sprzęt wojskowy: podzakładki fabryk ---- */
+.podzakladki button { font-size: 12px; }
+.podzakladki button.glowny .wyciszony { color: inherit; }
+.kontrakt-form input[type=number][data-ile] { width: 70px; }
+
+/* ---- Mapa: fortyfikacje, budynki zajęte na okupowanej ziemi, koło stolicy ---- */
+.symbol-znacznika.umocnienie svg { filter: drop-shadow(0 0 2px #000a); }
+.symbol-znacznika.budynek.zajety svg { outline: 2px solid #f87171; outline-offset: 1px; border-radius: 50%; }
+#map.bez-obiektow .kolo-stolicy { display: none; }
+
+/* ---- Karty bonusów (5 zakrytych), raport w kategoriach, wyszukiwanie państw, śledztwa ---- */
+@media (min-width: 1051px) { .zestawy { grid-template-columns: repeat(5, minmax(0, 1fr)); } }   /* węższe ekrany: układ z reguł wyżej */
+.karta.odkryta { cursor: default; }
+.karta.odkryta.wybrana { border-color: var(--zloty); box-shadow: 0 0 0 2px var(--zloty); }
+.karta.odkryta.wyciszona { opacity: .62; }
+.karta .typ-karty { font-size: 12px; font-weight: 700; margin: 2px 0 4px; }
+.karta .typ-karty.plusy { color: var(--zielony); }
+.karta .typ-karty.minusy { color: var(--czerwony); }
+.karta .typ-karty.mieszana { color: var(--zloty); }
+details.kat-raportu { margin: 6px 0; border: 1px solid var(--border); border-radius: 8px; background: var(--panel-2); }
+details.kat-raportu > summary { cursor: pointer; padding: 6px 10px; font-weight: 700; font-size: 13.5px; list-style-position: inside; }
+details.kat-raportu > summary:hover { background: var(--panel-hover); border-radius: 8px; }
+details.kat-raportu > .raport { padding: 0 10px 8px; }
+input.szukaj-panstwa { width: 110px; margin-right: 4px; }
+#map .kolo-sledztwa { pointer-events: none; }
+/* v17: liczniki sprzętu w „Działach państwa”, przełącznik budynków do rozbudowy, operacje dla sprzętu */
+.sprzet-liczniki { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 6px 14px; margin-top: 6px; }
+.sprzet-licznik .ile { font-size: 15px; }
+.przelacznik-rozb { display: inline-flex; align-items: center; gap: 6px; font-weight: 400; font-size: 13px; margin-left: 10px; cursor: pointer; }
+tr.operacje-sprzetu > td { background: var(--panel-hover); padding: 6px 10px; }
+tr.operacje-sprzetu ul { margin: 2px 0 0 18px; padding: 0; }
+
+/* ---- v18: miasta na mapie, kolej, widok miasta ------------------------------------------ */
+.miasto { background: none; border: none; cursor: pointer; }
+.miasto .kropka { position: absolute; inset: 0; border-radius: 50%; background: var(--kolor); border: 2px solid #0c0f1f; box-shadow: 0 0 0 1px #ffffff40, 0 1px 4px #000b; }
+.miasto.inne .kropka { opacity: .75; border-width: 1.5px; }
+.miasto.stolica .kropka { box-shadow: 0 0 0 2px var(--kolor), 0 1px 4px #000b; }
+.miasto.zdobyte .kropka { border-color: #f87171; }
+.miasto.w-budowie .kropka { background: transparent; border: 2px dashed var(--kolor); opacity: .8; }
+.miasto.okrazone .kropka { animation: oblezenie 1.4s ease-in-out infinite; }
+@keyframes oblezenie { 50% { box-shadow: 0 0 0 5px #f8717188, 0 1px 4px #000b; } }
+@media (prefers-reduced-motion: reduce) { .miasto.okrazone .kropka { animation: none; box-shadow: 0 0 0 3px #f87171aa; } }
+.miasto .nazwa { position: absolute; left: calc(100% + 4px); top: 50%; transform: translateY(-50%); white-space: nowrap; pointer-events: none;
+  font: 600 11.5px "DM Sans", sans-serif; color: #f4f2e8; text-shadow: 0 0 3px #04070f, 0 0 3px #04070f, 0 1px 2px #04070f; }
+.miasto.stolica .nazwa { left: calc(100% + 22px); font-weight: 700; }
+.miasto:hover { z-index: 2000 !important; }
+/* symbol miasta (panorama bloków; stolica – z koroną) zamiast kropki */
+.miasto .sz-miasta { position: absolute; inset: 0; display: block; }
+.miasto .sz-miasta svg { display: block; width: 100%; height: 100%; filter: drop-shadow(0 1px 2px #000c); transition: transform .12s; }
+.miasto.inne .sz-miasta { opacity: .85; }
+.miasto:hover .sz-miasta svg { transform: scale(1.2); }
+.miasto.w-budowie .sz-miasta { opacity: .5; }
+.miasto.zdobyte .sz-miasta svg { filter: drop-shadow(0 0 3px #f87171); }
+.miasto.okrazone .sz-miasta svg { animation: oblezenie-sz 1.4s ease-in-out infinite; }
+@keyframes oblezenie-sz { 50% { filter: drop-shadow(0 0 5px #f87171); } }
+@media (prefers-reduced-motion: reduce) { .miasto.okrazone .sz-miasta svg { animation: none; filter: drop-shadow(0 0 4px #f87171); } }
+.oz-naglowek > svg.sz { flex: none; }
+.miasto:hover .kropka { transform: scale(1.2); }
+#map.oddalona .miasto:not(.moje) .nazwa { display: none; }
+#map.bez-obiektow .miasto, #map.bez-obiektow .obszar-miasta, #map.bez-obiektow .kolej, #map.bez-obiektow .kolej-tlo { display: none; }
+.obszar-miasta, .kolej, .kolej-tlo { pointer-events: none; }
+.miasto-znak { width: 16px; height: 16px; border-radius: 50%; background: var(--kolor); border: 2px solid #0c0f1f; flex: none; }
+.probka-miasta { width: 14px; height: 14px; margin: 0 5px; border-radius: 50%; background: #f3cc87; border: 2px solid #0c0f1f; flex: none; }
+.probka-kolei { width: 24px; height: 0; border-top: 2px dashed #f3cc87; box-shadow: 0 0 0 2px #0b1020b0; flex: none; }
+/* widok miasta (wersja 18): grafika miasta na cały ekran, budynki na placach, pasek budynków spoza miasta, podsumowanie po prawej */
+.okno.miasto-okno { width: 99vw; max-width: none; height: 98dvh; display: flex; flex-direction: column; padding: 14px 18px; }
+.okno.miasto-okno > h2 { margin-bottom: 10px; padding-bottom: 10px; }
+.okno.miasto-okno .stopka { margin-top: 10px; }
+.miasto-widok { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 14px; }
+.miasto-plan { position: relative; min-height: 0; display: flex; flex-direction: column; gap: 8px; }
+.miasto-scena-pole { flex: 1; min-height: 0; container-type: size; display: grid; place-items: center; }
+.miasto-scena { position: relative; width: min(100cqw, 100cqh * 16 / 9); border-radius: 12px; overflow: hidden; border: 1px solid var(--metal); box-shadow: 0 10px 30px #01081199; user-select: none; }
+.miasto-scena > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: fill; pointer-events: none; }
+.plac { position: absolute; container-type: size; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2%; border-radius: 6px; transition: background-color .15s, box-shadow .15s; }
+.plac-znak svg { width: 52cqmin; height: 52cqmin; filter: drop-shadow(0 4px 6px #000a); }
+.plac small { max-width: 96%; padding: 1px 7px; border-radius: 99px; background: #08131fd9; color: #f3f2ea; font-size: clamp(9px, 11cqmin, 13px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.plac.plan-budynek { cursor: pointer; }
+.plac.plan-budynek:hover { background: #f3cc8726; box-shadow: inset 0 0 0 2px #f3cc87; }
+.plac.stoi .plac-znak, .plac.sab .plac-znak { opacity: .45; }
+.plac.sab small { color: #ff958c; }
+.plac.budowa .plac-znak { opacity: .55; }
+.plac.budowa { background: repeating-linear-gradient(135deg, #f3cc8722 0 10px, transparent 10px 20px); }
+.plac.pusty > span { font-size: 34cqmin; color: #ffffffb0; text-shadow: 0 2px 6px #000; }
+.plac.pusty[data-pusty] { cursor: pointer; }
+.plac.pusty[data-pusty]:hover { background: #77deb12e; box-shadow: inset 0 0 0 2px #77deb1; }
+.plac.pusty:not([data-pusty]) > span { display: none; }
+.plac.nieznany > span { display: block !important; }
+/* poziom bez własnej grafiki: rysowany plan w tym samym stylu (place z żółtymi narożnikami) */
+.miasto-scena.rysowana { display: grid; gap: 3.5%; padding: 4% 5%; background: #4b535d linear-gradient(#ffffff0d 2px, transparent 2px) 0 0 / 100% 12%; }
+.miasto-scena.rysowana.noc { background-color: #1d2533; }
+.miasto-scena.rysowana .plac { position: relative; inset: auto; --z: #e8c33a;
+  background: linear-gradient(var(--z), var(--z)) 8% 10% / 14% 3px no-repeat, linear-gradient(var(--z), var(--z)) 8% 10% / 3px 18% no-repeat,
+    linear-gradient(var(--z), var(--z)) 92% 10% / 14% 3px no-repeat, linear-gradient(var(--z), var(--z)) 92% 10% / 3px 18% no-repeat,
+    linear-gradient(var(--z), var(--z)) 8% 90% / 14% 3px no-repeat, linear-gradient(var(--z), var(--z)) 8% 90% / 3px 18% no-repeat,
+    linear-gradient(var(--z), var(--z)) 92% 90% / 14% 3px no-repeat, linear-gradient(var(--z), var(--z)) 92% 90% / 3px 18% no-repeat, #a3a8ad;
+  border: 2px solid #6d737a; }
+.miasto-scena.rysowana.noc .plac { background-color: #59616e; border-color: #3b424d; }
+.miasto-poza { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; padding: 7px 12px; background: #040e184d; border: 1px solid var(--border); border-radius: 10px; font-size: 12.5px; }
+.poza-bud { display: inline-flex; align-items: center; gap: 2px; cursor: help; }
+.poza-bud small { color: var(--muted); }
+.poza-bud.budowa svg { opacity: .55; }
+.plan-budynek:hover svg { filter: drop-shadow(0 0 6px #f3cc87); }
+.plan-dymek { position: absolute; z-index: 5; max-width: 230px; background: #0c1928f5; border: 1px solid var(--border); border-radius: 8px; padding: 6px 9px; font-size: 12.5px; pointer-events: none; }
+.miasto-bok { overflow: auto; font-size: 13.5px; display: flex; flex-direction: column; gap: 4px; padding-right: 4px; }
+.miasto-wiersz { display: flex; justify-content: space-between; gap: 8px; }
+.miasto-wiersz span { color: var(--muted); }
+.miasto-pasek { height: 6px; border-radius: 3px; background: var(--panel-2); overflow: hidden; margin-bottom: 4px; }
+.miasto-pasek span { display: block; height: 100%; background: var(--zloty); }
+.miasto-lista > div { padding: 2px 0; }
+.miasto-przyciski { margin-top: 10px; display: flex; flex-direction: column; gap: 4px; align-items: flex-start; }
+@media (max-width: 900px) {
+  .okno.miasto-okno { height: auto; }
+  .miasto-widok { grid-template-columns: 1fr; }
+  .miasto-scena-pole { flex: none; height: 56vw; }
+}
+
+/* ---- Porządek okien (wersja 18, etap 4) – odstępy, skrócone opisy, menu „⋯ Więcej”; kolory i czcionki bez zmian ---- */
+@media (min-width: 901px) and (min-height: 531px) {
+  .okno { padding: 22px 26px; }
+  .tabela td { padding: 10px 8px; }
+  .tabela th { padding: 8px; }
+  .panel-teren .siatka { gap: 7px 8px; }
+  .dzialy { gap: 8px; }
+}
+.tabela th { font-size: 11px; text-transform: uppercase; letter-spacing: .07em; }
+.tabela td { border-bottom-color: #ffffff0d; }
+.tabela tbody tr:nth-child(even) { background: none; }
+.tabela tr:hover td { background: #ffffff07; }
+/* długi opis w wierszu: jedna linia, całość w dymku i po kliknięciu */
+.opis.skrot { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; line-clamp: 1; overflow: hidden; cursor: pointer; max-width: 70ch; }
+.opis.skrot.rozwin { display: block; -webkit-line-clamp: none; line-clamp: none; max-width: none; }
+.opis.skrot:hover { color: #c8d6e2; }
+td.brak-danych { color: var(--muted); opacity: .55; text-align: center; }
+.info-i { display: inline-grid; place-items: center; width: 17px; height: 17px; border-radius: 50%; border: 1px solid var(--border); color: var(--muted); font-size: 11px; line-height: 1; cursor: help; vertical-align: 1px; }
+.info-i:hover { color: var(--zloty); border-color: var(--zloty); }
+/* długie objaśnienia pod tabelami – zwinięte */
+details.info { margin: 12px 0 0; }
+details.info > summary, details.wiecej > summary { list-style: none; cursor: pointer; }
+details.info > summary::-webkit-details-marker, details.wiecej > summary::-webkit-details-marker { display: none; }
+details.info > summary { display: inline-block; font-size: 12px; color: var(--muted); padding: 3px 11px; border: 1px solid var(--border); border-radius: 99px; }
+details.info > summary:hover, details.info[open] > summary { color: var(--text); border-color: var(--accent); }
+details.info > :not(summary) { margin-top: 8px; padding: 8px 12px; background: #040e184d; border-left: 2px solid var(--metal); border-radius: 0 8px 8px 0; }
+/* Dyplomacja: 2–3 główne przyciski + menu „⋯ Więcej” */
+.tabela td.akcje { white-space: nowrap; }
+details.wiecej { position: relative; display: inline-block; margin-left: 4px; text-align: left; }
+details.wiecej > summary { font-size: 12px; padding: 3px 10px; border: 1px solid var(--border); border-radius: 8px; background: var(--panel-2); }
+details.wiecej > summary:hover, details.wiecej[open] > summary { border-color: var(--accent); background: var(--panel-hover); }
+.wiecej-menu { position: absolute; right: 0; top: calc(100% + 6px); z-index: 5; width: 300px; padding: 10px 12px; background: var(--panel); border: 1px solid var(--metal); border-radius: 12px; box-shadow: var(--cien), 0 12px 30px #01081199; white-space: normal; }
+.wiecej-menu small { display: block; margin: 2px 0 6px; color: var(--muted); font: 600 10px/1.4 "DM Sans", sans-serif; text-transform: uppercase; letter-spacing: .13em; }
+.wiecej-menu small + div { display: flex; flex-wrap: wrap; gap: 6px; }
+.wiecej-menu div + small { margin-top: 12px; padding-top: 10px; border-top: 1px solid #ffffff14; }
+.tabela td.akcje .wiecej-menu button { margin: 0; }
+.tabela td .opis { line-height: 1.4; }

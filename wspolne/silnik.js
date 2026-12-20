@@ -2491,12 +2491,11 @@
         }
       });
     }
-    // Przy małej skali zmiana przybliżenia zmienia także skład grup.
-    const grupujPunkty = () => cfg.grupujGospodarke && cfg.interfejsAtlasu?.grupuj
-      && aktywneWarstwyObiektow.size && map.getZoom() < 5;
-    let grupowano = false;
+    // W widoku ogólnym pomijamy punkty gospodarcze, zachowując linie szlaków.
+    const ukryjPunktyWarstw = () => map.getZoom() < (cfg.punktyWarstwOdZoomu ?? 0);
+    let punktyWarstwUkryte = ukryjPunktyWarstw();
     map.on('zoomend', () => {
-      if (grupowano || grupujPunkty()) narysujPunkty();
+      if (punktyWarstwUkryte !== ukryjPunktyWarstw()) narysujPunkty();
       else rozsunZnaczniki();
     });
 
@@ -2504,10 +2503,9 @@
       grupaPunktow.clearLayers();
       warstwyPunktow.clear();
       rozsuwane = [];
-      let punkty = [...stan.punkty, ...gotoweZnaczniki].filter(p => widoczny(p));
-      grupowano = Boolean(grupujPunkty());
-      if (grupowano) punkty = cfg.interfejsAtlasu.grupuj(map, punkty, KOPIE, grupaPunktow, warstwyPunktow);
-      for (const p of punkty) {
+      punktyWarstwUkryte = ukryjPunktyWarstw();
+      for (const p of [...stan.punkty, ...gotoweZnaczniki]) {
+        if ((punktyWarstwUkryte && p.warstwa) || !widoczny(p)) continue;
         const w = wygladZnacznika(p);
         const wyglad = { color: p.staly ? '#0c0f1f' : '#dfe3ff', weight: p.staly ? 2 : 1.5, fillColor: w.kolor, fillOpacity: 0.95 };
         const kopie = KOPIE.map(dx => ({
@@ -5651,7 +5649,7 @@
     narysujPunkty();
     zasiejSzlaki();
     zasiejKoloryPanstw();
-    cfg.interfejsAtlasu?.({ map, cfg, odswiezPunkty: narysujPunkty, widokDomyslny: USTAWIENIA_DOMYSLNE.widok });
+    cfg.interfejsAtlasu?.({ map, cfg, widokDomyslny: USTAWIENIA_DOMYSLNE.widok });
     if (cfg.dane) wczytanieSymboli.then(wczytajPunktyMapy);    // stałe punkty mogą mieć symbole
   }
 

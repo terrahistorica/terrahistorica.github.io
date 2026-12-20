@@ -149,6 +149,8 @@ Wartość z kolumny **Klucz** wpisujesz w polu `"symbol"`. W edytorze te same sy
 | `radio` | Radio / radar / łączność | maszt z falami: radar, rozgłośnia, łączność, wywiad radiowy |
 | `barykada` | Obrona miasta / barykada | worki z piaskiem: obrona miasta (Lwów, Warszawa), barykada, linia obrony |
 | `bunkier` | Bunkier / schron | bunkier z otworem strzelniczym: fortyfikacje, schron, linia umocnień |
+| `smiglowiec` | Śmigłowiec | śmigłowiec z wirnikiem: desant powietrzny, ewakuacja, zakłady śmigłowców |
+| `okop` | Okopy | linia okopów z przedpiersiem: okopy, linia frontu, wojna pozycyjna |
 | `karabin` | Broń / walki piechoty | karabin: walki piechoty, uzbrojenie, zbrojenia |
 | `granat` | Granat / walka wręcz | granat: walki uliczne, atak z bliska, sabotaż |
 | `but` | Marsz / okupacja | but żołnierski: marsz wojsk, wkroczenie, okupacja terenu |
@@ -182,6 +184,8 @@ Wartość z kolumny **Klucz** wpisujesz w polu `"symbol"`. W edytorze te same sy
 |---|---|---|
 | `stolica` | Stolica | gwiazda w kole |
 | `miasto` | Miasto | pierścień z kropką |
+| `miasto-panorama` | Miasto (panorama) | panorama bloków z oknami: miasto, ośrodek miejski, aglomeracja |
+| `stolica-panorama` | Stolica (miasto z koroną) | panorama bloków z koroną nad nimi: stolica państwa, miasto stołeczne |
 | `korona` | Monarchia / koronacja | korona |
 | `rzad` | Rząd / konferencja | gmach z kolumnami: rząd, parlament, konferencja, organizacja |
 | `traktat` | Traktat / układ | zwój: traktat pokojowy, układ, deklaracja |

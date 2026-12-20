@@ -162,7 +162,8 @@ sc26 = zbuduj('2026', W26, lambda w: wl26.get(w[0], w[0]), nazwy26, kolory26, so
               {'UKR': {'stab': 55}, 'RUS': {'stab': 60}, 'PRK': {'stab': 80}, 'SYR': {'stab': 35}, 'SDN': {'stab': 25}, 'YEM': {'stab': 30},
                'AFG': {'stab': 45}, 'HTI': {'stab': 20}, 'SOM': {'stab': 30}, 'MMR': {'stab': 30}, 'LBY': {'stab': 35}},
               # państwa, którymi może grać człowiek (reszta świata zawsze należy do komputera)
-              ['USA', 'CHN', 'RUS', 'UKR', 'ISR', 'IRN', 'PAK', 'IND', 'GBR', 'FRA', 'DEU', 'POL', 'ITA', 'JPN', 'TUR', 'BRA', 'KOR', 'IDN', 'SAU', 'EGY', 'AUS', 'ARG'],
+              ['USA', 'CHN', 'RUS', 'UKR', 'ISR', 'IRN', 'PAK', 'IND', 'GBR', 'FRA', 'DEU', 'POL', 'ITA', 'JPN', 'TUR', 'BRA', 'KOR', 'IDN', 'SAU', 'EGY', 'AUS', 'ARG',
+               'ZAF', 'CAN', 'MEX', 'ESP', 'CHE', 'ARE', 'AUT', 'VNM'],
               ciesniny={'ormuz': 'IRN', 'malakka': 'IDN', 'suez': 'EGY', 'bosfor': 'TUR', 'panama': 'PAN', 'bab': 'YEM'})
 zapisz('2026', sc26, {'nazwa': 'Współczesność 2026', 'rok': 2026, 'kwartal': 1,
        'opis': ('Mapa świata z 2026 roku. Wszystkie państwa startują z tej samej pozycji: równe statystyki, żadnych sojuszy ani wojen, neutralne relacje.' if ROWNY_START else 'Świat w 2026 roku: rywalizacja USA i Chin, wojna Rosji z Ukrainą, NATO i sojusze na Pacyfiku. Granice, sojusze i wojny jak w rzeczywistości – ale wszystkie państwa startują z równymi statystykami.')})
@@ -199,7 +200,7 @@ linki36 = [('395', '200'), ('395', '385'), ('2', '200'), ('20', '200'), ('4', '2
 sc36 = zbuduj('1936', W36, lambda w: w[2], nazwy36, stale36, soj36, woj36, rel36, linki36,
               {'530': {'stab': 45}, '230': {'stab': 30}, '710': {'stab': 35}, '255': {'stab': 85}, '365': {'stab': 75}},
               # ta sama lista co w 2026, ale tylko państwa istniejące w 1936 (bez Ukrainy, Izraela, Pakistanu, Indii, Korei Płd. i Indonezji)
-              ['2', '710', '365', '630', '200', '220', '255', '290', '325', '740', '640', '140', '670', '651', '900', '160'], {'710-3': '740'},
+              ['2', '710', '365', '630', '200', '220', '255', '290', '325', '740', '640', '140', '670', '651', '900', '160', '560', '20', '70', '230', '225', '305'], {'710-3': '740'},
               ciesniny={'ormuz': '630', 'malakka': '827', 'suez': '651', 'bosfor': '640', 'panama': '95', 'bab': '681'})
 zapisz('1936', sc36, {'nazwa': 'Przed burzą 1936', 'rok': 1936, 'kwartal': 1,
        'opis': ('Mapa świata ze stycznia 1936 roku, z imperiami kolonialnymi. Wszystkie państwa startują z tej samej pozycji: równe statystyki, żadnych sojuszy ani wojen, neutralne relacje.' if ROWNY_START else 'Styczeń 1936: III Rzesza zbroi się, Włochy walczą z Etiopią, imperia kolonialne Wielkiej Brytanii i Francji obejmują pół świata. Granice, sojusze i wojny jak w historii – ale wszystkie państwa startują z równymi statystykami.')})

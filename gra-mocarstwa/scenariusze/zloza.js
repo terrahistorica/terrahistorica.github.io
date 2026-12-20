@@ -57,7 +57,15 @@ window.ZLOZA = {
     SAU: /* Arabia Saudyjska */    { wegiel: 0, ropa: 5, gaz: 5, zelazo: 1, uran: 1, rzadkie: 1, kobalt: 0, zloto: 3 },
     EGY: /* Egipt */               { wegiel: 1, ropa: 3, gaz: 4, zelazo: 2, uran: 1, rzadkie: 1, kobalt: 0, zloto: 3 },
     AUS: /* Australia */           { wegiel: 5, ropa: 2, gaz: 4, zelazo: 5, uran: 5, rzadkie: 4, kobalt: 4, zloto: 5 },
-    ARG: /* Argentyna */           { wegiel: 1, ropa: 4, gaz: 4, zelazo: 1, uran: 2, rzadkie: 1, kobalt: 0, zloto: 3 }
+    ARG: /* Argentyna */           { wegiel: 1, ropa: 4, gaz: 4, zelazo: 1, uran: 2, rzadkie: 1, kobalt: 0, zloto: 3 },
+    ZAF: /* RPA */                 { wegiel: 5, ropa: 0, gaz: 1, zelazo: 4, uran: 3, rzadkie: 4, kobalt: 1, zloto: 5 },   // chrom, platyna
+    CAN: /* Kanada */              { wegiel: 3, ropa: 5, gaz: 4, zelazo: 4, uran: 5, rzadkie: 2, kobalt: 3, zloto: 4 },   // piaski roponośne
+    MEX: /* Meksyk */              { wegiel: 2, ropa: 4, gaz: 3, zelazo: 2, uran: 1, rzadkie: 1, kobalt: 0, zloto: 4 },
+    ESP: /* Hiszpania */           { wegiel: 1, ropa: 0, gaz: 0, zelazo: 1, uran: 1, rzadkie: 2, kobalt: 0, zloto: 1 },   // wolfram
+    CHE: /* Szwajcaria */          { wegiel: 1, ropa: 0, gaz: 0, zelazo: 1, uran: 0, rzadkie: 0, kobalt: 0, zloto: 0 },
+    ARE: /* ZEA */                 { wegiel: 0, ropa: 5, gaz: 4, zelazo: 0, uran: 0, rzadkie: 0, kobalt: 0, zloto: 0 },
+    AUT: /* Austria */             { wegiel: 1, ropa: 1, gaz: 1, zelazo: 2, uran: 0, rzadkie: 2, kobalt: 0, zloto: 0 },   // Erzberg, wolfram
+    VNM: /* Wietnam */             { wegiel: 4, ropa: 2, gaz: 2, zelazo: 2, uran: 1, rzadkie: 4, kobalt: 0, zloto: 1 }    // metale ziem rzadkich
   },
 
   // ---------------------------------------------------------------------------
@@ -77,6 +85,12 @@ window.ZLOZA = {
     670: /* Arabia Saudyjska */    { wegiel: 0, ropa: 4, gaz: 1, zelazo: 0, uran: 0, rzadkie: 0, kobalt: 0, zloto: 2 },   // ropę odkryto w 1938 r.
     651: /* Egipt */               { wegiel: 0, ropa: 2, gaz: 0, zelazo: 1, uran: 0, rzadkie: 0, kobalt: 0, zloto: 1 },
     900: /* Australia */           { wegiel: 4, ropa: 0, gaz: 0, zelazo: 3, uran: 1, rzadkie: 2, kobalt: 1, zloto: 5 },
-    160: /* Argentyna */           { wegiel: 1, ropa: 3, gaz: 2, zelazo: 0, uran: 0, rzadkie: 2, kobalt: 0, zloto: 1 }    // wolfram
+    160: /* Argentyna */           { wegiel: 1, ropa: 3, gaz: 2, zelazo: 0, uran: 0, rzadkie: 2, kobalt: 0, zloto: 1 },   // wolfram
+    560: /* Zw. Płd. Afryki */     { wegiel: 4, ropa: 0, gaz: 0, zelazo: 2, uran: 1, rzadkie: 3, kobalt: 0, zloto: 5 },   // chrom
+    20: /* Kanada */               { wegiel: 3, ropa: 2, gaz: 2, zelazo: 2, uran: 4, rzadkie: 2, kobalt: 3, zloto: 5 },   // rad z Great Bear Lake, kobalt z Ontario
+    70: /* Meksyk */               { wegiel: 1, ropa: 4, gaz: 2, zelazo: 1, uran: 0, rzadkie: 1, kobalt: 0, zloto: 3 },
+    230: /* Hiszpania */           { wegiel: 2, ropa: 0, gaz: 0, zelazo: 4, uran: 0, rzadkie: 3, kobalt: 0, zloto: 1 },   // wolfram, rtęć
+    225: /* Szwajcaria */          { wegiel: 1, ropa: 0, gaz: 0, zelazo: 1, uran: 0, rzadkie: 0, kobalt: 0, zloto: 0 },
+    305: /* Austria */             { wegiel: 2, ropa: 1, gaz: 0, zelazo: 3, uran: 0, rzadkie: 1, kobalt: 0, zloto: 0 }
   }
 };

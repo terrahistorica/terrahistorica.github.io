@@ -1,6 +1,6 @@
 'use strict';
 // Interfejs trzech atlasów. Silnik nadal zarządza danymi i obsługą narzędzi.
-window.interfejsAtlasu = function ({ map, cfg, widokDomyslny, odswiezPunkty }) {
+window.interfejsAtlasu = function ({ map, cfg, widokDomyslny }) {
   const $ = id => document.getElementById(id);
   const rysunki = {
     'mapa-historyczna': 'M2 8l10-5 10 5H2Zm2 11h16M2 22h20M6 11v5m4-5v5m4-5v5m4-5v5',
@@ -131,17 +131,6 @@ window.interfejsAtlasu = function ({ map, cfg, widokDomyslny, odswiezPunkty }) {
     }, true);
     b.addEventListener('click', () => b.setAttribute('aria-expanded', !pole.hidden));
   }
-  if (cfg.grupujGospodarke) {
-    const wybor = document.createElement('label');
-    wybor.className = 'atlas-grupowanie';
-    wybor.innerHTML = '<input type="checkbox" checked> Grupuj pobliskie punkty gospodarcze';
-    wybor.title = 'W widoku ogólnym kliknij liczbę, by przybliżyć grupę. Po przybliżeniu zobaczysz osobne symbole.';
-    wybor.querySelector('input').onchange = e => {
-      cfg.grupujGospodarke = e.target.checked;
-      odswiezPunkty();
-    };
-    $('warstwy-lista').append(wybor);
-  }
   const rok = $('po-rok'), ile = $('ze-ile');
   akcja($('warstwy-przycisk'), 'warstwy', 'Warstwy');
   akcja($('po-naglowek'), 'obiekty', 'Obiekty');
@@ -176,59 +165,4 @@ window.interfejsAtlasu = function ({ map, cfg, widokDomyslny, odswiezPunkty }) {
   powrot.onclick = () => map.setView(widokDomyslny.srodek, widokDomyslny.zoom);
   document.body.append(powrot);
   L.control.scale({ imperial: false, position: 'bottomleft', maxWidth: 105 }).addTo(map);
-};
-
-// Grupowane są tylko punkty z warstw gospodarczych. Liczymy raz dla świata,
-// a potem rysujemy te same grupy na wszystkich jego widocznych kopiach.
-window.interfejsAtlasu.grupuj = function (map, punkty, kopie, warstwa, indeks) {
-  const osobne = [];
-  const grupy = [];
-  for (const p of punkty) {
-    if (!p.warstwa) {
-      osobne.push(p);
-      continue;
-    }
-    const xy = map.project([p.lat, p.lng]);
-    const g = grupy.find(g => g.srodek.distanceTo(xy) < 52);
-    if (!g) grupy.push({ srodek: xy, punkty: [p] });
-    else {
-      g.punkty.push(p);
-      g.srodek = g.srodek.add(xy.subtract(g.srodek).divideBy(g.punkty.length));
-    }
-  }
-  // Po przesunięciu środków dwa liczniki mogłyby na siebie nachodzić.
-  for (let i = 0; i < grupy.length; i++) {
-    const a = grupy[i];
-    for (let j = grupy.length - 1; j > i; j--) {
-      const b = grupy[j];
-      if (a.srodek.distanceTo(b.srodek) >= 44) continue;
-      a.punkty.push(...b.punkty);
-      const udzial = b.punkty.length / a.punkty.length;
-      a.srodek = a.srodek.add(b.srodek.subtract(a.srodek).multiplyBy(udzial));
-      grupy.splice(j, 1);
-    }
-  }
-  for (const g of grupy) {
-    const ile = g.punkty.length;
-    if (ile === 1) {
-      osobne.push(g.punkty[0]);
-      continue;
-    }
-    const ll = map.unproject(g.srodek);
-    const rozmiar = ile >= 100 ? 40 : ile >= 10 ? 34 : 29;
-    const ikona = L.divIcon({
-      className: 'obiekt-warstwy atlas-grupa', iconSize: [rozmiar, rozmiar], html: String(ile)
-    });
-    const opis = 'Obiekty gospodarcze w okolicy (' + ile + '). Kliknij, aby przybliżyć.';
-    const znaczniki = kopie.map(dx => {
-      const punkt = [ll.lat, ll.lng + dx];
-      const m = L.marker(punkt, { zIndexOffset: 1000, icon: ikona, title: opis });
-      m.on('click', () => map.setView(punkt, Math.min(5, map.getZoom() + 2)));
-      m.addTo(warstwa);
-      m.getElement().setAttribute('aria-label', opis);
-      return m;
-    });
-    for (const p of g.punkty) indeks.set(p.id, znaczniki);
-  }
-  return osobne;
 };
