@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Edytor quizów i krzyżówek – Terra Historica</title>
+  <link rel="stylesheet" href="quizy.css">
+</head>
+<body>
+<main>
+  <header class="gora"><h1>Edytor quizów i krzyżówek</h1><nav><a href="index.html">Quizy i krzyżówki</a></nav></header>
+  <div class="rzad">
+    <button type="button" id="nowy-quiz">+ Nowy quiz</button>
+    <button type="button" id="nowa-krz">+ Nowa krzyżówka</button>
+    <select id="otworz" aria-label="Otwórz gotowy" style="width:auto;max-width:100%"><option value="">Otwórz ze strony…</option></select>
+    <button type="button" id="z-komputera">Otwórz plik z komputera</button><input type="file" id="plik" accept=".json" hidden>
+  </div>
+  <div id="ed"></div>
+  <p class="stan" id="stan" role="status"></p>
+  <div id="zapis" hidden>
+    <div class="rzad">
+      <button type="button" id="podglad">▶ Zagraj (podgląd)</button>
+      <button type="button" id="github" class="glowny">Zapisz na GitHub</button>
+      <button type="button" id="pobierz">Pobierz plik</button>
+    </div>
+    <div id="instrukcja" class="karta" hidden></div>
+    <p class="cichy">Szkic zapisuje się sam w tej przeglądarce. Na stronie pojawi się dopiero po zapisie na GitHub.</p>
+    <div id="pod"></div>
+  </div>
+</main>
+<script type="module" src="js/edytor.js"></script>
+</body>
+</html>

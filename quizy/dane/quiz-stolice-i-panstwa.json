@@ -1,0 +1,117 @@
+{
+ "rodzaj": "quiz",
+ "tytul": "Stolice i państwa świata",
+ "opis": "Quizy historyczne i geograficzne",
+ "pytania": [
+  {
+   "pytanie": "Jakie miasto jest stolicą Australii?",
+   "odpowiedzi": [
+    "Sydney",
+    "Canberra",
+    "Melbourne",
+    "Perth"
+   ],
+   "poprawna": 1,
+   "wyjasnienie": "Wybrano ją jako kompromis między Sydney a Melbourne."
+  },
+  {
+   "pytanie": "Jakie miasto jest stolicą Kanady?",
+   "odpowiedzi": [
+    "Ottawa",
+    "Toronto",
+    "Montreal",
+    "Vancouver"
+   ],
+   "poprawna": 0,
+   "wyjasnienie": "Największym miastem jest Toronto."
+  },
+  {
+   "pytanie": "Jakie miasto jest stolicą Turcji?",
+   "odpowiedzi": [
+    "Stambuł",
+    "Izmir",
+    "Antalya",
+    "Ankara"
+   ],
+   "poprawna": 3,
+   "wyjasnienie": "Ankara jest stolicą od 1923 r."
+  },
+  {
+   "pytanie": "Które państwo ma największą powierzchnię?",
+   "odpowiedzi": [
+    "Kanada",
+    "Chiny",
+    "Rosja",
+    "Stany Zjednoczone"
+   ],
+   "poprawna": 2,
+   "wyjasnienie": "Ma ponad 17 milionów kilometrów kwadratowych."
+  },
+  {
+   "pytanie": "Które państwo jest najmniejsze?",
+   "odpowiedzi": [
+    "Monako",
+    "Watykan",
+    "San Marino",
+    "Liechtenstein"
+   ],
+   "poprawna": 1,
+   "wyjasnienie": "Leży w całości na terenie Rzymu."
+  },
+  {
+   "pytanie": "Jaka góra jest najwyższa nad poziomem morza?",
+   "odpowiedzi": [
+    "Mount Everest",
+    "K2",
+    "Kilimandżaro",
+    "Mont Blanc"
+   ],
+   "poprawna": 0,
+   "wyjasnienie": "Leży na granicy Nepalu i Chin."
+  },
+  {
+   "pytanie": "Przez jakie miasto płynie Dunaj?",
+   "odpowiedzi": [
+    "Praga",
+    "Warszawa",
+    "Monachium",
+    "Budapeszt"
+   ],
+   "poprawna": 3,
+   "wyjasnienie": "Dunaj płynie też przez Wiedeń, Bratysławę i Belgrad."
+  },
+  {
+   "pytanie": "Jaki język urzędowy ma Brazylia?",
+   "odpowiedzi": [
+    "Hiszpański",
+    "Brazylijski",
+    "Portugalski",
+    "Francuski"
+   ],
+   "poprawna": 2,
+   "wyjasnienie": "Brazylia była kolonią portugalską."
+  },
+  {
+   "pytanie": "Które państwo graniczy z Polską?",
+   "odpowiedzi": [
+    "Łotwa",
+    "Litwa",
+    "Węgry",
+    "Austria"
+   ],
+   "poprawna": 1,
+   "wyjasnienie": "Polska ma siedmiu sąsiadów."
+  },
+  {
+   "pytanie": "Na jakim kontynencie leży Egipt, poza półwyspem Synaj?",
+   "odpowiedzi": [
+    "W Afryce",
+    "W Azji",
+    "W Europie",
+    "W Australii i Oceanii"
+   ],
+   "poprawna": 0,
+   "wyjasnienie": "Synaj zalicza się do Azji."
+  }
+ ]
+}

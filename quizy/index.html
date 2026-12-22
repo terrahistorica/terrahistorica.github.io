@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quizy i krzyżówki – Terra Historica</title>
+  <link rel="stylesheet" href="quizy.css">
+</head>
+<body>
+<main>
+  <header class="gora"><h1>Quizy i krzyżówki</h1><nav><a href="../index.html">Strona główna</a><a href="edytor.html">Edytor</a></nav></header>
+  <div id="tresc"><p class="cichy">Wczytywanie…</p></div>
+</main>
+<script type="module">
+  import { nazwyPlikow, wczytaj } from './js/dane.js';
+  import { grajQuiz, grajKrzyzowke, esc } from './js/gra.js';
+  const T = document.getElementById('tresc');
+  const plik = new URL(location.href).searchParams.get('gra');
+  if (plik) {
+    try {
+      const d = await wczytaj(`${plik}.json`);
+      document.title = `${d.tytul} – Terra Historica`;
+      T.innerHTML = `<p><a href="index.html">← Wszystkie quizy i krzyżówki</a></p><h2>${esc(d.tytul)}</h2>${d.opis ? `<p class="cichy">${esc(d.opis)}</p>` : ''}<div id="gra"></div>`;
+      const g = document.getElementById('gra');
+      if (d.rodzaj === 'quiz') grajQuiz(g, d); else grajKrzyzowke(g, d, `quizy:${plik}`);
+    } catch (e) {
+      T.innerHTML = `<p>Nie udało się otworzyć „${esc(plik)}”: ${esc(e.message)}.</p><p><a href="index.html">← Wszystkie quizy i krzyżówki</a></p>`;
+    }
+  } else {
+    const d = (await Promise.all((await nazwyPlikow()).map(async p => {
+      try { return { ...(await wczytaj(p)), plik: p.replace(/\.json$/, '') }; } catch (e) { console.warn(p, e.message); return null; }
+    }))).filter(Boolean);
+    const grupa = (t, l, opis) => (l.length ? `<h2>${t}</h2><div class="lista">${l.map(x => `<a class="btn pozycja" href="?gra=${x.plik}"><b>${esc(x.tytul)}</b><small>${opis(x)}</small></a>`).join('')}</div>` : '');
+    T.innerHTML = d.length
+      ? grupa('Quizy', d.filter(x => x.rodzaj === 'quiz'), x => `Pytań: ${x.pytania.length}`) + grupa('Krzyżówki panoramiczne', d.filter(x => x.rodzaj !== 'quiz'), x => `Słów: ${x.wpisy.length}`)
+      : '<p>Nie ma tu jeszcze żadnego quizu ani krzyżówki. Pierwszy możesz ułożyć w <a href="edytor.html">edytorze</a>.</p>';
+  }
+</script>
+</body>
+</html>

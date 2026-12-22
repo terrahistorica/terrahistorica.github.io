@@ -1,0 +1,87 @@
+/* Quizy i krzyżówki – granat i złoto jak strona główna */
+@font-face { font-family: Lora; src: url(../strona-glowna/czcionki/lora-latin-ext.woff2); font-weight: 400 700; unicode-range: U+0100-02FF, U+1E00-1EFF; }
+@font-face { font-family: Lora; src: url(../strona-glowna/czcionki/lora-latin.woff2); font-weight: 400 700; unicode-range: U+0000-00FF, U+2000-206F; }
+@font-face { font-family: "DM Sans"; src: url(../strona-glowna/czcionki/dm-sans-latin-ext.woff2); font-weight: 400 700; unicode-range: U+0100-02FF, U+1E00-1EFF; }
+@font-face { font-family: "DM Sans"; src: url(../strona-glowna/czcionki/dm-sans-latin.woff2); font-weight: 400 700; unicode-range: U+0000-00FF, U+2000-206F; }
+:root { color-scheme: dark; --tlo: #070e1a; --panel: #10202f; --panel2: #18304a; --linia: #34495d; --tekst: #f3f2ea; --cichy: #a9bdcc; --zloto: #efc686; --dobrze: #8fd3a0; --zle: #ff9e8a; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; min-height: 100vh; background: var(--tlo); color: var(--tekst); font: 16px/1.5 "DM Sans", system-ui, sans-serif; }
+main { width: min(1060px, 100% - 32px); margin: 0 auto; padding: 24px 0 64px; }
+h1, h2, h3 { margin: 0; font-family: Lora, Georgia, serif; line-height: 1.2; }
+h1 { font-size: 34px; color: var(--zloto); }
+h2 { font-size: 23px; margin: 32px 0 12px; }
+h3 { font-size: 18px; }
+a { color: var(--zloto); }
+p { margin: 8px 0; }
+.cichy { color: var(--cichy); }
+header.gora { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: baseline; margin-bottom: 8px; }
+header.gora nav { margin-left: auto; display: flex; gap: 16px; }
+button, .btn { font: inherit; font-weight: 600; color: var(--tekst); background: var(--panel2); border: 1px solid var(--linia); border-radius: 8px; padding: 8px 14px; cursor: pointer; text-decoration: none; }
+button:hover:not(:disabled), .btn:hover { border-color: var(--zloto); }
+button:disabled { opacity: .5; cursor: default; }
+button.glowny { background: var(--zloto); color: #122335; border-color: var(--zloto); }
+:focus-visible { outline: 2px solid var(--zloto); outline-offset: 2px; }
+input, textarea, select { font: inherit; color: var(--tekst); background: #0a1624; border: 1px solid var(--linia); border-radius: 8px; padding: 8px 10px; width: 100%; }
+input[type=radio], input[type=checkbox] { width: 18px; height: 18px; accent-color: var(--zloto); flex: none; }
+.lista { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 12px; }
+.pozycja { display: block; padding: 14px 16px; background: var(--panel); font-weight: 400; }
+.pozycja b { display: block; font: 600 18px/1.25 Lora, Georgia, serif; color: var(--zloto); }
+.pozycja small { color: var(--cichy); }
+.rzad { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 14px 0; }
+
+/* quiz */
+.quiz { max-width: 680px; }
+.odpowiedzi { display: grid; gap: 10px; margin: 16px 0; }
+.odpowiedzi button { text-align: left; font-weight: 400; padding: 12px 16px; }
+.odpowiedzi button:disabled { opacity: 1; }
+.odpowiedzi .dobra { border-color: var(--dobrze); background: #17402c; }
+.odpowiedzi .zla { border-color: var(--zle); background: #4a2320; }
+.pytanie { font: 600 24px/1.3 Lora, Georgia, serif; margin: 14px 0; }
+.pytanie:focus { outline: none; }
+
+/* krzyżówka panoramiczna */
+.kr-przewin { overflow-x: auto; padding: 4px 2px 8px; }
+.kr { --k: clamp(62px, 7.2vw, 74px); display: grid; width: max-content; gap: 1px; padding: 1px; background: #1c2b3a; grid-auto-rows: var(--k); }
+.kr > * { position: relative; width: var(--k); height: var(--k); }
+.kr .puste { background: #142536; }
+.kr .okr { background: #f0e2c4; color: #1b2633; display: flex; flex-direction: column; font: 500 10px/1.12 "DM Sans", sans-serif; }
+.kr .okr button { all: unset; box-sizing: border-box; flex: 1; min-height: 0; overflow: hidden; display: flex; align-items: center; justify-content: center; text-align: center; padding: 1px 3px; cursor: pointer; overflow-wrap: anywhere; hyphens: auto; }
+.kr .okr button + button { border-top: 1px solid #9a8250; }
+.kr .okr button.wybrane { background: var(--zloto); }
+.kr .lit { background: #fff; }
+.kr .lit input { width: 100%; height: 100%; border: 0; border-radius: 0; padding: 0; text-align: center; text-transform: uppercase; font: 700 28px/1 "DM Sans", sans-serif; color: #14253a; background: transparent; cursor: pointer; }
+.kr .lit > b { display: grid; place-items: center; height: 100%; color: #14253a; font-size: 28px; }
+.kr .lit.slowo { background: #d9ebfb; }
+.kr .lit input:focus { outline: 3px solid #1b6fb8; outline-offset: -3px; }
+.kr .lit.zla input { color: #b3261e; text-decoration: line-through; }
+.kr .lit.podana input { color: #2c7a45; }
+.kr .lit sub { position: absolute; right: 3px; bottom: 2px; font: 700 11px/1 "DM Sans", sans-serif; color: #8a5a00; pointer-events: none; }
+.kr .strz { position: absolute; z-index: 1; width: 11px; height: 11px; fill: #a3291f; pointer-events: none; }
+.kr .strz.lewa { left: 0; top: calc(50% - 5px); }
+.kr .strz.gorna { top: 0; left: calc(50% - 5px); }
+.kr .strz.lewa.dol { top: 3px; left: 1px; }
+.kr .strz.gorna.prawo { left: 3px; top: 1px; }
+.kr-okr { min-height: 28px; font-weight: 600; }
+.kr-haslo { display: flex; flex-wrap: wrap; gap: 4px; margin: 8px 0; }
+.kr-haslo span { position: relative; display: grid; place-items: center; width: 36px; height: 40px; background: #fff; color: #14253a; font-weight: 700; font-size: 20px; border-radius: 4px; }
+.kr-haslo sub { position: absolute; right: 3px; bottom: 2px; font-size: 10px; line-height: 1; color: #8a5a00; }
+.kr-haslo i { width: 14px; }
+
+/* edytor */
+.pole { display: block; margin: 12px 0; }
+.pole > span { display: block; font-weight: 600; margin-bottom: 4px; }
+.karta { background: var(--panel); border: 1px solid var(--linia); border-radius: 10px; padding: 14px 16px; margin: 12px 0; }
+.wiersz { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 8px; align-items: center; margin: 6px 0; }
+.wiersz.slowa { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr) 44px; }
+.wiersz button { padding: 8px 0; }
+.stan { min-height: 24px; color: var(--cichy); }
+.stan.blad { color: var(--zle); }
+.stan.ok { color: var(--dobrze); }
+ol.kroki li { margin: 6px 0; }
+label.zazn { display: flex; gap: 8px; align-items: center; margin: 12px 0; }
+@media (max-width: 600px) {
+  main { width: calc(100% - 20px); }
+  h1 { font-size: 28px; }
+  header.gora nav { margin-left: 0; }
+}

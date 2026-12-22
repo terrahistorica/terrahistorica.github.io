@@ -1,0 +1,117 @@
+{
+ "rodzaj": "quiz",
+ "tytul": "Wiedza ogólna 3: zwierzęta i przyroda",
+ "opis": "Wiedza ogólna",
+ "pytania": [
+  {
+   "pytanie": "Jakie zwierzę jest największe na świecie?",
+   "odpowiedzi": [
+    "Słoń afrykański",
+    "Rekin wielorybi",
+    "Płetwal błękitny",
+    "Kaszalot"
+   ],
+   "poprawna": 2,
+   "wyjasnienie": "Może przekraczać 25 metrów długości."
+  },
+  {
+   "pytanie": "Ile nóg ma pająk?",
+   "odpowiedzi": [
+    "6",
+    "8",
+    "10",
+    "12"
+   ],
+   "poprawna": 1,
+   "wyjasnienie": "Sześć nóg mają owady, a pająk nie jest owadem."
+  },
+  {
+   "pytanie": "Który ssak potrafi aktywnie latać?",
+   "odpowiedzi": [
+    "Nietoperz",
+    "Lotokot",
+    "Polatucha",
+    "Wiewiórka"
+   ],
+   "poprawna": 0,
+   "wyjasnienie": "Pozostałe zwierzęta najwyżej szybują albo skaczą."
+  },
+  {
+   "pytanie": "Czym głównie żywi się panda wielka?",
+   "odpowiedzi": [
+    "Eukaliptusem",
+    "Rybami",
+    "Trawą",
+    "Bambusem"
+   ],
+   "poprawna": 3,
+   "wyjasnienie": "Eukaliptus to pokarm koali."
+  },
+  {
+   "pytanie": "Które drzewo zrzuca igły na zimę?",
+   "odpowiedzi": [
+    "Świerk",
+    "Sosna",
+    "Modrzew",
+    "Jodła"
+   ],
+   "poprawna": 2,
+   "wyjasnienie": "To wyjątek wśród polskich drzew iglastych."
+  },
+  {
+   "pytanie": "Jaki ptak jest największy na świecie?",
+   "odpowiedzi": [
+    "Emu",
+    "Struś",
+    "Kondor",
+    "Albatros"
+   ],
+   "poprawna": 1,
+   "wyjasnienie": "Struś nie lata, ale bardzo szybko biega."
+  },
+  {
+   "pytanie": "Jak nazywa się proces, w którym rośliny wytwarzają cukier dzięki światłu?",
+   "odpowiedzi": [
+    "Fotosynteza",
+    "Fermentacja",
+    "Osmoza",
+    "Mitoza"
+   ],
+   "poprawna": 0,
+   "wyjasnienie": "Powstaje przy tym tlen."
+  },
+  {
+   "pytanie": "Gdzie w naturze żyją pingwiny cesarskie?",
+   "odpowiedzi": [
+    "W Arktyce",
+    "Na Grenlandii",
+    "Na Alasce",
+    "Na Antarktydzie"
+   ],
+   "poprawna": 3,
+   "wyjasnienie": "Niedźwiedzie polarne żyją na drugim końcu świata, w Arktyce."
+  },
+  {
+   "pytanie": "Ile serc ma ośmiornica?",
+   "odpowiedzi": [
+    "1",
+    "2",
+    "3",
+    "5"
+   ],
+   "poprawna": 2,
+   "wyjasnienie": "Dwa pompują krew przez skrzela, trzecie do reszty ciała."
+  },
+  {
+   "pytanie": "Jakie zwierzę jest symbolem Białowieskiego Parku Narodowego?",
+   "odpowiedzi": [
+    "Łoś",
+    "Żubr",
+    "Wilk",
+    "Kozica"
+   ],
+   "poprawna": 1,
+   "wyjasnienie": "Kozica jest symbolem Tatrzańskiego Parku Narodowego."
+  }
+ ]
+}

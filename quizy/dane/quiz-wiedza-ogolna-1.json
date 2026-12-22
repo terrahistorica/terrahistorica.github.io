@@ -1,0 +1,117 @@
+{
+ "rodzaj": "quiz",
+ "tytul": "Wiedza ogólna 1: rozgrzewka",
+ "opis": "Wiedza ogólna",
+ "pytania": [
+  {
+   "pytanie": "Która planeta Układu Słonecznego jest największa?",
+   "odpowiedzi": [
+    "Jowisz",
+    "Saturn",
+    "Neptun",
+    "Ziemia"
+   ],
+   "poprawna": 0,
+   "wyjasnienie": "Jowisz jest ponad 300 razy cięższy od Ziemi."
+  },
+  {
+   "pytanie": "Ile kości ma szkielet dorosłego człowieka (standardowo)?",
+   "odpowiedzi": [
+    "186",
+    "236",
+    "306",
+    "206"
+   ],
+   "poprawna": 3,
+   "wyjasnienie": "Noworodek ma ich więcej, bo część kości z czasem się zrasta."
+  },
+  {
+   "pytanie": "Jaki jest symbol chemiczny złota?",
+   "odpowiedzi": [
+    "Ag",
+    "Zo",
+    "Au",
+    "Gd"
+   ],
+   "poprawna": 2,
+   "wyjasnienie": "Od łacińskiej nazwy aurum. Ag to srebro."
+  },
+  {
+   "pytanie": "Kto namalował „Mona Lisę”?",
+   "odpowiedzi": [
+    "Michał Anioł",
+    "Leonardo da Vinci",
+    "Rafael Santi",
+    "Sandro Botticelli"
+   ],
+   "poprawna": 1,
+   "wyjasnienie": "Obraz wisi w paryskim Luwrze."
+  },
+  {
+   "pytanie": "Który ocean jest największy?",
+   "odpowiedzi": [
+    "Spokojny",
+    "Atlantycki",
+    "Indyjski",
+    "Arktyczny"
+   ],
+   "poprawna": 0,
+   "wyjasnienie": "Zajmuje mniej więcej jedną trzecią powierzchni Ziemi."
+  },
+  {
+   "pytanie": "Ile strun ma typowa gitara klasyczna?",
+   "odpowiedzi": [
+    "4",
+    "5",
+    "8",
+    "6"
+   ],
+   "poprawna": 3,
+   "wyjasnienie": "Typowa gitara basowa ma cztery struny."
+  },
+  {
+   "pytanie": "W jakim kraju powstało sushi?",
+   "odpowiedzi": [
+    "W Chinach",
+    "W Korei Południowej",
+    "W Japonii",
+    "W Wietnamie"
+   ],
+   "poprawna": 2,
+   "wyjasnienie": "Nazwa odnosi się do ryżu zaprawianego octem."
+  },
+  {
+   "pytanie": "Kto napisał „Romea i Julię”?",
+   "odpowiedzi": [
+    "Charles Dickens",
+    "William Szekspir",
+    "Oscar Wilde",
+    "Jane Austen"
+   ],
+   "poprawna": 1,
+   "wyjasnienie": "Akcja sztuki toczy się w Weronie."
+  },
+  {
+   "pytanie": "Ile minut ma doba?",
+   "odpowiedzi": [
+    "1440",
+    "1240",
+    "1640",
+    "2400"
+   ],
+   "poprawna": 0,
+   "wyjasnienie": "24 godziny razy 60 minut."
+  },
+  {
+   "pytanie": "Jaki gaz przeważa w powietrzu?",
+   "odpowiedzi": [
+    "Tlen",
+    "Dwutlenek węgla",
+    "Argon",
+    "Azot"
+   ],
+   "poprawna": 3,
+   "wyjasnienie": "Azotu jest około 78 procent, tlenu około 21 procent."
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "rodzaj": "quiz",
+ "tytul": "Wiedza ogólna 2: nauka i technika",
+ "opis": "Wiedza ogólna",
+ "pytania": [
+  {
+   "pytanie": "Kto sformułował prawo powszechnego ciążenia?",
+   "odpowiedzi": [
+    "Albert Einstein",
+    "Galileusz",
+    "Johannes Kepler",
+    "Isaac Newton"
+   ],
+   "poprawna": 3,
+   "wyjasnienie": "Ogłosił je w dziele „Principia” w 1687 r."
+  },
+  {
+   "pytanie": "Za odkrycie jakich pierwiastków Maria Skłodowska-Curie dostała Nobla z chemii?",
+   "odpowiedzi": [
+    "Uranu i toru",
+    "Helu i neonu",
+    "Polonu i radu",
+    "Radonu i cezu"
+   ],
+   "poprawna": 2,
+   "wyjasnienie": "Nagrodę z chemii otrzymała w 1911 r."
+  },
+  {
+   "pytanie": "Kto jako pierwszy człowiek stanął na Księżycu?",
+   "odpowiedzi": [
+    "Jurij Gagarin",
+    "Neil Armstrong",
+    "Buzz Aldrin",
+    "Michael Collins"
+   ],
+   "poprawna": 1,
+   "wyjasnienie": "Stało się to w lipcu 1969 r. podczas misji Apollo 11."
+  },
+  {
+   "pytanie": "Jaką jednostką mierzy się opór elektryczny?",
+   "odpowiedzi": [
+    "Omem",
+    "Woltem",
+    "Amperem",
+    "Watem"
+   ],
+   "poprawna": 0,
+   "wyjasnienie": "Nazwa pochodzi od niemieckiego fizyka Georga Ohma."
+  },
+  {
+   "pytanie": "Kto odkrył penicylinę?",
+   "odpowiedzi": [
+    "Louis Pasteur",
+    "Robert Koch",
+    "Edward Jenner",
+    "Alexander Fleming"
+   ],
+   "poprawna": 3,
+   "wyjasnienie": "Zauważył w 1928 r., że pleśń zabija bakterie."
+  },
+  {
+   "pytanie": "Która planeta jest najbliżej Słońca?",
+   "odpowiedzi": [
+    "Wenus",
+    "Mars",
+    "Merkury",
+    "Ziemia"
+   ],
+   "poprawna": 2,
+   "wyjasnienie": "Mimo to gorętsza jest Wenus, bo ma gęstą atmosferę."
+  },
+  {
+   "pytanie": "Co mierzy sejsmograf?",
+   "odpowiedzi": [
+    "Ciśnienie powietrza",
+    "Drgania ziemi",
+    "Wilgotność",
+    "Siłę wiatru"
+   ],
+   "poprawna": 1,
+   "wyjasnienie": "Używa się go do badania trzęsień ziemi."
+  },
+  {
+   "pytanie": "Ile wynosi suma kątów trójkąta na płaszczyźnie?",
+   "odpowiedzi": [
+    "180 stopni",
+    "90 stopni",
+    "270 stopni",
+    "360 stopni"
+   ],
+   "poprawna": 0,
+   "wyjasnienie": "360 stopni to suma kątów czworokąta."
+  },
+  {
+   "pytanie": "Jak nazywa się przemiana cieczy w gaz?",
+   "odpowiedzi": [
+    "Skraplanie",
+    "Topnienie",
+    "Krzepnięcie",
+    "Parowanie"
+   ],
+   "poprawna": 3,
+   "wyjasnienie": "Skraplanie to przemiana odwrotna."
+  },
+  {
+   "pytanie": "Kto ogłosił ogólną teorię względności?",
+   "odpowiedzi": [
+    "Niels Bohr",
+    "Max Planck",
+    "Albert Einstein",
+    "Isaac Newton"
+   ],
+   "poprawna": 2,
+   "wyjasnienie": "Było to w 1915 r."
+  }
+ ]
+}
