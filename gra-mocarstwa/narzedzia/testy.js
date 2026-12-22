@@ -127,7 +127,10 @@ function usterki(stan) {
 function spojny(stan) { const u = usterki(stan); if (u.length) console.log('      usterki: ' + u.slice(0, 5).join(' | ')); return u.length === 0; }
 // gra jednego człowieka: wybiera zestaw i zaczyna pierwszą turę
 function gra(kto, ziarno = 5, scenariusz = '2026') {
-  const s = M.nowaGra({ scenariusz, gracze: [].concat(kto), ziarno });
+  // Partie testowe losują karty ze starej talii (2 × plusy, 2 × mieszane, 1 × minusy): sytuacje w testach są dostrojone do tych losowań.
+  // Talię gry (ZASADY.karty.sklad – od 21.12.2026: 2 × plusy, 3 × mieszane) sprawdzają osobne testy w części 1.
+  const sklad = M.ZASADY.karty.sklad; M.ZASADY.karty.sklad = ['plusy', 'plusy', 'mieszana', 'mieszana', 'minusy'];
+  let s; try { s = M.nowaGra({ scenariusz, gracze: [].concat(kto), ziarno }); } finally { M.ZASADY.karty.sklad = sklad; }
   for (const n of [].concat(kto)) M.akcja(s, n, { typ: 'wybierzZestaw', i: 0 });
   M.dalej(s);
   return s;
@@ -162,12 +165,12 @@ naglowek('1. Start gry i państwa');
   ok('1936: Związek Południowej Afryki ma bonusy i zdolność RPA', (() => { const g = M.nowaGra({ scenariusz: '1936', gracze: [], ziarno: 3 }); return g.narody['560'].zdolnosc === 'platyna' && g.narody['560'].stale.wojsko > 0 && Object.values(g.narody).filter(x => x.zdolnosc).length === 22; })());
   ok('równy start: ten sam skarb i zapasy, brak sojuszy i wojen', N.every(x => x.skarb === N[0].skarb && x.sur.ropa === N[0].sur.ropa) && !s.wojny.length && !s.sojusze.length);
   ok('pięć zakrytych kart: same plusy, mieszane albo same minusy', (() => { const g = M.nowaGra({ scenariusz: '2026', gracze: ['POL'], ziarno: 1 }).narody.POL.zestawy; return g.length === 5 && g.every(z => z.ukryty && ['plusy', 'mieszana', 'minusy'].includes(z.typ)); })());
-  ok('skład kart zawsze ten sam: 2 × same plusy, 2 × mieszane, 1 × same minusy (kolejność losowa)', (() => { const kol = new Set(); for (let z = 1; z <= 30; z++) { const g = M.nowaGra({ scenariusz: '2026', gracze: ['POL'], ziarno: z }).narody.POL.zestawy, ile = x => g.filter(k => k.typ === x).length;
-    if (ile('plusy') !== 2 || ile('mieszana') !== 2 || ile('minusy') !== 1) return false; kol.add(g.map(k => k.typ).join()); } return kol.size > 3; })());
+  ok('skład kart zawsze ten sam: 2 × same plusy, 3 × mieszane, bez kart z samymi minusami (kolejność losowa)', (() => { const kol = new Set(); for (let z = 1; z <= 30; z++) { const g = M.nowaGra({ scenariusz: '2026', gracze: ['POL'], ziarno: z }).narody.POL.zestawy, ile = x => g.filter(k => k.typ === x).length;
+    if (ile('plusy') !== 2 || ile('mieszana') !== 3 || ile('minusy') !== 0) return false; kol.add(g.map(k => k.typ).join()); } return kol.size > 3; })());
   { const dobry = (k, v) => (M.DZIALY[k].minus ? v < 0 : v > 0), zly = (k, v) => (M.DZIALY[k].minus ? v > 0 : v < 0), karty = [];
     for (let z = 1; z <= 40; z++) karty.push(...M.nowaGra({ scenariusz: '2026', gracze: ['POL'], ziarno: z }).narody.POL.zestawy);
     const typ = z => { const e = Object.entries(z.b); return { plus: e.some(([k, v]) => dobry(k, v)), minus: e.some(([k, v]) => zly(k, v)) }; };
-    ok(`karta „same plusy” nie ma minusów, „same minusy” – plusów, mieszana ma jedno i drugie (${karty.length} kart)`, karty.every(z => (z.typ === 'plusy' ? !typ(z).minus && typ(z).plus : z.typ === 'minusy' ? !typ(z).plus && typ(z).minus : typ(z).plus && typ(z).minus)) && ['plusy', 'mieszana', 'minusy'].every(x => karty.some(z => z.typ === x))); }
+    ok(`karta „same plusy” nie ma minusów, mieszana ma plusy i minusy, kart „same minusy” nie ma (${karty.length} kart)`, karty.every(z => (z.typ === 'plusy' ? !typ(z).minus && typ(z).plus : z.typ === 'minusy' ? !typ(z).plus && typ(z).minus : typ(z).plus && typ(z).minus)) && ['plusy', 'mieszana'].every(x => karty.some(z => z.typ === x)) && !karty.some(z => z.typ === 'minusy')); }
   { const g = M.nowaGra({ scenariusz: '2026', gracze: ['POL'], ziarno: 1 }), X = g.narody.POL; M.akcja(g, 'POL', { typ: 'wybierzZestaw', i: 2 });
     ok('po wyborze odsłaniają się wszystkie karty (wiadomo, którą wybrano)', !X.zestawy && X.odkryte && X.odkryte.karty.length === 5 && X.odkryte.wybrana === 2 && X.odkryte.karty.every(k => k.b && k.typ)); }
   ok('stan świeżej gry jest spójny', spojny(s));
@@ -263,7 +266,7 @@ naglowek('3. Kontrakty surowcowe, sprzedaż i bank złota');
     g.kryzys = { typ: 'kryzysNaftowy', do: g.runda + 3 };
     ok('kryzys naftowy: ropa w nowych kontraktach i na czarnym rynku droższa o 60%', blisko(cena(g).cena, c0 * 1.6, 0.011) && blisko(M.cenaCzarnegoRynku(g, 'POL', 'ropa'), M.SUROWCE.ropa.cena * K.czarny.cena * 1.6, 0.011) && blisko(M.cenaKontraktu(g, 'POL', 'ZAF', 'wegiel', 4).cena, M.cenaKontraktu(s, 'POL', 'ZAF', 'wegiel', 4).cena, 0.001));
     g.kryzys = null; g.satelity.push({ s: 'IRQ', p: 'POL', od: 1 }); ustawRelacje(g, 'POL', 'IRQ', -60);
-    ok('państwo satelickie nie odmawia patronowi i sprzedaje mu 25% taniej', !cena(g).odmowa && blisko(cena(g).cena, c0 * 1.15 * (1 - K.rabatSatelity), 0.011));
+    ok('państwo satelickie nie odmawia patronowi i sprzedaje mu 25% taniej', !cena(g).odmowa && blisko(cena(g).cena, Math.max(c0 * 1.15 * (1 - K.rabatSatelity), M.cenaSprzedazy(g, 'POL', 'ropa') + 0.05 * M.SUROWCE.ropa.cena), 0.011));   // nie taniej niż sprzedaż + 5%
     g.umowy.push({ a: 'POL', b: 'IRQ', od: 1 }); ustawRelacje(g, 'POL', 'IRQ', 100);
     ok('kontraktu nie da się od razu odsprzedać z zyskiem (nawet przy wszystkich zniżkach naraz)', Object.keys(M.SUROWCE).every(x => oferty.filter(o => o.s === x).every(o => { const k2 = kopia(g); k2.satelity.push({ s: o.od, p: 'POL', od: 1 }); k2.umowy.push({ a: 'POL', b: o.od, od: 1 }); ustawRelacje(k2, 'POL', o.od, 100); return M.cenaKontraktu(k2, 'POL', o.od, x, 12).cena > M.cenaSprzedazy(k2, 'POL', x); })));
   }

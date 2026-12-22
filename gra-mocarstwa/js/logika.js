@@ -431,7 +431,7 @@
     // bonusy przed grą
     // karty bonusów: rodzaje pięciu zakrytych kart (kolejność losowa): same plusy / plusy i minusy / same minusy
     // (wartości w krokach działów; gospodarka: 1 krok = 2 firmy na start, korupcja i wpływy = afery i obce siatki w budynkach)
-    karty: { sklad: ['plusy', 'plusy', 'mieszana', 'mieszana', 'minusy'] },   // pięć kart w losowej kolejności
+    karty: { sklad: ['plusy', 'plusy', 'mieszana', 'mieszana', 'mieszana'] },   // pięć kart w losowej kolejności: 2 × same plusy, 3 × mieszane (decyzja z 21.12.2026 – bez karty „same minusy”)
     // start gospodarki: każde państwo dostaje tyle firm i warsztatów na danym poziomie (rozstawionych na swoich ziemiach)
     gospodarka: { firmy: 8, warsztaty: 2, poziom: 2, firmyZaKrok: 2 },
     // poziom trudności (wybierany przy starcie): agresja = mnożnik skłonności komputera do wojen, ultimatum i operacji;
@@ -556,7 +556,7 @@
     // przetworstwo: gdy co najmniej „prog” zużywanych surowców przychodzi z kontraktów, firmy dają +pkb PKB;
     // zdobyte = wielkość złoża (0–5), gdy mocarstwo bez złoża zdobędzie terytorium eksportera
     zloza: { z5: [0, 0, 0, 1, 2, 3], mnoznik: [0.75, 1, 1.25, 1.5], nazwy: ['ubogie', 'małe', 'średnie', 'ogromne'], wyczerpanie: 80,
-             cenaKopalni: [0.6, 0.8, 1, 1], importUbogie: 0.1, przetworstwo: { prog: 0.5, pkb: 0.1 }, zdobyte: 3 },
+             cenaKopalni: [0.6, 0.8, 1, 1], importUbogie: 0.25, przetworstwo: { prog: 0.5, pkb: 0.1 }, zdobyte: 3 },
     // kontrakty surowcowe (zamiast kart): państwo-eksporter sprzedaje co turę stałą ilość surowca po cenie ustalonej przy podpisaniu
     kontrakty: {
       // łączna podaż surowca u zwykłych państw = liczba mocarstw w scenariuszu × tyle jednostek na turę (× mnoznik);

@@ -380,7 +380,7 @@
         : !jawne ? `<div class="wyciszony">Budynki i zatrudnienie – tylko ze zwiadu budynków.</div>`
         : `<div>Budynki w mieście: <b>${z.zajete}</b>/${z.miejsca} · pracuje ${M.liczba(z.pracuje, 0)} tys., wolnych rąk ${M.liczba(z.wolni, 0)} tys.${z.stoi ? ` · <span class="czerwony">${z.stoi} stoi bez ludzi</span>` : ''}</div>`}
       ${m.um ? `<div>Umocnienia: poziom ${m.um} (obrona przy szturmie +${Math.round(m.um * R.umocnienia.obrona * 100)}%)</div>` : ''}
-      ${m.morze ? `<div class="wyciszony">Nad morzem – port od poziomu miasta ${M.BUDYNKI.port.minMiasto}.</div>` : ''}
+      ${m.morze && m.kto === ja ? `<div class="wyciszony">Nad morzem – port od poziomu miasta ${M.BUDYNKI.port.minMiasto}.</div>` : ''}
       ${m.okr ? `<div class="czerwony">🔥 W okrążeniu – wojska: ${nazwa(m.okr.zw)} (od tury ${m.okr.od}).${m.okr.glod ? ` Głód: ${m.okr.glod} ${m.okr.glod === 1 ? 'tura' : 'tury'}, obrona −${Math.round((1 - Math.pow(1 - R.oblezenie.oslabienie, m.okr.glod)) * 100)}%.` : ' Broni się z własnych zapasów.'}</div>` : ''}
       <div class="wyciszony">${esc(M.nazwaT(stan, m.t))}</div>
       ${m.za > 0 ? '' : `<div class="oz-przyciski"><button class="maly" data-mapa="miasto:${m.id}">🏙️ Widok miasta</button>${szturm ? `<button class="maly wojna" data-mapa="szturm:${m.id}">🏰 Szturm · szansa ${Math.round(M.szansaSzturmu(stan, ja, m) * 100)}%</button>` : ''}</div>`}`;

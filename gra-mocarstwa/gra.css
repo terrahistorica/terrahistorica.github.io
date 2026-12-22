@@ -422,7 +422,7 @@ body:not(:has(#okno)) .komunikaty { bottom: max(106px, var(--dol)); }
 .zad-rywale b { color: var(--zloty); }
 .komunikat.zadanie { border-color: #6b5a1e; color: #f5d98a; font-weight: 600; }
 .dziennik .wpis.zadanie { color: var(--zloty); background: transparent; border-radius: 0; border-inline-end: 0; border-bottom: 0; }
-@media (max-width: 900px) { .zad-male { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 1100px) { .zad-male { grid-template-columns: 1fr 1fr; } }
 
 /* ---- wojska ---- */
 .rodzaje-wojsk { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
@@ -480,7 +480,7 @@ body:not(:has(#okno)) .komunikaty { bottom: max(106px, var(--dol)); }
   .okno .tabela td { white-space: normal !important; }
   .okno .ranking td { white-space: nowrap !important; }
 }
-@media (max-width: 900px), (max-height: 530px) {
+@media (max-width: 1100px), (max-height: 530px) {
   :root { --odstep: 8px; --dol: calc(80px + env(safe-area-inset-bottom)); }
   .metryki { min-height: 52px; padding-block: 3px; }
   #rozkazy { bottom: env(safe-area-inset-bottom); width: 100%; padding: 4px; border-radius: 0; }
@@ -656,7 +656,7 @@ td .opis .znacznik { margin: 2px 4px 0 0; }
 .skala-mala { display: block; position: relative; height: 4px; margin-top: 5px; border-radius: 3px; background: linear-gradient(90deg, #ae4c52,#62404c 49.8%,#bbccda 50%,#24565c 50.2%,#36ab83); }
 .skala-mala::after { content: ''; position: absolute; top: 50%; left: var(--postep); width: 7px; height: 7px; transform: translate(-50%,-50%) rotate(45deg); background: var(--zloty); }
 @media (max-width: 1200px) { .wojny-panel { width: 290px; } }
-@media (max-width: 900px), (max-height: 530px) {
+@media (max-width: 1100px), (max-height: 530px) {
   .wojny-panel { top: calc(var(--panel-top) + 56px); width: min(300px, 100vw - 16px); max-height: calc(100dvh - var(--panel-top) - var(--dol) - 140px); }
 }
 
@@ -724,30 +724,53 @@ tr.operacje-sprzetu ul { margin: 2px 0 0 18px; padding: 0; }
 .miasto-znak { width: 16px; height: 16px; border-radius: 50%; background: var(--kolor); border: 2px solid #0c0f1f; flex: none; }
 .probka-miasta { width: 14px; height: 14px; margin: 0 5px; border-radius: 50%; background: #f3cc87; border: 2px solid #0c0f1f; flex: none; }
 .probka-kolei { width: 24px; height: 0; border-top: 2px dashed #f3cc87; box-shadow: 0 0 0 2px #0b1020b0; flex: none; }
-/* widok miasta (wersja 18): grafika miasta na cały ekran, budynki na placach, pasek budynków spoza miasta, podsumowanie po prawej */
-.okno.miasto-okno { width: 99vw; max-width: none; height: 98dvh; display: flex; flex-direction: column; padding: 14px 18px; }
-.okno.miasto-okno > h2 { margin-bottom: 10px; padding-bottom: 10px; }
-.okno.miasto-okno .stopka { margin-top: 10px; }
-.miasto-widok { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 14px; }
-.miasto-plan { position: relative; min-height: 0; display: flex; flex-direction: column; gap: 8px; }
-.miasto-scena-pole { flex: 1; min-height: 0; container-type: size; display: grid; place-items: center; }
-.miasto-scena { position: relative; width: min(100cqw, 100cqh * 16 / 9); border-radius: 12px; overflow: hidden; border: 1px solid var(--metal); box-shadow: 0 10px 30px #01081199; user-select: none; }
-.miasto-scena > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: fill; pointer-events: none; }
-.plac { position: absolute; container-type: size; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2%; border-radius: 6px; transition: background-color .15s, box-shadow .15s; }
-.plac-znak svg { width: 52cqmin; height: 52cqmin; filter: drop-shadow(0 4px 6px #000a); }
-.plac small { max-width: 96%; padding: 1px 7px; border-radius: 99px; background: #08131fd9; color: #f3f2ea; font-size: clamp(9px, 11cqmin, 13px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* widok miasta (wersja 18): cała grafika miasta na całe okno, budynki (grafiki) na placach z żółtymi narożnikami,
+   pasek budynków spoza miasta na dole, panel „📋 Miasto” i karta budynku nad grafiką */
+.okno.miasto-okno { width: 99vw; max-width: none; height: 98dvh; display: flex; flex-direction: column; padding: 10px 14px 12px; }
+.okno.miasto-okno > h2 { margin: 0 44px 6px 0; padding-bottom: 6px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.miasto-chipy { display: inline-flex; flex-wrap: wrap; gap: 5px 7px; font: 500 13.5px/1.3 "DM Sans", system-ui, "Segoe UI", sans-serif; letter-spacing: 0; color: var(--text); }
+.miasto-chipy > span { padding: 3px 11px; border-radius: 99px; background: #0b1726; border: 1px solid var(--border); }
+.miasto-chipy b { font-weight: 700; color: var(--zloty); }
+.miasto-pasek-gorny { position: absolute; top: 10px; right: 58px; display: flex; gap: 6px; z-index: 3; }
+.miasto-pasek-gorny .wcisniety { box-shadow: inset 0 0 0 2px var(--zloty); }
+/* grafika po lewej, panel informacyjny o mieście zawsze widoczny po prawej (320 px) */
+.miasto-widok { position: relative; flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) 320px; grid-template-rows: minmax(0, 1fr) auto; gap: 6px 10px; }
+.miasto-widok > .miasto-scena-pole { grid-column: 1; grid-row: 1; }
+.miasto-widok > .miasto-poza, .miasto-widok > div:nth-child(2) { grid-column: 1; grid-row: 2; }
+.miasto-widok > .miasto-bok { grid-column: 2; grid-row: 1 / span 2; }
+.miasto-scena-pole { min-height: 0; container-type: size; display: grid; place-items: center; background: #050b12; border-radius: 12px; }
+.miasto-scena { position: relative; width: min(100cqw, 100cqh * var(--prop)); aspect-ratio: var(--prop); border-radius: 10px; overflow: hidden; user-select: none; }
+.miasto-scena > .miasto-tlo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: fill; pointer-events: none; }
+.plac { position: absolute; container-type: size; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; border-radius: 4px; transition: background-color .15s, box-shadow .15s; }
+/* grafika budynku: stoi na dolnym brzegu placu, wysokość ok. 125% placu (wystaje w górę jak w rzucie z ukosa), nie szersza niż plac */
+.bud-obraz { position: absolute; left: 50%; bottom: 3%; height: min(125cqh, 96cqw / var(--prop)); width: auto; transform: translateX(-50%); pointer-events: none;
+  filter: drop-shadow(0 6px 5px #000b); transition: filter .15s, transform .15s; }
+/* plac portu (mapy miast nad morzem): szeroki plac na molo – lądowa część portu duża (do 170% wysokości i 98% szerokości placu – te same liczby w widokMiasta);
+   statek odcięty od grafiki portu pływa osobno w wodzie pod molem (.statek) */
+.plac-portu .bud-obraz { height: min(170cqh, 98cqw / var(--prop)); bottom: 2%; }
+.miasto-scena > .statek { position: absolute; height: auto; pointer-events: none; filter: drop-shadow(0 3px 3px #0008); }
+.bud-symbol { position: absolute; inset: 0; display: grid; place-items: center; pointer-events: none; }
+.bud-symbol svg { width: 62cqmin; height: 62cqmin; filter: drop-shadow(0 4px 6px #000a); }
+.plac small { position: absolute; bottom: -2px; max-width: 110%; padding: 1px 7px; border-radius: 99px; background: #08131fe6; color: #f3f2ea; font-size: clamp(9px, 10cqmin, 13px);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; opacity: 0; transition: opacity .15s; z-index: 1; }
+.plac:hover small, .plac.budowa small { opacity: 1; }
+.plac-poz { position: absolute; top: -4%; right: 4%; min-width: 1.6em; padding: 0 5px; border-radius: 99px; background: #0b1726ee; border: 1.5px solid var(--zloty); color: var(--zloty);
+  font: 700 clamp(10px, 12cqmin, 15px)/1.45 inherit; text-align: center; z-index: 1; }
+.plac-stan { position: absolute; top: -4%; left: 4%; font-size: clamp(12px, 15cqmin, 20px); z-index: 1; filter: drop-shadow(0 1px 2px #000); }
 .plac.plan-budynek { cursor: pointer; }
-.plac.plan-budynek:hover { background: #f3cc8726; box-shadow: inset 0 0 0 2px #f3cc87; }
-.plac.stoi .plac-znak, .plac.sab .plac-znak { opacity: .45; }
-.plac.sab small { color: #ff958c; }
-.plac.budowa .plac-znak { opacity: .55; }
-.plac.budowa { background: repeating-linear-gradient(135deg, #f3cc8722 0 10px, transparent 10px 20px); }
-.plac.pusty > span { font-size: 34cqmin; color: #ffffffb0; text-shadow: 0 2px 6px #000; }
+.plac.plan-budynek:hover .bud-obraz { filter: drop-shadow(0 0 6px #f3cc87) drop-shadow(0 6px 5px #000b); transform: translateX(-50%) translateY(-2%); }
+.plac.plan-budynek:hover { background: #f3cc871f; }
+.plac.stoi .bud-obraz, .plac.stoi .bud-symbol { filter: grayscale(.7) brightness(.75) drop-shadow(0 6px 5px #000b); }
+.plac.sab .bud-obraz, .plac.sab .bud-symbol { filter: grayscale(1) brightness(.55) sepia(.4) drop-shadow(0 6px 5px #000b); }
+.plac.budowa { background: repeating-linear-gradient(135deg, #f3cc8730 0 10px, transparent 10px 20px); }
+.plac.budowa .bud-obraz, .plac.budowa .bud-symbol { opacity: .45; filter: grayscale(.6); }
+.plac.pusty { justify-content: center; }
+.plac.pusty > span { font-size: 34cqmin; color: #ffffffb0; text-shadow: 0 2px 6px #000; opacity: 0; transition: opacity .15s; }
 .plac.pusty[data-pusty] { cursor: pointer; }
 .plac.pusty[data-pusty]:hover { background: #77deb12e; box-shadow: inset 0 0 0 2px #77deb1; }
-.plac.pusty:not([data-pusty]) > span { display: none; }
-.plac.nieznany > span { display: block !important; }
-/* poziom bez własnej grafiki: rysowany plan w tym samym stylu (place z żółtymi narożnikami) */
+.plac.pusty[data-pusty]:hover > span, .plac.nieznany > span { opacity: 1; }
+.plac.pusty:not([data-pusty]):not(.nieznany) > span { display: none; }
+/* poziom bez grafiki: rysowany plan w tym samym stylu (place z żółtymi narożnikami) */
 .miasto-scena.rysowana { display: grid; gap: 3.5%; padding: 4% 5%; background: #4b535d linear-gradient(#ffffff0d 2px, transparent 2px) 0 0 / 100% 12%; }
 .miasto-scena.rysowana.noc { background-color: #1d2533; }
 .miasto-scena.rysowana .plac { position: relative; inset: auto; --z: #e8c33a;
@@ -757,23 +780,44 @@ tr.operacje-sprzetu ul { margin: 2px 0 0 18px; padding: 0; }
     linear-gradient(var(--z), var(--z)) 92% 90% / 14% 3px no-repeat, linear-gradient(var(--z), var(--z)) 92% 90% / 3px 18% no-repeat, #a3a8ad;
   border: 2px solid #6d737a; }
 .miasto-scena.rysowana.noc .plac { background-color: #59616e; border-color: #3b424d; }
-.miasto-poza { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; padding: 7px 12px; background: #040e184d; border: 1px solid var(--border); border-radius: 10px; font-size: 12.5px; }
-.poza-bud { display: inline-flex; align-items: center; gap: 2px; cursor: help; }
+.miasto-poza { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; padding: 5px 12px; background: #040e184d; border: 1px solid var(--border); border-radius: 10px; font-size: 12.5px; }
+.poza-bud { display: inline-flex; align-items: center; gap: 2px; cursor: pointer; }
+.poza-bud.budowa { cursor: help; }
 .poza-bud small { color: var(--muted); }
 .poza-bud.budowa svg { opacity: .55; }
-.plan-budynek:hover svg { filter: drop-shadow(0 0 6px #f3cc87); }
-.plan-dymek { position: absolute; z-index: 5; max-width: 230px; background: #0c1928f5; border: 1px solid var(--border); border-radius: 8px; padding: 6px 9px; font-size: 12.5px; pointer-events: none; }
-.miasto-bok { overflow: auto; font-size: 13.5px; display: flex; flex-direction: column; gap: 4px; padding-right: 4px; }
+.poza-bud.plan-budynek:hover svg { filter: drop-shadow(0 0 6px #f3cc87); }
+.plan-dymek { position: absolute; z-index: 60; max-width: 240px; background: #0c1928f5; border: 1px solid var(--border); border-radius: 8px; padding: 6px 9px; font-size: 12.5px; pointer-events: none; }
+/* panel informacyjny o mieście – stała kolumna po prawej */
+.miasto-bok { min-height: 0; overflow: auto; font-size: 13.5px; display: flex; flex-direction: column; gap: 4px;
+  padding: 12px 14px; background: #0a1522f2; border: 1px solid var(--border); border-radius: 12px; }
 .miasto-wiersz { display: flex; justify-content: space-between; gap: 8px; }
 .miasto-wiersz span { color: var(--muted); }
 .miasto-pasek { height: 6px; border-radius: 3px; background: var(--panel-2); overflow: hidden; margin-bottom: 4px; }
 .miasto-pasek span { display: block; height: 100%; background: var(--zloty); }
 .miasto-lista > div { padding: 2px 0; }
-.miasto-przyciski { margin-top: 10px; display: flex; flex-direction: column; gap: 4px; align-items: flex-start; }
-@media (max-width: 900px) {
+.miasto-przyciski { margin-top: 10px; display: flex; flex-direction: column; gap: 6px; align-items: stretch; }
+.miasto-przyciski .koszt-blok { margin-bottom: 4px; }
+/* karta budynku */
+.bud-karta { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 55; width: min(620px, 94%); max-height: 92%; overflow: auto;
+  display: grid; grid-template-columns: 190px 1fr; gap: 16px; padding: 16px 18px; background: #0a1522f7; border: 1px solid var(--zloty); border-radius: 14px; box-shadow: 0 16px 40px #000c; font-size: 13.5px; }
+.bud-karta[hidden] { display: none; }
+.bud-karta h3 { margin: 0 26px 8px 0; font-size: 18px; }
+.bud-karta-obraz { display: grid; place-items: center; border-radius: 10px; background: radial-gradient(circle at 50% 60%, #6f8aa555, transparent 70%); padding: 8px; }
+.bud-karta-obraz.noc { background: radial-gradient(circle at 50% 60%, #f3cc8730, transparent 70%); }
+.bud-karta-obraz img { width: 100%; height: auto; max-height: 220px; object-fit: contain; filter: drop-shadow(0 8px 8px #000a); }
+.bud-karta-tresc { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.bud-efekt { margin-top: 4px; line-height: 1.35; }
+.bud-akcje { margin-top: 10px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+.zamknij-karte { position: absolute; top: 8px; right: 10px; background: none; border: 0; color: var(--muted); font-size: 18px; cursor: pointer; padding: 2px 6px; }
+.zamknij-karte:hover { color: var(--tekst, #fff); }
+@media (max-width: 1100px) {
   .okno.miasto-okno { height: auto; }
-  .miasto-widok { grid-template-columns: 1fr; }
+  .miasto-pasek-gorny { position: static; margin-bottom: 6px; }
   .miasto-scena-pole { flex: none; height: 56vw; }
+  .miasto-widok { grid-template-columns: 1fr; grid-template-rows: auto; }
+  .miasto-widok > * { grid-column: 1 !important; grid-row: auto !important; }
+  .bud-karta { position: fixed; grid-template-columns: 1fr; }
+  .bud-karta-obraz img { max-height: 140px; width: auto; }
 }
 
 /* ---- Porządek okien (wersja 18, etap 4) – odstępy, skrócone opisy, menu „⋯ Więcej”; kolory i czcionki bez zmian ---- */
@@ -813,3 +857,72 @@ details.wiecej > summary:hover, details.wiecej[open] > summary { border-color: v
 .wiecej-menu div + small { margin-top: 12px; padding-top: 10px; border-top: 1px solid #ffffff14; }
 .tabela td.akcje .wiecej-menu button { margin: 0; }
 .tabela td .opis { line-height: 1.4; }
+
+/* ---- Pytania „Tak / Anuluj” (zamiast okienek confirm przeglądarki) – funkcja pytaj() w interfejs.js ---- */
+.tlo-pytania { position: fixed; inset: 0; z-index: 9000; display: grid; place-items: center; padding: 16px; background: #020c19b8; backdrop-filter: blur(3px); animation: pytanie-tlo .15s ease-out; }
+.pytanie { width: min(470px, 100%); max-height: 90dvh; overflow: auto; padding: 22px 24px 18px; border-radius: 14px; border: 1px solid var(--metal);
+  background: linear-gradient(150deg, #1b3349, var(--panel) 45%); box-shadow: var(--cien), 0 24px 80px #010811cc; animation: pytanie-wejscie .18s ease-out; }
+.pytanie.grozne { border-color: #6b2b35; background: linear-gradient(150deg, #3a1d27, var(--panel) 45%); }
+.pytanie h3 { display: flex; align-items: flex-start; gap: 12px; margin: 0; font: bold 21px/1.3 var(--szeryf); color: var(--text); }
+.pytanie-ikona { flex: none; display: grid; place-items: center; width: 42px; height: 42px; margin-top: -4px; border-radius: 50%; font-size: 21px; line-height: 1;
+  background: #f3cc8722; border: 1px solid #f3cc8766; }
+.pytanie.grozne .pytanie-ikona { background: #ff6b6b1f; border-color: #ff6b6b66; }
+.pytanie-opis { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--border); color: var(--muted); font-size: 14px; line-height: 1.5; }
+.pytanie-opis p { margin: 0 0 8px; }
+.pytanie-opis p:last-child { margin-bottom: 0; }
+.pytanie-przyciski { display: flex; justify-content: flex-end; gap: 10px; margin-top: 18px; }
+.pytanie-przyciski button { min-width: 110px; padding: 9px 18px; border-radius: 10px; font-weight: 600; }
+.pytanie-przyciski button:focus-visible { outline: 2px solid var(--zloty); outline-offset: 2px; }
+button.wojna.mocna { background: #8e2a37; border-color: #c2414f; color: #fff; }
+button.wojna.mocna:hover:not(:disabled) { background: #a8323f; border-color: #ff8a8a; }
+@keyframes pytanie-tlo { from { opacity: 0; } }
+@keyframes pytanie-wejscie { from { opacity: 0; transform: translateY(8px) scale(.97); } }
+@media (prefers-reduced-motion: reduce) { .tlo-pytania, .pytanie { animation: none; } }
+
+/* ===== Przyciski miasta – większe i wyraźniejsze ===== */
+button.przycisk-miasta { padding: 7px 14px; font-size: 13.5px; font-weight: 600; border-radius: 10px; letter-spacing: .01em;
+  background: linear-gradient(180deg, #1a3149, #12243a); border-color: #3e5872; box-shadow: 0 2px 6px #0007, inset 0 1px 0 #ffffff12; }
+button.przycisk-miasta:hover:not(:disabled) { background: linear-gradient(180deg, #23405e, #183049); border-color: var(--zloty); }
+button.przycisk-miasta.glowny { background: linear-gradient(180deg, #f6d79b, #e3b665); color: #1b1408; border-color: #f3cc87; }
+button.przycisk-miasta.glowny:hover:not(:disabled) { background: linear-gradient(180deg, #ffe7b8, #f0c67a); }
+button.przycisk-miasta.wojna { background: linear-gradient(180deg, #3a1820, #2a1118); border-color: #6b2b35; color: #ffc2c2; }
+.miasto-pasek-gorny button.przycisk-miasta { padding: 6px 14px; }
+.akcje-miasta { min-width: 300px; }
+.przyciski-miasta { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
+.koszty-miasta { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px; margin-top: 6px; }
+th.srodek { text-align: center; }
+/* przycisk „Widok miasta” w dymkach mapy */
+.oz-przyciski button[data-mapa^="miasto:"] { padding: 6px 14px; font-size: 13px; font-weight: 600; border-radius: 10px; background: linear-gradient(180deg, #f6d79b, #e3b665); color: #1b1408; border-color: #f3cc87; }
+.oz-przyciski button[data-mapa^="miasto:"]:hover { background: linear-gradient(180deg, #ffe7b8, #f0c67a); }
+
+/* ===== Koszt z etykietą: dwie wyśrodkowane linijki („Rozbudowa:” / koszt) ===== */
+.koszt-blok { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 1px; font-size: 12.5px; line-height: 1.35; }
+.koszt-blok > b { font-weight: 700; color: var(--text); }
+.koszt-blok > span { display: inline-flex; flex-wrap: wrap; justify-content: center; gap: 2px 8px; }
+.koszt-blok > small { color: var(--muted); font-size: 11.5px; }
+.koszt-z-przyciskiem { display: inline-flex; align-items: center; gap: 8px 14px; flex-wrap: wrap; margin-top: 6px; }
+td.akcje .koszt-blok { margin-top: 4px; }
+
+/* ===== Przycisk „📄 Dane” i okno danych na cały ekran ===== */
+.nazwa-dane { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 6px; }
+button.przycisk-dane { margin-left: 4px; padding: 2px 9px; font-size: 11.5px; border-radius: 99px; color: var(--zloty); border-color: #5c4d2e; background: #1a170f; }
+button.przycisk-dane:hover:not(:disabled) { background: #2a2416; border-color: var(--zloty); }
+.tlo-danych { position: fixed; inset: 0; z-index: 3000; background: #02070dcc; backdrop-filter: blur(3px); display: grid; place-items: stretch; padding: 1.5vh 1vw; animation: dane-wejscie .15s ease-out; }
+.dane-okno { display: flex; flex-direction: column; min-height: 0; background: var(--panel); border: 1px solid var(--zloty); border-radius: 14px; box-shadow: 0 20px 60px #000c; overflow: hidden; }
+.dane-naglowek { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 22px; border-bottom: 1px solid var(--border); background: #0a1522; }
+.dane-naglowek h2 { margin: 0; font-size: 22px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.dane-naglowek h2 small { font: 400 14px "DM Sans", system-ui, sans-serif; }
+.dane-naglowek button { padding: 7px 16px; font-size: 14px; }
+.dane-tresc { overflow: auto; padding: 18px 26px 26px; display: flex; flex-direction: column; gap: 16px; font-size: 14.5px; }
+.dane-tresc p { margin: 0; line-height: 1.5; max-width: 1100px; }
+.dane-gora { display: flex; gap: 26px; align-items: flex-start; }
+.dane-gora > div { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 16px; }
+.dane-obraz { width: min(340px, 30vw); height: auto; filter: drop-shadow(0 10px 12px #000a); flex: none; }
+.dane-sekcja h3 { margin: 0 0 8px; font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--zloty); font-family: "DM Sans", system-ui, sans-serif; }
+.dane-wiersz { display: flex; justify-content: space-between; gap: 16px; padding: 5px 0; border-bottom: 1px solid #ffffff0d; max-width: 1100px; }
+.dane-wiersz > span { color: var(--muted); }
+.dane-wiersz > b { font-weight: 600; text-align: right; }
+.dane-sekcja .tabela { max-width: 1100px; }
+@keyframes dane-wejscie { from { opacity: 0; } to { opacity: 1; } }
+@media (max-width: 700px) { .dane-gora { flex-direction: column; } .dane-obraz { width: 60vw; } }
+.dane-sekcja .opis { font-size: 14px; }
