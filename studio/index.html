@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Studio Terra Historica</title>
+  <link rel="icon" type="image/png" href="grafika/logo-znak.png">
+  <!-- MUSI być pierwszym skryptem: wyłącza automatyczne odświeżanie Live Servera tylko na tej stronie -->
+  <script src="js/blokada-odswiezania.js"></script>
+  <!-- Edytor kodu: CodeMirror 5.65.21 z CDN jsDelivr (jeden adres = biblioteka + kolorowanie JS/CSS/HTML/JSON/Markdown
+       + szukanie, przejście do wiersza, nawiasy, zwijanie bloków, komentarze) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/combine/npm/codemirror@5.65.21/lib/codemirror.css,npm/codemirror@5.65.21/addon/dialog/dialog.css,npm/codemirror@5.65.21/addon/fold/foldgutter.css">
+  <script src="https://cdn.jsdelivr.net/combine/npm/codemirror@5.65.21/lib/codemirror.js,npm/codemirror@5.65.21/mode/javascript/javascript.js,npm/codemirror@5.65.21/mode/css/css.js,npm/codemirror@5.65.21/mode/xml/xml.js,npm/codemirror@5.65.21/mode/htmlmixed/htmlmixed.js,npm/codemirror@5.65.21/mode/markdown/markdown.js,npm/codemirror@5.65.21/addon/dialog/dialog.js,npm/codemirror@5.65.21/addon/search/searchcursor.js,npm/codemirror@5.65.21/addon/search/search.js,npm/codemirror@5.65.21/addon/search/jump-to-line.js,npm/codemirror@5.65.21/addon/edit/matchbrackets.js,npm/codemirror@5.65.21/addon/edit/closebrackets.js,npm/codemirror@5.65.21/addon/selection/active-line.js,npm/codemirror@5.65.21/addon/comment/comment.js,npm/codemirror@5.65.21/addon/fold/foldcode.js,npm/codemirror@5.65.21/addon/fold/foldgutter.js,npm/codemirror@5.65.21/addon/fold/brace-fold.js,npm/codemirror@5.65.21/addon/fold/xml-fold.js"></script>
+  <!-- Podgląd zmian (diff): jsdiff 5.2.2 z unpkg -->
+  <script src="https://unpkg.com/diff@5.2.2/dist/diff.min.js"></script>
+  <!-- Mapa: Leaflet 1.9.4 i Turf 6.5.0 z unpkg – te same wersje co na mapach projektu -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/@turf/turf@6.5.0/turf.min.js"></script>
+  <!-- Notatki: Markdown → HTML (marked 12.0.2) i czyszczenie HTML z niebezpiecznych elementów (DOMPurify 3.2.4), z unpkg -->
+  <script src="https://unpkg.com/marked@12.0.2/marked.min.js"></script>
+  <script src="https://unpkg.com/dompurify@3.2.4/dist/purify.min.js"></script>
+  <link rel="stylesheet" href="studio.css">
+  <script type="module" src="js/glowny.js"></script>
+</head>
+<body>
+  <!-- Ikony panelu (złote linie, kolor z CSS: currentColor) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-pliki" viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z M14 3v5h5 M9 13h7 M9 17h5"/></symbol>
+      <symbol id="i-mapa" viewBox="0 0 24 24"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z M9 3v15 M15 6v15"/></symbol>
+      <symbol id="i-notatki" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 3v18 M12 8h4 M12 12h4"/></symbol>
+      <symbol id="i-dane" viewBox="0 0 24 24"><path d="M3 20h18 M5 20v-8 M10 20V5 M15 20v-6 M20 20V9"/></symbol>
+      <symbol id="i-zrodla" viewBox="0 0 24 24"><path d="M4 19V5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2a2 2 0 0 0 2 2h13 M8 7h7 M8 11h5"/></symbol>
+      <symbol id="i-quizy" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.4 2.3c-.6.3-.9.8-.9 1.4V14 M12 17.2v.3"/></symbol>
+      <symbol id="i-wymiana" viewBox="0 0 24 24"><path d="M7 4v14 M3 14l4 4 4-4 M17 20V6 M13 10l4-4 4 4"/></symbol>
+      <symbol id="i-zadania" viewBox="0 0 24 24"><path d="M4 6l2 2 3-3 M4 13l2 2 3-3 M12 7h8 M12 14h8 M4 20h16"/></symbol>
+      <symbol id="i-odswiez" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.7 M20 4v5h-5"/></symbol>
+      <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+      <symbol id="i-zwin" viewBox="0 0 24 24"><path d="M14 6l-6 6 6 6 M19 6l-6 6 6 6"/></symbol>
+      <symbol id="i-zewn" viewBox="0 0 24 24"><path d="M14 4h6v6 M20 4l-9 9 M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+      <symbol id="i-dom" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7 M5 10v10h5v-6h4v6h5V10"/></symbol>
+    </defs>
+  </svg>
+
+  <!-- Lewy panel: logo, folder, zakładki studia, mapy projektu, przyciski -->
+  <aside class="nawigacja" id="nawigacja" aria-label="Studio">
+    <div class="nawigacja-logo" title="Studio Terra Historica">
+      <img class="logo-pelne" src="grafika/logo.png" alt="Terra Historica">
+      <img class="logo-maly" src="grafika/logo-znak.png" alt="Terra Historica">
+      <div class="logo-podpis">Studio</div>
+    </div>
+    <div class="pasek-folder" id="pasek-folder" hidden title="Folder projektu, z którym połączone jest studio">
+      <span class="kropka"></span><span id="nazwa-folderu" class="etykieta-nawigacji"></span>
+    </div>
+    <nav class="przelacznik-widoku" id="przelacznik-widoku" hidden aria-label="Widok studia">
+      <div class="nawigacja-grupa">Praca</div>
+      <button type="button" data-widok="pliki" aria-pressed="true" title="Pliki – drzewo plików i edytor kodu (Alt+1)"><svg class="ik" aria-hidden="true"><use href="#i-pliki"/></svg><span class="etykieta-nawigacji">Pliki</span><span class="licznik-nawigacji" id="licznik-pliki" hidden title="Niezapisane pliki"></span></button>
+      <button type="button" data-widok="mapa" aria-pressed="false" title="Mapa lat – granice, punkty, rysunki (Alt+2)"><svg class="ik" aria-hidden="true"><use href="#i-mapa"/></svg><span class="etykieta-nawigacji">Mapa lat</span></button>
+      <button type="button" data-widok="notatki" aria-pressed="false" title="Notatki do lat i państw (Alt+3)"><svg class="ik" aria-hidden="true"><use href="#i-notatki"/></svg><span class="etykieta-nawigacji">Notatki</span><span class="licznik-nawigacji" id="licznik-notatki" hidden title="Notatki do zrobienia"></span></button>
+      <div class="nawigacja-grupa">Narzędzia</div>
+      <button type="button" data-widok="dane" aria-pressed="false" title="Dane – przegląd obiektów roku i kontrola błędów (Alt+4)"><svg class="ik" aria-hidden="true"><use href="#i-dane"/></svg><span class="etykieta-nawigacji">Dane</span></button>
+      <button type="button" data-widok="zrodla" aria-pressed="false" title="Źródła – skąd są dane, pliki źródłowe i PDF-y (Alt+5)"><svg class="ik" aria-hidden="true"><use href="#i-zrodla"/></svg><span class="etykieta-nawigacji">Źródła</span></button>
+      <button type="button" data-widok="quizy" aria-pressed="false" title="Quizy – edytor pytań (Alt+6)"><svg class="ik" aria-hidden="true"><use href="#i-quizy"/></svg><span class="etykieta-nawigacji">Quizy</span></button>
+      <button type="button" data-widok="wymiana" aria-pressed="false" title="Import i eksport – pobieranie danych i obrazu mapy, import punktów z Excela/CSV (Alt+7)"><svg class="ik" aria-hidden="true"><use href="#i-wymiana"/></svg><span class="etykieta-nawigacji">Import i eksport</span></button>
+      <button type="button" data-widok="zadania" aria-pressed="false" title="Zadania – lista rzeczy do zrobienia (Alt+8)"><svg class="ik" aria-hidden="true"><use href="#i-zadania"/></svg><span class="etykieta-nawigacji">Zadania</span><span class="licznik-nawigacji" id="licznik-zadania" hidden></span></button>
+      <div class="nawigacja-grupa">Mapy projektu</div>
+      <a class="link-mapy" data-mapa="mapa-historyczna" href="../mapa-historyczna/index.html" target="_blank" title="Mapa historyczna w nowej karcie – ten sam rok i widok co w studiu"><svg class="ik" aria-hidden="true"><use href="#i-mapa"/></svg><span class="etykieta-nawigacji">Historyczna</span><svg class="ik ik-maly" aria-hidden="true"><use href="#i-zewn"/></svg></a>
+      <a class="link-mapy" data-mapa="mapa-historyczno-gospodarcza" href="../mapa-historyczno-gospodarcza/index.html" target="_blank" title="Mapa historyczno-gospodarcza w nowej karcie – ten sam rok i widok"><svg class="ik" aria-hidden="true"><use href="#i-mapa"/></svg><span class="etykieta-nawigacji">Gospodarcza</span><svg class="ik ik-maly" aria-hidden="true"><use href="#i-zewn"/></svg></a>
+      <a class="link-mapy" data-mapa="mapa-geograficzna" href="../mapa-geograficzna/index.html" target="_blank" title="Mapa geograficzna (2026) w nowej karcie – ten sam widok"><svg class="ik" aria-hidden="true"><use href="#i-mapa"/></svg><span class="etykieta-nawigacji">Geograficzna</span><svg class="ik ik-maly" aria-hidden="true"><use href="#i-zewn"/></svg></a>
+      <a class="link-mapy" href="../index.html" target="_blank" title="Strona główna projektu w nowej karcie"><svg class="ik" aria-hidden="true"><use href="#i-dom"/></svg><span class="etykieta-nawigacji">Strona główna</span><svg class="ik ik-maly" aria-hidden="true"><use href="#i-zewn"/></svg></a>
+    </nav>
+    <div class="nawigacja-dol">
+      <button type="button" id="przycisk-odswiez" hidden title="Wczytaj drzewo plików i notatki od nowa (np. po zmianach w VS Code)"><svg class="ik" aria-hidden="true"><use href="#i-odswiez"/></svg><span class="etykieta-nawigacji">Odśwież pliki</span></button>
+      <button type="button" id="przycisk-zmien" hidden title="Połącz studio z innym folderem"><svg class="ik" aria-hidden="true"><use href="#i-folder"/></svg><span class="etykieta-nawigacji">Zmień folder</span></button>
+      <button type="button" id="przycisk-zwin" title="Zwiń / rozwiń panel"><svg class="ik" aria-hidden="true"><use href="#i-zwin"/></svg><span class="etykieta-nawigacji">Zwiń panel</span></button>
+    </div>
+  </aside>
+
+  <!-- Ekran startowy: łączenie z folderem projektu -->
+  <main id="ekran-start" class="ekran-start">
+    <div class="karta-start">
+      <img class="start-logo" src="grafika/logo.png" alt="Terra Historica">
+      <h1>Studio</h1>
+      <p class="podtytul">Lokalne studio do pracy nad mapami projektu</p>
+      <div id="start-tresc"><p class="wyciszony">Uruchamianie…</p></div>
+    </div>
+  </main>
+
+  <!-- Właściwe studio: drzewo plików i podgląd -->
+  <div id="studio" class="studio" hidden>
+    <aside class="panel-boczny">
+      <div class="panel-naglowek">
+        <span>Pliki projektu</span>
+        <label class="przelacznik" title="Pokaż też foldery .git, node_modules i pliki systemowe">
+          <input type="checkbox" id="pokaz-ukryte"> ukryte
+        </label>
+      </div>
+      <div id="drzewo" class="drzewo" role="tree" aria-label="Pliki projektu"></div>
+    </aside>
+    <section class="obszar-glowny">
+      <div id="pasek-kart" class="pasek-kart" role="tablist" aria-label="Otwarte pliki"></div>
+      <div id="narzedzia" class="narzedzia" hidden>
+        <div id="narzedzia-sciezka" class="sciezka"></div>
+        <div id="narzedzia-stan" class="narzedzia-stan"></div>
+        <div class="narzedzia-przyciski">
+          <button type="button" class="przycisk maly" id="przycisk-szukaj" title="Szukaj w pliku (Ctrl+F), zamiana: Ctrl+H">🔍 Szukaj</button>
+          <button type="button" class="przycisk maly" id="przycisk-zawijanie" aria-pressed="false" title="Zawijaj długie wiersze do szerokości okna">↵ Zawijanie</button>
+          <button type="button" class="przycisk maly" id="przycisk-zmiany" title="Pokaż, czym wersja w edytorze różni się od pliku na dysku">± Zmiany</button>
+          <button type="button" class="przycisk maly" id="przycisk-kopie" title="Kopie zapasowe tego pliku (powstają przy każdym zapisie)">🕘 Kopie</button>
+          <button type="button" class="przycisk maly glowny" id="przycisk-zapisz" title="Zapisz plik na dysku (Ctrl+S)">💾 Zapisz</button>
+        </div>
+      </div>
+      <div id="edytor" class="edytor" hidden></div>
+      <div id="podglad" class="podglad"></div>
+    </section>
+  </div>
+
+  <!-- Mapa lat: prawdziwa mapa projektu (ten sam silnik i wygląd co mapa-historyczna/index.html) w ramce studio/mapa.html.
+       Ramkę wstawia js/mapa-studia.js przy pierwszym otwarciu widoku. -->
+  <div id="widok-mapy" class="widok-mapy" hidden></div>
+
+  <!-- Notatki: lista po lewej, wybrana notatka po prawej -->
+  <div id="widok-notatek" class="widok-notatek" hidden>
+    <aside class="panel-notatek">
+      <div class="panel-naglowek">
+        <span>Notatki <span id="licznik-notatek" class="licznik"></span></span>
+        <button type="button" class="przycisk maly glowny" id="nowa-notatka" title="Nowa notatka">+ Nowa</button>
+      </div>
+      <div class="filtry-notatek">
+        <input type="search" id="szukaj-notatek" placeholder="Szukaj w notatkach…" autocomplete="off">
+        <select id="filtr-statusu" title="Pokaż notatki o wybranym statusie">
+          <option value="">Wszystkie</option>
+          <option value="do-zrobienia">☐ Do zrobienia</option>
+          <option value="zrobione">☑ Zrobione</option>
+          <option value="brak">Bez statusu</option>
+        </select>
+        <div id="filtr-kontekstu" class="etykiety"></div>
+        <div id="etykiety-notatek" class="etykiety" title="Kliknij etykietę, żeby pokazać tylko notatki z nią"></div>
+      </div>
+      <div id="lista-notatek" class="lista-notatek"></div>
+    </aside>
+    <section class="notatka">
+      <div id="notatka-pusta" class="info-puste">
+        <p>Wybierz notatkę z listy albo kliknij <b>„+ Nowa”</b>.</p>
+        <p class="wyciszony">Notatka może być ogólna albo dotyczyć roku, państwa lub państwa w danym roku.
+          Notatki roku widać też na <b>🗺 Mapie lat</b> – przycisk <b>„Notatki”</b> na dolnym pasku mapy.
+          Każda notatka to osobny plik w folderze <code>studio/notatki</code>.</p>
+      </div>
+      <div id="notatka-formularz" class="notatka-formularz" hidden>
+        <input type="text" id="n-tytul" class="n-tytul-pole" placeholder="Tytuł notatki" autocomplete="off">
+        <div class="n-pola">
+          <label>Rok <input type="number" id="n-rok" min="1" max="2100" placeholder="—" title="Puste = notatka bez roku"></label>
+          <label class="n-pole-panstwa">Państwo
+            <input type="text" id="n-panstwo" list="n-lista-panstw" placeholder="— (bez państwa)" autocomplete="off" title="Wpisz nazwę i wybierz z listy (albo wpisz kod). Puste = bez państwa">
+            <datalist id="n-lista-panstw"></datalist>
+          </label>
+          <label>Status
+            <select id="n-status">
+              <option value="">— brak —</option>
+              <option value="do-zrobienia">☐ Do zrobienia</option>
+              <option value="zrobione">☑ Zrobione</option>
+            </select>
+          </label>
+          <label class="n-pole-tagow">Etykiety <input type="text" id="n-tagi" placeholder="np. granice, źródła (oddziel przecinkami)" autocomplete="off"></label>
+        </div>
+        <div class="notatka-pasek">
+          <div class="notatka-zakladki" role="group" aria-label="Tryb notatki">
+            <button type="button" data-tryb="edycja" aria-pressed="true">✎ Edycja</button>
+            <button type="button" data-tryb="podglad" aria-pressed="false">👁 Podgląd</button>
+          </div>
+          <span id="n-plik" class="n-plik"></span>
+          <div class="narzedzia-przyciski">
+            <button type="button" class="przycisk maly" id="n-mapa" title="Pokaż rok i państwo tej notatki na mapie">🗺 Pokaż na mapie</button>
+            <button type="button" class="przycisk maly" id="n-usun">🗑 Usuń</button>
+            <button type="button" class="przycisk maly glowny" id="n-zapisz" title="Zapisz notatkę (Ctrl+S)">💾 Zapisz</button>
+          </div>
+        </div>
+        <div id="n-edytor" class="n-edytor"></div>
+        <div id="n-podglad" class="n-podglad markdown" hidden></div>
+        <div class="n-pomoc">Formatowanie: <code>**pogrubienie**</code> <code>*kursywa*</code> <code># Nagłówek</code>
+          <code>- lista</code> <code>- [ ] zadanie</code> <code>[tekst](https://adres)</code> <code>&gt; cytat</code> – efekt widać w zakładce „👁 Podgląd”.</div>
+      </div>
+    </section>
+  </div>
+
+  <section id="widok-dane" class="widok-zakladki" hidden></section>
+  <section id="widok-zrodla" class="widok-zakladki" hidden></section>
+  <section id="widok-quizy" class="widok-zakladki" hidden></section>
+  <section id="widok-wymiana" class="widok-zakladki" hidden></section>
+  <section id="widok-zadania" class="widok-zakladki" hidden></section>
+
+  <footer class="pasek-stanu">
+    <span id="stan">Gotowe.</span>
+    <span id="stan-prawy" class="wyciszony"></span>
+  </footer>
+</body>
+</html>

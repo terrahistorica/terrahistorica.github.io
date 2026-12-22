@@ -145,6 +145,8 @@
                                    // ta z kluczem bieżącej mapy jest zaznaczona). Przejście przenosi rok, kwartał, widok i podkład
                                    // w adresie (?rok=1939&kw=2&widok=52.1,19.4,5&podklad=fizyczna) – mapa docelowa zaczyna od nich
     zestawy: false,                // true = panel „Zestawy” pod panelem „Obiekty na mapie” (na telefonie pod przyciskiem Edytor); ręcznie składane zestawy obiektów
+    akcjeZestawu: null,            // funkcja (zestaw) → lista elementów HTML dopisywanych do przycisków rozwiniętego zestawu
+                                   // (np. „▶ Kronika” – wspolne/kronika/start.js); zestaw z pliku ma id "g-<id z pliku>" i staly: true
     ustawienia: false,             // true = przycisk „⚙ Ustawienia” w miejscu linku „← wszystkie mapy” (link jest w oknie
                                    // ustawień): legenda mapy oraz skróty klawiszowe z możliwością zmiany klawiszy
     obiektyOdZoomu: null,          // np. 5 = znaczniki, ruchy wojsk i deportacje widać dopiero od tego przybliżenia
@@ -5018,7 +5020,7 @@
         });
         const dzieci = () => [
           z.opis && el('div', { className: 'ze-opis', textContent: z.opis }),
-          el('div', { className: 'ze-akcje' }, ...(z.staly
+          el('div', { className: 'ze-akcje' }, ...(cfg.akcjeZestawu?.(z) ?? []), ...(z.staly
             ? [el('span', { className: 'ze-z-pliku', textContent: 'Zestaw z pliku (tylko do odczytu)' }), przyciskZ('⧉ Kopiuj do moich', () => kopiujZestaw(z))]
             : [przyciskZ('✎ Edytuj', () => otworzFormularz(z.id)), przyciskZ('⧉ Kopiuj', () => kopiujZestaw(z)), przyciskZ('🗑 Usuń', () => usunZestaw(z), 'niebezp')])),
           ...(z.obiekty.length

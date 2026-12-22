@@ -1,0 +1,25 @@
+{
+ "opis": "Kroniki opublikowane na mapie (przycisk „Kronika” na dolnym pasku). Plik zapisuje studio – edytor kroniki → „➡ Opublikuj na mapie” / „Usuń z mapy”; ręcznie go nie zmieniaj. Instrukcja: wspolne/kronika/CZYTAJ-MNIE.md",
+ "kroniki": [
+  {
+   "nazwa": "kampania-wrzesniowa-1939",
+   "plik": "kampania-wrzesniowa-1939.json",
+   "tytul": "Kampania wrześniowa 1939",
+   "rok": 1939,
+   "zestaw": "kampania-wrzesniowa",
+   "sceny": 100,
+   "czas": 591,
+   "opublikowano": "2026-12-22"
+  },
+  {
+   "nazwa": "barbarossa-1941",
+   "plik": "barbarossa-1941.json",
+   "tytul": "Operacja „Barbarossa” 1941",
+   "rok": 1941,
+   "zestaw": "operacja-barbarossa",
+   "sceny": 109,
+   "czas": 670,
+   "opublikowano": "2026-12-22"
+  }
+ ]
+}

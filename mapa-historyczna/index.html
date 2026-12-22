@@ -7,6 +7,7 @@
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <link rel="stylesheet" href="../wspolne/styl.css">
   <link rel="stylesheet" href="../wspolne/atlas.css?v=2026-12-19-bez-grup">
+  <link rel="stylesheet" href="../wspolne/kronika/kronika.css?v=2026-12-21">
 </head>
 <body>
   <div id="map"></div>
@@ -14,8 +15,9 @@
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="https://unpkg.com/@turf/turf@6.5.0/turf.min.js"></script>
   <script src="../wspolne/potencjal.js"></script>
-  <script src="../wspolne/silnik.js?v=2026-12-19-bez-grup"></script>
+  <script src="../wspolne/silnik.js?v=2026-12-21-kroniki"></script>
   <script src="../wspolne/atlas.js?v=2026-12-19-bez-grup"></script>
+  <script src="../wspolne/kronika/start.js?v=2026-12-21"></script>
   <script>
     MojaMapa.start({
       interfejsAtlasu: window.interfejsAtlasu,
@@ -46,6 +48,7 @@
       obiekty: 'dane/obiekty.json',
       koloryPanstw: 'dane/kolory-panstw.json',   // domyślne wypełnienia państw (przy pierwszym otwarciu mapy)
       zestawy: true,         // panel „Zestawy” pod panelem „Obiekty na mapie”
+      kroniki: 'kroniki/spis.json',   // przycisk „Kronika” – opublikowane kroniki (publikuje je studio; instrukcja: wspolne/kronika/CZYTAJ-MNIE.md)
       ustawienia: true,      // przycisk „⚙ Ustawienia” (link do wszystkich map, legenda, skróty klawiszowe) zamiast „← wszystkie mapy”
       obiektyOdZoomu: 5,     // znaczniki, ruchy wojsk i deportacje widać od tego przybliżenia (2 = cały świat)
       podklady: true,        // przycisk „🗺 Podkład” (brak / fizyczna / fizyczna szczegółowa) – każdy podkład ma własny wygląd i kolory państw

@@ -1,0 +1,410 @@
+/* Studio Terra Historica – narzędzia studia na prawdziwej mapie (strona studio/mapa.html).
+   Wygląd mapy to jej własne style (wspolne/styl.css + wspolne/atlas.css); ten plik dokłada tylko:
+   panel „Edytor” studia (punkty i rysunki robocze), przycisk i okienko „Notatki” na dolnym pasku.
+   Kolory biorą się ze zmiennych atlasu (--panel, --accent, --zloty, --metal…); poniżej tylko te, których atlas nie ma. */
+:root {
+  --akcent-2: #f3cc87;
+  --akcent-rgb: 230, 189, 119;
+  --na-akcencie: #19212a;
+  --blad: #ff6b6b;
+  --ok: #4fd18b;
+  --ostrzezenie: #f0b45b;
+  --mono: ui-monospace, "Cascadia Code", Consolas, monospace;
+  --prosta: var(--font, "DM Sans", system-ui, sans-serif);
+}
+
+.ramka-komunikat {
+  position: fixed; left: 50%; top: 40%; transform: translate(-50%, -50%); z-index: 5000;
+  max-width: 520px; padding: 16px 20px; border-radius: 12px; line-height: 1.5;
+  background: #0e1c2b; color: #f3f2ea; border: 1px solid #b3946066; font: 14px system-ui, sans-serif;
+}
+
+/* ---------- elementy wspólne (punkty.js, rysunki.js) ---------- */
+.studio-edytor .wyciszony, .studio-notatki .wyciszony { color: var(--muted); }
+.studio-edytor code { font: 12px var(--mono); background: var(--panel-2); padding: 0 4px; border-radius: 4px; }
+.przycisk {
+  background: var(--panel-2); color: var(--text); border: 1px solid var(--border);
+  border-radius: 8px; padding: 6px 10px; cursor: pointer; font: 500 13px var(--prosta);
+}
+.przycisk:hover:not(:disabled) { background: var(--panel-hover); border-color: var(--metal); }
+.przycisk:disabled { opacity: .45; cursor: default; }
+.przycisk.maly { padding: 5px 9px; font-size: 12.5px; }
+.przycisk.glowny { background: var(--zloto); border-color: var(--zloty); color: var(--na-akcencie); font-weight: 700; box-shadow: inset 0 1px #fff5; }
+.przycisk.glowny:hover:not(:disabled) { background: var(--zloty); border-color: var(--zloty); }
+.przycisk.niebezpieczny { color: #ff958c; }
+button.link {
+  background: none; border: 0; padding: 4px 0 0; cursor: pointer;
+  color: var(--zloty); font: inherit; font-size: 12px; text-align: left;
+}
+button.link:hover { text-decoration: underline; }
+.studio-edytor .komunikat {
+  margin: 0 0 10px; padding: 8px 11px; border-radius: 8px; line-height: 1.45;
+  border-left: 3px solid var(--muted); background: #ffffff08; font-size: 12.5px;
+}
+.studio-edytor .komunikat.blad { border-left-color: var(--blad); }
+.studio-edytor .komunikat.ostrzezenie, .studio-edytor .se-odswiez { border-left-color: var(--ostrzezenie); }
+.studio-edytor .zrodlo { font-size: 11px; color: var(--muted); }
+.studio-edytor .dane-panstwa { width: 100%; border-collapse: collapse; margin-bottom: 10px; }
+.studio-edytor .dane-panstwa th, .studio-edytor .dane-panstwa td { padding: 4px 0; vertical-align: top; border-bottom: 1px solid var(--border); text-align: left; }
+.studio-edytor .dane-panstwa th { width: 44%; padding-right: 10px; font-weight: 400; color: var(--muted); }
+.blad-tekst { color: #ff9b9b; }
+
+/* ---------- panel „Edytor” studia (wygląd paneli atlasu: .atlas-panel.atlas-lewy) ---------- */
+.studio-edytor .se-zakladki .btn { flex: 1; }
+.studio-edytor .se-podpowiedz { margin: -2px 0 10px; font-size: 12px; }
+.studio-edytor .se-wroc { margin-bottom: 10px; }
+.studio-edytor .se-info { font-size: 13px; line-height: 1.5; }
+/* okienka „📍 Punkty” i „✏️ Rysunki” w panelu – bez własnej ramki */
+.studio-edytor .punkty-ster {
+  width: auto; max-height: none; margin: 0; float: none; clear: none;
+  background: none; border: 0; box-shadow: none; font: 13px var(--prosta); color: var(--text);
+}
+.studio-edytor .ps-glowa { padding: 2px 0 8px; }
+.studio-edytor .ps-tresc { overflow: visible; padding: 8px 0 0; }
+
+/* zakładka edytora zastępuje na mapie obiekty silnika tego samego rodzaju (studio rysuje je razem ze zmianami roboczymi) */
+#map.studio-punkty .leaflet-punkty-pane,
+#map.studio-punkty .leaflet-odnosniki-pane,
+#map.studio-rysunki .leaflet-ksztalty-pane,
+#map.studio-rysunki .leaflet-linie-pane,
+#map.studio-rysunki .leaflet-marker-pane .strzalka-glowa:not(.obiekt-warstwy) { display: none; }
+#map:not(.studio-punkty) .leaflet-punktyStudia-pane,
+#map:not(.studio-rysunki) :is(.leaflet-rysunkiObszary-pane, .leaflet-rysunkiLinie-pane, .leaflet-rysunkiGroty-pane, .leaflet-rysunkiUchwyty-pane) { display: none; }
+
+/* ---------- Leaflet: dymki studia ---------- */
+.leaflet-tooltip.dymek-mapy {
+  background: var(--panel); color: var(--text);
+  border: 1px solid var(--metal); border-radius: 7px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, .5);
+  font: 13px var(--prosta);
+}
+.leaflet-tooltip.dymek-mapy::before { display: none; }
+
+/* ---------- punkty (etap 6) ---------- */
+/* symbole znaczników – jak w wspolne/styl.css (sekcja „SYMBOLE ZNACZNIKÓW”) */
+svg.sz { overflow: visible; display: block; }
+.sz-obrys { fill: #0c0f1f; stroke: #0c0f1f; stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+.sz-obrys .l { fill: none; stroke-width: 5; }
+.sz-obrys .l1 { fill: none; stroke-width: 4.3; }
+.sz-rys { fill: currentColor; stroke: none; }
+.sz-rys .l, .sz-rys .l1 { fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; }
+.sz-rys .l { stroke-width: 2; }
+.sz-rys .l1 { stroke-width: 1.3; }
+.sz-rys .c { fill: #0c0f1f; }
+.sz-rys .b { fill: #f4f6ff; }
+.studio-edytor .sz-siatka { display: flex; flex-wrap: wrap; gap: 4px; }
+.studio-edytor .sz-grupa { margin: 8px 0 4px; color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .04em; }
+.studio-edytor .sz-przycisk {
+  width: 30px; height: 30px; padding: 0; display: inline-flex; align-items: center; justify-content: center;
+  color: inherit; border: 1px solid var(--border); border-radius: 8px; cursor: pointer;
+}
+.studio-edytor .sz-przycisk.aktywny { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent); }
+
+/* punkt na mapie */
+.punkt-mapy { background: none; border: 0; }
+.punkt-mapy svg { transition: transform .12s; }
+.punkt-mapy:hover svg { transform: scale(1.2); }
+.punkt-mapy.roboczy::after, .punkt-mapy.wybrany::after {
+  content: ""; position: absolute; inset: -5px; border-radius: 50%; pointer-events: none;
+}
+.punkt-mapy.roboczy::after { border: 2px dashed #ffffffcc; }
+.punkt-mapy.usuniecie { opacity: .55; }
+.punkt-mapy.usuniecie::after { border-color: var(--blad); }
+.punkt-mapy.wybrany::after { border: 2px solid #fff; box-shadow: 0 0 0 2px var(--accent), 0 0 12px rgba(var(--akcent-rgb), .67); }
+.punkt-mapy.wybrany.roboczy::after { border-style: dashed; }
+.leaflet-marker-draggable.punkt-mapy { cursor: move; }
+.tryb-dodawania.leaflet-container, .tryb-dodawania .leaflet-interactive { cursor: crosshair !important; }
+
+/* lista w okienku „📍 Punkty” */
+.ps-glowa { display: flex; align-items: center; justify-content: space-between; }
+.ps-glowa label { display: flex; align-items: center; gap: 6px; font-weight: 600; cursor: pointer; }
+.ps-licznik { font-weight: 400; color: var(--muted); }
+.ps-zwin { background: none; border: 0; color: var(--muted); cursor: pointer; font-size: 14px; transition: transform .15s; }
+.punkty-ster.zwiniete .ps-zwin { transform: rotate(-90deg); }
+.punkty-ster.zwiniete .ps-tresc { display: none; }
+.ps-tresc { display: flex; flex-direction: column; gap: 7px; border-top: 1px solid var(--border); }
+.ps-tresc > * { flex-shrink: 0; }
+.ps-wyniki:empty { display: none; }
+.ps-wyniki { max-height: 200px; overflow: auto; border: 1px solid var(--border); border-radius: 7px; }
+.ps-wynik {
+  display: flex; align-items: center; gap: 7px; width: 100%; padding: 4px 7px;
+  background: none; border: 0; color: var(--text); font: inherit; text-align: left; cursor: pointer;
+}
+.ps-wynik:hover { background: var(--panel-hover); }
+.ps-ikona { flex: none; width: 22px; display: flex; justify-content: center; }
+.ps-kat-glowa { color: var(--zloty); font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.2px; }
+.ps-kat-glowa .link { text-transform: none; letter-spacing: 0; padding: 0; font-weight: 400; }
+.ps-kategorie { display: grid; gap: 1px; }
+.ps-kategorie label { display: grid; grid-template-columns: auto 1fr auto; gap: 6px; align-items: center; padding: 3px 4px; cursor: pointer; border-radius: 5px; }
+.ps-kategorie label:hover { background: var(--panel-hover); }
+.ps-kategorie input { margin: 0; accent-color: var(--accent); }
+.ps-robocze-ramka {
+  display: grid; gap: 4px; padding: 8px 9px;
+  border: 1px dashed var(--ostrzezenie); border-radius: 8px; background: #f0b45b14;
+}
+.ps-inne-lata { font-size: 12px; color: var(--muted); }
+.ps-inne-lata .link { padding: 0; font-size: 12px; }
+
+/* panel punktu */
+.punkt-zmiana { margin: 0 0 10px; padding: 6px 10px; border-radius: 7px; font-size: 12px; border: 1px dashed; }
+.punkt-zmiana.nowy { border-color: var(--ok); color: #b9f2d3; background: #4fd18b14; }
+.punkt-zmiana.poprawka { border-color: var(--ostrzezenie); color: #ffe2b5; background: #f0b45b14; }
+.punkt-zmiana.usuniecie { border-color: var(--blad); color: #ffc9c9; background: #ff6b6b14; }
+.punkt-zmiana.szkic { border-color: #ffd740; color: #ffeaa0; background: #ffd74014; }
+.punkt-glowa { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
+.punkt-glowa h2 { margin: 0; font: bold 20px/1.2 var(--szeryf); color: var(--zloty); }
+.punkt-ikona { flex: none; min-width: 34px; display: flex; justify-content: center; }
+.punkt-fakty { display: grid; gap: 2px; margin-bottom: 10px; color: #cdd8e2; }
+.punkt-przyciski { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px; }
+.punkt-opis p { margin: 0 0 9px; }
+.punkt-inne { margin: 6px 0 10px; }
+.punkt-inne summary { cursor: pointer; color: var(--muted); }
+.punkt-formularz { display: grid; gap: 9px; margin-bottom: 12px; }
+.punkt-formularz label { display: grid; gap: 3px; font-size: 12px; color: var(--muted); }
+.punkt-formularz input, .punkt-formularz textarea, .punkt-formularz select {
+  padding: 6px 8px; min-width: 0; width: 100%;
+  border: 1px solid var(--border); font: 13px var(--prosta);
+}
+.punkt-formularz textarea { resize: vertical; line-height: 1.5; }
+.punkt-formularz input[type="color"] { padding: 2px; height: 32px; width: 70px; }
+.punkt-formularz input:focus, .punkt-formularz textarea:focus, .punkt-formularz select:focus { outline: none; border-color: var(--accent); }
+.punkt-formularz input.zle { border-color: var(--blad); }
+.punkt-formularz #pk-nazwa, .punkt-formularz #rf-nazwa { font-size: 15px; font-weight: 600; }
+.punkt-formularz fieldset { margin: 0; padding: 8px 10px 10px; border: 1px solid var(--border); border-radius: 9px; min-width: 0; }
+.punkt-formularz legend { padding: 0 4px; font-size: 12px; color: var(--muted); }
+.pk-wiersz { display: flex; gap: 10px; flex-wrap: wrap; }
+.pk-wiersz label { flex: 1; min-width: 90px; }
+.pk-symbole summary { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; cursor: pointer; margin-bottom: 6px; font-size: 13px; color: var(--text); }
+.pk-symbol-teraz { display: inline-flex; min-width: 26px; justify-content: center; }
+.pk-siatka { max-height: 260px; overflow: auto; padding: 2px; }
+.pk-inne { margin: 0; font-size: 12px; }
+
+/* ---------- rysunki (etap 7) ---------- */
+/* warstwy SVG rysunków nie zasłaniają kliknięć w państwa – klikalne są tylko same linie i obszary */
+.leaflet-rysunkiObszary-pane > svg, .leaflet-rysunkiLinie-pane > svg, .leaflet-rysunkiUchwyty-pane > svg { pointer-events: none; }
+.leaflet-rysunkiGroty-pane .strzalka-glowa svg { display: block; overflow: visible; filter: drop-shadow(0 0 1px rgba(0, 0, 0, .6)); }
+.napis-szkicu { background: none; border: 0; }
+.napis-szkicu span {
+  display: inline-block; transform: translate(-50%, -50%); white-space: nowrap;
+  font: 600 14px var(--prosta); padding: 1px 5px; border-radius: 5px;
+  border: 1px dashed currentColor; background: rgba(9, 18, 33, .75);
+  text-shadow: 0 1px 2px #000; cursor: pointer;
+}
+.napis-szkicu.wybrany span { box-shadow: 0 0 0 2px #fff; }
+.uchwyt-rysunku {
+  background: #fff; border: 2px solid #0c0f1f; border-radius: 50%;
+  box-shadow: 0 0 0 2px var(--accent); cursor: move;
+}
+.uchwyt-rysunku.srodek { background: rgba(255, 255, 255, .45); box-shadow: none; border-width: 1.5px; }
+.uchwyt-rysunku.srodek:hover { background: #fff; }
+/* w trakcie rysowania kliknięcia w punkty, linie i obiekty mapy idą do mapy (stawiają kolejny punkt) */
+.tryb-rysowania.leaflet-container, .tryb-rysowania .leaflet-interactive { cursor: crosshair !important; }
+.tryb-rysowania .leaflet-marker-icon, .tryb-rysowania svg .leaflet-interactive { pointer-events: none !important; }
+.rysowanie-podpowiedz {
+  position: absolute; left: 50%; bottom: calc(var(--nad-menu, 100px) + 6px); transform: translateX(-50%); z-index: 1000;
+  display: flex; align-items: center; flex-wrap: wrap; gap: 8px 12px; max-width: min(640px, calc(100% - 24px));
+  padding: 8px 12px; border-radius: 12px; border: 1px solid var(--metal);
+  background: var(--stal); color: var(--text); box-shadow: var(--cien);
+  font: 13px var(--prosta);
+}
+.rysowanie-podpowiedz kbd {
+  padding: 0 5px; border: 1px solid var(--border); border-bottom-width: 2px; border-radius: 4px;
+  background: var(--bg); font: 12px var(--mono);
+}
+.rs-dodaj { display: flex; flex-wrap: wrap; gap: 5px; }
+.rs-szkice { font-size: 12px; color: var(--muted); }
+.rs-szkice .link { padding: 0; font-size: 12px; }
+.rs-szkice .link:disabled { opacity: .5; cursor: default; }
+.rs-liczenie:empty { display: none; }
+.rs-robocze { display: grid; gap: 6px; }
+.rs-robocze:empty { display: none; }
+.rs-probka { flex: none; display: inline-flex; align-items: center; width: 34px; height: 14px; }
+.rs-probka.obszar {
+  border: 1.5px solid var(--k, #4f8df5); border-radius: 3px; height: 12px;
+  background: repeating-linear-gradient(45deg, var(--k, #4f8df5) 0 3px, transparent 3px 6px);
+}
+.rs-probka.szkic { border: 2px dashed #ffd740; border-radius: 3px; height: 10px; }
+.rs-probka.obszar.duza { width: 46px; height: 30px; }
+.rysunki-ster .ps-kategorie label { grid-template-columns: auto auto 1fr auto; }
+.rs-duza { flex: none; display: flex; }
+.rf-zaznacz { display: flex !important; align-items: center; gap: 8px; flex-wrap: wrap; }
+.rf-zaznacz input[type="checkbox"] { width: auto; accent-color: var(--accent); }
+.rf-ksztalt-opis { display: grid; gap: 4px; margin-bottom: 8px; font-size: 12px; color: #cdd8e2; }
+.rf-ksztalt-opis .link { padding: 0; font-size: 12px; }
+.rf-ksztalt-opis + .punkt-przyciski { margin: 0; }
+.rf-geo summary, .rf-rodzaje summary { cursor: pointer; font-size: 12px; color: var(--muted); }
+.rf-geo textarea { margin-top: 6px; font: 12px var(--mono) !important; }
+.rf-geo .pk-wiersz { align-items: center; margin-top: 6px; }
+.rf-siatka-rodzajow { margin-top: 8px; }
+.rz-siatka { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 4px; }
+.studio-edytor .rz-przycisk {
+  display: flex; align-items: center; gap: 6px; padding: 4px 6px; text-align: left;
+  border: 1px solid var(--border); border-radius: 7px;
+  color: inherit; font: 11px var(--prosta); cursor: pointer;
+}
+.rz-przycisk span { color: var(--text); line-height: 1.2; }
+.rz-przycisk svg { flex: none; }
+.studio-edytor .rz-przycisk.aktywny { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+
+/* ---------- „Notatki” na dolnym pasku ---------- */
+#narzedzia-mapy > #studio-notatki-przycisk { position: relative; }
+.sn-licznik {
+  position: absolute; top: 4px; right: 14px; min-width: 18px; padding: 0 5px; border-radius: 999px;
+  background: var(--zloto); color: var(--na-akcencie); font: 700 10.5px/17px var(--prosta); text-align: center;
+}
+.sn-licznik.do-zrobienia { background: var(--ostrzezenie); }
+#narzedzia-mapy > #studio-notatki-przycisk[aria-expanded=true] .sn-licznik { background: #122335; color: var(--zloty); }
+/* półprzezroczyste okienko nad przyciskiem */
+.studio-notatki {
+  position: fixed; z-index: 1250; width: min(340px, calc(100vw - 16px)); max-height: min(60vh, 460px);
+  display: flex; flex-direction: column;
+  background: rgba(14, 28, 43, .72); color: var(--text);
+  -webkit-backdrop-filter: blur(10px) saturate(1.2); backdrop-filter: blur(10px) saturate(1.2);
+  border: 1px solid var(--metal); border-radius: 14px; box-shadow: var(--cien);
+  font: 13px var(--prosta); overflow: hidden;
+}
+.sn-glowa {
+  display: flex; align-items: center; gap: 8px; padding: 9px 10px 9px 14px;
+  background: linear-gradient(110deg, #20394cb8, #102133b8); border-bottom: 1px solid var(--metal);
+}
+.sn-glowa > .atlas-ikona { color: var(--zloty); }
+.sn-glowa strong { margin-right: auto; font: bold 18px/1.1 var(--szeryf); }
+.sn-glowa button {
+  display: grid; place-items: center; width: 32px; height: 32px; padding: 0;
+  background: #0a162570; border: 1px solid var(--border); border-radius: 8px; color: var(--text);
+}
+.sn-glowa button:hover { color: var(--zloty); background: var(--panel-hover); }
+.sn-lista { flex: 1; min-height: 0; overflow: auto; padding: 6px 8px; scrollbar-width: thin; }
+.sn-grupa { margin: 8px 6px 3px; color: var(--zloty); font-size: 11px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; }
+.sn-pusto { margin: 10px 6px; color: var(--muted); }
+.sn-notatka {
+  display: flex; gap: 8px; width: 100%; text-align: left; align-items: flex-start;
+  padding: 6px; margin: 0; border: 0; border-radius: 7px;
+  background: none; color: var(--text); font: inherit; cursor: pointer;
+}
+.sn-notatka:hover { background: #ffffff12; }
+.sn-notatka.zrobiona b { text-decoration: line-through; color: var(--muted); }
+.sn-znak { flex: none; width: 16px; text-align: center; }
+.sn-opis { display: grid; min-width: 0; }
+.sn-opis small { color: var(--muted); }
+.sn-przyciski { display: flex; gap: 6px; padding: 8px 10px 10px; border-top: 1px solid #b3946040; }
+.sn-przyciski .btn { flex: 1; background: #15283bcc; }
+
+/* ---------- edytor kroniki (etap 10b, js/kronika-edytor.js) – panel po lewej, jak Edytor studia ---------- */
+.studio-kronika-ed { font: 13px var(--prosta); }
+.studio-kronika-ed .ke-meta { margin-bottom: 6px; }
+.studio-kronika-ed .ke-meta [data-meta="tytul"] { font-size: 15px; font-weight: 600; }
+.studio-kronika-ed .ke-stan { margin: 0 0 8px; font-size: 12px; }
+.studio-kronika-ed .ke-niezapisana { color: var(--ostrzezenie); }
+.studio-kronika-ed .ke-glowne { margin-bottom: 10px; }
+.studio-kronika-ed .ke-bledy { font-size: 12px; }
+.ke-sceny { display: grid; gap: 4px; margin-bottom: 10px; }
+.ke-krok { border: 1px solid var(--border); border-radius: 9px; background: #ffffff06; }
+.ke-krok.razem { margin-left: 18px; border-style: dashed; }
+.ke-krok.wybrany { border-color: var(--accent); background: #ffffff0c; }
+.ke-krok.blad { border-color: var(--blad); }
+.ke-wiersz { display: flex; align-items: center; gap: 6px; padding: 4px 4px 4px 6px; }
+.ke-nr { flex: none; min-width: 20px; height: 20px; display: grid; place-items: center; border-radius: 10px; background: var(--panel-2); color: var(--zloty); font-size: 11px; font-weight: 700; }
+.ke-krok.razem .ke-nr { background: none; color: var(--muted); }
+.ke-ikona { flex: none; width: 18px; text-align: center; }
+.ke-opis { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 1px; padding: 2px 0; text-align: left; cursor: pointer; background: none; border: 0; color: var(--text); font: inherit; }
+.ke-opis b, .ke-opis small { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.ke-opis b { font-weight: 600; }
+.ke-opis small { color: var(--muted); font-size: 11.5px; }
+.ke-krok.blad .ke-opis small { color: #ff9b9b; }
+.ke-akcje { flex: none; display: flex; gap: 1px; opacity: .55; transition: opacity .15s; }
+.ke-krok:hover .ke-akcje, .ke-krok.wybrany .ke-akcje, .ke-akcje:focus-within { opacity: 1; }
+.ke-akcje button { width: 22px; height: 22px; padding: 0; display: grid; place-items: center; cursor: pointer; background: none; border: 1px solid transparent; border-radius: 6px; color: var(--text); font-size: 12px; }
+.ke-akcje button:hover:not(:disabled) { background: var(--panel-hover); border-color: var(--border); }
+.ke-akcje button:disabled { opacity: .3; cursor: default; }
+.ke-akcje [data-akcja="graj"] { color: var(--zloty); }
+.ke-forma { padding: 8px 10px 10px; margin: 0; border-top: 1px solid var(--border); }
+.ke-forma .komunikat { margin: 0; }
+.ke-forma .punkt-przyciski { margin: 0; }
+.ke-obiekt { margin: 0; line-height: 1.45; }
+.ke-check { display: flex !important; flex-direction: row; align-items: center; gap: 6px !important; flex: 0 0 auto !important; min-width: 0 !important; color: var(--text) !important; cursor: pointer; align-self: end; padding-bottom: 7px; }
+.ke-check input { margin: 0; accent-color: var(--accent); }
+.ke-wspolne { padding-top: 6px; border-top: 1px dashed var(--border); align-items: end; }
+.ke-dodaj { border: 1px solid var(--border); border-radius: 9px; padding: 8px; margin-bottom: 10px; }
+.ke-dodaj-tytul { margin-bottom: 6px; color: var(--zloty); font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.2px; }
+.ke-dodaj-przyciski { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; }
+.ke-dodaj-przyciski .przycisk { padding: 6px 4px; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ke-dodaj-przyciski .przycisk.aktywny { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+.ke-szukaj { margin-top: 8px; display: grid; gap: 6px; }
+.ke-szukaj input, .ke-szukaj select {
+  flex: 1; min-width: 0; padding: 6px 8px; border-radius: 7px; border: 1px solid var(--border);
+  background: var(--panel-2); color: var(--text); font: 13px var(--prosta);
+}
+.ke-szukaj select { flex: 0 0 auto; max-width: 130px; }
+.ke-szukaj .ke-wyniki { max-height: 260px; }
+.ke-szukaj .ps-wynik { display: flex; gap: 6px; width: 100%; padding: 6px 8px; text-align: left; cursor: pointer; background: none; border: 0; border-bottom: 1px solid var(--border); color: var(--text); font: 12.5px var(--prosta); }
+.ke-szukaj-rada { margin: 0; font-size: 12px; }
+/* podpowiedź trybu (przelot, napis) – na górze mapy */
+.ke-tryb {
+  position: fixed; z-index: 1300; top: 14px; left: 50%; transform: translateX(-50%); max-width: calc(100vw - 40px);
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 9px 14px; border-radius: 12px;
+  background: rgba(14, 28, 43, .94); color: var(--text); border: 1px solid var(--accent); box-shadow: var(--cien); font: 13px var(--prosta);
+}
+.ke-tryb[hidden] { display: none; }
+.ke-tryb kbd { padding: 0 5px; border-radius: 4px; border: 1px solid var(--border); background: var(--panel-2); font: 11px var(--mono); }
+/* znaczniki na mapie: środek kamery, punkty trasy, miejsce napisu */
+.ke-znak { display: grid; place-items: center; border-radius: 50%; background: rgba(14, 28, 43, .92); border: 2px solid var(--zloty, #efc686); color: var(--zloty, #efc686); font: 700 13px var(--prosta); box-shadow: 0 2px 8px #0008; }
+.ke-znak.kamera { font-size: 18px; }
+.ke-znak.napis { font-size: 14px; }
+.leaflet-marker-draggable.ke-znak { cursor: move; }
+/* „＋ Dodaj do kroniki” w oknie obiektu mapy */
+#okno-obiektu .ke-z-okna { display: block; margin: 0 0 12px; border-color: var(--accent); color: var(--zloty); font-weight: 600; }
+#okno-obiektu .ke-z-okna:disabled { opacity: .7; }
+#okno-obiektu .ke-z-okna-brak { margin: 0 0 12px; font-size: 12px; color: var(--muted); }
+/* lista kronik: odtwarzanie + edycja */
+.studio-kroniki .sk-wiersz { display: flex; gap: 6px; margin: 0 0 6px; }
+.studio-kroniki .sk-wiersz .sk-kronika { flex: 1; min-width: 0; margin: 0; }
+.studio-kroniki .sk-edytuj {
+  flex: none; width: 38px; cursor: pointer; border-radius: 10px; font-size: 16px;
+  background: rgba(255, 255, 255, .04); color: var(--zloty); border: 1px solid rgba(255, 255, 255, .08);
+}
+.studio-kroniki .sk-edytuj:hover { background: rgba(255, 255, 255, .09); border-color: var(--metal); }
+/* formularze edytora kroniki mieszczą się w szerokości panelu (bez poziomego przewijania) */
+.studio-kronika-ed { overflow-x: hidden; }
+.studio-kronika-ed .punkt-formularz { grid-template-columns: minmax(0, 1fr); }
+.studio-kronika-ed .punkt-formularz .pk-wiersz > label { min-width: 0; flex: 1 1 0; }
+.studio-kronika-ed .punkt-formularz select { text-overflow: ellipsis; }
+.studio-kronika-ed .ke-dodaj-przyciski { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.studio-kronika-ed .ke-forma .punkt-przyciski .przycisk { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.studio-kronika-ed .ke-wspolne .ke-check { flex: 1 1 0 !important; white-space: normal; line-height: 1.3; }
+.studio-kronika-ed :is(.ke-sceny, .ke-szukaj) { grid-template-columns: minmax(0, 1fr); }
+.studio-kronika-ed .ke-krok, .studio-kronika-ed .ke-dodaj { min-width: 0; }
+
+/* edytor kroniki – etap 10c: podział strzałki, plansza porównania */
+.ke-podzial .ke-punkty, .ke-wskazniki { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.ke-podzial .ke-check, .ke-wskazniki .ke-check { padding-bottom: 2px; align-self: start; white-space: normal; line-height: 1.3; }
+.ke-wskazniki .ke-brak { opacity: .7; }
+.ke-czesc { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; margin-top: 8px; padding: 8px; border-radius: 8px; border-left: 3px solid var(--zloty, #efc686); background: rgba(255, 255, 255, .04); }
+.ke-czesc > b { font: 600 13px var(--prosta); color: var(--zloty, #efc686); }
+/* wiersz porównania: nazwa i ✕ w pierwszej linii, wartości A, B i uwaga w drugiej */
+.ke-wiersz-por { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)) auto; gap: 4px; margin-bottom: 8px; padding-bottom: 8px; border-bottom: 1px dashed rgba(255, 255, 255, .08); }
+.ke-wiersz-por > [data-pole="nazwa"] { grid-column: 1 / 4; grid-row: 1; }
+.ke-wiersz-por > .ke-usun-wiersz { grid-column: 4; grid-row: 1 / 3; }
+.ke-wiersz-por input { min-width: 0; }
+.ke-usun-wiersz { border: 0; background: none; color: var(--muted); cursor: pointer; padding: 0 4px; }
+.ke-usun-wiersz:hover { color: #ffab91; }
+.ke-kolor { flex: 0 0 auto !important; }
+.ke-kolor input { width: 48px; padding: 0; height: 30px; }
+.ke-znak.punkt-trasy { width: 22px !important; height: 22px !important; margin: -11px 0 0 -11px !important; font-size: 11px; border-width: 1.5px; opacity: .85; }
+.ke-znak.punkt-trasy.poza { opacity: .35; }
+.ke-odcinek .przycisk { margin-top: 6px; }
+.ke-tempo { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 2px 0 6px; }
+.ke-tempo > span { flex: 1 0 100%; font-size: 12px; color: var(--muted, #9fb3c4); }
+.ke-tempo-wartosc { min-width: 7.5em; text-align: center; font-variant-numeric: tabular-nums; color: var(--zloty, #efc686); }
+.ke-odsluch { margin: 0 0 4px; }
+.ke-rada-muzyki { margin: -2px 0 4px; font-size: 11px; }
+/* publikacja kroniki na mapie (etap 10d) */
+.ke-publikacja { margin: 4px 0 8px; padding: 8px 10px; border: 1px solid var(--border); border-radius: 10px; background: rgba(255, 255, 255, .03); }
+.ke-publikacja .ke-pub-stan { margin: 0 0 6px; font-size: 12px; }
+.ke-publikacja .punkt-przyciski { margin: 0; }
+.ke-pub-ok { color: #a5d6a7; }
+.ke-pub-stara { color: var(--zloty); }
+.studio-kroniki .sk-na-mapie { color: #a5d6a7; }
+.ke-znak.punkt-trasy.podzial { background: var(--zloty, #efc686); color: #122335; opacity: 1; box-shadow: 0 0 0 3px #122335, 0 0 12px var(--zloty, #efc686); }
+/* zdjęcie / film w kroku kroniki – miniatura wybranego pliku */
+.ke-podglad { display: block; width: 100%; max-height: 160px; object-fit: contain; margin: 2px 0 6px; border-radius: 8px; background: #050b12; border: 1px solid var(--border); }
