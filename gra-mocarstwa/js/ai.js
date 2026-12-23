@@ -24,6 +24,8 @@
   AI.ocenPropozycje = function (stan, p) {
     const ja = p.do, on = p.od;
     const rel = M.relacja(stan, ja, on);
+    // kto dąży do apokalipsy, z tym nikt się nie układa (js/apokalipsa.js); koalicja nie zawiera pokoju, dopóki projekt trwa
+    if (M.wyrzutek && M.wyrzutek(stan, on) && p.typ !== 'szantaz' && !(p.typ === 'pokoj' && p.satelita === on) && M.mocarstwo(stan, ja)) return { zgoda: false, powod: 'najpierw porzuć projekt zagłady' };
     if (M.haki.propozycja[p.typ]) return M.haki.propozycja[p.typ].ocen(stan, p);
     if (p.typ === 'sojusz') {
       if (M.wWojnie(stan, ja, on)) return false;

@@ -6224,7 +6224,7 @@
   };
 
   // wnętrze zasad dla plików z walką o wpływy (js/wplywy*.js); hak(nazwa, …) uruchamia to, co te pliki dopisały do Z.haki
-  Z.haki = { runda: [], tura: [], wojna: [], upadek: [], przewrot: [], satelita: [], dochod: [], mnoznikPodatkow: [], cenaKontraktu: [], kopalnia: [], uderzenie: [], propozycja: {} };
+  Z.haki = { runda: [], tura: [], wojna: [], upadek: [], przewrot: [], satelita: [], dochod: [], mnoznikPodatkow: [], cenaKontraktu: [], kopalnia: [], uderzenie: [], apokalipsa: [], propozycja: {} };
   Z.wew = { AKCJE, NAZWY_PROP, los, wybierz, zaokr, ogr, lb, klucz, calk, wpis, zaplac, niestac, doplata, dodajUlamek, dodajSurowiec, dodajSprzet, dodajObiekt, zniszczBudynek, synchronizuj, wazne, zywy, propozycja, wypowiedzWojne, ustanowSatelite, opuscSojusze, odparty, stracSprzet, przeliczFronty, zdarzenie, nieDziala, naTure, zdejmijBudynek };
   global.Mocarstwa = Z;
   if (typeof module !== 'undefined') module.exports = Z;

@@ -51,7 +51,7 @@ Użytkownik zaakceptował wszystkie 28 pomysłów. Praca: 4 etapy bez stopów, p
 
 ## Etapy
 1. ✅ Nowe bronie i obrona (9–14).
-2. Apokalipsa (1–8).
+2. ✅ Apokalipsa (1–8).
 3. Hegemon, gospodarka, nauka, przywódca świata (15, 17, 20, 21), nagrody za zadania, oprawa (24–28).
 4. Imperium, bankier, monopol, rząd cieni, wygrana bloku (16, 18, 19, 22, 23), strojenie długości partii.
 
@@ -67,3 +67,12 @@ Użytkownik zaakceptował wszystkie 28 pomysłów. Praca: 4 etapy bez stopów, p
 - Epidemia trwa 4 tury w kraju i przechodzi na sąsiadów; do tego samego kraju ta sama epidemia nie wraca.
 - Szantaż: 60% skarbca, wpływy w kraju (dostajesz połowę) albo pokój. Groźba bez ataku w 3 tury to blef i osłabia następne.
 - Komputer na poziomie „spokojny” sam nie zaczyna używać tej broni. Głowicy używa tylko w odwecie albo gdy prawie przegrał wojnę.
+
+**Etap 2**
+- Projekt zagłady można zacząć od tury 10. Zegar rośnie najwyżej o 6 na turę, a spada najwyżej o 12.
+- Komplet na 100 punktów zegara: 8 głowic (40), 8 ładunków biologicznych (22), 8 chemicznych (13), rakiety poziomu 3 (12), schron rządu (13).
+- Przy 100 rusza 5 tur odliczania. Zegar musi zostać na co najmniej 90.
+- Od 25 projekt może wyjść na jaw, od 50 jest jawny na pewno. Wtedy podatki −12%, zerwany handel i sojusze, a głowice nie chronią ziemi. Od 75 mocarstwa zaczynają wypowiadać wojny (razem do 5).
+- Klęska: utrata arsenału, −40% skarbca, podatki −15% przez 6 tur, nowa próba po 15 turach.
+- Zbawca świata dostaje 2,5 tury dochodu i +10% wpływów w 5 krajach.
+- Komputer próbuje apokalipsy w ok. 35% partii, najwcześniej od tury 12. W próbnych partiach dochodził najdalej do 74 punktów przed turą 46.

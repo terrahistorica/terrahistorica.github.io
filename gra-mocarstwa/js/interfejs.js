@@ -945,7 +945,7 @@
 
   // Tury komputera, aż przyjdzie kolej człowieka
   // okna walki o wpływy (js/okno-wplywow.js i pliki kolejnych etapów)
-  const WO = window.OknoWplywow({ M, UI, GM, okno, wykonaj, temat, esc, kropka, narod, kasa, ikona, renderuj, zamknijOkno, pytaj, komunikat, tury, surowiec, ilosc, zywi });
+  const WO = window.OknoWplywow({ M, UI, GM, okno, wykonaj, temat, esc, kropka, narod, kasa, ikona, renderuj, zamknijOkno, pytaj, komunikat, tury, surowiec, ilosc, zywi, wojna: x => wojna(x), dyplomacja: x => dyplomacja(x) });
   UI.wplywy = WO;
   for (const f of window.OknoWplywowDodatki || []) f(WO);
 
@@ -1043,7 +1043,7 @@
   function kategoriaRaportu(t, typ) {
     if (/^🎯|wykonane zadanie/.test(t)) return 'zadania';
     if (/^🌐/.test(t)) return 'wplywy';
-    if (/^(☣️|🧪|🦠|☢️|🚀|😷|💉|🏚️|🛰️)/.test(t)) return 'bronie';
+    if (/^(☣️|🧪|🦠|☢️|🌟|🚀|😷|💉|🏚️|🛰️)/.test(t)) return 'bronie';
     if (/^(Dostawa|🏭|⛔ Kontrakt|⚠ Kontrakt|📦 Kontrakt:|Magazyny pełne)/.test(t)) return 'dostawy';
     if (/kontrakt/i.test(t)) return 'kontrakty';
     if (/^Gotowe:/.test(t)) return Object.values(M.UMOCNIENIA).some(u => t.includes(u.nazwa)) ? 'wojna' : 'budowy';
@@ -1063,7 +1063,7 @@
     const wpisy = od === undefined ? [] : s.dziennik.filter(d => d.nr > od && (d.typ !== 'info' || d.tylko === n) && (d.tylko ? d.tylko === n : d.kto.includes(n) || d.typ === 'zadanie'));
     UI.widziane[n] = s.dziennikNr;
     const kat = Object.fromEntries(KATEGORIE_RAPORTU.map(([k]) => [k, []]));
-    const klasa = t => (/^(⚠|🌪|⛔|🌐 ⚠)/.test(t) ? 'czerwony' : /^✨/.test(t) ? 'zielony' : '');
+    const klasa = t => (/^(⚠|🌪|⛔|🌐 ⚠|☢️ ⚠)/.test(t) ? 'czerwony' : /^✨/.test(t) ? 'zielony' : '');
     for (const t of N.raport) kat[kategoriaRaportu(t, null)].push(`<div class="${klasa(t)}">${esc(t)}</div>`);
     if (M.kryzys(s)) kat.kraj.push(`<div class="zloty">🌍 Trwa: ${esc(M.kryzys(s).nazwa)}${M.kryzys(s).c ? ' (' + esc(M.CIESNINY[M.kryzys(s).c].nazwa) + ')' : ''} – ${esc(M.kryzys(s).opis)}. ${przyciskDanych('kryzys')}</div>`);
     for (const d of wpisy) kat[kategoriaRaportu(d.tekst, d.typ)].push(`<div class="${d.typ === 'tajne' ? 'zloty' : klasa(d.tekst)}">${esc(d.d)} · ${esc(d.tekst)}</div>`);
@@ -1132,15 +1132,15 @@
     const k = UI.stan.koniec;
     if (k) k.pokazane = true;
     const Zw = k && k.zwyciezca ? narod(k.zwyciezca) : null;
-    const powod = !k ? '' : k.powod === 'zadania' ? `Punkty: ${M.punktyRazem(Zw)} (zadania ${Zw.zad.pkt}, strefa wpływów ${M.punktyStref(Zw)}).` : k.powod === 'ostatni' ? 'Ostatni gracz, który przetrwał.' : 'Wszystkie państwa graczy upadły.';
+    const powod = !k ? '' : k.powod === 'apokalipsa' ? 'Zegar zagłady wybił. Świat, jaki znamy, przestał istnieć.' : k.powod === 'zadania' ? `Punkty: ${M.punktyRazem(Zw)} (zadania ${Zw.zad.pkt}, strefa wpływów ${M.punktyStref(Zw)}).` : k.powod === 'ostatni' ? 'Ostatni gracz, który przetrwał.' : 'Wszystkie państwa graczy upadły.';
     const lista = k && k.powod === 'zadania' ? `<div class="raport" style="text-align:left;margin-top:8px">${Zw.zad.zrobione.map(z => `<div>✔ ${esc(z.nazwa)} <span class="zloty">+${z.pkt}</span> <span class="wyciszony">· tura ${z.r}</span></div>`).join('')}</div>` : '';
     const o = okno(`<div style="text-align:center" class="koniec-gry">
-      <h2 style="font-size:26px">${Zw ? '🏆 ' + esc(Zw.nazwa) : 'Koniec gry'}</h2>
+      <h2 style="font-size:26px">${Zw ? (k.powod === 'apokalipsa' ? '☢️ Apokalipsa: ' : '🏆 ') + esc(Zw.nazwa) : 'Koniec gry'}</h2>
       <p>${powod}</p>${lista}
       <div class="rzad" style="justify-content:center;margin-top:14px">
-        ${n ? '<button class="glowny" id="k-dalej">Graj dalej</button>' : ''}
+        ${n && !(k && k.zamknieta) ? '<button class="glowny" id="k-dalej">Graj dalej</button>' : ''}
         <button id="k-ranking">Ranking</button><button id="k-menu">Menu główne</button></div></div>`, { klasa: 'waskie', zamykalne: false });
-    if (n) o.querySelector('#k-dalej').onclick = () => { if (wTrakcieTury) { zamknijOkno(); renderuj(); } else rozpocznijTure(n); };
+    if (o.querySelector('#k-dalej')) o.querySelector('#k-dalej').onclick = () => { if (wTrakcieTury) { zamknijOkno(); renderuj(); } else rozpocznijTure(n); };
     o.querySelector('#k-ranking').onclick = () => ranking(() => pokazKoniec(n, wTrakcieTury));
     o.querySelector('#k-menu').onclick = () => { localStorage.removeItem(KLUCZ_ZAPISU); menuStart(); };
   }
@@ -2641,7 +2641,8 @@
         <button id="b-menu" title="Menu" aria-label="Menu">${ikona('menu')}</button>
       </div>
       <button class="surowce" id="b-sur" title="Magazyn i zużycie surowców">${sur}</button>
-      ${kryzys ? `<button class="kryzys" data-dane="kryzys" title="${esc(kryzys.nazwa)}: ${esc(kryzys.opis)}. Kliknij, aby zobaczyć szczegóły.">${ikona('wplywy')} ${esc(kryzys.nazwa)}${kryzys.c ? ' · ' + esc(M.CIESNINY[kryzys.c].nazwa) : ''} · jeszcze ${s.kryzys.do - s.runda + 1} ${tury(s.kryzys.do - s.runda + 1)} ⓘ</button>` : ''}`;
+      ${kryzys ? `<button class="kryzys" data-dane="kryzys" title="${esc(kryzys.nazwa)}: ${esc(kryzys.opis)}. Kliknij, aby zobaczyć szczegóły.">${ikona('wplywy')} ${esc(kryzys.nazwa)}${kryzys.c ? ' · ' + esc(M.CIESNINY[kryzys.c].nazwa) : ''} · jeszcze ${s.kryzys.do - s.runda + 1} ${tury(s.kryzys.do - s.runda + 1)} ⓘ</button>` : ''}${WO.pasekZegara()}`;
+    const zeg = $('#pasek [data-zegar]'); if (zeg) zeg.onclick = () => WO.arsenal('zaglada');
     $('#rozkazy').innerHTML = `
       <button id="b-sklep">${ikona('sklep')}Sklep</button>
       <button id="b-karty">${ikona('karty')}Kontrakty</button>

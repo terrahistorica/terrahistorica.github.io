@@ -1081,3 +1081,8 @@ h2 > .zwijanie { font: 500 13px/1.3 "DM Sans", system-ui, sans-serif; float: rig
 .ars-karta > b::first-letter { text-transform: uppercase; }
 .wp-form .wp-pole { max-width: 100%; min-width: 0; flex-wrap: wrap; }
 .wp-form .wp-pole select { max-width: 100%; min-width: 0; }
+.ars-czesci { display: grid; gap: 5px; margin: 8px 0; }
+.ars-czesci > div { display: grid; grid-template-columns: 170px 1fr 52px 74px; gap: 10px; align-items: center; font-size: 13px; }
+.ars-czesci .poziom { width: 100%; }
+.kryzys.zegar { background: #7d2018; border-color: #e0644f; color: #fff; }
+@media (max-width: 640px) { .ars-czesci > div { grid-template-columns: 130px 1fr 44px; } .ars-czesci small { display: none; } }
