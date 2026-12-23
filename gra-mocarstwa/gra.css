@@ -1253,6 +1253,11 @@ kbd { display: inline-block; min-width: 24px; padding: 2px 6px; margin-right: 6p
 @media (max-width: 620px) { .gaz { padding: 14px; } .gaz header { flex-wrap: wrap; } .gaz header h2 { order: -1; width: 100%; } .gaz-szpalty { grid-template-columns: minmax(0, 1fr); gap: 4px; } .gaz aside { border-left: 0; padding-left: 0; } .film-dol { padding: 8px; gap: 6px; } .film-dol button { padding: 6px 9px; } .film-gora > b { font-size: 19px; } }
 
 /* okno „Ekspansja” i sektory na mapie */
+.ek-kosmos { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin-bottom: 8px; } .ek-kosmos .wp-cechy { flex: 1 1 260px; }
+.eks-akwen.eks-lad span { background: rgba(214, 230, 241, .92); color: #14324a; } .eks-akwen.eks-lad small { color: #35566f; }
+.ek-orbita { flex: 1 1 300px; max-width: 420px; border-radius: 12px; border: 1px solid var(--border); background: radial-gradient(circle at 30% 50%, #14284a, #050b18 75%); }
+.ek-orbita .tor { fill: none; stroke: #8fa9c855; stroke-dasharray: 3 4; } .ek-orbita .ziemia { fill: #2b6ca3; } .ek-orbita .lad { fill: #6fae76; } .ek-orbita .ksiezyc { fill: #a7afbd; } .ek-orbita .puste { fill: none; stroke: #ffffff66; } .ek-orbita .sat { stroke: #081020; stroke-width: 1.4; } .ek-orbita .sat.moj { stroke: #ffdb83; stroke-width: 2.4; }
+.ek-okno .niebieski { color: #8fd3ee; }
 .ek-prace { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin: 0 0 8px; padding: 7px 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--panel-2); font-size: 13px; }
 .ek-akwen { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; } .ek-akwen button { margin-left: auto; }
 .ek-filtr { margin: 6px 0 8px; gap: 6px; }

@@ -23,12 +23,12 @@
   const zle = blad => ({ ok: false, blad }), naz = (stan, n) => stan.narody[n].nazwa, czlowiek = N => N.gracz === 'czlowiek', raport = (N, t) => { if (czlowiek(N)) N.raport.push(t); };
   const tur = t => `${t} ${t === 1 ? 'turę' : t % 10 >= 2 && t % 10 <= 4 && (t < 10 || t > 20) ? 'tury' : 'tur'}`;
   // dostep(stan, n, id, S, co) → powód odmowy; ceny(stan, n, id, S, co) → mnożnik; moc(stan, n, id, S) → mnożnik korzyści; korzysci(stan, n, dodaj);
-  // limit(stan, n) → dodatkowe działania naraz; koniecWyprawy / nowaPlacowka(stan, n, id, S); runda(stan, mocarstwa); ryzyko(stan, n, id, S) → mnożnik ryzyka wypadku
-  const X = Z.EKS = { dostep: [], ceny: [], moc: [], korzysci: [], limit: [], koniecWyprawy: [], nowaPlacowka: [], runda: [], ryzyko: [], ocena: [], silaAkwenu: [] };
+  // spokoj(stan, id, S) → true, gdy traktat wyklucza tu spory i desanty; akcje[co](stan, n, a, N) → dodatkowe działania; limit(stan, n) → dodatkowe działania naraz; koniecWyprawy / nowaPlacowka(stan, n, id, S); runda(stan, mocarstwa); ryzyko(stan, n, id, S) → mnożnik ryzyka wypadku
+  const X = Z.EKS = { dostep: [], ceny: [], moc: [], korzysci: [], limit: [], akcje: {}, koniecWyprawy: [], nowaPlacowka: [], runda: [], ryzyko: [], ocena: [], silaAkwenu: [], spokoj: [] };
   const mocarstwa = stan => Object.keys(stan.narody).filter(n => stan.narody[n].zyje && Z.mocarstwo(stan, n));
   const ek = stan => stan.eks || (stan.eks = { v: 0, s: {}, wyp: [], inc: [], odkr: {} });
   const moje = N => N.eks || (N.eks = { odk: {} });
-  Object.assign(X, { ek, moje, mocarstwa });
+  Object.assign(X, { ek, moje, mocarstwa, tur });
 
   // ---- Co jest w tym scenariuszu -----------------------------------------------------------------------------------------------
   const pamSek = {}, wLatach = (S, rok) => rok >= (S.od || 0) && rok <= (S.dopoki || 9999);
@@ -112,7 +112,7 @@
     odswiez(stan, kto.concat(byl, jest, ab, ap));
     return { byl, jest };
   }
-  X.zmien = zmien; X.odswiez = odswiez;
+  X.zmien = zmien; X.odswiez = odswiez; X.wolneRece = (stan, a, b) => wolneRece(stan, a, b);
 
   // ---- Ile działań naraz, ceny, warunki ------------------------------------------------------------------------------------------------
   Z.techEkspansji = stan => Z.drzewko(stan).gospodarka.l[4];   // ta technologia daje trzecie działanie naraz
@@ -155,6 +155,7 @@
 
   // ---- Zdobywanie cudzych placówek ------------------------------------------------------------------------------------------------------
   // desant: tylko w czasie wojny, raz na turę
+  Z.spokojnySektor = (stan, id) => { const S = Z.SEKTORY[id]; return !!S.bezSporu || X.spokoj.some(f => f(stan, id, S)); };
   Z.szansaDesantu = function (stan, n, id, cel) {
     const a = Z.silaWojska(stan, n, 'morze', cel), b = Z.silaWojska(stan, cel, 'morze', n) * E.desant.obrona[Z.poziomPlacowki(stan, cel, id)];
     return Math.round(ogr(a / Math.max(0.01, a + b), 0.08, 0.9) * 100) / 100;
@@ -162,7 +163,7 @@
   Z.kosztDesantu = (stan, n) => ({ pieniadze: cena(stan, n, E.desant.koszt), sur: { paliwo: E.desant.paliwo } });
   Z.bladDesantu = function (stan, n, id, cel) {
     const S = Z.SEKTORY[id], N = stan.narody[n]; if (!S || !Z.poziomPlacowki(stan, cel, id)) return 'Nie ma tu takiej placówki.';
-    if (S.bezDesantu) return 'Tu nie da się wysłać wojska.';
+    if (S.bezDesantu) return 'Tu nie da się wysłać wojska.'; if (X.spokoj.some(f => f(stan, id, S))) return 'Traktat zabrania tu walk.';
     if (!Z.wWojnie(stan, n, cel)) return 'Tylko w czasie wojny.';
     if ((N.eks || {}).des === stan.runda) return 'Jeden desant na turę.';
     if (N.d.wojsko < 1) return 'Za mało wojska.';
@@ -181,6 +182,7 @@
     if (!Z.mocarstwo(stan, n)) return 'Tylko dla mocarstw.';
     if (stan.runda < Q.od) return `Od tury ${Q.od}.`;
     if (!obecnyObok(stan, n, id)) return S.akw ? 'Potrzebna twoja placówka w tym akwenie.' : 'Potrzebna twoja placówka w tym obszarze.';
+    if (Z.spokojnySektor(stan, id)) return S.bezSporu ? 'O to miejsce nie można się spierać.' : 'Traktat zabrania tu sporów.';
     if (!wolneRece(stan, n, cel)) return Z.wWojnie(stan, n, cel) ? 'Trwa wojna. Wyślij desant.' : 'Łączy was sojusz, pakt albo zależność.';
     if (Z.incydenty(stan).some(x => x.s === id || (x.a === n && x.b === cel) || (x.a === cel && x.b === n))) return 'Spór już trwa.';
     if (Z.impas(stan, id)) return `Impas, jeszcze ${tur(Z.impas(stan, id))}.`;
@@ -245,7 +247,7 @@
       return { ok: true, tekst: `Podbijasz stawkę (${x.st} z ${Q.podbicia}). Teraz kolej: ${naz(stan, r)}.` };
     }
     if (a.co === 'odkup') return a.cel && stan.narody[a.cel] ? W.propozycja(stan, n, a.cel, { typ: 'sektor', s: String(id) }) : zle('Wybierz placówkę.');
-    return zle('Nieznane polecenie.');
+    return Object.hasOwn(X.akcje, a.co || '') ? X.akcje[a.co](stan, n, a, N) : zle('Nieznane polecenie.');
   };
 
   // odkupienie placówki: propozycja z ceną

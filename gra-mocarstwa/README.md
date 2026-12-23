@@ -20,6 +20,10 @@ Pomysły, decyzje i podział na 8 partii: `POMYSLY-ROZWOJ.md`. Gdy starsza sekcj
 Lista pomysłów, partii i decyzji: `POMYSLY-EKSPANSJA.md`. Silnik: `js/ekspansja.js`, spis obszarów, akwenów i sektorów: `js/ekspansja-dane.js` (nowy sektor = jeden wiersz), okno (przycisk „Ekspansja”, klawisz X): `js/okno-ekspansji.js`, mapa (przycisk „Ekspansja” pod mapą): `js/mapa-ekspansja.js`.
 
 - **Partie 1–2 – podstawy, wyspy i akweny**: akcja `{ typ: 'ekspansja', co: 'wyprawa' | 'placowka' | 'desant' | 'zadaj' | 'ruch' | 'odkup', s: sektor }`, stan `stan.eks` i `N.eks` (opis na początku pliku). Korzyści zbiera prowadzący w sektorze (`Z.korzysciEkspansji(stan, n)`), akwen kontroluje mocarstwo z największą sumą poziomów baz (`Z.kontrolaAkwenu(stan, akwen)`). Kolejne części dopisują się do list `Z.EKS` (dostęp, ceny, moc, korzyści, tury, ocena komputera).
+- **Partie 3–4 – Arktyka i Grenlandia** (`js/ekspansja-polnoc.js`, zakładki: `js/okno-ekspansji-obszary.js`): wyprawy polarne w 1914 i 1936 (sektory `tylkoWyprawa`), lód (`Z.topnienie(stan)` z ocieplenia + lodołamacze `N.eks.lod`), Szlak Północny (`Z.szlakPolnocny(stan)`), wycieki ropy, stacje ostrzegania, Grenlandia jako osobny kraj (`scenariusze/grenlandia.js`, `Z.stanGrenlandii(stan)`). Stary zapis dostaje Grenlandię ze świeżej gry w `Z.dostosujZapis`.
+- **Partia 5 – oceany i traktaty** (`js/ekspansja-oceany.js`): łowiska z zasobem ryb (`Z.zasobLowiska`), platformy, wiatraki, kable (`przetnij`), kopalnie dna, sztuczne wyspy, patrol floty (`N.eks.pat`), piraci (`stan.eks.pir`), losowe incydenty. Traktaty: `Z.TRAKTATY` (co obejmują i kiedy trwają), łamanie po cichu: `N.eks.cicho`; tematy głosowań mogą mieć warunek `gdy(stan)`.
+- **Partia 6 – kosmos** (`js/ekspansja-kosmos.js`, tylko 1962 i 2026): etapy „Wielkiego programu” otwierają satelity, stacje i Księżyc (działa też przy wyłączonej drodze). Satelity: `stan.eks.orb`, śmieci: `stan.eks.smi`, akcje `satelita`, `zestrzel`, `stacja` (dołączenie do cudzej), nagrody dla pierwszych: `stan.eks.pier`.
+- **Partia 7 – Antarktyda** (`js/ekspansja-antarktyda.js`, tylko 1962 i 2026): stacje badawcze w 8 sektorach, traktat z siłą 0–100 (`stan.eks.ant`, akcja `traktat`, `r: 'wzmocnij' | 'podwaz'`), surowce `korSur` po upadku traktatu albo po cichu. Kształt lądu na mapie: `scenariusze/antarktyda.js`, tworzy go `narzedzia/antarktyda.js`.
 
 ## Walka o wpływy (23.12.2026)
 
@@ -257,7 +261,11 @@ Scenariusze 1914, 1936, 1945, 1962 i 2026 dają mapę i epokę. Każde państwo 
 | `scenariusze/1914.js`, `1945.js`, `1962.js` | dane nowych scenariuszy (tworzy je `node narzedzia/scenariusze-dawne.js` z `narzedzia/dane-dawne.js`) |
 | `scenariusze/1936h.js` | **historyczny 1936: sojusze, relacje, wojna i siły – edytujesz ręcznie** |
 | `js/ekspansja-dane.js`, `js/ekspansja.js` | **ekspansja: spis sektorów i akwenów, wyprawy, placówki, spory, ruchy komputera** |
-| `js/okno-ekspansji.js`, `js/mapa-ekspansja.js` | okno „Ekspansja” i sektory na mapie |
+| `js/ekspansja-oceany.js` | łowiska, kable, kopalnie dna, patrole, piraci, incydenty, traktaty |
+| `js/ekspansja-kosmos.js` | satelity, śmieci na orbicie, stacje, Księżyc, Mars |
+| `js/ekspansja-antarktyda.js`, `scenariusze/antarktyda.js` | stacje badawcze, traktat antarktyczny, kształt lądu |
+| `js/ekspansja-polnoc.js`, `scenariusze/grenlandia.js` | wyprawy polarne, Arktyka, Grenlandia jako osobny kraj |
+| `js/okno-ekspansji.js`, `js/okno-ekspansji-obszary.js`, `js/mapa-ekspansja.js` | okno „Ekspansja” i sektory na mapie |
 | `js/epoki.js` | **wydarzenia z datami, nazwy sprzętu i technologie dla 1914, 1945, 1962 i historycznego 1936** |
 | `mapy/*.geojson` | uproszczone granice terytoriów |
 | `narzedzia/` | generator map i scenariuszy (Python + shapely), `ksztalty.js` (kształty terytoriów, Node), `miasta.js` i `miasta-dane.js` (miasta, Node) oraz `testy.js` – testy gry |

@@ -285,7 +285,7 @@
     obrona: { maski: ['ob-maski', '#7dd3fc'], szczep: ['ob-szczep', '#7dd3fc'], schrony: ['ob-schrony', '#7dd3fc'], tarcza: ['ob-tarcza', '#7dd3fc'] },
     oczy: { 1936: ['oko-nasluch', '#cbd5e1'], 2026: ['oko-satelita', '#cbd5e1'] },
     // sektory ekspansji (js/ekspansja-dane.js): klucz = pole „znak” sektora albo jego obszar
-    ekspansja: { wyspy: ['eks-wyspa', '#7fd6a3'], bezludna: ['eks-skaly', '#c2ccd9'] },
+    ekspansja: { wyspy: ['eks-wyspa', '#7fd6a3'], bezludna: ['eks-skaly', '#c2ccd9'], arktyka: ['eks-kra', '#a5e3f5'], bieguny: ['eks-biegun', '#a5e3f5'], grenlandia: ['eks-lodowiec', '#a5e3f5'], lodolamacz: ['eks-lodolamacz', '#a5e3f5'], ropa: ['szyb-naftowy', '#b9a3ff'], gaz: ['gaz', '#ffa45c'], rzadkie: ['metale-rzadkie', '#67e8f9'], zelazo: ['ruda', '#f0997b'], antarktyda: ['eks-stacja', '#d5ecf7'], badania: ['eks-stacja', '#c4b5fd'], ryby: ['eks-ryba', '#8fd3ee'], kabel: ['eks-kabel', '#f5c542'], dno: ['eks-dno', '#6fb1ff'], platforma: ['eks-platforma', '#b9a3ff'], wiatr: ['elektrownia-wiatrowa', '#a7f3d0'], sztuczna: ['eks-sztuczna', '#7fd6a3'], kosmos: ['eks-ksiezyc', '#d8dfec'], stacja: ['eks-orbita', '#7dd3fc'], mars: ['eks-planeta', '#f0997b'], satelita: ['oko-satelita', '#c4b5fd'], program: ['rakieta', '#c4b5fd'], radar: ['oko-nasluch', '#7dd3fc'] },
     baza: ['baza', '#f5c542'], bazaWroga: ['baza', '#f87171'], bazaInna: ['baza', '#cbd5e1'],
     ciesnina: ['ciesnina', '#7dd3fc'], kanal: ['kanal', '#7dd3fc'],
     szlak: ['statek', '#bfe3ff'], szlakMoj: ['statek', '#f5c542'], blokada: ['blokada', '#f87171'],
@@ -1016,7 +1016,7 @@
     }
     const stale = (global.BONUSY_STALE || {})[sc.dane || sc.id] || {};
     for (const [id, n] of Object.entries(sc.narody)) {
-      const d = {}; for (const k in Z.DZIALY) d[k] = 0;
+      const losPrzed = stan.los, d = {}; for (const k in Z.DZIALY) d[k] = 0;
       const sur = {}; for (const s in Z.SUROWCE) sur[s] = Z.ZASADY.zapasStart[s] || 0;
       const N = stan.narody[id] = {
         nazwa: n.nazwa, kolor: n.kolor, stolica: n.stolica, agresja: n.agresja || 0.03,
@@ -1064,6 +1064,7 @@
       }
       // komputer od razu sprzedaje sprzęt z fabryk, które zbuduje; człowiek wystawia ofertę sam
       if (N.gracz === 'ai') for (const f of Z.FABRYKI) if (f !== 'koszary') N.oferta[f] = true;
+      if (n.dodany) stan.los = losPrzed;   // kraj dodany później (Grenlandia) nie zmienia losowań pozostałych
     }
     for (const [a, b] of sc.wojny) stan.wojny.push({ a, b, od: 1, postep: 0 });
     for (const s of stan.sojusze) for (const a of s.czlonkowie) for (const b of s.czlonkowie) if (a < b) stan.relacje[klucz(a, b)] = 70;

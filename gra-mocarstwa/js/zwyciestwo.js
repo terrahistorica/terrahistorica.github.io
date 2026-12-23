@@ -66,7 +66,7 @@
   const labow = (stan, n) => stan.narody[n].obiekty.filter(o => o.typ === 'laboratorium' && !o.stoi && !o.sab && !o.wl).length;
   Z.bladProgramu = function (stan, n) {
     const p = Z.program(stan, n), X = R.nauka;
-    if (!Z.drogaWlaczona(stan, 'nauka')) return 'Ta droga jest wyłączona w tej partii.';
+    if (!Z.drogaWlaczona(stan, 'nauka') && !(Z.jestKosmos && Z.jestKosmos(stan))) return 'Ta droga jest wyłączona w tej partii.';   // etapy otwierają też kosmos (js/ekspansja-kosmos.js)
     if (!Z.mocarstwo(stan, n)) return 'Tylko dla mocarstw.';
     if (stan.runda < X.od) return `Od tury ${X.od}.`;
     if (p.et >= 5) return 'Program ukończony.';
@@ -340,7 +340,7 @@
       if (!Z.mocarstwo(stan, n)) return;
       const cel = Z.celKomputera(stan, n), g = x => A.gust(stan, n, x + stan.runda), p = Z.program(stan, n), rata = Z.rataProgramu(stan, n);
       // program: ma go w celu albo jest już daleko; rata nie może zjeść całej kasy
-      if (!p.za && p.et < 5 && !Z.bladProgramu(stan, n) && (cel === 'nauka' ? rata < N.skarb * 0.8 : p.et === 0 ? g('prg') < 0.03 && rata < N.skarb * 0.2 : rata < N.skarb * 0.25)) Z.akcja(stan, n, { typ: 'program' });
+      if (!p.za && p.et < 5 && !Z.bladProgramu(stan, n) && (cel === 'nauka' ? rata < N.skarb * 0.8 : p.et === 0 ? g('prg') < 0.03 && rata < N.skarb * 0.2 : rata < N.skarb * 0.25 && (!Z.zapalKosmosu || p.et < Z.zapalKosmosu(stan, n) || g('prg') < 0.08))) Z.akcja(stan, n, { typ: 'program' });
       const w = Z.wybory(stan);
       if (w && !Z.bladKandydata(stan, n) && Z.postepDrogi(stan, n, 'przywodca').p >= (cel === 'przywodca' ? 0.15 : 0.4) && Z.cenaKandydata(stan, n) < N.skarb * 0.5) Z.akcja(stan, n, { typ: 'wybory', co: 'kandyduj' });
       if (w && w.k[n] !== undefined) for (let i = 0; i < 3; i++) if (Z.poparcieSwiata(stan, n).ok || Z.cenaObietnic(stan, n) > N.skarb * 0.5 || !Z.akcja(stan, n, { typ: 'wybory', co: 'obietnice' }).ok) break;

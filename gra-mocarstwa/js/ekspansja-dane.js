@@ -12,7 +12,13 @@
   const Z = global.Mocarstwa;
 
   Z.OBSZARY = {
-    wyspy: { nazwa: 'Wyspy', ikona: '🏝️', od: 0, poziomy: ['', 'mała baza', 'baza', 'duża baza'] }
+    wyspy: { nazwa: 'Wyspy', ikona: '🏝️', od: 0, poziomy: ['', 'mała baza', 'baza', 'duża baza'] },
+    bieguny: { nazwa: 'Wyprawy polarne', ikona: '🧭', od: 0, dopoki: 1944, temat: 'bieguny' },
+    arktyka: { nazwa: 'Arktyka', ikona: '🧊', od: 1945, temat: 'arktyka', poziomy: ['', 'stacja polarna', 'baza arktyczna', 'port arktyczny'] },
+    grenlandia: { nazwa: 'Grenlandia', ikona: '🏔️', od: 1945, temat: 'grenlandia', poziomy: ['', 'zwiad geologiczny', 'kopalnia', 'wielka kopalnia'] },
+    oceany: { nazwa: 'Oceany', ikona: '🌊', od: 0, temat: 'oceany', poziomy: ['', 'platforma', 'pole naftowe', 'wielkie pole naftowe'], powody: ['Zderzenie statków', 'Zatrzymany statek i jego załoga', 'Wejście na cudze wody'] },
+    kosmos: { nazwa: 'Kosmos', ikona: '🚀', od: 1960, temat: 'kosmos', poziomy: ['', 'lądownik', 'baza księżycowa', 'osada księżycowa'], powody: ['Spór o granicę strefy na Księżycu', 'Niebezpieczne zbliżenie statków'] },
+    antarktyda: { nazwa: 'Antarktyda', ikona: '🐧', od: 1960, temat: 'antarktyda', poziomy: ['', 'obóz badawczy', 'stacja badawcza', 'wielka stacja badawcza'], powody: ['Spór o granicę strefy na lodzie', 'Zatrzymany konwój z zaopatrzeniem'] }
   };
 
   // Regiony mórz: rządzi ten, kto ma na wyspach akwenu najwięcej (suma poziomów baz)
@@ -59,6 +65,95 @@
     galapagos: wyspa('Galapagos', [-0.6, -90.6], 'pacw'),
     wielkanocna: wyspa('Wyspa Wielkanocna', [-27.1, -109.4], 'pacw')
   };
+  // Wyprawy polarne (1914 i 1936): korzyść na stałe ma pierwszy odkrywca
+  const biegun = (nazwa, p, x) => Object.assign({ o: 'bieguny', nazwa, p, wyprawa: true, tylkoWyprawa: true, koszt: 2, kor: { mod: { nauka: 0.04, poparcie: 0.1 } } }, x);
+  Object.assign(Z.SEKTORY, {
+    biegunN: biegun('Biegun Północny', [82.5, 0], { ryzyko: 1.6 }),
+    biegunS: biegun('Biegun Południowy', [-78.2, 40], { ryzyko: 1.8, koszt: 2.4 }),
+    przejscie: biegun('Przejście Północno-Zachodnie', [74.2, -98], { ryzyko: 1.3, kor: { mod: { nauka: 0.02, kontrakty: 0.02 } } }),
+    ladolodG: biegun('Wnętrze Grenlandii', [72, -40], { kor: { mod: { nauka: 0.04 } } })
+  });
+  // Arktyka: lod = potrzebne lodołamacze (topniejący lód zmniejsza wymaganie), szlakN = leży przy Szlaku Północnym, wyciek = mnożnik ryzyka wycieku
+  const lod = (nazwa, p, l, znak, kor, x) => Object.assign({ o: 'arktyka', nazwa, p, lod: l, znak, koszt: 1.1 + 0.1 * l, radar: true, kor }, x);
+  Object.assign(Z.SEKTORY, {
+    svalbard: lod('Svalbard', [78.7, 16], 0, 'badania', { mod: { nauka: 0.03 }, sur: { wegiel: 1 } }, { jeden: true, szlakN: true, badania: true }),
+    janmayen: lod('Jan Mayen', [71, -8.4], 0, 'radar', { mod: { sila_flota: 0.012, podatki: 0.002 } }, { jeden: true }),
+    barents: lod('Morze Barentsa', [73.6, 38], 0, 'ropa', { sur: { ropa: 1.2, zywnosc: 0.4 } }, { szlakN: true, wyciek: 1 }),
+    baffin: lod('Morze Baffina', [73.5, -67], 0, null, { sur: { zywnosc: 1.6 } }),
+    beaufort: lod('Morze Beauforta', [72.6, -141], 1, 'ropa', { sur: { ropa: 1.6 } }, { wyciek: 1.4 }),
+    karskie: lod('Morze Karskie', [75.6, 74], 1, 'gaz', { sur: { gaz: 1.8 } }, { szlakN: true, wyciek: 0.6 }),
+    czukockie: lod('Morze Czukockie', [70.6, -171], 1, 'gaz', { sur: { gaz: 1.4 }, mod: { podatki: 0.002 } }, { szlakN: true, wyciek: 1 }),
+    laptiew: lod('Morze Łaptiewów', [76.2, 126], 2, 'rzadkie', { sur: { rzadkie: 0.6, gaz: 0.6 } }, { szlakN: true }),
+    archipelag: lod('Archipelag Kanadyjski', [77.8, -103], 2, 'zelazo', { sur: { zelazo: 2 }, mod: { podatki: 0.002 } }),
+    basen: lod('Basen Centralny', [83.4, -170], 3, 'badania', { mod: { nauka: 0.05, sila_flota: 0.015 } }, { badania: true, wyprawa: true })
+  });
+  // Grenlandia: potrzebne wpływy w kraju; topi = tańsza, gdy lód topnieje
+  const grl = (nazwa, p, znak, kor, x) => Object.assign({ o: 'grenlandia', nazwa, p, znak, koszt: 1.2, topi: true, miejsc: 3, kor }, x);
+  Object.assign(Z.SEKTORY, {
+    grlPd: grl('Południowe fiordy', [61.6, -46.2], 'rzadkie', { sur: { rzadkie: 1.2 } }),
+    grlZach: grl('Zachodnie wybrzeże', [68.6, -51], 'zelazo', { sur: { zelazo: 1.4, zloto: 0.3 } }),
+    grlWsch: grl('Wschodnie wybrzeże', [71.4, -25], 'ropa', { sur: { ropa: 1.4 } }, { lod: 1, wyciek: 1 }),
+    grlPn: grl('Daleka Północ', [77.4, -66.5], 'radar', { mod: { sila_lotnictwo: 0.015, zwiad: 0.01 } }, { radar: true, poziomy: ['', 'lotnisko', 'baza lotnicza', 'wielka baza lotnicza'] }),
+    grlLad: grl('Lądolód', [75, -40], 'badania', { mod: { nauka: 0.05 } }, { badania: true, wyprawa: true, koszt: 1, poziomy: ['', 'obóz naukowy', 'stacja badawcza', 'ośrodek badawczy'] })
+  });
+  // Oceany: łowiska (łowią wszyscy obecni), platformy, wiatraki, kable, kopalnie dna; grupa = nagłówek w oknie
+  const ocean = (grupa, nazwa, p, znak, kor, x) => Object.assign({ o: 'oceany', grupa, nazwa, p, znak, koszt: 1, kor }, x);
+  const lowisko = (nazwa, p, ile) => ocean('Łowiska', nazwa, p, 'ryby', { sur: { zywnosc: ile } }, { lowisko: true, koszt: 0.6, poziomy: ['', 'kutry', 'flota rybacka', 'flota dalekomorska'] });
+  const kabel = (nazwa, p) => ocean('Kable podmorskie', nazwa, p, 'kabel', { mod: { podatki: 0.005, zwiad: 0.012 } }, { kabel: true, jeden: true, koszt: 1.1, poziomy: ['', 'stacja kablowa', 'węzeł kablowy', 'centrum kablowe'] });
+  const wiatr = (nazwa, p) => ocean('Wiatraki na morzu', nazwa, p, 'wiatr', { mod: { prad: 0.05, emisja: -0.02 } }, { od: 2000, koszt: 0.9, poziomy: ['', 'park wiatrowy', 'duży park wiatrowy', 'wielki park wiatrowy'] });
+  const kopalnia = (nazwa, p, sur) => ocean('Kopalnie na dnie', nazwa, p, 'dno', { sur }, { od: 1960, dno: true, wyprawa: true, koszt: 1.3, poziomy: ['', 'odwiert próbny', 'kopalnia dna', 'wielka kopalnia dna'] });
+  Object.assign(Z.SEKTORY, {
+    lowNowaF: lowisko('Ławice Nowej Fundlandii', [45.4, -50.4], 2.4),
+    lowPeru: lowisko('Wody Peru', [-13, -80.5], 2.6),
+    lowOchock: lowisko('Morze Ochockie', [55, 149.5], 2.2),
+    lowAfryka: lowisko('Wybrzeże Afryki Zachodniej', [18.6, -19.6], 2),
+    lowPacyfik: lowisko('Równikowy Pacyfik', [1.5, 172], 2),
+    ropaPoln: ocean('Platformy wiertnicze', 'Morze Północne', [57, 2], 'platforma', { sur: { ropa: 1.2, gaz: 0.6 } }, { od: 1945, wyciek: 0.8, koszt: 1.2 }),
+    ropaMeks: ocean('Platformy wiertnicze', 'Zatoka Meksykańska', [26, -92.5], 'platforma', { sur: { ropa: 1.7 } }, { od: 1945, wyciek: 1.2, koszt: 1.2 }),
+    ropaGwin: ocean('Platformy wiertnicze', 'Zatoka Gwinejska', [2.6, 4], 'platforma', { sur: { ropa: 1.6 } }, { od: 1960, wyciek: 1, koszt: 1.1 }),
+    ropaBraz: ocean('Platformy wiertnicze', 'Szelf brazylijski', [-25, -42], 'platforma', { sur: { ropa: 1.4 } }, { od: 2000, wyciek: 0.8, koszt: 1.1 }),
+    wiatrDogger: wiatr('Ławica Dogger', [54.9, 5]),
+    wiatrBaltyk: wiatr('Bałtyk', [56, 18.6]),
+    wiatrTajwan: wiatr('Cieśnina Tajwańska', [24, 118.9]),
+    kabelAtl: kabel('Kabel transatlantycki', [51, -28]),
+    kabelInd: kabel('Kabel Indie – Europa', [14, 63]),
+    kabelPac: kabel('Kabel transpacyficzny', [39, -168]),
+    kabelPol: kabel('Kabel południowy', [-12, -27]),
+    dnoClar: kopalnia('Strefa Clarion-Clipperton', [13, -138], { kobalt: 0.8, rzadkie: 0.4 }),
+    dnoCook: kopalnia('Dno przy Wyspach Cooka', [-19, -160], { kobalt: 1 }),
+    dnoInd: kopalnia('Basen Środkowoindyjski', [-16, 84], { kobalt: 0.5, rzadkie: 0.6 }),
+    dnoAtl: kopalnia('Grzbiet Śródatlantycki', [24, -46], { zloto: 0.5, rzadkie: 0.4 }),
+    // sztuczne wyspy: usypane na rafach, liczą się w akwenie jak zwykłe wyspy
+    sztDal: wyspa('Rafa Scarborough', [15.2, 117.6], 'dal', { od: 2000, sztuczna: true, znak: 'sztuczna', koszt: 1.7, kor: { mod: { podatki: 0.004, sila_lotnictwo: 0.015 } }, poziomy: ['', 'usypana wyspa', 'port i pas startowy', 'morska twierdza'] }),
+    sztInd: wyspa('Rafa przy Malediwach', [2.4, 69.6], 'ind', { od: 2000, sztuczna: true, znak: 'sztuczna', koszt: 1.7, kor: { mod: { podatki: 0.004, sila_lotnictwo: 0.015 } }, poziomy: ['', 'usypana wyspa', 'port i pas startowy', 'morska twierdza'] }),
+    sztPac: wyspa('Rafa Minerwy', [-23.6, -178], 'pacz', { od: 2000, sztuczna: true, znak: 'sztuczna', koszt: 1.7, kor: { mod: { podatki: 0.004, sila_lotnictwo: 0.015 } }, poziomy: ['', 'usypana wyspa', 'port i pas startowy', 'morska twierdza'] })
+  });
+  // Kosmos: stacje orbitalne (jedna na miejsce, inni mogą dołączyć), Księżyc i wyprawa na Marsa; bez miejsca na mapie
+  const kosmos = (grupa, nazwa, znak, koszt, kor, x) => Object.assign({ o: 'kosmos', grupa, nazwa, znak, koszt, kor, bezDesantu: true }, x);
+  const stacja = (nazwa, kor) => kosmos('Stacje orbitalne', nazwa, 'stacja', 2.4, kor, { stacja: true, jeden: true, bezSporu: true, badania: true, poziomy: ['', 'moduł', 'stacja orbitalna', 'wielka stacja'] });
+  const ksiezyc = (nazwa, kor, x) => kosmos('Księżyc', nazwa, null, 2, kor, Object.assign({ ksiezyc: true, wyprawa: true, miejsc: 3 }, x));
+  Object.assign(Z.SEKTORY, {
+    stacjaNiska: stacja('Niska orbita', { mod: { nauka: 0.07, podatki: 0.004 } }),
+    stacjaWysoka: stacja('Wysoka orbita', { mod: { nauka: 0.05, sila_lotnictwo: 0.02 } }),
+    stacjaPunkt: stacja('Orbita Księżyca', { mod: { nauka: 0.08 } }),
+    ksBiegun: ksiezyc('Biegun południowy', { mod: { nauka: 0.05, podatki: 0.006 }, sur: { paliwo: 0.5 } }),
+    ksSpokoj: ksiezyc('Morze Spokoju', { sur: { rzadkie: 1.2 } }),
+    ksBurze: ksiezyc('Ocean Burz', { sur: { rzadkie: 0.7, kobalt: 0.7 } }),
+    ksTyl: ksiezyc('Niewidoczna strona', { mod: { nauka: 0.07, zwiad: 0.01 } }, { badania: true }),
+    mars: kosmos('Mars', 'Wyprawa na Marsa', 'mars', 7, { mod: { nauka: 0.08, poparcie: 0.2, podatki: 0.01 } }, { mars: true, wyprawa: true, tylkoWyprawa: true, ryzyko: 2 })
+  });
+  // Antarktyda: kor = badania (zawsze), korSur = surowce spod lodu (po upadku traktatu albo po cichu)
+  const antarktyda = (nazwa, p, korSur, x) => Object.assign({ o: 'antarktyda', nazwa, p, znak: 'badania', wyprawa: true, badania: true, koszt: 1.1, ryzyko: 1.2, kor: { mod: { nauka: 0.04 } }, korSur }, x);
+  Object.assign(Z.SEKTORY, {
+    antPolwysep: antarktyda('Półwysep Antarktyczny', [-67.6, -65.5], { zywnosc: 1, ropa: 0.6 }, { ryzyko: 0.7, koszt: 0.9 }),
+    antWeddell: antarktyda('Morze Weddella', [-72, -45], { ropa: 1.6 }),
+    antMaud: antarktyda('Ziemia Królowej Maud', [-74, 6], { rzadkie: 0.9 }),
+    antEnderby: antarktyda('Ziemia Enderby', [-69.5, 52], { zelazo: 1.2, zloto: 0.4 }),
+    antWilkes: antarktyda('Ziemia Wilkesa', [-70, 105], { wegiel: 1.5, zloto: 0.3 }),
+    antAdela: antarktyda('Ziemia Adeli', [-69.5, 138], { kobalt: 0.8 }, { ryzyko: 1.4 }),
+    antRoss: antarktyda('Morze Rossa', [-75.5, -175], { gaz: 1.6, ropa: 0.6 }),
+    antByrd: antarktyda('Ziemia Marie Byrd', [-76.5, -120], { rzadkie: 0.5, kobalt: 0.5 }, { ryzyko: 1.6 })
+  });
   // prawdziwe bazy na start – tylko scenariusz „Historyczny 1936” (kod państwa → wyspy z poziomem)
   Z.BAZY_HISTORYCZNE = { '1936h': { 200: { bermudy: 1, falklandy: 1, wniebowstapienie: 1, helena: 1, diego: 1, andamany: 1 }, 2: { guam: 1, midway: 1, wake: 1 }, 740: { okinawa: 1, truk: 2 }, 220: { martynika: 1 }, 230: { baleary: 1 } } };
 })(typeof window !== 'undefined' ? window : globalThis);

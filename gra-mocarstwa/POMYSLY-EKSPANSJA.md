@@ -96,3 +96,40 @@ Praca: 8 partii bez stopów, po każdej testy i lokalny commit (bez push, wysył
 - W trybie prostym przycisk „Ekspansja” pojawia się od tury 8.
 - Dolny pasek ma teraz 11 przycisków, dlatego „Legenda” na mniejszych ekranach jest samą ikoną.
 
+**Partia 3 (Arktyka)**
+- 1914 i 1936: cztery wyprawy (oba bieguny, Przejście Północno-Zachodnie, wnętrze Grenlandii); korzyść na stałe ma tylko pierwszy odkrywca.
+- Od 1945: 10 sektorów. Lód topnieje w trzech stopniach (1,5, 1,65 i 1,8 °C ocieplenia); w 1945 i 1962 potrzebne są lodołamacze.
+- Zniżka 20% dla państw z arktycznym brzegiem. Każdy inny też ją dostanie, gdy zdobędzie 25% wpływów w kraju Arktyki.
+- Szlak Północny: rządzący ma od +1% do +2,5% podatków, wszyscy z lodołamaczami kontrakty tańsze o 3%.
+- Wyciek ropy: do ok. 5% szans na turę przy największej placówce; kara, gorsze relacje, sektor stoi 3 tury.
+- Stacja ostrzegania zwiększa szansę tarczy o 6 punktów (najwyżej 18), ale tylko gdy państwo ma tarczę.
+
+**Partia 4 (Grenlandia)**
+- Trzy drogi do przejęcia opieki: oferta kupna (droga, zależy od relacji z Danią), referendum niepodległości, umowa o stowarzyszeniu. Efektem jest państwo satelickie, nie wcielenie ziemi.
+- Sektory wymagają wpływów 8%, 16% i 24% na kolejne poziomy.
+- Zadowolenie mieszkańców: kopalnie je obniżają, szkoły podnoszą; poniżej 30 zaczynają się protesty.
+- Stare zapisy też dostają Grenlandię jako osobny kraj, chyba że ktoś ją już wcześniej zdobył.
+
+**Partia 5 (oceany i traktaty)**
+- Łowiska i kable są w każdej epoce, platformy od 1945, kopalnie dna od 1962, wiatraki i trzy sztuczne wyspy tylko w 2026.
+- Na łowisku łowią wszyscy obecni (prowadzący całość, pozostali połowę). Przy zbyt wielu statkach ryb ubywa; można łowić oszczędnie.
+- Kabel można przeciąć: 65% szans, 45% szans na wykrycie sprawcy, naprawa po 4 turach.
+- Patrol floty działa w jednym akwenie naraz i kosztuje co turę pieniądze oraz paliwo.
+- Piraci podnoszą ceny dostaw o 4%; najczęściej pojawiają się tam, gdzie nikt nie rządzi.
+- Traktaty „Zakaz kopania na dnie” i „Ochrona łowisk” przyjmuje głosowanie światowe. Łamanie po cichu: 7% ryzyka wykrycia na turę za placówkę.
+
+**Partia 6 (kosmos)**
+- Na orbicie mieści się 26 satelitów w 2026 i 12 w 1962. Każde mocarstwo ma najwyżej po 3 satelity łączności, nawigacji i pogody.
+- Etap 1 „Wielkiego programu” otwiera satelity, etap 3 stacje orbitalne, etap 4 Księżyc. Program można prowadzić także wtedy, gdy ta droga do zwycięstwa jest wyłączona.
+- Zestrzelenie satelity dodaje 14% śmieci na orbicie. Śmieci psują starty i niszczą satelity wszystkim; co turę ubywa 1,5%.
+- Trzy stacje orbitalne, każda dla jednego właściciela i najwyżej trzech partnerów (sojusz albo dobre relacje).
+- Księżyc ma 4 sektory. Wyprawa na Marsa wymaga bazy księżycowej poziomu 2.
+- Pierwszy satelita, stacja, baza na Księżycu i wyprawa na Marsa dają jednorazową nagrodę: pieniądze, poparcie i naukę.
+
+**Partia 7 (Antarktyda)**
+- Traktat obowiązuje od startu w 1962 i 2026 i ma siłę 70 na 100. Mocarstwa mogą go bronić (+5) albo podważać (−6), raz na 3 tury.
+- Topnienie lodu osłabia traktat, stacje co najmniej pięciu państw go wzmacniają. Głosowanie światowe może go znieść od razu.
+- Dopóki traktat trwa, wolno tylko badać: nie ma sporów, desantów ani wydobycia. Po cichu można wydobywać połowę, z ryzykiem wykrycia.
+- Po upadku traktat już nie wraca: prowadzący w sektorze wydobywa surowce spod lodu, a o sektory można się spierać i walczyć.
+- Ląd na mapie jest ucięty na 84. równoleżniku, bo dalej na południe ta mapa bardzo rozciąga kształty.
+

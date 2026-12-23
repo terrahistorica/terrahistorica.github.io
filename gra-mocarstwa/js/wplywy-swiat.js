@@ -66,7 +66,7 @@
     return h < (g.temat === 'tajne' ? 0.45 : 0.65) ? 'za' : 'przeciw';
   };
   function nowyGlos(stan, moc) {
-    const temat = wybierz(stan, Object.keys(WP.TEMATY).filter(t => !Z.uchwala(stan, t))), g = { temat, do: stan.runda + S.glosowanie.czas, g: {} };
+    const temat = wybierz(stan, Object.keys(WP.TEMATY).filter(t => !Z.uchwala(stan, t) && (!WP.TEMATY[t].gdy || WP.TEMATY[t].gdy(stan)))), g = { temat, do: stan.runda + S.glosowanie.czas, g: {} };
     if (temat === 'sankcje') g.cel = moc.map(n => ({ n, o: moc.reduce((a, x) => a + (x === n ? 0 : Z.relacja(stan, n, x)), 0) })).sort((a, b) => a.o - b.o || (a.n < b.n ? -1 : 1))[0].n;   // najmniej lubiane mocarstwo
     stan.wp.glos = g;
     wpis(stan, `🌐 🗳️ Głosowanie światowe: ${WP.TEMATY[temat].nazwa.toLowerCase()}${g.cel ? ` (${naz(stan, g.cel)})` : ''}. Głosy przez ${S.glosowanie.czas} tury.`, 'dyplomacja', moc);

@@ -14,13 +14,17 @@
     m.bindTooltip(`<b>${T.esc(S.nazwa)}</b><br>${lid ? T.esc(stan.narody[lid.n].nazwa) + (lid.n === ja ? ' (ty)' : '') : 'wolne miejsce'}`, { className: 'podpowiedz', direction: 'top', offset: [0, -px / 2 - 4] });
     m.on('click', () => GM.naPrzycisk('eks', id));
   }
+  GM.warstwyEkspansji.push((stan, ja, T) => {   // napis nad Antarktydą z siłą traktatu
+    if (!M.jestAntarktyda || !M.jestAntarktyda(stan)) return; const sila = M.silaTraktatu(stan);
+    L.marker([-73.5, 75], { icon: L.divIcon({ className: 'eks-akwen eks-lad', iconSize: [0, 0], html: `<span>Antarktyda<small>${sila ? `traktat ${M.liczba(sila, 0)}%` : 'bez traktatu'}</small></span>` }), keyboard: false, bubblingMouseEvents: false, zIndexOffset: 380 }).addTo(T.grupa).on('click', () => GM.naPrzycisk('eksObszar', 'antarktyda'));
+  });
   GM.rysujEkspansje = function (stan, ja, T) {
     if (!stan.eks || !ja || !M.mocarstwo(stan, ja)) return;
     if (T.tryb) {
       for (const [a, A] of Object.entries(M.AKWENY)) {
         const k = M.kontrolaAkwenu(stan, a), kol = k ? T.kolor(stan.narody[k].kolor) : PUSTY;
         for (const id of M.sektory(stan, 'wyspy')) { const S = M.SEKTORY[id]; if (S.akw === a && Math.abs(S.p[1] - A.s[1]) < 180) L.polyline([A.s, S.p], { color: kol, weight: k ? 2 : 1.2, opacity: k ? 0.75 : 0.4, dashArray: k ? null : '3 6', interactive: false }).addTo(T.grupa); }
-        L.marker(A.np || A.s, { icon: L.divIcon({ className: 'eks-akwen' + (k === ja ? ' moj' : ''), iconSize: [0, 0], html: `<span><i style="background:${kol}"></i>${T.esc(A.nazwa)}<small>${k ? T.esc(stan.narody[k].nazwa) : 'bez gospodarza'}</small></span>` }), keyboard: false, bubblingMouseEvents: false, zIndexOffset: 380 }).addTo(T.grupa).on('click', () => GM.naPrzycisk('eksObszar', 'wyspy'));
+        L.marker(A.np || A.s, { icon: L.divIcon({ className: 'eks-akwen' + (k === ja ? ' moj' : ''), iconSize: [0, 0], html: `<span><i style="background:${kol}"></i>${T.esc(A.nazwa)}<small>${k ? T.esc(stan.narody[k].nazwa) : 'bez gospodarza'}${M.piraci && M.piraci(stan, a) ? ' · 🏴‍☠️ piraci' : ''}</small></span>` }), keyboard: false, bubblingMouseEvents: false, zIndexOffset: 380 }).addTo(T.grupa).on('click', () => GM.naPrzycisk('eksObszar', 'wyspy'));
       }
       for (const f of GM.warstwyEkspansji) f(stan, ja, T);
     }

@@ -209,8 +209,9 @@
     mapa = L.map('map', {
       zoomControl: true, minZoom: 2, maxZoom: 7, worldCopyJump: false, zoomSnap: 0.25,
       renderer: L.svg({ padding: 1 }),   // rysuje też to, co tuż poza ekranem – przy przesuwaniu mapy nie widać pustych miejsc
-      maxBounds: [[-70, -220], [85, 220]], maxBoundsViscosity: 0.8
+      maxBounds: [[-84, -220], [85, 220]], maxBoundsViscosity: 0.8
     }).setView([30, 15], 2.5);
+    if (window.ANTARKTYDA) L.polygon(window.ANTARKTYDA.map(w => [w]), { className: 'antarktyda', color: '#8fb3cc', weight: 0.8, fillColor: '#dce8f2', fillOpacity: 0.5, interactive: false }).addTo(mapa);   // ląd bez państw, tylko do ekspansji
     mapa.zoomControl.setPosition('bottomleft');
     siatka = siatkaAtlasu();
     podpisy = L.layerGroup().addTo(mapa);
