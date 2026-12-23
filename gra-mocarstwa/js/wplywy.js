@@ -226,8 +226,8 @@
     for (const k of male) { for (const n of Object.keys(stan.wp.k[k].u)) satelitaZWplywow(stan, k, n); pilnujSatelitow(stan, k); }
     // punkty za kraje w strefie
     for (const n of moc) {
-      const N = stan.narody[n], ile = Z.strefa(stan, n).length;
-      if (N.zad && ile) N.zad.wpl = zaokr((N.zad.wpl || 0) + Z.punktyZaStrefy(stan, n), 1000);
+      const N = stan.narody[n], pkt = Z.punktyZaStrefy(stan, n);
+      if (N.zad && pkt) N.zad.wpl = zaokr((N.zad.wpl || 0) + pkt, 1000);
     }
   });
   Z.punktyZaStrefy = (stan, n) => zaokr(Z.strefa(stan, n).length * R.punkty, 1000);

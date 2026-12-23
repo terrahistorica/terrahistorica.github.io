@@ -1066,3 +1066,5 @@ h2 > .zwijanie { font: 500 13px/1.3 "DM Sans", system-ui, sans-serif; float: rig
 .wp-pole { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; }
 .wp-pole input { width: 84px; }
 .wp-dane { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; }
+.wp-grozne { border-color: #c5463a88; background: #c5463a1c; }
+.wp-front { display: flex; height: 8px; border-radius: 99px; overflow: hidden; margin: 5px 0; }

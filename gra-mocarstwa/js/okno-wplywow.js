@@ -74,7 +74,7 @@
           ${WP.rywale && WP.rywale(s, ja, k).length ? `<label class="wp-pole">Rywal <select data-rywal>${WP.rywale(s, ja, k).map(r => `<option value="${r}" ${W.rywal[k] === r ? 'selected' : ''}>${esc(narod(r).nazwa)}</option>`).join('')}</select></label>` : ''}</div>
         ${grupy}
         ${W.sekcje.filter(x => !x.przed).map(x => x.html(k)).join('')}
-        <div class="wp-dane">${[['wplywyAkcje', 'Działania'], ['wplywyKraje', 'Kraje'], ['wplywyGosp', 'Gospodarka'], ['wplywyPol', 'Polityka i tajne']].map(x => temat(...x)).join(' ')}</div>
+        <div class="wp-dane">${[['wplywyAkcje', 'Działania'], ['wplywyKraje', 'Kraje'], ['wplywyGosp', 'Gospodarka'], ['wplywyPol', 'Polityka i tajne'], ['wplywyWoj', 'Wojsko']].map(x => temat(...x)).join(' ')}</div>
         <div class="stopka"><button data-wp-lista>← Wszystkie kraje</button><button data-na-mape="${k}">${ikona('mapa')} Na mapie</button><button data-zamknij>Zamknij</button></div>`, { klasa: 'szerokie wp-okno' });
       o.dataset.wpKraj = k;
       W.obsluz(o, () => W.kraj(k));

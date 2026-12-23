@@ -44,7 +44,7 @@ if (BLOK === null && !process.argv.includes('po-kolei')) {
 const G = (...p) => path.join(__dirname, '..', ...p);
 globalThis.window = globalThis;
 require(G('scenariusze', '2026.js')); require(G('scenariusze', '1936.js')); require(G('scenariusze', 'bonusy-stale.js')); require(G('scenariusze', 'eksport.js')); require(G('scenariusze', 'zloza.js')); require(G('scenariusze', 'ksztalty.js')); require(G('scenariusze', 'miasta.js'));
-const M = require(G('js', 'logika.js')); for (const p of ['wplywy', 'wplywy-kraje', 'wplywy-gospodarka', 'wplywy-polityka']) require(G('js', p + '.js')); require(G('js', 'ai.js')); require(G('js', 'ai-wplywy.js'));
+const M = require(G('js', 'logika.js')); for (const p of ['wplywy', 'wplywy-kraje', 'wplywy-gospodarka', 'wplywy-polityka', 'wplywy-wojsko']) require(G('js', p + '.js')); require(G('js', 'ai.js')); require(G('js', 'ai-wplywy.js'));
 const DLUGI = process.argv.includes('dlugi');
 // pokój na start (wojny dopiero od tury 4): testy pojedynczych zasad wypowiadają wojny w 1. turze, więc zasada jest wyłączona;
 // sprawdza ją sekcja 5, a partie komputerów (sekcja 7 i dalej) grają już z nią
@@ -71,6 +71,7 @@ function usterki(stan) {
     const suma = Object.values(K.u).reduce((a, x) => a + x, 0);
     if (!stan.narody[k] || suma > 100.5 || Object.entries(K.u).some(([n, x]) => !(x > 0 && x <= 100) || !M.mocarstwo(stan, n))) u.push('złe wpływy w ' + k + ' ' + JSON.stringify(K.u));
   }
+  for (const x of M.kryzysy(stan)) if (!stan.narody[x.k].zyje || ![x.a, x.b].includes(x.ruch) || !(x.st >= 0 && x.st < 3) || !stan.narody[x.a].zyje || !stan.narody[x.b].zyje) u.push('zły kryzys ' + JSON.stringify(x));
   for (const [n, N] of Object.entries(stan.narody)) if (N.wpA && !(N.wpA.ile >= 0 && Number.isInteger(N.wpA.ile))) u.push('licznik działań ' + n);
   if (new Set(stan.kontrakty.map(k => k.id)).size !== stan.kontrakty.length) u.push('powtórzone numery kontraktów');
   for (const w of stan.wojny) for (const k of ['a', 'b']) if (w['p' + k] && !M.POSTAWY[w['p' + k]]) u.push('zła postawa ' + JSON.stringify(w));
@@ -1989,6 +1990,31 @@ if (czesc()) {
   s = czysta(20, 60); ok('rząd na uchodźstwie osłabia prowadzącego', W(s, 'uchodzstwo', 'SVK').ok && M.staleWplywy(s, 'SVK', 'DEU').zrodla.some(x => x[1] < 0) && M.staleWplywy(s, 'SVK', 'POL').ile > 0 && spojny(s));
 }
 
+naglowek('5k. Walka o wpływy: wojsko bez otwartej wojny (etap 5)');
+if (czesc()) {
+  const WP = M.WPLYWY, S = M.ZASADY.wplywy.wojsko, runda = s => { s.runda++; for (const f of M.haki.runda) f(s); }, W = (s, co, cel, x, n = 'POL') => M.akcja(s, n, Object.assign({ typ: 'wplyw', co, cel }, x));
+  const czysta = (moje = 40, jego = 40, z = 5) => { const s = gra(['POL', 'DEU'], z); s.runda = 6; delete s.wp; s.pakty = []; naTure(s, 'POL'); for (const n of ['POL', 'DEU']) { bogaty(s, n); uzbroj(s, n); s.narody[n].d.dyplomacja = 9; } for (const k of ['SVK', 'CZE']) { WP.kraj(s, k).u = { POL: moje, DEU: jego }; WP.kraj(s, k).wyb = 999; } return s; };
+  const ruch = (s, n, co) => { naTure(s, n); return M.akcja(s, n, { typ: 'kryzysRuch', id: M.kryzysy(s)[0].id, co }); };
+  let s = czysta(); ok('kryzys: rywal musi odpowiedzieć', W(s, 'kryzys', 'SVK', { rywal: 'DEU' }).ok && M.kryzysy(s)[0].ruch === 'DEU' && !M.akcja(s, 'POL', { typ: 'kryzysRuch', id: M.kryzysy(s)[0].id, co: 'podbij' }).ok);
+  const u0 = kopia(s); ok('kto ustępuje, traci wpływy', ruch(s, 'DEU', 'ustap').ok && M.wplyw(s, 'SVK', 'DEU') < 12 && M.wplyw(s, 'SVK', 'POL') > 50 && !M.kryzysy(s).length);
+  s = kopia(u0); const c1 = M.cenaPodbicia(s, 'DEU', M.kryzysy(s)[0]); ruch(s, 'DEU', 'podbij'); ok('podbicie: teraz odpowiada druga strona, a stawka rośnie', M.kryzysy(s)[0].ruch === 'POL' && M.cenaPodbicia(s, 'DEU', M.kryzysy(s)[0]) > c1 * 1.9);
+  ruch(s, 'POL', 'podbij'); ok('po dwóch podbiciach wojny jeszcze nie ma', !M.wWojnie(s, 'POL', 'DEU')); ruch(s, 'DEU', 'podbij'); ok('trzecie podbicie to wojna', M.wWojnie(s, 'POL', 'DEU') && !M.kryzysy(s).length);
+  s = kopia(u0); runda(s); runda(s); ok('brak odpowiedzi = ustąpienie', M.wplyw(s, 'SVK', 'DEU') < 15 && !M.kryzysy(s).length);
+  s = czysta(); s.runda = 2; ok('na początku gry kryzysów nie ma', !W(s, 'kryzys', 'SVK', { rywal: 'DEU' }).ok);
+
+  s = czysta(); ok('wojna zastępcza wybucha', W(s, 'zastepcza', 'SVK', { rywal: 'DEU' }).ok && M.wojnaZastepcza(s, 'SVK').a === 'POL' && !M.wWojnie(s, 'POL', 'DEU'));
+  const z0 = kopia(s); M.wojnaZastepcza(s, 'SVK').post = 95; ok('wsparcie przesuwa front', W(s, 'wesprzyj', 'SVK', { skala: 1 }).ok && M.wojnaZastepcza(s, 'SVK').post === 100); runda(s); ok('zwycięzca zyskuje, przegrany traci', !M.wojnaZastepcza(s, 'SVK') && M.wplyw(s, 'SVK', 'POL') > 50 && M.wplyw(s, 'SVK', 'DEU') < 18);
+  s = kopia(z0); for (let i = 0; i < S.zastepcza.czas; i++) { M.wojnaZastepcza(s, 'SVK').post = 0; WP.kraj(s, 'SVK').u = { POL: 40, DEU: 40 }; runda(s); }
+  ok('długa wojna bez zwycięzcy dzieli kraj, każda strona ma połowę punktów', !!WP.dane(s, 'SVK').pod && M.punktyZaStrefy(s, 'POL') === 0.1 && M.punktyZaStrefy(s, 'DEU') === 0.1);
+  WP.zmien(s, 'SVK', 'POL', 30); runda(s); ok('kto zdobędzie 50%, jednoczy kraj', !WP.dane(s, 'SVK').pod);
+
+  s = czysta(60, 30); ok('baza: jedno miejsce', W(s, 'baza', 'SVK').ok && WP.dane(s, 'SVK').baza.n === 'POL'); naTure(s, 'DEU'); ok('słabszy rywal bazy nie wyprze', !W(s, 'baza', 'SVK', {}, 'DEU').ok);
+  WP.kraj(s, 'SVK').u = { POL: 20, DEU: 60 }; ok('silniejszy wyprze', W(s, 'baza', 'SVK', {}, 'DEU').ok && WP.dane(s, 'SVK').baza.n === 'DEU');
+  s = czysta(); ok('strefa zakazu lotów blokuje działania wojskowe rywala', W(s, 'zakazLotow', 'SVK').ok && (naTure(s, 'DEU'), /zakazu lotów/.test(W(s, 'bron', 'SVK', {}, 'DEU').blad)) && W(s, 'szkola', 'SVK', {}, 'DEU').ok);
+  s = czysta(); ok('misja pokojowa tylko w kryzysie', !W(s, 'misja', 'LTU').ok && (WP.kraj(s, 'LTU').zd = { typ: 'kryzys', o: 'fala strajków', od: s.runda, do: s.runda + 2, kto: [] }) && W(s, 'misja', 'LTU').ok && M.staleWplywy(s, 'LTU', 'POL').ile >= S.misja.stale);
+  s = czysta(); ok('najemnicy zabierają rywalowi wpływy, pokaz siły zwiększa nacisk', W(s, 'najemnicy', 'SVK', { rywal: 'DEU' }).ok && M.wplyw(s, 'SVK', 'DEU') < 32 && W(s, 'pokaz', 'CZE').ok && M.nacisk(s, 'CZE') >= 7 && spojny(s));
+}
+
 naglowek('6. Błędne dane nie psują gry');
 if (czesc()) {
   const s = gra('POL'); bogaty(s, 'POL', 500, 10);
@@ -2065,7 +2091,7 @@ naglowek('8. Losowe klikanie – trzech graczy robi przypadkowe (także bezsenso
       { typ: 'inwestuj', cel }, { typ: 'inwestuj', cel: los(zywe) }, { typ: 'ulepszInwestycje', id: inw() }, { typ: 'zamknijInwestycje', id: inw() }, { typ: 'wykupFirme', cel: rnd() < 0.5 ? cel : los(zywe), poz: los([1, 2, 3, 0, NaN]) },
       { typ: 'zamknijPlacowke', cel: los(zywe), cudza: rnd() < 0.5 }, { typ: 'gospodarkaWojenna', wl: rnd() < 0.5 }, { typ: 'targuj', cel }, { typ: 'zestawZetonow' }, { typ: 'obstaw', stawki: [20, 20] },
         { typ: 'kopalniaZag', cel, s: los(Object.keys(M.SUROWCE)) }, { typ: 'sprzedajKopalnieZag', id: (los(stan.kopZag || []) || {}).id }, { typ: 'zaZloto', co: los(Object.keys(M.ZA_ZLOTO)), m: (los(M.miasta(stan, n)) || {}).id, cel }, { typ: 'przedmiescia', m: (los(M.miasta(stan, n)) || {}).id }, { typ: 'sprowadz', m: (los(M.miasta(stan, n)) || {}).id, ile: 10 * Math.floor(rnd() * 16) }, { typ: 'robotyzacja' },
-      { typ: 'wymiana', cel, oddaje: los(M.krajeZWplywem(stan, n)), chce: los(M.maleKraje(stan)) }, { typ: 'wplyw', co: los(['minister', 'referendum']), cel: los(M.krajeZWplywem(stan, n)) || cel, m: los(['fin', 'obr', 'zag', 'zas']), o: los(['baza', 'sojusz', 'waluta']) },
+      { typ: 'kryzysRuch', id: (los(M.kryzysy(stan)) || {}).id, co: los(['ustap', 'podbij', 'xx']) }, { typ: 'wymiana', cel, oddaje: los(M.krajeZWplywem(stan, n)), chce: los(M.maleKraje(stan)) }, { typ: 'wplyw', co: los(['minister', 'referendum']), cel: los(M.krajeZWplywem(stan, n)) || cel, m: los(['fin', 'obr', 'zag', 'zas']), o: los(['baza', 'sojusz', 'waluta']) },
       { typ: 'przetarg', id: (los(M.przetargi(stan)) || {}).id, kwota: los([10, 25, 5, NaN, 99999]) },
       { typ: 'wplyw', co: los(Object.keys(M.WPLYWY.akcje).concat('xx')), cel, rywal: los(zywe), m: los(['fin', 'obr', 'zag', 'zas', 'xx']), o: los(['baza', 'sojusz', 'waluta', 'xx']), skala: los([1, 2, 3, 9, NaN]) }, { typ: 'wplyw', co: los(Object.keys(M.WPLYWY.akcje)), cel: los(M.maleKraje(stan)), skala: 1 }, { typ: 'wplyw', co: los(Object.keys(M.WPLYWY.akcje)), cel: los(M.krajeZWplywem(stan, n)) || cel, skala: los([1, 2, 3]) },
       { typ: 'ultimatum', cel, rodzaj: los(Object.keys(M.KONCESJE).concat('xx')) }, { typ: 'ultimatum', cel: los(zywe), rodzaj: los(Object.keys(M.KONCESJE)) }, { typ: 'opozycja', cel }, { typ: 'opozycjaStop', cel }, { typ: 'uwolnij', cel },

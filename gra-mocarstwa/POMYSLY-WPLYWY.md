@@ -112,7 +112,7 @@ Lista z 22.12.2026. Wszystkie 58 punktów jest wybranych. Stan prac jest przy et
 2. ✅ **Życie mniejszych krajów:** 6, 20, 21, 22, 35, 37, 38, 55, 57, 58.
 3. ✅ **Gospodarka:** 9, 16, 30, 31, 32, 39, 40, 41, 42, 43, 44, 56.
 4. ✅ **Polityka i tajne działania:** 10, 11, 13, 29, 33, 36, 45, 46, 47, 48, 49.
-5. **Wojsko bez otwartej wojny:** 12, 14, 34, 50, 51, 52, 53, 54.
+5. ✅ **Wojsko bez otwartej wojny:** 12, 14, 34, 50, 51, 52, 53, 54.
 6. **Rywalizacja światowa:** 17, 18, 24, 25, 26, 27, 28.
 
 Uwaga: w grze jest już dział „Wpływy obcych mocarstw” (siatki obcych agentów) – trzeba uniknąć pomylenia nazw.
@@ -157,4 +157,11 @@ Uwaga: w grze jest już dział „Wpływy obcych mocarstw” (siatki obcych agen
 - Licytacja: kraj sporny zatrzymuje pieniądze obu stron; wyższa oferta +10%, niższa −6%.
 - Wymiana: partner dostaje połowę wpływów, z których rezygnujesz (reszta wraca do niezależności).
 - Referendum: przegrane kosztuje 8% wpływów.
+
+**Etap 5**
+- Kryzysy są możliwe od tury 4, gdy obie strony mają co najmniej 25%, a nie łączy ich sojusz ani pakt. Ustąpienie: −30%, druga strona +15%. Brak odpowiedzi przez 2 tury = ustąpienie.
+- Komputer rzadko zaczyna kryzys, tylko z przewagą wojska; na trzecie podbicie idzie tylko, gdy jest silniejszy i nie prowadzi innej wojny.
+- Wojna zastępcza trwa najwyżej 8 tur, potem kraj dzieli się na 12 tur (po 45%, każda strona dostaje połowę punktów za kraj).
+- Baza: jedno miejsce w kraju. Cudzą wyprzesz dopiero od 50% wpływów i gdy masz ich więcej niż właściciel.
+- Pokaz siły wymaga wspólnej granicy albo tego, że oba kraje leżą nad morzem; strefa zakazu lotów wymaga samolotów.
 
