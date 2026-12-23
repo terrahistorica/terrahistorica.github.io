@@ -56,6 +56,7 @@
     if (sprzyja) K.sprz = sprzyja; else delete K.sprz;
     for (const f of WP.poZmianieWladzy) f(stan, k, sprzyja);
   };
+  WP.naciskRazy = [];        // czynniki nacisku z działań: (stan, n, k) → mnożnik
   WP.poZmianieWladzy = [];   // kolejne etapy: porwani doradcy, zerwane umowy
 
   // ---- Mnożniki zysku i ceny ----------------------------------------------------------
@@ -68,7 +69,8 @@
   WP.cenyExtra.push((stan, n, k) => WP.PRZYWODCY[Z.przywodca(stan, k)].cena || 1);
   WP.poDzialaniu.push((stan, n, k, A, co, zmiana) => {
     if (A.pomoc) zapamietaj(stan, k, n, 0.5);
-    if (A.wrogie) naciskaj(stan, k, R.nacisk.wrogie); else if (!A.bezNacisku && Z.wplyw(stan, k, n) >= 25) naciskaj(stan, k, R.nacisk.dzialanie);
+    const razy = WP.naciskRazy.reduce((a, f) => a * f(stan, n, k), 1);
+    if (A.wrogie) naciskaj(stan, k, R.nacisk.wrogie * razy); else if (!A.bezNacisku && Z.wplyw(stan, k, n) >= 25) naciskaj(stan, k, R.nacisk.dzialanie * razy);
   });
 
   // ---- Wybory: dwa obozy, wsparcie partii -------------------------------------------------

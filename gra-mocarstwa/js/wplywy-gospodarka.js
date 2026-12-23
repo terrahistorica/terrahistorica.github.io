@@ -112,15 +112,25 @@
   W.AKCJE.przetarg = function (stan, n, a, N) {
     const p = Z.przetargi(stan).find(x => String(x.id) === String(a.id)), ile = zaokr(+a.kwota);
     if (!p || !Z.mocarstwo(stan, n)) return { ok: false, blad: 'Nie ma takiego przetargu.' };
+    if (p.tylko && !p.tylko.includes(n)) return { ok: false, blad: 'Kraj czeka tylko na oferty dwóch najsilniejszych mocarstw.' };
     if (p.oferty[n]) return { ok: false, blad: 'Twoja oferta jest już złożona.' };
     if (Z.wWojnie(stan, n, p.k)) return { ok: false, blad: 'Trwa wojna z tym krajem.' };
     if (!(ile >= G.przetarg.min)) return { ok: false, blad: `Najmniejsza oferta to ${Z.kasa(G.przetarg.min)}.` };
     if (N.skarb < ile) return { ok: false, blad: `Za mało pieniędzy (potrzeba ${Z.kasa(ile)}).` };
     N.skarb = zaokr(N.skarb - ile); p.oferty[n] = ile;
-    return { ok: true, tekst: `Oferta złożona: ${Z.kasa(ile)} (${naz(stan, p.k)}). Przegrani dostają pieniądze z powrotem.` };
+    return { ok: true, tekst: `Oferta złożona: ${Z.kasa(ile)} (${naz(stan, p.k)}). ${p.tylko ? 'Kraj zatrzyma pieniądze obu stron.' : 'Przegrani dostają pieniądze z powrotem.'}` };
   };
   function rozstrzygnijPrzetarg(stan, p) {
     const l = Object.entries(p.oferty).filter(([n]) => stan.narody[n].zyje).map(([n, ile]) => ({ n, ile, w: ile * (1 + Z.wplyw(stan, p.k, n) / 200) })).sort((a, b) => b.w - a.w || (a.n < b.n ? -1 : 1));
+    if (p.tylko) {   // licytacja dwóch rywali: kraj bierze pieniądze od obu, a kto nic nie dał, też traci
+      const Lc = R.polityka.licytacja, zyje = p.tylko.filter(n => stan.narody[n].zyje), z = l[0] && l[0].n;
+      if (!Z.malyKraj(stan, p.k) || zyje.length < 2) { for (const x of l) stan.narody[x.n].skarb = zaokr(stan.narody[x.n].skarb + x.ile); return; }
+      stan.narody[p.k].skarb = zaokr(stan.narody[p.k].skarb + l.reduce((a, x) => a + x.ile, 0));
+      for (const n of zyje) if (n !== z) WP.zmien(stan, p.k, n, z ? -Lc.strata : -Lc.nikt);
+      if (z) WP.zmien(stan, p.k, z, Lc.wygrana);
+      WP.oglos(stan, z ? `🌐 Licytacja (${naz(stan, p.k)}): ${naz(stan, z)} daje więcej (+${Lc.wygrana}%), ${naz(stan, zyje.find(n => n !== z))} −${Lc.strata}%.` : `🌐 Licytacja (${naz(stan, p.k)}): nikt nic nie dał, oboje −${Lc.nikt}%.`, p.k, ...zyje);
+      return;
+    }
     if (!l.length) return;
     for (const x of l.slice(1)) stan.narody[x.n].skarb = zaokr(stan.narody[x.n].skarb + x.ile);
     const z = l[0].n;
@@ -156,7 +166,7 @@
     const Pr = stan.wp.przetargi = stan.wp.przetargi || [];
     for (const p of Pr.filter(p => p.do <= stan.runda)) rozstrzygnijPrzetarg(stan, p);
     stan.wp.przetargi = Pr.filter(p => p.do > stan.runda && Z.malyKraj(stan, p.k));
-    if (stan.runda >= 3 && los(stan) < G.przetarg.szansa && stan.wp.przetargi.length < 2) {
+    if (stan.runda >= 3 && los(stan) < G.przetarg.szansa && stan.wp.przetargi.filter(p => !p.tylko).length < 2) {
       const l = male.filter(k => !Z.patroni(stan, k).length && !stan.wp.przetargi.some(p => p.k === k)), k = l.length && wybierz(stan, l);
       if (k) { stan.wp.przetargi.push({ id: stan.nastepneId++, k, do: stan.runda + G.przetarg.czas, oferty: {} }); wpis(stan, `🌐 Przetarg: ${naz(stan, k)}. Oferty przez ${G.przetarg.czas} tury.`, 'dyplomacja', [k, ...moc]); }
     }
@@ -175,7 +185,7 @@
         if (K.nacj && K.nacj.cel === n && A.gust(stan, n, k + 'n' + stan.runda) < 0.7) rob('obronaFirm', k);
         if (K.afera && Z.malyKraj(stan, k)) { if (K.afera.n === n) { if (A.gust(stan, n, k + 'w' + stan.runda) < 0.5) rob('wycisz', k); } else if (!Z.wSojuszu(stan, n, K.afera.n) && Z.wplyw(stan, k, n) >= 5 && A.gust(stan, n, k + 'g' + stan.runda) < 0.4) rob('naglosnij', k); }
       }
-      for (const p of Z.przetargi(stan)) if (!p.oferty[n] && (cele.some(x => x.k === p.k) || A.gust(stan, n, p.k + p.id) < 0.25)) {
+      for (const p of Z.przetargi(stan)) if (!p.oferty[n] && (p.tylko ? p.tylko.includes(n) : cele.some(x => x.k === p.k) || A.gust(stan, n, p.k + p.id) < 0.25)) {
         const ile = Math.round((kasa - wydane) * (0.2 + 0.35 * A.gust(stan, n, 'oferta' + p.id)));
         if (ile >= G.przetarg.min && Z.akcja(stan, n, { typ: 'przetarg', id: p.id, kwota: ile }).ok) wydane += ile;
       }
@@ -186,7 +196,7 @@
   // ---- Okna -----------------------------------------------------------------------------------------------------------
   (global.OknoWplywowDodatki = global.OknoWplywowDodatki || []).push(WO => {
     const { UI, esc, narod, kasa } = WO.P;
-    const wiersz = p => { const s = UI.stan, moja = p.oferty[UI.ja], N = narod(UI.ja), pod = Math.max(G.przetarg.min, Math.min(Math.round(N.skarb / 3), 60)); return `<div class="wp-zdarzenie wp-form"><span class="wp-ikona">📑</span><span><b>Przetarg: ${esc(narod(p.k).nazwa)}</b><small class="wyciszony">rozstrzygnięcie za ${p.do - s.runda} ${W.tur(p.do - s.runda)} · +${G.przetarg.wplywy}% i firma</small></span>${moja ? `<span>twoja oferta <b>${kasa(moja)}</b></span>` : `<label class="wp-pole"><input type="number" data-pole="kwota" min="${G.przetarg.min}" step="1" value="${pod}" aria-label="Oferta (×10 mln $)"> ×10 mln $</label><button class="maly glowny" data-wp='${WO.pom.json({ typ: 'przetarg', id: p.id })}'>Złóż ofertę</button>`}<button class="maly" data-kraj="${p.k}">${esc(narod(p.k).nazwa)}</button></div>`; };
+    const wiersz = p => { const s = UI.stan, Lc = R.polityka && R.polityka.licytacja, moja = p.oferty[UI.ja], N = narod(UI.ja), pod = Math.max(G.przetarg.min, Math.min(Math.round(N.skarb / 3), 60)); return `<div class="wp-zdarzenie wp-form"><span class="wp-ikona">📑</span><span><b>${p.tylko ? 'Licytacja' : 'Przetarg'}: ${esc(narod(p.k).nazwa)}</b><small class="wyciszony">rozstrzygnięcie za ${p.do - s.runda} ${W.tur(p.do - s.runda)} · ${p.tylko ? `${p.tylko.map(n => esc(narod(n).nazwa)).join(' – ')} · +${Lc.wygrana}% albo −${Lc.strata}%` : `+${G.przetarg.wplywy}% i firma`}</small></span>${p.tylko && !p.tylko.includes(UI.ja) ? '' : moja ? `<span>twoja oferta <b>${kasa(moja)}</b></span>` : `<label class="wp-pole"><input type="number" data-pole="kwota" min="${G.przetarg.min}" step="1" value="${pod}" aria-label="Oferta (×10 mln $)"> ×10 mln $</label><button class="maly glowny" data-wp='${WO.pom.json({ typ: 'przetarg', id: p.id })}'>Złóż ofertę</button>`}<button class="maly" data-kraj="${p.k}">${esc(narod(p.k).nazwa)}</button></div>`; };
     WO.sekcje.push({ przed: true, html: k => {
       const s = UI.stan, K = WP.dane(s, k), t = d => `${d - s.runda} ${W.tur(d - s.runda)}`, kto = n => `<b class="${n === UI.ja ? 'zloty' : ''}">${esc(narod(n).nazwa)}</b>`;
       const l = [K.dlug && `🏦 dług ${kasa(K.dlug.ile)}: ${kto(K.dlug.n)}, spłata za ${t(K.dlug.do)}`, K.port && `⚓ port: ${kto(K.port.n)}`, K.pal && `⛽ paliwa: ${kto(K.pal.n)}, ${t(K.pal.do)}`, K.wal && `💱 waluta: ${kto(K.wal.n)}`, K.sse && `🏗️ strefa ekonomiczna: ${kto(K.sse.n)}`,
@@ -195,7 +205,7 @@
         + (K.nacj ? `<div class="wp-zdarzenie"><span class="wp-ikona">🏛️</span><span><b>Nacjonalizacja w następnej turze: ${esc(narod(K.nacj.cel).nazwa)}</b></span>${K.nacj.cel === UI.ja ? WO.karta(k, 'obronaFirm') : ''}</div>` : '')
         + (K.afera ? `<div class="wp-zdarzenie"><span class="wp-ikona">📰</span><span><b>Afera firmy: ${esc(narod(K.afera.n).nazwa)}</b></span>${WO.karta(k, K.afera.n === UI.ja ? 'wycisz' : 'naglosnij')}</div>` : '')
         + Z.przetargi(s).filter(p => p.k === k).map(wiersz).join(''); } });
-    WO.zakladki.push({ id: 'przetargi', nazwa: 'Przetargi', licznik: () => Z.przetargi(UI.stan).filter(p => !p.oferty[UI.ja]).length, html: () => Z.przetargi(UI.stan).map(wiersz).join('') || '<div class="wyciszony">Brak przetargów.</div>' });
+    WO.zakladki.push({ id: 'przetargi', nazwa: 'Przetargi', licznik: () => Z.przetargi(UI.stan).filter(p => !p.oferty[UI.ja] && (!p.tylko || p.tylko.includes(UI.ja))).length, html: () => Z.przetargi(UI.stan).map(wiersz).join('') || '<div class="wyciszony">Brak przetargów.</div>' });
     WO.znaczkiKraju.push(k => { const K = WP.dane(UI.stan, k); return (K.nacj && K.nacj.cel === UI.ja ? '🏛️' : '') + (K.afera ? '📰' : ''); });
   });
 })(typeof window !== 'undefined' ? window : globalThis);

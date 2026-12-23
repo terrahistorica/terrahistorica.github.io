@@ -999,6 +999,7 @@
   }
   function opisPropozycji(p) {
     const s = UI.stan;
+    if (M.haki.propozycja[p.typ]) return M.haki.propozycja[p.typ].opis(s, p);
     if (p.typ === 'sojusz') return 'proponuje <b>sojusz</b>';
     if (p.typ === 'pakt') return `proponuje <b>pakt o nieagresji</b> <span class="wyciszony">(na ${M.ZASADY.pakt.tury} tur: żadnej wojny między wami, relacje rosną co turę)</span>`;
     if (p.typ === 'pokoj') return p.satelita === p.do ? 'proponuje <b>pokój pod warunkiem, że zostaniesz jego państwem satelickim</b> <span class="wyciszony">(trybut 20% podatków, koniec twoich sojuszy, żadnych własnych wojen)</span>'

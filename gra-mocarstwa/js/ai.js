@@ -24,6 +24,7 @@
   AI.ocenPropozycje = function (stan, p) {
     const ja = p.do, on = p.od;
     const rel = M.relacja(stan, ja, on);
+    if (M.haki.propozycja[p.typ]) return M.haki.propozycja[p.typ].ocen(stan, p);
     if (p.typ === 'sojusz') {
       if (M.wWojnie(stan, ja, on)) return false;
       for (const w of M.wrogowie(stan, on)) if (M.wSojuszu(stan, ja, w)) return { zgoda: false, powod: 'walczysz z jego sojusznikiem' };

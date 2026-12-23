@@ -111,7 +111,7 @@ Lista z 22.12.2026. Wszystkie 58 punktów jest wybranych. Stan prac jest przy et
 1. ✅ **Podstawa:** 1, 2, 3, 4, 5, 7, 8, 15, 19, 23, limit działań, okno „Wpływy”, komputer też walczy o wpływy.
 2. ✅ **Życie mniejszych krajów:** 6, 20, 21, 22, 35, 37, 38, 55, 57, 58.
 3. ✅ **Gospodarka:** 9, 16, 30, 31, 32, 39, 40, 41, 42, 43, 44, 56.
-4. **Polityka i tajne działania:** 10, 11, 13, 29, 33, 36, 45, 46, 47, 48, 49.
+4. ✅ **Polityka i tajne działania:** 10, 11, 13, 29, 33, 36, 45, 46, 47, 48, 49.
 5. **Wojsko bez otwartej wojny:** 12, 14, 34, 50, 51, 52, 53, 54.
 6. **Rywalizacja światowa:** 17, 18, 24, 25, 26, 27, 28.
 
@@ -149,4 +149,12 @@ Uwaga: w grze jest już dział „Wpływy obcych mocarstw” (siatki obcych agen
 - Nacjonalizacja: zwrot 40% wartości; zagrożony może ją zatrzymać odszkodowaniem w turze ostrzeżenia.
 - Wyłączność trwa 8 tur i nie zrywa kontraktów, które już działają.
 - Afera firmy zdarza się losowo (ok. 1% na firmę co turę).
+
+**Etap 4**
+- Czterej ministrowie: finansów (2% podatków kraju), obrony (działania wojskowe i tajne ×1,2), spraw zagranicznych (o połowę mniejszy nacisk), zasobów (kontrakty −10%). Rywal może ministra przebić za 1,6 ceny.
+- Zamach stanu: szansa 20% + 0,5% za każdy 1% wpływów i 2% za poziom wywiadu, najwyżej 70%.
+- Gwarancja: po napaści masz 2 tury na wojnę z napastnikiem. Dotrzymana +15%, złamana −20% i −5% u sąsiadów.
+- Licytacja: kraj sporny zatrzymuje pieniądze obu stron; wyższa oferta +10%, niższa −6%.
+- Wymiana: partner dostaje połowę wpływów, z których rezygnujesz (reszta wraca do niezależności).
+- Referendum: przegrane kosztuje 8% wpływów.
 

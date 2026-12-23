@@ -5382,6 +5382,8 @@
   function propozycja(stan, n, cel, dane) {
     const C = stan.narody[cel], typ = dane.typ;
     if (!zywy(stan, n, cel)) return { ok: false, blad: 'Nieprawidłowy cel.' };
+    const H = Z.haki.propozycja[typ], bH = H && H.blad(stan, n, cel, dane);   // propozycje z walki o wpływy (js/wplywy-*.js)
+    if (bH) return { ok: false, blad: bH };
     if (typ === 'sojusz' && (Z.wSojuszu(stan, n, cel) || Z.wWojnie(stan, n, cel))) return { ok: false, blad: 'Sojusz niemożliwy.' };
     if (typ === 'sojusz' || dane.sojusz) {
       const b = zakazSojuszu(stan, n, cel);
@@ -5460,6 +5462,8 @@
       if (!cicho) wpis(stan, `${B.nazwa} odrzuca propozycję ${co} od: ${A.nazwa}.`, 'dyplomacja', [p.od, p.do]);
       return null;
     }
+    const H = Z.haki.propozycja[p.typ];
+    if (H) { const b = H.blad(stan, p.od, p.do, p); if (b) return { blad: b }; H.przyjmij(stan, p); return null; }
     if (p.typ === 'sankcjeWsp') {
       const w = AKCJE.sankcje(stan, p.do, { cel: p.cel }, B);
       if (!w.ok) return { blad: w.blad };
