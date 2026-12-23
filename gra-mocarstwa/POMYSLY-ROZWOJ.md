@@ -108,7 +108,7 @@ Użytkownik zaakceptował wszystkie 50 pomysłów i dodał poziomy trudności. P
 5. ✅ Nauka (34–37).
 6. ✅ Rywale i wydarzenia (39, 40, 42–45).
 7. ✅ Oprawa (46–50).
-8. Scenariusze (38, 41).
+8. ✅ Scenariusze (38, 41).
 
 ## Decyzje podjęte przez Claude (do sprawdzenia przez użytkownika)
 **Partia 1**
@@ -187,3 +187,19 @@ Użytkownik zaakceptował wszystkie 50 pomysłów i dodał poziomy trudności. P
 - Gazeta świata wychodzi co turę (raport tury, menu, klawisz B). Wiadomości są prawdziwe, ogłoszenia i horoskop są żartem. Nie zdradza spraw tajnych.
 - Osiągnięcia: 32, pamiętane w przeglądarce i wspólne dla wszystkich partii. Nie dają premii, żeby start był równy.
 - Film z partii odtwarza się w grze (granice, wpływy, wojny). Nie zapisuje się do pliku wideo. W starszych zapisach zaczyna się od tury, w której je wczytano.
+
+**Partia 8**
+- Nowe scenariusze: 1914 (22 mocarstwa, 59 państw), 1945 (22 i 72) i 1962 (28 i 119). Start jest w nich równy, tak jak w 1936 i 2026. Nierówny jest tylko „Historyczny 1936”.
+- Granice pochodzą z mapy historycznej: 1914 z początku roku, 1945 i 1962 z końca roku. Duże państwa podzieliłem na regiony, żeby wojna nie kończyła się po jednym terenie.
+- Kanada, Australia i Związek Południowej Afryki są osobnymi państwami także w 1914, żeby dało się nimi grać.
+- Niemcy w 1945 to dwa małe kraje (strefy zachodnie i strefa radziecka), o które mocarstwa walczą wpływami. W 1962 RFN i NRD są już mocarstwami do wyboru.
+- Wydarzenia z datami w 1914, 1945 i 1962 zmieniają tylko relacje, ceny, naukę i poparcie. Nie zaczynają wojen, bo start jest równy i historia może potoczyć się inaczej.
+- W „Historycznym 1936” wydarzenia mogą zacząć wojnę albo uzależnić państwo, ale tylko wtedy, gdy napastnikiem kieruje komputer. Za człowieka gra nigdy nie wypowiada wojny.
+- Siły w „Historycznym 1936” to przybliżenie: kolejność państw jest prawdziwa, ale różnice są mniejsze niż w rzeczywistości, żeby dało się grać każdym. Można je poprawić w scenariusze/1936h.js.
+- Złoża i eksport w nowych scenariuszach to mój szacunek (pliki zloza.js i eksport.js), tak jak wcześniej w 1936 i 2026.
+- Broń atomowa: w 1914 od 6. poziomu technologii wojska, w 1945 od 2., w 1936 od 5., a w 1962 od razu. Klimat działa tylko w 1962 i 2026.
+- Sprzęt i technologie mają nazwy z epoki, ale te same liczby. 1945 używa technologii z 1936.
+- W 1914 do drogi „Imperium” wystarczy 10 państw zamiast 12, bo państw na świecie jest mniej. W 1962 do wyboru na przywódcę świata potrzeba 50% głosów.
+- Wydarzenia z epoki mają w raporcie tury własną, otwartą grupę. Wydarzenia z datą trafiają na pierwszą stronę gazety.
+- Osiągnięcie „Kraj fabryk” wymaga teraz 20 firm (było 15), bo z dobrą kartą wpadało już w pierwszej turze.
+- Naprawione przy okazji: państwo, które zostaje satelitą, kończy wojnę ze swoim patronem, a raport tury podaje powód, gdy część podatków zabiera obca siatka agentów.

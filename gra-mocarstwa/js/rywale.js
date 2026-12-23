@@ -230,6 +230,7 @@
   const strata = (stan, N, n, v) => { N.skarb = zaokr(N.skarb - Math.min(Math.max(0, N.skarb), v * Math.max(0, Z.podatki(stan, n).netto))); };   // nikt nie wpada przez to w długi
   const cena = (stan, s, v, tury = 4) => { stan.wstrz = (stan.wstrz || []).filter(x => x.s !== s).concat({ s, v, do: stan.runda + tury - 1 }); };
   const zPkt = (stan, ile, f) => { const l = moc(stan).slice(), w = []; while (w.length < ile && l.length) w.push(l.splice(Math.floor(los(stan) * l.length), 1)[0]); w.forEach(n => f(stan.narody[n], n)); return w.map(n => naz(stan, n)).join(', '); };
+  Z.narzedziaEpoki = { wszyscy, strata, cena, zPkt, skutki: skutkiDecyzji };   // dla js/epoki.js
   Z.WYDARZENIA_EPOKI = {
     2026: [
       { id: 'baterie', ikona: '🔋', t: 'Wyścig o baterie', o: 'metale rzadkie i kobalt drożeją', zrob: s => { cena(s, 'rzadkie', 0.35, 5); cena(s, 'kobalt', 0.3, 5); } },
@@ -250,7 +251,7 @@
   function epokaRunda(stan) {
     const l = Z.wydarzeniaEpoki(stan); if (!l.length) return;
     const E = stan.ep = stan.ep || { byly: [], ost: 0 };
-    const zrob = x => { E.byly.push(x.id); E.ost = stan.runda; const kto = x.zrob ? x.zrob(stan) : null; wpis(stan, `${x.ikona || '📰'} ${x.t}: ${x.o}${typeof kto === 'string' && kto ? ` (${kto})` : ''}.`, 'wazne', moc(stan)); if (Z.notuj) Z.notuj(stan, `${x.ikona || '📰'} ${x.t}`); };
+    const zrob = x => { E.byly.push(x.id); E.ost = stan.runda; const kto = x.zrob ? x.zrob(stan) : null; wpis(stan, `${x.ikona || '📰'} ${x.t}: ${x.o}${typeof kto === 'string' && kto ? ` (${kto})` : ''}.`, 'wazne', moc(stan)); const d = stan.dziennik[stan.dziennik.length - 1]; if (d && d.nr === stan.dziennikNr) d.ep = x.rok ? 2 : 1; if (Z.notuj) Z.notuj(stan, `${x.ikona || '📰'} ${x.t}`); };
     for (const x of l) if (x.rok && !E.byly.includes(x.id) && (stan.rok > x.rok || (stan.rok === x.rok && stan.kwartal >= x.kw))) { if (!x.gdy || x.gdy(stan)) zrob(x); else E.byly.push(x.id); }
     const los1 = l.filter(x => !x.rok && !E.byly.includes(x.id) && (!x.gdy || x.gdy(stan)));
     if (los1.length && stan.runda >= 4 && stan.runda - E.ost >= F.epoka.co && los(stan) < F.epoka.szansa) zrob(wez(stan, los1));

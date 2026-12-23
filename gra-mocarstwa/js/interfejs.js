@@ -364,16 +364,22 @@
     o.querySelector('#m-dzwiek').onclick = () => WO.ustawienia(menuStart);
   }
 
+  // start historyczny: różnica sił i sojusznicy (scenariusze/1936h.js)
+  function startTekst(sc, n) {
+    if (!sc.historyczny) return '';
+    const s = (sc.sily || {})[n] || {}, l = staleTekst({ stale: Object.fromEntries(Object.entries(s).filter(([k]) => k !== 'skarb')) }), soj = [...new Set((sc.sojusze || []).filter(g => g.czlonkowie.includes(n)).flatMap(g => g.czlonkowie))].filter(x => x !== n).map(x => sc.narody[x].nazwa);
+    return `<div class="opis">Na start: ${esc(l || 'bez różnic')}${s.skarb ? `, pieniądze ×${M.liczba(s.skarb, 1)}` : ''}${soj.length ? ` · sojusznicy: ${esc(soj.join(', '))}` : ''}</div>`;
+  }
   function wyborScenariusza() {
-    const karty = Object.values(window.SCENARIUSZE).sort((a, b) => a.rok - b.rok).map(s => `
+    const karty = Object.values(window.SCENARIUSZE).sort((a, b) => a.rok - b.rok || (a.id < b.id ? -1 : 1)).map(s => `
       <button class="karta" data-scen="${s.id}">
         <div class="rok">${s.rok}</div>
-        <h3>${esc(s.nazwa.replace(/ [0-9]{4}$/, ''))}</h3>
+        <h3>${esc(s.nazwa.replace(/ [0-9]{4}$/, ''))}</h3><p><span class="znaczek">${s.historyczny ? '📜 Prawdziwe siły' : '⚖️ Równy start'}</span></p>
         <p>${esc(s.opis)}</p>
         <p>${Object.keys(s.narody).length} państw · ${Object.keys(s.terytoria).length} terytoriów</p>
       </button>`).join('');
     const o = okno(`<h2>Wybierz scenariusz</h2><div class="karty">${karty}</div>
-      <div class="stopka"><button id="s-wstecz">← Wstecz</button></div>`, { zamykalne: false });
+      <div class="stopka"><button id="s-wstecz">← Wstecz</button></div>`, { zamykalne: false, klasa: 'okno-scenariusze' });
     o.querySelectorAll('.karta').forEach(k => k.onclick = () => wyborPanstw(k.dataset.scen));
     o.querySelector('#s-wstecz').onclick = menuStart;
   }
@@ -409,7 +415,7 @@
       const lista = gracze.map((n, i) => {
         const N = podglad.narody[n];
         return `<div class="gracz"><span class="nr">${i + 1}.</span>${kropka(N.kolor)}<span class="nazwa">${esc(N.nazwa)}
-          ${N.stale ? `<div class="opis">Stałe bonusy: ${esc(staleTekst(N))}</div>` : ''}${zdolnoscHtml(N)}</span>
+          ${N.stale ? `<div class="opis">Stałe bonusy: ${esc(staleTekst(N))}</div>` : ''}${startTekst(sc, n)}${zdolnoscHtml(N)}</span>
           <button class="maly" data-usun="${n}">✕</button></div>`;
       }).join('') || '<div class="wyciszony">Nikt jeszcze nie wybrał państwa.</div>';
       o.innerHTML = `
@@ -417,7 +423,7 @@
         <div class="wyciszony" style="font-size:13px">${esc(sc.opis)}</div>
         <h3 class="sekcja">Państwa do wyboru (${sc.grywalne.length})</h3>
         <div class="panstwa-wybor">${polecane}</div>
-        <div class="uwaga">Możesz też kliknąć wyróżnione państwo na mapie. Wszystkie państwa startują równo – o sile decydują wylosowane bonusy i twoje decyzje. Każde wybrane państwo to osobny gracz (gracie na zmianę przy jednym komputerze). Pozostałymi państwami świata kieruje komputer.</div>
+        <div class="uwaga">Możesz też kliknąć wyróżnione państwo na mapie. ${sc.historyczny ? 'Państwa startują z różną siłą, sojuszami i relacjami.' : 'Wszystkie państwa startują równo – o sile decydują wylosowane bonusy i twoje decyzje.'} Każde wybrane państwo to osobny gracz (gracie na zmianę przy jednym komputerze). Pozostałymi państwami świata kieruje komputer.</div>
         <h3 class="sekcja">Gracze</h3>
         <div class="gracze-lista">${lista}</div>
         <h3 class="sekcja">Poziom trudności ${temat('trudnosc')}</h3>
@@ -1076,7 +1082,7 @@
 
   // Początek tury: raport w rozwijanych kategoriach, propozycje, zadania – potem kontrakty surowcowe
   const KATEGORIE_RAPORTU = [
-    ['kraj', '🏛️ Kraj i finanse'], ['dostawy', '🚚 Dostawy'], ['kontrakty', '📦 Kontrakty'], ['budowy', '🏗️ Budowy'],
+    ['kraj', '🏛️ Kraj i finanse'], ['epoka', '📰 Wydarzenia z epoki'], ['dostawy', '🚚 Dostawy'], ['kontrakty', '📦 Kontrakty'], ['budowy', '🏗️ Budowy'],
     ['zwyciestwo', '🏁 Drogi do zwycięstwa'], ['zadania', '🎯 Zadania wykonane'], ['wplywy', '🌐 Wpływy'], ['uklady', '🤝 Układy i dyplomacja'], ['wojna', '⚔ Wojna'], ['bronie', '☣️ Broń i epidemie'], ['wywiad', '🕵️ Korupcja i wywiad'], ['inne', '🌍 Świat']
   ];
   // t = tekst wpisu, typ = typ wpisu w dzienniku (null = wiersz raportu własnego państwa)
@@ -1107,10 +1113,10 @@
     const klasa = t => (/^(⚠|🌪|⛔|🌐 ⚠|☢️ ⚠)/.test(t) ? 'czerwony' : /^✨/.test(t) ? 'zielony' : '');
     for (const t of N.raport) kat[kategoriaRaportu(t, null)].push(`<div class="${klasa(t)}">${esc(t)}</div>`);
     if (M.kryzys(s)) kat.kraj.push(`<div class="zloty">🌍 Trwa: ${esc(M.kryzys(s).nazwa)}${M.kryzys(s).c ? ' (' + esc(M.CIESNINY[M.kryzys(s).c].nazwa) + ')' : ''} – ${esc(M.kryzys(s).opis)}. ${przyciskDanych('kryzys')}</div>`);
-    for (const d of wpisy) kat[kategoriaRaportu(d.tekst, d.typ)].push(`<div class="${d.typ === 'tajne' ? 'zloty' : klasa(d.tekst)}">${esc(d.d)} · ${esc(d.tekst)}</div>`);
+    for (const d of wpisy) kat[d.ep ? 'epoka' : kategoriaRaportu(d.tekst, d.typ)].push(`<div class="${d.typ === 'tajne' ? 'zloty' : klasa(d.tekst)}">${esc(d.d)} · ${esc(d.tekst)}</div>`);
     const sekcje = KATEGORIE_RAPORTU.filter(([k]) => kat[k].length).map(([k, nazwa]) => {
       const wiersze = kat[k].slice(-30), alarm = wiersze.some(w => w.startsWith('<div class="czerwony"'));
-      return `<details class="kat-raportu" ${k === 'kraj' || k === 'zadania' || alarm ? 'open' : ''}><summary>${nazwa} <span class="wyciszony">(${kat[k].length})</span>${alarm ? ' <span class="czerwony">⚠</span>' : ''}</summary><div class="raport">${wiersze.join('')}</div></details>`;
+      return `<details class="kat-raportu" ${k === 'kraj' || k === 'epoka' || k === 'zadania' || alarm ? 'open' : ''}><summary>${nazwa} <span class="wyciszony">(${kat[k].length})</span>${alarm ? ' <span class="czerwony">⚠</span>' : ''}</summary><div class="raport">${wiersze.join('')}</div></details>`;
     }).join('');
     const stare = od === undefined ? [] : s.dziennik.filter(d => d.nr <= od && (!d.tylko || d.tylko === n)).slice(-60).reverse();
     const historia = stare.map(d => `<div class="${d.kto.includes(n) ? '' : 'wyciszony'}">${esc(d.d)} · ${esc(d.tekst)}</div>`).join('');

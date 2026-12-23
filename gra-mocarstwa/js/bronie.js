@@ -49,7 +49,7 @@
   Z.obrona = (stan, n, co) => Z.arsenal(stan, n).ob[co] || 0;
   // najwyższy poziom działającego laboratorium
   Z.poziomLaboratorium = (stan, n) => stan.narody[n].obiekty.reduce((a, o) => (o.typ === 'laboratorium' && !o.stoi && !o.sab && !o.wl ? Math.max(a, o.poz || 1) : a), 0);
-  Z.nazwaRakiet = (stan, p) => (stan.scenariusz === '1936' ? ['samoloty przy granicy', 'bombowce dalekiego zasięgu', 'rakiety V-1', 'rakiety międzykontynentalne'] : ['wyrzutnie przy granicy', 'rakiety krótkiego zasięgu', 'rakiety średniego zasięgu', 'rakiety międzykontynentalne'])[p];
+  Z.nazwaRakiet = (stan, p) => (Z.epoka(stan) === '1936' ? ['samoloty przy granicy', 'bombowce dalekiego zasięgu', 'rakiety V-1', 'rakiety międzykontynentalne'] : ['wyrzutnie przy granicy', 'rakiety krótkiego zasięgu', 'rakiety średniego zasięgu', 'rakiety międzykontynentalne'])[p];
 
   // ---- Produkcja ---------------------------------------------------------------------
   // co: chem | bio | rakiety | maski | szczep | schrony | tarcza; ceny rosną z dochodem (wolniej niż on sam)

@@ -229,7 +229,7 @@
     flota:     { nazwa: 'Marynarka wojenna', ikona: '🚢' }
   };
   // nazwa sprzętu w danym scenariuszu
-  Z.nazwaSprzetu = (stan, typ) => { const S = Z.SPRZET[typ]; return S ? S.nazwy[stan && stan.scenariusz] || S.nazwy[2026] : typ; };
+  Z.nazwaSprzetu = (stan, typ) => { const S = Z.SPRZET[typ]; return S ? S.nazwy[(stan && Z.scen(stan).sprzet) || Z.epoka(stan)] : typ; };
 
   // ---- Fortyfikacje (Sklep → Zbrojenia): stawiane na wybranym miejscu własnego terytorium albo zajętej części ziemi wroga ----
   // obrona = premia do obrony, gdy linia frontu jest blisko (ZASADY.umocnienia.zasieg); koszt ×10 mln $; tury = czas budowy
@@ -944,6 +944,11 @@
   Z.silaPkt = x => Math.round(x * 100);   // siła wojska pokazywana w punktach (100 = armia startowa)
 
   Z.scen = stan => global.SCENARIUSZE[stan.scenariusz];
+  // scenariusz może korzystać z tabel innego („dane”: miasta, złoża, eksport, bonusy, kształty) i ma epokę zasad: '1936' (dawna) albo '2026' (nowa)
+  Z.daneScen = stan => Z.scen(stan).dane || stan.scenariusz;
+  Z.epoka = stan => { const S = stan && Z.scen(stan); return !S ? '2026' : S.epoka || (S.rok >= 1955 ? '2026' : '1936'); };
+  // próg drogi do zwycięstwa: własny scenariusza („progi”) albo z epoki
+  Z.progDrogi = (stan, X, nazwa) => { const p = (Z.scen(stan).progi || {})[nazwa]; return p === undefined ? X[Z.epoka(stan)] : p; };
   Z.nazwaT = (stan, t) => Z.scen(stan).terytoria[t].n;
   Z.sasiedzi = (stan, t) => Z.scen(stan).terytoria[t].sas;
   Z.data = stan => `${KW[stan.kwartal - 1]} kw. ${stan.rok}`;
@@ -999,7 +1004,7 @@
       stan.t[id] = { w: t.w, r: t.w };
       stan.t0[t.w] = (stan.t0[t.w] || 0) + 1;
     }
-    const stale = (global.BONUSY_STALE || {})[sc.id] || {};
+    const stale = (global.BONUSY_STALE || {})[sc.dane || sc.id] || {};
     for (const [id, n] of Object.entries(sc.narody)) {
       const d = {}; for (const k in Z.DZIALY) d[k] = 0;
       const sur = {}; for (const s in Z.SUROWCE) sur[s] = Z.ZASADY.zapasStart[s] || 0;
@@ -1035,6 +1040,9 @@
           for (const [b, ile] of Object.entries(zdN(N).start || {})) for (let i = 0; i < ile; i++) dodajObiekt(stan, id, b, 2, n.stolica);
         }
       }
+      // start historyczny: różnica sił z pliku scenariusza („sily”, js: scenariusze/1936h.js)
+      const si = (sc.sily || {})[id];
+      if (si) { dodajBonusStartowy(stan, id, si); if (si.skarb) N.skarb = Math.round(N.skarb * si.skarb); }
       startTechnologii(N);
       // zakryte karty bonusów (same plusy, plusy i minusy albo same minusy) – komputer wybiera od razu, człowiek przed pierwszą turą
       N.zestawy = [];
@@ -1192,7 +1200,7 @@
   // miasta na start (scenariusze/miasta.js): stolica i pozostałe – wielkość równa dla wszystkich (ZASADY.miasta.start)
   function zalozMiasta(stan, n) {
     const N = stan.narody[n], R = Z.ZASADY.miasta.start;
-    let lista = (((global.MIASTA || {})[stan.scenariusz] || {})[n] || []).filter(x => stan.t[x.t] && stan.t[x.t].w === n);
+    let lista = (((global.MIASTA || {})[Z.daneScen(stan)] || {})[n] || []).filter(x => stan.t[x.t] && stan.t[x.t].w === n);
     if (!lista.length && stan.t[N.stolica]) lista = [{ n: Z.nazwaT(stan, N.stolica), p: Z.scen(stan).terytoria[N.stolica].s, t: N.stolica, morze: 0 }];   // państwo bez wpisu: jedno miasto w stolicy
     lista.forEach((x, i) => {
       const S = i === 0 ? R.stolica : R.inne;
@@ -1507,7 +1515,7 @@
   // Złoża mocarstwa: wielkość 0–5 z pliku zloza.js (zwykłe państwo nie ma wpisu – kopie wszystko jak na złożu małym).
   // Mocarstwo bez własnego złoża, które zdobyło terytorium eksportera tego surowca, ma złoże „zdobyte”.
   Z.zloze = function (stan, n, s) {
-    const wpis = ((global.ZLOZA || {})[stan.scenariusz] || {})[n];
+    const wpis = ((global.ZLOZA || {})[Z.daneScen(stan)] || {})[n];
     if (!wpis) return 3;
     const r = Math.max(0, Math.min(5, Math.round(wpis[s] || 0)));
     return r || ((Z.zlozaNarodu(stan, n)[s] || 0) > 0 ? Z.ZASADY.zloza.zdobyte : 0);
@@ -1787,7 +1795,7 @@
   // czy państwo ma wybrzeże (miasto nad morzem albo terytorium z brzegiem morza)
   Z.maMorze = function (stan, n) {
     if ((stan.miasta || []).some(m => m.kto === n && m.morze)) return true;
-    const K = (global.MIASTA_TERYTORIA || {})[stan.scenariusz] || {};
+    const K = (global.MIASTA_TERYTORIA || {})[Z.daneScen(stan)] || {};
     return Z.terytoriaNarodu(stan, n).some(t => K[t] && K[t].w && K[t].w.length > 0);
   };
   // Czego (oprócz zwykłego sprzętu) wymaga działanie A przeciw państwu cel ze względu na odległość:
@@ -1859,7 +1867,7 @@
   // ---- Geometria: położenie punktu względem linii frontu --------------------------------
   // Linia frontu przesuwa się przez sporne terytorium t od strony terytorium z (tak samo rysuje ją mapa):
   // ułamek 0 = granica od strony napastnika, 1 = drugi koniec terytorium. Kształty: scenariusze/ksztalty.js.
-  const ksztalt = (stan, t) => ((global.KSZTALTY || {})[stan.scenariusz] || {})[t] || null;
+  const ksztalt = (stan, t) => ((global.KSZTALTY || {})[Z.daneScen(stan)] || {})[t] || null;
   const merc = lat => Math.log(Math.tan(Math.PI / 4 + ogr(lat, -85, 85) * Math.PI / 360)) * 180 / Math.PI;
   const pamiecRzutow = {};
   function osFrontu(stan, z, t) {
@@ -2371,7 +2379,7 @@
   // ---- Kontrakty surowcowe ------------------------------------------------------
   // Mocarstwo = państwo, którym można grać (albo którym gra człowiek). Tylko mocarstwa podpisują kontrakty.
   Z.mocarstwo = (stan, n) => (Z.scen(stan).grywalne || []).includes(n) || stan.narody[n].gracz === 'czlowiek';
-  const eksportScen = stan => (global.EKSPORT || {})[stan.scenariusz] || {};
+  const eksportScen = stan => (global.EKSPORT || {})[Z.daneScen(stan)] || {};
   // tabela eksportu jako płaska lista [surowiec, terytorium, jednostki na turę, poziom z pliku] – liczona raz na scenariusz
   const listyZloz = {};
   function listaZloz(stan) {
@@ -2889,13 +2897,14 @@
   // ---- atom (wersja 18) ----
   // 5 głowic: państwa nie da się pokonać (ziemia nie przechodzi, nie zostanie satelitą)
   Z.nietykalny = (stan, n) => (stan.narody[n].glowice || 0) >= Z.ZASADY.atom.glowica.nietykalny;
-  // scenariusz 1936: elektrownia atomowa i głowice dopiero od technologii wojska 5
+  // dawne epoki: elektrownia atomowa i głowice dopiero od pewnej technologii wojska (1936: 5, 1914 i 1945: „atom” w scenariuszu)
+  Z.atomOd = stan => (Z.scen(stan).atom !== undefined ? Z.scen(stan).atom : Z.epoka(stan) === '1936' ? Z.ZASADY.atom.tech1936 : null);
   function blokadaAtomu(stan, n, typ) {
     const B = Z.BUDYNKI[typ];
     if (B && B.odRoku && stan.rok < B.odRoku) return `${B.nazwa}: dopiero od ${B.odRoku} roku.`;
     if (typ !== 'atomowa' && typ !== 'glowica') return null;
-    const A = Z.ZASADY.atom;
-    if (stan.scenariusz === '1936' && Z.techWojska(stan.narody[n]) < A.tech1936 - 1e-9) return `W tej epoce atom wymaga technologii wojska na poziomie ${A.tech1936} (masz ${Z.fmtTw(Z.techWojska(stan.narody[n]))}).`;
+    const od = Z.atomOd(stan);
+    if (od !== null && Z.techWojska(stan.narody[n]) < od - 1e-9) return `W tej epoce atom wymaga technologii wojska na poziomie ${od} (masz ${Z.fmtTw(Z.techWojska(stan.narody[n]))}).`;
     return null;
   }
   Z.blokadaAtomu = (stan, n, typ) => blokadaAtomu(stan, n, typ);
@@ -3559,7 +3568,7 @@
   };
   // nazwa nowego miasta: najbliższa prawdziwa miejscowość (scenariusze/miasta.js) w promieniu 1,5°, inaczej „Nowe Miasto”
   Z.nazwaNowegoMiasta = function (stan, t, p) {
-    const uzyte = new Set((stan.miasta || []).map(m => m.n)), K = ((global.MIASTA_TERYTORIA || {})[stan.scenariusz] || {})[t];
+    const uzyte = new Set((stan.miasta || []).map(m => m.n)), K = ((global.MIASTA_TERYTORIA || {})[Z.daneScen(stan)] || {})[t];
     const kand = ((K && K.k) || []).filter(x => !uzyte.has(x[0])).map(x => ({ n: x[0], d: odleglosc([x[1], x[2]], p) })).filter(x => x.d <= 1.5).sort((a, b) => a.d - b.d);
     if (kand.length) return kand[0].n;
     let i = 1; while (uzyte.has(i === 1 ? 'Nowe Miasto' : `Nowe Miasto ${i}`)) i++;
@@ -3567,7 +3576,7 @@
   };
   // nad morzem: w promieniu 0,8° od wybrzeża terytorium (punkty z narzedzia/miasta.js)
   Z.nadMorzem = function (stan, t, p) {
-    const K = ((global.MIASTA_TERYTORIA || {})[stan.scenariusz] || {})[t];
+    const K = ((global.MIASTA_TERYTORIA || {})[Z.daneScen(stan)] || {})[t];
     return !!K && K.w.some(q => odleglosc(q, p) <= 0.8);
   };
   // linie kolejowe państwa: w każdej lądowej części państwa (terytoria połączone granicą lądową) każde miasto łączy się
@@ -3692,7 +3701,7 @@
     const p = Z.podatki(stan, n);
     N.skarb = zaokr(N.skarb + p.netto + p.inne);
     if (p.inne) N.raport.push(`${zd.nazwa && (zd.dochod || zd.zaUmowe || zd.odKontraktow) ? zd.nazwa + ' i inne dochody' : 'Dochody z zagranicy'}: +${Z.kasa(p.inne)}.`);
-    const daniny = Z.daniny(stan, n, p.brutto), nazwyDanin = { przywilej: 'przywileje', koncesja: 'koncesje', trybut: 'trybut dla patrona' };
+    const daniny = Z.daniny(stan, n, p.brutto), nazwyDanin = { przywilej: 'przywileje', koncesja: 'koncesje', trybut: 'trybut dla patrona', siatka: 'obca siatka agentów' };
     if (N.cla > 0) N.raport.push(`🛃 Cła za towary przewożone przez twój kraj (od poprzedniej tury): +${Z.kasa(N.cla)}.`);
     N.cla = 0;
     N.raport.push(`Podatki: +${Z.kasa(p.netto)}${p.oddaje ? ` (kolejne ${Z.kasa(p.oddaje)} oddano innym państwom: ${[...new Set(daniny.map(x => nazwyDanin[x.co]))].join(', ')})` : ''}.`);
@@ -5635,8 +5644,8 @@
     stan.satelity.push({ s, p: pat, od: stan.runda });
     for (const g of stan.sojusze) g.czlonkowie = g.czlonkowie.filter(c => c !== s);   // satelita wychodzi z sojuszy
     stan.sojusze = stan.sojusze.filter(g => g.czlonkowie.length > 1);
-    // koniec wojen satelity z sojusznikami i satelitami patrona
-    stan.wojny = stan.wojny.filter(w => !((w.a === s || w.b === s) && Z.wSojuszu(stan, pat, w.a === s ? w.b : w.a)));
+    // koniec wojen satelity z patronem oraz z jego sojusznikami i satelitami
+    stan.wojny = stan.wojny.filter(w => { const x = w.a === s ? w.b : w.b === s ? w.a : null; return !(x && (x === pat || Z.wSojuszu(stan, pat, x))); });
     stan.propozycje = stan.propozycje.filter(p => !((p.od === s || p.do === s) && (p.typ === 'sojusz' || p.sojusz)));
     if (!dobrowolnie) stan.relacje[klucz(s, pat)] = R.satelita.relacje;
     for (let i = 0; i < R.satelita.wplywy; i++) zasiej(stan, s, 'siatka', pat);   // agenci patrona w budynkach satelity

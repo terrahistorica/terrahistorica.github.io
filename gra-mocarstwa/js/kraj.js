@@ -59,7 +59,10 @@
   // prawdziwy ustrój mocarstw (monarchie konstytucyjne z rządem z wyborów = demokracja); kogo tu nie ma, ten jest demokracją
   Z.USTROJ_KRAJU = {
     2026: { CHN: 'dyktatura', RUS: 'dyktatura', IRN: 'dyktatura', EGY: 'dyktatura', VNM: 'dyktatura', SAU: 'monarchia', ARE: 'monarchia' },
-    1936: { 710: 'dyktatura', 365: 'dyktatura', 255: 'dyktatura', 290: 'dyktatura', 325: 'dyktatura', 640: 'dyktatura', 140: 'dyktatura', 305: 'dyktatura', 740: 'monarchia', 630: 'monarchia', 670: 'monarchia', 651: 'monarchia' }
+    1936: { 710: 'dyktatura', 365: 'dyktatura', 255: 'dyktatura', 290: 'dyktatura', 325: 'dyktatura', 640: 'dyktatura', 140: 'dyktatura', 305: 'dyktatura', 740: 'monarchia', 630: 'monarchia', 670: 'monarchia', 651: 'monarchia' },
+    1914: { 255: 'monarchia', 300: 'monarchia', 365: 'monarchia', 640: 'monarchia', 740: 'monarchia', 630: 'monarchia', 355: 'monarchia', 710: 'dyktatura', 70: 'dyktatura' },
+    1945: { 365: 'dyktatura', 710: 'dyktatura', 290: 'dyktatura', 345: 'dyktatura', 230: 'dyktatura', 640: 'dyktatura', 160: 'dyktatura', 630: 'monarchia', 651: 'monarchia', 670: 'monarchia' },
+    1962: { 365: 'dyktatura', 710: 'dyktatura', 265: 'dyktatura', 290: 'dyktatura', 345: 'dyktatura', 40: 'dyktatura', 651: 'dyktatura', 230: 'dyktatura', 770: 'dyktatura', 850: 'dyktatura', 732: 'dyktatura', 630: 'monarchia', 670: 'monarchia' }
   };
 
   // ---- Grupy społeczne ----
@@ -130,7 +133,7 @@
 
   // ---- Stan kraju -----------------------------------------------------------------------------------------------------------
   Z.kraj = (stan, n) => { const N = stan.narody[n]; return (N && N.kr) || null; };
-  Z.ustrojKraju = (stan, n) => ((Z.USTROJ_KRAJU[stan.scenariusz] || {})[n]) || 'demokracja';
+  Z.ustrojKraju = (stan, n) => ((Z.USTROJ_KRAJU[Z.daneScen(stan)] || {})[n]) || 'demokracja';
   function kandydaci(stan, kr, r) {
     const z = Object.keys(Z.RESORTY[r].zawody), c = Object.keys(Z.CHARAKTERY_MINISTROW), l = [];
     while (l.length < K.ministrowie.kandydatow) { const m = { z: wybierz(stan, z), c: wybierz(stan, c) }; if (!l.some(x => x.z === m.z)) l.push(m); }

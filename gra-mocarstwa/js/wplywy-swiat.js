@@ -155,7 +155,7 @@
 
   // ---- Prestiż -----------------------------------------------------------------------------------------------------
   Z.PRESTIZ = { wystawa: { nazwa: 'Wystawa światowa', ikona: '🎪' }, igrzyska: { nazwa: 'Igrzyska', ikona: '🏅' }, kosmos: { nazwa: 'Lot w kosmos', ikona: '🚀' } };
-  Z.nazwaPrestizu = (stan, co) => (co === 'kosmos' && stan.scenariusz === '1936' ? 'Lot dookoła świata' : Z.PRESTIZ[co].nazwa);
+  Z.nazwaPrestizu = (stan, co) => (co === 'kosmos' && Z.epoka(stan) === '1936' ? 'Lot dookoła świata' : Z.PRESTIZ[co].nazwa);
   Z.cenaPrestizu = (stan, n, co) => zaokr(S.prestiz[co].koszt * Z.mnoznikCenWplywow(stan, n) * (stan.narody[n].trud || 1));
   Z.bladPrestizu = function (stan, n, co) {
     if (!Z.PRESTIZ[co]) return 'Nie ma takiego wydarzenia.';

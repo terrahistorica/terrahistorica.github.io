@@ -15,7 +15,7 @@
     cien: { od: 10, ile: 5, tury: 3, koszt: 14, szansa: 0.6, wpadka: 0.35, slady: 3, proby: 1, relacje: 20, rozpad: 0.03, czystka: { koszt: 18, przerwa: 4 } },
     blok: { min: 3, dodatek: 0.35, tury: 5 }
   };
-  const naz = (stan, n) => stan.narody[n].nazwa, prog = (stan, X) => X[stan.scenariusz === '1936' ? 1936 : 2026];
+  const naz = (stan, n) => stan.narody[n].nazwa, prog = Z.progDrogi;
   const mocarstwa = stan => Object.keys(stan.narody).filter(n => stan.narody[n].zyje && Z.mocarstwo(stan, n));
   const cena = (stan, n, k) => zaokr(k * Z.mnoznikCenBroni(stan, n) * (stan.narody[n].trud || 1)), poz = (N, k) => N.d[k] + ((N.ul || {})[k] || 0);
   const wylaczona = (stan, id) => (Z.drogaWlaczona(stan, id) ? null : 'Ta droga jest wyłączona w tej partii.');
@@ -35,7 +35,7 @@
     return { moc, male: l.filter(x => !moc.includes(x)), pkt: moc.length * R.imperium.mocarstwo + l.length - moc.length };
   };
   Z.DROGI.imperium = { nazwa: 'Imperium', ikona: '🏛️', tury: R.imperium.tury, wplywyAI: 1.6, opis: 'podbite państwa i satelity', final: 'Od morza do morza powiewa jedna flaga.',
-    stan: (stan, n) => { const jest = Z.imperium(stan, n).pkt, cel = prog(stan, R.imperium); return { ok: jest >= cel, czesci: [{ opis: 'Punkty imperium', jest, cel }] }; } };
+    stan: (stan, n) => { const jest = Z.imperium(stan, n).pkt, cel = prog(stan, R.imperium, 'imperium'); return { ok: jest >= cel, czesci: [{ opis: 'Punkty imperium', jest, cel }] }; } };
 
   // ---- Monopol: wydobycie własne, satelitów i krajów ze strefy ---------------------------------------------------------
   Z.udzialyWydobycia = function (stan, n) {
@@ -44,7 +44,7 @@
     return Z.KOPALINY.map(k => ({ s: k, u: s.sumaWyd[k] > 0 ? Math.min(1, (moje[k] || 0) / s.sumaWyd[k]) : 0 })).sort((a, b) => b.u - a.u || (a.s < b.s ? -1 : 1));
   };
   Z.DROGI.monopol = { nazwa: 'Monopol', ikona: '⛏️', tury: R.monopol.tury, wplywyAI: 1.4, opis: 'większość światowego wydobycia kilku surowców', final: 'Bez twojej zgody nie ruszy żadna fabryka na świecie.',
-    stan: (stan, n) => { const cel = R.monopol.prog * 100, l = Z.udzialyWydobycia(stan, n).slice(0, prog(stan, R.monopol.surowce)); return { ok: l.every(x => x.u * 100 >= cel), czesci: l.map(x => ({ opis: Z.SUROWCE[x.s].nazwa, jest: x.u * 100, cel, jedn: '%' })) }; } };
+    stan: (stan, n) => { const cel = R.monopol.prog * 100, l = Z.udzialyWydobycia(stan, n).slice(0, prog(stan, R.monopol.surowce, 'monopol')); return { ok: l.every(x => x.u * 100 >= cel), czesci: l.map(x => ({ opis: Z.SUROWCE[x.s].nazwa, jest: x.u * 100, cel, jedn: '%' })) }; } };
 
   // ---- Bankier świata: kredyty dla mocarstw ---------------------------------------------------------------------------------
   Z.kredyty = (stan, n) => (stan.kredyty || []).filter(k => k.od === n && stan.narody[k.dla].zyje);

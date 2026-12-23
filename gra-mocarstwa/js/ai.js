@@ -597,7 +597,7 @@
     // nowe miasto: bogate mocarstwo, którego wszystkie miasta są pełne
     if (!wojna && M.mocarstwo(stan, n) && moje.length && ciasne.length === moje.length && N.skarb > REZERWA + 200 && M.los(stan) < 0.25 && stac(M.kosztNowegoMiasta(stan, n), 2)) {
       const kand = [];
-      for (const t of M.terytoriaNarodu(stan, n).filter(t => stan.t[t].r === n)) for (const p of ((global.KSZTALTY || {})[stan.scenariusz] || {})[t] ? global.KSZTALTY[stan.scenariusz][t].m : []) if (!M.bladNowegoMiasta(stan, n, t, p)) kand.push({ t, p });
+      for (const t of M.terytoriaNarodu(stan, n).filter(t => stan.t[t].r === n)) for (const p of ((global.KSZTALTY || {})[M.daneScen(stan)] || {})[t] ? global.KSZTALTY[M.daneScen(stan)][t].m : []) if (!M.bladNowegoMiasta(stan, n, t, p)) kand.push({ t, p });
       if (kand.length) { const x = kand[Math.floor(M.los(stan) * kand.length)]; M.akcja(stan, n, { typ: 'miasto', t: x.t, p: x.p }); }
     }
   }

@@ -60,7 +60,7 @@ function kształt(f) {
 }
 
 const wynik = {};
-for (const sc of ['2026', '1936']) {
+for (const sc of ['2026', '1936', '1914', '1945', '1962']) {
   const geo = JSON.parse(fs.readFileSync(G('mapy', sc + '.geojson'), 'utf8'));
   wynik[sc] = {};
   for (const f of geo.features) wynik[sc][f.id] = kształt(f);   // id = kod terytorium ze scenariusza (jak w js/mapa.js)

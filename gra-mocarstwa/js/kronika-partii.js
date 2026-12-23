@@ -85,7 +85,7 @@
     const od = stan.runda - 1, widz = x => (x ? naz(stan, x) : ''), l = [];
     for (const g of stan.gaz || []) { const X = T[g.co]; if (!X || g.r < od) continue; const a = widz(g.a), b = widz(g.b), x = g.co === 'ziemia' ? Z.nazwaT(stan, g.x) : g.x, moc = (Z.mocarstwo(stan, g.a) ? 8 : 0) + (g.b && Z.mocarstwo(stan, g.b) ? 8 : 0) + (g.a === ja || g.b === ja ? 6 : 0), k = `${g.r}${g.co}${g.a}${g.b}`; l.push({ w: X.w + moc, i: X.i, t: gram(wybor(stan, X.t(a, b, x), k)), o: gram(wybor(stan, X.o(a, b, x), k + 'o')), k: g.co + g.a + g.b }); }
     // reszta z dziennika świata (bez spraw prywatnych i tajnych)
-    for (const d of stan.dziennik) { if (d.r < od || d.tylko || !['wazne', 'katastrofa'].includes(d.typ) || /^(⚔|🕊 Pokój|🏁|🚩|🎯|☢️ ⚠)|Początek gry|ustępuje przed groźbą/.test(d.tekst)) continue; const m = d.tekst.match(/^(\P{L}*)(.*)$/u), tx = m[2].replace(/ \([^()]*\)/g, '').replace(/ \([^()]*\)/g, ''), i = tx.indexOf(': '), krotki = tx.length > 90 && i > 0 && i < 60; l.push({ w: d.typ === 'katastrofa' ? 26 : 22, i: m[1].trim() || '📰', t: krotki ? tx.slice(0, i) : tx.replace(/\.$/, ''), o: krotki ? tx.slice(i + 2) : '', k: d.tekst.slice(0, 40) }); }
+    for (const d of stan.dziennik) { if (d.r < od || d.tylko || !['wazne', 'katastrofa'].includes(d.typ) || /^(⚔|🕊 Pokój|🏁|🚩|🎯|☢️ ⚠)|Początek gry|ustępuje przed groźbą/.test(d.tekst)) continue; const m = d.tekst.match(/^(\P{L}*)(.*)$/u), tx = m[2].replace(/ \([^()]*\)/g, '').replace(/ \([^()]*\)/g, ''), i = tx.indexOf(': '), krotki = (d.ep || tx.length > 90) && i > 0 && i < 60; l.push({ w: d.ep === 2 ? 120 : d.typ === 'katastrofa' ? 26 : 22, i: m[1].trim() || '📰', t: krotki ? tx.slice(0, i) : tx.replace(/\.$/, ''), o: krotki ? tx[i + 2].toUpperCase() + tx.slice(i + 3) : '', k: d.tekst.slice(0, 40) }); }
     const byly = new Set(), sprawy = l.sort((a, b) => b.w - a.w).filter(x => !byly.has(x.k) && byly.add(x.k)).slice(0, 6);
     if (!sprawy.length) sprawy.push({ w: 0, i: '☕', t: wybor(stan, ['Spokojny kwartał na świecie', 'Nic się nie stało. Redakcja zaskoczona', 'Cisza w stolicach'], stan.runda), o: 'Dyplomaci pili kawę, generałowie grali w szachy.' });
     const H = stan.cenyH || {}, ceny = Object.entries(H).filter(([, h]) => h.length > 1).map(([s, h]) => ({ s, v: h[h.length - 1] / h[h.length - 2] - 1, c: h[h.length - 1] })).sort((a, b) => Math.abs(b.v) - Math.abs(a.v)).slice(0, 4);
@@ -102,7 +102,7 @@
     { id: 'rok15', i: '🏛️', t: 'Piętnaście lat u władzy', o: 'Dotrwaj do 60. tury', ok: s => s.runda >= 60 },
     { id: 'miliard', i: '💰', t: 'Pełny sejf', o: 'Miej 5 mld $ w skarbie', ok: (s, n, N) => N.skarb >= 500 },
     { id: 'bogacz', i: '🤑', t: 'Góra pieniędzy', o: 'Miej 25 mld $ w skarbie', ok: (s, n, N) => N.skarb >= 2500 },
-    { id: 'przemysl', i: '🏭', t: 'Kraj fabryk', o: 'Miej 15 firm', ok: (s, n, N) => (N.bud.firma || 0) >= 15 },
+    { id: 'przemysl', i: '🏭', t: 'Kraj fabryk', o: 'Miej 20 firm', ok: (s, n, N) => (N.bud.firma || 0) >= 20 },
     { id: 'huta', i: '🔩', t: 'Człowiek ze stali', o: 'Postaw hutę i rafinerię', ok: (s, n, N) => bud(N, 'huta') > 0 && bud(N, 'rafineria') > 0 },
     { id: 'swiatlo', i: '💡', t: 'Nigdy ciemno', o: 'Miej co najmniej 6 elektrowni, wiatraków lub paneli', ok: (s, n, N) => bud(N, 'elektrownia') + bud(N, 'wiatrak') + bud(N, 'panele') + bud(N, 'atomowa') >= 6 },
     { id: 'metropolia', i: '🏙️', t: 'Metropolia', o: 'Rozbuduj miasto do najwyższego poziomu', ok: (s, n) => Z.miasta(s, n).some(m => m.poz >= 9) },

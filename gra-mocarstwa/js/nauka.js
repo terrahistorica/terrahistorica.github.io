@@ -33,11 +33,13 @@
       wywiad: G('Wywiad', '🕵️', [['dane', 'Analiza danych', { zwiad: 0.05 }], ['kwanty', 'Szyfry kwantowe', { duchy: 0.1 }], ['satelity', 'Satelity szpiegowskie', { zwiad: 0.02 }, { oczy: true }], ['cyberobrona', 'Obrona w sieci', { straz: 0.05 }, { zaklocanie: true }], ['media', 'Media na cały świat', { wplywy: 0.08 }], ['lacznosc', 'Satelity łączności', { zwiad: 0.05, zaop: 0.05 }, { oczyMax: 1 }]])
     }
   };
-  Z.epoka = stan => (!stan ? '2026' : Z.scen(stan).epoka || (Z.scen(stan).start && Z.scen(stan).start.rok >= 1955 || +stan.scenariusz >= 1955 ? '2026' : '1936'));
-  Z.drzewko = stan => Z.DRZEWKO[Z.epoka(stan)];
+  // drzewko scenariusza: własne (1914 i 1962 – js/epoki.js) albo z epoki
+  const drz = stan => (stan && Z.scen(stan).drzewko) || Z.epoka(stan);
+  Z.drzewko = stan => Z.DRZEWKO[drz(stan)];
   const spis = {};   // id → { T, gal, i } dla każdej epoki
-  for (const [e, D] of Object.entries(Z.DRZEWKO)) { spis[e] = {}; for (const [gal, X] of Object.entries(D)) X.l.forEach((T, i) => { spis[e][T.id] = { T, gal, i }; }); }
-  Z.technologia = (stan, id) => spis[Z.epoka(stan)][id] || null;
+  Z.dodajDrzewko = (e, D) => { Z.DRZEWKO[e] = D; spis[e] = {}; for (const [gal, X] of Object.entries(D)) X.l.forEach((T, i) => { spis[e][T.id] = { T, gal, i }; }); };
+  for (const [e, D] of Object.entries(Z.DRZEWKO)) Z.dodajDrzewko(e, D);
+  Z.technologia = (stan, id) => spis[drz(stan)][id] || null;
   const czlowiek = N => N.gracz === 'czlowiek', raport = (N, t) => { if (czlowiek(N)) N.raport.push(t); }, naz = (stan, n) => stan.narody[n].nazwa, zle = blad => ({ ok: false, blad });
   const tur = t => `${t} ${t === 1 ? 'turę' : t % 10 >= 2 && t % 10 <= 4 && (t < 10 || t > 20) ? 'tury' : 'tur'}`;
 
@@ -193,7 +195,7 @@
   function uzupelnij(stan) {
     const S = Z.scen(stan), wiedza = S.technologie || {};
     for (const n of S.grywalne) { const N = stan.narody[n]; if (N && N.zyje && !N.bad) N.bad = { co: null, p: 0, zn: (wiedza[n] || []).slice() }; }
-    if (!stan.kl && ((S.start && S.start.rok) || +stan.scenariusz || stan.rok) >= 1960) stan.kl = { t: S.ocieplenie === undefined ? KL.start : S.ocieplenie, por: [] };
+    if (!stan.kl && S.rok >= 1960) stan.kl = { t: S.ocieplenie === undefined ? KL.start : S.ocieplenie, por: [] };
     for (const n of S.grywalne) if (stan.narody[n] && stan.narody[n].bad && stan.narody[n].bad.zn.length) Z.przeliczKraj(stan, n);
     return stan;
   }

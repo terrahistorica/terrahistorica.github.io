@@ -43,8 +43,8 @@ if (BLOK === null && !process.argv.includes('po-kolei')) {
 } else {
 const G = (...p) => path.join(__dirname, '..', ...p);
 globalThis.window = globalThis;
-require(G('scenariusze', '2026.js')); require(G('scenariusze', '1936.js')); require(G('scenariusze', 'bonusy-stale.js')); require(G('scenariusze', 'eksport.js')); require(G('scenariusze', 'zloza.js')); require(G('scenariusze', 'ksztalty.js')); require(G('scenariusze', 'miasta.js'));
-const M = require(G('js', 'logika.js')); for (const p of ['wplywy', 'wplywy-kraje', 'wplywy-gospodarka', 'wplywy-polityka', 'wplywy-wojsko', 'wplywy-swiat', 'bronie', 'apokalipsa', 'zwyciestwo', 'drogi', 'start', 'kraj', 'gospodarka', 'nauka', 'rywale', 'wojna', 'kronika-partii']) require(G('js', p + '.js')); require(G('js', 'ai.js')); require(G('js', 'ai-wplywy.js'));
+for (const r of ['2026', '1936', '1936h', '1914', '1945', '1962']) require(G('scenariusze', r + '.js')); require(G('scenariusze', 'bonusy-stale.js')); require(G('scenariusze', 'eksport.js')); require(G('scenariusze', 'zloza.js')); require(G('scenariusze', 'ksztalty.js')); require(G('scenariusze', 'miasta.js'));
+const M = require(G('js', 'logika.js')); for (const p of ['wplywy', 'wplywy-kraje', 'wplywy-gospodarka', 'wplywy-polityka', 'wplywy-wojsko', 'wplywy-swiat', 'bronie', 'apokalipsa', 'zwyciestwo', 'drogi', 'start', 'kraj', 'gospodarka', 'nauka', 'rywale', 'wojna', 'epoki', 'kronika-partii']) require(G('js', p + '.js')); require(G('js', 'ai.js')); require(G('js', 'ai-wplywy.js'));
 const DLUGI = process.argv.includes('dlugi');
 // pokój na start (wojny dopiero od tury 4): testy pojedynczych zasad wypowiadają wojny w 1. turze, więc zasada jest wyłączona;
 // sprawdza ją sekcja 5, a partie komputerów (sekcja 7 i dalej) grają już z nią
@@ -753,7 +753,7 @@ if (czesc()) {
   ok(`mała kopalnia wydobywa połowę tego, co duża (uran: ${M.ilosc('uran', M.wydobycieSzybu('uran'))} na turę, węgiel: ${M.ilosc('wegiel', M.wydobycieSzybu('wegiel'))})`, K.sur.uran === Math.floor(4 * M.wydobycieSzybu('uran') * P1 * M.mnoznikZloza(m, 'POL', 'uran') + 1e-9) && spojny(m));
   // złoża mocarstw
   { const g = gra('POL'), Rz = M.ZASADY.zloza; bogaty(g, 'POL', 5000, 20);
-    ok('złoża: każde mocarstwo ma wpis w scenariusze/zloza.js i przynajmniej dwa surowce do wydobycia', ['2026', '1936'].every(sc => (M.SCENARIUSZE || SCENARIUSZE)[sc].grywalne.every(n => ZLOZA[sc][n] && Object.keys(ZLOZA[sc][n]).every(x => M.SUROWCE[x] && ZLOZA[sc][n][x] >= 0 && ZLOZA[sc][n][x] <= 5) && Object.values(ZLOZA[sc][n]).filter(x => x > 0).length >= 2)));
+    ok('złoża: każde mocarstwo ma wpis w scenariusze/zloza.js i przynajmniej dwa surowce do wydobycia', ['2026', '1936', '1914', '1945', '1962'].every(sc => (M.SCENARIUSZE || SCENARIUSZE)[sc].grywalne.every(n => ZLOZA[sc][n] && Object.keys(ZLOZA[sc][n]).every(x => M.SUROWCE[x] && ZLOZA[sc][n][x] >= 0 && ZLOZA[sc][n][x] <= 5) && Object.values(ZLOZA[sc][n]).filter(x => x > 0).length >= 2)));
     ok('złoże zmienia wydajność kopalni: ogromne 150%, średnie 125%, małe 100%, ubogie 75% (z pliku: 5 → ogromne, 4 → średnie, 3 → małe, 0–2 → ubogie)', M.zloze(g, 'POL', 'wegiel') === 5 && M.stopienZloza(g, 'POL', 'wegiel') === 3 && blisko(M.mnoznikZloza(g, 'POL', 'wegiel'), 1.5) && M.zloze(g, 'POL', 'uran') === 1 && M.nazwaZloza(g, 'POL', 'uran') === 'ubogie' && blisko(M.mnoznikZloza(g, 'POL', 'uran'), 0.75)
       && Rz.z5.join() === '0,0,0,1,2,3' && Rz.mnoznik.join() === '0.75,1,1.25,1.5'
       && (() => { const k = kopia(g); k.narody.POL.kopalnie = { wegiel: 2 }; k.narody.SAU.kopalnie = { ropa: 1 }; k.narody.JPN.kopalnie = { zloto: 1 }; return blisko(M.wydobycie(k, 'POL').wegiel, 2 * P1 * M.SUROWCE.wegiel.wydobycie * 1.5) && blisko(M.wydobycie(k, 'SAU').ropa - 0, P1 * M.SUROWCE.ropa.wydobycie * 1.5) && blisko(M.wydobycie(k, 'JPN').zloto, P1 * M.SUROWCE.zloto.wydobycie * 0.75); })());
@@ -1442,7 +1442,7 @@ if (czesc()) {
 
   // --- szlaki morskie
   const z = gra('POL'); bogaty(z, 'POL'); uzbroj(z, 'POL');
-  ok('każde państwo ma swój szlak morski (oba scenariusze)', ['2026', '1936'].every(sc => { const g = M.nowaGra({ scenariusz: sc, gracze: [], ziarno: 3 }); return Object.keys(g.narody).every(n => M.SZLAKI[M.szlakNarodu(g, n)]); })
+  ok('każde państwo ma swój szlak morski (wszystkie scenariusze)', ['2026', '1936', '1914', '1945', '1962'].every(sc => { const g = M.nowaGra({ scenariusz: sc, gracze: [], ziarno: 3 }); return Object.keys(g.narody).every(n => M.SZLAKI[M.szlakNarodu(g, n)]); })
     && M.szlakNarodu(z, 'POL') === 'polnocny' && M.szlakNarodu(z, 'CHN') === 'malakka' && M.szlakNarodu(z, 'USA') === 'atlantyk');
   ok('szlaki mają poprawne współrzędne', Object.values(M.SZLAKI).every(S => S.nazwa && S.punkty.every(c => c.length >= 2 && c.every(q => Math.abs(q[0]) <= 85 && Math.abs(q[1]) <= 180))));
   ok('operacje na szlaku wymagają floty i wskazania szlaku', !M.akcja(z, 'POL', { typ: 'specjalna', rodzaj: 'blokadaSzlaku' }).ok && !M.akcja(z, 'POL', { typ: 'specjalna', rodzaj: 'blokadaSzlaku', szlak: 'xx' }).ok
@@ -1794,7 +1794,7 @@ if (czesc()) {
   ok(`${Object.keys(M.SPRZET).length} typów sprzętu – każdy ma fabrykę, cenę, siłę i nazwy na oba scenariusze`, Object.keys(M.SPRZET).length >= 26 && Object.values(M.SPRZET).every(S => M.BUDYNKI[S.fab] && M.BUDYNKI[S.fab].fabryka && S.cena > 0 && S.moc >= 0 && S.nazwy && S.nazwy['2026'] && S.nazwy['1936']));
   ok('każde działanie i operacja wymagająca sprzętu wskazuje istniejące typy', Object.values(M.ATAKI).concat(Object.values(M.SPECJALNE)).every(A => !A.wym || (A.wym.ile > 0 && A.wym.typy.length && A.wym.typy.every(t => M.SPRZET[t]))));
   ok('nazwy z epoki: w 1936 Sherman i P-51, w 2026 Abrams i F-22', /Sherman/.test(M.nazwaSprzetu({ scenariusz: '1936' }, 'abrams')) && /P-51/.test(M.nazwaSprzetu({ scenariusz: '1936' }, 'f22')) && /Abrams/.test(M.nazwaSprzetu({ scenariusz: '2026' }, 'abrams')) && /F-22/.test(M.nazwaSprzetu({ scenariusz: '2026' }, 'f22')));
-  ok('kształty terytoriów (obrys i punkty wewnętrzne) są dla obu scenariuszy', ['2026', '1936'].every(sc => Object.keys(M.SCENARIUSZE ? M.SCENARIUSZE[sc].terytoria : SCENARIUSZE[sc].terytoria).filter(t => !(KSZTALTY[sc][t] && KSZTALTY[sc][t].h.length >= 3 && KSZTALTY[sc][t].m.length)).length <= 2));
+  ok('kształty terytoriów (obrys i punkty wewnętrzne) są dla wszystkich scenariuszy', ['2026', '1936', '1914', '1945', '1962'].every(sc => Object.keys(M.SCENARIUSZE ? M.SCENARIUSZE[sc].terytoria : SCENARIUSZE[sc].terytoria).filter(t => !(KSZTALTY[sc][t] && KSZTALTY[sc][t].h.length >= 3 && KSZTALTY[sc][t].m.length)).length <= 2));
   // --- produkcja we własnej fabryce
   const s = gra('POL'), N = s.narody.POL; bogaty(s, 'POL', 5000, 50);
   N.tw = Math.max(N.tw, M.wymaganaTechnologia('abrams') || 0);   // wylosowana karta mogła obniżyć technologię
@@ -2498,7 +2498,7 @@ naglowek('5v. Nauka: drzewko technologii, licencje, satelity szpiegowskie, klima
 if (czesc()) {
   const B = M.ZASADY.badania, KL = M.ZASADY.klimat, akc = (s, a, n = 'POL') => M.akcja(s, n, a), tura = (k, n = 'POL') => { for (const f of M.haki.tura) f(k, n, k.narody[n]); }, daj = (k, n, ...l) => { k.narody[n].bad.zn.push(...l); M.przeliczKraj(k, n); M.synchronizuj(k, n); };
   // drzewka
-  for (const e of ['1936', '2026']) { const D = Object.values(M.DRZEWKO[e]), l = D.flatMap(x => x.l); ok(`${e}: 4 gałęzie po 6 technologii, każda coś daje`, D.length === 4 && D.every(x => x.l.length === 6) && new Set(l.map(x => x.id)).size === 24 && l.every(x => M.opisSkutkow(x.mod).length >= 1 && M.opisSkutkow(x.mod).every(q => q.dobry && !/undefined|NaN/.test(q.t))) && l.filter(x => x.oczy).length === 1 && l.filter(x => x.zaklocanie).length === 1); }
+  for (const e of ['1936', '2026', '1914', '1962']) { const D = Object.values(M.DRZEWKO[e]), l = D.flatMap(x => x.l); ok(`${e}: 4 gałęzie po 6 technologii, każda coś daje`, D.length === 4 && D.every(x => x.l.length === 6) && new Set(l.map(x => x.id)).size === 24 && l.every(x => M.opisSkutkow(x.mod).length >= 1 && M.opisSkutkow(x.mod).every(q => q.dobry && !/undefined|NaN/.test(q.t))) && l.filter(x => x.oczy).length === 1 && l.filter(x => x.zaklocanie).length === 1); }
   ok('epoki mają różne drzewka', !Object.values(M.DRZEWKO[1936]).flatMap(x => x.l).some(x => Object.values(M.DRZEWKO[2026]).flatMap(q => q.l).some(q => q.id === x.id || q.nazwa === x.nazwa)));
   const h = M.nowaGra({ scenariusz: '1936', gracze: [], ziarno: 3 }), g = M.nowaGra({ scenariusz: '2026', gracze: [], ziarno: 3 });
   ok('równy start: nikt nie zna technologii; klimat tylko w nowych czasach', [h, g].every(x => M.scen(x).grywalne.every(n => x.narody[n].bad && !x.narody[n].bad.zn.length && x.narody[n].bad.p === 0)) && M.epoka(h) === '1936' && M.epoka(g) === '2026' && !h.kl && g.kl.t === KL.start && !M.klimatDziala(h));
@@ -2608,6 +2608,51 @@ if (czesc()) {
   { const k = M.nowaGra({ scenariusz: '2026', gracze: [], ziarno: 5 }); k.kl.t = Math.floor(k.kl.t * 2) / 2 + 0.4999; k.runda++; for (const f of M.haki.runda) f(k); const d = k.dziennik.find(x => x.tekst.startsWith('🌡️ Klimat')); ok('wiadomość o klimacie trafia do każdego mocarstwa', d && M.scen(k).grywalne.every(n => d.kto.includes(n)), d ? d.kto : 'brak wpisu'); }
   // pliki oprawy: dźwięk każdej akcji istnieje, a akcje są prawdziwe
   { const o = fs.readFileSync(G('js', 'okno-oprawy.js'), 'utf8'), dz = fs.readFileSync(G('js', 'dzwieki.js'), 'utf8'), m = o.match(/const DZWIEK = \{([\s\S]*?)\};/)[1], pary = [...m.matchAll(/(\w+): '(\w+)'/g)].map(x => [x[1], x[2]]); ok('dźwięki po ruchach: prawdziwe akcje i istniejące dźwięki', pary.length > 25 && pary.every(([a, d]) => M.wew.AKCJE[a] && new RegExp('\\b' + d + '\\b').test(dz)), pary.filter(([a, d]) => !M.wew.AKCJE[a] || !new RegExp('\\b' + d + '\\b').test(dz)).join(' ')); ok('dźwięki bez cudzych nagrań (żadnych plików audio)', !/\.(mp3|ogg|wav|m4a)/i.test(dz)); }
+}
+
+naglowek('5y. Scenariusze: 1914, historyczny 1936, 1945 i 1962 (rozwój, partia 8)');
+if (czesc()) {
+  const fs = require('fs'), SC = window.SCENARIUSZE, NOWE = ['1914', '1945', '1962'], WSZ = ['1914', '1936h', '1945', '1962'], pelna = (sc, z = 3) => M.nowaGra({ scenariusz: sc, gracze: SC[sc].grywalne.slice(), ziarno: z }), sama = (sc, z = 3) => M.nowaGra({ scenariusz: sc, gracze: [], ziarno: z });
+  // mapa
+  for (const sc of NOWE) { const S = SC[sc], T = S.terytoria, ids = Object.keys(T), g = JSON.parse(fs.readFileSync(G(S.mapa), 'utf8')), zle = [];
+    for (const t of ids) { if (!S.narody[T[t].w]) zle.push(t + ' bez państwa'); const sas = Object.entries(T[t].sas); if (!sas.length) zle.push(t + ' bez sąsiadów'); for (const [q, r] of sas) if (!T[q] || T[q].sas[t] !== r) zle.push(t + '-' + q + ' sąsiedztwo w jedną stronę'); }
+    for (const n of Object.keys(S.narody)) if (!T[S.narody[n].stolica] || T[S.narody[n].stolica].w !== n) zle.push(n + ' stolica'); if (new Set(ids.map(t => T[t].n)).size !== ids.length) zle.push('powtórzona nazwa regionu'); if (new Set(Object.values(S.narody).map(N => N.nazwa)).size !== Object.keys(S.narody).length) zle.push('powtórzona nazwa państwa');
+    ok(sc + ': mapa kompletna (' + ids.length + ' terytoriów, ' + Object.keys(S.narody).length + ' państw), sąsiedztwo w obie strony, stolica u siebie', g.features.length === ids.length && !zle.length, zle.slice(0, 5).join('; '));
+    // z każdego regionu da się dojść do każdego innego
+    const byl = new Set([ids[0]]), kol = [ids[0]]; while (kol.length) for (const q of Object.keys(T[kol.pop()].sas)) if (!byl.has(q)) { byl.add(q); kol.push(q); } ok(sc + ': świat jest połączony lądem lub morzem', byl.size === ids.length, ids.filter(t => !byl.has(t)).join()); }
+  // równy start
+  for (const sc of NOWE) { const w = pelna(sc), L = SC[sc].grywalne.map(n => w.narody[n]), F = M.ZASADY.gospodarka;
+    ok(sc + ': równy start (' + L.length + ' mocarstw): skarb, zapasy, budynki, bez wojen i sojuszy', L.every(x => x.skarb === L[0].skarb && JSON.stringify(x.sur) === JSON.stringify(L[0].sur) && x.bud.warsztat === F.warsztaty && x.bud.firma === F.firmy + ((x.stale || {}).gospodarka ? Math.round(0.5 * F.firmyZaKrok) : 0)) && !w.wojny.length && !w.sojusze.length && !w.satelity.length);
+    ok(sc + ': każde mocarstwo ma 2 bonusy, zdolność, złoża, 3 miasta i szlak morski', SC[sc].grywalne.every(n => { const x = w.narody[n], Z = ZLOZA[sc][n]; return x.zdolnosc && Object.keys(x.stale).length === 2 && Z && Object.values(Z).filter(v => v > 0).length >= 2 && Object.values(Z).every(v => Number.isInteger(v) && v >= 0 && v <= 5) && M.miasta(w, n).length === 3 && M.SZLAKI[M.szlakNarodu(w, n)]; }), SC[sc].grywalne.filter(n => !w.narody[n].zdolnosc || Object.keys(w.narody[n].stale || {}).length !== 2 || M.miasta(w, n).length !== 3).map(n => w.narody[n].nazwa).join());
+    ok(sc + ': eksport 11 surowców tylko z terytoriów poza mocarstwami', Object.keys(EKSPORT[sc]).length === 11 && Object.entries(EKSPORT[sc]).every(([x, l]) => M.SUROWCE[x] && Object.entries(l).every(([t, v]) => SC[sc].terytoria[t] && !SC[sc].grywalne.includes(SC[sc].terytoria[t].w) && v > 0)));
+    ok(sc + ': wszystkie wyniki siły na starcie są blisko siebie', (() => { const m = SC[sc].grywalne.map(n => M.pkbBudynkow(w, n)); return Math.max(...m) / Math.min(...m) < 1.6; })());
+    ok(sc + ': każdy sprzęt ma nazwę z epoki', Object.keys(M.SPRZET).every(t => { const q = M.nazwaSprzetu(w, t); return q && !/undefined/.test(q); }) && new Set(Object.keys(M.SPRZET).map(t => M.nazwaSprzetu(w, t))).size === Object.keys(M.SPRZET).length); }
+  // epoka: broń atomowa i drzewko
+  { const g = Object.fromEntries(WSZ.map(sc => [sc, sama(sc)])); ok('broń atomowa: 1914 najpóźniej, 1945 zaraz, 1962 od początku', M.atomOd(g['1914']) > M.atomOd(sama('1936')) && M.atomOd(g['1945']) < M.atomOd(sama('1936')) && M.atomOd(g['1962']) === null, WSZ.map(sc => M.atomOd(g[sc])).join());
+    ok('klimat tylko od 1962', !g['1914'].kl && !g['1945'].kl && !g['1936h'].kl && g['1962'].kl && g['1962'].kl.t < sama('2026').kl.t);
+    const nazwy = sc => Object.values(M.drzewko(g[sc])).flatMap(x => x.l.map(q => q.nazwa)); ok('1914 i 1962 mają własne technologie, 1945 i historyczny 1936 te z 1936', nazwy('1914').every(x => !nazwy('1936h').includes(x)) && nazwy('1962').every(x => !nazwy('1936h').includes(x)) && nazwy('1945').join() === nazwy('1936h').join() && WSZ.every(sc => new Set(nazwy(sc)).size === 24));
+    ok('zimna wojna 1962: podział na RFN i NRD, 1914: cesarstwa', SC['1962'].grywalne.includes('260') && SC['1962'].grywalne.includes('265') && ['Austro-Węgry', 'Imperium Osmańskie', 'Cesarstwo Niemieckie'].every(x => Object.values(SC['1914'].narody).some(N => N.nazwa === x)));
+    ok('drogi do zwycięstwa: każda ma próg i opis w każdym scenariuszu', WSZ.every(sc => { const n = SC[sc].grywalne[0]; return Object.keys(M.DROGI).every(d => { const p = M.postepDrogi ? M.postepDrogi(g[sc], n, d) : { p: 0 }; return p && !/NaN|undefined/.test(JSON.stringify(p)); }); })); }
+  // historyczny 1936
+  { const h = pelna('1936h'), r = pelna('1936'), S = SC['1936h']; ok('historyczny 1936: prawdziwe sojusze i wojna Włoch z Etiopią, zwykły 1936 bez zmian', h.sojusze.length === S.sojusze.length && M.wWojnie(h, '325', '530') && !r.sojusze.length && !r.wojny.length && S.sojusze.every(x => x.czlonkowie.every(n => S.narody[n])) && Object.keys(S.sily).every(n => S.narody[n]));
+    ok('historyczny 1936: siły nie są równe (ZSRR ma więcej wojska niż Kanada, USA więcej pieniędzy niż Polska)', h.narody['2'].skarb > h.narody['290'].skarb && h.narody['2'].bud.firma > h.narody['670'].bud.firma && M.zolnierze(h.narody['365']) > M.zolnierze(h.narody['20'])); ok('zwykły 1936 nie ma wydarzeń z datami', !M.WYDARZENIA_EPOKI['1936']); ok('historyczny 1936: relacje Niemiec i Francji złe, Wielkiej Brytanii i Francji dobre', M.relacja(h, '255', '220') < 0 && M.relacja(h, '200', '220') > 0); }
+  // wydarzenia
+  for (const sc of WSZ) { const l = M.WYDARZENIA_EPOKI[sc], S = SC[sc], czas = x => x.rok * 4 + x.kw, start = S.rok * 4 + S.kwartal, zle = [];
+    if (new Set(l.map(x => x.id)).size !== l.length) zle.push('powtórzone id'); l.forEach((x, i) => { if (!x.t || !x.o || !x.ikona || ![1, 2, 3, 4].includes(x.kw) || czas(x) < start || (i && czas(x) < czas(l[i - 1]))) zle.push('data lub opis ' + x.id); });
+    if (/Hitler|Stalin|Roosevelt|Churchill|Mussolini|Kenned|Chruszczow|Truman|Marshall|Wilson|Lenin|Mao |Castro|Piłsudsk|de Gaulle|Franco|Gorbaczow|Wałęs/i.test(l.map(x => x.t + ' ' + x.o).join(' '))) zle.push('nazwisko polityka');
+    const k = sama(sc, 5); for (const x of l) { const q = kopia(k); try { if (!x.gdy || x.gdy(q)) x.zrob(q); } catch (e) { zle.push(x.id + ' ' + e.message); } const u = usterki(q); if (u.length) zle.push(x.id + ' ' + u[0]); if (sc !== '1936h' && q.wojny.length) zle.push(x.id + ' zaczyna wojnę'); }
+    ok(sc + ': ' + l.length + ' wydarzeń we właściwej kolejności, każde działa' + (sc === '1936h' ? '' : ' i nie narzuca wojny'), l.length >= 12 && !zle.length, zle.slice(0, 5).join('; ')); }
+  { const jest = (g, id) => (g.ep.byly || []).includes(id), do39 = gracze => { const g = M.nowaGra({ scenariusz: '1936h', gracze, ziarno: 4 }), x = M.WYDARZENIA_EPOKI['1936h'].find(q => q.id === 'chiny'); const ile = g.wojny.length; if (x.gdy(g)) x.zrob(g); return g.wojny.length - ile; };
+    ok('historyczne wojny zaczyna tylko komputer: za człowieka nikt nie decyduje', do39([]) === 1 && do39(['740']) === 0); }
+  // raport i gazeta: wydarzenie z epoki jest oznaczone i trafia na pierwszą stronę
+  { const k = M.nowaGra({ scenariusz: '1914', gracze: [], ziarno: 6 }); for (let i = 0; i < 3 && !k.dziennik.some(x => x.ep); i++) M.dalej(k, 1); const d = k.dziennik.filter(x => x.ep), G1 = M.gazeta(k, '300'); ok('1914: zamach w Sarajewie w II kwartale 1914, na pierwszej stronie gazety', d.length === 1 && /Sarajew/.test(d[0].tekst) && d[0].d === 'II kw. 1914' && /Sarajew/.test(G1.glowna.t) && /Serbi/.test(G1.glowna.o), JSON.stringify(G1.glowna)); }
+  // raport podatków podaje powód każdej straty (także obcej siatki agentów)
+  { const k = M.nowaGra({ scenariusz: '1962', gracze: [], ziarno: 6 }); M.dalej(k, 1); for (const n of M.scen(k).grywalne) { const o = k.narody[n].obiekty.find(x => M.BUDYNKI[x.typ].pkb && !x.siatka); if (o) o.siatka = n === '2' ? '365' : '2'; } M.dalej(k, 1); const l = Object.values(k.narody).flatMap(N => N.raport || []).filter(t => /oddano innym/.test(t)); ok('raport: przy podatkach oddanych innym państwom zawsze jest powód', l.length > 3 && l.every(t => !/: ?[,)]|, ?[,)]/.test(t)) && l.some(t => /obca siatka/.test(t)), l.find(t => /: ?[,)]|, ?[,)]/.test(t)) || l.length); }
+  // komputer gra w każdym scenariuszu, zapis się wczytuje
+  for (const sc of WSZ) { const k = sama(sc, 7); for (let i = 0; i < 8; i++) M.dalej(k, 1); const u = usterki(k), d = M.dostosujZapis(kopia(k)); M.dalej(d, 1);
+    ok(sc + ': 8 tur komputerów bez usterek, wydarzenia przychodzą, zapis się wczytuje', !u.length && !usterki(d).length && d.runda === k.runda + 1 && (k.ep.byly || []).length >= 1 && SC[sc].grywalne.every(n => k.narody[n].zyje) && !/NaN|undefined/.test(k.dziennik.map(x => x.tekst).join(' ')), u.concat(usterki(d)).slice(0, 3).join('; ')); }
+  // stary plik zapisu nie zna nowych scenariuszy – nic nie zmienia się w dawnych
+  ok('zwykły 1936 i 2026: epoka, sprzęt i broń atomowa jak dawniej', M.epoka(sama('1936')) === '1936' && M.epoka(sama('2026')) === '2026' && M.atomOd(sama('2026')) === null && M.atomOd(sama('1936')) === M.ZASADY.atom.tech1936);
 }
 
 // ---------------------------------------------------------------------------

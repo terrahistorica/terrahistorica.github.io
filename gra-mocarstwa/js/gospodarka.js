@@ -23,9 +23,12 @@
   // żyzność ziemi mocarstw: 0 jałowa, 1 słaba, 2 dobra, 3 żyzna (przybliżenie; brak wpisu = dobra) – mnoży plony farm
   Z.ZYZNOSC = {
     2026: { USA: 3, UKR: 3, BRA: 3, ARG: 3, FRA: 3, CAN: 3, RUS: 3, AUS: 2, GBR: 1, JPN: 1, KOR: 1, IRN: 1, EGY: 1, CHE: 1, ISR: 1, SAU: 0, ARE: 0 },
-    1936: { 2: 3, 365: 3, 140: 3, 160: 3, 220: 3, 20: 3, 900: 2, 200: 1, 740: 1, 630: 1, 651: 1, 225: 1, 670: 0 }
+    1936: { 2: 3, 365: 3, 140: 3, 160: 3, 220: 3, 20: 3, 900: 2, 200: 1, 740: 1, 630: 1, 651: 1, 225: 1, 670: 0 },
+    1914: { 2: 3, 365: 3, 140: 3, 160: 3, 220: 3, 20: 3, 300: 3, 360: 3, 900: 2, 200: 1, 740: 1, 630: 1, 211: 1 },
+    1945: { 2: 3, 365: 3, 140: 3, 160: 3, 220: 3, 20: 3, 900: 2, 200: 1, 740: 1, 630: 1, 651: 1, 225: 1, 670: 0 },
+    1962: { 2: 3, 365: 3, 140: 3, 160: 3, 220: 3, 20: 3, 900: 2, 200: 1, 740: 1, 630: 1, 651: 1, 732: 1, 666: 1, 265: 1, 670: 0 }
   };
-  Z.zyznosc = (stan, n) => { const x = (Z.ZYZNOSC[stan.scenariusz] || {})[n]; return x === undefined ? 2 : x; };
+  Z.zyznosc = (stan, n) => { const x = (Z.ZYZNOSC[Z.daneScen(stan)] || {})[n]; return x === undefined ? 2 : x; };
 
   // ---- Żywność --------------------------------------------------------------------------------------------------------------
   Z.suszaTrwa = (stan, n) => { const g = stan.narody[n].go; return g && g.susza >= stan.runda ? g.susza - stan.runda + 1 : 0; };

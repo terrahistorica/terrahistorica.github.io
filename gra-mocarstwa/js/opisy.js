@@ -112,7 +112,7 @@
           tab(['Bonus', 'Co robi', ...Z.nazwy], Object.values(M.PREMIE).filter(P => P.wartosci).map(P => [`${P.ikona} <b>${esc(P.nazwa)}</b>`, esc(P.opis), ...P.wartosci.map(v => (v ? `${v > 0 ? '+' : '−'}${pr(Math.abs(v))}` : '–'))])));
     } };
     T.zwyciestwo = { g: 'Podstawy', i: '🏆', t: 'Drogi do zwycięstwa', h: () => {
-      const D = R.zwyciestwo, G = M.DROGI, rok = ['2026', '1936'], ile = (X, f) => rok.map(x => `${f(X[x])} (${x})`).join(', '), P = D.przywodca, S = D.nauka, Q = R.drogi, B = Q.bankier, C = Q.cien;
+      const D = R.zwyciestwo, G = M.DROGI, rok = UI.stan ? [M.epoka(UI.stan)] : ['2026', '1936'], ile = (X, f) => (UI.stan ? f(M.progDrogi(UI.stan, X, X === D.hegemon ? 'hegemon' : X === D.gospodarka ? 'gospodarka' : X === D.przywodca.kworum ? 'kworum' : X === R.drogi.imperium ? 'imperium' : 'monopol')) : rok.map(x => `${f(X[x])} (${x})`).join(', ')), P = D.przywodca, S = D.nauka, Q = R.drogi, B = Q.bankier, C = Q.cien;
       return s('Zasady', p('Wygrywa mocarstwo, które pierwsze przejdzie do końca jedną drogę. Potem możesz grać dalej, ale drugiego zwycięzcy już nie będzie. Po apokalipsie gra zawsze się kończy.'))
         + s('Drogi', w(`${G.hegemon.ikona} ${G.hegemon.nazwa}`, `${ile(D.hegemon, pr)} mniejszych krajów w strefie wpływów albo jako satelity, przez ${tur(D.hegemon.tury)}`),
           w(`${G.gospodarka.ikona} ${G.gospodarka.nazwa}`, `${ile(D.gospodarka, pr1)} PKB świata przez ${tur(D.gospodarka.tury)}`),
@@ -123,7 +123,7 @@
           w(`${G.blok.ikona} ${G.blok.nazwa}`, `co najmniej ${Q.blok.min} mocarstwa w bloku, dużo krajów w ich strefach i pokój z mocarstwami przez ${tur(Q.blok.tury)}; wygrywają wszyscy członkowie`),
           w(`${G.apokalipsa.ikona} ${G.apokalipsa.nazwa}`, 'zegar zagłady do 100 i 5 tur odliczania; droga tajna'))
         + s('Wielki program', p(`Można zacząć od tury ${S.od}. Każdy etap płaci się w ratach co turę; bez pieniędzy prace stoją.`),
-          tab(['Etap', '2026', '1936', 'Tury', 'Technologia wojska', 'Laboratoria'], S.tury.map((x, i) => [i + 1, esc(M.ETAPY_PROGRAMU[2026][i]), esc(M.ETAPY_PROGRAMU[1936][i]), x, S.tw[i], S.lab[i]])), p(`Rywale mogą sabotować trwający etap: opóźnienie ${S.sabotaz.tury} tury, najwyżej ${S.sabotaz.max} razy w jednym etapie.`))
+          tab(['Etap', ...(UI.stan ? ['Co powstaje'] : rok), 'Tury', 'Technologia wojska', 'Laboratoria'], S.tury.map((x, i) => [i + 1, ...rok.map(e => esc(M.ETAPY_PROGRAMU[e][i])), x, S.tw[i], S.lab[i]])), p(`Rywale mogą sabotować trwający etap: opóźnienie ${S.sabotaz.tury} tury, najwyżej ${S.sabotaz.max} razy w jednym etapie.`))
         + s('Wybory przywódcy świata', w('Kiedy', `od tury ${P.od}, co ${P.co} tur; kandydować można przez ${P.czas} tury przed głosowaniem`), w('Wygrana', `${pr(P.prog)} oddanych głosów i głosy ${ile(P.kworum, pr)} całego świata; gdy nikt nie ma ${pr(P.prog)}, od razu jest druga tura między dwoma najlepszymi`), w('Mniejszy kraj', `1 głos: dla kandydata, który ma tam ${P.wplyw}% wpływów albo relacje ${P.relMale}`), w('Mocarstwo', `${P.mocarstwo} głosy: relacje co najmniej ${P.relMoc}, sojusz albo wspólny blok`), w('Przeciw', `relacje ${P.przeciw} i gorsze; pozostali się wstrzymują`), w('Obietnice', `+${P.obietnice.relacje} relacji z ${P.obietnice.kraje} niezdecydowanymi krajami, do ${P.obietnice.max} razy`))
         + s('Imperium', w('Mocarstwo', `${Q.imperium.mocarstwo} punkty`), w('Mniejszy kraj', '1 punkt'), w('Co się liczy', `satelity i państwa, w których zajmujesz co najmniej ${pr(Q.imperium.ziemia)} ziem`))
         + s('Monopol', p('Liczy się wydobycie twoje, twoich satelitów i krajów z twojej strefy wpływów. Surowce mogą być dowolne. Złoża krajów pokazuje okno Kontrakty.'))
@@ -139,6 +139,10 @@
       s('Punkty potęgi', w('Krok rozwoju działu', '+1 (np. +50 tys. żołnierzy albo +10 mld $ PKB)'), w('Krok korupcji albo obcych siatek agentów', '−1'), w('Komplet własnych ziem', '+10'), w('Duży / mały budynek', `+1 / +0,5 (razem najwyżej ${R.potegaBudynkiMax})`), w('Umowa handlowa', '+2'), w('Państwo satelickie', `+${R.satelita.potega}`))
       + s('Kto wygrywa', p('Potęga tylko pokazuje siłę państwa. Wygrywa się jedną z dróg do zwycięstwa.'))
       + s('Skąd liczby innych państw', p('Tylko z raportów zwiadu. Znak ≈ oznacza, że liczba może się mylić o 10–20%, a „?” – że nie masz raportu.')) };
+    T.scenariusze = { g: 'Podstawy', i: '🗺️', t: 'Scenariusze', h: () => { const l = Object.values(window.SCENARIUSZE).sort((a, b) => a.rok - b.rok || (a.id < b.id ? -1 : 1));
+      return s('Do wyboru', l.map(x => p(`<b>${esc(x.nazwa)}</b> (mocarstwa: ${x.grywalne.length}, państwa: ${Object.keys(x.narody).length}). ${esc(x.opis)}`)).join(''))
+        + s('Start', w('Równy start', 'wszystkie scenariusze poza historycznym 1936'), w('Historyczny 1936', 'prawdziwe sojusze, relacje, siły i wojna'))
+        + s('Wydarzenia z datami', p('Scenariusze 1914, 1945 i 1962 oraz historyczny 1936 mają wydarzenia w prawdziwym czasie. Listę znajdziesz w temacie „Wydarzenia z epoki”, gdy gra już trwa.')); } };
     T.oprawa = { g: 'Podstawy', i: '🎬', t: 'Gazeta, film i osiągnięcia', h: () =>
       s('Gazeta świata', p('Wychodzi co turę. Otworzysz ją z raportu tury, z menu albo klawiszem B. Wszystkie wiadomości są prawdziwe, tylko komentarze i ogłoszenia są żartem.'))
       + s('Film z partii', p('Pokazuje na mapie, jak zmieniały się granice, wpływy i wojny, tura po turze. Otworzysz go w „Zwycięstwo → Historia” albo po zakończeniu gry. Spacja zatrzymuje film, Esc go zamyka. W starszych zapisach film zaczyna się od tury, w której gra dostała tę nowość.'))
@@ -202,7 +206,7 @@
         + s('Zużycie na poziomie 1', Object.entries(gr).sort((a, b) => b[0] - a[0]).map(([v, x]) => w(`${l(+v, 2)} GW`, x.join(', '))).join('')) + s('Wyższy poziom budynku', w('Poziomy 2 / 3 / 4', `zużycie ×${E.poziom.slice(2).map(x => l(x)).join(' / ×')}`));
     } };
     T.zywnosc = { g: 'Gospodarka', i: '🌾', t: 'Żywność i farmy', h: () => {
-      const Q = Fi.rola, zy = M.ZYZNOSC[UI.stan.scenariusz] || {}, moc = M.scen(UI.stan).grywalne;
+      const Q = Fi.rola, zy = M.ZYZNOSC[M.daneScen(UI.stan)] || {}, moc = M.scen(UI.stan).grywalne;
       return s('Zasady', w('Zużycie', `${M.ilosc('zywnosc', Q.zuzycie)} na 1 mln mieszkańców miast co turę`), w('Na początku gry', 'rolnictwo wystarcza każdemu, ale miasta rosną'), w('Gdy zabraknie', `poziom docelowy poparcia −${l(-R.stabilnosc.braki * 5)}%`), w('Utracone ziemie', 'dają mniej plonów'))
         + s('Skąd wziąć więcej', w('Farma (poziom 2)', `+${M.ilosc('zywnosc', Q.farma)} na turę × żyzność ziemi; stoi poza miastem`), w('Kontrakt', 'kupujesz od innych krajów'), w('Susza', `plony ×${l(Q.susza)} przez ${tur(Q.suszaTury)}`))
         + s('Żyzność ziemi', tab(['Ziemia', 'Farmy', 'Kraje'], Q.nazwy.map((n, i) => [`<b>${n}</b>`, `×${l(Q.zyznosc[i])}`, i === 2 ? 'pozostałe mocarstwa' : moc.filter(x => zy[x] === i && UI.stan.narody[x]).map(x => esc(UI.stan.narody[x].nazwa)).join(', ') || '–']).reverse()));
@@ -392,7 +396,7 @@
     T.decyzje = { g: 'Twój kraj', i: '⚖️', t: 'Trudne decyzje', h: () => { const Q = R.rywale.dylematy;
       return s('Zasady', p(`Co ${tur(Q.co)} w kraju dzieje się coś, co wymaga wyboru. Przy każdej możliwości widać od razu wszystkie skutki.`), w('Czas', 'do końca tury'), w('Bez wyboru', 'dzieje się ostatnia możliwość z listy'), w('Kwoty', 'zależą od twoich podatków')); } };
     T.wydarzeniaEpoki = { g: 'Dyplomacja', i: '📰', t: 'Wydarzenia z epoki', gdy: () => !UI.stan || M.wydarzeniaEpoki(UI.stan).length > 0, h: () => { const l0 = M.wydarzeniaEpoki(UI.stan), dat = l0.filter(x => x.rok), los = l0.filter(x => !x.rok);
-      return (dat.length ? s('Z datą', p('Te wydarzenia nadchodzą w znanym czasie.'), dat.map(x => w(`${x.kw}. kwartał ${x.rok}`, `${x.t}: ${x.o}`)).join('')) : '') + (los.length ? s('Losowe', p(`Najwyżej jedno na ${tur(R.rywale.epoka.co)}.`), los.map(x => w(`${x.ikona} ${x.t}`, x.o)).join('')) : ''); } };
+      return (dat.length ? s('Z datą', p('Te wydarzenia przychodzą w prawdziwych datach.'), dat.map(x => w(`${['I', 'II', 'III', 'IV'][x.kw - 1]} kw. ${x.rok}`, `${x.t}: ${x.o}`)).join('')) : '') + (los.length ? s('Losowe', p(`Najwyżej jedno na ${tur(R.rywale.epoka.co)}.`), los.map(x => w(`${x.ikona} ${x.t}`, x.o)).join('')) : ''); } };
     T.umowy = { g: 'Dyplomacja', i: '📜', t: 'Umowy handlowe i pakty', h: () =>
       s('Umowa handlowa', w('Podatki', `+${pr(R.podatkiUmowa)} dla obu stron`), w('Kontrakty', `+${R.kontrakty.umowa} miejsce i −${pr(R.kontrakty.rabatUmowy)} u tego partnera`), w('Staż', `co ${tur(R.staz.co)} podatki +${pr(R.staz.podatki)} (najwyżej +${pr(R.staz.podatki * R.staz.max)}) i relacje +${R.staz.relacje}`), w('Ile umów', `${R.umowyBaza} i +1 za każde ${2 * krok('dyplomacja')} placówek ponad 50`), w('Blokada twojego szlaku', 'dochód z umów o połowę mniejszy'), w('Zerwanie', 'relacje −15'))
       + s('🕊 Pakt o nieagresji', w('Trwa', `${R.pakt.tury} tur`), w('Relacje', `+${R.pakt.start} od razu, +${R.pakt.relacje} co turę`), w('Złamanie paktu', `−${R.pakt.stabilnosc * 5}% poparcia i −${R.pakt.opinia} relacji z każdym mocarstwem`), w('Komputer', 'nie łamie paktów')) };
@@ -504,7 +508,7 @@
       return s('Elektrownia atomowa', w('Oszczędza (poziom 2)', `${M.ilosc('wegiel', A.wegiel)} węgla, ${M.ilosc('gaz', A.gaz)} gazu i ${pr(A.ropa)} ropy wojska`), w('Zużywa', `${M.ilosc('uran', A.uran)} uranu na turę; bez uranu stoi`), w('Ryzyko awarii', `około ${pr1(A.awaria.szansa)} na turę, po sabotażu ${pr(A.awaria.sabotaz)}`), w('Skutek awarii', 'elektrownia przepada, kraj i sąsiedzi tracą ludność, spada poparcie'))
         + s('Głowica jądrowa', w('Potrzebna', `elektrownia atomowa na poziomie ${G.poziom}`), w('Koszt', `${kasa(G.koszt)} i ${M.ilosc('uran', G.sur.uran)} uranu`), w('Budowa', tur(G.tury)), w('Każda', `+${pr(R.glowicaObrona)} siły w obronie`), w(`Przy ${G.nietykalny} głowicach`, 'nikt nie zdobędzie twojej ziemi ani nie zrobi z ciebie satelity'), w('Najwięcej', G.max), w('Obrona', `liczy się najwyżej ${G.nietykalny} głowic`))
         + s('Świat patrzy', p('Komputer może odpowiedzieć sankcjami na elektrownię atomową i na każdą głowicę.'))
-        + s('Scenariusz 1936', p(`Atom wymaga technologii wojska ${A.tech1936}.`));
+        + (UI.stan && M.atomOd(UI.stan) === null ? '' : s('Dawne epoki', p(`Atom wymaga technologii wojska na poziomie ${UI.stan ? M.atomOd(UI.stan) : A.tech1936}.`)));
     } };
     T.bronie = { g: 'Wojna', i: '☣️', t: 'Broń masowego rażenia', h: () => {
       const B = R.bronie, kary = co => { const S = B.skutki[co]; return `relacje ze wszystkimi −${S.relacje}, poparcie −${l(S.poparcie * 5)}%, wpływy w krajach −${S.wplywy}%, napięcie +${S.napiecie}`; };

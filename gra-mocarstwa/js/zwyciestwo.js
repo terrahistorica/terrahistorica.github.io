@@ -26,7 +26,7 @@
   const zw = Z.zw = stan => stan.zw || (stan.zw = { wyl: {}, tr: {}, cele: {}, alarm: {}, hist: [], wyk: { od: stan.runda, n: {} } });
   Z.drogaWlaczona = (stan, id) => !(((stan.zw || {}).wyl || {})[id]);
   const cena = (stan, n, k) => zaokr(k * Z.mnoznikCenBroni(stan, n) * (stan.narody[n].trud || 1));
-  const prog = (stan, X) => X[stan.scenariusz === '1936' ? 1936 : 2026];
+  const prog = Z.progDrogi;
   // zapis ważnej chwili do historii partii
   Z.notuj = function (stan, t) { const h = zw(stan).hist; h.push({ r: stan.runda, t: Z.gram(t) }); if (h.length > R.historia) h.splice(1, h.length - R.historia); };
 
@@ -54,13 +54,13 @@
   Z.DROGI.hegemon = { nazwa: 'Hegemon', ikona: '👑', wplywyAI: 2, tury: R.hegemon.tury, opis: 'mniejsze kraje w twojej strefie', final: 'Mniejsze kraje pytają o zdanie tylko jedną stolicę.',
     stan: (stan, n) => { const jest = Z.krajeHegemona(stan, n), cel = Z.celHegemona(stan); return { ok: jest >= cel, czesci: [{ opis: 'Kraje w strefie', jest, cel }] }; } };
   Z.krajeHegemona = (stan, n) => new Set(Z.strefa(stan, n).concat(Z.satelityNarodu(stan, n).filter(s => Z.malyKraj(stan, s)))).size;
-  Z.celHegemona = stan => Math.max(3, Math.ceil(Object.keys(stan.narody).filter(k => !(Z.scen(stan).grywalne || []).includes(k)).length * prog(stan, R.hegemon)));
+  Z.celHegemona = stan => Math.max(3, Math.ceil(Object.keys(stan.narody).filter(k => !(Z.scen(stan).grywalne || []).includes(k)).length * prog(stan, R.hegemon, 'hegemon')));
   Z.DROGI.gospodarka = { nazwa: 'Potęga gospodarcza', ikona: '💹', wplywyAI: 0.6, tury: R.gospodarka.tury, opis: 'udział w PKB świata', final: 'Świat handluje tak, jak chce jego największa gospodarka.',
-    stan: (stan, n) => { const jest = Z.udzialPkb(stan, n) * 100, cel = prog(stan, R.gospodarka) * 100; return { ok: jest >= cel, czesci: [{ opis: 'PKB świata', jest, cel, jedn: '%' }] }; } };
+    stan: (stan, n) => { const jest = Z.udzialPkb(stan, n) * 100, cel = prog(stan, R.gospodarka, 'gospodarka') * 100; return { ok: jest >= cel, czesci: [{ opis: 'PKB świata', jest, cel, jedn: '%' }] }; } };
 
   // ---- Nauka: wielki program ------------------------------------------------------------------------------------
   Z.ETAPY_PROGRAMU = { 2026: ['Rakieta nośna', 'Lot załogowy', 'Stacja orbitalna', 'Lądowanie na Księżycu', 'Baza na Księżycu'], 1936: ['Rakieta doświadczalna', 'Silnik na paliwo ciekłe', 'Kosmodrom', 'Lot próbny', 'Pierwszy satelita'] };
-  Z.etapyProgramu = stan => Z.ETAPY_PROGRAMU[stan.scenariusz === '1936' ? 1936 : 2026];
+  Z.etapyProgramu = stan => Z.ETAPY_PROGRAMU[Z.epoka(stan)];
   Z.program = (stan, n) => stan.narody[n].prg || { et: 0, za: 0 };
   Z.rataProgramu = (stan, n) => { const e = Z.program(stan, n).et, X = R.nauka; return e >= 5 ? 0 : cena(stan, n, X.koszt[e] / X.tury[e]); };
   const labow = (stan, n) => stan.narody[n].obiekty.filter(o => o.typ === 'laboratorium' && !o.stoi && !o.sab && !o.wl).length;
@@ -136,7 +136,7 @@
   // wynik przy podanych kandydatach: { razem (wszystkie głosy świata), oddane, g: { kandydat: głosy }, przeciw }; obojętni się wstrzymują
   // druga = druga tura: kto głosował na odpadającego kandydata, ten się wstrzymuje
   Z.sondazSwiata = function (stan, kand, druga) {
-    const w = { razem: 0, oddane: 0, g: {}, przeciw: 0, kworum: prog(stan, R.przywodca.kworum) }; for (const n of kand) w.g[n] = 0;
+    const w = { razem: 0, oddane: 0, g: {}, przeciw: 0, kworum: prog(stan, R.przywodca.kworum, 'kworum') }; for (const n of kand) w.g[n] = 0;
     for (const k of Object.keys(stan.narody)) {
       if (!stan.narody[k].zyje) continue;
       const q = waga(stan, k); w.razem += q;

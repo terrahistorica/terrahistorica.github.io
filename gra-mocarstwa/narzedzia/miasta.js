@@ -19,7 +19,7 @@ const DANE = require('./miasta-dane.js');
 
 global.window = global;
 require(G('scenariusze', '2026.js'));
-require(G('scenariusze', '1936.js'));
+for (const r of ['1936', '1914', '1945', '1962']) require(G('scenariusze', r + '.js'));
 
 function wPierscieniu(x, y, r) {
   let w = false;
@@ -41,7 +41,7 @@ const ramka = wiel => { let a = Infinity, b = -Infinity, c = Infinity, d = -Infi
 
 let bledy = 0, przesuniete = 0;
 const wynik = {}, dodatki = {};
-for (const sc of ['2026', '1936']) {
+for (const sc of ['2026', '1936', '1914', '1945', '1962']) {
   const S = global.SCENARIUSZE[sc], grywalne = new Set(S.grywalne || []);
   const geo = JSON.parse(fs.readFileSync(G('mapy', sc + '.geojson'), 'utf8'));
   const wiel = {};

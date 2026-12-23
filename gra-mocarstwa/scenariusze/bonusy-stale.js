@@ -91,6 +91,35 @@
       'Niemcy (III Rzesza)': PANSTWA['Niemcy'],
       'Cesarstwo Japonii': PANSTWA['Japonia'],
       'Związek Południowej Afryki': PANSTWA['Republika Południowej Afryki']
+    }),
+    // 1914, 1945, 1962: nowe mocarstwa mają własne bonusy, pozostałe takie jak wyżej (pod nazwą z epoki)
+    '1914': Object.assign({}, PANSTWA, {
+      'Imperium Rosyjskie': PANSTWA['Rosja'],
+      'Imperium Brytyjskie': PANSTWA['Wielka Brytania'],
+      'Cesarstwo Niemieckie': PANSTWA['Niemcy'],
+      'Austro-Węgry': PANSTWA['Austria'],
+      'Imperium Osmańskie': PANSTWA['Turcja'],
+      'Cesarstwo Japonii': PANSTWA['Japonia'],
+      'Persja': PANSTWA['Iran'],
+      'Związek Południowej Afryki': PANSTWA['Republika Południowej Afryki'],
+      'Serbia':   { bonusy: { wojsko: 1, stabilnosc: 1 },       zdolnosc: 'obrona' },
+      'Rumunia':  { bonusy: { gospodarka: 0.5, dyplomacja: 1 }, zdolnosc: 'praca' },
+      'Bułgaria': { bonusy: { wojsko: 1, wywiadW: 1 },          zdolnosc: 'rezerwisci' },
+      'Belgia':   { bonusy: { gospodarka: 0.5, dyplomacja: 1 }, zdolnosc: 'banki' }
+    }),
+    '1945': Object.assign({}, PANSTWA, {
+      'ZSRR': PANSTWA['Rosja'],
+      'Imperium Brytyjskie': PANSTWA['Wielka Brytania'],
+      'Związek Południowej Afryki': PANSTWA['Republika Południowej Afryki'],
+      'Jugosławia': { bonusy: { wojsko: 1, stabilnosc: 1 },        zdolnosc: 'obrona' },
+      'Szwecja':    { bonusy: { technologia: 1, gospodarka: 0.5 }, zdolnosc: 'czebole' }
+    }),
+    '1962': Object.assign({}, PANSTWA, {
+      'ZSRR': PANSTWA['Rosja'],
+      'Niemcy Zachodnie (RFN)': PANSTWA['Niemcy'],
+      'Niemcy Wschodnie (NRD)': { bonusy: { wywiadZ: 1, wywiadW: 1 }, zdolnosc: 'praca' },
+      'Jugosławia': { bonusy: { dyplomacja: 1, wojsko: 1 },   zdolnosc: 'wieden' },
+      'Kuba':       { bonusy: { stabilnosc: 1, wywiadW: 1 },  zdolnosc: 'obrona' }
     })
   };
 })();

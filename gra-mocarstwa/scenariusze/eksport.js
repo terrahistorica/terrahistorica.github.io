@@ -246,5 +246,259 @@ window.EKSPORT = {
       40: 2,         // Kuba
       368: 1         // Litwa
     }
+  },
+
+  // ---------------------------------------------------------------------------
+  '1914': {
+    ropa: {
+      850: 5,        // Holenderskie Indie Wschodnie
+      135: 3,        // Peru
+      100: 1,        // Kolumbia
+      101: 1         // Wenezuela
+    },
+    gaz: {
+      101: 2,        // Wenezuela
+      850: 2,        // Holenderskie Indie Wschodnie
+      100: 1,        // Kolumbia
+      210: 1         // Holandia
+    },
+    wegiel: {
+      210: 3,        // Holandia
+      920: 2,        // Nowa Zelandia
+      155: 1,        // Chile
+      350: 1,        // Grecja
+      385: 1         // Norwegia
+    },
+    zelazo: {
+      380: 8,        // Szwecja
+      212: 4,        // Luksemburg
+      155: 2,        // Chile
+      350: 2,        // Grecja
+      385: 2,        // Norwegia
+      235: 1         // Portugalia
+    },
+    uran: {
+      235: 4,        // Portugalia
+      380: 1         // Szwecja
+    },
+    rzadkie: {
+      145: 5,        // Boliwia
+      235: 4,        // Portugalia
+      850: 4,        // Holenderskie Indie Wschodnie
+      800: 3,        // Syjam
+      380: 1         // Szwecja
+    },
+    kobalt: {
+      385: 4,        // Norwegia
+      380: 2,        // Szwecja
+      155: 1         // Chile
+    },
+    zloto: {
+      100: 2,        // Kolumbia
+      920: 2,        // Nowa Zelandia
+      135: 1,        // Peru
+      145: 1,        // Boliwia
+      380: 1,        // Szwecja
+      530: 1         // Etiopia
+    },
+    stal: {
+      212: 5,        // Luksemburg
+      380: 5,        // Szwecja
+      210: 2,        // Holandia
+      225: 1,        // Szwajcaria
+      385: 1         // Norwegia
+    },
+    paliwo: {
+      850: 5,        // Holenderskie Indie Wschodnie
+      210: 4,        // Holandia
+      101: 2,        // Wenezuela
+      135: 2         // Peru
+    },
+    zywnosc: {
+      390: 5,        // Dania
+      920: 5,        // Nowa Zelandia
+      165: 4,        // Urugwaj
+      800: 4,        // Syjam
+      40: 3,         // Kuba
+      210: 3,        // Holandia
+      350: 1,        // Grecja
+      385: 1         // Norwegia
+    }
+  },
+
+  // ---------------------------------------------------------------------------
+  '1945': {
+    ropa: {
+      101: 8,        // Wenezuela
+      360: 4,        // Rumunia
+      645: 4,        // Irak
+      850: 4,        // Holenderskie Indie Wschodnie
+      100: 2,        // Kolumbia
+      135: 2,        // Peru
+      130: 1         // Ekwador
+    },
+    gaz: {
+      101: 3,        // Wenezuela
+      360: 3,        // Rumunia
+      310: 1,        // Węgry
+      850: 1         // Holenderskie Indie Wschodnie
+    },
+    wegiel: {
+      260: 5,        // Niemcy – strefy zachodnie
+      211: 4,        // Belgia
+      315: 4,        // Czechosłowacja
+      210: 2,        // Holandia
+      310: 1         // Węgry
+    },
+    zelazo: {
+      212: 4,        // Luksemburg
+      155: 3,        // Chile
+      385: 3,        // Norwegia
+      101: 2,        // Wenezuela
+      211: 1,        // Belgia
+      350: 1         // Grecja
+    },
+    uran: {
+      490: 8,        // Kongo Belgijskie
+      265: 3,        // Niemcy – strefa radziecka
+      315: 3,        // Czechosłowacja
+      235: 1         // Portugalia
+    },
+    rzadkie: {
+      145: 5,        // Boliwia
+      235: 4,        // Portugalia
+      850: 4,        // Holenderskie Indie Wschodnie
+      800: 3,        // Syjam
+      490: 2         // Kongo Belgijskie
+    },
+    kobalt: {
+      490: 8,        // Kongo Belgijskie
+      375: 1         // Finlandia
+    },
+    zloto: {
+      100: 2,        // Kolumbia
+      135: 1,        // Peru
+      360: 1,        // Rumunia
+      490: 1,        // Kongo Belgijskie
+      920: 1         // Nowa Zelandia
+    },
+    stal: {
+      211: 6,        // Belgia
+      212: 5,        // Luksemburg
+      315: 4,        // Czechosłowacja
+      260: 3,        // Niemcy – strefy zachodnie
+      310: 1         // Węgry
+    },
+    paliwo: {
+      101: 4,        // Wenezuela
+      210: 4,        // Holandia
+      850: 4,        // Holenderskie Indie Wschodnie
+      360: 3,        // Rumunia
+      645: 1         // Irak
+    },
+    zywnosc: {
+      390: 5,        // Dania
+      920: 5,        // Nowa Zelandia
+      165: 4,        // Urugwaj
+      360: 4,        // Rumunia
+      800: 4,        // Syjam
+      40: 3,         // Kuba
+      205: 3,        // Irlandia
+      310: 3,        // Węgry
+      355: 3         // Bułgaria
+    }
+  },
+
+  // ---------------------------------------------------------------------------
+  '1962': {
+    ropa: {
+      690: 8,        // Kuwejt
+      101: 7,        // Wenezuela
+      645: 7,        // Irak
+      615: 4,        // Algieria
+      620: 4,        // Libia
+      100: 2,        // Kolumbia
+      360: 2,        // Rumunia
+      52: 1,         // Trynidad i Tobago
+      475: 1         // Nigeria
+    },
+    gaz: {
+      210: 5,        // Holandia
+      615: 4,        // Algieria
+      101: 3,        // Wenezuela
+      360: 3,        // Rumunia
+      310: 1         // Węgry
+    },
+    wegiel: {
+      211: 4,        // Belgia
+      315: 3,        // Czechosłowacja
+      210: 2,        // Holandia
+      731: 2,        // Korea Północna
+      816: 2         // Wietnam Północny
+    },
+    zelazo: {
+      380: 7,        // Szwecja
+      101: 4,        // Wenezuela
+      450: 4,        // Liberia
+      135: 3,        // Peru
+      155: 3,        // Chile
+      212: 3,        // Luksemburg
+      435: 3,        // Mauretania
+      385: 2,        // Norwegia
+      451: 2,        // Sierra Leone
+      211: 1         // Belgia
+    },
+    uran: {
+      315: 4,        // Czechosłowacja
+      490: 4,        // Kongo (Léopoldville)
+      481: 3,        // Gabon
+      235: 1         // Portugalia
+    },
+    rzadkie: {
+      820: 6,        // Malaje
+      145: 5,        // Boliwia
+      800: 4,        // Tajlandia
+      235: 3,        // Portugalia
+      490: 3,        // Kongo (Léopoldville)
+      817: 1         // Wietnam Południowy
+    },
+    kobalt: {
+      490: 8,        // Kongo (Léopoldville)
+      600: 3,        // Maroko
+      375: 1         // Finlandia
+    },
+    zloto: {
+      452: 4,        // Ghana
+      100: 2,        // Kolumbia
+      840: 2,        // Filipiny
+      135: 1,        // Peru
+      920: 1         // Nowa Zelandia
+    },
+    stal: {
+      211: 6,        // Belgia
+      212: 5,        // Luksemburg
+      315: 5,        // Czechosłowacja
+      380: 4,        // Szwecja
+      305: 3,        // Austria
+      210: 2         // Holandia
+    },
+    paliwo: {
+      101: 4,        // Wenezuela
+      210: 4,        // Holandia
+      360: 4,        // Rumunia
+      52: 3,         // Trynidad i Tobago
+      690: 3         // Kuwejt
+    },
+    zywnosc: {
+      390: 5,        // Dania
+      800: 5,        // Tajlandia
+      920: 5,        // Nowa Zelandia
+      165: 3,        // Urugwaj
+      205: 3,        // Irlandia
+      310: 3,        // Węgry
+      355: 3,        // Bułgaria
+      775: 3,        // Birma
+      360: 2         // Rumunia
+    }
   }
 };

@@ -12,6 +12,7 @@ Pomysły, decyzje i podział na 8 partii: `POMYSLY-ROZWOJ.md`. Gdy starsza sekcj
 - **Partia 5 – nauka** (`js/nauka.js`, okno `js/okno-nauki.js`, przycisk „Nauka”, klawisz N, liczby `ZASADY.badania`, `ZASADY.oczy`, `ZASADY.klimat`): drzewko technologii `Z.DRZEWKO` osobne dla epoki 1936 i 2026 (`Z.epoka(stan)`; scenariusz może podać `epoka`, `technologie` = znane na starcie, `ocieplenie`), badania (akcja `badania`, `N.bad`), licencje (propozycja `licencja`), punkty z kradzieży technologii; satelity szpiegowskie w 2026 i stacje nasłuchu w 1936 (akcja `oczy`, `N.oczy`, dają `N.wglad`); klimat od 1960 roku (`stan.kl`, akcja `klimat`, `Z.emisjaKraju`, `Z.wplywKlimatu`). Skutki technologii wchodzą do `N.mod` przez nowy hak `Z.haki.kraj` (stan, n, dodaj). Komputer: `AI.nauka`.
 - **Partia 6 – rywale i wydarzenia** (`js/rywale.js`, okno `js/okno-rywali.js`, klawisz L albo przyciski w „Dyplomacji”, liczby `ZASADY.rywale`): charaktery przywódców (`N.os`, `Z.OSOBOWOSCI`), pamięć krzywd (`stan.krz['ofiara>sprawca']`, od 50 odwieczny wróg, akcja `zgoda`), koalicja przeciw liderowi (`stan.koal`, `Z.koalicjaLidera`, akcja `koalicja`), wiadomości od rywali (`N.wiad`, `Z.WIADOMOSCI`), trudne decyzje (`N.dyl`, `Z.DYLEMATY`, akcja `decyzja`), wydarzenia z epoki (`Z.WYDARZENIA_EPOKI[scenariusz]`, z datą `rok`/`kw` albo losowe). `Z.sympatia` to poprawka do relacji przy ocenie propozycji przez komputer. Test pilnuje, żeby dwa pliki logiki nie definiowały tej samej funkcji `Z.*`.
 - **Partia 7 – oprawa** (dane: `js/kronika-partii.js`, dźwięki: `js/dzwieki.js`, ruch: `js/mapa-ruch.js`, okna: `js/okno-oprawy.js`): dźwięki i muzyka tworzone programowo (menu → „Dźwięk i ruch”, klawisz V), ruch na mapie na jednym płótnie `canvas.ruch-mapy` (statki, towar z kontraktów, pociągi, samoloty, fronty), gazeta świata (`Z.gazeta(stan, ja)`, klawisz B), 32 osiągnięcia (`Z.OSIAGNIECIA`, pamięć przeglądarki `gra-mocarstwa-osiagniecia`), film z partii (`stan.film` – tylko zmiany na mapie w każdej turze, `Z.filmStan(stan, r)`). `kronika-partii.js` musi być ostatnim plikiem zasad przed `ai.js`.
+- **Partia 8 – scenariusze** (dane: `narzedzia/dane-dawne.js`, `scenariusze/1936h.js`, wydarzenia, nazwy sprzętu i technologie z epoki: `js/epoki.js`): 1914 (22 mocarstwa), 1945 (22), 1962 (28) z równym startem oraz „Historyczny 1936” z prawdziwymi sojuszami, relacjami, siłami i wojną. Zwykły 1936 i 2026 bez zmian. Pola scenariusza: `epoka` ('1936' albo '2026' – z której epoki brać zasady), `dane` (tabele miast, złóż, eksportu z innego scenariusza), `drzewko`, `sprzet`, `atom` (poziom technologii wojska, od którego jest broń atomowa; brak = od razu), `ocieplenie`, `progi` (inne progi dróg do zwycięstwa), `historyczny` i `sily`. Wydarzenia z datami: `Z.WYDARZENIA_EPOKI[scenariusz]`, wpis w dzienniku ma pole `ep`. `epoki.js` wczytuje się po `rywale.js`, a przed `kronika-partii.js`. Nową mapę robi `node narzedzia/scenariusze-dawne.js [rok]`, potem `node narzedzia/ksztalty.js` i `node narzedzia/miasta.js`.
 
 ## Walka o wpływy (23.12.2026)
 
@@ -219,7 +220,7 @@ Starsze zapisy (v16/v17) się nie wczytują. Wszystkie liczby są w `ZASADY.mias
 
 **Jednostki to tylko wygląd.** W środku gra liczy „krokami” (np. wojsko: krok = 50 tys. żołnierzy, pieniądze: 1 = 10 mln $, surowce: 1 = 1000 t albo 10 kg). Przeliczniki są na górze `js/logika.js` (`DZIALY…jedn`, `Z.MLN`, `Z.ilosc`).
 
-Scenariusze (1936, 2026) dają tylko mapę. Każde państwo zaczyna z tej samej pozycji: bez sojuszy, bez wojen i z neutralnymi relacjami (przełącznik `ROWNY_START` w `narzedzia/scenariusze.py` przywraca start jak w rzeczywistości). Sojusze można zawierać w trakcie gry.
+Scenariusze 1914, 1936, 1945, 1962 i 2026 dają mapę i epokę. Każde państwo zaczyna w nich z tej samej pozycji: bez sojuszy, bez wojen i z neutralnymi relacjami (przełącznik `ROWNY_START` w `narzedzia/scenariusze.py` dotyczy 1936 i 2026). Wyjątkiem jest „Historyczny 1936”, w którym start nie jest równy. Sojusze można zawierać w trakcie gry.
 
 ## Tryby gry
 - z komputerem (wszystkie niewybrane państwa gra AI); grać można 30 państwami (w scenariuszu 1936 – 22 z nich, które wtedy istniały), lista `grywalne` jest w `narzedzia/scenariusze.py`,
@@ -245,6 +246,9 @@ Scenariusze (1936, 2026) dają tylko mapę. Każde państwo zaczyna z tej samej 
 | `scenariusze/eksport.js` | **kto eksportuje jaki surowiec (kontrakty) – szkic do ręcznej poprawki**; poziomy 1–10 przy terytoriach |
 | `scenariusze/zloza.js` | **złoża mocarstw (wydajność kopalń) – szacunek do ręcznej poprawki**; wielkości 0–5 |
 | `scenariusze/1936.js`, `2026.js` | dane scenariuszy (tworzy je `narzedzia/scenariusze.py`) |
+| `scenariusze/1914.js`, `1945.js`, `1962.js` | dane nowych scenariuszy (tworzy je `node narzedzia/scenariusze-dawne.js` z `narzedzia/dane-dawne.js`) |
+| `scenariusze/1936h.js` | **historyczny 1936: sojusze, relacje, wojna i siły – edytujesz ręcznie** |
+| `js/epoki.js` | **wydarzenia z datami, nazwy sprzętu i technologie dla 1914, 1945, 1962 i historycznego 1936** |
 | `mapy/*.geojson` | uproszczone granice terytoriów |
 | `narzedzia/` | generator map i scenariuszy (Python + shapely), `ksztalty.js` (kształty terytoriów, Node), `miasta.js` i `miasta-dane.js` (miasta, Node) oraz `testy.js` – testy gry |
 | `_kopie/` | kopie starszych wersji gry (nie idą na GitHub) |

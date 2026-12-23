@@ -175,6 +175,9 @@ button { transition: background-color .15s, border-color .15s, color .15s; }
 .okno.waskie { width: min(440px, 94vw); }
 .okno.srednie { width: min(620px, 94vw); }
 .okno.szerokie { width: min(960px, 94vw); }
+.okno.okno-scenariusze { width: min(1080px, 94vw); max-width: 94vw; max-height: 92dvh; }
+.okno-scenariusze .karta[data-scen] { padding: 16px 20px; background-position: left 72%; }
+.okno-scenariusze .karta[data-scen]:last-child { background-position: right 72%; }
 @media (min-width: 1100px) { .okno { max-width: 68vw; } }
 @media (max-width: 700px) { .okno { max-height: 86dvh; } }
 .okno h2 { margin: 0 0 14px; font: bold 25px/1.26 var(--szeryf); }
@@ -236,6 +239,7 @@ button.karta[data-scen]:last-child:hover { background-position: right 54%; }
 .karta[data-scen] .rok { font: 600 38px var(--szeryf); color: var(--zloty); }
 [data-scen] p:last-child { color: #efe3c9; margin-top: 16px; }
 .karta .rok { color: var(--zloty); font-weight: 700; font-size: 13px; }
+.karta .znaczek { display: inline-block; padding: 2px 8px; border: 1px solid var(--border); border-radius: 10px; font-size: 12px; color: var(--text, inherit); }
 .karta p { margin: 6px 0 0; font-size: 13px; color: var(--muted); }
 .panstwa-wybor { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 12px; }
 .panstwa-wybor button.wybrany { border-color: var(--zloty); background: #2a2410; }
