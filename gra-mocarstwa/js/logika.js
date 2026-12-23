@@ -6301,6 +6301,7 @@
       przejmijKopalnieZag(stan, id, t.r);
       stracBudynki(stan, stary, id);
       budynkiDoMiast(stan, id);
+      hak('ziemia', stan, id, stary, t.r);   // koniec okupacji, kronika
       const reszta = Z.terytoriaNarodu(stan, stary);
       if (!reszta.length) { upadek(stan, stary, t.r); continue; }
       if (W.stolica === id) W.stolica = reszta[0];

@@ -2479,6 +2479,10 @@ if (czesc()) {
   const D = M.ZASADY.dowodzenie, akc = (s, a, n = 'POL') => M.akcja(s, n, a), woj = (s, a = 'POL', b = 'DEU', p = 0, wa = 0) => { s.wojny.push({ a, b, od: s.runda, postep: p, wa }); return s.wojny[s.wojny.length - 1]; };
   const s = gra('POL', 7), N = s.narody.POL; s.wojny = []; bogaty(s, 'POL', 900, 40); const tura = (k, n = 'POL') => { for (const f of M.haki.tura) f(k, n, k.narody[n]); };
   // --- okupacja
+  { const k = M.nowaGra({ scenariusz: '2026', gracze: [], ziarno: 5 }), l = M.terytoriaNarodu(k, 'USA').filter(t => t !== k.narody.USA.stolica); l.forEach(t => M.wew.zmienWlasciciela(k, t, 'POL')); const bylo = (k.okL || []).length;
+    let i = 0, wrocily = []; while (!wrocily.length && i++ < 12) { k.narody.POL.d.stabilnosc = M.ZASADY.minStabilnosc; M.dalej(k, 1); wrocily = l.filter(t => k.t[t].w === 'USA'); }
+    ok('powstanie w czasie chaosu oddaje ziemię i kończy okupację', bylo === l.length && wrocily.length > 0 && wrocily.every(t => !k.t[t].ok && !(k.okL || []).includes(t)) && !usterki(k).length, usterki(k)[0]);
+    const z = kopia(k), t = wrocily[0]; z.t[t].ok = { op: 46, rz: 0, z: 1, od: 1 }; ok('stary zapis z zapomnianą okupacją sam się naprawia', !M.dostosujZapis(z).t[t].ok); }
   { const k = kopia(s), t = M.terytoriaNarodu(k, 'RUS').find(x => x !== k.narody.RUS.stolica), K = k.narody.POL; woj(k, 'POL', 'RUS'); M.wew.zmienWlasciciela(k, t, 'POL'); const o = k.t[t].ok;
     ok('zdobyta ziemia: opór 60, mała załoga, +40 punktów wkładu', o && o.op === D.okupacja.start && o.z === 1 && o.rz === 0 && k.okL.join() === t && M.wkladWojenny(k, 'POL', 'RUS') === D.konferencja.ziemia);
     ok('załoga wiąże część wojska', blisko(M.zaloga(k, 'POL'), 0.02, 0.0001) && blisko(M.mnoznikSily(k, 'POL'), 0.98, 0.0001) && akc(k, { typ: 'okupacja', t, z: 2 }).ok && blisko(M.mnoznikSily(k, 'POL'), 0.95, 0.0001));

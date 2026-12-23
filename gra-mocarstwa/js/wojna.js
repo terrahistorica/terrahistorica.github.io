@@ -289,7 +289,8 @@
   Z.haki.koncesja.push((stan, n, cel, rodzaj) => { if (rodzaj === 'wojskowa' && Z.mocarstwo(stan, n)) postawBaze(stan, n, cel, 'ultimatum'); });
 
   // ---- Okupacja i partyzanci -----------------------------------------------------------------------------------------------------
-  const odswiezOkupacje = stan => { const l = Object.keys(stan.t).filter(t => stan.t[t].ok); if (l.length) stan.okL = l; else delete stan.okL; };
+  const odswiezOkupacje = stan => { for (const T of Object.values(stan.t)) if (T.ok && T.w === T.r) delete T.ok;   // ziemia wróciła do właściciela (także w starych zapisach)
+    const l = Object.keys(stan.t).filter(t => stan.t[t].ok); if (l.length) stan.okL = l; else delete stan.okL; };
   const pracaOkupacji = (stan, n) => { for (const o of stan.narody[n].obiekty) { const T = stan.t[o.t]; if (T && T.ok && T.w === n) o.op = Math.round((1 - F.okupacja.praca * T.ok.op / 100) * 100) / 100; else if (o.op !== undefined) delete o.op; } };
   Z.okupacje = (stan, n) => (stan.okL || []).filter(t => stan.t[t].w === n).map(t => Object.assign({ t }, stan.t[t].ok));
   Z.zmianaOporu = (stan, n, ok) => F.okupacja.rzady[ok.rz].opor + F.okupacja.zaloga[ok.z].opor;
