@@ -17,6 +17,7 @@
   GM.naPrzycisk = () => {};   // przyciski w opisach znaczników (np. „Operacje floty”) – obsługuje interfejs
   const esc = t => String(t).replace(/[&<>"]/g, z => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[z]));
 
+  const ludn = tys => (tys < 1000 ? `${M.liczba(tys, 0)} tys.` : `${M.liczba(tys / 1000, 2)} mln`);
   // ---- Symbole znaczników (ten sam katalog i ten sam sposób rysowania co na mapie historycznej) ----
   const katalog = () => (global.MojaMapaSymbole || { symbole: {} }).symbole;
   function svgSymbolu(klucz, kolor, px) {
@@ -209,7 +210,7 @@
     ustawPodklad(podklad);
     ustawObiekty(obiektyWidoczne);
     // przy oddalonej mapie budynki są mniejsze, żeby nie zasłaniały państwa
-    const skala = () => mapa.getContainer().classList.toggle('oddalona', mapa.getZoom() < 3.75);
+    const skala = () => { const k = mapa.getContainer().classList; k.toggle('oddalona', mapa.getZoom() < 3.75); k.toggle('blisko', mapa.getZoom() >= 5); };
     mapa.on('zoomend', skala); skala();
   };
 
@@ -247,7 +248,7 @@
         ${w(Zn.szlak, 'szlak morski')}${w(Zn.szlakMoj, 'twój szlak handlowy')}${w(Zn.blokada, 'blokada morska')}
         ${w(Zn.wojnaWygrana, 'wojna: państwo wygrywa')}${w(Zn.wojnaRemis, 'wojna: wyrównana')}${w(Zn.wojnaPrzegrana, 'wojna: państwo przegrywa')}
         ${w(Zn.satelita, 'państwo satelickie (kolor patrona)')}
-        ${w([Zn.miasto, '#f3cc87'], 'miasto (większy symbol = wyższy poziom; złote – twoje, czerwone – wroga, zielone – sojusznika)')}${w([Zn.miastoStolica, '#e8ecff'], 'stolica (miasto z koroną)')}
+        ${w([Zn.miasto, '#f3cc87'], 'miasto (większy symbol = wyższy poziom; złote – twoje, czerwone – wroga, zielone – sojusznika)')}${w([Zn.miastoStolica, '#e8ecff'], 'stolica (miasto z koroną)')}${w(Zn.ambasada, 'twoja ambasada za granicą')}${w([Zn.ambasada[0], KOLOR_CUDZEJ_PLACOWKI], 'cudza ambasada u ciebie')}
         <div><span class="probka-kolei"></span><span>linia kolejowa</span></div>
         ${Object.entries(Zn.umocnienia).map(([r, s]) => w([s, '#f5c542'], 'fortyfikacja: ' + M.UMOCNIENIA[r].nazwa.toLowerCase())).join('')}
         <div><span class="probka-okupacji"></span><span>okupacja: zajęte terytorium albo jego część za linią frontu</span></div>
@@ -368,6 +369,7 @@
 
   // ---- Miasta (wersja 18): kropka według poziomu (1–7), nazwa przy miastach ważnych dla gracza, obszar miasta, linie kolejowe ----
   // kolory: twoje – złote, wroga – czerwone, sojusznika – zielone, pozostałe – jasne; okrążone pulsują, zdobyte mają czerwoną obwódkę
+  const KOLOR_CUDZEJ_PLACOWKI = '#ff9f43';   // cudze ambasady i konsulaty u ciebie (twoje są turkusowe)
   const KOLOR_MIASTA = { moje: '#f3cc87', wrog: '#ff958c', sojusz: '#77deb1', inne: '#e8ecff' };
   function opisMiasta(stan, m, ja) {
     const nazwa = n => esc(stan.narody[n].nazwa), R = M.ZASADY.miasta, z = M.zatrudnienie(stan, m);
@@ -375,7 +377,7 @@
     const jawne = !ja || M.widziWszystko(stan, ja, m.kto), lud = ja ? M.ludnoscDla(stan, ja, m) : m.lud;
     return `<div>${m.wl ? 'Trzyma' : 'Właściciel'}: <b>${nazwa(m.kto)}</b>${m.kto === ja ? ' (ty)' : ''}${m.stol && !m.wl ? ' · stolica' : ''}</div>
       ${m.wl ? `<div class="czerwony">Zdobyte – prawowity właściciel: ${nazwa(m.wl)}. Wróci do niego, gdy front się cofnie albo nastanie pokój bez zdobycia terytorium.</div>` : ''}
-      <div>Poziom <b>${m.poz}</b> z ${R.lud.length - 1} · ludność <b>${jawne ? '' : '≈'}${M.liczba(lud / 1000, 2)} mln</b> <span class="wyciszony">(najwyżej ${M.liczba(M.maxLudnosc(m) / 1000, 1)} mln)</span></div>
+      <div>Poziom <b>${m.poz}</b> z ${R.lud.length - 1} · ludność <b>${jawne ? '' : '≈'}${ludn(lud)}</b> <span class="wyciszony">(najwyżej ${ludn(M.maxLudnosc(m))})</span></div>
       ${m.za > 0 ? `<div class="zloty">W budowie – gotowe za ${m.za} ${m.za === 1 ? 'turę' : 'tury'}.</div>`
         : !jawne ? `<div class="wyciszony">Budynki i zatrudnienie – tylko ze zwiadu budynków.</div>`
         : `<div>Budynki w mieście: <b>${z.zajete}</b>/${z.miejsca} · pracuje ${M.liczba(z.pracuje, 0)} tys., wolnych rąk ${M.liczba(z.wolni, 0)} tys.${z.stoi ? ` · <span class="czerwony">${z.stoi} stoi bez ludzi</span>` : ''}</div>`}
@@ -383,7 +385,7 @@
       ${m.morze && m.kto === ja ? `<div class="wyciszony">Nad morzem – port od poziomu miasta ${M.BUDYNKI.port.minMiasto}.</div>` : ''}
       ${m.okr ? `<div class="czerwony">🔥 W okrążeniu – wojska: ${nazwa(m.okr.zw)} (od tury ${m.okr.od}).${m.okr.glod ? ` Głód: ${m.okr.glod} ${m.okr.glod === 1 ? 'tura' : 'tury'}, obrona −${Math.round((1 - Math.pow(1 - R.oblezenie.oslabienie, m.okr.glod)) * 100)}%.` : ' Broni się z własnych zapasów.'}</div>` : ''}
       <div class="wyciszony">${esc(M.nazwaT(stan, m.t))}</div>
-      ${m.za > 0 ? '' : `<div class="oz-przyciski"><button class="maly" data-mapa="miasto:${m.id}">🏙️ Widok miasta</button>${szturm ? `<button class="maly wojna" data-mapa="szturm:${m.id}">🏰 Szturm · szansa ${Math.round(M.szansaSzturmu(stan, ja, m) * 100)}%</button>` : ''}</div>`}`;
+      ${m.za > 0 ? '' : `<div class="oz-przyciski"><button class="maly" data-mapa="miasto:${m.id}">🏙️ Widok miasta</button>${m.kto === ja && !m.wl ? `<button class="maly" data-mapa="sledztwoM:${m.id}" ${(stan.narody[ja].sled || 0) >= M.limitSledztw(stan, ja) || stan.narody[ja].skarb < M.kosztSledztwa(stan, ja) ? 'disabled' : ''}>🔍 Sprawdź korupcję · ${M.kasa(M.kosztSledztwa(stan, ja))}</button>` : ''}${szturm ? `<button class="maly wojna" data-mapa="szturm:${m.id}">🏰 Szturm · szansa ${Math.round(M.szansaSzturmu(stan, ja, m) * 100)}%</button>` : ''}</div>`}`;
   }
   function rysujMiasta(stan, ja, wybrany) {
     // stolice z własnym znacznikiem (twoja, wrogów, sojuszników, mocarstw, wybranego państwa) – tu tylko podpis, symbol rysuje znacznik stolicy
@@ -393,9 +395,10 @@
     for (const n of new Set([ja, wybrany].filter(Boolean))) {
       const N = stan.narody[n];
       if (!N || !N.zyje || !(N.kolej > 0)) continue;
+      const gr = 2.2 + 0.8 * Math.min(5, N.kolej);   // im lepsza kolej, tym grubsza linia
       for (const [a, b] of M.linieKolei(stan, n)) {
-        L.polyline([a, b], { color: '#0b1020', weight: 4.5, opacity: 0.7, interactive: false, className: 'kolej-tlo' }).addTo(znaczniki);
-        L.polyline([a, b], { color: n === ja ? KOLOR_MIASTA.moje : KOLOR_MIASTA.inne, weight: 1.6, dashArray: '5 4', opacity: 0.95, interactive: false, className: 'kolej' }).addTo(znaczniki);
+        L.polyline([a, b], { color: '#0b1020', weight: gr + 3.4, opacity: 0.75, interactive: false, className: 'kolej-tlo' }).addTo(znaczniki);
+        L.polyline([a, b], { color: n === ja ? KOLOR_MIASTA.moje : KOLOR_MIASTA.inne, weight: gr, dashArray: '8 5', lineCap: 'butt', opacity: 0.95, interactive: false, className: 'kolej' }).addTo(znaczniki);
       }
     }
     for (const m of stan.miasta || []) {
@@ -403,14 +406,14 @@
       if (!K || !K.zyje) continue;
       const rel = m.kto === ja ? 'moje' : ja && M.wWojnie(stan, ja, m.kto) ? 'wrog' : ja && M.wSojuszu(stan, ja, m.kto) ? 'sojusz' : 'inne';
       const wazne = rel !== 'inne' || m.kto === wybrany || m.wl === ja, kolor = KOLOR_MIASTA[rel], stol = m.stol && !m.wl, podZnakiem = maZnakStolicy(m);
-      const d = Math.round((wazne ? 14 + 1.6 * m.poz : 9 + 0.8 * m.poz) + (stol ? 4 : 0));   // symbol miasta: większy przy wyższym poziomie
+      const d = Math.round((wazne ? 20 + 2.6 * m.poz : 13 + 1.4 * m.poz) + (stol ? 5 : 0));   // symbol miasta: większy przy wyższym poziomie
       if (wazne && !(m.za > 0)) L.circle(m.p, { radius: M.promienMiasta(m) * 111195, color: kolor, weight: 1, opacity: 0.7, fillColor: kolor, fillOpacity: 0.1, interactive: false, className: 'obszar-miasta' }).addTo(znaczniki);
       const klasy = ['miasto', rel, wazne ? 'wazne' : '', podZnakiem ? 'stolica' : '', m.okr ? 'okrazone' : '', m.wl ? 'zdobyte' : '', m.za > 0 ? 'w-budowie' : ''].filter(Boolean).join(' ');
       L.marker(m.p, {
         icon: L.divIcon({ className: klasy, iconSize: [d, d], html: `${podZnakiem ? '' : `<span class="sz-miasta">${svgSymbolu(stol ? M.ZNAKI.miastoStolica : M.ZNAKI.miasto, kolor, d)}</span>`}${wazne ? `<span class="nazwa">${esc(m.n)}</span>` : ''}` }),
         keyboard: false, bubblingMouseEvents: false, zIndexOffset: m.stol ? 30 : 20
       }).addTo(znaczniki)
-        .bindTooltip(() => `<b>${esc(m.n)}</b> · ${esc(K.nazwa)}<br>poziom ${m.poz} · ${ja && !M.widziWszystko(stan, ja, m.kto) ? '≈' : ''}${M.liczba((ja ? M.ludnoscDla(stan, ja, m) : m.lud) / 1000, 2)} mln mieszkańców${m.okr ? '<br><span class="czerwony">w okrążeniu</span>' : ''}${m.za > 0 ? '<br><span class="zloty">w budowie</span>' : ''}`, { className: 'podpowiedz', direction: 'top', offset: [0, -d / 2 - 2] })
+        .bindTooltip(() => `<b>${esc(m.n)}</b> · ${esc(K.nazwa)}<br>poziom ${m.poz} · ${ja && !M.widziWszystko(stan, ja, m.kto) ? '≈' : ''}${ludn(ja ? M.ludnoscDla(stan, ja, m) : m.lud)} mieszkańców${m.okr ? '<br><span class="czerwony">w okrążeniu</span>' : ''}${m.za > 0 ? '<br><span class="zloty">w budowie</span>' : ''}`, { className: 'podpowiedz', direction: 'top', offset: [0, -d / 2 - 2] })
         .bindPopup(() => `<div class="oz-naglowek">${svgSymbolu(stol ? M.ZNAKI.miastoStolica : M.ZNAKI.miasto, kolor, 22)}<b>${esc(m.n)}</b></div><div class="oz-tresc">${opisMiasta(stan, m, ja)}</div>`, { className: 'opis-znacznika', maxWidth: 300, minWidth: 200 });
     }
   }
@@ -549,17 +552,17 @@
         <div>${potegaIPkb(stan, ja, n)}</div>
         ${rel === null ? '' : `<div>Relacje z tobą: <b class="${rel > 20 ? 'zielony' : rel < -20 ? 'czerwony' : ''}">${rel > 0 ? '+' : ''}${rel}</b></div>`}
         <div>Szlak handlowy: ${esc(M.SZLAKI[M.szlakNarodu(stan, n)].nazwa)}</div>
-        ${mS ? `<div>Miasto stołeczne: <b>${esc(mS.n)}</b> · ${M.liczba(mS.lud / 1000, 2)} mln mieszkańców</div>` : ''}
+        ${mS ? `<div>Miasto stołeczne: <b>${esc(mS.n)}</b> · ${ludn(mS.lud)} mieszkańców</div>` : ''}
         <div class="oz-przyciski">${mS ? `<button class="maly" data-mapa="miasto:${mS.id}">🏙️ Widok miasta</button>` : ''}${n === ja ? '' : `<button class="maly" data-mapa="panstwo:${N.stolica}">Pokaż państwo</button>`}</div>`,
         { podtytul: dopisek, z: n === ja ? 500 : 200 });
     };
     const pokazane = new Set([ja]);
-    stolica(ja, Zn.stolica, 36, 'twoje państwo');
-    for (const w of M.wrogowie(stan, ja)) { pokazane.add(w); stolica(w, Zn.stolicaWroga, 30, '<span class="czerwony">⚔ wróg – trwa wojna</span>'); }
+    stolica(ja, Zn.stolica, 46, 'twoje państwo');
+    for (const w of M.wrogowie(stan, ja)) { pokazane.add(w); stolica(w, Zn.stolicaWroga, 40, '<span class="czerwony">⚔ wróg – trwa wojna</span>'); }
     for (const n of Object.keys(stan.narody)) {
       if (pokazane.has(n)) continue;
-      if (M.wSojuszu(stan, ja, n)) stolica(n, Zn.stolicaSojusznika, 26, '<span class="zielony">sojusznik</span>');
-      else if (mocarstwa.has(n) || n === wybrany) stolica(n, Zn.stolicaInna, 22, mocarstwa.has(n) ? 'mocarstwo' : 'państwo');
+      if (M.wSojuszu(stan, ja, n)) stolica(n, Zn.stolicaSojusznika, 35, '<span class="zielony">sojusznik</span>');
+      else if (mocarstwa.has(n) || n === wybrany) stolica(n, Zn.stolicaInna, 30, mocarstwa.has(n) ? 'mocarstwo' : 'państwo');
     }
     // blokada portów (operacja floty przeciw jednemu państwu): znak blokady przy stolicy celu
     for (const b of stan.blokadyMorskie || []) {
@@ -615,19 +618,39 @@
       const C = stan.narody[p.w], P = M.ZASADY.placowki[p.rodzaj];
       if (!C.zyje || !stan.t[C.stolica]) continue;
       const s0 = sc.terytoria[C.stolica].s;
-      znacznik([s0[0] + 1.2, s0[1] - 1.6], Zn[p.rodzaj], 20, `${P.nazwa}: ${esc(C.nazwa)}`, `<div>Twoja placówka od tury ${p.od}.</div>
+      znacznik([s0[0] + 1.2, s0[1] - 1.6], Zn[p.rodzaj], 24, `${P.nazwa}: ${esc(C.nazwa)}`, `<div>Twoja placówka od tury ${p.od}.</div>
         <div>Dyplomacja +${M.liczba(P.dyplomacja * M.DZIALY.dyplomacja.jedn.krok, 1)} placówek, relacje +${P.relacje} co turę (do +${M.ZASADY.placowki.relacjeMax}), kontrakty z tym państwem −${Math.round(P.rabat * 100)}%, łatwiejsze negocjacje.</div>
-        <div class="wyciszony">Wojna z gospodarzem zamyka placówkę.</div>`, { podtytul: esc(P.nazwa.toLowerCase()), z: 150 });
+        <div class="oz-przyciski"><button class="maly" data-mapa="placowka:${p.w}">Zarządzaj</button></div>`, { podtytul: esc(P.nazwa.toLowerCase()), z: 150 });
     }
+    // ---- cudze placówki u ciebie: pomarańczowe, w rzędach pod twoją stolicą ----
+    const mojaSt = (stan.miasta || []).find(m => m.stol && m.kto === ja && m.r === ja), pktSt = mojaSt ? mojaSt.p : (sc.terytoria[stan.narody[ja].stolica] || {}).s;
+    // przy oddalonej mapie więcej niż trzy placówki zwijają się w jeden znak z liczbą (lista w dymku), po przybliżeniu widać każdą osobno
+    const obceP = pktSt ? M.placowkiW(stan, ja) : [], zwijaj = obceP.length > 3;
+    if (zwijaj) {
+      const z = znacznik(pktSt, [Zn.ambasada[0], KOLOR_CUDZEJ_PLACOWKI], 26, `Obce placówki u ciebie: ${obceP.length}`, `<div class="zielony">Twoje podatki +${M.liczba(M.premiaGospodarza(stan, ja) * 100, 1)}%.</div>
+        <div class="lista-placowek">${obceP.map(p => `<div>${svgSymbolu(Zn[p.rodzaj][0], KOLOR_CUDZEJ_PLACOWKI, 16)} ${nazwa(p.kto)} <button class="maly" data-mapa="zamknijPl:${p.kto}" title="Zamknij: ${esc(M.ZASADY.placowki[p.rodzaj].nazwa.toLowerCase())}, relacje −${M.ZASADY.placowki.wyrzucenie[p.rodzaj]}">✕</button></div>`).join('')}</div>`,
+        { przesun: [-34, 14], podtytul: 'kliknij, aby zobaczyć listę', z: 140, klasa: 'grupa-placowek' });
+      z.getElement().insertAdjacentHTML('beforeend', `<b class="licznik">${obceP.length}</b>`);
+    }
+    obceP.forEach((p, i, lista) => {
+      const C = stan.narody[p.kto], P = M.ZASADY.placowki[p.rodzaj], G = M.ZASADY.placowki.gospodarz[p.rodzaj], wRzedzie = 6, rzad = Math.floor(i / wRzedzie);
+      const ile = Math.min(wRzedzie, lista.length - rzad * wRzedzie);
+      znacznik(pktSt, [Zn[p.rodzaj][0], KOLOR_CUDZEJ_PLACOWKI], 24, `${P.nazwa}: ${esc(C.nazwa)}`, `<div>Placówka tego państwa u ciebie (od tury ${p.od}).</div>
+        <div class="zielony">Twoje podatki +${M.liczba(G.podatki * 100, 1)}%, siła dyplomacji +${M.liczba(G.dyplomacja * M.DZIALY.dyplomacja.jedn.krok, 1)}, kontrakty między wami −${Math.round(P.rabat * 100)}%.</div>
+        <div class="czerwony">Temu państwu łatwiej cię szpiegować.</div>
+        <div class="oz-przyciski"><button class="maly wojna" data-mapa="zamknijPl:${p.kto}">Zamknij · relacje −${M.ZASADY.placowki.wyrzucenie[p.rodzaj]}</button></div>`,
+        { przesun: [(i % wRzedzie - (ile - 1) / 2) * 26, 40 + rzad * 26], podtytul: 'u ciebie', z: 140, klasa: zwijaj ? 'cudza-placowka' : '' });
+    });
     // ---- firmy zagraniczne: twoje za granicą, cudze u ciebie i wszystkie w klikniętym państwie ----
     const RI = M.ZASADY.inwestycje;
     for (const f of stan.inwestycje || []) {
       if (![f.od, f.w].includes(ja) && ![f.od, f.w].includes(wybrany)) continue;
       if (!stan.narody[f.od].zyje || !stan.narody[f.w].zyje) continue;
+      const zf = M.zyskInwestycji(stan, f);
       znacznik(f.p, Zn.inwestycja, 32, 'Firma zagraniczna' + (f.za > 0 ? ' (w budowie)' : ''),
         `<div>Inwestor: <b>${nazwa(f.od)}</b>${f.od === ja ? ' (ty)' : ''}</div><div>Gospodarz: <b>${nazwa(f.w)}</b>${f.w === ja ? ' (ty)' : ''}</div>
-         <div>${f.za > 0 ? `Ruszy za ${f.za} tur.` : 'Działa.'} Inwestor: +${RI.pkb} mld $ PKB, gospodarz: +${RI.pkbGospodarza} mld $ PKB.</div>
-         <div class="wyciszony">Gospodarz przejmie firmę, gdy wybuchnie między nimi wojna albo relacje spadną do ${RI.nacjonalizacja}.</div>`,
+         <div>${f.za > 0 ? `Ruszy za ${f.za} tur.` : 'Działa.'} Poziom <b>${f.poz || 1}</b>. Inwestor: +${M.liczba(zf.od, 1)} mld $ PKB, gospodarz: +${M.liczba(zf.w, 1)} mld $ PKB.</div>
+         <div class="wyciszony">Gospodarz przejmie firmę, gdy wybuchnie między nimi wojna albo relacje spadną do ${RI.nacjonalizacja}.</div>${[f.od, f.w].includes(ja) ? '<div class="oz-przyciski"><button class="maly" data-mapa="firmy:">Zarządzaj firmami</button></div>' : ''}`,
         { podtytul: nazwa(f.od) + ' → ' + nazwa(f.w), klasa: 'budynek' + (f.za > 0 ? ' w-budowie' : ''), z: 60 });
     }
     podpiszPanstwa();

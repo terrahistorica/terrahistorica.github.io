@@ -1,0 +1,121 @@
+# Mocarstwa – pomysły: walka o wpływy w krajach trzecich
+
+Lista z 22.12.2026. Wszystkie 58 punktów jest wybranych. Nic z tej listy nie jest jeszcze w grze.
+
+## Pierwsza część (1–23)
+
+**Podstawa**
+1. Pasek wpływów w każdym mniejszym kraju: 100% podzielone między mocarstwa i niezależność.
+2. Progi: 25% tańsze kontrakty, 50% strefa wpływów, 75% prawie satelita, 100% satelita bez wojny.
+3. Mapa wpływów: kraje w barwach mocarstwa, które prowadzi, a kraje sporne w paski.
+
+**Jak zdobywać wpływy**
+4. Pomoc gospodarcza: budujesz tam szkołę, drogę, port albo elektrownię.
+5. Firmy, kopalnie, ambasady i bazy dają wpływy co turę.
+6. Wsparcie partii w wyborach.
+7. Dostawy broni i doradcy wojskowi.
+8. Kultura i media: tanio i powoli, ale trudno to cofnąć.
+9. Pożyczki: gdy kraj nie spłaca, przejmujesz port albo kopalnię.
+
+**Jak przeszkadzać rywalom**
+10. Kampania przeciw rywalowi.
+11. Zamach stanu.
+12. Wojna zastępcza.
+13. Gwarancja bezpieczeństwa.
+14. Kryzys między mocarstwami: ustąp albo podbij stawkę.
+
+**Nagrody**
+15. Pierwszeństwo do złóż kraju.
+16. Rynek zbytu dla twoich firm.
+17. Głosowania światowe: kraje ze strefy głosują jak ty.
+18. Stały bonus za przewagę w całym regionie.
+19. Punkty zwycięstwa i zadania za strefy wpływów.
+
+**Żeby mniejsze kraje nie były bierne**
+20. Charakter kraju: jeden woli pieniądze, inny broń, inny niezależność.
+21. Prośby krajów: kto pierwszy pomoże, dostaje wpływy.
+22. Bunt przeciw obcym przy zbyt silnym nacisku.
+23. Podbój mniejszego kraju jest droższy.
+
+## Druga część (24–58)
+
+**Rywalizacja mocarstw**
+24. Bloki: mocarstwa zakładają obozy i zapraszają do nich mniejsze kraje.
+25. Tajne umowy o podziale: „ty bierzesz Syrię, ja Libię”. Złamanie dużo kosztuje.
+26. Konferencja światowa: co kilka tur licytacja o kilka krajów naraz.
+27. Wyścig prestiżu: igrzyska, lot w kosmos i wystawy dają wpływy w wielu krajach.
+28. Napięcie na świecie: rośnie od agresji; gdy jest wysokie, wszystko drożeje i łatwiej o wojnę.
+
+**Narzędzia wpływu**
+29. Doradcy i specjaliści: wysyłasz ich na kilka tur, po zmianie władzy mogą zostać porwani.
+30. Uzależnienie energetyczne: kraj kupujący twoje paliwa trudniej ci się sprzeciwia.
+31. Wspólna waluta: kraje przyjmują twój pieniądz, a ty masz z tego dochód.
+32. Korytarze handlowe: kolej albo droga przez kilka krajów daje wpływy w każdym z nich.
+33. Studia u ciebie: po kilku turach kraj studentów lubi cię bardziej.
+34. Misje pokojowe: wojsko w kraju w kryzysie daje wpływy, ale grozi stratami.
+
+**Życie mniejszych krajów**
+35. Przywódcy z cechami, zmieniają się po wyborach i przewrotach.
+36. Licytowanie się: kraj gra na dwa fronty i podbija cenę.
+37. Ruch neutralnych: kraje zmęczone naciskiem bronią się razem.
+38. Kryzysy lokalne: krótkie okno, w którym pomoc daje podwójne wpływy.
+
+**Gospodarka w krajach trzecich**
+39. Przetargi z ukrytymi ofertami mocarstw.
+40. Wojna cenowa: sprzedajesz poniżej kosztów, żeby wyrzucić rywala z rynku.
+41. Wykup długu, który dał rywal.
+42. Wyłączność na surowiec.
+43. Nacjonalizacja firm i kopalni rywala.
+44. Specjalna strefa ekonomiczna.
+
+**Polityka**
+45. Wymiana wpływów między mocarstwami: „oddam ci Peru, jeśli wyjdziesz z Angoli”.
+46. Przekupywanie czterech ministrów, każdy daje inną korzyść.
+47. Referendum o bazie, sojuszu albo walucie.
+48. Rząd na uchodźstwie.
+49. Kompromitujące materiały na rywala.
+
+**Wojsko bez otwartej wojny**
+50. Wyścig o jedyne miejsce na bazę w kraju.
+51. Najemnicy wysyłani po cichu.
+52. Pokaz siły: flota u wybrzeży, manewry przy granicy.
+53. Strefa zakazu lotów.
+54. Podział kraju po długiej wojnie zastępczej.
+
+**Ludzie i opinia**
+55. Dwa obozy w społeczeństwie: miasto i wieś.
+56. Skandal twojej firmy, który rywal może nagłośnić.
+57. Wyścig z pomocą po katastrofie: pierwszy dostaje najwięcej.
+58. Pamięć kraju: zdradę i pomoc pamięta przez wiele tur.
+
+## Decyzje użytkownika (22.12.2026)
+
+- 6 etapów **bez stopów** (zmiana z 23.12: praca w nocy, wszystko po kolei); commit lokalny po każdym etapie, bez wysyłania na GitHuba.
+- Zwycięstwo: kraje w strefie (co najmniej 50%) dają punkty co turę, ok. 5 krajów = 1 punkt na turę; zadania i próg 100 punktów zostają.
+- Start od zera: każdy mniejszy kraj jest na początku w 100% niezależny.
+- Podbój mniejszych krajów zostaje, ale drogi: psuje relacje i zabiera wpływy w sąsiednich krajach.
+- Oba scenariusze od razu (2026: 141 mniejszych krajów, 1936: 50).
+- Limit: pieniądze i liczba działań na turę (np. 3, więcej dzięki sile dyplomacji).
+- Sterowanie: nowy przycisk „Wpływy” na dole (lista krajów) i kliknięcie kraju na mapie (pasek i działania).
+
+- Działania odblokowywane wpływami: na początku kilka prostych, mocniejsze przy 10%, 25% i 50%.
+- 100% = satelita, ale rywale mogą go odbić: zostaje, dopóki patron ma co najmniej 50%.
+- Komputer walczy z człowiekiem zależnie od poziomu trudności.
+- Wydarzenia: 1–2 na turę, tylko z krajów z wpływami gracza lub od sąsiadów; reszta na liście w oknie „Wpływy”.
+- Kryzys między mocarstwami: po 3 podbiciach stawki wojna; kto ustąpi wcześniej, traci wpływy w tym kraju.
+- Nacjonalizacja po namowie rywala: ostrzeżenie turę wcześniej, po stracie zwrot części pieniędzy.
+- Decyzje, o które nie zapytano: wybrać prostsze rozwiązanie i dopisać do listy na końcu tego pliku.
+
+## Etapy
+
+1. **Podstawa:** 1, 2, 3, 4, 5, 7, 8, 15, 19, 23, limit działań, okno „Wpływy”, komputer też walczy o wpływy.
+2. **Życie mniejszych krajów:** 6, 20, 21, 22, 35, 37, 38, 55, 57, 58.
+3. **Gospodarka:** 9, 16, 30, 31, 32, 39, 40, 41, 42, 43, 44, 56.
+4. **Polityka i tajne działania:** 10, 11, 13, 29, 33, 36, 45, 46, 47, 48, 49.
+5. **Wojsko bez otwartej wojny:** 12, 14, 34, 50, 51, 52, 53, 54.
+6. **Rywalizacja światowa:** 17, 18, 24, 25, 26, 27, 28.
+
+Uwaga: w grze jest już dział „Wpływy obcych mocarstw” (siatki obcych agentów) – trzeba uniknąć pomylenia nazw.
+
+## Decyzje podjęte przez Claude (do sprawdzenia przez użytkownika)
+

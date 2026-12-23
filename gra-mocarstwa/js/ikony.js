@@ -17,6 +17,8 @@ window.IkonyGry = (() => {
     dol: 'm5 9 7 7 7-7',
     mapa: 'M2 5l7-3 6 3 7-3v17l-7 3-6-3-7 3ZM9 2v17m6-14v17',
     warstwy: 'm2 7 10-5 10 5-10 5Zm0 5 10 5 10-5M2 17l10 5 10-5',
+    miasta: 'M2 21h20M4 21V9l5-3v15M9 21V3h7v18M16 21v-9h4v9M11 7h3m-3 4h3m-3 4h3',
+    budynki: 'M3 21V6h10v15M13 10h8v11M2 21h20M6 9h1m3 0h1m-5 4h1m3 0h1m-5 4h1m3 0h1m5-3h2m-2 4h2',
     rozwoj: 'M3 20h18M3 4v16M6 15l5-6 3 3 7-8m-5 0h5v5',
     budowa: 'M3 21V8l7 4V8l6 4V3h4l1 18ZM7 16h1m3 0h1m3 0h1',
     tajne: 'M2 12Q12-4 22 12 12 28 2 12Zm7 0a3 3 0 1 0 6 0 3 3 0 1 0-6 0',
