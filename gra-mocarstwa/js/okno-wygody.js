@@ -11,7 +11,7 @@
   // ---- Otwieranie okien z podpowiedzi: „co:argument”. Kolejne części gry dopisują WO.okna[co] = arg => … ----
   WO.okna = {
     sklep: a => P.sklep(a || undefined), karty: a => P.karty('rynek', a, null), dyplomacja: a => P.dyplomacja(a), wplywy: () => WO.lista(), zwyciestwo: a => WO.zwyciestwo(a || 'drogi'),
-    arsenal: a => WO.arsenal(a), wojna: a => P.wojna(a), wojsko: () => P.wojska(), ranking: () => P.ranking(), prognoza: () => WO.prognoza(), automaty: () => WO.automaty(), mapa: () => { zamknijOkno(); }, kraj: a => WO.krajOkno(a || 'przeglad'), gospodarka: a => WO.gospodarka(a || 'przeglad'), dowodztwo: a => WO.dowodztwo(a || 'armia'), nauka: a => WO.nauka(a || 'drzewko'), rywale: a => WO.rywale(a)
+    arsenal: a => WO.arsenal(a), wojna: a => P.wojna(a), wojsko: () => P.wojska(), ranking: () => P.ranking(), prognoza: () => WO.prognoza(), automaty: () => WO.automaty(), mapa: () => { zamknijOkno(); }, kraj: a => WO.krajOkno(a || 'przeglad'), gospodarka: a => WO.gospodarka(a || 'przeglad'), dowodztwo: a => WO.dowodztwo(a || 'armia'), nauka: a => WO.nauka(a || 'drzewko'), rywale: a => WO.rywale(a), gazeta: () => WO.gazeta()
   };
   WO.otworz = o => { const [co, a] = String(o).split(':'); if (WO.okna[co]) WO.okna[co](a); };
   const zwyc = WO.zwyciestwo;
@@ -152,7 +152,7 @@
   WO.SKROTY = [
     ['S', 'Sklep', () => P.sklep()], ['K', 'Kontrakty', () => P.karty(undefined, undefined, null)], ['W', 'Wojsko', () => P.wojska(), 'wojsko'], ['D', 'Dyplomacja', () => P.dyplomacja(), 'dyplomacja'], ['P', 'Wpływy', () => WO.lista(), 'wplywy'],
     ['A', 'Arsenał', () => WO.arsenal(), 'arsenal'], ['U', 'Kraj', () => WO.krajOkno(), 'kraj'], ['G', 'Gospodarka', () => WO.gospodarka(), 'gospodarka'], ['N', 'Nauka', () => WO.nauka(), 'nauka'], ['H', 'Dowództwo', () => WO.dowodztwo(), 'wojsko'], ['L', 'Rywale i wydarzenia', () => WO.rywale(), 'dyplomacja'], ['R', 'Ranking', () => P.ranking(), 'ranking'], ['C', 'Zwycięstwo', () => WO.zwyciestwo('drogi')], ['T', 'Raport tury', () => P.raportTury(UI.ja)], ['F', 'Prognoza', () => WO.prognoza()], ['O', 'Porównanie państw', () => WO.porownanie()],
-    ['Z', 'Cofnij ostatni ruch', () => P.cofnij()], ['E', 'Zakończ turę', () => P.koniecTury()], ['M', 'Menu', () => P.menuGry()]
+    ['B', 'Gazeta świata', () => WO.gazeta()], ['V', 'Włącz albo wyłącz dźwięk', () => WO.przelaczDzwiek()], ['Z', 'Cofnij ostatni ruch', () => P.cofnij()], ['E', 'Zakończ turę', () => P.koniecTury()], ['M', 'Menu', () => P.menuGry()]
   ];
   WO.skroty = function () {
     okno(`<h2>⌨️ Skróty klawiszowe</h2><div class="skroty">${WO.SKROTY.map(([k, n]) => `<span><kbd>${k}</kbd> ${esc(n)}</span>`).join('')}<span><kbd>Esc</kbd> Zamknij okno</span><span><kbd>?</kbd> Ta lista</span></div>

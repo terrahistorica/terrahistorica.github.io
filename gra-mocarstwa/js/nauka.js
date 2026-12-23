@@ -171,7 +171,7 @@
     const K = stan.kl; if (!K) return;
     K.por = K.por.filter(n => stan.narody[n].zyje); const e = Z.emisjaSwiata(stan); if (!K.e0) K.e0 = e;
     const przed = K.t; K.t = Math.round((K.t + KL.naTure * e / K.e0) * 10000) / 10000; K.e = Math.round(e); K.h = (K.h || []).concat(Math.round(K.t * 100) / 100).slice(-16);
-    if (Math.floor(K.t * 2) > Math.floor(przed * 2)) wpis(stan, `🌡️ Klimat: świat jest już cieplejszy o ${Z.liczba(Math.floor(K.t * 2) / 2, 1)} °C. Więcej katastrof, słabsze plony.`, 'wazne', null);
+    if (Math.floor(K.t * 2) > Math.floor(przed * 2)) wpis(stan, `🌡️ Klimat: świat jest już cieplejszy o ${Z.liczba(Math.floor(K.t * 2) / 2, 1)} °C. Więcej katastrof, słabsze plony.`, 'wazne', Z.scen(stan).grywalne.slice());
     if (K.por.length >= 3 && stan.runda % KL.coIle === 0) for (const { n } of Z.truciciele(stan).slice(0, KL.truciciele)) if (!K.por.includes(n)) for (const x of K.por) Z.zmienRelacje(stan, n, x, -KL.truciciel);
   }
   AKCJE.klimat = function (stan, n, a, N) {

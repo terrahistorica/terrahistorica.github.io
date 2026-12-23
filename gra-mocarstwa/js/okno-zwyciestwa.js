@@ -128,7 +128,7 @@
     svg.onpointerleave = () => { c.setAttribute('x1', -9); c.setAttribute('x2', -9); od.classList.add('wyciszony'); od.textContent = stary; };
   };
   WO.chwileHtml = ile => { const l = ((UI.stan.zw || {}).hist || []).slice(-ile).reverse(); return l.length ? `<div class="raport zw-chwile">${l.map(x => `<div><span class="wyciszony">Tura ${x.r}</span> ${esc(x.t)}</div>`).join('')}</div>` : '<div class="wyciszony">Jeszcze nic ważnego się nie wydarzyło.</div>'; };
-  zakladki.push({ id: 'historia', nazwa: 'Historia', html: () => `${WO.wykresHtml()}<h3 class="sekcja">Ważne chwile</h3>${WO.chwileHtml(80)}`, obsluga: o => WO.wykresObsluga(o) });
+  zakladki.push({ id: 'historia', nazwa: 'Historia', html: () => `<p><button class="glowny" data-film>🎬 Film z partii</button></p>${WO.wykresHtml()}<h3 class="sekcja">Ważne chwile</h3>${WO.chwileHtml(80)}`, obsluga: o => { WO.wykresObsluga(o); WO.obsluzOprawe(o); } });
 
   WO.zwyciestwo = function (z) {
     if (z) zak = z;

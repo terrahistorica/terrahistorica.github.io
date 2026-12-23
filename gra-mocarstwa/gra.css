@@ -1225,3 +1225,23 @@ kbd { display: inline-block; min-width: 24px; padding: 2px 6px; margin-right: 6p
 .ry-list p { margin: 6px 0 8px; } .ry-list .rzad { flex-wrap: wrap; margin: 0; gap: 6px; }
 .kr-karta.ry-wrog { border-color: #a5483f; } .kr-karta > .kr-sondaz { width: 100%; margin: 0; }
 .ry-skrot { flex-wrap: wrap; gap: 6px; margin: 4px 0 10px; }
+
+/* ---- Oprawa: ruch na mapie, gazeta, osiągnięcia, film z partii, dźwięk ---- */
+.ruch-mapy { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 450; pointer-events: none; }
+.op-suwak { display: grid; grid-template-columns: 90px 1fr 48px; gap: 12px; align-items: center; margin: 12px 0; } .op-suwak b { text-align: right; }
+.gaz-pasek { display: flex; align-items: center; gap: 12px; width: 100%; height: auto; padding: 8px 14px; margin-bottom: 4px; background: #f3ead6; color: #2a2118; border-color: #d9c9a5; text-align: left; white-space: normal; }
+.gaz-pasek:hover { background: #fff6e2; color: #2a2118; } .gaz-pasek small { font: 700 12px var(--szeryf); white-space: nowrap; } .gaz-pasek b { flex: 1; font-family: var(--szeryf); } .gaz-pasek span { color: #7a5a24; white-space: nowrap; }
+.gaz { padding: 20px 24px; margin-top: 34px; background: #f3ead6; color: #2a2118; border-radius: 6px; font-family: var(--szeryf); box-shadow: inset 0 0 60px #cdb98a66; }
+.gaz header { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; border-bottom: 3px double #2a2118; padding-bottom: 6px; }
+.okno .gaz header h2 { margin: 0; padding: 0; border: 0; color: #2a2118; font: 900 clamp(26px, 5vw, 40px)/1.1 var(--szeryf); letter-spacing: .02em; text-align: center; } .gaz header small { color: #6b5a3f; font: 600 12px var(--szeryf); white-space: nowrap; }
+.gaz-glowna { position: relative; padding: 14px 0; border-bottom: 1px solid #2a211855; } .gaz-glowna h3 { margin: 0 0 6px; font: 900 clamp(21px, 3.6vw, 30px)/1.15 var(--szeryf); color: #2a2118; } .gaz-glowna p { margin: 0; font-size: 16px; } .gaz-ikona { float: right; font-size: 46px; line-height: 1; margin-left: 14px; }
+.gaz-szpalty { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 20px; padding-top: 12px; } .gaz-szpalty section { padding-bottom: 9px; margin-bottom: 9px; border-bottom: 1px dotted #2a211855; }
+.gaz h4 { margin: 0 0 3px; font: 700 16px/1.25 var(--szeryf); color: #2a2118; } .gaz p { margin: 0 0 6px; } .gaz aside { border-left: 1px solid #2a211844; padding-left: 16px; font-size: 13.5px; } .gaz aside h4 { font-size: 14px; margin-top: 8px; text-transform: uppercase; letter-spacing: .04em; }
+.gaz ul { list-style: none; margin: 0 0 8px; padding: 0; } .gaz li { display: flex; justify-content: space-between; } .gaz-gora { color: #a02c1f; } .gaz-dol { color: #226a3c; }
+.osi { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 8px; } .osi > div { display: flex; gap: 12px; align-items: center; padding: 10px 12px; border: 1px solid var(--border); border-radius: 12px; background: var(--panel-2); opacity: .6; } .osi > .jest { opacity: 1; border-color: #a8842f; }
+.osi > div > span { font-size: 26px; } .osi small { display: block; color: var(--muted); } .osi small.zloty { color: var(--zloty); }
+.tryb-film #gra-ui, .tryb-film .leaflet-control-container { display: none; }
+#film { position: fixed; inset: 0; z-index: 1200; pointer-events: none; display: flex; flex-direction: column; justify-content: space-between; align-items: center; padding: 16px; }
+.film-gora { min-width: 260px; max-width: min(620px, 94vw); padding: 12px 20px; text-align: center; background: #0d1b2be6; border: 1px solid var(--border); border-radius: 14px; } .film-gora > b { font: 700 24px var(--szeryf); color: var(--zloty); } #film-co { min-height: 20px; font-size: 14px; }
+.film-dol { pointer-events: auto; display: flex; gap: 10px; align-items: center; width: min(760px, 96vw); padding: 10px 14px; background: #0d1b2bf2; border: 1px solid var(--border); border-radius: 14px; } .film-dol input { flex: 1; min-width: 60px; }
+@media (max-width: 620px) { .gaz { padding: 14px; } .gaz header { flex-wrap: wrap; } .gaz header h2 { order: -1; width: 100%; } .gaz-szpalty { grid-template-columns: minmax(0, 1fr); gap: 4px; } .gaz aside { border-left: 0; padding-left: 0; } .film-dol { padding: 8px; gap: 6px; } .film-dol button { padding: 6px 9px; } .film-gora > b { font-size: 19px; } }

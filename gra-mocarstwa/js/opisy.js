@@ -139,6 +139,13 @@
       s('Punkty potęgi', w('Krok rozwoju działu', '+1 (np. +50 tys. żołnierzy albo +10 mld $ PKB)'), w('Krok korupcji albo obcych siatek agentów', '−1'), w('Komplet własnych ziem', '+10'), w('Duży / mały budynek', `+1 / +0,5 (razem najwyżej ${R.potegaBudynkiMax})`), w('Umowa handlowa', '+2'), w('Państwo satelickie', `+${R.satelita.potega}`))
       + s('Kto wygrywa', p('Potęga tylko pokazuje siłę państwa. Wygrywa się jedną z dróg do zwycięstwa.'))
       + s('Skąd liczby innych państw', p('Tylko z raportów zwiadu. Znak ≈ oznacza, że liczba może się mylić o 10–20%, a „?” – że nie masz raportu.')) };
+    T.oprawa = { g: 'Podstawy', i: '🎬', t: 'Gazeta, film i osiągnięcia', h: () =>
+      s('Gazeta świata', p('Wychodzi co turę. Otworzysz ją z raportu tury, z menu albo klawiszem B. Wszystkie wiadomości są prawdziwe, tylko komentarze i ogłoszenia są żartem.'))
+      + s('Film z partii', p('Pokazuje na mapie, jak zmieniały się granice, wpływy i wojny, tura po turze. Otworzysz go w „Zwycięstwo → Historia” albo po zakończeniu gry. Spacja zatrzymuje film, Esc go zamyka. W starszych zapisach film zaczyna się od tury, w której gra dostała tę nowość.'))
+      + s('Osiągnięcia', p(`Jest ich ${M.OSIAGNIECIA.length}. Zostają w tej przeglądarce i liczą się razem ze wszystkich partii. Nie dają premii w grze.`)) };
+    T.dzwiek = { g: 'Podstawy', i: '🔊', t: 'Dźwięk i ruch na mapie', h: () =>
+      s('Dźwięk', p('Głośność dźwięków i muzyki ustawisz w menu → „Dźwięk i ruch”. Klawisz V włącza i wyłącza dźwięk. Muzyka zmienia się, gdy twoje państwo jest w wojnie.'))
+      + s('Ruch na mapie', w('Statki', 'pływają po otwartych szlakach, zablokowany szlak jest pusty') + w('Kolorowe kropki', 'towar z twoich kontraktów, kolor to surowiec') + w('Pociągi', 'jeżdżą między twoimi miastami, gdy masz kolej') + w('Samoloty i wybuchy', 'miejsca trwających wojen') + p('Ruch to tylko obraz, nie zmienia wyników gry. Wyłącz go, gdy komputer działa wolno.')) };
     T.zapis = { g: 'Podstawy', i: '💾', t: 'Zapis gry', h: () => s('Jak to działa', p('Gra zapisuje się sama po każdej turze w tej przeglądarce. Do tego możesz mieć 12 własnych zapisów: Menu → Zapisy gry. Plik zapisu to kopia zapasowa. Możesz nim też przenieść grę na inny komputer.')) };
     T.wydarzenia = { g: 'Podstawy', i: '🌍', t: 'Katastrofy i dobre wydarzenia', h: () =>
       s('Kryzysy światowe', p(`Od 3. tury jest ${pr(R.katastrofy.globalna)} szansy na turę. Naraz trwa jeden kryzys – kliknij jego pasek u góry, aby zobaczyć szczegóły.`), tab(['Kryzys', 'Skutek', 'Trwa'], Object.values(M.KATASTROFY.globalne).map(K => [`<b>${esc(K.nazwa)}</b>`, esc(K.opis), tur(K.tury)])))

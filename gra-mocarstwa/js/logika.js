@@ -953,7 +953,8 @@
   const MNOGIE = ['Stany Zjednoczone', 'Chiny', 'Niemcy (III Rzesza)', 'Niemcy', 'Włochy', 'Indie', 'Węgry', 'Czechy', 'Filipiny', 'Bahamy', 'Wyspy Salomona', 'Zjednoczone Emiraty Arabskie'];
   const CZAS = { zrywa: 'zrywają', traci: 'tracą', łamie: 'łamią', znosi: 'znoszą', zamyka: 'zamykają', wypowiada: 'wypowiadają', wygrywa: 'wygrywają', udaremnia: 'udaremniają',
     przestaje: 'przestają', przekazuje: 'przekazują', osiąga: 'osiągają', odrzuca: 'odrzucają', odradza: 'odradzają', dotrzymuje: 'dotrzymują', przyjmuje: 'przyjmują',
-    zdobywa: 'zdobywają', wysyła: 'wysyłają', sprzedaje: 'sprzedają', kupuje: 'kupują', otrzymuje: 'otrzymują', kontroluje: 'kontrolują', chce: 'chcą', ma: 'mają', jest: 'są' };
+    zdobywa: 'zdobywają', wysyła: 'wysyłają', sprzedaje: 'sprzedają', kupuje: 'kupują', otrzymuje: 'otrzymują', kontroluje: 'kontrolują', chce: 'chcą', ma: 'mają', jest: 'są',
+    bierze: 'biorą', sprowadza: 'sprowadzają', nakłada: 'nakładają', inwestuje: 'inwestują', wydala: 'wydalają', wchodzi: 'wchodzą', zyskuje: 'zyskują', atakuje: 'atakują', uderza: 'uderzają', zajmuje: 'zajmują', przejmuje: 'przejmują', ustępuje: 'ustępują', znika: 'znikają', odchodzi: 'odchodzą', buduje: 'budują', zapowiada: 'zapowiadają', odbiera: 'odbierają' };
   const CZAS2 = [['– chce ', '– chcą '], ['to, co dostaje', 'to, co dostają'], ['wycenia na', 'wyceniają na'], ['a oczekuje', 'a oczekują'], ['– uważa, że wygrywa', '– uważają, że wygrywają'], ['nie zyskuje', 'nie zyskują'], ['– nie wystąpi ', '– nie wystąpią '], [' i wypowiada wojnę', ' i wypowiadają wojnę']];
   const GRAM = new RegExp('(' + MNOGIE.map(x => x.replace(/[()]/g, '\\$&')).join('|') + ') (nie )?(' + Object.keys(CZAS).join('|') + ')(?=[ .,!:;]|$)', 'g');
   function gram(t) {
@@ -967,7 +968,7 @@
   function wpis(stan, tekst, typ = 'info', kto = [], tylko = null) {
     tekst = gram(tekst);
     stan.dziennikNr = (stan.dziennikNr || 0) + 1;
-    stan.dziennik.push({ nr: stan.dziennikNr, r: stan.runda, d: Z.data(stan), tekst, typ, kto, tylko });
+    stan.dziennik.push({ nr: stan.dziennikNr, r: stan.runda, d: Z.data(stan), tekst, typ, kto: kto || [], tylko });
     if (stan.dziennik.length > 400) stan.dziennik.splice(0, stan.dziennik.length - 400);
   }
   Z.wpis = wpis;
@@ -3438,6 +3439,7 @@
   // stary zapis (sprzed 22.12.2026): mniejsze miasta i nowe zdolności; ludzi zostaje co najmniej tylu, ilu trzeba do pracy (do granicy miasta)
   Z.dostosujZapis = function (stan) {
     if (!stan || !stan.miasta) return stan;
+    for (const d of stan.dziennik || []) if (!d.kto) d.kto = [];   // zapisy sprzed poprawki: wpis bez listy państw psuł raport tury
     // nowe typy budynków dostają licznik (bez niego potęga wychodziłaby „NaN”); zaczęte żetony według dawnych zasad – od nowa
     for (const N of Object.values(stan.narody)) {
       for (const typ of Object.keys(Z.BUDYNKI)) if (N.bud && N.bud[typ] === undefined && !kopalnie(N, typ)) N.bud[typ] = 0;

@@ -252,6 +252,7 @@
     else if (w.tekst && !(cicho && (w.zgoda === false || w.udana !== undefined))) komunikat(w.tekst, w.zgoda === false || w.udana === false ? 'blad' : 'dobry', w.zgoda === false ? 7000 : 3500);
     for (const t of w.zadania || []) komunikat('🎯 ' + t, 'zadanie', 6000);
     if (w.samouczek) komunikat('🎓 ' + w.samouczek, 'zadanie', 6000);
+    WO.poAkcji(akcja, w);   // dźwięk i osiągnięcia (js/okno-oprawy.js)
     renderuj();
     // niektóre drogi kończą grę od razu, w środku tury
     // (z opóźnieniem – żeby okno, z którego kliknięto, nie zasłoniło ogłoszenia wyniku)
@@ -332,7 +333,7 @@
 
   // ---- Menu startowe ---------------------------------------------------------
   function menuStart() {
-    UI.faza = 'menu';
+    UI.faza = 'menu'; WO.nastroj();
     $('#gra-ui').hidden = true;
     const zapis = wczytajLokalnie();
     let opisZapisu = '';
@@ -349,6 +350,8 @@
           <button ${zapis ? '' : 'class="glowny"'} id="m-nowa">Nowa gra</button>
           <button id="m-plik">Wczytaj grę</button>
           <button id="m-zasady">Jak grać?</button>
+          <button id="m-osi">🏅 Osiągnięcia <small>${WO.ileOsiagniec()} z ${M.OSIAGNIECIA.length}</small></button>
+          <button id="m-dzwiek">🔊 Dźwięk i ruch</button>
         </div>
         <a href="../index.html">← wszystkie mapy</a>
       </div>`, { klasa: 'waskie', zamykalne: false });
@@ -357,6 +360,8 @@
     o.querySelector('#m-nowa').onclick = wyborScenariusza;
     o.querySelector('#m-plik').onclick = () => WO.zapisy(menuStart);
     o.querySelector('#m-zasady').onclick = () => zasady(menuStart);
+    o.querySelector('#m-osi').onclick = () => WO.osiagniecia(menuStart);
+    o.querySelector('#m-dzwiek').onclick = () => WO.ustawienia(menuStart);
   }
 
   function wyborScenariusza() {
@@ -1006,7 +1011,7 @@
       renderuj();
       if (UI.widziane[n] === undefined || ludzie().length > 1 || pierwszyWidok) GM.pokaz(M.scen(UI.stan).terytoria[N.stolica].s, kompakt.matches ? 3.75 : 4.25);
       pierwszyWidok = false;
-      raportTury(n);
+      raportTury(n); WO.dzwiekTury(n);
       const nowe = M.odkryciaTury(UI.stan, n).map(k => ({ kraj: 'Kraj', dyplomacja: 'Dyplomacja', wplywy: 'Wpływy', wojsko: 'Wojsko', ranking: 'Ranking', arsenal: 'Arsenał' }[k])).filter(Boolean);
       if (nowe.length) komunikat(`🎓 Nowe przyciski: ${nowe.join(', ')}.`, 'zadanie', 6000);
     };
@@ -1110,6 +1115,7 @@
     const stare = od === undefined ? [] : s.dziennik.filter(d => d.nr <= od && (!d.tylko || d.tylko === n)).slice(-60).reverse();
     const historia = stare.map(d => `<div class="${d.kto.includes(n) ? '' : 'wyciszony'}">${esc(d.d)} · ${esc(d.tekst)}</div>`).join('');
     const o = okno(`<h2>${ikona("kalendarz")} ${M.data(s)} <small>Raport kwartalny</small></h2>
+      ${s.runda > 1 ? WO.gazetaNaglowek() : ''}
       <h3 class="sekcja">${esc(N.nazwa)} · tura ${s.runda}</h3>
       ${sekcje || '<div class="wyciszony">Spokojny kwartał.</div>'}
       ${historia ? `<details class="kat-raportu"><summary>📚 Wcześniejsze wydarzenia <span class="wyciszony">(ostatnie ${stare.length})</span></summary><div class="raport">${historia}</div></details>` : ''}
@@ -1119,7 +1125,7 @@
       ${N.zad ? `<h3 class="sekcja">Zadania</h3><div class="raport">${zadaniaSkrot(n)}</div>` : ''}
       <div class="stopka"><button data-zamknij>Zamknij</button>${N.zad ? `<button id="r-zad">${ikona("zadania")} Zwycięstwo</button>` : ''}<button class="glowny" id="r-karty">${ikona("karty")} Kontrakty</button></div>`, { klasa: 'srednie' });
     if (N.zad) o.querySelector('#r-zad').onclick = () => WO.zwyciestwo('drogi');
-    WO.obsluz(o, () => raportTury(n));   // wybór nagród, decyzja, odpowiedzi na wiadomości
+    WO.obsluzOprawe(o); WO.obsluz(o, () => raportTury(n));   // wybór nagród, decyzja, odpowiedzi na wiadomości
     o.querySelectorAll('[data-otworz]').forEach(b => b.onclick = () => WO.otworz(b.dataset.otworz));
     obsluzPropozycje(o);
     o.querySelector('#r-karty').onclick = () => oknoKart(undefined, undefined, null);
@@ -1158,8 +1164,9 @@
       <h3 class="sekcja">Przebieg partii</h3>${WO.wykresHtml()}<h3 class="sekcja">Ważne chwile</h3>${WO.chwileHtml(12)}
       <div class="rzad" style="justify-content:center;margin-top:14px">
         ${n && !(k && k.zamknieta) ? '<button class="glowny" id="k-dalej">Graj dalej</button>' : ''}
-        <button id="k-ranking">Ranking</button><button id="k-menu">Menu główne</button></div>`, { klasa: 'srednie', zamykalne: false });
-    WO.wykresObsluga(o);
+        <button id="k-film">🎬 Film z partii</button><button id="k-ranking">Ranking</button><button id="k-menu">Menu główne</button></div>`, { klasa: 'srednie', zamykalne: false });
+    WO.wykresObsluga(o); WO.dzwiekKonca(k, n);
+    o.querySelector('#k-film').onclick = () => WO.film(() => pokazKoniec(n, wTrakcieTury));
     if (o.querySelector('#k-dalej')) o.querySelector('#k-dalej').onclick = () => { if (wTrakcieTury) { zamknijOkno(); renderuj(); } else rozpocznijTure(n); };
     o.querySelector('#k-ranking').onclick = () => ranking(() => pokazKoniec(n, wTrakcieTury));
     o.querySelector('#k-menu').onclick = () => { localStorage.removeItem(KLUCZ_ZAPISU); menuStart(); };
@@ -2575,6 +2582,9 @@
         <button id="g-zapisy">💾 Zapisy gry</button>
         <button id="g-automaty">🔁 Automaty</button>
         <button id="g-skroty">⌨️ Skróty klawiszowe</button>
+        <button id="g-gazeta">📰 Gazeta świata</button>
+        <button id="g-osi">🏅 Osiągnięcia (${WO.ileOsiagniec()} z ${M.OSIAGNIECIA.length})</button>
+        <button id="g-dzwiek">🔊 Dźwięk i ruch</button>
         ${narod(UI.ja).prosty ? '<button id="g-odkryj">🎓 Pokaż wszystkie przyciski</button>' : ''}${narod(UI.ja).samo ? '<button id="g-samo">🎓 Wyłącz samouczek</button>' : ''}
         <button id="g-zasady">❓ Jak grać?</button>
         <button id="g-nowa">Zapisz i wyjdź do menu</button>
@@ -2584,6 +2594,7 @@
     o.querySelector('#g-zapisy').onclick = () => WO.zapisy();
     o.querySelector('#g-automaty').onclick = () => WO.automaty();
     o.querySelector('#g-skroty').onclick = () => WO.skroty();
+    o.querySelector('#g-gazeta').onclick = () => WO.gazeta(); o.querySelector('#g-osi').onclick = () => WO.osiagniecia(); o.querySelector('#g-dzwiek').onclick = () => WO.ustawienia();
     o.querySelector('#g-lista').onchange = e => doPamieci('gra-mocarstwa-lista', e.target.checked);
     for (const [id, co] of [['#g-odkryj', 'odkryj'], ['#g-samo', 'koniec']]) if (o.querySelector(id)) o.querySelector(id).onclick = () => { wykonaj({ typ: 'samouczek', co }); zamknijOkno(); };
     o.querySelector('#g-zasady').onclick = () => zasady();
@@ -2606,6 +2617,7 @@
   // ---- Rysowanie paneli -------------------------------------------------------
   function renderuj() {
     if (UI.faza !== 'gra' || !UI.stan) return;
+    WO.nastroj();
     // przy stawianiu budynku poza miastem mapa pokazuje zasięg dojazdu z jego miasta i samo miasto (tam go nie postawisz)
     const N = UI.ja && narod(UI.ja), x = N && N.czeka[0], mx = x && x.m && M.miasto(UI.stan, x.m);
     // linia fortyfikacji w trakcie stawiania: koło największej długości wokół jej początku

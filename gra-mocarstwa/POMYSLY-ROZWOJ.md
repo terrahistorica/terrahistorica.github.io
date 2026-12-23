@@ -107,7 +107,7 @@ Użytkownik zaakceptował wszystkie 50 pomysłów i dodał poziomy trudności. P
 4. ✅ Wojna (27–33, 53, 54).
 5. ✅ Nauka (34–37).
 6. ✅ Rywale i wydarzenia (39, 40, 42–45).
-7. Oprawa (46–50).
+7. ✅ Oprawa (46–50).
 8. Scenariusze (38, 41).
 
 ## Decyzje podjęte przez Claude (do sprawdzenia przez użytkownika)
@@ -179,3 +179,11 @@ Użytkownik zaakceptował wszystkie 50 pomysłów i dodał poziomy trudności. P
 - Trudnych decyzji jest 24, jedna co 4 tury. Wszystkie skutki widać przed wyborem. Kto nie wybierze do końca tury, dostaje ostatnią możliwość z listy (zawsze bez kosztów).
 - Wiadomości od rywali: najwyżej 2 na turę. Odpowiedź uprzejma: relacje +3, stanowcza: relacje −5 i poparcie +0,5%. Można nie odpowiadać.
 - Wydarzenia z epoki działają na razie tylko w 2026 (12 losowych, najwyżej jedno na 6 tur). Zwykły 1936 zostaje bez wydarzeń, zgodnie z decyzją. Wydarzenia z datami dojdą w partii 8 razem ze scenariuszami.
+
+**Partia 7**
+- Dźwięki i muzykę tworzy sam program, bez żadnych nagrań. Muzyka jest inna w menu, w pokoju i w czasie wojny, a w dawnych epokach brzmi inaczej niż w 2026. Na start: dźwięki 60%, muzyka 35%.
+- Muzyka rusza dopiero po pierwszym kliknięciu, bo tak wymagają przeglądarki.
+- Ruch na mapie: statki na szlakach, towar z twoich kontraktów, pociągi, samoloty i wybuchy na frontach. To tylko obraz. Kto ma w systemie ustawione „ogranicz animacje”, ma go na start wyłączony.
+- Gazeta świata wychodzi co turę (raport tury, menu, klawisz B). Wiadomości są prawdziwe, ogłoszenia i horoskop są żartem. Nie zdradza spraw tajnych.
+- Osiągnięcia: 32, pamiętane w przeglądarce i wspólne dla wszystkich partii. Nie dają premii, żeby start był równy.
+- Film z partii odtwarza się w grze (granice, wpływy, wojny). Nie zapisuje się do pliku wideo. W starszych zapisach zaczyna się od tury, w której je wczytano.

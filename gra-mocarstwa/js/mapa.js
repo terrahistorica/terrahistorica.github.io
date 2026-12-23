@@ -92,6 +92,7 @@
     mapa.getContainer().classList.toggle('bez-obiektow', !widoczne);
   }
   GM.obiekty = () => obiektyWidoczne;
+  GM.mapaL = () => mapa;   // dla js/mapa-ruch.js
   const KLUCZ_PODKLADU = 'gra-mocarstwa-podklad';
   let podklad = 'atlas', warstwyPodkladu = [], poZmianiePodkladu = () => {};
   try { const z = localStorage.getItem(KLUCZ_PODKLADU); if (z && PODKLADY[z]) podklad = z; } catch (e) { /* przeglądarka bez pamięci – zostaje domyślny */ }
@@ -449,7 +450,7 @@
       const N = stan.narody[T.w];
       const K = krycie(), mocniej = Math.min(1, K + 0.22);
       const styl = { fillColor: zywy(N.kolor), fillOpacity: K, weight: 0.8, color: GRANICA, dashArray: null };
-      if (trybWplywow && ja) stylWplywow(stan, T.w, styl);
+      if ((trybWplywow && ja) || opcje.film) stylWplywow(stan, T.w, styl);   // film z partii: zawsze barwy wpływów
       const pat = M.patron(stan, T.w);
       if (pat) { styl.weight = 2; styl.color = zywy(stan.narody[pat].kolor); styl.dashArray = '7 5'; naWierzch.push(lyr); }   // państwo satelickie: przerywana granica w kolorze patrona
       if (ja && T.w !== ja && M.wWojnie(stan, ja, T.w)) { styl.weight = 1.8; styl.color = '#f87171'; styl.dashArray = null; naWierzch.push(lyr); }
@@ -470,6 +471,7 @@
     // okupacja: zajęte terytoria i część spornego terytorium za linią frontu
     rysujOkupacje(stan, sc);
     widok = { stan, sc, ja };
+    if (GM.scenaRuchu) GM.scenaRuchu(ja || opcje.film ? stan : null, ja, opcje.film);   // statki, pociągi, fronty (js/mapa-ruch.js)
     if (!ja) { podpiszPanstwa(); return; }
     const Zn = M.ZNAKI, nazwa = n => esc(stan.narody[n].nazwa);
     // budynek poza miastem: koło dojazdu (tu wolno postawić) i koło miasta (tu nie – miejsca w mieście są dla budynków miejskich)
