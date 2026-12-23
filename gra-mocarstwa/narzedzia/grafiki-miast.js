@@ -12,6 +12,7 @@
 //
 //  Uruchomienie (potrzebny Chrome i pakiet puppeteer-core):  node narzedzia/grafiki-miast.js
 //  Nowa grafika (np. mapy miast portowych) – dołóż plik do „miasto cale” i uruchom ponownie.
+//  Same nowe budynki, bez przerabiania map i reszty:  node narzedzia/grafiki-miast.js tylko=recykling,szkola
 // ============================================================================
 const fs = require('fs'), path = require('path');
 const puppeteer = require('puppeteer-core');
@@ -20,7 +21,8 @@ const CHROME = process.env.CHROME || 'C:/Program Files/Google/Chrome/Application
 const JAKOSC = 0.88, BUDYNEK_PX = 520;
 // budynek gry → plik grafiki (budynki bez grafiki rysuje symbol)
 const BUDYNKI = { firma: 'firma', warsztat: 'warsztat', akademia: 'akademia', centrum: 'centrum-badawcze', elektrownia: 'elektrownia', laboratorium: 'laboratorium',
-  magazyn: 'maly-magazyn', osrodek: 'osrodek-wywiadu', port: 'port', szpital: 'szpital', uczelnia: 'uczelnia-techniczna' };
+  magazyn: 'maly-magazyn', osrodek: 'osrodek-wywiadu', port: 'port', szpital: 'szpital', uczelnia: 'uczelnia-techniczna',
+  recykling: 'recykling', szkola: 'szkola', liceum: 'liceum', szkolaKW: 'szkola-kontrwywiadu', osiedle: 'osiedle', automat: 'automatyzacja' };
 
 // grafika portu (1254×1254): ląd = wiersze do krawędzi nabrzeża, statek = wielokąt wokół statku (współrzędne zmierzone na siatce, ten sam układ w dzień i w nocy)
 const PORT = {
@@ -187,9 +189,15 @@ function wPrzegladarce(src, tryb, jakosc, px) {
         else console.log(`  woda pod portem: wiersze ${M.woda[0]}–${M.woda[1]} (plac portu do ${M.place[M.port][3]})`); }
     }
   }
-  await mapy(ZRODLO, 'mapy', wynik.mapy, false);
-  await mapy(path.join(ZRODLO, 'portowe miasta'), 'mapy-portowe', wynik.portowe, true);
+  // tylko=typ,typ – pozostałe grafiki i place zostają takie, jak zapisano w js/grafiki-miast.js
+  const tylko = (process.argv.find(a => a.startsWith('tylko=')) || '').slice(6).split(',').filter(Boolean);
+  if (tylko.length) { const w = {}; new Function('window', fs.readFileSync(path.join(GRA, 'js', 'grafiki-miast.js'), 'utf8'))(w); Object.assign(wynik, w.GRAFIKI_MIAST); }
+  else {
+    await mapy(ZRODLO, 'mapy', wynik.mapy, false);
+    await mapy(path.join(ZRODLO, 'portowe miasta'), 'mapy-portowe', wynik.portowe, true);
+  }
   for (const [typ, nazwa] of Object.entries(BUDYNKI)) {
+    if (tylko.length && !tylko.includes(typ)) continue;
     for (const pora of ['dzien', 'noc']) {
       // port: grafika z „portowe miasta/budynki/Port_<pora>.png”, a jeśli jej nie ma – ze zwykłego folderu budynków
       const portowy = typ === 'port' && path.join(ZRODLO, 'portowe miasta', 'budynki', `Port_${pora}.png`);
