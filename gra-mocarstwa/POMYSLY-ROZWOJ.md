@@ -104,7 +104,7 @@ Użytkownik zaakceptował wszystkie 50 pomysłów i dodał poziomy trudności. P
 1. ✅ Start i wygoda (1–13, 52).
 2. ✅ Twój kraj (14–20, 51).
 3. ✅ Gospodarka (21–26).
-4. Wojna (27–33, 53, 54).
+4. ✅ Wojna (27–33, 53, 54).
 5. Nauka (34–37).
 6. Rywale i wydarzenia (39, 40, 42–45).
 7. Oprawa (46–50).
@@ -144,3 +144,16 @@ Użytkownik zaakceptował wszystkie 50 pomysłów i dodał poziomy trudności. P
 - Farmy wiatrowe można budować od 1930 roku, a panele słoneczne od 1960, więc w 1936 paneli nie ma. Ustawa o zielonej energii daje +25% prądu z wiatru i słońca, a ustawa dla wsi +20% plonów.
 - Lewica u władzy może zażądać farm wiatrowych, tak jak w Twoim przykładzie.
 - Dane o tym, kto sprzedaje stal, paliwo i żywność, oraz żyzność krajów są przybliżone.
+
+**Partia 4**
+- Każdy front ma trzy kierunki. Na początku wojska stoją po równo, więc kto nie chce, nie musi nic ustawiać. Po przełamaniu jednego kierunku wojska przechodzą na pozostałe i mają tam +15% siły.
+- Uderzenie można skierować na cały front albo na jeden kierunek. Podział wojsk wroga widać dopiero po zwiadzie wojskowym.
+- Generałowie nie mają nazwisk, tylko specjalności (natarcie, obrona, czołgi, lotnictwo, flota, zaopatrzenie, teren). Najwyżej trzech w kraju i dwóch na jednym froncie. Awansują po 4 i 10 turach walki. Mogą zostać ranni na 3 tury.
+- Wyszkolenie daje najwyżej +25% siły, doświadczenie najwyżej +20%. Ćwiczyć można tylko w czasie pokoju, raz na turę.
+- Zaopatrzenie psują: front za morzem, daleki front, zajęte ziemie, partyzanci, zła pogoda i naloty. Pomagają kolej, ciężarówki, baza, logistyk i konwoje. Przy granicy lądowej i dobrej pogodzie jest zawsze pełne.
+- Pogoda zależy od pory roku i miejsca. Prognoza na następną turę zawsze się sprawdza.
+- Okupacja: opór zaczyna się od 60 na 100 i spada mniej więcej w 9 tur. Bez załogi rośnie i może wybuchnąć powstanie.
+- Baza daje +6% siły w wojnie z sąsiadem kraju, w którym stoi (najwyżej trzy bazy). Można z niej atakować lądem. Przegrany front przy bazie zabiera bazę, a nie własną ziemię.
+- Ustępstwa wojskowe po ultimatum dają bazę na stałe. Gospodarz może ją usunąć najwcześniej po 8 turach, ale traci 25 relacji, a właściciel bazy ma powód do wojny.
+- Konferencji można żądać od 60 punktów wkładu przy froncie co najmniej +30. Wojna kończy się wtedy także dla walczących sojuszników i każdy z nich wybiera swoje warunki. Stary pokój bez warunków i kapitulacja zostały.
+- Okno „Dowództwo” otwiera się z okien „Wojsko” i „Wojna” albo klawiszem H. Nie dodałem dziesiątego przycisku na dole.

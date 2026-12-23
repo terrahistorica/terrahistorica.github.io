@@ -2301,23 +2301,26 @@
         <span class="wyciszony">Siła rodzajów wojsk (bez mnożników) – ty / wróg:</span> ${M.WOJSKA.map(k => `${ikona(k)} ${M.silaPkt(M.mocRodzaju(s, ja, k) / M.ZASADY.zbrojenia.norma)} / ${M.silaPkt(M.mocRodzaju(s, cel, k) / M.ZASADY.zbrojenia.norma)}`).join(' · ')}` : `Twoja siła w natarciu: <b>${M.silaPkt(moja)} pkt</b> · ${ocena}`}
         ${N.zaop ? '' : '<br><span class="czerwony">Twoje wojsko nie ma zaopatrzenia – walczy z połową siły.</span>'}
         ${pozycyjna}</div>
+      <h3 class="sekcja">Kierunki frontu ${temat('kierunki')}</h3>${WO.frontPanel(cel)}
       <table class="tabela"><thead><tr><th>Działanie</th><th>Koszt</th><th>Ocena</th><th></th></tr></thead><tbody>${wiersze}</tbody></table>
       ${miastaWojnyHtml(cel)}
       <div class="szansa"><b>🕊 Traktat pokojowy</b>
         ${czekaPokoj ? '<div class="wyciszony" style="margin-top:8px">Twoja propozycja czeka na odpowiedź.</div>' : ''}
         <div class="warunki-pokoju">
+          ${WO.konferencjaWiersz(cel)}
           <div><button class="maly" data-pokoj="" ${czekaPokoj ? 'disabled' : ''}>🕊 Pokój bez warunków</button><span>Nikt nikomu nie podlega. ${esc(C.nazwa)}: ${zapowiedz(null)}</span></div>
           <div><button class="maly glowny" data-pokoj="satelita" ${czekaPokoj ? 'disabled' : ''}>⛓ ${esc(C.nazwa)} podporządkowuje się tobie</button><span><b>Ty jesteś patronem</b>, a ${esc(C.nazwa)} – twoim państwem satelickim (płaci ci trybut). ${esc(C.nazwa)}: ${zapowiedz(cel)}</span></div>
           <div><button class="maly wojna" data-pokoj="poddanie" ${czekaPokoj ? 'disabled' : ''}>🏳 Kapitulacja: to TY się poddajesz</button><span class="czerwony"><b>${esc(N.nazwa)} zostaje państwem satelickim</b>, a patronem jest ${esc(C.nazwa)}: płacisz trybut, tracisz sojusze, nie wypowiadasz wojen.</span></div>
         </div></div>
-      <div class="stopka"><button id="w-spec">🎖️ Operacje specjalne</button><button id="w-ars">${ikona('arsenal')} Broń masowego rażenia</button><button id="w-wroc">← Dyplomacja</button></div>`, { klasa: 'szerokie' });
+      <div class="stopka"><button data-dow="generalowie">🎖️ Generałowie</button><button id="w-spec">🎯 Operacje specjalne</button><button id="w-ars">${ikona('arsenal')} Broń masowego rażenia</button><button id="w-wroc">← Dyplomacja</button></div>`, { klasa: 'szerokie' });
     o.querySelector('#w-spec').onclick = () => wojska(cel);
+    WO.obsluz(o, () => wojna(cel)); WO.frontObsluz(o, cel, () => wojna(cel));
     o.querySelector('#w-ars').onclick = () => WO.arsenal('atak');
     const des = o.querySelector('#w-desant');
     if (des) des.onclick = () => oknoZamowienia({ typy: ['america'], ile: M.ZASADY.transport.front[M.zasieg(s, ja, cel)] }, () => wojna(cel));
     obsluzMiasta(o, () => wojna(cel));
     o.querySelector('#w-zbroj').onclick = () => sklep('zbrojenia');
-    o.querySelectorAll('[data-rozkaz]').forEach(b => b.onclick = () => { wykonaj({ typ: 'atak', rodzaj: b.dataset.rozkaz, cel }); wojna(cel); });
+    o.querySelectorAll('[data-rozkaz]').forEach(b => b.onclick = () => { wykonaj({ typ: 'atak', rodzaj: b.dataset.rozkaz, cel, k: WO.kierunekAtaku(cel) }); wojna(cel); });
     o.querySelectorAll('[data-zamow-wym]').forEach(b => b.onclick = () => oknoZamowienia(brakujacySprzet(M.ATAKI[b.dataset.zamowWym].wym, null, cel, M.ATAKI[b.dataset.zamowWym]), () => wojna(cel)));
     o.querySelectorAll('[data-postawa]').forEach(b => b.onclick = () => { wykonaj({ typ: 'postawa', cel, postawa: b.dataset.postawa }); wojna(cel); });
     o.querySelectorAll('[data-pokoj]').forEach(b => b.onclick = async () => {
@@ -2370,6 +2373,7 @@
         <td class="akcje"><button class="maly ${S.wrogie >= 20 || S.wojna ? 'wojna' : ''}" data-spec="${r}" ${powod ? 'disabled' : ''}>${powod || 'Wykonaj'}</button>${brak ? `<button class="maly glowny" data-zamow-wym="${r}" title="Zamów brakujący sprzęt">🛒 Zamów</button>` : ''}</td></tr>`;
     }).join('');
     const o = okno(`<h2>${ikona("wojsko")} Wojsko <span class="wyciszony" style="font-size:14px;font-weight:400">· ${esc(N.nazwa)} · siła ogólna ${M.silaPkt(M.silaWojska(s, ja))} pkt</span> ${temat('sprzet', 'Wojsko')} ${temat('zasieg', 'Zasięg')}</h2>
+      ${WO.dowodztwoPasek()}
       <h3 class="sekcja">🎖️ Twoje siły</h3><div class="rodzaje-wojsk">${karty}</div>
       <h3 class="sekcja">🛡️ Ochrona prewencyjna ${temat('ochrona')}</h3><div class="szansa ochrona"><span class="wyciszony">Szansa na odparcie ataku:</span> <b class="zielony">${Math.round(M.szansaOchrony(s, ja) * 100)}%</b><br>
         Masz: <b>${tarcze.length ? tarcze.map(d => `🛡️ <small class="wyciszony">jeszcze ${d - s.runda + 1} ${tury(d - s.runda + 1)}</small>`).join(' ') : 'brak'}</b>
@@ -2384,6 +2388,7 @@
       ${M.WOJSKA.map(k => `<h3 class="sekcja">${{ wojsko: '🪖 Operacje lądowe', lotnictwo: '✈️ Operacje lotnicze', flota: '⚓ Operacje morskie' }[k]}</h3><table class="tabela"><thead><tr><th></th><th>Operacja</th><th>Koszt</th><th>Szansa</th><th></th></tr></thead><tbody>${wierszeRodzaju(k)}</tbody></table>`).join('')}
       <div class="stopka">${wojna ? '<button id="ws-wojna">⚔ Działania wojenne</button>' : ''}<button id="ws-sklep">🏪 Sprzęt wojskowy</button><button data-zamknij>Zamknij</button></div>`, { klasa: 'szerokie' });
     o.querySelector('#ws-cel').onchange = e => wojska(e.target.value);
+    WO.frontObsluz(o, null, () => wojska());
     o.querySelector('#ws-szlak').onchange = e => wojska(null, e.target.value);
     o.querySelectorAll('[data-spec]').forEach(b => b.onclick = () => {
       const a = { typ: 'specjalna', rodzaj: b.dataset.spec, cel: celWojsk, szlak: szlakWojsk }, w = o.querySelector(`[data-wiersz-s="${b.dataset.spec}"]`);

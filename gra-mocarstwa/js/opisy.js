@@ -398,10 +398,45 @@
     T.wojna = { g: 'Wojna', i: '⚔️', t: 'Wojna i front', h: () => {
       const P = R.pozycyjna;
       return s('Front', w('Skala', 'od −100 do +100; na końcu tury przesuwa się sam w stronę silniejszego'), w('+100 przy wspólnej granicy', 'zdobywasz terytorium, front wraca do 0'), w('+100 bez wspólnej granicy', `wróg kapituluje: oddaje ${pr(R.wojna.kontrybucja)} skarbca i zostaje satelitą`), w('Okupacja', 'front +40 to 40% spornej ziemi; budynki za linią frontu pracują dla okupanta'))
-        + s('Co liczy się do siły', w('Front lądowy', wagi('lad')), w('Front morski', wagi('morze')), w('Obrońca', `+${pr(R.wojna.obronca - 1)}`), w('Technologia wojska', `+${pr(R.zbrojenia.technologia)} za poziom`), w('Sojusznicy w tej samej wojnie', `${pr(R.wojna.sojusznik)} ich siły`), w('Sojusznicy pomagający bez wojny', `${pr(R.pomocSojusznika.sila)} ich siły`), w('Brak zaopatrzenia', 'połowa siły'), w('Sprzęt mocny / słaby przeciw', 'liczy się to, co ma wróg'))
+        + s('Co liczy się do siły', w('Front lądowy', wagi('lad')), w('Front morski', wagi('morze')), w('Obrońca', `+${pr(R.wojna.obronca - 1)}`), w('Technologia wojska', `+${pr(R.zbrojenia.technologia)} za poziom`), w('Sojusznicy w tej samej wojnie', `${pr(R.wojna.sojusznik)} ich siły`), w('Sojusznicy pomagający bez wojny', `${pr(R.pomocSojusznika.sila)} ich siły`), w('Wyszkolenie i doświadczenie', `do +${pr(R.dowodzenie.wyszkolenie.max)} i do +${pr(R.dowodzenie.doswiadczenie.max)}`), w('Brak surowców dla wojska', 'połowa siły'), w('Sprzęt mocny / słaby przeciw', 'liczy się to, co ma wróg'))
         + s('Postawa (raz na turę)', w('Natarcie', `+${pr(P.natarcie - 1)} siły, co turę giną ${Math.round(P.straty * krok('wojsko'))} tys. żołnierzy`), w('Równowaga', 'bez zmian'), w('Obrona', `+${pr(P.obrona - 1)} siły, ale nie idziesz naprzód`), w('Wyczerpanie', `im głębiej na terenie wroga, tym słabsze natarcie (do −${pr(P.wyczerpanie)})`))
         + s('Działania wojenne', p('Każde raz na turę przeciw jednemu wrogowi.'), tab(['Działanie', 'Co robi'], Object.values(M.ATAKI).map(A => [`${A.ikona} <b>${esc(A.nazwa)}</b>`, esc(A.opis)])))
         + s('Pokój', p(`Granice zostają jak na froncie. Komputer zgodzi się zostać twoim satelitą dopiero po klęskach: front około −50, utrata ziemi albo dużo słabsze wojsko. Zdobyte terytorium daje jego budynki i ${pr(R.lupy.skarb)} skarbca.`));
+    } };
+    const Do = R.dowodzenie;
+    T.kierunki = { g: 'Wojna', i: '🧭', t: 'Kierunki, zaopatrzenie i pogoda', h: () => {
+      const K = Do.kierunki, Q = Do.zaopatrzenie;
+      return s('Trzy kierunki frontu', p('Każdy front ma trzy kierunki. Dzielisz na nie wojska, a wynik wojny to ich średnia.'), w('Podział wojsk', `od ${K.min}% do ${K.max}% na kierunek; na początku po równo`), w('Przełamanie (+100)', `wojska przechodzą na pozostałe kierunki i mają tam +${pr(K.przelamanie)} siły`), w('Uderzenia', 'ofensywa i inne działania mogą iść na cały front albo na jeden kierunek (tam działają 3 razy mocniej)'), w('Podział wojsk wroga', 'widać po zwiadzie wojskowym'))
+        + s('Zaopatrzenie frontu', w('Każde brakujące 10%', `−${pr1(Q.sila / 10)} siły na tym froncie`), w('Najmniej', `${Q.min}%`), w('Front za morzem / daleko', `${Q.morze}% / ${Q.daleko}%`), w('Każda zajęta ziemia', `${Q.ziemia}% (najwyżej ${Q.ziemiaMax}%)`), w('Partyzanci', 'do −15%'), w('Nalot wroga', `${Q.nalot}% na ${tur(Q.nalotTury)}`))
+        + s('Co pomaga', w('Kolej', `+${Q.kolej}% za poziom`), w('Ciężarówki i samoloty transportowe', `do +${Q.ciezarowki}%`), w('Baza w pobliżu', `+${Q.baza}%`), w('Generał logistyk', 'od +20%'), w('Konwoje', `+${Q.konwoj}% na ${tur(Q.konwojTury)}`))
+        + s('Pogoda', p('Zależy od pory roku i miejsca. Prognozę widać turę wcześniej. Znawca terenu zmniejsza kary o połowę.'), tab(['Pogoda', 'Natarcie i ruch frontu', 'Samoloty', 'Flota'], Object.values(M.POGODA).map(x => [`${x.ikona} <b>${esc(x.nazwa)}</b>${x.zaop ? ` (zaopatrzenie ${x.zaop}%)` : ''}`, x.natarcie ? `−${pr(x.natarcie)}` : '–', x.lot ? `−${pr(x.lot)}` : '–', x.morze ? `−${pr(x.morze)}` : '–'])));
+    } };
+    T.dowodzenie = { g: 'Wojna', i: '🎯', t: 'Ćwiczenia i doświadczenie wojska', h: () => {
+      const W1 = Do.wyszkolenie, W2 = Do.doswiadczenie;
+      return s('Ćwiczenia', w('Pełne wyszkolenie', `+${pr(W1.max)} siły wojska`), w('Kiedy', 'raz na turę, w czasie pokoju'), w('Bez ćwiczeń', `wyszkolenie spada o ${l(W1.spadek)} na turę`), w('Szkoły i licea', 'przyspieszają szkolenie i utrzymują jego poziom'))
+        + tab(['Ćwiczenia', 'Wyszkolenie', 'Dodatkowo'], [['<b>Małe</b>', `+${Do.cwiczenia.male.ile}`, '–'], ['<b>Wielkie manewry</b>', `+${Do.cwiczenia.duze.ile}`, `nieprzyjaźni sąsiedzi: relacje −${Do.cwiczenia.duze.sasiedzi}`], ['<b>Z sojusznikiem</b>', `+${Do.cwiczenia.wspolne.ile}`, `sojusznik też się szkoli; relacje +${Do.cwiczenia.wspolne.relacje}`]])
+        + s('Doświadczenie', w('Weterani (100)', `+${pr(W2.max)} siły wojska`), w('Każda tura wojny', `+${l(W2.wojna)} za front (najwyżej ${W2.wojny})`), w('Udane działanie wojenne', `+${W2.sukces}`), w('Pokój', `−${l(W2.spadek)} na turę`), w('Nowi rekruci', 'obniżają średnią'));
+    } };
+    T.generalowie = { g: 'Wojna', i: '🎖️', t: 'Generałowie', h: () => {
+      const G = Do.generalowie;
+      return s('Zasady', w('Naraz', `najwyżej ${G.max}, na jednym froncie ${G.naWojne}`), w('Kandydaci', `${G.kandydaci} nowych co ${tur(G.co)}`), w('Awans', `po ${G.prog[1]} i ${G.prog[2]} turach walki; premia ×${l(G.mnoznik[2])} i ×${l(G.mnoznik[3])}`), w('Rana', `${pr(G.rana)} szansy na turę walki; przerwa ${tur(G.ranny)}`))
+        + s('Specjalności', tab(['Generał', 'Poziom 1', 'Na co działa'], Object.values(M.GENERALOWIE).map(x => [`${x.ikona} <b>${esc(x.nazwa)}</b>`, `+${x.pkt ? x.v + '%' : pr(x.v)}`, esc(x.opis)])));
+    } };
+    T.okupacja = { g: 'Wojna', i: '⛓️', t: 'Okupacja i partyzanci', h: () => {
+      const O = Do.okupacja;
+      return s('Opór na zajętej ziemi', w('Na początku', `${O.start} ze 100`), w('Budynki', `przy oporze 100 pracują z mocą ${pr(1 - O.praca)}`), w('Partyzanci', `szansa do ${pr(O.partyzanci)} na turę: giną żołnierze i pieniądze`), w('Powstanie', `opór od ${O.powstanie} bez załogi: ${pr(O.powstanieSzansa)} szansy, że ziemia wróci do dawnego państwa`), w('Opór 0', 'okupacja się kończy, ziemia pracuje normalnie'))
+        + s('Rządy i załoga', tab(['Wybór', 'Opór na turę', 'Koszt'], O.rzady.map(x => [`<b>${esc(x.nazwa)}</b>`, x.opor, x.relacje ? `relacje ze wszystkimi ${x.relacje}, niższe poparcie` : '–']).concat(O.zaloga.map(x => [`<b>${esc(x.nazwa)}</b>`, x.opor > 0 ? '+' + x.opor : x.opor, x.sila ? `${pr(x.sila)} siły wojska` : '–']))));
+    } };
+    T.bazy = { g: 'Wojna', i: '🏕️', t: 'Bazy wojskowe za granicą', h: () => {
+      const B = Do.bazy;
+      return s('Co daje baza', w('Wojna z sąsiadem tego kraju', `+${pr(B.sila)} siły za bazę (najwyżej ${B.max}), zaopatrzenie +${Do.zaopatrzenie.baza}%`), w('Natarcie z bazy', 'atakujesz lądem sąsiadów tego kraju, choć nie masz z nimi granicy'), w('Mały kraj', 'baza daje też stały wpływ'), w('Przegrany front przy bazie', 'tracisz bazę, a nie własną ziemię'))
+        + s('Jak ją postawić', w('Mały kraj', 'okno „Wpływy”, od 25% wpływów'), w('Mocarstwo-sojusznik', `musi się zgodzić (relacje od ${B.relacje}); płacisz mu ${kasa(B.koszt)}`), w('Ultimatum', 'ustępstwa wojskowe dają też bazę'), w('Konferencja pokojowa', 'baza jest jednym z warunków'))
+        + s('Obca baza u ciebie', w('Bazę sojusznika', 'usuniesz w każdej chwili'), w('Bazę narzuconą', `usuniesz po ${B.usun} turach; relacje −${B.uraz}, a jej właściciel może wypowiedzieć wojnę bez utraty poparcia`));
+    } };
+    T.konferencja = { g: 'Wojna', i: '🕊️', t: 'Konferencja pokojowa', h: () => {
+      const K = Do.konferencja;
+      return s('Jak działa', w('Wkład w wojnę', 'punkty za każdy punkt frontu na twoją korzyść i +' + K.ziemia + ' za zdobyte terytorium'), w('Żądanie', `od ${K.min} punktów, gdy front to co najmniej +${K.front} albo masz jego ziemię`), w('Zgoda wroga', 'gdy wyraźnie przegrywa; wojna od razu się kończy'), w('Sojusznicy', 'każdy walczący dostaje własne punkty i wybiera swoje warunki'), w('Czas na wybór', tur(K.czas + 1)))
+        + s('Warunki', tab(['Warunek', 'Co daje', 'Cena'], Object.values(M.WARUNKI).map(x => [`${x.ikona} <b>${esc(x.nazwa)}</b>`, esc(M.opisWarunku(x)), `${x.cena} pkt`])), w('Kolejna ziemia', 'o 40% ceny drożej'), w('Małe państwo jako zależne', 'połowa ceny'));
     } };
     T.zasieg = { g: 'Wojna', i: '🧭', t: 'Zasięg i transport morski', h: () => {
       const Q = R.transport, cz = (A, daleko) => {

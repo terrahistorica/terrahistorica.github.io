@@ -390,7 +390,7 @@
   Z.KONCESJE = {
     gospodarcza: { nazwa: 'Koncesja gospodarcza', ikona: '💰', opis: 'przez 8 tur oddaje ci 20% swoich podatków i co turę 25% wydobycia wybranego surowca (gdy go nie wydobywa – 25% zapasu, najwyżej 2 000 t albo 20 kg)' },
     polityczna:  { nazwa: 'Koncesja polityczna', ikona: '🏛️', opis: 'zrywa wszystkie swoje sojusze i przez 8 tur nie zawrze nowych; twoje kontrakty u niego tańsze o 15%, umowa z nim daje 10% więcej, łatwiej z nim negocjować; rosną u niego obce wpływy, a jego dawni sojusznicy mają do ciebie żal' },
-    wojskowa:    { nazwa: 'Koncesja wojskowa', ikona: '🪖', opis: 'demobilizuje 25% piechoty i oddaje ci na stałe 25% każdego typu sprzętu; na 8 tur oddaje też bazy: twoje wojska +10% siły, a on traci premię obrońcy przeciw tobie' },
+    wojskowa:    { nazwa: 'Koncesja wojskowa', ikona: '🪖', opis: 'demobilizuje 25% piechoty i oddaje ci na stałe 25% każdego typu sprzętu; na 8 tur twoje wojska mają +10% siły, a on traci premię obrońcy przeciw tobie; stawiasz też u niego bazę wojskową na stałe' },
     gwarancja:   { nazwa: 'Gwarancja nieagresji', ikona: '🛡️', opis: 'oddaje ci na stałe 20% swoich firm i fabryk, a ty przez 12 tur go nie zaatakujesz (pakt o nieagresji)' },
     embargo:     { nazwa: 'Embargo', ikona: '⛔', opis: 'przez 8 tur nie handluje ze wskazanym przez ciebie państwem (kontrakty wygasają, nowych nie podpisze)' }
   };
@@ -1343,6 +1343,8 @@
       const o = (typ === 'l' ? 30 : typ === 'm' ? 20 : 10) + (P.stolica === x ? 0 : 5) + (stan.t[x].r === zw ? 3 : 0);
       if (o > ocena || (o === ocena && x < najl.cel)) { ocena = o; najl = { z: t, cel: x, typ }; }
     }
+    // natarcie z bazy wojskowej: ziemia wroga obok kraju, w którym stoi baza
+    if (!najl && stan.bazyL) for (const k of Z.gospodarzeBaz(stan, zw)) if (k !== prz) for (const t of Z.terytoriaNarodu(stan, k)) for (const [x, typ] of Object.entries(Z.sasiedzi(stan, t))) if (typ === 'l' && stan.t[x].w === prz && (!najl || x < najl.cel)) najl = { z: t, cel: x, typ, baza: k };
     return najl;
   };
   // Lista okupacji frontowych do narysowania na mapie: kto, komu, które terytorium, skąd idzie natarcie, jaka część zajęta
@@ -1535,7 +1537,7 @@
   function mocObiektu(N, o) {
     if (nieDziala(N, o)) return 0;
     const P = Z.ZASADY.rozbudowa.zyski, p = P[o.poz || 1] || P[1];
-    const e = N.go && N.go.prad < 1 && Z.ZASADY.finanse.prad.bierze[o.typ] ? N.go.prad : 1;   // brak prądu: słabsza praca (js/gospodarka.js)
+    const e = (N.go && N.go.prad < 1 && Z.ZASADY.finanse.prad.bierze[o.typ] ? N.go.prad : 1) * (o.op === undefined ? 1 : o.op);   // brak prądu (js/gospodarka.js), opór na zajętej ziemi (js/wojna.js)
     return (o.fuz ? (p + (P[o.fuz.p] || P[1])) * Z.mnoznikFuzji(o) : p) * e;
   }
   Z.mocObiektu = (stan, n, o) => mocObiektu(stan.narody[n], o);
@@ -1760,17 +1762,17 @@
   Z.silaWojska = function (stan, n, front, wrog) {
     const wagi = Z.ZASADY.front[front || 'ogolna'];
     return Z.WOJSKA.reduce((s, k) => s + (wagi[k] || 0) * Z.silaRodzaju(stan, n, k, wrog, front) * (k === 'lotnictwo' && front === 'morze' ? Z.zasiegLotnictwa(stan, n) : 1), 0)
-      * (1 + Z.ZASADY.koncesje.bazy * Z.bazy(stan, n)) * (1 + perk(stan.narody[n], 'sila'));   // bazy z koncesji wojskowych; ustawy, budżet, minister obrony
+      * (1 + Z.ZASADY.koncesje.bazy * Z.bazy(stan, n)) * (1 + perk(stan.narody[n], 'sila')) * (Z.mnoznikSily ? Z.mnoznikSily(stan, n) : 1);   // bazy z koncesji wojskowych; ustawy, budżet, minister obrony
   };
   Z.frontLadowy = function (stan, a, b) {
     for (const t of Z.terytoriaNarodu(stan, a)) for (const [x, typ] of Object.entries(Z.sasiedzi(stan, t))) if (typ === 'l' && stan.t[x].w === b) return true;
-    return false;
+    return !!stan.bazyL && Z.frontZBazy(stan, a, b);   // baza wojskowa w kraju obok wroga (js/wojna.js)
   };
   Z.rodzajFrontu = (stan, a, b) => (Z.frontLadowy(stan, a, b) ? 'lad' : 'morze');
   // Siła na jednym froncie: własna (dzielona między wojny) + sojusznicy walczący z tym samym wrogiem
   Z.silaNaFroncie = function (stan, n, wrog) {
     const front = Z.rodzajFrontu(stan, n, wrog);
-    const wlasna = x => Z.silaWojska(stan, x, front, wrog) / Math.sqrt(Math.max(1, Z.wrogowie(stan, x).length));
+    const wlasna = x => Z.silaWojska(stan, x, front, wrog) / Math.sqrt(Math.max(1, Z.wrogowie(stan, x).length)) * (Z.mnoznikFrontu ? Z.mnoznikFrontu(stan, x, wrog) : 1);   // generałowie, zaopatrzenie, bazy (js/wojna.js)
     let s = wlasna(n);
     for (const x of Z.wrogowie(stan, wrog)) if (x !== n && Z.wSojuszu(stan, x, n)) s += wlasna(x) * Z.ZASADY.wojna.sojusznik;
     // sojusznicy, którzy pomagają napadniętemu bez wypowiadania wojny
@@ -2044,7 +2046,7 @@
   // wyczerpanie natarcia: im głębiej front wszedł na teren wroga, tym słabiej naciera strona, która go przesunęła
   Z.wyczerpanie = (stan, n, x) => 1 - Z.ZASADY.pozycyjna.wyczerpanie * Math.max(0, Math.min(100, Z.postep(stan, n, x))) / 100;
   // siła, z jaką n naciera na x (działania lądowe): siła na froncie × wyczerpanie × premia za postawę „natarcie”
-  Z.silaNatarcia = (stan, n, x) => Z.silaNaFroncie(stan, n, x) * Z.wyczerpanie(stan, n, x) * (Z.postawa(stan, n, x) === 'natarcie' ? Z.ZASADY.pozycyjna.natarcie : 1);
+  Z.silaNatarcia = (stan, n, x) => Z.silaNaFroncie(stan, n, x) * Z.wyczerpanie(stan, n, x) * (Z.postawa(stan, n, x) === 'natarcie' ? Z.ZASADY.pozycyjna.natarcie : 1) * (1 - (Z.karaPogody ? Z.karaPogody(stan, n, x, 'natarcie') : 0));
   // siła, z jaką n broni się przed działaniem x: siła na froncie × premia obrońcy × postawa „obrona” × fortyfikacje przy froncie
   Z.silaObrony = (stan, n, x) => Z.silaNaFroncie(stan, n, x) * Z.premiaObroncy(stan, n, x) * (Z.postawa(stan, n, x) === 'obrona' ? Z.ZASADY.pozycyjna.obrona : 1) * (1 + Z.bonusUmocnien(stan, n, x));
   // spodziewany ruch frontu na koniec tury z punktu widzenia n (bez losu)
@@ -2054,17 +2056,26 @@
     const r = ruchFrontu(stan, w, 1, 1);
     return Math.round(w.a === n ? r : -r);
   };
-  function ruchFrontu(stan, w, la, lb) {
+  // ruch na każdym z trzech kierunków (dodatni = na korzyść strony a; null = kierunek już przełamany)
+  function ruchyFrontu(stan, w, la, lb) {
     const W = Z.ZASADY.wojna, P = Z.ZASADY.pozycyjna, mn = p => (p === 'natarcie' ? P.natarcie : p === 'obrona' ? P.obrona : 1);
     const pa = w.pa || 'rownowaga', pb = w.pb || 'rownowaga';
     const A = Z.silaNaFroncie(stan, w.a, w.b) * Z.wyczerpanie(stan, w.a, w.b) * mn(pa) * (1 + Z.bonusUmocnien(stan, w.a, w.b)) * la;
     const B = Z.silaNaFroncie(stan, w.b, w.a) * Z.premiaObroncy(stan, w.b, w.a) * Z.wyczerpanie(stan, w.b, w.a) * mn(pb) * (1 + Z.bonusUmocnien(stan, w.b, w.a)) * lb;
-    if (!(A + B > 0)) return 0;
-    let ruch = (A / (A + B) - 0.5) * W.tempo;
-    if ((ruch > 0 && pa === 'obrona') || (ruch < 0 && pb === 'obrona')) ruch = 0;   // kto się broni, ten nie idzie naprzód
-    if (ruch) ruch *= ruch > 0 ? Z.przerzut(stan, w.a, w.b) : Z.przerzut(stan, w.b, w.a);   // przez morze – tylko z okrętami desantowymi
-    return ruch;
+    if (!(A + B > 0)) return [0, 0, 0];
+    const tempo = W.tempo * (1 - (Z.pogodaFrontu ? Z.pogodaFrontu(stan, w) : 0));
+    const licz = (x, y) => {
+      let ruch = (x / (x + y) - 0.5) * tempo;
+      if ((ruch > 0 && pa === 'obrona') || (ruch < 0 && pb === 'obrona')) ruch = 0;   // kto się broni, ten nie idzie naprzód
+      if (ruch) ruch *= ruch > 0 ? Z.przerzut(stan, w.a, w.b) : Z.przerzut(stan, w.b, w.a);   // przez morze – tylko z okrętami desantowymi
+      return ruch;
+    };
+    const K = Z.mnoznikiKierunkow && Z.mnoznikiKierunkow(stan, w);   // podział wojsk na kierunki (js/wojna.js); bez niego cały front rusza się tak samo
+    if (!K) { const r = licz(A, B); return [r, r, r]; }
+    return K.map(k => (k ? licz(A * k[0], B * k[1]) : null));
   }
+  // średni ruch całego frontu
+  function ruchFrontu(stan, w, la, lb) { const r = ruchyFrontu(stan, w, la, lb).filter(x => x !== null); return r.length ? r.reduce((a, x) => a + x, 0) / r.length : 0; }
   // szturm lądowy (ofensywa, uderzenie pancerne, kontratak) – zapamiętany do okna wojny
   function szturm(stan, w, n) { w['s' + stronaWojny(w, n)] = stan.runda; }
   // odstraszanie: okręty z rakietami jądrowymi (pancerniki w 1936) – tyle razy silniej wyglądasz w oczach grożącego
@@ -2204,9 +2215,9 @@
     for (const t of Z.terytoriaNarodu(stan, n)) for (const x in Z.sasiedzi(stan, t)) { const w = stan.t[x].w; if (w !== n) s.add(w); }
     return [...s];
   };
-  Z.styk = function (stan, a, b) {
+  Z.styk = function (stan, a, b, bezBaz) {
     for (const t of Z.terytoriaNarodu(stan, a)) for (const x in Z.sasiedzi(stan, t)) if (stan.t[x].w === b) return true;
-    return false;
+    return !bezBaz && !!stan.bazyL && Z.wWojnie(stan, a, b) && Z.frontZBazy(stan, a, b);
   };
 
   // ---- Ceny i koszty --------------------------------------------------------------
@@ -2711,7 +2722,7 @@
     const T = Z.ZASADY.zbrojenia.techOperacje * (Z.techWojska(stan.narody[n]) - Z.techWojska(stan.narody[cel]));
     if (rodzaj === 'uderzenie') return ogr(0.6 + T, 0.15, 0.9);
     const lot = Z.silaRodzaju(stan, n, 'lotnictwo', cel);
-    return ogr(0.55 + T + 0.12 * Math.log2((lot + 0.1) / (Z.obronaPowietrzna(stan, cel) + 0.1)), 0.15, 0.9);
+    return ogr(0.55 + T - (Z.karaPogody ? Z.karaPogody(stan, n, cel, 'lot') : 0) + 0.12 * Math.log2((lot + 0.1) / (Z.obronaPowietrzna(stan, cel) + 0.1)), 0.15, 0.9);
   };
   // operacje specjalne: szansa zależy od przewagi w tym rodzaju wojsk, który je wykonuje
   Z.szansaSpecjalnej = function (stan, n, cel, rodzaj) {
@@ -4514,7 +4525,7 @@
         szturm(stan, w, n);
         polegli(N, 0.4 * (1 - r)); polegli(C, 0.4 * r);
         const sm = stracSprzet(stan, n, null, 0.06 * (1 - r), A.wym.typy), sw = stracSprzet(stan, cel, 'wojsko', 0.04 * r);
-        w.postep = zaokr(w.postep + (w.a === n ? ruch : -ruch));
+        przesun(stan, w, n, ruch, a.k);
         const tekst = `Ofensywa przeciw: ${C.nazwa} – ${ruch > 0 ? `front przesuwa się naprzód (+${ruch})` : ruch < 0 ? `natarcie odparte, front cofa się (${ruch})` : 'front stoi w miejscu'}${sm ? `; tracisz: ${sm}` : ''}${sw ? `; wróg traci: ${sw}` : ''}`;
         wpis(stan, `⚔ ${N.nazwa}: ${tekst}.`, 'wojna', [n, cel]);
         if (w.postep >= 100) zdobycz(stan, w, w.a, w.b); else if (w.postep <= -100) zdobycz(stan, w, w.b, w.a);
@@ -4538,7 +4549,7 @@
           else { ruch = -8; polegli(N, 0.6); const sm = stracSprzet(stan, n, null, 0.1, ['abrams']); opis = `natarcie załamało się – front −8, tracisz 30 tys. żołnierzy${sm ? ' i ' + sm : ''}`; }
         } else if (A.rodzaj) {
           const x = Z.silaRodzajuNaFroncie(stan, n, cel, A.rodzaj) * traf(), y = Z.silaRodzajuNaFroncie(stan, cel, n, A.rodzaj) * traf(), u = x + y > 0 ? x / (x + y) : 0.5;
-          ruch = Math.round(ogr((u - 0.4) * 50, -10, 20));
+          ruch = Math.round(ogr((u - 0.4) * 50, -10, 20) * (1 - (Z.karaPogody ? Z.karaPogody(stan, n, cel, A.rodzaj === 'flota' ? 'morze' : 'lot') : 0)));
           const sm = stracSprzet(stan, n, A.rodzaj, 0.08 * (1 - u)), sw = stracSprzet(stan, cel, A.rodzaj, 0.08 * u);
           opis = `${ruch > 0 ? `przewaga – front +${ruch}` : ruch < 0 ? `wróg górą – front ${ruch}` : 'bez rozstrzygnięcia'}; straty: ty – ${sm || 'brak'}, wróg – ${sw || 'brak'}`;
         } else if (a.rodzaj === 'kontratak') {
@@ -4548,7 +4559,7 @@
           polegli(N, 0.3 * (1 - r)); polegli(C, 0.3 * r);
           opis = ruch > 0 ? `odzyskujesz teren – front +${Math.round(ruch)}` : 'kontratak odparty, front stoi w miejscu';
         }
-        w.postep = zaokr(w.postep + (w.a === n ? ruch : -ruch));
+        przesun(stan, w, n, ruch, a.k);
         const tekst = `${A.nazwa} przeciw: ${C.nazwa} – ${opis}`;
         wpis(stan, `${A.ikona} ${N.nazwa}: ${tekst}.`, 'wojna', [n, cel]);
         if (w.postep >= 100) zdobycz(stan, w, w.a, w.b); else if (w.postep <= -100) zdobycz(stan, w, w.b, w.a);
@@ -4564,6 +4575,7 @@
         const strata = co ? 0 : zaokr(Math.max(0, C.skarb) * 0.05);
         if (strata) C.skarb = zaokr(C.skarb - strata);
         dodajUlamek(C, 'stabilnosc', -0.2);
+        if (Z.poNalocie) Z.poNalocie(stan, n, cel);   // przecięte zaopatrzenie frontu
         skutek = co ? `zniszczono: ${co}` : `zniszczenia na zapleczu – straty ${Z.kasa(strata)}`;
       } else if (udana) {
         polegli(C, 0.5);
@@ -5481,7 +5493,7 @@
       if (Z.wSojuszu(stan, cel, dane.cel) || Z.zalezne(stan, cel, dane.cel)) return { ok: false, blad: `${D.nazwa} to sojusznik albo państwo zależne od: ${C.nazwa}.` };
     }
     if (typ === 'wspolny' && Z.pakt(stan, cel, dane.cel)) return { ok: false, blad: `${C.nazwa} ma pakt o nieagresji z: ${stan.narody[dane.cel].nazwa}.` };
-    if (typ !== 'pokoj' && typ !== 'sojusz' && typ !== 'szantaz' && Z.wWojnie(stan, n, cel)) return { ok: false, blad: 'Trwa wojna – najpierw pokój.' };
+    if (typ !== 'pokoj' && typ !== 'sojusz' && typ !== 'szantaz' && typ !== 'konf' && Z.wWojnie(stan, n, cel)) return { ok: false, blad: 'Trwa wojna – najpierw pokój.' };
     const p = Object.assign({ id: stan.nastepneId++, od: n, do: cel, r: stan.runda }, dane);
     if (typ === 'umowa') { p.typ = 'oferta'; p.daje = []; p.chce = []; p.umowa = true; p.prosta = true; }
     if (p.typ === 'oferta') { const b = Z.sprawdzOferte(stan, p); if (b) return { ok: false, blad: b }; }
@@ -5682,6 +5694,7 @@
     // przyjęte ultimatum: świat (poza sojusznikami żądającego) patrzy na to źle
     for (const x of Object.keys(stan.narody)) if (x !== n && x !== cel && stan.narody[x].zyje && !Z.wSojuszu(stan, n, x)) Z.zmienRelacje(stan, n, x, -R.przyjete);
     N.licz.koncesje = (N.licz.koncesje || 0) + 1;
+    hak('koncesja', stan, n, cel, rodzaj);
     if (wazne(stan, n, cel)) wpis(stan, `📜 ${C.nazwa} ustępuje przed groźbą – ${K.nazwa.toLowerCase()} dla: ${N.nazwa} (${skutek}).`, 'wazne', [n, cel]);
   }
   // Finansowanie opozycji – rozliczane na początku tury państwa, które płaci
@@ -5770,12 +5783,15 @@
   }
 
   // ---- Wojny: co rundę przesuwa się front, przy 100 punktach pada terytorium -----
+  // działanie wojenne przesuwa front; k = kierunek 0–2 (bez niego cały front) – js/wojna.js
+  function przesun(stan, w, n, ruch, k) { w.postep = zaokr(w.postep + (w.a === n ? ruch : -ruch)); if (Z.poAtaku) Z.poAtaku(stan, w, n, ruch, k); }
   function rozstrzygnijWojny(stan) {
     const W = Z.ZASADY.wojna;
     for (const w of stan.wojny.slice()) {
       if (!stan.wojny.includes(w)) continue;
       const P = Z.ZASADY.pozycyjna;
-      w.postep = zaokr(w.postep + ruchFrontu(stan, w, 1 - W.los + 2 * W.los * los(stan), 1 - W.los + 2 * W.los * los(stan)));
+      const ruchy = ruchyFrontu(stan, w, 1 - W.los + 2 * W.los * los(stan), 1 - W.los + 2 * W.los * los(stan));
+      if (Z.przesunFront) Z.przesunFront(stan, w, ruchy); else w.postep = zaokr(w.postep + (ruchy[0] || 0));
       // postawy: natarcie kosztuje żołnierzy
       for (const k of ['a', 'b']) if ((w['p' + k] || 'rownowaga') === 'natarcie') polegli(stan.narody[w[k]], P.straty);
       if (w.postep >= 100) zdobycz(stan, w, w.a, w.b);
@@ -5796,6 +5812,7 @@
     w.postep = 0;   // nowa linia frontu
     // terytorium przegranego przy granicy zwycięzcy: najpierw lądem, stolica na końcu (to samo, które było okupowane w miarę postępów frontu)
     const c = Z.celFrontu(stan, zw, prz), najl = c ? c.cel : null;
+    if (!najl && Z.stracBaze && Z.stracBaze(stan, w, zw, prz)) return;   // walczyła tylko obca baza: przepada baza, nie państwo
     if (!najl) {
       const kw = zaokr(P.skarb * Z.ZASADY.wojna.kontrybucja);
       P.skarb = zaokr(P.skarb - kw); ZW.skarb = zaokr(ZW.skarb + kw);
@@ -5822,6 +5839,7 @@
     przejmijKopalnieZag(stan, t, nowy);
     stracBudynki(stan, stary, t, nowy);
     budynkiDoMiast(stan, t);
+    hak('ziemia', stan, t, stary, nowy);
     // kontrybucja: część skarbca pokonanego
     const kw = zaokr(S.skarb * Z.ZASADY.lupy.skarb);
     if (kw > 0) { S.skarb = zaokr(S.skarb - kw); stan.narody[nowy].skarb = zaokr(stan.narody[nowy].skarb + kw); wpis(stan, `${stan.narody[nowy].nazwa} bierze kontrybucję od: ${S.nazwa} – ${Z.kasa(kw)}.`, 'wojna', [nowy, stary]); }
@@ -6292,8 +6310,8 @@
   };
 
   // wnętrze zasad dla plików z walką o wpływy (js/wplywy*.js); hak(nazwa, …) uruchamia to, co te pliki dopisały do Z.haki
-  Z.haki = { runda: [], tura: [], poczatek: [], akcja: [], wygaslKontrakt: [], poparcie: [], wojna: [], upadek: [], przewrot: [], satelita: [], dochod: [], mnoznikPodatkow: [], cenaKontraktu: [], kopalnia: [], uderzenie: [], apokalipsa: [], zadanie: [], propozycja: {} };
-  Z.wew = { AKCJE, NAZWY_PROP, los, wybierz, zaokr, ogr, lb, klucz, calk, wpis, zaplac, niestac, doplata, dodajUlamek, dodajSurowiec, dodajSprzet, dodajObiekt, zniszczBudynek, synchronizuj, wazne, zywy, propozycja, wypowiedzWojne, ustanowSatelite, opuscSojusze, odparty, stracSprzet, przeliczFronty, zdarzenie, nieDziala, naTure, zdejmijBudynek };
+  Z.haki = { runda: [], tura: [], poczatek: [], akcja: [], wygaslKontrakt: [], poparcie: [], wojna: [], upadek: [], przewrot: [], satelita: [], dochod: [], mnoznikPodatkow: [], cenaKontraktu: [], kopalnia: [], uderzenie: [], ziemia: [], koncesja: [], apokalipsa: [], zadanie: [], propozycja: {} };
+  Z.wew = { AKCJE, NAZWY_PROP, los, wybierz, zaokr, ogr, lb, klucz, calk, wpis, zaplac, niestac, doplata, dodajUlamek, dodajSurowiec, dodajSprzet, dodajObiekt, zniszczBudynek, synchronizuj, wazne, zywy, propozycja, wypowiedzWojne, ustanowSatelite, opuscSojusze, odparty, stracSprzet, przeliczFronty, zdarzenie, nieDziala, naTure, zdejmijBudynek, polegli, zmienWlasciciela, rozstrzygnijWojny };
   global.Mocarstwa = Z;
   if (typeof module !== 'undefined') module.exports = Z;
 })(typeof window !== 'undefined' ? window : globalThis);

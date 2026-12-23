@@ -1180,7 +1180,20 @@ kbd { display: inline-block; min-width: 24px; padding: 2px 6px; margin-right: 6p
 .go-lista { display: grid; gap: 3px; align-content: start; padding: 9px 12px; border: 1px solid var(--border); border-radius: 12px; font-size: 13px; } .go-lista > div { display: flex; justify-content: space-between; gap: 8px; } .go-lista small { color: var(--muted); }
 .go-moje td { background: #5fb88314; }
 .tabela-przewin { overflow-x: auto; }
+/* okno „Dowództwo” i kierunki frontu */
+.wo-front { padding: 8px 12px 10px; border: 1px solid var(--border); border-radius: 12px; background: var(--panel-2); font-size: 13px; }
+.wo-kierunki { display: grid; gap: 6px; margin-top: 8px; }
+.wo-kierunki > div { display: grid; grid-template-columns: 84px minmax(60px, 1fr) 82px auto 76px; gap: 12px; align-items: center; }
+.wo-kierunki > div > b:nth-of-type(2) { text-align: right; }
+.wo-kierunki .przelamany { opacity: .7; }
+.wo-udzial { display: inline-flex; align-items: center; gap: 6px; } .wo-udzial > span { min-width: 38px; text-align: center; font-weight: 700; } .wo-udzial button { min-width: 32px; padding: 4px 0; }
+.wo-paski { display: grid; gap: 8px; margin: 8px 0; font-size: 13px; } .wo-paski > div { display: grid; grid-template-columns: 110px minmax(60px, 1fr) 32px 90px minmax(0, 190px); gap: 10px; align-items: center; } .wo-paski b { text-align: right; }
+.wo-opor { display: grid; grid-template-columns: auto minmax(40px, 1fr) auto; gap: 8px; align-items: center; width: 100%; }
+.wo-ziemie { grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); }
+.kr-karta > .rzad { margin: 0; flex-wrap: wrap; } .kr-karta select { max-width: 100%; }
 @media (max-width: 620px) {
+  .wo-kierunki > div { grid-template-columns: minmax(0, 1fr) auto; gap: 4px 10px; padding-bottom: 6px; border-bottom: 1px solid var(--border); } .wo-kierunki .skala-frontu { grid-column: 1 / -1; margin: 4px 0; } .wo-kierunki small { text-align: right; }
+  .wo-paski > div { grid-template-columns: 100px minmax(40px, 1fr) 30px; } .wo-paski small { grid-column: 1 / -1; } .wo-ziemie { grid-template-columns: minmax(0, 1fr); }
   .kr-poziomy { grid-template-columns: minmax(0, 1fr); } .kr-poziomy button { flex-direction: row; flex-wrap: wrap; }
   .kr-skladniki > div { grid-template-columns: minmax(0, 1fr); gap: 2px; } .kr-sondaz > div { grid-template-columns: minmax(0, 130px) minmax(0, 1fr) 46px; }
   .kr-grupy, .kr-karty { grid-template-columns: minmax(0, 1fr); }

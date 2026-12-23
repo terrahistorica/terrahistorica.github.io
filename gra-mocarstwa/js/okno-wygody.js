@@ -11,7 +11,7 @@
   // ---- Otwieranie okien z podpowiedzi: „co:argument”. Kolejne części gry dopisują WO.okna[co] = arg => … ----
   WO.okna = {
     sklep: a => P.sklep(a || undefined), karty: a => P.karty('rynek', a, null), dyplomacja: a => P.dyplomacja(a), wplywy: () => WO.lista(), zwyciestwo: a => WO.zwyciestwo(a || 'drogi'),
-    arsenal: a => WO.arsenal(a), wojna: a => P.wojna(a), wojsko: () => P.wojska(), ranking: () => P.ranking(), prognoza: () => WO.prognoza(), automaty: () => WO.automaty(), mapa: () => { zamknijOkno(); }, kraj: a => WO.krajOkno(a || 'przeglad'), gospodarka: a => WO.gospodarka(a || 'przeglad')
+    arsenal: a => WO.arsenal(a), wojna: a => P.wojna(a), wojsko: () => P.wojska(), ranking: () => P.ranking(), prognoza: () => WO.prognoza(), automaty: () => WO.automaty(), mapa: () => { zamknijOkno(); }, kraj: a => WO.krajOkno(a || 'przeglad'), gospodarka: a => WO.gospodarka(a || 'przeglad'), dowodztwo: a => WO.dowodztwo(a || 'armia')
   };
   WO.otworz = o => { const [co, a] = String(o).split(':'); if (WO.okna[co]) WO.okna[co](a); };
   const zwyc = WO.zwyciestwo;
@@ -151,7 +151,7 @@
   // ---- Skróty klawiszowe ----
   WO.SKROTY = [
     ['S', 'Sklep', () => P.sklep()], ['K', 'Kontrakty', () => P.karty(undefined, undefined, null)], ['W', 'Wojsko', () => P.wojska(), 'wojsko'], ['D', 'Dyplomacja', () => P.dyplomacja(), 'dyplomacja'], ['P', 'Wpływy', () => WO.lista(), 'wplywy'],
-    ['A', 'Arsenał', () => WO.arsenal(), 'arsenal'], ['U', 'Kraj', () => WO.krajOkno(), 'kraj'], ['G', 'Gospodarka', () => WO.gospodarka(), 'gospodarka'], ['R', 'Ranking', () => P.ranking(), 'ranking'], ['C', 'Zwycięstwo', () => WO.zwyciestwo('drogi')], ['T', 'Raport tury', () => P.raportTury(UI.ja)], ['F', 'Prognoza', () => WO.prognoza()], ['O', 'Porównanie państw', () => WO.porownanie()],
+    ['A', 'Arsenał', () => WO.arsenal(), 'arsenal'], ['U', 'Kraj', () => WO.krajOkno(), 'kraj'], ['G', 'Gospodarka', () => WO.gospodarka(), 'gospodarka'], ['H', 'Dowództwo', () => WO.dowodztwo(), 'wojsko'], ['R', 'Ranking', () => P.ranking(), 'ranking'], ['C', 'Zwycięstwo', () => WO.zwyciestwo('drogi')], ['T', 'Raport tury', () => P.raportTury(UI.ja)], ['F', 'Prognoza', () => WO.prognoza()], ['O', 'Porównanie państw', () => WO.porownanie()],
     ['Z', 'Cofnij ostatni ruch', () => P.cofnij()], ['E', 'Zakończ turę', () => P.koniecTury()], ['M', 'Menu', () => P.menuGry()]
   ];
   WO.skroty = function () {
