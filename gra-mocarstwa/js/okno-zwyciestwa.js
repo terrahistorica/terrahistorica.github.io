@@ -138,7 +138,7 @@
       ${Zk.html()}`, { klasa: 'szerokie wp-okno' });
     WO.obsluz(o, () => WO.zwyciestwo());
     o.querySelectorAll('[data-zzak]').forEach(b => b.onclick = () => WO.zwyciestwo(b.dataset.zzak));
-    o.querySelectorAll('[data-zw-okno]').forEach(b => b.onclick = () => (b.dataset.zwOkno === 'arsenal' ? WO.arsenal('zaglada') : WO.lista(b.dataset.zwOkno === 'blok' ? 'swiat' : undefined)));
+    o.querySelectorAll('[data-zw-okno]').forEach(b => b.onclick = () => (b.dataset.zwOkno === 'ekspansja' ? WO.ekspansja('moje') : b.dataset.zwOkno === 'arsenal' ? WO.arsenal('zaglada') : WO.lista(b.dataset.zwOkno === 'blok' ? 'swiat' : undefined)));
     if (Zk.obsluga) Zk.obsluga(o);
   };
   // przycisk w pasku u góry: najlepsza droga i jej postęp

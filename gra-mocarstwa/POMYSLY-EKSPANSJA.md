@@ -133,3 +133,14 @@ Praca: 8 partii bez stopów, po każdej testy i lokalny commit (bez push, wysył
 - Po upadku traktat już nie wraca: prowadzący w sektorze wydobywa surowce spod lodu, a o sektory można się spierać i walczyć.
 - Ląd na mapie jest ucięty na 84. równoleżniku, bo dalej na południe ta mapa bardzo rozciąga kształty.
 
+**Partia 8 (cyberprzestrzeń, tamy, pustynie, „Odkrywca”)**
+- Tamy i elektrownie na pustyniach są razem w jednym obszarze „Tamy i pustynie”. Tamy działają od 1945 (3 rzeki, w 1962 pięć, w 2026 siedem), pustynie tylko w 2026.
+- Budowa wymaga wpływów u gospodarza: 8%, 16% i 24% na kolejne poziomy. Gospodarzem jest zawsze mniejszy kraj.
+- Tama daje wpływy w kraju, w którym stoi, a zabiera je w krajach w dole rzeki. Umowa o wodzie kończy spór, ale tama daje wtedy o 15% mniej. Mocarstwo w dole rzeki może żądać wycofania.
+- Cyberprzestrzeń: sześć sieci w regionach świata (dają wpływy we wszystkich mniejszych krajach regionu) i trzy centra danych. Cyberatak wyłącza cudzą sieć na 3 tury.
+- „Odkrywca”: żeby mieć pierwsze miejsce w obszarze, trzeba prowadzić w sektorach o łącznej sile co najmniej 3 (w 1914, 1936 i 1945 co najmniej 5), a w małych obszarach w co najmniej połowie sektorów. Droga liczy się od tury 30, więc najwcześniej można nią wygrać ok. tury 35. Bez tych progów komputer wygrywał nią w 1936 już w 27. turze.
+- Komputer z celem „Odkrywca” płaci najpierw za ekspansję, zdobywa wpływy na Grenlandii i w jednym kraju z tamą albo pustynią, a potem skupia się na obszarach, w których najmniej mu brakuje do pierwszego miejsca.
+- Gdy ktoś jest blisko wygranej jako „Odkrywca”, komputery chętniej budują w jego obszarach i częściej żądają wycofania.
+- Korzyści ze wszystkich sektorów podniesione o 35% (jedna liczba w `js/ekspansja-dane.js`), a komputer buduje częściej niż na początku. W próbnych partiach najlepsi inwestorzy mieli z ekspansji zwykle 8–11% dochodu, w szczycie do 16%.
+- Dziesięć partii samych komputerów (po dwie w pięciu scenariuszach) skończyło się średnio w turze 46, a na tych samych losowaniach bez ekspansji w turze 49. Wygrywało siedem różnych dróg.
+

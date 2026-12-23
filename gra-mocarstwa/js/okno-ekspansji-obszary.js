@@ -89,5 +89,24 @@
   };
   X.karta.push((id, S, poz) => { if (!S.korSur) return ''; const s = UI.stan, ja = UI.ja, m = M.wydobycieAntarktydy(s, ja), k = E.moc[Math.max(1, poz)]; return m ? `<small>Spod lodu${m < 1 ? ' (po cichu)' : ''}</small><span class="kr-skutki">${X.korzysc({ sur: S.korSur }, k * m)}</span>` : `<small class="wyciszony">Pod lodem: ${Object.keys(S.korSur).map(x => esc(M.SUROWCE[x].nazwa.toLowerCase())).join(', ')}</small>`; });
 
+  // ---- Tamy i pustynie: gospodarz, wpływy, kraje w dole rzeki ----
+  X.grupy.budowy = X.grupy.cyber = X.grupy.oceany;
+  X.gora.budowy = () => `<div class="wp-cechy"><span>Potrzebne wpływy u gospodarza: ${E.budowy.wplywy.slice(1).map((x, i) => `poziom ${i + 1} <b>${x}%</b>`).join(', ')}</span></div>`;
+  X.karta.push((id, S) => {
+    if (!S.kraj) return ''; const s = UI.stan, ja = UI.ja, g = M.gospodarzSektora(s, id), zyje = narod(g).zyje, dol = M.krajeWDole(s, id), p = M.prowadzi(s, id), um = M.umowaOWodzie(s, id), T = E.budowy.tama;
+    return `<small>Gospodarz: <button class="maly" data-kraj-wp="${g}">${kto(g)}${zyje && g !== ja ? ` <b>${M.liczba(M.wplyw(s, g, ja), 0)}%</b>` : ''}</button></small>${dol.length ? `<small class="${dol.includes(ja) ? 'czerwony' : 'wyciszony'}">W dole rzeki: ${dol.map(kto).join(', ')}</small>` : ''}
+      ${S.tama && p ? (um ? '<small class="zielony">💧 Umowa o wodzie obowiązuje</small>' : p === ja && dol.length ? `<small class="czerwony">Spór o wodę: wpływy −${M.liczba(T.dol, 1)}% na turę</small>` + akcja(eks('woda', { s: id }), `Umowa o wodzie <small>${kasa(M.EKS.cena(s, ja, T.umowa))}</small>`, M.bladUmowyWody(s, ja, id)) + powod(M.bladUmowyWody(s, ja, id)) : '') : ''}`;
+  });
+
+  // ---- Cyberprzestrzeń ----
+  X.gora.cyber = () => { const s = UI.stan, ja = UI.ja, A = E.cyber.atak, moje = M.sektory(s, 'cyber').filter(id => M.SEKTORY[id].siec && M.prowadzi(s, id) === ja); return `<div class="wp-cechy"><span>Twoje sieci <b>${moje.length}</b> z ${M.sektory(s, 'cyber').filter(id => M.SEKTORY[id].siec).length}</span><span>Cyberatak: szansa <b>${Math.round(A.szansa * 100)}%</b>, wykrycie <b>${Math.round(A.wykrycie * 100)}%</b>, sieć stoi ${t(A.tury)}</span></div>`; };
+  X.karta.push((id, S) => {
+    if (S.o !== 'cyber') return ''; const s = UI.stan, ja = UI.ja, p = M.prowadzi(s, id), c = M.przeciety(s, id), b = p && p !== ja && !c && M.bladCyberataku(s, ja, id), ile = S.siec ? M.maleKraje(s).filter(k => M.region(s, k) === S.siec).length : 0;
+    return `${S.siec ? `<span class="kr-skutki"><span class="dobry">wpływy w regionie +${M.liczba(E.cyber.siec * E.moc[Math.max(1, p === ja ? M.poziomPlacowki(s, ja, id) : 1)], 2)}% (krajów: ${ile})</span></span>` : ''}${c ? `<small class="czerwony">💻 Nie działa po ataku, jeszcze ${t(c)}</small>` : ''}${p && p !== ja && !c ? akcja(eks('cyberatak', { s: id }), `Cyberatak <small>${kasa(M.EKS.cena(s, ja, E.cyber.atak.koszt))}</small>`, b, 'grozny') + powod(b) : ''}`;
+  });
+
+  // ---- droga „Odkrywca” w oknie „Zwycięstwo”: który obszar już masz ----
+  if (WO.drogaHtml) WO.drogaHtml.odkrywca = () => { const s = UI.stan, ja = UI.ja; return `<div class="wp-cechy">${M.obszary(s).map(o => { const O = M.OBSZARY[o], jest = M.obecnyWObszarze(s, ja, o), p = M.pierwszyWObszarze(s, o); return `<span class="${jest ? '' : 'wyciszony'}">${O.ikona} ${esc(O.nazwa)} ${jest ? '<b class="zielony">✔</b>' : '<b>–</b>'}${p === ja ? ' <b class="zloty">1. miejsce</b>' : ` <small>siła ${M.liczba((M.silyObszaru(s, o).find(x => x.n === ja) || { ile: 0 }).ile, 1)} / ${M.liczba(Math.max(M.minObszaru(s, o), (M.silyObszaru(s, o).filter(x => x.n !== ja)[0] || { ile: 0 }).ile), 1)}</small>`}</span>`; }).join('')}</div><button class="maly" data-zw-okno="ekspansja">🧭 Ekspansja</button>`; };
+
   X.po.push(o => o.querySelectorAll('[data-kraj-wp]').forEach(b => b.onclick = () => WO.kraj(b.dataset.krajWp)));
 });

@@ -166,6 +166,7 @@
   // ---- Komputer --------------------------------------------------------------------------------------------------------------------------------
   WP.gdyAI.push((AI, A0) => {
     const g0 = (stan, n, k) => A0.gust(stan, n, 'ek' + k);
+    X.ocena.push((stan, n, id, S) => (S.tylkoWyprawa ? (stan.eks.odkr[id] ? -0.9 : 0.5) : 0));   // liczy się pierwszy
     X.ocena.push((stan, n, id, S) => (S.o === 'arktyka' ? (Z.brzegArktyki(stan, n) ? 0.35 : -0.1) + (S.szlakN && Z.szlakPolnocny(stan).gosp !== n ? 0.15 : 0) : S.o === 'grenlandia' ? 0.1 + Z.wplyw(stan, Z.grenlandia(stan) || 'x', n) / 200 : 0));
     (X.ai = X.ai || []).push((stan, n, N, budzet) => {
       if (jestArktyka(stan)) {

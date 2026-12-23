@@ -24,6 +24,8 @@ Lista pomysłów, partii i decyzji: `POMYSLY-EKSPANSJA.md`. Silnik: `js/ekspansj
 - **Partia 5 – oceany i traktaty** (`js/ekspansja-oceany.js`): łowiska z zasobem ryb (`Z.zasobLowiska`), platformy, wiatraki, kable (`przetnij`), kopalnie dna, sztuczne wyspy, patrol floty (`N.eks.pat`), piraci (`stan.eks.pir`), losowe incydenty. Traktaty: `Z.TRAKTATY` (co obejmują i kiedy trwają), łamanie po cichu: `N.eks.cicho`; tematy głosowań mogą mieć warunek `gdy(stan)`.
 - **Partia 6 – kosmos** (`js/ekspansja-kosmos.js`, tylko 1962 i 2026): etapy „Wielkiego programu” otwierają satelity, stacje i Księżyc (działa też przy wyłączonej drodze). Satelity: `stan.eks.orb`, śmieci: `stan.eks.smi`, akcje `satelita`, `zestrzel`, `stacja` (dołączenie do cudzej), nagrody dla pierwszych: `stan.eks.pier`.
 - **Partia 7 – Antarktyda** (`js/ekspansja-antarktyda.js`, tylko 1962 i 2026): stacje badawcze w 8 sektorach, traktat z siłą 0–100 (`stan.eks.ant`, akcja `traktat`, `r: 'wzmocnij' | 'podwaz'`), surowce `korSur` po upadku traktatu albo po cichu. Kształt lądu na mapie: `scenariusze/antarktyda.js`, tworzy go `narzedzia/antarktyda.js`.
+- **Partia 8 – tamy, pustynie, cyberprzestrzeń, „Odkrywca”** (`js/ekspansja-lad.js`): tamy na wielkich rzekach od 1945, elektrownie słoneczne i sieci tylko w 2026. Pole `kraj` sektora = gospodarz (potrzebne wpływy), `dol` = kraje w dole rzeki, `siec` = region świata. Akcje `woda` (umowa o wodzie) i `cyberatak`. Droga `Z.DROGI.odkrywca`: `Z.obecnyWObszarze`, `Z.pierwszyWObszarze`, progi w `ZASADY.ekspansja.odkrywca` (`od` = pierwsza tura, od której się liczy; `min` = siła na pierwsze miejsce według epoki).
+- **Strojenie**: `Z.SILA_EKSPANSJI` w `js/ekspansja-dane.js` podnosi albo obniża korzyści ze wszystkich sektorów naraz.
 
 ## Walka o wpływy (23.12.2026)
 
@@ -264,6 +266,7 @@ Scenariusze 1914, 1936, 1945, 1962 i 2026 dają mapę i epokę. Każde państwo 
 | `js/ekspansja-oceany.js` | łowiska, kable, kopalnie dna, patrole, piraci, incydenty, traktaty |
 | `js/ekspansja-kosmos.js` | satelity, śmieci na orbicie, stacje, Księżyc, Mars |
 | `js/ekspansja-antarktyda.js`, `scenariusze/antarktyda.js` | stacje badawcze, traktat antarktyczny, kształt lądu |
+| `js/ekspansja-lad.js` | tamy, elektrownie na pustyniach, cyberprzestrzeń, droga „Odkrywca” |
 | `js/ekspansja-polnoc.js`, `scenariusze/grenlandia.js` | wyprawy polarne, Arktyka, Grenlandia jako osobny kraj |
 | `js/okno-ekspansji.js`, `js/okno-ekspansji-obszary.js`, `js/mapa-ekspansja.js` | okno „Ekspansja” i sektory na mapie |
 | `js/epoki.js` | **wydarzenia z datami, nazwy sprzętu i technologie dla 1914, 1945, 1962 i historycznego 1936** |

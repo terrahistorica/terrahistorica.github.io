@@ -18,7 +18,9 @@
     grenlandia: { nazwa: 'Grenlandia', ikona: '🏔️', od: 1945, temat: 'grenlandia', poziomy: ['', 'zwiad geologiczny', 'kopalnia', 'wielka kopalnia'] },
     oceany: { nazwa: 'Oceany', ikona: '🌊', od: 0, temat: 'oceany', poziomy: ['', 'platforma', 'pole naftowe', 'wielkie pole naftowe'], powody: ['Zderzenie statków', 'Zatrzymany statek i jego załoga', 'Wejście na cudze wody'] },
     kosmos: { nazwa: 'Kosmos', ikona: '🚀', od: 1960, temat: 'kosmos', poziomy: ['', 'lądownik', 'baza księżycowa', 'osada księżycowa'], powody: ['Spór o granicę strefy na Księżycu', 'Niebezpieczne zbliżenie statków'] },
-    antarktyda: { nazwa: 'Antarktyda', ikona: '🐧', od: 1960, temat: 'antarktyda', poziomy: ['', 'obóz badawczy', 'stacja badawcza', 'wielka stacja badawcza'], powody: ['Spór o granicę strefy na lodzie', 'Zatrzymany konwój z zaopatrzeniem'] }
+    antarktyda: { nazwa: 'Antarktyda', ikona: '🐧', od: 1960, temat: 'antarktyda', poziomy: ['', 'obóz badawczy', 'stacja badawcza', 'wielka stacja badawcza'], powody: ['Spór o granicę strefy na lodzie', 'Zatrzymany konwój z zaopatrzeniem'] },
+    budowy: { nazwa: 'Tamy i pustynie', ikona: '🏗️', od: 1945, temat: 'budowy', poziomy: ['', 'mała elektrownia słoneczna', 'elektrownia słoneczna', 'wielka elektrownia słoneczna'], powody: ['Spór o granicę budowy', 'Zatrzymani inżynierowie'] },
+    cyber: { nazwa: 'Cyberprzestrzeń', ikona: '💻', od: 2000, temat: 'cyber', poziomy: ['', 'węzeł sieci', 'sieć regionalna', 'wielka sieć'], powody: ['Podsłuch w cudzej sieci', 'Wyciek danych'] }
   };
 
   // Regiony mórz: rządzi ten, kto ma na wyspach akwenu najwięcej (suma poziomów baz)
@@ -33,8 +35,8 @@
     pacw: { nazwa: 'Wschodni Pacyfik', s: [8, -128], r: 44, szlaki: ['pacyfik'] }
   };
 
-  const wyspa = (nazwa, p, akw, x) => Object.assign({ o: 'wyspy', nazwa, p, akw, jeden: true, koszt: 1, kor: { mod: { podatki: 0.004, sila_flota: 0.01 } } }, x);
-  const bezludna = (nazwa, p, akw, x) => Object.assign({ o: 'wyspy', nazwa, p, akw, bezludna: true, sporna: true, miejsc: 3, koszt: 0.45, kor: { mod: { podatki: 0.004 }, sur: { zywnosc: 0.8 } } }, x);
+  const wyspa = (nazwa, p, akw, x) => Object.assign({ o: 'wyspy', nazwa, p, akw, jeden: true, koszt: 1, kor: { mod: { podatki: 0.008, sila_flota: 0.012 } } }, x);
+  const bezludna = (nazwa, p, akw, x) => Object.assign({ o: 'wyspy', nazwa, p, akw, bezludna: true, sporna: true, miejsc: 3, koszt: 0.45, kor: { mod: { podatki: 0.005 }, sur: { zywnosc: 0.8 } } }, x);
   Z.SEKTORY = {
     azory: wyspa('Azory', [38.6, -28], 'patl'),
     bermudy: wyspa('Bermudy', [32.3, -64.8], 'patl'),
@@ -99,7 +101,7 @@
   // Oceany: łowiska (łowią wszyscy obecni), platformy, wiatraki, kable, kopalnie dna; grupa = nagłówek w oknie
   const ocean = (grupa, nazwa, p, znak, kor, x) => Object.assign({ o: 'oceany', grupa, nazwa, p, znak, koszt: 1, kor }, x);
   const lowisko = (nazwa, p, ile) => ocean('Łowiska', nazwa, p, 'ryby', { sur: { zywnosc: ile } }, { lowisko: true, koszt: 0.6, poziomy: ['', 'kutry', 'flota rybacka', 'flota dalekomorska'] });
-  const kabel = (nazwa, p) => ocean('Kable podmorskie', nazwa, p, 'kabel', { mod: { podatki: 0.005, zwiad: 0.012 } }, { kabel: true, jeden: true, koszt: 1.1, poziomy: ['', 'stacja kablowa', 'węzeł kablowy', 'centrum kablowe'] });
+  const kabel = (nazwa, p) => ocean('Kable podmorskie', nazwa, p, 'kabel', { mod: { podatki: 0.012, zwiad: 0.012 } }, { kabel: true, jeden: true, koszt: 1.1, poziomy: ['', 'stacja kablowa', 'węzeł kablowy', 'centrum kablowe'] });
   const wiatr = (nazwa, p) => ocean('Wiatraki na morzu', nazwa, p, 'wiatr', { mod: { prad: 0.05, emisja: -0.02 } }, { od: 2000, koszt: 0.9, poziomy: ['', 'park wiatrowy', 'duży park wiatrowy', 'wielki park wiatrowy'] });
   const kopalnia = (nazwa, p, sur) => ocean('Kopalnie na dnie', nazwa, p, 'dno', { sur }, { od: 1960, dno: true, wyprawa: true, koszt: 1.3, poziomy: ['', 'odwiert próbny', 'kopalnia dna', 'wielka kopalnia dna'] });
   Object.assign(Z.SEKTORY, {
@@ -133,14 +135,14 @@
   const stacja = (nazwa, kor) => kosmos('Stacje orbitalne', nazwa, 'stacja', 2.4, kor, { stacja: true, jeden: true, bezSporu: true, badania: true, poziomy: ['', 'moduł', 'stacja orbitalna', 'wielka stacja'] });
   const ksiezyc = (nazwa, kor, x) => kosmos('Księżyc', nazwa, null, 2, kor, Object.assign({ ksiezyc: true, wyprawa: true, miejsc: 3 }, x));
   Object.assign(Z.SEKTORY, {
-    stacjaNiska: stacja('Niska orbita', { mod: { nauka: 0.07, podatki: 0.004 } }),
-    stacjaWysoka: stacja('Wysoka orbita', { mod: { nauka: 0.05, sila_lotnictwo: 0.02 } }),
-    stacjaPunkt: stacja('Orbita Księżyca', { mod: { nauka: 0.08 } }),
-    ksBiegun: ksiezyc('Biegun południowy', { mod: { nauka: 0.05, podatki: 0.006 }, sur: { paliwo: 0.5 } }),
+    stacjaNiska: stacja('Niska orbita', { mod: { nauka: 0.09, podatki: 0.012 } }),
+    stacjaWysoka: stacja('Wysoka orbita', { mod: { nauka: 0.07, sila_lotnictwo: 0.03, podatki: 0.006 } }),
+    stacjaPunkt: stacja('Orbita Księżyca', { mod: { nauka: 0.12, podatki: 0.006 } }),
+    ksBiegun: ksiezyc('Biegun południowy', { mod: { nauka: 0.06, podatki: 0.012 }, sur: { paliwo: 0.6 } }),
     ksSpokoj: ksiezyc('Morze Spokoju', { sur: { rzadkie: 1.2 } }),
     ksBurze: ksiezyc('Ocean Burz', { sur: { rzadkie: 0.7, kobalt: 0.7 } }),
     ksTyl: ksiezyc('Niewidoczna strona', { mod: { nauka: 0.07, zwiad: 0.01 } }, { badania: true }),
-    mars: kosmos('Mars', 'Wyprawa na Marsa', 'mars', 7, { mod: { nauka: 0.08, poparcie: 0.2, podatki: 0.01 } }, { mars: true, wyprawa: true, tylkoWyprawa: true, ryzyko: 2 })
+    mars: kosmos('Mars', 'Wyprawa na Marsa', 'mars', 7, { mod: { nauka: 0.1, poparcie: 0.3, podatki: 0.03 } }, { mars: true, wyprawa: true, tylkoWyprawa: true, ryzyko: 2 })
   });
   // Antarktyda: kor = badania (zawsze), korSur = surowce spod lodu (po upadku traktatu albo po cichu)
   const antarktyda = (nazwa, p, korSur, x) => Object.assign({ o: 'antarktyda', nazwa, p, znak: 'badania', wyprawa: true, badania: true, koszt: 1.1, ryzyko: 1.2, kor: { mod: { nauka: 0.04 } }, korSur }, x);
@@ -154,6 +156,40 @@
     antRoss: antarktyda('Morze Rossa', [-75.5, -175], { gaz: 1.6, ropa: 0.6 }),
     antByrd: antarktyda('Ziemia Marie Byrd', [-76.5, -120], { rzadkie: 0.5, kobalt: 0.5 }, { ryzyko: 1.6 })
   });
+  // Tamy (kraj = gospodarz, dol = kraje w dole rzeki; po dwa kody: 2026 i dawne scenariusze) i elektrownie słoneczne na pustyniach
+  const tama = (nazwa, p, kraj, dol) => ({ o: 'budowy', grupa: 'Tamy na wielkich rzekach', nazwa, p, kraj, dol, znak: 'tama', tama: true, jeden: true, koszt: 1.2, kor: { mod: { prad: 0.08, podatki: 0.01 } }, poziomy: ['', 'mała tama', 'tama', 'wielka tama'] });
+  const pustynia = (nazwa, p, ...kraj) => ({ o: 'budowy', grupa: 'Elektrownie słoneczne na pustyniach', nazwa, p, kraj, od: 2000, znak: 'slonce', miejsc: 3, koszt: 1, kor: { mod: { prad: 0.1, podatki: 0.006, emisja: -0.03 } } });
+  Object.assign(Z.SEKTORY, {
+    tamaNil: tama('Tama na Nilu', [10.6, 35.6], ['ETH', '530'], [['SDN', '625'], ['EGY', '651']]),
+    tamaMekong: tama('Tama na Mekongu', [19.6, 101.6], ['LAO', '812'], [['KHM', '811'], ['VNM', '817']]),
+    tamaParana: tama('Tama na Paranie', [-25.2, -55.2], ['PRY', '150'], [['ARG', '160']]),
+    tamaNiger: tama('Tama na Nigrze', [13.4, -6.2], ['MLI', '432'], [['NER', '436'], ['NGA', '475']]),
+    tamaZambezi: tama('Tama na Zambezi', [-16.2, 28.2], ['ZMB'], [['MOZ']]),
+    tamaAmu: tama('Tama na Amu-darii', [38.4, 69], ['TJK'], [['UZB'], ['TKM']]),
+    tamaHelmand: tama('Tama na Helmandzie', [32.6, 65], ['AFG', '700'], [['IRN', '630']]),
+    slSahara: pustynia('Sahara', [27.4, 3], 'DZA'),
+    slNamib: pustynia('Namib', [-23.4, 16], 'NAM'),
+    slArabia: pustynia('Rub al-Chali', [19.8, 55.4], 'OMN'),
+    slAtakama: pustynia('Atakama', [-23.6, -69], 'CHL'),
+    slGobi: pustynia('Gobi', [43.4, 104], 'MNG')
+  });
+  // Cyberprzestrzeń: sieć w regionie świata (siec = klucz z Z.REGIONY) daje wpływy w jego mniejszych krajach; serwerownie dla jednego mocarstwa
+  const siec = (nazwa, region) => ({ o: 'cyber', grupa: 'Sieci w regionach świata', nazwa, siec: region, znak: 'siec', koszt: 1.1, kor: { mod: { podatki: 0.008, zwiad: 0.012 } } });
+  const dane = (nazwa, p) => ({ o: 'cyber', grupa: 'Centra danych', nazwa, p, znak: 'serwer', jeden: true, koszt: 1.3, kor: { mod: { nauka: 0.05, podatki: 0.01, prad: -0.02 } }, poziomy: ['', 'serwerownia', 'centrum danych', 'wielkie centrum danych'] });
+  Object.assign(Z.SEKTORY, {
+    siecEuropa: siec('Sieć w Europie', 'europa'),
+    siecWschod: siec('Sieć na Bliskim Wschodzie', 'wschod'),
+    siecAfryka: siec('Sieć w Afryce', 'afryka'),
+    siecAzja: siec('Sieć w Azji', 'azja'),
+    siecPolnoc: siec('Sieć w Ameryce Północnej', 'polnoc'),
+    siecPoludnie: siec('Sieć w Ameryce Południowej', 'poludnie'),
+    daneIslandia: dane('Centrum danych na Islandii', [65.4, -18.4]),
+    daneSzwecja: dane('Centrum danych pod kołem podbiegunowym', [67, 20]),
+    daneSingapur: dane('Centrum danych w Singapurze', [1.4, 103.8])
+  });
+  // siła wszystkich korzyści naraz (jedna liczba do dostrajania całej ekspansji)
+  Z.SILA_EKSPANSJI = 1.35;
+  for (const S of Object.values(Z.SEKTORY)) for (const k of [S.kor && S.kor.mod, S.kor && S.kor.sur, S.korSur]) if (k) for (const x of Object.keys(k)) k[x] = Math.round(k[x] * Z.SILA_EKSPANSJI * 1000) / 1000;
   // prawdziwe bazy na start – tylko scenariusz „Historyczny 1936” (kod państwa → wyspy z poziomem)
   Z.BAZY_HISTORYCZNE = { '1936h': { 200: { bermudy: 1, falklandy: 1, wniebowstapienie: 1, helena: 1, diego: 1, andamany: 1 }, 2: { guam: 1, midway: 1, wake: 1 }, 740: { okinawa: 1, truk: 2 }, 220: { martynika: 1 }, 230: { baleary: 1 } } };
 })(typeof window !== 'undefined' ? window : globalThis);
