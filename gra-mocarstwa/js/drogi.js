@@ -17,7 +17,7 @@
   };
   const naz = (stan, n) => stan.narody[n].nazwa, prog = (stan, X) => X[stan.scenariusz === '1936' ? 1936 : 2026];
   const mocarstwa = stan => Object.keys(stan.narody).filter(n => stan.narody[n].zyje && Z.mocarstwo(stan, n));
-  const cena = (stan, n, k) => zaokr(k * Z.mnoznikCenBroni(stan, n)), poz = (N, k) => N.d[k] + ((N.ul || {})[k] || 0);
+  const cena = (stan, n, k) => zaokr(k * Z.mnoznikCenBroni(stan, n) * (stan.narody[n].trud || 1)), poz = (N, k) => N.d[k] + ((N.ul || {})[k] || 0);
   const wylaczona = (stan, id) => (Z.drogaWlaczona(stan, id) ? null : 'Ta droga jest wyłączona w tej partii.');
 
   // ---- Imperium: państwa podbite (co najmniej połowa ich ziem) i satelity -------------------------------------------

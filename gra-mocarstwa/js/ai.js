@@ -16,7 +16,11 @@
   // więc wystarczy mu mniejszy; zwykłe państwo kupuje większe partie na rynku krajowym
   const naSurowce = (stan, n) => (M.mocarstwo(stan, n) ? 4 : 8);
   // poziom trudności z początku gry: agresja komputera, chęć do sojuszy, wrogość wobec ludzi, wymagana przewaga, koalicje
-  const trud = stan => M.ZASADY.trudnosc[stan.trudnosc] || M.ZASADY.trudnosc.agresywny;
+  // zachowanie rywali z początku gry + poprawki poziomu trudności (Łatwy / Trudny, js/start.js)
+  const trud = stan => {
+    const T = M.ZASADY.trudnosc[stan.trudnosc] || M.ZASADY.trudnosc.agresywny, P = M.poziomGry(stan).rywale;
+    return P ? Object.assign({}, T, { agresja: T.agresja * P.agresja, czlowiek: Math.max(0, T.czlowiek + P.czlowiek), przewaga: T.przewaga + P.przewaga, koalicja: Math.max(0, T.koalicja + P.koalicja) }) : T;
+  };
   const ludzie = stan => Object.keys(stan.narody).filter(x => stan.narody[x].zyje && stan.narody[x].gracz === 'czlowiek');
 
   // ---- Odpowiedzi na propozycje ------------------------------------------------
@@ -1034,7 +1038,7 @@
       const moja = M.silaWojska(stan, n);
       let najl = null, ocena = 0;
       for (const x of M.sasiedniNarody(stan, n)) {
-        if (M.wSojuszu(stan, n, x) || M.wplyw(stan, x, n) >= 25) continue;   // kraj, w którym ma wpływy, woli zdobyć bez wojny
+        if (M.wSojuszu(stan, n, x) || M.wplyw(stan, x, n) >= 25 || M.ochronaStartu(stan, x)) continue;   // kraj, w którym ma wpływy, woli zdobyć bez wojny
         if (M.przerzut(stan, n, x) < 1) continue;   // przez morze nie zaczyna wojny bez okrętów desantowych
         const rel = M.relacja(stan, n, x), czl = stan.narody[x].gracz === 'czlowiek';
         if (rel > 20 + (czl ? 25 * T.czlowiek : 0) || (rel > -10 && agr < 0.2 && !przejmuje && !(czl && T.czlowiek >= 1))) continue;   // przy neutralnych relacjach atakują tylko państwa agresywne
@@ -1049,7 +1053,7 @@
     if (!pat && T.koalicja > 0 && !M.wrogowie(stan, n).length && N.d.wojsko >= 2 && N.d.stabilnosc > -2) {
       for (const h of ludzie(stan)) {
         const wr = M.wrogowie(stan, h);
-        if (h === n || !wr.length || M.wSojuszu(stan, n, h) || M.pakt(stan, n, h) || M.relacja(stan, n, h) >= 0) continue;
+        if (h === n || !wr.length || M.ochronaStartu(stan, h) || M.wSojuszu(stan, n, h) || M.pakt(stan, n, h) || M.relacja(stan, n, h) >= 0) continue;
         if (!wr.some(x => M.wSojuszu(stan, n, x) || M.relacja(stan, n, x) >= 0)) continue;
         if (M.silaWojska(stan, n) + wr.reduce((a, x) => a + M.silaWojska(stan, x), 0) < M.silaWojska(stan, h) * 0.9) continue;
         if (M.los(stan) < T.koalicja * 0.3) { wypowiedz(stan, n, h); break; }

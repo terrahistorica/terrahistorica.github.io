@@ -44,11 +44,13 @@ if (BLOK === null && !process.argv.includes('po-kolei')) {
 const G = (...p) => path.join(__dirname, '..', ...p);
 globalThis.window = globalThis;
 require(G('scenariusze', '2026.js')); require(G('scenariusze', '1936.js')); require(G('scenariusze', 'bonusy-stale.js')); require(G('scenariusze', 'eksport.js')); require(G('scenariusze', 'zloza.js')); require(G('scenariusze', 'ksztalty.js')); require(G('scenariusze', 'miasta.js'));
-const M = require(G('js', 'logika.js')); for (const p of ['wplywy', 'wplywy-kraje', 'wplywy-gospodarka', 'wplywy-polityka', 'wplywy-wojsko', 'wplywy-swiat', 'bronie', 'apokalipsa', 'zwyciestwo', 'drogi']) require(G('js', p + '.js')); require(G('js', 'ai.js')); require(G('js', 'ai-wplywy.js'));
+const M = require(G('js', 'logika.js')); for (const p of ['wplywy', 'wplywy-kraje', 'wplywy-gospodarka', 'wplywy-polityka', 'wplywy-wojsko', 'wplywy-swiat', 'bronie', 'apokalipsa', 'zwyciestwo', 'drogi', 'start']) require(G('js', p + '.js')); require(G('js', 'ai.js')); require(G('js', 'ai-wplywy.js'));
 const DLUGI = process.argv.includes('dlugi');
 // pokój na start (wojny dopiero od tury 4): testy pojedynczych zasad wypowiadają wojny w 1. turze, więc zasada jest wyłączona;
 // sprawdza ją sekcja 5, a partie komputerów (sekcja 7 i dalej) grają już z nią
 const POKOJ_START = M.ZASADY.pokojStart; M.ZASADY.pokojStart = 0;
+// i ochrona gracza na start (część 21)
+const OCHRONA_START = M.ZASADY.poziomy.sredni.ochrona; M.ZASADY.poziomy.sredni.ochrona = 0;
 // tak samo losowe wahania cen dostawców (±15%): w testach zasad ceny są stałe, a wahania sprawdza część 1a
 const WAHANIA = M.ZASADY.kontrakty.wahania; M.ZASADY.kontrakty.wahania = 0;
 // i ochrona prewencyjna: w testach zasad tarcza odpiera atak zawsze (szanse sprawdza część 1a)
@@ -2195,6 +2197,65 @@ if (czesc()) {
   { const k = M.nowaGra({ scenariusz: '1936', gracze: [], ziarno: 5, wylaczone: ['bankier', 'cien'] }), g = M.scen(k).grywalne; k.runda = 20; naTure(k, g[0]); ok('wyłączone drogi blokują kredyty i rząd cieni', /wyłączona/.test(akc(k, { typ: 'kredyt', cel: g[1] }, g[0]).blad) && /wyłączona/.test(akc(k, { typ: 'cien', cel: g[1] }, g[0]).blad) && !g.some(n => ['bankier', 'cien'].includes(M.celKomputera(k, n)))); }
 }
 
+naglowek('5r. Start i wygoda (rozwój, partia 1)');
+if (czesc()) {
+  const nowa = x => M.nowaGra(Object.assign({ scenariusz: '2026', gracze: ['POL'], ziarno: 7 }, x)), Pz = M.ZASADY.poziomy;
+  const [l, sr, t] = ['latwy', 'sredni', 'trudny'].map(poziom => nowa({ poziom }));
+  ok('bez wyboru poziom jest średni i nic nie zmienia', nowa({}).poziom === 'sredni' && JSON.stringify(nowa({}).narody.POL) === JSON.stringify(sr.narody.POL) && !sr.narody.POL.trud && !sr.narody.DEU.trud && nowa({ poziom: 'xx' }).poziom === 'sredni');
+  ok('łatwy i trudny: pieniądze i poparcie na start', l.narody.POL.skarb === sr.narody.POL.skarb * Pz.latwy.skarb && t.narody.POL.skarb === sr.narody.POL.skarb * Pz.trudny.skarb
+    && l.narody.POL.d.stabilnosc === sr.narody.POL.d.stabilnosc + 2 && t.narody.POL.d.stabilnosc === sr.narody.POL.d.stabilnosc - 2 && t.narody.FRA.d.stabilnosc === sr.narody.FRA.d.stabilnosc);
+  const start = poziom => { const s = nowa({ poziom }); M.akcja(s, 'POL', { typ: 'wybierzZestaw', i: 0 }); s.narody.POL.d.korupcja = s.narody.POL.d.stabilnosc = 0; delete s.narody.POL.wpM; return s; };   // to samo poparcie: ceny broni i wpływów rosną z dochodem
+  const [L, S, T] = ['latwy', 'sredni', 'trudny'].map(start), blisko = (a, b) => Math.abs(a - b) <= 0.02 * b + 0.11, malyKraj = M.maleKraje(S)[0];
+  const ceny = [s => M.kosztBudowy(s, 'POL', 'firma', 'budowa').pieniadze, s => M.kosztMiasta(s, 'POL', M.miasta(s, 'POL')[0].id).pieniadze, s => M.kosztZwiadu(s, 'POL', 'wojsko', 'DEU'), s => M.kosztBroni(s, 'POL', 'chem').pieniadze, s => M.cenaWplywu(s, 'POL', malyKraj, Object.keys(M.WPLYWY.akcje)[0], {}), s => M.kosztGlowicy(s, 'POL').pieniadze];
+  ok('wszystko jest o 15% droższe albo tańsze', ceny.every(f => blisko(f(T), f(S) * 1.15) && blisko(f(L), f(S) * 0.85)));
+  const kon = s => { const o = M.ofertyKontraktow(s, 'POL', 'ropa').filter(x => !x.odmowa)[0]; return M.cenaKontraktu(s, 'POL', o.od, 'ropa', 4); };
+  ok('kontrakty też, z wyjaśnieniem ceny', blisko(kon(T).cena, kon(S).cena * 1.15) && kon(T).czynniki.some(x => /poziom trudności \+15%/.test(x)) && !kon(S).czynniki.some(x => /trudno/.test(x)));
+  ok('na trudnym rywale płacą trochę mniej, a małe kraje bez zmian', T.narody.DEU.trud === Pz.trudny.rywaleCeny && !T.narody[malyKraj].trud);
+  // ochrona na start
+  const wl = Pz.sredni.ochrona; Pz.sredni.ochrona = OCHRONA_START;
+  const s = gra('POL', 7); Pz.sredni.ochrona = wl; const N = s.narody.POL;
+  naTure(s, 'DEU');
+  ok('ochrona na start: nikt nie wypowie wojny graczowi', M.ochronaStartu(s, 'POL') === OCHRONA_START && !M.akcja(s, 'DEU', { typ: 'wojna', cel: 'POL' }).ok && M.akcja(s, 'DEU', { typ: 'wojna', cel: 'CZE' }).ok && !M.ochronaStartu(s, 'DEU'));
+  s.runda = OCHRONA_START + 1; ok('po kilku turach ochrona mija', M.ochronaStartu(s, 'POL') === 0 && M.akcja(s, 'DEU', { typ: 'wojna', cel: 'POL' }).ok);
+  s.runda = 2; s.wojny = []; naTure(s, 'POL'); M.akcja(s, 'POL', { typ: 'wojna', cel: 'SVK' });
+  ok('własna wojna kończy ochronę od razu', M.ochronaStartu(s, 'POL') === 0 && N.raport.some(x => /ochrona na start się skończyła/.test(x)));
+}
+if (czesc()) {
+  const s = gra('POL', 7), N = s.narody.POL; bogaty(s, 'POL', 3000, 30); N.obiekty.forEach(o => { delete o.fuz; });
+  // prognoza
+  const p = M.podatki(s, 'POL'), z = M.zuzycie(s, 'POL').razem, w = M.wydobycie(s, 'POL'), F = M.prognoza(s, 'POL');
+  ok('prognoza: pieniądze rosną o dochód, surowce spadają o zużycie', F.length === 5 && Math.abs(F[0].skarb - N.skarb - (p.netto + p.dostaje + p.inne)) < 0.2 && Math.abs(F[1].sur.wegiel - Math.min(M.pojemnosc(s, 'POL'), 30 + (w.wegiel || 0) - z.wegiel) - (w.wegiel || 0) + z.wegiel) < 1.01);
+  N.sur.ropa = 0; ok('prognoza pokazuje brak surowca, a doradca o nim mówi', !!M.prognoza(s, 'POL')[0].brak.ropa && M.porady(s, 'POL')[0].id === 'brak:ropa' && M.porady(s, 'POL')[0].okno === 'karty:ropa');
+  const o = M.ofertyKontraktow(s, 'POL', 'ropa').filter(x => !x.odmowa && x.wolne >= 2).sort((a, b) => a.cena - b.cena)[0];
+  M.akcja(s, 'POL', { typ: 'kontrakt', od: o.od, s: 'ropa', ile: 1, tury: 4 }); const k = s.kontrakty.find(x => x.dla === 'POL' && x.s === 'ropa');
+  ok('prognoza liczy zapłatę za kontrakt', M.prognoza(s, 'POL')[0].kontrakty > 0 && M.prognoza(s, 'POL')[4].kontrakty === 0);
+  // automat odnawia
+  ok('automat można włączyć i wyłączyć', M.akcja(s, 'POL', { typ: 'automat', co: 'kontrakty', wl: true }).ok && N.auto.kontrakty && !M.akcja(s, 'POL', { typ: 'automat', co: 'xx' }).ok && !M.akcja(s, 'POL', { typ: 'automat', co: 'zapas', s: 'ropa', tury: 3 }).ok);
+  k.zostalo = 1; s.runda++; poczatekTury(s, 'POL');
+  const wygasl = !s.kontrakty.includes(k), czeka = (N.odnow || []).length === 1 && !M.kontraktyNarodu(s, 'POL').some(x => x.s === 'ropa');
+  s.runda++; poczatekTury(s, 'POL'); const n2 = M.kontraktyNarodu(s, 'POL').find(x => x.s === 'ropa');
+  ok('kontrakt odnawia się turę po ostatniej dostawie, ten sam dostawca i ilość', wygasl && czeka && n2 && n2.od === o.od && n2.ile === 1 && n2.zostalo >= 3 && N.raport.some(x => /odnowiony kontrakt/.test(x)));
+  M.akcja(s, 'POL', { typ: 'automat', co: 'zapas', s: 'gaz', tury: 6 }); N.sur.gaz = 1; s.runda++; poczatekTury(s, 'POL');
+  ok('automat zapasu sam podpisuje kontrakt', M.kontraktyNarodu(s, 'POL').some(x => x.s === 'gaz') && N.raport.some(x => /Automat: Gaz ziemny/.test(x)));
+  const ileG = M.kontraktyNarodu(s, 'POL').filter(x => x.s === 'gaz').length; s.runda++; poczatekTury(s, 'POL');
+  ok('ale nie w nieskończoność', M.kontraktyNarodu(s, 'POL').filter(x => x.s === 'gaz').length <= ileG + 1);
+  // hurt
+  bogaty(s, 'POL', 5000, 60); const poz = () => N.obiekty.filter(x => x.typ === 'firma').reduce((a, x) => a + x.poz, 0), przed = poz(), H = M.planHurtu(s, 'POL', 'firma'), kasa0 = N.skarb;
+  const wh = M.akcja(s, 'POL', { typ: 'rozbudujHurt', co: 'firma' });
+  ok('rozbudowa hurtem: wszystkie firmy o poziom, za zapowiedzianą cenę', wh.ok && poz() === przed + H.plan.length && H.plan.length >= 5 && Math.abs(kasa0 - N.skarb - H.koszt.pieniadze) < 0.2);
+  ok('drugi raz w tej turze już nie', !M.akcja(s, 'POL', { typ: 'rozbudujHurt', co: 'firma' }).ok && !M.akcja(s, 'POL', { typ: 'rozbudujHurt', co: 'xx' }).ok);
+  s.runda++; N.skarb = M.planHurtu(s, 'POL', 'firma', 2).koszt.pieniadze + 0.1; ok('hurt bierze tyle, na ile starcza', M.planHurtu(s, 'POL', 'firma').plan.length === 2);
+  // samouczek
+  const u = M.nowaGra({ scenariusz: '2026', gracze: ['POL'], ziarno: 7, prosty: true }), U = u.narody.POL; M.akcja(u, 'POL', { typ: 'wybierzZestaw', i: 0 }); M.dalej(u); u.wojny = []; M.przeliczFronty(u);
+  ok('tryb prosty chowa przyciski i odkrywa je z czasem', !M.widacPrzycisk(u, 'POL', 'arsenal') && !M.widacPrzycisk(u, 'POL', 'wplywy') && M.widacPrzycisk(u, 'POL', 'sklep') && (u.runda = 6, M.widacPrzycisk(u, 'POL', 'wplywy')) && !M.widacPrzycisk(u, 'POL', 'arsenal') && (u.runda = 1, true) && M.widacPrzycisk(s, 'POL', 'arsenal'));
+  bogaty(u, 'POL', 500, 30); const K1 = M.krokSamouczka(u, 'POL'), w1 = M.akcja(u, 'POL', { typ: 'buduj', budynek: 'firma', tryb: 'budowa' }), K2 = M.krokSamouczka(u, 'POL');
+  ok('samouczek: krok zaliczony, nagroda, następny dopiero w kolejnej turze', K1.nr === 1 && !K1.czeka && w1.ok && /zrobione/.test(w1.samouczek) && K2.nr === 2 && K2.czeka);
+  u.runda = 2; ok('w następnej turze czeka nowy krok', !M.krokSamouczka(u, 'POL').czeka);
+  ok('samouczek i tryb prosty da się wyłączyć', M.akcja(u, 'POL', { typ: 'samouczek', co: 'odkryj' }).ok && M.widacPrzycisk(u, 'POL', 'arsenal') && M.akcja(u, 'POL', { typ: 'samouczek', co: 'koniec' }).ok && !M.krokSamouczka(u, 'POL') && !M.krokSamouczka(s, 'POL'));
+  ok('każda porada ma tekst i okno', M.porady(s, 'POL').every(x => x.t && x.okno && Number.isFinite(x.w)));
+}
+
+// ---------------------------------------------------------------------------
 naglowek('6. Błędne dane nie psują gry');
 if (czesc()) {
   const s = gra('POL'); bogaty(s, 'POL', 500, 10);
@@ -2273,6 +2334,7 @@ naglowek('8. Losowe klikanie – trzech graczy robi przypadkowe (także bezsenso
       { typ: 'kredyt', cel }, { typ: 'kredyt', co: 'splac', id: los(((stan.kredyty || [])[0] ? [stan.kredyty[0].id, 'x'] : ['x'])) }, { typ: 'cien', cel }, { typ: 'cien', co: los(['czystka', 'xx']), cel },
       { typ: 'nagroda', i: los([0, 1, 9]), w: los(((stan.narody[n].nag || [])[0] || { opcje: ['xx'] }).opcje) }, { typ: 'program' }, { typ: 'sabotazProgramu', cel }, { typ: 'wybory', co: los(['kandyduj', 'obietnice', 'glos', 'xx']), na: los([cel, 'przeciw']) },
       { typ: 'apokalipsa', co: los(['start', 'schron', 'zaklady', 'dane', 'inspektorzy', 'xx'].concat(rnd() < 0.1 ? 'porzuc' : [])) }, { typ: 'rozbroj', cel: los(M.znaneApokalipsy(stan, n)) || cel, jak: los(['sabotaz', 'nalot', 'szukaj', 'xx']) },
+      { typ: 'automat', co: los(['kontrakty', 'zapas', 'xx']), wl: true, s: sur, tury: los([0, 2, 4, 6, 3]) }, { typ: 'rozbudujHurt', co: los(['firma', 'wszystko', 'xx']), ile: los([1, 3, undefined, NaN]) }, { typ: 'samouczek', co: los(['zobacz', 'odkryj', 'koniec', 'xx']) },
       { typ: 'bron', co: los(Object.keys(M.BRONIE).concat(Object.keys(M.OBRONA), 'rakiety', 'xx')) }, { typ: 'uderzenie', co: los(Object.keys(M.BRONIE).concat('xx')), cel: wrog.length ? los(wrog) : cel, miejsce: rnd() < 0.5 ? 'front' : String((los(M.miasta(stan, wrog.length ? los(wrog) : cel)) || {}).id) }, { typ: 'uderzenie', co: 'chem', cel: wrog[0], gdzie: los(['front', 'miasto', 'xx']) }, { typ: 'szantaz', cel, co: los(Object.keys(M.BRONIE)), zada: los(['kasa', 'kraj', 'pokoj', 'xx']), k: los(M.maleKraje(stan)) },
       { typ: 'glosuj', g: los(['za', 'przeciw', 'xx']) }, { typ: 'blok', co: los(['zaloz', 'opusc', 'zapros', 'xx']), cel }, { typ: 'podzial', cel: los(zywe), moj: los(M.maleKraje(stan)), twoj: los(M.maleKraje(stan)) }, { typ: 'prestiz', co: los(['wystawa', 'igrzyska', 'kosmos', 'xx']) },
       { typ: 'kryzysRuch', id: (los(M.kryzysy(stan)) || {}).id, co: los(['ustap', 'podbij', 'xx']) }, { typ: 'wymiana', cel, oddaje: los(M.krajeZWplywem(stan, n)), chce: los(M.maleKraje(stan)) }, { typ: 'wplyw', co: los(['minister', 'referendum']), cel: los(M.krajeZWplywem(stan, n)) || cel, m: los(['fin', 'obr', 'zag', 'zas']), o: los(['baza', 'sojusz', 'waluta']) },

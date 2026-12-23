@@ -101,7 +101,7 @@
     const b = Z.blokMocarstwa(stan, n);
     if (!Z.mocarstwo(stan, n)) return { ok: false, blad: 'Bloki tworzą tylko mocarstwa.' };
     if (a.co === 'zaloz') {
-      const c = zaokr(S.blok.koszt * Z.mnoznikCenWplywow(stan, n));
+      const c = zaokr(S.blok.koszt * Z.mnoznikCenWplywow(stan, n) * (stan.narody[n].trud || 1));
       if (b) return { ok: false, blad: 'Jesteś już w bloku.' };
       if (Z.bloki(stan).length >= S.blok.max) return { ok: false, blad: `Na świecie są już ${S.blok.max} bloki.` };
       if (N.skarb < c) return { ok: false, blad: `Za mało pieniędzy (potrzeba ${Z.kasa(c)}).` };
@@ -156,7 +156,7 @@
   // ---- Prestiż -----------------------------------------------------------------------------------------------------
   Z.PRESTIZ = { wystawa: { nazwa: 'Wystawa światowa', ikona: '🎪' }, igrzyska: { nazwa: 'Igrzyska', ikona: '🏅' }, kosmos: { nazwa: 'Lot w kosmos', ikona: '🚀' } };
   Z.nazwaPrestizu = (stan, co) => (co === 'kosmos' && stan.scenariusz === '1936' ? 'Lot dookoła świata' : Z.PRESTIZ[co].nazwa);
-  Z.cenaPrestizu = (stan, n, co) => zaokr(S.prestiz[co].koszt * Z.mnoznikCenWplywow(stan, n));
+  Z.cenaPrestizu = (stan, n, co) => zaokr(S.prestiz[co].koszt * Z.mnoznikCenWplywow(stan, n) * (stan.narody[n].trud || 1));
   Z.bladPrestizu = function (stan, n, co) {
     if (!Z.PRESTIZ[co]) return 'Nie ma takiego wydarzenia.';
     if (!Z.mocarstwo(stan, n)) return 'Tylko dla mocarstw.';
@@ -215,7 +215,7 @@
       let wydane = 0; const g = x => A.gust(stan, n, x + stan.runda), blok = Z.blokMocarstwa(stan, n);
       if (stan.wp && stan.wp.glos && !stan.wp.glos.g[n]) Z.akcja(stan, n, { typ: 'glosuj', g: zdanie(stan, n, stan.wp.glos) });
       for (const co of ['kosmos', 'igrzyska', 'wystawa']) { const c = Z.cenaPrestizu(stan, n, co); if (wydane + c <= N.skarb * 0.4 && g(co) < 0.12 && Z.akcja(stan, n, { typ: 'prestiz', co }).ok) { wydane += c; break; } }
-      if (!blok && stan.runda >= 6 && Z.strefa(stan, n).length >= 2 && g('blok') < 0.12) { const c = S.blok.koszt * Z.mnoznikCenWplywow(stan, n); if (wydane + c <= N.skarb * 0.5 && Z.akcja(stan, n, { typ: 'blok', co: 'zaloz' }).ok) wydane += c; }
+      if (!blok && stan.runda >= 6 && Z.strefa(stan, n).length >= 2 && g('blok') < 0.12) { const c = S.blok.koszt * Z.mnoznikCenWplywow(stan, n) * (stan.narody[n].trud || 1); if (wydane + c <= N.skarb * 0.5 && Z.akcja(stan, n, { typ: 'blok', co: 'zaloz' }).ok) wydane += c; }
       else if (blok && blok.moc.length < 6 && g('zapr') < 0.25) { const c = mocarstwa(stan).filter(x => !Z.blokMocarstwa(stan, x) && Z.relacja(stan, n, x) >= 15).sort((a, b) => Z.relacja(stan, n, b) - Z.relacja(stan, n, a))[0]; if (c) Z.akcja(stan, n, { typ: 'blok', co: 'zapros', cel: c }); }
       if (g('podz') < 0.06 && Z.podzialy(stan, n).length < 2) {
         const moje = Z.krajeZWplywem(stan, n, 10);

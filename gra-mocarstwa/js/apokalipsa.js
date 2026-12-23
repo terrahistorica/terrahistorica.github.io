@@ -27,7 +27,7 @@
   };
   const naz = (stan, n) => stan.narody[n].nazwa, proc = x => Math.round(x * 100) + '%';
   const mocarstwa = stan => Object.keys(stan.narody).filter(n => stan.narody[n].zyje && Z.mocarstwo(stan, n));
-  const cena = (stan, n, k) => zaokr(k * Z.mnoznikCenBroni(stan, n));
+  const cena = (stan, n, k) => zaokr(k * Z.mnoznikCenBroni(stan, n) * (stan.narody[n].trud || 1));
   const licznik = k => (stan, n) => (k === 'schron' ? ((stan.narody[n].apo || {}).sch ? 1 : 0) : k === 'rakiety' ? Z.arsenal(stan, n).rak : Z.ileBroni(stan, n, k));
   Z.CZESCI_ZEGARA = { atom: '☢️ Głowice', bio: '🦠 Broń biologiczna', chem: '🧪 Broń chemiczna', rakiety: '🚀 Rakiety', schron: '🏰 Schron rządu' };
   Z.czesciZegara = (stan, n) => Object.entries(R.wagi).map(([k, [ile, waga]]) => { const jest = licznik(k)(stan, n); return { k, nazwa: Z.CZESCI_ZEGARA[k], jest, ile, waga, daje: waga * Math.min(1, jest / ile) }; });

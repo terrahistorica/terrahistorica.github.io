@@ -25,7 +25,7 @@
   const mocarstwa = stan => Object.keys(stan.narody).filter(n => stan.narody[n].zyje && Z.mocarstwo(stan, n));
   const zw = Z.zw = stan => stan.zw || (stan.zw = { wyl: {}, tr: {}, cele: {}, alarm: {}, hist: [], wyk: { od: stan.runda, n: {} } });
   Z.drogaWlaczona = (stan, id) => !(((stan.zw || {}).wyl || {})[id]);
-  const cena = (stan, n, k) => zaokr(k * Z.mnoznikCenBroni(stan, n));
+  const cena = (stan, n, k) => zaokr(k * Z.mnoznikCenBroni(stan, n) * (stan.narody[n].trud || 1));
   const prog = (stan, X) => X[stan.scenariusz === '1936' ? 1936 : 2026];
   // zapis ważnej chwili do historii partii
   Z.notuj = function (stan, t) { const h = zw(stan).hist; h.push({ r: stan.runda, t: Z.gram(t) }); if (h.length > R.historia) h.splice(1, h.length - R.historia); };

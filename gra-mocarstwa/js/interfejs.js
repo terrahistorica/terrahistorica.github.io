@@ -226,12 +226,32 @@
     $('#gra-ui').inert = $('#map').inert = false;
   }
 
+  // ---- Cofanie ruchów: przed każdym ruchem gracza powstaje kopia stanu. Ruch, w którym było losowanie (albo który coś odkrywa),
+  //      czyści listę – cofać można tylko do niego. Lista znika na końcu tury.
+  const NIE_COFNIESZ = new Set(['koniecTury', 'sledztwo', 'zwiad', 'atak', 'specjalna', 'operacja', 'szturm', 'wybierzZestaw', 'zestawZetonow', 'obstaw', 'samouczek']);
+  const COFEK = 8;
+  let cofki = [];
+  const akcjaGry = M.akcja;
+  M.akcja = function (stan, n, a) {
+    if (stan !== UI.stan || !n || n !== UI.ja || UI.faza !== 'gra') return akcjaGry(stan, n, a);
+    const przed = NIE_COFNIESZ.has(a.typ) ? null : JSON.stringify(stan), los = stan.los, w = akcjaGry(stan, n, a);
+    if (!w.ok && stan.los === los) return w;
+    if (przed && w.ok && stan.los === los && !stan.koniec) { cofki.push(przed); if (cofki.length > COFEK) cofki.shift(); } else if (a.typ !== 'samouczek') cofki = [];
+    return w;
+  };
+  function cofnij() {
+    if (!cofki.length) { komunikat('Nie ma czego cofnąć. Ruchów z losowaniem nie da się cofnąć.', 'blad'); return; }
+    UI.stan = JSON.parse(cofki.pop());
+    zamknijOkno(); renderuj(); komunikat('↩ Cofnięto ostatni ruch.');
+  }
+
   // cicho: bez dymku przy odmowie (gdy odpowiedź pokazuje samo okno)
   function wykonaj(akcja, cicho) {
     const w = M.akcja(UI.stan, UI.ja, akcja);
     if (!w.ok) komunikat(w.blad, 'blad', 5000);
     else if (w.tekst && !(cicho && (w.zgoda === false || w.udana !== undefined))) komunikat(w.tekst, w.zgoda === false || w.udana === false ? 'blad' : 'dobry', w.zgoda === false ? 7000 : 3500);
     for (const t of w.zadania || []) komunikat('🎯 ' + t, 'zadanie', 6000);
+    if (w.samouczek) komunikat('🎓 ' + w.samouczek, 'zadanie', 6000);
     renderuj();
     // niektóre drogi kończą grę od razu, w środku tury
     // (z opóźnieniem – żeby okno, z którego kliknięto, nie zasłoniło ogłoszenia wyniku)
@@ -327,7 +347,7 @@
         <div class="przyciski">
           ${zapis ? `<button class="glowny" id="m-kontynuuj">▶ Kontynuuj<br><small>${esc(opisZapisu)}</small></button>` : ''}
           <button ${zapis ? '' : 'class="glowny"'} id="m-nowa">Nowa gra</button>
-          <button id="m-plik">Wczytaj z pliku</button>
+          <button id="m-plik">Wczytaj grę</button>
           <button id="m-zasady">Jak grać?</button>
         </div>
         <a href="../index.html">← wszystkie mapy</a>
@@ -335,7 +355,7 @@
     o.parentElement.classList.add('tlo-menu');   // tło: grafika/menu.jpg
     if (zapis) o.querySelector('#m-kontynuuj').onclick = () => wznow(zapis);
     o.querySelector('#m-nowa').onclick = wyborScenariusza;
-    o.querySelector('#m-plik').onclick = wczytajZPliku;
+    o.querySelector('#m-plik').onclick = () => WO.zapisy(menuStart);
     o.querySelector('#m-zasady').onclick = () => zasady(menuStart);
   }
 
@@ -360,8 +380,7 @@
     const podglad = M.nowaGra({ scenariusz: scenId, gracze: [], ziarno: 1 });
     UI.stan = podglad; UI.faza = 'wybor';
     const gracze = [];
-    let trudnosc = 'agresywny';
-    const wylaczone = new Set();   // drogi do zwycięstwa, których nie będzie w tej partii
+    let trudnosc = 'agresywny', poziom = 'sredni', prosty = false;
     GM.opisTooltip = tid => `<b>${esc(sc.terytoria[tid].n)}</b><br>${esc(podglad.narody[podglad.t[tid].w].nazwa)}${sc.grywalne.includes(podglad.t[tid].w) ? '<br><span class="zielony">można grać</span>' : ''}`;
     const przelacz = n => {
       const i = gracze.indexOf(n);
@@ -396,17 +415,21 @@
         <div class="uwaga">Możesz też kliknąć wyróżnione państwo na mapie. Wszystkie państwa startują równo – o sile decydują wylosowane bonusy i twoje decyzje. Każde wybrane państwo to osobny gracz (gracie na zmianę przy jednym komputerze). Pozostałymi państwami świata kieruje komputer.</div>
         <h3 class="sekcja">Gracze</h3>
         <div class="gracze-lista">${lista}</div>
-        <h3 class="sekcja">Poziom trudności ${temat('start')}</h3>
+        <h3 class="sekcja">Poziom trudności ${temat('trudnosc')}</h3>
+        <div class="panstwa-wybor">${Object.entries(M.ZASADY.poziomy).map(([k, T]) => `<button class="maly ${k === poziom ? 'wybrany' : ''}" data-poziom="${k}">${esc(T.nazwa)}</button>`).join('')}</div>
+        <div class="opis">${esc(M.ZASADY.poziomy[poziom].opis)}</div>
+        <h3 class="sekcja">Zachowanie rywali</h3>
         <div class="panstwa-wybor">${Object.entries(M.ZASADY.trudnosc).map(([k, T]) => `<button class="maly ${k === trudnosc ? 'wybrany' : ''}" data-trud="${k}" title="${esc(T.opis)}">${esc(T.nazwa)}</button>`).join('')}</div>
-        <h3 class="sekcja">Drogi do zwycięstwa ${temat('zwyciestwo')}</h3>
-        <div class="panstwa-wybor">${Object.entries(M.DROGI).map(([k, D]) => `<button class="maly ${wylaczone.has(k) ? 'wylaczona' : 'wybrany'}" data-droga="${k}" aria-pressed="${!wylaczone.has(k)}" title="${esc(D.opis)}">${wylaczone.has(k) ? '✕' : '✔'} ${D.ikona} ${esc(D.nazwa)}</button>`).join('')}</div>
+        <div class="opis">${esc(M.ZASADY.trudnosc[trudnosc].opis)}</div>
+        <label class="przelacznik-duzy"><input type="checkbox" id="w-prosty" ${prosty ? 'checked' : ''}><span><b>🎓 Samouczek i tryb prosty</b><small>10 kroków na początek, a kolejne przyciski pojawiają się z czasem</small></span></label>
         <div class="stopka"><button id="w-wstecz">← Scenariusze</button><button class="glowny" id="w-start" ${gracze.length ? '' : 'disabled'}>Losuj bonusy ▶</button></div>`;
       o.querySelectorAll('[data-n]').forEach(b => b.onclick = () => przelacz(b.dataset.n));
       o.querySelectorAll('[data-usun]').forEach(b => b.onclick = () => przelacz(b.dataset.usun));
       o.querySelectorAll('[data-trud]').forEach(b => b.onclick = () => { trudnosc = b.dataset.trud; rysuj(); });
-      o.querySelectorAll('[data-droga]').forEach(b => b.onclick = () => { const k = b.dataset.droga; if (wylaczone.has(k)) wylaczone.delete(k); else if (Object.keys(M.DROGI).length - wylaczone.size > 1) wylaczone.add(k); else komunikat('Zostaw co najmniej jedną drogę.', 'blad'); rysuj(); });
+      o.querySelectorAll('[data-poziom]').forEach(b => b.onclick = () => { poziom = b.dataset.poziom; rysuj(); });
+      o.querySelector('#w-prosty').onchange = e => { prosty = e.target.checked; };
       o.querySelector('#w-wstecz').onclick = wyborScenariusza;
-      o.querySelector('#w-start').onclick = () => rozpocznij(scenId, gracze.slice(), trudnosc, [...wylaczone]);
+      o.querySelector('#w-start').onclick = () => rozpocznij({ scenariusz: scenId, gracze: gracze.slice(), trudnosc, poziom, prosty });
     };
     rysuj();
   }
@@ -501,11 +524,11 @@
   }
 
   // ---- Przebieg gry ---------------------------------------------------------
-  function rozpocznij(scenId, gracze, trudnosc, wylaczone) {
-    UI.stan = M.nowaGra({ scenariusz: scenId, gracze, trudnosc, wylaczone });
+  function rozpocznij(ust) {
+    UI.stan = M.nowaGra(ust);
     UI.widziane = {}; UI.wybrane = null; UI.ja = null;
     GM.naKlik = () => {};
-    wyborZestawow(gracze, () => { zamknijOkno(); przygotujGre(); petla(); });
+    wyborZestawow(ust.gracze, () => { zamknijOkno(); przygotujGre(); petla(); });
   }
 
   async function wznow(dane) {
@@ -535,6 +558,7 @@
     wykonaj({ typ: 'sprzedajBudynek', i });
     return true;
   }
+  let hurtTyp = 'wszystko';   // rozbudowa hurtem: wybrany rodzaj budynku
   function rozbudowaHtml() {
     const s = UI.stan, ja = UI.ja, N = narod(ja), maks = M.maxPoziomBudynku();
     if (!N.obiekty.length) return '<div class="opis">Nie masz jeszcze budynków.</div>';
@@ -551,7 +575,9 @@
         <td class="akcje akcje-budynku">${k ? `<span class="opis">${kosztHtml(k, N)}</span><button class="maly" data-rozbuduj="${i}" ${nie ? 'disabled' : ''}>${o.rozb === s.runda ? 'już w tej turze' : `⬆ Poziom ${k.poziom}`}</button>` : '<span class="wyciszony">najwyższy poziom</span>'}${firma ? `<button class="maly glowny" data-fuzja="${i}" title="Połącz z inną firmą z tego miasta – razem zarabiają coraz więcej">🤝 Połącz</button>` : ''}${naprawaHtml(o, i)}</td></tr>`;
     };
     const grupy = GRUPY_BUDYNKOW.map(([nazwa], g) => { const l = lista.filter(({ o }) => grupaBudynku(o.typ) === g); return l.length ? `<h3 class="sekcja">${nazwa} <span class="wyciszony">(${l.length})</span></h3><table class="tabela"><thead><tr><th>Budynek</th><th>Poziom</th><th>Co daje</th><th>Rozbudowa</th></tr></thead><tbody>${l.map(wiersz).join('')}</tbody></table>` : ''; }).join('');
-    return `<div class="rzad" style="margin-bottom:8px">${temat('budynki', 'Rozbudowa')} ${temat('fuzja', 'Fuzje firm')} <label class="przelacznik-rozb" title="Ukrywa budynki na poziomie ${maks} – zostają tylko te, które można ulepszyć"><input type="checkbox" id="r-ukryj" ${ukryj ? 'checked' : ''}> ukryj budynki na poziomie ${maks} (${naMaks})</label></div>
+    const typy = [...new Set(N.obiekty.filter(o => !o.wl && !o.fuz && (o.poz || 1) < maks).map(o => o.typ))], H = M.planHurtu(s, ja, hurtTyp), hurt = typy.length ? `<div class="rzad hurt"><b>⬆ Hurtem:</b><select id="hurt-typ" aria-label="Budynki do rozbudowy"><option value="wszystko">wszystkie budynki</option>${typy.map(t => `<option value="${t}" ${t === hurtTyp ? 'selected' : ''}>${esc(M.BUDYNKI[t].nazwa)}</option>`).join('')}</select>
+      <button class="maly glowny" id="hurt-ok" ${H.plan.length ? '' : 'disabled'}>Rozbuduj ${H.plan.length} z ${H.wszystkich}</button><span class="opis">${H.plan.length ? kosztHtml(H.koszt, N) : 'nie stać cię na żaden'}</span></div>` : '';
+    return hurt + `<div class="rzad" style="margin-bottom:8px">${temat('budynki', 'Rozbudowa')} ${temat('fuzja', 'Fuzje firm')} <label class="przelacznik-rozb" title="Ukrywa budynki na poziomie ${maks} – zostają tylko te, które można ulepszyć"><input type="checkbox" id="r-ukryj" ${ukryj ? 'checked' : ''}> ukryj budynki na poziomie ${maks} (${naMaks})</label></div>
       ${grupy || '<div class="opis">Wszystkie budynki mają już najwyższy poziom.</div>'}`;
   }
   // co daje stojący budynek: zwykły – efekt poziomu; firma po fuzji – jej prawdziwe PKB i wzrost
@@ -950,7 +976,9 @@
 
   // Tury komputera, aż przyjdzie kolej człowieka
   // okna walki o wpływy (js/okno-wplywow.js i pliki kolejnych etapów)
-  const WO = window.OknoWplywow({ M, UI, GM, okno, wykonaj, temat, esc, kropka, narod, kasa, ikona, renderuj, zamknijOkno, pytaj, komunikat, tury, surowiec, ilosc, zywi, wojna: x => wojna(x), dyplomacja: x => dyplomacja(x) });
+  const WO = window.OknoWplywow({ M, UI, GM, okno, wykonaj, temat, esc, kropka, narod, kasa, ikona, renderuj, zamknijOkno, pytaj, komunikat, tury, surowiec, ilosc, zywi, wojna: x => wojna(x), dyplomacja: x => dyplomacja(x),
+    sklep: (...a) => sklep(...a), karty: (...a) => oknoKart(...a), wojska: (...a) => wojska(...a), ranking: x => ranking(x), raportTury: n => raportTury(n), koniecTury: () => koniecTury(), menuGry: () => menuGry(), menuStart: () => menuStart(), cofnij, cofki: () => cofki.length,
+    wznow: d => wznow(d), wczytajZPliku, zapiszDoPliku, zapiszLokalnie, potegaDla: n => potegaDla(n), silaDla: n => silaDla(n), dzialRap: () => DZIALY_Z_RAPORTU, sym });
   UI.wplywy = WO;
   for (const f of window.OknoWplywowDodatki || []) f(WO);
 
@@ -971,7 +999,7 @@
 
   let pierwszyWidok;
   function rozpocznijTure(n) {
-    UI.ja = n; UI.wybrane = null;
+    UI.ja = n; UI.wybrane = null; cofki = [];
     const N = narod(n);
     const dalej = () => {
       zamknijOkno();
@@ -979,6 +1007,8 @@
       if (UI.widziane[n] === undefined || ludzie().length > 1 || pierwszyWidok) GM.pokaz(M.scen(UI.stan).terytoria[N.stolica].s, kompakt.matches ? 3.75 : 4.25);
       pierwszyWidok = false;
       raportTury(n);
+      const nowe = M.odkryciaTury(UI.stan, n).map(k => ({ dyplomacja: 'Dyplomacja', wplywy: 'Wpływy', wojsko: 'Wojsko', ranking: 'Ranking', arsenal: 'Arsenał' }[k])).filter(Boolean);
+      if (nowe.length) komunikat(`🎓 Nowe przyciski: ${nowe.join(', ')}.`, 'zadanie', 6000);
     };
     if (ludzie().length > 1) {
       const o = okno(`<div style="text-align:center">
@@ -1107,10 +1137,14 @@
 
   function koniecTury() {
     if (UI.faza !== 'gra' || !UI.ja) return;
+    WO.listaKonca(zakonczTure);
+  }
+  function zakonczTure() {
+    cofki = [];
     M.akcja(UI.stan, UI.ja, { typ: 'koniecTury' });
     UI.wybrane = null; UI.ja = null; UI.umocnij = null; UI.sledztwo = null; UI.noweMiasto = null; UI.zwiadBud = null; UI.umStart = null;
     GM.podgladKola(null);
-    $('#wojny-panel').hidden = true;
+    $('#wojny-panel').hidden = $('#doradca').hidden = true;
     zamknijOkno();
     petla();
   }
@@ -1787,6 +1821,7 @@
     const sB = o.querySelector('#s-sledztwo');
     if (sB) sB.onclick = () => { UI.sledztwo = true; UI.umocnij = null; zamknijOkno(); renderuj(); komunikat('Kliknij na mapie środek koła śledztwa.', '', 4000); };
     o.querySelectorAll('[data-rozbuduj]').forEach(b => b.onclick = () => { wykonaj({ typ: 'rozbuduj', i: +b.dataset.rozbuduj }); sklep(); });
+    if (o.querySelector('#hurt-typ')) { o.querySelector('#hurt-typ').onchange = e => { hurtTyp = e.target.value; sklep(); }; o.querySelector('#hurt-ok').onclick = () => { wykonaj({ typ: 'rozbudujHurt', co: hurtTyp }); sklep(); }; }
     o.querySelectorAll('[data-fuzja]').forEach(b => b.onclick = () => oknoFuzji(+b.dataset.fuzja, () => sklep()));
     o.querySelectorAll('[data-odbuduj]').forEach(b => b.onclick = () => { wykonaj({ typ: 'odbuduj', i: +b.dataset.odbuduj }); sklep(); });
     o.querySelectorAll('[data-sprzedaj]').forEach(b => b.onclick = () => sprzedajBudynek(+b.dataset.sprzedaj).then(ok => { if (ok) sklep(); }));
@@ -2058,7 +2093,7 @@
     const akcja = (atr, f) => o.querySelectorAll(`[data-${atr}]`).forEach(b => b.onclick = () => f(b.getAttribute('data-' + atr)));
     akcja('wojna', async cel => {
       const dolacza = M.sojusznicy(s, cel).filter(x => x !== ja && !M.wSojuszu(s, x, ja));
-      const tekst = `Wypowiedzieć wojnę: ${narod(cel).nazwa}?\n\nTwoja siła wojska: ${M.silaPkt(M.silaWojska(s, ja))} pkt, jego: ${M.silaPkt(M.silaWojska(s, cel))} pkt (obrońca ma +${Math.round((M.premiaObroncy(s, cel) - 1) * 100)}%).`
+      const tekst = `Wypowiedzieć wojnę: ${narod(cel).nazwa}?\n\nTwoja siła wojska: ${M.silaPkt(M.silaWojska(s, ja))} pkt, jego: ${M.silaPkt(M.silaWojska(s, cel))} pkt (obrońca ma +${Math.round((M.premiaObroncy(s, cel) - 1) * 100)}%).${M.ochronaStartu(s, ja) ? '\n\n🛡️ Stracisz ochronę na start.' : ''}`
         + (dolacza.length ? `\n\nPo jego stronie do wojny wejdą sojusznicy:\n• ${dolacza.map(x => narod(x).nazwa).join('\n• ')}` : '\n\nNie ma sojuszników, którzy by go bronili.')
         + (M.styk(s, ja, cel) ? '' : '\n\nNie macie wspólnej granicy – nie zdobędziesz terytorium. Kto doprowadzi front do 100, wygrywa wojnę: pokonany płaci kontrybucję i zostaje państwem satelickim zwycięzcy.')
         + (M.wSojuszu(s, ja, cel) ? '\n\nUwaga: to twój sojusznik – zerwiesz sojusz!' : '')
@@ -2521,22 +2556,28 @@
       ${r.map(x => `<tr ${x.id === UI.ja ? 'style="outline:1px solid var(--zloty)"' : ''}><td>${x.nr}</td><td>${kropka(x.kolor)}${esc(x.nazwa)} ${x.gracz === 'czlowiek' ? '<span class="znacznik ja">gracz</span>' : ''}</td>
         <td style="white-space:nowrap">${x.dr ? `<span title="${esc(M.DROGI[x.dr.id].nazwa)}">${M.DROGI[x.dr.id].ikona}</span> <b class="zloty">${Math.round(x.dr.p * 100)}%</b>` : '<span class="wyciszony">–</span>'}</td><td>${x.jawne ? `<b>${x.potega}</b>` : x.pot ? `<span title="Raport z tury ${x.pot.R.r}">≈${x.pot.v}</span>` : '<span class="wyciszony">?</span>'}</td>${dz.map(([k]) => komorka(x, k)).join('')}<td>${Math.round(x.ziemie * 100)}%</td></tr>`).join('')}
       </tbody></table>
-      ${powrot ? '<div class="stopka"><button id="rk-wroc">← Wróć</button></div>' : ''}`, { klasa: 'szerokie' });
+      <div class="stopka">${powrot ? '<button id="rk-wroc">← Wróć</button>' : ''}${UI.ja ? '<button id="rk-por">⚖️ Porównaj państwa</button>' : ''}</div>`, { klasa: 'szerokie' });
+    if (UI.ja) o.querySelector('#rk-por').onclick = () => WO.porownanie();
     if (powrot) o.querySelector('#rk-wroc').onclick = powrot;
   }
 
   function menuGry() {
     const o = okno(`<h2>${ikona("menu")} Menu</h2>
       <div class="przyciski" style="display:flex;flex-direction:column;gap:8px">
-        <button id="g-plik">💾 Zapisz grę do pliku</button>
-        <button id="g-wczytaj">📂 Wczytaj grę z pliku</button>
+        <button id="g-zapisy">💾 Zapisy gry</button>
+        <button id="g-automaty">🔁 Automaty</button>
+        <button id="g-skroty">⌨️ Skróty klawiszowe</button>
+        ${narod(UI.ja).prosty ? '<button id="g-odkryj">🎓 Pokaż wszystkie przyciski</button>' : ''}${narod(UI.ja).samo ? '<button id="g-samo">🎓 Wyłącz samouczek</button>' : ''}
         <button id="g-zasady">❓ Jak grać?</button>
         <button id="g-nowa">Zapisz i wyjdź do menu</button>
         <button class="wojna" id="g-bez">🚪 Zamknij bez zapisywania (porzuć partię)</button>
       </div>
-      <div style="margin-top:8px">${temat('zapis')}</div>`, { klasa: 'waskie' });
-    o.querySelector('#g-plik').onclick = () => { zapiszDoPliku(); zamknijOkno(); };
-    o.querySelector('#g-wczytaj').onclick = wczytajZPliku;
+      <label class="przelacznik-rozb" style="margin:12px 0 0"><input type="checkbox" id="g-lista" ${zPamieci('gra-mocarstwa-lista', true) ? 'checked' : ''}> Lista spraw przed końcem tury</label>`, { klasa: 'waskie' });
+    o.querySelector('#g-zapisy').onclick = () => WO.zapisy();
+    o.querySelector('#g-automaty').onclick = () => WO.automaty();
+    o.querySelector('#g-skroty').onclick = () => WO.skroty();
+    o.querySelector('#g-lista').onchange = e => doPamieci('gra-mocarstwa-lista', e.target.checked);
+    for (const [id, co] of [['#g-odkryj', 'odkryj'], ['#g-samo', 'koniec']]) if (o.querySelector(id)) o.querySelector(id).onclick = () => { wykonaj({ typ: 'samouczek', co }); zamknijOkno(); };
     o.querySelector('#g-zasady').onclick = () => zasady();
     o.querySelector('#g-nowa').onclick = () => pytaj('Wyjść do menu?\n\nGra zostanie zapisana i można ją kontynuować.', { tak: 'Wyjdź do menu', ikona: '🏠' }).then(ok => { if (ok) { zapiszLokalnie(); menuStart(); } });
     // bez zapisywania: cała partia przepada – zapis automatyczny jest usuwany
@@ -2568,6 +2609,7 @@
     renderPasek();
     renderPanel();
     $('#raport-tury').hidden = false;
+    WO.doradca();
     renderBaner();
   }
 
@@ -2615,31 +2657,28 @@
           ${ikona('korona')}<span><small>Mocarstwa</small><strong>${esc(N.nazwa)}</strong></span>${ikona('dol')}
         </button>
         <div class="stat data">${ikona('kalendarz')}<span><small>Tura ${s.runda}</small>${M.data(s)}</span></div>
-        <div class="stat skarb" title="Skarbiec · podatki na turę${p.dostaje ? ' (w tym z przywilejów ' + kasa(p.dostaje) + ')' : ''}">
+        <button class="stat skarb" id="b-skarb" title="Skarbiec i dochód na turę${p.dostaje ? ' (w tym z przywilejów ' + kasa(p.dostaje) + ')' : ''}. Kliknij: prognoza (F)">
           ${ikona('skarb')}<span><small>Skarbiec</small>${kasa(N.skarb)}</span>
           <span class="${dochod >= 0 ? 'zielony' : 'czerwony'}">${dochod >= 0 ? '+' : ''}${kasa(dochod)}</span>
-        </div>
+        </button>
         ${WO.pasekZwyciestwa()}
         <div class="stat potega" title="Potęga państwa w rankingu">${ikona('potega')}<span><small>Potęga</small>${M.potega(s, ja)}</span></div>
-        <button class="glowny" id="b-tura">Zakończ turę ${ikona('dalej')}</button>
+        <button class="glowny" id="b-tura" title="Skrót: E">Zakończ turę ${ikona('dalej')}</button>
         <button id="b-menu" title="Menu" aria-label="Menu">${ikona('menu')}</button>
       </div>
       <button class="surowce" id="b-sur" title="Magazyn i zużycie surowców">${sur}</button>
       ${kryzys ? `<button class="kryzys" data-dane="kryzys" title="${esc(kryzys.nazwa)}: ${esc(kryzys.opis)}. Kliknij, aby zobaczyć szczegóły.">${ikona('wplywy')} ${esc(kryzys.nazwa)}${kryzys.c ? ' · ' + esc(M.CIESNINY[kryzys.c].nazwa) : ''} · jeszcze ${s.kryzys.do - s.runda + 1} ${tury(s.kryzys.do - s.runda + 1)} ⓘ</button>` : ''}${WO.pasekZegara()}`;
     const zeg = $('#pasek [data-zegar]'); if (zeg) zeg.onclick = () => WO.arsenal('zaglada');
     $('#rozkazy').innerHTML = `
-      <button id="b-sklep">${ikona('sklep')}Sklep</button>
-      <button id="b-karty">${ikona('karty')}Kontrakty</button>
-      <button id="b-woj">${ikona('wojsko')}Wojsko</button>
-      <button id="b-dyp">${ikona('dyplomacja')}Dyplomacja${oferty ? `<b>${oferty}</b>` : ''}</button>
-      <button id="b-wp">${ikona('wplywy')}Wpływy${WO.licznikPaska() ? `<b>${WO.licznikPaska()}</b>` : ''}</button>
-      <button id="b-ars">${ikona('arsenal')}Arsenał${WO.licznikArs() ? `<b>${WO.licznikArs()}</b>` : ''}</button>
-      <button id="b-rank">${ikona('ranking')}Ranking</button>`;
+      ${[['b-sklep', 'sklep', 'Sklep', 'S'], ['b-karty', 'karty', 'Kontrakty', 'K'], ['b-woj', 'wojsko', 'Wojsko', 'W', 0, 'wojsko'], ['b-dyp', 'dyplomacja', 'Dyplomacja', 'D', oferty, 'dyplomacja'],
+        ['b-wp', 'wplywy', 'Wpływy', 'P', WO.licznikPaska(), 'wplywy'], ['b-ars', 'arsenal', 'Arsenał', 'A', WO.licznikArs(), 'arsenal'], ['b-rank', 'ranking', 'Ranking', 'R', 0, 'ranking']]
+        .map(([id, ik, nazwa, skrot, licznik, co]) => `<button id="${id}" title="Skrót: ${skrot}" ${co && !M.widacPrzycisk(s, ja, co) ? 'hidden' : ''}>${ikona(ik)}${nazwa}${licznik ? `<b>${licznik}</b>` : ''}</button>`).join('')}`;
     $('#b-panstwo').onclick = () => {
       if (UI.wybrane) { UI.wybrane = null; panelOtwarty = true; renderuj(); }
       else { panelOtwarty = !panelOtwarty; renderPanel(); }
     };
     $('#b-sur').onclick = () => sklep('surowce');
+    $('#b-skarb').onclick = () => WO.prognoza();
     if ($('#b-zad')) $('#b-zad').onclick = () => WO.zwyciestwo(WO.ileNagrod() ? 'zadania' : 'drogi');
     $('#b-karty').onclick = () => oknoKart(undefined, undefined, null);
     $('#b-sklep').onclick = () => sklep();
@@ -2732,6 +2771,7 @@
       <div class="siatka">
         ${M.mocarstwo(s, kto) && M.znanyWyscig(s, ja, kto)[0] ? (x => `<span>Zwycięstwo</span><span>${M.DROGI[x.id].ikona} ${esc(M.DROGI[x.id].nazwa)} ${Math.round(x.p * 100)}%</span>`)(M.znanyWyscig(s, ja, kto)[0]) : ''}
         ${jawne ? `<span>Potęga</span><span>${ikona("potega")} ${M.potega(s, kto)}</span>` : `<span>Potęga</span><span>${rPot ? `${ikona("potega")} ${rPot.d.potega}${zTury(rPot)}` : nieznane('wojsko')}</span>`}
+        ${M.ochronaStartu(s, kto) ? `<span>Ochrona na start</span><span class="zielony">🛡️ ${M.ochronaStartu(s, kto)} ${tury(M.ochronaStartu(s, kto))}</span>` : ''}
         ${moje ? `<span>Przyjaciele</span><span>${M.przyjaciele(s, kto).length} <small class="wyciszony">podatki +${Math.round(100 * M.ZASADY.przyjazn.podatki * Math.min(M.ZASADY.przyjazn.max, M.przyjaciele(s, kto).length))}%</small></span>` : ''}
         ${jawne && N.glowice ? `<span>Głowice jądrowe</span><span>${'☢️'.repeat(N.glowice)} <small class="wyciszony">obrona +${Math.round(N.glowice * M.ZASADY.glowicaObrona * 100)}%${M.nietykalny(s, kto) ? ' · nietykalne' : ''}</small></span>` : ''}
         ${!jawne && rWoj && rWoj.d.glowice ? `<span>Głowice jądrowe</span><span>${'☢️'.repeat(rWoj.d.glowice)}${zTury(rWoj)}</span>` : ''}
@@ -2780,7 +2820,7 @@
       if (blok.length) html += `<div class="uwaga czerwony">⛔ Blokada utrudnia ci zakup: ${blok.map(x => M.SUROWCE[x].nazwa).join(', ')}.</div>`;
     } else {
       const st = [M.wWojnie(s, ja, kto) ? '<span class="znacznik wojna">wojna</span>' : '', M.wSojuszu(s, ja, kto) ? '<span class="znacznik sojusz">sojusz</span>' : '', M.maUmowe(s, ja, kto) ? '<span class="znacznik">handel</span>' : ''].join(' ');
-      html += `<div class="kontakty"><div>${st}</div><div class="rzad"><button class="maly" id="t-dyp">${ikona("dyplomacja")} Dyplomacja</button><button class="maly" id="t-neg" ${M.wWojnie(s, ja, kto) ? 'disabled' : ''}>${ikona("stabilnosc")} Negocjuj</button><button class="maly" id="t-op">${ikona("tajne")} Operacje tajne</button>${N.zyje ? `<button class="maly" id="t-spec">${ikona("wojsko")} Operacje specjalne</button>` : ''}<button class="maly wojna" id="t-ult" ${M.wWojnie(s, ja, kto) || M.patron(s, ja) === kto || (M.wSojuszu(s, ja, kto) && M.patron(s, kto) !== ja) ? 'disabled' : ''} title="Zażądaj koncesji pod groźbą ataku">${ikona("dziennik")} Ultimatum</button><button class="maly" id="t-inw" ${M.wWojnie(s, ja, kto) ? 'disabled' : ''} title="Firma zagraniczna w tym państwie – szczegóły w Sklep → Buduj">${sym(M.ZNAKI.inwestycja, 15)} Inwestuj</button>${M.wWojnie(s, ja, kto) ? '<button class="maly wojna" id="t-wojna">⚔ Działania wojenne</button>' : ''}</div></div>`;
+      html += `<div class="kontakty"><div>${st}</div><div class="rzad"><button class="maly" id="t-dyp">${ikona("dyplomacja")} Dyplomacja</button><button class="maly" id="t-neg" ${M.wWojnie(s, ja, kto) ? 'disabled' : ''}>${ikona("stabilnosc")} Negocjuj</button><button class="maly" id="t-por">⚖️ Porównaj</button><button class="maly" id="t-op">${ikona("tajne")} Operacje tajne</button>${N.zyje ? `<button class="maly" id="t-spec">${ikona("wojsko")} Operacje specjalne</button>` : ''}<button class="maly wojna" id="t-ult" ${M.wWojnie(s, ja, kto) || M.patron(s, ja) === kto || (M.wSojuszu(s, ja, kto) && M.patron(s, kto) !== ja) ? 'disabled' : ''} title="Zażądaj koncesji pod groźbą ataku">${ikona("dziennik")} Ultimatum</button><button class="maly" id="t-inw" ${M.wWojnie(s, ja, kto) ? 'disabled' : ''} title="Firma zagraniczna w tym państwie – szczegóły w Sklep → Buduj">${sym(M.ZNAKI.inwestycja, 15)} Inwestuj</button>${M.wWojnie(s, ja, kto) ? '<button class="maly wojna" id="t-wojna">⚔ Działania wojenne</button>' : ''}</div></div>`;
     }
     p.innerHTML = html;
     zwijaneSekcje(p, 'h3');
@@ -2800,6 +2840,7 @@
       p.querySelector('#t-neg').onclick = () => negocjacje(kto);
       p.querySelector('#t-op').onclick = () => sklep('tajne', kto);
       p.querySelector('#t-ult').onclick = () => ultimatum(kto);
+      p.querySelector('#t-por').onclick = () => WO.porownanie(ja, kto);
       p.querySelector('#t-inw').onclick = () => { celInwestycji = kto; sklep('budynki', null, 'firmy-zagr'); };
       const tw = p.querySelector('#t-wojna'); if (tw) tw.onclick = () => wojna(kto);
     }
@@ -2819,7 +2860,8 @@
       if (UI.faza === 'gra' && UI.ja) renderPanel();
     });
     document.addEventListener('keydown', e => {
-      if (e.key !== 'Escape' || UI.faza !== 'gra') return;
+      if (e.key !== 'Escape') { if (WO.klawisz(e)) e.preventDefault(); return; }
+      if (UI.faza !== 'gra') return;
       if (!$('#okno') && $('.legenda-lista:not([hidden])')) { $('[data-co="legenda"]').click(); return; }
       if (!$('#okno') && UI.umocnij) { UI.umocnij = UI.umStart = null; renderuj(); return; }   // koniec stawiania fortyfikacji
       const o = $('#okno');

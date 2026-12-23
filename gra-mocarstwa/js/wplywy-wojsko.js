@@ -51,7 +51,7 @@
 
   // ---- Kryzys: ustąp albo podbij --------------------------------------------------------------------
   Z.kryzysy = stan => (stan.wp || {}).kryzysy || [];
-  Z.cenaPodbicia = (stan, n, x) => zaokr(S.kryzys.koszt * (x.st + 1) * Z.mnoznikCenWplywow(stan, n));
+  Z.cenaPodbicia = (stan, n, x) => zaokr(S.kryzys.koszt * (x.st + 1) * Z.mnoznikCenWplywow(stan, n) * (stan.narody[n].trud || 1));
   function ustap(stan, x) {
     const n = x.ruch, z = n === x.a ? x.b : x.a;
     stan.wp.kryzysy = stan.wp.kryzysy.filter(y => y !== x);

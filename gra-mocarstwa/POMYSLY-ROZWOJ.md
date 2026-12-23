@@ -1,0 +1,121 @@
+# Rozwój całej gry: 50 pomysłów w 8 partiach (23.12.2026)
+
+Użytkownik zaakceptował wszystkie 50 pomysłów i dodał poziomy trudności. Praca: 8 partii bez stopów, po każdej testy i lokalny commit (bez push, wysyłka dopiero po słowie „wyślij”).
+
+## Pomysły
+
+**A. Łatwiejszy start**
+1. Samouczek: pierwsze 10 tur krok po kroku (włączany przed grą, domyślnie wyłączony).
+2. Doradca: co turę 3 podpowiedzi.
+3. Ochrona na start.
+4. Tryb prosty: mniej przycisków, reszta odblokowuje się z czasem.
+5. Poziomy trudności: Łatwy, Średni (jak dotąd), Trudny.
+
+**B. Wygoda**
+6. Cofnij ostatni ruch, jeśli nie było w nim losowania.
+7. Kilka zapisów gry.
+8. Lista „do zrobienia” przed końcem tury.
+9. Automaty: odnawianie kontraktów, trzymanie zapasu surowca.
+10. Zakupy hurtem: rozbudowa wielu budynków jednym kliknięciem.
+11. Skróty klawiszowe.
+12. Porównanie dwóch państw.
+13. Prognoza pieniędzy i surowców za 5 tur.
+
+**C. Polityka w kraju**
+14. Ustrój: demokracja, dyktatura, monarchia.
+15. Stawka podatków.
+16. Ustawy: 3 z 15.
+17. Ministrowie: 4 osoby z cechami.
+18. Grupy społeczne: wojsko, biznes, robotnicy, wieś.
+19. Wybory.
+20. Budżet: wojsko, nauka, ludzie.
+
+**D. Gospodarka**
+21. Światowe ceny surowców zależne od popytu.
+22. Łańcuchy produkcji: stal i paliwo.
+23. Inflacja.
+24. Giełda.
+25. Żywność.
+26. Energia i prąd.
+
+**E. Wojna**
+27. Generałowie.
+28. Kilka frontów.
+29. Zaopatrzenie.
+30. Partyzanci i okupacja.
+31. Pogoda i pory roku.
+32. Konferencja pokojowa.
+33. Doświadczenie wojska.
+
+**F. Nauka i nowe czasy**
+34. Drzewko technologii.
+35. Osobne drzewka dla 1936 i 2026.
+36. Satelity szpiegowskie.
+37. Klimat.
+
+**G. Historia i wydarzenia**
+38. Historyczny start 1936.
+39. Wydarzenia z epoki.
+40. Decyzje z trudnym wyborem.
+41. Nowe scenariusze: 1914, 1945, 1962.
+
+**H. Rywale**
+42. Osobowości przywódców.
+43. Wiadomości od rywali.
+44. Odwieczny wróg: pamięć krzywd.
+45. Rywale dogadują się przeciw liderowi.
+
+**I. Wygląd i nagrody**
+46. Dźwięki i muzyka.
+47. Ruch na mapie.
+48. Gazeta świata.
+49. Osiągnięcia.
+50. Film z partii.
+
+**J. Dopisane w trakcie pracy (23.12.2026)**
+51. Szkoły i licea.
+52. Na ekranie startu nie ma wyboru dróg do zwycięstwa: wszystkie są zawsze włączone.
+53. Ćwiczenia wojskowe zwiększające siłę wojska.
+54. Bazy wojskowe w innych krajach.
+
+## Decyzje użytkownika
+- **Trudność i zachowanie rywali to dwa osobne wybory.** Łatwy / Średni / Trudny oraz Spokojni / Normalni / Agresywni.
+- **Trudny:** wszystko o 15% droższe, gorszy start gracza, więcej katastrof i kryzysów, sprytniejsi rywale. **Łatwy:** odwrotnie (15% taniej, lepszy start, mniej katastrof, łagodniejsi rywale). Średni = jak dotąd.
+- **Ochrona na start:** Łatwy 12 tur, Średni 8, Trudny 4. Znika, gdy gracz sam wypowie wojnę.
+- **Samouczek i tryb prosty to jeden przełącznik**, domyślnie wyłączony.
+- **Doradca to stały panel** obok mapy.
+- **Nowe zasady są zawsze włączone** (bez przełączników).
+- **Ustrój według prawdziwego kraju**; państwa mogą być przez to nierówne.
+- **Wybory w demokracjach co 10 tur.** Gracz prowadzi partię konserwatywną. Wygrać może też centrolewica, skrajna lewica albo skrajna prawica, każda z innymi skutkami w kraju i za granicą. Po przegranej gra się dalej, ale rządząca partia stawia żądania (np. farmy wiatrowe albo ustawy). Niespełnione żądanie: strajki i niższe poparcie, następne jest trudniejsze.
+- **Dyktatury i monarchie:** zamiast wyborów grozi bunt albo zamach (strata pieniędzy i ministrów, możliwa zmiana ustroju, gra trwa).
+- **Budżet i podatki:** proste poziomy (podatki niskie / zwykłe / wysokie; wojsko, nauka, ludzie: mało / zwykle / dużo).
+- **Komputer** ma ustrój, ustawy, ministrów i wybory tak samo jak gracz.
+- **Dwa nowe towary:** stal i paliwo. **Żywność** z farm i kontraktów. **Giełda:** udziały w mocarstwach. **Brak prądu:** budynki pracują słabiej; dochodzą wiatraki i panele.
+- **Do 3 kierunków** w jednej wojnie. **Okupacja:** załoga i łagodne albo twarde rządy. **Konferencja pokojowa** według wkładu w wojnę.
+- **Drzewko:** 4 gałęzie po 6 technologii, osobne dla 1936 i 2026.
+- **Scenariusze:** 1914, 1945, 1962 oraz osobny „1936 historyczny” z prawdziwymi sojuszami, siłami i wydarzeniami. Zwykły 1936 zostaje równy.
+- **Szkoły i licea** to budynki w miastach (szkoła → liceum → uczelnia). Dają więcej naukowców, wyższe PKB (powoli), wyższe poparcie i lepszych żołnierzy.
+- **Ćwiczenia** podnoszą wyszkolenie armii (najwyżej +25% siły). Bez ćwiczeń wyszkolenie powoli spada. Kosztują pieniądze i ropę.
+- **Bazy** w małych krajach (od 25% wpływów) i u mocarstw-sojuszników, które się zgodzą. Dają silniejszy atak i obronę w regionie, atak z bazy na sąsiadów kraju i wpływy. **Ultimatum wojskowe** też pozwala postawić bazę u tego państwa.
+- **Drogi do zwycięstwa** są zawsze wszystkie włączone.
+- **Dźwięk** włączony, głośność w menu, bez cudzych nagrań.
+
+## Partie
+1. ✅ Start i wygoda (1–13, 52).
+2. Twój kraj (14–20, 51).
+3. Gospodarka (21–26).
+4. Wojna (27–33, 53, 54).
+5. Nauka (34–37).
+6. Rywale i wydarzenia (39, 40, 42–45).
+7. Oprawa (46–50).
+8. Scenariusze (38, 41).
+
+## Decyzje podjęte przez Claude (do sprawdzenia przez użytkownika)
+**Partia 1**
+- Na trudnym rywale płacą 5% mniej, na łatwym 5% więcej. Skarb na start: łatwy 150%, średni 100%, trudny 60%. Poparcie na start: łatwy +10%, trudny −10%.
+- Ochrona na start dotyczy tylko mocarstw. Nie blokuje sporu dwóch mocarstw o mały kraj, który sam skończy się wojną.
+- Samouczek daje 50 mln $ za każdy krok, najwyżej jeden krok na turę.
+- Tryb prosty odkrywa przyciski z czasem: Dyplomacja od tury 3, Wojsko i Wpływy od 6, Ranking od 10, Arsenał od 15.
+- Cofnąć można do 8 ruchów w tej samej turze. Ruchu z losowaniem i końca tury nie da się cofnąć.
+- W przeglądarce mieści się 12 zapisów. Zapis do pliku zostaje.
+- Automaty kupują surowce tylko wtedy, gdy cena nie jest wyższa niż 120% zwykłej.

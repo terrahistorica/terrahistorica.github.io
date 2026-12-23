@@ -75,11 +75,24 @@
 
     // ---------------------------------------------------------------- Podstawy
     T.start = { g: 'Podstawy', i: '🏁', t: 'Cel gry i start', h: () =>
-      s('Cel', p(`Wygrywa państwo, które pierwsze przejdzie do końca jedną z <b>dróg do zwycięstwa</b>. Drogi wybierasz przed grą, a postęp widać pod przyciskiem „Zwycięstwo” u góry. Przy kilku graczach wygrywa też ten, kto przetrwa jako ostatni. Jedna tura to jeden kwartał.`))
+      s('Cel', p(`Wygrywa państwo, które pierwsze przejdzie do końca jedną z <b>dróg do zwycięstwa</b>. Wszystkie drogi są zawsze dostępne, a postęp widać pod przyciskiem „Zwycięstwo” u góry. Przy kilku graczach wygrywa też ten, kto przetrwa jako ostatni. Jedna tura to jeden kwartał.`))
       + s('Każde państwo zaczyna tak samo', w('Wojsko', '250 tys. żołnierzy, bez czołgów, samolotów i okrętów'), w('Wywiad', '500 agentów i 1000 funkcjonariuszy kontrwywiadu'), w('Gospodarka', `${R.gospodarka.firmy} firm i ${R.gospodarka.warsztaty} warsztaty`), w('Nauka i dyplomacja', '50 tys. naukowców, 50 placówek dyplomatycznych'), w('Poparcie', '50%, bez afer i obcych siatek'), w('Skarbiec', kasa(R.skarbStart)), w('Port', 'nie ma go nikt – trzeba go zbudować'))
       + s('Czym państwa się różnią', p('Mocarstwa mają dwa stałe bonusy i jedną zdolność specjalną. Widać je przy wyborze państwa i w panelu po lewej. Do tego przed grą losujesz kartę albo wydajesz żetony.'))
       + s('Pokój na start', p(`Przez pierwsze ${tur(R.pokojStart)} nikt nie może wypowiedzieć wojny.`))
-      + s('Poziom trudności', Object.values(R.trudnosc).map(x => w(esc(x.nazwa), esc(x.opis))).join('')) };
+      + s('Ochrona na start', p('Przez pierwsze tury nikt nie wypowie ci wojny, choć inne wrogie działania są możliwe. Ochrona kończy się od razu, gdy sam wypowiesz wojnę.'), Object.values(R.poziomy).map(x => w('Poziom ' + x.nazwa.toLowerCase(), tur(x.ochrona).replace('turę', 'tura'))).join('')) };
+    T.trudnosc = { g: 'Podstawy', i: '🎚️', t: 'Poziom trudności', h: () => {
+      const zm = x => (x === 1 ? 'bez zmian' : (x > 1 ? '+' : '−') + pr(Math.abs(x - 1))), P = Object.values(R.poziomy);
+      return s('Poziom trudności', tab(['', ...P.map(x => esc(x.nazwa))], [['Twoje koszty', ...P.map(x => zm(x.ceny))], ['Pieniądze na start', ...P.map(x => zm(x.skarb))], ['Poparcie', ...P.map(x => (x.poparcie ? (x.poparcie > 0 ? '+' : '−') + Math.abs(5 * x.poparcie) + '%' : 'bez zmian'))],
+          ['Katastrofy w kraju', ...P.map(x => zm(x.katastrofy))], ['Kryzysy światowe', ...P.map(x => zm(x.kryzysy))], ['Koszty rywali', ...P.map(x => zm(x.rywaleCeny))], ['Ochrona na start', ...P.map(x => tur(x.ochrona))]]))
+        + s('Zachowanie rywali', p('To osobny wybór. Decyduje, jak często komputer zaczyna wojny.'), Object.values(R.trudnosc).map(x => w(esc(x.nazwa), esc(x.opis))).join('')); } };
+    T.wygoda = { g: 'Podstawy', i: '💡', t: 'Doradca, automaty i skróty', h: () =>
+      s('Doradca', p('Karta w prawym dolnym rogu. Pokazuje trzy najważniejsze sprawy na tę turę. Kliknięcie otwiera właściwe okno.'))
+      + s('Cofanie', p('„↩ Cofnij” wraca do stanu sprzed ostatniego ruchu, do 8 ruchów wstecz w tej samej turze. Nie da się cofnąć ruchu z losowaniem (atak, zwiad, śledztwo, operacja) ani niczego przed nim.'))
+      + s('Automaty', w('Odnawiaj kontrakty', `ten sam dostawca i ilość, gdy cena wzrosła najwyżej o ${pr(R.automaty.drozej - 1)}; w innym razie szuka nowego dostawcy`), w('Trzymaj zapas', 'gdy zapasu jest za mało, automat podpisuje najtańszy kontrakt na 4 tury'), w('Kiedy działają', 'na początku twojej tury'))
+      + s('Prognoza', p(`Kliknij skarbiec u góry. Zobaczysz pieniądze i surowce na ${R.prognoza.tury} tur, jeśli nic nie zmienisz.`))
+      + s('Rozbudowa hurtem', p('Sklep → Moje budynki. Rozbudowuje najtańsze budynki, dopóki starcza pieniędzy i surowców, każdy o jeden poziom.'))
+      + s('Samouczek i tryb prosty', w('Kroki', `${M.SAMOUCZEK.length}, najwyżej jeden na turę, każdy +${kasa(R.samouczek.nagroda)}`), w('Dyplomacja', `od tury ${R.prosty.dyplomacja}`), w('Wojsko i wpływy', `od tury ${R.prosty.wojsko} (wojsko wcześniej, gdy trwa wojna)`), w('Ranking', `od tury ${R.prosty.ranking}`), w('Arsenał', `od tury ${R.prosty.arsenal}`), p('Wszystkie przyciski odkryjesz od razu w menu.'))
+      + s('Skróty', p('Naciśnij <b>?</b>, aby zobaczyć listę klawiszy.')) };
     T.tura = { g: 'Podstawy', i: '🔄', t: 'Co dzieje się w turze', h: () =>
       s('Na początku twojej tury', w('Wpływy', 'podatki, dochody ze zdolności, cła za przewóz przez twój kraj'), w('Wydobycie i zużycie', 'kopalnie dają surowce, obywatele i wojsko je zużywają'), w('Dostawy', 'docierają zamówione surowce, idą następne dostawy z kontraktów'), w('Budowy i sprzęt', 'kończą się budowy, fabryki oddają gotowy sprzęt'), w('Działy państwa', 'rosną dzięki uczelniom, szkołom i ambasadom'))
       + s('Na końcu tury wszystkich państw', w('Fronty', 'przesuwają się same w stronę silniejszego'), w('Wydarzenia', 'możliwe katastrofy i dobre wydarzenia'))
@@ -126,7 +139,7 @@
       s('Punkty potęgi', w('Krok rozwoju działu', '+1 (np. +50 tys. żołnierzy albo +10 mld $ PKB)'), w('Krok korupcji albo obcych siatek agentów', '−1'), w('Komplet własnych ziem', '+10'), w('Duży / mały budynek', `+1 / +0,5 (razem najwyżej ${R.potegaBudynkiMax})`), w('Umowa handlowa', '+2'), w('Państwo satelickie', `+${R.satelita.potega}`))
       + s('Kto wygrywa', p('Potęga tylko pokazuje siłę państwa. Wygrywa się jedną z dróg do zwycięstwa.'))
       + s('Skąd liczby innych państw', p('Tylko z raportów zwiadu. Znak ≈ oznacza, że liczba może się mylić o 10–20%, a „?” – że nie masz raportu.')) };
-    T.zapis = { g: 'Podstawy', i: '💾', t: 'Zapis gry', h: () => s('Jak to działa', p('Gra zapisuje się sama po każdej turze w tej przeglądarce. Plik zapisu to kopia zapasowa. Możesz nim też przenieść grę na inny komputer.')) };
+    T.zapis = { g: 'Podstawy', i: '💾', t: 'Zapis gry', h: () => s('Jak to działa', p('Gra zapisuje się sama po każdej turze w tej przeglądarce. Do tego możesz mieć 12 własnych zapisów: Menu → Zapisy gry. Plik zapisu to kopia zapasowa. Możesz nim też przenieść grę na inny komputer.')) };
     T.wydarzenia = { g: 'Podstawy', i: '🌍', t: 'Katastrofy i dobre wydarzenia', h: () =>
       s('Kryzysy światowe', p(`Od 3. tury jest ${pr(R.katastrofy.globalna)} szansy na turę. Naraz trwa jeden kryzys – kliknij jego pasek u góry, aby zobaczyć szczegóły.`), tab(['Kryzys', 'Skutek', 'Trwa'], Object.values(M.KATASTROFY.globalne).map(K => [`<b>${esc(K.nazwa)}</b>`, esc(K.opis), tur(K.tury)])))
       + s('Katastrofy w twoim kraju', p(`Szansa ${pr(R.katastrofy.lokalna)} na turę.`), w('Trzęsienie ziemi', 'niszczy budynek'), w('Huragan', 'zabiera połowę zapasu dwóch surowców'), w('Powódź', '−10% skarbca i −1% poparcia'), w('Tornado', 'niszczy jedną budowę (gdy żadnej nie ma: −5% skarbca)'), w('Susza', '−6% skarbca'), w('Epidemia', '−5% poparcia'))

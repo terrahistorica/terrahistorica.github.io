@@ -463,9 +463,9 @@
     // sojusze = mnożnik chęci do sojuszy; czlowiek = jak bardzo komputer upatruje sobie gracza jako cel (0–1);
     // przewaga = jaka przewaga sił wystarcza komputerowi do wojny; koalicja = szansa, że dołączy do wojny z graczem
     trudnosc: {
-      spokojny:  { nazwa: 'Spokojny', opis: 'komputer rzadko zaczyna wojny, zawiera mało sojuszy i nie upatruje sobie ludzi', agresja: 0.5, sojusze: 0.6, czlowiek: 0, przewaga: 1.4, koalicja: 0 },
-      normalny:  { nazwa: 'Normalny', opis: 'komputer walczy, gdy ma przewagę, i czasem bierze na cel gracza', agresja: 1, sojusze: 1, czlowiek: 0.4, przewaga: 1.25, koalicja: 0.1 },
-      agresywny: { nazwa: 'Agresywny', opis: 'częste wojny, więcej sojuszy (także przeciw tobie), koalicje dołączające do twoich wojen', agresja: 1.7, sojusze: 2.2, czlowiek: 1, przewaga: 1.1, koalicja: 0.25 }
+      spokojny:  { nazwa: 'Spokojni', opis: 'rywale rzadko zaczynają wojny, zawierają mało sojuszy i nie upatrują sobie graczy', agresja: 0.5, sojusze: 0.6, czlowiek: 0, przewaga: 1.4, koalicja: 0 },
+      normalny:  { nazwa: 'Normalni', opis: 'rywale walczą, gdy mają przewagę, i czasem biorą na cel gracza', agresja: 1, sojusze: 1, czlowiek: 0.4, przewaga: 1.25, koalicja: 0.1 },
+      agresywny: { nazwa: 'Agresywni', opis: 'częste wojny, więcej sojuszy (także przeciw tobie), koalicje dołączające do twoich wojen', agresja: 1.7, sojusze: 2.2, czlowiek: 1, przewaga: 1.1, koalicja: 0.25 }
     },
     // sprzęt wojskowy i fabryki zbrojeniowe
     zbrojenia: {
@@ -2153,7 +2153,7 @@
   };
 
   // ---- Ceny i koszty --------------------------------------------------------------
-  const doplata = N => 1 + Z.ZASADY.doplataKorupcja * N.d.korupcja;
+  const doplata = N => (1 + Z.ZASADY.doplataKorupcja * N.d.korupcja) * (N.trud || 1);   // trud = poziom trudności (js/start.js)
 
   // ---- Stabilność: poziom docelowy z sytuacji kraju (co turę poparcie zbliża się do niego o ZASADY.stabilnosc.dryf) ----
   // Zwraca { cel, skladniki: [{ opis, v }] } – v w krokach (1 krok = 5% poparcia)
@@ -2436,6 +2436,8 @@
     if (Z.mocarstwo(stan, n) && Z.stopienZloza(stan, n, s) === 0) { m *= 1 - Z.ZASADY.zloza.importUbogie; czynniki.push(`ubogie złoże −${Math.round(Z.ZASADY.zloza.importUbogie * 100)}%`); }
     const zd = Z.zd(stan, n).rabatKart;
     if (zd) { m *= zd; czynniki.push(`${Z.zd(stan, n).nazwa} −${Math.round((1 - zd) * 100)}%`); }
+    const tr = stan.narody[n].trud;
+    if (tr && tr !== 1) { m *= tr; czynniki.push(`poziom trudności ${tr > 1 ? '+' : '−'}${Math.round(Math.abs(tr - 1) * 100)}%`); }
     if (naftowy(stan, s, n) !== 1) { m *= naftowy(stan, s, n); czynniki.push('kryzys naftowy +60%'); }
     if (czarny) { m *= K.czarny.cena; czynniki.push(`przemyt +${Math.round((K.czarny.cena - 1) * 100)}%`); }
     // nigdy taniej niż tyle, żeby surowca z kontraktu nie dało się od razu odsprzedać z zyskiem
@@ -3333,7 +3335,7 @@
     politykaLudnosciowa(stan, n);
   }
   // co turę: dopłaty dla rodzin (bez pieniędzy program się kończy) i napływ ludzi z państw, w których żyje się gorzej
-  Z.kosztPolityki = (stan, n, typ) => zaokr(((Z.POLITYKI[typ] || {}).koszt || 0) * Z.ludnosc(stan, n) / 100);
+  Z.kosztPolityki = (stan, n, typ) => zaokr(((Z.POLITYKI[typ] || {}).koszt || 0) * Z.ludnosc(stan, n) / 100 * (stan.narody[n].trud || 1));
   function politykaLudnosciowa(stan, n) {
     const N = stan.narody[n], P = Z.POLITYKI[N.pol && N.pol.typ];
     if (!P) return;
@@ -3579,7 +3581,7 @@
       wpis(stan, `🌍 Koniec kryzysu: ${Z.KATASTROFY.globalne[stan.kryzys.typ].nazwa}.`, 'wazne', ludzie);
       stan.kryzys = null;
     }
-    if (stan.kryzys || stan.runda < 3 || los(stan) >= R.katastrofy.globalna) return;
+    if (stan.kryzys || stan.runda < 3 || los(stan) >= R.katastrofy.globalna * Z.poziomGry(stan).kryzysy) return;
     const typ = wybierz(stan, Object.keys(Z.KATASTROFY.globalne)), K = Z.KATASTROFY.globalne[typ];
     stan.kryzys = { typ, do: stan.runda + K.tury };
     let opis = K.opis;
@@ -3666,7 +3668,7 @@
     for (const k of Z.kontraktyNarodu(stan, n)) {
       if (k.czarny && kontrolaPrzemytu(stan, k)) continue;
       for (let i = 0; i < (k.czarny ? R.kontrakty.czarny.naTure : 1) && k.zostalo > 0; i++) N.raport.push(dostawaKontraktu(stan, k));
-      if (k.zostalo <= 0 && stan.kontrakty.includes(k)) { stan.kontrakty = stan.kontrakty.filter(x => x !== k); N.raport.push(`Kontrakt wygasł: ${opisKontraktu(k)} (${stan.narody[k.od].nazwa}). Możesz podpisać nowy.`); }
+      if (k.zostalo <= 0 && stan.kontrakty.includes(k)) { stan.kontrakty = stan.kontrakty.filter(x => x !== k); N.raport.push(`Kontrakt wygasł: ${opisKontraktu(k)} (${stan.narody[k.od].nazwa}). Możesz podpisać nowy.`); hak('wygaslKontrakt', stan, n, k); }
     }
     //    złoża się wyczerpują: po wydobyciu określonej ilości stopień złoża spada (ubogie nie spada)
     for (const [s, ile] of Object.entries(Z.wydobycieKopaln(stan, n))) {
@@ -3732,7 +3734,7 @@
     // wymiana technologii: sojusznik z wyższą technologią pomaga nadrabiać
     if (stan.sojusze.length && Z.sojusznicyTraktatowi(stan, n).some(x => stan.narody[x].d.technologia > N.d.technologia)) dodajUlamek(N, 'technologia', R.sojusz.technologia);
     // katastrofa lokalna
-    if (stan.runda > 1 && los(stan) < R.katastrofy.lokalna * (1 - perk(N, 'szczescie'))) katastrofaLokalna(stan, n);
+    if (stan.runda > 1 && los(stan) < R.katastrofy.lokalna * (N.kat || 1) * (1 - perk(N, 'szczescie'))) katastrofaLokalna(stan, n);
     if (stan.runda > 1 && los(stan) < R.szczescie * (1 + perk(N, 'szczescie'))) dobreWydarzenie(stan, n);
     if (!zd.bezChaosu && N.d.stabilnosc <= -4 && los(stan) < 0.3) {
       const mozliwe = Object.keys(Z.DZIALY).filter(k => !Z.DZIALY[k].minus && !Z.DZIALY[k].pochodny && k !== 'stabilnosc' && N.d[k] > 0);
@@ -3744,6 +3746,7 @@
     }
     // 7. zadania: nowe w miejsce wykonanych, sprawdzenie postępu
     synchronizuj(stan, n);
+    hak('poczatek', stan, n, N);
     uzupelnijZadania(stan, n);
     sprawdzZadania(stan, n);
   };
@@ -3771,6 +3774,7 @@
       sprawdzZadania(stan, n);
       if (N.zad.zrobione.length > zrobione) w.zadania = N.zad.zrobione.slice(zrobione).map(z => `Zadanie wykonane: ${z.nazwa}. Wybierz nagrodę.`);
     }
+    if (w.ok) hak('akcja', stan, n, a, w, N);
     if (w.tekst) w.tekst = gram(w.tekst);
     if (w.blad) w.blad = gram(w.blad);
     return w;
@@ -5685,7 +5689,7 @@
     // sojusznicy obrońcy (z traktatu – nie patron ani satelity) graniczący z agresorem przystępują do wojny;
     // pozostali pomagają bez wojny (Z.pomocnicy: część siły na froncie, kontyngent na prośbę)
     for (const s of Z.sojusznicyTraktatowi(stan, b)) {
-      if (s === a || Z.wWojnie(stan, s, a) || Z.wSojuszu(stan, s, a) || Z.zalezne(stan, s, a) || !Z.styk(stan, s, a)) continue;
+      if (s === a || Z.wWojnie(stan, s, a) || Z.wSojuszu(stan, s, a) || Z.zalezne(stan, s, a) || !Z.styk(stan, s, a) || Z.ochronaStartu(stan, s)) continue;
       zacznij(s, a, true);
       wpis(stan, `${stan.narody[s].nazwa} graniczy z agresorem, dotrzymuje sojuszu i wypowiada wojnę: ${A.nazwa}.`, 'wazne', [s, a]);
     }
@@ -6015,7 +6019,7 @@
     const czesci = D.czesci(stan, n, N, z).map(c => Object.assign({}, c, { ok: c.jest >= c.cel, p: c.jest >= c.cel ? 1 : ogr(c.p !== undefined ? c.p : c.jest / c.cel, 0, 0.99) || 0 }));
     return { nazwa: D.nazwa, pkt: z.pkt, duze: !!Z.ZADANIA.duze[z.t], czesci, opis: czesci.map(c => c.opis).join(' · '), gotowe: czesci.every(c => c.ok) };
   };
-  Z.kosztWymiany = (stan, n) => zaokr(Z.ZASADY.zadania.wymiana * Math.pow(Z.ZASADY.zadania.wzrost, stan.narody[n].zad ? stan.narody[n].zad.wymiany : 0), 1);
+  Z.kosztWymiany = (stan, n) => zaokr(Z.ZASADY.zadania.wymiana * Math.pow(Z.ZASADY.zadania.wzrost, stan.narody[n].zad ? stan.narody[n].zad.wymiany : 0) * (stan.narody[n].trud || 1), 1);
   // Pierwsza tura: rozdanie małych zadań (każde innego typu). Później nowych nie ma – tylko zadanie,
   // które stało się niewykonalne (np. państwo z zadania przestało istnieć), jest za darmo zamieniane na inne.
   function uzupelnijZadania(stan, n) {
@@ -6217,7 +6221,7 @@
   };
 
   // wnętrze zasad dla plików z walką o wpływy (js/wplywy*.js); hak(nazwa, …) uruchamia to, co te pliki dopisały do Z.haki
-  Z.haki = { runda: [], tura: [], wojna: [], upadek: [], przewrot: [], satelita: [], dochod: [], mnoznikPodatkow: [], cenaKontraktu: [], kopalnia: [], uderzenie: [], apokalipsa: [], zadanie: [], propozycja: {} };
+  Z.haki = { runda: [], tura: [], poczatek: [], akcja: [], wygaslKontrakt: [], wojna: [], upadek: [], przewrot: [], satelita: [], dochod: [], mnoznikPodatkow: [], cenaKontraktu: [], kopalnia: [], uderzenie: [], apokalipsa: [], zadanie: [], propozycja: {} };
   Z.wew = { AKCJE, NAZWY_PROP, los, wybierz, zaokr, ogr, lb, klucz, calk, wpis, zaplac, niestac, doplata, dodajUlamek, dodajSurowiec, dodajSprzet, dodajObiekt, zniszczBudynek, synchronizuj, wazne, zywy, propozycja, wypowiedzWojne, ustanowSatelite, opuscSojusze, odparty, stracSprzet, przeliczFronty, zdarzenie, nieDziala, naTure, zdejmijBudynek };
   global.Mocarstwa = Z;
   if (typeof module !== 'undefined') module.exports = Z;
