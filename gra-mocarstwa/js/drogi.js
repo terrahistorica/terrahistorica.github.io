@@ -41,7 +41,7 @@
   Z.udzialyWydobycia = function (stan, n) {
     const s = Z.swiat(stan), moje = {};
     for (const x of new Set([n, ...Z.satelityNarodu(stan, n), ...Z.strefa(stan, n)])) for (const [k, q] of Object.entries(s.wyd[x] || {})) moje[k] = (moje[k] || 0) + q;
-    return Object.keys(Z.SUROWCE).map(k => ({ s: k, u: s.sumaWyd[k] > 0 ? Math.min(1, (moje[k] || 0) / s.sumaWyd[k]) : 0 })).sort((a, b) => b.u - a.u || (a.s < b.s ? -1 : 1));
+    return Z.KOPALINY.map(k => ({ s: k, u: s.sumaWyd[k] > 0 ? Math.min(1, (moje[k] || 0) / s.sumaWyd[k]) : 0 })).sort((a, b) => b.u - a.u || (a.s < b.s ? -1 : 1));
   };
   Z.DROGI.monopol = { nazwa: 'Monopol', ikona: '⛏️', tury: R.monopol.tury, wplywyAI: 1.4, opis: 'większość światowego wydobycia kilku surowców', final: 'Bez twojej zgody nie ruszy żadna fabryka na świecie.',
     stan: (stan, n) => { const cel = R.monopol.prog * 100, l = Z.udzialyWydobycia(stan, n).slice(0, prog(stan, R.monopol.surowce)); return { ok: l.every(x => x.u * 100 >= cel), czesci: l.map(x => ({ opis: Z.SUROWCE[x.s].nazwa, jest: x.u * 100, cel, jedn: '%' })) }; } };

@@ -103,7 +103,7 @@ Użytkownik zaakceptował wszystkie 50 pomysłów i dodał poziomy trudności. P
 ## Partie
 1. ✅ Start i wygoda (1–13, 52).
 2. ✅ Twój kraj (14–20, 51).
-3. Gospodarka (21–26).
+3. ✅ Gospodarka (21–26).
 4. Wojna (27–33, 53, 54).
 5. Nauka (34–37).
 6. Rywale i wydarzenia (39, 40, 42–45).
@@ -131,3 +131,16 @@ Użytkownik zaakceptował wszystkie 50 pomysłów i dodał poziomy trudności. P
 - Przewrót (dyktatura, monarchia) grozi od tury 6 przy poparciu 40% i mniej albo wojsku poniżej 30.
 - Gracz nie zmienia sam ustroju. Zmienić go może tylko przewrót.
 - Liceum stawia się w mieście, w którym jest szkoła. Uczelnia nie wymaga liceum, ale szkoły i licea ją wzmacniają (razem najwyżej dwa razy). Wykształcenie podnosi PKB najwyżej o 15%.
+
+**Partia 3**
+- Stal jest potrzebna do czołgów, wozów bojowych i okrętów (zamiast rudy). Artyleria, śmigłowce i ciężarówki dalej potrzebują rudy.
+- W pokoju wojsko pali zwykłą ropę, a na wojnie paliwo. Ataki i operacje też kosztują paliwo. Bez paliwa wojsko pali 1,5 raza więcej ropy, więc brak rafinerii nie zatrzymuje wojny.
+- Huta: 2 000 t rudy i 1 000 t węgla dają 2 000 t stali na turę. Rafineria: 2 000 t ropy daje 2 000 t paliwa. Najwyżej 3 takie zakłady każdego rodzaju. Stal i paliwo można też kupić w kontraktach.
+- Równy start: każdy ma tyle samo plonów i sieć prądu z zapasem. Żyzność ziemi zmienia tylko plony nowych farm.
+- Małe kraje nie mają prądu, inflacji ani udziałów na giełdzie.
+- Światowa cena surowca mieści się między 70% a 150% zwykłej i zmienia się zwykle o najwyżej 6% na turę. Czasem jeden surowiec nagle drożeje albo tanieje na 4 tury.
+- Inflacja: zwykła 2%. Każdy punkt ponad to podnosi wszystkie koszty o 1%. Powyżej 6% spada poparcie. Dodałem do niej stopy procentowe (niskie, zwykłe, wysokie) i dodruk pieniędzy.
+- Giełda: jedno państwo może mieć najwyżej 25% udziałów innego, wszyscy razem 60%, a na turę kupuje się najwyżej 10%. Prowizja 3%. W czasie wojny udziały są zamrożone, a po upadku państwa przepadają. Udział zwraca się po około 12 turach.
+- Farmy wiatrowe można budować od 1930 roku, a panele słoneczne od 1960, więc w 1936 paneli nie ma. Ustawa o zielonej energii daje +25% prądu z wiatru i słońca, a ustawa dla wsi +20% plonów.
+- Lewica u władzy może zażądać farm wiatrowych, tak jak w Twoim przykładzie.
+- Dane o tym, kto sprzedaje stal, paliwo i żywność, oraz żyzność krajów są przybliżone.

@@ -178,6 +178,34 @@
         + s('Każda szkoła / każde liceum na poziomie 2', w('Uczelnie w całym kraju', `+${pr(S.uczelnia.szkola)} / +${pr(S.uczelnia.liceum)} (razem najwyżej +${pr(S.uczelniaMax)})`), w('Poparcie', `+${l(S.poparcie.szkola * 5)}% / +${l(S.poparcie.liceum * 5)}% (razem najwyżej +${l(S.poparcieMax * 5)}%)`), w('PKB co turę', `+${M.liczba(S.pkb.szkola * 100, 2)}% / +${M.liczba(S.pkb.liceum * 100, 2)}% (razem najwyżej +${pr(S.pkbMax)})`), w('Nowi naukowcy', '+400 / +600 na turę'));
     } };
 
+    // ---- Gospodarka świata (js/gospodarka.js) ----
+    const Fi = R.finanse, pkt = x => `${x > 0 ? '+' : x < 0 ? '−' : ''}${l(Math.abs(x))} pkt`, zn = x => `${x > 0 ? '+' : '−'}${pr(Math.abs(x))}`;
+    T.inflacja = { g: 'Gospodarka', i: '💹', t: 'Inflacja, stopy procentowe i dodruk', h: () => {
+      const I = Fi.inflacja;
+      return s('Co robi inflacja', w(`Powyżej ${I.bez}%`, 'każdy punkt podnosi wszystkie koszty o 1%'), w(`Powyżej ${I.gniew}%`, `poziom docelowy poparcia −${l(5 / I.poparcie, 1)}% za każdy punkt`), w('Zmiana', `najwyżej o ${l(I.krok)} pkt na turę`))
+        + s('Skąd się bierze', w('Zwykła', `${I.baza}%`), w('Wojna', pkt(I.wojna)), w('Gospodarka wojenna', pkt(I.gw)), w('Braki surowców', pkt(I.braki)), w('Drogie surowce na świecie', `ceny wyższe o 10% to ${pkt(I.ceny / 10)}`), w('Brak 10% prądu', pkt(I.prad / 10)), w('Podatki niskie / wysokie', `${pkt(I.podatki[0])} / ${pkt(I.podatki[2])}`), w('Każdy duży / mały wydatek budżetu', `${pkt(I.budzet[2])} / ${pkt(I.budzet[0])}`))
+        + s('Stopy procentowe', p(`Zmiana raz na ${tur(I.co)}.`), tab(['Stopy', 'Inflacja', 'Podatki'], ['Niskie', 'Zwykłe', 'Wysokie'].map((n, i) => [`<b>${n}</b>`, I.stopy[i].v ? pkt(I.stopy[i].v) : 'bez zmian', I.stopy[i].podatki ? zn(I.stopy[i].podatki) : 'bez zmian'])))
+        + s('Dodruk pieniędzy', w('Dostajesz od razu', `${pr(I.dodruk.kwota)} podatków z jednej tury`), w('Inflacja', `${pkt(I.dodruk.v)}, potem co turę o ${I.dodruk.spadek} pkt mniej`), w('Jak często', `raz na ${tur(I.dodruk.przerwa)}`));
+    } };
+    T.prad = { g: 'Gospodarka', i: '🔌', t: 'Prąd', h: () => {
+      const E = Fi.prad, naz = x => M.BUDYNKI[x].nazwa, gr = {};
+      for (const [x, v] of Object.entries(E.bierze)) (gr[v] = gr[v] || []).push(naz(x));
+      return s('Zasady', p('Budynki i miasta zużywają prąd. Gdy jest go za mało, wszystkie budynki pracują słabiej: przy braku 20% prądu dają o 20% mniej.'), w('Najmniej', `${pr(E.min)} mocy`), w('Na początku gry', 'każdy ma sieć z zapasem prądu'), w('Miasta', `${l(E.miasto)} GW na 1 mln mieszkańców`))
+        + s('Skąd wziąć prąd (poziom 2)', Object.entries(E.daje).map(([x, v]) => w(naz(x), `+${l(v)} GW${M.BUDYNKI[x].odRoku ? `, od ${M.BUDYNKI[x].odRoku} roku` : ''}`)).join(''))
+        + s('Zużycie na poziomie 1', Object.entries(gr).sort((a, b) => b[0] - a[0]).map(([v, x]) => w(`${l(+v, 2)} GW`, x.join(', '))).join('')) + s('Wyższy poziom budynku', w('Poziomy 2 / 3 / 4', `zużycie ×${E.poziom.slice(2).map(x => l(x)).join(' / ×')}`));
+    } };
+    T.zywnosc = { g: 'Gospodarka', i: '🌾', t: 'Żywność i farmy', h: () => {
+      const Q = Fi.rola, zy = M.ZYZNOSC[UI.stan.scenariusz] || {}, moc = M.scen(UI.stan).grywalne;
+      return s('Zasady', w('Zużycie', `${M.ilosc('zywnosc', Q.zuzycie)} na 1 mln mieszkańców miast co turę`), w('Na początku gry', 'rolnictwo wystarcza każdemu, ale miasta rosną'), w('Gdy zabraknie', `poziom docelowy poparcia −${l(-R.stabilnosc.braki * 5)}%`), w('Utracone ziemie', 'dają mniej plonów'))
+        + s('Skąd wziąć więcej', w('Farma (poziom 2)', `+${M.ilosc('zywnosc', Q.farma)} na turę × żyzność ziemi; stoi poza miastem`), w('Kontrakt', 'kupujesz od innych krajów'), w('Susza', `plony ×${l(Q.susza)} przez ${tur(Q.suszaTury)}`))
+        + s('Żyzność ziemi', tab(['Ziemia', 'Farmy', 'Kraje'], Q.nazwy.map((n, i) => [`<b>${n}</b>`, `×${l(Q.zyznosc[i])}`, i === 2 ? 'pozostałe mocarstwa' : moc.filter(x => zy[x] === i && UI.stan.narody[x]).map(x => esc(UI.stan.narody[x].nazwa)).join(', ') || '–']).reverse()));
+    } };
+    T.gielda = { g: 'Gospodarka', i: '📈', t: 'Giełda', h: () => {
+      const Q = Fi.gielda;
+      return s('Co daje', p('Kupujesz udziały w gospodarce innego mocarstwa. Co turę dostajesz część jego zysku, a wartość udziałów rośnie i spada razem z jego PKB.'), w('1% udziałów kosztuje', `${pr(Q.cena)} PKB z jednej tury × kurs`), w('Dywidenda z 1%', `${pr1(Q.dywidenda)} PKB co turę`), w('Kurs', `od ${pr(Q.min)} do ${pr(Q.max)}; spada od wojen i kryzysów`))
+        + s('Zasady', w('Prowizja', `${pr(Q.prowizja)} przy kupnie i sprzedaży`), w('Jedno państwo', `najwyżej ${Q.naPanstwo}% udziałów, ${Q.naTure}% na turę`), w('Wszyscy razem', `najwyżej ${Q.razem}% jednego państwa`), w('Wojna z tym państwem', 'udziały zamrożone, bez dywidend'), w('Upadek państwa', 'udziały przepadają'), w('Sankcje', 'nie kupisz udziałów'));
+    } };
+
     T.dzialy = { g: 'Gospodarka', i: '🏛️', t: 'Działy państwa', h: () =>
       s('Działy rosną same, nie za pieniądze', tab(['Dział', 'Co daje', 'Jak rośnie'], Object.entries(M.DZIALY).map(([, D]) => [`${D.ikona} <b>${esc(D.nazwa)}</b>`, esc(D.opis), esc(D.jak || '')]))) };
     T.podatki = { g: 'Gospodarka', i: '💵', t: 'PKB i podatki', h: () => {
@@ -286,6 +314,15 @@
       return s('Sprzedaż od ręki', w('Porcja', `${M.ilosc('wegiel', Q.porcja)} albo ${M.ilosc('uran', Q.porcja)}`), w('Najwięcej', `${Q.naTure} porcji jednego surowca na turę`), w('Cena', `${pr(R.sprzedaz)} ceny bazowej (złoto 70%)`), w('Każda porcja', `obniża cenę na całym świecie o ${pr(Q.spadek)} (najniżej do ${pr(Q.min)})`), w('Co turę', `cena wraca o ${pr(Q.odbicie)}`))
         + s('Złoto', p('Bank złota, rezerwa i zakupy za złoto mają osobną stronę w „Dane”.'));
     } };
+    T.cenySwiata = { g: 'Surowce', i: '🌍', t: 'Światowe ceny surowców', h: () => {
+      const C = Fi.ceny;
+      return s('Zasady', p('Im więcej świat zużywa i zamawia surowca, a im mniej go wydobywa, tym jest droższy. Cena działa na nowe kontrakty i na sprzedaż.'), w('Zakres', `od ${pr(C.min)} do ${pr(C.max)} zwykłej ceny`), w('Zmiana', `zwykle najwyżej ${pr(C.krok)} na turę`), w('Nagłe skoki', `${pr(C.wstrzas)} szans na turę: jeden surowiec drożeje albo tanieje o ${pr(C.wstrzasIle[0])}–${pr(C.wstrzasIle[1])} na ${tur(C.wstrzasTury)}`), w('Podpisane kontrakty', 'zachowują swoją cenę'));
+    } };
+    T.towary = { g: 'Surowce', i: '🏭', t: 'Stal i paliwo', h: () => {
+      const P = Fi.przerob, li = o => Object.entries(o).map(([x, q]) => `${M.SUROWCE[x].nazwa.toLowerCase()} ${M.ilosc(x, q)}`).join(' + '), z = R.zbrojenia.stal;
+      return s('Skąd je wziąć', w('Huta (poziom 2)', `${li(P.huta.z)} → ${li(P.huta.na)} na turę`), w('Rafineria (poziom 2)', `${li(P.rafineria.z)} → ${li(P.rafineria.na)} na turę`), w('Kontrakt', 'kupujesz gotowy towar od innych krajów'))
+        + s('Do czego', w('Stal', `czołgi, wozy i okręty (${z.fabryki.map(x => M.BUDYNKI[x].nazwa.toLowerCase()).join(', ')})`), w('Paliwo', 'wojsko w czasie wojny, ataki i operacje'), w('Wojna bez paliwa', `wojsko pali ${l(Fi.ropaZaPaliwo)}× więcej zwykłej ropy`));
+    } };
     T.zloto = { g: 'Surowce', i: '🥇', t: 'Złoto: bank, rezerwa i zakupy', h: () => {
       const B = R.bank, C = M.ZDOLNOSCI.banki;
       return s('🏛️ Rezerwa złota', p('Złoto w banku jest pokryciem twojej waluty. Im więcej go masz w stosunku do gospodarki, tym wyższe podatki.'), w('Najwięcej', `<span class="zielony">+${pr1(B.rezerwa.podatki)} podatków</span> (Szwajcaria +${pr1(B.rezerwa.podatki * C.rezerwa)})`), w('Pełna rezerwa', `złoto w banku (razem z premią) warte ${l(B.rezerwa.tury)}× tyle, co podatki z jednej tury (1% PKB)`), w('Większa gospodarka', 'potrzebuje więcej złota'))
@@ -303,8 +340,8 @@
         + s('Przetwórstwo', p(`Gdy co najmniej ${pr(Q.przetworstwo.prog)} zużywanych surowców przychodzi z kontraktów, twoje firmy dają +${pr(Q.przetworstwo.pkb)} PKB.`));
     } };
     T.utrzymanie = { g: 'Surowce', i: '🔥', t: 'Zużycie surowców', h: () =>
-      s('Obywatele', w('Na 1 mln mieszkańców co turę', `po ${M.ilosc('wegiel', R.zuzycieObywateli.wegiel)} węgla, gazu i ropy`), w('Elektrownie', 'zmniejszają zużycie'), w('Gdy zabraknie', `poziom docelowy poparcia spada o ${l(-R.stabilnosc.braki * 5)}%`))
-      + s('Wojsko', w('Piechota', 'ruda żelaza i trochę ropy'), w('Sprzęt', 'ropa – ile pali, widać w „Dane” przy sprzęcie'), w('W czasie wojny', `${R.zuzycieWojna}× więcej`), w('Gdy zabraknie', 'wojsko walczy z połową siły')) };
+      s('Obywatele', w('Na 1 mln mieszkańców co turę', `po ${M.ilosc('wegiel', R.zuzycieObywateli.wegiel)} węgla, gazu i ropy`), w('Żywność', `${M.ilosc('zywnosc', Fi.rola.zuzycie)} na 1 mln mieszkańców`), w('Elektrownie', 'zmniejszają zużycie węgla, gazu i ropy'), w('Gdy zabraknie', `poziom docelowy poparcia spada o ${l(-R.stabilnosc.braki * 5)}%`))
+      + s('Wojsko', w('Piechota', 'ruda żelaza i trochę ropy'), w('Sprzęt', 'ropa – ile pali, widać w „Dane” przy sprzęcie'), w('W czasie wojny', `${R.zuzycieWojna}× więcej, a zamiast ropy paliwo`), w('Gdy zabraknie', 'wojsko walczy z połową siły')) };
     T.szlaki = { g: 'Surowce', i: '⚓', t: 'Szlaki morskie, cieśniny i tranzyt', h: () =>
       s('Szlaki morskie', p('Każde państwo korzysta ze szlaku najbliższego swojej stolicy. Tamtędy płyną jego dostawy i handel.'), w('Blokada szlaku', `${tur(R.szlaki.blokadaTury)}: dostawy morskie stoją, a umowy handlowe dają połowę`), w('Relacje', `−${R.szlaki.relacje} z każdym, kto korzysta ze szlaku`), w('Przejęcie statków', `zabiera najcenniejszy transport; okradzione państwo jest potem bezpieczne przez ${tur(R.szlaki.konwoj)}`))
       + s('Cieśniny i kanały', p('Kto kontroluje cieśninę, może ją zamknąć przed wybranym państwem.'), w('Skutek', `jej surowce droższe o ${pr(R.blokadaCena - 1)} i idą turę dłużej`), w('Relacje z zablokowanym', '−30'), w('Cudza cieśnina', `namów właściciela w negocjacjach (na ${R.blokadaTury} tur)`))

@@ -198,7 +198,7 @@
     }
     dodaj('ogólne poparcie', ogr(kroki(N) * G.poparcie, -15, 15));
     if (g === 'rob' && Z.bezrobocie(stan, n) > Z.ZASADY.miasta.bezrobocie.prog) dodaj('bezrobocie', G.bezrobocie);
-    if (N.braki && N.braki >= stan.runda - 1) dodaj('braki paliw', G.braki);
+    if (N.braki && N.braki >= stan.runda - 1) dodaj('puste półki', G.braki);
     return l;
   };
   Z.celGrupy = (stan, n, g) => ogr(K.grupy.start + Z.powodyGrupy(stan, n, g).reduce((a, x) => a + x.v, 0), 0, 100);

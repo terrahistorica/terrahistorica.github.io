@@ -183,7 +183,8 @@
       const odp = AI.ocenPropozycje(stan, p);
       M.akcja(stan, n, { typ: 'odpowiedz', id: p.id, zgoda: odp === true || !!(odp && odp.zgoda) });
     }
-    if (AI.kraj) AI.kraj(stan, n, N);   // ustawy, ministrowie, podatki, wybory (js/kraj.js)
+    if (AI.kraj) AI.kraj(stan, n, N);
+    if (AI.gospodarka) AI.gospodarka(stan, n, N);   // ustawy, ministrowie, podatki, wybory (js/kraj.js)
     const wojna = M.wrogowie(stan, n).length > 0;
     const potrz = M.potrzebyZadan(stan, n);   // czego wymagają zadania tego państwa (puste, gdy zadań nie ma)
     tajne(stan, n, N, wojna, potrz);
@@ -660,7 +661,8 @@
       ile = Math.floor(Math.min(ile, budzet / cena, Math.max(1, (moc * 3) / S.cena)));
       if (ile < 1) return false;
       const sur = M.surowceZamowienia(typ, S.cena * ile);
-      if (Object.entries(sur).some(([s, q]) => N.sur[s] < q + (zuz[s] || 0) * 2)) return false;
+      const brakS = Object.entries(sur).filter(([s, q]) => N.sur[s] < q + (zuz[s] || 0) * 2);
+      if (brakS.length) { if (chce) for (const [s, q] of brakS) if (M.SUROWCE[s].towar) chce[s] = Math.max(chce[s] || 0, Math.min(q, 8) + (zuz[s] || 0) * 2); return false; }
       const w = M.akcja(stan, n, od ? { typ: 'zamow', sprzet: typ, od, ile } : { typ: 'zamow', sprzet: typ, ile });
       if (w.ok) budzet -= cena * ile;
       return w.ok;
@@ -775,7 +777,7 @@
       // kopalnia do zadania: surowiec, który państwo zużywa (na bogatszym złożu chętniej), a jak takiego nie ma – najbogatsze złoże
       // (od wersji 18 kopalnię da się postawić wszędzie: brak złoża liczy się jak ubogie)
       const zz = M.zuzycie(stan, n).razem;
-      const s = M.BUDYNKI[typ].wybor ? Object.keys(M.SUROWCE).sort((a, b) => (zz[b] || 0) * M.mnoznikZloza(stan, n, b) - (zz[a] || 0) * M.mnoznikZloza(stan, n, a) || M.zloze(stan, n, b) - M.zloze(stan, n, a))[0] : undefined;
+      const s = M.BUDYNKI[typ].wybor ? M.KOPALINY.slice().sort((a, b) => (zz[b] || 0) * M.mnoznikZloza(stan, n, b) - (zz[a] || 0) * M.mnoznikZloza(stan, n, a) || M.zloze(stan, n, b) - M.zloze(stan, n, a))[0] : undefined;
       if (M.BUDYNKI[typ].wybor && !s) continue;
       if (stac(typ, 1.1)) { if (kup(stan, n, typ, s)) return; }
       else if (M.BUDYNKI[typ].kupno && N.skarb >= M.kosztBudowy(stan, n, typ, 'kupno').pieniadze + REZERWA + 40 && M.akcja(stan, n, { typ: 'buduj', budynek: typ, s, tryb: 'kupno' }).ok) return;
@@ -789,13 +791,13 @@
     if (lab > 0) potrzeba.kobalt = (potrzeba.kobalt || 0) + lab * M.ZASADY.nauka.kobalt;
     if (M.mocarstwo(stan, n) && N.sur.zelazo < 10) potrzeba.zelazo = Math.max(potrzeba.zelazo || 0, (wyd.zelazo || 0) + 1);
     const brakuje = s => (potrzeba[s] - (wyd[s] || 0)) * M.mnoznikZloza(stan, n, s);
-    const braki = Object.keys(potrzeba).filter(s => potrzeba[s] > (wyd[s] || 0) && !N.budowy.some(b => b.s === s)).sort((a, b) => brakuje(b) - brakuje(a));
+    const braki = Object.keys(potrzeba).filter(s => !M.SUROWCE[s].towar && potrzeba[s] > (wyd[s] || 0) && !N.budowy.some(b => b.s === s)).sort((a, b) => brakuje(b) - brakuje(a));
     if (braki.length && stac('kopalnia', 1.3) && M.liczbaBudynkow(stan, n, 'kopalnia', true) < 3) { kup(stan, n, 'kopalnia', braki[0]); return; }
     // na dużą kopalnię nie stać – mała kopalnia brakującego surowca
     if (braki.length && stac('szyb', 1.5) && kup(stan, n, 'szyb', braki[0])) return;
     // mocarstwo z bogatym złożem buduje kopalnię na eksport (kontrakty dają lepszą cenę niż zwykła sprzedaż)
     if (!wojna && M.mocarstwo(stan, n) && stac('kopalnia', 1.8) && M.liczbaBudynkow(stan, n, 'kopalnia', true) < 3 && M.los(stan) < 0.3) {
-      const bogate = Object.keys(M.SUROWCE).filter(s => M.zloze(stan, n, s) >= 4 && !N.kopalnie[s] && !N.budowy.some(b => b.s === s))
+      const bogate = M.KOPALINY.filter(s => M.zloze(stan, n, s) >= 4 && !N.kopalnie[s] && !N.budowy.some(b => b.s === s))
         .sort((a, b) => M.SUROWCE[b].cena * M.SUROWCE[b].wydobycie * M.mnoznikZloza(stan, n, b) - M.SUROWCE[a].cena * M.SUROWCE[a].wydobycie * M.mnoznikZloza(stan, n, a));
       if (bogate.length && kup(stan, n, 'kopalnia', bogate[0])) return;
     }
@@ -864,7 +866,7 @@
       const k = M.kosztBudowy(stan, n, 'kopalnia', 'kupno'), wyd = M.wydobycie(stan, n), br = N.brakRozwoju && stan.runda - N.brakRozwoju.r <= 2 ? N.brakRozwoju.sur : {};
       if (k.pieniadze * 2 > wolne()) return false;
       const w = s => ((zuz[s] || 0) + (br[s] ? (s === 'zelazo' ? 6 : 2) : 0) - (wyd[s] || 0) - M.zKontraktow(stan, n, s) - 2 * N.budowy.filter(b => b.s === s).length) * M.mnoznikZloza(stan, n, s);
-      const s = Object.keys(M.SUROWCE).filter(x => zuz[x] > 0 || br[x]).sort((a, b) => w(b) - w(a))[0];
+      const s = M.KOPALINY.filter(x => zuz[x] > 0 || br[x]).sort((a, b) => w(b) - w(a))[0];
       if (!s || w(s) <= 0 || !M.akcja(stan, n, { typ: 'buduj', budynek: 'kopalnia', s, tryb: 'kupno' }).ok) return false;
       kopalnie++;
       return true;
@@ -874,7 +876,7 @@
     const kopalniaZag = () => {
       if (zagr || !M.mocarstwo(stan, n) || M.kopalnieZag(stan, n).length >= M.limitKopalniZag(stan, n)) return false;
       const wyd = M.wydobycie(stan, n), brak = s => (zuz[s] || 0) - (wyd[s] || 0) - M.zKontraktow(stan, n, s) - M.kopalnieZag(stan, n).filter(k => k.s === s && k.za > 0).length * M.SUROWCE[s].wydobycie;
-      for (const s of Object.keys(M.SUROWCE).filter(x => zuz[x] > 0 && brak(x) > 0).sort((a, b) => brak(b) * M.SUROWCE[b].cena - brak(a) * M.SUROWCE[a].cena)) {
+      for (const s of M.KOPALINY.filter(x => zuz[x] > 0 && brak(x) > 0).sort((a, b) => brak(b) * M.SUROWCE[b].cena - brak(a) * M.SUROWCE[a].cena)) {
         if (M.kosztKopalniZag(stan, n, s) * 1.3 > wolne()) continue;
         const cel = M.krajeZeZlozem(stan, s).filter(x => !M.bladKopalniZag(stan, n, x, s)).sort((a, b) => M.relacja(stan, n, b) - M.relacja(stan, n, a))[0];
         if (cel && M.akcja(stan, n, { typ: 'kopalniaZag', cel, s }).ok) { zagr++; return true; }

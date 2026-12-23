@@ -117,6 +117,45 @@ window.EKSPORT = {
       SDN: 2,        // Sudan
       PNG: 1,        // Papua-Nowa Gwinea
       ZWE: 1         // Zimbabwe
+    },
+    // towary (od partii 3 rozwoju): stal, paliwo i żywność – też przybliżone
+    stal: {
+      TWN: 4,        // Tajwan
+      BEL: 3,        // Belgia
+      NLD: 3,        // Holandia
+      SWE: 2,        // Szwecja
+      SVK: 2,        // Słowacja
+      CZE: 2,        // Czechy
+      FIN: 2,        // Finlandia
+      MYS: 2,        // Malezja
+      KAZ: 1,        // Kazachstan
+      LUX: 1         // Luksemburg
+    },
+    paliwo: {
+      NLD: 5,        // Holandia
+      KWT: 5,        // Kuwejt
+      BEL: 3,        // Belgia
+      GRC: 3,        // Grecja
+      MYS: 3,        // Malezja
+      DZA: 2,        // Algieria
+      SWE: 2,        // Szwecja
+      FIN: 1,        // Finlandia
+      LTU: 1         // Litwa
+    },
+    zywnosc: {
+      NLD: 5,        // Holandia
+      THA: 5,        // Tajlandia
+      NZL: 4,        // Nowa Zelandia
+      ROU: 4,        // Rumunia
+      DNK: 3,        // Dania
+      KAZ: 3,        // Kazachstan
+      PRY: 3,        // Paragwaj
+      URY: 3,        // Urugwaj
+      HUN: 2,        // Węgry
+      BGR: 2,        // Bułgaria
+      IRL: 2,        // Irlandia
+      ECU: 1,        // Ekwador
+      MMR: 1         // Mjanma
     }
   },
 
@@ -178,6 +217,34 @@ window.EKSPORT = {
       920: 1,        // Nowa Zelandia
       360: 1,        // Rumunia
       380: 1         // Szwecja
+    },
+    stal: {
+      211: 5,        // Belgia
+      315: 5,        // Czechosłowacja
+      212: 4,        // Luksemburg
+      380: 4,        // Szwecja
+      210: 1,        // Holandia
+      310: 1         // Węgry
+    },
+    paliwo: {
+      360: 5,        // Rumunia
+      210: 4,        // Holandia
+      850: 4,        // Holenderskie Indie Wschodnie
+      101: 3,        // Wenezuela
+      645: 1         // Irak
+    },
+    zywnosc: {
+      390: 5,        // Dania
+      920: 5,        // Nowa Zelandia
+      360: 5,        // Rumunia
+      310: 4,        // Węgry
+      165: 4,        // Urugwaj
+      800: 4,        // Syjam
+      345: 3,        // Jugosławia
+      355: 3,        // Bułgaria
+      205: 3,        // Irlandia
+      40: 2,         // Kuba
+      368: 1         // Litwa
     }
   }
 };

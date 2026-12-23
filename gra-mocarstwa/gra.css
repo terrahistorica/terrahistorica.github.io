@@ -110,10 +110,10 @@ button { transition: background-color .15s, border-color .15s, color .15s; }
 #b-tura { font-size: 15px; padding: 11px 18px; }
 #b-menu { padding: 9px; }
 .surowce {
-  display: grid; width: 100%; padding: 7px var(--odstep); grid-template-columns: repeat(8,1fr);
+  display: grid; width: 100%; padding: 7px var(--odstep); grid-template-columns: repeat(11,1fr);
   border-radius: 0; border-top-color: var(--border); background: #020c1866; font-size: 13px;
 }
-.surowce > span { gap: 10px; justify-content: center; text-align: left; line-height: 1.28; font-weight: 700; }
+.surowce > span { gap: 8px; justify-content: center; text-align: left; line-height: 1.28; font-weight: 700; }
 .surowce > span + span { border-left: 1px solid #ffffff1c; }
 .surowce small { display: block; color: var(--muted); font-weight: 500; font-size: 11px; }
 .surowce .mineral { width: 26px; height: 26px; }
@@ -437,7 +437,7 @@ body:not(:has(#okno)) .komunikaty { bottom: max(106px, var(--dol)); }
 .tlo-okna.tlo-menu .menu-start a { margin-top: 10px; }
 
 /* Mniejsze monitory i urządzenia dotykowe */
-@media (max-width: 1880px) { .legenda [data-co=podklad] span, .legenda [data-co=obiekty] span { display: none; } }   /* miejsce na dolny pasek z ośmioma przyciskami */
+@media (max-width: 2000px) { .legenda [data-co=podklad] span, .legenda [data-co=obiekty] span { display: none; } }   /* miejsce na dolny pasek z dziewięcioma przyciskami */
 @media (max-width: 1200px) {
   :root { --odstep: 10px; }
   .metryki > * { gap: 6px; }
@@ -520,9 +520,9 @@ body:not(:has(#okno)) .komunikaty { bottom: max(106px, var(--dol)); }
   .stat.skarb { flex-wrap: wrap; row-gap: 0; min-width: 0; }
   .potega { grid-column: 3 / 5; justify-self: center; }
   .skarb > span:last-child { font-size: 10px; }
-  .surowce { grid-template-columns: repeat(4,1fr); gap: 4px 0; }
-  .surowce > span { flex-direction: row; gap: 4px; }
-  .surowce > span:nth-child(5) { border: none; }
+  .surowce { grid-template-columns: repeat(6,1fr); gap: 4px 0; font-size: 11px; }
+  .surowce > span { flex-direction: row; gap: 2px; }
+  .surowce > span:nth-child(7) { border: none; }
   .surowce .mineral { width: 18px; height: 18px; }
   .dwie, .zad-male, .rodzaje-wojsk, .zestawy { grid-template-columns: minmax(0,1fr); }
   .poziom.zad.szeroki { width: 45%; }
@@ -1057,7 +1057,7 @@ h2 > .zwijanie { font: 500 13px/1.3 "DM Sans", system-ui, sans-serif; float: rig
 }
 .legenda button.glowny { background: linear-gradient(180deg, #f6d79b, #e3b665); color: #1b1408; }
 #map.tryb-wplywow .symbol-znacznika, #map.tryb-wplywow .szlak-morski, #map.tryb-wplywow .szlak-tlo { display: none; }
-@media (max-width: 1300px) { .legenda [data-co=wplywy] span { display: none; } }
+@media (max-width: 1500px) { .legenda [data-co=wplywy] span { display: none; } }
 .wp-cechy { display: flex; flex-wrap: wrap; gap: 5px 8px; margin: 6px 0; font-size: 13px; }
 .wp-cechy > span { padding: 3px 9px; border-radius: 99px; background: #ffffff0d; border: 1px solid #ffffff14; }
 .wp-zdarzenie { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 6px 0; padding: 8px 10px; border: 1px solid #d9a85a55; border-radius: 10px; background: #d9a85a12; }
@@ -1152,7 +1152,7 @@ kbd { display: inline-block; min-width: 24px; padding: 2px 6px; margin-right: 6p
 .kr-skutki .dobry { color: #9fe3b8; } .kr-skutki .zly { color: #f3a6a0; }
 .kr-grupy, .kr-karty { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 8px; }
 .kr-grupa, .kr-karta { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; padding: 10px 12px; border: 1px solid var(--border); border-radius: 12px; background: var(--panel-2); font-size: 13px; }
-.kr-grupa > button, .kr-karta > button { margin-top: auto; }
+.kr-grupa > button, .kr-karta > button { margin-top: auto; max-width: 100%; white-space: normal; text-align: left; }
 .kr-grupa.zla { border-color: #a5483f; } .kr-grupa.dobra, .kr-karta.dziala { border-color: #3d7a55; }
 .kr-karta.slaba { opacity: .72; }
 .kr-karta.pusta { justify-content: center; align-items: center; color: var(--muted); border-style: dashed; background: none; min-height: 74px; }
@@ -1174,6 +1174,12 @@ kbd { display: inline-block; min-width: 24px; padding: 2px 6px; margin-right: 6p
 .kr-sondaz b { text-align: right; }
 .kr-slup { display: block; height: 14px; border-radius: 4px; background: #ffffff12; overflow: hidden; }
 .kr-slup > span { display: block; height: 100%; border-radius: 0 4px 4px 0; }
+.go-dobry { background: #5fb883; } .go-zly { background: #d9695f; } .go-zwykly { background: #8fa3bd; }
+.go-wykres { width: 80px; height: 22px; vertical-align: middle; } .go-wykres polyline { fill: none; stroke: #8fb4e8; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; } .go-wykres circle { fill: #dbe8fb; }
+.go-dwie { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
+.go-lista { display: grid; gap: 3px; align-content: start; padding: 9px 12px; border: 1px solid var(--border); border-radius: 12px; font-size: 13px; } .go-lista > div { display: flex; justify-content: space-between; gap: 8px; } .go-lista small { color: var(--muted); }
+.go-moje td { background: #5fb88314; }
+.tabela-przewin { overflow-x: auto; }
 @media (max-width: 620px) {
   .kr-poziomy { grid-template-columns: minmax(0, 1fr); } .kr-poziomy button { flex-direction: row; flex-wrap: wrap; }
   .kr-skladniki > div { grid-template-columns: minmax(0, 1fr); gap: 2px; } .kr-sondaz > div { grid-template-columns: minmax(0, 130px) minmax(0, 1fr) 46px; }
