@@ -31,6 +31,7 @@ window.IkonyGry = (() => {
     wplywy: 'M12 2a10 10 0 1 0 .01 0ZM2 12h20M12 2q-9 10 0 20 9-10 0-20Z',
     zamknij: 'M5 5l14 14m0-14L5 19',
     ukryj: 'M5 12h14',
+    arsenal: 'M12 10.5a1.5 1.5 0 1 0 .01 0M10 9 6.5 3A10 10 0 0 0 2 11.5h7M15 11.5h7A10 10 0 0 0 17.5 3L14 9M10 15l-3.500 6a10 10 0 0 0 11 0L14 15',   // znak promieniowania
     sprzet: 'M3 15h18l-2 4H5ZM6 15v-4h10l2 4M10 11V8h4M14 9.5h8M6 19a1 1 0 1 0 .01 0m6 0a1 1 0 1 0 .01 0m6 0a1 1 0 1 0 .01 0',   // czołg
     zbrojenia: 'M3 21V9h3v3h3V9h3v3h3V9h3v12ZM3 21h18M10 21v-4a2 2 0 0 1 4 0v4'                                         // fortyfikacja
   };

@@ -189,6 +189,7 @@
     const zWplywami = AI.wplywy && M.mocarstwo(stan, n), rezW = zWplywami ? rezerwaTur(stan, n, N, wojna) : 0, naW = zWplywami ? M.podatki(stan, n).netto * (wojna ? 0.12 : 0.25) : 0;
     const bogate = zWplywami && N.skarb - rezW > naW * 8;
     if (zWplywami && !bogate) AI.wplywy(stan, n, Math.min(naW, N.skarb - rezW * 0.5));
+    if (AI.bronie) AI.bronie(stan, n, N, Math.max(0, N.skarb - rezW * 0.5) * M.ZASADY.bronie.ai.skarb);   // js/bronie.js
     miasta(stan, n, N, wojna, potrz);
     budowa(stan, n, N, wojna, potrz);
     if (M.mocarstwo(stan, n)) wydajNadwyzke(stan, n, N, wojna);   // mocarstwo nie gromadzi pieniędzy: nadwyżka idzie w gospodarkę
@@ -357,9 +358,9 @@
     const wojna = M.wrogowie(stan, n).length > 0, pod = N.napad && stan.runda - N.napad <= 2, lider = N.zad && M.punktyRazem(N) >= 40;
     if ((wojna || pod || lider) && M.tarcze(stan, n).length < (wojna ? 2 : 1) && N.skarb > REZERWA + 30 + M.kosztOchrony(stan, n) * 2) M.akcja(stan, n, { typ: 'ochrona' });
     // głowica jądrowa (elektrownia atomowa na poziomie 3): gdy grozi wojna albo przy dużej nadwyżce – uran na zadania i elektrownie zostaje
-    const potrzUran = (potrz.sur.uran || 0) + 4 + 2 * M.mocBudynkow(stan, n, 'atomowa'), naZadanie = (potrz.glowice || 0) > (N.glowice || 0) + (N.glowiceW || []).length;
-    if (!M.bladGlowicy(stan, n) && N.sur.uran >= M.ZASADY.atom.glowica.sur.uran + (naZadanie ? 2 : potrzUran) && N.skarb > REZERWA + 60 + M.kosztGlowicy(stan, n).pieniadze
-        && (wojna || pod || naZadanie || (N.skarb > 300 && M.los(stan) < 0.3))) M.akcja(stan, n, { typ: 'glowica' });
+    const kosztG = M.kosztGlowicy(stan, n).pieniadze, potrzUran = (potrz.sur.uran || 0) + 4 + 2 * M.mocBudynkow(stan, n, 'atomowa'), naZadanie = (potrz.glowice || 0) > (N.glowice || 0) + (N.glowiceW || []).length;
+    if (!M.bladGlowicy(stan, n) && N.sur.uran >= M.ZASADY.atom.glowica.sur.uran + (naZadanie ? 2 : potrzUran) && N.skarb > REZERWA + 60 + kosztG
+        && (naZadanie || ((N.glowice || 0) < 5 && (wojna || pod || (N.skarb > 300 && M.los(stan) < 0.3))))) M.akcja(stan, n, { typ: 'glowica' });
     // elektrownia atomowa do zadania „Atom” (poziom 3 – dopiero wtedy głowice): rozbudowa, gdy stać
     if ((potrz.atom || 0) > M.poziomAtomu(stan, n) && N.bud.atomowa > 0) {
       const i = N.obiekty.findIndex(o => o.typ === 'atomowa' && !o.wl && o.rozb !== stan.runda && (o.poz || 1) < potrz.atom), k = i >= 0 ? M.kosztRozbudowy(stan, n, i) : null;

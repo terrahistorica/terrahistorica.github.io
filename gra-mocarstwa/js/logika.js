@@ -676,7 +676,7 @@
     // skutki awarii: ludność −kraj na turę przez „turyKraj” tur, u sąsiadów −sasiedzi przez „turySasiedzi”, poparcie −poparcie kroków;
     // tech1936 = w scenariuszu 1936 elektrownie atomowe i głowice od tego poziomu technologii wojska
     atom: { wegiel: 1.5, gaz: 1.5, ropa: 0.1, ropaMax: 0.2, uran: 1,
-            glowica: { poziom: 3, koszt: 60, sur: { uran: 8 }, tury: 3, max: 5, nietykalny: 5 },
+            glowica: { poziom: 3, koszt: 60, sur: { uran: 8 }, tury: 3, max: 12, nietykalny: 5 },
             awaria: { szansa: 0.005, zaTech: 0.0005, min: 0.001, sabotaz: 0.25, kraj: 0.03, turyKraj: 5, sasiedzi: 0.01, turySasiedzi: 3, poparcie: 3 },
             tech1936: 5 },
     // nauka: limit naukowców = poziom technologii „limit” (100 tys.) albo startowy, jeśli wyższy, + „lab” poziomów za laboratorium
@@ -2806,7 +2806,7 @@
   Z.wartoscSprzedazy = (stan, n, s, porcje) => sprzedazPorcji(stan, n, s, porcje, false);
   Z.kosztMobilizacji = (stan, n) => ({ pieniadze: 0, sur: Z.zd(stan, n).darmowaMobilizacja ? {} : Z.ZASADY.mobilizacja.sur });
   // przeciw = napastnik; kto ma u obrońcy bazy (koncesja wojskowa), przeciw temu obrońca nie ma zwykłej premii
-  Z.premiaObroncy = (stan, n, przeciw) => (przeciw && Z.maBazy(stan, przeciw, n) ? 1 : Z.zd(stan, n).obronca || Z.ZASADY.wojna.obronca) + Z.ZASADY.glowicaObrona * (stan.narody[n].glowice || 0);
+  Z.premiaObroncy = (stan, n, przeciw) => (przeciw && Z.maBazy(stan, przeciw, n) ? 1 : Z.zd(stan, n).obronca || Z.ZASADY.wojna.obronca) + Z.ZASADY.glowicaObrona * Math.min(Z.ZASADY.atom.glowica.nietykalny, stan.narody[n].glowice || 0);
   // ---- atom (wersja 18) ----
   // 5 głowic: państwa nie da się pokonać (ziemia nie przechodzi, nie zostanie satelitą)
   Z.nietykalny = (stan, n) => (stan.narody[n].glowice || 0) >= Z.ZASADY.atom.glowica.nietykalny;
@@ -2820,7 +2820,7 @@
   Z.blokadaAtomu = (stan, n, typ) => blokadaAtomu(stan, n, typ);
   // najwyższy poziom działającej elektrowni atomowej
   Z.poziomAtomu = (stan, n) => stan.narody[n].obiekty.reduce((a, o) => (o.typ === 'atomowa' && !o.stoi ? Math.max(a, o.poz || 1) : a), 0);
-  Z.kosztGlowicy = (stan, n) => ({ pieniadze: zaokr(Z.ZASADY.atom.glowica.koszt * doplata(stan.narody[n])), sur: Z.ZASADY.atom.glowica.sur, tury: Z.ZASADY.atom.glowica.tury });
+  Z.kosztGlowicy = (stan, n) => ({ pieniadze: zaokr(Z.ZASADY.atom.glowica.koszt * doplata(stan.narody[n]) * (Z.mnoznikCenBroni ? Z.mnoznikCenBroni(stan, n) : 1)), sur: Z.ZASADY.atom.glowica.sur, tury: Z.ZASADY.atom.glowica.tury });
   // czy można zacząć nową głowicę (null = można)
   Z.bladGlowicy = function (stan, n) {
     const G = Z.ZASADY.atom.glowica, N = stan.narody[n];
@@ -2901,7 +2901,7 @@
     if (!(N.skazenie || []).length) return;
     N.skazenie = N.skazenie.filter(x => x.do >= stan.runda);
     const ile = N.skazenie.reduce((a, x) => a + x.ile, 0);
-    if (ile > 0) { const lud = Z.ludnosc(stan, n); zmienLudnosc(stan, n, -lud * ile); N.raport.push(`☢️ Skażenie po awarii reaktora: ludność −${Z.liczba(lud * ile)} tys.`); }
+    if (ile > 0) { const lud = Z.ludnosc(stan, n); zmienLudnosc(stan, n, -lud * ile); N.raport.push(`☢️ Skażenie: ludność −${Z.liczba(lud * ile)} tys.`); }
   }
   // dofinansowanie uczelni i szkół, które trwa (albo null)
   Z.pakiet = (stan, n) => { const p = stan.narody[n].pakiet; return p && p.do >= stan.runda ? p : null; };
@@ -2936,7 +2936,7 @@
   Z.daneWywiadu = function (stan, cel, rodzaj, obszar) {
     const C = stan.narody[cel], P = poziomy(C), w = k => Z.wartoscDzialu(k, P[k]);
     const d = { potega: Z.potega(stan, cel) };
-    if (rodzaj === 'wojsko') Object.assign(d, { sila: Z.silaWojska(stan, cel), zolnierze: Math.round(Z.zolnierze(C)), sprzet: Object.assign({}, C.sprzet || {}), tw: Z.techWojska(C), glowice: C.glowice || 0 });
+    if (rodzaj === 'wojsko') Object.assign(d, { sila: Z.silaWojska(stan, cel), zolnierze: Math.round(Z.zolnierze(C)), sprzet: Object.assign({}, C.sprzet || {}), tw: Z.techWojska(C), glowice: C.glowice || 0 }, C.ars ? { ars: { chem: C.ars.chem, bio: C.ars.bio, atom: C.glowice || 0, rak: C.ars.rak, tarcza: C.ars.ob.tarcza || 0 } } : { ars: { chem: 0, bio: 0, atom: C.glowice || 0, rak: 0, tarcza: 0 } });
     else if (rodzaj === 'gospodarka') { const p = Z.podatki(stan, cel); Object.assign(d, { pkb: p.podstawa, dochod: p.netto, skarb: zaokr(C.skarb), gospodarka: w('gospodarka'), sur: Object.assign({}, C.sur), wydobycie: Object.assign({}, Z.wydobycie(stan, cel)) }); }
     else if (rodzaj === 'technologia') Object.assign(d, { naukowcy: w('technologia'), tw: Z.techWojska(C), lab: (C.bud.laboratorium || 0), atom: Z.poziomAtomu(stan, cel) });
     else if (rodzaj === 'dyplomacja') Object.assign(d, { placowki: w('dyplomacja'), agenci: w('wywiadZ'), kontrwywiad: w('wywiadW'), zadania: C.zad ? Z.zadaniaNarodu(C).map(z => ({ t: z.t, nazwa: z.nazwa || z.t, pkt: z.pkt })) : [] });
@@ -2945,7 +2945,7 @@
     return d;
   };
   // błąd raportu: każda liczba ±10–20% (losowy znak); położenia, poziomy budynków, technologia i zadania bez błędu
-  const BEZ_BLEDU = new Set(['p', 'poz', 'tw', 'atom', 'lab', 'm', 's', 't', 'typ', 'nazwa', 'sab', 'glowice']);
+  const BEZ_BLEDU = new Set(['p', 'poz', 'tw', 'atom', 'lab', 'm', 's', 't', 'typ', 'nazwa', 'sab', 'glowice', 'ars', 'chem', 'bio', 'rak', 'tarcza']);
   function zaszum(stan, x, klucz) {
     if (typeof x === 'number') {
       if (BEZ_BLEDU.has(klucz) || !x) return x;
@@ -5406,7 +5406,7 @@
       if (Z.wSojuszu(stan, cel, dane.cel) || Z.zalezne(stan, cel, dane.cel)) return { ok: false, blad: `${D.nazwa} to sojusznik albo państwo zależne od: ${C.nazwa}.` };
     }
     if (typ === 'wspolny' && Z.pakt(stan, cel, dane.cel)) return { ok: false, blad: `${C.nazwa} ma pakt o nieagresji z: ${stan.narody[dane.cel].nazwa}.` };
-    if (typ !== 'pokoj' && typ !== 'sojusz' && Z.wWojnie(stan, n, cel)) return { ok: false, blad: 'Trwa wojna – najpierw pokój.' };
+    if (typ !== 'pokoj' && typ !== 'sojusz' && typ !== 'szantaz' && Z.wWojnie(stan, n, cel)) return { ok: false, blad: 'Trwa wojna – najpierw pokój.' };
     const p = Object.assign({ id: stan.nastepneId++, od: n, do: cel, r: stan.runda }, dane);
     if (typ === 'umowa') { p.typ = 'oferta'; p.daje = []; p.chce = []; p.umowa = true; p.prosta = true; }
     if (p.typ === 'oferta') { const b = Z.sprawdzOferte(stan, p); if (b) return { ok: false, blad: b }; }
@@ -5450,6 +5450,8 @@
     // zwykłe umowy handlowe między państwami komputera nie zaśmiecają dziennika
     const cicho = p.prosta && A.gracz === 'ai' && B.gracz === 'ai';
     if (!zgoda) {
+      const Ho = Z.haki.propozycja[p.typ];
+      if (Ho && Ho.odmowa) { Ho.odmowa(stan, p); return null; }
       if (p.typ === 'wspolny' || p.typ === 'sankcjeWsp') Z.zmienRelacje(stan, p.od, p.do, -Z.ZASADY.prosbaSoj.odmowa);
       else if (p.typ === 'pokoj') Z.zmienRelacje(stan, p.od, p.do, -3);
       else {   // zwykłe propozycje: pierwsze odmowy nic nie kosztują (ZASADY.targi), potem relacje spadają, a żądania rosną
@@ -6222,8 +6224,8 @@
   };
 
   // wnętrze zasad dla plików z walką o wpływy (js/wplywy*.js); hak(nazwa, …) uruchamia to, co te pliki dopisały do Z.haki
-  Z.haki = { runda: [], tura: [], wojna: [], upadek: [], przewrot: [], satelita: [], dochod: [], mnoznikPodatkow: [], cenaKontraktu: [], kopalnia: [], propozycja: {} };
-  Z.wew = { AKCJE, NAZWY_PROP, los, wybierz, zaokr, ogr, lb, klucz, calk, wpis, zaplac, niestac, doplata, dodajUlamek, dodajSurowiec, dodajSprzet, dodajObiekt, zniszczBudynek, synchronizuj, wazne, zywy, propozycja, wypowiedzWojne, ustanowSatelite, opuscSojusze, odparty, stracSprzet, przeliczFronty, zdarzenie, nieDziala, naTure };
+  Z.haki = { runda: [], tura: [], wojna: [], upadek: [], przewrot: [], satelita: [], dochod: [], mnoznikPodatkow: [], cenaKontraktu: [], kopalnia: [], uderzenie: [], propozycja: {} };
+  Z.wew = { AKCJE, NAZWY_PROP, los, wybierz, zaokr, ogr, lb, klucz, calk, wpis, zaplac, niestac, doplata, dodajUlamek, dodajSurowiec, dodajSprzet, dodajObiekt, zniszczBudynek, synchronizuj, wazne, zywy, propozycja, wypowiedzWojne, ustanowSatelite, opuscSojusze, odparty, stracSprzet, przeliczFronty, zdarzenie, nieDziala, naTure, zdejmijBudynek };
   global.Mocarstwa = Z;
   if (typeof module !== 'undefined') module.exports = Z;
 })(typeof window !== 'undefined' ? window : globalThis);

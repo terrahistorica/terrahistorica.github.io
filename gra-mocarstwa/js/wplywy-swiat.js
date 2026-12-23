@@ -61,6 +61,7 @@
   const zdanie = (stan, n, g) => {
     const h = WP.skrot(stan, n, 'glos' + g.do) / 4294967296;
     if (g.temat === 'sankcje') return g.cel === n || Z.wSojuszu(stan, n, g.cel) || Z.relacja(stan, n, g.cel) > 15 ? 'przeciw' : Z.relacja(stan, n, g.cel) < 0 || h < 0.4 ? 'za' : 'przeciw';
+    if (WP.zdania && WP.zdania[g.temat]) return WP.zdania[g.temat](stan, n, g);
     if (g.temat === 'wolnosc') return Z.krajeZWplywem(stan, n, R.progi.danina).length ? 'przeciw' : 'za';
     return h < (g.temat === 'tajne' ? 0.45 : 0.65) ? 'za' : 'przeciw';
   };

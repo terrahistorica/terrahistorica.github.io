@@ -1071,3 +1071,13 @@ h2 > .zwijanie { font: 500 13px/1.3 "DM Sans", system-ui, sans-serif; float: rig
 .wp-nap { display: flex; align-items: center; gap: 12px; }
 .wp-nap .wp-pasek { flex: 1; }
 .wp-region { display: grid; grid-template-columns: 1.4fr 1.4fr 30px; gap: 10px; padding: 4px 10px; font-size: 13px; border-bottom: 1px solid #ffffff12; }
+
+/* ---- Arsenał (broń masowego rażenia) ---- */
+.ars-stan { float: right; padding: 1px 7px; border-radius: 99px; background: #ffffff14; font-size: 12px; font-weight: 600; white-space: nowrap; }
+.ars-karta .mineral { width: 14px; height: 14px; vertical-align: -2px; }
+.ars-atak .maly.wojna { min-width: 58px; }
+.ars-tabela { margin: 8px 0; }
+.skazone { position: absolute; right: -8px; top: -8px; font-size: 14px; line-height: 1; }
+.ars-karta > b::first-letter { text-transform: uppercase; }
+.wp-form .wp-pole { max-width: 100%; min-width: 0; flex-wrap: wrap; }
+.wp-form .wp-pole select { max-width: 100%; min-width: 0; }

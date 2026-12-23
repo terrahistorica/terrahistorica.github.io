@@ -20,6 +20,10 @@ Liczby: `ZASADY.wplywy` (na początku plików `js/wplywy*.js`). Nowe działanie 
 W VS Code kliknij prawym przyciskiem `gra-mocarstwa/index.html` → **Open with Live Server**.
 (Dwuklik w plik nie zadziała – przeglądarka nie wczyta wtedy mapy.)
 
+## Broń masowego rażenia i drogi do zwycięstwa (23.12.2026)
+Plan i decyzje: `POMYSLY-ZWYCIESTWA.md`. Testy: części od „5m” w `narzedzia/testy.js`.
+- **Etap 1 – broń** (`js/bronie.js`, okno `js/okno-arsenalu.js`, przycisk „Arsenał”): broń chemiczna i biologiczna z laboratoriów, głowice do użycia, rakiety (3 poziomy zasięgu), obrona (maski, szczepionki, schrony, tarcza), epidemie, skażone miasta, odwet, groźby, zakaz broni i inspekcje w głosowaniach światowych. Liczby: `ZASADY.bronie`.
+
 ## Zasady w skrócie (wersja 18 – etapy 1–4: miasta, atom i nauka, wywiad i dyplomacja, sojusze w wojnie; zapis gry v18)
 ### Nowe w wersji 18 – surowce dla każdego, złoto, ręce do pracy i żetony od nowa (22.12.2026, druga paczka)
 

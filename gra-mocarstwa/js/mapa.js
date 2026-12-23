@@ -427,10 +427,10 @@
       if (wazne && !(m.za > 0)) L.circle(m.p, { radius: M.promienMiasta(m) * 111195, color: kolor, weight: 1, opacity: 0.7, fillColor: kolor, fillOpacity: 0.1, interactive: false, className: 'obszar-miasta' }).addTo(znaczniki);
       const klasy = ['miasto', rel, wazne ? 'wazne' : '', podZnakiem ? 'stolica' : '', m.okr ? 'okrazone' : '', m.wl ? 'zdobyte' : '', m.za > 0 ? 'w-budowie' : ''].filter(Boolean).join(' ');
       L.marker(m.p, {
-        icon: L.divIcon({ className: klasy, iconSize: [d, d], html: `${podZnakiem ? '' : `<span class="sz-miasta">${svgSymbolu(stol ? M.ZNAKI.miastoStolica : M.ZNAKI.miasto, kolor, d)}</span>`}${wazne ? `<span class="nazwa">${esc(m.n)}</span>` : ''}` }),
+        icon: L.divIcon({ className: klasy, iconSize: [d, d], html: `${podZnakiem ? '' : `<span class="sz-miasta">${svgSymbolu(stol ? M.ZNAKI.miastoStolica : M.ZNAKI.miasto, kolor, d)}</span>`}${m.skaz > stan.runda ? '<span class="skazone">☢️</span>' : ''}${wazne ? `<span class="nazwa">${esc(m.n)}</span>` : ''}` }),
         keyboard: false, bubblingMouseEvents: false, zIndexOffset: m.stol ? 30 : 20
       }).addTo(znaczniki)
-        .bindTooltip(() => `<b>${esc(m.n)}</b> · ${esc(K.nazwa)}<br>poziom ${m.poz} · ${ja && !M.widziWszystko(stan, ja, m.kto) ? '≈' : ''}${ludn(ja ? M.ludnoscDla(stan, ja, m) : m.lud)} mieszkańców${m.okr ? '<br><span class="czerwony">w okrążeniu</span>' : ''}${m.za > 0 ? '<br><span class="zloty">w budowie</span>' : ''}`, { className: 'podpowiedz', direction: 'top', offset: [0, -d / 2 - 2] })
+        .bindTooltip(() => `<b>${esc(m.n)}</b> · ${esc(K.nazwa)}<br>poziom ${m.poz} · ${ja && !M.widziWszystko(stan, ja, m.kto) ? '≈' : ''}${ludn(ja ? M.ludnoscDla(stan, ja, m) : m.lud)} mieszkańców${m.okr ? '<br><span class="czerwony">w okrążeniu</span>' : ''}${m.skaz > stan.runda ? '<br><span class="czerwony">☢️ skażone</span>' : ''}${m.za > 0 ? '<br><span class="zloty">w budowie</span>' : ''}`, { className: 'podpowiedz', direction: 'top', offset: [0, -d / 2 - 2] })
         .bindPopup(() => `<div class="oz-naglowek">${svgSymbolu(stol ? M.ZNAKI.miastoStolica : M.ZNAKI.miasto, kolor, 22)}<b>${esc(m.n)}</b></div><div class="oz-tresc">${opisMiasta(stan, m, ja)}</div>`, { className: 'opis-znacznika', maxWidth: 300, minWidth: 200 });
     }
   }

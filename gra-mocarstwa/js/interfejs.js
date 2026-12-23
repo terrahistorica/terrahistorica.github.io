@@ -1037,12 +1037,13 @@
   // Początek tury: raport w rozwijanych kategoriach, propozycje, zadania – potem kontrakty surowcowe
   const KATEGORIE_RAPORTU = [
     ['kraj', '🏛️ Kraj i finanse'], ['dostawy', '🚚 Dostawy'], ['kontrakty', '📦 Kontrakty'], ['budowy', '🏗️ Budowy'],
-    ['zadania', '🎯 Zadania wykonane'], ['wplywy', '🌐 Wpływy'], ['uklady', '🤝 Układy i dyplomacja'], ['wojna', '⚔ Wojna'], ['wywiad', '🕵️ Korupcja i wywiad'], ['inne', '🌍 Świat']
+    ['zadania', '🎯 Zadania wykonane'], ['wplywy', '🌐 Wpływy'], ['uklady', '🤝 Układy i dyplomacja'], ['wojna', '⚔ Wojna'], ['bronie', '☣️ Broń i epidemie'], ['wywiad', '🕵️ Korupcja i wywiad'], ['inne', '🌍 Świat']
   ];
   // t = tekst wpisu, typ = typ wpisu w dzienniku (null = wiersz raportu własnego państwa)
   function kategoriaRaportu(t, typ) {
     if (/^🎯|wykonane zadanie/.test(t)) return 'zadania';
     if (/^🌐/.test(t)) return 'wplywy';
+    if (/^(☣️|🧪|🦠|☢️|🚀|😷|💉|🏚️|🛰️)/.test(t)) return 'bronie';
     if (/^(Dostawa|🏭|⛔ Kontrakt|⚠ Kontrakt|📦 Kontrakt:|Magazyny pełne)/.test(t)) return 'dostawy';
     if (/kontrakt/i.test(t)) return 'kontrakty';
     if (/^Gotowe:/.test(t)) return Object.values(M.UMOCNIENIA).some(u => t.includes(u.nazwa)) ? 'wojna' : 'budowy';
@@ -2290,8 +2291,9 @@
           <div><button class="maly glowny" data-pokoj="satelita" ${czekaPokoj ? 'disabled' : ''}>⛓ ${esc(C.nazwa)} podporządkowuje się tobie</button><span><b>Ty jesteś patronem</b>, a ${esc(C.nazwa)} – twoim państwem satelickim (płaci ci trybut). ${esc(C.nazwa)}: ${zapowiedz(cel)}</span></div>
           <div><button class="maly wojna" data-pokoj="poddanie" ${czekaPokoj ? 'disabled' : ''}>🏳 Kapitulacja: to TY się poddajesz</button><span class="czerwony"><b>${esc(N.nazwa)} zostaje państwem satelickim</b>, a patronem jest ${esc(C.nazwa)}: płacisz trybut, tracisz sojusze, nie wypowiadasz wojen.</span></div>
         </div></div>
-      <div class="stopka"><button id="w-spec">🎖️ Operacje specjalne</button><button id="w-wroc">← Dyplomacja</button></div>`, { klasa: 'szerokie' });
+      <div class="stopka"><button id="w-spec">🎖️ Operacje specjalne</button><button id="w-ars">${ikona('arsenal')} Broń masowego rażenia</button><button id="w-wroc">← Dyplomacja</button></div>`, { klasa: 'szerokie' });
     o.querySelector('#w-spec').onclick = () => wojska(cel);
+    o.querySelector('#w-ars').onclick = () => WO.arsenal('atak');
     const des = o.querySelector('#w-desant');
     if (des) des.onclick = () => oknoZamowienia({ typy: ['america'], ile: M.ZASADY.transport.front[M.zasieg(s, ja, cel)] }, () => wojna(cel));
     obsluzMiasta(o, () => wojna(cel));
@@ -2646,6 +2648,7 @@
       <button id="b-woj">${ikona('wojsko')}Wojsko</button>
       <button id="b-dyp">${ikona('dyplomacja')}Dyplomacja${oferty ? `<b>${oferty}</b>` : ''}</button>
       <button id="b-wp">${ikona('wplywy')}Wpływy${WO.licznikPaska() ? `<b>${WO.licznikPaska()}</b>` : ''}</button>
+      <button id="b-ars">${ikona('arsenal')}Arsenał${WO.licznikArs() ? `<b>${WO.licznikArs()}</b>` : ''}</button>
       <button id="b-rank">${ikona('ranking')}Ranking</button>`;
     $('#b-panstwo').onclick = () => {
       if (UI.wybrane) { UI.wybrane = null; panelOtwarty = true; renderuj(); }
@@ -2658,6 +2661,7 @@
     $('#b-dyp').onclick = () => dyplomacja();
     $('#b-woj').onclick = () => wojska();
     $('#b-wp').onclick = () => WO.lista();
+    $('#b-ars').onclick = () => WO.arsenal();
     $('#b-rank').onclick = () => ranking();
     $('#b-menu').onclick = menuGry;
     $('#b-tura').onclick = koniecTury;

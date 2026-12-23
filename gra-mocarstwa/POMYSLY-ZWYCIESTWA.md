@@ -1,0 +1,69 @@
+# Bronie masowego rażenia, apokalipsa i drogi do zwycięstwa (23.12.2026)
+
+Użytkownik zaakceptował wszystkie 28 pomysłów. Praca: 4 etapy bez stopów, po każdym testy i lokalny commit (bez push).
+
+## Pomysły
+
+**A. Apokalipsa**
+1. Zegar zagłady 0–100: rośnie od broni jądrowej, biologicznej i chemicznej. Przy 100 rusza odliczanie 5 tur; kto przetrwa, wygrywa.
+2. Potrzebne wszystkie trzy rodzaje broni, rakiety i schron dla rządu.
+3. Świat reaguje stopniami: do 25 cisza, od 25 wykrywanie, od 50 sankcje i zerwane kontrakty, od 75 koalicja wszystkich mocarstw, przy 100 wszyscy atakują.
+4. Można zatrzymać: sabotaż, bombardowanie zakładów, zajęcie ich na froncie, zamach stanu.
+5. Kłopoty w kraju: spadek poparcia, ucieczka naukowców, przecieki, wypadki w laboratoriach.
+6. Ukrywanie: tajne zakłady, fałszywe dane, przekupieni inspektorzy.
+7. Nieudana próba: utrata arsenału, odszkodowania, gra trwa dalej.
+8. Zbawca świata: nagroda dla tego, kto najbardziej pomógł zatrzymać.
+- Ochrona „5 głowic = nikt nie zajmie twojej ziemi” znika na drodze do apokalipsy.
+
+**B. Nowe bronie**
+9. Chemiczna: tania, także w 1936, przesuwa front, skaża teren, psuje relacje ze wszystkimi.
+10. Biologiczna: epidemia przechodzi na sąsiadów i może wrócić.
+11. Użycie głowic: uderzenie w miasto lub wojsko, możliwy odwet.
+12. Obrona: maski, szczepionki, schrony, tarcza antyrakietowa.
+13. Traktaty i inspekcje: zakaz broni jako temat głosowań światowych.
+14. Szantaż: groźba użycia broni za pieniądze, kraj lub pokój.
+
+**C. Drogi do wygranej**
+15. Hegemon: 40% mniejszych krajów w strefie przez 5 tur.
+16. Imperium: podbój albo satelity z jednej trzeciej mocarstw.
+17. Gospodarka: 30% światowego PKB przez 5 tur.
+18. Bankier świata: połowa mocarstw jest winna pieniądze.
+19. Monopol: większość światowego wydobycia 3 ważnych surowców.
+20. Nauka: wielki program w 5 etapach (2026 baza na Księżycu, 1936 pierwszy satelita), rywale mogą sabotować.
+21. Przywódca świata: głosowanie, potrzeba 60% głosów.
+22. Rząd cieni: ludzie w rządach 5 mocarstw, w tajemnicy.
+23. Wspólna wygrana bloku: trudniejszy warunek, wygrywają wszyscy członkowie.
+
+**D. Oprawa**
+24. Wyścig zwycięstw: okno z postępem każdego mocarstwa.
+25. Alarm przy 70%: świat przeszkadza temu, kto jest blisko.
+26. Różne cele komputera.
+27. Wybór dróg przed grą.
+28. Osobne zakończenia i historia partii.
+
+## Decyzje użytkownika
+- Komputer może dążyć do apokalipsy, ale rzadko: najwyżej jedno mocarstwo w partii.
+- **Wygrana za 100 punktów znika.** Zadania dają nagrodę do wyboru (1 z 3), główne dużo większą.
+- Głowica w mieście: ciężkie straty, miasto zostaje.
+- Partia zwykle 35–50 tur.
+- Postęp rywali jawny; apokalipsa i rząd cieni dopiero po wykryciu albo gdy zajdą daleko.
+- Po wygranej przycisk „Graj dalej”; po apokalipsie gra zawsze się kończy.
+
+## Etapy
+1. ✅ Nowe bronie i obrona (9–14).
+2. Apokalipsa (1–8).
+3. Hegemon, gospodarka, nauka, przywódca świata (15, 17, 20, 21), nagrody za zadania, oprawa (24–28).
+4. Imperium, bankier, monopol, rząd cieni, wygrana bloku (16, 18, 19, 22, 23), strojenie długości partii.
+
+## Decyzje podjęte przez Claude (do sprawdzenia przez użytkownika)
+
+**Etap 1**
+- Broni masowego rażenia można użyć tylko w czasie wojny, najwyżej 2 razy na turę. Groźba działa też w czasie pokoju.
+- Rakiety mają 3 poziomy: sąsiad przez morze, do 45° od stolicy, cały świat. Bez rakiet dosięgniesz tylko sąsiada na lądzie. W 1936 nazywają się inaczej (np. bombowce, V-1).
+- Głowic można mieć teraz 12 (było 5). Do obrony liczy się najwyżej 5, a zasada „5 głowic chroni ziemię” zostaje.
+- Ceny broni i głowic rosną z dochodem, bo dochody w partii rosną ok. 20 razy.
+- Głowica w mieście: do 45% ludności, do 70% budynków uszkodzonych lub zniszczonych, skażenie przez 5 tur. Uszkodzone budynki można odbudować.
+- Każde użycie psuje relacje ze wszystkimi. Po głowicy każde mocarstwo dostaje powód do wojny. Odwet przez 3 tury kosztuje połowę.
+- Epidemia trwa 4 tury w kraju i przechodzi na sąsiadów; do tego samego kraju ta sama epidemia nie wraca.
+- Szantaż: 60% skarbca, wpływy w kraju (dostajesz połowę) albo pokój. Groźba bez ataku w 3 tury to blef i osłabia następne.
+- Komputer na poziomie „spokojny” sam nie zaczyna używać tej broni. Głowicy używa tylko w odwecie albo gdy prawie przegrał wojnę.
