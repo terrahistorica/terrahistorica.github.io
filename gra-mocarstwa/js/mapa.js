@@ -26,6 +26,8 @@
       `<g class="sz-obrys">${rysunek}</g><g class="sz-rys">${rysunek}</g></svg>`;
   }
   GM.symbol = svgSymbolu;
+  // symbol z Z.ZNAKI wstawiony w tekst okna: GM.znak('sprzet', 'f22'), GM.znak('baza')
+  GM.znak = (grupa, id, px = 18) => { const z = id === undefined ? M.ZNAKI[grupa] : M.ZNAKI[grupa][id]; return svgSymbolu(z[0], z[1], px).replace('class="sz"', 'class="sz w-tekscie"'); };
   function marginesyOpisu() {
     const panel = document.getElementById('panel-teren');
     const lewy = mapa.getSize().x > 900 && !panel.hidden ? panel.offsetWidth + 26 : 12;
@@ -47,6 +49,21 @@
     m.bindTooltip(`<b>${tytul}</b>${opcje.podtytul ? '<br>' + opcje.podtytul : ''}`, { className: 'podpowiedz', direction: 'top', offset: [dx, dy - px / 2 - 2] });
     m.bindPopup(oknoOpisu(symbol, kolor, tytul, opis), { className: 'opis-znacznika', maxWidth: 300, minWidth: 190 });
     return m;
+  }
+  // miejsca obok punktu (stolicy), które na pewno leżą w granicach terytorium t i nie zasłaniają miast; malutkie państwo = pusta lista
+  const zapasMiejsc = {};
+  function miejscaObok(t, [sz, dl], miasta) {
+    const klucz = scenId + '|' + t + '|' + sz + '|' + dl; if (zapasMiejsc[klucz]) return zapasMiejsc[klucz];
+    const g = warstwyT[t] && warstwyT[t].feature.geometry; if (!g) return [];
+    const wiel = g.type === 'Polygon' ? [g.coordinates] : g.coordinates, c = Math.cos(sz * Math.PI / 180) || 1;
+    const wPier = (pier, x, y) => { let w = false; for (let i = 0, j = pier.length - 1; i < pier.length; j = i++) { const [xi, yi] = pier[i], [xj, yj] = pier[j]; if ((yi > y) !== (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) w = !w; } return w; };
+    const wT = (y, x) => wiel.some(w => wPier(w[0], x, y) && !w.slice(1).some(d => wPier(d, x, y)));
+    const l = [];
+    for (const r of [1.7, 1.1]) for (const k of [30, 0, -35, -90, -145, 180, 90]) {   // kierunki od wschodu; północny zachód zostaje dla ambasad
+      const a = k * Math.PI / 180, y = sz + r * Math.sin(a), x = dl + r * Math.cos(a) / c;
+      if (wT(y, x) && wT(y + 0.3 * Math.sin(a), x + 0.3 * Math.cos(a) / c) && !miasta.some(m => Math.hypot(m[0] - y, (m[1] - x) * c) < 0.7) && !l.some(m => Math.hypot(m[0] - y, (m[1] - x) * c) < 0.9)) l.push([y, x]);
+    }
+    return (zapasMiejsc[klucz] = l);
   }
   const oknoOpisu = (symbol, kolor, tytul, opis) => `<div class="oz-naglowek">${svgSymbolu(symbol, kolor, 30)}<b>${tytul}</b></div><div class="oz-tresc">${opis}</div>`;
 
@@ -245,7 +262,7 @@
         ${w(Zn.stolica, 'twoja stolica')}${w(Zn.stolicaSojusznika, 'stolica sojusznika')}${w(Zn.stolicaWroga, 'stolica wroga')}${w(Zn.stolicaInna, 'stolica mocarstwa')}
         ${Object.entries(Zn.budynki).map(([b, z]) => w(z, M.BUDYNKI[b].nazwa)).join('')}
         ${Object.entries(Zn.surowce).map(([x, z]) => w(z, 'kopalnia: ' + M.SUROWCE[x].nazwa.toLowerCase())).join('')}
-        ${w(Zn.inwestycja, 'firma zagraniczna')}${w(Zn.ciesnina, 'cieśnina')}${w(Zn.kanal, 'kanał')}
+        ${w(Zn.inwestycja, 'firma zagraniczna')}${w(Zn.baza, 'baza wojskowa za granicą (złota – twoja, czerwona – wroga, szara – innego państwa)')}${w(Zn.ciesnina, 'cieśnina')}${w(Zn.kanal, 'kanał')}
         ${w(Zn.szlak, 'szlak morski')}${w(Zn.szlakMoj, 'twój szlak handlowy')}${w(Zn.blokada, 'blokada morska')}
         ${w(Zn.wojnaWygrana, 'wojna: państwo wygrywa')}${w(Zn.wojnaRemis, 'wojna: wyrównana')}${w(Zn.wojnaPrzegrana, 'wojna: państwo przegrywa')}
         ${w(Zn.satelita, 'państwo satelickie (kolor patrona)')}
@@ -479,6 +496,7 @@
       L.circle(opcje.kolo.s, { radius: opcje.kolo.r * 111195, color: '#5eead4', weight: 2, dashArray: '6 5', fillColor: '#5eead4', fillOpacity: 0.07, interactive: false, className: 'kolo-stolicy' }).addTo(znaczniki);
       if (opcje.kolo.rm) L.circle(opcje.kolo.s, { radius: opcje.kolo.rm * 111195, color: '#f87171', weight: 1.5, fillColor: '#f87171', fillOpacity: 0.2, interactive: false, className: 'kolo-stolicy' }).addTo(znaczniki);
     }
+    for (const p of opcje.brzeg || []) L.circleMarker(p, { radius: 7, color: '#ffffff', weight: 2, fillColor: '#38bdf8', fillOpacity: 0.95, interactive: false }).addTo(znaczniki);   // stocznia: miejsca nad morzem
     rysujUmocnienia(stan, ja);
     rysujMiasta(stan, ja, wybrany);
 
@@ -633,6 +651,17 @@
     if (wybrany && wybrany !== ja && stan.narody[wybrany].zyje) budynki(wybrany);
     // twoje budynki zajęte przez wroga (stoją na okupowanej części twojej ziemi)
     for (const x of M.wrogowie(stan, ja)) if (x !== wybrany) budynki(x, o => o.wl === ja);
+    // ---- bazy wojskowe za granicą: znak obok stolicy państwa, w którym stoją (kilka baz – jedna nad drugą) ----
+    const nrBazy = {}, Bz = M.ZASADY.dowodzenie.bazy;   // miejsce: w granicach państwa, w bok od stolicy (miejscaObok)
+    for (const b of stan.bazyL || []) {
+      const A = stan.narody[b.n], C = stan.narody[b.k];
+      if (!A || !C || !A.zyje || !C.zyje || !sc.terytoria[C.stolica]) continue;
+      const i = nrBazy[b.k] = (nrBazy[b.k] || 0) + 1, st = (stan.miasta || []).find(m => m.stol && m.kto === b.k && m.r === b.k), wrog = b.n !== ja && M.wWojnie(stan, ja, b.n), moja = b.n === ja, stol = st ? st.p : sc.terytoria[C.stolica].s, obok = miejscaObok(C.stolica, stol, (stan.miasta || []).map(m => m.p))[i - 1];
+      znacznik(obok || stol, moja ? Zn.baza : wrog ? Zn.bazaWroga : Zn.bazaInna, 26, `Baza wojskowa: ${esc(C.nazwa)}`,
+        `<div>Właściciel: <b>${nazwa(b.n)}</b>${moja ? ' (ty)' : wrog ? ' <span class="czerwony">(wróg)</span>' : ''}</div><div>Stoi w: <b>${nazwa(b.k)}</b>${b.k === ja ? ' (u ciebie)' : ''} · od tury ${b.od}</div>
+         <div>Wojna z sąsiadem tego kraju: siła właściciela <b>+${Math.round(Bz.sila * 100)}%</b>.</div>${moja || b.k === ja ? '<div class="oz-przyciski"><button class="maly" data-mapa="bazy:">Bazy wojskowe</button></div>' : ''}`,
+        { przesun: obok ? [0, 0] : [26, 6 - i * 24], podtytul: nazwa(b.n), z: 145, klasa: 'budynek baza-wojskowa' });
+    }
     // ---- placówki dyplomatyczne: twoje ambasady i konsulaty (przy obcej stolicy) ----
     for (const p of M.placowkiNarodu(stan, ja)) {
       const C = stan.narody[p.w], P = M.ZASADY.placowki[p.rodzaj];

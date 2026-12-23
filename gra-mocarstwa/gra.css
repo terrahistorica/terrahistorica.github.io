@@ -674,6 +674,7 @@ input.szukaj-panstwa { width: 110px; margin-right: 4px; }
 /* v17: liczniki sprzętu w „Działach państwa”, przełącznik budynków do rozbudowy, operacje dla sprzętu */
 .sprzet-liczniki { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 6px 14px; margin-top: 6px; }
 .sprzet-licznik .ile { font-size: 15px; }
+.sprzet-szt { display: inline-block; white-space: nowrap; margin: 1px 8px 1px 0; }
 .przelacznik-rozb { display: inline-flex; align-items: center; gap: 6px; font-weight: 400; font-size: 13px; margin-left: 10px; cursor: pointer; }
 tr.operacje-sprzetu > td { background: var(--panel-hover); padding: 6px 10px; }
 tr.operacje-sprzetu ul { margin: 2px 0 0 18px; padding: 0; }

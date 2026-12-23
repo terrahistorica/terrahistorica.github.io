@@ -4,7 +4,7 @@
 // ============================================================================
 (window.OknoWplywowDodatki = window.OknoWplywowDodatki || []).push(WO => {
   'use strict';
-  const P = WO.P, { M, UI, okno, temat, esc, kropka, narod, kasa, ikona, tury, surowiec, ilosc, wykonaj } = P, F = M.ZASADY.dowodzenie, json = WO.pom.json;
+  const P = WO.P, { M, UI, GM, okno, temat, esc, kropka, narod, kasa, ikona, tury, surowiec, ilosc, wykonaj } = P, F = M.ZASADY.dowodzenie, json = WO.pom.json;
   const t = d => `${d} ${tury(d)}`, l1 = x => M.liczba(x, 1), zn = (x, d = 0) => `${x > 0 ? '+' : x < 0 ? '−' : ''}${M.liczba(Math.abs(x), d)}`, NAZWA = x => esc(narod(x).nazwa);
   const akcja = (a, tresc, blad, klasa = '') => `<button class="maly ${klasa}" data-wp='${json(a)}' ${blad ? 'disabled' : ''} title="${esc(blad || '')}">${tresc}</button>`;
   const powod = b => (b ? `<small class="wp-powod">${esc(b)}</small>` : ''), kl = v => (v > 0 ? 'zielony' : v < 0 ? 'czerwony' : '');
@@ -27,7 +27,7 @@
     return `<div class="wo-front">
       <div class="wp-cechy"><span title="Pogoda">${Po.teraz.ikona} ${esc(Po.teraz.nazwa)}${Po.potem ? ` <small class="wyciszony">potem ${Po.potem.ikona} ${esc(Po.potem.nazwa)}</small>` : ''}</span>
         <span>🚚 Zaopatrzenie <b class="${z.v < 70 ? 'czerwony' : z.v < 90 ? 'zloty' : 'zielony'}">${z.v}%</b>${z.sk.length ? ` <small class="wyciszony">${z.sk.map(x => `${esc(x.opis)} ${zn(x.v)}`).join(', ')}</small>` : ''}</span>
-        ${gen.map(g => `<span>${M.GENERALOWIE[g.s].ikona} ${esc(M.GENERALOWIE[g.s].nazwa)} <b class="zielony">${premia(g)}</b></span>`).join('')}${M.bazyObok(s, ja, cel).length ? `<span>🏕️ Bazy w pobliżu <b class="zielony">+${Math.round(F.bazy.sila * 100 * Math.min(F.bazy.max, M.bazyObok(s, ja, cel).length))}%</b></span>` : ''}
+        ${gen.map(g => `<span>${GM.znak('generalowie', g.s)} ${esc(M.GENERALOWIE[g.s].nazwa)} <b class="zielony">${premia(g)}</b></span>`).join('')}${M.bazyObok(s, ja, cel).length ? `<span>${GM.znak('baza')} Bazy w pobliżu <b class="zielony">+${Math.round(F.bazy.sila * 100 * Math.min(F.bazy.max, M.bazyObok(s, ja, cel).length))}%</b></span>` : ''}
         ${z.v < 100 ? akcja({ typ: 'konwojFrontu', cel }, `🚚 Konwoje +${F.zaopatrzenie.konwoj}% <small>${kasa(kk.pieniadze)} · paliwo ${ilosc('paliwo', kk.sur.paliwo)}</small>`, brakK) : ''}</div>
       <div class="wo-kierunki">${nz.map((n, i) => `<div class="${Math.abs(p[i]) >= 100 ? 'przelamany' : ''}"><b>${esc(n)}</b><div class="skala-frontu" style="--postep:${Math.max(0, Math.min(100, 50 + p[i] / 2))}%"></div><b class="${kl(p[i])}">${Math.abs(p[i]) >= 100 ? (p[i] > 0 ? 'przełamany' : 'stracony') : zn(Math.round(p[i]))}</b>
         <span class="wo-udzial">${guzik(i, -K.krok)}<span>${moje ? moje[i] : 33}%</span>${guzik(i, K.krok)}</span><small class="wyciszony">wróg ${zna ? `${jego ? jego[i] : 33}%` : '?'}</small></div>`).join('')}</div>
@@ -61,12 +61,12 @@
   zak.push({ id: 'generalowie', nazwa: 'Generałowie', temat: 'generalowie', html: () => {
     const s = UI.stan, ja = UI.ja, A = M.armia(s, ja), G = F.generalowie, wr = M.wrogowie(s, ja), N = narod(ja);
     const moi = A.gen.map((g, i) => { const S = M.GENERALOWIE[g.s], ran = g.ran >= s.runda;
-      return `<div class="kr-karta ${g.w ? 'dziala' : ''}"><b>${S.ikona} ${esc(S.nazwa)}</b><span>${gwiazdki(g.p)} <b class="zielony">${premia(g)}</b></span><small class="wyciszony">${esc(S.opis)}</small>${ran ? `<small class="czerwony">Ranny, wraca za ${t(g.ran - s.runda + 1)}</small>` : ''}${g.p < 3 ? `<small class="wyciszony">Awans za ${t(Math.max(1, G.prog[g.p] - g.d))} walki</small>` : ''}
+      return `<div class="kr-karta ${g.w ? 'dziala' : ''}"><b>${GM.znak('generalowie', g.s, 28)} ${esc(S.nazwa)}</b><span>${gwiazdki(g.p)} <b class="zielony">${premia(g)}</b></span><small class="wyciszony">${esc(S.opis)}</small>${ran ? `<small class="czerwony">Ranny, wraca za ${t(g.ran - s.runda + 1)}</small>` : ''}${g.p < 3 ? `<small class="wyciszony">Awans za ${t(Math.max(1, G.prog[g.p] - g.d))} walki</small>` : ''}
         <span class="rzad">${wr.map(x => akcja({ typ: 'general', co: 'przydziel', i, cel: x }, `Front: ${NAZWA(x)}`, g.w === x ? 'Dowodzi tutaj' : A.gen.filter(y => y.w === x).length >= G.naWojne ? `Najwyżej ${G.naWojne} na froncie` : '', g.w === x ? 'glowny' : '')).join('')}${wr.length ? akcja({ typ: 'general', co: 'przydziel', i }, 'Sztab', g.w ? '' : 'Jest w sztabie', g.w ? '' : 'glowny') : ''}</span>
         ${akcja({ typ: 'general', co: 'zwolnij', i }, 'Zwolnij')}</div>`; });
     for (let i = moi.length; i < G.max; i++) moi.push('<div class="kr-karta pusta">Wolne miejsce</div>');
     const kand = (A.kand || []).map((g, i) => { const S = M.GENERALOWIE[g.s], c = M.kosztGenerala(s, ja, g), b = A.gen.length >= G.max ? `Najwyżej ${G.max} generałów` : N.skarb < c ? 'Za mało pieniędzy' : '';
-      return `<div class="kr-karta"><b>${S.ikona} ${esc(S.nazwa)}</b><span>${gwiazdki(g.p)} <b class="zielony">${premia(g)}</b></span><small class="wyciszony">${esc(S.opis)}</small>${akcja({ typ: 'general', co: 'mianuj', i }, `Mianuj <small>${kasa(c)}</small>`, b, 'glowny')}${powod(b)}</div>`; }).join('');
+      return `<div class="kr-karta"><b>${GM.znak('generalowie', g.s, 28)} ${esc(S.nazwa)}</b><span>${gwiazdki(g.p)} <b class="zielony">${premia(g)}</b></span><small class="wyciszony">${esc(S.opis)}</small>${akcja({ typ: 'general', co: 'mianuj', i }, `Mianuj <small>${kasa(c)}</small>`, b, 'glowny')}${powod(b)}</div>`; }).join('');
     return `<h3 class="sekcja">Twoi generałowie</h3><div class="kr-karty">${moi.join('')}</div><h3 class="sekcja">Kandydaci <small class="wyciszony">nowi za ${t(Math.max(1, (A.kandR || s.runda) + G.co - s.runda))}</small></h3><div class="kr-karty">${kand || '<div class="wyciszony">Brak kandydatów.</div>'}</div>`;
   } });
 
@@ -90,11 +90,11 @@
   zak.push({ id: 'bazy', nazwa: 'Bazy', temat: 'bazy', html: () => {
     const s = UI.stan, ja = UI.ja, moje = M.bazyNarodu(s, ja), obce = (s.bazyL || []).filter(b => b.k === ja && narod(b.n).zyje), wr = M.wrogowie(s, ja);
     const soj = M.sojusznicyTraktatowi(s, ja).filter(x => M.mocarstwo(s, x) && !moje.some(b => b.k === x));
-    return `<h3 class="sekcja">Twoje bazy</h3>${moje.length ? `<div class="kr-karty">${moje.map(b => { const fr = wr.filter(x => M.bazyObok(s, ja, x).some(q => q.k === b.k)); return `<div class="kr-karta ${fr.length ? 'dziala' : ''}"><b>🏕️ ${kropka(narod(b.k).kolor)}${NAZWA(b.k)}</b><small class="wyciszony">${SKAD[b.z]}</small>${fr.length ? `<span class="kr-skutki"><span class="dobry">siła +${Math.round(F.bazy.sila * 100)}% przeciw: ${fr.map(NAZWA).join(', ')}</span></span>` : ''}${akcja({ typ: 'baza', co: 'wycofaj', cel: b.k }, 'Zamknij bazę')}</div>`; }).join('')}</div>` : '<p class="wyciszony">Nie masz baz za granicą.</p>'}
+    return `<h3 class="sekcja">Twoje bazy</h3>${moje.length ? `<div class="kr-karty">${moje.map(b => { const fr = wr.filter(x => M.bazyObok(s, ja, x).some(q => q.k === b.k)); return `<div class="kr-karta ${fr.length ? 'dziala' : ''}"><b>${GM.znak('baza', undefined, 22)} ${kropka(narod(b.k).kolor)}${NAZWA(b.k)}</b><small class="wyciszony">${SKAD[b.z]}</small>${fr.length ? `<span class="kr-skutki"><span class="dobry">siła +${Math.round(F.bazy.sila * 100)}% przeciw: ${fr.map(NAZWA).join(', ')}</span></span>` : ''}${akcja({ typ: 'baza', co: 'wycofaj', cel: b.k }, 'Zamknij bazę')}</div>`; }).join('')}</div>` : '<p class="wyciszony">Nie masz baz za granicą.</p>'}
       <h3 class="sekcja">Postaw bazę</h3><div class="kr-karty">${soj.map(x => { const b = czeka('bazaSoj', x) ? 'Czekasz na odpowiedź.' : M.haki.propozycja.bazaSoj.blad(s, ja, x); return `<div class="kr-karta"><b>${kropka(narod(x).kolor)}${NAZWA(x)}</b><span>${b ? '' : odpowiedz('bazaSoj', x)}</span>${akcja({ typ: 'baza', co: 'popros', cel: x }, `Poproś o zgodę <small>${kasa(M.kosztBazy(s, ja))}</small>`, b, 'glowny')}${powod(b)}</div>`; }).join('')}
         <div class="kr-karta"><b>Mały kraj</b><span>Od ${M.ZASADY.wplywy && M.ZASADY.wplywy.wojsko && M.ZASADY.wplywy.wojsko.baza && M.ZASADY.wplywy.wojsko.baza.od || 25}% wpływów.</span><button class="maly" data-otworz="wplywy">${ikona('wplywy')} Okno „Wpływy”</button></div>
         <div class="kr-karta"><b>Inne mocarstwo</b><span>Ultimatum: ustępstwa wojskowe.</span><button class="maly" data-otworz="dyplomacja">${ikona('dyplomacja')} Dyplomacja</button></div></div>
-      ${obce.length ? `<h3 class="sekcja">Obce bazy u ciebie</h3><div class="kr-karty">${obce.map(b => { const cz = b.z === 'sojusz' ? 0 : Math.max(0, b.od + F.bazy.usun - s.runda); return `<div class="kr-karta"><b>${kropka(narod(b.n).kolor)}${NAZWA(b.n)}</b><small class="wyciszony">${SKAD[b.z]}</small>${akcja({ typ: 'baza', co: 'usun', cel: b.n }, `Usuń bazę <small>relacje −${F.bazy.uraz}</small>`, cz ? `Możesz za ${t(cz)}` : '', 'wojna')}${powod(cz ? `Możesz za ${t(cz)}` : '')}</div>`; }).join('')}</div>` : ''}`;
+      ${obce.length ? `<h3 class="sekcja">Obce bazy u ciebie</h3><div class="kr-karty">${obce.map(b => { const cz = b.z === 'sojusz' ? 0 : Math.max(0, b.od + F.bazy.usun - s.runda); return `<div class="kr-karta"><b>${GM.znak(M.wWojnie(s, ja, b.n) ? 'bazaWroga' : 'bazaInna', undefined, 22)} ${kropka(narod(b.n).kolor)}${NAZWA(b.n)}</b><small class="wyciszony">${SKAD[b.z]}</small>${akcja({ typ: 'baza', co: 'usun', cel: b.n }, `Usuń bazę <small>relacje −${F.bazy.uraz}</small>`, cz ? `Możesz za ${t(cz)}` : '', 'wojna')}${powod(cz ? `Możesz za ${t(cz)}` : '')}</div>`; }).join('')}</div>` : ''}`;
   } });
 
   // ---- Konferencja ----
@@ -104,13 +104,13 @@
     if (k) {
       const zi = M.ziemieDoWziecia(s, ja, k.prz); if (!zi.includes(ziemia)) ziemia = zi[0] || null;
       return `<div class="wp-cechy"><span>Pokonany <b>${kropka(narod(k.prz).kolor)}${NAZWA(k.prz)}</b></span><span>Twoje punkty <b class="zloty">${k.ucz[ja]}</b></span>${Object.keys(k.start).filter(x => x !== ja).map(x => `<span>${NAZWA(x)} <b>${k.start[x]}</b></span>`).join('')}<span>Czas: <b>${t(Math.max(1, k.do - s.runda + 1))}</b></span></div>
-        <div class="kr-karty">${Object.entries(M.WARUNKI).map(([co, X]) => { const b = M.bladWarunku(s, k, ja, co); return `<div class="kr-karta ${b ? 'slaba' : ''}"><b>${X.ikona} ${esc(X.nazwa)}</b><span>${esc(M.opisWarunku(X))}</span>${co === 'ziemia' && zi.length > 1 ? `<select id="wo-ziemia" aria-label="Terytorium">${zi.map(x => `<option value="${x}" ${x === ziemia ? 'selected' : ''}>${esc(M.nazwaT(s, x))}</option>`).join('')}</select>` : ''}
+        <div class="kr-karty">${Object.entries(M.WARUNKI).map(([co, X]) => { const b = M.bladWarunku(s, k, ja, co); return `<div class="kr-karta ${b ? 'slaba' : ''}"><b>${co === 'baza' ? GM.znak('baza') : X.ikona} ${esc(X.nazwa)}</b><span>${esc(M.opisWarunku(X))}</span>${co === 'ziemia' && zi.length > 1 ? `<select id="wo-ziemia" aria-label="Terytorium">${zi.map(x => `<option value="${x}" ${x === ziemia ? 'selected' : ''}>${esc(M.nazwaT(s, x))}</option>`).join('')}</select>` : ''}
           ${akcja({ typ: 'konferencja', co: 'wybierz', w: co, id: k.id, t: co === 'ziemia' ? ziemia : undefined }, `Wybierz <small>${M.cenaWarunku(s, k, ja, co)} pkt</small>`, b, 'glowny')}${powod(b)}</div>`; }).join('')}</div>
         ${k.wzieli.length ? `<h3 class="sekcja">Uzgodnione</h3><div class="kr-skutki">${k.wzieli.map(x => `<span>${NAZWA(x.n)}: ${esc(M.WARUNKI[x.co].nazwa.toLowerCase())}</span>`).join('')}</div>` : ''}
         <div class="rzad" style="margin-top:10px">${akcja({ typ: 'konferencja', co: 'koniec', id: k.id }, 'Zakończ rozmowy')}</div>`;
     }
     return `${wr.length ? `<div class="kr-karty">${wr.map(x => { const b = czeka('konf', x) ? 'Żądanie czeka na odpowiedź.' : M.bladKonferencji(s, ja, x); return `<div class="kr-karta"><b>${kropka(narod(x).kolor)}${NAZWA(x)}</b><span>Twój wkład <b>${M.wkladWojenny(s, ja, x)} pkt</b> · front <b class="${kl(M.postep(s, ja, x))}">${zn(Math.round(M.postep(s, ja, x)))}</b></span>${b ? '' : `<span>${odpowiedz('konf', x)}</span>`}${akcja({ typ: 'konferencja', co: 'zadaj', cel: x }, 'Zażądaj konferencji', b, 'glowny')}${powod(b)}</div>`; }).join('')}</div>` : '<p class="wyciszony">Nie prowadzisz wojny.</p>'}
-      <h3 class="sekcja">Warunki do wyboru</h3><table class="tabela"><thead><tr><th>Warunek</th><th>Co daje</th><th>Cena</th></tr></thead><tbody>${Object.values(M.WARUNKI).map(X => `<tr><td>${X.ikona} <b>${esc(X.nazwa)}</b></td><td>${esc(M.opisWarunku(X))}</td><td>${X.cena} pkt</td></tr>`).join('')}</tbody></table>`;
+      <h3 class="sekcja">Warunki do wyboru</h3><table class="tabela"><thead><tr><th>Warunek</th><th>Co daje</th><th>Cena</th></tr></thead><tbody>${Object.entries(M.WARUNKI).map(([co, X]) => `<tr><td>${co === 'baza' ? GM.znak('baza') : X.ikona} <b>${esc(X.nazwa)}</b></td><td>${esc(M.opisWarunku(X))}</td><td>${X.cena} pkt</td></tr>`).join('')}</tbody></table>`;
   }, po: o => { const x = o.querySelector('#wo-ziemia'); if (x) x.onchange = () => { ziemia = x.value; WO.dowodztwo(); }; } });
 
   WO.dowodztwo = function (z) {
@@ -128,7 +128,7 @@
   // pasek w oknie „Wojsko”
   WO.dowodztwoPasek = function () {
     const s = UI.stan, ja = UI.ja, A = M.armia(s, ja), k = M.konferencjaNarodu(s, ja), op = M.okupacje(s, ja).length;
-    return `<div class="wp-cechy"><span>🎯 Wyszkolenie <b>${Math.round(A.wysz)}</b></span><span>🎖️ Doświadczenie <b>${Math.round(A.dosw)}</b> <small class="wyciszony">${esc(M.stopienWojska(A.dosw))}</small></span><span>Generałowie <b>${A.gen.length}</b></span><span>🏕️ Bazy <b>${M.bazyNarodu(s, ja).length}</b></span>${op ? `<span>Okupacja <b>${op}</b></span>` : ''}
+    return `<div class="wp-cechy"><span>🎯 Wyszkolenie <b>${Math.round(A.wysz)}</b></span><span>🎖️ Doświadczenie <b>${Math.round(A.dosw)}</b> <small class="wyciszony">${esc(M.stopienWojska(A.dosw))}</small></span><span>Generałowie <b>${A.gen.length}</b></span><span>${GM.znak('baza')} Bazy <b>${M.bazyNarodu(s, ja).length}</b></span>${op ? `<span>Okupacja <b>${op}</b></span>` : ''}
       <button class="maly glowny" data-dow="armia">Dowództwo</button><button class="maly" data-dow="generalowie">Generałowie</button><button class="maly" data-dow="bazy">Bazy</button>${op ? '<button class="maly" data-dow="okupacja">Okupacja</button>' : ''}${k ? '<button class="maly glowny" data-dow="konferencja">Konferencja pokojowa</button>' : ''}</div>`;
   };
 });

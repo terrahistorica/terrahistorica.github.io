@@ -53,7 +53,7 @@
       const bl = M.bladWplywu(s, ja, k, co, a), prog = M.wplyw(s, k, ja) < (A.prog || 0), z = M.zyskWplywu(s, ja, k, co, a), c = M.cenaWplywu(s, ja, k, co, a);
       const cz = z.czynniki.map(x => `${x[0]} ×${M.liczba(x[1], 2)}`).join(', ');
       return `<button class="wp-akcja ${prog ? 'zamknieta' : ''}" data-co="${co}" data-wp='${json(Object.assign({ typ: 'wplyw', co, cel: k }, a))}' ${bl ? 'disabled' : ''} ${opcje.pytaj || (WP.ostrzezenie && WP.ostrzezenie(s, ja, k)) ? `data-pytaj="${esc(opcje.pytaj || WP.ostrzezenie(s, ja, k))}"` : ''} title="${esc([A.nazwa, bl, cz].filter(Boolean).join(' · '))}">
-        <span class="wp-ikona">${opcje.ikona || A.ikona}</span><b>${esc(opcje.nazwa || A.nazwa)}</b>
+        <span class="wp-ikona">${opcje.ikona || (co === 'baza' ? window.GraMapa.znak('baza', undefined, 24) : A.ikona)}</span><b>${esc(opcje.nazwa || A.nazwa)}</b>
         <small>${prog ? `🔒 od ${A.prog}%` : `${c ? kasa(c) : A.info ? '' : 'bez kosztu'}${z.ile ? ` · <span class="${z.ile > 0 ? 'zielony' : 'czerwony'}">${znak(z.ile)}</span>` : ''}${A.info && A.info(s, ja, k) ? ' · ' + A.info(s, ja, k) : ''}`.replace(/^ · /, '')}</small>
         ${opcje.dopisek && !prog ? `<small class="wyciszony">${esc(opcje.dopisek)}</small>` : ''}
         ${bl && !prog ? `<small class="wp-powod">${esc(bl)}</small>` : ''}</button>`;

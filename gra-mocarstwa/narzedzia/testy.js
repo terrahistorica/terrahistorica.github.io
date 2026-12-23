@@ -890,7 +890,7 @@ if (czesc()) {
   { const k = kopia(s);
     const a = M.akcja(k, 'POL', { typ: 'buduj', budynek: 'firma', tryb: 'budowa', m: waw.id, poza: true }), b = M.akcja(k, 'POL', { typ: 'buduj', budynek: 'kopalnia', s: 'wegiel', tryb: 'budowa', m: waw.id, poza: false }), B = k.narody.POL.budowy;
     ok('firma stoi zawsze w mieście, kopalnia zawsze poza miastem (w zasięgu dojazdu), magazyn tylko w mieście', a.ok && b.ok && B.some(x => x.typ === 'firma' && x.m === waw.id && !x.poza) && B.some(x => x.typ === 'kopalnia' && x.m === waw.id && x.poza === 1)
-      && M.gdzie('magazyn') === 'miasto' && M.gdzie('kopalnia') === 'poza' && M.gdzie('koszary') === 'oboz' && M.gdzie('zaklPancerne') === 'oba'); }
+      && M.gdzie('magazyn') === 'miasto' && M.gdzie('kopalnia') === 'poza' && M.gdzie('koszary') === 'oboz' && M.gdzie('elektrownia') === 'oba' && M.FABRYKI.filter(f => f !== 'koszary').concat('huta', 'rafineria', 'sklad').every(f => M.gdzie(f) === 'poza')); }
   // --- port, stocznia i flota
   { const k = kopia(s), K = k.narody.POL;
     const zle = M.akcja(k, 'POL', { typ: 'buduj', budynek: 'port', tryb: 'budowa', m: waw.id }), gk = M.miasto(k, gda.id); gk.poz = M.BUDYNKI.port.minMiasto - 1;
@@ -1485,7 +1485,12 @@ if (czesc()) {
   const fs = require('fs');
   const kopiaSym = require(G('js', 'symbole.js')), wspolny = fs.existsSync(G('..', 'wspolne', 'symbole.js')) ? require(G('..', 'wspolne', 'symbole.js')) : null;
   const uzyte = new Set(Object.values(M.ZNAKI.budynki).concat(Object.values(M.ZNAKI.surowce)).concat(Object.values(M.ZNAKI).filter(Array.isArray)).map(zn => zn[0]).concat(Object.values(M.ZNAKI.umocnienia)));
-  ok(`wszystkie ${uzyte.size} symboli używanych na mapie są w katalogu symboli` + (wspolny ? ' (w kopii gry i we wspólnym katalogu map)' : ''), [...uzyte].every(k => kopiaSym.symbole[k] && kopiaSym.symbole[k].rysunek && (!wspolny || wspolny.symbole[k])));
+  // symbole dokładane przez grę (js/symbole-gry.js) – po wczytaniu są w obu katalogach
+  const zGry = require(G('js', 'symbole-gry.js')); const jest = k => zGry[k] || (kopiaSym.symbole[k] && kopiaSym.symbole[k].rysunek && (!wspolny || wspolny.symbole[k]));
+  { const gr = { sprzet: M.SPRZET, rodzaje: M.RODZAJE_WOJSK, generalowie: M.GENERALOWIE, bronie: M.BRONIE, obrona: M.OBRONA, oczy: M.OCZY }, zn = Object.keys(gr).flatMap(g => Object.keys(gr[g]).map(id => (M.ZNAKI[g] || {})[id])), wlasne = new Set(zn.map(z => z && z[0]));
+    ok(`każdy sprzęt, rodzaj wojsk, generał, broń, osłona i zwiad ma własny symbol i kolor (${zn.length})`, zn.every(z => z && jest(z[0]) && /^#[0-9a-f]{6}$/.test(z[1])) && wlasne.size === zn.length && zn.length === 46);
+    ok('symbole z gry nie zastępują symboli z katalogu map i każdy ma rysunek', Object.keys(zGry).every(k => !kopiaSym.symbole[k] && (!wspolny || !wspolny.symbole[k]) && /<path|<circle/.test(zGry[k].rysunek) && !/NaN|undefined/.test(zGry[k].rysunek))); }
+  ok(`wszystkie ${uzyte.size} symboli używanych na mapie są w katalogu symboli` + (wspolny ? ' (w kopii gry i we wspólnym katalogu map)' : ''), [...uzyte].every(jest));
   ok('każdy budynek i każdy surowiec ma swój symbol i kolor', Object.keys(M.BUDYNKI).every(bd => M.BUDYNKI[bd].wybor || /^#[0-9a-f]{6}$/.test((M.ZNAKI.budynki[bd] || [])[1])) && Object.keys(M.SUROWCE).every(x => /^#[0-9a-f]{6}$/.test((M.ZNAKI.surowce[x] || [])[1]))
     && M.znakBudynku({ typ: 'kopalnia', s: 'uran' })[0] === 'uran' && M.znakBudynku({ typ: 'firma' })[0] === 'przemysl');
   if (wspolny && JSON.stringify(wspolny.symbole) !== JSON.stringify(kopiaSym.symbole)) console.log('  ℹ js/symbole.js różni się od ../wspolne/symbole.js – gra uruchamiana obok folderu „wspolne” bierze symbole stamtąd.');
@@ -1820,11 +1825,22 @@ if (czesc()) {
     ok('import: sprzedawca dostaje cenę bez cła z premią eksportową 15%, zamówienie zajmuje jego fabrykę', im.ok && blisko(g.narody.DEU.skarb - skD, (skP - g.narody.POL.skarb) / (1 + R.kontrakty.clo) * (1 + R.gospodarkaWojenna.eksport), 0.11) && g.narody.DEU.produkcja.some(x => x.dla === 'POL' && x.typ === 'f16' && x.zostalo === 20) && g.narody.DEU.licz.sprzedaz > 0 && spojny(g));
     poczatekTury(g, 'DEU');
     ok('gotowe sztuki z importu trafiają od razu do kupującego', (g.narody.POL.sprzet.f16 || 0) > 0 && !(g.narody.DEU.sprzet.f16 > 0) && spojny(g)); }
-  // --- fabryka w mieście albo poza nim
+  // --- fabryki broni, huta, rafineria i skład: tylko poza miastem
   { const k = gra('POL'), K = k.narody.POL; bogaty(k, 'POL');
     const a = M.akcja(k, 'POL', { typ: 'buduj', budynek: 'zaklPancerne', tryb: 'kupno', poza: false }), b = M.akcja(k, 'POL', { typ: 'buduj', budynek: 'zaklArtylerii', tryb: 'kupno' });
     poczatekTury(k, 'POL');
-    ok('fabryka zbrojeniowa: w mieście (zajmuje miejsce) albo – domyślnie – poza miastem, w zasięgu dojazdu', a.ok && b.ok && K.obiekty.some(o => o.typ === 'zaklPancerne' && o.m && !o.poza) && K.czeka.some(x => x.typ === 'zaklArtylerii' && x.m) && spojny(k)); }
+    ok('fabryka zbrojeniowa nigdy nie staje w mieście (nawet na żądanie): czeka na miejsce poza nim', a.ok && b.ok && ['zaklPancerne', 'zaklArtylerii'].every(t => !K.obiekty.some(o => o.typ === t) && K.czeka.some(x => x.typ === t && x.m && x.poza)) && spojny(k));
+    const pm = M.miasta(k, 'POL')[0]; ok('budowa fabryki, huty, rafinerii i składu w mieście jest zabroniona', M.FABRYKI.filter(f => f !== 'koszary' && f !== 'stoczniaWoj').concat('huta', 'rafineria', 'sklad').every(t => /poza miastem/.test(M.bladMiasta(k, 'POL', t, pm.id, false) || '') && M.bladMiasta(k, 'POL', t, pm.id, true) !== M.bladMiasta(k, 'POL', t, pm.id, false))); }
+  // --- stocznia wojenna na wybrzeżu
+  { const k = gra('POL'), K = k.narody.POL; bogaty(k, 'POL'); const gd = M.miasta(k, 'POL').find(m => m.morze); postawObiekt(k, 'POL', 'port'); const a = M.akcja(k, 'POL', { typ: 'buduj', budynek: 'stoczniaWoj', tryb: 'kupno' }); poczatekTury(k, 'POL');
+    const l = M.miejscaNadMorzem(k, 'POL', gd), war = M.miasta(k, 'POL').find(m => !m.morze), daleko = M.akcja(k, 'POL', { typ: 'postaw', i: 0, t: 'POL', p: [gd.p[0] - 1.8, gd.p[1] + 0.3] }), dobre = M.akcja(k, 'POL', { typ: 'postaw', i: 0, t: null, p: [l[0].p[0] + 0.15, l[0].p[1]] }), o = K.obiekty.find(x => x.typ === 'stoczniaWoj');
+    ok('stocznia wojenna: przy mieście nad morzem, kliknięcie przyciąga ją do wybrzeża, w głębi lądu nie stanie', a.ok && l.length >= 2 && !daleko.ok && /wybrzeż/.test(daleko.blad) && dobre.ok && o && o.poza === 1 && o.m === gd.id && l.some(x => x.p.join() === o.p.join()) && /morzem/.test(M.bladMiasta(k, 'POL', 'stoczniaWoj', war.id, true)), [a.blad, daleko.blad, dobre.blad, l.length].join(' | '));
+    const los8 = Array.from({ length: 8 }, () => M.miejscePozaMiastem(k, 'POL', gd, 'stoczniaWoj').p.join());   // 8 losowań: każde na wybrzeżu i żadne na pierwszej stoczni
+    ok('druga stocznia nie stanie na pierwszej; komputer też wybiera wybrzeże', !M.miejscaNadMorzem(k, 'POL', gd).some(x => x.p.join() === o.p.join()) && los8.every(q => q !== o.p.join() && l.some(x => x.p.join() === q))); }
+  // --- stary zapis: fabryki z miast przenoszą się obok
+  { const k = gra('POL'), K = k.narody.POL, m = M.miasta(k, 'POL')[0]; for (const [t, poz] of [['zaklPancerne', 3], ['huta', 2], ['sklad', 1]]) { postawObiekt(k, 'POL', t, poz); } K.budowy.push({ typ: 'rafineria', s: null, za: 1, m: m.id }); const wM = M.zatrudnienie(k, m), d = M.dostosujZapis(kopia(k)), D = d.narody.POL, w2 = M.zatrudnienie(d, M.miasto(d, m.id));
+    const nowe = D.obiekty.filter(o => ['zaklPancerne', 'huta', 'sklad'].includes(o.typ)); ok('stary zapis: fabryka, huta i skład przechodzą za miasto z tym samym poziomem i pracownikami, a place się zwalniają', nowe.length === 3 && nowe.every(o => o.poza === 1 && o.m === m.id && !d.miasta.some(c => M.wMiescie(c, o.p))) && nowe.find(o => o.typ === 'zaklPancerne').poz === 3 && D.budowy.every(b => b.typ !== 'rafineria' || b.poza === 1) && w2.zajete === wM.zajete - 4 && w2.pracuje === wM.pracuje && spojny(d) && d.dziennik.some(x => /Przeniesione budynki: 3/.test(x.tekst)), [nowe.length, wM.zajete, w2.zajete, wM.pracuje, w2.pracuje].join());
+    const n0 = d.dziennik.length, e = M.dostosujZapis(d); ok('drugie wczytanie niczego już nie przenosi', e.dziennik.length === n0); }
   ok('w małych państwach (Malta, Katar, Cypr) gra sama stawia kopalnię poza kołami miast', ['MLT', 'QAT', 'CYP'].every(n => { const k = M.nowaGra({ scenariusz: '2026', gracze: [], ziarno: 4 }); const m = M.miasta(k, n)[0]; return !m || [1, 2, 3, 4, 5, 6].every(() => { const x = M.miejscePozaMiastem(k, n, m); return !k.miasta.some(c => M.wMiescie(c, x.p)) && M.odleglosc(x.p, m.p) <= M.ZASADY.miasta.dojazd; }); }));
   // --- fortyfikacje i front
   const ustaw = (st, p) => { const w = M.wojna(st, 'POL', 'BLR'); w.postep = (w.a === 'POL' ? 1 : -1) * p; M.przeliczFronty(st); };

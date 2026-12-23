@@ -272,7 +272,7 @@
       const C = R.miasta;
       return s('Poziomy', tab(['Poziom', 'Ludność do', 'Miejsca', 'PKB budynków', 'Nowość na tym poziomie', 'Rozbudowa'], C.lud.slice(1).map((x, i) => [`<b>${i + 1}</b>`, tys(x), C.miejsca[i + 1], C.pkb[i + 1] ? `<span class="zielony">+${pr(C.pkb[i + 1])}</span>` : '–', i + 1 === M.BUDYNKI.port.minMiasto ? 'port (nad morzem)' : C.dzielnice[i + 1] ? `${C.dzielnice[i + 1].nazwa}: ${C.dzielnice[i + 1].opis}` : '–', C.rozbudowa[i + 1] ? `${kasa(C.rozbudowa[i + 1])} i ${C.zelazo[i + 1]} 000 t rudy` : '–'])),
           p('Premie działają w każdym mieście osobno i sumują się. Premia PKB dotyczy budynków stojących w tym mieście.'))
-        + s('Gdzie stoją budynki', w('W mieście', 'firmy, warsztaty, szpitale, uczelnie, szkoły wywiadu, magazyny'), w('Poza miastem', `kopalnie – do ${C.dojazd}° od miasta, stamtąd dojeżdżają ludzie`), w('Do wyboru', 'fabryki, elektrownie, składy'), w('Obozy', 'koszary – nie zatrudniają mieszkańców'))
+        + s('Gdzie stoją budynki', w('W mieście', 'firmy, warsztaty, szpitale, szkoły i uczelnie, laboratoria, wywiad, magazyny, osiedla, recykling, port'), w('Poza miastem', `kopalnie, farmy, wiatraki i panele, fabryki broni, huty, rafinerie, składy, elektrownie atomowe – do ${C.dojazd}° od miasta, stamtąd dojeżdżają ludzie`), w('Na wybrzeżu', 'stocznia wojenna, przy mieście nad morzem'), w('Do wyboru', 'elektrownia'), w('Obozy', 'koszary – nie zatrudniają mieszkańców'))
         + s('Nowe miasto', w('Koszt', `${kasa(C.nowe.koszt)} i ${C.nowe.sur.zelazo} 000 t rudy żelaza`), w('Budowa', tur(C.nowe.tury)), w('Najwięcej', `${C.nowe.max} miast`));
     } };
     T.ludnosc = { g: 'Gospodarka', i: '👪', t: 'Ludność i praca', h: () => {
@@ -458,7 +458,7 @@
     T.generalowie = { g: 'Wojna', i: '🎖️', t: 'Generałowie', h: () => {
       const G = Do.generalowie;
       return s('Zasady', w('Naraz', `najwyżej ${G.max}, na jednym froncie ${G.naWojne}`), w('Kandydaci', `${G.kandydaci} nowych co ${tur(G.co)}`), w('Awans', `po ${G.prog[1]} i ${G.prog[2]} turach walki; premia ×${l(G.mnoznik[2])} i ×${l(G.mnoznik[3])}`), w('Rana', `${pr(G.rana)} szansy na turę walki; przerwa ${tur(G.ranny)}`))
-        + s('Specjalności', tab(['Generał', 'Poziom 1', 'Na co działa'], Object.values(M.GENERALOWIE).map(x => [`${x.ikona} <b>${esc(x.nazwa)}</b>`, `+${x.pkt ? x.v + '%' : pr(x.v)}`, esc(x.opis)])));
+        + s('Specjalności', tab(['Generał', 'Poziom 1', 'Na co działa'], Object.entries(M.GENERALOWIE).map(([id, x]) => [`${window.GraMapa.znak('generalowie', id, 22)} <b>${esc(x.nazwa)}</b>`, `+${x.pkt ? x.v + '%' : pr(x.v)}`, esc(x.opis)])));
     } };
     T.okupacja = { g: 'Wojna', i: '⛓️', t: 'Okupacja i partyzanci', h: () => {
       const O = Do.okupacja;
@@ -467,7 +467,7 @@
     } };
     T.bazy = { g: 'Wojna', i: '🏕️', t: 'Bazy wojskowe za granicą', h: () => {
       const B = Do.bazy;
-      return s('Co daje baza', w('Wojna z sąsiadem tego kraju', `+${pr(B.sila)} siły za bazę (najwyżej ${B.max}), zaopatrzenie +${Do.zaopatrzenie.baza}%`), w('Natarcie z bazy', 'atakujesz lądem sąsiadów tego kraju, choć nie masz z nimi granicy'), w('Mały kraj', 'baza daje też stały wpływ'), w('Przegrany front przy bazie', 'tracisz bazę, a nie własną ziemię'))
+      return s('Co daje baza', w('Wojna z sąsiadem tego kraju', `+${pr(B.sila)} siły za bazę (najwyżej ${B.max}), zaopatrzenie +${Do.zaopatrzenie.baza}%`), w('Natarcie z bazy', 'atakujesz lądem sąsiadów tego kraju, choć nie masz z nimi granicy'), w('Mały kraj', 'baza daje też stały wpływ'), w('Na mapie', 'złota – twoja, czerwona – wroga, szara – innego państwa'), w('Przegrany front przy bazie', 'tracisz bazę, a nie własną ziemię'))
         + s('Jak ją postawić', w('Mały kraj', 'okno „Wpływy”, od 25% wpływów'), w('Mocarstwo-sojusznik', `musi się zgodzić (relacje od ${B.relacje}); płacisz mu ${kasa(B.koszt)}`), w('Ultimatum', 'ustępstwa wojskowe dają też bazę'), w('Konferencja pokojowa', 'baza jest jednym z warunków'))
         + s('Obca baza u ciebie', w('Bazę sojusznika', 'usuniesz w każdej chwili'), w('Bazę narzuconą', `usuniesz po ${B.usun} turach; relacje −${B.uraz}, a jej właściciel może wypowiedzieć wojnę bez utraty poparcia`));
     } };
@@ -516,7 +516,7 @@
         + s('Zasięg', w('Bez rakiet', 'tylko sąsiad na lądzie'), w('Poziom 1', 'sąsiad przez morze'), w('Poziom 2', `do ${B.rakiety.region}° od stolicy`), w('Poziom 3', 'cały świat'), w('Technologia wojska', B.rakiety.tw.slice(1).join(', ')))
         + s('Użycie', w('Kiedy', `tylko w czasie wojny, najwyżej ${B.uderzenia} uderzenia na turę`), w('Chemiczna', kary('chem')), w('Biologiczna', kary('bio')), w('Głowica', kary('atom') + ', każde mocarstwo dostaje powód do wojny'), w('Odwet', `napadnięty ma ${B.odwet.tury} tury na odpowiedź za połowę tych strat`), w('Miasto po głowicy', `traci do ${pr(B.skutki.atom.miasto)} ludności i ${pr(B.skutki.atom.budynki)} budynków; jest skażone przez ${B.skutki.atom.tury} tur, można je odbudować`))
         + s('Epidemia', w('Skutek', `co turę −${pr1(B.epidemia.ludnosc)} ludności i −${pr(B.epidemia.podatki)} podatków przez ${B.epidemia.tury} tury`), w('Rozchodzi się', 'na sąsiadów, może wrócić do sprawcy'), w('Drugi raz', 'ta sama epidemia nie wraca do kraju, w którym już była'))
-        + s('Obrona (3 poziomy)', Object.values(M.OBRONA).map(X => w(X.nazwa, X.opis + ' na poziom')).join(''))
+        + s('Obrona (3 poziomy)', Object.entries(M.OBRONA).map(([co, X]) => w(window.GraMapa.znak('obrona', co, 20) + ' ' + X.nazwa, X.opis + ' na poziom')).join(''))
         + s('Traktaty', w('Zakaz broni', `głosowanie światowe; przyłapany traci ${pr(B.traktat.podatki)} podatków przez ${B.traktat.tury} tur; szansa wykrycia ${pr(B.traktat.wykrycie)} na turę, przy inspekcjach zawsze`), w('Inspekcje', 'arsenały wszystkich mocarstw są jawne'))
         + s('Groźba', w('Żądania', `${pr(B.szantaz.kasa)} skarbca, wpływy w kraju (dostajesz połowę) albo pokój`), w('Szansa', 'rośnie z twoim arsenałem i wojskiem, maleje z jego głowicami, tarczą i twoimi blefami'), w('Odmowa', `masz ${B.szantaz.blef} tury i powód do wojny; bez ataku groźba okazuje się blefem`), w('Przerwa', `${B.szantaz.przerwa} tur wobec tego samego państwa`)); } };
     T.apokalipsa = { g: 'Wojna', i: '⏳', t: 'Apokalipsa', h: () => {

@@ -103,7 +103,7 @@
     zaklSmiglowcow:{ nazwa: 'Wytwórnia śmigłowców', ikona: '🚁', efekt: m => efektFabryki(15, m, 'śmigłowce'), koszt: 30, sur: { zelazo: 3, rzadkie: 2 }, tury: 2, kupno: 54, max: 2, fabryka: 15, pkb: 2 },
     zaklPojazdow:  { nazwa: 'Zakłady pojazdów', ikona: '🚚', efekt: m => efektFabryki(10, m, 'logistyka i wsparcie'), koszt: 22, sur: { zelazo: 4 }, tury: 2, kupno: 40, max: 2, fabryka: 10, pkb: 2 },
     zaklLotnicze:  { nazwa: 'Wytwórnia lotnicza', ikona: '✈️', efekt: m => efektFabryki(25, m, 'samoloty i drony'), koszt: 40, sur: { zelazo: 4, rzadkie: 3 }, tury: 2, kupno: 72, max: 2, fabryka: 25, pkb: 2 },
-    stoczniaWoj:   { nazwa: 'Stocznia wojenna', ikona: '⚓', efekt: m => efektFabryki(30, m, 'okręty'), koszt: 40, sur: { zelazo: 10 }, tury: 2, kupno: 72, max: 2, fabryka: 30, pkb: 2 },
+    stoczniaWoj:   { nazwa: 'Stocznia wojenna', ikona: '⚓', efekt: m => efektFabryki(30, m, 'okręty'), koszt: 40, sur: { zelazo: 10 }, tury: 2, kupno: 72, max: 2, fabryka: 30, pkb: 2, brzeg: 1 },   // brzeg = stoi na wybrzeżu (Z.miejscaNadMorzem)
     // centra szkoleń: co turę rozwijają dział (coTure = ułamek kroku przy pełnej wartości budynku, poziom 2)
     akademia:      { nazwa: 'Akademia wywiadu', ikona: '🎖️', efekt: m => `co turę +${lb(20 * m)} agentów wywiadu zagranicznego`, koszt: 30, sur: { zelazo: 2, rzadkie: 1 }, tury: 2, kupno: 54, max: 2, coTure: { wywiadZ: 0.2 } },
     szkolaKW:      { nazwa: 'Szkoła kontrwywiadu', ikona: '🔒', efekt: m => `co turę +${lb(40 * m)} funkcjonariuszy kontrwywiadu`, koszt: 28, sur: { zelazo: 2, kobalt: 1 }, tury: 2, kupno: 50, max: 2, coTure: { wywiadW: 0.2 } },
@@ -277,6 +277,14 @@
     // stolica = miasto z koroną, miasto = panorama bloków (kolor miasta nadaje mapa: twoje / wroga / sojusznika / inne)
     stolica: ['stolica-panorama', '#f5c542'], stolicaWroga: ['stolica-panorama', '#f87171'], stolicaSojusznika: ['stolica-panorama', '#4ade80'], stolicaInna: ['stolica-panorama', '#e8ecff'],
     miasto: 'miasto-panorama', miastoStolica: 'stolica-panorama',
+    // symbole z js/symbole-gry.js: sprzęt i rodzaje wojsk (pomarańczowe jak fabryki broni), generałowie, broń masowego rażenia, osłony, nasłuch / satelita, bazy
+    sprzet: Object.fromEntries(Object.keys(Z.SPRZET).map(t => [t, ['spr-' + t, '#fb923c']])),
+    rodzaje: { wojsko: ['rw-wojsko', '#fb923c'], lotnictwo: ['rw-lotnictwo', '#fb923c'], flota: ['rw-flota', '#fb923c'] },
+    generalowie: { szturm: ['gen-szturm', '#f5c542'], obrona: ['gen-obrona', '#f5c542'], pancerny: ['gen-pancerny', '#f5c542'], lotnik: ['gen-lotnik', '#f5c542'], admiral: ['gen-admiral', '#f5c542'], logistyk: ['gen-logistyk', '#f5c542'], teren: ['gen-teren', '#f5c542'] },
+    bronie: { chem: ['br-chem', '#a3e635'], bio: ['br-bio', '#a3e635'], atom: ['br-atom', '#fde047'], rakiety: ['rakieta', '#fb923c'] },
+    obrona: { maski: ['ob-maski', '#7dd3fc'], szczep: ['ob-szczep', '#7dd3fc'], schrony: ['ob-schrony', '#7dd3fc'], tarcza: ['ob-tarcza', '#7dd3fc'] },
+    oczy: { 1936: ['oko-nasluch', '#cbd5e1'], 2026: ['oko-satelita', '#cbd5e1'] },
+    baza: ['baza', '#f5c542'], bazaWroga: ['baza', '#f87171'], bazaInna: ['baza', '#cbd5e1'],
     ciesnina: ['ciesnina', '#7dd3fc'], kanal: ['kanal', '#7dd3fc'],
     szlak: ['statek', '#bfe3ff'], szlakMoj: ['statek', '#f5c542'], blokada: ['blokada', '#f87171'],
     // znacznik wojny na terytorium walczącego państwa – kolor mówi, jak mu idzie; satelita dostaje kolor patrona
@@ -1186,7 +1194,7 @@
     N.bud[typ] = (N.bud[typ] || 0) + 1;
     const id = g === 'oboz' ? null : Z.najlepszeMiasto(stan, n, typ, g === 'poza'), m = id && Z.miasto(stan, id);
     if (m && g !== 'poza') N.obiekty.push({ typ, s: null, t: m.t, p: Z.miejsceWMiescie(stan, m), poz, m: m.id });
-    else if (m) { const x = Z.miejscePozaMiastem(stan, n, m); N.obiekty.push({ typ, s: null, t: x.t, p: x.p, poz, m: m.id, poza: 1 }); }
+    else if (m) { const x = Z.miejscePozaMiastem(stan, n, m, typ); N.obiekty.push({ typ, s: null, t: x.t, p: x.p, poz, m: m.id, poza: 1 }); }
     else N.obiekty.push({ typ, s: null, t, p: Z.miejsceBudynku(stan, n, typ, t), poz });
   }
   // każde państwo zaczyna z tą samą liczbą firm i warsztatów (ZASADY.gospodarka), rozstawionych po jego miastach; portu na start nie ma
@@ -3148,7 +3156,7 @@
   // Komputer (i gracz, który nie wskazał miejsca) stawia budynek sam: na losowej własnej ziemi (najpierw rdzennej)
   function postawSam(stan, n, b) {
     const N = stan.narody[n], m = b.m ? Z.miasto(stan, b.m) : null;
-    if (m && m.kto === n) { const x = Z.miejscePozaMiastem(stan, n, m); N.obiekty.push({ typ: b.typ, s: b.s || null, t: x.t, p: x.p, m: m.id, poza: 1 }); return; }
+    if (m && m.kto === n) { const x = Z.miejscePozaMiastem(stan, n, m, b.typ); N.obiekty.push({ typ: b.typ, s: b.s || null, t: x.t, p: x.p, m: m.id, poza: 1 }); return; }
     const moje = Z.terytoriaNarodu(stan, n);
     if (!moje.length) return;
     const rdzen = moje.filter(t => stan.t[t].r === n);
@@ -3222,7 +3230,9 @@
   // Budynek przypisany do miasta ma o.m = id miasta (stamtąd ma pracowników); o.poza = 1 – stoi poza miastem, w zasięgu dojazdu.
   // Gdzie stoi budynek: miasto = tylko w mieście, poza = tylko poza miastem, oba = do wyboru, oboz = koszary (obozy bez pracowników)
   Z.GDZIE = { farma: 'poza', wiatrak: 'poza', panele: 'poza', osiedle: 'miasto', recykling: 'miasto', automat: 'miasto', firma: 'miasto', warsztat: 'miasto', szpital: 'miasto', szkola: 'miasto', liceum: 'miasto', uczelnia: 'miasto', centrum: 'miasto', laboratorium: 'miasto', akademia: 'miasto', szkolaKW: 'miasto',
-              osrodek: 'miasto', magazyn: 'miasto', port: 'miasto', kopalnia: 'poza', szyb: 'poza', atomowa: 'poza', koszary: 'oboz' };
+              osrodek: 'miasto', magazyn: 'miasto', port: 'miasto', kopalnia: 'poza', szyb: 'poza', atomowa: 'poza', koszary: 'oboz',
+              // fabryki broni, huta, rafineria i skład: tylko poza miastem (na mapie wystarcza im symbol); do wyboru zostaje elektrownia
+              zaklPancerne: 'poza', zaklArtylerii: 'poza', zaklRakietowe: 'poza', zaklSmiglowcow: 'poza', zaklPojazdow: 'poza', zaklLotnicze: 'poza', stoczniaWoj: 'poza', huta: 'poza', rafineria: 'poza', sklad: 'poza' };
   Z.gdzie = typ => Z.GDZIE[typ] || 'oba';
   Z.pracownicy = typ => { const P = Z.ZASADY.pracownicy; return P[typ] !== undefined ? P[typ] : Z.BUDYNKI[typ] && Z.BUDYNKI[typ].fabryka && typ !== 'koszary' ? P.fabryka : 0; };
   Z.miasta = (stan, n) => (stan.miasta || []).filter(m => m.kto === n && !(m.za > 0));
@@ -3341,7 +3351,7 @@
     if (g === 'oboz') return null;
     if (g === 'miasto' && poza) return `${B.nazwa} stoi tylko w mieście.`;
     if (g === 'poza' && !poza) return `${B.nazwa} stoi tylko poza miastem (najwyżej ${Z.ZASADY.miasta.dojazd}° od niego).`;
-    if ((typ === 'port' || typ === 'stoczniaWoj') && !m.morze) return `${m.n} nie leży nad morzem – ${B.nazwa.toLowerCase()} potrzebuje wybrzeża.`;
+    if ((typ === 'port' || B.brzeg) && !m.morze) return `${m.n} nie leży nad morzem – ${B.nazwa.toLowerCase()} potrzebuje wybrzeża.`;
     if (B.minMiasto && m.poz < B.minMiasto) return `${m.n}: ${B.nazwa.toLowerCase()} stoi w mieście od poziomu ${B.minMiasto} (to ma poziom ${m.poz}) – rozbuduj miasto.`;
     const zt = Z.zatrudnienie(stan, m);
     if (!poza && zt.zajete >= zt.miejsca) return `${m.n}: brak wolnych miejsc na budynki (${zt.zajete}/${zt.miejsca}) – rozbuduj miasto.`;
@@ -3365,14 +3375,28 @@
     return [zaokr(m.p[0] + d * Math.sin(kat), 100), zaokr(m.p[1] + d * Math.cos(kat) / c, 100)];
   };
   // miejsce poza miastem (komputer): punkt we własnych granicach w zasięgu dojazdu, poza kołami miast i poza ziemią zajętą przez wroga
-  Z.miejscePozaMiastem = function (stan, n, m) {
+  // typ = budynek (stocznia wojenna staje na wybrzeżu)
+  Z.miejscePozaMiastem = function (stan, n, m, typ) {
     const D = Z.ZASADY.miasta.dojazd, miasta = stan.miasta || [], kand = [];
+    const brzeg = typ && Z.BUDYNKI[typ].brzeg ? Z.miejscaNadMorzem(stan, n, m) : [];
+    if (brzeg.length) return wybierz(stan, brzeg);
     for (const t of Z.terytoriaNarodu(stan, n)) { const K = ksztalt(stan, t); for (const p of (K && K.m && K.m.length ? K.m : [Z.scen(stan).terytoria[t].s])) kand.push({ t, p }); }
     const dobre = kand.filter(x => odleglosc(x.p, m.p) <= D * 0.85 && !miasta.some(c => odleglosc(c.p, x.p) < Z.promienMiasta(c) * 1.5) && Z.mozeUmocnic(stan, n, x.t, x.p));
     if (dobre.length) { const x = wybierz(stan, dobre); return { t: x.t, p: [zaokr(x.p[0] + (los(stan) - 0.5) * 0.1, 100), zaokr(x.p[1] + (los(stan) - 0.5) * 0.1, 100)] }; }
-    // malutkie państwo: tuż za skrajem miasta
+    return skrajMiasta(stan, m);   // malutkie państwo
+  };
+  // miejsce tuż za skrajem miasta
+  function skrajMiasta(stan, m) {
     const r = Z.promienMiasta(m) * 1.6, a = los(stan) * Math.PI * 2, c = Math.cos(m.p[0] * Math.PI / 180) || 1;
     return { t: m.t, p: [zaokr(m.p[0] + r * Math.sin(a), 100), zaokr(m.p[1] + r * Math.cos(a) / c, 100)] };
+  }
+  // miejsca nad morzem dla budynku z „brzeg” (stocznia wojenna): punkty wybrzeża na własnej ziemi w zasięgu dojazdu z miasta m, poza miastami,
+  // przed linią frontu i nie na innej stoczni. Pusta lista (np. miasto portowe w głębi zatoki) = wystarczy zwykłe miejsce przy mieście.
+  Z.miejscaNadMorzem = function (stan, n, m) {
+    const K = (global.MIASTA_TERYTORIA || {})[Z.daneScen(stan)] || {}, D = Z.ZASADY.miasta.dojazd, l = [], stoi = stan.narody[n].obiekty.filter(o => o.p && Z.BUDYNKI[o.typ].brzeg);
+    for (const t of Z.terytoriaNarodu(stan, n)) for (const p of (K[t] && K[t].w) || [])
+      if (odleglosc(p, m.p) <= D && !(stan.miasta || []).some(c => Z.wMiescie(c, p)) && !stoi.some(o => odleglosc(o.p, p) < 0.1) && Z.mozeUmocnic(stan, n, t, p)) l.push({ t, p: p.slice() });
+    return l;
   };
   // pojemność magazynów miasta (do oblężenia): równa część podstawowej pojemności kraju + magazyny i składy w mieście
   Z.pojemnoscMiasta = function (stan, m) {
@@ -3446,6 +3470,23 @@
     for (const m of lista) m.lud = Math.min(Z.maxLudnosc(m), zaokr(m.lud + ile * (Z.maxLudnosc(m) - m.lud) / suma, 10));
   }
   // stary zapis (sprzed 22.12.2026): mniejsze miasta i nowe zdolności; ludzi zostaje co najmniej tylu, ilu trzeba do pracy (do granicy miasta)
+  // zapisy sprzed zmiany zasad (23.12.2026): fabryki broni, huty, rafinerie i składy stojące w mieście przenoszą się obok niego – ten sam poziom i pracownicy
+  function wyniesZMiast(stan) {
+    for (const [n, N] of Object.entries(stan.narody)) {
+      const tak = b => b.m && !b.poza && Z.gdzie(b.typ) === 'poza';
+      for (const b of (N.budowy || []).concat(N.czeka || [])) if (tak(b)) b.poza = 1;
+      const l = (N.obiekty || []).filter(tak);
+      for (const o of l) {
+        const m = Z.miasto(stan, o.m);
+        if (!m) { delete o.m; continue; }
+        const x = m.kto === n && !m.wl && !o.wl ? Z.miejscePozaMiastem(stan, n, m, o.typ) : skrajMiasta(stan, m);   // zajęte przez wroga: tuż za miastem
+        o.t = x.t; o.p = x.p; o.poza = 1;
+      }
+      if (!l.length) continue;
+      if (N.gracz === 'czlowiek') wpis(stan, `🏭 Fabryki broni, huty, rafinerie i składy stoją teraz tylko poza miastami. Przeniesione budynki: ${l.length} (poziom i pracownicy bez zmian).`, 'wazne', [n], n);
+      if (stan.lud2) synchronizuj(stan, n);
+    }
+  }
   Z.dostosujZapis = function (stan) {
     if (!stan || !stan.miasta) return stan;
     for (const d of stan.dziennik || []) if (!d.kto) d.kto = [];   // zapisy sprzed poprawki: wpis bez listy państw psuł raport tury
@@ -3455,6 +3496,7 @@
       if (N.zetony && !N.zetony.bonusy) delete N.zetony;
       for (const s of Object.keys(Z.SUROWCE)) if (N.sur && N.sur[s] === undefined) N.sur[s] = Z.ZASADY.zapasStart[s] || 0;   // surowce dodane po zapisaniu gry
     }
+    wyniesZMiast(stan);
     if (stan.lud2) return stan;
     const dawniej = [0, 200, 500, 1000, 2000, 3500, 5500, 8000, 11000, 15000], R = Z.ZASADY.miasta;
     for (const N of Object.values(stan.narody)) if (DAWNE_ZDOLNOSCI[N.zdolnosc]) N.zdolnosc = DAWNE_ZDOLNOSCI[N.zdolnosc];
@@ -4264,9 +4306,16 @@
     },
     // gracz wskazuje na mapie miejsce gotowego budynku
     // budynek poza miastem stoi najwyżej ZASADY.miasta.dojazd stopni od swojego miasta; koszary (obóz) – gdziekolwiek poza miastami
+    // stocznia wojenna: kliknięcie przyciąga ją do najbliższego miejsca na wybrzeżu (Z.miejscaNadMorzem, najwyżej 0,8° dalej)
     postaw(stan, n, a, N) {
       const b = N.czeka[a.i || 0];
       if (!b) return { ok: false, blad: 'Nie ma budynku do postawienia.' };
+      const mb = b.m && Z.BUDYNKI[b.typ].brzeg ? Z.miasto(stan, b.m) : null, brzeg = mb && mb.kto === n ? Z.miejscaNadMorzem(stan, n, mb) : [];
+      if (brzeg.length && Array.isArray(a.p) && a.p.every(Number.isFinite)) {
+        const c = brzeg.map(x => ({ x, d: odleglosc(x.p, a.p) })).sort((x, y) => x.d - y.d)[0];
+        if (c.d > 0.8) return { ok: false, blad: `${Z.BUDYNKI[b.typ].nazwa} stoi na wybrzeżu – kliknij jeden z niebieskich punktów nad morzem przy mieście ${mb.n}.` };
+        a = Object.assign({}, a, { t: c.x.t, p: c.x.p });
+      }
       if (!stan.t[a.t] || stan.t[a.t].w !== n || !Array.isArray(a.p) || !a.p.every(Number.isFinite)) return { ok: false, blad: 'Wybierz miejsce na terenie swojego państwa.' };
       const B = Z.BUDYNKI[b.typ], p = [zaokr(a.p[0], 100), zaokr(a.p[1], 100)], D = Z.ZASADY.miasta.dojazd;
       if (!Z.mozeUmocnic(stan, n, a.t, p)) return { ok: false, blad: 'Tę część terytorium zajmuje wróg – wskaż miejsce przed linią frontu.' };
