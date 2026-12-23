@@ -6312,7 +6312,7 @@
 
   // wnętrze zasad dla plików z walką o wpływy (js/wplywy*.js); hak(nazwa, …) uruchamia to, co te pliki dopisały do Z.haki
   Z.haki = { runda: [], tura: [], poczatek: [], akcja: [], wygaslKontrakt: [], poparcie: [], wojna: [], upadek: [], przewrot: [], satelita: [], dochod: [], mnoznikPodatkow: [], cenaKontraktu: [], kopalnia: [], uderzenie: [], ziemia: [], koncesja: [], kraj: [], apokalipsa: [], zadanie: [], propozycja: {} };
-  Z.wew = { AKCJE, NAZWY_PROP, los, wybierz, zaokr, ogr, lb, klucz, calk, wpis, zaplac, niestac, doplata, dodajUlamek, dodajSurowiec, dodajSprzet, dodajObiekt, zniszczBudynek, synchronizuj, wazne, zywy, propozycja, wypowiedzWojne, ustanowSatelite, opuscSojusze, odparty, stracSprzet, przeliczFronty, zdarzenie, nieDziala, naTure, zdejmijBudynek, polegli, zmienWlasciciela, rozstrzygnijWojny, perk };
+  Z.wew = { AKCJE, NAZWY_PROP, los, wybierz, zaokr, ogr, lb, klucz, calk, wpis, zaplac, niestac, doplata, dodajUlamek, dodajSurowiec, dodajSprzet, dodajObiekt, zniszczBudynek, synchronizuj, wazne, zywy, propozycja, wypowiedzWojne, ustanowSatelite, opuscSojusze, odparty, stracSprzet, przeliczFronty, zdarzenie, nieDziala, naTure, zdejmijBudynek, polegli, zmienWlasciciela, rozstrzygnijWojny, perk, zasiej };
   global.Mocarstwa = Z;
   if (typeof module !== 'undefined') module.exports = Z;
 })(typeof window !== 'undefined' ? window : globalThis);

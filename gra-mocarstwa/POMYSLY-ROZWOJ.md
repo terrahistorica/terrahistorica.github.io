@@ -106,7 +106,7 @@ Użytkownik zaakceptował wszystkie 50 pomysłów i dodał poziomy trudności. P
 3. ✅ Gospodarka (21–26).
 4. ✅ Wojna (27–33, 53, 54).
 5. ✅ Nauka (34–37).
-6. Rywale i wydarzenia (39, 40, 42–45).
+6. ✅ Rywale i wydarzenia (39, 40, 42–45).
 7. Oprawa (46–50).
 8. Scenariusze (38, 41).
 
@@ -168,3 +168,14 @@ Użytkownik zaakceptował wszystkie 50 pomysłów i dodał poziomy trudności. P
 - Porozumienie klimatyczne: emisja −30%, PKB −1,5%, poparcie +1%, lepsze relacje z członkami. Trzej najwięksi truciciele spoza niego tracą relacje. Lewica u władzy może zażądać wejścia do niego.
 - Fundusz klimatyczny daje po 2,5% wpływów w pięciu krajach, raz na 6 tur.
 - Liczby emisji są umowne, nie są prawdziwymi danymi państw.
+
+**Partia 6**
+- Okno „Rywale i wydarzenia” otwiera się z „Dyplomacji” albo klawiszem L. Decyzje i nowe wiadomości widać też w raporcie tury. Nie dodałem jedenastego przycisku na dole, bo by się nie zmieścił.
+- Każde mocarstwo komputera dostaje na początku gry jeden z ośmiu charakterów (Zdobywca, Kupiec, Dyplomata, Strateg, Pamiętliwy, Samotnik, Honorowy, Kapryśny). Nie używam nazwisk prawdziwych polityków. Charakter widać dopiero po otwarciu placówki, zawarciu sojuszu albo zwiadzie dyplomatycznym.
+- Charakter zmienia chęć do wojny i odpowiedzi na propozycje. Gdy rywal odmawia z powodu relacji, podana liczba uwzględnia już jego charakter i dawne krzywdy.
+- Krzywdy (0–100): wojna +35, zabrany teren +12, ultimatum +15, broń masowego rażenia +50, satelita albo przewrót +30. Same maleją o 0,6 na turę. Od 50 to „odwieczny wróg”: relacje najwyżej −15, a obie strony walczą ze sobą o 4% mocniej. Odzyskanie własnej ziemi nie jest krzywdą.
+- Pojednanie kosztuje 380 mln $, które dostaje druga strona. Krzywdy maleją o 35.
+- Koalicja przeciw liderowi powstaje, gdy ktoś ma co najmniej 75% drogi do zwycięstwa. Należy do niej 3–8 mocarstw, trwa najwyżej 14 tur. Lider może co turę przekupić jedno państwo. Gracz może do niej dołączyć.
+- Trudnych decyzji jest 24, jedna co 4 tury. Wszystkie skutki widać przed wyborem. Kto nie wybierze do końca tury, dostaje ostatnią możliwość z listy (zawsze bez kosztów).
+- Wiadomości od rywali: najwyżej 2 na turę. Odpowiedź uprzejma: relacje +3, stanowcza: relacje −5 i poparcie +0,5%. Można nie odpowiadać.
+- Wydarzenia z epoki działają na razie tylko w 2026 (12 losowych, najwyżej jedno na 6 tur). Zwykły 1936 zostaje bez wydarzeń, zgodnie z decyzją. Wydarzenia z datami dojdą w partii 8 razem ze scenariuszami.

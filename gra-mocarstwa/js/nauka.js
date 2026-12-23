@@ -92,7 +92,7 @@
   Z.haki.propozycja.licencja = {
     blad: (stan, n, cel, d) => { const N = stan.narody[n], b = !N.bad || !stan.narody[cel].bad ? 'Licencje sprzedają tylko mocarstwa.' : Z.bladTech(stan, n, d.tech); return b || (!Z.znaTech(stan, cel, d.tech) ? 'To państwo jej nie zna.' : N.skarb < Z.cenaLicencji(stan, n, d.tech) ? `Za mało pieniędzy (potrzeba ${Z.kasa(Z.cenaLicencji(stan, n, d.tech))}).` : null); },
     przyjmij: (stan, p) => { if (Z.bladTech(stan, p.od, p.tech)) return; const c = Z.cenaLicencji(stan, p.od, p.tech), O = stan.narody[p.od], D = stan.narody[p.do]; O.skarb = zaokr(O.skarb - c); D.skarb = zaokr(D.skarb + c); poznaj(stan, p.od, p.tech, `Licencja (${D.nazwa})`); Z.zmienRelacje(stan, p.od, p.do, F.licencja.zysk); },
-    ocen: (stan, p) => (Z.jestPatronem(stan, p.od, p.do) || Z.relacja(stan, p.do, p.od) >= F.licencja.relacje ? true : { zgoda: false, powod: `za słabe relacje (potrzeba ${F.licencja.relacje})` }),
+    ocen: (stan, p) => (Z.jestPatronem(stan, p.od, p.do) || Z.chec(stan, p.do, p.od, 'licencja') >= F.licencja.relacje ? true : { zgoda: false, powod: `za słabe relacje (potrzeba ${F.licencja.relacje - Z.sympatia(stan, p.do, p.od, 'licencja')})` }),
     opis: (stan, p) => `chce kupić <b>licencję: ${Z.technologia(stan, p.tech) ? Z.technologia(stan, p.tech).T.nazwa : '?'}</b> za ${Z.kasa(Z.cenaLicencji(stan, p.od, p.tech))}`
   };
   // skutki technologii i porozumienia w kraju

@@ -26,8 +26,8 @@
   // ---- Odpowiedzi na propozycje ------------------------------------------------
   // Zwraca true/false albo { zgoda, powod }
   AI.ocenPropozycje = function (stan, p) {
-    const ja = p.do, on = p.od;
-    const rel = M.relacja(stan, ja, on);
+    const ja = p.do, on = p.od, sym = M.sympatia ? M.sympatia(stan, ja, on, p.typ) : 0;   // charakter przywódcy i dawne krzywdy (js/rywale.js)
+    const rel = M.relacja(stan, ja, on) + sym;
     // kto dąży do apokalipsy, z tym nikt się nie układa (js/apokalipsa.js); koalicja nie zawiera pokoju, dopóki projekt trwa
     if (M.wyrzutek && M.wyrzutek(stan, on) && p.typ !== 'szantaz' && !(p.typ === 'pokoj' && p.satelita === on) && M.mocarstwo(stan, ja)) return { zgoda: false, powod: 'najpierw porzuć projekt zagłady' };
     if (M.haki.propozycja[p.typ]) return M.haki.propozycja[p.typ].ocen(stan, p);
@@ -37,7 +37,7 @@
       const wspolnyWrog = M.wrogowie(stan, on).some(w => M.wWojnie(stan, ja, w));
       if (wspolnyWrog && rel >= 0) return true;
       const prog = 40 - 2 * stan.narody[on].d.dyplomacja;
-      return rel >= prog ? true : { zgoda: false, powod: `za słabe relacje (potrzeba ${prog})` };
+      return rel >= prog ? true : { zgoda: false, powod: `za słabe relacje (potrzeba ${prog - sym})` };
     }
     if (p.typ === 'pakt') {
       if (M.wWojnie(stan, ja, on)) return false;
@@ -53,12 +53,12 @@
       // daleka wojna: tylko mocarstwo i tylko przeciw komuś, z kim jest skłócone
       if (!M.styk(stan, ja, p.cel) && !(M.mocarstwo(stan, ja) && M.relacja(stan, ja, p.cel) < -30)) return { zgoda: false, powod: 'to za daleko' };
       if (M.silaWojska(stan, ja) < M.silaWojska(stan, p.cel) * 0.3) return { zgoda: false, powod: 'za słabe wojsko' };
-      return (rel >= 30 && M.relacja(stan, ja, p.cel) < -10) || M.relacja(stan, ja, p.cel) < -40 ? true : { zgoda: false, powod: 'za słabe relacje (potrzeba 30) albo brak sporu z celem' };
+      return (rel >= 30 && M.relacja(stan, ja, p.cel) < -10) || M.relacja(stan, ja, p.cel) < -40 ? true : { zgoda: false, powod: `za słabe relacje (potrzeba ${30 - sym}) albo brak sporu z celem` };
     }
     if (p.typ === 'sankcjeWsp') {
       if (M.relacja(stan, ja, p.cel) >= 20) return { zgoda: false, powod: 'nie ma sporu z tym państwem' };
       if (stan.kontrakty.some(k => (k.od === ja && k.dla === p.cel) || (k.dla === ja && k.od === p.cel)) && rel < 40) return { zgoda: false, powod: 'ma z nim kontrakty' };
-      return rel >= 10 ? true : { zgoda: false, powod: 'za słabe relacje (potrzeba 10)' };
+      return rel >= 10 ? true : { zgoda: false, powod: `za słabe relacje (potrzeba ${10 - sym})` };
     }
     if (p.typ === 'ultimatum') return M.los(stan) < M.szansaUltimatum(stan, on, ja);   // ustępuje tym chętniej, im większa przewaga żądającego
     if (p.typ === 'pokoj' && p.satelita === on) return true;                            // przeciwnik sam oddaje się w zależność
@@ -149,7 +149,7 @@
   // wycena oferty: true / { zgoda, powod } jak dawniej; AI.wycena zwraca do tego liczby: { dostaje, oczekuje } albo null, gdy nie chodzi o pieniądze
   AI.wycena = function (stan, p) { const l = {}; AI.ocenOferte(stan, p, l); return l.oczekuje === undefined ? null : l; };
   AI.ocenOferte = function (stan, p, liczby) {
-    const ja = p.do, on = p.od, rel = M.relacja(stan, ja, on);
+    const ja = p.do, on = p.od, rel = M.relacja(stan, ja, on) + (M.sympatia ? M.sympatia(stan, ja, on, p.typ) : 0);
     if (M.wWojnie(stan, ja, on)) return { zgoda: false, powod: 'trwa wojna' };
     if (rel <= -40) return { zgoda: false, powod: 'zbyt wrogie relacje' };
     let dostaje = 0, oddaje = 0;
@@ -186,6 +186,7 @@
     if (AI.kraj) AI.kraj(stan, n, N);
     if (AI.gospodarka) AI.gospodarka(stan, n, N);   // prąd, żywność, stal, inflacja, giełda (js/gospodarka.js)
     if (AI.nauka) AI.nauka(stan, n, N);   // technologie, licencje, satelity, klimat (js/nauka.js)
+    if (AI.rywale) AI.rywale(stan, n, N);   // trudne decyzje, koalicja przeciw liderowi, pojednanie (js/rywale.js)
     if (AI.dowodzenie) AI.dowodzenie(stan, n, N);   // generałowie, ćwiczenia, fronty, okupacja, bazy (js/wojna.js)
     const wojna = M.wrogowie(stan, n).length > 0;
     const potrz = M.potrzebyZadan(stan, n);   // czego wymagają zadania tego państwa (puste, gdy zadań nie ma)
@@ -1049,7 +1050,7 @@
         if (rel > 20 + (czl ? 25 * T.czlowiek : 0) || (rel > -10 && agr < 0.2 && !przejmuje && !(czl && T.czlowiek >= 1))) continue;   // przy neutralnych relacjach atakują tylko państwa agresywne
         let obrona = M.silaKoalicji(stan, x, n) * M.premiaObroncy(stan, x, n);
         if (M.wrogowie(stan, x).length) obrona *= 0.7;
-        const stosunek = moja / obrona, o = stosunek * (1 - rel / 200) * (czl ? 1 + 0.5 * T.czlowiek : 1);
+        const stosunek = moja / obrona, o = stosunek * (1 - rel / 200) * (czl ? 1 + 0.5 * T.czlowiek : 1) * (M.krzywda ? 1 + M.krzywda(stan, n, x) / 200 + (stan.koal && stan.koal.l === x && stan.koal.cz.includes(n) ? 0.5 : 0) : 1);
         if (stosunek >= T.przewaga && o > ocena) { najl = x; ocena = o; }
       }
       if (najl) wypowiedz(stan, n, najl);

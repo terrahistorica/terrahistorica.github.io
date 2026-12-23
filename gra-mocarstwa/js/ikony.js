@@ -11,6 +11,7 @@ window.IkonyGry = (() => {
     wojsko: 'M3 3l4 1 12 12-3 3L4 7ZM14 20l6-6m-2 4 3 3M14 8l5-5h2v3l-5 5M9 14l-4 4m5 2-6-6m2 4-3 3',
     dyplomacja: 'M2 5h4v10H2Zm16 0h4v10h-4M6 7l4-1 2 1m6 0-5-1-5 5 2 1 3-2 5 4-6 6-6-6m8 4-3-3m5 1-3-3',
     nauka: 'M9 3h6M10 3v6L4.500 18.500A1.700 1.700 0 0 0 6 21h12a1.700 1.700 0 0 0 1.500-2.500L14 9V3M7.500 14.500h9',   // kolba
+    rywale: 'M4 4h11v7a5.500 5.500 0 0 1-11 0ZM7.500 8h.01M11.500 8h.01M7.500 12q2 1.500 4 0M17 9h4v6a5 5 0 0 1-7 4.500M17.500 13h.01',   // dwie maski
     gielda: 'M3 3v18h18M7 15l4-5 3 3 6-8M15.500 5H20v4.500',   // wykres w górę
     kraj: 'M3 21h18M4 18h16M5 18V10m4.700 8V10m4.600 8V10M19 18V10M3 10h18L12 3Z',   // gmach rządu
     ranking: 'M2 21h20M4 18V9h4v9m2 0V3h4v15m2 0v-6h4v6',

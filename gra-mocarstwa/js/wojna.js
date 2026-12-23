@@ -232,7 +232,7 @@
     const l = naFroncie(stan, n, x);
     if (l.length) { const po = Z.postawa(stan, n, x), lad = Z.rodzajFrontu(stan, n, x) === 'lad';
       for (const g of l) if (g.s === 'teren' || (g.s === 'szturm' && po !== 'obrona') || (g.s === 'obrona' && po !== 'natarcie') || (g.s === 'pancerny' && lad) || (g.s === 'admiral' && !lad) || (g.s === 'lotnik' && Z.mocRodzaju(stan, n, 'lotnictwo') > 0)) v += Z.premiaGenerala(g); }
-    v *= (1 + F.bazy.sila * Math.min(F.bazy.max, Z.bazyObok(stan, n, x).length)) * (1 + (Z.premiaOczu ? Z.premiaOczu(stan, n, x) : 0));
+    v *= (1 + F.bazy.sila * Math.min(F.bazy.max, Z.bazyObok(stan, n, x).length)) * (1 + (Z.premiaOczu ? Z.premiaOczu(stan, n, x) : 0)) * (1 + (Z.premiaWrogosci ? Z.premiaWrogosci(stan, n, x) : 0));
     if (N.woj) v *= 1 - F.zaopatrzenie.sila * (1 - Z.zaopatrzenieFrontu(stan, n, x).v / 100);
     return v;
   };
@@ -264,7 +264,7 @@
     blad: (stan, n, cel) => (!Z.mocarstwo(stan, n) || !Z.mocarstwo(stan, cel) ? 'W małym kraju bazę stawia się w oknie „Wpływy”.' : !Z.wSojuszu(stan, n, cel) ? 'Bazę można postawić tylko u sojusznika.' : (stan.bazyL || []).some(b => b.n === n && b.k === cel) ? 'Masz już tam bazę.'
       : Z.bazyNarodu(stan, n).filter(b => Z.mocarstwo(stan, b.k)).length >= F.bazy.uMocarstw ? `Najwyżej ${F.bazy.uMocarstw} bazy u mocarstw.` : stan.narody[n].skarb < Z.kosztBazy(stan, n) ? `Za mało pieniędzy (potrzeba ${Z.kasa(Z.kosztBazy(stan, n))}).` : null),
     przyjmij: (stan, p) => { const c = Z.kosztBazy(stan, p.od); stan.narody[p.od].skarb = zaokr(stan.narody[p.od].skarb - c); stan.narody[p.do].skarb = zaokr(stan.narody[p.do].skarb + c); postawBaze(stan, p.od, p.do, 'sojusz'); Z.zmienRelacje(stan, p.od, p.do, 5); },
-    ocen: (stan, p) => (Z.jestPatronem(stan, p.od, p.do) || Z.relacja(stan, p.do, p.od) >= F.bazy.relacje ? true : { zgoda: false, powod: `za słabe relacje (potrzeba ${F.bazy.relacje})` }),
+    ocen: (stan, p) => (Z.jestPatronem(stan, p.od, p.do) || Z.chec(stan, p.do, p.od, 'bazaSoj') >= F.bazy.relacje ? true : { zgoda: false, powod: `za słabe relacje (potrzeba ${F.bazy.relacje - Z.sympatia(stan, p.do, p.od, 'bazaSoj')})` }),
     opis: (stan, p) => `prosi o zgodę na <b>bazę wojskową</b> u ciebie; płaci ${Z.kasa(Z.kosztBazy(stan, p.od))}`
   };
   AKCJE.baza = function (stan, n, a, N) {

@@ -1113,12 +1113,14 @@
       <h3 class="sekcja">${esc(N.nazwa)} · tura ${s.runda}</h3>
       ${sekcje || '<div class="wyciszony">Spokojny kwartał.</div>'}
       ${historia ? `<details class="kat-raportu"><summary>📚 Wcześniejsze wydarzenia <span class="wyciszony">(ostatnie ${stare.length})</span></summary><div class="raport">${historia}</div></details>` : ''}
+      ${WO.raportRywale()}
       ${propozycjeHtml(s, n)}
       ${WO.ileNagrod() ? `<h3 class="sekcja">🎁 Nagrody do wybrania</h3>${WO.nagrodyHtml()}` : ''}
       ${N.zad ? `<h3 class="sekcja">Zadania</h3><div class="raport">${zadaniaSkrot(n)}</div>` : ''}
       <div class="stopka"><button data-zamknij>Zamknij</button>${N.zad ? `<button id="r-zad">${ikona("zadania")} Zwycięstwo</button>` : ''}<button class="glowny" id="r-karty">${ikona("karty")} Kontrakty</button></div>`, { klasa: 'srednie' });
     if (N.zad) o.querySelector('#r-zad').onclick = () => WO.zwyciestwo('drogi');
-    WO.obsluz(o, () => raportTury(n));   // wybór nagród
+    WO.obsluz(o, () => raportTury(n));   // wybór nagród, decyzja, odpowiedzi na wiadomości
+    o.querySelectorAll('[data-otworz]').forEach(b => b.onclick = () => WO.otworz(b.dataset.otworz));
     obsluzPropozycje(o);
     o.querySelector('#r-karty').onclick = () => oknoKart(undefined, undefined, null);
   }
@@ -2054,13 +2056,14 @@
           ].join('');
           return glowne + `<details class="wiecej"><summary title="Pozostałe działania">⋯ Więcej</summary><div class="wiecej-menu"><small>Współpraca</small><div>${wsp}</div>${nacisk ? `<small>Nacisk</small><div>${nacisk}</div>` : ''}</div></details>`;
         })();
-      return `<tr><td>${kropka(r.kolor)}${esc(r.nazwa)} ${r.gracz === 'czlowiek' ? '<span class="znacznik ja">gracz</span>' : ''} ${sasiedzi.has(r.id) ? '<span class="wyciszony" title="sąsiad">◆</span>' : ''}</td>
+      return `<tr><td>${kropka(r.kolor)}${esc(r.nazwa)} ${r.gracz === 'czlowiek' ? '<span class="znacznik ja">gracz</span>' : ''} ${sasiedzi.has(r.id) ? '<span class="wyciszony" title="sąsiad">◆</span>' : ''}${WO.znakRywala(r.id)}</td>
         <td>${(q => q ? q.v + zTury(q.R) : nieznaneKrotko('dyplomacja'))(potegaDla(r.id))}</td><td>${(q => q ? M.silaPkt(q.v) + zTury(q.R) : nieznaneKrotko('wojsko'))(silaDla(r.id))}</td>
         <td class="${rel > 20 ? 'zielony' : rel < -20 ? 'czerwony' : ''}">${rel > 0 ? '+' : ''}${rel}</td>
         <td>${status}</td><td class="akcje">${akcje}</td></tr>`;
     }).join('');
     const o = okno(`
       <h2>${ikona("dyplomacja")} Dyplomacja – ${esc(N.nazwa)} ${temat('relacje', 'Relacje')} ${temat('sojusze', 'Sojusze')} ${temat('umowy', 'Umowy')} ${temat('sankcje', 'Sankcje')}</h2>
+      ${WO.rywaleSkrot()}
       ${propozycjeHtml(s, ja)}
       <h3 class="sekcja">🧭 Twoja sytuacja</h3>
       <div class="podsumowanie">
@@ -2083,7 +2086,7 @@
         <button id="d-ciesniny">⚓ Cieśniny i blokady</button>
       </div>
       <table class="tabela"><thead><tr><th>Państwo</th><th title="Potęga">⭐</th><th title="Siła wojska">🪖</th><th>Relacje</th><th>Status</th><th></th></tr></thead><tbody>${wiersze || '<tr><td colspan="6" class="wyciszony">Brak państw</td></tr>'}</tbody></table>`, { klasa: 'szerokie' });
-    obsluzPropozycje(o, () => dyplomacja());
+    obsluzPropozycje(o, () => dyplomacja()); WO.obsluzRywali(o);
     o.querySelector('#d-filtr').value = filtrDyp;
     o.querySelector('#d-filtr').onchange = e => { filtrDyp = e.target.value; dyplomacja(); };
     const szuk = o.querySelector('#d-szukaj');
@@ -2675,7 +2678,7 @@
       ${kryzys ? `<button class="kryzys" data-dane="kryzys" title="${esc(kryzys.nazwa)}: ${esc(kryzys.opis)}. Kliknij, aby zobaczyć szczegóły.">${ikona('wplywy')} ${esc(kryzys.nazwa)}${kryzys.c ? ' · ' + esc(M.CIESNINY[kryzys.c].nazwa) : ''} · jeszcze ${s.kryzys.do - s.runda + 1} ${tury(s.kryzys.do - s.runda + 1)} ⓘ</button>` : ''}${WO.pasekZegara()}`;
     const zeg = $('#pasek [data-zegar]'); if (zeg) zeg.onclick = () => WO.arsenal('zaglada');
     $('#rozkazy').innerHTML = `
-      ${[['b-sklep', 'sklep', 'Sklep', 'S'], ['b-karty', 'karty', 'Kontrakty', 'K'], ['b-woj', 'wojsko', 'Wojsko', 'W', 0, 'wojsko'], ['b-dyp', 'dyplomacja', 'Dyplomacja', 'D', oferty, 'dyplomacja'],
+      ${[['b-sklep', 'sklep', 'Sklep', 'S'], ['b-karty', 'karty', 'Kontrakty', 'K'], ['b-woj', 'wojsko', 'Wojsko', 'W', 0, 'wojsko'], ['b-dyp', 'dyplomacja', 'Dyplomacja', 'D', oferty + WO.licznikRywali(), 'dyplomacja'],
         ['b-wp', 'wplywy', 'Wpływy', 'P', WO.licznikPaska(), 'wplywy'], ['b-kraj', 'kraj', 'Kraj', 'U', WO.licznikKraju(), 'kraj'], ['b-gosp', 'gielda', 'Gospodarka', 'G', 0, 'gospodarka'], ['b-nauka', 'nauka', 'Nauka', 'N', WO.licznikNauki(), 'nauka'], ['b-ars', 'arsenal', 'Arsenał', 'A', WO.licznikArs(), 'arsenal'], ['b-rank', 'ranking', 'Ranking', 'R', 0, 'ranking']]
         .map(([id, ik, nazwa, skrot, licznik, co]) => `<button id="${id}" title="Skrót: ${skrot}" ${co && !M.widacPrzycisk(s, ja, co) ? 'hidden' : ''}>${ikona(ik)}${nazwa}${licznik ? `<b>${licznik}</b>` : ''}</button>`).join('')}`;
     $('#b-panstwo').onclick = () => {
@@ -2779,7 +2782,7 @@
       <div class="siatka">
         ${M.mocarstwo(s, kto) && M.znanyWyscig(s, ja, kto)[0] ? (x => `<span>Zwycięstwo</span><span>${M.DROGI[x.id].ikona} ${esc(M.DROGI[x.id].nazwa)} ${Math.round(x.p * 100)}%</span>`)(M.znanyWyscig(s, ja, kto)[0]) : ''}
         ${jawne ? `<span>Potęga</span><span>${ikona("potega")} ${M.potega(s, kto)}</span>` : `<span>Potęga</span><span>${rPot ? `${ikona("potega")} ${rPot.d.potega}${zTury(rPot)}` : nieznane('wojsko')}</span>`}
-        ${WO.krajPanel(kto)}${WO.gospPanel(kto)}${WO.naukaPanel(kto)}
+        ${WO.rywalPanel(kto)}${WO.krajPanel(kto)}${WO.gospPanel(kto)}${WO.naukaPanel(kto)}
         ${M.ochronaStartu(s, kto) ? `<span>Ochrona na start</span><span class="zielony">🛡️ ${M.ochronaStartu(s, kto)} ${tury(M.ochronaStartu(s, kto))}</span>` : ''}
         ${moje ? `<span>Przyjaciele</span><span>${M.przyjaciele(s, kto).length} <small class="wyciszony">podatki +${Math.round(100 * M.ZASADY.przyjazn.podatki * Math.min(M.ZASADY.przyjazn.max, M.przyjaciele(s, kto).length))}%</small></span>` : ''}
         ${jawne && N.glowice ? `<span>Głowice jądrowe</span><span>${'☢️'.repeat(N.glowice)} <small class="wyciszony">obrona +${Math.round(N.glowice * M.ZASADY.glowicaObrona * 100)}%${M.nietykalny(s, kto) ? ' · nietykalne' : ''}</small></span>` : ''}
