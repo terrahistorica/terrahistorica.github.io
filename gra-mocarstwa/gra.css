@@ -1021,3 +1021,39 @@ h2 > .zwijanie { font: 500 13px/1.3 "DM Sans", system-ui, sans-serif; float: rig
 @media (max-width: 700px) { .zakladki.male { display: flex; } .zakladki.male button { flex: 1 0 auto; } }
 .okno.miasto-okno > .zamknij { position: absolute; float: none; top: 10px; right: 12px; margin: 0; }
 .miasto-bok > * { flex: none; }
+
+/* ---- Walka o wpływy (23.12.2026) ------------------------------------------ */
+.wp-pasek { position: relative; display: flex; height: 10px; border-radius: 99px; overflow: hidden; background: #ffffff1c; border: 1px solid var(--border); min-width: 90px; }
+.wp-pasek > span { flex: none; height: 100%; border-right: 1px solid #0b1020; }
+.wp-pasek > span.moje { box-shadow: inset 0 0 0 2px var(--zloty); }
+.wp-pasek.duzy { height: 20px; margin: 8px 0 6px; }
+.wp-pasek > i { position: absolute; top: 0; bottom: 0; width: 1px; background: #fff9; }
+.wp-udzialy, .wp-stan { display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 13px; align-items: center; }
+.wp-stan { margin: 8px 0; padding: 7px 10px; border-radius: 8px; background: #ffffff0a; }
+.wp-skala { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 10px 0 2px; }
+.wp-akcje { display: grid; grid-template-columns: repeat(auto-fill, minmax(178px, 1fr)); gap: 8px; }
+.wp-akcja { display: grid; grid-template-columns: 30px 1fr; column-gap: 8px; text-align: left; white-space: normal; align-content: center; padding: 8px 10px; min-height: 54px; }
+.wp-akcja > b { line-height: 1.2; align-self: end; }
+.wp-akcja > small { grid-column: 2; line-height: 1.3; }
+.wp-akcja .wp-ikona { grid-row: 1 / span 2; font-size: 22px; align-self: center; }
+.wp-akcja .wp-powod { color: var(--muted); font-size: 11px; }
+.wp-akcja.zamknieta { opacity: .42; }
+.wp-filtry { flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+.wp-filtry .szukaj-kraju { margin: 0; flex: 1 1 150px; }
+.wp-lista { display: grid; gap: 4px; }
+.wp-wiersz { display: grid; grid-template-columns: minmax(150px, 1.4fr) minmax(110px, 1.3fr) 52px minmax(90px, 1fr); gap: 10px; align-items: center; text-align: left; padding: 7px 10px; background: transparent; border-color: #ffffff12; }
+.wp-wiersz .wp-moje { text-align: right; font-weight: 700; }
+.wp-nazwa { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.wp-ile { display: inline-block; min-width: 18px; padding: 0 5px; border-radius: 99px; background: #99372c; color: #fff; font-size: 12px; text-align: center; }
+.wp-panel { margin: 8px 0; padding: 8px 10px; border: 1px solid var(--border); border-radius: 10px; background: #ffffff08; }
+.wp-panel-gora { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; }
+.wp-panel > button { width: 100%; margin-top: 8px; }
+.wp-okno > h2 > small { font: 500 13px "DM Sans", sans-serif; color: var(--muted); }
+@media (max-width: 700px) {
+  .wp-akcje { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .wp-akcja { grid-template-columns: 1fr; } .wp-akcja .wp-ikona { grid-row: auto; font-size: 18px; } .wp-akcja > small { grid-column: 1; }
+  .wp-wiersz { grid-template-columns: 1fr 48px; } .wp-wiersz .wp-pasek { grid-column: 1 / -1; grid-row: 2; } .wp-wiersz .wp-status:empty { display: none; }
+}
+.legenda button.glowny { background: linear-gradient(180deg, #f6d79b, #e3b665); color: #1b1408; }
+#map.tryb-wplywow .symbol-znacznika, #map.tryb-wplywow .szlak-morski, #map.tryb-wplywow .szlak-tlo { display: none; }
+@media (max-width: 1300px) { .legenda [data-co=wplywy] span { display: none; } }

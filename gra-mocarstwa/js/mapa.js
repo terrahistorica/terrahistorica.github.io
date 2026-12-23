@@ -240,7 +240,7 @@
     L0.onAdd = () => {
       const d = L.DomUtil.create('div', 'legenda');
       const Zn = M.ZNAKI, w = ([s, k], opis) => `<div>${svgSymbolu(s, k, 24)}<span>${opis}</span></div>`;
-      d.innerHTML = `<button class="maly" type="button" data-co="legenda" aria-expanded="false">${ikona("mapa")} Legenda</button><button class="maly" type="button" data-co="podklad" title="Zmień podkład mapy: fizyczna szczegółowa → fizyczna → bez podkładu"></button><button class="maly" type="button" data-co="obiekty"></button><div class="legenda-lista" hidden>
+      d.innerHTML = `<button class="maly" type="button" data-co="legenda" aria-expanded="false">${ikona("mapa")} Legenda</button><button class="maly" type="button" data-co="podklad" title="Zmień podkład mapy: fizyczna szczegółowa → fizyczna → bez podkładu"></button><button class="maly" type="button" data-co="obiekty"></button><button class="maly" type="button" data-co="wplywy" aria-pressed="false" title="Mapa wpływów: mniejsze kraje w barwach mocarstwa, które prowadzi; sporne w paski">${ikona('wplywy')}<span>Wpływy</span></button><div class="legenda-lista" hidden>
         ${w(Zn.stolica, 'twoja stolica')}${w(Zn.stolicaSojusznika, 'stolica sojusznika')}${w(Zn.stolicaWroga, 'stolica wroga')}${w(Zn.stolicaInna, 'stolica mocarstwa')}
         ${Object.entries(Zn.budynki).map(([b, z]) => w(z, M.BUDYNKI[b].nazwa)).join('')}
         ${Object.entries(Zn.surowce).map(([x, z]) => w(z, 'kopalnia: ' + M.SUROWCE[x].nazwa.toLowerCase())).join('')}
@@ -261,6 +261,8 @@
       };
       bp.onclick = () => { const lista = Object.keys(PODKLADY); ustawPodklad(lista[(lista.indexOf(podklad) + 1) % lista.length], true); napis(); };
       napis();
+      const bw = d.querySelector('[data-co="wplywy"]');
+      bw.onclick = () => { trybWplywow = !trybWplywow; bw.setAttribute('aria-pressed', String(trybWplywow)); bw.classList.toggle('glowny', trybWplywow); mapa.getContainer().classList.toggle('tryb-wplywow', trybWplywow); poZmianiePodkladu(); };
       const bo = d.querySelector('[data-co="obiekty"]'), napisObiektow = () => {
         bo.innerHTML = ikona('tajne') + '<span>Obiekty</span>';   // stan widać po wyglądzie: wyłączony przycisk jest przygaszony i przekreślony
         bo.title = obiektyWidoczne ? 'Ukryj obiekty na mapie: stolice, budynki, cieśniny, szlaki i znaczniki wojen' : 'Pokaż obiekty na mapie';
@@ -283,6 +285,21 @@
 
   // ---- Okupacja ----
   // Wzór kresek (jak obszary okupowane na mapach sztabowych) – jeden dla całej mapy, wstawiany do rysunku SVG
+  // Mapa wpływów: mniejsze kraje w barwach mocarstwa, które prowadzi (im więcej wpływów, tym mocniejszy kolor), sporne w paski dwóch barw
+  let trybWplywow = false;
+  function wzorPaskow(a, b) {
+    const svg = mapa.getPanes().overlayPane.querySelector('svg'), id = 'wp-' + (a + b).replace(/[^0-9a-z]/gi, '');
+    if (!svg) return a;
+    if (!svg.querySelector('#' + id)) svg.insertAdjacentHTML('afterbegin', `<defs><pattern id="${id}" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="12" fill="${a}"/><rect x="6" width="6" height="12" fill="${b}"/></pattern></defs>`);
+    return `url(#${id})`;
+  }
+  function stylWplywow(stan, n, styl) {
+    if (!M.malyKraj(stan, n)) { styl.fillOpacity = 0.95; return; }
+    const [a, b] = M.wplywyKraju(stan, n);
+    if (!a) { styl.fillColor = '#8fa3b3'; styl.fillOpacity = 0.35; return; }
+    const kol = x => zywy(stan.narody[x.n].kolor);
+    if (M.sporny(stan, n)) { styl.fillColor = wzorPaskow(kol(a), kol(b)); styl.fillOpacity = 0.85; } else { styl.fillColor = kol(a); styl.fillOpacity = 0.25 + 0.6 * Math.min(1, a.ile / 75); }
+  }
   function wzorKresek() {
     const svg = mapa.getPanes().overlayPane.querySelector('svg');
     if (!svg || svg.querySelector('#kreski-okupacji')) return;
@@ -432,6 +449,7 @@
       const N = stan.narody[T.w];
       const K = krycie(), mocniej = Math.min(1, K + 0.22);
       const styl = { fillColor: zywy(N.kolor), fillOpacity: K, weight: 0.8, color: GRANICA, dashArray: null };
+      if (trybWplywow && ja) stylWplywow(stan, T.w, styl);
       const pat = M.patron(stan, T.w);
       if (pat) { styl.weight = 2; styl.color = zywy(stan.narody[pat].kolor); styl.dashArray = '7 5'; naWierzch.push(lyr); }   // państwo satelickie: przerywana granica w kolorze patrona
       if (ja && T.w !== ja && M.wWojnie(stan, ja, T.w)) { styl.weight = 1.8; styl.color = '#f87171'; styl.dashArray = null; naWierzch.push(lyr); }
@@ -439,7 +457,7 @@
       if (ja && T.w === ja) { styl.weight = 2.6; styl.color = '#ffdb83'; styl.dashArray = pat ? '7 5' : null; naWierzch.push(lyr); }
       if (opcje.grywalne && !opcje.grywalne.has(T.w)) styl.fillOpacity = K * 0.35;   // wybór państwa: komputerowe państwa przygaszone
       if (opcje.podglad && opcje.podglad.has(T.w)) { styl.fillOpacity = mocniej; styl.weight = 2; styl.color = '#f5c542'; naWierzch.push(lyr); }
-      if (wybrany === T.w) { styl.fillOpacity = mocniej; if (T.w !== ja) { styl.weight = 2; styl.color = '#ffffff'; naWierzch.push(lyr); } }
+      if (wybrany === T.w) { if (!trybWplywow) styl.fillOpacity = mocniej; if (T.w !== ja) { styl.weight = 2; styl.color = '#ffffff'; naWierzch.push(lyr); } }
       if (opcje.wybrane === id) { styl.weight = 3; styl.color = '#ffffff'; }
       lyr.setStyle(styl);
       lyr.getElement()?.classList.toggle('moj-kraj', T.w === ja);

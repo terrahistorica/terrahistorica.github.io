@@ -184,9 +184,14 @@
     // surowce, których w poprzedniej turze zabrakło do wydania nadwyżki (rozbudowa firm i miast, nowe firmy) – zamawia je jak potrzeby zadań
     if (N.brakRozwoju && stan.runda - N.brakRozwoju.r <= 2) for (const [s, q] of Object.entries(N.brakRozwoju.sur)) chce[s] = Math.max(chce[s] || 0, Math.round(N.sur[s] + q));
     zamowienia(stan, n, N, chce, potrz);
+    // walka o wpływy (js/ai-wplywy.js): zwykle stała część dochodu, a gdy pieniądze się odkładają – cała nadwyżka po inwestycjach
+    const zWplywami = AI.wplywy && M.mocarstwo(stan, n), rezW = zWplywami ? rezerwaTur(stan, n, N, wojna) : 0, naW = zWplywami ? M.podatki(stan, n).netto * (wojna ? 0.12 : 0.25) : 0;
+    const bogate = zWplywami && N.skarb - rezW > naW * 8;
+    if (zWplywami && !bogate) AI.wplywy(stan, n, Math.min(naW, N.skarb - rezW * 0.5));
     miasta(stan, n, N, wojna, potrz);
     budowa(stan, n, N, wojna, potrz);
     if (M.mocarstwo(stan, n)) wydajNadwyzke(stan, n, N, wojna);   // mocarstwo nie gromadzi pieniędzy: nadwyżka idzie w gospodarkę
+    if (bogate) AI.wplywy(stan, n, Math.max(naW, N.skarb - rezW));
     dyplomacja(stan, n, N, potrz);
     sankcje(stan, n, N, potrz);
     wojenne(stan, n, N);
@@ -308,8 +313,8 @@
     if (!cel && N.zad && M.los(stan) < 0.08 * (1 + trud(stan).czlowiek)) {
       // lider wyścigu; przy wyższej trudności człowiek jest celem pierwszym
       const czl = x => (stan.narody[x].gracz === 'czlowiek' ? trud(stan).czlowiek * 15 : 0);
-      cel = zywe.filter(x => stan.narody[x].zad && stan.narody[x].zad.pkt >= 30 - czl(x) && stan.narody[x].zad.pkt > N.zad.pkt - czl(x) && obcy(x))
-        .sort((a, b) => stan.narody[b].zad.pkt + czl(b) - stan.narody[a].zad.pkt - czl(a))[0] || null;
+      cel = zywe.filter(x => stan.narody[x].zad && M.punktyRazem(stan.narody[x]) >= 30 - czl(x) && M.punktyRazem(stan.narody[x]) > M.punktyRazem(N) - czl(x) && obcy(x))
+        .sort((a, b) => M.punktyRazem(stan.narody[b]) + czl(b) - M.punktyRazem(stan.narody[a]) - czl(a))[0] || null;
     }
     // zadania wymagają operacji bojowych: wybierz to, czego brakuje, i cel, przy którym szansa jest największa
     const kolejka = [];
@@ -348,7 +353,7 @@
   function zadania(stan, n, N, potrz) {
     if (!N.zyje) return;
     // ochrona prewencyjna: w czasie wojny, po niedawnym ataku albo gdy państwo jest blisko zwycięstwa
-    const wojna = M.wrogowie(stan, n).length > 0, pod = N.napad && stan.runda - N.napad <= 2, lider = N.zad && N.zad.pkt >= 40;
+    const wojna = M.wrogowie(stan, n).length > 0, pod = N.napad && stan.runda - N.napad <= 2, lider = N.zad && M.punktyRazem(N) >= 40;
     if ((wojna || pod || lider) && M.tarcze(stan, n).length < (wojna ? 2 : 1) && N.skarb > REZERWA + 30 + M.kosztOchrony(stan, n) * 2) M.akcja(stan, n, { typ: 'ochrona' });
     // głowica jądrowa (elektrownia atomowa na poziomie 3): gdy grozi wojna albo przy dużej nadwyżce – uran na zadania i elektrownie zostaje
     const potrzUran = (potrz.sur.uran || 0) + 4 + 2 * M.mocBudynkow(stan, n, 'atomowa'), naZadanie = (potrz.glowice || 0) > (N.glowice || 0) + (N.glowiceW || []).length;
@@ -1024,7 +1029,7 @@
       const moja = M.silaWojska(stan, n);
       let najl = null, ocena = 0;
       for (const x of M.sasiedniNarody(stan, n)) {
-        if (M.wSojuszu(stan, n, x)) continue;
+        if (M.wSojuszu(stan, n, x) || M.wplyw(stan, x, n) >= 25) continue;   // kraj, w którym ma wpływy, woli zdobyć bez wojny
         if (M.przerzut(stan, n, x) < 1) continue;   // przez morze nie zaczyna wojny bez okrętów desantowych
         const rel = M.relacja(stan, n, x), czl = stan.narody[x].gracz === 'czlowiek';
         if (rel > 20 + (czl ? 25 * T.czlowiek : 0) || (rel > -10 && agr < 0.2 && !przejmuje && !(czl && T.czlowiek >= 1))) continue;   // przy neutralnych relacjach atakują tylko państwa agresywne

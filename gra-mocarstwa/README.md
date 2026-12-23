@@ -2,6 +2,15 @@
 
 Turowa gra o potęgę na mapie świata: działy państwa, surowce, sklep, wywiad i dyplomacja. Jedna tura = jeden kwartał.
 
+
+## Walka o wpływy (23.12.2026)
+
+Mocarstwa rywalizują o mniejsze kraje. Pełna lista pomysłów, decyzji i etapów: `POMYSLY-WPLYWY.md`. Gdy starsza sekcja mówi co innego, obowiązuje ta.
+
+- **Etap 1 – podstawa** (`js/wplywy.js`, komputer: `js/ai-wplywy.js`, okna: `js/okno-wplywow.js`): w każdym kraju 100% wpływów dzieli się między mocarstwa i niezależność. Progi 25 / 50 / 75 / 100% (tańsze kontrakty, strefa, danina, satelita bez wojny), limit działań na turę, stałe wpływy z placówek, firm, kopalni, umów, baz i kultury. Kraj w strefie daje 0,2 punktu na turę; próg 100 punktów liczy zadania i strefę razem. Napaść na mniejszy kraj kosztuje wpływy i relacje u sąsiadów. Przycisk „Wpływy” na dole (lista krajów), „Działaj” w panelu kraju, mapa wpływów obok legendy.
+
+Liczby: `ZASADY.wplywy` (na początku plików `js/wplywy*.js`). Nowe działanie to wpis w `Z.WPLYWY.akcje` – okna, objaśnienia i komputer biorą je stamtąd. Stare zapisy się wczytują (brak `stan.wp` = wszystkie kraje niezależne). Testy: części „5g” i dalsze.
+
 ## Jak uruchomić
 W VS Code kliknij prawym przyciskiem `gra-mocarstwa/index.html` → **Open with Live Server**.
 (Dwuklik w plik nie zadziała – przeglądarka nie wczyta wtedy mapy.)

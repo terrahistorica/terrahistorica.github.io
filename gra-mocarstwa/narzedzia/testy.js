@@ -16,8 +16,11 @@ if (BLOK === null && !process.argv.includes('po-kolei')) {
   const ile = Number(require('child_process').execFileSync(process.execPath, [__filename, 'blok=-1', ...process.argv.slice(2)]).toString().match(/CZESCI (\d+)/)[1]);
   const naraz = Math.max(1, Math.min(6, Math.floor(require('os').cpus().length / 2))), wyniki = [], dalej = process.argv.slice(2);
   let nastepna = 0, trwa = 0;
-  // najdłuższe części (całe partie i losowe klikanie) są na końcu pliku – startują pierwsze
-  const kolejka = Array.from({ length: ile }, (_, i) => ile - 1 - i);
+  // najdłuższe części startują pierwsze: według czasów z poprzedniego przebiegu (plik w folderze tymczasowym), a bez nich od końca pliku
+  const plikCzasow = path.join(require('os').tmpdir(), `mocarstwa-czasy${dalej.includes('dlugi') ? '-dlugi' : ''}.json`);
+  let czasy = []; try { czasy = JSON.parse(require('fs').readFileSync(plikCzasow, 'utf8')); } catch (e) { /* pierwszy przebieg */ }
+  if (czasy.length !== ile) czasy = [];
+  const kolejka = Array.from({ length: ile }, (_, i) => ile - 1 - i).sort((a, b) => (czasy[b] || 0) - (czasy[a] || 0));
   const start = () => {
     while (trwa < naraz && nastepna < kolejka.length) {
       const b = kolejka[nastepna++], p = require('child_process').spawn(process.execPath, [__filename, 'blok=' + b, ...dalej]), t0 = Date.now(); let tekst = '';
@@ -31,6 +34,7 @@ if (BLOK === null && !process.argv.includes('po-kolei')) {
     w.forEach((x, i) => { const m = x.tekst.match(/WYNIK (\d+) (\d+)/); console.log(x.tekst.replace(/\nWYNIK.*\n?/, '').trimEnd()); if (m) { d += +m[1]; z += +m[2]; } else { z++; console.log(`  ✘ BŁĄD: część ${i} przerwana (kod ${x.kod})`); } });
     const p = w.map(x => x.tekst.match(/^PARTIA ([01])$/m)).filter(Boolean).map(m => +m[1]);
     if (p.length) { const dobrze = p.filter(Boolean).length >= p.length - 1; if (dobrze) d++; else z++; console.log(`  ${dobrze ? '✔' : '✘ BŁĄD:'} gry kończą się wykonaniem zadań w ${p.filter(Boolean).length} z ${p.length} partii (dopuszczalna jedna bez zwycięzcy)`); }
+    try { require('fs').writeFileSync(plikCzasow, JSON.stringify(w.map(x => x.s))); } catch (e) { /* bez zapisu czasów */ }
     if (process.argv.includes('czasy')) console.log('\nCzasy części: ' + w.map((x, i) => `${i}: ${x.s.toFixed(1)} s`).join(', '));
     console.log('\n' + (z ? `✘ ${z} sprawdzeń NIE przeszło, ${d} przeszło.` : `✔ Wszystkie ${d} sprawdzeń przeszło.`));
     process.exit(z ? 1 : 0);
@@ -40,7 +44,7 @@ if (BLOK === null && !process.argv.includes('po-kolei')) {
 const G = (...p) => path.join(__dirname, '..', ...p);
 globalThis.window = globalThis;
 require(G('scenariusze', '2026.js')); require(G('scenariusze', '1936.js')); require(G('scenariusze', 'bonusy-stale.js')); require(G('scenariusze', 'eksport.js')); require(G('scenariusze', 'zloza.js')); require(G('scenariusze', 'ksztalty.js')); require(G('scenariusze', 'miasta.js'));
-const M = require(G('js', 'logika.js')); require(G('js', 'ai.js'));
+const M = require(G('js', 'logika.js')); require(G('js', 'wplywy.js')); require(G('js', 'ai.js')); require(G('js', 'ai-wplywy.js'));
 const DLUGI = process.argv.includes('dlugi');
 // pokój na start (wojny dopiero od tury 4): testy pojedynczych zasad wypowiadają wojny w 1. turze, więc zasada jest wyłączona;
 // sprawdza ją sekcja 5, a partie komputerów (sekcja 7 i dalej) grają już z nią
@@ -63,6 +67,11 @@ const czesc = () => { const moja = BLOK === null || BLOK === nrCzesci; nrCzesci+
 function usterki(stan) {
   const u = [];
   for (const k of stan.kontrakty) if (!stan.narody[k.od] || !stan.narody[k.dla] || k.od === k.dla || !M.SUROWCE[k.s] || !Number.isInteger(k.ile) || k.ile < 1 || !(k.cena > 0) || !(k.zostalo >= 1) || !M.ZASADY.kontrakty.czas[k.tury]) u.push('zły kontrakt ' + JSON.stringify(k));
+  for (const [k, K] of Object.entries((stan.wp || { k: {} }).k)) {   // walka o wpływy: udziały dodatnie, razem najwyżej 100%, tylko żyjące mocarstwa
+    const suma = Object.values(K.u).reduce((a, x) => a + x, 0);
+    if (!stan.narody[k] || suma > 100.5 || Object.entries(K.u).some(([n, x]) => !(x > 0 && x <= 100) || !M.mocarstwo(stan, n))) u.push('złe wpływy w ' + k + ' ' + JSON.stringify(K.u));
+  }
+  for (const [n, N] of Object.entries(stan.narody)) if (N.wpA && !(N.wpA.ile >= 0 && Number.isInteger(N.wpA.ile))) u.push('licznik działań ' + n);
   if (new Set(stan.kontrakty.map(k => k.id)).size !== stan.kontrakty.length) u.push('powtórzone numery kontraktów');
   for (const w of stan.wojny) for (const k of ['a', 'b']) if (w['p' + k] && !M.POSTAWY[w['p' + k]]) u.push('zła postawa ' + JSON.stringify(w));
   for (const o of stan.umocnienia) if (!M.UMOCNIENIA[o.typ] || !stan.narody[o.kto] || !stan.narody[o.kto].zyje || !stan.t[o.t] || !Array.isArray(o.p) || !o.p.every(Number.isFinite) || !(o.za === undefined || (Number.isInteger(o.za) && o.za >= 1))) u.push('zła fortyfikacja ' + JSON.stringify(o));
@@ -1826,6 +1835,57 @@ if (czesc()) {
     P.sprzet = { f16: 50 }; const l0 = M.silaRodzaju(k, 'POL', 'lotnictwo'); P.sprzet.e3 = 2; ok('AWACS wzmacnia lotnictwo', M.silaRodzaju(k, 'POL', 'lotnictwo') > l0); }
 }
 
+naglowek('5g. Walka o wpływy: podstawa (etap 1)');
+if (czesc()) {
+  const WP = M.WPLYWY, R = M.ZASADY.wplywy, runda = s => { for (const f of M.haki.runda) f(s); };
+  // komputery, które ruszają się przed Polską, mogły już zdobyć wpływy – testy zaczynają od zera
+  const czysta = () => { const s = gra(['POL', 'DEU']); delete s.wp; naTure(s, 'POL'); return s; };
+  let s = czysta(); bogaty(s, 'POL');
+  ok('na starcie wszystkie kraje są w pełni niezależne', M.maleKraje(s).every(k => M.niezaleznosc(s, k) === 100) && M.maleKraje(s).length === 141);
+  const kasa = s.narody.POL.skarb, cena = M.cenaWplywu(s, 'POL', 'SVK', 'szkola', {}), w = M.akcja(s, 'POL', { typ: 'wplyw', co: 'szkola', cel: 'SVK' });
+  ok('szkoła daje 3% wpływów i kosztuje tyle, ile pokazuje cena', w.ok && blisko(M.wplyw(s, 'SVK', 'POL'), 3) && blisko(kasa - s.narody.POL.skarb, cena, 0.051));
+  ok('to samo działanie dopiero po przerwie', /Znów za 2 tury/.test(M.akcja(s, 'POL', { typ: 'wplyw', co: 'szkola', cel: 'SVK' }).blad));
+  ok('działania od 10% są zamknięte przy 3%', /Potrzeba 10%/.test(M.akcja(s, 'POL', { typ: 'wplyw', co: 'port', cel: 'SVK' }).blad));
+  ok('wpływów nie zdobywa się w mocarstwie', !M.akcja(s, 'POL', { typ: 'wplyw', co: 'szkola', cel: 'DEU' }).ok);
+  const limit = M.limitWplywow(s, 'POL'); let ile = 1;
+  for (const k of M.maleKraje(s)) if (M.akcja(s, 'POL', { typ: 'wplyw', co: 'szkola', cel: k }).ok) ile++;
+  ok(`limit działań na turę działa (${limit})`, ile === limit && M.wolneWplywy(s, 'POL') === 0);
+  s.narody.POL.d.dyplomacja = 9; ok('siła dyplomacji zwiększa limit do 6', M.limitWplywow(s, 'POL') === 6);
+
+  s = czysta();
+  WP.zmien(s, 'CZE', 'POL', 40); WP.zmien(s, 'CZE', 'DEU', 20);
+  ok('zysk rywala zabiera wpływy proporcjonalnie', blisko(M.wplyw(s, 'CZE', 'DEU'), 20) && blisko(M.wplyw(s, 'CZE', 'POL'), 32) && blisko(M.niezaleznosc(s, 'CZE'), 48));
+  ok('kraj sporny: dwaj najsilniejsi blisko siebie', M.sporny(s, 'CZE') && !M.sporny(s, 'SVK'));
+  const c0 = M.haki.cenaKontraktu.map(f => f(s, 'POL', 'CZE')).find(Boolean); ok('od 25% wpływów kontrakty tańsze o 10%', c0 && blisko(c0.m, 0.9));
+  WP.zmien(s, 'CZE', 'DEU', 40);
+  ok('od 50% kraj jest w strefie', M.strefaKraju(s, 'CZE') === 'DEU' && M.strefa(s, 'DEU').length === 1);
+  WP.zmien(s, 'CZE', 'POL', -100); ok('w cudzej strefie kontrakty droższe o 15%', blisko(M.haki.cenaKontraktu.map(f => f(s, 'POL', 'CZE')).find(Boolean).m, 1.15));
+  for (const k of ['SVK', 'LTU', 'LVA', 'EST']) WP.zmien(s, k, 'DEU', 60);
+  const p0 = M.punktyRazem(s.narody.DEU); runda(s);
+  ok('5 krajów w strefie = 1 punkt na turę', M.punktyRazem(s.narody.DEU) === p0 + 1);
+  WP.zmien(s, 'SVK', 'DEU', 20); runda(s); ok('od 75% kraj oddaje część podatków', M.daninyWplywow(s, 'DEU').some(x => x.k === 'SVK' && x.ile > 0));
+  ok('opór kraju: od 75% zysk o połowę mniejszy', blisko(M.zyskWplywu(s, 'DEU', 'SVK', 'szkola', {}).ile, 1.5));
+  s = czysta(); bogaty(s, 'POL'); WP.kraj(s, 'SVK').u = { POL: 99 }; M.akcja(s, 'POL', { typ: 'wplyw', co: 'szkola', cel: 'SVK' });
+  ok('100% = państwo satelickie bez wojny', M.jestPatronem(s, 'POL', 'SVK') && M.wplyw(s, 'SVK', 'POL') === 100);
+  WP.zmien(s, 'SVK', 'DEU', 45); runda(s); ok('przy 55% satelita zostaje', M.jestPatronem(s, 'POL', 'SVK'));
+  WP.zmien(s, 'SVK', 'DEU', 20); runda(s); ok('rywale odbili satelitę (poniżej 50%)', !M.jestPatronem(s, 'POL', 'SVK'));
+
+  s = czysta(); bogaty(s, 'POL'); uzbroj(s, 'POL');
+  WP.zmien(s, 'SVK', 'POL', 30); WP.zmien(s, 'CZE', 'POL', 40); WP.zmien(s, 'SVK', 'DEU', 55);
+  const rel = M.relacja(s, 'POL', 'DEU');
+  ok('napaść na mniejszy kraj się udaje', M.akcja(s, 'POL', { typ: 'wojna', cel: 'SVK' }).ok && M.wWojnie(s, 'POL', 'SVK'));
+  ok('napastnik traci wpływy w kraju i 15% u sąsiada', M.wplyw(s, 'SVK', 'POL') === 0 && blisko(M.wplyw(s, 'CZE', 'POL'), 25));
+  ok('pan strefy ma pretekst do wojny i gorsze relacje', M.relacja(s, 'POL', 'DEU') < rel && s.narody.DEU.casus.POL > s.runda);
+  s = czysta(); WP.zmien(s, 'CZE', 'POL', 5); runda(s); ok('bez stałej obecności wpływy maleją o 1%', blisko(M.wplyw(s, 'CZE', 'POL'), 4));
+  WP.kraj(s, 'CZE').kul = { POL: 3 }; runda(s); ok('kultura daje wpływy co turę', blisko(M.wplyw(s, 'CZE', 'POL'), 4.9));
+  delete s.wp; runda(s); ok('stary zapis bez wpływów gra dalej', !!s.wp && spojny(s));
+  // komputer walczy o wpływy, a wynik nie zależy od miejsca na liście
+  s = M.nowaGra({ scenariusz: '1936', gracze: [], ziarno: 21 }); for (let i = 0; i < 400 && s.runda <= 8; i++) if (M.dalej(s) || s.koniec) break;
+  const maja = Object.keys(s.narody).filter(n => M.mocarstwo(s, n) && s.narody[n].zyje && M.krajeZWplywem(s, n).length);
+  ok(`komputer zdobywa wpływy (${maja.length} mocarstw)`, maja.length >= 15 && spojny(s));
+  ok('zadania za wpływy istnieją i liczą postęp', ['strefaWplywow', 'region', 'dzialania'].every(t => M.ZADANIA.male[t]) && M.ZADANIA.male.strefaWplywow.czesci(gra(['POL']), 'POL')[0].jest === 0);
+}
+
 naglowek('6. Błędne dane nie psują gry');
 if (czesc()) {
   const s = gra('POL'); bogaty(s, 'POL', 500, 10);
@@ -1902,6 +1962,7 @@ naglowek('8. Losowe klikanie – trzech graczy robi przypadkowe (także bezsenso
       { typ: 'inwestuj', cel }, { typ: 'inwestuj', cel: los(zywe) }, { typ: 'ulepszInwestycje', id: inw() }, { typ: 'zamknijInwestycje', id: inw() }, { typ: 'wykupFirme', cel: rnd() < 0.5 ? cel : los(zywe), poz: los([1, 2, 3, 0, NaN]) },
       { typ: 'zamknijPlacowke', cel: los(zywe), cudza: rnd() < 0.5 }, { typ: 'gospodarkaWojenna', wl: rnd() < 0.5 }, { typ: 'targuj', cel }, { typ: 'zestawZetonow' }, { typ: 'obstaw', stawki: [20, 20] },
         { typ: 'kopalniaZag', cel, s: los(Object.keys(M.SUROWCE)) }, { typ: 'sprzedajKopalnieZag', id: (los(stan.kopZag || []) || {}).id }, { typ: 'zaZloto', co: los(Object.keys(M.ZA_ZLOTO)), m: (los(M.miasta(stan, n)) || {}).id, cel }, { typ: 'przedmiescia', m: (los(M.miasta(stan, n)) || {}).id }, { typ: 'sprowadz', m: (los(M.miasta(stan, n)) || {}).id, ile: 10 * Math.floor(rnd() * 16) }, { typ: 'robotyzacja' },
+      { typ: 'wplyw', co: los(Object.keys(M.WPLYWY.akcje).concat('xx')), cel, skala: los([1, 2, 3, 9, NaN]) }, { typ: 'wplyw', co: los(Object.keys(M.WPLYWY.akcje)), cel: los(M.maleKraje(stan)), skala: 1 }, { typ: 'wplyw', co: los(Object.keys(M.WPLYWY.akcje)), cel: los(M.krajeZWplywem(stan, n)) || cel, skala: los([1, 2, 3]) },
       { typ: 'ultimatum', cel, rodzaj: los(Object.keys(M.KONCESJE).concat('xx')) }, { typ: 'ultimatum', cel: los(zywe), rodzaj: los(Object.keys(M.KONCESJE)) }, { typ: 'opozycja', cel }, { typ: 'opozycjaStop', cel }, { typ: 'uwolnij', cel },
       { typ: 'pokoj', cel: wrog.length ? los(wrog) : cel, warunek: los(['satelita', 'poddanie', undefined, 'xx']) }, { typ: 'specjalna', rodzaj: los(Object.keys(M.SPECJALNE)), cel: rnd() < 0.5 && wrog.length ? los(wrog) : cel }
     ]);

@@ -45,7 +45,7 @@
                    jedn: { baza: 0, krok: 6, po: '% budżetu', kr: '%', proc: true },
                    opis: 'Afery w konkretnych budynkach – każda zabiera 6% podatków i podnosi koszty o 3%. Znajdziesz je śledztwem, a usuniesz wymianą kadry.',
                    jak: 'śledztwa (kontrwywiad) i wymiana kadry w budynku z aferą' },
-    wplywy:      { nazwa: 'Wpływy obcych mocarstw', ikona: '🎭', minus: true, pochodny: true,
+    wplywy:      { nazwa: 'Obce siatki agentów', ikona: '🎭', minus: true, pochodny: true,
                    jedn: { baza: 0, krok: 4, po: '% gospodarki', kr: '%', proc: true },
                    opis: 'Ukryte siatki obcych agentów w twoich budynkach – każda zabiera 4% podatków i ułatwia obce operacje tajne. Znajdziesz je śledztwem, a wydalisz agentów (relacje ze sponsorem spadną).',
                    jak: 'śledztwa (kontrwywiad) i wydalenie agentów' }
@@ -276,7 +276,7 @@
     dywersjaF: { nazwa: 'Dywersja we flocie', ikona: '⚓', koszt: 50, kat: 'flota', opis: 'niszczy 10% okrętów celu (co najmniej jeden)' },
     dywersjaL: { nazwa: 'Dywersja w lotnictwie', ikona: '🛩️', koszt: 50, kat: 'lotnictwo', opis: 'niszczy 10% samolotów celu (co najmniej jeden)' },
     korupcja: { nazwa: 'Korumpowanie urzędników', ikona: '💸', koszt: 35, opis: 'afera korupcyjna w losowym budynku celu: jego podatki −6%, koszty +3%, dopóki jej nie wykryje' },
-    wplywy:   { nazwa: 'Siatka wpływów', ikona: '🎭', koszt: 35, opis: 'twoja siatka agentów w losowym budynku celu: jego podatki −4%, twoje operacje przeciw niemu łatwiejsze' },
+    wplywy:   { nazwa: 'Siatka agentów', ikona: '🎭', koszt: 35, opis: 'twoja siatka agentów w losowym budynku celu: jego podatki −4%, twoje operacje przeciw niemu łatwiejsze' },
     kradziez: { nazwa: 'Kradzież technologii', ikona: '💾', koszt: 60, opis: 'cel traci 5 tys. naukowców, a ty ich zyskujesz (cel musi mieć ich więcej)' },
     // wersja 18 (ZASADY.tajne): co = 'elektrownia' albo 'kolej'; sprzet = rodzaj sprzętu; miasto = miasto celu; s = surowiec; wobec = trzecie państwo
     cyber:      { nazwa: 'Cyberatak', ikona: '🖥️', koszt: 45, wybor: 'co', opis: 'elektrownia albo kolej celu stoi przez 2 tury (bez kolei nie ma mobilizacji, premii do PKB i podwójnych dostaw lądem)' },
@@ -1273,11 +1273,11 @@
   }
 
   // ---- Zapytania o stan ---------------------------------------------------------
-  Z.terytoriaNarodu = (stan, n) => Object.keys(stan.t).filter(t => stan.t[t].w === n);
+  Z.terytoriaNarodu = (stan, n) => { const w = []; for (const t in stan.t) if (stan.t[t].w === n) w.push(t); return w; };
   // „Ziemie”: 1,0 = cały własny kraj. Każde państwo jest warte tyle samo, niezależnie od liczby regionów.
   Z.ziemie = function (stan, n) {
     let s = 0;
-    for (const t of Object.values(stan.t)) if (t.w === n) s += (t.r === n ? 1 : Z.ZASADY.okupacja) / stan.t0[t.r];
+    for (const id in stan.t) { const t = stan.t[id]; if (t.w === n) s += (t.r === n ? 1 : Z.ZASADY.okupacja) / stan.t0[t.r]; }
     // okupacja frontowa: front przesunięty o X/100 = X% spornego terytorium zajęte przez nacierającego
     for (const w of stan.wojny) {
       if (!w.postep || (w.a !== n && w.b !== n)) continue;
@@ -1403,7 +1403,7 @@
       * (1 + R.przyjazn.podatki * Math.min(R.przyjazn.max, Z.przyjaciele(stan, n).length))
       * (kryzysU(stan, n) ? { recesja: 0.85, pandemia: 0.9 }[stan.kryzys.typ] || 1 : 1)
       * (1 + (Z.zd(stan, n).podatkiPokoj && !Z.wrogowie(stan, n).length ? Z.zd(stan, n).podatkiPokoj : 0))   // turystyka
-      * (1 - Z.karaSankcji(stan, n));
+      * (1 - Z.karaSankcji(stan, n)) * Z.haki.mnoznikPodatkow.reduce((a, f) => a * (1 + f(stan, n)), 1);
     return { podstawa, mnoznik, brutto: Math.max(0, podstawa * mnoznik) };
   }
   // Co państwo oddaje innym ze swoich podatków: przywileje handlowe, koncesje gospodarcze i trybut dla patrona (razem najwyżej 60%)
@@ -1443,7 +1443,7 @@
     const platnicy = new Set(stan.przywileje.filter(x => x.dla === n).map(x => x.od).concat(stan.koncesje.filter(x => x.dla === n && x.typ === 'gospodarcza').map(x => x.od), Z.satelityNarodu(stan, n), Z.siatkiU(stan, n)));
     for (const x of platnicy) if (stan.narody[x].zyje) for (const d of Z.daniny(stan, x)) if (d.dla === n) dostaje += d.ile;
     // stały dochód ze zdolności (np. opłaty za Kanał Sueski)
-    const inne = Z.oplatyOdKontraktow(stan, n) + (Z.zd(stan, n).dochod || 0) + (Z.zd(stan, n).zaUmowe || 0) * Z.umowyNarodu(stan, n).length;
+    const inne = Z.oplatyOdKontraktow(stan, n) + (Z.zd(stan, n).dochod || 0) + (Z.zd(stan, n).zaUmowe || 0) * Z.umowyNarodu(stan, n).length + Z.haki.dochod.reduce((a, f) => a + f(stan, n), 0);
     return { podstawa: zaokr(p.podstawa), mnoznik: zaokr(p.mnoznik, 100), brutto: zaokr(p.brutto), oddaje: zaokr(oddaje), dostaje: zaokr(dostaje), inne, netto: zaokr(p.brutto - oddaje) };
   };
 
@@ -2200,7 +2200,11 @@
     return ogr(R.szansa + R.naBudynek * N.obiekty.length - R.wywiadW * d.wywiadW - R.stabilnosc * d.stabilnosc, R.min, R.max);
   };
   // państwa, w których budynkach n ma swoje siatki agentów
-  Z.siatkiU = (stan, n) => Object.keys(stan.narody).filter(x => x !== n && stan.narody[x].zyje && stan.narody[x].obiekty.some(o => o.siatka === n));
+  Z.siatkiU = function (stan, n) {
+    const w = [];
+    for (const x in stan.narody) { const X = stan.narody[x]; if (x !== n && X.zyje) for (const o of X.obiekty) if (o.siatka === n) { w.push(x); break; } }
+    return w;
+  };
   Z.kosztSledztwa = (stan, n) => zaokr(Z.ZASADY.sledztwo.koszt * doplata(stan.narody[n]));
   // miasto śledztwa: wskazane albo najbliższe własne miasto przy punkcie (w zasięgu dojazdu)
   Z.miastoSledztwa = function (stan, n, a) {
@@ -2351,6 +2355,7 @@
     if (Z.mocarstwo(stan, cel)) return `${C.nazwa} to mocarstwo – kopalnie kupisz tylko w mniejszych krajach.`;
     if (Z.wWojnie(stan, n, cel)) return 'Nie kupisz kopalni w państwie, z którym walczysz.';
     if (Z.relacja(stan, n, cel) < R.relacje) return `${C.nazwa}: za słabe relacje na kopalnię (potrzeba co najmniej ${R.relacje}).`;
+    for (const f of Z.haki.kopalnia) { const bl = f(stan, n, cel, s); if (bl) return bl; }
     if (moje.length >= Z.limitKopalniZag(stan, n)) return `Możesz mieć najwyżej ${Z.limitKopalniZag(stan, n)} kopalni za granicą.`;
     if (moje.filter(k => k.w === cel).length >= R.naPanstwo) return `${C.nazwa}: najwyżej ${R.naPanstwo} twoje kopalnie w jednym kraju.`;
     const M = Z.miejscaKopalni(stan, cel).filter(x => x.s === s);
@@ -2423,6 +2428,7 @@
     const plG = D && Z.placowka(stan, od, n);   // placówka dostawcy u kupca: gospodarz też kupuje taniej
     if (plG) { const P = Z.ZASADY.placowki[plG.rodzaj]; m *= 1 - P.rabat; czynniki.push(`${P.nazwa.toLowerCase()} dostawcy u ciebie −${Math.round(P.rabat * 100)}%`); }
     if (perk(stan.narody[n], 'kontrakty')) { const r = perk(stan.narody[n], 'kontrakty'); m *= 1 - r; czynniki.push(`dobry negocjator −${Math.round(r * 100)}%`); }
+    for (const f of Z.haki.cenaKontraktu) { const w = f(stan, n, od, s, czarny); if (w && w.odmowa && !odmowa) odmowa = w.odmowa; if (w && w.m) { m *= w.m; czynniki.push(w.opis); } }
     const wah = Z.wahanieCeny(stan, od, s);
     if (wah) { m *= 1 + wah; czynniki.push(`cena w tej turze ${wah > 0 ? '+' : '−'}${Math.round(Math.abs(wah) * 100)}%`); }
     if (sat) { m *= 1 - K.rabatSatelity; czynniki.push(`twój satelita −${Math.round(K.rabatSatelity * 100)}%`); }
@@ -2913,7 +2919,7 @@
     gospodarka:  { nazwa: 'Gospodarka', ikona: '💰', opis: 'PKB, dochód, skarbiec, zapasy i wydobycie surowców' },
     technologia: { nazwa: 'Technologia', ikona: '🔬', opis: 'naukowcy, technologia wojska, laboratoria, poziom atomu' },
     dyplomacja:  { nazwa: 'Dyplomacja i wywiad', ikona: '🤝', opis: 'placówki, agenci, kontrwywiad i zadania' },
-    stabilnosc:  { nazwa: 'Stabilność', ikona: '⚖️', opis: 'poparcie, korupcja i obce wpływy' },
+    stabilnosc:  { nazwa: 'Stabilność', ikona: '⚖️', opis: 'poparcie, korupcja i obce siatki' },
     budynki:     { nazwa: 'Budynki', ikona: '🏭', opis: 'budynki w wybranym mieście albo w kole wokół wskazanego punktu' }
   };
   Z.limitZwiadow = (stan, n) => Z.ZASADY.zwiady.limit + Math.floor(Z.wartoscDzialu('wywiadZ', poziomy(stan.narody[n]).wywiadZ) / Z.ZASADY.zwiady.agentow);
@@ -3142,7 +3148,8 @@
   // suma premii z dzielnic (ZASADY.miasta.dzielnice) wszystkich własnych miast
   Z.premiaDzielnic = function (stan, n, co) {
     let w = 0;
-    for (const m of stan.miasta || []) if (m.kto === n && !(m.za > 0) && !m.okr && !m.wl) for (const [p, D] of Object.entries(Z.ZASADY.miasta.dzielnice)) if (m.poz >= +p) w += D[co] || 0;
+    const Dz = Z.ZASADY.miasta.dzielnice;
+    for (const m of stan.miasta || []) if (m.kto === n && !(m.za > 0) && !m.okr && !m.wl) for (const p in Dz) if (m.poz >= +p) w += Dz[p][co] || 0;
     return w;
   };
   // część mieszkańców bez pracy (0–1) i liczby dla całego państwa
@@ -3599,13 +3606,14 @@
     // 1. podatki (i przywileje dla innych państw)
     const p = Z.podatki(stan, n);
     N.skarb = zaokr(N.skarb + p.netto + p.inne);
-    if (p.inne) N.raport.push(`${zd.nazwa}: +${Z.kasa(p.inne)}.`);
+    if (p.inne) N.raport.push(`${zd.nazwa && (zd.dochod || zd.zaUmowe || zd.odKontraktow) ? zd.nazwa + ' i inne dochody' : 'Dochody z zagranicy'}: +${Z.kasa(p.inne)}.`);
     const daniny = Z.daniny(stan, n, p.brutto), nazwyDanin = { przywilej: 'przywileje', koncesja: 'koncesje', trybut: 'trybut dla patrona' };
     if (N.cla > 0) N.raport.push(`🛃 Cła za towary przewożone przez twój kraj (od poprzedniej tury): +${Z.kasa(N.cla)}.`);
     N.cla = 0;
     N.raport.push(`Podatki: +${Z.kasa(p.netto)}${p.oddaje ? ` (kolejne ${Z.kasa(p.oddaje)} oddano innym państwom: ${[...new Set(daniny.map(x => nazwyDanin[x.co]))].join(', ')})` : ''}.`);
     for (const x of daniny) stan.narody[x.dla].skarb = zaokr(stan.narody[x.dla].skarb + x.ile);
     finansujOpozycje(stan, n);
+    hak('tura', stan, n, N);
     // korupcja: nowa afera w jednym z budynków (miejsce nieznane – trzeba je znaleźć śledztwem)
     if (stan.runda > 1 && los(stan) < Z.szansaKorupcji(stan, n)) {
       const o = zasiej(stan, n, 'kor', null);
@@ -5525,7 +5533,7 @@
     return null;
   }
   // Państwo s zostaje satelitą państwa pat (traktat pokojowy z zapisem o zależności)
-  function ustanowSatelite(stan, s, pat) {
+  function ustanowSatelite(stan, s, pat, dobrowolnie) {   // dobrowolnie = przez wpływy, bez wojny: relacje zostają dobre
     const R = Z.ZASADY, S = stan.narody[s];
     stan.satelity = stan.satelity.filter(x => x.s !== s && !(x.s === pat && x.p === s));
     stan.satelity.push({ s, p: pat, od: stan.runda });
@@ -5534,11 +5542,12 @@
     // koniec wojen satelity z sojusznikami i satelitami patrona
     stan.wojny = stan.wojny.filter(w => !((w.a === s || w.b === s) && Z.wSojuszu(stan, pat, w.a === s ? w.b : w.a)));
     stan.propozycje = stan.propozycje.filter(p => !((p.od === s || p.do === s) && (p.typ === 'sojusz' || p.sojusz)));
-    stan.relacje[klucz(s, pat)] = R.satelita.relacje;
+    if (!dobrowolnie) stan.relacje[klucz(s, pat)] = R.satelita.relacje;
     for (let i = 0; i < R.satelita.wplywy; i++) zasiej(stan, s, 'siatka', pat);   // agenci patrona w budynkach satelity
     synchronizuj(stan, s);
     stan.narody[pat].licz.satelity = (stan.narody[pat].licz.satelity || 0) + 1;
     przejecie(stan, pat, s);
+    hak('satelita', stan, s, pat);
     przeliczFronty(stan);   // wojny satelity z obozem patrona się skończyły: zajęte budynki wracają od razu
   }
   // Przejęcie państwa (zrobienie z niego satelity albo podbicie całego) – do zadań „przejęcia”; każde państwo liczy się raz
@@ -5580,7 +5589,7 @@
       for (let i = 0; i < R.wplywy; i++) zasiej(stan, cel, 'siatka', n);
       synchronizuj(stan, cel);
       dodajUlamek(N, 'dyplomacja', R.dyplomacja);
-      skutek = `zrywa sojusze i przez ${R.tury} tur nie zawrze nowych, rosną w nim obce wpływy`;
+      skutek = `zrywa sojusze i przez ${R.tury} tur nie zawrze nowych, w jego budynkach pojawiają się twoje siatki agentów`;
     } else {
       // wojskowa: demobilizacja części piechoty (nie poniżej minimum), część każdego typu sprzętu przechodzi do żądającego na stałe
       const ile = Math.min(R.piechota * Z.zolnierze(C), Math.max(0, Z.zolnierze(C) - Z.wartoscDzialu('wojsko', Z.ZASADY.minWojsko)));
@@ -5634,6 +5643,7 @@
     S.licz.ops++; S.licz.przewroty = (S.licz.przewroty || 0) + 1;
     wpis(stan, `🔥 Przewrót: ${C.nazwa} – władzę przejmuje opozycja opłacana przez: ${S.nazwa}. Nowy rząd zrywa sojusze i wiąże się ze sponsorem (relacje +${R.poPrzewrocie}).`, 'wazne', [cel, sponsor]);
     przeliczFronty(stan);   // koniec wojny ze sponsorem: zajęte budynki wracają od razu
+    hak('przewrot', stan, cel, sponsor);
   }
 
   // Złamanie paktu o nieagresji: wypowiedzenie wojny mimo paktu kosztuje poparcie w kraju i zaufanie innych mocarstw
@@ -5662,6 +5672,7 @@
       stan.propozycje = stan.propozycje.filter(p => !((p.od === x && p.do === y) || (p.od === y && p.do === x)));
       zamknijPlacowki(stan, x, y, 'wybuchła wojna');
     };
+    hak('wojna', stan, a, b);
     zacznij(a, b);
     wpis(stan, `⚔ ${A.nazwa} wypowiada wojnę: ${B.nazwa}.`, 'wazne', [a, b]);
     if (!(A.casus && A.casus[b] >= stan.runda)) A.d.stabilnosc = Math.max(Z.ZASADY.minStabilnosc, A.d.stabilnosc - 1);   // odrzucone ultimatum = powód do wojny, poparcie nie spada
@@ -5762,6 +5773,7 @@
   function upadek(stan, n, zwyciezca) {
     const N = stan.narody[n];
     N.zyje = false;
+    hak('upadek', stan, n, zwyciezca);
     if (zwyciezca) {
       // zdobywca całego państwa bierze resztę skarbca, zapasy i złoto z banku
       stan.narody[zwyciezca].skarb = zaokr(stan.narody[zwyciezca].skarb + N.skarb);
@@ -5857,7 +5869,7 @@
       zwiady: { nazwa: 'Oczy na niebie', woj: true,
         nowe: (stan, n, N) => ({ start: N.licz.s_zwiad, pkt: 8 }),
         czesci: (stan, n, N, z) => [{ opis: 'Przeprowadź 5 udanych zwiadów lotniczych', jest: N.licz.s_zwiad - z.start, cel: 5 }] },
-      przejecie: { nazwa: 'Strefa wpływów', woj: true,
+      przejecie: { nazwa: 'Przejęcia', woj: true,
         nowe: (stan, n, N) => (Z.sasiedniNarody(stan, n).length ? Object.assign(liczniki(N, 'przejete'), { pkt: 14 }) : null),
         czesci: (stan, n, N, z) => [czPrzyrost(N, 'przejete', z, 2, 'Przejmij państwa (satelita albo podbój)')] },
       rozwoj: { nazwa: 'Reforma',
@@ -5998,7 +6010,10 @@
     return { nazwa: D.nazwa, pkt: z.pkt, duze: !!Z.ZADANIA.duze[z.t], czesci, opis: czesci.map(c => c.opis).join(' · '), gotowe: czesci.every(c => c.ok) };
   };
   Z.kosztWymiany = (stan, n) => zaokr(Z.ZASADY.zadania.wymiana * Math.pow(Z.ZASADY.zadania.wzrost, stan.narody[n].zad ? stan.narody[n].zad.wymiany : 0), 1);
-  Z.punktyZadan = (stan, n) => (stan.narody[n].zad ? stan.narody[n].zad.pkt : null);
+  // punkty do zwycięstwa: za zadania (zad.pkt) i za kraje w strefie wpływów (zad.wpl – ułamki zbierane co turę, js/wplywy.js)
+  Z.punktyStref = N => (N.zad ? Math.floor((N.zad.wpl || 0) + 1e-9) : 0);
+  Z.punktyRazem = N => (N.zad ? N.zad.pkt + Z.punktyStref(N) : 0);
+  Z.punktyZadan = (stan, n) => (stan.narody[n].zad ? Z.punktyRazem(stan.narody[n]) : null);
   // Pierwsza tura: rozdanie małych zadań (każde innego typu). Później nowych nie ma – tylko zadanie,
   // które stało się niewykonalne (np. państwo z zadania przestało istnieć), jest za darmo zamieniane na inne.
   function uzupelnijZadania(stan, n) {
@@ -6037,15 +6052,15 @@
       if (!info.gotowe) return false;
       Zd.pkt += z.pkt;
       Zd.zrobione.push({ nazwa: info.duze ? info.nazwa : info.opis, pkt: z.pkt, r: stan.runda, duze: info.duze, t: z.t });
-      wpis(stan, `🎯 ${N.nazwa}: wykonane zadanie${info.duze ? ' główne' : ''} „${info.duze ? info.nazwa : info.opis}” (+${z.pkt} pkt, razem ${Zd.pkt}/${cel}).`, 'zadanie', [n]);
+      wpis(stan, `🎯 ${N.nazwa}: wykonane zadanie${info.duze ? ' główne' : ''} „${info.duze ? info.nazwa : info.opis}” (+${z.pkt} pkt, razem ${Z.punktyRazem(N)}/${cel}).`, 'zadanie', [n]);
       return true;
     };
     if (!Array.isArray(Zd.duze)) Zd.duze = [Zd.duze];
     Zd.duze.forEach((z, i) => { if (z && zalicz(z)) Zd.duze[i] = null; });
     Zd.male.forEach((z, i) => { if (z && zalicz(z)) Zd.male[i] = null; });
-    if (Zd.pkt >= cel) {
+    if (Z.punktyRazem(N) >= cel) {
       stan.koniec = { zwyciezca: n, powod: 'zadania', zamknieta: false };
-      wpis(stan, `🏆 ${N.nazwa} wykonuje zadania warte ${Zd.pkt} punktów – zwycięstwo!`, 'wazne', [n]);
+      wpis(stan, `🏆 ${N.nazwa} zbiera ${Z.punktyRazem(N)} punktów za zadania i strefę wpływów – zwycięstwo!`, 'wazne', [n]);
     }
   }
 
@@ -6070,6 +6085,7 @@
     return null;
   };
 
+  const hak = (nazwa, ...arg) => { for (const f of Z.haki[nazwa]) f(...arg); };
   function koniecRundy(stan) {
     rozstrzygnijWojny(stan);
     przeliczFronty(stan);
@@ -6145,6 +6161,7 @@
         if (wazne) wpis(stan, `Spór graniczny: ${stan.narody[a].nazwa} i ${stan.narody[b].nazwa} – relacje wyraźnie gorsze.`, 'dyplomacja', [a, b]);
       }
     }
+    hak('runda', stan);   // walka o wpływy w mniejszych krajach
     for (const x of Object.keys(stan.narody)) if (stan.narody[x].zyje) synchronizuj(stan, x);
     sprawdzZwyciestwo(stan);
     stan.runda++;
@@ -6196,10 +6213,13 @@
     return Object.keys(stan.narody).filter(n => stan.narody[n].zyje).map(n => ({
       id: n, nazwa: stan.narody[n].nazwa, kolor: stan.narody[n].kolor, gracz: stan.narody[n].gracz,
       potega: Z.potega(stan, n), sila: Z.silaWojska(stan, n), ziemie: Z.ziemie(stan, n), d: stan.narody[n].d, zdolnosc: stan.narody[n].zdolnosc,
-      zadania: stan.narody[n].zad ? stan.narody[n].zad.pkt : null
+      zadania: Z.punktyZadan(stan, n)
     })).sort((a, b) => (b.zadania || 0) - (a.zadania || 0) || b.potega - a.potega || b.sila - a.sila || (a.id < b.id ? -1 : 1));
   };
 
+  // wnętrze zasad dla plików z walką o wpływy (js/wplywy*.js); hak(nazwa, …) uruchamia to, co te pliki dopisały do Z.haki
+  Z.haki = { runda: [], tura: [], wojna: [], upadek: [], przewrot: [], satelita: [], dochod: [], mnoznikPodatkow: [], cenaKontraktu: [], kopalnia: [], propozycja: {} };
+  Z.wew = { AKCJE, NAZWY_PROP, los, wybierz, zaokr, ogr, lb, klucz, calk, wpis, zaplac, niestac, doplata, dodajUlamek, dodajSurowiec, dodajSprzet, dodajObiekt, zniszczBudynek, synchronizuj, wazne, zywy, propozycja, wypowiedzWojne, ustanowSatelite, opuscSojusze, odparty, stracSprzet, przeliczFronty, zdarzenie, nieDziala, naTure };
   global.Mocarstwa = Z;
   if (typeof module !== 'undefined') module.exports = Z;
 })(typeof window !== 'undefined' ? window : globalThis);

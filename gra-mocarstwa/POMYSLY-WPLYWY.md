@@ -1,6 +1,6 @@
 # Mocarstwa – pomysły: walka o wpływy w krajach trzecich
 
-Lista z 22.12.2026. Wszystkie 58 punktów jest wybranych. Nic z tej listy nie jest jeszcze w grze.
+Lista z 22.12.2026. Wszystkie 58 punktów jest wybranych. Stan prac jest przy etapach niżej.
 
 ## Pierwsza część (1–23)
 
@@ -108,7 +108,7 @@ Lista z 22.12.2026. Wszystkie 58 punktów jest wybranych. Nic z tej listy nie je
 
 ## Etapy
 
-1. **Podstawa:** 1, 2, 3, 4, 5, 7, 8, 15, 19, 23, limit działań, okno „Wpływy”, komputer też walczy o wpływy.
+1. ✅ **Podstawa:** 1, 2, 3, 4, 5, 7, 8, 15, 19, 23, limit działań, okno „Wpływy”, komputer też walczy o wpływy.
 2. **Życie mniejszych krajów:** 6, 20, 21, 22, 35, 37, 38, 55, 57, 58.
 3. **Gospodarka:** 9, 16, 30, 31, 32, 39, 40, 41, 42, 43, 44, 56.
 4. **Polityka i tajne działania:** 10, 11, 13, 29, 33, 36, 45, 46, 47, 48, 49.
@@ -118,4 +118,16 @@ Lista z 22.12.2026. Wszystkie 58 punktów jest wybranych. Nic z tej listy nie je
 Uwaga: w grze jest już dział „Wpływy obcych mocarstw” (siatki obcych agentów) – trzeba uniknąć pomylenia nazw.
 
 ## Decyzje podjęte przez Claude (do sprawdzenia przez użytkownika)
+
+**Etap 1**
+- Zdobyte wpływy zabierają po trochu wszystkim pozostałym i niezależności, proporcjonalnie do tego, co mają.
+- Ceny działań rosną z dochodem mocarstwa i z bogactwem kraju, żeby później w grze nie były za darmo.
+- Działań na turę: 3 i +1 za każde 3 poziomy siły dyplomacji, najwyżej 6.
+- Bez ambasady, firmy, umowy itp. wpływy poza strefą maleją o 1% na turę.
+- Od 75% kraj stawia opór: wpływy z działań rosną o połowę wolniej.
+- Od 75% kraj oddaje 5% podatków. W cudzej strefie kontrakty są droższe o 15%, a kopalnię kupisz dopiero od 25% wpływów.
+- Napaść na mniejszy kraj: utrata wszystkich wpływów w nim, −15% i −15 relacji u jego sąsiadów, a mocarstwo, które miało go w strefie, dostaje powód do wojny.
+- Trzy nowe małe zadania: 5 krajów w strefie, 3 kraje z jednego regionu, 25 działań.
+- Komputer nie napada krajów, w których sam ma co najmniej 25% wpływów.
+- Dawny dział „Wpływy obcych mocarstw” nazywa się teraz „Obce siatki agentów”, żeby się nie mylił.
 
