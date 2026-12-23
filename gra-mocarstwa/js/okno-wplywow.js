@@ -63,7 +63,7 @@
         const l = Object.entries(WP.akcje).filter(([, A]) => A.grupa === g && !A.osobno && !(A.ukryta && A.ukryta(s, ja, k))).sort((a, b) => (a[1].prog || 0) - (b[1].prog || 0));
         return l.length ? `<h3 class="sekcja">${nazwa}</h3><div class="wp-akcje">${l.map(([co]) => W.karta(k, co)).join('')}</div>` : '';
       }).join('');
-      const o = okno(`<h2>${kropka(C.kolor)}${esc(C.nazwa)} <small>${esc(M.REGIONY[M.region(s, k)])}</small> ${temat('wplywy', 'Zasady')} ${temat('wplywyAkcje', 'Działania')} ${temat('wplywyKraje', 'Kraje')}</h2>
+      const o = okno(`<h2>${kropka(C.kolor)}${esc(C.nazwa)} <small>${esc(M.REGIONY[M.region(s, k)])}</small> ${temat('wplywy', 'Zasady')} ${temat('wplywyAkcje', 'Działania')} ${temat('wplywyKraje', 'Kraje')} ${temat('wplywyGosp', 'Gospodarka')}</h2>
         ${W.pasek(k, true)}
         <div class="wp-udzialy">${W.udzialy(k)}</div>
         <div class="wp-stan"><span>Twoje wpływy <b class="zloty">${pr(moj)}</b></span><span title="${esc(stale.zrodla.map(x => `${x[0]} ${znak(x[1])}`).join(', '))}">Co turę <b class="${stale.ile > 0 ? 'zielony' : 'czerwony'}">${stale.ile ? znak(stale.ile) : moj > 0 && moj < R.progi.strefa ? znak(-R.zanik) : '0%'}</b></span>
