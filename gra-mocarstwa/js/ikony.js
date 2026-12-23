@@ -10,6 +10,7 @@ window.IkonyGry = (() => {
     sklep: 'M3 9 5 3h14l2 6a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0ZM9 9l1-6m5 6-1-6M5 12v9h14v-9M10 21v-6h4v6',
     wojsko: 'M3 3l4 1 12 12-3 3L4 7ZM14 20l6-6m-2 4 3 3M14 8l5-5h2v3l-5 5M9 14l-4 4m5 2-6-6m2 4-3 3',
     dyplomacja: 'M2 5h4v10H2Zm16 0h4v10h-4M6 7l4-1 2 1m6 0-5-1-5 5 2 1 3-2 5 4-6 6-6-6m8 4-3-3m5 1-3-3',
+    kraj: 'M3 21h18M4 18h16M5 18V10m4.700 8V10m4.600 8V10M19 18V10M3 10h18L12 3Z',   // gmach rządu
     ranking: 'M2 21h20M4 18V9h4v9m2 0V3h4v15m2 0v-6h4v6',
     menu: 'M3 6h18M3 12h18M3 18h18',
     dalej: 'm6 6 6 6-6 6m7-12 6 6-6 6',

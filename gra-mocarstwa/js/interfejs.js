@@ -1007,7 +1007,7 @@
       if (UI.widziane[n] === undefined || ludzie().length > 1 || pierwszyWidok) GM.pokaz(M.scen(UI.stan).terytoria[N.stolica].s, kompakt.matches ? 3.75 : 4.25);
       pierwszyWidok = false;
       raportTury(n);
-      const nowe = M.odkryciaTury(UI.stan, n).map(k => ({ dyplomacja: 'Dyplomacja', wplywy: 'Wpływy', wojsko: 'Wojsko', ranking: 'Ranking', arsenal: 'Arsenał' }[k])).filter(Boolean);
+      const nowe = M.odkryciaTury(UI.stan, n).map(k => ({ kraj: 'Kraj', dyplomacja: 'Dyplomacja', wplywy: 'Wpływy', wojsko: 'Wojsko', ranking: 'Ranking', arsenal: 'Arsenał' }[k])).filter(Boolean);
       if (nowe.length) komunikat(`🎓 Nowe przyciski: ${nowe.join(', ')}.`, 'zadanie', 6000);
     };
     if (ludzie().length > 1) {
@@ -1611,9 +1611,9 @@
   // Sklep → Państwo: naukowcy (limit z laboratoriów), technologia wojska i dofinansowanie uczelni i szkół
   function naukaHtml() {
     const s = UI.stan, ja = UI.ja, N = narod(ja), RN = M.ZASADY.nauka, krok = M.DZIALY.technologia.jedn.krok;
-    const lim = M.limitNaukowcow(N), lab = M.mocBudynkow(s, ja, 'laboratorium'), pk = M.pakiet(s, ja), szkoly = ['uczelnia', 'centrum', 'akademia', 'szkolaKW', 'osrodek'].some(t => N.bud[t] > 0);
+    const lim = M.limitNaukowcow(N), lab = M.mocBudynkow(s, ja, 'laboratorium'), pk = M.pakiet(s, ja), szkoly = ['szkola', 'liceum', 'uczelnia', 'centrum', 'akademia', 'szkolaKW', 'osrodek'].some(t => N.bud[t] > 0);
     const pakiety = Object.entries(RN.pakiety).map(([r, P]) => { const k = Math.round(P.koszt * doplataN(N) * 100) / 100;
-      return `<button class="maly" data-pakiet="${r}" ${N.skarb < k ? 'disabled' : ''} title="Przez ${RN.tury} tury uczelnie, centra badawcze i szkoły wywiadu kształcą o ${Math.round(P.premia * 100)}% więcej">${esc(P.nazwa)}: +${Math.round(P.premia * 100)}% · ${kasa(k)}</button>`; }).join(' ');
+      return `<button class="maly" data-pakiet="${r}" ${N.skarb < k ? 'disabled' : ''} title="Przez ${RN.tury} tury szkoły, uczelnie, centra badawcze i szkoły wywiadu kształcą o ${Math.round(P.premia * 100)}% więcej">${esc(P.nazwa)}: +${Math.round(P.premia * 100)}% · ${kasa(k)}</button>`; }).join(' ');
     return `<h3 class="sekcja">🔬 Nauka i technologia ${temat('nauka')}</h3><div class="szansa">
       <div>Naukowcy: <b>${M.fmtStan(s, ja, 'technologia')}</b> z limitu <b class="${M.poziomy(N).technologia >= lim - 1e-9 ? 'czerwony' : ''}">${M.fmtDzial('technologia', lim)}</b></div>
       <div>Technologia wojska: <b>${M.fmtTw(M.techWojska(N))}</b> <span class="wyciszony">– ${lab ? `+${M.liczba(RN.tw * lab, 2)} na turę za ${ilosc('kobalt', RN.kobalt * lab)} kobaltu` : 'nie masz laboratorium (Sklep → Buduj)'}</span></div>
@@ -1735,7 +1735,7 @@
   // Zakładki Sklepu – od najczęściej używanych. Budynki do postawienia i operacje tajne są pogrupowane; grupę można zwinąć.
   const ZAKLADKI = [['miasta', 'Miasta i ludność'], ['budowa', 'Buduj'], ['budynki', 'Moje budynki'], ['surowce', 'Surowce'], ['rozwoj', 'Państwo'], ['sprzet', 'Zbrojenia'], ['tajne', 'Operacje tajne']];
   const GRUPY_BUDYNKOW = [['🏭 Gospodarka i surowce', ['firma', 'warsztat', 'kopalnia', 'szyb', 'elektrownia', 'atomowa', 'port', 'recykling', 'magazyn', 'sklad']], ['👪 Mieszkańcy', ['osiedle', 'szpital', 'automat']],
-    ['🎓 Nauka i wywiad', ['uczelnia', 'centrum', 'laboratorium', 'osrodek', 'akademia', 'szkolaKW']], ['⚔️ Wojsko i fabryki zbrojeniowe', ['koszary', 'zaklPancerne', 'zaklArtylerii', 'zaklRakietowe', 'zaklSmiglowcow', 'zaklPojazdow', 'zaklLotnicze', 'stoczniaWoj']]];
+    ['🎓 Nauka i wywiad', ['szkola', 'liceum', 'uczelnia', 'centrum', 'laboratorium', 'osrodek', 'akademia', 'szkolaKW']], ['⚔️ Wojsko i fabryki zbrojeniowe', ['koszary', 'zaklPancerne', 'zaklArtylerii', 'zaklRakietowe', 'zaklSmiglowcow', 'zaklPojazdow', 'zaklLotnicze', 'stoczniaWoj']]];
   const grupaBudynku = typ => Math.max(0, GRUPY_BUDYNKOW.findIndex(g => g[1].includes(typ)));   // nowy typ bez grupy trafia do pierwszej
   const GRUPY_OPERACJI = [['💥 Zamachy i sabotaż', ['terror', 'sabotaz', 'cyber', 'zamach', 'dywersja', 'dywersjaF', 'dywersjaL']], ['🎭 Wpływ na politykę', ['korupcja', 'wplywy', 'strajki', 'dezinformacja']], ['🕵️ Kradzież i werbunek', ['kradziez', 'magazyn', 'werbunek', 'podwojni']]];
   let zakladka = 'miasta', celOperacji = null;
@@ -2671,7 +2671,7 @@
     const zeg = $('#pasek [data-zegar]'); if (zeg) zeg.onclick = () => WO.arsenal('zaglada');
     $('#rozkazy').innerHTML = `
       ${[['b-sklep', 'sklep', 'Sklep', 'S'], ['b-karty', 'karty', 'Kontrakty', 'K'], ['b-woj', 'wojsko', 'Wojsko', 'W', 0, 'wojsko'], ['b-dyp', 'dyplomacja', 'Dyplomacja', 'D', oferty, 'dyplomacja'],
-        ['b-wp', 'wplywy', 'Wpływy', 'P', WO.licznikPaska(), 'wplywy'], ['b-ars', 'arsenal', 'Arsenał', 'A', WO.licznikArs(), 'arsenal'], ['b-rank', 'ranking', 'Ranking', 'R', 0, 'ranking']]
+        ['b-wp', 'wplywy', 'Wpływy', 'P', WO.licznikPaska(), 'wplywy'], ['b-kraj', 'kraj', 'Kraj', 'U', WO.licznikKraju(), 'kraj'], ['b-ars', 'arsenal', 'Arsenał', 'A', WO.licznikArs(), 'arsenal'], ['b-rank', 'ranking', 'Ranking', 'R', 0, 'ranking']]
         .map(([id, ik, nazwa, skrot, licznik, co]) => `<button id="${id}" title="Skrót: ${skrot}" ${co && !M.widacPrzycisk(s, ja, co) ? 'hidden' : ''}>${ikona(ik)}${nazwa}${licznik ? `<b>${licznik}</b>` : ''}</button>`).join('')}`;
     $('#b-panstwo').onclick = () => {
       if (UI.wybrane) { UI.wybrane = null; panelOtwarty = true; renderuj(); }
@@ -2685,6 +2685,7 @@
     $('#b-dyp').onclick = () => dyplomacja();
     $('#b-woj').onclick = () => wojska();
     $('#b-wp').onclick = () => WO.lista();
+    $('#b-kraj').onclick = () => WO.krajOkno();
     $('#b-ars').onclick = () => WO.arsenal();
     $('#b-rank').onclick = () => ranking();
     $('#b-menu').onclick = menuGry;
@@ -2771,6 +2772,7 @@
       <div class="siatka">
         ${M.mocarstwo(s, kto) && M.znanyWyscig(s, ja, kto)[0] ? (x => `<span>Zwycięstwo</span><span>${M.DROGI[x.id].ikona} ${esc(M.DROGI[x.id].nazwa)} ${Math.round(x.p * 100)}%</span>`)(M.znanyWyscig(s, ja, kto)[0]) : ''}
         ${jawne ? `<span>Potęga</span><span>${ikona("potega")} ${M.potega(s, kto)}</span>` : `<span>Potęga</span><span>${rPot ? `${ikona("potega")} ${rPot.d.potega}${zTury(rPot)}` : nieznane('wojsko')}</span>`}
+        ${WO.krajPanel(kto)}
         ${M.ochronaStartu(s, kto) ? `<span>Ochrona na start</span><span class="zielony">🛡️ ${M.ochronaStartu(s, kto)} ${tury(M.ochronaStartu(s, kto))}</span>` : ''}
         ${moje ? `<span>Przyjaciele</span><span>${M.przyjaciele(s, kto).length} <small class="wyciszony">podatki +${Math.round(100 * M.ZASADY.przyjazn.podatki * Math.min(M.ZASADY.przyjazn.max, M.przyjaciele(s, kto).length))}%</small></span>` : ''}
         ${jawne && N.glowice ? `<span>Głowice jądrowe</span><span>${'☢️'.repeat(N.glowice)} <small class="wyciszony">obrona +${Math.round(N.glowice * M.ZASADY.glowicaObrona * 100)}%${M.nietykalny(s, kto) ? ' · nietykalne' : ''}</small></span>` : ''}

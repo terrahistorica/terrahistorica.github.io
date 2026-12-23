@@ -151,6 +151,33 @@
       + s('Wojny', p('Skrzyżowane miecze: zielone – państwo wygrywa, żółte – wyrównana, czerwone – przegrywa. Zakreskowana ziemia jest okupowana. Lista wojen jest w panelu po prawej.')) };
 
     // -------------------------------------------------------------- Gospodarka
+    // ---------------------------------------------------------------- Twój kraj (js/kraj.js)
+    const Kr = R.kraj, sk = mod => M.opisSkutkow(mod).map(x => x.t).join(', ') || 'bez zmian', grn = gr => Object.entries(gr || {}).map(([g, x]) => `${M.GRUPY[g].nazwa.toLowerCase()} ${x > 0 ? '+' : '−'}${Math.abs(x)}`).join(', ');
+    const oba = x => [sk(x.mod), grn(x.gr)].filter(x => x && x !== 'bez zmian').join('; ') || 'bez zmian';
+    T.kraj = { g: 'Twój kraj', i: '🏛️', t: 'Ustrój, grupy i przewroty', h: () =>
+      s('Ustrój', p('Każde mocarstwo ma swój prawdziwy ustrój, więc państwa trochę się różnią.'), Object.values(M.USTROJE).map(U => w(`${U.ikona} ${U.nazwa}`, oba(U))).join(''))
+      + s('Grupy społeczne', p(`Zadowolenie od 0 do 100, na początku ${Kr.grupy.start}. Co turę zmienia się o najwyżej ${Kr.grupy.krok} punktów w stronę, którą pokazuje strzałka.`), Object.entries(M.GRUPY).map(([g, G]) => w(`${G.ikona} ${G.nazwa}`, `powyżej ${Kr.grupy.wysoko}: ${sk(Kr.grupy.skutki[g][1])}; poniżej ${Kr.grupy.nisko}: ${g === 'rob' ? `${pr(Kr.grupy.strajk)} szans na strajk` : sk(Kr.grupy.skutki[g][0])}`)).join(''), w('Spotkanie', `+${Kr.grupy.gest.ile} zadowolenia od razu, jedno na turę`))
+      + s('Bunt i zamach (dyktatura, monarchia)', w('Kiedy grozi', `od tury ${Kr.przewrot.od}: poparcie ${50 + 5 * Kr.przewrot.poparcie}% i mniej albo wojsko poniżej ${Kr.grupy.nisko}`), w('Skutki', `−${pr(Kr.przewrot.skarb)} skarbca, odchodzi ${Kr.przewrot.ministrowie} ministrów, ${pr(Kr.przewrot.ustroj)} szans na zmianę ustroju`), w('Potem', `${tur(Kr.przewrot.spokoj)} spokoju`)) };
+    T.ustawy = { g: 'Twój kraj', i: '📜', t: 'Ustawy i ministrowie', h: () =>
+      s('Zasady', w('Ustaw naraz', Kr.ustawy.max), w('Zmiany', 'jedna na turę'), w('Uchylenie', `najwcześniej po ${tur(Kr.ustawy.min).replace('tury', 'turach').replace(/tur$/, 'turach')}`))
+      + s('Ustawy', Object.values(M.USTAWY).map(U => w(`${U.ikona} ${U.nazwa}`, oba(U))).join(''))
+      + s('Ministrowie', p(`Cztery stanowiska. Co ${Kr.ministrowie.co} tur zmieniają się kandydaci. Każdy ma zawód, a czasem też wadę albo zaletę.`), Object.values(M.RESORTY).map(X => w(`${X.ikona} ${X.nazwa}`, Object.values(X.zawody).map(z => `${z.nazwa.toLowerCase()}: ${sk(z.mod)}`).join('<br>'))).join('')) };
+    T.budzet = { g: 'Twój kraj', i: '🧾', t: 'Podatki i budżet', h: () =>
+      s('Zasady', w('Zmiana', `każda pozycja raz na ${tur(Kr.co)}`))
+      + s('Podatki', w('Niskie', oba(Kr.podatki[0])), w('Wysokie', oba(Kr.podatki[2])))
+      + [['woj', 'Wojsko'], ['nau', 'Nauka'], ['lud', 'Ludzie']].map(([k, n]) => s(n, w('Mało', oba(Kr.budzet[k][0])), w('Dużo', oba(Kr.budzet[k][2])))).join('') };
+    T.wyboryKraj = { g: 'Twój kraj', i: '🗳️', t: 'Wybory i żądania rządu', h: () => {
+      const W = Kr.wybory, Q = Kr.zadania;
+      return s('Wybory (tylko demokracje)', w('Co ile', `${W.co} tur`), w('Prowadzisz', M.PARTIE.kons.nazwa.toLowerCase().replace('partia konserwatywna', 'partię konserwatywną')), w('Pomaga', `wysokie poparcie, zadowolone grupy, kampania (+${W.kampania.ile} pkt, najwyżej ${W.kampania.max} razy w ostatnich ${W.kampania.tury} turach)`), w('Szkodzi', `niezadowoleni robotnicy i wieś; każda wygrana z rzędu −${W.zmeczenie} pkt`), w('Sondaż', `może się mylić o ${W.blad} pkt`))
+        + s('Gdy wygra inna partia', p('Rządzisz dalej, ale nowa partia zmienia kraj i stawia żądania.'), ['cl', 'sl', 'sp'].map(k => w(M.PARTIE[k].nazwa, oba(M.PARTIE[k]))).join(''))
+        + s('Żądania', w('Czas', `${tur(Q.czas)}`), w('Spełnione', `poparcie +${l(Q.nagroda * 5)}%`), w('Niespełnione', `strajk: ${pr(Q.budynki)} firm i fabryk stoi ${tur(Q.strajk)}, poparcie ${l(Q.poparcie * 5)}%, a następne żądanie jest trudniejsze`));
+    } };
+    T.szkoly = { g: 'Twój kraj', i: '🏫', t: 'Szkoły, licea i uczelnie', h: () => {
+      const S = Kr.szkoly;
+      return s('Budowa', w('Szkoła', 'jedna w każdym mieście'), w('Liceum', 'w mieście, w którym stoi szkoła'), w('Uczelnia', 'jedna w każdym mieście'))
+        + s('Każda szkoła / każde liceum na poziomie 2', w('Uczelnie w całym kraju', `+${pr(S.uczelnia.szkola)} / +${pr(S.uczelnia.liceum)} (razem najwyżej +${pr(S.uczelniaMax)})`), w('Poparcie', `+${l(S.poparcie.szkola * 5)}% / +${l(S.poparcie.liceum * 5)}% (razem najwyżej +${l(S.poparcieMax * 5)}%)`), w('PKB co turę', `+${M.liczba(S.pkb.szkola * 100, 2)}% / +${M.liczba(S.pkb.liceum * 100, 2)}% (razem najwyżej +${pr(S.pkbMax)})`), w('Nowi naukowcy', '+400 / +600 na turę'));
+    } };
+
     T.dzialy = { g: 'Gospodarka', i: '🏛️', t: 'Działy państwa', h: () =>
       s('Działy rosną same, nie za pieniądze', tab(['Dział', 'Co daje', 'Jak rośnie'], Object.entries(M.DZIALY).map(([, D]) => [`${D.ikona} <b>${esc(D.nazwa)}</b>`, esc(D.opis), esc(D.jak || '')]))) };
     T.podatki = { g: 'Gospodarka', i: '💵', t: 'PKB i podatki', h: () => {

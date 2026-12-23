@@ -14,7 +14,7 @@ const ARG_BLOK = process.argv.find(a => a.startsWith('blok=')), BLOK = ARG_BLOK 
 if (BLOK === null && !process.argv.includes('po-kolei')) {
   // blok=-1: proces niczego nie sprawdza, tylko liczy części
   const ile = Number(require('child_process').execFileSync(process.execPath, [__filename, 'blok=-1', ...process.argv.slice(2)]).toString().match(/CZESCI (\d+)/)[1]);
-  const naraz = Math.max(1, Math.min(6, Math.floor(require('os').cpus().length / 2))), wyniki = [], dalej = process.argv.slice(2);
+  const naraz = Number((process.argv.find(a => a.startsWith('naraz=')) || '').slice(6)) || Math.max(1, Math.min(6, Math.floor(require('os').cpus().length / 2))), wyniki = [], dalej = process.argv.slice(2);
   let nastepna = 0, trwa = 0;
   // najdłuższe części startują pierwsze: według czasów z poprzedniego przebiegu (plik w folderze tymczasowym), a bez nich od końca pliku
   const plikCzasow = path.join(require('os').tmpdir(), `mocarstwa-czasy${dalej.includes('dlugi') ? '-dlugi' : ''}.json`);
@@ -44,7 +44,7 @@ if (BLOK === null && !process.argv.includes('po-kolei')) {
 const G = (...p) => path.join(__dirname, '..', ...p);
 globalThis.window = globalThis;
 require(G('scenariusze', '2026.js')); require(G('scenariusze', '1936.js')); require(G('scenariusze', 'bonusy-stale.js')); require(G('scenariusze', 'eksport.js')); require(G('scenariusze', 'zloza.js')); require(G('scenariusze', 'ksztalty.js')); require(G('scenariusze', 'miasta.js'));
-const M = require(G('js', 'logika.js')); for (const p of ['wplywy', 'wplywy-kraje', 'wplywy-gospodarka', 'wplywy-polityka', 'wplywy-wojsko', 'wplywy-swiat', 'bronie', 'apokalipsa', 'zwyciestwo', 'drogi', 'start']) require(G('js', p + '.js')); require(G('js', 'ai.js')); require(G('js', 'ai-wplywy.js'));
+const M = require(G('js', 'logika.js')); for (const p of ['wplywy', 'wplywy-kraje', 'wplywy-gospodarka', 'wplywy-polityka', 'wplywy-wojsko', 'wplywy-swiat', 'bronie', 'apokalipsa', 'zwyciestwo', 'drogi', 'start', 'kraj']) require(G('js', p + '.js')); require(G('js', 'ai.js')); require(G('js', 'ai-wplywy.js'));
 const DLUGI = process.argv.includes('dlugi');
 // pokój na start (wojny dopiero od tury 4): testy pojedynczych zasad wypowiadają wojny w 1. turze, więc zasada jest wyłączona;
 // sprawdza ją sekcja 5, a partie komputerów (sekcja 7 i dalej) grają już z nią
@@ -84,6 +84,13 @@ function usterki(stan) {
   for (const b of M.bloki(stan)) if (!b.moc.length || !b.moc.includes(b.zal) || b.moc.some(n => M.bloki(stan).filter(x => x.moc.includes(n)).length > 1)) u.push('zły blok ' + JSON.stringify(b));
   for (const x of M.kryzysy(stan)) if (!stan.narody[x.k].zyje || ![x.a, x.b].includes(x.ruch) || !(x.st >= 0 && x.st < 3) || !stan.narody[x.a].zyje || !stan.narody[x.b].zyje) u.push('zły kryzys ' + JSON.stringify(x));
   for (const [n, N] of Object.entries(stan.narody)) if (N.wpA && !(N.wpA.ile >= 0 && Number.isInteger(N.wpA.ile))) u.push('licznik działań ' + n);
+  // polityka w kraju: ustrój, stawki, ustawy (najwyżej 3, bez wykluczających się), nastroje 0–100, partia u władzy tylko w demokracji
+  for (const [n, N] of Object.entries(stan.narody)) if (N.kr) {
+    const k = N.kr, zla = (z, o) => { if (z) u.push('kraj ' + n + ': ' + o); };
+    zla(!N.zyje || !M.USTROJE[k.u], 'ustrój'); zla(![k.p, k.b.woj, k.b.nau, k.b.lud].every(x => [0, 1, 2].includes(x)), 'stawki'); zla(Object.values(k.gr).some(x => !(x >= 0 && x <= 100)), 'nastroje ' + JSON.stringify(k.gr));
+    zla(k.ust.length > M.ZASADY.kraj.ustawy.max || k.ust.some(x => !M.USTAWY[x.id] || (M.USTAWY[x.id].nie || []).some(y => k.ust.some(z => z.id === y))), 'ustawy ' + JSON.stringify(k.ust));
+    zla((k.u === 'demokracja') !== !!k.wyb || (k.u !== 'demokracja' && k.rz), 'wybory'); zla(k.zad && (!k.rz || !k.zad.w.length), 'żądanie'); zla(Object.values(N.mod || {}).some(x => !Number.isFinite(x)), 'skutki');
+  }
   if (new Set(stan.kontrakty.map(k => k.id)).size !== stan.kontrakty.length) u.push('powtórzone numery kontraktów');
   for (const w of stan.wojny) for (const k of ['a', 'b']) if (w['p' + k] && !M.POSTAWY[w['p' + k]]) u.push('zła postawa ' + JSON.stringify(w));
   for (const o of stan.umocnienia) if (!M.UMOCNIENIA[o.typ] || !stan.narody[o.kto] || !stan.narody[o.kto].zyje || !stan.t[o.t] || !Array.isArray(o.p) || !o.p.every(Number.isFinite) || !(o.za === undefined || (Number.isInteger(o.za) && o.za >= 1))) u.push('zła fortyfikacja ' + JSON.stringify(o));
@@ -269,7 +276,7 @@ if (czesc()) {
     for (const [d, D] of Object.entries(M.DODATKI_KART)) {
       const g = M.nowaGra({ scenariusz: '2026', gracze: ['POL'], ziarno: 7 }), N = g.narody.POL; N.zestawy[0] = { b: {}, typ: 'mieszana', ukryty: true, dod: [d] };
       const sk = N.skarb, sur = Object.assign({}, N.sur), ob = N.obiekty.length; M.akcja(g, 'POL', { typ: 'wybierzZestaw', i: 0 });
-      const dziala = blisko(N.skarb - sk, D.kasa || 0) && Object.entries(D.sur || {}).every(([s, q]) => N.sur[s] === sur[s] + q) && (D.bud ? N.obiekty.length === ob + 1 && N.obiekty[ob].typ === D.bud[0] && N.obiekty[ob].poz === D.bud[1] : N.obiekty.length === ob) && (D.perk ? M.perk(N, D.perk[0]) === D.perk[1] : !Object.keys(N.perki).length);
+      const dziala = blisko(N.skarb - sk, D.kasa || 0) && Object.entries(D.sur || {}).every(([s, q]) => N.sur[s] === sur[s] + q) && (D.bud ? N.obiekty.length === ob + 1 && N.obiekty[ob].typ === D.bud[0] && N.obiekty[ob].poz === D.bud[1] : N.obiekty.length === ob) && (D.perk ? N.perki[D.perk[0]] === D.perk[1] && blisko(M.perk(N, D.perk[0]), D.perk[1] + ((N.mod || {})[D.perk[0]] || 0), 1e-9) : !Object.keys(N.perki).length);
       if (!dziala || !spojny(g)) zle = d;
     }
     ok('każdy dodatek daje to, co opisuje: pieniądze, surowce, gotowy budynek, stały efekt' + (zle ? ' – ' + zle : ''), !zle); }
@@ -697,7 +704,7 @@ naglowek('4a. Małe budynki');
 if (czesc()) {
   const s = gra('POL'), N = s.narody.POL; bogaty(s, 'POL');
   const male = Object.keys(M.BUDYNKI).filter(t => M.BUDYNKI[t].maly), duze = Object.keys(M.BUDYNKI).filter(t => !M.BUDYNKI[t].maly);
-  ok(`${male.length} małych budynków obok ${duze.length} dużych (w tym 8 fabryk zbrojeniowych i 3 centra szkoleń)`, male.length === 7 && duze.length === 20 && duze.filter(t => M.BUDYNKI[t].fabryka).length === 8 && ['akademia', 'szkolaKW', 'centrum'].every(t => M.BUDYNKI[t] && M.BUDYNKI[t].coTure) && !M.BUDYNKI.konsulat);
+  ok(`${male.length} małych budynków obok ${duze.length} dużych (w tym 8 fabryk zbrojeniowych i 3 centra szkoleń)`, male.length === 9 && duze.length === 20 && duze.filter(t => M.BUDYNKI[t].fabryka).length === 8 && ['akademia', 'szkolaKW', 'centrum'].every(t => M.BUDYNKI[t] && M.BUDYNKI[t].coTure) && !M.BUDYNKI.konsulat);
   ok('każdy mały budynek jest tańszy od najtańszego dużego i powstaje w 1 turę', male.every(t => M.BUDYNKI[t].koszt < Math.min(...duze.map(d => M.BUDYNKI[d].koszt)) && M.kosztBudowy(s, 'POL', t, 'budowa').tury === 1));
   ok('małych budynków nie odkupuje się od inwestorów', M.kosztBudowy(s, 'POL', 'uczelnia', 'kupno') === null && !M.akcja(s, 'POL', { typ: 'buduj', budynek: 'uczelnia', tryb: 'kupno' }).ok);
   const pkb0 = M.podatki(s, 'POL').podstawa, poj0 = M.pojemnosc(s, 'POL'), pot0 = M.potega(s, 'POL'), pb0 = M.punktyBudynkow(s, 'POL'), war0 = N.bud.warsztat;
@@ -713,7 +720,7 @@ if (czesc()) {
   // w trakcie tury świata dyplomację i naukę mogą zmienić także wydarzenia losowe i cudze operacje – dlatego sprawdzamy na kilku kopiach z różnym losem
   const przyrost = [1, 2, 3, 4, 5, 6].map(zn => { const k = JSON.parse(JSON.stringify(s)), K = k.narody.POL; k.los = zn * 4099; M.akcja(k, 'POL', { typ: 'koniecTury' }); M.dalej(k); return [K.d.wywiadZ + (K.ul.wywiadZ || 0) - w0, K.d.technologia + (K.ul.technologia || 0) - t0]; });
   M.akcja(s, 'POL', { typ: 'koniecTury' }); M.dalej(s);
-  ok('nowy ośrodek wywiadu i uczelnia co turę dodają 6/100 kroku (6 agentów, 600 naukowców)', przyrost.filter(x => blisko(x[0], 0.1 * P1, 0.001)).length >= 3 && przyrost.filter(x => blisko(x[1], 0.1 * P1, 0.001)).length >= 3);
+  ok('nowy ośrodek wywiadu i uczelnia co turę dodają 6/100 kroku (6 agentów, 600 naukowców; demokracja: +10% naukowców)', M.perk(N, 'nauka') === 0.1 && przyrost.filter(x => blisko(x[0], 0.1 * P1, 0.001)).length >= 3 && przyrost.filter(x => blisko(x[1], 0.1 * P1 * 1.1, 0.001)).length >= 3);
   // mała kopalnia
   let m = gra('POL'), K = m.narody.POL; bogaty(m, 'POL', 5000, 10);
   ok('mała kopalnia wymaga wyboru surowca', !M.akcja(m, 'POL', { typ: 'buduj', budynek: 'szyb', tryb: 'budowa' }).ok);
@@ -2179,7 +2186,8 @@ if (czesc()) {
   s = czysta(); { const w0 = M.udzialyWydobycia(s, 'POL'), k = 'KAZ'; ok('udziały w wydobyciu: osiem surowców, każdy 0–100%', w0.length === 8 && w0.every(x => x.u >= 0 && x.u <= 1)); WP.kraj(s, k).u = { POL: 60 }; M.swiatOdNowa(s); const suma = l => l.reduce((a, x) => a + x.u, 0); ok('kraj w strefie dokłada swoje wydobycie', suma(M.udzialyWydobycia(s, 'POL')) > suma(w0));
     s.zw.wyl = { hegemon: 1 }; const kr = ['KAZ', 'NAM', 'COD', 'MMR', 'MYS', 'CUB', 'PHL', 'ZMB'].filter(x => s.narody[x]); for (let i = 0; i < Q.monopol.tury; i++) { ok(`Monopol: tura ${i + 1} z ${Q.monopol.tury} – jeszcze bez wygranej`, !s.koniec); for (const x of kr) WP.kraj(s, x).u = { POL: 60 }; runda(s); } ok('Monopol: połowa wydobycia trzech surowców przez 5 tur wygrywa', s.koniec && s.koniec.powod === 'monopol' && M.udzialyWydobycia(s, 'POL')[2].u >= 0.5); }
   // Bankier
-  s = czysta(); { const m = moc(s); for (const x of m) ustawRelacje(s, 'POL', x, 20); const x = m[0], c = M.kwotaKredytu(s, x), a0 = s.narody.POL.skarb, b0 = s.narody[x].skarb, w = akc(s, { typ: 'kredyt', cel: x }); ok('kredyt: pieniądze przechodzą, dług z odsetkami', w.ok && w.zgoda && blisko(s.narody.POL.skarb, a0 - c, 0.11) && blisko(s.narody[x].skarb, b0 + c, 0.11) && blisko(M.dlugi(s, x)[0].ile, c * (1 + Q.bankier.odsetki), 0.11) && !akc(s, { typ: 'kredyt', cel: x }).ok);
+  s = czysta(); { const m = moc(s); for (const x of m) ustawRelacje(s, 'POL', x, 20); const x = m[0]; for (const N of Object.values(s.narody)) if (N.kr && N.kr.wyb) N.kr.wyb = 999;   // bez wyborów: nowy rząd zmienia relacje
+    const c = M.kwotaKredytu(s, x), a0 = s.narody.POL.skarb, b0 = s.narody[x].skarb, w = akc(s, { typ: 'kredyt', cel: x }); ok('kredyt: pieniądze przechodzą, dług z odsetkami', w.ok && w.zgoda && blisko(s.narody.POL.skarb, a0 - c, 0.11) && blisko(s.narody[x].skarb, b0 + c, 0.11) && blisko(M.dlugi(s, x)[0].ile, c * (1 + Q.bankier.odsetki), 0.11) && !akc(s, { typ: 'kredyt', cel: x }).ok);
     const p1 = s.narody.POL.skarb; s.narody[x].skarb = 1000; tura(s, x); ok('dłużnik co turę płaci ratę', s.narody.POL.skarb > p1 && M.dlugi(s, x)[0].ile < c * 1.25); s.narody[x].skarb = 0; const d1 = M.dlugi(s, x)[0].ile; tura(s, x); ok('bez pieniędzy rata czeka, relacje się psują', M.dlugi(s, x)[0].ile === d1 && M.relacja(s, 'POL', x) < 25);
     const k = kopia(s); for (const f of M.haki.wojna) f(k, 'POL', x); ok('wojna kasuje kredyt', !M.dlugi(k, x).length); { const q = kopia(s); q.narody[x].skarb = 1000; let i = 0; while (M.dlugi(q, x).length && i++ < 40) { q.narody[x].skarb = 1000; tura(q, x); } ok('kredyt spłaca się do końca', i > 5 && i <= Q.bankier.czas + 1 && spojny(q)); }
     naTure(s, 'DEU'); s.kredyty.push({ id: 987, od: 'POL', dla: 'DEU', ile: 50, rata: 5 }); ok('gracz może spłacić dług przed czasem', akc(s, { typ: 'kredyt', co: 'splac', id: 987 }, 'DEU').ok && !M.dlugi(s, 'DEU').length && !akc(s, { typ: 'kredyt', co: 'splac', id: 987 }, 'DEU').ok); naTure(s, 'POL');
@@ -2253,6 +2261,71 @@ if (czesc()) {
   u.runda = 2; ok('w następnej turze czeka nowy krok', !M.krokSamouczka(u, 'POL').czeka);
   ok('samouczek i tryb prosty da się wyłączyć', M.akcja(u, 'POL', { typ: 'samouczek', co: 'odkryj' }).ok && M.widacPrzycisk(u, 'POL', 'arsenal') && M.akcja(u, 'POL', { typ: 'samouczek', co: 'koniec' }).ok && !M.krokSamouczka(u, 'POL') && !M.krokSamouczka(s, 'POL'));
   ok('każda porada ma tekst i okno', M.porady(s, 'POL').every(x => x.t && x.okno && Number.isFinite(x.w)));
+}
+
+// ---------------------------------------------------------------------------
+naglowek('5s. Twój kraj: ustrój, budżet, ustawy, ministrowie, grupy, wybory (rozwój, partia 2)');
+if (czesc()) {
+  const K = M.ZASADY.kraj, s = gra('POL', 7), N = s.narody.POL, kr = N.kr, a = x => M.akcja(s, 'POL', Object.assign({ typ: 'kraj' }, x)); bogaty(s, 'POL', 3000, 30);
+  ok('każde mocarstwo ma swój ustrój, a małe kraje nie mają polityki', kr.u === 'demokracja' && s.narody.CHN.kr.u === 'dyktatura' && s.narody.SAU.kr.u === 'monarchia' && !s.narody.SVK.kr && kr.wyb === 10 && !s.narody.CHN.kr.wyb && M.scen(s).grywalne.every(n => s.narody[n].kr));
+  const t0 = M.podatki(s, 'POL').netto, cel0 = M.celStabilnosci(s, 'POL').cel, w = a({ co: 'podatki', p: 2 }), t1 = M.podatki(s, 'POL').netto;
+  ok('wysokie podatki: więcej pieniędzy, niższe poparcie', w.ok && t1 > t0 * 1.08 && blisko(M.celStabilnosci(s, 'POL').cel, Math.max(M.ZASADY.minStabilnosc, cel0 - 1.5), 0.02) && M.celGrupy(s, 'POL', 'biz') < 50);
+  ok('stawkę zmienia się raz na 3 tury', !a({ co: 'podatki', p: 0 }).ok && !a({ co: 'podatki', p: 5 }).ok && (s.runda += 3, a({ co: 'podatki', p: 0 }).ok) && M.podatki(s, 'POL').netto < t0);
+  s.runda += 3; a({ co: 'podatki', p: 1 });
+  const sila0 = M.silaWojska(s, 'POL'); a({ co: 'budzet', dz: 'woj', p: 2 }); ok('więcej pieniędzy na wojsko: siła +8%, podatki mniejsze', blisko(M.silaWojska(s, 'POL') / sila0, 1.08, 0.001) && M.podatki(s, 'POL').netto < t0);
+  s.runda += 3; a({ co: 'budzet', dz: 'woj', p: 1 });
+  // ustawy
+  const c0 = N.skarb, u1 = a({ co: 'ustawa', id: 'pobor' });
+  ok('ustawa kosztuje i działa od razu (pobór: tańsi żołnierze)', u1.ok && blisko(c0 - N.skarb, 6, 0.8) && M.cenaSprzetu(s, 'POL', 'piechota') < M.SPRZET.piechota.cena * 0.8);
+  ok('jedna ustawa na turę, wykluczające się nie przejdą, cenzury w demokracji nie ma', !a({ co: 'ustawa', id: 'zdrowie' }).ok && (s.runda++, !a({ co: 'ustawa', id: 'zawodowa' }).ok) && !a({ co: 'ustawa', id: 'cenzura' }).ok && !a({ co: 'ustawa', id: 'xx' }).ok && a({ co: 'ustawa', id: 'zdrowie' }).ok);
+  s.runda++; a({ co: 'ustawa', id: 'antykor' }); s.runda++;
+  ok('najwyżej trzy ustawy, uchylić można po 5 turach', kr.ust.length === 3 && !a({ co: 'ustawa', id: 'studia' }).ok && !a({ co: 'uchyl', id: 'antykor' }).ok && a({ co: 'uchyl', id: 'pobor' }).ok === (s.runda - kr.ust[0].od >= 5));
+  s.runda += 5; ok('po czasie uchylenie działa i wraca dawna cena', (kr.ust.some(x => x.id === 'pobor') ? a({ co: 'uchyl', id: 'pobor' }).ok : true) && M.cenaSprzetu(s, 'POL', 'piechota') > M.SPRZET.piechota.cena * 0.6 && !(N.mod.rekrut));
+  // ministrowie
+  kr.kand.fin = [{ z: 'poborca', c: 'zwykly' }, { z: 'bankier', c: 'chciwy' }]; const p0 = M.podatki(s, 'POL').netto, f0 = M.kosztBudowy(s, 'POL', 'firma', 'budowa').pieniadze;
+  ok('minister finansów podnosi podatki', a({ co: 'minister', r: 'fin', i: 0 }).ok && M.podatki(s, 'POL').netto > p0 && kr.kand.fin.length === 1);
+  ok('nowy zastępuje starego (bankier: wszystko taniej)', a({ co: 'minister', r: 'fin', i: 0 }).ok && blisko(M.podatki(s, 'POL').netto, p0, 0.11) && M.kosztBudowy(s, 'POL', 'firma', 'budowa').pieniadze < f0 && N.mod.korupcja > M.USTAWY.antykor.mod.korupcja);
+  ok('odwołanie zdejmuje skutki, zły kandydat jest odrzucany', a({ co: 'dymisja', r: 'fin' }).ok && !a({ co: 'dymisja', r: 'fin' }).ok && !a({ co: 'minister', r: 'fin', i: 7 }).ok && !a({ co: 'minister', r: 'xx', i: 0 }).ok && M.kosztBudowy(s, 'POL', 'firma', 'budowa').pieniadze === f0);
+  // grupy
+  ok('spotkanie z grupą: +10, raz na turę', a({ co: 'gest', g: 'rob' }).ok && kr.gr.rob === 60 && !a({ co: 'gest', g: 'wie' }).ok && !a({ co: 'gest', g: 'xx' }).ok);
+  const sW = M.silaWojska(s, 'POL'); kr.gr.woj = 80; M.przeliczKraj(s, 'POL'); const sD = M.silaWojska(s, 'POL'); kr.gr.woj = 20; M.przeliczKraj(s, 'POL');
+  ok('zadowolone wojsko walczy lepiej, niezadowolone gorzej', sD > sW && M.silaWojska(s, 'POL') < sW); kr.gr.woj = 50; M.przeliczKraj(s, 'POL');
+  { const k = kopia(s); k.narody.POL.kr.gr.wie = 20; k.narody.POL.kr.wyb = k.runda + 9; const c = M.celGrupy(k, 'POL', 'wie'); k.runda++; poczatekTury(k, 'POL'); ok('nastroje zbliżają się do celu po najwyżej 6 punktów', blisko(k.narody.POL.kr.gr.wie, 20 + Math.min(6, c - 20), 0.6)); }
+  // komputer też prowadzi politykę
+  const g = M.nowaGra({ scenariusz: '1936', gracze: [], ziarno: 5 }); for (let i = 0; i < 6; i++) M.dalej(g, 1); const l = M.scen(g).grywalne.filter(n => g.narody[n].zyje).map(n => g.narody[n].kr);
+  ok('komputer powołuje ministrów i uchwala ustawy', l.filter(x => Object.keys(x.min).length >= 3).length > l.length * 0.7 && l.filter(x => x.ust.length >= 1).length > l.length * 0.7 && !usterki(g).length);
+}
+if (czesc()) {
+  const K = M.ZASADY.kraj, s = gra('POL', 7), N = s.narody.POL, kr = N.kr, a = x => M.akcja(s, 'POL', Object.assign({ typ: 'kraj' }, x)); bogaty(s, 'POL', 3000, 40);
+  const zPop = (q, v) => { q.narody.POL.d.stabilnosc = v; q.narody.POL.ul.stabilnosc = 0; q.narody.POL.stabBaza = v; };
+  zPop(s, 0); const so = M.sondazKraju(s, 'POL'); zPop(s, 4); const wys = M.sondazKraju(s, 'POL');
+  ok('sondaż: razem 100%, poparcie i grupy zmieniają wynik', blisko(Object.values(so).reduce((x, y) => x + y, 0), 100, 0.5) && wys.kons > so.kons + 10 && (kr.gr.rob = 10, M.sondazKraju(s, 'POL').sl > wys.sl)); kr.gr.rob = 50;
+  ok('kampania tylko tuż przed wyborami, najwyżej 3 razy', !a({ co: 'kampania' }).ok && (s.runda = 8, a({ co: 'kampania' }).ok) && a({ co: 'kampania' }).ok && a({ co: 'kampania' }).ok && !a({ co: 'kampania' }).ok && blisko(M.sondazKraju(s, 'POL').kons, Math.min(70, wys.kons + 9), 0.2));
+  { const k = kopia(s); zPop(k, 7); k.runda = 10; poczatekTury(k, 'POL'); ok('wybory: przy wysokim poparciu rządzisz dalej', k.narody.POL.kr.wynik.p === 'kons' && !k.narody.POL.kr.rz && k.narody.POL.kr.wyb === 20 && k.narody.POL.raport.some(x => /Wybory wygrywa Partia konserwatywna/.test(x))); }
+  const k = kopia(s), P = k.narody.POL, b = x => M.akcja(k, 'POL', Object.assign({ typ: 'kraj' }, x)); zPop(k, -5); P.kr.camp = 0; P.kr.gr.rob = 5; k.runda = 10; poczatekTury(k, 'POL');
+  ok('przy niskim poparciu wygrywa inna partia, a gra trwa dalej', !!P.kr.rz && P.kr.rz.p !== 'kons' && !k.koniec && M.PARTIE[P.kr.rz.p].mod && Object.keys(P.mod).length > 0 && k.dziennik.some(x => /Polska: wybory wygrywa/.test(x.tekst)));
+  // żądania
+  P.kr.rz = { p: 'cl', od: 10 }; P.kr.zadR = 11; P.kr.zadS = 1; k.runda = 11; zPop(k, 0); poczatekTury(k, 'POL');
+  ok('partia u władzy stawia żądanie z terminem', P.kr.zad && P.kr.zad.w.length === 1 && P.kr.zad.do === 15 && M.opisZadaniaRzadu(k, 'POL', P.kr.zad.w[0]).length > 5 && P.raport.some(x => /żąda/.test(x)));
+  P.kr.zad.w = [{ t: 'ustawa', id: 'placa' }, { t: 'budzet', dz: 'lud', p: 2 }]; b({ co: 'ustawa', id: 'placa' }); const pop = M.poparcieProc(P), wB = b({ co: 'budzet', dz: 'lud', p: 2 });
+  ok('spełnione żądanie znika od razu i daje poparcie', !P.kr.zad && /Żądanie rządu spełnione/.test(wB.tekst) && M.poparcieProc(P) > pop);
+  P.kr.zad = { w: [{ t: 'bud', b: 'szpital', cel: 99 }], do: 11, st: 1 }; k.runda = 12; const przed = P.kr.zadS; poczatekTury(k, 'POL'); const stoi = P.obiekty.filter(o => o.stop >= 13).length;
+  ok('niespełnione: strajk, a następne żądanie trudniejsze', stoi >= 2 && P.kr.zadS === Math.min(3, przed + 1) && P.raport.some(x => /niespełnione: strajk/.test(x)));
+  ok('strajk kończy się po dwóch turach', (k.runda = 13, P.tura = 13, P.obiekty.some(o => M.nieDziala(P, o))) && (P.tura = 15, !P.obiekty.some(o => o.stop && M.nieDziala(P, o))));
+  for (const p of ['cl', 'sl', 'sp']) { P.kr.rz = { p, od: 1 }; const l = []; for (const f of M.ZADANIA_RZADU) f(k, 'POL', p, x => l.push(x)); ok(`${M.PARTIE[p].nazwa}: są żądania i każde ma opis`, l.length >= 4 && l.every(x => M.opisZadaniaRzadu(k, 'POL', x) && typeof M.spelnione(k, 'POL', x) === 'boolean')); }
+  // przewrót
+  const d = gra('CHN', 7), C = d.narody.CHN; C.d.stabilnosc = -4; d.runda = 8; C.skarb = 100; C.kr.min = { fin: { z: 'bankier', c: 'zwykly', od: 1 }, obr: { z: 'general', c: 'zwykly', od: 1 }, wew: { z: 'lowca', c: 'zwykly', od: 1 } };
+  ok('dyktatura przy niskim poparciu: grozi bunt, demokracji nie', M.ryzykoPrzewrotu(d, 'CHN') > 0.05 && M.ryzykoPrzewrotu(k, 'POL') === 0 && !M.akcja(d, 'CHN', { typ: 'kraj', co: 'kampania' }).ok);
+  const sz = K.przewrot.szansa; K.przewrot.szansa = 1; const ust = C.kr.u; C.stabBaza = -4; poczatekTury(d, 'CHN'); K.przewrot.szansa = sz;
+  ok('bunt: strata pieniędzy i dwóch ministrów, gra trwa, potem spokój', C.raport.some(x => /Bunt! Strata/.test(x)) && Object.keys(C.kr.min).length === 1 && C.zyje && M.ryzykoPrzewrotu(d, 'CHN') === 0 && (C.kr.u === ust || (C.kr.u === 'demokracja' && C.kr.wyb > d.runda)));
+  // szkoły
+  const e = gra('POL', 7), E = e.narody.POL; bogaty(e, 'POL', 3000, 60); const m = M.miasta(e, 'POL')[0].id, u0 = M.pkbBudynkow(e, 'POL');
+  ok('liceum dopiero w mieście ze szkołą, szkoła jedna w mieście', !M.akcja(e, 'POL', { typ: 'buduj', budynek: 'liceum', tryb: 'budowa', m }).ok && M.akcja(e, 'POL', { typ: 'buduj', budynek: 'szkola', tryb: 'budowa', m }).ok && !M.akcja(e, 'POL', { typ: 'buduj', budynek: 'szkola', tryb: 'budowa', m }).ok && M.akcja(e, 'POL', { typ: 'buduj', budynek: 'liceum', tryb: 'budowa', m }).ok);
+  e.runda++; poczatekTury(e, 'POL'); const gotowe = E.bud.szkola === 1 && E.bud.liceum === 1; e.runda++; poczatekTury(e, 'POL');
+  ok('szkoły: lepsze uczelnie, wyższe poparcie, PKB powoli rośnie', gotowe && M.premiaSzkol(e, 'POL') > 0.1 && E.wyk > 0 && E.wyk < 0.01 && M.celStabilnosci(e, 'POL').skladniki.some(x => x.opis === 'szkoły i licea' && x.v > 0) && u0 > 0);
+  // stary zapis bez polityki
+  const st = kopia(s); for (const X of Object.values(st.narody)) { delete X.kr; delete X.mod; delete X.bud.szkola; delete X.bud.liceum; } M.dostosujZapis(st); poczatekTury(st, 'POL');
+  ok('stary zapis dostaje ustrój, budżet i szkoły', st.narody.POL.kr && st.narody.POL.kr.wyb > st.runda && st.narody.POL.bud.szkola === 0 && !usterki(st).length);
 }
 
 // ---------------------------------------------------------------------------
@@ -2335,6 +2408,7 @@ naglowek('8. Losowe klikanie – trzech graczy robi przypadkowe (także bezsenso
       { typ: 'nagroda', i: los([0, 1, 9]), w: los(((stan.narody[n].nag || [])[0] || { opcje: ['xx'] }).opcje) }, { typ: 'program' }, { typ: 'sabotazProgramu', cel }, { typ: 'wybory', co: los(['kandyduj', 'obietnice', 'glos', 'xx']), na: los([cel, 'przeciw']) },
       { typ: 'apokalipsa', co: los(['start', 'schron', 'zaklady', 'dane', 'inspektorzy', 'xx'].concat(rnd() < 0.1 ? 'porzuc' : [])) }, { typ: 'rozbroj', cel: los(M.znaneApokalipsy(stan, n)) || cel, jak: los(['sabotaz', 'nalot', 'szukaj', 'xx']) },
       { typ: 'automat', co: los(['kontrakty', 'zapas', 'xx']), wl: true, s: sur, tury: los([0, 2, 4, 6, 3]) }, { typ: 'rozbudujHurt', co: los(['firma', 'wszystko', 'xx']), ile: los([1, 3, undefined, NaN]) }, { typ: 'samouczek', co: los(['zobacz', 'odkryj', 'koniec', 'xx']) },
+      { typ: 'kraj', co: los(['podatki', 'budzet', 'xx']), p: los([0, 1, 2, 3, NaN]), dz: los(['woj', 'nau', 'lud', 'xx']) }, { typ: 'kraj', co: los(['ustawa', 'uchyl']), id: los(Object.keys(M.USTAWY).concat('xx')) }, { typ: 'kraj', co: los(['minister', 'dymisja']), r: los(['fin', 'obr', 'zag', 'wew', 'xx']), i: los([0, 1, 2, 9]) }, { typ: 'kraj', co: los(['kampania', 'gest']), g: los(['woj', 'biz', 'rob', 'wie', 'xx']) },
       { typ: 'bron', co: los(Object.keys(M.BRONIE).concat(Object.keys(M.OBRONA), 'rakiety', 'xx')) }, { typ: 'uderzenie', co: los(Object.keys(M.BRONIE).concat('xx')), cel: wrog.length ? los(wrog) : cel, miejsce: rnd() < 0.5 ? 'front' : String((los(M.miasta(stan, wrog.length ? los(wrog) : cel)) || {}).id) }, { typ: 'uderzenie', co: 'chem', cel: wrog[0], gdzie: los(['front', 'miasto', 'xx']) }, { typ: 'szantaz', cel, co: los(Object.keys(M.BRONIE)), zada: los(['kasa', 'kraj', 'pokoj', 'xx']), k: los(M.maleKraje(stan)) },
       { typ: 'glosuj', g: los(['za', 'przeciw', 'xx']) }, { typ: 'blok', co: los(['zaloz', 'opusc', 'zapros', 'xx']), cel }, { typ: 'podzial', cel: los(zywe), moj: los(M.maleKraje(stan)), twoj: los(M.maleKraje(stan)) }, { typ: 'prestiz', co: los(['wystawa', 'igrzyska', 'kosmos', 'xx']) },
       { typ: 'kryzysRuch', id: (los(M.kryzysy(stan)) || {}).id, co: los(['ustap', 'podbij', 'xx']) }, { typ: 'wymiana', cel, oddaje: los(M.krajeZWplywem(stan, n)), chce: los(M.maleKraje(stan)) }, { typ: 'wplyw', co: los(['minister', 'referendum']), cel: los(M.krajeZWplywem(stan, n)) || cel, m: los(['fin', 'obr', 'zag', 'zas']), o: los(['baza', 'sojusz', 'waluta']) },

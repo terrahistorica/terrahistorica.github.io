@@ -125,7 +125,7 @@ button { transition: background-color .15s, border-color .15s, color .15s; }
   left: 50%; transform: translateX(-50%); bottom: var(--dol); padding: 5px;
   border: 1px solid var(--metal); border-radius: 12px; background: linear-gradient(#192d41, #0b1826);
 }
-#rozkazy button { position: relative; flex-direction: column; font-size: 13px; font-weight: 600; gap: 5px; width: clamp(88px,7vw,114px); padding: 7px 4px; }
+#rozkazy button { position: relative; flex-direction: column; font-size: 13px; font-weight: 600; gap: 5px; width: clamp(80px,6.2vw,108px); padding: 7px 4px; }
 #rozkazy .ik-ui { width: 25px; height: 25px; }
 #rozkazy button + button::before { content: ''; position: absolute; left: -1px; top: 14%; bottom: 14%; width: 1px; background: #ffffff19; }
 #rozkazy b { position: absolute; top: 0; right: 12px; border-radius: 50%; min-width: 18px; background: #99372c; color: white; }
@@ -437,6 +437,7 @@ body:not(:has(#okno)) .komunikaty { bottom: max(106px, var(--dol)); }
 .tlo-okna.tlo-menu .menu-start a { margin-top: 10px; }
 
 /* Mniejsze monitory i urządzenia dotykowe */
+@media (max-width: 1880px) { .legenda [data-co=podklad] span, .legenda [data-co=obiekty] span { display: none; } }   /* miejsce na dolny pasek z ośmioma przyciskami */
 @media (max-width: 1200px) {
   :root { --odstep: 10px; }
   .metryki > * { gap: 6px; }
@@ -1144,3 +1145,37 @@ kbd { display: inline-block; min-width: 24px; padding: 2px 6px; margin-right: 6p
 @media (max-width: 1200px) { .metryki button.stat { font-size: 14px; } }
 @media (max-width: 1100px), (max-height: 530px) { .doradca { bottom: calc(var(--dol) + 46px); width: min(292px, 100vw - 16px); } .dor-lista { max-height: 38vh; } }
 @media (max-width: 700px) { .metryki button.stat { font-size: 12px; padding: 0; } }
+
+/* ---- Okno „Kraj” ---- */
+.kr-skutki { display: flex; flex-wrap: wrap; gap: 3px 6px; font-size: 12px; }
+.kr-skutki > span { padding: 1px 7px; border-radius: 99px; background: #ffffff0d; }
+.kr-skutki .dobry { color: #9fe3b8; } .kr-skutki .zly { color: #f3a6a0; }
+.kr-grupy, .kr-karty { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 8px; }
+.kr-grupa, .kr-karta { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; padding: 10px 12px; border: 1px solid var(--border); border-radius: 12px; background: var(--panel-2); font-size: 13px; }
+.kr-grupa > button, .kr-karta > button { margin-top: auto; }
+.kr-grupa.zla { border-color: #a5483f; } .kr-grupa.dobra, .kr-karta.dziala { border-color: #3d7a55; }
+.kr-karta.slaba { opacity: .72; }
+.kr-karta.pusta { justify-content: center; align-items: center; color: var(--muted); border-style: dashed; background: none; min-height: 74px; }
+.kr-gora { display: flex; justify-content: space-between; width: 100%; gap: 8px; }
+.kr-pasek { position: relative; display: block; width: 100%; height: 8px; border-radius: 99px; background: #ffffff1c; overflow: hidden; }
+.kr-pasek > span { display: block; height: 100%; border-radius: 99px; background: var(--zloty); }
+.kr-pasek > i { position: absolute; top: 0; bottom: 0; width: 2px; background: #0b1622; }
+.kr-grupa.zla .kr-pasek > span { background: #d9695f; } .kr-grupa.dobra .kr-pasek > span { background: #5fb883; }
+.kr-lista { display: grid; gap: 2px; flex: 1 1 220px; }
+.kr-partia { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; }
+.kr-skladniki { display: grid; gap: 4px; font-size: 13px; }
+.kr-skladniki > div { display: grid; grid-template-columns: minmax(0, 210px) minmax(0, 1fr); gap: 10px; align-items: baseline; }
+.kr-razem { border-top: 1px solid var(--border); padding-top: 6px; font-weight: 700; }
+.kr-poziomy { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.kr-poziomy button { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; text-align: left; white-space: normal; padding: 9px 11px; }
+.kr-poziomy button.wybrany { border-color: var(--zloty); background: #d9a85a22; opacity: 1; }
+.kr-sondaz { display: grid; gap: 6px; font-size: 13px; }
+.kr-sondaz > div { display: grid; grid-template-columns: minmax(0, 190px) minmax(0, 1fr) 52px; gap: 10px; align-items: center; }
+.kr-sondaz b { text-align: right; }
+.kr-slup { display: block; height: 14px; border-radius: 4px; background: #ffffff12; overflow: hidden; }
+.kr-slup > span { display: block; height: 100%; border-radius: 0 4px 4px 0; }
+@media (max-width: 620px) {
+  .kr-poziomy { grid-template-columns: minmax(0, 1fr); } .kr-poziomy button { flex-direction: row; flex-wrap: wrap; }
+  .kr-skladniki > div { grid-template-columns: minmax(0, 1fr); gap: 2px; } .kr-sondaz > div { grid-template-columns: minmax(0, 130px) minmax(0, 1fr) 46px; }
+  .kr-grupy, .kr-karty { grid-template-columns: minmax(0, 1fr); }
+}

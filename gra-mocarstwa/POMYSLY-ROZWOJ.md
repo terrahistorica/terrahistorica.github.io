@@ -102,7 +102,7 @@ Użytkownik zaakceptował wszystkie 50 pomysłów i dodał poziomy trudności. P
 
 ## Partie
 1. ✅ Start i wygoda (1–13, 52).
-2. Twój kraj (14–20, 51).
+2. ✅ Twój kraj (14–20, 51).
 3. Gospodarka (21–26).
 4. Wojna (27–33, 53, 54).
 5. Nauka (34–37).
@@ -119,3 +119,15 @@ Użytkownik zaakceptował wszystkie 50 pomysłów i dodał poziomy trudności. P
 - Cofnąć można do 8 ruchów w tej samej turze. Ruchu z losowaniem i końca tury nie da się cofnąć.
 - W przeglądarce mieści się 12 zapisów. Zapis do pliku zostaje.
 - Automaty kupują surowce tylko wtedy, gdy cena nie jest wyższa niż 120% zwykłej.
+
+**Partia 2**
+- Ustrój mają tylko mocarstwa. Monarchie z rządem z wyborów (np. Wielka Brytania, Hiszpania, Japonia w 2026) liczą się jako demokracje.
+- 1936: jako dyktatury ustawione są ZSRR, Niemcy, Włochy, Polska, Turcja, Chiny, Brazylia i Austria; jako monarchie Japonia, Iran, Arabia Saudyjska i Egipt.
+- Podatki niskie / wysokie to −15% / +15% podatków oraz +6% / −7,5% poparcia. Każdą pozycję budżetu można zmienić raz na 3 tury.
+- Ustawa kosztuje 60 mln $, uchylenie 30 mln $ (najwcześniej po 5 turach). Jedna zmiana na turę.
+- Ministrowie kosztują od 36 do 78 mln $. Kandydaci zmieniają się co 8 tur. Mają zawód i czasem wadę albo zaletę, bez nazwisk.
+- Wybory: przy 50% poparcia szanse są mniej więcej równe. Każda wygrana z rzędu zabiera 6 punktów (najwyżej 18), żeby nie wygrywać bez końca. Sondaż myli się o najwyżej 8 punktów. Kampania to +3 punkty, najwyżej 3 razy.
+- Żądanie ma 4 tury. Za niespełnione stoi 30% firm i fabryk przez 2 tury i spada poparcie o 5%.
+- Przewrót (dyktatura, monarchia) grozi od tury 6 przy poparciu 40% i mniej albo wojsku poniżej 30.
+- Gracz nie zmienia sam ustroju. Zmienić go może tylko przewrót.
+- Liceum stawia się w mieście, w którym jest szkoła. Uczelnia nie wymaga liceum, ale szkoły i licea ją wzmacniają (razem najwyżej dwa razy). Wykształcenie podnosi PKB najwyżej o 15%.

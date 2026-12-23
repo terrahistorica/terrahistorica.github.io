@@ -105,6 +105,9 @@
     sklad:         { nazwa: 'Skład surowców', ikona: '🛢️', maly: true, efekt: m => `magazyny mieszczą o ${lb(5 * m)} tys. t surowców masowych i ${lb(50 * m)} kg cennych więcej`, koszt: 6, sur: { zelazo: 2 }, tury: 1, wzrost: 0.1, max: 5, pojemnosc: 5 },
     // maxMiasto = najwyżej tyle w jednym mieście (zamiast limitu na całe państwo)
     uczelnia:      { nazwa: 'Uczelnia techniczna', ikona: '🎓', maly: true, efekt: m => `co turę +${lb(1000 * m)} naukowców`, koszt: 12, sur: { gaz: 2 }, tury: 1, maxMiasto: 1, coTure: { technologia: 0.1 } },
+    // szkoły i licea (ZASADY.kraj.szkoly): uczelnie pracują lepiej, PKB powoli rośnie, wyższe poparcie i lepsi żołnierze; wymaga = budynek, który musi stać w tym samym mieście
+    szkola:        { nazwa: 'Szkoła', ikona: '🏫', maly: true, efekt: m => `co turę +${lb(400 * m)} naukowców; uczelnie w kraju +${lb(10 * m)}%, poparcie +${lb(0.4 * m)}%, PKB powoli rośnie`, koszt: 8, sur: { wegiel: 1 }, tury: 1, maxMiasto: 1, coTure: { technologia: 0.04 } },
+    liceum:        { nazwa: 'Liceum', ikona: '📚', maly: true, efekt: m => `co turę +${lb(600 * m)} naukowców; uczelnie w kraju +${lb(15 * m)}%, poparcie +${lb(0.6 * m)}%, PKB powoli rośnie`, koszt: 11, sur: { gaz: 1 }, tury: 1, maxMiasto: 1, wymaga: 'szkola', coTure: { technologia: 0.06 } },
     // szpital nie dodaje poparcia co turę, tylko podnosi poziom docelowy stabilności (ZASADY.stabilnosc.szpital) i przyrost ludności miasta
     szpital:       { nazwa: 'Szpital', ikona: '🏥', maly: true, efekt: m => `poziom docelowy poparcia +${lb(5 * m)}%; ludność miasta rośnie szybciej`, koszt: 10, sur: { wegiel: 2 }, tury: 1, maxMiasto: 1 },
     // ludność (ZASADY.miasta): osiedle = więcej miejsca dla mieszkańców i szybszy przyrost; automat = budynki miasta potrzebują mniej ludzi
@@ -245,6 +248,7 @@
       koszary: ['namiot', '#fb923c'], zaklPancerne: ['fabryka-czolgow', '#fb923c'], zaklArtylerii: ['dzialo', '#fb923c'], zaklRakietowe: ['rakieta', '#fb923c'],
       zaklSmiglowcow: ['smiglowiec', '#fb923c'], zaklPojazdow: ['ciezarowka', '#fb923c'], zaklLotnicze: ['fabryka-samolotow', '#fb923c'], stoczniaWoj: ['stocznia', '#fb923c'],
       uczelnia: ['nauka', '#c4b5fd'], szpital: ['szpital', '#f9a8d4'], osrodek: ['oko', '#cbd5e1'],
+      szkola: ['pioro', '#c4b5fd'], liceum: ['kultura', '#c4b5fd'],
       osiedle: ['miasto-panorama', '#86efac'], automat: ['fabryka-samochodow', '#c4b5fd'], recykling: ['zaklady-chemiczne', '#86efac'], akademia: ['lornetka', '#cbd5e1'], szkolaKW: ['klodka', '#cbd5e1'], centrum: ['pomysl', '#c4b5fd']
     },
     // wykryte w śledztwie: afera korupcyjna i obca siatka agentów (znak przy budynku); ambasada i konsulat w obcej stolicy
@@ -538,7 +542,7 @@
     },
     // pracownicy (tys. mieszkańców) każdego budynku; fabryka = każda fabryka zbrojeniowa (koszary to obozy poza miastami – bez pracowników)
     pracownicy: { firma: 100, warsztat: 40, kopalnia: 50, szyb: 20, elektrownia: 30, atomowa: 50, port: 60, uczelnia: 30, centrum: 50, laboratorium: 60, akademia: 30, szkolaKW: 30,
-                  szpital: 30, osrodek: 20, automat: 30, recykling: 40, osiedle: 0, magazyn: 20, sklad: 10, fabryka: 80 },
+                  szpital: 30, osrodek: 20, automat: 30, recykling: 40, szkola: 15, liceum: 20, osiedle: 0, magazyn: 20, sklad: 10, fabryka: 80 },
     // kolej: jedna sieć państwa z poziomami 1–4 (linie łączą miasta same); rozbudowa jak budynek o pełnej cenie „koszt” i „sur”;
     // dostawa = szansa na podwójną dostawę z kontraktu od sąsiada lądowego; mobilizacja = mnożnik siły (bez kolei nie ma mobilizacji); pkb = premia do PKB
     kolej: { start: 1, max: 4, koszt: 40, sur: { zelazo: 8 }, dostawa: [0, 0.04, 0.08, 0.12, 0.18], mobilizacja: [0, 1.15, 1.25, 1.3, 1.4], pkb: [0, 0.01, 0.02, 0.03, 0.05] },
@@ -817,7 +821,7 @@
     sprzet:    { nazwa: 'Kontrakt dla armii', ikona: '🛡️', karta: true, opis: 'sprzęt wojskowy tańszy' },
     wywiad:    { nazwa: 'Fundusz operacyjny', ikona: '🕵️', karta: true, opis: 'operacje tajne i zwiady tańsze' }
   };
-  const perk = (N, k) => (N.perki || {})[k] || 0;
+  const perk = (N, k) => ((N.perki || {})[k] || 0) + ((N.mod || {})[k] || 0);   // N.mod = skutki polityki w kraju (js/kraj.js)
   Z.perk = perk;
   // opis premii z liczbą, np. „Gorączka złota +30% – złoto sprzedajesz drożej…”
   Z.opisPremii = (k, v) => `${Z.PREMIE[k].nazwa} ${v < 0 ? '−' : '+'}${lb(Math.abs(v) * 100)}% – ${Z.PREMIE[k].opis}`;
@@ -1084,7 +1088,7 @@
     if (D.bud) dodajObiekt(stan, n, D.bud[0], D.bud[1], N.stolica);
     if (D.perk) dodajPerk(N, D.perk[0], D.perk[1]);
   }
-  function dodajPerk(N, k, v) { N.perki = N.perki || {}; N.perki[k] = Math.round((perk(N, k) + v) * 1000) / 1000; if (!N.perki[k]) delete N.perki[k]; }
+  function dodajPerk(N, k, v) { N.perki = N.perki || {}; N.perki[k] = Math.round(((N.perki[k] || 0) + v) * 1000) / 1000; if (!N.perki[k]) delete N.perki[k]; }
   // ---- Żetony zamiast karty: gra losuje zestaw bonusów (działy i premie specjalne razem), gracz rozdziela na nie żetony, a potem losują się wyniki ----
   Z.BONUSY_ZETONOW = () => Object.keys(Z.DZIALY).filter(d => !Z.DZIALY[d].minus).map(k => ({ k, dzial: true, nazwa: Z.DZIALY[k].nazwa }))
     .concat(Object.keys(Z.PREMIE).filter(k => Z.PREMIE[k].wartosci).map(k => ({ k, dzial: false, nazwa: Z.PREMIE[k].nazwa })));
@@ -1200,7 +1204,7 @@
       if (pm) for (const o of N.obiekty) if (o.m === m.id && !o.poza && Z.BUDYNKI[o.typ].pkb) p += pm * Z.pkbTypu(stan, n, o.typ) * mocObiektu(N, o);
       if (!m.okr) p += R.miasta.pkbLudnosci * m.lud / 100;
     }
-    p *= 1 + (R.kolej.pkb[Z.poziomKolei(N)] || 0) + (R.port.pkb[Z.poziomPortu(stan, n)] || 0);   // kolej i port: premia do PKB z budynków
+    p *= 1 + (R.kolej.pkb[Z.poziomKolei(N)] || 0) + (R.port.pkb[Z.poziomPortu(stan, n)] || 0) + (N.wyk || 0) + perk(N, 'pkb');   // kolej i port: premia do PKB z budynków; N.wyk = wykształcenie (szkoły i licea)
     const zysk = i => R.inwestycje.zyski[i.poz || 1] || 1;   // ulepszone firmy zagraniczne dają więcej obu stronom
     return p + Z.inwestycjeNarodu(stan, n).reduce((a, i) => a + zysk(i), 0) * R.inwestycje.pkb * (1 + perk(N, 'zagranica')) + Z.inwestycjeW(stan, n).reduce((a, i) => a + zysk(i), 0) * R.inwestycje.pkbGospodarza;
   };
@@ -1386,6 +1390,12 @@
     for (const x in stan.narody) if (x !== n && stan.narody[x].zyje && (stan.relacje[klucz(n, x)] || 0) >= prog) w.push(x);
     return w;
   };
+  // to samo, ale tylko liczba i najwyżej „max” (podatki liczy się bardzo często)
+  function iluPrzyjaciol(stan, n, max) {
+    let ile = 0; const prog = Z.ZASADY.przyjazn.prog;
+    for (const x in stan.narody) if (x !== n && stan.narody[x].zyje && (stan.relacje[klucz(n, x)] || 0) >= prog && ++ile >= max) break;
+    return ile;
+  }
   Z.wagaUmow = (stan, n) => Z.umowyNarodu(stan, n).reduce((a, x) => a + (Z.relacja(stan, n, x) >= Z.ZASADY.przyjazn.umowaProg ? Z.ZASADY.przyjazn.umowaMnoznik : 1), 0);
   // o ile umowy handlowe podnoszą podatki (0.16 = +16%); zablokowany szlak morski zmniejsza to o połowę
   Z.maKoncesje = (stan, dla, od, typ) => (stan.koncesje || []).some(x => x.dla === dla && x.od === od && x.typ === typ && x.do > stan.runda);
@@ -1400,7 +1410,7 @@
     const podstawa = Z.pkbBudynkow(stan, n);
     const mnoznik = (1 + perk(N, 'podatki') + Z.premiaDzielnic(stan, n, 'podatki') + Z.premiaRezerwy(stan, n, podstawa)) * (1 + Z.premiaGospodarza(stan, n)) * (1 + R.podatkiTech * d.technologia) * (1 + R.podatkiStab * d.stabilnosc) * (1 - R.podatkiKorupcja * d.korupcja)
       * (1 - R.podatkiWplywy * d.wplywy) * (1 + Z.premiaHandlowa(stan, n))
-      * (1 + R.przyjazn.podatki * Math.min(R.przyjazn.max, Z.przyjaciele(stan, n).length))
+      * (1 + R.przyjazn.podatki * iluPrzyjaciol(stan, n, R.przyjazn.max))
       * (kryzysU(stan, n) ? { recesja: 0.85, pandemia: 0.9 }[stan.kryzys.typ] || 1 : 1)
       * (1 + (Z.zd(stan, n).podatkiPokoj && !Z.wrogowie(stan, n).length ? Z.zd(stan, n).podatkiPokoj : 0))   // turystyka
       * (1 - Z.karaSankcji(stan, n)) * Z.haki.mnoznikPodatkow.reduce((a, f) => a * (1 + f(stan, n)), 1);
@@ -1550,7 +1560,8 @@
     if (ropa > 0) woj.ropa = (woj.ropa || 0) + ropa * wojna;
     // zdolność „Biopaliwa” i polityka ludnościowa zmieniają zużycie
     for (const [s, q] of Object.entries(Z.zd(stan, n).zuzycie || {})) for (const x of [cyw, woj]) if (x[s]) x[s] *= q;
-    const pol = Z.POLITYKI[N.pol && N.pol.typ];
+    const pol = Z.POLITYKI[N.pol && N.pol.typ], oszcz = perk(N, 'zuzycie');
+    if (oszcz) for (const s of ['wegiel', 'gaz', 'ropa']) if (cyw[s]) cyw[s] *= 1 + oszcz;
     if (pol && pol.zuzycie) for (const s of ['wegiel', 'gaz', 'ropa']) if (cyw[s]) cyw[s] *= 1 + pol.zuzycie;
     const razem = {};
     for (const x of [cyw, woj]) for (const s of Object.keys(x)) { x[s] = zaokr2(x[s]); if (!(x[s] > 0)) delete x[s]; else razem[s] = zaokr2((razem[s] || 0) + x[s]); }
@@ -1703,7 +1714,7 @@
   Z.silaWojska = function (stan, n, front, wrog) {
     const wagi = Z.ZASADY.front[front || 'ogolna'];
     return Z.WOJSKA.reduce((s, k) => s + (wagi[k] || 0) * Z.silaRodzaju(stan, n, k, wrog, front) * (k === 'lotnictwo' && front === 'morze' ? Z.zasiegLotnictwa(stan, n) : 1), 0)
-      * (1 + Z.ZASADY.koncesje.bazy * Z.bazy(stan, n));   // bazy z koncesji wojskowych
+      * (1 + Z.ZASADY.koncesje.bazy * Z.bazy(stan, n)) * (1 + perk(stan.narody[n], 'sila'));   // bazy z koncesji wojskowych; ustawy, budżet, minister obrony
   };
   Z.frontLadowy = function (stan, a, b) {
     for (const t of Z.terytoriaNarodu(stan, a)) for (const [x, typ] of Object.entries(Z.sasiedzi(stan, t))) if (typ === 'l' && stan.t[x].w === b) return true;
@@ -2153,7 +2164,7 @@
   };
 
   // ---- Ceny i koszty --------------------------------------------------------------
-  const doplata = N => (1 + Z.ZASADY.doplataKorupcja * N.d.korupcja) * (N.trud || 1);   // trud = poziom trudności (js/start.js)
+  const doplata = N => (1 + Z.ZASADY.doplataKorupcja * N.d.korupcja) * (N.trud || 1) * (1 + perk(N, 'koszty'));   // trud = poziom trudności (js/start.js)
 
   // ---- Stabilność: poziom docelowy z sytuacji kraju (co turę poparcie zbliża się do niego o ZASADY.stabilnosc.dryf) ----
   // Zwraca { cel, skladniki: [{ opis, v }] } – v w krokach (1 krok = 5% poparcia)
@@ -2189,6 +2200,7 @@
     if (bz > RM.bezrobocie.prog) dodaj(`bezrobocie (${Math.round(bz * 100)}% mieszkańców bez pracy)`, Math.max(RM.bezrobocie.max, RM.bezrobocie.poparcie * (bz - RM.bezrobocie.prog)));
     const pelne = Z.miasta(stan, n).filter(m => !m.wl && m.lud >= RM.pelne * Z.maxLudnosc(m)).length;
     if (pelne) dodaj(`przeludnione miasta (${pelne})`, RM.pelneKara * pelne);
+    for (const f of Z.haki.poparcie) f(stan, n, N, dodaj);   // ustrój, ustawy, budżet, szkoły… (js/kraj.js)
     const cel = ogr(sk.reduce((a, x) => a + x.v, 0), Z.ZASADY.minStabilnosc, Z.ZASADY.maxPoziom);
     return { cel: Math.round(cel * 100) / 100, skladniki: sk };
   };
@@ -2197,12 +2209,12 @@
   Z.szansaKorupcji = function (stan, n) {
     const N = stan.narody[n], R = Z.ZASADY.korupcja, d = poziomy(N);
     if (zdN(N).bezKorupcji) return 0;
-    return ogr(R.szansa + R.naBudynek * N.obiekty.length - R.wywiadW * d.wywiadW - R.stabilnosc * d.stabilnosc, R.min, R.max);
+    return ogr(R.szansa + R.naBudynek * N.obiekty.length - R.wywiadW * d.wywiadW - R.stabilnosc * d.stabilnosc + perk(N, 'korupcja'), R.min, R.max);
   };
   // państwa, w których budynkach n ma swoje siatki agentów
   Z.siatkiU = function (stan, n) {
     const w = [];
-    for (const x in stan.narody) { const X = stan.narody[x]; if (x !== n && X.zyje) for (const o of X.obiekty) if (o.siatka === n) { w.push(x); break; } }
+    for (const x in stan.narody) { const X = stan.narody[x]; if (x !== n && X.zyje && X.d.wplywy > 0) for (const o of X.obiekty) if (o.siatka === n) { w.push(x); break; } }
     return w;
   };
   Z.kosztSledztwa = (stan, n) => zaokr(Z.ZASADY.sledztwo.koszt * doplata(stan.narody[n]));
@@ -2716,7 +2728,7 @@
     const S = Z.SPRZET[typ], P = od || n, Rz = Z.ZASADY.zbrojenia;
     if (!S) return null;
     const rabat = Rz.rabaty[Z.poziomFabryki(stan, P, S.fab)] || 0, zd = zdN(stan.narody[n]), N = stan.narody[n], obcy = !!od && od !== n;
-    return Math.round(S.cena * (1 - rabat) * (obcy ? Rz.import * (1 + Z.ZASADY.kontrakty.clo) : N.gw && !S.piechota ? 1 - Z.ZASADY.gospodarkaWojenna.rabat : 1) * (S.piechota ? 1 : 1 - perk(N, 'sprzet')) * ((zd.rabatSprzetu || {})[S.kat] || 1) * 10000) / 10000;
+    return Math.round(S.cena * (1 - rabat) * (obcy ? Rz.import * (1 + Z.ZASADY.kontrakty.clo) : N.gw && !S.piechota ? 1 - Z.ZASADY.gospodarkaWojenna.rabat : 1) * (1 - perk(N, S.piechota ? 'rekrut' : 'sprzet')) * ((zd.rabatSprzetu || {})[S.kat] || 1) * 10000) / 10000;
   };
   // surowce potrzebne do zamówienia
   Z.surowceZamowienia = function (typ, wartosc) {
@@ -3133,7 +3145,7 @@
   //   za (tury do końca budowy nowego miasta), okr (okrążenie: { od, zw, sur, lud0, glod }) }.
   // Budynek przypisany do miasta ma o.m = id miasta (stamtąd ma pracowników); o.poza = 1 – stoi poza miastem, w zasięgu dojazdu.
   // Gdzie stoi budynek: miasto = tylko w mieście, poza = tylko poza miastem, oba = do wyboru, oboz = koszary (obozy bez pracowników)
-  Z.GDZIE = { osiedle: 'miasto', recykling: 'miasto', automat: 'miasto', firma: 'miasto', warsztat: 'miasto', szpital: 'miasto', uczelnia: 'miasto', centrum: 'miasto', laboratorium: 'miasto', akademia: 'miasto', szkolaKW: 'miasto',
+  Z.GDZIE = { osiedle: 'miasto', recykling: 'miasto', automat: 'miasto', firma: 'miasto', warsztat: 'miasto', szpital: 'miasto', szkola: 'miasto', liceum: 'miasto', uczelnia: 'miasto', centrum: 'miasto', laboratorium: 'miasto', akademia: 'miasto', szkolaKW: 'miasto',
               osrodek: 'miasto', magazyn: 'miasto', port: 'miasto', kopalnia: 'poza', szyb: 'poza', atomowa: 'poza', koszary: 'oboz' };
   Z.gdzie = typ => Z.GDZIE[typ] || 'oba';
   Z.pracownicy = typ => { const P = Z.ZASADY.pracownicy; return P[typ] !== undefined ? P[typ] : Z.BUDYNKI[typ] && Z.BUDYNKI[typ].fabryka && typ !== 'koszary' ? P.fabryka : 0; };
@@ -3259,6 +3271,7 @@
     if (!poza && zt.zajete >= zt.miejsca) return `${m.n}: brak wolnych miejsc na budynki (${zt.zajete}/${zt.miejsca}) – rozbuduj miasto.`;
     if (zt.wolni < etat(m, Z.pracownicy(typ))) return `${m.n}: za mało wolnych rąk do pracy (potrzeba ${etat(m, Z.pracownicy(typ))} tys., wolnych ${zt.wolni} tys.).`;
     if (B.maxMiasto) { const x = przypisane(stan, m); if (x.obiekty.concat(x.budowy, x.czeka).filter(o => o.typ === typ).length >= B.maxMiasto) return `${m.n}: ${B.nazwa.toLowerCase()} – najwyżej ${B.maxMiasto} w mieście.`; }
+    if (B.wymaga) { const x = przypisane(stan, m); if (!x.obiekty.concat(x.budowy, x.czeka).some(o => o.typ === B.wymaga)) return `${m.n}: najpierw ${Z.BUDYNKI[B.wymaga].nazwa.toLowerCase()} w tym mieście.`; }
     return null;
   };
   // najlepsze miasto dla nowego budynku (komputer i budowa bez wskazania miasta): najwięcej wolnych miejsc, potem wolnych rąk
@@ -3625,7 +3638,7 @@
     if (N.bank && N.bank.ile > 0) N.bank.premia = Math.min(R.bank.max, Math.round((N.bank.premia + (zdN(N).bankProcent || R.bank.procent) * (1 + perk(N, 'zloto'))) * 1000) / 1000);
     // budynki, które co turę rozwijają dział (centra szkoleń, uczelnia, ośrodek wywiadu); dofinansowanie zwiększa przyrost
     const pb = zdN(N).przyrostBudynkow || {}, pk = Z.pakiet(stan, n), dof = pk ? 1 + R.nauka.pakiety[pk.r].premia : 1;
-    for (const [typ, B] of Object.entries(Z.BUDYNKI)) if (B.coTure && N.bud[typ]) for (const [k, v] of Object.entries(B.coTure)) dodajUlamek(N, k, v * mocTypu(N, typ) * (pb[k] || 1) * dof);
+    for (const [typ, B] of Object.entries(Z.BUDYNKI)) if (B.coTure && N.bud[typ]) for (const [k, v] of Object.entries(B.coTure)) dodajUlamek(N, k, v * mocTypu(N, typ) * (pb[k] || 1) * dof * (k === 'technologia' ? 1 + perk(N, 'nauka') : 1) * (typ === 'uczelnia' && Z.premiaSzkol ? 1 + Z.premiaSzkol(stan, n) : 1));
     const uni = Z.premiaDzielnic(stan, n, 'nauka');
     if (uni) dodajUlamek(N, 'technologia', uni);   // dzielnice uniwersyteckie miast od poziomu 5
     for (const o of N.obiekty) if (o.fuz && !o.wl && !nieDziala(N, o)) o.fuz.t++;   // firmy po fuzji rosną z każdą przepracowaną turą
@@ -6221,7 +6234,7 @@
   };
 
   // wnętrze zasad dla plików z walką o wpływy (js/wplywy*.js); hak(nazwa, …) uruchamia to, co te pliki dopisały do Z.haki
-  Z.haki = { runda: [], tura: [], poczatek: [], akcja: [], wygaslKontrakt: [], wojna: [], upadek: [], przewrot: [], satelita: [], dochod: [], mnoznikPodatkow: [], cenaKontraktu: [], kopalnia: [], uderzenie: [], apokalipsa: [], zadanie: [], propozycja: {} };
+  Z.haki = { runda: [], tura: [], poczatek: [], akcja: [], wygaslKontrakt: [], poparcie: [], wojna: [], upadek: [], przewrot: [], satelita: [], dochod: [], mnoznikPodatkow: [], cenaKontraktu: [], kopalnia: [], uderzenie: [], apokalipsa: [], zadanie: [], propozycja: {} };
   Z.wew = { AKCJE, NAZWY_PROP, los, wybierz, zaokr, ogr, lb, klucz, calk, wpis, zaplac, niestac, doplata, dodajUlamek, dodajSurowiec, dodajSprzet, dodajObiekt, zniszczBudynek, synchronizuj, wazne, zywy, propozycja, wypowiedzWojne, ustanowSatelite, opuscSojusze, odparty, stracSprzet, przeliczFronty, zdarzenie, nieDziala, naTure, zdejmijBudynek };
   global.Mocarstwa = Z;
   if (typeof module !== 'undefined') module.exports = Z;

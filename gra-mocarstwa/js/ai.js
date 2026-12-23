@@ -183,6 +183,7 @@
       const odp = AI.ocenPropozycje(stan, p);
       M.akcja(stan, n, { typ: 'odpowiedz', id: p.id, zgoda: odp === true || !!(odp && odp.zgoda) });
     }
+    if (AI.kraj) AI.kraj(stan, n, N);   // ustawy, ministrowie, podatki, wybory (js/kraj.js)
     const wojna = M.wrogowie(stan, n).length > 0;
     const potrz = M.potrzebyZadan(stan, n);   // czego wymagają zadania tego państwa (puste, gdy zadań nie ma)
     tajne(stan, n, N, wojna, potrz);
@@ -426,7 +427,7 @@
       if (wolne() >= k.pieniadze * 1.3 && M.akcja(stan, n, { typ: 'buduj', budynek: t, tryb: 'budowa' }).ok) break;
     }
     // 2a. dofinansowanie uczelni i szkół: gdy brakuje działu do zadania albo pieniędzy jest dużo (najmniejszy pakiet, który się opłaca)
-    if (M.mocarstwo(stan, n) && !M.pakiet(stan, n) && ['uczelnia', 'centrum', 'akademia', 'szkolaKW', 'osrodek'].some(t => N.bud[t] > 0)) {
+    if (M.mocarstwo(stan, n) && !M.pakiet(stan, n) && ['szkola', 'liceum', 'uczelnia', 'centrum', 'akademia', 'szkolaKW', 'osrodek'].some(t => N.bud[t] > 0)) {
       const P = M.ZASADY.nauka.pakiety, chce = brak('technologia') || brak('wywiadZ') || brak('wywiadW');
       const r = wolne() > 400 ? 'duzy' : wolne() > 200 || (chce && wolne() > 120) ? 'sredni' : chce && wolne() > 60 ? 'maly' : null;
       if (r && wolne() >= P[r].koszt * 2) M.akcja(stan, n, { typ: 'dofinansowanie', rodzaj: r });
@@ -814,7 +815,7 @@
     // małe budynki (jeden na turę): najpierw te, które rozwijają dział potrzebny do zadania, potem warsztaty i reszta
     // osiedle: tylko gdy w którymś mieście brakuje miejsca dla mieszkańców albo rąk do pracy
     const ciasno = M.miasta(stan, n).some(m => !m.wl && !m.okr && m.lud >= M.maxLudnosc(m) * 0.92 && M.zatrudnienie(stan, m).wolni < 200);
-    const waga = t => (t === 'osiedle' ? (ciasno ? 2.6 : -1) : Object.keys(M.BUDYNKI[t].coTure || {}).some(k => k in potrz.d) || (t === 'szpital' && (N.d.stabilnosc < 2 || 'stabilnosc' in potrz.d)) ? 3 : M.BUDYNKI[t].pkb ? 2 : M.BUDYNKI[t].pojemnosc ? 0.5 : 1) + M.los(stan) * 0.5;
+    const waga = t => (t === 'osiedle' ? (ciasno ? 2.6 : -1) : Object.keys(M.BUDYNKI[t].coTure || {}).some(k => k in potrz.d) || (t === 'szpital' && (N.d.stabilnosc < 2 || 'stabilnosc' in potrz.d)) ? 3 : (t === 'szkola' || t === 'liceum') && M.mocarstwo(stan, n) ? 1.9 : M.BUDYNKI[t].pkb ? 2 : M.BUDYNKI[t].pojemnosc ? 0.5 : 1) + M.los(stan) * 0.5;
     const male = Object.keys(M.BUDYNKI).filter(t => M.BUDYNKI[t].maly && !M.BUDYNKI[t].wybor).map(t => [t, waga(t)]).sort((a, b) => b[1] - a[1]);
     for (const [t, w] of male) if (w > 0 && stac(t, 1.5) && kup(stan, n, t)) return;
   }
