@@ -7,7 +7,8 @@
   'use strict';
   window.OknoWplywow = function (P) {
     const { M, UI, GM, okno, wykonaj, temat, esc, kropka, narod, kasa, ikona, renderuj, zamknijOkno, pytaj, komunikat } = P;
-    const R = M.ZASADY.wplywy, WP = M.WPLYWY, W = { zakladki: [], sekcje: [], panel: [] };
+    const R = M.ZASADY.wplywy, WP = M.WPLYWY, W = { P, zakladki: [], sekcje: [], panel: [], znaczkiKraju: [] };
+    W.rywal = {};   // wybrany rywal w kraju (działania przeciw rywalowi)
     const pr = x => M.liczba(x, x < 10 && x % 1 ? 1 : 0) + '%', znak = x => (x > 0 ? '+' : x < 0 ? '−' : '') + M.liczba(Math.abs(x), 1) + '%';
     const json = o => esc(JSON.stringify(o));
     const tury = P.tury;
@@ -48,12 +49,12 @@
     W.licznik = licznik;
     // karta działania: nazwa, koszt, zysk; zablokowana pokazuje powód
     W.karta = function (k, co, dodatek = {}, opcje = {}) {
-      const s = UI.stan, ja = UI.ja, A = WP.akcje[co], a = Object.assign(A.skala ? { skala } : {}, dodatek);
+      const s = UI.stan, ja = UI.ja, A = WP.akcje[co], a = Object.assign(A.skala ? { skala } : {}, A.rywal && W.rywal[k] ? { rywal: W.rywal[k] } : {}, dodatek);
       const bl = M.bladWplywu(s, ja, k, co, a), prog = M.wplyw(s, k, ja) < (A.prog || 0), z = M.zyskWplywu(s, ja, k, co, a), c = M.cenaWplywu(s, ja, k, co, a);
       const cz = z.czynniki.map(x => `${x[0]} ×${M.liczba(x[1], 2)}`).join(', ');
       return `<button class="wp-akcja ${prog ? 'zamknieta' : ''}" data-co="${co}" data-wp='${json(Object.assign({ typ: 'wplyw', co, cel: k }, a))}' ${bl ? 'disabled' : ''} ${opcje.pytaj ? `data-pytaj="${esc(opcje.pytaj)}"` : ''} title="${esc([A.nazwa, bl, cz].filter(Boolean).join(' · '))}">
         <span class="wp-ikona">${A.ikona}</span><b>${esc(opcje.nazwa || A.nazwa)}</b>
-        <small>${prog ? `🔒 od ${A.prog}%` : `${c ? kasa(c) : 'bez kosztu'}${z.ile ? ` · <span class="${z.ile > 0 ? 'zielony' : 'czerwony'}">${znak(z.ile)}</span>` : ''}${A.info ? ' · ' + A.info(s, ja, k) : ''}`}</small>
+        <small>${prog ? `🔒 od ${A.prog}%` : `${c ? kasa(c) : A.info ? '' : 'bez kosztu'}${z.ile ? ` · <span class="${z.ile > 0 ? 'zielony' : 'czerwony'}">${znak(z.ile)}</span>` : ''}${A.info && A.info(s, ja, k) ? ' · ' + A.info(s, ja, k) : ''}`.replace(/^ · /, '')}</small>
         ${bl && !prog ? `<small class="wp-powod">${esc(bl)}</small>` : ''}</button>`;
     };
     W.kraj = function (k) {
@@ -62,19 +63,21 @@
         const l = Object.entries(WP.akcje).filter(([, A]) => A.grupa === g && !A.osobno && !(A.ukryta && A.ukryta(s, ja, k))).sort((a, b) => (a[1].prog || 0) - (b[1].prog || 0));
         return l.length ? `<h3 class="sekcja">${nazwa}</h3><div class="wp-akcje">${l.map(([co]) => W.karta(k, co)).join('')}</div>` : '';
       }).join('');
-      const o = okno(`<h2>${kropka(C.kolor)}${esc(C.nazwa)} <small>${esc(M.REGIONY[M.region(s, k)])}</small> ${temat('wplywy', 'Zasady')} ${temat('wplywyAkcje', 'Działania')}</h2>
+      const o = okno(`<h2>${kropka(C.kolor)}${esc(C.nazwa)} <small>${esc(M.REGIONY[M.region(s, k)])}</small> ${temat('wplywy', 'Zasady')} ${temat('wplywyAkcje', 'Działania')} ${temat('wplywyKraje', 'Kraje')}</h2>
         ${W.pasek(k, true)}
         <div class="wp-udzialy">${W.udzialy(k)}</div>
         <div class="wp-stan"><span>Twoje wpływy <b class="zloty">${pr(moj)}</b></span><span title="${esc(stale.zrodla.map(x => `${x[0]} ${znak(x[1])}`).join(', '))}">Co turę <b class="${stale.ile > 0 ? 'zielony' : 'czerwony'}">${stale.ile ? znak(stale.ile) : moj > 0 && moj < R.progi.strefa ? znak(-R.zanik) : '0%'}</b></span>
           ${licznik()}<span>Skarbiec <b>${kasa(narod(ja).skarb)}</b></span>${status(k)}</div>
         ${W.sekcje.filter(x => x.przed).map(x => x.html(k)).join('')}
-        <div class="wp-skala"><span class="wyciszony">Program</span>${[1, 2, 3].map(x => `<button class="maly ${skala === x ? 'glowny' : ''}" data-skala="${x}">${R.skala.nazwy[x]} <small>×${M.liczba(R.skala.zysk[x], 1)}</small></button>`).join('')}</div>
+        <div class="wp-skala"><span class="wyciszony">Program</span>${[1, 2, 3].map(x => `<button class="maly ${skala === x ? 'glowny' : ''}" data-skala="${x}">${R.skala.nazwy[x]} <small>×${M.liczba(R.skala.zysk[x], 1)}</small></button>`).join('')}
+          ${WP.rywale && WP.rywale(s, ja, k).length ? `<label class="wp-pole">Rywal <select data-rywal>${WP.rywale(s, ja, k).map(r => `<option value="${r}" ${W.rywal[k] === r ? 'selected' : ''}>${esc(narod(r).nazwa)}</option>`).join('')}</select></label>` : ''}</div>
         ${grupy}
         ${W.sekcje.filter(x => !x.przed).map(x => x.html(k)).join('')}
         <div class="stopka"><button data-wp-lista>← Wszystkie kraje</button><button data-na-mape="${k}">${ikona('mapa')} Na mapie</button><button data-zamknij>Zamknij</button></div>`, { klasa: 'szerokie wp-okno' });
       o.dataset.wpKraj = k;
       W.obsluz(o, () => W.kraj(k));
       o.querySelectorAll('[data-skala]').forEach(b => b.onclick = () => { skala = +b.dataset.skala; W.kraj(k); });
+      if (o.querySelector('[data-rywal]')) o.querySelector('[data-rywal]').onchange = e => { W.rywal[k] = e.target.value; W.kraj(k); };
       o.querySelector('[data-wp-lista]').onclick = () => W.lista();
       for (const x of W.sekcje) if (x.obsluga) x.obsluga(o, k);
     };
@@ -92,7 +95,7 @@
           <select data-region aria-label="Region"><option value="">Cały świat</option>${Object.entries(M.REGIONY).filter(([r]) => male.some(k => M.region(s, k) === r)).map(([r, n]) => `<option value="${r}" ${region === r ? 'selected' : ''}>${n}</option>`).join('')}</select>
           <input type="search" class="szukaj-kraju" data-szukaj-wp placeholder="Szukaj kraju…" aria-label="Szukaj kraju" value="${esc(szukaj)}"></div>
         <div class="wp-lista">${lista.map(k => `<button class="wp-wiersz" data-kraj="${k}" data-szukaj="${esc(narod(k).nazwa.toLowerCase())}">
-          <span class="wp-nazwa">${kropka(narod(k).kolor)}<b>${esc(narod(k).nazwa)}</b>${sas.has(k) ? ' <small class="wyciszony">sąsiad</small>' : ''}${(W.znaczki ? W.znaczki(k) : '')}</span>${W.pasek(k)}
+          <span class="wp-nazwa">${kropka(narod(k).kolor)}<b>${esc(narod(k).nazwa)}</b>${sas.has(k) ? ' <small class="wyciszony">sąsiad</small>' : ''}${W.znaczkiKraju.map(f => f(k)).join('')}</span>${W.pasek(k)}
           <span class="wp-moje ${M.wplyw(s, k, ja) >= R.progi.strefa ? 'zielony' : ''}">${pr(M.wplyw(s, k, ja))}</span><span class="wp-status">${status(k)}</span></button>`).join('') || '<div class="wyciszony">Brak krajów.</div>'}</div>`;
     }
     function krajeObsluga(o) {

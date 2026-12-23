@@ -44,7 +44,7 @@ if (BLOK === null && !process.argv.includes('po-kolei')) {
 const G = (...p) => path.join(__dirname, '..', ...p);
 globalThis.window = globalThis;
 require(G('scenariusze', '2026.js')); require(G('scenariusze', '1936.js')); require(G('scenariusze', 'bonusy-stale.js')); require(G('scenariusze', 'eksport.js')); require(G('scenariusze', 'zloza.js')); require(G('scenariusze', 'ksztalty.js')); require(G('scenariusze', 'miasta.js'));
-const M = require(G('js', 'logika.js')); require(G('js', 'wplywy.js')); require(G('js', 'ai.js')); require(G('js', 'ai-wplywy.js'));
+const M = require(G('js', 'logika.js')); for (const p of ['wplywy', 'wplywy-kraje']) require(G('js', p + '.js')); require(G('js', 'ai.js')); require(G('js', 'ai-wplywy.js'));
 const DLUGI = process.argv.includes('dlugi');
 // pokój na start (wojny dopiero od tury 4): testy pojedynczych zasad wypowiadają wojny w 1. turze, więc zasada jest wyłączona;
 // sprawdza ją sekcja 5, a partie komputerów (sekcja 7 i dalej) grają już z nią
@@ -1884,6 +1884,40 @@ if (czesc()) {
   const maja = Object.keys(s.narody).filter(n => M.mocarstwo(s, n) && s.narody[n].zyje && M.krajeZWplywem(s, n).length);
   ok(`komputer zdobywa wpływy (${maja.length} mocarstw)`, maja.length >= 15 && spojny(s));
   ok('zadania za wpływy istnieją i liczą postęp', ['strefaWplywow', 'region', 'dzialania'].every(t => M.ZADANIA.male[t]) && M.ZADANIA.male.strefaWplywow.czesci(gra(['POL']), 'POL')[0].jest === 0);
+}
+
+naglowek('5h. Walka o wpływy: życie krajów (etap 2)');
+if (czesc()) {
+  const WP = M.WPLYWY, R = M.ZASADY.wplywy, runda = s => { for (const f of M.haki.runda) f(s); }, W = (s, co, cel, x) => M.akcja(s, 'POL', Object.assign({ typ: 'wplyw', co, cel }, x));
+  const czysta = () => { const s = gra(['POL', 'DEU']); delete s.wp; naTure(s, 'POL'); bogaty(s, 'POL'); return s; };
+  let s = czysta();
+  ok('każdy kraj ma charakter, przywódcę i obozy (35–65%)', M.maleKraje(s).every(k => WP.CHARAKTERY[M.charakter(s, k)] && WP.PRZYWODCY[M.przywodca(s, k)] && M.obozMiasto(s, k) >= 35 && M.obozMiasto(s, k) <= 65));
+  ok('charaktery są różne i nie zmieniają się po wczytaniu', new Set(M.maleKraje(s).map(k => M.charakter(s, k))).size === 4 && M.charakter(kopia(s), 'CZE') === M.charakter(s, 'CZE'));
+  const zysk = (k, co) => M.zyskWplywu(s, 'POL', k, co, {}), bron = M.maleKraje(s).find(k => M.charakter(s, k) === 'bron');
+  ok('kraj, który ceni broń, mocniej reaguje na dostawy broni', zysk(bron, 'bron').czynniki.some(x => /broń/.test(x[0]) && x[1] > 1));
+
+  WP.kraj(s, 'CZE').wyb = s.runda + 9; ok('przed kampanią nie wspiera się partii', !W(s, 'partiaMiasto', 'CZE').ok);
+  WP.kraj(s, 'CZE').wyb = s.runda + 1; ok('w kampanii partię można wesprzeć', W(s, 'partiaMiasto', 'CZE').ok && M.sondaz(s, 'CZE')[0].n === 'POL');
+  const w0 = M.wplyw(s, 'CZE', 'POL'), p0 = M.przywodca(s, 'CZE'); s.runda++; runda(s);
+  ok('wygrane wybory dają wpływy i przychylnego przywódcę', M.wplyw(s, 'CZE', 'POL') > w0 + 8 && WP.dane(s, 'CZE').sprz === 'POL' && M.przywodca(s, 'CZE') !== p0 && M.doWyborow(s, 'CZE') === R.wybory.co);
+
+  s = czysta(); WP.kraj(s, 'SVK').zd = { typ: 'prosba', o: 'surowiec', s: 'ropa', ile: 2, do: s.runda + 2, od: s.runda, kto: [] };
+  const ropa = s.narody.POL.sur.ropa, wolne = M.wolneWplywy(s, 'POL');
+  ok('prośba: pierwszy dostaje wpływy, płaci surowcem i nie zużywa działania', W(s, 'prosba', 'SVK').ok && s.narody.POL.sur.ropa === ropa - 2 && M.wplyw(s, 'SVK', 'POL') > 4 && M.wolneWplywy(s, 'POL') === wolne && !W(s, 'prosba', 'SVK').ok);
+  WP.kraj(s, 'LTU').zd = { typ: 'katastrofa', o: 'powódź', do: s.runda + 2, od: s.runda, kto: ['DEU'] };
+  const drugi = M.zyskWplywu(s, 'POL', 'LTU', 'ratunek', {}).ile; WP.kraj(s, 'LTU').zd.kto = []; ok('po katastrofie pierwszy dostaje najwięcej', M.zyskWplywu(s, 'POL', 'LTU', 'ratunek', {}).ile > drugi * 1.8 && W(s, 'ratunek', 'LTU').ok && !W(s, 'ratunek', 'LTU').ok);
+  const bez = zysk2('szkola'); function zysk2(co) { return M.zyskWplywu(s, 'POL', 'LVA', co, {}).ile; } WP.kraj(s, 'LVA').zd = { typ: 'kryzys', o: 'fala strajków', do: s.runda + 2, od: s.runda, kto: [] };
+  ok('w czasie kryzysu pomoc daje podwójne wpływy', Math.abs(zysk2('szkola') - 2 * bez) < 0.2);
+  ok('kraj pamięta pomoc', M.pamiec(s, 'LTU', 'POL') > 0);
+
+  s = czysta(); WP.zmien(s, 'CZE', 'POL', 65); let bunt = false;
+  for (let i = 0; i < 60 && !bunt; i++) { WP.kraj(s, 'CZE').nac = 90; WP.kraj(s, 'CZE').wyb = 999; const b = M.wplyw(s, 'CZE', 'POL'); runda(s); bunt = M.wplyw(s, 'CZE', 'POL') < b * 0.7; if (!bunt) WP.kraj(s, 'CZE').u = { POL: 65 }; }
+  ok('silny nacisk kończy się buntem', bunt);
+  s = czysta(); const eu = M.maleKraje(s).filter(k => M.region(s, k) === 'europa').slice(0, 4); for (const k of eu) WP.kraj(s, k).nac = 58; runda(s);
+  ok('ruch neutralnych: wpływy rosną tam wolniej', eu.every(k => M.ruchNeutralnych(s, k)) && M.zyskWplywu(s, 'POL', eu[0], 'szkola', {}).czynniki.some(x => x[0] === 'ruch neutralnych'));
+  s = czysta(); uzbroj(s, 'POL'); M.akcja(s, 'POL', { typ: 'wojna', cel: 'SVK' }); ok('napadnięty kraj i jego sąsiedzi pamiętają krzywdę', M.pamiec(s, 'SVK', 'POL') === -10 && M.pamiec(s, 'CZE', 'POL') === -3);
+  s = czysta(); let zd = 0; for (let i = 0; i < 6; i++) { s.runda++; runda(s); const sas = M.sasiedniNarody(s, 'POL'); if (M.maleKraje(s).some(k => (WP.dane(s, k).zd || {}).od === s.runda && WP.istotny(s, 'POL', k, sas))) zd++; }
+  ok(`gracz co turę ma wydarzenie w swoich krajach albo u sąsiadów (${zd} z 6)`, zd >= 5 && spojny(s));
 }
 
 naglowek('6. Błędne dane nie psują gry');

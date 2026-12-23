@@ -10,20 +10,33 @@
   const trud = stan => M.ZASADY.trudnosc[stan.trudnosc] || M.ZASADY.trudnosc.agresywny;
   const A = AI.wplywyAI = { gust, ocenyKraju: [], ocenyAkcji: [], dodatkowe: [] };   // kolejne etapy dopisują oceny i zachowania
 
+  // główny rywal: mocarstwo o najgorszych relacjach, które też walczy o wpływy (przy równych decyduje stałe upodobanie); liczone raz na turę
+  A.rywal = function (stan, n) {
+    const N = stan.narody[n];
+    if (!N.wpR || N.wpR.r !== stan.runda) {
+      let naj = null, min = Infinity;
+      for (const x in stan.narody) if (x !== n && stan.narody[x].zyje && M.mocarstwo(stan, x) && !M.wSojuszu(stan, n, x)) { const o = M.relacja(stan, n, x) + 30 * gust(stan, n, x) - (M.region(stan, x) === M.region(stan, n) ? 15 : 0); if (o < min) { min = o; naj = x; } }
+      N.wpR = { r: stan.runda, n: naj };
+    }
+    return N.wpR.n;
+  };
   // jak bardzo mocarstwu zależy na kraju
   A.ocenaKraju = function (stan, n, k, sas) {
     if (M.wWojnie(stan, n, k)) return -99;
     const moj = M.wplyw(stan, k, n), inni = M.wplywyKraju(stan, k).filter(x => x.n !== n), r = inni[0];
-    let o = 2 * gust(stan, n, k) + (sas.has(k) ? 1 : 0) + (M.region(stan, k) === M.region(stan, n) ? 0.5 : 0) + Math.min(3, moj / 18);
+    let o = 2 * gust(stan, n, k) + (sas.has(k) ? 1 : 0) + (M.region(stan, k) === M.region(stan, n) ? 0.8 : 0) + Math.min(3, moj / 18);
     if (moj >= 60) o -= r && r.ile >= 20 ? 0 : moj >= 75 ? 2.5 : 1.8;   // strefa zdobyta: broni jej tylko, gdy ktoś ją podgryza
     if (r) {
-      o -= Math.max(0, r.ile - moj) / 45;
+      o -= Math.max(0, r.ile - moj) / 90;
+      if (r.n === A.rywal(stan, n)) o += 1.8;                       // głównemu rywalowi wchodzi w drogę
+      if (moj >= 8 && r.ile >= 15 && r.ile <= moj + 30) o += 1.2;   // wyrównana walka: nie odpuszcza
       if (M.wSojuszu(stan, n, r.n) && r.ile > moj) o -= 2;
       if (stan.narody[r.n].gracz === 'czlowiek') o += (trud(stan).czlowiek - 0.4) * 1.5 * (r.ile >= 15 ? 1 : 0);   // trudność: spokojny omija kraje gracza, agresywny się na nie rzuca
     }
     for (const f of A.ocenyKraju) o += f(stan, n, k, moj, r);
     return o;
   };
+  for (const f of WP.gdyAI || []) f(AI, A);   // oceny i zachowania z kolejnych etapów (js/wplywy-*.js)
   // wydaje najwyżej „budzet” pieniędzy; nadwyzka = dużo wolnych pieniędzy (wtedy większe programy)
   AI.wplywy = function (stan, n, budzet) {
     if (!M.mocarstwo(stan, n)) return;

@@ -1057,3 +1057,11 @@ h2 > .zwijanie { font: 500 13px/1.3 "DM Sans", system-ui, sans-serif; float: rig
 .legenda button.glowny { background: linear-gradient(180deg, #f6d79b, #e3b665); color: #1b1408; }
 #map.tryb-wplywow .symbol-znacznika, #map.tryb-wplywow .szlak-morski, #map.tryb-wplywow .szlak-tlo { display: none; }
 @media (max-width: 1300px) { .legenda [data-co=wplywy] span { display: none; } }
+.wp-cechy { display: flex; flex-wrap: wrap; gap: 5px 8px; margin: 6px 0; font-size: 13px; }
+.wp-cechy > span { padding: 3px 9px; border-radius: 99px; background: #ffffff0d; border: 1px solid #ffffff14; }
+.wp-zdarzenie { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 6px 0; padding: 8px 10px; border: 1px solid #d9a85a55; border-radius: 10px; background: #d9a85a12; }
+.wp-zdarzenie > .wp-ikona { font-size: 20px; }
+.wp-zdarzenie > span:nth-child(2) { flex: 1 1 200px; display: grid; }
+.wp-zdarzenie .wp-akcja { min-height: 0; flex: 0 1 230px; }
+.wp-pole { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; }
+.wp-pole input { width: 84px; }

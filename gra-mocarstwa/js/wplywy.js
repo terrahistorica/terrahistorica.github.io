@@ -22,12 +22,14 @@
     stale: { ambasada: 1, konsulat: 0.5, firma: 0.4, kopalnia: 0.5, umowa: 0.3, baza: 1, kultura: 0.3, max: 3 },   // wpływy co turę
     zanik: 1,                          // bez stałej obecności wpływy maleją co turę o tyle (poza własną strefą)
     kulturaMax: 3, budynkow: 3,
+    przeciwwaga: { od: 40, razy: 1.6 },   // gdy jedno mocarstwo ma co najmniej 40%, kraj chętniej przyjmuje pomoc od słabszych
     opor: { od: 75, razy: 0.5 },       // im bliżej podporządkowania, tym trudniej: od 75% wpływy z działań rosną wolniej
     wojna: { sasiedzi: 15, relacje: 15, strefa: 25, poparcie: 0.5 },   // cena napaści na mniejszy kraj
     poBuncie: 40, przewrot: 25
   };
   const WP = Z.WPLYWY = { akcje: {}, mnozniki: [], blokady: [], poDzialaniu: [], stale: [], runda: [] };
   WP.mnozniki.push((stan, n, k) => (Z.wplyw(stan, k, n) >= R.opor.od ? ['opór kraju', R.opor.razy] : null));
+  WP.mnozniki.push((stan, n, k) => { const x = Z.wplywyKraju(stan, k)[0]; return x && x.n !== n && x.ile >= R.przeciwwaga.od ? ['kraj szuka przeciwwagi', R.przeciwwaga.razy] : null; });
   WP.GRUPY = { gospodarka: '💰 Gospodarka', polityka: '🏛️ Polityka', wojsko: '🎖️ Wojsko', tajne: '🕵️ Tajne' };
 
   // ---- Odczyt -------------------------------------------------------------------

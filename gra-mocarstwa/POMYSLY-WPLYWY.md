@@ -109,7 +109,7 @@ Lista z 22.12.2026. Wszystkie 58 punktów jest wybranych. Stan prac jest przy et
 ## Etapy
 
 1. ✅ **Podstawa:** 1, 2, 3, 4, 5, 7, 8, 15, 19, 23, limit działań, okno „Wpływy”, komputer też walczy o wpływy.
-2. **Życie mniejszych krajów:** 6, 20, 21, 22, 35, 37, 38, 55, 57, 58.
+2. ✅ **Życie mniejszych krajów:** 6, 20, 21, 22, 35, 37, 38, 55, 57, 58.
 3. **Gospodarka:** 9, 16, 30, 31, 32, 39, 40, 41, 42, 43, 44, 56.
 4. **Polityka i tajne działania:** 10, 11, 13, 29, 33, 36, 45, 46, 47, 48, 49.
 5. **Wojsko bez otwartej wojny:** 12, 14, 34, 50, 51, 52, 53, 54.
@@ -130,4 +130,14 @@ Uwaga: w grze jest już dział „Wpływy obcych mocarstw” (siatki obcych agen
 - Trzy nowe małe zadania: 5 krajów w strefie, 3 kraje z jednego regionu, 25 działań.
 - Komputer nie napada krajów, w których sam ma co najmniej 25% wpływów.
 - Dawny dział „Wpływy obcych mocarstw” nazywa się teraz „Obce siatki agentów”, żeby się nie mylił.
+
+**Etap 2**
+- Charakter kraju jest stały w całej partii (ceni pieniądze, broń, naukę albo niezależność).
+- Przywódcy nie mają imion, tylko cechę (chciwy, dumny, przekupny, reformator, wojskowy, ostrożny), żeby nie wymyślać prawdziwych osób.
+- Wybory co 12 tur; partie wspiera się przez ostatnie 3 tury. Wygrana daje +12% i przychylnego przywódcę.
+- Odpowiedzi na prośby i katastrofy nie zużywają działań na turę, tylko pieniądze albo surowiec.
+- Prośby i katastrofy trwają 2 tury. Świat dostaje kilka wydarzeń na turę, a gracz co najmniej jedno ze swoich krajów lub od sąsiadów.
+- Bunt: nacisk co najmniej 60 i 60% obcych wpływów, 20% szans co turę, prowadzący traci 40% swoich wpływów.
+- Gdy rywal ma co najmniej 40%, kraj szuka przeciwwagi: wpływy pozostałych rosną ×1,6 (bez tego mocarstwa prawie ze sobą nie walczyły).
+- Komputer ma głównego rywala (najgorsze relacje) i chętniej wchodzi w jego kraje.
 
