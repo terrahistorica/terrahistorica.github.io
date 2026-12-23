@@ -550,7 +550,6 @@ body:not(:has(#okno)) .komunikaty { bottom: max(106px, var(--dol)); }
   .stat.skarb { display: flex; flex-wrap: wrap; line-height: 1.15; gap: 1px 5px; }
   .skarb > span:last-child { font-size: 9px; }
   #b-tura { padding: 8px 5px; }
-  .legenda [data-co=legenda] .ik-ui { display: none; }
   .stat:not(.data) > .ik-ui { display: none; }
   .legenda { gap: 2px; }
   .legenda button { padding: 7px; }
@@ -1062,7 +1061,8 @@ h2 > .zwijanie { font: 500 13px/1.3 "DM Sans", system-ui, sans-serif; float: rig
 }
 .legenda button.glowny { background: linear-gradient(180deg, #f6d79b, #e3b665); color: #1b1408; }
 #map.tryb-wplywow .symbol-znacznika, #map.tryb-wplywow .szlak-morski, #map.tryb-wplywow .szlak-tlo { display: none; }
-@media (max-width: 1500px) { .legenda [data-co=wplywy] span { display: none; } }
+@media (max-width: 2100px) { .legenda [data-co=wplywy] span, .legenda [data-co=ekspansja] span { display: none; } }
+@media (max-width: 1700px) { .legenda [data-co=legenda] { font-size: 0; } .legenda [data-co=legenda] .ik-ui { width: 16px; height: 16px; } }
 .wp-cechy { display: flex; flex-wrap: wrap; gap: 5px 8px; margin: 6px 0; font-size: 13px; }
 .wp-cechy > span { padding: 3px 9px; border-radius: 99px; background: #ffffff0d; border: 1px solid #ffffff14; }
 .wp-zdarzenie { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 6px 0; padding: 8px 10px; border: 1px solid #d9a85a55; border-radius: 10px; background: #d9a85a12; }
@@ -1186,7 +1186,8 @@ kbd { display: inline-block; min-width: 24px; padding: 2px 6px; margin-right: 6p
 .go-moje td { background: #5fb88314; }
 .tabela-przewin { overflow-x: auto; }
 /* dziesięć przycisków na dole: na węższych ekranach mieszczą się między legendą a raportem tury */
-@media (min-width: 1101px) and (max-width: 1330px) { #rozkazy { left: calc(50% + 68px); width: calc(100vw - 424px); } #rozkazy button { flex: 1; width: auto; min-width: 0; font-size: 12px; } }
+@media (min-width: 1101px) and (max-width: 1520px) and (min-height: 531px) { #rozkazy { left: calc(50% + 62px); width: calc(100vw - 436px); } #rozkazy button { flex: 1; width: auto; min-width: 0; font-size: 12px; padding-inline: 1px; } }
+@media (min-width: 1101px) and (max-width: 1240px) { #rozkazy button { font-size: 11px; } }
 @media (min-width: 1101px) and (max-width: 1520px) and (min-height: 531px) { #doradca { bottom: calc(var(--dol) + 86px); } }
 
 /* okno „Nauka” */
@@ -1250,3 +1251,26 @@ kbd { display: inline-block; min-width: 24px; padding: 2px 6px; margin-right: 6p
 .film-gora { min-width: 260px; max-width: min(620px, 94vw); padding: 12px 20px; text-align: center; background: #0d1b2be6; border: 1px solid var(--border); border-radius: 14px; } .film-gora > b { font: 700 24px var(--szeryf); color: var(--zloty); } #film-co { min-height: 20px; font-size: 14px; }
 .film-dol { pointer-events: auto; display: flex; gap: 10px; align-items: center; width: min(760px, 96vw); padding: 10px 14px; background: #0d1b2bf2; border: 1px solid var(--border); border-radius: 14px; } .film-dol input { flex: 1; min-width: 60px; }
 @media (max-width: 620px) { .gaz { padding: 14px; } .gaz header { flex-wrap: wrap; } .gaz header h2 { order: -1; width: 100%; } .gaz-szpalty { grid-template-columns: minmax(0, 1fr); gap: 4px; } .gaz aside { border-left: 0; padding-left: 0; } .film-dol { padding: 8px; gap: 6px; } .film-dol button { padding: 6px 9px; } .film-gora > b { font-size: 19px; } }
+
+/* okno „Ekspansja” i sektory na mapie */
+.ek-prace { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin: 0 0 8px; padding: 7px 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--panel-2); font-size: 13px; }
+.ek-akwen { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; } .ek-akwen button { margin-left: auto; }
+.ek-filtr { margin: 6px 0 8px; gap: 6px; }
+.ek-poz { color: var(--zloty); letter-spacing: 1px; font-size: 11px; white-space: nowrap; } .ek-poz i { color: var(--muted); font-style: normal; }
+.ek-kto { display: grid; gap: 3px; } .ek-karta.wybrana { outline: 2px solid var(--zloty); }
+.ek-karta > b { display: flex; align-items: center; gap: 7px; }
+.ek-rywal { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; width: 100%; padding-top: 6px; border-top: 1px solid #ffffff14; } .ek-rywal button { max-width: 100%; white-space: normal; text-align: left; }
+.ek-obszar { cursor: pointer; text-align: left; color: inherit; } .ek-obszar:hover { border-color: var(--zloty); }
+.eks-znak > span { display: grid; place-items: center; width: 100%; height: 100%; border-radius: 50%; background: color-mix(in srgb, var(--k) 72%, #0b1830); border: 2px solid #0b1830; box-shadow: 0 0 0 1.5px var(--k), 0 2px 6px #0008; cursor: pointer; }
+.eks-znak.wolny > span { background: #1b2c44d9; border-style: dashed; border-color: #cfdbe8; box-shadow: 0 2px 6px #0006; }
+.eks-znak.moj > span { box-shadow: 0 0 0 2.5px #ffdb83, 0 2px 6px #0008; }
+.eks-znak > b { position: absolute; right: -5px; top: -5px; min-width: 16px; padding: 0 3px; border-radius: 9px; background: #0b1830; color: #ffe7b0; font: 700 11px/16px "DM Sans", sans-serif; text-align: center; }
+.eks-znak.sporny > span { animation: eks-spor 1.1s infinite alternate; } @keyframes eks-spor { to { box-shadow: 0 0 0 5px #f87171; } }
+.eks-znak.trwa::after { content: ''; position: absolute; inset: -5px; border: 2px dashed #ffdb83; border-radius: 50%; }
+.eks-akwen > span { position: absolute; transform: translate(-50%, -50%); display: grid; justify-items: center; padding: 4px 10px; border-radius: 10px; border: 1px solid #ffffff2e; background: #0b1830d9; color: #eaf2fb; font: 600 12px "DM Sans", sans-serif; white-space: nowrap; cursor: pointer; }
+.eks-akwen i { position: absolute; left: 0; top: 6px; bottom: 6px; width: 3px; border-radius: 3px; } .eks-akwen small { color: #b9c9da; font-weight: 500; } .eks-akwen.moj > span { border-color: #ffdb83; }
+#map.tryb-ekspansji .symbol-znacznika, #map.tryb-ekspansji .szlak-morski, #map.tryb-ekspansji .szlak-tlo { display: none; }
+#map.oddalona .eks-akwen > span { font-size: 11px; padding: 3px 7px; } #map.oddalona .eks-akwen small { display: none; }
+@media (prefers-reduced-motion: reduce) { .eks-znak.sporny > span { animation: none; box-shadow: 0 0 0 4px #f87171; } }
+#map.tryb-ekspansji .leaflet-marker-icon.miasto, #map.tryb-ekspansji .kolej, #map.tryb-ekspansji .kolej-tlo, #map.tryb-ekspansji .obszar-miasta { display: none; }
+@media (max-width: 420px) { .legenda { gap: 3px; } .legenda button { padding: 7px; } #raport-tury { font-size: 0; gap: 0; } #raport-tury .ik-ui { width: 18px; height: 18px; } }

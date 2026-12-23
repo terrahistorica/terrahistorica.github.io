@@ -202,6 +202,7 @@
     if (zWplywami && !bogate) AI.wplywy(stan, n, Math.min(naW, N.skarb - rezW * 0.5));
     AI.zwyciestwo(stan, n, N);   // nagrody, wielki program, wybory światowe (js/zwyciestwo.js)
     if (AI.bronie) AI.bronie(stan, n, N, Math.max(0, N.skarb - rezW * 0.5) * M.ZASADY.bronie.ai.skarb);   // js/bronie.js
+    if (AI.ekspansja) AI.ekspansja(stan, n, N, Math.min(Math.max(0, N.skarb - rezW * 0.5) * 0.5, M.podatki(stan, n).netto * (wojna ? 0.15 : 0.35)));   // wyprawy i placówki (js/ekspansja.js)
     miasta(stan, n, N, wojna, potrz);
     budowa(stan, n, N, wojna, potrz);
     if (M.mocarstwo(stan, n)) wydajNadwyzke(stan, n, N, wojna);   // mocarstwo nie gromadzi pieniędzy: nadwyżka idzie w gospodarkę

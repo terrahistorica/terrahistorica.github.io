@@ -33,6 +33,7 @@ window.IkonyGry = (() => {
     technologia: 'M8 3h8m-6 0v6L3 20h18L14 9V3M7 14h10',
     stabilnosc: 'M12 2v18M6 21h12M3 6h18M6 6l-4 9q4 4 8 0ZM18 6l-4 9q4 4 8 0Z',
     wplywy: 'M12 2a10 10 0 1 0 .01 0ZM2 12h20M12 2q-9 10 0 20 9-10 0-20Z',
+    ekspansja: 'M12 2a10 10 0 1 0 .01 0ZM12 2v3m0 14v3M2 12h3m14 0h3M15.500 8.500 10.500 10.500 8.500 15.500 13.500 13.500Z',   // kompas
     zamknij: 'M5 5l14 14m0-14L5 19',
     ukryj: 'M5 12h14',
     arsenal: 'M12 10.5a1.5 1.5 0 1 0 .01 0M10 9 6.5 3A10 10 0 0 0 2 11.5h7M15 11.5h7A10 10 0 0 0 17.5 3L14 9M10 15l-3.500 6a10 10 0 0 0 11 0L14 15',   // znak promieniowania

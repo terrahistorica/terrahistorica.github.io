@@ -27,6 +27,7 @@
   }
   GM.symbol = svgSymbolu;
   // symbol z Z.ZNAKI wstawiony w tekst okna: GM.znak('sprzet', 'f22'), GM.znak('baza')
+  GM.symbol = (s, k, px = 18) => svgSymbolu(s, k, px).replace('class="sz"', 'class="sz w-tekscie"');
   GM.znak = (grupa, id, px = 18) => { const z = id === undefined ? M.ZNAKI[grupa] : M.ZNAKI[grupa][id]; return svgSymbolu(z[0], z[1], px).replace('class="sz"', 'class="sz w-tekscie"'); };
   function marginesyOpisu() {
     const panel = document.getElementById('panel-teren');
@@ -258,7 +259,7 @@
     L0.onAdd = () => {
       const d = L.DomUtil.create('div', 'legenda');
       const Zn = M.ZNAKI, w = ([s, k], opis) => `<div>${svgSymbolu(s, k, 24)}<span>${opis}</span></div>`;
-      d.innerHTML = `<button class="maly" type="button" data-co="legenda" aria-expanded="false">${ikona("mapa")} Legenda</button><button class="maly" type="button" data-co="podklad" title="Zmień podkład mapy: fizyczna szczegółowa → fizyczna → bez podkładu"></button><button class="maly" type="button" data-co="obiekty"></button><button class="maly" type="button" data-co="wplywy" aria-pressed="false" title="Mapa wpływów: mniejsze kraje w barwach mocarstwa, które prowadzi; sporne w paski">${ikona('wplywy')}<span>Wpływy</span></button><div class="legenda-lista" hidden>
+      d.innerHTML = `<button class="maly" type="button" data-co="legenda" title="Legenda" aria-label="Legenda" aria-expanded="false">${ikona("mapa")} Legenda</button><button class="maly" type="button" data-co="podklad" title="Zmień podkład mapy: fizyczna szczegółowa → fizyczna → bez podkładu"></button><button class="maly" type="button" data-co="obiekty"></button><button class="maly" type="button" data-co="wplywy" aria-pressed="false" title="Mapa wpływów: mniejsze kraje w barwach mocarstwa, które prowadzi; sporne w paski">${ikona('wplywy')}<span>Wpływy</span></button><button class="maly" type="button" data-co="ekspansja" aria-pressed="false" title="Wyspy, akweny i sektory ekspansji">${ikona('ekspansja')}<span>Ekspansja</span></button><div class="legenda-lista" hidden>
         ${w(Zn.stolica, 'twoja stolica')}${w(Zn.stolicaSojusznika, 'stolica sojusznika')}${w(Zn.stolicaWroga, 'stolica wroga')}${w(Zn.stolicaInna, 'stolica mocarstwa')}
         ${Object.entries(Zn.budynki).map(([b, z]) => w(z, M.BUDYNKI[b].nazwa)).join('')}
         ${Object.entries(Zn.surowce).map(([x, z]) => w(z, 'kopalnia: ' + M.SUROWCE[x].nazwa.toLowerCase())).join('')}
@@ -280,7 +281,10 @@
       bp.onclick = () => { const lista = Object.keys(PODKLADY); ustawPodklad(lista[(lista.indexOf(podklad) + 1) % lista.length], true); napis(); };
       napis();
       const bw = d.querySelector('[data-co="wplywy"]');
-      bw.onclick = () => { trybWplywow = !trybWplywow; bw.setAttribute('aria-pressed', String(trybWplywow)); bw.classList.toggle('glowny', trybWplywow); mapa.getContainer().classList.toggle('tryb-wplywow', trybWplywow); poZmianiePodkladu(); };
+      bw.onclick = () => { trybWplywow = !trybWplywow; if (trybWplywow && trybEkspansji) GM.trybEkspansji(false); bw.setAttribute('aria-pressed', String(trybWplywow)); bw.classList.toggle('glowny', trybWplywow); mapa.getContainer().classList.toggle('tryb-wplywow', trybWplywow); poZmianiePodkladu(); };
+      const be = d.querySelector('[data-co="ekspansja"]');
+      GM.trybEkspansji = wl => { if (wl === undefined) return trybEkspansji; if (wl === trybEkspansji) return wl; trybEkspansji = wl; if (wl && trybWplywow) bw.click(); be.setAttribute('aria-pressed', String(wl)); be.classList.toggle('glowny', wl); mapa.getContainer().classList.toggle('tryb-ekspansji', wl); poZmianiePodkladu(); return wl; };
+      be.onclick = () => GM.trybEkspansji(!trybEkspansji);
       const bo = d.querySelector('[data-co="obiekty"]'), napisObiektow = () => {
         bo.innerHTML = ikona('tajne') + '<span>Obiekty</span>';   // stan widać po wyglądzie: wyłączony przycisk jest przygaszony i przekreślony
         bo.title = obiektyWidoczne ? 'Ukryj obiekty na mapie: stolice, budynki, cieśniny, szlaki i znaczniki wojen' : 'Pokaż obiekty na mapie';
@@ -304,7 +308,7 @@
   // ---- Okupacja ----
   // Wzór kresek (jak obszary okupowane na mapach sztabowych) – jeden dla całej mapy, wstawiany do rysunku SVG
   // Mapa wpływów: mniejsze kraje w barwach mocarstwa, które prowadzi (im więcej wpływów, tym mocniejszy kolor), sporne w paski dwóch barw
-  let trybWplywow = false;
+  let trybWplywow = false, trybEkspansji = false;
   function wzorPaskow(a, b) {
     const svg = mapa.getPanes().overlayPane.querySelector('svg'), id = 'wp-' + (a + b).replace(/[^0-9a-z]/gi, '');
     if (!svg) return a;
@@ -702,6 +706,7 @@
          <div class="wyciszony">Gospodarz przejmie firmę, gdy wybuchnie między nimi wojna albo relacje spadną do ${RI.nacjonalizacja}.</div>${[f.od, f.w].includes(ja) ? '<div class="oz-przyciski"><button class="maly" data-mapa="firmy:">Zarządzaj firmami</button></div>' : ''}`,
         { podtytul: nazwa(f.od) + ' → ' + nazwa(f.w), klasa: 'budynek' + (f.za > 0 ? ' w-budowie' : ''), z: 60 });
     }
+    if (GM.rysujEkspansje) GM.rysujEkspansje(stan, ja, { mapa, grupa: znaczniki, esc, kolor: zywy, znacznik, tryb: trybEkspansji });   // js/mapa-ekspansja.js
     podpiszPanstwa();
   };
 

@@ -15,6 +15,12 @@ Pomysły, decyzje i podział na 8 partii: `POMYSLY-ROZWOJ.md`. Gdy starsza sekcj
 - **Partia 8 – scenariusze** (dane: `narzedzia/dane-dawne.js`, `scenariusze/1936h.js`, wydarzenia, nazwy sprzętu i technologie z epoki: `js/epoki.js`): 1914 (22 mocarstwa), 1945 (22), 1962 (28) z równym startem oraz „Historyczny 1936” z prawdziwymi sojuszami, relacjami, siłami i wojną. Zwykły 1936 i 2026 bez zmian. Pola scenariusza: `epoka` ('1936' albo '2026' – z której epoki brać zasady), `dane` (tabele miast, złóż, eksportu z innego scenariusza), `drzewko`, `sprzet`, `atom` (poziom technologii wojska, od którego jest broń atomowa; brak = od razu), `ocieplenie`, `progi` (inne progi dróg do zwycięstwa), `historyczny` i `sily`. Wydarzenia z datami: `Z.WYDARZENIA_EPOKI[scenariusz]`, wpis w dzienniku ma pole `ep`. `epoki.js` wczytuje się po `rywale.js`, a przed `kronika-partii.js`. Nową mapę robi `node narzedzia/scenariusze-dawne.js [rok]`, potem `node narzedzia/ksztalty.js` i `node narzedzia/miasta.js`.
 - **Fabryki poza miastem i nowe symbole:** fabryki broni, huty, rafinerie i składy stoją tylko poza miastem, stocznia wojenna na wybrzeżu (niebieskie punkty na mapie); w starszych zapisach przenoszą się same. Każdy z 27 rodzajów sprzętu, rodzaje wojsk, generałowie, broń masowego rażenia, osłony, nasłuch, satelita i baza mają własny symbol (`js/symbole-gry.js`, przydział i kolory: `Z.ZNAKI`, w oknach `GM.znak(grupa, id, px)`). Bazy za granicą widać na mapie: złota – twoja, czerwona – wroga, szara – innego państwa.
 
+## Ekspansja (23.12.2026)
+
+Lista pomysłów, partii i decyzji: `POMYSLY-EKSPANSJA.md`. Silnik: `js/ekspansja.js`, spis obszarów, akwenów i sektorów: `js/ekspansja-dane.js` (nowy sektor = jeden wiersz), okno (przycisk „Ekspansja”, klawisz X): `js/okno-ekspansji.js`, mapa (przycisk „Ekspansja” pod mapą): `js/mapa-ekspansja.js`.
+
+- **Partie 1–2 – podstawy, wyspy i akweny**: akcja `{ typ: 'ekspansja', co: 'wyprawa' | 'placowka' | 'desant' | 'zadaj' | 'ruch' | 'odkup', s: sektor }`, stan `stan.eks` i `N.eks` (opis na początku pliku). Korzyści zbiera prowadzący w sektorze (`Z.korzysciEkspansji(stan, n)`), akwen kontroluje mocarstwo z największą sumą poziomów baz (`Z.kontrolaAkwenu(stan, akwen)`). Kolejne części dopisują się do list `Z.EKS` (dostęp, ceny, moc, korzyści, tury, ocena komputera).
+
 ## Walka o wpływy (23.12.2026)
 
 Mocarstwa rywalizują o mniejsze kraje. Pełna lista pomysłów, decyzji i etapów: `POMYSLY-WPLYWY.md`. Gdy starsza sekcja mówi co innego, obowiązuje ta.
@@ -250,6 +256,8 @@ Scenariusze 1914, 1936, 1945, 1962 i 2026 dają mapę i epokę. Każde państwo 
 | `scenariusze/1936.js`, `2026.js` | dane scenariuszy (tworzy je `narzedzia/scenariusze.py`) |
 | `scenariusze/1914.js`, `1945.js`, `1962.js` | dane nowych scenariuszy (tworzy je `node narzedzia/scenariusze-dawne.js` z `narzedzia/dane-dawne.js`) |
 | `scenariusze/1936h.js` | **historyczny 1936: sojusze, relacje, wojna i siły – edytujesz ręcznie** |
+| `js/ekspansja-dane.js`, `js/ekspansja.js` | **ekspansja: spis sektorów i akwenów, wyprawy, placówki, spory, ruchy komputera** |
+| `js/okno-ekspansji.js`, `js/mapa-ekspansja.js` | okno „Ekspansja” i sektory na mapie |
 | `js/epoki.js` | **wydarzenia z datami, nazwy sprzętu i technologie dla 1914, 1945, 1962 i historycznego 1936** |
 | `mapy/*.geojson` | uproszczone granice terytoriów |
 | `narzedzia/` | generator map i scenariuszy (Python + shapely), `ksztalty.js` (kształty terytoriów, Node), `miasta.js` i `miasta-dane.js` (miasta, Node) oraz `testy.js` – testy gry |

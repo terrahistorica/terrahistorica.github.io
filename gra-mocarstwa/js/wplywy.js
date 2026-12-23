@@ -28,7 +28,7 @@
     wojna: { sasiedzi: 15, relacje: 15, strefa: 25, poparcie: 0.5 },   // cena napaści na mniejszy kraj
     poBuncie: 40, przewrot: 25
   };
-  const WP = Z.WPLYWY = { akcje: {}, mnozniki: [], blokady: [], poDzialaniu: [], stale: [], runda: [] };
+  const WP = Z.WPLYWY = { akcje: {}, mnozniki: [], blokady: [], poDzialaniu: [], stale: [], obecni: [], runda: [] };   // obecni: kto jeszcze ma w kraju coś stałego (dodaj(kraj, mocarstwo))
   WP.mnozniki.push((stan, n, k) => (Z.wplyw(stan, k, n) >= R.opor.od ? ['opór kraju', R.opor.razy] : null));
   const cudzySatelita = (stan, n, k) => { const p = Z.patroni(stan, k); return p.length > 0 && !p.includes(n); };
   WP.mnozniki.push((stan, n, k) => (cudzySatelita(stan, n, k) ? ['kontrola patrona', R.kontrolaPatrona] : null));
@@ -217,6 +217,7 @@
     for (const x of stan.kopZag || []) dod(x.w, x.od);
     for (const u of stan.umowy) { dod(u.a, u.b); dod(u.b, u.a); }
     for (const x of stan.koncesje) dod(x.od, x.dla);
+    for (const f of WP.obecni) f(stan, dod);
     for (const k of male) {
       const K = kraj(stan, k);
       K.nt = zaokr(netto[k]); K.sk = zaokr(ogr(0.6 + 0.4 * netto[k] / sr, R.cena.kraj[0], R.cena.kraj[1]), 100);

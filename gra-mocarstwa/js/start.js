@@ -20,7 +20,7 @@
         rywale: { agresja: 1.15, czlowiek: 0.2, przewaga: -0.05, koalicja: 0.1 } }
     },
     // tryb prosty: tura, od której widać przycisk (reszta od początku); samouczek: nagroda za krok (×10 mln $)
-    prosty: { kraj: 2, dyplomacja: 3, gospodarka: 4, nauka: 5, wplywy: 6, wojsko: 6, ranking: 10, arsenal: 15 },
+    prosty: { kraj: 2, dyplomacja: 3, gospodarka: 4, nauka: 5, wplywy: 6, wojsko: 6, ekspansja: 8, ranking: 10, arsenal: 15 },
     samouczek: { nagroda: 5 },
     // automaty: odnowienie u tego samego dostawcy, gdy cena wzrosła najwyżej tyle razy; zapas – do wyboru tyle tur zużycia
     automaty: { drozej: 1.2, zapasy: [0, 2, 4, 6] },

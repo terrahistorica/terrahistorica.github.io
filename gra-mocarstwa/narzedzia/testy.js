@@ -44,7 +44,7 @@ if (BLOK === null && !process.argv.includes('po-kolei')) {
 const G = (...p) => path.join(__dirname, '..', ...p);
 globalThis.window = globalThis;
 for (const r of ['2026', '1936', '1936h', '1914', '1945', '1962']) require(G('scenariusze', r + '.js')); require(G('scenariusze', 'bonusy-stale.js')); require(G('scenariusze', 'eksport.js')); require(G('scenariusze', 'zloza.js')); require(G('scenariusze', 'ksztalty.js')); require(G('scenariusze', 'miasta.js'));
-const M = require(G('js', 'logika.js')); for (const p of ['wplywy', 'wplywy-kraje', 'wplywy-gospodarka', 'wplywy-polityka', 'wplywy-wojsko', 'wplywy-swiat', 'bronie', 'apokalipsa', 'zwyciestwo', 'drogi', 'start', 'kraj', 'gospodarka', 'nauka', 'rywale', 'wojna', 'epoki', 'kronika-partii']) require(G('js', p + '.js')); require(G('js', 'ai.js')); require(G('js', 'ai-wplywy.js'));
+const M = require(G('js', 'logika.js')); for (const p of ['wplywy', 'wplywy-kraje', 'wplywy-gospodarka', 'wplywy-polityka', 'wplywy-wojsko', 'wplywy-swiat', 'bronie', 'apokalipsa', 'zwyciestwo', 'drogi', 'start', 'kraj', 'gospodarka', 'nauka', 'rywale', 'wojna', 'epoki', 'ekspansja-dane', 'ekspansja', 'kronika-partii']) require(G('js', p + '.js')); require(G('js', 'ai.js')); require(G('js', 'ai-wplywy.js'));
 const DLUGI = process.argv.includes('dlugi');
 // pokój na start (wojny dopiero od tury 4): testy pojedynczych zasad wypowiadają wojny w 1. turze, więc zasada jest wyłączona;
 // sprawdza ją sekcja 5, a partie komputerów (sekcja 7 i dalej) grają już z nią
@@ -2555,7 +2555,9 @@ naglowek('5w. Rywale i wydarzenia: charaktery, wiadomości, krzywdy, koalicja, d
 if (czesc()) {
   const F = M.ZASADY.rywale, Q = F.krzywdy, akc = (s, a, n = 'POL') => M.akcja(s, n, a), tura = (k, n = 'POL') => { for (const f of M.haki.tura) f(k, n, k.narody[n]); }, runda = k => { k.runda++; for (const f of M.haki.runda) f(k); };
   // dwa pliki logiki nie mogą zdefiniować tej samej funkcji (wyjątki: świadome rozszerzenia)
-  { const fs = require('fs'), w = {}, dozw = new Set(['nowaGra', 'dostosujZapis', 'spelnione', 'opisZadaniaRzadu', 'drogaWlaczona', 'ukrytePrzedInspekcja', 'nietykalny', 'potrzebyZadan', 'punktyZaStrefy']); for (const f of fs.readdirSync(G('js')).filter(f => /\.js$/.test(f) && !/^(okno|opisy|ikony|mapa|symbole|grafiki|interfejs|dzwiek)/.test(f))) for (const x of new Set((fs.readFileSync(G('js', f), 'utf8').match(/^\s*(?:\{ .*?)?Z\.[A-Za-z_]+ = /gm) || []).map(q => q.match(/Z\.([A-Za-z_]+) = $/)[1]))) (w[x] = w[x] || []).push(f); const zle = Object.entries(w).filter(([k, l]) => l.length > 1 && !dozw.has(k)); ok('żadna część gry nie nadpisuje funkcji innej części', !zle.length, zle.map(x => x.join(': ')).join('; ')); }
+  { const fs = require('fs'), w = {}, dozw = new Set(['nowaGra', 'dostosujZapis', 'spelnione', 'opisZadaniaRzadu', 'drogaWlaczona', 'ukrytePrzedInspekcja', 'nietykalny', 'potrzebyZadan', 'punktyZaStrefy']); for (const f of fs.readdirSync(G('js')).filter(f => /\.js$/.test(f) && !/^(okno|opisy|ikony|mapa|symbole|grafiki|interfejs|dzwiek)/.test(f))) for (const x of new Set((fs.readFileSync(G('js', f), 'utf8').match(/^\s*(?:\{ .*?)?Z\.[A-Za-z_]+ = /gm) || []).map(q => q.match(/Z\.([A-Za-z_]+) = $/)[1]))) (w[x] = w[x] || []).push(f); // pliki ekspansji mogą rozszerzyć cudzą funkcję tylko wtedy, gdy najpierw zapamiętują dawną (= Z.nazwa) i wołają ją dalej
+    const rozszerza = (f, x) => /^ekspansja/.test(f) && new RegExp('= Z\\.' + x + '[,;]').test(fs.readFileSync(G('js', f), 'utf8'));
+    const zle = Object.entries(w).filter(([k, l]) => l.filter(f => !rozszerza(f, k)).length > 1 && !dozw.has(k)); ok('żadna część gry nie nadpisuje funkcji innej części', !zle.length, zle.map(x => x.join(': ')).join('; ')); }
   // dane decyzji i wydarzeń
   { const l = Object.entries(M.DYLEMATY), dobre = new Set(['kasa', 'pop', 'nauka', 'bad', 'zol', 'dosw', 'afera', 'inf', 'sur', 'gr', 'rel', 'wpl']);
     ok('24 decyzje, każda ma 2–3 wybory, każdy wybór ma skutek', l.length >= 24 && l.every(([, X]) => X.t && X.ikona && X.o.length >= 2 && X.o.length <= 3 && X.o.every(([n, e]) => n && Object.keys(e).length && Object.keys(e).every(k => dobre.has(k)))));
@@ -2672,6 +2674,55 @@ if (czesc()) {
 }
 
 // ---------------------------------------------------------------------------
+naglowek('5ae. Ekspansja: wyspy, akweny, wyprawy, zdobywanie placówek');
+const EKS = M.ZASADY.ekspansja, RB_EKS = ['2026', '1936', '1936h', '1914', '1945', '1962'];
+const daj = (s, n, id, poz, od = 1) => M.EKS.zmien(s, id, q => { q.p[n] = [poz, od]; });   // placówka od ręki, do testów
+const eksGra = (sc = '2026', gracz = 'POL', runda = 6) => { const s = gra(gracz, 3, sc); s.runda = runda; s.narody[gracz].skarb = 5000; return s; };
+if (czesc()) {
+  // dane: każdy sektor ma miejsce, obszar, korzyść i nazwę; bez powtórek
+  { const zle = [], nazwy = new Set(); for (const [id, S] of Object.entries(M.SEKTORY)) { if (!M.OBSZARY[S.o]) zle.push(id + ' obszar'); if (!S.nazwa || nazwy.has(S.o + S.nazwa)) zle.push(id + ' nazwa'); nazwy.add(S.o + S.nazwa); if (S.akw && !M.AKWENY[S.akw]) zle.push(id + ' akwen'); if (S.p && !(Math.abs(S.p[0]) <= 90 && Math.abs(S.p[1]) <= 220)) zle.push(id + ' miejsce'); if (!S.kor || !(Object.keys(S.kor.mod || {}).length + Object.keys(S.kor.sur || {}).length)) zle.push(id + ' korzyść'); for (const k of Object.keys((S.kor || {}).sur || {})) if (!M.SUROWCE[k]) zle.push(id + ' surowiec'); }
+    ok('sektory: komplet danych (' + Object.keys(M.SEKTORY).length + ')', !zle.length, zle.slice(0, 5).join('; ')); }
+  ok('każdy szlak morski należy do jednego akwenu, a akwen ma wyspy i państwa w zasięgu', Object.keys(M.SZLAKI).every(z => Object.values(M.AKWENY).filter(A => A.szlaki.includes(z)).length === 1) && RB_EKS.every(sc => { const s = M.nowaGra({ scenariusz: sc, gracze: [], ziarno: 1 }); return Object.keys(M.AKWENY).every(a => M.krajeAkwenu(s, a).length >= 2 && M.sektory(s, 'wyspy').filter(id => M.SEKTORY[id].akw === a && M.SEKTORY[id].jeden).length >= 2); }), Object.keys(M.SZLAKI).filter(z => Object.values(M.AKWENY).filter(A => A.szlaki.includes(z)).length !== 1).join());
+  ok('równy start: nikt nie ma placówek; w historycznym 1936 bazy mają dawni właściciele', RB_EKS.every(sc => { const s = M.nowaGra({ scenariusz: sc, gracze: [], ziarno: 2 }), ile = M.scen(s).grywalne.reduce((a, n) => a + M.placowkiEkspansji(s, n).length, 0); return sc === '1936h' ? ile >= 8 && M.placowkiEkspansji(s, '200').length >= 3 : ile === 0; }));
+  // budowa: cena, czas, limit działań
+  const s = eksGra(), P = s.narody.POL, c = M.cenaEkspansji(s, 'POL', 'azory', 'placowka');
+  ok('baza na wyspie: przed turą ' + EKS.od + ' nie, potem koszt od razu, gotowa po ' + EKS.tury[1] + ' turach', (() => { const q = eksGra('2026', 'POL', 1); return !!M.bladEkspansji(q, 'POL', 'azory', 'placowka'); })() && M.akcja(s, 'POL', { typ: 'ekspansja', co: 'placowka', s: 'azory' }).ok && Math.abs(P.skarb - (5000 - c)) < 0.02 && M.poziomPlacowki(s, 'POL', 'azory') === 0 && M.trwaEkspansja(s, 'POL')[0].za === EKS.tury[1]);
+  ok('ta sama praca drugi raz i trzecie działanie naraz są odrzucane', !M.akcja(s, 'POL', { typ: 'ekspansja', co: 'placowka', s: 'azory' }).ok && M.akcja(s, 'POL', { typ: 'ekspansja', co: 'placowka', s: 'kreta' }).ok && !M.akcja(s, 'POL', { typ: 'ekspansja', co: 'placowka', s: 'bermudy' }).ok && M.limitEkspansji(s, 'POL') === EKS.naraz);
+  ok('technologia daje trzecie działanie', (() => { const q = kopia(s); q.narody.POL.tech = q.narody.POL.tech || []; const T = M.techEkspansji(q); if (Array.isArray(q.narody.POL.tech)) q.narody.POL.tech.push(T.id); else q.narody.POL.tech[T.id] = 1; return !M.znaTech(q, 'POL', T.id) || M.limitEkspansji(q, 'POL') === EKS.naraz + 1; })());
+  for (let i = 0; i < EKS.tury[1]; i++) for (const f of M.haki.tura) f(s, 'POL', P);
+  ok('po budowie baza stoi i daje korzyść', M.poziomPlacowki(s, 'POL', 'azory') === 1 && M.poziomPlacowki(s, 'POL', 'kreta') === 1 && M.korzysciEkspansji(s, 'POL').sek.length === 2 && M.korzysciEkspansji(s, 'POL').mod.podatki > 0 && !usterki(s).length, usterki(s)[0]);
+  ok('zajęta wyspa nie przyjmie drugiego mocarstwa, bezludna przyjmie trzy', !!M.bladEkspansji(s, 'DEU', 'azory', 'placowka') && (() => { const q = eksGra(); daj(q, 'DEU', 'rockall', 1); daj(q, 'FRA', 'rockall', 1); const a = M.bladEkspansji(q, 'POL', 'rockall', 'placowka'); daj(q, 'GBR', 'rockall', 1); return !a && !!M.bladEkspansji(q, 'POL', 'rockall', 'placowka'); })());
+  ok('w sektorze zbiera tylko prowadzący; przy równych poziomach ten, kto był wcześniej', (() => { const q = eksGra(); daj(q, 'DEU', 'rockall', 1, 2); daj(q, 'POL', 'rockall', 1, 3); const a = M.prowadzi(q, 'rockall') === 'DEU' && !M.korzysciEkspansji(q, 'POL').sek.length; daj(q, 'POL', 'rockall', 2, 4); return a && M.prowadzi(q, 'rockall') === 'POL' && !M.korzysciEkspansji(q, 'DEU').sek.length; })());
+}
+if (czesc()) {
+  // kontrola akwenu
+  const s = eksGra(); daj(s, 'POL', 'azory', 2); daj(s, 'DEU', 'bermudy', 2);
+  ok('akwen: remis nie daje władzy, przewaga daje', M.kontrolaAkwenu(s, 'patl') === null && (daj(s, 'POL', 'azory', 3), M.kontrolaAkwenu(s, 'patl') === 'POL') && M.akwenyNarodu(s, 'POL').join() === 'patl');
+  ok('bezludna wyspa liczy się w akwenie za pół', (() => { const a = M.silaWAkwenie(s, 'patl').find(x => x.n === 'DEU').ile; daj(s, 'DEU', 'rockall', 1); return Math.abs(M.silaWAkwenie(s, 'patl').find(x => x.n === 'DEU').ile - a - EKS.akwen.bezludna) < 1e-9; })());
+  const bez = eksGra(); ok('cło: rządzący ma większe podatki, najwyżej +' + EKS.akwen.cloMax * 100 + '%', M.cloAkwenow(s, 'POL') > 0 && M.cloAkwenow(s, 'POL') <= EKS.akwen.cloMax && M.cloAkwenow(bez, 'POL') === 0);
+  { const k = M.krajeAkwenu(s, 'patl').find(n => !M.mocarstwo(s, n)); ok('kontrola akwenu daje wpływy w mniejszych krajach w zasięgu', !!k && M.kontrolujeOkolice(s, 'POL', k) && !M.kontrolujeOkolice(s, 'DEU', k)); const cel = M.krajeAkwenu(s, 'patl').find(n => n !== 'POL'); ok('kontrola akwenu: łatwiejszy zwiad', M.szansaZwiadu(s, 'POL', cel) >= M.szansaZwiadu(bez, 'POL', cel)); }
+  { const zas = Object.keys(M.AKWENY).map(a => { const q = eksGra(); for (const id of M.sektory(q, 'wyspy')) if (M.SEKTORY[id].akw === a && M.SEKTORY[id].jeden) { daj(q, 'POL', id, 3); break; } const d = M.krajeAkwenu(q, a).find(n => M.zasieg(bez, 'POL', n) === 'daleko'); return !d || M.zasieg(q, 'POL', d) === 'morze'; }); ok('kontrola akwenu otwiera drogę do dalekich państw', zas.every(Boolean)); }
+  { const sz = M.AKWENY.patl.szlaki[0]; ok('blokady na szlaku: rządzącemu łatwiej, innym trudniej', M.szansaNaSzlaku(s, 'POL', sz, 'blokada') >= M.szansaNaSzlaku(bez, 'POL', sz, 'blokada') && M.szansaNaSzlaku(s, 'DEU', sz, 'blokada') <= M.szansaNaSzlaku(bez, 'DEU', sz, 'blokada')); }
+}
+if (czesc()) {
+  // spór w czasie pokoju
+  const nowy = () => { const s = eksGra(); daj(s, 'POL', 'azory', 1); daj(s, 'FRA', 'bermudy', 2); s.narody.FRA.skarb = 5000; return s; };
+  { const s = nowy(); ok('żądanie: potrzebna własna placówka w akwenie', !!M.bladZadania(s, 'DEU', 'bermudy', 'FRA') && !M.bladZadania(s, 'POL', 'bermudy', 'FRA')); const r0 = M.relacja(s, 'POL', 'FRA'), w = M.akcja(s, 'POL', { typ: 'ekspansja', co: 'zadaj', s: 'bermudy', cel: 'FRA' }); ok('żądanie zaczyna spór i psuje relacje', w.ok && M.incydenty(s).length === 1 && M.incydenty(s)[0].ruch === 'FRA' && M.relacja(s, 'POL', 'FRA') < r0);
+    const x = M.incydenty(s)[0]; s.runda = x.do; for (const f of M.haki.runda) f(s); ok('brak odpowiedzi: rywal ustępuje, wyspa zmienia właściciela', !M.incydenty(s).length && M.poziomPlacowki(s, 'POL', 'bermudy') === 1 && !M.poziomPlacowki(s, 'FRA', 'bermudy') && !!M.bladZadania(s, 'POL', 'bermudy', 'FRA')); }
+  { const s = nowy(); M.EKS.nowySpor(s, 'FRA', 'POL', 'azory'); const ruch = (n, r) => { const N = s.narody[n]; return M.wew.AKCJE.ekspansja(s, n, { co: 'ruch', id: M.incydenty(s)[0].id, r }, N); };
+    ok('podbijanie stawki na zmianę, po ' + EKS.zadanie.podbicia + ' podbiciach impas', ruch('POL', 'podbij').ok && !ruch('POL', 'podbij').ok && ruch('FRA', 'podbij').ok && ruch('POL', 'podbij').ok && !M.incydenty(s).length && M.impas(s, 'azory') === EKS.zadanie.impas && !M.korzysciEkspansji(s, 'POL').mod.podatki && !s.wojny.length);
+    s.runda += EKS.zadanie.impas; for (const f of M.haki.runda) f(s); ok('impas mija i sektor znów daje korzyści', !M.impas(s, 'azory') && M.korzysciEkspansji(s, 'POL').mod.podatki > 0); }
+  { const s = nowy(); M.zmienRelacje(s, 'POL', 'FRA', 90); const c = M.cenaOdkupu(s, 'POL', 'FRA', 'bermudy'), F = s.narody.FRA.skarb, w = M.akcja(s, 'POL', { typ: 'ekspansja', co: 'odkup', s: 'bermudy', cel: 'FRA' }), p = s.propozycje.find(q => q.typ === 'sektor'); if (p) M.haki.propozycja.sektor.przyjmij(s, p); ok('odkupienie wyspy: pieniądze i baza zmieniają właściciela', w.ok && (w.zgoda || !!p) && M.poziomPlacowki(s, 'POL', 'bermudy') === 2 && s.narody.FRA.skarb > F && c > 0, JSON.stringify(w)); }
+  // desant
+  { const s = nowy(); M.akcja(s, 'POL', { typ: 'wojna', cel: 'FRA' }); if (!M.wWojnie(s, 'POL', 'FRA')) s.wojny.push({ a: 'POL', b: 'FRA' }); s.narody.POL.sur.paliwo = 50; s.narody.POL.d.wojsko = 20; const w = M.akcja(s, 'POL', { typ: 'ekspansja', co: 'desant', s: 'bermudy', cel: 'FRA' }); ok('desant tylko w wojnie, raz na turę, udany przejmuje wyspę', !!M.bladDesantu(nowy(), 'POL', 'bermudy', 'FRA') && w.ok && (w.udana ? M.poziomPlacowki(s, 'POL', 'bermudy') === 1 : M.poziomPlacowki(s, 'FRA', 'bermudy') === 2) && !M.akcja(s, 'POL', { typ: 'ekspansja', co: 'desant', s: 'bermudy', cel: 'FRA' }).ok, JSON.stringify(w)); }
+  // upadek państwa i stare zapisy
+  { const s = nowy(); for (const f of M.haki.upadek) f(s, 'FRA', 'DEU'); ok('upadek: bazę na wyspie bierze zwycięzca', M.poziomPlacowki(s, 'DEU', 'bermudy') === 2 && !M.poziomPlacowki(s, 'FRA', 'bermudy')); }
+  { const s = kopia(gra('POL')); delete s.eks; const d = M.dostosujZapis(s); ok('stary zapis bez ekspansji wczytuje się i gra dalej', !!d && !!d.eks && !usterki(d).length); }
+  // komputer rywalizuje
+  for (const sc of ['2026', '1914']) { const s = M.nowaGra({ scenariusz: sc, gracze: [], ziarno: 9 }); for (let i = 0; i < 14; i++) M.dalej(s, 1); const L = M.scen(s).grywalne, z = L.filter(n => M.placowkiEkspansji(s, n).length).length, u = usterki(s); ok(sc + ': po 14 turach placówki ma ' + z + ' z ' + L.length + ' komputerów, bez usterek', z >= L.length * 0.35 && !u.length && !/NaN|undefined/.test(JSON.stringify(s.eks)), u[0]); }
+}
+
+// ---------------------------------------------------------------------------
 naglowek('6. Błędne dane nie psują gry');
 if (czesc()) {
   const s = gra('POL'); bogaty(s, 'POL', 500, 10);
@@ -2728,6 +2779,7 @@ naglowek('8. Losowe klikanie – trzech graczy robi przypadkowe (także bezsenso
     const ile = los([0, 1, 3, 5, 12, 999, -4, 2.7, NaN]);
     const poz = () => los([{ typ: 'pieniadze', ile: los([1, 5, 30, 9999, -3]) }, { typ: 'surowiec', s: sur, ile: los([1, 5, 50, 0]) }, { typ: 'przywilej' }, { typ: 'blokada', c, cel: los(zywe) }, { typ: 'kontrakt', s: sur, ile: los([1, 2, 5, 0, 2.5]), tury: los([4, 8, 12, 3]) }, { typ: 'cos' }, { typ: 'wojska' }, { typ: 'obietnica' }, { typ: 'technologia' }, { typ: 'firma', poz: los([1, 2, 3, 9]) }]);
     const wrog = M.wrogowie(stan, n), inw = () => { const l = stan.inwestycje.filter(i => i.od === n || i.w === n); return l.length ? M.idInwestycji(los(l)) : 'xx'; };
+    if (rnd() < 0.1) { const id = los(M.sektory(stan).concat('xx')), l = M.SEKTORY[id] ? M.placowkiSektora(stan, id) : [], sp = los(M.incydenty(stan).concat({ id: 'xx' })); return los([{ typ: 'ekspansja', co: 'placowka', s: id }, { typ: 'ekspansja', co: 'wyprawa', s: id }, { typ: 'ekspansja', co: los(['placowka', 'wyprawa', 'xx']), s: id }, { typ: 'ekspansja', co: 'zadaj', s: id, cel: l.length ? l[0].n : cel }, { typ: 'ekspansja', co: 'desant', s: id, cel: l.length ? l[0].n : cel }, { typ: 'ekspansja', co: 'odkup', s: id, cel: l.length ? l[0].n : cel }, { typ: 'ekspansja', co: 'ruch', id: sp.id, r: los(['ustap', 'podbij', 'xx']) }]); }
     return los([
       { typ: 'kontrakt', od: cel, s: sur, ile, tury: los([4, 8, 12, 5]) }, { typ: 'kontrakt', od: (los(M.ofertyKontraktow(stan, n)) || {}).od, s: sur, ile: los([1, 2, 4]), tury: los([4, 8, 12]) }, { typ: 'kontrakt', od: los(zywe), s: sur, ile: 1, tury: 4 },
       { typ: 'zerwijKontrakt', id: (los(stan.kontrakty) || {}).id }, { typ: 'eksport', s: sur, ile, zakaz: rnd() < 0.3 ? [cel] : undefined }, { typ: 'kontrakt', od: (los(M.ofertyKontraktow(stan, n, undefined, true)) || {}).od, s: sur, ile: los([1, 2, 5, 8]), tury: los([4, 8, 12]), czarny: true }, { typ: 'zaopatrzenie', s: sur, ile }, { typ: 'kontyngent', cel },

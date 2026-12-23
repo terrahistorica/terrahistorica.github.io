@@ -965,6 +965,8 @@
       else if (co === 'placowka') placowkaOkno(arg);
       else if (co === 'firmy') sklep('budynki', null, 'firmy-zagr');
       else if (co === 'bazy') WO.dowodztwo('bazy');
+      else if (co === 'eks') WO.ekspansja(null, arg);
+      else if (co === 'eksObszar') WO.ekspansja(arg);
       else if (co === 'szturm') szturmMiasta(arg);
       else if (co === 'uwolnij') pytaj(`Uwolnić ${narod(arg).nazwa} z zależności?\n\nPrzestanie płacić trybut.`, { tak: 'Uwolnij', ikona: '🕊️' }).then(ok => { if (ok) wykonaj({ typ: 'uwolnij', cel: arg }); });
     };
@@ -2699,7 +2701,7 @@
     const zeg = $('#pasek [data-zegar]'); if (zeg) zeg.onclick = () => WO.arsenal('zaglada');
     $('#rozkazy').innerHTML = `
       ${[['b-sklep', 'sklep', 'Sklep', 'S'], ['b-karty', 'karty', 'Kontrakty', 'K'], ['b-woj', 'wojsko', 'Wojsko', 'W', 0, 'wojsko'], ['b-dyp', 'dyplomacja', 'Dyplomacja', 'D', oferty + WO.licznikRywali(), 'dyplomacja'],
-        ['b-wp', 'wplywy', 'Wpływy', 'P', WO.licznikPaska(), 'wplywy'], ['b-kraj', 'kraj', 'Kraj', 'U', WO.licznikKraju(), 'kraj'], ['b-gosp', 'gielda', 'Gospodarka', 'G', 0, 'gospodarka'], ['b-nauka', 'nauka', 'Nauka', 'N', WO.licznikNauki(), 'nauka'], ['b-ars', 'arsenal', 'Arsenał', 'A', WO.licznikArs(), 'arsenal'], ['b-rank', 'ranking', 'Ranking', 'R', 0, 'ranking']]
+        ['b-wp', 'wplywy', 'Wpływy', 'P', WO.licznikPaska(), 'wplywy'], ['b-kraj', 'kraj', 'Kraj', 'U', WO.licznikKraju(), 'kraj'], ['b-gosp', 'gielda', 'Gospodarka', 'G', 0, 'gospodarka'], ['b-nauka', 'nauka', 'Nauka', 'N', WO.licznikNauki(), 'nauka'], ['b-eks', 'ekspansja', 'Ekspansja', 'X', WO.licznikEkspansji(), 'ekspansja'], ['b-ars', 'arsenal', 'Arsenał', 'A', WO.licznikArs(), 'arsenal'], ['b-rank', 'ranking', 'Ranking', 'R', 0, 'ranking']]
         .map(([id, ik, nazwa, skrot, licznik, co]) => `<button id="${id}" title="Skrót: ${skrot}" ${co && !M.widacPrzycisk(s, ja, co) ? 'hidden' : ''}>${ikona(ik)}${nazwa}${licznik ? `<b>${licznik}</b>` : ''}</button>`).join('')}`;
     $('#b-panstwo').onclick = () => {
       if (UI.wybrane) { UI.wybrane = null; panelOtwarty = true; renderuj(); }
@@ -2717,6 +2719,7 @@
     $('#b-gosp').onclick = () => WO.gospodarka();
     $('#b-nauka').onclick = () => WO.nauka();
     $('#b-ars').onclick = () => WO.arsenal();
+    $('#b-eks').onclick = () => WO.ekspansja();
     $('#b-rank').onclick = () => ranking();
     $('#b-menu').onclick = menuGry;
     $('#b-tura').onclick = koniecTury;

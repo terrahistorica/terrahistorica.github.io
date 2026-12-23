@@ -284,6 +284,8 @@
     bronie: { chem: ['br-chem', '#a3e635'], bio: ['br-bio', '#a3e635'], atom: ['br-atom', '#fde047'], rakiety: ['rakieta', '#fb923c'] },
     obrona: { maski: ['ob-maski', '#7dd3fc'], szczep: ['ob-szczep', '#7dd3fc'], schrony: ['ob-schrony', '#7dd3fc'], tarcza: ['ob-tarcza', '#7dd3fc'] },
     oczy: { 1936: ['oko-nasluch', '#cbd5e1'], 2026: ['oko-satelita', '#cbd5e1'] },
+    // sektory ekspansji (js/ekspansja-dane.js): klucz = pole „znak” sektora albo jego obszar
+    ekspansja: { wyspy: ['eks-wyspa', '#7fd6a3'], bezludna: ['eks-skaly', '#c2ccd9'] },
     baza: ['baza', '#f5c542'], bazaWroga: ['baza', '#f87171'], bazaInna: ['baza', '#cbd5e1'],
     ciesnina: ['ciesnina', '#7dd3fc'], kanal: ['kanal', '#7dd3fc'],
     szlak: ['statek', '#bfe3ff'], szlakMoj: ['statek', '#f5c542'], blokada: ['blokada', '#f87171'],
@@ -964,7 +966,7 @@
 
   // Państwa o nazwach w liczbie mnogiej: „Niemcy odrzucają”, a nie „Niemcy odrzuca”
   const MNOGIE = ['Stany Zjednoczone', 'Chiny', 'Niemcy (III Rzesza)', 'Niemcy', 'Włochy', 'Indie', 'Węgry', 'Czechy', 'Filipiny', 'Bahamy', 'Wyspy Salomona', 'Zjednoczone Emiraty Arabskie'];
-  const CZAS = { zrywa: 'zrywają', traci: 'tracą', łamie: 'łamią', znosi: 'znoszą', zamyka: 'zamykają', wypowiada: 'wypowiadają', wygrywa: 'wygrywają', udaremnia: 'udaremniają',
+  const CZAS = { żąda: 'żądają', prowadzi: 'prowadzą', dociera: 'docierają', zrywa: 'zrywają', traci: 'tracą', łamie: 'łamią', znosi: 'znoszą', zamyka: 'zamykają', wypowiada: 'wypowiadają', wygrywa: 'wygrywają', udaremnia: 'udaremniają',
     przestaje: 'przestają', przekazuje: 'przekazują', osiąga: 'osiągają', odrzuca: 'odrzucają', odradza: 'odradzają', dotrzymuje: 'dotrzymują', przyjmuje: 'przyjmują',
     zdobywa: 'zdobywają', wysyła: 'wysyłają', sprzedaje: 'sprzedają', kupuje: 'kupują', otrzymuje: 'otrzymują', kontroluje: 'kontrolują', chce: 'chcą', ma: 'mają', jest: 'są',
     bierze: 'biorą', sprowadza: 'sprowadzają', nakłada: 'nakładają', inwestuje: 'inwestują', wydala: 'wydalają', wchodzi: 'wchodzą', zyskuje: 'zyskują', atakuje: 'atakują', uderza: 'uderzają', zajmuje: 'zajmują', przejmuje: 'przejmują', ustępuje: 'ustępują', znika: 'znikają', odchodzi: 'odchodzą', buduje: 'budują', zapowiada: 'zapowiadają', odbiera: 'odbierają' };
@@ -1598,6 +1600,7 @@
     if (rec) for (const [s, ile] of Object.entries(RR.sur)) w[s] = zaokr((w[s] || 0) + ile * rec * (Z.mocarstwo(stan, n) && Z.stopienZloza(stan, n, s) === 0 ? RR.ubogie : 1), 100);
     for (const k of stan.kopZag || []) if (k.od === n && Z.kopalniaZagDziala(stan, k)) w[k.s] = (w[k.s] || 0) + Z.SUROWCE[k.s].wydobycie;   // kopalnie za granicą
     if (Z.mocarstwo(stan, n)) for (const [s, ile] of Object.entries(Z.zlozaNarodu(stan, n))) w[s] = (w[s] || 0) + ile * Z.ZASADY.kontrakty.zdobyte;   // zdobyte złoża eksportowe
+    for (const f of Z.haki.wydobycie) f(stan, n, w);   // placówki z ekspansji (js/ekspansja.js)
     const plony = Z.plony(stan, n);
     if (plony > 0) w.zywnosc = zaokr((w.zywnosc || 0) + plony, 100);
     if (!bezTowarow) for (const [s, ile] of Object.entries(Z.przerob(stan, n, w).na)) w[s] = zaokr((w[s] || 0) + ile, 100);   // stal z huty, paliwo z rafinerii
@@ -6371,7 +6374,7 @@
   };
 
   // wnętrze zasad dla plików z walką o wpływy (js/wplywy*.js); hak(nazwa, …) uruchamia to, co te pliki dopisały do Z.haki
-  Z.haki = { runda: [], tura: [], poczatek: [], akcja: [], wygaslKontrakt: [], poparcie: [], wojna: [], upadek: [], przewrot: [], satelita: [], dochod: [], mnoznikPodatkow: [], cenaKontraktu: [], kopalnia: [], uderzenie: [], ziemia: [], koncesja: [], kraj: [], apokalipsa: [], zadanie: [], propozycja: {} };
+  Z.haki = { runda: [], tura: [], poczatek: [], akcja: [], wygaslKontrakt: [], poparcie: [], wojna: [], upadek: [], przewrot: [], satelita: [], dochod: [], mnoznikPodatkow: [], cenaKontraktu: [], kopalnia: [], uderzenie: [], ziemia: [], koncesja: [], kraj: [], apokalipsa: [], zadanie: [], wydobycie: [], propozycja: {} };
   Z.wew = { AKCJE, NAZWY_PROP, los, wybierz, zaokr, ogr, lb, klucz, calk, wpis, zaplac, niestac, doplata, dodajUlamek, dodajSurowiec, dodajSprzet, dodajObiekt, zniszczBudynek, synchronizuj, wazne, zywy, propozycja, wypowiedzWojne, ustanowSatelite, opuscSojusze, odparty, stracSprzet, przeliczFronty, zdarzenie, nieDziala, naTure, zdejmijBudynek, polegli, zmienWlasciciela, rozstrzygnijWojny, perk, zasiej };
   global.Mocarstwa = Z;
   if (typeof module !== 'undefined') module.exports = Z;
