@@ -161,6 +161,7 @@
     for (const u of kr.ust) dodaj(`ustawa „${Z.USTAWY[u.id].nazwa}”`, Z.USTAWY[u.id]);
     for (const [r, m] of Object.entries(kr.min)) dodaj(`minister: ${Z.nazwaMinistra(r, m)}`, Z.RESORTY[r].zawody[m.z], Z.skutkiMinistra(r, m));
     if (kr.rz) dodaj(`rządzi: ${Z.PARTIE[kr.rz.p].nazwa}`, Z.PARTIE[kr.rz.p]);
+    for (const f of Z.haki.kraj) f(stan, n, dodaj);   // technologie, porozumienie klimatyczne (js/nauka.js)
     for (const [g, v] of Object.entries(kr.gr)) { const q = v < K.grupy.nisko ? 0 : v > K.grupy.wysoko ? 1 : -1; if (q >= 0) dodaj(`${Z.GRUPY[g].nazwa}: ${q ? 'zadowolenie' : 'niezadowolenie'}`, { mod: K.grupy.skutki[g][q] }); }
     return w;
   };

@@ -185,6 +185,7 @@
     }
     if (AI.kraj) AI.kraj(stan, n, N);
     if (AI.gospodarka) AI.gospodarka(stan, n, N);   // prąd, żywność, stal, inflacja, giełda (js/gospodarka.js)
+    if (AI.nauka) AI.nauka(stan, n, N);   // technologie, licencje, satelity, klimat (js/nauka.js)
     if (AI.dowodzenie) AI.dowodzenie(stan, n, N);   // generałowie, ćwiczenia, fronty, okupacja, bazy (js/wojna.js)
     const wojna = M.wrogowie(stan, n).length > 0;
     const potrz = M.potrzebyZadan(stan, n);   // czego wymagają zadania tego państwa (puste, gdy zadań nie ma)

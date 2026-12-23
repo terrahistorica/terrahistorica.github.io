@@ -33,7 +33,7 @@
   Z.plonyKraju = function (stan, n) {
     const N = stan.narody[n], g = N.go;
     if (!g) return { rola: 0, farmy: 0, razem: 0 };
-    const m = (Z.suszaTrwa(stan, n) ? F.rola.susza : 1) * (1 + perk(N, 'farmy'));
+    const m = (Z.suszaTrwa(stan, n) ? F.rola.susza : 1) * (1 + perk(N, 'farmy')) * (stan.kl ? Z.wplywKlimatu(stan).plony : 1);
     const rola = g.rola * (g.ziemie === undefined ? 1 : g.ziemie) * m, farmy = Z.mocBudynkow(stan, n, 'farma') * F.rola.farma * F.rola.zyznosc[Z.zyznosc(stan, n)] * m;
     return { rola, farmy, razem: rola + farmy };
   };
@@ -100,7 +100,7 @@
     if (N.go) skad.push({ co: 'dawna sieć', v: N.go.siec });
     for (const [typ, q] of Object.entries(P.daje)) {
       if (!N.bud[typ]) continue;
-      const v = (typ === 'atomowa' ? Z.mocAtomu(N) : Z.mocBudynkow(stan, n, typ)) * q * (typ === 'wiatrak' || typ === 'panele' ? 1 + perk(N, 'oze') : 1);
+      const v = (typ === 'atomowa' ? Z.mocAtomu(N) : Z.mocBudynkow(stan, n, typ)) * q * (typ === 'wiatrak' || typ === 'panele' ? 1 + perk(N, 'oze') : 1) * (1 + perk(N, 'prad'));
       if (v > 0) { skad.push({ co: Z.BUDYNKI[typ].nazwa.toLowerCase(), v }); daje += v; }
     }
     const l = Object.entries(kto).map(([typ, v]) => ({ co: Z.BUDYNKI[typ].nazwa.toLowerCase(), v })).concat({ co: 'miasta', v: lud }).sort((a, b) => b.v - a.v);

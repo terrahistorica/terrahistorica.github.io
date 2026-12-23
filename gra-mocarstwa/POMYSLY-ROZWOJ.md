@@ -105,7 +105,7 @@ Użytkownik zaakceptował wszystkie 50 pomysłów i dodał poziomy trudności. P
 2. ✅ Twój kraj (14–20, 51).
 3. ✅ Gospodarka (21–26).
 4. ✅ Wojna (27–33, 53, 54).
-5. Nauka (34–37).
+5. ✅ Nauka (34–37).
 6. Rywale i wydarzenia (39, 40, 42–45).
 7. Oprawa (46–50).
 8. Scenariusze (38, 41).
@@ -157,3 +157,14 @@ Użytkownik zaakceptował wszystkie 50 pomysłów i dodał poziomy trudności. P
 - Ustępstwa wojskowe po ultimatum dają bazę na stałe. Gospodarz może ją usunąć najwcześniej po 8 turach, ale traci 25 relacji, a właściciel bazy ma powód do wojny.
 - Konferencji można żądać od 60 punktów wkładu przy froncie co najmniej +30. Wojna kończy się wtedy także dla walczących sojuszników i każdy z nich wybiera swoje warunki. Stary pokój bez warunków i kapitulacja zostały.
 - Okno „Dowództwo” otwiera się z okien „Wojsko” i „Wojna” albo klawiszem H. Nie dodałem dziesiątego przycisku na dole.
+
+**Partia 5**
+- Dodałem dziesiąty przycisk na dole: „Nauka” (klawisz N). Przyciski są trochę węższe, żeby się zmieściły.
+- Punkty badań na turę: 4 i po jednym za każde 10 tys. naukowców. Pierwsza technologia trwa około 3–4 tur, ostatnie w gałęzi około 8. Całe drzewko to mniej więcej 60 tur, więc trzeba wybierać.
+- Technologia, którą zna już kilka mocarstw, jest tańsza (najwyżej o 40%). Dzięki temu słabsi nie zostają bardzo w tyle.
+- Można kupić licencję od mocarstwa, które zna technologię, jeśli relacje są co najmniej 20. Udana kradzież technologii daje też 12 punktów badań.
+- Satelity szpiegowskie są w 2026, a w 1936 zamiast nich stacje nasłuchu. Najwyżej dwa naraz (trzy z ostatnią technologią wywiadu). Pokazują pełne dane państwa i dają +5% siły w wojnie z nim.
+- Klimat działa tylko w nowych czasach (scenariusze od 1960 roku). Świat zaczyna od +1,4 °C. Powyżej 1,5 °C spadają plony i jest więcej katastrof.
+- Porozumienie klimatyczne: emisja −30%, PKB −1,5%, poparcie +1%, lepsze relacje z członkami. Trzej najwięksi truciciele spoza niego tracą relacje. Lewica u władzy może zażądać wejścia do niego.
+- Fundusz klimatyczny daje po 2,5% wpływów w pięciu krajach, raz na 6 tur.
+- Liczby emisji są umowne, nie są prawdziwymi danymi państw.

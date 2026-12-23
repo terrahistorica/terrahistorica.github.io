@@ -10,7 +10,7 @@
 // ============================================================================
 (function (global) {
   'use strict';
-  const Z = global.Mocarstwa, W = Z.wew, WP = Z.WPLYWY, { AKCJE, zaokr, ogr, wpis, doplata, polegli } = W;
+  const Z = global.Mocarstwa, W = Z.wew, WP = Z.WPLYWY, { AKCJE, zaokr, ogr, wpis, doplata, polegli, perk } = W;
   const F = Z.ZASADY.dowodzenie = {
     // kierunki: podział wojsk co „krok” %, od min do max; przelamanie = premia do siły na pozostałych kierunkach za każdy przełamany
     kierunki: { krok: 10, min: 10, max: 70, przelamanie: 0.15 },
@@ -209,6 +209,7 @@
       dodaj('kolej', Q.kolej * Z.poziomKolei(N)); const sp = N.sprzet || {}; dodaj('ciężarówki i transport', Math.min(Q.ciezarowki, ((sp.hemtt || 0) + 10 * (sp.c130 || 0)) / 20));
       if (Z.bazyObok(stan, n, x).length) dodaj('baza w pobliżu', Q.baza);
       if (A && A.konw && A.konw[x] >= stan.runda) dodaj('konwoje', Q.konwoj);
+      dodaj('technologie', perk(N, 'zaop') * 100);
       for (const y of naFroncie(stan, n, x)) if (y.s === 'logistyk') dodaj('logistyk', Z.premiaGenerala(y));
     }
     return { v: ogr(100 + sk.reduce((a, y) => a + y.v, 0), Q.min, 100), sk };
@@ -231,7 +232,7 @@
     const l = naFroncie(stan, n, x);
     if (l.length) { const po = Z.postawa(stan, n, x), lad = Z.rodzajFrontu(stan, n, x) === 'lad';
       for (const g of l) if (g.s === 'teren' || (g.s === 'szturm' && po !== 'obrona') || (g.s === 'obrona' && po !== 'natarcie') || (g.s === 'pancerny' && lad) || (g.s === 'admiral' && !lad) || (g.s === 'lotnik' && Z.mocRodzaju(stan, n, 'lotnictwo') > 0)) v += Z.premiaGenerala(g); }
-    v *= 1 + F.bazy.sila * Math.min(F.bazy.max, Z.bazyObok(stan, n, x).length);
+    v *= (1 + F.bazy.sila * Math.min(F.bazy.max, Z.bazyObok(stan, n, x).length)) * (1 + (Z.premiaOczu ? Z.premiaOczu(stan, n, x) : 0));
     if (N.woj) v *= 1 - F.zaopatrzenie.sila * (1 - Z.zaopatrzenieFrontu(stan, n, x).v / 100);
     return v;
   };
@@ -405,7 +406,7 @@
     const A = armia(stan, n), D = F.doswiadczenie, wr = Z.wrogowie(stan, n), G = F.generalowie;
     // nowi rekruci rozcieńczają doświadczenie
     const zol = Z.zolnierze(N); if (A.zol > 0 && zol > A.zol * 1.02) A.dosw *= A.zol / zol; A.zol = Math.round(zol);
-    A.dosw = ogr(Math.round((A.dosw + (wr.length ? D.wojna * Math.min(D.wojny, wr.length) : -D.spadek)) * 10) / 10, 0, 100);
+    A.dosw = ogr(Math.round((A.dosw + (wr.length ? D.wojna * Math.min(D.wojny, wr.length) * (1 + perk(N, 'doswiadczenie')) : -D.spadek)) * 10) / 10, 0, 100);
     if (A.cwR !== stan.runda - 1 && !wr.length) A.wysz = Math.max(Math.min(A.wysz, Math.round((Z.premiaSzkolWojska ? Z.premiaSzkolWojska(stan, n) : 0) * F.wyszkolenie.dno)), Math.round((A.wysz - F.wyszkolenie.spadek) * 10) / 10, 0);
     for (const g of A.gen) {
       if (g.w && !wr.includes(g.w)) g.w = null; if (!g.w || !zdrowy(stan, g)) continue;

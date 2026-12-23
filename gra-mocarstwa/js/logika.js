@@ -1744,6 +1744,7 @@
       m += ile * S.moc * kontra(S.grupa, W, S.niewidzialny) * (S.przewaga && !panowanie ? Rz.bezPrzewagi : 1);
     }
     if (k === 'lotnictwo') m *= 1 + Math.min(Rz.awacsMax, Rz.awacs * (sp.e3 || 0));
+    m *= 1 + perk(N, 'sila_' + k);   // technologie (js/nauka.js)
     let zaop = N.zaop ? 1 : R.wojna.niezaopatrzone;
     if (k === 'wojsko') {
       const log = Math.min(Rz.logistykaMax, Rz.logistyka * ((sp.hemtt || 0) + 10 * (sp.c130 || 0)));
@@ -2666,7 +2667,7 @@
     const N = poziomy(stan.narody[n]), C = poziomy(stan.narody[cel]);
     const wywiadSojuszu = stan.sojusze.length ? Z.ZASADY.sojusz.wywiad * Math.min(Z.ZASADY.sojusz.manewryMax, Z.sojusznicyTraktatowi(stan, cel).length) : 0;   // sojusznicy celu ostrzegają jego służby
     const siatki = stan.narody[cel].obiekty.reduce((a, o) => a + (o.siatka === n ? 1 : 0), 0);   // własne siatki agentów u celu pomagają
-    return ogr(0.5 + (Z.zd(stan, n).tajneSzansa || 0) + 0.08 * (N.wywiadZ - C.wywiadW) + 0.02 * C.wplywy + 0.04 * siatki + 0.02 * (N.technologia - C.technologia) - wywiadSojuszu, 0.1, 0.9);
+    return ogr(0.5 + (Z.zd(stan, n).tajneSzansa || 0) + 0.08 * (N.wywiadZ - C.wywiadW) + 0.02 * C.wplywy + 0.04 * siatki + 0.02 * (N.technologia - C.technologia) - wywiadSojuszu + perk(stan.narody[n], 'zwiad'), 0.1, 0.9);
   };
   Z.kosztFlagi = (stan, n, cel) => zaokr(Z.ZASADY.tajne.flaga * doplata(stan.narody[n]) * znizkaWywiadu(stan, n, cel));
   // cele nowych operacji tajnych (wersja 18): wskazane w a albo domyślne; { blad } gdy nie da się
@@ -3003,7 +3004,7 @@
   };
   Z.limitZwiadow = (stan, n) => Z.ZASADY.zwiady.limit + Math.floor(Z.wartoscDzialu('wywiadZ', poziomy(stan.narody[n]).wywiadZ) / Z.ZASADY.zwiady.agentow);
   Z.zwiadyTeraz = (stan, n) => { const z = stan.narody[n].zw; return z && z.r === stan.runda ? z.ile : 0; };
-  Z.szansaZwiadu = (stan, n, cel) => { const R = Z.ZASADY.zwiady, p = Z.placowka(stan, n, cel); return ogr(R.szansa + (p ? Z.ZASADY.placowki.gospodarz[p.rodzaj].zwiad : 0) + R.zaPoziom * (poziomy(stan.narody[n]).wywiadZ - poziomy(stan.narody[cel]).wywiadW), R.min, R.max); };
+  Z.szansaZwiadu = (stan, n, cel) => { const R = Z.ZASADY.zwiady, p = Z.placowka(stan, n, cel); return ogr(R.szansa + (p ? Z.ZASADY.placowki.gospodarz[p.rodzaj].zwiad : 0) + R.zaPoziom * (poziomy(stan.narody[n]).wywiadZ - poziomy(stan.narody[cel]).wywiadW) + perk(stan.narody[n], 'zwiad'), R.min, R.max); };
   Z.kosztZwiadu = (stan, n, rodzaj, cel) => zaokr(Z.ZASADY.zwiady.ceny[rodzaj] * doplata(stan.narody[n]) * znizkaWywiadu(stan, n, cel));
   // budynki celu w mieście (przypisane do niego) albo w kole o promieniu ZASADY.zwiady.promien wokół punktu
   Z.budynkiWObszarze = function (stan, cel, obszar) {
@@ -3816,7 +3817,7 @@
     // wymiana technologii: sojusznik z wyższą technologią pomaga nadrabiać
     if (stan.sojusze.length && Z.sojusznicyTraktatowi(stan, n).some(x => stan.narody[x].d.technologia > N.d.technologia)) dodajUlamek(N, 'technologia', R.sojusz.technologia);
     // katastrofa lokalna
-    if (stan.runda > 1 && los(stan) < R.katastrofy.lokalna * (N.kat || 1) * (1 - perk(N, 'szczescie'))) katastrofaLokalna(stan, n);
+    if (stan.runda > 1 && los(stan) < R.katastrofy.lokalna * (N.kat || 1) * (Z.wplywKlimatu ? Z.wplywKlimatu(stan).katastrofy : 1) * (1 - perk(N, 'szczescie'))) katastrofaLokalna(stan, n);
     if (stan.runda > 1 && los(stan) < R.szczescie * (1 + perk(N, 'szczescie'))) dobreWydarzenie(stan, n);
     if (!zd.bezChaosu && N.d.stabilnosc <= -4 && los(stan) < 0.3) {
       const mozliwe = Object.keys(Z.DZIALY).filter(k => !Z.DZIALY[k].minus && !Z.DZIALY[k].pochodny && k !== 'stabilnosc' && N.d[k] > 0);
@@ -4918,7 +4919,7 @@
           else { const o = zasiej(stan, cel, 'kor', null); skutek = o ? 'afera korupcyjna w jednym z budynków – korupcja +6%' : 'próba przekupienia urzędników – brak budynków, bez skutku'; }
         }
         else if (a.rodzaj === 'wplywy') { const o = zasiej(stan, cel, 'siatka', n); skutek = o ? 'obca siatka agentów w jednym z budynków – wpływy obcych mocarstw +4%' : 'brak budynków, w których dałoby się ukryć agentów'; }
-        else if (a.rodzaj === 'kradziez') { dodajUlamek(C, 'technologia', -R.nauka.kradziez); dodajUlamek(N, 'technologia', R.nauka.kradziez); skutek = `wykradziono technologie – ubyło ${Z.liczba(R.nauka.kradziez * Z.DZIALY.technologia.jedn.krok, 1)} tys. naukowców`; }
+        else if (a.rodzaj === 'kradziez') { dodajUlamek(C, 'technologia', -R.nauka.kradziez); dodajUlamek(N, 'technologia', R.nauka.kradziez); skutek = `wykradziono technologie – ubyło ${Z.liczba(R.nauka.kradziez * Z.DZIALY.technologia.jedn.krok, 1)} tys. naukowców${Z.kradziezBadan ? Z.kradziezBadan(stan, n, cel) : ''}`; }
         else if (a.rodzaj === 'cyber') {
           const do_ = stan.runda + T.cyber - (C.tura < stan.runda ? 1 : 0);
           if (cele.co === 'kolej') { C.kolejStop = do_; skutek = `cyberatak – kolej stoi przez ${T.cyber} tury`; }
@@ -6310,8 +6311,8 @@
   };
 
   // wnętrze zasad dla plików z walką o wpływy (js/wplywy*.js); hak(nazwa, …) uruchamia to, co te pliki dopisały do Z.haki
-  Z.haki = { runda: [], tura: [], poczatek: [], akcja: [], wygaslKontrakt: [], poparcie: [], wojna: [], upadek: [], przewrot: [], satelita: [], dochod: [], mnoznikPodatkow: [], cenaKontraktu: [], kopalnia: [], uderzenie: [], ziemia: [], koncesja: [], apokalipsa: [], zadanie: [], propozycja: {} };
-  Z.wew = { AKCJE, NAZWY_PROP, los, wybierz, zaokr, ogr, lb, klucz, calk, wpis, zaplac, niestac, doplata, dodajUlamek, dodajSurowiec, dodajSprzet, dodajObiekt, zniszczBudynek, synchronizuj, wazne, zywy, propozycja, wypowiedzWojne, ustanowSatelite, opuscSojusze, odparty, stracSprzet, przeliczFronty, zdarzenie, nieDziala, naTure, zdejmijBudynek, polegli, zmienWlasciciela, rozstrzygnijWojny };
+  Z.haki = { runda: [], tura: [], poczatek: [], akcja: [], wygaslKontrakt: [], poparcie: [], wojna: [], upadek: [], przewrot: [], satelita: [], dochod: [], mnoznikPodatkow: [], cenaKontraktu: [], kopalnia: [], uderzenie: [], ziemia: [], koncesja: [], kraj: [], apokalipsa: [], zadanie: [], propozycja: {} };
+  Z.wew = { AKCJE, NAZWY_PROP, los, wybierz, zaokr, ogr, lb, klucz, calk, wpis, zaplac, niestac, doplata, dodajUlamek, dodajSurowiec, dodajSprzet, dodajObiekt, zniszczBudynek, synchronizuj, wazne, zywy, propozycja, wypowiedzWojne, ustanowSatelite, opuscSojusze, odparty, stracSprzet, przeliczFronty, zdarzenie, nieDziala, naTure, zdejmijBudynek, polegli, zmienWlasciciela, rozstrzygnijWojny, perk };
   global.Mocarstwa = Z;
   if (typeof module !== 'undefined') module.exports = Z;
 })(typeof window !== 'undefined' ? window : globalThis);

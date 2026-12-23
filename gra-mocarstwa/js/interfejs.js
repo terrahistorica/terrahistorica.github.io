@@ -2592,7 +2592,7 @@
   // „Jak grać”: krótki wstęp i spis stron „Dane” (treść: js/opisy.js); działa też z menu głównego
   function zasady(powrot) {
     const grupy = {};
-    for (const [k, T] of Object.entries(OPISY)) (grupy[T.g] = grupy[T.g] || []).push([k, T]);
+    for (const [k, T] of Object.entries(OPISY)) if (!T.gdy || T.gdy()) (grupy[T.g] = grupy[T.g] || []).push([k, T]);
     const o = okno(`<h2>❓ Jak grać</h2>
       <p><b>Cel:</b> jako pierwszy przejdź do końca jedną z dróg do zwycięstwa. Zacznij od stron „Podstawy”, a resztę czytaj wtedy, gdy będzie potrzebna. Te same strony otwiera przycisk 📄 Dane w każdym oknie gry.</p>
       ${Object.entries(grupy).map(([g, l]) => `<h3 class="sekcja">${esc(g)}</h3><div class="spis-tematow">${l.map(([k, T]) => `<button data-dane="temat:${k}">${T.i} ${esc(T.t)}</button>`).join('')}</div>`).join('')}
@@ -2676,7 +2676,7 @@
     const zeg = $('#pasek [data-zegar]'); if (zeg) zeg.onclick = () => WO.arsenal('zaglada');
     $('#rozkazy').innerHTML = `
       ${[['b-sklep', 'sklep', 'Sklep', 'S'], ['b-karty', 'karty', 'Kontrakty', 'K'], ['b-woj', 'wojsko', 'Wojsko', 'W', 0, 'wojsko'], ['b-dyp', 'dyplomacja', 'Dyplomacja', 'D', oferty, 'dyplomacja'],
-        ['b-wp', 'wplywy', 'Wpływy', 'P', WO.licznikPaska(), 'wplywy'], ['b-kraj', 'kraj', 'Kraj', 'U', WO.licznikKraju(), 'kraj'], ['b-gosp', 'gielda', 'Gospodarka', 'G', 0, 'gospodarka'], ['b-ars', 'arsenal', 'Arsenał', 'A', WO.licznikArs(), 'arsenal'], ['b-rank', 'ranking', 'Ranking', 'R', 0, 'ranking']]
+        ['b-wp', 'wplywy', 'Wpływy', 'P', WO.licznikPaska(), 'wplywy'], ['b-kraj', 'kraj', 'Kraj', 'U', WO.licznikKraju(), 'kraj'], ['b-gosp', 'gielda', 'Gospodarka', 'G', 0, 'gospodarka'], ['b-nauka', 'nauka', 'Nauka', 'N', WO.licznikNauki(), 'nauka'], ['b-ars', 'arsenal', 'Arsenał', 'A', WO.licznikArs(), 'arsenal'], ['b-rank', 'ranking', 'Ranking', 'R', 0, 'ranking']]
         .map(([id, ik, nazwa, skrot, licznik, co]) => `<button id="${id}" title="Skrót: ${skrot}" ${co && !M.widacPrzycisk(s, ja, co) ? 'hidden' : ''}>${ikona(ik)}${nazwa}${licznik ? `<b>${licznik}</b>` : ''}</button>`).join('')}`;
     $('#b-panstwo').onclick = () => {
       if (UI.wybrane) { UI.wybrane = null; panelOtwarty = true; renderuj(); }
@@ -2692,6 +2692,7 @@
     $('#b-wp').onclick = () => WO.lista();
     $('#b-kraj').onclick = () => WO.krajOkno();
     $('#b-gosp').onclick = () => WO.gospodarka();
+    $('#b-nauka').onclick = () => WO.nauka();
     $('#b-ars').onclick = () => WO.arsenal();
     $('#b-rank').onclick = () => ranking();
     $('#b-menu').onclick = menuGry;
@@ -2778,7 +2779,7 @@
       <div class="siatka">
         ${M.mocarstwo(s, kto) && M.znanyWyscig(s, ja, kto)[0] ? (x => `<span>Zwycięstwo</span><span>${M.DROGI[x.id].ikona} ${esc(M.DROGI[x.id].nazwa)} ${Math.round(x.p * 100)}%</span>`)(M.znanyWyscig(s, ja, kto)[0]) : ''}
         ${jawne ? `<span>Potęga</span><span>${ikona("potega")} ${M.potega(s, kto)}</span>` : `<span>Potęga</span><span>${rPot ? `${ikona("potega")} ${rPot.d.potega}${zTury(rPot)}` : nieznane('wojsko')}</span>`}
-        ${WO.krajPanel(kto)}${WO.gospPanel(kto)}
+        ${WO.krajPanel(kto)}${WO.gospPanel(kto)}${WO.naukaPanel(kto)}
         ${M.ochronaStartu(s, kto) ? `<span>Ochrona na start</span><span class="zielony">🛡️ ${M.ochronaStartu(s, kto)} ${tury(M.ochronaStartu(s, kto))}</span>` : ''}
         ${moje ? `<span>Przyjaciele</span><span>${M.przyjaciele(s, kto).length} <small class="wyciszony">podatki +${Math.round(100 * M.ZASADY.przyjazn.podatki * Math.min(M.ZASADY.przyjazn.max, M.przyjaciele(s, kto).length))}%</small></span>` : ''}
         ${jawne && N.glowice ? `<span>Głowice jądrowe</span><span>${'☢️'.repeat(N.glowice)} <small class="wyciszony">obrona +${Math.round(N.glowice * M.ZASADY.glowicaObrona * 100)}%${M.nietykalny(s, kto) ? ' · nietykalne' : ''}</small></span>` : ''}
