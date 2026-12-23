@@ -13,7 +13,7 @@
     progi: { kontrakty: 25, strefa: 50, danina: 75, satelita: 100 },
     odblokuj: [0, 10, 25, 50],         // przy tylu % wpływów pojawiają się kolejne działania
     akcje: { baza: 3, zaDyplomacje: 3, max: 6 },   // działań na turę: baza + 1 za każde „zaDyplomacje” poziomów siły dyplomacji
-    punkty: 0.2,                       // punktów do zwycięstwa co turę za każdy kraj w strefie (5 krajów = 1 punkt)
+    punkty: 0.2,                       // punktów nagrody co turę za każdy kraj w strefie (8 punktów = nagroda do wyboru, js/zwyciestwo.js)
     kontrakty: { 25: 0.1, 50: 0.2, 75: 0.25 },     // tańsze kontrakty w kraju według wpływów
     obcaStrefa: 0.15,                  // dopłata do kontraktów w cudzej strefie (gdy samemu ma się tam mniej niż 25%)
     danina: 0.05,                      // część podatków kraju od 75% wpływów
@@ -239,7 +239,7 @@
     const zm = [...new Set([...Object.keys(teraz), ...Object.keys(byly)])].filter(k => stan.narody[k].zyje).map(k => ({ k, t: teraz[k] || 0, d: (teraz[k] || 0) - (byly[k] || 0) }));
     N.wpOst = teraz;
     const pkt = Z.punktyZaStrefy(stan, n);
-    if (pkt) N.raport.push(`🌐 Strefa wpływów: ${Z.strefa(stan, n).length} ${Z.strefa(stan, n).length === 1 ? 'kraj' : 'krajów'}, +${W.lb(pkt)} pkt na turę.`);
+    if (pkt) N.raport.push(`🌐 Strefa wpływów: ${Z.strefa(stan, n).length} ${Z.strefa(stan, n).length === 1 ? 'kraj' : 'krajów'}, do nagrody +${W.lb(pkt)} na turę.`);
     for (const x of zm.filter(x => Math.abs(x.d) >= 0.5).sort((a, b) => a.d - b.d).slice(0, 8)) N.raport.push(`🌐 ${x.d < 0 ? '⚠ ' : ''}${stan.narody[x.k].nazwa}: wpływy ${Math.round(x.t)}% (${x.d > 0 ? '+' : '−'}${W.lb(Math.abs(zaokr(x.d)))}%).`);
   });
 

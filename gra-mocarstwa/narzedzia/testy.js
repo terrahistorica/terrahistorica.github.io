@@ -33,7 +33,7 @@ if (BLOK === null && !process.argv.includes('po-kolei')) {
     let d = 0, z = 0;
     w.forEach((x, i) => { const m = x.tekst.match(/WYNIK (\d+) (\d+)/); console.log(x.tekst.replace(/\nWYNIK.*\n?/, '').trimEnd()); if (m) { d += +m[1]; z += +m[2]; } else { z++; console.log(`  ✘ BŁĄD: część ${i} przerwana (kod ${x.kod})`); } });
     const p = w.map(x => x.tekst.match(/^PARTIA ([01])$/m)).filter(Boolean).map(m => +m[1]);
-    if (p.length) { const dobrze = p.filter(Boolean).length >= p.length - 1; if (dobrze) d++; else z++; console.log(`  ${dobrze ? '✔' : '✘ BŁĄD:'} gry kończą się wykonaniem zadań w ${p.filter(Boolean).length} z ${p.length} partii (dopuszczalna jedna bez zwycięzcy)`); }
+    if (p.length) { const dobrze = p.filter(Boolean).length >= p.length - 1; if (dobrze) d++; else z++; console.log(`  ${dobrze ? '✔' : '✘ BŁĄD:'} gry kończą się zwycięstwem w ${p.filter(Boolean).length} z ${p.length} partii (dopuszczalna jedna bez zwycięzcy)`); }
     try { require('fs').writeFileSync(plikCzasow, JSON.stringify(w.map(x => x.s))); } catch (e) { /* bez zapisu czasów */ }
     if (process.argv.includes('czasy')) console.log('\nCzasy części: ' + w.map((x, i) => `${i}: ${x.s.toFixed(1)} s`).join(', '));
     console.log('\n' + (z ? `✘ ${z} sprawdzeń NIE przeszło, ${d} przeszło.` : `✔ Wszystkie ${d} sprawdzeń przeszło.`));
@@ -44,7 +44,7 @@ if (BLOK === null && !process.argv.includes('po-kolei')) {
 const G = (...p) => path.join(__dirname, '..', ...p);
 globalThis.window = globalThis;
 require(G('scenariusze', '2026.js')); require(G('scenariusze', '1936.js')); require(G('scenariusze', 'bonusy-stale.js')); require(G('scenariusze', 'eksport.js')); require(G('scenariusze', 'zloza.js')); require(G('scenariusze', 'ksztalty.js')); require(G('scenariusze', 'miasta.js'));
-const M = require(G('js', 'logika.js')); for (const p of ['wplywy', 'wplywy-kraje', 'wplywy-gospodarka', 'wplywy-polityka', 'wplywy-wojsko', 'wplywy-swiat', 'bronie', 'apokalipsa']) require(G('js', p + '.js')); require(G('js', 'ai.js')); require(G('js', 'ai-wplywy.js'));
+const M = require(G('js', 'logika.js')); for (const p of ['wplywy', 'wplywy-kraje', 'wplywy-gospodarka', 'wplywy-polityka', 'wplywy-wojsko', 'wplywy-swiat', 'bronie', 'apokalipsa', 'zwyciestwo']) require(G('js', p + '.js')); require(G('js', 'ai.js')); require(G('js', 'ai-wplywy.js'));
 const DLUGI = process.argv.includes('dlugi');
 // pokój na start (wojny dopiero od tury 4): testy pojedynczych zasad wypowiadają wojny w 1. turze, więc zasada jest wyłączona;
 // sprawdza ją sekcja 5, a partie komputerów (sekcja 7 i dalej) grają już z nią
@@ -134,6 +134,9 @@ function usterki(stan) {
     p(!Number.isFinite(N.tw) || N.tw < M.ZASADY.minPoziom || N.tw > M.ZASADY.maxPoziom, 'technologia wojska ' + N.tw);
     p(Object.values(N.resz || {}).some(x => !(x >= 0 && x < 1)), 'zaległe ułamki zużycia ' + JSON.stringify(N.resz));
     p(Object.entries(N.wyczerp || {}).some(([x, q]) => !M.SUROWCE[x] || !Number.isInteger(q) || q < 0 || q > 3), 'wyczerpanie złóż');
+    p((N.nag || []).some(g => g.opcje.length !== 3 || new Set(g.opcje).size !== 3 || g.opcje.some(x => !M.NAGRODY[x])), 'nagrody do wybrania');
+    p(N.prg && !(Number.isInteger(N.prg.et) && N.prg.et >= 0 && N.prg.et <= 5 && Number.isInteger(N.prg.za) && N.prg.za >= 0), 'wielki program');
+    if (M.mocarstwo(stan, n)) p(M.wyscig(stan, n).some(x => !Number.isFinite(x.p) || x.p < 0 || x.p > 1 || x.czesci.some(c => !Number.isFinite(c.jest) || !Number.isFinite(c.cel))), 'postęp dróg do zwycięstwa');
     const Zd = N.zad;
     if (Zd) {
       p(Zd.male.length !== M.ZASADY.zadania.male, 'liczba małych zadań');
@@ -614,7 +617,7 @@ if (czesc()) {
   const R = M.ZASADY.zadania, s0 = M.nowaGra({ scenariusz: '2026', gracze: [], ziarno: 3 });
   ok('zadania mają 30 mocarstw, reszta świata nie', Object.values(s0.narody).filter(N => N.zad).length === 30);
   const s = gra('POL'), N = s.narody.POL, Zd = N.zad;
-  ok(`na początku: ${R.glowne} zadania główne po 30 pkt (różne) i ${R.male} małych, każde innego typu; próg ${R.cel} pkt`, R.glowne === 2 && R.cel === 100 && Zd.duze.length === 2 && Zd.duze.every(z => z && z.pkt === 30) && Zd.duze[0].t !== Zd.duze[1].t && Zd.male.filter(Boolean).length === R.male && new Set(Zd.male.map(z => z.t)).size === R.male);
+  ok(`na początku: ${R.glowne} zadania główne po 30 pkt (różne) i ${R.male} małych, każde innego typu`, R.glowne === 2 && Zd.duze.length === 2 && Zd.duze.every(z => z && z.pkt === 30) && Zd.duze[0].t !== Zd.duze[1].t && Zd.male.filter(Boolean).length === R.male && new Set(Zd.male.map(z => z.t)).size === R.male);
   ok('małe zadania są warte około 10 pkt (8–12, Strefa wpływów 14)', Zd.male.every(z => z.pkt >= 8 && z.pkt <= (z.t === 'przejecie' ? 14 : 12)));
   const wojskowe = z => !!M.ZADANIA.male[z.t].woj;
   ok(`co najmniej ${R.wojskowe} małe zadania wymagają operacji wojskowych`, Zd.male.filter(wojskowe).length >= R.wojskowe);
@@ -642,11 +645,11 @@ if (czesc()) {
   ok('zadanie zalicza się samo po spełnieniu warunku', Zd.pkt === 10 && Zd.male[0] === null && (w2.zadania || []).length === 1);
   M.akcja(s, 'POL', { typ: 'koniecTury' }); M.dalej(s);
   ok('po wykonaniu zadania nowe się nie pojawia', Zd.male.every(z => z === null));
-  // zwycięstwo
-  Zd.pkt = R.cel - 10; Zd.zrobione.push({ nazwa: 'test', pkt: R.cel - 20, r: 1 });
+  // same zadania nie dają zwycięstwa
+  Zd.pkt = 90; Zd.zrobione.push({ nazwa: 'test', pkt: 80, r: 1 });
   Zd.male[1] = { t: 'ambasady', pkt: 10, od: s.runda, start: amb() - 7 };
-  bogaty(s, 'POL'); M.akcja(s, 'POL', { typ: 'placowka', cel: 'FRA', rodzaj: 'ambasada' });
-  ok(`${R.cel} punktów za zadania kończy grę od razu`, s.koniec && s.koniec.powod === 'zadania' && s.koniec.zwyciezca === 'POL');
+  bogaty(s, 'POL'); const nag = (N.nag || []).length; M.akcja(s, 'POL', { typ: 'placowka', cel: 'FRA', rodzaj: 'ambasada' });
+  ok('100 punktów za zadania nie kończy gry (decyzja z 23.12.2026) – zadanie daje nagrodę', Zd.pkt === 100 && !s.koniec && N.nag.length === nag + 1);
   // sama potęga nie wygrywa
   const t = gra('POL'); for (const k in t.narody.POL.d) t.narody.POL.d[k] = M.DZIALY[k].minus ? 0 : 10;
   t.narody.POL.zad.duze = [null, null]; t.narody.POL.zad.male = t.narody.POL.zad.male.map(() => null);
@@ -1871,8 +1874,8 @@ if (czesc()) {
   ok('od 50% kraj jest w strefie', M.strefaKraju(s, 'CZE') === 'DEU' && M.strefa(s, 'DEU').length === 1);
   WP.zmien(s, 'CZE', 'POL', -100); ok('w cudzej strefie kontrakty droższe o 15%', blisko(M.haki.cenaKontraktu.map(f => f(s, 'POL', 'CZE')).find(Boolean).m, 1.15));
   for (const k of ['SVK', 'LTU', 'LVA', 'EST']) WP.zmien(s, k, 'DEU', 60);
-  const p0 = M.punktyRazem(s.narody.DEU); runda(s);
-  ok('5 krajów w strefie = 1 punkt na turę', M.punktyRazem(s.narody.DEU) === p0 + 1);
+  const p0 = s.narody.DEU.zad.wpl || 0; runda(s);
+  ok('5 krajów w strefie = 1 punkt nagrody na turę', blisko(s.narody.DEU.zad.wpl, p0 + 1));
   WP.zmien(s, 'SVK', 'DEU', 20); runda(s); ok('od 75% kraj oddaje część podatków', M.daninyWplywow(s, 'DEU').some(x => x.k === 'SVK' && x.ile > 0));
   ok('opór kraju: od 75% zysk o połowę mniejszy', blisko(M.zyskWplywu(s, 'DEU', 'SVK', 'szkola', {}).ile, 1.5));
   s = czysta(); bogaty(s, 'POL'); WP.kraj(s, 'SVK').u = { POL: 99 }; M.akcja(s, 'POL', { typ: 'wplyw', co: 'szkola', cel: 'SVK' });
@@ -2113,6 +2116,45 @@ if (czesc()) {
   { let ile = 0; for (let z = 1; z <= 60; z++) { const k = { ziarno: z * 7919, runda: 12, narody: s.narody, wp: s.wp, satelity: [], scenariusz: '2026', t: s.t, miasta: s.miasta, sankcje: [], umowy: [], koncesje: [], przywileje: [], kontrakty: [], inwestycje: [], kopZag: [], wojny: [], placowki: [], sojusze: [], blokady: [], opozycja: [], relacje: {} }; try { if (M.apoKomputera(k)) ile++; } catch (e) { ile = -99; console.log(e.message); break; } } ok(`komputer dąży do apokalipsy rzadko (${ile} z 60 partii), najwyżej jedno mocarstwo`, ile >= 8 && ile <= 35); }
 }
 
+naglowek('5o. Drogi do zwycięstwa (etap 3)');
+if (czesc()) {
+  const X = M.ZASADY.zwyciestwo, WP = M.WPLYWY, runda = s => { s.runda++; M.swiatOdNowa(s); for (const f of M.haki.runda) f(s); }, akc = (s, a, n = 'POL') => M.akcja(s, n, a), tura = (s, n) => { for (const f of M.haki.tura) f(s, n, s.narody[n]); };
+  const czysta = ust => { const s = gra(['POL', 'DEU'], ust); s.runda = 21; s.apoAI = ''; for (const N of Object.values(s.narody)) N.tura = 21; naTure(s, 'POL'); for (const n of ['POL', 'DEU']) { bogaty(s, n, 20000, 12); s.narody[n].d.stabilnosc = 5; } s.zw = null; M.zw(s); return s; };
+  let s = czysta();
+  ok('drogi mają nazwę, ikonę, opis i własne zakończenie', Object.values(M.DROGI).every(D => D.nazwa && D.ikona && D.opis && D.final) && new Set(Object.values(M.DROGI).map(D => D.final)).size === Object.keys(M.DROGI).length);
+  // Hegemon
+  { const cel = M.celHegemona(s), k = M.maleKraje(s).slice(0, cel); for (const x of k.slice(1)) WP.kraj(s, x).u = { POL: 60 }; runda(s); const p1 = M.postepDrogi(s, 'POL', 'hegemon');
+    ok('Hegemon: brak jednego kraju – warunek niespełniony, postęp poniżej 80%', !p1.ok && p1.tur === 0 && p1.p < 0.8 && p1.p > 0.5); WP.kraj(s, k[0]).u = { POL: 60 }; runda(s); const p2 = M.postepDrogi(s, 'POL', 'hegemon');
+    ok('Hegemon: komplet krajów – liczą się tury utrzymania, alarm dla świata', p2.ok && p2.tur === 1 && !s.koniec && s.zw.alarm['POL|hegemon'] > 0 && s.dziennik.some(d => /jest blisko wygranej: Hegemon/.test(d.tekst)));
+    const r = M.relacja(s, 'POL', 'FRA'); runda(s); ok('alarm: rywale z tury na turę lubią lidera mniej', M.relacja(s, 'POL', 'FRA') <= r - X.alarmRelacje);
+    const q = kopia(s); WP.kraj(q, k[0]).u = {}; runda(q); ok('utrata kraju zeruje licznik', M.postepDrogi(q, 'POL', 'hegemon').tur === 0 && !q.koniec);
+    for (let i = 0; i < X.hegemon.tury && !s.koniec; i++) { for (const x of k) WP.kraj(s, x).u = { POL: 60 }; runda(s); }
+    ok(`Hegemon: wygrana po ${X.hegemon.tury} turach, można grać dalej`, s.koniec && s.koniec.powod === 'hegemon' && s.koniec.zwyciezca === 'POL' && !s.koniec.zamknieta && s.zw.hist.some(h => /🏆/.test(h.t)));
+    const kon = JSON.stringify(s.koniec); for (let i = 0; i < 3; i++) runda(s); ok('po wygranej nie ma drugiego zwycięzcy', JSON.stringify(s.koniec) === kon && akc(s, { typ: 'program' }).blad !== 'Gra zakończona.'); }
+  // Gospodarka
+  s = czysta(); { ok('udziały w PKB świata sumują się do 100%', blisko(Object.keys(s.narody).reduce((a, n) => a + M.udzialPkb(s, n), 0), 1, 0.001)); const stary = X.gospodarka[2026]; X.gospodarka[2026] = M.udzialPkb(s, 'POL') * 0.9; for (let i = 0; i < X.gospodarka.tury; i++) { for (const n of Object.keys(s.narody)) if (n !== 'POL') s.narody[n].blok = 1; runda(s); } const kto = s.koniec; X.gospodarka[2026] = stary; ok('Potęga gospodarcza: udział utrzymany przez kilka tur wygrywa', kto && kto.powod === 'gospodarka'); }
+  // Wielki program
+  s = czysta(); { const N = s.narody.POL; ok('program: potrzebne laboratorium i technologia wojska', (N.tw = 0, /Technologia|technologia/.test(akc(s, { typ: 'program' }).blad)) && (N.tw = 10, /laboratoria/.test(akc(s, { typ: 'program' }).blad))); const m = M.miasta(s, 'POL')[0]; for (let i = 0; i < 3; i++) N.obiekty.push({ typ: 'laboratorium', t: N.stolica, m: m && m.id, poz: 3 });
+    const kasa = N.skarb, rata = M.rataProgramu(s, 'POL'), w = akc(s, { typ: 'program' }); ok('etap programu: pierwsza rata od razu, następnego etapu nie zaczniesz przed końcem', w.ok && blisko(N.skarb, kasa - rata, 0.11) && !akc(s, { typ: 'program' }).ok && N.prg.za === X.nauka.tury[0]);
+    N.skarb = 0; tura(s, 'POL'); ok('bez pieniędzy prace stoją', N.prg.za === X.nauka.tury[0] && N.prg.et === 0); N.skarb = 1e6; const k2 = N.skarb; tura(s, 'POL'); ok('co turę kolejna rata', N.prg.za === X.nauka.tury[0] - 1 && N.skarb < k2);
+    naTure(s, 'DEU'); s.narody.DEU.d.wywiadZ = 10; let ile = 0, prob = 0; const byloZa = N.prg.za; while (!ile && prob++ < 40) { s.narody.DEU.prgS = 0; if (akc(s, { typ: 'sabotazProgramu', cel: 'POL' }, 'DEU').udana) ile++; } ok('sabotaż opóźnia program', ile === 1 && N.prg.za === byloZa + X.nauka.sabotaz.tury && !akc(s, { typ: 'sabotazProgramu', cel: 'POL' }, 'DEU').ok);
+    naTure(s, 'POL'); let t = 0; while (N.prg.et < 5 && t++ < 60) { N.skarb = 1e6; if (!N.prg.za) akc(s, { typ: 'program' }); tura(s, 'POL'); } runda(s); ok(`pięć etapów (razem ${X.nauka.tury.reduce((a, b) => a + b, 0)} tur) wygrywa`, s.koniec && s.koniec.powod === 'nauka' && M.postepDrogi(s, 'POL', 'nauka').p === 1); }
+  // Przywódca świata
+  s = czysta(); { s.runda = X.przywodca.od - X.przywodca.czas - 1; ok('kandydować można dopiero przed wyborami', /Wybory w turze 20/.test(akc(s, { typ: 'wybory', co: 'kandyduj' }).blad)); runda(s); const w = akc(s, { typ: 'wybory', co: 'kandyduj' }); ok('kandydowanie kosztuje i jest jawne', w.ok && !akc(s, { typ: 'wybory', co: 'kandyduj' }).ok && s.dziennik.some(d => /kandyduje/.test(d.tekst)));
+    const p0 = M.poparcieSwiata(s, 'POL').za, o = akc(s, { typ: 'wybory', co: 'obietnice' }); ok('obietnice zbliżają niezdecydowanych', o.ok && M.poparcieSwiata(s, 'POL').za >= p0); const k = kopia(s); runda(k); runda(k); k.runda++; ok('bez większości nikt nie wygrywa, a wybory wracają później', !k.koniec && !M.wybory(k) && M.nastepneWybory(k) === X.przywodca.od + X.przywodca.co);
+    naTure(s, 'DEU'); ok('drugi gracz głosuje sam', akc(s, { typ: 'wybory', co: 'glos', na: 'POL' }, 'DEU').ok && !akc(s, { typ: 'wybory', co: 'glos', na: 'FRA' }, 'DEU').ok); for (const n of Object.keys(s.narody)) if (n !== 'POL') ustawRelacje(s, 'POL', n, 60); runda(s); runda(s); ok('większość głosów i kworum wygrywają wybory', s.koniec && s.koniec.powod === 'przywodca' && s.koniec.zwyciezca === 'POL'); }
+  // nagrody
+  s = czysta(); { const N = s.narody.POL; for (const k of Object.keys(M.NAGRODY)) { N.d.wojsko = N.d.wywiadZ = N.d.stabilnosc = 2; N.tw = 3; N.nag = [{ duza: 1, opcje: [k, 'kasa', 'surowce'], za: 'test' }]; const przed = JSON.stringify([N, s.wp, s.relacje]), w = akc(s, { typ: 'nagroda', i: 0, w: k }); if (!w.ok || N.nag || JSON.stringify([N, s.wp, s.relacje]) === przed) ok('nagroda ' + k, false); } ok('każda nagroda działa i znika po wybraniu', spojny(s));
+    N.nag = [{ duza: 0, opcje: ['kasa', 'surowce', 'wojsko'], za: 'test' }]; ok('nie można wziąć nagrody spoza trójki ani dwa razy', !akc(s, { typ: 'nagroda', i: 0, w: 'nauka' }).ok && !akc(s, { typ: 'nagroda', i: 5, w: 'kasa' }).ok && akc(s, { typ: 'nagroda', i: 0, w: 'kasa' }).ok && !akc(s, { typ: 'nagroda', i: 0, w: 'surowce' }).ok);
+    ok('główne zadanie daje dużo więcej', M.NAGRODY.kasa.ile(s, 'POL', true) >= 3 * M.NAGRODY.kasa.ile(s, 'POL', false)); N.zad.wpl = X.strefaNagroda - 0.1; N.zad.wplN = 0; for (const x of M.maleKraje(s).slice(0, 2)) WP.kraj(s, x).u = { POL: 60 }; runda(s); ok('strefa wpływów co jakiś czas daje nagrodę', (N.nag || []).length === 1 && N.zad.wplN === 1); }
+  // wybór dróg, jawność, stare zapisy
+  { const k = M.nowaGra({ scenariusz: '2026', gracze: ['POL'], ziarno: 4, wylaczone: ['nauka', 'apokalipsa', 'xx'] }); ok('wyłączone drogi znikają z partii', !M.drogi(k).includes('nauka') && !M.drogi(k).includes('apokalipsa') && M.drogi(k).includes('hegemon') && /wyłączona/.test(M.bladProgramu(k, 'POL')) && /wyłączona/.test(M.bladApokalipsy(k, 'POL', 'start')));
+    const w = M.nowaGra({ scenariusz: '2026', gracze: ['POL'], ziarno: 4, wylaczone: Object.keys(M.DROGI) }); ok('nie da się wyłączyć wszystkich dróg', M.drogi(w).length === Object.keys(M.DROGI).length); const st = kopia(k); delete st.zw; for (const N of Object.values(st.narody)) { delete N.nag; delete N.prg; } ok('stary zapis bez dróg: wszystkie włączone', M.drogi(st).length === Object.keys(M.DROGI).length && M.wyscig(st, 'POL').length > 0 && (runda(st), spojny(st))); }
+  s = czysta(); { s.narody.FRA.apo = { od: 12, z: 40, wyk: 0, ukr: 0, dane: 0, insp: 0, sch: 0, schZa: 0, odl: null, naj: 40, ter: 1, zasl: {} }; ok('tajna droga rywala jest niewidoczna, własna widoczna', !M.znanyWyscig(s, 'POL', 'FRA').some(x => x.id === 'apokalipsa') && M.znanyWyscig(s, 'FRA', 'FRA').some(x => x.id === 'apokalipsa')); s.narody.FRA.apo.wyk = 20; ok('po wykryciu postęp jest jawny', M.znanyWyscig(s, 'POL', 'FRA').some(x => x.id === 'apokalipsa')); }
+  { const k = M.nowaGra({ scenariusz: '2026', gracze: [], ziarno: 8 }), c = M.scen(k).grywalne.map(n => M.celKomputera(k, n)).filter(x => x !== 'apokalipsa'); ok(`mocarstwa mają różne cele (${[...new Set(c)].map(x => M.DROGI[x].nazwa + ' ' + c.filter(y => y === x).length).join(', ')})`, new Set(c).size >= Math.min(4, Object.keys(M.DROGI).length - 1)); }
+  s = czysta(); for (let i = 0; i < 4; i++) runda(s); ok('historia: wykres ma wynik każdego mocarstwa z każdej tury', Object.keys(s.zw.wyk.n).length >= 29 && Object.values(s.zw.wyk.n).every(l => l.length >= 4 && l.every(Number.isInteger)));
+}
+
 naglowek('6. Błędne dane nie psują gry');
 if (czesc()) {
   const s = gra('POL'); bogaty(s, 'POL', 500, 10);
@@ -2145,9 +2187,9 @@ naglowek('7. Całe partie rozgrywane przez komputer (' + (DLUGI ? 'długie' : 's
       ok(`${sc}: komputer wydaje na bieżąco – skarb to zwykle ${M.liczba(tur, 1)} tury dochodu, firm ${firm0} → ${firm}`, tur < 3 && firm > firm0 * 1.2);
       ok(`${sc}: kontrakty komputerów hurtem – ${duze} z ${mk.length} po więcej niż 1 tys. t (20 kg), najwyżej 5 na surowiec u ${Object.values(pary).filter(x => x <= 5).length} z ${Object.keys(pary).length}`, mk.length > 5 && duze >= mk.length * 0.9 && Object.values(pary).every(x => x <= 5)); }
     const pkt = Math.max(...Object.values(s.narody).filter(N => N.zad).map(N => N.zad.pkt));
-    const wynik = s.koniec && s.koniec.zwyciezca ? `wygrywa ${s.narody[s.koniec.zwyciezca].nazwa}` : `najlepszy ma ${pkt} pkt za zadania`;
+    const naj = M.ranking(s)[0], wynik = s.koniec && s.koniec.zwyciezca ? `wygrywa ${s.narody[s.koniec.zwyciezca].nazwa}: ${M.DROGI[s.koniec.powod].nazwa}` : `najbliżej wygranej ${naj.nazwa} ${naj.blisko}%, zadania najwyżej ${pkt} pkt`;
     ok(`${sc}: ${s.runda} tur bez błędów (${wynik})` + (wyjatek ? ' – ' + wyjatek.message : u.length ? ' – ' + u[0] : ''), !wyjatek && !u.length);
-    if (DLUGI) console.log('PARTIA ' + (s.koniec && s.koniec.powod === 'zadania' ? 1 : 0));
+    if (DLUGI) console.log('PARTIA ' + (s.koniec && M.DROGI[s.koniec.powod] ? 1 : 0));
     // komputer się zbroi: buduje fabryki (także lotnicze), zamawia sprzęt, sprzedaje go innym i stawia fortyfikacje
     const Nz = Z0(s), fab = t => Nz.filter(N => N.bud[t] > 0).length, licz = k => Nz.reduce((a, N) => a + (N.licz[k] || 0), 0);
     const sztuk = Nz.reduce((a, N) => a + Object.values(N.sprzet || {}).reduce((b, q) => b + q, 0), 0);
@@ -2156,8 +2198,7 @@ naglowek('7. Całe partie rozgrywane przez komputer (' + (DLUGI ? 'długie' : 's
     ok(`${sc}: komputer się zbroi – koszary ${fab('koszary')}, zakłady pancerne ${fab('zaklPancerne')}, wytwórnie lotnicze ${fab('zaklLotnicze')}, sprzęt ${sztuk} szt., fortyfikacje ${umocn} (grywalne ${licz('umocnienia')}), sprzedaż za ${M.kasa(licz('sprzedaz'))}`,
       fab('koszary') >= 5 && fab('zaklPancerne') >= 3 && fab('zaklLotnicze') >= 1 && sztuk >= 300 && umocn >= 1);
   }
-  // przy progu 70 pkt partia samego komputera może utknąć (komputer rzadko robi naloty z zaskoczenia i blokady) – zdarza się głównie w 1936
-  // (liczbę partii zakończonych zadaniami sprawdza proces główny – wiersze PARTIA)
+  // (liczbę partii zakończonych zwycięstwem sprawdza proces główny – wiersze PARTIA)
 }
 
 naglowek('8. Losowe klikanie – trzech graczy robi przypadkowe (także bezsensowne) ruchy');
@@ -2189,6 +2230,7 @@ naglowek('8. Losowe klikanie – trzech graczy robi przypadkowe (także bezsenso
       { typ: 'inwestuj', cel }, { typ: 'inwestuj', cel: los(zywe) }, { typ: 'ulepszInwestycje', id: inw() }, { typ: 'zamknijInwestycje', id: inw() }, { typ: 'wykupFirme', cel: rnd() < 0.5 ? cel : los(zywe), poz: los([1, 2, 3, 0, NaN]) },
       { typ: 'zamknijPlacowke', cel: los(zywe), cudza: rnd() < 0.5 }, { typ: 'gospodarkaWojenna', wl: rnd() < 0.5 }, { typ: 'targuj', cel }, { typ: 'zestawZetonow' }, { typ: 'obstaw', stawki: [20, 20] },
         { typ: 'kopalniaZag', cel, s: los(Object.keys(M.SUROWCE)) }, { typ: 'sprzedajKopalnieZag', id: (los(stan.kopZag || []) || {}).id }, { typ: 'zaZloto', co: los(Object.keys(M.ZA_ZLOTO)), m: (los(M.miasta(stan, n)) || {}).id, cel }, { typ: 'przedmiescia', m: (los(M.miasta(stan, n)) || {}).id }, { typ: 'sprowadz', m: (los(M.miasta(stan, n)) || {}).id, ile: 10 * Math.floor(rnd() * 16) }, { typ: 'robotyzacja' },
+      { typ: 'nagroda', i: los([0, 1, 9]), w: los(((stan.narody[n].nag || [])[0] || { opcje: ['xx'] }).opcje) }, { typ: 'program' }, { typ: 'sabotazProgramu', cel }, { typ: 'wybory', co: los(['kandyduj', 'obietnice', 'glos', 'xx']), na: los([cel, 'przeciw']) },
       { typ: 'apokalipsa', co: los(['start', 'schron', 'zaklady', 'dane', 'inspektorzy', 'xx'].concat(rnd() < 0.1 ? 'porzuc' : [])) }, { typ: 'rozbroj', cel: los(M.znaneApokalipsy(stan, n)) || cel, jak: los(['sabotaz', 'nalot', 'szukaj', 'xx']) },
       { typ: 'bron', co: los(Object.keys(M.BRONIE).concat(Object.keys(M.OBRONA), 'rakiety', 'xx')) }, { typ: 'uderzenie', co: los(Object.keys(M.BRONIE).concat('xx')), cel: wrog.length ? los(wrog) : cel, miejsce: rnd() < 0.5 ? 'front' : String((los(M.miasta(stan, wrog.length ? los(wrog) : cel)) || {}).id) }, { typ: 'uderzenie', co: 'chem', cel: wrog[0], gdzie: los(['front', 'miasto', 'xx']) }, { typ: 'szantaz', cel, co: los(Object.keys(M.BRONIE)), zada: los(['kasa', 'kraj', 'pokoj', 'xx']), k: los(M.maleKraje(stan)) },
       { typ: 'glosuj', g: los(['za', 'przeciw', 'xx']) }, { typ: 'blok', co: los(['zaloz', 'opusc', 'zapros', 'xx']), cel }, { typ: 'podzial', cel: los(zywe), moj: los(M.maleKraje(stan)), twoj: los(M.maleKraje(stan)) }, { typ: 'prestiz', co: los(['wystawa', 'igrzyska', 'kosmos', 'xx']) },

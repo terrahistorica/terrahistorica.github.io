@@ -23,7 +23,7 @@
     ziemia: 0.25,                              // utracone terytorium: tyle arsenału przepada
     kleska: { zegar: 30, bylo: 75, skarb: 0.4, podatki: 0.15, tury: 6, przerwa: 15 },
     zbawca: { min: 3, dochod: 2.5, kraje: 5, wplywy: 10, poparcie: 1 },
-    ai: { szansa: 0.35, od: 12, skarb: 0.45 }
+    ai: { szansa: 0.25, od: 12, skarb: 0.45 }
   };
   const naz = (stan, n) => stan.narody[n].nazwa, proc = x => Math.round(x * 100) + '%';
   const mocarstwa = stan => Object.keys(stan.narody).filter(n => stan.narody[n].zyje && Z.mocarstwo(stan, n));

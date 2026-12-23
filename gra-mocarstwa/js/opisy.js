@@ -22,7 +22,7 @@
     const V = R.wplywy, WP = M.WPLYWY;
     T.wplywy = { g: 'Wpływy', i: '🌐', t: 'Wpływy: podstawy', h: () =>
       s('O co chodzi', p('Mocarstwa rywalizują o mniejsze kraje. W każdym jest 100% wpływów: część należy do mocarstw, a reszta to niezależność kraju. Na początku gry każdy kraj jest w pełni niezależny.'), p('Gdy zdobywasz wpływy, tracą wszyscy pozostali, po trochu z tego, co mają.'))
-      + s('Co dają', w('Od 10%', 'nowe działania'), w(`Od ${V.progi.kontrakty}%`, `kontrakty w tym kraju tańsze o ${pr(V.kontrakty[25])}, nowe działania`), w(`Od ${V.progi.strefa}% (strefa wpływów)`, `${l(V.punkty)} punktu do zwycięstwa co turę, kontrakty tańsze o ${pr(V.kontrakty[50])}, pierwszeństwo do złóż`), w(`Od ${V.progi.danina}%`, `${pr(V.danina)} podatków kraju co turę, kontrakty tańsze o ${pr(V.kontrakty[75])}`), w('100%', 'państwo satelickie bez wojny'))
+      + s('Co dają', w('Od 10%', 'nowe działania'), w(`Od ${V.progi.kontrakty}%`, `kontrakty w tym kraju tańsze o ${pr(V.kontrakty[25])}, nowe działania`), w(`Od ${V.progi.strefa}% (strefa wpływów)`, `+${l(V.punkty)} co turę do nagrody (przy ${R.zwyciestwo.strefaNagroda} wybierasz nagrodę), kraj liczy się do drogi „Hegemon”, kontrakty tańsze o ${pr(V.kontrakty[50])}, pierwszeństwo do złóż`), w(`Od ${V.progi.danina}%`, `${pr(V.danina)} podatków kraju co turę, kontrakty tańsze o ${pr(V.kontrakty[75])}`), w('100%', 'państwo satelickie bez wojny'))
       + s('Działania', w('Na turę', `${V.akcje.baza} i +1 za każde ${V.akcje.zaDyplomacje} poziomy siły dyplomacji, najwyżej ${V.akcje.max}`), w('Cena', 'rośnie z twoimi podatkami i z bogactwem kraju'), w('Duży / wielki program', `${l(V.skala.koszt[2])}× i ${l(V.skala.koszt[3])}× droższy, wpływy ×${l(V.skala.zysk[2])} i ×${l(V.skala.zysk[3])}`), w('Kraj szuka przeciwwagi', `gdy rywal ma co najmniej ${V.przeciwwaga.od}%, twoje wpływy rosną ×${l(V.przeciwwaga.razy)}`), w(`Opór od ${V.opor.od}%`, `wpływy rosną tam ×${l(V.opor.razy)}`))
       + s('Wpływy co turę', w('Ambasada / konsulat', `+${l(V.stale.ambasada)}% / +${l(V.stale.konsulat)}%`), w('Twoja firma / kopalnia', `+${l(V.stale.firma)}% / +${l(V.stale.kopalnia)}%`), w('Umowa handlowa', `+${l(V.stale.umowa)}%`), w('Kultura i media', `+${l(V.stale.kultura)}% za poziom (najwyżej ${V.kulturaMax})`), w('Bazy wojskowe', `+${l(V.stale.baza)}%`), w('Razem', `najwyżej +${l(V.stale.max)}%`), w('Bez stałej obecności', `−${l(V.zanik)}% na turę (nie dotyczy twojej strefy)`))
       + s('Satelita', p(`Kraj zostaje satelitą, dopóki masz w nim co najmniej ${V.progi.strefa}%. Rywale mogą go odbić swoimi działaniami. Po buncie albo uwolnieniu zostaje ci najwyżej ${V.poBuncie}%.`))
@@ -59,7 +59,7 @@
     T.wplywyWoj = { g: 'Wpływy', i: '🚨', t: 'Wpływy: wojsko i kryzysy', h: () =>
       s('Kryzys między mocarstwami', p('Żądasz, żeby rywal wyszedł z kraju. Strony na zmianę ustępują albo podbijają stawkę.'), w('Kiedy', `od tury ${Vw.kryzys.od}, obie strony mają co najmniej ${Vw.kryzys.min}% wpływów`), w('Ustąpienie', `−${Vw.kryzys.strata}% wpływów, druga strona +${Vw.kryzys.zysk}%`), w('Podbicie', 'coraz droższe, psuje relacje'), w(`Po ${Vw.kryzys.podbicia} podbiciach`, 'wojna między mocarstwami'), w('Brak odpowiedzi', `po ${Vw.kryzys.czas} turach to ustąpienie`))
       + s('Wojna zastępcza', w('Warunek', `obie strony mają co najmniej ${Vw.zastepcza.min}%`), w('Front', `wsparcie przesuwa go o ${Vw.zastepcza.wsparcie}, najemnicy o ${Vw.zastepcza.najemnicy}; pomaga też przewaga wpływów`), w('Wygrana', `+${Vw.zastepcza.wygrana}% i przychylny przywódca; przegrany traci ${pr(Vw.zastepcza.przegrana)} swoich wpływów`), w(`Po ${Vw.zastepcza.czas} turach`, 'bez zwycięzcy kraj się dzieli'))
-      + s('Kraj podzielony', w('Wpływy', `po ${Vw.podzial.udzial}% dla obu stron, rosną ×${l(Vw.podzial.razy)}`), w('Punkty', 'połowa punktów za kraj w strefie dla każdej strony'), w('Koniec', `gdy ktoś zdobędzie 50% albo po ${Vw.podzial.czas} turach`))
+      + s('Kraj podzielony', w('Wpływy', `po ${Vw.podzial.udzial}% dla obu stron, rosną ×${l(Vw.podzial.razy)}`), w('Nagroda za strefę', 'liczy się po połowie dla każdej strony'), w('Koniec', `gdy ktoś zdobędzie 50% albo po ${Vw.podzial.czas} turach`))
       + s('Obecność', w('Baza wojskowa', `jedno miejsce w kraju; cudzą wyprzesz od 50% wpływów (właściciel −${Vw.baza.strata}%)`), w('Misja pokojowa', `tylko w kryzysie: +${l(Vw.misja.stale)}% co turę, ${pr(Vw.misja.ryzyko)} szans na straty`), w('Strefa zakazu lotów', `${Vw.zakaz.czas} tury bez działań wojskowych rywali; potrzeba samolotów`), w('Pokaz siły', `wspólna granica albo morze; nacisk +${Vw.pokaz.nacisk}`), w('Najemnicy', `rywal −${Vw.najemnicy.strata}%, wykrycie ${pr(Vw.najemnicy.wykrycie)}`)) };
     const Vs = V.swiat;
     T.wplywySwiat = { g: 'Wpływy', i: '🌍', t: 'Wpływy: świat', h: () =>
@@ -75,7 +75,7 @@
 
     // ---------------------------------------------------------------- Podstawy
     T.start = { g: 'Podstawy', i: '🏁', t: 'Cel gry i start', h: () =>
-      s('Cel', p(`Wygrywa państwo, które pierwsze zbierze <b>${R.zadania.cel} punktów</b> za zadania i za kraje w swojej strefie wpływów. Przy kilku graczach wygrywa też ten, kto przetrwa jako ostatni. Jedna tura to jeden kwartał.`))
+      s('Cel', p(`Wygrywa państwo, które pierwsze przejdzie do końca jedną z <b>dróg do zwycięstwa</b>. Drogi wybierasz przed grą, a postęp widać pod przyciskiem „Zwycięstwo” u góry. Przy kilku graczach wygrywa też ten, kto przetrwa jako ostatni. Jedna tura to jeden kwartał.`))
       + s('Każde państwo zaczyna tak samo', w('Wojsko', '250 tys. żołnierzy, bez czołgów, samolotów i okrętów'), w('Wywiad', '500 agentów i 1000 funkcjonariuszy kontrwywiadu'), w('Gospodarka', `${R.gospodarka.firmy} firm i ${R.gospodarka.warsztaty} warsztaty`), w('Nauka i dyplomacja', '50 tys. naukowców, 50 placówek dyplomatycznych'), w('Poparcie', '50%, bez afer i obcych siatek'), w('Skarbiec', kasa(R.skarbStart)), w('Port', 'nie ma go nikt – trzeba go zbudować'))
       + s('Czym państwa się różnią', p('Mocarstwa mają dwa stałe bonusy i jedną zdolność specjalną. Widać je przy wyborze państwa i w panelu po lewej. Do tego przed grą losujesz kartę albo wydajesz żetony.'))
       + s('Pokój na start', p(`Przez pierwsze ${tur(R.pokojStart)} nikt nie może wypowiedzieć wojny.`))
@@ -98,12 +98,25 @@
         + s('Bonusy specjalne', p('Działają przez całą grę. Dostaniesz je z żetonów, a słabsze wersje kilku z nich także jako dodatek do karty.'),
           tab(['Bonus', 'Co robi', ...Z.nazwy], Object.values(M.PREMIE).filter(P => P.wartosci).map(P => [`${P.ikona} <b>${esc(P.nazwa)}</b>`, esc(P.opis), ...P.wartosci.map(v => (v ? `${v > 0 ? '+' : '−'}${pr(Math.abs(v))}` : '–'))])));
     } };
-    T.zadania = { g: 'Podstawy', i: '🎯', t: 'Zadania i punkty', h: () =>
-      s('Zasady', w('Zwycięstwo', `kto pierwszy zbierze ${R.zadania.cel} punktów (za zadania i za strefę wpływów)`), w('Zadania główne', `${R.zadania.glowne} – po 30 punktów`), w('Małe zadania', `${R.zadania.male} – po 8–14 punktów`), w('Zadania wojskowe', `co najmniej ${R.zadania.wojskowe} z małych`), w('Zaliczanie', 'samo, gdy tylko spełnisz warunek'))
+    T.zwyciestwo = { g: 'Podstawy', i: '🏆', t: 'Drogi do zwycięstwa', h: () => {
+      const D = R.zwyciestwo, G = M.DROGI, rok = ['2026', '1936'], ile = (X, f) => rok.map(x => `${f(X[x])} (${x})`).join(', '), P = D.przywodca, S = D.nauka;
+      return s('Zasady', p('Wygrywa mocarstwo, które pierwsze przejdzie do końca jedną drogę. Potem możesz grać dalej, ale drugiego zwycięzcy już nie będzie. Po apokalipsie gra zawsze się kończy.'))
+        + s('Drogi', w(`${G.hegemon.ikona} ${G.hegemon.nazwa}`, `${ile(D.hegemon, pr)} mniejszych krajów w strefie wpływów albo jako satelity, przez ${tur(D.hegemon.tury)}`),
+          w(`${G.gospodarka.ikona} ${G.gospodarka.nazwa}`, `${ile(D.gospodarka, pr1)} PKB świata przez ${tur(D.gospodarka.tury)}`),
+          w(`${G.nauka.ikona} ${G.nauka.nazwa}`, 'pięć etapów programu kosmicznego'),
+          w(`${G.przywodca.ikona} ${G.przywodca.nazwa}`, 'wygrane wybory światowe'),
+          w(`${G.apokalipsa.ikona} ${G.apokalipsa.nazwa}`, 'zegar zagłady do 100 i 5 tur odliczania; droga tajna'))
+        + s('Wielki program', p(`Można zacząć od tury ${S.od}. Każdy etap płaci się w ratach co turę; bez pieniędzy prace stoją.`),
+          tab(['Etap', '2026', '1936', 'Tury', 'Technologia wojska', 'Laboratoria'], S.tury.map((x, i) => [i + 1, esc(M.ETAPY_PROGRAMU[2026][i]), esc(M.ETAPY_PROGRAMU[1936][i]), x, S.tw[i], S.lab[i]])), p(`Rywale mogą sabotować trwający etap: opóźnienie ${S.sabotaz.tury} tury.`))
+        + s('Wybory przywódcy świata', w('Kiedy', `od tury ${P.od}, co ${P.co} tur; kandydować można przez ${P.czas} tury przed głosowaniem`), w('Wygrana', `${pr(P.prog)} oddanych głosów i głosy ${ile(P.kworum, pr)} całego świata`), w('Mniejszy kraj', `1 głos: dla kandydata, który ma tam ${P.wplyw}% wpływów albo relacje ${P.relMale}`), w('Mocarstwo', `${P.mocarstwo} głosy: relacje co najmniej ${P.relMoc}, sojusz albo wspólny blok`), w('Przeciw', `relacje ${P.przeciw} i gorsze; pozostali się wstrzymują`), w('Obietnice', `+${P.obietnice.relacje} relacji z ${P.obietnice.kraje} niezdecydowanymi krajami, do ${P.obietnice.max} razy`))
+        + s('Wyścig', w('Co widać', 'postęp wszystkich mocarstw; tajne drogi dopiero po wykryciu albo od progu alarmu'), w(`Alarm od ${pr(D.alarm)}`, `każde mocarstwo spoza sojuszu i bloku traci do lidera ${D.alarmRelacje} relacji na turę, a komputer mu przeszkadza`)); } };
+    T.zadania = { g: 'Podstawy', i: '🎯', t: 'Zadania i nagrody', h: () =>
+      s('Zasady', w('Zadania główne', `${R.zadania.glowne} – duża nagroda`), w('Małe zadania', `${R.zadania.male} – zwykła nagroda`), w('Zadania wojskowe', `co najmniej ${R.zadania.wojskowe} z małych`), w('Zaliczanie', 'samo, gdy tylko spełnisz warunek'), w('Strefa wpływów', `co ${R.zwyciestwo.strefaNagroda} punktów strefy – zwykła nagroda`))
+      + s('Nagrody', p('Za każde zadanie wybierasz jedną z trzech wylosowanych nagród: pieniądze, surowce, ochotników, naukę, agentów, poparcie, wpływy albo relacje. Czeka, aż ją wybierzesz.'))
       + s('Wymiana', p(`Małe zadanie można wymienić na inne. Pierwsza wymiana kosztuje ${kasa(R.zadania.wymiana)}, każda następna o ${pr(R.zadania.wzrost - 1)} więcej. Nowych zadań nie ma.`)) };
     T.potega = { g: 'Podstawy', i: '⭐', t: 'Potęga i ranking', h: () =>
       s('Punkty potęgi', w('Krok rozwoju działu', '+1 (np. +50 tys. żołnierzy albo +10 mld $ PKB)'), w('Krok korupcji albo obcych siatek agentów', '−1'), w('Komplet własnych ziem', '+10'), w('Duży / mały budynek', `+1 / +0,5 (razem najwyżej ${R.potegaBudynkiMax})`), w('Umowa handlowa', '+2'), w('Państwo satelickie', `+${R.satelita.potega}`))
-      + s('Kto wygrywa', p('Potęga tylko pokazuje siłę państwa. O zwycięstwie decydują punkty za zadania i strefę wpływów.'))
+      + s('Kto wygrywa', p('Potęga tylko pokazuje siłę państwa. Wygrywa się jedną z dróg do zwycięstwa.'))
       + s('Skąd liczby innych państw', p('Tylko z raportów zwiadu. Znak ≈ oznacza, że liczba może się mylić o 10–20%, a „?” – że nie masz raportu.')) };
     T.zapis = { g: 'Podstawy', i: '💾', t: 'Zapis gry', h: () => s('Jak to działa', p('Gra zapisuje się sama po każdej turze w tej przeglądarce. Plik zapisu to kopia zapasowa. Możesz nim też przenieść grę na inny komputer.')) };
     T.wydarzenia = { g: 'Podstawy', i: '🌍', t: 'Katastrofy i dobre wydarzenia', h: () =>
@@ -376,7 +389,7 @@
     // ---------------------------------------------------------------- Wywiad
     T.zwiady = { g: 'Wywiad', i: '🕵️', t: 'Zwiady i ukryte dane', h: () => {
       const Z = R.zwiady;
-      return s('Co widać bez zwiadu', p('Terytorium, miasta (ludność ±20%), relacje, sojusze, wojny, umowy, satelitów i punkty zadań. Sojuszników, satelitów i patrona widzisz w całości.'))
+      return s('Co widać bez zwiadu', p('Terytorium, miasta (ludność ±20%), relacje, sojusze, wojny, umowy, satelitów i postęp do zwycięstwa (bez tajnych dróg). Sojuszników, satelitów i patrona widzisz w całości.'))
         + s('Rodzaje zwiadu', tab(['Zwiad', 'Cena podstawowa', 'Co pokaże'], Object.entries(M.ZWIADY).map(([k, x]) => [`${x.ikona} <b>${esc(x.nazwa)}</b>`, kasa(Z.ceny[k]), esc(x.opis)])))
         + s('Szansa i limit', w('Szansa', `${pr(Z.szansa)} i +${pr(Z.zaPoziom)} za każdy poziom przewagi twojego wywiadu (${pr(Z.min)}–${pr(Z.max)})`), w('Ambasada / konsulat u celu', `+${pr(R.placowki.gospodarz.ambasada.zwiad)} / +${pr(R.placowki.gospodarz.konsulat.zwiad)}`), w('Na turę', `${Z.limit} i +1 za każde ${Z.agentow} agentów`), w('Dokładność', `błąd ${pr(Z.blad[0])}–${pr(Z.blad[1])}`), w('Wpadka', `relacje −${Z.relacje}`))
         + rabat();

@@ -738,7 +738,7 @@
     // dostawca może wstrzymać dostawy własnego kontraktu (kupiec nie płaci, czas biegnie); relacje z kupcem −„relacje”
     wstrzymanie: { relacje: 10 },
     sankcje: { podatki: 0.03, max: 0.15, tury: 8, relacje: 10, znies: 5, ai: { prog: 30, atom: 0.2, glowica: 0.4, wojna: 0.3, ultimatum: 0.25, dolacz: 0.15 } },
-    zadania: { cel: 100, glowne: 2, metropolia: 6, kolej: 3, male: 5, wojskowe: 2, wymiana: 10, wzrost: 1.5 },   // wojskowe = ile z małych zadań wymaga operacji wojskowych; glowne = zadania główne (wersja 18: 2)
+    zadania: { glowne: 2, metropolia: 6, kolej: 3, male: 5, wojskowe: 2, wymiana: 10, wzrost: 1.5 },   // wojskowe = ile z małych zadań wymaga operacji wojskowych; glowne = zadania główne (wersja 18: 2)
     // siła na froncie: waga rodzajów wojsk (front lądowy – jest granica lądowa; morski – tylko przez morze)
     front: { lad: { wojsko: 1, lotnictwo: 0.8, flota: 0.15 }, morze: { flota: 1, lotnictwo: 0.8, wojsko: 0.25 }, ogolna: { wojsko: 1, lotnictwo: 0.9, flota: 0.7 } },
     // operacje specjalne: jedna na turę dla każdego rodzaju wojsk; blokada morska i wgląd ze zwiadu trwają tyle tur
@@ -3769,7 +3769,7 @@
     if (w.ok && (stan.kontrakty || []).length && GROZNE.has(a.typ)) porzadkujKontrakty(stan);   // po akcjach, które mogą wywołać wojnę albo upadek państwa
     if (w.ok && N.zad) {
       sprawdzZadania(stan, n);
-      if (N.zad.zrobione.length > zrobione) w.zadania = N.zad.zrobione.slice(zrobione).map(z => `Zadanie wykonane: ${z.nazwa} (+${z.pkt} pkt)`);
+      if (N.zad.zrobione.length > zrobione) w.zadania = N.zad.zrobione.slice(zrobione).map(z => `Zadanie wykonane: ${z.nazwa}. Wybierz nagrodę.`);
     }
     if (w.tekst) w.tekst = gram(w.tekst);
     if (w.blad) w.blad = gram(w.blad);
@@ -5818,8 +5818,8 @@
   }
 
   // ---- Zadania ---------------------------------------------------------------------
-  // Każde mocarstwo dostaje na początku jedno zadanie główne (30 pkt) i kilka małych (ok. 10 pkt). Kto pierwszy
-  // uzbiera ZASADY.zadania.cel punktów, wygrywa. Małe zadanie można wymienić za pieniądze – każda wymiana jest droższa.
+  // Każde mocarstwo dostaje na początku dwa zadania główne i kilka małych. Wykonane zadanie = nagroda do wyboru, 1 z 3
+  // (hak „zadanie”, js/zwyciestwo.js); punkty (pkt) to tylko waga zadania. Małe zadanie można wymienić za pieniądze – każda wymiana jest droższa.
   // Opis zadania: nowe(stan, n, N) losuje parametry (albo null, gdy zadanie nie pasuje do państwa),
   // czesci(stan, n, N, z) zwraca warunki: { opis, jest, cel } – zadanie jest wykonane, gdy każde jest ≥ cel.
   const czDzial = (N, k, cel) => ({ opis: `${Z.DZIALY[k].nazwa}: ${Z.fmtDzial(k, cel)}`, jest: N.d[k], cel, p: (N.d[k] + ((N.ul || {})[k] || 0)) / cel });
@@ -6016,10 +6016,6 @@
     return { nazwa: D.nazwa, pkt: z.pkt, duze: !!Z.ZADANIA.duze[z.t], czesci, opis: czesci.map(c => c.opis).join(' · '), gotowe: czesci.every(c => c.ok) };
   };
   Z.kosztWymiany = (stan, n) => zaokr(Z.ZASADY.zadania.wymiana * Math.pow(Z.ZASADY.zadania.wzrost, stan.narody[n].zad ? stan.narody[n].zad.wymiany : 0), 1);
-  // punkty do zwycięstwa: za zadania (zad.pkt) i za kraje w strefie wpływów (zad.wpl – ułamki zbierane co turę, js/wplywy.js)
-  Z.punktyStref = N => (N.zad ? Math.floor((N.zad.wpl || 0) + 1e-9) : 0);
-  Z.punktyRazem = N => (N.zad ? N.zad.pkt + Z.punktyStref(N) : 0);
-  Z.punktyZadan = (stan, n) => (stan.narody[n].zad ? Z.punktyRazem(stan.narody[n]) : null);
   // Pierwsza tura: rozdanie małych zadań (każde innego typu). Później nowych nie ma – tylko zadanie,
   // które stało się niewykonalne (np. państwo z zadania przestało istnieć), jest za darmo zamieniane na inne.
   function uzupelnijZadania(stan, n) {
@@ -6049,25 +6045,22 @@
     }
     Zd.rozdane = true;
   }
-  // Zalicza wykonane zadania; kto pierwszy uzbiera komplet punktów, wygrywa
+  // Zalicza wykonane zadania i daje za nie nagrody
   function sprawdzZadania(stan, n) {
-    const N = stan.narody[n], Zd = N.zad, cel = Z.ZASADY.zadania.cel;
-    if (!Zd || !N.zyje || N.zestawy || stan.koniec) return;
+    const N = stan.narody[n], Zd = N.zad;
+    if (!Zd || !N.zyje || N.zestawy) return;
     const zalicz = z => {
       const info = Z.zadanieInfo(stan, n, z);
       if (!info.gotowe) return false;
       Zd.pkt += z.pkt;
       Zd.zrobione.push({ nazwa: info.duze ? info.nazwa : info.opis, pkt: z.pkt, r: stan.runda, duze: info.duze, t: z.t });
-      wpis(stan, `🎯 ${N.nazwa}: wykonane zadanie${info.duze ? ' główne' : ''} „${info.duze ? info.nazwa : info.opis}” (+${z.pkt} pkt, razem ${Z.punktyRazem(N)}/${cel}).`, 'zadanie', [n]);
+      wpis(stan, `🎯 ${N.nazwa}: wykonane zadanie${info.duze ? ' główne' : ''} „${info.duze ? info.nazwa : info.opis}”.`, 'zadanie', [n]);
+      for (const f of Z.haki.zadanie) f(stan, n, info);
       return true;
     };
     if (!Array.isArray(Zd.duze)) Zd.duze = [Zd.duze];
     Zd.duze.forEach((z, i) => { if (z && zalicz(z)) Zd.duze[i] = null; });
     Zd.male.forEach((z, i) => { if (z && zalicz(z)) Zd.male[i] = null; });
-    if (Z.punktyRazem(N) >= cel) {
-      stan.koniec = { zwyciezca: n, powod: 'zadania', zamknieta: false };
-      wpis(stan, `🏆 ${N.nazwa} zbiera ${Z.punktyRazem(N)} punktów za zadania i strefę wpływów – zwycięstwo!`, 'wazne', [n]);
-    }
   }
 
   // ---- Kolejność tur ---------------------------------------------------------------
@@ -6219,12 +6212,12 @@
     return Object.keys(stan.narody).filter(n => stan.narody[n].zyje).map(n => ({
       id: n, nazwa: stan.narody[n].nazwa, kolor: stan.narody[n].kolor, gracz: stan.narody[n].gracz,
       potega: Z.potega(stan, n), sila: Z.silaWojska(stan, n), ziemie: Z.ziemie(stan, n), d: stan.narody[n].d, zdolnosc: stan.narody[n].zdolnosc,
-      zadania: Z.punktyZadan(stan, n)
-    })).sort((a, b) => (b.zadania || 0) - (a.zadania || 0) || b.potega - a.potega || b.sila - a.sila || (a.id < b.id ? -1 : 1));
+      blisko: Z.bliskoWygranej ? Z.bliskoWygranej(stan, n) : 0   // ile % drogi do zwycięstwa (js/zwyciestwo.js)
+    })).sort((a, b) => b.blisko - a.blisko || b.potega - a.potega || b.sila - a.sila || (a.id < b.id ? -1 : 1));
   };
 
   // wnętrze zasad dla plików z walką o wpływy (js/wplywy*.js); hak(nazwa, …) uruchamia to, co te pliki dopisały do Z.haki
-  Z.haki = { runda: [], tura: [], wojna: [], upadek: [], przewrot: [], satelita: [], dochod: [], mnoznikPodatkow: [], cenaKontraktu: [], kopalnia: [], uderzenie: [], apokalipsa: [], propozycja: {} };
+  Z.haki = { runda: [], tura: [], wojna: [], upadek: [], przewrot: [], satelita: [], dochod: [], mnoznikPodatkow: [], cenaKontraktu: [], kopalnia: [], uderzenie: [], apokalipsa: [], zadanie: [], propozycja: {} };
   Z.wew = { AKCJE, NAZWY_PROP, los, wybierz, zaokr, ogr, lb, klucz, calk, wpis, zaplac, niestac, doplata, dodajUlamek, dodajSurowiec, dodajSprzet, dodajObiekt, zniszczBudynek, synchronizuj, wazne, zywy, propozycja, wypowiedzWojne, ustanowSatelite, opuscSojusze, odparty, stracSprzet, przeliczFronty, zdarzenie, nieDziala, naTure, zdejmijBudynek };
   global.Mocarstwa = Z;
   if (typeof module !== 'undefined') module.exports = Z;

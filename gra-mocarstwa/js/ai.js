@@ -188,9 +188,10 @@
     if (N.brakRozwoju && stan.runda - N.brakRozwoju.r <= 2) for (const [s, q] of Object.entries(N.brakRozwoju.sur)) chce[s] = Math.max(chce[s] || 0, Math.round(N.sur[s] + q));
     zamowienia(stan, n, N, chce, potrz);
     // walka o wpływy (js/ai-wplywy.js): zwykle stała część dochodu, a gdy pieniądze się odkładają – cała nadwyżka po inwestycjach
-    const zWplywami = AI.wplywy && M.mocarstwo(stan, n), rezW = zWplywami ? rezerwaTur(stan, n, N, wojna) : 0, naW = zWplywami ? M.podatki(stan, n).netto * (wojna ? 0.12 : 0.25) : 0;
+    const zWplywami = AI.wplywy && M.mocarstwo(stan, n), rezW = zWplywami ? rezerwaTur(stan, n, N, wojna) : 0, naW = zWplywami ? M.podatki(stan, n).netto * (wojna ? 0.12 : 0.25) * AI.wagaWplywow(stan, n) : 0;
     const bogate = zWplywami && N.skarb - rezW > naW * 8;
     if (zWplywami && !bogate) AI.wplywy(stan, n, Math.min(naW, N.skarb - rezW * 0.5));
+    AI.zwyciestwo(stan, n, N);   // nagrody, wielki program, wybory światowe (js/zwyciestwo.js)
     if (AI.bronie) AI.bronie(stan, n, N, Math.max(0, N.skarb - rezW * 0.5) * M.ZASADY.bronie.ai.skarb);   // js/bronie.js
     miasta(stan, n, N, wojna, potrz);
     budowa(stan, n, N, wojna, potrz);
@@ -317,8 +318,8 @@
     if (!cel && N.zad && M.los(stan) < 0.08 * (1 + trud(stan).czlowiek)) {
       // lider wyścigu; przy wyższej trudności człowiek jest celem pierwszym
       const czl = x => (stan.narody[x].gracz === 'czlowiek' ? trud(stan).czlowiek * 15 : 0);
-      cel = zywe.filter(x => stan.narody[x].zad && M.punktyRazem(stan.narody[x]) >= 30 - czl(x) && M.punktyRazem(stan.narody[x]) > M.punktyRazem(N) - czl(x) && obcy(x))
-        .sort((a, b) => M.punktyRazem(stan.narody[b]) + czl(b) - M.punktyRazem(stan.narody[a]) - czl(a))[0] || null;
+      const bl = x => M.bliskoWygranej(stan, x);
+      cel = zywe.filter(x => stan.narody[x].zad && bl(x) >= 45 - czl(x) && bl(x) > bl(n) - czl(x) && obcy(x)).sort((a, b) => bl(b) + czl(b) - bl(a) - czl(a))[0] || null;
     }
     // zadania wymagają operacji bojowych: wybierz to, czego brakuje, i cel, przy którym szansa jest największa
     const kolejka = [];
@@ -357,7 +358,7 @@
   function zadania(stan, n, N, potrz) {
     if (!N.zyje) return;
     // ochrona prewencyjna: w czasie wojny, po niedawnym ataku albo gdy państwo jest blisko zwycięstwa
-    const wojna = M.wrogowie(stan, n).length > 0, pod = N.napad && stan.runda - N.napad <= 2, lider = N.zad && M.punktyRazem(N) >= 40;
+    const wojna = M.wrogowie(stan, n).length > 0, pod = N.napad && stan.runda - N.napad <= 2, lider = N.zad && M.bliskoWygranej(stan, n) >= 60;
     if ((wojna || pod || lider) && M.tarcze(stan, n).length < (wojna ? 2 : 1) && N.skarb > REZERWA + 30 + M.kosztOchrony(stan, n) * 2) M.akcja(stan, n, { typ: 'ochrona' });
     // głowica jądrowa (elektrownia atomowa na poziomie 3): gdy grozi wojna albo przy dużej nadwyżce – uran na zadania i elektrownie zostaje
     const kosztG = M.kosztGlowicy(stan, n).pieniadze, potrzUran = (potrz.sur.uran || 0) + 4 + 2 * M.mocBudynkow(stan, n, 'atomowa'), naZadanie = (potrz.glowice || 0) > (N.glowice || 0) + (N.glowiceW || []).length;

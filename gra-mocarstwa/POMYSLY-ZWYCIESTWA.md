@@ -52,7 +52,7 @@ Użytkownik zaakceptował wszystkie 28 pomysłów. Praca: 4 etapy bez stopów, p
 ## Etapy
 1. ✅ Nowe bronie i obrona (9–14).
 2. ✅ Apokalipsa (1–8).
-3. Hegemon, gospodarka, nauka, przywódca świata (15, 17, 20, 21), nagrody za zadania, oprawa (24–28).
+3. ✅ Hegemon, gospodarka, nauka, przywódca świata (15, 17, 20, 21), nagrody za zadania, oprawa (24–28).
 4. Imperium, bankier, monopol, rząd cieni, wygrana bloku (16, 18, 19, 22, 23), strojenie długości partii.
 
 ## Decyzje podjęte przez Claude (do sprawdzenia przez użytkownika)
@@ -75,4 +75,14 @@ Użytkownik zaakceptował wszystkie 28 pomysłów. Praca: 4 etapy bez stopów, p
 - Od 25 projekt może wyjść na jaw, od 50 jest jawny na pewno. Wtedy podatki −12%, zerwany handel i sojusze, a głowice nie chronią ziemi. Od 75 mocarstwa zaczynają wypowiadać wojny (razem do 5).
 - Klęska: utrata arsenału, −40% skarbca, podatki −15% przez 6 tur, nowa próba po 15 turach.
 - Zbawca świata dostaje 2,5 tury dochodu i +10% wpływów w 5 krajach.
-- Komputer próbuje apokalipsy w ok. 35% partii, najwcześniej od tury 12. W próbnych partiach dochodził najdalej do 74 punktów przed turą 46.
+- Komputer próbuje apokalipsy w ok. 25% partii, najwcześniej od tury 12. W próbnych partiach dochodził najdalej do 74 punktów przed turą 46.
+
+**Etap 3** (progi są niższe niż w pomysłach, bo w próbnych partiach nikt nie zbliżał się do 40% krajów ani 30% PKB świata)
+- Hegemon: 8% mniejszych krajów w 2026 (ok. 12) i 16% w 1936 (ok. 8), przez 5 tur. Liczą się kraje w strefie i mniejsi satelici.
+- Potęga gospodarcza: 4,5% PKB świata w 2026 i 6% w 1936, przez 5 tur.
+- Wielki program: od tury 10, pięć etapów, razem 20 tur, raty co turę. Sabotaż opóźnia etap o 2 tury.
+- Przywódca świata: wybory od tury 20, co 8 tur. Potrzeba 60% oddanych głosów i głosów co najmniej 40% świata (2026) albo 55% (1936). Mocarstwo ma 2 głosy, mniejszy kraj 1. Obojętni się wstrzymują.
+- Nagrody: małe zadanie to ok. 1,3 tury dochodu albo coś podobnego, główne ok. 4 tury. Strefa wpływów daje zwykłą nagrodę co 8 punktów (5 krajów w strefie = 1 punkt na turę).
+- Alarm od 70%: każde mocarstwo spoza sojuszu i bloku traci do lidera 3 relacje na turę.
+- Drogi wybiera się przed grą na ekranie wyboru państwa. Zostać musi co najmniej jedna.
+- Cel mocarstwa komputera losuje się na początku. Zmienia się, gdy inna droga idzie mu dużo lepiej.

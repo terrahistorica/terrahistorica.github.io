@@ -110,7 +110,7 @@
       if (z) zak = z;
       const s = UI.stan, ja = UI.ja, Zk = W.zakladki.find(x => x.id === zak) || W.zakladki[0], pkt = M.punktyZaStrefy(s, ja), N = narod(ja);
       const o = okno(`<h2>${ikona('wplywy')} Wpływy ${temat('wplywy')}</h2>
-        <div class="wp-stan"><span>Strefa <b class="zloty">${M.strefa(s, ja).length}</b></span><span>Punkty <b class="zielony">+${M.liczba(pkt, 1)}</b> na turę <small class="wyciszony">(razem ${M.liczba((N.zad && N.zad.wpl) || 0, 1)})</small></span>${licznik()}<span>Skarbiec <b>${kasa(N.skarb)}</b></span></div>
+        <div class="wp-stan"><span>Strefa <b class="zloty">${M.strefa(s, ja).length}</b></span>${N.zad ? `<span>Nagroda za strefę <b>${M.liczba(Math.max(0, (N.zad.wpl || 0) - (N.zad.wplN || 0) * M.ZASADY.zwyciestwo.strefaNagroda), 1)}</b> / ${M.ZASADY.zwyciestwo.strefaNagroda} <small class="zielony">+${M.liczba(pkt, 1)} na turę</small></span>` : ''}${licznik()}<span>Skarbiec <b>${kasa(N.skarb)}</b></span></div>
         ${W.zakladki.length > 1 ? `<div class="zakladki wp-zakladki">${W.zakladki.map(x => { const l = x.licznik ? x.licznik() : 0; return `<button data-wzak="${x.id}" class="${x === Zk ? 'aktywna' : ''}">${x.nazwa}${l ? ` <b class="wp-ile">${l}</b>` : ''}</button>`; }).join('')}</div>` : ''}
         ${Zk.html()}`, { klasa: 'szerokie wp-okno' });
       W.obsluz(o, () => W.lista());

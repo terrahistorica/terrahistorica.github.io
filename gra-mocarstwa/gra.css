@@ -1086,3 +1086,31 @@ h2 > .zwijanie { font: 500 13px/1.3 "DM Sans", system-ui, sans-serif; float: rig
 .ars-czesci .poziom { width: 100%; }
 .kryzys.zegar { background: #7d2018; border-color: #e0644f; color: #fff; }
 @media (max-width: 640px) { .ars-czesci > div { grid-template-columns: 130px 1fr 44px; } .ars-czesci small { display: none; } }
+
+/* Okno „Zwycięstwo” (js/okno-zwyciestwa.js) */
+.zw-pasek { position: relative; display: block; height: 9px; min-width: 60px; border-radius: 99px; background: #ffffff1c; overflow: hidden; }
+.zw-pasek > span { display: block; height: 100%; border-radius: 99px; background: var(--zloty); }
+.zw-pasek > i { position: absolute; top: 0; bottom: 0; width: 2px; background: #0b1622; }
+.zw-drogi { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 10px; }
+.zw-droga { display: flex; flex-direction: column; }
+.zw-droga.duze { margin-bottom: 0; }
+.zw-dol { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin-top: auto; padding-top: 4px; }
+.zw-etapy { display: flex; flex-wrap: wrap; gap: 4px 10px; width: 100%; font-size: 12.5px; color: var(--muted); }
+.zw-etapy .gotowe { color: #8fe0ae; } .zw-etapy .trwa { color: var(--zloty); font-weight: 700; }
+.zw-glos { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.zw-wyscig { margin-top: 8px; }
+.zw-wyscig > div { display: grid; grid-template-columns: minmax(150px, 1.2fr) minmax(130px, 1fr) minmax(80px, 1fr) 46px minmax(150px, 1.3fr); gap: 10px; align-items: center; padding: 5px 8px; font-size: 13px; border-bottom: 1px solid #ffffff12; }
+.zw-wyscig > .moj { background: #d9a85a14; border-radius: 8px; }
+.zw-nagroda > span:nth-child(2) { flex: 1 1 calc(100% - 60px); }
+.zw-nagroda .wp-akcja { flex: 1 1 160px; }
+.zw-nagroda.duza { border-color: var(--zloty); background: #d9a85a22; }
+.zw-wykres svg { display: block; width: 100%; height: auto; touch-action: pan-y; }
+.zw-wykres text { fill: var(--muted); font-size: 11px; }
+.siatka-w { stroke: #ffffff1a; } .alarm-w { stroke: #ffffff45; stroke-dasharray: 4 4; } .celownik { stroke: #ffffff70; }
+.zw-legenda, .zw-odczyt { display: flex; flex-wrap: wrap; gap: 3px 14px; font-size: 12.5px; margin: 6px 0; }
+.zw-odczyt { min-height: 20px; }
+.zw-legenda i, .zw-odczyt i { display: inline-block; width: 16px; height: 3px; border-radius: 2px; margin-right: 6px; vertical-align: 3px; }
+.koniec-gry { text-align: center; } .koniec-gry h2 { font-size: 26px; } .koniec-droga { color: var(--zloty); font-weight: 700; }
+.panstwa-wybor button.wylaczona { opacity: .55; text-decoration: line-through; }
+@media (max-width: 640px) { .zw-wykres text { font-size: 19px; } }
+@media (max-width: 760px) { .zw-drogi { grid-template-columns: minmax(0, 1fr); } .zw-wyscig > div { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 42px; gap: 4px 8px; } .zw-wyscig > div > .zw-pasek { grid-column: 1 / 3; } .zw-wyscig > div > span:last-child { grid-column: 1 / -1; } }

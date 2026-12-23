@@ -232,7 +232,7 @@
     else if (w.tekst && !(cicho && (w.zgoda === false || w.udana !== undefined))) komunikat(w.tekst, w.zgoda === false || w.udana === false ? 'blad' : 'dobry', w.zgoda === false ? 7000 : 3500);
     for (const t of w.zadania || []) komunikat('🎯 ' + t, 'zadanie', 6000);
     renderuj();
-    // wykonanie ostatniego zadania kończy grę od razu, w środku tury
+    // niektóre drogi kończą grę od razu, w środku tury
     // (z opóźnieniem – żeby okno, z którego kliknięto, nie zasłoniło ogłoszenia wyniku)
     if (UI.stan.koniec && !UI.stan.koniec.pokazane) { UI.stan.koniec.pokazane = true; zapiszLokalnie(); setTimeout(() => pokazKoniec(UI.ja, true), 50); }
     return w;
@@ -360,6 +360,7 @@
     UI.stan = podglad; UI.faza = 'wybor';
     const gracze = [];
     let trudnosc = 'agresywny';
+    const wylaczone = new Set();   // drogi do zwycięstwa, których nie będzie w tej partii
     GM.opisTooltip = tid => `<b>${esc(sc.terytoria[tid].n)}</b><br>${esc(podglad.narody[podglad.t[tid].w].nazwa)}${sc.grywalne.includes(podglad.t[tid].w) ? '<br><span class="zielony">można grać</span>' : ''}`;
     const przelacz = n => {
       const i = gracze.indexOf(n);
@@ -396,12 +397,15 @@
         <div class="gracze-lista">${lista}</div>
         <h3 class="sekcja">Poziom trudności ${temat('start')}</h3>
         <div class="panstwa-wybor">${Object.entries(M.ZASADY.trudnosc).map(([k, T]) => `<button class="maly ${k === trudnosc ? 'wybrany' : ''}" data-trud="${k}" title="${esc(T.opis)}">${esc(T.nazwa)}</button>`).join('')}</div>
+        <h3 class="sekcja">Drogi do zwycięstwa ${temat('zwyciestwo')}</h3>
+        <div class="panstwa-wybor">${Object.entries(M.DROGI).map(([k, D]) => `<button class="maly ${wylaczone.has(k) ? 'wylaczona' : 'wybrany'}" data-droga="${k}" aria-pressed="${!wylaczone.has(k)}" title="${esc(D.opis)}">${wylaczone.has(k) ? '✕' : '✔'} ${D.ikona} ${esc(D.nazwa)}</button>`).join('')}</div>
         <div class="stopka"><button id="w-wstecz">← Scenariusze</button><button class="glowny" id="w-start" ${gracze.length ? '' : 'disabled'}>Losuj bonusy ▶</button></div>`;
       o.querySelectorAll('[data-n]').forEach(b => b.onclick = () => przelacz(b.dataset.n));
       o.querySelectorAll('[data-usun]').forEach(b => b.onclick = () => przelacz(b.dataset.usun));
       o.querySelectorAll('[data-trud]').forEach(b => b.onclick = () => { trudnosc = b.dataset.trud; rysuj(); });
+      o.querySelectorAll('[data-droga]').forEach(b => b.onclick = () => { const k = b.dataset.droga; if (wylaczone.has(k)) wylaczone.delete(k); else if (Object.keys(M.DROGI).length - wylaczone.size > 1) wylaczone.add(k); else komunikat('Zostaw co najmniej jedną drogę.', 'blad'); rysuj(); });
       o.querySelector('#w-wstecz').onclick = wyborScenariusza;
-      o.querySelector('#w-start').onclick = () => rozpocznij(scenId, gracze.slice(), trudnosc);
+      o.querySelector('#w-start').onclick = () => rozpocznij(scenId, gracze.slice(), trudnosc, [...wylaczone]);
     };
     rysuj();
   }
@@ -496,8 +500,8 @@
   }
 
   // ---- Przebieg gry ---------------------------------------------------------
-  function rozpocznij(scenId, gracze, trudnosc) {
-    UI.stan = M.nowaGra({ scenariusz: scenId, gracze, trudnosc });
+  function rozpocznij(scenId, gracze, trudnosc, wylaczone) {
+    UI.stan = M.nowaGra({ scenariusz: scenId, gracze, trudnosc, wylaczone });
     UI.widziane = {}; UI.wybrane = null; UI.ja = null;
     GM.naKlik = () => {};
     wyborZestawow(gracze, () => { zamknijOkno(); przygotujGre(); petla(); });
@@ -1037,11 +1041,12 @@
   // Początek tury: raport w rozwijanych kategoriach, propozycje, zadania – potem kontrakty surowcowe
   const KATEGORIE_RAPORTU = [
     ['kraj', '🏛️ Kraj i finanse'], ['dostawy', '🚚 Dostawy'], ['kontrakty', '📦 Kontrakty'], ['budowy', '🏗️ Budowy'],
-    ['zadania', '🎯 Zadania wykonane'], ['wplywy', '🌐 Wpływy'], ['uklady', '🤝 Układy i dyplomacja'], ['wojna', '⚔ Wojna'], ['bronie', '☣️ Broń i epidemie'], ['wywiad', '🕵️ Korupcja i wywiad'], ['inne', '🌍 Świat']
+    ['zwyciestwo', '🏁 Drogi do zwycięstwa'], ['zadania', '🎯 Zadania wykonane'], ['wplywy', '🌐 Wpływy'], ['uklady', '🤝 Układy i dyplomacja'], ['wojna', '⚔ Wojna'], ['bronie', '☣️ Broń i epidemie'], ['wywiad', '🕵️ Korupcja i wywiad'], ['inne', '🌍 Świat']
   ];
   // t = tekst wpisu, typ = typ wpisu w dzienniku (null = wiersz raportu własnego państwa)
   function kategoriaRaportu(t, typ) {
     if (/^🎯|wykonane zadanie/.test(t)) return 'zadania';
+    if (/^(🏁|🏆|🔭|🗳️|👥|🏦 Bankier)/.test(t)) return 'zwyciestwo';
     if (/^🌐/.test(t)) return 'wplywy';
     if (/^(☣️|🧪|🦠|☢️|🌟|🚀|😷|💉|🏚️|🛰️)/.test(t)) return 'bronie';
     if (/^(Dostawa|🏭|⛔ Kontrakt|⚠ Kontrakt|📦 Kontrakt:|Magazyny pełne)/.test(t)) return 'dostawy';
@@ -1078,9 +1083,11 @@
       ${sekcje || '<div class="wyciszony">Spokojny kwartał.</div>'}
       ${historia ? `<details class="kat-raportu"><summary>📚 Wcześniejsze wydarzenia <span class="wyciszony">(ostatnie ${stare.length})</span></summary><div class="raport">${historia}</div></details>` : ''}
       ${propozycjeHtml(s, n)}
-      ${N.zad ? `<h3 class="sekcja">Punkty – ${M.punktyRazem(N)} / ${M.ZASADY.zadania.cel} pkt</h3><div class="raport">${zadaniaSkrot(n)}</div>` : ''}
-      <div class="stopka"><button data-zamknij>Zamknij</button>${N.zad ? `<button id="r-zad">${ikona("zadania")} Zadania</button>` : ''}<button class="glowny" id="r-karty">${ikona("karty")} Kontrakty</button></div>`, { klasa: 'srednie' });
-    if (N.zad) o.querySelector('#r-zad').onclick = () => oknoZadan();
+      ${WO.ileNagrod() ? `<h3 class="sekcja">🎁 Nagrody do wybrania</h3>${WO.nagrodyHtml()}` : ''}
+      ${N.zad ? `<h3 class="sekcja">Zadania</h3><div class="raport">${zadaniaSkrot(n)}</div>` : ''}
+      <div class="stopka"><button data-zamknij>Zamknij</button>${N.zad ? `<button id="r-zad">${ikona("zadania")} Zwycięstwo</button>` : ''}<button class="glowny" id="r-karty">${ikona("karty")} Kontrakty</button></div>`, { klasa: 'srednie' });
+    if (N.zad) o.querySelector('#r-zad').onclick = () => WO.zwyciestwo('drogi');
+    WO.obsluz(o, () => raportTury(n));   // wybór nagród
     obsluzPropozycje(o);
     o.querySelector('#r-karty').onclick = () => oknoKart(undefined, undefined, null);
   }
@@ -1093,29 +1100,8 @@
     const s = UI.stan, N = narod(n);
     return aktywneZadania(N).map(z => {
       const i = M.zadanieInfo(s, n, z), p = i.czesci.reduce((a, c) => a + c.p, 0) / i.czesci.length;
-      return `<div class="postep-zadania">${pasekZadania(p)}<span>${i.duze ? '<b>' + esc(i.nazwa) + ':</b> ' : ''}${esc(i.opis)}</span><b class="zloty">+${i.pkt}</b></div>`;
+      return `<div class="postep-zadania">${pasekZadania(p)}<span>${i.duze ? '<b>' + esc(i.nazwa) + ':</b> ' : ''}${esc(i.opis)}</span><b>${i.duze ? '🎁🎁' : '🎁'}</b></div>`;
     }).join('') || '<div class="wyciszony">Wszystkie zadania wykonane.</div>';
-  }
-  function oknoZadan() {
-    const s = UI.stan, ja = UI.ja, N = narod(ja), Zd = N.zad, cel = M.ZASADY.zadania.cel;
-    if (!Zd) return;
-    const karta = (z, i) => {
-      const info = M.zadanieInfo(s, ja, z);
-      return `<div class="zadanie ${info.duze ? 'duze' : ''}">
-        <div class="zad-gora"><span class="zad-nazwa">${info.duze ? '⭐ Zadanie główne · ' : ''}${esc(info.nazwa)}</span><span class="zad-pkt">+${info.pkt} pkt</span></div>
-        ${info.czesci.map(c => `<div class="zad-czesc ${c.ok ? 'ok' : ''}"><span>${c.ok ? '✔' : '○'} ${esc(c.opis)}</span>${pasekZadania(c.p)}</div>`).join('')}
-        ${info.duze ? '' : `<div class="zad-dol"><button class="maly" data-wymien="${i}" title="Losuje inne małe zadanie. Każda wymiana jest droższa od poprzedniej.">🎲 Wymień za ${kasa(M.kosztWymiany(s, ja))}</button></div>`}
-      </div>`;
-    };
-    const rywale = Object.keys(s.narody).filter(n => n !== ja && narod(n).zyje && narod(n).zad).sort((a, b) => M.punktyRazem(narod(b)) - M.punktyRazem(narod(a)) || narod(a).nazwa.localeCompare(narod(b).nazwa, 'pl')).slice(0, 8);
-    const o = okno(`<h2>${ikona("zadania")} Zadania <span class="wyciszony" style="font-size:14px;font-weight:400">· ${esc(N.nazwa)}</span></h2>
-      <div class="zad-wynik"><b>${M.punktyRazem(N)}</b> / ${cel} pkt <span class="poziom zad szeroki"><span style="width:${Math.min(100, Math.round(100 * M.punktyRazem(N) / cel))}%"></span></span> <small class="wyciszony">zadania ${Zd.pkt} · strefa ${M.punktyStref(N)}</small></div>
-      <div class="opis" style="margin:0 0 10px">Do zwycięstwa: <b>${cel} punktów</b> ${temat('zadania')}</div>
-      ${M.zadaniaGlowne(N).map(z => (z ? karta(z) : '<div class="zadanie duze zrobione">✔ Zadanie główne wykonane</div>')).join('')}
-      <div class="zad-male">${Zd.male.map((z, i) => (z ? karta(z, i) : '')).join('')}</div>
-      ${Zd.zrobione.length ? `<h3 class="sekcja">Wykonane</h3><div class="raport">${Zd.zrobione.map(z => `<div>✔ ${esc(z.nazwa)} <span class="zloty">+${z.pkt}</span> <span class="wyciszony">· tura ${z.r}</span></div>`).join('')}</div>` : ''}
-      ${rywale.length ? `<h3 class="sekcja">Rywale</h3><div class="zad-rywale">${rywale.map(n => `<span>${kropka(narod(n).kolor)}${esc(narod(n).nazwa)} <b>${M.punktyRazem(narod(n))}</b></span>`).join('')}</div>` : ''}`, {});
-    o.querySelectorAll('[data-wymien]').forEach(b => b.onclick = () => { wykonaj({ typ: 'wymienZadanie', i: +b.dataset.wymien }); oknoZadan(); });
   }
 
   function koniecTury() {
@@ -1129,17 +1115,14 @@
   }
 
   function pokazKoniec(n, wTrakcieTury) {
-    const k = UI.stan.koniec;
+    const k = UI.stan.koniec, X = WO.koniecHtml(k);
     if (k) k.pokazane = true;
-    const Zw = k && k.zwyciezca ? narod(k.zwyciezca) : null;
-    const powod = !k ? '' : k.powod === 'apokalipsa' ? 'Zegar zagłady wybił. Świat, jaki znamy, przestał istnieć.' : k.powod === 'zadania' ? `Punkty: ${M.punktyRazem(Zw)} (zadania ${Zw.zad.pkt}, strefa wpływów ${M.punktyStref(Zw)}).` : k.powod === 'ostatni' ? 'Ostatni gracz, który przetrwał.' : 'Wszystkie państwa graczy upadły.';
-    const lista = k && k.powod === 'zadania' ? `<div class="raport" style="text-align:left;margin-top:8px">${Zw.zad.zrobione.map(z => `<div>✔ ${esc(z.nazwa)} <span class="zloty">+${z.pkt}</span> <span class="wyciszony">· tura ${z.r}</span></div>`).join('')}</div>` : '';
-    const o = okno(`<div style="text-align:center" class="koniec-gry">
-      <h2 style="font-size:26px">${Zw ? (k.powod === 'apokalipsa' ? '☢️ Apokalipsa: ' : '🏆 ') + esc(Zw.nazwa) : 'Koniec gry'}</h2>
-      <p>${powod}</p>${lista}
+    const o = okno(`<div class="koniec-gry"><h2>${X.tytul}</h2>${X.droga ? `<p class="koniec-droga">🏆 ${esc(X.droga)}</p>` : ''}${X.razem ? `<p>${X.razem}</p>` : ''}<p>${esc(X.tekst)}</p></div>
+      <h3 class="sekcja">Przebieg partii</h3>${WO.wykresHtml()}<h3 class="sekcja">Ważne chwile</h3>${WO.chwileHtml(12)}
       <div class="rzad" style="justify-content:center;margin-top:14px">
         ${n && !(k && k.zamknieta) ? '<button class="glowny" id="k-dalej">Graj dalej</button>' : ''}
-        <button id="k-ranking">Ranking</button><button id="k-menu">Menu główne</button></div></div>`, { klasa: 'waskie', zamykalne: false });
+        <button id="k-ranking">Ranking</button><button id="k-menu">Menu główne</button></div>`, { klasa: 'srednie', zamykalne: false });
+    WO.wykresObsluga(o);
     if (o.querySelector('#k-dalej')) o.querySelector('#k-dalej').onclick = () => { if (wTrakcieTury) { zamknijOkno(); renderuj(); } else rozpocznijTure(n); };
     o.querySelector('#k-ranking').onclick = () => ranking(() => pokazKoniec(n, wTrakcieTury));
     o.querySelector('#k-menu').onclick = () => { localStorage.removeItem(KLUCZ_ZAPISU); menuStart(); };
@@ -2523,9 +2506,9 @@
   function ranking(powrot) {
     const s = UI.stan, dz = Object.entries(M.DZIALY);
     // pierwsza czterdziestka, a pod nią gracze, którzy się w niej nie zmieścili (ze swoim prawdziwym miejscem)
-    // potęga i działy innych tylko z raportów zwiadu; kolejność według punktów zadań, potem znanej potęgi (bez zdradzania ukrytej)
-    const r = M.ranking(s).map(x => Object.assign({ jawne: M.widziWszystko(s, UI.ja, x.id), pot: potegaDla(x.id) }, x))
-      .sort((a, b) => (b.zadania || 0) - (a.zadania || 0) || (b.zadania !== null) - (a.zadania !== null) || (b.pot ? b.pot.v : -1e9) - (a.pot ? a.pot.v : -1e9) || a.nazwa.localeCompare(b.nazwa, 'pl'))
+    // potęga i działy innych tylko z raportów zwiadu; kolejność według znanego postępu do zwycięstwa, potem znanej potęgi (bez zdradzania ukrytej)
+    const r = M.ranking(s).map(x => Object.assign({ dr: M.mocarstwo(s, x.id) ? M.znanyWyscig(s, UI.ja, x.id)[0] || null : null, jawne: M.widziWszystko(s, UI.ja, x.id), pot: potegaDla(x.id) }, x))
+      .sort((a, b) => (b.dr ? b.dr.p : -1) - (a.dr ? a.dr.p : -1) || (b.pot ? b.pot.v : -1e9) - (a.pot ? a.pot.v : -1e9) || a.nazwa.localeCompare(b.nazwa, 'pl'))
       .map((x, i) => Object.assign({ nr: i + 1 }, x)).filter(x => x.nr <= 40 || x.gracz === 'czlowiek');
     const komorka = (x, k) => {
       if (x.jawne) return `<td class="${zlyStan(k, x.d[k]) ? 'czerwony' : ''}" style="white-space:nowrap">${stanDzialu(narod(x.id), k, true)}</td>`;
@@ -2533,9 +2516,9 @@
       return `<td style="white-space:nowrap">${R && v !== undefined ? `<span title="Raport z tury ${R.r}">≈${M.liczba(v, 1)}${esc(M.DZIALY[k].jedn.po)}</span>` : '<span class="wyciszony">?</span>'}</td>`;
     };
     const o = okno(`<h2>${ikona("ranking")} Ranking – ${M.data(s)} ${temat('potega')}</h2>
-      <table class="tabela"><thead><tr><th>#</th><th>Państwo</th><th title="Punkty za zadania">🎯 Zadania</th><th>⭐ Potęga</th>${dz.map(([k, D]) => `<th title="${esc(D.nazwa)}">${ikona(k)}</th>`).join('')}<th>Ziemie</th></tr></thead><tbody>
+      <table class="tabela"><thead><tr><th>#</th><th>Państwo</th><th title="Najlepsza znana droga do zwycięstwa">🏁 Cel</th><th>⭐ Potęga</th>${dz.map(([k, D]) => `<th title="${esc(D.nazwa)}">${ikona(k)}</th>`).join('')}<th>Ziemie</th></tr></thead><tbody>
       ${r.map(x => `<tr ${x.id === UI.ja ? 'style="outline:1px solid var(--zloty)"' : ''}><td>${x.nr}</td><td>${kropka(x.kolor)}${esc(x.nazwa)} ${x.gracz === 'czlowiek' ? '<span class="znacznik ja">gracz</span>' : ''}</td>
-        <td>${x.zadania === null ? '<span class="wyciszony">–</span>' : `<b class="zloty">${x.zadania}</b><small class="wyciszony">/${M.ZASADY.zadania.cel}</small>`}</td><td>${x.jawne ? `<b>${x.potega}</b>` : x.pot ? `<span title="Raport z tury ${x.pot.R.r}">≈${x.pot.v}</span>` : '<span class="wyciszony">?</span>'}</td>${dz.map(([k]) => komorka(x, k)).join('')}<td>${Math.round(x.ziemie * 100)}%</td></tr>`).join('')}
+        <td style="white-space:nowrap">${x.dr ? `<span title="${esc(M.DROGI[x.dr.id].nazwa)}">${M.DROGI[x.dr.id].ikona}</span> <b class="zloty">${Math.round(x.dr.p * 100)}%</b>` : '<span class="wyciszony">–</span>'}</td><td>${x.jawne ? `<b>${x.potega}</b>` : x.pot ? `<span title="Raport z tury ${x.pot.R.r}">≈${x.pot.v}</span>` : '<span class="wyciszony">?</span>'}</td>${dz.map(([k]) => komorka(x, k)).join('')}<td>${Math.round(x.ziemie * 100)}%</td></tr>`).join('')}
       </tbody></table>
       ${powrot ? '<div class="stopka"><button id="rk-wroc">← Wróć</button></div>' : ''}`, { klasa: 'szerokie' });
     if (powrot) o.querySelector('#rk-wroc').onclick = powrot;
@@ -2564,7 +2547,7 @@
     const grupy = {};
     for (const [k, T] of Object.entries(OPISY)) (grupy[T.g] = grupy[T.g] || []).push([k, T]);
     const o = okno(`<h2>❓ Jak grać</h2>
-      <p><b>Cel:</b> pierwszy zbierz ${M.ZASADY.zadania.cel} punktów za zadania i strefę wpływów. Zacznij od stron „Podstawy”, a resztę czytaj wtedy, gdy będzie potrzebna. Te same strony otwiera przycisk 📄 Dane w każdym oknie gry.</p>
+      <p><b>Cel:</b> jako pierwszy przejdź do końca jedną z dróg do zwycięstwa. Zacznij od stron „Podstawy”, a resztę czytaj wtedy, gdy będzie potrzebna. Te same strony otwiera przycisk 📄 Dane w każdym oknie gry.</p>
       ${Object.entries(grupy).map(([g, l]) => `<h3 class="sekcja">${esc(g)}</h3><div class="spis-tematow">${l.map(([k, T]) => `<button data-dane="temat:${k}">${T.i} ${esc(T.t)}</button>`).join('')}</div>`).join('')}
       <div class="stopka"><button class="glowny" id="z-ok">Zamknij</button></div>`, { klasa: 'srednie' });
     o.querySelector('#z-ok').onclick = () => (powrot ? powrot() : zamknijOkno());
@@ -2622,7 +2605,7 @@
       const malo = zuz[x] && N.sur[x] < zuz[x] * 2;
       return `<span class="${malo ? 'czerwony' : ''}" title="${esc(S.nazwa)}: ${ilosc(x, N.sur[x])} (magazyn ${ilosc(x, cap)}) · zużycie ${ilosc(x, zuz[x] || 0)}/turę · w drodze ${ilosc(x, M.wDrodze(s, ja, x))}">${surowiec(x)}<span><small>${esc(S.nazwa)}</small>${ilosc(x, N.sur[x])}</span></span>`;
     }).join('');
-    const cel = M.ZASADY.zadania.cel, kryzys = M.kryzys(s);
+    const kryzys = M.kryzys(s);
     const dochod = p.netto + p.dostaje + p.inne;
     const oferty = s.propozycje.filter(x => x.do === ja).length;
     $('#pasek').innerHTML = `
@@ -2635,7 +2618,7 @@
           ${ikona('skarb')}<span><small>Skarbiec</small>${kasa(N.skarb)}</span>
           <span class="${dochod >= 0 ? 'zielony' : 'czerwony'}">${dochod >= 0 ? '+' : ''}${kasa(dochod)}</span>
         </div>
-        ${N.zad ? `<button class="stat" id="b-zad" title="Punkty za zadania i strefę wpływów – zbierz ${cel}, aby wygrać">${ikona('zadania')}<span><small>Punkty</small>${M.punktyRazem(N)} / ${cel} pkt</span>${pasekZadania(Math.min(1, M.punktyRazem(N) / cel))}</button>` : ''}
+        ${WO.pasekZwyciestwa()}
         <div class="stat potega" title="Potęga państwa w rankingu">${ikona('potega')}<span><small>Potęga</small>${M.potega(s, ja)}</span></div>
         <button class="glowny" id="b-tura">Zakończ turę ${ikona('dalej')}</button>
         <button id="b-menu" title="Menu" aria-label="Menu">${ikona('menu')}</button>
@@ -2656,7 +2639,7 @@
       else { panelOtwarty = !panelOtwarty; renderPanel(); }
     };
     $('#b-sur').onclick = () => sklep('surowce');
-    if ($('#b-zad')) $('#b-zad').onclick = oknoZadan;
+    if ($('#b-zad')) $('#b-zad').onclick = () => WO.zwyciestwo(WO.ileNagrod() ? 'zadania' : 'drogi');
     $('#b-karty').onclick = () => oknoKart(undefined, undefined, null);
     $('#b-sklep').onclick = () => sklep();
     $('#b-dyp').onclick = () => dyplomacja();
@@ -2746,7 +2729,7 @@
       <h2>${kropka(N.kolor)}${esc(N.nazwa)}</h2>
       </div>${zdolnoscHtml(N)}${moje && Object.keys(N.perki || {}).length ? `<div class="premie">${Object.entries(N.perki).map(([k, v]) => `<span class="znacznik ${v < 0 ? 'wojna' : 'sojusz'}" title="${esc(M.PREMIE[k].opis)}">${M.PREMIE[k].ikona} ${esc(M.PREMIE[k].nazwa)} ${v < 0 ? '−' : '+'}${M.liczba(Math.abs(v) * 100, 1)}%</span>`).join(' ')}</div>` : ''}
       <div class="siatka">
-        ${N.zad ? `<span>Punkty</span><span>${ikona("zadania")} ${M.punktyRazem(N)} / ${M.ZASADY.zadania.cel} pkt</span>` : ''}
+        ${M.mocarstwo(s, kto) && M.znanyWyscig(s, ja, kto)[0] ? (x => `<span>Zwycięstwo</span><span>${M.DROGI[x.id].ikona} ${esc(M.DROGI[x.id].nazwa)} ${Math.round(x.p * 100)}%</span>`)(M.znanyWyscig(s, ja, kto)[0]) : ''}
         ${jawne ? `<span>Potęga</span><span>${ikona("potega")} ${M.potega(s, kto)}</span>` : `<span>Potęga</span><span>${rPot ? `${ikona("potega")} ${rPot.d.potega}${zTury(rPot)}` : nieznane('wojsko')}</span>`}
         ${moje ? `<span>Przyjaciele</span><span>${M.przyjaciele(s, kto).length} <small class="wyciszony">podatki +${Math.round(100 * M.ZASADY.przyjazn.podatki * Math.min(M.ZASADY.przyjazn.max, M.przyjaciele(s, kto).length))}%</small></span>` : ''}
         ${jawne && N.glowice ? `<span>Głowice jądrowe</span><span>${'☢️'.repeat(N.glowice)} <small class="wyciszony">obrona +${Math.round(N.glowice * M.ZASADY.glowicaObrona * 100)}%${M.nietykalny(s, kto) ? ' · nietykalne' : ''}</small></span>` : ''}
