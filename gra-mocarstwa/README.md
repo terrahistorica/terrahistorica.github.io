@@ -12,6 +12,7 @@ Mocarstwa rywalizują o mniejsze kraje. Pełna lista pomysłów, decyzji i etap�
 - **Etap 3 – gospodarka** (`js/wplywy-gospodarka.js`): pożyczki z zastawem i wykup długu, rynek zbytu, dostawy paliw, wspólna waluta, korytarze, przetargi z ukrytymi ofertami, wojna cenowa, wyłączność na surowce, nacjonalizacja z ostrzeżeniem, specjalna strefa ekonomiczna, afery firm. Zakładka „Przetargi”; działania przeciw rywalowi mają wybór rywala.
 - **Etap 4 – polityka i działania tajne** (`js/wplywy-polityka.js`): kampanie przeciw rywalowi, zamach stanu, gwarancja bezpieczeństwa, doradcy i okup, studia, licytacja dwóch rywali, wymiana wpływów (propozycja `wymiana` w `Z.haki.propozycja`), czterej ministrowie, referendum, rząd na uchodźstwie, kompromaty.
 - **Etap 5 – wojsko bez otwartej wojny** (`js/wplywy-wojsko.js`): wojna zastępcza z frontem i podział kraju, kryzys „ustąp albo podbij” (trzecie podbicie = wojna), misje pokojowe, jedyna baza, najemnicy, pokaz siły, strefa zakazu lotów. Zakładka „Konflikty”.
+- **Etap 6 – rywalizacja światowa** (`js/wplywy-swiat.js`): głosowania co 8 tur, przewaga w regionie, bloki, tajne umowy o podziale, konferencja światowa co 10 tur, prestiż (wystawa, igrzyska, lot w kosmos), napięcie na świecie 0–100. Zakładka „Świat”.
 
 Liczby: `ZASADY.wplywy` (na początku plików `js/wplywy*.js`). Nowe działanie to wpis w `Z.WPLYWY.akcje` – okna, objaśnienia i komputer biorą je stamtąd. Stare zapisy się wczytują (brak `stan.wp` = wszystkie kraje niezależne). Testy: części „5g” i dalsze.
 

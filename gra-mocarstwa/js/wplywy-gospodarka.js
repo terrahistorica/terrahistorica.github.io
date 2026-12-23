@@ -136,9 +136,9 @@
     const z = l[0].n;
     if (!Z.malyKraj(stan, p.k)) { stan.narody[z].skarb = zaokr(stan.narody[z].skarb + l[0].ile); return; }
     stan.narody[p.k].skarb = zaokr(stan.narody[p.k].skarb + l[0].ile / 2);
-    const firma = miejsceNaFirme(stan, z, p.k);
-    WP.zmien(stan, p.k, z, G.przetarg.wplywy); if (firma) nowaFirma(stan, z, p.k, l[0].ile);
-    WP.oglos(stan, `🌐 Przetarg (${naz(stan, p.k)}) wygrywa ${naz(stan, z)} (+${G.przetarg.wplywy}% wpływów${firma ? ' i firma' : ''}).`, p.k, ...l.map(x => x.n));
+    const firma = !p.konf && miejsceNaFirme(stan, z, p.k), wpl = p.konf ? R.swiat.konferencja.wplywy : G.przetarg.wplywy;   // konf = konferencja światowa (etap 6)
+    WP.zmien(stan, p.k, z, wpl); if (firma) nowaFirma(stan, z, p.k, l[0].ile);
+    WP.oglos(stan, `🌐 ${p.konf ? 'Konferencja' : 'Przetarg'} (${naz(stan, p.k)}): wygrywa ${naz(stan, z)} (+${wpl}% wpływów${firma ? ' i firma' : ''}).`, p.k, ...l.map(x => x.n));
   }
 
   // ---- Koniec rundy -----------------------------------------------------------------------------------------
@@ -166,7 +166,7 @@
     const Pr = stan.wp.przetargi = stan.wp.przetargi || [];
     for (const p of Pr.filter(p => p.do <= stan.runda)) rozstrzygnijPrzetarg(stan, p);
     stan.wp.przetargi = Pr.filter(p => p.do > stan.runda && Z.malyKraj(stan, p.k));
-    if (stan.runda >= 3 && los(stan) < G.przetarg.szansa && stan.wp.przetargi.filter(p => !p.tylko).length < 2) {
+    if (stan.runda >= 3 && los(stan) < G.przetarg.szansa && stan.wp.przetargi.filter(p => !p.tylko && !p.konf).length < 2) {
       const l = male.filter(k => !Z.patroni(stan, k).length && !stan.wp.przetargi.some(p => p.k === k)), k = l.length && wybierz(stan, l);
       if (k) { stan.wp.przetargi.push({ id: stan.nastepneId++, k, do: stan.runda + G.przetarg.czas, oferty: {} }); wpis(stan, `🌐 Przetarg: ${naz(stan, k)}. Oferty przez ${G.przetarg.czas} tury.`, 'dyplomacja', [k, ...moc]); }
     }
@@ -196,7 +196,7 @@
   // ---- Okna -----------------------------------------------------------------------------------------------------------
   (global.OknoWplywowDodatki = global.OknoWplywowDodatki || []).push(WO => {
     const { UI, esc, narod, kasa } = WO.P;
-    const wiersz = p => { const s = UI.stan, Lc = R.polityka && R.polityka.licytacja, moja = p.oferty[UI.ja], N = narod(UI.ja), pod = Math.max(G.przetarg.min, Math.min(Math.round(N.skarb / 3), 60)); return `<div class="wp-zdarzenie wp-form"><span class="wp-ikona">📑</span><span><b>${p.tylko ? 'Licytacja' : 'Przetarg'}: ${esc(narod(p.k).nazwa)}</b><small class="wyciszony">rozstrzygnięcie za ${p.do - s.runda} ${W.tur(p.do - s.runda)} · ${p.tylko ? `${p.tylko.map(n => esc(narod(n).nazwa)).join(' – ')} · +${Lc.wygrana}% albo −${Lc.strata}%` : `+${G.przetarg.wplywy}% i firma`}</small></span>${p.tylko && !p.tylko.includes(UI.ja) ? '' : moja ? `<span>twoja oferta <b>${kasa(moja)}</b></span>` : `<label class="wp-pole"><input type="number" data-pole="kwota" min="${G.przetarg.min}" step="1" value="${pod}" aria-label="Oferta (×10 mln $)"> ×10 mln $</label><button class="maly glowny" data-wp='${WO.pom.json({ typ: 'przetarg', id: p.id })}'>Złóż ofertę</button>`}<button class="maly" data-kraj="${p.k}">${esc(narod(p.k).nazwa)}</button></div>`; };
+    const wiersz = p => { const s = UI.stan, Lc = R.polityka && R.polityka.licytacja, moja = p.oferty[UI.ja], N = narod(UI.ja), pod = Math.max(G.przetarg.min, Math.min(Math.round(N.skarb / 3), 60)); return `<div class="wp-zdarzenie wp-form"><span class="wp-ikona">📑</span><span><b>${p.tylko ? 'Licytacja' : p.konf ? 'Konferencja światowa' : 'Przetarg'}: ${esc(narod(p.k).nazwa)}</b><small class="wyciszony">rozstrzygnięcie za ${p.do - s.runda} ${W.tur(p.do - s.runda)} · ${p.tylko ? `${p.tylko.map(n => esc(narod(n).nazwa)).join(' – ')} · +${Lc.wygrana}% albo −${Lc.strata}%` : p.konf ? `+${R.swiat.konferencja.wplywy}%` : `+${G.przetarg.wplywy}% i firma`}</small></span>${p.tylko && !p.tylko.includes(UI.ja) ? '' : moja ? `<span>twoja oferta <b>${kasa(moja)}</b></span>` : `<label class="wp-pole"><input type="number" data-pole="kwota" min="${G.przetarg.min}" step="1" value="${pod}" aria-label="Oferta (×10 mln $)"> ×10 mln $</label><button class="maly glowny" data-wp='${WO.pom.json({ typ: 'przetarg', id: p.id })}'>Złóż ofertę</button>`}<button class="maly" data-kraj="${p.k}">${esc(narod(p.k).nazwa)}</button></div>`; };
     WO.sekcje.push({ przed: true, html: k => {
       const s = UI.stan, K = WP.dane(s, k), t = d => `${d - s.runda} ${W.tur(d - s.runda)}`, kto = n => `<b class="${n === UI.ja ? 'zloty' : ''}">${esc(narod(n).nazwa)}</b>`;
       const l = [K.dlug && `🏦 dług ${kasa(K.dlug.ile)}: ${kto(K.dlug.n)}, spłata za ${t(K.dlug.do)}`, K.port && `⚓ port: ${kto(K.port.n)}`, K.pal && `⛽ paliwa: ${kto(K.pal.n)}, ${t(K.pal.do)}`, K.wal && `💱 waluta: ${kto(K.wal.n)}`, K.sse && `🏗️ strefa ekonomiczna: ${kto(K.sse.n)}`,

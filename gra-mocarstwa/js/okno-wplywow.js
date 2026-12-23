@@ -52,7 +52,7 @@
       const s = UI.stan, ja = UI.ja, A = WP.akcje[co], a = Object.assign(A.skala ? { skala } : {}, A.rywal && W.rywal[k] ? { rywal: W.rywal[k] } : {}, dodatek);
       const bl = M.bladWplywu(s, ja, k, co, a), prog = M.wplyw(s, k, ja) < (A.prog || 0), z = M.zyskWplywu(s, ja, k, co, a), c = M.cenaWplywu(s, ja, k, co, a);
       const cz = z.czynniki.map(x => `${x[0]} ×${M.liczba(x[1], 2)}`).join(', ');
-      return `<button class="wp-akcja ${prog ? 'zamknieta' : ''}" data-co="${co}" data-wp='${json(Object.assign({ typ: 'wplyw', co, cel: k }, a))}' ${bl ? 'disabled' : ''} ${opcje.pytaj ? `data-pytaj="${esc(opcje.pytaj)}"` : ''} title="${esc([A.nazwa, bl, cz].filter(Boolean).join(' · '))}">
+      return `<button class="wp-akcja ${prog ? 'zamknieta' : ''}" data-co="${co}" data-wp='${json(Object.assign({ typ: 'wplyw', co, cel: k }, a))}' ${bl ? 'disabled' : ''} ${opcje.pytaj || (WP.ostrzezenie && WP.ostrzezenie(s, ja, k)) ? `data-pytaj="${esc(opcje.pytaj || WP.ostrzezenie(s, ja, k))}"` : ''} title="${esc([A.nazwa, bl, cz].filter(Boolean).join(' · '))}">
         <span class="wp-ikona">${opcje.ikona || A.ikona}</span><b>${esc(opcje.nazwa || A.nazwa)}</b>
         <small>${prog ? `🔒 od ${A.prog}%` : `${c ? kasa(c) : A.info ? '' : 'bez kosztu'}${z.ile ? ` · <span class="${z.ile > 0 ? 'zielony' : 'czerwony'}">${znak(z.ile)}</span>` : ''}${A.info && A.info(s, ja, k) ? ' · ' + A.info(s, ja, k) : ''}`.replace(/^ · /, '')}</small>
         ${opcje.dopisek && !prog ? `<small class="wyciszony">${esc(opcje.dopisek)}</small>` : ''}
@@ -74,7 +74,7 @@
           ${WP.rywale && WP.rywale(s, ja, k).length ? `<label class="wp-pole">Rywal <select data-rywal>${WP.rywale(s, ja, k).map(r => `<option value="${r}" ${W.rywal[k] === r ? 'selected' : ''}>${esc(narod(r).nazwa)}</option>`).join('')}</select></label>` : ''}</div>
         ${grupy}
         ${W.sekcje.filter(x => !x.przed).map(x => x.html(k)).join('')}
-        <div class="wp-dane">${[['wplywyAkcje', 'Działania'], ['wplywyKraje', 'Kraje'], ['wplywyGosp', 'Gospodarka'], ['wplywyPol', 'Polityka i tajne'], ['wplywyWoj', 'Wojsko']].map(x => temat(...x)).join(' ')}</div>
+        <div class="wp-dane">${[['wplywyAkcje', 'Działania'], ['wplywyKraje', 'Kraje'], ['wplywyGosp', 'Gospodarka'], ['wplywyPol', 'Polityka i tajne'], ['wplywyWoj', 'Wojsko'], ['wplywySwiat', 'Świat']].map(x => temat(...x)).join(' ')}</div>
         <div class="stopka"><button data-wp-lista>← Wszystkie kraje</button><button data-na-mape="${k}">${ikona('mapa')} Na mapie</button><button data-zamknij>Zamknij</button></div>`, { klasa: 'szerokie wp-okno' });
       o.dataset.wpKraj = k;
       W.obsluz(o, () => W.kraj(k));

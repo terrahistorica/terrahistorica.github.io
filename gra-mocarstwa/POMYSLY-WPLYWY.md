@@ -113,7 +113,7 @@ Lista z 22.12.2026. Wszystkie 58 punktów jest wybranych. Stan prac jest przy et
 3. ✅ **Gospodarka:** 9, 16, 30, 31, 32, 39, 40, 41, 42, 43, 44, 56.
 4. ✅ **Polityka i tajne działania:** 10, 11, 13, 29, 33, 36, 45, 46, 47, 48, 49.
 5. ✅ **Wojsko bez otwartej wojny:** 12, 14, 34, 50, 51, 52, 53, 54.
-6. **Rywalizacja światowa:** 17, 18, 24, 25, 26, 27, 28.
+6. ✅ **Rywalizacja światowa:** 17, 18, 24, 25, 26, 27, 28.
 
 Uwaga: w grze jest już dział „Wpływy obcych mocarstw” (siatki obcych agentów) – trzeba uniknąć pomylenia nazw.
 
@@ -165,3 +165,11 @@ Uwaga: w grze jest już dział „Wpływy obcych mocarstw” (siatki obcych agen
 - Baza: jedno miejsce w kraju. Cudzą wyprzesz dopiero od 50% wpływów i gdy masz ich więcej niż właściciel.
 - Pokaz siły wymaga wspólnej granicy albo tego, że oba kraje leżą nad morzem; strefa zakazu lotów wymaga samolotów.
 
+**Etap 6**
+- Głosowanie co 8 tur, pierwsze w 6. turze. Siła głosu: 1 i +1 za każdy kraj w strefie. Pięć tematów: sankcje, fundusz pomocy, zakaz działań tajnych, wolny handel, wolność krajów.
+- Przewaga w regionie: co najmniej 30% krajów regionu w strefie i nie mniej niż 3. Nagroda: podatki +4% i +0,2 punktu co turę.
+- Najwyżej 3 bloki na świecie, mocarstwo może być w jednym. Kraj przyjmujesz do bloku od 50% wpływów.
+- Tajna umowa: 12 tur. Przed złamaniem gra ostrzega i pyta o zgodę. Komputer tych umów dotrzymuje.
+- Konferencja co 10 tur: licytacja o 3 kraje naraz, po +15%.
+- Prestiż: kto pierwszy, ten blokuje dane wydarzenie na 8 tur. W 1936 zamiast lotu w kosmos jest lot dookoła świata.
+- Napięcie: od 50 działania +15% i kontrakty +8%, od 75 działania +30% i kontrakty +15%. Od 50 wojna między mocarstwami kosztuje mniej poparcia.
