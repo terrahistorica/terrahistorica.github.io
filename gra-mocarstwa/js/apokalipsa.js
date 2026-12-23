@@ -98,7 +98,7 @@
     wpis(stan, `☢️ ⚠ ${naz(stan, n)} dąży do apokalipsy! Zegar zagłady: ${Math.round(a.z)} / 100${kto ? `. Odkrywa to: ${naz(stan, kto)}` : jak ? ` (${jak})` : ''}.`, 'wazne', moc);
   }
   Z.wykryjApokalipse = wykryj;
-  const zasluga = (stan, n, kto, ile) => { const a = stan.narody[n].apo; if (a && kto !== n && stan.narody[kto]) a.zasl[kto] = zaokr((a.zasl[kto] || 0) + ile, 100); };
+  const zasluga = (stan, n, kto, ile) => { const a = stan.narody[n].apo; if (a && kto !== n && stan.narody[kto] && Z.mocarstwo(stan, kto)) a.zasl[kto] = zaokr((a.zasl[kto] || 0) + ile, 100); };
 
   // ---- Reakcja świata ------------------------------------------------------------------------------
   Z.haki.mnoznikPodatkow.push((stan, n) => (stan.narody[n].apo && Z.wyrzutek(stan, n) ? -R.swiat.podatki : 0) - (stan.narody[n].rep > stan.runda ? R.kleska.podatki : 0));
@@ -177,7 +177,7 @@
     delete N.apo; N.apoPo = stan.runda + R.kleska.przerwa;
     N.glowice = 0; N.glowiceW = [];
     if (N.ars) { N.ars.chem = N.ars.bio = 0; N.ars.rak = Math.max(0, N.ars.rak - 1); N.ars.prod = N.ars.prod.filter(x => !Z.BRONIE[x.co]); }
-    const zb = Object.entries(a.zasl).filter(x => stan.narody[x[0]].zyje && x[1] >= R.zbawca.min).sort((x, y) => y[1] - x[1] || (x[0] < y[0] ? -1 : 1))[0];
+    const zb = Object.entries(a.zasl).filter(x => stan.narody[x[0]].zyje && Z.mocarstwo(stan, x[0]) && x[1] >= R.zbawca.min).sort((x, y) => y[1] - x[1] || (x[0] < y[0] ? -1 : 1))[0];
     if (N.zyje) {
       const kw = zaokr(Math.max(0, N.skarb) * R.kleska.skarb), wierz = moc.filter(x => x !== n);
       N.skarb = zaokr(N.skarb - kw); for (const x of wierz) stan.narody[x].skarb = zaokr(stan.narody[x].skarb + kw / wierz.length);
@@ -198,7 +198,7 @@
     wpis(stan, `🌟 Zbawca świata: ${X.nazwa}. Nagroda: ${Z.kasa(kw)} i +${S.wplywy}% wpływów w ${l.length} krajach.`, 'wazne', mocarstwa(stan));
   }
   Z.haki.przewrot.push((stan, k) => { if (stan.narody[k].apo) kleska(stan, k, 'przewrót'); });
-  Z.haki.upadek.push((stan, n, zw) => { const N = stan.narody[n]; if (N.apo) { if (zw) N.apo.zasl[zw] = (N.apo.zasl[zw] || 0) + 5; kleska(stan, n, 'upadek'); } delete N.rep; });
+  Z.haki.upadek.push((stan, n, zw) => { const N = stan.narody[n]; if (N.apo) { if (zw) zasluga(stan, n, zw, 5); kleska(stan, n, 'upadek'); } delete N.rep; });
   Z.haki.satelita.push((stan, s) => { if (stan.narody[s].apo) kleska(stan, s, 'utrata niezależności'); });
 
   // ---- Co turę -----------------------------------------------------------------------------------------------------

@@ -14,10 +14,10 @@
     alarm: 0.7,                              // od tego postępu świat przeszkadza
     alarmRelacje: 3,
     strefaNagroda: 8,                        // tyle punktów strefy wpływów = jedna nagroda do wyboru
-    hegemon: { 2026: 0.08, 1936: 0.16, tury: 5 },
-    gospodarka: { 2026: 0.045, 1936: 0.06, tury: 5 },
-    nauka: { od: 10, koszt: [90, 130, 200, 300, 400], tury: [3, 3, 4, 5, 5], tw: [3, 5, 7, 8, 9], lab: [1, 1, 2, 2, 3], sabotaz: { koszt: 14, szansa: 0.4, tury: 2 } },
-    przywodca: { od: 20, co: 8, czas: 2, prog: 0.6, kworum: { 2026: 0.4, 1936: 0.55 }, mocarstwo: 2, koszt: 40, relMale: 12, relMoc: 15, przeciw: -5, wplyw: 20, obietnice: { koszt: 18, kraje: 12, relacje: 12, max: 3 } },
+    hegemon: { 2026: 0.07, 1936: 0.14, tury: 5 },
+    gospodarka: { 2026: 0.04, 1936: 0.06, tury: 5 },
+    nauka: { od: 10, koszt: [90, 130, 200, 300, 400], tury: [3, 4, 5, 6, 6], tw: [3, 5, 7, 8, 9], lab: [1, 1, 2, 2, 3], sabotaz: { koszt: 14, szansa: 0.4, tury: 2, max: 2 } },
+    przywodca: { od: 32, co: 8, czas: 2, prog: 0.6, kworum: { 2026: 0.4, 1936: 0.62 }, mocarstwo: 2, koszt: 40, relMale: 12, relMoc: 15, przeciw: -5, wplyw: 20, obietnice: { koszt: 18, kraje: 12, relacje: 12, max: 3 } },
     nagrody: { male: 1, duze: 3 },
     historia: 80, wykres: 150
   };
@@ -39,7 +39,8 @@
       p = { r: stan.runda, k, pkb: {}, wyd: {}, suma: 0, sumaWyd: {} };
       for (const n of Object.keys(stan.narody)) if (stan.narody[n].zyje) {
         p.suma += p.pkb[n] = Math.max(0, Z.podatki(stan, n).podstawa);
-        const w = p.wyd[n] = Z.wydobycie(stan, n); for (const [s, q] of Object.entries(w)) p.sumaWyd[s] = (p.sumaWyd[s] || 0) + q;
+        const w = p.wyd[n] = Z.mocarstwo(stan, n) ? Z.wydobycie(stan, n) : Z.zlozaNarodu(stan, n);   // mniejsze kraje: złoża eksportowe
+         for (const [s, q] of Object.entries(w)) p.sumaWyd[s] = (p.sumaWyd[s] || 0) + q;
       }
       pamiec.set(stan, p);
     }
@@ -50,11 +51,11 @@
 
   // ---- Drogi ------------------------------------------------------------------------------------------------
   Z.DROGI = {};
-  Z.DROGI.hegemon = { nazwa: 'Hegemon', ikona: '👑', tury: R.hegemon.tury, opis: 'mniejsze kraje w twojej strefie', final: 'Mniejsze kraje pytają o zdanie tylko jedną stolicę.',
+  Z.DROGI.hegemon = { nazwa: 'Hegemon', ikona: '👑', wplywyAI: 2, tury: R.hegemon.tury, opis: 'mniejsze kraje w twojej strefie', final: 'Mniejsze kraje pytają o zdanie tylko jedną stolicę.',
     stan: (stan, n) => { const jest = Z.krajeHegemona(stan, n), cel = Z.celHegemona(stan); return { ok: jest >= cel, czesci: [{ opis: 'Kraje w strefie', jest, cel }] }; } };
   Z.krajeHegemona = (stan, n) => new Set(Z.strefa(stan, n).concat(Z.satelityNarodu(stan, n).filter(s => Z.malyKraj(stan, s)))).size;
   Z.celHegemona = stan => Math.max(3, Math.ceil(Object.keys(stan.narody).filter(k => !(Z.scen(stan).grywalne || []).includes(k)).length * prog(stan, R.hegemon)));
-  Z.DROGI.gospodarka = { nazwa: 'Potęga gospodarcza', ikona: '💹', tury: R.gospodarka.tury, opis: 'udział w PKB świata', final: 'Świat handluje tak, jak chce jego największa gospodarka.',
+  Z.DROGI.gospodarka = { nazwa: 'Potęga gospodarcza', ikona: '💹', wplywyAI: 0.6, tury: R.gospodarka.tury, opis: 'udział w PKB świata', final: 'Świat handluje tak, jak chce jego największa gospodarka.',
     stan: (stan, n) => { const jest = Z.udzialPkb(stan, n) * 100, cel = prog(stan, R.gospodarka) * 100; return { ok: jest >= cel, czesci: [{ opis: 'PKB świata', jest, cel, jedn: '%' }] }; } };
 
   // ---- Nauka: wielki program ------------------------------------------------------------------------------------
@@ -78,7 +79,7 @@
     const bl = Z.bladProgramu(stan, n);
     if (bl) return { ok: false, blad: bl };
     const p = N.prg = N.prg || { et: 0, za: 0 };
-    N.skarb = zaokr(N.skarb - Z.rataProgramu(stan, n)); p.za = R.nauka.tury[p.et];
+    N.skarb = zaokr(N.skarb - Z.rataProgramu(stan, n)); p.za = R.nauka.tury[p.et]; p.sab = 0;
     return { ok: true, tekst: `${Z.etapyProgramu(stan)[p.et]}: gotowe za ${p.za} ${W.tur(p.za)}.` };
   };
   Z.haki.tura.push((stan, n, N) => {
@@ -93,7 +94,7 @@
     if (N.skarb >= rata) { N.skarb = zaokr(N.skarb - rata); N.raport.push(`🔭 ${Z.etapyProgramu(stan)[p.et]}: rata ${Z.kasa(rata)}, zostało ${p.za} ${W.tur(p.za)}.`); }
     else { p.za++; N.raport.push(`🔭 ⚠ ${Z.etapyProgramu(stan)[p.et]}: brak pieniędzy na ratę (${Z.kasa(rata)}), prace stoją.`); }
   });
-  Z.DROGI.nauka = { nazwa: 'Wielki program', ikona: '🔭', tury: 0, opis: 'pięć etapów, każdy płacony w ratach', final: 'Kto pierwszy sięga gwiazd, ten pisze historię.',
+  Z.DROGI.nauka = { nazwa: 'Wielki program', ikona: '🔭', wplywyAI: 0.6, tury: 0, opis: 'pięć etapów, każdy płacony w ratach', final: 'Kto pierwszy sięga gwiazd, ten pisze historię.',
     stan: (stan, n) => { const p = Z.program(stan, n), t = R.nauka.tury[p.et] || 1, jest = p.et + (p.za ? (t - Math.min(t, p.za)) / t : 0); return { ok: p.et >= 5, p: ogr(jest / 5, 0, 1), czesci: [{ opis: 'Etapy', jest: p.et, cel: 5 }] }; } };
   const poz = (N, k) => N.d[k] + ((N.ul || {})[k] || 0);
   Z.szansaSabotazuProgramu = (stan, n, cel) => ogr(R.nauka.sabotaz.szansa + 0.05 * (poz(stan.narody[n], 'wywiadZ') - poz(stan.narody[cel], 'wywiadW')), 0.1, 0.8);
@@ -103,6 +104,7 @@
     if (!C || !C.zyje || cel === n) return 'Nieprawidłowy cel.';
     if (!Z.mocarstwo(stan, n)) return 'Tylko dla mocarstw.';
     if (!Z.program(stan, cel).za) return 'Nie trwa tam żaden etap programu.';
+    if ((Z.program(stan, cel).sab || 0) >= R.nauka.sabotaz.max) return 'Ten etap jest już dobrze pilnowany.';
     if (stan.narody[n].prgS === stan.runda) return 'Jeden sabotaż programu na turę.';
     return stan.narody[n].skarb < Z.cenaSabotazuProgramu(stan, n) ? `Za mało pieniędzy (potrzeba ${Z.kasa(Z.cenaSabotazuProgramu(stan, n))}).` : null;
   };
@@ -112,7 +114,7 @@
     const C = stan.narody[a.cel], X = R.nauka.sabotaz;
     N.skarb = zaokr(N.skarb - Z.cenaSabotazuProgramu(stan, n)); N.prgS = stan.runda;
     if (los(stan) >= Z.szansaSabotazuProgramu(stan, n, a.cel)) { Z.zmienRelacje(stan, n, a.cel, -20); wpis(stan, `🔭 ${C.nazwa} łapie sabotażystów programu (${N.nazwa}).`, 'tajne', [n, a.cel]); return { ok: true, udana: false, tekst: 'Nie udało się, relacje −20.' }; }
-    C.prg.za += X.tury;
+    C.prg.za += X.tury; C.prg.sab = (C.prg.sab || 0) + 1;
     wpis(stan, `🔭 ⚠ Sabotaż programu: ${C.nazwa}, opóźnienie ${X.tury} tury.`, 'wazne', [n, a.cel]);
     return { ok: true, udana: true, tekst: `Program opóźniony o ${X.tury} tury.` };
   };
@@ -132,7 +134,8 @@
   }
   const waga = (stan, k) => (Z.malyKraj(stan, k) ? 1 : R.przywodca.mocarstwo);
   // wynik przy podanych kandydatach: { razem (wszystkie głosy świata), oddane, g: { kandydat: głosy }, przeciw }; obojętni się wstrzymują
-  Z.sondazSwiata = function (stan, kand) {
+  // druga = druga tura: kto głosował na odpadającego kandydata, ten się wstrzymuje
+  Z.sondazSwiata = function (stan, kand, druga) {
     const w = { razem: 0, oddane: 0, g: {}, przeciw: 0, kworum: prog(stan, R.przywodca.kworum) }; for (const n of kand) w.g[n] = 0;
     for (const k of Object.keys(stan.narody)) {
       if (!stan.narody[k].zyje) continue;
@@ -141,7 +144,7 @@
       let naj = null, max = 0; for (const n of kand) { const o = ocenaKandydata(stan, k, n); if (o > max) { max = o; naj = n; } }
       const reczny = ((stan.zw || {}).wyb || { gl: {} }).gl || {};
       let nie = !naj && kand.length > 0 && kand.every(n => Z.relacja(stan, k, n) <= R.przywodca.przeciw);
-      if (reczny[k] !== undefined) { naj = kand.includes(reczny[k]) ? reczny[k] : null; nie = !naj; } else if (stan.narody[k].gracz === 'czlowiek') { naj = null; nie = false; }
+      if (reczny[k] !== undefined) { naj = kand.includes(reczny[k]) ? reczny[k] : null; nie = !naj && !(druga && reczny[k] !== 'przeciw'); } else if (stan.narody[k].gracz === 'czlowiek') { naj = null; nie = false; }
       if (naj) w.g[naj] += q; else if (nie) w.przeciw += q;
       if (naj || nie) w.oddane += q;
     }
@@ -150,9 +153,16 @@
   // { u: część oddanych głosów, za: głosy za, kworum: ile głosów za potrzeba, ok }
   const wynikKandydata = (s, n) => { const kworum = Math.ceil(s.razem * s.kworum), u = s.oddane ? s.g[n] / s.oddane : 0; return { n, u, za: s.g[n], kworum, ok: u >= R.przywodca.prog && s.g[n] >= kworum }; };
   Z.poparcieSwiata = (stan, n) => { const w = Z.wybory(stan), kand = w && w.k[n] !== undefined ? Object.keys(w.k) : [n]; return wynikKandydata(Z.sondazSwiata(stan, kand), n); };
+  // przebieg wyborów: { l: wyniki pierwszej tury, druga: wyniki dogrywki dwóch najlepszych albo null (gdy ktoś ma już 60% albo kandydat jest jeden) }
+  Z.przebiegWyborow = function (stan, kand) {
+    const licz = (k, d) => { const s = Z.sondazSwiata(stan, k, d); return k.map(n => wynikKandydata(s, n)).sort((a, b) => b.za - a.za || (a.n < b.n ? -1 : 1)); }, l = licz(kand);
+    return { l, druga: l.length > 1 && l[0].u < R.przywodca.prog ? licz([l[0].n, l[1].n], true) : null };
+  };
+  // na co może liczyć kandydat: wynik drugiej tury, jeśli do niej wejdzie
+  const prognoza = (stan, n) => { const w = Z.wybory(stan); if (!w || w.k[n] === undefined) return Z.poparcieSwiata(stan, n); const x = Z.przebiegWyborow(stan, Object.keys(w.k)); return (x.druga || []).find(y => y.n === n) || x.l.find(y => y.n === n); };
   const opisPoparcia = x => `${proc(x.u)}, głosy ${x.za} / ${x.kworum}`;
-  Z.DROGI.przywodca = { nazwa: 'Przywódca świata', ikona: '🕊️', tury: 0, opis: 'wygrane wybory światowe', final: 'Narody świata wybrały jeden głos, który mówi za wszystkich.',
-    stan: (stan, n) => { const x = Z.poparcieSwiata(stan, n), cel = R.przywodca.prog * 100; const w = Z.wybory(stan);
+  Z.DROGI.przywodca = { nazwa: 'Przywódca świata', ikona: '🕊️', wagaAI: 0.8, wplywyAI: 1.6, tury: 0, opis: 'wygrane wybory światowe', final: 'Narody świata wybrały jeden głos, który mówi za wszystkich.',
+    stan: (stan, n) => { const x = prognoza(stan, n), cel = R.przywodca.prog * 100; const w = Z.wybory(stan);
       return { ok: false, p: (w && w.k[n] !== undefined ? 0.95 : 0.65) * Math.min(1, x.u * 100 / cel) * Math.min(1, x.za / x.kworum), czesci: [{ opis: 'Głosy za', jest: x.za, cel: x.kworum }, { opis: 'Poparcie', jest: x.u * 100, cel, jedn: '%' }] }; } };
   Z.bladKandydata = function (stan, n) {
     const w = Z.wybory(stan);
@@ -193,12 +203,11 @@
     const X = R.przywodca, z = zw(stan);
     if (!Z.drogaWlaczona(stan, 'przywodca')) return;
     if (z.wyb && z.wyb.do <= stan.runda) {
-      const kand = Object.keys(z.wyb.k).filter(n => moc.includes(n)), w = Z.sondazSwiata(stan, kand); delete z.wyb;
-      const l = kand.map(n => wynikKandydata(w, n)).sort((a, b) => b.za - a.za || (a.n < b.n ? -1 : 1));
+      const kand = Object.keys(z.wyb.k).filter(n => moc.includes(n)), { l, druga } = Z.przebiegWyborow(stan, kand); delete z.wyb;
       if (!l.length) { wpis(stan, '🗳️ Wybory przywódcy świata: nikt nie kandydował.', 'dyplomacja', moc); return; }
-      const t = l.slice(0, 3).map(x => `${naz(stan, x.n)} ${proc(x.u)}`).join(', ');
-      wpis(stan, `🗳️ Wybory przywódcy świata: ${t}. Potrzeba ${proc(X.prog)} i ${l[0].kworum} głosów (najlepszy ma ${l[0].za}).`, 'wazne', moc); Z.notuj(stan, `🗳️ Wybory światowe: ${t}`);
-      if (l[0].ok) wygrana(stan, l[0].n, 'przywodca');
+      const spis = q => q.slice(0, 3).map(x => `${naz(stan, x.n)} ${proc(x.u)}`).join(', '), t = spis(l) + (druga ? `; druga tura: ${spis(druga)}` : ''), naj = (druga || l)[0];
+      wpis(stan, `🗳️ Wybory przywódcy świata: ${t}. Potrzeba ${proc(X.prog)} i ${naj.kworum} głosów (najlepszy ma ${naj.za}).`, 'wazne', moc); Z.notuj(stan, `🗳️ Wybory światowe: ${t}`);
+      if (naj.ok) wygrana(stan, naj.n, 'przywodca');
     } else if (!z.wyb && stan.runda >= X.od - X.czas && (stan.runda - X.od + X.czas) % X.co === 0) {
       z.wyb = { do: stan.runda + X.czas, k: {} };
       wpis(stan, `🗳️ Za ${X.czas} tury wybory przywódcy świata. Można kandydować.`, 'wazne', moc);
@@ -206,7 +215,7 @@
   }
 
   // ---- Apokalipsa jako droga (wygrywa sama, przez zegar) ------------------------------------------------------------------
-  Z.DROGI.apokalipsa = { nazwa: 'Apokalipsa', ikona: '☢️', tury: 0, tajna: true, opis: 'zegar zagłady i 5 tur odliczania', final: 'Zegar zagłady wybił. Świat, jaki znamy, przestał istnieć.',
+  Z.DROGI.apokalipsa = { nazwa: 'Apokalipsa', ikona: '☢️', wplywyAI: 0.6, tury: 0, tajna: true, opis: 'zegar zagłady i 5 tur odliczania', final: 'Zegar zagłady wybił. Świat, jaki znamy, przestał istnieć.',
     stan: (stan, n) => { const a = Z.apokalipsa(stan, n), z = a ? a.z : 0; return { ok: false, p: !a ? 0 : a.odl != null ? 0.75 + 0.05 * (Z.ZASADY.apokalipsa.odliczanie.tury - a.odl) : z / 100 * 0.75, czesci: [{ opis: 'Zegar', jest: Math.round(z), cel: 100 }] }; } };
 
   // ---- Postęp ------------------------------------------------------------------------------------------------------------------
@@ -215,7 +224,8 @@
   Z.postepDrogi = function (stan, n, id) {
     const D = Z.DROGI[id], s = D.stan(stan, n), tur = (((stan.zw || {}).tr || {})[id] || {})[n] || 0;
     let p = s.p;
-    if (p === undefined) { const cz = s.czesci.map(c => ogr(c.cel ? c.jest / c.cel : 0, 0, 1)); p = cz.reduce((a, x) => a + x, 0) / Math.max(1, cz.length); if (D.tury) p = 0.8 * p + (s.ok ? 0.2 * Math.min(1, tur / D.tury) : 0); }
+    if (p === undefined) { const cz = s.czesci.map(c => ogr(c.cel ? c.jest / c.cel : 0, 0, 1)); p = cz.reduce((a, x) => a + x, 0) / Math.max(1, cz.length); }
+    if (D.tury) p = 0.8 * p + (s.ok ? 0.2 * Math.min(1, tur / D.tury) : 0);   // warunek = 80%, utrzymanie go = 20%
     return { id, p: ogr(p || 0, 0, 1), ok: s.ok, tur, tury: D.tury, czesci: s.czesci, uwaga: s.uwaga };
   };
   Z.wyscig = function (stan, n) { return Z.drogi(stan).map(id => Z.postepDrogi(stan, n, id)).sort((a, b) => b.p - a.p); };
@@ -320,7 +330,7 @@
   };
   Z.haki.runda.push(stan => {
     if (stan.runda < 15 || stan.runda % 8) return;
-    for (const n of mocarstwa(stan)) { if (stan.narody[n].gracz === 'czlowiek') continue; const c = Z.celKomputera(stan, n), x = Z.wyscig(stan, n).find(y => !Z.DROGI[y.id].bezCelu && y.id !== 'apokalipsa'); if (x && c !== 'apokalipsa' && x.p > Z.postepDrogi(stan, n, c).p + 0.2) zw(stan).cele[n] = x.id; }
+    for (const n of mocarstwa(stan)) { if (stan.narody[n].gracz === 'czlowiek') continue; const c = Z.celKomputera(stan, n), x = Z.wyscig(stan, n).find(y => !Z.DROGI[y.id].bezCelu && y.id !== 'apokalipsa'); if (x && c !== 'apokalipsa' && x.p > Z.postepDrogi(stan, n, c).p + 0.25) zw(stan).cele[n] = x.id; }
   });
   WP.gdyAI.push((AI, A) => {
     // lider wyścigu: komputer chętniej wchodzi mu w drogę
@@ -342,6 +352,6 @@
       }
     };
     // ile pieniędzy na wpływy w stosunku do zwykłej części dochodu
-    AI.wagaWplywow = (stan, n) => { const c = Z.celKomputera(stan, n); return c === 'hegemon' ? 2 : c === 'przywodca' ? 1.6 : c === 'gospodarka' || c === 'nauka' || c === 'apokalipsa' ? 0.6 : 1; };
+    AI.wagaWplywow = (stan, n) => { const D = Z.DROGI[Z.celKomputera(stan, n)]; return (D && D.wplywyAI) || 1; };
   });
 })(typeof window !== 'undefined' ? window : globalThis);

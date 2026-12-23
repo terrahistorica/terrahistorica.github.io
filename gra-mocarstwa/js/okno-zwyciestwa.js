@@ -35,12 +35,33 @@
       const s = UI.stan, ja = UI.ja, w = M.wybory(s), bl = M.bladKandydata(s, ja), O = R.przywodca.obietnice;
       if (!w) return `<span class="wyciszony">Wybory: tura ${M.nastepneWybory(s)}</span>`;
       const kand = Object.keys(w.k), jestem = w.k[ja] !== undefined, moj = (w.gl || {})[ja];
-      return `<div class="wp-cechy"><span>🗳️ głosowanie na koniec tury ${w.do}</span>${kand.map(n => { const x = M.poparcieSwiata(s, n); return `<span>${kto(n)} ${pr(x.u)}, ${x.za} głosów</span>`; }).join('')}</div>
+      const pw = M.przebiegWyborow(s, kand), wyn = l => l.map(x => `<span>${kto(x.n)} ${pr(x.u)} · głosy: ${x.za}</span>`).join('');
+      return `<div class="wp-cechy"><span>🗳️ głosowanie na koniec tury ${w.do}</span>${wyn(pw.l)}</div>${pw.druga ? `<div class="wp-cechy"><span>druga tura</span>${wyn(pw.druga)}</div>` : ''}
         ${jestem ? `<button class="maly glowny" data-wp='${json({ typ: 'wybory', co: 'obietnice' })}' ${w.k[ja] >= O.max || narod(ja).skarb < M.cenaObietnic(s, ja) ? 'disabled' : ''}>📣 Obietnice <small>${kasa(M.cenaObietnic(s, ja))} · relacje +${O.relacje} z ${O.kraje} krajami · ${w.k[ja]} / ${O.max}</small></button>`
           : `<button class="maly glowny" data-wp='${json({ typ: 'wybory', co: 'kandyduj' })}' ${bl ? 'disabled' : ''}>🗳️ Kandyduj <small>${kasa(M.cenaKandydata(s, ja))}</small></button>
           ${kand.length ? `<span class="wp-form zw-glos"><label class="wp-pole">Twój głos <select data-pole="na">${opcje(kand.map(n => [n, narod(n).nazwa]).concat([['przeciw', 'przeciw wszystkim']])).replace(`value="${moj}"`, `value="${moj}" selected`)}</select></label><button class="maly" data-wp='${json({ typ: 'wybory', co: 'glos' })}'>${moj ? 'Zmień głos' : 'Głosuj'}</button></span>` : ''}`}`;
     }
   };
+  // etap 4: imperium, monopol, bankier, rząd cieni, blok (js/drogi.js)
+  const lista = (l, ile = 8) => l.slice(0, ile).map(kto).join(', ') + (l.length > ile ? ` i ${l.length - ile}` : '');
+  Object.assign(WO.drogaHtml, {
+    imperium: () => { const I = M.imperium(UI.stan, UI.ja), Q = M.ZASADY.drogi.imperium; return `<small class="wyciszony">Mocarstwo = ${Q.mocarstwo}, mniejszy kraj = 1</small>${I.moc.length ? `<small>Mocarstwa: ${lista(I.moc)}</small>` : ''}${I.male.length ? `<small>Kraje: ${lista(I.male)}</small>` : ''}`; },
+    monopol: () => `<div class="wp-cechy">${M.udzialyWydobycia(UI.stan, UI.ja).map(x => `<span title="${esc(M.SUROWCE[x.s].nazwa)}">${WO.P.surowiec(x.s)} ${M.liczba(x.u * 100, 1)}%</span>`).join('')}</div>`,
+    bankier: () => {
+      const s = UI.stan, ja = UI.ja, Q = M.ZASADY.drogi.bankier, H = M.haki.propozycja.kredyt, l = WO.P.zywi(ja).filter(n => M.mocarstwo(s, n) && !H.blad(s, ja, n)).map(n => ({ n, c: M.kwotaKredytu(s, n) })).sort((a, b) => a.c - b.c), kr = M.kredyty(s, ja), dl = M.dlugi(s, ja);
+      return `${l.length ? `<span class="wp-form zw-glos"><label class="wp-pole">Kredyt dla <select data-pole="cel">${opcje(l.map(x => [x.n, `${narod(x.n).nazwa} – ${kasa(x.c)} (relacje ${M.relacja(s, ja, x.n)})`]))}</select></label><button class="maly glowny" data-wp='${json({ typ: 'kredyt' })}'>🏦 Zaproponuj</button></span>` : `<span class="wyciszony">${M.przerwaKredytu(s, ja) || 'Nie stać cię teraz na żaden kredyt.'}</span>`}
+        <small class="wyciszony">Zwrot ${pr(1 + Q.odsetki)} w ${Q.czas} ratach</small>${kr.length ? `<small>Dłużnicy: ${kr.map(k => `${kto(k.dla)} ${kasa(k.ile)}`).join(', ')}</small>` : ''}
+        ${dl.map(k => `<button class="maly" data-wp='${json({ typ: 'kredyt', co: 'splac', id: k.id })}' ${narod(ja).skarb < k.ile ? 'disabled' : ''}>Spłać dług: ${esc(narod(k.od).nazwa)} <small>${kasa(k.ile)}</small></button>`).join('')}`;
+    },
+    cien: () => {
+      const s = UI.stan, ja = UI.ja, C = M.cien(s, ja), Q = M.ZASADY.drogi.cien, pop = Object.entries(C.l).sort((a, b) => b[1] - a[1]), blC = M.bladCzystki(s, ja);
+      const l = WO.P.zywi(ja).filter(n => M.mocarstwo(s, n) && M.poziomCienia(s, ja, n) < 3).sort((a, b) => M.poziomCienia(s, ja, b) - M.poziomCienia(s, ja, a) || M.szansaCienia(s, ja, b) - M.szansaCienia(s, ja, a)), bl = s.runda < Q.od ? `Od tury ${Q.od}.` : M.probyCienia(s, ja) >= Q.proby ? (Q.proby === 1 ? 'Jedna próba na turę.' : `Najwyżej ${Q.proby} próby na turę.`) : '';
+      return `<div class="wp-cechy">${pop.map(([n, p]) => `<span>${kto(n)} ${'●'.repeat(p)}${'○'.repeat(3 - p)}</span>`).join('')}<span class="${C.wyk ? 'czerwony' : ''}">${C.wyk ? 'wykryty' : `ślady ${C.sl} / ${Q.slady}`}</span><span>próby ${Q.proby - M.probyCienia(s, ja)} / ${Q.proby}</span></div>
+        <span class="wp-form zw-glos"><label class="wp-pole">Rząd <select data-pole="cel">${opcje(l.map(n => [n, `${narod(n).nazwa} – ${pr(M.szansaCienia(s, ja, n))}, ${kasa(M.cenaCienia(s, ja, n))}`]))}</select></label><button class="maly glowny" data-wp='${json({ typ: 'cien' })}' ${bl ? 'disabled' : ''} title="${esc(bl)}">👥 Wprowadź człowieka</button></span>${bl && s.runda < Q.od ? `<small class="wp-powod">${esc(bl)}</small>` : ''}
+        <button class="maly" data-wp='${json({ typ: 'cien', co: 'czystka' })}' ${blC ? 'disabled' : ''} title="${esc(blC || 'Usuwa obcych ludzi z twojego rządu')}">🧹 Czystka u siebie <small>${kasa(M.cenaCzystki(s, ja))}</small></button>`;
+    },
+    blok: () => { const b = M.stanBloku(UI.stan, UI.ja); return `${b.moc.length ? `<small>${lista(b.moc)}</small>` : '<small class="wyciszony">Nie jesteś w żadnym bloku.</small>'}<button class="maly" data-zw-okno="blok">🧩 Bloki</button>`; }
+  });
   WO.czesciDrogi = x => x.czesci.map(c => `<span>${esc(c.opis)} <b class="${c.jest >= c.cel ? 'zielony' : ''}">${liczba(c.jest, c.jedn)}</b> / ${liczba(c.cel, c.jedn)}</span>`).join('') + (x.tury ? `<span>Utrzymane <b>${Math.min(x.tur, x.tury)}</b> / ${t(x.tury)}</span>` : '');
   zakladki.push({ id: 'drogi', nazwa: 'Drogi', html: () => {
     const s = UI.stan, ja = UI.ja;
@@ -117,7 +138,7 @@
       ${Zk.html()}`, { klasa: 'szerokie wp-okno' });
     WO.obsluz(o, () => WO.zwyciestwo());
     o.querySelectorAll('[data-zzak]').forEach(b => b.onclick = () => WO.zwyciestwo(b.dataset.zzak));
-    o.querySelectorAll('[data-zw-okno]').forEach(b => b.onclick = () => (b.dataset.zwOkno === 'arsenal' ? WO.arsenal('zaglada') : WO.P[b.dataset.zwOkno] ? WO.P[b.dataset.zwOkno]() : WO.lista()));
+    o.querySelectorAll('[data-zw-okno]').forEach(b => b.onclick = () => (b.dataset.zwOkno === 'arsenal' ? WO.arsenal('zaglada') : WO.lista(b.dataset.zwOkno === 'blok' ? 'swiat' : undefined)));
     if (Zk.obsluga) Zk.obsluga(o);
   };
   // przycisk w pasku u góry: najlepsza droga i jej postęp

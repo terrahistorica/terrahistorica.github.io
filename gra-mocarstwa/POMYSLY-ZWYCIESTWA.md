@@ -53,7 +53,7 @@ Użytkownik zaakceptował wszystkie 28 pomysłów. Praca: 4 etapy bez stopów, p
 1. ✅ Nowe bronie i obrona (9–14).
 2. ✅ Apokalipsa (1–8).
 3. ✅ Hegemon, gospodarka, nauka, przywódca świata (15, 17, 20, 21), nagrody za zadania, oprawa (24–28).
-4. Imperium, bankier, monopol, rząd cieni, wygrana bloku (16, 18, 19, 22, 23), strojenie długości partii.
+4. ✅ Imperium, bankier, monopol, rząd cieni, wygrana bloku (16, 18, 19, 22, 23), strojenie długości partii.
 
 ## Decyzje podjęte przez Claude (do sprawdzenia przez użytkownika)
 
@@ -78,11 +78,23 @@ Użytkownik zaakceptował wszystkie 28 pomysłów. Praca: 4 etapy bez stopów, p
 - Komputer próbuje apokalipsy w ok. 25% partii, najwcześniej od tury 12. W próbnych partiach dochodził najdalej do 74 punktów przed turą 46.
 
 **Etap 3** (progi są niższe niż w pomysłach, bo w próbnych partiach nikt nie zbliżał się do 40% krajów ani 30% PKB świata)
-- Hegemon: 8% mniejszych krajów w 2026 (ok. 12) i 16% w 1936 (ok. 8), przez 5 tur. Liczą się kraje w strefie i mniejsi satelici.
-- Potęga gospodarcza: 4,5% PKB świata w 2026 i 6% w 1936, przez 5 tur.
-- Wielki program: od tury 10, pięć etapów, razem 20 tur, raty co turę. Sabotaż opóźnia etap o 2 tury.
-- Przywódca świata: wybory od tury 20, co 8 tur. Potrzeba 60% oddanych głosów i głosów co najmniej 40% świata (2026) albo 55% (1936). Mocarstwo ma 2 głosy, mniejszy kraj 1. Obojętni się wstrzymują.
+- Hegemon: 7% mniejszych krajów w 2026 (10 krajów) i 14% w 1936 (ok. 8), przez 5 tur. Liczą się kraje w strefie i mniejsi satelici.
+- Potęga gospodarcza: 4% PKB świata w 2026 i 6% w 1936, przez 5 tur.
+- Wielki program: od tury 10, pięć etapów, razem 24 tury, raty co turę. Sabotaż opóźnia etap o 2 tury, najwyżej 2 razy w jednym etapie (bez tego limitu rywale blokowali ostatni etap bez końca).
+- Przywódca świata: wybory od tury 32, co 8 tur (wcześniejsze kończyły partię za szybko). Potrzeba 60% oddanych głosów i głosów co najmniej 40% świata (2026) albo 62% (1936). Mocarstwo ma 2 głosy, mniejszy kraj 1. Obojętni się wstrzymują. Gdy nikt nie ma 60%, od razu jest druga tura między dwoma najlepszymi.
 - Nagrody: małe zadanie to ok. 1,3 tury dochodu albo coś podobnego, główne ok. 4 tury. Strefa wpływów daje zwykłą nagrodę co 8 punktów (5 krajów w strefie = 1 punkt na turę).
 - Alarm od 70%: każde mocarstwo spoza sojuszu i bloku traci do lidera 3 relacje na turę.
 - Drogi wybiera się przed grą na ekranie wyboru państwa. Zostać musi co najmniej jedna.
 - Cel mocarstwa komputera losuje się na początku. Zmienia się, gdy inna droga idzie mu dużo lepiej.
+
+**Etap 4**
+- Imperium: 10 punktów (2026) albo 12 (1936) przez 3 tury. Podbite albo zależne mocarstwo to 3 punkty, mniejszy kraj 1. Podbite znaczy: zajmujesz co najmniej połowę ziem.
+- Monopol: połowa światowego wydobycia 3 surowców (2026) albo 4 (1936), przez 5 tur. Liczy się wydobycie twoje, satelitów i krajów ze strefy. Surowce mogą być dowolne.
+- Bankier świata: połowa pozostałych mocarstw spłaca twój kredyt, przez 5 tur. Kredyty od tury 6, jeden nowy co 2 tury, zwrot 125% w 30 ratach. Bez tego ograniczenia dało się wygrać już około 20. tury.
+- Rząd cieni: 5 rządów na poziomie 3, przez 3 tury. Od tury 10, jedna próba na turę. Po 3 wpadkach wie o tym cały świat. Każde mocarstwo może zrobić u siebie czystkę.
+- Wspólna wygrana bloku: co najmniej 3 mocarstwa, pokój z innymi mocarstwami i więcej krajów niż u Hegemona (o 35% za każdego następnego członka), przez 5 tur. Wygrywają wszyscy członkowie.
+- Komputer nie wybiera sam wspólnej wygranej bloku jako celu, ale może ją zdobyć, gdy jego blok urośnie.
+- Długość partii: progi dobrane w próbnych partiach samych komputerów, które kończą się zwykle między 40. a 60. turą. Gracz, który pilnuje jednej drogi, powinien być trochę szybszy.
+- Okna wpływów, arsenału i zwycięstwa po kliknięciu zostają w tym samym miejscu (wcześniej wracały na górę).
+- Satelici: działania rywali w cudzym satelicie dają o 40% mniej wpływów. Wcześniej kilka mocarstw naraz potrafiło odebrać satelitę w jedną turę.
+- Zbawcą świata może zostać tylko mocarstwo (wcześniej przez pomyłkę mógł nim być mniejszy kraj).

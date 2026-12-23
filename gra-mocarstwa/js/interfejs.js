@@ -153,7 +153,6 @@
   function okno(html, { klasa = '', przyMapie = false, zamykalne = true } = {}) {
     const poprzednie = $('#okno .okno');
     const przewiniecie = poprzednie?.scrollTop || 0;
-
     zamknijOkno();
     const tlo = document.createElement('div');
     tlo.className = 'tlo-okna' + (przyMapie ? ' przy-mapie' : '');
@@ -192,7 +191,9 @@
     const zak = pole.querySelector('[data-zak].aktywna');
     const tenSamSklep = zak && zak.dataset.zak === poprzednie?.querySelector('[data-zak].aktywna')?.dataset.zak;
     const teSameKarty = pole.querySelector('.surowce-wybor') && poprzednie?.querySelector('.surowce-wybor');
-    if (teSameKarty || tenSamSklep) pole.scrollTop = przewiniecie;
+    // okna wpływów, arsenału i zwycięstwa: po akcji to samo okno (ta sama zakładka i tytuł) zostaje w tym samym miejscu
+    const klucz = p => (p && p.classList.contains('wp-okno') ? (p.querySelector('h1,h2') || p).textContent + JSON.stringify({ ...p.querySelector('.wp-zakladki .aktywna')?.dataset }) : null);
+    if (teSameKarty || tenSamSklep || (klucz(pole) && klucz(pole) === klucz(poprzednie))) pole.scrollTop = przewiniecie;
     $('#gra-ui').inert = true;
     $('#map').inert = !przyMapie;
     tlo.addEventListener('click', e => {
@@ -1046,7 +1047,7 @@
   // t = tekst wpisu, typ = typ wpisu w dzienniku (null = wiersz raportu własnego państwa)
   function kategoriaRaportu(t, typ) {
     if (/^🎯|wykonane zadanie/.test(t)) return 'zadania';
-    if (/^(🏁|🏆|🔭|🗳️|👥|🏦 Bankier)/.test(t)) return 'zwyciestwo';
+    if (/^(🏁|🏆|🔭|🗳️|👥|🏦)/.test(t)) return 'zwyciestwo';
     if (/^🌐/.test(t)) return 'wplywy';
     if (/^(☣️|🧪|🦠|☢️|🌟|🚀|😷|💉|🏚️|🛰️)/.test(t)) return 'bronie';
     if (/^(Dostawa|🏭|⛔ Kontrakt|⚠ Kontrakt|📦 Kontrakt:|Magazyny pełne)/.test(t)) return 'dostawy';

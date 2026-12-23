@@ -1097,7 +1097,8 @@ h2 > .zwijanie { font: 500 13px/1.3 "DM Sans", system-ui, sans-serif; float: rig
 .zw-dol { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin-top: auto; padding-top: 4px; }
 .zw-etapy { display: flex; flex-wrap: wrap; gap: 4px 10px; width: 100%; font-size: 12.5px; color: var(--muted); }
 .zw-etapy .gotowe { color: #8fe0ae; } .zw-etapy .trwa { color: var(--zloty); font-weight: 700; }
-.zw-glos { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.zw-dol > * { max-width: 100%; }
+.zw-glos { min-width: 0; display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px; }
 .zw-wyscig { margin-top: 8px; }
 .zw-wyscig > div { display: grid; grid-template-columns: minmax(150px, 1.2fr) minmax(130px, 1fr) minmax(80px, 1fr) 46px minmax(150px, 1.3fr); gap: 10px; align-items: center; padding: 5px 8px; font-size: 13px; border-bottom: 1px solid #ffffff12; }
 .zw-wyscig > .moj { background: #d9a85a14; border-radius: 8px; }
