@@ -960,7 +960,19 @@ if (czesc()) {
     M.akcja(g3, 'POL', { typ: 'atak', rodzaj: 'powietrzne', cel: 'BLR' });
     if (g3.t.BLR.w === 'BLR') { M.akcja(g3, 'POL', { typ: 'koniecTury' }); M.dalej(g3); }
     wcielPokonanych(g3, 'POL');
-    ok('gdy padną wszystkie miasta, terytorium pada przy następnym ruchu frontu – miasta należą już do zwycięzcy', g3.t.BLR.w === 'POL' && g3.miasta.filter(c => c.t === 'BLR').every(c => c.kto === 'POL' && !c.wl) && spojny(g3)); }
+    ok('gdy padną wszystkie miasta, terytorium pada od razu – miasta należą już do zwycięzcy', g3.t.BLR.w === 'POL' && g3.miasta.filter(c => c.t === 'BLR').every(c => c.kto === 'POL' && !c.wl) && spojny(g3)); }
+  // front stoi na 99 przez miasta: każda udana operacja zajmuje jedno, po ostatnim wojna wygrana – także przy ataku na jeden kierunek
+  for (const kierunek of [undefined, 0, 2]) {
+    const k = kopia(w); uzbroj(k, 'POL', 5, 10); k.narody.BLR.sprzet = {}; k.narody.BLR.d.wojsko = M.ZASADY.minWojsko; front(k, 99);
+    const zostalo = [M.miastaNaFroncie(k, 'POL', 'BLR').length]; let r = null;
+    for (let i = 0; i < 2; i++) { k.narody.POL.ataki = []; r = M.akcja(k, 'POL', { typ: 'atak', rodzaj: 'ofensywa', cel: 'BLR', k: kierunek }); if (M.wWojnie(k, 'POL', 'BLR')) zostalo.push(M.miastaNaFroncie(k, 'POL', 'BLR').length); }
+    ok(`front na 99, uderzenie: ${kierunek === undefined ? 'cały front' : 'kierunek ' + (kierunek + 1)} – udana operacja zajmuje jedno miasto, a po ostatnim wróg kapituluje`, zostalo.join() === '2,1' && r.udana && /wojna wygrana/.test(r.tekst) && !M.wWojnie(k, 'POL', 'BLR') && M.decyzjePoWojnie(k, 'POL').some(d => d.prz === 'BLR') && spojny(k), zostalo.join() + ' ' + r.tekst);
+  }
+  { const k = kopia(w); uzbroj(k, 'POL', 5, 10); k.narody.BLR.sprzet = {}; k.narody.BLR.d.wojsko = M.ZASADY.minWojsko; front(k, 80); k.narody.POL.ataki = [];
+    M.akcja(k, 'POL', { typ: 'atak', rodzaj: 'ofensywa', cel: 'BLR' });
+    ok('operacja, która dopiero dochodzi do miast, jeszcze ich nie zajmuje', M.miastaNaFroncie(k, 'POL', 'BLR').length === 2 && M.postep(k, 'POL', 'BLR') === 99 && spojny(k)); }
+  { const k = kopia(s); M.haki.cenaKontraktu.push(() => ({ m: 1, odmowa: 'test' })); const l = Object.keys(M.SUROWCE).flatMap(x => M.ofertyKontraktow(k, 'POL', x)); M.haki.cenaKontraktu.pop();
+    ok('odmowa dostawcy nie zostawia pustego opisu ceny (okno kontraktów się nie wywraca)', l.length > 0 && l.every(o => o.czynniki.every(c => typeof c === 'string'))); }
   ok('zapis gry w wersji 18 (starsze się nie wczytują)', M.WERSJA_ZAPISU === 18 && s.wersja === 18);
 }
 

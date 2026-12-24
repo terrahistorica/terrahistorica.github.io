@@ -13,6 +13,8 @@ Gdy starsza sekcja mówi co innego, obowiązuje ta. Testy: część „6b” w `
 - **Licznik czasu** (`js/okno-czasu.js`): `stan.czas = { a, t, r }` – cała partia i bieżąca tura; staje po 10 s bez ruchu i w ukrytej karcie.
 - **Ekspansja:** ceny o około 30% niższe; `kor.kasa` = stały dochód sektora, liczony tak, żeby placówka poziomu 2 zwróciła się po `ZASADY.ekspansja.zwrot` turach działania.
 - **Limity:** huty i rafinerie po 8 (każda następna droższa), kopalnie za granicą 8 (ubogie kraje 10), najwyżej 3 w jednym kraju.
+- **Front na 99:** gdy front stoi przez miasta, każda udana operacja na froncie zajmuje jedno (najsłabiej bronione), a po ostatnim ziemia pada od razu (`poOperacji` w `js/logika.js`); tak samo dla komputera. Nadwyżka ataku na jeden kierunek przechodzi na pozostałe.
+- **Kliknięcia:** odmowa w `Z.haki.cenaKontraktu` nie dodaje pustego opisu (wywracało okno kontraktów); przyciski nie dają się przeciągać, a kliknięcie nie ginie, gdy okno odświeży się w jego trakcie.
 - **Okna:** to samo okno po kliknięciu nie wraca na górę; port i stocznia wojenna stają same, bez wybierania miejsca.
 
 ## Rozwój całej gry (23.12.2026)

@@ -1771,6 +1771,19 @@
     }
   }
 
+  // Kliknięcia nie giną: (1) przeglądarka nie zaczyna przeciągać zaznaczonego tekstu ani ikon, (2) gdy okno odświeży się
+  // między naciśnięciem a puszczeniem przycisku myszy (np. zmiana liczby w polu), kliknięcie trafia w ten sam przycisk nowego okna.
+  document.addEventListener('dragstart', e => { if (!(e.target.closest && e.target.closest('input,textarea'))) e.preventDefault(); });
+  let wcisniety = null;
+  const podpisGuzika = b => b.id + '|' + JSON.stringify(b.dataset) + '|' + (Object.keys(b.dataset).length || b.id ? '' : b.textContent.trim());
+  document.addEventListener('pointerdown', e => { const b = e.button === 0 && e.target.closest && e.target.closest('.okno button'); wcisniety = b ? { b, p: podpisGuzika(b) } : null; }, true);
+  document.addEventListener('pointerup', e => {
+    const w = wcisniety; wcisniety = null;
+    if (!w || w.b.isConnected) return;
+    const pod = document.elementFromPoint(e.clientX, e.clientY), n = pod && pod.closest('.okno button');
+    if (n && !n.disabled && podpisGuzika(n) === w.p) n.click();
+  }, true);
+
   // jeden nasłuch na całą grę: przycisk „📄 Dane” w dowolnym oknie (faza przechwytywania – kliknięcie nie trafia do wiersza tabeli)
   document.addEventListener('click', e => {
     const b = e.target.closest && e.target.closest('[data-dane]');
@@ -2340,7 +2353,7 @@
       <div class="szansa">
         <div class="bilans-frontu"><span>−100</span><div class="skala-frontu" style="--postep:${Math.max(0, Math.min(100, 50 + po / 2))}%"></div><span>+100</span></div>
         Front: <b class="${po > 0 ? 'zielony' : po < 0 ? 'czerwony' : ''}">${po > 0 ? '+' : ''}${Math.round(po)}/100</b>
-        ${po >= 95 && M.nietykalny(s, cel) ? '<div class="zloty">☢️ Front nie pójdzie dalej: wroga chronią głowice jądrowe.</div>' : (l => (po >= 95 && l.length ? `<div class="zloty">🏰 Front stoi, bo bronią się miasta: ${l.map(m => esc(m.n)).join(', ')}. Zdobądź je szturmem.</div>` : ''))((c => (c ? (s.miasta || []).filter(m => m.t === c.cel && m.kto === cel && !(m.za > 0)) : []))(M.celFrontu(s, ja, cel)))}
+        ${po >= 95 && M.nietykalny(s, cel) ? '<div class="zloty">☢️ Front nie pójdzie dalej: wroga chronią głowice jądrowe.</div>' : (l => (po >= 95 && l.length ? `<div class="zloty">🏰 Do wygranej ${l.length === 1 ? 'zostało miasto' : `zostały miasta (${l.length})`}: <b>${l.map(m => esc(m.n)).join(', ')}</b>. Każda udana operacja na froncie zajmuje jedno, szturm też.</div>` : ''))(M.miastaNaFroncie(s, ja, cel))}
         <span class="wyciszony">(${M.styk(s, ja, cel) ? 'przy +100 zdobywasz terytorium' : 'przy +100 wróg kapituluje, a ty go wcielasz albo robisz z niego satelitę'})</span>
         · zajęte terytoria: <b class="zielony">${wyn.zajete}</b> · stracone: <b class="czerwony">${wyn.stracone}</b> · ${wyn.tury}. tura wojny<br>
         ${wyn.sporne ? `<span class="${po > 0 ? 'zielony' : 'czerwony'}">Okupacja: ${po > 0 ? 'zajmujesz' : esc(C.nazwa) + ' zajmuje'} ${Math.round(Math.abs(po))}% terytorium „${esc(M.nazwaT(s, wyn.sporne))}” – ${po > 0 ? 'wróg traci' : 'tracisz'} już tę część dochodów z niego.</span><br>` : ''}

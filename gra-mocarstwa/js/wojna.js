@@ -111,7 +111,7 @@
   // działanie wojenne: przesuwa cały front albo jeden kierunek (k)
   Z.poAtaku = function (stan, w, n, ruch, k) {
     const v = w.a === n ? ruch : -ruch, przed = zaokr(w.postep - v);
-    if ([0, 1, 2].includes(k)) { const p = kierunki(Object.assign({}, w, { postep: przed })); p[k] = ogr(p[k] + 3 * v, -100, 100); zapisz(w, p); }
+    if ([0, 1, 2].includes(k)) { const p = kierunki(Object.assign({}, w, { postep: przed })); const cel = p[k] + 3 * v, nad = cel - ogr(cel, -100, 100), inne = [0, 1, 2].filter(i => i !== k); p[k] = cel - nad; for (const i of inne) p[i] = ogr(p[i] + nad / 2, -100, 100); zapisz(w, p); }   // nadwyżka z przełamanego kierunku pcha pozostałe – inaczej front stawał na 99,3
     wklad(w, w.postep - przed);
     if (ruch > 0) { const A = armia(stan, n); A.dosw = ogr(A.dosw + F.doswiadczenie.sukces, 0, 100); }
   };

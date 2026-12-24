@@ -1292,3 +1292,6 @@ kbd { display: inline-block; min-width: 24px; padding: 2px 6px; margin-right: 6p
 .sat-suwaki { display: grid; gap: 6px; } .sat-suwak { display: grid; grid-template-columns: minmax(130px, 1.3fr) minmax(90px, 2fr) 46px minmax(110px, 1fr); align-items: center; gap: 10px; padding: 6px 10px; border: 1px solid var(--border); border-radius: 10px; background: var(--panel-2); } .sat-suwak input { width: 100%; accent-color: var(--zloty); min-height: 28px; } .sat-suwak > b { text-align: right; } .sat-suwak > [data-wynik] { text-align: right; white-space: nowrap; }
 .sat-rozkazy { display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-start; } .sat-rozkaz { display: inline-flex; flex-direction: column; gap: 3px; } .sat-wybor { grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
 @media (max-width: 620px) { .sat-suwak { grid-template-columns: minmax(0, 1fr) auto; } .sat-suwak input { grid-column: 1 / -1; grid-row: 2; } .sat-suwak > [data-wynik] { grid-column: 1 / -1; text-align: left; } }
+
+/* przyciski: tekst i ikony nie zaznaczają się, więc kliknięcie nie zamienia się w przeciąganie */
+button, button * { user-select: none; -webkit-user-drag: none; }

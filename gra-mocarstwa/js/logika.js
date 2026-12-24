@@ -2541,8 +2541,8 @@
     if (pl) { const P = Z.ZASADY.placowki[pl.rodzaj]; m *= 1 - P.rabat; czynniki.push(`${P.nazwa.toLowerCase()} −${Math.round(P.rabat * 100)}%`); }
     const plG = D && Z.placowka(stan, od, n);   // placówka dostawcy u kupca: gospodarz też kupuje taniej
     if (plG) { const P = Z.ZASADY.placowki[plG.rodzaj]; m *= 1 - P.rabat; czynniki.push(`${P.nazwa.toLowerCase()} dostawcy u ciebie −${Math.round(P.rabat * 100)}%`); }
-    if (perk(stan.narody[n], 'kontrakty')) { const r = perk(stan.narody[n], 'kontrakty'); m *= 1 - r; czynniki.push(`dobry negocjator −${Math.round(r * 100)}%`); }
-    for (const f of Z.haki.cenaKontraktu) { const w = f(stan, n, od, s, czarny); if (w && w.odmowa && !odmowa) odmowa = w.odmowa; if (w && w.m) { m *= w.m; czynniki.push(w.opis); } }
+    if (perk(stan.narody[n], 'kontrakty')) { const r = perk(stan.narody[n], 'kontrakty'); m *= 1 - r; czynniki.push(r > 0 ? `dobry negocjator −${Math.round(r * 100)}%` : `słaby negocjator +${Math.round(-r * 100)}%`); }
+    for (const f of Z.haki.cenaKontraktu) { const w = f(stan, n, od, s, czarny); if (w && w.odmowa && !odmowa) odmowa = w.odmowa; if (w && w.m) { m *= w.m; if (w.opis) czynniki.push(w.opis); } }   // sama odmowa nie ma opisu ceny
     const wah = Z.wahanieCeny(stan, od, s);
     if (wah) { m *= 1 + wah; czynniki.push(`cena w tej turze ${wah > 0 ? '+' : '−'}${Math.round(Math.abs(wah) * 100)}%`); }
     if (sat) { m *= 1 - K.rabatSatelity; czynniki.push(`twój satelita −${Math.round(K.rabatSatelity * 100)}%`); }
@@ -4228,6 +4228,8 @@
         N.licz.bojowe++;
         tekst = `Szturm: ${m.n} zdobyte! Tracisz ${R.zwyciestwo} tys. żołnierzy, miasto traci ${Math.round(R.ludnosc * 100)}% mieszkańców`;
         kapitulacja(stan, m, n, 'szturm');
+        const w = Z.wojna(stan, n, cel);   // ostatnie miasto na zajętej ziemi: teren (albo cały kraj) od razu twój
+        if (w && w.mst && Z.postep(stan, n, cel) >= 99 && !Z.miastaNaFroncie(stan, n, cel).length) zdobycz(stan, w, n, cel);
       } else {
         polegli(N, R.porazka / krok);
         tekst = `Szturm: ${m.n} – ${tarcza ? '🛡️ obrońca był przygotowany (ochrona prewencyjna)' : 'natarcie odparte'}; tracisz ${R.porazka} tys. żołnierzy`;
@@ -4635,7 +4637,7 @@
       const k = Z.kosztAtaku(stan, n, a.rodzaj), b = niestac(N, k);
       if (b) return { ok: false, blad: b };
       zaplac(N, k); N.ataki.push(a.rodzaj + ':' + cel);
-      const C = stan.narody[cel];
+      const C = stan.narody[cel], przed = Z.postep(stan, n, cel);
       const tarcza = odparty(stan, cel);   // ochrona prewencyjna celu
       if (tarcza && (a.rodzaj === 'ofensywa' || A.front)) {
         if (A.rodzaj) stracSprzet(stan, n, A.rodzaj, 0.03); else polegli(N, 0.2);
@@ -4654,9 +4656,9 @@
         przesun(stan, w, n, ruch, a.k);
         const tekst = `Ofensywa przeciw: ${C.nazwa} – ${ruch > 0 ? `front przesuwa się naprzód (+${ruch})` : ruch < 0 ? `natarcie odparte, front cofa się (${ruch})` : 'front stoi w miejscu'}${sm ? `; tracisz: ${sm}` : ''}${sw ? `; wróg traci: ${sw}` : ''}`;
         wpis(stan, `⚔ ${N.nazwa}: ${tekst}.`, 'wojna', [n, cel]);
-        if (w.postep >= 100) zdobycz(stan, w, w.a, w.b); else if (w.postep <= -100) zdobycz(stan, w, w.b, w.a);
+        const wziete = poOperacji(stan, w, n, przed);
         if (ruch > 0) N.licz.bojowe++;
-        return { ok: true, udana: ruch > 0, tekst: tekst + '.' };
+        return { ok: true, udana: ruch > 0, tekst: tekst + '.' + wziete };
       }
       if (A.front) {
         // działania, które od razu przesuwają front
@@ -4688,9 +4690,9 @@
         przesun(stan, w, n, ruch, a.k);
         const tekst = `${A.nazwa} przeciw: ${C.nazwa} – ${opis}`;
         wpis(stan, `${A.ikona} ${N.nazwa}: ${tekst}.`, 'wojna', [n, cel]);
-        if (w.postep >= 100) zdobycz(stan, w, w.a, w.b); else if (w.postep <= -100) zdobycz(stan, w, w.b, w.a);
+        const wziete = poOperacji(stan, w, n, przed);
         if (ruch > 0) N.licz.bojowe++;
-        return { ok: true, udana: ruch > 0, ruch, tekst: tekst + '.' };
+        return { ok: true, udana: ruch > 0, ruch, tekst: tekst + '.' + wziete };
       }
       const udana = los(stan) < Z.szansaAtaku(stan, n, cel, a.rodzaj) && !tarcza;
       if (udana) N.licz.bojowe++;
@@ -4919,10 +4921,10 @@
         N.dostawy.push({ s: d.s, ile: d.ile, za: 1 });
         skutek = `przejęto transport: ${Z.SUROWCE[d.s].nazwa} – ${Z.ilosc(d.s, d.ile)}`;
       } else if (a.rodzaj === 'desant') {
-        const w = Z.wojna(stan, n, cel);
+        const w = Z.wojna(stan, n, cel), przed = Z.postep(stan, n, cel);
         w.postep = zaokr(w.postep + (w.a === n ? 1 : -1) * R.desant);
         skutek = `przyczółek zdobyty – front +${R.desant}`;
-        if (w.postep >= 100) zdobycz(stan, w, w.a, w.b); else if (w.postep <= -100) zdobycz(stan, w, w.b, w.a);
+        skutek += poOperacji(stan, w, n, przed);
       } else if (a.rodzaj === 'most') {
         const ile = N.dostawy.length;
         for (const d of N.dostawy) dodajSurowiec(stan, n, d.s, d.ile);
@@ -5923,22 +5925,47 @@
       if (Z.przesunFront) Z.przesunFront(stan, w, ruchy); else w.postep = zaokr(w.postep + (ruchy[0] || 0));
       // postawy: natarcie kosztuje żołnierzy
       for (const k of ['a', 'b']) if ((w['p' + k] || 'rownowaga') === 'natarcie') polegli(stan.narody[w[k]], P.straty);
-      if (w.postep >= 100) zdobycz(stan, w, w.a, w.b);
-      else if (w.postep <= -100) zdobycz(stan, w, w.b, w.a);
+      // front stał przez miasta (w.mst), a wszystkie już padły: ziemia pada bez czekania na kolejny ruch frontu
+      const wolna = (x, y) => w.mst && !Z.miastaNaFroncie(stan, x, y).length;
+      if (w.postep >= 100 || (w.postep >= 99 && wolna(w.a, w.b))) zdobycz(stan, w, w.a, w.b);
+      else if (w.postep <= -100 || (w.postep <= -99 && wolna(w.b, w.a))) zdobycz(stan, w, w.b, w.a);
       // zmęczenie wojną
       if (stan.wojny.includes(w) && (stan.runda - w.od) % W.zmeczenie === W.zmeczenie - 1) {
         for (const x of [w.a, w.b]) stan.narody[x].d.stabilnosc = Math.max(Z.ZASADY.minStabilnosc, stan.narody[x].d.stabilnosc - 1);
       }
     }
   }
+  // miasta, które trzymają jeszcze sporną ziemię (front stoi przez nie na 99)
+  Z.miastaNaFroncie = function (stan, n, cel) {
+    const c = Z.celFrontu(stan, n, cel);
+    return c ? (stan.miasta || []).filter(m => m.t === c.cel && m.kto === cel && !(m.za > 0)) : [];
+  };
+  // po działaniu wojennym państwa n: przy +100 pada ziemia; gdy przed działaniem front stał już na 99 przez miasta,
+  // udana operacja zajmuje jedno z nich (najsłabiej bronione), a po ostatnim ziemia pada od razu. Zwraca dopisek do wyniku.
+  function poOperacji(stan, w, n, przed) {
+    const zw = w.postep >= 100 ? w.a : w.postep <= -100 ? w.b : null;
+    if (!zw) return '';
+    const prz = zw === w.a ? w.b : w.a, P = stan.narody[prz], lista = zw === n && przed >= 99 && !Z.nietykalny(stan, prz) ? Z.miastaNaFroncie(stan, zw, prz) : [];
+    let tekst = '';
+    if (lista.length) {
+      const waga = m => m.lud * Z.obronaMiasta(stan, m), m = lista.sort((a, b) => waga(a) - waga(b) || (a.id < b.id ? -1 : 1))[0];
+      w.postep = zw === w.a ? 99 : -99; delete w.o;
+      kapitulacja(stan, m, zw, 'natarcie');
+      tekst = ` 🏙️ Zdobyte miasto: ${m.n}${lista.length > 1 ? ` (zostało: ${lista.length - 1})` : ''}.`;
+    }
+    zdobycz(stan, w, zw, prz);
+    if (zw === n && !stan.wojny.includes(w) && P.zyje) tekst += ` 🏳 ${P.nazwa} kapituluje – wojna wygrana!`;
+    return tekst;
+  }
   function zdobycz(stan, w, zw, prz) {
     const ZW = stan.narody[zw], P = stan.narody[prz];
     // terytorium pada dopiero wtedy, gdy padną wszystkie jego miasta: do tego czasu front stoi tuż przed końcem, a miasta są okrążone
     const c0 = Z.celFrontu(stan, zw, prz);
-    if (c0 && (stan.miasta || []).some(m => m.t === c0.cel && m.kto === prz && !(m.za > 0))) { w.postep = zw === w.a ? 99 : -99; przeliczFronty(stan); return; }
+    if (c0 && (stan.miasta || []).some(m => m.t === c0.cel && m.kto === prz && !(m.za > 0))) { w.postep = zw === w.a ? 99 : -99; w.mst = 1; delete w.o; przeliczFronty(stan); return; }
+    delete w.mst;
     // głowice jądrowe (ZASADY.atom.glowica.nietykalny): ziemia nie przechodzi do zwycięzcy i nie ma kapitulacji – front stoi
-    if (Z.nietykalny(stan, prz)) { w.postep = zw === w.a ? 99 : -99; return; }
-    w.postep = 0;   // nowa linia frontu
+    if (Z.nietykalny(stan, prz)) { w.postep = zw === w.a ? 99 : -99; delete w.o; return; }
+    w.postep = 0; delete w.o;   // nowa linia frontu
     // terytorium przegranego przy granicy zwycięzcy: najpierw lądem, stolica na końcu (to samo, które było okupowane w miarę postępów frontu)
     const c = Z.celFrontu(stan, zw, prz), najl = c ? c.cel : null;
     if (!najl && Z.stracBaze && Z.stracBaze(stan, w, zw, prz)) return;   // walczyła tylko obca baza: przepada baza, nie państwo
