@@ -106,6 +106,15 @@
         + s('Poziomy', tab(['', ...P.map(([, x]) => esc(x.nazwa))], [['Limit tur', ...P.map(([, x]) => zn(x.limit))], ['Siła przeciwników', ...P.map(([, x]) => zn(x.sila))], ['Powtórki rozdziału', ...P.map(([k]) => powt(k))]]))
         + s('Medale', p('Złoto za cel w 80% limitu tur, srebro w 90%, brąz w terminie. W rozdziałach, które trzeba przetrwać do końca, liczy się wynik.'))
         + s('Lista', M.KOLEJNOSC_KAMPANII.map(id => M.KAMPANIE[id]).map(K => w(`${K.ikona} ${esc(K.nazwa)}`, K.rozdzialy.map(r => esc(M.MISJE[r].nazwa)).join(' → '))).join('')); } };
+    T.organizacja = { g: 'Podstawy', i: '🏢', t: 'Kampania organizacją', h: () => {
+      const X = R.organizacja, C = M.ORG_CECHY;
+      return s('Na czym polega', p('Zamiast państwa prowadzisz organizację: firmę, kartel, bank i inne. Masz ludzi, pieniądze i udziały w regionach. Rozdziały, medale i powtórki działają tak jak w innych kampaniach.'))
+        + s('Tura', w('Jedna osoba', 'jedno działanie na turę'), w('Wybór osoby', 'kliknij ją nad listą; bez wyboru działa najlepsza wolna'), w('Szefostwo', 'umie wszystko'), w('Koniec tury', 'dochód, ruchy rywali i kontrole władz'))
+        + s('Szansa działania', w('Umiejętność', `każdy poziom ponad 2: +${pr(X.um)}`), w('Trudność regionu', `każdy punkt: −${pr1(X.trud)}`), w('Udane działanie', 'osoba zdobywa doświadczenie'), w('Nieudane', 'pieniądze przepadają, uwaga rośnie o 40% mocniej'))
+        + s('Cechy ludzi', Object.values(C).map(c => w(esc(c.n), esc(c.op))).join('')) + s('Lojalność', p('Spada, gdy brakuje na płace i gdy robi się gorąco. Poniżej 22 osoba może odejść i zabrać naszą wiedzę. Premia daje +15.'))
+        + s('Uwaga władz', w('Spada', `o ${X.uwagaSpada} co turę`), w(`Powyżej ${X.uwagaProg}`, 'możliwe kontrole: areszt, strata udziałów albo kara'), w('100', 'koniec rozdziału'))
+        + s('Pieniądze', w('Ceny działań', 'rosną razem z przychodem'), w('Koszty rozrostu', `do ${pr(X.rozrost.maks)} przychodu, im większy udział, tym więcej`), w('Dług', `${X.dlug} tury z rzędu bez pieniędzy kończą rozdział`))
+        + s('Udziały', p('Najpierw zajmujesz wolną część regionu, potem odbierasz ją najsilniejszemu rywalowi. Im większy masz udział, tym wolniej rośnie. Rozejm z rywalem chroni twoje regiony.')); } };
     T.wygoda = { g: 'Podstawy', i: '💡', t: 'Doradca, automaty i skróty', h: () =>
       s('Doradca', p('Karta w prawym dolnym rogu. Pokazuje trzy najważniejsze sprawy na tę turę. Kliknięcie otwiera właściwe okno.'))
       + s('Cofanie', p('„↩ Cofnij” wraca do stanu sprzed ostatniego ruchu, do 8 ruchów wstecz w tej samej turze. Nie da się cofnąć ruchu z losowaniem (atak, zwiad, śledztwo, operacja) ani niczego przed nim.'))

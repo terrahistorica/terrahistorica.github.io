@@ -346,7 +346,7 @@
     UI.faza = 'menu'; WO.nastroj();
     $('#gra-ui').hidden = true;
     const zapis = wczytajLokalnie();
-    let opisZapisu = '';
+    const org = WO.zapisOrganizacji(); let opisZapisu = '';
     if (zapis) {
       const g = Object.values(zapis.stan.narody).filter(n => n.gracz === 'czlowiek').map(n => n.nazwa);
       opisZapisu = `${g.join(', ')} · ${M.data(zapis.stan)}`;
@@ -358,6 +358,7 @@
         <div class="przyciski">
           ${zapis ? `<button class="glowny" id="m-kontynuuj">▶ Kontynuuj<br><small>${esc(opisZapisu)}</small></button>` : ''}
           <button ${zapis ? '' : 'class="glowny"'} id="m-nowa">Nowa gra</button>
+          ${org ? `<button id="m-org">▶ ${org.ikona} ${esc(org.nazwa)}<br><small>rozdział ${org.nr}</small></button>` : ''}
           <button id="m-kampanie">📖 Kampanie <small>${WO.ileKampanii()} z ${M.KOLEJNOSC_KAMPANII.length}</small></button>
           <button id="m-wyzwania">🏅 Wyzwania <small>${WO.ileMedali(M.WYZWANIA)} z ${M.WYZWANIA.length}</small></button>
           <button id="m-plik">Wczytaj grę</button>
@@ -370,6 +371,7 @@
     o.parentElement.classList.add('tlo-menu');   // tło: grafika/menu.jpg
     if (zapis) o.querySelector('#m-kontynuuj').onclick = () => wznow(zapis);
     o.querySelector('#m-nowa').onclick = wyborScenariusza;
+    if (org) o.querySelector('#m-org').onclick = () => WO.wznowOrganizacje();
     o.querySelector('#m-kampanie').onclick = () => WO.kampanie(menuStart);
     o.querySelector('#m-wyzwania').onclick = () => WO.wyzwania(menuStart);
     o.querySelector('#m-plik').onclick = () => WO.zapisy(menuStart);
