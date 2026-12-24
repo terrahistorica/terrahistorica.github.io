@@ -2555,6 +2555,8 @@
       }
     }
     map.on('moveend resize', sprawdzKopie);
+    // W czasie ruchu (np. lotu kamery kroniki) nie przerysowujemy: granice trafiłyby w złe miejsce. „moveend” odlicza od nowa.
+    map.on('zoomstart movestart', () => clearTimeout(czasKopii));
 
     // Dymki z punktów i warstw danych nie otwierają się w trakcie rysowania
     map.on('popupopen', () => {

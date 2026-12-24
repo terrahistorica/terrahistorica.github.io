@@ -8,21 +8,43 @@
 //       "bitwa"    – szybka i agresywna: bębny taiko, ostinato niskich smyczków, uderzenia blachy w rytmie 3-3-2;
 //       "napiecie" – napięcie przed bitwą: pulsujący bas, tykanie, dysonansowe tło, narastający werbel;
 //       "epicka"   – mroczna, podniosła: chór, kotły, bębny i powolny temat waltorni;
+//       pozostałe (żałobna, natarcie, triumf, dyplomacja…) są w kronika-muzyka-style.js;
 //   • ścieżka pliku z folderu projektu, np. "studio/kroniki/muzyka/moja.mp3" – odtwarzany w pętli,
 //   • false – bez muzyki.
+// To samo pole w kroku zmienia muzykę od tej sceny (false = cisza, "glowna" = powrót do muzyki kroniki).
 // Muzyka idzie razem z kroniką: pauza ⏸ ją zatrzymuje, pauza od ruchu myszy tylko przycisza, koniec – wycisza.
 // Głośność i wyciszenie (przycisk 🔊 na pasku kroniki) są zapamiętane w przeglądarce.
 
+import { STYLE_DODATKOWE, instrumentyDodatkowe } from './kronika-muzyka-style.js';
+
 const KLUCZ_GLOSNOSCI = 'studio:kronika-glosnosc';
 const KLUCZ_WYCISZENIA = 'studio:kronika-wycisz';
+const KLUCZ_EFEKTOW = 'studio:kronika-efekty';     // '0' = efekty dźwiękowe wyłączone przez widza
 
-/** Rodzaje muzyki wbudowanej (kolejność = lista w edytorze). */
+/** Rodzaje muzyki wbudowanej (kolejność i grupy = lista w edytorze). */
+export const GRUPY_MUZYKI = ['Spokojne tło', 'Smutek i żałoba', 'Walka i ruch', 'Zwycięstwo i nadzieja', 'Polityka i tajemnica'];
 export const STYLE_MUZYKI = [
-  { id: 'wbudowana', nazwa: 'spokojna, filmowa' },
-  { id: 'marsz', nazwa: 'marsz wojenny' },
-  { id: 'bitwa', nazwa: 'bitwa – szybka, agresywna' },
-  { id: 'napiecie', nazwa: 'napięcie przed bitwą' },
-  { id: 'epicka', nazwa: 'epicka – mroczna, podniosła' }
+  { id: 'wbudowana', grupa: 0, nazwa: 'spokojna, filmowa', opis: 'powolne akordy, cichy fortepian' },
+  { id: 'czytanie', grupa: 0, nazwa: 'do czytania', opis: 'prawie niesłyszalne tło pod dłuższy tekst' },
+  { id: 'zalobna', grupa: 1, nazwa: 'żałobna', opis: 'wolne smyczki i dzwon' },
+  { id: 'okupacja', grupa: 1, nazwa: 'okupacja', opis: 'pusto i ponuro, wiatr, kroki straży' },
+  { id: 'fortepian', grupa: 1, nazwa: 'samotny fortepian', opis: 'smutna, prosta melodia' },
+  { id: 'marsz', grupa: 2, nazwa: 'marsz wojenny', opis: 'werbel, kotły, trąbki' },
+  { id: 'natarcie', grupa: 2, nazwa: 'szybkie natarcie', opis: 'pościg, galop smyczków i bębnów' },
+  { id: 'bitwa', grupa: 2, nazwa: 'bitwa', opis: 'szybka, agresywna' },
+  { id: 'napiecie', grupa: 2, nazwa: 'napięcie przed bitwą', opis: 'pulsujący bas, tykanie' },
+  { id: 'oblezenie', grupa: 2, nazwa: 'oblężenie', opis: 'odległa artyleria, ciężkie akordy' },
+  { id: 'powietrze', grupa: 2, nazwa: 'wojna w powietrzu', opis: 'warkot silników, szybkie smyczki' },
+  { id: 'morze', grupa: 2, nazwa: 'wojna na morzu', opis: 'fale, sonar, waltornia' },
+  { id: 'triumf', grupa: 3, nazwa: 'triumf', opis: 'fanfary i werble' },
+  { id: 'wyzwolenie', grupa: 3, nazwa: 'wyzwolenie', opis: 'radosna, lekka, z fletem' },
+  { id: 'hymn', grupa: 3, nazwa: 'uroczysty hymn', opis: 'chór bez słów i waltornie' },
+  { id: 'nadzieja', grupa: 3, nazwa: 'nadzieja', opis: 'jasny fortepian i smyczki' },
+  { id: 'epicka', grupa: 3, nazwa: 'epicka', opis: 'mroczna, podniosła, z chórem' },
+  { id: 'dyplomacja', grupa: 4, nazwa: 'narady i dyplomacja', opis: 'ostrożna, struny i flet' },
+  { id: 'wywiad', grupa: 4, nazwa: 'wywiad i spisek', opis: 'skradający się bas' },
+  { id: 'zimna-wojna', grupa: 4, nazwa: 'zimna wojna', opis: 'chłodny puls, sygnały radiowe' },
+  { id: 'zima', grupa: 4, nazwa: 'zima na froncie', opis: 'wiatr i dzwonki' }
 ];
 export const czyStylMuzyki = m => STYLE_MUZYKI.some(s => s.id === m);
 
@@ -44,6 +66,7 @@ const MOTYW = [[0, 0.25, 74], [0, 0.6, 72], [1, 0.3, 70], [1, 0.7, 69], [2, 0.25
 // ---------- style rytmiczne: 8 taktów po 16 szesnastek ----------
 // krok(s, n, o, t, I): s – szesnastka w takcie (0–15), n – takt (0–7), o – obieg pętli, t – czas, I – instrumenty
 const STYLE = {
+  ...STYLE_DODATKOWE,
   marsz: {
     bpm: 100, poglos: 0.32, glos: 1,
     takty: ['Dm', 'Dm', 'Bb', 'A', 'Dm', 'Gm', 'A', 'Dm'],
@@ -118,20 +141,25 @@ const STYLE = {
 };
 
 export function utworzMuzyke() {
-  let ctx = null, glowny = null, wejscie = null, mokro = null, sesja = null;
-  let audio = null, timer = null, nastepny = 0, nrAkordu = 0, styl = null, krokNr = 0;
+  let ctx = null, glowny = null, efektyTor = null, wejscie = null, mokro = null;
+  let zr = null;                                  // grające źródło: { rodzaj, g, styl, audio, timer, start, nastepny, nr }
   let glosnosc = Math.min(1, Math.max(0, Number(localStorage.getItem(KLUCZ_GLOSNOSCI) ?? 0.6)));
   let wyciszona = localStorage.getItem(KLUCZ_WYCISZENIA) === '1';
+  let efektyWl = localStorage.getItem(KLUCZ_EFEKTOW) !== '0';
   let tryb = 'stop';                              // gra | cicho (pauza od ruchu myszy) | pauza | stop
-  let film = false;                               // w kronice gra film z dźwiękiem – muzyka prawie cichnie
+  const tlumiki = new Map();                      // kto przycisza muzykę i efekty: 'film' (film albo nagranie z dźwiękiem), 'lektor'
   const nasluch = new Set();
 
   const gra = () => tryb !== 'stop';
-  const cel = () => (wyciszona || tryb === 'pauza' || tryb === 'stop' ? 0 : glosnosc * (tryb === 'cicho' ? 0.35 : 1) * (film ? 0.12 : 1));
+  const TLUMIENIE = { film: [0.12, 0.15], lektor: [0.35, 0.5] };       // [muzyka, efekty]
+  const tlum = i => Math.min(1, ...[...tlumiki.keys()].map(k => TLUMIENIE[k][i]));
+  const poziom = i => (tryb === 'pauza' || tryb === 'stop' ? 0 : glosnosc * (tryb === 'cicho' ? 0.35 : 1) * tlum(i));
   function ustawGlos(czasZmiany = 0.6) {
     if (!glowny) return;
-    glowny.gain.cancelScheduledValues(ctx.currentTime);
-    glowny.gain.setTargetAtTime(cel() * 0.9, ctx.currentTime, czasZmiany / 3);
+    for (const [g, cel] of [[glowny, wyciszona ? 0 : poziom(0) * 0.9], [efektyTor, efektyWl ? poziom(1) : 0]]) {
+      g.gain.cancelScheduledValues(ctx.currentTime);
+      g.gain.setTargetAtTime(cel, ctx.currentTime, czasZmiany / 3);
+    }
   }
   const powiadom = () => nasluch.forEach(f => f());
 
@@ -141,6 +169,12 @@ export function utworzMuzyke() {
     glowny.gain.value = 0;
     ({ wejscie, mokro } = lancuch(ctx, glowny));
     glowny.connect(ctx.destination);
+    efektyTor = ctx.createGain();
+    efektyTor.gain.value = 0;
+    const ogranicznik = ctx.createDynamicsCompressor();                // kilka wybuchów naraz nie przesteruje dźwięku
+    ogranicznik.threshold.value = -12;
+    ogranicznik.ratio.value = 8;
+    efektyTor.connect(ogranicznik).connect(ctx.destination);
     // przeglądarka może nie pozwolić na dźwięk bez kliknięcia (np. kronika ruszyła sama po przeładowaniu)
     const odblokuj = () => { if (ctx?.state === 'suspended' && (tryb === 'gra' || tryb === 'cicho')) ctx.resume(); };
     document.addEventListener('pointerdown', odblokuj, { capture: true });
@@ -148,60 +182,113 @@ export function utworzMuzyke() {
   }
 
   /** Kolejne dźwięki do ~1,2 s naprzód (zegar przeglądarki gra je dokładnie w czasie). */
-  function zaplanuj() {
-    const I = instrumenty(ctx, sesja);
-    if (styl === 'wbudowana') {
-      while (nastepny < ctx.currentTime + 1.5) {
-        nrAkordu = spokojnaTakt(I, nastepny, nrAkordu);
-        nastepny += AKORD;
+  function zaplanuj(z) {
+    if (z.styl === 'wbudowana') {
+      while (z.nastepny < ctx.currentTime + 1.5) {
+        z.nr = spokojnaTakt(z.I, z.nastepny, z.nr);
+        z.nastepny += AKORD;
       }
       return;
     }
-    const S = STYLE[styl], dt = 60 / S.bpm / 4;
-    while (nastepny < ctx.currentTime + 1.2) {
-      const s = krokNr % 16, n = Math.floor(krokNr / 16) % 8, o = Math.floor(krokNr / 128);
-      S.krok(s, n, o, nastepny, I, S.takty[n], dt);
-      nastepny += dt;
-      krokNr++;
+    const S = STYLE[z.styl], dt = 60 / S.bpm / 4;
+    while (z.nastepny < ctx.currentTime + 1.2) {
+      const s = z.nr % 16, n = Math.floor(z.nr / 16) % 8, o = Math.floor(z.nr / 128);
+      S.krok(s, n, o, z.nastepny, z.I, S.takty[n], dt);
+      z.nastepny += dt;
+      z.nr++;
     }
   }
 
   // ---------- sterowanie ----------
-  function stopZrodla() {
-    clearInterval(timer);
-    timer = null;
-    if (sesja) { try { sesja.disconnect(); } catch { /* już odłączona */ } sesja = null; }   // także dźwięki zaplanowane naprzód
-    if (audio) { audio.pause(); audio.src = ''; audio = null; }
-    styl = null;
+  /** Wygaszenie źródła w ciągu s sekund (0 = od razu), razem z dźwiękami zaplanowanymi naprzód. */
+  function zgas(z, s = 0) {
+    if (!z) return;
+    clearInterval(z.timer);
+    const koniec = () => { try { z.g.disconnect(); } catch { /* już odłączone */ } if (z.audio) { z.audio.pause(); z.audio.removeAttribute('src'); z.audio.load(); } };
+    if (!s) { koniec(); return; }
+    z.g.gain.cancelScheduledValues(ctx.currentTime);
+    z.g.gain.setTargetAtTime(0, ctx.currentTime, s / 3);
+    setTimeout(koniec, s * 1000 + 300);
+  }
+  /** Nowe źródło; wejscieS – w ile sekund narasta (0 = od razu pełny głos). */
+  function wlacz(rodzaj, wejscieS = 0) {
+    zr = null;
+    if (!rodzaj || rodzaj === 'cisza') return;
+    const wbudowana = czyStylMuzyki(rodzaj), g = ctx.createGain(), glos = wbudowana ? STYLE[rodzaj]?.glos ?? 1 : 1;
+    g.gain.setValueAtTime(wejscieS ? 0 : glos, ctx.currentTime);
+    if (wejscieS) g.gain.linearRampToValueAtTime(glos, ctx.currentTime + wejscieS);
+    const z = zr = { rodzaj, g, styl: wbudowana ? rodzaj : null, audio: null, timer: null, nr: 0 };
+    if (wbudowana) {
+      g.connect(wejscie);
+      mokro.gain.setTargetAtTime(STYLE[rodzaj]?.poglos ?? 0.5, ctx.currentTime, wejscieS / 3 || 0.01);
+      z.I = instrumenty(ctx, g);
+      z.start = z.nastepny = ctx.currentTime + 0.1;
+      zaplanuj(z);
+      z.timer = setInterval(() => zaplanuj(z), 200);
+    } else {
+      z.audio = new Audio(rodzaj);
+      z.audio.loop = true;
+      g.connect(glowny);
+      ctx.createMediaElementSource(z.audio).connect(g);                // plik bez pogłosu, ta sama głośność
+      if (tryb !== 'pauza') z.audio.play().catch(() => {});
+    }
+  }
+  function tlumik(kto, wl, wejscieS, powrotS) {
+    if (tlumiki.has(kto) === !!wl) return;
+    if (wl) tlumiki.set(kto, true); else tlumiki.delete(kto);
+    ustawGlos(wl ? wejscieS : powrotS);
   }
 
   return {
-    /** Start: rodzaj muzyki wbudowanej (STYLE_MUZYKI) | false | adres pliku (blob: albo http). */
+    /** Start: rodzaj muzyki wbudowanej (STYLE_MUZYKI) | adres pliku (blob: albo http) | 'cisza' (kronika bez muzyki, ale z efektami) | false. */
     async start(rodzaj) {
       this.stop(true);
       if (!rodzaj) return;
       if (!ctx) zbuduj();
       tryb = 'gra';
+      const c = ctx;
       if (ctx.state === 'suspended') await ctx.resume().catch(() => {});
-      if (tryb === 'stop') return;
-      if (czyStylMuzyki(rodzaj)) {
-        styl = rodzaj;
-        sesja = ctx.createGain();
-        sesja.gain.value = STYLE[rodzaj]?.glos ?? 1;
-        sesja.connect(wejscie);
-        mokro.gain.value = STYLE[rodzaj]?.poglos ?? 0.5;
-        nastepny = ctx.currentTime + 0.1;
-        nrAkordu = 0;
-        krokNr = 0;
-        zaplanuj();
-        timer = setInterval(zaplanuj, 200);
-      } else {
-        audio = new Audio(rodzaj);
-        audio.loop = true;
-        ctx.createMediaElementSource(audio).connect(glowny);      // plik bez pogłosu, ta sama głośność
-        audio.play().catch(() => {});
-      }
+      if (tryb === 'stop' || c !== ctx || zr) return;
+      wlacz(this.nastepna ?? rodzaj);
+      this.nastepna = null;
       ustawGlos(czyStylMuzyki(rodzaj) && rodzaj !== 'wbudowana' ? 0.6 : 2.5);
+      powiadom();
+    },
+    nastepna: null,                               // zmiana zamówiona, zanim muzyka zdążyła ruszyć
+    /** Zmiana muzyki w trakcie kroniki: stara cichnie, nowa narasta. 'cisza' = bez muzyki. Ta sama gra dalej bez przerwy. */
+    zmien(rodzaj) {
+      if (!ctx || !gra() || !rodzaj) return;
+      if (ctx.state === 'suspended' && !zr && tryb === 'gra') { this.nastepna = rodzaj; return; }
+      if ((zr?.rodzaj ?? 'cisza') === rodzaj) return;
+      zgas(zr, rodzaj === 'cisza' ? 2.5 : 1.5);
+      wlacz(rodzaj, 1.2);
+      powiadom();
+    },
+    /**
+     * Rytm: ile ms czekać zamiast „ms”, żeby skończyć równo z uderzeniem muzyki (najwyżej 0,35 s wcześniej).
+     * Muzyka z pliku i cisza nie mają znanego tempa – wtedy bez zmian.
+     */
+    doRytmu(ms) {
+      if (!zr?.styl || tryb !== 'gra' || ctx.state !== 'running') return ms;
+      const uderzenie = zr.styl === 'wbudowana' ? 1 : 60 / STYLE[zr.styl].bpm;
+      const t = ctx.currentTime + ms / 1000 - zr.start;
+      let n = Math.round(t / uderzenie);
+      if (t - n * uderzenie > 0.35) n++;
+      return Math.max(0, ms + (n * uderzenie - t) * 1000);
+    },
+    /** Dla testów: ułamek uderzenia w tej chwili (0 = równo z uderzeniem). */
+    faza() {
+      if (!zr?.styl) return null;
+      const u = zr.styl === 'wbudowana' ? 1 : 60 / STYLE[zr.styl].bpm, t = (ctx.currentTime - zr.start) / u;
+      return t - Math.floor(t);
+    },
+    /** Tor efektów (kronika-dzwieki.js): { ctx, efekty } albo null, gdy kronika nie gra. */
+    tor: () => (ctx && gra() ? { ctx, efekty: efektyTor } : null),
+    efektyWlaczone: () => efektyWl,
+    ustawEfekty(w) {
+      efektyWl = !!w;
+      localStorage.setItem(KLUCZ_EFEKTOW, efektyWl ? '1' : '0');
+      ustawGlos(0.3);
       powiadom();
     },
     /** Pauza ⏸: wyciszenie i zatrzymanie (czas muzyki stoi). */
@@ -210,7 +297,7 @@ export function utworzMuzyke() {
       tryb = 'pauza';
       ustawGlos(0.4);
       const c = ctx;
-      setTimeout(() => { if (c === ctx && tryb === 'pauza') { c.suspend(); audio?.pause(); } }, 600);
+      setTimeout(() => { if (c === ctx && tryb === 'pauza') { c.suspend(); zr?.audio?.pause(); } }, 600);
     },
     /** Gra dalej (po pauzie albo przyciszeniu). */
     wznow() { this.graj('gra'); },
@@ -220,18 +307,19 @@ export function utworzMuzyke() {
       if (!ctx || !gra()) return;
       tryb = t;
       if (ctx.state === 'suspended') ctx.resume();
-      if (audio?.paused) audio.play().catch(() => {});
+      if (zr?.audio?.paused) zr.audio.play().catch(() => {});
       ustawGlos(t === 'gra' ? 1 : 0.8);
     },
     /** Koniec kroniki albo ✕ – wyciszenie i zatrzymanie. */
     stop(odRazu = false) {
       const byla = tryb;
       tryb = 'stop';
+      this.nastepna = null;
       if (!ctx) return;
       ustawGlos(odRazu ? 0.05 : 2);
       const c = ctx;
-      if (odRazu || byla === 'stop') stopZrodla();
-      else setTimeout(() => { if (tryb === 'stop' && c === ctx) { stopZrodla(); c.suspend(); } }, 3000);
+      if (odRazu || byla === 'stop') { zgas(zr); zr = null; }
+      else setTimeout(() => { if (tryb === 'stop' && c === ctx) { zgas(zr); zr = null; c.suspend(); } }, 3000);
       powiadom();
     },
     glosnosc: () => glosnosc,
@@ -251,10 +339,13 @@ export function utworzMuzyke() {
       powiadom();
     },
     naZmiane(f) { nasluch.add(f); },
-    /** Film z dźwiękiem w kronice: muzyka cichnie (true), po filmie wraca (false). */
-    film(w) { if (film === !!w) return; film = !!w; ustawGlos(w ? 0.5 : 1.2); },
+    /** Film albo nagranie z dźwiękiem w kronice: muzyka cichnie (true), potem wraca (false). */
+    film(w) { tlumik('film', w, 0.5, 1.2); },
+    /** Lektor mówi: muzyka i efekty ciszej. */
+    lektor(w) { tlumik('lektor', w, 0.35, 0.9); },
     /** Dla testów: poziom głośności (0–1), stan dźwięku. */
-    stanDzwieku: () => ({ tryb, film, kontekst: ctx?.state ?? null, glos: glowny ? glowny.gain.value : 0, plik: !!audio, wbudowana: !!timer, styl })
+    stanDzwieku: () => ({ tryb, film: tlumiki.has('film'), lektor: tlumiki.has('lektor'), kontekst: ctx?.state ?? null, glos: glowny ? glowny.gain.value : 0,
+      glosEfektow: efektyTor ? efektyTor.gain.value : 0, efekty: efektyWl, plik: !!zr?.audio, wbudowana: !!zr?.timer, styl: zr?.styl ?? null, rodzaj: zr?.rodzaj ?? null })
   };
 }
 
@@ -293,7 +384,8 @@ function spokojnaTakt(I, t, nr) {
 
 // ---------- instrumenty (syntezatory z oscylatorów i szumu) ----------
 const szumy = new WeakMap();
-function instrumenty(c, wyj) {
+/** Klocki dźwięku: oscylator, obwiednia głośności, filtr, szum (także dla efektów z kronika-dzwieki.js). */
+export function klocki(c, wyj) {
   if (!szumy.has(c)) {
     const b = c.createBuffer(1, c.sampleRate * 2, c.sampleRate);
     const d = b.getChannelData(0);
@@ -321,8 +413,23 @@ function instrumenty(c, wyj) {
   };
   const filtr = (typ, f, q, cel) => { const x = c.createBiquadFilter(); x.type = typ; x.frequency.value = f; x.Q.value = q; x.connect(cel); return x; };
   const szumZ = (t, dl, cel) => { const s = c.createBufferSource(); s.buffer = szum; s.connect(cel); s.start(t, Math.random() * 1.5); s.stop(t + dl); };
+  /** Głośność: narasta przez atak, trzyma się i opada przez ostatnie „zanik” sekund. */
+  const obwiednia = (t, dl, v, atak, zanik, cel = wyj) => {
+    const g = c.createGain();
+    g.gain.setValueAtTime(0, t);
+    g.gain.linearRampToValueAtTime(v, t + atak);
+    g.gain.setValueAtTime(v, t + Math.max(atak, dl - zanik));
+    g.gain.linearRampToValueAtTime(0, t + dl);
+    g.connect(cel);
+    return g;
+  };
+  return { c, osc, wzm, filtr, szumZ, obwiednia };
+}
+function instrumenty(c, wyj) {
+  const kl = klocki(c, wyj), { osc, wzm, filtr, szumZ } = kl;
 
   return {
+    ...instrumentyDodatkowe(kl, hz),
     /** Wielki bęben / taiko: opadający ton + trzask. */
     beben(t, v, f0 = 50, miekki = false) {
       const g = wzm(t, 0.95 * v, 0.004, miekki ? 1.4 : 0.7);

@@ -2,6 +2,16 @@
 
 Aktualizowany po każdym etapie. Po `/clear` wystarczy napisać „kontynuuj” – Claude czyta ten plik i [ZASADY.md](ZASADY.md).
 
+## Wydarzenia 2001–2005 (2026-12-24)
+
+- Źródło: `zrodla/Kalendarium_2001-2005.pdf` (poza gitem) – 258 wydarzeń, opisy, daty, nazwy i miejsca 1:1 z PDF, z podziałem na akapity (sprawdzone skryptem znak po znaku). Obiekty: 297 znaczników (2001: 60, 2002: 63, 2003: 59, 2004: 57, 2005: 58), `zrodloInformacji: "dokument-<rok>"`. Faktów z PDF nie weryfikowano.
+- Wydarzenie trafia do roku, w którym się zaczęło (np. Darfur 2003–2020 tylko w 2003), jak w innych latach.
+- Decyzje użytkownika: symbole i wielkości od razu, kilka znaczników tylko przy ważnych, odległych miejscach (29 wydarzeń), dopisanie do istniejących zestawów bez tworzenia nowych.
+- Przypisania: `zrodla/<rok>/znaczniki.txt` (numery wspólne dla całego PDF). Ponowny import: `pdf-wpisy.js zrodla/Kalendarium_2001-2005.pdf 2001-2005 --akapity`, potem `import-znacznikow.js <rok>`.
+- Miejsca wybrane przez Claude’a, bo PDF ich nie podaje: Wikipedia – San Diego, Huygens – centrum ESA w Darmstadt, euro – Frankfurt (EBC), Darfur – Al-Faszir, upadek stacji Mir – ok. 40°S 160°W; wybory i sprawy ogólnokrajowe – stolica.
+- Zestawy: 70 dopisanych powiązań w 16 zestawach. `robocze/zestawy-wybor.js` ma nową sekcję `dodane` (obiekty, których definicja nie wybiera), obsługuje ją `zestawy.js`. Indeks uzupełniono punktowo; pełne uruchomienie `zestawy.js` dołoży jeszcze do „Konfliktów na Kaukazie” obszary `nieuznane-*` z 2026-12-17 (starsza rozbieżność, nie ruszana).
+- `indeks-roku.js` dla 2001–2005 przywróciłby puste kategorie z góry `kategorie.txt` (usunięte 2026-12-10) – nie uruchamiać bez potrzeby.
+
 ## Lata 2020–2026 (2026-12-15) – kopia 2019 + okupacja na Ukrainie + zaktualizowane statusy
 
 Prośby użytkownika (obie z 2026-12-15):
@@ -55,7 +65,7 @@ Prośby użytkownika (obie z 2026-12-15):
 
 ## Dopasowanie wyglądu: rozmiary znaczników, grubość ruchów (2026-12-13)
 
-- Na prośbę użytkownika („dopasuj do wydarzeń i ruchów typ symboli oraz wielkość”) przejrzano **wszystkie znaczniki i ruchy 1900–2019** (2001–2005 nie mają jeszcze znaczników). Narzędzie: [robocze/dopasuj-wyglad.js](robocze/dopasuj-wyglad.js), decyzje: `robocze/wyglad/<rok>.json` (1900–1904 i 1905–1999 oraz 2000, 2006–2019 – każdy rok osobno). Skala i zasady – w [ZASADY.md](ZASADY.md), sekcja „Wielkość znaczników i grubość ruchów”.
+- Na prośbę użytkownika („dopasuj do wydarzeń i ruchów typ symboli oraz wielkość”) przejrzano **wszystkie znaczniki i ruchy 1900–2019** (2001–2005 dostały znaczniki dopiero 2026-12-24, z wyglądem nadanym przy imporcie). Narzędzie: [robocze/dopasuj-wyglad.js](robocze/dopasuj-wyglad.js), decyzje: `robocze/wyglad/<rok>.json` (1900–1904 i 1905–1999 oraz 2000, 2006–2019 – każdy rok osobno). Skala i zasady – w [ZASADY.md](ZASADY.md), sekcja „Wielkość znaczników i grubość ruchów”.
 - Symbole i rodzaje ruchów były w większości trafne: poprawiono tylko 2 rodzaje ruchów (1942: wielkie-natarcie → natarcie) i ok. 60 symboli (brak symbolu albo wyraźna pomyłka, np. 2007 „objęcie urzędu premiera” miało szubienicę, 2008 lądowanie sondy Phoenix – symbol rządu, 1983 uwolnienie kursu dolara – symbol więzienia). Resztę zmian stanowią `rozmiar` (znaczniki), `grubosc` (ruchy 1939–1989, deportacje 1940–1945) i `rodzajRuchu` ruchów 1946–1989, które go nie miały.
 - **Po ponownym imporcie ruchów** (`import-ruchow.js`) `grubosc` jest teraz przenoszona (`zachowajWyglad`); jeśli mimo to wartości wrócą do domyślnych, wystarczy `node narzedzia/robocze/dopasuj-wyglad.js 1939-1989` (sam z siebie nic nie zepsuje – `--sucho` pokazuje liczbę zmian).
 - Przywrócenie stanu sprzed zmiany: `git checkout -- mapa-historyczna/dane/obiekty` (zmiany są jeszcze niezatwierdzone).

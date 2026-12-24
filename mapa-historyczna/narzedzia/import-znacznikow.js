@@ -2,7 +2,7 @@
 // (wpisy z polem "Typ: Ruch wojsk / Deportacja" w PDF).
 // Wejście:  narzedzia/robocze/wpisy-<rok>.json  (z pdf-wpisy.js)  +  zrodla/<rok>/znaczniki.txt
 // Format znaczniki.txt (jedna linia = jeden obiekt; # = komentarz):
-//   nr[.dopisek] | kategoria | miejsce | państwa;oddzielone;średnikiem | [kolor]
+//   nr[.dopisek] | kategoria | miejsce | państwa;oddzielone;średnikiem | [kolor] | [symbol] | [rozmiar]
 //   • nr        – numer wpisu z wpisy-<rok>.json
 //   • .dopisek  – drugi i kolejne obiekty tego samego wpisu: nazwa dostaje końcówkę " – dopisek"
 //   • kategoria – id z indeksu lub bez przyrostka roku (np. front-wschodni => front-wschodni-1945)
@@ -11,6 +11,8 @@
 //                 bez ">" = współrzędne nowych miejsc z trasy PDF, np. "Kostrzyn@52.59,14.65; Seelow@52.53,14.38"
 //   • kolor     – znacznik: klucz z zasady.json → kolorZnacznika albo #rrggbb z legendy
 //                 ruch/deportacja: #rrggbb albo strona z zasady.json (zastępuje pole "Strona" z PDF)
+//   • symbol, rozmiar – wygląd znacznika (klucz z wspolne/symbole.js; 0.75 / 1.35 / 1.75, puste = 1). Podawać tylko, gdy
+//                 użytkownik o to poprosił; wygląd zmieniony później ręcznie ma pierwszeństwo przed tymi polami
 // Użycie: node mapa-historyczna/narzedzia/import-znacznikow.js 1945 [--sucho]
 const fs = require('fs');
 const path = require('path');
@@ -26,6 +28,7 @@ const wpisy = czytajJson(path.join(ROBOCZE, `wpisy-${rok}.json`));
 const katId = new Set(idx.kategorie.map(k => k.id));
 const panstwa = new Set(Object.values(idx.panstwa).map(p => p.nazwa));
 const miejsca = new Miejsca();
+const SYMBOLE = require(path.join(KORZEN, '..', 'wspolne', 'symbole.js')).symbole;
 const ZRODLO = `dokument-${rok}`;
 const bledy = [], uzyte = new Set(), idy = new Set(), wynik = [];
 const skrocSlug = (s, max = 80) => { if (s.length <= max) return s; const c = s.slice(0, max), i = c.lastIndexOf('-'); return i > 20 ? c.slice(0, i) : c; };
@@ -74,7 +77,11 @@ for (const { nr, t } of liniePliku(przypisania)) {
     const [lat, lng] = miejsca.rozwiaz(p[2]);
     let kolor = p[4] || zasady.kolorZnacznikaDomyslnyDlaKategorii[bazaKat] || 'wojsko';
     if (!kolor.startsWith('#')) { if (!zasady.kolorZnacznika[kolor]) throw new Error(`nieznany kolor "${kolor}"`); kolor = zasady.kolorZnacznika[kolor]; }
-    wynik.push({ rok: +rok, rokDo: +rok, id, kat, typ: 'znacznik', nazwa, data: w.data, lat, lng, kolor, opis: w.opis, panstwa: pan, zrodloInformacji: ZRODLO });
+    const symbol = p[5] || '', rozmiar = p[6] ? +p[6] : 1;
+    if (symbol && !SYMBOLE[symbol]) throw new Error(`nieznany symbol "${symbol}"`);
+    if (![0.75, 1, 1.35, 1.75].includes(rozmiar)) throw new Error(`zły rozmiar "${p[6]}"`);
+    wynik.push({ rok: +rok, rokDo: +rok, id, kat, typ: 'znacznik', nazwa, data: w.data, ...(w.miejsce && { miejsceRegion: w.miejsce }), lat, lng, kolor,
+      ...(symbol && { symbol }), ...(rozmiar !== 1 && { rozmiar }), opis: w.opis, panstwa: pan, zrodloInformacji: ZRODLO });
   } catch (e) { bledy.push(`znaczniki.txt:${nr}: ${e.message}`); }
 }
 const nieprzypisane = wpisy.filter(w => !uzyte.has(w.nr));

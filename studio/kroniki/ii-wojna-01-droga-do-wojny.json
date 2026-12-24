@@ -1,0 +1,1770 @@
+{
+ "tytul": "Droga do wojny",
+ "opis": "Rozdział 1 kroniki „II Wojna Światowa”. Punkty i strzałki są zapisane w tej kronice (pole „wlasne”), nie ma ich na zwykłej mapie. Numer wpisu z projektu jest w polu „nr”. „materialy” – zdjęcia i portrety do wybrania w studiu (✎ przy „II Wojna Światowa” → Materiały).",
+ "mapa": "mapa-historyczna",
+ "seria": "ii-wojna-swiatowa",
+ "rozdzialSerii": 1,
+ "rok": 1938,
+ "tlo": 1936,
+ "muzyka": "napiecie",
+ "czasAuto": true,
+ "rytm": true,
+ "dzwiekSymboli": true,
+ "kalendarz": true,
+ "os": true,
+ "autor": "Terra Historica",
+ "zrodla": [
+  "Opisy wydarzeń | Źródła są pod opisem każdego punktu i każdej strzałki."
+ ],
+ "materialy": [
+  {
+   "rodzaj": "zdjecie",
+   "szukaj": "Hitler Heldenplatz Wien 1938",
+   "tytul": "Tłum na placu Bohaterów w Wiedniu",
+   "podpis": "Marzec 1938 r. Takie zdjęcia miały pokazać, że cała Austria się cieszy. Fotografia propagandowa.",
+   "po": "w1-1-1",
+   "propaganda": true,
+   "id": "m1"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "chamberlain",
+   "tytul": "Neville Chamberlain",
+   "szukaj": "Neville Chamberlain",
+   "kroki": [
+    "w1-3-5"
+   ],
+   "id": "m2"
+  },
+  {
+   "rodzaj": "zdjecie",
+   "szukaj": "Münchener Abkommen 1938 Bundesarchiv",
+   "tytul": "Konferencja w Monachium",
+   "podpis": "Przywódcy czterech państw po podpisaniu układu, 29–30 września 1938 r.",
+   "po": "w1-1-2",
+   "id": "m3"
+  },
+  {
+   "rodzaj": "zdjecie",
+   "szukaj": "Chamberlain Heston 1938",
+   "tytul": "„Pokój dla naszych czasów”",
+   "podpis": "Premier Chamberlain pokazuje kartkę z podpisem Hitlera, Londyn, 30 września 1938 r.",
+   "po": "w1-1-2",
+   "id": "m4"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "ribbentrop",
+   "tytul": "Joachim von Ribbentrop",
+   "szukaj": "Joachim von Ribbentrop",
+   "kroki": [
+    "w1-3-6"
+   ],
+   "id": "m5"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "pius12",
+   "tytul": "papież Pius XII",
+   "szukaj": "Pope Pius XII",
+   "kroki": [
+    "w1-3-9"
+   ],
+   "id": "m6"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "tiso",
+   "tytul": "Jozef Tiso",
+   "szukaj": "Jozef Tiso",
+   "kroki": [
+    "w1-1-4"
+   ],
+   "id": "m7"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "michal",
+   "tytul": "król Michał I",
+   "szukaj": "Michael I of Romania 1944",
+   "kroki": [
+    "w1-1-5a"
+   ],
+   "id": "m8"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "leopold3",
+   "tytul": "król Leopold III",
+   "szukaj": "Leopold III of Belgium",
+   "kroki": [
+    "w1-1-5b"
+   ],
+   "id": "m9"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "molotow",
+   "tytul": "Wiaczesław Mołotow",
+   "szukaj": "Vyacheslav Molotov",
+   "kroki": [
+    "w1-3-11",
+    "w1-2-4"
+   ],
+   "id": "m10"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "beck",
+   "tytul": "Józef Beck",
+   "szukaj": "Józef Beck minister",
+   "kroki": [
+    "w1-3-12"
+   ],
+   "id": "m11"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "ciano",
+   "tytul": "Galeazzo Ciano",
+   "szukaj": "Galeazzo Ciano",
+   "kroki": [
+    "w1-2-3"
+   ],
+   "id": "m12"
+  },
+  {
+   "rodzaj": "zdjecie",
+   "szukaj": "Molotov Ribbentrop Pact signing Stalin 1939",
+   "tytul": "Podpisanie paktu na Kremlu",
+   "podpis": "Mołotow, Ribbentrop i Stalin, noc z 23 na 24 sierpnia 1939 r.",
+   "po": "w1-2-4",
+   "id": "m13"
+  }
+ ],
+ "wlasne": [
+  {
+   "id": "w1-3-1",
+   "typ": "znacznik",
+   "nr": "1.3.1",
+   "nazwa": "Hitler przejmuje bezpośrednie dowództwo Wehrmachtu",
+   "data": "4 lutego 1938 r.",
+   "lat": 52.511,
+   "lng": 13.38,
+   "symbol": "rozkaz",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "4 lutego 1938 r. kanclerz III Rzeszy Adolf Hitler ogłosił dekret, którym osobiście objął bezpośrednie dowodzenie całym Wehrmachtem. Poprzedził to skandal wokół ministra wojny feldm. Wernera von Blomberga, który 12 stycznia poślubił kobietę o przeszłości uznanej za kompromitującą i musiał odejść. Dowódcę wojsk lądowych gen. Wernera von Fritscha usunięto pod zmyślonym zarzutem homoseksualizmu, a intrygą kierowali Hermann Göring i szef SS Heinrich Himmler. Ministerstwo wojny zlikwidowano, a z jego sztabu utworzono Naczelne Dowództwo Wehrmachtu (OKW), podległe wprost Hitlerowi. Na jego czele stanął gen. Wilhelm Keitel w randze ministra Rzeszy, lecz bez rzeczywistej władzy nad siłami lądowymi, morskimi i powietrznymi. Wojska lądowe otrzymał gen. Walther von Brauchitsch. Zwolniono szesnastu wyższych oficerów, a czterdziestu czterech przeniesiono na inne stanowiska. Tego samego dnia ministra spraw zagranicznych Konstantina von Neuratha zastąpił Joachim von Ribbentrop, a rząd Rzeszy zebrał się po raz ostatni. W marcu sąd wojskowy uniewinnił Fritscha, lecz nie przywrócono go na stanowisko. Dowódcy rodzajów wojsk zaczęli odtąd zwracać się wprost do Hitlera, co wzmocniło jego kontrolę nad przygotowaniami do wojny.",
+   "opisZrodla": "1) [A. Scriba, Die Blomberg-Fritsch-Affäre, Lebendiges Museum Online, Deutsches Historisches Museum, Berlin 2014](https://www.dhm.de/lemo/kapitel/ns-regime/innenpolitik/fritsch-blomberg-affaere); 2) [W. von Fritsch o stosunkach SS i Wehrmachtu, z komentarzem redakcji, German History in Documents and Images, Niemiecki Instytut Historyczny, Waszyngton](https://germanhistorydocs.org/de/deutschland-nationalsozialismus-1933-1945/ghdi:document-1541); 3) [R. M. Kennedy, The German Campaign in Poland (1939), Department of the Army, Waszyngton 1956, s. 20-21](https://www.ibiblio.org/hyperwar/USA/DAP-Poland/Campaign-I.html). Pomocniczo: [Dekret o dowództwie Wehrmachtu z 4 lutego 1938 r., ibiblio, Uniwersytet Karoliny Północnej](https://www.ibiblio.org/pha/policy/pre-war/380204a.html)."
+  },
+  {
+   "id": "w1-1-1",
+   "typ": "znacznik",
+   "nr": "1.1.1",
+   "nazwa": "Anschluss Austrii",
+   "data": "12–13 marca 1938 r.",
+   "lat": 48.2085,
+   "lng": 16.3655,
+   "symbol": "zajecie-bez-walk",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy",
+    "Austria"
+   ],
+   "opis": "12 marca 1938 r. rano niemiecki Wehrmacht wkroczył do Austrii, a następnego dnia kanclerz III Rzeszy Adolf Hitler podpisał ustawę o jej przyłączeniu. Austriacki kanclerz Kurt von Schuschnigg zapowiedział wcześniej na 13 marca plebiscyt w sprawie niepodległości, lecz 11 marca pod groźbą najazdu odwołał go i ustąpił. Prezydent Wilhelm Miklas dopiero przed północą zgodził się powołać na jego miejsce narodowego socjalistę Arthura Seyss-Inquarta, a rozkaz wymarszu był już wydany. Operację pod kryptonimem „Otto” prowadziła niemiecka 8. Armia, do której należały między innymi 7. i 13. Korpus Armijny, 2. Dywizja Pancerna oraz pułk SS „Leibstandarte Adolf Hitler”. Oddziały przekraczały granicę w wielu miejscach, nie oddały ani jednego strzału i w jeden dzień opanowały kraj, choć brakowało paliwa i łączności. Hitler przejechał przez Braunau do Linzu, a 14 marca rano wyruszył stamtąd i po około sześciu godzinach dotarł do Wiednia. 15 marca ogłosił na placu Heldenplatz przyłączenie ojczyzny do Rzeszy wobec ponad 100 tys. ludzi. Wielka Brytania i Francja ograniczyły się do protestów, Włochy nie wystąpiły w obronie Austrii, a w Lidze Narodów sprzeciw zgłosiły między innymi ZSRR i Meksyk. Według danych urzędowych w dziesięć dni aresztowano 1742 osoby, a Żydów publicznie upokarzano na ulicach. W kontrolowanym głosowaniu 10 kwietnia przyłączenie poparło oficjalnie 99,73 procent Austriaków, a kraj stał się „Marchią Wschodnią” Rzeszy.",
+   "opisZrodla": "1) [C. Prinz, Der „Anschluss” Österreichs 1938, LeMO, Deutsches Historisches Museum, 2015](https://www.dhm.de/lemo/kapitel/ns-regime/aussenpolitik/anschluss-oesterreich-1938.html); 2) [„Unternehmen Otto”. Der Einmarsch deutscher Truppen in Österreich am 12. März 1938, Bundesarchiv](https://www.bundesarchiv.de/im-archiv-recherchieren/archivgut-recherchieren/nach-themen/unternehmen-otto-der-einmarsch-deutscher-truppen-in-oesterreich-am-12-maerz-1938/); 3) [M. Gehler, Der „Anschluß” von 1938 und die internationalen Reaktionen, „Aus Politik und Zeitgeschichte” 9/1988, bpb](https://www.bpb.de/shop/zeitschriften/apuz/archiv/534388/der-anschluss-von-1938-und-die-internationalen-reaktionen/); 4) [P. H. Raymond, Anschluss, EBSCO Research Starters, 2021](https://www.ebsco.com/research-starters/history/anschluss). Pomocniczo: [Hitler Comes Home, „Time”, 21 marca 1938](https://time.com/archive/6779107/international-hitler-comes-home/)."
+  },
+  {
+   "id": "w1-3-2",
+   "typ": "znacznik",
+   "nr": "1.3.2",
+   "nazwa": "Polskie ultimatum wobec Litwy",
+   "data": "17–19 marca 1938 r.",
+   "lat": 54.9,
+   "lng": 23.9,
+   "symbol": "telegram",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Litwa",
+    "Polska",
+    "Francja"
+   ],
+   "opis": "17 marca 1938 r. rząd polski zażądał od Litwy nawiązania stosunków dyplomatycznych, a dwa dni później Kowno się zgodziło. Oba państwa nie utrzymywały ich od zajęcia Wilna przez Polaków w 1920 r., a granica była zamknięta. Pretekstem stała się śmierć żołnierza Korpusu Ochrony Pogranicza Stanisława Serafina, zastrzelonego 11 marca przez litewską straż. Litwa zaproponowała wspólną komisję śledczą, lecz narada w Zamku Królewskim w nocy z 16 na 17 marca poparła ostrzejszy kurs ministra Józefa Becka. Nocie wręczonej posłowi Bronisowi Dailidė w Tallinie dano 48 godzin na przyjęcie bez zmian i zastrzeżeń. Przy granicy zebrano około 50 tys. żołnierzy polskich, a w Warszawie i Wilnie odbywały się antylitewskie manifestacje. Wielka Brytania, Francja, ZSRR i Niemcy doradzały Kownu ustępstwo, a dowódca armii gen. Stasys Raštikis uznał samotną wojnę za niemożliwą. 19 marca rząd i Sejm Litwy przyjęły warunki, zaznaczając, że ulegają sile, a noty wymieniono w Tallinie. W Kownie doszło do protestów, po czym gabinet Juozasa Tūbelisa ustąpił, posłem w Warszawie został Kazys Škirpa, a w Kownie Franciszek Charwat. Litwa nie uznała przynależności Wilna do Polski, lecz Warszawa przestała ją uważać za możliwego przeciwnika w wojnie.",
+   "opisZrodla": "1) [M. Jarosiński, 80 lat temu Polska i Litwa nawiązały stosunki dyplomatyczne, dzieje.pl/PAP, 19 marca 2018](https://dzieje.pl/node/44104); 2) [R. A. Vitas, The Polish-Lithuanian Crisis of 1938, „Lituanus”, t. 30, nr 2, 1984](https://old.lituanus.org/1984_2/84_2_03.htm); 3) [W. Rezmer, Lithuania and its War Potential in the Literary Activities of Leon Mitkiewicz, „Acta Historica Universitatis Klaipedensis”, t. 36, 2018, s. 109-123 (streszczenie)](https://e-journals.ku.lt/journal/AHUK/article/291). Pomocniczo: L. Wyszczelski, Warszawa 1939, seria Historyczne Bitwy, Bellona, s. 19.",
+   "opisUwagi": "Według R. A. Vitasa Beck przedłużył termin o dwanaście godzin, a przeciw ultimatum był tylko wicepremier Eugeniusz Kwiatkowski. M. Jarosiński zalicza do przeciwników ostrej reakcji także prezydenta Ignacego Mościckiego."
+  },
+  {
+   "id": "w1-3-3",
+   "typ": "znacznik",
+   "nr": "1.3.3",
+   "nazwa": "Kryzys majowy w Czechosłowacji",
+   "data": "20–21 maja 1938 r.",
+   "lat": 50.0875,
+   "lng": 14.4,
+   "symbol": "alarm",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Niemcy",
+    "Wielka Brytania",
+    "Czechosłowacja"
+   ],
+   "opis": "W nocy z 20 na 21 maja 1938 r. Czechosłowacja powołała część rezerwistów i obsadziła granicę z Niemcami w obawie przed napadem. Sztab w Pradze otrzymał meldunki wywiadu i konsulatu w Dreźnie o wojskach niemieckich gromadzonych w Saksonii i Bawarii. Napięcie rosło przed wyborami gminnymi wyznaczonymi od 22 maja, a Partia Sudeckoniemiecka Konrada Henleina wstrzymała rozmowy z rządem. Sztab chciał powołać pięć roczników, lecz gabinet Milana Hodžy zgodził się na jeden. Po godzinie 22 dowództwa dywizji dostały hasło „Proveďte Zborov-25!”, a stan armii wzrósł z niecałych 200 tys. do 383 tys. żołnierzy. 21 maja przy granicy zginęło dwóch Niemców sudeckich, co zaostrzyło spór. Berlin zaprzeczył ruchom wojsk, a ambasadorowie brytyjski i amerykański nie potrafili potwierdzić pogłosek. Londyn i Paryż wezwały Pragę do umiaru i ugody z mniejszością, a Berlinowi rząd brytyjski wskazał na pilną potrzebę porozumienia. Głosowanie minęło spokojnie, a do 20 czerwca większość powołanych wróciła do domów. Hitler uznał zachowanie sąsiada za zniewagę i 30 maja podpisał wytyczne planu „Grün” z zapowiedzią rozbicia Czechosłowacji w bliskim czasie.",
+   "opisZrodla": "1) [Proveďte Zborov-25!, ČT24, Česká televize, 20 maja 2018](https://ct24.ceskatelevize.cz/clanek/domaci/provedte-zborov-25-ceskoslovenska-armada-dokazala-pres-noc-obsadit-cele-hranice-80743); 2) [Oświadczenie premiera N. Chamberlaina w Izbie Gmin, 23 maja 1938 r., Hansard, t. 336, kol. 824-826](https://api.parliament.uk/historic-hansard/commons/1938/may/23/prime-minister-s-statement); 3) [Telegram ambasadora USA w Berlinie H. Wilsona, 21 maja 1938 r., Foreign Relations of the United States 1938, t. I, dok. 508, Departament Stanu USA](https://history.state.gov/historicaldocuments/frus1938v01/d508). Pomocniczo: [M. Adamec, praca o częściowej mobilizacji Czechosłowacji w maju 1938 r., Uniwersytet Zachodnioczeski, Pilzno 2015](https://otik.zcu.cz/bitstream/11025/19411/1/Priciny%2c%20prubeh%20a%20dusledky%20castecne%20mobilizace%20Ceskoslovenska%20v%20kvetnu%201938.pdf). Pomocniczo: [Wytyczne „Grün” z 30 maja 1938 r. w stenogramie procesu norymberskiego, t. 3](https://phdn.org/archives/holocaust-history.org/works/imt/imtnew/03/htm/t048.htm). Pomocniczo: [Events Leading Up to World War II, Biblioteka Kongresu, Waszyngton 1944, rok 1938](https://www.ibiblio.org/pha/events/1938.html).",
+   "opisUwagi": "Historycy spierają się, czy niemieckie wojska rzeczywiście szykowały się wtedy do ataku. Meldunki agenta A-54 zawierały obok prawdziwych także zmyślone informacje."
+  },
+  {
+   "id": "w1-3-4",
+   "typ": "znacznik",
+   "nr": "1.3.4",
+   "nazwa": "Konferencja w Évian o uchodźcach",
+   "data": "6–15 lipca 1938 r.",
+   "lat": 46.4,
+   "lng": 6.59,
+   "symbol": "odrzucenie",
+   "kolor": "#ffab40",
+   "panstwa": [
+    "Niemcy",
+    "Stany Zjednoczone",
+    "Austria",
+    "Wielka Brytania",
+    "Francja"
+   ],
+   "opis": "Od 6 do 15 lipca 1938 r. delegaci 32 państw obradowali w Évian-les-Bains we Francji nad losem uchodźców z Niemiec i Austrii. Do 1938 r. III Rzeszę opuściło około 150 tys. Żydów, a po przyłączeniu Austrii pod jej władzą znalazło się 185 tys. kolejnych. Spotkanie zwołał prezydent USA Franklin D. Roosevelt, lecz zamiast ministra wysłał przedsiębiorcę Myrona C. Taylora. Większość przemawiających wyrażała współczucie i zarazem tłumaczyła, dlaczego nie może przyjąć więcej ludzi. Stany Zjednoczone nie podniosły rocznego limitu 27 370 osób z Niemiec i Austrii. Lord Winterton oświadczył, że Wielka Brytania nie jest krajem imigracji, a Australijczyk Thomas W. White zauważył, że w jego państwie problem rasowy nie istnieje. Jedynie Dominikana zadeklarowała przyjęcie do 100 tys. uchodźców, z których na miejsce dotarło kilkuset. 14 lipca uchwalono utworzenie Międzyrządowego Komitetu do spraw Uchodźców, który miał negocjować z Berlinem i zebrać się 3 sierpnia w Londynie. Rząd niemiecki wytknął państwom, które go krytykowały, że same nie otwierają granic. Fiasko obrad zamknęło wielu prześladowanym drogę ucieczki na kilka miesięcy przed pogromem listopadowym.",
+   "opisZrodla": "1) [The Evian Conference, Holocaust Encyclopedia, United States Holocaust Memorial Museum, Waszyngton](https://encyclopedia.ushmm.org/content/en/article/the-evian-conference); 2) [I. Wall, Look back and learn: The Evian Conference, 1938, The New Humanitarian, 18 listopada 2015](https://www.thenewhumanitarian.org/analysis/2015/11/18/look-back-and-learn-evian-conference-1938); 3) [80 years ago: An international conference to discuss Jewish refugees ends in failure, USC Shoah Foundation, 29 czerwca 2018](https://sfi.usc.edu/node/22491). Pomocniczo: [Uchwały konferencji w Évian, 14 lipca 1938 r., Yad Vashem](https://yadvashem.org/docs/evian-conference-decisions.html).",
+   "opisUwagi": "I. Wall podaje, że na Karaiby dotarło około 800 uchodźców przyjętych przez Dominikanę."
+  },
+  {
+   "id": "w1-3-5",
+   "typ": "znacznik",
+   "nr": "1.3.5",
+   "nazwa": "Chamberlain w Berchtesgaden i Godesbergu",
+   "data": "15 i 22–24 września 1938 r.",
+   "lat": 47.63,
+   "lng": 13,
+   "symbol": "rozmowy",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Niemcy",
+    "Wielka Brytania"
+   ],
+   "opis": "15 września 1938 r. premier Wielkiej Brytanii Neville Chamberlain poleciał do Berchtesgaden, a od 22 do 24 września drugi raz rozmawiał z Adolfem Hitlerem w Bad Godesbergu. Kanclerz III Rzeszy groził wojną, jeśli Niemcy nie dostaną zamieszkanego głównie przez ludność niemieckojęzyczną Kraju Sudetów. Na pierwszym spotkaniu, tylko w obecności tłumacza, zażądał prawa Niemców sudeckich do samostanowienia i oświadczył, że woli ryzyko wojny światowej niż czekanie. Chamberlain obiecał naradzić się z gabinetem, a Hitler zgodził się wstrzymać do tego czasu działania zbrojne. 18 września Londyn i Paryż uznały, że okręgi z przewagą Niemców trzeba przekazać Rzeszy, a trzy dni później ustąpiła pod naciskiem Praga. W Godesbergu gospodarz odrzucił jednak przywiezione warunki jako zbyt powolne. Domagał się wycofania Czechów i wejścia wojsk niemieckich do 1 października na ziemie, gdzie Niemcy stanowili ponad połowę mieszkańców, a w listopadzie głosowania ludności. Żądania spisano w memorandum z mapą, które przekazano premierowi przed jego powrotem do Londynu. Czechosłowacja ogłosiła mobilizację 23 września, a dwa dni później jej poseł Jan Masaryk nazwał propozycję całkowicie nie do przyjęcia. Brytyjska flota zaczęła mobilizację, a wojnę zażegnano dopiero zwołaniem konferencji w Monachium.",
+   "opisZrodla": "1) [Oświadczenie premiera N. Chamberlaina w Izbie Gmin, 28 września 1938 r., Hansard](https://hansard.parliament.uk/html/Commons/1938-09-28/CommonsChamber); 2) [Neville Chamberlain Meets with Hitler at Berchtesgaden, Holocaust Encyclopedia, United States Holocaust Memorial Museum, Waszyngton](https://encyclopedia.ushmm.org/content/en/timeline-event/holocaust/1933-1938/neville-chamberlain-meets-with-hitler-at-berchtesgaden); 3) [Telegram ambasadora USA w Berlinie H. Wilsona, 25 września 1938 r., Foreign Relations of the United States 1938, t. I, dok. 629, Departament Stanu USA](https://history.state.gov/historicaldocuments/frus1938v01/d629). Pomocniczo: [Munich Timeline, „Finest Hour”, nr 162, International Churchill Society](https://winstonchurchill.org/publications/finest-hour/finest-hour-162/munich-timeline/). Pomocniczo: [Events Leading Up to World War II, Biblioteka Kongresu, Waszyngton 1944, rok 1938](https://www.ibiblio.org/pha/events/1938.html).",
+   "opisUwagi": "Termin głosowania w memorandum źródła podają jako 25 lub 26 listopada, a N. Chamberlain w Izbie Gmin mówił ogólnie o listopadzie."
+  },
+  {
+   "id": "w1-1-2",
+   "typ": "znacznik",
+   "nr": "1.1.2",
+   "nazwa": "Układ monachijski",
+   "data": "29–30 września 1938 r.",
+   "lat": 48.146,
+   "lng": 11.568,
+   "symbol": "stol",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Niemcy",
+    "Włochy",
+    "Wielka Brytania",
+    "Francja",
+    "Czechosłowacja"
+   ],
+   "opis": "W nocy z 29 na 30 września 1938 r. przywódcy Niemiec, Wielkiej Brytanii, Francji i Włoch zgodzili się w Monachium na oddanie III Rzeszy pogranicznych ziem Czechosłowacji. Spotkanie zwołano w ostatniej chwili z inicjatywy brytyjskiej i za pośrednictwem włoskim, gdy Niemcy szykowały się do ataku. Układ podpisali kanclerz Adolf Hitler, premierzy Neville Chamberlain i Édouard Daladier oraz szef rządu Włoch Benito Mussolini, a przedstawicieli Pragi nie dopuszczono do obrad. Kraj Sudetów miał zostać opuszczony od 1 do 10 października, bez niszczenia urządzeń. O ostatecznej granicy i ewentualnych plebiscytach miała rozstrzygnąć komisja złożona z niemieckiego sekretarza stanu, ambasadorów trzech mocarstw i przedstawiciela Pragi. Mieszkańcom dano pół roku na wybór miejsca zamieszkania. Londyn i Paryż obiecały poręczyć nowe granice, a Berlin i Rzym uzależniły to od rozwiązania sprawy mniejszości polskiej i węgierskiej. Rząd czechosłowacki, opuszczony przez Francję mimo sojuszu, przyjął warunki 30 września. Państwo utraciło około 22,5 tys. km² z blisko 3 mln Niemców, 690 tys. Czechów i umocnieniami na granicy z Rzeszą. Chamberlain mówił o „pokoju z honorem”, lecz pół roku później Hitler złamał porozumienie, a słowo „Monachium” stało się symbolem ustępstw wobec agresora.",
+   "opisZrodla": "1) [The French Yellow Book, cz. 1, dokumenty nr 12-16 (tekst układu), Ministerstwo Spraw Zagranicznych Francji, 1939](https://www.ibiblio.org/pha/fyb/part_1.html); 2) [W. Harrigan, L. A. Miller, Munich Conference, EBSCO Research Starters, 2021](https://www.ebsco.com/research-starters/history/munich-conference); 3) [Münchener Abkommen, Bundeszentrale für politische Bildung](https://www.bpb.de/politik/hintergrund-aktuell/276472/muenchener-abkommen). Pomocniczo: [A. Adam, C. Prinz, Die Besetzung des Sudetengebietes 1938, LeMO, Deutsches Historisches Museum, 2025](https://www.dhm.de/lemo/kapitel/ns-regime/aussenpolitik/besetzung-des-sudetengebietes-1938).",
+   "opisUwagi": "Układ nosi datę 29 września, a podpisano go po północy, 30 września."
+  },
+  {
+   "id": "w1-1-2a",
+   "typ": "ruch",
+   "nr": "1.1.2a",
+   "nazwa": "Wehrmacht → Kraj Sudetów",
+   "data": "1–10 października 1938 r.",
+   "pkt": [
+    [
+     48.75,
+     13.6
+    ],
+    [
+     48.85,
+     14.2
+    ]
+   ],
+   "kolor": "#ffd600",
+   "rodzajRuchu": "wkroczenie",
+   "grubosc": 4,
+   "panstwa": [
+    "Niemcy",
+    "Czechosłowacja",
+    "Austria"
+   ],
+   "opis": "Od 1 do 10 października 1938 r. niemiecki Wehrmacht zajął odebrany Czechosłowacji Kraj Sudetów. Marsz odbywał się według harmonogramu z Monachium, który dzielił obszar wzdłuż granic Rzeszy i dawnej Austrii na strefy obsadzane kolejno, a ostatnią wyznaczała komisja międzynarodowa. Jako pierwsze weszły 1 października oddziały gen. Wilhelma von Leeba, dowódcy specjalnie utworzonej grupy armii. W działaniach brało udział pięć dowództw szczebla armii, którym podlegały między innymi 1., 2. i 3. Dywizja Pancerna oraz pułki SS. 3 października Adolf Hitler przekroczył dawną granicę i przyjechał do Egeru (dziś Cheb). Większość miejscowych Niemców witała żołnierzy z entuzjazmem, a armia czechosłowacka wycofywała się bez walki i oddawała umocnienia nietknięte. 7 października komisja obradująca bez przedstawicieli Pragi wytyczyła przebieg granicy, a trzy dni później obsadzono ostatnią strefę. W ślad za wojskiem szły grupy operacyjne Gestapo, które z pomocą Sudetendeutsches Freikorps aresztowały tysiące osób. Swoje domy opuściło około 400 tys. Czechów, a niemieccy przeciwnicy Hitlera i Żydzi tylko częściowo zdołali uciec w głąb kraju. Północną część ziem przekształcono w okręg Rzeszy pod zarządem Konrada Henleina, a resztę dołączono do sąsiednich okręgów.",
+   "opisZrodla": "1) [A. Adam, C. Prinz, Die Besetzung des Sudetengebietes 1938, LeMO, Deutsches Historisches Museum, 2025](https://www.dhm.de/lemo/kapitel/ns-regime/aussenpolitik/besetzung-des-sudetengebietes-1938); 2) [Die Zerschlagung der Tschechoslowakei 1938 bis 1939 in den Quellen der Wehrmacht und SS-Verfügungstruppe, Bundesarchiv](https://www.bundesarchiv.de/im-archiv-recherchieren/archivgut-recherchieren/nach-themen/die-zerschlagung-der-tschechoslowakei-1938-bis-1939-in-den-quellen-der-wehrmacht-und-ss-verfuegungstruppe/); 3) [R. M. Kennedy, The German Campaign in Poland (1939), Department of the Army, Waszyngton 1956, s. 4](https://www.ibiblio.org/hyperwar/USA/DAP-Poland/Campaign-I.html). Pomocniczo: [The French Yellow Book, cz. 1, dokument nr 12, 1939](https://www.ibiblio.org/pha/fyb/part_1.html)."
+  },
+  {
+   "id": "w1-1-2a-2",
+   "typ": "ruch",
+   "nr": "1.1.2a",
+   "nazwa": "Wehrmacht → Kraj Sudetów",
+   "data": "1–10 października 1938 r.",
+   "pkt": [
+    [
+     50.85,
+     14.7
+    ],
+    [
+     50.67,
+     14.03
+    ]
+   ],
+   "kolor": "#ffd600",
+   "rodzajRuchu": "wkroczenie",
+   "grubosc": 4,
+   "panstwa": [
+    "Niemcy",
+    "Czechosłowacja",
+    "Austria"
+   ],
+   "opis": "Od 1 do 10 października 1938 r. niemiecki Wehrmacht zajął odebrany Czechosłowacji Kraj Sudetów. Marsz odbywał się według harmonogramu z Monachium, który dzielił obszar wzdłuż granic Rzeszy i dawnej Austrii na strefy obsadzane kolejno, a ostatnią wyznaczała komisja międzynarodowa. Jako pierwsze weszły 1 października oddziały gen. Wilhelma von Leeba, dowódcy specjalnie utworzonej grupy armii. W działaniach brało udział pięć dowództw szczebla armii, którym podlegały między innymi 1., 2. i 3. Dywizja Pancerna oraz pułki SS. 3 października Adolf Hitler przekroczył dawną granicę i przyjechał do Egeru (dziś Cheb). Większość miejscowych Niemców witała żołnierzy z entuzjazmem, a armia czechosłowacka wycofywała się bez walki i oddawała umocnienia nietknięte. 7 października komisja obradująca bez przedstawicieli Pragi wytyczyła przebieg granicy, a trzy dni później obsadzono ostatnią strefę. W ślad za wojskiem szły grupy operacyjne Gestapo, które z pomocą Sudetendeutsches Freikorps aresztowały tysiące osób. Swoje domy opuściło około 400 tys. Czechów, a niemieccy przeciwnicy Hitlera i Żydzi tylko częściowo zdołali uciec w głąb kraju. Północną część ziem przekształcono w okręg Rzeszy pod zarządem Konrada Henleina, a resztę dołączono do sąsiednich okręgów.",
+   "opisZrodla": "1) [A. Adam, C. Prinz, Die Besetzung des Sudetengebietes 1938, LeMO, Deutsches Historisches Museum, 2025](https://www.dhm.de/lemo/kapitel/ns-regime/aussenpolitik/besetzung-des-sudetengebietes-1938); 2) [Die Zerschlagung der Tschechoslowakei 1938 bis 1939 in den Quellen der Wehrmacht und SS-Verfügungstruppe, Bundesarchiv](https://www.bundesarchiv.de/im-archiv-recherchieren/archivgut-recherchieren/nach-themen/die-zerschlagung-der-tschechoslowakei-1938-bis-1939-in-den-quellen-der-wehrmacht-und-ss-verfuegungstruppe/); 3) [R. M. Kennedy, The German Campaign in Poland (1939), Department of the Army, Waszyngton 1956, s. 4](https://www.ibiblio.org/hyperwar/USA/DAP-Poland/Campaign-I.html). Pomocniczo: [The French Yellow Book, cz. 1, dokument nr 12, 1939](https://www.ibiblio.org/pha/fyb/part_1.html)."
+  },
+  {
+   "id": "w1-1-2a-3",
+   "typ": "ruch",
+   "nr": "1.1.2a",
+   "nazwa": "Wehrmacht → Kraj Sudetów",
+   "data": "1–10 października 1938 r.",
+   "pkt": [
+    [
+     50.18,
+     12.2
+    ],
+    [
+     50.23,
+     12.87
+    ]
+   ],
+   "kolor": "#ffd600",
+   "rodzajRuchu": "wkroczenie",
+   "grubosc": 4,
+   "panstwa": [
+    "Niemcy",
+    "Czechosłowacja",
+    "Austria"
+   ],
+   "opis": "Od 1 do 10 października 1938 r. niemiecki Wehrmacht zajął odebrany Czechosłowacji Kraj Sudetów. Marsz odbywał się według harmonogramu z Monachium, który dzielił obszar wzdłuż granic Rzeszy i dawnej Austrii na strefy obsadzane kolejno, a ostatnią wyznaczała komisja międzynarodowa. Jako pierwsze weszły 1 października oddziały gen. Wilhelma von Leeba, dowódcy specjalnie utworzonej grupy armii. W działaniach brało udział pięć dowództw szczebla armii, którym podlegały między innymi 1., 2. i 3. Dywizja Pancerna oraz pułki SS. 3 października Adolf Hitler przekroczył dawną granicę i przyjechał do Egeru (dziś Cheb). Większość miejscowych Niemców witała żołnierzy z entuzjazmem, a armia czechosłowacka wycofywała się bez walki i oddawała umocnienia nietknięte. 7 października komisja obradująca bez przedstawicieli Pragi wytyczyła przebieg granicy, a trzy dni później obsadzono ostatnią strefę. W ślad za wojskiem szły grupy operacyjne Gestapo, które z pomocą Sudetendeutsches Freikorps aresztowały tysiące osób. Swoje domy opuściło około 400 tys. Czechów, a niemieccy przeciwnicy Hitlera i Żydzi tylko częściowo zdołali uciec w głąb kraju. Północną część ziem przekształcono w okręg Rzeszy pod zarządem Konrada Henleina, a resztę dołączono do sąsiednich okręgów.",
+   "opisZrodla": "1) [A. Adam, C. Prinz, Die Besetzung des Sudetengebietes 1938, LeMO, Deutsches Historisches Museum, 2025](https://www.dhm.de/lemo/kapitel/ns-regime/aussenpolitik/besetzung-des-sudetengebietes-1938); 2) [Die Zerschlagung der Tschechoslowakei 1938 bis 1939 in den Quellen der Wehrmacht und SS-Verfügungstruppe, Bundesarchiv](https://www.bundesarchiv.de/im-archiv-recherchieren/archivgut-recherchieren/nach-themen/die-zerschlagung-der-tschechoslowakei-1938-bis-1939-in-den-quellen-der-wehrmacht-und-ss-verfuegungstruppe/); 3) [R. M. Kennedy, The German Campaign in Poland (1939), Department of the Army, Waszyngton 1956, s. 4](https://www.ibiblio.org/hyperwar/USA/DAP-Poland/Campaign-I.html). Pomocniczo: [The French Yellow Book, cz. 1, dokument nr 12, 1939](https://www.ibiblio.org/pha/fyb/part_1.html)."
+  },
+  {
+   "id": "w1-1-2b",
+   "typ": "ruch",
+   "nr": "1.1.2b",
+   "nazwa": "Wojsko Polskie → Zaolzie",
+   "data": "2–11 października 1938 r.",
+   "pkt": [
+    [
+     49.75,
+     18.63
+    ],
+    [
+     49.68,
+     18.67
+    ],
+    [
+     49.58,
+     18.75
+    ]
+   ],
+   "kolor": "#ffffff",
+   "rodzajRuchu": "wkroczenie",
+   "grubosc": 4,
+   "panstwa": [
+    "Polska",
+    "Czechosłowacja",
+    "Niemcy"
+   ],
+   "opis": "Od 2 do 11 października 1938 r. Wojsko Polskie zajęło Zaolzie, czyli część Śląska Cieszyńskiego, która od 1920 r. należała do Czechosłowacji. Polska nie uczestniczyła w konferencji monachijskiej, lecz 30 września wysłała do Pragi własne ultimatum z terminem 24 godzin. Żądała opuszczenia wskazanego obszaru w ciągu doby, a pozostałych gmin dwóch powiatów w dziesięć dni. Rząd czechosłowacki, osamotniony po ustępstwach wobec Niemiec, 1 października przyjął te warunki. Wkroczyła Samodzielna Grupa Operacyjna „Śląsk” gen. Władysława Bortnowskiego, licząca około 36 tys. żołnierzy. 2 października oddziały weszły do Czeskiego Cieszyna, 4 października dotarły wzdłuż Olzy do Mostów koło Jabłonkowa, a 8 października do Frysztatu. Do Bogumina wysłano wcześniej jednostki pancerne, aby wyprzedzić Niemców. Przyłączono około 870 km² z hutą w Trzyńcu, kopalniami i mniej więcej 217 tys. mieszkańców, których skład narodowy obie strony podawały odmiennie. Zamknięto czeskie szkoły, a około 35 tys. Czechów wyjechało dobrowolnie lub pod przymusem. Wiele rządów i gazet na Zachodzie uznało ten krok za współdziałanie z Niemcami, co pogorszyło stosunki Polski z Francją.",
+   "opisZrodla": "1) [J. Januszewska-Jurkiewicz, K. Nowak, Zaolzie w granicach województwa śląskiego, w: Województwo śląskie (1922-1939), Uniwersytet Śląski, 1996, s. 196-211](https://rebus.us.edu.pl/bitstream/20.500.12128/10712/1/Januszewska_Jurkiewicz_Nowak_Zaolzie_w_granicach_wojewodztwa_slaskiego.pdf); 2) [M. Błachut, Territorial Disputes between Poland and Czechoslovakia 1938-1945, „Kultura Bezpieczeństwa” 38, 2020, s. 9-17](https://bibliotekanauki.pl/articles/1933787.pdf); 3) L. Wyszczelski, Warszawa 1939, seria Historyczne Bitwy, Bellona, s. 20-21. Pomocniczo: [T. Szczerbicki, 85 lat temu rząd Polski zażądał od Czechosłowacji zwrotu Zaolzia, dzieje.pl/PAP, 2023](https://dzieje.pl/wiadomosci/85-lat-temu-rzad-polski-zazadal-od-czechoslowacji-zwrotu-zaolzia). Pomocniczo: [R. M. Kennedy, The German Campaign in Poland (1939), 1956, s. 4](https://www.ibiblio.org/hyperwar/USA/DAP-Poland/Campaign-I.html).",
+   "opisUwagi": "Dane czeskie mówiły o 120 tys. Czechów i 76 tys. Polaków, a polskie z 1939 r. o 200 tys. Polaków i 10 tys. Czechów; autorzy opracowania uznają oba zestawy za mało wiarygodne. Obszar podawany jest jako 862 lub 869 km²."
+  },
+  {
+   "id": "w1-3-6",
+   "typ": "znacznik",
+   "nr": "1.3.6",
+   "nazwa": "Niemcy żądają Gdańska i drogi przez Pomorze",
+   "data": "24 października 1938 r.",
+   "lat": 47.63,
+   "lng": 13,
+   "symbol": "telegram",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Niemcy",
+    "Polska",
+    "Czechosłowacja"
+   ],
+   "opis": "24 października 1938 r. minister spraw zagranicznych III Rzeszy Joachim von Ribbentrop przedstawił ambasadorowi Polski w Berlinie Józefowi Lipskiemu żądanie powrotu Gdańska do Niemiec. Doszło do tego niespełna miesiąc po układzie monachijskim, gdy sprawa Czechosłowacji wydawała się tymczasem załatwiona. Ośmiopunktowy program obejmował też eksterytorialną drogę i linię kolejową do Prus Wschodnich przez polskie Pomorze. W zamian Warszawa miała otrzymać własną drogę, kolej i wolny port w Gdańsku, wzajemne poręczenie granic oraz przedłużenie deklaracji z 1934 r. o 10-25 lat. Rozmówca określił propozycję jako usunięcie wszystkich źródeł tarć między obu krajami. Polska odrzuciła ofertę, a gdy w grudniu Ribbentrop ją ponowił, minister Józef Beck nadal zachowywał rozmowy w tajemnicy przed sojusznikami. Na początku stycznia 1939 r. te same oczekiwania powtórzył Beckowi sam Adolf Hitler, a po powrocie ministra narada u prezydenta Ignacego Mościckiego zaleciła stanowczość, ale bez prowokowania sąsiada. Podczas wizyty Ribbentropa w Warszawie pod koniec stycznia Beck prosił go, by mówiąc o autostradzie, zapomniał o słowie „eksterytorialność”. Ambasador Francji Léon Noël zanotował w lutym, że Polacy nie zgodzą się na „korytarz przez korytarz” i chcą jedynie uprościć przejazd. Żądania z października 1938 r. stały się osią sporu, który Niemcy wykorzystały do uzasadnienia wojny.",
+   "opisZrodla": "1) L. Wyszczelski, Warszawa 1939, seria Historyczne Bitwy, Bellona, s. 22; 2) [R. M. Kennedy, The German Campaign in Poland (1939), Department of the Army, Waszyngton 1956, s. 5](https://www.ibiblio.org/hyperwar/USA/DAP-Poland/Campaign-I.html); 3) [The French Yellow Book, cz. 3, dokumenty nr 37 i 43, Ministerstwo Spraw Zagranicznych Francji, 1939](https://www.ibiblio.org/pha/fyb/part_3.html). Pomocniczo: [Events Leading Up to World War II, Biblioteka Kongresu, Waszyngton 1944, rok 1938 (według niemieckiej Białej Księgi)](https://www.ibiblio.org/pha/events/1938.html).",
+   "opisUwagi": "Rozmowę Hitlera z Beckiem L. Wyszczelski datuje na 4 stycznia, a francuska Żółta Księga na 5 stycznia 1939 r."
+  },
+  {
+   "id": "w1-3-7",
+   "typ": "znacznik",
+   "nr": "1.3.7",
+   "nazwa": "Wydalenie polskich Żydów z Niemiec",
+   "data": "28–29 października 1938 r.",
+   "lat": 52.34,
+   "lng": 15.93,
+   "symbol": "uchodzstwo",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Niemcy",
+    "Polska"
+   ],
+   "opis": "28 i 29 października 1938 r. władze III Rzeszy aresztowały i wywiozły na granicę około 17 tys. Żydów z polskim obywatelstwem. Akcję poprzedziły polskie przepisy, które pozbawiały ważności paszporty osób od dawna mieszkających za granicą, jeśli nie potwierdziły ich do 29 października. 26 października Berlin zażądał ich cofnięcia, a szef policji bezpieczeństwa Reinhard Heydrich, upoważniony przez szefa SS Heinricha Himmlera, nakazał wydalenie. Policja, wspierana miejscami przez SS i SA, zabierała ludzi z domów i odprowadzała na dworce. Byli to często mieszkańcy osiadli w Niemczech od lat, którym pozwolono zabrać najwyżej dziesięć marek. Pociągi jechały głównie do Zbąszynia, a także do Chojnic i Bytomia, skąd ludzi pędzono pieszo przez granicę. Polscy strażnicy początkowo ich zatrzymywali, po czym około 8 tys. osób utknęło w Zbąszyniu, w koszarach, stajniach i młynie. Pomagali im mieszkańcy, komitety żydowskie oraz amerykański Joint, a wśród organizatorów był Emanuel Ringelblum. Porozumienie z 24 stycznia 1939 r. pozwoliło sprowadzić rodziny i zlikwidować majątek, a obóz zamknięto tuż przed wybuchem wojny. Syn jednej z wydalonych rodzin, Herschel Grynszpan, postrzelił 7 listopada w Paryżu niemieckiego dyplomatę, co stało się pretekstem do pogromu.",
+   "opisZrodla": "1) [S. Pietrzykowski, Polenaktion, czyli deportacja Żydów pochodzenia polskiego z Niemiec do Polski, Instytut Pamięci Narodowej, 2020](https://ipn.gov.pl/pl/historia-z-ipn/120920,Szymon-Pietrzykowski-Polenaktion-czyli-deportacja-Zydow-pochodzenia-polskiego-z-.html); 2) [Zbąszyń, The YIVO Encyclopedia of Jews in Eastern Europe, YIVO Institute for Jewish Research, Nowy Jork](https://encyclopedia.yivo.org/article.aspx/Zbaszyn); 3) [Polenaktion, Jüdisches Museum Berlin](https://www.jmberlin.de/en/node/5827). Pomocniczo: [J. Rahmsdorf, Die erste „Polenaktion” am 28. und 29. Oktober 1938, Villa ten Hompel, Münster](https://www.stadt-muenster.de/villa-ten-hompel/die-erste-polenaktion-am-28-und-29-oktober-1938).",
+   "opisUwagi": "Liczbę przybyłych do Zbąszynia podaje się od około 6 tys. (S. Pietrzykowski) do 8-9 tys. (YIVO). Pierwsze aresztowania IPN i YIVO datują na 27 października."
+  },
+  {
+   "id": "w1-1-3",
+   "typ": "znacznik",
+   "nr": "1.1.3",
+   "nazwa": "Pierwszy arbitraż wiedeński (południowa Słowacja dla Węgier)",
+   "data": "2 listopada 1938 r.",
+   "lat": 48.191,
+   "lng": 16.38,
+   "symbol": "podzial",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Węgry",
+    "Słowacja",
+    "Czechosłowacja",
+    "Niemcy",
+    "Włochy"
+   ],
+   "opis": "2 listopada 1938 r. w wiedeńskim pałacu Belweder ministrowie spraw zagranicznych Niemiec i Włoch przyznali Węgrom południowe pogranicze Słowacji i Rusi Zakarpackiej. Rozstrzygnięcie wynikało z ustaleń monachijskich, które nakazywały uregulować sprawę mniejszości węgierskiej w Czechosłowacji. Bezpośrednie rokowania w Komárnie, prowadzone od 9 do 13 października przez węgierskiego ministra spraw zagranicznych Kálmána Kányę i słowackiego premiera Jozefa Tisę, zakończyły się niepowodzeniem. O nowej granicy zadecydowali Joachim von Ribbentrop i Galeazzo Ciano, a Wielka Brytania i Francja nie brały w tym udziału. Węgry uzyskały niecałe 12 tys. km², w tym Koszyce, Użhorod i Mukaczewo, natomiast Bratysława pozostała przy Słowacji. Od 5 do 10 listopada tereny te obsadziło węgierskie wojsko, a 11 listopada do Koszyc uroczyście wjechał regent Miklós Horthy. Według danych węgierskich spośród 896 tys. mieszkańców 86 procent stanowili Węgrzy, według spisu czechosłowackiego z 1930 r. było ich ponad pół miliona. Zamykano słowackie szkoły, a do połowy grudnia wyjechało lub zostało wypędzonych około 50 tys. ludzi. Rząd w Budapeszcie nie otrzymał jednak całej Rusi Zakarpackiej ani wspólnej granicy z Polską, o którą zabiegał. Granica obowiązywała do 1945 r., gdy zajęte tereny wróciły do Czechosłowacji.",
+   "opisZrodla": "1) [The First Vienna Award, Ústav pamäti národa (Instytut Pamięci Narodu), Bratysława](https://www.upn.gov.sk/data/files/11-2016-EN-1-w-award.pdf); 2) [L. Szarka, Ethnic revision, great power games and national expansion, „Rubicon”, Budapeszt, 2025](https://rubicon.hu/en/cikkek/ethnic-revision-great-power-games-and-national-expansion-the-first-vienna-award-and-the-return-of-upper-hungary); 3) [S. Panthöfer, A. Scriba, Wiener Schiedssprüche von 1938 und 1940, LeMO, Deutsches Historisches Museum, 2015](https://www.dhm.de/lemo/kapitel/ns-regime/aussenpolitik/wiener-schiedssprueche-von-1938-und-1940.html). Pomocniczo: M. Sowa, Budapeszt 1944-1945, seria Historyczne Bitwy, Bellona, Warszawa 2002, s. 8.",
+   "opisUwagi": "Źródło słowackie podaje 10 390 km² i 854 tys. mieszkańców (sama Słowacja), węgierskie 11 927 km² i 896 tys., a niemieckie około 12 tys. km² i nieco ponad milion."
+  },
+  {
+   "id": "w1-3-8",
+   "typ": "znacznik",
+   "nr": "1.3.8",
+   "nazwa": "Noc kryształowa",
+   "data": "9–10 listopada 1938 r.",
+   "lat": 52.505,
+   "lng": 13.327,
+   "symbol": "masakra",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Niemcy",
+    "Austria"
+   ],
+   "opis": "W nocy z 9 na 10 listopada 1938 r. w całej III Rzeszy, także w przyłączonej Austrii, przeprowadzono pogrom ludności żydowskiej. Za pretekst posłużyła śmierć niemieckiego dyplomaty Ernsta vom Ratha, postrzelonego dwa dni wcześniej w Paryżu przez siedemnastoletniego Herschela Grynszpana. Wieczorem 9 listopada minister propagandy Joseph Goebbels w przemówieniu do przywódców partii zebranych w Monachium dał znak do ataków, przedstawianych potem jako „gniew ludu”. O 1.20 szef policji bezpieczeństwa Reinhard Heydrich rozesłał wytyczne, a policja i straż miały interweniować tylko w obronie niemieckiego życia i mienia. Członkowie SA i SS podpalali synagogi, plądrowali sklepy i mieszkania oraz napadali na ich właścicieli. Zniszczono ponad 1400 domów modlitwy i około 7500 sklepów. Do obozów koncentracyjnych Dachau, Buchenwald i Sachsenhausen wywieziono od 26 tys. do 30 tys. mężczyzn, których zwalniano głównie pod warunkiem emigracji. 12 listopada Hermann Göring ogłosił „pokutę” w wysokości miliarda marek i przejęcie przez państwo odszkodowań z ubezpieczeń. Reżim podał liczbę 91 zabitych, a nowsze badania oceniają ją na kilkaset do ponad 1500 łącznie ze zmarłymi po pogromie. Stany Zjednoczone wezwały do kraju ambasadora, a około 200 tys. Żydów opuściło Rzeszę przed wybuchem wojny.",
+   "opisZrodla": "1) [Kristallnacht, Holocaust Encyclopedia, United States Holocaust Memorial Museum, Waszyngton](https://encyclopedia.ushmm.org/content/en/article/kristallnacht); 2) [9 November 1938/„Kristallnacht”, Jüdisches Museum Berlin](https://www.jmberlin.de/en/node/5859); 3) [Novemberpogrome 1938, Bundeszentrale für politische Bildung, Bonn](https://www.bpb.de/kurz-knapp/hintergrund-aktuell/542301/novemberpogrom-1938/). Pomocniczo: [O. Schweinoch, Der Novemberpogrom 1938, Lebendiges Museum Online, Deutsches Historisches Museum, Berlin 2021](https://www.dhm.de/lemo/kapitel/ns-regime/ausgrenzung-und-verfolgung/novemberpogrom-1938). Pomocniczo: [Events Leading Up to World War II, Biblioteka Kongresu, Waszyngton 1944, rok 1938](https://www.ibiblio.org/pha/events/1938.html).",
+   "opisUwagi": "Jüdisches Museum podaje około 400 zamordowanych lub doprowadzonych do samobójstwa, USHMM setki zabitych, a bpb ponad 1500 ofiar wraz ze skutkami pogromu. W Austrii ataki zaczęły się 10 listopada."
+  },
+  {
+   "id": "w1-3-9",
+   "typ": "ruch",
+   "nr": "1.3.9",
+   "nazwa": "Dzieci żydowskie → Wielka Brytania (Kindertransport)",
+   "data": "grudzień 1938 – wrzesień 1939 r.",
+   "pkt": [
+    [
+     50.08,
+     14.44
+    ],
+    [
+     50.11,
+     8.68
+    ],
+    [
+     51.98,
+     4.13
+    ],
+    [
+     51.94,
+     1.29
+    ],
+    [
+     51.51,
+     -0.12
+    ]
+   ],
+   "kolor": "#ffab40",
+   "rodzajRuchu": "ewakuacja",
+   "grubosc": 4,
+   "panstwa": [
+    "Wielka Brytania",
+    "Niemcy"
+   ],
+   "opis": "Od grudnia 1938 r. do początku września 1939 r. do Wielkiej Brytanii przewieziono blisko 10 tys. dzieci, w większości żydowskich, zagrożonych prześladowaniami w III Rzeszy. Po pogromie listopadowym rząd brytyjski, naciskany przez organizacje żydowskie, zniósł wizy dla osób do 17. roku życia, lecz rodzicom nie pozwolił im towarzyszyć. Akcję prowadził Ruch Opieki nad Dziećmi z Niemiec, a wybierały je instytucje w Berlinie, Wiedniu i Pradze. Pociągi zbierały dzieci w Berlinie, Wiedniu lub Frankfurcie nad Menem i jechały do holenderskiego Hoek van Holland, skąd promy płynęły do Harwich. Część grup wypływała z Hamburga lub Bremy, a niektóre statki kończyły rejs w Southampton. Pierwszy transport, około 200 dzieci z Berlina i Hamburga, przybył do Harwich 2 grudnia, a dziesięć dni później dotarło 500 z Wiednia. Za każde dziecko wymagano gwarancji 50 funtów, a bagaż ograniczono do minimum. Do początku lipca 1939 r. ponad 80 transportów przywiozło około 7750 dzieci, także z Gdańska i obozu w Zbąszyniu. Starszych umieszczano przejściowo w ośrodku wakacyjnym Dovercourt Bay, a potem u rodzin zastępczych. Wybuch wojny przerwał przejazdy, a pociąg z Pragi nie wyruszył, przy czym wiele dzieci nie zobaczyło już rodziców, zamordowanych w Zagładzie.",
+   "opisZrodla": "1) [Kindertransport, 1938-40, Holocaust Encyclopedia, United States Holocaust Memorial Museum, Waszyngton](https://encyclopedia.ushmm.org/content/en/article/kindertransport-1938-40); 2) [M. Bistrovic, Die Kindertransporte 1938-39, blog Deutsches Historisches Museum, Berlin](https://www.dhm.de/blog/?p=2628); 3) [Kindertransport and Refugees, Holocaust Memorial Day Trust, Londyn](https://hmd.org.uk/learn-about-the-holocaust-and-genocides/the-holocaust/kindertransport-refugees/).",
+   "opisUwagi": "M. Bistrovic podaje, że ostatni transport dotarł do Anglii 2 września 1939 r., a USHMM, że 1 września. Jeszcze w maju 1940 r. z Holandii odpłynęła grupa dzieci z Wiednia."
+  },
+  {
+   "id": "w1-3-9-2",
+   "typ": "ruch",
+   "nr": "1.3.9",
+   "nazwa": "Dzieci żydowskie → Wielka Brytania (Kindertransport)",
+   "data": "grudzień 1938 – wrzesień 1939 r.",
+   "pkt": [
+    [
+     52.52,
+     13.4
+    ],
+    [
+     52.3,
+     7
+    ],
+    [
+     52,
+     4.4
+    ]
+   ],
+   "kolor": "#ffab40",
+   "rodzajRuchu": "ewakuacja",
+   "grubosc": 4,
+   "panstwa": [
+    "Wielka Brytania",
+    "Niemcy"
+   ],
+   "opis": "Od grudnia 1938 r. do początku września 1939 r. do Wielkiej Brytanii przewieziono blisko 10 tys. dzieci, w większości żydowskich, zagrożonych prześladowaniami w III Rzeszy. Po pogromie listopadowym rząd brytyjski, naciskany przez organizacje żydowskie, zniósł wizy dla osób do 17. roku życia, lecz rodzicom nie pozwolił im towarzyszyć. Akcję prowadził Ruch Opieki nad Dziećmi z Niemiec, a wybierały je instytucje w Berlinie, Wiedniu i Pradze. Pociągi zbierały dzieci w Berlinie, Wiedniu lub Frankfurcie nad Menem i jechały do holenderskiego Hoek van Holland, skąd promy płynęły do Harwich. Część grup wypływała z Hamburga lub Bremy, a niektóre statki kończyły rejs w Southampton. Pierwszy transport, około 200 dzieci z Berlina i Hamburga, przybył do Harwich 2 grudnia, a dziesięć dni później dotarło 500 z Wiednia. Za każde dziecko wymagano gwarancji 50 funtów, a bagaż ograniczono do minimum. Do początku lipca 1939 r. ponad 80 transportów przywiozło około 7750 dzieci, także z Gdańska i obozu w Zbąszyniu. Starszych umieszczano przejściowo w ośrodku wakacyjnym Dovercourt Bay, a potem u rodzin zastępczych. Wybuch wojny przerwał przejazdy, a pociąg z Pragi nie wyruszył, przy czym wiele dzieci nie zobaczyło już rodziców, zamordowanych w Zagładzie.",
+   "opisZrodla": "1) [Kindertransport, 1938-40, Holocaust Encyclopedia, United States Holocaust Memorial Museum, Waszyngton](https://encyclopedia.ushmm.org/content/en/article/kindertransport-1938-40); 2) [M. Bistrovic, Die Kindertransporte 1938-39, blog Deutsches Historisches Museum, Berlin](https://www.dhm.de/blog/?p=2628); 3) [Kindertransport and Refugees, Holocaust Memorial Day Trust, Londyn](https://hmd.org.uk/learn-about-the-holocaust-and-genocides/the-holocaust/kindertransport-refugees/).",
+   "opisUwagi": "M. Bistrovic podaje, że ostatni transport dotarł do Anglii 2 września 1939 r., a USHMM, że 1 września. Jeszcze w maju 1940 r. z Holandii odpłynęła grupa dzieci z Wiednia."
+  },
+  {
+   "id": "w1-1-4",
+   "typ": "znacznik",
+   "nr": "1.1.4",
+   "nazwa": "Słowacja ogłasza niepodległość",
+   "data": "14 marca 1939 r.",
+   "lat": 48.144,
+   "lng": 17.11,
+   "symbol": "flaga",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Niemcy",
+    "Słowacja",
+    "Polska",
+    "Węgry"
+   ],
+   "opis": "14 marca 1939 r. około południa sejm w Bratysławie jednogłośnie ogłosił niepodległość Słowacji i zerwanie związku z Pragą. Kraj miał autonomię od jesieni 1938 r., a rząd centralny, podejrzewając secesję, 9 i 10 marca zdymisjonował premiera, księdza Jozefa Tisę, i wprowadził wojsko. Nowy premier Karol Sidor odmówił Niemcom natychmiastowego ogłoszenia samodzielności. Tisę zaproszono więc 13 marca do Berlina, gdzie Adolf Hitler zażądał szybkiej decyzji i zapowiedział opiekę nad nowym państwem albo pozostawienie go własnemu losowi. Niemcy ostrzegli go przed wojskami węgierskimi stojącymi na granicy i wręczyli mu gotowy projekt deklaracji. Tiso nie zgodził się ogłosić jej sam i uznał, że zdecydować musi parlament. Posłowie wysłuchali jego sprawozdania, po czym przyjęli ustawę nr 1 z 1939 r., pełniącą rolę tymczasowej konstytucji. Polska i Węgry uznały nowe państwo tego samego dnia, natomiast ambasador Francji Robert Coulondre widział w nim wasala Rzeszy. Umowa ochronna z 23 marca podporządkowała Berlinowi politykę zagraniczną, armię i gospodarkę oraz wydzieliła na zachodzie strefę dla wojsk niemieckich. Rozpad Czechosłowacji stał się dla Hitlera pretekstem do zajęcia Czech, a we wrześniu 1939 r. z terytorium Słowacji zaatakowano Polskę.",
+   "opisZrodla": "1) [ulotka naukowa o powstaniu państwa słowackiego, Ústav pamäti národa, Bratysława](https://www.upn.gov.sk/data/files/upn_letak_vznik-slovenskeho-statu_EN_verzia.pdf); 2) [The French Yellow Book, cz. 3, dokumenty nr 52-66 i 79, Ministerstwo Spraw Zagranicznych Francji, 1939](https://www.ibiblio.org/pha/fyb/part_3.html); 3) [T. McEnchroe, March 15, 1939 - The day Czechoslovakia ceased to exist, Radio Prague International, 2019](https://english.radio.cz/node/8136069). Pomocniczo: [Před 80 lety se zpečetilo nejtemnější období našich dějin, Novinky.cz, 2019](https://www.novinky.cz/clanek/historie-pred-80-lety-se-zpecetilo-nejtemnejsi-obdobi-nasich-dejin-naciste-obsadili-zbytek-ceskoslovenska-40274373)."
+  },
+  {
+   "id": "w1-1-5a",
+   "typ": "ruch",
+   "nr": "1.1.5a",
+   "nazwa": "Wehrmacht → Praga i Brno",
+   "data": "14–17 marca 1939 r.",
+   "pkt": [
+    [
+     49.95,
+     17.9
+    ],
+    [
+     49.83,
+     18.27
+    ],
+    [
+     49.6,
+     17.25
+    ],
+    [
+     49.2,
+     16.61
+    ]
+   ],
+   "kolor": "#ffd600",
+   "rodzajRuchu": "wkroczenie",
+   "grubosc": 4,
+   "panstwa": [
+    "Niemcy",
+    "Czechosłowacja"
+   ],
+   "opis": "Od 14 do 17 marca 1939 r. niemiecki Wehrmacht obsadził Czechy i Morawy, w tym Pragę i Brno. Celem było opanowanie całego kraju, którego los przesądzono w nocy z 14 na 15 marca w Berlinie. Działały dwa dowództwa grup armii, 3. i 5., przekształcone w 8. i 14. Armię, a do Pragi maszerowały oddziały gen. Johannesa Blaskowitza. Pierwsze kolumny przekroczyły Odrę już 14 marca po południu i bez walki weszły do Morawskiej Ostrawy z jej hutami i kopalniami. Wieczorem w Mistku żołnierze 8. pułku piechoty dowodzeni przez kpt. Karela Pavlíka bronili przez około pół godziny koszar przy fabryce Czajanka, po czym złożyli broń. Główne siły ruszyły 15 marca o szóstej rano i mimo śnieżycy przed południem zajęły praski zamek. Pojazdy pancerne błądziły po ulicach stolicy, a mieszkańcy śpiewali hymn i rzucali śnieżkami. Po południu Niemcy kontrolowali już oba kraje, a kolumny zmotoryzowane weszły także do Brna, które Hitler odwiedził 17 marca. W Mistku stracili od 6 do 18 ludzi, a po stronie czeskiej lekko ranni zostali dwaj żołnierze. Wojsko przejęło czechosłowackie czołgi, które w 1940 r. stanowiły według ČT24 niemal jedną trzecią maszyn użytych przeciw Francji.",
+   "opisZrodla": "1) [Lidé mlčeli. Před 80 lety vjel Hitler triumfálně do Prahy a vyhlásil protektorát, ČT24, Česká televize, 2019](https://ct24.ceskatelevize.cz/domaci/2750645-lide-mlceli-pred-80-lety-vjel-hitler-triumfalne-do-prahy-a-vyhlasil-protektorat); 2) [I. Motýl, Hitler v Praze a Brně, CNN Prima News, 2021](https://cnn.iprima.cz/hitler-v-praze-a-brne-aneb-jak-vudce-nacistu-dohledl-od-sunky-a-piva-na-vznik-protektoratu-21001); 3) [Die Zerschlagung der Tschechoslowakei 1938 bis 1939 in den Quellen der Wehrmacht und SS-Verfügungstruppe, Bundesarchiv](https://www.bundesarchiv.de/im-archiv-recherchieren/archivgut-recherchieren/nach-themen/die-zerschlagung-der-tschechoslowakei-1938-bis-1939-in-den-quellen-der-wehrmacht-und-ss-verfuegungstruppe/). Pomocniczo: [Sníh okupanty nezastavil, polní kuchyně se s hanbou stáhla, TN.cz](https://tn.nova.cz/zpravodajstvi/clanek/127010-snih-okupanty-nezastavil-polni-kuchyne-se-s-hanbou-stahla). Pomocniczo: [K. Bingel, artykuł o okupacji Brna, Brno Daily, 2021](https://brnodaily.com/?p=33929).",
+   "opisUwagi": "Niemieckich strat w Mistku źródła nie ustaliły dokładnie: ČT24 podaje 6-18 ludzi, a TN.cz 18."
+  },
+  {
+   "id": "w1-1-5a-2",
+   "typ": "ruch",
+   "nr": "1.1.5a",
+   "nazwa": "Wehrmacht → Praga i Brno",
+   "data": "14–17 marca 1939 r.",
+   "pkt": [
+    [
+     51.05,
+     13.74
+    ],
+    [
+     50.66,
+     14.04
+    ],
+    [
+     50.09,
+     14.42
+    ]
+   ],
+   "kolor": "#ffd600",
+   "rodzajRuchu": "wkroczenie",
+   "grubosc": 4,
+   "panstwa": [
+    "Niemcy",
+    "Czechosłowacja"
+   ],
+   "opis": "Od 14 do 17 marca 1939 r. niemiecki Wehrmacht obsadził Czechy i Morawy, w tym Pragę i Brno. Celem było opanowanie całego kraju, którego los przesądzono w nocy z 14 na 15 marca w Berlinie. Działały dwa dowództwa grup armii, 3. i 5., przekształcone w 8. i 14. Armię, a do Pragi maszerowały oddziały gen. Johannesa Blaskowitza. Pierwsze kolumny przekroczyły Odrę już 14 marca po południu i bez walki weszły do Morawskiej Ostrawy z jej hutami i kopalniami. Wieczorem w Mistku żołnierze 8. pułku piechoty dowodzeni przez kpt. Karela Pavlíka bronili przez około pół godziny koszar przy fabryce Czajanka, po czym złożyli broń. Główne siły ruszyły 15 marca o szóstej rano i mimo śnieżycy przed południem zajęły praski zamek. Pojazdy pancerne błądziły po ulicach stolicy, a mieszkańcy śpiewali hymn i rzucali śnieżkami. Po południu Niemcy kontrolowali już oba kraje, a kolumny zmotoryzowane weszły także do Brna, które Hitler odwiedził 17 marca. W Mistku stracili od 6 do 18 ludzi, a po stronie czeskiej lekko ranni zostali dwaj żołnierze. Wojsko przejęło czechosłowackie czołgi, które w 1940 r. stanowiły według ČT24 niemal jedną trzecią maszyn użytych przeciw Francji.",
+   "opisZrodla": "1) [Lidé mlčeli. Před 80 lety vjel Hitler triumfálně do Prahy a vyhlásil protektorát, ČT24, Česká televize, 2019](https://ct24.ceskatelevize.cz/domaci/2750645-lide-mlceli-pred-80-lety-vjel-hitler-triumfalne-do-prahy-a-vyhlasil-protektorat); 2) [I. Motýl, Hitler v Praze a Brně, CNN Prima News, 2021](https://cnn.iprima.cz/hitler-v-praze-a-brne-aneb-jak-vudce-nacistu-dohledl-od-sunky-a-piva-na-vznik-protektoratu-21001); 3) [Die Zerschlagung der Tschechoslowakei 1938 bis 1939 in den Quellen der Wehrmacht und SS-Verfügungstruppe, Bundesarchiv](https://www.bundesarchiv.de/im-archiv-recherchieren/archivgut-recherchieren/nach-themen/die-zerschlagung-der-tschechoslowakei-1938-bis-1939-in-den-quellen-der-wehrmacht-und-ss-verfuegungstruppe/). Pomocniczo: [Sníh okupanty nezastavil, polní kuchyně se s hanbou stáhla, TN.cz](https://tn.nova.cz/zpravodajstvi/clanek/127010-snih-okupanty-nezastavil-polni-kuchyne-se-s-hanbou-stahla). Pomocniczo: [K. Bingel, artykuł o okupacji Brna, Brno Daily, 2021](https://brnodaily.com/?p=33929).",
+   "opisUwagi": "Niemieckich strat w Mistku źródła nie ustaliły dokładnie: ČT24 podaje 6-18 ludzi, a TN.cz 18."
+  },
+  {
+   "id": "w1-1-5",
+   "typ": "znacznik",
+   "nr": "1.1.5",
+   "nazwa": "Zajęcie Czech i Moraw",
+   "data": "15–16 marca 1939 r.",
+   "lat": 50.0875,
+   "lng": 14.4,
+   "symbol": "zajecie-bez-walk",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy",
+    "Wielka Brytania",
+    "Słowacja"
+   ],
+   "opis": "15 marca 1939 r. Niemcy zajęły Czechy i Morawy, a dzień później kanclerz Adolf Hitler ogłosił utworzenie Protektoratu Czech i Moraw. Poprzedniego dnia niepodległość ogłosiła Słowacja, a prezydent Emil Hácha pojechał do Berlina, by ratować resztę państwa. Przyjęto go w Kancelarii Rzeszy kwadrans po pierwszej w nocy i oznajmiono, że rozkaz wkroczenia na godzinę szóstą jest już wydany. Feldm. Hermann Göring zagroził zbombardowaniem Pragi, a wyczerpany Hácha zasłabł i otrzymał pomoc lekarską. Przed czwartą rano podpisał oświadczenie, że oddaje los narodu w ręce Hitlera, a rząd Rudolfa Berana nakazał wojsku nie stawiać oporu. Hitler przyjechał do stolicy wieczorem i spędził noc na zamku na Hradczanach. Hácha pozostał prezydentem tylko z nazwy, a rzeczywistą władzę objął protektor Konstantin von Neurath z zastępcą Karlem Hermannem Frankiem. Gestapo rozpoczęło aresztowania, a Rzesza przejęła rezerwy złota, zakłady Škody i uzbrojenie, które według historyka Jana Uhlířa wystarczyłoby dla 45 dywizji. Wielka Brytania i Francja zaprotestowały przeciw złamaniu układu monachijskiego, ale nie podjęły działań. Hitler po raz pierwszy zajął ziemie zamieszkane głównie przez ludność nieniemiecką, co skłoniło Londyn do udzielenia gwarancji Polsce.",
+   "opisZrodla": "1) [T. McEnchroe, March 15, 1939 - The day Czechoslovakia ceased to exist, Radio Prague International, 2019](https://english.radio.cz/node/8136069); 2) [Lidé mlčeli. Před 80 lety vjel Hitler triumfálně do Prahy a vyhlásil protektorát, ČT24, Česká televize, 2019](https://ct24.ceskatelevize.cz/domaci/2750645-lide-mlceli-pred-80-lety-vjel-hitler-triumfalne-do-prahy-a-vyhlasil-protektorat); 3) [The French Yellow Book, cz. 3, dokumenty nr 67-73 i 77, Ministerstwo Spraw Zagranicznych Francji, 1939](https://www.ibiblio.org/pha/fyb/part_3.html). Pomocniczo: [R. M. Kennedy, The German Campaign in Poland (1939), Department of the Army, 1956, s. 5-6](https://www.ibiblio.org/hyperwar/USA/DAP-Poland/Campaign-I.html).",
+   "opisUwagi": "Radio Praha podaje, że Hácha podpisał dokument o 3.55, a francuski ambasador Robert Coulondre, powołując się na informatora, pisał o 4.30."
+  },
+  {
+   "id": "w1-1-5b",
+   "typ": "ruch",
+   "nr": "1.1.5b",
+   "nazwa": "Węgrzy → Ruś Zakarpacka",
+   "data": "14–18 marca 1939 r.",
+   "pkt": [
+    [
+     48.45,
+     22.7
+    ],
+    [
+     48.62,
+     22.3
+    ],
+    [
+     48.54,
+     23
+    ],
+    [
+     48.18,
+     23.29
+    ]
+   ],
+   "kolor": "#d7a86e",
+   "rodzajRuchu": "wkroczenie",
+   "grubosc": 4,
+   "panstwa": [
+    "Węgry",
+    "Polska",
+    "Czechosłowacja",
+    "Niemcy"
+   ],
+   "opis": "Od 14 do 18 marca 1939 r. armia węgierska zajęła Ruś Zakarpacką, wschodnią część rozpadającej się Czechosłowacji. Budapeszt miał zgodę Adolfa Hitlera i chciał odzyskać ziemie utracone po pierwszej wojnie światowej oraz uzyskać granicę z Polską. Użyto dwóch brygad kawalerii i batalionów kolarzy, a źródła ukraińskie oceniają całość sił na około 40 tys. ludzi. Wojska weszły od południa i zachodu, gdy w stolicy kraju Huszcie (dziś Chust) oddziały czeskie walczyły jeszcze z ukraińską Siczą Karpacką. 15 marca po południu miejscowy sejm ogłosił niepodległość Karpackiej Ukrainy z prezydentem księdzem Augustynem Wołoszynem. Rząd ten istniał niewiele ponad dobę, bo po starciu na Krasnym Polu Węgrzy 16 marca zdobyli miasto. Tego dnia na granicy z Polską witał ich gen. Mieczysław Boruta-Spiechowicz, 17 marca zawiesili flagę na Przełęczy Użockiej, a 18 marca opór ustał. Węgry przyznały się do 72 zabitych i 163 rannych, a straty Siczy szacuje się na kilkaset ludzi. Część jeńców rozstrzelano, o co autorzy ukraińscy i zachodni obwiniają Węgrów, a także Polaków. Polska i Węgry uzyskały wspólną granicę o długości 180 km, a 23 marca Budapeszt zaatakował jeszcze wschodnią Słowację.",
+   "opisZrodla": "1) M. Sowa, Budapeszt 1944-1945, seria Historyczne Bitwy, Bellona, Warszawa 2002, s. 8-9; 2) [M. Wehesz, Велич і трагедія Карпатської України, „Dzerkało Tyżnia”, 12 marca 2004](https://zn.ua/ukr/newspaper/articles/39169); 3) [D. Pappas, The One-Day Country Crushed Between Hitler and Stalin, TheCollector, 2026](https://www.thecollector.com/carpatho-ukraine-one-day-republic-history/). Pomocniczo: [T. Szczerbicki, 85 lat temu rząd Polski zażądał od Czechosłowacji zwrotu Zaolzia, dzieje.pl/PAP, 2023 (długość granicy)](https://dzieje.pl/wiadomosci/85-lat-temu-rzad-polski-zazadal-od-czechoslowacji-zwrotu-zaolzia). Pomocniczo: [W. Ponomariow, artykuł o Karpackiej Ukrainie, Radio Swoboda, 14 marca 2008](https://www.radiosvoboda.org/a/1112732.html).",
+   "opisUwagi": "M. Sowa datuje początek operacji na 15 marca, a źródła ukraińskie na 14 marca. Szacunki strat węgierskich na Krasnym Polu (około 160 zabitych) są wyższe niż oficjalna liczba dla całej kampanii."
+  },
+  {
+   "id": "w1-1-5b-2",
+   "typ": "ruch",
+   "nr": "1.1.5b",
+   "nazwa": "Węgrzy → Ruś Zakarpacka",
+   "data": "14–18 marca 1939 r.",
+   "pkt": [
+    [
+     48.3,
+     22.2
+    ],
+    [
+     48.75,
+     22.5
+    ],
+    [
+     49,
+     22.8
+    ]
+   ],
+   "kolor": "#d7a86e",
+   "rodzajRuchu": "wkroczenie",
+   "grubosc": 4,
+   "panstwa": [
+    "Węgry",
+    "Polska",
+    "Czechosłowacja",
+    "Niemcy"
+   ],
+   "opis": "Od 14 do 18 marca 1939 r. armia węgierska zajęła Ruś Zakarpacką, wschodnią część rozpadającej się Czechosłowacji. Budapeszt miał zgodę Adolfa Hitlera i chciał odzyskać ziemie utracone po pierwszej wojnie światowej oraz uzyskać granicę z Polską. Użyto dwóch brygad kawalerii i batalionów kolarzy, a źródła ukraińskie oceniają całość sił na około 40 tys. ludzi. Wojska weszły od południa i zachodu, gdy w stolicy kraju Huszcie (dziś Chust) oddziały czeskie walczyły jeszcze z ukraińską Siczą Karpacką. 15 marca po południu miejscowy sejm ogłosił niepodległość Karpackiej Ukrainy z prezydentem księdzem Augustynem Wołoszynem. Rząd ten istniał niewiele ponad dobę, bo po starciu na Krasnym Polu Węgrzy 16 marca zdobyli miasto. Tego dnia na granicy z Polską witał ich gen. Mieczysław Boruta-Spiechowicz, 17 marca zawiesili flagę na Przełęczy Użockiej, a 18 marca opór ustał. Węgry przyznały się do 72 zabitych i 163 rannych, a straty Siczy szacuje się na kilkaset ludzi. Część jeńców rozstrzelano, o co autorzy ukraińscy i zachodni obwiniają Węgrów, a także Polaków. Polska i Węgry uzyskały wspólną granicę o długości 180 km, a 23 marca Budapeszt zaatakował jeszcze wschodnią Słowację.",
+   "opisZrodla": "1) M. Sowa, Budapeszt 1944-1945, seria Historyczne Bitwy, Bellona, Warszawa 2002, s. 8-9; 2) [M. Wehesz, Велич і трагедія Карпатської України, „Dzerkało Tyżnia”, 12 marca 2004](https://zn.ua/ukr/newspaper/articles/39169); 3) [D. Pappas, The One-Day Country Crushed Between Hitler and Stalin, TheCollector, 2026](https://www.thecollector.com/carpatho-ukraine-one-day-republic-history/). Pomocniczo: [T. Szczerbicki, 85 lat temu rząd Polski zażądał od Czechosłowacji zwrotu Zaolzia, dzieje.pl/PAP, 2023 (długość granicy)](https://dzieje.pl/wiadomosci/85-lat-temu-rzad-polski-zazadal-od-czechoslowacji-zwrotu-zaolzia). Pomocniczo: [W. Ponomariow, artykuł o Karpackiej Ukrainie, Radio Swoboda, 14 marca 2008](https://www.radiosvoboda.org/a/1112732.html).",
+   "opisUwagi": "M. Sowa datuje początek operacji na 15 marca, a źródła ukraińskie na 14 marca. Szacunki strat węgierskich na Krasnym Polu (około 160 zabitych) są wyższe niż oficjalna liczba dla całej kampanii."
+  },
+  {
+   "id": "w1-1-6",
+   "typ": "znacznik",
+   "nr": "1.1.6",
+   "nazwa": "Niemcy zajmują Kłajpedę",
+   "data": "20–23 marca 1939 r.",
+   "lat": 55.71,
+   "lng": 21.13,
+   "symbol": "kotwica",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy",
+    "Litwa"
+   ],
+   "opis": "23 marca 1939 r. wojska niemieckie wkroczyły do Kłajpedy i okolicznego kraju, który Litwa oddała III Rzeszy pod groźbą najazdu. Miasto należało do Niemiec do 1919 r., a od 1923 r. było autonomiczną częścią Litwy i jej głównym portem. 20 marca w Berlinie minister Joachim von Ribbentrop zażądał od litewskiego ministra spraw zagranicznych Juozasa Urbšysa natychmiastowego zwrotu tych ziem. Zagroził, że w razie odmowy armia wejdzie bez gwarancji, gdzie się zatrzyma, i zabronił szukać pomocy u innych rządów. Litwa bezskutecznie próbowała zyskać na czasie i 21 marca wieczorem ustąpiła. Układ podpisano w Berlinie 22 marca o 23.55, a litewscy żołnierze mieli opuścić teren do siódmej rano. Miejscowe bojówki przejęły ulice jeszcze przed nocą, pierwsze oddziały niemieckie przeszły most w Tylży, a rano dotarły do Kłajpedy. Adolf Hitler przypłynął pancernikiem „Deutschland” z eskadrą, przemówił z balkonu teatru i tego samego dnia wyjechał. Zatrzymano około 200 osób, a wielu Litwinów i innych mieszkańców uciekło w głąb kraju, z którego odpadło około 145 tys. ludzi. Był to ostatni nabytek terytorialny Hitlera przed wybuchem wojny, uzyskany znów bez walki.",
+   "opisZrodla": "1) [A. L. Arbušauskaitė, Episodes of the Klaipėda/Memel Anschluss in March, 1939, 2012](https://cyberleninka.ru/article/n/episodes-of-the-klaipeda-memel-anschluss-in-march-1939); 2) [telegram ambasadora W. Bullitta z 22 marca 1939, Foreign Relations of the United States 1939, t. I, dok. 84](https://history.state.gov/historicaldocuments/frus1939v01/d84); 3) [M. Bertz, Der Einmarsch ins Memelgebiet 1939, LeMO, Deutsches Historisches Museum, 2010](https://www.dhm.de/lemo/kapitel/ns-regime/aussenpolitik/einmarsch-ins-memelgebiet-1939). Pomocniczo: [A. Vyšniauskas, Detachment of the Klaipėda Region from Lithuania in 1939, „Genocidas ir rezistencija” 1 (57), 2025, streszczenie](https://www.journals.vu.lt/gr/article/view/42366). Pomocniczo: [A. L. Arbušauskaitė, Klaipėdos krašto pabėgėliai Didžiojoje Lietuvoje 1939 metais, 2010, streszczenie](https://e-journals.ku.lt/journal/AHUK/article/1480). Pomocniczo: [N. Strakauskaitė, Stadt der zwei Namen, Bundeszentrale für politische Bildung, 2012](https://www.bpb.de/geschichte/zeitgeschichte/geschichte-im-fluss/135621/stadt-der-zwei-namen?p=0).",
+   "opisUwagi": "LeMO datuje układ na 23 marca, natomiast według A. L. Arbušauskaitė podpisano go 22 marca o 23.55."
+  },
+  {
+   "id": "w1-2-1",
+   "typ": "znacznik",
+   "nr": "1.2.1",
+   "nazwa": "Brytyjskie gwarancje dla Polski",
+   "data": "31 marca 1939 r.",
+   "lat": 51.4995,
+   "lng": -0.1246,
+   "symbol": "tarcza",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Wielka Brytania",
+    "Polska",
+    "Niemcy",
+    "Francja"
+   ],
+   "opis": "31 marca 1939 r. premier Wielkiej Brytanii Neville Chamberlain ogłosił w Izbie Gmin, że jego kraj wesprze Polskę, gdyby zagrożono jej niepodległości. Dwa tygodnie wcześniej Niemcy zajęły Czechy i Morawy, a 21 marca ponowiły w ostrej formie żądania wobec Warszawy. O treści oświadczenia rząd brytyjski uprzedził 30 marca przez ambasadora w Paryżu Erica Phippsa francuskiego ministra spraw zagranicznych Georges’a Bonneta, który je poparł. Premier zastrzegł, że nie ma potwierdzenia pogłosek o przygotowanym ataku, i opowiedział się za rokowaniami między stronami sporu. Zapewnił jednak, że w razie działań wyraźnie zagrażających niepodległości Polski, którym jej rząd postanowi stawić zbrojny opór, Londyn od razu udzieli „wszelkiego poparcia w swojej mocy”. Zobowiązanie miało obowiązywać do końca konsultacji z innymi rządami, a Chamberlain dodał, że takie samo stanowisko zajmuje Francja. Podczas wizyty w Londynie polski minister spraw zagranicznych Józef Beck uzgodnił wzajemność gwarancji, co ogłoszono 6 kwietnia. Warszawa odnosiła je także do statusu Gdańska, natomiast gabinet brytyjski rozumiał je węziej. Rozmowy sztabowe w dniach 23-30 maja przyniosły jedynie ogólne obietnice wsparcia lotniczego, a rokowania o pożyczkę na uzbrojenie się przeciągały. Deklaracja oznaczała odejście od polityki ustępstw, a Hitler użył jej cztery tygodnie później jako powodu do zerwania porozumienia z Polską.",
+   "opisZrodla": "1) [The British War Blue Book, dokumenty nr 17 i 18, HMSO, Londyn 1939, s. 48-49](https://www.ibiblio.org/pha/bb/bb-078.html); 2) [The French Yellow Book, cz. 4, dokumenty nr 88 i 89, Ministerstwo Spraw Zagranicznych Francji, 1939](https://www.ibiblio.org/pha/fyb/part_4.html); 3) L. Wyszczelski, Warszawa 1939, seria Historyczne Bitwy, Bellona, s. 23-25."
+  },
+  {
+   "id": "w1-3-10",
+   "typ": "znacznik",
+   "nr": "1.3.10",
+   "nazwa": "Rozkaz przygotowania ataku na Polskę („Fall Weiss”)",
+   "data": "3 i 11 kwietnia 1939 r.",
+   "lat": 52.505,
+   "lng": 13.37,
+   "symbol": "plan",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Polska",
+    "Niemcy",
+    "Wielka Brytania"
+   ],
+   "opis": "3 kwietnia 1939 r. Naczelne Dowództwo Wehrmachtu wydało wytyczne do planu „Fall Weiss”, wojny z Polską, a 11 kwietnia Adolf Hitler podpisał ich pełną treść. Ustne polecenie przygotowania planu kanclerz III Rzeszy dał dowódcom w końcu marca, a przyspieszyły je brytyjskie gwarancje dla Warszawy. Pismo przewodnie podpisał szef OKW gen. Wilhelm Keitel. Gotowość do ataku miała być osiągnięta tak, aby można go było rozpocząć w każdej chwili od 1 września. Wojska lądowe miały zaskoczyć i zniszczyć armię polską, połączyć Pomorze z Prusami Wschodnimi oraz wkroczyć w razie potrzeby na Słowację. Lotnictwu wyznaczono rozbicie sił powietrznych i sparaliżowanie mobilizacji, a marynarce blokadę portów, zwłaszcza Gdyni. Osobny rozdział przewidywał nagłe zajęcie Gdańska także niezależnie od wojny. Dyplomacja miała odizolować Polskę, aby walki objęły tylko ją, a wojny nie zamierzano formalnie wypowiadać. Plany rodzajów sił zbrojnych miały powstać do 1 maja, a część operacyjna była gotowa 15 czerwca i przewidywała pięć armii w dwóch grupach. Do uderzenia przeznaczono około 70 procent wojsk lądowych i niemal całe lotnictwo bombowe.",
+   "opisZrodla": "1) [Orders for planning the invasion of Poland („Fall Weiss”), dokument C-120, Harvard Law School Library, Nuremberg Trials Project](https://nuremberg.law.harvard.edu/documents/1802-orders-for-planning-the-invasion?mode=text); 2) [R. M. Kennedy, The German Campaign in Poland (1939), Department of the Army, Waszyngton 1956, s. 38-39](https://www.ibiblio.org/hyperwar/USA/DAP-Poland/Campaign-I.html); 3) L. Wyszczelski, Warszawa 1939, seria Historyczne Bitwy, Bellona, s. 48-52.",
+   "opisUwagi": "Część poświęconą planowi „Fall Weiss” wydano już 3 kwietnia, a rozdziały o ochronie granic i Gdańsku 11 kwietnia. Data z listy wskazuje dzień podpisu Hitlera."
+  },
+  {
+   "id": "w1-1-7",
+   "typ": "znacznik",
+   "nr": "1.1.7",
+   "nazwa": "Atak Włoch na Albanię",
+   "data": "7–8 kwietnia 1939 r.",
+   "lat": 41.32,
+   "lng": 19.45,
+   "symbol": "inwazja",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Albania",
+    "Włochy",
+    "Grecja"
+   ],
+   "opis": "7 kwietnia 1939 r. wojska włoskie wylądowały w Albanii i w dwa dni zajęły najważniejsze miasta kraju. Decyzję podjął szef rządu Benito Mussolini, a panujący od 1928 r. król Zog I otrzymał wcześniej ultimatum. Władze albańskie początkowo ukrywały je przed ludnością, a 6 kwietnia samoloty zrzuciły ulotki na Tiranę i Durrës. Do inwazji użyto około 22 tys. żołnierzy, 400 samolotów, 300 czołgów i licznych okrętów. Skutecznie bronić się mogło około 4 tys. Albańczyków i 3 tys. żandarmów szkolonych przez Brytyjczyków. Desant objął cztery porty: Durrës, Vlorę, Shëngjin i Sarandë, a poważniejsze walki stoczono tylko w pierwszym z nich. Wieczorem Zog opuścił stolicę i wyjechał do Grecji, dokąd wcześniej wysłano królową Geraldine z dwudniowym synem. 8 kwietnia około dziesiątej kolumna motocykli i lekkich czołgów wjechała z wybrzeża do Tirany, gdzie tłum przyjął ją w milczeniu, a w południe przybył minister Galeazzo Ciano. Liczba zabitych nie jest pewna, a szacunki mówią o kilkuset po każdej stronie. 12 kwietnia miejscowy parlament zaakceptował nowy rząd, koronę otrzymał Wiktor Emanuel III, a Albania stała się bazą do ataku na Grecję w 1940 r.",
+   "opisZrodla": "1) [J. K. Cox, Italy Invades and Annexes Albania, EBSCO Research Starters, 2021](https://www.ebsco.com/research-starters/history/italy-invades-and-annexes-albania); 2) [telegram poselstwa USA w Tiranie z 8 kwietnia 1939, Foreign Relations of the United States 1939, t. II, dok. 333](https://history.state.gov/historicaldocuments/frus1939v02/d333); 3) [Quando l'Italia invase l'Albania, „Il Post”, 7 kwietnia 2019](https://www.ilpost.it/2019/04/07/occupazione-italiana-albania/).",
+   "opisUwagi": "Poselstwo USA pisało, że walki były mniejsze, niż podawały komunikaty wojenne, i nie znało strat. Nie udało się otworzyć źródła albańskiego."
+  },
+  {
+   "id": "w1-2-2",
+   "typ": "znacznik",
+   "nr": "1.2.2",
+   "nazwa": "Hitler wypowiada deklarację o niestosowaniu przemocy z Polską",
+   "data": "28 kwietnia 1939 r.",
+   "lat": 52.512,
+   "lng": 13.36,
+   "symbol": "zerwanie",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Niemcy",
+    "Polska",
+    "Francja",
+    "Wielka Brytania",
+    "Stany Zjednoczone",
+    "Słowacja"
+   ],
+   "opis": "28 kwietnia 1939 r. kanclerz III Rzeszy Adolf Hitler oświadczył w Reichstagu, że polsko-niemiecka deklaracja o niestosowaniu przemocy przestała istnieć. Dokument podpisany 26 stycznia 1934 r. miał obowiązywać dziesięć lat i nie przewidywał wcześniejszego wypowiedzenia. Przemówienie trwało dwie i pół godziny, a jego głównym celem była odpowiedź na apel pokojowy prezydenta USA Franklina D. Roosevelta. Za powód zerwania kanclerz podał kwietniowe porozumienie Warszawy z Londynem, które uznał za sprzeczne z tekstem z 1934 r. Przedstawił też publicznie swoje żądania: przyłączenie Gdańska do Rzeszy oraz eksterytorialną drogę i linię kolejową przez polskie Pomorze. W zamian miał oferować wolny port, uznanie granicy, 25-letni pakt o nieagresji i wspólne poręczenie niepodległości Słowacji. Tego samego dnia wręczono stronie polskiej memorandum tej samej treści, a w mowie padło także wypowiedzenie brytyjsko-niemieckiej umowy morskiej. W Warszawie ambasador Francji Léon Noël zanotował spokój, a polskie ministerstwo zaprzeczyło, by wcześniej proponowano mu 25-letni pakt lub gwarancję dla Słowacji. Ambasador Francji w Berlinie Robert Coulondre ocenił, że przyjęcie warunków podporządkowałoby Polskę państwom Osi, a sam Gdańsk jest sprawą drugorzędną. Hitler nie zamknął drogi do rozmów, lecz już 3 kwietnia jego sztab wydał wytyczne do planu wojny z Polską.",
+   "opisZrodla": "1) [The British War Blue Book, dokumenty nr 13 i 14, HMSO, Londyn 1939, s. 28-36](https://www.ibiblio.org/pha/bb/bb-042.html); 2) [The French Yellow Book, cz. 4, dokumenty nr 105-113 i 116, Ministerstwo Spraw Zagranicznych Francji, 1939](https://www.ibiblio.org/pha/fyb/part_4.html); 3) L. Wyszczelski, Warszawa 1939, seria Historyczne Bitwy, Bellona, s. 24 i 49. Pomocniczo: [Events Leading Up to World War II, Biblioteka Kongresu, Waszyngton 1944, rok 1939](https://www.ibiblio.org/pha/events/1939.html).",
+   "opisUwagi": "Według ambasadora L. Noëla memorandum wręczono w Warszawie dopiero rano 29 kwietnia, a brytyjskie wydanie dokumentów podaje 28 kwietnia."
+  },
+  {
+   "id": "w1-3-11",
+   "typ": "znacznik",
+   "nr": "1.3.11",
+   "nazwa": "Mołotow zastępuje Litwinowa",
+   "data": "3 maja 1939 r.",
+   "lat": 55.752,
+   "lng": 37.617,
+   "symbol": "zmiana-rzadu",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "ZSRR",
+    "Niemcy",
+    "Litwa",
+    "Wielka Brytania"
+   ],
+   "opis": "3 maja 1939 r. Wiaczesław Mołotow zastąpił Maksima Litwinowa na stanowisku ludowego komisarza spraw zagranicznych ZSRR. Zmianę ogłosiło Prezydium Rady Najwyższej, a Mołotow pozostał zarazem przewodniczącym Rady Komisarzy Ludowych, czyli szefem rządu. Komunikat mówił o odejściu Litwinowa na własną prośbę, lecz radzieckie gazety umieściły tę wiadomość na ostatniej stronie. Dymisja zaskoczyła dyplomatów, bo minister dzień wcześniej przyjął ambasadora brytyjskiego, z którym prowadził negocjacje, a 1 maja stał na trybunie obok Józefa Stalina. Niemiecki chargé d’affaires w Moskwie Werner von Tippelskirch sądził, że decyzja była osobista i wynikała z nieufności Stalina wobec państw kapitalistycznych. 5 maja radziecki chargé d’affaires w Berlinie Gieorgij Astachow pytał, czy zmiana wpłynie na stosunek Niemiec do Moskwy. Cztery dni później zapewniał jednak, że nie można jeszcze mówić o nowym kursie, który zależy także od postępowania Berlina. Ambasador Francji Robert Coulondre dostrzegł w kołach narodowosocjalistycznych pomysł zbliżenia z ZSRR przeciw Polsce. Rozmowy ZSRR z Londynem i Paryżem trwały mimo to dalej i doprowadziły w sierpniu do narad sztabowych. Późniejsze porozumienie z Niemcami sprawiło, że dymisję często uznaje się za jego zapowiedź, choć dokumenty z maja tego nie przesądzają.",
+   "opisZrodla": "1) [Nazi-Soviet Relations 1939-1941, depesza W. von Tippelskircha z 4 maja i notatki z 5 i 9 maja 1939 r., Departament Stanu USA, Waszyngton 1948](https://www.ibiblio.org/pha/nsr/nsr-01.html); 2) [Telegram chargé d'affaires A. Kirka z 4 maja 1939 r., Foreign Relations of the United States, The Soviet Union 1933-1939, dok. 581, Departament Stanu USA](https://history.state.gov/historicaldocuments/frus1933-39/d581); 3) [The French Yellow Book, cz. 4, dokumenty nr 123 i 125, Ministerstwo Spraw Zagranicznych Francji, 1939](https://www.ibiblio.org/pha/fyb/part_4.html)."
+  },
+  {
+   "id": "w1-3-12",
+   "typ": "znacznik",
+   "nr": "1.3.12",
+   "nazwa": "Przemówienie Józefa Becka w Sejmie",
+   "data": "5 maja 1939 r.",
+   "lat": 52.2256,
+   "lng": 21.029,
+   "symbol": "mikrofon",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Polska",
+    "Niemcy",
+    "Wielka Brytania"
+   ],
+   "opis": "5 maja 1939 r. polski minister spraw zagranicznych płk Józef Beck odpowiedział w Sejmie na przemówienie, w którym Adolf Hitler zerwał porozumienie z Polską. Posiedzenie zwołano tydzień po mowie kanclerza III Rzeszy, gdy prasa obu krajów śledziła spór o Gdańsk. Beck określił umowę z Wielką Brytanią jako czysto obronną i zarzucił Berlinowi, że zerwał układ na podstawie doniesień prasowych, bez pytania o jego treść. Przypomniał, że Wolne Miasto nie jest wymysłem traktatu wersalskiego, a jego dobrobyt od wieków zależał od polskiego handlu. Ujawnił, że 26 marca Warszawa zaproponowała wspólne poręczenie praw Gdańska i ułatwienia w tranzycie, lecz nie otrzymała odpowiedzi. Odrzucił słowo „korytarz”, mówił o „województwie pomorskim” i pytał, czy celem żądań nie jest odepchnięcie Polski od Bałtyku. Zadeklarował gotowość do rokowań, jeśli druga strona okaże pokojowe zamiary i zastosuje pokojowe metody. Zakończył słowami, że Polacy nie znają pojęcia „pokoju za wszelką cenę”, a rzeczą bezcenną jest honor. Według ambasadora Francji Léona Noëla posłowie długo oklaskiwali go na stojąco. Tego samego dnia chargé d’affaires książę Lubomirski wręczył w Berlinie polskie memorandum, po czym oba rządy pozostały przy swoich stanowiskach.",
+   "opisZrodla": "1) [The British War Blue Book, dokumenty nr 15 i 16, HMSO, Londyn 1939, s. 36-47](https://www.ibiblio.org/pha/bb/bb-042.html); 2) [The French Yellow Book, cz. 4, dokumenty nr 120-124, Ministerstwo Spraw Zagranicznych Francji, 1939](https://www.ibiblio.org/pha/fyb/part_4.html); 3) [80 lat temu Józef Beck wypowiedział słowa „My w Polsce nie znamy pokoju za wszelką cenę”, dzieje.pl/PAP, 5 maja 2019](https://dzieje.pl/node/103671)."
+  },
+  {
+   "id": "w1-3-13",
+   "typ": "znacznik",
+   "nr": "1.3.13",
+   "nazwa": "Rejs statku „St. Louis”",
+   "data": "13 maja – 17 czerwca 1939 r.",
+   "lat": 23.14,
+   "lng": -82.35,
+   "symbol": "statek",
+   "kolor": "#ffab40",
+   "panstwa": [
+    "Niemcy",
+    "Stany Zjednoczone"
+   ],
+   "opis": "Od 13 maja do 17 czerwca 1939 r. niemiecki statek „St. Louis” odbył rejs z Hamburga na Kubę i z powrotem do Europy, bo pasażerów nie chciano przyjąć. Na pokładzie było 937 osób, prawie wyłącznie Żydów uciekających z III Rzeszy, a dowodził kpt. Gustav Schröder. Większość miała kubańskie pozwolenia na wjazd i czekała na wizy do Stanów Zjednoczonych. Tydzień przed wypłynięciem prezydent Kuby Federico Laredo Bru unieważnił jednak wydane wcześniej dokumenty. 27 maja statek dotarł do Hawany, gdzie na ląd zeszło tylko 28 pasażerów, a jednego zabrano do szpitala. Rokowania adwokata organizacji Joint Lawrence’a Berensona o kaucję 453,5 tys. dolarów nie przyniosły ugody i 2 czerwca statkowi nakazano odpłynąć. Schröder skierował się ku Florydzie, lecz Waszyngton odmówił zgody na lądowanie, a prezydent Franklin D. Roosevelt nie odpowiedział na prośbę pasażerów. Pomocy odmówiła także Kanada, więc 6 czerwca rozpoczęto powrót, a kapitan nie chciał wysadzić uchodźców w Niemczech. Joint uzyskał dla nich miejsca w Wielkiej Brytanii, Francji, Belgii i Holandii, a statek zawinął do Antwerpii. Późniejsza okupacja zachodniej Europy objęła 532 z nich, a 254 zginęło w Zagładzie.",
+   "opisZrodla": "1) [Voyage of the St. Louis, Holocaust Encyclopedia, United States Holocaust Memorial Museum, Waszyngton](https://encyclopedia.ushmm.org/content/en/article/voyage-of-the-st-louis); 2) [Die Irrfahrt auf der St. Louis, Bundeszentrale für politische Bildung, Bonn 2018](https://www.bpb.de/themen/nationalsozialismus-zweiter-weltkrieg/schicksalsjahr-1938/258896/die-irrfahrt-auf-der-st-louis/); 3) [E. Blakemore, A Ship of Jewish Refugees Was Refused US Landing in 1939, History.com, 4 czerwca 2019](https://www.history.com/.amp/news/wwii-jewish-refugee-ship-st-louis-1939).",
+   "opisUwagi": "Według USHMM Wielka Brytania przyjęła 288 pasażerów, a według E. Blakemore 228. Liczbę wpuszczonych na Kubę podaje się jako 28 lub 29."
+  },
+  {
+   "id": "w1-2-3",
+   "typ": "znacznik",
+   "nr": "1.2.3",
+   "nazwa": "Pakt stalowy Niemcy-Włochy",
+   "data": "22 maja 1939 r.",
+   "lat": 52.51,
+   "lng": 13.385,
+   "symbol": "sojusz",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Włochy",
+    "Niemcy",
+    "Hiszpania"
+   ],
+   "opis": "22 maja 1939 r. Niemcy i Włochy zawarły w Berlinie sojusz polityczny i wojskowy, znany jako pakt stalowy. Zbliżenie obu państw trwało od 1936 r., gdy powstała „oś Berlin-Rzym”, i umocniło się podczas wojny domowej w Hiszpanii. Dokument podpisali w obecności Adolfa Hitlera ministrowie spraw zagranicznych Joachim von Ribbentrop i hrabia Galeazzo Ciano. Artykuł III przewidywał, że gdy jedna strona znajdzie się w konflikcie zbrojnym, druga natychmiast wesprze ją wszystkimi siłami na lądzie, morzu i w powietrzu. Zobowiązanie nie zależało od tego, kto rozpoczął walkę, a układ wykluczał osobny rozejm lub pokój. Partnerzy zapowiedzieli też stałe komisje do spraw współpracy wojskowej i gospodarki wojennej, a tajny protokół dodawał uzgadnianie propagandy. Wstęp uznawał wspólną granicę za ustaloną „na zawsze”, co oznaczało rezygnację Berlina z roszczeń do Tyrolu Południowego. Umowa weszła w życie w dniu podpisania i miała obowiązywać dziesięć lat. Ribbentrop zapewniał Ciana, że wojna nie wybuchnie przez co najmniej trzy lata, lecz już w sierpniu Włosi usłyszeli o bliskim ataku na Polskę. Szef rządu Włoch Benito Mussolini odmówił 25 sierpnia działań zbrojnych bez dostaw surowców i sprzętu, a Włochy przystąpiły do niej dopiero w czerwcu 1940 r.",
+   "opisZrodla": "1) [Pakt przyjaźni i sojuszu między Niemcami a Włochami wraz z tajnym protokołem, 22 maja 1939 r., ibiblio, Uniwersytet Karoliny Północnej](https://www.ibiblio.org/pha/policy/pre-war/390522a.html); 2) [C. Prinz, Der Stahlpakt, Lebendiges Museum Online, Deutsches Historisches Museum, Berlin 2014](https://www.dhm.de/lemo/kapitel/ns-regime/aussenpolitik/der-stahlpakt); 3) [80 lat temu Niemcy i Włochy podpisały tzw. Pakt stalowy, dzieje.pl/PAP, 22 maja 2019](https://dzieje.pl/node/104683). Pomocniczo: [R. M. Kennedy, The German Campaign in Poland (1939), Department of the Army, Waszyngton 1956, s. 40-43](https://www.ibiblio.org/hyperwar/USA/DAP-Poland/Campaign-I.html). Pomocniczo: T. Jurga, Bzura 1939, seria Historyczne Bitwy, Bellona, Warszawa 2001, s. 16. Pomocniczo: [Events Leading Up to World War II, Biblioteka Kongresu, Waszyngton 1944, lata 1939-1940](https://www.ibiblio.org/pha/events/1940.html).",
+   "opisUwagi": "Artykuł dzieje.pl podaje, że Włochy weszły do wojny w kwietniu 1940 r., lecz wypowiedziały ją Francji i Wielkiej Brytanii 10 czerwca 1940 r."
+  },
+  {
+   "id": "w1-3-14",
+   "typ": "znacznik",
+   "nr": "1.3.14",
+   "nazwa": "Polacy przekazują sojusznikom wiedzę o Enigmie",
+   "data": "25–26 lipca 1939 r.",
+   "lat": 52.105,
+   "lng": 21.055,
+   "symbol": "klucz",
+   "kolor": "#ea80fc",
+   "panstwa": [
+    "Polska",
+    "Wielka Brytania",
+    "Niemcy",
+    "Francja"
+   ],
+   "opis": "25 i 26 lipca 1939 r. polski wywiad przekazał w Pyrach pod Warszawą brytyjskim i francuskim kryptologom swoje osiągnięcia w łamaniu niemieckiego szyfru Enigmy. Wobec groźby wojny i po gwarancjach dla Polski Warszawa zrezygnowała z ostrożności, którą zachowała jeszcze podczas styczniowego spotkania. Gości przyjęli w tajnym ośrodku w Lasach Kabackich ppłk Gwido Langer i mjr Maksymilian Ciężki z Biura Szyfrów Sztabu Głównego. Stronę brytyjską reprezentowali szef służby kryptologicznej Alastair Denniston i Dillwyn Knox, a francuską mjr Gustave Bertrand i kpt. Henri Braquenié. Pierwszy szyfr maszyny odczytał pod koniec 1932 r. matematyk Marian Rejewski, z którym pracowali Jerzy Różycki i Henryk Zygalski. Ciężki wygłosił trzygodzinny referat, a gospodarze pokazali odtworzone maszyny i bombę kryptologiczną przyspieszającą szukanie kluczy. Zademonstrowali też perforowane płachty Zygalskiego, drugie narzędzie do ustalania ustawień maszyny. Niemcy dodali w grudniu 1938 r. dwa wirniki, przez co potrzeba było dziesięć razy więcej płacht, niż Polacy mogli szybko przygotować. Obie delegacje otrzymały po jednej kopii maszyny wraz z dokumentacją. Według brytyjskiej historyk Gill Bennett polska pomoc skróciła atak na Enigmę co najmniej o rok, a według GCHQ rozmowy Alana Turinga z Rejewskim wpłynęły na projekt brytyjskiej bomby.",
+   "opisZrodla": "1) [G. Bennett, What's the context? Polish cryptologists reveal they have cracked the Enigma code, 26 July 1939, blog Foreign Office Historians, Londyn, 26 lipca 2019](https://history.blog.gov.uk/2019/07/26/whats-the-context-polish-cryptologists-reveal-they-have-cracked-the-enigma-code-26-july-1939/); 2) [Ł. Starowieyski, Podzielić się tajemnicą, dzieje.pl/Muzeum Historii Polski, 30 grudnia 2022](https://dzieje.pl/podzielic-sie-tajemnica); 3) [The Pyry forest meeting, Government Communications Headquarters (GCHQ)](https://www.gchq.gov.uk/information/the-pyry-forest-meeting). Pomocniczo: [Enigma decryption, Agencja Wywiadu, Warszawa](https://aw.gov.pl/en/history/enigma-decryption/183,Enigma-decryption.html). Pomocniczo: [From Polish bomba to British bombe, archiwum Uniwersytetu Arizony](https://archive.math.arizona.edu/mbbush/enigma/from%20polish%20bomba%20to%20british%20bombe.pdf).",
+   "opisUwagi": "Agencja Wywiadu datuje konferencję na 25-27 lipca, artykuł z archiwum Uniwersytetu Arizony na 24-25 lipca, a GCHQ na 25-26 lipca. Dzień przekazania kopii maszyn nie został potwierdzony w otwartych źródłach."
+  },
+  {
+   "id": "w1-3-15",
+   "typ": "znacznik",
+   "nr": "1.3.15",
+   "nazwa": "Rozmowy wojskowe w Moskwie",
+   "data": "12–21 sierpnia 1939 r.",
+   "lat": 55.755,
+   "lng": 37.6,
+   "symbol": "rozmowy",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "ZSRR",
+    "Francja",
+    "Wielka Brytania",
+    "Polska",
+    "Niemcy"
+   ],
+   "opis": "Od 12 do 21 sierpnia 1939 r. delegacje wojskowe Wielkiej Brytanii, Francji i ZSRR rozmawiały w Moskwie o wspólnej obronie przed Niemcami. Wcześniejsze negocjacje polityczne utknęły, a przedstawiciele Zachodu przypłynęli statkiem do Leningradu dopiero 10 sierpnia. Brytyjczykami kierował adm. Reginald Drax, Francuzami gen. Joseph Doumenc, a stroną radziecką marszałek Kliment Woroszyłow z szefem sztabu Borysem Szaposznikowem. Woroszyłow już na początku stwierdził, że goście nie mają pełnomocnictw do podpisania układu. 14 sierpnia uznał za kluczowe przejście Armii Czerwonej przez Polskę, od północy pod Wilnem i od południa pod Lwowem, oraz przez Rumunię. Następnego dnia strona radziecka zadeklarowała wystawienie stu dywizji. Rząd polski odmawiał między 18 a 22 sierpnia, obawiając się utraty wschodnich ziem, mimo nacisków Francji i Wielkiej Brytanii. 17 sierpnia obrady odroczono, a na ostatnim posiedzeniu 21 sierpnia nie osiągnięto porozumienia, choć premier Francji Édouard Daladier upoważnił Doumenca do podpisania konwencji. Równolegle ZSRR uzgodnił z Berlinem umowę handlową z 19 sierpnia i przyjazd Joachima von Ribbentropa. Woroszyłow oskarżył później Polskę o fiasko rozmów, a historyk Marek Kornat uważa jej odmowę za pretekst, gdyż Józef Stalin wybrał już układ z III Rzeszą.",
+   "opisZrodla": "1) [M. Kornat, That old Soviet idea, European Network Remembrance and Solidarity, 27 sierpnia 2015](https://enrs.eu/article/that-old-soviet-idea); 2) [M. J. Carley, 1939: l'alliance de la dernière chance, Presses de l'Université de Montréal, s. 226-248](https://assets.erudit.tech/en/books/hors-collection/1939-lalliance-derniere-chance--9782760623514/000304li.pdf); 3) [Telegramy ambasadorów USA W. Bullitta i L. Steinhardta, sierpień 1939 r., Foreign Relations of the United States 1939, t. I, dok. 228, 289, 299 i 302, Departament Stanu USA](https://history.state.gov/historicaldocuments/frus1939v01/d289). Pomocniczo: L. Wyszczelski, Warszawa 1939, seria Historyczne Bitwy, Bellona, s. 27-28. Pomocniczo: [A. Tasca, The Russo-German Alliance, 1949, rozdz. 3, Marxists Internet Archive](https://www.marxists.org/history/ussr/great-patriotic-war/soviet-german-pact/tasca/ch3.htm).",
+   "opisUwagi": "Woroszyłow twierdził w sierpniu 1939 r., że rozmowy przerwała wyłącznie sprawa przemarszu, a nie układ z Niemcami. Radzieckiego wydania protokołów z 1973 r. nie udało się otworzyć w całości, więc stanowisko ZSRR podano za telegramem L. Steinhardta."
+  },
+  {
+   "id": "w1-3-16",
+   "typ": "znacznik",
+   "nr": "1.3.16",
+   "nazwa": "Hitler przemawia do generałów na Obersalzbergu",
+   "data": "22 sierpnia 1939 r.",
+   "lat": 47.632,
+   "lng": 13.042,
+   "symbol": "rozkaz",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy",
+    "Polska"
+   ],
+   "opis": "22 sierpnia 1939 r. kanclerz III Rzeszy Adolf Hitler zapowiedział na Obersalzbergu dowódcom Wehrmachtu rychłą wojnę z Polską. Tego dnia minister spraw zagranicznych Joachim von Ribbentrop wyjechał do Moskwy, by podpisać pakt o nieagresji. W dwóch przemówieniach, trwających kilka godzin, wystąpił przed głównodowodzącymi, dowódcami dużych zgrupowań i szefem OKW. Swoją osobę uznał za niezastąpioną, a położenie Niemiec za korzystniejsze niż za dwa lub trzy lata. Przewidywał, że Wielka Brytania i Francja nie udzielą Polsce skutecznej pomocy, a blokadę osłabią radzieckie dostawy zboża i surowców. Za cel wojny uznał zniszczenie Polski i jej żywych sił, a nie osiągnięcie określonej linii. Obiecał dostarczyć propagandowy powód do ataku i dodał, że zwycięzcy nikt nie zapyta, czy był prawdziwy. Nakazywał działać bez litości i z największą surowością. Hermann Göring zapewnił go w odpowiedzi, że siły zbrojne spełnią swój obowiązek. Dwie notatki z archiwum OKW, 798-PS i 1014-PS, przedstawiono w Norymberdze jako dowód planowania agresji.",
+   "opisZrodla": "1) [Hitler's Speech to the Commanders in Chief, dokument 798-PS, German History in Documents and Images, Niemiecki Instytut Historyczny, Waszyngton](https://germanhistorydocs.org/en/nazi-germany-1933-1945/hitler-s-speech-to-the-commanders-in-chief-august-22-1939.pdf); 2) [Stenogram procesu norymberskiego z 26 listopada 1945 r., t. 2, s. 286-290, z dokumentem 1014-PS](https://phdn.org/archives/holocaust-history.org/works/imt/imtnew/02/htm/t290.htm); 3) [R. M. Kennedy, The German Campaign in Poland (1939), Department of the Army, Waszyngton 1956, s. 42](https://www.ibiblio.org/hyperwar/USA/DAP-Poland/Campaign-I.html). Pomocniczo: [N. Domeier, artykuł o „wersji Lochnera” przemówienia z 22 sierpnia 1939 r., 2023 (streszczenie)](https://informahealthcare.com/doi/abs/10.1080/25785648.2023.2253666).",
+   "opisUwagi": "Trzecią wersję (L-3), zawierającą słowa o zagładzie Ormian, oskarżyciele w Norymberdze uznali za zniekształcone połączenie obu mów i nie zgłosili jej jako dowodu. N. Domeier uważa ją natomiast za najwierniejszą."
+  },
+  {
+   "id": "w1-2-4",
+   "typ": "znacznik",
+   "nr": "1.2.4",
+   "nazwa": "Pakt Ribbentrop-Mołotow",
+   "data": "23 sierpnia 1939 r.",
+   "lat": 55.752,
+   "lng": 37.617,
+   "symbol": "pakt",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Polska",
+    "ZSRR",
+    "Niemcy",
+    "Francja",
+    "Wielka Brytania"
+   ],
+   "opis": "23 sierpnia 1939 r. minister spraw zagranicznych III Rzeszy Joachim von Ribbentrop i szef rządu ZSRR Wiaczesław Mołotow podpisali w Moskwie niemiecko-radziecki pakt o nieagresji oraz dołączony do niego tajny protokół. W tym samym czasie, od 12 sierpnia, toczyły się tam rozmowy wojskowe ZSRR z Wielką Brytanią i Francją, zablokowane sporem o przemarsz Armii Czerwonej przez Polskę. Adolf Hitler planował atak na Polskę na 26 sierpnia, dlatego 20 sierpnia poprosił Józefa Stalina o przyjęcie Ribbentropa najpóźniej 23 sierpnia. Jawny układ miał obowiązywać 10 lat i działał od chwili podpisania. Zakazywał obu stronom wzajemnej napaści oraz wspierania państwa, które zaatakowałoby drugą z nich. Tajny protokół wyznaczał na ziemiach polskich granicę stref interesów wzdłuż Narwi, Wisły i Sanu, a 28 sierpnia uzupełniono ją o Pisę. Nad Bałtykiem strefy rozdzielała północna granica Litwy, natomiast Besarabię Berlin pozostawił interesom Moskwy. O dalszym istnieniu państwa polskiego oba rządy miały zdecydować później, zależnie od rozwoju wydarzeń. Ambasador USA w Moskwie przekazał główne ustalenia protokołu Waszyngtonowi już 24 sierpnia, lecz Warszawa takiego ostrzeżenia nie otrzymała. Układ usunął groźbę wojny Niemiec z ZSRR, przesądził o ataku na Polskę i przygotował jej podział między oba państwa.",
+   "opisZrodla": "1) Cz. Grzelak, Wilno - Grodno - Kodziowce 1939, Bellona 2002, s. 11-15 pliku PDF; 2) [Tekst paktu i protokołu, German History in Documents and Images](https://germanhistorydocs.org/en/nazi-germany-1933-1945/the-german-soviet-non-aggression-treaty-august-23-1939.pdf); 3) [Protokoły z archiwów radzieckich, Wilson Center Digital Archive](https://digitalarchive.umd.edu/node/87627). Pomocniczo: T. Jurga, Bzura 1939, Bellona 2001, s. 14.",
+   "opisUwagi": "Tekst niemiecki z 23 sierpnia nie wymienia Pisy, a radziecki już ją zawiera."
+  },
+  {
+   "id": "w1-2-5",
+   "typ": "znacznik",
+   "nr": "1.2.5",
+   "nazwa": "Sojusz polsko-brytyjski",
+   "data": "25 sierpnia 1939 r.",
+   "lat": 51.5034,
+   "lng": -0.1276,
+   "symbol": "pakt",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Wielka Brytania",
+    "Niemcy",
+    "Polska",
+    "ZSRR"
+   ],
+   "opis": "25 sierpnia 1939 r. Wielka Brytania i Polska podpisały w Londynie układ o wzajemnej pomocy, który zastąpił tymczasowe gwarancje z wiosny. Do pośpiechu skłoniło Londyn załamanie moskiewskich rozmów sztabowych i zawarcie dwa dni wcześniej paktu niemiecko-radzieckiego. Podpisy złożyli brytyjski minister spraw zagranicznych lord Edward Halifax i polski ambasador Edward Raczyński. Osiem artykułów zobowiązywało strony do natychmiastowego udzielenia sobie wszelkiej możliwej pomocy, gdyby jedna z nich została napadnięta przez mocarstwo europejskie. Przepis obejmował też groźby pośrednie, nacisk gospodarczy i zagrożenie neutralności innego państwa, jeśli godziło ono w bezpieczeństwo sojusznika. Żadna ze stron nie mogła zawrzeć osobnego rozejmu ani pokoju, a porozumienie obowiązywało pięć lat od dnia podpisania. Tajny protokół wyjaśniał, że mocarstwem europejskim są Niemcy, a zobowiązanie dotyczy również próby zagarnięcia Gdańska. Na wiadomość o zawarciu sojuszu Adolf Hitler odwołał uderzenie wyznaczone na 26 sierpnia i próbował odciągnąć Londyn od Polski ofertą gwarancji dla imperium brytyjskiego. Zyskano jednak tylko kilka dni, bo atak nastąpił 1 września. Dwa dni później Wielka Brytania wypowiedziała Niemcom wojnę, powołując się na zobowiązania wobec Warszawy.",
+   "opisZrodla": "1) [The British War Blue Book, dokument nr 19, HMSO, Londyn 1939, s. 49-52](https://www.ibiblio.org/pha/bb/bb-078.html); 2) L. Wyszczelski, Warszawa 1939, seria Historyczne Bitwy, Bellona, s. 29; 3) [R. M. Kennedy, The German Campaign in Poland (1939), Department of the Army, Waszyngton 1956, s. 43](https://www.ibiblio.org/hyperwar/USA/DAP-Poland/Campaign-I.html). Pomocniczo: [Moorhouse o rocznicy brytyjsko-polskiego układu sojuszniczego z 1939 r., dzieje.pl/PAP, 25 sierpnia 2020](https://dzieje.pl/node/118828). Pomocniczo: [85 lat temu Francja i Wielka Brytania wypowiedziały wojnę Niemcom, dzieje.pl/PAP, 3 września 2024](https://dzieje.pl/node/159731).",
+   "opisUwagi": "R. M. Kennedy podaje 24 sierpnia jako dzień złożenia pisemnych gwarancji, lecz tekst układu i pozostałe źródła wskazują 25 sierpnia. W wydaniu brytyjskim formuła końcowa ma błędną datę „15 August”."
+  },
+  {
+   "id": "w1-2-6",
+   "typ": "znacznik",
+   "nr": "1.2.6",
+   "nazwa": "Incydent jabłonkowski",
+   "data": "noc z 25 na 26 sierpnia 1939 r.",
+   "lat": 49.54,
+   "lng": 18.75,
+   "symbol": "komandos",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy",
+    "Polska",
+    "Słowacja"
+   ],
+   "opis": "W nocy z 25 na 26 sierpnia 1939 r. oddział niemieckiego wywiadu wojskowego, Abwehry, przeszedł ze Słowacji na Zaolzie i zajął stację kolejową Mosty koło Jabłonkowa. Miał uchwycić nieuszkodzony tunel pod Przełęczą Jabłonkowską, przez który prowadziła linia kolejowa w głąb polskiego Śląska. Grupą 24 ludzi dowodził ppor. Hans-Albrecht Herzner z wrocławskiej placówki Abwehry, a za nią miała ruszyć niemiecka 7. Dywizja Piechoty. Atak na Polskę wyznaczono na świt 26 sierpnia, lecz Hitler odwołał go wieczorem poprzedniego dnia, a rozkaz nie dotarł na czas do dywersantów. Oddział wyszedł z Czadcy około 21, po północy przekroczył granicę i w ciemnościach podzielił się na dwie części. Około 4 rano Herzner z kilkunastoma ludźmi opanował dworzec i zamknął pracowników oraz podróżnych w poczekalni, ale telefonistka zdołała zaalarmować obsadę tunelu. Żołnierze polskiego 4. Pułku Strzelców Podhalańskich i pogranicznicy odparli próby podejścia do tunelu. Po telefonicznym rozkazie z Czadcy Niemcy uwolnili zatrzymanych i około 13.30 wrócili przez góry na Słowację z dwoma rannymi, a zabitych po obu stronach nie było. Dowódca 7. Dywizji gen. Eugen Ott przeprosił dowódcę polskiej 21. Dywizji Piechoty Górskiej gen. Józefa Kustronia, zrzucając winę na niepoczytalną jednostkę. Polacy wzmocnili ochronę tunelu i 1 września wysadzili go, dlatego Niemcy nie przejęli go nieuszkodzonego.",
+   "opisZrodla": "1) [G. Bębnik, IPN upamiętnił obrońców Przełęczy Jabłonkowskiej, Instytut Pamięci Narodowej, 2022](https://ipn.gov.pl/pl/aktualnosci/169202,IPN-upamietnil-obroncow-Przeleczy-Jablonkowskiej-Mosty-kolo-Jablonkowa-Czechy-23.html); 2) [P. Zablocki, The Jablunkov Incident, Warfare History Network](https://warfarehistorynetwork.com/article/the-jablunkov-incident/); 3) [K. Świsłowski, II wojna światowa zaczęła się 26 sierpnia, „Wprost”, 26 sierpnia 2015](https://www.wprost.pl/tylko-u-nas/519351/ii-wojna-swiatowa-zaczela-sie-26-sierpnia.html). Pomocniczo: P. Derdej, Westerplatte - Oksywie - Hel 1939, seria Historyczne Bitwy, Bellona, Warszawa 2009, s. 79-80, przypis 15.",
+   "opisUwagi": "K. Świsłowski pisze o 7. Dywizji Górskiej, a pozostali autorzy o 7. Dywizji Piechoty."
+  },
+  {
+   "id": "w1-3-17",
+   "typ": "znacznik",
+   "nr": "1.3.17",
+   "nazwa": "Mobilizacja powszechna w Polsce",
+   "data": "29–30 sierpnia 1939 r.",
+   "lat": 52.23,
+   "lng": 21.01,
+   "symbol": "pobor",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "29 sierpnia 1939 r. prezydent Ignacy Mościcki zarządził w Polsce mobilizację powszechną, którą tego samego dnia odwołano, a 30 sierpnia ogłoszono ponownie. Od 23 sierpnia trwała już mobilizacja alarmowa, prowadzona bez rozgłosu za pomocą imiennych kart powołania. Najpierw objęła sześć okręgów korpusów graniczących z Niemcami, a 27 sierpnia pozostałe jednostki przewidziane do cichego powołania. Plan „W-2” z maja 1939 r. pozwalał tak wystawić trzy czwarte wielkich jednostek, w tym całe lotnictwo i kawalerię. Jawne powołanie wstrzymano na żądanie Francji i Wielkiej Brytanii, które czekały na odpowiedź Hitlera i nie chciały dać mu pretekstu do zerwania rozmów. Minister spraw zagranicznych Józef Beck powiedział ambasadorowi USA, że zgodzono się na to bardzo niechętnie, aby okazać lojalność wobec sojuszników. Pierwszym dniem mobilizacji został ostatecznie czwartek 31 sierpnia. Odwołanie i ponowne ogłoszenie rozkazu zdezorganizowało administrację wojskową i cywilną. 1 września rano wojska lądowe były zmobilizowane w około 66 procentach, a skoncentrowane w około 45 procentach. Hitler uznał w Reichstagu nagłą mobilizację za jeden z powodów fiaska mediacji, a powoływanie pozostałych rezerwistów przerwały działania wojenne.",
+   "opisZrodla": "1) [P. Zielony, A więc… mobilizacja!, Przystanek Historia, Instytut Pamięci Narodowej](https://przystanekhistoria.pl/pa2/teksty/128082,A-wiec-mobilizacja.html); 2) W. Włodarkiewicz, Lwów 1939, seria Historyczne Bitwy, Bellona, Warszawa 2003, s. 28-32; 3) [Telegram ambasadora USA w Warszawie A. Biddle'a z 30 sierpnia 1939 r., Foreign Relations of the United States 1939, t. I, dok. 387, Departament Stanu USA](https://history.state.gov/historicaldocuments/frus1939v01/d387). Pomocniczo: L. Wyszczelski, Warszawa 1939, seria Historyczne Bitwy, Bellona, s. 29 i 66. Pomocniczo: [Przemówienie A. Hitlera w Reichstagu 1 września 1939 r., HyperWar, ibiblio](https://www.ibiblio.org/hyperwar/ETO/Dip/german-39.html).",
+   "opisUwagi": "L. Wyszczelski podaje 31 sierpnia jako dzień ogłoszenia, lecz był to pierwszy dzień mobilizacji. W. Włodarkiewicz umieszcza pierwsze zarządzenie 29 sierpnia o godz. 13."
+  },
+  {
+   "id": "w1-2-7",
+   "typ": "znacznik",
+   "nr": "1.2.7",
+   "nazwa": "Plan Peking",
+   "data": "30 sierpnia – 1 września 1939 r.",
+   "lat": 54.52,
+   "lng": 18.55,
+   "symbol": "kotwica",
+   "kolor": "#40c4ff",
+   "panstwa": [
+    "Niemcy",
+    "Wielka Brytania",
+    "Polska"
+   ],
+   "opis": "30 sierpnia 1939 r. o 14.15 niszczyciele ORP „Błyskawica”, „Grom” i „Burza” wyszły z Gdyni do Wielkiej Brytanii. Operacja miała ocalić najnowocześniejsze polskie okręty przed zniszczeniem przez wielokrotnie silniejszą flotę niemiecką. Plan przygotowali kontradm. Jerzy Świrski i kontradm. Józef Unrug, a latem 1939 r. zatwierdził go marszałek Edward Śmigły-Rydz. Zalakowane koperty z rozkazem trafiły do dowódców okrętów 26 sierpnia. 30 sierpnia rano marszałek polecił wykonać plan natychmiast, a o 12.50 z wieży dowództwa floty nadano sygnał „Wykonać Peking”. Zespół minął Hel, w nocy przeszedł cieśniny duńskie i przez Kattegat skierował się na Morze Północne. „Burza”, dowodzona przez Stanisława Nahorskiego, miała w razie ataku silniejszego przeciwnika zostać z tyłu i podjąć walkę. Polacy napotkali niemiecki krążownik z dwoma niszczycielami i byli śledzeni przez samolot, ale żadna ze stron nie otworzyła ognia. 1 września, już po niemieckiej agresji, dwa brytyjskie niszczyciele wprowadziły dywizjon do Leith w zatoce Firth of Forth. Pozostawione na Bałtyku „Wicher” i „Gryf” lotnictwo niemieckie zatopiło w Helu 3 września, a ewakuowane okręty walczyły dalej u boku Royal Navy.",
+   "opisZrodla": "1) P. Derdej, Westerplatte - Oksywie - Hel 1939, Bellona 2009, s. 60, 156-158; 2) [T. Gąsiorowski, Ostatnia misja ORP „Grom”, IPN](https://ipn.gov.pl/pl/historia-z-ipn/218120,Teodor-Gasiorowski-Ostatnia-misja-ORP-Grom.html); 3) [Relacje marynarzy, Kresy-Siberia](https://kresy-siberia.org/?p=62970). Pomocniczo: [Z. Wawer, „Rzeczpospolita”, 2012](https://www.rp.pl/kraj/art13561691-wicher-i-burza-z-francji).",
+   "opisUwagi": "Derdej podaje dotarcie do Wielkiej Brytanii 31 sierpnia wieczorem, pozostałe źródła 1 września. Dowódców dywizjonu i „Błyskawicy” pominięto, bo nie podaje ich żadne z użytych źródeł."
+  },
+  {
+   "id": "w1-2-8",
+   "typ": "znacznik",
+   "nr": "1.2.8",
+   "nazwa": "Prowokacja gliwicka",
+   "data": "31 sierpnia 1939 r.",
+   "lat": 50.313,
+   "lng": 18.689,
+   "symbol": "radio",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Polska",
+    "Niemcy",
+    "Francja"
+   ],
+   "opis": "31 sierpnia 1939 r. około godz. 20 grupa funkcjonariuszy SS i Służby Bezpieczeństwa (SD), udająca Polaków, napadła na niemiecką radiostację w Gliwicach. Napad miał dostarczyć prasie i propagandzie „dowodu” polskiej agresji przed uderzeniem Wehrmachtu, wyznaczonym na następny ranek. Zadanie zlecił około 10 sierpnia szef SD Reinhard Heydrich, a wykonał je oficer SS Alfred Naujocks z kilkoma ludźmi, którzy od połowy miesiąca czekali w gliwickich hotelach. Hasło do akcji przekazano telefonicznie w dniu napadu. Ubrani po cywilnemu napastnicy obezwładnili obsługę, lecz nie znali urządzeń i z trudem uruchomili mikrofon awaryjny. W eter poszło po polsku tylko kilka słów, że radiostacja w Gliwicach znajduje się w polskich rękach, a dalszej części odezwy słuchacze nie usłyszeli. Na miejscu pozostawiono ciało Franciszka Honioka, obywatela niemieckiego i uczestnika powstań śląskich, aresztowanego dzień wcześniej przez Gestapo i zabitego jako rzekomy napastnik. Tej samej nocy upozorowano także ataki na leśniczówkę w Byczynie i placówkę celną w Stodołach, a berlińskie radio już po dwóch godzinach mówiło o polskich prowokacjach. Adolf Hitler powołał się 1 września w Reichstagu na czternaście nocnych incydentów granicznych, ale Gliwic nie wymienił. Mistyfikacja nie powstrzymała Francji i Wielkiej Brytanii od wypowiedzenia wojny, a jej kulisy ujawnił Naujocks w zeznaniu złożonym w Norymberdze w listopadzie 1945 r.",
+   "opisZrodla": "1) [R. Sodel, Prowokacja gliwicka. Od wojny w eterze do wojny światowej, Przystanek Historia, Instytut Pamięci Narodowej](https://przystanekhistoria.pl/pa2/teksty/127917,Prowokacja-gliwicka-Od-wojny-w-eterze-do-wojny-swiatowej.html); 2) [M. Błoński, A. Gumułka, Muzeum w Gliwicach upamiętni Franza Honioka, ofiarę prowokacji gliwickiej, dzieje.pl/PAP, 28 sierpnia 2019](https://dzieje.pl/node/107556); 3) [Zeznanie A. Naujocksa z 20 listopada 1945 r., dokument PS-2751, Harvard Law School Library, Nuremberg Trials Project](https://nuremberg.law.harvard.edu/documents/1202-affidavit-concerning-the-staging?mode=text). Pomocniczo: [R. M. Kennedy, The German Campaign in Poland (1939), Department of the Army, Waszyngton 1956, s. 42-46](https://www.ibiblio.org/hyperwar/USA/DAP-Poland/Campaign-I.html). Pomocniczo: [Przemówienie A. Hitlera w Reichstagu 1 września 1939 r., HyperWar, ibiblio](https://www.ibiblio.org/hyperwar/ETO/Dip/german-39.html).",
+   "opisUwagi": "Naujocks zeznał, że przemówienie trwało trzy do czterech minut, a historycy podają, że słyszano tylko jego początek. Według Naujocksa Honiok był nieprzytomny, gdy go przywieziono, a miejsce i sprawca zabójstwa nie są pewne."
+  }
+ ],
+ "kroki": [
+  {
+   "typ": "kamera",
+   "srodek": [
+    50.2,
+    15
+   ],
+   "zoom": 5,
+   "lot": 0,
+   "kalendarz": false
+  },
+  {
+   "typ": "plansza",
+   "styl": "czolowka",
+   "autor": "II wojna światowa · rozdział 1",
+   "tytul": "Droga do wojny",
+   "podtytul": "luty 1938 – 31 sierpnia 1939 r.",
+   "tekst": "W półtora roku Hitler zajmuje Austrię, Sudety, Pragę i Kłajpedę bez jednej bitwy. Dopiero Polska mówi „nie”.",
+   "rozdzial": "Wstęp",
+   "kalendarz": false,
+   "wazna": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gdansk-1938",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Austria i Sudety",
+   "podtytul": "luty – wrzesień 1938 r.",
+   "tekst": "Hitler przejmuje wojsko, a potem zabiera ziemie bez wojny. Zachód ustępuje, bo chce pokoju.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "napiecie"
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    49.6,
+    13.8
+   ],
+   "zoom": 5.8,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-3-1",
+   "tekst": "Po dwóch skandalach w dowództwie Hitler sam staje na czele sił zbrojnych.",
+   "kalendarz": "4 lutego 1938"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-1-1",
+   "tekst": "Wehrmacht wkracza do Austrii i nikt nie strzela. Następnego dnia kraj zostaje przyłączony do Rzeszy.",
+   "kalendarz": "12 marca 1938",
+   "wazna": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "aneksja-austria-1938",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-3-2",
+   "tekst": "Warszawa daje Litwie 48 godzin na nawiązanie stosunków dyplomatycznych. Kowno się zgadza.",
+   "kamera": true,
+   "zoom": 6,
+   "kalendarz": "17 marca 1938"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-3-3",
+   "tekst": "Czechosłowacja powołuje rezerwistów i obsadza granicę. Hitler czuje się upokorzony i przyspiesza przygotowania.",
+   "kamera": true,
+   "zoom": 6,
+   "kalendarz": "20 maja 1938"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-3-4",
+   "tekst": "Delegaci 32 państw współczują uchodźcom z Niemiec, ale prawie nikt nie chce ich przyjąć.",
+   "kamera": true,
+   "zoom": 6,
+   "kalendarz": "6 lipca 1938"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-3-5",
+   "tekst": "Brytyjski premier dwa razy leci do Hitlera, żeby ratować pokój. Za każdym razem słyszy większe żądania.",
+   "kamera": true,
+   "zoom": 6,
+   "kalendarz": "15 września 1938"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-1-2",
+   "tekst": "Niemcy, Włochy, Wielka Brytania i Francja oddają Rzeszy Sudety. Czechosłowacji nikt nie pyta o zdanie.",
+   "kalendarz": "29 września 1938",
+   "wazna": true
+  },
+  {
+   "typ": "plansza",
+   "styl": "bilans",
+   "tytul": "Dlaczego Zachód ustąpił w Monachium?",
+   "podtytul": "wrzesień 1938 r.",
+   "punkty": [
+    "Strach przed wojną | Miliony ludzi pamiętają I wojnę światową",
+    "Zbrojenia | Wielka Brytania i Francja czują się niegotowe",
+    "Złudzenie | Politycy wierzą, że Hitlerowi chodzi tylko o Niemców w Sudetach",
+    "Skutek | Czechosłowacja traci umocnienia na granicy i nie może się bronić"
+   ],
+   "kalendarz": false
+  },
+  {
+   "typ": "wyczysc",
+   "zostawObszary": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Po Monachium",
+   "podtytul": "październik – grudzień 1938 r.",
+   "tekst": "Czechosłowacja się kurczy, a w Niemczech zaczyna się otwarta przemoc wobec Żydów.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    50.2,
+    15.5
+   ],
+   "zoom": 5.8,
+   "lot": 2.2
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    49.8,
+    13.45
+   ],
+   "zoom": 6.6,
+   "lot": 1.8
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-1-2a",
+   "tekst": "Wehrmacht zajmuje pogranicze strefa po strefie, bez walki.",
+   "kamera": false,
+   "kalendarz": "1 października 1938",
+   "portret": "studio/kroniki/media/portret-leeb.jpg",
+   "portretPodpis": "feldm. Wilhelm von Leeb",
+   "portretZrodlo": "Schwz., Bundesarchiv Bild 183-L08126 · Wikimedia Commons, CC BY-SA 3.0 DE (kadr)",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-L08126,_Wilhelm_Ritter_von_Leeb.jpg"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-1-2a-2",
+   "razem": true,
+   "po": 0.4,
+   "dymek": false,
+   "kamera": false
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-1-2a-3",
+   "razem": true,
+   "po": 0.4,
+   "dymek": false,
+   "kamera": false
+  },
+  {
+   "typ": "obiekt",
+   "id": "aneksja-sudety-1938",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true,
+   "zaStrzalka": true
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv_Bild_146-1970-005-28%2C_Anschluss_sudetendeutscher_Gebiete.jpg?width=1280",
+   "tytul": "Wehrmacht w Sudetach",
+   "podpis": "Materiał propagandowy. Październik 1938 r. Takie sceny radości naziści chętnie pokazywali. Czesi i Żydzi musieli uciekać.",
+   "zrodlo": "autor nieznany, Bundesarchiv · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "link": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1970-005-28%2C_Anschluss_sudetendeutscher_Gebiete.jpg"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-1-2b",
+   "tekst": "Polska żąda od Pragi spornej ziemi i zajmuje ją. W Europie wygląda to na pomaganie Hitlerowi.",
+   "kamera": true,
+   "zoom": 8.6,
+   "kalendarz": "2 października 1938",
+   "portret": "studio/kroniki/media/portret-bortnowski.jpg",
+   "portretPodpis": "gen. Władysław Bortnowski",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:W%C5%82adys%C5%82aw_Bortnowski_(-1938).jpg"
+  },
+  {
+   "typ": "obiekt",
+   "id": "aneksja-zaolzie-1938",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true,
+   "zaStrzalka": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-3-6",
+   "tekst": "Ribbentrop żąda Gdańska oraz autostrady i kolei przez Pomorze. Polska odmawia.",
+   "kamera": true,
+   "zoom": 6,
+   "kalendarz": "24 października 1938",
+   "wazna": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-3-7",
+   "tekst": "Niemcy wyrzucają za granicę około 17 tysięcy Żydów z polskim obywatelstwem. Wielu utyka w Zbąszyniu.",
+   "kamera": true,
+   "zoom": 6.4,
+   "kalendarz": "28 października 1938"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-1-3",
+   "tekst": "Niemcy i Włochy przyznają Węgrom południe Słowacji. Wielkie mocarstwa zachodnie już o nic nie pytają.",
+   "kamera": true,
+   "zoom": 6,
+   "kalendarz": "2 listopada 1938"
+  },
+  {
+   "typ": "obiekt",
+   "id": "aneksja-arbitraz-1938",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-3-8",
+   "tekst": "W całej Rzeszy płoną synagogi i żydowskie sklepy. Do obozów trafia prawie 30 tysięcy Żydów.",
+   "kamera": true,
+   "zoom": 6,
+   "kalendarz": "9 listopada 1938",
+   "wazna": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-3-9",
+   "tekst": "Wielka Brytania przyjmuje blisko 10 tysięcy dzieci. Rodzice muszą zostać i wielu z nich nie przeżyje wojny.",
+   "kalendarz": "1 grudnia 1938"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-3-9-2",
+   "razem": true,
+   "po": 0.4,
+   "dymek": false,
+   "kamera": false
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv_Bild_183-1987-0928-501%2C_England%2C_J%C3%BCdische_Fl%C3%BCchtlingskinder.jpg?width=1280",
+   "tytul": "Dzieci w Anglii",
+   "podpis": "Żydowskie dzieci po przyjeździe, grudzień 1938 r. Większość nigdy więcej nie zobaczyła rodziców.",
+   "zrodlo": "autor nieznany, Bundesarchiv · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "link": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1987-0928-501%2C_England%2C_J%C3%BCdische_Fl%C3%BCchtlingskinder.jpg"
+  },
+  {
+   "typ": "wyczysc",
+   "zostawObszary": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Koniec Czechosłowacji",
+   "podtytul": "marzec – kwiecień 1939 r.",
+   "tekst": "Hitler zajmuje Pragę, chociaż mieszka tam mało Niemców. Teraz już nikt nie wierzy w jego obietnice.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    49.5,
+    17.5
+   ],
+   "zoom": 6,
+   "lot": 2.2
+  },
+  {
+   "typ": "rok",
+   "rok": 1939,
+   "tlo": 1938
+  },
+  {
+   "typ": "obiekt",
+   "id": "obszar-austria",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "obszar-sudety",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "obszar-zaolzie",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "obszar-arbitraz",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-1-4",
+   "tekst": "Słowacja odłącza się od Pragi pod naciskiem Berlina i zostaje państwem zależnym od Niemiec.",
+   "kalendarz": "14 marca 1939"
+  },
+  {
+   "typ": "obiekt",
+   "id": "obszar-slowacja",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    50.125,
+    16.005
+   ],
+   "zoom": 6.6,
+   "lot": 1.8
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-1-5a",
+   "tekst": "Niemieckie kolumny wjeżdżają do Czech i na Morawy. Wojsko czeskie ma rozkaz nie stawiać oporu.",
+   "kamera": false,
+   "kalendarz": "14 marca 1939"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-1-5a-2",
+   "razem": true,
+   "po": 0.4,
+   "dymek": false,
+   "kamera": false
+  },
+  {
+   "typ": "obiekt",
+   "id": "obszar-protektorat",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true,
+   "zaStrzalka": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-1-5",
+   "tekst": "Prezydent Hácha ustępuje w nocy, zastraszony bombardowaniem Pragi. Kraj staje się niemieckim protektoratem.",
+   "kalendarz": "15 marca 1939",
+   "wazna": true
+  },
+  {
+   "typ": "film",
+   "plik": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8e/Why_We_Fight_2%2C_The_Nazis_Strike.ogv/Why_We_Fight_2%2C_The_Nazis_Strike.ogv.240p.vp9.webm",
+   "od": 1340,
+   "do": 1356,
+   "tytul": "Rozbiór Czechosłowacji na mapie",
+   "podpis": "Fragment amerykańskiego filmu propagandowego „The Nazis Strike”, 1943 r.",
+   "zrodlo": "Frank Capra, U.S. War Department · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Why_We_Fight_2,_The_Nazis_Strike.ogv",
+   "dzwiek": false
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    48.59,
+    22.744999999999997
+   ],
+   "zoom": 7.2,
+   "lot": 1.8
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-1-5b",
+   "tekst": "Węgrzy zajmują Ruś Zakarpacką, dzień po ogłoszeniu jej niepodległości.",
+   "kamera": false,
+   "kalendarz": "15 marca 1939"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-1-5b-2",
+   "razem": true,
+   "po": 0.4,
+   "dymek": false,
+   "kamera": false
+  },
+  {
+   "typ": "obiekt",
+   "id": "obszar-rus",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true,
+   "zaStrzalka": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-1-6",
+   "tekst": "Litwa oddaje port pod groźbą najazdu. Hitler przypływa do miasta na pancerniku.",
+   "kamera": true,
+   "zoom": 6.4,
+   "kalendarz": "20 marca 1939"
+  },
+  {
+   "typ": "obiekt",
+   "id": "obszar-klajpeda",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-2-1",
+   "tekst": "Po zajęciu Pragi Londyn zmienia politykę i obiecuje Polsce pomoc.",
+   "kamera": true,
+   "zoom": 5.6,
+   "kalendarz": "31 marca 1939",
+   "wazna": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-3-10",
+   "tekst": "Hitler każe przygotować wojnę z Polską. Wojsko ma być gotowe od 1 września.",
+   "kamera": true,
+   "zoom": 6,
+   "kalendarz": "3 kwietnia 1939",
+   "wazna": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-1-7",
+   "tekst": "Mussolini nie chce być gorszy od Hitlera i zajmuje Albanię.",
+   "kamera": true,
+   "zoom": 6,
+   "kalendarz": "7 kwietnia 1939"
+  },
+  {
+   "typ": "obiekt",
+   "id": "obszar-albania",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "plansza",
+   "styl": "bilans",
+   "tytul": "Zdobycze Hitlera bez wojny",
+   "podtytul": "marzec 1938 – marzec 1939 r.",
+   "punkty": [
+    "12 III 1938 | Austria",
+    "1 X 1938 | Kraj Sudetów",
+    "15 III 1939 | Czechy i Morawy",
+    "23 III 1939 | Kłajpeda",
+    "31 III 1939 | Londyn obiecuje pomoc Polsce"
+   ],
+   "kalendarz": false
+  },
+  {
+   "typ": "wyczysc",
+   "zostawObszary": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Polska mówi „nie”",
+   "podtytul": "kwiecień – lipiec 1939 r.",
+   "tekst": "Hitler zrywa umowę z Warszawą, a Europa szuka sojuszników.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    52,
+    17
+   ],
+   "zoom": 5.4,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-2-2",
+   "tekst": "Hitler zrywa umowę o niestosowaniu przemocy. Pretekstem są brytyjskie gwarancje dla Polski.",
+   "kalendarz": "28 kwietnia 1939"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-3-11",
+   "tekst": "Odchodzi minister, który chciał współpracy z Zachodem. Dla Berlina to znak, że można rozmawiać.",
+   "kamera": true,
+   "zoom": 5,
+   "kalendarz": "3 maja 1939"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-3-12",
+   "tekst": "Minister Beck odrzuca niemieckie żądania. Mówi, że Polska nie odda honoru za pokój.",
+   "kamera": true,
+   "zoom": 6,
+   "kalendarz": "5 maja 1939",
+   "wazna": true
+  },
+  {
+   "typ": "nagranie",
+   "plik": "https://upload.wikimedia.org/wikipedia/commons/c/c8/J%C3%B3zef_Beck_-_Przem%C3%B3wienie_w_Sejmie_-_1939-05-05.ogg",
+   "do": 112,
+   "tytul": "Józef Beck, 5 maja 1939 r.",
+   "podpis": "Minister spraw zagranicznych odpowiada w Sejmie na niemieckie żądania.",
+   "zrodlo": "Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Józef_Beck_-_Przemówienie_w_Sejmie_-_1939-05-05.ogg",
+   "napisy": [
+    {
+     "od": 0,
+     "tekst": "Jedna jest tylko rzecz w życiu ludzi, narodów i państw,"
+    },
+    {
+     "od": 7.4,
+     "tekst": "która jest bezcenna."
+    },
+    {
+     "od": 9.1,
+     "tekst": "Tą rzeczą jest honor."
+    }
+   ],
+   "od": 96.5
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-3-13",
+   "tekst": "Kuba, USA i Kanada nie przyjmują 900 uciekinierów z Niemiec. Statek musi wrócić do Europy.",
+   "kamera": true,
+   "zoom": 4,
+   "kalendarz": "13 maja 1939"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-2-3",
+   "tekst": "Niemcy i Włochy obiecują sobie pomoc w każdej wojnie, nawet zaczętej przez jedno z nich.",
+   "kamera": true,
+   "zoom": 5.4,
+   "kalendarz": "22 maja 1939"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-3-14",
+   "tekst": "Polacy oddają sojusznikom kopie Enigmy i metody łamania jej szyfrów.",
+   "kamera": true,
+   "zoom": 6.4,
+   "kalendarz": "25 lipca 1939",
+   "wazna": true
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv_Bild_146-2006-0188%2C_Verschl%C3%BCsselungsger%C3%A4t_%22Enigma%22.jpg?width=1280",
+   "tytul": "Enigma",
+   "podpis": "Niemiecka maszyna szyfrująca w użyciu, 1941 r. Polscy matematycy czytali jej szyfr od końca 1932 r.",
+   "zrodlo": "Lücke, Bundesarchiv · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "link": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-2006-0188%2C_Verschl%C3%BCsselungsger%C3%A4t_%22Enigma%22.jpg"
+  },
+  {
+   "typ": "wyczysc",
+   "zostawObszary": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Ostatni sierpień",
+   "podtytul": "12 – 31 sierpnia 1939 r.",
+   "tekst": "W kilka dni Hitler dogaduje się ze Stalinem i ustala datę ataku.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "bitwa"
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    52,
+    19
+   ],
+   "zoom": 5.2,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-3-15",
+   "tekst": "Zachód i ZSRR nie mogą ustalić, czy Armia Czerwona wejdzie do Polski. Warszawa się na to nie zgadza.",
+   "kamera": true,
+   "zoom": 5,
+   "kalendarz": "12 sierpnia 1939"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-3-16",
+   "tekst": "Hitler zapowiada generałom rychłą wojnę z Polską i żąda bezwzględności.",
+   "kamera": true,
+   "zoom": 5.6,
+   "kalendarz": "22 sierpnia 1939"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-2-4",
+   "tekst": "Dwaj wrogowie podpisują pakt. W tajnym protokole dzielą między siebie Polskę i kraje bałtyckie.",
+   "kamera": true,
+   "zoom": 5,
+   "kalendarz": "23 sierpnia 1939",
+   "wazna": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-2-5",
+   "tekst": "Wielka Brytania i Polska podpisują sojusz. Hitler przesuwa atak o kilka dni.",
+   "kamera": true,
+   "zoom": 5.4,
+   "kalendarz": "25 sierpnia 1939",
+   "wazna": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-2-6",
+   "tekst": "Niemiecki oddział nie wie, że atak odwołano, i zajmuje stację. Tunelu nie udaje mu się zdobyć.",
+   "kamera": true,
+   "zoom": 6.8,
+   "kalendarz": "25 sierpnia 1939"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-3-17",
+   "tekst": "Pod naciskiem sojuszników Polska odwołuje mobilizację, a po dniu ogłasza ją znowu. Wielu żołnierzy się spóźni.",
+   "kamera": true,
+   "zoom": 6,
+   "kalendarz": "29 sierpnia 1939"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-2-7",
+   "tekst": "Trzy polskie niszczyciele płyną do Wielkiej Brytanii, żeby nie zniszczyli ich Niemcy.",
+   "kalendarz": "30 sierpnia 1939"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w1-2-8",
+   "tekst": "Esesmani udają Polaków i napadają na niemiecką radiostację. Rano ma się zacząć wojna.",
+   "kamera": true,
+   "zoom": 6.6,
+   "kalendarz": "31 sierpnia 1939",
+   "wazna": true
+  },
+  {
+   "typ": "plansza",
+   "styl": "bilans",
+   "tytul": "Noc przed wojną",
+   "podtytul": "31 sierpnia 1939 r.",
+   "punkty": [
+    "Niemcy | Około 1,6 miliona żołnierzy na granicach Polski",
+    "Polska | Mobilizacja trwa, część wojska jest jeszcze w drodze",
+    "ZSRR | Czeka zgodnie z tajnym protokołem",
+    "Wielka Brytania i Francja | Obiecały pomoc"
+   ],
+   "kalendarz": false
+  },
+  {
+   "typ": "plansza",
+   "styl": "napisy",
+   "kalendarz": false,
+   "wazna": true,
+   "czas": 20
+  }
+ ]
+}

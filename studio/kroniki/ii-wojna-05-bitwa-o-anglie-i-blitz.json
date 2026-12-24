@@ -1,0 +1,1651 @@
+{
+ "tytul": "Bitwa o Anglię i Blitz",
+ "opis": "Rozdział 5 kroniki „II Wojna Światowa”. Punkty i strzałki są zapisane w tej kronice (pole „wlasne”), nie ma ich na zwykłej mapie. Numer wpisu z projektu jest w polu „nr”. „materialy” – zdjęcia i portrety do wybrania w studiu (✎ przy „II Wojna Światowa” → Materiały).",
+ "mapa": "mapa-historyczna",
+ "seria": "ii-wojna-swiatowa",
+ "rozdzialSerii": 5,
+ "rok": 1940,
+ "tlo": 1939,
+ "muzyka": "bitwa",
+ "czasAuto": true,
+ "rytm": true,
+ "dzwiekSymboli": true,
+ "kalendarz": true,
+ "os": true,
+ "dzienWojny": "1 września 1939",
+ "autor": "Terra Historica",
+ "zrodla": [
+  "Opisy wydarzeń | Źródła są pod opisem każdego punktu i każdej strzałki."
+ ],
+ "materialy": [
+  {
+   "rodzaj": "portret",
+   "osoba": "dowding",
+   "tytul": "marsz. lotn. Hugh Dowding",
+   "szukaj": "Hugh Dowding",
+   "kroki": [
+    "w5-1-1"
+   ],
+   "id": "m1"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "michal",
+   "tytul": "król Michał I",
+   "szukaj": "Michael I of Romania 1944",
+   "kroki": [
+    "w5-1-1a",
+    "w5-1-3a",
+    "w5-1-3b"
+   ],
+   "id": "m2"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "goring",
+   "tytul": "Hermann Göring",
+   "szukaj": "Hermann Göring Bundesarchiv",
+   "kroki": [
+    "w5-1-3"
+   ],
+   "id": "m3"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "kesselring",
+   "tytul": "feldm. Albert Kesselring",
+   "szukaj": "Albert Kesselring",
+   "kroki": [
+    "w5-1-3a"
+   ],
+   "id": "m4"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "churchill",
+   "tytul": "Winston Churchill",
+   "szukaj": "Winston Churchill 1941",
+   "kroki": [
+    "w5-3-2"
+   ],
+   "id": "m5"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "urbanowicz",
+   "tytul": "Witold Urbanowicz",
+   "szukaj": "Witold Urbanowicz",
+   "kroki": [
+    "w5-1-6"
+   ],
+   "id": "m6"
+  },
+  {
+   "rodzaj": "zdjecie",
+   "szukaj": "303 Squadron Northolt 1940",
+   "tytul": "Piloci Dywizjonu 303",
+   "podpis": "Lotnisko Northolt, jesień 1940 r.",
+   "po": "w5-1-6",
+   "id": "m7"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "hess",
+   "tytul": "Rudolf Hess",
+   "szukaj": "Rudolf Hess Bundesarchiv",
+   "kroki": [
+    "w5-2-6"
+   ],
+   "id": "m8"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "attlee",
+   "tytul": "Clement Attlee",
+   "szukaj": "Clement Attlee",
+   "kroki": [
+    "w5-3-10"
+   ],
+   "id": "m9"
+  }
+ ],
+ "wlasne": [
+  {
+   "id": "w5-3-1",
+   "typ": "ruch",
+   "nr": "5.3.1",
+   "nazwa": "Dzieci z miast → brytyjska prowincja",
+   "data": "1–3 września 1939 r.",
+   "pkt": [
+    [
+     51.51,
+     -0.12
+    ],
+    [
+     51.3,
+     -1.6
+    ],
+    [
+     50.75,
+     -3.0
+    ]
+   ],
+   "kolor": "#ffab40",
+   "rodzajRuchu": "ewakuacja",
+   "grubosc": 4,
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "Od 1 do 3 września 1939 r. władze brytyjskie w ramach operacji „Pied Piper” wywiozły z wielkich miast na prowincję prawie 1,5 miliona osób, głównie dzieci. Obawiano się masowych nalotów zaraz po wybuchu wojny, a plan oparto na raporcie komisji Johna Andersona z lipca 1938 r. Zorganizowaną grupą wyjechało 827 tysięcy dzieci szkolnych, 524 tysiące matek z małymi dziećmi oraz kobiety w ciąży, osoby niewidome, nauczyciele i opiekunowie. Pierwsze transporty ruszyły wczesnym rankiem 1 września, przede wszystkim pociągami, a część dzieci popłynęła parowcami. Z Londynu wyjechała około połowa uczniów, z Manchesteru i Liverpoolu ponad 60 procent, a z Sheffield tylko 15 procent. Celem były wsie i małe miasta w „strefach przyjęcia”, gdzie właściciele wolnych pokoi musieli za opłatą przyjąć ewakuowanych. Pociągi odjeżdżały poza rozkładem, dlatego wiele grup trafiło gdzie indziej, niż planowano, a gospodarze często sami wybierali dzieci w salach zbiórek. Wyjazd był dobrowolny, lecz rodzice zwykle poznawali nowy adres dziecka dopiero z pocztówki. Spodziewane bombardowania nie nastąpiły, więc do 8 stycznia 1940 r. wróciło około 900 tysięcy osób. Ewakuację ponawiano na mniejszą skalę w 1940 i 1944 r., a zetknięcie wsi z biedą miejskich rodzin wywołało debatę o opiece społecznej.",
+   "opisZrodla": "1) [R. M. Titmuss, Problems of Social Policy, HMSO, 1950, rozdz. VII](https://www.ibiblio.org/hyperwar/UN/UK/UK-Civil-Social/UK-Civil-Social-7.html), s. 101-108 i [rozdz. X](https://www.ibiblio.org/hyperwar/UN/UK/UK-Civil-Social/UK-Civil-Social-10.html), s. 171-172; 2) [M. Johnston, Operation Pied Piper: Britain’s Forgotten War Children, „La Vie des idées”, 23 XII 2021](https://laviedesidees.fr/Operation-Pied-Piper-Britain-s-Forgotten-War-Children); 3) [G. Huxford, Child Evacuees in the Second World War: Operation Pied Piper at 80, History of government blog, 30 VIII 2019](https://history.blog.gov.uk/2019/08/30/child-evacuees-in-the-second-world-war-operation-pied-piper-at-80/). Pomocniczo: [The Evacuated Children of the Second World War, Imperial War Museums](https://www.iwm.org.uk/history/the-evacuated-children-of-the-second-world-war).",
+   "opisUwagi": "Titmuss podaje sumę 1 473 000, a w tabeli 1 476 391. Około dwóch milionów ludzi wyjechało ponadto na własną rękę."
+  },
+  {
+   "id": "w5-3-1-2",
+   "typ": "ruch",
+   "nr": "5.3.1",
+   "nazwa": "Dzieci z miast → brytyjska prowincja",
+   "data": "1–3 września 1939 r.",
+   "pkt": [
+    [
+     53.48,
+     -2.24
+    ],
+    [
+     53.2,
+     -3.4
+    ]
+   ],
+   "kolor": "#ffab40",
+   "rodzajRuchu": "ewakuacja",
+   "grubosc": 4,
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "Od 1 do 3 września 1939 r. władze brytyjskie w ramach operacji „Pied Piper” wywiozły z wielkich miast na prowincję prawie 1,5 miliona osób, głównie dzieci. Obawiano się masowych nalotów zaraz po wybuchu wojny, a plan oparto na raporcie komisji Johna Andersona z lipca 1938 r. Zorganizowaną grupą wyjechało 827 tysięcy dzieci szkolnych, 524 tysiące matek z małymi dziećmi oraz kobiety w ciąży, osoby niewidome, nauczyciele i opiekunowie. Pierwsze transporty ruszyły wczesnym rankiem 1 września, przede wszystkim pociągami, a część dzieci popłynęła parowcami. Z Londynu wyjechała około połowa uczniów, z Manchesteru i Liverpoolu ponad 60 procent, a z Sheffield tylko 15 procent. Celem były wsie i małe miasta w „strefach przyjęcia”, gdzie właściciele wolnych pokoi musieli za opłatą przyjąć ewakuowanych. Pociągi odjeżdżały poza rozkładem, dlatego wiele grup trafiło gdzie indziej, niż planowano, a gospodarze często sami wybierali dzieci w salach zbiórek. Wyjazd był dobrowolny, lecz rodzice zwykle poznawali nowy adres dziecka dopiero z pocztówki. Spodziewane bombardowania nie nastąpiły, więc do 8 stycznia 1940 r. wróciło około 900 tysięcy osób. Ewakuację ponawiano na mniejszą skalę w 1940 i 1944 r., a zetknięcie wsi z biedą miejskich rodzin wywołało debatę o opiece społecznej.",
+   "opisZrodla": "1) [R. M. Titmuss, Problems of Social Policy, HMSO, 1950, rozdz. VII](https://www.ibiblio.org/hyperwar/UN/UK/UK-Civil-Social/UK-Civil-Social-7.html), s. 101-108 i [rozdz. X](https://www.ibiblio.org/hyperwar/UN/UK/UK-Civil-Social/UK-Civil-Social-10.html), s. 171-172; 2) [M. Johnston, Operation Pied Piper: Britain’s Forgotten War Children, „La Vie des idées”, 23 XII 2021](https://laviedesidees.fr/Operation-Pied-Piper-Britain-s-Forgotten-War-Children); 3) [G. Huxford, Child Evacuees in the Second World War: Operation Pied Piper at 80, History of government blog, 30 VIII 2019](https://history.blog.gov.uk/2019/08/30/child-evacuees-in-the-second-world-war-operation-pied-piper-at-80/). Pomocniczo: [The Evacuated Children of the Second World War, Imperial War Museums](https://www.iwm.org.uk/history/the-evacuated-children-of-the-second-world-war).",
+   "opisUwagi": "Titmuss podaje sumę 1 473 000, a w tabeli 1 476 391. Około dwóch milionów ludzi wyjechało ponadto na własną rękę."
+  },
+  {
+   "id": "w5-3-1-3",
+   "typ": "ruch",
+   "nr": "5.3.1",
+   "nazwa": "Dzieci z miast → brytyjska prowincja",
+   "data": "1–3 września 1939 r.",
+   "pkt": [
+    [
+     52.48,
+     -1.9
+    ],
+    [
+     52.4,
+     -3.2
+    ]
+   ],
+   "kolor": "#ffab40",
+   "rodzajRuchu": "ewakuacja",
+   "grubosc": 4,
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "Od 1 do 3 września 1939 r. władze brytyjskie w ramach operacji „Pied Piper” wywiozły z wielkich miast na prowincję prawie 1,5 miliona osób, głównie dzieci. Obawiano się masowych nalotów zaraz po wybuchu wojny, a plan oparto na raporcie komisji Johna Andersona z lipca 1938 r. Zorganizowaną grupą wyjechało 827 tysięcy dzieci szkolnych, 524 tysiące matek z małymi dziećmi oraz kobiety w ciąży, osoby niewidome, nauczyciele i opiekunowie. Pierwsze transporty ruszyły wczesnym rankiem 1 września, przede wszystkim pociągami, a część dzieci popłynęła parowcami. Z Londynu wyjechała około połowa uczniów, z Manchesteru i Liverpoolu ponad 60 procent, a z Sheffield tylko 15 procent. Celem były wsie i małe miasta w „strefach przyjęcia”, gdzie właściciele wolnych pokoi musieli za opłatą przyjąć ewakuowanych. Pociągi odjeżdżały poza rozkładem, dlatego wiele grup trafiło gdzie indziej, niż planowano, a gospodarze często sami wybierali dzieci w salach zbiórek. Wyjazd był dobrowolny, lecz rodzice zwykle poznawali nowy adres dziecka dopiero z pocztówki. Spodziewane bombardowania nie nastąpiły, więc do 8 stycznia 1940 r. wróciło około 900 tysięcy osób. Ewakuację ponawiano na mniejszą skalę w 1940 i 1944 r., a zetknięcie wsi z biedą miejskich rodzin wywołało debatę o opiece społecznej.",
+   "opisZrodla": "1) [R. M. Titmuss, Problems of Social Policy, HMSO, 1950, rozdz. VII](https://www.ibiblio.org/hyperwar/UN/UK/UK-Civil-Social/UK-Civil-Social-7.html), s. 101-108 i [rozdz. X](https://www.ibiblio.org/hyperwar/UN/UK/UK-Civil-Social/UK-Civil-Social-10.html), s. 171-172; 2) [M. Johnston, Operation Pied Piper: Britain’s Forgotten War Children, „La Vie des idées”, 23 XII 2021](https://laviedesidees.fr/Operation-Pied-Piper-Britain-s-Forgotten-War-Children); 3) [G. Huxford, Child Evacuees in the Second World War: Operation Pied Piper at 80, History of government blog, 30 VIII 2019](https://history.blog.gov.uk/2019/08/30/child-evacuees-in-the-second-world-war-operation-pied-piper-at-80/). Pomocniczo: [The Evacuated Children of the Second World War, Imperial War Museums](https://www.iwm.org.uk/history/the-evacuated-children-of-the-second-world-war).",
+   "opisUwagi": "Titmuss podaje sumę 1 473 000, a w tabeli 1 476 391. Około dwóch milionów ludzi wyjechało ponadto na własną rękę."
+  },
+  {
+   "id": "w5-1-2",
+   "typ": "znacznik",
+   "nr": "5.1.2",
+   "nazwa": "Rozkaz przygotowania operacji „Lew Morski”",
+   "data": "16 lipca 1940 r.",
+   "lat": 52.505,
+   "lng": 13.37,
+   "symbol": "plan",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy",
+    "Wielka Brytania",
+    "Francja"
+   ],
+   "opis": "16 lipca 1940 r. Adolf Hitler, kanclerz Niemiec i naczelny dowódca sił zbrojnych, podpisał dyrektywę nr 16 o przygotowaniu lądowania w Anglii pod kryptonimem „Seelöwe” (Lew Morski). Wielka Brytania po klęsce Francji nie podjęła rokowań, a 2 lipca trzy rodzaje sił zbrojnych dostały już wstępne polecenie rozważenia inwazji. Zarys planu przedstawiło 13 lipca w Berghofie dowództwo wojsk lądowych. Dyrektywa stwierdzała, że operacja zostanie przeprowadzona „jeśli to będzie konieczne”, a jej celem ma być pozbawienie Anglii roli bazy do walki z Niemcami. Przewidywała zaskakujące przejście kanału La Manche na szerokim froncie od Ramsgate po rejon na zachód od wyspy Wight i gotowość do połowy sierpnia. Warunkiem było takie osłabienie lotnictwa brytyjskiego, żeby nie mogło zagrozić przeprawie, oraz zamknięcie jej skrzydeł polami minowymi. Pierwszy rzut miało stanowić 13 dywizji, a marynarka obliczyła, że ich przewiezienie wymaga 155 transportowców i ponad 1700 barek. Dowódca marynarki adm. Erich Raeder uważał szeroki front za zgubny, więc po sporach zmniejszono pierwszy rzut do dziewięciu dywizji. 31 lipca Hitler przyznał, że lądowanie nie będzie możliwe przed połową września, a o jego losie rozstrzygnie ofensywa Luftwaffe. Zarekwirowanie statków, kutrów i holowników zakłóciło niemiecki przewóz węgla, rudy i żywności, a historycy do dziś spierają się, czy Hitler naprawdę zamierzał lądować, czy głównie wywierał nacisk.",
+   "opisZrodla": "1) W. Król, Wielka Brytania 1940, Bellona, 1999, s. 25-28; 2) [B. Collier, The Defence of the United Kingdom, HMSO, 1957, rozdz. IX](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-9.html), s. 146, 159-160 i [rozdz. XI](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-11.html), s. 175-179; 3) [W. Murray, Strategy for Defeat: The Luftwaffe 1933-1945, Air University Press, 1983, rozdz. II](https://www.ibiblio.org/hyperwar/AAF/AAF-Luftwaffe/AAF-Luftwaffe-2.html), s. 44-46 i [rozdz. III](https://www.ibiblio.org/hyperwar/AAF/AAF-Luftwaffe/AAF-Luftwaffe-3.html), s. 108. Pomocniczo: [Dyrektywa nr 16, przekład angielski, World War II Database](https://ww2db.com/doc.php?q=316).",
+   "opisUwagi": "Król podaje termin 15 września jako zapisany w dyrektywie, ale jej tekst nakazuje zakończyć przygotowania do połowy sierpnia, a wrzesień wskazano dopiero 31 lipca."
+  },
+  {
+   "id": "w5-1-1",
+   "typ": "znacznik",
+   "nr": "5.1.1",
+   "nazwa": "Początek bitwy o Anglię",
+   "data": "10 lipca 1940 r.",
+   "lat": 51.13,
+   "lng": 1.31,
+   "symbol": "zestrzelenie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy",
+    "Wielka Brytania",
+    "Francja",
+    "Belgia",
+    "Holandia"
+   ],
+   "opis": "10 lipca 1940 r. walką lotniczą nad konwojem koło Dover zaczęła się, według rachuby brytyjskiej, bitwa o Anglię. Od początku lipca niemieckie bombowce coraz częściej atakowały w dzień porty i statki, a po upadku Francji miały lotniska tuż za kanałem La Manche. Luftwaffe użyła dwóch flot powietrznych z Francji, Belgii i Holandii, którymi dowodzili feldm. Albert Kesselring i feldm. Hugo Sperrle. Brytyjskim Dowództwem Lotnictwa Myśliwskiego kierował marszałek lotnictwa Hugh Dowding, mający do dyspozycji sieć radarów i naziemne stanowiska naprowadzania. Około 13.30 radary wykryły samoloty gromadzące się nad Calais, a wkrótce około 20 bombowców Dornier 17 z eskortą około 50 myśliwców nadleciało nad konwój. Sześć osłaniających go Hurricane’ów z 111. Dywizjonu RAF wsparły części czterech innych dywizjonów, a Niemcy zatopili tylko jeden mały statek. W tym samym czasie bomby spadły na port Falmouth w Kornwalii i na Swansea w Walii, gdzie zginęło około 30 cywilów. Myśliwce brytyjskie wykonały tego dnia ponad 600 lotów, a radarowe ostrzeganie sprawdziło się także przy większym nalocie. Luftwaffe straciła 13 samolotów, a Dowództwo Lotnictwa Myśliwskiego sześć. Data jest umowna: Brytyjczycy przyjęli ją, żeby ustalić, kogo uznać za uczestnika bitwy, natomiast w Niemczech początek liczy się zwykle od sierpniowej ofensywy przeciw lotniskom.",
+   "opisZrodla": "1) W. Król, Wielka Brytania 1940, Bellona, 1999, s. 30, 36-37; 2) [B. Collier, The Defence of the United Kingdom, HMSO, 1957, rozdz. X](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-10.html), s. 163-167 i [dodatek X](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-X.html), s. 451; 3) [Introduction to the Phases of the Battle of Britain, Royal Air Force Museum](https://www.rafmuseum.org.uk/research/online-exhibitions/history-of-the-battle-of-britain/introduction-to-the-phases-of-the-battle-of-britain). Pomocniczo: [A. Scriba, Pläne zur Invasion in England, LeMO, Deutsches Historisches Museum, 2015](https://www.dhm.de/lemo/kapitel/zweiter-weltkrieg/kriegsverlauf/seeloewe) (początek bitwy 13 sierpnia).",
+   "opisUwagi": "Król podaje dwa zniszczone myśliwce brytyjskie, Collier sześć. RAF Museum zaczyna pierwszą fazę już 26 czerwca, a niemiecka historiografia (LeMO) całą bitwę 13 sierpnia."
+  },
+  {
+   "id": "w5-1-1a",
+   "typ": "ruch",
+   "nr": "5.1.1a",
+   "nazwa": "Luftwaffe → konwoje w kanale La Manche i porty",
+   "data": "10 lipca – 12 sierpnia 1940 r.",
+   "pkt": [
+    [
+     50.95,
+     1.85
+    ],
+    [
+     51.05,
+     1.5
+    ],
+    [
+     51.13,
+     1.31
+    ]
+   ],
+   "kolor": "#ffd600",
+   "rodzajRuchu": "lotniczy",
+   "grubosc": 5,
+   "panstwa": [
+    "Wielka Brytania",
+    "Niemcy"
+   ],
+   "opis": "Od 10 lipca do 12 sierpnia 1940 r. Luftwaffe niemal codziennie atakowała konwoje w kanale La Manche oraz porty południowej i wschodniej Anglii. Naloty miały osłabić brytyjską żeglugę i flotę, a przede wszystkim wciągnąć do walki i wykrwawić myśliwce przed główną ofensywą. Bombowce i samoloty nurkujące Junkers 87 startowały z lotnisk między Belgią a Normandią, osłaniane przez Messerschmitty 109 i 110. Konwojów broniły głównie 11. Grupa Myśliwska wicemarszałka lotnictwa Keitha Parka na południowym wschodzie i 10. Grupa na zachód od niej. 19 lipca koło Folkestone eskortujący statki 141. Dywizjon RAF stracił sześć z dziewięciu dwumiejscowych Defiantów, a 27 lipca bomby zatopiły dwa niszczyciele, w tym „Wren” pod Aldeburgh. 8 sierpnia około 300 samolotów kilkakrotnie uderzyło na konwój CW 9, który po ataku ścigaczy i lotnictwa stracił co najmniej siedem statków. 11 sierpnia celem było Portland, a 12 sierpnia także lotniska Manston, Lympne i Hawkinge oraz sześć stacji radarowych, z których jedna, w Ventnor, zamilkła do 23 sierpnia. Między przylądkiem Land’s End a ujściem Tamizy lotnictwo zatopiło w pięć tygodni tylko około 30 tys. ton statków, choć co tydzień płynęło tamtędy blisko milion ton. Luftwaffe straciła w tym czasie 286 samolotów, a brytyjskie Dowództwo Lotnictwa Myśliwskiego 150. Walki pokazały, że Messerschmitt 110 i Junkers 87 są zbyt podatne na ataki myśliwców, ale kosztowały RAF wielu doświadczonych pilotów.",
+   "opisZrodla": "1) W. Król, Wielka Brytania 1940, Bellona, 1999, s. 36-59; 2) [B. Collier, The Defence of the United Kingdom, HMSO, 1957, rozdz. X](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-10.html), s. 163-171 i [rozdz. XII](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-12.html), s. 183-184; 3) [The Battle of Britain: Phase Two, Royal Air Force Museum](https://www.rafmuseum.org.uk/research/online-exhibitions/history-of-the-battle-of-britain/the-battle-of-britain-phase-two). Pomocniczo: [W. Murray, Strategy for Defeat: The Luftwaffe 1933-1945, Air University Press, 1983, rozdz. II](https://www.ibiblio.org/hyperwar/AAF/AAF-Luftwaffe/AAF-Luftwaffe-2.html), s. 48.",
+   "opisUwagi": "Straty konwoju CW 9: Król podaje siedem statków zatopionych bombami i trzy przez ścigacze, Collier cztery zatopione z powietrza."
+  },
+  {
+   "id": "w5-1-1a-2",
+   "typ": "ruch",
+   "nr": "5.1.1a",
+   "nazwa": "Luftwaffe → konwoje w kanale La Manche i porty",
+   "data": "10 lipca – 12 sierpnia 1940 r.",
+   "pkt": [
+    [
+     49.65,
+     -1.62
+    ],
+    [
+     50.3,
+     -2.0
+    ],
+    [
+     50.57,
+     -2.45
+    ]
+   ],
+   "kolor": "#ffd600",
+   "rodzajRuchu": "lotniczy",
+   "grubosc": 5,
+   "panstwa": [
+    "Wielka Brytania",
+    "Niemcy"
+   ],
+   "opis": "Od 10 lipca do 12 sierpnia 1940 r. Luftwaffe niemal codziennie atakowała konwoje w kanale La Manche oraz porty południowej i wschodniej Anglii. Naloty miały osłabić brytyjską żeglugę i flotę, a przede wszystkim wciągnąć do walki i wykrwawić myśliwce przed główną ofensywą. Bombowce i samoloty nurkujące Junkers 87 startowały z lotnisk między Belgią a Normandią, osłaniane przez Messerschmitty 109 i 110. Konwojów broniły głównie 11. Grupa Myśliwska wicemarszałka lotnictwa Keitha Parka na południowym wschodzie i 10. Grupa na zachód od niej. 19 lipca koło Folkestone eskortujący statki 141. Dywizjon RAF stracił sześć z dziewięciu dwumiejscowych Defiantów, a 27 lipca bomby zatopiły dwa niszczyciele, w tym „Wren” pod Aldeburgh. 8 sierpnia około 300 samolotów kilkakrotnie uderzyło na konwój CW 9, który po ataku ścigaczy i lotnictwa stracił co najmniej siedem statków. 11 sierpnia celem było Portland, a 12 sierpnia także lotniska Manston, Lympne i Hawkinge oraz sześć stacji radarowych, z których jedna, w Ventnor, zamilkła do 23 sierpnia. Między przylądkiem Land’s End a ujściem Tamizy lotnictwo zatopiło w pięć tygodni tylko około 30 tys. ton statków, choć co tydzień płynęło tamtędy blisko milion ton. Luftwaffe straciła w tym czasie 286 samolotów, a brytyjskie Dowództwo Lotnictwa Myśliwskiego 150. Walki pokazały, że Messerschmitt 110 i Junkers 87 są zbyt podatne na ataki myśliwców, ale kosztowały RAF wielu doświadczonych pilotów.",
+   "opisZrodla": "1) W. Król, Wielka Brytania 1940, Bellona, 1999, s. 36-59; 2) [B. Collier, The Defence of the United Kingdom, HMSO, 1957, rozdz. X](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-10.html), s. 163-171 i [rozdz. XII](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-12.html), s. 183-184; 3) [The Battle of Britain: Phase Two, Royal Air Force Museum](https://www.rafmuseum.org.uk/research/online-exhibitions/history-of-the-battle-of-britain/the-battle-of-britain-phase-two). Pomocniczo: [W. Murray, Strategy for Defeat: The Luftwaffe 1933-1945, Air University Press, 1983, rozdz. II](https://www.ibiblio.org/hyperwar/AAF/AAF-Luftwaffe/AAF-Luftwaffe-2.html), s. 48.",
+   "opisUwagi": "Straty konwoju CW 9: Król podaje siedem statków zatopionych bombami i trzy przez ścigacze, Collier cztery zatopione z powietrza."
+  },
+  {
+   "id": "w5-1-1a-3",
+   "typ": "ruch",
+   "nr": "5.1.1a",
+   "nazwa": "Luftwaffe → konwoje w kanale La Manche i porty",
+   "data": "10 lipca – 12 sierpnia 1940 r.",
+   "pkt": [
+    [
+     51.2,
+     2.9
+    ],
+    [
+     51.6,
+     1.8
+    ],
+    [
+     51.95,
+     1.3
+    ]
+   ],
+   "kolor": "#ffd600",
+   "rodzajRuchu": "lotniczy",
+   "grubosc": 5,
+   "panstwa": [
+    "Wielka Brytania",
+    "Niemcy"
+   ],
+   "opis": "Od 10 lipca do 12 sierpnia 1940 r. Luftwaffe niemal codziennie atakowała konwoje w kanale La Manche oraz porty południowej i wschodniej Anglii. Naloty miały osłabić brytyjską żeglugę i flotę, a przede wszystkim wciągnąć do walki i wykrwawić myśliwce przed główną ofensywą. Bombowce i samoloty nurkujące Junkers 87 startowały z lotnisk między Belgią a Normandią, osłaniane przez Messerschmitty 109 i 110. Konwojów broniły głównie 11. Grupa Myśliwska wicemarszałka lotnictwa Keitha Parka na południowym wschodzie i 10. Grupa na zachód od niej. 19 lipca koło Folkestone eskortujący statki 141. Dywizjon RAF stracił sześć z dziewięciu dwumiejscowych Defiantów, a 27 lipca bomby zatopiły dwa niszczyciele, w tym „Wren” pod Aldeburgh. 8 sierpnia około 300 samolotów kilkakrotnie uderzyło na konwój CW 9, który po ataku ścigaczy i lotnictwa stracił co najmniej siedem statków. 11 sierpnia celem było Portland, a 12 sierpnia także lotniska Manston, Lympne i Hawkinge oraz sześć stacji radarowych, z których jedna, w Ventnor, zamilkła do 23 sierpnia. Między przylądkiem Land’s End a ujściem Tamizy lotnictwo zatopiło w pięć tygodni tylko około 30 tys. ton statków, choć co tydzień płynęło tamtędy blisko milion ton. Luftwaffe straciła w tym czasie 286 samolotów, a brytyjskie Dowództwo Lotnictwa Myśliwskiego 150. Walki pokazały, że Messerschmitt 110 i Junkers 87 są zbyt podatne na ataki myśliwców, ale kosztowały RAF wielu doświadczonych pilotów.",
+   "opisZrodla": "1) W. Król, Wielka Brytania 1940, Bellona, 1999, s. 36-59; 2) [B. Collier, The Defence of the United Kingdom, HMSO, 1957, rozdz. X](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-10.html), s. 163-171 i [rozdz. XII](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-12.html), s. 183-184; 3) [The Battle of Britain: Phase Two, Royal Air Force Museum](https://www.rafmuseum.org.uk/research/online-exhibitions/history-of-the-battle-of-britain/the-battle-of-britain-phase-two). Pomocniczo: [W. Murray, Strategy for Defeat: The Luftwaffe 1933-1945, Air University Press, 1983, rozdz. II](https://www.ibiblio.org/hyperwar/AAF/AAF-Luftwaffe/AAF-Luftwaffe-2.html), s. 48.",
+   "opisUwagi": "Straty konwoju CW 9: Król podaje siedem statków zatopionych bombami i trzy przez ścigacze, Collier cztery zatopione z powietrza."
+  },
+  {
+   "id": "w5-1-3",
+   "typ": "znacznik",
+   "nr": "5.1.3",
+   "nazwa": "Dzień Orła",
+   "data": "13 sierpnia 1940 r.",
+   "lat": 51.33,
+   "lng": 0.03,
+   "symbol": "lotnictwo",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy",
+    "Wielka Brytania"
+   ],
+   "opis": "13 sierpnia 1940 r. operacją „Adlerangriff”, w dniu nazwanym „Adlertag” (Dzień Orła), Luftwaffe rozpoczęła główną ofensywę przeciw brytyjskiemu lotnictwu. 1 sierpnia dyrektywa nr 17 Adolfa Hitlera nakazała jak najszybciej pokonać RAF, żeby umożliwić lądowanie w Anglii. Naczelny dowódca Luftwaffe marszałek Rzeszy Hermann Göring kilka razy odkładał początek z powodu pogody. Brytyjskie Dowództwo Lotnictwa Myśliwskiego marszałka lotnictwa Hugh Dowdinga miało na początku sierpnia 56 dywizjonów. Rano Göring znów przesunął uderzenie na popołudnie, ale część załóg nie dostała rozkazu na czas i poleciała bez umówionej eskorty. Po południu bombowce atakowały w dwóch zgrupowaniach, od wschodu i południa, a w nocy trafiły fabrykę Spitfire’ów w Castle Bromwich. Niemcy wykonali 1485 lotów, w dwóch trzecich myśliwskich, a brytyjskie myśliwce około 700 w dzień i 27 po zmroku. Luftwaffe straciła 45 samolotów, a RAF 13 myśliwców w powietrzu i siedmiu pilotów, podczas gdy meldunki niemieckie mówiły o 88 zestrzelonych maszynach. Żadne lotnisko, od którego zależała obrona myśliwska, nie zostało poważnie uszkodzone, bo wywiad źle rozpoznał ich przeznaczenie. W ciągu tygodnia od 13 do 19 sierpnia Niemcy spisali na straty około 284 samoloty, czyli mniej więcej co dziesiąty z użytych przeciw Wielkiej Brytanii.",
+   "opisZrodla": "1) W. Król, Wielka Brytania 1940, Bellona, 1999, s. 28, 54, 59-61; 2) [B. Collier, The Defence of the United Kingdom, HMSO, 1957, rozdz. XII](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-12.html), s. 183-188; 3) [W. Murray, Strategy for Defeat: The Luftwaffe 1933-1945, Air University Press, 1983, rozdz. II](https://www.ibiblio.org/hyperwar/AAF/AAF-Luftwaffe/AAF-Luftwaffe-2.html), s. 48-50. Pomocniczo: [8 Important Dates in the Battle of Britain, Imperial War Museums](https://www.iwm.org.uk/history/8-important-dates-in-the-battle-of-britain). Pomocniczo: [D. Richards, Royal Air Force 1939-1945, t. I, HMSO, 1953, rozdz. VI](https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-I/UK-RAF-I-6.html), s. 164-165.",
+   "opisUwagi": "Loty brytyjskie: 700 w dzień i 27 po zmroku (Collier) albo łącznie 727 (IWM). Collier podaje siedmiu poległych pilotów RAF, Król czternastu."
+  },
+  {
+   "id": "w5-1-3a",
+   "typ": "ruch",
+   "nr": "5.1.3a",
+   "nazwa": "Luftflotte 2 i 3 → lotniska w południowej Anglii",
+   "data": "13 sierpnia 1940 r.",
+   "pkt": [
+    [
+     50.8,
+     2.6
+    ],
+    [
+     51.1,
+     1.6
+    ],
+    [
+     51.35,
+     0.6
+    ]
+   ],
+   "kolor": "#ffd600",
+   "rodzajRuchu": "lotniczy",
+   "grubosc": 5,
+   "panstwa": [
+    "Wielka Brytania",
+    "Niemcy",
+    "Francja",
+    "Belgia"
+   ],
+   "opis": "13 sierpnia 1940 r. samoloty niemieckiej 2. i 3. Floty Powietrznej wyruszyły z północnej Francji i Belgii na lotniska w południowej Anglii. Zamierzały zniszczyć bazy RAF w hrabstwach Kent, Essex, Sussex i Hampshire oraz rozdzielić brytyjskie myśliwce między dwa kierunki. 2. Flotą Powietrzną dowodził feldm. Albert Kesselring, a 3. Flotą feldm. Hugo Sperrle. Broniły się przed nimi 11. i 10. Grupa Myśliwska RAF, a o świcie w powietrzu było około 120 myśliwców. Rano 80-90 Dornierów 17 podeszło bez osłony wzdłuż ujścia Tamizy i zbombardowało lotnisko Eastchurch na wyspie Sheppey, gdzie zginęło 12 osób, ale baza należała do lotnictwa obrony wybrzeża i po dziesięciu godzinach znów działała. W tym samym czasie dwie formacje Sperrlego nie doleciały do Farnborough i Odiham, bo zatrzymały je myśliwce i chmury. Około południa nad Portland zjawiły się same Messerschmitty 110, które rozminęły się z bombowcami i straciły pięć maszyn. Po 15.30 inne bombowce ciężko uszkodziły Southampton, a lotnisko Detling straciło hangary i stanowisko dowodzenia, w którym zginął komendant bazy. Samoloty wysłane na Middle Wallop i Rochford nie znalazły celu, a 609. Dywizjon RAF rozbił grupę Junkersów 87 nad południowym wybrzeżem. Nalot trafił głównie w bazy bez dywizjonów myśliwskich, więc następnego dnia ataki trzeba było powtórzyć.",
+   "opisZrodla": "1) W. Król, Wielka Brytania 1940, Bellona, 1999, s. 30, 59-62; 2) [B. Collier, The Defence of the United Kingdom, HMSO, 1957, rozdz. XII](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-12.html), s. 184-189; 3) [8 Important Dates in the Battle of Britain, Imperial War Museums](https://www.iwm.org.uk/history/8-important-dates-in-the-battle-of-britain). Pomocniczo: [D. Richards, Royal Air Force 1939-1945, t. I, HMSO, 1953, rozdz. VI](https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-I/UK-RAF-I-6.html), s. 165.",
+   "opisUwagi": "Liczbę Dornierów nad Eastchurch Król podaje jako 72, Collier jako 80-90."
+  },
+  {
+   "id": "w5-1-3a-2",
+   "typ": "ruch",
+   "nr": "5.1.3a",
+   "nazwa": "Luftflotte 2 i 3 → lotniska w południowej Anglii",
+   "data": "13 sierpnia 1940 r.",
+   "pkt": [
+    [
+     49.5,
+     0.1
+    ],
+    [
+     50.4,
+     -0.4
+    ],
+    [
+     50.85,
+     -0.75
+    ]
+   ],
+   "kolor": "#ffd600",
+   "rodzajRuchu": "lotniczy",
+   "grubosc": 5,
+   "panstwa": [
+    "Wielka Brytania",
+    "Niemcy",
+    "Francja",
+    "Belgia"
+   ],
+   "opis": "13 sierpnia 1940 r. samoloty niemieckiej 2. i 3. Floty Powietrznej wyruszyły z północnej Francji i Belgii na lotniska w południowej Anglii. Zamierzały zniszczyć bazy RAF w hrabstwach Kent, Essex, Sussex i Hampshire oraz rozdzielić brytyjskie myśliwce między dwa kierunki. 2. Flotą Powietrzną dowodził feldm. Albert Kesselring, a 3. Flotą feldm. Hugo Sperrle. Broniły się przed nimi 11. i 10. Grupa Myśliwska RAF, a o świcie w powietrzu było około 120 myśliwców. Rano 80-90 Dornierów 17 podeszło bez osłony wzdłuż ujścia Tamizy i zbombardowało lotnisko Eastchurch na wyspie Sheppey, gdzie zginęło 12 osób, ale baza należała do lotnictwa obrony wybrzeża i po dziesięciu godzinach znów działała. W tym samym czasie dwie formacje Sperrlego nie doleciały do Farnborough i Odiham, bo zatrzymały je myśliwce i chmury. Około południa nad Portland zjawiły się same Messerschmitty 110, które rozminęły się z bombowcami i straciły pięć maszyn. Po 15.30 inne bombowce ciężko uszkodziły Southampton, a lotnisko Detling straciło hangary i stanowisko dowodzenia, w którym zginął komendant bazy. Samoloty wysłane na Middle Wallop i Rochford nie znalazły celu, a 609. Dywizjon RAF rozbił grupę Junkersów 87 nad południowym wybrzeżem. Nalot trafił głównie w bazy bez dywizjonów myśliwskich, więc następnego dnia ataki trzeba było powtórzyć.",
+   "opisZrodla": "1) W. Król, Wielka Brytania 1940, Bellona, 1999, s. 30, 59-62; 2) [B. Collier, The Defence of the United Kingdom, HMSO, 1957, rozdz. XII](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-12.html), s. 184-189; 3) [8 Important Dates in the Battle of Britain, Imperial War Museums](https://www.iwm.org.uk/history/8-important-dates-in-the-battle-of-britain). Pomocniczo: [D. Richards, Royal Air Force 1939-1945, t. I, HMSO, 1953, rozdz. VI](https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-I/UK-RAF-I-6.html), s. 165.",
+   "opisUwagi": "Liczbę Dornierów nad Eastchurch Król podaje jako 72, Collier jako 80-90."
+  },
+  {
+   "id": "w5-1-3a-3",
+   "typ": "ruch",
+   "nr": "5.1.3a",
+   "nazwa": "Luftflotte 2 i 3 → lotniska w południowej Anglii",
+   "data": "13 sierpnia 1940 r.",
+   "pkt": [
+    [
+     49.2,
+     -0.4
+    ],
+    [
+     50.3,
+     -1.3
+    ],
+    [
+     51.1,
+     -1.55
+    ]
+   ],
+   "kolor": "#ffd600",
+   "rodzajRuchu": "lotniczy",
+   "grubosc": 5,
+   "panstwa": [
+    "Wielka Brytania",
+    "Niemcy",
+    "Francja",
+    "Belgia"
+   ],
+   "opis": "13 sierpnia 1940 r. samoloty niemieckiej 2. i 3. Floty Powietrznej wyruszyły z północnej Francji i Belgii na lotniska w południowej Anglii. Zamierzały zniszczyć bazy RAF w hrabstwach Kent, Essex, Sussex i Hampshire oraz rozdzielić brytyjskie myśliwce między dwa kierunki. 2. Flotą Powietrzną dowodził feldm. Albert Kesselring, a 3. Flotą feldm. Hugo Sperrle. Broniły się przed nimi 11. i 10. Grupa Myśliwska RAF, a o świcie w powietrzu było około 120 myśliwców. Rano 80-90 Dornierów 17 podeszło bez osłony wzdłuż ujścia Tamizy i zbombardowało lotnisko Eastchurch na wyspie Sheppey, gdzie zginęło 12 osób, ale baza należała do lotnictwa obrony wybrzeża i po dziesięciu godzinach znów działała. W tym samym czasie dwie formacje Sperrlego nie doleciały do Farnborough i Odiham, bo zatrzymały je myśliwce i chmury. Około południa nad Portland zjawiły się same Messerschmitty 110, które rozminęły się z bombowcami i straciły pięć maszyn. Po 15.30 inne bombowce ciężko uszkodziły Southampton, a lotnisko Detling straciło hangary i stanowisko dowodzenia, w którym zginął komendant bazy. Samoloty wysłane na Middle Wallop i Rochford nie znalazły celu, a 609. Dywizjon RAF rozbił grupę Junkersów 87 nad południowym wybrzeżem. Nalot trafił głównie w bazy bez dywizjonów myśliwskich, więc następnego dnia ataki trzeba było powtórzyć.",
+   "opisZrodla": "1) W. Król, Wielka Brytania 1940, Bellona, 1999, s. 30, 59-62; 2) [B. Collier, The Defence of the United Kingdom, HMSO, 1957, rozdz. XII](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-12.html), s. 184-189; 3) [8 Important Dates in the Battle of Britain, Imperial War Museums](https://www.iwm.org.uk/history/8-important-dates-in-the-battle-of-britain). Pomocniczo: [D. Richards, Royal Air Force 1939-1945, t. I, HMSO, 1953, rozdz. VI](https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-I/UK-RAF-I-6.html), s. 165.",
+   "opisUwagi": "Liczbę Dornierów nad Eastchurch Król podaje jako 72, Collier jako 80-90."
+  },
+  {
+   "id": "w5-1-3b",
+   "typ": "ruch",
+   "nr": "5.1.3b",
+   "nazwa": "Luftflotte 5 z Norwegii i Danii → północna Anglia",
+   "data": "15 sierpnia 1940 r.",
+   "pkt": [
+    [
+     58.88,
+     5.64
+    ],
+    [
+     56.9,
+     1.5
+    ],
+    [
+     55.0,
+     -1.4
+    ]
+   ],
+   "kolor": "#ffd600",
+   "rodzajRuchu": "lotniczy",
+   "grubosc": 5,
+   "panstwa": [
+    "Niemcy",
+    "Wielka Brytania",
+    "Norwegia",
+    "Dania"
+   ],
+   "opis": "15 sierpnia 1940 r. niemiecka 5. Flota Powietrzna wyruszyła z Norwegii i Danii nad północną Anglię w jedynym wielkim dziennym nalocie z tego kierunku. Dowództwo Luftwaffe chciało zaatakować równocześnie trzema flotami i zakładało, że Brytyjczycy ściągnęli myśliwce na południe. Flotą dowodził gen. Hans-Jürgen Stumpff, a pierwsza grupa liczyła około 65 bombowców Heinkel 111 i 35 Messerschmittów 110. Północy broniły 13. Grupa Myśliwska wicemarszałka lotnictwa Richarda Saula i 12. Grupa oraz 7. Dywizja Przeciwlotnicza. Około 12.30 koło wysp Farne pierwszą formację zaatakowały Spitfire’y 72. Dywizjonu RAF, a potem kolejne cztery dywizjony. Niemcy zgubili cele, czyli lotniska koło Newcastle i w Yorkshire, i rozrzucili bomby w morze oraz na domy w Sunderlandzie. Druga grupa, około 50 Junkersów 88 z Aalborga bez eskorty, przebiła się mimo ataków nad lotnisko Driffield, gdzie zniszczyła lub ciężko uszkodziła kilkanaście bombowców Whitley i cztery hangary. W obu nalotach Stumpff stracił 16 bombowców i siedem myśliwców, czyli prawie jedną ósmą swoich bombowców i jedną piątą myśliwców dalekiego zasięgu, a RAF żadnego samolotu w walce. W całym kraju Niemcy wykonali 1786 lotów i stracili 75 samolotów, a brytyjskie myśliwce 34 maszyny. Flota nie powtórzyła takiego nalotu, a jej samoloty przeniesiono wkrótce w dużej części do Francji i Belgii.",
+   "opisZrodla": "1) W. Król, Wielka Brytania 1940, Bellona, 1999, s. 30, 62-64; 2) [B. Collier, The Defence of the United Kingdom, HMSO, 1957, rozdz. XII](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-12.html), s. 191-195; 3) [W. Murray, Strategy for Defeat: The Luftwaffe 1933-1945, Air University Press, 1983, rozdz. II](https://www.ibiblio.org/hyperwar/AAF/AAF-Luftwaffe/AAF-Luftwaffe-2.html), s. 48. Pomocniczo: [15th August 1940, Battle of Britain Memorial Trust](https://www.battleofbritainmemorial.org/timeline/15th-august-1940/). Pomocniczo: [The Battle, July-August, New Zealand History, Ministry for Culture and Heritage](https://nzhistory.govt.nz/war/battle-of-britain/the-battle-july-august).",
+   "opisUwagi": "Straty niemieckie całego dnia: 75 samolotów (Collier) albo 57 (New Zealand History)."
+  },
+  {
+   "id": "w5-1-3b-2",
+   "typ": "ruch",
+   "nr": "5.1.3b",
+   "nazwa": "Luftflotte 5 z Norwegii i Danii → północna Anglia",
+   "data": "15 sierpnia 1940 r.",
+   "pkt": [
+    [
+     56.3,
+     10.6
+    ],
+    [
+     55.2,
+     5.0
+    ],
+    [
+     54.05,
+     -0.25
+    ]
+   ],
+   "kolor": "#ffd600",
+   "rodzajRuchu": "lotniczy",
+   "grubosc": 5,
+   "panstwa": [
+    "Niemcy",
+    "Wielka Brytania",
+    "Norwegia",
+    "Dania"
+   ],
+   "opis": "15 sierpnia 1940 r. niemiecka 5. Flota Powietrzna wyruszyła z Norwegii i Danii nad północną Anglię w jedynym wielkim dziennym nalocie z tego kierunku. Dowództwo Luftwaffe chciało zaatakować równocześnie trzema flotami i zakładało, że Brytyjczycy ściągnęli myśliwce na południe. Flotą dowodził gen. Hans-Jürgen Stumpff, a pierwsza grupa liczyła około 65 bombowców Heinkel 111 i 35 Messerschmittów 110. Północy broniły 13. Grupa Myśliwska wicemarszałka lotnictwa Richarda Saula i 12. Grupa oraz 7. Dywizja Przeciwlotnicza. Około 12.30 koło wysp Farne pierwszą formację zaatakowały Spitfire’y 72. Dywizjonu RAF, a potem kolejne cztery dywizjony. Niemcy zgubili cele, czyli lotniska koło Newcastle i w Yorkshire, i rozrzucili bomby w morze oraz na domy w Sunderlandzie. Druga grupa, około 50 Junkersów 88 z Aalborga bez eskorty, przebiła się mimo ataków nad lotnisko Driffield, gdzie zniszczyła lub ciężko uszkodziła kilkanaście bombowców Whitley i cztery hangary. W obu nalotach Stumpff stracił 16 bombowców i siedem myśliwców, czyli prawie jedną ósmą swoich bombowców i jedną piątą myśliwców dalekiego zasięgu, a RAF żadnego samolotu w walce. W całym kraju Niemcy wykonali 1786 lotów i stracili 75 samolotów, a brytyjskie myśliwce 34 maszyny. Flota nie powtórzyła takiego nalotu, a jej samoloty przeniesiono wkrótce w dużej części do Francji i Belgii.",
+   "opisZrodla": "1) W. Król, Wielka Brytania 1940, Bellona, 1999, s. 30, 62-64; 2) [B. Collier, The Defence of the United Kingdom, HMSO, 1957, rozdz. XII](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-12.html), s. 191-195; 3) [W. Murray, Strategy for Defeat: The Luftwaffe 1933-1945, Air University Press, 1983, rozdz. II](https://www.ibiblio.org/hyperwar/AAF/AAF-Luftwaffe/AAF-Luftwaffe-2.html), s. 48. Pomocniczo: [15th August 1940, Battle of Britain Memorial Trust](https://www.battleofbritainmemorial.org/timeline/15th-august-1940/). Pomocniczo: [The Battle, July-August, New Zealand History, Ministry for Culture and Heritage](https://nzhistory.govt.nz/war/battle-of-britain/the-battle-july-august).",
+   "opisUwagi": "Straty niemieckie całego dnia: 75 samolotów (Collier) albo 57 (New Zealand History)."
+  },
+  {
+   "id": "w5-1-4",
+   "typ": "znacznik",
+   "nr": "5.1.4",
+   "nazwa": "Najcięższy dzień",
+   "data": "18 sierpnia 1940 r.",
+   "lat": 51.3,
+   "lng": -0.1,
+   "symbol": "zestrzelenie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy",
+    "Wielka Brytania"
+   ],
+   "opis": "18 sierpnia 1940 r., w dniu nazwanym potem przez Brytyjczyków „najcięższym”, Luftwaffe przeprowadziła trzy duże naloty na lotniska południowej i wschodniej Anglii. Po słabszym dniu przerwy Niemcy wrócili do planu zniszczenia baz, z których kierowano obroną Londynu. Ze strony niemieckiej wykonano około 850 lotów z 2200 członkami załóg, a brytyjskiej 927 lotów z 600 lotnikami. Myśliwcami dowodził marszałek lotnictwa Hugh Dowding, a najbardziej zagrożoną 11. Grupą wicemarszałek lotnictwa Keith Park. Około południa dziewięć Dornierów 17 z 9. eskadry 76. Pułku Bombowego uderzyło tuż nad ziemią na lotnisko Kenley, a inne maszyny bombardowały je z góry. Zniszczono hangary, kilkanaście samolotów i stanowisko dowodzenia, zginęło dziewięć osób, a baza mogła odtąd przyjąć dwa dywizjony zamiast trzech. Tego dnia bomby spadły też na Biggin Hill, Croydon i West Malling, a druga wyprawa z Junkersami 87 zaatakowała Ford, Gosport, Thorney Island i stację radarową Poling, wyłączając ją do końca miesiąca. Trzeciej fali przeszkodziły wieczorem chmury, choć walki trwały na całej trasie przelotu. Niemcy stracili 69-71 samolotów, a Brytyjczycy 68, w tym około 30 myśliwców w powietrzu, a resztę głównie na ziemi. Straty Junkersów 87 były tak duże, że w następnych tygodniach prawie wycofano je z walk nad Anglią.",
+   "opisZrodla": "1) W. Król, Wielka Brytania 1940, Bellona, 1999, s. 69-72; 2) [B. Collier, The Defence of the United Kingdom, HMSO, 1957, rozdz. XII](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-12.html), s. 199; 3) [The Hardest Day, Royal Air Force Museum](https://rafmuseum.org.uk/research/online-exhibitions/history-of-the-battle-of-britain/the-hardest-day). Pomocniczo: [The Battle of Britain’s hardest day, The National Archives](https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/second-world-war/the-battle-of-britains-hardest-day). Pomocniczo: [8 Important Dates in the Battle of Britain, Imperial War Museums](https://www.iwm.org.uk/history/8-important-dates-in-the-battle-of-britain).",
+   "opisUwagi": "Utracone myśliwce brytyjskie: 27 (Collier) albo 31 (RAF Museum, Król). IWM i Richards podają 750 lotów niemieckich, RAF Museum 850."
+  },
+  {
+   "id": "w5-1-4-2",
+   "typ": "znacznik",
+   "nr": "5.1.4",
+   "nazwa": "Najcięższy dzień",
+   "data": "18 sierpnia 1940 r.",
+   "lat": 51.32,
+   "lng": 0.03,
+   "symbol": "zestrzelenie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy",
+    "Wielka Brytania"
+   ],
+   "opis": "18 sierpnia 1940 r., w dniu nazwanym potem przez Brytyjczyków „najcięższym”, Luftwaffe przeprowadziła trzy duże naloty na lotniska południowej i wschodniej Anglii. Po słabszym dniu przerwy Niemcy wrócili do planu zniszczenia baz, z których kierowano obroną Londynu. Ze strony niemieckiej wykonano około 850 lotów z 2200 członkami załóg, a brytyjskiej 927 lotów z 600 lotnikami. Myśliwcami dowodził marszałek lotnictwa Hugh Dowding, a najbardziej zagrożoną 11. Grupą wicemarszałek lotnictwa Keith Park. Około południa dziewięć Dornierów 17 z 9. eskadry 76. Pułku Bombowego uderzyło tuż nad ziemią na lotnisko Kenley, a inne maszyny bombardowały je z góry. Zniszczono hangary, kilkanaście samolotów i stanowisko dowodzenia, zginęło dziewięć osób, a baza mogła odtąd przyjąć dwa dywizjony zamiast trzech. Tego dnia bomby spadły też na Biggin Hill, Croydon i West Malling, a druga wyprawa z Junkersami 87 zaatakowała Ford, Gosport, Thorney Island i stację radarową Poling, wyłączając ją do końca miesiąca. Trzeciej fali przeszkodziły wieczorem chmury, choć walki trwały na całej trasie przelotu. Niemcy stracili 69-71 samolotów, a Brytyjczycy 68, w tym około 30 myśliwców w powietrzu, a resztę głównie na ziemi. Straty Junkersów 87 były tak duże, że w następnych tygodniach prawie wycofano je z walk nad Anglią.",
+   "opisZrodla": "1) W. Król, Wielka Brytania 1940, Bellona, 1999, s. 69-72; 2) [B. Collier, The Defence of the United Kingdom, HMSO, 1957, rozdz. XII](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-12.html), s. 199; 3) [The Hardest Day, Royal Air Force Museum](https://rafmuseum.org.uk/research/online-exhibitions/history-of-the-battle-of-britain/the-hardest-day). Pomocniczo: [The Battle of Britain’s hardest day, The National Archives](https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/second-world-war/the-battle-of-britains-hardest-day). Pomocniczo: [8 Important Dates in the Battle of Britain, Imperial War Museums](https://www.iwm.org.uk/history/8-important-dates-in-the-battle-of-britain).",
+   "opisUwagi": "Utracone myśliwce brytyjskie: 27 (Collier) albo 31 (RAF Museum, Król). IWM i Richards podają 750 lotów niemieckich, RAF Museum 850."
+  },
+  {
+   "id": "w5-1-4-3",
+   "typ": "znacznik",
+   "nr": "5.1.4",
+   "nazwa": "Najcięższy dzień",
+   "data": "18 sierpnia 1940 r.",
+   "lat": 50.8,
+   "lng": -0.8,
+   "symbol": "zestrzelenie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy",
+    "Wielka Brytania"
+   ],
+   "opis": "18 sierpnia 1940 r., w dniu nazwanym potem przez Brytyjczyków „najcięższym”, Luftwaffe przeprowadziła trzy duże naloty na lotniska południowej i wschodniej Anglii. Po słabszym dniu przerwy Niemcy wrócili do planu zniszczenia baz, z których kierowano obroną Londynu. Ze strony niemieckiej wykonano około 850 lotów z 2200 członkami załóg, a brytyjskiej 927 lotów z 600 lotnikami. Myśliwcami dowodził marszałek lotnictwa Hugh Dowding, a najbardziej zagrożoną 11. Grupą wicemarszałek lotnictwa Keith Park. Około południa dziewięć Dornierów 17 z 9. eskadry 76. Pułku Bombowego uderzyło tuż nad ziemią na lotnisko Kenley, a inne maszyny bombardowały je z góry. Zniszczono hangary, kilkanaście samolotów i stanowisko dowodzenia, zginęło dziewięć osób, a baza mogła odtąd przyjąć dwa dywizjony zamiast trzech. Tego dnia bomby spadły też na Biggin Hill, Croydon i West Malling, a druga wyprawa z Junkersami 87 zaatakowała Ford, Gosport, Thorney Island i stację radarową Poling, wyłączając ją do końca miesiąca. Trzeciej fali przeszkodziły wieczorem chmury, choć walki trwały na całej trasie przelotu. Niemcy stracili 69-71 samolotów, a Brytyjczycy 68, w tym około 30 myśliwców w powietrzu, a resztę głównie na ziemi. Straty Junkersów 87 były tak duże, że w następnych tygodniach prawie wycofano je z walk nad Anglią.",
+   "opisZrodla": "1) W. Król, Wielka Brytania 1940, Bellona, 1999, s. 69-72; 2) [B. Collier, The Defence of the United Kingdom, HMSO, 1957, rozdz. XII](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-12.html), s. 199; 3) [The Hardest Day, Royal Air Force Museum](https://rafmuseum.org.uk/research/online-exhibitions/history-of-the-battle-of-britain/the-hardest-day). Pomocniczo: [The Battle of Britain’s hardest day, The National Archives](https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/second-world-war/the-battle-of-britains-hardest-day). Pomocniczo: [8 Important Dates in the Battle of Britain, Imperial War Museums](https://www.iwm.org.uk/history/8-important-dates-in-the-battle-of-britain).",
+   "opisUwagi": "Utracone myśliwce brytyjskie: 27 (Collier) albo 31 (RAF Museum, Król). IWM i Richards podają 750 lotów niemieckich, RAF Museum 850."
+  },
+  {
+   "id": "w5-3-2",
+   "typ": "znacznik",
+   "nr": "5.3.2",
+   "nazwa": "Przemówienie Churchilla o „nielicznych”",
+   "data": "20 sierpnia 1940 r.",
+   "lat": 51.4995,
+   "lng": -0.1246,
+   "symbol": "mikrofon",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Wielka Brytania",
+    "Niemcy"
+   ],
+   "opis": "20 sierpnia 1940 r. premier Winston Churchill wygłosił w Izbie Gmin w Londynie przemówienie, w którym oddał hołd „nielicznym” lotnikom RAF. Bitwa o Anglię trwała wtedy od ponad miesiąca, a Luftwaffe atakowała lotniska na południu kraju. Churchill, który był także ministrem obrony, zabrał głos o 15.52 i omówił cały pierwszy rok wojny. Ocenił straty brytyjskie w tym czasie, razem z cywilami, na 92 tysiące wobec 365 tysięcy w pierwszym roku I wojny światowej. Zapowiedział utrzymanie blokady Niemiec i krajów okupowanych oraz wydzierżawienie Stanom Zjednoczonym na 99 lat baz w Nowej Fundlandii i Indiach Zachodnich. O lotnikach powiedział, że nigdy w dziejach ludzkich konfliktów tak wielu nie zawdzięczało tak wiele tak nielicznym. Zaraz potem szerzej mówił o załogach bombowców, które noc po nocy latały nad Niemcy. Część ówczesnej prasy odnosiła więc pochwałę do całego lotnictwa, a niektóre gazety podkreślały właśnie rolę bombowców. Według historyka Davida Reynoldsa z pilotami myśliwskimi powiązała te słowa broszura Ministerstwa Lotnictwa z 1941 r., a później wspomnienia samego Churchilla. Określenie „nieliczni” (The Few) przyjęło się jako nazwa uczestników bitwy o Anglię, także Polaków walczących w RAF.",
+   "opisZrodla": "1) [War Situation, stenogram Izby Gmin, Hansard, 20 VIII 1940](https://api.parliament.uk/historic-hansard/commons/1940/aug/20/war-situation), kol. 1159-1171; 2) [B. Holman, On „the Few”, Airminded, 31 VIII 2011](https://airminded.org/?p=7698); 3) [„Never in the field of human conflict was so much owed by so many to so few”, wystawa o Churchillu, UK Parliament](https://webtest.parliament.uk/about/living-heritage/transformingsociety/private-lives/yourcountry/collections/churchillexhibition/churchill-the-orator/human-conflict); Uwaga: B. Holman jest historykiem lotnictwa, a jego tekst omawia prasę z epoki i literaturę przedmiotu. Pomocniczo: [70th Anniversary of Churchill’s „The Few”, International Churchill Society](https://winstonchurchill.org/?p=1331).",
+   "opisUwagi": "Historycy spierają się, czy Churchill miał na myśli tylko pilotów myśliwskich (G. Campion), czy także załogi bombowców (Holman)."
+  },
+  {
+   "id": "w5-3-3",
+   "typ": "znacznik",
+   "nr": "5.3.3",
+   "nazwa": "Pierwsze bomby na centrum Londynu",
+   "data": "24/25 sierpnia 1940 r.",
+   "lat": 51.515,
+   "lng": -0.09,
+   "symbol": "nalot",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Wielka Brytania",
+    "Niemcy"
+   ],
+   "opis": "W nocy z 24 na 25 sierpnia 1940 r. niemieckie bomby po raz pierwszy w II wojnie światowej spadły na City, historyczne centrum Londynu. Stolica nie była celem, bo prawo do wydania rozkazu jej bombardowania Hermann Göring, dowódca Luftwaffe, zastrzegł 19 sierpnia dla siebie. Tej nocy wysłano nad Wielką Brytanię 170 bombowców, w tym kilkanaście przeciw zbiornikom paliwa w Thameshaven oraz fabrykom lotniczym w Rochester i Kingston. Brytyjskie nocne myśliwce wykonały 45 lotów, a pilot 615. Dywizjonu zestrzelił jednego Heinkla 111. Załogi, które miały trafić w cele nad Tamizą, zabłądziły w ciemności i zrzuciły ładunek nad miastem. Według tablicy pamiątkowej pierwsza bomba spadła na City kwadrans po północy. Pożary na ulicach London Wall i Fore Street gasiło około 200 pomp strażackich, a bomby trafiły też w Islington, Tottenham, Stepney i East Ham. Najbardziej ucierpiała dzielnica Bethnal Green, gdzie około 100 osób straciło mieszkania. Göring zażądał nazwisk winnych i zagroził dowódcom załóg przeniesieniem do piechoty. Był to pierwszy nalot na City od 1918 r., a rząd brytyjski odpowiedział następnej nocy wysłaniem bombowców nad Berlin.",
+   "opisZrodla": "1) W. Król, Wielka Brytania 1940, Bellona, 1999, s. 81; 2) [B. Collier, The Defence of the United Kingdom, HMSO, 1957, rozdz. XIII](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-13.html), s. 203-207; 3) [D. Sarkar, Author Guest Post, Pen & Sword Blog, 6 IX 2024](https://pen-and-sword.co.uk/blog/author-guest-post-dilip-sarkar-mbe-16). Pomocniczo: [Tablica w miejscu upadku pierwszej bomby na City, Historical Marker Database](https://hmdb.org/m.asp?m=115311).",
+   "opisUwagi": "Większość źródeł uznaje nalot za błąd nawigacji, ale tekst w portalu HistoryNet podważa tę wersję, bo bomby spadały o różnych porach i w różnych miejscach."
+  },
+  {
+   "id": "w5-1-5",
+   "typ": "ruch",
+   "nr": "5.1.5",
+   "nazwa": "RAF → Berlin",
+   "data": "25/26 sierpnia 1940 r.",
+   "pkt": [
+    [
+     52.8,
+     -0.5
+    ],
+    [
+     53.0,
+     4.5
+    ],
+    [
+     52.9,
+     9.0
+    ],
+    [
+     52.52,
+     13.4
+    ]
+   ],
+   "kolor": "#00e5ff",
+   "rodzajRuchu": "rajd-bombowy",
+   "grubosc": 5,
+   "panstwa": [
+    "Wielka Brytania",
+    "Niemcy"
+   ],
+   "opis": "W nocy z 25 na 26 sierpnia 1940 r. brytyjskie bombowce po raz pierwszy zaatakowały Berlin, stolicę Niemiec, oddaloną o blisko 1000 km od ich baz. Premier Winston Churchill chciał odpowiedzieć na bomby, które poprzedniej nocy spadły na Londyn, choć dowództwo RAF wolało cele bliższe i ważniejsze. Dowództwo Lotnictwa Bombowego przeznaczyło do nalotu dwusilnikowe Wellingtony, Hampdeny i Whitleye. Według historii oficjalnej wystartowało 81 maszyn, z których nad miasto dotarło tylko 29. Załogi miały szukać fabryk, lotnisk i węzłów kolejowych, a miasta broniły reflektory i silna artyleria przeciwlotnicza. Berlin zasłaniały chmury, więc wiele bomb spadło na oślep, w tym na dzielnice mieszkaniowe, a część załóg zrzuciła jedynie ulotki. W drodze powrotnej, w złej pogodzie, przepadło sześć samolotów, a kilku lotników wróciło rannych. Zniszczenia były niewielkie, ale nalot podważył zapewnienia marszałka Rzeszy Hermanna Göringa, że nieprzyjaciel nie dosięgnie stolicy. Bombardowania powtórzono w następnych dniach, a 4 września Adolf Hitler publicznie zapowiedział, że w odwecie zetrze brytyjskie miasta z powierzchni ziemi. Historycy oceniają, że naloty przyspieszyły uderzenie na Londyn, lecz nie były jego jedyną przyczyną, bo Niemcy liczyli też na wciągnięcie do walki ostatnich brytyjskich myśliwców.",
+   "opisZrodla": "1) W. Król, Wielka Brytania 1940, Bellona, 1999, s. 82-83, 106; 2) [D. Richards, Royal Air Force 1939-1945, t. I, HMSO, 1953, rozdz. VI](https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-I/UK-RAF-I-6.html), s. 182-183; 3) [R. Grant, The Big B, „Air Force Magazine”, VII 2008](https://www.airandspaceforces.com/article/0708bigb/). Pomocniczo: [B. Collier, The Defence of the United Kingdom, HMSO, 1957, rozdz. XV](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-15.html), s. 233-234. Pomocniczo: [Bombing Berlin and the Battle of Britain, Bomber Command Museum of Canada](https://bombercommandmuseumarchives.ca/s,battleofbritain.html).",
+   "opisUwagi": "Liczba samolotów: 81 (Richards, Grant, Król) albo 52 (muzeum kanadyjskie). Straty: sześć samolotów (muzeum) albo osiem załóg (Król)."
+  },
+  {
+   "id": "w5-1-6",
+   "typ": "znacznik",
+   "nr": "5.1.6",
+   "nazwa": "Dywizjon 303 wchodzi do walki",
+   "data": "31 sierpnia 1940 r.",
+   "lat": 51.553,
+   "lng": -0.418,
+   "symbol": "lotnictwo",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania",
+    "Niemcy",
+    "Polska",
+    "Francja"
+   ],
+   "opis": "31 sierpnia 1940 r. polski 303. Dywizjon Myśliwski im. Tadeusza Kościuszki z lotniska Northolt pod Londynem po raz pierwszy wszedł do walki jako jednostka bojowa. Sformowano go 2 sierpnia w składzie RAF z pilotów, którzy walczyli wcześniej w Polsce i we Francji, i uzbrojono w myśliwce Hurricane. Polskim dowódcą był mjr Zdzisław Krasnodębski, a lotami w szyku kierował brytyjski mjr Ronald Kellett. Szkolenie przyspieszyło wydarzenie z 30 sierpnia, kiedy por. Ludwik Paszkiewicz odłączył się od lotu ćwiczebnego i zestrzelił niemiecki samolot dwusilnikowy. Następnego ranka dywizjon rozpoczął dyżury w 11. Grupie Myśliwskiej, broniącej południowo-wschodniej Anglii. O 17.50 wystartowała eskadra A prowadzona przez Kelletta, a dziesięć minut później eskadra B, która nie napotkała przeciwnika. Nad Kentem eskadra A zaskoczyła grupę Messerschmittów 109, a pewne zwycięstwa zgłosili Kellett, por. Zdzisław Henneberg, ppor. Mirosław Ferić i sierż. Stanisław Karubin. Trwał najtrudniejszy okres bitwy, bo w tygodniu od 31 sierpnia brytyjskie lotnictwo myśliwskie straciło 161 samolotów, a Luftwaffe 189. W ciągu 42 dni dywizjon zgłosił 126 zestrzeleń, ale porównanie z dokumentami niemieckimi obniżyło tę liczbę do około 79, a własne straty wyniosły ośmiu pilotów. Mimo tej korekty zalicza się go do najskuteczniejszych jednostek bitwy o Anglię.",
+   "opisZrodla": "1) W. Król, Wielka Brytania 1940, Bellona, 1999, s. 173-175, 180-181; 2) [P. Devitt, Poles and Czechoslovaks in the Battle of Britain, Royal Air Force Museum, 2020](https://www.rafmuseum.org.uk/blog/poles-and-czechoslovaks-in-the-battle-of-britain/); 3) [P. Kowalski, P. Szymaniak-Kowalska, Dywizjon 303, folder edukacyjny, Instytut Pamięci Narodowej, 2021](https://edukacja.ipn.gov.pl/download/210/691958/IPN-folderdywizjon303-A3wZ-K4.pdf). Pomocniczo: [M. Gasior, The Polish Pilots Who Flew in the Battle of Britain, Imperial War Museums](https://www.iwm.org.uk/history/second-world-war/the-polish-pilots-who-flew-in-the-battle-of-britain). Pomocniczo: [B. Collier, The Defence of the United Kingdom, HMSO, 1957, rozdz. XIII](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-13.html), s. 215.",
+   "opisUwagi": "Paszkiewicz zameldował Dorniera 17 (Król, IWM), a RAF Museum i IPN podają Messerschmitta 110. Zwycięstwa z 31 sierpnia to zgłoszenia pilotów, bez porównania z niemieckimi stratami."
+  },
+  {
+   "id": "w5-1-7",
+   "typ": "znacznik",
+   "nr": "5.1.7",
+   "nazwa": "Dzień Bitwy o Anglię",
+   "data": "15 września 1940 r.",
+   "lat": 51.45,
+   "lng": 0.1,
+   "symbol": "zestrzelenie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy",
+    "Wielka Brytania"
+   ],
+   "opis": "15 września 1940 r. Luftwaffe przeprowadziła dwa wielkie dzienne naloty na Londyn, a dzień ten Brytyjczycy obchodzą jako Dzień Bitwy o Anglię. Dowództwo niemieckie sądziło, że brytyjskie lotnictwo myśliwskie jest bliskie wyczerpania i że jeszcze jedno uderzenie otworzy drogę do inwazji. Bombowce 2. Floty Powietrznej feldm. Alberta Kesselringa leciały z silną eskortą Messerschmittów 109. Obroną kierowali marszałek lotnictwa Hugh Dowding i dowódca 11. Grupy Myśliwskiej wicemarszałek lotnictwa Keith Park, którego stanowisko w Uxbridge odwiedził rano premier Winston Churchill. Około 11.00 radary wykryły gromadzenie się formacji nad Calais i Boulogne, więc Park zdążył zestawić dywizjony parami. Do porannej walki weszły 24 dywizjony, w tym skrzydło pięciu dywizjonów 12. Grupy pod dowództwem mjr. Douglasa Badera. Po południu starło się z Niemcami 31 dywizjonów, wśród nich polskie 302. i 303., a rozproszone bombowce zrzucały ładunek bez wyraźnego celu. Szczątki jednego z Dornierów spadły na dworzec Victoria. Luftwaffe straciła około 60 samolotów, a brytyjskie lotnictwo myśliwskie 26-28, mimo że wieczorny komunikat mówił o 185 zestrzelonych maszynach. Niemcy przekonali się, że nie zdobędą panowania w powietrzu, a dwa dni później Hitler odłożył lądowanie.",
+   "opisZrodla": "1) W. Król, Wielka Brytania 1940, Bellona, 1999, s. 118-120; 2) [B. Collier, The Defence of the United Kingdom, HMSO, 1957, rozdz. XV](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-15.html), s. 242-245; 3) [W. Murray, Strategy for Defeat: The Luftwaffe 1933-1945, Air University Press, 1983, rozdz. II](https://www.ibiblio.org/hyperwar/AAF/AAF-Luftwaffe/AAF-Luftwaffe-2.html), s. 52-54. Pomocniczo: [15th September 1940, Battle of Britain Memorial Trust](https://www.battleofbritainmemorial.org/timeline/15th-september-1940/).",
+   "opisUwagi": "Straty niemieckie: 60 (Collier) albo 61 (Król); brytyjskie: 26 (Collier) albo 28 (Król). Obiegowa wersja, że Dorniera nad dworcem Victoria celowo staranował Hurricane, nie ma potwierdzenia (Memorial Trust)."
+  },
+  {
+   "id": "w5-1-8",
+   "typ": "znacznik",
+   "nr": "5.1.8",
+   "nazwa": "Odłożenie operacji „Lew Morski”",
+   "data": "17 września 1940 r.",
+   "lat": 52.505,
+   "lng": 13.37,
+   "symbol": "odrzucenie",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Niemcy",
+    "Wielka Brytania"
+   ],
+   "opis": "17 września 1940 r. Adolf Hitler odłożył do odwołania operację „Seelöwe” (Lew Morski), czyli lądowanie wojsk niemieckich w Anglii. Najbliższy możliwy termin, początkowo połowa września, przesuwano, bo marynarka potrzebowała dziesięciu dni na rozminowanie i postawienie własnych zapór. Decyzję o wydaniu wstępnego rozkazu Hitler odraczał 11 i 14 września, licząc na zwycięstwo Luftwaffe marszałka Rzeszy Hermanna Göringa. Po stratach z 15 września było jasne, że brytyjskie lotnictwo nie zostało pokonane. Od początku miesiąca bombowce RAF atakowały porty od Ostendy po Hawr, a w nocy na 18 września uszkodziły lub zatopiły w Dunkierce 84 barki. Według danych niemieckich do 21 września przepadło lub ucierpiało 21 ze 170 transportowców i 214 z 1918 barek. Hitler polecił zachować możliwość lądowania w październiku, ale kazał rozproszyć część floty, a 12 października zrezygnował z inwazji w 1940 r. Przygotowania miały odtąd służyć już tylko jako środek nacisku politycznego i wojskowego na Wielką Brytanię. Wywiad brytyjski zauważył, że w pięciu głównych portach liczba barek spadła z 1004 w połowie września do 448 pod koniec października, lecz nie był pewien przyczyn i utrzymywał gotowość obrony. Niemcy przeszli do nocnych bombardowań i walki na szlakach morskich, a do lądowania nigdy nie wrócili.",
+   "opisZrodla": "1) W. Król, Wielka Brytania 1940, Bellona, 1999, s. 117-118, 126, 146; 2) [B. Collier, The Defence of the United Kingdom, HMSO, 1957, rozdz. XIV](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-14.html), s. 221, 225-228; 3) [W. Murray, Strategy for Defeat: The Luftwaffe 1933-1945, Air University Press, 1983, rozdz. II](https://www.ibiblio.org/hyperwar/AAF/AAF-Luftwaffe/AAF-Luftwaffe-2.html), s. 44-46, 54. Pomocniczo: [How Bomber Command Helped Win the Battle of Britain, Imperial War Museums](https://www.iwm.org.uk/history/how-bomber-command-helped-win-the-battle-of-britain). Pomocniczo: [A. Scriba, Pläne zur Invasion in England, LeMO, Deutsches Historisches Museum, 2015](https://www.dhm.de/lemo/kapitel/zweiter-weltkrieg/kriegsverlauf/seeloewe)."
+  },
+  {
+   "id": "w5-1-9",
+   "typ": "znacznik",
+   "nr": "5.1.9",
+   "nazwa": "Umowny koniec bitwy",
+   "data": "31 października 1940 r.",
+   "lat": 51.6,
+   "lng": -0.35,
+   "symbol": "medal",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy",
+    "Wielka Brytania"
+   ],
+   "opis": "31 października 1940 r. przyjmuje się w Wielkiej Brytanii za ostatni dzień bitwy o Anglię. Nie zakończyło jej żadne rozstrzygające starcie, bo dzienne walki słabły przez cały październik wraz z pogarszającą się pogodą. Po wrześniowych stratach Luftwaffe prawie przestała wysyłać w dzień bombowce, a na dużej wysokości nadlatywały Messerschmitty 109 z bombami. 30 października nad południowo-wschodnią Anglię przyleciało jeszcze ponad 100 takich myśliwców, a następnego dnia około 60 i nie doszło do walk. Główny ciężar ofensywy Niemcy przenieśli na nocne bombardowania Londynu i innych miast. W październiku Luftwaffe straciła około 325 samolotów, a brytyjskie Dowództwo Lotnictwa Myśliwskiego marszałka lotnictwa Hugh Dowdinga ponad 100. Od lipca do końca września Niemcy utracili ze wszystkich przyczyn 1636 samolotów, czyli 37 procent stanu z końca czerwca. W Dowództwie Lotnictwa Myśliwskiego poległo od 10 lipca 449 członków załóg, w tym 29 Polaków, siedmiu Czechosłowaków, pięciu Belgów i lotnicy z posiadłości brytyjskich. Rezerwa myśliwców była pod koniec bitwy większa niż latem, brakowało natomiast doświadczonych pilotów. Niemcy nie uznają tej daty za koniec kampanii, ponieważ ich ofensywa powietrzna przeciw Wielkiej Brytanii trwała bez przerwy do maja 1941 r.",
+   "opisZrodla": "1) W. Król, Wielka Brytania 1940, Bellona, 1999, s. 157-159; 2) [B. Collier, The Defence of the United Kingdom, HMSO, 1957, rozdz. XV](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-15.html), s. 245-249 i [dodatek XXV](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-XXV.html), s. 493; 3) [W. Murray, Strategy for Defeat: The Luftwaffe 1933-1945, Air University Press, 1983, rozdz. II](https://www.ibiblio.org/hyperwar/AAF/AAF-Luftwaffe/AAF-Luftwaffe-2.html), s. 53-55. Pomocniczo: [Introduction to the Phases of the Battle of Britain, Royal Air Force Museum](https://www.rafmuseum.org.uk/research/online-exhibitions/history-of-the-battle-of-britain/introduction-to-the-phases-of-the-battle-of-britain).",
+   "opisUwagi": "Koniec bitwy jest umowny: historycy niemieccy łączą ją z Blitzem, który trwał do maja 1941 r."
+  },
+  {
+   "id": "w5-2-1",
+   "typ": "znacznik",
+   "nr": "5.2.1",
+   "nazwa": "Początek Blitzu",
+   "data": "7 września 1940 r.",
+   "lat": 51.506,
+   "lng": -0.02,
+   "symbol": "nalot",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Wielka Brytania",
+    "Niemcy"
+   ],
+   "opis": "7 września 1940 r. zmasowanym nalotem na Londyn Luftwaffe rozpoczęła Blitz, czyli trwającą do maja 1941 r. kampanię bombardowań brytyjskich miast. Zniszczenie portu i dzielnic wschodnich miało sparaliżować stolicę, zmusić do walki ostatnie rezerwy brytyjskich myśliwców i być odwetem za bomby na Berlin. Marszałek Rzeszy Hermann Göring przyjechał nad kanał La Manche, a 2. i 3. Flota Powietrzna wysłały ponad 300 bombowców i około 600 myśliwców. Dowódca 11. Grupy Myśliwskiej RAF wicemarszałek lotnictwa Keith Park osłaniał lotniska, więc większość jego dywizjonów dotarła do nieprzyjaciela dopiero nad celem lub później. Około 17.00 pierwsza fala zbombardowała arsenał w Woolwich, a następne doki, gazownię w Beckton, elektrownię w West Ham i zbiorniki paliwa w Thameshaven. W drodze powrotnej Niemców zaatakował między innymi polski 303. Dywizjon Myśliwski. Od 20.00 do rana około 250 bombowców, kierując się łuną, zrzuciło kolejne 300 ton bomb burzących i 13 tysięcy zapalających. Strażacy walczyli z dziewięcioma pożarami wymagającymi po ponad 100 pomp, a w dokach Surrey z jednym, do którego potrzeba było ponad 300. Zginęło co najmniej 430 mieszkańców i 1600 zostało ciężko rannych, a w powietrzu Niemcy stracili około 40 samolotów, Brytyjczycy 25-28. Londyn bombardowano odtąd przez 57 kolejnych nocy, ale lotniska i stanowiska dowodzenia obrony powietrznej zyskały czas na odbudowę.",
+   "opisZrodla": "1) W. Król, Wielka Brytania 1940, Bellona, 1999, s. 106-111; 2) [B. Collier, The Defence of the United Kingdom, HMSO, 1957, rozdz. XV](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-15.html), s. 233-239; 3) [The Blitz Around Britain, Imperial War Museums](https://www.iwm.org.uk/history/second-world-war/blitz/blitz-around-britain). Pomocniczo: [W. Murray, Strategy for Defeat: The Luftwaffe 1933-1945, Air University Press, 1983, rozdz. II](https://www.ibiblio.org/hyperwar/AAF/AAF-Luftwaffe/AAF-Luftwaffe-2.html), s. 52. Pomocniczo: [D. Richards, Royal Air Force 1939-1945, t. I, HMSO, 1953, rozdz. VI](https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-I/UK-RAF-I-6.html), s. 183-184.",
+   "opisUwagi": "Liczba zabitych: 306 (komunikat z następnego dnia, Król), 430 (IWM), około tysiąca łącznie z ofiarami nocy (Collier)."
+  },
+  {
+   "id": "w5-3-4",
+   "typ": "znacznik",
+   "nr": "5.3.4",
+   "nazwa": "Zatopienie „City of Benares”",
+   "data": "17 września 1940 r.",
+   "lat": 56.7,
+   "lng": -21.25,
+   "symbol": "zatopienie",
+   "kolor": "#ffab40",
+   "panstwa": [
+    "Wielka Brytania",
+    "Niemcy",
+    "Kanada"
+   ],
+   "opis": "17 września 1940 r. niemiecki okręt podwodny U-48 zatopił na Atlantyku brytyjski statek pasażerski „City of Benares”, wiozący do Kanady ewakuowane dzieci. 90 dzieci wysłała rządowa komisja CORB, która od lata umieszczała młodych Brytyjczyków w dominiach, z dala od nalotów. Okrętem dowodził Heinrich Bleichrodt, który wypatrzył statek na zachód od Hebrydów. „City of Benares” wypłynął z Liverpoolu 13 września w konwoju OB 213, a eskorta marynarki odeszła wcześniej na spotkanie innego konwoju. Torpeda trafiła około 22.00, a kapitan nakazał opuścić statek, który zatonął po około godzinie. Sztorm, deszcz i zimno sprawiły, że wielu rozbitków nie przeżyło nocy w łodziach. Po około dobie brytyjski niszczyciel „Hurricane” podjął 105 osób. Jedną łódź odnalazł dopiero po ośmiu dniach samolot Sunderland, a ponad 40 ludzi, w tym sześciu chłopców, zabrał niszczyciel „Anthony”. Z około 400 osób na pokładzie zginęło około 260, w tym 77 dzieci z programu oraz ponad 100 marynarzy z Indii. Po katastrofie rząd wstrzymał wysyłanie dzieci za morze, choć wcześniej bezpiecznie wyjechało ich ponad 2600.",
+   "opisZrodla": "1) [The Story of Child Evacuee Beryl Myatt and the Sinking of the SS City of Benares, Imperial War Museums](https://www.iwm.org.uk/history/second-world-war/battle-of-the-atlantic/child-evacuee-beryl-myatt); 2) [Remembering the City of Benares tragedy, The National Archives](https://blog.nationalarchives.gov.uk/remembering-city-benares-tragedy/); 3) [80 years since the loss of the Children’s Ship, National Museums Liverpool](https://liverpoolmuseums.org.uk/stories/80-years-loss-of-childrens-ship). Pomocniczo: [City of Benares, uboat.net](https://uboat.net/allies/merchants/ship/532.html).",
+   "opisUwagi": "Zabici: 260 z 407 (uboat.net) albo 265, w tym 134 pasażerów i 131 członków załogi (The National Archives). uboat.net podaje datę 18 września, zgodną z czasem niemieckim."
+  },
+  {
+   "id": "w5-2-2",
+   "typ": "znacznik",
+   "nr": "5.2.2",
+   "nazwa": "Bombardowanie Coventry",
+   "data": "14/15 listopada 1940 r.",
+   "lat": 52.408,
+   "lng": -1.51,
+   "symbol": "nalot",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Wielka Brytania",
+    "Niemcy"
+   ],
+   "opis": "W nocy z 14 na 15 listopada 1940 r. Luftwaffe zbombardowała Coventry, ośrodek przemysłu lotniczego i maszynowego w środkowej Anglii. Nalot o kryptonimie „Mondscheinsonate” (Sonata Księżycowa) otwierał serię uderzeń na miasta przemysłowe poza Londynem, a załogi miały wyznaczone konkretne fabryki. Prowadziła 100. Grupa Bombowa, wyposażona w radiowe urządzenia nawigacyjne X, za którą nadleciało około 450 samolotów. Brytyjskie nocne myśliwce wykonały 125 lotów bez jednego zestrzelenia, a artyleria strąciła jeden bombowiec. Od około 20.15 do rana zrzucono 503 tony bomb burzących, miny na spadochronach i około 30 tysięcy bomb zapalających. W ciągu godziny płonęło całe śródmieście, a uszkodzone wodociągi i telefony utrudniały gaszenie ponad 200 pożarów. Spłonęła średniowieczna katedra św. Michała, ucierpiało około 43 tysięcy domów i 21 ważnych zakładów, w tym 12 związanych z przemysłem lotniczym. Zginęło co najmniej 554 mieszkańców, a około 860 odniosło ciężkie rany. Wywiad znał plan operacji z odczytanych depesz Enigmy, ale cel ustalił dopiero 14 listopada po południu, a premierowi Winstonowi Churchillowi wskazywano wcześniej Londyn. 16 listopada zniszczone miasto odwiedził król Jerzy VI, a że Luftwaffe nie ponowiła od razu ciężkiego nalotu, fabryki stopniowo wznawiały pracę.",
+   "opisZrodla": "1) [B. Collier, The Defence of the United Kingdom, HMSO, 1957, rozdz. XVII](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-17.html), s. 261-265 i [dodatek XXX](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-XXX.html), s. 503; 2) [20 facts you might not know about the Coventry Blitz, Coventry City Council](https://www.coventry.gov.uk/coventry-blitz/20-facts-might-not-know-coventry-blitz); 3) [The Bombing of Coventry in WWII, GCHQ, 2021](https://www.gchq.gov.uk/information/the-bombing-of-coventry-in-wwii). Pomocniczo: [D. Richards, Royal Air Force 1939-1945, t. I, HMSO, 1953, rozdz. VII](https://www.ibiblio.org/hyperwar/UN/UK/UK-RAF-I/UK-RAF-I-7.html), s. 210-212. Pomocniczo: [The Blitz Around Britain, Imperial War Museums](https://www.iwm.org.uk/history/second-world-war/blitz/blitz-around-britain).",
+   "opisUwagi": "Liczba zabitych: 554 (Collier, rada miasta) albo 568 (IWM). Twierdzenia, że Churchill poświęcił miasto dla ochrony tajemnicy Enigmy, dokumenty opisane przez GCHQ nie potwierdzają."
+  },
+  {
+   "id": "w5-3-5",
+   "typ": "znacznik",
+   "nr": "5.3.5",
+   "nazwa": "Naloty na Liverpool i Manchester",
+   "data": "20–24 grudnia 1940 r.",
+   "lat": 53.408,
+   "lng": -2.991,
+   "symbol": "nalot",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Od 20 do 24 grudnia 1940 r. Luftwaffe przez kolejne noce bombardowała Liverpool z sąsiednimi portami nad Mersey, a potem Manchester. Celem były doki, przez które szły dostawy zza Atlantyku, oraz okręg przemysłowy Trafford Park z fabrykami samolotów i silników lotniczych. Według danych niemieckich nad Liverpool i Birkenhead dotarło najpierw 205, a następnej nocy 299 samolotów, nad Manchester zaś 270 i 171. Wielu strażaków i ratowników z Manchesteru wysłano wcześniej na pomoc Liverpoolowi i nie zdążyli oni wrócić. 20 grudnia w dokach nad Mersey spłonęły zapasy drewna warte około 4 milionów funtów, a dzień później ucierpiały dzielnice mieszkaniowe Bootle. 22 grudnia główny atak przesunął się na Manchester, gdzie w dwie noce spadło około 470 ton bomb burzących. Wybuchło tam około 600 pożarów, a oba główne dworce zostały trafione. W Manchesterze ucierpiały katedra i zakłady Metropolitan-Vickers, w pobliskim Salford ponad 8 tysięcy domów, w Liverpoolu siedziba linii Cunard. Zginęło około 365 mieszkańców rejonu Mersey i 684 osoby w Manchesterze i okolicy, gdzie ponad 2 tysiące odniosło rany. Naloty te nazwano „bożonarodzeniowym Blitzem”, a Liverpool był przez cały okres bombardowań prawdopodobnie najciężej doświadczonym miastem poza Londynem.",
+   "opisZrodla": "1) [B. Collier, The Defence of the United Kingdom, HMSO, 1957, rozdz. XVII](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-17.html), s. 271-281 i [dodatek XXX](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-XXX.html), s. 503; 2) [The Manchester Blitz](https://www.iwm.org.uk/history/the-manchester-blitz) i [The Liverpool Blitz](https://www.iwm.org.uk/history/the-liverpool-blitz), Imperial War Museums; 3) [Remembering the Manchester Blitz (22-24 December 1940), Trafford Local Studies Centre](https://exploringtraffordsheritage.omeka.net/exhibits/show/remembering-the-manchester-bli/december-1940). Pomocniczo: [The Merseyside Blitz: acts of bravery, The Gazette](https://thegazette.co.uk/all-notices/content/100364). Pomocniczo: [The Manchester Blitz, „The Manchester Historian”, 2011](https://manchesterhistorian.com/2011/the-manchester-blitz/).",
+   "opisUwagi": "Zabici w rejonie Mersey: 365 (The Gazette) albo około 345 z samych nocy 21 i 22 grudnia ([Culture Liverpool](https://www.cultureliverpool.co.uk/?p=16378))."
+  },
+  {
+   "id": "w5-3-5-2",
+   "typ": "znacznik",
+   "nr": "5.3.5",
+   "nazwa": "Naloty na Liverpool i Manchester",
+   "data": "20–24 grudnia 1940 r.",
+   "lat": 53.48,
+   "lng": -2.244,
+   "symbol": "nalot",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Od 20 do 24 grudnia 1940 r. Luftwaffe przez kolejne noce bombardowała Liverpool z sąsiednimi portami nad Mersey, a potem Manchester. Celem były doki, przez które szły dostawy zza Atlantyku, oraz okręg przemysłowy Trafford Park z fabrykami samolotów i silników lotniczych. Według danych niemieckich nad Liverpool i Birkenhead dotarło najpierw 205, a następnej nocy 299 samolotów, nad Manchester zaś 270 i 171. Wielu strażaków i ratowników z Manchesteru wysłano wcześniej na pomoc Liverpoolowi i nie zdążyli oni wrócić. 20 grudnia w dokach nad Mersey spłonęły zapasy drewna warte około 4 milionów funtów, a dzień później ucierpiały dzielnice mieszkaniowe Bootle. 22 grudnia główny atak przesunął się na Manchester, gdzie w dwie noce spadło około 470 ton bomb burzących. Wybuchło tam około 600 pożarów, a oba główne dworce zostały trafione. W Manchesterze ucierpiały katedra i zakłady Metropolitan-Vickers, w pobliskim Salford ponad 8 tysięcy domów, w Liverpoolu siedziba linii Cunard. Zginęło około 365 mieszkańców rejonu Mersey i 684 osoby w Manchesterze i okolicy, gdzie ponad 2 tysiące odniosło rany. Naloty te nazwano „bożonarodzeniowym Blitzem”, a Liverpool był przez cały okres bombardowań prawdopodobnie najciężej doświadczonym miastem poza Londynem.",
+   "opisZrodla": "1) [B. Collier, The Defence of the United Kingdom, HMSO, 1957, rozdz. XVII](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-17.html), s. 271-281 i [dodatek XXX](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-XXX.html), s. 503; 2) [The Manchester Blitz](https://www.iwm.org.uk/history/the-manchester-blitz) i [The Liverpool Blitz](https://www.iwm.org.uk/history/the-liverpool-blitz), Imperial War Museums; 3) [Remembering the Manchester Blitz (22-24 December 1940), Trafford Local Studies Centre](https://exploringtraffordsheritage.omeka.net/exhibits/show/remembering-the-manchester-bli/december-1940). Pomocniczo: [The Merseyside Blitz: acts of bravery, The Gazette](https://thegazette.co.uk/all-notices/content/100364). Pomocniczo: [The Manchester Blitz, „The Manchester Historian”, 2011](https://manchesterhistorian.com/2011/the-manchester-blitz/).",
+   "opisUwagi": "Zabici w rejonie Mersey: 365 (The Gazette) albo około 345 z samych nocy 21 i 22 grudnia ([Culture Liverpool](https://www.cultureliverpool.co.uk/?p=16378))."
+  },
+  {
+   "id": "w5-2-3",
+   "typ": "znacznik",
+   "nr": "5.2.3",
+   "nazwa": "Wielki pożar Londynu",
+   "data": "29/30 grudnia 1940 r.",
+   "lat": 51.5138,
+   "lng": -0.098,
+   "symbol": "wybuch",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Wielka Brytania",
+    "Niemcy"
+   ],
+   "opis": "Wieczorem 29 grudnia 1940 r. niemieckie bombowce wywołały w londyńskim City pożar nazwany drugim wielkim pożarem Londynu, po katastrofie z 1666 r. Celem były City i dzielnica rządowa Whitehall, a że zapowiadano pogorszenie pogody, główne uderzenie zaplanowano na pierwsze godziny nocy. Od 10 do 20 samolotów 100. Grupy Bombowej zrzuciło wyłącznie bomby zapalające, żeby oznaczyć cel dla reszty ze 136 maszyn. Obrona przeciwlotnicza i nocne myśliwce nie zdołały przeszkodzić w nalocie. Alarm ogłoszono po 18.00, a silny wiatr rozniósł ogień po magazynach City, opustoszałych w niedzielny wieczór. Bomba przerwała główny wodociąg City, a poziom Tamizy był wyjątkowo niski, więc strażakom zabrakło wody. Katedrę św. Pawła uratowali strażacy i około 200 ochotników, którzy gasili bomby spadające na dach. Zniszczenia objęły ratusz Guildhall, 19 zabytkowych kościołów i 31 siedzib cechów, a z prawie 1500 pożarów sześć uznano za nieopanowane. Według Muzeum Londynu zginęły setki cywilów i do 14 strażaków, a ponad 250 strażaków zostało rannych. Rząd wprowadził potem obowiązkowe dyżury przeciwpożarowe w domach i zakładach, co według historyka Basila Colliera ograniczyło szkody w końcowych miesiącach Blitzu.",
+   "opisZrodla": "1) [B. Collier, The Defence of the United Kingdom, HMSO, 1957, rozdz. XVII](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-17.html), s. 272-273 i [dodatek XXX](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-XXX.html), s. 503; 2) [The Blitz in London: A New Year’s Eve letter, London Museum](https://www.londonmuseum.org.uk/blog/new-years-eve-letter-blitz-london/); 3) [D. A. Johnson, Is London Burning?, „WWII Quarterly”, jesień 2016](https://warfarehistorynetwork.com/article/is-london-burning/).",
+   "opisUwagi": "Liczba bomb zapalających: około 24 tysięcy (Johnson) albo co najmniej 100 tysięcy (London Museum); według Johnsona tę drugą liczbę podała propaganda niemiecka."
+  },
+  {
+   "id": "w5-2-4",
+   "typ": "znacznik",
+   "nr": "5.2.4",
+   "nazwa": "Naloty na Clydebank",
+   "data": "13–15 marca 1941 r.",
+   "lat": 55.9,
+   "lng": -4.4,
+   "symbol": "nalot",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "W nocy z 13 na 14 marca 1941 r. i w noc następną Luftwaffe bombardowała szkockie miasto Clydebank i pobliski Glasgow. Celem był okręg przemysłowy nad rzeką Clyde, w tym stocznia Johna Browna, zakłady Beardmore i fabryka Singera, produkująca wówczas uzbrojenie. Pierwszej nocy nadleciało 236, a drugiej 203 bombowce z lotnisk we Francji, Holandii, Danii i Niemczech, prowadzone przez 100. Grupę Bombową. Poza artylerią przeciwlotniczą strzelał też polski niszczyciel „Piorun” kmdr. Eugeniusza Pławskiego, stojący w stoczni. 13 marca syreny odezwały się o 21.00, przy pełni księżyca, a nalot trwał około dziewięciu godzin. Zapaliły się skład drewna Singera, magazyn gorzelni i zbiorniki paliwa w Dalnottar, a pożary wskazywały drogę kolejnym falom. W obu nalotach zrzucono około 500 ton bomb burzących i ponad 2400 zasobników z zapalającymi. W mieście liczącym około 50 tysięcy mieszkańców całkiem ocalało tylko siedem z 12 tysięcy domów, a ponad 4 tysiące legły w gruzach. W Clydebank zginęło według oficjalnych danych z 1942 r. 528 osób, a 617 zostało ciężko rannych, w całym rejonie Clyde było około 1200 zabitych. Miasto opuściło około 48 tysięcy ludzi, ale według raportu z 3 kwietnia zakłady, poza najciężej uszkodzonymi, pracowały już prawie normalnie.",
+   "opisZrodla": "1) [B. Collier, The Defence of the United Kingdom, HMSO, 1957, rozdz. XVII](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-17.html), s. 276 i [dodatek XXX](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-XXX.html), s. 503-505; 2) [The Clydebank Blitz 13-15 March 1941, National Records of Scotland](https://nrscotland.gov.uk/learning-and-events/all-features-and-articles/the-clydebank-blitz-13-15-march-1941); 3) [T. McKendrick, Blitz, West Dunbartonshire Council](https://west-dunbarton.gov.uk/leisure-parks-events/museums-and-galleries/collections/war-and-military/blitz). Pomocniczo: [The 80th anniversary of the Luftwaffe air raids of Clydebank and the defence of the city by the Polish warship ORP Piorun, Ambasada RP w Londynie, 2021](https://www.gov.pl/web/unitedkingdom/The-80th-anniversary-of-the-Luftwaffe-air-raids-of-Clydebank-and-the-defence-of-the-city-by-the-Polish-warship-ORP-Piorun).",
+   "opisUwagi": "Zniszczone domy: 4000 (McKendrick) albo 4300 (archiwum). Tekst ambasady nazywa „Pioruna” jedynym okrętem, który stawiał zorganizowany opór, czego źródła brytyjskie nie potwierdzają."
+  },
+  {
+   "id": "w5-3-6",
+   "typ": "znacznik",
+   "nr": "5.3.6",
+   "nazwa": "Naloty na Plymouth",
+   "data": "20 marca – 29 kwietnia 1941 r.",
+   "lat": 50.371,
+   "lng": -4.143,
+   "symbol": "nalot",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Między 20 marca a 29 kwietnia 1941 r. Luftwaffe w siedmiu ciężkich nocnych nalotach zniszczyła centrum Plymouth, portu wojennego na południowo-zachodnim wybrzeżu Anglii. Głównym celem była stocznia marynarki w Devonport, lecz bomby spadały najczęściej na miasto. W marcu nadleciało 125 i 168 samolotów, a w pięć kwietniowych nocy od 109 do 162. Plymouth leżało blisko niemieckich lotnisk we Francji i nie miało większych przedmieść, które mogłyby przejąć ludność i służby ratownicze. 20 marca syreny odezwały się kilka godzin po wizycie króla Jerzego VI i królowej Elżbiety, których przyjęła rodzina Astorów. Następnej nocy spłonęły główne ulice handlowe, a w kwietniu także centrum Devonport. 22 kwietnia bezpośrednie trafienie w schron przy Portland Square zabiło ponad 70 osób. W całej wojnie zniszczono tu 3754 domy, 26 szkół i 41 kościołów, a zrujnowany Charles Church zachowano jako pomnik. W marcu i kwietniu zginęło ponad 900 mieszkańców, a przez całą wojnę około 1170. Około 30 tysięcy osób straciło dach nad głową, a nocami do 50 tysięcy wychodziło z miasta, dlatego rząd zaczął budować baraki i zaplecze na jego obrzeżach.",
+   "opisZrodla": "1) [R. M. Titmuss, Problems of Social Policy, HMSO, 1950, rozdz. XV](https://www.ibiblio.org/hyperwar/UN/UK/UK-Civil-Social/UK-Civil-Social-15.html), s. 304-310; 2) [B. Collier, The Defence of the United Kingdom, HMSO, 1957, rozdz. XVII](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-17.html), s. 276 i [dodatek XXX](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-XXX.html), s. 503-505; 3) [Ships’ searchlight tribute to victims of Plymouth’s Blitz, Royal Navy, 23 IV 2021](https://www.royalnavy.mod.uk/news/2021/april/23/20210423-plymouth-blitz). Pomocniczo: [The bombing of Plymouth 1940-1944, History of Parliament Trust](https://www.historyofparliamentonline.org/from-the-grassroots/sites/default/files/public/pupil_info_sheet_c_bombing_of_plymouth.pdf). Pomocniczo: [Blitz 80: Images from the archives, The Box Plymouth](https://www.theboxplymouth.com/blog/news/blitz-80-archive-images). Pomocniczo: [The Blitz Around Britain, Imperial War Museums](https://www.iwm.org.uk/history/second-world-war/blitz/blitz-around-britain).",
+   "opisUwagi": "Schron przy Portland Square: 72 zabitych (History of Parliament) albo 76 (Royal Navy). Ofiary całej wojny: 1172 albo 1174 (rada miasta)."
+  },
+  {
+   "id": "w5-2-5",
+   "typ": "znacznik",
+   "nr": "5.2.5",
+   "nazwa": "Nalot na Belfast",
+   "data": "15/16 kwietnia 1941 r.",
+   "lat": 54.597,
+   "lng": -5.93,
+   "symbol": "nalot",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "W nocy z 15 na 16 kwietnia 1941 r., w Wielkanocny Wtorek, Luftwaffe przeprowadziła najkrwawszy nalot na Belfast, stolicę Irlandii Północnej. Miasto miało stocznię Harland and Wolff, zakłady lotnicze i port, a pierwszy, mniejszy nalot przeżyło tydzień wcześniej. Uczestniczyło w nim około 180 bombowców, które zrzuciły 203 tony bomb burzących i około 29 tysięcy zapalających. Belfastu broniły tylko 22 działa przeciwlotnicze, reflektory przysłano kilka dni wcześniej, a myśliwce 245. Dywizjonu RAF mogły walczyć jedynie w dzień. Alarm ogłoszono o 22.40, a z powodu niskich chmur i zasłony dymnej większość bomb minęła port i spadła na dzielnice robotnicze w północnej części miasta. O 1.55 mina trafiła w centralę telefoniczną, więc stanowiska dział straciły łączność i przerwały ogień. Wiele osób zginęło w schronach i pod zawaloną ścianą przędzalni przy York Street, bo miasto nie miało dość schronów ani sprzętu ratowniczego. Premier Irlandii Éamon de Valera, choć kraj był neutralny, zgodził się wysłać na pomoc 13 wozów z 75 strażakami. Liczbę zabitych ocenia się na 745 do ponad 900, a około 100 tysięcy ludzi straciło na pewien czas dach nad głową. Dziesiątki tysięcy mieszkańców uciekły na wieś, a w nocy z 4 na 5 maja następny nalot na wiele miesięcy ograniczył pracę stoczni.",
+   "opisZrodla": "1) [B. Collier, The Defence of the United Kingdom, HMSO, 1957, rozdz. XVII](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-17.html), s. 278 i [dodatek XXX](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-XXX.html), s. 503-505; 2) [The Easter Tuesday Raid, Northern Ireland War Memorial](https://www.niwarmemorial.org/the-easter-tuesday-raid); 3) [B. Barton, The Belfast Blitz: April-May 1941, „History Ireland”](https://historyireland.com/?p=1329). Pomocniczo: [The Blitz Around Britain, Imperial War Museums](https://www.iwm.org.uk/history/second-world-war/blitz/blitz-around-britain).",
+   "opisUwagi": "Liczba zabitych: 745 (dane oficjalne z 1944 r.), prawie 750 (NI War Memorial) albo co najmniej 900 (Barton). O zasłonie dymnej pisze NI War Memorial, Barton twierdzi, że jej nie było."
+  },
+  {
+   "id": "w5-3-7",
+   "typ": "znacznik",
+   "nr": "5.3.7",
+   "nazwa": "Majowe naloty na Liverpool",
+   "data": "1–7 maja 1941 r.",
+   "lat": 53.43,
+   "lng": -3.0,
+   "symbol": "nalot",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Od 1 do 7 maja 1941 r. Luftwaffe przez siedem kolejnych nocy bombardowała Liverpool, Bootle, Birkenhead i Wallasey nad ujściem rzeki Mersey. Doki tego zespołu portowego były najważniejszym punktem dostaw z Ameryki i bazą walki z U-Bootami. Łącznie zrzucono około 870 ton bomb burzących i ponad 112 tysięcy zapalających. Najcięższy był nalot z 3 na 4 maja, gdy nad cel dotarło 298 niemieckich samolotów. Tej nocy zapalił się w doku Huskisson statek „Malakand” z amunicją, który mimo wysiłków strażaków wyleciał w powietrze. Spłonęły giełda zbożowa, poczta główna, biblioteka i kościół św. Łukasza, którego mury zachowano jako pomnik. W Bootle tylko co dziesiąty dom ocalał bez uszkodzeń, a 8 maja około 25 tysięcy mieszkańców nocowało poza miastem. Prawie 70 ze 140 stanowisk przeładunkowych przestało działać, uszkodzono też dwie elektrownie i główne linie telefoniczne. Zginęło od 1741 do 1900 osób, a około 70 tysięcy straciło dach nad głową. Cenzura nie pozwoliła prasie podać skali strat, co sprzyjało plotkom, a Luftwaffe nie ponowiła już tak ciężkich nalotów na ten port.",
+   "opisZrodla": "1) [G. Hodgson, „Too ghastly to believe”? Liverpool, the press and the May Blitz of 1941, „Journalism Education” 4.1, 2015](https://researchonline.ljmu.ac.uk/id/eprint/1678/3/Liv%2520%28harvard%29%5B1%5D.pdf); 2) [R. M. Titmuss, Problems of Social Policy, HMSO, 1950, rozdz. XV](https://www.ibiblio.org/hyperwar/UN/UK/UK-Civil-Social/UK-Civil-Social-15.html), s. 304-312; 3) [The Liverpool Blitz, Imperial War Museums](https://www.iwm.org.uk/history/the-liverpool-blitz). Pomocniczo: [B. Collier, The Defence of the United Kingdom, HMSO, 1957, dodatek XXX](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-XXX.html), s. 505. Pomocniczo: [The Merseyside Blitz: acts of bravery, The Gazette](https://thegazette.co.uk/all-notices/content/100364).",
+   "opisUwagi": "Zabici: 1741 (Hodgson), 1746 (The Gazette) albo 1900 (IWM). IWM i Historic England liczą osiem nocy, do 8 maja."
+  },
+  {
+   "id": "w5-2-6",
+   "typ": "znacznik",
+   "nr": "5.2.6",
+   "nazwa": "Lot Hessa do Szkocji",
+   "data": "10 maja 1941 r.",
+   "lat": 55.73,
+   "lng": -4.27,
+   "symbol": "lotnictwo",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Wielka Brytania",
+    "Niemcy"
+   ],
+   "opis": "10 maja 1941 r. Rudolf Hess, zastępca Adolfa Hitlera w kierownictwie partii nazistowskiej, poleciał samotnie z Niemiec do Szkocji z propozycją pokoju. Od jesieni 1940 r. szukał kontaktów z Brytyjczykami, a jego doradca Albrecht Haushofer przekonywał go, że istnieje tam wpływowe stronnictwo pokojowe. Wystartował przed 18.00 z Augsburga w Bawarii dwusilnikowym Messerschmittem 110. Chciał wylądować koło Dungavel House, siedziby księcia Hamiltona, dowódcy bazy RAF, którego uważał za możliwego pośrednika. Brytyjska obserwacja śledziła samolot, ale wysłane myśliwce go nie dogoniły. Około 23.00 Hess wyskoczył ze spadochronem koło Eaglesham na południe od Glasgow, zranił się w kostkę i oddał w ręce rolnika Davida McLeana, podając się za kpt. Alfreda Horna. Następnego dnia wyjawił Hamiltonowi, kim jest, a dyplomacie Ivone’owi Kirkpatrickowi przedstawił ofertę: wolna ręka dla Niemiec w Europie w zamian za nienaruszalność Imperium Brytyjskiego. Rząd Winstona Churchilla odrzucił rozmowy i uwięził go, a Hitler według świadków przyjął wiadomość z wściekłością. Trybunał w Norymberdze skazał Hessa w 1946 r. na dożywocie, a zmarł on w więzieniu Spandau w Berlinie w 1987 r. Odtajnione dokumenty nie potwierdziły, że zwabił go wywiad brytyjski, choć nadal powstają teorie o wcześniejszym uzgodnieniu lotu.",
+   "opisZrodla": "1) [J. Crossland, 80 years on: the mysterious flight of Rudolf Hess, Liverpool John Moores University, 2021](https://www.ljmu.ac.uk/about-us/news/articles/2021/5/7/80-years-on-the-mysterious-flight-of-rudolf-hess); 2) [B. Handwerk, Will We Ever Know Why Nazi Leader Rudolf Hess Flew to Scotland in the Middle of World War II?, „Smithsonian Magazine”, 10 V 2016](https://www.smithsonianmag.com/history/will-we-ever-know-why-nazi-leader-rudolf-hess-flew-scotland-middle-world-war-ii-180959040/); 3) [B. Collier, The Defence of the United Kingdom, HMSO, 1957, rozdz. XVII](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-17.html), s. 277-278. Pomocniczo: [L. Parker, wpis gościnny o misji Rudolfa Hessa, część 2, blog Imperial War Museums, 2021](https://blogs.iwm.org.uk/partnerships/2021/05/part-two-rudolf-hess-mission-peace-guest-post-linda-parker).",
+   "opisUwagi": "Collier tylko wspomina o lądowaniu, więc szczegóły lotu opierają się na dwóch pełnych źródłach i wpisie IWM. Smithsonian podaje przybycie nad Szkocję o 22.30, IWM lądowanie około 23.00."
+  },
+  {
+   "id": "w5-2-7",
+   "typ": "znacznik",
+   "nr": "5.2.7",
+   "nazwa": "Ostatni wielki nalot na Londyn",
+   "data": "10/11 maja 1941 r.",
+   "lat": 51.4995,
+   "lng": -0.1246,
+   "symbol": "nalot",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Niemcy",
+    "Wielka Brytania",
+    "ZSRR"
+   ],
+   "opis": "W nocy z 10 na 11 maja 1941 r. Luftwaffe przeprowadziła na Londyn ostatni i zarazem najkrwawszy z wielkich nalotów Blitzu. Niemcy wycofywali już część bombowców przed atakiem na ZSRR, a wzmożone działania pozostałych jednostek miały prawdopodobnie to ukryć. Około 500 maszyn, z których część poleciała dwukrotnie, zrzuciło 711 ton bomb burzących i prawie 2400 zasobników z bombami zapalającymi. W świetle księżyca nad stolicą patrolowało 60 Hurricane’ów i Defiantów, dlatego artylerii ograniczono wysokość ognia. Pierwsze bomby spadły o 23.05, a ostatnie o 5.37, i wybuchło około 2200 pożarów. Przy niskim stanie Tamizy i pękniętych wodociągach strażakom znów brakowało wody. Sala Izby Gmin spłonęła doszczętnie, a wysiłki skupiono na ratowaniu dachu średniowiecznego Westminster Hall. Zniszczono około 11 tysięcy domów, a wszystkie główne dworce i co trzecia ulica przestały być przejezdne. Zginęło 1436 mieszkańców, a około 1800 zostało ciężko rannych, podczas gdy Niemcy stracili od ośmiu do 14 samolotów. Główne siły niemieckich bombowców odeszły wkrótce do kampanii przeciw ZSRR, a w ciągu dziewięciu miesięcy Blitzu zginęło ponad 43 tysiące cywilów.",
+   "opisZrodla": "1) [B. Collier, The Defence of the United Kingdom, HMSO, 1957, rozdz. XVII](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-17.html), s. 277-279 i [dodatek XXX](https://www.ibiblio.org/hyperwar/UN/UK/UK-Defence-UK/UK-DefenseOfUK-XXX.html), s. 505; 2) [D. A. Johnson, Night of Devastation, „WWII History”, X 2022](https://warfarehistorynetwork.com/article/londons-night-of-devastation-may-10-1941/); 3) [70th anniversary of House of Commons Chamber bombing, UK Parliament, 2011](https://webtest.parliament.uk/business/news/news-by-year/2011/may/70th-anniversary-of-commons-chamber-bombing). Pomocniczo: [The Blitz Around Britain, Imperial War Museums](https://www.iwm.org.uk/history/second-world-war/blitz/blitz-around-britain).",
+   "opisUwagi": "Zabici: 1436 (IWM), ponad 1400 lub 1486 (Johnson). Straty niemieckie: osiem samolotów (Collier) albo 14 (Johnson)."
+  },
+  {
+   "id": "w5-3-8",
+   "typ": "znacznik",
+   "nr": "5.3.8",
+   "nazwa": "Raport Beveridge’a",
+   "data": "1 grudnia 1942 r.",
+   "lat": 51.501,
+   "lng": -0.127,
+   "symbol": "pioro",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "1 grudnia 1942 r. ukazał się w Londynie raport ekonomisty Williama Beveridge’a „Social Insurance and Allied Services”, plan powojennego systemu zabezpieczenia społecznego. Beveridge przewodniczył międzyresortowej komisji, która miała uporządkować rozproszone ubezpieczenia, ale znacznie rozszerzył jej zadanie. Pozostali członkowie byli urzędnikami, dlatego zalecenia ogłoszono jako jego własne. Raport wskazywał pięć „wielkich plag”: niedostatek, chorobę, niewiedzę, nędzę i bezczynność. Proponował powszechną, obowiązkową składkę dającą prawo do emerytury, zasiłku chorobowego i dla bezrobotnych bez badania dochodów. System miały uzupełniać zasiłki na dzieci, powszechna opieka zdrowotna i polityka zapobiegająca masowemu bezrobociu. Część ministrów uważała plan za zbyt radykalny, a premier Winston Churchill odłożył jego realizację na czas po wojnie. W lutym 1943 r. w Izbie Gmin poparła go zdecydowanie Partia Pracy, natomiast konserwatyści byli podzieleni. Przed księgarnią rządową ustawiały się kolejki, o raporcie słyszało według sondażu 95 procent badanych, a do lutego 1944 r. sprzedano ponad 600 tysięcy egzemplarzy wraz ze skrótami. Na jego podstawie rząd Clementa Attlee wprowadził w 1946 r. ustawę o ubezpieczeniu narodowym, a w 1948 r. uruchomił publiczną służbę zdrowia NHS.",
+   "opisZrodla": "1) [The Beveridge Report and the foundations of the Welfare State, The National Archives](https://blog.nationalarchives.gov.uk/beveridge-report-foundations-welfare-state); 2) [I. Hardill i in., Why the Beveridge report flew off the shelves in 1942, Northumbria University, 30 XI 2017](https://corp.northumbria.ac.uk/about-us/news-events/news/2017/11/why-the-beveridge-report-flew-off-the-shelves-in-1942/); 3) [Beveridge report, Policy Navigator, The Health Foundation](https://navigator.health.org.uk/theme/beveridge-report). Pomocniczo: [Social Insurance and Allied Services published, University of Edinburgh](https://sw100.ed.ac.uk/node/232).",
+   "opisUwagi": "Data publikacji: 1 grudnia (Northumbria University) albo 2 grudnia (The Health Foundation); parlamentowi raport przedłożono formalnie 24 listopada."
+  },
+  {
+   "id": "w5-3-9",
+   "typ": "znacznik",
+   "nr": "5.3.9",
+   "nazwa": "Tragedia w schronie na stacji Bethnal Green",
+   "data": "3 marca 1943 r.",
+   "lat": 51.527,
+   "lng": -0.055,
+   "symbol": "katastrofa",
+   "kolor": "#ffab40",
+   "panstwa": [
+    "Wielka Brytania",
+    "Niemcy"
+   ],
+   "opis": "Wieczorem 3 marca 1943 r. 173 osoby zginęły w ścisku na schodach do schronu w nieukończonej stacji metra Bethnal Green we wschodnim Londynie. Dwa dni wcześniej RAF zbombardował Berlin, więc mieszkańcy spodziewali się niemieckiego odwetu. Syreny odezwały się o 20.17, a do jedynego wejścia ruszyły setki ludzi, także z kin i zatrzymanych autobusów. O 20.27 w pobliskim Victoria Park wystrzeliła bateria rakiet przeciwlotniczych, której nieznany huk wzięto za wybuchy nowych bomb. Na słabo oświetlonych schodach bez środkowej poręczy potknęła się kobieta z dzieckiem, a kolejni ludzie upadali na nią. W kilkanaście sekund około 300 osób zostało uwięzionych, a ich uwalnianie trwało do 23.40. Zginęły 84 kobiety, 27 mężczyzn i 62 dzieci, a od 60 do ponad 90 osób zostało rannych, choć na dzielnicę nie spadła żadna bomba. Sędzia Laurence Dunne przesłuchał około 80 świadków, wskazał utratę panowania nad sobą w tłumie, ale opisał też wady wejścia. Minister spraw wewnętrznych Herbert Morrison zataił raport do stycznia 1945 r., a rada dzielnicy, której w 1941 r. odmówiono pieniędzy na przebudowę wejścia, przegrała proces o odszkodowanie. Była to największa katastrofa cywilna w Wielkiej Brytanii w czasie wojny, a jej pełny pomnik ukończono w 2017 r.",
+   "opisZrodla": "1) [The 1943 Bethnal Green Tube Shelter Disaster: an Oral History, red. T. Butler, University of East London, 2015](https://pure.royalholloway.ac.uk/files/46883731/Bethnal_Green_Tube_Shelter_Disaster_an_Oral_History.pdf); 2) [The Bethnal Green Tube shelter disaster, The National Archives](https://www.nationalarchives.gov.uk/explore-the-collection/stories/the-bethnal-green-tube-shelter-disaster/); 3) [N. Devitt, A Perfect Storm, „History Today”](https://www.historytoday.com/archive/history-matters/perfect-storm). Pomocniczo: [Shelter Accident, Bethnal Green, Hansard, 19 I 1945](https://api.parliament.uk/historic-hansard/commons/1945/jan/19/shelter-accident-bethnal-green), kol. 503-507.",
+   "opisUwagi": "Ranni: 60 leczonych w szpitalach (The National Archives), 90 (Devitt) albo ponad 90 (Butler). Dunne mówił o utracie samokontroli, a koroner nie stwierdził paniki."
+  },
+  {
+   "id": "w5-3-10",
+   "typ": "znacznik",
+   "nr": "5.3.10",
+   "nazwa": "Labour wygrywa wybory, Attlee premierem",
+   "data": "26 lipca 1945 r.",
+   "lat": 51.504,
+   "lng": -0.12,
+   "symbol": "urna",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "26 lipca 1945 r. ogłoszono w Londynie wyniki wyborów do Izby Gmin, w których Partia Pracy pokonała konserwatystów premiera Winstona Churchilla. Były to pierwsze wybory powszechne od 1935 r., rozpisane po rozpadzie koalicji wojennej w maju. Laburzystów prowadził Clement Attlee, dotychczasowy wicepremier, a konserwatystów Churchill, który kierował rządem przejściowym. Głosowano 5 lipca, ale urny zapieczętowano na trzy tygodnie, żeby zebrać głosy żołnierzy służących za granicą. Program laburzystów „Let Us Face the Future” zapowiadał nacjonalizację części gospodarki, pełne zatrudnienie i rozbudowę świadczeń społecznych. Churchill 4 czerwca oświadczył w radiu, że socjalistyczny rząd musiałby oprzeć się na jakiejś formie Gestapo, co Attlee następnego dnia wyśmiał. Frekwencja wyniosła około 73 procent, a Partia Pracy zdobyła prawie 12 milionów głosów, czyli około 48 procent. Dało jej to 393 mandaty wobec 213 konserwatystów i ich sojuszników oraz 12 liberałów. Churchill podał się do dymisji, a Attlee został premierem i szefem pierwszego rządu laburzystów z samodzielną większością. Historycy tłumaczą wynik pamięcią o bezrobociu lat 30. i ostrożnym stosunkiem konserwatystów do planu Beveridge’a, a nowy gabinet rozpoczął budowę państwa opiekuńczego.",
+   "opisZrodla": "1) [K. Laybourn, The General Election of 1945, „The Historian”, lato 2005](https://history.org.uk/files/download/21925/1574352827/England_Arise.pdf); 2) [J. Dawsey, Britain Moves Leftward: The Labour Party and the July 1945 Election, The National WWII Museum, 25 VII 2024](https://www.nationalww2museum.org/war/articles/britain-moves-leftward-labour-party-and-july-1945-election); 3) [E. P. Keleher, D. C. Lukowitz, Labour Party Forms Britain’s Majority Government, EBSCO Research Starters, 2021](https://ebsco.com/research-starters/politics-and-government/labour-party-forms-britains-majority-government).",
+   "opisUwagi": "Mandaty konserwatystów: 197 (Dawsey, sama partia) albo 213 (Laybourn i EBSCO, z sojusznikami). EBSCO przesuwa zmianę premiera na następny dzień."
+  }
+ ],
+ "kroki": [
+  {
+   "typ": "kamera",
+   "srodek": [
+    52.3,
+    0.0
+   ],
+   "zoom": 5.4,
+   "lot": 0,
+   "kalendarz": false
+  },
+  {
+   "typ": "plansza",
+   "styl": "czolowka",
+   "autor": "II wojna światowa · rozdział 5",
+   "tytul": "Bitwa o Anglię i Blitz",
+   "podtytul": "lipiec 1940 – maj 1941 r.",
+   "tekst": "Wielka Brytania zostaje sama. Hitler chce zniszczyć jej lotnictwo, a potem miasta. Po raz pierwszy przegrywa.",
+   "rozdzial": "Wstęp",
+   "kalendarz": false,
+   "wazna": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "austria-1940",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "sudety-1940",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "protektorat-1940",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "slowacja-1940",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "dania-1940",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "norwegia-1940",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "holandia-1940",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "belgia-1940",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "eupen-1940",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "luksemburg-1940",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "alzacja-1940",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "strefa-okupowana",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "strefa-wloska",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "pl40-wcielone-rzesza",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "pl40-gg",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "pl40-wcielone-zsrr",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "klajpeda-1940",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Przygotowania",
+   "podtytul": "wrzesień 1939 – lipiec 1940 r.",
+   "tekst": "Brytyjczycy boją się nalotów od pierwszego dnia wojny.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "napiecie"
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    52.5,
+    -1.2
+   ],
+   "zoom": 6.0,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "w5-3-1",
+   "tekst": "W trzy dni prawie 1,5 miliona osób, głównie dzieci, wyjeżdża z miast na wieś.",
+   "kalendarz": "1 września 1939"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w5-3-1-2",
+   "razem": true,
+   "po": 0.4,
+   "dymek": false,
+   "kamera": false
+  },
+  {
+   "typ": "obiekt",
+   "id": "w5-3-1-3",
+   "razem": true,
+   "po": 0.4,
+   "dymek": false,
+   "kamera": false
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/A_group_of_children_arrive_at_Brent_station_near_Kingsbridge%2C_Devon%2C_after_being_evacuated_from_Bristol_in_1940._D2592.jpg?width=1280",
+   "tytul": "Mali uchodźcy",
+   "podpis": "Dzieci wywiezione z Bristolu wysiadają na stacji Brent, 1940 r.",
+   "zrodlo": "brytyjskie Ministerstwo Informacji · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:A_group_of_children_arrive_at_Brent_station_near_Kingsbridge%2C_Devon%2C_after_being_evacuated_from_Bristol_in_1940._D2592.jpg"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w5-1-2",
+   "tekst": "Hitler każe przygotować lądowanie w Anglii. Najpierw lotnictwo musi pokonać RAF.",
+   "kamera": true,
+   "zoom": 5.0,
+   "kalendarz": "16 lipca 1940",
+   "wazna": true
+  },
+  {
+   "typ": "wyczysc",
+   "zostawObszary": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Bitwa o Anglię",
+   "podtytul": "10 lipca – 31 października 1940 r.",
+   "tekst": "Myśliwce RAF walczą z niemieckimi flotami powietrznymi nad południową Anglią.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "bitwa"
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    51.3,
+    0.3
+   ],
+   "zoom": 7.0,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "w5-1-1",
+   "tekst": "Walki zaczynają się nad kanałem La Manche, gdzie Niemcy atakują statki i porty.",
+   "kalendarz": "10 lipca 1940",
+   "wazna": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "w5-1-1a",
+   "tekst": "Niemcy atakują konwoje, żeby wyciągnąć brytyjskie myśliwce do walki.",
+   "kalendarz": "10 lipca 1940"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w5-1-1a-2",
+   "razem": true,
+   "po": 0.4,
+   "dymek": false,
+   "kamera": false
+  },
+  {
+   "typ": "obiekt",
+   "id": "w5-1-1a-3",
+   "razem": true,
+   "po": 0.4,
+   "dymek": false,
+   "kamera": false
+  },
+  {
+   "typ": "plansza",
+   "styl": "bilans",
+   "tytul": "Co pomogło Brytyjczykom?",
+   "podtytul": "lato 1940 r.",
+   "punkty": [
+    "Radar | Widzi niemieckie samoloty, zanim dolecą do brzegu",
+    "Dowodzenie | Jeden system kieruje wszystkimi dywizjonami",
+    "Fabryki | Budują więcej myśliwców niż niemieckie",
+    "Własne niebo | Zestrzelony pilot może wrócić do walki",
+    "Sojusznicy | Walczą też Polacy, Czesi, Nowozelandczycy i inni"
+   ],
+   "kalendarz": false
+  },
+  {
+   "typ": "obiekt",
+   "id": "w5-1-3",
+   "tekst": "Luftwaffe zaczyna wielką ofensywę przeciw lotniskom RAF.",
+   "kalendarz": "13 sierpnia 1940",
+   "wazna": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "w5-1-3a",
+   "tekst": "Dwie niemieckie floty lecą nad Anglię z Belgii i Francji.",
+   "kalendarz": "13 sierpnia 1940"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w5-1-3a-2",
+   "razem": true,
+   "po": 0.4,
+   "dymek": false,
+   "kamera": false
+  },
+  {
+   "typ": "obiekt",
+   "id": "w5-1-3a-3",
+   "razem": true,
+   "po": 0.4,
+   "dymek": false,
+   "kamera": false
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    56.465,
+    4.6
+   ],
+   "zoom": 5.4,
+   "lot": 1.8
+  },
+  {
+   "typ": "obiekt",
+   "id": "w5-1-3b",
+   "tekst": "Trzecia leci z Norwegii i Danii. Bez osłony myśliwców ponosi takie straty, że więcej w dzień nie wróci.",
+   "kamera": false,
+   "kalendarz": "15 sierpnia 1940"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w5-1-3b-2",
+   "razem": true,
+   "po": 0.4,
+   "dymek": false,
+   "kamera": false
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    51.06,
+    -0.385
+   ],
+   "zoom": 6.6,
+   "lot": 1.8
+  },
+  {
+   "typ": "obiekt",
+   "id": "w5-1-4",
+   "tekst": "W jeden dzień obie strony tracą najwięcej samolotów w całej bitwie.",
+   "kamera": false,
+   "kalendarz": "18 sierpnia 1940"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w5-1-4-2",
+   "razem": true,
+   "po": 0.4,
+   "dymek": false,
+   "kamera": false
+  },
+  {
+   "typ": "obiekt",
+   "id": "w5-1-4-3",
+   "razem": true,
+   "po": 0.4,
+   "dymek": false,
+   "kamera": false
+  },
+  {
+   "typ": "film",
+   "plik": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/85/Why_We_Fight.4.Battle_of_Britain.webm/Why_We_Fight.4.Battle_of_Britain.webm.480p.vp9.webm",
+   "od": 1812,
+   "do": 1828,
+   "tytul": "Myśliwce nad Anglią",
+   "podpis": "Fragment amerykańskiego filmu propagandowego „The Battle of Britain”, 1943 r. Część ujęć nakręcono później.",
+   "zrodlo": "Frank Capra, U.S. War Department · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Why_We_Fight.4.Battle_of_Britain.webm",
+   "dzwiek": false
+  },
+  {
+   "typ": "obiekt",
+   "id": "w5-3-2",
+   "tekst": "Churchill dziękuje „nielicznym” lotnikom, którzy bronią całego kraju.",
+   "kalendarz": "20 sierpnia 1940",
+   "wazna": true
+  },
+  {
+   "typ": "plansza",
+   "styl": "cytat",
+   "autor": "Winston Churchill",
+   "funkcja": "premier Wielkiej Brytanii",
+   "data": "20 sierpnia 1940 r.",
+   "tekst": "Nigdy (…) tak wielu nie zawdzięczało tak wiele tak nielicznym.",
+   "zrodlo": "przemówienie w Izbie Gmin, tłumaczenie"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w5-3-3",
+   "tekst": "Niemieccy piloci gubią cel i zrzucają bomby na centrum Londynu.",
+   "kalendarz": "24 sierpnia 1940"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w5-1-5",
+   "tekst": "Brytyjczycy odpowiadają nalotem na Berlin. Hitler, wściekły, każe bombardować Londyn.",
+   "kamera": true,
+   "zoom": 5.6,
+   "kalendarz": "25 sierpnia 1940"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w5-1-6",
+   "tekst": "Polacy z Dywizjonu 303 wchodzą do walki. Będą jednym z najskuteczniejszych dywizjonów tej bitwy.",
+   "kamera": true,
+   "zoom": 7.0,
+   "kalendarz": "31 sierpnia 1940",
+   "wazna": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "w5-1-7",
+   "tekst": "Niemcy rzucają na Londyn wielkie siły, a RAF wciąż ma myśliwce. Straty zmuszają ich do zmiany planów.",
+   "kalendarz": "15 września 1940",
+   "wazna": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "w5-1-8",
+   "tekst": "Hitler odkłada lądowanie w Anglii. Nigdy już do niego nie wróci.",
+   "kamera": true,
+   "zoom": 5.0,
+   "kalendarz": "17 września 1940",
+   "wazna": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "w5-1-9",
+   "tekst": "Dzienne naloty słabną. Anglia zostaje niezdobyta i stanie się bazą aliantów.",
+   "kamera": true,
+   "zoom": 6.4,
+   "kalendarz": "31 października 1940"
+  },
+  {
+   "typ": "plansza",
+   "styl": "bilans",
+   "tytul": "Kto stracił ile?",
+   "podtytul": "lipiec – październik 1940 r.",
+   "punkty": [
+    "Niemcy | Ponad 1700 samolotów",
+    "Wielka Brytania | Ponad 900 myśliwców",
+    "Załogi myśliwców RAF | Zginęło około 500 lotników",
+    "Polacy | Walczy 145 pilotów, ginie 29"
+   ],
+   "kalendarz": false
+  },
+  {
+   "typ": "wyczysc",
+   "zostawObszary": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Blitz",
+   "podtytul": "wrzesień 1940 – maj 1941 r.",
+   "tekst": "Luftwaffe przechodzi na nocne naloty. Mieszkańcy śpią w schronach i na stacjach metra.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "napiecie"
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    52.5,
+    -1.5
+   ],
+   "zoom": 6.0,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "w5-2-1",
+   "tekst": "Prawie tysiąc samolotów leci na Londyn. Naloty potrwają 57 nocy z rzędu.",
+   "kamera": true,
+   "zoom": 6.8,
+   "kalendarz": "7 września 1940",
+   "wazna": true
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Heinkel_He_111_over_Wapping%2C_East_London.jpg?width=1280",
+   "tytul": "Bombowiec nad Tamizą",
+   "podpis": "Heinkel He 111 nad wschodnim Londynem, 7 września 1940 r.",
+   "zrodlo": "fotograf Luftwaffe · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Heinkel_He_111_over_Wapping%2C_East_London.jpg"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Children_of_an_eastern_suburb_of_London%2C_who_have_been_made_homeless_by_the_random_bombs_of_the_Nazi_night_raiders..._-_NARA_-_541920.tif?width=1280",
+   "tytul": "Dom już nie istnieje",
+   "podpis": "Dzieci ze wschodniego Londynu po nocnym nalocie, wrzesień 1940 r.",
+   "zrodlo": "autor nieznany, NARA · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Children_of_an_eastern_suburb_of_London%2C_who_have_been_made_homeless_by_the_random_bombs_of_the_Nazi_night_raiders..._-_NARA_-_541920.tif"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w5-3-4",
+   "tekst": "U-Boot zatapia statek z dziećmi płynącymi do Kanady. Ginie 77 z 90 dzieci.",
+   "kamera": true,
+   "zoom": 4.6,
+   "kalendarz": "17 września 1940"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w5-2-2",
+   "tekst": "Bomby niszczą centrum miasta i średniowieczną katedrę. Ginie ponad 550 osób.",
+   "kamera": true,
+   "zoom": 7.0,
+   "kalendarz": "14 listopada 1940",
+   "wazna": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "w5-3-5",
+   "tekst": "Tuż przed Bożym Narodzeniem płoną porty i fabryki północnej Anglii.",
+   "kalendarz": "20 grudnia 1940"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w5-3-5-2",
+   "razem": true,
+   "po": 0.4,
+   "dymek": false,
+   "kamera": false
+  },
+  {
+   "typ": "obiekt",
+   "id": "w5-2-3",
+   "tekst": "Bomby zapalające wywołują setki pożarów. Katedra św. Pawła stoi pośród ognia.",
+   "kalendarz": "29 grudnia 1940"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/St_Paul%27s_Survives.jpg?width=1280",
+   "tytul": "Katedra w dymie",
+   "podpis": "Katedra św. Pawła w noc wielkiego pożaru. Zdjęcie stało się symbolem oporu Londynu.",
+   "zrodlo": "Herbert Mason · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:St_Paul%27s_Survives.jpg"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w5-2-4",
+   "tekst": "W szkockim mieście stoczni bez uszkodzeń zostaje zaledwie kilka domów.",
+   "kamera": true,
+   "zoom": 6.8,
+   "kalendarz": "13 marca 1941"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w5-3-6",
+   "tekst": "Siedem ciężkich nalotów zamienia centrum portu w gruzy.",
+   "kamera": true,
+   "zoom": 7.0,
+   "kalendarz": "20 marca 1941"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w5-2-5",
+   "tekst": "W jedną noc w Belfaście ginie około 900 osób. Pomagają strażacy z neutralnej Irlandii.",
+   "kamera": true,
+   "zoom": 6.8,
+   "kalendarz": "15 kwietnia 1941"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w5-3-7",
+   "tekst": "Przez siedem nocy Niemcy próbują zniszczyć port, przez który idzie pomoc z Ameryki.",
+   "kamera": true,
+   "zoom": 7.0,
+   "kalendarz": "1 maja 1941"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w5-2-6",
+   "tekst": "Zastępca Hitlera leci sam do Szkocji i skacze ze spadochronem. Chce pokoju, trafia do więzienia.",
+   "kamera": true,
+   "zoom": 6.0,
+   "kalendarz": "10 maja 1941",
+   "wazna": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "w5-2-7",
+   "tekst": "W ostatnim wielkim nalocie płonie sala Izby Gmin. Ginie ponad 1400 osób.",
+   "kamera": true,
+   "zoom": 7.0,
+   "kalendarz": "10 maja 1941",
+   "wazna": true
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Londoners_sleeping_in_the_passageway_of_a_London_Underground_station%2C_probably_Aldwych%2C_in_November_1940._D1678.jpg?width=1280",
+   "tytul": "Noc w metrze",
+   "podpis": "Londyńczycy śpią na stacji metra, listopad 1940 r.",
+   "zrodlo": "brytyjskie Ministerstwo Informacji · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Londoners_sleeping_in_the_passageway_of_a_London_Underground_station%2C_probably_Aldwych%2C_in_November_1940._D1678.jpg"
+  },
+  {
+   "typ": "plansza",
+   "styl": "bilans",
+   "tytul": "Bilans Blitzu",
+   "podtytul": "7 września 1940 – 11 maja 1941 r.",
+   "punkty": [
+    "Cywile | Zginęło ponad 40 tysięcy ludzi",
+    "Domy | Milion zniszczonych lub uszkodzonych w samym Londynie",
+    "Fabryki | Pracują dalej, produkcja broni rośnie",
+    "Skutek | Niemieckie bombowce odlatują na wschód, przeciw ZSRR"
+   ],
+   "kalendarz": false
+  },
+  {
+   "typ": "wyczysc",
+   "zostawObszary": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Wojenna Wielka Brytania",
+   "podtytul": "1942 – 1945",
+   "tekst": "Kraj żyje na kartki i planuje, jak będzie wyglądał po wojnie.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "epicka"
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    52.2,
+    -1.2
+   ],
+   "zoom": 6.4,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "w5-3-8",
+   "tekst": "Beveridge proponuje opiekę państwa „od kołyski do grobu”. Raport kupuje kilkaset tysięcy ludzi.",
+   "kalendarz": "1 grudnia 1942"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/INF3-96_Food_Production_Dig_for_Victory_Artist_Peter_Fraser.jpg?width=1280",
+   "tytul": "„Kop dalej dla zwycięstwa”",
+   "podpis": "Materiał propagandowy. Brytyjski plakat: każdy ma sadzić warzywa, żeby statki mogły wozić broń zamiast jedzenia.",
+   "zrodlo": "Peter Fraser · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:INF3-96_Food_Production_Dig_for_Victory_Artist_Peter_Fraser.jpg"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w5-3-9",
+   "tekst": "W tłumie na schodach do schronu ginie 173 ludzi. Tej nocy na dzielnicę nie spadła żadna bomba.",
+   "kalendarz": "3 marca 1943",
+   "wazna": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "w5-3-10",
+   "tekst": "Churchill wygrywa wojnę, ale przegrywa wybory. Premierem zostaje Clement Attlee.",
+   "kalendarz": "26 lipca 1945",
+   "wazna": true
+  },
+  {
+   "typ": "plansza",
+   "styl": "napisy",
+   "kalendarz": false,
+   "wazna": true,
+   "czas": 20
+  }
+ ]
+}

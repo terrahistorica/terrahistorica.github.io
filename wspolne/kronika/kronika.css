@@ -4,18 +4,25 @@
 
 /* ---------- tryb kinowy: znika cały interfejs i wszystkie obiekty spoza kroniki ---------- */
 /* interfejs mapy (nagłówek, oś lat, dolny pasek, panele, okna, przyciski) i studia (edytor, notatki) */
-body.kronika-trwa > :not(#map):not(.kronika-pasek):not(.kronika-plansze):not(.kronika-karta):not(script):not(style):not(link):not(base) {
+body.kronika-trwa > :not(#map):not(.kronika-pasek):not(.kronika-plansze):not(.kronika-karta):not(.kronika-os):not(.kronika-kalendarz):not(.kronika-front-legenda):not(.kronika-notatka):not(.kronika-slowo):not(script):not(style):not(link):not(base) {
   display: none !important;
 }
 /* przyciski na mapie (przybliżanie, skala); zostaje tylko podpis źródła podkładu */
 body.kronika-trwa #map .leaflet-control-container .leaflet-control:not(.leaflet-control-attribution) { display: none !important; }
 /* obiekty mapy: obszary, ruchy, punkty, napisy, warstwy danych, groty, ikony organizacji, dymki; zostają państwa (podkład) i kronika */
-body.kronika-trwa #map .leaflet-map-pane > .leaflet-pane:not(.leaflet-tile-pane):not(.leaflet-kraje-pane):not(.leaflet-kronika-pane):not(.leaflet-kronikaZnaki-pane):not(.leaflet-kronikaDymki-pane) {
+body:is(.kronika-trwa, .kronika-podglad) #map .leaflet-map-pane > .leaflet-pane:not(.leaflet-tile-pane):not(.leaflet-kraje-pane):not([class*="leaflet-kronika"]) {
   display: none !important;
 }
 body.kronika-trwa #map .leaflet-kraje-pane path { cursor: default; }
+body.kronika-trwa #map .leaflet-kronikaEd-pane { display: none; }
+/* podgląd w edytorze: obiekt wybranego kroku */
+body.kronika-podglad .kronika-wybrany .kz-tlo { box-shadow: 0 0 0 4px #fff, 0 0 18px 6px var(--zloty, #efc686); }
+body.kronika-podglad #map .leaflet-kronika-pane path.kronika-wybrany { stroke: #fff; stroke-opacity: .45; }
+body.kronika-podglad #map .leaflet-kronika-pane path.kronika-obszar.kronika-wybrany { stroke-opacity: 1; stroke-width: 4; }
 
 /* ---------- obiekty kroniki ---------- */
+/* linie kroniki w czasie lotu kamery: skaluje się kształt, a grubość zostaje (kronika-kamera.js) */
+.kronika-linie path { vector-effect: non-scaling-stroke; }
 #map .leaflet-kronika-pane .kronika-linia { filter: drop-shadow(0 0 3px rgba(0, 0, 0, .65)) drop-shadow(0 0 7px rgba(255, 255, 255, .18)); }
 #map .leaflet-kronika-pane .kronika-pole { pointer-events: stroke; cursor: pointer; }
 #map .leaflet-kronika-pane .kronika-obszar { pointer-events: visiblePainted; cursor: pointer; }
@@ -27,10 +34,12 @@ body.kronika-trwa #map .leaflet-kraje-pane path { cursor: default; }
 /* ---------- znaczniki: symbole mapy, większe i animowane (js/kronika-symbole.js) ---------- */
 .kronika-znak { width: 0 !important; height: 0 !important; }
 .kz {
-  position: absolute; left: 0; top: 0; width: var(--px); height: var(--px); transform: translate(-50%, -50%);
-  display: grid; place-items: center; pointer-events: auto; cursor: pointer;
-  animation: kz-wejscie .55s cubic-bezier(.2, .9, .3, 1.35) both;
+  position: absolute; left: 0; top: 0; width: var(--px); height: var(--px); transform: translate(calc(-50% + var(--dx, 0px)), calc(-50% + var(--dy, 0px)));
+  display: grid; place-items: center; pointer-events: auto; cursor: pointer; transition: transform .6s ease;
+  animation: kz-wejscie .55s cubic-bezier(.2, .9, .3, 1.35) backwards;
 }
+/* po swojej scenie znacznik jest trochę mniejszy; --dx, --dy = odsunięcie od nowszego znacznika (rozsunZnaki w kronika.js) */
+.kz.spokojny { animation: none; transform: translate(calc(-50% + var(--dx, 0px)), calc(-50% + var(--dy, 0px))) scale(.75); }
 .kz > * { grid-area: 1 / 1; }
 .kz-tlo {
   width: 74%; height: 74%; border-radius: 50%;
@@ -186,9 +195,9 @@ body.kronika-trwa #map .leaflet-kraje-pane path { cursor: default; }
 /* dymek nad obiektem */
 .kronika-kotwica { width: 0 !important; height: 0 !important; }
 .kronika-dymek {
-  position: absolute; left: 0; bottom: var(--odstep, 18px); width: max-content; max-width: 390px;
+  position: absolute; left: var(--bok, 0px); bottom: var(--odstep, 18px); width: max-content; max-width: 390px;
   transform: translate(-50%, 10px) scale(.92); opacity: 0;
-  transition: opacity .45s ease, transform .45s cubic-bezier(.2, .9, .3, 1.25);
+  transition: opacity .45s ease, transform .45s cubic-bezier(.2, .9, .3, 1.25), bottom .35s ease, top .35s ease;
   display: flex; flex-direction: column; gap: 4px; padding: 13px 17px 14px;
   background: rgba(14, 28, 43, .9); color: var(--text, #eef3f8);
   -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
@@ -197,7 +206,7 @@ body.kronika-trwa #map .leaflet-kraje-pane path { cursor: default; }
 }
 .kronika-dymek[data-kronika] { pointer-events: auto; cursor: pointer; }
 .kronika-dymek::after {
-  content: ''; position: absolute; left: 50%; bottom: -9px; width: 16px; height: 16px;
+  content: ''; position: absolute; left: calc(50% - var(--bok, 0px)); bottom: -9px; width: 16px; height: 16px;
   transform: translateX(-50%) rotate(45deg); background: rgba(14, 28, 43, .95);
   border-right: 1px solid var(--metal, #3e5a73); border-bottom: 1px solid var(--metal, #3e5a73);
 }
@@ -238,20 +247,20 @@ body.kronika-trwa #map .leaflet-kraje-pane path { cursor: default; }
 .km-figura figcaption span { font: 15px/1.45 var(--font, system-ui); }
 .km-figura figcaption small { font-size: 11.5px; color: var(--muted, #9fb3c4); }
 .kronika-media-mapa {
-  position: absolute; left: 0; bottom: 16px; width: max-content; padding: 8px 8px 7px;
+  position: absolute; left: var(--bok, 0px); bottom: 16px; width: max-content; padding: 8px 8px 7px;
   background: rgba(14, 28, 43, .92); color: var(--text, #eef3f8); border: 1px solid var(--metal, #3e5a73); border-radius: 12px;
   box-shadow: 0 14px 34px rgba(0, 0, 0, .55); transform: translate(-50%, 10px) scale(.9); opacity: 0;
   transition: opacity .45s ease, transform .45s cubic-bezier(.2, .9, .3, 1.2); font: 13px/1.4 var(--font, system-ui);
 }
 .kronika-media-mapa::after {
-  content: ''; position: absolute; left: 50%; bottom: -8px; width: 14px; height: 14px; transform: translateX(-50%) rotate(45deg);
+  content: ''; position: absolute; left: calc(50% - var(--bok, 0px)); bottom: -8px; width: 14px; height: 14px; transform: translateX(-50%) rotate(45deg);
   background: rgba(14, 28, 43, .95); border-right: 1px solid var(--metal, #3e5a73); border-bottom: 1px solid var(--metal, #3e5a73);
 }
 .kronika-media-mapa.pod { bottom: auto; top: 16px; transform: translate(-50%, -10px) scale(.9); }
 .kronika-media-mapa.pod::after { bottom: auto; top: -8px; transform: translateX(-50%) rotate(225deg); }
 .kronika-media-mapa.widoczna { opacity: 1; transform: translate(-50%, 0) scale(1); }
 .kronika-media-mapa.znika, .kronika-plansza.kronika-media.znika { opacity: 0; }
-.kronika-media-mapa .km-plik { display: block; max-width: 300px; max-height: 210px; width: auto; height: auto; }
+.kronika-media-mapa .km-plik { display: block; max-width: 300px; max-height: var(--ramka, 210px); width: auto; height: auto; }
 .kronika-media-mapa figcaption { max-width: 300px; margin-top: 7px; text-align: left; align-self: stretch; }
 .kronika-media-mapa figcaption b { font-size: 16px; }
 .kronika-media-mapa figcaption span { font-size: 13px; }
@@ -314,11 +323,25 @@ body.kronika-trwa #map .leaflet-kraje-pane path { cursor: default; }
 .kk-tresc p { margin: 0 0 10px; }
 .kk-zrodlo, .kk-pusto { color: var(--muted, #9fb3c4); font-size: 12.5px; }
 
+/* ---------- archiwalne nagranie głosu: fala dźwięku i napisy ---------- */
+.kronika-plansza.kronika-nagranie { width: min(760px, calc(100vw - 40px)); padding: 24px 28px 16px; margin-top: -4vh; }
+.kronika-nagranie .km-figura { align-items: stretch; }
+.kronika-nagranie .km-okno { align-self: center; margin-bottom: 14px; }
+.kronika-nagranie .km-plik { display: block; max-width: 100%; max-height: 30vh; }
+.kn-fala { display: flex; align-items: center; justify-content: center; gap: 4px; height: 58px; }
+.kn-fala i { flex: 0 1 6px; height: calc(var(--h) * 100%); border-radius: 3px; background: rgba(255, 255, 255, .2); transform: scaleY(.35); }
+.kn-fala i.byla { background: var(--zloty, #efc686); animation: kn-fala .9s calc(var(--n) * -.13s) ease-in-out infinite alternate; }
+.kronika-plansze.wstrzymane .kn-fala i { animation-play-state: paused; }
+@keyframes kn-fala { to { transform: scaleY(1); } }
+.kronika-nagranie .km-figura figcaption { max-width: none; }
+.kronika-nagranie .kn-napis { min-height: 3.9em; margin: 16px 0 10px; display: grid; place-content: center; text-align: center; font: italic 22px/1.3 var(--szeryf, Georgia, serif); color: var(--text, #eef3f8); }
+.kronika-nagranie small { display: block; text-align: center; font-size: 11.5px; color: var(--muted, #9fb3c4); }
+
 /* ---------- pasek sterowania (na dole; w trakcie gry chowa się, wraca przy ruchu myszy) ---------- */
 .kronika-pasek {
   position: fixed; z-index: 1210; left: 50%; bottom: var(--dol, 20px); transform: translateX(-50%);
-  width: min(660px, calc(100vw - 24px)); box-sizing: border-box;
-  display: flex; align-items: center; gap: 8px; padding: 8px 10px;
+  width: min(1160px, calc(100vw - 24px)); box-sizing: border-box;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 8px 10px;
   background: rgba(14, 28, 43, .86); color: var(--text, #eef3f8);
   -webkit-backdrop-filter: blur(10px) saturate(1.2); backdrop-filter: blur(10px) saturate(1.2);
   border: 1px solid var(--metal, #3e5a73); border-radius: 16px; box-shadow: var(--cien, 0 10px 30px rgba(0, 0, 0, .45));
@@ -339,18 +362,81 @@ body.kronika-trwa #map .leaflet-kraje-pane path { cursor: default; }
 .kp-maly { width: 34px; height: 34px; }
 .kp-dzwiek { flex: none; display: flex; align-items: center; gap: 4px; }
 .kp-dzwiek[hidden] { display: none; }
-.kp-btn.wyciszony { color: var(--muted, #9fb3c4); }
-.kp-glosnosc { width: 64px; accent-color: var(--zloty, #efc686); cursor: pointer; }
+.kp-btn.wyciszony { color: var(--muted, #9fb3c4); opacity: .6; }
+.kp-btn.aktywny { color: #122335; background: var(--zloto, linear-gradient(135deg, #b98c45, #efc686)); }
+.kronika-pasek .kp-glosnosc { flex: none; width: 64px; accent-color: var(--zloty, #efc686); cursor: pointer; }
 .kp-srodek { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 5px; padding: 0 4px; }
 .kp-gora { display: flex; align-items: baseline; gap: 8px; }
-.kp-tytul { flex: 1; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font: bold 16px/1.1 var(--szeryf, Georgia, serif); color: var(--zloty, #efc686); }
+.kp-tytul { flex: 1 1 auto; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font: bold 16px/1.1 var(--szeryf, Georgia, serif); color: var(--zloty, #efc686); }
+.kp-rozdzial-teraz { flex: 0 1000 auto; min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-size: 12.5px; }
+.kp-rozdzial-teraz:not(:empty)::before { content: '§ '; color: var(--zloty, #efc686); }
 .kp-licznik { flex: none; font-size: 12px; color: var(--muted, #9fb3c4); font-variant-numeric: tabular-nums; }
-.kp-postep { display: flex; gap: 3px; height: 8px; }
-.kp-scena { flex: 1; min-width: 4px; height: 100%; padding: 0; border: 0; border-radius: 3px; cursor: pointer; background: rgba(255, 255, 255, .14); }
+/* postęp: osobny wiersz na całą szerokość paska (kroniki mają ponad 100 scen) */
+.kp-postep { flex: 0 0 100%; min-width: 0; display: flex; gap: min(3px, .2%); height: 8px; }
+.kp-scena { flex: 1; min-width: 0; height: 100%; padding: 0; border: 0; border-radius: 3px; cursor: pointer; background: rgba(255, 255, 255, .14); }
+.kp-scena.poczatek { margin-left: min(5px, .5%); }
 .kp-scena.byla { background: color-mix(in srgb, var(--zloty, #efc686) 70%, transparent); }
 .kp-scena.teraz { background: var(--zloty, #efc686); box-shadow: 0 0 8px rgba(239, 198, 134, .7); }
 .kp-scena:hover { background: rgba(255, 255, 255, .35); }
+.kp-btn[hidden] { display: none; }
+.kp-predkosc { width: 46px; font: 600 13px/1 var(--font, system-ui); font-variant-numeric: tabular-nums; }
+/* lista rozdziałów – nad paskiem */
+.kp-rozdzialy {
+  position: absolute; right: 0; bottom: calc(100% + 8px); width: min(380px, 100%); max-height: min(56vh, 440px); overflow: auto; box-sizing: border-box;
+  display: grid; gap: 3px; padding: 8px; scrollbar-width: thin;
+  background: rgba(14, 28, 43, .96); border: 1px solid var(--metal, #3e5a73); border-radius: 14px; box-shadow: var(--cien, 0 10px 30px rgba(0, 0, 0, .45));
+}
+.kp-rozdzialy[hidden] { display: none; }
+.kp-glosy { width: min(320px, 100%); }
+.kp-menu[data-menu="predkosc"] { width: min(190px, 100%); }
+/* przełączniki ustawień: pasek kroniki (⚙) i okno „Ustawienia” mapy */
+.ku-wiersz {
+  display: flex; align-items: center; gap: 12px; width: 100%; box-sizing: border-box; padding: 9px 10px; text-align: left; cursor: pointer;
+  background: none; color: var(--text, #eef3f8); border: 1px solid transparent; border-radius: 9px; font: 14px/1.35 var(--font, system-ui);
+}
+.ku-wiersz:hover { background: rgba(255, 255, 255, .08); }
+.ku-wiersz:focus-visible { outline: 2px solid var(--zloty, #efc686); outline-offset: 1px; }
+.ku-tekst { flex: 1; min-width: 0; }
+.ku-tekst b { display: block; font-weight: 600; }
+.ku-tekst small { display: block; margin-top: 2px; font-size: 12px; color: var(--muted, #9fb3c4); }
+.ku-suwak { flex: none; position: relative; width: 40px; height: 22px; border-radius: 11px; background: rgba(255, 255, 255, .18); transition: background .2s ease; }
+.ku-suwak::after { content: ''; position: absolute; top: 3px; left: 3px; width: 16px; height: 16px; border-radius: 50%; background: #eef3f8; transition: transform .2s ease; }
+.ku-wiersz[aria-checked="true"] .ku-suwak { background: var(--zloty, #efc686); }
+.ku-wiersz[aria-checked="true"] .ku-suwak::after { transform: translateX(18px); background: #14283b; }
+.ku-sekcja { margin-top: 6px; }
+.ku-sekcja .us-sekcja { margin-bottom: 4px; }
+.kp-glosy p { margin: 4px 8px; font-size: 13px; line-height: 1.45; color: var(--muted, #9fb3c4); }
+.kp-rozdzial {
+  display: grid; grid-template-columns: 24px minmax(0, 1fr) auto; align-items: center; gap: 8px; padding: 8px 10px; text-align: left; cursor: pointer;
+  background: none; color: inherit; border: 1px solid transparent; border-radius: 9px; font: 14px/1.25 var(--font, system-ui);
+}
+.kp-rozdzial span { color: var(--zloty, #efc686); font-variant-numeric: tabular-nums; }
+.kp-rozdzial b { font-weight: 600; }
+.kp-rozdzial small { color: var(--muted, #9fb3c4); font-variant-numeric: tabular-nums; }
+.kp-rozdzial:hover { background: rgba(255, 255, 255, .08); }
+.kp-rozdzial.teraz { background: rgba(239, 198, 134, .13); border-color: var(--zloty, #efc686); }
+:is(.kp-btn, .kp-rozdzial, .kw-btn):focus-visible { outline: 2px solid var(--zloty, #efc686); outline-offset: 2px; }
+
+/* ---------- pytanie „oglądaj dalej / od początku” (zanim kronika ruszy) ---------- */
+.kronika-pytanie { position: fixed; inset: 0; z-index: 1400; display: grid; place-items: center; padding: 16px; background: rgba(5, 12, 20, .6); }
+.kw-okno {
+  position: relative; width: min(440px, 100%); box-sizing: border-box; padding: 26px 28px 24px; text-align: center;
+  background: linear-gradient(160deg, #15293d, #0b1826); color: var(--text, #eef3f8); font: 15px/1.45 var(--font, system-ui);
+  border: 1px solid var(--metal, #3e5a73); border-radius: 18px; box-shadow: var(--cien, 0 18px 50px rgba(0, 0, 0, .55));
+}
+.kw-okno .kk-zamknij { position: absolute; top: 10px; right: 10px; }
+.kw-okno h2 { margin: 0 30px 8px; font: bold 26px/1.2 var(--szeryf, Georgia, serif); color: var(--zloty, #efc686); }
+.kw-okno p { margin: 0 0 18px; }
+.kw-przyciski { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.kw-btn {
+  padding: 10px 18px; cursor: pointer; font: 600 14px var(--font, system-ui); color: var(--zloty, #efc686);
+  background: var(--panel-2, #17304a); border: 1px solid var(--metal, #3e5a73); border-radius: 11px;
+}
+.kw-btn:hover { background: var(--panel-hover, #1f3d5b); }
+.kw-btn.glowny { color: #122335; background: var(--zloto, linear-gradient(135deg, #b98c45, #efc686)); border-color: var(--accent, #efc686); }
+.kw-btn.glowny:hover { filter: brightness(1.08); }
 .kp-stan { min-height: 15px; font-size: 12px; color: var(--muted, #9fb3c4); }
+.kp-stan:empty { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
 .kp-stan:empty::before { content: 'Ruch myszką albo klik wstrzymuje kronikę · klik w obiekt – pełny opis · spacja = ▶/⏸'; opacity: .7; }
 .kp-stan.blad { color: #ffab91; }
 .kronika-pasek.wstrzymana .kp-stan { color: var(--zloty, #efc686); }
@@ -409,14 +495,578 @@ body.kronika-trwa #map .leaflet-kraje-pane path { cursor: default; }
 
 @media (max-width: 760px) {
   .kronika-dymek { max-width: 270px; font-size: 13px; }
+  .kronika-pasek { justify-content: center; }
+  .kp-srodek { order: -1; flex: 1 0 100%; }
   .kd-tytul { font-size: 17px; }
   .kpr-pasy { grid-template-columns: minmax(0, 6em) 1fr 1fr minmax(0, 6em); }
   .kpr-wart { font-size: 12px; }
+  .kronika-plansza { box-sizing: border-box; max-height: calc(100vh - 24px); }
   .kronika-plansza h2 { font-size: 26px; }
-  .kp-btn[data-kp="wstecz"], .kp-btn[data-kp="dalej"], .kp-glosnosc { display: none; }
+  .kp-btn[data-kp="wstecz"], .kp-btn[data-kp="dalej"], .kp-btn[data-kp="link"], .kp-glosnosc, .kp-rozdzial-teraz { display: none; }
   .kronika-karta { top: auto; height: 60vh; }
 }
 @media (prefers-reduced-motion: reduce) {
   .kz *, .kz { animation: none !important; }
   .kronika-dymek, .kronika-plansza, .kronika-pasek { transition-duration: .01s; }
 }
+
+/* ---------- animacje na mapie (etap 16, kronika-efekty.js) ---------- */
+/* reflektor: reszta mapy ciemnieje */
+.kronika-mrok {
+  position: absolute; left: -3200px; top: -3200px; width: 6400px; height: 6400px; opacity: 0; transition: opacity .8s ease;
+  background: radial-gradient(circle at center, transparent calc(var(--r) * .85), rgba(4, 9, 16, .72) calc(var(--r) * 1.45));
+}
+.kronika-mrok.widoczny { opacity: 1; }
+/* okrążenie: pierścień z grotami do środka */
+.kronika-okrazenie { position: absolute; width: calc(var(--r) * 2.5); height: calc(var(--r) * 2.5); transform: translate(-50%, -50%) scale(var(--s, 1)); opacity: 0; transition: opacity .5s ease; }
+.kronika-okrazenie.widoczny { opacity: 1; }
+.kronika-okrazenie svg { width: 100%; height: 100%; overflow: visible; filter: drop-shadow(0 0 4px rgba(0, 0, 0, .8)); }
+.kronika-okrazenie circle { fill: none; vector-effect: non-scaling-stroke; }
+.kronika-okrazenie .ko-tlo { stroke: rgba(12, 15, 31, .8); stroke-width: 8px; }
+.kronika-okrazenie .ko-pas { stroke: var(--k); stroke-width: 4px; stroke-dasharray: 14 8; }
+.kronika-okrazenie path { fill: var(--k); stroke: #0c0f1f; stroke-width: 1; }
+.kronika-okrazenie.zamkniety .ko-pas { stroke-dasharray: none; }
+.kronika-okrazenie.zamkniety svg { animation: ko-zamkniecie .7s ease-out; }
+@keyframes ko-zamkniecie { 35% { transform: scale(1.07); } }
+/* ostrzał i bombardowanie: kilka rozbłysków i dym */
+.kronika-ostrzal { position: absolute; opacity: 0; transition: opacity .5s ease; }
+.kronika-ostrzal.widoczny { opacity: 1; }
+.kronika-ostrzal span { position: absolute; }
+.kronika-ostrzal i { position: absolute; left: 0; top: 0; border-radius: 50%; opacity: 0; will-change: transform, opacity; }
+.ko-blysk { width: 58px; height: 58px; background: radial-gradient(circle, #fff6d8 0, #ffcf73 24%, rgba(255, 128, 46, .78) 46%, transparent 70%); }
+.ko-dym { width: 92px; height: 104px; background: radial-gradient(ellipse, rgba(58, 60, 68, .95) 0, rgba(72, 74, 82, .62) 45%, transparent 70%); }
+/* nalot */
+.kronika-samolot { position: absolute; width: 34px; height: 34px; transform: translate(-50%, -50%) rotate(var(--kat, 0deg)); }
+.kronika-samolot svg { width: 100%; height: 100%; overflow: visible; fill: var(--k); stroke: #0c0f1f; stroke-width: 1.1; paint-order: stroke; filter: drop-shadow(0 6px 4px rgba(0, 0, 0, .55)); }
+/* żeton jednostki na czubku strzałki */
+.kronika-zeton {
+  position: absolute; display: grid; place-items: center; width: 38px; height: 38px; box-sizing: border-box; border-radius: 50%; opacity: 0;
+  background: var(--k); border: 2.5px solid #0c0f1f; box-shadow: 0 0 0 2px rgba(255, 255, 255, .82), 0 3px 9px rgba(0, 0, 0, .6);
+  transform: translate(calc(-50% + var(--zx, 0px)), calc(-50% + var(--zy, 0px))); transition: opacity .3s ease, scale .4s ease;
+}
+.kronika-zeton.widoczny { opacity: 1; }
+.kronika-zeton.spokojny { scale: .75; }
+.kronika-zeton svg { width: 24px; height: 24px; overflow: visible; fill: var(--i); color: var(--i); }
+.kronika-zeton .c { fill: var(--c); }
+.kronika-zeton .l, .kronika-zeton .l1 { fill: none; stroke: var(--i); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+/* droga ewakuacji: przystanki */
+.kronika-przystanek { position: absolute; left: -7px; top: -7px; width: 14px; height: 14px; box-sizing: border-box; border-radius: 50%; background: #0c0f1f; border: 3px solid var(--k); opacity: 0; transform: scale(.4); transition: opacity .35s ease, transform .35s ease; }
+.kronika-przystanek.widoczny { opacity: 1; transform: none; }
+/* podświetlone rzeki */
+#map .leaflet-kronika-pane .kronika-rzeka { opacity: 0; transition: opacity .7s ease; }
+#map .leaflet-kronika-pane .kronika-rzeka.widoczna { opacity: 1; }
+.kronika-rzeka-nazwa {
+  position: absolute; transform: translate(-50%, -135%); white-space: nowrap; opacity: 0; transition: opacity .7s ease;
+  font: italic bold 17px/1 var(--szeryf, Georgia, serif); color: #bfeaff; text-shadow: 0 0 4px #06121f, 0 0 4px #06121f, 0 0 8px #06121f;
+}
+.kronika-rzeka-nazwa.widoczny { opacity: 1; }
+.kronika-snieg { position: absolute; left: 0; top: 0; }
+@media (prefers-reduced-motion: reduce) { .kronika-okrazenie.zamkniety svg { animation: none; } }
+
+/* ---------- czas (etap 13): kalendarz, oś wydarzeń, daty na strzałkach, rosnący licznik ---------- */
+.kronika-kalendarz {
+  position: fixed; z-index: 1140; top: 16px; left: 16px; display: grid; gap: 1px; min-width: 168px; box-sizing: border-box; padding: 9px 16px 10px; text-align: center; pointer-events: none;
+  background: rgba(14, 28, 43, .86); color: var(--text, #eef3f8); border: 1px solid var(--metal, #3e5a73); border-top: 3px solid var(--zloty, #efc686); border-radius: 12px;
+  box-shadow: var(--cien, 0 10px 30px rgba(0, 0, 0, .45)); font: 13px/1.3 var(--font, system-ui);
+}
+.kronika-kalendarz[hidden], .kronika-os[hidden], .ko-dymek[hidden] { display: none; }
+body.kronika-z-osia .kronika-kalendarz { top: 56px; }
+.kronika-kalendarz .kk-data { font: bold 20px/1.2 var(--szeryf, Georgia, serif); color: var(--zloty, #efc686); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.kronika-kalendarz.slowami .kk-data { font-size: 17px; white-space: normal; max-width: 230px; }
+.kronika-kalendarz .kk-dzien { color: var(--muted, #9fb3c4); }
+.kronika-kalendarz .kk-wojna { font-weight: 600; font-variant-numeric: tabular-nums; }
+.kronika-kalendarz span:empty { display: none; }
+
+.kronika-os {
+  position: fixed; z-index: 1145; top: 0; left: 0; right: 0; height: 44px; box-sizing: border-box;
+  background: linear-gradient(rgba(10, 20, 32, .92), rgba(10, 20, 32, .74)); border-bottom: 1px solid var(--metal, #3e5a73); color: var(--muted, #9fb3c4); font: 11px/1 var(--font, system-ui);
+}
+.ko-okno-osi { position: absolute; inset: 0; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); }
+.ko-tasma { position: absolute; left: 50%; top: 0; width: 0; height: 100%; will-change: transform; }
+.ko-tasma > * { position: absolute; }
+.ko-linia { top: 14px; height: 2px; background: var(--metal, #3e5a73); }
+.ko-dzien, .ko-mies { top: 28px; transform: translateX(-50%); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.ko-mies { color: var(--zloty, #efc686); font-weight: 600; }
+.ko-dzien::before, .ko-mies::before { content: ''; position: absolute; left: 50%; top: -12px; width: 1px; height: 7px; background: currentColor; opacity: .6; }
+.ko-kropka { top: 15px; width: var(--s); height: var(--s); padding: 0; transform: translate(-50%, -50%); border-radius: 50%; cursor: pointer; background: #b98c45; border: 2px solid #0b1826; box-sizing: content-box; }
+.ko-kropka::after { content: ''; position: absolute; inset: -7px -3px; }
+.ko-kropka:hover, .ko-kropka:focus-visible { background: #fff; outline: none; }
+.ko-kropka.teraz { background: var(--zloty, #efc686); box-shadow: 0 0 0 2px var(--zloty, #efc686), 0 0 12px var(--zloty, #efc686); }
+.ko-teraz { position: absolute; left: 50%; top: 0; width: 2px; height: 44px; transform: translateX(-50%); background: linear-gradient(var(--zloty, #efc686), transparent); opacity: .75; pointer-events: none; }
+.ko-nazwa {
+  position: absolute; left: 50%; top: 100%; transform: translateX(-50%); max-width: min(420px, 60vw); overflow: hidden; white-space: nowrap; text-overflow: ellipsis; padding: 4px 12px 5px; pointer-events: none;
+  background: rgba(10, 20, 32, .82); color: var(--text, #eef3f8); border: 1px solid var(--metal, #3e5a73); border-top: 0; border-radius: 0 0 10px 10px; font-size: 12px;
+}
+.ko-nazwa:empty { display: none; }
+.ko-dymek {
+  position: absolute; top: calc(100% + 4px); transform: translateX(-50%); display: grid; gap: 2px; width: max-content; max-width: min(340px, 90vw); max-height: 50vh; overflow: auto; padding: 6px; z-index: 1;
+  background: rgba(14, 28, 43, .97); border: 1px solid var(--metal, #3e5a73); border-radius: 12px; box-shadow: var(--cien, 0 10px 30px rgba(0, 0, 0, .45));
+}
+.ko-wyd { display: grid; gap: 2px; padding: 6px 10px; text-align: left; cursor: pointer; background: none; color: var(--text, #eef3f8); border: 0; border-radius: 8px; font: 13px/1.25 var(--font, system-ui); }
+.ko-wyd small { color: var(--zloty, #efc686); font-size: 11px; }
+.ko-wyd b { font-weight: 600; }
+.ko-wyd:hover, .ko-wyd:focus-visible { background: rgba(239, 198, 134, .15); outline: none; }
+
+.kronika-data-trasy { position: absolute; opacity: 0; transform: scale(.6); transition: opacity .35s ease, transform .35s ease; pointer-events: none; }
+.kronika-data-trasy.widoczna { opacity: 1; transform: none; }
+.kronika-data-trasy i { position: absolute; left: -5px; top: -5px; width: 10px; height: 10px; box-sizing: border-box; border-radius: 50%; background: #fff; border: 2px solid #0c0f1f; }
+.kronika-data-trasy span {
+  position: absolute; left: 0; top: 10px; transform: translateX(-50%); white-space: nowrap; padding: 3px 8px 4px; color: var(--zloty, #efc686);
+  background: rgba(12, 24, 38, .9); border: 1px solid rgba(239, 198, 134, .55); border-radius: 7px; font: 12.5px/1.2 var(--font, system-ui);
+}
+.kronika-data-trasy b { color: var(--text, #eef3f8); }
+
+.kronika-licznik { display: block; margin-top: 7px; padding-top: 7px; border-top: 1px solid rgba(239, 198, 134, .28); text-align: center; line-height: 1.15; }
+.kronika-licznik i { font: italic 16px var(--szeryf, Georgia, serif); color: var(--muted, #9fb3c4); }
+.kronika-licznik b { display: inline-block; min-width: calc(var(--zn) * .55em); font: bold 30px/1.1 var(--szeryf, Georgia, serif); color: var(--zloty, #efc686); font-variant-numeric: tabular-nums; }
+.kronika-licznik small { display: block; margin-top: 2px; font: 13px/1.3 var(--font, system-ui); color: var(--text, #eef3f8); }
+.kronika-plansza .kronika-licznik b { font-size: 46px; }
+@media (max-width: 600px) {
+  .kronika-kalendarz { left: 8px; min-width: 0; padding: 6px 10px 7px; }
+  .kronika-kalendarz .kk-data { font-size: 16px; }
+  .ko-nazwa { display: none; }
+}
+
+/* ---------- plansze z własnym stylem (etap 14, wspolne/kronika/kronika-plansze.js) ---------- */
+.kl-zrodlo { font-size: 11.5px !important; line-height: 1.35 !important; color: var(--muted, #9fb3c4); }
+/* czołówka: cały ekran, mapa rozmyta w tle */
+.kronika-plansza.styl-czolowka {
+  position: absolute; inset: 0; width: auto; margin: 0; padding: 24px; display: grid; place-items: center; border: 0; border-radius: 0; box-shadow: none; transform: none;
+  background: radial-gradient(ellipse at center, rgba(9, 20, 32, .5), rgba(5, 12, 20, .86)); -webkit-backdrop-filter: blur(9px); backdrop-filter: blur(9px); transition: opacity 1.1s ease;
+}
+.kl-czolowka { max-width: 860px; }
+.kl-czolowka > * { animation: kl-wejscie 1s both; }
+.kl-czolowka > :nth-child(2) { animation-delay: .5s; }
+.kl-czolowka > :nth-child(3) { animation-delay: 1s; }
+.kl-czolowka > :nth-child(n+4) { animation-delay: 1.5s; }
+@keyframes kl-wejscie { from { opacity: 0; transform: translateY(14px); } }
+.kronika-plansza .kl-przedstawia { margin: 0 0 18px; font: 600 14px/1 var(--font, system-ui); letter-spacing: .34em; text-transform: uppercase; color: var(--muted, #9fb3c4); }
+.styl-czolowka h2 { font-size: clamp(38px, 7vw, 76px); }
+.kronika-plansza.styl-czolowka .kp-podtytul { margin-top: 16px; font-size: clamp(18px, 2.4vw, 26px); }
+.kronika-plansza .kl-tekst { max-width: 600px; margin: 22px auto 0; font-size: 17px; }
+/* cytat i gazeta: papier */
+.kronika-plansza.styl-cytat, .kronika-plansza.styl-gazeta { color: #2b2114; border-color: #a88c5c; border-radius: 4px; -webkit-backdrop-filter: none; backdrop-filter: none; }
+.kronika-plansza.styl-cytat { background: radial-gradient(ellipse at 30% 20%, #f3e6c6, #dcc496); padding: 34px 44px 26px; }
+.kl-cytat { position: relative; margin: 0; }
+.kl-cytat::before { content: '„'; position: absolute; left: -24px; top: -34px; font: 80px/1 Georgia, serif; color: rgba(120, 78, 30, .35); }
+.kronika-plansza .kl-cytat p { margin: 0; font: italic 23px/1.45 var(--szeryf, Georgia, serif); }
+.kronika-plansza .kl-autor { margin-top: 18px; padding-top: 12px; border-top: 1px solid rgba(80, 55, 20, .4); display: grid; gap: 2px; font-size: 14px; }
+.kl-autor b { font: bold 18px/1.2 var(--szeryf, Georgia, serif); }
+.styl-cytat .kl-zrodlo, .styl-gazeta .kl-zrodlo { color: #6a5636; }
+.kronika-plansza.styl-gazeta { background: linear-gradient(170deg, #eee6d3, #d9ccad); padding: 22px 32px 18px; rotate: -1.2deg; }
+.kronika-plansza .kl-winieta { margin: 0; font: bold 30px/1.1 'Times New Roman', Georgia, serif; letter-spacing: .02em; }
+.kronika-plansza .kl-wydanie { margin: 8px 0 14px; padding: 4px 0; border: solid #2b2114; border-width: 1px 0 3px; font: 13px/1.2 'Times New Roman', serif; min-height: 1em; }
+.styl-gazeta h2 { color: #1c150b; font: bold clamp(28px, 5vw, 46px)/1.08 'Times New Roman', Georgia, serif; }
+.styl-gazeta h2::after { display: none; }
+.kronika-plansza.styl-gazeta .kp-podtytul { font: bold 18px/1.3 'Times New Roman', Georgia, serif; color: #3c2f1b; }
+.kronika-plansza .kl-szpalta { text-align: justify; font: 15px/1.4 'Times New Roman', Georgia, serif; }
+/* siły stron, bilans, epilog */
+.kronika-plansza.styl-sily { width: min(880px, calc(100vw - 40px)); padding: 22px 28px 16px; }
+.styl-sily h2 { font-size: 28px; }
+.kl-kolumny { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 26px; margin-top: 16px; text-align: left; }
+.kl-kolumny h3 { display: flex; align-items: center; gap: 10px; margin: 0 0 8px; padding-bottom: 8px; border-bottom: 1px solid var(--metal, #3e5a73); font: bold 19px/1.2 var(--szeryf, Georgia, serif); }
+.kl-kolumny h3 img { width: 42px; height: 28px; object-fit: cover; border-radius: 3px; }
+.kl-kolumny ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.kl-kolumny li { display: grid; font: 13.5px/1.3 var(--font, system-ui); }
+.kl-kolumny li b { color: var(--zloty, #efc686); font-weight: 600; }
+.kronika-plansza .kl-punkty { margin: 16px 0 0; display: grid; gap: 7px; text-align: left; font: 15px/1.4 var(--font, system-ui); }
+.kl-punkty div { display: grid; grid-template-columns: 8.5em 1fr; gap: 14px; animation: kl-wejscie .5s calc(.5s + var(--i) * .25s) both; }
+.kl-punkty dt { text-align: right; font-weight: 700; color: var(--zloty, #efc686); }
+.kl-punkty dd { margin: 0; }
+.kl-nastepna {
+  pointer-events: auto; cursor: pointer; margin-top: 18px; padding: 11px 20px; border: 0; border-radius: 999px; font: 700 15px/1.2 var(--font, system-ui);
+  color: #1b1408; background: var(--zloto, linear-gradient(90deg, #b98c45, #efc686));
+}
+.kl-nastepna:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.kronika-plansza.kronika-kolejna { width: min(460px, calc(100vw - 40px)); }
+.kronika-kolejna p { margin: 0 0 8px; }
+.kronika-kolejna h2 { font-size: 27px; }
+/* biogram */
+.kronika-plansza.styl-biogram { width: min(700px, calc(100vw - 40px)); display: flex; align-items: center; gap: 26px; text-align: left; }
+.kl-portret { width: 210px; max-width: 36%; max-height: 52vh; object-fit: cover; border-radius: 8px; border: 1px solid #a88c5c; filter: sepia(.25); }
+.kl-osoba { flex: 1; min-width: 0; }
+.styl-biogram h2::after { margin-left: 0; }
+.kronika-plansza .kl-lata { margin-top: 0; color: var(--muted, #9fb3c4); }
+/* napisy końcowe */
+.kronika-plansza.styl-napisy {
+  position: absolute; inset: 0; width: auto; margin: 0; padding: 0; overflow: hidden; border: 0; border-radius: 0; box-shadow: none; transform: none;
+  background: rgba(5, 12, 20, .84); -webkit-backdrop-filter: blur(9px); backdrop-filter: blur(9px);
+}
+.kl-rolka { width: min(640px, calc(100vw - 48px)); margin: 0 auto; will-change: transform; }
+.kl-rolka h3 { margin: 34px 0 8px; font: 600 14px/1.2 var(--font, system-ui); letter-spacing: .2em; text-transform: uppercase; color: var(--zloty, #efc686); }
+.kl-rolka p b, .kl-rolka p span { display: block; overflow-wrap: anywhere; }
+.kl-rolka p span { font-size: 13px; color: var(--muted, #9fb3c4); }
+.kronika-plansze.wstrzymane .kl-czolowka > *, .kronika-plansze.wstrzymane .kl-punkty div { animation-play-state: paused; }
+@media (max-width: 600px) {
+  .kronika-plansza.styl-biogram { flex-direction: column; text-align: center; }
+  .styl-biogram h2::after { margin-left: auto; }
+  .kl-punkty div { grid-template-columns: 6em 1fr; gap: 10px; }
+  .kl-kolumny { gap: 14px; }
+  .kronika-plansza .kl-cytat p { font-size: 19px; }
+}
+@media (prefers-reduced-motion: reduce) { .kl-czolowka > *, .kl-punkty div { animation: none; } }
+
+/* ---------- zdjęcia i dokumenty (etap 15): galeria, zbliżenie, zaznaczone zdanie, portret w dymku, sepia ---------- */
+.km-stos { display: grid; align-items: center; justify-items: center; }
+.km-stos > .km-figura { grid-area: 1 / 1; opacity: 0; visibility: hidden; transition: opacity .6s ease, visibility 0s .6s; }
+.km-stos > .km-figura.jest { opacity: 1; visibility: visible; transition: opacity .6s ease; }
+.km-warstwa { position: relative; transform-origin: 0 0; }
+.km-najazd .km-warstwa { animation: km-najazd var(--czas, 9s) cubic-bezier(.45, .05, .3, 1) both; }
+@keyframes km-najazd { 0%, 12% { transform: none; } 45%, 100% { transform: translate(var(--tx, 0), var(--ty, 0)) scale(var(--zs, 1)); } }
+.km-dokument { width: min(900px, calc(100vw - 68px)); height: min(62vh, calc(100vh - 330px)); }
+.kronika-media-mapa .km-dokument { width: 300px; height: var(--ramka, 210px); }
+.km-dokument .km-plik { width: 100% !important; height: 100% !important; max-width: none !important; max-height: none !important; }
+.km-zaznacz { position: absolute; box-sizing: border-box; border: 2px solid #d99a2b; border-radius: 3px; background: rgba(255, 205, 84, .3); mix-blend-mode: multiply; opacity: 0; }
+.km-najazd .km-zaznacz { animation: km-zaznacz var(--czas, 9s) linear both; }
+@keyframes km-zaznacz { 0%, 40% { opacity: 0; } 50%, 100% { opacity: 1; } }
+.kronika-plansze.wstrzymane .km-najazd :is(.km-warstwa, .km-zaznacz), .kronika-wstrzymana .km-najazd :is(.km-warstwa, .km-zaznacz) { animation-play-state: paused; }
+.km-cytat { margin-bottom: 4px; font: italic 18px/1.4 var(--szeryf, Georgia, serif); quotes: '„' '”'; }
+.kronika-media-mapa .km-cytat { font-size: 14px; }
+.km-kropki { display: flex; justify-content: center; gap: 7px; margin-top: 9px; }
+.km-kropki i { width: 7px; height: 7px; border-radius: 50%; background: var(--metal, #3e5a73); transition: background .4s ease; }
+.km-kropki i.jest { background: var(--zloty, #efc686); }
+.kronika-dymek.z-portretem { flex-direction: row; align-items: flex-start; gap: 14px; max-width: 450px; }
+.kd-srodek { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.kd-portret { flex: none; width: 82px; display: grid; gap: 5px; text-align: center; }
+.kd-portret img { display: block; width: 82px; height: 102px; object-fit: cover; object-position: 50% 15%; border-radius: 6px; border: 1px solid var(--metal, #b98c45); box-sizing: border-box; background: #050b12; }
+.kd-portret small { font-size: 11px; line-height: 1.2; color: var(--muted, #9fb3c4); }
+.kronika-sepia :is(img.km-plik, .kd-portret img, .kl-portret, .kk-obraz) { filter: sepia(.72) contrast(.96) brightness(1.02); }
+.kk-zrodlo a, .kk-zrodla a { color: var(--zloty, #efc686); }
+.kk-zrodla { margin: 12px 0 0; padding-top: 10px; border-top: 1px solid var(--metal, #3e5a73); font-size: 12.5px; line-height: 1.5; color: var(--muted, #9fb3c4); overflow-wrap: anywhere; }
+.kk-zrodla summary { cursor: pointer; color: var(--zloty, #efc686); font-weight: bold; }
+.kk-zrodla p { margin: 8px 0 0; }
+@media (max-width: 760px) {
+  .kronika-dymek.z-portretem { max-width: 290px; gap: 10px; }
+  .kd-portret, .kd-portret img { width: 62px; }
+  .kd-portret img { height: 78px; }
+  .km-cytat { font-size: 15px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .km-najazd .km-warstwa { animation: none; }
+  .km-najazd .km-zaznacz { animation: none; opacity: 1; }
+}
+
+/* ---------- front i sceny z dwoma obrazami (etap 17, kronika-front.js i kronika-sceny.js) ---------- */
+.kronika-front-legenda {
+  position: fixed; z-index: 1130; left: 16px; bottom: 26px; display: flex; flex-wrap: wrap; align-items: center; gap: 2px 12px; width: max-content; max-width: min(215px, calc(100vw - 32px)); box-sizing: border-box; padding: 8px 13px 9px; pointer-events: none;
+  background: rgba(14, 28, 43, .84); color: var(--text, #eef3f8); border: 1px solid var(--metal, #3e5a73); border-radius: 11px; font: 13px/1.35 var(--font, system-ui);
+}
+.kronika-front-legenda[hidden] { display: none; }
+.kronika-front-legenda span { display: inline-flex; align-items: center; gap: 7px; font-weight: 600; }
+.kronika-front-legenda i { width: 20px; height: 11px; box-sizing: border-box; border-right: 4px solid var(--k); background: color-mix(in srgb, var(--k) 35%, transparent); outline: 1px solid rgba(0, 0, 0, .35); }
+.kronika-front-legenda b { flex-basis: 100%; font-weight: 500; font-variant-numeric: tabular-nums; }
+.kronika-front-legenda small { color: var(--muted, #9fb3c4); font-size: 11.5px; }
+body:not(.kronika-trwa) .kronika-front-legenda { bottom: 90px; }
+
+.kronika-gdyby {
+  position: absolute; top: 64px; left: 50%; transform: translate(-50%, -10px); display: grid; justify-items: center; gap: 2px; width: max-content; max-width: min(560px, calc(100vw - 440px)); box-sizing: border-box; padding: 9px 20px 10px; text-align: center; opacity: 0; transition: opacity .5s ease, transform .5s ease;
+  background: rgba(38, 22, 58, .93); color: #f4ecff; border: 1px solid #8d62bb; border-top: 3px solid #c98bff; border-radius: 12px; font: 13px/1.35 var(--font, system-ui);
+}
+.kronika-gdyby.widoczna { opacity: 1; transform: translate(-50%, 0); }
+.kronika-gdyby b { font: bold 20px/1.2 var(--szeryf, Georgia, serif); color: #dcb8ff; }
+.kronika-gdyby span { display: inline-flex; align-items: center; gap: 8px; }
+.kronika-gdyby i { width: 30px; border-top: 4px dashed #c98bff; }
+.kronika-gdyby small { font-size: 11.5px; color: #c9b5df; }
+
+#map.kronika-z-suwakiem .leaflet-map-pane > :is(.leaflet-kronika-pane, .leaflet-kronikaZnaki-pane, .leaflet-kronikaFront-pane, .leaflet-kronikaEfekty-pane) { visibility: hidden; }
+body:has(#map.kronika-z-suwakiem) .kronika-front-legenda { display: none; }
+.kronika-obszar-nazwa {
+  position: absolute; transform: translate(-50%, -50%); width: max-content; max-width: 150px; text-align: center; pointer-events: none; font: bold 14px/1.2 var(--szeryf, Georgia, serif); color: #fff;
+  text-shadow: 0 0 3px #0b1524, 0 0 3px #0b1524, 0 1px 5px #0b1524, 0 0 9px #0b1524;
+}
+.kronika-przedpo { position: absolute; inset: 0; opacity: 0; transition: opacity .5s ease; }
+.kronika-przedpo.widoczna { opacity: 1; }
+.kronika-przedpo h2 {
+  position: absolute; top: 64px; left: 50%; transform: translateX(-50%); margin: 0; width: max-content; max-width: calc(100vw - 440px); padding: 8px 22px 9px; text-align: center; font: bold 22px/1.2 var(--szeryf, Georgia, serif); color: var(--zloty, #efc686);
+  background: rgba(14, 28, 43, .88); border: 1px solid var(--metal, #3e5a73); border-radius: 12px;
+}
+.kpp-podpis {
+  position: absolute; bottom: 92px; margin: 0; max-width: 40vw; padding: 7px 16px 8px; font: 600 16px/1.3 var(--font, system-ui); color: var(--text, #eef3f8); background: rgba(14, 28, 43, .88); border: 1px solid var(--metal, #3e5a73); border-radius: 10px; transition: opacity .25s ease;
+}
+.kpp-podpis.lewy { left: 20px; }
+.kpp-podpis.prawy { right: 20px; text-align: right; }
+.kpp-podpis.schowany { opacity: 0; }
+.kpp-linia { position: absolute; top: 0; bottom: 0; width: 46px; margin-left: -23px; cursor: ew-resize; pointer-events: auto; touch-action: none; }
+.kpp-linia::before { content: ''; position: absolute; left: 50%; top: 0; bottom: 0; width: 4px; margin-left: -2px; background: var(--zloty, #efc686); box-shadow: 0 0 0 1px rgba(11, 21, 36, .7), 0 0 14px rgba(0, 0, 0, .6); }
+.kpp-linia b { position: absolute; left: 50%; top: 50%; display: grid; place-items: center; width: 46px; height: 46px; transform: translate(-50%, -50%); border-radius: 50%; background: var(--zloto, linear-gradient(135deg, #b98c45, #efc686)); box-shadow: 0 6px 18px rgba(0, 0, 0, .5), 0 0 0 2px #0b1524; }
+.kpp-linia svg { width: 26px; height: 26px; fill: none; stroke: #14233a; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.kpp-podpowiedz { position: absolute; bottom: 96px; left: 50%; transform: translateX(-50%); margin: 0; padding: 5px 13px 6px; font: 13px/1.3 var(--font, system-ui); color: var(--muted, #9fb3c4); background: rgba(14, 28, 43, .8); border-radius: 9px; transition: opacity .3s ease; }
+.kronika-przedpo.zlapana .kpp-podpowiedz { opacity: 0; }
+
+.kronika-tymczasem { position: absolute; inset: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 6px; background: var(--zloty, #efc686); opacity: 0; transition: opacity .6s ease; }
+.kronika-tymczasem.widoczna { opacity: 1; }
+.kt-strona { position: relative; overflow: hidden; background: #14233a; }
+.kt-mapa { position: absolute; inset: 0; background: #14233a; }
+.kt-opis {
+  position: absolute; z-index: 800; left: 50%; bottom: 84px; transform: translateX(-50%); width: min(420px, calc(100% - 32px)); box-sizing: border-box; padding: 12px 18px 13px; text-align: center; color: var(--text, #eef3f8);
+  background: rgba(14, 28, 43, .92); border: 1px solid var(--metal, #3e5a73); border-top: 3px solid var(--zloty, #efc686); border-radius: 13px; box-shadow: 0 12px 30px rgba(0, 0, 0, .5); font: 15.5px/1.45 var(--font, system-ui);
+}
+.kt-opis h3 { margin: 0; font: bold 20px/1.25 var(--szeryf, Georgia, serif); color: var(--zloty, #efc686); }
+.kt-opis p { margin: 5px 0 0; }
+.kt-opis small { display: block; margin-bottom: 3px; font-size: 13px; color: var(--muted, #9fb3c4); }
+.kt-tytul {
+  position: absolute; z-index: 900; left: 50%; top: 82px; transform: translateX(-50%); display: grid; justify-items: center; padding: 9px 26px 11px; background: rgba(14, 28, 43, .96); border: 2px solid var(--zloty, #efc686); border-radius: 14px; box-shadow: 0 10px 30px rgba(0, 0, 0, .5); white-space: nowrap;
+}
+.kt-tytul b { font: italic bold 27px/1.2 var(--szeryf, Georgia, serif); color: var(--zloty, #efc686); }
+.kt-tytul span { font: 14px/1.3 var(--font, system-ui); color: var(--text, #eef3f8); }
+body:has(.kronika-tymczasem) :is(.kronika-front-legenda, .kronika-kalendarz) { visibility: hidden; }
+@media (max-width: 760px) {
+  .kronika-front-legenda { left: 8px; bottom: 22px; padding: 5px 9px 6px; font-size: 11.5px; gap: 1px 9px; }
+  .kronika-gdyby, .kronika-przedpo h2 { top: 128px; width: max-content; max-width: calc(100vw - 16px); box-sizing: border-box; }
+  .kronika-gdyby { padding: 6px 12px 7px; }
+  .kronika-gdyby b { font-size: 17px; }
+  .kronika-przedpo h2 { font-size: 18px; padding: 6px 14px 7px; }
+  .kronika-tymczasem { grid-template-columns: 1fr; grid-template-rows: 1fr 1fr; }
+  .kt-tytul { top: 50%; transform: translate(-50%, -50%); padding: 5px 18px 6px; }
+  .kt-tytul b { font-size: 20px; }
+  .kt-opis { bottom: 34px; padding: 8px 12px 9px; font-size: 13.5px; }
+  .kt-opis h3 { font-size: 16px; }
+  .kt-strona.s1 .kt-opis { bottom: 74px; }
+  .kpp-podpis { font-size: 13.5px; bottom: 100px; max-width: 42vw; }
+  .kpp-podpowiedz { bottom: 66px; }
+}
+
+/* ---------- liczby i wykresy (etap 18, kronika-liczby.js i kronika-wykres.js) ---------- */
+.kronika-front-legenda .kl-ludnosc, .kronika-front-legenda .kl-zaklady { flex-basis: 100%; display: grid; gap: 1px; margin-top: 5px; padding-top: 5px; border-top: 1px solid rgba(255, 255, 255, .14); }
+.kl-ludnosc b { display: flex; align-items: center; gap: 7px; font-weight: 700 !important; font-size: 15px; }
+.kronika-front-legenda .kl-ludnosc b i { width: 9px; height: 9px; border: 0; border-radius: 50%; background: var(--k); }
+.kl-zaklady small { display: flex; align-items: center; gap: 5px; }
+.kronika-front-legenda .kl-zaklady i { flex: none; width: 15px; height: 15px; border: 1px solid; outline: 0; margin-left: 4px; }
+.kronika-front-legenda .kl-zaklady i:first-child { margin-left: 0; }
+.kronika-zaklad { box-sizing: border-box; display: grid; place-items: center; border-radius: 50%; background: rgba(12, 24, 37, .88); border: 1.5px solid #efc686; color: #efc686; pointer-events: auto; cursor: pointer; transition: opacity .8s ease, filter .8s ease, border-color .8s ease; }
+.kronika-zaklad svg { width: 72%; height: 72%; fill: currentColor; }
+.kronika-zaklad.stracony, .kronika-front-legenda i.kronika-zaklad.stracony { color: #8b96a1; border-color: #8b96a1; opacity: .8; position: relative; }
+.leaflet-kronikaZaklady-pane .kronika-zaklad.stracony { position: absolute; }
+.kronika-zaklad.stracony::after { content: ''; position: absolute; left: -2px; right: -2px; top: 50%; height: 2px; margin-top: -1px; background: #ff8a80; transform: rotate(-45deg); border-radius: 1px; }
+
+.kronika-plansza.styl-wykres { width: min(840px, calc(100vw - 32px)); padding: 22px 26px 16px; }
+.styl-wykres h2 { font-size: 28px; }
+.kw-wykres { position: relative; margin-top: 14px; pointer-events: auto; }
+.kw-wykres svg { display: block; width: 100%; height: auto; overflow: visible; }
+.kw-siatka { stroke: rgba(255, 255, 255, .11); stroke-width: 1; }
+.kw-os { fill: var(--muted, #9fb3c4); font: 12px var(--font, system-ui); font-variant-numeric: tabular-nums; }
+.kw-linia { fill: none; stroke-width: 2.5; stroke-linejoin: round; stroke-linecap: round; }
+.kw-zakres { stroke-width: 2; opacity: .7; }
+.kw-punkt, .kw-konce circle { stroke: #0e1c2b; stroke-width: 2; }
+.kw-konce { transition: opacity .4s ease; }
+.kw-konce text { fill: var(--text, #eef3f8); font: 13px var(--font, system-ui); }
+.kw-wart { font-weight: 700; font-size: 16px; }
+.kw-nazwa { fill: var(--muted, #9fb3c4); }
+.kw-celownik { stroke: rgba(255, 255, 255, .5); stroke-width: 1; opacity: 0; }
+.kw-celownik.widoczny { opacity: 1; }
+.kw-dymek { position: absolute; top: 6px; padding: 6px 10px; text-align: left; font: 13px/1.45 var(--font, system-ui); background: rgba(5, 12, 20, .94); border: 1px solid var(--metal, #3e5a73); border-radius: 8px; pointer-events: none; white-space: nowrap; }
+.kw-dymek[hidden] { display: none; }
+.kw-dymek small { color: var(--muted, #9fb3c4); }
+.kw-dymek i, .kw-legenda i { display: inline-block; width: 10px; height: 10px; margin-right: 6px; border-radius: 3px; background: var(--k); }
+.kw-legenda { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 18px; margin-top: 8px; font: 13px/1.3 var(--font, system-ui); }
+.kronika-plansza .kw-uwaga, .kronika-plansza .kw-jednostka { margin-top: 8px; font-size: 12.5px; line-height: 1.4; color: var(--muted, #9fb3c4); }
+.kw-slupki { display: flex; align-items: flex-end; justify-content: center; gap: clamp(8px, 2.2vw, 26px); height: min(300px, 42vh); padding-top: 22px; box-sizing: border-box; }
+.kw-grupa { flex: 1; max-width: 130px; min-width: 0; height: 100%; display: flex; flex-direction: column; opacity: .25; transition: opacity .4s ease; }
+.kw-grupa.widoczny { opacity: 1; }
+.kw-pola { flex: 1; display: flex; align-items: flex-end; justify-content: center; gap: 2px; border-bottom: 1px solid rgba(255, 255, 255, .3); }
+.kw-slup { position: relative; flex: 1; max-width: 54px; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; }
+.kw-slup i { position: absolute; left: 0; right: 0; bottom: 0; height: 0; border-radius: 4px 4px 0 0; background: var(--k); }
+.kw-slup b { position: absolute; left: -20px; right: -20px; bottom: 5px; font: 700 13px/1.1 var(--font, system-ui); font-variant-numeric: tabular-nums; }
+.kw-max { background: repeating-linear-gradient(-45deg, var(--k) 0 4px, transparent 4px 8px) !important; opacity: .6; }
+.kw-grupa > span { padding-top: 7px; font: 13px/1.2 var(--font, system-ui); }
+.kw-poziome { display: grid; gap: 11px; }
+.kw-wiersz { display: grid; grid-template-columns: minmax(6em, 15em) 1fr; align-items: center; gap: 14px; text-align: left; font: 14px/1.25 var(--font, system-ui); opacity: .25; transition: opacity .4s ease; }
+.kw-wiersz.widoczny { opacity: 1; }
+.kw-wiersz > div { display: grid; gap: 3px; }
+.kw-pas { position: relative; height: 24px; border-radius: 4px; background: rgba(255, 255, 255, .07); }
+.kw-pas i { position: absolute; left: 0; top: 0; bottom: 0; width: 0; border-radius: 0 4px 4px 0; background: var(--k); }
+.kw-pas b { position: absolute; right: 9px; top: 50%; transform: translateY(-50%); font: 700 13.5px/1 var(--font, system-ui); text-shadow: 0 1px 3px rgba(0, 0, 0, .9); }
+.kw-razem .kw-pas { display: flex; gap: 2px; overflow: hidden; background: none; }
+.kw-razem .kw-pas i { position: relative; border-radius: 3px; overflow: hidden; }
+.kw-razem .kw-pas b { left: 9px; right: auto; color: #fff; }
+
+.kronika-plansza.kronika-wiele { width: min(980px, calc(100vw - 32px)); padding: 22px 26px 16px; }
+.kronika-wiele h2 { font-size: 28px; }
+.kpw { width: 100%; margin-top: 14px; border-collapse: collapse; table-layout: fixed; font: 14px/1.25 var(--font, system-ui); }
+.kpw thead th { padding: 0 8px 8px; font-weight: 600; font-size: 13px; color: var(--zloty, #efc686); vertical-align: bottom; }
+.kpw thead th small { display: block; font-weight: 400; font-size: 11px; color: var(--muted, #9fb3c4); }
+.kpw thead td { width: 24%; }
+.kpw tbody tr { opacity: 0; transition: opacity .45s ease; border-top: 1px solid rgba(255, 255, 255, .1); }
+.kpw tbody tr.widoczny { opacity: 1; }
+.kpw tbody th { padding: 9px 8px 9px 0; text-align: left; }
+.kpw tbody th b { font: bold 17px/1.1 var(--szeryf, Georgia, serif); vertical-align: middle; }
+.kpw tbody th img, .kpw tbody th .kpr-bez-flagi { display: inline-block; width: 36px; height: 24px; margin-right: 10px; object-fit: cover; border-radius: 3px; vertical-align: middle; border-color: var(--s); }
+.kpw tbody td { padding: 7px 8px; text-align: left; font-weight: 600; font-variant-numeric: tabular-nums; }
+.kpw tbody td div { position: relative; height: 7px; margin-top: 4px; border-radius: 3px; overflow: hidden; background: rgba(255, 255, 255, .07); }
+.kpw tbody td i { position: absolute; left: 0; top: 0; bottom: 0; width: 0; }
+.kpw .kpr-max { background: repeating-linear-gradient(-45deg, var(--s) 0 3px, transparent 3px 6px); opacity: .6; }
+.kpw .kpr-min { background: var(--s); }
+@media (max-width: 700px) {
+  .kronika-plansza.styl-wykres, .kronika-plansza.kronika-wiele { padding: 16px 12px 12px; }
+  .styl-wykres h2, .kronika-wiele h2 { font-size: 22px; }
+  .kw-os { font-size: 18px; } .kw-konce text { font-size: 17px; } .kw-wart { font-size: 20px; }
+  .kw-slup b { font-size: 11px; } .kw-grupa > span { font-size: 11px; }
+  .kw-wiersz { grid-template-columns: 1fr; gap: 3px; }
+  .kpw { font-size: 11.5px; } .kpw tbody th b { display: block; font-size: 13px; } .kpw thead th { padding: 0 3px 6px; font-size: 10.5px; hyphens: auto; } .kpw thead th small { display: none; } .kpw tbody td { padding: 6px 3px; }
+}
+
+/* ---------- wersja skrócona (etap 19) ---------- */
+.kp-scena.pominieta { opacity: .3; }
+.kp-btn[data-kp="skrot"].aktywny { color: var(--zloty, #efc686); }
+.kp-btn[data-kp="skrot"][hidden] { display: none; }
+.kw-btn small { display: block; font-size: 11.5px; font-weight: 400; opacity: .8; }
+
+/* ---------- nauka (etap 20): pytania, quiz, gry na mapie, komentarz, słowniczek, notatki ---------- */
+.kronika-nauka {
+  position: absolute; top: 50%; left: 50%; width: min(640px, calc(100vw - 24px)); max-height: calc(100vh - 110px); overflow: auto; box-sizing: border-box; padding: 24px 28px 18px;
+  transform: translate(-50%, calc(-50% + 12px)); opacity: 0; transition: opacity .35s, transform .35s; pointer-events: auto; scrollbar-width: thin;
+  background: linear-gradient(160deg, #15293df7, #0b1826f7); color: var(--text, #eef3f8); font: 16px/1.45 var(--font, system-ui);
+  border: 1px solid var(--metal, #b3946066); border-radius: 18px; box-shadow: var(--cien, 0 18px 50px rgba(0, 0, 0, .55));
+}
+.kronika-nauka.widoczna { opacity: 1; transform: translate(-50%, -50%); }
+.kna-nad { margin: 0 0 6px; font-size: 13.5px; color: var(--muted, #9fb3c4); }
+.kronika-nauka h2 { margin: 0 0 16px; font: bold 25px/1.25 var(--szeryf, Georgia, serif); color: var(--zloty, #efc686); text-wrap: balance; }
+.kna-odp { display: grid; gap: 8px; }
+.kna-odp button {
+  display: flex; align-items: center; gap: 12px; width: 100%; padding: 11px 14px; text-align: left; cursor: pointer; color: inherit; font: inherit;
+  background: rgba(255, 255, 255, .05); border: 1px solid rgba(255, 255, 255, .14); border-radius: 11px;
+}
+.kna-odp button:hover:not(:disabled) { background: rgba(239, 198, 134, .13); border-color: var(--zloty, #efc686); }
+.kna-odp button:disabled { cursor: default; opacity: .55; }
+.kna-odp button.dobra { opacity: 1; border-color: #6fcf97; background: rgba(111, 207, 151, .16); }
+.kna-odp button.zla { opacity: 1; border-color: #ff8a75; background: rgba(255, 138, 117, .14); }
+.kna-odp kbd { flex: none; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 6px; border: 1px solid rgba(255, 255, 255, .25); font: 600 13px var(--font, system-ui); color: var(--zloty, #efc686); }
+.kna-wynik { margin-top: 14px; }
+.kna-wynik small { display: block; margin-top: 6px; color: var(--muted, #9fb3c4); }
+.kna-wynik .tak { color: #7fdba6; }
+.kna-wynik .nie { color: #ffab91; }
+.kna-stopka { display: flex; align-items: center; justify-content: flex-end; gap: 14px; margin-top: 16px; min-height: 42px; }
+.kna-btn { padding: 10px 20px; cursor: pointer; font: 600 15px var(--font, system-ui); color: #122335; background: var(--zloto, linear-gradient(135deg, #b98c45, #efc686)); border: 1px solid var(--accent, #efc686); border-radius: 11px; }
+.kna-btn:hover { filter: brightness(1.08); }
+.kna-btn[hidden], .kna-link[hidden], .kna-wynik[hidden] { display: none; }
+.kna-link { padding: 6px 4px; border: 0; background: none; color: var(--zloty, #efc686); font: 14px var(--font, system-ui); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.kronika-nauka :is(button):focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.kna-pasek { height: 12px; border-radius: 6px; background: rgba(255, 255, 255, .12); overflow: hidden; margin-bottom: 12px; }
+.kna-pasek i { display: block; height: 100%; border-radius: 6px; background: var(--zloty, #efc686); }
+/* gra na mapie: kółka na mapie, nazwy na dole */
+.kronika-nauka.kna-gra { inset: 0; top: 0; left: 0; width: auto; max-height: none; overflow: hidden; padding: 0; transform: none; border: 0; border-radius: 0; background: none; box-shadow: none; pointer-events: none; }
+.kna-tacka {
+  position: absolute; left: 50%; bottom: 92px; transform: translateX(-50%); width: min(860px, calc(100vw - 24px)); box-sizing: border-box; padding: 14px 20px 10px; pointer-events: auto; text-align: center;
+  background: linear-gradient(160deg, #15293df2, #0b1826f2); border: 1px solid var(--metal, #b3946066); border-radius: 16px; box-shadow: var(--cien, 0 18px 50px rgba(0, 0, 0, .55));
+}
+.kna-tacka .kna-stopka { margin-top: 4px; }
+.kna-polecenie { margin: 0 0 12px; font: bold 20px/1.25 var(--szeryf, Georgia, serif); color: var(--zloty, #efc686); }
+.kna-nazwy { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.kna-nazwa { position: relative; padding: 9px 14px; cursor: grab; touch-action: none; user-select: none; color: var(--text, #eef3f8); font: 600 14.5px var(--font, system-ui); background: var(--panel-2, #17304a); border: 1px solid var(--metal, #b39460); border-radius: 10px; }
+.kna-nazwa.wybrana { background: var(--zloty, #efc686); color: #122335; }
+.kna-nazwa.ciagnieta { z-index: 5; cursor: grabbing; box-shadow: 0 8px 22px #000a; pointer-events: none; }
+.kna-cele { position: absolute; inset: 0; }
+.kna-cel { position: absolute; top: 0; left: 0; width: 0; height: 0; padding: 0; border: 0; background: none; pointer-events: none; }
+.kna-cel span { position: absolute; left: -23px; top: -23px; display: grid; place-items: center; width: 46px; height: 46px; box-sizing: border-box; border-radius: 50%; pointer-events: auto; font: bold 19px var(--font, system-ui); color: #fff; background: rgba(12, 26, 40, .82); border: 2.5px dashed var(--zloty, #efc686); }
+.kna-gra.wybiera .kna-cel:not(.trafiony) span { cursor: pointer; background: rgba(239, 198, 134, .4); }
+.kna-cel.nad span { transform: scale(1.22); background: rgba(239, 198, 134, .65); }
+.kna-cel.pudlo span { border-color: #ff6b57; background: #7d2419; animation: kna-pudlo .35s; }
+.kna-cel.trafiony span { width: 28px; height: 28px; left: -14px; top: -14px; font-size: 14px; background: #1d7c4c; border: 2px solid #fff; }
+.kna-cel.trafiony b { position: absolute; left: 0; top: 18px; transform: translateX(-50%); padding: 3px 9px; border-radius: 8px; white-space: nowrap; color: #eef3f8; font: 600 13.5px var(--font, system-ui); background: rgba(12, 26, 40, .92); border: 1px solid #6fcf97; }
+@keyframes kna-pudlo { 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+body.kronika-gra-na-mapie #map :is(.leaflet-kronika-pane, .leaflet-kronikaZnaki-pane, .leaflet-kronikaFront-pane, .leaflet-kronikaZaklady-pane) { visibility: hidden; }
+body.kronika-gra-na-mapie :is(.kronika-os, .kronika-kalendarz, .kronika-front-legenda) { display: none; }
+/* układanie wydarzeń */
+.kna-lista { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+.kna-lista li { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 10px; background: #1b3148; border: 1px solid rgba(255, 255, 255, .14); touch-action: none; user-select: none; }
+.kna-lista li:not(.dobra, .zla) { cursor: grab; transition: transform .15s; }
+.kna-lista li.ciagnieta { position: relative; z-index: 3; cursor: grabbing; transition: none; border-color: var(--zloty, #efc686); box-shadow: 0 8px 22px #000a; }
+.kna-lista li.dobra { border-color: #6fcf97; }
+.kna-lista li.zla { border-color: #ff8a75; }
+.kna-uchwyt { color: var(--muted, #9fb3c4); }
+.kna-tekst { flex: 1; min-width: 0; }
+.kna-tekst small { color: var(--zloty, #efc686); white-space: nowrap; }
+.kna-lista button { width: 32px; height: 32px; padding: 0; cursor: pointer; border-radius: 8px; border: 1px solid rgba(255, 255, 255, .18); background: rgba(255, 255, 255, .06); color: inherit; font-size: 15px; }
+.kna-lista button:disabled { opacity: .3; cursor: default; }
+.kna-lista li.dobra .kna-znak { color: #7fdba6; } .kna-lista li.zla .kna-znak { color: #ffab91; }
+.kna-srodek { margin: 14px 0 0; text-align: center; }
+/* komentarz historyka: jasna kartka z boku, inna niż dymki */
+.kronika-komentarz {
+  position: absolute; right: 22px; top: 50%; width: min(370px, calc(100vw - 44px)); box-sizing: border-box; padding: 20px 22px 16px; border-radius: 4px;
+  transform: translate(24px, -50%); opacity: 0; transition: opacity .5s, transform .5s; pointer-events: auto;
+  background: #f1e7d0; color: #2a2118; font: 16px/1.5 var(--font, system-ui); box-shadow: 0 16px 44px rgba(0, 0, 0, .55);
+}
+.kronika-komentarz.widoczna { opacity: 1; transform: translate(0, -50%); }
+.kronika-komentarz .kna-nad { font-weight: 600; color: #7a5a22; }
+.kronika-komentarz blockquote { margin: 0 0 12px; font: 18px/1.45 var(--szeryf, Georgia, serif); }
+.kko-autor { margin: 0 0 4px; } .kko-autor span { display: block; font-size: 13.5px; color: #5c4d38; }
+.kronika-komentarz small { display: block; font-size: 12px; line-height: 1.4; color: #5c4d38; }
+/* słowniczek */
+.ksl { pointer-events: auto; cursor: help; text-decoration: underline dotted var(--zloty, #efc686); text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
+.kronika-komentarz .ksl { text-decoration-color: #7a5a22; }
+.kronika-slowo { position: fixed; z-index: 1420; max-width: min(320px, calc(100vw - 16px)); box-sizing: border-box; padding: 10px 13px; border-radius: 10px; pointer-events: none; background: #f1e7d0; color: #2a2118; font: 14.5px/1.45 var(--font, system-ui); box-shadow: 0 10px 28px rgba(0, 0, 0, .5); }
+.kronika-slowo[hidden] { display: none; }
+.kronika-slowo b { display: block; font: bold 16px/1.2 var(--szeryf, Georgia, serif); }
+/* notatki dla prowadzącego (tryb lekcji) */
+.kronika-notatka { position: fixed; z-index: 1210; right: 16px; top: 66px; width: min(330px, calc(100vw - 32px)); max-height: 46vh; overflow: auto; box-sizing: border-box; padding: 10px 14px 12px; border-radius: 12px; background: rgba(14, 28, 43, .95); color: var(--text, #eef3f8); border: 1px dashed var(--zloty, #efc686); font: 15px/1.5 var(--font, system-ui); }
+.kronika-notatka[hidden] { display: none; }
+.kronika-notatka.zwinieta { width: auto; padding-bottom: 10px; }
+.kno-glowa { display: flex; align-items: center; gap: 6px; }
+.kno-glowa strong { flex: 1; font: 600 15px var(--szeryf, Georgia, serif); color: var(--zloty, #efc686); }
+.kno-glowa button { width: 30px; height: 28px; padding: 0; cursor: pointer; border-radius: 7px; border: 1px solid rgba(255, 255, 255, .16); background: none; color: inherit; font-size: 14px; }
+.kno-scena, .kno-dalej { margin: 6px 0; font-size: 12.5px; color: var(--muted, #9fb3c4); }
+.kronika-pasek.czeka .kp-stan { color: var(--zloty, #efc686); }
+.ku-karta { width: 100%; }
+@media (max-width: 600px) {
+  .kronika-nauka { padding: 18px 16px 12px; font-size: 15px; }
+  .kronika-nauka h2 { font-size: 21px; }
+  .kronika-komentarz { right: 50%; top: auto; bottom: 110px; transform: translate(50%, 24px); }
+  .kronika-komentarz.widoczna { transform: translate(50%, 0); }
+}
+@media (prefers-reduced-motion: reduce) { .kna-cel.pudlo span { animation: none; } .kronika-nauka, .kronika-komentarz { transition: opacity .2s; } }
+
+/* ---------- etap 21: wersja angielska i telefon ---------- */
+.kp-jezyk { font: bold 13px/1 var(--font, system-ui); letter-spacing: .04em; }
+.kronika-en .kp-stan:empty::before { content: 'Move the mouse or click to pause · click an object for its description · space = ▶/⏸'; }
+.sk-okno .sk-opis .sk-en { font-style: italic; }
+.ku-wiecej { display: none; }
+@media (max-width: 760px) {
+  /* pasek na całą szerokość, większe przyciski; reszta przycisków jest w ⚙ */
+  .kronika-pasek { left: 6px; right: 6px; width: auto; max-width: none; bottom: max(6px, env(safe-area-inset-bottom)); transform: none; box-sizing: border-box; padding: 8px 8px 10px; gap: 6px 3px; justify-content: space-between; }
+  .kronika-pasek.schowany { transform: translateY(16px); }
+  .kronika-pasek > .kp-btn, .kronika-pasek > .kp-btn.kp-maly { width: 40px; height: 44px; min-width: 0; flex: 0 1 38px; }
+  .kronika-pasek > .kp-btn.kp-glowny { flex: 0 0 52px; height: 48px; }
+  .kronika-pasek > .kp-btn[data-kp="wstecz"], .kronika-pasek > .kp-btn[data-kp="dalej"] { display: inline-grid; place-items: center; }
+  .kronika-pasek > :is([data-kp="predkosc"], [data-kp="efekty"], [data-kp="os"], [data-kp="sepia"], [data-kp="skrot"], [data-kp="link"], [data-kp="ekran"]), .kronika-pasek > .kp-dzwiek { display: none; }
+  .kronika-pasek > .kp-btn[hidden] { display: none; }
+  .kp-stan:empty::before { content: 'Dotknij mapy, żeby wstrzymać · machnij palcem w bok = inna scena'; }
+  .kronika-en .kp-stan:empty::before { content: 'Tap the map to pause · swipe for another scene'; }
+  .kp-postep { height: 10px; }
+  .kp-rozdzialy { left: 0; right: 0; width: auto; max-width: none; box-sizing: border-box; }
+  .kp-rozdzial, .ku-wiersz { min-height: 44px; }
+  .ku-wiecej { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 8px 4px 4px; }
+  .ku-wiecej .kp-btn { display: flex; align-items: center; justify-content: flex-start; gap: 9px; width: auto; height: auto; min-height: 44px; padding: 6px 11px; border-radius: 10px; font: 13px/1.25 var(--font, system-ui); text-align: left; }
+  .ku-wiecej .kp-btn svg { flex: none; }
+  /* dymek na dole ekranu, nad paskiem */
+  .kronika-dymek.na-dole, .kronika-dymek.na-dole.z-portretem { position: absolute; z-index: 940; left: 8px; right: 8px; bottom: 14px; top: auto; width: auto; max-width: none; max-height: 36vh; overflow: auto; box-sizing: border-box; padding: 11px 14px 12px; font-size: 14.5px; line-height: 1.42; transform: translateY(14px); transition: opacity .35s ease, transform .35s ease, bottom .25s ease; }
+  .kronika-dymek.na-dole.widoczny { transform: none; }
+  .kronika-dymek.na-dole::after { display: none; }
+  body:has(.kronika-pasek:not(.schowany):not([hidden])) .kronika-dymek.na-dole { bottom: 142px; }
+  .kronika-front-legenda { left: auto; right: 8px; bottom: auto; top: 8px; max-width: 190px; }
+  body.kronika-z-osia .kronika-front-legenda { top: 56px; }
+}
+
+/* nagranie filmu w studiu: sama kronika, bez paska i kursora */
+body.kronika-film, body.kronika-film * { cursor: none !important; }
+body.kronika-film :is(.kronika-pasek, .kronika-notatka, .leaflet-control-zoom) { display: none !important; }
+
+/* ---------- serie kronik (kronika-serie.js): „II Wojna Światowa” i jej rozdziały na liście kronik ---------- */
+.sk-okno .sk-seria { border-color: var(--metal, #b3946066); background: linear-gradient(110deg, #20394c80, #ffffff0a); }
+.sk-okno .sk-seria .sk-opis b { font-size: 17px; }
+.sk-okno .sk-gra .atlas-ikona { width: 18px; height: 18px; fill: none; }
+.sk-okno .sk-dalej { flex: none; margin-left: auto; color: var(--zloty, #efc686); }
+.sk-okno .sk-dalej .atlas-ikona { width: 18px; height: 18px; }
+.sk-okno .sk-nr { font: bold 14px/1 var(--szeryf, Georgia, serif); }
+.sk-okno .sk-brak { cursor: default; opacity: .55; }
+.sk-okno .sk-brak:hover { background: rgba(255, 255, 255, .04); border-color: rgba(255, 255, 255, .08); }
+.sk-okno .sk-brak .sk-gra { color: var(--muted, #9fb3c4); background: none; border: 1px solid currentColor; }
+.sk-okno .sk-naglowek { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 8px; margin: 0 0 10px; padding: 0 2px; }
+.sk-okno .sk-naglowek b { font: bold 18px/1.2 var(--szeryf, Georgia, serif); color: var(--zloty, #efc686); }
+.sk-okno .sk-naglowek small { color: var(--muted, #9fb3c4); }
+.sk-okno .sk-wstecz {
+  flex: 1 0 100%; display: flex; align-items: center; gap: 4px; margin: 0 0 6px -4px; padding: 4px; cursor: pointer;
+  background: none; border: 0; border-radius: 6px; color: var(--muted, #9fb3c4); font: inherit; text-align: left;
+}
+.sk-okno .sk-wstecz:hover { color: var(--zloty, #efc686); }
+.sk-okno .sk-wstecz .atlas-ikona { width: 16px; height: 16px; }
+.sk-okno .sk-czesc { margin: 14px 2px 6px; font: 600 12px/1.2 var(--font, system-ui, sans-serif); color: var(--muted, #9fb3c4); }

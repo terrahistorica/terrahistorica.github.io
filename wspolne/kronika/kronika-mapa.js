@@ -1,11 +1,17 @@
 // Kronika na prawdziwej mapie historycznej (etap 10d studia). Wczytuje ją wspolne/kronika/start.js.
 //   • przycisk „Kronika” na dolnym pasku mapy (#narzedzia-mapy) i okienko z listą opublikowanych kronik,
 //   • „▶ Kronika” w rozwiniętym gotowym zestawie, gdy kronika ma pole „zestaw” z id tego zestawu,
-//   • link do kroniki: …/index.html?kronika=<nazwa> (kronika rusza sama po otwarciu mapy).
+//   • link do kroniki: …/index.html?kronika=<nazwa> (kronika rusza sama po otwarciu mapy), z &scena=<numer> – od tej sceny,
+//     z &skrot=1 – wersja skrócona, z &jezyk=en – po angielsku (gdy kronika ma tłumaczenie).
+// Serie (serie.json obok spis.json): „II Wojna Światowa” to jedna pozycja listy, po kliknięciu widać rozdziały – kronika-serie.js.
 // Kroniki publikuje studio (edytor kroniki → „➡ Opublikuj na mapie”): pliki <nazwa>.json i spis.json w folderze kronik
 // mapy (mapa-historyczna/kroniki/), własna muzyka w kroniki/muzyka/. Odtwarzacz (kronika.js) jest ten sam co w studiu.
 
 import { utworzKronike } from './kronika.js';
+import { podlaczOknoUstawien } from './kronika-ustawienia.js';
+import { wynikiKroniki } from './kronika-nauka.js';
+import { jezykTeraz } from './kronika-jezyk.js';
+import { PLIK_SERII, przygotujSerie, rozdzialKroniki, tylkoWSerii, zNastepnym, nazwaRozdzialu, htmlSerii, htmlRozdzialow } from './kronika-serie.js';
 import { mapaKrajow, lataGeo, czesciObszaru, naWielokaty } from './kronika-rysunki.js';
 
 const IKONY = {
@@ -22,7 +28,12 @@ const LIMIT_LAT = 4;                       // ile plików granic (lata/<rok>.geo
 let mapa = null, cfg = null, kronika = null, przycisk = null, okno = null;
 let spis = [];                             // [{ nazwa, plik, tytul, rok, zestaw, sceny, czas }]
 let spisGotowy = Promise.resolve([]);
+let serie = [];                            // serie kronik (serie.json) – kronika-serie.js
+let otwartaSeria = null;                   // id serii, której rozdziały widać na liście
 let rok = null;
+let grana = null;                          // nazwa odtwarzanej kroniki (link do sceny)
+let granaSeria = null;                     // seria, z której ruszyła kronika (następny rozdział na końcu)
+const jest = nazwa => spis.some(k => k.nazwa === nazwa);
 document.addEventListener('mojamapa:rok', e => { if (e.detail?.rok != null) rok = +e.detail.rok; });
 
 /** Folder kronik mapy (np. …/mapa-historyczna/kroniki/) – tam, gdzie spis.json. */
@@ -114,18 +125,36 @@ function gracz() {
     naZmiane: st => {
       if (st !== 'stop') return;
       const u = new URL(location.href);                  // po zamknięciu kroniki link ?kronika= już nie obowiązuje
-      if (u.searchParams.has('kronika')) { u.searchParams.delete('kronika'); history.replaceState(history.state, '', u); }
+      if (u.searchParams.has('kronika')) { for (const p of ['kronika', 'scena', 'skrot', 'jezyk']) u.searchParams.delete(p); history.replaceState(history.state, '', u); }
     },
     symbole: () => window.MojaMapaSymbole ?? null,
     potencjal: () => json(adres(cfg.potencjal ?? 'dane/potencjal.json')),
     flaga: kod => adres(`${cfg.flagi?.folder ?? 'flagi/'}${encodeURIComponent(kod)}.png`),
+    kolejnaKronika: nazwa => {
+      const w = spis.find(k => k.nazwa === nazwa);
+      const r = granaSeria?.rozdzialy.find(x => x.nazwa === nazwa), id = granaSeria?.id;
+      return w ? { tytul: r ? nazwaRozdzialu(r) : w.tytul ?? nazwa, uruchom: () => uruchom(nazwa, null, false, null, id) } : null;
+    },
+    linkSceny: n => (grana ? adresKroniki(grana, n) : null),
     muzykaPlik: async sciezka => new URL(sciezka, folderKronik()).href      // „muzyka/plik.mp3” – względem folderu kronik
   });
   return kronika;
 }
 
-async function uruchom(nazwa) {
+/** Link do kroniki, z numerem sceny (od 1) – od tej sceny. */
+function adresKroniki(nazwa, scena = null) {
+  const u = new URL(location.href);
+  for (const p of ['rok', 'widok', 'kw', 'scena', 'skrot', 'jezyk']) u.searchParams.delete(p);
+  u.searchParams.set('kronika', nazwa);
+  if (scena) u.searchParams.set('scena', scena);
+  if (scena && jezykTeraz() === 'en') u.searchParams.set('jezyk', 'en');        // link do sceny otwiera się w tym języku, w którym go skopiowano
+  return u.href;
+}
+
+/** scena – numer od 1 (z linku); bez niej kronika sama pyta, czy wrócić do ostatnio oglądanego miejsca. */
+async function uruchom(nazwa, scena = null, skrot = false, jezyk = null, idSerii = null) {
   await spisGotowy;
+  if (serie.some(x => x.id === nazwa)) { otwartaSeria = nazwa; pokazListe(true); return; }      // link do całej serii: lista jej rozdziałów
   const wpis = spis.find(k => k.nazwa === nazwa);
   if (!wpis) { pokazListe(true, `Nie ma kroniki „${nazwa}” na tej mapie – wybierz jedną z listy.`); return; }
   pokazListe(false);
@@ -140,22 +169,37 @@ async function uruchom(nazwa) {
     pokazListe(true, `Nie wczytano kroniki „${wpis.tytul ?? nazwa}” (${e.message}).`);
     return;
   }
-  const bledy = await gracz().odtworz(s);
+  grana = nazwa;
+  // rozdział z listy serii (albo kronika, która jest tylko w serii) proponuje na końcu następny rozdział
+  granaSeria = idSerii || tylkoWSerii(serie, nazwa) ? rozdzialKroniki(serie, nazwa, idSerii)?.seria ?? null : null;
+  if (granaSeria) s = zNastepnym(s, granaSeria, nazwa, jest);
+  const bledy = await gracz().odtworz(s, { nazwa, od: scena ? scena - 1 : null, skrot, jezyk });
   if (bledy?.length) pokazListe(true, `Kronika „${wpis.tytul ?? nazwa}” ma błędy: ${bledy.join('; ')}`);
 }
 
 // ---------- przycisk i lista ----------
+/** Najlepszy wynik quizu z tej przeglądarki. */
+const wynikTekst = k => { const q = wynikiKroniki(k.nazwa).quiz; return q ? `quiz: ${q.najlepszy} / ${q.z}` : null; };
 const ileMin = s => (s >= 90 ? `ok. ${Math.round(s / 60)} min` : `ok. ${Math.max(1, Math.round(s))} s`);
+/** Wiersz kroniki na liście; rozdzial – pozycja w serii (numer zamiast ▶, tytuł i daty rozdziału). */
+function wierszKroniki(k, rozdzial = null) {
+  return `<div class="sk-wiersz">
+        <button type="button" class="sk-kronika" data-kronika="${esc(k.nazwa)}"${rozdzial ? ` data-z-serii="${esc(otwartaSeria)}"` : ''} title="Odtwórz kronikę">
+          <span class="sk-gra${rozdzial ? ' sk-nr' : ''}">${rozdzial ? esc(rozdzial.nr) : `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${IKONY.gra}"/></svg>`}</span>
+          <span class="sk-opis"><b>${esc(rozdzial?.tytul ?? k.tytul)}</b>${k.tytulEn && !rozdzial ? `<small class="sk-en" lang="en">EN: ${esc(k.tytulEn)}</small>` : ''}<small>${[rozdzial ? rozdzial.lata : k.rok, k.czas ? ileMin(k.czas) + (k.czasSkrotu ? ` albo ${ileMin(k.czasSkrotu).replace('ok. ', '')} w skrócie` : '') : null, wynikTekst(k), k.sceny ? `${k.sceny} scen` : null].filter(Boolean).map(esc).join(' · ')}</small>
+            ${k.zestawNazwa && !rozdzial ? `<small class="sk-zestaw">🗂 ${esc(k.zestawNazwa)}</small>` : ''}</span>
+        </button><button type="button" class="sk-boczny" data-link="${esc(k.nazwa)}" title="Kopiuj link do tej kroniki" aria-label="Kopiuj link">${znak('link')}</button></div>`;
+}
 function wypelnijListe() {
-  const lista = [...spis].sort((a, b) => (a.rok ?? 0) - (b.rok ?? 0) || String(a.tytul).localeCompare(String(b.tytul), 'pl'));
-  okno.querySelector('.kl-lista').innerHTML = lista.length
-    ? lista.map(k => `<div class="sk-wiersz">
-        <button type="button" class="sk-kronika" data-kronika="${esc(k.nazwa)}" title="Odtwórz kronikę">
-          <span class="sk-gra"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${IKONY.gra}"/></svg></span>
-          <span class="sk-opis"><b>${esc(k.tytul)}</b><small>${[k.rok, k.czas ? ileMin(k.czas) : null, k.sceny ? `${k.sceny} scen` : null].filter(Boolean).join(' · ')}</small>
-            ${k.zestawNazwa ? `<small class="sk-zestaw">🗂 ${esc(k.zestawNazwa)}</small>` : ''}</span>
-        </button><button type="button" class="sk-boczny" data-link="${esc(k.nazwa)}" title="Kopiuj link do tej kroniki" aria-label="Kopiuj link">${znak('link')}</button></div>`).join('')
-    : '<p class="kl-pusto">Na tej mapie nie ma jeszcze kronik.</p>';
+  const pole = okno.querySelector('.kl-lista'), seria = serie.find(s => s.id === otwartaSeria);
+  if (seria) {
+    pole.innerHTML = htmlRozdzialow(seria, r => { const k = spis.find(x => x.nazwa === r.nazwa); return k ? wierszKroniki(k, r) : ''; });
+    return;
+  }
+  const lista = spis.filter(k => !tylkoWSerii(serie, k.nazwa)).sort((a, b) => (a.rok ?? 0) - (b.rok ?? 0) || String(a.tytul).localeCompare(String(b.tytul), 'pl'));
+  const zSerii = serie.filter(s => s.rozdzialy.some(r => jest(r.nazwa)))
+    .map(s => htmlSerii(s, jest, `<button type="button" class="sk-boczny" data-link="${esc(s.id)}" title="Kopiuj link do listy rozdziałów" aria-label="Kopiuj link">${znak('link')}</button>`)).join('');
+  pole.innerHTML = zSerii + lista.map(k => wierszKroniki(k)).join('') || '<p class="kl-pusto">Na tej mapie nie ma jeszcze kronik.</p>';
 }
 function pokazListe(pokaz, uwaga = '') {
   if (!okno) return;
@@ -195,7 +239,7 @@ function zbudujPrzycisk() {
       <button type="button" class="kl-zamknij" title="Zamknij" aria-label="Zamknij">${znak('zamknij')}</button></div>
     <p class="kl-uwaga" role="alert" hidden></p>
     <div class="kl-lista"></div>
-    <p class="kl-rada">Kronika to animowana opowieść na mapie. Ruch myszką wstrzymuje ją, ← / → – poprzednia / następna scena.</p>`;
+    <p class="kl-rada">Kronika to animowana opowieść na mapie. Ruch myszką wstrzymuje ją (zmienisz to w ⚙ na pasku kroniki), ← / → – poprzednia / następna scena.</p>`;
   document.body.append(okno);
   L.DomEvent.disableScrollPropagation(okno);
   L.DomEvent.disableClickPropagation(okno);
@@ -204,17 +248,23 @@ function zbudujPrzycisk() {
   okno.addEventListener('click', e => {
     if (e.target.closest('.kl-zamknij')) { pokazListe(false); przycisk.focus(); return; }
     const k = e.target.closest('[data-kronika]');
-    if (k) { uruchom(k.dataset.kronika); return; }
+    if (k) { uruchom(k.dataset.kronika, null, false, null, k.dataset.zSerii ?? null); return; }
+    const se = e.target.closest('[data-seria], [data-seria-wstecz]');
+    if (se) {                                               // seria → jej rozdziały albo powrót do głównej listy
+      otwartaSeria = se.dataset.seria ?? null;
+      wypelnijListe();
+      okno.querySelector('.kl-lista').scrollTop = 0;
+      okno.querySelector(otwartaSeria ? '[data-seria-wstecz]' : '[data-seria]')?.focus({ preventScroll: true });
+      return;
+    }
     const l = e.target.closest('[data-link]');
     if (l) {
-      const u = new URL(location.href);
-      for (const p of ['rok', 'widok', 'kw']) u.searchParams.delete(p);
-      u.searchParams.set('kronika', l.dataset.link);
-      navigator.clipboard?.writeText(u.href).then(() => {
+      const link = adresKroniki(l.dataset.link);
+      navigator.clipboard?.writeText(link).then(() => {
         l.classList.add('skopiowany');
         l.title = 'Skopiowano link';
         setTimeout(() => { l.classList.remove('skopiowany'); l.title = 'Kopiuj link do tej kroniki'; }, 1800);
-      }, () => prompt('Link do kroniki:', u.href));
+      }, () => prompt('Link do kroniki:', link));
     }
   });
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && !okno.hidden) pokazListe(false); });
@@ -250,6 +300,7 @@ export async function podlacz({ map, cfg: c }) {
   const pole = $('rok-etykieta');
   if (pole && Number.isFinite(+pole.value)) rok ??= +pole.value;
   await spisGotowy;
+  serie = przygotujSerie(await fetch(new URL(PLIK_SERII, folderKronik()), { cache: 'no-cache' }).then(o => (o.ok ? o.json() : null)).catch(() => null));
   if (!spis.length) return;                                 // mapa bez kronik wygląda jak dawniej
   // nazwy zestawów do listy (z indeksu obiektów – tego samego, z którego silnik bierze gotowe zestawy)
   indeksObiektow().then(ind => {
@@ -257,6 +308,8 @@ export async function podlacz({ map, cfg: c }) {
     for (const k of spis) if (k.zestaw != null) k.zestawNazwa = nazwy.get(String(k.zestaw)) ?? null;
   }).catch(() => {});
   zbudujPrzycisk();
-  const z = new URL(location.href).searchParams.get('kronika');
-  if (z) setTimeout(() => uruchom(z), 600);                // start z linku – po narysowaniu mapy
+  podlaczOknoUstawien();
+  const adresStrony = new URL(location.href).searchParams;
+  const z = adresStrony.get('kronika'), scena = parseInt(adresStrony.get('scena'), 10);
+  if (z) setTimeout(() => uruchom(z, scena > 0 ? scena : null, adresStrony.get('skrot') === '1', adresStrony.get('jezyk')), 600);                // start z linku – po narysowaniu mapy
 }

@@ -64,7 +64,7 @@ export async function zapewnijRuchy(korzen) {
 export const rodzajZnany = k => typeof k === 'string' && k !== '' && Object.hasOwn(rodzajeRuchow(), k);
 
 /** Miniatura rodzaju ruchu (linia ze wzorem i grotem) w kolorze currentColor. */
-function svgRodzaju(rodzaj, szer = 56, wys = 22, g = 2.6) {
+export function svgRodzaju(rodzaj, szer = 56, wys = 22, g = 2.6) {
   const r = Math.min(wys - 2, Math.round(10 + g * 2)), y = wys / 2;
   const kreska = (rodzaj && kreskaRodzaju(rodzaj, g)) || '';
   const nak = rodzaj ? nakladkaRodzaju(rodzaj, g * 1.5) : null;
@@ -73,7 +73,7 @@ function svgRodzaju(rodzaj, szer = 56, wys = 22, g = 2.6) {
     (nak ? `<line x1="5" y1="${y}" x2="${szer - r / 2 - 4}" y2="${y}" stroke="${nak.kolor}" stroke-width="${nak.grubosc}"${nak.kreska ? ` stroke-dasharray="${nak.kreska}"` : ''}/>` : '') +
     `<svg x="${szer - r - 2}" y="${y - r / 2}" width="${r}" height="${r}" viewBox="0 0 22 22">${grotRuchu(rodzaj, 'currentColor')}</svg></svg>`;
 }
-const svgDeportacji = (szer = 56, wys = 22) => `<svg class="rz" width="${szer}" height="${wys}" viewBox="0 0 ${szer} ${wys}" aria-hidden="true">` +
+export const svgDeportacji = (szer = 56, wys = 22) => `<svg class="rz" width="${szer}" height="${wys}" viewBox="0 0 ${szer} ${wys}" aria-hidden="true">` +
   `<line x1="3" y1="11" x2="${szer - 12}" y2="11" stroke="currentColor" stroke-width="1.5" opacity=".55"/>` +
   `<line x1="3" y1="11" x2="${szer - 12}" y2="11" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-dasharray="0.1 9"/>` +
   `<svg x="${szer - 18}" y="3" width="16" height="16" viewBox="0 0 22 22">${GROTY.otwarty('currentColor')}</svg></svg>`;

@@ -42,6 +42,7 @@ function opisZrodla(z, rok) {
   if (m) return { nazwa: `📄 Ruchy z kalendarium ${m[1]}`, opis: `Ruch wojsk przepisany z kalendarium PDF roku ${m[1]} (lista w zrodla/${m[1]}/ruchy-dokument.txt).` };
   m = /^dokument-(\d{4})$/.exec(z);
   if (m) return { nazwa: `📄 Kalendarium ${m[1]}`, opis: `Opis przepisany 1:1 z kalendarium PDF roku ${m[1]}${+m[1] !== rok ? ' (obiekt z innego roku)' : ''}.` };
+  if (z === 'opisy-wrzesien-1939') return { nazwa: '📄 Kampania wrześniowa 1939 – opisy', opis: 'Opis z PDF-a „Kampania wrześniowa 1939 – opisy”; lista w studio/kroniki/OPISY-WRZESIEN.md.' };
   return { nazwa: `📄 ${z}`, opis: 'Inne źródło.' };
 }
 

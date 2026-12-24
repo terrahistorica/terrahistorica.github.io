@@ -1,0 +1,47 @@
+{
+ "opis": "Serie kronik: jedna pozycja na liście „Kronika”, a w środku rozdziały. Każdy rozdział to osobna kronika (plik <nazwa>.json). Rozdział bez pliku jest na liście jako „w przygotowaniu”. \"samodzielna\": true – kronika jest też osobno na głównej liście. Instrukcja: wspolne/kronika/CZYTAJ-MNIE.md.",
+ "serie": [
+  {
+   "id": "ii-wojna-swiatowa",
+   "tytul": "II Wojna Światowa",
+   "lata": "1919–1946",
+   "rok": 1939,
+   "rozdzialy": [
+    { "nr": 0, "czesc": "Europa", "tytul": "Świat w drodze do wojny", "lata": "1919 – marzec 1939", "nazwa": "ii-wojna-00-swiat-w-drodze-do-wojny" },
+    { "nr": 1, "tytul": "Droga do wojny", "lata": "1938 – sierpień 1939", "nazwa": "ii-wojna-01-droga-do-wojny" },
+    { "nr": 2, "tytul": "Kampania wrześniowa", "lata": "1 września – 6 października 1939", "nazwa": "kampania-wrzesniowa-1939", "samodzielna": true },
+    { "nr": 3, "tytul": "Dziwna wojna i północ Europy", "lata": "wrzesień 1939 – sierpień 1940", "nazwa": "ii-wojna-03-dziwna-wojna-i-polnoc-europy" },
+    { "nr": 4, "tytul": "Benelux i Francja", "lata": "10 maja – 10 lipca 1940", "nazwa": "ii-wojna-04-benelux-i-francja-1940" },
+    { "nr": 5, "tytul": "Bitwa o Anglię i Blitz", "lata": "lipiec 1940 – maj 1941", "nazwa": "ii-wojna-05-bitwa-o-anglie-i-blitz" },
+    { "nr": 6, "tytul": "Bałkany i Morze Śródziemne", "lata": "czerwiec 1940 – maj 1943", "nazwa": "ii-wojna-06-balkany-i-morze-srodziemne" },
+    { "nr": 7, "tytul": "Operacja Barbarossa", "lata": "22 czerwca – 31 grudnia 1941", "nazwa": "barbarossa-1941", "samodzielna": true },
+    { "nr": 8, "tytul": "Front wschodni 1942", "lata": "1942", "nazwa": "ii-wojna-08-front-wschodni-1942" },
+    { "nr": 9, "tytul": "Front wschodni 1943", "lata": "1943", "nazwa": "ii-wojna-09-front-wschodni-1943" },
+    { "nr": 10, "tytul": "Atlantyk, naloty i rajdy", "lata": "wrzesień 1939 – listopad 1944", "nazwa": "ii-wojna-10-atlantyk-naloty-i-rajdy" },
+    { "nr": 11, "tytul": "Włochy", "lata": "lipiec 1943 – maj 1945", "nazwa": "ii-wojna-11-wlochy" },
+    { "nr": 12, "tytul": "Front wschodni 1944", "lata": "1944", "nazwa": "ii-wojna-12-front-wschodni-1944" },
+    { "nr": 13, "tytul": "Front zachodni 1944", "lata": "1944", "nazwa": "ii-wojna-13-front-zachodni-1944" },
+    { "nr": 14, "tytul": "Upadek III Rzeszy", "lata": "styczeń – maj 1945", "nazwa": "ii-wojna-14-upadek-iii-rzeszy" },
+    { "nr": 15, "tytul": "Okupacja, Zagłada i opór", "lata": "1939–1945", "nazwa": "ii-wojna-15-okupacja-zaglada-i-opor" },
+    { "nr": 16, "czesc": "Azja i Pacyfik", "tytul": "Droga do wojny w Azji", "lata": "1931 – lipiec 1937", "nazwa": "ii-wojna-16-droga-do-wojny-w-azji" },
+    { "nr": 17, "tytul": "Japonia uderza na Chiny", "lata": "lipiec 1937 – 1938", "nazwa": "ii-wojna-17-japonia-uderza-na-chiny" },
+    { "nr": 18, "tytul": "Impas w Chinach i droga do Pearl Harbor", "lata": "1939 – listopad 1941", "nazwa": "ii-wojna-18-impas-w-chinach-i-droga-do-pearl-harbor" },
+    { "nr": 19, "tytul": "Japońska ofensywa", "lata": "grudzień 1941 – maj 1942", "nazwa": "ii-wojna-19-japonska-ofensywa" },
+    { "nr": 20, "tytul": "Przełom na Pacyfiku", "lata": "kwiecień 1942 – luty 1943", "nazwa": "ii-wojna-20-przelom-na-pacyfiku" },
+    { "nr": 21, "tytul": "Alianci przechodzą do ofensywy", "lata": "1943", "nazwa": "ii-wojna-21-alianci-przechodza-do-ofensywy" },
+    { "nr": 22, "tytul": "Pacyfik i Filipiny 1944", "lata": "1944", "nazwa": "ii-wojna-22-pacyfik-i-filipiny-1944" },
+    { "nr": 23, "tytul": "Indie, Birma i Chiny 1944", "lata": "1944", "nazwa": "ii-wojna-23-indie-birma-i-chiny-1944" },
+    { "nr": 24, "tytul": "Droga do Japonii", "lata": "styczeń – lipiec 1945", "nazwa": "ii-wojna-24-droga-do-japonii" },
+    { "nr": 25, "tytul": "Koniec wojny", "lata": "lipiec – wrzesień 1945", "nazwa": "ii-wojna-25-koniec-wojny" },
+    { "nr": 26, "tytul": "Okupacja, zbrodnie i opór w Azji", "lata": "1937–1945", "nazwa": "ii-wojna-26-okupacja-zbrodnie-i-opor-w-azji" },
+    { "nr": 27, "czesc": "Afryka i reszta świata", "tytul": "Afryka na południe od Sahary i Madagaskar", "lata": "1939–1945", "nazwa": "ii-wojna-27-afryka-na-poludnie-od-sahary-i-madagaskar" },
+    { "nr": 28, "tytul": "Afryka Północna", "lata": "1940–1945", "nazwa": "ii-wojna-28-afryka-polnocna" },
+    { "nr": 29, "tytul": "Bliski Wschód, Iran i Turcja", "lata": "1939–1946", "nazwa": "ii-wojna-29-bliski-wschod-iran-i-turcja" },
+    { "nr": 30, "tytul": "Stany Zjednoczone", "lata": "1939–1945", "nazwa": "ii-wojna-30-stany-zjednoczone" },
+    { "nr": 31, "tytul": "Kanada, Ameryka Łacińska i Karaiby", "lata": "1939–1945", "nazwa": "ii-wojna-31-kanada-ameryka-lacinska-i-karaiby" },
+    { "nr": 32, "tytul": "Australia, Nowa Zelandia i Oceania", "lata": "1939–1946", "nazwa": "ii-wojna-32-australia-nowa-zelandia-i-oceania" },
+    { "nr": 33, "tytul": "Polityka światowa, neutralni i skutki wojny", "lata": "1940–1946", "nazwa": "ii-wojna-33-polityka-swiatowa-neutralni-i-skutki-wojny" }
+   ]
+  }
+ ]
+}

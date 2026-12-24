@@ -13,9 +13,13 @@ import { utworzDane, wpisPanstwa, PLIK_PANSTW, sciezkaRoku } from './dane-mapy.j
 import { utworzPunkty } from './punkty.js';
 import { utworzRysunki, mapaKrajow, lataGeo, czesciObszaru, naWielokaty } from './rysunki.js';
 import { utworzKronike, przygotujScenariusz } from '../../wspolne/kronika/kronika.js';
+import { podlaczOknoUstawien, ustawienie } from '../../wspolne/kronika/kronika-ustawienia.js';
 import { utworzEdytorKronik, FOLDERY_PUBLIKACJI } from './kronika-edytor.js';
 import { plikiFolderu, czytajJsonZ } from './pliki-studia.js';
 import { esc } from './pomocnicze.js';
+import { utworzWidokSerii } from './kronika-seria.js';
+import { ik } from './kronika-ikony.js';
+import { PLIK_SERII, przygotujSerie, rozdzialKroniki, tylkoWSerii, zNastepnym, nazwaRozdzialu, htmlSerii, htmlRozdzialow } from '../../wspolne/kronika/kronika-serie.js';
 import { uchwytZeSciezki } from './folder.js';
 
 const MAPY = ['mapa-historyczna', 'mapa-historyczno-gospodarcza', 'mapa-geograficzna'];
@@ -384,6 +388,7 @@ function podmienPrzyciskEdytora() {
   przyciskEdytora.addEventListener('click', async () => {
     if (!panel.hidden) { zamknijEdytor(); return; }
     if (edytorKronik?.otwarty() && !(await edytorKronik.zamknij())) return;     // jeden panel po lewej naraz
+    widokSerii?.zamknij();
     otworzEdytor();
   });
   // „Warstwy” są po tej samej stronie – otwarcie ich zamyka edytor (jak w atlasie)
@@ -412,10 +417,11 @@ function przechwytujKlikniecia() {
   });
 }
 
+let kopieMapy = null;                    // kopie zapasowe ramki – używa ich też widok całej serii kronik
 async function utworzModuly() {
   dane = utworzDane();
   // przeniesienie na mapę zmienia plik mapy (kopia zapasowa poza studio/) – mapa musi go potem wczytać od nowa
-  const kopieRamki = Object.assign({}, uslugi.kopie, {
+  const kopieRamki = kopieMapy = Object.assign({}, uslugi.kopie, {
     zrobKopie: async (sciezka, ...reszta) => {
       const w = await uslugi.kopie.zrobKopie(sciezka, ...reszta);
       if (!String(sciezka).startsWith('studio/')) { mapaNieaktualna = true; odswiezKlasy(); }
@@ -566,9 +572,13 @@ function odswiezNotatki() {
 const FOLDER_KRONIK = 'studio/kroniki';
 const KLUCZ_STARTU_KRONIKI = 'studio:kronika-start';    // kronika innej mapy: start po przeładowaniu ramki
 const KLUCZ_EDYCJI_KRONIKI = 'studio:kronika-edycja';   // …i edycja kroniki innej mapy
+const KLUCZ_SERII_KRONIKI = 'studio:kronika-seria';     // …i seria, z której listy ruszyła
 const PLIK_INDEKSU_OBIEKTOW = 'mapa-historyczna/dane/obiekty.json';
 const PLIK_POTENCJALU = 'mapa-historyczna/dane/potencjal.json';
 let kronika = null, przyciskKroniki = null, oknoKronik = null, edytorKronik = null;
+let widokSerii = null;                   // cała seria na mapie: ✎ przy „II Wojna Światowa” (kronika-seria.js)
+let serie = [], otwartaSeria = null;     // serie kronik (serie.json obok spisu mapy) i seria otwarta na liście
+let granaSeria = null;                   // seria, z której ruszyła kronika (następny rozdział na końcu)
 
 async function indeksObiektow() { return (await dane.czytajJson(PLIK_INDEKSU_OBIEKTOW)).dane; }
 
@@ -607,8 +617,13 @@ async function ksztaltObszaru(o, r) {
   return naWielokaty(czesciObszaru(o.geo, kraje, ind.ksztalty ?? {}, r));
 }
 /** Zmiana roku przez kronikę: czeka, aż mapa narysuje granice nowego roku. */
+let rokZmieniaKronika = 0;              // odróżnia zmianę roku przez kronikę od kliknięcia na osi czasu
 async function rokDlaKroniki(r) {
   if (r === rok || jedenRok()) return;
+  rokZmieniaKronika++;
+  try { await zmienRokKroniki(r); } finally { rokZmieniaKronika--; }
+}
+async function zmienRokKroniki(r) {
   const stare = new Set(warstwyKrajow().map(l => L.stamp(l)));
   ustawRokSilnika(r);
   await czekajNaGranice(r, stare);
@@ -626,6 +641,7 @@ function zbudujKronike() {
   przyciskKroniki.setAttribute('aria-expanded', 'false');
   przyciskKroniki.innerHTML = `${znak('kronika')}<span>Kronika</span>`;
   dock.insertBefore(przyciskKroniki, przyciskNotatek ?? null);
+  podlaczOknoUstawien();
 
   oknoKronik = document.createElement('div');
   oknoKronik.id = 'studio-kroniki';
@@ -640,7 +656,11 @@ function zbudujKronike() {
   oknoKronik.addEventListener('click', e => {
     if (e.target.closest('.sn-zamknij')) { pokazOknoKronik(false); przyciskKroniki.focus(); return; }
     const p = e.target.closest('[data-kronika-plik]');
-    if (p) { pokazOknoKronik(false); uruchomKronike(p.dataset.kronikaPlik); return; }
+    if (p) { pokazOknoKronik(false); uruchomKronike(p.dataset.kronikaPlik, p.dataset.zSerii ?? null); return; }
+    const cala = e.target.closest('[data-seria-edytuj]');
+    if (cala) { pokazOknoKronik(false); otworzSerie(cala.dataset.seriaEdytuj); return; }
+    const se = e.target.closest('[data-seria], [data-seria-wstecz]');
+    if (se) { otwartaSeria = se.dataset.seria ?? null; wypelnijListeKronik(); return; }
     const ed = e.target.closest('[data-kronika-edytuj]');
     if (ed) { pokazOknoKronik(false); otworzEdytorKronik(ed.dataset.kronikaEdytuj); return; }
     if (e.target.closest('.sk-nowa')) { pokazOknoKronik(false); otworzEdytorKronik(null); }
@@ -677,15 +697,33 @@ async function listaKronik() {
     try {
       const s = (await czytajJsonZ(korzen, sciezka))?.dane;
       const pr = przygotujScenariusz(s);
-      wynik.push({ sciezka, tytul: pr.tytul, rok: pr.rok, mapa: pr.mapa, sceny: pr.sceny.length, bledy: pr.bledy,
+      wynik.push({ nazwa: p.nazwa.replace(/\.json$/i, ''), sciezka, tytul: pr.tytul, rok: pr.rok, mapa: pr.mapa, sceny: pr.sceny.length, bledy: pr.bledy,
         naMapie: naMapie.get(p.nazwa.replace(/\.json$/i, '')) === pr.mapa });
     } catch (e) {
-      wynik.push({ sciezka, tytul: p.nazwa, bledy: [e.message] });
+      wynik.push({ nazwa: p.nazwa.replace(/\.json$/i, ''), sciezka, tytul: p.nazwa, bledy: [e.message] });
     }
   }
   return wynik;
 }
 
+/** Serie kronik map (serie.json w folderach publikacji). */
+async function wczytajSerie() {
+  const wynik = [];
+  if (korzen) for (const folder of Object.values(FOLDERY_PUBLIKACJI)) wynik.push(...przygotujSerie((await czytajJsonZ(korzen, `${folder}/${PLIK_SERII}`).catch(() => null))?.dane));
+  serie = wynik;
+}
+const NAZWY_MAP = { 'mapa-historyczna': 'historyczna', 'mapa-historyczno-gospodarcza': 'gospodarcza', 'mapa-geograficzna': 'geograficzna' };
+/** Wiersz kroniki na liście; rozdzial – pozycja w serii (numer zamiast ▶, tytuł i daty rozdziału). */
+function wierszKroniki(p, rozdzial = null) {
+  const gra = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15L19 12Z"/></svg>', kiedy = rozdzial ? rozdzial.lata : p.rok;
+  return p.bledy?.length
+    ? `<div class="sk-wiersz"><div class="sk-kronika sk-blad" title="${esc(p.bledy.join('\n'))}"><span class="sk-opis"><b>${esc(p.tytul)}</b><small>⚠ ${esc(p.bledy[0])}</small></span></div>
+          <button type="button" class="sk-edytuj" data-kronika-edytuj="${esc(p.sciezka)}" title="Popraw w edytorze kroniki" aria-label="Popraw w edytorze kroniki">${ik('olowek')}</button></div>`
+    : `<div class="sk-wiersz"><button type="button" class="sk-kronika" data-kronika-plik="${esc(p.sciezka)}"${rozdzial ? ` data-z-serii="${esc(otwartaSeria)}"` : ''} title="Odtwórz kronikę">
+          <span class="sk-gra${rozdzial ? ' sk-nr' : ''}">${rozdzial ? esc(rozdzial.nr) : gra}</span>
+          <span class="sk-opis"><b>${esc(rozdzial?.tytul ?? p.tytul)}</b><small>${esc(kiedy ?? '')}${kiedy ? ' · ' : ''}${p.sceny} scen${p.mapa !== klucz ? ` · mapa ${NAZWY_MAP[p.mapa] ?? p.mapa}` : ''}${p.naMapie ? ' · <span class="sk-na-mapie" title="Opublikowana – widać ją na mapie (edytor kroniki → „Usuń z mapy” ją zdejmuje)">✓ na mapie</span>' : ''}</small></span>
+        </button><button type="button" class="sk-edytuj" data-kronika-edytuj="${esc(p.sciezka)}" title="Edytuj kronikę" aria-label="Edytuj kronikę">${ik('olowek')}</button></div>`;
+}
 async function wypelnijListeKronik() {
   oknoKronik.innerHTML = `
     <div class="sn-glowa">${znak('kronika')}<strong>Kroniki</strong>
@@ -693,33 +731,43 @@ async function wypelnijListeKronik() {
     <div class="sn-lista"><p class="sn-pusto">Wczytywanie…</p></div>
     <div class="sn-przyciski"><button type="button" class="btn sk-nowa" title="Nowa kronika – edytor po lewej stronie mapy">+ Nowa kronika</button></div>`;
   const lista = await listaKronik().catch(e => { console.error(e); return []; });
-  const NAZWY_MAP = { 'mapa-historyczna': 'historyczna', 'mapa-historyczno-gospodarcza': 'gospodarcza', 'mapa-geograficzna': 'geograficzna' };
-  const gra = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15L19 12Z"/></svg>';
-  oknoKronik.querySelector('.sn-lista').innerHTML = lista.length
-    ? lista.map(p => p.bledy?.length
-      ? `<div class="sk-wiersz"><div class="sk-kronika sk-blad" title="${esc(p.bledy.join('\n'))}"><span class="sk-opis"><b>${esc(p.tytul)}</b><small>⚠ ${esc(p.bledy[0])}</small></span></div>
-          <button type="button" class="sk-edytuj" data-kronika-edytuj="${esc(p.sciezka)}" title="Popraw w edytorze kroniki">✎</button></div>`
-      : `<div class="sk-wiersz"><button type="button" class="sk-kronika" data-kronika-plik="${esc(p.sciezka)}" title="Odtwórz kronikę">
-          <span class="sk-gra">${gra}</span>
-          <span class="sk-opis"><b>${esc(p.tytul)}</b><small>${p.rok ?? ''}${p.rok ? ' · ' : ''}${p.sceny} scen${p.mapa !== klucz ? ` · mapa ${NAZWY_MAP[p.mapa] ?? p.mapa}` : ''}${p.naMapie ? ' · <span class="sk-na-mapie" title="Opublikowana – widać ją na mapie (edytor kroniki → „Usuń z mapy” ją zdejmuje)">🗺 na mapie</span>' : ''}</small></span>
-        </button><button type="button" class="sk-edytuj" data-kronika-edytuj="${esc(p.sciezka)}" title="Edytuj kronikę">✎</button></div>`).join('')
-    : `<p class="sn-pusto">Brak kronik. Kliknij „+ Nowa kronika” – edytor otworzy się po lewej stronie mapy.</p>`;
+  await wczytajSerie();
+  const pole = oknoKronik.querySelector('.sn-lista'), seria = serie.find(s => s.id === otwartaSeria), jest = n => lista.some(p => p.nazwa === n);
+  if (seria) {
+    pole.innerHTML = htmlRozdzialow(seria, r => { const p = lista.find(x => x.nazwa === r.nazwa); return p ? wierszKroniki(p, r) : ''; },
+      `<button type="button" class="btn sk-cala" data-seria-edytuj="${esc(seria.id)}" title="Mapa z samymi punktami i strzałkami ze wszystkich rozdziałów; punkt można stąd dodać do głównej mapy">${ik('olowek')}Edytuj całość na jednej mapie</button>`);
+    return;
+  }
+  const zSerii = serie.filter(s => s.rozdzialy.some(r => jest(r.nazwa)))
+    .map(s => htmlSerii(s, jest, `<button type="button" class="sk-edytuj" data-seria-edytuj="${esc(s.id)}" title="Edytuj całość: mapa z samymi punktami ze wszystkich rozdziałów" aria-label="Edytuj całość">${ik('olowek')}</button>`)).join('');
+  pole.innerHTML = zSerii + lista.filter(p => !tylkoWSerii(serie, p.nazwa)).map(p => wierszKroniki(p)).join('')
+    || '<p class="sn-pusto">Brak kronik. Kliknij „+ Nowa kronika” – edytor otworzy się po lewej stronie mapy.</p>';
 }
 
-async function uruchomKronike(sciezka) {
-  const s = (await czytajJsonZ(korzen, sciezka).catch(e => { ustawStan(`Kronika: ${e.message}`, 'blad'); return null; }))?.dane;
+async function uruchomKronike(sciezka, idSerii = null) {
+  let s = (await czytajJsonZ(korzen, sciezka).catch(e => { ustawStan(`Kronika: ${e.message}`, 'blad'); return null; }))?.dane;
   if (!s) return;
   const pr = przygotujScenariusz(s);
   if (pr.mapa !== klucz && MAPY.includes(pr.mapa)) {
     sessionStorage.setItem(KLUCZ_STARTU_KRONIKI, sciezka);
+    if (idSerii) sessionStorage.setItem(KLUCZ_SERII_KRONIKI, idSerii);
     przeladuj(pr.mapa, { rok: pr.rok ?? rok });
     return;
   }
   if (!(await zamknijEdytor())) return;                  // edytor studia podmienia obiekty mapy – w kronice ma być mapa 1:1
   if (edytorKronik?.otwarty() && !(await edytorKronik.zamknij())) return;
-  const bledy = await odtworzKronike(s);
+  // rozdział serii proponuje na końcu następny gotowy rozdział (kronika-serie.js)
+  const nazwa = sciezka.split('/').pop().replace(/\.json$/i, '');
+  await wczytajSerie();
+  granaSeria = idSerii || tylkoWSerii(serie, nazwa) ? rozdzialKroniki(serie, nazwa, idSerii)?.seria ?? null : null;
+  if (granaSeria) {
+    const pliki = new Set((await plikiFolderu(korzen, FOLDER_KRONIK)).map(p => p.nazwa));
+    s = zNastepnym(s, granaSeria, nazwa, n => pliki.has(`${n}.json`));
+  }
+  const bledy = await odtworzKronike(s, null, sciezka);
+  if (!bledy) return;                                    // widz zamknął pytanie „oglądaj dalej / od początku”
   if (bledy.length) ustawStan(`Kronika „${pr.tytul}”: ${bledy.join('; ')}`, 'blad');
-  else ustawStan(`Kronika „${pr.tytul}” – ruch myszką albo klik wstrzymuje, po 5 s bezruchu kronika wraca.`);
+  else ustawStan(`Kronika „${pr.tytul}” – ${ustawienie('mysz') ? 'klik albo spacja' : 'ruch myszką albo klik'} wstrzymuje, po 5 s bezruchu kronika wraca.`);
 }
 
 function graczKroniki() {
@@ -730,11 +778,17 @@ function graczKroniki() {
     rok: () => rok,
     ustawRok: rokDlaKroniki,
     naZmiane: st => {
-      if (st === 'stop') { zapiszStan(); odswiezNotatki(); edytorKronik?.poKronice(); }
+      if (st === 'stop') { zapiszStan(); odswiezNotatki(); edytorKronik?.poKronice(); widokSerii?.poKronice(); }
     },
     symbole: () => window.MojaMapaSymbole ?? null,      // katalog wczytany przez silnik mapy
     potencjal: danePotencjalu,
     flaga: kod => new URL(`../mapa-historyczna/flagi/${encodeURIComponent(kod)}.png`, ADRES_MAPY).href,
+    kolejnaKronika: async nazwa => {
+      const sciezka = `${FOLDER_KRONIK}/${nazwa}.json`;
+      const s = (await czytajJsonZ(korzen, sciezka).catch(() => null))?.dane;
+      const r = granaSeria?.rozdzialy.find(x => x.nazwa === nazwa), id = granaSeria?.id ?? null;
+      return s ? { tytul: r ? nazwaRozdzialu(r) : s.tytul ?? nazwa, uruchom: () => uruchomKronike(sciezka, id) } : null;
+    },
     muzykaPlik: plikMuzyki
   });
   return kronika;
@@ -742,6 +796,7 @@ function graczKroniki() {
 /** Własna muzyka kroniki: plik z folderu projektu (np. studio/kroniki/muzyka/moja.mp3) jako adres do odtworzenia. */
 const adresyMuzyki = new Map();
 async function plikMuzyki(sciezka) {
+  if (/^https:\/\//i.test(sciezka)) return sciezka;             // film, nagranie albo zdjęcie odtwarzane wprost z internetu (np. Wikimedia Commons)
   if (!korzen) return null;
   if (!adresyMuzyki.has(sciezka)) {
     const plik = await (await uchwytZeSciezki(korzen, sciezka.replace(/^\/+/, ''))).getFile();
@@ -755,12 +810,21 @@ function danePotencjalu() {
   potencjalObietnica ??= dane.czytajJson(PLIK_POTENCJALU).then(w => w.dane).catch(e => { potencjalObietnica = null; throw e; });
   return potencjalObietnica;
 }
-/** Odtworzenie scenariusza (z listy albo podgląd z edytora od sceny „od”). */
-async function odtworzKronike(s, od = 0) {
+/** Odtworzenie scenariusza: z listy (nazwa = plik – pamięta obejrzane miejsce) albo podgląd z edytora od sceny „od”. */
+async function odtworzKronike(s, od = 0, nazwa = null, opcje = {}) {
   if (oknoNotatek && !oknoNotatek.hidden) pokazOknoNotatek(false);
   if (oknoKronik && !oknoKronik.hidden) pokazOknoKronik(false);
   if ($('okno-obiektu') && !$('okno-obiektu').hidden) $('okno-obiektu').querySelector('[data-akcja="zamknij"]')?.click();   // okno mapy (silnik)
-  return graczKroniki().odtworz(s, { od });
+  return graczKroniki().odtworz(s, { od, nazwa, ...opcje });
+}
+
+/** Cała seria na jednej mapie (✎ przy serii): tylko punkty i strzałki z jej kronik, z „Dodaj do głównej mapy”. */
+async function otworzSerie(id) {
+  await wczytajSerie();
+  const seria = serie.find(s => s.id === id);
+  if (!seria || !widokSerii) return;
+  if (klucz !== MAPY[0]) { ustawStan('Całą serię kronik widać na mapie historycznej – przejdź na nią i spróbuj jeszcze raz.', 'blad'); return; }
+  if (await widokSerii.otworz(seria)) ustawStan(`„${seria.tytul}”: na mapie są tylko punkty z kronik. ✕ w panelu wraca do zwykłej mapy.`);
 }
 
 /** Edytor kroniki (etap 10b): sciezka pliku albo null = nowa kronika. Kronika innej mapy – najpierw przejście na tę mapę. */
@@ -782,8 +846,11 @@ async function otworzEdytorKronik(sciezka) {
     }
     wpis = { sciezka, dane: s };
   }
-  if (await edytorKronik.otworz(wpis)) ustawStan(sciezka ? `Edycja kroniki: ${sciezka}` : 'Nowa kronika – dodawaj kroki przyciskami w panelu albo „＋ Dodaj do kroniki” w oknie obiektu na mapie.');
+  if (await edytorKronik.otworz(wpis)) ustawStan(sciezka ? `Edycja kroniki: ${sciezka}` : 'Nowa kronika – wpisz tytuł, a potem dodawaj sceny w zakładce „Sceny”.');
 }
+
+/** Do pliku mapy dopisano punkt albo strzałkę z kroniki – mapa wczytuje się od nowa, na roku tego punktu. */
+function poDopisaniuDoMapy(r) { if (r != null) { ustawStan('Wczytywanie mapy z dodanym punktem…'); przeladuj(klucz, { rok: r }); } }
 
 function zbudujEdytorKronik() {
   edytorKronik = utworzEdytorKronik({
@@ -798,26 +865,65 @@ function zbudujEdytorKronik() {
     kopie: uslugi.kopie,
     ustawStan,
     odtworz: (s, od) => odtworzKronike(s, od).then(b => { if (b?.length) ustawStan(`Kronika: ${b.join('; ')}`, 'blad'); }),
+    odtworzFilm: (s, opcje) => odtworzKronike(s, opcje.od, null, opcje),
+    gracz: { stan: () => kronika?.stan() ?? 'stop', zakoncz: () => kronika?.zakoncz() },
     kronikaTrwa: () => !!kronika?.trwa(),
+    mapaKroniki: {
+      pokaz: (s, opcje) => (s || kronika ? graczKroniki().podglad(s, opcje) : null),
+      zaznacz: k => kronika?.zaznaczWPodgladzie(k),
+      zasieg: () => kronika?.zasiegPodgladu() ?? null
+    },
     otworzWEdytorze: s => uslugi.otworzWEdytorze(s),
     przedOtwarciem: async () => {
       if (!(await zamknijEdytor())) return false;
+      widokSerii?.zamknij();
       const wl = $('warstwy-lista');                 // „Warstwy” są po tej samej stronie (jak przy Edytorze studia)
       if (wl && !wl.hidden) $('warstwy-przycisk').click();
       return true;
     },
+    daneMapy: dane,
+    kopieMapy,
+    poZamknieciu: poDopisaniuDoMapy,
     naZapis: () => { if (oknoKronik && !oknoKronik.hidden) wypelnijListeKronik(); },
     potencjal: danePotencjalu,
-    zestawyMapy: async () => ((await indeksObiektow())?.zestawy ?? []).filter(x => x?.id).map(x => ({ id: String(x.id), nazwa: x.nazwa ?? String(x.id) }))
+    zestawyMapy: async () => ((await indeksObiektow())?.zestawy ?? []).filter(x => x?.id).map(x => ({ id: String(x.id), nazwa: x.nazwa ?? String(x.id), obiekty: x.obiekty ?? [] }))
   });
-  naRokSluchacze.push(() => setTimeout(() => edytorKronik.naRok(), 0));
+  naRokSluchacze.push(() => { const reczna = !rokZmieniaKronika; setTimeout(() => edytorKronik.naRok(reczna), 0); });
   $('warstwy-przycisk')?.addEventListener('click', () => { if ($('warstwy-lista')?.hidden && edytorKronik.otwarty()) edytorKronik.zamknij(); }, true);
+  widokSerii = utworzWidokSerii({
+    mapa, L,
+    rodzic: $('edytor') ?? document.body,
+    klucz,
+    folder: FOLDER_KRONIK,
+    korzen: () => korzen,
+    dane,
+    kopie: kopieMapy,
+    mapaKroniki: {
+      pokaz: (s, opcje) => (s || kronika ? graczKroniki().podglad(s, opcje) : null),
+      zaznacz: k => kronika?.zaznaczWPodgladzie(k),
+      zasieg: () => kronika?.zasiegPodgladu() ?? null
+    },
+    obiektyRoku,
+    rok: () => rok,
+    ustawStan,
+    odtworz: (sciezka, id) => uruchomKronike(sciezka, id),
+    edytuj: sciezka => otworzEdytorKronik(sciezka),
+    poZamknieciu: poDopisaniuDoMapy,
+    przedOtwarciem: async () => {
+      if (!(await zamknijEdytor())) return false;
+      if (edytorKronik.otwarty() && !(await edytorKronik.zamknij())) return false;
+      const wl = $('warstwy-lista');
+      if (wl && !wl.hidden) $('warstwy-przycisk').click();
+      return true;
+    }
+  });
+  $('warstwy-przycisk')?.addEventListener('click', () => { if ($('warstwy-lista')?.hidden) widokSerii.zamknij(); }, true);
 }
 
 /** Kronika innej mapy: ramka przeładowała się na tę mapę – start (albo edycja) od razu. */
 function startPoPrzeladowaniu() {
   const s = sessionStorage.getItem(KLUCZ_STARTU_KRONIKI);
-  if (s) { sessionStorage.removeItem(KLUCZ_STARTU_KRONIKI); setTimeout(() => uruchomKronike(s), 600); }
+  if (s) { sessionStorage.removeItem(KLUCZ_STARTU_KRONIKI); const id = sessionStorage.getItem(KLUCZ_SERII_KRONIKI); sessionStorage.removeItem(KLUCZ_SERII_KRONIKI); setTimeout(() => uruchomKronike(s, id), 600); }
   const e = sessionStorage.getItem(KLUCZ_EDYCJI_KRONIKI);
   if (e) { sessionStorage.removeItem(KLUCZ_EDYCJI_KRONIKI); setTimeout(() => otworzEdytorKronik(e), 600); }
 }
@@ -870,11 +976,14 @@ const studioMapa = {
   rok: () => rok,
   /** Widok mapy { srodek: [szer, dł], zoom } (testy, kronika). */
   widok: () => (mapa ? { srodek: [mapa.getCenter().lat, mapa.getCenter().lng], zoom: mapa.getZoom() } : null),
-  kronika: () => (kronika ? { stan: kronika.stan(), scena: kronika.scena(), muzyka: kronika.muzyka() } : null),
+  kronika: () => (kronika ? { stan: kronika.stan(), scena: kronika.scena(), muzyka: kronika.muzyka(), dzwiek: kronika.dzwiek(), czas: kronika.czas() } : null),
   /** Klawisz ze strony studia (poza ramką) w czasie kroniki → true, gdy kronika go przejęła. */
   klawiszKroniki: e => kronika?.klawisz(e) ?? false,
   /** Edytor kroniki: otwarcie z zewnątrz (testy) – ścieżka pliku albo null = nowa. */
   edytujKronike: s => otworzEdytorKronik(s),
+  /** Cała seria kronik na mapie (testy) i stan tego widoku. */
+  edytujSerie: id => otworzSerie(id),
+  seriaKronik: () => (widokSerii?.otwarty() ? widokSerii.stan() : null),
   /** Dla testów: podgląd muzyki w edytorze kroniki. */
   odsluchKroniki: () => edytorKronik?.odsluch() ?? null,
   /** Dla testów: stan publikacji kroniki otwartej w edytorze (brak / aktualna / nieaktualna…). */

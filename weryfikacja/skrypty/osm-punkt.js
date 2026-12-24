@@ -1,0 +1,3 @@
+// Współrzędne z OpenStreetMap (Nominatim), 1 zapytanie na sekundę: node osm-punkt.js "adres" ...
+(async()=>{for(const q of process.argv.slice(2)){try{const r=await fetch('https://nominatim.openstreetmap.org/search?format=json&limit=2&q='+encodeURIComponent(q),{headers:{'User-Agent':'map-coordinate-check/1.0'},signal:AbortSignal.timeout(8000)});
+const j=await r.json();console.log(q,'|',j.map(o=>`${(+o.lat).toFixed(4)},${(+o.lon).toFixed(4)} ${o.type} ${o.display_name.slice(0,90)}`).join(' || ')||'BRAK');}catch(e){console.log(q,'|',e.message);}await new Promise(r=>setTimeout(r,1100));}})();

@@ -4,7 +4,10 @@
 //   Typ: Ruch wojsk | Deportacja                    – opcjonalnie; bez pola Typ wpis jest znacznikiem
 //   Strona: ZSRR                                    – dla ruchu/deportacji: kto wykonuje (klucz z zasady.json → koloryStron)
 //   Trasa: Warszawa > Poznań > Kostrzyn             – dla ruchu/deportacji: miejsca po kolei, rozdzielone ">" albo "→"
-// Użycie:  node mapa-historyczna/narzedzia/pdf-wpisy.js "<plik.pdf>" 1945
+// Użycie:  node mapa-historyczna/narzedzia/pdf-wpisy.js "<plik.pdf>" 1945 [--akapity]
+//   zamiast roku można podać zakres (np. 2001-2005): powstaje osobny plik wpisów dla każdego roku (rok = pierwszy rok
+//   z pola Data), a numery wpisów są wspólne dla całego PDF
+//   --akapity – zachowuje podział opisu na akapity (pusta linia między akapitami; mapa pokazuje je osobno)
 const fs = require('fs');
 const path = require('path');
 const { ROBOCZE, zapiszJson, rozbierzArgumenty } = require('./wspolne');
@@ -34,7 +37,7 @@ async function linieZPdf(plik) {
         t += e.s; koniec = e.x + e.szer;
       }
       t = t.replace(/\s+/g, ' ').trim();
-      if (t) linie.push({ t, strona: p });
+      if (t) linie.push({ t, strona: p, y: w.y, koniec });
     }
   }
   return linie;
@@ -55,11 +58,27 @@ function rodzajWpisu(s) {
   return null;
 }
 
+// Czy linia zaczyna nowy akapit: na tej samej stronie – większy odstęp od poprzedniej linii niż zwykła interlinia;
+// po zmianie strony – gdy poprzednia linia kończy zdanie i nie dochodzi do prawego marginesu (tekst jest wyjustowany).
+function oznaczAkapity(linie) {
+  const odstepy = linie.slice(1).map((l, i) => (l.strona === linie[i].strona ? +(linie[i].y - l.y).toFixed(1) : null)).filter(v => v > 0);
+  const ile = new Map(); for (const v of odstepy) ile.set(v, (ile.get(v) || 0) + 1);
+  const interlinia = [...ile].sort((a, b) => b[1] - a[1])[0][0];
+  const margines = Math.max(...linie.map(l => l.koniec));
+  linie.forEach((l, i) => {
+    const p = linie[i - 1];
+    if (!p) return;
+    if (p.strona === l.strona) l.akapit = p.y - l.y > interlinia * 1.1;
+    else { l.poStronie = true; l.akapit = /[.!?”)]$/.test(p.t) && margines - p.koniec > 3; }
+  });
+  return linie;
+}
+
 function wpisyZLinii(linie) {
   const wpisy = [];
   let akt = null, pole = null;
   const zamknij = () => { if (akt && akt.nazwa) wpisy.push(akt); akt = null; pole = null; };
-  for (const { t, strona } of linie) {
+  for (const { t, strona, akapit } of linie) {
     if (/^-{3,}$/.test(t)) { zamknij(); continue; }
     const m = WZOR_POLA.exec(t);
     if (m) {
@@ -68,7 +87,7 @@ function wpisyZLinii(linie) {
       if (!akt) continue;
       akt[klucz] = m[2]; pole = klucz;
     } else if (akt && pole) {
-      akt[pole] = akt[pole] ? sklej(akt[pole], t) : t;
+      akt[pole] = !akt[pole] ? t : akapit && pole === 'opis' ? akt[pole] + '\n\n' + t : sklej(akt[pole], t);
     }
   }
   zamknij();
@@ -92,15 +111,26 @@ function brakujacePola(w) {
   return wymagane.filter(k => !w[k]).map(k => nazwy[k]);
 }
 
-module.exports = { wpisyZLinii, rodzajWpisu, linieZPdf };
+module.exports = { wpisyZLinii, rodzajWpisu, linieZPdf, oznaczAkapity };
 if (require.main === module) (async () => {
-  const { poz } = rozbierzArgumenty(process.argv.slice(2));
-  if (poz.length < 2) { console.error('Użycie: node pdf-wpisy.js "<plik.pdf>" <rok>'); process.exit(1); }
+  const { poz, opcje } = rozbierzArgumenty(process.argv.slice(2));
+  if (poz.length < 2) { console.error('Użycie: node pdf-wpisy.js "<plik.pdf>" <rok|od-do> [--akapity]'); process.exit(1); }
   const [plik, rok] = poz;
   const linie = await linieZPdf(plik);
+  if (opcje.akapity) oznaczAkapity(linie);
   const wpisy = wpisyZLinii(linie);
   const wyjscie = path.join(ROBOCZE, `wpisy-${rok}.json`);
-  zapiszJson(wyjscie, wpisy);
+  const zakres = /^(\d{4})-(\d{4})$/.exec(rok);
+  if (zakres) {
+    const rokWpisu = w => +(/\d{4}/.exec(w.data) || [0])[0];
+    const poza = wpisy.filter(w => rokWpisu(w) < +zakres[1] || rokWpisu(w) > +zakres[2]);
+    if (poza.length) { console.error('Wpisy z datą spoza zakresu:', poza.map(w => `#${w.nr} ${w.data}`).join('; ')); process.exit(1); }
+    for (let r = +zakres[1]; r <= +zakres[2]; r++) {
+      const roczne = wpisy.filter(w => rokWpisu(w) === r);
+      zapiszJson(path.join(ROBOCZE, `wpisy-${r}.json`), roczne);
+      console.log(`  ${r}: ${roczne.length} wpisów` + (roczne.length ? ` (nr ${roczne[0].nr}–${roczne[roczne.length - 1].nr})` : ''));
+    }
+  } else zapiszJson(wyjscie, wpisy);
   const ile = t => wpisy.filter(w => (w.typ || 'znacznik') === t).length;
   console.log(`Strony: ${Math.max(...linie.map(l => l.strona))}, wpisy: ${wpisy.length} (znaczniki ${ile('znacznik')}, ruchy ${ile('ruch')}, deportacje ${ile('deportacja')}) -> ${path.relative(process.cwd(), wyjscie)}`);
   const braki = wpisy.filter(w => brakujacePola(w).length);
