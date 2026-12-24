@@ -254,6 +254,9 @@ Scenariusze 1914, 1936, 1945, 1962 i 2026 dają mapę i epokę. Każde państwo 
 - kilku graczy na jednym komputerze – każdy wybiera swoje państwo,
 - online – w planie (patrz niżej).
 
+### Gra na jednym kontynencie (24.12.2026)
+W oknie „Wybierz scenariusz” u góry wybiera się cały świat albo kontynent: Europa, Afryka, Ameryki, Azja i Australia (każdy z lat 1914, 1936, 1945, 1962, 2026). Można grać dowolnym państwem kontynentu, także kolonią (jest tu osobnym krajem). Gra 8–12 państw z równymi siłami; różnią się złożami, położeniem i jednym małym bonusem. Reszta kontynentu jest neutralna, a świat poza nim to tylko rynek światowy (Kontrakty → Rynek światowy). Progi zwycięstwa liczą się z kontynentu. Kod: `js/kontynent.js`, miasta małych krajów: `scenariusze/kontynenty.js`.
+
 ## Pliki
 | Plik | Co robi |
 |---|---|

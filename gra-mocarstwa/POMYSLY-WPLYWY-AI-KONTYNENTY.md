@@ -31,3 +31,12 @@ Zamówione razem z trybem wyzwań i kampanii (POMYSLY-WYZWANIA.md). Praca bez st
 - Nadwyżka prądu z własnych elektrowni sprzedaje się sama (9 mln $ za 1 GW na turę), więc elektrownie, wiatraki i panele wreszcie się zwracają.
 - Większe premie z dużych miast (od poziomu 5), kolei i portu.
 - Więcej rudy żelaza, węgla, gazu i metali rzadkich na rynku – brak żelaza blokował rozbudowę wszystkim.
+
+### Tryb kontynentu
+- Granice kontynentów: Turcja i europejska część Rosji należą do Europy, Bliski Wschód, Kaukaz Południowy, Syberia, Azja Środkowa, wyspy Oceanii i Australia do Azji. Państwo zamorskie (np. Gujana Francuska) jest osobnym krajem.
+- Kolonie są osobnymi krajami i też można nimi grać. Rywali dobiera gra: najpierw państwa grywalne w zwykłej grze, potem największe niepodległe, na końcu największe kolonie.
+- Liczba grających: jedno państwo na ok. 4 kraje kontynentu, od 8 do 12.
+- Każde grające państwo ma 3 miasta, tyle samo pieniędzy i budynków, sumę złóż 15–17 i jeden mały bonus (np. +50 tys. żołnierzy). Bez zdolności, sojuszy i wojen na start.
+- Rynek światowy: surowiec od ręki po cenie ×1,45, dostawa w następnej turze, najwyżej 5 jednostek jednego surowca i 12 razem na turę. Komputer też z niego korzysta.
+- Drogi do zwycięstwa liczone z kontynentu (np. Hegemon: 30% krajów przy 8 graczach, 20% przy 12). Wyłączone: wielki program naukowy (kosmos), „Odkrywca”, zegar zagłady i cała ekspansja.
+- Miasta kolonii i małych krajów (ok. 130 krajów) wpisane z prawdziwych nazw, położenie przybliżone.

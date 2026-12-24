@@ -791,6 +791,7 @@
         else if (N.skarb > 140 && p.brak >= 2) przemyt(stan, n, N, p.s, p.brak);   // bogaty dokupuje to, czego brakuje do rozwoju
       }
     }
+    if (M.importKomputera) M.importKomputera(stan, n, N);   // tryb kontynentu: zakupy na rynku światowym (js/kontynent.js)
     // nadwyżki ponad 90% magazynu idą na sprzedaż
     for (const s in M.SUROWCE) if (N.sur[s] > cap * 0.9 && !(chce[s] > 0)) M.akcja(stan, n, { typ: 'sprzedaj', s, ile: Math.floor(cap * 0.3) });
   }

@@ -242,6 +242,11 @@ button.karta[data-scen]:last-child:hover { background-position: right 54%; }
 .karta .znaczek { display: inline-block; padding: 2px 8px; border: 1px solid var(--border); border-radius: 10px; font-size: 12px; color: var(--text, inherit); }
 .karta p { margin: 6px 0 0; font-size: 13px; color: var(--muted); }
 .panstwa-wybor { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 12px; }
+.panstwa-wybor.kontynenty { align-items: center; margin: 4px 0 14px; }
+/* tryb kontynentu: zakupy na rynku światowym (okno kontraktów) */
+.rsw-siatka { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 6px; margin: 6px 0 14px; }
+.rsw { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; align-items: center; padding: 7px 10px; border: 1px solid var(--linia, #2b3550); border-radius: 8px; }
+.rsw small { grid-column: 1; } .rsw .rzad { grid-column: 2; grid-row: 1 / span 2; display: flex; gap: 4px; }
 .panstwa-wybor button.wybrany { border-color: var(--zloty); background: #2a2410; }
 .gracze-lista { display: flex; flex-direction: column; gap: 6px; margin: 8px 0; }
 .gracze-lista .gracz { display: flex; align-items: center; gap: 8px; background: var(--panel-2); border: 1px solid var(--border); border-radius: 8px; padding: 6px 10px; }

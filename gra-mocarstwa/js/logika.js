@@ -964,7 +964,7 @@
   };
   Z.silaPkt = x => Math.round(x * 100);   // siła wojska pokazywana w punktach (100 = armia startowa)
 
-  Z.scen = stan => global.SCENARIUSZE[stan.scenariusz];
+  Z.scen = stan => global.SCENARIUSZE[stan.scenariusz] || (Z.scenKontynentu ? Z.scenKontynentu(stan.scenariusz) : undefined);   // tryb kontynentu: js/kontynent.js
   // scenariusz może korzystać z tabel innego („dane”: miasta, złoża, eksport, bonusy, kształty) i ma epokę zasad: '1936' (dawna) albo '2026' (nowa)
   Z.daneScen = stan => Z.scen(stan).dane || stan.scenariusz;
   Z.epoka = stan => { const S = stan && Z.scen(stan); return !S ? '2026' : S.epoka || (S.rok >= 1955 ? '2026' : '1936'); };
@@ -3769,7 +3769,8 @@
       stan.kryzys = null;
     }
     if (stan.kryzys || stan.runda < 3 || los(stan) >= R.katastrofy.globalna * Z.poziomGry(stan).kryzysy) return;
-    const typ = wybierz(stan, Object.keys(Z.KATASTROFY.globalne)), K = Z.KATASTROFY.globalne[typ];
+    let typ = wybierz(stan, Object.keys(Z.KATASTROFY.globalne)); if (typ === 'zator' && !Object.keys(Z.scen(stan).ciesniny).length) typ = 'pandemia';   // kontynent bez cieśnin
+    const K = Z.KATASTROFY.globalne[typ];
     stan.kryzys = { typ, do: stan.runda + K.tury };
     let opis = K.opis;
     if (typ === 'zator') { stan.kryzys.c = wybierz(stan, Object.keys(Z.scen(stan).ciesniny)); opis = `${Z.CIESNINY[stan.kryzys.c].nazwa} zablokowana przez wypadek – ${Z.CIESNINY[stan.kryzys.c].sur.map(x => Z.SUROWCE[x].nazwa.toLowerCase()).join(' i ')}: +50% ceny i tura dłużej dla wszystkich`; }

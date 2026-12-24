@@ -56,7 +56,7 @@
   Z.krajeHegemona = (stan, n) => new Set(Z.strefa(stan, n).concat(Z.satelityNarodu(stan, n).filter(s => Z.malyKraj(stan, s)))).size;
   Z.celHegemona = stan => Math.max(3, Math.ceil(Object.keys(stan.narody).filter(k => !(Z.scen(stan).grywalne || []).includes(k)).length * prog(stan, R.hegemon, 'hegemon')));
   Z.DROGI.gospodarka = { nazwa: 'Potęga gospodarcza', ikona: '💹', wplywyAI: 0.6, tury: R.gospodarka.tury, opis: 'udział w PKB świata', final: 'Świat handluje tak, jak chce jego największa gospodarka.',
-    stan: (stan, n) => { const jest = Z.udzialPkb(stan, n) * 100, cel = prog(stan, R.gospodarka, 'gospodarka') * 100; return { ok: jest >= cel, czesci: [{ opis: 'PKB świata', jest, cel, jedn: '%' }] }; } };
+    stan: (stan, n) => { const jest = Z.udzialPkb(stan, n) * 100, cel = prog(stan, R.gospodarka, 'gospodarka') * 100; return { ok: jest >= cel, czesci: [{ opis: Z.kontynent && Z.kontynent(stan) ? 'PKB kontynentu' : 'PKB świata', jest, cel, jedn: '%' }] }; } };
 
   // ---- Nauka: wielki program ------------------------------------------------------------------------------------
   Z.ETAPY_PROGRAMU = { 2026: ['Rakieta nośna', 'Lot załogowy', 'Stacja orbitalna', 'Lądowanie na Księżycu', 'Baza na Księżycu'], 1936: ['Rakieta doświadczalna', 'Silnik na paliwo ciekłe', 'Kosmodrom', 'Lot próbny', 'Pierwszy satelita'] };

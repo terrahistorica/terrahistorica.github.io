@@ -12,7 +12,7 @@
   const GM = {};
   const { ikona } = global.IkonyGry;
   const GRANICA = '#0b1830';   // kolor granic państw
-  let mapa, warstwa, znaczniki, warstwyT = {}, scenId = null;
+  let mapa, warstwa, znaczniki, warstwyT = {}, scenId = null, plikMapy = null;
   GM.naKlik = () => {};
   GM.naPrzycisk = () => {};   // przyciski w opisach znaczników (np. „Operacje floty”) – obsługuje interfejs
   const esc = t => String(t).replace(/[&<>"]/g, z => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[z]));
@@ -237,6 +237,7 @@
   // Wczytuje granice scenariusza (raz na scenariusz)
   GM.wczytaj = async function (scen) {
     if (scenId === scen.id) return;
+    if (plikMapy === scen.mapa) { scenId = scen.id; widok = null; podpisy.clearLayers(); return; }   // te same granice (np. kontynent z tego samego roku)
     const odp = await fetch(scen.mapa);
     if (!odp.ok) throw new Error('Nie udało się wczytać mapy: ' + scen.mapa);
     const geo = await odp.json();
@@ -247,12 +248,14 @@
       style: { weight: 0.8, color: GRANICA, fillOpacity: krycie(), fillColor: '#333' },
       onEachFeature: (f, lyr) => {
         warstwyT[f.id] = lyr;
-        lyr.on('click', e => { L.DomEvent.stopPropagation(e); GM.naKlik(f.id, e.latlng); });
-        lyr.bindTooltip(() => (GM.opisTooltip ? GM.opisTooltip(f.id) : f.id), { sticky: true, className: 'podpowiedz', direction: 'top', offset: [0, -8] });
+        lyr.on('click', e => { L.DomEvent.stopPropagation(e); GM.naKlik(pozaGra(f.id) ? null : f.id, e.latlng); });
+        lyr.bindTooltip(() => (pozaGra(f.id) ? '<span class="wyciszony">Poza grą: rynek światowy</span>' : GM.opisTooltip ? GM.opisTooltip(f.id) : f.id), { sticky: true, className: 'podpowiedz', direction: 'top', offset: [0, -8] });
       }
     }).addTo(mapa);
-    scenId = scen.id;
+    scenId = scen.id; plikMapy = scen.mapa;
   };
+  // terytorium poza grą: w trybie kontynentu reszta świata jest szara
+  const pozaGra = id => !!widok && !widok.stan.t[id];
 
   // Legenda: jakie symbole są na mapie (zwijana, lewy dolny róg)
   function legenda() {
@@ -301,7 +304,7 @@
     L0.addTo(mapa);
   }
 
-  GM.swiat = () => mapa.setView([30, 15], 2.5, { animate: false });
+  GM.swiat = sc => { const K = M.KONTYNENTY && M.KONTYNENTY[(sc || (widok && widok.sc) || {}).kontynent]; if (K) mapa.fitBounds(K.widok, { animate: false }); else mapa.setView([30, 15], 2.5, { animate: false }); };
   GM.pokaz = (srodek, zoom) => mapa.flyTo(srodek, zoom || Math.max(mapa.getZoom(), 4), {
     duration: 0.6, animate: !matchMedia('(prefers-reduced-motion: reduce)').matches
   });
@@ -468,7 +471,7 @@
     const naWierzch = [];
     for (const [id, lyr] of Object.entries(warstwyT)) {
       const T = stan.t[id];
-      if (!T) continue;
+      if (!T) { lyr.setStyle({ fillColor: '#4b5262', fillOpacity: podklad === 'atlas' ? 0.85 : 0.6, weight: 0.4, color: GRANICA, dashArray: null }); lyr.getElement()?.classList.remove('moj-kraj'); continue; }
       const N = stan.narody[T.w];
       const K = krycie(), mocniej = Math.min(1, K + 0.22);
       const styl = { fillColor: zywy(N.kolor), fillOpacity: K, weight: 0.8, color: GRANICA, dashArray: null };

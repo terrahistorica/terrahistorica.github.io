@@ -380,26 +380,30 @@
     const s = (sc.sily || {})[n] || {}, l = staleTekst({ stale: Object.fromEntries(Object.entries(s).filter(([k]) => k !== 'skarb')) }), soj = [...new Set((sc.sojusze || []).filter(g => g.czlonkowie.includes(n)).flatMap(g => g.czlonkowie))].filter(x => x !== n).map(x => sc.narody[x].nazwa);
     return `<div class="opis">Na start: ${esc(l || 'bez różnic')}${s.skarb ? `, pieniądze ×${M.liczba(s.skarb, 1)}` : ''}${soj.length ? ` · sojusznicy: ${esc(soj.join(', '))}` : ''}</div>`;
   }
+  let kontWybor = '';   // tryb kontynentu: '' = cały świat (js/kontynent.js)
   function wyborScenariusza() {
-    const karty = Object.values(window.SCENARIUSZE).sort((a, b) => a.rok - b.rok || (a.id < b.id ? -1 : 1)).map(s => `
+    const opisK = s => { const K = M.krajeKontynentu(s.id, kontWybor); return `${Object.keys(K.narody).length} krajów · gra ${M.graczeKontynentu(s.id, kontWybor, []).length} państw`; };
+    const karty = Object.values(window.SCENARIUSZE).filter(s => !kontWybor || !s.historyczny).sort((a, b) => a.rok - b.rok || (a.id < b.id ? -1 : 1)).map(s => `
       <button class="karta" data-scen="${s.id}">
         <div class="rok">${s.rok}</div>
-        <h3>${esc(s.nazwa.replace(/ [0-9]{4}$/, ''))}</h3><p><span class="znaczek">${s.historyczny ? '📜 Prawdziwe siły' : '⚖️ Równy start'}</span></p>
-        <p>${esc(s.opis)}</p>
-        <p>${Object.keys(s.narody).length} państw · ${Object.keys(s.terytoria).length} terytoriów</p>
+        <h3>${esc(kontWybor ? M.KONTYNENTY[kontWybor].nazwa : s.nazwa.replace(/ [0-9]{4}$/, ''))}</h3><p><span class="znaczek">${s.historyczny ? '📜 Prawdziwe siły' : '⚖️ Równy start'}</span></p>
+        ${kontWybor ? `<p>${opisK(s)}</p>` : `<p>${esc(s.opis)}</p>
+        <p>${Object.keys(s.narody).length} państw · ${Object.keys(s.terytoria).length} terytoriów</p>`}
       </button>`).join('');
-    const o = okno(`<h2>Wybierz scenariusz</h2><div class="karty">${karty}</div>
+    const o = okno(`<h2>Wybierz scenariusz</h2>
+      <div class="panstwa-wybor kontynenty">${[['', '🌍 Cały świat']].concat(Object.entries(M.KONTYNENTY).map(([k, K]) => [k, K.nazwa])).map(([k, n]) => `<button class="${k === kontWybor ? 'wybrany' : ''}" data-kont="${k}" aria-pressed="${k === kontWybor}">${esc(n)}</button>`).join('')} ${temat('kontynent')}</div>
+      <div class="karty">${karty}</div>
       <div class="stopka"><button id="s-wstecz">← Wstecz</button></div>`, { zamykalne: false, klasa: 'okno-scenariusze' });
-    o.querySelectorAll('.karta').forEach(k => k.onclick = () => wyborPanstw(k.dataset.scen));
+    o.querySelectorAll('[data-kont]').forEach(b => b.onclick = () => { kontWybor = b.dataset.kont; wyborScenariusza(); });
+    o.querySelectorAll('.karta').forEach(k => k.onclick = () => wyborPanstw(k.dataset.scen, kontWybor));
     o.querySelector('#s-wstecz').onclick = menuStart;
   }
 
-  async function wyborPanstw(scenId) {
-    const sc = window.SCENARIUSZE[scenId];
+  async function wyborPanstw(baza, kont) {
+    const sc = kont ? M.scenKontynentu(M.idKontynentu(baza, kont)) : window.SCENARIUSZE[baza], scenId = sc.id;
     try { await GM.wczytaj(sc); } catch (e) { komunikat(e.message + ' (uruchom grę przez Live Server)', 'blad', 6000); return; }
-    GM.swiat();
     const podglad = M.nowaGra({ scenariusz: scenId, gracze: [], ziarno: 1 });
-    UI.stan = podglad; UI.faza = 'wybor';
+    UI.stan = podglad; UI.faza = 'wybor'; GM.swiat(sc);
     const gracze = [];
     let trudnosc = 'agresywny', poziom = 'sredni', prosty = false;
     GM.opisTooltip = tid => `<b>${esc(sc.terytoria[tid].n)}</b><br>${esc(podglad.narody[podglad.t[tid].w].nazwa)}${sc.grywalne.includes(podglad.t[tid].w) ? '<br><span class="zielony">można grać</span>' : ''}`;
@@ -417,7 +421,7 @@
     const o = okno('', { przyMapie: true, zamykalne: false });
     const rysuj = () => {
       GM.odswiez(podglad, { podglad: new Set(gracze), grywalne: moznaGrac });
-      const polecane = sc.grywalne.map(n => {
+      const polecane = (kont ? sc.grywalne.slice().sort((a, b) => podglad.narody[a].nazwa.localeCompare(podglad.narody[b].nazwa, 'pl')) : sc.grywalne).map(n => {
         const N = podglad.narody[n];
         const Zd = M.ZDOLNOSCI[N.zdolnosc];
         return `<button class="maly ${gracze.includes(n) ? 'wybrany' : ''}" data-n="${n}" title="${esc(staleTekst(N))}${Zd ? ' · ' + esc(Zd.nazwa) + ': ' + esc(Zd.opis) : ''}">${kropka(N.kolor)}${esc(N.nazwa)}</button>`;
@@ -431,11 +435,12 @@
       o.innerHTML = `
         <h2>${esc(sc.nazwa)}</h2>
         <div class="wyciszony" style="font-size:13px">${esc(sc.opis)}</div>
-        <h3 class="sekcja">Państwa do wyboru (${sc.grywalne.length})</h3>
+        <h3 class="sekcja">Państwa do wyboru (${sc.grywalne.length})${kont ? ' ' + temat('kontynent') : ''}</h3>
         <div class="panstwa-wybor">${polecane}</div>
-        <div class="uwaga">Możesz też kliknąć wyróżnione państwo na mapie. ${sc.historyczny ? 'Państwa startują z różną siłą, sojuszami i relacjami.' : 'Wszystkie państwa startują równo – o sile decydują wylosowane bonusy i twoje decyzje.'} Każde wybrane państwo to osobny gracz (gracie na zmianę przy jednym komputerze). Pozostałymi państwami świata kieruje komputer.</div>
+        <div class="uwaga">Możesz też kliknąć wyróżnione państwo na mapie. ${sc.historyczny ? 'Państwa startują z różną siłą, sojuszami i relacjami.' : 'Wszystkie państwa startują równo – o sile decydują wylosowane bonusy i twoje decyzje.'} Każde wybrane państwo to osobny gracz (gracie na zmianę przy jednym komputerze). Pozostałymi państwami ${kont ? 'kontynentu' : 'świata'} kieruje komputer.</div>
         <h3 class="sekcja">Gracze</h3>
         <div class="gracze-lista">${lista}</div>
+        ${kont && gracze.length ? `<div class="opis">Rywale (${M.graczeKontynentu(baza, kont, gracze).length - gracze.length}): ${M.graczeKontynentu(baza, kont, gracze).filter(n => !gracze.includes(n)).map(n => kropka(podglad.narody[n].kolor) + esc(podglad.narody[n].nazwa)).join(', ')}</div>` : ''}
         <h3 class="sekcja">Poziom trudności ${temat('trudnosc')}</h3>
         <div class="panstwa-wybor">${Object.entries(M.ZASADY.poziomy).map(([k, T]) => `<button class="maly ${k === poziom ? 'wybrany' : ''}" data-poziom="${k}">${esc(T.nazwa)}</button>`).join('')}</div>
         <div class="opis">${esc(M.ZASADY.poziomy[poziom].opis)}</div>
@@ -450,7 +455,7 @@
       o.querySelectorAll('[data-poziom]').forEach(b => b.onclick = () => { poziom = b.dataset.poziom; rysuj(); });
       o.querySelector('#w-prosty').onchange = e => { prosty = e.target.checked; };
       o.querySelector('#w-wstecz').onclick = wyborScenariusza;
-      o.querySelector('#w-start').onclick = () => rozpocznij({ scenariusz: scenId, gracze: gracze.slice(), trudnosc, poziom, prosty });
+      o.querySelector('#w-start').onclick = () => rozpocznij(Object.assign({ scenariusz: baza, gracze: gracze.slice(), trudnosc, poziom, prosty }, kont ? { kontynent: kont } : {}));
     };
     rysuj();
   }
@@ -547,15 +552,17 @@
   }
 
   // ---- Przebieg gry ---------------------------------------------------------
-  function rozpocznij(ust) {
-    UI.stan = M.nowaGra(ust);
+  async function rozpocznij(ust) {
+    const stan = M.nowaGra(ust);
+    try { await GM.wczytaj(M.scen(stan)); } catch (e) { komunikat(e.message, 'blad', 6000); return; }
+    UI.stan = stan;
     UI.widziane = {}; UI.wybrane = null; UI.ja = null;
     GM.naKlik = () => {};
     wyborZestawow(ust.gracze, () => { zamknijOkno(); przygotujGre(); petla(); });
   }
 
   async function wznow(dane) {
-    const sc = window.SCENARIUSZE[dane.stan.scenariusz];
+    const sc = M.scen(dane.stan);
     if (!sc) { komunikat('Brak scenariusza ' + dane.stan.scenariusz, 'blad'); return; }
     try { await GM.wczytaj(sc); } catch (e) { komunikat(e.message, 'blad', 6000); return; }
     UI.stan = M.dostosujZapis(dane.stan); UI.widziane = dane.widziane || {}; UI.wybrane = null; UI.ja = null;
@@ -1349,9 +1356,11 @@
     const plus = (v, x) => `<span class="${v > 0 ? 'zielony' : v < 0 ? 'czerwony' : 'wyciszony'}">${v > 0 ? '+' : v < 0 ? '−' : ''}${ilosc(x, Math.abs(Math.round(v * 10) / 10))}</span>`;
     const zloze = x => { if (M.SUROWCE[x].towar) return 'towar'; const r = M.stopienZloza(s, ja, x); return `<span class="${r >= 2 ? 'zielony' : r === 0 ? 'czerwony' : ''}" title="Złoże decyduje o wydajności twoich kopalń tego surowca; na ubogim kontrakty są tańsze o ${Math.round(R.zloza.importUbogie * 100)}%">${esc(M.nazwaZloza(s, ja, x))} ×${String(M.mnoznikZloza(s, ja, x)).replace('.', ',')}</span>`; };
     const zakladki = [['rynek', '🌍 Rynek'], ['moje', `📦 Moje kontrakty (${zwykle.length}/${limit}${przemyty.length ? ` + ${przemyty.length} 🕶` : ''})`], ['eksport', `🚢 Eksport${sprzedaje.length ? ` (${sprzedaje.length})` : ''}`], ['zloza', '⛏️ Złoża państw'], ['czarny', '🕶 Czarny rynek']];
+    if (M.kontynent(s)) zakladki.splice(1, 0, ['swiat', '🌐 Rynek światowy']); else if (zakKontr === 'swiat') zakKontr = 'rynek';   // tryb kontynentu
     let tresc = '';
 
-    if (zakKontr === 'zloza') tresc = zlozaPanstwHtml();
+    if (zakKontr === 'swiat') tresc = WO.rynekSwiata.html();
+    else if (zakKontr === 'zloza') tresc = zlozaPanstwHtml();
     else if (zakKontr === 'rynek' || zakKontr === 'czarny') {
       // czarny rynek = te same oferty, ale przemyt: drożej, dwie dostawy na turę, bez cła, blokad i pytania o relacje
       const cz = zakKontr === 'czarny', C = K.czarny, mam = cz ? przemyty.length : zwykle.length, maks = cz ? C.max : limit;
@@ -1437,6 +1446,7 @@
       <div class="zakladki">${zakladki.map(([k, n]) => `<button data-zak="${k}" class="${k === zakKontr ? 'aktywna' : ''}">${n}</button>`).join('')}</div>
       ${tresc}
       <div class="stopka"><button id="k-sklep">${ikona("sklep")} Sklep</button><button class="glowny" data-zamknij>Gotowe</button></div>`, { klasa: 'szerokie' });
+    WO.rynekSwiata.obsluga(o, () => oknoKart());
     o.querySelectorAll('[data-zak]').forEach(b => b.onclick = () => oknoKart(b.dataset.zak));
     // kliknięty surowiec zawsze się otwiera: gdy wybrany dostawca go nie ma, lista pokazuje wszystkich dostawców
     o.querySelectorAll('[data-sur-k]').forEach(b => b.onclick = () => { const x = b.dataset.surK; oknoKart(zakKontr, x, dostKontr && !M.ofertyKontraktow(s, ja, x, zakKontr === 'czarny').some(q => q.od === dostKontr) ? null : undefined); });

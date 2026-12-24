@@ -43,8 +43,8 @@ if (BLOK === null && !process.argv.includes('po-kolei')) {
 } else {
 const G = (...p) => path.join(__dirname, '..', ...p);
 globalThis.window = globalThis;
-for (const r of ['2026', '1936', '1936h', '1914', '1945', '1962']) require(G('scenariusze', r + '.js')); require(G('scenariusze', 'bonusy-stale.js')); require(G('scenariusze', 'eksport.js')); require(G('scenariusze', 'zloza.js')); require(G('scenariusze', 'ksztalty.js')); require(G('scenariusze', 'miasta.js')); require(G('scenariusze', 'grenlandia.js'));
-const M = require(G('js', 'logika.js')); for (const p of ['wplywy', 'wplywy-kraje', 'wplywy-gospodarka', 'wplywy-polityka', 'wplywy-wojsko', 'wplywy-swiat', 'bronie', 'apokalipsa', 'zwyciestwo', 'drogi', 'start', 'kraj', 'gospodarka', 'nauka', 'rywale', 'wojna', 'kontrola', 'satelity', 'epoki', 'ekspansja-dane', 'ekspansja', 'ekspansja-polnoc', 'ekspansja-oceany', 'ekspansja-kosmos', 'ekspansja-antarktyda', 'ekspansja-lad', 'kronika-partii']) require(G('js', p + '.js')); require(G('js', 'ai.js')); require(G('js', 'ai-rozwoj.js')); require(G('js', 'ai-wplywy.js'));
+for (const r of ['2026', '1936', '1936h', '1914', '1945', '1962']) require(G('scenariusze', r + '.js')); require(G('scenariusze', 'bonusy-stale.js')); require(G('scenariusze', 'eksport.js')); require(G('scenariusze', 'zloza.js')); require(G('scenariusze', 'ksztalty.js')); require(G('scenariusze', 'miasta.js')); require(G('scenariusze', 'grenlandia.js')); require(G('scenariusze', 'kontynenty.js'));
+const M = require(G('js', 'logika.js')); for (const p of ['wplywy', 'wplywy-kraje', 'wplywy-gospodarka', 'wplywy-polityka', 'wplywy-wojsko', 'wplywy-swiat', 'bronie', 'apokalipsa', 'zwyciestwo', 'drogi', 'start', 'kraj', 'gospodarka', 'nauka', 'rywale', 'wojna', 'kontrola', 'satelity', 'epoki', 'ekspansja-dane', 'ekspansja', 'ekspansja-polnoc', 'ekspansja-oceany', 'ekspansja-kosmos', 'ekspansja-antarktyda', 'ekspansja-lad', 'kontynent', 'kronika-partii']) require(G('js', p + '.js')); require(G('js', 'ai.js')); require(G('js', 'ai-rozwoj.js')); require(G('js', 'ai-wplywy.js'));
 const DLUGI = process.argv.includes('dlugi');
 // pokój na start (wojny dopiero od tury 4): testy pojedynczych zasad wypowiadają wojny w 1. turze, więc zasada jest wyłączona;
 // sprawdza ją sekcja 5, a partie komputerów (sekcja 7 i dalej) grają już z nią
@@ -2859,6 +2859,48 @@ if (czesc()) {
   { const k = M.nowaGra({ scenariusz: '1936', gracze: [], ziarno: 6, poziom: 'sredni' }); for (let i = 0; i < 13; i++) M.dalej(k, 1); const l = Z0(k).filter(X => X.zyje), sr = f => l.reduce((a, X) => a + f(X), 0) / l.length, poz = X => { const f = X.obiekty.filter(o => o.typ === 'firma'); return f.reduce((a, o) => a + (o.poz || 1), 0) / Math.max(1, f.length); };
     ok(`komputer rozbudowuje firmy (średni poziom ${sr(poz).toFixed(1)}), stawia budynki (${sr(X => X.obiekty.length).toFixed(0)}) i fabryki broni (${sr(X => X.obiekty.filter(o => M.BUDYNKI[o.typ].fabryka).length).toFixed(1)})`, sr(poz) >= 2.5 && sr(X => X.obiekty.length) >= 20 && sr(X => X.obiekty.filter(o => M.BUDYNKI[o.typ].fabryka).length) >= 1.5);
     ok('komputer korzysta z kontroli gospodarki', Object.values(k.wp.k).some(x => x.kg) || M.scen(k).grywalne.every(n => M.krajeKontrolowane(k, n).length === 0)); }
+}
+
+// ---------------------------------------------------------------------------
+naglowek('5ag. Tryb kontynentu');
+if (czesc()) {
+  const LATA = ['1914', '1936', '1945', '1962', '2026'], KON = Object.keys(M.KONTYNENTY), F = M.ZASADY.kontynent, gry = [];
+  for (const b of LATA) for (const k of KON) gry.push({ b, k, s: M.nowaGra({ scenariusz: b, kontynent: k, gracze: [], ziarno: 4 }) });
+  const G = s => M.scen(s).grywalne, wsz = f => gry.filter(x => !f(x.s, x)).map(x => x.b + ' ' + x.k), dobrze = (opis, f) => { const z = wsz(f); ok(opis, !z.length, z.join(', ')); };
+  dobrze('każdy rok i kontynent ma 8–12 grających państw', s => G(s).length >= F.gra.od && G(s).length <= F.gra.do);
+  dobrze('wszystkie terytoria leżą na wybranym kontynencie, a każde ma istniejącego właściciela', (s, x) => Object.keys(s.t).every(t => s.narody[s.t[t].w] && window.SCENARIUSZE[x.b].terytoria[t]) && Object.values(s.narody).every(N => s.t[N.stolica]));
+  dobrze('grające państwo ma trzy miasta, neutralne – co najmniej jedno', s => Object.keys(s.narody).every(n => { const l = s.miasta.filter(m => m.kto === n).length; return G(s).includes(n) ? l === 3 : l >= 1; }));
+  dobrze('równy start: te same pieniądze i budynki (bonus gospodarki = jedna firma więcej)', (s, x) => { const r = M.nowaGra({ scenariusz: x.b, kontynent: x.k, gracze: G(s).slice(), ziarno: 4 }), L = G(s).map(n => r.narody[n]); return new Set(L.map(N => N.skarb)).size === 1 && new Set(L.map(N => N.obiekty.length - (N.stale.gospodarka ? 1 : 0))).size === 1; });
+  dobrze('każde grające państwo ma jeden mały bonus i żadnej zdolności', s => G(s).every(n => Object.keys(s.narody[n].stale || {}).length === 1 && !s.narody[n].zdolnosc));
+  dobrze(`suma złóż ${F.zloza.min}–${F.zloza.max} u każdego grającego`, s => G(s).every(n => { const z = Object.values(window.ZLOZA[s.scenariusz][n]).reduce((a, b) => a + b, 0); return z >= F.zloza.min && z <= F.zloza.max; }));
+  dobrze('każdy surowiec sprzedaje kilka neutralnych krajów, a grające nie mają eksportu z tabeli', s => Object.values(window.EKSPORT[s.scenariusz]).every(T => Object.keys(T).length >= F.eksporterow && Object.keys(T).every(t => !G(s).includes(s.t[t].w))));
+  dobrze('bez wojen i sojuszy na start, bez ekspansji i dróg całego świata', s => !s.wojny.length && !s.sojusze.length && !M.obszary(s).length && !M.sektory(s).length && F.wylaczone.every(d => !M.drogi(s).includes(d)));
+  ok('pochodnych scenariuszy nie ma na zwykłej liście', Object.values(window.SCENARIUSZE).every(x => !x.kontynent));
+
+  const s = M.nowaGra({ scenariusz: '2026', kontynent: 'europa', gracze: ['LUX', 'POL'], ziarno: 9 });
+  ok('można grać także najmniejszym państwem, a rywale są dobierani', s.narody.LUX.gracz === 'czlowiek' && M.mocarstwo(s, 'LUX') && G(s).length >= F.gra.od && !s.narody.USA && !s.narody.CHN, G(s).join(','));
+  const kopia = JSON.parse(JSON.stringify(s)); delete window.SCENARIUSZE[s.scenariusz];
+  const w = M.dostosujZapis(kopia); ok('zapis gry sam odtwarza swój scenariusz', M.scen(w) && M.scen(w).kontynent === 'europa' && M.scen(w).grywalne.join() === s.scenariusz.split('_')[3].split('.').join(), s.scenariusz);
+  ok('nazwy dróg mówią o kontynencie', M.DROGI.przywodca.nazwa === 'Przywódca kontynentu'); M.nowaGra({ scenariusz: '2026', gracze: [], ziarno: 1 }); ok('a w zwykłej grze – o świecie', M.DROGI.przywodca.nazwa === 'Przywódca świata' && M.DROGI.bankier.nazwa === 'Bankier świata');
+  ok('zwykła gra nie zmienia się: wszystkie drogi, eksport i cele jak dawniej', (() => { const z = M.nowaGra({ scenariusz: '2026', gracze: [], ziarno: 1 }); return !M.kontynent(z) && M.drogi(z).includes('nauka') && M.celCienia(z) === M.ZASADY.drogi.cien.ile && M.akcja(z, M.naTurze(z), { typ: 'rynekSwiata', s: 'ropa', ile: 1 }).ok === false; })());
+
+  for (const n of ['LUX', 'POL']) delete w.narody[n].zestawy;
+  for (let i = 0; i < 3 && M.dalej(w, 1) !== 'POL'; i++) M.akcja(w, M.naTurze(w), { typ: 'koniecTury' });
+  const N = w.narody.POL; N.skarb = 500; const c = M.cenaRynkuSwiata(w, 'POL', 'ropa'), r = M.akcja(w, 'POL', { typ: 'rynekSwiata', s: 'ropa', ile: 3 });
+  ok('rynek światowy: płaci się od razu, dostawa w następnej turze', r.ok && Math.abs(N.skarb - (500 - 3 * c)) < 0.2 && N.dostawy.some(d => d.s === 'ropa' && d.ile === 3), JSON.stringify(r));
+  ok('cena jest wyższa niż zwykła', c > M.SUROWCE.ropa.cena * 1.2, c);
+  ok('limit na surowiec', !M.akcja(w, 'POL', { typ: 'rynekSwiata', s: 'ropa', ile: F.rynek.ile - 2 }).ok && M.wolnyRynekSwiata(w, 'POL', 'ropa') === F.rynek.ile - 3);
+  M.akcja(w, 'POL', { typ: 'rynekSwiata', s: 'wegiel', ile: F.rynek.ile }); M.akcja(w, 'POL', { typ: 'rynekSwiata', s: 'zelazo', ile: F.rynek.razem - 3 - F.rynek.ile });
+  ok('limit razem na turę', M.wolnyRynekSwiata(w, 'POL', 'gaz') === 0 && !M.akcja(w, 'POL', { typ: 'rynekSwiata', s: 'gaz', ile: 1 }).ok);
+  for (const zle of [{}, { s: 'nic', ile: 1 }, { s: '__proto__', ile: 1 }, { s: 'gaz', ile: -2 }, { s: 'gaz', ile: 1.5 }, { s: 'gaz', ile: 'x' }]) { const p = N.skarb, q = M.akcja(w, 'POL', Object.assign({ typ: 'rynekSwiata' }, zle)); ok('błędny zakup nic nie zmienia: ' + JSON.stringify(zle), !q.ok && N.skarb === p); }
+
+  // partie komputerów na każdym kontynencie
+  for (const [b, k] of [['1914', 'azja'], ['1936', 'europa'], ['1962', 'afryka'], ['2026', 'ameryki']]) {
+    const g = M.nowaGra({ scenariusz: b, kontynent: k, gracze: [], ziarno: 6 }); M.dalej(g, 14);
+    const L = G(g).filter(n => g.narody[n].zyje), sr = f => L.reduce((a, n) => a + f(n), 0) / L.length;
+    ok(`partia ${b} ${k}: 14 tur bez błędów, firmy i dochody rosną`, g.runda === 15 && L.length >= 7 && sr(n => g.narody[n].bud.firma) >= 5 && sr(n => M.podatki(g, n).netto) > 100 && L.every(n => Number.isFinite(g.narody[n].skarb)), `${L.length} państw, netto ${Math.round(sr(n => M.podatki(g, n).netto))}`);
+    ok(`partia ${b} ${k}: komputer walczy o wpływy`, L.some(n => Object.keys(g.narody).some(x => M.malyKraj(g, x) && M.wplyw(g, x, n) >= 20)));
+  }
 }
 
 // ---------------------------------------------------------------------------

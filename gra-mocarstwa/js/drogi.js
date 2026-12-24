@@ -50,7 +50,7 @@
   Z.kredyty = (stan, n) => (stan.kredyty || []).filter(k => k.od === n && stan.narody[k.dla].zyje);
   Z.dlugi = (stan, n) => (stan.kredyty || []).filter(k => k.dla === n && stan.narody[k.od].zyje);
   Z.dluznicy = (stan, n) => [...new Set(Z.kredyty(stan, n).map(k => k.dla).filter(x => Z.mocarstwo(stan, x)))];
-  Z.celBankiera = stan => Math.max(2, Math.ceil((mocarstwa(stan).length - 1) * R.bankier.prog));
+  Z.celBankiera = stan => Math.max(2, Math.ceil((mocarstwa(stan).length - 1) * ((Z.scen(stan).progi || {}).bankier || R.bankier.prog)));
   Z.kwotaKredytu = (stan, cel) => zaokr(Math.max(15, Z.podatki(stan, cel).netto * R.bankier.kwota));
   Z.DROGI.bankier = { nazwa: 'Bankier świata', ikona: '🏦', tury: R.bankier.tury, wplywyAI: 0.6, opis: 'mocarstwa, które są ci winne pieniądze', final: 'Rządy się zmieniają, a rachunki zostają.',
     stan: (stan, n) => { const jest = Z.dluznicy(stan, n).length, cel = Z.celBankiera(stan); return { ok: jest >= cel, czesci: [{ opis: 'Dłużnicy', jest, cel }] }; } };
@@ -143,9 +143,10 @@
       else if (C.l[k] >= 3) N.wglad[k] = Math.max(N.wglad[k] || 0, stan.runda);   // pełen wgląd w państwo
     }
   });
-  Z.DROGI.cien = { nazwa: 'Rząd cieni', ikona: '👥', tury: R.cien.tury, tajna: true, wplywyAI: 0.7, opis: 'twoi ludzie w rządach pięciu mocarstw', final: 'Na zdjęciach widać prezydentów. Rządzi ktoś, kogo na nich nie ma.',
+  Z.celCienia = stan => { const p = (Z.scen(stan).progi || {}).cien; return p === undefined ? R.cien.ile : p; };
+  Z.DROGI.cien = { nazwa: 'Rząd cieni', ikona: '👥', tury: R.cien.tury, tajna: true, wplywyAI: 0.7, opis: 'twoi ludzie w rządach innych mocarstw', final: 'Na zdjęciach widać prezydentów. Rządzi ktoś, kogo na nich nie ma.',
     wykryta: (stan, n) => !!Z.cien(stan, n).wyk,
-    stan: (stan, n) => { const l = Object.values(Z.cien(stan, n).l).sort((a, b) => b - a).slice(0, R.cien.ile), jest = Z.rzadyCienia(stan, n).length; return { ok: jest >= R.cien.ile, p: l.reduce((a, x) => a + x, 0) / (3 * R.cien.ile), czesci: [{ opis: 'Rządy', jest, cel: R.cien.ile }] }; } };
+    stan: (stan, n) => { const l = Object.values(Z.cien(stan, n).l).sort((a, b) => b - a).slice(0, Z.celCienia(stan)), jest = Z.rzadyCienia(stan, n).length, cel = Z.celCienia(stan); return { ok: jest >= cel, p: l.reduce((a, x) => a + x, 0) / (3 * cel), czesci: [{ opis: 'Rządy', jest, cel }] }; } };
 
   // ---- Wspólna wygrana bloku ------------------------------------------------------------------------------------------------------------
   Z.stanBloku = function (stan, n) {
