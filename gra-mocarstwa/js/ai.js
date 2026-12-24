@@ -580,20 +580,27 @@
       const chce = bz < 0.25 && miejsce < 0.9 && N.skarb > REZERWA + 60 ? 'prorodzinna' : bz > 0.55 && miejsce > 0.85 ? 'kontrola' : teraz === 'prorodzinna' && bz < 0.35 && miejsce < 0.95 ? teraz : '';
       if (chce !== teraz) M.akcja(stan, n, { typ: 'polityka', co: chce });
     }
-    const zuz = M.zuzycie(stan, n).razem, stac = (k, zapas) => !!k && N.skarb >= k.pieniadze * zapas + REZERWA + 20 && Object.entries(k.sur || {}).every(([s, q]) => N.sur[s] >= q + (zuz[s] || 0) * 2);
+    // miasta idą przed hutą i fabrykami: ruda na rozbudowę nie czeka na zapas dla huty (bez ludzi i miejsc stoi cały rozwój)
+    const stac = (k, zapas) => !!k && N.skarb >= k.pieniadze * zapas + REZERWA + 20 && Object.entries(k.sur || {}).every(([s, q]) => N.sur[s] >= q);
     const moje = M.miasta(stan, n).filter(m => !m.wl && !m.okr);
     // rozbudowa: miasto bez wolnych miejsc albo rąk do pracy, albo z ludnością pod sufitem (najpierw najtańsza)
     const ciasne = moje.filter(m => { const z = M.zatrudnienie(stan, m); return z.zajete >= z.miejsca - 1 || z.wolni < 100 || m.lud >= M.maxLudnosc(m) * 0.95; })
       .map(m => ({ m, k: M.kosztMiasta(stan, n, m.id) })).filter(x => x.k && x.m.rozb !== stan.runda).sort((a, b) => a.k.pieniadze - b.k.pieniadze);
-    if (ciasne.length && stac(ciasne[0].k, wojna ? 2 : 1.3)) M.akcja(stan, n, { typ: 'rozbudujMiasto', m: ciasne[0].m.id });
+    let dwa = M.mocarstwo(stan, n) ? 2 : 1;
+    // port stawia się tylko w dużym mieście nad morzem: mocarstwo bez portu najpierw rozbudowuje swoje największe miasto portowe
+    if (!wojna && M.mocarstwo(stan, n) && !N.bud.port && stan.runda > 2 && !N.budowy.some(b => b.typ === 'port')) {
+      const m = moje.filter(m => m.morze && !m.za).sort((a, b) => b.poz - a.poz)[0], k = m && m.poz < M.BUDYNKI.port.minMiasto && m.rozb !== stan.runda ? M.kosztMiasta(stan, n, m.id) : null;
+      if (k) { if (stac(k, 1.2) && M.akcja(stan, n, { typ: 'rozbudujMiasto', m: m.id }).ok) dwa--; else if (N.skarb >= k.pieniadze) ciasne.unshift({ m, k }); }
+    }
+    for (const x of ciasne) if (dwa > 0 && stac(x.k, wojna ? 2 : 1.3) && M.akcja(stan, n, { typ: 'rozbudujMiasto', m: x.m.id }).ok) dwa--;
+    // stać je na rozbudowę, ale brakuje rudy: zamówi ją w kontraktach (N.brakRozwoju)
+    if (dwa > 0 && ciasne.length && N.skarb >= ciasne[0].k.pieniadze * 1.3 + REZERWA) {
+      const c = ciasne.find(x => x.m.rozb !== stan.runda), brak = {}; if (c) for (const [s, q] of Object.entries(c.k.sur || {})) if (N.sur[s] < q * 2) brak[s] = q * 2 - N.sur[s];
+      N.brakMiast = Object.keys(brak).length ? { r: stan.runda, sur: brak } : undefined; if (!N.brakMiast) delete N.brakMiast;
+    } else delete N.brakMiast;
     // zadanie „Metropolia”: największe miasto w górę, aż dojdzie do wymaganego poziomu
     if ((potrz.miasto || 0) > Math.max(0, ...moje.map(m => m.poz))) {
       const m = moje.slice().sort((a, b) => b.poz - a.poz)[0], k = m && m.rozb !== stan.runda ? M.kosztMiasta(stan, n, m.id) : null;
-      if (k && stac(k, 1.2)) M.akcja(stan, n, { typ: 'rozbudujMiasto', m: m.id });
-    }
-    // port stawia się tylko w dużym mieście nad morzem: mocarstwo bez portu rozbudowuje swoje największe miasto portowe
-    if (!wojna && M.mocarstwo(stan, n) && !N.bud.port && stan.runda > 2 && !N.budowy.some(b => b.typ === 'port')) {
-      const m = moje.filter(m => m.morze && !m.za).sort((a, b) => b.poz - a.poz)[0], k = m && m.poz < M.BUDYNKI.port.minMiasto && m.rozb !== stan.runda ? M.kosztMiasta(stan, n, m.id) : null;
       if (k && stac(k, 1.2)) M.akcja(stan, n, { typ: 'rozbudujMiasto', m: m.id });
     }
     // umocnienia miast na terytoriach, o które toczy się walka (najwyżej 3 poziomy)
@@ -632,8 +639,8 @@
     const rezerwa = REZERWA + 20 + naSurowce(stan, n) * Object.values(zuz).reduce((x, y) => x + y, 0);
     const wolne = () => Math.max(0, N.skarb - rezerwa);
     // bogate mocarstwo (pieniądze leżą, bo brakuje surowców albo rąk do pracy) przeznacza na armię większą część nadwyżki
-    const bogacz = M.mocarstwo(stan, n) && N.skarb > 3 * M.podatki(stan, n).netto;
-    let budzet = Math.max(odlozone, wolne() * (wojna ? 0.6 : zagrozenie ? 0.3 : bogacz ? 0.35 : Math.min(0.3, 0.08 + a)));
+    const bogacz = M.mocarstwo(stan, n) && stan.runda > 8 && N.skarb > 1.5 * M.podatki(stan, n).netto;
+    let budzet = Math.max(odlozone, wolne() * (wojna ? 0.6 : bogacz ? 0.45 : zagrozenie ? 0.3 : Math.min(0.3, 0.08 + a)));
     const mocarstwo = M.mocarstwo(stan, n);
     // gospodarka wojenna: w czasie wojny, gdy fabryki mają zamówienia i kraj jest spokojny; w pokoju wyłączona
     const praca = N.produkcja.some(z => z.typ !== 'piechota');
@@ -646,7 +653,7 @@
     if (potrz.fabryki > 0) chceFabryk.push(...M.FABRYKI);
     if (wojna || a > 0.08 || (mocarstwo && stan.runda > 5)) chceFabryk.push('zaklPancerne', 'zaklArtylerii');
     if (mocarstwo && (wojna || a > 0.05 || stan.runda > 6)) chceFabryk.push('zaklLotnicze');
-    if (mocarstwo && (a > 0.06 || stan.runda > 10)) chceFabryk.push('stoczniaWoj');
+    if (mocarstwo && N.bud.port && (a > 0.04 || stan.runda > 8)) chceFabryk.push('stoczniaWoj');
     if (mocarstwo && (wojna || stan.runda > 14)) chceFabryk.push('zaklRakietowe', 'zaklPojazdow');
     let postawione = 0;   // przy większych odłożonych pieniądzach mocarstwo stawia dwie fabryki naraz
     for (const f of [...new Set(chceFabryk)]) {
@@ -672,9 +679,9 @@
         if (!od) return false;
       }
       const prod = od || n, moc = M.mocProdukcji(stan, prod, S.fab);
-      if (M.czasProdukcji(stan, prod, S.fab) > (od ? 4 : 3) && stan.narody[prod].produkcja.some(z => M.SPRZET[z.typ].fab === S.fab)) return false;
+      if (M.czasProdukcji(stan, prod, S.fab) > (od ? 4 : 3) + (bogacz ? 2 : 0) && stan.narody[prod].produkcja.some(z => M.SPRZET[z.typ].fab === S.fab)) return false;
       const cena = M.cenaSprzetu(stan, n, typ, od) * (1 + M.ZASADY.doplataKorupcja * N.d.korupcja);
-      ile = Math.floor(Math.min(ile, budzet / cena, Math.max(1, (moc * 3) / S.cena)));
+      ile = Math.floor(Math.min(ile, budzet / cena, Math.max(1, (moc * (bogacz ? 5 : 3)) / S.cena)));
       if (ile < 1) return false;
       const sur = M.surowceZamowienia(typ, S.cena * ile);
       const brakS = Object.entries(sur).filter(([s, q]) => N.sur[s] < q + (zuz[s] || 0) * (mocarstwo ? 1 : 2));
@@ -684,7 +691,7 @@
       return w.ok;
     };
     // 2. piechota: rekrutacja do poziomu zależnego od zagrożenia i zadań
-    const celPiechoty = Math.max(potrz.d.wojsko || 0, wojna ? 3 : zagrozenie ? 2 : a > 0.1 ? 1 : 0);
+    const celPiechoty = Math.max(potrz.d.wojsko || 0, (wojna ? 3 : zagrozenie ? 2 : a > 0.1 ? 1 : 0) + (bogacz && M.rynekPracy(stan, n).wolni > 100 ? 1 + Math.floor(stan.runda / 12) : 0));
     if (N.d.wojsko < celPiechoty && N.bud.koszary && !wKolejce(stan, n, 'piechota')) zamow('piechota', (celPiechoty - N.d.wojsko) * M.DZIALY.wojsko.jedn.krok);
     // 3. sprzęt do zadań
     for (const [typ, cel] of Object.entries(potrz.sprz)) {
@@ -713,8 +720,8 @@
     const wartosc = Object.entries(P).reduce((s, [t, w]) => s + w * M.SPRZET[t].cena, 0), skala = Math.max(1, Math.floor(budzet / wartosc));
     for (const [typ, w] of Object.entries(P)) zamow(typ, w * skala);
     rozbudujFabryki();
-    // zostało jeszcze dużo pieniędzy: drugi pakiet innego rodzaju
-    if (bogacz && budzet > wartosc && pakiety.length > 1) { const P2 = PAKIETY[pakiety[(pakiety.indexOf(p) + 1) % pakiety.length]]; for (const [typ, w] of Object.entries(P2)) zamow(typ, w * Math.max(1, Math.floor(budzet / wartosc))); }
+    // zostało jeszcze dużo pieniędzy: pakiety pozostałych rodzajów
+    if (bogacz) for (let i = 1; i < pakiety.length && budzet > 10; i++) { const P2 = PAKIETY[pakiety[(pakiety.indexOf(p) + i) % pakiety.length]], w2 = Object.entries(P2).reduce((s, [t, w]) => s + w * M.SPRZET[t].cena, 0); for (const [typ, w] of Object.entries(P2)) zamow(typ, w * Math.max(1, Math.floor(budzet / w2))); }
   }
 
   // Surowce: mocarstwo podpisuje kontrakty (i wystawia nadwyżki na eksport), zwykłe państwo kupuje na rynku krajowym.
@@ -880,10 +887,10 @@
       return !!(kand.length && M.akcja(stan, n, { typ: 'rozbuduj', i: kand[0].i }).ok);
     };
     // fabryki, których jeszcze brakuje (najpierw tańsze); w czasie wojny – przed firmami
-    const fabryka = () => M.FABRYKI.filter(f => (N.bud[f] || 0) + N.budowy.filter(b => b.typ === f).length < 1).sort((a, b) => M.BUDYNKI[a].koszt - M.BUDYNKI[b].koszt).some(nowy);
+    const fabryka = () => M.FABRYKI.filter(f => (f !== 'stoczniaWoj' || N.bud.port) && (N.bud[f] || 0) + N.budowy.filter(b => b.typ === f).length < 1).sort((a, b) => M.BUDYNKI[a].koszt - M.BUDYNKI[b].koszt).some(nowy);
     const miasto = () => {
       const k = M.miasta(stan, n).filter(m => !m.wl && !m.okr && m.rozb !== stan.runda).map(m => ({ m, z: M.zatrudnienie(stan, m), k: M.kosztMiasta(stan, n, m.id) }))
-        .filter(x => x.k && (x.z.zajete >= x.z.miejsca - 1 || x.z.wolni < 150) && x.k.pieniadze <= wolne() && maSur(x.k)).sort((a, b) => a.k.pieniadze - b.k.pieniadze)[0];
+        .filter(x => x.k && (x.z.zajete >= x.z.miejsca - 1 || x.z.wolni < 150) && x.k.pieniadze <= wolne() && Object.entries(x.k.sur || {}).every(([s, q]) => N.sur[s] >= q)).sort((a, b) => a.k.pieniadze - b.k.pieniadze)[0];
       return !!(k && M.akcja(stan, n, { typ: 'rozbudujMiasto', m: k.m.id }).ok);
     };
     // elektrownia atomowa: tylko przy zapasie albo stałym dopływie uranu (bez uranu stoi)
@@ -892,10 +899,10 @@
     // kopalnia surowca, bez którego stoi rozwój: żelazo na budowy i to, czego państwo zużywa więcej, niż ma; najwyżej dwie na turę, bez surowców (odkup)
     let kopalnie = 0;
     const kopalnia = () => {
-      if (kopalnie >= 2 || !M.mocarstwo(stan, n) || M.liczbaBudynkow(stan, n, 'kopalnia', true) >= 12) return false;
+      if (kopalnie >= (wolne() > 600 ? 3 : 2) || !M.mocarstwo(stan, n) || M.liczbaBudynkow(stan, n, 'kopalnia', true) >= 18) return false;
       const k = M.kosztBudowy(stan, n, 'kopalnia', 'kupno'), wyd = M.wydobycie(stan, n), br = N.brakRozwoju && stan.runda - N.brakRozwoju.r <= 2 ? N.brakRozwoju.sur : {};
       if (k.pieniadze * 2 > wolne()) return false;
-      const w = s => ((zuz[s] || 0) + (br[s] ? (s === 'zelazo' ? 6 : 2) : 0) - (wyd[s] || 0) - M.zKontraktow(stan, n, s) - 2 * N.budowy.filter(b => b.s === s).length) * M.mnoznikZloza(stan, n, s);
+      const w = s => ((zuz[s] || 0) + (br[s] ? Math.min(40, Math.max(br[s], s === 'zelazo' ? 6 : 2)) : 0) - (wyd[s] || 0) - M.zKontraktow(stan, n, s) - 2 * N.budowy.filter(b => b.s === s).length) * M.mnoznikZloza(stan, n, s);
       const s = M.KOPALINY.filter(x => zuz[x] > 0 || br[x]).sort((a, b) => w(b) - w(a))[0];
       if (!s || w(s) <= 0 || !M.akcja(stan, n, { typ: 'buduj', budynek: 'kopalnia', s, tryb: 'kupno' }).ok) return false;
       kopalnie++;
@@ -939,6 +946,8 @@
       fuzje++;
       return true;
     };
+    // pierwszy port (okręty, kontrakty, premia do PKB) idzie przed firmami, dopóki w mieście jest miejsce; potem stocznia
+    if (M.mocarstwo(stan, n) && !wojna && stan.runda > 2 && !N.budowy.some(b => b.typ === 'port' || b.typ === 'stoczniaWoj')) { if (!N.bud.port) { if (M.miasta(stan, n).some(m => m.morze && m.poz >= M.BUDYNKI.port.minMiasto && !m.wl && !m.okr)) nowy('port'); } else if (!N.bud.stoczniaWoj && stan.runda > 7) nowy('stoczniaWoj'); }
     const kroki = wojna
       ? [fabryka, kopalniaZag, kopalnia, () => rozbuduj(M.FABRYKI), () => nowy('firma'), () => rozbuduj(['firma', 'warsztat']), () => rozbuduj(['laboratorium'])]
       : [() => rozbuduj(['firma']), () => nowy('firma'), kopalniaZag, kopalnia, miasto, rece, recykling, fuzja, () => (M.mocarstwo(stan, n) && M.rynekPracy(stan, n).wolni < 150 ? nowy('automat') : false), fabryka, () => nowy('warsztat'), () => rozbuduj(['warsztat', 'kopalnia', 'szyb', 'elektrownia']), () => nowy('elektrownia'), () => (M.wolneKontrakty(stan, n) <= 0 ? nowy('port') : false), () => rozbuduj(M.FABRYKI),
@@ -962,6 +971,7 @@
         przemyt(stan, n, N, s, brak[s]);
       } else delete N.brakRozwoju;
     } else delete N.brakRozwoju;
+    if (N.brakMiast && N.brakMiast.r === stan.runda) { const br = N.brakRozwoju = N.brakRozwoju || { r: stan.runda, sur: {} }; for (const [s, q] of Object.entries(N.brakMiast.sur)) br.sur[s] = Math.max(br.sur[s] || 0, Math.ceil(q)); }
   }
 
   function kup(stan, n, typ, s) {

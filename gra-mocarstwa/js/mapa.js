@@ -235,9 +235,10 @@
   };
 
   // Wczytuje granice scenariusza (raz na scenariusz)
+  const STYL_KRAJU = () => ({ weight: 0.8, color: GRANICA, fillOpacity: krycie(), fillColor: '#333' });
   GM.wczytaj = async function (scen) {
     if (scenId === scen.id) return;
-    if (plikMapy === scen.mapa) { scenId = scen.id; widok = null; podpisy.clearLayers(); return; }   // te same granice (np. kontynent z tego samego roku)
+    if (plikMapy === scen.mapa) { scenId = scen.id; widok = null; podpisy.clearLayers(); dodatki(scen); return; }   // te same granice (np. kontynent z tego samego roku)
     const odp = await fetch(scen.mapa);
     if (!odp.ok) throw new Error('Nie udało się wczytać mapy: ' + scen.mapa);
     const geo = await odp.json();
@@ -245,15 +246,21 @@
     widok = null; podpisy.clearLayers();
     warstwyT = {};
     warstwa = L.geoJSON(geo, {
-      style: { weight: 0.8, color: GRANICA, fillOpacity: krycie(), fillColor: '#333' },
+      style: STYL_KRAJU(),
       onEachFeature: (f, lyr) => {
         warstwyT[f.id] = lyr;
         lyr.on('click', e => { L.DomEvent.stopPropagation(e); GM.naKlik(pozaGra(f.id) ? null : f.id, e.latlng); });
         lyr.bindTooltip(() => (pozaGra(f.id) ? '<span class="wyciszony">Poza grą: rynek światowy</span>' : GM.opisTooltip ? GM.opisTooltip(f.id) : f.id), { sticky: true, className: 'podpowiedz', direction: 'top', offset: [0, -8] });
       }
     }).addTo(mapa);
-    scenId = scen.id; plikMapy = scen.mapa;
+    scenId = scen.id; plikMapy = scen.mapa; dodatki(scen);
   };
+  // nowe państwa kampanii rysowane na granicach zwykłej mapy (scenariusze/kampanie.js: dodatki)
+  let nowe = [];
+  function dodatki(scen) {
+    for (const [id, l] of nowe) { warstwa.removeLayer(l); delete warstwyT[id]; } nowe = [];
+    for (const x of scen.dodatki || []) { warstwa.addData({ type: 'Feature', id: x.id, properties: {}, geometry: { type: 'MultiPolygon', coordinates: x.g } }); nowe.push([x.id, warstwyT[x.id]]); if (warstwyT[x.id]) warstwyT[x.id].bringToFront(); }
+  }
   // terytorium poza grą: w trybie kontynentu reszta świata jest szara
   const pozaGra = id => !!widok && !widok.stan.t[id];
 
@@ -488,7 +495,7 @@
       lyr.setStyle(styl);
       lyr.getElement()?.classList.toggle('moj-kraj', T.w === ja);
     }
-    naWierzch.forEach(l => l.bringToFront());
+    naWierzch.concat(nowe.map(x => x[1])).forEach(l => l.bringToFront());
     if (opcje.wybrane && warstwyT[opcje.wybrane]) warstwyT[opcje.wybrane].bringToFront();
 
     znaczniki.clearLayers();

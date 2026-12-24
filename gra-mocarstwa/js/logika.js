@@ -5911,7 +5911,7 @@
     // sojusznicy obrońcy (z traktatu – nie patron ani satelity) graniczący z agresorem przystępują do wojny;
     // pozostali pomagają bez wojny (Z.pomocnicy: część siły na froncie, kontyngent na prośbę)
     for (const s of Z.sojusznicyTraktatowi(stan, b)) {
-      if (s === a || Z.wWojnie(stan, s, a) || Z.wSojuszu(stan, s, a) || Z.zalezne(stan, s, a) || !Z.styk(stan, s, a) || Z.ochronaStartu(stan, s)) continue;
+      if (s === a || Z.wWojnie(stan, s, a) || Z.wSojuszu(stan, s, a) || Z.zalezne(stan, s, a) || !Z.styk(stan, s, a) || Z.ochronaStartu(stan, s) || (stan.misja && Z.pakt(stan, s, a))) continue;
       zacznij(s, a, true);
       wpis(stan, `${stan.narody[s].nazwa} graniczy z agresorem, dotrzymuje sojuszu i wypowiada wojnę: ${A.nazwa}.`, 'wazne', [s, a]);
     }

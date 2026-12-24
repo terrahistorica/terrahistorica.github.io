@@ -62,7 +62,7 @@
   const zdobyte = () => { try { const z = JSON.parse(localStorage.getItem(KLUCZ)); return z && typeof z === 'object' ? z : {}; } catch (e) { return {}; } };
   WO.ileOsiagniec = () => { const z = zdobyte(); return M.OSIAGNIECIA.filter(x => z[x.id]).length; };
   WO.sprawdzOsiagniecia = function () {
-    const s = UI.stan, ja = UI.ja; if (!s || !ja || UI.faza !== 'gra' || narod(ja).gracz !== 'czlowiek') return; const z = zdobyte(), n = M.noweOsiagniecia(s, ja, Object.keys(z)); if (!n.length) return;
+    const s = UI.stan, ja = UI.ja; if (!s || !ja || UI.faza !== 'gra' || M.jestMisja(s) || narod(ja).gracz !== 'czlowiek') return; const z = zdobyte(), n = M.noweOsiagniecia(s, ja, Object.keys(z)); if (!n.length) return;
     for (const x of n) z[x.id] = { d: new Date().toLocaleDateString('pl-PL'), k: narod(ja).nazwa }; try { localStorage.setItem(KLUCZ, JSON.stringify(z)); } catch (e) { return; }
     n.slice(0, 3).forEach((x, i) => setTimeout(() => { komunikat(`🏅 Osiągnięcie: ${x.i} ${x.t}`, 'zadanie', 6000); if (!i) graj('osiagniecie'); }, i * 500));
   };

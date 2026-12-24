@@ -62,10 +62,11 @@
   Z.ETAPY_PROGRAMU = { 2026: ['Rakieta nośna', 'Lot załogowy', 'Stacja orbitalna', 'Lądowanie na Księżycu', 'Baza na Księżycu'], 1936: ['Rakieta doświadczalna', 'Silnik na paliwo ciekłe', 'Kosmodrom', 'Lot próbny', 'Pierwszy satelita'] };
   Z.etapyProgramu = stan => Z.ETAPY_PROGRAMU[Z.epoka(stan)];
   Z.program = (stan, n) => stan.narody[n].prg || { et: 0, za: 0 };
-  Z.rataProgramu = (stan, n) => { const e = Z.program(stan, n).et, X = R.nauka; return e >= 5 ? 0 : cena(stan, n, X.koszt[e] / X.tury[e]); };
+  Z.daneProgramu = stan => (Z.programMisji ? Z.programMisji(stan, R.nauka) : R.nauka);   // js/misje.js: w wyzwaniach inne wymagania
+  Z.rataProgramu = (stan, n) => { const e = Z.program(stan, n).et, X = Z.daneProgramu(stan); return e >= 5 ? 0 : cena(stan, n, X.koszt[e] / X.tury[e]); };
   const labow = (stan, n) => stan.narody[n].obiekty.filter(o => o.typ === 'laboratorium' && !o.stoi && !o.sab && !o.wl).length;
   Z.bladProgramu = function (stan, n) {
-    const p = Z.program(stan, n), X = R.nauka;
+    const p = Z.program(stan, n), X = Z.daneProgramu(stan);
     if (!Z.drogaWlaczona(stan, 'nauka') && !(Z.jestKosmos && Z.jestKosmos(stan))) return 'Ta droga jest wyłączona w tej partii.';   // etapy otwierają też kosmos (js/ekspansja-kosmos.js)
     if (!Z.mocarstwo(stan, n)) return 'Tylko dla mocarstw.';
     if (stan.runda < X.od) return `Od tury ${X.od}.`;
@@ -79,7 +80,7 @@
     const bl = Z.bladProgramu(stan, n);
     if (bl) return { ok: false, blad: bl };
     const p = N.prg = N.prg || { et: 0, za: 0 };
-    N.skarb = zaokr(N.skarb - Z.rataProgramu(stan, n)); p.za = R.nauka.tury[p.et]; p.sab = 0;
+    N.skarb = zaokr(N.skarb - Z.rataProgramu(stan, n)); p.za = Z.daneProgramu(stan).tury[p.et]; p.sab = 0;
     return { ok: true, tekst: `${Z.etapyProgramu(stan)[p.et]}: gotowe za ${p.za} ${W.tur(p.za)}.` };
   };
   Z.haki.tura.push((stan, n, N) => {
@@ -95,7 +96,7 @@
     else { p.za++; N.raport.push(`🔭 ⚠ ${Z.etapyProgramu(stan)[p.et]}: brak pieniędzy na ratę (${Z.kasa(rata)}), prace stoją.`); }
   });
   Z.DROGI.nauka = { nazwa: 'Wielki program', ikona: '🔭', wplywyAI: 0.6, tury: 0, opis: 'pięć etapów, każdy płacony w ratach', final: 'Kto pierwszy sięga gwiazd, ten pisze historię.',
-    stan: (stan, n) => { const p = Z.program(stan, n), t = R.nauka.tury[p.et] || 1, jest = p.et + (p.za ? (t - Math.min(t, p.za)) / t : 0); return { ok: p.et >= 5, p: ogr(jest / 5, 0, 1), czesci: [{ opis: 'Etapy', jest: p.et, cel: 5 }] }; } };
+    stan: (stan, n) => { const p = Z.program(stan, n), t = Z.daneProgramu(stan).tury[p.et] || 1, jest = p.et + (p.za ? (t - Math.min(t, p.za)) / t : 0); return { ok: p.et >= 5, p: ogr(jest / 5, 0, 1), czesci: [{ opis: 'Etapy', jest: p.et, cel: 5 }] }; } };
   const poz = (N, k) => N.d[k] + ((N.ul || {})[k] || 0);
   Z.szansaSabotazuProgramu = (stan, n, cel) => ogr(R.nauka.sabotaz.szansa + 0.05 * (poz(stan.narody[n], 'wywiadZ') - poz(stan.narody[cel], 'wywiadW')), 0.1, 0.8);
   Z.cenaSabotazuProgramu = (stan, n) => cena(stan, n, R.nauka.sabotaz.koszt);
@@ -244,7 +245,7 @@
     return m.w[n];
   };
   function wygrana(stan, n, id, razem) {
-    if (stan.koniec) return;
+    if (stan.koniec || stan.misja) return;   // w wyzwaniach i kampaniach liczy się tylko cel misji (js/misje.js)
     const D = Z.DROGI[id];
     stan.koniec = { zwyciezca: n, powod: id, zamknieta: false }; if (razem) stan.koniec.razem = razem;
     wpis(stan, `🏆 ${razem ? razem.map(x => naz(stan, x)).join(', ') : naz(stan, n)} – zwycięstwo: ${D.nazwa}!`, 'wazne', mocarstwa(stan)); Z.notuj(stan, `🏆 ${naz(stan, n)}: ${D.nazwa}`);

@@ -358,9 +358,11 @@
         <div class="przyciski">
           ${zapis ? `<button class="glowny" id="m-kontynuuj">▶ Kontynuuj<br><small>${esc(opisZapisu)}</small></button>` : ''}
           <button ${zapis ? '' : 'class="glowny"'} id="m-nowa">Nowa gra</button>
+          <button id="m-kampanie">📖 Kampanie <small>${WO.ileKampanii()} z ${M.KOLEJNOSC_KAMPANII.length}</small></button>
+          <button id="m-wyzwania">🏅 Wyzwania <small>${WO.ileMedali(M.WYZWANIA)} z ${M.WYZWANIA.length}</small></button>
           <button id="m-plik">Wczytaj grę</button>
           <button id="m-zasady">Jak grać?</button>
-          <button id="m-osi">🏅 Osiągnięcia <small>${WO.ileOsiagniec()} z ${M.OSIAGNIECIA.length}</small></button>
+          <button id="m-osi">🎖️ Osiągnięcia <small>${WO.ileOsiagniec()} z ${M.OSIAGNIECIA.length}</small></button>
           <button id="m-dzwiek">🔊 Dźwięk i ruch</button>
         </div>
         <a href="../index.html">← wszystkie mapy</a>
@@ -368,6 +370,8 @@
     o.parentElement.classList.add('tlo-menu');   // tło: grafika/menu.jpg
     if (zapis) o.querySelector('#m-kontynuuj').onclick = () => wznow(zapis);
     o.querySelector('#m-nowa').onclick = wyborScenariusza;
+    o.querySelector('#m-kampanie').onclick = () => WO.kampanie(menuStart);
+    o.querySelector('#m-wyzwania').onclick = () => WO.wyzwania(menuStart);
     o.querySelector('#m-plik').onclick = () => WO.zapisy(menuStart);
     o.querySelector('#m-zasady').onclick = () => zasady(menuStart);
     o.querySelector('#m-osi').onclick = () => WO.osiagniecia(menuStart);
@@ -383,7 +387,7 @@
   let kontWybor = '';   // tryb kontynentu: '' = cały świat (js/kontynent.js)
   function wyborScenariusza() {
     const opisK = s => { const K = M.krajeKontynentu(s.id, kontWybor); return `${Object.keys(K.narody).length} krajów · gra ${M.graczeKontynentu(s.id, kontWybor, []).length} państw`; };
-    const karty = Object.values(window.SCENARIUSZE).filter(s => !kontWybor || !s.historyczny).sort((a, b) => a.rok - b.rok || (a.id < b.id ? -1 : 1)).map(s => `
+    const karty = Object.values(window.SCENARIUSZE).filter(s => !s.ukryty && (!kontWybor || !s.historyczny)).sort((a, b) => a.rok - b.rok || (a.id < b.id ? -1 : 1)).map(s => `
       <button class="karta" data-scen="${s.id}">
         <div class="rok">${s.rok}</div>
         <h3>${esc(kontWybor ? M.KONTYNENTY[kontWybor].nazwa : s.nazwa.replace(/ [0-9]{4}$/, ''))}</h3><p><span class="znaczek">${s.historyczny ? '📜 Prawdziwe siły' : '⚖️ Równy start'}</span></p>
@@ -559,6 +563,14 @@
     UI.widziane = {}; UI.wybrane = null; UI.ja = null;
     GM.naKlik = () => {};
     wyborZestawow(ust.gracze, () => { zamknijOkno(); przygotujGre(); petla(); });
+  }
+
+  // wyzwanie albo rozdział kampanii: bez kart, od razu na mapę (js/misje.js); gotowy = stan przygotowany wcześniej
+  async function rozpocznijMisje(ust, gotowy) {
+    const stan = gotowy || M.nowaMisja(Object.assign({ ziarno: Date.now() % 1e9 }, ust));
+    try { await GM.wczytaj(M.scen(stan)); } catch (e) { komunikat(e.message, 'blad', 6000); return; }
+    UI.stan = stan; UI.widziane = {}; UI.wybrane = null; UI.ja = null;
+    zamknijOkno(); przygotujGre(); petla();
   }
 
   async function wznow(dane) {
@@ -1012,7 +1024,7 @@
   // Tury komputera, aż przyjdzie kolej człowieka
   // okna walki o wpływy (js/okno-wplywow.js i pliki kolejnych etapów)
   const WO = window.OknoWplywow({ M, UI, GM, okno, wykonaj, temat, esc, kropka, narod, kasa, ikona, renderuj, zamknijOkno, pytaj, komunikat, tury, surowiec, ilosc, zywi, wojna: x => wojna(x), dyplomacja: x => dyplomacja(x),
-    sklep: (...a) => sklep(...a), karty: (...a) => oknoKart(...a), wojska: (...a) => wojska(...a), ranking: x => ranking(x), raportTury: n => raportTury(n), koniecTury: () => koniecTury(), menuGry: () => menuGry(), menuStart: () => menuStart(), cofnij, cofki: () => cofki.length,
+    sklep: (...a) => sklep(...a), karty: (...a) => oknoKart(...a), wojska: (...a) => wojska(...a), ranking: x => ranking(x), raportTury: n => raportTury(n), koniecTury: () => koniecTury(), rozpocznijMisje: (u, g) => rozpocznijMisje(u, g), usunZapis: () => localStorage.removeItem(KLUCZ_ZAPISU), menuGry: () => menuGry(), menuStart: () => menuStart(), cofnij, cofki: () => cofki.length,
     wznow: d => wznow(d), wczytajZPliku, zapiszDoPliku, zapiszLokalnie, potegaDla: n => potegaDla(n), silaDla: n => silaDla(n), dzialRap: () => DZIALY_Z_RAPORTU, sym });
   UI.wplywy = WO;
   for (const f of window.OknoWplywowDodatki || []) f(WO);
@@ -1041,7 +1053,8 @@
       renderuj();
       if (UI.widziane[n] === undefined || ludzie().length > 1 || pierwszyWidok) GM.pokaz(M.scen(UI.stan).terytoria[N.stolica].s, kompakt.matches ? 3.75 : 4.25);
       pierwszyWidok = false;
-      if (!WO.poZwyciestwie(() => raportTury(n))) raportTury(n);   // wygrana wojna: najpierw wybór, co dalej z pokonanym krajem
+      const raport = () => { if (!WO.poZwyciestwie(() => raportTury(n))) raportTury(n); };   // wygrana wojna: najpierw wybór, co dalej z pokonanym krajem
+      if (!WO.scenaMisji(raport)) raport();   // wyzwania i kampanie: najpierw decyzja
       WO.dzwiekTury(n);
       const nowe = M.odkryciaTury(UI.stan, n).map(k => ({ kraj: 'Kraj', dyplomacja: 'Dyplomacja', wplywy: 'Wpływy', wojsko: 'Wojsko', ranking: 'Ranking', arsenal: 'Arsenał' }[k])).filter(Boolean);
       if (nowe.length) komunikat(`🎓 Nowe przyciski: ${nowe.join(', ')}.`, 'zadanie', 6000);
@@ -1191,12 +1204,14 @@
   function pokazKoniec(n, wTrakcieTury) {
     const k = UI.stan.koniec, X = WO.koniecHtml(k);
     if (k) k.pokazane = true;
-    const o = okno(`<div class="koniec-gry"><h2>${X.tytul}</h2>${X.droga ? `<p class="koniec-droga">🏆 ${esc(X.droga)}</p>` : ''}${X.razem ? `<p>${X.razem}</p>` : ''}<p>${esc(X.tekst)}</p>${WO.czasPartii() ? `<p>⏱ Czas gry: <b>${WO.czasSlownie(WO.czasPartii())}</b></p>` : ''}</div>
+    const o = okno(`<div class="koniec-gry"><h2>${X.tytul}</h2>${X.droga ? `<p class="koniec-droga">🏆 ${esc(X.droga)}</p>` : ''}${X.razem ? `<p>${X.razem}</p>` : ''}<p>${esc(X.tekst)}</p>${X.dodatek || ''}${WO.czasPartii() ? `<p>⏱ Czas gry: <b>${WO.czasSlownie(WO.czasPartii())}</b></p>` : ''}</div>
       <h3 class="sekcja">Przebieg partii</h3>${WO.wykresHtml()}<h3 class="sekcja">Ważne chwile</h3>${WO.chwileHtml(12)}
       <div class="rzad" style="justify-content:center;margin-top:14px">
+        ${(X.przyciski || []).map(p => `<button id="${p.id}" class="${p.glowny ? 'glowny' : ''}">${esc(p.t)}</button>`).join('')}
         ${n && !(k && k.zamknieta) ? '<button class="glowny" id="k-dalej">Graj dalej</button>' : ''}
         <button id="k-film">🎬 Film z partii</button><button id="k-ranking">Ranking</button><button id="k-menu">Menu główne</button></div>`, { klasa: 'srednie', zamykalne: false });
     WO.wykresObsluga(o); WO.dzwiekKonca(k, n);
+    for (const p of X.przyciski || []) o.querySelector('#' + p.id).onclick = p.f;
     o.querySelector('#k-film').onclick = () => WO.film(() => pokazKoniec(n, wTrakcieTury));
     if (o.querySelector('#k-dalej')) o.querySelector('#k-dalej').onclick = () => { if (wTrakcieTury) { zamknijOkno(); renderuj(); } else rozpocznijTure(n); };
     o.querySelector('#k-ranking').onclick = () => ranking(() => pokazKoniec(n, wTrakcieTury));
@@ -2763,7 +2778,7 @@
     };
     $('#b-sur').onclick = () => sklep('surowce');
     $('#b-skarb').onclick = () => WO.prognoza();
-    if ($('#b-zad')) $('#b-zad').onclick = () => WO.zwyciestwo(WO.ileNagrod() ? 'zadania' : 'drogi');
+    if ($('#b-zad')) $('#b-zad').onclick = () => (M.jestMisja(UI.stan) ? WO.misja() : WO.zwyciestwo(WO.ileNagrod() ? 'zadania' : 'drogi'));
     $('#b-karty').onclick = () => oknoKart(undefined, undefined, null);
     $('#b-sklep').onclick = () => sklep();
     $('#b-dyp').onclick = () => dyplomacja();
