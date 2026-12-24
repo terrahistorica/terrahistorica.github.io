@@ -535,10 +535,10 @@
       if (!S.zyje || !P.zyje || !stan.t[S.stolica]) continue;
       const RS = M.ZASADY.satelita;
       znacznik(sc.terytoria[S.stolica].s, [Zn.satelita[0], zywy(P.kolor)], 30, 'Państwo satelickie: ' + esc(S.nazwa), `<div>Patron: <b>${nazwa(z.p)}</b>${z.p === ja ? ' (ty)' : ''} · od ${stan.runda - z.od + 1} tur</div>
-        <div>Oddaje patronowi ${Math.round(RS.trybut * 100)}% podatków, nie zawiera sojuszy i nie wypowiada wojen. Patron i satelita bronią się nawzajem.</div>
+        <div>Oddaje patronowi ${M.nakazy ? M.nakazy(stan, z.p, z.s).pod : Math.round(RS.trybut * 100)}% podatków, nie zawiera sojuszy i nie wypowiada wojen. Patron i satelita bronią się nawzajem.</div>
         <div class="wyciszony">Zależność kończy bunt (wojna z patronem), uwolnienie przez patrona albo jego upadek.</div>
         ${M.kontyngent(stan, z.s) ? `<div>🪖 Kontyngent w armii patrona: ${esc(M.opisKontyngentu(M.kontyngent(stan, z.s).dal, stan))} – jeszcze ${Math.max(1, M.kontyngent(stan, z.s).do - stan.runda)} tur.</div>` : ''}
-        ${z.p === ja ? `<div class="oz-przyciski">${M.kontyngent(stan, z.s) || !M.opisKontyngentu(M.mozliwyKontyngent(stan, z.s), stan) ? '' : `<button class="maly" data-mapa="kontyngent:${z.s}">🪖 Kontyngent</button>`}<button class="maly" data-mapa="uwolnij:${z.s}">🕊 Uwolnij</button><button class="maly" data-mapa="panstwo:${S.stolica}">Pokaż państwo</button></div>` : ''}`,
+        ${z.p === ja ? `<div class="oz-przyciski">${M.kontyngent(stan, z.s) || !M.opisKontyngentu(M.mozliwyKontyngent(stan, z.s), stan) ? '' : `<button class="maly" data-mapa="kontyngent:${z.s}">🪖 Kontyngent</button>`}<button class="maly glowny" data-mapa="satelita:${z.s}">⛓ Rozkazy</button><button class="maly" data-mapa="uwolnij:${z.s}">🕊 Uwolnij</button><button class="maly" data-mapa="panstwo:${S.stolica}">Pokaż państwo</button></div>` : ''}`,
         { podtytul: 'patron: ' + nazwa(z.p), przesun: [-25, -24], z: 350 });
     }
     const mocarstwa = new Set((sc.grywalne || []).concat(Object.keys(stan.narody).filter(n => stan.narody[n].gracz === 'czlowiek')));

@@ -12,14 +12,21 @@
   const E = Z.ZASADY.ekspansja = {
     od: 2, naraz: 2, miejsc: 4,
     // placówka: moc korzyści i ceny (×10 mln $) kolejnych poziomów, czas budowy w turach
-    moc: [0, 0.6, 1, 1.5], koszt: [0, 14, 20, 34], tury: [0, 2, 2, 3], wzrost: 0.03,
-    wyprawa: { koszt: 9, tury: 2, wypadek: 0.18, zloze: 0.3, rabat: 0.5, odkrywca: 0.15 },
+    moc: [0, 0.6, 1, 1.5], koszt: [0, 10, 14, 24], tury: [0, 2, 2, 3], wzrost: 0.03,
+    zwrot: 7,   // po tylu turach działania ma się zwrócić placówka poziomu 2 razem z wyprawą; czego nie dają surowce i podatki, to dopłaca stały dochód (kor.kasa)
+    wyprawa: { koszt: 6, tury: 2, wypadek: 0.18, zloze: 0.3, rabat: 0.5, odkrywca: 0.15 },
     // akwen: prowadzący płaci mniej za dostawy morskie, inni trochę więcej; cło od każdego obcego mocarstwa na szlakach akwenu
     akwen: { taniej: 0.06, drozej: 0.03, clo: 0.005, cloMax: 0.04, front: 0.08, wplywy: 0.2, zwiad: 0.08, szlak: 0.12, bezludna: 0.5 },
     odkup: { mnoznik: 2.2, relacje: 5 },
     desant: { koszt: 9, paliwo: 2, obrona: [0, 0.8, 1.05, 1.4], straty: 0.35 },
     zadanie: { od: 4, koszt: 6, podbicie: 9, podbicia: 3, czas: 2, przerwa: 8, relacje: 8, wojna: 12, impas: 5, casus: 4, poparcie: 0.4 }
   };
+  // kor.kasa = stały dochód sektora (×10 mln $ na turę przy poziomie „baza”), rośnie razem z cenami placówek
+  for (const S of Object.values(Z.SEKTORY)) {
+    const kor = S.kor = S.kor || {}, wart = Object.entries(kor.sur || {}).reduce((a, [s, q]) => a + q * Z.SUROWCE[s].cena, 0) + 60 * ((kor.mod || {}).podatki || 0);
+    const koszt = ((S.tylkoWyprawa ? 0 : E.koszt[1] + E.koszt[2]) + (S.wyprawa ? E.wyprawa.koszt : 0)) * (S.koszt || 1), brak = Math.round((koszt / E.zwrot - wart) * 10) / 10;
+    if (brak > 0) kor.kasa = brak;
+  }
   const zle = blad => ({ ok: false, blad }), naz = (stan, n) => stan.narody[n].nazwa, czlowiek = N => N.gracz === 'czlowiek', raport = (N, t) => { if (czlowiek(N)) N.raport.push(t); };
   const tur = t => `${t} ${t === 1 ? 'turę' : t % 10 >= 2 && t % 10 <= 4 && (t < 10 || t > 20) ? 'tury' : 'tur'}`;
   // dostep(stan, n, id, S, co) → powód odmowy; ceny(stan, n, id, S, co) → mnożnik; moc(stan, n, id, S) → mnożnik korzyści; korzysci(stan, n, dodaj);
@@ -87,17 +94,24 @@
   Z.mocSektora = function (stan, n, id) { const S = Z.SEKTORY[id]; return Z.impas(stan, id) ? 0 : E.moc[Z.poziomPlacowki(stan, n, id)] * X.moc.reduce((a, f) => a * f(stan, n, id, S), 1); };
   // { mod: skutki w kraju, sur: surowce na turę, sek: [prowadzone sektory] }
   Z.korzysciEkspansji = function (stan, n) {
-    if (!stan.eks) return { mod: {}, sur: {}, sek: [] };
+    if (!stan.eks) return { mod: {}, sur: {}, sek: [], kasa: 0 };
     const p = pam(stan);
     if (!p.kor[n]) {
-      const w = p.kor[n] = { mod: {}, sur: {}, sek: [] }, dod = (o, k, v) => { o[k] = (o[k] || 0) + v; };
-      const dodaj = (kor, m = 1) => { for (const [k, v] of Object.entries(kor.mod || {})) dod(w.mod, k, v * m); for (const [s, q] of Object.entries(kor.sur || {})) dod(w.sur, s, q * m); };
+      const w = p.kor[n] = { mod: {}, sur: {}, sek: [], kasa: 0 }, dod = (o, k, v) => { o[k] = (o[k] || 0) + v; };
+      const dodaj = (kor, m = 1) => { for (const [k, v] of Object.entries(kor.mod || {})) dod(w.mod, k, v * m); for (const [s, q] of Object.entries(kor.sur || {})) dod(w.sur, s, q * m); w.kasa += (kor.kasa || 0) * m; };
       for (const id of spis(stan).l) if (Z.poziomPlacowki(stan, n, id) && Z.prowadzi(stan, id) === n) { w.sek.push(id); const m = Z.mocSektora(stan, n, id); if (m) dodaj(Z.SEKTORY[id].kor || {}, m); }
       for (const f of X.korzysci) f(stan, n, dodaj);
       for (const o of [w.mod, w.sur]) for (const k of Object.keys(o)) { o[k] = Math.round(o[k] * 10000) / 10000; if (!o[k]) delete o[k]; }
     }
     return p.kor[n];
   };
+  let licze = false;   // mnożnik cen sam pyta o podatki: przy tym zagnieżdżonym pytaniu dochód z ekspansji nie jest potrzebny
+  Z.dochodEkspansji = function (stan, n) {
+    if (licze || !stan.eks || !Z.mocarstwo(stan, n)) return 0;
+    const k = Z.korzysciEkspansji(stan, n).kasa; if (!k) return 0;
+    licze = true; try { return zaokr(k * Z.mnoznikCenBroni(stan, n)); } finally { licze = false; }
+  };
+  Z.haki.dochod.push(Z.dochodEkspansji);
   Z.haki.kraj.push((stan, n, dodaj) => { const k = Z.korzysciEkspansji(stan, n); if (Object.keys(k.mod).length) dodaj('ekspansja', {}, k.mod); });
   Z.haki.wydobycie.push((stan, n, w) => { if (stan.eks) for (const [s, q] of Object.entries(Z.korzysciEkspansji(stan, n).sur)) w[s] = zaokr((w[s] || 0) + q, 100); });
   // po każdej zmianie przeliczyć państwa, których dotyczyła

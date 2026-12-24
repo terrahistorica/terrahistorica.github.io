@@ -68,7 +68,7 @@
         ${W.pasek(k, true)}
         <div class="wp-udzialy">${W.udzialy(k)}</div>
         <div class="wp-stan"><span>Twoje wpływy <b class="zloty">${pr(moj)}</b></span><span title="${esc(stale.zrodla.map(x => `${x[0]} ${znak(x[1])}`).join(', '))}">Co turę <b class="${stale.ile > 0 ? 'zielony' : 'czerwony'}">${stale.ile ? znak(stale.ile) : moj > 0 && moj < R.progi.strefa ? znak(-R.zanik) : '0%'}</b></span>
-          ${licznik()}<span>Skarbiec <b>${kasa(narod(ja).skarb)}</b></span>${status(k)}</div>
+          ${licznik()}<span>Skarbiec <b>${kasa(narod(ja).skarb)}</b></span>${status(k)}${M.jestPatronem(s, ja, k) ? '<button class="maly glowny" data-rozkazy>⛓ Rozkazy</button>' : ''}</div>
         ${W.sekcje.filter(x => x.przed).map(x => x.html(k)).join('')}
         <div class="wp-skala"><span class="wyciszony">Program</span>${[1, 2, 3].map(x => `<button class="maly ${skala === x ? 'glowny' : ''}" data-skala="${x}">${R.skala.nazwy[x]} <small>×${M.liczba(R.skala.zysk[x], 1)}</small></button>`).join('')}
           ${WP.rywale && WP.rywale(s, ja, k).length ? `<label class="wp-pole">Rywal <select data-rywal>${WP.rywale(s, ja, k).map(r => `<option value="${r}" ${W.rywal[k] === r ? 'selected' : ''}>${esc(narod(r).nazwa)}</option>`).join('')}</select></label>` : ''}</div>
@@ -78,6 +78,7 @@
         <div class="stopka"><button data-wp-lista>← Wszystkie kraje</button><button data-na-mape="${k}">${ikona('mapa')} Na mapie</button><button data-zamknij>Zamknij</button></div>`, { klasa: 'szerokie wp-okno' });
       o.dataset.wpKraj = k;
       W.obsluz(o, () => W.kraj(k));
+      const roz = o.querySelector('[data-rozkazy]'); if (roz) roz.onclick = () => W.satelita(k);
       o.querySelectorAll('[data-skala]').forEach(b => b.onclick = () => { skala = +b.dataset.skala; W.kraj(k); });
       if (o.querySelector('[data-rywal]')) o.querySelector('[data-rywal]').onchange = e => { W.rywal[k] = e.target.value; W.kraj(k); };
       o.querySelector('[data-wp-lista]').onclick = () => W.lista();

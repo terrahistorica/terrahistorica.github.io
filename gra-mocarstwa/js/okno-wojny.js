@@ -9,7 +9,7 @@
   const akcja = (a, tresc, blad, klasa = '') => `<button class="maly ${klasa}" data-wp='${json(a)}' ${blad ? 'disabled' : ''} title="${esc(blad || '')}">${tresc}</button>`;
   const powod = b => (b ? `<small class="wp-powod">${esc(b)}</small>` : ''), kl = v => (v > 0 ? 'zielony' : v < 0 ? 'czerwony' : '');
   const pasek = (v, klasa) => `<span class="kr-slup"><span class="${klasa}" style="width:${Math.max(1, Math.min(100, v))}%"></span></span>`, gwiazdki = p => `<span class="zloty" title="poziom ${p}">${'★'.repeat(p)}<span class="wyciszony">${'☆'.repeat(3 - p)}</span></span>`;
-  const premia = g => { const G = M.GENERALOWIE[g.s], v = M.premiaGenerala(g); return `+${Math.round(G.pkt ? v : v * 100)}%`; };
+  const premia = g => { const G = M.GENERALOWIE[g.s], v = M.premiaGenerala(g); return G.sztuki ? `+${M.liczba(v, 1)} pkt` : `+${Math.round(G.pkt ? v : v * 100)}%`; };
   const odpowiedz = (typ, cel) => { const s = UI.stan; if (narod(cel).gracz !== 'ai' || !window.MocarstwaAI) return '<span class="wyciszony">odpowie w swojej turze</span>'; const o = window.MocarstwaAI.ocenPropozycje(s, { typ, od: UI.ja, do: cel }); return o === true || (o && o.zgoda) ? '<span class="zielony">zgodzi się</span>' : `<span class="czerwony">odmówi${o && o.powod ? ` – ${esc(o.powod)}` : ''}</span>`; };
   const czeka = (typ, cel) => UI.stan.propozycje.some(p => p.od === UI.ja && p.do === cel && p.typ === typ);
   const zak = WO.zakladkiDowodztwa = [];

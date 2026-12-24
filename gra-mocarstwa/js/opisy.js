@@ -98,16 +98,16 @@
       + s('Na końcu tury wszystkich państw', w('Fronty', 'przesuwają się same w stronę silniejszego'), w('Wydarzenia', 'możliwe katastrofy i dobre wydarzenia'))
       + s('Raport tury', p('Otwiera się sam na początku tury. Wrócisz do niego przyciskiem <b>„Raport tury”</b> w prawym dolnym rogu. Na dole raportu jest też historia wcześniejszych wydarzeń.')) };
     T.karty = { g: 'Podstawy', i: '🎴', t: 'Karty i żetony przed grą', h: () => {
-      const Z = R.zetony, K = R.karty, dz = Z.dzial;
+      const Z = R.zetony, K = R.karty;
       return s('Wybierasz jedno z dwojga', w('Karta', 'jedna z pięciu zakrytych: 2 mają same plusy, 3 są mieszane'), w('Żetony', `gra losuje ${Z.bonusy} bonusów, a ty rozdzielasz na nie ${Z.ile} żetonów`))
         + s('Karta „same plusy”', p('Bez żadnych minusów. Też może mieć dodatki:'), K.dodatkiPlusy.map((x, i) => w(i ? `${i} ${i === 1 ? 'dodatek' : 'dodatki'}` : 'bez dodatków', pr(x))).join(''))
         + s('Karta mieszana', p(`Ma większe plusy, małe minusy (najwyżej −${K.strata}) i najwyżej ${K.afery} aferę oraz ${K.afery} obcą siatkę. Może mieć do 3 dodatków:`),
           K.dodatki.map((x, i) => w(i ? `${i} ${i === 1 ? 'dodatek' : 'dodatki'}` : 'bez dodatków', pr(x))).join(''),
           tab(['Dodatek', 'Co daje'], Object.values(M.DODATKI_KART).map(D => [`${D.ikona} <b>${esc(D.nazwa)}</b>`, esc(D.opis)])))
-        + s('Żetony krok po kroku', w('1. Zestaw', `${Z.bonusy} różnych bonusów z jednej puli: działy państwa i bonusy specjalne razem`), w('2. Inny zestaw', `kosztuje ${Z.przelosowanie} żetonów`), w('3. Stawki', `rozdzielasz ${Z.ile} żetonów – im więcej na bonus, tym większa szansa na duży plus`), w('4. Losowanie', 'każdy bonus losuje się osobno; przy małej stawce może wypaść minus'))
+        + s('Żetony krok po kroku', w('1. Zestaw', `${Z.bonusy} różnych bonusów z jednej puli: działy państwa i bonusy specjalne razem`), w('2. Inny zestaw', `kosztuje ${Z.przelosowanie} żetonów`), w('3. Stawki', `rozdzielasz ${Z.ile} żetonów – im więcej na bonus, tym większa szansa na duży plus`), w('4. Losowanie', 'każdy bonus losuje się osobno; najgorszy wynik to mały plus'), w('Niewydane żetony', `${kasa(Z.kasa)} za każdy`))
         + s('Szanse według stawki', tab(['Stawka', ...Z.nazwy], [0, 10, 20, 40, 60, 100].map(x => [`<b>${x}</b>`, ...M.szanseZetonow(x).map(y => pr(y))])))
-        + s('Ile daje wynik w dziale państwa', tab(['', ...Z.nazwy], [['Kroki', ...dz.map(x => (x > 0 ? '+' + x : x))]]),
-          p(`Jeden krok to na przykład 50 tys. żołnierzy, 100 agentów, ${krok('technologia')} tys. naukowców, 5% poparcia albo ${R.gospodarka.firmyZaKrok} firmy.`))
+        + s('Ile daje wynik w dziale państwa', tab(['Dział (kroki)', ...Z.nazwy], Object.entries(Z.dzial).map(([k, v]) => [esc(M.DZIALY[k].nazwa), ...v.map(x => '+' + x)])),
+          p(`Jeden krok to na przykład 50 tys. żołnierzy, 100 agentów, ${krok('technologia')} tys. naukowców, 5% poparcia albo ${R.gospodarka.firmyZaKrok} firma.`))
         + s('Bonusy specjalne', p('Działają przez całą grę. Dostaniesz je z żetonów, a słabsze wersje kilku z nich także jako dodatek do karty.'),
           tab(['Bonus', 'Co robi', ...Z.nazwy], Object.values(M.PREMIE).filter(P => P.wartosci).map(P => [`${P.ikona} <b>${esc(P.nazwa)}</b>`, esc(P.opis), ...P.wartosci.map(v => (v ? `${v > 0 ? '+' : '−'}${pr(Math.abs(v))}` : '–'))])));
     } };
@@ -152,6 +152,7 @@
     T.dzwiek = { g: 'Podstawy', i: '🔊', t: 'Dźwięk i ruch na mapie', h: () =>
       s('Dźwięk', p('Głośność dźwięków i muzyki ustawisz w menu → „Dźwięk i ruch”. Klawisz V włącza i wyłącza dźwięk. Muzyka zmienia się, gdy twoje państwo jest w wojnie.'))
       + s('Ruch na mapie', w('Statki', 'pływają po otwartych szlakach, zablokowany szlak jest pusty') + w('Kolorowe kropki', 'towar z twoich kontraktów, kolor to surowiec') + w('Pociągi', 'jeżdżą między twoimi miastami, gdy masz kolej') + w('Samoloty i wybuchy', 'miejsca trwających wojen') + p('Ruch to tylko obraz, nie zmienia wyników gry. Wyłącz go, gdy komputer działa wolno.')) };
+    T.czas = { g: 'Podstawy', i: '⏱', t: 'Licznik czasu', h: () => s('Jak liczy', p('Zegar na górnym pasku pokazuje czas całej partii i czas tej tury. Łączny czas zobaczysz też na końcu partii.'), w('Kiedy staje', 'po 10 sekundach bez ruchu myszki, klawiszy i dotyku oraz gdy karta jest schowana'), w('Zapis', 'razem z grą')) };
     T.zapis = { g: 'Podstawy', i: '💾', t: 'Zapis gry', h: () => s('Jak to działa', p('Gra zapisuje się sama po każdej turze w tej przeglądarce. Do tego możesz mieć 12 własnych zapisów: Menu → Zapisy gry. Plik zapisu to kopia zapasowa. Możesz nim też przenieść grę na inny komputer.')) };
     T.wydarzenia = { g: 'Podstawy', i: '🌍', t: 'Katastrofy i dobre wydarzenia', h: () =>
       s('Kryzysy światowe', p(`Od 3. tury jest ${pr(R.katastrofy.globalna)} szansy na turę. Naraz trwa jeden kryzys – kliknij jego pasek u góry, aby zobaczyć szczegóły.`), tab(['Kryzys', 'Skutek', 'Trwa'], Object.values(M.KATASTROFY.globalne).map(K => [`<b>${esc(K.nazwa)}</b>`, esc(K.opis), tur(K.tury)])))
@@ -174,7 +175,7 @@
     T.ustawy = { g: 'Twój kraj', i: '📜', t: 'Ustawy i ministrowie', h: () =>
       s('Zasady', w('Ustaw naraz', Kr.ustawy.max), w('Zmiany', 'jedna na turę'), w('Uchylenie', `najwcześniej po ${tur(Kr.ustawy.min).replace('tury', 'turach').replace(/tur$/, 'turach')}`))
       + s('Ustawy', Object.values(M.USTAWY).map(U => w(`${U.ikona} ${U.nazwa}`, oba(U))).join(''))
-      + s('Ministrowie', p(`Cztery stanowiska. Co ${Kr.ministrowie.co} tur zmieniają się kandydaci. Każdy ma zawód, a czasem też wadę albo zaletę.`), Object.values(M.RESORTY).map(X => w(`${X.ikona} ${X.nazwa}`, Object.values(X.zawody).map(z => `${z.nazwa.toLowerCase()}: ${sk(z.mod)}`).join('<br>'))).join('')) };
+      + s('Ministrowie', p(`${Object.keys(M.RESORTY).length} stanowisk. Co ${Kr.ministrowie.co} tur zmieniają się kandydaci. Każdy ma zawód, a czasem też wadę albo zaletę.`), Object.values(M.RESORTY).map(X => w(`${X.ikona} ${X.nazwa}`, Object.values(X.zawody).map(z => `${z.nazwa.toLowerCase()}: ${sk(z.mod)}`).join('<br>'))).join('')) };
     T.budzet = { g: 'Twój kraj', i: '🧾', t: 'Podatki i budżet', h: () =>
       s('Zasady', w('Zmiana', `każda pozycja raz na ${tur(Kr.co)}`))
       + s('Podatki', w('Niskie', oba(Kr.podatki[0])), w('Wysokie', oba(Kr.podatki[2])))
@@ -266,7 +267,7 @@
     const Ek = R.ekspansja, jestEks = () => !UI.stan || !!UI.stan.eks;
     T.ekspansja = { g: 'Ekspansja', i: '🧭', t: 'Ekspansja: wyprawy i placówki', gdy: jestEks, h: () =>
       s('O co chodzi', p('Świat poza lądem też jest do wzięcia. Każdy obszar dzieli się na sektory. W sektorze stawiasz placówkę i rozwijasz ją w trzech krokach.'), p('Korzyści zbiera tylko ten, kto ma w sektorze najwyższy poziom. Przy równych poziomach prowadzi ten, kto osiągnął go wcześniej.'))
-      + s('Placówki', tab(['Poziom', 'Cena podstawowa', 'Budowa', 'Korzyści'], [1, 2, 3].map(i => [`<b>${i}</b>`, kasa(Ek.koszt[i]), tur(Ek.tury[i]), pr(Ek.moc[i])])), w('Każda twoja placówka', `następne prace droższe o ${pr(Ek.wzrost)}`), w('W jednym sektorze', `najwyżej ${Ek.miejsc} mocarstwa, na wyspie jedno`))
+      + s('Placówki', tab(['Poziom', 'Cena podstawowa', 'Budowa', 'Korzyści'], [1, 2, 3].map(i => [`<b>${i}</b>`, kasa(Ek.koszt[i]), tur(Ek.tury[i]), pr(Ek.moc[i])])), w('Zwrot kosztów', `placówka poziomu 2 zwraca się po około ${tur(Ek.zwrot).replace(/tury?$/, 'turach')} działania albo szybciej`), w('Każda twoja placówka', `następne prace droższe o ${pr(Ek.wzrost)}`), w('W jednym sektorze', `najwyżej ${Ek.miejsc} mocarstwa, na wyspie jedno`))
       + s('Wyprawy', p('Dalekie sektory trzeba najpierw zbadać.'), w('Cena i czas', `${kasa(Ek.wyprawa.koszt)}, ${tur(Ek.wyprawa.tury)}`), w('Ryzyko, że zaginie', `zwykle ${pr(Ek.wyprawa.wypadek)}`), w('Dogodne miejsce', `${pr(Ek.wyprawa.zloze)} szans: pierwsza placówka o ${pr(Ek.wyprawa.rabat)} taniej`), w('Pierwszy odkrywca', `buduje tu zawsze o ${pr(Ek.wyprawa.odkrywca)} taniej`))
       + s('Ile działań naraz', w('Na początku', Ek.naraz), w('Trzecie', `technologia „${UI.stan ? esc(M.techEkspansji(UI.stan).nazwa) : 'Głębokie odwierty'}” albo stacja badawcza poziomu 2`))
       + s('Gdy państwo upada', p('Bazy na wyspach przejmuje zwycięzca. Pozostałe placówki znikają.')) };
@@ -374,7 +375,7 @@
     // ---------------------------------------------------------------- Surowce
     T.kontrakty = { g: 'Surowce', i: '📦', t: 'Kontrakty surowcowe', h: () => {
       const K = R.kontrakty;
-      return s('Jak działają', p('Wybierasz dostawcę, ilość na turę i czas. Cena jest stała przez cały kontrakt. Pierwsza dostawa wyrusza od razu, każda dociera turę później. Podaż dostawcy jest wspólna – kto pierwszy podpisze, ten ma.'))
+      return s('Jak działają', p('Wybierasz dostawcę, ilość na turę i czas. Cena jest stała przez cały kontrakt. Pierwsza dostawa wyrusza od razu, każda dociera turę później. Podaż dostawcy jest wspólna – kto pierwszy podpisze, ten ma.'), w('Komputer nie wykupi wszystkiego', `${pr(K.komputer.wolne)} podaży zostaje dla graczy, a jeden komputer bierze najwyżej ${pr(K.komputer.udzial)}`), w('Mocarstwo jako dostawca', `sprzedaje za ${pr(K.mocarstwo.min)}–${pr(K.mocarstwo.max)} ceny świata`))
         + s('Rabat za długość', Object.entries(K.czas).map(([t, m]) => w(`${t} tur`, m < 1 ? `<span class="zielony">−${pr(1 - m)}</span>` : 'zwykła cena')).join(''))
         + s('Co zmienia cenę', w('Losowe wahania co turę', `±${pr(K.wahania)} u każdego dostawcy`), w(`Relacje ${K.przyjazne} i więcej`, `−${pr(K.rabatPrzyjazny)}`), w(`Relacje poniżej ${K.chlodne}`, `+${pr(K.doplataChlodna)}`), w(`Relacje poniżej ${K.minRelacje}`, 'dostawca odmawia'), w('Umowa handlowa', `−${pr(K.rabatUmowy)}`), w('Sojusz', `−${pr(R.sojusz.kontrakty)}`), w('Twoja ambasada / konsulat u dostawcy', `−${pr(R.placowki.ambasada.rabat)} / −${pr(R.placowki.konsulat.rabat)}`), w('Jego ambasada / konsulat u ciebie', `−${pr(R.placowki.ambasada.rabat)} / −${pr(R.placowki.konsulat.rabat)}`), w('Twoje ubogie złoże', `−${pr(R.zloza.importUbogie)}`), w('Twój satelita', `−${pr(K.rabatSatelity)}`))
         + s(`Cło ${pr(K.clo)}`, p('Płacisz je do każdej dostawy między państwami. Gdy towar jedzie lądem przez inne kraje, one dzielą się tym cłem. Gdy ty leżysz na trasie, cło trafia do ciebie.'))
@@ -388,7 +389,7 @@
         + s('Czego się nie da', p('Nie kupisz przemytu od drugiego gracza, od wroga w czasie wojny ani od państwa, które zakazało sprzedaży tobie.'));
     } };
     T.eksport = { g: 'Surowce', i: '🚢', t: 'Eksport surowców', h: () =>
-      s('Jak sprzedawać', p(`Ustaw, ile surowca na turę wystawiasz (najwyżej ${M.ilosc('wegiel', R.kontrakty.eksportMax)} albo ${M.ilosc('uran', R.kontrakty.eksportMax)}) i komu nie sprzedajesz. Kupcy sami podpisują kontrakty, a ty dostajesz całą zapłatę.`))
+      s('Jak sprzedawać', p(`Ustaw, ile surowca na turę wystawiasz (najwyżej ${M.ilosc('wegiel', R.kontrakty.eksportMax)} albo ${M.ilosc('uran', R.kontrakty.eksportMax)}) i komu nie sprzedajesz. Kupcy sami podpisują kontrakty, a ty dostajesz całą zapłatę. Kontrakt daje ${pr(R.kontrakty.mocarstwo.min)}–${pr(R.kontrakty.mocarstwo.max)} ceny, sprzedaż od ręki w Sklepie tylko ${pr(R.sprzedaz)}.`), w('Mniejsze kraje', `same kupują część wystawionego towaru, za ${pr(R.kontrakty.krajowy.odMocarstw)} ceny`))
       + s('Dobrze wiedzieć', w('Towar', 'idzie z twoich magazynów'), w('Dwa razy brak towaru', 'kontrakt wygasa, relacje spadają'), w('Wstrzymanie dostaw', `kupiec nie płaci, relacje −${R.wstrzymanie.relacje}`), w('Zerwanie', `kara: wartość ${R.kontrakty.kara} dostaw, relacje −${R.kontrakty.relacjeZerwania}`))
       + s('Tabela zysków', p('Zysk to przychód z eksportu minus koszt tego samego surowca, który dokupujesz w swoich kontraktach. „Zwykła sprzedaż” pokazuje, ile dałby ten towar sprzedany od ręki w Sklepie.')) };
     T.rynek = { g: 'Surowce', i: '💱', t: 'Sprzedaż surowców', h: () => {
@@ -474,7 +475,9 @@
     } };
     T.satelity = { g: 'Dyplomacja', i: '⛓️', t: 'Państwa satelickie', h: () => {
       const S = R.satelita, K = R.kontyngent, N = R.niezaleznosc;
-      return s('Zasady', w('Jak powstaje', 'zapis w traktacie pokojowym'), w('Satelita', `oddaje ${pr(S.trybut)} podatków, nie zawiera sojuszy, nie wypowiada wojen`), w('Patron', `+${S.potega} potęgi za każdego`), w('Koniec', 'bunt (wojna z patronem), uwolnienie, wykup albo przewrót'))
+      return s('Zasady', w('Jak powstaje', 'zapis w traktacie pokojowym albo twój wybór po wygranej wojnie'), w('Satelita', `na początku oddaje ${pr(S.trybut)} podatków, nie zawiera sojuszy, nie wypowiada wojen`), w('Patron', `+${S.potega} potęgi za każdego`), w('Koniec', 'bunt (wojna z patronem), powstanie, uwolnienie, wykup albo przewrót'))
+        + s('⛓ Rozkazy patrona', p('Przycisk „Rozkazy” w Dyplomacji albo w panelu kraju.'), w('Podatki i surowce', `suwaki od 0 do 100%, co ${R.zaleznosc.krok}%`), w('Izolacja', 'kraj handluje i rozmawia tylko z tobą, nie może wykupić niezależności'), w('Zniszcz opozycję', `opór ${R.zaleznosc.opozycja.opor}, raz na ${R.zaleznosc.opozycja.co} tury`), w('Dyktatura', `opór rośnie wolniej (×${l(R.zaleznosc.opor.dlawi)}), a wpływy zdobywasz łatwiej; kraj nie może wykupić niezależności`), w('Oddaj wojsko', `bierzesz ${pr(R.zaleznosc.wojsko.sprzet)} jego sprzętu, opór +${R.zaleznosc.wojsko.opor}`))
+        + s('Co za to grozi', w('Opór', `od ${R.zaleznosc.powstanie.od} grozi powstanie, im wyżej, tym większa szansa`), w('Gniew świata', 'za duży wyzysk, izolację i dyktaturę psują się relacje; skłócone mocarstwa mogą nałożyć sankcje'), w('Bieda', `kraj wyzyskiwany ponad ${pr(R.zaleznosc.bieda.od)} biednieje i z czasem daje mniej (do −${pr(R.zaleznosc.bieda.max)})`), w('Bez oporu', `podatki do ${pr(R.zaleznosc.bezOporu)}`))
         + s('🪖 Kontyngent', p(`Patron i satelita mogą się poprosić o ${Math.round(K.kroki * krok('wojsko'))} tys. żołnierzy i ${pr(K.sprzet)} sprzętu na ${K.tury} tur, a także o pieniądze i surowiec. Relacje −${K.relacje}.`))
         + s('🕊 Wykup niezależności', p(`Satelita oddaje patronowi na stałe ${pr(N.wykup)} firm i fabryk.`));
     } };
@@ -494,7 +497,7 @@
     const wagi = f => Object.entries(R.front[f]).sort((a, b) => b[1] - a[1]).map(([k, x]) => `${M.RODZAJE_WOJSK[k].nazwa.toLowerCase()} ×${l(x, 2)}`).join(', ');
     T.wojna = { g: 'Wojna', i: '⚔️', t: 'Wojna i front', h: () => {
       const P = R.pozycyjna;
-      return s('Front', w('Skala', 'od −100 do +100; na końcu tury przesuwa się sam w stronę silniejszego'), w('+100 przy wspólnej granicy', 'zdobywasz terytorium, front wraca do 0'), w('+100 bez wspólnej granicy', `wróg kapituluje: oddaje ${pr(R.wojna.kontrybucja)} skarbca i zostaje satelitą`), w('Okupacja', 'front +40 to 40% spornej ziemi; budynki za linią frontu pracują dla okupanta'))
+      return s('Front', w('Skala', 'od −100 do +100; na końcu tury przesuwa się sam w stronę silniejszego'), w('+100 przy wspólnej granicy', 'zdobywasz terytorium, front wraca do 0'), w('Miasta na tej ziemi', 'dopóki się bronią, front stoi na 99 – zdobądź je szturmem'), w('+100 bez wspólnej granicy albo o ostatnie terytorium', `wróg kapituluje i oddaje ${pr(R.wojna.kontrybucja)} skarbca, a ty wybierasz: wcielasz kraj albo robisz z niego satelitę`), w('Okupacja', 'front +40 to 40% spornej ziemi; budynki za linią frontu pracują dla okupanta'))
         + s('Co liczy się do siły', w('Front lądowy', wagi('lad')), w('Front morski', wagi('morze')), w('Obrońca', `+${pr(R.wojna.obronca - 1)}`), w('Technologia wojska', `+${pr(R.zbrojenia.technologia)} za poziom`), w('Sojusznicy w tej samej wojnie', `${pr(R.wojna.sojusznik)} ich siły`), w('Sojusznicy pomagający bez wojny', `${pr(R.pomocSojusznika.sila)} ich siły`), w('Wyszkolenie i doświadczenie', `do +${pr(R.dowodzenie.wyszkolenie.max)} i do +${pr(R.dowodzenie.doswiadczenie.max)}`), w('Brak surowców dla wojska', 'połowa siły'), w('Sprzęt mocny / słaby przeciw', 'liczy się to, co ma wróg'))
         + s('Postawa (raz na turę)', w('Natarcie', `+${pr(P.natarcie - 1)} siły, co turę giną ${Math.round(P.straty * krok('wojsko'))} tys. żołnierzy`), w('Równowaga', 'bez zmian'), w('Obrona', `+${pr(P.obrona - 1)} siły, ale nie idziesz naprzód`), w('Wyczerpanie', `im głębiej na terenie wroga, tym słabsze natarcie (do −${pr(P.wyczerpanie)})`))
         + s('Działania wojenne', p('Każde raz na turę przeciw jednemu wrogowi.'), tab(['Działanie', 'Co robi'], Object.values(M.ATAKI).map(A => [`${A.ikona} <b>${esc(A.nazwa)}</b>`, esc(A.opis)])))
@@ -517,7 +520,7 @@
     T.generalowie = { g: 'Wojna', i: '🎖️', t: 'Generałowie', h: () => {
       const G = Do.generalowie;
       return s('Zasady', w('Naraz', `najwyżej ${G.max}, na jednym froncie ${G.naWojne}`), w('Kandydaci', `${G.kandydaci} nowych co ${tur(G.co)}`), w('Awans', `po ${G.prog[1]} i ${G.prog[2]} turach walki; premia ×${l(G.mnoznik[2])} i ×${l(G.mnoznik[3])}`), w('Rana', `${pr(G.rana)} szansy na turę walki; przerwa ${tur(G.ranny)}`))
-        + s('Specjalności', tab(['Generał', 'Poziom 1', 'Na co działa'], Object.entries(M.GENERALOWIE).map(([id, x]) => [`${window.GraMapa.znak('generalowie', id, 22)} <b>${esc(x.nazwa)}</b>`, `+${x.pkt ? x.v + '%' : pr(x.v)}`, esc(x.opis)])));
+        + s('Specjalności', tab(['Generał', 'Poziom 1', 'Na co działa'], Object.entries(M.GENERALOWIE).map(([id, x]) => [`${window.GraMapa.znak('generalowie', id, 22)} <b>${esc(x.nazwa)}</b>`, `+${x.sztuki ? x.v + ' pkt' : x.pkt ? x.v + '%' : pr(x.v)}`, esc(x.opis)])));
     } };
     T.okupacja = { g: 'Wojna', i: '⛓️', t: 'Okupacja i partyzanci', h: () => {
       const O = Do.okupacja;

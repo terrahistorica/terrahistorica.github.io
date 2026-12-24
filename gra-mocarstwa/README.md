@@ -3,6 +3,18 @@
 Turowa gra o potęgę na mapie świata: działy państwa, surowce, sklep, wywiad i dyplomacja. Jedna tura = jeden kwartał.
 
 
+## Paczka 24.12.2026
+Gdy starsza sekcja mówi co innego, obowiązuje ta. Testy: część „6b” w `narzedzia/testy.js`.
+- **Satelita na rozkaz** (`js/satelity.js`, okno `js/okno-satelity.js`, liczby `ZASADY.zaleznosc`): podatki i każdy surowiec 0–100%, izolacja, dyktatura, zniszczenie opozycji, oddanie wojska. Koszt: opór (powstanie od 70), gniew świata, sankcje, biednienie kraju. Pod dyktaturą albo izolacją satelita nie wykupi niezależności. Rozkazy są w `stan.satelity[].u`.
+- **Wybór po wojnie:** gdy wróg kapituluje (bez wspólnej granicy albo przy ostatnim terytorium), człowiek wybiera w oknie: wcielić kraj czy zostawić satelitą (`stan.poZw`, 2 tury na decyzję). Okno wojny mówi, dlaczego front stoi (bronione miasta albo głowice).
+- **Rynek:** podaż ×1,35, komputer zostawia innym 30% podaży i sam bierze najwyżej 40% (`Z.wolneDla`). Mocarstwo sprzedaje za 80–110% ceny świata, mniejsze kraje kupują część wystawionego towaru, sprzedaż od ręki daje 48% (złoto 70%).
+- **Bonusy:** żetony mają 4 wyniki, wszystkie na plus, a niewydane zamieniają się na pieniądze; 1 krok gospodarki = 1 firma; słabsze działy i premie wzmocnione.
+- **Ustawy, ministrowie, generałowie:** 30 ustaw (naraz 5), 6 resortów po 6 zawodów, 14 specjalności generałów (naraz 5, na jednym froncie 3). Strateg, opiekun żołnierzy, szkoleniowiec i namiestnik działają też ze sztabu (`Z.zeSztabu`).
+- **Licznik czasu** (`js/okno-czasu.js`): `stan.czas = { a, t, r }` – cała partia i bieżąca tura; staje po 10 s bez ruchu i w ukrytej karcie.
+- **Ekspansja:** ceny o około 30% niższe; `kor.kasa` = stały dochód sektora, liczony tak, żeby placówka poziomu 2 zwróciła się po `ZASADY.ekspansja.zwrot` turach działania.
+- **Limity:** huty i rafinerie po 8 (każda następna droższa), kopalnie za granicą 8 (ubogie kraje 10), najwyżej 3 w jednym kraju.
+- **Okna:** to samo okno po kliknięciu nie wraca na górę; port i stocznia wojenna stają same, bez wybierania miejsca.
+
 ## Rozwój całej gry (23.12.2026)
 Pomysły, decyzje i podział na 8 partii: `POMYSLY-ROZWOJ.md`. Gdy starsza sekcja mówi co innego, obowiązuje ta. Testy: części od „5r” w `narzedzia/testy.js`.
 - **Partia 1 – start i wygoda** (`js/start.js`, okna `js/okno-wygody.js`): poziomy trudności Łatwy / Średni / Trudny (`ZASADY.poziomy`: ceny, skarb i poparcie na start, katastrofy, kryzysy, ochrona 12 / 8 / 4 tur, spryt rywali) osobno od zachowania rywali (`ZASADY.trudnosc`); samouczek z 10 krokami połączony z trybem prostym (`Z.SAMOUCZEK`, `ZASADY.prosty`); stały panel „Doradca” (`Z.PORADY.push(…)` dodaje podpowiedź); cofanie ruchów bez losowania; kilka zapisów w przeglądarce (IndexedDB); lista spraw przed końcem tury; automaty (kontrakty i zapasy); rozbudowa hurtem; skróty klawiszowe; porównanie państw; prognoza na 5 tur. Wszystkie drogi do zwycięstwa są zawsze włączone.
@@ -268,6 +280,8 @@ Scenariusze 1914, 1936, 1945, 1962 i 2026 dają mapę i epokę. Każde państwo 
 | `js/ekspansja-antarktyda.js`, `scenariusze/antarktyda.js` | stacje badawcze, traktat antarktyczny, kształt lądu |
 | `js/ekspansja-lad.js` | tamy, elektrownie na pustyniach, cyberprzestrzeń, droga „Odkrywca” |
 | `js/ekspansja-polnoc.js`, `scenariusze/grenlandia.js` | wyprawy polarne, Arktyka, Grenlandia jako osobny kraj |
+| `js/satelity.js`, `js/okno-satelity.js` | rozkazy dla satelity i wybór po wygranej wojnie |
+| `js/okno-czasu.js` | licznik czasu gry |
 | `js/okno-ekspansji.js`, `js/okno-ekspansji-obszary.js`, `js/mapa-ekspansja.js` | okno „Ekspansja” i sektory na mapie |
 | `js/epoki.js` | **wydarzenia z datami, nazwy sprzętu i technologie dla 1914, 1945, 1962 i historycznego 1936** |
 | `mapy/*.geojson` | uproszczone granice terytoriów |

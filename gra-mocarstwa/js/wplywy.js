@@ -193,7 +193,8 @@
     if (nowi.length) K.u = teraz.length > 1 ? Object.fromEntries(teraz.map(p => [p, zaokr(100 / teraz.length, 100)])) : { [teraz[0]]: 100 };   // satelita po wojnie
     K.sat = teraz;
     const min = teraz.length > 1 ? R.progi.strefa / 2 : R.progi.strefa;
-    for (const p of teraz) if ((K.u[p] || 0) < min) {
+    // dyktatura patrona: wystarczy mu połowa zwykłych wpływów (js/satelity.js)
+    for (const p of teraz) if ((K.u[p] || 0) < min * (Z.nakazy && Z.nakazy(stan, p, k).dykt ? Z.ZASADY.zaleznosc.dyktaturaWplywy : 1)) {
       stan.satelity = stan.satelity.filter(x => !(x.s === k && x.p === p));
       K.sat = K.sat.filter(x => x !== p);
       wpis(stan, `🕊 ${stan.narody[k].nazwa} nie jest już państwem satelickim: ${stan.narody[p].nazwa} ma tam za mało wpływów.`, 'wazne', [p, k]);

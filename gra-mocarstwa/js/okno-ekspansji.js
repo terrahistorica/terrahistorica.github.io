@@ -16,7 +16,7 @@
   X.kropki = kropki;
   // co daje sektor: lista zielonych plakietek przy podanej mocy
   X.korzysc = (kor, m = 1) => { const mod = {}; for (const [k, v] of Object.entries((kor || {}).mod || {})) mod[k] = v * m;
-    return M.opisSkutkow(mod).map(x => `<span class="${x.dobry ? 'dobry' : 'zly'}">${esc(x.t)}</span>`).join('') + Object.entries((kor || {}).sur || {}).map(([s, q]) => `<span class="dobry">${esc(M.SUROWCE[s].nazwa.toLowerCase())} +${M.ilosc(s, q * m)}</span>`).join(''); };
+    return M.opisSkutkow(mod).map(x => `<span class="${x.dobry ? 'dobry' : 'zly'}">${esc(x.t)}</span>`).join('') + Object.entries((kor || {}).sur || {}).map(([s, q]) => `<span class="dobry">${esc(M.SUROWCE[s].nazwa.toLowerCase())} +${M.ilosc(s, q * m)}</span>`).join('') + ((kor || {}).kasa ? `<span class="dobry">dochód +${kasa(Math.round(kor.kasa * m * M.mnoznikCenBroni(UI.stan, UI.ja) * 10) / 10)} na turę</span>` : ''); };
   X.znak = (id, px = 24) => { const z = M.znakSektora(id); return GM.symbol(z[0], z[1], px); };
 
   function karta(id) {
@@ -57,7 +57,7 @@
     const s = UI.stan, ja = UI.ja, k = M.korzysciEkspansji(s, ja), l = M.placowkiEkspansji(s, ja), ak = M.akwenyNarodu(s, ja), clo = M.cloAkwenow(s, ja), T = M.techEkspansji(s);
     const rank = M.scen(s).grywalne.filter(n => narod(n).zyje).map(n => ({ n, ile: M.placowkiEkspansji(s, n).length, pr: M.korzysciEkspansji(s, n).sek.length })).sort((a, b) => b.pr - a.pr || b.ile - a.ile).slice(0, 6);
     return `<div class="wp-cechy"><span>Placówki <b>${l.length}</b></span><span>Prowadzisz w <b>${k.sek.length}</b> sektorach</span><span>Akweny <b>${ak.length}</b></span>${clo ? `<span>Cło: podatki <b class="zielony">+${proc(clo)}</b></span>` : ''}</div>
-      ${Object.keys(k.mod).length || Object.keys(k.sur).length ? `<h3 class="sekcja">Co z tego masz</h3><span class="kr-skutki">${X.korzysc(k)}</span>` : ''}
+      ${Object.keys(k.mod).length || Object.keys(k.sur).length || k.kasa ? `<h3 class="sekcja">Co z tego masz</h3><span class="kr-skutki">${X.korzysc(k)}</span>` : ''}
       ${X.przeglad.map(f => f()).join('')}
       <h3 class="sekcja">Obszary</h3><div class="kr-karty">${M.obszary(s).map(o => { const O = M.OBSZARY[o], w = M.sektory(s, o), moje = w.filter(id => M.poziomPlacowki(s, ja, id)).length, pr = w.filter(id => M.prowadzi(s, id) === ja).length, wolne = w.filter(id => !M.placowkiSektora(s, id).length).length;
         return `<button class="kr-karta ek-obszar" data-obszar="${o}"><b>${O.ikona} ${esc(O.nazwa)}</b><span>Twoje placówki <b class="${moje ? 'zloty' : ''}">${moje}</b> z ${w.length}</span><span>Prowadzisz <b>${pr}</b> · wolne <b>${wolne}</b></span>${M.pierwszyWObszarze(s, o) ? `<span>1. miejsce: ${M.pierwszyWObszarze(s, o) === ja ? '<b class="zloty">ty</b>' : `${kropka(narod(M.pierwszyWObszarze(s, o)).kolor)}${NAZWA(M.pierwszyWObszarze(s, o))}`}</span>` : ''}</button>`; }).join('')}</div>

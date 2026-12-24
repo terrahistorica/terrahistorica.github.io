@@ -85,8 +85,8 @@
     // elektrownia atomowa (ZASADY.atom): rozbudowa droższa (rozbudowa = mnożnik ceny), bez odkupu; uran zużywa co turę
     atomowa:       { nazwa: 'Elektrownia atomowa', ikona: '☢️', efekt: m => `+${lb(Z.ZASADY.finanse.prad.daje.atomowa * m)} GW prądu; obywatele zużywają o ${lb(1500 * m)} t węgla i ${lb(1500 * m)} t gazu mniej; wojsko −${lb(10 * m)}% ropy (razem najwyżej −20%); zużywa ${lb(10 * m)} kg uranu na turę`, koszt: 120, sur: { zelazo: 13, uran: 6 }, tury: 4, max: 2, rozbudowa: 1.5 },
     // huta i rafineria (ZASADY.finanse.przerob): co turę zamieniają surowce z magazynu na towar
-    huta:          { nazwa: 'Huta', ikona: '🔩', efekt: m => efektPrzerobu('huta', m), koszt: 28, sur: { zelazo: 4 }, tury: 2, kupno: 50, max: 3, pkb: 2 },
-    rafineria:     { nazwa: 'Rafineria', ikona: '⛽', efekt: m => efektPrzerobu('rafineria', m), koszt: 26, sur: { zelazo: 4 }, tury: 2, kupno: 47, max: 3, pkb: 2 },
+    huta:          { nazwa: 'Huta', ikona: '🔩', efekt: m => efektPrzerobu('huta', m), koszt: 28, sur: { zelazo: 4 }, tury: 2, kupno: 50, wzrost: 0.08, max: 8, pkb: 2 },
+    rafineria:     { nazwa: 'Rafineria', ikona: '⛽', efekt: m => efektPrzerobu('rafineria', m), koszt: 26, sur: { zelazo: 4 }, tury: 2, kupno: 47, wzrost: 0.08, max: 8, pkb: 2 },
     // rolnictwo i prąd (ZASADY.finanse.rola i prad)
     farma:         { nazwa: 'Farma', ikona: '🌾', maly: true, efekt: m => `co turę ${lb(1000 * Z.ZASADY.finanse.rola.farma * m)} t żywności (razy żyzność ziemi w kraju)`, koszt: 10, sur: {}, tury: 1, wzrost: 0.06 },
     wiatrak:       { nazwa: 'Farma wiatrowa', ikona: '🌬️', maly: true, efekt: m => `+${lb(Z.ZASADY.finanse.prad.daje.wiatrak * m)} GW prądu, bez paliwa`, koszt: 10, sur: { zelazo: 1 }, tury: 1, wzrost: 0.06, odRoku: 1930 },
@@ -280,7 +280,8 @@
     // symbole z js/symbole-gry.js: sprzęt i rodzaje wojsk (pomarańczowe jak fabryki broni), generałowie, broń masowego rażenia, osłony, nasłuch / satelita, bazy
     sprzet: Object.fromEntries(Object.keys(Z.SPRZET).map(t => [t, ['spr-' + t, '#fb923c']])),
     rodzaje: { wojsko: ['rw-wojsko', '#fb923c'], lotnictwo: ['rw-lotnictwo', '#fb923c'], flota: ['rw-flota', '#fb923c'] },
-    generalowie: { szturm: ['gen-szturm', '#f5c542'], obrona: ['gen-obrona', '#f5c542'], pancerny: ['gen-pancerny', '#f5c542'], lotnik: ['gen-lotnik', '#f5c542'], admiral: ['gen-admiral', '#f5c542'], logistyk: ['gen-logistyk', '#f5c542'], teren: ['gen-teren', '#f5c542'] },
+    generalowie: { oblezenie: ['gen-oblezenie', '#f5c542'], desant: ['gen-desant', '#f5c542'], kontratak: ['gen-kontratak', '#f5c542'], strateg: ['gen-strateg', '#f5c542'], medyk: ['gen-medyk', '#f5c542'], szkoleniowiec: ['gen-szkoleniowiec', '#f5c542'], namiestnik: ['gen-namiestnik', '#f5c542'],
+      szturm: ['gen-szturm', '#f5c542'], obrona: ['gen-obrona', '#f5c542'], pancerny: ['gen-pancerny', '#f5c542'], lotnik: ['gen-lotnik', '#f5c542'], admiral: ['gen-admiral', '#f5c542'], logistyk: ['gen-logistyk', '#f5c542'], teren: ['gen-teren', '#f5c542'] },
     bronie: { chem: ['br-chem', '#a3e635'], bio: ['br-bio', '#a3e635'], atom: ['br-atom', '#fde047'], rakiety: ['rakieta', '#fb923c'] },
     obrona: { maski: ['ob-maski', '#7dd3fc'], szczep: ['ob-szczep', '#7dd3fc'], schrony: ['ob-schrony', '#7dd3fc'], tarcza: ['ob-tarcza', '#7dd3fc'] },
     oczy: { 1936: ['oko-nasluch', '#cbd5e1'], 2026: ['oko-satelita', '#cbd5e1'] },
@@ -429,7 +430,7 @@
     opor:        { nazwa: 'Gospodarka oporu', opis: 'obce blokady cieśnin na to państwo nie działają', bezBlokad: true },
     rezerwisci:  { nazwa: 'Rezerwiści', opis: 'mobilizacja nie kosztuje surowców', darmowaMobilizacja: true },
     najludniejszy: { nazwa: 'Najludniejszy kraj świata', opis: 'ludność miast rośnie 2 razy szybciej, a w każdym mieście mieści się 1 budynek więcej', przyrostLud: 2, miejscaMiasto: 1 },
-    gielda:      { nazwa: 'Giełda w Londynie', opis: 'sprzedaje surowce za 85% ceny zamiast 60%', sprzedaz: 0.85 },
+    gielda:      { nazwa: 'Giełda w Londynie', opis: 'sprzedaje surowce od ręki za 70% ceny zamiast 48%', sprzedaz: 0.7 },
     atom:        { nazwa: 'Energetyka jądrowa', opis: 'zaczyna grę z gotową elektrownią', start: { elektrownia: 1 } },
     przemysl:    { nazwa: 'Przemysł', opis: 'budowa infrastruktury trwa o 1 turę krócej', szybszaBudowa: 1 },
     armia:       { nazwa: 'Modernizacja armii', opis: 'rekrutacja i sprzęt lądowy tańsze o 30%', rabatSprzetu: { wojsko: 0.7 } },
@@ -500,18 +501,21 @@
     },
     // bonusy przed grą
     // karty bonusów: rodzaje pięciu zakrytych kart (kolejność losowa): same plusy / plusy i minusy / same minusy
-    // (wartości w krokach działów; gospodarka: 1 krok = 2 firmy na start, korupcja i wpływy = afery i obce siatki w budynkach)
+    // (wartości w krokach działów; gospodarka: 1 krok = 1 firma na start, korupcja i wpływy = afery i obce siatki w budynkach)
     // karta mieszana: strata = największy minus działu, afery = najwięcej afer i siatek; dodatki = szanse na 0, 1, 2 albo 3 dodatki (Z.DODATKI_KART);
     // dodatkiPlusy = to samo dla kart „same plusy” (0–2 dodatki);
     // aiZetony = jaka część mocarstw komputera zamiast karty gra żetonami
-    karty: { strata: 2, afery: 1, dodatki: [0.1, 0.3, 0.4, 0.2], dodatkiPlusy: [0.35, 0.45, 0.2], aiZetony: 0.2, sklad: ['plusy', 'plusy', 'mieszana', 'mieszana', 'mieszana'] },   // pięć kart w losowej kolejności: 2 × same plusy, 3 × mieszane (decyzja z 21.12.2026 – bez karty „same minusy”)
+    // wzmocnienie = tyle kroków więcej dostaje każdy plus poza gospodarką (firma na start jest warta więcej niż krok innego działu)
+    karty: { wzmocnienie: 1, strata: 2, afery: 1, dodatki: [0.1, 0.3, 0.4, 0.2], dodatkiPlusy: [0.35, 0.45, 0.2], aiZetony: 0.2, sklad: ['plusy', 'plusy', 'mieszana', 'mieszana', 'mieszana'] },   // pięć kart w losowej kolejności: 2 × same plusy, 3 × mieszane (decyzja z 21.12.2026 – bez karty „same minusy”)
     // żetony (zamiast karty, zasady z 22.12.2026): gra losuje „bonusy” różnych bonusów ze wspólnej puli (działy i premie specjalne), a gracz rozdziela
-    // na nie „ile” żetonów. Wyniki: minus, nic, mały, przeciętny i duży plus; „progi” = [stawka, szanse na te wyniki] – między progami szanse
-    // zmieniają się płynnie. „dzial” = ile kroków działu daje wynik (premie specjalne: Z.PREMIE[...].wartosci); przelosowanie = cena nowego zestawu w żetonach
-    zetony: { ile: 100, bonusy: 5, przelosowanie: 20, dzial: [-1, 0, 2, 3, 6],
-      progi: [[0, [0.4, 0.35, 0.2, 0.05, 0]], [20, [0.15, 0.2, 0.35, 0.22, 0.08]], [40, [0.07, 0.12, 0.31, 0.33, 0.17]], [60, [0.03, 0.07, 0.25, 0.38, 0.27]], [100, [0, 0.03, 0.17, 0.4, 0.4]]], nazwy: ['minus', 'nic', 'mały plus', 'przeciętny plus', 'duży plus'] },
+    // na nie „ile” żetonów. Bez strat (24.12.2026): najgorszy wynik to mały plus. „progi” = [stawka, szanse na wyniki] – między progami szanse
+    // zmieniają się płynnie. „dzial” = ile kroków działu daje wynik (premie specjalne: Z.PREMIE[...].wartosci); wynik „dobry plus” jest wart mniej więcej
+    // 20–25% dochodu na starcie. przelosowanie = cena nowego zestawu w żetonach, kasa = tyle (×10 mln $) za każdy niewydany żeton
+    zetony: { ile: 100, bonusy: 5, przelosowanie: 20, kasa: 0.4,
+      dzial: { gospodarka: [1, 2, 4, 6], wojsko: [2, 3, 5, 8], wywiadZ: [2, 4, 6, 9], wywiadW: [2, 4, 6, 9], dyplomacja: [2, 4, 6, 8], technologia: [2, 4, 6, 8], stabilnosc: [2, 4, 6, 8] },
+      progi: [[0, [0.8, 0.17, 0.03, 0]], [20, [0.4, 0.38, 0.17, 0.05]], [40, [0.2, 0.38, 0.29, 0.13]], [60, [0.1, 0.32, 0.36, 0.22]], [100, [0, 0.2, 0.4, 0.4]]], nazwy: ['mały plus', 'dobry plus', 'duży plus', 'wielki plus'] },
     // start gospodarki: każde państwo dostaje tyle firm i warsztatów na danym poziomie (rozstawionych na swoich ziemiach)
-    gospodarka: { firmy: 8, warsztaty: 2, poziom: 2, firmyZaKrok: 2 },
+    gospodarka: { firmy: 8, warsztaty: 2, poziom: 2, firmyZaKrok: 1 },
     // poziom trudności (wybierany przy starcie): agresja = mnożnik skłonności komputera do wojen, ultimatum i operacji;
     // sojusze = mnożnik chęci do sojuszy; czlowiek = jak bardzo komputer upatruje sobie gracza jako cel (0–1);
     // przewaga = jaka przewaga sił wystarcza komputerowi do wojny; koalicja = szansa, że dołączy do wojny z graczem
@@ -689,12 +693,16 @@
              // cena = krotnosc × wartość wydobycia jednej tury, drożej o „wzrost” za każdą już posiadaną; połowę („gospodarz”) dostaje kraj ze złożem;
              // max – najwyżej tyle kopalni (maxUbogi, gdy kraj ma co najmniej dwa ubogie złoża z „wyrownanie”), naPanstwo – w jednym kraju,
              // miejsca – ile kopalni wszystkich państw mieści złoże: wielkość z pliku eksport.js / miejsca (w górę)
-             zagranica: { krotnosc: 6, wzrost: 0.15, tury: 2, max: 3, maxUbogi: 5, naPanstwo: 2, relacje: 0, gospodarz: 0.5, miejsca: 2 } },
+             zagranica: { krotnosc: 6, wzrost: 0.15, tury: 2, max: 8, maxUbogi: 10, naPanstwo: 3, relacje: 0, gospodarz: 0.5, miejsca: 1.5 } },
     // kontrakty surowcowe (zamiast kart): państwo-eksporter sprzedaje co turę stałą ilość surowca po cenie ustalonej przy podpisaniu
     kontrakty: {
       // łączna podaż surowca u zwykłych państw = liczba mocarstw w scenariuszu × tyle jednostek na turę (× mnoznik);
       // poziomy z pliku scenariusze/eksport.js dzielą tę podaż między eksporterów
-      podaz: { wegiel: 2.2, ropa: 4.8, gaz: 2.8, zelazo: 4, uran: 0.5, rzadkie: 0.6, kobalt: 0.5, zloto: 0.6, stal: 1.2, paliwo: 1.5, zywnosc: 2 }, mnoznik: 1,
+      podaz: { wegiel: 2.2, ropa: 4.8, gaz: 2.8, zelazo: 4, uran: 0.5, rzadkie: 0.6, kobalt: 0.5, zloto: 0.6, stal: 1.2, paliwo: 1.5, zywnosc: 2 }, mnoznik: 1.35,
+      // komputer nie wykupuje całego rynku: „wolne” = taka część eksportu kraju zawsze zostaje dla innych, „udzial” = tyle najwyżej bierze jedno mocarstwo
+      komputer: { wolne: 0.3, udzial: 0.4 },
+      // cena, gdy sprzedaje mocarstwo: najmniej i najwięcej za jednostkę (× cena świata) – eksport ma się opłacać bardziej niż sklep
+      mocarstwo: { min: 0.8, max: 1.1 },
       czas: { 4: 1, 8: 0.9, 12: 0.8 },   // długość kontraktu (tury) → mnożnik ceny
       wahania: 0.15,               // cena każdego dostawcy co turę losowo inna, najwyżej o tyle
       clo: 0.05,                   // cło od eksportu między państwami: płaci kupujący, dostają kraje na trasie lądowej (przy dostawie morzem nikt)
@@ -710,16 +718,17 @@
       wojnaDostawcy: 0.5,          // dostawca w stanie wojny dostarcza tę część
       zyskEksportera: 0.35,        // tyle ceny trafia do skarbca zwykłego państwa-eksportera (reszta to koszty wydobycia i transportu)
       zdobyte: 0.5,                // mocarstwo, które zdobyło terytorium eksportera: tyle jego eksportu trafia co turę do magazynów mocarstwa
-      eksportMax: 12,              // mocarstwo może wystawić na eksport najwyżej tyle jednostek surowca na turę
+      eksportMax: 20,              // mocarstwo może wystawić na eksport najwyżej tyle jednostek surowca na turę
       relacje: 2,                  // podpisanie kontraktu poprawia relacje
       // czarny rynek = kontrakt przemytniczy z państwem: drożej (cena), „naTure” dostawy na turę, bez cła i bez blokad, także mimo sankcji
       // i złych relacji; dostawa do „odReki” jednostek dociera od razu; naraz najwyżej „max” takich kontraktów (nie zajmują zwykłego limitu);
       // co turę szansa wykrycia (−zaWywiad za poziom wywiadu zagranicznego kupca): relacje obu państw z resztą świata −relacje, koniec kontraktu
       czarny: { cena: 1.4, naTure: 2, odReki: 5, max: 2, wykrycie: 0.12, zaWywiad: 0.01, min: 0.03, relacje: 6 },
       // zwykłe państwa (nie mocarstwa) nie podpisują kontraktów – zaopatrują się same na rynku krajowym
-      krajowy: { ile: 10, cena: 1.15, naTure: 2 }
+      // odMocarstw: gdy jakieś mocarstwo ma wolny eksport, mniejszy kraj kupuje najpierw u niego (cena × świat)
+      krajowy: { ile: 10, cena: 1.15, naTure: 2, odMocarstw: 0.9 }
     },
-    sprzedaz: 0.6,                 // sprzedaż surowca: 60% ceny bazowej (złoto: 70%)
+    sprzedaz: 0.48,                // sprzedaż surowca od ręki: 48% ceny bazowej (złoto: 70%) – kontrakty eksportowe dają więcej
     // rynek: sprzedaje się porcjami (5 000 t albo 50 kg); każda porcja obniża wspólną dla świata cenę o „spadek” (najniżej „min”
     // zwykłej), najwyżej „naTure” porcji jednego surowca na turę; co rundę cena wraca o „odbicie”
     rynek: { porcja: 5, spadek: 0.01, min: 0.5, naTure: 5, odbicie: 0.01 },
@@ -858,14 +867,14 @@
   // karta: true = mały stały efekt, który bywa dodatkiem do karty mieszanej; wartosci = wyniki żetonu (minus, nic, mały, przeciętny, duży).
   // Premie z „wartosci” zdobywa się żetonami przed grą; małe wersje kilku z nich bywają też dodatkiem do karty (Z.DODATKI_KART).
   Z.PREMIE = {
-    zloto:     { nazwa: 'Gorączka złota', ikona: '🥇', wartosci: [-0.1, 0, 0.15, 0.3, 0.6], opis: 'złoto sprzedajesz drożej, a w banku drożeje szybciej' },
-    zloza:     { nazwa: 'Bogate żyły', ikona: '⛏️', wartosci: [-0.1, 0, 0.1, 0.2, 0.4], opis: 'kopalnie wydobywają więcej' },
-    budowa:    { nazwa: 'Cud inżynierii', ikona: '🏗️', wartosci: [-0.05, 0, 0.05, 0.1, 0.18], opis: 'budynki i ich rozbudowa są tańsze' },
-    fabryki:   { nazwa: 'Taśmy produkcyjne', ikona: '🏭', wartosci: [-0.1, 0, 0.15, 0.3, 0.6], opis: 'fabryki zbrojeniowe produkują szybciej' },
-    zagranica: { nazwa: 'Ręka Midasa', ikona: '💼', wartosci: [-0.1, 0, 0.15, 0.3, 0.6], opis: 'twoje firmy zagraniczne dają więcej PKB' },
-    ludnosc:   { nazwa: 'Wyż demograficzny', ikona: '👶', wartosci: [-0.1, 0, 0.25, 0.5, 1], opis: 'ludność miast rośnie szybciej' },
-    duchy:     { nazwa: 'Agenci widmo', ikona: '👻', wartosci: [-0.1, 0, 0.15, 0.3, 0.5], opis: 'twoje operacje tajne, zwiady i przemyt trudniej wykryć' },
-    szczescie: { nazwa: 'Szczęśliwa gwiazda', ikona: '🍀', wartosci: [-0.25, 0, 0.25, 0.5, 0.75], opis: 'częściej dobre wydarzenia, rzadziej katastrofy w kraju' },
+    zloto:     { nazwa: 'Gorączka złota', ikona: '🥇', wartosci: [0.25, 0.5, 0.9, 1.4], opis: 'własne złoto co turę, a sprzedaż i bank złota dają więcej' },
+    zloza:     { nazwa: 'Bogate żyły', ikona: '⛏️', wartosci: [0.15, 0.3, 0.5, 0.75], opis: 'kopalnie wydobywają więcej' },
+    budowa:    { nazwa: 'Cud inżynierii', ikona: '🏗️', wartosci: [0.08, 0.15, 0.23, 0.32], opis: 'budynki i ich rozbudowa są tańsze' },
+    fabryki:   { nazwa: 'Taśmy produkcyjne', ikona: '🏭', wartosci: [0.3, 0.6, 1, 1.5], opis: 'fabryki zbrojeniowe produkują szybciej' },
+    zagranica: { nazwa: 'Ręka Midasa', ikona: '💼', wartosci: [0.4, 0.8, 1.3, 2], opis: 'twoje firmy zagraniczne dają więcej PKB' },
+    ludnosc:   { nazwa: 'Wyż demograficzny', ikona: '👶', wartosci: [0.4, 0.8, 1.4, 2.2], opis: 'ludność miast rośnie szybciej' },
+    duchy:     { nazwa: 'Agenci widmo', ikona: '👻', wartosci: [0.2, 0.35, 0.5, 0.7], opis: 'twoje operacje tajne, zwiady i przemyt trudniej wykryć' },
+    szczescie: { nazwa: 'Szczęśliwa gwiazda', ikona: '🍀', wartosci: [0.4, 0.65, 0.85, 1], opis: 'częściej dobre wydarzenia, rzadziej katastrofy w kraju' },
     podatki:   { nazwa: 'Sprawny fiskus', ikona: '🧾', karta: true, opis: 'podatki wyższe' },
     kontrakty: { nazwa: 'Dobry negocjator', ikona: '📦', karta: true, opis: 'kontrakty surowcowe tańsze' },
     sprzet:    { nazwa: 'Kontrakt dla armii', ikona: '🛡️', karta: true, opis: 'sprzęt wojskowy tańszy' },
@@ -879,22 +888,22 @@
   Z.DODATKI_KART = {
     gotowka:     { nazwa: 'Zastrzyk gotówki', ikona: '💵', opis: '+200 mln $ na start', kasa: 20 },
     rezerwa:     { nazwa: 'Rezerwa państwowa', ikona: '💰', opis: '+350 mln $ na start', kasa: 35 },
-    energia:     { nazwa: 'Zapasy energii', ikona: '🛢️', opis: '+8 000 t węgla, gazu i ropy', sur: { wegiel: 8, gaz: 8, ropa: 8 } },
+    energia:     { nazwa: 'Zapasy energii', ikona: '🛢️', opis: '+12 000 t węgla, gazu i ropy', sur: { wegiel: 12, gaz: 12, ropa: 12 } },
     stal:        { nazwa: 'Skład hutniczy', ikona: '🪨', opis: '+12 000 t rudy żelaza i +40 kg metali rzadkich', sur: { zelazo: 12, rzadkie: 4 } },
     kruszce:     { nazwa: 'Skarbiec kruszców', ikona: '🥇', opis: '+100 kg złota i +40 kg uranu', sur: { zloto: 10, uran: 4 } },
     zaklad:      { nazwa: 'Gotowa firma', ikona: '🏢', opis: 'dodatkowa firma na poziomie 2', bud: ['firma', 2] },
     elektrownia: { nazwa: 'Gotowa elektrownia', ikona: '⚡', opis: 'elektrownia na poziomie 1', bud: ['elektrownia', 1] },
     uczelnia:    { nazwa: 'Gotowa uczelnia', ikona: '🎓', opis: 'uczelnia techniczna na poziomie 2', bud: ['uczelnia', 2] },
     szkola:      { nazwa: 'Gotowa szkoła kontrwywiadu', ikona: '🔒', opis: 'szkoła kontrwywiadu na poziomie 1', bud: ['szkolaKW', 1] },
-    podatki:     { nazwa: 'Sprawny fiskus', ikona: '🧾', opis: 'podatki +3% przez całą grę', perk: ['podatki', 0.03] },
-    kontrakty:   { nazwa: 'Dobry negocjator', ikona: '📦', opis: 'kontrakty surowcowe −4% przez całą grę', perk: ['kontrakty', 0.04] },
-    sprzet:      { nazwa: 'Kontrakt dla armii', ikona: '🛡️', opis: 'sprzęt wojskowy −4% przez całą grę', perk: ['sprzet', 0.04] },
-    wywiad:      { nazwa: 'Fundusz operacyjny', ikona: '🕵️', opis: 'operacje tajne i zwiady −8% przez całą grę', perk: ['wywiad', 0.08] },
-    zyly:        { nazwa: 'Bogate żyły', ikona: '⛏️', opis: 'kopalnie wydobywają o 10% więcej przez całą grę', perk: ['zloza', 0.1] },
-    wyz:         { nazwa: 'Wyż demograficzny', ikona: '👶', opis: 'ludność rośnie o 25% szybciej przez całą grę', perk: ['ludnosc', 0.25] },
-    inzynieria:  { nazwa: 'Cud inżynierii', ikona: '🏗️', opis: 'budynki i rozbudowa −5% przez całą grę', perk: ['budowa', 0.05] },
-    goraczka:    { nazwa: 'Gorączka złota', ikona: '🥇', opis: 'złoto w banku i na sprzedaż o 15% więcej warte przez całą grę', perk: ['zloto', 0.15] },
-    midas:       { nazwa: 'Ręka Midasa', ikona: '💼', opis: 'firmy zagraniczne dają o 15% więcej PKB przez całą grę', perk: ['zagranica', 0.15] }
+    podatki:     { nazwa: 'Sprawny fiskus', ikona: '🧾', opis: 'podatki +6% przez całą grę', perk: ['podatki', 0.06] },
+    kontrakty:   { nazwa: 'Dobry negocjator', ikona: '📦', opis: 'kontrakty surowcowe −8% przez całą grę', perk: ['kontrakty', 0.08] },
+    sprzet:      { nazwa: 'Kontrakt dla armii', ikona: '🛡️', opis: 'sprzęt wojskowy −10% przez całą grę', perk: ['sprzet', 0.1] },
+    wywiad:      { nazwa: 'Fundusz operacyjny', ikona: '🕵️', opis: 'operacje tajne i zwiady −20% przez całą grę', perk: ['wywiad', 0.2] },
+    zyly:        { nazwa: 'Bogate żyły', ikona: '⛏️', opis: 'kopalnie wydobywają o 20% więcej przez całą grę', perk: ['zloza', 0.2] },
+    wyz:         { nazwa: 'Wyż demograficzny', ikona: '👶', opis: 'ludność rośnie o 60% szybciej przez całą grę', perk: ['ludnosc', 0.6] },
+    inzynieria:  { nazwa: 'Cud inżynierii', ikona: '🏗️', opis: 'budynki i rozbudowa −8% przez całą grę', perk: ['budowa', 0.08] },
+    goraczka:    { nazwa: 'Gorączka złota', ikona: '🥇', opis: '+6 kg złota co turę, a złoto w banku i na sprzedaż o 30% więcej warte przez całą grę', perk: ['zloto', 0.3] },
+    midas:       { nazwa: 'Ręka Midasa', ikona: '💼', opis: 'firmy zagraniczne dają o 50% więcej PKB przez całą grę', perk: ['zagranica', 0.5] }
   };
 
   // ---- Losowanie z ziarnem (ten sam wynik u wszystkich graczy online) --------
@@ -1152,9 +1161,9 @@
   // ---- Żetony zamiast karty: gra losuje zestaw bonusów (działy i premie specjalne razem), gracz rozdziela na nie żetony, a potem losują się wyniki ----
   Z.BONUSY_ZETONOW = () => Object.keys(Z.DZIALY).filter(d => !Z.DZIALY[d].minus).map(k => ({ k, dzial: true, nazwa: Z.DZIALY[k].nazwa }))
     .concat(Object.keys(Z.PREMIE).filter(k => Z.PREMIE[k].wartosci).map(k => ({ k, dzial: false, nazwa: Z.PREMIE[k].nazwa })));
-  // wartość wyniku w (0–4) dla bonusu k: kroki działu albo ułamek premii
-  Z.wartoscZetonu = (k, w) => (Z.PREMIE[k] && Z.PREMIE[k].wartosci ? Z.PREMIE[k].wartosci[w] : Z.ZASADY.zetony.dzial[w]);
-  // szanse na pięć wyników przy stawce „ile” żetonów (między progami płynnie)
+  // wartość wyniku w (0–3) dla bonusu k: kroki działu albo ułamek premii
+  Z.wartoscZetonu = (k, w) => (Z.PREMIE[k] && Z.PREMIE[k].wartosci ? Z.PREMIE[k].wartosci[w] : Z.ZASADY.zetony.dzial[k][w]);
+  // szanse na wyniki przy stawce „ile” żetonów (między progami płynnie)
   Z.szanseZetonow = function (ile) {
     const P = Z.ZASADY.zetony.progi, x = ogr(ile || 0, 0, P[P.length - 1][0]);
     let i = 0;
@@ -1306,8 +1315,8 @@
     return t;
   }
   // Karta bonusów ma wartość dla WSZYSTKICH działów (także 0 – kategoria może być pusta). Rodzaje (ZASADY.karty):
-  //  • same plusy: 3–5 działów +1…+3, reszta 0, bez korupcji i wpływów, 0–2 dodatki;
-  //  • plusy i minusy: 2–4 działy +2…+5, 1–2 działy −1…−strata, korupcja i wpływy 0…afery (ZASADY.karty) oraz 0–3 dodatki (Z.DODATKI_KART);
+  //  • same plusy: 3–5 działów +1…+3 (poza gospodarką +2…+4), reszta 0, bez korupcji i wpływów, 0–2 dodatki;
+  //  • plusy i minusy: 2–4 działy +2…+5 (poza gospodarką +3…+6), 1–2 działy −1…−strata, korupcja i wpływy 0…afery (ZASADY.karty) oraz 0–3 dodatki (Z.DODATKI_KART);
   //  • same minusy: 1–3 działy −1…−2, korupcja 0…2, wpływy 0…1.
   function losujZestaw(stan, typ) {
     const plus = Object.keys(Z.DZIALY).filter(d => !Z.DZIALY[d].minus);
@@ -1325,6 +1334,7 @@
       dodatki(K.dodatki);
     }
     else { const s = od(1, 3); lista.forEach((d, i) => { b[d] = i < s ? -od(1, 2) : 0; }); b.korupcja = od(0, 2); b.wplywy = od(0, 1); }
+    if (K.wzmocnienie) for (const d in b) if (b[d] > 0 && d !== 'gospodarka' && !Z.DZIALY[d].minus) b[d] += K.wzmocnienie;
     // kolejność jak na liście działów
     const wynik = {};
     for (const d in Z.DZIALY) wynik[d] = b[d] || 0;
@@ -1492,9 +1502,11 @@
       for (const o of siatki) lista.push({ dla: o.siatka, cz: R.sledztwo.siatka * pk(o) / suma, co: 'siatka' });
     }
     const pat = Z.patroni(stan, n);   // wspólny satelita: trybut dzielony po równo między patronów
-    for (const p of pat) lista.push({ dla: p, cz: R.satelita.trybut / pat.length, co: 'trybut' });
-    const suma = lista.reduce((a, x) => a + x.cz, 0), skala = suma > 0.6 ? 0.6 / suma : 1;
-    for (const x of lista) x.ile = b * x.cz * skala;
+    // patron sam ustala, ile bierze (0–100%, js/satelity.js); pozostałe obciążenia razem najwyżej 60%, a wszystko razem – najwyżej całe podatki
+    let trybut = 0;
+    for (const p of pat) { const cz = (Z.nakazy ? Z.nakazy(stan, p, n).pod / 100 : R.satelita.trybut) / pat.length; trybut += cz; if (cz > 0) lista.push({ dla: p, cz, co: 'trybut' }); }
+    const suma = lista.reduce((a, x) => a + (x.co === 'trybut' ? 0 : x.cz), 0), wolne = Math.max(0, Math.min(0.6, 1 - trybut)), skala = suma > wolne ? wolne / suma : 1;
+    for (const x of lista) x.ile = b * x.cz * (x.co === 'trybut' ? 1 : skala);
     return lista;
   };
   // zdolności „Lider OPEC” i „Opłata od statków”: część wartości kontraktów całego świata na wskazane surowce;
@@ -1601,6 +1613,7 @@
     if (rec) for (const [s, ile] of Object.entries(RR.sur)) w[s] = zaokr((w[s] || 0) + ile * rec * (Z.mocarstwo(stan, n) && Z.stopienZloza(stan, n, s) === 0 ? RR.ubogie : 1), 100);
     for (const k of stan.kopZag || []) if (k.od === n && Z.kopalniaZagDziala(stan, k)) w[k.s] = (w[k.s] || 0) + Z.SUROWCE[k.s].wydobycie;   // kopalnie za granicą
     if (Z.mocarstwo(stan, n)) for (const [s, ile] of Object.entries(Z.zlozaNarodu(stan, n))) w[s] = (w[s] || 0) + ile * Z.ZASADY.kontrakty.zdobyte;   // zdobyte złoża eksportowe
+    const pz = (stan.narody[n].perki || {}).zloto; if (pz > 0) w.zloto = zaokr((w.zloto || 0) + 2 * pz, 100);   // „Gorączka złota”: własne złoto co turę
     for (const f of Z.haki.wydobycie) f(stan, n, w);   // placówki z ekspansji (js/ekspansja.js)
     const plony = Z.plony(stan, n);
     if (plony > 0) w.zywnosc = zaokr((w.zywnosc || 0) + plony, 100);
@@ -2267,7 +2280,7 @@
     if (N.d.korupcja) dodaj(`afery korupcyjne (${N.d.korupcja})`, R.korupcja * N.d.korupcja);
     if (N.d.wplywy) dodaj(`obce siatki agentów (${N.d.wplywy})`, R.wplywy * N.d.wplywy);
     if (N.braki && N.braki >= stan.runda - 1) dodaj('braki paliw dla obywateli', R.braki);
-    if (Z.patron(stan, n)) dodaj('zależność od patrona', R.satelita);
+    if (Z.patron(stan, n)) dodaj('zależność od patrona', R.satelita * (Z.wyzysk ? 1 + 2 * Z.patroni(stan, n).reduce((a, p) => Math.max(a, Z.wyzysk(stan, p, n).razem - 0.2), 0) : 1));
     const op = stan.opozycja.filter(o => o.cel === n).length;
     if (op) dodaj('opozycja opłacana z zagranicy', R.opozycja * op);
     if (N.skarb < 0) dodaj('dług państwa', R.dlug);
@@ -2469,11 +2482,21 @@
     const N = stan.narody[n];
     if (!N || !N.zyje) return 0;
     if (Z.mocarstwo(stan, n)) return Math.max(0, ((N.eksport || {})[s] || {}).ile || 0);
-    return Z.zlozaNarodu(stan, n)[s] || 0;
+    return Math.max(0, (Z.zlozaNarodu(stan, n)[s] || 0) - dlaPatronow(stan, n, s));
   };
+  // część eksportu, którą państwo satelickie oddaje patronom za darmo – nie trafia na rynek (js/satelity.js)
+  const dlaPatronow = (stan, n, s) => (Z.daninaSurowcow ? Z.patroni(stan, n).reduce((a, p) => a + (Z.daninaSurowcow(stan, p, n)[s] || 0), 0) : 0);
   const naTure = k => k.ile * (k.czarny ? Z.ZASADY.kontrakty.czarny.naTure : 1);   // ile jednostek na turę zabiera kontrakt (przemyt: dwie dostawy)
   Z.sprzedane = (stan, n, s) => (stan.kontrakty || []).reduce((a, k) => a + (k.od === n && k.s === s ? naTure(k) : 0), 0);
   Z.wolnyEksport = (stan, n, s) => Math.max(0, Z.podazEksportu(stan, n, s) - Z.sprzedane(stan, n, s));
+  // ile z wolnego eksportu może wziąć państwo n: człowiek – wszystko, komputer zostawia część innym (ZASADY.kontrakty.komputer);
+  // ofert mocarstw i własnych satelitów to nie dotyczy
+  Z.wolneDla = function (stan, n, od, s, podaz, wolne) {
+    const p = podaz === undefined ? Z.podazEksportu(stan, od, s) : podaz, w = wolne === undefined ? Z.wolnyEksport(stan, od, s) : wolne, R = Z.ZASADY.kontrakty.komputer;
+    if (w <= 0 || stan.narody[n].gracz === 'czlowiek' || Z.mocarstwo(stan, od) || Z.jestPatronem(stan, n, od)) return w;
+    const moje = (stan.kontrakty || []).reduce((a, k) => a + (k.od === od && k.s === s && k.dla === n ? naTure(k) : 0), 0);
+    return Math.max(0, Math.min(w - Math.round(p * R.wolne), Math.max(2, Math.ceil(p * R.udzial)) - moje));
+  };
   Z.kontraktyNarodu = (stan, n) => (stan.kontrakty || []).filter(k => k.dla === n);     // to, co państwo kupuje
   Z.kontraktySprzedazy = (stan, n) => (stan.kontrakty || []).filter(k => k.od === n);   // to, co państwo sprzedaje
   Z.limitKontraktow = function (stan, n) {
@@ -2532,6 +2555,8 @@
     if (naftowy(stan, s, n) !== 1) { m *= naftowy(stan, s, n); czynniki.push('kryzys naftowy +60%'); }
     const sw = Z.cenaSwiata(stan, s);
     if (Math.abs(sw - 1) >= 0.005) { m *= sw; czynniki.push(`cena świata ${sw > 1 ? '+' : '−'}${Math.round(Math.abs(sw - 1) * 100)}%`); }
+    // mocarstwo nie sprzedaje własnego towaru za bezcen (poza swoim patronem)
+    if (D && Z.mocarstwo(stan, od) && !sat) { const lo = K.mocarstwo.min * sw, hi = K.mocarstwo.max * sw; if (m < lo) { m = lo; czynniki.push(`mocarstwo sprzedaje najtaniej za ${Math.round(K.mocarstwo.min * 100)}% ceny świata`); } else if (m > hi && naftowy(stan, s, n) === 1) m = hi; }
     if (czarny) { m *= K.czarny.cena; czynniki.push(`przemyt +${Math.round((K.czarny.cena - 1) * 100)}%`); }
     // nigdy taniej niż tyle, żeby surowca z kontraktu nie dało się od razu odsprzedać z zyskiem
     m = Math.max(m, Z.cenaSprzedazy(stan, n, s) / S.cena + 0.02);   // (do ceny dochodzi jeszcze cło, więc odsprzedaż zawsze przynosi stratę)
@@ -2545,6 +2570,7 @@
       if (!D.zyje || moc.has(od) || D.gracz === 'czlowiek') continue;
       (pule[od] = pule[od] || {})[s] = (pule[od][s] || 0) + poziom;
     }
+    if (Z.daninaSurowcow) for (const x of stan.satelity || []) if (x.u && pule[x.s] && !moc.has(x.s)) for (const [s, q] of Object.entries(Z.daninaSurowcow(stan, x.p, x.s))) if (pule[x.s][s]) pule[x.s][s] = Math.max(0, pule[x.s][s] - q);
     for (const [od, D] of Object.entries(stan.narody)) if (D.zyje && D.eksport && (moc.has(od) || D.gracz === 'czlowiek')) for (const [s, e] of Object.entries(D.eksport)) if (e.ile > 0) (pule[od] = pule[od] || {})[s] = e.ile;
     return pule;
   }
@@ -2559,7 +2585,7 @@
       for (const [s, podaz] of Object.entries(P)) {
         if (podaz <= 0 || (tylko && s !== tylko)) continue;
         const c = Z.cenaKontraktu(stan, n, od, s, 4, czarny);
-        w.push({ od, s, podaz, wolne: Math.max(0, podaz - (sprzedane[od + '|' + s] || 0)), cena: c.cena, odmowa: c.odmowa, czynniki: c.czynniki, ladem: Z.styk(stan, n, od) });
+        w.push({ od, s, podaz, wolne: Z.wolneDla(stan, n, od, s, podaz, Math.max(0, podaz - (sprzedane[od + '|' + s] || 0))), cena: c.cena, odmowa: c.odmowa, czynniki: c.czynniki, ladem: Z.styk(stan, n, od) });
       }
     }
     return w;
@@ -2576,6 +2602,20 @@
     const kraje = (trasa || []).filter(x => stan.narody[x] && stan.narody[x].zyje);
     for (const x of kraje) { const q = zaokr(kwota / kraje.length, 100); stan.narody[x].skarb = zaokr(stan.narody[x].skarb + q, 100); stan.narody[x].cla = zaokr((stan.narody[x].cla || 0) + q, 100); }
   }
+  // wolny eksport mocarstwa, z którego mogą dziś skorzystać mniejsze kraje (bez kontraktu, jednorazowo): oferta − kontrakty − to, co już kupiły w tej rundzie
+  Z.eksportDrobny = function (stan, od, s) {
+    const X = stan.narody[od], w = Z.wolnyEksport(stan, od, s); if (w <= 0) return 0;
+    const byl = X.eksDr && X.eksDr.r === stan.runda ? X.eksDr.s[s] || 0 : 0;
+    return Math.max(0, Math.min(w - byl, Math.floor((X.sur[s] || 0) - Z.sprzedane(stan, od, s))));
+  };
+  Z.sprzedawcaDlaKraju = function (stan, n, s, ile) {
+    let naj = null, r = Z.ZASADY.kontrakty.minRelacje - 1;
+    for (const od of Z.scen(stan).grywalne || []) {
+      const X = stan.narody[od]; if (od === n || !X || !X.zyje || !(X.eksport || {})[s] || (X.eksport[s].zakaz || []).includes(n) || Z.eksportDrobny(stan, od, s) < ile) continue;
+      const q = Z.relacja(stan, n, od); if (q > r && !Z.wWojnie(stan, n, od) && !Z.sankcje(stan, n, od) && !Z.embargo(stan, n, od)) { naj = od; r = q; }
+    }
+    return naj;
+  };
   Z.cenaKrajowa = (stan, n, s) => zaokr(Z.SUROWCE[s].cena * Z.ZASADY.kontrakty.krajowy.cena * naftowy(stan, s, n) * Z.cenaSwiata(stan, s) * (Z.blokadySurowcow(stan, n).has(s) ? Z.ZASADY.blokadaCena : 1), 100);
   const opisKontraktu = k => `${Z.SUROWCE[k.s].nazwa} – ${Z.ilosc(k.s, k.ile)} ${k.czarny ? `× ${Z.ZASADY.kontrakty.czarny.naTure} dostawy ` : ''}na turę`;
   // Koniec kontraktu przed czasem. kto = strona, która zrywa (płaci karę drugiej stronie); bez kto = bez kary (wojna, upadek, utrata złóż)
@@ -3368,7 +3408,9 @@
   Z.najlepszeMiasto = function (stan, n, typ, poza) {
     const lista = Z.miasta(stan, n).filter(m => !Z.bladMiasta(stan, n, typ, m.id, poza));
     if (!lista.length) return null;
-    const w = m => { const z = Z.zatrudnienie(stan, m); return (poza ? 0 : (z.miejsca - z.zajete) * 1000) + z.wolni; };
+    // port: najpierw miasto, które go jeszcze nie ma
+    const zPortem = typ === 'port' ? new Set(stan.narody[n].obiekty.concat(stan.narody[n].budowy).filter(o => o.typ === 'port').map(o => o.m)) : null;
+    const w = m => { const z = Z.zatrudnienie(stan, m); return (poza ? 0 : (z.miejsca - z.zajete) * 1000) + z.wolni - (zPortem && zPortem.has(m.id) ? 1e6 : 0); };
     lista.sort((a, b) => w(b) - w(a) || (a.id < b.id ? -1 : 1));
     return lista[0].id;
   };
@@ -3436,6 +3478,7 @@
   // polegli żołnierze: piechota maleje, a ich liczba ubywa z ludności miast (na początku następnej tury)
   function polegli(N, kroki) {
     if (!(kroki > 0)) return;
+    if (N.woj && N.woj.gen.length && Z.premiaGenerala) kroki *= 1 - Math.min(0.5, N.woj.gen.reduce((a, g) => (g.s === 'medyk' && !g.ran ? Math.max(a, Z.premiaGenerala(g)) : a), 0));   // opiekun żołnierzy
     dodajUlamek(N, 'wojsko', -kroki);
     N.polegli = zaokr((N.polegli || 0) + kroki * Z.DZIALY.wojsko.jedn.krok, 10);
   }
@@ -3553,7 +3596,7 @@
   // obrona miasta przy szturmie: umocnienia (+20% za poziom), osłabienie głodem
   Z.obronaMiasta = (stan, m) => (1 + Z.ZASADY.miasta.umocnienia.obrona * (m.um || 0)) * Math.pow(1 - Z.ZASADY.miasta.oblezenie.oslabienie, (m.okr && m.okr.glod) || 0);
   Z.szansaSzturmu = function (stan, n, m) {
-    const R = Z.ZASADY.miasta.szturm, A = Z.silaNatarcia(stan, n, m.kto), D = Z.silaObrony(stan, m.kto, n) * Z.obronaMiasta(stan, m);
+    const R = Z.ZASADY.miasta.szturm, A = Z.silaNatarcia(stan, n, m.kto) * (1 + (Z.premiaOblezenia ? Z.premiaOblezenia(stan, n, m.kto) : 0)), D = Z.silaObrony(stan, m.kto, n) * Z.obronaMiasta(stan, m);
     return A + D > 0 ? ogr(A / (A + D), R.min, R.max) : R.min;
   };
   Z.kosztSzturmu = (stan, n) => ({ pieniadze: zaokr(Z.ZASADY.miasta.szturm.koszt * doplata(stan.narody[n])), sur: Z.ZASADY.miasta.szturm.sur });
@@ -3658,7 +3701,7 @@
     if (m && !b.poza && g !== 'oboz') { N.obiekty.push({ typ: b.typ, s: b.s || null, t: m.t, p: Z.miejsceWMiescie(stan, m), m: m.id }); return `stoi w mieście ${m.n}`; }
     const x = { typ: b.typ, s: b.s || null };
     if (m && g !== 'oboz') { x.m = m.id; x.poza = 1; }
-    if (N.gracz === 'czlowiek' && !(m && Z.BUDYNKI[b.typ].wybor)) { N.czeka.push(x); return 'wskaż miejsce na mapie'; }   // kopalnia staje sama przy wybranym mieście
+    if (N.gracz === 'czlowiek' && !(m && (Z.BUDYNKI[b.typ].wybor || Z.BUDYNKI[b.typ].brzeg))) { N.czeka.push(x); return 'wskaż miejsce na mapie'; }   // kopalnia staje sama przy wybranym mieście, stocznia wojenna – na wybrzeżu
     postawSam(stan, n, x);
     return '';
   }
@@ -3736,6 +3779,10 @@
     przeliczFronty(stan);   // np. pokój zawarty w turze innego państwa: zajęte budynki wracają
     for (const o of N.obiekty) if (o.naprawa && stan.runda >= o.naprawa) { delete o.sab; delete o.naprawa; }   // odbudowa po sabotażu zakończona
     N.tura = stan.runda; N.raport = []; N.rozw = {}; N.ops = []; N.prog = {}; N.ataki = []; N.dary = []; N.spec = []; N.ul = N.ul || {}; N.sled = 0;
+    if (N.eksRap) {   // co mniejsze kraje kupiły od ostatniej tury
+      const x = Object.entries(N.eksRap); delete N.eksRap;
+      N.raport.push(`🚢 Mniejsze kraje kupiły twój eksport: ${x.map(([s, q]) => `${Z.SUROWCE[s].nazwa.toLowerCase()} ${Z.ilosc(s, q[0])}`).join(', ')} – +${Z.kasa(x.reduce((a, q) => a + q[1][1], 0))}.`);
+    }
     synchronizuj(stan, n);
     N.tarcze = N.tarcze.filter(d => d >= stan.runda);   // wygasła ochrona prewencyjna
     while (N.czeka.length) postawSam(stan, n, N.czeka.shift());   // budynki, którym gracz nie wskazał miejsca
@@ -3998,9 +4045,11 @@
       if (st.some(x => x < 0)) return { ok: false, blad: 'Stawka nie może być ujemna.' };
       if (suma > T.zostalo) return { ok: false, blad: `Masz tylko ${T.zostalo} żetonów.` };
       T.wyniki = T.bonusy.map((k, i) => rzutZetonem(stan, k, st[i]));
-      N.odkryte = { zetony: T.wyniki };
+      const kasa = zaokr((T.zostalo - suma) * Z.ZASADY.zetony.kasa);   // niewydane żetony zamieniają się na pieniądze
+      N.odkryte = { zetony: T.wyniki, kasa };
+      N.skarb = zaokr(N.skarb + kasa);
       zakonczZetony(stan, n); delete N.zetony;
-      return { ok: true, wyniki: N.odkryte.zetony };
+      return { ok: true, wyniki: N.odkryte.zetony, kasa };
     },
     // --- surowce ---
     // kontrakt z dostawcą: { od, s, ile (na turę), tury (4/8/12) } – pierwsza dostawa wyrusza od razu;
@@ -4017,7 +4066,7 @@
       if (!cz && Z.wolneKontrakty(stan, n) <= 0) return { ok: false, blad: `Masz już ${Z.kontraktyNarodu(stan, n).filter(k => !k.czarny).length} kontraktów – to twój limit. Więcej dają placówki dyplomatyczne, port i umowy handlowe.` };
       const c = Z.cenaKontraktu(stan, n, a.od, a.s, tury, cz);
       if (c.odmowa) return { ok: false, blad: `${D.nazwa} odmawia: ${c.odmowa}.` };
-      const wolne = Z.wolnyEksport(stan, a.od, a.s);
+      const wolne = Z.wolneDla(stan, n, a.od, a.s);
       if (wolne <= 0) return { ok: false, blad: `${D.nazwa}: cały eksport (${S.nazwa}) jest już sprzedany innym.` };
       if (ile * (cz ? C.naTure : 1) > wolne) return { ok: false, blad: `${D.nazwa} ma jeszcze wolne tylko ${Z.ilosc(a.s, wolne)} na turę${cz ? ` – przemyt to ${C.naTure} dostawy na turę, więc jedna może mieć najwyżej ${Z.ilosc(a.s, Math.floor(wolne / C.naTure))}` : ''}.` };
       const pierwsza = Z.kosztPierwszejDostawy(stan, n, a.od, a.s, ile, c.cena, cz);
@@ -4064,6 +4113,18 @@
       if (!S || ile < 1 || ile > K.ile) return { ok: false, blad: 'Zła ilość.' };
       N.krajowy = N.krajowy && N.krajowy.r === stan.runda ? N.krajowy : { r: stan.runda, ile: 0 };
       if (N.krajowy.ile >= K.naTure) return { ok: false, blad: 'Limit zakupów w tej turze.' };
+      // najpierw towar mocarstw: kraj kupuje wolny eksport tego, z kim ma najlepsze relacje
+      const od = Z.sprzedawcaDlaKraju(stan, n, a.s, ile);
+      if (od) {
+        const X = stan.narody[od], c = zaokr(ile * S.cena * K.odMocarstw * Z.cenaSwiata(stan, a.s));
+        if (N.skarb < c) return { ok: false, blad: 'Za mało pieniędzy.' };
+        N.skarb = zaokr(N.skarb - c); N.krajowy.ile++; X.sur[a.s] -= ile; X.skarb = zaokr(X.skarb + c);
+        if (!X.eksDr || X.eksDr.r !== stan.runda) X.eksDr = { r: stan.runda, s: {} };
+        X.eksDr.s[a.s] = (X.eksDr.s[a.s] || 0) + ile;
+        if (X.gracz === 'czlowiek') { X.eksRap = X.eksRap || {}; const q = X.eksRap[a.s] = X.eksRap[a.s] || [0, 0]; q[0] += ile; q[1] = zaokr(q[1] + c); }
+        N.dostawy.push({ s: a.s, ile, za: 1 });
+        return { ok: true, tekst: `Zakup: ${S.nazwa} – ${Z.ilosc(a.s, ile)} (${X.nazwa}).` };
+      }
       const koszt = zaokr(ile * Z.cenaKrajowa(stan, n, a.s));
       if (N.skarb < koszt) return { ok: false, blad: 'Za mało pieniędzy.' };
       N.skarb = zaokr(N.skarb - koszt); N.krajowy.ile++;
@@ -4927,7 +4988,9 @@
         m = a.m || Z.najlepszeMiasto(stan, n, a.budynek, poza);
         if (!m) {
           const lista = Z.miasta(stan, n);
-          const powod = !lista.length ? 'nie masz żadnego miasta' : lista.map(x => Z.bladMiasta(stan, n, a.budynek, x.id, poza)).filter(Boolean)[0] || 'brak miejsca';
+          // port i stocznia: powód z największego miasta nad morzem (podpowiada, co rozbudować), a nie z miasta w głębi kraju
+          if (a.budynek === 'port' || B.brzeg) lista.sort((x, y) => (!!y.morze - !!x.morze) || y.poz - x.poz);
+          const powod = !lista.length ? 'nie masz żadnego miasta' : (a.budynek === 'port' || B.brzeg) && !lista[0].morze ? 'nie masz miasta nad morzem' : lista.map(x => Z.bladMiasta(stan, n, a.budynek, x.id, poza)).filter(Boolean)[0] || 'brak miejsca';
           return { ok: false, blad: `${B.nazwa}: żadne miasto nie może go przyjąć – ${powod.charAt(0).toLowerCase() + powod.slice(1)}` };
         }
         const bl = Z.bladMiasta(stan, n, a.budynek, m, poza);
@@ -5142,6 +5205,7 @@
     // ultimatum niezależności: satelita kupuje wolność – oddaje patronowi (patronom) na stałe część firm i fabryk
     wykup(stan, n, a, N) {
       const R = Z.ZASADY.niezaleznosc, pat = (stan.satelity || []).filter(x => x.s === n && stan.narody[x.p].zyje).map(x => x.p);
+      if ((stan.satelity || []).some(x => x.s === n && x.u && (x.u.dykt || x.u.izol))) return { ok: false, blad: 'Patron na to nie pozwala: narzucił dyktaturę albo izolację. Zostaje bunt.' };
       if (!pat.length) return { ok: false, blad: 'Nie jesteś państwem satelickim.' };
       if (pat.some(p => Z.wWojnie(stan, n, p))) return { ok: false, blad: 'Trwa wojna z patronem – wolność wywalczysz na froncie.' };
       const oddane = [];
@@ -5878,15 +5942,17 @@
     // terytorium przegranego przy granicy zwycięzcy: najpierw lądem, stolica na końcu (to samo, które było okupowane w miarę postępów frontu)
     const c = Z.celFrontu(stan, zw, prz), najl = c ? c.cel : null;
     if (!najl && Z.stracBaze && Z.stracBaze(stan, w, zw, prz)) return;   // walczyła tylko obca baza: przepada baza, nie państwo
-    if (!najl) {
+    // bez wspólnej granicy albo gdy człowiekowi zostało do zdobycia ostatnie terytorium wroga: kapitulacja, a zwycięzca wybiera, co dalej
+    if (!najl || (ZW.gracz === 'czlowiek' && Z.mocarstwo(stan, zw) && stan.t[najl].r !== zw && Z.terytoriaNarodu(stan, prz).length === 1)) {
       const kw = zaokr(P.skarb * Z.ZASADY.wojna.kontrybucja);
       P.skarb = zaokr(P.skarb - kw); ZW.skarb = zaokr(ZW.skarb + kw);
       P.d.stabilnosc = Math.max(Z.ZASADY.minStabilnosc, P.d.stabilnosc - 1);
-      // Bez wspólnej granicy nie ma terytorium do zajęcia, więc wygrana na froncie kończy wojnę:
-      // pokonany kapituluje, płaci kontrybucję i zostaje państwem satelickim zwycięzcy.
+      // Wygrana na froncie kończy wojnę: pokonany kapituluje, płaci kontrybucję i zostaje państwem satelickim zwycięzcy,
+      // chyba że zwycięzca woli wcielić go do swojego państwa (Z.poKapitulacji, js/satelity.js).
       stan.wojny = stan.wojny.filter(x => x !== w);
       ustanowSatelite(stan, prz, zw);
       wpis(stan, `🏳 ${P.nazwa} kapituluje – wojnę wygrywa: ${ZW.nazwa}. Kontrybucja ${Z.kasa(kw)}; ${P.nazwa} zostaje państwem satelickim (patron: ${ZW.nazwa}).`, 'wazne', [zw, prz]);
+      if (Z.poKapitulacji) Z.poKapitulacji(stan, zw, prz);
       return;
     }
     const odzysk = stan.t[najl].r === zw;
@@ -6377,7 +6443,7 @@
 
   // wnętrze zasad dla plików z walką o wpływy (js/wplywy*.js); hak(nazwa, …) uruchamia to, co te pliki dopisały do Z.haki
   Z.haki = { runda: [], tura: [], poczatek: [], akcja: [], wygaslKontrakt: [], poparcie: [], wojna: [], upadek: [], przewrot: [], satelita: [], dochod: [], mnoznikPodatkow: [], cenaKontraktu: [], kopalnia: [], uderzenie: [], ziemia: [], koncesja: [], kraj: [], apokalipsa: [], zadanie: [], wydobycie: [], propozycja: {} };
-  Z.wew = { AKCJE, NAZWY_PROP, los, wybierz, zaokr, ogr, lb, klucz, calk, wpis, zaplac, niestac, doplata, dodajUlamek, dodajSurowiec, dodajSprzet, dodajObiekt, zniszczBudynek, synchronizuj, wazne, zywy, propozycja, wypowiedzWojne, ustanowSatelite, opuscSojusze, odparty, stracSprzet, przeliczFronty, zdarzenie, nieDziala, naTure, zdejmijBudynek, polegli, zmienWlasciciela, rozstrzygnijWojny, perk, zasiej };
+  Z.wew = { AKCJE, NAZWY_PROP, los, wybierz, zaokr, ogr, lb, klucz, calk, wpis, zaplac, niestac, doplata, dodajUlamek, dodajSurowiec, dodajSprzet, dodajObiekt, zniszczBudynek, synchronizuj, wazne, zywy, propozycja, wypowiedzWojne, ustanowSatelite, opuscSojusze, odparty, stracSprzet, przeliczFronty, zdarzenie, nieDziala, naTure, zdejmijBudynek, polegli, zmienWlasciciela, rozstrzygnijWojny, perk, zasiej, usunUmowe, zakonczKontrakt, zamknijPlacowki, nalozSankcje };
   global.Mocarstwa = Z;
   if (typeof module !== 'undefined') module.exports = Z;
 })(typeof window !== 'undefined' ? window : globalThis);

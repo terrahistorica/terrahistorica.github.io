@@ -270,6 +270,7 @@ svg.sz { overflow: visible; }
 .sz-rys .l { stroke-width: 2; }
 .sz-rys .l1 { stroke-width: 1.3; }
 .sz-rys .c { fill: #0c0f1f; }
+.sz-rys .l1.c { fill: none; stroke: #0c0f1f; }
 .sz-rys .b { fill: #f4f6ff; }
 svg.sz.w-tekscie { vertical-align: -4px; margin-right: 3px; }
 /* opis znacznika po kliknięciu */
@@ -308,6 +309,11 @@ svg.sz.w-tekscie { vertical-align: -4px; margin-right: 3px; }
 #map.stawianie, #map.stawianie .leaflet-interactive { cursor: crosshair; }
 .baner { position: absolute; width: max-content; max-width: 80vw; left: 50%; top: var(--panel-top); transform: translateX(-50%); z-index: 1100; background: #2a2410; border: 1px solid var(--zloty); border-radius: 12px; padding: 8px 14px; font-size: 13.5px; text-align: center; }
 .baner button { margin-left: 10px; }
+/* licznik czasu gry (js/okno-czasu.js) */
+.czas-gry { display: inline-flex; align-items: center; gap: 5px; padding: 0 8px; font-size: 13px; font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--text); }
+.czas-gry small { opacity: .75; font-size: 11px; }
+.czas-gry.stoi { opacity: .55; }
+@media (max-width: 760px) { .czas-gry { padding: 0 4px; font-size: 12px; } .czas-gry small { display: none; } }
 .pasek .kryzys { border-color: #6b5a1e; color: #f5d98a; }
 
 /* ---- Działy państwa -------------------------------------------------------------- */
@@ -927,7 +933,7 @@ button.przycisk-dane:hover:not(:disabled) { background: #2a2416; border-color: v
 .zetony-stos { font-size: 22px; letter-spacing: 2px; }
 .zetony-szanse { display: flex; flex-wrap: wrap; gap: 5px; margin-left: auto; }
 .zetony-szanse > span { padding: 3px 9px; border-radius: 99px; background: #0b1726; border: 1px solid currentColor; font-size: 12px; }
-.minus { color: #ff958c; } .nic { color: #9aa4b8; } .maly-plus { color: #b7e6a1; } .sredni-plus { color: #77deb1; } .duzy-plus { color: #f3cc87; }
+.minus { color: #ff958c; } .nic { color: #9aa4b8; } .maly-plus { color: #b7e6a1; } .sredni-plus { color: #77deb1; } .duzy-plus { color: #f3cc87; } .wielki-plus { color: #ff9ecb; }
 .zetony-wyniki { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; margin-top: 10px; }
 .zeton-wynik { padding: 9px 10px; border: 1px solid currentColor; border-radius: 10px; background: #0b1726; text-align: center; }
 .zeton-wynik small, .zeton-wynik b, .zeton-wynik span { display: block; }
@@ -940,7 +946,7 @@ button.przycisk-dane:hover:not(:disabled) { background: #2a2416; border-color: v
 .stawka-nazwa { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
 .stawka-ile { display: inline-flex; align-items: center; gap: 5px; } .stawka-ile input { width: 62px; text-align: right; }
 .stawka > input[type=range] { width: 100%; margin: 6px 0; accent-color: var(--zloty); }
-.stawka-szanse { display: grid; grid-template-columns: repeat(5, 1fr); gap: 5px; text-align: center; }
+.stawka-szanse { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; text-align: center; }
 .stawka-szanse > span { padding: 4px 2px; border: 1px solid currentColor; border-radius: 8px; font-size: 11.5px; min-width: 0; overflow-wrap: anywhere; }
 .stawka-szanse b, .stawka-szanse i { display: block; font-style: normal; } .stawka-szanse i { font-size: 15px; font-weight: 700; }
 .szukaj-kraju { width: min(280px, 100%); margin: 6px 0; }
@@ -1279,3 +1285,10 @@ kbd { display: inline-block; min-width: 24px; padding: 2px 6px; margin-right: 6p
 @media (prefers-reduced-motion: reduce) { .eks-znak.sporny > span { animation: none; box-shadow: 0 0 0 4px #f87171; } }
 #map.tryb-ekspansji .leaflet-marker-icon.miasto, #map.tryb-ekspansji .kolej, #map.tryb-ekspansji .kolej-tlo, #map.tryb-ekspansji .obszar-miasta { display: none; }
 @media (max-width: 420px) { .legenda { gap: 3px; } .legenda button { padding: 7px; } #raport-tury { font-size: 0; gap: 0; } #raport-tury .ik-ui { width: 18px; height: 18px; } }
+
+/* państwo satelickie: suwaki, opór i wybór po zwycięstwie */
+.sat-stan { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 8px; margin: 8px 0; } .sat-stan > div { display: flex; flex-direction: column; gap: 3px; padding: 8px 11px; border: 1px solid var(--border); border-radius: 10px; background: var(--panel-2); } .sat-stan span:first-child { color: var(--muted); font-size: 12px; }
+.sat-opor > span:first-child { background: #d9695f; }
+.sat-suwaki { display: grid; gap: 6px; } .sat-suwak { display: grid; grid-template-columns: minmax(130px, 1.3fr) minmax(90px, 2fr) 46px minmax(110px, 1fr); align-items: center; gap: 10px; padding: 6px 10px; border: 1px solid var(--border); border-radius: 10px; background: var(--panel-2); } .sat-suwak input { width: 100%; accent-color: var(--zloty); min-height: 28px; } .sat-suwak > b { text-align: right; } .sat-suwak > [data-wynik] { text-align: right; white-space: nowrap; }
+.sat-rozkazy { display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-start; } .sat-rozkaz { display: inline-flex; flex-direction: column; gap: 3px; } .sat-wybor { grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+@media (max-width: 620px) { .sat-suwak { grid-template-columns: minmax(0, 1fr) auto; } .sat-suwak input { grid-column: 1 / -1; grid-row: 2; } .sat-suwak > [data-wynik] { grid-column: 1 / -1; text-align: left; } }

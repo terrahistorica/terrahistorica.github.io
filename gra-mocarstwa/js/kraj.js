@@ -27,7 +27,7 @@
       nau: [{ mod: { podatki: 0.05, nauka: -0.5 }, gr: { biz: -4 } }, {}, { mod: { podatki: -0.05, nauka: 0.5 }, gr: { biz: 4, rob: 2 } }],
       lud: [{ mod: { podatki: 0.06, poparcie: -1 }, gr: { rob: -10, wie: -8 } }, {}, { mod: { podatki: -0.06, poparcie: 1 }, gr: { rob: 10, wie: 8 } }]
     },
-    ustawy: { max: 3, koszt: 6, uchylenie: 3, min: 5 },          // koszty ×10 mln $; min = tyle tur ustawa musi działać, zanim ją uchylisz
+    ustawy: { max: 5, koszt: 6, uchylenie: 3, min: 5 },          // koszty ×10 mln $; min = tyle tur ustawa musi działać, zanim ją uchylisz
     ministrowie: { koszt: 6, kandydatow: 3, co: 8 },             // co = co tyle tur zmieniają się kandydaci
     wybory: { co: 10, pierwsze: 10, baza: 35, poparcie: 0.7, grupy: 0.15, opozycja: 4, zmeczenie: 6, zmeczenieMax: 18, blad: 8, min: 12, max: 70, kampania: { koszt: 5, wzrost: 0.5, ile: 3, max: 3, tury: 4 } },
     zadania: { po: 2, co: 3, czas: 4, budynki: 0.3, strajk: 2, poparcie: -1, nagroda: 0.6, max: 3 },   // żądania partii rządzącej
@@ -68,9 +68,9 @@
   // ---- Grupy społeczne ----
   Z.GRUPY = { woj: { nazwa: 'Wojsko', ikona: '🎖️' }, biz: { nazwa: 'Biznes', ikona: '💼' }, rob: { nazwa: 'Robotnicy', ikona: '🔧' }, wie: { nazwa: 'Wieś', ikona: '🌾' } };
 
-  // ---- Ustawy: 15 do wyboru, naraz 3; nie = wykluczają się; ustroj = tylko w tych ustrojach ----
+  // ---- Ustawy: 30 do wyboru, naraz 5; nie = wykluczają się; ustroj = tylko w tych ustrojach ----
   Z.USTAWY = {
-    rynek: { nazwa: 'Wolny rynek', ikona: '📈', mod: { podatki: 0.05 }, gr: { biz: 15, rob: -12 }, nie: ['placa'] },
+    rynek: { nazwa: 'Wolny rynek', ikona: '📈', mod: { podatki: 0.05 }, gr: { biz: 15, rob: -12 }, nie: ['placa', 'nacjonalizacja'] },
     placa: { nazwa: 'Płaca minimalna', ikona: '🧰', mod: { poparcie: 0.6, podatki: -0.02 }, gr: { rob: 16, biz: -10 }, nie: ['rynek'] },
     pobor: { nazwa: 'Powszechny pobór', ikona: '🪖', mod: { rekrut: 0.25, sila: 0.03 }, gr: { woj: 10, rob: -6, wie: -6 }, nie: ['zawodowa'] },
     zawodowa: { nazwa: 'Armia zawodowa', ikona: '🎖️', mod: { sila: 0.07, rekrut: -0.2 }, gr: { woj: 8 }, nie: ['pobor'] },
@@ -78,29 +78,56 @@
     oze: { nazwa: 'Energetyka odnawialna', ikona: '🌱', mod: { zuzycie: -0.12, koszty: 0.02 }, gr: { biz: -5, wie: 3 } },
     ulgi: { nazwa: 'Ulgi dla przemysłu', ikona: '🏗️', mod: { budowa: 0.08, podatki: -0.02 }, gr: { biz: 12, rob: -4 } },
     studia: { nazwa: 'Darmowe studia', ikona: '🎓', mod: { nauka: 0.3, podatki: -0.02 }, gr: { rob: 7 } },
-    granice: { nazwa: 'Ochrona granic', ikona: '🛂', mod: { straz: 0.06, wplywy: -0.06 }, gr: { wie: 6, woj: 4 } },
+    granice: { nazwa: 'Ochrona granic', ikona: '🛂', mod: { straz: 0.06, wplywy: -0.06 }, gr: { wie: 6, woj: 4 }, nie: ['imigracja'] },
     antykor: { nazwa: 'Walka z korupcją', ikona: '⚖️', mod: { korupcja: -0.04, koszty: 0.01 }, gr: { biz: -4, rob: 3 } },
     cenzura: { nazwa: 'Cenzura', ikona: '🔇', mod: { poparcie: 0.8, nauka: -0.15 }, gr: { biz: -4, rob: -4 }, nie: ['prasa'], ustroj: ['dyktatura', 'monarchia'] },
-    prasa: { nazwa: 'Wolna prasa', ikona: '📰', mod: { korupcja: -0.03, wplywy: 0.06, poparcie: -0.2 }, gr: { rob: 4 }, nie: ['cenzura'] },
+    prasa: { nazwa: 'Wolna prasa', ikona: '📰', mod: { korupcja: -0.03, wplywy: 0.06, poparcie: -0.2 }, gr: { rob: 4 }, nie: ['cenzura', 'propaganda'] },
     cla: { nazwa: 'Cła ochronne', ikona: '🛃', mod: { podatki: 0.04, kontrakty: -0.06 }, gr: { wie: 8, rob: 6, biz: -8 }, nie: ['handel'] },
     handel: { nazwa: 'Wolny handel', ikona: '🚢', mod: { kontrakty: 0.09, zagranica: 0.1 }, gr: { biz: 10, wie: -8 }, nie: ['cla'] },
-    zdrowie: { nazwa: 'Publiczna służba zdrowia', ikona: '🏥', mod: { poparcie: 0.8, ludnosc: 0.2, podatki: -0.03 }, gr: { rob: 8, wie: 4 } }
+    zdrowie: { nazwa: 'Publiczna służba zdrowia', ikona: '🏥', mod: { poparcie: 0.8, ludnosc: 0.2, podatki: -0.03 }, gr: { rob: 8, wie: 4 } },
+    dzien: { nazwa: '8-godzinny dzień pracy', ikona: '🕗', mod: { poparcie: 0.5, budowa: -0.04 }, gr: { rob: 14, biz: -8 }, nie: ['nadgodziny'] },
+    nadgodziny: { nazwa: 'Dłuższy czas pracy', ikona: '⏱️', mod: { pkb: 0.05, budowa: 0.04 }, gr: { biz: 10, rob: -14 }, nie: ['dzien'] },
+    rolna: { nazwa: 'Reforma rolna', ikona: '🚜', mod: { farmy: 0.25, ludnosc: 0.08 }, gr: { wie: 14, biz: -6 } },
+    zawody: { nazwa: 'Szkoły zawodowe', ikona: '🔩', mod: { fabryki: 0.1, budowa: 0.05, podatki: -0.01 }, gr: { rob: 7 } },
+    zbrojenia: { nazwa: 'Program zbrojeń', ikona: '🏭', mod: { sprzet: 0.08, fabryki: 0.15, podatki: -0.03 }, gr: { woj: 12 }, nie: ['rozbrojenie'] },
+    rozbrojenie: { nazwa: 'Rozbrojenie', ikona: '🕊️', mod: { podatki: 0.05, wplywy: 0.05, sila: -0.08 }, gr: { woj: -16, wie: 4 }, nie: ['zbrojenia'] },
+    nacjonalizacja: { nazwa: 'Nacjonalizacja przemysłu', ikona: '⚙️', mod: { podatki: 0.07, zloza: 0.05, zagranica: -0.2, korupcja: 0.015 }, gr: { rob: 10, biz: -18 }, nie: ['prywatyzacja', 'rynek'] },
+    prywatyzacja: { nazwa: 'Prywatyzacja', ikona: '🏢', mod: { pkb: 0.05, korupcja: 0.01 }, gr: { biz: 14, rob: -8 }, nie: ['nacjonalizacja'] },
+    inwestorzy: { nazwa: 'Inwestycje za granicą', ikona: '💼', mod: { zagranica: 0.25, wplywy: 0.03 }, gr: { biz: 8, wie: -5 } },
+    sluzby: { nazwa: 'Rozbudowa służb', ikona: '🕵️', mod: { wywiad: 0.15, duchy: 0.15, straz: 0.03, poparcie: -0.2 }, gr: { woj: 3, biz: -2 } },
+    kartki: { nazwa: 'Kartki na paliwo', ikona: '⛽', mod: { zuzycie: -0.25, emisja: -0.1, poparcie: -0.3 }, gr: { rob: -4, wie: -4, woj: 4 } },
+    gornicza: { nazwa: 'Prawo górnicze', ikona: '⛏️', mod: { zloza: 0.1, emisja: 0.05 }, gr: { biz: 6, wie: -6 } },
+    emerytury: { nazwa: 'Emerytury państwowe', ikona: '👵', mod: { poparcie: 0.8, podatki: -0.03 }, gr: { rob: 8, wie: 8 } },
+    imigracja: { nazwa: 'Otwarte granice', ikona: '🧳', mod: { ludnosc: 0.4, podatki: 0.02 }, gr: { biz: 6, wie: -8 }, nie: ['granice'] },
+    propaganda: { nazwa: 'Państwowa propaganda', ikona: '📣', mod: { poparcie: 0.7, wplywy: -0.04 }, gr: { woj: 4, biz: -3 }, nie: ['prasa'], ustroj: ['dyktatura', 'monarchia'] }
   };
 
   // ---- Ministrowie: zawód (skutek zależny od resortu) i charakter ----
   Z.RESORTY = {
     fin: { nazwa: 'Finanse', ikona: '💰', zawody: {
       bankier: { nazwa: 'Oszczędny bankier', mod: { koszty: -0.04 } }, poborca: { nazwa: 'Ekspert podatkowy', mod: { podatki: 0.05 } },
-      fabrykant: { nazwa: 'Dawny fabrykant', mod: { budowa: 0.06 }, gr: { biz: 6 } }, kupiec: { nazwa: 'Dawny kupiec', mod: { kontrakty: 0.08 } } } },
+      fabrykant: { nazwa: 'Dawny fabrykant', mod: { budowa: 0.06 }, gr: { biz: 6 } }, kupiec: { nazwa: 'Dawny kupiec', mod: { kontrakty: 0.08 } },
+      makler: { nazwa: 'Makler giełdowy', mod: { pkb: 0.05 }, gr: { biz: 4 } }, kontroler: { nazwa: 'Kontroler wydatków', mod: { koszty: -0.02, korupcja: -0.02 } } } },
     obr: { nazwa: 'Obrona', ikona: '🛡️', zawody: {
       general: { nazwa: 'Doświadczony generał', mod: { sila: 0.05 }, gr: { woj: 6 } }, organizator: { nazwa: 'Organizator poboru', mod: { rekrut: 0.15 } },
-      inzynier: { nazwa: 'Inżynier zbrojeniowy', mod: { fabryki: 0.15 } }, kwatermistrz: { nazwa: 'Kwatermistrz', mod: { sprzet: 0.06 }, gr: { woj: 3 } } } },
+      inzynier: { nazwa: 'Inżynier zbrojeniowy', mod: { fabryki: 0.15 } }, kwatermistrz: { nazwa: 'Kwatermistrz', mod: { sprzet: 0.06 }, gr: { woj: 3 } },
+      weteran: { nazwa: 'Weteran wielu wojen', mod: { doswiadczenie: 0.4, sila: 0.02 } }, transportowiec: { nazwa: 'Szef transportu', mod: { zaop: 0.1, sprzet: 0.03 } } } },
     zag: { nazwa: 'Sprawy zagraniczne', ikona: '🤝', zawody: {
       dyplomata: { nazwa: 'Zręczny dyplomata', mod: { wplywy: 0.1 } }, ambasador: { nazwa: 'Były ambasador', mod: { dyplo: 0.06 } },
-      inwestor: { nazwa: 'Znawca rynków', mod: { zagranica: 0.2 } }, rozjemca: { nazwa: 'Rozjemca', mod: { wplywy: 0.04, poparcie: 0.3 } } } },
+      inwestor: { nazwa: 'Znawca rynków', mod: { zagranica: 0.2 } }, rozjemca: { nazwa: 'Rozjemca', mod: { wplywy: 0.04, poparcie: 0.3 } },
+      negocjator: { nazwa: 'Negocjator handlowy', mod: { kontrakty: 0.05, wplywy: 0.05 } }, attache: { nazwa: 'Dawny attaché', mod: { dyplo: 0.03, zwiad: 0.04 } } } },
     wew: { nazwa: 'Sprawy wewnętrzne', ikona: '🏛️', zawody: {
       prokurator: { nazwa: 'Dawny prokurator', mod: { korupcja: -0.03 } }, lowca: { nazwa: 'Łowca szpiegów', mod: { straz: 0.06 } },
-      spolecznik: { nazwa: 'Społecznik', mod: { poparcie: 0.6 }, gr: { rob: 4, wie: 4 } }, cien: { nazwa: 'Szara eminencja', mod: { duchy: 0.12, wywiad: 0.1 } } } }
+      spolecznik: { nazwa: 'Społecznik', mod: { poparcie: 0.6 }, gr: { rob: 4, wie: 4 } }, cien: { nazwa: 'Szara eminencja', mod: { duchy: 0.12, wywiad: 0.1 } },
+      burmistrz: { nazwa: 'Dawny burmistrz', mod: { ludnosc: 0.2, poparcie: 0.3 } }, komendant: { nazwa: 'Komendant policji', mod: { straz: 0.03, korupcja: -0.015 } } } },
+    gos: { nazwa: 'Gospodarka', ikona: '🏭', zawody: {
+      przemyslowiec: { nazwa: 'Przemysłowiec', mod: { fabryki: 0.12, budowa: 0.03 }, gr: { biz: 3 } }, budowniczy: { nazwa: 'Budowniczy', mod: { budowa: 0.08 } },
+      energetyk: { nazwa: 'Energetyk', mod: { prad: 0.08, zuzycie: -0.08 } }, rolnik: { nazwa: 'Znawca rolnictwa', mod: { farmy: 0.25 }, gr: { wie: 8 } },
+      gornik: { nazwa: 'Inżynier górnictwa', mod: { zloza: 0.08 }, gr: { rob: 3 } }, ekonomista: { nazwa: 'Ekonomista', mod: { pkb: 0.05 } } } },
+    nau: { nazwa: 'Nauka i oświata', ikona: '🎓', zawody: {
+      profesor: { nazwa: 'Profesor', mod: { nauka: 0.3 } }, wynalazca: { nazwa: 'Wynalazca', mod: { nauka: 0.15, fabryki: 0.08 } },
+      pedagog: { nazwa: 'Pedagog', mod: { nauka: 0.12, poparcie: 0.35 }, gr: { rob: 3 } }, lekarz: { nazwa: 'Lekarz', mod: { ludnosc: 0.3, poparcie: 0.2 } },
+      artysta: { nazwa: 'Człowiek kultury', mod: { wplywy: 0.08 } }, kryptolog: { nazwa: 'Kryptolog', mod: { wywiad: 0.12, zwiad: 0.04 } } } }
   };
   Z.CHARAKTERY_MINISTROW = {
     uczciwy: { nazwa: 'uczciwość', mod: { korupcja: -0.01 }, cena: 1.3 }, popularny: { nazwa: 'popularność', mod: { poparcie: 0.25 }, cena: 1.3 }, zwykly: { nazwa: '', mod: {}, cena: 1 },
@@ -114,9 +141,9 @@
   // ---- Partie (tylko demokracje). Gracz prowadzi konserwatystów; inna partia u władzy ma skutki i stawia żądania ----
   Z.PARTIE = {
     kons: { nazwa: 'Partia konserwatywna', kolor: '#5b8def', mod: {}, gr: {} },
-    cl: { nazwa: 'Centrolewica', kolor: '#e58a8a', mod: { podatki: -0.03, nauka: 0.1, wplywy: 0.05, sila: -0.04 }, gr: { rob: 8, biz: -5 }, relacje: { demokracje: 4 }, zada: { ustawy: ['placa', 'studia', 'zdrowie', 'oze', 'prasa'], budzet: [['lud', 2], ['nau', 2]], podatki: null, budynki: ['szpital', 'szkola'], pokoj: true } },
-    sl: { nazwa: 'Skrajna lewica', kolor: '#d64545', mod: { podatki: -0.07, koszty: 0.03, sila: -0.08, kontrakty: -0.05, wplywy: -0.08 }, gr: { rob: 14, biz: -18, woj: -10 }, relacje: { mocarstwa: -8 }, zada: { ustawy: ['placa', 'zdrowie', 'oze', 'studia'], budzet: [['lud', 2], ['woj', 0]], podatki: 2, budynki: ['osiedle', 'szpital', 'szkola'], pokoj: true, dymisja: ['fin', 'obr'] } },
-    sp: { nazwa: 'Skrajna prawica', kolor: '#c98a3a', mod: { sila: 0.05, rekrut: 0.1, wplywy: -0.15, kontrakty: -0.06 }, gr: { wie: 8, woj: 8, rob: -5, biz: -6 }, relacje: { sasiedzi: -12 }, zada: { ustawy: ['granice', 'cla', 'pobor'], budzet: [['woj', 2], ['nau', 0]], podatki: 0, budynki: ['koszary'], umowa: true, dymisja: ['zag'] } }
+    cl: { nazwa: 'Centrolewica', kolor: '#e58a8a', mod: { podatki: -0.03, nauka: 0.1, wplywy: 0.05, sila: -0.04 }, gr: { rob: 8, biz: -5 }, relacje: { demokracje: 4 }, zada: { ustawy: ['placa', 'studia', 'zdrowie', 'oze', 'prasa', 'emerytury', 'zawody'], budzet: [['lud', 2], ['nau', 2]], podatki: null, budynki: ['szpital', 'szkola'], pokoj: true } },
+    sl: { nazwa: 'Skrajna lewica', kolor: '#d64545', mod: { podatki: -0.07, koszty: 0.03, sila: -0.08, kontrakty: -0.05, wplywy: -0.08 }, gr: { rob: 14, biz: -18, woj: -10 }, relacje: { mocarstwa: -8 }, zada: { ustawy: ['placa', 'zdrowie', 'oze', 'studia', 'dzien', 'nacjonalizacja'], budzet: [['lud', 2], ['woj', 0]], podatki: 2, budynki: ['osiedle', 'szpital', 'szkola'], pokoj: true, dymisja: ['fin', 'obr'] } },
+    sp: { nazwa: 'Skrajna prawica', kolor: '#c98a3a', mod: { sila: 0.05, rekrut: 0.1, wplywy: -0.15, kontrakty: -0.06 }, gr: { wie: 8, woj: 8, rob: -5, biz: -6 }, relacje: { sasiedzi: -12 }, zada: { ustawy: ['granice', 'cla', 'pobor', 'zbrojenia'], budzet: [['woj', 2], ['nau', 0]], podatki: 0, budynki: ['koszary'], umowa: true, dymisja: ['zag'] } }
   };
 
   // ---- Losowania kraju mają własny ciąg liczb, żeby nie przestawiać losowań reszty gry ----
@@ -148,7 +175,7 @@
     przelicz(stan, n);
     return kr;
   }
-  const uzupelnij = stan => { for (const n of Object.keys(stan.narody)) if (stan.narody[n].zyje && !stan.narody[n].kr && Z.mocarstwo(stan, n)) nowyKraj(stan, n); return stan; };
+  const uzupelnij = stan => { for (const n of Object.keys(stan.narody)) { const N = stan.narody[n]; if (N.zyje && !N.kr && Z.mocarstwo(stan, n)) nowyKraj(stan, n); else if (N.kr) for (const r of Object.keys(Z.RESORTY)) if (!N.kr.kand[r]) kandydaci(stan, N.kr, r); } return stan; };   // starsze zapisy: kandydaci do nowych resortów
   { const nowaGra = Z.nowaGra, dostosuj = Z.dostosujZapis;
     Z.nowaGra = ust => uzupelnij(nowaGra(ust));
     Z.dostosujZapis = stan => { const s = dostosuj(stan); if (s && s.narody) uzupelnij(s); return s; }; }
@@ -373,7 +400,7 @@
     if (U.ustroj && !U.ustroj.includes(kr.u)) return `Ustrój: ${Z.USTROJE[kr.u].nazwa.toLowerCase()} – tej ustawy nie ma.`;
     const x = kr.ust.find(u => (U.nie || []).includes(u.id));
     if (x) return `Wyklucza się z ustawą „${Z.USTAWY[x.id].nazwa}”.`;
-    if (kr.ust.length >= K.ustawy.max) return `Działają już ${K.ustawy.max} ustawy.`;
+    if (kr.ust.length >= K.ustawy.max) return `Działa już ${K.ustawy.max} ustaw.`;
     if (kr.ustR === stan.runda) return 'W tej turze zmieniono już ustawy.';
     return N.skarb < Z.cenaUstawy(stan, n) ? 'Za mało pieniędzy.' : null;
   };
@@ -460,7 +487,7 @@
     // ile warte są skutki dla tego państwa
     function wartosc(stan, n, N, x) {
       const m = x.mod || {}, g = x.gr || {}, wojna = Z.wrogowie(stan, n).length > 0, p = kroki(N), kr = N.kr;
-      const W = { podatki: 12, pkb: 12, poparcie: p < 0 ? 1.1 : p < 3 ? 0.7 : 0.35, koszty: -9, sila: wojna ? 12 : 6, nauka: 1.6, korupcja: -14, rekrut: wojna ? 2 : 1, budowa: 5, kontrakty: 4, sprzet: wojna ? 4 : 2, wywiad: 1, fabryki: wojna ? 3 : 1, zagranica: 1, ludnosc: 1, duchy: 1, zuzycie: -3, wplywy: 4, dyplo: 5, straz: 5 };
+      const W = { podatki: 12, pkb: 12, poparcie: p < 0 ? 1.1 : p < 3 ? 0.7 : 0.35, koszty: -9, sila: wojna ? 12 : 6, nauka: 1.6, korupcja: -14, rekrut: wojna ? 2 : 1, budowa: 5, kontrakty: 4, sprzet: wojna ? 4 : 2, wywiad: 1, fabryki: wojna ? 3 : 1, zagranica: 1, ludnosc: 1, duchy: 1, zuzycie: -3, wplywy: 4, dyplo: 5, straz: 5, farmy: 2, oze: 1, zloza: 4, prad: 2, emisja: -0.5, zwiad: 1, zaop: wojna ? 3 : 0.3, doswiadczenie: wojna ? 1 : 0.2 };
       let w = 0;
       for (const [k, v] of Object.entries(m)) w += (W[k] || 0) * v;
       for (const [k, v] of Object.entries(g)) w += v * (kr.gr[k] < 40 ? 0.03 : kr.gr[k] > 65 ? 0.004 : 0.012);

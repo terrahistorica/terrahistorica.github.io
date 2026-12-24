@@ -127,7 +127,7 @@
       const zuz = M.zuzycie(stan, odbiorca).razem[x.s] || 0;
       const brak = O.sur[x.s] + M.wDrodze(stan, odbiorca, x.s) < Math.max(4, zuz * 3);
       const miejsce = M.pojemnosc(stan, odbiorca) - O.sur[x.s];
-      return Math.min(x.ile, miejsce) * M.SUROWCE[x.s].cena * (brak ? 1.2 : 0.7);
+      return Math.min(x.ile, miejsce) * M.SUROWCE[x.s].cena * (brak ? 1.2 : 0.8);
     }
     if (x.typ === 'przywilej') return M.podatki(stan, x.dawca).brutto * M.ZASADY.przywilejProcent * M.ZASADY.przywilejTury * 0.9;
     if (x.typ === 'blokada') return M.relacja(stan, odbiorca, x.cel) < -30 ? 30 : 0;
@@ -726,7 +726,8 @@
       for (const s in M.SUROWCE) {
         const sprzedane = M.sprzedane(stan, n, s), teraz = ((N.eksport || {})[s] || {}).ile || 0;
         let nadw = Math.floor((wyd[s] || 0) - (zuz[s] || 0) - ((chce[s] || 0) > N.sur[s] ? 1 : 0));
-        if (N.sur[s] > cap * 0.7 && !((chce[s] || 0) > N.sur[s])) nadw = Math.max(nadw, 0) + 1;
+        // z zapasu dokłada tyle, ile wystarczy na kilka tur – towar w magazynie ma pracować
+        if (!((chce[s] || 0) > N.sur[s])) nadw = Math.max(nadw, 0) + (N.sur[s] > cap * 0.7 ? 3 : N.sur[s] > cap * 0.45 ? 1 : 0);
         const cel = Math.max(sprzedane, Math.min(K.eksportMax, Math.max(0, nadw)));
         if (cel !== teraz) M.akcja(stan, n, { typ: 'eksport', s, ile: cel, zakaz });
       }
@@ -752,8 +753,8 @@
         if (maKontr >= PARTIA.kontrakty + (pilne ? 1 : 0)) continue;   // przy pilnym braku najwyżej jeden kontrakt więcej
         // mniej niż PARTIA.min tylko przy pilnym braku (i nie mniej niż PARTIA.pilne – drobnicę zastępuje przemyt); inaczej komputer czeka, aż stać go na całą partię
         const partia = Math.max(p.naTure, p.stale ? PARTIA.max : PARTIA.min), minimum = pilne ? PARTIA.pilne : PARTIA.min;
-        // dostawca, który da najwięcej (do wielkości partii), potem najtańszy
-        const o = M.wolneKontrakty(stan, n) > 0 ? oferty.filter(x => x.s === p.s && x.wolne >= minimum).sort((a, b) => Math.min(b.wolne, partia) - Math.min(a.wolne, partia) || a.cena - b.cena)[0] : null;
+        // najpierw inne mocarstwo (tyle, ile wystawiło), potem dostawca, który da najwięcej (do wielkości partii), potem najtańszy
+        const o = M.wolneKontrakty(stan, n) > 0 ? oferty.filter(x => x.s === p.s && x.wolne >= minimum).sort((a, b) => (M.mocarstwo(stan, b.od) - M.mocarstwo(stan, a.od)) || Math.min(b.wolne, partia) - Math.min(a.wolne, partia) || a.cena - b.cena)[0] : null;
         if (o) {
           let ile = Math.min(partia, PARTIA.max, o.wolne);
           // stałe wydatki na kontrakty nie mogą zjeść całego dochodu; bogaty może sobie pozwolić na więcej

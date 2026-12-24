@@ -18,7 +18,7 @@
     wyszkolenie: { max: 0.25, spadek: 1.5, dno: 100 }, doswiadczenie: { max: 0.2, wojna: 2.5, wojny: 2, sukces: 1, spadek: 0.5, nazwy: ['rekruci', 'przeszkoleni', 'doświadczeni', 'weterani', 'elita'] },
     cwiczenia: { male: { nazwa: 'Małe ćwiczenia', ile: 8, koszt: 10, ropa: 1 }, duze: { nazwa: 'Wielkie manewry', ile: 16, koszt: 24, ropa: 3, sasiedzi: 2 }, wspolne: { nazwa: 'Ćwiczenia z sojusznikiem', ile: 12, koszt: 15, ropa: 2, relacje: 3 } },
     // generałowie: najwyżej „max”, na jednej wojnie „naWojne”; poziom 2 i 3 po tylu turach walki; premia × mnoznik poziomu
-    generalowie: { max: 3, naWojne: 2, kandydaci: 3, co: 8, koszt: 26, zaPoziom: 12, prog: [0, 4, 10], mnoznik: [0, 1, 1.5, 2], rana: 0.04, ranny: 3 },
+    generalowie: { max: 5, naWojne: 3, kandydaci: 4, co: 8, koszt: 26, zaPoziom: 12, prog: [0, 4, 10], mnoznik: [0, 1, 1.5, 2], rana: 0.04, ranny: 3 },
     // zaopatrzenie frontu w %: każdy brakujący punkt zabiera 0,4 punktu siły
     zaopatrzenie: { sila: 0.4, min: 40, morze: -10, daleko: -25, ziemia: -6, ziemiaMax: -24, opor: -0.15, kolej: 3, ciezarowki: 10, baza: 10, konwoj: 20, konwojTury: 3, konwojKoszt: 12, konwojPaliwo: 2, nalot: -15, nalotTury: 2 },
     // okupacja: opór na start i zmiana na turę; produkcja budynków spada o opór × praca; zaloga = opór i jaka część wojska jest związana (na jedno terytorium)
@@ -37,7 +37,14 @@
     lotnik: { nazwa: 'Dowódca lotnictwa', ikona: '✈️', v: 0.08, opis: 'siła na froncie, gdy masz samoloty' },
     admiral: { nazwa: 'Admirał', ikona: '⚓', v: 0.12, opis: 'siła na froncie morskim' },
     logistyk: { nazwa: 'Logistyk', ikona: '🚚', v: 20, pkt: true, opis: 'zaopatrzenie frontu' },
-    teren: { nazwa: 'Znawca terenu', ikona: '🏔️', v: 0.05, opis: 'siła na froncie; pogoda przeszkadza o połowę mniej' }
+    teren: { nazwa: 'Znawca terenu', ikona: '🏔️', v: 0.05, opis: 'siła na froncie; pogoda przeszkadza o połowę mniej' },
+    oblezenie: { nazwa: 'Mistrz oblężeń', ikona: '🏰', v: 0.15, opis: 'siła w szturmie na miasto' },
+    desant: { nazwa: 'Dowódca desantu', ikona: '🪂', v: 0.15, opis: 'siła na froncie za morzem i na dalekim froncie' },
+    kontratak: { nazwa: 'Mistrz kontrataku', ikona: '↩️', v: 0.14, opis: 'siła na froncie, gdy front cofa się w twoją stronę' },
+    strateg: { nazwa: 'Strateg', ikona: '🗺️', v: 0.04, opis: 'siła na wszystkich frontach, także ze sztabu' },
+    medyk: { nazwa: 'Opiekun żołnierzy', ikona: '⛑️', v: 0.2, opis: 'mniej poległych, także ze sztabu' },
+    szkoleniowiec: { nazwa: 'Szkoleniowiec', ikona: '📋', v: 0.3, opis: 'szybsze doświadczenie i lepsze ćwiczenia, także ze sztabu' },
+    namiestnik: { nazwa: 'Namiestnik', ikona: '🏳️', v: 3, sztuki: true, opis: 'opór na zajętej ziemi spada szybciej, także ze sztabu' }
   };
   // pogoda: o ile słabsze natarcie, lotnictwo i flota; zaop = zaopatrzenie obu stron
   Z.POGODA = {
@@ -139,7 +146,7 @@
     return N.skarb < k.pieniadze ? `Za mało pieniędzy (potrzeba ${Z.kasa(k.pieniadze)}).` : N.sur.ropa < k.sur.ropa ? 'Brakuje ropy.' : null;
   };
   // szkoły i licea: żołnierze uczą się szybciej
-  Z.zyskCwiczen = (stan, n, co) => Math.round(F.cwiczenia[co].ile * (1 + (Z.premiaSzkolWojska ? Z.premiaSzkolWojska(stan, n) : 0)) * 10) / 10;
+  Z.zyskCwiczen = (stan, n, co) => Math.round(F.cwiczenia[co].ile * (1 + (Z.premiaSzkolWojska ? Z.premiaSzkolWojska(stan, n) : 0) + zeSztabu(stan, n, 'szkoleniowiec')) * 10) / 10;
   AKCJE.cwiczenia = function (stan, n, a, N) {
     const b = Z.bladCwiczen(stan, n, a.co, a.z); if (b) return zle(b);
     const C = F.cwiczenia[a.co], k = Z.kosztCwiczen(stan, n, a.co), A = armia(stan, n), v = Z.zyskCwiczen(stan, n, a.co);
@@ -154,6 +161,10 @@
   Z.premiaGenerala = g => Z.GENERALOWIE[g.s].v * F.generalowie.mnoznik[g.p];
   const naFroncie = (stan, n, x) => { const A = stan.narody[n].woj; return A && A.gen.length ? A.gen.filter(g => g.w === x && zdrowy(stan, g)) : []; };
   Z.generalowieNaFroncie = naFroncie;
+  // generał, który pomaga całemu wojsku, także ze sztabu: liczy się najlepszy zdrowy
+  function zeSztabu(stan, n, s) { const A = (stan.narody[n] || {}).woj; return A ? A.gen.reduce((a, g) => (g.s === s && zdrowy(stan, g) ? Math.max(a, Z.premiaGenerala(g)) : a), 0) : 0; }
+  Z.zeSztabu = zeSztabu;
+  Z.premiaOblezenia = (stan, n, x) => naFroncie(stan, n, x).reduce((a, g) => a + (g.s === 'oblezenie' ? Z.premiaGenerala(g) : 0), 0);
   Z.kosztGenerala = (stan, n, g) => zaokr((F.generalowie.koszt + F.generalowie.zaPoziom * (g.p - 1)) * doplata(stan.narody[n]));
   AKCJE.general = function (stan, n, a, N) {
     const G = F.generalowie, A = armia(stan, n), i = Math.floor(+a.i);
@@ -209,7 +220,7 @@
       dodaj('kolej', Q.kolej * Z.poziomKolei(N)); const sp = N.sprzet || {}; dodaj('ciężarówki i transport', Math.min(Q.ciezarowki, ((sp.hemtt || 0) + 10 * (sp.c130 || 0)) / 20));
       if (Z.bazyObok(stan, n, x).length) dodaj('baza w pobliżu', Q.baza);
       if (A && A.konw && A.konw[x] >= stan.runda) dodaj('konwoje', Q.konwoj);
-      dodaj('technologie', perk(N, 'zaop') * 100);
+      dodaj('technologie i ministrowie', perk(N, 'zaop') * 100);
       for (const y of naFroncie(stan, n, x)) if (y.s === 'logistyk') dodaj('logistyk', Z.premiaGenerala(y));
     }
     return { v: ogr(100 + sk.reduce((a, y) => a + y.v, 0), Q.min, 100), sk };
@@ -231,7 +242,8 @@
     const N = stan.narody[n]; let v = 1; if (!Z.wWojnie(stan, n, x)) return 1;
     const l = naFroncie(stan, n, x);
     if (l.length) { const po = Z.postawa(stan, n, x), lad = Z.rodzajFrontu(stan, n, x) === 'lad';
-      for (const g of l) if (g.s === 'teren' || (g.s === 'szturm' && po !== 'obrona') || (g.s === 'obrona' && po !== 'natarcie') || (g.s === 'pancerny' && lad) || (g.s === 'admiral' && !lad) || (g.s === 'lotnik' && Z.mocRodzaju(stan, n, 'lotnictwo') > 0)) v += Z.premiaGenerala(g); }
+      for (const g of l) if (g.s === 'teren' || (g.s === 'szturm' && po !== 'obrona') || (g.s === 'obrona' && po !== 'natarcie') || (g.s === 'pancerny' && lad) || (g.s === 'admiral' && !lad) || (g.s === 'desant' && Z.zasieg(stan, n, x) !== 'lad') || (g.s === 'kontratak' && Z.postep(stan, n, x) < 0) || (g.s === 'lotnik' && Z.mocRodzaju(stan, n, 'lotnictwo') > 0)) v += Z.premiaGenerala(g); }
+    v += zeSztabu(stan, n, 'strateg');
     v *= (1 + F.bazy.sila * Math.min(F.bazy.max, Z.bazyObok(stan, n, x).length)) * (1 + (Z.premiaOczu ? Z.premiaOczu(stan, n, x) : 0)) * (1 + (Z.premiaWrogosci ? Z.premiaWrogosci(stan, n, x) : 0));
     if (N.woj) v *= 1 - F.zaopatrzenie.sila * (1 - Z.zaopatrzenieFrontu(stan, n, x).v / 100);
     return v;
@@ -309,7 +321,7 @@
   Z.haki.poparcie.push((stan, n, N, dodaj) => { if (stan.okL) { const l = Z.okupacje(stan, n).filter(x => x.rz === 1).length; if (l) dodaj('twarde rządy na zajętych ziemiach', F.okupacja.rzady[1].poparcie * l); } });
   function okupacjaTura(stan, n, N) {
     const O = F.okupacja, l = Z.okupacje(stan, n); if (!l.length) return;
-    const teren = Z.armia(stan, n).gen.some(g => g.s === 'teren' && zdrowy(stan, g)) ? -2 : 0; let twarde = 0;
+    const teren = Z.armia(stan, n).gen.some(g => g.s === 'teren' && zdrowy(stan, g)) ? -2 - zeSztabu(stan, n, 'namiestnik') : -zeSztabu(stan, n, 'namiestnik'); let twarde = 0;
     for (const { t } of l) {
       const T = stan.t[t], ok = T.ok, op = ok.op; if (stan.runda > ok.od) ok.op = ogr(Math.round(op + Z.zmianaOporu(stan, n, ok) + teren), 0, 100); if (ok.rz) twarde++;
       if (ok.op <= 0) { delete T.ok; raport(N, `🏳️ ${Z.nazwaT(stan, t)}: opór wygasł.`); continue; }
@@ -407,9 +419,10 @@
     const A = armia(stan, n), D = F.doswiadczenie, wr = Z.wrogowie(stan, n), G = F.generalowie;
     // nowi rekruci rozcieńczają doświadczenie
     const zol = Z.zolnierze(N); if (A.zol > 0 && zol > A.zol * 1.02) A.dosw *= A.zol / zol; A.zol = Math.round(zol);
-    A.dosw = ogr(Math.round((A.dosw + (wr.length ? D.wojna * Math.min(D.wojny, wr.length) * (1 + perk(N, 'doswiadczenie')) : -D.spadek)) * 10) / 10, 0, 100);
+    A.dosw = ogr(Math.round((A.dosw + (wr.length ? D.wojna * Math.min(D.wojny, wr.length) * (1 + perk(N, 'doswiadczenie') + zeSztabu(stan, n, 'szkoleniowiec')) : -D.spadek)) * 10) / 10, 0, 100);
     if (A.cwR !== stan.runda - 1 && !wr.length) A.wysz = Math.max(Math.min(A.wysz, Math.round((Z.premiaSzkolWojska ? Z.premiaSzkolWojska(stan, n) : 0) * F.wyszkolenie.dno)), Math.round((A.wysz - F.wyszkolenie.spadek) * 10) / 10, 0);
     for (const g of A.gen) {
+      if (g.ran && zdrowy(stan, g)) delete g.ran;
       if (g.w && !wr.includes(g.w)) g.w = null; if (!g.w || !zdrowy(stan, g)) continue;
       g.d++; if (g.p < 3 && g.d >= G.prog[g.p]) { g.p++; raport(N, `🎖️ ${Z.GENERALOWIE[g.s].nazwa}: awans na poziom ${g.p}.`); }
       if (los(stan) < G.rana) { g.ran = stan.runda + G.ranny; raport(N, `🏥 ${Z.GENERALOWIE[g.s].nazwa}: ranny, wraca za ${tur(G.ranny)}.`); }
@@ -438,8 +451,8 @@
       if (!Z.mocarstwo(stan, n)) return;
       const A = armia(stan, n), wr = Z.wrogowie(stan, n), stac = (c, r = 1) => N.skarb >= c * r + 6;
       // generałowie: na wojnie od razu, w pokoju jeden z nadwyżki
-      const morze = wr.some(x => Z.rodzajFrontu(stan, n, x) === 'morze'), cena = g => ({ szturm: 5, pancerny: 4, obrona: 4, lotnik: 3, teren: 3, logistyk: morze ? 4 : 1, admiral: morze ? 6 : 0 }[g.s] * g.p);
-      if (A.kand && A.kand.length && A.gen.length < (wr.length ? 2 : stan.runda > 6 ? 1 : 0)) { const i = A.kand.map((g, j) => [j, cena(g)]).sort((a, b) => b[1] - a[1])[0]; if (i[1] > 2 && stac(Z.kosztGenerala(stan, n, A.kand[i[0]]), wr.length ? 1.2 : 2.5)) Z.akcja(stan, n, { typ: 'general', co: 'mianuj', i: i[0] }); }
+      const morze = wr.some(x => Z.rodzajFrontu(stan, n, x) === 'morze'), cena = g => ({ szturm: 5, pancerny: 4, obrona: 4, lotnik: 3, teren: 3, logistyk: morze ? 4 : 1, admiral: morze ? 6 : 0, oblezenie: 3.5, desant: morze ? 6 : 0, kontratak: 3, strateg: 3.5, medyk: 2.5, szkoleniowiec: 2.5, namiestnik: Z.okupacje(stan, n).length ? 4 : 0 }[g.s] * g.p);
+      if (A.kand && A.kand.length && A.gen.length < (wr.length ? Math.min(F.generalowie.max, 2 + wr.length) : stan.runda > 6 ? 1 : 0)) { const i = A.kand.map((g, j) => [j, cena(g)]).sort((a, b) => b[1] - a[1])[0]; if (i[1] > 2 && stac(Z.kosztGenerala(stan, n, A.kand[i[0]]), wr.length ? 1.2 : 2.5)) Z.akcja(stan, n, { typ: 'general', co: 'mianuj', i: i[0] }); }
       A.gen.forEach((g, i) => { if (!g.w) { const x = wr.find(y => A.gen.filter(q => q.w === y).length < F.generalowie.naWojne); if (x) Z.akcja(stan, n, { typ: 'general', co: 'przydziel', i, cel: x }); } });
       // ćwiczenia w pokoju: bojowe państwa ćwiczą więcej
       if (!wr.length && stan.runda > 3 && A.wysz < 30 + 50 * gust(stan, n, 'cw')) { const z = Z.sojusznicyTraktatowi(stan, n).find(x => Z.mocarstwo(stan, x)), co = z ? 'wspolne' : N.skarb > 70 ? 'duze' : 'male', k = Z.kosztCwiczen(stan, n, co); if (stac(k.pieniadze, 3) && N.sur.ropa >= k.sur.ropa + 4) Z.akcja(stan, n, { typ: 'cwiczenia', co, z }); }

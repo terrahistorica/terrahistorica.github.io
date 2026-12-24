@@ -7,13 +7,13 @@
 //
 //  BONUSY wpisuje się w KROKACH, nie w żołnierzach czy dolarach. Jeden krok to:
 //    wojsko      – 50 tys. żołnierzy          wywiadZ     – 100 agentów (wywiad zagraniczny)
-//    wywiadW     – 200 funkcjonariuszy        gospodarka  – 2 firmy więcej na start
+//    wywiadW     – 200 funkcjonariuszy        gospodarka  – 1 firma więcej na start
 //    dyplomacja  – 10 placówek                technologia – 10 tys. naukowców
 //    stabilnosc  – 5% poparcia
 //    korupcja    – 1 afera w budynku (wada)   wplywy      – 1 obca siatka agentów w budynku (wada)
 //  Liczba może być ujemna (np. gospodarka: -1), najniżej −5, i ułamkowa
-//  (np. gospodarka: 0.5 = 1 firma więcej na start – od wersji 16 gospodarka to same
-//  firmy i fabryki: każde państwo zaczyna z 8 firmami i 2 warsztatami, a krok = 2 firmy).
+//  (np. gospodarka: 0.5 zaokrągla się do 1 firmy więcej na start – od wersji 16 gospodarka to same
+//  firmy i fabryki: każde państwo zaczyna z 8 firmami i 2 warsztatami, a krok = 1 firma).
 //
 //  ZDOLNOŚCI – nazwy do wpisania (co robią i ich liczby: js/logika.js, lista ZDOLNOSCI):
 //    dolar            kontrakty surowcowe tańsze o 10%
@@ -24,7 +24,7 @@
 //    opor             obce blokady cieśnin nie działają
 //    rezerwisci       mobilizacja nie kosztuje surowców
 //    najludniejszy    ludność miast rośnie 2 razy szybciej, w każdym mieście mieści się 1 budynek więcej
-//    gielda           sprzedaż surowców za 85% ceny
+//    gielda           sprzedaż surowców od ręki za 70% ceny (inni 48%)
 //    atom             start z gotową elektrownią
 //    przemysl         budowa o 1 turę krócej
 //    armia            rekrutacja i sprzęt lądowy tańsze o 30%
