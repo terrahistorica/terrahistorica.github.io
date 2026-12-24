@@ -22,10 +22,10 @@
   const R = Z.ZASADY.misje = {
     // limit = mnożnik limitu tur, poziom i rywale = ustawienia zwykłej gry, skarb = mnożnik pieniędzy, relacje = ze wszystkimi mocarstwami na start, zmowa = pogorszenie co turę
     poziomy: {
-      latwy:   { nazwa: 'Łatwy', opis: 'więcej czasu i pieniędzy, ostrożni rywale', limit: 1.25, poziom: 'latwy', rywale: 'spokojny', skarb: 1, sila: 0.8 },
-      sredni:  { nazwa: 'Średni', opis: 'zwykły limit i zwykłe pieniądze', limit: 1, poziom: 'sredni', rywale: 'normalny', skarb: 1, sila: 1 },
-      trudny:  { nazwa: 'Trudny', opis: 'mniej czasu i pieniędzy, sprytniejsi rywale', limit: 0.9, poziom: 'trudny', rywale: 'agresywny', skarb: 1, sila: 1.15 },
-      legenda: { nazwa: 'Legenda', opis: 'najmniej czasu i pieniędzy, świat jest przeciw tobie', limit: 0.8, poziom: 'trudny', rywale: 'agresywny', skarb: 0.6, sila: 1.3, relacje: -15, zmowa: 1 }
+      latwy:   { nazwa: 'Łatwy', opis: 'więcej czasu i pieniędzy, ostrożni rywale', obrona: 'ostrożni rywale, stolica broni się najdłużej', limit: 1.25, poziom: 'latwy', rywale: 'spokojny', skarb: 1, sila: 0.8 },
+      sredni:  { nazwa: 'Średni', opis: 'zwykły limit i zwykłe pieniądze', obrona: 'zwykłe siły wroga', limit: 1, poziom: 'sredni', rywale: 'normalny', skarb: 1, sila: 1 },
+      trudny:  { nazwa: 'Trudny', opis: 'mniej czasu i pieniędzy, sprytniejsi rywale', obrona: 'dużo silniejszy wróg, mniej pieniędzy', limit: 0.9, poziom: 'trudny', rywale: 'agresywny', skarb: 1, sila: 1.15 },
+      legenda: { nazwa: 'Legenda', opis: 'najmniej czasu i pieniędzy, świat jest przeciw tobie', obrona: 'najsilniejszy wróg, najmniej pieniędzy, świat jest przeciw tobie', limit: 0.8, poziom: 'trudny', rywale: 'agresywny', skarb: 0.6, sila: 1.3, relacje: -15, zmowa: 1 }
     },
     medale: ['', 'Brąz', 'Srebro', 'Złoto'], historia: 40, kosztRozdzialu: 0.03
   };
@@ -107,6 +107,10 @@
     sprawdz(stan, t >= m.limit);
     if (!stan.koniec) wydarzenia(stan, t + 1);
   });
+
+  // upadek w środku rundy: wynik od razu, żeby okno końca miało co pokazać (tura gracza już nie nadejdzie)
+  Z.opisPoziomuMisji = (D, poz) => { const P = R.poziomy[poz] || R.poziomy.sredni; return !D || !D.stalyLimit ? P.opis : D.obrona ? P.obrona : P.opis.replace('czasu i pieniędzy', 'pieniędzy').replace('zwykły limit i ', ''); };   // obrona do daty: limit ten sam na każdym poziomie
+  Z.haki.upadek.push((stan, n) => { const m = stan.misja; if (m && m.n === n && !stan.koniec && def(stan)) koniec(stan, false, 'Twoje państwo upadło.'); });
 
   // ---- Ruchy gracza: wybór w scenie, działanie misji, wcześniejsze zakończenie --------------------------------------------------------------------------
   Z.bladDzialania = function (stan, id) {

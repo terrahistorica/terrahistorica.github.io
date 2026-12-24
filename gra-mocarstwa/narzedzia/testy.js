@@ -1368,11 +1368,11 @@ if (czesc()) {
   const R = M.ZASADY;
   // dobre relacje → podatki
   const s = gra('POL'), N = s.narody.POL; bogaty(s, 'POL');
-  const p0 = M.podatki(s, 'POL').netto, wrogowie0 = M.przyjaciele(s, 'POL').length;
+  const p0 = M.podatki(s, 'POL').brutto, wrogowie0 = M.przyjaciele(s, 'POL').length;
   for (const x of ['DEU', 'FRA', 'CZE']) s.relacje[['POL', x].sort().join('|')] = 50;
-  ok(`każde przyjazne państwo (relacje +${R.przyjazn.prog}) podnosi podatki o ${Math.round(R.przyjazn.podatki * 100)}%`, M.przyjaciele(s, 'POL').length === wrogowie0 + 3 && blisko(M.podatki(s, 'POL').netto / p0, 1 + 3 * R.przyjazn.podatki, 0.005));
+  ok(`każde przyjazne państwo (relacje +${R.przyjazn.prog}) podnosi podatki o ${Math.round(R.przyjazn.podatki * 100)}%`, M.przyjaciele(s, 'POL').length === wrogowie0 + 3 && blisko(M.podatki(s, 'POL').brutto / p0, 1 + 3 * R.przyjazn.podatki, 0.005));
   for (const x of Object.keys(s.narody).slice(0, 30)) if (x !== 'POL') s.relacje[['POL', x].sort().join('|')] = 60;
-  ok(`liczy się najwyżej ${R.przyjazn.max} przyjaciół`, blisko(M.podatki(s, 'POL').netto / p0, 1 + R.przyjazn.max * R.przyjazn.podatki, 0.005));
+  ok(`liczy się najwyżej ${R.przyjazn.max} przyjaciół`, blisko(M.podatki(s, 'POL').brutto / p0, 1 + R.przyjazn.max * R.przyjazn.podatki, 0.005));
   s.relacje['DEU|POL'] = 70; s.umowy.push({ a: 'POL', b: 'DEU', od: 1 }); const zPrz = M.wagaUmow(s, 'POL'); s.relacje['DEU|POL'] = 0;
   ok('umowa handlowa z bliskim przyjacielem jest warta półtorej', zPrz === R.przyjazn.umowaMnoznik && M.wagaUmow(s, 'POL') === 1); s.umowy.pop();
   // sojusz z warunkami: przy słabych relacjach komputer chce zapłaty
@@ -2904,10 +2904,27 @@ if (czesc()) {
 }
 
 // ---------------------------------------------------------------------------
+naglowek('5ag2. Koszty państwa i koalicja przeciw graczowi');
+if (czesc()) {
+  const K = M.ZASADY.panstwo, s = gra('POL'), k = b => M.kosztPanstwa(s, 'POL', b);
+  ok('koszty państwa: małe przy małych podatkach, rosną szybciej niż podatki, nigdy nie zabierają całego przyrostu', k(0) === 0 && k(100) / 100 < 0.1 && k(1000) / 1000 > 0.3 && [200, 500, 1000, 2500, 5000, 20000].every((b, i, L) => (!i || k(b) / b > k(L[i - 1]) / L[i - 1]) && k(b) < b * K.maks && k(b + 10) - k(b) < 10 && M.zostajeZPodatkow(s, 'POL', b) > 0.25 && blisko((k(b + 0.01) - k(b)) / 0.01, 1 - M.zostajeZPodatkow(s, 'POL', b), 1e-3)));
+  const maly = Object.keys(s.narody).find(n => M.malyKraj(s, n)), P = M.podatki(s, 'POL'); ok('płacą je tylko mocarstwa, a w wyzwaniach i kampaniach nikt', M.kosztPanstwa(s, maly, 5000) === 0 && M.podatki(s, maly).panstwo === 0 && M.kosztPanstwa(M.nowaMisja({ misja: 'wrzesien', ziarno: 5 }), '290', 5000) === 0);
+  ok('do skarbca = podatki − oddawane − koszty państwa', P.panstwo > 0 && blisko(P.netto, P.brutto - P.oddaje - P.panstwo, 0.06) && blisko(P.panstwo, k(P.brutto - P.oddaje), 0.06));
+  { // równy start: na początku każde mocarstwo płaci od tego samego wzoru, więc nikt nie zyskuje na samej zasadzie
+    const u = M.nowaGra({ scenariusz: '2026', gracze: ['POL'], ziarno: 5 }), z = M.scen(u).grywalne.map(n => { const p = M.podatki(u, n); return p.panstwo / Math.max(1, p.brutto); }); ok('na starcie koszty państwa są podobne u wszystkich mocarstw', Math.max(...z) - Math.min(...z) < 0.06, z.map(x => x.toFixed(2)).join(' ')); }
+  { // koalicja: z daleka dołączają tylko mocarstwa i sojusznicy przeciwnika
+    const g = gra('POL', 5); g.wojny = [{ a: 'BLR', b: 'POL', od: g.runda, postep: 0 }]; g.narody.POL.ochr = 0; for (const x of Object.keys(g.narody)) if (x !== 'POL') g.relacje[['POL', x].sort().join('|')] = -60; M.przeliczFronty(g);
+    const wz = JSON.stringify(g), dolacza = (x, ile) => { let w = 0; for (let i = 0; i < ile; i++) { const q = JSON.parse(wz); q.los = (q.los || 1) + i * 7919; q.narody[x].d.wojsko = 3; q.narody[x].d.stabilnosc = 2; q.narody[x].skarb = 500; try { window.MocarstwaAI.tura(q, x); } catch (e) { return -1; } if (M.wWojnie(q, x, 'POL')) w++; } return w; };
+    const daleki = Object.keys(g.narody).find(x => M.malyKraj(g, x) && g.narody[x].zyje && M.zasieg(g, x, 'POL') === 'daleko' && !M.wSojuszu(g, x, 'BLR') && !M.patron(g, x));
+    ok('dalekie małe państwo nie dołącza do wojny przeciw graczowi', daleki && dolacza(daleki, 8) === 0, daleki); }
+}
+
+// ---------------------------------------------------------------------------
 naglowek('5ah. Tryb wyzwań');
 if (czesc()) {
   const RM = M.ZASADY.misje, POZ = Object.keys(RM.poziomy), W8 = M.WYZWANIA, nowe = (id, x) => M.nowaMisja(Object.assign({ misja: id, ziarno: 5 }, x));
   ok('osiem wyzwań, każde ma cel, przeszkody, trzy medale, sceny i co najmniej trzy działania', W8.length === 8 && W8.every(id => { const D = M.MISJE[id]; return D.typ === 'wyzwanie' && D.nazwa && D.opis && M.celMisji(D, 'sredni') && D.trudne && D.medale.length === 3 && Object.keys(D.sceny).length >= 6 && Object.keys(D.dzialania).length >= 2; }));
+  ok('opis poziomu nie obiecuje innego czasu tam, gdzie limit jest stały', W8.every(id => POZ.every(p => { const D = M.MISJE[id], t = M.opisPoziomuMisji(D, p); return t && t.length > 8 && /czasu|limit/.test(t) === !D.stalyLimit; })));
   ok('scenariusze wyzwań są ukryte na liście zwykłej gry, a zwykłe zostają', ['1914h', '1945h', '1962h'].every(id => window.SCENARIUSZE[id].ukryty) && ['1914', '1945', '1962', '2026', '1936'].every(id => !window.SCENARIUSZE[id].ukryty));
   { const zle = []; for (const id of W8) for (const n of M.MISJE[id].kraje) { const s = nowe(id, { n }), m = s.misja; if (!(m && m.n === n && s.narody[n].gracz === 'czlowiek' && !s.narody[n].zestawy && M.scenaMisji(s) && M.czesciMisji(s).length && m.limit > 0 && !s.koniec)) zle.push(id + '/' + n); } ok('każde wyzwanie zaczyna się od razu dla każdego państwa: bez kart, z pierwszą sceną', !zle.length, zle.join(', ')); }
   { const zle = []; for (const id of W8) { const D = M.MISJE[id], l = POZ.map(p => nowe(id, { poz: p })); if (!D.stalyLimit && !(l[0].misja.limit > l[1].misja.limit && l[1].misja.limit > l[2].misja.limit && l[2].misja.limit > l[3].misja.limit)) zle.push(id); if (l.some((s, i) => s.poziom && s.poziom !== RM.poziomy[POZ[i]].poziom)) zle.push(id + ' poziom'); } ok('trudniejszy poziom ma krótszy limit tur', !zle.length, zle.join(', ')); }
@@ -2923,6 +2940,13 @@ if (czesc()) {
   { const s = nowe('wyscig'), r = s.misja.d.r; ok('zimna wojna: komputer nie wypowie wojny graczowi (pakt), a rywal zbroi się co turę', M.pakt(s, '2', r) && (() => { const p = M.WYSCIG_ZBROJEN.lot.ile(s.narody[r]); for (let i = 0; i < 5; i++) { M.dalej(s, 1); s.misja.kol = []; M.akcja(s, '2', { typ: 'koniecTury' }); } M.dalej(s, 1); return M.WYSCIG_ZBROJEN.lot.ile(s.narody[r]) > p && !M.wWojnie(s, '2', r); })()); }
   { const s = nowe('imperium'), m = s.misja; m.kol = []; m.d.z.gal = 5; m.d.z.weg = m.d.z.cze = m.d.z.slo = 90; for (let i = 0; i < 3 && !s.koniec; i++) { M.dalej(s, 1); m.kol = []; M.akcja(s, '300', { typ: 'koniecTury' }); } M.dalej(s, 1); ok('naród z zadowoleniem poniżej 15 przez dwie tury odchodzi razem z ziemią', m.d.odp.includes('gal') && s.t['300-2'].w !== '300'); }
   { const s = nowe('wrzesien'); M.modMisji(s, 'próba', { sila: 0.1 }, 2); const a = M.silaWojska(s, '290'); s.runda += 2; M.przeliczKraj(s, '290'); ok('premia misji działa tylko przez podaną liczbę tur', M.silaWojska(s, '290') < a); }
+  { // obrona: stały limit, stolica pada po kilku turach oblężenia, podpis pod warunkami zwycięzców, upadek w środku rundy
+    const zle = [], ob = { latwy: 5, sredni: 4, trudny: 3, legenda: 2 }; for (const [id, n, w] of [['wrzesien', '290', '255'], ['maly', '340', '300']]) for (const p of POZ) { const s = nowe(id, { n, poz: p }), D = M.MISJE[id], m = s.misja; if (m.limit !== 20) zle.push(id + ' limit ' + p); if (!/90%/.test(M.celMisji(D, p)) || !M.celMisji(D, p).includes(String(ob[p]))) zle.push(id + ' cel ' + p);
+      s.runda = m.od + 15; s.wojny = [{ a: n, b: w, od: s.runda, postep: -100 }]; let t = 0; while (!D.porazka(s, n, m) && t < 9) { D.runda(s, n, m); s.wojny = [{ a: n, b: w, od: s.runda, postep: -100 }]; t++; } if (t !== ob[p]) zle.push(`${id} ${p}: stolica padła po ${t}`); m.d.obl = 0; s.wojny = []; D.runda(s, n, m); if (m.d.obl || D.porazka(s, n, m)) zle.push(id + ' bez wojny ' + p);
+      const przed = M.medalMisji(s); m.konf = s.runda; if (['trudny', 'legenda'].includes(p) ? !D.porazka(s, n, m) : D.porazka(s, n, m) || M.medalMisji(s) !== 1 || przed < 2) zle.push(id + ' podpis ' + p); }
+    ok('Wrzesień i Mały: 20 tur na każdym poziomie, stolica pada po 5/4/3/2 turach oblężenia, podpis = brąz albo porażka', !zle.length, zle.slice(0, 5).join(' | '));
+    const s = nowe('wrzesien'); s.wojny = [{ a: '255', b: '290', od: s.runda, postep: 90 }]; M.haki.propozycja.konf.przyjmij(s, { od: '255', do: '290' }); ok('konferencja przegrana przez gracza zapisuje podpis w wyzwaniu', s.misja.konf === s.runda && !M.wWojnie(s, '290', '255'));
+    const u = nowe('wrzesien'); for (const f of M.haki.upadek) f(u, '255', '290'); const zywa = !u.koniec; for (const f of M.haki.upadek) f(u, '290', '255'); ok('upadek państwa gracza w środku rundy od razu kończy wyzwanie porażką', zywa && u.koniec && u.misja.wynik && !u.misja.wynik.wygrana); }
   ok('zwykła gra nie jest misją, a drogi do zwycięstwa działają', !M.jestMisja(M.nowaGra({ scenariusz: '1962', gracze: ['2'] })) && M.drogi(M.nowaGra({ scenariusz: '1962', gracze: ['2'] })).length > 5);
   { const s = nowe('kurtyna'), s2 = M.dostosujZapis(JSON.parse(JSON.stringify(s))); ok('zapis wyzwania wczytuje się i gra dalej', M.jestMisja(s2) && M.czesciMisji(s2).length === 2 && M.dalej(s2, 1) === '2'); }
 }

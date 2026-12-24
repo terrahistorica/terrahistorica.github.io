@@ -176,7 +176,7 @@
         powodz: S('🌊', 'Powódź', (s, n, m) => `Rzeka zalała dzielnicę, w której mieszka połowa mieszkańców (${m.d.nm}). Stolica wysłała śmigłowiec z ministrem.`, O('Wszystkie łodzie', { serca: 20 }, { kasa: -1 }, 'Rybacy wyciągnęli dziewięćset osób.'), O('Worki z piaskiem', { serca: 9 }, { kasa: -0.4 }, 'Czterdzieści tysięcy worków do rana.'), O('Kondolencje', { serca: -6 }, null, 'Ładny papier, puste łodzie.')),
         glosowanie: S('🗳️', 'Liczenie głosów', 'Miasto głosuje. Komisja zamknęła się w sali gimnastycznej i nie odbiera telefonów.', O('Czekać spokojnie', { serca: 8 }, { pop: 0.3 }, 'Wynik ogłoszono o czwartej rano.'), O('Obserwatorzy z zagranicy', { serca: 13, nacisk: -4 }, { kasa: -0.4 }, 'Nikt nie zgłosił zastrzeżeń, nawet przegrani.'), O('Pomóc komisji liczyć', { serca: 24, nacisk: 14 }, { pop: -0.6 }, 'Frekwencja wyniosła sto cztery procent.'))
       } },
-    { nazwa: 'Miejsce przy stole', limit: 12, odRazu: true, cel: poz => `Co najmniej ${UZN6[poz] || 28} uznań, poparcie 65% i nacisk poniżej 40.`, trudne: 'Dawne państwo ma w organizacji światowej wielu dłużników.', medale: ['cel w terminie', 'do 90% czasu', 'do 80% czasu'],
+    { nazwa: 'Miejsce przy stole', limit: 12, odRazu: true, cel: poz => `Co najmniej ${UZN6[poz] || 32} uznań, poparcie 65% i nacisk poniżej 40.`, trudne: 'Dawne państwo ma w organizacji światowej wielu dłużników.', medale: ['cel w terminie', 'do 90% czasu', 'do 80% czasu'],
       start(s) { d(s).nacisk = ogr(ile(s, 'nacisk'), 50, 60); },
       wyd: plan([[2, 'dlugi'], [5, 'mapa'], [8, 'list'], [10, 'hymn']]),
       runda(s, n, m) { nacisk(s, m, 4); const x = chetni(s, n)[0]; if (x && Z.relacja(s, n, x) >= 40) uznaj(s, x); },
@@ -192,7 +192,7 @@
         hymn: S('🎺', 'Próba orkiestry', 'Orkiestra przy sali obrad pyta o nuty hymnu. Trzeba je dostarczyć do piątku.', O('Wysłać nuty', {}, null, '', (s, n) => { const x = uznaj(s, chetni(s, n)[0]); return `${x}: uznanie. Dyrygent prosi o wolniejsze tempo.`; }, '1 uznanie'), O('Zamówić nowy hymn', {}, { kasa: -0.5, pop: 0.8 }, 'Refren zna całe miasto po dwóch dniach.'))
       } }
   ]);
-  const UZN = { latwy: 9, sredni: 12, trudny: 14, legenda: 15 }, UZN6 = { latwy: 22, sredni: 28, trudny: 32, legenda: 36 }, WZR = { latwy: 1.8, sredni: 2.2, trudny: 2.6, legenda: 2.8 }, ARM = { latwy: 0.4, sredni: 0.6, trudny: 0.75, legenda: 0.85 };
+  const UZN = { latwy: 9, sredni: 12, trudny: 14, legenda: 15 }, UZN6 = { latwy: 24, sredni: 32, trudny: 37, legenda: 41 }, WZR = { latwy: 1.8, sredni: 2.2, trudny: 2.6, legenda: 2.8 }, ARM = { latwy: 0.4, sredni: 0.6, trudny: 0.75, legenda: 0.85 };
   const sila = (s, n) => Z.silaWojska(s, n) / Math.max(0.1, Z.silaWojska(s, STARE(s))), m0 = s => s.misja;
   const sojusz = (s, n) => !!(s.misja.d.gwar || d(s).gwar || Z.sojusznicy(s, n).some(x => Z.scen(s).grywalne.includes(x)));
   const gwarant = (s, n) => mocni(s, n).filter(x => x !== STARE(s)).sort((a, b) => Z.relacja(s, n, b) - Z.relacja(s, n, a) || (a < b ? -1 : 1))[0];

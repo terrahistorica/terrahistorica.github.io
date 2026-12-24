@@ -396,7 +396,7 @@
     for (const x of kto) ucz[x] = Z.wkladWojenny(stan, x, prz);
     // wojna się kończy: wszyscy sojusznicy zwycięzcy zawierają pokój z pokonanym
     for (const x of Z.wrogowie(stan, prz)) if (x === n || Z.wSojuszu(stan, x, n)) { stan.wojny = stan.wojny.filter(w => !((w.a === x && w.b === prz) || (w.a === prz && w.b === x))); stan.relacje[W.klucz(x, prz)] = F.konferencja.relacje; }
-    const k = { id: stan.nastepneId++, prz, ucz, start: Object.assign({}, ucz), wzieli: [], do: stan.runda + F.konferencja.czas }; stan.konf = (stan.konf || []).concat(k);
+    const k = { id: stan.nastepneId++, prz, ucz, start: Object.assign({}, ucz), wzieli: [], do: stan.runda + F.konferencja.czas }; stan.konf = (stan.konf || []).concat(k); if (stan.misja && stan.misja.n === prz) stan.misja.konf = stan.runda;   // wyzwania obronne liczą podpis
     wpis(stan, `🕊️ Konferencja pokojowa: ${naz(stan, prz)} przyjmuje warunki zwycięzców (${kto.map(x => `${naz(stan, x)} ${ucz[x]} pkt`).join(', ')}).`, 'wazne', kto.concat(prz));
     for (const x of kto) if (!czlowiek(stan.narody[x])) wybierzAI(stan, k, x);
     if (stan.konf && stan.konf.includes(k)) zamknij(stan, k); W.przeliczFronty(stan);

@@ -31,7 +31,7 @@
       ${D.kraje.length > 1 ? `<h3 class="sekcja">Państwo</h3><div class="panstwa-wybor">${D.kraje.map(n => `<button class="${n === wyb.n ? 'wybrany' : ''}" data-kraj="${n}">${kropka(sc.narody[n].kolor)}${esc(sc.narody[n].nazwa)}</button>`).join('')}</div>` : ''}
       <h3 class="sekcja">Poziom trudności ${temat('wyzwania')}</h3>
       <div class="panstwa-wybor">${Object.entries(R.poziomy).map(([k, P]) => `<button class="${k === wyb.poz ? 'wybrany' : ''}" data-poz="${k}">${esc(P.nazwa)}${(WO.medale()[id] || {})[k] ? ' ' + ZNAK[WO.medale()[id][k]] : ''}</button>`).join('')}</div>
-      <div class="opis">${esc(R.poziomy[wyb.poz].opis)}</div>
+      <div class="opis">${esc(M.opisPoziomuMisji(D, wyb.poz))}</div>
       ${D.medale ? `<h3 class="sekcja">Medale</h3><div class="mi-medale">${D.medale.map((x, i) => `<div class="${med > i ? 'jest' : ''}"><span>${ZNAK[i + 1]}</span><span>${esc(x)}</span></div>`).join('')}</div>` : ''}
       <div class="stopka"><button id="mi-wstecz">← Wstecz</button><button class="glowny" id="mi-start">Rozpocznij ▶</button></div>`, { zamykalne: false, klasa: 'srednie' });
     o.querySelectorAll('[data-kraj]').forEach(b => b.onclick = () => { wyb.n = b.dataset.kraj; WO.wybierzMisje(id, wstecz); });

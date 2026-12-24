@@ -665,6 +665,12 @@
       if (brak.length) { if (chce) for (const [s, q] of brak) chce[s] = Math.max(chce[s] || 0, q + (zuz[s] || 0) * 4); break; }
       if ((wolne() >= k.pieniadze * 1.2 + 20 || (odlozone >= k.pieniadze && N.skarb >= k.pieniadze)) && M.akcja(stan, n, { typ: 'buduj', budynek: f, tryb: 'budowa' }).ok) { budzet = Math.max(0, budzet - k.pieniadze); if (++postawione >= (mocarstwo && budzet > 40 ? 2 : 1)) break; }
     }
+    // bogate mocarstwo z zapchanymi fabrykami stawia drugą tego samego rodzaju
+    if (bogacz && !postawione && budzet > 20) {
+      const f = M.FABRYKI.filter(x => N.bud[x] === 1 && !N.budowy.some(b => b.typ === x) && M.liczbaBudynkow(stan, n, x, true) < M.BUDYNKI[x].max && M.czasProdukcji(stan, n, x) > 2).sort((x, y) => M.czasProdukcji(stan, n, y) - M.czasProdukcji(stan, n, x))[0];
+      const k = f && M.kosztBudowy(stan, n, f, 'budowa');
+      if (k && k.pieniadze <= budzet && Object.entries(k.sur).every(([s, q]) => N.sur[s] >= q + (zuz[s] || 0)) && M.akcja(stan, n, { typ: 'buduj', budynek: f, tryb: 'budowa' }).ok) budzet -= k.pieniadze;
+    }
     // zamówienie: we własnej fabryce, a gdy jej nie ma – u najtańszego sprzedawcy; nie więcej niż ~3 tury produkcji naprzód
     const zamow = (typ, ile) => {
       const S = M.SPRZET[typ];
@@ -1094,14 +1100,17 @@
       }
       if (najl) wypowiedz(stan, n, najl);
     }
-    // koalicja: człowiek prowadzi wojnę – państwa, które go nie lubią, czasem dołączają do jego przeciwników
+    // koalicja: człowiek prowadzi wojnę – państwa, które go nie lubią, czasem dołączają do jego przeciwników;
+    // tylko mocarstwa, sąsiedzi i sojusznicy przeciwnika, i tylko do trzech wrogów naraz (wcześniej dołączały dalekie maleństwa)
     if (!pat && T.koalicja > 0 && !M.wrogowie(stan, n).length && N.d.wojsko >= 2 && N.d.stabilnosc > -2) {
       for (const h of ludzie(stan)) {
         const wr = M.wrogowie(stan, h);
-        if (h === n || !wr.length || M.ochronaStartu(stan, h) || M.wSojuszu(stan, n, h) || M.pakt(stan, n, h) || M.relacja(stan, n, h) >= 0) continue;
+        if (h === n || !wr.length || wr.length >= (T.koalicja >= 0.2 ? 3 : 2) || M.ochronaStartu(stan, h) || M.wSojuszu(stan, n, h) || M.pakt(stan, n, h)) continue;
+        const druh = wr.some(x => M.wSojuszu(stan, n, x)), moc = M.mocarstwo(stan, n);
+        if (!druh && !moc && !M.styk(stan, n, h) || M.relacja(stan, n, h) >= (druh ? 0 : -15)) continue;
         if (!wr.some(x => M.wSojuszu(stan, n, x) || M.relacja(stan, n, x) >= 0)) continue;
         if (M.silaWojska(stan, n) + wr.reduce((a, x) => a + M.silaWojska(stan, x), 0) < M.silaWojska(stan, h) * 0.9) continue;
-        if (M.los(stan) < T.koalicja * 0.3) { wypowiedz(stan, n, h); break; }
+        if (M.los(stan) < T.koalicja * (druh ? 1 : moc ? 0.6 : 0.3)) { wypowiedz(stan, n, h); break; }
       }
     }
     // mobilizacja w czasie wojny, gdy są surowce

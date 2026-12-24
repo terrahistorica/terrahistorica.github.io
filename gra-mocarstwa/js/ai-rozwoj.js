@@ -36,7 +36,7 @@
 
   // lista inwestycji: { co, zwrot (tury), pieniadze, sur, zrob() }, od najszybciej zwracającej się
   AI.inwestycjeDoWyboru = function (stan, n) {
-    const N = stan.narody[n], p = M.podatki(stan, n), m = Math.max(0.3, p.mnoznik), Zy = R.rozbudowa.zyski, l = [], zuz = M.zuzycie(stan, n).razem;
+    const N = stan.narody[n], p = M.podatki(stan, n), m = Math.max(0.3, p.mnoznik) * Math.max(0.35, M.zostajeZPodatkow(stan, n, p.brutto)), Zy = R.rozbudowa.zyski, l = [], zuz = M.zuzycie(stan, n).razem;
     const dodaj = (co, k, zysk, zrob) => { if (k && zysk > 0.01) l.push({ co, zwrot: (k.pieniadze + wartosc(k.sur)) / zysk, pieniadze: k.pieniadze, sur: k.sur || {}, zrob }); };
     const pkb = {}, pkbT = t => (pkb[t] === undefined ? (pkb[t] = M.BUDYNKI[t].pkb ? M.pkbTypu(stan, n, t) : 0) : pkb[t]);
     // rozbudowa: PKB budynku razy przyrost; farma, kopalnia, huta – wartość towaru

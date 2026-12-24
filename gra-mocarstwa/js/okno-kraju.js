@@ -63,7 +63,7 @@
     const wiersz = (nazwa, ik, co, lista, nazwy, wybrany, akcja) => { const cz = M.czekaBudzet(s, ja, co);
       return `<h3 class="sekcja">${ik} ${nazwa}${cz ? ` <small class="wyciszony">zmiana za ${t(cz)}</small>` : ''}</h3><div class="kr-poziomy">${lista.map((x, i) => `<button class="${i === wybrany ? 'wybrany' : ''}" data-wp='${json(Object.assign({ typ: 'kraj' }, akcja, { p: i }))}' ${i === wybrany || cz ? 'disabled' : ''} aria-pressed="${i === wybrany}"><b>${nazwy[i]}</b>${zmiany(x)}</button>`).join('')}</div>`; };
     const B = ['Mało', 'Zwykle', 'Dużo'];
-    return `<div class="wp-cechy"><span>Podatki na turę <b>${kasa(p.netto)}</b></span></div>
+    return `<div class="wp-cechy"><span>Podatki na turę <b>${kasa(p.brutto)}</b></span>${p.panstwo >= 1 ? `<span>Koszty państwa <b>−${kasa(p.panstwo)}</b></span>` : ''}<span>Do skarbca <b>${kasa(p.netto)}</b></span></div>
       ${wiersz('Podatki', '🧾', 'p', K.podatki, ['Niskie', 'Zwykłe', 'Wysokie'], kr.p, { co: 'podatki' })}
       ${wiersz('Wojsko', '🎖️', 'woj', K.budzet.woj, B, kr.b.woj, { co: 'budzet', dz: 'woj' })}
       ${wiersz('Nauka', '🎓', 'nau', K.budzet.nau, B, kr.b.nau, { co: 'budzet', dz: 'nau' })}

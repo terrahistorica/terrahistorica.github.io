@@ -219,6 +219,7 @@ Starsze zapisy (v16/v17) się nie wczytują. Wszystkie liczby są w `ZASADY.mias
   - **dyplomacja** – ambasady i konsulaty w wybranych państwach (🏛 w Dyplomacji): ambasada 200 mln $, +0,5 kroku, co turę relacje +2 (do +60), kontrakty u gospodarza −5%, w negocjacjach liczy się jak +10 relacji; konsulat 80 mln $, +0,2 kroku, +1, −2%, +4. Każda następna placówka droższa o 12%; wojna z gospodarzem ją zamyka. Do traktatów nie są potrzebne;
   - **stabilność** dąży o 2% na turę do poziomu docelowego wyliczanego z sytuacji kraju (szpitale, wzrost PKB, wojny i ich wynik, utracone ziemie, afery, obce siatki, braki paliw, zależność od patrona, opozycja, dług) – raport tury pokazuje składniki;
   - **korupcja i wpływy** to afery i obce siatki agentów w konkretnych budynkach. Afera pojawia się sama (szansa rośnie z liczbą budynków, maleje z kontrwywiadem i poparciem) albo z cudzej operacji. **Śledztwo** (przycisk w „Działach państwa” albo w dymku budynku) sprawdza koło o promieniu 3° na mapie: każdą sprawę wykrywa z szansą 45% + 6% za poziom kontrwywiadu (siatkę trudniej, gdy sponsor ma silny wywiad); na turę 1 śledztwo + 1 za każde 3 poziomy kontrwywiadu. Wykryta afera: **wymiana kadry** za połowę wartości budynku (budynek zostaje). Wykryta siatka: **wydalenie agentów** (relacje ze sponsorem −15). Liczby: `ZASADY.korupcja`, `ZASADY.sledztwo`, `ZASADY.stabilnosc`, `ZASADY.placowki`, `ZASADY.naukowcy`.
+- **Koszty państwa** (`Z.kosztPanstwa`, liczby `ZASADY.panstwo`): im większe podatki mocarstwa, tym większa ich część znika na utrzymanie państwa (maks·b²/(b+próg)); nie dotyczy małych krajów, wyzwań ani kampanii.
 - **Tura (kwartał):** podatki (około 1% PKB) → dostawy z kontraktów (płatne co turę) → produkcja fabryk zbrojeniowych → sklep (działy państwa i śledztwa, infrastruktura, sprzęt wojskowy, zbrojenia, operacje tajne) → dyplomacja (placówki, naukowcy, kontrakty, negocjacje). Raport kwartalny jest podzielony na rozwijane kategorie (kraj, dostawy, kontrakty, zadania, układy, wojna, reszta).
 - **Pieniądze** są w milionach i miliardach dolarów.
 - **Surowce:** masowe liczone w tonach (1 jednostka = 1000 t), cenne w kilogramach (1 jednostka = 10 kg). Źródła: kontrakty, własne kopalnie, czarny rynek, pomoc i negocjacje.
@@ -257,6 +258,12 @@ Scenariusze 1914, 1936, 1945, 1962 i 2026 dają mapę i epokę. Każde państwo 
 ### Gra na jednym kontynencie (24.12.2026)
 W oknie „Wybierz scenariusz” u góry wybiera się cały świat albo kontynent: Europa, Afryka, Ameryki, Azja i Australia (każdy z lat 1914, 1936, 1945, 1962, 2026). Można grać dowolnym państwem kontynentu, także kolonią (jest tu osobnym krajem). Gra 8–12 państw z równymi siłami; różnią się złożami, położeniem i jednym małym bonusem. Reszta kontynentu jest neutralna, a świat poza nim to tylko rynek światowy (Kontrakty → Rynek światowy). Progi zwycięstwa liczą się z kontynentu. Kod: `js/kontynent.js`, miasta małych krajów: `scenariusze/kontynenty.js`.
 
+### Wyzwania i kampanie (24.12.2026)
+- **Wyzwania** – 8 zadań z historii (Wyścig zbrojeń, Kto pierwszy na Księżycu, Trzynaście dni, Wrzesień, Mały wśród wielkich, Imperium na krawędzi, Cud gospodarczy, Żelazna kurtyna): państwo, cel, limit tur i medal.
+- **Kampanie państwem** – 4 wymyślone historie po 6 rozdziałów: Państwo z niczego, Wielka ciemność, Czerwony zegar, Korona i popiół.
+- **Kampanie organizacją** – 9 historii po 6 rozdziałów na osobnym ekranie: firma, kartel, koncern medialny, prywatna armia, bank, tajna służba, rewolucja, handlarz bronią, pogromca karteli.
+- Poziomy: Łatwy, Średni, Trudny, Legenda (jedna porażka kończy kampanię). Pomysły i decyzje: `POMYSLY-WYZWANIA.md`.
+
 ## Pliki
 | Plik | Co robi |
 |---|---|
@@ -287,6 +294,11 @@ W oknie „Wybierz scenariusz” u góry wybiera się cały świat albo kontynen
 | `js/ekspansja-polnoc.js`, `scenariusze/grenlandia.js` | wyprawy polarne, Arktyka, Grenlandia jako osobny kraj |
 | `js/satelity.js`, `js/okno-satelity.js` | rozkazy dla satelity i wybór po wygranej wojnie |
 | `js/okno-czasu.js` | licznik czasu gry |
+| `scenariusze/wyzwania.js`, `js/misje.js`, `js/wyzwania.js` | wyzwania: scenariusze, wspólna podstawa (cele, sceny, medale) i 8 zadań |
+| `scenariusze/kampanie.js`, `js/kampanie*.js`, `js/okno-kampanii.js` | kampanie państwem i okno wyboru |
+| `js/organizacja.js`, `js/org-*.js`, `js/okno-organizacji.js`, `scenariusze/organizacje.js` | kampanie organizacją: wspólne zasady, dziewięć historii, ekran i mapy regionów |
+| `js/kontynent.js`, `scenariusze/kontynenty.js` | gra na jednym kontynencie |
+| `js/ai-rozwoj.js` | plan inwestycji i zbrojeń komputera – liczby według poziomu trudności |
 | `js/okno-ekspansji.js`, `js/okno-ekspansji-obszary.js`, `js/mapa-ekspansja.js` | okno „Ekspansja” i sektory na mapie |
 | `js/epoki.js` | **wydarzenia z datami, nazwy sprzętu i technologie dla 1914, 1945, 1962 i historycznego 1936** |
 | `mapy/*.geojson` | uproszczone granice terytoriów |

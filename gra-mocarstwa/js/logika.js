@@ -609,7 +609,7 @@
     // fuzja firm: dwie firmy z jednego miasta w jedną; koszt = koszt × ich PKB (mld $), zysk rośnie co turę o „wzrost” (najwyżej ×max), pracownicy (tys.)
     fuzja: { koszt: 2, wzrost: 0.07, max: 4, pracownicy: 150 },
     podatkiBaza: 37, podatkiZaGospodarke: 10,
-    podatkiTech: 0.03, podatkiStab: 0.04, podatkiKorupcja: 0.06, podatkiWplywy: 0.04, podatkiUmowa: 0.08,
+    panstwo: { maks: 0.7, prog: 900 }, podatkiTech: 0.03, podatkiStab: 0.04, podatkiKorupcja: 0.06, podatkiWplywy: 0.04, podatkiUmowa: 0.08,
     okupacja: 0.5,                 // zdobyte ziemie dają połowę
     // sklep
     doplataKorupcja: 0.03,
@@ -1525,6 +1525,11 @@
   // kryzys światowy, który dotyka państwo n (null, gdy żadnego nie ma albo zdolność „Odporni na kryzysy” przed nim chroni)
   const kryzysU = (stan, n) => (stan.kryzys && !(n && Z.zd(stan, n).bezKryzysow) ? stan.kryzys : null);
   Z.kryzysU = kryzysU;
+  // koszty państwa (24.12.2026): szkoły, szpitale, emerytury, drogi – im bogatszy kraj, tym większa część podatków idzie na nie;
+  // hamują ucieczkę najbogatszego i nadmiar pieniędzy w końcówce; wyzwania i kampanie ich nie mają (osobne wyrównanie)
+  Z.kosztPanstwa = function (stan, n, b) { const K = Z.ZASADY.panstwo; return stan.misja || !(b > 0) || !Z.mocarstwo(stan, n) ? 0 : K.maks * b * b / (b + K.prog); };
+  // jaka część dodatkowego dolara podatków zostaje w skarbcu (dla wyliczeń „kiedy się zwróci”)
+  Z.zostajeZPodatkow = function (stan, n, b) { const K = Z.ZASADY.panstwo; return stan.misja || !(b > 0) || !Z.mocarstwo(stan, n) ? 1 : 1 - K.maks * (b * b + 2 * b * K.prog) / ((b + K.prog) * (b + K.prog)); };
   Z.podatki = function (stan, n) {
     const p = brutto(stan, n);
     const oddaje = Z.daniny(stan, n, p.brutto).reduce((a, x) => a + x.ile, 0);
@@ -1533,7 +1538,8 @@
     for (const x of platnicy) if (stan.narody[x].zyje) for (const d of Z.daniny(stan, x)) if (d.dla === n) dostaje += d.ile;
     // stały dochód ze zdolności (np. opłaty za Kanał Sueski)
     const inne = Z.oplatyOdKontraktow(stan, n) + (Z.zd(stan, n).dochod || 0) + (Z.zd(stan, n).zaUmowe || 0) * Z.umowyNarodu(stan, n).length + Z.haki.dochod.reduce((a, f) => a + f(stan, n), 0);
-    return { podstawa: zaokr(p.podstawa), mnoznik: zaokr(p.mnoznik, 100), brutto: zaokr(p.brutto), oddaje: zaokr(oddaje), dostaje: zaokr(dostaje), inne, netto: zaokr(p.brutto - oddaje) };
+    const panstwo = Z.kosztPanstwa(stan, n, p.brutto - oddaje);   // liczone od tego, co zostaje po trybucie i koncesjach
+    return { podstawa: zaokr(p.podstawa), mnoznik: zaokr(p.mnoznik, 100), brutto: zaokr(p.brutto), oddaje: zaokr(oddaje), panstwo: zaokr(panstwo), dostaje: zaokr(dostaje), inne, netto: zaokr(p.brutto - oddaje - panstwo) };
   };
 
   Z.pojemnosc = (stan, n) => Math.floor(Z.ZASADY.pojemnosc + Z.ZASADY.pojemnoscMagazynu * mocTypu(stan.narody[n], 'magazyn')
@@ -3804,7 +3810,7 @@
     const daniny = Z.daniny(stan, n, p.brutto), nazwyDanin = { przywilej: 'przywileje', koncesja: 'koncesje', trybut: 'trybut dla patrona', siatka: 'obca siatka agentów' };
     if (N.cla > 0) N.raport.push(`🛃 Cła za towary przewożone przez twój kraj (od poprzedniej tury): +${Z.kasa(N.cla)}.`);
     N.cla = 0;
-    N.raport.push(`Podatki: +${Z.kasa(p.netto)}${p.oddaje ? ` (kolejne ${Z.kasa(p.oddaje)} oddano innym państwom: ${[...new Set(daniny.map(x => nazwyDanin[x.co]))].join(', ')})` : ''}.`);
+    N.raport.push(`Podatki: +${Z.kasa(p.netto)}${p.panstwo >= 1 ? `, po odjęciu ${Z.kasa(p.panstwo)} kosztów państwa` : ''}${p.oddaje ? ` (kolejne ${Z.kasa(p.oddaje)} oddano innym państwom: ${[...new Set(daniny.map(x => nazwyDanin[x.co]))].join(', ')})` : ''}.`);
     for (const x of daniny) stan.narody[x.dla].skarb = zaokr(stan.narody[x.dla].skarb + x.ile);
     finansujOpozycje(stan, n);
     hak('tura', stan, n, N);

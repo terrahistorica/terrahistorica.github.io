@@ -27,6 +27,14 @@ Zamówione razem z trybem wyzwań i kampanii (POMYSLY-WYZWANIA.md). Praca bez st
 - Na Trudnym rywale mają koszty niższe o 15% (było 5%). Na Łatwym i Średnim nie mają żadnych dopłat.
 - Progi dróg „Hegemon” i „Potęga gospodarcza” wyższe (Hegemon 10% krajów zamiast 7% w nowych czasach, Potęga 5% PKB świata zamiast 4%), bo wpływy są tańsze, a gospodarki rosną szybciej.
 
+- **Koalicja przeciw graczowi:** do wojny z tobą dołączają tylko mocarstwa, sąsiedzi i sojusznicy przeciwnika, i tylko gdy cię nie lubią. Najwyżej dwóch wrogów naraz (na Trudnym trzech). Wcześniej potrafiły dołączyć dalekie maleństwa.
+- Bogate mocarstwo z zapchaną fabryką broni stawia drugą taką samą.
+
+### Koszty państwa (nowa zasada)
+- Im większe podatki, tym większa ich część idzie na utrzymanie państwa. Przy 2 mld $ na turę to ok. 13%, przy 10 mld ok. 37%, przy 50 mld ok. 59%. Płacą tylko mocarstwa, każde według tego samego wzoru; w wyzwaniach i kampaniach nikt.
+- Po co: bez tego lider po kilkunastu turach uciekał reszcie i partia kończyła się sama. Teraz rośnie dalej, ale rywale go widzą.
+- Liczby: `ZASADY.panstwo` (maks 0.7, próg 900).
+
 ### Opłacalność
 - Nadwyżka prądu z własnych elektrowni sprzedaje się sama (9 mln $ za 1 GW na turę), więc elektrownie, wiatraki i panele wreszcie się zwracają.
 - Większe premie z dużych miast (od poziomu 5), kolei i portu.

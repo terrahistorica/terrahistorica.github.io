@@ -201,23 +201,32 @@
   const okup = (s, n) => Math.min(1, Z.okupacjeFrontowe(s).filter(o => o.komu === n).reduce((a, o) => a + o.ulamek, 0));
   const NIEM = '255', ZSRR = '365', POL = '290';
   const oslab = (s, x, m, ile) => { const N = s.narody[x]; if (!N || !N.zyje) return; W.dodajUlamek(N, 'wojsko', ile * P(m).sila); W.dodajSprzet(N, 'abrams', Math.round(4 * ile * P(m).sila)); W.dodajSprzet(N, 'f16', Math.round(6 * ile * P(m).sila)); W.synchronizuj(s, x); };
+  // oblężenie: gdy wróg trzyma prawie cały kraj przez kilka tur z rzędu, stolica pada (24.12.2026 – wcześniej broniła się w nieskończoność)
+  const NAPOR = { latwy: 1, sredni: 1, trudny: 1.4, legenda: 1.7 }, NAWALA = { latwy: 1, sredni: 1.1, trudny: 2.2, legenda: 2.6 };   // o ile mocniejszy jest napastnik ponad zwykłą siłę rywali
+  const OBL = { latwy: 5, sredni: 4, trudny: 3, legenda: 2 }, PROG_OBL = 0.9;
+  const oblezenie = (s, n, m) => { m.d.obl = okup(s, n) >= PROG_OBL ? (m.d.obl || 0) + 1 : 0; if (m.d.obl && m.d.obl < OBL[m.poz]) rap(s, `🏰 Wróg zajmuje prawie cały kraj. Stolica wytrzyma jeszcze ${OBL[m.poz] - m.d.obl} ${OBL[m.poz] - m.d.obl === 1 ? 'turę' : 'tury'}.`); };
+  const padla = m => (m.d.obl || 0) >= OBL[m.poz], stanObl = m => (m.d.obl ? `oblężona, tur do upadku: ${Math.max(0, OBL[m.poz] - m.d.obl)}` : null);
+  // warunki zwycięzców podpisane na konferencji: na Łatwym i Średnim najwyżej brązowy medal, wyżej – porażka
+  const podpis = m => m.konf && ['trudny', 'legenda'].includes(m.poz), brazowy = m => !!m.konf;
+  const opisObl = poz => (['trudny', 'legenda'].includes(poz) ? ' Podpis pod warunkami zwycięzców oznacza porażkę.' : ' Podpis pod warunkami zwycięzców to najwyżej brązowy medal.') + ` Gdy wróg zajmuje ponad 90% kraju przez ${OBL[poz] || OBL.sredni} ${(OBL[poz] || OBL.sredni) === 5 ? 'tur' : 'tury'} z rzędu, stolica pada.`;
   dodaj('wrzesien', {
-    nazwa: 'Wrzesień', ikona: '🛡️', scenariusz: '1936h', kraje: [POL], limit: 20, rywale: 'normalny',
+    nazwa: 'Wrzesień', ikona: '🛡️', scenariusz: '1936h', kraje: [POL], limit: 20, stalyLimit: true, obrona: true, rywale: 'normalny',   // obrona do ustalonej daty – krótszy limit byłby ułatwieniem
     opis: 'Rok 1936. Masz trzy i pół roku, żeby przygotować Polskę na to, co przyjdzie we wrześniu 1939.',
-    cel: 'Obroń stolicę do końca 1940 roku.', trudne: 'W III kwartale 1939 uderzają Niemcy, a w następnej turze ZSRR.',
+    cel: poz => 'Obroń stolicę do końca 1940 roku.' + opisObl(poz), trudne: 'W III kwartale 1939 uderzają Niemcy, a w następnej turze ZSRR.',
     medale: ['stolica obroniona', 'w dniu końca wróg zajmuje najwyżej 40% kraju', 'najwyżej 15% kraju'],
     start(s, n, m) { m.d = { max: 0 }; s.narody[n].ochr = 14; m.stala = 1; },
     wyd: [[4, s => Z.pokazScene(s, 'cop')], [8, s => Z.pokazScene(s, 'szyfr')], [11, s => Z.pokazScene(s, 'zadania')], [13, s => Z.pokazScene(s, 'gwarancje')],
-      [15, (s, n, m) => { s.narody[n].ochr = 0; oslab(s, NIEM, m, 3.6); if (!Z.wSojuszu(s, n, NIEM)) wojna(s, NIEM, n); Z.pokazScene(s, 'swit'); }],
-      [16, (s, n, m) => { if (m.d.wschod) return; oslab(s, ZSRR, m, 2.6); wojna(s, ZSRR, n); rap(s, '⚔ Wojska radzieckie przekraczają wschodnią granicę.'); }], [18, s => Z.pokazScene(s, 'zima')]],
+      [15, (s, n, m) => { s.narody[n].ochr = 0; oslab(s, NIEM, m, 3.6 * NAWALA[m.poz]); if (!Z.wSojuszu(s, n, NIEM)) wojna(s, NIEM, n); Z.pokazScene(s, 'swit'); }],
+      [16, (s, n, m) => { if (m.d.wschod) return; oslab(s, ZSRR, m, 2.6 * NAWALA[m.poz]); wojna(s, ZSRR, n); rap(s, '⚔ Wojska radzieckie przekraczają wschodnią granicę.'); }], [18, s => Z.pokazScene(s, 'zima')]],
     runda(s, n, m) {
       m.d.max = Math.max(m.d.max, okup(s, n)); const t = Z.turaMisji(s);
       if (t < 14) for (const x of [NIEM, ZSRR]) if (Z.wWojnie(s, x, n)) pokoj(s, x, n);   // wojna przychodzi w swoim czasie
-      if (t >= 15 && t < 19) oslab(s, NIEM, m, 0.5);
+      if (t >= 15 && t < (NAWALA[m.poz] > 2 ? 20 : 19)) oslab(s, NIEM, m, 0.5 * NAWALA[m.poz]);
+      oblezenie(s, n, m);
     },
-    porazka: (s, n) => (Z.patron(s, n) ? 'Rząd podpisuje kapitulację.' : null),
-    czesci: (s, n) => [{ opis: 'Stolica', jest: 1, cel: 1, ok: !Z.patron(s, n) && zyje(s, n), t: 'broni się' }, { opis: 'Zajęta część kraju', jest: 1 - okup(s, n), cel: 1, ok: true, pas: okup(s, n), t: `${Math.round(okup(s, n) * 100)}%`, zle: okup(s, n) > 0.4 }],
-    ok: (s, n) => zyje(s, n) && !Z.patron(s, n), medal: (s, n) => { const o = okup(s, n); return o <= 0.15 ? 3 : o <= 0.4 ? 2 : 1; },
+    porazka: (s, n) => (Z.patron(s, n) || podpis(s.misja) ? 'Rząd podpisuje kapitulację.' : padla(s.misja) ? 'Kończy się woda, potem amunicja. Stolica pada.' : null),
+    czesci: (s, n) => [{ opis: 'Stolica', jest: 1, cel: 1, ok: !Z.patron(s, n) && zyje(s, n), t: stanObl(s.misja) || 'broni się', zle: !!s.misja.d.obl }, { opis: 'Zajęta część kraju', jest: 1 - okup(s, n), cel: 1, ok: true, pas: okup(s, n), t: `${Math.round(okup(s, n) * 100)}%`, zle: okup(s, n) > 0.4 }],
+    ok: (s, n) => zyje(s, n) && !Z.patron(s, n), medal: (s, n, m) => { const o = okup(s, n); return brazowy(m) ? 1 : o <= 0.15 ? 3 : o <= 0.4 ? 2 : 1; },
     final: 'Nad stolicą dalej wisi ta sama flaga.',
     dzialania: {
       fortyfikacje: { ikona: '🧱', nazwa: 'Umocnienia na granicy', opis: 'siła wojska +6% do końca wyzwania; najwyżej 4 razy', koszt: 24, blad: (s, n, m) => ((m.d.fort || 0) >= 4 ? 'Wszystkie odcinki umocnione.' : m.d.fortR === s.runda ? 'Raz na turę.' : null), zrob(s, n, m) { m.d.fort = (m.d.fort || 0) + 1; m.d.fortR = s.runda; Z.modMisji(s, 'Umocnienia', { sila: 0.06 }); return `Odcinki: ${m.d.fort} z 4.`; } },
@@ -247,16 +256,17 @@
   // =============================================================================================================================
   const WROG = { 340: ['300', '355', '255'], 211: ['255', '300', null] };   // [pierwszy (tura 3), drugi (tura 8), trzeci (tura 11)]
   dodaj('maly', {
-    nazwa: 'Mały wśród wielkich', ikona: '🏔️', scenariusz: '1914h', kraje: ['340', '211'], limit: 20,
-    opis: 'Rok 1914. Małe państwo leży tam, gdzie wielkie wytyczyły sobie drogę.', cel: 'Przetrwaj jako wolne państwo do końca 1918 roku.',
+    nazwa: 'Mały wśród wielkich', ikona: '🏔️', scenariusz: '1914h', kraje: ['340', '211'], limit: 20, stalyLimit: true, obrona: true,
+    opis: 'Rok 1914. Małe państwo leży tam, gdzie wielkie wytyczyły sobie drogę.', cel: poz => 'Przetrwaj jako wolne państwo do końca 1918 roku.' + opisObl(poz),
     trudne: 'W III kwartale 1914 uderza silniejszy sąsiad. Sam nie wygrasz.', medale: ['państwo istnieje', 'nie straciłeś żadnego terytorium', 'żadna wojna już nie trwa albo front jest po twojej stronie'],
     start(s, n, m) { m.d = { t0: Z.terytoriaNarodu(s, n).length, pom: 0 }; s.narody[n].ochr = 2; },
-    wyd: [[2, s => Z.pokazScene(s, 'ultimatum')], [3, (s, n, m) => { s.narody[n].ochr = 0; const [a] = WROG[n]; oslab(s, a, m, 1.7); wojna(s, a, n); rap(s, `⚔ ${naz(s, a)} uderza.`); }],
-      [6, s => Z.pokazScene(s, 'tyfus')], [8, (s, n, m) => { const b = WROG[n][1]; if (m.poz !== 'latwy' && b && !m.d.neut) { oslab(s, b, m, 1); wojna(s, b, n); } }], [11, (s, n, m) => { const c = WROG[n][2]; if (m.poz !== 'latwy' && c) { oslab(s, c, m, 0.6); wojna(s, c, n); rap(s, `⚔ ${naz(s, c)} wysyła swoją armię na pomoc.`); } }], [9, s => Z.pokazScene(s, 'odwrot')], [13, s => Z.pokazScene(s, 'front')], [17, s => Z.pokazScene(s, 'pokoj')]],
-    porazka: (s, n) => (Z.patron(s, n) ? 'Kraj istnieje już tylko na papierze cudzego urzędu.' : null),
-    czesci: (s, n, m) => { const t = Z.terytoriaNarodu(s, n).length, w = Z.wrogowie(s, n); return [{ opis: 'Wolność', jest: 1, cel: 1, ok: zyje(s, n) && !Z.patron(s, n), t: 'utrzymana' }, { opis: 'Terytoria', jest: t, cel: m.d.t0, ok: true, t: `${t} / ${m.d.t0}`, zle: t < m.d.t0 }, { opis: 'Zajęta część kraju', jest: 1, cel: 1, ok: true, pas: okup(s, n), t: `${Math.round(okup(s, n) * 100)}%`, zle: okup(s, n) > 0.5 }, { opis: 'Wojny', jest: 1, cel: 1, ok: true, t: String(w.length) }]; },
+    wyd: [[2, s => Z.pokazScene(s, 'ultimatum')], [3, (s, n, m) => { s.narody[n].ochr = 0; const [a] = WROG[n]; oslab(s, a, m, m.poz === 'latwy' ? 1.7 : 2.4 * NAPOR[m.poz]); wojna(s, a, n); rap(s, `⚔ ${naz(s, a)} uderza.`); }],
+      [6, s => Z.pokazScene(s, 'tyfus')], [8, (s, n, m) => { const b = WROG[n][1]; if (m.poz !== 'latwy' && b && !m.d.neut) { oslab(s, b, m, 1.6 * NAPOR[m.poz]); wojna(s, b, n); } }], [11, (s, n, m) => { const c = WROG[n][2]; if (m.poz !== 'latwy' && c) { oslab(s, c, m, 1.2 * NAPOR[m.poz]); wojna(s, c, n); rap(s, `⚔ ${naz(s, c)} wysyła swoją armię na pomoc.`); } }], [9, s => Z.pokazScene(s, 'odwrot')], [13, s => Z.pokazScene(s, 'front')], [17, s => Z.pokazScene(s, 'pokoj')]],
+    runda(s, n, m) { const t = Z.turaMisji(s), a = WROG[n][0]; if (m.poz !== 'latwy' && t > 3 && t < 15 && Z.wWojnie(s, a, n)) oslab(s, a, m, 0.25 * NAPOR[m.poz]); oblezenie(s, n, m); },
+    porazka: (s, n) => (Z.patron(s, n) || podpis(s.misja) ? 'Kraj istnieje już tylko na papierze cudzego urzędu.' : padla(s.misja) ? 'Ostatni pociąg z rządem odjeżdża bez biletów powrotnych. Stolica pada.' : null),
+    czesci: (s, n, m) => { const t = Z.terytoriaNarodu(s, n).length, w = Z.wrogowie(s, n); return [{ opis: 'Wolność', jest: 1, cel: 1, ok: zyje(s, n) && !Z.patron(s, n), t: stanObl(m) || 'utrzymana', zle: !!m.d.obl }, { opis: 'Terytoria', jest: t, cel: m.d.t0, ok: true, t: `${t} / ${m.d.t0}`, zle: t < m.d.t0 }, { opis: 'Zajęta część kraju', jest: 1, cel: 1, ok: true, pas: okup(s, n), t: `${Math.round(okup(s, n) * 100)}%`, zle: okup(s, n) > 0.5 }, { opis: 'Wojny', jest: 1, cel: 1, ok: true, t: String(w.length) }]; },
     ok: (s, n) => zyje(s, n) && !Z.patron(s, n),
-    medal: (s, n, m) => { const cale = Z.terytoriaNarodu(s, n).length >= m.d.t0, w = Z.wrogowie(s, n); return cale && w.every(x => Z.postep(s, n, x) >= 0) ? 3 : cale ? 2 : 1; },
+    medal: (s, n, m) => { const cale = Z.terytoriaNarodu(s, n).length >= m.d.t0, w = Z.wrogowie(s, n); return brazowy(m) ? 1 : cale && w.every(x => Z.postep(s, n, x) >= 0) ? 3 : cale ? 2 : 1; },
     final: 'Na konferencji pokojowej twój delegat siedzi przy tym samym stole co wielcy.',
     dzialania: {
       pomoc: { ikona: '📦', nazwa: 'Poproś wielkich o pomoc', opis: 'dostawa armat i samolotów, tym większa, im lepsze relacje z Francją, Wielką Brytanią i Rosją', koszt: 4, blad: (s, n, m) => (m.d.pom && s.runda - m.d.pom < 2 ? 'Raz na 2 tury.' : null), zrob(s, n, m) { m.d.pom = s.runda; const r = ['220', '200', '365'].filter(x => zyje(s, x)).reduce((a, x) => a + Math.max(0, Z.relacja(s, n, x)), 0) / 60, ile = Math.max(1, Math.round(3 * r / P(m).sila)); W.dodajSprzet(s.narody[n], 'm109', ile); W.dodajSprzet(s.narody[n], 'f16', ile); return `Dostawa: ${ile} dział i ${ile} samolotów.`; } },

@@ -59,7 +59,7 @@
     const o = okno(`<h2>📈 Prognoza na ${l.length} tur ${temat('wygoda')}</h2>
       <table class="tabela prognoza"><thead><tr><th></th><th>Teraz</th>${l.map(t => `<th>Tura ${t.tura}</th>`).join('')}</tr></thead><tbody>
       <tr><td>${ikona('skarb')} <b>Skarbiec</b></td>${kom(kasa(N.skarb), N.skarb < 0)}${l.map(t => kom(`<b>${kasa(t.skarb)}</b>`, t.skarb < 0)).join('')}</tr>
-      <tr><td>Dochód</td>${kom('')}${l.map(t => kom('+' + kasa(t.dochod))).join('')}</tr>
+      ${M.podatki(s, ja).panstwo >= 1 ? `<tr><td>Koszty państwa (już odjęte)</td>${kom('−' + kasa(M.podatki(s, ja).panstwo))}${l.map(() => kom('')).join('')}</tr>` : ''}<tr><td>Dochód</td>${kom('')}${l.map(t => kom('+' + kasa(t.dochod))).join('')}</tr>
       <tr><td>Kontrakty</td>${kom('')}${l.map(t => kom(t.kontrakty ? '−' + kasa(t.kontrakty) : '–')).join('')}</tr>${sur}</tbody></table>
       <div class="stopka"><button data-otworz="automaty">🔁 Automaty</button><button data-otworz="karty">${ikona('karty')} Kontrakty</button><button class="glowny" data-zamknij>Zamknij</button></div>`, { klasa: 'szerokie' });
     o.querySelectorAll('[data-otworz]').forEach(b => b.onclick = () => WO.otworz(b.dataset.otworz));

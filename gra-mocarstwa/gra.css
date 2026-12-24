@@ -590,6 +590,14 @@ body:not(:has(#okno)) .komunikaty { bottom: max(106px, var(--dol)); }
   }
   .tlo-okna.tlo-menu .okno { max-height: 51dvh; background: linear-gradient(140deg,#13263aef,#081321f5); }
 }
+/* siedem przycisków menu: na niższych ekranach ciaśniej, żeby link pod nimi nie był ucięty */
+@media (max-height: 860px) and (min-height: 501px) {
+  .tlo-okna.tlo-menu .menu-start .przyciski { gap: 5px; }
+  .tlo-okna.tlo-menu .menu-start .przyciski button { padding: 7px 11px; }
+  .tlo-okna.tlo-menu .menu-start .podtytul { margin-bottom: 9px; }
+  .tlo-okna.tlo-menu .menu-start a { margin-top: 7px; }
+  .tlo-okna.tlo-menu .okno { padding-top: 14px; padding-bottom: 12px; }
+}
 @media (max-height: 500px) and (min-aspect-ratio: 6/5) {
   .tlo-okna.tlo-menu { background-size: cover; background-position: center bottom; }
 }
@@ -1010,6 +1018,7 @@ details.sekcja-zwijana > summary:focus-visible { outline: 2px solid var(--zloty)
 details.sekcja-zwijana:not([open]) { border-bottom: 1px solid var(--border); }
 .panel-teren details.sekcja-zwijana > summary > h3 { font-size: 11px; margin: 8px 0 6px; }
 .zwijanie { display: inline-flex; gap: 6px; margin-left: auto; align-items: center; }
+h2:has(> .zwijanie) { display: flow-root; }   /* przycisk, który spadł do drugiego wiersza, zostaje nad linią */
 h2 > .zwijanie { font: 500 13px/1.3 "DM Sans", system-ui, sans-serif; float: right; margin-right: 44px; }
 .zakladki.male .nazwa-zak { display: none; }
 .zakladki.male button[data-zak] { padding-inline: 11px; }
@@ -1294,7 +1303,7 @@ kbd { display: inline-block; min-width: 24px; padding: 2px 6px; margin-right: 6p
 /* państwo satelickie: suwaki, opór i wybór po zwycięstwie */
 .sat-stan { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 8px; margin: 8px 0; } .sat-stan > div { display: flex; flex-direction: column; gap: 3px; padding: 8px 11px; border: 1px solid var(--border); border-radius: 10px; background: var(--panel-2); } .sat-stan span:first-child { color: var(--muted); font-size: 12px; }
 .sat-opor > span:first-child { background: #d9695f; }
-.sat-suwaki { display: grid; gap: 6px; } .sat-suwak { display: grid; grid-template-columns: minmax(130px, 1.3fr) minmax(90px, 2fr) 46px minmax(110px, 1fr); align-items: center; gap: 10px; padding: 6px 10px; border: 1px solid var(--border); border-radius: 10px; background: var(--panel-2); } .sat-suwak input { width: 100%; accent-color: var(--zloty); min-height: 28px; } .sat-suwak > b { text-align: right; } .sat-suwak > [data-wynik] { text-align: right; white-space: nowrap; }
+.sat-suwaki { display: grid; gap: 6px; } .sat-suwak .wyciszony, .sat-suwak small { white-space: nowrap; } .sat-suwak { display: grid; grid-template-columns: minmax(130px, 1.3fr) minmax(90px, 2fr) 46px minmax(110px, 1fr); align-items: center; gap: 10px; padding: 6px 10px; border: 1px solid var(--border); border-radius: 10px; background: var(--panel-2); } .sat-suwak input { width: 100%; accent-color: var(--zloty); min-height: 28px; } .sat-suwak > b { text-align: right; } .sat-suwak > [data-wynik] { text-align: right; white-space: nowrap; }
 .sat-rozkazy { display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-start; } .sat-rozkaz { display: inline-flex; flex-direction: column; gap: 3px; } .sat-wybor { grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
 @media (max-width: 620px) { .sat-suwak { grid-template-columns: minmax(0, 1fr) auto; } .sat-suwak input { grid-column: 1 / -1; grid-row: 2; } .sat-suwak > [data-wynik] { grid-column: 1 / -1; text-align: left; } }
 
@@ -1325,7 +1334,7 @@ button, button * { user-select: none; -webkit-user-drag: none; }
 .mi-czesc { display: grid; grid-template-columns: minmax(0, 1.4fr) auto minmax(80px, 1fr); gap: 4px 12px; align-items: center; padding: 6px 10px; border-radius: 8px; background: #ffffff0a; font-size: 13.5px; }
 .mi-czesc.dobrze > span:first-child { color: #9fe3b8; } .mi-czesc.zle { background: #e0705a22; } .mi-czesc.zle .zw-pasek > span { background: var(--czerwony); }
 .mi-dzialania { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr)); gap: 8px; }
-.mi-dzialania .wp-akcja small { grid-column: 2; }
+.mi-dzialania .wp-akcja { grid-template-columns: 30px minmax(0, 1fr); } .mi-dzialania .wp-akcja .wp-ikona { grid-row: 1 / span 3; } .mi-dzialania .wp-akcja small { grid-column: 2; }
 .mi-historia { display: grid; gap: 4px; font-size: 13px; max-height: 220px; overflow: auto; } .mi-historia small { color: var(--muted); }
 .mi-scena { text-align: center; padding: 6px 0 14px; } .mi-scena h2 { justify-content: center; margin: 6px 0 8px; } .mi-scena p { max-width: 560px; margin: 0 auto; font-size: 15.5px; line-height: 1.55; }
 .mi-obraz { font-size: 54px; line-height: 1.2; }
