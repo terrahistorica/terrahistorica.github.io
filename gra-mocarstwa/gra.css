@@ -1293,5 +1293,9 @@ kbd { display: inline-block; min-width: 24px; padding: 2px 6px; margin-right: 6p
 .sat-rozkazy { display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-start; } .sat-rozkaz { display: inline-flex; flex-direction: column; gap: 3px; } .sat-wybor { grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
 @media (max-width: 620px) { .sat-suwak { grid-template-columns: minmax(0, 1fr) auto; } .sat-suwak input { grid-column: 1 / -1; grid-row: 2; } .sat-suwak > [data-wynik] { grid-column: 1 / -1; text-align: left; } }
 
+/* zakładka „Dochody” w oknie wpływów (js/kontrola.js) */
+.wp-dochod { grid-template-columns: minmax(110px, 1fr) 90px minmax(60px, 1fr) 40px 366px; } .wp-dochod > .rzad { justify-content: flex-end; }
+@media (max-width: 820px) { .wp-dochod { grid-template-columns: 1fr auto auto; } .wp-dochod > .rzad { grid-column: 1 / -1; justify-content: flex-start; } }
+
 /* przyciski: tekst i ikony nie zaznaczają się, więc kliknięcie nie zamienia się w przeciąganie */
 button, button * { user-select: none; -webkit-user-drag: none; }

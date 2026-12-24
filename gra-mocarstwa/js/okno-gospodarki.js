@@ -50,7 +50,7 @@
     const lista = l => l.map(x => `<div><span>${esc(x.co)}</span><b>${l1(x.v)} GW</b></div>`).join('');
     const wiersz = (n, v, m, kl, tx) => `<div><span>${n}</span>${pasek(0, v / m, kl)}<b>${tx}</b></div>`;
     return `<h3 class="sekcja">Prąd</h3><div class="kr-sondaz">${wiersz('Produkcja', p.daje, mx, 'go-dobry', l1(p.daje) + ' GW')}${wiersz('Zużycie', p.bierze, mx, p.wsk < 1 ? 'go-zly' : 'go-zwykly', l1(p.bierze) + ' GW')}</div>
-      <div class="wp-cechy" style="margin-top:8px"><span>Budynki pracują z mocą <b class="${p.wsk < 1 ? 'czerwony' : 'zielony'}">${Math.round(p.wsk * 100)}%</b></span></div>
+      <div class="wp-cechy" style="margin-top:8px"><span>Budynki pracują z mocą <b class="${p.wsk < 1 ? 'czerwony' : 'zielony'}">${Math.round(p.wsk * 100)}%</b></span><span>Sprzedaż nadwyżki ${l1(M.eksportPradu(s, ja).gw)} GW <b class="zielony">+${kasa(M.eksportPradu(s, ja).ile)}</b></span></div>
       <div class="go-dwie"><div class="go-lista"><small>Skąd jest</small>${lista(p.skad)}</div><div class="go-lista"><small>Kto zużywa</small>${lista(p.kto.slice(0, 8))}</div></div>
       <div class="kr-karty" style="margin-top:8px">${['elektrownia', 'atomowa', 'wiatrak', 'panele'].filter(x => !(M.BUDYNKI[x].odRoku > s.rok)).map(postaw).join('')}</div>
       <h3 class="sekcja">Żywność</h3><div class="kr-sondaz">${wiersz('Rolnictwo', pl.rola, mz, 'go-dobry', ilosc('zywnosc', Math.round(pl.rola * 10) / 10))}${wiersz('Farmy', pl.farmy, mz, 'go-dobry', ilosc('zywnosc', Math.round(pl.farmy * 10) / 10))}${wiersz('Kontrakty', kon, mz, 'go-dobry', ilosc('zywnosc', kon))}${wiersz('Zużycie', je, mz, pl.razem + kon < je ? 'go-zly' : 'go-zwykly', ilosc('zywnosc', Math.round(je * 10) / 10))}</div>

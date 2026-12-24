@@ -490,6 +490,8 @@
       // prąd w GW: sieć na start daje „zapas” × początkowe zużycie; bierze = zużycie budynku na poziomie 1 (dalej × poziom); miasto = na 1 mln ludzi;
       // gdy brakuje, budynki pracują słabiej w tej samej proporcji (najmniej „min”)
       prad: { zapas: 1.25, start: 1.1, min: 0.5, miasto: 1, poziom: [0, 1, 1.3, 1.7, 2.2], daje: { elektrownia: 6, atomowa: 12, wiatrak: 1.5, panele: 1.1 },
+        // nadwyżka z własnych elektrowni sprzedaje się sama za granicę: pieniądze za 1 GW na turę, najwyżej taka część własnego zużycia
+        eksport: { cena: 0.9, max: 0.6 },
         bierze: { firma: 0.6, warsztat: 0.25, kopalnia: 0.3, szyb: 0.1, huta: 1, rafineria: 0.8, koszary: 0.2, zaklPancerne: 0.6, zaklArtylerii: 0.6, zaklRakietowe: 0.6, zaklSmiglowcow: 0.6, zaklPojazdow: 0.6, zaklLotnicze: 0.6, stoczniaWoj: 0.6,
           port: 0.3, uczelnia: 0.3, centrum: 0.4, laboratorium: 0.6, szpital: 0.3, automat: 0.5, recykling: 0.5, szkola: 0.1, liceum: 0.15, osrodek: 0.15, akademia: 0.15, szkolaKW: 0.15 } },
       // inflacja w punktach procentowych: dąży do sumy przyczyn (najwyżej „krok” na turę); ponad „bez” podnosi wszystkie koszty (1 punkt = 1%),
@@ -563,7 +565,7 @@
       start: { stolica: { poz: 4, lud: 700 }, inne: { poz: 3, lud: 480 } },
       // premie z poziomu miasta: pkb = tyle więcej PKB z budynków stojących w tym mieście; dzielnice = co dochodzi na danym poziomie (każde takie miasto osobno):
       // nauka = ułamek kroku naukowców co turę, przyrost ludności, poparcie (kroki poziomu docelowego), kontrakty = miejsca na kontrakty, umowy = miejsca na umowy, podatki
-      pkb: [0, 0, 0.02, 0.04, 0.06, 0.09, 0.12, 0.15, 0.18, 0.22],
+      pkb: [0, 0, 0.02, 0.04, 0.06, 0.11, 0.16, 0.21, 0.26, 0.32],
       dzielnice: { 5: { nazwa: 'dzielnica uniwersytecka', opis: '+500 naukowców co turę', nauka: 0.05 }, 6: { nazwa: 'metro', opis: 'ludność rośnie szybciej o 0,4 pkt proc., poparcie +1,5%', przyrost: 0.004, poparcie: 0.3 },
                    7: { nazwa: 'centrum logistyczne', opis: '+1 miejsce na kontrakt surowcowy', kontrakty: 1 }, 8: { nazwa: 'lotnisko międzynarodowe', opis: '+1 miejsce na umowę handlową', umowy: 1 }, 9: { nazwa: 'metropolia', opis: 'podatki +3%', podatki: 0.03 } },
       // nowe budynki (przy pełnej wartości, poziom 2): osiedle = tys. mieszkańców więcej i przyrost; automat = tyle mniej pracowników (najwyżej automatMax)
@@ -599,10 +601,10 @@
                   szpital: 30, osrodek: 20, automat: 30, recykling: 40, huta: 80, rafineria: 60, farma: 20, wiatrak: 5, panele: 0, szkola: 15, liceum: 20, osiedle: 0, magazyn: 20, sklad: 10, fabryka: 80 },
     // kolej: jedna sieć państwa z poziomami 1–4 (linie łączą miasta same); rozbudowa jak budynek o pełnej cenie „koszt” i „sur”;
     // dostawa = szansa na podwójną dostawę z kontraktu od sąsiada lądowego; mobilizacja = mnożnik siły (bez kolei nie ma mobilizacji); pkb = premia do PKB
-    kolej: { start: 1, max: 4, koszt: 40, sur: { zelazo: 8 }, dostawa: [0, 0.04, 0.08, 0.12, 0.18], mobilizacja: [0, 1.15, 1.25, 1.3, 1.4], pkb: [0, 0.01, 0.02, 0.03, 0.05] },
+    kolej: { start: 1, max: 4, koszt: 40, sur: { zelazo: 8 }, dostawa: [0, 0.04, 0.08, 0.12, 0.18], mobilizacja: [0, 1.15, 1.25, 1.3, 1.4], pkb: [0, 0.01, 0.03, 0.05, 0.08] },
     // port: dostawa = szansa na podwójną dostawę morską według poziomu najlepszego portu (przy podwójnej dostawie relacje z dostawcą +relacje)
     // pkb = premia do PKB z budynków według poziomu najlepszego działającego portu
-    port: { dostawa: [0, 0.05, 0.1, 0.15, 0.2], relacje: 3, pkb: [0, 0.01, 0.02, 0.04, 0.06] },
+    port: { dostawa: [0, 0.05, 0.1, 0.15, 0.2], relacje: 3, pkb: [0, 0.015, 0.035, 0.055, 0.08] },
     // podatki; PKB liczą budynki (BUDYNKI.pkb), a „poziom gospodarki” (do potęgi i zadań) = (PKB − podatkiBaza) / podatkiZaGospodarke
     // fuzja firm: dwie firmy z jednego miasta w jedną; koszt = koszt × ich PKB (mld $), zysk rośnie co turę o „wzrost” (najwyżej ×max), pracownicy (tys.)
     fuzja: { koszt: 2, wzrost: 0.07, max: 4, pracownicy: 150 },
@@ -698,7 +700,7 @@
     kontrakty: {
       // łączna podaż surowca u zwykłych państw = liczba mocarstw w scenariuszu × tyle jednostek na turę (× mnoznik);
       // poziomy z pliku scenariusze/eksport.js dzielą tę podaż między eksporterów
-      podaz: { wegiel: 2.2, ropa: 4.8, gaz: 2.8, zelazo: 4, uran: 0.5, rzadkie: 0.6, kobalt: 0.5, zloto: 0.6, stal: 1.2, paliwo: 1.5, zywnosc: 2 }, mnoznik: 1.35,
+      podaz: { wegiel: 3.2, ropa: 4.8, gaz: 3.2, zelazo: 6.8, uran: 0.5, rzadkie: 0.9, kobalt: 0.5, zloto: 0.6, stal: 1.2, paliwo: 1.5, zywnosc: 2 }, mnoznik: 1.35,
       // komputer nie wykupuje całego rynku: „wolne” = taka część eksportu kraju zawsze zostaje dla innych, „udzial” = tyle najwyżej bierze jedno mocarstwo
       komputer: { wolne: 0.3, udzial: 0.4 },
       // cena, gdy sprzedaje mocarstwo: najmniej i najwięcej za jednostkę (× cena świata) – eksport ma się opłacać bardziej niż sklep
@@ -1348,7 +1350,9 @@
   }
 
   // ---- Zapytania o stan ---------------------------------------------------------
-  Z.terytoriaNarodu = (stan, n) => { const w = []; for (const t in stan.t) if (stan.t[t].w === n) w.push(t); return w; };
+  // lista [id, terytorium] w pamięci (bardzo często pytane); obiekty terytoriów powstają tylko na początku gry, właściciel jest zawsze czytany na nowo
+  const listaT = new WeakMap(), terytoria = stan => { let l = listaT.get(stan.t); if (!l) { l = Object.entries(stan.t); if (stan.kolejnosc && stan.kolejnosc.length) listaT.set(stan.t, l); } return l; };
+  Z.terytoriaNarodu = (stan, n) => { const w = []; for (const x of terytoria(stan)) if (x[1].w === n) w.push(x[0]); return w; };
   // „Ziemie”: 1,0 = cały własny kraj. Każde państwo jest warte tyle samo, niezależnie od liczby regionów.
   Z.ziemie = function (stan, n) {
     let s = 0;
@@ -2251,7 +2255,7 @@
     return [...s];
   };
   Z.styk = function (stan, a, b, bezBaz) {
-    for (const t of Z.terytoriaNarodu(stan, a)) for (const x in Z.sasiedzi(stan, t)) if (stan.t[x].w === b) return true;
+    for (const [t, T] of terytoria(stan)) if (T.w === a) for (const x in Z.sasiedzi(stan, t)) if (stan.t[x].w === b) return true;
     return !bezBaz && !!stan.bazyL && Z.wWojnie(stan, a, b) && Z.frontZBazy(stan, a, b);
   };
 
@@ -2403,7 +2407,8 @@
   };
   // ---- Kontrakty surowcowe ------------------------------------------------------
   // Mocarstwo = państwo, którym można grać (albo którym gra człowiek). Tylko mocarstwa podpisują kontrakty.
-  Z.mocarstwo = (stan, n) => (Z.scen(stan).grywalne || []).includes(n) || stan.narody[n].gracz === 'czlowiek';
+  const zbioryG = new WeakMap(), zbiorG = l => { let z = zbioryG.get(l); if (!z) zbioryG.set(l, z = new Set(l)); return z; };   // lista mocarstw jako zbiór (pytana bardzo często)
+  Z.mocarstwo = (stan, n) => { const l = Z.scen(stan).grywalne; return (!!l && zbiorG(l).has(n)) || stan.narody[n].gracz === 'czlowiek'; };
   const eksportScen = stan => (global.EKSPORT || {})[Z.daneScen(stan)] || {};
   // tabela eksportu jako płaska lista [surowiec, terytorium, jednostki na turę, poziom z pliku] – liczona raz na scenariusz
   const listyZloz = {};
@@ -2485,7 +2490,7 @@
     return Math.max(0, (Z.zlozaNarodu(stan, n)[s] || 0) - dlaPatronow(stan, n, s));
   };
   // część eksportu, którą państwo satelickie oddaje patronom za darmo – nie trafia na rynek (js/satelity.js)
-  const dlaPatronow = (stan, n, s) => (Z.daninaSurowcow ? Z.patroni(stan, n).reduce((a, p) => a + (Z.daninaSurowcow(stan, p, n)[s] || 0), 0) : 0);
+  const dlaPatronow = (stan, n, s) => (Z.daninaSurowcow ? Z.patroni(stan, n).reduce((a, p) => a + (Z.daninaSurowcow(stan, p, n)[s] || 0), 0) : 0) + (Z.wywozKraju ? Z.wywozKraju(stan, n, s) : 0);   // + wywóz do mocarstw, które kontrolują gospodarkę kraju (js/kontrola.js)
   const naTure = k => k.ile * (k.czarny ? Z.ZASADY.kontrakty.czarny.naTure : 1);   // ile jednostek na turę zabiera kontrakt (przemyt: dwie dostawy)
   Z.sprzedane = (stan, n, s) => (stan.kontrakty || []).reduce((a, k) => a + (k.od === n && k.s === s ? naTure(k) : 0), 0);
   Z.wolnyEksport = (stan, n, s) => Math.max(0, Z.podazEksportu(stan, n, s) - Z.sprzedane(stan, n, s));
@@ -2571,6 +2576,7 @@
       (pule[od] = pule[od] || {})[s] = (pule[od][s] || 0) + poziom;
     }
     if (Z.daninaSurowcow) for (const x of stan.satelity || []) if (x.u && pule[x.s] && !moc.has(x.s)) for (const [s, q] of Object.entries(Z.daninaSurowcow(stan, x.p, x.s))) if (pule[x.s][s]) pule[x.s][s] = Math.max(0, pule[x.s][s] - q);
+    if (Z.wywozKraju && stan.wp) for (const od in pule) if ((stan.wp.k[od] || {}).kg) for (const s in pule[od]) pule[od][s] = Math.max(0, pule[od][s] - Z.wywozKraju(stan, od, s));
     for (const [od, D] of Object.entries(stan.narody)) if (D.zyje && D.eksport && (moc.has(od) || D.gracz === 'czlowiek')) for (const [s, e] of Object.entries(D.eksport)) if (e.ile > 0) (pule[od] = pule[od] || {})[s] = e.ile;
     return pule;
   }

@@ -53,7 +53,7 @@
 
   // ---- Produkcja ---------------------------------------------------------------------
   // co: chem | bio | rakiety | maski | szczep | schrony | tarcza; ceny rosną z dochodem (wolniej niż on sam)
-  Z.mnoznikCenBroni = (stan, n) => zaokr(Math.pow(Z.mnoznikCenWplywow(stan, n), 0.8), 100);
+  Z.mnoznikCenBroni = (stan, n) => zaokr(Math.pow(Z.mnoznikDochodu(stan, n), 0.8), 100);
   Z.kosztBroni = function (stan, n, co) {
     const d = (1 + Z.ZASADY.doplataKorupcja * stan.narody[n].d.korupcja) * (stan.narody[n].trud || 1) * Z.mnoznikCenBroni(stan, n), A = Z.arsenal(stan, n);
     if (R[co] && co !== 'rakiety' && co !== 'obrona') return { pieniadze: zaokr(R[co].koszt * d), sur: R[co].sur, tury: R[co].tury };

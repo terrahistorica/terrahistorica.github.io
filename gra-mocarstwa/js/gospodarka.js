@@ -109,11 +109,19 @@
     const l = Object.entries(kto).map(([typ, v]) => ({ co: Z.BUDYNKI[typ].nazwa.toLowerCase(), v })).concat({ co: 'miasta', v: lud }).sort((a, b) => b.v - a.v);
     return { bierze, daje, wsk: bierze > daje + 1e-9 ? ogr(daje / bierze, P.min, 1) : 1, kto: l, skad };
   };
+  // sprzedaż nadwyżki prądu z własnych elektrowni (dawna sieć się nie liczy): { gw, ile (pieniądze na turę) }
+  Z.eksportPradu = function (stan, n) {
+    const N = stan.narody[n], E = F.prad.eksport; if (!N.go || !Z.mocarstwo(stan, n)) return { gw: 0, ile: 0 };
+    const p = Z.pradKraju(stan, n), gw = Math.max(0, Math.min(p.daje - p.bierze, p.daje - N.go.siec, p.bierze * E.max));
+    return { gw, ile: Math.round(gw * E.cena * 100) / 100 };
+  };
+  Z.haki.dochod.push((stan, n) => (stan.narody[n].go || {}).eksp || 0);
   Z.przeliczPrad = function (stan, n) {
     const N = stan.narody[n]; if (!N.go) return;
     // pierwsza tura: sieć ma zapas także dla firm z wylosowanej karty bonusów
     if (stan.runda <= 1) { const p = Z.pradKraju(stan, n); if (p.daje < p.bierze * F.prad.start) N.go.siec = Math.round((N.go.siec + p.bierze * F.prad.start - p.daje) * 10 + 0.5) / 10; }
     N.go.prad = Math.round(Z.pradKraju(stan, n).wsk * 1000) / 1000;
+    const e = Z.eksportPradu(stan, n).ile; if (e) N.go.eksp = e; else delete N.go.eksp;   // dochód ze sprzedaży prądu
   };
 
   // ---- Inflacja ----------------------------------------------------------------------------------------------------------------
@@ -322,7 +330,7 @@
       const wBudowie = l => N.budowy.some(b => l.includes(b.typ)) || N.czeka.some(b => l.includes(b.typ));
       // prąd: zawsze trochę zapasu
       const zrodla = ['elektrownia', 'wiatrak', 'panele'], p = Z.pradKraju(stan, n);
-      if (p.daje < p.bierze * (wojna ? 1.02 : 1.08) && !wBudowie(zrodla)) {
+      if (p.daje < p.bierze * (wojna ? 1.05 : 1.15) && (p.wsk < 1 || !wBudowie(zrodla))) {
         const ile = t => F.prad.daje[t] * Z.ZASADY.rozbudowa.zyski[1], cena = t => Z.kosztBudowy(stan, n, t, 'budowa').pieniadze / ile(t);
         zrodla.filter(t => !Z.blokadaAtomu(stan, n, t)).sort((a, b) => cena(a) - cena(b)).some(t => buduj(t, p.daje < p.bierze ? 1 : 1.3));
       }

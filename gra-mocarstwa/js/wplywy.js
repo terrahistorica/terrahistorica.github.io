@@ -12,13 +12,14 @@
   const R = Z.ZASADY.wplywy = {
     progi: { kontrakty: 25, strefa: 50, danina: 75, satelita: 100 },
     odblokuj: [0, 10, 25, 50],         // przy tylu % wpływów pojawiają się kolejne działania
-    akcje: { baza: 3, zaDyplomacje: 3, max: 6 },   // działań na turę: baza + 1 za każde „zaDyplomacje” poziomów siły dyplomacji
+    akcje: { baza: 4, zaDyplomacje: 3, max: 7 },   // działań na turę: baza + 1 za każde „zaDyplomacje” poziomów siły dyplomacji
     punkty: 0.2,                       // punktów nagrody co turę za każdy kraj w strefie (8 punktów = nagroda do wyboru, js/zwyciestwo.js)
     kontrakty: { 25: 0.1, 50: 0.2, 75: 0.25 },     // tańsze kontrakty w kraju według wpływów
     obcaStrefa: 0.15,                  // dopłata do kontraktów w cudzej strefie (gdy samemu ma się tam mniej niż 25%)
-    danina: 0.05,                      // część podatków kraju od 75% wpływów
-    cena: { dochod: 70, kraj: [0.7, 1.5] },        // ceny rosną z podatkami mocarstwa (dochod = podatki, przy których cena jest podstawowa) i z zamożnością kraju
-    skala: { koszt: [0, 1, 2.5, 6], zysk: [0, 1, 1.5, 2.2], nazwy: ['', 'zwykły', 'duży', 'wielki'] },
+    // ceny rosną z podatkami mocarstwa (dochod = podatki, przy których cena jest podstawowa; potega < 1 = rosną wolniej niż podatki) i z zamożnością kraju;
+    // razy = obniżka z 24.12.2026 (wpływy mają się opłacać: zwrot w ok. 6–10 tur, js/kontrola.js)
+    cena: { razy: 0.7, dochod: 70, potega: 0.7, kraj: [0.7, 1.5] },
+    skala: { koszt: [0, 1, 1.7, 2.7], zysk: [0, 1, 1.5, 2.2], nazwy: ['', 'zwykły', 'duży', 'wielki'] },
     stale: { ambasada: 1, konsulat: 0.5, firma: 0.4, kopalnia: 0.5, umowa: 0.3, baza: 1, kultura: 0.3, max: 3 },   // wpływy co turę
     zanik: 1,                          // bez stałej obecności wpływy maleją co turę o tyle (poza własną strefą)
     kulturaMax: 3, budynkow: 3,
@@ -123,11 +124,12 @@
   Z.limitWplywow = (stan, n) => { const A = R.akcje; return ogr(A.baza + Math.floor(Math.max(0, stan.narody[n].d.dyplomacja) / A.zaDyplomacje), A.baza, A.max); };
   Z.wolneWplywy = (stan, n) => { const x = stan.narody[n].wpA; return Z.limitWplywow(stan, n) - (x && x.r === stan.runda ? x.ile : 0); };
   // mnożnik ceny: bogatsze mocarstwo płaci więcej (liczone raz na turę), zamożniejszy kraj jest droższy
-  Z.mnoznikCenWplywow = function (stan, n) {
+  Z.mnoznikDochodu = function (stan, n) {
     const N = stan.narody[n];
     if (!N.wpM || N.wpM.r !== stan.runda) N.wpM = { r: stan.runda, m: zaokr(Math.max(1, Z.podatki(stan, n).netto / R.cena.dochod), 100) };
     return N.wpM.m;
   };
+  Z.mnoznikCenWplywow = (stan, n) => zaokr(R.cena.razy * Math.pow(Z.mnoznikDochodu(stan, n), R.cena.potega), 100);
   const skalaA = (A, a) => (A.skala && [1, 2, 3].includes(+(a || {}).skala) ? +a.skala : 1);
   Z.cenaWplywu = function (stan, n, k, co, a) {
     const A = WP.akcje[co], b = typeof A.koszt === 'function' ? A.koszt(stan, n, k, a || {}) : A.koszt;
@@ -260,9 +262,7 @@
     const kto = Z.strefaKraju(stan, cel);
     return kto && kto !== n && Z.wplyw(stan, cel, n) < R.progi.kontrakty ? `${stan.narody[cel].nazwa} jest w strefie wpływów: ${stan.narody[kto].nazwa}. Kopalnię kupisz dopiero przy ${R.progi.kontrakty}% wpływów.` : null;
   });
-  // od 75% kraj oddaje część podatków (satelita płaci już trybut)
-  Z.daninyWplywow = (stan, n) => Z.krajeZWplywem(stan, n, R.progi.danina).filter(k => !Z.jestPatronem(stan, n, k)).map(k => ({ k, ile: zaokr((stan.wp.k[k].nt || 0) * R.danina) }));
-  Z.haki.dochod.push((stan, n) => (stan.wp && Z.mocarstwo(stan, n) ? Z.daninyWplywow(stan, n).reduce((a, x) => a + x.ile, 0) : 0));
+  // podatki i surowce z krajów od 25% wpływów: js/kontrola.js
 
   const maleSasiednie = (stan, k) => Z.sasiedniNarody(stan, k).filter(x => Z.malyKraj(stan, x));
   Z.haki.wojna.push((stan, a, b) => {

@@ -14,8 +14,8 @@
     alarm: 0.7,                              // od tego postępu świat przeszkadza
     alarmRelacje: 3,
     strefaNagroda: 8,                        // tyle punktów strefy wpływów = jedna nagroda do wyboru
-    hegemon: { 2026: 0.07, 1936: 0.14, tury: 5 },
-    gospodarka: { 2026: 0.04, 1936: 0.06, tury: 5 },
+    hegemon: { 2026: 0.1, 1936: 0.18, tury: 5 },
+    gospodarka: { 2026: 0.05, 1936: 0.08, tury: 5 },
     nauka: { od: 10, koszt: [90, 130, 200, 300, 400], tury: [3, 4, 5, 6, 6], tw: [3, 5, 7, 8, 9], lab: [1, 1, 2, 2, 3], sabotaz: { koszt: 14, szansa: 0.4, tury: 2, max: 2 } },
     przywodca: { od: 32, co: 8, czas: 2, prog: 0.6, kworum: { 2026: 0.4, 1936: 0.62 }, mocarstwo: 2, koszt: 40, relMale: 12, relMoc: 15, przeciw: -5, wplyw: 20, obietnice: { koszt: 18, kraje: 12, relacje: 12, max: 3 } },
     nagrody: { male: 1, duze: 3 },

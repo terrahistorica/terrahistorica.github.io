@@ -16,7 +16,7 @@
       latwy: { nazwa: 'Łatwy', opis: 'wszystko 15% taniej, lepszy start, mniej katastrof, łagodniejsi rywale, 12 tur ochrony', ceny: 0.85, skarb: 1.5, poparcie: 2, katastrofy: 0.5, kryzysy: 0.6, ochrona: 12, rywaleCeny: 1.05,
         rywale: { agresja: 0.85, czlowiek: -0.3, przewaga: 0.1, koalicja: -0.1 } },
       sredni: { nazwa: 'Średni', opis: 'zwykłe ceny i zwykły start, 8 tur ochrony', ceny: 1, skarb: 1, poparcie: 0, katastrofy: 1, kryzysy: 1, ochrona: 8, rywaleCeny: 1, rywale: null },
-      trudny: { nazwa: 'Trudny', opis: 'wszystko 15% drożej, gorszy start, więcej katastrof i kryzysów, sprytniejsi rywale, 4 tury ochrony', ceny: 1.15, skarb: 0.6, poparcie: -2, katastrofy: 1.6, kryzysy: 1.5, ochrona: 4, rywaleCeny: 0.95,
+      trudny: { nazwa: 'Trudny', opis: 'wszystko 15% drożej, gorszy start, więcej katastrof i kryzysów, sprytniejsi rywale z kosztami niższymi o 15%, 4 tury ochrony', ceny: 1.15, skarb: 0.6, poparcie: -2, katastrofy: 1.6, kryzysy: 1.5, ochrona: 4, rywaleCeny: 0.85,
         rywale: { agresja: 1.15, czlowiek: 0.2, przewaga: -0.05, koalicja: 0.1 } }
     },
     // tryb prosty: tura, od której widać przycisk (reszta od początku); samouczek: nagroda za krok (×10 mln $)

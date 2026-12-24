@@ -10,7 +10,7 @@
   const Z = global.Mocarstwa, W = Z.wew, WP = Z.WPLYWY, R = Z.ZASADY.wplywy, D = WP.dane, { zaokr, ogr, wpis, los, wybierz } = W;
   const G = R.gospodarka = {
     pozyczka: { kwota: 25, odsetki: 0.25, czas: 8, splata: 0.6, zastaw: 8 }, wykup: 1.3,
-    zbyt: { kraj: 0.006, max: 0.1 },                                   // rynek zbytu: podatki +0,6% za kraj w strefie, najwyżej +10%
+    zbyt: { kraj: 0.012, max: 0.18 },                                  // rynek zbytu: podatki +1,2% za kraj w strefie, najwyżej +18%
     paliwa: { ile: 4, czas: 6, stale: 0.8, moje: 1.2, inni: 0.85 },
     waluta: { podatki: 0.04, stale: 0.4, min: 40 }, sse: { podatki: 0.04, firma: 0.6, stale: 0.4 },
     korytarz: { kraje: 3, stale: 0.4 }, wylacznosc: 8, przetarg: { szansa: 0.4, min: 10, wplywy: 12, czas: 2 },
