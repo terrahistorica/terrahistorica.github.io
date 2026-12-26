@@ -20,7 +20,7 @@ Ten folder zawiera **odtwarzacz**, z którego korzystają i studio, i prawdziwa 
 Mapa bez pliku `kroniki/spis.json` (albo z pustą listą) wygląda jak dawniej – bez przycisku „Kronika”.
 
 ## Pasek kroniki
-- lista **rozdziałów** (kroki z polem `rozdzial`), **prędkość** (lista 0,5× / 0,75× / 1× / 1,5× / 1,75× / 2×), na mapie też **link do bieżącej sceny**,
+- lista **rozdziałów** (kroki z polem `rozdzial`), **prędkość** (lista od 0,5× do 3×, co 0,25), na mapie też **link do bieżącej sceny**,
 - wiersz postępu: jedna kreska = jedna scena, większa przerwa = nowy rozdział,
 - **dzwonek** – efekty dźwiękowe i odgłosy włącz / wyłącz; **mikrofon** – lektor (lista polskich głosów przeglądarki, na początku wyłączony),
 - **oś** – chowa i pokazuje oś wydarzeń u góry ekranu (kropka = wydarzenia, klik = skok do sceny); kalendarz w rogu zostaje,
@@ -54,7 +54,7 @@ to osobna, zwykła kronika.
 ```
 - `nazwa` – nazwa pliku kroniki bez `.json`. Rozdział bez opublikowanej kroniki jest na liście jako „w przygotowaniu”.
 - `czesc` – nagłówek nad rozdziałem (np. „Azja i Pacyfik”).
-- `samodzielna: true` – kronika jest też osobno na głównej liście (Kampania wrześniowa, Barbarossa).
+- `samodzielna: true` – kronika jest też osobno na głównej liście. Od 25.12.2026 nie ma go żaden rozdział: Kampania wrześniowa i Barbarossa są tylko w serii.
 - Rozdział uruchomiony z serii proponuje na końcu następny gotowy rozdział. Pole `nastepna` w pliku kroniki zostaje bez zmian.
 - Link do listy rozdziałów: `mapa-historyczna/index.html?kronika=ii-wojna-swiatowa`.
 Kronika rozdziału ma pola `seria` i `rozdzialSerii` (numer). Studio przepisuje je do `spis.json` przy publikacji.
@@ -77,14 +77,16 @@ Kronika rozdziału ma pola `seria` i `rozdzialSerii` (numer). Studio przepisuje 
 | `kronika-nauka.js` | pytania, quiz, gra na mapie, układanie kolejności, komentarz historyka, słowniczek, wyniki w przeglądarce |
 | `kronika-karty.js` | karta pracy do druku |
 | `kronika-jezyk.js` | wersja angielska: słownik interfejsu, daty, scalanie tłumaczeń z pola `en`, podmiana napisów na ekranie |
-| `rzeki.json` | 34 rzeki do podświetlania (Natural Earth, domena publiczna) |
+| `rzeki.json` | 61 rzek do podświetlania (Natural Earth, domena publiczna; Marna, Isonzo i Imjin w uproszczeniu) |
 | `kronika-klik.js` | co jest pod kursorem: znacznik przed strzałką, strzałka przed obszarem; kolejne kliknięcia w to samo miejsce (edytor) |
 | `kronika-kamera.js` | linie kroniki w czasie ruchu kamery: front i strzałki trzymają się swoich miejsc w locie i po pauzie w połowie lotu |
 | `kronika-front.js` | przesuwający się front: położenie linii z siatki dni zajęcia, legenda „linia przybliżona”, lista gotowych danych (`FRONTY`). Pola nowszych plików: `miara` i `przed` (wartość kratki = (dzień + przed) × miara), `strony[].dalsze` (kolejne zajęcia i utraty tego samego miejsca), `strony[].siatka` (własna siatka strony), pusty `teren` = front bez obcinania do granic krajów (zasięg na morzu) |
 | `kronika-plan-frontu.js` | plan frontu: w której scenie i w której chwili strzałki każde miejsce zmienia właściciela (zasady na początku pliku) |
+| `kronika-porzadki-frontu.js` | ostatni krok planu frontu: usuwa fałszywe dziury za frontem i oderwane wyspy, zostawia prawdziwe kotły i oblężone miasta (zasady na początku pliku) |
 | `kronika-zajecie.js` | obszar, który koloruje się za grotem strzałki (`zaStrzalka`) |
 | `front-1939.json`, `front-1941.json` | dane frontu odrysowane z map; autorzy, licencje i adresy w polu `zrodla` każdego pliku. Pliki są na licencji CC BY-SA 4.0, jak mapy, z których powstały |
 | `front-<id>.json` (16 plików) | fronty rozdziałów „II Wojny Światowej” (1935–1945, Europa, Azja, Pacyfik, Afryka, Bliski Wschód). Część odrysowana z map, część policzona z dat zajęcia miejscowości. `front-1943.json` jest na licencji CC BY-SA 3.0. Lista: `studio/kroniki/FRONT-I-PLANY.md` |
+| `front-i-wojna-….json`, `front-korea.json` i inne (18 plików) | fronty serii „I Wojna Światowa” i „Zimna wojna”, policzone z dat zajęcia miast („linia przybliżona”). Pełna lista: `studio/kroniki/FRONT-I-PLANY.md` |
 | `kronika-sceny.js` | suwak „przed i po” i podzielony ekran „Tymczasem…” (opis pól na początku pliku) |
 | `kronika-ustawienia.js` | przełączniki widza: ruch myszki i efekty na mapie |
 | `kronika-czas.js` | kalendarz, oś wydarzeń, czytanie polskich dat, rosnące liczniki |

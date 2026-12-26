@@ -1,0 +1,1462 @@
+{
+ "tytul": "Bilans i pamięć",
+ "opis": "Rozdział 36 kroniki „I Wojna Światowa”. Punkty i strzałki są zapisane w tej kronice (pole „wlasne”), nie ma ich na zwykłej mapie. Numer wpisu z projektu jest w polu „nr”.",
+ "mapa": "mapa-historyczna",
+ "seria": "i-wojna-swiatowa",
+ "rozdzialSerii": 36,
+ "rok": 1916,
+ "tlo": 1916,
+ "muzyka": "zalobna",
+ "czasAuto": true,
+ "rytm": true,
+ "dzwiekSymboli": true,
+ "kalendarz": true,
+ "os": true,
+ "autor": "Terra Historica",
+ "zrodla": [
+  "Opisy wydarzeń | Źródła są pod opisem każdego punktu i każdej strzałki."
+ ],
+ "slownik": [
+  "cios w plecy, ciosie w plecy | fałszywa legenda, że armię niemiecką zdradzili politycy i Żydzi",
+  "mandat, mandaty | obszar powierzony obcemu państwu przez Ligę Narodów"
+ ],
+ "wlasne": [
+  {
+   "id": "iw156-1-4",
+   "typ": "znacznik",
+   "nr": "156.1.4",
+   "nazwa": "Straty wojskowe",
+   "data": "1914-1918",
+   "lat": 49.4274,
+   "lng": 2.9065,
+   "symbol": "trumna",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Wszystkie strony wojny"
+   ],
+   "opis": "Od lipca 1914 r. do listopada 1918 r. w I wojnie światowej zginęło lub zmarło według większości obliczeń 9-10 mln żołnierzy. Artyleria zadała około 58% śmiertelnych strat niemieckich, a broń strzelecka około 42%. Demograf Boris Urlanis obliczył 9,44 mln zmarłych, z czego 5,41 mln przypadało na państwa Ententy, a 4,03 mln na państwa centralne. Historyk Antoine Prost podał w 2014 r. nieco ponad 10 mln, zestawienie wydawnictwa Brill 8,85 mln, a K. O. Vedel-Petersen w 1923 r. od 10 do 11 mln. Najwięcej ludzi straciły Niemcy, około 2 mln, i Rosja, dla której wyliczenia sięgają od 1,8 do 2 mln. Francja z koloniami straciła około 1,4 mln żołnierzy, Austro-Węgry około 1,5 mln, a Imperium Brytyjskie ponad 900 tys. Serbia, choć mała, straciła 250-280 tys. wojskowych. Według Urlanisa 78% zmarłych było ofiarami walki, a pozostali umarli głównie z chorób i w niewoli. Liczbę rannych Prost szacuje na 20-21 mln, zaznaczając, że armie różnie ich liczyły. Spory wynikają z niepełnych rejestrów rosyjskich i osmańskich oraz z niejasnego losu zaginionych.",
+   "opisZrodla": "1) [A. Prost, War Losses, 1914-1918-online, Freie Universität Berlin, 2014](https://encyclopedia.1914-1918-online.net/article/war-losses/?format=pdf); 2) [B. Urlanis, Wars and Population, Progress Publishers, Moskwa 1971, s. 201-202](https://archive.org/details/warspopulationurlanis); 3) [Military and civilian losses of the states involved in the First World War, w: G. Hirschfeld, G. Krumeich, I. Renz (red.), Brill’s Encyclopedia of the First World War, Brill, Lejda 2012 (wyciąg Open University)](https://www.open.edu/openlearn/ocw/pluginfile.php/539598/mod_resource/content/2/Brills%20Encyclopedia%20of%20the%20First%20World%20War.pdf); 4) [S. Dumas, K. O. Vedel-Petersen, Losses of Life Caused by War, Clarendon Press, Oksford 1923, s. 141-145](https://archive.org/details/lossesoflifecaus00samu); 5) [R. W. Whalen, War Losses (Germany), 1914-1918-online, Freie Universität Berlin, 2014](https://encyclopedia.1914-1918-online.net/?p=1088520)",
+   "opisUwagi": "Dla armii osmańskiej szacunki sięgają od 325 tys. do około 800 tys. zmarłych, zależnie od tego, czy liczy się ofiary chorób."
+  },
+  {
+   "id": "iw156-1-3",
+   "typ": "znacznik",
+   "nr": "156.1.3",
+   "nazwa": "Zniszczenia i straty ziem polskich",
+   "data": "1914-1921",
+   "lat": 52.2298,
+   "lng": 21.0118,
+   "symbol": "uchodzstwo",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Polska"
+   ],
+   "opis": "W latach 1914-1921 przez ziemie polskie kilkakrotnie przeszły fronty I wojny światowej, a po niej wojny o granice. Walki objęły według historyka Andrzeja Chwalby prawie 90% późniejszego obszaru państwa. Polaków powoływały do wojska Rosja, Niemcy i Austro-Węgry, więc często walczyli przeciw sobie. Chwalba szacuje liczbę Polaków poległych i zmarłych z ran na 350-400 tys., bez ofiar chorób. W 1915 r. cofająca się armia rosyjska wysiedlała ludność na wschód; w głąb Rosji trafiło około 3,5 mln mieszkańców Królestwa i zaboru rosyjskiego, z czego jedną trzecią stanowili Polacy. Z Galicji uciekło lub zostało wysiedlonych około 900 tys. osób. Według danych ubezpieczycieli z 1918 r., opracowanych przez Marka Przeniosłę, w Królestwie zniszczono 11,2% zabudowań wiejskich, a w guberni łomżyńskiej ponad 26%. Ekonomista Hipolit Gliwic podał w 1923 r. ponad 1,5 mln zniszczonych budynków i około 7500 mostów kolejowych w całym kraju. Okupanci nakładali rekwizycje i kontyngenty, a pod koniec wojny około 4 mln hektarów pól leżało odłogiem. W 1921 r. władze polskie wyceniły szkody w Królestwie i na Kresach na 21,9 mld franków w złocie, lecz późniejsze szacunki obniżyły sumę do niespełna 10 mld.",
+   "opisZrodla": "1) [Rozmowa A. Kruszyńskiej z A. Chwalbą, PAP, dzieje.pl, 28 lipca 2019](https://dzieje.pl/aktualnosci/prof-chwalba-cierpienia-i-skala-zniszczen-ziem-polskich-w-czasie-wielkiej-wojny-sa); 2) [M. Przeniosło, Straty i zniszczenia wojenne na terenach wiejskich i małomiasteczkowych Królestwa Polskiego w latach 1914-1918, s. 288-303 (RCIN)](https://rcin.org.pl//Content/141236/PDF/WA303_175751_II9357-20_Przenioslo.pdf); 3) [M. J. Konarski, The System of State Administration Bodies in Matters of the Determination and Estimation of War Damages, „Przegląd Prawa Administracyjnego” 8, 2024, s. 99-122](https://journals.umcs.pl/ppa/article/download/18186/pdf); 4) [H. Gliwic, The Economic Situation of Poland, 1923, s. 20](https://archive.org/details/economicsituatio00gliw); 5) [Zniszczenia wojenne na ziemiach polskich po I wojnie światowej, Zintegrowana Platforma Edukacyjna, Ministerstwo Edukacji Narodowej](https://zpe.gov.pl/a/zniszczenia-wojenne-na-ziemiach-polskich-po-i-wojnie-swiatowej/D4HAZ19P2)",
+   "opisUwagi": "Szacunki strat pieniężnych różnią się ponad dwukrotnie. Przeniosło uważa część wyliczeń z lat wojny za zawyżone."
+  },
+  {
+   "id": "iw156-1-2",
+   "typ": "znacznik",
+   "nr": "156.1.2",
+   "nazwa": "Ofiary cywilne",
+   "data": "1914-1923",
+   "lat": 33.8933,
+   "lng": 35.5016,
+   "symbol": "trumna",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Wszystkie strony wojny"
+   ],
+   "opis": "W latach 1914-1923 wojna i jej następstwa zabiły miliony cywilów w Europie i na Bliskim Wschodzie, a ich liczby nigdy dokładnie nie ustalono. Żaden urząd nie prowadził osobnego rejestru takich zgonów, dlatego badacze porównują umieralność wojenną z przedwojenną. Ludzie ginęli z głodu i chorób, podczas deportacji i masakr, a znacznie rzadziej od pocisków i bomb. Niedobory pogłębiały blokada morska, rekwizycje i złe zarządzanie żywnością. Zestawienie w encyklopedii wydawnictwa Brill podaje blisko 6 mln ofiar bez Rosji, w tym 2 mln w Imperium Osmańskim, głównie Ormian. Historyk Mehmet Fatih Baş ocenia straty osmańskie na co najmniej 3 mln, z czego 600 tys. - 1,5 mln stanowili Ormianie, a 500 tys. mieszkańcy Syrii zmarli z głodu i chorób. Dla Niemiec historycy podają od 426 do 763 tys. ofiar niedożywienia, a dla Serbii około 300 tys., czyli co dziesiątego mieszkańca. W Rosji wojna światowa przeszła w wojnę domową, a głód zabił tam według Alexandre’a Sumpfa ponad 6 mln osób w latach 1914-1922. Po rozejmie konflikty lat 1918-1923 pochłonęły według Roberta Gerwartha ponad 4 mln istnień, licząc razem z walczącymi. Antoine Prost uważa te sumy za hipotetyczne i nie dolicza cywilnych ofiar grypy, bo umarliby także bez wojny.",
+   "opisZrodla": "1) [A. Prost, War Losses, 1914-1918-online, Freie Universität Berlin, 2014](https://encyclopedia.1914-1918-online.net/article/war-losses/?format=pdf); 2) [Military and civilian losses of the states involved in the First World War, w: G. Hirschfeld, G. Krumeich, I. Renz (red.), Brill’s Encyclopedia of the First World War, Brill, Lejda 2012 (wyciąg Open University)](https://www.open.edu/openlearn/ocw/pluginfile.php/539598/mod_resource/content/2/Brills%20Encyclopedia%20of%20the%20First%20World%20War.pdf); 3) [B. Urlanis, Wars and Population, Progress Publishers, Moskwa 1971, s. 272-274](https://archive.org/details/warspopulationurlanis); 4) [M. F. Baş, War Losses (Ottoman Empire/Middle East), 1914-1918-online, Freie Universität Berlin, 2017](https://encyclopedia.1914-1918-online.net/?p=1088908); 5) [R. W. Whalen, War Losses (Germany), 1914-1918-online, Freie Universität Berlin, 2014](https://encyclopedia.1914-1918-online.net/?p=1088520); 6) [A. Sumpf, War Losses (Russian Empire), 1914-1918-online, Freie Universität Berlin, 2018](https://encyclopedia.1914-1918-online.net/?p=1088297); 7) [R. Gerwarth, The War Without End: Violence and the Reshaping of Europe 1918-1923, Century Ireland, RTÉ](https://centuryireland.rte.ie/centuryireland/articles/the-war-without-end-violence-and-the-reshaping-of-europe-1918-1923)",
+   "opisUwagi": "Zakresy obejmują różne lata i przyczyny śmierci, więc nie wolno ich sumować. Dla Francji Prost przytacza szacunki od 40 do 600 tys. ofiar."
+  },
+  {
+   "id": "iw156-1-1",
+   "typ": "znacznik",
+   "nr": "156.1.1",
+   "nazwa": "Zniszczone ziemie Francji i Belgii, „czerwona strefa”",
+   "data": "1914-1932",
+   "lat": 49.1596,
+   "lng": 5.3829,
+   "symbol": "zboze",
+   "kolor": "#ffab40",
+   "panstwa": [
+    "Francja",
+    "Belgia"
+   ],
+   "opis": "W latach 1914-1918 walki zniszczyły pas ziem w północnej i wschodniej Francji oraz w Belgii, a ich odbudowa trwała do początku lat trzydziestych XX w. Przed wojną były to jedne z najzamożniejszych okręgów Francji, z kopalniami węgla, hutami i zakładami włókienniczymi. Najcięższe szkody spowodował ostrzał na linii frontu, a dalej na północ także rekwizycje i burzenie kopalń i fabryk przez wojska niemieckie. Ustawa francuska z 17 kwietnia 1919 r. przyznała poszkodowanym odszkodowania i pozwoliła państwu przejąć grunty nienadające się do odtworzenia. Takie grunty zaznaczono na mapach na czerwono, stąd nazwa „czerwona strefa”. W departamencie Sommy zmniejszono ją z ponad 28 tys. hektarów po rozejmie do 9 tys. w 1923 r. i 441 w 1928 r. Pod Verdun większość tej ziemi zalesiono, a sześciu zniszczonych wsi Lotaryngii nigdy nie odbudowano. We Francji szkody objęły ponad 4700 gmin, a 620 miejscowości wojna starła z ziemi. Francuskie obliczenia mówią o 712-867 tys. zniszczonych lub uszkodzonych budynków, a belgijskie o ponad 80 tys. domów zburzonych i 200 tys. uszkodzonych. Francuskie ministerstwo obrony uznaje odbudowę za zakończoną w 1931 r., choć w Sommie nie odtworzono wtedy około 16% budynków.",
+   "opisZrodla": "1) [H. Clout, Reconstructing the Countryside of the Eastern Somme, „Erdkunde” 48, 1994, s. 136-149](https://www.erdkunde.uni-bonn.de/article/download/2302/2291/2305); 2) [S. Le Bras, Post-war Economies (France), 1914-1918-online, Freie Universität Berlin, 2015](https://encyclopedia.1914-1918-online.net/?p=1089125); 3) [L. Verpoest i in. (red.), Revival after the Great War, Leuven University Press, Leuven 2020, s. 39 i rozdział o budownictwie wiejskim](https://library.oapen.org/bitstream/20.500.12657/43023/5/9789461663542.pdf); 4) [S. Jacquemot, Archaeological view of the ruined villages, Chemins de mémoire, Ministère des Armées](https://www.cheminsdememoire.gouv.fr/en/archaeological-view-ruined-villages); 5) [1919-1939, d’une guerre à l’autre, Ministère de la Défense, Paryż 1999](https://www.cheminsdememoire.gouv.fr/sites/default/files/editeur/1919-1939-002.pdf); 6) [E. L. Bogart, Direct and Indirect Costs of the Great World War, Carnegie Endowment / Oxford University Press, Nowy Jork 1920 (wyd. 2), s. 285-286](https://archive.org/details/directindirectco00bogarich)",
+   "opisUwagi": "Liczby budynków różnią się, bo Clout liczy też zabudowania gospodarcze. Powierzchnię „czerwonej strefy” podano tylko dla Sommy."
+  },
+  {
+   "id": "iw156-1-5",
+   "typ": "znacznik",
+   "nr": "156.1.5",
+   "nazwa": "Koniec czterech cesarstw",
+   "data": "1917-1923",
+   "lat": 48.2085,
+   "lng": 16.3721,
+   "symbol": "zmiana-rzadu",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Rosja",
+    "Niemcy",
+    "Austro-Węgry",
+    "Imperium Osmańskie"
+   ],
+   "opis": "Od 15 marca 1917 r. do 29 października 1923 r. przestały istnieć cztery cesarstwa: rosyjskie, niemieckie, austro-węgierskie i osmańskie. W 1914 r. rządziły one większością Europy Środkowej i Wschodniej oraz znaczną częścią Bliskiego Wschodu. Podkopały je klęski na froncie, głód, strajki i ruchy narodowe. Car Mikołaj II abdykował 15 marca 1917 r. (2 marca według kalendarza juliańskiego), a jego brat Michał nie przyjął tronu. 9 listopada 1918 r. kanclerz Maksymilian Badeński ogłosił abdykację cesarza Wilhelma II, po czym w Berlinie proklamowano republikę. Dwa dni później cesarz Karol I zrzekł się udziału w rządach Austrii, a Austria i Węgry stały się osobnymi republikami. 1 listopada 1922 r. Wielkie Zgromadzenie Narodowe w Ankarze zniosło sułtanat, a rok później proklamowało Republikę Turcji. Powstały między innymi Polska, Czechosłowacja, Królestwo Serbów, Chorwatów i Słoweńców, Finlandia oraz państwa bałtyckie, a większość Rosji przejęli bolszewicy. Arabskie prowincje osmańskie przeszły pod mandaty brytyjskie i francuskie. Według historyka Roberta Gerwartha w wojnach i konfliktach lat 1918-1923 zginęło ponad 4 mln ludzi, a nowe państwa odziedziczyły liczne mniejszości.",
+   "opisZrodla": "1) [C. R. Fulwider, Revolutions, 1914-1918-online, Freie Universität Berlin, 2014](https://encyclopedia.1914-1918-online.net/article/revolutions/?format=pdf); 2) [H. Leidinger, Revolutions (Austria-Hungary), 1914-1918-online, Freie Universität Berlin, 2014](https://encyclopedia.1914-1918-online.net/article/revolutions-austria-hungary/?format=pdf); 3) [R. Gerwarth, The War Without End: Violence and the Reshaping of Europe 1918-1923, Century Ireland, RTÉ](https://centuryireland.rte.ie/centuryireland/articles/the-war-without-end-violence-and-the-reshaping-of-europe-1918-1923); 4) [H. W. V. Temperley (red.), A History of the Peace Conference of Paris, t. 4, Londyn 1921, s. 397, 491](https://archive.org/details/historyofpeaceco04temp); 5) [Encyclopaedia Britannica, wyd. 12, t. 32, Londyn 1922, hasło „Russia”](https://archive.org/details/dli.bengal.10689.10161)",
+   "opisUwagi": "Fulwider pisze o abdykacji Karola I, natomiast Temperley podkreśla, że cesarz formalnie nie abdykował."
+  },
+  {
+   "id": "iw156-1-7",
+   "typ": "znacznik",
+   "nr": "156.1.7",
+   "nazwa": "Długi wojenne i koszty wojny",
+   "data": "1918-1932",
+   "lat": 46.516,
+   "lng": 6.6328,
+   "symbol": "moneta",
+   "kolor": "#d4e157",
+   "panstwa": [
+    "Stany Zjednoczone",
+    "Wielka Brytania",
+    "Francja",
+    "Niemcy"
+   ],
+   "opis": "W latach 1918-1932 zwycięzcy i pokonani spierali się o spłatę długów i odszkodowań pozostałych po I wojnie światowej. Wojnę sfinansowano głównie pożyczkami i drukiem pieniądza, a podatki pokryły tylko część wydatków. Amerykański ekonomista Ernest Bogart obliczył w 1919 r. wydatki wojenne netto na 186 mld dolarów, a brytyjski statystyk Edgar Crammond koszty bezpośrednie na 210 mld. Sojusznicy pożyczali też sobie nawzajem: Stany Zjednoczone dały ponad 9 mld dolarów, a Wielka Brytania blisko 8,7 mld. Francja i Wielka Brytania chciały spłacać Amerykę z niemieckich reparacji, ustalonych w 1921 r. na 132 mld marek w złocie. W 1922 r. Kongres USA powołał komisję, która rozłożyła około 11,5 mld dolarów długu na 62 lata. Gdy nadszedł wielki kryzys, prezydent Herbert Hoover zaproponował w 1931 r. wstrzymanie wszystkich spłat na rok. W 1932 r. konferencja w Lozannie prawie zniosła reparacje, lecz Stany Zjednoczone odmówiły umorzenia własnych należności. Do 1934 r. niemal wszyscy dłużnicy przestali płacić, a pełne raty wnosiła nadal Finlandia. Osobno Bogart wycenił zniszczenia mienia na lądzie na blisko 30 mld dolarów, czego nie wliczył do sumy wydatków.",
+   "opisZrodla": "1) [E. L. Bogart, Direct and Indirect Costs of the Great World War, Carnegie Endowment / Oxford University Press, Nowy Jork 1920 (wyd. 2), s. 265-268, 287](https://archive.org/details/directindirectco00bogarich); 2) [The Dawes Plan, the Young Plan, German Reparations, and Inter-allied War Debts, Office of the Historian, U.S. Department of State](https://history.state.gov/milestones/1921-1936/dawes); 3) [War debts, The Columbia Encyclopedia, wyd. 6, Columbia University Press](https://encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/war-debts); 4) [E. Michel, Les Dommages de guerre de la France et leur réparation, Berger-Levrault, Paryż 1932, s. 28-32](https://lillonum.univ-lille.fr/files/original/49d10058bc3981905922cb2469153e929d791496.pdf)",
+   "opisUwagi": "Bogart liczył wydatki w dolarach z okresu wojennej inflacji, więc sum tych nie można porównywać z cenami przedwojennymi."
+  },
+  {
+   "id": "iw156-1-6",
+   "typ": "znacznik",
+   "nr": "156.1.6",
+   "nazwa": "Inwalidzi, wdowy i sieroty",
+   "data": "1918-1939",
+   "lat": 46.2022,
+   "lng": 6.1457,
+   "symbol": "szpital",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Państwa walczące"
+   ],
+   "opis": "W latach 1918-1939 państwa europejskie utrzymywały miliony inwalidów, wdów i sierot po I wojnie światowej. Większość ustaw o rentach i pomocy dla ofiar wojny uchwalono w latach 1919-1920. Około jednej trzeciej zabitych zostawiło żony, zwykle z dwojgiem dzieci. Francja uznała prawo do odszkodowania ustawą z 31 marca 1919 r., a Niemcy wprowadziły w 1920 r. renty, leczenie i naukę zawodu. W Wielkiej Brytanii pod koniec 1920 r. renty pobierało około 1,18 mln inwalidów i 169 tys. wdów. Wdowa, która ponownie wyszła za mąż, traciła całość lub część świadczenia, a sama renta rzadko wystarczała na życie. W Rumunii prawa inwalidów, sierot i wdów powierzono w 1920 r. osobnemu urzędowi państwowemu. W Niemczech świadczenia te pochłaniały w latach 1919-1922 od 10 do 17% zwykłego budżetu, a we Francji jeszcze w 1939 r. rentę wojenną miało 10% ludności. Międzynarodowe Biuro Pracy oceniło w 1923 r. liczbę inwalidów na około 7 mln, a badacze za Jayem Winterem liczą 3-4 mln wdów. W zamian za wsparcie państwo kontrolowało życie wdów, a w Czechosłowacji inwalidzi i krewni poległych stanowili około 4% ludności.",
+   "opisZrodla": "1) [P. Pironti, Post-war Welfare Policies, 1914-1918-online, Freie Universität Berlin, 2017](https://encyclopedia.1914-1918-online.net/article/post-war-welfare-policies-1-1/?format=pdf); 2) [P. Bette, War Widows, 1914-1918-online, Freie Universität Berlin, 2015](https://encyclopedia.1914-1918-online.net/article/war-widows/?format=pdf); 3) [E. C. Holom, A. Lumezeanu, The Victims of the “Great War” in Transylvania, „Studia Historiae Oeconomicae” 40, 2022, nr 1, s. 98-122](https://pressto.amu.edu.pl/index.php/sho/article/download/37084/31808/79983); 4) [Encyclopaedia Britannica, wyd. 12, t. 32, Londyn 1922, hasło „Pensions”](https://archive.org/details/dli.bengal.10689.10161)",
+   "opisUwagi": "Liczba 7 mln inwalidów nie obejmuje wszystkich państw. Rocznych danych dla całego okresu do 1939 r. w otwartych źródłach nie ma."
+  },
+  {
+   "id": "iw156-2-1",
+   "typ": "znacznik",
+   "nr": "156.2.1",
+   "nazwa": "Powstanie Komisji Grobów Wojennych Imperium Brytyjskiego",
+   "data": "21 maja 1917 r.",
+   "lat": 51.5085,
+   "lng": -0.1257,
+   "symbol": "pioro",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "21 maja 1917 r. w Londynie na mocy karty królewskiej powstała Komisja Grobów Wojennych Imperium Brytyjskiego. W 1914 r. wiele brytyjskich mogił we Francji było zaniedbanych i nie miało trwałych oznaczeń. Zaczął je spisywać Fabian Ware, szef oddziału sanitarnego Czerwonego Krzyża we Francji, i w 1915 r. stanął na czele wojskowej służby rejestracji grobów. To on zaproponował instytucję wspólną dla całego imperium i został jej wiceprzewodniczącym. Frederic Kenyon, dyrektor Muzeum Brytyjskiego, zalecił w raporcie z 24 stycznia 1918 r. jednakowe nagrobki bez względu na stopień. Poległych innych wyznań, w tym hinduistów i muzułmanów, należało według niego chować pod znakami ich własnej religii. Zwłok nie sprowadzano do kraju, co wywołało protesty rodzin i petycje z tysiącami podpisów. 4 maja 1920 r. Izba Gmin rozważała sprzeciw wobec tych zasad, lecz wniosek wycofano. Do 1937 r. komisja urządziła 1850 cmentarzy, a dziś upamiętnia około 1,7 mln poległych obu wojen światowych. Od 1960 r. działa jako Komisja Grobów Wojennych Wspólnoty Narodów.",
+   "opisZrodla": "1) [M. Kelleher, artykuł o komisji i rodzinach poległych, „British Journal for Military History” 7, 2021, nr 2, s. 83-101](https://bjmh.gold.ac.uk/index.php/bjmh/article/download/1556/1669/1890); 2) [F. Kenyon, War Graves: How the Cemeteries Abroad Will Be Designed, HMSO, Londyn 1918, s. 7-11, 21](https://www.canada.ca/content/dam/themes/defence/caf/militaryhistory/dhh/casualty-identification/kenyon-report.pdf); 3) [A. Reed, He Created Britain’s War Cemeteries, HistoryNet, 2022](https://historynet.com/he-created-britains-war-cemeteries-but-he-had-to-fight-to-do-it/); 4) [The Commonwealth War Graves Commission, Sir John Monash Centre, 2024](https://sjmc.gov.au/the-commonwealth-war-graves-commission/)"
+  },
+  {
+   "id": "iw156-2-2",
+   "typ": "znacznik",
+   "nr": "156.2.2",
+   "nazwa": "Pierwsze dwie minuty ciszy",
+   "data": "11 listopada 1919 r.",
+   "lat": 51.5027,
+   "lng": -0.1261,
+   "symbol": "galazka",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "11 listopada 1919 r. o godzinie 11, w pierwszą rocznicę rozejmu, w Londynie i całym Imperium Brytyjskim po raz pierwszy zachowano dwie minuty ciszy. Zwyczaj miał wzór w Kapsztadzie, gdzie w czasie wojny codziennie w południe milczano ku czci żołnierzy. Jesienią 1919 r. Percy FitzPatrick, polityk i pisarz z Afryki Południowej, zaproponował takie upamiętnienie w całym imperium. Pomysł przedstawił brytyjskiemu gabinetowi lord Alfred Milner. Wcześniej podobną propozycję, z pięcioma minutami, ogłosił w londyńskiej gazecie australijski dziennikarz Edward Honey. Po próbie z udziałem grenadierów gwardii w Pałacu Buckingham skrócono ciszę do dwóch minut. Król Jerzy V wezwał poddanych, aby na ten czas przerwali pracę i ruch i pomyśleli o poległych. Początek oznajmiły dzwony i gwizdki fabryczne, stanęły pociągi, tramwaje i ruch uliczny, a tłum zamilkł także przy londyńskim Cenotafie. Prasa opisywała ciszę szczególnie uderzającą w ruchliwych miastach. Obchód powtarzano co roku, od 1945 r. przeniesiono go na niedzielę, a w 1995 r. Legion Brytyjski zabiegał o powrót do 11 listopada.",
+   "opisZrodla": "1) [A. Mombauer, V. Trott, Why Do We Have Two Minutes’ Silence on 11th November?, The Open University, 2018](https://www.open.edu/openlearn/history-the-arts/history/why-do-we-have-two-minutes-silence-on-11th-november); 2) [D. McKay, Remembrance Day: The Enduring Nature of the First Two-Minute Silence, The Conversation, 2019](https://theconversation.com/remembrance-day-the-enduring-nature-of-the-first-two-minute-silence-126698); 3) [One minute’s silence, Australian War Memorial, Canberra](https://www.awm.gov.au/commemoration/customs/silence)",
+   "opisUwagi": "Wezwanie króla Australian War Memorial datuje na 6 listopada, a Open University na 7 listopada. Nie wiadomo, czy propozycja Honeya wpłynęła na FitzPatricka."
+  },
+  {
+   "id": "iw156-2-3",
+   "typ": "znacznik",
+   "nr": "156.2.3",
+   "nazwa": "Hindenburg i legenda o „ciosie w plecy”",
+   "data": "18 listopada 1919 r.",
+   "lat": 52.5186,
+   "lng": 13.3762,
+   "symbol": "mikrofon",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "18 listopada 1919 r. w Berlinie feldmarsz. Paul von Hindenburg oświadczył przed komisją śledczą Zgromadzenia Narodowego, że niemiecka armia została „pchnięta sztyletem w plecy”. Komisja, złożona z posłów, badała przyczyny wojny i klęski Niemiec. Hindenburg odczytał tekst przygotowany z byłym ministrem Karlem Helfferichem i gen. Erichem Ludendorffem. Twierdził, że zamiary dowództwa udaremnili politycy i zaplecze, a rewolucja tylko dopełniła rozkładu armii i floty. Nie wspomniał o błędach naczelnego dowództwa, którym kierował razem z Ludendorffem. Powołał się na nienazwanego generała angielskiego; podobne słowa przypisała w grudniu 1918 r. brytyjskiemu gen. Frederickowi Maurice’owi szwajcarska „Neue Zürcher Zeitung”, zniekształcając jego artykuły. Przewodniczący protestował przeciw ocenom zawartym w oświadczeniu, a na sali wybuchło zamieszanie. Przekaz trafił na podatny grunt, bo ludności nie ujawniono wcześniej rzeczywistego położenia armii, a walki nie dotarły w głąb Niemiec. Skrajna prawica, a potem narodowi socjaliści obciążali winą socjalistów, komunistów i Żydów. Historycy uznają „cios w plecy” za legendę, która podkopywała republikę weimarską.",
+   "opisZrodla": "1) [Paul von Hindenburg’s Testimony before the Parliamentary Investigatory Committee, German History in Documents and Images, German Historical Institute Washington](https://germanhistorydocs.org/en/weimar-germany-1918-1933/paul-von-hindenburgs-testimony-before-the-parliamentary-investigatory-committee-the-stab-in-the-back-november-18-1919); 2) [B. Barth, Stab-in-the-back Myth, 1914-1918-online, Freie Universität Berlin, 2014](https://encyclopedia.1914-1918-online.net/?p=1089055); 3) [Hindenburg Spreads Stab-in-the-Back Myth, United States Holocaust Memorial Museum, Waszyngton](https://encyclopedia.ushmm.org/content/en/timeline-event/hindenburg-spreads-stab-in-the-back-myth)"
+  },
+  {
+   "id": "iw156-2-4",
+   "typ": "znacznik",
+   "nr": "156.2.4",
+   "nazwa": "Groby Nieznanego Żołnierza w Londynie i Paryżu",
+   "data": "11 listopada 1920 r.",
+   "lat": 51.4994,
+   "lng": -0.1273,
+   "symbol": "trumna",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Wielka Brytania",
+    "Francja"
+   ],
+   "opis": "11 listopada 1920 r., w drugą rocznicę rozejmu, Londyn i Paryż pożegnały po jednym nierozpoznanym żołnierzu, który miał reprezentować wszystkich zaginionych i bezimiennych poległych. We Francji pomysł zgłosił w 1916 r. François Simon, a w Wielkiej Brytanii podjął go kapelan wojskowy David Railton. Gen. bryg. Louis Wyatt wybrał w Saint-Pol jedno z ciał sprowadzonych z pól bitew nad Aisne i Sommą oraz spod Arras i Ypres. Trumnę przewiózł przez kanał niszczyciel „Verdun”. W Londynie król Jerzy V odsłonił Cenotaf, a potem uczestniczył w pogrzebie w Opactwie Westminsterskim. W ciągu tygodnia grób odwiedziło ponad milion osób. We Francji 10 listopada w cytadeli Verdun szeregowy Auguste Thin wskazał jedną z ośmiu trumien. Nazajutrz kondukt przeszedł z Panteonu pod Łuk Triumfalny, gdzie trumnę złożono w kaplicy. Do grobu pod sklepieniem łuku żołnierz trafił dopiero 28 stycznia 1921 r., a wieczny płomień zapalił tam 11 listopada 1923 r. minister wojny André Maginot. Podobne groby powstały w 1921 r. w Portugalii, Włoszech i Stanach Zjednoczonych, a później w wielu innych państwach.",
+   "opisZrodla": "1) [Unknown Warrior, Westminster Abbey, Londyn](https://www.westminster-abbey.org/our-history/people/unknown-warrior); 2) [The Unknown Warrior, National Army Museum, Londyn](https://www.nam.ac.uk/node/1363); 3) [Le Soldat inconnu; 11 November: a day of remembrance; Au nom de tous les autres, Chemins de mémoire, Ministère des Armées](https://www.cheminsdememoire.gouv.fr/en/11-november-day-remembrance)",
+   "opisUwagi": "Liczbę ciał w Saint-Pol podaje się od trzech do sześciu, najczęściej cztery. Opactwo datuje wybór na 7 listopada, a National Army Museum na 8-9 listopada."
+  },
+  {
+   "id": "iw156-2-5",
+   "typ": "znacznik",
+   "nr": "156.2.5",
+   "nazwa": "Pogrzeb Nieznanego Żołnierza w Warszawie",
+   "data": "2 listopada 1925 r.",
+   "lat": 52.241,
+   "lng": 21.0113,
+   "symbol": "trumna",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Polska"
+   ],
+   "opis": "2 listopada 1925 r. w Warszawie pochowano pod kolumnadą Pałacu Saskiego szczątki niezidentyfikowanego żołnierza poległego w walkach o niepodległość i granice Polski. Prace oficjalnego komitetu przyspieszyła symboliczna płyta, którą 2 grudnia 1924 r. znaleziono na placu Saskim, położona bez udziału władz. Projekt nagrobka wykonał rzeźbiarz Stanisław Ostrowski. 4 kwietnia 1925 r. ogniomistrz Józef Buczkowski, kawaler Orderu Virtuti Militari, wylosował pobojowisko lwowskie spośród piętnastu pól bitew. 29 października na Cmentarzu Obrońców Lwowa otwarto trzy bezimienne groby, w których leżeli sierżant, kapral i ochotnik. Jadwiga Zarugiewiczowa, której syn zginął w wojnie, wskazała trumnę ochotnika w czapce maciejówce. Po nabożeństwie we lwowskiej katedrze specjalny pociąg powiózł ją do stolicy, a przy torach zbierali się mieszkańcy. Kondukt przeszedł z dworca do katedry św. Jana i na plac, gdzie czekali prezydent Stanisław Wojciechowski, premier Władysław Grabski i delegacje zagraniczne. Około 13.00 trumnę złożono w krypcie razem z aktem erekcyjnym i urnami z ziemią z innych pobojowisk, a potem zapalono znicz. Grób Nieznanego Żołnierza stał się głównym miejscem uroczystości państwowych.",
+   "opisZrodla": "1) [90 lat temu w Grobie Nieznanego Żołnierza złożono szczątki bezimiennego obrońcy Lwowa, PAP - Muzeum Historii Polski, dzieje.pl](https://dzieje.pl/aktualnosci/90-lat-temu-w-grobie-nieznanego-zolnierza-zlozono-szczatki-bezimiennego-obroncy-lwowa); 2) [A. Dąbrowska, Grób Nieznanego Żołnierza ma 90 lat, „Polska Zbrojna”, Wojskowy Instytut Wydawniczy, Warszawa, 2015](https://www.polska-zbrojna.pl/home/articleshow/17570); 3) [Grób Nieznanego Żołnierza - miejsce pamięci Polaków walczących za Ojczyznę, Instytut Pamięci Narodowej, ipn.gov.pl](https://ipn.gov.pl/pl/historia-z-ipn/231302,Grob-Nieznanego-Zolnierza-miejsce-pamieci-Polakow-walczacych-za-Ojczyzne.html)"
+  },
+  {
+   "id": "iw156-2-6",
+   "typ": "znacznik",
+   "nr": "156.2.6",
+   "nazwa": "Brama Menin w Ypres",
+   "data": "24 lipca 1927 r.",
+   "lat": 50.8521,
+   "lng": 2.8914,
+   "symbol": "galazka",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "24 lipca 1927 r. w Ypres (dziś Ieper) w Belgii feldmarsz. Herbert Plumer odsłonił Bramę Menin, pomnik żołnierzy Imperium Brytyjskiego, których ciał nie odnaleziono. W walkach pod Ypres poległo około 200 tys. żołnierzy brytyjskich, belgijskich i francuskich oraz podobna liczba Niemców. Brytyjski polityk Winston Churchill uważał zniszczone miasto za uświęcone i chciał zachować je w ruinie. Łuk na miejscu dawnej bramy w wałach zaprojektował architekt Reginald Blomfield. Zamierzano umieścić na nim 40 tys. nazwisk, a wykuto ponad 54 tys. Należały do poległych z Wielkiej Brytanii, Australii, Kanady, Indii i Afryki Południowej, w tym około 6 tys. Australijczyków. Miejsca nie wystarczyło dla wszystkich, dlatego prawie 35 tys. dalszych nazwisk umieszczono na cmentarzu Tyne Cot, a Nowa Zelandia upamiętniła swoich gdzie indziej. Na uroczystość przybyły tysiące osób, w tym 700 matek i wdów, którym podróż opłaciły organizacje dobroczynne. Plumer powiedział rodzinom, że ich bliski nie zaginął, lecz jest tutaj; przemówienie nadało radio BBC. Pod łukiem do dziś co wieczór trębacze grają sygnał „Last Post”.",
+   "opisZrodla": "1) [Menin Gate: The History, Design and Unveiling, Commonwealth War Graves Commission](https://admin.cwgc.org/our-work/news/menin-gate-the-history-design-and-unveiling/); 2) [The Menin Gate Is Unveiled, „History Today”, Londyn](https://historytoday.com/node/56762); 3) [The Menin Gate Memorial, Australian War Memorial, Canberra 2007](https://www.awm.gov.au/articles/blog/the-menin-gate-memorial); 4) [The Menin Gate: Past, Present and Future, Commonwealth War Graves Commission](https://admin.cwgc.org/our-work/blog/the-menin-gate-past-present-and-future/)",
+   "opisUwagi": "Australian War Memorial podaje 55 tys. nazwisk, a „History Today” 54 896."
+  },
+  {
+   "id": "iw156-2-8",
+   "typ": "znacznik",
+   "nr": "156.2.8",
+   "nazwa": "„Na Zachodzie bez zmian”: książka i film",
+   "data": "1928-1930",
+   "lat": 52.5244,
+   "lng": 13.4105,
+   "symbol": "kultura",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Od listopada 1928 r. do końca 1930 r. powieść Ericha Marii Remarque’a „Na Zachodzie bez zmian” stała się światowym bestsellerem i filmem, o który spierano się na ulicach Berlina. Wydawnictwo S. Fischer odrzuciło rękopis, po czym przyjął go koncern Ullstein. Autor pokazał losy młodego żołnierza niemieckiego i jego kolegów na froncie zachodnim. Skróconą wersję drukowała w odcinkach berlińska „Vossische Zeitung” do 9 grudnia 1928 r. Książka ukazała się 31 stycznia 1929 r. w wydawnictwie Propyläen, w nakładzie 30 tys. egzemplarzy, a po trzech tygodniach sprzedano ich około 100 tys. W połowie 1930 r. nakład niemiecki przekroczył milion, a powieść miała 23 przekłady. Socjaldemokraci chwalili ją jako pomnik poległych, radykalna lewica zarzucała jej bezstronność, a prawica atakowała autora. W 1930 r. Lewis Milestone nakręcił w Stanach Zjednoczonych film, który zdobył dwa Oscary. Po berlińskiej premierze narodowi socjaliści zakłócali pokazy, a 11 grudnia 1930 r. najwyższa komisja cenzury filmowej zakazała wyświetlania. Książka utrwaliła obraz „straconego pokolenia”, pojęcia literackiego, a nie statystycznego, a w maju 1933 r. palili ją naziści.",
+   "opisZrodla": "1) [G. Oesterle, Das Kriegserlebnis im Für und Wider, Universitätsbibliothek Frankfurt, 2011](https://publikationen.ub.uni-frankfurt.de/opus4/files/67564/oesterle_2011_kriegserlebnis.pdf); 2) [M. Ullmann, „Im Westen nichts Neues”. Wenn ein Roman zum Feindbild wird, Institut für Zeitgeschichte und Stadtpräsentation, Wolfsburg 2017](https://www.wolfsburg.de/-/media/Wolfsburg/Statistik_Daten_Fakten/IZS_neu/AdM_2017/AdM_2017_1_Ullmann_Im-Westen.pdf); 3) [All Quiet on the Western Front, Deutsche Nationalbibliothek, wystawa o historii mediów](https://mediengeschichte.dnb.de/DBSMZBN/Content/EN/MassMedia/10-medienbeispiel-im-westen-nichts-neues-en.html); 4) [Tekst o filmie „Im Westen nichts Neues”, Bundeszentrale für politische Bildung, Bonn](https://www.bpb.de/gesellschaft/medien-und-sport/krieg-in-den-medien/130665/einer-der-ersten-synchronisierten-anti-kriegstonfilme); 5) [F. M. Sackett do sekretarza stanu, 17 grudnia 1930, Foreign Relations of the United States 1931, t. 2, dok. 343](https://history.state.gov/historicaldocuments/frus1931v02/d343)",
+   "opisUwagi": "Początek druku w odcinkach Ullmann datuje na 10 listopada 1928 r., a Oesterle na 12 listopada."
+  },
+  {
+   "id": "iw156-2-7",
+   "typ": "znacznik",
+   "nr": "156.2.7",
+   "nazwa": "Ostatnia rata niemieckich długów po reparacjach",
+   "data": "3 października 2010 r.",
+   "lat": 52.5244,
+   "lng": 13.4105,
+   "symbol": "moneta",
+   "kolor": "#d4e157",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "3 października 2010 r. Republika Federalna Niemiec spłaciła ostatnią ratę zobowiązań związanych z reparacjami za I wojnę światową. Nie były to same reparacje, lecz odsetki od obligacji, które Niemcy sprzedawały za granicą od 1924 r., aby zdobyć pieniądze na ich spłatę. W 1921 r. sumę odszkodowań ustalono na 132 mld marek w złocie, a plany Dawesa i Younga zmniejszyły obciążenie i wsparły je pożyczkami. Obligacje kupowali głównie inwestorzy amerykańscy. Po wielkim kryzysie i dojściu do władzy Adolfa Hitlera w 1933 r. rząd niemiecki wstrzymał płatności. Umowa londyńska z 1953 r. zmniejszyła o połowę zagraniczne długi, które przejęły Niemcy Zachodnie. Odsetki narosłe od 1945 do 1953 r. odłożono do czasu zjednoczenia kraju. Po zjednoczeniu 3 października 1990 r. rozłożono je na 20 lat. Ostatnia wypłata wyniosła około 70 mln euro, a obsługiwał ją federalny urząd do spraw nieuregulowanych kwestii majątkowych. Rozliczenie zamknięto więc prawie 92 lata po rozejmie, choć część posiadaczy nieuznanych obligacji nadal zgłaszała roszczenia.",
+   "opisZrodla": "1) [Germany Settles Outstanding WWI Debt, Associated Press, „The Moscow Times”, 4 października 2010](https://www.themoscowtimes.com/2010/10/04/germany-settles-outstanding-wwi-debt-a1930); 2) [C. Suddath, Why Did World War I Just End?, „Time”, 4 października 2010](https://time.com/archive/6951046/why-did-world-war-i-just-end/); 3) [E. Blakemore, artykuł o niemieckich długach po I wojnie, History.com, 2019](https://www.history.com/articles/germany-world-war-i-debt-treaty-versailles); 4) [Germany Pays Off Last War Debts, MercoPress, 30 września 2010](https://en.mercopress.com/2010/09/30/germany-pays-off-last-war-debts-on-anniversary-of-reunification)",
+   "opisUwagi": "Kwota około 70 mln euro dotyczy ostatniej raty, natomiast Associated Press podaje około 150 mln euro zaległych odsetek."
+  }
+ ],
+ "kroki": [
+  {
+   "typ": "kamera",
+   "srodek": [
+    49.5,
+    10.4
+   ],
+   "zoom": 6.1,
+   "lot": 0,
+   "kalendarz": false
+  },
+  {
+   "typ": "plansza",
+   "styl": "czolowka",
+   "autor": "I wojna światowa · rozdział 36",
+   "tytul": "Bilans i pamięć",
+   "podtytul": "1917-2018",
+   "tekst": "Wojna zabija miliony ludzi i cztery cesarstwa. Po niej zostają groby, minuta ciszy i pytanie, czy musiało do niej dojść.",
+   "rozdzial": "Wstęp",
+   "kalendarz": false,
+   "wazna": true,
+   "en": {
+    "autor": "World War I · chapter 36",
+    "tytul": "The balance sheet and memory",
+    "podtytul": "1917-2018",
+    "tekst": "The war kills millions of people and four empires. It leaves graves, a minute's silence and the question whether it had to happen.",
+    "rozdzial": "Introduction"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "wwi-belgia-1916",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "wwi-luksemburg-1916",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "wwi-serbia-1916",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "wwi-czarnogora-1916",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "wwi-albania-1916",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "wwi-rumunia-1916",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "wwi-ober-ost-1916",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "irak-1-1916",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "dodekanez-okupacja-1916",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "at-bih-aneksja-1916",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "finlandia-ksiestwo-1916",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-338-1916",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "cypr-2-1916",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "ok-651-1916",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "it-620-1916",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "fr-615-1916",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "fr-616-1916",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "fr-600-1916",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "es-602-1916",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Ofiary i zniszczenia",
+   "podtytul": "1914–1939",
+   "tekst": "Liczby, których nikt nie potrafi ustalić dokładnie.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "zalobna",
+   "en": {
+    "tytul": "Victims and destruction",
+    "podtytul": "1914–1939",
+    "tekst": "Figures that nobody can establish exactly."
+   }
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    47.8,
+    13.2
+   ],
+   "zoom": 6.6,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw156-1-4",
+   "tekst": "Wojna zabija około 9-10 mln żołnierzy. Najwięcej tracą Niemcy i Rosja, po około 2 mln.",
+   "kalendarz": false,
+   "zoom": 5.9,
+   "wazna": true,
+   "licznik": {
+    "do": "9000000–10000000",
+    "opis": "zabitych żołnierzy"
+   },
+   "en": {
+    "tytul": "Military losses",
+    "tekst": "The war kills about 9–10 million soldiers. Germany and Russia lose the most, about 2 million each.",
+    "licznik": {
+     "opis": "soldiers killed"
+    }
+   },
+   "muzyka": "zalobna"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/StateLibQld_2_191279_Welcome_home_to_invalid_soldiers_by_the_citizens_of_Brisbane%2C_1916.jpg?width=1280",
+   "tytul": "Powitanie rannych żołnierzy w Brisbane",
+   "podpis": "Australia, 11 listopada 1916 r.",
+   "zrodlo": "Contributor(s): Queenslander (Brisbane, Qld. : 1866-1939) · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:StateLibQld_2_191279_Welcome_home_to_invalid_soldiers_by_the_citizens_of_Brisbane,_1916.jpg",
+   "en": {
+    "tytul": "Wounded soldiers welcomed home in Brisbane",
+    "podpis": "Australia, 11 November 1916."
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "wykres",
+   "tytul": "Polegli i zmarli żołnierze",
+   "podtytul": "szacunki dla wybranych państw, w tysiącach",
+   "wykres": {
+    "rodzaj": "poziome",
+    "jednostka": "tys.",
+    "strony": [
+     {
+      "nazwa": "żołnierze",
+      "kolor": "#e5534b"
+     }
+    ],
+    "wiersze": [
+     "Niemcy | 2037",
+     "Rosja | 1700–2254",
+     "Francja | 1357–1398",
+     "Austro-Węgry | 1200–1494",
+     "Wielka Brytania | 744–888",
+     "Włochy | 460–709",
+     "Serbia | 300–450",
+     "Stany Zjednoczone | 117"
+    ],
+    "uwaga": "Źródła podają różne liczby, dlatego pokazujemy przedziały."
+   },
+   "czas": 13,
+   "kalendarz": false,
+   "zrodlo": "Wikipedia, „World War I casualties”",
+   "en": {
+    "tytul": "Soldiers who died",
+    "podtytul": "estimates for selected countries, in thousands",
+    "wykres": {
+     "jednostka": "thousand",
+     "strony": [
+      {
+       "nazwa": "soldiers"
+      }
+     ],
+     "wiersze": [
+      "Germany | 2037",
+      "Russia | 1700–2254",
+      "France | 1357–1398",
+      "Austria-Hungary | 1200–1494",
+      "Britain | 744–888",
+      "Italy | 460–709",
+      "Serbia | 300–450",
+      "United States | 117"
+     ],
+     "uwaga": "Sources give different figures, so we show ranges."
+    },
+    "zrodlo": "Wikipedia, “World War I casualties”"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw156-1-3",
+   "tekst": "Fronty kilka razy przechodzą przez ziemie polskie. Polacy giną w trzech obcych armiach, a miliony ludzi tracą domy.",
+   "kalendarz": false,
+   "kamera": true,
+   "zoom": 5,
+   "en": {
+    "tytul": "Destruction and losses in Polish lands",
+    "tekst": "The fronts cross Polish lands several times. Poles die in three foreign armies, and millions of people lose their homes.",
+    "licznik": {
+     "przed": "about",
+     "opis": "people of the Kingdom of Poland end up in Russia"
+    }
+   },
+   "licznik": {
+    "przed": "ok.",
+    "do": 3500000,
+    "opis": "mieszkańców Królestwa trafia do Rosji"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw156-1-2",
+   "tekst": "Głód, choroby, deportacje i masakry zabijają miliony cywilów. Dokładnej liczby nikt nie zna.",
+   "kalendarz": false,
+   "kamera": true,
+   "zoom": 5,
+   "wazna": true,
+   "en": {
+    "tytul": "Civilian victims",
+    "tekst": "Hunger, disease, deportations and massacres kill millions of civilians. Nobody knows the exact number.",
+    "notatka": "Ask: why is the number of civilian victims so uncertain?"
+   },
+   "notatka": "Zapytaj: dlaczego liczba ofiar cywilnych jest tak niepewna?"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw156-1-1",
+   "tekst": "Francja wykupuje ziemię zrytą pociskami i zaznacza ją na mapach na czerwono. Pod Verdun sadzi na niej las.",
+   "kalendarz": false,
+   "kamera": true,
+   "zoom": 5,
+   "en": {
+    "tytul": "The devastated lands of France and Belgium, the “Red Zone”",
+    "tekst": "France buys up land torn by shells and marks it red on maps. At Verdun it plants a forest there.",
+    "licznik": {
+     "przed": "over",
+     "opis": "damaged communes"
+    }
+   },
+   "licznik": {
+    "przed": "ponad",
+    "do": 4700,
+    "opis": "zniszczonych gmin"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw156-1-5",
+   "tekst": "W ciągu sześciu lat upadają cztery cesarstwa. Na ich ziemiach powstają nowe państwa i mandaty.",
+   "kalendarz": false,
+   "zoom": 5,
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-os-mikolaj-ii-romanow.jpg",
+   "portretPodpis": "Mikołaj II, car Rosji",
+   "portretZrodlo": "Boissonnas & Eggler · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Nicolas_II_de_russie.jpg",
+   "en": {
+    "tytul": "The end of four empires",
+    "tekst": "Within six years four empires fall. New states and mandates arise on their lands.",
+    "portretPodpis": "Nicholas II, tsar of Russia",
+    "licznik": {
+     "przed": "over",
+     "opis": "killed in 1918–1923"
+    }
+   },
+   "muzyka": "glowna",
+   "licznik": {
+    "przed": "ponad",
+    "do": 4000000,
+    "opis": "zabitych w latach 1918–1923"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw156-1-7",
+   "tekst": "Europa ma spłacać Ameryce 11,5 mld dolarów przez 62 lata. Po kryzysie niemal wszyscy dłużnicy przestają płacić.",
+   "kalendarz": false,
+   "zoom": 5,
+   "en": {
+    "tytul": "War debts and the cost of the war",
+    "tekst": "Europe is to repay America 11.5 billion dollars over 62 years. After the Depression almost all debtors stop paying."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw156-1-6",
+   "tekst": "Państwa wypłacają renty milionom inwalidów, wdów i sierot. We Francji w 1939 r. pobiera je co dziesiąty mieszkaniec.",
+   "kalendarz": false,
+   "zoom": 5,
+   "en": {
+    "tytul": "Invalids, widows and orphans",
+    "tekst": "States pay pensions to millions of invalids, widows and orphans. In France in 1939 one inhabitant in ten receives one."
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Re-educating_wounded._Blind_French_soldiers_learning_to_make_baskets._American_Red_Cross.%2C_1917_-_1919_-_NARA_-_533674.jpg?width=1280",
+   "tytul": "Niewidomi żołnierze francuscy uczą się wyplatać kosze",
+   "podpis": "Zakład Amerykańskiego Czerwonego Krzyża.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Re-educating_wounded._Blind_French_soldiers_learning_to_make_baskets._American_Red_Cross.,_1917_-_1919_-_NARA_-_533674.jpg",
+   "en": {
+    "tytul": "Blind French soldiers learn to make baskets",
+    "podpis": "An American Red Cross institution."
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Crippled_German_soldier_(on_bicycle)_LOC_22211914854.jpg?width=1280",
+   "tytul": "Niemiecki żołnierz bez nogi na rowerze",
+   "podpis": "Zdjęcie agencyjne, ok. 1915-1920",
+   "zrodlo": "The Library of Congress · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Crippled_German_soldier_(on_bicycle)_LOC_22211914854.jpg",
+   "en": {
+    "tytul": "A German soldier who lost a leg rides a bicycle",
+    "podpis": "An agency photograph, c. 1915-1920"
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv_Bild_146-1972-062-01%2C_Berlin%2C_bettelnder_Kriegsinvalide.jpg?width=1280",
+   "tytul": "Inwalida wojenny żebrzący w Berlinie",
+   "podpis": "1923 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "link": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1972-062-01,_Berlin,_bettelnder_Kriegsinvalide.jpg",
+   "en": {
+    "tytul": "A disabled veteran begging in Berlin",
+    "podpis": "1923."
+   }
+  },
+  {
+   "typ": "komentarz",
+   "autor": "John Keegan",
+   "funkcja": "brytyjski historyk wojskowości",
+   "tekst": "Pierwsza wojna światowa była tragicznym i niepotrzebnym konfliktem.",
+   "zrodlo": "J. Keegan, „The First World War”, s. 3; tłumaczenie własne",
+   "kalendarz": false,
+   "en": {
+    "autor": "John Keegan",
+    "funkcja": "British military historian",
+    "tekst": "The First World War was a tragic and unnecessary conflict.",
+    "zrodlo": "J. Keegan, “The First World War”, p. 3"
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "bilans",
+   "tytul": "Bilans wojny",
+   "podtytul": "1914–1939",
+   "punkty": [
+    "Żołnierze | Około 9–10 mln zabitych i zmarłych",
+    "Niemcy i Rosja | Po około 2 mln",
+    "Austro-Węgry | Około 1,5 mln",
+    "Francja z koloniami | Około 1,4 mln",
+    "Serbia | 250–280 tys. wojskowych z małego kraju"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "The toll of the war",
+    "podtytul": "1914–1939",
+    "punkty": [
+     "Soldiers | About 9–10 million killed and dead",
+     "Germany and Russia | About 2 million each",
+     "Austria-Hungary | About 1.5 million",
+     "France with its colonies | About 1.4 million",
+     "Serbia | 250,000–280,000 soldiers from a small country"
+    ]
+   }
+  },
+  {
+   "typ": "wyczysc",
+   "zostawObszary": true
+  },
+  {
+   "typ": "rok",
+   "rok": 1922,
+   "tlo": 1922
+  },
+  {
+   "typ": "obiekt",
+   "id": "memel-1922",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "saar-1922",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "nadrenia-1922",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gdansk-1922",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Pamięć",
+   "podtytul": "1917–2010",
+   "tekst": "Pomniki, książki i groby bez nazwisk.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "fortepian",
+   "en": {
+    "tytul": "Memory",
+    "podtytul": "1917–2010",
+    "tekst": "Monuments, books and graves without names."
+   }
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    52,
+    6.6
+   ],
+   "zoom": 6.8,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw156-2-1",
+   "tekst": "Imperium Brytyjskie tworzy komisję, która opiekuje się grobami poległych. Szeregowy i generał mają dostać taki sam nagrobek.",
+   "kalendarz": "21 maja 1917",
+   "zoom": 5.9,
+   "en": {
+    "tytul": "The Imperial War Graves Commission is founded",
+    "tekst": "The British Empire sets up a commission to care for the graves of the fallen. A private and a general are to have the same headstone."
+   },
+   "muzyka": "zalobna"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw156-2-2",
+   "tekst": "O godzinie 11 stają pociągi i tramwaje. Imperium Brytyjskie przez dwie minuty milczy ku czci poległych.",
+   "kalendarz": "11 listopada 1919",
+   "zoom": 5.9,
+   "efekt": "dzwon",
+   "portret": "studio/kroniki/media/portret-os-alfred-milner-1-wicehrabia-milner.jpg",
+   "portretPodpis": "Alfred Milner, członek rządu brytyjskiego",
+   "portretZrodlo": "Elliott & Fry · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Lord_Milner.jpg",
+   "en": {
+    "tytul": "The first two minutes' silence",
+    "tekst": "At 11 a.m. trains and trams stop. For two minutes the British Empire is silent in honour of the fallen.",
+    "portretPodpis": "Alfred Milner, member of the British government"
+   },
+   "muzyka": false
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Monk-97672_-_The_Temporary_Cenotaph%2C_Whitehall.jpg?width=1280",
+   "tytul": "Tymczasowy cenotaf w Whitehall",
+   "podpis": "Londyn, 1919 r.",
+   "zrodlo": "William Monk (d. 1937) · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Monk-97672_-_The_Temporary_Cenotaph,_Whitehall.jpg",
+   "en": {
+    "tytul": "The temporary Cenotaph in Whitehall",
+    "podpis": "London, 1919."
+   }
+  },
+  {
+   "typ": "pytanie",
+   "pytanie": "Kto wygłosi przed komisją zdanie o armii „pchniętej sztyletem w plecy”?",
+   "odpowiedzi": [
+    "Paul von Hindenburg",
+    "Friedrich Ebert",
+    "Matthias Erzberger"
+   ],
+   "poprawna": 0,
+   "wyjasnienie": "To samo dowództwo we wrześniu 1918 r. zażądało rozejmu.",
+   "kalendarz": false,
+   "en": {
+    "pytanie": "Who will tell a committee that the army was “stabbed in the back”?",
+    "odpowiedzi": [
+     "Paul von Hindenburg",
+     "Friedrich Ebert",
+     "Matthias Erzberger"
+    ],
+    "wyjasnienie": "It was the same command that demanded an armistice in September 1918."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw156-2-3",
+   "tekst": "„Niemiecka armia została pchnięta sztyletem w plecy” - Paul von Hindenburg przed komisją śledczą.",
+   "kalendarz": "18 listopada 1919",
+   "zoom": 5.9,
+   "portret": "studio/kroniki/media/portret-os-paul-von-hindenburg.jpg",
+   "portretPodpis": "Paul von Hindenburg, feldmarszałek",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-C06886,_Paul_v._Hindenburg.jpg",
+   "en": {
+    "tytul": "Hindenburg and the “stab in the back” legend",
+    "tekst": "“The German army was stabbed in the back,” says Paul von Hindenburg before a committee of inquiry.",
+    "notatka": "Go back to chapter 9: who really demanded the armistice?",
+    "portretPodpis": "Paul von Hindenburg, Field Marshal"
+   },
+   "muzyka": "glowna",
+   "notatka": "Wróćcie do rozdziału 9: kto naprawdę zażądał rozejmu?"
+  },
+  {
+   "typ": "plansza",
+   "styl": "cytat",
+   "tekst": "Jak bardzo słusznie powiedział pewien angielski generał, armii niemieckiej „wbito nóż w plecy”.",
+   "autor": "Paul von Hindenburg",
+   "funkcja": "feldmarszałek, przed komisją Zgromadzenia Narodowego (nieprawdziwa legenda)",
+   "data": "18 listopada 1919 r.",
+   "zrodlo": "za: W. Shirer (Wikipedia, „Stab-in-the-back myth”); tłumaczenie własne",
+   "kalendarz": false,
+   "en": {
+    "tekst": "As an English general has very truly said, the German Army was “stabbed in the back”.",
+    "autor": "Paul von Hindenburg",
+    "funkcja": "field marshal, before a committee of the National Assembly (a false legend)",
+    "zrodlo": "quoted in W. Shirer (Wikipedia, “Stab-in-the-back myth”)"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw156-2-4",
+   "tekst": "Londyn i Paryż żegnają po jednym nierozpoznanym żołnierzu. Zastępuje on wszystkich poległych bez grobu.",
+   "kalendarz": "11 listopada 1920",
+   "zoom": 5.9,
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-os-jerzy-v.jpg",
+   "portretPodpis": "Jerzy V, król Wielkiej Brytanii",
+   "portretZrodlo": "Bassano Ltd · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:King_George_1923_LCCN2014715558_(cropped).jpg",
+   "en": {
+    "tytul": "The Tombs of the Unknown Soldier in London and Paris",
+    "tekst": "London and Paris each bury one unidentified soldier. He stands for all the fallen without a grave.",
+    "portretPodpis": "George V, king of the United Kingdom"
+   },
+   "reflektor": true
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Tomb_of_the_Unknown_Warrior_-_Westminster_Abbey_-_London%2C_England_-_9_Nov._2010.jpg?width=1280",
+   "tytul": "Grób Nieznanego Żołnierza w Londynie",
+   "podpis": "Opactwo Westminsterskie, zdjęcie z 2010 r.",
+   "zrodlo": "Mike from England · Wikimedia Commons, CC BY-SA 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Tomb_of_the_Unknown_Warrior_-_Westminster_Abbey_-_London,_England_-_9_Nov._2010.jpg",
+   "en": {
+    "tytul": "The Tomb of the Unknown Warrior in London",
+    "podpis": "Westminster Abbey, photographed in 2010."
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Burial_of_the_British_Unknown_Warrior%2C_1920.jpg?width=1280",
+   "tytul": "Pogrzeb Nieznanego Żołnierza",
+   "podpis": "Londyn, listopad 1920 r.",
+   "zrodlo": "Frank O. Salisbury · Wikimedia Commons, CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:Burial_of_the_British_Unknown_Warrior,_1920.jpg",
+   "en": {
+    "tytul": "The burial of the Unknown Warrior",
+    "podpis": "London, November 1920."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw156-2-5",
+   "tekst": "W Warszawie spoczywa bezimienny żołnierz spod Lwowa. Przy grobie płonie znicz.",
+   "kalendarz": "2 listopada 1925",
+   "kamera": true,
+   "zoom": 5,
+   "en": {
+    "tytul": "The funeral of the Unknown Soldier in Warsaw",
+    "tekst": "A nameless soldier from the battle for Lwów rests in Warsaw. A flame burns at the grave.",
+    "notatka": "Task: find a monument or grave from this war near your home."
+   },
+   "notatka": "Zadanie: znajdźcie pomnik lub grób z tej wojny w swojej okolicy."
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw156-2-6",
+   "tekst": "W Ypres odsłonięto pomnik z ponad 54 tys. nazwisk żołnierzy, których ciał nigdy nie odnaleziono.",
+   "kalendarz": "24 lipca 1927",
+   "zoom": 5.4,
+   "licznik": {
+    "do": 54000,
+    "przed": "ponad",
+    "opis": "nazwisk na pomniku"
+   },
+   "portret": "studio/kroniki/media/portret-os-herbert-onslow-plumer.jpg",
+   "portretPodpis": "Herbert Plumer, feldmarszałek brytyjski",
+   "portretZrodlo": "Halsey, Francis Whiting, · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Gen_sir_herbert_plumer.jpg",
+   "en": {
+    "tytul": "The Menin Gate in Ypres",
+    "tekst": "In Ypres a memorial is unveiled with more than 54,000 names of soldiers whose bodies were never found.",
+    "licznik": {
+     "przed": "over",
+     "opis": "names on the memorial"
+    },
+    "portretPodpis": "Herbert Plumer, British field marshal"
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Ieper_Menenpoort_R05.jpg?width=1280",
+   "tytul": "Brama Menin w Ypres",
+   "podpis": "Zdjęcie współczesne, 2018 r.",
+   "zrodlo": "Marc Ryckaert · Wikimedia Commons, CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Ieper_Menenpoort_R05.jpg",
+   "en": {
+    "tytul": "The Menin Gate in Ypres",
+    "podpis": "Modern photograph, 2018."
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Field_Marshal_Herbert_Plumer_(Field_Marshal_Lord_Plumer_at_the_unveiling_of_the_Menin_Gate_memorial%2C_Belgium%2C_24_July_1927)_(19893076515)_(cropped).jpg?width=1280",
+   "tytul": "Marszałek Plumer odsłania Bramę Menin",
+   "podpis": "Ypres, 24 lipca 1927 r.",
+   "zrodlo": "University of Victoria Libraries from Victoria, Canada · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Field_Marshal_Herbert_Plumer_(Field_Marshal_Lord_Plumer_at_the_unveiling_of_the_Menin_Gate_memorial,_Belgium,_24_July_1927)_(19893076515)_(cropped).jpg",
+   "en": {
+    "tytul": "Field Marshal Plumer unveils the Menin Gate",
+    "podpis": "Ypres, 24 July 1927."
+   }
+  },
+  {
+   "typ": "pytanie",
+   "pytanie": "Czy na podstawie wojny powstaną słynne książki i filmy, które ją potępią?",
+   "odpowiedzi": [
+    "Nie, wojna była zapomniana",
+    "Tak, i będą zakazywane",
+    "Tak, ale dopiero po 1945 r."
+   ],
+   "poprawna": 1,
+   "wyjasnienie": "W 1933 r. naziści palą książki Remarque’a.",
+   "kalendarz": false,
+   "en": {
+    "pytanie": "Will famous books and films condemning the war be made?",
+    "odpowiedzi": [
+     "No, the war was forgotten",
+     "Yes, and they will be banned",
+     "Yes, but only after 1945"
+    ],
+    "wyjasnienie": "In 1933 the Nazis burn Remarque's books."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw156-2-8",
+   "tekst": "Powieść Remarque’a przekracza milion egzemplarzy. Naziści zakłócają w Berlinie pokazy filmu na jej podstawie.",
+   "kalendarz": false,
+   "zoom": 5,
+   "portret": "studio/kroniki/media/portret-os-erich-maria-remarque.jpg",
+   "portretPodpis": "Erich Maria Remarque, pisarz niemiecki",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R04034,_Erich_Maria_Remarque_(cropped).jpg",
+   "en": {
+    "tytul": "“All Quiet on the Western Front”: the book and the film",
+    "tekst": "Remarque's novel sells more than a million copies. The Nazis disrupt screenings of the film version in Berlin.",
+    "portretPodpis": "Erich Maria Remarque, German writer"
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "biogram",
+   "tytul": "Erich Maria Remarque",
+   "lata": "1898–1970",
+   "podtytul": "niemiecki pisarz, żołnierz Wielkiej Wojny",
+   "tekst": "Naprawdę nazywał się Erich Paul Remark. Wydał powieść o swoim pokoleniu, która stała się światowym bestsellerem. Naziści go potępili, więc wyjechał do Szwajcarii, a potem do Stanów Zjednoczonych.",
+   "plik": "studio/kroniki/media/portret-os-erich-maria-remarque.jpg",
+   "zrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "kalendarz": false,
+   "en": {
+    "tytul": "Erich Maria Remarque",
+    "lata": "1898–1970",
+    "podtytul": "German writer, soldier of the Great War",
+    "tekst": "His real name was Erich Paul Remark. His novel about his generation became a worldwide bestseller. The Nazis condemned him, so he left for Switzerland and then the United States."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw156-2-7",
+   "tekst": "Niemcy spłacają ostatnie 70 mln euro z obligacji po I wojnie. Od rozejmu mijają prawie 92 lata.",
+   "kalendarz": "3 października 2010",
+   "zoom": 5,
+   "en": {
+    "tytul": "The last instalment of Germany's reparations debts",
+    "tekst": "Germany pays the last 70 million euros of bonds from after the First World War. Almost 92 years have passed since the Armistice."
+   },
+   "muzyka": "nadzieja"
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Wojna, która miała być ostatnia",
+   "punkty": [
+    "1939 | Zaczyna się II wojna światowa",
+    "2009 | Umiera ostatni brytyjski żołnierz, który walczył w okopach",
+    "2010 | Niemcy spłacają ostatnie długi związane z reparacjami",
+    "2018 | Setna rocznica rozejmu"
+   ],
+   "tekst": "O 11 listopada pamiętają dziś dziesiątki państw. W Polsce to Święto Niepodległości.",
+   "zrodlo": "opisy wydarzeń w tej i następnych kronikach serii",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
+   "wazna": true,
+   "en": {
+    "rozdzial": "What came later",
+    "podtytul": "What came later",
+    "tytul": "The war that was meant to be the last",
+    "punkty": [
+     "1939 | The Second World War begins",
+     "2009 | The last British soldier who fought in the trenches dies",
+     "2010 | Germany pays off the last debts linked to reparations",
+     "2018 | The centenary of the Armistice"
+    ],
+    "tekst": "Dozens of countries remember 11 November today. In Poland it is Independence Day.",
+    "zrodlo": "event descriptions in this and the following chronicles of the series"
+   }
+  },
+  {
+   "typ": "kolejnosc",
+   "tytul": "Co było pierwsze?",
+   "polecenie": "Ułóż wydarzenia od najwcześniejszego.",
+   "wydarzenia": [
+    "21 maja 1917 | Powstanie Komisji Grobów Wojennych Imperium Brytyjskiego",
+    "11 listopada 1919 | Pierwsze dwie minuty ciszy",
+    "11 listopada 1920 | Groby Nieznanego Żołnierza w Londynie i Paryżu",
+    "2 listopada 1925 | Pogrzeb Nieznanego Żołnierza w Warszawie",
+    "24 lipca 1927 | Brama Menin w Ypres",
+    "3 października 2010 | Ostatnia rata niemieckich długów po reparacjach"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "What came first?",
+    "polecenie": "Arrange the events from the earliest.",
+    "wydarzenia": [
+     "21 May 1917 | The Imperial War Graves Commission is founded",
+     "11 November 1919 | The first two minutes' silence",
+     "11 November 1920 | The Tombs of the Unknown Soldier in London and Paris",
+     "2 November 1925 | The funeral of the Unknown Soldier in Warsaw",
+     "24 July 1927 | The Menin Gate in Ypres",
+     "3 October 2010 | The last instalment of Germany's reparations debts"
+    ]
+   }
+  },
+  {
+   "typ": "gra",
+   "tytul": "Gra na mapie",
+   "polecenie": "Gdzie są te miejsca pamięci?",
+   "srodek": [
+    50.56,
+    10.44
+   ],
+   "zoom": 5.9,
+   "elementy": [
+    {
+     "nazwa": "Grób Nieznanego Żołnierza",
+     "gdzie": [
+      52.241,
+      21.011
+     ]
+    },
+    {
+     "nazwa": "Brama Menin",
+     "gdzie": [
+      50.852,
+      2.891
+     ]
+    },
+    {
+     "nazwa": "Ossuarium w Douaumont",
+     "gdzie": [
+      49.208,
+      5.424
+     ]
+    },
+    {
+     "nazwa": "Opactwo Westminsterskie",
+     "gdzie": [
+      51.5,
+      -0.127
+     ]
+    },
+    {
+     "nazwa": "Łuk Triumfalny",
+     "gdzie": [
+      48.874,
+      2.295
+     ]
+    }
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "Map game",
+    "polecenie": "Where are these places of memory?",
+    "elementy": [
+     {
+      "nazwa": "Tomb of the Unknown Soldier (Warsaw)"
+     },
+     {
+      "nazwa": "Menin Gate"
+     },
+     {
+      "nazwa": "Douaumont Ossuary"
+     },
+     {
+      "nazwa": "Westminster Abbey"
+     },
+     {
+      "nazwa": "Arc de Triomphe"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Ilu żołnierzy zginęło w I wojnie?",
+     "odpowiedzi": [
+      "Około 9–10 milionów",
+      "Około miliona",
+      "Około 50 milionów"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Najwięcej straciły Niemcy i Rosja."
+    },
+    {
+     "pytanie": "Które cesarstwa upadły?",
+     "odpowiedzi": [
+      "Brytyjskie i japońskie",
+      "Francuskie i chińskie",
+      "Rosyjskie, niemieckie, austro-węgierskie i osmańskie"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Na ich ziemiach powstają nowe państwa i mandaty."
+    },
+    {
+     "pytanie": "Co upamiętnia Grób Nieznanego Żołnierza?",
+     "odpowiedzi": [
+      "Jednego generała",
+      "Wszystkich poległych bez grobu",
+      "Zwycięską bitwę"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Londyn i Paryż pożegnały swoich żołnierzy 11 listopada 1920 r."
+    },
+    {
+     "pytanie": "Czym jest „czerwona strefa”?",
+     "odpowiedzi": [
+      "Najbardziej zniszczoną ziemią Francji",
+      "Dzielnicą Berlina",
+      "Linią okopów w Rosji"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Pełno w niej było pocisków, gruzu i niepochowanych ciał."
+    },
+    {
+     "pytanie": "Kiedy Niemcy płacą ostatnią ratę długów po reparacjach?",
+     "odpowiedzi": [
+      "W 1932 r.",
+      "W 1945 r.",
+      "W 2010 r."
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Chodzi o obligacje z lat dwudziestych."
+    }
+   ],
+   "en": {
+    "tytul": "Check yourself",
+    "pytania": [
+     {
+      "pytanie": "How many soldiers died in the First World War?",
+      "odpowiedzi": [
+       "About 9–10 million",
+       "About a million",
+       "About 50 million"
+      ],
+      "wyjasnienie": "Germany and Russia lost the most."
+     },
+     {
+      "pytanie": "Which empires fell?",
+      "odpowiedzi": [
+       "The British and Japanese",
+       "The French and Chinese",
+       "The Russian, German, Austro-Hungarian and Ottoman"
+      ],
+      "wyjasnienie": "New states and mandates arise on their lands."
+     },
+     {
+      "pytanie": "What does the Tomb of the Unknown Soldier commemorate?",
+      "odpowiedzi": [
+       "One general",
+       "All the fallen without a grave",
+       "A victorious battle"
+      ],
+      "wyjasnienie": "London and Paris buried their soldiers on 11 November 1920."
+     },
+     {
+      "pytanie": "What is the “Red Zone”?",
+      "odpowiedzi": [
+       "The most devastated land in France",
+       "A district of Berlin",
+       "A line of trenches in Russia"
+      ],
+      "wyjasnienie": "It was full of shells, rubble and unburied bodies."
+     },
+     {
+      "pytanie": "When does Germany pay the last instalment of its reparations debts?",
+      "odpowiedzi": [
+       "In 1932",
+       "In 1945",
+       "In 2010"
+      ],
+      "wyjasnienie": "These were bonds from the 1920s."
+     }
+    ]
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "napisy",
+   "kalendarz": false,
+   "wazna": true,
+   "czas": 20
+  }
+ ],
+ "pytaniaOtwarte": [
+  "Czy wojny można było uniknąć? Wskaż moment, w którym było to jeszcze możliwe.",
+  "Dlaczego w Polsce o tej wojnie pamięta się inaczej niż w Wielkiej Brytanii i Francji?"
+ ],
+ "en": {
+  "tytul": "The balance sheet and memory",
+  "slownik": [
+   "stab in the back | a false legend that politicians and Jews had betrayed the German army",
+   "mandate, mandates | a territory entrusted to a foreign state by the League of Nations"
+  ],
+  "pytaniaOtwarte": [
+   "Could the war have been avoided? Point to a moment when it was still possible.",
+   "Why is this war remembered differently in Poland than in Britain and France?"
+  ],
+  "wlasne": {
+   "iw156-1-4": {
+    "nazwa": "Military losses"
+   },
+   "iw156-1-3": {
+    "nazwa": "Destruction and losses in Polish lands"
+   },
+   "iw156-1-2": {
+    "nazwa": "Civilian victims"
+   },
+   "iw156-1-1": {
+    "nazwa": "The devastated lands of France and Belgium, the “Red Zone”"
+   },
+   "iw156-1-5": {
+    "nazwa": "The end of four empires"
+   },
+   "iw156-1-7": {
+    "nazwa": "War debts and the cost of the war"
+   },
+   "iw156-1-6": {
+    "nazwa": "Invalids, widows and orphans"
+   },
+   "iw156-2-1": {
+    "nazwa": "The Imperial War Graves Commission is founded"
+   },
+   "iw156-2-2": {
+    "nazwa": "The first two minutes' silence"
+   },
+   "iw156-2-3": {
+    "nazwa": "Hindenburg and the “stab in the back” legend"
+   },
+   "iw156-2-4": {
+    "nazwa": "The Tombs of the Unknown Soldier in London and Paris"
+   },
+   "iw156-2-5": {
+    "nazwa": "The funeral of the Unknown Soldier in Warsaw"
+   },
+   "iw156-2-6": {
+    "nazwa": "The Menin Gate in Ypres"
+   },
+   "iw156-2-8": {
+    "nazwa": "“All Quiet on the Western Front”: the book and the film"
+   },
+   "iw156-2-7": {
+    "nazwa": "The last instalment of Germany's reparations debts"
+   }
+  }
+ },
+ "materialy": [
+  {
+   "rodzaj": "portret",
+   "osoba": "mikolaj-ii-romanow",
+   "tytul": "Mikołaj II, car Rosji",
+   "szukaj": "Mikołaj II",
+   "kroki": [
+    "iw156-1-5"
+   ],
+   "id": "m1",
+   "gotowe": "studio/kroniki/media/portret-os-mikolaj-ii-romanow.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "alfred-milner-1-wicehrabia-milner",
+   "tytul": "Alfred Milner, członek rządu brytyjskiego",
+   "szukaj": "Alfred Milner",
+   "kroki": [
+    "iw156-2-2"
+   ],
+   "id": "m2",
+   "gotowe": "studio/kroniki/media/portret-os-alfred-milner-1-wicehrabia-milner.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "paul-von-hindenburg",
+   "tytul": "Paul von Hindenburg, feldmarszałek",
+   "szukaj": "Paul von Hindenburg",
+   "kroki": [
+    "iw156-2-3"
+   ],
+   "id": "m3",
+   "gotowe": "studio/kroniki/media/portret-os-paul-von-hindenburg.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "jerzy-v",
+   "tytul": "Jerzy V, król Wielkiej Brytanii",
+   "szukaj": "Jerzy V",
+   "kroki": [
+    "iw156-2-4"
+   ],
+   "id": "m4",
+   "gotowe": "studio/kroniki/media/portret-os-jerzy-v.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "herbert-onslow-plumer",
+   "tytul": "Herbert Plumer, feldmarszałek brytyjski",
+   "szukaj": "Herbert Plumer",
+   "kroki": [
+    "iw156-2-6"
+   ],
+   "id": "m5",
+   "gotowe": "studio/kroniki/media/portret-os-herbert-onslow-plumer.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "erich-maria-remarque",
+   "tytul": "Erich Maria Remarque, pisarz niemiecki",
+   "szukaj": "Erich Maria Remarque",
+   "kroki": [
+    "iw156-2-8"
+   ],
+   "id": "m6",
+   "gotowe": "studio/kroniki/media/portret-os-erich-maria-remarque.jpg"
+  }
+ ]
+}

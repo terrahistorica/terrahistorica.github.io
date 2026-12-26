@@ -27,7 +27,8 @@
    "kroki": [
     "w20-4-1"
    ],
-   "id": "m1"
+   "id": "m1",
+   "gotowe": "studio/kroniki/media/portret-mao.jpg"
   },
   {
    "rodzaj": "portret",
@@ -37,7 +38,8 @@
    "kroki": [
     "w20-1-1"
    ],
-   "id": "m2"
+   "id": "m2",
+   "gotowe": "studio/kroniki/media/portret-doolittle.jpg"
   },
   {
    "rodzaj": "portret",
@@ -47,7 +49,8 @@
    "kroki": [
     "w20-1-3"
    ],
-   "id": "m3"
+   "id": "m3",
+   "gotowe": "studio/kroniki/media/portret-fletcher.jpg"
   },
   {
    "rodzaj": "portret",
@@ -55,10 +58,10 @@
    "tytul": "wiceadm. Chuichi Nagumo",
    "szukaj": "Chuichi Nagumo",
    "kroki": [
-    "w20-1-4a",
     "w20-1-4a"
    ],
-   "id": "m4"
+   "id": "m4",
+   "gotowe": "studio/kroniki/media/portret-nagumo.jpg"
   },
   {
    "rodzaj": "portret",
@@ -68,18 +71,8 @@
    "kroki": [
     "w20-1-4b"
    ],
-   "id": "m5"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "michal",
-   "tytul": "król Michał I",
-   "szukaj": "Michael I of Romania 1944",
-   "kroki": [
-    "w20-1-5",
-    "w20-2-1b"
-   ],
-   "id": "m6"
+   "id": "m5",
+   "gotowe": "studio/kroniki/media/portret-nimitz.jpg"
   },
   {
    "rodzaj": "portret",
@@ -89,7 +82,8 @@
    "kroki": [
     "w20-1-4"
    ],
-   "id": "m7"
+   "id": "m7",
+   "gotowe": "studio/kroniki/media/portret-spruance.jpg"
   },
   {
    "rodzaj": "portret",
@@ -99,7 +93,8 @@
    "kroki": [
     "w20-4-4"
    ],
-   "id": "m8"
+   "id": "m8",
+   "gotowe": "studio/kroniki/media/portret-chennault.jpg"
   },
   {
    "rodzaj": "portret",
@@ -109,7 +104,8 @@
    "kroki": [
     "w20-2-1b"
    ],
-   "id": "m9"
+   "id": "m9",
+   "gotowe": "studio/kroniki/media/portret-macarthur.jpg"
   },
   {
    "rodzaj": "portret",
@@ -119,28 +115,18 @@
    "kroki": [
     "w20-3-1"
    ],
-   "id": "m10"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "halsey",
-   "tytul": "adm. William Halsey",
-   "szukaj": "William Halsey admiral",
-   "kroki": [
-    "w20-3-7"
-   ],
-   "id": "m11"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "hirohito",
-   "tytul": "cesarz Hirohito",
-   "szukaj": "Emperor Hirohito",
-   "kroki": [
-    "w20-4-8"
-   ],
-   "id": "m12"
+   "id": "m10",
+   "gotowe": "studio/kroniki/media/portret-vandegrift.jpg"
   }
+ ],
+ "slownik": [
+  "lotniskowiec, lotniskowce, lotniskowcu, lotniskowca | wielki okręt, z którego startują samoloty",
+  "marines | amerykańska piechota morska",
+  "niszczyciel, niszczyciele, niszczycieli | szybki okręt, który osłania większe",
+  "pancernik, pancerniki | wielki okręt z grubym pancerzem i najcięższymi działami",
+  "desant | wysadzenie wojska na brzeg albo z powietrza",
+  "malaria, malarii | choroba tropikalna przenoszona przez komary",
+  "szyfr | tajny sposób zapisu wiadomości"
  ],
  "wlasne": [
   {
@@ -263,7 +249,7 @@
      152.2
     ],
     [
-     -6.0,
+     -6,
      156.5
     ],
     [
@@ -348,23 +334,23 @@
    "data": "27 maja – 4 czerwca 1942 r.",
    "pkt": [
     [
-     34.0,
+     34,
      132.4
     ],
     [
      32.3,
-     136.0
+     136
     ],
     [
-     36.0,
-     155.0
+     36,
+     155
     ],
     [
      38.5,
-     170.0
+     170
     ],
     [
-     34.0,
+     34,
      177.5
     ],
     [
@@ -391,19 +377,19 @@
    "pkt": [
     [
      21.35,
-     202.0
+     202
     ],
     [
      25.5,
-     196.0
+     196
     ],
     [
      30.5,
-     187.0
+     187
     ],
     [
      32.2,
-     184.0
+     184
     ]
    ],
    "kolor": "#e040fb",
@@ -428,15 +414,15 @@
      141.2
     ],
     [
-     46.0,
-     157.0
+     46,
+     157
     ],
     [
      50.5,
-     170.0
+     170
     ],
     [
-     52.0,
+     52,
      177.4
     ]
    ],
@@ -460,7 +446,7 @@
    "pkt": [
     [
      50.5,
-     170.0
+     170
     ],
     [
      52.8,
@@ -605,7 +591,7 @@
      147.73
     ],
     [
-     -9.0,
+     -9,
      147.74
     ],
     [
@@ -672,7 +658,7 @@
      147.52
     ],
     [
-     -9.0,
+     -9,
      147.74
     ],
     [
@@ -761,7 +747,7 @@
      152.2
     ],
     [
-     -6.0,
+     -6,
      154.8
     ],
     [
@@ -769,7 +755,7 @@
      155.85
     ],
     [
-     -8.0,
+     -8,
      157.8
     ],
     [
@@ -1009,7 +995,7 @@
      159.65
     ],
     [
-     -8.0,
+     -8,
      157.8
     ],
     [
@@ -1049,8 +1035,8 @@
   {
    "typ": "kamera",
    "srodek": [
-    10.0,
-    165.0
+    10,
+    165
    ],
    "zoom": 3.4,
    "lot": 0,
@@ -1424,8 +1410,8 @@
   {
    "typ": "kamera",
    "srodek": [
-    34.0,
-    142.0
+    34,
+    142
    ],
    "zoom": 4.6,
    "lot": 2.2
@@ -1435,16 +1421,22 @@
    "id": "w20-4-1",
    "tekst": "Partia Mao przesłuchuje własnych ludzi. Kto myśli inaczej, musi się publicznie pokajać.",
    "kamera": true,
-   "zoom": 5.0,
-   "kalendarz": "1 lutego 1942"
+   "zoom": 5,
+   "kalendarz": "1 lutego 1942",
+   "portret": "studio/kroniki/media/portret-mao.jpg",
+   "portretPodpis": "Mao Zedong",
+   "portretZrodlo": "Chen Zhengqing · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Mao_Tse_Tung.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w20-5-1",
    "tekst": "Okręt podwodny ostrzeliwuje pole naftowe. Szkody są małe, ale w Kalifornii wybucha panika.",
    "kamera": true,
-   "zoom": 5.0,
-   "kalendarz": "23 lutego 1942"
+   "zoom": 5,
+   "kalendarz": "23 lutego 1942",
+   "efekt": "ostrzal",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -1453,7 +1445,24 @@
    "kamera": true,
    "zoom": 4.8,
    "kalendarz": "18 kwietnia 1942",
-   "wazna": true
+   "wazna": true,
+   "nalot": {
+    "z": [
+     34.5,
+     144
+    ],
+    "ile": 4
+   },
+   "efekt": "samoloty",
+   "licznik": {
+    "do": 90,
+    "przed": "ok.",
+    "opis": "zabitych mieszkańców Japonii"
+   },
+   "portret": "studio/kroniki/media/portret-doolittle.jpg",
+   "portretPodpis": "ppłk James Doolittle",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Lt._General_James_Doolittle,_head_and_shoulders.jpg"
   },
   {
    "typ": "zdjecie",
@@ -1470,7 +1479,11 @@
    "kamera": true,
    "zoom": 5.6,
    "kalendarz": "15 maja 1942",
-   "wazna": true
+   "wazna": true,
+   "licznik": {
+    "do": 10246,
+    "opis": "zabitych w samym rejonie Quzhou (dane misjonarzy)"
+   }
   },
   {
    "typ": "obiekt",
@@ -1503,8 +1516,8 @@
   {
    "typ": "kamera",
    "srodek": [
-    -11.0,
-    154.0
+    -11,
+    154
    ],
    "zoom": 5.6,
    "lot": 2.2
@@ -1513,20 +1526,41 @@
    "typ": "obiekt",
    "id": "w20-1-3a",
    "tekst": "Japończycy zajmują małą wyspę z dobrym portem.",
-   "kalendarz": "2 maja 1942"
+   "kalendarz": "2 maja 1942",
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
    "id": "w20-1-3b",
    "tekst": "Konwój płynie na Port Moresby. To ostatnia baza przed Australią.",
-   "kalendarz": "4 maja 1942"
+   "kalendarz": "4 maja 1942",
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
    "id": "w20-1-3",
    "tekst": "Obie strony tracą po lotniskowcu, ale desant zawraca. Pierwszy raz Japonia się cofa.",
    "kalendarz": "4 maja 1942",
-   "wazna": true
+   "wazna": true,
+   "nalot": {
+    "z": [
+     -13,
+     155
+    ],
+    "ile": 5
+   },
+   "efekt": "samoloty",
+   "odglosy": "morze",
+   "licznik": {
+    "do": 543,
+    "opis": "ludzi tracą Amerykanie, Japończycy ponad tysiąc"
+   },
+   "portret": "studio/kroniki/media/portret-fletcher.jpg",
+   "portretPodpis": "adm. Frank Jack Fletcher",
+   "portretZrodlo": "Marynarka Wojenna USA · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Frank_Jack_Fletcher-g14193.jpg"
   },
   {
    "typ": "zdjecie",
@@ -1551,10 +1585,38 @@
    "muzyka": "epicka"
   },
   {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Dowódcy pod Midway",
+   "podtytul": "czerwiec 1942 r.",
+   "kolumny": [
+    {
+     "nazwa": "USA",
+     "flaga": "us48",
+     "wiersze": [
+      "Flota Pacyfiku | adm. Chester Nimitz",
+      "Lotniskowiec „Yorktown” | Frank Jack Fletcher",
+      "Lotniskowce „Enterprise” i „Hornet” | Raymond Spruance"
+     ]
+    },
+    {
+     "nazwa": "Japonia",
+     "flaga": "jp",
+     "wiersze": [
+      "Połączona Flota | adm. Isoroku Yamamoto",
+      "Zespół lotniskowców | Chuichi Nagumo",
+      "Lotniskowce „Hiryu” i „Soryu” | Tamon Yamaguchi"
+     ]
+    }
+   ],
+   "zrodlo": "U.S. Naval History and Heritage Command",
+   "kalendarz": false
+  },
+  {
    "typ": "kamera",
    "srodek": [
-    30.0,
-    180.0
+    30,
+    180
    ],
    "zoom": 4.6,
    "lot": 2.2
@@ -1564,8 +1626,14 @@
    "id": "w20-1-4a",
    "tekst": "Cztery lotniskowce płyną pod małą wysepkę. Myślą, że zaskoczą Amerykanów.",
    "kamera": true,
-   "zoom": 4.0,
-   "kalendarz": "27 maja 1942"
+   "zoom": 4,
+   "kalendarz": "27 maja 1942",
+   "zeton": "okret",
+   "odglosy": "morze",
+   "portret": "studio/kroniki/media/portret-nagumo.jpg",
+   "portretPodpis": "adm. Chuichi Nagumo",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Chuichi_Nagumo.jpg"
   },
   {
    "typ": "obiekt",
@@ -1573,12 +1641,18 @@
    "tekst": "Trzy lotniskowce czekają w ukryciu na północny wschód od wyspy.",
    "kamera": true,
    "zoom": 4.4,
-   "kalendarz": "28 maja 1942"
+   "kalendarz": "28 maja 1942",
+   "zeton": "okret",
+   "odglosy": "morze",
+   "portret": "studio/kroniki/media/portret-nimitz.jpg",
+   "portretPodpis": "adm. Chester Nimitz",
+   "portretZrodlo": "Marynarka Wojenna USA · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Adm_Chester_Nimitz-1942.jpg"
   },
   {
    "typ": "kamera",
    "srodek": [
-    47.0,
+    47,
     159.3
    ],
    "zoom": 3.6,
@@ -1589,7 +1663,9 @@
    "id": "w20-1-5",
    "tekst": "Japończycy zajmują dwie zimne, prawie puste wyspy należące do Alaski.",
    "kamera": false,
-   "kalendarz": "28 maja 1942"
+   "kalendarz": "28 maja 1942",
+   "zeton": "okret",
+   "odglosy": "wiatr"
   },
   {
    "typ": "obiekt",
@@ -1606,7 +1682,20 @@
    "kamera": true,
    "zoom": 5.4,
    "kalendarz": "4 czerwca 1942",
-   "wazna": true
+   "wazna": true,
+   "nalot": {
+    "z": [
+     31,
+     -174
+    ],
+    "ile": 6
+   },
+   "efekt": "samoloty",
+   "odglosy": "morze",
+   "portret": "studio/kroniki/media/portret-spruance.jpg",
+   "portretPodpis": "adm. Raymond Spruance",
+   "portretZrodlo": "Marynarka Wojenna USA · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Ray_Spruance.jpg"
   },
   {
    "typ": "zdjecie",
@@ -1632,7 +1721,9 @@
    "id": "w20-1-4c",
    "tekst": "W kilka minut płoną trzy japońskie lotniskowce, a wieczorem czwarty.",
    "kalendarz": "4 czerwca 1942",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch",
+   "odglosy": "morze"
   },
   {
    "typ": "zdjecie",
@@ -1673,10 +1764,10 @@
   {
    "typ": "kamera",
    "srodek": [
-    -10.0,
-    110.0
+    -10,
+    110
    ],
-   "zoom": 3.0,
+   "zoom": 3,
    "lot": 2.2
   },
   {
@@ -1684,18 +1775,22 @@
    "id": "w20-5-2",
    "tekst": "Dwa małe okręty podwodne uszkadzają brytyjski pancernik u brzegów Afryki.",
    "kamera": true,
-   "zoom": 5.0,
+   "zoom": 5,
    "kalendarz": "30 maja 1942",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
    "id": "w20-5-3",
    "tekst": "Trzy małe okręty wpływają nocą do portu. Torpeda trafia statek, na którym śpią marynarze. Ginie 21.",
    "kamera": true,
-   "zoom": 6.0,
+   "zoom": 6,
    "kalendarz": "31 maja 1942",
-   "wazna": true
+   "wazna": true,
+   "efekt": "syrena",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -1703,7 +1798,11 @@
    "tekst": "Ochotnicy wchodzą do amerykańskiej armii. Większość pilotów wraca jednak do domu.",
    "kamera": true,
    "zoom": 5.4,
-   "kalendarz": "4 lipca 1942"
+   "kalendarz": "4 lipca 1942",
+   "portret": "studio/kroniki/media/portret-chennault.jpg",
+   "portretPodpis": "gen. Claire Chennault",
+   "portretZrodlo": "Harry Warnecke and Robert F. Cranston · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:General_Claire_Lee_Chennault_by_Harry_Warnecke_and_Robert_F._Cranston,_1943,_color_carbro_print,_from_the_National_Portrait_Gallery_-_NPG-NPG_95_399Chennault-000005.jpg"
   },
   {
    "typ": "obiekt",
@@ -1712,7 +1811,8 @@
    "kamera": true,
    "zoom": 5.4,
    "kalendarz": "9 września 1942",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch"
   },
   {
    "typ": "wyczysc",
@@ -1731,7 +1831,7 @@
   {
    "typ": "kamera",
    "srodek": [
-    -9.0,
+    -9,
     148.3
    ],
    "zoom": 7.4,
@@ -1743,7 +1843,19 @@
    "tekst": "Widzą już światła Port Moresby, ale nie mają co jeść. Dostają rozkaz odwrotu.",
    "kamera": true,
    "zoom": 8.2,
-   "kalendarz": "21 lipca 1942"
+   "kalendarz": "21 lipca 1942",
+   "zeton": "helm",
+   "odglosy": "deszcz",
+   "daty": [
+    {
+     "data": "29 lipca 1942",
+     "miejsce": "Kokoda",
+     "gdzie": [
+      -8.88,
+      147.73
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -1752,7 +1864,13 @@
    "kamera": true,
    "zoom": 7.2,
    "kalendarz": "21 lipca 1942",
-   "wazna": true
+   "wazna": true,
+   "efekt": "karabin",
+   "odglosy": "deszcz",
+   "licznik": {
+    "do": 625,
+    "opis": "poległych Australijczyków"
+   }
   },
   {
    "typ": "zdjecie",
@@ -1768,8 +1886,10 @@
    "tekst": "Pierwszy raz w tej wojnie japoński desant kończy się na lądzie klęską.",
    "kamera": true,
    "zoom": 7.2,
-   "kalendarz": "25 sierpnia 1942",
-   "wazna": true
+   "kalendarz": "25 sierpnia – 7 września 1942",
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "odglosy": "deszcz"
   },
   {
    "typ": "obiekt",
@@ -1777,7 +1897,23 @@
    "tekst": "Australijczycy odzyskują szlak krok po kroku.",
    "kamera": true,
    "zoom": 8.2,
-   "kalendarz": "26 września 1942"
+   "kalendarz": "26 września 1942",
+   "zeton": "helm",
+   "odglosy": "deszcz",
+   "daty": [
+    {
+     "data": "28 września 1942",
+     "miejsce": "Ioribaiwa",
+     "gdzie": [
+      -9.3,
+      147.55
+     ]
+    }
+   ],
+   "portret": "studio/kroniki/media/portret-macarthur.jpg",
+   "portretPodpis": "gen. Douglas MacArthur",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:MacArthur_Manila_(cropped2).jpg"
   },
   {
    "typ": "obiekt",
@@ -1786,7 +1922,15 @@
    "kamera": true,
    "zoom": 7.2,
    "kalendarz": "16 listopada 1942",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal",
+   "odglosy": "deszcz",
+   "licznik": {
+    "do": 13000,
+    "przed": "ok.",
+    "opis": "Japończyków ginie w całej kampanii papuaskiej"
+   }
   },
   {
    "typ": "zdjecie",
@@ -1813,7 +1957,7 @@
    "typ": "kamera",
    "srodek": [
     -9.4,
-    160.0
+    160
    ],
    "zoom": 7.8,
    "lot": 2.2
@@ -1823,7 +1967,21 @@
    "id": "w20-3-1",
    "tekst": "Marines lądują prawie bez walki i zajmują niedokończone lotnisko. Prawdziwa bitwa dopiero nadejdzie.",
    "kalendarz": "7 sierpnia 1942",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "morze",
+   "ostrzal": "artyleria",
+   "portret": "studio/kroniki/media/portret-vandegrift.jpg",
+   "portretPodpis": "gen. Alexander Vandegrift",
+   "portretZrodlo": "rząd USA · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:AAVandegrift.jpg"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/guadalcanal-marines-1942.jpg",
+   "tytul": "Marines na Guadalcanal",
+   "podpis": "Odpoczynek w dżungli, 1942 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Marines_rest_in_the_field_on_Guadalcanal.jpg"
   },
   {
    "typ": "zdjecie",
@@ -1838,7 +1996,9 @@
    "id": "w20-3-2",
    "tekst": "Japończycy atakują nocą i topią cztery krążowniki. Desant zostaje bez osłony.",
    "kalendarz": "8 sierpnia 1942",
-   "wazna": true
+   "wazna": true,
+   "efekt": "ostrzal",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -1846,7 +2006,9 @@
    "tekst": "Co noc niszczyciele przywożą żołnierzy i ryż, zanim wzejdzie słońce i wystartują samoloty.",
    "kamera": true,
    "zoom": 6.6,
-   "kalendarz": "18 sierpnia 1942"
+   "kalendarz": "18 sierpnia 1942",
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -1854,7 +2016,8 @@
    "tekst": "Japończycy atakują prosto na karabiny maszynowe. Z około 900 ludzi ginie prawie 800.",
    "kamera": true,
    "zoom": 7.2,
-   "kalendarz": "21 sierpnia 1942"
+   "kalendarz": "21 sierpnia 1942",
+   "efekt": "karabin"
   },
   {
    "typ": "obiekt",
@@ -1871,20 +2034,31 @@
    "kamera": true,
    "zoom": 7.2,
    "kalendarz": "12 września 1942",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "karabin",
+   "licznik": {
+    "do": 600,
+    "przed": "ok.",
+    "opis": "zabitych Japończyków, Amerykanów 31"
+   }
   },
   {
    "typ": "obiekt",
    "id": "w20-3-6",
    "tekst": "Tym razem nocą zaskoczeni są Japończycy.",
-   "kalendarz": "11 października 1942"
+   "kalendarz": "11 października 1942",
+   "efekt": "ostrzal",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
    "id": "w20-3-7",
    "tekst": "Pancerniki ostrzeliwują lotnisko, a piechota szturmuje trzy noce. Amerykanie wytrzymują.",
    "kalendarz": "23 października 1942",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "efekt": "ostrzal"
   },
   {
    "typ": "zdjecie",
@@ -1899,9 +2073,18 @@
    "id": "w20-3-8",
    "tekst": "Ameryka traci „Horneta” i zostaje na Pacyfiku z jednym uszkodzonym lotniskowcem.",
    "kamera": true,
-   "zoom": 6.0,
+   "zoom": 6,
    "kalendarz": "26 października 1942",
-   "wazna": true
+   "wazna": true,
+   "nalot": {
+    "z": [
+     -8,
+     167.5
+    ],
+    "ile": 5
+   },
+   "efekt": "samoloty",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -1910,13 +2093,25 @@
    "kamera": true,
    "zoom": 7.2,
    "kalendarz": "12 listopada 1942",
-   "wazna": true
+   "wazna": true,
+   "efekt": "ostrzal",
+   "odglosy": "morze",
+   "licznik": {
+    "do": 1732,
+    "opis": "poległych marynarzy USA"
+   }
   },
   {
    "typ": "obiekt",
    "id": "w20-3-10",
    "tekst": "Osiem niszczycieli torpedami rozbija dużo silniejszy zespół krążowników.",
-   "kalendarz": "30 listopada 1942"
+   "kalendarz": "30 listopada 1942",
+   "efekt": "wybuch",
+   "odglosy": "morze",
+   "licznik": {
+    "do": 395,
+    "opis": "ginie na okrętach USA"
+   }
   },
   {
    "typ": "wyczysc",
@@ -1935,8 +2130,8 @@
   {
    "typ": "kamera",
    "srodek": [
-    10.0,
-    140.0
+    10,
+    140
    ],
    "zoom": 3.8,
    "lot": 2.2
@@ -1963,7 +2158,7 @@
    "id": "w20-4-7",
    "tekst": "Tokio chce dać więcej swobody rządowi w Nankinie. Potrzebuje wojska gdzie indziej.",
    "kamera": true,
-   "zoom": 5.0,
+   "zoom": 5,
    "kalendarz": "21 grudnia 1942"
   },
   {
@@ -1980,8 +2175,11 @@
    "id": "w20-3-11b",
    "tekst": "W trzy noce, pod nosem Amerykanów, odpływa ponad 10 tysięcy wycieńczonych żołnierzy.",
    "kamera": true,
-   "zoom": 7.0,
-   "kalendarz": "1 lutego 1943"
+   "zoom": 7,
+   "kalendarz": "1 lutego 1943",
+   "zeton": "okret",
+   "odglosy": "morze",
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
@@ -1989,8 +2187,98 @@
    "tekst": "Pierwsza wyspa odbita Japonii. Od tej pory to ona się broni.",
    "kamera": true,
    "zoom": 7.2,
-   "kalendarz": "1 lutego 1943",
+   "kalendarz": "1–9 lutego 1943",
+   "wazna": true,
+   "muzyka": "glowna",
+   "licznik": {
+    "do": 9000,
+    "opis": "Japończyków umiera z chorób i głodu, 14,8 tysiąca ginie w walce"
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Japonia się broni",
+   "punkty": [
+    "IV 1943 | Ginie admirał Yamamoto",
+    "XI 1943 | Amerykanie zdobywają Tarawę",
+    "VI 1944 | Lądowanie na Saipanie, bliżej Japonii",
+    "X 1944 | Wielka bitwa morska pod Leyte"
+   ],
+   "tekst": "Ameryka buduje nowe lotniskowce szybciej, niż Japonia je traci.",
+   "zrodlo": "opisy wydarzeń w tej i następnych kronikach serii",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
    "wazna": true
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Skąd wystartowały bombowce, które zaatakowały Tokio w kwietniu 1942 r.?",
+     "odpowiedzi": [
+      "Z Chin",
+      "Z lotniskowca",
+      "Z Australii"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Szkody były małe, ale Japonia poczuła się upokorzona."
+    },
+    {
+     "pytanie": "Ile lotniskowców straciła Japonia pod Midway?",
+     "odpowiedzi": [
+      "Cztery",
+      "Jeden",
+      "Żadnego"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Amerykanie złamali szyfr i czekali na japońską flotę."
+    },
+    {
+     "pytanie": "Co było niezwykłe w bitwie na Morzu Koralowym?",
+     "odpowiedzi": [
+      "Trwała minutę",
+      "Walczono wiosłami",
+      "Okręty obu stron nawet się nie widziały"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Walczyły samoloty z lotniskowców."
+    },
+    {
+     "pytanie": "Dokąd Japończycy szli szlakiem Kokoda?",
+     "odpowiedzi": [
+      "Do Port Moresby",
+      "Do Sydney",
+      "Do Manili"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Zabrakło im jedzenia i musieli zawrócić."
+    },
+    {
+     "pytanie": "O co walczono na Guadalcanalu?",
+     "odpowiedzi": [
+      "O pole naftowe",
+      "O lotnisko w dżungli",
+      "O fabrykę okrętów"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Amerykanie nazwali je Henderson Field."
+    },
+    {
+     "pytanie": "Jak Japończycy nazwali Guadalcanal?",
+     "odpowiedzi": [
+      "Wyspa Skarbów",
+      "Wyspa Słońca",
+      "Wyspa Głodu"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Z chorób i głodu umarło tam około 9 tysięcy japońskich żołnierzy."
+    }
+   ]
   },
   {
    "typ": "plansza",

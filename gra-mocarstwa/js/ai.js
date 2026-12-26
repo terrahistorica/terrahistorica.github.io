@@ -188,7 +188,9 @@
     const odlW = AI.odlozone ? AI.odlozone(stan, n, 'wojsko') : 0, odlP = AI.odlozone ? AI.odlozone(stan, n, 'wplywy') : 0;
     N.skarb = Math.max(0, Math.round((N.skarb - odlW - odlP) * 100) / 100);
     if (AI.kraj) AI.kraj(stan, n, N);
+    if (AI.materialy) AI.materialy(stan, n, N);   // zastosowania surowców, zakłady materiałów (js/materialy.js)
     if (AI.gospodarka) AI.gospodarka(stan, n, N);   // prąd, żywność, stal, inflacja, giełda (js/gospodarka.js)
+    if (AI.zloto) AI.zloto(stan, n, N);   // złoto na czas kryzysu, waluta na złocie (js/zloto.js)
     if (AI.nauka) AI.nauka(stan, n, N);   // technologie, licencje, satelity, klimat (js/nauka.js)
     if (AI.rywale) AI.rywale(stan, n, N);   // trudne decyzje, koalicja przeciw liderowi, pojednanie (js/rywale.js)
     if (AI.dowodzenie) AI.dowodzenie(stan, n, N);   // generałowie, ćwiczenia, fronty, okupacja, bazy (js/wojna.js)
@@ -203,18 +205,25 @@
     N.skarb = Math.round((N.skarb + odlP) * 100) / 100;
     // surowce, których w poprzedniej turze zabrakło do wydania nadwyżki (rozbudowa firm i miast, nowe firmy) – zamawia je jak potrzeby zadań
     if (N.brakRozwoju && stan.runda - N.brakRozwoju.r <= 2) for (const [s, q] of Object.entries(N.brakRozwoju.sur)) chce[s] = Math.max(chce[s] || 0, Math.round(N.sur[s] + q));
+    if (AI.strategiczne) AI.strategiczne(stan, n, N, chce);   // metale rzadkie i uran na najlepszy sprzęt (js/ekspansja-wielka.js)
     zamowienia(stan, n, N, chce, potrz);
     // walka o wpływy (js/ai-wplywy.js): zwykle stała część dochodu, a gdy pieniądze się odkładają – cała nadwyżka po inwestycjach
-    const zWplywami = AI.wplywy && M.mocarstwo(stan, n), rezW = zWplywami ? rezerwaTur(stan, n, N, wojna) : 0, naW = zWplywami ? Math.max(odlP, M.podatki(stan, n).netto * (wojna ? 0.08 : 0.15)) * AI.wagaWplywow(stan, n) : 0;
+    const zWplywami = AI.wplywy && M.mocarstwo(stan, n), rezW = zWplywami ? rezerwaTur(stan, n, N, wojna) : 0, naW = zWplywami ? Math.max(odlP, M.podatki(stan, n).netto * (wojna ? 0.04 : 0.07)) * AI.wagaWplywow(stan, n) : 0;
     const bogate = zWplywami && N.skarb - rezW > naW * 8;
     if (zWplywami && !bogate) AI.wplywy(stan, n, Math.max(Math.min(naW, N.skarb - rezW * 0.5), Math.min(odlP * AI.wagaWplywow(stan, n), N.skarb - 5)));
     AI.zwyciestwo(stan, n, N);   // nagrody, wielki program, wybory światowe (js/zwyciestwo.js)
     if (AI.bronie) AI.bronie(stan, n, N, Math.max(0, N.skarb - rezW * 0.5) * M.ZASADY.bronie.ai.skarb);   // js/bronie.js
-    if (AI.ekspansja && !odkrywca) AI.ekspansja(stan, n, N, Math.min(Math.max(0, N.skarb - rezW * 0.5) * 0.5, M.podatki(stan, n).netto * (wojna ? 0.15 : 0.35)));   // wyprawy i placówki (js/ekspansja.js)
+    if (AI.ekspansja && !odkrywca) AI.ekspansja(stan, n, N, Math.min(Math.max((N.skarb - AI.skarbiec(stan, n)) * 0.7, wojna ? 0 : N.skarb * 0.3, 0), M.podatki(stan, n).netto * (wojna ? M.ZASADY.komputer.ekspansjaWojna : M.ZASADY.komputer.ekspansja)));   // wyprawy i placówki (js/ekspansja.js)
     miasta(stan, n, N, wojna, potrz);
     budowa(stan, n, N, wojna, potrz);
     if (M.mocarstwo(stan, n)) wydajNadwyzke(stan, n, N, wojna);   // mocarstwo nie gromadzi pieniędzy: nadwyżka idzie w gospodarkę
-    if (bogate) AI.wplywy(stan, n, Math.max(naW, N.skarb - rezW));
+    // gospodarka już nic nie przyjmie (budynki na 4. poziomie albo brak rudy): reszta idzie w ekspansję, a potem w wojsko
+    if (M.mocarstwo(stan, n) && AI.skarbiec && stan.runda > 12) {
+      const zapas = AI.skarbiec(stan, n), nad = () => N.skarb - zapas;
+      if (AI.ekspansja && nad() > zapas * 0.6) AI.ekspansja(stan, n, N, nad() * 0.8);
+      if (nad() > zapas * 0.6) zbrojenia(stan, n, N, wojna, potrz, chce, nad() * 0.8);
+    }
+    if (bogate) AI.wplywy(stan, n, Math.max(naW, (N.skarb - rezW) * 0.35));   // nadwyżka: najwyżej jedna trzecia za granicę
     dyplomacja(stan, n, N, potrz);
     sankcje(stan, n, N, potrz);
     wojenne(stan, n, N);
@@ -440,7 +449,7 @@
       if (wolne() >= k.pieniadze * 1.3 && M.akcja(stan, n, { typ: 'buduj', budynek: t, tryb: 'budowa' }).ok) break;
     }
     // 2a. dofinansowanie uczelni i szkół: gdy brakuje działu do zadania albo pieniędzy jest dużo (najmniejszy pakiet, który się opłaca)
-    if (M.mocarstwo(stan, n) && !M.pakiet(stan, n) && ['szkola', 'liceum', 'uczelnia', 'centrum', 'akademia', 'szkolaKW', 'osrodek'].some(t => N.bud[t] > 0)) {
+    if (M.mocarstwo(stan, n) && !M.pakiet(stan, n) && ['liceum', 'uczelnia', 'centrum', 'akademia', 'szkolaKW'].some(t => N.bud[t] > 0)) {
       const P = M.ZASADY.nauka.pakiety, chce = brak('technologia') || brak('wywiadZ') || brak('wywiadW');
       const r = wolne() > 400 ? 'duzy' : wolne() > 200 || (chce && wolne() > 120) ? 'sredni' : chce && wolne() > 60 ? 'maly' : null;
       if (r && wolne() >= P[r].koszt * 2) M.akcja(stan, n, { typ: 'dofinansowanie', rodzaj: r });
@@ -633,7 +642,7 @@
   // wartość sprzętu państwa (×10 mln $, po cenach bazowych)
   const wartoscSprzetu = N => Object.entries(N.sprzet || {}).reduce((a, [t, q]) => a + (M.SPRZET[t] ? q * M.SPRZET[t].cena : 0), 0);
   function zbrojenia(stan, n, N, wojna, potrz, chce, odlozone = 0) {
-    if (!N.zyje) return;
+    if (!N.zyje || (AI.stopZbrojen && AI.stopZbrojen(stan, n, wojna))) return;   // traktaty wojskowe (js/rownowaga.js)
     const a = N.agresja, zagrozenie = wojna || M.sasiedniNarody(stan, n).some(x => M.relacja(stan, n, x) < -40);
     const zuz = M.zuzycie(stan, n).razem;
     const rezerwa = REZERWA + 20 + naSurowce(stan, n) * Object.values(zuz).reduce((x, y) => x + y, 0);
@@ -761,6 +770,8 @@
         let nadw = Math.floor((wyd[s] || 0) - (zuz[s] || 0) - ((chce[s] || 0) > N.sur[s] ? 1 : 0));
         // z zapasu dokłada tyle, ile wystarczy na kilka tur – towar w magazynie ma pracować
         if (!((chce[s] || 0) > N.sur[s])) nadw = Math.max(nadw, 0) + (N.sur[s] > cap * 0.7 ? 3 : N.sur[s] > cap * 0.45 ? 1 : 0);
+        // bogate państwo, któremu tego surowca brakuje na własne budowy, wystawia tylko część nadwyżki
+        if (nadw > 0 && AI.skarbiec && N.brakRozwoju && stan.runda - N.brakRozwoju.r <= 2 && N.brakRozwoju.sur[s] > 0 && N.skarb > 1.5 * AI.skarbiec(stan, n)) nadw = Math.ceil(nadw * 0.4);
         const cel = Math.max(sprzedane, Math.min(K.eksportMax, Math.max(0, nadw)));
         if (cel !== teraz) M.akcja(stan, n, { typ: 'eksport', s, ile: cel, zakaz });
       }
@@ -779,19 +790,22 @@
       const oferty = potrzeby.length ? M.ofertyKontraktow(stan, n).filter(o => !o.odmowa && o.wolne > 0) : [];
       const dochod = M.podatki(stan, n).netto;
       let stale = M.kontraktyNarodu(stan, n).reduce((a, k) => a + k.ile * k.cena, 0);
+      // z dużą nadwyżką w skarbcu podpisuje w jednej turze więcej kontraktów na surowiec, przez który stoi rozbudowa
+      const nadm = AI.skarbiec ? Math.max(0, Math.min(3, Math.floor(N.skarb / Math.max(1, AI.skarbiec(stan, n)) - 1))) : 0;
+      for (const p of potrzeby.filter(x => x.rozw)) for (let i = 0; i < nadm; i++) potrzeby.push(Object.assign({}, p, { zapas: Math.max(3, p.zapas), kolejny: true }));
       for (const p of potrzeby) {
         const pilne = p.zapas < 3;
         // hurt zamiast drobnicy: najwyżej PARTIA.kontrakty kontrakty na surowiec, partia PARTIA.min–PARTIA.max (× 1000 t / 10 kg) na turę od jednego dostawcy;
         // dostawca, który ma tyle wolnego, wygrywa z tańszym, który ma mało (wyjątek: pilny brak)
         const maKontr = M.kontraktyNarodu(stan, n).filter(k => k.s === p.s && k.dla === n).length;
         const doRozwoju = N.brakRozwoju && stan.runda - N.brakRozwoju.r <= 1 && N.brakRozwoju.sur[p.s] > 0;   // surowiec, który wstrzymuje rozbudowę: do dwóch kontraktów więcej
-        if (maKontr >= PARTIA.kontrakty + (pilne ? 1 : 0) + (doRozwoju ? 2 : 0)) continue;   // przy pilnym braku najwyżej jeden kontrakt więcej
+        if (maKontr >= Math.min(5, PARTIA.kontrakty + (pilne ? 1 : 0) + (doRozwoju ? 2 + nadm : 0))) continue;   // przy pilnym braku najwyżej jeden kontrakt więcej
         // mniej niż PARTIA.min tylko przy pilnym braku (i nie mniej niż PARTIA.pilne – drobnicę zastępuje przemyt); inaczej komputer czeka, aż stać go na całą partię
-        const partia = Math.max(p.naTure, p.stale ? PARTIA.max : PARTIA.min), minimum = pilne ? PARTIA.pilne : PARTIA.min;
+        const partia = Math.max(p.naTure, p.rozw && nadm ? 8 + 3 * nadm : 0, p.stale ? PARTIA.max : PARTIA.min), minimum = pilne ? PARTIA.pilne : PARTIA.min;
         // najpierw inne mocarstwo (tyle, ile wystawiło), potem dostawca, który da najwięcej (do wielkości partii), potem najtańszy
         const o = M.wolneKontrakty(stan, n) > 0 ? oferty.filter(x => x.s === p.s && x.wolne >= minimum).sort((a, b) => (M.mocarstwo(stan, b.od) - M.mocarstwo(stan, a.od)) || Math.min(b.wolne, partia) - Math.min(a.wolne, partia) || a.cena - b.cena)[0] : null;
         if (o) {
-          let ile = Math.min(partia, p.rozw ? 8 : PARTIA.max, o.wolne);
+          let ile = Math.min(partia, p.rozw ? 8 + 3 * nadm : PARTIA.max, o.wolne);
           // stałe wydatki na kontrakty nie mogą zjeść całego dochodu; bogaty może sobie pozwolić na więcej
           const pulap = dochod * (0.8 + Math.min(0.6, N.skarb / 400)) + (N.brakRozwoju && stan.runda - N.brakRozwoju.r <= 2 ? Math.max(0, N.skarb - 4 * dochod) / 10 : 0);   // z dużą nadwyżką stać go na więcej kontraktów
           while (ile > minimum && (N.skarb < ile * o.cena + (pilne ? 0 : REZERWA) || (!pilne && stale + ile * o.cena > pulap))) ile--;
@@ -800,6 +814,7 @@
           if (M.akcja(stan, n, { typ: 'kontrakt', od: o.od, s: p.s, ile, tury }).ok) { o.wolne -= ile; stale += ile * o.cena; continue; }
         }
         // nie ma kontraktu, a zapas się kończy: przemyt
+        if (p.kolejny) continue;
         if (pilne) przemyt(stan, n, N, p.s, Math.max(4, netto(p.s) * 5));
         else if (N.skarb > 140 && p.brak >= 2) przemyt(stan, n, N, p.s, p.brak);   // bogaty dokupuje to, czego brakuje do rozwoju
       }
@@ -860,7 +875,7 @@
     // małe budynki (jeden na turę): najpierw te, które rozwijają dział potrzebny do zadania, potem warsztaty i reszta
     // osiedle: tylko gdy w którymś mieście brakuje miejsca dla mieszkańców albo rąk do pracy
     const ciasno = M.miasta(stan, n).some(m => !m.wl && !m.okr && m.lud >= M.maxLudnosc(m) * 0.92 && M.zatrudnienie(stan, m).wolni < 200);
-    const waga = t => (t === 'osiedle' ? (ciasno ? 2.6 : -1) : Object.keys(M.BUDYNKI[t].coTure || {}).some(k => k in potrz.d) || (t === 'szpital' && (N.d.stabilnosc < 2 || 'stabilnosc' in potrz.d)) ? 3 : (t === 'szkola' || t === 'liceum') && M.mocarstwo(stan, n) ? 1.9 : M.BUDYNKI[t].pkb ? 2 : M.BUDYNKI[t].pojemnosc ? 0.5 : 1) + M.los(stan) * 0.5;
+    const waga = t => (t === 'osiedle' ? (ciasno ? 2.6 : -1) : Object.keys(M.BUDYNKI[t].coTure || {}).some(k => k in potrz.d) || (t === 'szpital' && (N.d.stabilnosc < 2 || 'stabilnosc' in potrz.d)) ? 3 : t === 'liceum' && M.mocarstwo(stan, n) ? 1.9 : M.BUDYNKI[t].pkb ? 2 : M.BUDYNKI[t].pojemnosc ? 0.5 : 1) + M.los(stan) * 0.5;
     const male = Object.keys(M.BUDYNKI).filter(t => M.BUDYNKI[t].maly && !M.BUDYNKI[t].wybor).map(t => [t, waga(t)]).sort((a, b) => b[1] - a[1]);
     for (const [t, w] of male) if (w > 0 && stac(t, 1.5) && kup(stan, n, t)) return;
   }
@@ -870,6 +885,8 @@
     const zuz = M.zuzycie(stan, n).razem, wyd = M.wydobycie(stan, n);
     const kontrakty = M.kontraktyNarodu(stan, n).reduce((a, k) => a + k.ile * k.cena, 0);
     const braki = Object.keys(M.SUROWCE).reduce((a, s) => a + Math.max(0, (zuz[s] || 0) - (wyd[s] || 0) - M.zKontraktow(stan, n, s)) * M.SUROWCE[s].cena, 0);
+    // mocarstwo trzyma w skarbcu pół podatków tury (ZASADY.komputer.skarbiec) – więcej tylko wtedy, gdy tyle kosztuje najbliższa tura
+    if (M.mocarstwo(stan, n) && AI.skarbiec) return Math.max(AI.skarbiec(stan, n), REZERWA + kontrakty + braki) + (wojna ? 20 : 0);
     return REZERWA + REZERWA_TUR * (kontrakty + braki) + (wojna ? 60 : 0);
   }
   // Wydawanie nadwyżki ponad rezerwę dwóch tur: rozbudowa firm i warsztatów, nowe firmy, fabryki zbrojeniowe, warsztaty,
@@ -905,7 +922,8 @@
     // kopalnia surowca, bez którego stoi rozwój: żelazo na budowy i to, czego państwo zużywa więcej, niż ma; najwyżej dwie na turę, bez surowców (odkup)
     let kopalnie = 0;
     const kopalnia = () => {
-      if (kopalnie >= (wolne() > 600 ? 3 : 2) || !M.mocarstwo(stan, n) || M.liczbaBudynkow(stan, n, 'kopalnia', true) >= 18) return false;
+      const bogaty = wolne() > 2 * rez;   // duża nadwyżka: więcej własnych kopalń, bo na rynku brakuje rudy
+      if (kopalnie >= (bogaty ? 5 : wolne() > 600 ? 3 : 2) || !M.mocarstwo(stan, n) || M.liczbaBudynkow(stan, n, 'kopalnia', true) >= (bogaty ? 28 : 18)) return false;
       const k = M.kosztBudowy(stan, n, 'kopalnia', 'kupno'), wyd = M.wydobycie(stan, n), br = N.brakRozwoju && stan.runda - N.brakRozwoju.r <= 2 ? N.brakRozwoju.sur : {};
       if (k.pieniadze * 2 > wolne()) return false;
       const w = s => ((zuz[s] || 0) + (br[s] ? Math.min(40, Math.max(br[s], s === 'zelazo' ? 6 : 2)) : 0) - (wyd[s] || 0) - M.zKontraktow(stan, n, s) - 2 * N.budowy.filter(b => b.s === s).length) * M.mnoznikZloza(stan, n, s);
@@ -954,11 +972,14 @@
     };
     // pierwszy port (okręty, kontrakty, premia do PKB) idzie przed firmami, dopóki w mieście jest miejsce; potem stocznia
     if (M.mocarstwo(stan, n) && !wojna && stan.runda > 2 && !N.budowy.some(b => b.typ === 'port' || b.typ === 'stoczniaWoj')) { if (!N.bud.port) { if (M.miasta(stan, n).some(m => m.morze && m.poz >= M.BUDYNKI.port.minMiasto && !m.wl && !m.okr)) nowy('port'); } else if (!N.bud.stoczniaWoj && stan.runda > 7) nowy('stoczniaWoj'); }
+    // na końcu wszystko, co stoi poniżej 4. poziomu, po kolei, dopóki są pieniądze i surowce
+    const wszystko = () => { if (!M.mocarstwo(stan, n)) return false; const typy = [...new Set(N.obiekty.map(o => o.typ))]; let ile = 0; while (ile < 60 && wolne() > 15 && rozbuduj(typy)) ile++; return ile > 0; };
     const kroki = wojna
-      ? [fabryka, kopalniaZag, kopalnia, () => rozbuduj(M.FABRYKI), () => nowy('firma'), () => rozbuduj(['firma', 'warsztat']), () => rozbuduj(['laboratorium'])]
-      : [() => rozbuduj(['firma']), () => nowy('firma'), kopalniaZag, kopalnia, miasto, rece, recykling, fuzja, () => (M.mocarstwo(stan, n) && M.rynekPracy(stan, n).wolni < 150 ? nowy('automat') : false), fabryka, () => nowy('warsztat'), () => rozbuduj(['warsztat', 'kopalnia', 'szyb', 'elektrownia']), () => nowy('elektrownia'), () => (M.wolneKontrakty(stan, n) <= 0 ? nowy('port') : false), () => rozbuduj(M.FABRYKI),
-         () => (M.mocarstwo(stan, n) ? nowy('laboratorium') || rozbuduj(['laboratorium']) : false), () => (M.mocarstwo(stan, n) ? atom() : false)];
-    for (let i = 0, nic = 0; i < 30 && wolne() > 15 && nic < kroki.length; i++) {
+      ? [fabryka, kopalniaZag, kopalnia, () => rozbuduj(M.FABRYKI), () => nowy('firma'), () => rozbuduj(['firma', 'warsztat']), () => rozbuduj(['laboratorium']), () => wolne() > rez && wszystko()]
+      : [() => rozbuduj(['firma']), () => rozbuduj(['port', 'uczelnia', 'centrum', 'szpital', 'liceum', 'huta', 'rafineria', 'farma', 'elektrownia', 'kopalnia']), () => nowy('firma'), kopalniaZag, kopalnia, miasto, rece, recykling, fuzja, () => (M.mocarstwo(stan, n) && M.rynekPracy(stan, n).wolni < 150 ? nowy('automat') : false), fabryka, () => nowy('warsztat'), () => rozbuduj(['warsztat', 'kopalnia', 'szyb', 'elektrownia']), () => nowy('elektrownia'), () => (M.wolneKontrakty(stan, n) <= 0 ? nowy('port') : false), () => rozbuduj(M.FABRYKI),
+         () => (M.mocarstwo(stan, n) ? nowy('laboratorium') || rozbuduj(['laboratorium']) : false), () => (M.mocarstwo(stan, n) ? atom() : false),
+         wszystko];
+    for (let i = 0, nic = 0; i < (M.mocarstwo(stan, n) ? 150 : 30) && wolne() > 15 && nic < kroki.length; i++) {
       if (kroki[i % kroki.length]()) nic = 0; else nic++;
     }
     // zostały pieniądze, ale brakuje surowców: zapisuje braki (zamówi je w kontraktach w następnej turze) i od razu dokupuje
@@ -969,9 +990,12 @@
       if (rf) koszty.push(rf);
       const km = M.miasta(stan, n).filter(m => !m.wl && !m.okr).map(m => M.kosztMiasta(stan, n, m.id)).filter(Boolean).sort((a, b) => a.pieniadze - b.pieniadze)[0];
       if (km) koszty.push(km);
+      // i kilka następnych rozbudów, na które są pieniądze, a brakuje rudy albo metali
+      if (M.mocarstwo(stan, n)) { let suma = 0; for (const k of N.obiekty.map((o, i) => (o.wl || (o.poz || 1) >= 4 ? null : M.kosztRozbudowy(stan, n, i))).filter(Boolean).sort((a, b) => a.pieniadze - b.pieniadze)) { if (koszty.length > 9 || (suma += k.pieniadze) > wolne()) break; if (Object.keys(k.sur || {}).length) koszty.push(k); } }
       const brak = {};
       for (const k of koszty) for (const [s, q] of Object.entries(k.sur || {})) { const b = q + (zuz[s] || 0) * 2 - N.sur[s]; if (b > 0) brak[s] = Math.max(brak[s] || 0, Math.ceil(b * 2)); }
       if (Object.keys(brak).length) {
+        if (N.brakRozwoju && N.brakRozwoju.r === stan.runda) for (const [s, q] of Object.entries(N.brakRozwoju.sur)) brak[s] = Math.max(brak[s] || 0, q);
         N.brakRozwoju = { r: stan.runda, sur: brak };
         const s = Object.keys(brak).sort((a, b) => brak[b] - brak[a])[0];
         przemyt(stan, n, N, s, brak[s]);
@@ -1098,7 +1122,7 @@
         const stosunek = moja / obrona, o = stosunek * (1 - rel / 200) * (czl ? 1 + 0.5 * T.czlowiek : 1) * (M.krzywda ? 1 + M.krzywda(stan, n, x) / 200 + (stan.koal && stan.koal.l === x && stan.koal.cz.includes(n) ? 0.5 : 0) : 1) * (lider ? 1 + 0.6 * planuje : 1);
         if (stosunek >= T.przewaga && o > ocena) { najl = x; ocena = o; }
       }
-      if (najl) wypowiedz(stan, n, najl);
+      if (najl && !(AI.szykuj && AI.szykuj(stan, n, najl))) wypowiedz(stan, n, najl);   // silnego przeciwnika najpierw szykuje albo umawia wspólny atak (js/sztab.js)
     }
     // koalicja: człowiek prowadzi wojnę – państwa, które go nie lubią, czasem dołączają do jego przeciwników;
     // tylko mocarstwa, sąsiedzi i sojusznicy przeciwnika, i tylko do trzech wrogów naraz (wcześniej dołączały dalekie maleństwa)

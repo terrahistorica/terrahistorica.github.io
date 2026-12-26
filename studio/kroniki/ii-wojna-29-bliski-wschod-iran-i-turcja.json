@@ -25,11 +25,10 @@
    "tytul": "İsmet İnönü",
    "szukaj": "Ismet Inonu",
    "kroki": [
-    "w29-5-1",
-    "w29-5-4",
-    "w29-5-5"
+    "w29-5-4"
    ],
-   "id": "m1"
+   "id": "m1",
+   "gotowe": "studio/kroniki/media/portret-inonu.jpg"
   },
   {
    "rodzaj": "portret",
@@ -43,37 +42,14 @@
   },
   {
    "rodzaj": "portret",
-   "osoba": "michal",
-   "tytul": "król Michał I",
-   "szukaj": "Michael I of Romania 1944",
-   "kroki": [
-    "w29-1-4",
-    "w29-2-1a",
-    "w29-3-1a",
-    "w29-3-1b",
-    "w29-3-5"
-   ],
-   "id": "m3"
-  },
-  {
-   "rodzaj": "portret",
    "osoba": "rezaszah",
    "tytul": "Reza Szah Pahlawi",
    "szukaj": "Reza Shah Pahlavi",
    "kroki": [
     "w29-3-2"
    ],
-   "id": "m4"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "hitler",
-   "tytul": "Adolf Hitler",
-   "szukaj": "Adolf Hitler 1938 Bundesarchiv",
-   "kroki": [
-    "w29-4-5"
-   ],
-   "id": "m5"
+   "id": "m4",
+   "gotowe": "studio/kroniki/media/portret-rezaszah.jpg"
   },
   {
    "rodzaj": "portret",
@@ -82,39 +58,10 @@
    "szukaj": "Władysław Anders",
    "kroki": [
     "w29-4-7a",
-    "w29-4-7a"
-   ],
-   "id": "m6"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "sikorski",
-   "tytul": "gen. Władysław Sikorski",
-   "szukaj": "Władysław Sikorski",
-   "kroki": [
     "w29-4-7"
    ],
-   "id": "m7"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "churchill",
-   "tytul": "Winston Churchill",
-   "szukaj": "Winston Churchill 1941",
-   "kroki": [
-    "w29-5-4"
-   ],
-   "id": "m8"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "roosevelt",
-   "tytul": "Franklin D. Roosevelt",
-   "szukaj": "Franklin D. Roosevelt 1941",
-   "kroki": [
-    "w29-4-10"
-   ],
-   "id": "m9"
+   "id": "m6",
+   "gotowe": "studio/kroniki/media/portret-anders.jpg"
   },
   {
    "rodzaj": "portret",
@@ -124,8 +71,19 @@
    "kroki": [
     "w29-3-8"
    ],
-   "id": "m10"
+   "id": "m10",
+   "gotowe": "studio/kroniki/media/portret-stalin.jpg"
   }
+ ],
+ "slownik": [
+  "regent | osoba, która rządzi krajem zamiast króla",
+  "rafineria | zakład, który robi z ropy benzynę",
+  "pogrom, pogromu, tłum morduje | napaść tłumu na bezbronnych ludzi, często Żydów",
+  "legionistów | żołnierze francuskiej Legii Cudzoziemskiej",
+  "oazę | miejsce na pustyni, gdzie jest woda",
+  "ultimatum | żądanie z groźbą",
+  "chrom | metal potrzebny do twardej stali",
+  "szach, szacha | władca Iranu"
  ],
  "wlasne": [
   {
@@ -2039,7 +1997,20 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "9 września 1940",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     32.5,
+     33.5
+    ],
+    "ile": 5
+   },
+   "efekt": "syrena",
+   "licznik": {
+    "do": 55,
+    "opis": "dzieci wśród ofiar policzonych jako pierwsze"
+   }
   },
   {
    "typ": "kamera",
@@ -2055,7 +2026,16 @@
    "id": "w29-4-3",
    "tekst": "Włosi lecą 4 tysiące kilometrów, żeby zbombardować ropę. Szkody są niewielkie.",
    "kamera": false,
-   "kalendarz": "18 października 1940"
+   "kalendarz": "18 października 1940",
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     27.8,
+     49
+    ],
+    "ile": 4
+   },
+   "efekt": "samoloty"
   },
   {
    "typ": "obiekt",
@@ -2072,11 +2052,15 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "25 listopada 1940",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch",
+   "odglosy": "morze",
+   "muzyka": "zalobna"
   },
   {
    "typ": "wyczysc",
-   "zostawObszary": true
+   "zostawObszary": true,
+   "muzyka": "glowna"
   },
   {
    "typ": "plansza",
@@ -2087,6 +2071,34 @@
    "kalendarz": false,
    "wazna": true,
    "muzyka": "bitwa"
+  },
+  {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Kto walczy o Irak",
+   "podtytul": "maj 1941 r.",
+   "kolumny": [
+    {
+     "nazwa": "Wielka Brytania",
+     "flaga": "gb",
+     "wiersze": [
+      "Bliski Wschód | gen. Archibald Wavell",
+      "Kolumna Habforce | gen. George Clark",
+      "Dywizja z Indii | gen. William Fraser"
+     ]
+    },
+    {
+     "nazwa": "Irak",
+     "flaga": "iq_21",
+     "wiersze": [
+      "Premier po zamachu | Raszid Ali al-Kilani",
+      "„Złoty Czworobok” | Salah ad-Din as-Sabbagh",
+      "Pomoc Hitlera | Fritz Grobba"
+     ]
+    }
+   ],
+   "zrodlo": "opisy wydarzeń na mapie; Imperial War Museums",
+   "kalendarz": false
   },
   {
    "typ": "kamera",
@@ -2103,7 +2115,8 @@
    "id": "w29-1-1",
    "tekst": "Wojsko przejmuje władzę i zwraca się ku Niemcom. Regent ucieka pod kocem w samochodzie.",
    "kalendarz": "1 kwietnia 1941",
-   "wazna": true
+   "wazna": true,
+   "efekt": "telegraf"
   },
   {
    "typ": "obiekt",
@@ -2114,7 +2127,9 @@
    "kalendarz": "17 kwietnia 1941",
    "przesuwaFront": "alianci",
    "przesuwaOd": 0.95,
-   "szerokoscFrontu": 32
+   "szerokoscFrontu": 32,
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -2123,7 +2138,21 @@
    "kamera": true,
    "zoom": 6.8,
    "kalendarz": "30 kwietnia 1941",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "nalot": {
+    "z": [
+     33.8,
+     44.4
+    ],
+    "ile": 4
+   },
+   "efekt": "samoloty",
+   "licznik": {
+    "do": 400,
+    "przed": "ponad",
+    "opis": "jeńców biorą obrońcy bazy"
+   }
   },
   {
    "typ": "zdjecie",
@@ -2147,7 +2176,9 @@
    "id": "w29-1-4",
    "tekst": "Niemcy lądują w Syrii i lecą dalej. Samolotów jest za mało i przylatują za późno.",
    "kamera": false,
-   "kalendarz": "11 maja 1941"
+   "kalendarz": "11 maja 1941",
+   "zeton": "samolot",
+   "efekt": "samoloty"
   },
   {
    "typ": "obiekt",
@@ -2166,7 +2197,19 @@
    "kalendarz": "11 maja 1941",
    "przesuwaFront": "alianci",
    "przesuwaOd": 0.4,
-   "szerokoscFrontu": 35
+   "szerokoscFrontu": 35,
+   "zeton": "ciezarowka",
+   "odglosy": "wiatr",
+   "daty": [
+    {
+     "data": "11 maja 1941",
+     "miejsce": "Rutba",
+     "gdzie": [
+      33.04,
+      40.28
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2174,7 +2217,8 @@
    "tekst": "Brytyjczycy zdobywają jedyny most na drodze do Bagdadu.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "19 maja 1941"
+   "kalendarz": "19–23 maja 1941",
+   "efekt": "ostrzal"
   },
   {
    "typ": "obiekt",
@@ -2196,11 +2240,18 @@
    "id": "w29-1-8",
    "tekst": "Tłum morduje około 180 żydowskich sąsiadów. Brytyjskie wojsko stoi pod miastem i nie wchodzi.",
    "kalendarz": "1 czerwca 1941",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna",
+   "licznik": {
+    "do": 1500,
+    "przed": "ok.",
+    "opis": "splądrowanych sklepów i domów"
+   }
   },
   {
    "typ": "wyczysc",
-   "zostawObszary": true
+   "zostawObszary": true,
+   "muzyka": "bitwa"
   },
   {
    "typ": "plansza",
@@ -2241,7 +2292,8 @@
    "id": "w29-2-1a",
    "tekst": "Trzy kolumny idą na Bejrut i Damaszek.",
    "kamera": false,
-   "kalendarz": "8 czerwca 1941"
+   "kalendarz": "8 czerwca 1941",
+   "zeton": "ciezarowka"
   },
   {
    "typ": "obiekt",
@@ -2263,7 +2315,8 @@
    "typ": "obiekt",
    "id": "w29-2-1b",
    "tekst": "Komandosi lądują z morza, żeby uratować most. Francuzi wysadzają go w ostatniej chwili.",
-   "kalendarz": "9 czerwca 1941"
+   "kalendarz": "9 czerwca 1941",
+   "efekt": "wybuch"
   },
   {
    "typ": "obiekt",
@@ -2280,16 +2333,18 @@
    "tekst": "Pada jedna z najstarszych stolic świata.",
    "kamera": true,
    "zoom": 7.2,
-   "kalendarz": "18 czerwca 1941",
-   "wazna": true
+   "kalendarz": "18–21 czerwca 1941",
+   "wazna": true,
+   "ostrzal": "artyleria"
   },
   {
    "typ": "obiekt",
    "id": "w29-2-3",
    "tekst": "165 legionistów i pustynnych żołnierzy trzymało oazę prawie dwa tygodnie.",
-   "kalendarz": "21 czerwca 1941",
+   "kalendarz": "21 czerwca – 3 lipca 1941",
    "przesuwaFront": "alianci",
-   "szerokoscFrontu": 45
+   "szerokoscFrontu": 45,
+   "odglosy": "wiatr"
   },
   {
    "typ": "zdjecie",
@@ -2303,14 +2358,21 @@
    "typ": "obiekt",
    "id": "w29-2-4",
    "tekst": "Ostatnia bitwa toczy się wśród bananowych plantacji pod Bejrutem.",
-   "kalendarz": "5 lipca 1941"
+   "kalendarz": "5 lipca 1941",
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal"
   },
   {
    "typ": "obiekt",
    "id": "w29-2-5",
    "tekst": "Większość żołnierzy Vichy woli wrócić do Francji, niż iść za de Gaulle’em.",
    "kalendarz": "12 lipca 1941",
-   "wazna": true
+   "wazna": true,
+   "licznik": {
+    "do": 6000,
+    "przed": "ponad",
+    "opis": "ludzi tracą wojska Vichy"
+   }
   },
   {
    "typ": "rok",
@@ -2883,7 +2945,8 @@
    "typ": "obiekt",
    "id": "w29-3-1a",
    "tekst": "Najważniejsza jest największa rafineria świata w Abadanie.",
-   "kalendarz": "25 sierpnia 1941"
+   "kalendarz": "25 sierpnia 1941",
+   "zeton": "okret"
   },
   {
    "typ": "obiekt",
@@ -2907,7 +2970,12 @@
    "id": "w29-3-1b",
    "tekst": "Armia Czerwona zajmuje całą północ kraju.",
    "kamera": false,
-   "kalendarz": "25 sierpnia 1941"
+   "kalendarz": "25 sierpnia 1941",
+   "zeton": "czolg",
+   "licznik": {
+    "do": 4150,
+    "opis": "irańskich jeńców bierze trzecia z radzieckich armii"
+   }
   },
   {
    "typ": "obiekt",
@@ -2938,7 +3006,11 @@
    "id": "w29-3-2",
    "tekst": "Alianci zmuszają szacha do odejścia. Tron obejmuje jego 21-letni syn.",
    "kalendarz": "16 września 1941",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-rezaszah.jpg",
+   "portretPodpis": "Reza Szah Pahlawi",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Reza_shah_uniform.jpg"
   },
   {
    "typ": "obiekt",
@@ -2947,7 +3019,11 @@
    "kamera": true,
    "zoom": 4.6,
    "kalendarz": "28 listopada 1941",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-husseini.jpg",
+   "portretPodpis": "mufti Amin al-Husajni",
+   "portretZrodlo": "American Colony, Jerozolima · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Al-Husayni1929head.jpg"
   },
   {
    "typ": "obiekt",
@@ -2964,7 +3040,7 @@
   {
    "typ": "plansza",
    "tytul": "Droga przez Persję",
-   "podtytul": "1942 – 1943 r.",
+   "podtytul": "listopad 1941 – 1943 r.",
    "tekst": "Tędy jedzie broń dla ZSRR, a w drugą stronę wychodzą z niego Polacy.",
    "rozdzial": true,
    "kalendarz": false,
@@ -3511,7 +3587,9 @@
    "id": "w29-3-4",
    "tekst": "Pociągi i ciężarówki wiozą przez góry miliony ton pomocy.",
    "kalendarz": "1 listopada 1941",
-   "wazna": true
+   "wazna": true,
+   "zeton": "ciezarowka",
+   "efekt": "pociag"
   },
   {
    "typ": "obiekt",
@@ -3528,7 +3606,14 @@
    "kamera": true,
    "zoom": 6,
    "kalendarz": "24 lutego 1942",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch",
+   "odglosy": "morze",
+   "muzyka": "zalobna",
+   "licznik": {
+    "do": 791,
+    "opis": "ofiar według najnowszej listy"
+   }
   },
   {
    "typ": "obiekt",
@@ -3536,7 +3621,9 @@
    "tekst": "Wygłodzone dzieci z łagrów i zesłania dostają chleb, lekarzy i szkołę. Isfahan nazwą „miastem polskich dzieci”.",
    "kamera": true,
    "zoom": 6,
-   "kalendarz": "24 marca 1942"
+   "kalendarz": "24 marca 1942",
+   "muzyka": "epicka",
+   "zeton": "walizka"
   },
   {
    "typ": "zdjecie",
@@ -3552,13 +3639,32 @@
    "tekst": "Armia Andersa idzie przez Irak do Palestyny. Potem zdobędzie Monte Cassino.",
    "kamera": true,
    "zoom": 6,
-   "kalendarz": "28 sierpnia 1942"
+   "kalendarz": "28 sierpnia 1942",
+   "zeton": "ciezarowka",
+   "odglosy": "wiatr",
+   "portret": "studio/kroniki/media/portret-anders.jpg",
+   "portretPodpis": "gen. Władysław Anders",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Wladyslaw_Anders.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w29-4-7",
    "tekst": "Żołnierze z ZSRR i weterani Tobruku tworzą razem jedną armię.",
    "kalendarz": "12 września 1942",
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-anders.jpg",
+   "portretPodpis": "gen. Władysław Anders",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Wladyslaw_Anders.jpg"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w29-5-3",
+   "tekst": "Nowy podatek ma karać spekulantów, ale niszczy głównie Greków, Ormian i Żydów.",
+   "kamera": true,
+   "zoom": 5.6,
+   "kalendarz": "11 listopada 1942",
    "wazna": true
   },
   {
@@ -3567,22 +3673,20 @@
    "tekst": "Brakuje chleba. Wojsko strzela do głodnego tłumu.",
    "kamera": true,
    "zoom": 6,
-   "kalendarz": "8 grudnia 1942"
-  },
-  {
-   "typ": "obiekt",
-   "id": "w29-5-3",
-   "tekst": "Nowy podatek ma karać spekulantów, ale niszczy głównie Greków, Ormian i Żydów.",
-   "kamera": true,
-   "zoom": 5.6,
    "kalendarz": "8 grudnia 1942",
-   "wazna": true
+   "odglosy": "tlum"
   },
   {
    "typ": "obiekt",
    "id": "w29-5-4",
    "tekst": "Churchill namawia Turcję w wagonie kolejowym, żeby weszła do wojny. Turcja prosi o broń.",
-   "kalendarz": "30 stycznia 1943"
+   "kalendarz": "30 stycznia 1943",
+   "portret": "studio/kroniki/media/portret-inonu.jpg",
+   "portretPodpis": "prezydent İsmet İnönü",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Inonu_Ismet_(cropped).jpg",
+   "kamera": true,
+   "zoom": 5.6
   },
   {
    "typ": "obiekt",
@@ -4171,14 +4275,22 @@
    "id": "w29-4-9",
    "tekst": "Dwaj młodzi ludzie z podziemia zabijają ministra. Churchill był jego przyjacielem i traci cierpliwość.",
    "kalendarz": "6 listopada 1944",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-moyne.png",
+   "portretPodpis": "lord Moyne",
+   "portretZrodlo": "Bassano Ltd · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Walter_Guinness,_1st_Baron_Moyne.png"
   },
   {
    "typ": "obiekt",
    "id": "w29-4-10",
    "tekst": "Prezydent i król rozmawiają na okręcie. Tak zaczyna się sojusz za ropę i bezpieczeństwo.",
    "kalendarz": "14 lutego 1945",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-ibnsaud.png",
+   "portretPodpis": "król Ibn Saud",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Ibn_Saud.png"
   },
   {
    "typ": "obiekt",
@@ -4204,7 +4316,14 @@
    "kamera": true,
    "zoom": 6.8,
    "kalendarz": "29 maja 1945",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal",
+   "licznik": {
+    "do": 400,
+    "przed": "ok.",
+    "opis": "zabitych mieszkańców Damaszku"
+   }
   },
   {
    "typ": "obiekt",
@@ -4213,7 +4332,12 @@
    "kamera": true,
    "zoom": 5.8,
    "kalendarz": "12 grudnia 1945",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "wiatr",
+   "portret": "studio/kroniki/media/portret-stalin.jpg",
+   "portretPodpis": "Józef Stalin",
+   "portretZrodlo": "zbiory Biblioteki F. D. Roosevelta · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:StalinCropped1943.jpg"
   },
   {
    "typ": "obiekt",
@@ -4221,8 +4345,84 @@
    "tekst": "Odchodzą ostatni obcy żołnierze. Syria co roku świętuje ten dzień.",
    "kamera": true,
    "zoom": 6.4,
-   "kalendarz": "15 kwietnia 1946",
+   "kalendarz": "17 kwietnia 1946",
+   "wazna": true,
+   "odglosy": "tlum"
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Spory, które trwają",
+   "punkty": [
+    "1947 | ONZ uchwala podział Palestyny",
+    "V 1948 | Powstaje Izrael i zaczyna się pierwsza wojna z Arabami",
+    "1953 | Obalenie premiera Iranu, który upaństwowił ropę",
+    "1956 | Kryzys sueski kończy epokę kolonialnych mocarstw"
+   ],
+   "tekst": "Granice i umowy z lat wojny do dziś wpływają na cały region.",
+   "zrodlo": "wydarzenia z mapy historycznej, lata 1947–1956",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
    "wazna": true
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Dlaczego Bliski Wschód był w tej wojnie tak ważny?",
+     "odpowiedzi": [
+      "Rosły tam lasy",
+      "Była tam ropa i Kanał Sueski",
+      "Mieszkał tam Hitler"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Tędy biegła też droga do Indii."
+    },
+    {
+     "pytanie": "Które miasto nazwano „miastem polskich dzieci”?",
+     "odpowiedzi": [
+      "Isfahan",
+      "Bagdad",
+      "Bejrut"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Do 1945 r. przebywały tam tysiące dzieci ocalonych z ZSRR."
+    },
+    {
+     "pytanie": "Dlaczego alianci weszli do Iranu w 1941 r.?",
+     "odpowiedzi": [
+      "Chcieli pojechać na wakacje",
+      "Iran ich zaprosił",
+      "Potrzebowali drogi z pomocą dla ZSRR i ropy"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Brytyjczycy i Armia Czerwona weszli jednocześnie."
+    },
+    {
+     "pytanie": "Kto walczył w Syrii po obu stronach?",
+     "odpowiedzi": [
+      "Francuzi",
+      "Włosi",
+      "Japończycy"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Żołnierze Vichy bili się z Wolnymi Francuzami."
+    },
+    {
+     "pytanie": "Kiedy Turcja wypowiedziała wojnę Niemcom?",
+     "odpowiedzi": [
+      "W 1939 r.",
+      "W lutym 1945 r.",
+      "Nigdy"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Zrobiła to pod sam koniec, bo tylko tak mogła wejść do ONZ."
+    }
+   ]
   },
   {
    "typ": "plansza",

@@ -1,0 +1,652 @@
+{
+ "teczka": "able-archer-1983",
+ "zasada": "Każdy fakt: cytaty z co najmniej 3 niezależnych źródeł. „rozbieznosc” = źródła podają co innego.",
+ "zrodla": [
+  {
+   "nr": 1,
+   "opis": "List generała Leonarda Perrootsa z 1989 roku (PDF), National Security Archive.",
+   "link": "https://nsarchive.gwu.edu/sites/default/files/documents/20485367/us-air-force-lt-gen-leonard-h-perroots-letter-end-of-tour-report-addendum-january-1989.pdf"
+  },
+  {
+   "nr": 2,
+   "opis": "„That time an airman accidentally saved the world from nuclear war”, Task & Purpose.",
+   "link": "https://taskandpurpose.com/news/lt-gen-leonard-perroots-able-archer/"
+  },
+  {
+   "nr": 3,
+   "opis": "Dziennik Ronalda Reagana, 18 listopada 1983 r., Ronald Reagan Presidential Foundation.",
+   "link": "https://www.reaganfoundation.org/ronald-reagan/white-house-diaries/diary-entry-11181983"
+  },
+  {
+   "nr": 4,
+   "opis": "Recenzja artykułu Simona Milesa, H-Diplo, nr 1024, 2021 (PDF).",
+   "link": "https://issforum.org/reviews/PDF/AR1024.pdf"
+  },
+  {
+   "nr": 5,
+   "opis": "Recenzja książki T. Downinga o 1983 roku, „Studies in Intelligence”, CIA (PDF).",
+   "link": "https://www.cia.gov/resources/csi/static/1983-Reagan-Andropov.pdf"
+  },
+  {
+   "nr": 6,
+   "opis": "B. Macintyre, „Oleg Gordievsky: The Greatest Spy You’ve Never Heard Of”, CrimeReads.",
+   "link": "https://crimereads.com/oleg-gordievsky-the-greatest-spy-youve-never-heard-of/"
+  },
+  {
+   "nr": 7,
+   "opis": "„Oleg Gordievsky: the spy who helped avert a nuclear war”, „The Irish News”.",
+   "link": "https://www.irishnews.com/news/uk/oleg-gordievsky-the-spy-who-helped-avert-a-nuclear-war-PNVPIQYA25MGTEK3RT7736KZFM/"
+  },
+  {
+   "nr": 8,
+   "opis": "„The Able Archer War Scare Declassified PFIAB Report Released”, National Security Archive, 2015.",
+   "link": "https://nsarchive2.gwu.edu/nukevault/ebb533-The-Able-Archer-War-Scare-Declassified-PFIAB-Report-Released/"
+  },
+  {
+   "nr": 9,
+   "opis": "„The 1983 War Scare: The Last Paroxysm of the Cold War”, cz. III, National Security Archive, 2013.",
+   "link": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB428/"
+  },
+  {
+   "nr": 10,
+   "opis": "„Foreign Relations of the United States, 1981–1988”, t. IV, dok. 135, Departament Stanu USA.",
+   "link": "https://history.state.gov/historicaldocuments/frus1981-88v04/d135"
+  },
+  {
+   "nr": 11,
+   "opis": "S. Miles, „The Mythical War Scare of 1983”, War on the Rocks, 2021.",
+   "link": "https://warontherocks.com/the-mythical-war-scare-of-1983/"
+  },
+  {
+   "nr": 12,
+   "opis": "„Nuclear Close Calls: Able Archer 83”, Atomic Heritage Foundation.",
+   "link": "https://ahf.nuclearmuseum.org/ahf/history/nuclear-close-calls-able-archer-83/"
+  },
+  {
+   "nr": 13,
+   "opis": "M. Ambinder, artykuł o raporcie z 1990 r., „The Week”, 2015.",
+   "link": "https://theweek.com/articles/584746/newly-declassified-documents-reveal-how-america-missed-major-nuclear-war-scare"
+  },
+  {
+   "nr": 14,
+   "opis": "„Declassified document shows how close the US and Soviet Union came to nuclear war in 1983”, The World, PRX.",
+   "link": "https://theworld.org/stories/2016/07/30/declassified-document-shows-how-close-us-and-soviet-union-came-nuclear-war-1983"
+  },
+  {
+   "nr": 15,
+   "opis": "„A NATO war game had the Soviet Union readying for nuclear war”, Insider, 2021 (PDF).",
+   "link": "https://nsarchive.gwu.edu/sites/default/files/media_mentions/2021-02-18_insider_-_a_nato_war_game_had_the_soviet_union_readying_for_nuclear_war_in_a_terrifying_cold_war_close_call.pdf"
+  },
+  {
+   "nr": 16,
+   "opis": "„Able Archer: The NATO exercise that almost went nuclear”, Live Science.",
+   "link": "https://livescience.com/able-archer"
+  }
+ ],
+ "fakty": [
+  {
+   "gdzie": "wstęp",
+   "fakt": "Listopad 1983 roku. Sztaby NATO ćwiczą na papierze wojnę z Układem Warszawskim. Scenariusz kończy się użyciem broni jądrowej.",
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "Able Archer 83 was the simulated nuclear climax to a conventional war"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "a full-scale simulated release of nuclear weapons"
+    },
+    {
+     "zrodlo": 15,
+     "cytat": "nuclear command and control exercise"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "strikes on Warsaw Pact capital cities intended to dissuade the invaders from the east"
+    }
+   ]
+  },
+  {
+   "gdzie": "wstęp",
+   "fakt": "W Niemczech Wschodnich radzieckie samoloty zostają postawione w stan gotowości.",
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "parts of the Soviet armed forces were moving to an unusual level of alert"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "The Soviet military put itself on alert status during Able Archer"
+    },
+    {
+     "zrodlo": 15,
+     "cytat": "Soviet fighter-bomber divisions stationed in East Germany were put on 24-hour alert"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "some Soviet aircraft in East Germany and Poland went on alert"
+    }
+   ]
+  },
+  {
+   "gdzie": "wstęp",
+   "fakt": "Czy świat był wtedy o krok od wojny? Historycy spierają się o to do dziś.",
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "historians have had vehement disagreements about the War Scare"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "historians and reporters have debated one major question"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "there is more to this story than meets the eye"
+    }
+   ]
+  },
+  {
+   "gdzie": "Szukajcie znaków wojny",
+   "fakt": "KGB rozpoczyna operację RYaN. Agenci na Zachodzie mają wypatrywać oznak ataku jądrowego.",
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "Soviet leader Yuri Andropov initiated Operation RYaN"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "Project RYaN (short for Raketno-Yadernoe Napadenie, or nuclear missile attack)"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "Andropov announced that the KGB was launching an intelligence program, Operation RYAN"
+    }
+   ]
+  },
+  {
+   "gdzie": "Szukajcie znaków wojny",
+   "fakt": "Liczą na przykład światła, które palą się nocą w ważnych urzędach.",
+   "dowody": [
+    {
+     "zrodlo": 12,
+     "cytat": "number of lights on in buildings at night"
+    },
+    {
+     "zrodlo": 6,
+     "cytat": "how many lights were switched on at night in key government buildings"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "counting the lights on at the Ministry of Defence"
+    }
+   ]
+  },
+  {
+   "gdzie": "Coraz gorzej",
+   "fakt": "Prezydent USA Ronald Reagan nazywa ZSRR „imperium zła”. Zapowiada też kosmiczną tarczę przeciwrakietową.",
+   "dowody": [
+    {
+     "zrodlo": 14,
+     "cytat": "had declared the Soviet Union to be an “evil empire.”"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "the aggressive impulses of an evil empire"
+    },
+    {
+     "zrodlo": 16,
+     "cytat": "Reagan referred to the Soviet Union as an \"evil empire\""
+    }
+   ]
+  },
+  {
+   "gdzie": "Coraz gorzej",
+   "fakt": "1 września radziecki myśliwiec zestrzeliwuje koreański samolot pasażerski.",
+   "dowody": [
+    {
+     "zrodlo": 13,
+     "cytat": "shot down a civilian airliner"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "the Soviets shot down a Korean airliner that strayed into its airspace"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "the Soviet military shot down Korean Air Lines Flight 007"
+    }
+   ]
+  },
+  {
+   "gdzie": "Wojna na papierze",
+   "fakt": "Zaczynają się ćwiczenia Able Archer. Odbywają się co roku.",
+   "dowody": [
+    {
+     "zrodlo": 10,
+     "cytat": "This is a recurring event"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "This exercise took place every year"
+    },
+    {
+     "zrodlo": 15,
+     "cytat": "A routine NATO military exercise"
+    }
+   ]
+  },
+  {
+   "gdzie": "Wojna na papierze",
+   "fakt": "Tym razem są w nich nowe procedury, a część samolotów ćwiczy z atrapami głowic.",
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "some US aircraft practiced the nuclear warhead handling procedures, including taxiing out of hangars carrying realistic-looking dummy warheads"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "Unlike previous Able Archer scenarios"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "equipping warplanes with realistic dummy weapons"
+    }
+   ]
+  },
+  {
+   "gdzie": "Alarm po drugiej stronie",
+   "fakt": "Radzieckie samoloty w Niemczech Wschodnich przechodzą w stan gotowości.",
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "parts of the Soviet armed forces were moving to an unusual level of alert"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "The Soviet military put itself on alert status during Able Archer"
+    },
+    {
+     "zrodlo": 15,
+     "cytat": "Soviet fighter-bomber divisions stationed in East Germany were put on 24-hour alert"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "some Soviet aircraft in East Germany and Poland went on alert"
+    }
+   ]
+  },
+  {
+   "gdzie": "Alarm po drugiej stronie",
+   "fakt": "KGB wysyła do swoich placówek pilne depesze.",
+   "dowody": [
+    {
+     "zrodlo": 10,
+     "cytat": "special telegrams to intelligence Residencies"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "he had seen a flash telegram on either Nov. 8 or 9"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "On November 8, an emergency telegram was sent to KGB residencies"
+    }
+   ]
+  },
+  {
+   "gdzie": "Decyzja generała",
+   "fakt": "Generał Leonard Perroots z wywiadu amerykańskich sił powietrznych widzi ruch u przeciwnika. Radzi czekać i obserwować, a nie odpowiadać własnym alarmem.",
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "The decision not to elevate the alert of Western military assets in response was made by Lieutenant General Leonard Perroots"
+    },
+    {
+     "zrodlo": 15,
+     "cytat": "we should carefully watch the situation"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "there was insufficient evidence to justify increasing our real alert posture"
+    }
+   ]
+  },
+  {
+   "gdzie": "Decyzja generała",
+   "fakt": "11 listopada ćwiczenia się kończą. Radzieckie jednostki wracają do normalnej służby.",
+   "dowody": [
+    {
+     "zrodlo": 10,
+     "cytat": "Soviet Air Force units in East Germany returned to normal on the 11th"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "ended it as Able Archer ended"
+    },
+    {
+     "zrodlo": 16,
+     "cytat": "until the end of Able Archer, on the Nov. 11"
+    }
+   ]
+  },
+  {
+   "gdzie": "Spór w tajnych raportach",
+   "fakt": "CIA uznaje w 1984 roku, że ZSRR nie bał się naprawdę.",
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "the CIA itself to downplay the danger in its 1984 review"
+    },
+    {
+     "zrodlo": 15,
+     "cytat": "it was the prevailing assessment that the Soviets were not worried about a nuclear attack"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "it did not in fact think there was a possibility of a NATO attack"
+    }
+   ]
+  },
+  {
+   "gdzie": "Spór w tajnych raportach",
+   "fakt": "Doradcy prezydenta USA dochodzą w 1990 roku do odwrotnego wniosku.",
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "There is little doubt in our minds that the Soviets were genuinely worried by Able Archer"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "The Able Archer war scare was real"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "we may have inadvertently placed our relations with the Soviet Union on a hair trigger"
+    },
+    {
+     "zrodlo": 15,
+     "cytat": "have inadvertently placed our relations with the Soviet Union on a hair trigger"
+    }
+   ]
+  },
+  {
+   "gdzie": "Spór w tajnych raportach",
+   "fakt": "Ich raport odtajniono w 2015 roku, po 12 latach starań.",
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "published today after a 12-year fight by the National Security Archive"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "after a 12-year fight"
+    },
+    {
+     "zrodlo": 15,
+     "cytat": "declassified in 2015"
+    }
+   ]
+  },
+  {
+   "gdzie": "Leonard Perroots",
+   "fakt": "W 1989 roku napisał, że gdyby wiedział wszystko, nie jest pewien, co by doradził.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "I am uncertain what advice I would have given"
+    },
+    {
+     "zrodlo": 15,
+     "cytat": "If I had known then what I later found out I am uncertain what advice I would have given"
+    },
+    {
+     "zrodlo": 2,
+     "cytat": "I am uncertain what advice I would have given"
+    }
+   ]
+  },
+  {
+   "gdzie": "Oleg Gordijewski",
+   "fakt": "To on powiadomił Brytyjczyków o strachu w Moskwie.",
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "the British asset that revealed the danger of Able Archer 83"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "first reported the Soviet response to Able Archer 83"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "reported to his British handlers"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "he was passing information to British intelligence"
+    }
+   ]
+  },
+  {
+   "gdzie": "Ronald Reagan",
+   "fakt": "National Security Archive podaje, że po lekturze raportu nazwał te wydarzenia „naprawdę przerażającymi”.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "described the events as ‘really scary."
+    }
+   ]
+  },
+  {
+   "gdzie": "Ronald Reagan",
+   "fakt": "Tydzień po ćwiczeniach zapisał w dzienniku, że trzeba uspokoić Rosjan.",
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "we ought to tell them that no one here has any intention of doing anything like that"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "we ought to tell them no one here has any intention"
+    },
+    {
+     "zrodlo": 3,
+     "cytat": "we ought to tell them no one here has any intention"
+    }
+   ]
+  },
+  {
+   "gdzie": "dokument",
+   "fakt": "Dziennik Ronalda Reagana, 18 listopada 1983 r. Tłumaczenie na potrzeby teczki.",
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "on November 18, 1983, the President wrote in his journal"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "I feel the Soviets are so defense minded, so paranoid"
+    },
+    {
+     "zrodlo": 3,
+     "cytat": "I feel the Soviets are so defense minded, so paranoid"
+    }
+   ]
+  },
+  {
+   "gdzie": "pewne",
+   "fakt": "NATO ćwiczyło użycie broni jądrowej. Nikt na Zachodzie nie szykował prawdziwego ataku.",
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "which the West never intended to launch"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "a full-scale simulated release of nuclear weapons"
+    },
+    {
+     "zrodlo": 15,
+     "cytat": "nuclear command and control exercise"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "strikes on Warsaw Pact capital cities intended to dissuade the invaders from the east"
+    }
+   ]
+  },
+  {
+   "gdzie": "pewne",
+   "fakt": "Część radzieckich samolotów postawiono w stan gotowości.",
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "parts of the Soviet armed forces were moving to an unusual level of alert"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "The Soviet military put itself on alert status during Able Archer"
+    },
+    {
+     "zrodlo": 15,
+     "cytat": "Soviet fighter-bomber divisions stationed in East Germany were put on 24-hour alert"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "some Soviet aircraft in East Germany and Poland went on alert"
+    }
+   ]
+  },
+  {
+   "gdzie": "pewne",
+   "fakt": "Generał Perroots nie odpowiedział alarmem.",
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "The decision not to elevate the alert of Western military assets in response was made by Lieutenant General Leonard Perroots"
+    },
+    {
+     "zrodlo": 15,
+     "cytat": "we should carefully watch the situation"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "there was insufficient evidence to justify increasing our real alert posture"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Doradcy wywiadowczy prezydenta USA potraktowali to poważnie. Napisali, że Stany mogły nieświadomie postawić stosunki z ZSRR na ostrzu noża.",
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "reveals that the 1983 War Scare was real"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "placed our relations with the Soviet Union on a hair trigger"
+    },
+    {
+     "zrodlo": 15,
+     "cytat": "placed our relations with the Soviet Union on a hair trigger"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "on a hair trigger"
+    },
+    {
+     "zrodlo": 16,
+     "cytat": "on a hair trigger"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Historyk Simon Miles uważa to za mit. Podobnie ostrożni są recenzenci w H-Diplo i w piśmie CIA.",
+   "dowody": [
+    {
+     "zrodlo": 11,
+     "cytat": "The Mythical War Scare of 1983"
+    },
+    {
+     "zrodlo": 4,
+     "cytat": "further corrects the record of another Cold War"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "does not serve accuracy"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Miles zauważa, że w gotowości była tylko mała część wojsk.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 11,
+     "cytat": "bringing just this small subset of Soviet forces to a heightened alert makes little sense if Moscow were contemplating the prospect of nuclear war"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Perroots napisał o przygotowaniach do jej natychmiastowego użycia. Miles odpowiada, że nie ma na to dowodu.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 15,
+     "cytat": "included preparations for the immediate use of nuclear weapons"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "This incomplete information is not proof that live nuclear weapons, ready for use, were loaded onto these aircraft"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Źródła podają 2 albo 7 listopada. Koniec jest ten sam: 11 listopada.",
+   "dowody": [
+    {
+     "zrodlo": 10,
+     "cytat": "which took place from 2–11 November"
+    },
+    {
+     "zrodlo": 1,
+     "cytat": "2–11 NOVEMBER 1983"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "Able Archer 83 began on November 2, 1983"
+    },
+    {
+     "zrodlo": 16,
+     "cytat": "When the Able Archer exercise began on Nov. 7, 1983"
+    }
+   ]
+  },
+  {
+   "gdzie": "dziś",
+   "fakt": "National Security Archive przypomina, że rosyjskie archiwa są dziś zamknięte. Simon Miles odpowiada, że wiele mówią otwarte archiwa innych państw Układu Warszawskiego.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "the now-closed Russian archives"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "Thanks to the opening of political, military, and intelligence archives in the former member states of the Warsaw Pact"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "Most of the information on RYAN available to the public today comes from Gordievsky"
+    }
+   ]
+  }
+ ]
+}

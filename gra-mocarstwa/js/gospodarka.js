@@ -44,10 +44,10 @@
 
   // ---- Huta i rafineria ----------------------------------------------------------------------------------------------------
   // z = ile zabierają przy pełnej pracy, na = ile dadzą towaru (mniej, gdy brakuje surowca); wyd = wydobycie na turę, jeśli już policzone
-  const ZERO = { z: {}, na: {} };
+  const ZERO = { z: {}, na: {} }, ZAKLADY = Object.keys(F.przerob);
   Z.przerob = function (stan, n, wyd) {
     const N = stan.narody[n];
-    if (!N.bud.huta && !N.bud.rafineria) return ZERO;
+    if (!ZAKLADY.some(t => N.bud[t])) return ZERO;
     const w = { z: {}, na: {} };
     for (const [typ, P] of Object.entries(F.przerob)) {
       const m = Z.mocBudynkow(stan, n, typ);
@@ -58,16 +58,16 @@
     }
     return w;
   };
-  // początek tury: surowce z magazynu → towar; to, co miasta zużyją w tej turze, zostaje
+  // początek tury: surowce z magazynu → towar; to, co miasta i wojsko zużyją w tej turze, zostaje
   Z.przerobTure = function (stan, n) {
     const N = stan.narody[n];
-    if (!N.bud.huta && !N.bud.rafineria) return;
-    const cyw = Z.zuzycie(stan, n).cyw, brak = [];
+    if (!ZAKLADY.some(t => N.bud[t])) return;
+    const zz = Z.zuzycie(stan, n), cyw = zz.cyw, brak = [];
     for (const [typ, P] of Object.entries(F.przerob)) {
       const m = Z.mocBudynkow(stan, n, typ);
       if (!(m > 0)) continue;
       let cz = 1;
-      for (const [s, q] of Object.entries(P.z)) cz = Math.min(cz, Math.max(0, N.sur[s] - Math.ceil(cyw[s] || 0)) / (q * m));
+      for (const [s, q] of Object.entries(P.z)) cz = Math.min(cz, Math.max(0, N.sur[s] - Math.ceil((cyw[s] || 0) + (zz.woj[s] || 0))) / (q * m));
       if (cz < 0.5) brak.push(Z.BUDYNKI[typ].nazwa.toLowerCase());
       if (!(cz > 0)) continue;
       for (const [s, q] of Object.entries(P.z)) Z.pobierz(N, s, q * m * cz);
@@ -239,11 +239,12 @@
     const O = stan.cenyO = stan.cenyO || {}, H = stan.cenyH = stan.cenyH || {}, ceny = stan.ceny = stan.ceny || {};
     stan.wstrz = (stan.wstrz || []).filter(x => x.do >= stan.runda);
     if (stan.runda > 2 && los(stan) < C.wstrzas) {
-      const l = Object.keys(Z.SUROWCE).filter(s => !stan.wstrz.some(x => x.s === s)), s = l[Math.floor(los(stan) * l.length)], v = C.wstrzasIle[0] + los(stan) * (C.wstrzasIle[1] - C.wstrzasIle[0]), plus = los(stan) < 0.6;
+      const l = Object.keys(Z.SUROWCE).filter(s => !Z.SUROWCE[s].spec && !stan.wstrz.some(x => x.s === s)), s = l[Math.floor(los(stan) * l.length)], v = C.wstrzasIle[0] + los(stan) * (C.wstrzasIle[1] - C.wstrzasIle[0]), plus = los(stan) < 0.6;
       stan.wstrz.push({ s, v: Math.round((plus ? v : -v) * 100) / 100, do: stan.runda + C.wstrzasTury - 1 });
       wpis(stan, `${plus ? '📈' : '📉'} Świat: ${Z.SUROWCE[s].nazwa.toLowerCase()} ${plus ? 'drożeje' : 'tanieje'} nawet o ${Math.round(v * 100)}% (${C.wstrzasTury} tury).`, 'info', mocarstwa(stan));
     }
     for (const s of Object.keys(Z.SUROWCE)) {
+      if (Z.SUROWCE[s].spec) continue;   // surowce specjalne mają stałą cenę (js/materialy.js)
       if (O[s] === undefined) O[s] = { p: (podaz[s] || 0) + 5 };   // p = podaż na początku gry, o = zwykły stosunek popytu do podaży
       const r = ((popyt[s] || 0) + O[s].p) / ((podaz[s] || 0) + O[s].p);
       O[s].o = Math.round((O[s].o === undefined ? r : O[s].o + (r - O[s].o) * C.odniesienie) * 10000) / 10000;

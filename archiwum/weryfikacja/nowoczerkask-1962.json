@@ -1,0 +1,737 @@
+{
+ "teczka": "nowoczerkask-1962",
+ "zasada": "Każdy fakt: cytaty z co najmniej 3 niezależnych źródeł. „rozbieznosc” = źródła podają co innego.",
+ "zrodla": [
+  {
+   "nr": 1,
+   "opis": "Spotkanie ze świadkami wydarzeń z 1962 roku, „Błoknot Nowoczerkassk”.",
+   "link": "https://bloknot-novocherkassk.ru/news/o-rasstrele-mirnoj-demonstracii-v-1962-godu-v-novocherkasske-molodezhi-rasskazali-ochevidcy-sobytij"
+  },
+  {
+   "nr": 2,
+   "opis": "„Puli chruszczowskoj ottiepieli”, Argumentua.",
+   "link": "https://argumentua.com/stati/puli-khrushchevskoi-ottepeli-rasskazy-zhertv-i-odnogo-palacha-novocherkasskogo-rasstrela"
+  },
+  {
+   "nr": 3,
+   "opis": "P. Siuda, „1962: The Novocherkassk tragedy”, relacja uczestnika, Libcom.org.",
+   "link": "https://libcom.org/library/1962-novocherkassk-tragedy"
+  },
+  {
+   "nr": 4,
+   "opis": "„Новочеркасский расстрел: трагедия, показавшая изнанку хрущёвской »оттепели«”, DTF, 2020.",
+   "link": "https://dtf.ru/life/255294"
+  },
+  {
+   "nr": 5,
+   "opis": "D. Turowski, „Вторая Катынь”, Meduza, 2017. Korzysta z akt śledztwa z lat 90.",
+   "link": "https://meduza.io/feature/2017/10/26/vtoraya-katyn"
+  },
+  {
+   "nr": 6,
+   "opis": "„Сорокалетнее эхо новочеркасского расстрела”, Radio Swoboda, 2002. Rozmowy z historykiem W. Kozłowem i świadkami.",
+   "link": "https://www.svoboda.org/a/24204212.html"
+  },
+  {
+   "nr": 7,
+   "opis": "„Полвека новочеркасской трагедии”, Radio Swoboda, 2012.",
+   "link": "https://www.svoboda.org/a/24601768.html"
+  },
+  {
+   "nr": 8,
+   "opis": "„Какие уроки надо извлечь из Новочеркасской трагедии 1962 года?”, „Российская газета”, 2011.",
+   "link": "https://rg.ru/2011/03/15/rasstrel.html"
+  },
+  {
+   "nr": 9,
+   "opis": "„Хронология Новочеркасского бунта 1962 года”, „Вокруг света”.",
+   "link": "https://www.vokrugsveta.ru/vs/article/7740"
+  },
+  {
+   "nr": 10,
+   "opis": "„Настоящие «дорогие товарищи»”, „Аргументы и факты”.",
+   "link": "https://aif.ru/society/history/nastoyashchie_dorogie_tovarishchi_chto_proizoshlo_v_novocherkasske_v_1962_godu"
+  },
+  {
+   "nr": 11,
+   "opis": "„Новочеркасский расстрел, или Как рабочая власть убивала рабочих”, News.ru, 2022.",
+   "link": "https://news.ru/society/novocherkasskij-rasstrel-ili-kak-rabochaya-vlast-ubivala-rabochih/"
+  },
+  {
+   "nr": 12,
+   "opis": "Omówienie orzeczenia Sądu Najwyższego Rosji w sprawie Nowoczerkaska, Pravo.ru.",
+   "link": "https://pravo.ru/news/view/85374/"
+  },
+  {
+   "nr": 13,
+   "opis": "„В Новочеркасске произошли трагические события”, Calend.ru.",
+   "link": "https://www.calend.ru/events/7012/"
+  }
+ ],
+ "fakty": [
+  {
+   "gdzie": "wstęp",
+   "fakt": "Nowoczerkask, 2 czerwca 1962 roku, południe. Przed siedzibą władz miasta stoją tysiące ludzi z czerwonymi flagami i portretami Lenina.",
+   "dowody": [
+    {
+     "zrodlo": 12,
+     "cytat": "портретом Ленина"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "с портретом Ленина шли спросить у власти, почему нет мяса и масла"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "с плакатами, красными флагами и портретами Ленина"
+    }
+   ]
+  },
+  {
+   "gdzie": "wstęp",
+   "fakt": "Chcą tańszego mięsa i wyższych płac.",
+   "dowody": [
+    {
+     "zrodlo": 12,
+     "cytat": "с требованием повысить зарплату и улучшить снабжение продуктами"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "Мяса! Хлеба! Молока!"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "Мясо, молоко, повышение зарплаты!"
+    }
+   ]
+  },
+  {
+   "gdzie": "wstęp",
+   "fakt": "Żołnierze strzelają. Ginie co najmniej dwadzieścia kilka osób.",
+   "dowody": [
+    {
+     "zrodlo": 12,
+     "cytat": "были убиты 26 человек, 87 получили ранения"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "26 человек тогда были убиты наповал, еще 90 ранены"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "26"
+    }
+   ]
+  },
+  {
+   "gdzie": "wstęp",
+   "fakt": "Władze ukrywają tę zbrodnię aż do czasów pierestrojki.",
+   "dowody": [
+    {
+     "zrodlo": 12,
+     "cytat": "Это усложняет установление точной численности убитых"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "замалчивались вплоть до времен Перестройки"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "стала просачиваться в прессу только во времена перестройки"
+    }
+   ]
+  },
+  {
+   "gdzie": "Droższe mięso, niższe płace",
+   "fakt": "1 czerwca władze ZSRR podnoszą ceny mięsa o około 30 procent. Drożeje też masło.",
+   "dowody": [
+    {
+     "zrodlo": 12,
+     "cytat": "на 30% и на масло — на 25%"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "объявили о тридцатипроцентном повышении цен на мясо, молоко и масло"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "повышением цен на мясо в розничной торговле на 30%"
+    }
+   ]
+  },
+  {
+   "gdzie": "Droższe mięso, niższe płace",
+   "fakt": "W fabryce lokomotyw w Nowoczerkasku dopiero co podniesiono normy, więc robotnicy zarabiają mniej.",
+   "dowody": [
+    {
+     "zrodlo": 12,
+     "cytat": "почти на треть увеличила норму выработки"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "в прошлом месяце в цехе повысили нормы выработки"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "на треть повысила нормы выработки"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "на заводе произошел пересмотр норм выработки"
+    }
+   ]
+  },
+  {
+   "gdzie": "„Jedzcie pierożki”",
+   "fakt": "Dyrektor Kuroczkin mówi robotnikom, że jak nie mają na mięso, to niech jedzą pierożki z podrobami.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "ешьте пирожки с ливером"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "жрите пирожки с ливером"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "ешьте пирожки с ливером"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "ешь пирожки с ливером"
+    }
+   ]
+  },
+  {
+   "gdzie": "„Jedzcie pierożki”",
+   "fakt": "Fabryka staje. Robotnicy zatrzymują pociąg i piszą na lokomotywie: „Chruszczowa na mięso!”.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "Привет рабочему классу! Хрущева на мясо!"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "перегородили железнодорожные пути и остановили пассажирский поезд Ростов - Саратов"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "появилась дерзкая надпись"
+    }
+   ]
+  },
+  {
+   "gdzie": "Czołgi",
+   "fakt": "Do miasta wjeżdża wojsko.",
+   "dowody": [
+    {
+     "zrodlo": 6,
+     "cytat": "ночью - в город вошли"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "А ночью в город пригнали танки"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "в ночь на 2 июня в город уже вошли войска"
+    }
+   ]
+  },
+  {
+   "gdzie": "Czołgi",
+   "fakt": "Z Moskwy przyjeżdżają najbliżsi ludzie Chruszczowa, między innymi Anastas Mikojan i Froł Kozłow.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "Анастас Микоян и Фрол Козлов"
+    },
+    {
+     "zrodlo": 6,
+     "cytat": "члены президиума ЦК Фрол Козлов, Анастас Микоян"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "Фрол Козлов и Анастас Микоян"
+    }
+   ]
+  },
+  {
+   "gdzie": "Pochód",
+   "fakt": "Tysiące ludzi idą do centrum. Są wśród nich kobiety z dziećmi.",
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "В колонне забастовщиков около пяти тысяч человек"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "В колонне было много женщин с детьми"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "с красными знаменами и портретами Ленина направилась в центр города"
+    }
+   ]
+  },
+  {
+   "gdzie": "Pochód",
+   "fakt": "Nikt z władz nie wychodzi z nimi rozmawiać.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "к рабочим выходить отказался"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "власти города не пожелали говорить с демонстрантами"
+    },
+    {
+     "zrodlo": 3,
+     "cytat": "They were hiding near the tank unit"
+    }
+   ]
+  },
+  {
+   "gdzie": "Pochód",
+   "fakt": "Część tłumu wdziera się do budynku.",
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "рабочие прорвались внутрь здания"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "попытались выбросить с балкона"
+    },
+    {
+     "zrodlo": 4,
+     "cytat": "человек ворвались в здание"
+    }
+   ]
+  },
+  {
+   "gdzie": "Strzały",
+   "fakt": "Pierwsze strzały idą w powietrze, następne w ludzi.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "предупредительные выстрелы в воздух"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "в воздух было дано несколько автоматных очередей"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "предупредительные выстрелы в воздух"
+    }
+   ]
+  },
+  {
+   "gdzie": "Strzały",
+   "fakt": "Potem z placu zmywa się krew.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "смывать кровь с брусчатки мостовой"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "кровь с площади смыли брандспойтами"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "смывать с асфальта кровь"
+    }
+   ]
+  },
+  {
+   "gdzie": "Strzały",
+   "fakt": "Ciał nie oddano rodzinom. Pochowano je potajemnie, poza miastem.",
+   "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "их тайно хоронили в других городах"
+    },
+    {
+     "zrodlo": 6,
+     "cytat": "ищет могилы тайно похороненных ее жертв"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "искал места захоронений расстрелянных"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "разыскать могилы убитых"
+    }
+   ]
+  },
+  {
+   "gdzie": "Wyroki",
+   "fakt": "Milicja i KGB szukają przywódców. Siedem osób dostaje karę śmierci, ponad sto idzie do łagrów.",
+   "dowody": [
+    {
+     "zrodlo": 12,
+     "cytat": "семерых человек приговорили к смертной казни, 82 были осуждены"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "120 - к различным срокам заключения"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "103 человека получили сроки"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "более ста — приговорены"
+    }
+   ]
+  },
+  {
+   "gdzie": "liczby",
+   "fakt": "Najczęściej podaje się 26 zabitych i blisko 90 rannych.",
+   "dowody": [
+    {
+     "zrodlo": 12,
+     "cytat": "были убиты 26 человек, 87 получили ранения"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "26 человек тогда были убиты наповал, еще 90 ранены"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "26"
+    }
+   ]
+  },
+  {
+   "gdzie": "tabela",
+   "fakt": "7",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 12,
+     "cytat": "семерых человек"
+    }
+   ]
+  },
+  {
+   "gdzie": "tabela",
+   "fakt": "107",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 12,
+     "cytat": "82 были осуждены на срок от 10 до 12 лет и еще 25"
+    }
+   ]
+  },
+  {
+   "gdzie": "tabela",
+   "fakt": "7",
+   "dowody": [
+    {
+     "zrodlo": 11,
+     "cytat": "Семерых из них приговорили к расстрелу"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "103 получили сроки"
+    },
+    {
+     "zrodlo": 4,
+     "cytat": "7 человек приговорили к расстрелу"
+    }
+   ]
+  },
+  {
+   "gdzie": "tabela",
+   "fakt": "103",
+   "dowody": [
+    {
+     "zrodlo": 11,
+     "cytat": "103 человека получили сроки"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "103 получили сроки"
+    },
+    {
+     "zrodlo": 4,
+     "cytat": "103 человека получили"
+    }
+   ]
+  },
+  {
+   "gdzie": "tabela",
+   "fakt": "7",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "Семь человек"
+    }
+   ]
+  },
+  {
+   "gdzie": "tabela",
+   "fakt": "120",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "120 - к различным срокам"
+    }
+   ]
+  },
+  {
+   "gdzie": "pod tabelą",
+   "fakt": "Pewnej listy zabitych nie ma, bo władze pochowały ciała potajemnie i przez lata milczały.",
+   "dowody": [
+    {
+     "zrodlo": 12,
+     "cytat": "Это усложняет установление точной численности убитых"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "тайно захоронили"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "До сих пор неизвестно, сколько всего человек погибло"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "Власти СССР десятилетиями скрывали информацию о произошедшем"
+    }
+   ]
+  },
+  {
+   "gdzie": "Piotr Siuda",
+   "fakt": "Namawiał do spokojnego strajku. Aresztowano go rano 2 czerwca, jeszcze zanim padły strzały.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "Петр Сиуда был без лишнего шума арестован"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "призывал бастовать мирно"
+    },
+    {
+     "zrodlo": 3,
+     "cytat": "We were arrested and delivered to the plant management office"
+    }
+   ]
+  },
+  {
+   "gdzie": "Walentina Wodianicka",
+   "fakt": "Dostała 10 lat łagru.",
+   "dowody": [
+    {
+     "zrodlo": 6,
+     "cytat": "Дали 10"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "но дали 10 лет"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "она получила 10 лет"
+    }
+   ]
+  },
+  {
+   "gdzie": "Walentina Wodianicka",
+   "fakt": "Odsiedziała pięć, a jej syn trafił do domu dziecka.",
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "Пять лет Валентина отсидела"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "мать отдала ее сына в детдом"
+    },
+    {
+     "zrodlo": 1,
+     "cytat": "Пять из них она (…) отправили в детский дом"
+    },
+    {
+     "zrodlo": 2,
+     "cytat": "отдали в детский дом"
+    }
+   ]
+  },
+  {
+   "gdzie": "Anastas Mikojan i Froł Kozłow",
+   "fakt": "Robotnicy chcieli rozmawiać z Mikojanem. Nie doczekali się.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "Да, Микояна, Микояна!"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "однако никто не появляется"
+    },
+    {
+     "zrodlo": 3,
+     "cytat": "The representatives of the Central Committee and the government were afraid of the working masses"
+    }
+   ]
+  },
+  {
+   "gdzie": "pewne",
+   "fakt": "Wojsko strzelało do nieuzbrojonych ludzi, którzy chcieli wyższych płac i tańszego jedzenia.",
+   "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "По толпе был открыт огонь"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "в них, рабочих, будут стрелять"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "когда увидели, что люди падают на землю"
+    }
+   ]
+  },
+  {
+   "gdzie": "pewne",
+   "fakt": "Siedem osób skazano na śmierć.",
+   "dowody": [
+    {
+     "zrodlo": 12,
+     "cytat": "семерых человек приговорили к смертной казни"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "семеро были приговорены к расстрелу"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "Семь человек были приговорены к расстрелу"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "Семерых из них приговорили к расстрелу"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "семь участников демонстрации были расстреляны"
+    }
+   ]
+  },
+  {
+   "gdzie": "pewne",
+   "fakt": "Zabitych pochowano w tajemnicy.",
+   "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "их тайно хоронили в других городах"
+    },
+    {
+     "zrodlo": 6,
+     "cytat": "ищет могилы тайно похороненных ее жертв"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "искал места захоронений расстрелянных"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "разыскать могилы убитых"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Świadkowie mówili o żołnierzach na placu i o strzałach z dachów. Rola snajperów nie jest wyjaśniona.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "Это значит, что стреляли с крыш домов вокруг площади"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "В дело включились снайперы"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "стрельбы велась и с крыш"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "с крыш снова начали стрелять"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Według „Wokrug Swieta” Chruszczow pozwolił wezwać wojsko, ale nie pozwolił użyć broni.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "Армию можно привлечь, но оружие не применять"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Przekazy różnią się nadzieniem. W aktach sprawy z lat 90. pierożki są z kapustą, u Sołżenicyna z dżemem.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 5,
+     "cytat": "в материалах уголовного дела 1994 года указано, что речь шла о «пирожках с капустой»"
+    }
+   ]
+  },
+  {
+   "gdzie": "dziś",
+   "fakt": "W latach 90. władze Rosji zrehabilitowały skazanych i przyznały odszkodowania rodzinom.",
+   "dowody": [
+    {
+     "zrodlo": 12,
+     "cytat": "О реабилитации жертв политических репрессий"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "В 1988 году он потребовал реабилитации"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "подписал Указ о реабилитации жертв 1962 года и сооружении им памятника"
+    }
+   ]
+  },
+  {
+   "gdzie": "dziś",
+   "fakt": "W 2020 roku Andriej Konczałowski nakręcił o tych dniach film „Drodzy towarzysze!”.",
+   "dowody": [
+    {
+     "zrodlo": 10,
+     "cytat": "Андрея Кончаловского"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "В 2020 году на экраны вышел российский историко-драматический фильм"
+    },
+    {
+     "zrodlo": 4,
+     "cytat": "фильм Андрея Кончаловского «Дорогие товарищи»"
+    }
+   ]
+  }
+ ]
+}

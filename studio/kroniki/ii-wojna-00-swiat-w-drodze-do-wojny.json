@@ -24,9 +24,10 @@
    "tytul": "Benito Mussolini",
    "szukaj": "Benito Mussolini",
    "kroki": [
-    "w0-1-6"
+    "w0-3-2"
    ],
-   "id": "m1"
+   "id": "m1",
+   "gotowe": "studio/kroniki/media/portret-mussolini.jpg"
   },
   {
    "rodzaj": "portret",
@@ -36,7 +37,8 @@
    "kroki": [
     "w0-2-1"
    ],
-   "id": "m2"
+   "id": "m2",
+   "gotowe": "studio/kroniki/media/portret-hitler.jpg"
   },
   {
    "rodzaj": "portret",
@@ -46,7 +48,8 @@
    "kroki": [
     "w0-2-7"
    ],
-   "id": "m3"
+   "id": "m3",
+   "gotowe": "studio/kroniki/media/portret-pilsudski.jpg"
   },
   {
    "rodzaj": "zdjecie",
@@ -55,7 +58,8 @@
    "podpis": "Tak naziści pokazywali siłę i jedność. Zdjęcie propagandowe, zrobione na potrzeby partii.",
    "po": "w0-2-10",
    "propaganda": true,
-   "id": "m4"
+   "id": "m4",
+   "gotowe": "studio/kroniki/media/zjazd-norymberga-1934.jpg"
   },
   {
    "rodzaj": "portret",
@@ -63,10 +67,10 @@
    "tytul": "gen. Rodolfo Graziani",
    "szukaj": "Rodolfo Graziani",
    "kroki": [
-    "w0-3-2b",
     "w0-3-2b"
    ],
-   "id": "m5"
+   "id": "m5",
+   "gotowe": "studio/kroniki/media/portret-graziani.jpg"
   },
   {
    "rodzaj": "portret",
@@ -74,9 +78,10 @@
    "tytul": "cesarz Haile Selassie",
    "szukaj": "Haile Selassie",
    "kroki": [
-    "w0-3-7"
+    "w0-3-10"
    ],
-   "id": "m6"
+   "id": "m6",
+   "gotowe": "studio/kroniki/media/portret-selassie.jpg"
   },
   {
    "rodzaj": "portret",
@@ -84,10 +89,10 @@
    "tytul": "marsz. Pietro Badoglio",
    "szukaj": "Pietro Badoglio",
    "kroki": [
-    "w0-3-8a",
     "w0-3-8a"
    ],
-   "id": "m7"
+   "id": "m7",
+   "gotowe": "studio/kroniki/media/portret-badoglio.jpg"
   },
   {
    "rodzaj": "zdjecie",
@@ -95,7 +100,8 @@
    "tytul": "Haile Selassie w Lidze Narodów",
    "podpis": "Cesarz Etiopii przemawia w Genewie, 30 czerwca 1936 r.",
    "po": "w0-3-10",
-   "id": "m8"
+   "id": "m8",
+   "gotowe": "studio/kroniki/media/selassie-genewa-1936.png"
   },
   {
    "rodzaj": "portret",
@@ -105,28 +111,8 @@
    "kroki": [
     "w0-4-6"
    ],
-   "id": "m9"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "michal",
-   "tytul": "król Michał I",
-   "szukaj": "Michael I of Romania 1944",
-   "kroki": [
-    "w0-4-7",
-    "w0-4-21a"
-   ],
-   "id": "m10"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "leopold3",
-   "tytul": "król Leopold III",
-   "szukaj": "Leopold III of Belgium",
-   "kroki": [
-    "w0-4-19"
-   ],
-   "id": "m11"
+   "id": "m9",
+   "gotowe": "studio/kroniki/media/portret-franco.jpg"
   },
   {
    "rodzaj": "portret",
@@ -136,7 +122,8 @@
    "kroki": [
     "w0-2-21"
    ],
-   "id": "m12"
+   "id": "m12",
+   "gotowe": "studio/kroniki/media/portret-goring.jpg"
   },
   {
    "rodzaj": "portret",
@@ -146,7 +133,8 @@
    "kroki": [
     "w0-2-23"
    ],
-   "id": "m13"
+   "id": "m13",
+   "gotowe": "studio/kroniki/media/portret-stalin.jpg"
   },
   {
    "rodzaj": "portret",
@@ -156,8 +144,18 @@
    "kroki": [
     "w0-2-22"
    ],
-   "id": "m14"
+   "id": "m14",
+   "gotowe": "studio/kroniki/media/portret-ciano.jpg"
   }
+ ],
+ "slownik": [
+  "odszkodowania, odszkodowaniami | pieniądze i towary, które pokonane państwo płaci za straty wojenne",
+  "pucz, puczu | próba przejęcia władzy siłą",
+  "republika, republiki, republikę, republice | państwo bez króla; tutaj: rząd Hiszpanii, przeciw któremu zbuntował się gen. Franco",
+  "nacjonaliści | tutaj: strona gen. Franco w hiszpańskiej wojnie domowej",
+  "NKWD | radziecka policja polityczna",
+  "imperium, imperium włoskiego | wielkie państwo, które rządzi innymi krajami lub narodami",
+  "dyktatura, dyktaturę, dyktatorem | rządy jednej osoby lub partii, bez wolnych wyborów"
  ],
  "wlasne": [
   {
@@ -1958,7 +1956,8 @@
    "id": "w0-1-6",
    "tekst": "Bojówki faszystów idą na stolicę. Król nie stawia oporu i oddaje rząd ich przywódcy.",
    "kalendarz": "27 października 1922",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum"
   },
   {
    "typ": "obiekt",
@@ -1974,7 +1973,8 @@
    "tekst": "Hitler próbuje siłą obalić rząd. Policja rozbija pochód, a on trafia do więzienia i pisze „Mein Kampf”.",
    "kamera": true,
    "zoom": 6,
-   "kalendarz": "8 listopada 1923"
+   "kalendarz": "8 listopada 1923",
+   "efekt": "karabin"
   },
   {
    "typ": "obiekt",
@@ -1997,7 +1997,13 @@
    "kamera": true,
    "zoom": 4,
    "kalendarz": "24 października 1929",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum",
+   "licznik": {
+    "do": 6140000,
+    "przed": "ok.",
+    "opis": "bezrobotnych w Niemczech w lutym 1932 r."
+   }
   },
   {
    "typ": "zdjecie",
@@ -2016,21 +2022,22 @@
    "kalendarz": "22 kwietnia 1930"
   },
   {
-   "typ": "obiekt",
-   "id": "w0-1-13",
-   "tekst": "Władze odbierają chłopom zboże. Na radzieckiej Ukrainie z głodu umierają miliony ludzi.",
-   "kamera": true,
-   "zoom": 5.6,
-   "kalendarz": "1 stycznia 1932",
-   "wazna": true
-  },
-  {
    "typ": "zdjecie",
    "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv_Bild_102-12023%2C_Berlin%2C_Bankenkrach%2C_Andrang_bei_der_Sparkasse.jpg?width=1280",
    "tytul": "Berlin, lipiec 1931 r.",
    "podpis": "Ludzie próbują wypłacić oszczędności, bo upadają banki. Bieda dodaje głosów skrajnym partiom.",
    "zrodlo": "Georg Pahl, Bundesarchiv · Wikimedia Commons, CC BY-SA 3.0 DE",
    "link": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-12023%2C_Berlin%2C_Bankenkrach%2C_Andrang_bei_der_Sparkasse.jpg"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w0-1-13",
+   "tekst": "Władze odbierają chłopom zboże. Na radzieckiej Ukrainie z głodu umierają miliony ludzi.",
+   "kamera": true,
+   "zoom": 5.6,
+   "kalendarz": "1 stycznia 1932",
+   "wazna": true,
+   "muzyka": "zalobna"
   },
   {
    "typ": "plansza",
@@ -2043,7 +2050,8 @@
     "Liga Narodów | Nie ma własnego wojska, a USA w niej brak",
     "Wielki kryzys | Miliony ludzi bez pracy słuchają radykałów"
    ],
-   "kalendarz": false
+   "kalendarz": false,
+   "muzyka": "glowna"
   },
   {
    "typ": "wyczysc",
@@ -2074,13 +2082,19 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "30 stycznia 1933",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum",
+   "portret": "studio/kroniki/media/portret-hitler.jpg",
+   "portretPodpis": "Adolf Hitler",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Adolf_Hitler_cropped_restored_3x4.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w0-2-2",
    "tekst": "Płonie gmach parlamentu. Rząd obwinia komunistów i zawiesza prawa obywateli.",
-   "kalendarz": "27 lutego 1933"
+   "kalendarz": "27 lutego 1933",
+   "efekt": "syrena"
   },
   {
    "typ": "zdjecie",
@@ -2141,7 +2155,11 @@
    "typ": "obiekt",
    "id": "w0-2-7",
    "tekst": "Polska i Niemcy obiecują nie używać siły przez dziesięć lat.",
-   "kalendarz": "26 stycznia 1934"
+   "kalendarz": "26 stycznia 1934",
+   "portret": "studio/kroniki/media/portret-pilsudski.jpg",
+   "portretPodpis": "marsz. Józef Piłsudski",
+   "portretZrodlo": "Witold Pikiel · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:J%C3%B3zefpi%C5%82sudski.jpg"
   },
   {
    "typ": "obiekt",
@@ -2150,7 +2168,13 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "30 czerwca 1934",
-   "wazna": true
+   "wazna": true,
+   "efekt": "karabin",
+   "licznik": {
+    "do": 90,
+    "przed": "co najmniej",
+    "opis": "ofiar znanych z nazwiska"
+   }
   },
   {
    "typ": "obiekt",
@@ -2168,6 +2192,14 @@
    "zoom": 6,
    "kalendarz": "2 sierpnia 1934",
    "wazna": true
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/zjazd-norymberga-1934.jpg",
+   "tytul": "Zjazd partii w Norymberdze",
+   "podpis": "Wrzesień 1934 r. Tak naziści pokazywali siłę i jedność. Zdjęcie propagandowe.",
+   "zrodlo": "autor nieznany, Bundesarchiv Bild 102-16196 · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "link": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-16196,_N%C3%BCrnberg,_Reichsparteitag,_SA-_und_SS-Appell.jpg"
   },
   {
    "typ": "film",
@@ -2192,7 +2224,8 @@
    "typ": "obiekt",
    "id": "w0-2-12",
    "tekst": "Zamachowiec zabija króla Jugosławii. Ginie też minister Barthou, który budował sojusze przeciw Niemcom.",
-   "kalendarz": "9 października 1934"
+   "kalendarz": "9 października 1934",
+   "efekt": "karabin"
   },
   {
    "typ": "obiekt",
@@ -2209,7 +2242,8 @@
    "kamera": true,
    "zoom": 6,
    "kalendarz": "16 marca 1935",
-   "wazna": true
+   "wazna": true,
+   "efekt": "dzwon"
   },
   {
    "typ": "obiekt",
@@ -2248,7 +2282,8 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "15 września 1935",
-   "wazna": true
+   "wazna": true,
+   "muzyka": false
   },
   {
    "typ": "plansza",
@@ -2262,7 +2297,8 @@
     "2 VIII 1934 | Przejmuje urząd prezydenta",
     "16 III 1935 | Przywraca pobór"
    ],
-   "kalendarz": false
+   "kalendarz": false,
+   "muzyka": "glowna"
   },
   {
    "typ": "wyczysc",
@@ -2315,7 +2351,8 @@
    "tekst": "Starcie przy studniach na nieoznaczonej granicy daje Mussoliniemu pretekst do wojny.",
    "kamera": true,
    "zoom": 6,
-   "kalendarz": "5 grudnia 1934"
+   "kalendarz": "5 grudnia 1934",
+   "efekt": "karabin"
   },
   {
    "typ": "obiekt",
@@ -2324,7 +2361,12 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "3 października 1935",
-   "wazna": true
+   "wazna": true,
+   "efekt": "ostrzal",
+   "portret": "studio/kroniki/media/portret-mussolini.jpg",
+   "portretPodpis": "Benito Mussolini",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Mussolini_mezzobusto.jpg"
   },
   {
    "typ": "zdjecie",
@@ -2338,7 +2380,25 @@
    "typ": "obiekt",
    "id": "w0-3-2a",
    "tekst": "Trzy kolumny zajmują Aduę, gdzie Etiopczycy pokonali Włochów w 1896 r., i dochodzą do Mekele.",
-   "kalendarz": "3 października 1935"
+   "kalendarz": "3 października 1935",
+   "daty": [
+    {
+     "data": "14 października 1935",
+     "miejsce": "Aksum",
+     "gdzie": [
+      14.12,
+      38.72
+     ]
+    },
+    {
+     "data": "8 listopada 1935",
+     "miejsce": "Mekele",
+     "gdzie": [
+      13.5,
+      39.47
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2346,7 +2406,29 @@
    "tekst": "Druga armia włoska idzie z Somalii przez pustynny Ogaden.",
    "kamera": true,
    "zoom": 6.2,
-   "kalendarz": "3 października 1935"
+   "kalendarz": "3 października 1935",
+   "daty": [
+    {
+     "data": "6–11 listopada 1935",
+     "miejsce": "Gorrahej",
+     "gdzie": [
+      6.6,
+      44.27
+     ]
+    },
+    {
+     "data": "8 maja 1936",
+     "miejsce": "Harer",
+     "gdzie": [
+      9.31,
+      42.12
+     ]
+    }
+   ],
+   "portret": "studio/kroniki/media/portret-graziani.jpg",
+   "portretPodpis": "gen. Rodolfo Graziani",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Rodolfo_Graziani_1940_(Retouched).jpg"
   },
   {
    "typ": "obiekt",
@@ -2369,13 +2451,22 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "22 grudnia 1935",
-   "wazna": true
+   "wazna": true,
+   "nalot": {
+    "z": [
+     14.6,
+     38.9
+    ],
+    "ile": 3
+   },
+   "efekt": "samoloty"
   },
   {
    "typ": "obiekt",
    "id": "w0-3-6",
    "tekst": "Po dziesięciu dniach walk Włosi zdobywają górę, która zamykała drogę na południe.",
-   "kalendarz": "10 lutego 1936"
+   "kalendarz": "10–19 lutego 1936",
+   "ostrzal": "artyleria"
   },
   {
    "typ": "obiekt",
@@ -2408,7 +2499,22 @@
    "tekst": "Zmotoryzowana kolumna Badoglia jedzie prosto na stolicę.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "26 kwietnia 1936"
+   "kalendarz": "26 kwietnia 1936",
+   "zeton": "ciezarowka",
+   "daty": [
+    {
+     "data": "5 maja 1936",
+     "miejsce": "Addis Abeba",
+     "gdzie": [
+      9.03,
+      38.74
+     ]
+    }
+   ],
+   "portret": "studio/kroniki/media/portret-badoglio.jpg",
+   "portretPodpis": "marsz. Pietro Badoglio",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Pietro_Badoglio_3.jpg"
   },
   {
    "typ": "obiekt",
@@ -2432,7 +2538,20 @@
    "kamera": true,
    "zoom": 6,
    "kalendarz": "30 czerwca 1936",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum",
+   "portret": "studio/kroniki/media/portret-selassie.jpg",
+   "portretPodpis": "cesarz Haile Selassie",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Haile_Selassie_in_full_dress.jpg"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/selassie-genewa-1936.png",
+   "tytul": "Haile Selassie w Lidze Narodów",
+   "podpis": "Cesarz Etiopii przemawia w Genewie, 30 czerwca 1936 r.",
+   "zrodlo": "Bettmann Archive · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Emperor_Haile_Selassie_League_of_Nations_speech.png"
   },
   {
    "typ": "obiekt",
@@ -2440,11 +2559,13 @@
    "tekst": "Po zamachu na wicekróla Grazianiego Włosi przez trzy dni zabijają tysiące mieszkańców miasta.",
    "kamera": true,
    "zoom": 6.6,
-   "kalendarz": "19 lutego 1937"
+   "kalendarz": "19 lutego 1937",
+   "muzyka": "zalobna"
   },
   {
    "typ": "wyczysc",
-   "zostawObszary": true
+   "zostawObszary": true,
+   "muzyka": "bitwa"
   },
   {
    "typ": "plansza",
@@ -2471,7 +2592,8 @@
    "kamera": true,
    "zoom": 6,
    "kalendarz": "17 lipca 1936",
-   "wazna": true
+   "wazna": true,
+   "efekt": "karabin"
   },
   {
    "typ": "obiekt",
@@ -2479,7 +2601,9 @@
    "tekst": "Niemieckie i włoskie samoloty przewożą armię z Afryki do Sewilli. To pierwszy tak duży most powietrzny.",
    "kamera": true,
    "zoom": 7.4,
-   "kalendarz": "19 lipca 1936"
+   "kalendarz": "19 lipca 1936",
+   "zeton": "samolot",
+   "efekt": "samoloty"
   },
   {
    "typ": "obiekt",
@@ -2487,7 +2611,12 @@
    "tekst": "Turcja odzyskuje kontrolę nad cieśninami i może je zamknąć dla obcych okrętów wojennych.",
    "kamera": true,
    "zoom": 5.6,
-   "kalendarz": "20 lipca 1936"
+   "kalendarz": "20 lipca 1936",
+   "licznik": {
+    "do": 21,
+    "przed": "najwyżej",
+    "opis": "dni wolno zostać obcym okrętom na Morzu Czarnym"
+   }
   },
   {
    "typ": "obiekt",
@@ -2495,7 +2624,8 @@
    "tekst": "Zbuntowani żołnierze bronią się w zamku ponad dwa miesiące, aż przychodzi odsiecz.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "21 lipca 1936"
+   "kalendarz": "21 lipca 1936",
+   "ostrzal": "artyleria"
   },
   {
    "typ": "obiekt",
@@ -2503,7 +2633,8 @@
    "tekst": "Po zdobyciu miasta wojska Franco rozstrzeliwują jeńców i mieszkańców.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "13 sierpnia 1936"
+   "kalendarz": "14 sierpnia 1936",
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
@@ -2511,7 +2642,8 @@
    "tekst": "Mocarstwa obiecują nie wysyłać broni. Niemcy, Włochy i ZSRR obietnicy nie dotrzymują.",
    "kamera": true,
    "zoom": 5.6,
-   "kalendarz": "9 września 1936"
+   "kalendarz": "9 września 1936",
+   "muzyka": "bitwa"
   },
   {
    "typ": "obiekt",
@@ -2519,7 +2651,11 @@
    "tekst": "Generałowie wybierają swojego wodza i szefa państwa.",
    "kamera": true,
    "zoom": 6.4,
-   "kalendarz": "1 października 1936"
+   "kalendarz": "1 października 1936",
+   "portret": "studio/kroniki/media/portret-franco.jpg",
+   "portretPodpis": "gen. Francisco Franco",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:RETRATO_DEL_GRAL._FRANCISCO_FRANCO_BAHAMONDE_(adjusted_levels).jpg"
   },
   {
    "typ": "kamera",
@@ -2535,7 +2671,13 @@
    "id": "w0-4-7",
    "tekst": "Republika dostaje radzieckie czołgi i samoloty. Do Albacete przyjeżdżają ochotnicy z wielu krajów.",
    "kamera": false,
-   "kalendarz": "1 października 1936"
+   "kalendarz": "1 października 1936",
+   "zeton": "okret",
+   "odglosy": "morze",
+   "licznik": {
+    "do": 510,
+    "opis": "ton złota, którym republika płaci za broń"
+   }
   },
   {
    "typ": "obiekt",
@@ -2560,7 +2702,9 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "7 listopada 1936",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal"
   },
   {
    "typ": "obiekt",
@@ -2568,9 +2712,13 @@
    "tekst": "Miasto zajmują też włoskie bataliony. Tysiące uchodźców giną na drodze do Almeríi.",
    "kamera": true,
    "zoom": 6.6,
-   "kalendarz": "3 lutego 1937",
+   "kalendarz": "3–8 lutego 1937",
    "przesuwaFront": "nacjonalisci",
-   "szerokoscFrontu": 25
+   "szerokoscFrontu": 25,
+   "licznik": {
+    "do": "3000–5000",
+    "opis": "zabitych na drodze do Almeríi (szacunki)"
+   }
   },
   {
    "typ": "obiekt",
@@ -2584,7 +2732,8 @@
    "typ": "obiekt",
    "id": "w0-4-12",
    "tekst": "Republika rozbija włoski korpus, który miał w tydzień dojść do Madrytu.",
-   "kalendarz": "8 marca 1937"
+   "kalendarz": "8 marca 1937",
+   "efekt": "czolgi"
   },
   {
    "typ": "obiekt",
@@ -2593,7 +2742,16 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "26 kwietnia 1937",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     42.4,
+     -3.6
+    ],
+    "ile": 3
+   },
+   "efekt": "syrena"
   },
   {
    "typ": "zdjecie",
@@ -2617,7 +2775,9 @@
    "tekst": "Po bombie na pancerniku „Deutschland” niemieckie okręty ostrzeliwują hiszpańskie miasto.",
    "kamera": true,
    "zoom": 6.4,
-   "kalendarz": "29 maja 1937"
+   "kalendarz": "29 maja 1937",
+   "ostrzal": "artyleria",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -2641,20 +2801,39 @@
    "tekst": "W mrozie do minus 20 stopni miasto przechodzi z rąk do rąk.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "15 grudnia 1937"
+   "kalendarz": "15 grudnia 1937",
+   "snieg": true,
+   "odglosy": "wiatr"
   },
   {
    "typ": "obiekt",
    "id": "w0-4-19",
    "tekst": "Nacjonaliści dochodzą do morza i rozcinają republikę na dwie części.",
-   "kalendarz": "7 marca 1938"
+   "kalendarz": "7 marca 1938",
+   "snieg": false,
+   "daty": [
+    {
+     "data": "3 kwietnia 1938",
+     "miejsce": "Lérida",
+     "gdzie": [
+      41.62,
+      0.62
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
    "id": "w0-4-20",
    "tekst": "Najdłuższa bitwa tej wojny trwa prawie cztery miesiące i niszczy najlepszą armię republiki.",
    "kalendarz": "25 lipca 1938",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "licznik": {
+    "do": 70000,
+    "przed": "ok.",
+    "opis": "ludzi traci republika"
+   }
   },
   {
    "typ": "obiekt",
@@ -2668,7 +2847,9 @@
    "typ": "obiekt",
    "id": "w0-4-21a",
    "tekst": "W dwa tygodnie do Francji ucieka prawie pół miliona ludzi. Wielu trafia do obozów na plażach.",
-   "kalendarz": "26 stycznia 1939"
+   "kalendarz": "26 stycznia 1939",
+   "zeton": "walizka",
+   "odglosy": "tlum"
   },
   {
    "typ": "obiekt",
@@ -2677,7 +2858,12 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "28 marca 1939",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum",
+   "licznik": {
+    "do": "200000–500000",
+    "opis": "ofiar całej wojny (szacunki)"
+   }
   },
   {
    "typ": "plansza",
@@ -2735,7 +2921,8 @@
    "tekst": "Na czas igrzysk w Berlinie znikają antyżydowskie napisy. Goście mają zobaczyć spokojny kraj.",
    "kamera": true,
    "zoom": 6,
-   "kalendarz": "1 sierpnia 1936"
+   "kalendarz": "1 sierpnia 1936",
+   "odglosy": "tlum"
   },
   {
    "typ": "zdjecie",
@@ -2750,7 +2937,11 @@
    "id": "w0-2-21",
    "tekst": "Hitler żąda, żeby za cztery lata wojsko i przemysł były gotowe do wojny.",
    "kalendarz": "1 sierpnia 1936",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-goring.jpg",
+   "portretPodpis": "Hermann Göring",
+   "portretZrodlo": "Robert Röhr · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Hermann_G%C3%B6ring_-_R%C3%B6hr.jpg"
   },
   {
    "typ": "obiekt",
@@ -2759,7 +2950,17 @@
    "kamera": true,
    "zoom": 5,
    "kalendarz": "1 sierpnia 1936",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna",
+   "licznik": {
+    "do": 111091,
+    "przed": "co najmniej",
+    "opis": "osób zabitych w samej „operacji polskiej”"
+   },
+   "portret": "studio/kroniki/media/portret-stalin.jpg",
+   "portretPodpis": "Józef Stalin",
+   "portretZrodlo": "zbiory Biblioteki F. D. Roosevelta · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:StalinCropped1943.jpg"
   },
   {
    "typ": "obiekt",
@@ -2767,7 +2968,8 @@
    "tekst": "Egipt i Wielka Brytania zawierają sojusz. Brytyjskie wojsko zostaje nad Kanałem Sueskim.",
    "kamera": true,
    "zoom": 5,
-   "kalendarz": "26 sierpnia 1936"
+   "kalendarz": "26 sierpnia 1936",
+   "muzyka": "glowna"
   },
   {
    "typ": "obiekt",
@@ -2776,7 +2978,11 @@
    "kamera": true,
    "zoom": 5,
    "kalendarz": "25 października 1936",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-ciano.jpg",
+   "portretPodpis": "minister Galeazzo Ciano",
+   "portretZrodlo": "Atelier Binder · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Galeazzo_Ciano_1936.jpg"
   },
   {
    "typ": "obiekt",
@@ -2840,12 +3046,13 @@
    "tekst": "Boliwia i Paragwaj trzy lata walczą o suchą równinę, pod którą spodziewają się ropy.",
    "kamera": true,
    "zoom": 5,
-   "kalendarz": "15 czerwca 1932"
+   "kalendarz": "15 czerwca 1932",
+   "efekt": "ostrzal"
   },
   {
    "typ": "obiekt",
    "id": "w0-5-6",
-   "tekst": "Turcja, Iran, Irak i Afganistan obiecują sobie, że nie będą się atakować.",
+   "tekst": "Turcja, Iran, Irak i Afganistan obiecują, że nie będą atakować siebie nawzajem.",
    "kamera": true,
    "zoom": 5,
    "kalendarz": "8 lipca 1937"
@@ -2878,6 +3085,91 @@
     "Mocarstwa zachodnie | Wciąż ustępują, żeby uniknąć wojny"
    ],
    "kalendarz": false
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Pokój się kończy",
+   "punkty": [
+    "III 1938 | Niemcy zajmują Austrię",
+    "IX 1938 | W Monachium mocarstwa oddają Hitlerowi Sudety",
+    "VIII 1939 | Hitler i Stalin dzielą się Europą Środkową",
+    "1 IX 1939 | Niemcy napadają na Polskę"
+   ],
+   "tekst": "Dwadzieścia lat po traktacie wersalskim Europa znów idzie na wojnę.",
+   "zrodlo": "opisy wydarzeń w tej i następnych kronikach serii",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
+   "wazna": true
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Dlaczego Liga Narodów nie umiała zatrzymać napastników?",
+     "odpowiedzi": [
+      "Nie miała własnego wojska",
+      "Należały do niej tylko Niemcy",
+      "Działała tylko w czasie wojny"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Mogła protestować i karać zakazami handlu, ale nie miała armii. USA nigdy do niej nie wstąpiły."
+    },
+    {
+     "pytanie": "Co pozwoliło rządowi Hitlera samemu uchwalać ustawy?",
+     "odpowiedzi": [
+      "Konferencja w Locarno",
+      "Ustawa o pełnomocnictwach",
+      "Traktat ryski"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Parlament przyjął ją 23 marca 1933 r. Przeciw głosowali tylko socjaldemokraci."
+    },
+    {
+     "pytanie": "Jaki kraj w Afryce napadły Włochy w 1935 r.?",
+     "odpowiedzi": [
+      "Egipt",
+      "Maroko",
+      "Etiopię"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Atak zaczął się 3 października 1935 r. Liga Narodów potępiła Włochy, ale ich nie powstrzymała."
+    },
+    {
+     "pytanie": "Co zrobiły Francja i Wielka Brytania, gdy Niemcy weszli do Nadrenii?",
+     "odpowiedzi": [
+      "Nie odpowiedziały siłą",
+      "Wypowiedziały wojnę",
+      "Zajęły Berlin"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Wojsku niemieckiemu nie wolno było tam stać. Hitler zobaczył, że nikt go nie zatrzymuje."
+    },
+    {
+     "pytanie": "Które miasteczko zniszczyły niemieckie i włoskie samoloty 26 kwietnia 1937 r.?",
+     "odpowiedzi": [
+      "Toledo",
+      "Guernikę",
+      "Teruel"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Zginęły setki cywilów. O nalocie opowiada słynny obraz Picassa."
+    },
+    {
+     "pytanie": "Kto pomagał generałowi Franco w wojnie domowej?",
+     "odpowiedzi": [
+      "ZSRR i Meksyk",
+      "Francja i USA",
+      "Niemcy i Włochy"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Republice pomagały ZSRR, Meksyk i ochotnicy Brygad Międzynarodowych."
+    }
+   ]
   },
   {
    "typ": "plansza",

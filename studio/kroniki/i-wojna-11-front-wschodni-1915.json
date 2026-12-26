@@ -1,0 +1,3177 @@
+{
+ "tytul": "Front wschodni w 1915 roku",
+ "opis": "Rozdział 11 kroniki „I Wojna Światowa”. Punkty i strzałki są zapisane w tej kronice (pole „wlasne”), nie ma ich na zwykłej mapie. Numer wpisu z projektu jest w polu „nr”.",
+ "mapa": "mapa-historyczna",
+ "seria": "i-wojna-swiatowa",
+ "rozdzialSerii": 11,
+ "rok": 1914,
+ "tlo": 1914,
+ "muzyka": "zima",
+ "czasAuto": true,
+ "rytm": true,
+ "dzwiekSymboli": true,
+ "kalendarz": true,
+ "os": true,
+ "dzienWojny": "28 lipca 1914",
+ "autor": "Terra Historica",
+ "front": "i-wojna-wschod",
+ "zrodla": [
+  "Opisy wydarzeń | Źródła są pod opisem każdego punktu i każdej strzałki."
+ ],
+ "slownik": [
+  "kleszcze, kleszczy | uderzenie z dwóch stron, które ma zamknąć wroga w środku",
+  "garnizon, garnizonu | załoga twierdzy lub miasta",
+  "Królestwo Polskie, Królestwa Polskiego, Królestwa, Królestwie Polskim | część ziem polskich pod władzą cara Rosji"
+ ],
+ "wlasne": [
+  {
+   "id": "iw131-1-1",
+   "typ": "znacznik",
+   "nr": "131.1.1",
+   "nazwa": "Zimowa wojna w Karpatach",
+   "data": "23 stycznia - połowa kwietnia 1915 r.",
+   "lat": 49.25,
+   "lng": 22.03,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Austro-Węgry",
+    "Niemcy",
+    "Rosja"
+   ],
+   "opis": "Od 23 stycznia do połowy kwietnia 1915 r. (od 10 stycznia według kalendarza juliańskiego) armie Austro-Węgier i Niemiec walczyły z Rosjanami o grzbiet Karpat. Szef austro-węgierskiego Sztabu Generalnego gen. Franz Conrad von Hötzendorf chciał uwolnić oblężony Przemyśl i powstrzymać państwa neutralne przed wejściem do wojny. Według Manfrieda Rauchensteinera do natarcia zebrano najwyżej 175 000 piechurów i około 1000 dział. Rosyjski dowódca Frontu Południowo-Zachodniego gen. Nikołaj Iwanow planował w tym samym czasie przebicie się na Nizinę Węgierską. Trzy austro-węgierskie i niemieckie próby dotarcia do twierdzy załamały się do 18 marca. Po upadku Przemyśla nacierali już głównie Rosjanie, którzy w kwietniu opanowali główny grzbiet Beskidów, lecz nie zeszli na równinę. Żołnierze obu stron nocowali w śniegu przy mrozie sięgającym 25 stopni. Niemieckie Muzeum Historyczne ocenia liczbę zmarłych i poległych na ponad 300 000, a austro-węgierska 2. Armia zgłosiła w marcu utratę 40 000 z 95 000 ludzi, w większości z powodu chorób i odmrożeń. 11 kwietnia Iwanow nakazał swoim 3. i 8. Armii przejść do obrony, bo na działo zostało im najwyżej 200 pocisków. Kampania wyczerpała obie armie i osłabiła rosyjski front pod Gorlicami, gdzie państwa centralne uderzyły w maju.",
+   "opisZrodla": "1) [M. Rauchensteiner, The First World War and the End of the Habsburg Monarchy 1914-1918, Böhlau, Wiedeń 2014, s. 300-308](https://archive.org/details/rauchensteiner-manfried-the-first-world-war-and-the-end-of-the-habsburg-monarchy-2014); 2) M. Klimecki, Gorlice 1915, Bellona (seria Historyczne Bitwy), Warszawa 2009, s. 54-58; 3) [A. M. Zajonczkowski, Mirowaja wojna 1914-1918, Gosudarstwiennoje wojennoje izdatielstwo, Moskwa 1931, s. 181-183](https://archive.org/details/19141918_202004); 4) [J. N. Daniłow, Rossija w mirowoj wojnie 1914-1915 gg., Słowo, Berlin 1924, s. 307-317](https://archive.org/details/danilovjunrossijavmirovojvojne19141950); 5) [M. Wichmann, Die Winterschlacht in den Karpaten, Deutsches Historisches Museum, Berlin 2014](https://www.dhm.de/lemo/kapitel/erster-weltkrieg/kriegsverlauf/karpaten-19141915)",
+   "opisUwagi": "Daniłow uważał, że rosyjska ofensywa ugrzęzła już na początku kwietnia, a Zajonczkowski podaje połowę miesiąca. Pełne straty obu stron są sporne; podane liczby pochodzą z muzeum niemieckiego i z meldunku austro-węgierskiego."
+  },
+  {
+   "id": "iw131-1-1b",
+   "typ": "ruch",
+   "nr": "131.1.1b",
+   "nazwa": "Austro-Węgry i Niemcy → przez przełęcze na odsiecz Przemyśla",
+   "data": "23 stycznia - 5 lutego 1915 r.",
+   "pkt": [
+    [
+     48.443,
+     22.718
+    ],
+    [
+     48.771,
+     23.098
+    ],
+    [
+     48.9,
+     23.28
+    ],
+    [
+     48.96,
+     23.37
+    ]
+   ],
+   "kolor": "#bdb76b",
+   "rodzajRuchu": "wielkie-natarcie",
+   "grubosc": 7,
+   "panstwa": [
+    "Austro-Węgry",
+    "Niemcy"
+   ],
+   "opis": "Od 23 stycznia do 5 lutego 1915 r. (od 10 do 23 stycznia według kalendarza juliańskiego) wojska Austro-Węgier i Niemiec ruszyły przez karpackie przełęcze na odsiecz Przemyśla. Twierdza była odcięta od listopada, a jej zapasy żywności szybko malały. Główny cios zadała austro-węgierska 3. Armia gen. Svetozara Boroevicia, a na wschód od niej szła Armia Południowa gen. Alexandra von Linsingena, w której były trzy niemieckie dywizje piechoty. Boroević nacierał od Dukli po górny San, a Linsingen wyruszył z okolic Munkacza (dziś Mukaczewo) ku Stryjowi. Niemieccy grenadierzy zdobyli 27 stycznia skalny grzbiet Tatarka, tracąc 500 ludzi, a następnego dnia zajęto Niżne Wereczki. 3 lutego Niemcy weszli do Tuchołki, a dzień później utknęli pod Koziową. Drogi pokrywał lód, śnieg sięgał piersi, a ponad stu żołnierzy jednego pułku odmroziło ręce i nogi jeszcze przed walką. Rosyjska 8. Armia gen. Aleksieja Brusiłowa odpowiedziała trzy dni po rozpoczęciu natarcia własną ofensywą. Boroević stracił w dwa tygodnie prawie połowę żołnierzy i cofnął się za linię Stropkov - Medzilaborce. Pierwsza odsiecz nie dotarła do Przemyśla, a Conrad zażądał następnej.",
+   "opisZrodla": "1) [F. von Friedeburg, Karpathen- und Dniester-Schlacht 1915, Gerhard Stalling, Oldenburg-Berlin 1924, s. 17-37](https://archive.org/details/pbc.gda.pl.Karpathen_und_Dniester_Friedeburg_F); 2) M. Klimecki, Gorlice 1915, Bellona (seria Historyczne Bitwy), Warszawa 2009, s. 55-56; 3) [M. Rauchensteiner, The First World War and the End of the Habsburg Monarchy 1914-1918, Böhlau, Wiedeń 2014, s. 301-304](https://archive.org/details/rauchensteiner-manfried-the-first-world-war-and-the-end-of-the-habsburg-monarchy-2014); 4) [A. M. Zajonczkowski, Mirowaja wojna 1914-1918, Gosudarstwiennoje wojennoje izdatielstwo, Moskwa 1931, s. 182](https://archive.org/details/19141918_202004)",
+   "opisUwagi": "Trasa pokazuje drogę Armii Południowej, opisaną dzień po dniu przez Friedeburga; 3. Armia nacierała szerokim frontem dalej na zachód."
+  },
+  {
+   "id": "iw131-1-1a",
+   "typ": "znacznik",
+   "nr": "131.1.1a",
+   "nazwa": "Walki o przełęcz Użocką i Koziową",
+   "data": "23 stycznia - 26 kwietnia 1915 r.",
+   "lat": 48.96,
+   "lng": 23.37,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy",
+    "Austro-Węgry",
+    "Rosja"
+   ],
+   "opis": "Od 23 stycznia do 26 kwietnia 1915 r. (od 10 stycznia do 13 kwietnia według kalendarza juliańskiego) toczyły się walki o Przełęcz Użocką i wzgórza koło Koziowej w Karpatach. Szosa i kolej z Munkacza (dziś Mukaczewo) do Stryja były najkrótszą drogą z Węgier do wschodniej Galicji. Atakowała niemiecko-austro-węgierska Armia Południowa gen. Alexandra von Linsingena, a przełęcz szturmowali Węgrzy gen. Szurmaya. Bronili się Rosjanie z oddziałów gen. Alftana, wzmocnieni w lutym XXII Korpusem przewiezionym z Prus Wschodnich. Przełęcz Użocka padła 25 stycznia, ale za nią Rosjanie mieli przygotowane kolejne pozycje. Od 4 do 11 lutego niemiecka 1. Dywizja Piechoty na próżno atakowała grzbiet Zwinin nad Koziową, a szturmy z marca także się nie udały. 9 kwietnia korpus gen. Felixa von Bothmera zdobył Zwinin i wziął do niewoli rosyjskiego pułkownika z 1500 żołnierzami. Rosjanie kontratakowali jeszcze przez dwa tygodnie, lecz 26 kwietnia sporne wzgórza zostały w rękach niemieckich. Straty obu stron były bardzo duże, a wielu ludzi zabrały mróz i choroby. Linsingen zdobył grzbiet zbyt późno, by pomóc Przemyślowi, ale zyskał podstawę do majowego marszu na Stryj.",
+   "opisZrodla": "1) [F. von Friedeburg, Karpathen- und Dniester-Schlacht 1915, Gerhard Stalling, Oldenburg-Berlin 1924, s. 17-71](https://archive.org/details/pbc.gda.pl.Karpathen_und_Dniester_Friedeburg_F); 2) [Stratiegiczeskij oczerk wojny 1914-1918 gg., cz. 4, Wysszyj wojennyj riedakcyonnyj sowiet, Moskwa 1922, s. 4](https://archive.org/details/strategicheskijocherkvojny19141918ggc29); 3) [J. N. Daniłow, Rossija w mirowoj wojnie 1914-1915 gg., Słowo, Berlin 1924, s. 309-316](https://archive.org/details/danilovjunrossijavmirovojvojne19141950); 4) M. Klimecki, Gorlice 1915, Bellona (seria Historyczne Bitwy), Warszawa 2009, s. 55-58",
+   "opisUwagi": "Imion gen. Szurmaya i gen. Alftana otwarte źródła nie podają. Daniłow pisze ogólnie, że wzgórza przeszły w ręce Niemców pod koniec kwietnia."
+  },
+  {
+   "id": "iw131-1-1c",
+   "typ": "znacznik",
+   "nr": "131.1.1c",
+   "nazwa": "Druga ofensywa 2. Armii",
+   "data": "27 lutego - 18 marca 1915 r.",
+   "lat": 49.3309,
+   "lng": 22.2857,
+   "symbol": "ofensywa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Austro-Węgry"
+   ],
+   "opis": "Od 27 lutego do 18 marca 1915 r. (od 14 lutego do 5 marca według kalendarza juliańskiego) austro-węgierska 2. Armia po raz drugi próbowała przebić się przez Karpaty do Przemyśla. W twierdzy kończyła się żywność, więc naczelne dowództwo wyznaczyło najkrótszą drogę, między Przełęczą Łupkowską a Użocką. Dowódca armii gen. Eduard von Böhm-Ermolli prosił o krótkie odłożenie ataku, lecz gen. Franz Conrad von Hötzendorf odmówił. Naprzeciw stała rosyjska 8. Armia gen. Aleksieja Brusiłowa, a główny napór przyjął jej VIII Korpus gen. Dragomirowa. Ciężkich dział nie dało się przeciągnąć przez rozmokłe i zasypane drogi, dlatego zostały z tyłu. Węgierscy honwedzi zmusili jednak VIII Korpus do odejścia w stronę Sanoka, a Brusiłow zakazał mu dalszego odwrotu i przysłał posiłki. 10 marca walkę przerwała śnieżyca, a dwa dni później temperatura spadła do minus 20 stopni. Rosjanie odbili Smolnik i Łupków, a 18 marca natarcie ostatecznie się załamało. Od 1 do 15 marca 2. Armia straciła 51 000 ludzi, w tym ponad 10 000 zaginionych, z których wielu prawdopodobnie zamarzło. Już 15 marca austro-węgierskie dowództwo uznało Przemyśl za stracony.",
+   "opisZrodla": "1) [M. Rauchensteiner, The First World War and the End of the Habsburg Monarchy 1914-1918, Böhlau, Wiedeń 2014, s. 304-307](https://archive.org/details/rauchensteiner-manfried-the-first-world-war-and-the-end-of-the-habsburg-monarchy-2014); 2) M. Klimecki, Gorlice 1915, Bellona (seria Historyczne Bitwy), Warszawa 2009, s. 56-57; 3) [A. A. Brusiłow, Moi wospominanija, Gosudarstwiennoje izdatielstwo, Moskwa-Leningrad 1929, s. 115-117](https://archive.org/details/moivospominanija90)",
+   "opisUwagi": "Lista podaje 14 marca; według Klimeckiego natarcie ostatecznie załamało się 18 marca. Klimecki pisze o przewadze 21 dywizji nad 12, a Brusiłow o trzykrotnej. Imienia gen. Dragomirowa otwarte źródła nie podają."
+  },
+  {
+   "id": "iw131-1-1d",
+   "typ": "ruch",
+   "nr": "131.1.1d",
+   "nazwa": "Rosjanie → przełęcze Łupkowska i Dukielska",
+   "data": "19 marca - 11 kwietnia 1915 r.",
+   "pkt": [
+    [
+     49.331,
+     22.286
+    ],
+    [
+     49.22,
+     22.08
+    ],
+    [
+     49.25,
+     22.03
+    ],
+    [
+     49.31,
+     21.93
+    ]
+   ],
+   "kolor": "#ff1744",
+   "rodzajRuchu": "wielkie-natarcie",
+   "grubosc": 7,
+   "panstwa": [
+    "Rosja"
+   ],
+   "opis": "Od 19 marca do 11 kwietnia 1915 r. (od 6 do 29 marca według kalendarza juliańskiego) rosyjskie 3. i 8. Armia nacierały przez przełęcze Łupkowską i Dukielską w stronę Niziny Węgierskiej. Szef sztabu rosyjskiego Naczelnego Dowództwa gen. Januszkiewicz ogłosił w tym dniu, że główne zadanie przejmuje front karpacki, a kierunkiem ma być Budapeszt. Atakiem kierował gen. Nikołaj Iwanow, armiami dowodzili gen. Radko Dimitriew i gen. Aleksiej Brusiłow. Po upadku Przemyśla każda z nich dostała jeden korpus zwolniony spod twierdzy. Ósma Armia posunęła się znad Baligrodu przez Smolnik i Łupków około 20 km, a na zachód od niej front przesunął się tylko o 5-8 km. Austro-węgierska 3. Armia rozwiązała praski 28. pułk piechoty, z którego do Rosjan przeszło około 1800 żołnierzy. Na ratunek przybył niemiecki Korpus Beskidzki gen. von der Marwitza z trzema dywizjami. W bitwie wielkanocnej od 1 do 5 kwietnia zatrzymał on Rosjan w dolinie Laborca, między Łupkowem a Konieczną. Do połowy miesiąca Rosjanie opanowali główny grzbiet Beskidów, ale brakowało im pocisków i 11 kwietnia Iwanow wstrzymał obie armie. Zostały one głęboko w górach, co zagroziło ich tyłom, gdy przeciwnik uderzył pod Gorlicami.",
+   "opisZrodla": "1) [A. M. Zajonczkowski, Mirowaja wojna 1914-1918, Gosudarstwiennoje wojennoje izdatielstwo, Moskwa 1931, s. 181-183](https://archive.org/details/19141918_202004); 2) M. Klimecki, Gorlice 1915, Bellona (seria Historyczne Bitwy), Warszawa 2009, s. 57-58; 3) [J. N. Daniłow, Rossija w mirowoj wojnie 1914-1915 gg., Słowo, Berlin 1924, s. 312-317](https://archive.org/details/danilovjunrossijavmirovojvojne19141950); 4) [M. Rauchensteiner, The First World War and the End of the Habsburg Monarchy 1914-1918, Böhlau, Wiedeń 2014, s. 306](https://archive.org/details/rauchensteiner-manfried-the-first-world-war-and-the-end-of-the-habsburg-monarchy-2014)",
+   "opisUwagi": "Lista podaje 12 kwietnia, ale rozkaz przejścia do obrony Zajonczkowski datuje na 11 kwietnia. Imion gen. Januszkiewicza i gen. von der Marwitza otwarte źródła nie podają."
+  },
+  {
+   "id": "iw131-1-2",
+   "typ": "znacznik",
+   "nr": "131.1.2",
+   "nazwa": "Niemiecki atak gazowy pod Bolimowem",
+   "data": "31 stycznia 1915 r.",
+   "lat": 52.0767,
+   "lng": 20.1635,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "31 stycznia 1915 r. (18 stycznia według kalendarza juliańskiego) niemiecka 9. Armia użyła pod Bolimowem nad Rawką dużej liczby pocisków z gazem drażniącym. Dowództwo niemieckie szykowało wtedy uderzenie w Prusach Wschodnich i chciało przekonać Rosjan, że nadal zamierza iść na Warszawę. Armią dowodził gen. August von Mackensen, który dostał 18 000 pocisków gazowych. Folwarku i gorzelni w Woli Szydłowieckiej bronił korpus gen. Wasilija Hurki z rosyjskiej 2. Armii. Hurko twierdził, że mniejszą próbę z takimi pociskami Niemcy podjęli na jego odcinku już w końcu grudnia. Całodniowy ostrzał nie przyniósł spodziewanego skutku, bo mróz osłabił działanie gazu, z czego Niemcy, jak przyznał gen. Erich Ludendorff, nie zdawali sobie sprawy. Rosjanie nie mieli masek, a w okopach stały tylko naczynia z amoniakiem. Według Alfreda Knoksa siedem niemieckich dywizji z 400 działami atakowało na odcinku około 10 km i zdobyło folwark oraz nieco terenu. Rosyjskie kontrataki prowadzone od 3 lutego kosztowały około 40 000 ludzi, a Niemcy, którzy wzięli kilka tysięcy jeńców, także ponieśli duże straty. Był to pierwszy masowy ostrzał gazowy na froncie wschodnim, a sam gaz nie zmienił wyniku walk.",
+   "opisZrodla": "1) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson & Co., Londyn 1919, s. 120-121](https://archive.org/details/mywarmemories19101lude); 2) [A. Knox, With the Russian Army 1914-1917, t. 1, Hutchinson & Co., Londyn 1921, s. 237](https://archive.org/details/withrussianarmy101knoxuoft); 3) [B. Gourko, War and Revolution in Russia 1914-1917, Macmillan, Nowy Jork 1919, s. 106-112](https://archive.org/details/warrevolutioninr00gurk); 4) [J. N. Daniłow, Rossija w mirowoj wojnie 1914-1915 gg., Słowo, Berlin 1924, s. 291-292](https://archive.org/details/danilovjunrossijavmirovojvojne19141950)",
+   "opisUwagi": "Knox pisze, że Rosjanie odzyskali cały utracony teren, a Hurko, że folwark został w rękach niemieckich. Liczba 40 000 to szacunek Knoksa dla strat rosyjskich w całej bitwie, głównie od ognia artylerii i broni maszynowej."
+  },
+  {
+   "id": "iw131-1-3",
+   "typ": "znacznik",
+   "nr": "131.1.3",
+   "nazwa": "Druga bitwa nad jeziorami mazurskimi",
+   "data": "7-22 lutego 1915 r.",
+   "lat": 53.83,
+   "lng": 22.36,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy",
+    "Rosja"
+   ],
+   "opis": "Od 7 do 22 lutego 1915 r. (od 25 stycznia do 9 lutego według kalendarza juliańskiego) niemieckie 8. i 10. Armia pobiły rosyjską 10. Armię w drugiej bitwie nad jeziorami mazurskimi. Rosjanie stali od jesieni w Prusach Wschodnich na linii długiej na 170 km i nie mieli odwodów. Niemiecki naczelny dowódca na wschodzie feldmarsz. Paul von Hindenburg skierował przeciw nim cztery nowe korpusy, by zamknąć kleszcze pod Augustowem. Od południa atakowała 8. Armia gen. Ottona von Belowa, od północy 10. Armia gen. Hermanna von Eichhorna, a broniły się cztery korpusy gen. Siwersa. 8 lutego Niemcy zajęli Jańsbork (dziś Pisz), a w śnieżycy zaprzęgali do dział po dziesięć i dwanaście koni. Rosyjski III Korpus szybko odszedł ku Kownu i Olicie, odsłaniając całe prawe skrzydło. III Korpus Syberyjski utrzymał Ełk do 14 lutego, dzięki czemu większość wojsk wycofała się za Biebrzę. XX Korpus został okrążony w Puszczy Augustowskiej i skapitulował. Niemcy ogłosili wzięcie 110 000 jeńców i 300 dział, a Stanisław Czerep uważa te dane za bardzo zawyżone. Rosjanie po raz ostatni stracili Prusy Wschodnie, lecz szersze okrążenie się nie udało i na początku marca Niemcy cofnęli się pod Augustów i Suwałki.",
+   "opisZrodla": "1) [S. Czerep, Końcowy etap operacji mazursko-augustowskiej - bitwa zimowa w Puszczy Augustowskiej, 14-21 lutego 1915 roku, „Studia Podlaskie” t. 18, Uniwersytet w Białymstoku 2009/2010, s. 131-146](https://repozytorium.uwb.edu.pl/jspui/bitstream/11320/707/1/Studia_Podlaskie_18_Czerep.pdf); 2) [A. M. Zajonczkowski, Mirowaja wojna 1914-1918, Gosudarstwiennoje wojennoje izdatielstwo, Moskwa 1931, s. 176-181](https://archive.org/details/19141918_202004); 3) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson & Co., Londyn 1919, s. 119-128](https://archive.org/details/mywarmemories19101lude); 4) [A. Knox, With the Russian Army 1914-1917, t. 1, Hutchinson & Co., Londyn 1921, s. 238-241](https://archive.org/details/withrussianarmy101knoxuoft); 5) M. Klimecki, Gorlice 1915, Bellona (seria Historyczne Bitwy), Warszawa 2009, s. 58-59",
+   "opisUwagi": "Koniec bitwy źródła podają różnie: 21 lutego (Czerep, Zajonczkowski), 22 lutego (Knox) lub 25 lutego (Niemieckie Muzeum Historyczne). Klimecki ocenia straty rosyjskie na około 100 000 ludzi i 225 dział, a pełnego imienia gen. Siwersa otwarte źródła nie podają."
+  },
+  {
+   "id": "iw131-1-3a",
+   "typ": "znacznik",
+   "nr": "131.1.3a",
+   "nazwa": "Zagłada rosyjskiego XX Korpusu w Puszczy Augustowskiej",
+   "data": "10-21 lutego 1915 r.",
+   "lat": 53.79,
+   "lng": 23.52,
+   "symbol": "okrazenie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Od 10 do 21 lutego 1915 r. (od 28 stycznia do 8 lutego według kalendarza juliańskiego) Niemcy odcięli i rozbili w Puszczy Augustowskiej rosyjski XX Korpus. Gdy sąsiedni III Korpus uciekł ku Niemnowi, dywizje gen. Bułhakowa szły z Prus Wschodnich na Suwałki bez osłony od północy. Bułhakow miał pułki z 27., 28., 29. i 53. Dywizji Piechoty, lecz część batalionów oddano wcześniej innym korpusom. Od północy zachodził mu drogę niemiecki XXI Korpus gen. Fritza von Belowa, który 13 lutego zajął Sejny i zabrał rosyjskie tabory. 16 lutego Rosjanie pobili pod Macharcami część niemieckiej 42. Dywizji, ale nie wykorzystali tej przewagi. Odwilż zamieniła leśne drogi w błoto, a 19 lutego nie powiódł się atak na pozycje zagradzające drogę do Grodna. W nocy na 21 lutego przemknęło do twierdzy tylko kilkuset ludzi, a wyjście z Grodna na pomoc zostało odparte. Resztki korpusu, bez żywności i niemal bez nabojów, uległy po południu 21 lutego koło młyna pod Wołkuszem. Stanisław Czerep szacuje liczbę jeńców na 20 000 - 22 000, a niemieckie opracowanie z 1918 r. podało 30 000 jeńców i 200 dział. Opór korpusu związał Niemców na około 10 dni i pozwolił Rosjanom obsadzić linię Biebrzy i forty Grodna.",
+   "opisZrodla": "1) [S. Czerep, Końcowy etap operacji mazursko-augustowskiej - bitwa zimowa w Puszczy Augustowskiej, 14-21 lutego 1915 roku, „Studia Podlaskie” t. 18, Uniwersytet w Białymstoku 2009/2010, s. 136-144](https://repozytorium.uwb.edu.pl/jspui/bitstream/11320/707/1/Studia_Podlaskie_18_Czerep.pdf); 2) [M. P. Kamienskij, Gibiel XX korpusa 8/21 fiewrala 1915 goda, Gosudarstwiennoje izdatielstwo, Petersburg 1921, s. 160-181](https://archive.org/details/kamenskijmpgibelxxkorpusa821fevralja33); 3) [J. N. Daniłow, Rossija w mirowoj wojnie 1914-1915 gg., Słowo, Berlin 1924, s. 296-299](https://archive.org/details/danilovjunrossijavmirovojvojne19141950); 4) [A. M. Zajonczkowski, Mirowaja wojna 1914-1918, Gosudarstwiennoje wojennoje izdatielstwo, Moskwa 1931, s. 178-180](https://archive.org/details/19141918_202004); 5) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson & Co., Londyn 1919, s. 125-126](https://archive.org/details/mywarmemories19101lude)",
+   "opisUwagi": "Knox podaje kapitulację 22 lutego, pozostałe źródła 21 lutego. Imienia gen. Bułhakowa otwarte źródła nie podają."
+  },
+  {
+   "id": "iw131-1-4",
+   "typ": "znacznik",
+   "nr": "131.1.4",
+   "nazwa": "Austro-Węgry odzyskują Czerniowce",
+   "data": "17 lutego 1915 r.",
+   "lat": 48.2904,
+   "lng": 25.9324,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Austro-Węgry"
+   ],
+   "opis": "17 lutego 1915 r. (4 lutego według kalendarza juliańskiego) wojska Austro-Węgier odzyskały Czerniowce (dziś Czerniwci), stolicę Bukowiny. Rosjanie trzymali miasto od listopada 1914 r. i była to ich druga okupacja. Uderzenie miało odciągnąć ich siły od walk o Przemyśl i pokazać neutralnej Rumunii, że monarchia nadal włada tą częścią Karpat. Grupą prowadzącą natarcie dowodził gen. Karl von Pflanzer-Baltin. Drogę na Bukowinę otworzyły styczniowe walki pod Kirlibabą, w których brały udział Legiony Polskie. Po rosyjskiej stronie stał słaby XXX Korpus, a dowódca frontu gen. Nikołaj Iwanow zgodził się na jego odejście za Prut i opuszczenie Czerniowiec. 14 lutego Austriacy i Węgrzy zajęli Nadwórną, 16 lutego Kołomyję, a dzień później weszli do Czerniowiec. 20 lutego opanowali jeszcze Stanisławów (dziś Iwano-Frankiwsk), a Rosjanie cofnęli się na Dniestr. Iwanow przerzucił tam nową 9. Armię gen. Płatona Leczyckiego, liczącą osiem i pół dywizji piechoty i pięć kawalerii, która w marcu zepchnęła przeciwnika na południe. Bukowina została na razie w rękach Austro-Węgier, ale Przemyślowi to nie pomogło.",
+   "opisZrodla": "1) M. Klimecki, Gorlice 1915, Bellona (seria Historyczne Bitwy), Warszawa 2009, s. 56-61; 2) [M. Rauchensteiner, The First World War and the End of the Habsburg Monarchy 1914-1918, Böhlau, Wiedeń 2014, s. 304-305](https://archive.org/details/rauchensteiner-manfried-the-first-world-war-and-the-end-of-the-habsburg-monarchy-2014); 3) [A. Nieznamow, Stratiegiczeskij oczerk wojny 1914-1918 gg., cz. 3, Moskwa 1922, s. 50-53](https://archive.org/details/strategicheskijocherkvojny19141918ggm59); 4) [J. N. Daniłow, Rossija w mirowoj wojnie 1914-1915 gg., Słowo, Berlin 1924, s. 309-311](https://archive.org/details/danilovjunrossijavmirovojvojne19141950)",
+   "opisUwagi": "Klimecki podaje 17 lutego, a Rauchensteiner 18 lutego dla Kołomyi i Czerniowiec. Strat stron otwarte źródła nie podają."
+  },
+  {
+   "id": "iw131-1-5",
+   "typ": "znacznik",
+   "nr": "131.1.5",
+   "nazwa": "Bitwa o Przasnysz",
+   "data": "22-27 lutego 1915 r.",
+   "lat": 53.0191,
+   "lng": 20.8803,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy",
+    "Rosja"
+   ],
+   "opis": "Od 22 do 27 lutego 1915 r. (od 9 do 14 lutego według kalendarza juliańskiego) wojska niemieckie i rosyjskie walczyły o Przasnysz na północnym Mazowszu. Niemcy chcieli wykorzystać zwycięstwo na Mazurach, dojść do Narwi i osłonić atak na Osowiec. Uderzała grupa gen. Maxa von Gallwitza, a miasto miał zdobyć I Korpus Rezerwowy gen. von Morgena. Przasnysza broniła rosyjska 63. Dywizja Piechoty z 1. Armii gen. Litwinowa. Niemcy obeszli ją od wschodu, 23 lutego przecięli szosę do Makowa, a następnego dnia zdobyli miasto szturmem. Rosjanie ściągnęli wtedy nad Orzyc I i II Korpus Syberyjski oraz część 12. Armii gen. Pawła Plehwego. Morgen, zaatakowany z kilku stron, wymknął się na północ i 27 lutego oddał Przasnysz z ciężkimi stratami. Niemieckie dowództwo nie wiedziało o nadejściu Sybiraków, bo brakowało mu samolotów, a patrole konne nie mogły się przedrzeć. Zajonczkowski pisze o blisko 10 000 niemieckich jeńców, ale Alfred Knox widział w Przasnyszu tylko grupę 3600, a Niemcy wywieźli ze sobą sześć rosyjskich batalionów. 2 marca trzy rosyjskie armie przeszły do natarcia, a pod koniec miesiąca front zastygł w pobliżu granicy.",
+   "opisZrodla": "1) [A. Knox, With the Russian Army 1914-1917, t. 1, Hutchinson & Co., Londyn 1921, s. 258-259](https://archive.org/details/withrussianarmy101knoxuoft); 2) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson & Co., Londyn 1919, s. 130-132](https://archive.org/details/mywarmemories19101lude); 3) [A. M. Zajonczkowski, Mirowaja wojna 1914-1918, Gosudarstwiennoje wojennoje izdatielstwo, Moskwa 1931, s. 180-181](https://archive.org/details/19141918_202004); 4) [J. N. Daniłow, Rossija w mirowoj wojnie 1914-1915 gg., Słowo, Berlin 1924, s. 300-301](https://archive.org/details/danilovjunrossijavmirovojvojne19141950); 5) M. Klimecki, Gorlice 1915, Bellona (seria Historyczne Bitwy), Warszawa 2009, s. 59",
+   "opisUwagi": "Lista podaje 20-28 lutego; według Ludendorffa i Knoxa natarcie zaczęło się 22 lutego, a miasto oddano 27 lutego. Imion gen. von Morgena i gen. Litwinowa otwarte źródła nie podają."
+  },
+  {
+   "id": "iw131-1-6",
+   "typ": "znacznik",
+   "nr": "131.1.6",
+   "nazwa": "Ostrzał twierdzy Osowiec",
+   "data": "22 lutego - 7 marca 1915 r.",
+   "lat": 53.476,
+   "lng": 22.653,
+   "symbol": "oblezenie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Od 22 lutego do 7 marca 1915 r. (od 9 do 22 lutego według kalendarza juliańskiego) Niemcy oblegali i ostrzeliwali rosyjską twierdzę Osowiec nad Biebrzą. Osowiec strzegł jedynej przeprawy przez bagna na drodze z Ełku do Białegostoku. Atak prowadziła 11. Dywizja Landwehry, którą wsparło około 66 ciężkich dział, w tym moździerze kalibru 42 cm. Załogą dowodził gen. Nikołaj Brzozowski, a 12. Armia prosiła go początkowo o wytrwanie przez 48 godzin. W nocy na 22 lutego Rosjanie oddali pozycje przed twierdzą i weszli za jej wały. Główne bombardowanie trwało od 25 lutego do 3 marca, a Niemcy strzelali tylko w dzień, więc nocami załoga naprawiała szkody. 28 lutego dwa działa morskie sprowadzone z Kronsztadu trafiły dwa największe moździerze. Betonowe schrony wytrzymały, ale spłonęło 37 drewnianych budynków i przepadło 12 ciężkich dział. Rosjanie naliczyli około 30 000 lejów, a niektóre dane mówią o 200 000 wystrzelonych pocisków. W połowie marca Biebrza wylała i szturm stał się niemożliwy, dlatego Niemcy wrócili tu dopiero latem.",
+   "opisZrodla": "1) [S. A. Chmielkow, Bor’ba za Osowiec, Wojenizdat, Moskwa 1939, s. 42-74](https://archive.org/details/hmelkovsaborbazaosovets1915gm80); 2) [S. Czerep, Końcowy etap operacji mazursko-augustowskiej - bitwa zimowa w Puszczy Augustowskiej, 14-21 lutego 1915 roku, „Studia Podlaskie” t. 18, Uniwersytet w Białymstoku 2009/2010, s. 141-143](https://repozytorium.uwb.edu.pl/jspui/bitstream/11320/707/1/Studia_Podlaskie_18_Czerep.pdf); 3) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson & Co., Londyn 1919, s. 126-127](https://archive.org/details/mywarmemories19101lude); 4) [Nikolai Brzhozovsky, Uniwersytet Państwowy w Połocku](https://www.psu.by/en/glorious-chronicle/graduates-of-the-cadet-corps/nikolai-brzhozovsky); 5) [A. M. Zajonczkowski, Mirowaja wojna 1914-1918, Gosudarstwiennoje wojennoje izdatielstwo, Moskwa 1931, s. 179](https://archive.org/details/19141918_202004)",
+   "opisUwagi": "Czerep liczy tę fazę od 17 lutego do 3 marca, a Chmielkow podaje całkowity koniec ostrzału na 7 marca. Zajonczkowski uważał bombardowanie za mało skuteczne, a Knox przytacza opinię, że komendant wyolbrzymiał zagrożenie."
+  },
+  {
+   "id": "iw131-1-7",
+   "typ": "znacznik",
+   "nr": "131.1.7",
+   "nazwa": "Rosjanie w Kłajpedzie",
+   "data": "17-21 marca 1915 r.",
+   "lat": 55.7068,
+   "lng": 21.1391,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Rosja"
+   ],
+   "opis": "Od 17 do 21 marca 1915 r. (od 4 do 8 marca według kalendarza juliańskiego) wojska rosyjskie wdarły się do Prus Wschodnich i na krótko zajęły Kłajpedę. Miasto leżało z dala od głównego frontu i strzegły go tylko oddziały pospolitego ruszenia. Wyprawą dowodził gen. mjr Aleksiej Potapow, który miał siedem batalionów, piechotę morską i osiem starych dział. Niemcom przewodził gen. mjr Günther von Esebeck, a w samej Kłajpedzie było około 800 ludzi. Wieczorem 18 marca Rosjanie przełamali obronę i weszli do miasta. Dzień później aresztowali burmistrza i trzech urzędników i zażądali 5000 rubli, a żołnierze rabowali sklepy i mieszkania. Rosyjski komunikat tłumaczył zniszczenia tym, że z domów strzelali cywile. 21 marca nadeszły niemieckie posiłki i odbiły miasto, tracąc według własnych danych około 20 ludzi wobec 200 po stronie rosyjskiej. Wycofujące się oddziały zabrały około 3000 cywilów, z których większość Niemcy odzyskali następnego dnia. Alfred Knox, brytyjski oficer przy armii rosyjskiej, uznał wyprawę za bezcelową, a gen. Erich Ludendorff zaczął wkrótce szykować marsz na Żmudź.",
+   "opisZrodla": "1) [M. Pečiulis, Pirmojo pasaulinio karo veiksmai Vakarų Lietuvoje - Vokietijos ir Rusijos pasienyje - 1915 m. pradžioje, „Karo archyvas”, Wilno, s. 66-76](https://journals.lka.lt/journal/ka/article/806/file/pdf); 2) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson & Co., Londyn 1919, s. 133-134](https://archive.org/details/mywarmemories19101lude); 3) [A. Knox, With the Russian Army 1914-1917, t. 1, Hutchinson & Co., Londyn 1921, s. 290-291](https://archive.org/details/withrussianarmy101knoxuoft); 4) [J. S. Corum, The German Campaign in Kurland 1915, University of Salford, s. 4](https://salford-repository.worktribe.com/OutputFile/1489883); 5) [J. N. Daniłow, Rossija w mirowoj wojnie 1914-1915 gg., Słowo, Berlin 1924, s. 301](https://archive.org/details/danilovjunrossijavmirovojvojne19141950)",
+   "opisUwagi": "Lista podaje 18-21 marca; według Pečiulisa natarcie ruszyło 17 marca, a miasto padło 18 marca wieczorem. Siły rosyjskie oceniano od 4000 do 11 000 ludzi."
+  },
+  {
+   "id": "iw131-1-8",
+   "typ": "znacznik",
+   "nr": "131.1.8",
+   "nazwa": "Kapitulacja Przemyśla",
+   "data": "22 marca 1915 r.",
+   "lat": 49.785,
+   "lng": 22.7673,
+   "symbol": "kapitulacja",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Austro-Węgry",
+    "Rosja"
+   ],
+   "opis": "22 marca 1915 r. (9 marca według kalendarza juliańskiego) austro-węgierska załoga Przemyśla poddała się Rosjanom po ponad czterech miesiącach drugiego oblężenia. Zimowe ofensywy w Karpatach nie dotarły do twierdzy, a 15 marca naczelne dowództwo przestało liczyć na jej uratowanie. Komendant gen. Hermann Kusmanek ustalił dzień kapitulacji tak, by żołnierze dostali jeszcze żywność na dwa dni niewoli. Rosyjską 11. Armią, która otaczała miasto, dowodził gen. Andriej Seliwanow. O piątej rano zaczęto niszczyć działa, a pół godziny później wysadzono forty. Żołnierze łamali karabiny, wrzucali naboje do Sanu i zabijali konie, by nie dostały się Rosjanom. O siódmej Kusmanek zawiadomił dowództwo, że oddał twierdzę bez rokowań. Do niewoli poszło dziewięciu generałów i około 120 000 ludzi, choć „Encyclopaedia Britannica” podała 107 000, w tym 28 000 chorych. Rosjanie przejęli też ponad 900 dział, których część załoga zdążyła wcześniej zniszczyć. Wzmocnili swoje armie w Karpatach dwoma korpusami spod twierdzy, lecz utrzymali Przemyśl tylko do początku czerwca.",
+   "opisZrodla": "1) [M. Rauchensteiner, The First World War and the End of the Habsburg Monarchy 1914-1918, Böhlau, Wiedeń 2014, s. 306-308](https://archive.org/details/rauchensteiner-manfried-the-first-world-war-and-the-end-of-the-habsburg-monarchy-2014); 2) M. Klimecki, Gorlice 1915, Bellona (seria Historyczne Bitwy), Warszawa 2009, s. 57-58; 3) [A. M. Zajonczkowski, Mirowaja wojna 1914-1918, Gosudarstwiennoje wojennoje izdatielstwo, Moskwa 1931, s. 182-183](https://archive.org/details/19141918_202004); 4) [J. N. Daniłow, Rossija w mirowoj wojnie 1914-1915 gg., Słowo, Berlin 1924, s. 312-313](https://archive.org/details/danilovjunrossijavmirovojvojne19141950); 5) [E. J., Sieges of Przemysl, w: Encyclopaedia Britannica, suplement z 1922](https://www.studylight.org/encyclopedias/bri/s/sieges-of-przemysl.html)",
+   "opisUwagi": "Liczba jeńców waha się od około 107 000 (Britannica) przez 117 000 (Klimecki) do 120 000 (Zajonczkowski, Rauchensteiner)."
+  },
+  {
+   "id": "iw131-1-8a",
+   "typ": "znacznik",
+   "nr": "131.1.8a",
+   "nazwa": "Nieudana próba przebicia się garnizonu",
+   "data": "19 marca 1915 r.",
+   "lat": 49.8,
+   "lng": 22.93,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Austro-Węgry"
+   ],
+   "opis": "19 marca 1915 r. (6 marca według kalendarza juliańskiego) załoga Przemyśla bez powodzenia próbowała przebić się na wschód przez rosyjski pierścień. Austro-węgierskie Naczelne Dowództwo uznało, że honor twierdzy wymaga takiej próby, choć nie wierzyło w sukces. Dowództwo radziło iść na południowy wschód, ale komendant gen. Hermann Kusmanek wybrał kierunek na Mościska i Gródek (dziś Horodok). Liczył na zdobycie rosyjskich magazynów żywności i zniszczenie mostów oraz linii kolejowych na zapleczu. Główne uderzenie miała wykonać 23. Dywizja Piechoty Honwedów, a na Medykę szły oddziały obrony krajowej i pospolitego ruszenia. Niedożywieni żołnierze przez siedem godzin brnęli w śnieżycy do linii fortów, a o kierunku ataku dowiedzieli się dopiero przy wyjściu. Rosjanie z 11. Armii gen. Andrieja Seliwanowa znali zamiar i czekali w okopach. Natarcie załamało się przed ich pierwszą linią, a kontratak 58. Dywizji Rezerwowej uderzył w skrzydło honwedów. Z około 8500 żołnierzy tej dywizji wróciło 2662, w tym wielu rannych. Po kilku godzinach walkę przerwano, a trzy dni później twierdza skapitulowała.",
+   "opisZrodla": "1) M. Klimecki, Gorlice 1915, Bellona (seria Historyczne Bitwy), Warszawa 2009, s. 57-58; 2) [M. Rauchensteiner, The First World War and the End of the Habsburg Monarchy 1914-1918, Böhlau, Wiedeń 2014, s. 307-308](https://archive.org/details/rauchensteiner-manfried-the-first-world-war-and-the-end-of-the-habsburg-monarchy-2014); 3) [E. J., Sieges of Przemysl, w: Encyclopaedia Britannica, suplement z 1922](https://www.studylight.org/encyclopedias/bri/s/sieges-of-przemysl.html); 4) [A. M. Zajonczkowski, Mirowaja wojna 1914-1918, Gosudarstwiennoje wojennoje izdatielstwo, Moskwa 1931, s. 182](https://archive.org/details/19141918_202004)"
+  },
+  {
+   "id": "iw131-2-1",
+   "typ": "ruch",
+   "nr": "131.2.1",
+   "nazwa": "Niemcy → Żmudź i Lipawa",
+   "data": "27 kwietnia - 7 maja 1915 r.",
+   "pkt": [
+    [
+     55.076,
+     22.764
+    ],
+    [
+     55.38,
+     23.124
+    ],
+    [
+     55.63,
+     22.935
+    ],
+    [
+     55.933,
+     23.317
+    ],
+    [
+     56.505,
+     21.011
+    ]
+   ],
+   "kolor": "#ffd600",
+   "rodzajRuchu": "natarcie",
+   "grubosc": 5,
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Od 27 kwietnia do 7 maja 1915 r. (od 14 do 24 kwietnia według kalendarza juliańskiego) wojska niemieckie wkroczyły na Żmudź, dotarły do Szawli i zajęły Lipawę. Marsz miał odwrócić uwagę Rosjan od przygotowywanego przełamania pod Gorlicami. Zgrupowaniem dowodził gen. Otto von Lauenstein, który miał trzy dywizje kawalerii i trzy rezerwowe dywizje piechoty. Ruszył w trzech kolumnach: przez Jurbork, drogą z Taurogów i spod Kłajpedy. Prawe skrzydło już pierwszego dnia doszło do Rosień, a w dwa dni przebyto 75 km. 30 kwietnia Niemcy weszli do płonących Szawli, a 3 maja jedna dywizja kawalerii stanęła pod Mitawą. Słabe rosyjskie oddziały osłonowe cofały się ku Mitawie i Bowskowi, dlatego gen. Michaił Aleksiejew zaczął przerzucać na północ posiłki. Szawle Niemcy musieli wkrótce oddać i zatrzymali się na Dubissie i Windawie. 7 maja wieczorem brygada kawalerii, piechota i torpedowce opanowały Lipawę, gdzie poddało się 1500 ludzi, a Rosjanie wcześniej uszkodzili działa i radiostację. Front wydłużył się aż do Bałtyku i Aleksiejew musiał wysłać tam siedem dywizji piechoty, których brakło mu na innych odcinkach.",
+   "opisZrodla": "1) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson & Co., Londyn 1919, s. 140-143](https://archive.org/details/mywarmemories19101lude); 2) [J. N. Daniłow, Rossija w mirowoj wojnie 1914-1915 gg., Słowo, Berlin 1924, s. 342-343](https://archive.org/details/danilovjunrossijavmirovojvojne19141950); 3) [Stratiegiczeskij oczerk wojny 1914-1918 gg., cz. 4, Wysszyj wojennyj riedakcyonnyj sowiet, Moskwa 1922, s. 24-30](https://archive.org/details/strategicheskijocherkvojny19141918ggc29); 4) [A. M. Zajonczkowski, Mirowaja wojna 1914-1918, Gosudarstwiennoje wojennoje izdatielstwo, Moskwa 1931, s. 207](https://archive.org/details/19141918_202004); 5) [E. von Falkenhayn, General Headquarters 1914-1916 and its Critical Decisions, Hutchinson & Co., Londyn 1919, s. 84-85](https://archive.org/details/generalheadquart00falk); 6) [J. S. Corum, The German Campaign in Kurland 1915, University of Salford](https://salford-repository.worktribe.com/OutputFile/1489883)",
+   "opisUwagi": "Ludendorff i Daniłow podają zajęcie Lipawy 7 maja, a rosyjski „Stratiegiczeskij oczerk” 8 maja."
+  },
+  {
+   "id": "iw131-2-2",
+   "typ": "znacznik",
+   "nr": "131.2.2",
+   "nazwa": "Bitwa o górę Makówkę",
+   "data": "29 kwietnia - 4 maja 1915 r.",
+   "lat": 48.87,
+   "lng": 23.37,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Austro-Węgry",
+    "Rosja"
+   ],
+   "opis": "Od 29 kwietnia do 4 maja 1915 r. (od 16 do 21 kwietnia według kalendarza juliańskiego) wojska austro-węgierskie i rosyjskie walczyły o górę Makówkę (958 m) w Karpatach Wschodnich. Szczyt leżał niedaleko Sławska, a linia frontu dzieliła go na dwie części. Rosjanie z 11. Armii chcieli stąd wyjść na skrzydło niemieckiej Armii Południowej, która pod koniec kwietnia zdobyła sąsiedni Ostry. Góry broniła 55. Dywizja Piechoty gen. Fleischmanna, a w niej siedem sotni Legionu Ukraińskich Strzelców Siczowych. W nocy na 29 kwietnia Rosjanie zajęli dużą część wzniesienia, lecz rano kontratak strzelców zmusił ich do odwrotu. Następnego dnia odparto kolejny szturm i wzięto 173 jeńców. 1 maja Rosjanie wdarli się do okopów i zabrali kilkuset jeńców, po czym ogień ciężkiej artylerii pomógł obrońcom odzyskać stanowiska. Rosyjskie dowództwo zameldowało z kolei o wzięciu 2 maja 40 oficerów i 2000 żołnierzy, a 4 maja szczyt przeszedł w ręce Rosjan. Legion stracił 42 zabitych, 76 rannych i około 35 zaginionych lub wziętych do niewoli. Zdobywcy opuścili górę po kilkunastu dniach z powodu klęski pod Gorlicami, a bitwa stała się ważną częścią tradycji ukraińskich strzelców.",
+   "opisZrodla": "1) [M. B. Kozubel, Bitwa o Makiwkę w 1915 roku i jej rola w budowaniu legendy Ukraińskich Strzelców Siczowych, Histmag.org 2012](https://histmag.org/Bitwa-o-Makiwke-w-1915-roku-i-jej-rola-w-budowaniu-legendy-Ukrainskich-Strzelcow-Siczowych-6637); 2) [M. R. Łytwyn, Makiwka, w: Encykłopedija Suczasnoji Ukrajiny, Narodowa Akademia Nauk Ukrainy, Kijów 2017](https://esu.com.ua/pdf/file/60736.pdf); 3) [F. von Friedeburg, Karpathen- und Dniester-Schlacht 1915, Gerhard Stalling, Oldenburg-Berlin 1924, s. 76](https://archive.org/details/pbc.gda.pl.Karpathen_und_Dniester_Friedeburg_F); 4) [Stratiegiczeskij oczerk wojny 1914-1918 gg., cz. 4, Wysszyj wojennyj riedakcyonnyj sowiet, Moskwa 1922, s. 38](https://archive.org/details/strategicheskijocherkvojny19141918ggc29)",
+   "opisUwagi": "„Encykłopedija Suczasnoji Ukrajiny” kończy bitwę na 2 maja, a Kozubel opisuje walki także 4 maja. Źródła różnie podają skład wojsk rosyjskich, dlatego opis wymienia tylko armię."
+  },
+  {
+   "id": "iw131-2-3",
+   "typ": "znacznik",
+   "nr": "131.2.3",
+   "nazwa": "Operacja gorlicka",
+   "data": "2 maja - 22 czerwca 1915 r.",
+   "lat": 49.6556,
+   "lng": 21.1604,
+   "symbol": "ofensywa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy",
+    "Austro-Węgry"
+   ],
+   "opis": "Od 2 maja do 22 czerwca 1915 r. (od 19 kwietnia do 9 czerwca według kalendarza juliańskiego) wojska niemieckie i austro-węgierskie w operacji gorlickiej wyparły Rosjan z większości Galicji. Wiosną monarchia habsburska była wyczerpana walkami w Karpatach, a Rosjanie grozili wejściem na Węgry. 13-14 kwietnia szefowie sztabów Erich von Falkenhayn i Franz Conrad von Hötzendorf uzgodnili uderzenie między Karpatami a Wisłą. Główną rolę dostała 11. Armia gen. Augusta von Mackensena, któremu podporządkowano też austro-węgierską 4. Armię arcyksięcia Józefa Ferdynanda. Atak spadł na 3. Armię gen. Radka Dimitriewa z Frontu Południowo-Zachodniego gen. Nikołaja Iwanowa. Natarcie szło etapami, z postojami na podciągnięcie artylerii i odbudowę kolei. Rosjanie próbowali utrzymać kolejno Wisłokę, San i pozycje pod Gródkiem (dziś Horodok), ale posiłki rzucali do walki częściami. Andriej Zajonczkowski winił za klęskę przede wszystkim błędy dowództwa, a obok nich wymieniano brak pocisków, karabinów i wyszkolonych uzupełnień. Podał on rosyjskie straty na 500 000 jeńców i 344 działa, a Falkenhayn pisał o ponad pół milionie ludzi. Zwycięstwo oddaliło groźbę od Węgier, pozwoliło wysłać wojska na front włoski i otworzyło drogę do ofensywy na Królestwo Polskie.",
+   "opisZrodla": "1) M. Klimecki, Gorlice 1915, Bellona (seria Historyczne Bitwy), Warszawa 2009, s. 70-112; 2) [A. M. Zajonczkowski, Mirowaja wojna 1914-1918, Gosudarstwiennoje wojennoje izdatielstwo, Moskwa 1931, s. 200-207](https://archive.org/details/19141918_202004); 3) [E. von Falkenhayn, General Headquarters 1914-1916 and its Critical Decisions, Hutchinson & Co., Londyn 1919, s. 80-104](https://archive.org/details/generalheadquart00falk); 4) [M. Rauchensteiner, The First World War and the End of the Habsburg Monarchy 1914-1918, Böhlau, Wiedeń 2014, s. 311-316](https://archive.org/details/rauchensteiner-manfried-the-first-world-war-and-the-end-of-the-habsburg-monarchy-2014); 5) [J. N. Daniłow, Rossija w mirowoj wojnie 1914-1915 gg., Słowo, Berlin 1924, s. 330-350](https://archive.org/details/danilovjunrossijavmirovojvojne19141950)",
+   "opisUwagi": "Falkenhayn i Conrad przypisywali sobie pomysł operacji."
+  },
+  {
+   "id": "iw131-2-3a",
+   "typ": "znacznik",
+   "nr": "131.2.3a",
+   "nazwa": "Przełamanie pod Gorlicami i Tarnowem",
+   "data": "2-5 maja 1915 r.",
+   "lat": 49.6556,
+   "lng": 21.1604,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy",
+    "Austro-Węgry"
+   ],
+   "opis": "Od 2 do 5 maja 1915 r. (od 19 do 22 kwietnia według kalendarza juliańskiego) niemiecka 11. Armia i austro-węgierska 4. Armia przełamały rosyjski front pod Gorlicami. Na odcinku szerokości 35 km gen. August von Mackensen zebrał dziesięć dywizji przeciw pięciu i około 570 dział przeciw 130. Rosyjska 3. Armia gen. Radka Dimitriewa miała na większości odcinka tylko jedną gotową linię okopów. Jej sztab ostrzegał o ataku, a dzień wcześniej potwierdził go zbieg, lecz dowództwo frontu uspokajało, że zagrożenia nie ma. 2 maja o szóstej rano zaczął się ostrzał, a o dziesiątej ruszyła piechota. 12. Dywizja z Krakowa, złożona w dużej części z Polaków, zdobyła koło południa wzgórze Pustki. Około piętnastej korpus gen. Hermanna von François zajął zburzone Gorlice, w których zostało około 1300 mieszkańców, a wieczorem Bawarczycy opanowali Zamczysko. Pierwszego dnia wzięto 17 000 jeńców, ale jedna z niemieckich dywizji straciła ponad 2000 ludzi. 4 maja załamał się kontratak III Korpusu Kaukaskiego i padł Biecz, a następnego dnia czołówki doszły do Wisłoki. Rosyjskie linie obronne pękły, a wojskom stojącym jeszcze w Karpatach groziło odcięcie.",
+   "opisZrodla": "1) M. Klimecki, Gorlice 1915, Bellona (seria Historyczne Bitwy), Warszawa 2009, s. 85-107; 2) [A. M. Zajonczkowski, Mirowaja wojna 1914-1918, Gosudarstwiennoje wojennoje izdatielstwo, Moskwa 1931, s. 201-203](https://archive.org/details/19141918_202004); 3) [Stratiegiczeskij oczerk wojny 1914-1918 gg., cz. 4, Wysszyj wojennyj riedakcyonnyj sowiet, Moskwa 1922, s. 23-24](https://archive.org/details/strategicheskijocherkvojny19141918ggc29); 4) [L. von Rothkirch, Gorlice-Tarnow, Gerhard Stalling, Oldenburg 1918, s. 38-61](https://archive.org/details/bub_gb_u3V9AAAAMAAJ); 5) [A. Knox, With the Russian Army 1914-1917, t. 1, Hutchinson & Co., Londyn 1921, s. 282-283](https://archive.org/details/withrussianarmy101knoxuoft)",
+   "opisUwagi": "Klimecki podaje dla 11. Armii 606 dział, a dla całego zgrupowania 1045; Zajonczkowski liczy 143 baterie (572 działa) na odcinku przełamania. Rosyjski sztab mówił o ponad 1500 działach."
+  },
+  {
+   "id": "iw131-2-3c",
+   "typ": "ruch",
+   "nr": "131.2.3c",
+   "nazwa": "Rosyjska 3. Armia → odwrót za San",
+   "data": "5-14 maja 1915 r.",
+   "pkt": [
+    [
+     49.745,
+     21.473
+    ],
+    [
+     49.689,
+     21.771
+    ],
+    [
+     50.041,
+     21.999
+    ],
+    [
+     50.178,
+     22.61
+    ],
+    [
+     49.947,
+     22.824
+    ]
+   ],
+   "kolor": "#ff1744",
+   "rodzajRuchu": "odwrot-walczacy",
+   "grubosc": 4,
+   "panstwa": [
+    "Rosja"
+   ],
+   "opis": "Od 5 do 14 maja 1915 r. (od 22 kwietnia do 1 maja według kalendarza juliańskiego) rosyjska 3. Armia cofała się znad Wisłoki za San. Jej dowódca gen. Radko Dimitriew chciał od razu odskoczyć daleko na wschód i zebrać tam odwody. Dowódca frontu gen. Nikołaj Iwanow i naczelny wódz wielki książę Mikołaj Mikołajewicz zabronili tego i kazali bronić każdego odcinka. 6 maja szef sztabu frontu gen. Władimir Dragomirow uznał, że pozostaje tylko odejście za San, a wkrótce stracił stanowisko. XXI Korpus na próżno kontratakował pod Krosnem, a kolejne świeże dywizje znikały w ogólnym odwrocie. Za 3. Armią musiała zejść z Karpat 8. Armia gen. Aleksieja Brusiłowa. Dopiero 10 maja Stawka, czyli rosyjskie Naczelne Dowództwo, zgodziła się na obronę dopiero na linii Sanu i Dniestru. 13 maja główne siły stanęły nad Sanem, a pod Jarosławiem i Radymnem zostawiły jeszcze przyczółki na lewym brzegu. Z niektórych dywizji ocalało niewiele ponad 2000 żołnierzy, z jednego pułku 150-200, a sztab armii przyznał się do utraty ponad 100 000 ludzi. Rosjanie oddali pas ziemi szeroki na 100 km, a osłabione jednostki miały bronić nowej rzeki bez wypoczynku.",
+   "opisZrodla": "1) [A. M. Zajonczkowski, Mirowaja wojna 1914-1918, Gosudarstwiennoje wojennoje izdatielstwo, Moskwa 1931, s. 203-204](https://archive.org/details/19141918_202004); 2) [J. N. Daniłow, Rossija w mirowoj wojnie 1914-1915 gg., Słowo, Berlin 1924, s. 337-344](https://archive.org/details/danilovjunrossijavmirovojvojne19141950); 3) [Stratiegiczeskij oczerk wojny 1914-1918 gg., cz. 4, Wysszyj wojennyj riedakcyonnyj sowiet, Moskwa 1922, s. 38-42](https://archive.org/details/strategicheskijocherkvojny19141918ggc29); 4) [A. Knox, With the Russian Army 1914-1917, t. 1, Hutchinson & Co., Londyn 1921, s. 283-285](https://archive.org/details/withrussianarmy101knoxuoft); 5) M. Klimecki, Gorlice 1915, Bellona (seria Historyczne Bitwy), Warszawa 2009, s. 106-108"
+  },
+  {
+   "id": "iw131-2-3b",
+   "typ": "ruch",
+   "nr": "131.2.3b",
+   "nazwa": "11. Armia gen. Mackensena → przez Wisłokę nad San",
+   "data": "5-16 maja 1915 r.",
+   "pkt": [
+    [
+     49.736,
+     21.263
+    ],
+    [
+     49.604,
+     21.524
+    ],
+    [
+     49.689,
+     21.771
+    ],
+    [
+     50.041,
+     21.999
+    ],
+    [
+     50.016,
+     22.678
+    ]
+   ],
+   "kolor": "#ffd600",
+   "rodzajRuchu": "poscig",
+   "grubosc": 6,
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Od 5 do 16 maja 1915 r. (od 22 kwietnia do 3 maja według kalendarza juliańskiego) niemiecka 11. Armia ścigała Rosjan od Wisłoki do Sanu. Rozkaz nakazywał jak najszybciej dojść do linii Sanu, Wiszni i Dniestru, a dopiero tam miano ustalić dalsze cele. Armią dowodził gen. August von Mackensen, a szefem jego sztabu był płk Hans von Seeckt. 5 maja zajęto Żmigród (dziś Nowy Żmigród), a 6 maja wojska przekroczyły Wisłokę niemal na całej długości. 7 maja oddziały niemieckie weszły do Krosna, Iwonicza i Rymanowa. 9 i 10 maja pod Rzeszowem i Sanokiem odparto rosyjską próbę zatrzymania pościgu, 11 maja padł Rzeszów, a 15 maja Jarosław. Marsz opóźniały straże tylne i zniszczone tory, które odbudowywano tuż za wojskiem. Alfred Knox, brytyjski oficer przy armii rosyjskiej, obliczył tempo na 10 km dziennie na 150-kilometrowej drodze z Gorlic do Jarosławia. Komunikat wiedeński ogłosił, że w pierwszej połowie maja wzięto 170 000 jeńców, 128 dział i 368 karabinów maszynowych. Rosjanie stracili zachodnią i środkową Galicję, a pod Jarosławiem Niemcy zaczęli szykować przeprawę na wschodni brzeg.",
+   "opisZrodla": "1) M. Klimecki, Gorlice 1915, Bellona (seria Historyczne Bitwy), Warszawa 2009, s. 105-108; 2) [A. Knox, With the Russian Army 1914-1917, t. 1, Hutchinson & Co., Londyn 1921, s. 283-284](https://archive.org/details/withrussianarmy101knoxuoft); 3) [J. N. Daniłow, Rossija w mirowoj wojnie 1914-1915 gg., Słowo, Berlin 1924, s. 337-344](https://archive.org/details/danilovjunrossijavmirovojvojne19141950); 4) [A. M. Zajonczkowski, Mirowaja wojna 1914-1918, Gosudarstwiennoje wojennoje izdatielstwo, Moskwa 1931, s. 203-204](https://archive.org/details/19141918_202004); 5) [E. von Falkenhayn, General Headquarters 1914-1916 and its Critical Decisions, Hutchinson & Co., Londyn 1919, s. 88-98](https://archive.org/details/generalheadquart00falk)",
+   "opisUwagi": "Klimecki podaje 140 000 jeńców, 100 dział i 300 karabinów maszynowych do 12 maja."
+  },
+  {
+   "id": "iw131-2-3d",
+   "typ": "znacznik",
+   "nr": "131.2.3d",
+   "nazwa": "Bitwa nad Sanem pod Jarosławiem i Radymnem",
+   "data": "16-26 maja 1915 r.",
+   "lat": 49.9472,
+   "lng": 22.8238,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy",
+    "Austro-Węgry"
+   ],
+   "opis": "Od 16 do 26 maja 1915 r. (od 3 do 13 maja według kalendarza juliańskiego) wojska państw centralnych przełamały rosyjską obronę nad Sanem między Jarosławiem a Radymnem. Rosjanie chcieli zatrzymać się na tej rzece i osłonić wschodnią Galicję ze Lwowem. Atakowała niemiecka 11. Armia gen. Augusta von Mackensena wraz z podległymi jej oddziałami austro-węgierskimi. Broniły się 3. Armia, którą 20 maja objął po gen. Radku Dimitriewie gen. Lesz, i prawe skrzydło 8. Armii gen. Aleksieja Brusiłowa. 17 maja Niemcy przeszli San pod Jarosławiem i zajęli przyczółek sięgający Sieniawy. Kilka dni później Mackensen zmienił kierunek z północno-wschodniego na południowo-wschodni i kazał przerzucić przez rzekę piętnaście mostów. 24 maja ruszył od nowa i odepchnął Rosjan za Lubaczówkę, a 26 maja poszerzył wyłom w stronę Przemyśla. III Korpus Kaukaski gen. Irmanowa zdobył wprawdzie Sieniawę, 6000 jeńców i dziewięć dział, ale stopniał do 4000 ludzi. Trzy korpusy ściągnięte przez Rosjan z innych frontów poszły do walki bez wspólnego dowódcy i nie odzyskały linii Sanu. Przemyśl znalazł się w wysuniętym klinie, a kolej łącząca go ze Lwowem została zagrożona.",
+   "opisZrodla": "1) [A. Knox, With the Russian Army 1914-1917, t. 1, Hutchinson & Co., Londyn 1921, s. 283-287](https://archive.org/details/withrussianarmy101knoxuoft); 2) [Stratiegiczeskij oczerk wojny 1914-1918 gg., cz. 4, Wysszyj wojennyj riedakcyonnyj sowiet, Moskwa 1922, s. 42-49](https://archive.org/details/strategicheskijocherkvojny19141918ggc29); 3) [A. M. Zajonczkowski, Mirowaja wojna 1914-1918, Gosudarstwiennoje wojennoje izdatielstwo, Moskwa 1931, s. 204](https://archive.org/details/19141918_202004); 4) [J. N. Daniłow, Rossija w mirowoj wojnie 1914-1915 gg., Słowo, Berlin 1924, s. 344-346](https://archive.org/details/danilovjunrossijavmirovojvojne19141950); 5) [E. von Falkenhayn, General Headquarters 1914-1916 and its Critical Decisions, Hutchinson & Co., Londyn 1919, s. 98-99](https://archive.org/details/generalheadquart00falk)",
+   "opisUwagi": "Knox datuje przejście Sanu na 16 maja, a Zajonczkowski, Daniłow i rosyjski „Stratiegiczeskij oczerk” na 17 maja. Imion gen. Lesza i gen. Irmanowa otwarte źródła nie podają."
+  },
+  {
+   "id": "iw131-2-3e",
+   "typ": "znacznik",
+   "nr": "131.2.3e",
+   "nazwa": "Odbicie Przemyśla",
+   "data": "31 maja - 3 czerwca 1915 r.",
+   "lat": 49.785,
+   "lng": 22.7673,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy",
+    "Austro-Węgry"
+   ],
+   "opis": "Od 31 maja do 3 czerwca 1915 r. (od 18 do 21 maja według kalendarza juliańskiego) wojska niemieckie i austro-węgierskie odbiły Przemyśl z rąk rosyjskich. Rosjanie władali miastem od marcowej kapitulacji, lecz nie odbudowali zniszczonych fortów i traktowali je tylko jako część linii polowej. Od północy szturmowały pułki bawarskie i pruska gwardia z 11. Armii, a z innej strony X Korpus austro-węgierskiej 3. Armii. Bronili się żołnierze 8. Armii gen. Aleksieja Brusiłowa. Decyzję o ewakuacji Rosjanie od połowy maja kilka razy podejmowali i odwoływali, bo naczelny wódz żądał obrony do ostatniej możliwości. Forty na północnym zachodzie ostrzelały działa, w tym moździerze kalibru 42 cm, a miasto bombardowały samoloty. O świcie 31 maja Rosjanie odbili jeszcze jeden fort i wzięli około 500 jeńców. Do wieczora 2 czerwca stracili jednak wszystkie duże forty tego odcinka i nocą opuścili miasto. 3 czerwca na Zasanie wszedł batalion pruskiej gwardii, po czym nowe władze aresztowały ponad 300 mieszkańców podejrzanych o sprzyjanie Rosjanom i dziesięciu powiesiły. Twierdza, którą Rosjanie oblegali przez wiele miesięcy, padła tym razem w cztery dni, a droga na Lwów stanęła otworem.",
+   "opisZrodla": "1) M. Klimecki, Gorlice 1915, Bellona (seria Historyczne Bitwy), Warszawa 2009, s. 108-110; 2) [Stratiegiczeskij oczerk wojny 1914-1918 gg., cz. 4, Wysszyj wojennyj riedakcyonnyj sowiet, Moskwa 1922, s. 44-50](https://archive.org/details/strategicheskijocherkvojny19141918ggc29); 3) [J. N. Daniłow, Rossija w mirowoj wojnie 1914-1915 gg., Słowo, Berlin 1924, s. 346-347](https://archive.org/details/danilovjunrossijavmirovojvojne19141950); 4) [A. M. Zajonczkowski, Mirowaja wojna 1914-1918, Gosudarstwiennoje wojennoje izdatielstwo, Moskwa 1931, s. 204](https://archive.org/details/19141918_202004); 5) [B. Gourko, War and Revolution in Russia 1914-1917, Macmillan, Nowy Jork 1919, s. 136-140](https://archive.org/details/warrevolutioninr00gurk)",
+   "opisUwagi": "Lista podaje 1-3 czerwca; Klimecki i „Stratiegiczeskij oczerk” datują utratę pierwszych fortów na 31 maja. Strat w ludziach otwarte źródła nie podają."
+  },
+  {
+   "id": "iw131-2-3f",
+   "typ": "znacznik",
+   "nr": "131.2.3f",
+   "nazwa": "Bitwa pod Gródkiem i Rawą Ruską",
+   "data": "16-19 czerwca 1915 r.",
+   "lat": 49.785,
+   "lng": 23.648,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy",
+    "Austro-Węgry"
+   ],
+   "opis": "Od 16 do 19 czerwca 1915 r. (od 3 do 6 czerwca według kalendarza juliańskiego) wojska niemieckie i austro-węgierskie przełamały rosyjskie pozycje między Gródkiem (dziś Horodok) a Rawą Ruską. Trzy dni wcześniej gen. August von Mackensen wznowił natarcie i przebił rosyjską linię nad Lubaczówką. Dostał na to dywizje z Francji, z frontu pod Warszawą i znad granicy serbskiej. Pasa jezior i umocnień, który osłaniał Lwów, broniła 8. Armia gen. Aleksieja Brusiłowa, wycofana tam w nocy na 16 czerwca. Pod Lubaczowem stała nowa grupa gen. Władimira Ołochowa, złożona z pięciu korpusów i przeznaczona do uderzenia w niemieckie skrzydło. Zebrano ją jednak zbyt blisko frontu i już 16 czerwca siedziała w okopach pod ogniem ciężkiej artylerii. Do 17 czerwca Rosjan zepchnięto na pozycję gródecką. 19 czerwca wojska niemieckie i austro-węgierski korpus gen. Arthura Arza von Straussenburga zdobyły ją szturmem na szerokości 35 km, od Janowa po Rawę Ruską. Następnej nocy Rosjanie oddali też odcinek między Gródkiem a Dniestrem, a straty nie zostały osobno policzone. Zwycięzcy stanęli przed Lwowem, a rosyjski front rozdzielił się na część cofającą się ku Lublinowi i część idącą na wschód.",
+   "opisZrodla": "1) [F. von Friedeburg, Karpathen- und Dniester-Schlacht 1915, Gerhard Stalling, Oldenburg-Berlin 1924, s. 148](https://archive.org/details/pbc.gda.pl.Karpathen_und_Dniester_Friedeburg_F); 2) [Stratiegiczeskij oczerk wojny 1914-1918 gg., cz. 4, Wysszyj wojennyj riedakcyonnyj sowiet, Moskwa 1922, s. 51-54](https://archive.org/details/strategicheskijocherkvojny19141918ggc29); 3) [J. N. Daniłow, Rossija w mirowoj wojnie 1914-1915 gg., Słowo, Berlin 1924, s. 348-349](https://archive.org/details/danilovjunrossijavmirovojvojne19141950); 4) [A. M. Zajonczkowski, Mirowaja wojna 1914-1918, Gosudarstwiennoje wojennoje izdatielstwo, Moskwa 1931, s. 205](https://archive.org/details/19141918_202004); 5) [E. von Falkenhayn, General Headquarters 1914-1916 and its Critical Decisions, Hutchinson & Co., Londyn 1919, s. 100-102](https://archive.org/details/generalheadquart00falk)",
+   "opisUwagi": "Gródek i Rawa Ruska leżą około 50 km od siebie, dlatego punkt na mapie wskazuje Gródek."
+  },
+  {
+   "id": "iw131-2-3g",
+   "typ": "znacznik",
+   "nr": "131.2.3g",
+   "nazwa": "Odbicie Lwowa",
+   "data": "22 czerwca 1915 r.",
+   "lat": 49.8383,
+   "lng": 24.0232,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Austro-Węgry",
+    "Niemcy"
+   ],
+   "opis": "22 czerwca 1915 r. (9 czerwca według kalendarza juliańskiego) austro-węgierska 2. Armia weszła do Lwowa, z którego wycofali się Rosjanie. Od początku września 1914 r. stolicą Galicji władali Rosjanie. Conrad von Hötzendorf bardzo chciał ją odzyskać i zgodził się, by na czas operacji 2. Armia podlegała gen. Augustowi von Mackensenowi. Miasto osłaniała 8. Armia gen. Aleksieja Brusiłowa, osłabiona sześcioma tygodniami odwrotu. 18 czerwca Rosjanie wzięli 37 zakładników, wśród nich trzech wiceprezydentów miasta z Tadeuszem Rutowskim. 20 czerwca Stawka, czyli rosyjskie Naczelne Dowództwo, nakazała pilną ewakuację miasta i całej reszty Galicji. Dwa dni później oddziały niemieckie i austro-węgierskie przełamały podmiejskie pozycje, a Brusiłow wyprowadził wojska, aby nie zostały odcięte. Z Rosjanami odeszło wielu ukraińskich rusofilów, a nowe władze zaczęły ścigać osoby podejrzane o współpracę z okupantem. Mackensen został feldmarszałkiem, w monarchii bito w dzwony i wywieszano flagi, a do miasta pojechał naczelny wódz arcyksiążę Fryderyk. Tego samego dnia Rosjanie dostali rozkaz odejścia ku Lublinowi i Włodzimierzowi, a celem ofensywy stało się Królestwo Polskie.",
+   "opisZrodla": "1) [M. Rauchensteiner, The First World War and the End of the Habsburg Monarchy 1914-1918, Böhlau, Wiedeń 2014, s. 446](https://archive.org/details/rauchensteiner-manfried-the-first-world-war-and-the-end-of-the-habsburg-monarchy-2014); 2) [J. N. Daniłow, Rossija w mirowoj wojnie 1914-1915 gg., Słowo, Berlin 1924, s. 349-350](https://archive.org/details/danilovjunrossijavmirovojvojne19141950); 3) [A. M. Zajonczkowski, Mirowaja wojna 1914-1918, Gosudarstwiennoje wojennoje izdatielstwo, Moskwa 1931, s. 205](https://archive.org/details/19141918_202004); 4) [A. Kożuchowski, A Tentative Dissolution of Austria-Hungary. The 1914-15 Russian Occupation of Lviv in Polish Memory, „Austrian History Yearbook” 52, Cambridge University Press 2021, s. 166-181](https://core-prod.cambridgecore.org/core/services/aop-cambridge-core/content/view/C0B7FEC8F1142050A94DE1E223E88205/S0067237821000059a.pdf/tentative_dissolution_of_austriahungary_the_191415_russian_occupation_of_lviv_in_polish_memory.pdf); 5) [C. Reichl-Ham, Lemberg, 1914-1918-online, Freie Universität Berlin 2019](https://encyclopedia.1914-1918-online.net/article/lemberg-2-0/?format=pdf); 6) M. Klimecki, Gorlice 1915, Bellona (seria Historyczne Bitwy), Warszawa 2009, s. 111",
+   "opisUwagi": "Hurko pisze, że Lwów oddano bez walki, a Reichl-Ham i Rickard piszą o przełamaniu obrony przed miastem."
+  },
+  {
+   "id": "iw131-2-4",
+   "typ": "znacznik",
+   "nr": "131.2.4",
+   "nazwa": "Atak gazowy nad Bzurą i Rawką",
+   "data": "31 maja 1915 r.",
+   "lat": 52.0767,
+   "lng": 20.1635,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "31 maja 1915 r. (18 maja według kalendarza juliańskiego) Niemcy wypuścili chlor na rosyjskie pozycje nad Bzurą i Rawką w rejonie Bolimowa. Front na zachód od Warszawy stał tam w miejscu od zimy, a przygotowania do ataku zaczęto 18 maja. Atakowała 9. Armia księcia Leopolda Bawarskiego, a gaz obsługiwał 36. Pułk Pionierów. Naprzeciw stały 14. Dywizja Strzelców Syberyjskich i 55. Dywizja Piechoty z rosyjskiej 2. Armii. Niemcy czekali tydzień na dobry wiatr i nad ranem otworzyli około 12 000 butli na odcinku 12 km. Rosjanie nie mieli prawdziwych masek, bo zapas wysłany z Piotrogrodu leżał jeszcze w Warszawie, więc zasłaniali twarze mokrymi chustkami. Mimo to żołnierze, którzy przetrwali, ogniem karabinów zatrzymali niemiecką piechotę, a 217. i 218. pułk odparły sześć ataków. Linia frontu się nie zmieniła i niemieckie dowództwo odwołało natarcie. Rosyjskie dokumenty mówią o 8000-9000 zatrutych, w tym 1100-1200 zmarłych, a Niemcy podali własne straty na 374 ludzi. Był to pierwszy atak falą gazu na froncie wschodnim, a z całej Rosji zaczęto po nim przysyłać wojsku opaski ochronne.",
+   "opisZrodla": "1) [A. I. Zalewska, Niepoliczone i niepoliczalne (?) ofiary broni chemicznej, maj 1915 r., „Res Historica” 52, Uniwersytet Marii Curie-Skłodowskiej, Lublin 2021, s. 287-307](https://journals.umcs.pl/rh/article/download/12436/9485); 2) [N. D. Postnikow, Nowyje dannyje o pierwych gazobałłonnych atakach na Wostocznom frontie, „Wiestnik MGOU. Istorija i politiczeskije nauki” 2020, nr 2, s. 87-110](https://www.istpolitmgou.ru/jour/article/download/110/110); 3) [A. Knox, With the Russian Army 1914-1917, t. 1, Hutchinson & Co., Londyn 1921, s. 276](https://archive.org/details/withrussianarmy101knoxuoft); 4) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson & Co., Londyn 1919, s. 140-141](https://archive.org/details/mywarmemories19101lude); 5) [J. N. Daniłow, Rossija w mirowoj wojnie 1914-1915 gg., Słowo, Berlin 1924, s. 341-342](https://archive.org/details/danilovjunrossijavmirovojvojne19141950)",
+   "opisUwagi": "Hanslian podał w 1925 r. 6000 zabitych Rosjan, co Zalewska uważa za liczbę zawyżoną. Ludendorff datuje ten atak na 2 maja, Knox na 1 czerwca, a godzina wypuszczenia gazu to według badaczy 2.30 lub 3.45."
+  },
+  {
+   "id": "iw131-3-1",
+   "typ": "znacznik",
+   "nr": "131.3.1",
+   "nazwa": "Druga bitwa pod Kraśnikiem",
+   "data": "1-10 lipca 1915 r.",
+   "lat": 50.9236,
+   "lng": 22.2271,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Austro-Węgry",
+    "Rosja"
+   ],
+   "opis": "Od 1 do 10 lipca 1915 r. (od 18 do 27 czerwca według kalendarza juliańskiego) wojska austro-węgierskie i rosyjskie stoczyły drugą bitwę pod Kraśnikiem na Lubelszczyźnie. Po odzyskaniu Lwowa państwa centralne skierowały główne uderzenie na północ, między Wisłę a Bug. Na lewym skrzydle od Kraśnika ku Lublinowi nacierała austro-węgierska 4. Armia arcyksięcia Józefa Ferdynanda. Drogę zagradzała jej rosyjska 3. Armia, wzmocniona korpusami ściągniętymi znad Wisły i Bzury. 4 lipca Austriacy zepchnęli część tych sił, więc obrońcy cofnęli się na przygotowaną pozycję po obu stronach Bychawy. Dowódca Frontu Północno-Zachodniego gen. Michaił Aleksiejew zażądał wytrwania kilku dni, aż nadejdą posiłki. Świeże pułki rosyjskie uderzyły potem z rejonu Wilkołaza na skrzydło nacierających i odrzuciły je o kilka kilometrów. Szef niemieckiego Sztabu Generalnego gen. Erich von Falkenhayn przyznał, że przeciwnik odniósł pełny sukces, a kryzys opanowano z trudem dzięki pomocy 11. Armii. Według danych rosyjskich do niewoli trafiło od 17 000 do ponad 20 000 żołnierzy austro-węgierskich. Marsz na Lublin opóźnił się do połowy lipca, a Rosjanie zyskali czas na przygotowanie ewakuacji Królestwa.",
+   "opisZrodla": "1) M. Klimecki, Gorlice 1915, Bellona (seria Historyczne Bitwy), Warszawa 2009, s. 113; 2) [J. N. Daniłow, Rossija w mirowoj wojnie 1914-1915 gg., Słowo, Berlin 1924, s. 357-359](https://archive.org/details/danilovjunrossijavmirovojvojne19141950); 3) [A. Knox, With the Russian Army 1914-1917, t. 1, Hutchinson & Co., Londyn 1921, s. 294-295](https://archive.org/details/withrussianarmy101knoxuoft); 4) [E. von Falkenhayn, General Headquarters 1914-1916 and its Critical Decisions, Hutchinson & Co., Londyn 1919, s. 116](https://archive.org/details/generalheadquart00falk); 5) [Stratiegiczeskij oczerk wojny 1914-1918 gg., cz. 4, Wysszyj wojennyj riedakcyonnyj sowiet, Moskwa 1922, s. 69-70](https://archive.org/details/strategicheskijocherkvojny19141918ggc29)",
+   "opisUwagi": "Lista podaje 1-7 lipca, Klimecki 1-10 lipca. Daniłow datuje kontratak na 5 lipca, a Knox na 8 lipca i przypisuje go 4. Armii gen. Ewerta. Strat rosyjskich otwarte źródła nie podają."
+  },
+  {
+   "id": "iw131-3-3",
+   "typ": "ruch",
+   "nr": "131.3.3",
+   "nazwa": "Grupa gen. Gallwitza → przez Przasnysz i Narew",
+   "data": "13 lipca - 4 sierpnia 1915 r.",
+   "pkt": [
+    [
+     53.019,
+     20.88
+    ],
+    [
+     52.865,
+     21.101
+    ],
+    [
+     52.703,
+     21.083
+    ],
+    [
+     52.888,
+     21.391
+    ],
+    [
+     53.086,
+     21.576
+    ]
+   ],
+   "kolor": "#ffd600",
+   "rodzajRuchu": "przelamanie",
+   "grubosc": 6,
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Od 13 lipca do 4 sierpnia 1915 r. (od 30 czerwca do 22 lipca według kalendarza juliańskiego) niemiecka grupa gen. Maxa von Gallwitza przeszła spod Przasnysza za Narew. Cesarz Wilhelm II wybrał ten kierunek 2 lipca na naradzie w Poznaniu, by odciąć wojska rosyjskie nad Wisłą. Gallwitz miał czternaście dywizji, z których cztery przysłała 9. Armia, a szefem jego sztabu był płk Marquard. 13 lipca około 860 dział ostrzelało rosyjskie okopy po obu stronach Przasnysza, a piechota wdarła się w głąb obrony. 16 lipca pękła druga pozycja, a Niemcy stanęli na linii Maków - Nasielsk. 23 lipca zdobyli przeprawy przez Narew w Pułtusku i Różanie, a 4 sierpnia weszli do Ostrołęki. Broniły się 1. i 12. Armia, które miały około 107 000 ludzi i 377 dział, a dywizje syberyjskie straciły w ostrzale około 30 procent stanu. Gen. Michaił Aleksiejew ściągał na zagrożony odcinek kolejne korpusy, a 1. Armia wycofała się za rzekę wieczorem 23 lipca. Za Narwią natarcie zwolniło, a Falkenhayn uznał, że dwadzieścia dywizji zamiast czternastu odcięłoby Rosjan znad Wisły. Utrata Narwi przyspieszyła jednak opuszczenie Warszawy, które rozpoczęło się po 2 sierpnia.",
+   "opisZrodla": "1) [E. von Falkenhayn, General Headquarters 1914-1916 and its Critical Decisions, Hutchinson & Co., Londyn 1919, s. 114-122](https://archive.org/details/generalheadquart00falk); 2) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson & Co., Londyn 1919, s. 147-153](https://archive.org/details/mywarmemories19101lude); 3) M. Klimecki, Gorlice 1915, Bellona (seria Historyczne Bitwy), Warszawa 2009, s. 113; 4) [Stratiegiczeskij oczerk wojny 1914-1918 gg., cz. 4, Wysszyj wojennyj riedakcyonnyj sowiet, Moskwa 1922, s. 79-82](https://archive.org/details/strategicheskijocherkvojny19141918ggc29); 5) [A. Knox, With the Russian Army 1914-1917, t. 1, Hutchinson & Co., Londyn 1921, s. 295, 310-313](https://archive.org/details/withrussianarmy101knoxuoft); 6) [J. N. Daniłow, Rossija w mirowoj wojnie 1914-1915 gg., Słowo, Berlin 1924, s. 359](https://archive.org/details/danilovjunrossijavmirovojvojne19141950)",
+   "opisUwagi": "Przejście Narwi pod Pułtuskiem i Różanem Ludendorff datuje na 23 lipca, Klimecki i Daniłow na 24 lipca. Rostunow, cytowany przez Klimeckiego, liczy po stronie niemieckiej 177 000 żołnierzy i 1255 dział."
+  },
+  {
+   "id": "iw131-3-2",
+   "typ": "ruch",
+   "nr": "131.3.2",
+   "nazwa": "Armia rosyjska → „wielki odwrót” z Królestwa, Litwy i Wołynia",
+   "data": "13 lipca - 19 września 1915 r.",
+   "pkt": [
+    [
+     52.23,
+     21.012
+    ],
+    [
+     52.168,
+     22.29
+    ],
+    [
+     53.133,
+     23.164
+    ],
+    [
+     53.676,
+     23.829
+    ],
+    [
+     54.689,
+     25.28
+    ],
+    [
+     54.48,
+     26.396
+    ]
+   ],
+   "kolor": "#ff1744",
+   "rodzajRuchu": "odwrot-walczacy",
+   "grubosc": 4,
+   "panstwa": [
+    "Rosja"
+   ],
+   "opis": "Od 13 lipca do 19 września 1915 r. (od 30 czerwca do 6 września według kalendarza juliańskiego) armia rosyjska wycofała się z Królestwa Polskiego, Litwy i zachodniego Wołynia. Naczelny wódz wielki książę Mikołaj Mikołajewicz chciał ocalić wojska wysunięte łukiem w Polsce, zanim przeciwnik odetnie je z dwóch stron. Odwrotem kierował gen. Michaił Aleksiejew, dowódca Frontu Północno-Zachodniego, który miał siedem, a potem osiem armii. W nocy z 4 na 5 sierpnia Rosjanie opuścili Warszawę, a tydzień później minęli Siedlce i Łuków. Między 22 a 30 sierpnia przeszli z linii Osowiec - Drohiczyn - Kodeń na linię Grodno - Prużana. 2 września oddali Grodno, a w nocy z 17 na 18 września Wilno. Ariergardy broniły kolejnych pozycji, choć w 1. Armii korpusy liczyły po około 5000 bagnetów i brakowało karabinów oraz pocisków. Cofające się wojska niszczyły zbiory i pędziły ze sobą bydło, a klęski Daniłow i Knox tłumaczyli także słabym współdziałaniem dowódców i zwyczajem wyrównywania frontu. Jesienią front zatrzymał się na linii Ryga - Dyneburg - Baranowicze - Pińsk - Tarnopol, a Rosja miała w nim tylko około 650 000 karabinów. Falkenhayn ocenił liczbę jeńców na około 750 000 w trzy miesiące, lecz głównych sił rosyjskich nie okrążono.",
+   "opisZrodla": "1) [A. M. Zajonczkowski, Mirowaja wojna 1914-1918, Gosudarstwiennoje wojennoje izdatielstwo, Moskwa 1931, s. 208-213](https://archive.org/details/19141918_202004); 2) [J. N. Daniłow, Rossija w mirowoj wojnie 1914-1915 gg., Słowo, Berlin 1924, s. 352-361, 376-384](https://archive.org/details/danilovjunrossijavmirovojvojne19141950); 3) [Stratiegiczeskij oczerk wojny 1914-1918 gg., cz. 4, Wysszyj wojennyj riedakcyonnyj sowiet, Moskwa 1922, s. 69-120](https://archive.org/details/strategicheskijocherkvojny19141918ggc29); 4) [A. Knox, With the Russian Army 1914-1917, t. 1, Hutchinson & Co., Londyn 1921, s. 308-320, 344-348](https://archive.org/details/withrussianarmy101knoxuoft); 5) [E. von Falkenhayn, General Headquarters 1914-1916 and its Critical Decisions, Hutchinson & Co., Londyn 1919, s. 114-133](https://archive.org/details/generalheadquart00falk); 6) M. Klimecki, Gorlice 1915, Bellona (seria Historyczne Bitwy), Warszawa 2009, s. 112-119",
+   "opisUwagi": "Liczba 750 000 jeńców to szacunek niemiecki. Rosyjski polityk Guczkow podawał Knoxowi 3 800 000 zabitych, rannych i zaginionych od początku wojny do lipca 1915 r."
+  },
+  {
+   "id": "iw131-3-4",
+   "typ": "znacznik",
+   "nr": "131.3.4",
+   "nazwa": "Bitwa pod Szawlami",
+   "data": "14-25 lipca 1915 r.",
+   "lat": 55.9333,
+   "lng": 23.3167,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Od 14 do 25 lipca 1915 r. (od 1 do 12 lipca według kalendarza juliańskiego) niemiecka Armia Niemna pokonała Rosjan w bitwie pod Szawlami na Żmudzi. Feldmarsz. Paul von Hindenburg chciał z tego kierunku obejść północne skrzydło rosyjskie, choć Falkenhayn uważał Kurlandię za obszar drugorzędny. Atakował gen. Otto von Below, który miał około 115 000-120 000 ludzi i 600 dział. Broniła się rosyjska 5. Armia gen. Pawła Plehwego, licząca około 130 000 żołnierzy, z których ponad 20 000 nie miało broni. 14 lipca Niemcy przekroczyli Windawę, a I Korpus Rezerwowy ruszył od południa między Kielmami a Szawlami. Pod Okmianami Rosjanie odepchnęli jedną z dywizji rezerwowych, lecz groźba okrążenia skłoniła Plehwego do odwrotu. Wieczorem 21 lipca Niemcy zajęli niemal bez walki Szawle, a 23 lipca zwyciężyli pod Szadowem. Armia rosyjska uszła ku Poniewieżowi, bo niemiecka kawaleria miała za małą siłę ognia, by zamknąć pierścień. Według danych niemieckich w pierwszych dziewięciu dniach do niewoli trafiło ponad 20 000 Rosjan. 25 lipca Niemcy weszli do Poniewieża, a tydzień później do Mitawy, i zagrozili kolejom prowadzącym do Rygi i Dyneburga.",
+   "opisZrodla": "1) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson & Co., Londyn 1919, s. 162-166](https://archive.org/details/mywarmemories19101lude); 2) [M. Pečiulis, Pirmojo pasaulinio karo veiksmai Lietuvos teritorijoje 1915 m. rugpjūčio pabaigoje-rugsėjo mėnesį, „Karo archyvas”, Wilno, s. 54-61](https://journals.lka.lt/journal/ka/article/703/file/pdf); 3) [J. N. Daniłow, Rossija w mirowoj wojnie 1914-1915 gg., Słowo, Berlin 1924, s. 364-365](https://archive.org/details/danilovjunrossijavmirovojvojne19141950); 4) [A. Knox, With the Russian Army 1914-1917, t. 1, Hutchinson & Co., Londyn 1921, s. 325](https://archive.org/details/withrussianarmy101knoxuoft); 5) [E. von Falkenhayn, General Headquarters 1914-1916 and its Critical Decisions, Hutchinson & Co., Londyn 1919, s. 118-124](https://archive.org/details/generalheadquart00falk); 6) [Stratiegiczeskij oczerk wojny 1914-1918 gg., cz. 4, Wysszyj wojennyj riedakcyonnyj sowiet, Moskwa 1922, s. 82](https://archive.org/details/strategicheskijocherkvojny19141918ggc29)",
+   "opisUwagi": "Zajęcie Szawli Pečiulis datuje na wieczór 21 lipca, Knox na 23 lipca. Poniewież padł według Pečiulisa 25 lipca, według Ludendorffa 29 lipca. Strat niemieckich otwarte źródła nie podają."
+  },
+  {
+   "id": "iw131-3-5",
+   "typ": "ruch",
+   "nr": "131.3.5",
+   "nazwa": "Armie Mackensena → przez Krasnystaw, Lublin i Chełm do Brześcia",
+   "data": "15 lipca - 26 sierpnia 1915 r.",
+   "pkt": [
+    [
+     50.723,
+     23.252
+    ],
+    [
+     50.985,
+     23.174
+    ],
+    [
+     51.251,
+     22.57
+    ],
+    [
+     51.143,
+     23.472
+    ],
+    [
+     51.55,
+     23.55
+    ],
+    [
+     52.109,
+     23.717
+    ]
+   ],
+   "kolor": "#ffd600",
+   "rodzajRuchu": "wielkie-natarcie",
+   "grubosc": 7,
+   "panstwa": [
+    "Niemcy",
+    "Austro-Węgry"
+   ],
+   "opis": "Od 15 lipca do 26 sierpnia 1915 r. (od 2 lipca do 13 sierpnia według kalendarza juliańskiego) armie feldmarsz. Augusta von Mackensena przeszły z Zamojszczyzny do Brześcia Litewskiego (dziś Brześć). Miały od południa zamknąć worek, w którym stały wojska rosyjskie nad Wisłą. Grupa obejmowała niemieckie 11. Armię i Armię Bugu gen. Alexandra von Linsingena oraz austro-węgierską 4. Armię arcyksięcia Józefa Ferdynanda. 18 lipca wzięła Krasnystaw po walkach, w których pruska gwardia starła się z rosyjską. 29 lipca przerwała obronę koło Trawnik, przecinając kolej z Chełma do Lublina. 30 lipca pierwsi weszli do Lublina ułani Legionów Polskich, a 1 sierpnia padł Chełm. Odcinek około 40 km za Krasnymstawem zajął siedemnaście dni, a pod Włodawą atakujących zatrzymały przesmyki między bagnami. Rosyjskie 3. i 13. Armia kontratakowały, a gwardia carska straciła od 18 do 28 lipca około 9300 szeregowych i 146 oficerów. 18 sierpnia Mackensen stanął pod Brześciem, który opuszczono 26 sierpnia. Rosjanie uszli jednak z worka, a dzień później część zwycięskich dywizji zaczęto przerzucać przeciw Serbii.",
+   "opisZrodla": "1) [E. von Falkenhayn, General Headquarters 1914-1916 and its Critical Decisions, Hutchinson & Co., Londyn 1919, s. 108-133](https://archive.org/details/generalheadquart00falk); 2) M. Klimecki, Gorlice 1915, Bellona (seria Historyczne Bitwy), Warszawa 2009, s. 112-118; 3) [A. Knox, With the Russian Army 1914-1917, t. 1, Hutchinson & Co., Londyn 1921, s. 294-309](https://archive.org/details/withrussianarmy101knoxuoft); 4) [J. N. Daniłow, Rossija w mirowoj wojnie 1914-1915 gg., Słowo, Berlin 1924, s. 358-361, 379](https://archive.org/details/danilovjunrossijavmirovojvojne19141950); 5) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson & Co., Londyn 1919, s. 151-157](https://archive.org/details/mywarmemories19101lude); 6) [A. M. Zajonczkowski, Mirowaja wojna 1914-1918, Gosudarstwiennoje wojennoje izdatielstwo, Moskwa 1931, s. 208-211](https://archive.org/details/19141918_202004)",
+   "opisUwagi": "Zajęcie Lublina źródła datują na 30 lub 31 lipca, a Brześcia na 25 lub 26 sierpnia."
+  },
+  {
+   "id": "iw131-3-6",
+   "typ": "znacznik",
+   "nr": "131.3.6",
+   "nazwa": "Zajęcie twierdzy Dęblin",
+   "data": "4-5 sierpnia 1915 r.",
+   "lat": 51.5591,
+   "lng": 21.8483,
+   "symbol": "zajecie-bez-walk",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy",
+    "Austro-Węgry"
+   ],
+   "opis": "W dniach 4-5 sierpnia 1915 r. (22-23 lipca według kalendarza juliańskiego) Rosjanie opuścili twierdzę Dęblin, nazywaną przez nich Iwangorodem, a wojska państw centralnych ją zajęły. Twierdza osłaniała przeprawy u ujścia Wieprza i jesienią 1914 r. zatrzymała nad Wisłą wojska państw centralnych. 5 lipca 1915 r. Stawka, czyli rosyjskie Naczelne Dowództwo, uznała ją jednak tylko za odcinek pozycji polowej, którego nie należało bronić w okrążeniu. Nacierała grupa armijna gen. Remusa Woyrscha złożona z niemieckich i austro-węgierskich oddziałów. Dęblina broniła rosyjska 4. Armia. Po zwycięstwie nad Iłżanką Woyrsch zepchnął Rosjan do umocnień i 21 lipca zamknął twierdzę od zachodu. W nocy z 28 na 29 lipca jego wojska przeszły Wisłę u ujścia Radomki i zdobyły przyczółek koło Maciejowic, na tyłach obrońców. O świcie 4 sierpnia Rosjanie zeszli z lewego brzegu i zniszczyli mosty na Wiśle i Wieprzu, a następnej nocy opuścili resztę fortów. Wcześniej wywieźli działa i zapasy, a nawet zrównali z ziemią umocnienia polowe, dzięki czemu uniknęli losu załogi Modlina. Państwa centralne przejęły ważny węzeł drogowy i kolejowy, a rosyjska obrona środkowej Wisły przestała istnieć.",
+   "opisZrodla": "1) [E. von Falkenhayn, General Headquarters 1914-1916 and its Critical Decisions, Hutchinson & Co., Londyn 1919, s. 117, 122](https://archive.org/details/generalheadquart00falk); 2) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson & Co., Londyn 1919, s. 149, 152](https://archive.org/details/mywarmemories19101lude); 3) M. Klimecki, Gorlice 1915, Bellona (seria Historyczne Bitwy), Warszawa 2009, s. 114; 4) [J. N. Daniłow, Rossija w mirowoj wojnie 1914-1915 gg., Słowo, Berlin 1924, s. 357-360](https://archive.org/details/danilovjunrossijavmirovojvojne19141950); 5) [Stratiegiczeskij oczerk wojny 1914-1918 gg., cz. 4, Wysszyj wojennyj riedakcyonnyj sowiet, Moskwa 1922, s. 70-71, 83](https://archive.org/details/strategicheskijocherkvojny19141918ggc29); 6) [A. Knox, With the Russian Army 1914-1917, t. 1, Hutchinson & Co., Londyn 1921, s. 309, 313](https://archive.org/details/withrussianarmy101knoxuoft); 7) [A. M. Zajonczkowski, Mirowaja wojna 1914-1918, Gosudarstwiennoje wojennoje izdatielstwo, Moskwa 1931, s. 210](https://archive.org/details/19141918_202004)"
+  },
+  {
+   "id": "iw131-3-7",
+   "typ": "znacznik",
+   "nr": "131.3.7",
+   "nazwa": "Niemcy zajmują Warszawę, koniec rządów rosyjskich w Królestwie",
+   "data": "5 sierpnia 1915 r.",
+   "lat": 52.23,
+   "lng": 21.011,
+   "symbol": "zajecie-bez-walk",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "5 sierpnia 1915 r. wojska niemieckie weszły bez walki do Warszawy, którą w nocy opuściła armia rosyjska. Po przełamaniu frontu pod Gorlicami w maju państwa centralne posuwały się od południa, a 13 lipca uderzyły także nad Narwią, żeby otoczyć wojska rosyjskie w Królestwie. Od północy nacierała na nie niemiecka armia gen. Maxa von Gallwitza. Ewakuację miasta nakazał rosyjski naczelny wódz wielki książę Mikołaj Mikołajewicz. Wycofujący się Rosjanie wywieźli maszyny i załogi fabryk, zniszczyli część zakładów i podpalili na Pradze Dworzec Piotrogrodzki. Rano wysadzili wszystkie mosty na Wiśle, w tym Aleksandryjski, zwany mostem Kierbedzia, i oddany dwa lata wcześniej most Mikołaja II. W nocy porządek przejęła Straż Obywatelska, a władzę w lewobrzeżnej części miasta Komitet Obywatelski ks. Zdzisława Lubomirskiego, którego Niemcy uznali za prezydenta. Praga pozostała w rękach rosyjskich do 9 sierpnia i stamtąd ostrzeliwano drugi brzeg. Rosjanie bronili jeszcze twierdzy Modlin i stracili w niej według Johna Rickarda 90 tys. ludzi, a do końca lata opuścili całe Królestwo. Niemcy utworzyli Generalne Gubernatorstwo Warszawskie z gen. Hansem von Beselerem na czele, a 15 listopada otwarto w mieście polski uniwersytet.",
+   "opisZrodla": "1) [M. Łaszczyński, Stolica bez państwa. Warszawa 1914-1918, Instytut Pamięci Narodowej](https://edukacja.ipn.gov.pl/download/210/506945/Stolicabezpanstwa1914-1918.pdf); 2) [M. Szukała, Wojska niemieckie w Warszawie, dzieje.pl (PAP), 2020](https://dzieje.pl/node/118124); 3) [J. Rickard, Third battle of Warsaw, 5 August 1915, historyofwar.org, 2007](https://www.historyofwar.org/articles/battles_warsawIII_1915.html); 4) [V. Urbaniak, Źródła do dziejów I wojny światowej w zasobie Archiwum Państwowego w Warszawie, s. 6-8](https://warszawa.ap.gov.pl/wp-content/uploads/2021/07/urbaniak_26_06.pdf)",
+   "opisUwagi": "Łaszczyński podaje wejście Niemców o szóstej rano, Szukała pisze o pierwszych patrolach około południa; mosty zniszczono 4 sierpnia (Urbaniak) lub rankiem 5 sierpnia (Szukała)."
+  },
+  {
+   "id": "iw131-3-8",
+   "typ": "znacznik",
+   "nr": "131.3.8",
+   "nazwa": "Atak gazowy na twierdzę Osowiec",
+   "data": "6 sierpnia 1915 r.",
+   "lat": 53.47,
+   "lng": 22.65,
+   "symbol": "tarcza",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "6 sierpnia 1915 r. (24 lipca według kalendarza juliańskiego) wojska niemieckie zaatakowały gazem twierdzę Osowiec nad Biebrzą. Twierdza zamykała drogę do Białegostoku i od lutego wytrzymywała ostrzał ciężkiej artylerii. Uderzało kilkanaście batalionów Landwehry, które ponad dziesięć dni czekały na sprzyjający wiatr. Pozycji pod wsią Sośnia broniło pięć kompanii 226. Pułku Ziemlańskiego i cztery kompanie pospolitego ruszenia, a całą twierdzą dowodził gen. Nikołaj Brzozowski. Około czwartej rano Niemcy wypuścili chlor, którego chmura objęła przedpole i dotarła daleko za forty. Obrońcy nie mieli skutecznych masek, dlatego trzy kompanie przestały istnieć, a niemiecki 18. Pułk Landwehry zajął dwie linie okopów. Część nacierających weszła we własny gaz, a artyleria forteczna odcięła ich odwody. Brzozowski nakazał kontratak trzech kompanii, w których wielu żołnierzy było już zatrutych, i do godziny jedenastej Rosjanie odzyskali pozycję. Określenie „atak umarłych” utrwaliła relacja uczestnika obrony Siergieja Chmielkowa, a późniejsze opowieści o garstce ludzi, która zmusiła tysiące do ucieczki, pomijają rolę artylerii i gazu. Niemcy nie ponowili szturmu, a twierdzę Rosjanie sami opuścili i wysadzili w nocy z 22 na 23 sierpnia.",
+   "opisZrodla": "1) [S. A. Chmielkow, Bor’ba za Osowiec, Wojenizdat, Moskwa 1939, s. 75-85](https://archive.org/details/hmelkovsaborbazaosovets1915gm80); 2) [J. N. Daniłow, Rossija w mirowoj wojnie 1914-1915 gg., Słowo, Berlin 1924, s. 360](https://archive.org/details/danilovjunrossijavmirovojvojne19141950); 3) [Stratiegiczeskij oczerk wojny 1914-1918 gg., cz. 4, Wysszyj wojennyj riedakcyonnyj sowiet, Moskwa 1922, s. 83-84](https://archive.org/details/strategicheskijocherkvojny19141918ggc29); 4) [A. Knox, With the Russian Army 1914-1917, t. 1, Hutchinson & Co., Londyn 1921, s. 321-322](https://archive.org/details/withrussianarmy101knoxuoft); 5) [Nikolai Brzhozovsky, Uniwersytet Państwowy w Połocku](https://www.psu.by/en/glorious-chronicle/graduates-of-the-cadet-corps/nikolai-brzhozovsky)",
+   "opisUwagi": "Rosyjski „Stratiegiczeskij oczerk” podaje 5 sierpnia. Niemieckiej relacji z tego dnia ani danych o stratach niemieckich nie udało się otworzyć, dlatego przebieg opiera się na źródłach rosyjskich i brytyjskim."
+  },
+  {
+   "id": "iw131-3-9",
+   "typ": "znacznik",
+   "nr": "131.3.9",
+   "nazwa": "Zdobycie twierdzy Kowno",
+   "data": "8-18 sierpnia 1915 r.",
+   "lat": 54.9016,
+   "lng": 23.9091,
+   "symbol": "oblezenie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Od 8 do 18 sierpnia 1915 r. (od 26 lipca do 5 sierpnia według kalendarza juliańskiego) wojska niemieckie zdobyły rosyjską twierdzę Kowno nad Niemnem. Kowno było północnym filarem obrony Niemna i zasłaniało drogę do Wilna. Szturm prowadził XL Korpus Rezerwowy gen. Karla Litzmanna z 10. Armii gen. Hermanna von Eichhorna. Załogą liczącą około 90 000 ludzi, w tym wielu niewyszkolonych, dowodził gen. Grigorjew. Od połowy lipca Niemcy spychali przednie straże na południowym zachodzie, a 8 sierpnia otworzyli ogień z dział kalibru do 42 cm. Rosjanie odparli część szturmów, lecz 16 sierpnia padł pierwszy fort, a zachodnia linia pękła. 17 sierpnia Niemcy przeprawili się przez Niemen i weszli do miasta, a następnego dnia zajęli całą twierdzę. Odsiecz nie zdążyła, Grigorjew zaś wyjechał do Wilna, za co sąd wojenny skazał go na osiem lat ciężkich robót. Dwie dywizje załogi straciły tylu żołnierzy, że w raportach porównywano je do pułków, a zdobywcy przejęli też ocalały tunel kolejowy i miliony puszek konserw. Upadek Kowna otworzył 10. Armii drogę na Wilno i rozerwał linię, na której Stawka chciała zakończyć odwrót.",
+   "opisZrodla": "1) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson & Co., Londyn 1919, s. 158-161](https://archive.org/details/mywarmemories19101lude); 2) [A. Knox, With the Russian Army 1914-1917, t. 1, Hutchinson & Co., Londyn 1921, s. 325-328](https://archive.org/details/withrussianarmy101knoxuoft); 3) [J. N. Daniłow, Rossija w mirowoj wojnie 1914-1915 gg., Słowo, Berlin 1924, s. 377-379](https://archive.org/details/danilovjunrossijavmirovojvojne19141950); 4) [M. Pečiulis, Vokietijos kariuomenės žygis į Kauną 1915 m., „Kauno istorijos metraštis” 16, 2016 (streszczenie)](https://www.lituanistika.lt/content/65670); 5) [M. Pečiulis, Pirmojo pasaulinio karo veiksmai Lietuvos teritorijoje 1915 m. rugpjūčio pabaigoje-rugsėjo mėnesį, „Karo archyvas”, Wilno, s. 62-70](https://journals.lka.lt/journal/ka/article/703/file/pdf); 6) [E. von Falkenhayn, General Headquarters 1914-1916 and its Critical Decisions, Hutchinson & Co., Londyn 1919, s. 118, 133](https://archive.org/details/generalheadquart00falk); 7) [A. M. Zajonczkowski, Mirowaja wojna 1914-1918, Gosudarstwiennoje wojennoje izdatielstwo, Moskwa 1931, s. 210](https://archive.org/details/19141918_202004)",
+   "opisUwagi": "Zajonczkowski i „Stratiegiczeskij oczerk” datują upadek twierdzy na 22 sierpnia, pozostałe źródła na 17-18 sierpnia. Imienia gen. Grigorjewa i pełnej liczby jeńców otwarte źródła nie podają."
+  },
+  {
+   "id": "iw131-3-10",
+   "typ": "znacznik",
+   "nr": "131.3.10",
+   "nazwa": "Oblężenie i upadek Modlina",
+   "data": "10-20 sierpnia 1915 r.",
+   "lat": 52.4302,
+   "lng": 20.7165,
+   "symbol": "kapitulacja",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Od 10 do 20 sierpnia 1915 r. (od 28 lipca do 7 sierpnia według kalendarza juliańskiego) wojska niemieckie oblegały i zdobyły Modlin, rosyjską twierdzę Nowogieorgijewsk. Gen. Michaił Aleksiejew zostawił w niej załogę, choć obok bez walki oddawano Warszawę i Dęblin. Oblężenie prowadził gen. Hans von Beseler z trzema dywizjami grupy narwiańskiej i jedną 9. Armii oraz ponad osiemdziesięcioma ciężkimi działami. Bronił się garnizon liczący 80 000-100 000 ludzi, głównie niedawno uzupełnione dywizje i pospolite ruszenie, z których blisko połowa nie miała karabinów. 9 sierpnia Niemcy zamknęli pierścień, a wcześniej wzięli do niewoli dwóch inżynierów z planami fortów. Najcięższe moździerze, kalibru do 42 cm, rozbijały północno-wschodni odcinek, który nacierający wybrali na główne uderzenie. Po utracie dwóch z trzydziestu trzech fortów komendant kazał opuścić całą pierwszą linię. 19 sierpnia padła cytadela, a następnego dnia skapitulowały ostatnie forty. Niemcy podali, że wzięli 80 000-85 000 jeńców i ponad 700 dział, a źródła rosyjskie mówią nawet o 1200 działach. Twierdza związała oblegających niespełna dwa tygodnie, a trzy ich dywizje ruszyły potem na Litwę.",
+   "opisZrodla": "1) [E. von Falkenhayn, General Headquarters 1914-1916 and its Critical Decisions, Hutchinson & Co., Londyn 1919, s. 124, 133](https://archive.org/details/generalheadquart00falk); 2) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson & Co., Londyn 1919, s. 153-156](https://archive.org/details/mywarmemories19101lude); 3) [S. A. Chmielkow, Bor’ba za Osowiec, Wojenizdat, Moskwa 1939, s. 86-88](https://archive.org/details/hmelkovsaborbazaosovets1915gm80); 4) M. Klimecki, Gorlice 1915, Bellona (seria Historyczne Bitwy), Warszawa 2009, s. 118-119; 5) [J. N. Daniłow, Rossija w mirowoj wojnie 1914-1915 gg., Słowo, Berlin 1924, s. 358-361](https://archive.org/details/danilovjunrossijavmirovojvojne19141950); 6) [A. Knox, With the Russian Army 1914-1917, t. 1, Hutchinson & Co., Londyn 1921, s. 315, 320-321](https://archive.org/details/withrussianarmy101knoxuoft); 7) [Stratiegiczeskij oczerk wojny 1914-1918 gg., cz. 4, Wysszyj wojennyj riedakcyonnyj sowiet, Moskwa 1922, s. 80](https://archive.org/details/strategicheskijocherkvojny19141918ggc29)",
+   "opisUwagi": "Knox i „Stratiegiczeskij oczerk” podają jako dzień upadku 19 sierpnia. Nazwiska rosyjskiego komendanta otwarte źródła nie podają."
+  },
+  {
+   "id": "iw131-3-11",
+   "typ": "znacznik",
+   "nr": "131.3.11",
+   "nazwa": "Zajęcie Brześcia Litewskiego",
+   "data": "26 sierpnia 1915 r.",
+   "lat": 52.109,
+   "lng": 23.717,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy",
+    "Austro-Węgry"
+   ],
+   "opis": "26 sierpnia 1915 r. (13 sierpnia według kalendarza juliańskiego) wojska niemieckie i austro-węgierskie zajęły rosyjską twierdzę Brześć Litewski (dziś Brześć). Twierdza zamykała drogi na Kobryń i Pińsk, choć rosyjscy dowódcy uważali jej umocnienia za przestarzałe. Od południa i zachodu podeszły do niego 18 sierpnia armie feldmarsz. Augusta von Mackensena. Na przedpolu broniła się rosyjska 3. Armia, w której skład włączono samą twierdzę. Stawka początkowo kazała trzymać Brześć, lecz gen. Michaił Aleksiejew uznał, że nie może wydzielić wystarczającej załogi bez osłabienia armii w polu. Mackensen próbował obejść twierdzę z obu stron, ale silny opór na zachód od niej pokrzyżował ten plan. Rosjanie ewakuowali załogę, wysadzili mosty i dołączyli garnizon do wojsk polowych, a miasto spłonęło. Nacierający przełamali zewnętrzne pozycje i weszli do opuszczonej twierdzy, gdy ariergardy cofały się na Kobryń. Nie doszło więc do masowej kapitulacji jak w Modlinie, gdzie do niewoli dostało się co najmniej 80 000 ludzi. Po zajęciu Brześcia niemieckie dowództwo skierowało dziewięć dywizji do Serbii i Francji, a pościg w bagnistym Polesiu stracił tempo.",
+   "opisZrodla": "1) [E. von Falkenhayn, General Headquarters 1914-1916 and its Critical Decisions, Hutchinson & Co., Londyn 1919, s. 129-133](https://archive.org/details/generalheadquart00falk); 2) [J. N. Daniłow, Rossija w mirowoj wojnie 1914-1915 gg., Słowo, Berlin 1924, s. 379](https://archive.org/details/danilovjunrossijavmirovojvojne19141950); 3) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson & Co., Londyn 1919, s. 157](https://archive.org/details/mywarmemories19101lude); 4) [A. M. Zajonczkowski, Mirowaja wojna 1914-1918, Gosudarstwiennoje wojennoje izdatielstwo, Moskwa 1931, s. 211](https://archive.org/details/19141918_202004); 5) [Stratiegiczeskij oczerk wojny 1914-1918 gg., cz. 4, Wysszyj wojennyj riedakcyonnyj sowiet, Moskwa 1922, s. 98-99](https://archive.org/details/strategicheskijocherkvojny19141918ggc29); 6) [B. Gourko, War and Revolution in Russia 1914-1917, Macmillan, Nowy Jork 1919, s. 145-147](https://archive.org/details/warrevolutioninr00gurk)",
+   "opisUwagi": "Falkenhayn datuje zajęcie twierdzy na 25 sierpnia, Ludendorff, Daniłow i inne źródła na 26 sierpnia."
+  },
+  {
+   "id": "iw131-3-12",
+   "typ": "znacznik",
+   "nr": "131.3.12",
+   "nazwa": "Austro-Węgry zajmują Łuck",
+   "data": "31 sierpnia 1915 r.",
+   "lat": 50.7578,
+   "lng": 25.3502,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Austro-Węgry"
+   ],
+   "opis": "31 sierpnia 1915 r. (18 sierpnia według kalendarza juliańskiego) wojska austro-węgierskie zajęły Łuck na Wołyniu. Szef austro-węgierskiego Sztabu Generalnego gen. Franz Conrad von Hötzendorf chciał obejść prawe skrzydło Frontu Południowo-Zachodniego i zepchnąć je na południe. 26 sierpnia ruszyła spod Kowla i Włodzimierza 1. Armia gen. Paula Puhallo. Broniła się 8. Armia gen. Aleksieja Brusiłowa, której skrzydło osłaniały kawaleria i dopiero przybywające oddziały XXXIX Korpusu. 28 sierpnia atakujący przeszli Styr pod Rożyszczami, a dzień później kawaleria przecięła kolej koło Kiwerc. 30 sierpnia zdobyli tamtejszą stację, około 2000 jeńców, sześć karabinów maszynowych i pięć lokomotyw. Umocnienia Łucka zwrócono głównie na południe, dlatego uderzenie z zachodu i północy zmusiło Brusiłowa do rozkazu odwrotu za Styr. Rano 31 sierpnia austro-węgierski 59. Pułk Piechoty zdobył dworzec i koszary, po czym wszedł do miasta, gdzie przejął skład mąki. Rosjanie wycofali się jednak z bronią w ręku, a Conrad zarzucił Puhallo, że atakował od czoła, zamiast okrążać. Zdobycie Łucka otworzyło drogę na Równe i skłoniło Rosjan do przygotowania kontrataku.",
+   "opisZrodla": "1) [E. Glaise-Horstenau (kier.), Österreich-Ungarns letzter Krieg 1914-1918, t. 3: Das Kriegsjahr 1915, cz. 2, Verlag der Militärwissenschaftlichen Mitteilungen, Wiedeń 1932, s. 56-66](https://archive.org/details/sterreichungar03austuoft); 2) S. Czerep, Łuck 1916, Bellona (seria Historyczne Bitwy), Warszawa 2002, s. 12-13; 3) [A. A. Brusiłow, Moi wospominanija, Gosudarstwiennoje izdatielstwo, Moskwa-Leningrad 1929, s. 144-146](https://archive.org/details/moivospominanija90); 4) [J. N. Daniłow, Rossija w mirowoj wojnie 1914-1915 gg., Słowo, Berlin 1924, s. 380](https://archive.org/details/danilovjunrossijavmirovojvojne19141950); 5) [Stratiegiczeskij oczerk wojny 1914-1918 gg., cz. 4, Wysszyj wojennyj riedakcyonnyj sowiet, Moskwa 1922, s. 124-126](https://archive.org/details/strategicheskijocherkvojny19141918ggc29)",
+   "opisUwagi": "Danych o stratach obu stron w walkach o samo miasto otwarte źródła nie podają."
+  },
+  {
+   "id": "iw131-3-13",
+   "typ": "znacznik",
+   "nr": "131.3.13",
+   "nazwa": "Zdobycie Grodna",
+   "data": "1-2 września 1915 r.",
+   "lat": 53.6758,
+   "lng": 23.8289,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "W dniach 1-2 września 1915 r. (19-20 sierpnia według kalendarza juliańskiego) wojska niemieckie zdobyły rosyjską twierdzę Grodno nad Niemnem. Po upadku Kowna była to ostatnia rosyjska twierdza na zachodnim brzegu tej rzeki. 28 sierpnia feldmarsz. Paul von Hindenburg polecił ją zdobyć 8. Armii gen. von Scholtza. Rosjanie nie zamierzali bronić się w okrążeniu, gdyż Stawka uznała forty tylko za odcinek pozycji polowej. Ich wojska miały zatrzymać Niemców na linii Grodno - Indura przez trzy dni, by dokończyć prace w mieście. 1 września niemiecka 75. Dywizja Rezerwowa opanowała forty południowo-zachodnie. 2 września nacierający przeszli Niemen i zajęli miasto po walkach ulicznych, a na Kotrze napotkali kolejną linię oporu. Rosjanie wycofali garnizon, lecz zostawili między innymi około tysiąca ton cukru. Załoga nie poszła do niewoli jak w Modlinie, lecz dołączyła do cofających się armii polowych. Po utracie Grodna front Niemna przestał istnieć, a rosyjskie Naczelne Dowództwo skupiło się na obronie Wilna i Dyneburga.",
+   "opisZrodla": "1) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson & Co., Londyn 1919, s. 161](https://archive.org/details/mywarmemories19101lude); 2) [A. M. Zajonczkowski, Mirowaja wojna 1914-1918, Gosudarstwiennoje wojennoje izdatielstwo, Moskwa 1931, s. 212](https://archive.org/details/19141918_202004); 3) [E. von Falkenhayn, General Headquarters 1914-1916 and its Critical Decisions, Hutchinson & Co., Londyn 1919, s. 133-137](https://archive.org/details/generalheadquart00falk); 4) [A. Knox, With the Russian Army 1914-1917, t. 1, Hutchinson & Co., Londyn 1921, s. 328](https://archive.org/details/withrussianarmy101knoxuoft); 5) [Stratiegiczeskij oczerk wojny 1914-1918 gg., cz. 4, Wysszyj wojennyj riedakcyonnyj sowiet, Moskwa 1922, s. 99-104](https://archive.org/details/strategicheskijocherkvojny19141918ggc29); 6) [B. Gourko, War and Revolution in Russia 1914-1917, Macmillan, Nowy Jork 1919, s. 145](https://archive.org/details/warrevolutioninr00gurk)",
+   "opisUwagi": "Lista podaje 1-3 września. Ludendorff i Zajonczkowski datują zajęcie miasta na 2 września, a Falkenhayn szturm na 4 września. Strat obu stron otwarte źródła nie podają."
+  },
+  {
+   "id": "iw131-3-14",
+   "typ": "znacznik",
+   "nr": "131.3.14",
+   "nazwa": "Mikołaj II obejmuje naczelne dowództwo",
+   "data": "5 września 1915 r.",
+   "lat": 53.9088,
+   "lng": 30.3404,
+   "symbol": "rozkaz",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Rosja"
+   ],
+   "opis": "5 września 1915 r. (23 sierpnia według kalendarza juliańskiego) cesarz Mikołaj II objął w Mohylewie naczelne dowództwo armii rosyjskiej. Doszło do tego po utracie Królestwa Polskiego i Kowna, gdy Stawka przeniosła się z Baranowicz na wschód. Cesarz zastąpił wielkiego księcia Mikołaja Mikołajewicza, którego mianował namiestnikiem i dowódcą wojsk na Kaukazie. Jego decyzję przywiózł do Mohylewa minister wojny gen. Poliwanow, który potem pojechał z tą wiadomością do głównej kwatery frontu. Szefem sztabu został gen. Michaił Aleksiejew, który odtąd faktycznie kierował operacjami. Gen. Nikołaj Januszkiewicz i gen. Jurij Daniłow stracili dotychczasowe stanowiska, a kwatermistrzem generalnym został gen. Michaił Pustowojtienko. W pierwszym rozkazie cesarz zapewnił wojsko o niezachwianej pewności ostatecznego zwycięstwa. Brytyjski attaché Alfred Knox zanotował niemal powszechne obawy oficerów, a plotki przypisywały zmianę cesarzowej i Rasputinowi. Aleksiejew kierował trzema frontami, bo 30 sierpnia dotychczasowy Front Północno-Zachodni podzielono na Północny i Zachodni. Wielki książę wyjechał na Kaukaz dwa dni później, a monarcha pozostał naczelnym wodzem i odtąd osobiście odpowiadał za losy kampanii.",
+   "opisZrodla": "1) [J. N. Daniłow, Rossija w mirowoj wojnie 1914-1915 gg., Słowo, Berlin 1924, s. 381-384](https://archive.org/details/danilovjunrossijavmirovojvojne19141950); 2) [S. Anisimova, General Headquarters (Russian Empire), 1914-1918-online, Freie Universität Berlin 2021](https://encyclopedia.1914-1918-online.net/article/general-headquarters-russian-empire/); 3) [A. Knox, With the Russian Army 1914-1917, t. 1, Hutchinson & Co., Londyn 1921, s. 329-334](https://archive.org/details/withrussianarmy101knoxuoft); 4) [A. M. Zajonczkowski, Mirowaja wojna 1914-1918, Gosudarstwiennoje wojennoje izdatielstwo, Moskwa 1931, s. 212-213](https://archive.org/details/19141918_202004); 5) [Stratiegiczeskij oczerk wojny 1914-1918 gg., cz. 4, Wysszyj wojennyj riedakcyonnyj sowiet, Moskwa 1922, s. 104](https://archive.org/details/strategicheskijocherkvojny19141918ggc29); 6) S. Czerep, Łuck 1916, Bellona (seria Historyczne Bitwy), Warszawa 2002, s. 12",
+   "opisUwagi": "Dokumenty wojsk przeciwnika nie dotyczą tej decyzji, dlatego opis opiera się na źródłach rosyjskich, brytyjskim i nowszym opracowaniu."
+  },
+  {
+   "id": "iw131-3-15",
+   "typ": "znacznik",
+   "nr": "131.3.15",
+   "nazwa": "Rosyjskie przeciwuderzenia pod Tarnopolem i Łuckiem",
+   "data": "7 września - 15 października 1915 r.",
+   "lat": 50.1,
+   "lng": 25.4,
+   "symbol": "ofensywa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Rosja"
+   ],
+   "opis": "Od 7 września do 15 października 1915 r. (od 25 sierpnia do 2 października według kalendarza juliańskiego) wojska rosyjskie kontratakowały pod Tarnopolem i Łuckiem. Austro-węgierska ofensywa z końca sierpnia zagroziła Równemu i prawemu skrzydłu Frontu Południowo-Zachodniego gen. Nikołaja Iwanowa. Najpierw uderzyły 11. Armia gen. Dmitrija Szczerbaczowa i 9. Armia gen. Płatona Leczyckiego, a potem 8. Armia gen. Aleksieja Brusiłowa. Przeciw sobie miały armie austro-węgierskie i Armię Południową gen. Felixa von Bothmera. Pod Trembowlą Rosjanie zrobili wyłom szeroki na około 40 km i doszli do wzgórz nad Strypą, ale niemieckie dywizje utrzymały pozycje pod Tarnopolem. W połowie września Brusiłow przełamał front pod Derażnem i zmusił austro-węgierską 4. Armię do odwrotu za Styr. 23 września jego wojska odbiły Łuck, lecz nadciągnęła niemiecka grupa gen. Friedricha von Geroka. W nocy z 25 na 26 września Rosjanie oddali miasto na rozkaz Iwanowa, a październikowe walki nie zmieniły już linii frontu. Armie austro-węgierskie straciły około 230 000 ludzi, z czego według danych rosyjskich blisko 100 000 poszło do niewoli. Niemcy przejęli dowodzenie na Wołyniu, a dywizje przeznaczone przeciw Serbii zostały na wschodzie.",
+   "opisZrodla": "1) [E. Glaise-Horstenau (kier.), Österreich-Ungarns letzter Krieg 1914-1918, t. 3: Das Kriegsjahr 1915, cz. 2, Verlag der Militärwissenschaftlichen Mitteilungen, Wiedeń 1932, s. 97-162, 175-182](https://archive.org/details/sterreichungar03austuoft); 2) S. Czerep, Łuck 1916, Bellona (seria Historyczne Bitwy), Warszawa 2002, s. 13-18; 3) [Stratiegiczeskij oczerk wojny 1914-1918 gg., cz. 4, Wysszyj wojennyj riedakcyonnyj sowiet, Moskwa 1922, s. 125-127](https://archive.org/details/strategicheskijocherkvojny19141918ggc29); 4) [A. A. Brusiłow, Moi wospominanija, Gosudarstwiennoje izdatielstwo, Moskwa-Leningrad 1929, s. 146-149](https://archive.org/details/moivospominanija90); 5) [J. N. Daniłow, Rossija w mirowoj wojnie 1914-1915 gg., Słowo, Berlin 1924, s. 380](https://archive.org/details/danilovjunrossijavmirovojvojne19141950); 6) [E. von Falkenhayn, General Headquarters 1914-1916 and its Critical Decisions, Hutchinson & Co., Londyn 1919, s. 149-150](https://archive.org/details/generalheadquart00falk)",
+   "opisUwagi": "Daniłow datuje pierwsze uderzenie na 8 września, a rosyjski „Stratiegiczeskij oczerk” na 10 września. Rosyjskich strat otwarte źródła nie podają."
+  },
+  {
+   "id": "iw131-3-16",
+   "typ": "ruch",
+   "nr": "131.3.16",
+   "nazwa": "Kawaleria niemiecka → przełamanie pod Święcianami",
+   "data": "9 września - 2 października 1915 r.",
+   "pkt": [
+    [
+     55.25,
+     24.75
+    ],
+    [
+     55.167,
+     26
+    ],
+    [
+     54.48,
+     26.396
+    ],
+    [
+     54.491,
+     26.911
+    ],
+    [
+     54.86,
+     26.72
+    ]
+   ],
+   "kolor": "#ffd600",
+   "rodzajRuchu": "przelamanie",
+   "grubosc": 6,
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Od 9 września do 2 października 1915 r. (od 27 sierpnia do 19 września według kalendarza juliańskiego) niemiecka kawaleria przełamała front pod Święcianami i wtargnęła na tyły wojsk rosyjskich. Feldmarsz. Paul von Hindenburg chciał przeciąć linie kolejowe na wschód od Wilna i okrążyć rosyjską 10. Armię. Uderzał VI Korpus Kawalerii gen. von Garniera, który z trzech dywizji urósł do pięciu lub sześciu. Ruszył spod Wiłkomierza w lukę między rosyjskimi 5. a 10. Armią i odrzucił konnicę generałów Kaznakowa i Tiulina. 13 września zajął Nowe Święciany, a następnego dnia dotarł do Smorgoni i Wilejki, ponad 100 km od punktu wyjścia. Patrole uszkodziły na kilka godzin tor z Mińska do Smoleńska. Pod Mołodecznem kawalerzystów zatrzymała rosyjska piechota, a własna szła kilka dni za nimi. Gen. Michaił Aleksiejew ściągnął na zagrożony odcinek 2. Armię, która odbiła Smorgonie i 26 września Wilejkę. 27 września Hindenburg wstrzymał natarcie, a do 2 października front ustalił się między jeziorami Dryświaty i Narocz a Smorgoniami. Rajd wymusił opuszczenie Wilna, lecz zakończył się bez okrążenia, a obie strony przeszły na wschodzie do wojny pozycyjnej.",
+   "opisZrodla": "1) [A. M. Zajonczkowski, Mirowaja wojna 1914-1918, Gosudarstwiennoje wojennoje izdatielstwo, Moskwa 1931, s. 212](https://archive.org/details/19141918_202004); 2) [N. Jewsiejew, Swiencianskij proryw, Izdanije Wojennoj akademii RKKA, Moskwa 1933, s. 44-71](https://archive.org/details/evseevnfsventsjanskijproryv1915g30); 3) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson & Co., Londyn 1919, s. 167-171](https://archive.org/details/mywarmemories19101lude); 4) [A. Knox, With the Russian Army 1914-1917, t. 1, Hutchinson & Co., Londyn 1921, s. 336-343](https://archive.org/details/withrussianarmy101knoxuoft); 5) [Stratiegiczeskij oczerk wojny 1914-1918 gg., cz. 4, Wysszyj wojennyj riedakcyonnyj sowiet, Moskwa 1922, s. 115-124](https://archive.org/details/strategicheskijocherkvojny19141918ggc29); 6) [E. von Falkenhayn, General Headquarters 1914-1916 and its Critical Decisions, Hutchinson & Co., Londyn 1919, s. 138-140](https://archive.org/details/generalheadquart00falk)",
+   "opisUwagi": "Ponowne zajęcie Smorgoni przez Rosjan źródła datują na 19-21 września. Imienia gen. von Garniera i liczby strat kawalerii otwarte źródła nie podają."
+  },
+  {
+   "id": "iw131-3-17",
+   "typ": "znacznik",
+   "nr": "131.3.17",
+   "nazwa": "Walki o Dyneburg",
+   "data": "wrzesień - listopad 1915 r.",
+   "lat": 55.8833,
+   "lng": 26.5333,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy",
+    "Rosja"
+   ],
+   "opis": "Od 9 września do listopada 1915 r. (od 27 sierpnia według kalendarza juliańskiego) wojska niemieckie bezskutecznie próbowały zdobyć Dyneburg (dziś Daugavpils) nad Dźwiną. Miasto osłaniało linię kolejową z Piotrogrodu do Warszawy i drogę ku rosyjskiej stolicy. Atakowała Armia Niemna gen. Ottona von Belowa razem z sąsiednimi oddziałami 10. Armii. Broniła się rosyjska 5. Armia gen. Pawła Plehwego, podległa dowódcy Frontu Północnego gen. Nikołajowi Ruzskiemu. Niemcy odepchnęli ją spod Nowoaleksandrowska (dziś Zarasai), a rosyjski III Korpus w forsownym marszu przeszedł około 80 km, by zdążyć na przyczółek. Pierwsze natarcia do 14 września załamały się na pozycjach na lewym brzegu rzeki. 20 września gen. Michaił Aleksiejew uprzedził dowódców, że osobiście odpowiadają za utrzymanie Dyneburga. Niemcy ponawiali szturmy do końca października, aż gen. Erich Ludendorff nakazał je przerwać z powodu wyczerpania wojsk i braku amunicji. W listopadzie walki przygasły wraz z mrozami, a Rosjanie zachowali przyczółki pod Dyneburgiem, Jakobsztadem i Rygą. Linia Dźwiny pozostała w ich rękach, a front na tym odcinku zastygł w okopach.",
+   "opisZrodla": "1) [A. M. Zajonczkowski, Mirowaja wojna 1914-1918, Gosudarstwiennoje wojennoje izdatielstwo, Moskwa 1931, s. 211-213](https://archive.org/details/19141918_202004); 2) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson & Co., Londyn 1919, s. 168-170](https://archive.org/details/mywarmemories19101lude); 3) [A. Knox, With the Russian Army 1914-1917, t. 1, Hutchinson & Co., Londyn 1921, s. 325, 337, 344-350](https://archive.org/details/withrussianarmy101knoxuoft); 4) [Stratiegiczeskij oczerk wojny 1914-1918 gg., cz. 4, Wysszyj wojennyj riedakcyonnyj sowiet, Moskwa 1922, s. 115-119, 124-125](https://archive.org/details/strategicheskijocherkvojny19141918ggc29); 5) [B. Gourko, War and Revolution in Russia 1914-1917, Macmillan, Nowy Jork 1919, s. 148](https://archive.org/details/warrevolutioninr00gurk); 6) [E. von Falkenhayn, General Headquarters 1914-1916 and its Critical Decisions, Hutchinson & Co., Londyn 1919, s. 148](https://archive.org/details/generalheadquart00falk)",
+   "opisUwagi": "Danych o stratach obu stron otwarte źródła nie podają. Koniec walk w listopadzie jest umowny: źródła piszą o stopniowym wygaszaniu."
+  },
+  {
+   "id": "iw131-3-18",
+   "typ": "znacznik",
+   "nr": "131.3.18",
+   "nazwa": "Niemcy zajmują Wilno",
+   "data": "18 września 1915 r.",
+   "lat": 54.6892,
+   "lng": 25.2798,
+   "symbol": "zajecie-bez-walk",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "18 września 1915 r. (5 września według kalendarza juliańskiego) wojska niemieckie zajęły Wilno, które Rosjanie opuścili w nocy. Miasto miało około 200 000 mieszkańców i było siedzibą okręgu wojskowego oraz węzłem kolejowym. Droga do niego stanęła otworem po sierpniowym upadku Kowna. Nacierała niemiecka 10. Armia gen. Hermanna von Eichhorna z grupy feldmarsz. Paula von Hindenburga. Broniła się rosyjska 10. Armia gen. Radkiewicza, wzmocniona gwardią i korpusami ściągniętymi z Polski. Pod koniec sierpnia Rosjanie zatrzymali Niemców pod Nowymi Trokami i Podbrzeziem. 9 września Eichhorn uderzył lewym skrzydłem na północ od miasta, a kawaleria weszła daleko na rosyjskie tyły. Gen. Michaił Aleksiejew nakazał wtedy odejść na linię Michaliszki - Oszmiana - Nowogródek, zaczynając w nocy z 17 na 18 września. Hindenburg liczył na kilkaset tysięcy jeńców, lecz okrążenie się nie powiodło, a Falkenhayn odmówił wzmocnienia ofensywy dodatkowym korpusem. Zdobycie Wilna było ostatnim wielkim sukcesem niemieckiej ofensywy w 1915 r., a miasto na ponad trzy lata trafiło pod niemiecką okupację.",
+   "opisZrodla": "1) [Stratiegiczeskij oczerk wojny 1914-1918 gg., cz. 4, Wysszyj wojennyj riedakcyonnyj sowiet, Moskwa 1922, s. 116-119](https://archive.org/details/strategicheskijocherkvojny19141918ggc29); 2) [A. Knox, With the Russian Army 1914-1917, t. 1, Hutchinson & Co., Londyn 1921, s. 336-342](https://archive.org/details/withrussianarmy101knoxuoft); 3) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson & Co., Londyn 1919, s. 165-171](https://archive.org/details/mywarmemories19101lude); 4) [P. von Hindenburg, Out of My Life, Cassell and Company, Londyn 1920, s. 142-143](https://archive.org/details/outofmylife00hinduoft); 5) [E. von Falkenhayn, General Headquarters 1914-1916 and its Critical Decisions, Hutchinson & Co., Londyn 1919, s. 133-141](https://archive.org/details/generalheadquart00falk); 6) [M. Pečiulis, Pirmojo pasaulinio karo veiksmai Lietuvos teritorijoje 1915 m. rugpjūčio pabaigoje-rugsėjo mėnesį, „Karo archyvas”, Wilno, s. 63-67](https://journals.lka.lt/journal/ka/article/703/file/pdf); 7) [A. M. Zajonczkowski, Mirowaja wojna 1914-1918, Gosudarstwiennoje wojennoje izdatielstwo, Moskwa 1931, s. 211-212](https://archive.org/details/19141918_202004)",
+   "opisUwagi": "Lista podaje 18-19 września, źródła rosyjskie i brytyjskie wskazują noc z 17 na 18 września i dzień następny. Strat w walkach o miasto otwarte źródła nie podają."
+  },
+  {
+   "id": "iw131-3-19",
+   "typ": "znacznik",
+   "nr": "131.3.19",
+   "nazwa": "Zarząd Ober Ost na Litwie, w Kurlandii i na Białorusi",
+   "data": "listopad 1915 r. - listopad 1918 r.",
+   "lat": 54.9016,
+   "lng": 23.9091,
+   "symbol": "rzad",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Od listopada 1915 r. do listopada 1918 r. niemieckie dowództwo na Wschodzie, w skrócie Ober Ost, zarządzało Litwą, Kurlandią i częścią Białorusi. Wcześniej ziemie te należały do Rosji, a po wielkim odwrocie były spustoszone i częściowo wyludnione. Armia potrzebowała stamtąd żywności, drewna i spokojnego zaplecza, dlatego nie dopuściła do powstania cywilnego gubernatorstwa jak w Warszawie. Zarząd w Kownie zorganizował gen. Erich Ludendorff, szef sztabu feldmarsz. Paula von Hindenburga, a 7 czerwca 1916 r. wydano jednolity statut administracyjny. W 1915 r. wyznaczono sześć okręgów, które do 1917 r. połączono w trzy: Kurlandię, Litwę i Białystok-Grodno. Od początku 1916 r. ludność spędzano do kolumn roboczych, a od października tego roku do batalionów pracy, w których panowały głód i choroby. W 1917 r. Niemcy dopuścili powołanie rad krajowych, lecz bez rzeczywistej władzy. Rekwizycje koni, bydła i zboża zrujnowały gospodarkę, a według historyka Kaia-Achima Klarego wraz z pracą przymusową spowodowały śmierć tysięcy ludzi. Obszar liczył około 110 000 km² i 3 000 000 mieszkańców. Ludendorff przedstawiał zarząd jako dzieło porządku, natomiast historycy opisują go jako wojskowe państwo nastawione na eksploatację.",
+   "opisZrodla": "1) [K.-A. Klare, Ober Ost, 1914-1918-online, Freie Universität Berlin 2015](https://encyclopedia.1914-1918-online.net/article/ober-ost/); 2) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson & Co., Londyn 1919, s. 177-205](https://archive.org/details/mywarmemories19101lude); 3) [E. Gimžauskas, Priverstinio darbo batalionai Vokietijos okupuotoje Lietuvoje 1916-1918 m., „Lituanistica” 2025, nr 3 (streszczenie)](https://www.lituanistika.lt/content/75372); 4) [P. von Hindenburg, Out of My Life, Cassell and Company, Londyn 1920, s. 147](https://archive.org/details/outofmylife00hinduoft)",
+   "opisUwagi": "Gimžauskas datuje powołanie Ober Ost na wrzesień 1915 r., a Ludendorff organizowanie zarządu w Kownie na koniec października. Rosyjskiego źródła o tej okupacji nie udało się otworzyć."
+  },
+  {
+   "id": "iw131-3-20",
+   "typ": "znacznik",
+   "nr": "131.3.20",
+   "nazwa": "Bitwa noworoczna w Besarabii i nad Strypą",
+   "data": "27 grudnia 1915 r. - 26 stycznia 1916 r.",
+   "lat": 48.36,
+   "lng": 26.05,
+   "symbol": "ofensywa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Rosja"
+   ],
+   "opis": "Od 27 grudnia 1915 r. do 26 stycznia 1916 r. (od 14 grudnia do 13 stycznia według kalendarza juliańskiego) wojska rosyjskie bez powodzenia atakowały pozycje austro-węgierskie w Besarabii i nad Strypą. Rosyjskie dowództwo chciało odciążyć pokonaną Serbię i przyciągnąć do wojny Rumunię. Ofensywę prowadził Front Południowo-Zachodni gen. Nikołaja Iwanowa siłami 7. Armii gen. Dmitrija Szczerbaczowa i 9. Armii gen. Płatona Leczyckiego. Główny ciężar obrony dźwigała austro-węgierska 7. Armia gen. Karla von Pflanzer-Baltina. 27 grudnia 9. Armia ruszyła na Rarańczę koło Czerniowiec, lecz utknęła przed zasiekami. 29 grudnia 7. Armia uderzyła nad Strypą i w trzy dni zajęła dwie lub trzy linie okopów, ale nie przebiła się głębiej. 7 stycznia turkiestańscy strzelcy wdarli się na wzgórza pod Kujdanowem, skąd wyparły ich kontrataki, a kolejne szturmy pod Rarańczą nie zmieniły położenia. 26 stycznia szef sztabu Stawki gen. Michaił Aleksiejew wstrzymał operację. Straty austro-węgierskie przekroczyły 30 000 ludzi, a rosyjskie wyniosły od około 47 000 według danych rosyjskich do 70 000 według austriackich. Klembowski i Brusiłow tłumaczyli porażkę zbyt wąskim odcinkiem, rozproszeniem sił, słabym rozpoznaniem i błotem.",
+   "opisZrodla": "1) [E. Glaise-Horstenau (kier.), Österreich-Ungarns letzter Krieg 1914-1918, t. 4: Das Kriegsjahr 1916, cz. 1, Verlag der Militärwissenschaftlichen Mitteilungen, Wiedeń 1933, s. 3-30](https://archive.org/details/sterreichungar04austuoft); 2) [W. N. Klembowskij, Stratiegiczeskij oczerk wojny 1914-1918 gg., cz. 5, Moskwa 1920, s. 9-15](https://archive.org/details/strategicheskijocherkvojny19141918ggm17); 3) [A. A. Brusiłow, Moi wospominanija, Gosudarstwiennoje izdatielstwo, Moskwa-Leningrad 1929, s. 158-159](https://archive.org/details/moivospominanija90)",
+   "opisUwagi": "Klembowski podaje rosyjskie straty 511 oficerów i 46 292 szeregowych w walkach od 27 grudnia. Historia austriacka szacuje je na około 70 000."
+  }
+ ],
+ "kroki": [
+  {
+   "typ": "kamera",
+   "srodek": [
+    52.1,
+    23.2
+   ],
+   "zoom": 6.2,
+   "lot": 0,
+   "kalendarz": false
+  },
+  {
+   "typ": "plansza",
+   "styl": "czolowka",
+   "autor": "I wojna światowa · rozdział 11",
+   "tytul": "Front wschodni w 1915 roku",
+   "podtytul": "styczeń 1915 - styczeń 1916",
+   "tekst": "Państwa centralne przełamują front pod Gorlicami. Rosja w kilka miesięcy traci Galicję, Królestwo Polskie, Litwę i Kurlandię.",
+   "rozdzial": "Wstęp",
+   "kalendarz": false,
+   "wazna": true,
+   "en": {
+    "autor": "World War I · chapter 11",
+    "tytul": "The Eastern Front in 1915",
+    "podtytul": "January 1915 – January 1916",
+    "tekst": "The Central Powers break the front at Gorlice. In a few months Russia loses Galicia, the Kingdom of Poland, Lithuania and Courland.",
+    "rozdzial": "Introduction"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "finlandia-ksiestwo-1914",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Zima: Karpaty, Mazury, Przemyśl",
+   "podtytul": "styczeń – kwiecień 1915",
+   "tekst": "Dwie armie zamarzają na przełęczach Karpat. Przemyśl się poddaje.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "zima",
+   "en": {
+    "tytul": "Winter: the Carpathians, Masuria, Przemyśl",
+    "podtytul": "January – April 1915",
+    "tekst": "Two armies freeze on the Carpathian passes. Przemyśl surrenders."
+   }
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    51.3,
+    22.3
+   ],
+   "zoom": 6.4,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-1-1",
+   "tekst": "Dwie armie walczą o ośnieżone przełęcze przy mrozie do 25 stopni. Żadna nie osiąga celu.",
+   "kalendarz": "23 stycznia – połowa kwietnia 1915",
+   "zoom": 6.7,
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-os-franz-conrad-von-hotzendorf.jpg",
+   "portretPodpis": "Franz Conrad von Hötzendorf, szef austro-węgierskiego Sztabu Generalnego",
+   "portretZrodlo": "Harris & Ewing Collection · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:HOTZENDORF,_GEN._CONRAD_VON._GENERAL_STAFF,_GERMANY_(cropped).jpg",
+   "en": {
+    "tytul": "The winter war in the Carpathians",
+    "tekst": "Two armies fight for snowbound passes in temperatures as low as −25 °C. Neither achieves its aim.",
+    "notatka": "Ask: why fight in the mountains in winter? What was at stake?",
+    "portretPodpis": "Franz Conrad von Hötzendorf, chief of the Austro-Hungarian General Staff",
+    "licznik": {
+     "opis": "infantry in the attack"
+    }
+   },
+   "snieg": true,
+   "odglosy": "wiatr",
+   "notatka": "Zapytaj: po co walczyć w górach zimą? Co było stawką?",
+   "licznik": {
+    "do": 175000,
+    "opis": "żołnierzy piechoty w natarciu"
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Ignacy_Pawe%C5%82_Fudakowski_-_Ranni_rosyjskiego_12_Dywizjonu_Artylerii_Mo%C5%BAdzierzy_w_Galicji_lub_na_S%C5%82owacji_(94-12-1).jpg?width=1280",
+   "tytul": "Ranni rosyjscy artylerzyści po opatrzeniu",
+   "podpis": "Zima 1914-1915",
+   "zrodlo": "Ignacy Paweł Fudakowski · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Ignacy_Pawe%C5%82_Fudakowski_-_Ranni_rosyjskiego_12_Dywizjonu_Artylerii_Mo%C5%BAdzierzy_w_Galicji_lub_na_S%C5%82owacji_(94-12-1).jpg",
+   "en": {
+    "tytul": "Wounded Russian gunners after treatment",
+    "podpis": "The winter of 1914-1915"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-1-1b",
+   "tekst": "Dwie armie idą w głębokim śniegu na odsiecz Przemyśla. Rosjanie kontratakują i marsz grzęźnie w górach.",
+   "kalendarz": "23 stycznia – 5 lutego 1915",
+   "kamera": true,
+   "zoom": 9.7,
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "28 stycznia 1915",
+     "miejsce": "Niżne Wereczki (Nyżni Worota)",
+     "gdzie": [
+      48.771,
+      23.098
+     ]
+    },
+    {
+     "data": "3 lutego 1915",
+     "miejsce": "Tuchołka",
+     "gdzie": [
+      48.9,
+      23.28
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "Austria-Hungary and Germany → over the passes to relieve Przemyśl",
+    "tekst": "Two armies march through deep snow to relieve Przemyśl. The Russians counter-attack, and the advance sticks fast in the mountains.",
+    "daty": [
+     {
+      "miejsce": "Nyzhni Vorota"
+     },
+     {
+      "miejsce": "Tukholka"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-1-1a",
+   "tekst": "Armia Południowa zdobywa Przełęcz Użocką, ale pod Koziową utyka na dwa miesiące.",
+   "kalendarz": "23 stycznia – 26 kwietnia 1915",
+   "kamera": true,
+   "zoom": 6.5,
+   "en": {
+    "tytul": "The fighting for the Uzhok Pass and Koziowa",
+    "tekst": "The South Army takes the Uzhok Pass, but is stuck at Koziowa for two months."
+   },
+   "ostrzal": "artyleria"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-1-1c",
+   "tekst": "Austro-węgierska 2. Armia znów idzie na Przemyśl. Mróz, śnieżyca i Rosjanie zatrzymują ją w górach.",
+   "kalendarz": "27 lutego – 18 marca 1915",
+   "zoom": 7.1,
+   "en": {
+    "tytul": "The 2nd Army's second offensive",
+    "tekst": "The Austro-Hungarian 2nd Army advances on Przemyśl again. Frost, blizzards and the Russians stop it in the mountains."
+   }
+  },
+  {
+   "typ": "pytanie",
+   "pytanie": "Załoga Przemyśla głoduje, odsiecz nie dochodzi. Co zrobi komendant?",
+   "odpowiedzi": [
+    "Przepłynie San statkami",
+    "Zaatakuje Lwów",
+    "Wysadzi forty i się podda"
+   ],
+   "poprawna": 2,
+   "wyjasnienie": "Najpierw próbuje się przebić na wschód, ale bez skutku. 22 marca twierdza kapituluje.",
+   "kalendarz": false,
+   "en": {
+    "pytanie": "The garrison of Przemyśl is starving and no relief gets through. What will the commandant do?",
+    "odpowiedzi": [
+     "Cross the San by ship",
+     "Attack Lwów",
+     "Blow up the forts and surrender"
+    ],
+    "wyjasnienie": "First he tries to break out to the east, without success. On 22 March the fortress surrenders."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-1-1d",
+   "tekst": "Rosjanie wchodzą na grzbiet Beskidów i celują w Budapeszt. Nad Laborcem zatrzymuje ich niemiecki korpus.",
+   "kalendarz": "19 marca – 11 kwietnia 1915",
+   "kamera": true,
+   "zoom": 10,
+   "zeton": "helm",
+   "en": {
+    "tytul": "The Russians → the Łupków and Dukla passes",
+    "tekst": "The Russians climb the Beskid ridge and aim for Budapest. A German corps stops them on the Laborec."
+   },
+   "odglosy": "front"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-1-2",
+   "tekst": "Niemcy wystrzeliwują pod Bolimowem pociski z gazem. Mróz osłabia jego działanie i front prawie się nie przesuwa.",
+   "kalendarz": "31 stycznia 1915",
+   "kamera": true,
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The German gas attack at Bolimów",
+    "tekst": "The Germans fire gas shells at Bolimów. Frost weakens the gas, and the front hardly moves.",
+    "licznik": {
+     "opis": "gas shells"
+    }
+   },
+   "snieg": true,
+   "licznik": {
+    "do": 18000,
+    "opis": "pocisków gazowych"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-1-3",
+   "tekst": "Dwie niemieckie armie okrążają Rosjan w śnieżycy. Większość wojsk ucieka z kleszczy, jeden korpus kapituluje.",
+   "kalendarz": "7–22 lutego 1915",
+   "zoom": 6.4,
+   "wazna": true,
+   "efekt": "ostrzal",
+   "portret": "studio/kroniki/media/portret-os-paul-von-hindenburg.jpg",
+   "portretPodpis": "Paul von Hindenburg, niemiecki naczelny dowódca na wschodzie",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-C06886,_Paul_v._Hindenburg.jpg",
+   "en": {
+    "tytul": "The Second Battle of the Masurian Lakes",
+    "tekst": "Two German armies encircle the Russians in a blizzard. Most of the troops escape the pincers; one corps surrenders.",
+    "portretPodpis": "Paul von Hindenburg, German commander-in-chief in the east",
+    "licznik": {
+     "opis": "prisoners (German figures)"
+    }
+   },
+   "snieg": true,
+   "muzyka": "zima",
+   "licznik": {
+    "do": 110000,
+    "opis": "jeńców (dane niemieckie)"
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Winter_fighting_in_Masuria_-_German_infantry_marching.png?width=1280",
+   "tytul": "Niemiecka piechota w marszu przez śnieg",
+   "podpis": "Mazury, zima 1915 r.",
+   "zrodlo": "Martin Frost · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Winter_fighting_in_Masuria_-_German_infantry_marching.png",
+   "en": {
+    "tytul": "German infantry marching through the snow",
+    "podpis": "Masuria, winter 1915."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-1-3a",
+   "tekst": "Rosyjski XX Korpus zostaje sam w lesie. Do Grodna przedziera się kilkuset ludzi, reszta ginie lub idzie do niewoli.",
+   "kalendarz": "10–21 lutego 1915",
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The Russian XX Corps is destroyed in the Augustów Forest",
+    "tekst": "The Russian XX Corps is left alone in the forest. A few hundred men break through to Grodno; the rest die or are captured."
+   },
+   "snieg": true,
+   "okrazenie": {
+    "promien": 14
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Bread_distribution_to_15%2C000_Russian_prisoners_in_August%C3%B3w.png?width=1280",
+   "tytul": "Rozdawanie chleba rosyjskim jeńcom w Augustowie",
+   "podpis": "Luty 1915 r.",
+   "zrodlo": "Alfred Kühlewindt · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Bread_distribution_to_15,000_Russian_prisoners_in_August%C3%B3w.png",
+   "en": {
+    "tytul": "Bread is given out to Russian prisoners in Augustów",
+    "podpis": "February 1915."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-1-4",
+   "tekst": "Wojska Pflanzera-Baltina wracają do Czerniowiec. Rosjanie cofają się za Prut, a potem na Dniestr.",
+   "kalendarz": "17 lutego 1915",
+   "zoom": 6.4,
+   "en": {
+    "tytul": "Austria-Hungary retakes Chernivtsi",
+    "tekst": "Pflanzer-Baltin's troops return to Chernivtsi. The Russians withdraw behind the Prut, and then to the Dniester."
+   },
+   "snieg": false,
+   "muzyka": "glowna",
+   "odglosy": "tlum"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-1-5",
+   "tekst": "Niemcy zdobywają Przasnysz szturmem. Po trzech dniach korpusy syberyjskie zmuszają ich do odwrotu.",
+   "kalendarz": "22–27 lutego 1915",
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The Battle of Przasnysz",
+    "tekst": "The Germans storm Przasnysz. Three days later Siberian corps force them to retreat."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-1-6",
+   "tekst": "Niemcy ostrzeliwują Osowiec z najcięższych dział. Schrony wytrzymują, a Biebrza zalewa podejścia.",
+   "kalendarz": "22 lutego – 7 marca 1915",
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The shelling of Osowiec Fortress",
+    "tekst": "The Germans shell Osowiec with their heaviest guns. The shelters hold, and the Biebrza floods the approaches."
+   },
+   "okrazenie": {
+    "promien": 60
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-1-7",
+   "tekst": "Rosjanie zajmują Kłajpedę na trzy dni. Niemcy odbijają miasto i ścigają kolumnę z uprowadzonymi cywilami.",
+   "kalendarz": "17–21 marca 1915",
+   "kamera": true,
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The Russians in Memel",
+    "tekst": "The Russians occupy Memel for three days. The Germans retake the city and chase the column with the civilians it has carried off."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-1-8",
+   "tekst": "O świcie wybuchają forty Przemyśla. Załoga niszczy broń i idzie do niewoli - około 120 000 ludzi.",
+   "kalendarz": "22 marca 1915",
+   "kamera": true,
+   "zoom": 5.8,
+   "wazna": true,
+   "licznik": {
+    "do": 120000,
+    "przed": "ok.",
+    "opis": "ludzi idzie do niewoli"
+   },
+   "en": {
+    "tytul": "Przemyśl surrenders",
+    "tekst": "At dawn the forts of Przemyśl blow up. The garrison destroys its weapons and goes into captivity: about 120,000 men.",
+    "licznik": {
+     "przed": "about",
+     "opis": "men taken prisoner"
+    }
+   },
+   "efekt": "wybuch",
+   "okrazenie": {
+    "promien": 9
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9F%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%B0_%D0%B8_%D0%BB%D1%8E%D0%B4%D0%B8_1915_%D0%92%D0%B7%D1%8F%D1%82%D1%8B%D0%B9_%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B9_%D0%B0%D1%80%D0%BC%D0%B8%D0%B5%D0%B9_%D0%9F%D0%B5%D1%80%D0%B5%D0%BC%D1%8B%D1%88%D0%BB%D1%8C.jpg?width=1280",
+   "tytul": "Rosjanie w Przemyślu",
+   "podpis": "Nowe rozporządzenia na murach. Zdjęcie z rosyjskiego czasopisma z 1915 r.",
+   "zrodlo": "не известен, в первоисточнике не указан, unk · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%B0_%D0%B8_%D0%BB%D1%8E%D0%B4%D0%B8_1915_%D0%92%D0%B7%D1%8F%D1%82%D1%8B%D0%B9_%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B9_%D0%B0%D1%80%D0%BC%D0%B8%D0%B5%D0%B9_%D0%9F%D0%B5%D1%80%D0%B5%D0%BC%D1%8B%D1%88%D0%BB%D1%8C.jpg",
+   "en": {
+    "tytul": "The Russians in Przemyśl",
+    "podpis": "New orders on the walls. Photograph from a Russian magazine of 1915."
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "cytat",
+   "tekst": "Zapadnięte, blade postacie snują się po ulicach jak trupy. Ich kamienne twarze to obraz zupełnej rozpaczy.",
+   "autor": "obrońca twierdzy Przemyśl",
+   "funkcja": "zapis w dzienniku z oblężenia",
+   "data": "zima 1914/1915",
+   "zrodlo": "za: Wikipedia, „Siege of Przemyśl”; tłumaczenie własne",
+   "kalendarz": false,
+   "en": {
+    "tekst": "Sunken, pale figures wander like corpses through the streets, their stony faces a picture of utter despair.",
+    "autor": "a defender of Przemyśl",
+    "funkcja": "diary of the siege",
+    "zrodlo": "quoted in Wikipedia, “Siege of Przemyśl”"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-1-8a",
+   "tekst": "Głodna załoga rusza w śnieżycy na wschód. Rosjanie znają plan i odpierają atak przy pierwszych okopach.",
+   "kalendarz": "19 marca 1915",
+   "zoom": 6.7,
+   "ostrzal": "artyleria",
+   "en": {
+    "tytul": "The garrison's failed attempt to break out",
+    "tekst": "The starving garrison marches east in a blizzard. The Russians know the plan and beat off the attack at the first trenches."
+   },
+   "snieg": true
+  },
+  {
+   "typ": "plansza",
+   "styl": "bilans",
+   "tytul": "Zima w Karpatach",
+   "podtytul": "styczeń – kwiecień 1915",
+   "punkty": [
+    "Polegli i zmarli | Ponad 300 tys. ludzi według ocen niemieckiego muzeum historii",
+    "Mróz | Do 25 stopni",
+    "Przemyśl | Około 120 tys. ludzi idzie do niewoli",
+    "Wynik | Przełęcze prawie nie zmieniają właściciela"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "Winter in the Carpathians",
+    "podtytul": "January – April 1915",
+    "punkty": [
+     "Dead | More than 300,000 men, according to a German history museum",
+     "Frost | As low as −25 °C",
+     "Przemyśl | About 120,000 men go into captivity",
+     "Result | The passes hardly change hands"
+    ]
+   }
+  },
+  {
+   "typ": "wyczysc",
+   "zostawObszary": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Gorlice i odzyskanie Galicji",
+   "podtytul": "kwiecień – czerwiec 1915",
+   "tekst": "Po czterech godzinach ostrzału pęka front między Tarnowem a Gorlicami.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "natarcie",
+   "en": {
+    "tytul": "Gorlice and the recapture of Galicia",
+    "podtytul": "April – June 1915",
+    "tekst": "After a four-hour bombardment the front breaks between Tarnów and Gorlice."
+   },
+   "snieg": false
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    52.5,
+    22.2
+   ],
+   "zoom": 6.2,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-2-1",
+   "tekst": "Niemiecka kawaleria wpada na Żmudź: w dwa dni pokonuje 75 km. 7 maja pada Lipawa.",
+   "kalendarz": "27 kwietnia – 7 maja 1915",
+   "kamera": true,
+   "zoom": 7.7,
+   "zeton": "kon",
+   "daty": [
+    {
+     "data": "27 kwietnia 1915",
+     "miejsce": "Rosienie",
+     "gdzie": [
+      55.38,
+      23.124
+     ]
+    },
+    {
+     "data": "28 kwietnia 1915",
+     "miejsce": "Kielmy",
+     "gdzie": [
+      55.63,
+      22.935
+     ]
+    },
+    {
+     "data": "30 kwietnia 1915",
+     "miejsce": "Szawle",
+     "gdzie": [
+      55.933,
+      23.317
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "The Germans → Samogitia and Liepāja",
+    "tekst": "German cavalry bursts into Samogitia: it covers 75 km in two days. Liepāja falls on 7 May.",
+    "daty": [
+     {
+      "miejsce": "Raseiniai"
+     },
+     {
+      "miejsce": "Kelmė"
+     },
+     {
+      "miejsce": "Šiauliai"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-2-2",
+   "tekst": "Szczyt Makówki przechodzi z rąk do rąk. Walczą tu Ukraińscy Strzelcy Siczowi; tracą 42 zabitych.",
+   "kalendarz": "29 kwietnia – 4 maja 1915",
+   "kamera": true,
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The Battle of Makivka",
+    "tekst": "The summit of Makivka changes hands again and again. Ukrainian Sich Riflemen fight here; 42 of them are killed."
+   },
+   "odglosy": "front"
+  },
+  {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Dowódcy",
+   "podtytul": "maj 1915 r.",
+   "kolumny": [
+    {
+     "nazwa": "Państwa centralne",
+     "flaga": "de_emp",
+     "wiersze": [
+      "11. Armia | August von Mackensen",
+      "Szef sztabu 11. Armii | Hans von Seeckt",
+      "Austro-węgierski sztab | Franz Conrad von Hötzendorf",
+      "4. Armia | arcyksiążę Józef Ferdynand",
+      "3. Armia | Svetozar Boroević"
+     ]
+    },
+    {
+     "nazwa": "Rosja",
+     "flaga": "ru",
+     "wiersze": [
+      "Naczelny dowódca | w. książę Mikołaj Mikołajewicz",
+      "Front Południowo-Zachodni | Nikołaj Iwanow",
+      "3. Armia | Radko Dimitriew",
+      "8. Armia | Aleksiej Brusiłow"
+     ]
+    }
+   ],
+   "zrodlo": "Wikipedia, składy dowództw w hasłach o bitwach i armiach",
+   "kalendarz": false,
+   "wazna": true,
+   "en": {
+    "tytul": "Commanders",
+    "podtytul": "May 1915",
+    "zrodlo": "Wikipedia, commanders listed in the articles on the battles and armies",
+    "kolumny": [
+     {
+      "nazwa": "Central Powers",
+      "wiersze": [
+       "11th Army | August von Mackensen",
+       "Chief of staff, 11th Army | Hans von Seeckt",
+       "Austro-Hungarian staff | Franz Conrad von Hötzendorf",
+       "4th Army | Archduke Joseph Ferdinand",
+       "3rd Army | Svetozar Boroević"
+      ]
+     },
+     {
+      "nazwa": "Russia",
+      "wiersze": [
+       "Commander-in-chief | Grand Duke Nicholas",
+       "South-Western Front | Nikolai Ivanov",
+       "3rd Army | Radko Dimitriev",
+       "8th Army | Aleksei Brusilov"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-2-3",
+   "tekst": "W siedem tygodni Rosjanie tracą prawie wszystko, co zdobyli w Galicji. Do niewoli idzie około 500 000 żołnierzy.",
+   "kalendarz": "2 maja – 22 czerwca 1915",
+   "zoom": 6.4,
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "licznik": {
+    "do": 500000,
+    "przed": "ok.",
+    "opis": "rosyjskich jeńców"
+   },
+   "portret": "studio/kroniki/media/portret-os-radko-dimitrijew.jpg",
+   "portretPodpis": "Radko Dimitriew, dowódca rosyjskiej 3. Armii",
+   "portretZrodlo": "Avidius · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Radko_Dimitriev.jpg",
+   "en": {
+    "tytul": "The Gorlice operation",
+    "tekst": "In seven weeks the Russians lose almost all they had won in Galicia. About 500,000 soldiers are captured.",
+    "licznik": {
+     "przed": "about",
+     "opis": "Russian prisoners"
+    },
+    "portretPodpis": "Radko Dimitriev, commander of the Russian 3rd Army"
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/01915_Aus_der_Schlacht_von_Gorlice.jpg?width=1280",
+   "tytul": "Ranni Rosjanie wywożeni samochodem spod Gorlic",
+   "podpis": "Niemiecka pocztówka, 1915 r.",
+   "zrodlo": "Photostelle der Deutsche Südarmee · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:01915_Aus_der_Schlacht_von_Gorlice.jpg",
+   "en": {
+    "tytul": "Wounded Russians driven away from Gorlice",
+    "podpis": "A German postcard, 1915."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-2-3a",
+   "tekst": "Po czterech godzinach ostrzału rusza piechota. Pierwszego dnia do niewoli idzie 17 000 Rosjan.",
+   "kalendarz": "2–5 maja 1915",
+   "zoom": 6.4,
+   "wazna": true,
+   "en": {
+    "tytul": "The breakthrough at Gorlice and Tarnów",
+    "tekst": "After a four-hour bombardment the infantry attacks. On the first day 17,000 Russians are captured.",
+    "licznik": {
+     "przed": "about",
+     "opis": "prisoners on the first day"
+    }
+   },
+   "odglosy": "front",
+   "licznik": {
+    "przed": "ok.",
+    "do": 17000,
+    "opis": "jeńców pierwszego dnia"
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Gorlice._Fragment_zniszczonego_rynku_(1-U-1298-2).jpg?width=1280",
+   "tytul": "Zniszczony rynek w Gorlicach",
+   "podpis": "Zdjęcie z 1915 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Gorlice._Fragment_zniszczonego_rynku_(1-U-1298-2).jpg",
+   "en": {
+    "tytul": "The ruined market square in Gorlice",
+    "podpis": "Photograph of 1915."
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/OperacjaGorlicka-jency.rosyjscy.jpg?width=1280",
+   "tytul": "Rosyjscy jeńcy po bitwie pod Gorlicami",
+   "podpis": "Zdjęcie z maja 1915 r.",
+   "zrodlo": "scanned by Julo · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:OperacjaGorlicka-jency.rosyjscy.jpg",
+   "en": {
+    "tytul": "Russian prisoners after the Battle of Gorlice",
+    "podpis": "Photograph of May 1915."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-2-3c",
+   "tekst": "Rosyjska 3. Armia dochodzi do Sanu w strzępach. Sama przyznaje się do utraty ponad 100 000 ludzi.",
+   "kalendarz": "5–14 maja 1915",
+   "kamera": true,
+   "zoom": 8.8,
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "7 maja 1915",
+     "miejsce": "Krosno",
+     "gdzie": [
+      49.689,
+      21.771
+     ]
+    },
+    {
+     "data": "11 maja 1915",
+     "miejsce": "Rzeszów",
+     "gdzie": [
+      50.041,
+      21.999
+     ]
+    },
+    {
+     "data": "13 maja 1915",
+     "miejsce": "San pod Sieniawą",
+     "gdzie": [
+      50.178,
+      22.61
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "The Russian 3rd Army → retreat behind the San",
+    "tekst": "The Russian 3rd Army reaches the San in shreds. It admits to losing more than 100,000 men.",
+    "daty": [
+     {
+      "miejsce": "Krosno"
+     },
+     {
+      "miejsce": "Rzeszów"
+     },
+     {
+      "miejsce": "the San at Sieniawa"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-2-3b",
+   "tekst": "Armia Mackensena idzie z Gorlic do Sanu średnio 10 km dziennie. 15 maja zajmuje Jarosław.",
+   "kalendarz": "5–16 maja 1915",
+   "zoom": 8.9,
+   "wazna": true,
+   "daty": [
+    {
+     "data": "5 maja 1915",
+     "miejsce": "Żmigród (dziś Nowy Żmigród)",
+     "gdzie": [
+      49.604,
+      21.524
+     ]
+    },
+    {
+     "data": "7 maja 1915",
+     "miejsce": "Krosno",
+     "gdzie": [
+      49.689,
+      21.771
+     ]
+    },
+    {
+     "data": "11 maja 1915",
+     "miejsce": "Rzeszów",
+     "gdzie": [
+      50.041,
+      21.999
+     ]
+    }
+   ],
+   "portret": "studio/kroniki/media/portret-os-august-von-mackensen.png",
+   "portretPodpis": "August von Mackensen, dowódca niemieckiej 11. Armii",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:General_Feldmarschall_August_Von_Mackensen_(cropped).png",
+   "en": {
+    "tytul": "Gen. Mackensen's 11th Army → across the Wisłoka to the San",
+    "tekst": "Mackensen's army marches from Gorlice to the San at an average of 10 km a day. On 15 May it takes Jarosław.",
+    "daty": [
+     {
+      "miejsce": "Żmigród (now Nowy Żmigród)"
+     },
+     {
+      "miejsce": "Krosno"
+     },
+     {
+      "miejsce": "Rzeszów"
+     }
+    ],
+    "portretPodpis": "August von Mackensen, commander of the German 11th Army",
+    "licznik": {
+     "przed": "about",
+     "opis": "prisoners by mid-May"
+    }
+   },
+   "rzeki": [
+    "San"
+   ],
+   "kamera": "sledz",
+   "rysowanie": 4,
+   "licznik": {
+    "przed": "ok.",
+    "do": 170000,
+    "opis": "jeńców do połowy maja"
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "biogram",
+   "tytul": "August von Mackensen",
+   "lata": "1849–1945",
+   "podtytul": "generał, dowódca 11. Armii",
+   "tekst": "Przełamał front pod Gorlicami, a potem dowodził w Serbii i Rumunii. Po wojnie alianci internowali go na rok w Serbii.",
+   "plik": "studio/kroniki/media/portret-os-august-von-mackensen.png",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "kalendarz": false,
+   "en": {
+    "tytul": "August von Mackensen",
+    "lata": "1849–1945",
+    "podtytul": "general, commander of the 11th Army",
+    "tekst": "He broke the front at Gorlice and later commanded in Serbia and Romania. After the war the Allies interned him in Serbia for a year."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-2-3d",
+   "tekst": "Mackensen przerzuca przez San piętnaście mostów i skręca na Przemyśl. Linia Sanu pęka.",
+   "kalendarz": "16–26 maja 1915",
+   "zoom": 7.6,
+   "en": {
+    "tytul": "The Battle of the San at Jarosław and Radymno",
+    "tekst": "Mackensen throws fifteen bridges across the San and turns towards Przemyśl. The San line breaks."
+   },
+   "ostrzal": "artyleria",
+   "kamera": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-2-3e",
+   "tekst": "Najcięższe moździerze kruszą forty. W nocy Rosjanie wychodzą z Przemyśla, a rano wkracza pruska gwardia.",
+   "kalendarz": "31 maja – 3 czerwca 1915",
+   "zoom": 7.6,
+   "en": {
+    "tytul": "Przemyśl is retaken",
+    "tekst": "The heaviest mortars crush the forts. The Russians leave Przemyśl at night, and in the morning the Prussian Guard marches in."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-2-3f",
+   "tekst": "Szturm na szerokości 35 km rozbija pozycję gródecką. Droga do Lwowa jest wolna.",
+   "kalendarz": "16–19 czerwca 1915",
+   "zoom": 8.1,
+   "ostrzal": "artyleria",
+   "en": {
+    "tytul": "The Battle of Gródek and Rawa Ruska",
+    "tekst": "An assault on a 35 km front smashes the Gródek position. The road to Lwów is clear."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-2-3g",
+   "tekst": "Rosjanie opuszczają Lwów i zabierają 37 zakładników. Do miasta wracają wojska Austro-Węgier.",
+   "kalendarz": "22 czerwca 1915",
+   "zoom": 7.6,
+   "wazna": true,
+   "en": {
+    "tytul": "Lwów is retaken",
+    "tekst": "The Russians leave Lwów and take 37 hostages with them. Austro-Hungarian troops return to the city."
+   },
+   "muzyka": "triumf",
+   "odglosy": "front"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-2-4",
+   "tekst": "Niemcy otwierają nad Rawką 12 000 butli z chlorem. Ginie ponad 1100 Rosjan, ale front się nie przesuwa.",
+   "kalendarz": "31 maja 1915",
+   "kamera": true,
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The gas attack on the Bzura and Rawka",
+    "tekst": "On the Rawka the Germans open 12,000 cylinders of chlorine. More than 1,100 Russians die, but the front does not move.",
+    "licznik": {
+     "przed": "about",
+     "opis": "chlorine cylinders"
+    }
+   },
+   "licznik": {
+    "przed": "ok.",
+    "do": 12000,
+    "opis": "butli z chlorem"
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Russian_Red_Cross_nurses_tending_gassed_Russians_brought_in_direct_from_trenches_on_stretchers_1915.jpg?width=1280",
+   "tytul": "Rosyjskie siostry przy zatrutych gazem żołnierzach",
+   "podpis": "1915 r.",
+   "zrodlo": "Bisbee Daily Review · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Russian_Red_Cross_nurses_tending_gassed_Russians_brought_in_direct_from_trenches_on_stretchers_1915.jpg",
+   "en": {
+    "tytul": "Russian nurses tend gassed soldiers",
+    "podpis": "1915."
+   }
+  },
+  {
+   "typ": "wyczysc",
+   "zostawObszary": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Wielki odwrót Rosjan",
+   "podtytul": "czerwiec – październik 1915",
+   "tekst": "Armia rosyjska cofa się o setki kilometrów, a z nią miliony uchodźców.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "okupacja",
+   "en": {
+    "tytul": "The Russian Great Retreat",
+    "podtytul": "June – October 1915",
+    "tekst": "The Russian army falls back hundreds of kilometres, and millions of refugees go with it."
+   }
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    52.9,
+    23.7
+   ],
+   "zoom": 6.7,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-3-1",
+   "tekst": "Rosjanie uderzają spod Wilkołaza na skrzydło 4. Armii arcyksięcia Józefa Ferdynanda. Marsz na Lublin staje.",
+   "kalendarz": "1–10 lipca 1915",
+   "zoom": 6.7,
+   "portret": "studio/kroniki/media/portret-os-jozef-ferdynand.jpg",
+   "portretPodpis": "Józef Ferdynand, arcyksiążę, dowódca austro-węgierskiej 4. Armii",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Joseph_Ferdinand_Salvator_Austria_1872_1942_photo1895.jpg",
+   "en": {
+    "tytul": "The Second Battle of Kraśnik",
+    "tekst": "From Wilkołaz the Russians strike the flank of Archduke Joseph Ferdinand's 4th Army. The advance on Lublin stops.",
+    "portretPodpis": "Archduke Joseph Ferdinand, archduke, commander of the Austro-Hungarian 4th Army"
+   },
+   "ostrzal": "artyleria"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-3-3",
+   "tekst": "Około 860 niemieckich dział rozbija obronę pod Przasnyszem. Po dziesięciu dniach Gallwitz jest nad Narwią.",
+   "kalendarz": "13 lipca – 4 sierpnia 1915",
+   "kamera": true,
+   "zoom": 9.3,
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "16 lipca 1915",
+     "miejsce": "Maków Mazowiecki",
+     "gdzie": [
+      52.865,
+      21.101
+     ]
+    },
+    {
+     "data": "23 lipca 1915",
+     "miejsce": "Pułtusk",
+     "gdzie": [
+      52.703,
+      21.083
+     ]
+    },
+    {
+     "data": "23 lipca 1915",
+     "miejsce": "Różan",
+     "gdzie": [
+      52.888,
+      21.391
+     ]
+    }
+   ],
+   "portret": "studio/kroniki/media/portret-os-max-von-gallwitz.jpg",
+   "portretPodpis": "Max von Gallwitz, dowódca niemieckiej grupy armijnej",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Max_von_Gallwitz_(1852-1937).jpg",
+   "en": {
+    "tytul": "Gen. Gallwitz's group → through Przasnysz and the Narew",
+    "tekst": "About 860 German guns smash the defences at Przasnysz. Ten days later Gallwitz is on the Narew.",
+    "daty": [
+     {
+      "miejsce": "Maków Mazowiecki"
+     },
+     {
+      "miejsce": "Pułtusk"
+     },
+     {
+      "miejsce": "Różan"
+     }
+    ],
+    "portretPodpis": "Max von Gallwitz, commander of a German army group"
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/German_field_medical_unit_Kolno_Poland.jpg?width=1280",
+   "tytul": "Niemiecki oddział sanitarny w Kolnie",
+   "podpis": "1915 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:German_field_medical_unit_Kolno_Poland.jpg",
+   "en": {
+    "tytul": "A German medical unit in Kolno",
+    "podpis": "1915."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-3-2",
+   "tekst": "Armia rosyjska oddaje Warszawę, Grodno i Wilno, ale wymyka się z okrążenia. Zatrzymuje się na linii Ryga - Tarnopol.",
+   "kalendarz": "13 lipca – 19 września 1915",
+   "kamera": "sledz",
+   "zoom": 6.9,
+   "wazna": true,
+   "daty": [
+    {
+     "data": "11 sierpnia 1915",
+     "miejsce": "Siedlce",
+     "gdzie": [
+      52.168,
+      22.29
+     ]
+    },
+    {
+     "data": "2 września 1915",
+     "miejsce": "Grodno",
+     "gdzie": [
+      53.676,
+      23.829
+     ]
+    },
+    {
+     "data": "18 września 1915",
+     "miejsce": "Wilno",
+     "gdzie": [
+      54.689,
+      25.28
+     ]
+    }
+   ],
+   "portret": "studio/kroniki/media/portret-os-mikolaj-mikolajewicz-romanow.png",
+   "portretPodpis": "Mikołaj Mikołajewicz, wielki książę, naczelny wódz armii rosyjskiej",
+   "portretZrodlo": "Sir Alfred Knox · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:WRA_D008_Grand_Duke_Nikolai_Nikolaievich.png",
+   "en": {
+    "tytul": "The Russian army → the “Great Retreat” from Poland, Lithuania and Volhynia",
+    "tekst": "The Russian army gives up Warsaw, Grodno and Wilno, but escapes encirclement. It halts on the Riga–Tarnopol line.",
+    "notatka": "Tell the class about the refugees: millions of people from Polish and Belarusian lands left or were driven deep into Russia.",
+    "daty": [
+     {
+      "miejsce": "Siedlce"
+     },
+     {
+      "miejsce": "Grodno"
+     },
+     {
+      "miejsce": "Vilnius"
+     }
+    ],
+    "portretPodpis": "Grand Duke Nicholas, grand duke, commander-in-chief of the Russian Army"
+   },
+   "notatka": "Opowiedz o „bieżeństwie”: miliony ludzi z ziem polskich i białoruskich wyjechały lub zostały wygnane w głąb Rosji.",
+   "rysowanie": 4
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-3-4",
+   "tekst": "Armia Niemna gen. Belowa zajmuje Szawle, ale rosyjska 5. Armia wymyka się ku Poniewieżowi.",
+   "kalendarz": "14–25 lipca 1915",
+   "zoom": 6.9,
+   "ostrzal": "artyleria",
+   "portret": "studio/kroniki/media/portret-os-otto-von-below.jpg",
+   "portretPodpis": "Otto von Below, dowódca niemieckiej Armii Niemna (zdjęcie późniejsze, 1933 r.)",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:LJB9_-_Otto_von_Below.jpg",
+   "en": {
+    "tytul": "The Battle of Šiauliai",
+    "tekst": "Gen. Below's Army of the Neman takes Šiauliai, but the Russian 5th Army slips away towards Panevėžys.",
+    "portretPodpis": "Otto von Below, commander of the German Army of the Niemen (later photograph, 1933)"
+   },
+   "kamera": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-3-5",
+   "tekst": "Mackensen zdobywa Krasnystaw, Lublin i Chełm. Do Brześcia dochodzi, gdy Rosjanie już się z niego wycofują.",
+   "kalendarz": "15 lipca – 26 sierpnia 1915",
+   "kamera": true,
+   "zoom": 7.9,
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "18 lipca 1915",
+     "miejsce": "Krasnystaw",
+     "gdzie": [
+      50.985,
+      23.174
+     ]
+    },
+    {
+     "data": "30 lipca 1915",
+     "miejsce": "Lublin",
+     "gdzie": [
+      51.251,
+      22.57
+     ]
+    },
+    {
+     "data": "1 sierpnia 1915",
+     "miejsce": "Chełm",
+     "gdzie": [
+      51.143,
+      23.472
+     ]
+    },
+    {
+     "data": "13 sierpnia 1915",
+     "miejsce": "Włodawa",
+     "gdzie": [
+      51.55,
+      23.55
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "Mackensen's armies → through Krasnystaw, Lublin and Chełm to Brest",
+    "tekst": "Mackensen takes Krasnystaw, Lublin and Chełm. He reaches Brest when the Russians are already leaving it.",
+    "daty": [
+     {
+      "miejsce": "Krasnystaw"
+     },
+     {
+      "miejsce": "Lublin"
+     },
+     {
+      "miejsce": "Chełm"
+     },
+     {
+      "miejsce": "Włodawa"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-3-6",
+   "tekst": "Rosjanie wysadzają mosty na Wiśle i Wieprzu i oddają Dęblin bez oblężenia.",
+   "kalendarz": "4–5 sierpnia 1915",
+   "zoom": 7.3,
+   "en": {
+    "tytul": "The occupation of Dęblin Fortress",
+    "tekst": "The Russians blow up the bridges on the Vistula and Wieprz and give up Dęblin without a siege."
+   },
+   "efekt": "wybuch"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-3-7",
+   "tekst": "Rosjanie wysadzają mosty na Wiśle i odchodzą. Tego samego dnia Niemcy wchodzą do Warszawy bez walki.",
+   "kalendarz": "5 sierpnia 1915",
+   "zoom": 7.3,
+   "en": {
+    "tytul": "The Germans take Warsaw: the end of Russian rule in the Kingdom of Poland",
+    "tekst": "The Russians blow up the Vistula bridges and leave. The same day the Germans enter Warsaw without a fight.",
+    "notatka": "Ask: for the people of Warsaw, was this liberation or a change of occupier?"
+   },
+   "efekt": "wybuch",
+   "rzeki": [
+    "Wisła"
+   ],
+   "notatka": "Zapytaj: czy dla warszawiaków to wyzwolenie, czy zmiana okupanta?"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%9A%D0%B0%D0%B7%D0%B0%D0%BA%D0%B8_%D0%B2_%D0%B3%D0%B0%D0%BB%D0%B8%D1%86%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D0%BD%D0%B5_(1916).jpg?width=1280",
+   "tytul": "Kozacy w galicyjskiej wsi",
+   "podpis": "Zdjęcie z rosyjskiego wydawnictwa, 1916 r.",
+   "zrodlo": "штабс-капитан Сергей Александрович Корсаков · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D0%B7%D0%B0%D0%BA%D0%B8_%D0%B2_%D0%B3%D0%B0%D0%BB%D0%B8%D1%86%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D0%BD%D0%B5_(1916).jpg",
+   "en": {
+    "tytul": "Cossacks in a Galician village",
+    "podpis": "Photograph from a Russian publication, 1916."
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Warschau_unter_Deutscher_Besetzung_1915_-_einzug_deutscher_Kavallerie_(75299019)_(cropped).jpg?width=1280",
+   "tytul": "Niemiecka kawaleria wkracza do Warszawy",
+   "podpis": "Sierpień 1915 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Warschau_unter_Deutscher_Besetzung_1915_-_einzug_deutscher_Kavallerie_(75299019)_(cropped).jpg",
+   "en": {
+    "tytul": "German cavalry enters Warsaw",
+    "podpis": "August 1915."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-3-8",
+   "tekst": "Chmura chloru spowija Osowiec. Zatruci obrońcy i artyleria forteczna odzyskują pozycję pod Sośnią.",
+   "kalendarz": "6 sierpnia 1915",
+   "kamera": true,
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The gas attack on Osowiec Fortress",
+    "tekst": "A cloud of chlorine wraps Osowiec. The gassed defenders and the fortress guns win back the position at Sośnia."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-3-9",
+   "tekst": "Korpus gen. Litzmanna łamie forty Kowna. Komendant wyjeżdża do Wilna, zanim twierdza pada.",
+   "kalendarz": "8–18 sierpnia 1915",
+   "zoom": 6.4,
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-os-karl-litzmann.jpg",
+   "portretPodpis": "Karl Litzmann, dowódca niemieckiego XL Korpusu Rezerwowego",
+   "portretZrodlo": "Albert Meyer · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Karl_Litzmann.jpg",
+   "en": {
+    "tytul": "The capture of Kaunas Fortress",
+    "tekst": "Gen. Litzmann's corps breaks the forts of Kaunas. The commandant leaves for Wilno before the fortress falls.",
+    "portretPodpis": "Karl Litzmann, commander of the German XL Reserve Corps",
+    "licznik": {
+     "przed": "about",
+     "opis": "men in the fortress garrison"
+    }
+   },
+   "licznik": {
+    "przed": "ok.",
+    "do": 90000,
+    "opis": "ludzi w załodze twierdzy"
+   },
+   "okrazenie": {
+    "promien": 60
+   }
+  },
+  {
+   "typ": "tymczasem",
+   "tytul": "Tymczasem…",
+   "data": "5–18 sierpnia 1915",
+   "czas": 12,
+   "kalendarz": false,
+   "strony": [
+    {
+     "data": "5 sierpnia 1915",
+     "tytul": "Niemcy zajmują Warszawę, koniec rządów rosyjskich w Królestwie",
+     "tekst": "Rosjanie wysadzają mosty na Wiśle i odchodzą. Tego samego dnia Niemcy wchodzą do Warszawy bez walki.",
+     "srodek": [
+      52.23,
+      21.01
+     ],
+     "zoom": 7.6,
+     "obiekty": [
+      "iw131-3-7"
+     ],
+     "front": "5 sierpnia 1915"
+    },
+    {
+     "data": "8–18 sierpnia 1915",
+     "tytul": "Zdobycie twierdzy Kowno",
+     "tekst": "Korpus gen. Litzmanna łamie forty Kowna. Komendant wyjeżdża do Wilna, zanim twierdza pada.",
+     "srodek": [
+      54.9,
+      23.91
+     ],
+     "zoom": 7.6,
+     "obiekty": [
+      "iw131-3-9"
+     ],
+     "front": "18 sierpnia 1915"
+    }
+   ],
+   "en": {
+    "tytul": "Meanwhile…",
+    "strony": [
+     {
+      "tytul": "The Germans take Warsaw: the end of Russian rule in the Kingdom of Poland",
+      "tekst": "The Russians blow up the Vistula bridges and leave. The same day the Germans enter Warsaw without a fight."
+     },
+     {
+      "tytul": "The capture of Kaunas Fortress",
+      "tekst": "Gen. Litzmann's corps breaks the forts of Kaunas. The commandant leaves for Wilno before the fortress falls."
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-3-10",
+   "tekst": "Po upadku dwóch z trzydziestu trzech fortów obrona Modlina się załamuje. Do niewoli trafia 80 000-85 000 ludzi.",
+   "kalendarz": "10–20 sierpnia 1915",
+   "zoom": 6.4,
+   "wazna": true,
+   "licznik": {
+    "do": "80000–85000",
+    "opis": "jeńców"
+   },
+   "portret": "studio/kroniki/media/portret-os-hans-hartwig-von-beseler.jpg",
+   "portretPodpis": "Hans von Beseler, dowódca wojsk oblężniczych",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Alexius_WW1_Hans_von_Beseler.jpg",
+   "en": {
+    "tytul": "The siege and fall of Modlin",
+    "tekst": "After two of its thirty-three forts fall, the defence of Modlin collapses. 80,000–85,000 men are captured.",
+    "licznik": {
+     "opis": "prisoners"
+    },
+    "portretPodpis": "Hans von Beseler, commander of the siege forces"
+   },
+   "okrazenie": {
+    "promien": 12
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Russian_artillery_captured_at_Novo_Georgievsk.jpg?width=1280",
+   "tytul": "Rosyjskie działa zdobyte w Modlinie",
+   "podpis": "1915 r. Rosjanie nazywali twierdzę Nowogieorgijewsk.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Russian_artillery_captured_at_Novo_Georgievsk.jpg",
+   "en": {
+    "tytul": "Russian guns captured at Modlin",
+    "podpis": "1915. The Russians called the fortress Novogeorgievsk."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-3-11",
+   "tekst": "Rosjanie wysadzają mosty i oddają Brześć Litewski. Wolą ocalić załogę niż bronić twierdzy.",
+   "kalendarz": "26 sierpnia 1915",
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The occupation of Brest-Litovsk",
+    "tekst": "The Russians blow up the bridges and give up Brest-Litovsk. They would rather save the garrison than defend the fortress."
+   },
+   "efekt": "wybuch"
+  },
+  {
+   "typ": "plansza",
+   "styl": "cytat",
+   "tekst": "Armię rosyjską zmuszono do cofnięcia się, lecz uszła. […] Prowadziła ciągłe, zdecydowane przeciwuderzenia.",
+   "autor": "Erich Ludendorff",
+   "funkcja": "szef sztabu wojsk niemieckich na wschodzie",
+   "data": "o lecie 1915 r.",
+   "zrodlo": "za: Wikipedia, „Great Retreat (Russian)”; tłumaczenie własne",
+   "kalendarz": false,
+   "en": {
+    "tekst": "The Russian Army was certainly forced to move back, but it escaped. It launched constant determined counterattacks.",
+    "autor": "Erich Ludendorff",
+    "funkcja": "chief of staff of German forces in the east",
+    "zrodlo": "quoted in Wikipedia, “Great Retreat (Russian)”",
+    "data": "on the summer of 1915"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-3-12",
+   "tekst": "Austro-węgierski 59. Pułk Piechoty wchodzi do Łucka. Brusiłow w porę cofa 8. Armię za Styr.",
+   "kalendarz": "31 sierpnia 1915",
+   "zoom": 6.4,
+   "portret": "studio/kroniki/media/portret-os-aleksiej-brusilow.jpg",
+   "portretPodpis": "Aleksiej Brusiłow, dowódca rosyjskiej 8. Armii",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Brusilov_Aleksei_in_1917.jpg",
+   "en": {
+    "tytul": "Austria-Hungary takes Łuck",
+    "tekst": "The Austro-Hungarian 59th Infantry Regiment enters Łuck. Brusilov withdraws the 8th Army behind the Styr in time.",
+    "portretPodpis": "Aleksei Brusilov, commander of the Russian 8th Army"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-3-13",
+   "tekst": "Niemiecka 8. Armia wchodzi do Grodna po walkach ulicznych. Rosjanie tracą ostatnią twierdzę nad Niemnem.",
+   "kalendarz": "1–2 września 1915",
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The capture of Grodno",
+    "tekst": "The German 8th Army enters Grodno after street fighting. The Russians lose their last fortress on the Neman."
+   },
+   "rzeki": [
+    "Niemen"
+   ],
+   "odglosy": "front"
+  },
+  {
+   "typ": "pytanie",
+   "pytanie": "Rosja traci twierdzę za twierdzą. Kto stanie teraz na czele armii?",
+   "odpowiedzi": [
+    "Sam car",
+    "Gen. Brusiłow",
+    "Brat cara"
+   ],
+   "poprawna": 0,
+   "wyjasnienie": "Od tej chwili każdą klęskę ludzie przypisują Mikołajowi II.",
+   "kalendarz": false,
+   "en": {
+    "pytanie": "Russia is losing fortress after fortress. Who will now lead the army?",
+    "odpowiedzi": [
+     "The tsar himself",
+     "Gen. Brusilov",
+     "The tsar's brother"
+    ],
+    "wyjasnienie": "From now on people blame every defeat on Nicholas II."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-3-14",
+   "tekst": "Mikołaj II ogłasza wojsku „niezachwianą pewność ostatecznego zwycięstwa” i sam staje na czele armii.",
+   "kalendarz": "5 września 1915",
+   "zoom": 5.9,
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-os-mikolaj-ii-romanow.jpg",
+   "portretPodpis": "Mikołaj II, cesarz rosyjski",
+   "portretZrodlo": "Boissonnas & Eggler · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Nicolas_II_de_russie.jpg",
+   "en": {
+    "tytul": "Nicholas II takes supreme command",
+    "tekst": "Nicholas II announces to his troops his “unshakeable certainty of final victory” and puts himself at the head of the army.",
+    "portretPodpis": "Nicholas II, emperor of Russia"
+   },
+   "muzyka": "napiecie",
+   "efekt": "telegraf"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-3-15",
+   "tekst": "Rosjanie wychodzą nad Strypę i na dwa dni odzyskują Łuck. Austro-Węgry tracą około 230 000 ludzi.",
+   "kalendarz": "7 września – 15 października 1915",
+   "zoom": 6.4,
+   "ostrzal": "artyleria",
+   "licznik": {
+    "do": 230000,
+    "przed": "ok.",
+    "opis": "ludzi tracą Austro-Węgry"
+   },
+   "en": {
+    "tytul": "The Russian counterstrokes at Tarnopol and Łuck",
+    "tekst": "The Russians reach the Strypa and regain Łuck for two days. Austria-Hungary loses about 230,000 men.",
+    "licznik": {
+     "przed": "about",
+     "opis": "men lost by Austria-Hungary"
+    }
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-3-16",
+   "tekst": "Niemiecka kawaleria przebija się pod Święcianami i sięga linii Mińsk - Smoleńsk. Piechota za nią nie nadąża.",
+   "kalendarz": "9 września – 2 października 1915",
+   "kamera": true,
+   "zoom": 7.9,
+   "zeton": "kon",
+   "daty": [
+    {
+     "data": "13 września 1915",
+     "miejsce": "Nowe Święciany",
+     "gdzie": [
+      55.167,
+      26
+     ]
+    },
+    {
+     "data": "14 września 1915",
+     "miejsce": "Smorgonie",
+     "gdzie": [
+      54.48,
+      26.396
+     ]
+    },
+    {
+     "data": "14 września 1915",
+     "miejsce": "Wilejka",
+     "gdzie": [
+      54.491,
+      26.911
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "German cavalry → the breakthrough at Święciany",
+    "tekst": "German cavalry breaks through at Święciany and reaches the Minsk–Smolensk line. The infantry cannot keep up.",
+    "daty": [
+     {
+      "miejsce": "Švenčionėliai"
+     },
+     {
+      "miejsce": "Smarhon"
+     },
+     {
+      "miejsce": "Vileyka"
+     }
+    ]
+   },
+   "efekt": "karabin"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-3-17",
+   "tekst": "Niemcy szturmują Dyneburg do końca października. Rosyjska 5. Armia utrzymuje przyczółek nad Dźwiną.",
+   "kalendarz": "wrzesień – listopad 1915",
+   "zoom": 7.3,
+   "en": {
+    "tytul": "The fighting for Daugavpils",
+    "tekst": "The Germans storm Daugavpils until the end of October. The Russian 5th Army keeps its bridgehead on the Daugava."
+   },
+   "rzeki": [
+    "Dźwina"
+   ]
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-3-18",
+   "tekst": "Rosyjska 10. Armia opuszcza nocą Wilno i wymyka się z okrążenia. Rano wkraczają Niemcy.",
+   "kalendarz": "18 września 1915",
+   "zoom": 7.3,
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-os-hermann-von-eichhorn.jpg",
+   "portretPodpis": "Hermann von Eichhorn, dowódca niemieckiej 10. Armii",
+   "portretZrodlo": "Reinhold Lepsius · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Hermann_von_Eichhorn.jpg",
+   "en": {
+    "tytul": "The Germans take Wilno",
+    "tekst": "The Russian 10th Army leaves Wilno at night and slips out of the encirclement. The Germans march in next morning.",
+    "portretPodpis": "Hermann von Eichhorn, commander of the German 10th Army",
+    "licznik": {
+     "przed": "about",
+     "opis": "inhabitants of the city before the war"
+    }
+   },
+   "licznik": {
+    "przed": "ok.",
+    "do": 200000,
+    "opis": "mieszkańców miasta przed wojną"
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "wykres",
+   "tytul": "Jak przesuwał się front",
+   "podtytul": "obszar zajęty przez Niemcy i Austro-Węgry",
+   "wykres": {
+    "rodzaj": "linia",
+    "jednostka": "tys. km²",
+    "serie": [
+     {
+      "nazwa": "państwa centralne",
+      "kolor": "#ffd600",
+      "punkty": [
+       "2 maja 1915 | 51,5",
+       "21 maja 1915 | 56,7",
+       "9 czerwca 1915 | 60,3",
+       "28 czerwca 1915 | 68,7",
+       "17 lipca 1915 | 90,9",
+       "4 sierpnia 1915 | 116,8",
+       "23 sierpnia 1915 | 173,4",
+       "11 września 1915 | 216,4",
+       "30 września 1915 | 260,3"
+      ]
+     }
+    ],
+    "uwaga": "Wartości są przybliżone, tak jak linia frontu na mapie."
+   },
+   "czas": 11,
+   "kalendarz": false,
+   "zrodlo": "wyliczone z linii frontu pokazanej w tej kronice",
+   "en": {
+    "tytul": "How the front moved",
+    "podtytul": "area held by Germany and Austria-Hungary",
+    "wykres": {
+     "jednostka": "thousand km²",
+     "serie": [
+      {
+       "nazwa": "Central Powers"
+      }
+     ],
+     "uwaga": "The values are approximate, like the front line on the map."
+    },
+    "zrodlo": "calculated from the front line shown in this chronicle"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-3-19",
+   "tekst": "Ober Ost rządzi Litwą, Kurlandią i częścią Białorusi jak wojskowym państwem: rekwiruje i zmusza do pracy.",
+   "kalendarz": "listopad 1915",
+   "zoom": 6.7,
+   "en": {
+    "tytul": "The Ober Ost administration in Lithuania, Courland and Belarus",
+    "tekst": "Ober Ost runs Lithuania, Courland and part of Belarus like a military state: it requisitions goods and imposes forced labour.",
+    "licznik": {
+     "przed": "about",
+     "opis": "inhabitants of the Ober Ost area"
+    }
+   },
+   "licznik": {
+    "przed": "ok.",
+    "do": 3000000,
+    "opis": "mieszkańców obszaru „Ober Ost”"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw131-3-20",
+   "tekst": "Rosjanie szturmują Rarańczę i wzgórza nad Strypą. Po miesiącu Aleksiejew wstrzymuje operację bez zysków.",
+   "kalendarz": "27 grudnia 1915 – 26 stycznia 1916",
+   "kamera": true,
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The New Year's battle in Bessarabia and on the Strypa",
+    "tekst": "The Russians storm Rarańcza and the heights on the Strypa. A month later Alekseyev halts the operation without gains."
+   },
+   "snieg": true,
+   "muzyka": "bitwa",
+   "ostrzal": "artyleria"
+  },
+  {
+   "typ": "plansza",
+   "styl": "bilans",
+   "tytul": "Wielki odwrót",
+   "podtytul": "czerwiec – październik 1915",
+   "punkty": [
+    "Gorlice | Około 500 tys. rosyjskich jeńców w siedem tygodni",
+    "Lato | Według Falkenhayna 750 tys. jeńców w trzy miesiące",
+    "Modlin | Do niewoli trafia 80–85 tys. ludzi",
+    "Front | Staje na linii Ryga–Tarnopol"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "The Great Retreat",
+    "podtytul": "June – October 1915",
+    "punkty": [
+     "Gorlice | About 500,000 Russian prisoners in seven weeks",
+     "Summer | According to Falkenhayn, 750,000 prisoners in three months",
+     "Modlin | 80,000–85,000 men are captured",
+     "The front | Halts on the Riga–Tarnopol line"
+    ]
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Rosja się podnosi",
+   "punkty": [
+    "III 1916 | Nieudana ofensywa nad jeziorem Narocz",
+    "VI 1916 | Ofensywa Brusiłowa",
+    "XI 1916 | Akt 5 listopada w sprawie Polski",
+    "III 1917 | Rewolucja lutowa"
+   ],
+   "tekst": "Rosja nie zostaje pokonana, ale car sam bierze na siebie odpowiedzialność za klęski.",
+   "zrodlo": "opisy wydarzeń w tej i następnych kronikach serii",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
+   "wazna": true,
+   "en": {
+    "rozdzial": "What came later",
+    "podtytul": "What came later",
+    "tytul": "Russia gets back on its feet",
+    "punkty": [
+     "Mar 1916 | The failed offensive at Lake Naroch",
+     "Jun 1916 | The Brusilov Offensive",
+     "Nov 1916 | The Act of 5 November on Poland",
+     "Mar 1917 | The February Revolution"
+    ],
+    "tekst": "Russia is not beaten, but the tsar himself now bears responsibility for the defeats.",
+    "zrodlo": "event descriptions in this and the following chronicles of the series"
+   },
+   "snieg": false
+  },
+  {
+   "typ": "kolejnosc",
+   "tytul": "Co było pierwsze?",
+   "polecenie": "Ułóż wydarzenia od najwcześniejszego.",
+   "wydarzenia": [
+    "22 marca 1915 | Kapitulacja Przemyśla",
+    "2 maja 1915 | Przełamanie pod Gorlicami i Tarnowem",
+    "22 czerwca 1915 | Odbicie Lwowa",
+    "5 sierpnia 1915 | Niemcy zajmują Warszawę, koniec rządów rosyjskich w Królestwie",
+    "10 sierpnia 1915 | Oblężenie i upadek Modlina",
+    "5 września 1915 | Mikołaj II obejmuje naczelne dowództwo",
+    "18 września 1915 | Niemcy zajmują Wilno"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "What came first?",
+    "polecenie": "Arrange the events from the earliest.",
+    "wydarzenia": [
+     "22 March 1915 | Przemyśl surrenders",
+     "2 May 1915 | The breakthrough at Gorlice and Tarnów",
+     "22 June 1915 | Lwów is retaken",
+     "5 August 1915 | The Germans take Warsaw: the end of Russian rule in the Kingdom of Poland",
+     "10 August 1915 | The siege and fall of Modlin",
+     "5 September 1915 | Nicholas II takes supreme command",
+     "18 September 1915 | The Germans take Wilno"
+    ]
+   }
+  },
+  {
+   "typ": "gra",
+   "tytul": "Gra na mapie",
+   "polecenie": "Które miasta i twierdze utraciła Rosja w 1915 r.? Znajdź je.",
+   "srodek": [
+    52.37,
+    22.98
+   ],
+   "zoom": 6.1,
+   "elementy": [
+    {
+     "nazwa": "Warszawa",
+     "gdzie": [
+      52.23,
+      21.01
+     ]
+    },
+    {
+     "nazwa": "Lwów",
+     "gdzie": [
+      49.84,
+      24.03
+     ]
+    },
+    {
+     "nazwa": "Kowno",
+     "gdzie": [
+      54.9,
+      23.9
+     ]
+    },
+    {
+     "nazwa": "Wilno",
+     "gdzie": [
+      54.69,
+      25.28
+     ]
+    },
+    {
+     "nazwa": "Brześć",
+     "gdzie": [
+      52.1,
+      23.7
+     ]
+    },
+    {
+     "nazwa": "Modlin",
+     "gdzie": [
+      52.44,
+      20.68
+     ]
+    }
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "Map game",
+    "polecenie": "Which cities and fortresses did Russia lose in 1915? Find them.",
+    "elementy": [
+     {
+      "nazwa": "Warsaw"
+     },
+     {
+      "nazwa": "Lwów"
+     },
+     {
+      "nazwa": "Kaunas"
+     },
+     {
+      "nazwa": "Wilno"
+     },
+     {
+      "nazwa": "Brest"
+     },
+     {
+      "nazwa": "Modlin"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Kiedy kapituluje Przemyśl?",
+     "odpowiedzi": [
+      "W sierpniu 1914 r.",
+      "W maju 1916 r.",
+      "W marcu 1915 r."
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "O świcie załoga wysadza forty i niszczy broń."
+    },
+    {
+     "pytanie": "Kto dowodzi 11. Armią po przełamaniu pod Gorlicami?",
+     "odpowiedzi": [
+      "Erich Ludendorff",
+      "August von Mackensen",
+      "Aleksiej Brusiłow"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Jego armia idzie do Sanu średnio 10 km dziennie."
+    },
+    {
+     "pytanie": "Co dzieje się 5 sierpnia 1915 r.?",
+     "odpowiedzi": [
+      "Niemcy zajmują Warszawę",
+      "Rosjanie zajmują Kraków",
+      "Polska ogłasza niepodległość"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Kończą się rządy rosyjskie w Królestwie Polskim."
+    },
+    {
+     "pytanie": "Kto obejmuje we wrześniu dowództwo nad armią rosyjską?",
+     "odpowiedzi": [
+      "Ławr Korniłow",
+      "Lenin",
+      "Mikołaj II"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Car sam staje na czele armii."
+    },
+    {
+     "pytanie": "Czym jest Ober Ost?",
+     "odpowiedzi": [
+      "Rosyjską twierdzą",
+      "Niemieckim zarządem okupacyjnym",
+      "Polską partią"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Obejmuje Litwę, Kurlandię i część Białorusi."
+    }
+   ],
+   "en": {
+    "tytul": "Check yourself",
+    "pytania": [
+     {
+      "pytanie": "When does Przemyśl surrender?",
+      "odpowiedzi": [
+       "In August 1914",
+       "In May 1916",
+       "In March 1915"
+      ],
+      "wyjasnienie": "At dawn the garrison blows up the forts and destroys its weapons."
+     },
+     {
+      "pytanie": "Who commands the 11th Army after the breakthrough at Gorlice?",
+      "odpowiedzi": [
+       "Erich Ludendorff",
+       "August von Mackensen",
+       "Aleksei Brusilov"
+      ],
+      "wyjasnienie": "His army marches to the San at an average of 10 km a day."
+     },
+     {
+      "pytanie": "What happens on 5 August 1915?",
+      "odpowiedzi": [
+       "The Germans take Warsaw",
+       "The Russians take Kraków",
+       "Poland declares independence"
+      ],
+      "wyjasnienie": "Russian rule in the Kingdom of Poland ends."
+     },
+     {
+      "pytanie": "Who takes command of the Russian army in September?",
+      "odpowiedzi": [
+       "Lavr Kornilov",
+       "Lenin",
+       "Nicholas II"
+      ],
+      "wyjasnienie": "The tsar himself takes the lead."
+     },
+     {
+      "pytanie": "What is Ober Ost?",
+      "odpowiedzi": [
+       "A Russian fortress",
+       "A German occupation administration",
+       "A Polish party"
+      ],
+      "wyjasnienie": "It covers Lithuania, Courland and part of Belarus."
+     }
+    ]
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "napisy",
+   "kalendarz": false,
+   "wazna": true,
+   "czas": 20
+  }
+ ],
+ "pytaniaOtwarte": [
+  "Dlaczego przełamanie pod Gorlicami się udało, choć na zachodzie takie próby zawodziły?",
+  "Jak wielki odwrót z 1915 r. zmienił życie ludzi na ziemiach polskich?"
+ ],
+ "en": {
+  "tytul": "The Eastern Front in 1915",
+  "slownik": [
+   "pincers | a blow from two sides meant to trap the enemy in the middle",
+   "garrison | the troops holding a fortress or town",
+   "Kingdom of Poland | the part of Polish lands ruled by the Russian tsar"
+  ],
+  "pytaniaOtwarte": [
+   "Why did the breakthrough at Gorlice succeed when such attempts failed in the west?",
+   "How did the Great Retreat of 1915 change the lives of people in Polish lands?"
+  ],
+  "wlasne": {
+   "iw131-1-1": {
+    "nazwa": "The winter war in the Carpathians"
+   },
+   "iw131-1-1b": {
+    "nazwa": "Austria-Hungary and Germany → over the passes to relieve Przemyśl"
+   },
+   "iw131-1-1a": {
+    "nazwa": "The fighting for the Uzhok Pass and Koziowa"
+   },
+   "iw131-1-1c": {
+    "nazwa": "The 2nd Army's second offensive"
+   },
+   "iw131-1-1d": {
+    "nazwa": "The Russians → the Łupków and Dukla passes"
+   },
+   "iw131-1-2": {
+    "nazwa": "The German gas attack at Bolimów"
+   },
+   "iw131-1-3": {
+    "nazwa": "The Second Battle of the Masurian Lakes"
+   },
+   "iw131-1-3a": {
+    "nazwa": "The Russian XX Corps is destroyed in the Augustów Forest"
+   },
+   "iw131-1-4": {
+    "nazwa": "Austria-Hungary retakes Chernivtsi"
+   },
+   "iw131-1-5": {
+    "nazwa": "The Battle of Przasnysz"
+   },
+   "iw131-1-6": {
+    "nazwa": "The shelling of Osowiec Fortress"
+   },
+   "iw131-1-7": {
+    "nazwa": "The Russians in Memel"
+   },
+   "iw131-1-8": {
+    "nazwa": "Przemyśl surrenders"
+   },
+   "iw131-1-8a": {
+    "nazwa": "The garrison's failed attempt to break out"
+   },
+   "iw131-2-1": {
+    "nazwa": "The Germans → Samogitia and Liepāja"
+   },
+   "iw131-2-2": {
+    "nazwa": "The Battle of Makivka"
+   },
+   "iw131-2-3": {
+    "nazwa": "The Gorlice operation"
+   },
+   "iw131-2-3a": {
+    "nazwa": "The breakthrough at Gorlice and Tarnów"
+   },
+   "iw131-2-3c": {
+    "nazwa": "The Russian 3rd Army → retreat behind the San"
+   },
+   "iw131-2-3b": {
+    "nazwa": "Gen. Mackensen's 11th Army → across the Wisłoka to the San"
+   },
+   "iw131-2-3d": {
+    "nazwa": "The Battle of the San at Jarosław and Radymno"
+   },
+   "iw131-2-3e": {
+    "nazwa": "Przemyśl is retaken"
+   },
+   "iw131-2-3f": {
+    "nazwa": "The Battle of Gródek and Rawa Ruska"
+   },
+   "iw131-2-3g": {
+    "nazwa": "Lwów is retaken"
+   },
+   "iw131-2-4": {
+    "nazwa": "The gas attack on the Bzura and Rawka"
+   },
+   "iw131-3-1": {
+    "nazwa": "The Second Battle of Kraśnik"
+   },
+   "iw131-3-3": {
+    "nazwa": "Gen. Gallwitz's group → through Przasnysz and the Narew"
+   },
+   "iw131-3-2": {
+    "nazwa": "The Russian army → the “Great Retreat” from Poland, Lithuania and Volhynia"
+   },
+   "iw131-3-4": {
+    "nazwa": "The Battle of Šiauliai"
+   },
+   "iw131-3-5": {
+    "nazwa": "Mackensen's armies → through Krasnystaw, Lublin and Chełm to Brest"
+   },
+   "iw131-3-6": {
+    "nazwa": "The occupation of Dęblin Fortress"
+   },
+   "iw131-3-7": {
+    "nazwa": "The Germans take Warsaw: the end of Russian rule in the Kingdom of Poland"
+   },
+   "iw131-3-8": {
+    "nazwa": "The gas attack on Osowiec Fortress"
+   },
+   "iw131-3-9": {
+    "nazwa": "The capture of Kaunas Fortress"
+   },
+   "iw131-3-10": {
+    "nazwa": "The siege and fall of Modlin"
+   },
+   "iw131-3-11": {
+    "nazwa": "The occupation of Brest-Litovsk"
+   },
+   "iw131-3-12": {
+    "nazwa": "Austria-Hungary takes Łuck"
+   },
+   "iw131-3-13": {
+    "nazwa": "The capture of Grodno"
+   },
+   "iw131-3-14": {
+    "nazwa": "Nicholas II takes supreme command"
+   },
+   "iw131-3-15": {
+    "nazwa": "The Russian counterstrokes at Tarnopol and Łuck"
+   },
+   "iw131-3-16": {
+    "nazwa": "German cavalry → the breakthrough at Święciany"
+   },
+   "iw131-3-17": {
+    "nazwa": "The fighting for Daugavpils"
+   },
+   "iw131-3-18": {
+    "nazwa": "The Germans take Wilno"
+   },
+   "iw131-3-19": {
+    "nazwa": "The Ober Ost administration in Lithuania, Courland and Belarus"
+   },
+   "iw131-3-20": {
+    "nazwa": "The New Year's battle in Bessarabia and on the Strypa"
+   }
+  }
+ },
+ "materialy": [
+  {
+   "rodzaj": "portret",
+   "osoba": "franz-conrad-von-hotzendorf",
+   "tytul": "Franz Conrad von Hötzendorf, szef austro-węgierskiego Sztabu Generalnego",
+   "szukaj": "Franz Conrad von Hötzendorf",
+   "kroki": [
+    "iw131-1-1"
+   ],
+   "id": "m1",
+   "gotowe": "studio/kroniki/media/portret-os-franz-conrad-von-hotzendorf.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "paul-von-hindenburg",
+   "tytul": "Paul von Hindenburg, niemiecki naczelny dowódca na wschodzie",
+   "szukaj": "Paul von Hindenburg",
+   "kroki": [
+    "iw131-1-3"
+   ],
+   "id": "m2",
+   "gotowe": "studio/kroniki/media/portret-os-paul-von-hindenburg.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "radko-dimitrijew",
+   "tytul": "Radko Dimitriew, dowódca rosyjskiej 3. Armii",
+   "szukaj": "Radko Dimitriew",
+   "kroki": [
+    "iw131-2-3"
+   ],
+   "id": "m3",
+   "gotowe": "studio/kroniki/media/portret-os-radko-dimitrijew.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "august-von-mackensen",
+   "tytul": "August von Mackensen, dowódca niemieckiej 11. Armii",
+   "szukaj": "August von Mackensen",
+   "kroki": [
+    "iw131-2-3b"
+   ],
+   "id": "m4",
+   "gotowe": "studio/kroniki/media/portret-os-august-von-mackensen.png"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "jozef-ferdynand",
+   "tytul": "Józef Ferdynand, arcyksiążę, dowódca austro-węgierskiej 4. Armii",
+   "szukaj": "Józef Ferdynand",
+   "kroki": [
+    "iw131-3-1"
+   ],
+   "id": "m5",
+   "gotowe": "studio/kroniki/media/portret-os-jozef-ferdynand.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "max-von-gallwitz",
+   "tytul": "Max von Gallwitz, dowódca niemieckiej grupy armijnej",
+   "szukaj": "Max von Gallwitz",
+   "kroki": [
+    "iw131-3-3"
+   ],
+   "id": "m6",
+   "gotowe": "studio/kroniki/media/portret-os-max-von-gallwitz.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "mikolaj-mikolajewicz-romanow",
+   "tytul": "Mikołaj Mikołajewicz, wielki książę, naczelny wódz armii rosyjskiej",
+   "szukaj": "Mikołaj Mikołajewicz",
+   "kroki": [
+    "iw131-3-2"
+   ],
+   "id": "m7",
+   "gotowe": "studio/kroniki/media/portret-os-mikolaj-mikolajewicz-romanow.png"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "otto-von-below",
+   "tytul": "Otto von Below, dowódca niemieckiej Armii Niemna (zdjęcie późniejsze, 1933 r.)",
+   "szukaj": "Otto von Below",
+   "kroki": [
+    "iw131-3-4"
+   ],
+   "id": "m8",
+   "gotowe": "studio/kroniki/media/portret-os-otto-von-below.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "karl-litzmann",
+   "tytul": "Karl Litzmann, dowódca niemieckiego XL Korpusu Rezerwowego",
+   "szukaj": "Karl Litzmann",
+   "kroki": [
+    "iw131-3-9"
+   ],
+   "id": "m9",
+   "gotowe": "studio/kroniki/media/portret-os-karl-litzmann.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "hans-hartwig-von-beseler",
+   "tytul": "Hans von Beseler, dowódca wojsk oblężniczych",
+   "szukaj": "Hans von Beseler",
+   "kroki": [
+    "iw131-3-10"
+   ],
+   "id": "m10",
+   "gotowe": "studio/kroniki/media/portret-os-hans-hartwig-von-beseler.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "aleksiej-brusilow",
+   "tytul": "Aleksiej Brusiłow, dowódca rosyjskiej 8. Armii",
+   "szukaj": "Aleksiej Brusiłow",
+   "kroki": [
+    "iw131-3-12"
+   ],
+   "id": "m11",
+   "gotowe": "studio/kroniki/media/portret-os-aleksiej-brusilow.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "mikolaj-ii-romanow",
+   "tytul": "Mikołaj II, cesarz rosyjski",
+   "szukaj": "Mikołaj II",
+   "kroki": [
+    "iw131-3-14"
+   ],
+   "id": "m12",
+   "gotowe": "studio/kroniki/media/portret-os-mikolaj-ii-romanow.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "hermann-von-eichhorn",
+   "tytul": "Hermann von Eichhorn, dowódca niemieckiej 10. Armii",
+   "szukaj": "Hermann von Eichhorn",
+   "kroki": [
+    "iw131-3-18"
+   ],
+   "id": "m13",
+   "gotowe": "studio/kroniki/media/portret-os-hermann-von-eichhorn.jpg"
+  }
+ ]
+}

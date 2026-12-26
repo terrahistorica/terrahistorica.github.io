@@ -20,25 +20,14 @@
  "materialy": [
   {
    "rodzaj": "portret",
-   "osoba": "leopold3",
-   "tytul": "król Leopold III",
-   "szukaj": "Leopold III of Belgium",
-   "kroki": [
-    "w15-5-2",
-    "w15-6-11a",
-    "w15-6-14"
-   ],
-   "id": "m1"
-  },
-  {
-   "rodzaj": "portret",
    "osoba": "pilecki",
    "tytul": "rtm. Witold Pilecki",
    "szukaj": "Witold Pilecki",
    "kroki": [
     "w15-5-5"
    ],
-   "id": "m2"
+   "id": "m2",
+   "gotowe": "studio/kroniki/media/portret-pilecki.jpg"
   },
   {
    "rodzaj": "portret",
@@ -48,21 +37,8 @@
    "kroki": [
     "w15-1-3a"
    ],
-   "id": "m3"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "michal",
-   "tytul": "król Michał I",
-   "szukaj": "Michael I of Romania 1944",
-   "kroki": [
-    "w15-5-4",
-    "w15-7-3",
-    "w15-7-4",
-    "w15-7-5",
-    "w15-6-11b"
-   ],
-   "id": "m4"
+   "id": "m3",
+   "gotowe": "studio/kroniki/media/portret-stalin.jpg"
   },
   {
    "rodzaj": "portret",
@@ -72,7 +48,8 @@
    "kroki": [
     "w15-7-5"
    ],
-   "id": "m5"
+   "id": "m5",
+   "gotowe": "studio/kroniki/media/portret-beria.jpg"
   },
   {
    "rodzaj": "portret",
@@ -82,7 +59,8 @@
    "kroki": [
     "w15-2-3"
    ],
-   "id": "m6"
+   "id": "m6",
+   "gotowe": "studio/kroniki/media/portret-himmler.jpg"
   },
   {
    "rodzaj": "portret",
@@ -90,10 +68,10 @@
    "tytul": "Reinhard Heydrich",
    "szukaj": "Reinhard Heydrich Bundesarchiv",
    "kroki": [
-    "w15-2-5",
     "w15-4-3"
    ],
-   "id": "m7"
+   "id": "m7",
+   "gotowe": "studio/kroniki/media/portret-heydrich.jpg"
   },
   {
    "rodzaj": "portret",
@@ -103,7 +81,8 @@
    "kroki": [
     "w15-2-6b"
    ],
-   "id": "m8"
+   "id": "m8",
+   "gotowe": "studio/kroniki/media/portret-korczak.jpg"
   },
   {
    "rodzaj": "portret",
@@ -113,7 +92,8 @@
    "kroki": [
     "w15-2-8"
    ],
-   "id": "m9"
+   "id": "m9",
+   "gotowe": "studio/kroniki/media/portret-anielewicz.jpg"
   },
   {
    "rodzaj": "portret",
@@ -123,7 +103,8 @@
    "kroki": [
     "w15-6-18"
    ],
-   "id": "m10"
+   "id": "m10",
+   "gotowe": "studio/kroniki/media/portret-wallenberg.jpg"
   },
   {
    "rodzaj": "portret",
@@ -133,7 +114,8 @@
    "kroki": [
     "w15-1-6"
    ],
-   "id": "m11"
+   "id": "m11",
+   "gotowe": "studio/kroniki/media/portret-rowecki.jpg"
   },
   {
    "rodzaj": "portret",
@@ -143,7 +125,8 @@
    "kroki": [
     "w15-5-7"
    ],
-   "id": "m12"
+   "id": "m12",
+   "gotowe": "studio/kroniki/media/portret-karski.jpg"
   },
   {
    "rodzaj": "portret",
@@ -153,7 +136,8 @@
    "kroki": [
     "w15-5-8"
    ],
-   "id": "m13"
+   "id": "m13",
+   "gotowe": "studio/kroniki/media/portret-sendlerowa.jpg"
   },
   {
    "rodzaj": "portret",
@@ -163,7 +147,8 @@
    "kroki": [
     "w15-1-9"
    ],
-   "id": "m14"
+   "id": "m14",
+   "gotowe": "studio/kroniki/media/portret-sikorski.jpg"
   },
   {
    "rodzaj": "portret",
@@ -173,7 +158,8 @@
    "kroki": [
     "w15-1-13"
    ],
-   "id": "m15"
+   "id": "m15",
+   "gotowe": "studio/kroniki/media/portret-okulicki.jpg"
   },
   {
    "rodzaj": "portret",
@@ -183,7 +169,8 @@
    "kroki": [
     "w15-8-1"
    ],
-   "id": "m16"
+   "id": "m16",
+   "gotowe": "studio/kroniki/media/portret-mihailovic.jpg"
   },
   {
    "rodzaj": "portret",
@@ -193,7 +180,8 @@
    "kroki": [
     "w15-4-1"
    ],
-   "id": "m17"
+   "id": "m17",
+   "gotowe": "studio/kroniki/media/portret-tito.jpg"
   },
   {
    "rodzaj": "portret",
@@ -203,7 +191,8 @@
    "kroki": [
     "w15-4-4"
    ],
-   "id": "m18"
+   "id": "m18",
+   "gotowe": "studio/kroniki/media/portret-scholl.jpg"
   },
   {
    "rodzaj": "portret",
@@ -213,7 +202,8 @@
    "kroki": [
     "w15-8-9"
    ],
-   "id": "m19"
+   "id": "m19",
+   "gotowe": "studio/kroniki/media/portret-wlasow.jpg"
   },
   {
    "rodzaj": "portret",
@@ -223,8 +213,21 @@
    "kroki": [
     "w15-8-10"
    ],
-   "id": "m20"
+   "id": "m20",
+   "gotowe": "studio/kroniki/media/portret-hodza.jpg"
   }
+ ],
+ "slownik": [
+  "getto, getta, getcie, gettem | zamknięta część miasta, w której Niemcy więzili Żydów",
+  "deportacje, deportacji, wywózki, wywózkę | przymusowe wywiezienie ludzi",
+  "NKWD | radziecka policja polityczna",
+  "Gułag, Gułagu | system radzieckich obozów pracy",
+  "SS | zbrojna organizacja partii Hitlera, odpowiedzialna za obozy i Zagładę",
+  "UPA | Ukraińska Powstańcza Armia",
+  "AK, Armia Krajowa | wojsko polskiego państwa podziemnego",
+  "ustasze | chorwaccy faszyści u boku Hitlera",
+  "cichociemni, cichociemnych | polscy żołnierze zrzucani na spadochronach do kraju",
+  "ludobójstwo | zabijanie ludzi po to, by zniszczyć cały naród lub grupę"
  ],
  "wlasne": [
   {
@@ -354,7 +357,7 @@
     ],
     [
      52.1,
-     19.0
+     19
     ],
     [
      51.9,
@@ -381,14 +384,14 @@
    "pkt": [
     [
      53.12,
-     18.0
+     18
     ],
     [
      52.3,
      20.2
     ],
     [
-     52.0,
+     52,
      21.2
     ]
    ],
@@ -463,8 +466,8 @@
    "data": "1940–1944 r.",
    "pkt": [
     [
-     52.0,
-     21.0
+     52,
+     21
     ],
     [
      51.76,
@@ -472,11 +475,11 @@
     ],
     [
      51.8,
-     15.0
+     15
     ],
     [
      52.3,
-     12.0
+     12
     ]
    ],
    "kolor": "#ffab40",
@@ -702,11 +705,11 @@
     ],
     [
      51.5,
-     46.0
+     46
     ],
     [
      51.2,
-     58.0
+     58
     ],
     [
      51.2,
@@ -737,16 +740,16 @@
      25.28
     ],
     [
-     56.0,
-     38.0
+     56,
+     38
     ],
     [
-     57.0,
-     60.0
+     57,
+     60
     ],
     [
      56.5,
-     85.0
+     85
     ]
    ],
    "kolor": "#ffab40",
@@ -773,16 +776,16 @@
      24.75
     ],
     [
-     57.0,
-     30.0
+     57,
+     30
     ],
     [
      57.5,
-     50.0
+     50
     ],
     [
-     58.0,
-     68.0
+     58,
+     68
     ]
    ],
    "kolor": "#ffab40",
@@ -811,11 +814,11 @@
     ],
     [
      55.7,
-     37.0
+     37
     ],
     [
      56.5,
-     60.0
+     60
     ],
     [
      56.5,
@@ -883,8 +886,8 @@
      46.1
     ],
     [
-     51.0,
-     55.0
+     51,
+     55
     ],
     [
      49.8,
@@ -914,11 +917,11 @@
      46.1
     ],
     [
-     55.0,
-     61.0
+     55,
+     61
     ],
     [
-     55.0,
+     55,
      82.9
     ]
    ],
@@ -945,8 +948,8 @@
      41.9
     ],
     [
-     46.0,
-     50.0
+     46,
+     50
     ],
     [
      43.2,
@@ -976,11 +979,11 @@
      44.3
     ],
     [
-     53.0,
-     60.0
+     53,
+     60
     ],
     [
-     55.0,
+     55,
      73.4
     ]
    ],
@@ -1007,12 +1010,12 @@
      45.7
     ],
     [
-     46.0,
-     50.0
+     46,
+     50
     ],
     [
-     44.0,
-     65.0
+     44,
+     65
     ],
     [
      42.87,
@@ -1042,12 +1045,12 @@
      34.1
     ],
     [
-     48.0,
-     40.0
+     48,
+     40
     ],
     [
-     48.0,
-     55.0
+     48,
+     55
     ],
     [
      41.3,
@@ -1074,7 +1077,7 @@
    "pkt": [
     [
      41.64,
-     43.0
+     43
     ],
     [
      41.7,
@@ -1082,7 +1085,7 @@
     ],
     [
      42.9,
-     55.0
+     55
     ],
     [
      41.3,
@@ -1107,7 +1110,7 @@
    "nazwa": "Masowe egzekucje na wschodzie",
    "data": "od końca czerwca 1941 r.",
    "lat": 52.5,
-   "lng": 28.0,
+   "lng": 28,
    "symbol": "trumna",
    "kolor": "#367ef2",
    "panstwa": [
@@ -1158,7 +1161,7 @@
    "pkt": [
     [
      52.2,
-     21.0
+     21
     ],
     [
      53.9,
@@ -1166,7 +1169,7 @@
     ],
     [
      54.78,
-     32.0
+     32
     ]
    ],
    "kolor": "#ffab40",
@@ -1189,7 +1192,7 @@
    "pkt": [
     [
      50.05,
-     20.0
+     20
     ],
     [
      50.25,
@@ -1219,11 +1222,11 @@
    "data": "czerwiec – grudzień 1941 r.",
    "pkt": [
     [
-     45.0,
-     26.0
+     45,
+     26
     ],
     [
-     47.0,
+     47,
      28.8
     ],
     [
@@ -1642,7 +1645,7 @@
     ],
     [
      52.3,
-     10.0
+     10
     ],
     [
      51.3,
@@ -1711,11 +1714,11 @@
      10.74
     ],
     [
-     57.0,
-     11.0
+     57,
+     11
     ],
     [
-     54.0,
+     54,
      14.3
     ],
     [
@@ -1775,7 +1778,7 @@
     ],
     [
      47.5,
-     19.0
+     19
     ],
     [
      50.03,
@@ -2193,8 +2196,8 @@
    "nr": "15.1.11",
    "nazwa": "Początek akcji „Burza”",
    "data": "15 stycznia – luty 1944 r.",
-   "lat": 51.0,
-   "lng": 25.0,
+   "lat": 51,
+   "lng": 25,
    "symbol": "partyzanci",
    "kolor": "#69f0ae",
    "panstwa": [
@@ -2744,7 +2747,7 @@
    "nazwa": "Marsze śmierci",
    "data": "17–21 stycznia 1945 r.",
    "lat": 50.05,
-   "lng": 19.0,
+   "lng": 19,
    "symbol": "but",
    "kolor": "#367ef2",
    "panstwa": [
@@ -2946,10 +2949,10 @@
   {
    "typ": "kamera",
    "srodek": [
-    52.0,
-    20.0
+    52,
+    20
    ],
-   "zoom": 5.0,
+   "zoom": 5,
    "lot": 0,
    "kalendarz": false
   },
@@ -3065,7 +3068,7 @@
   {
    "typ": "kamera",
    "srodek": [
-    52.0,
+    52,
     19.5
    ],
    "zoom": 6.2,
@@ -3076,9 +3079,14 @@
    "id": "w15-6-1",
    "tekst": "Państwo niemieckie zabija gazem i zastrzykami ludzi chorych i z niepełnosprawnościami. To pierwsze masowe mordy Rzeszy.",
    "kamera": true,
-   "zoom": 6.0,
+   "zoom": 6,
    "kalendarz": "1 października 1939",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna",
+   "licznik": {
+    "do": 70273,
+    "opis": "ofiar do sierpnia 1941 r. (statystyka sprawców)"
+   }
   },
   {
    "typ": "kamera",
@@ -3087,14 +3095,16 @@
     16.69
    ],
    "zoom": 6.2,
-   "lot": 1.8
+   "lot": 1.8,
+   "muzyka": "glowna"
   },
   {
    "typ": "obiekt",
    "id": "w15-5-12",
    "tekst": "Ponad dwa miliony ludzi z Polski pracuje w Niemczech pod przymusem. Noszą na ubraniu literę „P”.",
    "kamera": false,
-   "kalendarz": "26 października 1939"
+   "kalendarz": "26 października 1939",
+   "efekt": "pociag"
   },
   {
    "typ": "obiekt",
@@ -3109,18 +3119,20 @@
    "id": "w15-5-1",
    "tekst": "W lasach pod Wejherowem Niemcy rozstrzeliwują tysiące ludzi, wśród nich nauczycieli, księży i chorych.",
    "kamera": true,
-   "zoom": 7.0,
+   "zoom": 7,
    "kalendarz": "28 października 1939",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
    "id": "w15-1-1",
    "tekst": "Niemcy zapraszają profesorów na wykład i aresztują ich wszystkich. Kilkunastu nie przeżyje obozu.",
    "kamera": true,
-   "zoom": 7.0,
+   "zoom": 7,
    "kalendarz": "6 listopada 1939",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "glowna"
   },
   {
    "typ": "kamera",
@@ -3136,7 +3148,8 @@
    "id": "w15-5-2",
    "tekst": "Rodzina ma kilkanaście minut na spakowanie się. W ich domach zamieszkają Niemcy.",
    "kamera": false,
-   "kalendarz": "1 grudnia 1939"
+   "kalendarz": "1 grudnia 1939",
+   "zeton": "walizka"
   },
   {
    "typ": "obiekt",
@@ -3157,39 +3170,55 @@
    "id": "w15-1-4",
    "tekst": "Niemcy zabijają polityków, profesorów i sportowców. Ginie mistrz olimpijski Janusz Kusociński.",
    "kalendarz": "30 marca 1940",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna",
+   "portret": "studio/kroniki/media/portret-kusocinski.jpg",
+   "portretPodpis": "Janusz Kusociński",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Janusz_Kusoci%C5%84ski.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w15-2-1",
    "tekst": "W getcie łódzkim zamknięto ponad 160 tysięcy ludzi. Pracują dla Niemców i głodują.",
-   "kalendarz": "30 kwietnia 1940"
+   "kalendarz": "30 kwietnia 1940",
+   "muzyka": "glowna"
   },
   {
    "typ": "obiekt",
    "id": "w15-5-13",
    "tekst": "Niemcy odbierają rodzicom dzieci, które uznali za „rasowo wartościowe”, i zmieniają im nazwiska.",
    "kamera": true,
-   "zoom": 7.0,
-   "kalendarz": "15 maja 1940"
+   "zoom": 7,
+   "kalendarz": "15 maja 1940",
+   "efekt": "pociag"
   },
   {
    "typ": "obiekt",
    "id": "w15-1-5",
    "tekst": "Do nowego niemieckiego obozu w Oświęcimiu trafia 728 Polaków. Są wśród nich uczniowie.",
    "kamera": true,
-   "zoom": 7.0,
+   "zoom": 7,
    "kalendarz": "14 czerwca 1940",
-   "wazna": true
+   "wazna": true,
+   "efekt": "pociag",
+   "licznik": {
+    "do": 298,
+    "opis": "z nich przeżyje wojnę"
+   }
   },
   {
    "typ": "obiekt",
    "id": "w15-5-5",
    "tekst": "Witold Pilecki daje się złapać, żeby zbudować w Auschwitz tajną organizację i wysyłać raporty.",
    "kamera": true,
-   "zoom": 7.0,
+   "zoom": 7,
    "kalendarz": "19 września 1940",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-pilecki.jpg",
+   "portretPodpis": "rtm. Witold Pilecki",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Witold_Pilecki_ppor.jpg"
   },
   {
    "typ": "obiekt",
@@ -3211,9 +3240,14 @@
    "id": "w15-5-6",
    "tekst": "Pierwsi cichociemni skaczą w nocy do kraju. Będzie ich łącznie 316.",
    "kamera": true,
-   "zoom": 7.0,
+   "zoom": 7,
    "kalendarz": "15 lutego 1941",
-   "wazna": true
+   "wazna": true,
+   "efekt": "samoloty",
+   "licznik": {
+    "do": 103,
+    "opis": "z nich zginie do końca wojny"
+   }
   },
   {
    "typ": "wyczysc",
@@ -3231,8 +3265,8 @@
   {
    "typ": "kamera",
    "srodek": [
-    52.0,
-    40.0
+    52,
+    40
    ],
    "zoom": 3.8,
    "lot": 2.2
@@ -3252,7 +3286,11 @@
    "tekst": "W mróz NKWD wywozi na Syberię około 140 tysięcy ludzi. To pierwsza z czterech fal.",
    "kamera": false,
    "kalendarz": "10 lutego 1940",
-   "wazna": true
+   "wazna": true,
+   "snieg": true,
+   "odglosy": "wiatr",
+   "efekt": "pociag",
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
@@ -3267,9 +3305,14 @@
    "id": "w15-1-3a",
    "tekst": "Stalin i jego ludzie podpisują zgodę na zabicie polskich jeńców bez sądu.",
    "kamera": true,
-   "zoom": 5.0,
+   "zoom": 5,
    "kalendarz": "5 marca 1940",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "glowna",
+   "portret": "studio/kroniki/media/portret-stalin.jpg",
+   "portretPodpis": "Józef Stalin",
+   "portretZrodlo": "zbiory Biblioteki F. D. Roosevelta · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:StalinCropped1943.jpg"
   },
   {
    "typ": "obiekt",
@@ -3278,7 +3321,9 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "5 marca 1940",
-   "wazna": true
+   "wazna": true,
+   "snieg": false,
+   "muzyka": false
   },
   {
    "typ": "kamera",
@@ -3287,14 +3332,16 @@
     34.015
    ],
    "zoom": 5.2,
-   "lot": 1.8
+   "lot": 1.8,
+   "muzyka": "glowna"
   },
   {
    "typ": "obiekt",
    "id": "w15-1-3b",
    "tekst": "Jeńców wywożą małymi grupami. Rodziny przez lata nie wiedzą, co się z nimi stało.",
    "kamera": false,
-   "kalendarz": "3 kwietnia 1940"
+   "kalendarz": "3 kwietnia 1940",
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
@@ -3319,14 +3366,16 @@
     54.515
    ],
    "zoom": 3.8,
-   "lot": 1.8
+   "lot": 1.8,
+   "muzyka": "glowna"
   },
   {
    "typ": "obiekt",
    "id": "w15-5-4",
    "tekst": "Wywózki trwają do czerwca 1941 r. W wagonach są głównie kobiety, dzieci i starsi.",
    "kamera": false,
-   "kalendarz": "12 kwietnia 1940"
+   "kalendarz": "12 kwietnia 1940",
+   "efekt": "pociag"
   },
   {
    "typ": "obiekt",
@@ -3340,7 +3389,8 @@
    "typ": "obiekt",
    "id": "w15-7-2",
    "tekst": "Jednej nocy znikają dziesiątki tysięcy Estończyków, Łotyszy i Litwinów.",
-   "kalendarz": "14 czerwca 1941"
+   "kalendarz": "14 czerwca 1941",
+   "efekt": "pociag"
   },
   {
    "typ": "obiekt",
@@ -3355,9 +3405,14 @@
    "id": "w15-7-1",
    "tekst": "Przed ucieczką na wschód NKWD zabija tysiące więźniów, żeby nie zostawić ich Niemcom.",
    "kamera": true,
-   "zoom": 6.0,
+   "zoom": 6,
    "kalendarz": "22 czerwca 1941",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna",
+   "licznik": {
+    "do": 9817,
+    "opis": "rozstrzelanych według raportu NKWD; historycy podają więcej"
+   }
   },
   {
    "typ": "obiekt",
@@ -3365,7 +3420,8 @@
    "tekst": "W obozach Gułagu więźniowie umierają z głodu. W 1942 r. ginie co czwarty.",
    "kamera": true,
    "zoom": 4.4,
-   "kalendarz": "22 czerwca 1941"
+   "kalendarz": "22 czerwca 1941",
+   "muzyka": "glowna"
   },
   {
    "typ": "kamera",
@@ -3373,7 +3429,7 @@
     52.4,
     64.5
    ],
-   "zoom": 4.0,
+   "zoom": 4,
    "lot": 1.8
   },
   {
@@ -3381,7 +3437,8 @@
    "id": "w15-7-3",
    "tekst": "Około pół miliona Niemców znad Wołgi traci domy tylko za swoje pochodzenie.",
    "kamera": false,
-   "kalendarz": "3 września 1941"
+   "kalendarz": "3 września 1941",
+   "efekt": "pociag"
   },
   {
    "typ": "obiekt",
@@ -3410,7 +3467,12 @@
    "id": "w15-7-5",
    "tekst": "W tydzień NKWD wywozi prawie pół miliona Czeczenów i Inguszów, także z frontu.",
    "kalendarz": "23 lutego 1944",
-   "wazna": true
+   "wazna": true,
+   "efekt": "pociag",
+   "portret": "studio/kroniki/media/portret-beria.jpg",
+   "portretPodpis": "Ławrientij Beria",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Lavrentiy_Beria_portrait_2.jpg"
   },
   {
    "typ": "obiekt",
@@ -3418,13 +3480,19 @@
    "tekst": "Tatarzy krymscy dostają kilkanaście minut na wyjście. W pierwszych latach umiera wielka część z nich.",
    "kamera": true,
    "zoom": 4.6,
-   "kalendarz": "18 maja 1944"
+   "kalendarz": "18 maja 1944",
+   "muzyka": "zalobna",
+   "licznik": {
+    "do": 183155,
+    "opis": "wywiezionych według meldunków"
+   }
   },
   {
    "typ": "obiekt",
    "id": "w15-7-7",
    "tekst": "Ostatni jadą Turcy z Gruzji, zimą i przez pustynię.",
-   "kalendarz": "15 listopada 1944"
+   "kalendarz": "15 listopada 1944",
+   "muzyka": "glowna"
   },
   {
    "typ": "plansza",
@@ -3456,8 +3524,8 @@
   {
    "typ": "kamera",
    "srodek": [
-    52.0,
-    26.0
+    52,
+    26
    ],
    "zoom": 5.4,
    "lot": 2.2
@@ -3800,13 +3868,19 @@
    "id": "w15-2-3",
    "tekst": "Niemcy zabijają najpierw mężczyzn, a potem całe rodziny. Zaczyna się ludobójstwo.",
    "kalendarz": "22 czerwca 1941",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna",
+   "portret": "studio/kroniki/media/portret-himmler.jpg",
+   "portretPodpis": "Heinrich Himmler",
+   "portretZrodlo": "Friedrich Franz Bauer · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-S72707,_Heinrich_Himmler.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w15-2-3a",
    "tekst": "Za frontem jadą cztery grupy morderców. Pomagają im miejscowe oddziały policji.",
-   "kalendarz": "22 czerwca 1941"
+   "kalendarz": "22 czerwca 1941",
+   "muzyka": "glowna"
   },
   {
    "typ": "obiekt",
@@ -3855,7 +3929,8 @@
    "kamera": true,
    "zoom": 6.8,
    "kalendarz": "1 lipca 1941",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
@@ -3864,7 +3939,8 @@
    "kamera": true,
    "zoom": 6.8,
    "kalendarz": "10 lipca 1941",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "glowna"
   },
   {
    "typ": "obiekt",
@@ -3898,7 +3974,8 @@
    "kamera": true,
    "zoom": 5.8,
    "kalendarz": "3 września 1941",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
@@ -3907,7 +3984,8 @@
    "kamera": true,
    "zoom": 6.8,
    "kalendarz": "29 września 1941",
-   "wazna": true
+   "wazna": true,
+   "muzyka": false
   },
   {
    "typ": "obiekt",
@@ -3915,7 +3993,8 @@
    "tekst": "Po wybuchu bomby w sztabie wojsko rumuńskie zabija w odwecie co najmniej 25 tysięcy Żydów.",
    "kamera": true,
    "zoom": 6.6,
-   "kalendarz": "22 października 1941"
+   "kalendarz": "22 października 1941",
+   "muzyka": "glowna"
   },
   {
    "typ": "obiekt",
@@ -3948,7 +4027,8 @@
    "kamera": true,
    "zoom": 6.8,
    "kalendarz": "7 grudnia 1941",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
@@ -3957,7 +4037,8 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "20 stycznia 1942",
-   "wazna": true
+   "wazna": true,
+   "muzyka": false
   },
   {
    "typ": "plansza",
@@ -3971,7 +4052,8 @@
     "Obozy zagłady | Od końca 1941 r. mordowanie gazem",
     "Świadkowie | Wielu wiedziało, niewielu pomogło"
    ],
-   "kalendarz": false
+   "kalendarz": false,
+   "muzyka": "glowna"
   },
   {
    "typ": "wyczysc",
@@ -3989,8 +4071,8 @@
   {
    "typ": "kamera",
    "srodek": [
-    51.0,
-    18.0
+    51,
+    18
    ],
    "zoom": 5.2,
    "lot": 2.2
@@ -4375,7 +4457,17 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "1 stycznia 1942",
-   "wazna": true
+   "wazna": true,
+   "efekt": "pociag",
+   "muzyka": "zalobna"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/birkenau-rampa-1944.jpg",
+   "tytul": "Rampa w Birkenau",
+   "podpis": "Selekcja Żydów przywiezionych z Węgier, 1944 r. Zdjęcie zrobił esesman z załogi obozu.",
+   "zrodlo": "Bernhard Walter · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Selection_on_the_ramp_at_Auschwitz_II-Birkenau,_1944_(Auschwitz_Album)_3b.jpg"
   },
   {
    "typ": "obiekt",
@@ -4384,14 +4476,16 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "17 marca 1942",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
    "id": "w15-2-6a",
    "tekst": "W Bełżcu, Sobiborze i Treblince prawie nikt nie żył dłużej niż kilka godzin od przyjazdu.",
    "kalendarz": "17 marca 1942",
-   "wazna": true
+   "wazna": true,
+   "muzyka": false
   },
   {
    "typ": "obiekt",
@@ -4414,15 +4508,16 @@
    "id": "w15-6-11a",
    "tekst": "Pierwszy transport ze Słowacji to 999 młodych kobiet. Rząd słowacki płaci Niemcom za wywózkę.",
    "kamera": true,
-   "zoom": 7.0,
-   "kalendarz": "26 marca 1942"
+   "zoom": 7,
+   "kalendarz": "26 marca 1942",
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
    "id": "w15-6-11b",
    "tekst": "Z obozu w Westerbork co wtorek odjeżdża pociąg. Holandia traci trzy czwarte swoich Żydów.",
    "kamera": true,
-   "zoom": 6.0,
+   "zoom": 6,
    "kalendarz": "15 lipca 1942"
   },
   {
@@ -4441,7 +4536,13 @@
    "kamera": true,
    "zoom": 6.8,
    "kalendarz": "22 lipca 1942",
-   "wazna": true
+   "wazna": true,
+   "efekt": "pociag",
+   "muzyka": "zalobna",
+   "portret": "studio/kroniki/media/portret-korczak.jpg",
+   "portretPodpis": "Janusz Korczak",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Janusz_Korczak_(cropped).jpg"
   },
   {
    "typ": "obiekt",
@@ -4449,7 +4550,8 @@
    "tekst": "Statek zabiera z Oslo 529 osób. Przeżyje tylko kilka.",
    "kamera": true,
    "zoom": 5.8,
-   "kalendarz": "26 listopada 1942"
+   "kalendarz": "26 listopada 1942",
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
@@ -4466,16 +4568,34 @@
    "tekst": "Z Salonik znika prawie cała, licząca 450 lat, społeczność żydowska.",
    "kamera": true,
    "zoom": 5.8,
-   "kalendarz": "15 marca 1943"
+   "kalendarz": "15 marca 1943",
+   "efekt": "pociag",
+   "licznik": {
+    "do": 45891,
+    "opis": "osób trafia do Auschwitz"
+   }
   },
   {
    "typ": "obiekt",
    "id": "w15-2-8",
    "tekst": "Kilkuset bojowców przez prawie miesiąc walczy w getcie. Niemcy palą dom po domu.",
    "kamera": true,
-   "zoom": 7.0,
+   "zoom": 7,
    "kalendarz": "19 kwietnia 1943",
-   "wazna": true
+   "wazna": true,
+   "efekt": "karabin",
+   "portret": "studio/kroniki/media/portret-anielewicz.jpg",
+   "portretPodpis": "Mordechaj Anielewicz",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Mordechai_Anielewicz.jpg"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/getto-warszawskie-1943.jpg",
+   "tytul": "Getto warszawskie",
+   "podpis": "Niemcy wyprowadzają ludzi z ukrytych bunkrów, wiosna 1943 r. Zdjęcie zrobili sprawcy i dołączyli je do raportu Jürgena Stroopa.",
+   "zrodlo": "autor nieznany (raport Stroopa) · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Stroop_Report_-_Warsaw_Ghetto_Uprising_BW.jpg"
   },
   {
    "typ": "zdjecie",
@@ -4490,7 +4610,8 @@
    "id": "w15-2-6c",
    "tekst": "Więźniowie podpalają Treblinkę. Ucieka kilkuset, wojny dożywa około siedemdziesięciu.",
    "kalendarz": "2 sierpnia 1943",
-   "wazna": true
+   "wazna": true,
+   "efekt": "karabin"
   },
   {
    "typ": "obiekt",
@@ -4505,7 +4626,13 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "28 września 1943",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "morze",
+   "muzyka": "nadzieja",
+   "licznik": {
+    "do": 51,
+    "opis": "osób z wywiezionych do Theresienstadt zmarło"
+   }
   },
   {
    "typ": "zdjecie",
@@ -4513,7 +4640,8 @@
    "tytul": "Łodzią do Szwecji",
    "podpis": "Duńscy Żydzi uciekają z wyspy Falster, 1943 r.",
    "zrodlo": "Nationalmuseet, Dania · Wikimedia Commons, CC BY-SA 2.0",
-   "link": "https://commons.wikimedia.org/wiki/File:B%C3%A5d_med_j%C3%B8der_p%C3%A5_vej_fra_Falster_til_Ystad_i_Sverige_%285709133933%29_%282%29.jpg"
+   "link": "https://commons.wikimedia.org/wiki/File:B%C3%A5d_med_j%C3%B8der_p%C3%A5_vej_fra_Falster_til_Ystad_i_Sverige_%285709133933%29_%282%29.jpg",
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
@@ -4554,7 +4682,9 @@
    "id": "w15-2-10",
    "tekst": "W osiem tygodni z Węgier wyjeżdża 437 tysięcy ludzi. Większość ginie w dniu przyjazdu.",
    "kalendarz": "15 maja 1944",
-   "wazna": true
+   "wazna": true,
+   "efekt": "pociag",
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
@@ -4563,7 +4693,12 @@
    "kamera": true,
    "zoom": 6.8,
    "kalendarz": "9 lipca 1944",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna",
+   "portret": "studio/kroniki/media/portret-wallenberg.jpg",
+   "portretPodpis": "Raoul Wallenberg",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Raoul_Wallenberg.jpg"
   },
   {
    "typ": "obiekt",
@@ -4580,7 +4715,8 @@
    "kamera": true,
    "zoom": 6.8,
    "kalendarz": "4 sierpnia 1944",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
@@ -4588,14 +4724,16 @@
    "tekst": "Niemcy likwidują ostatnie duże getto. Do Auschwitz jedzie około 67 tysięcy osób.",
    "kamera": true,
    "zoom": 7.2,
-   "kalendarz": "9 sierpnia 1944"
+   "kalendarz": "9 sierpnia 1944",
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
    "id": "w15-2-11",
    "tekst": "Więźniowie wysadzają krematorium. Proch przemyciły dla nich dziewczyny z fabryki.",
    "kalendarz": "7 października 1944",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch"
   },
   {
    "typ": "plansza",
@@ -4629,7 +4767,7 @@
    "typ": "kamera",
    "srodek": [
     51.8,
-    21.0
+    21
    ],
    "zoom": 6.4,
    "lot": 2.2
@@ -4980,7 +5118,16 @@
    "id": "w15-1-6",
    "tekst": "Tajna armia dostaje nazwę Armia Krajowa. Będzie w niej ponad 350 tysięcy ludzi.",
    "kalendarz": "14 lutego 1942",
-   "wazna": true
+   "wazna": true,
+   "licznik": {
+    "do": 100000,
+    "przed": "ok.",
+    "opis": "poległych i zamordowanych żołnierzy AK (szacunek)"
+   },
+   "portret": "studio/kroniki/media/portret-rowecki.jpg",
+   "portretPodpis": "gen. Stefan „Grot” Rowecki",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Stefan_Rowecki_(-1934).jpg"
   },
   {
    "typ": "obiekt",
@@ -4991,28 +5138,37 @@
   },
   {
    "typ": "obiekt",
+   "id": "w15-5-8",
+   "tekst": "„Żegota” pomaga Żydom w kryjówkach. Za taką pomoc Niemcy karzą w Polsce śmiercią.",
+   "kamera": true,
+   "zoom": 7,
+   "kalendarz": "4 grudnia 1942",
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-sendlerowa.jpg",
+   "portretPodpis": "Irena Sendlerowa",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Irena_Sendlerowa_1942.jpg"
+  },
+  {
+   "typ": "obiekt",
    "id": "w15-5-7",
    "tekst": "Jan Karski zawozi do Londynu i Waszyngtonu prawdę o Zagładzie. Mało kto chce uwierzyć.",
    "kamera": true,
    "zoom": 5.8,
-   "kalendarz": "27 listopada 1942",
-   "wazna": true
-  },
-  {
-   "typ": "obiekt",
-   "id": "w15-5-8",
-   "tekst": "„Żegota” pomaga Żydom w kryjówkach. Za taką pomoc Niemcy karzą w Polsce śmiercią.",
-   "kamera": true,
-   "zoom": 7.0,
-   "kalendarz": "4 grudnia 1942",
-   "wazna": true
+   "kalendarz": "10 grudnia 1942",
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-karski.jpg",
+   "portretPodpis": "Jan Karski",
+   "portretZrodlo": "Małgorzata Miłaszewska-Duda (Lilly M) · Wikimedia Commons, CC BY-SA 3.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Jan_Karski_-_Instytut_w_Rudzie_%C5%9Al%C4%85skiej.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w15-1-8",
    "tekst": "Harcerze w biały dzień odbijają „Rudego” i 20 innych więźniów. „Rudy” umiera cztery dni później.",
    "kalendarz": "26 marca 1943",
-   "wazna": true
+   "wazna": true,
+   "efekt": "karabin"
   },
   {
    "typ": "obiekt",
@@ -5021,7 +5177,11 @@
    "kamera": true,
    "zoom": 5.4,
    "kalendarz": "4 lipca 1943",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-sikorski.jpg",
+   "portretPodpis": "gen. Władysław Sikorski",
+   "portretZrodlo": "Biuro Informacji Wojennej USA · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Wladyslaw_Sikorski_2.jpg"
   },
   {
    "typ": "obiekt",
@@ -5030,7 +5190,8 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "11 lipca 1943",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
@@ -5038,7 +5199,8 @@
    "tekst": "Niemcy palą wieś z ludźmi w środku za pomoc partyzantom.",
    "kamera": true,
    "zoom": 6.8,
-   "kalendarz": "12 lipca 1943"
+   "kalendarz": "12 lipca 1943",
+   "muzyka": "epicka"
   },
   {
    "typ": "obiekt",
@@ -5052,11 +5214,12 @@
   {
    "typ": "obiekt",
    "id": "w15-1-12",
-   "tekst": "Niecałe dwie minuty wystarczają, żeby zabić kata Warszawy. Niemcy przestają urządzać uliczne egzekucje.",
+   "tekst": "Niecałe dwie minuty wystarczają, żeby zabić kata Warszawy. Niemcy mszczą się: następnego dnia rozstrzeliwują 100 zakładników.",
    "kamera": true,
-   "zoom": 7.0,
+   "zoom": 7,
    "kalendarz": "1 lutego 1944",
-   "wazna": true
+   "wazna": true,
+   "efekt": "karabin"
   },
   {
    "typ": "obiekt",
@@ -5073,7 +5236,8 @@
    "kamera": true,
    "zoom": 6.8,
    "kalendarz": "25 lipca 1944",
-   "wazna": true
+   "wazna": true,
+   "efekt": "samoloty"
   },
   {
    "typ": "obiekt",
@@ -5082,7 +5246,11 @@
    "kamera": true,
    "zoom": 6.8,
    "kalendarz": "27 marca 1945",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-okulicki.jpg",
+   "portretPodpis": "gen. Leopold Okulicki",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Okulicki.jpg"
   },
   {
    "typ": "wyczysc",
@@ -5101,10 +5269,10 @@
   {
    "typ": "kamera",
    "srodek": [
-    46.0,
-    14.0
+    46,
+    14
    ],
-   "zoom": 5.0,
+   "zoom": 5,
    "lot": 2.2
   },
   {
@@ -5113,14 +5281,22 @@
    "tekst": "Serbski pułkownik zbiera w górach oddziały wierne królowi.",
    "kamera": true,
    "zoom": 6.2,
-   "kalendarz": "10 maja 1941"
+   "kalendarz": "10 maja 1941",
+   "portret": "studio/kroniki/media/portret-mihailovic.jpg",
+   "portretPodpis": "gen. Draža Mihailović",
+   "portretZrodlo": "Aleksandar Simić · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Draza_Mihailovic,1943.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w15-4-1",
    "tekst": "Komuniści Tity zaczynają powstanie, które z czasem wiąże wiele niemieckich dywizji.",
    "kalendarz": "4 lipca 1941",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-tito.jpg",
+   "portretPodpis": "Josip Broz Tito",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Josip_Broz_Tito_uniform_portrait.jpg"
   },
   {
    "typ": "film",
@@ -5137,7 +5313,7 @@
    "typ": "obiekt",
    "id": "w15-4-2",
    "tekst": "Niemcy rozstrzeliwują stu ludzi za jednego swojego. Zabierają nawet uczniów ze szkoły.",
-   "kalendarz": "20 października 1941",
+   "kalendarz": "21 października 1941",
    "wazna": true
   },
   {
@@ -5147,27 +5323,34 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "27 maja 1942",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch",
+   "portret": "studio/kroniki/media/portret-heydrich.jpg",
+   "portretPodpis": "Reinhard Heydrich",
+   "portretZrodlo": "Heinrich Hoffmann · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1969-054-16,_Reinhard_Heydrich.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w15-4-3a",
    "tekst": "Niemcy zabijają mężczyzn z Lidic, kobiety wywożą, a wieś zrównują z ziemią.",
    "kalendarz": "9 czerwca 1942",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
    "id": "w15-8-2",
    "tekst": "Gestapo rozbija grupę Niemców, którzy zbierali dowody zbrodni.",
-   "kalendarz": "31 sierpnia 1942"
+   "kalendarz": "31 sierpnia 1942",
+   "muzyka": "bitwa"
   },
   {
    "typ": "obiekt",
    "id": "w15-8-3",
    "tekst": "Ukraińscy nacjonaliści tworzą własną partyzantkę. Walczy z Niemcami, Armią Czerwoną i Polakami.",
    "kamera": true,
-   "zoom": 6.0,
+   "zoom": 6,
    "kalendarz": "14 października 1942"
   },
   {
@@ -5176,7 +5359,7 @@
     44.5775,
     16.57
    ],
-   "zoom": 6.0,
+   "zoom": 6,
    "lot": 1.8
   },
   {
@@ -5199,7 +5382,8 @@
    "id": "w15-8-5",
    "tekst": "Tito każe wysadzić mosty, a potem przeprawia rannych po prowizorycznej kładce.",
    "kalendarz": "20 stycznia 1943",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch"
   },
   {
    "typ": "obiekt",
@@ -5208,7 +5392,11 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "22 lutego 1943",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-scholl.jpg",
+   "portretPodpis": "Sophie Scholl",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Gestapo_photo_of_Sophie_Scholl_taken_after_her_capture_on_February_18,_1943-2.jpg"
   },
   {
    "typ": "obiekt",
@@ -5217,7 +5405,12 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "22 marca 1943",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna",
+   "licznik": {
+    "do": 149,
+    "opis": "zabitych, w tym 75 dzieci"
+   }
   },
   {
    "typ": "obiekt",
@@ -5225,7 +5418,8 @@
    "tekst": "Do ukraińskiej dywizji SS zgłaszają się dziesiątki tysięcy ochotników.",
    "kamera": true,
    "zoom": 6.2,
-   "kalendarz": "28 kwietnia 1943"
+   "kalendarz": "28 kwietnia 1943",
+   "muzyka": "bitwa"
   },
   {
    "typ": "obiekt",
@@ -5234,7 +5428,8 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "15 maja 1943",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria"
   },
   {
    "typ": "zdjecie",
@@ -5284,7 +5479,8 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "10 czerwca 1944",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna"
   },
   {
    "typ": "zdjecie",
@@ -5292,7 +5488,8 @@
    "tytul": "Oradour dzisiaj",
    "podpis": "Ruiny wsi zostawiono tak, jak wyglądały po zbrodni. Zdjęcie współczesne.",
    "zrodlo": "Sten van Houwelingen · Wikimedia Commons, CC BY-SA 4.0",
-   "link": "https://commons.wikimedia.org/wiki/File:Oradour-sur-Glane-streetlarge.jpg"
+   "link": "https://commons.wikimedia.org/wiki/File:Oradour-sur-Glane-streetlarge.jpg",
+   "muzyka": "bitwa"
   },
   {
    "typ": "obiekt",
@@ -5315,8 +5512,12 @@
    "id": "w15-8-9",
    "tekst": "Własow przechodzi na stronę Niemców i ogłasza walkę ze Stalinem. Pół roku później jest już za późno.",
    "kamera": true,
-   "zoom": 6.0,
-   "kalendarz": "14 listopada 1944"
+   "zoom": 6,
+   "kalendarz": "14 listopada 1944",
+   "portret": "studio/kroniki/media/portret-wlasow.jpg",
+   "portretPodpis": "gen. Andriej Własow",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1984-101-29,_Andrej_Wlassow.jpg"
   },
   {
    "typ": "obiekt",
@@ -5324,7 +5525,11 @@
    "tekst": "Partyzanci sami wyzwalają stolicę Albanii.",
    "kamera": true,
    "zoom": 6.4,
-   "kalendarz": "14 listopada 1944"
+   "kalendarz": "17 listopada 1944",
+   "portret": "studio/kroniki/media/portret-hodza.jpg",
+   "portretPodpis": "Enver Hodża",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Enver_Hoxha_(1944).jpg"
   },
   {
    "typ": "obiekt",
@@ -5333,7 +5538,8 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "3 grudnia 1944",
-   "wazna": true
+   "wazna": true,
+   "efekt": "karabin"
   },
   {
    "typ": "wyczysc",
@@ -5365,7 +5571,8 @@
    "kamera": true,
    "zoom": 6.8,
    "kalendarz": "23 lipca 1944",
-   "wazna": true
+   "wazna": true,
+   "muzyka": false
   },
   {
    "typ": "obiekt",
@@ -5374,14 +5581,26 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "17 stycznia 1945",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna",
+   "snieg": true,
+   "odglosy": "wiatr"
   },
   {
    "typ": "obiekt",
    "id": "w15-3-2",
    "tekst": "Żołnierze znajdują około siedmiu tysięcy ledwie żywych ludzi. Niemcy zabili tu ponad milion.",
    "kalendarz": "27 stycznia 1945",
-   "wazna": true
+   "wazna": true,
+   "muzyka": false
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/dzieci-auschwitz-1945.jpg",
+   "tytul": "Dzieci w Auschwitz",
+   "podpis": "Kadr z radzieckiego filmu nakręconego po wyzwoleniu obozu, 1945 r.",
+   "zrodlo": "Aleksandr Woroncow i jego zespół · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Child_survivors_of_Auschwitz.jpeg"
   },
   {
    "typ": "zdjecie",
@@ -5389,7 +5608,8 @@
    "tytul": "Brama Birkenau",
    "podpis": "Tędy wjeżdżały pociągi z ofiarami. Zdjęcie współczesne.",
    "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
-   "link": "https://commons.wikimedia.org/wiki/File:Birkenau_gate.JPG"
+   "link": "https://commons.wikimedia.org/wiki/File:Birkenau_gate.JPG",
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
@@ -5397,7 +5617,8 @@
    "tekst": "Więźniowie Buchenwaldu sami opanowują wieże, zanim wjadą Amerykanie.",
    "kamera": true,
    "zoom": 6.8,
-   "kalendarz": "11 kwietnia 1945"
+   "kalendarz": "11 kwietnia 1945",
+   "snieg": false
   },
   {
    "typ": "obiekt",
@@ -5469,7 +5690,11 @@
    "kamera": true,
    "zoom": 6.8,
    "kalendarz": "9 maja 1945",
-   "wazna": true
+   "wazna": true,
+   "licznik": {
+    "do": "60000–65000",
+    "opis": "ofiar obozu"
+   }
   },
   {
    "typ": "plansza",
@@ -5484,6 +5709,92 @@
     "Osoby chore i niepełnosprawne | Co najmniej 200 tysięcy"
    ],
    "kalendarz": false
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Co było potem?",
+   "punkty": [
+    "1945–1946 | Proces głównych zbrodniarzy w Norymberdze",
+    "1947 | W Auschwitz powstaje muzeum",
+    "1948 | Komuniści zabijają Witolda Pileckiego",
+    "1948 | ONZ uznaje ludobójstwo za zbrodnię",
+    "1990 | Moskwa przyznaje się do zbrodni katyńskiej"
+   ],
+   "tekst": "Wielu sprawców nigdy nie stanęło przed sądem.",
+   "zrodlo": "Muzeum Auschwitz-Birkenau; Instytut Pamięci Narodowej; ONZ",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
+   "wazna": true
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Kto dał się złapać, żeby wysyłać raporty z Auschwitz?",
+     "odpowiedzi": [
+      "Jan Karski",
+      "Witold Pilecki",
+      "Janusz Korczak"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Zbudował w obozie tajną organizację. W 1948 r. zabiły go władze komunistyczne."
+    },
+    {
+     "pytanie": "Kto zamordował prawie 22 tysiące Polaków w zbrodni katyńskiej?",
+     "odpowiedzi": [
+      "NKWD",
+      "Wehrmacht",
+      "UPA"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Zgodę podpisali 5 marca 1940 r. Stalin i jego ludzie."
+    },
+    {
+     "pytanie": "Do czego Niemcy zbudowali Bełżec, Sobibór i Treblinkę?",
+     "odpowiedzi": [
+      "Do pracy w polu",
+      "Do szkolenia wojska",
+      "Do zabijania ludzi zaraz po przyjeździe"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "W akcji „Reinhardt” zginęła większość polskich Żydów."
+    },
+    {
+     "pytanie": "Czym zajmowała się „Żegota”?",
+     "odpowiedzi": [
+      "Pomocą Żydom",
+      "Budową czołgów",
+      "Łamaniem szyfrów"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Za taką pomoc groziła w okupowanej Polsce śmierć."
+    },
+    {
+     "pytanie": "Jak nazywało się wojsko Polski podziemnej?",
+     "odpowiedzi": [
+      "Legiony",
+      "Armia Krajowa",
+      "Błękitna Armia"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "W 1944 r. należało do niej ponad 350 tysięcy ludzi."
+    },
+    {
+     "pytanie": "Dokąd Duńczycy przewieźli łodziami swoich żydowskich sąsiadów?",
+     "odpowiedzi": [
+      "Do Anglii",
+      "Do Finlandii",
+      "Do Szwecji"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Ocaleli prawie wszyscy: ponad siedem tysięcy osób."
+    }
+   ]
   },
   {
    "typ": "plansza",

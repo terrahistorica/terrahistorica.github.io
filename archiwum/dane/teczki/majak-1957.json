@@ -1,0 +1,328 @@
+{
+  "id": "majak-1957",
+  "tytul": "Majak",
+  "podtytul": "Katastrofa jądrowa w mieście, którego nie było na mapie",
+  "data": "29 września 1957",
+  "miejsce": "Okolice Czelabińska, Ural, ZSRR",
+  "minuty": 3,
+  "obraz": {
+    "plik": "rzeka.jpg",
+    "alt": "Krowy przy rzece, obok znak ostrzegający przed promieniowaniem",
+    "podpis": "Rzeka Tiecza i znak ostrzegający przed promieniowaniem. Zdjęcie z 2007 r.; pokazuje rzekę skażoną ściekami z Majaka, a nie ślad po wybuchu.{16}"
+  },
+  "wstep": [
+    "29 września 1957 roku na Uralu wybucha podziemny zbiornik z odpadami promieniotwórczymi.{7}{8}{9}{11} Betonowa pokrywa waży 160 ton. Wylatuje w powietrze.{7}{8}{13}",
+    "Miasta, w którym się to stało, nie ma na mapach.{7}{10}{11} ZSRR przyzna się do wypadku dopiero po ponad trzydziestu latach.{8}{10}{11}"
+  ],
+  "przebieg": {
+    "tytul": "Pośpiech, awaria, milczenie",
+    "plansze": [
+      {
+        "id": "ural",
+        "tytul": "Majak i okolice",
+        "opis": "Mapa południowego Uralu z zaznaczonymi Majakiem, Kysztymem, Czelabińskiem i Jekaterynburgiem",
+        "uwaga": "Linia pokazuje przybliżony kierunek, w którym wiatr zaniósł skażenie, a nie jego dokładny zasięg.",
+        "obszar": [
+          56.5,
+          53.5,
+          66.5,
+          58.2
+        ],
+        "rok": 1957,
+        "kraj": 365,
+        "rzekiDo": 9,
+        "rzekiGlowne": [],
+        "trasy": [
+          {
+            "id": "slad",
+            "pogladowa": true,
+            "punkty": [
+              [
+                55.71,
+                60.85
+              ],
+              [
+                56.1,
+                61.3
+              ],
+              [
+                56.7,
+                61.9
+              ]
+            ]
+          }
+        ],
+        "punkty": [
+          {
+            "nazwa": "Majak",
+            "lat": 55.71,
+            "lng": 60.85,
+            "podpis": "prawo",
+            "cel": true
+          },
+          {
+            "nazwa": "Kysztym",
+            "lat": 55.7,
+            "lng": 60.55,
+            "podpis": "lewo"
+          },
+          {
+            "nazwa": "Czelabińsk",
+            "lat": 55.16,
+            "lng": 61.4,
+            "podpis": "dol"
+          },
+          {
+            "nazwa": "Swierdłowsk",
+            "lat": 56.84,
+            "lng": 60.6,
+            "podpis": "gora"
+          }
+        ]
+      }
+    ],
+    "kroki": [
+      {
+        "kiedy": "1946–1949",
+        "tytul": "Pluton na wczoraj",
+        "plansza": "ural",
+        "punkty": [
+          "Majak"
+        ],
+        "tekst": [
+          "ZSRR buduje w pośpiechu i tajemnicy zakład, który wytwarza pluton do bomb atomowych.{7}{10}{11} W 1949 roku wybucha pierwsza radziecka bomba atomowa.{8}{10}{12}",
+          "Promieniotwórcze ścieki trafiają do rzeki Tieczy. Ludzie z wiosek nad rzeką chorują.{8}{9}{10}{11}"
+        ]
+      },
+      {
+        "kiedy": "1953",
+        "tytul": "Zbiorniki pod ziemią",
+        "plansza": "ural",
+        "punkty": [
+          "Majak"
+        ],
+        "tekst": [
+          "Najgroźniejsze odpady zakład zaczyna trzymać w chłodzonych podziemnych zbiornikach.{7}{9}{10}"
+        ]
+      },
+      {
+        "kiedy": "29 września 1957",
+        "tytul": "Wybuch",
+        "plansza": "ural",
+        "trasy": [
+          "slad"
+        ],
+        "punkty": [
+          "Majak"
+        ],
+        "tekst": [
+          "Zawodzi chłodzenie jednego zbiornika. Nikt tego nie zauważa.{8}{9}{11} Odpady się rozgrzewają i wybuchają.{7}{8}{9}{11} Do powietrza trafia około 20 milionów kiurów substancji promieniotwórczych.{7}{8}{9}",
+          "Mieszkańcy widzą na niebie dziwne barwy. Lokalna prasa pisze o zorzy polarnej.{8}{12}{14}"
+        ]
+      },
+      {
+        "kiedy": "Jesień 1957",
+        "tytul": "Zakopane plony",
+        "plansza": "ural",
+        "trasy": [
+          "slad"
+        ],
+        "punkty": [
+          "Majak"
+        ],
+        "tekst": [
+          "Chłopom każe się zakopywać zbiory i wybijać zwierzęta. Nie słyszą, dlaczego.{7}{8}{11} Do pracy na skażonych polach wysyła się też dzieci. Dawni mieszkańcy wspominali, że robiły to gołymi rękami.{1}{2}{5}{7}"
+        ]
+      },
+      {
+        "kiedy": "1957–1959",
+        "tytul": "Znikające wsie",
+        "plansza": "ural",
+        "trasy": [
+          "slad"
+        ],
+        "punkty": [
+          "Majak"
+        ],
+        "tekst": [
+          "Ze skażonego pasa wysiedlono 10–11 tysięcy ludzi. Trwało to do dwóch lat.{8}{9}{11} Domy zburzono, żeby nikt nie wrócił.{5}{8}{9}"
+        ]
+      },
+      {
+        "kiedy": "1976–1989",
+        "tytul": "Prawda z zagranicy",
+        "plansza": "ural",
+        "punkty": [
+          "Majak"
+        ],
+        "tekst": [
+          "O wypadku pisze w 1976 roku na Zachodzie radziecki biolog i emigrant Żores Miedwiediew.{8}{9}{11}",
+          "ZSRR potwierdza katastrofę dopiero w 1989 roku.{8}{10}{11}"
+        ]
+      }
+    ]
+  },
+  "liczby": {
+    "tytul": "Skala skażenia",
+    "wstep": [
+      "Skażenie objęło ogromny teren, na którym mieszkało około 270 tysięcy ludzi.{8}{9}{10}{11}"
+    ],
+    "wykres": {
+      "jednostka": 10000,
+      "podpis": "Jeden znak to 10 tysięcy ludzi",
+      "czesci": [
+        {
+          "ile": 270000,
+          "nazwa": "mieszkało na skażonym terenie"
+        },
+        {
+          "ile": 11000,
+          "nazwa": "najwyżej tylu wysiedlono",
+          "wyrozniona": true
+        }
+      ]
+    },
+    "poWykresie": [
+      "Źródła podają różną powierzchnię: 20 tysięcy albo 2 tysiące kilometrów kwadratowych. Mniejsza liczba dotyczy terenu skażonego silnie.{3}{8}{9}{10}{11}"
+    ]
+  },
+  "ludzie": {
+    "tytul": "Ludzie",
+    "wstep": "",
+    "osoby": [
+      {
+        "imie": "Żores Miedwiediew",
+        "kto": "biolog, emigrant z ZSRR",
+        "tekst": "Jako pierwszy opisał katastrofę na Zachodzie. Część ekspertów mu nie wierzyła.{8}{9}{11}"
+      },
+      {
+        "imie": "Mieszkańcy Korabolki",
+        "kto": "wieś w pasie skażenia",
+        "tekst": "Wieś podzielono. Rosyjską część wysiedlono i zburzono, a tatarską zostawiono.{5}{6}{11}"
+      },
+      {
+        "imie": "Żołnierze i więźniowie",
+        "kto": "sprzątający po wybuchu",
+        "tekst": "Według projektu „Seventeen Moments in Soviet History” żołnierzy wysłano do usuwania skażenia, a więźniów z pobliskich baraków zostawiono na miejscu.{7}"
+      }
+    ]
+  },
+  "ocena": {
+    "tytul": "Co wiemy na pewno, a co jest sporne",
+    "pewne": [
+      "Zbiornik wybuchł, bo zawiodło chłodzenie. Nie był to wybuch jądrowy, tylko chemiczny.{8}{9}{11}",
+      "Do powietrza trafiło około 20 milionów kiurów.{7}{8}{9}",
+      "Władze ZSRR ukrywały katastrofę ponad 30 lat.{8}{9}{10}{11}"
+    ],
+    "sporne": [
+      {
+        "pytanie": "Ile osób zginęło?",
+        "odpowiedz": "Nie wiadomo. „Mental Floss” podaje 300 zmarłych w samej Korabolce w ciągu kilku dni.{11} Pozostałe źródła tego nie potwierdzają."
+      },
+      {
+        "pytanie": "Dlaczego milczał też Zachód?",
+        "odpowiedz": "CIA wiedziała o wypadku co najmniej od 1960 roku i nie podała tego do wiadomości. Thomas Rabl uważa, że chroniono w ten sposób własny przemysł jądrowy.{8}{9}"
+      },
+      {
+        "pytanie": "Skąd nazwa „katastrofa kysztymska”?",
+        "odpowiedz": "Miasto przy zakładzie było tajne, więc użyto nazwy najbliższego miasta z mapy, Kysztymu.{7}{10}{11}{15}"
+      }
+    ]
+  },
+  "dzis": {
+    "tytul": "Dziś",
+    "tekst": [
+      "Zakład nadal działa i przerabia zużyte paliwo jądrowe.{3}{4}{11}",
+      "W międzynarodowej skali wypadków ma szósty, przedostatni stopień. Wyżej są tylko Czarnobyl i Fukushima.{10}{11}{15}"
+    ]
+  },
+  "mapa": {
+    "adres": "../mapa-historyczna/index.html?rok=1957&widok=55.71,60.85,6&obiekt=teczka-majak-1957",
+    "tekst": "Pokaż na mapie"
+  },
+  "zrodla": {
+    "wstep": "Najwięcej wiadomo dzięki archiwom otwartym po rozpadzie ZSRR. Teczka korzysta z opracowań historyków i inżynierów. Liczb, które podaje tylko jedno źródło, nie uznaje za pewne.",
+    "lista": [
+      {
+        "opis": "„Pierwaja jadiernaja katastrofa SSSR”, magazyn „Chołod”, 2025.",
+        "link": "https://holod.media/2025/10/31/pervaya-yadernaya-katastrofa-sssr/",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "„Na bieriegu radioaktiwnoj rieki”, Biezopasnost’ RAO.",
+        "link": "https://bezrao.ru/n/2851",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "„The Russian Villagers Living In The Shadow Of A Nuclear Tragedy”, Radio Wolna Europa.",
+        "link": "https://rferl.org/a/28921944.html",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Chelyabinsk Region residents still being irradiated 50 years on”, Bellona, 2007.",
+        "link": "https://bellona.org/news/nuclear-issues/radwaste-storage-at-nuclear-fuel-cycle-plants-in-russia/2007-09-chelyabinsk-region-residents-still-being-irradiated-50-years-on",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Жертвы »Маяка«”, reportaż, „Nowaja Gazieta”, 2021.",
+        "link": "https://novayagazeta.ru/amp/articles/2021/02/03/89024-zhertvy-mayaka",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "„Inside the Zone”, „Freezerbox Magazine”, 2007.",
+        "link": "https://www.freezerbox.com/archive/print.php?id=523",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Kyshtym Nuclear Disaster (1957)”, Seventeen Moments in Soviet History, Michigan State University.",
+        "link": "https://soviethistory.msu.edu/1956/kyshtym-explosion/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "T. Rabl, „The Nuclear Disaster of Kyshtym 1957 and the Politics of the Cold War”, Environment & Society Portal.",
+        "link": "https://www.environmentandsociety.org/arcadia/nuclear-disaster-kyshtym-1957-and-politics-cold-war",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Chelyabinsk nuclear waste explosion”, EBSCO Research Starters.",
+        "link": "https://www.ebsco.com/research-starters/science/chelyabinsk-nuclear-waste-explosion",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„The Kyshtym disaster”, „Loss Prevention Bulletin” 289, Institution of Chemical Engineers (PDF).",
+        "link": "https://www.icheme.org/media/19545/lpb289_pg18.pdf",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„The Kyshtym Disaster”, Mental Floss.",
+        "link": "https://www.mentalfloss.com/history/cold-war/kyshtym-disaster-largest-nuclear-disaster-youve-never-heard",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "D. Okuniew, artykuł o skażeniu Tieczy i Majaku, Lenta.ru, 2024.",
+        "link": "https://lenta.ru/articles/2024/03/03/mayak/",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "„Кыштымская авария: Пять тайн самой секретной ядерной катастрофы СССР”, Hi-Tech Mail.ru.",
+        "link": "https://hi-tech.mail.ru/news/55581-pyat-tajn-samoj-sekretnoj-yadernoj-katastrofy-sssr/",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "„Кыштымская катастрофа: страшная тайна СССР”, Rambler.",
+        "link": "https://weekend.rambler.ru/read/38914590-kyshtymskaya-katastrofa-strashnaya-tayna-sssr/",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "„Worst nuclear waste accident”, Guinness World Records.",
+        "link": "https://guinnessworldrecords.com/world-records/68495-worst-nuclear-waste-accident",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Ecodefense, Heinrich Böll Stiftung Russia, Ałła Slapowska i Alisa Nikulina, 2007, Wikimedia Commons, licencja z podaniem autora.",
+        "link": "https://commons.wikimedia.org/wiki/File:Ecodefense_Mayak_Exhibition_37_Techa_Warning_Sign.jpg",
+        "jezyk": ""
+      }
+    ]
+  }
+}

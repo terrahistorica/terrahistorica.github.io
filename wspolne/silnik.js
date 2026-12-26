@@ -123,7 +123,8 @@
                                    // okna państwa z polem typ: 'handel' (Eksport | Import, towary i partnerzy; wspolne/PANSTWA.md)
     warstwyDanych: [],             // dodatkowe warstwy linii z plików
     warstwyObiektow: null,         // plik z warstwami obiektów (np. 'dane/gospodarka.json'): { warstwy: [...], obiekty: [...] } –
-                                   // znaczniki i ruchy włączane w menu „Warstwy”, z danymi w dymku (pole "gospodarka")
+                                   // znaczniki i ruchy włączane w menu „Warstwy”, z danymi w dymku (pole "gospodarka"); może być lista plików
+    teczki: null,                  // adres archiwum (np. '../archiwum/index.html'): obiekt z polem "teczka" ma w oknie przycisk „Otwórz teczkę”
     potencjal: null,               // plik porównania potencjału państw (np. 'dane/potencjal.json' z narzedzia/robocze/potencjal.js):
                                    // przycisk „📊 Potencjał” obok „Warstwy”, widoczny w latach, które ma plik; okno rysuje wspolne/potencjal.js
     szlaki: null,                  // plik z domyślnymi, edytowalnymi szlakami
@@ -491,8 +492,9 @@
     cfg.warstwyDanych ??= [];
 
     // Stan przekazany przez przełącznik map (cfg.mapy): ?rok=1939&kw=2&widok=52.1,19.4,5&podklad=fizyczna – mapa zaczyna
-    // od tego roku, kwartału, widoku i podkładu. Parametry są potem usuwane z adresu (inne, np. ?kopie=, zostają).
-    const PARAMETRY_STANU = ['rok', 'kw', 'widok', 'podklad'];
+    // od tego roku, kwartału, widoku i podkładu. ?rok=1953&obiekt=<id z pliku roku> (linki ze strony archiwum/) – mapa pokazuje
+    // ten obiekt i otwiera jego opis (pokazObiektZAdresu). Parametry są potem usuwane z adresu (inne, np. ?kopie=, zostają).
+    const PARAMETRY_STANU = ['rok', 'kw', 'widok', 'podklad', 'obiekt'];
     const adresStrony = new URL(location.href);
     const parametry = adresStrony.searchParams;
     const rokZAdresu = parseInt(parametry.get('rok'), 10);
@@ -504,6 +506,7 @@
       cfg.widok = { srodek: [Math.max(-85, Math.min(85, latZAdresu)), lngZAdresu], zoom: zoomZAdresu };
     }
     const podkladZAdresu = parametry.get('podklad');
+    const obiektZAdresu = parametry.get('obiekt');
     if (PARAMETRY_STANU.some(p => parametry.has(p))) {
       PARAMETRY_STANU.forEach(p => parametry.delete(p));
       const reszta = parametry.toString();
@@ -560,6 +563,7 @@
     let opisSkrotu = () => '';       // skróty klawiszowe wpisują tu funkcję: id komendy -> nazwa klawisza (do podpowiedzi)
     let otworzLegende = null;        // okno ustawień wpisuje tu funkcję otwierającą je na zakładce „Legenda”
     let obiektWOknie = null;
+    let celZAdresu = null;           // id obiektu z adresu (?obiekt=): widoczny mimo filtrów, ze złotym pierścieniem – do otwarcia innego obiektu
     let krajWOknie = null;           // klucz państwa, którego informacje pokazuje okno (cfg.panstwa)
     let zakladkaKraju = null;        // nazwa otwartej zakładki okna państwa (null = pierwsza); zostaje przy zmianie roku, inne państwo zaczyna od pierwszej
     let warstwaKrajuWOknie = null;   // kliknięta część tego państwa na mapie (do przycisku „Przybliż do państwa”)
@@ -706,6 +710,10 @@
     odswiezUkrycieObiektow();
 
     function ustawWyroznienie() {
+      map.getContainer().querySelectorAll('.obiekt-z-adresu').forEach(e => e.classList.remove('obiekt-z-adresu'));
+      if (celZAdresu && obiektWOknie && obiektWOknie.id !== celZAdresu) celZAdresu = null;
+      // pary [symbol albo kółko, pole kliknięcia]: klasę (pierścień, wygląd w styl.css) dostaje pierwszy element pary
+      (warstwyPunktow.get(celZAdresu) ?? []).forEach((l, i) => { if (i % 2 === 0) l.getElement?.()?.classList.add('obiekt-z-adresu'); });
       if (!cfg.obiektyOdZoomu) return;
       map.getContainer().querySelectorAll('.obiekt-wyrozniony').forEach(e => e.classList.remove('obiekt-wyrozniony'));
       if (!obiektWOknie) return;
@@ -1318,10 +1326,11 @@
     // null = ta przeglądarka nie zapisała jeszcze wyboru warstw (przy cfg.warstwyObiektowWlaczone włączone są wtedy wszystkie)
     const zapisaneWarstwyObiektow = pamiec.czytaj(`${KLUCZ}-warstwy-obiektow`, null);
     const aktywneWarstwyObiektow = new Set(Array.isArray(zapisaneWarstwyObiektow) ? zapisaneWarstwyObiektow : []);
-    const przyciskiWarstwObiektow = new Map();     // id warstwy ('*' = cała grupa) -> przycisk w menu „Warstwy”
-    const widoczny = s => s.warstwa ? aktywneWarstwyObiektow.has(s.warstwa) && wRoku(s) && !zastapiony(s) : rodzajWlaczony(s) && (trybZestawow()
+    const przyciskiWarstwObiektow = new Map();     // id warstwy ('*' + nazwa grupy = cała grupa) -> przycisk w menu „Warstwy”
+    let warstwyObiektowGotowe = Promise.resolve();  // spełniona po wczytaniu plików z cfg.warstwyObiektow
+    const widoczny = s => (s.id === celZAdresu && wRoku(s)) || (s.warstwa ? aktywneWarstwyObiektow.has(s.warstwa) && wRoku(s) && !zastapiony(s) : rodzajWlaczony(s) && (trybZestawow()
       ? !zastapiony(s) && wRoku(s) && (RODZAJE_TERYTORIALNE.has(rodzajObiektu(s)) || wZestawach(s))
-      : wlaczonyWPanelu(s) && wRoku(s) && pasujeDoPanstwa(s));
+      : wlaczonyWPanelu(s) && wRoku(s) && pasujeDoPanstwa(s)));
 
     // ---------- Dane obiektów warstw (pole "gospodarka") ----------
     // "gospodarka": lista okresów [{ od, do, wielkosc, produkcja, kto, odbiorcy: [[nazwa, %], …], wskazniki: [[nazwa, wartość], …], uwaga }]
@@ -1427,6 +1436,18 @@
       if (s.kwartaly && kwartalnyRok() && !s.kwartaly.has(biezacyKwartal) && przejdzDoKwartalu) przejdzDoKwartalu([...s.kwartaly].filter(k => k > 0).sort()[0] ?? 0);
       otworzOkno(s);
       pokazNaMapie(s);
+    }
+
+    // Obiekt wskazany w adresie (?rok=1953&obiekt=<id>), np. przyciskiem „Pokaż na mapie” w archiwum
+    async function pokazObiektZAdresu(id) {
+      await Promise.all([poWczytaniuRoku(cfg.lata.start), warstwyObiektowGotowe]);
+      const s = znajdzObiekt(`g-${id}`);
+      if (!s) { console.warn(`Adres strony: nie ma obiektu „${id}” w ${cfg.lata.start} r.`); return; }
+      celZAdresu = s.id;
+      przerysujObiekty();                        // obiekt może być ukryty wyłączoną kategorią, zestawem albo filtrem państwa
+      if (waskiEkran() && s.lat != null) {       // telefon: okno opisu zasłoniłoby całą mapę – sam znacznik, opis po dotknięciu
+        map.setView([s.lat, s.lng], Math.max(map.getZoom(), cfg.obiektyOdZoomu ?? 0), { animate: false });
+      } else await przejdzDoObiektu({ id: s.id, rok: s.rok, rokDo: s.rokDo, nazwa: nazwaObiektu(s) });
     }
 
     // Przerysowuje wszystkie obiekty (po zmianie roku albo widoczności)
@@ -2635,6 +2656,12 @@
     }
     const akapity = tekst => tekst.split(/\n\s*\n/).map(a => `<p>${esc(a.trim()).replace(/\n/g, '<br>')}</p>`).join('');
 
+    // Źródła opisu (pola opisZrodla i opisUwagi, np. punkty z kronik): zwykły tekst, a [tytuł](https://adres) staje się linkiem
+    const zLinkami = t => String(t ?? '').split(/(\[[^\]]+\]\(https?:\/\/[^\s)]+\))/).map(c => {
+      const m = c.match(/^\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)$/);
+      return m ? `<a href="${esc(m[2])}" target="_blank" rel="noopener">${esc(m[1])}</a>` : esc(c);
+    }).join('');
+
     // Druga karta okna gotowego ruchu wojsk: dane z pola "szczegoly" obiektu (instrukcja: wspolne/RUCHY-SZCZEGOLY.md).
     // [klucz w pliku, nazwa pokazywana, jednostka dopisywana do liczb]
     const SZCZEGOLY_RUCHU = [
@@ -2723,11 +2750,15 @@
           ${gdy(edytorOtwarty && s.lat != null, blokWygladu(s))}
           ${gdy(edytorOtwarty && s.typ === 'strzalka', blokWygladuRuchu(s))}
           ${gdy(s.warstwa && okresDanych(s), `<div class="dg dg-okno">${s.warstwa ? htmlDanychWarstwy(s) : ''}</div>`)}
+          ${gdy(cfg.teczki && z.teczka, `<p><a class="oo-teczka" href="${esc(cfg.teczki ?? '')}?teczka=${encodeURIComponent(z.teczka ?? '')}">Otwórz teczkę</a></p>`)}
           <div class="oo-opis">
             ${opis ? akapity(opis) : ''}
             ${opisDokumentu ? `${akapity(opisDokumentu)}<p><small>${esc(dokument.plik)}, s. ${esc(dokument.strona)}</small></p>` : ''}
             ${opis || opisDokumentu ? '' : `<p class="oo-brak">Brak opisu.${s.staly ? '' : ' Otwórz edytor, aby go dodać.'}</p>`}
           </div>
+          ${gdy(z.opisZrodla || z.opisUwagi, `<details class="oo-zrodla"><summary>Źródła${z.opisUwagi ? ' i rozbieżności' : ''}</summary>
+            ${gdy(z.opisZrodla, `<p>${zLinkami(z.opisZrodla)}</p>`)}
+            ${gdy(z.opisUwagi, `<p><b>Rozbieżności:</b> ${zLinkami(z.opisUwagi)}</p>`)}</details>`)}
         </div>
         ${gdy(szczegoly, `<div class="oo-panel" data-panel="szczegoly"${naSzczegolach ? '' : ' hidden'}>
           <dl class="oo-meta oo-szczegoly">${(szczegoly ?? []).map(([n, w]) => `<dt>${esc(n)}</dt><dd${w ? '' : ' class="oo-brak"'}>${w ? esc(w) : '—'}</dd>`).join('')}</dl>
@@ -4403,27 +4434,28 @@
       if (!przyciskiWarstwObiektow.size) return;
       const ile = new Map();
       for (const s of obiektyWarstw()) if (wRoku(s)) ile.set(s.warstwa, (ile.get(s.warstwa) ?? 0) + 1);
-      let widoczne = 0;
+      const widoczne = new Set();                  // grupy, które mają obiekty w bieżącym roku
       for (const [id, b] of przyciskiWarstwObiektow) {
-        if (id === '*') continue;
+        if (id.startsWith('*')) continue;
         const n = ile.get(id) ?? 0;
         b.querySelector('small').textContent = n;
         b.hidden = n === 0;
         b.classList.toggle('aktywny', aktywneWarstwyObiektow.has(id));
-        if (n) widoczne++;
+        if (n) widoczne.add(grupaWarstwy(id));
       }
-      const wszystkie = przyciskiWarstwObiektow.get('*');
-      if (wszystkie) {
-        const ids = [...WARSTWY_OBIEKTOW.keys()];
-        wszystkie.classList.toggle('aktywny', ids.length > 0 && ids.every(id => aktywneWarstwyObiektow.has(id)));
-        wszystkie.hidden = !widoczne;
-        listaOrg.querySelectorAll('.warstwy-grupa').forEach(n => { n.hidden = !widoczne; });
+      for (const [id, b] of przyciskiWarstwObiektow) {
+        if (!id.startsWith('*')) continue;
+        b.classList.toggle('aktywny', warstwyGrupy(id.slice(1)).every(x => aktywneWarstwyObiektow.has(x)));
+        b.hidden = !widoczne.has(id.slice(1));
       }
+      listaOrg.querySelectorAll('.warstwy-grupa').forEach(n => { n.hidden = !widoczne.has(n.textContent); });
     }
+    const grupaWarstwy = id => WARSTWY_OBIEKTOW.get(id)?.grupa ?? 'Warstwy';
+    const warstwyGrupy = g => [...WARSTWY_OBIEKTOW.keys()].filter(id => grupaWarstwy(id) === g);
     function ustawWarstweObiektow(id) {
-      const ids = [...WARSTWY_OBIEKTOW.keys()];
-      if (id === '*') {
-        if (ids.every(x => aktywneWarstwyObiektow.has(x))) aktywneWarstwyObiektow.clear();
+      if (id.startsWith('*')) {
+        const ids = warstwyGrupy(id.slice(1));
+        if (ids.every(x => aktywneWarstwyObiektow.has(x))) ids.forEach(x => aktywneWarstwyObiektow.delete(x));
         else ids.forEach(x => aktywneWarstwyObiektow.add(x));
       } else if (aktywneWarstwyObiektow.has(id)) aktywneWarstwyObiektow.delete(id);
       else aktywneWarstwyObiektow.add(id);
@@ -4432,19 +4464,28 @@
       przerysujObiekty();
     }
     if (cfg.warstwyObiektow) {
-      pobierzJson(cfg.warstwyObiektow).then(dane => {
-        const defs = (dane.warstwy ?? []).filter(w => w?.id);
+      const pliki = [cfg.warstwyObiektow].flat();
+      warstwyObiektowGotowe = Promise.all(pliki.map(plik => pobierzJson(plik)
+        .catch(e => { console.warn(`Nie wczytano warstw obiektów ${plik}:`, e.message); return null; }))).then(wczytane => {
+        const defs = wczytane.flatMap(dane => dane?.warstwy ?? []).filter(w => w?.id);
         for (const w of defs) WARSTWY_OBIEKTOW.set(w.id, w);
         if (cfg.warstwyObiektowWlaczone && !Array.isArray(zapisaneWarstwyObiektow)) defs.forEach(w => aktywneWarstwyObiektow.add(w.id));
-        dodajGotowe((dane.obiekty ?? []).filter(o => WARSTWY_OBIEKTOW.has(o.warstwa)), sciezkaDanych(cfg.warstwyObiektow));
-        // przełączniki zapamiętane dla warstw, których już nie ma w pliku, są pomijane
-        for (const id of [...aktywneWarstwyObiektow]) if (!WARSTWY_OBIEKTOW.has(id)) aktywneWarstwyObiektow.delete(id);
-        const grupy = [...new Set(defs.map(w => w.grupa ?? 'Warstwy'))];
-        for (const g of grupy) {
+        // warstwa z polem "wlaczona": true włącza się sama jeden raz w każdej przeglądarce (także z zapisanym już wyborem warstw)
+        const poznane = pamiec.czytaj(`${KLUCZ}-warstwy-poznane`, []);
+        const nowe = defs.filter(w => w.wlaczona && !poznane.includes(w.id)).map(w => w.id);
+        if (nowe.length) {
+          nowe.forEach(id => aktywneWarstwyObiektow.add(id));
+          pamiec.zapisz(`${KLUCZ}-warstwy-poznane`, [...poznane, ...nowe]);
+          pamiec.zapisz(`${KLUCZ}-warstwy-obiektow`, [...aktywneWarstwyObiektow]);
+        }
+        wczytane.forEach((dane, i) => dodajGotowe((dane?.obiekty ?? []).filter(o => WARSTWY_OBIEKTOW.has(o.warstwa)), sciezkaDanych(pliki[i])));
+        // przełączniki zapamiętane dla warstw, których już nie ma w plikach, są pomijane (chyba że któregoś pliku nie wczytano)
+        if (wczytane.every(Boolean)) for (const id of [...aktywneWarstwyObiektow]) if (!WARSTWY_OBIEKTOW.has(id)) aktywneWarstwyObiektow.delete(id);
+        for (const g of new Set(defs.map(w => w.grupa ?? 'Warstwy'))) {
           listaOrg.append(el('div', { className: 'warstwy-grupa', textContent: g }));
-          if (grupy.length === 1 && defs.length > 1) {
-            const b = przyciskWarstwy('✔', `Cała warstwa „${g}”`, { onclick: () => ustawWarstweObiektow('*'), title: 'Włącz / wyłącz wszystkie warstwy tej grupy' });
-            przyciskiWarstwObiektow.set('*', b);
+          if (warstwyGrupy(g).length > 1) {
+            const b = przyciskWarstwy('✔', `Cała warstwa „${g}”`, { onclick: () => ustawWarstweObiektow(`*${g}`), title: 'Włącz / wyłącz wszystkie warstwy tej grupy' });
+            przyciskiWarstwObiektow.set(`*${g}`, b);
             listaOrg.append(b);
           }
           for (const w of defs.filter(x => (x.grupa ?? 'Warstwy') === g)) {
@@ -4457,7 +4498,7 @@
         }
         odswiezPrzyciskiWarstwObiektow();
         przerysujObiekty();
-      }).catch(e => console.warn(`Nie wczytano warstw obiektów ${cfg.warstwyObiektow}:`, e.message));
+      }).catch(e => console.warn('Warstwy obiektów:', e.message));
     }
 
     // ---------- Warstwy danych (linie z plików, np. szlaki) ----------
@@ -5653,6 +5694,7 @@
     narysujPunkty();
     zasiejSzlaki();
     zasiejKoloryPanstw();
+    if (obiektZAdresu && cfg.lata) pokazObiektZAdresu(obiektZAdresu);
     cfg.interfejsAtlasu?.({ map, cfg, widokDomyslny: USTAWIENIA_DOMYSLNE.widok });
     if (cfg.dane) wczytanieSymboli.then(wczytajPunktyMapy);    // stałe punkty mogą mieć symbole
   }

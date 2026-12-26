@@ -1,0 +1,349 @@
+{
+  "id": "bari-1943",
+  "tytul": "Nalot na Bari",
+  "podtytul": "Gaz bojowy, o którym nikt nie powiedział lekarzom",
+  "data": "2 grudnia 1943",
+  "miejsce": "Bari, południowe Włochy",
+  "minuty": 3,
+  "ostrzezenie": "Teczka opisuje śmierć i obrażenia po kontakcie z gazem bojowym.",
+  "obraz": {
+    "plik": "port.jpg",
+    "alt": "Port pełen statków, nad którymi unoszą się kłęby dymu i ogień",
+    "podpis": "Płonące statki w porcie w Bari po niemieckim nalocie, grudzień 1943 r.{13}"
+  },
+  "wstep": [
+    "Port w Bari, wieczór 2 grudnia 1943 roku. Statki stoją burta przy burcie, a nabrzeża są jasno oświetlone.{7}{8}{9}{10} Nadlatują niemieckie bombowce.{8}{9}{11}{12}",
+    "Jeden z amerykańskich statków, „John Harvey”, wiezie tajny ładunek: dwa tysiące bomb z gazem musztardowym.{7}{8}{10}{11}{12} Wylatuje w powietrze, a gaz trafia do wody i dymu nad portem.{7}{8}{12}"
+  ],
+  "przebieg": {
+    "tytul": "Noc i kilka następnych dni",
+    "plansze": [
+      {
+        "id": "wlochy",
+        "tytul": "Droga statku „John Harvey”",
+        "opis": "Mapa Morza Śródziemnego: Oran, Augusta na Sycylii i Bari",
+        "uwaga": "Linia pokazuje kolejność portów, nie dokładny kurs. Granice z końca 1943 r.",
+        "obszar": [
+          -3,
+          33.5,
+          20.5,
+          46.5
+        ],
+        "rok": 1943,
+        "kraj": 325,
+        "rzekiDo": 4,
+        "rzekiGlowne": [],
+        "trasy": [
+          {
+            "id": "statek",
+            "pogladowa": true,
+            "punkty": [
+              [
+                35.72,
+                -0.64
+              ],
+              [
+                37.4,
+                4.5
+              ],
+              [
+                37.6,
+                10
+              ],
+              [
+                36.6,
+                13
+              ],
+              [
+                36.3,
+                15.3
+              ],
+              [
+                37.23,
+                15.3
+              ],
+              [
+                37.7,
+                16.4
+              ],
+              [
+                39.6,
+                18.9
+              ],
+              [
+                41.14,
+                16.88
+              ]
+            ]
+          }
+        ],
+        "punkty": [
+          {
+            "nazwa": "Oran",
+            "lat": 35.7,
+            "lng": -0.64,
+            "podpis": "prawo"
+          },
+          {
+            "nazwa": "Augusta",
+            "lat": 37.23,
+            "lng": 15.22,
+            "podpis": "lewo"
+          },
+          {
+            "nazwa": "Bari",
+            "lat": 41.13,
+            "lng": 16.87,
+            "podpis": "gora",
+            "cel": true
+          },
+          {
+            "nazwa": "Foggia",
+            "lat": 41.46,
+            "lng": 15.54,
+            "podpis": "lewo"
+          }
+        ]
+      }
+    ],
+    "kroki": [
+      {
+        "kiedy": "Listopad 1943",
+        "tytul": "Tajny ładunek",
+        "plansza": "wlochy",
+        "trasy": [
+          "statek"
+        ],
+        "punkty": [
+          "Oran",
+          "Augusta",
+          "Bari"
+        ],
+        "tekst": [
+          "„John Harvey” płynie z Oranu przez Augustę na Sycylii do Bari.{7}{10}{12} Bomby mają czekać na wypadek, gdyby Niemcy pierwsi użyli gazu.{7}{10}{11}",
+          "W Bari statek stoi w kolejce do rozładunku. O tym, co wiezie, prawie nikt nie wie.{7}{10}{11}"
+        ]
+      },
+      {
+        "kiedy": "2 grudnia, po południu",
+        "tytul": "„Osobista zniewaga”",
+        "plansza": "wlochy",
+        "punkty": [
+          "Bari"
+        ],
+        "tekst": [
+          "Niemiecki samolot zwiadowczy liczy statki w porcie.{8}{9}{10}{11}",
+          "Tego samego dnia brytyjski marszałek lotnictwa Arthur Coningham zapewnił dziennikarzy, że Luftwaffe nie jest już groźna. Atak uznałby za osobistą zniewagę.{1}{3}{9}{10}"
+        ]
+      },
+      {
+        "kiedy": "2 grudnia, około 19.30",
+        "tytul": "Dwadzieścia minut",
+        "plansza": "wlochy",
+        "punkty": [
+          "Bari"
+        ],
+        "tekst": [
+          "Bombowce nadlatują nisko od strony morza.{7}{8}{9} Statki zapalają się jeden od drugiego.{7}{8}{11}{12}",
+          "„John Harvey” eksploduje. Ginie cała załoga i żołnierze, którzy znali ładunek.{7}{8}{11}"
+        ],
+        "obraz": {
+          "plik": "harvey.jpg",
+          "alt": "Statek w dymie i ogniu przy nabrzeżu",
+          "podpis": "Trafione statki przy nabrzeżu w Bari, grudzień 1943 r.{14}"
+        }
+      },
+      {
+        "kiedy": "Noc i następne dni",
+        "tytul": "Zapach czosnku",
+        "plansza": "wlochy",
+        "punkty": [
+          "Bari"
+        ],
+        "tekst": [
+          "Rozbitkowie są pokryci ropą. Lekarze zajmują się ranami i nie wiedzą, że w ropie jest gaz.{7}{8}{9}{11} Potem pojawiają się pęcherze, ból oczu i kłopoty z oddychaniem.{7}{8}{11}{12}"
+        ]
+      },
+      {
+        "kiedy": "Grudzień 1943",
+        "tytul": "Lekarz pyta o statki",
+        "plansza": "wlochy",
+        "punkty": [
+          "Bari"
+        ],
+        "tekst": [
+          "Do Bari przyjeżdża podpułkownik Stewart Alexander, znawca broni chemicznej. Rozpoznaje gaz musztardowy.{7}{9}{11}",
+          "Potwierdza to kawałek amerykańskiej bomby wydobyty z dna portu.{8}{9}{10}"
+        ]
+      },
+      {
+        "kiedy": "1943–1944",
+        "tytul": "„Oparzenia wskutek działań wroga”",
+        "plansza": "wlochy",
+        "punkty": [
+          "Bari"
+        ],
+        "tekst": [
+          "Churchill każe usunąć gaz z brytyjskich dokumentów medycznych.{7}{8}{9}{10}{11} O nalocie prasa pisze. O gazie nie.{7}{10}{12}"
+        ]
+      }
+    ]
+  },
+  "liczby": {
+    "tytul": "Ile ofiar",
+    "wstep": [
+      "Wśród żołnierzy i marynarzy naliczono ponad 600 zatrutych gazem. Zmarło od kilkudziesięciu do około stu.{7}{8}{10}",
+      "Mieszkańców Bari zatrutych gazem nikt nie policzył.{7}{8}{9}{11}"
+    ],
+    "poWykresie": [],
+    "tabela": {
+      "tytul": "Rozbieżne liczby",
+      "naglowki": [
+        "Co liczono",
+        "Ile"
+      ],
+      "wiersze": [
+        [
+          "Zatruci żołnierze i marynarze",
+          "617 albo 628{7}{8}{9}{11}"
+        ],
+        [
+          "Zatopione statki",
+          "17, 18 albo 28{8}{9}{10}{11}{12}"
+        ],
+        [
+          "Wszystkie ofiary nalotu",
+          "około 2000{7}{8}{12}"
+        ]
+      ]
+    }
+  },
+  "ludzie": {
+    "tytul": "Ludzie",
+    "wstep": "",
+    "osoby": [
+      {
+        "imie": "Stewart Alexander",
+        "kto": "lekarz ze sztabu Eisenhowera",
+        "tekst": "Znał się na broni chemicznej, dlatego wysłano go do Bari. To on ustalił, że ludzi poparzył gaz musztardowy.{7}{10}{11} Dwa opisy podają też, jak znalazł źródło gazu: porównał liczbę zmarłych z miejscami, w których stały statki.{9}{10}"
+      },
+      {
+        "imie": "Kay Vesole",
+        "kto": "oficer marynarki USA na statku „John Bascom”",
+        "tekst": "Według Warfare History Network ranny kierował ogniem dział i ratował ludzi spod pokładu, a do szalupy wsadzono go siłą.{11}"
+      },
+      {
+        "imie": "Otto Heitmann",
+        "kto": "kapitan „John Bascom”",
+        "tekst": "„American Heritage” pisze, że przed nalotem w porcie czekało co najmniej 29 statków, a on próbował przyspieszyć rozładunek swojego.{9}"
+      }
+    ]
+  },
+  "ocena": {
+    "tytul": "Co wiemy na pewno, a co jest sporne",
+    "pewne": [
+      "Na „John Harvey” były amerykańskie bomby z gazem musztardowym.{7}{8}{10}{11}{12}",
+      "Wśród załogi nie ocalał nikt, kto mógł ostrzec lekarzy.{7}{8}{11}{12}",
+      "Brytyjskie władze usunęły gaz z dokumentów medycznych.{7}{8}{9}{10}{11}"
+    ],
+    "sporne": [
+      {
+        "pytanie": "Czy ostrzeżenie uratowałoby ludzi?",
+        "odpowiedz": "Prawdopodobnie tak. Gdyby o gazie powiedziano, więcej ofiar, zwłaszcza cywilów, szukałoby właściwego leczenia.{7}{9}{10}"
+      },
+      {
+        "pytanie": "Ilu mieszkańców zatruł gaz?",
+        "odpowiedz": "Szacunki mówią o około 1000 osób. Nikt jednak tych ludzi nie policzył.{2}{7}{8}"
+      },
+      {
+        "pytanie": "Czy Bari dało początek chemioterapii?",
+        "odpowiedz": "Tak pisze część autorów, na przykład agencja AGI. Pierwszego chorego leczono jednak kroplówką z pochodnej iperytu na uniwersytecie Yale już w sierpniu 1942 roku, ponad rok przed nalotem.{4}{5}{6}{12}"
+      }
+    ]
+  },
+  "dzis": {
+    "tytul": "Dziś",
+    "tekst": [
+      "Nalot nazywano „drugim Pearl Harbor”.{9}{10}{12}"
+    ]
+  },
+  "mapa": {
+    "adres": "../mapa-historyczna/index.html?rok=1943&widok=41.13,16.87,6&obiekt=teczka-bari-1943",
+    "tekst": "Pokaż na mapie"
+  },
+  "zrodla": {
+    "wstep": "Teczka zestawia opracowanie amerykańskiej wojskowej służby zdrowia, pisma historyczne z USA i Australii oraz włoską agencję prasową.",
+    "lista": [
+      {
+        "opis": "„Wartime Weapon Turned…”, transkrypcja podcastu History This Week.",
+        "link": "https://historythisweekpodcast.substack.com/p/transcript-wartime-weapon-turned",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Bari Incident”, WarHistory.org, 2015.",
+        "link": "https://warhistory.org/2015/10/07/bari-incident/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Bari. Foto di guerra 1943”, Italia 1943.",
+        "link": "https://italia1943.altervista.org/?p=11834",
+        "jezyk": "wł."
+      },
+      {
+        "opis": "„Mustard Gas Medical Myth”, HistoryNet.",
+        "link": "https://historynet.com/online-exclusive-mustard-gas-medical-myth/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„The history of chemotherapy”, Hektoen International.",
+        "link": "https://hekint.org/?p=48933",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„The Birth of Chemotherapy at Yale”, Yale School of Medicine, 2026.",
+        "link": "https://medicine.yale.edu/news-article/the-birth-of-chemotherapy-at-yale-from-wartime-secrecy-to-modern-cancer-care/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Mustard Disaster at Bari”, health.mil, wojskowa służba zdrowia USA.",
+        "link": "https://health.mil/Reference-Center/Reports/2015/05/08/Mustard-Disaster-at-Bari",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Disaster at Bari”, „Naval Historical Review”, Naval Historical Society of Australia.",
+        "link": "https://navyhistory.au/disaster-at-bari/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "G. Infield, „Disaster At Bari”, „American Heritage”, 1971.",
+        "link": "https://americanheritage.com/node/52792",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„World War II: German Raid on Bari”, HistoryNet.",
+        "link": "https://historynet.com/world-war-ii-german-raid-on-bari/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "N. Taylor, „The SS John Harvey’s Mustard Gas Disaster”, Warfare History Network.",
+        "link": "https://warfarehistorynetwork.com/article/the-ss-john-harveys-mustard-gas-disaster/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Bari 1943, il colpo di coda di Hitler e il segreto di Churchill”, agencja AGI, 2023.",
+        "link": "https://www.agi.it/cultura/news/2023-12-06/storia-bombardamento-bari-colpo-coda-hitler-segreto-churchill-24324341/",
+        "jezyk": "wł."
+      },
+      {
+        "opis": "Narodowe Archiwum Cyfrowe, sygn. 2-2443, Wikimedia Commons, domena publiczna.",
+        "link": "https://commons.wikimedia.org/wiki/File:Atak_lotniczy_na_flot%C4%99_w_Bari_(2-2443).jpg",
+        "jezyk": ""
+      },
+      {
+        "opis": "Narodowe Archiwum Cyfrowe, sygn. 2-2442, Wikimedia Commons, domena publiczna.",
+        "link": "https://commons.wikimedia.org/wiki/File:Atak_lotniczy_na_flot%C4%99_w_Bari_(2-2442).jpg",
+        "jezyk": ""
+      }
+    ]
+  }
+}

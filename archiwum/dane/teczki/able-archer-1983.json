@@ -1,0 +1,298 @@
+{
+  "id": "able-archer-1983",
+  "tytul": "Able Archer 83",
+  "podtytul": "Ćwiczenia NATO, które Moskwa mogła wziąć za początek wojny",
+  "data": "Listopad 1983",
+  "miejsce": "Europa Zachodnia i Środkowa",
+  "minuty": 3,
+  "obraz": {
+    "plik": "raport.jpg",
+    "alt": "Pierwsza strona odtajnionego raportu wojskowego",
+    "podpis": "Raport sił powietrznych USA po ćwiczeniach Able Archer 83, odtajniony po latach.{17}"
+  },
+  "wstep": [
+    "Listopad 1983 roku. Sztaby NATO ćwiczą na papierze wojnę z Układem Warszawskim. Scenariusz kończy się użyciem broni jądrowej.{8}{11}{14}{15} W Niemczech Wschodnich radzieckie samoloty zostają postawione w stan gotowości.{8}{11}{13}{15}",
+    "Czy świat był wtedy o krok od wojny? Historycy spierają się o to do dziś.{8}{11}{13}"
+  ],
+  "przebieg": {
+    "tytul": "Rok strachu",
+    "plansze": [
+      {
+        "id": "europa",
+        "tytul": "Europa w 1983 roku",
+        "opis": "Mapa Europy podzielonej na bloki, z zaznaczonymi Brukselą, Ramstein, Londynem, Berlinem i Moskwą",
+        "uwaga": "Granice z końca 1983 r.",
+        "obszar": [
+          -6,
+          44,
+          41,
+          59.5
+        ],
+        "rok": 1983,
+        "kraj": 260,
+        "rzekiDo": 4,
+        "rzekiGlowne": [],
+        "trasy": [],
+        "punkty": [
+          {
+            "nazwa": "Ramstein",
+            "lat": 49.44,
+            "lng": 7.6,
+            "podpis": "dol",
+            "cel": true
+          },
+          {
+            "nazwa": "Bruksela",
+            "lat": 50.85,
+            "lng": 4.35,
+            "podpis": "lewo"
+          },
+          {
+            "nazwa": "Londyn",
+            "lat": 51.5,
+            "lng": -0.12,
+            "podpis": "gora"
+          },
+          {
+            "nazwa": "Berlin",
+            "lat": 52.52,
+            "lng": 13.4,
+            "podpis": "gora"
+          },
+          {
+            "nazwa": "Moskwa",
+            "lat": 55.75,
+            "lng": 37.62,
+            "podpis": "gora"
+          }
+        ]
+      }
+    ],
+    "kroki": [
+      {
+        "kiedy": "1981",
+        "tytul": "Szukajcie znaków wojny",
+        "plansza": "europa",
+        "punkty": [
+          "Moskwa",
+          "Londyn"
+        ],
+        "tekst": [
+          "KGB rozpoczyna operację RYaN. Agenci na Zachodzie mają wypatrywać oznak ataku jądrowego.{8}{11}{12}",
+          "Liczą na przykład światła, które palą się nocą w ważnych urzędach.{6}{7}{12}"
+        ]
+      },
+      {
+        "kiedy": "Marzec–wrzesień 1983",
+        "tytul": "Coraz gorzej",
+        "plansza": "europa",
+        "punkty": [
+          "Moskwa"
+        ],
+        "tekst": [
+          "Prezydent USA Ronald Reagan nazywa ZSRR „imperium zła”. Zapowiada też kosmiczną tarczę przeciwrakietową.{12}{14}{16}",
+          "1 września radziecki myśliwiec zestrzeliwuje koreański samolot pasażerski.{12}{13}{14}"
+        ]
+      },
+      {
+        "kiedy": "Listopad 1983",
+        "tytul": "Wojna na papierze",
+        "plansza": "europa",
+        "punkty": [
+          "Bruksela",
+          "Ramstein"
+        ],
+        "tekst": [
+          "Zaczynają się ćwiczenia Able Archer. Odbywają się co roku.{10}{14}{15} Tym razem są w nich nowe procedury, a część samolotów ćwiczy z atrapami głowic.{8}{10}{14}"
+        ]
+      },
+      {
+        "kiedy": "8–9 listopada",
+        "tytul": "Alarm po drugiej stronie",
+        "plansza": "europa",
+        "punkty": [
+          "Berlin",
+          "Moskwa"
+        ],
+        "tekst": [
+          "Radzieckie samoloty w Niemczech Wschodnich przechodzą w stan gotowości.{8}{11}{13}{15} KGB wysyła do swoich placówek pilne depesze.{10}{11}{12}"
+        ]
+      },
+      {
+        "kiedy": "Ramstein",
+        "tytul": "Decyzja generała",
+        "plansza": "europa",
+        "punkty": [
+          "Ramstein"
+        ],
+        "tekst": [
+          "Generał Leonard Perroots z wywiadu amerykańskich sił powietrznych widzi ruch u przeciwnika. Radzi czekać i obserwować, a nie odpowiadać własnym alarmem.{8}{11}{15}",
+          "11 listopada ćwiczenia się kończą. Radzieckie jednostki wracają do normalnej służby.{10}{13}{16}"
+        ]
+      },
+      {
+        "kiedy": "1984–2015",
+        "tytul": "Spór w tajnych raportach",
+        "plansza": "europa",
+        "punkty": [
+          "Ramstein",
+          "Moskwa"
+        ],
+        "tekst": [
+          "CIA uznaje w 1984 roku, że ZSRR nie bał się naprawdę.{8}{11}{15} Doradcy prezydenta USA dochodzą w 1990 roku do odwrotnego wniosku.{8}{13}{14}{15}",
+          "Ich raport odtajniono w 2015 roku, po 12 latach starań.{8}{14}{15}"
+        ]
+      }
+    ]
+  },
+  "ludzie": {
+    "tytul": "Ludzie",
+    "wstep": "",
+    "osoby": [
+      {
+        "imie": "Leonard Perroots",
+        "kto": "generał, wywiad sił powietrznych USA w Europie",
+        "tekst": "W 1989 roku napisał, że gdyby wiedział wszystko, nie jest pewien, co by doradził.{1}{2}{15}"
+      },
+      {
+        "imie": "Oleg Gordijewski",
+        "kto": "oficer KGB w Londynie, szpieg brytyjski",
+        "tekst": "To on powiadomił Brytyjczyków o strachu w Moskwie.{8}{9}{11}{12}"
+      },
+      {
+        "imie": "Ronald Reagan",
+        "kto": "prezydent USA",
+        "tekst": "National Security Archive podaje, że po lekturze raportu nazwał te wydarzenia „naprawdę przerażającymi”.{8} Tydzień po ćwiczeniach zapisał w dzienniku, że trzeba uspokoić Rosjan.{3}{8}{10}"
+      }
+    ]
+  },
+  "dokument": {
+    "tytul": "„Nikt tu nie zamierza robić nic takiego”",
+    "opis": "Dziennik Ronalda Reagana, 18 listopada 1983 r. Tłumaczenie na potrzeby teczki.{3}{8}{10}",
+    "fragmenty": [
+      "Mam wrażenie, że Sowieci tak bardzo myślą o obronie i tak panicznie boją się ataku, że nie ustępując im w niczym, powinniśmy im powiedzieć, że nikt tu nie zamierza robić nic takiego."
+    ]
+  },
+  "ocena": {
+    "tytul": "Co wiemy na pewno, a co jest sporne",
+    "pewne": [
+      "NATO ćwiczyło użycie broni jądrowej. Nikt na Zachodzie nie szykował prawdziwego ataku.{8}{11}{14}{15}",
+      "Część radzieckich samolotów postawiono w stan gotowości.{8}{11}{13}{15}",
+      "Generał Perroots nie odpowiedział alarmem.{8}{11}{15}"
+    ],
+    "sporne": [
+      {
+        "pytanie": "Czy w Moskwie naprawdę spodziewano się ataku?",
+        "odpowiedz": "Doradcy wywiadowczy prezydenta USA potraktowali to poważnie. Napisali, że Stany mogły nieświadomie postawić stosunki z ZSRR na ostrzu noża.{8}{12}{14}{15}{16} Historyk Simon Miles uważa to za mit. Podobnie ostrożni są recenzenci w H-Diplo i w piśmie CIA.{4}{5}{11} Miles zauważa, że w gotowości była tylko mała część wojsk.{11}"
+      },
+      {
+        "pytanie": "Czy na radzieckich samolotach była broń jądrowa?",
+        "odpowiedz": "Perroots napisał o przygotowaniach do jej natychmiastowego użycia. Miles odpowiada, że nie ma na to dowodu.{11}{15}"
+      },
+      {
+        "pytanie": "Kiedy zaczęły się ćwiczenia?",
+        "odpowiedz": "Źródła podają 2 albo 7 listopada. Koniec jest ten sam: 11 listopada.{1}{10}{12}{16}"
+      }
+    ]
+  },
+  "dzis": {
+    "tytul": "Dziś",
+    "tekst": [
+      "National Security Archive przypomina, że rosyjskie archiwa są dziś zamknięte. Simon Miles odpowiada, że wiele mówią otwarte archiwa innych państw Układu Warszawskiego.{9}{11}{12}"
+    ]
+  },
+  "mapa": {
+    "adres": "../mapa-historyczna/index.html?rok=1983&widok=49.44,7.6,5&obiekt=teczka-able-archer-1983",
+    "tekst": "Pokaż na mapie"
+  },
+  "zrodla": {
+    "wstep": "Teczka zestawia odtajnione dokumenty USA z artykułami, które oceniają je różnie. Część tekstów korzysta z tego samego raportu z 1990 roku, dlatego pokazano też głos historyka, który się z nim nie zgadza.",
+    "lista": [
+      {
+        "opis": "List generała Leonarda Perrootsa z 1989 roku (PDF), National Security Archive.",
+        "link": "https://nsarchive.gwu.edu/sites/default/files/documents/20485367/us-air-force-lt-gen-leonard-h-perroots-letter-end-of-tour-report-addendum-january-1989.pdf",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„That time an airman accidentally saved the world from nuclear war”, Task & Purpose.",
+        "link": "https://taskandpurpose.com/news/lt-gen-leonard-perroots-able-archer/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Dziennik Ronalda Reagana, 18 listopada 1983 r., Ronald Reagan Presidential Foundation.",
+        "link": "https://www.reaganfoundation.org/ronald-reagan/white-house-diaries/diary-entry-11181983",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Recenzja artykułu Simona Milesa, H-Diplo, nr 1024, 2021 (PDF).",
+        "link": "https://issforum.org/reviews/PDF/AR1024.pdf",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Recenzja książki T. Downinga o 1983 roku, „Studies in Intelligence”, CIA (PDF).",
+        "link": "https://www.cia.gov/resources/csi/static/1983-Reagan-Andropov.pdf",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "B. Macintyre, „Oleg Gordievsky: The Greatest Spy You’ve Never Heard Of”, CrimeReads.",
+        "link": "https://crimereads.com/oleg-gordievsky-the-greatest-spy-youve-never-heard-of/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Oleg Gordievsky: the spy who helped avert a nuclear war”, „The Irish News”.",
+        "link": "https://www.irishnews.com/news/uk/oleg-gordievsky-the-spy-who-helped-avert-a-nuclear-war-PNVPIQYA25MGTEK3RT7736KZFM/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„The Able Archer War Scare Declassified PFIAB Report Released”, National Security Archive, 2015.",
+        "link": "https://nsarchive2.gwu.edu/nukevault/ebb533-The-Able-Archer-War-Scare-Declassified-PFIAB-Report-Released/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„The 1983 War Scare: The Last Paroxysm of the Cold War”, cz. III, National Security Archive, 2013.",
+        "link": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB428/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Foreign Relations of the United States, 1981–1988”, t. IV, dok. 135, Departament Stanu USA.",
+        "link": "https://history.state.gov/historicaldocuments/frus1981-88v04/d135",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "S. Miles, „The Mythical War Scare of 1983”, War on the Rocks, 2021.",
+        "link": "https://warontherocks.com/the-mythical-war-scare-of-1983/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Nuclear Close Calls: Able Archer 83”, Atomic Heritage Foundation.",
+        "link": "https://ahf.nuclearmuseum.org/ahf/history/nuclear-close-calls-able-archer-83/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "M. Ambinder, artykuł o raporcie z 1990 r., „The Week”, 2015.",
+        "link": "https://theweek.com/articles/584746/newly-declassified-documents-reveal-how-america-missed-major-nuclear-war-scare",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Declassified document shows how close the US and Soviet Union came to nuclear war in 1983”, The World, PRX.",
+        "link": "https://theworld.org/stories/2016/07/30/declassified-document-shows-how-close-us-and-soviet-union-came-nuclear-war-1983",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„A NATO war game had the Soviet Union readying for nuclear war”, Insider, 2021 (PDF).",
+        "link": "https://nsarchive.gwu.edu/sites/default/files/media_mentions/2021-02-18_insider_-_a_nato_war_game_had_the_soviet_union_readying_for_nuclear_war_in_a_terrifying_cold_war_close_call.pdf",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Able Archer: The NATO exercise that almost went nuclear”, Live Science.",
+        "link": "https://livescience.com/able-archer",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Siły Powietrzne USA, Wikimedia Commons, domena publiczna.",
+        "link": "https://commons.wikimedia.org/wiki/File:Able_Archer_83_After_Action_Report.jpg",
+        "jezyk": ""
+      }
+    ]
+  }
+}

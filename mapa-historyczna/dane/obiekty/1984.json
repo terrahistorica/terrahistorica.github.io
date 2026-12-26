@@ -1401,20 +1401,23 @@
    "id": "eskalacja-wojny-tankowcow-w-zatoce-perskiej-1984",
    "kat": "morze-1984",
    "typ": "znacznik",
-   "nazwa": "Eskalacja wojny tankowców w Zatoce Perskiej",
-   "data": "27 marca – maj 1984 r.",
+   "nazwa": "Wojna tankowców",
+   "data": "27 marca 1984 - 20 sierpnia 1988 r.",
    "miejsceRegion": "Zatoka Perska, w tym okolice irańskiej wyspy Chark (Kharg) i szlaki żeglugi handlowej",
-   "lat": 29.253,
-   "lng": 50.317,
+   "lat": 29.2614,
+   "lng": 50.3306,
    "kolor": "#40c4ff",
-   "symbol": "bitwa-morska",
+   "symbol": "statek",
    "rozmiar": 1.35,
-   "opis": "W trwającej od 1980 r. wojnie iracko-irańskiej nasiliły się działania przeciwko żegludze handlowej i eksportowi ropy. 27 marca Irak ogłosił ataki na tankowce w pobliżu irańskiego terminalu na wyspie Chark. Działania przeciw żegludze prowadzono już wcześniej, ale wiosną 1984 r. nastąpiła ich eskalacja. W kwietniu rosło zagrożenie dla statków korzystających z irańskich portów. W maju Iran również zaczął atakować żeglugę związaną z państwami arabskimi Zatoki Perskiej. Konflikt zwiększył ryzyko dla załóg i ubezpieczycieli statków. Zagroził także interesom państw niebędących stronami wojny. 1 czerwca Rada Bezpieczeństwa ONZ przyjęła rezolucję 552 potępiającą ataki na statki handlowe obsługujące porty Arabii Saudyjskiej i Kuwejtu. Wojna tankowców trwała jeszcze w kolejnych latach.",
+   "opis": "Od 27 marca 1984 do 20 sierpnia 1988 r. Irak i Iran atakowały w Zatoce Perskiej statki handlowe, głównie zbiornikowce państw trzecich. Irak, który własną ropę wysyłał rurociągami, chciał pozbawić Iran dochodów i skłonić mocarstwa do wymuszenia pokoju. Pierwsze statki płynące do Bandar-e Chomejni jego lotnictwo uszkodziło już w 1981 r., a w sierpniu 1982 r. Bagdad ogłosił strefę zakazaną wokół irańskiej wyspy Chark. 27 marca 1984 r. iracki samolot Super Étendard, dostarczony przez Francję, po raz pierwszy odpalił pocisk Exocet i trafił grecki zbiornikowiec. Iran nie miał irackich statków do ścigania, więc od 13 maja jego myśliwce F-4 ostrzeliwały zbiornikowce Kuwejtu i Arabii Saudyjskiej, które wspierały Bagdad. Rada Bezpieczeństwa ONZ potępiła te ataki 1 czerwca 1984 r. w rezolucji nr 552. Od 1985 r. Iran przewoził ropę wahadłowo z Charku na południe Zatoki, a w 1987 r. zaczął używać także min i szybkich łodzi Gwardii Rewolucyjnej. W 1987 r. obie strony zaatakowały około 180 statków, najwięcej w całej wojnie. Według danych amerykańskich ucierpiało łącznie ponad 400 jednostek, 31 zatonęło, a zginęło ponad 200 marynarzy. Eksport ropy nigdy nie ustał, lecz ataki sprowadziły do Zatoki okręty USA, ZSRR i państw zachodnioeuropejskich.",
    "panstwa": [
-    "Iran",
-    "Irak"
+    "Irak",
+    "Iran"
    ],
-   "zrodloInformacji": "dokument-1984"
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "opisZrodla": "1) [G. K. Walker, The Tanker War, 1980-88: Law and Policy, International Law Studies 74, Naval War College, Newport 2000, s. 47-75](https://archive.org/details/tankerwar198088l74walk); 2) [A. H. Cordesman, A. R. Wagner, The Lessons of Modern War, t. II: The Iran-Iraq War, CSIS, Waszyngton 1990, rozdz. 14: The Tanker War and the Lessons of Naval Conflict](https://csis-website-prod.s3.amazonaws.com/s3fs-public/legacy_files/files/media/csis/pubs/9005lessonsiraniraqii-chap14.pdf); 3) [R. O’Rourke, The Tanker War, U.S. Naval Institute Proceedings, maj 1988](https://www.usni.org/magazines/proceedings/1988/may/tanker-war); 4) [Radio Farda (Radio Wolna Europa / Radio Swoboda), artykuł o wojnie tankowców (po persku), 15 czerwca 2019 r.](https://www.radiofarda.com/a/oil-tankers-war/30001084.html)",
+   "opisUwagi": "Do końca 1987 r. Irakowi przypisywano 283 ataki, a Iranowi 168, ale zestawienia różnią się między sobą. Początek „wojny tankowców” bywa datowany także na 1981 r.",
+   "kronika": "zw104-1-1"
   },
   {
    "rok": 1984,
@@ -2328,6 +2331,138 @@
    ],
    "zrodloInformacji": "dokument-ruchy-1984",
    "rodzajRuchu": "odwrot"
+  },
+  {
+   "rok": 1984,
+   "rokDo": 1984,
+   "id": "zw88-3-8",
+   "kat": "konflikty-1984",
+   "typ": "znacznik",
+   "nazwa": "Walki o Vi Xuyen na granicy z Chinami",
+   "data": "28 kwietnia 1984 r. - maj 1989 r.",
+   "lat": 22.6676,
+   "lng": 104.9819,
+   "kolor": "#ff5252",
+   "symbol": "bitwa",
+   "opis": "Od 28 kwietnia 1984 r. do wiosny 1989 r. wojska chińskie i wietnamskie walczyły o wzgórza w powiecie Vi Xuyen w prowincji Ha Tuyen (dziś Ha Giang). Po wojnie z 1979 r. Pekin nadal naciskał na Hanoi, żeby wycofało wojska z Kambodży. Chińczycy uderzyli siłami dywizji i zajęli kilka szczytów 1-2 kilometry za granicą, w tym wzgórze 1509, zwane w Chinach Laoshan. Po stronie wietnamskiej przez ten wąski odcinek przeszło w kolejnych latach dziewięć dywizji. 12 lipca 1984 r. wojska Wietnamu próbowały odzyskać szczyty, lecz natarcie załamało się w ogniu artylerii. Tylko 356. Dywizja Piechoty straciła wtedy blisko 600 zabitych. Później walczono z okopów i tuneli o te same wzgórza, a Chiny kolejno przysyłały tam jednostki z różnych okręgów wojskowych, by zdobywały doświadczenie. Od 1987 r. natarcia ustawały, ale ostrzał trwał, a w 1989 r. Chińczycy opuścili zajęte pozycje. Hanoi podaje ponad 4 tys. własnych zabitych, z których wielu nie odnaleziono, a CIA oceniała w 1985 r. straty każdej strony na tysiące ludzi. Granica pozostała bez zmian aż do rokowań, a w 1991 r. oba państwa unormowały stosunki.",
+   "opisZrodla": "1) [Chinese Thorns Along the Vietnamese Border, Central Intelligence Agency, Waszyngton 1985, s. 1-14](https://archive.org/details/cia-readingroom-document-cia-rdp90t01298r000200240001-6); 2) [Tran Ngoc Long, 40th Anniversary of Northern Border Defense Fight. Vi Xuyen Epic, VietNamNet, Hanoi, 21.02.2019](https://vietnamnet.vn/en/40th-anniversary-of-norther-border-defense-fight-vi-xuyen-epic-E218234.html); 3) [M. Grossheim, How the Vietnamese Began to Remember a Forgotten War, Wilson Center, Waszyngton, 7.09.2021](https://www.wilsoncenter.org/blog-post/how-vietnamese-began-remember-forgotten-war); 4) [Duc Hoang, Hoang Phuong, In Vietnam, Pain and Memories Linger, VnExpress, Hanoi](https://e.vnexpress.net/projects/in-vietnam-pain-and-memories-linger-on-decades-after-china-border-war-3614913)",
+   "opisUwagi": "Straty Wietnamu z 12 lipca 1984 r. podawane są od 600 do ponad 1000 zabitych. Chiny nie ogłosiły pełnych danych, a przebieg walk opisują głównie źródła wietnamskie i raport CIA.",
+   "panstwa": [
+    "Chiny"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw88-3-8"
+  },
+  {
+   "rok": 1984,
+   "rokDo": 1984,
+   "id": "zw103-1-4",
+   "kat": "konflikty-1984",
+   "typ": "znacznik",
+   "nazwa": "Bitwa o bagna i wyspy Madżnun",
+   "data": "22 lutego - 19 marca 1984 r.",
+   "lat": 31.15,
+   "lng": 47.65,
+   "kolor": "#ff5252",
+   "symbol": "bitwa",
+   "rozmiar": 1.35,
+   "opis": "Od 22 lutego do 19 marca 1984 r. Iran i Irak walczyły o bagna Hawiza i leżące w nich wyspy Madżnun, na północ od Basry. Celem Iranu było przecięcie szosy Basra-Bagdad i zajęcie wysp, na których znajdowało się ponad 50 szybów naftowych. W operacji „Chajbar” gwardziści i ochotnicy płynęli łodziami przez trzciny i wodę głęboką na 1-3 m, a wcześniejsze ataki dalej na północ odwracały uwagę Iraku. Obroną kierowali dwaj iraccy dowódcy korpusów: gen. Hiszam Fachri z 4. Korpusu i gen. Mahir Abd ar-Raszid z 3. Korpusu. Irańczycy zajęli kilka wsi na zachodnim skraju bagien i na krótko dotarli do szosy. Bez dział i czołgów nie utrzymali jej, a 29 lutego Irak odparł atak około 20 tys. ludzi. Na wyspach okopało się 15-20 tys. Irańczyków, którzy zbudowali potem groblę do własnego brzegu. Irackie przeciwnatarcia od 6 marca przywróciły Irakowi tylko część południowej wyspy. CIA oceniała straty irańskie na około 40 tys. zabitych i rannych, a Cordesman irackie na 6 tys. zabitych i 10-12 tys. rannych. Iran zachował cenne złoże jako zdobycz, lecz do marca 1985 r. nie podjął kolejnej wielkiej ofensywy.",
+   "opisZrodla": "1) [A. H. Cordesman, A. R. Wagner, The Lessons of Modern War, t. II: The Iran-Iraq War, CSIS, Waszyngton 1990, rozdz. 6: Iran Invades Iraq](https://csis-website-prod.s3.amazonaws.com/s3fs-public/legacy_files/files/media/csis/pubs/9005lessonsiraniraqii-chap06.pdf); 2) [CIA, Iran-Iraq: The Al Basrah Offensive, 10 lipca 1984 r.](https://archive.org/details/cia-readingroom-document-cia-rdp85t00287r001301760001-5); 3) [K. M. Woods i in., Saddam's War: An Iraqi Military Perspective of the Iran-Iraq War (rozmowy z gen. Raadem Hamdanim), Institute for National Strategic Studies, Waszyngton 2009, s. 65-69](https://archive.org/details/DTIC_ADA500619); 4) [S. C. Pelletiere, D. V. Johnson II, Lessons Learned: The Iran-Iraq War, U.S. Army War College, Carlisle 1991, s. 14-15](https://archive.org/details/DTIC_ADA232451); 5) [H. Chapin Metz (red.), Iraq: A Country Study, Library of Congress, Waszyngton 1990, s. 237](https://archive.org/details/iraqcountrystudy00metz_0)",
+   "opisUwagi": "Inne szacunki strat mówią o 40 tys. samych zabitych Irańczyków i 9 tys. Irakijczyków. Datę końcową podano za listą; główne walki wygasły w połowie marca.",
+   "panstwa": [
+    "Iran"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw103-1-4"
+  },
+  {
+   "rok": 1984,
+   "rokDo": 1984,
+   "id": "zw103-1-4a",
+   "kat": "konflikty-1984",
+   "typ": "znacznik",
+   "nazwa": "Potwierdzone użycie gazów bojowych przez Irak",
+   "data": "luty - marzec 1984 r.",
+   "lat": 31.35,
+   "lng": 47.85,
+   "kolor": "#ffd740",
+   "symbol": "alarm",
+   "rozmiar": 0.75,
+   "opis": "W marcu 1984 r. eksperci ONZ po raz pierwszy potwierdzili, że w wojnie iracko-irańskiej użyto gazów bojowych. Iran zgłaszał takie ataki od 1983 r., a po walkach na bagnach Hawiza na przełomie lutego i marca 1984 r. poprosił o wysłanie misji. Sekretarz generalny ONZ Javier Pérez de Cuéllar powołał czterech specjalistów, ze Szwecji, Hiszpanii, Australii i Szwajcarii. Według CIA gazu użyły wojska irackie, które odpierały nim irańskie natarcia; Bagdad wtedy temu zaprzeczał. Ofiarami byli przede wszystkim irańscy żołnierze i ochotnicy, którzy szli pieszo i powoli, co według badaczy zwiększało skutki iperytu. Od 13 do 19 marca misja zbadała w Iranie 37 chorych, bomby lotnicze i miejsca ataków, w tym Dżofejr, gdzie 17 marca poszkodowanych było około 400 osób. Laboratoria w Szwecji i Szwajcarii wykryły iperyt oraz tabun, środek paraliżujący układ nerwowy. Raport jednogłośnie potwierdził użycie obu gazów, ale nie wskazał sprawcy, a 30 marca Rada Bezpieczeństwa potępiła je bez wymieniania Iraku. Iran podawał 1200 zabitych i 5 tys. rannych gazem od maja 1981 r. do marca 1984 r.; liczb tych nie potwierdzono niezależnie. Było to pierwsze stwierdzone użycie tabunu na polu bitwy, a brak sankcji nie powstrzymał następnych ataków.",
+   "opisZrodla": "1) [Raport specjalistów powołanych przez sekretarza generalnego ONZ, 26 marca 1984 r., dok. S/16433](https://digitallibrary.un.org/record/63325/files/S_16433-EN.pdf); 2) [Protokół 2524. posiedzenia Rady Bezpieczeństwa ONZ, 30 marca 1984 r., dok. S/PV.2524](https://digitallibrary.un.org/record/62804/files/S_PV.2524-EN.pdf); 3) [A. H. Cordesman, A. R. Wagner, The Lessons of Modern War, t. II: The Iran-Iraq War, CSIS, Waszyngton 1990, rozdz. 6: Iran Invades Iraq](https://csis-website-prod.s3.amazonaws.com/s3fs-public/legacy_files/files/media/csis/pubs/9005lessonsiraniraqii-chap06.pdf); 4) [CIA, Impact and Implications of Chemical Weapons Use in the Iran-Iraq War, 1988](https://archive.org/details/0005406121); 5) [R. Stone, Seeking Answers for Iran's Chemical Weapons Victims, Before Time Runs Out, Science / Pulitzer Center, 2018](https://pulitzercenter.org/reporting/seeking-answers-irans-chemical-weapons-victims-time-runs-out)",
+   "opisUwagi": "Raport ONZ nie określił skali ataków ani sprawcy; odpowiedzialność Iraku podano za CIA i późniejszymi ustaleniami.",
+   "panstwa": [
+    "Irak"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw103-1-4a"
+  },
+  {
+   "rok": 1984,
+   "rokDo": 1984,
+   "id": "zw103-1-6",
+   "kat": "konflikty-1984",
+   "typ": "znacznik",
+   "nazwa": "Wojna miast między Irakiem a Iranem",
+   "data": "1984-1988",
+   "lat": 35.6944,
+   "lng": 51.4215,
+   "kolor": "#367ef2",
+   "symbol": "nalot",
+   "rozmiar": 1.35,
+   "opis": "W latach 1984-1988 Irak i Iran prowadziły „wojnę miast”, czyli serie nalotów i ostrzałów rakietowych wymierzonych w ośrodki ludności. Irak chciał w ten sposób zmusić Iran do rozmów, a Iran nazywał swoje uderzenia odwetem. Irak miał przewagę w powietrzu, lecz jego rakiety Scud nie sięgały Teheranu; Iran miał mało samolotów, ale do Bagdadu było blisko. Obrona przeciwlotnicza irańskich miast była słaba, a ludność stolicy nocowała w okresach nalotów pod miastem. W czerwcu 1984 r. sekretarz generalny ONZ Javier Pérez de Cuéllar uzyskał od obu państw obietnicę wstrzymania ataków na ludność i wysłał grupy obserwatorów. W marcu 1985 r. umowa upadła: Irak wykonał w trzy dni do 158 nalotów na blisko 30 miast, a Iran wystrzelił na Irak pierwsze Scudy. W styczniu 1987 r., podczas bitwy pod Basrą, Irak ponad 200 razy uderzył na 35 miast, po czym 18 lutego ogłosił przerwę. Zniszczenia wojskowe były niewielkie, bo rakiety chybiały celu o kilka kilometrów. Iran podał za sam styczeń 1987 r. ponad 1800 zabitych i 6200 rannych cywilów, a irańskie rakiety zabiły w Iraku w samym 1985 r. kilkaset osób. Żadna z serii nie przyniosła rozstrzygnięcia aż do 1988 r., gdy Irak zdobył rakiety zdolne dolecieć do Teheranu.",
+   "opisZrodla": "1) [A. H. Cordesman, A. R. Wagner, The Lessons of Modern War, t. II: The Iran-Iraq War, CSIS, Waszyngton 1990, rozdz. 7: War of Attrition](https://csis-website-prod.s3.amazonaws.com/s3fs-public/legacy_files/files/media/csis/pubs/9005lessonsiraniraqii-chap07.pdf); 2) [A. H. Cordesman, A. R. Wagner, The Lessons of Modern War, t. II: The Iran-Iraq War, CSIS, Waszyngton 1990, rozdz. 8: Iran’s “Final Offensives”](https://csis-website-prod.s3.amazonaws.com/s3fs-public/legacy_files/files/media/csis/pubs/9005lessonsiraniraqii-chap08.pdf); 3) [A. H. Cordesman, A. R. Wagner, The Lessons of Modern War, t. II: The Iran-Iraq War, CSIS, Waszyngton 1990, rozdz. 13: Air and Missile Warfare](https://csis-website-prod.s3.amazonaws.com/s3fs-public/legacy_files/files/media/csis/pubs/9005lessonsiraniraqii-chap13.pdf); 4) [List sekretarza generalnego ONZ Javiera Péreza de Cuéllara z 14 czerwca 1984 r., dok. S/16627](https://digitallibrary.un.org/record/65958/files/S_16627-EN.pdf); 5) [K. M. Woods i in., Saddam's Generals: Perspectives of the Iran-Iraq War (relacje generałów irackich), Institute for Defense Analyses, Alexandria 2011, s. 25-27](https://archive.org/details/saddamsgeneralsp00alex); 6) [CIA, opracowanie o mediacjach w wojnie iracko-irańskiej, 1988](https://archive.org/details/cia-readingroom-document-cia-rdp89s01450r000300300001-1)",
+   "opisUwagi": "Pełnej liczby ofiar nie ma; dane za styczeń 1987 r. pochodzą od Iranu. Badacze różnie dzielą „wojnę miast” na serie.",
+   "panstwa": [
+    "Irak",
+    "Iran"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw103-1-6"
+  },
+  {
+   "rok": 1984,
+   "rokDo": 1984,
+   "id": "zw104-1-2",
+   "kat": "konflikty-1984",
+   "typ": "znacznik",
+   "nazwa": "Saudyjskie F-15 zestrzeliwują irański myśliwiec",
+   "data": "5 czerwca 1984 r.",
+   "lat": 27.78,
+   "lng": 50.17,
+   "kolor": "#ff5252",
+   "symbol": "zestrzelenie",
+   "rozmiar": 0.75,
+   "opis": "5 czerwca 1984 r. około południa saudyjskie myśliwce F-15 zestrzeliły irański samolot F-4 Phantom nad Zatoką Perską, w pobliżu saudyjskiej wyspy Al-Arabija. Od połowy maja Iran ostrzeliwał zbiornikowce płynące do Arabii Saudyjskiej i Kuwejtu w odwecie za irackie ataki na statki z irańską ropą. Dzień przed starciem saudyjskie ministerstwo obrony zatwierdziło nowe zasady użycia broni, które pozwalały pilotom zwalczać intruzów. Dwa irańskie F-4 wystartowały z Buszehru i zostały wykryte przez amerykańskie samoloty wczesnego ostrzegania AWACS, stacjonujące w królestwie. Saudyjski operator na pokładzie AWACS-a naprowadził na nie dwa F-15. Po dwóch ostrzeżeniach piloci saudyjscy odpalili pociski kierowane i trafili jedną maszynę, a według Rijadu także drugą. Iran wysłał wtedy 11 kolejnych F-4, które po krótkim manewrowaniu naprzeciw myśliwców saudyjskich zawróciły. Minister spraw zagranicznych Iranu Ali Akbar Welajati twierdził, że samolot osłaniał patrol nad wodami międzynarodowymi, a zestrzelonego pilota zabrał saudyjski śmigłowiec. Ambasador saudyjski w Waszyngtonie, książę Bandar ibn Sultan, mówił o obronie suwerenności i żalu z powodu wciągnięcia kraju w konflikt. Królestwo wyznaczyło strefę obrony powietrznej zwaną „linią Fahda”, a późniejsze irańskie ataki następowały dalej od jego wybrzeży.",
+   "opisZrodla": "1) [W. E. Smith, The Gulf: Pushing the Saudis Too Far, Time, 18 czerwca 1984 r.](https://time.com/archive/6884270/the-gulf-pushing-the-saudis-too-far); 2) [List ministra spraw zagranicznych Iranu Alego Akbara Welajatiego z 7 czerwca 1984 r., Rada Bezpieczeństwa ONZ, dok. S/16608](https://digitallibrary.un.org/record/129392/files/S_16608-EN.pdf); 3) [Akta premiera Wielkiej Brytanii „Iran-Iraq War 1980-1988”, The National Archives, Kew (telegramy z Waszyngtonu i noty z czerwca i lipca 1984 r.)](https://archive.org/details/iran-iraq-war); 4) [G. K. Walker, The Tanker War, 1980-88: Law and Policy, International Law Studies 74, Naval War College, Newport 2000, s. 53-54](https://archive.org/details/tankerwar198088l74walk)",
+   "opisUwagi": "Amerykanie potwierdzali tylko jedno zestrzelenie, a lotnictwo saudyjskie zgłaszało dwa. Rijad umieszczał starcie nad własnymi wodami, Teheran nad międzynarodowymi.",
+   "panstwa": [
+    "Arabia Saudyjska"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw104-1-2"
+  },
+  {
+   "rok": 1984,
+   "rokDo": 1984,
+   "id": "zw104-2-4",
+   "kat": "dyplomacja-1984",
+   "typ": "znacznik",
+   "nazwa": "USA i Irak wznawiają stosunki",
+   "data": "26 listopada 1984 r.",
+   "lat": 38.8951,
+   "lng": -77.0364,
+   "kolor": "#ffd740",
+   "symbol": "traktat",
+   "opis": "26 listopada 1984 r. w Waszyngtonie Stany Zjednoczone i Irak ogłosiły natychmiastowe wznowienie stosunków dyplomatycznych. Irak zerwał je 7 czerwca 1967 r. z powodu wojny izraelsko-arabskiej, a od 1972 r. amerykańska sekcja interesów działała przy ambasadzie Belgii w Bagdadzie. Porozumienie zawarli w Białym Domu prezydent Ronald Reagan i iracki wicepremier oraz minister spraw zagranicznych Tarik Aziz. Sekcje interesów podniesiono do rangi ambasad, na razie kierowanych przez chargé d’affaires. Aziz spotkał się też z sekretarzem stanu George’em Shultzem, który zapewnił, że USA nadal będą się sprzeciwiać użyciu i produkcji broni chemicznej. Drogę do zbliżenia otworzyło skreślenie Iraku w lutym 1982 r. z amerykańskiej listy państw wspierających terroryzm. Rząd USA zapewniał, że krok nie jest wymierzony w Iran ani w Izrael i że nie sprzedawał ani nie sprzeda Irakowi broni. Według jego przedstawiciela Bagdad chciał przede wszystkim zrównoważyć swoje związki ze Związkiem Radzieckim. Wymiana handlowa USA z Irakiem sięgnęła około 1 mld dolarów i trzykrotnie przewyższyła handel iracko-radziecki. Stosunki przetrwały do 9 lutego 1991 r., gdy Irak zerwał je w czasie wojny o Kuwejt.",
+   "opisZrodla": "1) [A Guide to the United States’ History of Recognition, Diplomatic, and Consular Relations: Iraq, Office of the Historian, Departament Stanu USA](https://history.state.gov/countries/iraq); 2) [Statement by Principal Deputy Press Secretary Speakes on the Resumption of Diplomatic Relations With Iraq, 26 listopada 1984 r., The American Presidency Project](https://presidency.ucsb.edu/node/261010); 3) [Reagan Administration Stresses That Resumption of U.S.-Iraqi Relations is Not Harmful to Israel, Jewish Telegraphic Agency, 27 listopada 1984 r.](https://www.jta.org/archive/reagan-administration-stresses-that-resumption-of-u-s-iraqi-relations-is-not-harmful-to-israel); 4) [J. Battle (red.), Shaking Hands with Saddam Hussein: The U.S. Tilts toward Iraq, 1980-1984 (odtajnione depesze), National Security Archive, Briefing Book nr 82, 2003](https://nsarchive2.gwu.edu/NSAEBB/NSAEBB82/); 5) [G. K. Walker, The Tanker War, 1980-88: Law and Policy, International Law Studies 74, Naval War College, Newport 2000, s. 55](https://archive.org/details/tankerwar198088l74walk)",
+   "opisUwagi": "Oficjalna neutralność USA rozmijała się z praktyką: dokumenty National Security Archive wskazują, że Irak dostawał już wcześniej amerykańskie dane wywiadowcze.",
+   "panstwa": [
+    "Stany Zjednoczone",
+    "Irak"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw104-2-4"
   }
  ]
 }

@@ -1,0 +1,455 @@
+{
+  "id": "operacja-kondor",
+  "tytul": "Operacja Kondor",
+  "podtytul": "Dyktatury Ameryki Południowej łączą siły, żeby ścigać przeciwników za granicą",
+  "data": "1975 – początek lat 80.",
+  "miejsce": "Ameryka Południowa",
+  "minuty": 3,
+  "ostrzezenie": "Teczka opisuje porwania, tortury i zabójstwa.",
+  "obraz": {
+    "plik": "pomnik.jpg",
+    "alt": "Pomnik Orlanda Leteliera i Ronni Moffitt w Waszyngtonie",
+    "podpis": "Pomnik w miejscu, w którym zginęli Orlando Letelier i Ronni Moffitt. Zdjęcie z 2005 r.{20}"
+  },
+  "wstep": [
+    "Santiago, 25 listopada 1975 roku. Szefowie tajnych służb z Argentyny, Boliwii, Chile, Paragwaju i Urugwaju spotykają się w tajemnicy.{10}{14}{17}{18}",
+    "Chcą razem ścigać przeciwników swoich rządów, także tych, którzy uciekli za granicę.{10}{11}{12}{14} Nazywają swój system od kondora, wielkiego ptaka z Andów.{14}{17}{18}"
+  ],
+  "przebieg": {
+    "tytul": "Jak działał Kondor",
+    "plansze": [
+      {
+        "id": "ameryka",
+        "tytul": "Państwa Kondora",
+        "opis": "Mapa Ameryki Południowej z zaznaczonymi Santiago, Buenos Aires, Montevideo, Asunción, La Paz i Brasílią",
+        "uwaga": "Granice z końca 1975 r.",
+        "obszar": [
+          -82,
+          -42,
+          -38,
+          -8
+        ],
+        "rok": 1975,
+        "kraj": 155,
+        "rzekiDo": 3,
+        "rzekiGlowne": [],
+        "trasy": [
+          {
+            "id": "baza1",
+            "pogladowa": true,
+            "punkty": [
+              [
+                -34.6,
+                -58.38
+              ],
+              [
+                -33.45,
+                -70.67
+              ]
+            ]
+          },
+          {
+            "id": "baza2",
+            "pogladowa": true,
+            "punkty": [
+              [
+                -25.28,
+                -57.63
+              ],
+              [
+                -33.45,
+                -70.67
+              ]
+            ]
+          },
+          {
+            "id": "baza3",
+            "pogladowa": true,
+            "punkty": [
+              [
+                -16.5,
+                -68.15
+              ],
+              [
+                -33.45,
+                -70.67
+              ]
+            ]
+          }
+        ],
+        "punkty": [
+          {
+            "nazwa": "Santiago",
+            "lat": -33.45,
+            "lng": -70.67,
+            "podpis": "lewo",
+            "cel": true
+          },
+          {
+            "nazwa": "Buenos Aires",
+            "lat": -34.6,
+            "lng": -58.38,
+            "podpis": "dol"
+          },
+          {
+            "nazwa": "Montevideo",
+            "lat": -34.9,
+            "lng": -56.16,
+            "podpis": "gora"
+          },
+          {
+            "nazwa": "Asunción",
+            "lat": -25.28,
+            "lng": -57.63,
+            "podpis": "prawo"
+          },
+          {
+            "nazwa": "La Paz",
+            "lat": -16.5,
+            "lng": -68.15,
+            "podpis": "gora"
+          },
+          {
+            "nazwa": "Brasília",
+            "lat": -15.79,
+            "lng": -47.88,
+            "podpis": "gora"
+          }
+        ]
+      },
+      {
+        "id": "waszyngton",
+        "tytul": "Z Santiago do Waszyngtonu",
+        "opis": "Mapa obu Ameryk z zaznaczonymi Santiago i Waszyngtonem",
+        "uwaga": "Linia łączy oba miasta, nie pokazuje drogi zamachowców.",
+        "obszar": [
+          -115,
+          -45,
+          -35,
+          48
+        ],
+        "rok": 1976,
+        "kraj": 155,
+        "rzekiDo": 2,
+        "rzekiGlowne": [],
+        "trasy": [
+          {
+            "id": "zamach",
+            "pogladowa": true,
+            "punkty": [
+              [
+                -33.45,
+                -70.67
+              ],
+              [
+                38.9,
+                -77.04
+              ]
+            ]
+          }
+        ],
+        "punkty": [
+          {
+            "nazwa": "Waszyngton",
+            "lat": 38.9,
+            "lng": -77.04,
+            "podpis": "prawo",
+            "cel": true
+          },
+          {
+            "nazwa": "Santiago",
+            "lat": -33.45,
+            "lng": -70.67,
+            "podpis": "lewo"
+          }
+        ]
+      }
+    ],
+    "kroki": [
+      {
+        "kiedy": "Przed 1975",
+        "tytul": "Wojskowi u władzy",
+        "plansza": "ameryka",
+        "punkty": [
+          "Santiago",
+          "La Paz",
+          "Montevideo",
+          "Asunción"
+        ],
+        "tekst": [
+          "W kolejnych krajach władzę przejmuje wojsko. W Chile w 1973 roku generał Augusto Pinochet obala prezydenta Salvadora Allende.{10}{11}{18}{19} Przeciwnicy uciekają do sąsiadów.{10}{11}{12}"
+        ]
+      },
+      {
+        "kiedy": "25–28 listopada 1975",
+        "tytul": "Spotkanie w Santiago",
+        "plansza": "ameryka",
+        "trasy": [
+          "baza1",
+          "baza2",
+          "baza3"
+        ],
+        "punkty": [
+          "Santiago",
+          "Buenos Aires",
+          "Montevideo",
+          "Asunción",
+          "La Paz"
+        ],
+        "tekst": [
+          "Zaprasza szef chilijskiej tajnej policji DINA, Manuel Contreras.{11}{12}{13}{14}{19} W Santiago powstaje wspólna baza danych o podejrzanych.{10}{12}{13}{14}"
+        ]
+      },
+      {
+        "kiedy": "Od 1976",
+        "tytul": "Polowanie na uchodźców",
+        "plansza": "ameryka",
+        "punkty": [
+          "Buenos Aires",
+          "Montevideo",
+          "Brasília"
+        ],
+        "tekst": [
+          "Służby jednego kraju porywają ludzi w drugim. Więźniów torturują, a wielu znika bez śladu.{10}{11}{12}{17}",
+          "W Buenos Aires działa tajne więzienie w warsztacie Automotores Orletti.{8}{9}{12}{17} Do systemu dołącza Brazylia, później Peru i Ekwador.{12}{14}{16}{17}"
+        ]
+      },
+      {
+        "kiedy": "Lato 1976",
+        "tytul": "Oddział do zabijania",
+        "plansza": "ameryka",
+        "punkty": [
+          "Buenos Aires",
+          "Santiago"
+        ],
+        "tekst": [
+          "Powstaje osobny oddział. Ma zabijać przeciwników poza krajami Kondora.{10}{12}{13} Szczegóły znamy z odtajnionych dokumentów CIA. Zamachowiec miał dostać 3500 dolarów diety, według dokumentu na dziesięć dni.{1}{2}{13}{14}"
+        ]
+      },
+      {
+        "kiedy": "21 września 1976",
+        "tytul": "Bomba w Waszyngtonie",
+        "plansza": "waszyngton",
+        "trasy": [
+          "zamach"
+        ],
+        "punkty": [
+          "Waszyngton",
+          "Santiago"
+        ],
+        "tekst": [
+          "W centrum stolicy USA wybucha samochód. Ginie Orlando Letelier, dawny chilijski minister.{11}{15}{17}{18}{19} Razem z nim ginie jego współpracowniczka, 25-letnia Ronni Moffitt.{12}{15}{18}{19}"
+        ]
+      },
+      {
+        "kiedy": "1992",
+        "tytul": "Archiwum terroru",
+        "plansza": "ameryka",
+        "punkty": [
+          "Asunción"
+        ],
+        "tekst": [
+          "W Paragwaju wychodzi na jaw ogromne archiwum tajnej policji.{11}{12}{16} John Dinges ocenia je na 500–700 tysięcy stron.{11}"
+        ]
+      },
+      {
+        "kiedy": "27 maja 2016",
+        "tytul": "Wyrok",
+        "plansza": "ameryka",
+        "punkty": [
+          "Buenos Aires"
+        ],
+        "tekst": [
+          "Sąd w Buenos Aires skazuje ostatniego dyktatora Argentyny Reynaldo Bignone na 20 lat więzienia. Wyroki słyszy też 14 innych wojskowych.{6}{7}{17}"
+        ]
+      }
+    ]
+  },
+  "liczby": {
+    "tytul": "Ile było ofiar Kondora",
+    "wstep": [
+      "Francesca Lessa pisze, że urzędowej listy ofiar nie ma, bo wszystko było tajne.{10}"
+    ],
+    "poWykresie": [],
+    "tabela": {
+      "tytul": "Co podają źródła",
+      "naglowki": [
+        "Źródło",
+        "Ofiary",
+        "Co policzono"
+      ],
+      "wiersze": [
+        [
+          "UNESCO, za BBC",
+          "376{3}{6}{17}",
+          "ofiary Kondora"
+        ],
+        [
+          "John Dinges",
+          "654{14}",
+          "lata 1976–1980{14}"
+        ],
+        [
+          "Francesca Lessa",
+          "805{10}",
+          "lata 1969–1981{10}"
+        ]
+      ],
+      "uwaga": "Dyktatury zabiły o wiele więcej ludzi we własnych krajach. W samej Argentynie zaginęło nawet 30 tysięcy osób. Tu chodzi tylko o ściganie przez granice.{11}{18}{19}"
+    }
+  },
+  "ludzie": {
+    "tytul": "Ludzie",
+    "wstep": "",
+    "osoby": [
+      {
+        "imie": "Manuel Contreras",
+        "kto": "szef chilijskiej DINA",
+        "tekst": "Wymyślił Kondora. Został za to skazany.{10}{14}{19}"
+      },
+      {
+        "imie": "Orlando Letelier",
+        "kto": "minister w rządzie Allende",
+        "tekst": "Z Waszyngtonu krytykował Pinocheta. Zginął w drodze do pracy.{15}{18}{19}"
+      },
+      {
+        "imie": "Enrique Rodríguez Larreta",
+        "kto": "urugwajski dziennikarz",
+        "tekst": "Pojechał do Buenos Aires szukać porwanego syna. Sam trafił do Automotores Orletti. Przeżył i zeznawał.{8}{9}{10}"
+      }
+    ]
+  },
+  "ocena": {
+    "tytul": "Co wiemy na pewno, a co jest sporne",
+    "pewne": [
+      "Kondora założyły służby pięciu państw w listopadzie 1975 roku w Santiago.{10}{14}{17}{18}",
+      "Letelier i Moffitt zginęli od bomby w Waszyngtonie.{11}{15}{17}{18}{19}",
+      "CIA wiedziała o Kondorze już w 1976 roku.{11}{12}{14}{15}"
+    ],
+    "sporne": [
+      {
+        "pytanie": "Jaka była rola USA?",
+        "odpowiedz": "Peter Kornbluh pisze, że USA nie stworzyły Kondora, ale o nim wiedziały.{14} Inni autorzy mówią o zachęcie i pomocy.{12}{18}{19}"
+      },
+      {
+        "pytanie": "Dlaczego nie ostrzeżono na czas?",
+        "odpowiedz": "Amerykańscy dyplomaci mieli przestrzec dyktatury przed zamachami za granicą. 16 września 1976 roku Henry Kissinger to odwołał. Pięć dni później zginął Letelier.{4}{5}{16}{18}"
+      }
+    ]
+  },
+  "dzis": {
+    "tytul": "Dziś",
+    "tekst": [
+      "Procesy trwają nadal. Według Franceski Lessy skazano już ponad 100 osób.{10}"
+    ]
+  },
+  "mapa": {
+    "adres": "../mapa-historyczna/index.html?rok=1975&widok=-33.45,-70.67,5&obiekt=teczka-operacja-kondor",
+    "tekst": "Pokaż na mapie"
+  },
+  "zrodla": {
+    "wstep": "Najważniejsze dokumenty odtajniły USA i znaleziono je w Paragwaju. Badacze czytają te same akta, ale osobno liczą ofiary, stąd różne wyniki.",
+    "lista": [
+      {
+        "opis": "„Documentos entregados por EE.UU. a Argentina revelan datos sobre el Plan Cóndor”, Montevideo Portal, 2019.",
+        "link": "https://www.montevideo.com.uy/Noticias/Documentos-entregados-por-EE-UU-a-Argentina-revelan-datos-sobre-el-Plan-Condor-uc715456",
+        "jezyk": "hiszp."
+      },
+      {
+        "opis": "„El funcionamiento del Plan Cóndor revelado por un documento de la CIA”, „Página/12”, 2019.",
+        "link": "https://www.pagina12.com.ar/187372-el-funcionamiento-del-plan-condor-revelado-por-un-documento-",
+        "jezyk": "hiszp."
+      },
+      {
+        "opis": "„A look at the Operation Condor conspiracy in South America”, Fox News, 2016.",
+        "link": "https://foxnews.com/world/a-look-at-the-operation-condor-conspiracy-in-south-america.print",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„New documents link Kissinger, Bush senior to Letelier assassination”, World Socialist Web Site, 2010.",
+        "link": "https://www.wsws.org/en/articles/2010/04/lete-a20.html",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Condor's Legacy, »Teseo«, and Assassination in Washington DC”, WOLA.",
+        "link": "https://www.wola.org/analysis/condors-legacy-and-a-terrorist-assassination-in-washington-dc-that-could-have-been-prevented/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Argentina's Last Dictator Sentenced To 20 Years In Prison For Cross-Border Conspiracy”, NPR, 2016.",
+        "link": "https://www.npr.org/sections/thetwo-way/2016/05/28/479824880/argentinas-last-dictator-sentenced-to-20-years-in-prison-for-cross-border-conspi",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Operation Condor: Reynaldo Bignone found guilty”, Al Jazeera, 2016.",
+        "link": "https://www.aljazeera.com/news/2016/5/28/operation-condor-reynaldo-bignone-found-guilty",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Centro Clandestino de Detención Automotores Orletti”, prokuratura Argentyny, proces Planu Kondor.",
+        "link": "https://www.mpf.gob.ar/plan-condor/ccd-automotores-orletti/",
+        "jezyk": "hiszp."
+      },
+      {
+        "opis": "„Los fantasmas de Orletti”, „Página/12”, 2006.",
+        "link": "https://www.pagina12.com.ar/diario/elpais/1-71759-2006-08-20.html",
+        "jezyk": "hiszp."
+      },
+      {
+        "opis": "F. Lessa, „Operation Condor: the secret system that terrorised exiled South American dissidents 50 years ago”, The Conversation, 2025.",
+        "link": "https://theconversation.com/operation-condor-the-secret-system-that-terrorised-exiled-south-american-dissidents-50-years-ago-268139",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "J. Dinges, „Operation Condor”, Uniwersytet Columbia.",
+        "link": "https://latinamericanstudies.org/chile/operation-condor.htm",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "J.P. McSherry, „Tracking the Origins of a State Terror Network: Operation Condor”, „Latin American Perspectives”, 2002 (PDF).",
+        "link": "https://library.fes.de/libalt/journals/swetsfulltext/12558052.pdf",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Operation Condor: A Network of Transnational Repression 50 Years Later”, National Security Archive, 2025.",
+        "link": "https://nsarchive.gwu.edu/briefing-book/southern-cone/2025-11-26/operation-condor-network-transnational-repression-50-years",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "P. Kornbluh, artykuł o powstaniu Kondora, „The Nation”.",
+        "link": "https://www.thenation.com/article/world/latin-america-dictatorship-cover-ops-chile/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Dokumenty o Kissingerze i Kondorze, National Security Archive.",
+        "link": "https://nsarchive.gwu.edu/NSAEBB/NSAEBB125/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Dokumenty o Kondorze, National Security Archive.",
+        "link": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB514",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Operation Condor: Former Argentine junta leader jailed”, BBC News, 2016.",
+        "link": "https://www.bbc.com/news/world-latin-america-36403909",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "B. Fernandez, artykuł w 40. rocznicę Kondora, Al Jazeera, 2015 (tekst opinii).",
+        "link": "https://www.aljazeera.com/opinions/2015/11/25/remembering-operation-condor",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "B. Norton, artykuł o zabójstwie Leteliera, Truthout, 2015.",
+        "link": "https://truthout.org/articles/documents-detail-us-complicity-in-operation-condor-terror-campaign",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Institute for Policy Studies, „Memorial Letelier Moffitt”, 2005, Wikimedia Commons, CC BY 2.0.",
+        "link": "https://commons.wikimedia.org/wiki/File:Memorial_Letelier_Moffitt.jpg",
+        "jezyk": ""
+      }
+    ]
+  }
+}

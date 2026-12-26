@@ -28,7 +28,7 @@
     return `<div class="wp-cechy"><span>${M.USTROJE[kr.u].ikona} <b>${esc(M.USTROJE[kr.u].nazwa)}</b></span>
         ${kr.wyb ? `<span>Rządzi: <b>${partia(kr.rz ? kr.rz.p : 'kons')}</b></span><span>🗳️ Wybory za <b>${t(kr.wyb - s.runda)}</b></span>` : `<span class="${r > 0 ? 'czerwony' : ''}">💥 Ryzyko przewrotu <b>${Math.round(r * 100)}%</b> na turę</span>`}
         <span>Poparcie <b>${pr(Math.round(M.poparcieProc(N) * 10) / 10)}</b> → <b class="${cel >= M.poparcieProc(N) ? 'zielony' : 'czerwony'}">${pr(Math.round(cel * 10) / 10)}</b></span>
-        ${N.wyk ? `<span title="Rośnie dzięki szkołom i liceom">🎓 Wykształcenie: PKB <b class="zielony">+${M.liczba(N.wyk * 100, 1)}%</b></span>` : ''}</div>
+        ${N.wyk ? `<span title="Rośnie dzięki liceom">🎓 Wykształcenie: PKB <b class="zielony">+${M.liczba(N.wyk * 100, 1)}%</b></span>` : ''}</div>
       ${zad}
       <h3 class="sekcja">Grupy społeczne</h3><div class="kr-grupy">${Object.keys(M.GRUPY).map(grupa).join('')}</div>
       <h3 class="sekcja">Skąd biorą się zmiany</h3><div class="kr-skladniki">${M.skladnikiKraju(s, ja).filter(x => Object.keys(x.mod).length).map(x => `<div><span>${esc(x.co)}</span><span class="kr-skutki">${skutki(x.mod)}</span></div>`).join('') || '<span class="wyciszony">Brak.</span>'}
@@ -43,7 +43,7 @@
         ${(U.nie || []).length ? `<small class="wyciszony">Wyklucza się z: ${U.nie.map(x => esc(M.USTAWY[x].nazwa)).join(', ')}</small>` : ''}
         ${dz ? przycisk({ co: 'uchyl', id }, `Uchyl <small>${kasa(M.cenaUstawy(s, ja, true))}</small>`, b) : przycisk({ co: 'ustawa', id }, `Uchwal <small>${kasa(M.cenaUstawy(s, ja))}</small>`, b, 'glowny')}${b ? `<small class="wp-powod">${esc(b)}</small>` : ''}</div>`; };
     const moje = kr.ust.map(u => u.id), reszta = Object.keys(M.USTAWY).filter(id => !moje.includes(id)).sort((a, b) => zada.has(b) - zada.has(a));
-    return `<h3 class="sekcja">Działające ${moje.length} z ${K.ustawy.max}</h3><div class="kr-karty">${moje.map(karta).join('')}${Array.from({ length: K.ustawy.max - moje.length }, () => '<div class="kr-karta pusta">Wolne miejsce</div>').join('')}</div>
+    return `<h3 class="sekcja">Działające ${moje.length} z ${K.ustawy.max} <small class="wyciszony">w tej turze zmian: ${K.ustawy.naTure - M.zostaloUstaw(s, ja)} z ${K.ustawy.naTure}</small></h3><div class="kr-karty">${moje.map(karta).join('')}${Array.from({ length: K.ustawy.max - moje.length }, () => '<div class="kr-karta pusta">Wolne miejsce</div>').join('')}</div>
       <h3 class="sekcja">Do uchwalenia</h3><div class="kr-karty">${reszta.map(karta).join('')}</div>`;
   } });
 

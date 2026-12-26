@@ -1,0 +1,376 @@
+{
+  "id": "jednostka-731",
+  "tytul": "Jednostka 731",
+  "podtytul": "Japońscy lekarze robili doświadczenia na ludziach. USA dały im bezkarność w zamian za wyniki",
+  "data": "1936–1945",
+  "miejsce": "Pingfang koło Harbinu, Mandżuria (Chiny)",
+  "minuty": 3,
+  "ostrzezenie": "Teczka opisuje doświadczenia na ludziach.",
+  "obraz": {
+    "plik": "kompleks.jpg",
+    "alt": "Zdjęcie lotnicze zabudowań Jednostki 731",
+    "podpis": "Zabudowania Jednostki 731 pod Harbinem w czasie wojny.{20}"
+  },
+  "wstep": [
+    "Pod Harbinem, w okupowanej przez Japonię Mandżurii, stoi wielki ośrodek wojskowy. Oficjalnie zajmuje się oczyszczaniem wody.{12}{13}{18}",
+    "Naprawdę lekarze zarażają tam więźniów dżumą i cholerą.{11}{13}{17}{18} O więźniach mówią „kłody”.{17}{18}{19}"
+  ],
+  "przebieg": {
+    "tytul": "Od filtra do wymiany",
+    "plansze": [
+      {
+        "id": "azja",
+        "tytul": "Mandżuria i Japonia",
+        "opis": "Mapa Azji Wschodniej z zaznaczonym Harbinem, Tokio, Ningbo i Chabarowskiem",
+        "uwaga": "Granice z końca 1940 r.",
+        "obszar": [
+          112,
+          27,
+          146,
+          52
+        ],
+        "rok": 1940,
+        "kraj": 740,
+        "rzekiDo": 4,
+        "rzekiGlowne": [],
+        "trasy": [
+          {
+            "id": "zTokio",
+            "pogladowa": true,
+            "punkty": [
+              [
+                35.68,
+                139.76
+              ],
+              [
+                45.6,
+                126.63
+              ]
+            ]
+          },
+          {
+            "id": "doNingbo",
+            "pogladowa": true,
+            "punkty": [
+              [
+                45.6,
+                126.63
+              ],
+              [
+                29.87,
+                121.55
+              ]
+            ]
+          }
+        ],
+        "punkty": [
+          {
+            "nazwa": "Pingfang (Harbin)",
+            "lat": 45.6,
+            "lng": 126.63,
+            "podpis": "gora",
+            "cel": true
+          },
+          {
+            "nazwa": "Tokio",
+            "lat": 35.68,
+            "lng": 139.76,
+            "podpis": "prawo"
+          },
+          {
+            "nazwa": "Ningbo",
+            "lat": 29.87,
+            "lng": 121.55,
+            "podpis": "prawo"
+          },
+          {
+            "nazwa": "Chabarowsk",
+            "lat": 48.48,
+            "lng": 135.07,
+            "podpis": "prawo"
+          }
+        ]
+      }
+    ],
+    "kroki": [
+      {
+        "kiedy": "1925–1932",
+        "tytul": "Zakazana broń",
+        "plansza": "azja",
+        "punkty": [
+          "Tokio"
+        ],
+        "tekst": [
+          "Świat zakazuje używania broni biologicznej. Japoński lekarz wojskowy Shirō Ishii wyciąga z tego własny wniosek: skoro jest zakazana, to musi działać.{13}{16}{19}"
+        ]
+      },
+      {
+        "kiedy": "Lata 30.",
+        "tytul": "Budowa w Pingfang",
+        "plansza": "azja",
+        "trasy": [
+          "zTokio"
+        ],
+        "punkty": [
+          "Pingfang (Harbin)",
+          "Tokio"
+        ],
+        "tekst": [
+          "Japonia zajmuje Mandżurię. Ishii buduje tam ośrodek, z dala od świadków.{11}{13}{18}{19} Pracuje tam kilka tysięcy osób.{8}{13}{16}"
+        ]
+      },
+      {
+        "kiedy": "Do 1945",
+        "tytul": "Doświadczenia",
+        "plansza": "azja",
+        "punkty": [
+          "Pingfang (Harbin)"
+        ],
+        "tekst": [
+          "Lekarze zarażają więźniów, a potem kroją niektórych żywcem, żeby zobaczyć chorobę w środku ciała.{16}{17}{18}{19}",
+          "Zamrażają też ludziom ręce i nogi.{16}{18}{19} Ofiary to głównie Chińczycy, ale też Rosjanie.{13}{16}{17}"
+        ]
+      },
+      {
+        "kiedy": "Od 1940",
+        "tytul": "Dżuma z samolotu",
+        "plansza": "azja",
+        "trasy": [
+          "doNingbo"
+        ],
+        "punkty": [
+          "Pingfang (Harbin)",
+          "Ningbo"
+        ],
+        "tekst": [
+          "Japończycy używają zarazków przeciw chińskim miastom i wsiom.{12}{13}{16}{19} W mieście Ningbo wybucha epidemia.{8}{11}{19} Źródła podają 99 albo ponad 100 zmarłych.{8}{19}"
+        ]
+      },
+      {
+        "kiedy": "Sierpień 1945",
+        "tytul": "Dowody w ogniu",
+        "plansza": "azja",
+        "punkty": [
+          "Pingfang (Harbin)"
+        ],
+        "tekst": [
+          "Japonia przegrywa. Jednostka pali dokumenty i niszczy budynki.{11}{13}{17}{18} Zabija też ostatnich więźniów.{4}{10}{18}"
+        ]
+      },
+      {
+        "kiedy": "1947",
+        "tytul": "Wymiana",
+        "plansza": "azja",
+        "punkty": [
+          "Tokio"
+        ],
+        "tekst": [
+          "Ishii proponuje Amerykanom układ. Odda wyniki badań, jeśli nie stanie przed sądem.{13}{15}{16} Amerykanie się zgadzają.{13}{15}{16}{17}"
+        ]
+      },
+      {
+        "kiedy": "Grudzień 1949",
+        "tytul": "Proces w Chabarowsku",
+        "plansza": "azja",
+        "punkty": [
+          "Chabarowsk"
+        ],
+        "tekst": [
+          "ZSRR sądzi dwunastu Japończyków związanych z bronią biologiczną i ogłasza to światu.{14}{15}{18} Ishiiego wśród nich nie ma.{13}{15}{18}"
+        ]
+      }
+    ]
+  },
+  "liczby": {
+    "tytul": "Ile było ofiar",
+    "wstep": [
+      "Dokładnej liczby nie ma, bo dokumenty zniszczono.{11}{13}{17}"
+    ],
+    "poWykresie": [],
+    "tabela": {
+      "tytul": "Szacunki",
+      "naglowki": [
+        "Kto",
+        "Ile",
+        "Czego dotyczy"
+      ],
+      "wiersze": [
+        [
+          "Keiichi Tsuneishi",
+          "około 3000{11}",
+          "zabici w ośrodku"
+        ],
+        [
+          "Pacific Atrocities Education",
+          "3000–12 000{18}",
+          "zabici w doświadczeniach"
+        ],
+        [
+          "EBSCO",
+          "dziesiątki tysięcy{16}",
+          "ofiary zarazków użytych w terenie"
+        ]
+      ],
+      "uwaga": "Liczbę około 3000 zabitych w ośrodku podaje większość badaczy.{5}{7}{11}"
+    }
+  },
+  "ludzie": {
+    "tytul": "Ludzie",
+    "wstep": "",
+    "osoby": [
+      {
+        "imie": "Shirō Ishii",
+        "kto": "generał, lekarz, dowódca jednostki",
+        "tekst": "Nigdy nie stanął przed sądem. Umarł na wolności w 1959 roku.{13}{16}{19} Pod koniec 1945 roku upozorował własną śmierć i pogrzeb.{3}{12}{13}"
+      },
+      {
+        "imie": "Masaji Kitano",
+        "kto": "drugi dowódca",
+        "tekst": "Po wojnie kierował firmą farmaceutyczną Green Cross.{3}{9}{18}"
+      },
+      {
+        "imie": "Keiichi Tsuneishi",
+        "kto": "japoński historyk",
+        "tekst": "Autor opracowania, z którego pochodzi szacunek około 3000 zabitych w ośrodku.{11}"
+      }
+    ]
+  },
+  "ocena": {
+    "tytul": "Co wiemy na pewno, a co jest sporne",
+    "pewne": [
+      "Jednostka 731 robiła śmiertelne doświadczenia na ludziach.{13}{16}{17}{18}",
+      "Kroiła ludzi żywcem.{16}{17}{18}{19}",
+      "USA nie osądziły jej lekarzy, bo chciały ich wyników.{13}{15}{16}{17}",
+      "Pod koniec wojny zniszczono dokumenty.{11}{13}{17}{18}"
+    ],
+    "sporne": [
+      {
+        "pytanie": "Czy ofiarami byli też jeńcy alianccy?",
+        "odpowiedz": "Prawdopodobnie tak. Piszą o tym PBS i BioEdge, a na procesie w Chabarowsku był taki zarzut. Pewnego dowodu nie podają.{6}{12}{13}"
+      },
+      {
+        "pytanie": "Czy wyniki były coś warte?",
+        "odpowiedz": "PBS pisze, że okazały się mało przydatne. Amerykańskie dowództwo uważało je jednak w 1947 roku za ważniejsze dla bezpieczeństwa kraju niż ukaranie winnych.{6}{13}{18}"
+      },
+      {
+        "pytanie": "Czy proces w Chabarowsku był uczciwy?",
+        "odpowiedz": "ZSRR użył go w zimnej wojnie przeciw USA, a Zachód uznał go za propagandę. Sądzeni przyznali jednak, że doświadczenia były.{1}{2}{14}{18}"
+      }
+    ]
+  },
+  "dzis": {
+    "tytul": "Dziś",
+    "tekst": [
+      "Japonia przez dziesięciolecia zaprzeczała.{16}{17}{18} Na miejscu ośrodka działa muzeum.{11}{17}{19}"
+    ]
+  },
+  "mapa": {
+    "adres": "../mapa-historyczna/index.html?rok=1939&widok=45.6,126.63,5&obiekt=teczka-jednostka-731",
+    "tekst": "Pokaż na mapie"
+  },
+  "zrodla": {
+    "wstep": "Większość dokumentów spalono. Wiedza pochodzi z przesłuchań prowadzonych przez USA, zeznań z Chabarowska i wspomnień dawnych członków jednostki.",
+    "lista": [
+      {
+        "opis": "Recenzja artykułu o jednostce 731, H-Diplo, nr 1201, 2024 (PDF).",
+        "link": "https://issforum.org/reviews/PDF/AR1201.pdf",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Soviet War Crimes Policy in the Far East: The Bacteriological Warfare Trial at Khabarovsk, 1949”, ICC Legal Tools (PDF).",
+        "link": "https://www.legal-tools.org/doc/47da2b/pdf/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„The U.S. Helped Cover Up Japanese War Crimes in World War II”, CovertAction Magazine.",
+        "link": "https://covertactionmagazine.com/?p=89118",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„How Shiro Ishii Became WW2 Japan's Most Barbaric War Criminal”, All That's Interesting.",
+        "link": "https://allthatsinteresting.com/shiro-ishii",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Shedding light on Japan's WWII germ warfare program”, NPR.",
+        "link": "https://www.npr.org/transcripts/nx-s1-5497951",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„US scientists were »accomplices after the fact« in Japanese doctors' war crimes”, BioEdge.",
+        "link": "https://bioedge.org/?p=18119",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Identities of Japanese War Crimes Unit That Killed POWs Released”, „Newsweek”.",
+        "link": "https://www.newsweek.com/identities-japanese-war-crimes-unit-killed-pows-released-889544",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "J. Johnson, artykuł o Jednostce 731 i etyce doświadczeń na ludziach, „Journal of the History of Medicine and Allied Sciences”, 2022 (PDF).",
+        "link": "https://www.schulich.uwo.ca/historymedicine/docs/Johnson_2021_JHMAS_Unit-731_Human-Experimentation.pdf",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Plague Bombs and Gruesome Experiments at Unit 731”, Facts and Details.",
+        "link": "https://factsanddetails.com/asian/ca67/sub426/entry-5518.html",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„During World War II, Japan plotted to unleash a plague on the United States”, Gizmodo.",
+        "link": "https://gizmodo.com/during-world-war-ii-japan-plotted-to-unleash-a-plague-5908290",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "K. Tsuneishi, „Unit 731 and the Japanese Imperial Army’s Biological Warfare Program”, „The Asia-Pacific Journal”.",
+        "link": "https://apjjf.org/tsuneishi-keiichi/2194/article",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Select Documents on Japanese War Crimes and Japanese Biological Warfare”, Archiwum Narodowe USA (PDF).",
+        "link": "https://www.archives.gov/files/iwg/japanese-war-crimes/select-documents.pdf",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Shiro Ishii”, PBS, American Experience.",
+        "link": "https://www.pbs.org/wgbh/americanexperience/features/weapon-biography-shiro-ishii/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "C. Cranmer, artykuł o sądzeniu Jednostki 731, Uniwersytet St Andrews, 2023 (PDF).",
+        "link": "https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/27422/Cranmer_2023_JAER_In_judgement_Unit_731_CC.pdf?sequence=1",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Post-War Cover-Up and Legacy”, Uniwersytet Santa Clara.",
+        "link": "https://dh.scu.edu/exhibits/exhibits/show/world-war-ii-2024/cc-page/post-war-cover-up-and-legacy",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Unit 731”, EBSCO Research Starters.",
+        "link": "https://ebsco.com/research-starters/history/unit-731",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Unit 731”, Nuclear Museum, Atomic Heritage Foundation.",
+        "link": "https://ahf.nuclearmuseum.org/ahf/history/unit-731/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Immunity for Atrocity”, Pacific Atrocities Education.",
+        "link": "https://www.pacificatrocities.org/blog/immunity-for-atrocity-the-us-cover-up-of-unit-731-and-the-corruption-of-postwar-bioethics",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Japan’s Hellish Unit 731”, Warfare History Network.",
+        "link": "https://warfarehistorynetwork.com/article/japans-hellish-unit-731/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Unit 731 Complex”, Biuletyn Jednostki 731, Wikimedia Commons, domena publiczna.",
+        "link": "https://commons.wikimedia.org/wiki/File:Unit_731_Complex.jpg",
+        "jezyk": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,513 @@
+{
+  "id": "mincemeat-1943",
+  "tytul": "Mincemeat",
+  "podtytul": "Martwy bezdomny z fałszywymi listami, który oszukał Hitlera",
+  "data": "styczeń – lipiec 1943",
+  "miejsce": "Londyn, Huelva w Hiszpanii i Sycylia",
+  "minuty": 8,
+  "obraz": {
+    "plik": "ciezarowka.jpg",
+    "alt": "Dwaj mężczyźni w mundurach stoją przy ciemnej furgonetce",
+    "podpis": "Charles Cholmondeley i Ewen Montagu przy samochodzie, którym wieźli ciało do Szkocji, kwiecień 1943 r.{17}"
+  },
+  "wstep": [
+    "Rankiem 30 kwietnia 1943 roku rybak spod Huelvy na południu Hiszpanii wyciąga z morza ciało brytyjskiego oficera.{3}{5}{7} Do munduru ma przypiętą łańcuchem teczkę, a w niej list, z którego wynika, że alianci uderzą na Grecję i Sardynię.{3}{5}{12}",
+    "Oficer nazywa się William Martin. Nigdy nie istniał.{3}{7}{14}"
+  ],
+  "przebieg": {
+    "tytul": "Jak wymyślono człowieka",
+    "plansze": [
+      {
+        "id": "europa",
+        "tytul": "Od Londynu po Sycylię",
+        "opis": "Mapa Europy Zachodniej i Morza Śródziemnego: Londyn, ujście Clyde w Szkocji, Huelva, Sardynia, Sycylia i Grecja",
+        "uwaga": "Granice z końca 1943 r. Linia łączy miejsca i nie pokazuje dokładnej trasy okrętu.",
+        "obszar": [
+          -14,
+          34.5,
+          27,
+          58
+        ],
+        "rok": 1943,
+        "kraj": 325,
+        "rzekiDo": 2,
+        "rzekiGlowne": [],
+        "trasy": [
+          {
+            "id": "okret",
+            "pogladowa": true,
+            "punkty": [
+              [
+                55.95,
+                -4.9
+              ],
+              [
+                55,
+                -6
+              ],
+              [
+                52,
+                -11.5
+              ],
+              [
+                44,
+                -11.5
+              ],
+              [
+                37.2,
+                -9.6
+              ],
+              [
+                36.7,
+                -8
+              ],
+              [
+                37.1,
+                -7
+              ]
+            ]
+          }
+        ],
+        "punkty": [
+          {
+            "nazwa": "Londyn",
+            "lat": 51.5,
+            "lng": -0.12,
+            "podpis": "prawo"
+          },
+          {
+            "nazwa": "Clyde",
+            "lat": 55.95,
+            "lng": -4.9,
+            "podpis": "prawo"
+          },
+          {
+            "nazwa": "Huelva",
+            "lat": 37.2,
+            "lng": -6.95,
+            "podpis": "prawo"
+          },
+          {
+            "nazwa": "Sardynia",
+            "lat": 40.1,
+            "lng": 9,
+            "podpis": "gora"
+          },
+          {
+            "nazwa": "Sycylia",
+            "lat": 37.5,
+            "lng": 14.1,
+            "podpis": "dol"
+          },
+          {
+            "nazwa": "Grecja",
+            "lat": 39.2,
+            "lng": 22,
+            "podpis": "dol"
+          },
+          {
+            "nazwa": "Kadyks",
+            "lat": 36.53,
+            "lng": -6.3,
+            "podpis": "dol"
+          }
+        ]
+      }
+    ],
+    "kroki": [
+      {
+        "kiedy": "wrzesień 1942",
+        "tytul": "Katastrofa pod Kadyksem",
+        "plansza": "europa",
+        "punkty": [
+          "Kadyks",
+          "Londyn"
+        ],
+        "tekst": [
+          "Brytyjska łódź latająca Catalina rozbija się u wybrzeży Hiszpanii. Giną wszyscy, także kurier. Wiózł papiery o planowanym lądowaniu aliantów w Afryce, opisuje The Past.{8}",
+          "Hiszpanie oddają ciała. Londyn nie wie, czy ktoś przeczytał listy. Lądowanie i tak się udaje.{8}"
+        ]
+      },
+      {
+        "kiedy": "styczeń 1943",
+        "tytul": "Za łatwy cel",
+        "plansza": "europa",
+        "punkty": [
+          "Sycylia",
+          "Sardynia",
+          "Grecja"
+        ],
+        "tekst": [
+          "Po Afryce Północnej alianci chcą zdobyć Sycylię. To cel tak oczywisty, że Niemcy na pewno się go spodziewają.{4}{7}{11} Decyzja zapada w styczniu w Casablance.{7}{8}{16}",
+          "Trzeba ich przekonać, że prawdziwe uderzenie spadnie na Grecję i Sardynię.{7}{9}{11} Całość nazywa się „Barclay”. Brytyjczycy wymyślają nawet nieistniejącą 12. Armię, która ma uderzyć na Kretę i Peloponez, pisze Jerzy Naziębło w książce „Sycylia 1943”.{16}"
+        ]
+      },
+      {
+        "kiedy": "1939 – początek 1943",
+        "tytul": "Pomysł z szuflady",
+        "plansza": "europa",
+        "punkty": [
+          "Londyn"
+        ],
+        "tekst": [
+          "Pomysł leżał w szufladzie od 1939 roku: podrzucić wrogowi zwłoki z fałszywymi papierami. Notatkę podpisał szef wywiadu marynarki John Godfrey. Pracował u niego Ian Fleming, późniejszy twórca Jamesa Bonda.{3}{10}{11}",
+          "Pomysł ma numer 28 na długiej liście podstępów, podaje serwis All That’s Interesting: zwłoki w mundurze lotnika, z depeszami w kieszeniach.{10}"
+        ]
+      },
+      {
+        "kiedy": "styczeń 1943",
+        "tytul": "Człowiek, którego nikt nie szuka",
+        "plansza": "europa",
+        "punkty": [
+          "Londyn"
+        ],
+        "tekst": [
+          "Planem zajmują się dwaj oficerowie, Ewen Montagu i Charles Cholmondeley. Potrzebują ciała, o które nikt się nie upomni.{3}{4}{5} Pomaga im słynny patolog Bernard Spilsbury, podaje Mental Floss.{5}",
+          "Zgłasza im je londyński koroner.{2}{5}{7} Glyndwr Michael był bezdomnym Walijczykiem. Umarł po zjedzeniu trutki na szczury.{2}{7}{11}{14} Znaleziono go w opuszczonym magazynie koło dworca King’s Cross.{2}{4}{10}",
+          "Trutka zostawia w płucach płyn. Wygląda to podobnie jak śmierć w morzu, tłumaczy „The Telegraph”.{2}"
+        ]
+      },
+      {
+        "kiedy": "wiosna 1943",
+        "tytul": "Narzeczona i niezapłacony debet",
+        "plansza": "europa",
+        "punkty": [
+          "Londyn"
+        ],
+        "tekst": [
+          "Zmarły zostaje majorem piechoty morskiej Williamem Martinem. Dostaje datę urodzenia, 1907 rok, i rodzinny dom w Cardiff.{4}{5}{7}",
+          "Oficerowie wymyślają zmarłemu życie. Do kieszeni trafia zdjęcie narzeczonej „Pam”. W rzeczywistości to Jean Leslie, urzędniczka kontrwywiadu MI5.{2}{9}{10} Są też listy miłosne, rachunek za pierścionek z brylantem i pismo z banku w sprawie debetu.{2}{4}{5} Debet wynosi 79 funtów, 19 szylingów i 2 pensy, podaje Sky History.{4}",
+          "Do legitymacji pozuje żywy człowiek, oficer MI5 Ronnie Reed, pisze Mental Floss. Ktoś nosi też mundur i bieliznę majora, żeby wyglądały na używane, dodaje All That’s Interesting.{5}{10}"
+        ],
+        "obraz": {
+          "plik": "pam.jpg",
+          "alt": "Młoda kobieta w kostiumie kąpielowym na plaży, stare czarno-białe zdjęcie",
+          "podpis": "„Pam”, czyli Jean Leslie z MI5. To zdjęcie znalazło się w portfelu „majora Martina”.{18}"
+        }
+      },
+      {
+        "kiedy": "wiosna 1943",
+        "tytul": "List i rzęsa",
+        "plansza": "europa",
+        "punkty": [
+          "Londyn",
+          "Grecja"
+        ],
+        "tekst": [
+          "Najważniejszy jest list generała Archibalda Nye’a do generała Harolda Alexandra, dowódcy w Afryce Północnej. To w nim jest kłamstwo o Grecji.{4}{5}{7}",
+          "Do koperty Brytyjczycy wkładają jedną rzęsę. Jeśli zniknie, będą wiedzieć, że ktoś ją otwierał. Piszą o tym Sky History i All That’s Interesting.{4}{10}"
+        ]
+      },
+      {
+        "kiedy": "kwiecień 1943",
+        "tytul": "Stalowa rura",
+        "plansza": "europa",
+        "trasy": [
+          "okret"
+        ],
+        "punkty": [
+          "Clyde",
+          "Huelva"
+        ],
+        "tekst": [
+          "Ciało jedzie nocą samochodem do Szkocji, w szczelnym metalowym pojemniku z suchym lodem.{2}{6}{10}",
+          "Tam czeka okręt podwodny „Seraph”.{3}{9}{12} W nocy z 29 na 30 kwietnia oficerowie wyjmują zmarłego z rury, zakładają mu kamizelkę ratunkową, odmawiają krótką modlitwę i spuszczają go do wody blisko brzegu.{5}{6}{12}"
+        ]
+      },
+      {
+        "kiedy": "30 kwietnia – 2 maja 1943",
+        "tytul": "Pogrzeb z honorami",
+        "plansza": "europa",
+        "punkty": [
+          "Huelva"
+        ],
+        "tekst": [
+          "Rybak oddaje ciało hiszpańskim władzom.{3}{5}{7}",
+          "Dwaj lekarze robią szybką sekcję w obecności brytyjskiego wicekonsula. Stwierdzają uduszenie, podaje instytucja, która dziś opiekuje się brytyjskimi grobami wojennymi (CWGC).{7}",
+          "„Major Martin” zostaje pochowany w Huelvie z wojskowymi honorami.{3}{5}{7}"
+        ]
+      },
+      {
+        "kiedy": "maj 1943",
+        "tytul": "Cudze listy",
+        "plansza": "europa",
+        "punkty": [
+          "Huelva",
+          "Londyn"
+        ],
+        "tekst": [
+          "Hiszpania jest neutralna tylko z nazwy. Niemiecki wywiad dostaje kopie listów, zanim papiery wrócą do Brytyjczyków.{2}{5}{9} Pośredniczy szpieg Adolf Clauss, podaje All That’s Interesting.{10}",
+          "Hiszpanie wyjmują list tak, żeby nie uszkodzić pieczęci, kopiują go i wkładają z powrotem, piszą Sky History i Mental Floss.{4}{5}",
+          "Londyn gra dalej. Śle do Hiszpanii nerwowe depesze z prośbą o zwrot teczki, piszą Mental Floss i All That’s Interesting.{5}{10}",
+          "Londyn sprawdza oddane koperty i wie, że ktoś je otwierał.{2}{4}{9} Rzęsy już nie ma.{4}{10}"
+        ]
+      },
+      {
+        "kiedy": "maj – czerwiec 1943",
+        "tytul": "Hitler wierzy",
+        "plansza": "europa",
+        "punkty": [
+          "Grecja",
+          "Sardynia"
+        ],
+        "tekst": [
+          "Niemcy ślą posiłki do Grecji i na Sardynię, a nie na Sycylię.{2}{7}{14} Doborowa 1. Dywizja Pancerna jedzie z Francji aż do Salonik, a garnizon Sardynii rośnie dwukrotnie, podaje Sky History.{4}",
+          "Do Grecji trafia też feldmarszałek Erwin Rommel, a kutry torpedowe płyną tam z Sycylii.{4}{5}{7}",
+          "Brytyjczycy czytają ich szyfry i widzą, że podstęp działa.{2}{7}{9} Do Churchilla idzie depesza: Mincemeat połknięty. Cytują ją Mental Floss i All That’s Interesting.{5}{10}"
+        ]
+      },
+      {
+        "kiedy": "czerwiec 1943",
+        "tytul": "Prawda na pierwszej stronie",
+        "plansza": "europa",
+        "punkty": [
+          "Sycylia",
+          "Grecja"
+        ],
+        "tekst": [
+          "14 czerwca brytyjska gazeta wojskowa „Crusader” poświęca całą pierwszą stronę Sycylii. Niemcy i Włosi zaczynają wątpić, że alianci naprawdę tam wylądują, pisze Naziębło.{16}",
+          "W nocy z 4 na 5 lipca brytyjscy komandosi atakują dla zmyłki Kretę, podaje ta sama książka.{16}",
+          "Jest jeszcze jeden pomysł: radio BBC ma skłamać podczas desantu, że Włochy proszą o pokój. W ostatniej chwili zakazuje tego Churchill. Boi się, że nikt więcej nie uwierzy BBC, pisze Naziębło.{16}"
+        ]
+      },
+      {
+        "kiedy": "lipiec – sierpień 1943",
+        "tytul": "Lądowanie",
+        "plansza": "europa",
+        "punkty": [
+          "Sycylia"
+        ],
+        "tekst": [
+          "W nocy z 9 na 10 lipca alianci lądują na Sycylii.{4}{5}{7} Hitler początkowo uważa to za podstęp, pisze All That’s Interesting.{10} Jeszcze cztery godziny po desancie 21 samolotów odlatuje z Sycylii na pomoc Sardynii, podaje CWGC.{7}",
+          "Zdobywają wyspę szybciej, niż zakładali, i z mniejszymi stratami.{4}{7}{13} Niemcy zdążyli jednak wywieźć na kontynent około 40 tysięcy żołnierzy, zaznacza Naziębło.{16}"
+        ]
+      }
+    ]
+  },
+  "ludzie": {
+    "tytul": "Ludzie",
+    "wstep": "Jeden z nich nigdy się nie dowiedział, że brał w tym udział.",
+    "osoby": [
+      {
+        "imie": "Glyndwr Michael",
+        "kto": "człowiek, którego ciałem się posłużono",
+        "tekst": "Urodził się w Aberbargoed w górniczej Walii. Stracił ojca, a w 1940 roku matkę, i trafił do Londynu bez domu.{2}{7}{14} Pracował dorywczo jako ogrodnik i robotnik. Gdy miał pieniądze, wysyłał je siostrze, podaje „The Telegraph”.{2}"
+      },
+      {
+        "imie": "Ewen Montagu",
+        "kto": "oficer wywiadu marynarki",
+        "tekst": "Po wojnie opisał operację w książce „Człowiek, którego nie było”. Nazwiska zmarłego nie zdradził.{2}{7}{13} Mówił o nim pogardliwie, że to nicpoń, który zrobił w życiu jedną pożyteczną rzecz, już po śmierci, przypomina „The Telegraph”.{2}"
+      },
+      {
+        "imie": "Charles Cholmondeley",
+        "kto": "oficer lotnictwa, pracował w MI5",
+        "tekst": "Razem z Montagu przygotował zwłoki i cały życiorys majora.{3}{4}{5}"
+      },
+      {
+        "imie": "Jean Leslie",
+        "kto": "„narzeczona Pam”",
+        "tekst": "Pracowała w MI5. Jej fotografia z plaży trafiła do portfela nieżyjącego człowieka, którego nigdy nie poznała.{2}{9}{10}"
+      },
+      {
+        "imie": "Bentley Purchase",
+        "kto": "londyński koroner",
+        "tekst": "To on zawiadomił Montagu o ciele. Zgodził się je wydać, jeśli sprawa zostanie w tajemnicy, podaje „The Telegraph” za Montagu.{2}{4}"
+      },
+      {
+        "imie": "Roger Morgan",
+        "kto": "historyk amator",
+        "tekst": "W 1996 roku znalazł w archiwum nazwisko Glyndwra Michaela.{2}{3}{5}"
+      }
+    ]
+  },
+  "dokument": {
+    "tytul": "List, który miał wpaść w niepowołane ręce",
+    "opis": "Fragment listu generała Nye’a do generała Alexandra, w tłumaczeniu na potrzeby teczki. „Boche” to pogardliwe określenie Niemców, a wymienione dywizje rzekomo szykowały się do desantu w Grecji.{4}",
+    "fragmenty": [
+      "Mamy świeże wiadomości, że Boche wzmacniają i umacniają obronę w Grecji i na Krecie, a szef Sztabu Imperialnego uznał, że nasze siły przeznaczone do ataku są za małe.",
+      "Szefowie sztabów zgodzili się wzmocnić 5. Dywizję jedną grupą brygadową do ataku na plażę na południe od przylądka Araksos, a podobne wzmocnienie ma dostać 56. Dywizja pod Kalamatą."
+    ]
+  },
+  "ocena": {
+    "tytul": "Co wiemy na pewno, a co jest sporne",
+    "pewne": [
+      "Ciało „majora Martina” podrzucili Brytyjczycy z okrętu podwodnego.{3}{7}{11}",
+      "Niemcy uznali listy za prawdziwe i przesunęli wojska.{2}{7}{14}"
+    ],
+    "sporne": [
+      {
+        "pytanie": "Czyje ciało leży w Huelvie?",
+        "odpowiedz": "Roger Morgan wskazał Michaela, a władze brytyjskie to uznają.{2}{3}{5} Są jednak badacze, którzy wskazują marynarza z lotniskowca „Dasher”, zatopionego przez wybuch w marcu 1943 roku.{3}{5}{6}"
+      },
+      {
+        "pytanie": "Samobójstwo czy głód?",
+        "odpowiedz": "Nie wiadomo. Mógł zjeść trutkę celowo albo sięgnąć po zatruty chleb, bo był głodny.{2}{4}{5}"
+      },
+      {
+        "pytanie": "Czy rodzina wiedziała?",
+        "odpowiedz": "Montagu twierdził, że bliscy się zgodzili. Późniejsi autorzy piszą, że to nieprawda albo że nic tego nie potwierdza.{1}{2}{6}"
+      },
+      {
+        "pytanie": "Kiedy dokładnie umarł?",
+        "odpowiedz": "Źródła podają różne dni stycznia 1943 roku: 23, 24 albo 28.{1}{6}{7}{14}"
+      },
+      {
+        "pytanie": "Czy to dzięki niemu zdobyto Sycylię?",
+        "odpowiedz": "Mincemeat był częścią większej akcji dezinformacyjnej „Barclay”.{3}{4}{8} Ile zdziałał sam jeden list, a ile cała reszta, trudno rozdzielić."
+      },
+      {
+        "pytanie": "Czy wszyscy dali się oszukać?",
+        "odpowiedz": "Nie. Hitler stawiał na Sardynię i Peloponez, a Mussolini i feldmarszałek Albert Kesselring na Sycylię, pisze Naziębło. Włoska Admiralicja obstawiała Sardynię.{16}"
+      }
+    ]
+  },
+  "dzis": {
+    "tytul": "Dziś",
+    "tekst": [
+      "Na nagrobku w Huelvie przez dziesięciolecia widniał tylko wymyślony major. Pod koniec lat dziewięćdziesiątych dopisano: „Glyndwr Michael służył jako major William Martin”.{3}{5}{14}",
+      "Bliscy Michaela dowiedzieli się o jego losie dopiero z odtajnionych akt. Jeden z potomków rodziny służył w tej samej formacji, do której zaliczono fikcyjnego majora: w piechocie morskiej, podaje „The Telegraph”.{2}",
+      "Kamień na grobie jest prywatnym pomnikiem, a nie standardowym nagrobkiem wojskowym, zaznacza CWGC.{7}",
+      "Historię dwa razy pokazało kino: w 1956 i w 2022 roku.{7}{12}{13}{15}"
+    ]
+  },
+  "mapa": {
+    "adres": "../mapa-historyczna/index.html?rok=1943&widok=37.26,-6.95,5&obiekt=teczka-mincemeat-1943",
+    "tekst": "Pokaż na mapie"
+  },
+  "liczby": {
+    "tytul": "Sycylia w liczbach",
+    "wstep": [
+      "Mincemeat był jednym z kilku podstępów. Razem rozproszyły niemieckie siły: lotnictwo było najsilniejsze wokół Grecji i Krety, z dala od Sycylii, pisze Naziębło.{16}"
+    ],
+    "tabela": {
+      "tytul": "Co podają źródła",
+      "naglowki": [
+        "Kto podaje",
+        "Czego dotyczy",
+        "Liczba"
+      ],
+      "wiersze": [
+        [
+          "Sky History{4} i CWGC{7}",
+          "czas zdobycia wyspy",
+          "38 dni zamiast 90"
+        ],
+        [
+          "Jerzy Naziębło{16}",
+          "straty brytyjskie: zabici, ranni, zaginieni",
+          "12 843"
+        ],
+        [
+          "Jerzy Naziębło{16}",
+          "straty amerykańskie: zabici, ranni, zaginieni",
+          "9968"
+        ],
+        [
+          "CWGC{7}",
+          "niemieccy żołnierze na Sardynii pod koniec czerwca",
+          "10 000"
+        ],
+        [
+          "Sky History{4}",
+          "niemieckie dywizje wysłane do Grecji i na Bałkany",
+          "7 i 10"
+        ]
+      ]
+    }
+  },
+  "zrodla": {
+    "wstep": "Większość opisów opiera się na odtajnionych aktach brytyjskich i książkach Ewena Montagu oraz Bena Macintyre’a. Źródła 4 i 10 liczą się tu jako jedno, bo drugie korzysta z pierwszego. Źródło 16 to książka drukowana, numery stron są w pliku z dowodami.",
+    "lista": [
+      {
+        "opis": "„The true story of Operation Mincemeat: How British spies fooled Hitler”, „The New Zealand Herald”.",
+        "link": "https://nzherald.co.nz/entertainment/the-true-story-of-operation-mincemeat-how-british-spies-fooled-hitler/IYTTH5C42DCDB6DOFBBDJPG374",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "P. Sawer, „The true story of the ‘ne’er-do-well tramp’ whose corpse fooled Hitler”, „The Telegraph”, 18 stycznia 2026.",
+        "link": "https://www.yahoo.com/news/articles/true-story-ne-er-well-090000387.html",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Operation Mincemeat”, Andalucia.com. Opis miejsca i grobu.",
+        "link": "https://andalucia.com/history/operation-mincemeat",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Operation Mincemeat”, Sky History. Przytacza list generała Nye’a.",
+        "link": "https://history.co.uk/article/operation-mincemeat",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„The Corpse That Fooled Hitler”, Mental Floss.",
+        "link": "https://www.mentalfloss.com/history/world-war-ii/corpse-fooled-hitler",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "P. Speth, „The Man Who Never Was – Was He the Man the British Say He Was?”, American Academy of Forensic Sciences, 2021.",
+        "link": "https://www.aafs.org/sites/default/files/media/documents/AAFS-2021-LW4.pdf",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„The True Story of Operation Mincemeat”, Commonwealth War Graves Commission, czyli instytucja, która opiekuje się grobem.",
+        "link": "https://www.cwgc.org/our-work/blog/the-man-who-never-was/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "T. Downing, „The corpse that fooled Hitler”, The Past.",
+        "link": "https://the-past.com/?p=55205",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Operation Mincemeat”, Cradle of Aviation Museum.",
+        "link": "https://www.cradleofaviation.org/history/history/historical_events/operation-mincemeat.html",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Operation Mincemeat”, All That’s Interesting.",
+        "link": "https://allthatsinteresting.com/operation-mincemeat",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "H. Bennett, „What was Operation Mincemeat?”, University of Plymouth.",
+        "link": "https://www.plymouth.ac.uk/discover/what-was-operation-mincemeat",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„HMS Seraph’s Special Operations”, National Museum of the Royal Navy.",
+        "link": "https://www.nmrn.org.uk/node/2719",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„The real man behind the fake body used in ‘Operation Mincemeat’”, We Are The Mighty.",
+        "link": "https://www.wearethemighty.com/articles/the-real-man-behind-the-fake-body-used-in-operation-mincemeat/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "B. F. Roberts, „Michael, Glyndwr”, Dictionary of Welsh Biography, 2013.",
+        "link": "https://biography.wales/article/s8-MICH-GLY-1909",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Historian claims to have finally identified wartime ‘Man Who Never Was’”, History News Network, 2010.",
+        "link": "https://www.historynewsnetwork.org/article/121815",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "J. Naziębło, „Sycylia 1943”, seria „Historyczne Bitwy”, Bellona, 1995. Książka drukowana, bez wersji w sieci.",
+        "link": "",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "Zdjęcie Ch. Cholmondeleya i E. Montagu, autor: St. John Horsfall, 1943. Wikimedia Commons, domena publiczna.",
+        "link": "https://commons.wikimedia.org/wiki/File:Charles_Cholmondeley_and_Ewen_Montagu.jpg",
+        "jezyk": ""
+      },
+      {
+        "opis": "Zdjęcie „Pam”, The National Archives, WO 106/5921. Wikimedia Commons, domena publiczna.",
+        "link": "https://commons.wikimedia.org/wiki/File:UK_National_Archives_-_WO_1065921.jpg",
+        "jezyk": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,2343 @@
+{
+ "tytul": "Front zachodni w 1917 roku",
+ "mapa": "mapa-historyczna",
+ "seria": "i-wojna-swiatowa",
+ "rozdzialSerii": 7,
+ "rok": 1917,
+ "tlo": 1917,
+ "muzyka": "natarcie",
+ "czasAuto": true,
+ "rytm": true,
+ "dzwiekSymboli": true,
+ "kalendarz": true,
+ "os": true,
+ "dzienWojny": "28 lipca 1914",
+ "autor": "Terra Historica",
+ "front": "i-wojna-zachod",
+ "zrodla": [
+  "Opisy wydarzeń | Źródła są pod opisem każdego punktu i każdej strzałki."
+ ],
+ "slownik": [
+  "iperyt, iperytu | gaz parzący, zwany też musztardowym",
+  "kontratak, kontrataku, kontratakiem | uderzenie obrońcy na nacierającego przeciwnika"
+ ],
+ "wlasne": [
+  {
+   "id": "iw127-1-1",
+   "typ": "ruch",
+   "nr": "127.1.1",
+   "nazwa": "Niemcy → Linia Hindenburga (operacja Alberich)",
+   "data": "9 lutego - 5 kwietnia 1917 r.",
+   "pkt": [
+    [
+     50.104,
+     2.85
+    ],
+    [
+     49.926,
+     2.926
+    ],
+    [
+     49.76,
+     2.912
+    ],
+    [
+     49.753,
+     3.07
+    ],
+    [
+     49.849,
+     3.288
+    ]
+   ],
+   "kolor": "#ffd600",
+   "rodzajRuchu": "odwrot",
+   "grubosc": 5,
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Od 9 lutego do pierwszych dni kwietnia 1917 r. armie niemieckie wycofały się z łuku frontu między Arras a Soissons na przygotowaną Linię Hindenburga, zwaną przez Niemców Siegfriedstellung. Rozkaz podpisał 4 lutego cesarz Wilhelm II, bo wojska wyczerpane nad Sommą nie mogły utrzymać złych pozycji. Operacją „Alberich” kierowała grupa armii bawarskiego następcy tronu Rupprechta, a nadzorował ją gen. Erich Ludendorff. Przez 35 dni wywożono materiał, burzono domy, wysadzano drogi i mosty, wycinano drzewa i niszczono studnie. Około 125 tys. mieszkańców zdolnych do pracy przesiedlono za nową linię, a 10-15 tys. dzieci, matek i starców zostawiono w Noyon, Ham i Nesle. Pod naciskiem brytyjskim nad Ancre część wojsk cofnęła się już 22 lutego i 11 marca, a główny odwrót ruszył 16 marca. 17 marca Australijczycy weszli do Bapaume, a 18 marca brytyjska 48. Dywizja zajęła Péronne. Zniszczone przeprawy na Sommie i drogi spowolniły pościg brytyjski i francuski, a straty obu stron były niewielkie. Front niemiecki skrócił się ze 170 do 125 km, co uwolniło 13 dywizji. Rupprecht sprzeciwiał się takiej skali zniszczeń, a odwrót pozbawił planowaną ofensywę gen. Roberta Nivelle’a części jej celów.",
+   "opisZrodla": "1) [C. Falls, Military Operations. France and Belgium, 1917, t. 1, Macmillan, Londyn 1940, s. 113-116, 126-129](https://archive.org/details/in.ernet.dli.2015.210683); 2) [Sir Douglas Haig’s Despatches, red. J. H. Boraston, Dent, Londyn 1919, s. 72-77](https://archive.org/details/sirdouglashaigsd00haiguoft); 3) [E. Ludendorff, My War Memories 1914-1918, t. 2, Hutchinson, Londyn 1919, s. 404-407](https://archive.org/details/in.ernet.dli.2015.45378); 4) [M. Wichmann, Siegfriedstellung, LeMO, Deutsches Historisches Museum, 2000](https://www.dhm.de/lemo/kapitel/erster-weltkrieg/kriegsverlauf/siegfriedstellung.html)",
+   "opisUwagi": "Falls pisze o 100-150 tys. przesiedlonych, a Deutsches Historisches Museum o około 125 tys."
+  },
+  {
+   "id": "iw127-1-2",
+   "typ": "znacznik",
+   "nr": "127.1.2",
+   "nazwa": "Bitwa pod Arras",
+   "data": "9 kwietnia - 16 maja 1917 r.",
+   "lat": 50.293,
+   "lng": 2.7819,
+   "symbol": "ofensywa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania",
+    "Niemcy"
+   ],
+   "opis": "Od 9 kwietnia do 16 maja 1917 r. wojska brytyjskie nacierały pod Arras, aby odciągnąć niemieckie odwody przed francuską ofensywą nad Aisne. Uderzenie uzgodniono w planie gen. Roberta Nivelle’a, a naczelny dowódca brytyjski marsz. Douglas Haig przydzielił do niego trzy armie. Główne zadanie dostała 3. Armia gen. Edmunda Allenby’ego, którą od północy osłaniała 1. Armia gen. Henry’ego Horne’a. Broniła się niemiecka 6. Armia gen. Ludwiga von Falkenhausena, której dywizje odwodowe stały zbyt daleko od frontu. Pierwszego dnia 3. Armia wzięła 5600 jeńców i 36 dział. Do 11 kwietnia 3. i 1. Armia straciły razem około 13 tys. żołnierzy, ponad cztery razy mniej niż pierwszego dnia nad Sommą. Kawaleria nie zdołała wyjść na otwarte pole, a natarcia z 23 kwietnia i 3 maja dały niewielkie zdobycze. Od maja walki podtrzymywano głównie po to, żeby wiązać przeciwnika i ukryć przygotowania we Flandrii. Trzy armie brytyjskie zgłosiły w kwietniu i maju 158 660 strat, w tym w samej bitwie nieco poniżej 150 tys., a niemiecka 6. Armia 79 418. Front przesunął się o kilka kilometrów, a śledztwo niemieckiego naczelnego dowództwa wykazało, że odwody i artylerię 6. Armii użyto za późno.",
+   "opisZrodla": "1) [C. Falls, Military Operations. France and Belgium, 1917, t. 1, Macmillan, Londyn 1940, s. 236-241, 273, 354, 555-556](https://archive.org/details/in.ernet.dli.2015.210683); 2) [Sir Douglas Haig’s Despatches, red. J. H. Boraston, Dent, Londyn 1919, s. 88-102](https://archive.org/details/sirdouglashaigsd00haiguoft); 3) [E. Ludendorff, My War Memories 1914-1918, t. 2, Hutchinson, Londyn 1919, s. 419-422](https://archive.org/details/in.ernet.dli.2015.45378)",
+   "opisUwagi": "Straty niemieckie nie obejmują walk przeciw brytyjskiej 5. Armii pod Bullecourt, więc obu liczb nie można wprost porównać."
+  },
+  {
+   "id": "iw127-1-2a",
+   "typ": "znacznik",
+   "nr": "127.1.2a",
+   "nazwa": "Kanadyjczycy zdobywają grzbiet Vimy",
+   "data": "9-12 kwietnia 1917 r.",
+   "lat": 50.3781,
+   "lng": 2.8125,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Kanada",
+    "Wielka Brytania"
+   ],
+   "opis": "9 kwietnia 1917 r. Korpus Kanadyjski uderzył na grzbiet Vimy na północ od Arras i do 12 kwietnia zajął go w całości. Wzniesienie panowało nad równiną Douai i osłaniało od północy natarcie brytyjskiej 3. Armii. Korpusem dowodził gen. Julian Byng, a cztery kanadyjskie dywizje pierwszy raz atakowały razem, wsparte brytyjską 13. Brygadą. Na wzgórzach stały między innymi niemiecka 79. Dywizja Rezerwowa i oddziały bawarskie. O 5:30 w śniegu i deszczu piechota ruszyła za wałem ognia, który przygotowało ponad 980 dział. Na prawym skrzydle 1. i 2. Dywizja Kanadyjska zajęły wieś Thélus i las Farbus jeszcze pierwszego dnia. Na lewym 4. Dywizja Kanadyjska utknęła pod wzgórzem 145, którego wschodni stok opanowała dopiero 10 kwietnia, a 12 kwietnia zdobyto wzgórze Pimple. Niemcy cofnęli się na równinę, a przeciwnatarcie nie doszło do skutku, bo odwody były za daleko. Kanadyjczycy stracili 10 602 zabitych i rannych, w tym 3598 poległych, a z niemieckiej strony do niewoli trafiło około 4 tys. ludzi. Na wzgórzu 145 stoi dziś pomnik z nazwiskami 11 285 Kanadyjczyków, którzy zginęli we Francji i nie mają znanego grobu.",
+   "opisZrodla": "1) [C. Falls, Military Operations. France and Belgium, 1917, t. 1, Macmillan, Londyn 1940, s. 302-304, 339-356](https://archive.org/details/in.ernet.dli.2015.210683); 2) [Canada in the Great World War, t. 4: The Turn of the Tide, United Publishers of Canada, Toronto 1920, s. 139-163](https://archive.org/details/canadaingreatwor04toro); 3) [R. Foot, Battle of Vimy Ridge, The Canadian Encyclopedia, 2006 (akt. 2023)](https://thecanadianencyclopedia.ca/en/article/vimy-ridge); 4) [Sir Douglas Haig’s Despatches, red. J. H. Boraston, Dent, Londyn 1919, s. 89-94](https://archive.org/details/sirdouglashaigsd00haiguoft)",
+   "opisUwagi": "Brytyjska historia oficjalna podaje dla korpusu 11 297 strat od 7 do 14 kwietnia, a encyklopedia kanadyjska 10 602 w dniach 9-12 kwietnia."
+  },
+  {
+   "id": "iw127-1-2b",
+   "typ": "znacznik",
+   "nr": "127.1.2b",
+   "nazwa": "Walki o Monchy-le-Preux",
+   "data": "10-11 kwietnia 1917 r.",
+   "lat": 50.2669,
+   "lng": 2.8928,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania",
+    "Niemcy"
+   ],
+   "opis": "10 i 11 kwietnia 1917 r. wojska brytyjskie walczyły o Monchy-le-Preux, wieś na wzgórzu nad drogą z Arras do Cambrai. Miejscowość górowała nad okolicą po obu stronach Scarpe i zamykała dalszy marsz 3. Armii na wschód. Dowódca tej armii gen. Edmund Allenby uznał przeciwnika za pobitego i kazał ścigać go z podjęciem ryzyka. 10 kwietnia piechota doszła tylko do zabudowań na północny zachód od wsi i zatrzymał ją ogień. 11 kwietnia o 5 rano uderzyła 37. Dywizja gen. Williamsa, przy czym samą wieś atakowała 111. Brygada. Rozkaz odroczenia natarcia nie dotarł do czołgów, z których do walki ruszyły cztery z sześciu, więc ataku nie skoordynowano. Do 9 rano Monchy zajęto, a na pomoc wyczerpanej piechocie wjechały szwadrony 10. Pułku Huzarów i Essex Yeomanry z 3. Dywizji Kawalerii. Próba wyjazdu poza wieś załamała się w ogniu karabinów maszynowych, a ostrzał zabił wiele koni. W walce zginął dowódca 8. Brygady Kawalerii gen. Charles Bulkeley-Johnson, a obroną kierował ppłk Francis Whitmore. Brytyjczycy odparli tego dnia kontrataki i utrzymali wieś, lecz pościgu nie rozwinęli.",
+   "opisZrodla": "1) [C. Falls, Military Operations. France and Belgium, 1917, t. 1, Macmillan, Londyn 1940, s. 258-266](https://archive.org/details/in.ernet.dli.2015.210683); 2) [Sir Douglas Haig’s Despatches, red. J. H. Boraston, Dent, Londyn 1919, s. 92](https://archive.org/details/sirdouglashaigsd00haiguoft); 3) [A. Conan Doyle, The British Campaign in France and Flanders 1917, Hodder and Stoughton, Londyn 1919, s. 44-48](https://archive.org/details/dli.ernet.523368); 4) [J. F. C. Fuller, Tanks in the Great War 1914-1918, John Murray, Londyn 1920, s. 85](https://archive.org/details/tanksingreatwar00john)"
+  },
+  {
+   "id": "iw127-1-2c",
+   "typ": "znacznik",
+   "nr": "127.1.2c",
+   "nazwa": "Australijczycy pod Bullecourt",
+   "data": "11 kwietnia - 17 maja 1917 r.",
+   "lat": 50.1921,
+   "lng": 2.927,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Australia",
+    "Wielka Brytania",
+    "Niemcy"
+   ],
+   "opis": "Od 11 kwietnia do 17 maja 1917 r. wojska australijskie i brytyjskie 5. Armii gen. Huberta Gougha w dwóch bitwach atakowały Linię Hindenburga pod wsią Bullecourt. Miał to być cios na skrzydle ofensywy pod Arras, choć część ciężkiej artylerii tej armii zabrano już na północ. 11 kwietnia o 4:30 australijska 4. Dywizja ruszyła za kilkunastoma czołgami, bez wału ogniowego, mimo zastrzeżeń dowódcy I Korpusu ANZAC gen. Williama Birdwooda. Czołgi zawiodły, a piechota wdarła się do dwóch linii okopów i przed południem musiała je opuścić. 4. Brygada Australijska straciła 2258 z około 3 tys. ludzi, a Niemcy podali, że wzięli 1164 jeńców przy 750 stratach własnych. 3 maja natarcie ponowiono, a australijska 6. Brygada utrzymała wyłom na wschód od wsi. Przez dwa tygodnie Niemcy przeprowadzili przeciw niej siedem dużych kontrataków. 17 maja londyńskie bataliony 58. Dywizji zajęły resztę ruin, które przeciwnik właśnie opuszczał. W obu bitwach cztery dywizje australijskie straciły około 10 tys. żołnierzy, w tym 7 tys. w drugiej. Porażka z kwietnia osłabiła zaufanie Australijczyków do czołgów i do dowództwa 5. Armii.",
+   "opisZrodla": "1) [C. Falls, Military Operations. France and Belgium, 1917, t. 1, Macmillan, Londyn 1940, s. 356-369, 455-481](https://archive.org/details/in.ernet.dli.2015.210683); 2) [C. E. W. Bean, Official History of Australia in the War of 1914-1918, t. 4: The Australian Imperial Force in France, 1917, rozdz. 9, Angus and Robertson, Sydney 1941-1942, s. 285-354](https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1069499/document/5518996.PDF); 3) [C. E. W. Bean, Official History of Australia in the War of 1914-1918, t. 4: The Australian Imperial Force in France, 1917, rozdz. 13, Angus and Robertson, Sydney 1941-1942, s. 516-545](https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1069503/document/5519000.PDF); 4) [Sir Douglas Haig’s Despatches, red. J. H. Boraston, Dent, Londyn 1919, s. 93, 99-102](https://archive.org/details/sirdouglashaigsd00haiguoft)"
+  },
+  {
+   "id": "iw127-1-3",
+   "typ": "znacznik",
+   "nr": "127.1.3",
+   "nazwa": "Ofensywa Nivelle’a na Chemin des Dames",
+   "data": "16 kwietnia - 9 maja 1917 r.",
+   "lat": 49.4492,
+   "lng": 3.6803,
+   "symbol": "ofensywa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Francja",
+    "Niemcy"
+   ],
+   "opis": "Od 16 kwietnia do 9 maja 1917 r. armia francuska prowadziła nad Aisne i na grzbiecie Chemin des Dames ofensywę, która miała przełamać front niemiecki. Naczelny dowódca gen. Robert Nivelle zapowiadał szybki sukces, mimo wątpliwości ministra wojny Paula Painlevégo. Nacierały 5. Armia gen. Oliviera Mazela i 6. Armia gen. Charles’a Mangina z grupy gen. Alfreda Michelera. Obroną kierowała grupa armii niemieckiego następcy tronu Wilhelma, która poznała plany z przejętych dokumentów. 16 kwietnia o 6 rano piechota wyszła w deszczu i mgle na nieuciszone karabiny maszynowe i na większości odcinków ugrzęzła na pierwszej pozycji. 17 kwietnia Niemcy opuścili jednak występ pod Condé nad Aisne, a Francuzi posunęli się tam o ponad 6 km. 4 i 5 maja zajęto płaskowyż Californie nad Craonne i część Linii Hindenburga pod Laffaux. Do 10 maja Francuzi wzięli około 28,5 tys. jeńców i 187 dział, ale frontu nie przerwali. Do 25 kwietnia stracili według danych dowództwa 96 125 ludzi, w tym 15 589 zabitych, a straty niemieckie za ten czas szacowano na 83 tys. Zawód po porażce kosztował stanowiska Mangina, Mazela i Nivelle’a i przyczynił się do buntów w armii.",
+   "opisZrodla": "1) [C. Falls, Military Operations. France and Belgium, 1917, t. 1, Macmillan, Londyn 1940, s. 494-502](https://archive.org/details/in.ernet.dli.2015.210683); 2) [E. Ludendorff, My War Memories 1914-1918, t. 2, Hutchinson, Londyn 1919, s. 421-426](https://archive.org/details/in.ernet.dli.2015.45378); 3) [W. S. Churchill, The World Crisis 1916-1918, cz. 1, Thornton Butterworth, Londyn 1927, s. 270-285](https://archive.org/details/in.ernet.dli.2015.81663); 4) [D. Rolland, Nivelle, Robert Georges, 1914-1918-online, Freie Universität Berlin, 2015](https://encyclopedia.1914-1918-online.net/article/nivelle-robert-georges/); 5) [C. Marty, F. Pappola, La bataille du Chemin des Dames. Histoire et mémoires, Académie de Toulouse, 2017, s. 2-3](https://cache.media.education.gouv.fr/file/entre_les_lignes_11_et_12/83/3/Entre_les_lignes_12_(2).compressed_764833.pdf)",
+   "opisUwagi": "Liczba 96 125 to dane podane przez samego Nivelle’a, a inne opracowania mówią o około 100 tys. strat w dwa tygodnie. Straty niemieckie oszacował brytyjski historyk C. Falls."
+  },
+  {
+   "id": "iw127-1-3b",
+   "typ": "znacznik",
+   "nr": "127.1.3b",
+   "nazwa": "Pierwsze francuskie czołgi pod Berry-au-Bac",
+   "data": "16 kwietnia 1917 r.",
+   "lat": 49.4076,
+   "lng": 3.8947,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Francja"
+   ],
+   "opis": "16 kwietnia 1917 r. armia francuska pierwszy raz użyła w walce czołgów, na równinie między Berry-au-Bac a Juvincourt nad Aisne. Maszyny miały wejść do bitwy po kilku godzinach i pomóc piechocie w zdobyciu trzeciej pozycji niemieckiej. Było to 128 czołgów Schneider z formacji zwanej Artillerie Spéciale, którą tworzył gen. Jean-Baptiste Estienne. Większą grupę prowadził mjr Louis Bossut, a mniejszą mjr Chaubès. Kolumny wypatrzyli niemieccy lotnicy i obserwatorzy z grzbietu pod Craonne, a artyleria ostrzeliwała je bez przerwy. Grupa Chaubèsa stanęła rano przy pierwszym rowie i do wieczora pozostawała pod ogniem. Czołgi Bossuta minęły drugą pozycję i kilka godzin działały przed własną piechotą, ale ta nie zdołała pójść za nimi, a dowódca zginął w swojej maszynie. Artyleria trafiła 52 czołgi, z których 35 spłonęło, a 21 unieruchomiły awarie i teren. Z 720 ludzi załóg 180 zginęło, zostało rannych lub zaginęło. Estienne zażądał po bitwie krótszego wystawiania maszyn na ostrzał i 2 tys. czołgów lekkich, a pomnik załóg stoi od 1922 r. przy skrzyżowaniu pod Berry-au-Bac.",
+   "opisZrodla": "1) [Mémorial des chars d’assaut, Chemins de mémoire, Ministère des Armées](https://www.cheminsdememoire.gouv.fr/fr/node/6713); 2) [M. Pesqueur, Berry-au-Bac, Chemins de mémoire, Ministère des Armées, s. 19-20](https://www.cheminsdememoire.gouv.fr/sites/default/files/2019-06/Berry-au-Bac.pdf); 3) [T. Prins, Tanks at the Chemin des Dames 1917, 2003, s. 1-6](https://mcoecbamcoepwprd01.blob.core.usgovcloudapi.net/library/ABOLC_BA_2018/Research_Modules_C/Malmaison/Tanks_at_the_Chemin_des_Dames_1917.pdf); 4) [C. Falls, Military Operations. France and Belgium, 1917, t. 1, Macmillan, Londyn 1940, s. 494-496](https://archive.org/details/in.ernet.dli.2015.210683)",
+   "opisUwagi": "Źródła podają od 128 do 130 czołgów, a T. Prins liczy 32 spalone maszyny zamiast 35."
+  },
+  {
+   "id": "iw127-1-3a",
+   "typ": "znacznik",
+   "nr": "127.1.3a",
+   "nazwa": "Brygady rosyjskie pod Courcy",
+   "data": "16-18 kwietnia 1917 r.",
+   "lat": 49.3247,
+   "lng": 4.0084,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Rosja",
+    "Francja"
+   ],
+   "opis": "16 kwietnia 1917 r. (3 kwietnia według kalendarza juliańskiego) rosyjska 1. Brygada uderzyła na wieś Courcy na północny zachód od Reims, w ramach ofensywy gen. Roberta Nivelle’a. Rosja wysłała do Francji dwie brygady w 1916 r., a wiosną 1917 r. przydzielono je do francuskiej 5. Armii. 1. Brygadą, werbowaną głównie w robotniczych dzielnicach Moskwy, dowodził gen. Nikołaj Łochwicki. 3. Brygada, złożona w większości z chłopów, stała początkowo w odwodzie. Courcy było silnie umocnione, a obrońcy ustawili karabiny maszynowe w piwnicach domów. Do wieczora 16 kwietnia 1. Brygada zajęła wieś, a komunikat francuski mówił o 750 jeńcach. 17 i 18 kwietnia odparła niemieckie kontrataki, a 18 kwietnia zdobyła umocnienie na wschód od Courcy. 3. Brygada weszła do walki 17 kwietnia, a 19 kwietnia wdarła się do trzeciej linii okopów, którą utraciła po kontrataku. Obie brygady straciły prawie 6 tys. zabitych i rannych, a w 1. Pułku ubyła niemal połowa stanu. Ciężkie straty i wieści o rewolucji w Rosji osłabiły dyscyplinę, a część tych żołnierzy zbuntowała się latem w obozie La Courtine.",
+   "opisZrodla": "1) [J. H. Cockfield, Sold for Shells, „MHQ”/HistoryNet, 1999 (online 2018)](https://historynet.com/sold-for-shells/); 2) [R. Adam, 1917: The Revolt of the Russian Soldiers in France, „Revolutionary History” t. 8, nr 2](https://www.marxists.org/history/etol/revhist/backiss/vol8/no2/adam.html); 3) [Western Attack, „Taranaki Daily News”, 24 kwietnia 1917, s. 5 (komunikat francuski), Papers Past](https://dynamic-rsnz.natlib.govt.nz/newspapers/TDN19170424.2.22.14); 4) [„Bulletin des Armées de la République”, Imprimerie des Journaux officiels, Paryż, 25 kwietnia 1917, s. 2](https://argonnaute.parisnanterre.fr/media/c9417ae4-5713-4efe-813c-0e4f09158aa8.pdf); 5) [C. Falls, Military Operations. France and Belgium, 1917, t. 1, Macmillan, Londyn 1940, s. 494-499](https://archive.org/details/in.ernet.dli.2015.210683)",
+   "opisUwagi": "Nie znaleziono źródła niemieckiego do tego epizodu, więc liczba 750 jeńców pochodzi tylko od Francuzów."
+  },
+  {
+   "id": "iw127-1-3c",
+   "typ": "znacznik",
+   "nr": "127.1.3c",
+   "nazwa": "Bitwa o wzgórza Szampanii",
+   "data": "17 kwietnia - 20 maja 1917 r.",
+   "lat": 49.2789,
+   "lng": 4.3181,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Francja",
+    "Niemcy"
+   ],
+   "opis": "Od 17 kwietnia do 20 maja 1917 r. francuska 4. Armia walczyła na wschód od Reims o pasmo wzgórz między Prunay a Aubérive, zwane masywem Moronvilliers. Natarcie rozpoczęło się dzień po uderzeniu nad Aisne i miało rozszerzyć ofensywę Nivelle’a. Armią dowodził gen. François Anthoine, podlegający gen. Philippe’owi Pétainowi, a w pierwszej linii szły korpusy VIII i XVII. Niemcy ukryli część załogi w tunelach pod Mont Cornillet i Mont Perthois, skąd wyprowadzali nagłe kontrataki. 17 kwietnia o 4:45, wśród deszczu i śniegu, Dywizja Marokańska wzięła Mont Sans Nom, a 34. Dywizja weszła na Mont Cornillet i Mont Blond. 18 kwietnia 45. Dywizja zdobyła Mont Haut, a 19 kwietnia Niemcy opuścili Aubérive. Tego dnia trzy dywizje niemieckie bez powodzenia próbowały odzyskać wzgórza, których utratę gen. Erich Ludendorff nazwał ciężkim ciosem. Szczyty Casque i Téton przechodziły z rąk do rąk. Do 20 kwietnia 4. Armia wzięła 3550 jeńców i 27 dział, a 20 maja po trafieniu ciężkim pociskiem w szyb tunelu padł cały Mont Cornillet. Francuzi zyskali punkty obserwacyjne na północ od wzgórz, ale także tutaj nie przełamali frontu.",
+   "opisZrodla": "1) [La bataille des Monts, dossier „Champagne 1917”, Sites et monuments 14-18](https://sites1418.sam2g.fr/labase/dosmonum_frontChampagne%201917.pdf); 2) [C. Falls, Military Operations. France and Belgium, 1917, t. 1, Macmillan, Londyn 1940, s. 498-501](https://archive.org/details/in.ernet.dli.2015.210683); 3) [Rheims and the Battles for its Possession, Michelin, Clermont-Ferrand 1919, s. 12, 15](https://archive.org/details/rheimsbattlesfor00cleruoft); 4) [E. Ludendorff, My War Memories 1914-1918, t. 2, Hutchinson, Londyn 1919, s. 424-425](https://archive.org/details/in.ernet.dli.2015.45378); 5) [A Lucky Shot, „Manawatu Times”, 15 września 1917, s. 3, Papers Past, s. 3](https://paperspast.natlib.govt.nz/newspapers/MT19170915.2.11)",
+   "opisUwagi": "Źródła nie podają osobnych strat dla tej bitwy."
+  },
+  {
+   "id": "iw127-1-4",
+   "typ": "znacznik",
+   "nr": "127.1.4",
+   "nazwa": "Bunty w armii francuskiej",
+   "data": "29 kwietnia - czerwiec 1917 r.",
+   "lat": 49.3817,
+   "lng": 3.3236,
+   "symbol": "tlum",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Francja"
+   ],
+   "opis": "Od 29 kwietnia do końca czerwca 1917 r. w dziesiątkach francuskich dywizji żołnierze zbiorowo odmawiali powrotu do okopów, głównie między Soissons a Aubérive. Pierwszy poważny przypadek zdarzył się w batalionie, który nacierał na wzgórza Szampanii, a szczyt przypadł na dni od 25 maja do 10 czerwca. Przyczyną był zawód po ofensywie Nivelle’a, ogromne straty, zła opieka nad rannymi i wstrzymanie urlopów. Żołnierze domagali się urlopów, odpoczynku i końca wojny, a najczęstszym hasłem było „Precz z wojną!”. Śpiewano pieśni rewolucyjne i zatrzymywano pociągi, wybijano szyby i wywieszano czerwone flagi, lecz napaści na oficerów były rzadkie. Brytyjska historia oficjalna wymienia 119 przypadków w 54 dywizjach, a nowsze badania mówią o 59-88 tys. uczestników w 68 dywizjach. Gen. Philippe Pétain, od 15 maja naczelny dowódca, wstrzymał duże natarcia, uporządkował urlopy i poprawił wyżywienie. Jednocześnie działały sądy polowe, które skazały blisko 3 tys. żołnierzy, w tym 554 na śmierć. Stracono około jednej dziesiątej skazanych na śmierć, a większość wyroków zamieniono na ciężkie roboty. Do połowy czerwca zaburzenia wygasły, a Niemcy dowiedzieli się o ich skali zbyt późno, żeby to wykorzystać.",
+   "opisZrodla": "1) [Les mutineries, fiche du Service éducatif nr 7, Caverne du Dragon, 2016](https://www.chemindesdames.fr/sites/default/files/2017-03/Questionnaire-Complementaire-Mutineries.pdf); 2) [O. Cosson, Pétain, Philippe, 1914-1918-online, Freie Universität Berlin, 2019](https://encyclopedia.1914-1918-online.net/article/petain-philippe/); 3) [G. Manceron, A. Loez, Les mutineries de 1917, „Hommes & Libertés” nr 168, 2014, s. 55-56](https://www.ldh-france.org/wp-content/uploads/2015/04/HL168-Histoire-3.-Les-mutineries-de-1917.pdf); 4) [C. Falls, Military Operations. France and Belgium, 1917, t. 1, Macmillan, Londyn 1940, s. 502-505](https://archive.org/details/in.ernet.dli.2015.210683); 5) [J. de Pierrefeu, French Headquarters 1915-1918, Geoffrey Bles, Londyn 1924, s. 165-180](https://archive.org/details/frenchheadquarte00pieruoft); 6) [E. Ludendorff, My War Memories 1914-1918, t. 2, Hutchinson, Londyn 1919, s. 426](https://archive.org/details/in.ernet.dli.2015.45378)",
+   "opisUwagi": "Badacz Guy Pédroncini liczył 27 egzekucji za same bunty, a historia brytyjska podaje 55 rozstrzelanych, także za inne czyny."
+  },
+  {
+   "id": "iw127-1-5",
+   "typ": "znacznik",
+   "nr": "127.1.5",
+   "nazwa": "Gen. Pétain naczelnym dowódcą armii francuskiej",
+   "data": "15 maja 1917 r.",
+   "lat": 49.4179,
+   "lng": 2.8261,
+   "symbol": "rozkaz",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Francja"
+   ],
+   "opis": "15 maja 1917 r. rząd francuski odwołał gen. Roberta Nivelle’a i mianował gen. Philippe’a Pétaina naczelnym dowódcą armii północy i północnego wschodu. Nivelle, wyniesiony do tego stanowiska w grudniu 1916 r., stracił zaufanie po nieudanej ofensywie nad Aisne. O zmianę zabiegał minister wojny Paul Painlevé, a wahającemu się gabinetowi odradzał ją przez pewien czas minister spraw wewnętrznych Louis Malvy. Już 29 kwietnia Pétain objął urząd szefa Sztabu Generalnego z rozszerzonymi uprawnieniami i stał się doradcą wojskowym rządu. Nivelle odmówił dobrowolnej dymisji, więc odwołano go dekretem. Szefem Sztabu Generalnego po Pétainie został gen. Ferdinand Foch. Stanowiska stracili też dowódcy armii: gen. Charles Mangin 2 maja, a gen. Olivier Mazel 23 maja. 19 maja Pétain wydał pierwszą dyrektywę, która zastąpiła próby przełamania atakami o ograniczonym celu z silną artylerią. W pierwszych tygodniach musiał opanować bunty w ponad połowie dywizji piechoty, a do natarć wrócił latem pod Verdun i jesienią pod Malmaison. Dowodził armią francuską do końca wojny, a 19 listopada 1918 r. w Metzu ogłoszono go marszałkiem Francji.",
+   "opisZrodla": "1) [C. Falls, Military Operations. France and Belgium, 1917, t. 1, Macmillan, Londyn 1940, s. 501-505](https://archive.org/details/in.ernet.dli.2015.210683); 2) [O. Cosson, Pétain, Philippe, 1914-1918-online, Freie Universität Berlin, 2019](https://encyclopedia.1914-1918-online.net/article/petain-philippe/); 3) [D. Rolland, Nivelle, Robert Georges, 1914-1918-online, Freie Universität Berlin, 2015](https://encyclopedia.1914-1918-online.net/article/nivelle-robert-georges/); 4) [J. de Pierrefeu, French Headquarters 1915-1918, Geoffrey Bles, Londyn 1924, s. 158-160](https://archive.org/details/frenchheadquarte00pieruoft); 5) [W. S. Churchill, The World Crisis 1916-1918, cz. 1, Thornton Butterworth, Londyn 1927, s. 282-286](https://archive.org/details/in.ernet.dli.2015.81663); 6) [Les mutineries, fiche du Service éducatif nr 7, Caverne du Dragon, 2016](https://www.chemindesdames.fr/sites/default/files/2017-03/Questionnaire-Complementaire-Mutineries.pdf)"
+  },
+  {
+   "id": "iw127-1-6",
+   "typ": "znacznik",
+   "nr": "127.1.6",
+   "nazwa": "Bitwa pod Messines",
+   "data": "7-14 czerwca 1917 r.",
+   "lat": 50.7658,
+   "lng": 2.8976,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania",
+    "Australia",
+    "Nowa Zelandia"
+   ],
+   "opis": "Od 7 do 14 czerwca 1917 r. brytyjska 2. Armia zdobyła grzbiet Messines-Wytschaete (dziś Mesen i Wijtschate) na południe od Ypres. Niemcy widzieli stamtąd całe brytyjskie pozycje, więc bez zajęcia wzgórz nie można było zacząć ofensywy we Flandrii. Armią dowodził gen. Herbert Plumer, a nacierało dziewięć dywizji: angielskie, dwie irlandzkie, australijska i nowozelandzka. Obrony strzegła niemiecka 4. Armia gen. Friedricha Sixta von Armina. Po długim ostrzale artylerii o 3:10 piechota ruszyła na odcinku około 15 km. O 7 rano Nowozelandczycy zajęli Messines, a do południa 16. i 36. Dywizja, złożone z Irlandczyków z południa i z Ulsteru, opanowały Wytschaete. Po południu do ataku weszła australijska 4. Dywizja, a przed wieczorem osiągnięto ostatni cel, linię Oosttaverne. Kontrataki 8 czerwca odparto, a do 14 czerwca Niemcy opuścili także okopy nad Lys. Brytyjczycy stracili około 26 tys. żołnierzy, z czego ponad połowę II Korpus ANZAC, a wzięli ponad 7 tys. jeńców. Powodzenie dał dokładnie zaplanowany atak o bliskim celu, ale główna ofensywa pod Ypres zaczęła się dopiero po siedmiu tygodniach.",
+   "opisZrodla": "1) [Sir Douglas Haig’s Despatches, red. J. H. Boraston, Dent, Londyn 1919, s. 103-109](https://archive.org/details/sirdouglashaigsd00haiguoft); 2) [C. E. W. Bean, Official History of Australia in the War of 1914-1918, t. 4: The Australian Imperial Force in France, 1917, rozdz. 15, Angus and Robertson, Sydney 1941-1942, s. 589-650](https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1069505/document/5519002.PDF); 3) [C. E. W. Bean, Official History of Australia in the War of 1914-1918, t. 4: The Australian Imperial Force in France, 1917, rozdz. 16, Angus and Robertson, Sydney 1941-1942, s. 677-682](https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1069506/document/5519003.PDF); 4) [H. Stewart, The New Zealand Division 1916-1919, Whitcombe and Tombs, Auckland 1921, s. 179-213](https://archive.org/details/newzealanddivisi0000hste); 5) [A. Conan Doyle, The British Campaign in France and Flanders 1917, Hodder and Stoughton, Londyn 1919, s. 93-115](https://archive.org/details/dli.ernet.523368)",
+   "opisUwagi": "Niemieckie dane dziesięciodniowe za 1-10 czerwca wykazują ponad 7,5 tys. zaginionych, a brytyjski sztab szacował całe straty niemieckie na 39 tys."
+  },
+  {
+   "id": "iw127-1-6a",
+   "typ": "znacznik",
+   "nr": "127.1.6a",
+   "nazwa": "Wybuch wielkich min pod grzbietem Messines",
+   "data": "7 czerwca 1917 r.",
+   "lat": 50.7863,
+   "lng": 2.8837,
+   "symbol": "dynamit",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "7 czerwca 1917 r. o 3:10 Brytyjczycy zdetonowali niemal jednocześnie 19 wielkich ładunków w tunelach pod niemieckimi okopami na grzbiecie Messines we Flandrii. Eksplozje miały zniszczyć pierwszą linię obrony tuż przed szturmem piechoty. Prace podziemne zaczęto w lipcu 1915 r., a pełny plan przyjęto w styczniu 1916 r. na froncie 2. Armii gen. Herberta Plumera. Przygotowano 24 miny, z których cztery leżały poza odcinkiem natarcia, a jedną zniszczył przeciwnik. Wydrążono ponad 7 km chodników, mimo podziemnej wody i kontrakcji niemieckich minerów, a założono w nich ponad 450 ton materiału wybuchowego. Pod wzgórzem 60 walka pod ziemią trwała ponad dziesięć miesięcy, a niemiecki chodnik zbliżał się już do ładunków. Chodnik do miny Spanbroekmolen, przerwany niemieckim wybuchem, odzyskano dopiero dzień przed atakiem. Powstały kratery szerokie nawet na 90 m, a dalej stojący żołnierze doznali silnego wstrząsu, także po stronie australijskiej. Liczby zabitych w samym wybuchu nie ustalono, a historyk Charles Bean uważał, że większość załogi pierwszej linii była poza zasięgiem bezpośredniego zniszczenia. Mimo to opór w przednich okopach był słaby i Brytyjczycy przeszli je w ciągu kilkudziesięciu minut.",
+   "opisZrodla": "1) [Sir Douglas Haig’s Despatches, red. J. H. Boraston, Dent, Londyn 1919, s. 103-106](https://archive.org/details/sirdouglashaigsd00haiguoft); 2) [C. E. W. Bean, Official History of Australia in the War of 1914-1918, t. 4: The Australian Imperial Force in France, 1917, rozdz. 15, Angus and Robertson, Sydney 1941-1942, s. 593-602](https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1069505/document/5519002.PDF); 3) [A. Conan Doyle, The British Campaign in France and Flanders 1917, Hodder and Stoughton, Londyn 1919, s. 95-103](https://archive.org/details/dli.ernet.523368)",
+   "opisUwagi": "Haig podaje średnicę 140 jardów całej strefy zniszczenia przy Spanbroekmolen, a Bean do 300 stóp dla samych kraterów. Źródła, z których tu korzystano, nie potwierdzają huku słyszanego w Londynie."
+  },
+  {
+   "id": "iw127-2-1",
+   "typ": "znacznik",
+   "nr": "127.2.1",
+   "nazwa": "Niemiecki atak pod Nieuwpoort",
+   "data": "10-11 lipca 1917 r.",
+   "lat": 51.1301,
+   "lng": 2.7513,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "10 lipca 1917 r. niemiecki Korpus Marynarki „Flandria” uderzył na brytyjski przyczółek na prawym brzegu Izery pod Nieuwpoort, a walki trwały do następnego dnia. Brytyjczycy przejęli ten odcinek od Francuzów i szykowali tam natarcie wzdłuż wybrzeża. Korpus, którym dowodził adm. Ludwig von Schröder, działał w ramach niemieckiej 4. Armii. Przyczółka o głębokości od 550 do 1100 metrów broniły brytyjskie 1. i 32. Dywizja z XV Korpusu gen. Johna Du Cane’a. Od rana niemiecka artyleria niszczyła okopy, łączność i prawie wszystkie mosty na rzece. Wieczorem piechota morska i oddziały szturmowe otoczyły na wydmach dwa bataliony 1. Dywizji. Dalej na wschód, pod Lombardsijde, nocny kontratak 32. Dywizji odzyskał prawie całą utraconą linię. Niemcy zajęli nadmorską część przyczółka, a gen. Henry Rawlinson odwołał przeciwuderzenie wyznaczone na 11 lipca. Straty brytyjskie wyniosły około 3126 ludzi, w tym ponad 1300 z dwóch odciętych batalionów, z których na drugi brzeg wróciło niespełna 80 żołnierzy. Brytyjczycy nie porzucili od razu planu desantu i natarcia nad morzem, ale operacja nigdy się nie odbyła.",
+   "opisZrodla": "1) [Sir Douglas Haig’s Despatches, red. J. H. Boraston, Dent, Londyn 1919, s. 111](https://archive.org/details/sirdouglashaigsd00haiguoft); 2) [E. Ludendorff, My War Memories 1914-1918, t. 2, Hutchinson, Londyn 1919, s. 428](https://archive.org/details/in.ernet.dli.2015.45378); 3) [R. Dunlop, Operation Hush, including the Battle of the Dunes, The Long, Long Trail (red. C. Baker)](https://www.longlongtrail.co.uk/battles/battles-of-the-western-front-in-france-and-flanders/operation-hush-including-the-battle-of-the-dunes); 4) [Das Marinekorps Flandern, Bundesarchiv](https://www.bundesarchiv.de/themen-entdecken/online-entdecken/themenbeitraege/das-marinekorps-flandern/)",
+   "opisUwagi": "Haig podaje początek szturmu piechoty na 18:30, a R. Dunlop na 20:00. Strat niemieckich otwarte źródła nie podają."
+  },
+  {
+   "id": "iw127-2-2",
+   "typ": "znacznik",
+   "nr": "127.2.2",
+   "nazwa": "Pierwsze użycie iperytu pod Ypres",
+   "data": "12-13 lipca 1917 r.",
+   "lat": 50.8967,
+   "lng": 2.8542,
+   "symbol": "alarm",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "W nocy z 12 na 13 lipca 1917 r. artyleria niemiecka po raz pierwszy ostrzelała pod Ypres pozycje brytyjskie pociskami z iperytem. Brytyjczycy gromadzili tam wojska i działa do wielkiej ofensywy we Flandrii. Niemcy oznaczali te pociski żółtym krzyżem, a żołnierze brytyjscy nazwali środek gazem musztardowym. W ciągu nocy wystrzelono około 50 tys. pocisków. Żołnierze początkowo nie rozpoznali zagrożenia, bo skutki pojawiały się dopiero po kilku godzinach. Iperyt działał także przez skórę, więc maska chroniła tylko częściowo, a skażony teren pozostawał niebezpieczny przez wiele dni. Do czterech brytyjskich szpitali polowych trafiło 2143 zatrutych, z których zmarło 95. Według niemieckich historii pułkowych ogień brytyjskich dział na tym odcinku osłabł nawet na dwa dni. W nocy z 20 na 21 lipca ostrzelano w ten sposób Armentières, gdzie ucierpiało około 6400 ludzi, a w następnych tygodniach także mieszkańcy miasta. S. Jones nie znalazł dowodów, że ostrzał opóźnił brytyjską ofensywę, a służba medyczna Korpusu Kanadyjskiego od razu zaczęła przygotowywać środki ochrony.",
+   "opisZrodla": "1) [S. Jones, Yellow Cross: the advent of Mustard Gas in 1917, 2014 (oprac. referatu dla In Flanders Fields Museum, 2007)](https://simonjoneshistorian.com/2014/02/04/yellow-cross-the-advent-of-mustard-gas-in-1917/); 2) [J. Ouvry, M. De Geest, 100 jaar geleden: mosterdgas, een onmenselijk wapen, VRT NWS, 15 lipca 2017](https://www.vrt.be/vrtnws/nl/2017/07/15/deze_week_100_jaargeledenmosterdgaseenonmenselijkwapen-1-3024214/); 3) [A. Macphail, Official History of the Canadian Forces in the Great War. The Medical Services, F. A. Acland, Ottawa 1925, s. 301-303](https://archive.org/details/medicalservices00macpuoft); 4) [T. I. Faith, Gas Warfare, 1914-1918-online, Freie Universität Berlin, 2016](https://encyclopedia.1914-1918-online.net/article/gas-warfare/)",
+   "opisUwagi": "Daty 12-13 lipca nie podważa wzmianka o użyciu iperytu pod Nieuwpoort 10 lipca: według S. Jonesa użyto tam innego środka, oznaczonego błękitnym krzyżem."
+  },
+  {
+   "id": "iw127-2-3",
+   "typ": "znacznik",
+   "nr": "127.2.3",
+   "nazwa": "Trzecia bitwa pod Ypres (Passchendaele)",
+   "data": "31 lipca - 10 listopada 1917 r.",
+   "lat": 50.8511,
+   "lng": 2.8857,
+   "symbol": "ofensywa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "Od 31 lipca do 10 listopada 1917 r. wojska brytyjskie, wsparte przez Francuzów, prowadziły we Flandrii trzecią bitwę pod Ypres, zwaną także bitwą pod Passchendaele. Marsz. Douglas Haig chciał przełamać front, dojść do wybrzeża belgijskiego i zająć bazy okrętów podwodnych. Natarcie rozpoczęła 5. Armia gen. Huberta Gougha, a pod koniec sierpnia główne zadanie przejęła 2. Armia gen. Herberta Plumera. Broniła się niemiecka 4. Armia gen. Friedricha Sixta von Armina, której szefem sztabu był płk Fritz von Lossberg. Sierpniowe deszcze i zniszczone rowy odwadniające zamieniły pole walki w bagno. We wrześniu Plumer przeszedł do krótkich skoków za silną zaporą ognia, a Ludendorff przyznał, że niemieckie kontrataki przestały działać. Od 9 października deszcz znów zatrzymywał działa i piechotę, lecz ataki trwały do zdobycia grzbietu Passchendaele. Front przesunął się o kilka kilometrów, a wybrzeża nie osiągnięto. Encyklopedia 1914-1918-online podaje 244 897 strat brytyjskich i co najmniej 217 194 niemieckich, a Haig meldował o 24 065 jeńcach. Historycy do dziś spierają się, czy wyczerpanie armii niemieckiej uzasadniało kontynuowanie walk po sierpniu.",
+   "opisZrodla": "1) [Sir Douglas Haig’s Despatches, red. J. H. Boraston, Dent, Londyn 1919, s. 111-134](https://archive.org/details/sirdouglashaigsd00haiguoft); 2) [E. Ludendorff, My War Memories 1914-1918, t. 2, Hutchinson, Londyn 1919, s. 476-492](https://archive.org/details/in.ernet.dli.2015.45378); 3) [S. Jones, Ypres, Battles of, 1914-1918-online, Freie Universität Berlin, 2015](https://encyclopedia.1914-1918-online.net/article/ypres-battles-of/); 4) [Passchendaele, Canadian War Museum](https://www.warmuseum.ca/firstworldwar/history/battles-and-fighting/land-battles/passchendaele/)",
+   "opisUwagi": "Straty brytyjskie podaje się na 245-275 tys., a niemieckie na 217-220 tys.; obie armie liczyły rannych według innych zasad."
+  },
+  {
+   "id": "iw127-2-3a",
+   "typ": "znacznik",
+   "nr": "127.2.3a",
+   "nazwa": "Bitwa o grzbiet Pilckem",
+   "data": "31 lipca - 2 sierpnia 1917 r.",
+   "lat": 50.89,
+   "lng": 2.88,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania",
+    "Francja"
+   ],
+   "opis": "31 lipca 1917 r. wojska brytyjskie i francuskie zaatakowały na północ i wschód od Ypres, a walki o grzbiet Pilckem trwały do 2 sierpnia. Termin przesuwano z 25 lipca, bo artyleria nie zdążyła zwalczyć niemieckich baterii. Główne uderzenie na odcinku 12 km prowadziła brytyjska 5. Armia gen. Huberta Gougha, a z lewej osłaniała ją francuska 1. Armia gen. François Anthoine’a. Naprzeciw stała niemiecka 4. Armia, która trzymała w głębi dywizje przeznaczone do kontrataku. O 3:50 piechota ruszyła za wałem ognia, przy czym pod Boezinge część gwardii brytyjskiej i Francuzi przekroczyli kanał już wcześniej. 38. Dywizja Walijska zajęła Pilckem, 15. Dywizja Szkocka Frezenberg, a francuskie 1. i 51. Dywizja Bixschoote. Na płaskowyżu przy drodze do Menin natarcie utknęło w lasach, a niemiecki kontratak odebrał St. Julien, które Brytyjczycy zajęli ponownie 3 sierpnia. Zdobyto pas głębokości od 2 do 4 km i ponad 6100 jeńców. Francuzi stracili pierwszego dnia około 1300 ludzi, a Ludendorff pisał o bardzo znacznych stratach niemieckich. Po południu zaczęło padać i czterodniowa ulewa uniemożliwiła szybkie wznowienie ataku.",
+   "opisZrodla": "1) [Sir Douglas Haig’s Despatches, red. J. H. Boraston, Dent, Londyn 1919, s. 112-117](https://archive.org/details/sirdouglashaigsd00haiguoft); 2) [E. Ludendorff, My War Memories 1914-1918, t. 2, Hutchinson, Londyn 1919, s. 477-478](https://archive.org/details/in.ernet.dli.2015.45378); 3) [À l’attaque! The French contribution, wystawa cyfrowa, Passchendaele Museum, Zonnebeke](https://digi-expo.passchendaele.be/en/a-lattaque); 4) [Ypres and the Battles of Ypres, Michelin, Clermont-Ferrand 1919, s. 25](https://archive.org/details/ypresbattleofypr0000mich)",
+   "opisUwagi": "Pełnych strat brytyjskich i niemieckich za te trzy dni otwarte źródła nie podają."
+  },
+  {
+   "id": "iw127-2-3b",
+   "typ": "znacznik",
+   "nr": "127.2.3b",
+   "nazwa": "Druga bitwa o Langemarck",
+   "data": "16-18 sierpnia 1917 r.",
+   "lat": 50.9131,
+   "lng": 2.9196,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania",
+    "Francja"
+   ],
+   "opis": "16 sierpnia 1917 r. wojska brytyjskie i francuskie wznowiły natarcie pod Ypres i zajęły Langemarck, a walki lokalne ciągnęły się do 18 sierpnia. Po deszczach z początku miesiąca teren był rozmokły, a chmury utrudniały lotnikom obserwację kontrataków. Atakowała brytyjska 5. Armia gen. Huberta Gougha, a na jej lewym skrzydle francuska 1. Armia gen. François Anthoine’a. Niemiecka 4. Armia opierała obronę na betonowych schronach rozrzuconych między lejami. O 4:45 brytyjskie 20. i 29. Dywizja przeszły potok Steenbeek i do 8:00 opanowały Langemarck. Francuzi zdobyli przyczółek Drie Grachten i zajęli teren między Izerą a kanałem Martjevaart. W środku i na prawym skrzydle, przy drodze do Menin, ogień ze schronów i kontrataki odrzuciły Brytyjczyków prawie na pozycje wyjściowe. Alianci wzięli ponad 2000 jeńców i ponad 20 dział. Od 5 sierpnia do 9 września brytyjskie wojska we Francji i Belgii straciły według australijskiej historii oficjalnej 109 tys. ludzi, a Francuzi 16 sierpnia mieli około 130 zabitych. Haig przekazał potem odcinek przy drodze do Menin 2. Armii gen. Herberta Plumera.",
+   "opisZrodla": "1) [Sir Douglas Haig’s Despatches, red. J. H. Boraston, Dent, Londyn 1919, s. 118-121](https://archive.org/details/sirdouglashaigsd00haiguoft); 2) [E. Ludendorff, My War Memories 1914-1918, t. 2, Hutchinson, Londyn 1919, s. 478](https://archive.org/details/in.ernet.dli.2015.45378); 3) [À l’attaque! The French contribution, wystawa cyfrowa, Passchendaele Museum, Zonnebeke](https://digi-expo.passchendaele.be/en/a-lattaque); 4) [C. E. W. Bean, Official History of Australia in the War of 1914-1918, t. 4: The Australian Imperial Force in France, 1917, rozdz. 17, Angus and Robertson, Sydney 1941-1942, s. 727-728](https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1069507/document/5519004.PDF); 5) [Ypres and the Battles of Ypres, Michelin, Clermont-Ferrand 1919, s. 26](https://archive.org/details/ypresbattleofypr0000mich)",
+   "opisUwagi": "Ludendorff pisze, że Brytyjczycy doszli chwilowo za Poelcappelle, czego raport Haiga nie potwierdza. Michelin podaje błędnie 15 sierpnia."
+  },
+  {
+   "id": "iw127-2-3c",
+   "typ": "znacznik",
+   "nr": "127.2.3c",
+   "nazwa": "Bitwa przy drodze do Menin",
+   "data": "20-25 września 1917 r.",
+   "lat": 50.8481,
+   "lng": 2.96,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania",
+    "Australia"
+   ],
+   "opis": "Od 20 do 25 września 1917 r. brytyjskie 2. i 5. Armia walczyły o płaskowyż po obu stronach drogi z Ypres do Menin. Poprawa pogody na początku września pozwoliła osuszyć grunt i podciągnąć działa. Gen. Herbert Plumer wyznaczył płytkie cele, przeciętnie w odległości około 900 metrów, i zostawił rezerwy na odparcie kontrataków. Broniły się dywizje niemieckiej 4. Armii gen. Friedricha Sixta von Armina, za którymi czekały dywizje kontrataku. 20 września o 5:40 piechota ruszyła za głęboką zaporą ognia na froncie 13 km. Dywizje australijskie, 1. i 2., pierwszy raz walczyły tu obok siebie i weszły do zachodniej części lasu Polygon. W 9. Dywizji Szkockiej nacierała także brygada z Afryki Południowej. Artyleria rozbiła tego dnia jedenaście niemieckich kontrataków, a silne uderzenie z 25 września na północ od drogi zepchnęło Brytyjczyków tylko miejscami. Wzięto 3243 jeńców, straty brytyjskie C. E. W. Bean szacuje na 20-25 tys., w tym 5013 Australijczyków, a niemieckie uważa za zbliżone. Ludendorff uznał, że atak dowiódł przewagi natarcia nad obroną, i zaczął zmieniać taktykę.",
+   "opisZrodla": "1) [Sir Douglas Haig’s Despatches, red. J. H. Boraston, Dent, Londyn 1919, s. 121-124](https://archive.org/details/sirdouglashaigsd00haiguoft); 2) [C. E. W. Bean, Official History of Australia in the War of 1914-1918, t. 4: The Australian Imperial Force in France, 1917, rozdz. 18, Angus and Robertson, Sydney 1941-1942, s. 788-789](https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1069508/document/5519005.PDF); 3) [E. Ludendorff, My War Memories 1914-1918, t. 2, Hutchinson, Londyn 1919, s. 487-488](https://archive.org/details/in.ernet.dli.2015.45378); 4) [Third Battle of Ypres, 31 July to 10 November 1917, Anzac Portal, Department of Veterans’ Affairs](https://anzacportal.dva.gov.au/wars-and-missions/ww1/where-australians-served/western-front/third-battle-of-ypres)"
+  },
+  {
+   "id": "iw127-2-3d",
+   "typ": "znacznik",
+   "nr": "127.2.3d",
+   "nazwa": "Bitwa o las Polygon",
+   "data": "26 września - 3 października 1917 r.",
+   "lat": 50.8562,
+   "lng": 2.9865,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Australia",
+    "Wielka Brytania"
+   ],
+   "opis": "26 września 1917 r. wojska brytyjskie i australijskie zaatakowały las Polygon na wschód od Ypres i broniły zdobytego terenu do 3 października. Dzień wcześniej niemieckie uderzenie na sąsiedni X Korpus omal nie pokrzyżowało przygotowań. Natarcie na odcinku niespełna 10 km prowadziły 2. i 5. Armia według metody gen. Herberta Plumera. Obronę prowadziły dywizje niemieckiej 4. Armii, wspierane kontratakami z głębi. O 5:50 za gęstą zaporą ognia ruszyły australijskie 4. i 5. Dywizja, które zajęły resztę lasu. Australijska 15. Brygada zdobyła przy tym cele wyznaczone sąsiedniej brygadzie brytyjskiej. Brytyjska 3. Dywizja doszła do Zonnebeke. Tego samego dnia odparto co najmniej siedem kontrataków, a następne 30 września oraz 1 i 3 października. Haig meldował o ponad 1600 jeńcach, Australian War Memorial podaje 5770 strat australijskich, a niemieckich danych za tę bitwę otwarte źródła nie zawierają. Ludendorff zapisał, że utratę terenu można było znieść, lecz ubytek sił bojowych ciążył coraz bardziej, a nowa linia stała się podstawą ataku na Broodseinde.",
+   "opisZrodla": "1) [Sir Douglas Haig’s Despatches, red. J. H. Boraston, Dent, Londyn 1919, s. 124-125](https://archive.org/details/sirdouglashaigsd00haiguoft); 2) [Battle of Polygon Wood, Australian War Memorial](https://www.awm.gov.au/collection/E84337); 3) [E. Ludendorff, My War Memories 1914-1918, t. 2, Hutchinson, Londyn 1919, s. 487](https://archive.org/details/in.ernet.dli.2015.45378); 4) [A. G. Butler, Official History of the Australian Army Medical Services 1914-1918, t. 2, rozdz. IX, Australian War Memorial, Canberra 1940, s. 213-217](https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1069514/document/5519011.PDF)",
+   "opisUwagi": "A. G. Butler podaje dla 26-27 września 787 zabitych i 2770 rannych w korpusie australijskim, więc liczba 5770 obejmuje dłuższy okres."
+  },
+  {
+   "id": "iw127-2-3e",
+   "typ": "znacznik",
+   "nr": "127.2.3e",
+   "nazwa": "Bitwa pod Broodseinde",
+   "data": "4 października 1917 r.",
+   "lat": 50.8726,
+   "lng": 3.0089,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania",
+    "Australia",
+    "Nowa Zelandia"
+   ],
+   "opis": "4 października 1917 r. brytyjskie 2. i 5. Armia zdobyły grzbiet Broodseinde na wschód od Ypres. Uderzenie wyprzedziło o dziesięć minut atak, który na tym samym odcinku szykowali Niemcy. W środku frontu szerokiego na 11 km nacierały obok siebie dwa korpusy ANZAC z trzema dywizjami australijskimi i nowozelandzką. Niemiecka 4. Armia, za radą oficerów z frontu, obsadziła tym razem gęściej pierwszą linię. O 6:00 wał ognia trafił niemiecką piechotę zgromadzoną na pozycjach wyjściowych do natarcia. Australijczycy weszli na główny grzbiet pod Broodseinde, a nowozelandzkie brygady gen. Charlesa Melvilla i gen. Herberta Harta zajęły ostrogę Gravenstafel. Osiem kontrataków nie odwróciło wyniku, choć Niemcy odzyskali kilka punktów na skrzydle południowym. Alianci wzięli ponad 5000 jeńców, w tym 1159 zabrała dywizja nowozelandzka. Nowozelandczycy stracili około 1600 ludzi, a trzy dywizje australijskie około 5500 w ciągu dwóch dni. Ludendorff pisał o ogromnych stratach i nakazał wprowadzić przed główną linią oporu słabo obsadzony pas przedni.",
+   "opisZrodla": "1) [Sir Douglas Haig’s Despatches, red. J. H. Boraston, Dent, Londyn 1919, s. 125-127](https://archive.org/details/sirdouglashaigsd00haiguoft); 2) [H. Stewart, The New Zealand Division 1916-1919, Whitcombe and Tombs, Auckland 1921, s. 269-271](https://archive.org/details/newzealanddivisi0000hste); 3) [E. Ludendorff, My War Memories 1914-1918, t. 2, Hutchinson, Londyn 1919, s. 489](https://archive.org/details/in.ernet.dli.2015.45378); 4) [A. G. Butler, Official History of the Australian Army Medical Services 1914-1918, t. 2, rozdz. IX, Australian War Memorial, Canberra 1940, s. 225](https://s3-ap-southeast-2.amazonaws.com/awm-media/collection/RCDIG1069514/document/5519011.PDF); 5) [Passchendaele, New Zealanders in Belgium, NZHistory, Ministry for Culture and Heritage](https://nzhistory.govt.nz/war/new-zealanders-in-belgium/passchendaele)"
+  },
+  {
+   "id": "iw127-2-3f",
+   "typ": "znacznik",
+   "nr": "127.2.3f",
+   "nazwa": "Bitwa pod Poelcappelle i pierwszy szturm Passchendaele",
+   "data": "9-12 października 1917 r.",
+   "lat": 50.9179,
+   "lng": 2.9568,
+   "symbol": "odrzucenie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania",
+    "Australia",
+    "Nowa Zelandia"
+   ],
+   "opis": "9 i 12 października 1917 r. wojska brytyjskie dwukrotnie atakowały w stronę wsi Passchendaele i za każdym razem zatrzymały się w błocie. Od 4 października padało, a działa i amunicję dowożono po drogach z desek, które grzęzły pod ostrzałem. 9 października o 5:20 ruszyły między innymi brytyjskie 49. i 66. Dywizja oraz australijska 2. Dywizja, a Francuzi doszli do skraju lasu Houthulst. Na północy zajęto Poelcappelle i wzięto ponad 2100 jeńców, lecz pod Passchendaele zysk był niewielki. 12 października o 5:25 uderzyły I i II Korpus ANZAC. Australijczycy szli na wieś, a Dywizja Nowozelandzka gen. Andrew Russella na ostrogę Bellevue. Nowozelandczyków zatrzymały nieprzerwane zasieki i karabiny maszynowe w schronach, których nie zniszczyła osłabiona artyleria. Popołudniowe wznowienie ataku odwołano, a front pozostał blisko pozycji wyjściowych. Dywizja Nowozelandzka straciła około 2700 ludzi, w tym ponad 840 zabitych w ciągu jednego dnia, a Ludendorff ocenił zużycie własnych wojsk jako niezwykle duże. Wyczerpany II Korpus ANZAC zastąpił na tym odcinku Korpus Kanadyjski.",
+   "opisZrodla": "1) [Sir Douglas Haig’s Despatches, red. J. H. Boraston, Dent, Londyn 1919, s. 128-130](https://archive.org/details/sirdouglashaigsd00haiguoft); 2) [H. Stewart, The New Zealand Division 1916-1919, Whitcombe and Tombs, Auckland 1921, s. 275-292](https://archive.org/details/newzealanddivisi0000hste); 3) [Passchendaele, New Zealanders in Belgium, NZHistory, Ministry for Culture and Heritage](https://nzhistory.govt.nz/war/new-zealanders-in-belgium/passchendaele); 4) [E. Ludendorff, My War Memories 1914-1918, t. 2, Hutchinson, Londyn 1919, s. 490](https://archive.org/details/in.ernet.dli.2015.45378)"
+  },
+  {
+   "id": "iw127-2-3g",
+   "typ": "znacznik",
+   "nr": "127.2.3g",
+   "nazwa": "Kanadyjczycy zdobywają Passchendaele",
+   "data": "26 października - 10 listopada 1917 r.",
+   "lat": 50.8998,
+   "lng": 3.0213,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Kanada"
+   ],
+   "opis": "Od 26 października do 10 listopada 1917 r. Korpus Kanadyjski w czterech natarciach zdobył wieś i grzbiet Passchendaele na północny wschód od Ypres. Gen. Arthur Currie sprzeciwiał się temu zadaniu i przewidział około 16 tys. strat. Zanim ruszył atak, przez błoto układano drogi i chodniki z desek oraz kolej wąskotorową, bo bez nich nie dało się dowieźć amunicji. Pozycji broniły zmieniające się dywizje niemieckiej 4. Armii, które według Ludendorffa żyły w lejach pełnych błota. 26 października 3. i 4. Dywizja Kanadyjska weszły na ostrogę Bellevue i na wzniesienie przed wsią. 30 października te same dywizje zajęły Crest Farm i zbliżyły się do pierwszych domów. 6 listopada o 6:00 zaatakowały 1. i 2. Dywizja Kanadyjska, które opanowały wieś i wzięły ponad 400 jeńców. 10 listopada poszerzono zdobycz na północ i na tym zakończono ofensywę. Kanadyjczycy stracili 15 654 żołnierzy, w tym ponad 4000 zabitych, a osobnych danych niemieckich za ten odcinek otwarte źródła nie podają. Dziewięciu Kanadyjczyków dostało Krzyż Wiktorii, a grzbiet oddano bez walki w kwietniu 1918 r. podczas niemieckiej ofensywy nad Lys.",
+   "opisZrodla": "1) [Sir Douglas Haig’s Despatches, red. J. H. Boraston, Dent, Londyn 1919, s. 130-133, 222](https://archive.org/details/sirdouglashaigsd00haiguoft); 2) [Canada in the Great World War, t. 4: The Turn of the Tide, United Publishers of Canada, Toronto 1920, s. 215-250](https://archive.org/details/canadaingreatwor04toro); 3) [R. H. Roy, R. Foot, Battle of Passchendaele, The Canadian Encyclopedia](https://thecanadianencyclopedia.ca/en/article/battle-of-passchendaele); 4) [Passchendaele, Canadian War Museum](https://www.warmuseum.ca/firstworldwar/history/battles-and-fighting/land-battles/passchendaele/); 5) [E. Ludendorff, My War Memories 1914-1918, t. 2, Hutchinson, Londyn 1919, s. 490-491](https://archive.org/details/in.ernet.dli.2015.45378)"
+  },
+  {
+   "id": "iw127-2-4",
+   "typ": "znacznik",
+   "nr": "127.2.4",
+   "nazwa": "Kanadyjczycy na wzgórzu 70 pod Lens",
+   "data": "15-25 sierpnia 1917 r.",
+   "lat": 50.4584,
+   "lng": 2.82,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Kanada"
+   ],
+   "opis": "15 sierpnia 1917 r. Korpus Kanadyjski zdobył wzgórze 70 na północ od Lens, a walki o obrzeża miasta trwały do 25 sierpnia. Dowództwo brytyjskie chciało odciągnąć niemieckie odwody od Flandrii i zagrozić ośrodkowi górniczemu. Gen. Arthur Currie, od czerwca dowódca korpusu, przekonał przełożonych, żeby zamiast miasta zaatakować panujące nad nim wzgórze. Naprzeciw stała między innymi niemiecka 7. Dywizja Piechoty, a potem podeszły dywizje gwardii. O 4:25 ruszyły 1. i 2. Dywizja Kanadyjska, a na pierwszą linię niemiecką wystrzelono beczki z płonącym olejem. Na froncie około 3,5 km zajęto wzgórze i kilka osiedli górniczych, po czym przygotowano stanowiska karabinów maszynowych i ognia artylerii. W ciągu czterech dni odparto 21 kontrataków, w których Niemcy użyli miotaczy ognia i iperytu. Próby wejścia do samego Lens 21 i 23 sierpnia nie powiodły się. Kanadyjczycy stracili około 9000 ludzi, a straty niemieckie źródła kanadyjskie szacują na 25 tys. Ludendorff przyznał utratę ważnej wysokości, a sześciu Kanadyjczyków otrzymało Krzyż Wiktorii.",
+   "opisZrodla": "1) [Sir Douglas Haig’s Despatches, red. J. H. Boraston, Dent, Londyn 1919, s. 117-118](https://archive.org/details/sirdouglashaigsd00haiguoft); 2) [Canada in the Great World War, t. 4: The Turn of the Tide, United Publishers of Canada, Toronto 1920, s. 197-214](https://archive.org/details/canadaingreatwor04toro); 3) [B. Greenhous, J. Tattrie, Battle of Hill 70, The Canadian Encyclopedia, 2006 (akt. 2022)](https://thecanadianencyclopedia.ca/en/article/hill-70); 4) [Hill 70, Canadian War Museum](https://www.warmuseum.ca/firstworldwar/?p=146); 5) [E. Ludendorff, My War Memories 1914-1918, t. 2, Hutchinson, Londyn 1919, s. 478](https://archive.org/details/in.ernet.dli.2015.45378)",
+   "opisUwagi": "Liczba 25 tys. strat niemieckich to szacunek kanadyjski, którego nie potwierdza otwarte źródło niemieckie."
+  },
+  {
+   "id": "iw127-2-5",
+   "typ": "znacznik",
+   "nr": "127.2.5",
+   "nazwa": "Francuzi odzyskują Mort-Homme i wzgórze 304",
+   "data": "20-26 sierpnia 1917 r.",
+   "lat": 49.234,
+   "lng": 5.2648,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Francja"
+   ],
+   "opis": "Od 20 do 26 sierpnia 1917 r. francuska 2. Armia odzyskała pod Verdun wzgórza Mort-Homme i 304, utracone w 1916 r. Gen. Philippe Pétain wybrał uderzenie o ograniczonym celu, które po wiosennych buntach miało przywrócić wojsku wiarę w powodzenie. Armią dowodził gen. Adolphe Guillaumat, podległy gen. Émile’owi Fayolle’owi z Grupy Armii „Środek”. Niemcy trzymali wzgórza od lata 1916 r. i wykuli pod Mort-Homme trzy tunele z kuchniami i punktami opatrunkowymi. Przygotowanie artyleryjskie zaczęło się 11 sierpnia, a opóźniony atak wyznaczono na 20 sierpnia. 20 sierpnia piechota ruszyła na obu brzegach Mozy na froncie około 18 km i zajęła Mort-Homme oraz wzgórze 344. 21 sierpnia padło Samogneux, a 24 sierpnia całe wzgórze 304. 26 sierpnia Francuzi weszli do Beaumont na prawym brzegu, lecz wieś utracili. Fayolle zapisał do 23 sierpnia 7640 jeńców i 30 dział, a Ludendorff przyznał, że bitwa mocno obciążyła wojska niemieckie na Zachodzie. Francja odzyskała ważne punkty obserwacyjne na lewym brzegu Mozy, choć nie cały teren utracony rok wcześniej.",
+   "opisZrodla": "1) [É. Fayolle, Cahiers secrets de la Grande Guerre, oprac. H. Contamine, Plon, Paryż 1964, fragmenty w: Mémorial de Verdun, dokumentacja kursu, s. 25-27](https://memorial-verdun.fr/files/f6f33224/doc_accompagnement_mise_en_page_mooc2_bdef.pdf); 2) [Bataille de Verdun, Horizon 14-18](https://horizon14-18.eu/verdun.html); 3) J. Centek, Verdun 1916, Historyczne Bitwy 176, Bellona, Warszawa 2009, s. 136-137; 4) [J.-C. Laparra, J.-L. Demandre, Verdun 1916: mythes et réalités, „Mémoires de l’Académie nationale de Metz”, 2016, s. 331, 334](https://core.ac.uk/download/199291332.pdf); 5) [E. Ludendorff, My War Memories 1914-1918, t. 2, Hutchinson, Londyn 1919, s. 478-479](https://archive.org/details/in.ernet.dli.2015.45378)",
+   "opisUwagi": "Łącznych strat obu stron otwarte źródła nie podają. Horizon 14-18 pisze o zajęciu lasów Beaumont, a Fayolle o wsi, którą zaraz utracono."
+  },
+  {
+   "id": "iw127-2-6",
+   "typ": "znacznik",
+   "nr": "127.2.6",
+   "nazwa": "Bunt w obozie w Étaples",
+   "data": "9-12 września 1917 r.",
+   "lat": 50.5247,
+   "lng": 1.6462,
+   "symbol": "tlum",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Żołnierze armii brytyjskiej",
+    "Nowozelandzkiej"
+   ],
+   "opis": "Od 9 do 12 września 1917 r. żołnierze w brytyjskim obozie szkoleniowym w Étaples na północy Francji wystąpili przeciw żandarmerii i regulaminowi bazy. Obóz szkolił jednocześnie dziesiątki tysięcy rekrutów i ozdrowieńców, a ćwiczenia i surowość instruktorów budziły skargi. Komendantem bazy był gen. A. Graham Thomson, któremu podlegały też posterunki żandarmerii. 9 września żandarmi zatrzymali na moście nowozelandzkiego żołnierza, a pod ich posterunkiem zebrał się tłum. Żandarm H. Reeve oddał strzały, które śmiertelnie raniły kpr. W. B. Wooda z pułku Gordon Highlanders i zraniły Francuzkę. Około tysiąca ludzi ścigało potem żandarmów w mieście, a 10 i 11 września żołnierze przełamywali posterunki i urządzali wiece. 12 września około tysiąca osób wyszło z obozu mimo zakazu, a wieczorem przybyło 400 żołnierzy Honourable Artillery Company z drewnianymi pałkami. Do 15 września spokój wrócił, a dowództwo otworzyło miasto dla żołnierzy i ograniczyło szkolenie w bazie. Reeve’a skazano za zabójstwo na rok ciężkich robót, a kpr. Jesse Short z Northumberland Fusiliers został skazany na śmierć i rozstrzelany. Było to największe wystąpienie w armii brytyjskiej na froncie zachodnim, a oficjalna historia dywizji nowozelandzkiej je pominęła.",
+   "opisZrodla": "1) [D. Gill, G. Dallas, Mutiny at Etaples Base in 1917, „Past & Present” nr 69, 1975, s. 91-97, 106](https://www.monocledmutineer.co.uk/pdfs/Mutiny-at-Etpales-Base-Gill-Dallas-Past-Present-69-Issue-1975.pdf); 2) [D. Lamb, Mutinies: 1917-1920 (rozdz. o Étaples), Solidarity, Londyn](https://libcom.org/article/etaples-mutiny-1917-dave-lamb); 3) [D. Payne, Why the British Army did not mutiny en masse on the Western Front, Western Front Association, 2008](https://www.westernfrontassociation.com/world-war-i-articles/why-the-british-army-did-not-mutiny-en-masse-on-the-western-front-during-the-first-world-war/); 4) [Artykuł o buncie w Étaples, „Sunday Star-Times”, 3 września 2017](https://www.pressreader.com/new-zealand/sunday-star-times/20170903/281603830610051)",
+   "opisUwagi": "W prasie powtarza się wersja o wrzuceniu komendanta do rzeki, której praca oparta na dzienniku bazy nie potwierdza."
+  },
+  {
+   "id": "iw127-2-7",
+   "typ": "znacznik",
+   "nr": "127.2.7",
+   "nazwa": "Stłumienie buntu Rosjan w La Courtine",
+   "data": "16-19 września 1917 r.",
+   "lat": 45.701,
+   "lng": 2.2634,
+   "symbol": "tlum",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Rosja",
+    "Francja"
+   ],
+   "opis": "Od 16 do 19 września 1917 r. oddziały rosyjskie wierne Rządowi Tymczasowemu, wsparte przez armię francuską, stłumiły bunt rosyjskich żołnierzy w obozie La Courtine w środkowej Francji. Po wiosennej ofensywie nad Aisne żołnierze Rosyjskiego Korpusu Ekspedycyjnego odmawiali walki i żądali powrotu do kraju. Rozkaz przywrócenia dyscypliny wydał rząd w Piotrogrodzie, a wykonywał go gen. Michaił Zankiewicz. Obóz otoczyli żołnierze rosyjskiej 3. Brygady, za którymi stanęły oddziały francuskie. Buntownicy, głównie z 1. Brygady, wybrali komitet, na którego czele stał żołnierz Globa. Po ultimatum i zmniejszeniu racji 16 września rozpoczął się ostrzał artyleryjski. Pierwszej nocy poddało się około tysiąca ludzi, następnego dnia większość pozostałych, a ostatnia grupa złożyła broń 19 września. Kilkudziesięciu przywódców uwięziono na wyspie Aix, a żołnierzy skierowano do pracy we Francji lub zesłano do Afryki Północnej. Oficjalnie podano 9 zabitych i 46 rannych, a późniejsi autorzy piszą o co najmniej stu, a nawet kilkuset ofiarach. Rosyjski korpus we Francji przestał istnieć jako siła bojowa, choć część ochotników walczyła dalej w Legionie Rosyjskim.",
+   "opisZrodla": "1) [J. H. Cockfield, La Courtine, Mutiny of, 1914-1918-online, Freie Universität Berlin](https://encyclopedia.1914-1918-online.net/article/la_courtine_mutiny_of); 2) [J. H. Cockfield, Sold for Shells, „MHQ”/HistoryNet, 1999 (online 2018)](https://historynet.com/sold-for-shells/); 3) [R. Adam, 1917: The Revolt of the Russian Soldiers in France, „Revolutionary History” t. 8, nr 2](https://www.marxists.org/history/etol/revhist/backiss/vol8/no2/adam.html); 4) [D. Salmon, Russes à l’île d’Aix, „Lieux de mémoire” nr 1, 2003](https://landrucimetieres.fr/spip/IMG/pdf/05.Russesaix.pdf)",
+   "opisUwagi": "Liczba ofiar jest sporna: oficjalnie 9 zabitych, u D. Salmona około stu zabitych i rannych, u R. Adama setki. Różnie podaje się też liczbę buntowników, od 8 do 10 tys."
+  },
+  {
+   "id": "iw127-2-8",
+   "typ": "znacznik",
+   "nr": "127.2.8",
+   "nazwa": "Bitwa pod Malmaison",
+   "data": "23-27 października 1917 r.",
+   "lat": 49.45,
+   "lng": 3.51,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Francja"
+   ],
+   "opis": "Od 23 do 27 października 1917 r. francuska 6. Armia zdobyła fort Malmaison i zachodni kraniec grzbietu Chemin des Dames nad Aisne. Gen. Philippe Pétain zaplanował natarcie o ograniczonym celu, ze starannym przygotowaniem i ogromną przewagą ognia. Armią dowodził gen. Paul Maistre, który użył trzech korpusów, około 60 czołgów i bardzo silnej artylerii. Broniły się dywizje niemieckiej 7. Armii gen. Maxa von Boehna, rozmieszczone w kamieniołomach i umocnieniach grzbietu. Sześciodniowe przygotowanie artyleryjskie, także pociskami gazowymi, odcięło obrońców od zaopatrzenia. 23 października około 5:45 piechota ruszyła w ciemności, a 38. Dywizja zajęła fort przed 6:30. Czołgi pomogły na drugiej pozycji, choć wiele ugrzęzło w lejach. Do 26 października Francuzi doszli do kanału nad rzeką Ailette, a w nocy na 2 listopada Niemcy opuścili resztę Chemin des Dames. Francuzi wzięli 11,5-12 tys. jeńców i 200 dział, a sami stracili 12-14 tys. ludzi. Ludendorff przyznał, że kilka dywizji poniosło bardzo ciężkie straty, a Francja odzyskała grzbiet, o który walczono od kwietnia.",
+   "opisZrodla": "1) [T. Gale, The Battle of Malmaison, 23-26 October 1917, „BCMH First World War Occasional Paper” nr 1, 2015, s. 1-16](https://mcoecbamcoepwprd01.blob.core.usgovcloudapi.net/library/ABOLC_BA_2018/Research_Modules_C/Malmaison/BCMH_First_World_War_Occasional_Paper_No_1.pdf); 2) [C. Harlé-Vargas, 23-25 octobre 1917: bataille de la Malmaison, Theatrum Belli](https://theatrum-belli.com/23-25-octobre-1917-bataille-de-la-malmaison-1917-renouveau-doctrinal/); 3) [T. Prins, Tanks at the Chemin des Dames 1917, 2003, s. 6-10](https://mcoecbamcoepwprd01.blob.core.usgovcloudapi.net/library/ABOLC_BA_2018/Research_Modules_C/Malmaison/Tanks_at_the_Chemin_des_Dames_1917.pdf); 4) [E. Ludendorff, My War Memories 1914-1918, t. 2, Hutchinson, Londyn 1919, s. 491-492](https://archive.org/details/in.ernet.dli.2015.45378)",
+   "opisUwagi": "Ludendorff datuje atak na 22 października, a dowódcy francuscy na 23 października. Całkowite straty niemieckie podaje się rozbieżnie, od 38 do 50 tys. razem z jeńcami."
+  },
+  {
+   "id": "iw127-3-1",
+   "typ": "znacznik",
+   "nr": "127.3.1",
+   "nazwa": "Bitwa pod Cambrai",
+   "data": "20 listopada - 7 grudnia 1917 r.",
+   "lat": 50.1257,
+   "lng": 3.1195,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania",
+    "Niemcy"
+   ],
+   "opis": "Od 20 listopada do 7 grudnia 1917 r. brytyjska 3. Armia i niemiecka 2. Armia stoczyły pod Cambrai bitwę, w której obie strony użyły nowych metod natarcia. Po ofensywie we Flandrii i odesłaniu dywizji do Włoch Brytyjczycy szukali suchego terenu, na którym dałoby się zaskoczyć przeciwnika. Atakiem dowodził gen. Julian Byng, a Korpusem Czołgów gen. Hugh Elles. Niemiecką 2. Armią dowodził gen. Georg von der Marwitz z grupy armii księcia Rupprechta. Ogień dział otwarto bez wcześniejszego wstrzeliwania, a masa czołgów zgniotła zasieki Linii Hindenburga. Po pierwszym dniu zabrakło świeżych odwodów i natarcie ugrzęzło na wzgórzu Bourlon. 30 listopada Niemcy uderzyli na skrzydła powstałego występu i do 7 grudnia odzyskali większość terenu. Brytyjczycy zatrzymali część Linii Hindenburga pod Havrincourt, Ribécourt i Flesquières, ale stracili własny teren dalej na południe. Brytyjska 3. Armia zgłosiła 44 207 strat i wzięła 11 105 jeńców, a oficjalna liczba strat niemieckich to 41 000. Mniejsze natarcia czołgów prowadzono już wcześniej, a obie armie wyciągnęły z Cambrai wnioski dla ofensyw 1918 r.",
+   "opisZrodla": "1) [W. Miles, Military Operations. France and Belgium, 1917, t. 3: The Battle of Cambrai, HMSO, Londyn 1948, s. 47, 88-90, 273](https://archive.org/details/mil-op-fb-1917-v3); 2) [E. Ludendorff, My War Memories 1914-1918, t. 2, Hutchinson, Londyn 1919, s. 494-497](https://archive.org/details/in.ernet.dli.2015.45378); 3) [M. Wichmann, Die Schlacht bei Cambrai 1917, LeMO, Deutsches Historisches Museum, 2000](https://www.dhm.de/lemo/kapitel/erster-weltkrieg/kriegsverlauf/die-schlacht-bei-cambrai-1917.html); 4) [What happened at the Battle of Cambrai?, Imperial War Museums](https://www.iwm.org.uk/history/first-world-war/western-front/cambrai)",
+   "opisUwagi": "Straty niemieckie podaje się na 41 000 według danych urzędowych i 53 300 według szacunku brytyjskiej historii oficjalnej. Niemieckie Muzeum Historyczne pisze o 95 tys. po obu stronach razem."
+  },
+  {
+   "id": "iw127-3-1a",
+   "typ": "ruch",
+   "nr": "127.3.1a",
+   "nazwa": "Czołgi brytyjskie → przez Linię Hindenburga w stronę Cambrai",
+   "data": "20 listopada 1917 r.",
+   "pkt": [
+    [
+     50.091,
+     3.095
+    ],
+    [
+     50.102,
+     3.072
+    ],
+    [
+     50.104,
+     3.13
+    ],
+    [
+     50.112,
+     3.175
+    ],
+    [
+     50.105,
+     3.201
+    ]
+   ],
+   "kolor": "#00e5ff",
+   "rodzajRuchu": "przelamanie",
+   "grubosc": 6,
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "20 listopada 1917 r. brytyjskie czołgi z piechotą ruszyły spod lasu Havrincourt przez Linię Hindenburga w stronę Cambrai. Miały otworzyć przejście dla piechoty, a potem dla kawalerii, która powinna była okrążyć miasto i zająć wzgórze Bourlon. Korpus Czołgów gen. Hugh Ellesa wystawił 476 maszyn, w tym 378 bojowych, a sam dowódca jechał w jednej z pierwszych. O 6:20 otworzyło ogień około tysiąca dział, a czołgi szły przez mgłę tuż za wałem ognia. Przed południem przekroczono dwa główne pasy okopów i zajęto Havrincourt oraz Ribécourt. Później Brytyjczycy weszli do Marcoing i Graincourt, a pod Masnières most na kanale załamał się i zatrzymał kawalerię. Pod Flesquières piechota 51. Dywizji oddaliła się od wozów, a niemieckie działa trafiły tam co najmniej 28 czołgów. Niemieckie dowództwo skierowało pod Cambrai świeże dywizje, lecz pierwsze transporty mogły dojechać dopiero następnego ranka. Do wieczora wyłom miał od 5 do 6 km głębokości, wzięto ponad 4200 jeńców, a 179 czołgów było unieruchomionych. Brytyjczycy stracili około 4000 ludzi, lecz drogi do Cambrai nie otworzyli.",
+   "opisZrodla": "1) [W. Miles, Military Operations. France and Belgium, 1917, t. 3: The Battle of Cambrai, HMSO, Londyn 1948, s. 88-90](https://archive.org/details/mil-op-fb-1917-v3); 2) [J. F. C. Fuller, Tanks in the Great War 1914-1918, John Murray, Londyn 1920, s. 140-151](https://archive.org/details/tanksingreatwar00john); 3) [E. Ludendorff, My War Memories 1914-1918, t. 2, Hutchinson, Londyn 1919, s. 494-496](https://archive.org/details/in.ernet.dli.2015.45378); 4) [What happened at the Battle of Cambrai?, Imperial War Museums](https://www.iwm.org.uk/history/first-world-war/western-front/cambrai)",
+   "opisUwagi": "Część publikacji pisze o przełamaniu na 8-10 km; brytyjska historia oficjalna podaje 3-4 mile. Relacji o jednym niemieckim oficerze, który sam zniszczył większość czołgów pod Flesquières, historia oficjalna nie uznaje za pewną."
+  },
+  {
+   "id": "iw127-3-1b",
+   "typ": "znacznik",
+   "nr": "127.3.1b",
+   "nazwa": "Walki o las Bourlon",
+   "data": "23-28 listopada 1917 r.",
+   "lat": 50.172,
+   "lng": 3.118,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania",
+    "Niemcy"
+   ],
+   "opis": "Od 23 do 28 listopada 1917 r. brytyjskie i niemieckie dywizje walczyły o las i wieś Bourlon na zachód od Cambrai. Zalesione wzgórze panowało nad terenem zdobytym przez Brytyjczyków, więc marsz. Douglas Haig postanowił je zająć zamiast się cofnąć. 23 listopada zaatakowała 40. Dywizja gen. Johna Ponsonby’ego z 34 czołgami. Obroną kierował gen. Otto von Moser, dowódca Grupy „Arras”, do której docierały dywizje z innych odcinków. Po ponad czterech godzinach walki Brytyjczycy opanowali las, ale we wsi utrzymały się oddziały niemieckie. 24 listopada wieś przeszła w ręce brytyjskie, a wieczorem 25 listopada Niemcy ją odzyskali. 27 listopada gwardia weszła do Fontaine-Notre-Dame, a 62. Dywizja znowu do Bourlon, lecz kontrataki wyparły obie z zabudowań. Brytyjczycy utrzymali większość lasu, który w kolejnych dniach ostrzeliwano pociskami gazowymi. 40. Dywizja straciła 4189 żołnierzy, a 62. Dywizja i gwardia razem blisko 3000; strat niemieckich na tym odcinku otwarte źródła nie podają. Walki zużyły brytyjskie odwody i ułatwiły Niemcom przygotowanie uderzenia na słabsze skrzydło południowe.",
+   "opisZrodla": "1) [W. Miles, Military Operations. France and Belgium, 1917, t. 3: The Battle of Cambrai, HMSO, Londyn 1948, s. 141-144, 166-168](https://archive.org/details/mil-op-fb-1917-v3); 2) [Sir Douglas Haig’s Despatches, red. J. H. Boraston, Dent, Londyn 1919, s. 159-161](https://archive.org/details/sirdouglashaigsd00haiguoft); 3) [J. F. C. Fuller, Tanks in the Great War 1914-1918, John Murray, Londyn 1920, s. 150-151](https://archive.org/details/tanksingreatwar00john); 4) [E. Ludendorff, My War Memories 1914-1918, t. 2, Hutchinson, Londyn 1919, s. 496](https://archive.org/details/in.ernet.dli.2015.45378)"
+  },
+  {
+   "id": "iw127-3-1c",
+   "typ": "ruch",
+   "nr": "127.3.1c",
+   "nazwa": "Niemcy → kontratak pod Cambrai",
+   "data": "30 listopada - 5 grudnia 1917 r.",
+   "pkt": [
+    [
+     50.064,
+     3.187
+    ],
+    [
+     50.035,
+     3.147
+    ],
+    [
+     50.053,
+     3.119
+    ],
+    [
+     50.105,
+     3.201
+    ],
+    [
+     50.112,
+     3.175
+    ]
+   ],
+   "kolor": "#ffd600",
+   "rodzajRuchu": "kontratak",
+   "grubosc": 5,
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Od 30 listopada do 5 grudnia 1917 r. niemiecka 2. Armia kontratakowała pod Cambrai i zepchnęła Brytyjczyków z większości zdobytego występu. Rozkaz księcia Rupprechta nakazywał główne uderzenie z południowego wschodu przez Flesquières na tyły brytyjskie, a pomocnicze na zachód od Bourlon. Gen. Georg von der Marwitz ustawił na południu grupy gen. von Kathena i gen. von Wattera, a na północy grupę gen. Ottona von Mosera. 30 listopada po krótkim ostrzale oddziały szturmowe przeszły wąwozami pod Banteux i zajęły Villers-Guislain oraz Gonnelieu. Około 9:00 padło Gouzeaucourt, kilka kilometrów za brytyjskim frontem. Pod Bourlon Brytyjczycy utrzymali las mimo kolejnych szturmów, a w nocy na 2 grudnia opuścili Masnières. W Gouzeaucourt walczyli też amerykańscy saperzy kolejowi, a około południa kontratak brytyjskiej gwardii odzyskał miasteczko. Haig nakazał skrócić front i w nocy z 4 na 5 grudnia jego wojska opuściły las Bourlon oraz Marcoing. Pierwszego dnia Niemcy wzięli około 6000 jeńców i 158 dział, sami zaś stracili w całym kontrataku około 14 tys. ludzi. Ludendorff uznał bitwę za pierwsze od dawna zwycięstwo w natarciu na Zachodzie i wzór dla ofensywy 1918 r.",
+   "opisZrodla": "1) [W. Miles, Military Operations. France and Belgium, 1917, t. 3: The Battle of Cambrai, HMSO, Londyn 1948, s. 173-187, 273](https://archive.org/details/mil-op-fb-1917-v3); 2) [Sir Douglas Haig’s Despatches, red. J. H. Boraston, Dent, Londyn 1919, s. 163-169](https://archive.org/details/sirdouglashaigsd00haiguoft); 3) [E. Ludendorff, My War Memories 1914-1918, t. 2, Hutchinson, Londyn 1919, s. 496-497](https://archive.org/details/in.ernet.dli.2015.45378); 4) [M. R. Prescott, Failing to Exploit Success: The British Army at Cambrai, School of Advanced Military Studies, Fort Leavenworth 2018](https://apps.dtic.mil/sti/pdfs/AD1071227.pdf)",
+   "opisUwagi": "Zdanie brytyjskiej historii oficjalnej o 14 tys. strat niemieckich odnosi się do części bitwy po 30 listopada. Liczbę zaangażowanych dywizji niemieckich podaje się od 18 do 20."
+  }
+ ],
+ "kroki": [
+  {
+   "typ": "kamera",
+   "srodek": [
+    50.1,
+    3.2
+   ],
+   "zoom": 7.5,
+   "lot": 0,
+   "kalendarz": false
+  },
+  {
+   "typ": "plansza",
+   "styl": "czolowka",
+   "autor": "I wojna światowa · rozdział 7",
+   "tytul": "Front zachodni w 1917 roku",
+   "podtytul": "luty - grudzień 1917",
+   "tekst": "Alianci uderzają pod Arras, nad Aisne i pod Ypres. Francuska armia się buntuje, a Flandria tonie w błocie.",
+   "rozdzial": "Wstęp",
+   "kalendarz": false,
+   "wazna": true,
+   "en": {
+    "autor": "World War I · chapter 7",
+    "tytul": "The Western Front in 1917",
+    "podtytul": "February – December 1917",
+    "tekst": "The Allies strike at Arras, on the Aisne and at Ypres. The French army mutinies, and Flanders drowns in mud.",
+    "rozdzial": "Introduction"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "wwi-friuli-1917",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Linia Hindenburga, Arras i ofensywa Nivelle’a",
+   "podtytul": "luty – czerwiec 1917",
+   "tekst": "Niemcy oddają teren, aby skrócić front. Nivelle obiecuje zwycięstwo w dwa dni.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "natarcie",
+   "en": {
+    "tytul": "The Hindenburg Line, Arras and the Nivelle Offensive",
+    "podtytul": "February – June 1917",
+    "tekst": "The Germans give up ground to shorten the front. Nivelle promises victory in two days."
+   }
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    49.9,
+    3.4
+   ],
+   "zoom": 7.5,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw127-1-1",
+   "tekst": "Niemcy cofają się na Linię Hindenburga. Burzą wsie i drogi, a 125 tys. mieszkańców przesiedlają.",
+   "kalendarz": "9 lutego – 5 kwietnia 1917",
+   "kamera": true,
+   "zoom": 9.8,
+   "wazna": true,
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "18 marca 1917",
+     "miejsce": "Péronne",
+     "gdzie": [
+      49.926,
+      2.926
+     ]
+    },
+    {
+     "data": "18 marca 1917",
+     "miejsce": "Nesle",
+     "gdzie": [
+      49.76,
+      2.912
+     ]
+    }
+   ],
+   "licznik": {
+    "do": 125000,
+    "opis": "przesiedlonych mieszkańców"
+   },
+   "portret": "media/portret-os-erich-ludendorff.jpg",
+   "portretPodpis": "Erich Ludendorff, pierwszy generalny kwatermistrz",
+   "portretZrodlo": "Alexander Binder · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Erich_Ludendorff.jpg",
+   "en": {
+    "tytul": "The Germans → the Hindenburg Line (Operation Alberich)",
+    "tekst": "The Germans withdraw to the Hindenburg Line. They wreck villages and roads and move 125,000 inhabitants away.",
+    "daty": [
+     {
+      "miejsce": "Péronne"
+     },
+     {
+      "miejsce": "Nesle"
+     }
+    ],
+    "licznik": {
+     "opis": "inhabitants moved out"
+    },
+    "portretPodpis": "Erich Ludendorff, First Quartermaster General"
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Orchard_cut_down_by_Germans_Spring_1917_IWM_Q_2092.jpg?width=1280",
+   "tytul": "Sad wycięty przez wycofujących się Niemców",
+   "podpis": "Kwiecień 1917 r.",
+   "zrodlo": "Ernest Brooks · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Orchard_cut_down_by_Germans_Spring_1917_IWM_Q_2092.jpg",
+   "en": {
+    "tytul": "An orchard cut down by the retreating Germans",
+    "podpis": "April 1917."
+   }
+  },
+  {
+   "typ": "linia",
+   "umocnienia": 13,
+   "kamera": true,
+   "pkt": [
+    [
+     50.27,
+     2.83
+    ],
+    [
+     50.19,
+     2.93
+    ],
+    [
+     50.09,
+     3.12
+    ],
+    [
+     49.96,
+     3.24
+    ],
+    [
+     49.85,
+     3.29
+    ],
+    [
+     49.66,
+     3.37
+    ],
+    [
+     49.52,
+     3.4
+    ],
+    [
+     49.42,
+     3.48
+    ]
+   ],
+   "tytul": "Linia Hindenburga",
+   "data": "zima 1916/1917",
+   "tekst": "Betonowe schrony, szerokie pasy drutu i kilka linii okopów od Arras po Aisne.",
+   "gdzie": [
+    49.95,
+    4
+   ],
+   "czas": 9,
+   "rysowanie": 4,
+   "zrodlo": "Wikipedia, „Hindenburg Line”; przebieg uproszczony",
+   "kalendarz": "marzec 1917",
+   "en": {
+    "tytul": "The Hindenburg Line",
+    "tekst": "Concrete shelters, wide belts of wire and several lines of trenches from Arras to the Aisne.",
+    "zrodlo": "Wikipedia, “Hindenburg Line”; simplified route"
+   },
+   "srodek": [
+    49.85,
+    3.42
+   ],
+   "zoom": 8.6
+  },
+  {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Dowódcy",
+   "podtytul": "kwiecień 1917 r.",
+   "kolumny": [
+    {
+     "nazwa": "Alianci",
+     "flaga": "fr",
+     "wiersze": [
+      "Naczelny dowódca francuski | Robert Nivelle",
+      "Wojska brytyjskie | Douglas Haig",
+      "3. Armia (Arras) | Edmund Allenby",
+      "5. Armia (Bullecourt) | Hubert Gough",
+      "Korpus Kanadyjski (Vimy) | Julian Byng"
+     ]
+    },
+    {
+     "nazwa": "Niemcy",
+     "flaga": "de_emp",
+     "wiersze": [
+      "Naczelne Dowództwo | Hindenburg i Ludendorff",
+      "Grupa armii na północy | Rupprecht Bawarski",
+      "6. Armia (Arras) | Ludwig von Falkenhausen",
+      "Grupa armii nad Aisne | następca tronu Wilhelm"
+     ]
+    }
+   ],
+   "zrodlo": "Wikipedia, składy dowództw w hasłach o bitwach i armiach",
+   "kalendarz": false,
+   "wazna": true,
+   "en": {
+    "tytul": "Commanders",
+    "podtytul": "April 1917",
+    "zrodlo": "Wikipedia, commanders listed in the articles on the battles and armies",
+    "kolumny": [
+     {
+      "nazwa": "Allies",
+      "wiersze": [
+       "French commander-in-chief | Robert Nivelle",
+       "British forces | Douglas Haig",
+       "3rd Army (Arras) | Edmund Allenby",
+       "5th Army (Bullecourt) | Hubert Gough",
+       "Canadian Corps (Vimy) | Julian Byng"
+      ]
+     },
+     {
+      "nazwa": "Germany",
+      "wiersze": [
+       "Supreme Command | Hindenburg and Ludendorff",
+       "Northern army group | Rupprecht of Bavaria",
+       "6th Army (Arras) | Ludwig von Falkenhausen",
+       "Army group on the Aisne | Crown Prince Wilhelm"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw127-1-2",
+   "tekst": "Brytyjczycy uderzają pod Arras. Pierwszego dnia 3. Armia bierze 5600 jeńców, potem natarcie grzęźnie.",
+   "kalendarz": "9 kwietnia – 16 maja 1917",
+   "zoom": 9.8,
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "portret": "media/portret-os-edmund-allenby.jpg",
+   "portretPodpis": "Edmund Allenby, dowódca brytyjskiej 3. Armii",
+   "portretZrodlo": "Henry Walter Barnett · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Ed-Allenby.jpg",
+   "en": {
+    "tytul": "The Battle of Arras",
+    "tekst": "The British strike at Arras. On the first day the 3rd Army takes 5,600 prisoners, then the attack bogs down.",
+    "portretPodpis": "Edmund Allenby, commander of the British 3rd Army"
+   },
+   "kamera": true
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Battle_of_Arras%2C_April_1917_Q7801.jpg?width=1280",
+   "tytul": "Ranni Niemcy i Brytyjczycy idą razem do punktu opatrunkowego",
+   "podpis": "Okolice Arras, kwiecień 1917 r.",
+   "zrodlo": "John Warwick Brooke · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Battle_of_Arras,_April_1917_Q7801.jpg",
+   "en": {
+    "tytul": "German and British wounded walk to a dressing station together",
+    "podpis": "Near Arras, April 1917."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw127-1-2a",
+   "tekst": "Cztery dywizje kanadyjskie pierwszy raz atakują razem i w cztery dni zdobywają grzbiet Vimy.",
+   "kalendarz": "9–12 kwietnia 1917",
+   "kamera": true,
+   "zoom": 8.7,
+   "wazna": true,
+   "portret": "media/portret-os-julian-byng-1-wicehrabia-byng-of-vimy.jpg",
+   "portretPodpis": "Julian Byng, dowódca Korpusu Kanadyjskiego",
+   "portretZrodlo": "Rice studio (see other versions) Credit: Canada. Patent and… · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Lord-byng.jpg",
+   "en": {
+    "tytul": "The Canadians take Vimy Ridge",
+    "tekst": "Four Canadian divisions attack together for the first time and take Vimy Ridge in four days.",
+    "portretPodpis": "Julian Byng, commander of the Canadian Corps",
+    "licznik": {
+     "opis": "Canadians killed and wounded"
+    }
+   },
+   "snieg": true,
+   "muzyka": "natarcie",
+   "licznik": {
+    "do": 10602,
+    "opis": "Kanadyjczyków zabitych i rannych"
+   },
+   "odglosy": "front"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Richard_Jack-The_Taking_of_Vimy_Ridge_(CWM_19710261-0160).jpg?width=1280",
+   "tytul": "Zdobycie Vimy",
+   "podpis": "Obraz Richarda Jacka z 1919 r.",
+   "zrodlo": "Richard Jack · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Richard_Jack-The_Taking_of_Vimy_Ridge_(CWM_19710261-0160).jpg",
+   "en": {
+    "tytul": "The taking of Vimy Ridge",
+    "podpis": "Painting by Richard Jack, 1919."
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Vimy_Ridge_-_Canadian_machine_gun_crews.jpeg?width=1280",
+   "tytul": "Kanadyjskie karabiny maszynowe na wzgórzu Vimy",
+   "podpis": "Strzelcy okopują się w lejach po pociskach, kwiecień 1917 r.",
+   "zrodlo": "Canada. Dept. of National Defence · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Vimy_Ridge_-_Canadian_machine_gun_crews.jpeg",
+   "en": {
+    "tytul": "Canadian machine guns on Vimy Ridge",
+    "podpis": "The gunners dig in among the shell holes, April 1917."
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/German_prisoners_and_Canadian_Red_Cross_men_assist_in_the_despatching_of_wounded_on_a_light_railway._Vimy_Ridge._April%2C_1917_A001035.jpg?width=1280",
+   "tytul": "Jeńcy niemieccy i Kanadyjczycy ładują rannych na kolejkę",
+   "podpis": "Vimy, kwiecień 1917 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:German_prisoners_and_Canadian_Red_Cross_men_assist_in_the_despatching_of_wounded_on_a_light_railway._Vimy_Ridge._April,_1917_A001035.jpg",
+   "en": {
+    "tytul": "German prisoners and Canadians load the wounded onto a light railway",
+    "podpis": "Vimy, April 1917."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw127-1-2b",
+   "tekst": "Piechota, czołgi i kawaleria zajmują Monchy-le-Preux. Dalej na wschód nie da się przejść.",
+   "kalendarz": "10–11 kwietnia 1917",
+   "zoom": 9,
+   "en": {
+    "tytul": "The fighting for Monchy-le-Preux",
+    "tekst": "Infantry, tanks and cavalry take Monchy-le-Preux. They can get no further east."
+   },
+   "snieg": false
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw127-1-2c",
+   "tekst": "Australijczycy dwa razy szturmują Linię Hindenburga pod Bullecourt. Tracą około 10 tys. ludzi.",
+   "kalendarz": "11 kwietnia – 17 maja 1917",
+   "zoom": 8.7,
+   "portret": "media/portret-os-hubert-gough.jpg",
+   "portretPodpis": "Hubert Gough, dowódca brytyjskiej 5. Armii",
+   "portretZrodlo": "Official British military photographer · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:LtGenHubert_de_la_Poer_Gough.jpg",
+   "en": {
+    "tytul": "The Australians at Bullecourt",
+    "tekst": "The Australians storm the Hindenburg Line at Bullecourt twice. They lose about 10,000 men.",
+    "portretPodpis": "Hubert Gough, commander of the British 5th Army"
+   },
+   "ostrzal": "artyleria"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw127-1-3",
+   "tekst": "Francuzi szturmują Chemin des Dames. Przełamania nie ma, a straty wstrząsają armią i krajem.",
+   "kalendarz": "16 kwietnia – 9 maja 1917",
+   "kamera": true,
+   "zoom": 8.4,
+   "wazna": true,
+   "efekt": "ostrzal",
+   "portret": "media/portret-os-robert-nivelle.jpg",
+   "portretPodpis": "Robert Nivelle, naczelny dowódca armii francuskiej",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:General_nivelle.jpg",
+   "en": {
+    "tytul": "The Nivelle Offensive on the Chemin des Dames",
+    "tekst": "The French storm the Chemin des Dames. There is no breakthrough, and the losses shake the army and the country.",
+    "portretPodpis": "Robert Nivelle, commander-in-chief of the French Army",
+    "licznik": {
+     "przed": "about",
+     "opis": "prisoners taken by the French"
+    }
+   },
+   "licznik": {
+    "przed": "ok.",
+    "do": 28500,
+    "opis": "jeńców biorą Francuzi"
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "biogram",
+   "tytul": "Robert Nivelle",
+   "lata": "1856–1924",
+   "podtytul": "generał, naczelny wódz wojsk francuskich",
+   "tekst": "Wsławił się pod Verdun. Dobrze mówił po angielsku i przekonał do swojego planu polityków w Paryżu i Londynie. Po klęsce ofensywy zastąpił go Pétain.",
+   "plik": "media/portret-os-robert-nivelle.jpg",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "kalendarz": false,
+   "en": {
+    "tytul": "Robert Nivelle",
+    "lata": "1856–1924",
+    "podtytul": "general, commander-in-chief of the French armies",
+    "tekst": "He made his name at Verdun. He spoke good English and won over politicians in Paris and London to his plan. After the offensive failed Pétain replaced him."
+   }
+  },
+  {
+   "typ": "pytanie",
+   "pytanie": "Nivelle obiecuje przełamanie w dwa dni. Co się stanie?",
+   "odpowiedzi": [
+    "Niemcy skapitulują",
+    "Straty wywołają bunty w armii",
+    "Front dojdzie do Belgii"
+   ],
+   "poprawna": 1,
+   "wyjasnienie": "Bunty obejmują dużą część francuskich dywizji. Nivelle traci stanowisko.",
+   "kalendarz": false,
+   "en": {
+    "pytanie": "Nivelle promises a breakthrough in two days. What will happen?",
+    "odpowiedzi": [
+     "Germany will surrender",
+     "The losses will spark mutinies in the army",
+     "The front will reach Belgium"
+    ],
+    "wyjasnienie": "The mutinies affect a large part of the French divisions. Nivelle loses his post."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw127-1-3b",
+   "tekst": "128 francuskich czołgów pierwszy raz rusza do walki. 52 trafia niemiecka artyleria.",
+   "kalendarz": "16 kwietnia 1917",
+   "zoom": 8.4,
+   "en": {
+    "tytul": "The first French tanks at Berry-au-Bac",
+    "tekst": "128 French tanks go into battle for the first time. German artillery hits 52 of them."
+   },
+   "efekt": "czolgi"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw127-1-3a",
+   "tekst": "Rosyjska 1. Brygada zdobywa Courcy pod Reims. Obie brygady tracą prawie 6 tys. ludzi.",
+   "kalendarz": "16–18 kwietnia 1917",
+   "zoom": 8.4,
+   "en": {
+    "tytul": "The Russian brigades at Courcy",
+    "tekst": "The Russian 1st Brigade takes Courcy near Reims. The two brigades lose almost 6,000 men."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw127-1-3c",
+   "tekst": "Francuska 4. Armia zdobywa wzgórza na wschód od Reims. Mont Cornillet pada dopiero 20 maja.",
+   "kalendarz": "17 kwietnia – 20 maja 1917",
+   "zoom": 8.4,
+   "portret": "media/portret-os-francois-anthoine.jpg",
+   "portretPodpis": "François Anthoine, dowódca francuskiej 4. Armii",
+   "portretZrodlo": "Paul Castelnau · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:1917_General_Anthoine.jpg",
+   "en": {
+    "tytul": "The Battle of the Hills in Champagne",
+    "tekst": "The French 4th Army takes hills east of Reims. Mont Cornillet falls only on 20 May.",
+    "portretPodpis": "François Anthoine, commander of the French 4th Army"
+   },
+   "ostrzal": "artyleria"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw127-1-4",
+   "tekst": "Francuscy żołnierze odmawiają powrotu do okopów. Sądy wydają 554 wyroki śmierci, większości nie wykonano.",
+   "kalendarz": "29 kwietnia – czerwiec 1917",
+   "kamera": true,
+   "zoom": 5.8,
+   "wazna": true,
+   "odglosy": "tlum",
+   "en": {
+    "tytul": "Mutinies in the French army",
+    "tekst": "French soldiers refuse to return to the trenches. Courts pass 554 death sentences, most of which are not carried out.",
+    "notatka": "Ask: did the soldiers want to abandon the war, or only the pointless attacks?",
+    "licznik": {
+     "przed": "nearly",
+     "opis": "soldiers convicted by courts martial"
+    }
+   },
+   "muzyka": "napiecie",
+   "notatka": "Zapytaj: czy żołnierze chcieli porzucić wojnę, czy tylko bezsensowne ataki?",
+   "licznik": {
+    "przed": "blisko",
+    "do": 3000,
+    "opis": "żołnierzy skazanych przez sądy wojskowe"
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Les_Mutineries_de_1917_Lettre_de_P%C3%A9tain_au_ministre_de_la_guerre_29_mai_1917.jpg?width=1280",
+   "tytul": "List generała Pétaina o buntach",
+   "podpis": "Pismo do ministra wojny, 29 maja 1917 r.",
+   "zrodlo": "General Philippe Pétain · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Les_Mutineries_de_1917_Lettre_de_P%C3%A9tain_au_ministre_de_la_guerre_29_mai_1917.jpg",
+   "en": {
+    "tytul": "General Pétain's letter about the mutinies",
+    "podpis": "Letter to the minister of war, 29 May 1917."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw127-1-5",
+   "tekst": "Pétain zastępuje Nivelle’a. Zamiast przełamania wybiera ataki o ograniczonym celu.",
+   "kalendarz": "15 maja 1917",
+   "zoom": 5.8,
+   "portret": "media/portret-os-philippe-petain.jpg",
+   "portretPodpis": "Philippe Pétain, nowy naczelny dowódca armii francuskiej (zdjęcie późniejsze, 1941 r.)",
+   "portretZrodlo": "Imprimerie Draeger à Montrouge en région parisienne · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:P%C3%A9tain_-_portrait_photographique.jpg",
+   "en": {
+    "tytul": "Gen. Pétain becomes commander-in-chief of the French army",
+    "tekst": "Pétain replaces Nivelle. Instead of a breakthrough he chooses attacks with limited aims.",
+    "portretPodpis": "Philippe Pétain, new commander-in-chief of the French Army (later photograph, 1941)"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw127-1-6",
+   "tekst": "2. Armia Plumera zdobywa grzbiet Messines. Główny cel osiąga w jeden dzień.",
+   "kalendarz": "7–14 czerwca 1917",
+   "kamera": true,
+   "zoom": 7.4,
+   "wazna": true,
+   "portret": "media/portret-os-herbert-onslow-plumer.jpg",
+   "portretPodpis": "Herbert Plumer, dowódca brytyjskiej 2. Armii",
+   "portretZrodlo": "Halsey, Francis Whiting, · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Gen_sir_herbert_plumer.jpg",
+   "en": {
+    "tytul": "The Battle of Messines",
+    "tekst": "Plumer's 2nd Army takes the Messines ridge. It reaches its main objective in one day.",
+    "portretPodpis": "Herbert Plumer, commander of the British 2nd Army",
+    "licznik": {
+     "przed": "over",
+     "opis": "prisoners taken by the British"
+    }
+   },
+   "licznik": {
+    "przed": "ponad",
+    "do": 7000,
+    "opis": "jeńców biorą Brytyjczycy"
+   },
+   "ostrzal": "artyleria"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/German_wounded_captured_at_Messines_arrive_at_the_New_Zealand_Field_Hospital_(21629670692).jpg?width=1280",
+   "tytul": "Ranni Niemcy wzięci do niewoli pod Messines",
+   "podpis": "Nowozelandzki szpital polowy, 1917 r.",
+   "zrodlo": "National Library NZ on The Commons · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:German_wounded_captured_at_Messines_arrive_at_the_New_Zealand_Field_Hospital_(21629670692).jpg",
+   "en": {
+    "tytul": "Wounded Germans captured at Messines",
+    "podpis": "A New Zealand field hospital, 1917."
+   }
+  },
+  {
+   "typ": "tymczasem",
+   "tytul": "Tymczasem…",
+   "data": "29 kwietnia – 30 czerwca 1917",
+   "czas": 12,
+   "kalendarz": false,
+   "strony": [
+    {
+     "data": "29 kwietnia – 30 czerwca 1917",
+     "tytul": "Bunty w armii francuskiej",
+     "tekst": "Francuscy żołnierze odmawiają powrotu do okopów. Sądy wydają 554 wyroki śmierci, większości nie wykonano.",
+     "srodek": [
+      49.38,
+      3.32
+     ],
+     "zoom": 7.6,
+     "obiekty": [
+      "iw127-1-4"
+     ],
+     "front": "30 czerwca 1917"
+    },
+    {
+     "data": "7–14 czerwca 1917",
+     "tytul": "Bitwa pod Messines",
+     "tekst": "2. Armia Plumera zdobywa grzbiet Messines. Główny cel osiąga w jeden dzień.",
+     "srodek": [
+      50.77,
+      2.9
+     ],
+     "zoom": 7.6,
+     "obiekty": [
+      "iw127-1-6"
+     ],
+     "front": "14 czerwca 1917"
+    }
+   ],
+   "en": {
+    "tytul": "Meanwhile…",
+    "strony": [
+     {
+      "tytul": "Mutinies in the French army",
+      "tekst": "French soldiers refuse to return to the trenches. Courts pass 554 death sentences, most of which are not carried out."
+     },
+     {
+      "tytul": "The Battle of Messines",
+      "tekst": "Plumer's 2nd Army takes the Messines ridge. It reaches its main objective in one day."
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw127-1-6a",
+   "tekst": "O 3:10 pod niemieckimi okopami wybucha 19 min. Chwilę później rusza piechota.",
+   "kalendarz": "7 czerwca 1917",
+   "zoom": 7.4,
+   "en": {
+    "tytul": "The great mines explode under Messines Ridge",
+    "tekst": "At 3.10 a.m. 19 mines explode under the German trenches. Moments later the infantry goes in."
+   },
+   "efekt": "wybuch",
+   "reflektor": true,
+   "muzyka": "bitwa"
+  },
+  {
+   "typ": "plansza",
+   "styl": "bilans",
+   "tytul": "Wiosna 1917 r.",
+   "podtytul": "luty – czerwiec 1917",
+   "punkty": [
+    "Vimy | Kanadyjczycy zdobywają grzbiet, ginie ich 3598",
+    "Arras | W kwietniu i maju ponad 158 tys. strat brytyjskich",
+    "Chemin des Dames | Ponad 96 tys. strat francuskich w dziesięć dni",
+    "Skutek | Bunty i 554 wyroki śmierci, większości nie wykonano"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "Spring 1917",
+    "podtytul": "February – June 1917",
+    "punkty": [
+     "Vimy | The Canadians take the ridge; 3,598 are killed",
+     "Arras | More than 158,000 British casualties in April and May",
+     "Chemin des Dames | More than 96,000 French casualties in ten days",
+     "Result | Mutinies and 554 death sentences, most not carried out"
+    ]
+   }
+  },
+  {
+   "typ": "wyczysc",
+   "zostawObszary": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Passchendaele i mniejsze ofensywy",
+   "podtytul": "lipiec – listopad 1917",
+   "tekst": "Deszcz i pociski zamieniają pole bitwy w bagno.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "okupacja",
+   "en": {
+    "tytul": "Passchendaele and smaller offensives",
+    "podtytul": "July – November 1917",
+    "tekst": "Rain and shells turn the battlefield into a swamp."
+   }
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    50.2,
+    2.9
+   ],
+   "zoom": 7.5,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw127-2-1",
+   "tekst": "Niemiecka piechota morska uderza na przyczółek nad Izerą. Dwa brytyjskie bataliony zostają odcięte.",
+   "kalendarz": "10–11 lipca 1917",
+   "zoom": 8.4,
+   "en": {
+    "tytul": "The German attack at Nieuwpoort",
+    "tekst": "German marines strike the bridgehead on the Yser. Two British battalions are cut off."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw127-2-2",
+   "tekst": "Pod Ypres spada około 50 tys. pocisków z iperytem. Spośród 2143 zatrutych umiera 95.",
+   "kalendarz": "12–13 lipca 1917",
+   "zoom": 6.7,
+   "en": {
+    "tytul": "Mustard gas is used for the first time at Ypres",
+    "tekst": "About 50,000 mustard gas shells fall at Ypres. Of 2,143 men gassed, 95 die.",
+    "licznik": {
+     "przed": "about",
+     "opis": "mustard gas shells"
+    }
+   },
+   "licznik": {
+    "przed": "ok.",
+    "do": 50000,
+    "opis": "pocisków z iperytem"
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Dowódcy",
+   "podtytul": "lipiec – listopad 1917 r.",
+   "kolumny": [
+    {
+     "nazwa": "Wielka Brytania i Francja",
+     "flaga": "gb",
+     "wiersze": [
+      "Wojska brytyjskie | Douglas Haig",
+      "5. Armia | Hubert Gough",
+      "2. Armia | Herbert Plumer",
+      "Francuska 1. Armia | François Anthoine",
+      "Korpus Kanadyjski | Arthur Currie"
+     ]
+    },
+    {
+     "nazwa": "Niemcy",
+     "flaga": "de_emp",
+     "wiersze": [
+      "Grupa armii | Rupprecht Bawarski",
+      "4. Armia | Friedrich Sixt von Armin"
+     ]
+    }
+   ],
+   "zrodlo": "Wikipedia, składy dowództw w hasłach o bitwach i armiach",
+   "kalendarz": false,
+   "wazna": true,
+   "en": {
+    "tytul": "Commanders",
+    "podtytul": "July – November 1917",
+    "zrodlo": "Wikipedia, commanders listed in the articles on the battles and armies",
+    "kolumny": [
+     {
+      "nazwa": "Britain and France",
+      "wiersze": [
+       "British forces | Douglas Haig",
+       "5th Army | Hubert Gough",
+       "2nd Army | Herbert Plumer",
+       "French 1st Army | François Anthoine",
+       "Canadian Corps | Arthur Currie"
+      ]
+     },
+     {
+      "nazwa": "Germany",
+      "wiersze": [
+       "Army group | Rupprecht of Bavaria",
+       "4th Army | Friedrich Sixt von Armin"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw127-2-3",
+   "tekst": "Haig chce dojść do wybrzeża Belgii. Po ponad trzech miesiącach front przesuwa się o kilka kilometrów.",
+   "kalendarz": "31 lipca 1917",
+   "kamera": true,
+   "zoom": 9,
+   "wazna": true,
+   "efekt": "ostrzal",
+   "portret": "media/portret-os-douglas-haig.jpg",
+   "portretPodpis": "Douglas Haig, naczelny dowódca wojsk brytyjskich we Francji",
+   "portretZrodlo": "Bain News Service, publisher · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:G%C3%A9n%C3%A9ral_Douglas_Haig.jpg",
+   "en": {
+    "tytul": "The Third Battle of Ypres (Passchendaele)",
+    "tekst": "Haig wants to reach the Belgian coast. After more than three months the front has moved by a few kilometres.",
+    "portretPodpis": "Douglas Haig, commander-in-chief of British forces in France",
+    "licznik": {
+     "opis": "men lost by the British"
+    }
+   },
+   "licznik": {
+    "do": 244897,
+    "opis": "ludzi traci armia brytyjska"
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Chateauwood.jpg?width=1280",
+   "tytul": "Australijczycy na kładkach w lesie Château",
+   "podpis": "Okolice Ypres, 29 października 1917 r.",
+   "zrodlo": "Frank Hurley · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Chateauwood.jpg",
+   "en": {
+    "tytul": "Australians on duckboards in Château Wood",
+    "podpis": "Near Ypres, 29 October 1917."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw127-2-3a",
+   "tekst": "O 3:50 rusza ofensywa pod Ypres. Pilckem pada, ale po południu zaczyna się czterodniowa ulewa.",
+   "kalendarz": "31 lipca – 2 sierpnia 1917",
+   "zoom": 9,
+   "en": {
+    "tytul": "The Battle of Pilckem Ridge",
+    "tekst": "At 3.50 a.m. the Ypres offensive begins. Pilckem falls, but in the afternoon a four-day downpour starts."
+   },
+   "odglosy": "deszcz"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/18pdrBoesinghe31July1917.jpg?width=1280",
+   "tytul": "Brytyjskie działo osiemnastofuntowe pod Boezinge",
+   "podpis": "31 lipca 1917 r., pierwszy dzień trzeciej bitwy pod Ypres.",
+   "zrodlo": "Ernest Brooks · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:18pdrBoesinghe31July1917.jpg",
+   "en": {
+    "tytul": "A British 18-pounder at Boezinge",
+    "podpis": "31 July 1917, the first day of the Third Battle of Ypres."
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/A_team_of_stretcher_bearers_struggle_through_deep_mud_to_carry_a_wounded_man_to_safety_near_Boesinghe_on_1_August_1917_during_the_Third_Battle_of_Ypres._Q5935.jpg?width=1280",
+   "tytul": "Sanitariusze niosą rannego przez głębokie błoto",
+   "podpis": "Okolice Boezinge, 1 sierpnia 1917 r.",
+   "zrodlo": "John Warwick Brooke · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:A_team_of_stretcher_bearers_struggle_through_deep_mud_to_carry_a_wounded_man_to_safety_near_Boesinghe_on_1_August_1917_during_the_Third_Battle_of_Ypres._Q5935.jpg",
+   "en": {
+    "tytul": "Stretcher bearers carry a wounded man through deep mud",
+    "podpis": "Near Boezinge, 1 August 1917."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw127-2-3b",
+   "tekst": "Brytyjczycy zajmują Langemarck, Francuzi Drie Grachten. Przy drodze do Menin atak odpierają schrony.",
+   "kalendarz": "16–18 sierpnia 1917",
+   "zoom": 9,
+   "en": {
+    "tytul": "The Battle of Langemarck",
+    "tekst": "The British take Langemarck, the French Drie Grachten. On the Menin Road pillboxes beat off the attack."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw127-2-3c",
+   "tekst": "Plumer atakuje krótkimi skokami. Artyleria rozbija jedenaście niemieckich kontrataków jednego dnia.",
+   "kalendarz": "20–25 września 1917",
+   "zoom": 9,
+   "en": {
+    "tytul": "The Battle of the Menin Road Ridge",
+    "tekst": "Plumer attacks in short steps. Artillery breaks up eleven German counter-attacks in one day."
+   },
+   "ostrzal": "artyleria"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Battle_of_Menin_Road_-_wounded_at_side_of_the_road.jpg?width=1280",
+   "tytul": "Ranni Australijczycy przy drodze do Menin",
+   "podpis": "20 września 1917 r.",
+   "zrodlo": "Frank Hurley · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Battle_of_Menin_Road_-_wounded_at_side_of_the_road.jpg",
+   "en": {
+    "tytul": "Wounded Australians beside the Menin Road",
+    "podpis": "20 September 1917."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw127-2-3d",
+   "tekst": "Australijczycy zajmują las Polygon i odpierają co najmniej siedem kontrataków jednego dnia.",
+   "kalendarz": "26 września – 3 października 1917",
+   "zoom": 9,
+   "en": {
+    "tytul": "The Battle of Polygon Wood",
+    "tekst": "The Australians take Polygon Wood and beat off at least seven counter-attacks in one day."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw127-2-3e",
+   "tekst": "Brytyjski wał ognia spada na Niemców szykujących własny atak. Grzbiet Broodseinde zostaje zdobyty.",
+   "kalendarz": "4 października 1917",
+   "zoom": 9,
+   "en": {
+    "tytul": "The Battle of Broodseinde",
+    "tekst": "The British barrage falls on Germans preparing an attack of their own. Broodseinde Ridge is taken.",
+    "licznik": {
+     "przed": "over",
+     "opis": "prisoners taken by the Allies"
+    }
+   },
+   "licznik": {
+    "przed": "ponad",
+    "do": 5000,
+    "opis": "jeńców biorą alianci"
+   },
+   "odglosy": "front"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/5thAustralianFieldAmbulanceBroodseinde4Oct1917.jpeg?width=1280",
+   "tytul": "Australijski ambulans polowy wywozi rannych kolejką",
+   "podpis": "Broodseinde, 4 października 1917 r.",
+   "zrodlo": "Frank Hurley · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:5thAustralianFieldAmbulanceBroodseinde4Oct1917.jpeg",
+   "en": {
+    "tytul": "An Australian field ambulance brings out the wounded by light railway",
+    "podpis": "Broodseinde, 4 October 1917."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw127-2-3f",
+   "tekst": "Błoto i zasieki zatrzymują szturm. 12 października ginie ponad 840 Nowozelandczyków.",
+   "kalendarz": "9–12 października 1917",
+   "zoom": 9,
+   "en": {
+    "tytul": "The Battle of Poelcappelle and the first assault on Passchendaele",
+    "tekst": "Mud and wire stop the assault. More than 840 New Zealanders are killed on 12 October.",
+    "notatka": "Show the mud at Passchendaele in the photograph. How could anyone move a wounded man through it?"
+   },
+   "odglosy": "deszcz",
+   "muzyka": "zalobna",
+   "notatka": "Pokaż na zdjęciu błoto pod Passchendaele. Jak się w nim poruszać z rannym?"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw127-2-3g",
+   "tekst": "Currie przewiduje 16 tys. strat. Kanadyjczycy zdobywają Passchendaele i tracą 15 654 żołnierzy.",
+   "kalendarz": "26 października – 10 listopada 1917",
+   "zoom": 9,
+   "wazna": true,
+   "licznik": {
+    "do": 15654,
+    "opis": "żołnierzy tracą Kanadyjczycy"
+   },
+   "portret": "media/portret-os-arthur-currie.jpg",
+   "portretPodpis": "Arthur Currie, dowódca Korpusu Kanadyjskiego",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:ArthurCurrie.jpg",
+   "en": {
+    "tytul": "The Canadians take Passchendaele",
+    "tekst": "Currie predicts 16,000 casualties. The Canadians take Passchendaele and lose 15,654 men.",
+    "licznik": {
+     "opis": "men lost by the Canadians"
+    },
+    "portretPodpis": "Arthur Currie, commander of the Canadian Corps"
+   },
+   "odglosy": "deszcz",
+   "muzyka": "glowna"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Second_Battle_of_Passchendaele_-_Barbed_wire_and_Mud.jpg?width=1280",
+   "tytul": "Błoto, woda i drut kolczasty pod Passchendaele",
+   "podpis": "Listopad 1917 r.",
+   "zrodlo": "William Rider-Rider · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Second_Battle_of_Passchendaele_-_Barbed_wire_and_Mud.jpg",
+   "en": {
+    "tytul": "Mud, water and barbed wire at Passchendaele",
+    "podpis": "November 1917."
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Second_Battle_of_Passchendaele_-_wounded.jpg?width=1280",
+   "tytul": "Sanitariusze z rannym wśród zalanych lejów",
+   "podpis": "Okolice Passchendaele, jesień 1917 r.",
+   "zrodlo": "William Rider-Rider · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Second_Battle_of_Passchendaele_-_wounded.jpg",
+   "en": {
+    "tytul": "Stretcher bearers with a wounded man among flooded shell holes",
+    "podpis": "Near Passchendaele, autumn 1917."
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "cytat",
+   "tekst": "Passchendaele było naprawdę jedną z największych klęsk tej wojny.",
+   "autor": "David Lloyd George",
+   "funkcja": "premier Wielkiej Brytanii w 1917 r., w pamiętnikach",
+   "data": "1938 r.",
+   "zrodlo": "„War Memoirs”, za: J. Terraine (Wikipedia, „Battle of Passchendaele”); tłumaczenie własne",
+   "kalendarz": false,
+   "en": {
+    "tekst": "Passchendaele was indeed one of the greatest disasters of the war.",
+    "autor": "David Lloyd George",
+    "funkcja": "British prime minister in 1917, in his memoirs",
+    "zrodlo": "“War Memoirs”, quoted in J. Terraine (Wikipedia, “Battle of Passchendaele”)"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw127-2-4",
+   "tekst": "Currie bierze wzgórze zamiast miasta. Kanadyjczycy odpierają pod Lens 21 kontrataków w cztery dni.",
+   "kalendarz": "15–25 sierpnia 1917",
+   "zoom": 8.6,
+   "en": {
+    "tytul": "The Canadians on Hill 70 at Lens",
+    "tekst": "Currie takes the hill instead of the city. At Lens the Canadians beat off 21 counter-attacks in four days."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw127-2-5",
+   "tekst": "Francuzi wracają na Mort-Homme. 24 sierpnia odzyskują pod Verdun całe wzgórze 304.",
+   "kalendarz": "20–26 sierpnia 1917",
+   "kamera": true,
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The French regain Mort-Homme and Hill 304",
+    "tekst": "The French return to Mort-Homme. On 24 August they regain all of Hill 304 at Verdun."
+   },
+   "odglosy": "front"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw127-2-6",
+   "tekst": "W Étaples ginie kpr. Wood, a tłum ściga żandarmów. Za udział w buncie rozstrzelany zostaje kpr. Short.",
+   "kalendarz": "9–12 września 1917",
+   "zoom": 6.4,
+   "odglosy": "tlum",
+   "en": {
+    "tytul": "Mutiny at the Étaples camp",
+    "tekst": "Cpl Wood is killed at Étaples, and a crowd chases the military police. Cpl Short is shot for his part in the mutiny."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw127-2-7",
+   "tekst": "W La Courtine rosyjska artyleria strzela do zbuntowanych rodaków. Ostatni poddają się 19 września.",
+   "kalendarz": "16–19 września 1917",
+   "zoom": 5.9,
+   "en": {
+    "tytul": "The Russian mutiny at La Courtine is crushed",
+    "tekst": "At La Courtine Russian artillery fires on mutinous fellow Russians. The last of them surrender on 19 September."
+   },
+   "muzyka": "napiecie"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw127-2-8",
+   "tekst": "Francuzi biorą fort Malmaison. Kilka dni później Niemcy opuszczają cały Chemin des Dames.",
+   "kalendarz": "23–27 października 1917",
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The Battle of La Malmaison",
+    "tekst": "The French take Fort Malmaison. A few days later the Germans abandon the whole Chemin des Dames."
+   },
+   "odglosy": "front"
+  },
+  {
+   "typ": "plansza",
+   "styl": "bilans",
+   "tytul": "Passchendaele",
+   "podtytul": "lipiec – listopad 1917",
+   "punkty": [
+    "Czas | Od 31 lipca do listopada",
+    "Brytyjczycy | Prawie 245 tys. straconych ludzi",
+    "Niemcy | Co najmniej 217 tys.",
+    "Front | Przesuwa się o kilka kilometrów"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "Passchendaele",
+    "podtytul": "July – November 1917",
+    "punkty": [
+     "Length | From 31 July to November",
+     "The British | Almost 245,000 casualties",
+     "The Germans | At least 217,000",
+     "The front | Moves by a few kilometres"
+    ]
+   }
+  },
+  {
+   "typ": "wyczysc",
+   "zostawObszary": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Cambrai",
+   "podtytul": "listopad – grudzień 1917",
+   "tekst": "Czołgi pierwszy raz ruszają w masie.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "bitwa",
+   "en": {
+    "tytul": "Cambrai",
+    "podtytul": "November – December 1917",
+    "tekst": "Tanks attack in mass for the first time."
+   }
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    50.1,
+    3.1
+   ],
+   "zoom": 7.5,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw127-3-1",
+   "tekst": "Czołgi przełamują Linię Hindenburga pod Cambrai. Dziesięć dni później kontratak odbiera większość zdobyczy.",
+   "kalendarz": "20 listopada – 7 grudnia 1917",
+   "kamera": true,
+   "zoom": 9,
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "portret": "media/portret-os-georg-von-der-marwitz.png",
+   "portretPodpis": "Georg von der Marwitz, dowódca niemieckiej 2. Armii",
+   "portretZrodlo": "Albert Meyer · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Georg_von_der_Marwitz_(c._1915).png",
+   "en": {
+    "tytul": "The Battle of Cambrai",
+    "tekst": "Tanks break the Hindenburg Line at Cambrai. Ten days later a counter-attack takes back most of the gains.",
+    "portretPodpis": "Georg von der Marwitz, commander of the German 2nd Army",
+    "licznik": {
+     "opis": "men lost by the British 3rd Army"
+    }
+   },
+   "licznik": {
+    "do": 44207,
+    "opis": "ludzi traci brytyjska 3. Armia"
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Battle_of_Cambrai%2C_November-december_1917_Q6291.jpg?width=1280",
+   "tytul": "Irlandzcy strzelcy idą na front pod Cambrai",
+   "podpis": "Droga do Ribécourt, 20 listopada 1917 r.",
+   "zrodlo": "John Warwick Brooke · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:The_Battle_of_Cambrai,_November-december_1917_Q6291.jpg",
+   "en": {
+    "tytul": "Irish riflemen move up at Cambrai",
+    "podpis": "The Ribécourt road, 20 November 1917."
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Battle_of_Cambrai%2C_November-december_1917_Q6282.jpg?width=1280",
+   "tytul": "Jeńcy niemieccy wyciągają rannych z podziemnego punktu opatrunkowego",
+   "podpis": "Okolice Trescault, 20 listopada 1917 r.",
+   "zrodlo": "John Warwick Brooke · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:The_Battle_of_Cambrai,_November-december_1917_Q6282.jpg",
+   "en": {
+    "tytul": "German prisoners haul the wounded up from an underground dressing station",
+    "podpis": "Near Trescault, 20 November 1917."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw127-3-1a",
+   "tekst": "O 6:20 rusza natarcie z 378 czołgami bojowymi. Linia Hindenburga pęka w kilka godzin.",
+   "kalendarz": "20 listopada 1917",
+   "zoom": 10,
+   "wazna": true,
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "20 listopada 1917",
+     "miejsce": "Havrincourt",
+     "gdzie": [
+      50.102,
+      3.072
+     ]
+    },
+    {
+     "data": "20 listopada 1917",
+     "miejsce": "Ribécourt",
+     "gdzie": [
+      50.104,
+      3.13
+     ]
+    },
+    {
+     "data": "20 listopada 1917",
+     "miejsce": "Marcoing",
+     "gdzie": [
+      50.112,
+      3.175
+     ]
+    }
+   ],
+   "portret": "media/portret-os-hugh-elles.jpg",
+   "portretPodpis": "Hugh Elles, dowódca brytyjskiego Korpusu Czołgów",
+   "portretZrodlo": "William Orpen · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Hugh_Elles_portrait_by_William_Orpen.jpg",
+   "en": {
+    "tytul": "British tanks → through the Hindenburg Line towards Cambrai",
+    "tekst": "At 6.20 a.m. an attack with 378 fighting tanks begins. The Hindenburg Line breaks within hours.",
+    "notatka": "Ask: what was missing to exploit the tanks' success?",
+    "daty": [
+     {
+      "miejsce": "Havrincourt"
+     },
+     {
+      "miejsce": "Ribécourt"
+     },
+     {
+      "miejsce": "Marcoing"
+     }
+    ],
+    "portretPodpis": "Hugh Elles, commander of the British Tank Corps"
+   },
+   "efekt": "czolgi",
+   "kamera": "sledz",
+   "rysowanie": 4,
+   "notatka": "Zapytaj: czego brakowało, żeby sukces czołgów wykorzystać?"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv_Bild_104-0941A%2C_Bei_Cambrai%2C_zerst%C3%B6rter_englischer_Panzer_Mark_I.jpg?width=1280",
+   "tytul": "Niemcy przy zdobytym brytyjskim czołgu",
+   "podpis": "Oddział zabiera czołg spod Bourlon, listopad 1917 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "link": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_104-0941A,_Bei_Cambrai,_zerst%C3%B6rter_englischer_Panzer_Mark_I.jpg",
+   "en": {
+    "tytul": "Germans with a captured British tank",
+    "podpis": "A unit takes a tank away from Bourlon, November 1917."
+   }
+  },
+  {
+   "typ": "pytanie",
+   "pytanie": "Czołgi przełamują linię. Czy Brytyjczycy utrzymają zdobyty teren?",
+   "odpowiedzi": [
+    "Tak, dojdą do Brukseli",
+    "Tak, zajmą Cambrai",
+    "Nie, większość stracą po dziesięciu dniach"
+   ],
+   "poprawna": 2,
+   "wyjasnienie": "30 listopada Niemcy uderzają na skrzydła klina.",
+   "kalendarz": false,
+   "en": {
+    "pytanie": "The tanks break the line. Will the British hold the ground they have won?",
+    "odpowiedzi": [
+     "Yes, they will reach Brussels",
+     "Yes, they will take Cambrai",
+     "No, they will lose most of it after ten days"
+    ],
+    "wyjasnienie": "On 30 November the Germans strike the flanks of the wedge."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw127-3-1b",
+   "tekst": "Brytyjczycy zajmują las Bourlon, ale nie mogą utrzymać wsi. 40. Dywizja traci 4189 żołnierzy.",
+   "kalendarz": "23–28 listopada 1917",
+   "zoom": 9,
+   "licznik": {
+    "do": 4189,
+    "opis": "żołnierzy traci 40. Dywizja"
+   },
+   "en": {
+    "tytul": "The fighting for Bourlon Wood",
+    "tekst": "The British take Bourlon Wood but cannot hold the village. The 40th Division loses 4,189 men.",
+    "licznik": {
+     "opis": "men lost by the 40th Division"
+    }
+   },
+   "kamera": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw127-3-1c",
+   "tekst": "Niemcy uderzają na skrzydła występu pod Cambrai. Pierwszego dnia biorą około 6000 jeńców i 158 dział.",
+   "kalendarz": "30 listopada – 5 grudnia 1917",
+   "zoom": 10,
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "30 listopada 1917",
+     "miejsce": "Villers-Guislain",
+     "gdzie": [
+      50.035,
+      3.147
+     ]
+    },
+    {
+     "data": "30 listopada 1917",
+     "miejsce": "Gouzeaucourt",
+     "gdzie": [
+      50.053,
+      3.119
+     ]
+    },
+    {
+     "data": "2 grudnia 1917",
+     "miejsce": "Masnières",
+     "gdzie": [
+      50.105,
+      3.201
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "The Germans → counter-attack at Cambrai",
+    "tekst": "The Germans strike the flanks of the Cambrai salient. On the first day they take about 6,000 prisoners and 158 guns.",
+    "daty": [
+     {
+      "miejsce": "Villers-Guislain"
+     },
+     {
+      "miejsce": "Gouzeaucourt"
+     },
+     {
+      "miejsce": "Masnières"
+     }
+    ]
+   },
+   "odglosy": "front"
+  },
+  {
+   "typ": "plansza",
+   "styl": "cytat",
+   "tekst": "Nie może więc już być mowy o spokojnych odcinkach frontu.",
+   "autor": "Rupprecht Bawarski",
+   "funkcja": "dowódca niemieckiej grupy armii, po ataku czołgów",
+   "data": "1917 r.",
+   "zrodlo": "za: Wikipedia, „Battle of Cambrai (1917)”; tłumaczenie własne",
+   "kalendarz": false,
+   "en": {
+    "tekst": "There can be no more mention, therefore, of quiet fronts.",
+    "autor": "Rupprecht of Bavaria",
+    "funkcja": "commander of a German army group, after the tank attack",
+    "zrodlo": "quoted in Wikipedia, “Battle of Cambrai (1917)”"
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Czekanie na Amerykanów",
+   "punkty": [
+    "XII 1917 | Rosja przestaje walczyć",
+    "III 1918 | Niemcy ruszają do wielkiej ofensywy",
+    "V 1918 | Amerykanie wygrywają pod Cantigny",
+    "VIII 1918 | Zaczyna się ofensywa stu dni"
+   ],
+   "tekst": "Obie strony są wyczerpane. Niemcy chcą rozstrzygnąć wojnę, zanim do Francji dotrą miliony Amerykanów.",
+   "zrodlo": "opisy wydarzeń w tej i następnych kronikach serii",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
+   "wazna": true,
+   "en": {
+    "rozdzial": "What came later",
+    "podtytul": "What came later",
+    "tytul": "Waiting for the Americans",
+    "punkty": [
+     "Dec 1917 | Russia stops fighting",
+     "Mar 1918 | The Germans launch a great offensive",
+     "May 1918 | The Americans win at Cantigny",
+     "Aug 1918 | The Hundred Days Offensive begins"
+    ],
+    "tekst": "Both sides are exhausted. Germany wants to decide the war before millions of Americans reach France.",
+    "zrodlo": "event descriptions in this and the following chronicles of the series"
+   }
+  },
+  {
+   "typ": "kolejnosc",
+   "tytul": "Co było pierwsze?",
+   "polecenie": "Ułóż wydarzenia od najwcześniejszego.",
+   "wydarzenia": [
+    "9 lutego 1917 | Niemcy → Linia Hindenburga (operacja Alberich)",
+    "9 kwietnia 1917 | Kanadyjczycy zdobywają grzbiet Vimy",
+    "16 kwietnia 1917 | Ofensywa Nivelle’a na Chemin des Dames",
+    "7 czerwca 1917 | Wybuch wielkich min pod grzbietem Messines",
+    "31 lipca 1917 | Bitwa o grzbiet Pilckem",
+    "26 października 1917 | Kanadyjczycy zdobywają Passchendaele",
+    "20 listopada 1917 | Czołgi brytyjskie → przez Linię Hindenburga w stronę Cambrai"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "What came first?",
+    "polecenie": "Arrange the events from the earliest.",
+    "wydarzenia": [
+     "9 February 1917 | The Germans → the Hindenburg Line (Operation Alberich)",
+     "9 April 1917 | The Canadians take Vimy Ridge",
+     "16 April 1917 | The Nivelle Offensive on the Chemin des Dames",
+     "7 June 1917 | The great mines explode under Messines Ridge",
+     "31 July 1917 | The Battle of Pilckem Ridge",
+     "26 October 1917 | The Canadians take Passchendaele",
+     "20 November 1917 | British tanks → through the Hindenburg Line towards Cambrai"
+    ]
+   }
+  },
+  {
+   "typ": "gra",
+   "tytul": "Gra na mapie",
+   "polecenie": "Gdzie toczyły się bitwy 1917 r.?",
+   "srodek": [
+    50.17,
+    3.26
+   ],
+   "zoom": 8,
+   "elementy": [
+    {
+     "nazwa": "Passchendaele",
+     "gdzie": [
+      50.9,
+      3.02
+     ]
+    },
+    {
+     "nazwa": "Arras",
+     "gdzie": [
+      50.29,
+      2.78
+     ]
+    },
+    {
+     "nazwa": "Chemin des Dames",
+     "gdzie": [
+      49.44,
+      3.75
+     ]
+    },
+    {
+     "nazwa": "Cambrai",
+     "gdzie": [
+      50.17,
+      3.23
+     ]
+    },
+    {
+     "nazwa": "Messines",
+     "gdzie": [
+      50.765,
+      2.9
+     ]
+    }
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "Map game",
+    "polecenie": "Where were the battles of 1917 fought?",
+    "elementy": [
+     {
+      "nazwa": "Passchendaele"
+     },
+     {
+      "nazwa": "Arras"
+     },
+     {
+      "nazwa": "Chemin des Dames"
+     },
+     {
+      "nazwa": "Cambrai"
+     },
+     {
+      "nazwa": "Messines"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Co zostawiają Niemcy, cofając się na Linię Hindenburga?",
+     "odpowiedzi": [
+      "Zapasy żywności",
+      "Zburzone wsie i drogi",
+      "Broń dla Francuzów"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Przesiedlają też 125 tys. mieszkańców."
+    },
+    {
+     "pytanie": "Kto zdobywa grzbiet Vimy?",
+     "odpowiedzi": [
+      "Kanadyjczycy",
+      "Portugalczycy",
+      "Włosi"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Cztery dywizje kanadyjskie pierwszy raz atakują razem."
+    },
+    {
+     "pytanie": "Po czym wybuchają bunty w armii francuskiej?",
+     "odpowiedzi": [
+      "Po bitwie pod Verdun",
+      "Po rozejmie w Brześciu",
+      "Po ofensywie Nivelle’a"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Żołnierze odmawiają powrotu do okopów, a dowództwo obejmuje Pétain."
+    },
+    {
+     "pytanie": "Jaki gaz pojawia się pod Ypres w lipcu 1917 r.?",
+     "odpowiedzi": [
+      "Chlor",
+      "Iperyt",
+      "Hel"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Parzy skórę i oczy, a jego nazwa pochodzi od miasta."
+    },
+    {
+     "pytanie": "Co przełamuje front pod Cambrai?",
+     "odpowiedzi": [
+      "Czołgi",
+      "Kawaleria",
+      "Sterowce"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Rusza 378 czołgów bojowych, ale kontratak odbiera większość zdobyczy."
+    }
+   ],
+   "en": {
+    "tytul": "Check yourself",
+    "pytania": [
+     {
+      "pytanie": "What do the Germans leave behind when they withdraw to the Hindenburg Line?",
+      "odpowiedzi": [
+       "Stores of food",
+       "Wrecked villages and roads",
+       "Weapons for the French"
+      ],
+      "wyjasnienie": "They also move 125,000 inhabitants away."
+     },
+     {
+      "pytanie": "Who takes Vimy Ridge?",
+      "odpowiedzi": [
+       "The Canadians",
+       "The Portuguese",
+       "The Italians"
+      ],
+      "wyjasnienie": "Four Canadian divisions attack together for the first time."
+     },
+     {
+      "pytanie": "After what do mutinies break out in the French army?",
+      "odpowiedzi": [
+       "After the Battle of Verdun",
+       "After the armistice of Brest-Litovsk",
+       "After the Nivelle Offensive"
+      ],
+      "wyjasnienie": "Soldiers refuse to return to the trenches, and Pétain takes command."
+     },
+     {
+      "pytanie": "Which gas appears at Ypres in July 1917?",
+      "odpowiedzi": [
+       "Chlorine",
+       "Mustard gas",
+       "Helium"
+      ],
+      "wyjasnienie": "It burns the skin and eyes. In several languages it is named after the town."
+     },
+     {
+      "pytanie": "What breaks the front at Cambrai?",
+      "odpowiedzi": [
+       "Tanks",
+       "Cavalry",
+       "Airships"
+      ],
+      "wyjasnienie": "378 fighting tanks set off, but a counter-attack takes back most of the gains."
+     }
+    ]
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "napisy",
+   "kalendarz": false,
+   "wazna": true,
+   "czas": 20
+  }
+ ],
+ "pytaniaOtwarte": [
+  "Dlaczego Niemcy sami oddali teren na początku 1917 r.?",
+  "Jakie nowe bronie zmieniły wojnę na zachodzie w 1917 r.?"
+ ],
+ "en": {
+  "tytul": "The Western Front in 1917",
+  "slownik": [
+   "mustard gas | a blistering gas, also called yperite",
+   "counter-attack, counter-attacks | a blow struck by the defender against an attacking enemy"
+  ],
+  "pytaniaOtwarte": [
+   "Why did the Germans give up ground of their own accord in early 1917?",
+   "Which new weapons changed the war in the west in 1917?"
+  ],
+  "wlasne": {
+   "iw127-1-1": {
+    "nazwa": "The Germans → the Hindenburg Line (Operation Alberich)"
+   },
+   "iw127-1-2": {
+    "nazwa": "The Battle of Arras"
+   },
+   "iw127-1-2a": {
+    "nazwa": "The Canadians take Vimy Ridge"
+   },
+   "iw127-1-2b": {
+    "nazwa": "The fighting for Monchy-le-Preux"
+   },
+   "iw127-1-2c": {
+    "nazwa": "The Australians at Bullecourt"
+   },
+   "iw127-1-3": {
+    "nazwa": "The Nivelle Offensive on the Chemin des Dames"
+   },
+   "iw127-1-3b": {
+    "nazwa": "The first French tanks at Berry-au-Bac"
+   },
+   "iw127-1-3a": {
+    "nazwa": "The Russian brigades at Courcy"
+   },
+   "iw127-1-3c": {
+    "nazwa": "The Battle of the Hills in Champagne"
+   },
+   "iw127-1-4": {
+    "nazwa": "Mutinies in the French army"
+   },
+   "iw127-1-5": {
+    "nazwa": "Gen. Pétain becomes commander-in-chief of the French army"
+   },
+   "iw127-1-6": {
+    "nazwa": "The Battle of Messines"
+   },
+   "iw127-1-6a": {
+    "nazwa": "The great mines explode under Messines Ridge"
+   },
+   "iw127-2-1": {
+    "nazwa": "The German attack at Nieuwpoort"
+   },
+   "iw127-2-2": {
+    "nazwa": "Mustard gas is used for the first time at Ypres"
+   },
+   "iw127-2-3": {
+    "nazwa": "The Third Battle of Ypres (Passchendaele)"
+   },
+   "iw127-2-3a": {
+    "nazwa": "The Battle of Pilckem Ridge"
+   },
+   "iw127-2-3b": {
+    "nazwa": "The Battle of Langemarck"
+   },
+   "iw127-2-3c": {
+    "nazwa": "The Battle of the Menin Road Ridge"
+   },
+   "iw127-2-3d": {
+    "nazwa": "The Battle of Polygon Wood"
+   },
+   "iw127-2-3e": {
+    "nazwa": "The Battle of Broodseinde"
+   },
+   "iw127-2-3f": {
+    "nazwa": "The Battle of Poelcappelle and the first assault on Passchendaele"
+   },
+   "iw127-2-3g": {
+    "nazwa": "The Canadians take Passchendaele"
+   },
+   "iw127-2-4": {
+    "nazwa": "The Canadians on Hill 70 at Lens"
+   },
+   "iw127-2-5": {
+    "nazwa": "The French regain Mort-Homme and Hill 304"
+   },
+   "iw127-2-6": {
+    "nazwa": "Mutiny at the Étaples camp"
+   },
+   "iw127-2-7": {
+    "nazwa": "The Russian mutiny at La Courtine is crushed"
+   },
+   "iw127-2-8": {
+    "nazwa": "The Battle of La Malmaison"
+   },
+   "iw127-3-1": {
+    "nazwa": "The Battle of Cambrai"
+   },
+   "iw127-3-1a": {
+    "nazwa": "British tanks → through the Hindenburg Line towards Cambrai"
+   },
+   "iw127-3-1b": {
+    "nazwa": "The fighting for Bourlon Wood"
+   },
+   "iw127-3-1c": {
+    "nazwa": "The Germans → counter-attack at Cambrai"
+   }
+  }
+ }
+}

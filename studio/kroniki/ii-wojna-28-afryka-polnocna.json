@@ -27,7 +27,8 @@
    "kroki": [
     "w28-1-3"
    ],
-   "id": "m1"
+   "id": "m1",
+   "gotowe": "studio/kroniki/media/portret-graziani.jpg"
   },
   {
    "rodzaj": "portret",
@@ -37,7 +38,8 @@
    "kroki": [
     "w28-1-4"
    ],
-   "id": "m2"
+   "id": "m2",
+   "gotowe": "studio/kroniki/media/portret-wavell.jpg"
   },
   {
    "rodzaj": "portret",
@@ -45,9 +47,10 @@
    "tytul": "gen. Richard O’Connor",
    "szukaj": "Richard O'Connor general",
    "kroki": [
-    "w28-1-4a"
+    "w28-2-3"
    ],
-   "id": "m3"
+   "id": "m3",
+   "gotowe": "studio/kroniki/media/portret-oconnor.jpg"
   },
   {
    "rodzaj": "portret",
@@ -55,14 +58,10 @@
    "tytul": "gen. Erwin Rommel",
    "szukaj": "Erwin Rommel 1942",
    "kroki": [
-    "w28-2-1",
-    "w28-2-2",
-    "w28-3-1c",
-    "w28-3-4",
-    "w28-3-6",
-    "w28-5-8"
+    "w28-2-1"
    ],
-   "id": "m4"
+   "id": "m4",
+   "gotowe": "studio/kroniki/media/portret-erwin-rommel.jpg"
   },
   {
    "rodzaj": "portret",
@@ -70,10 +69,10 @@
    "tytul": "gen. Claude Auchinleck",
    "szukaj": "Claude Auchinleck",
    "kroki": [
-    "w28-2-7",
-    "w28-4-1"
+    "w28-2-7"
    ],
-   "id": "m5"
+   "id": "m5",
+   "gotowe": "studio/kroniki/media/portret-auchinleck.jpg"
   },
   {
    "rodzaj": "portret",
@@ -81,10 +80,10 @@
    "tytul": "gen. Stanisław Kopański",
    "szukaj": "Stanisław Kopański",
    "kroki": [
-    "w28-2-4b",
-    "w28-3-3"
+    "w28-2-4b"
    ],
-   "id": "m6"
+   "id": "m6",
+   "gotowe": "studio/kroniki/media/portret-kopanski.jpg"
   },
   {
    "rodzaj": "portret",
@@ -92,22 +91,10 @@
    "tytul": "gen. Bernard Montgomery",
    "szukaj": "Bernard Montgomery 1943",
    "kroki": [
-    "w28-4-2",
-    "w28-4-5",
-    "w28-5-9"
+    "w28-4-2"
    ],
-   "id": "m7"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "michal",
-   "tytul": "król Michał I",
-   "szukaj": "Michael I of Romania 1944",
-   "kroki": [
-    "w28-4-6",
-    "w28-5-3"
-   ],
-   "id": "m8"
+   "id": "m7",
+   "gotowe": "studio/kroniki/media/portret-montgomery.jpg"
   },
   {
    "rodzaj": "portret",
@@ -117,7 +104,8 @@
    "kroki": [
     "w28-5-1"
    ],
-   "id": "m9"
+   "id": "m9",
+   "gotowe": "studio/kroniki/media/portret-eisenhower.jpg"
   },
   {
    "rodzaj": "portret",
@@ -127,7 +115,8 @@
    "kroki": [
     "w28-5-2"
    ],
-   "id": "m10"
+   "id": "m10",
+   "gotowe": "studio/kroniki/media/portret-darlan.jpg"
   },
   {
    "rodzaj": "portret",
@@ -137,7 +126,8 @@
    "kroki": [
     "w28-5-6"
    ],
-   "id": "m11"
+   "id": "m11",
+   "gotowe": "studio/kroniki/media/portret-roosevelt.jpg"
   },
   {
    "rodzaj": "portret",
@@ -145,9 +135,10 @@
    "tytul": "Winston Churchill",
    "szukaj": "Winston Churchill 1941",
    "kroki": [
-    "w28-5-6"
+    "w28-3-6"
    ],
-   "id": "m12"
+   "id": "m12",
+   "gotowe": "studio/kroniki/media/portret-churchill.jpg"
   },
   {
    "rodzaj": "portret",
@@ -157,7 +148,8 @@
    "kroki": [
     "w28-5-10"
    ],
-   "id": "m13"
+   "id": "m13",
+   "gotowe": "studio/kroniki/media/portret-patton.jpg"
   },
   {
    "rodzaj": "portret",
@@ -167,7 +159,8 @@
    "kroki": [
     "w28-5-14"
    ],
-   "id": "m14"
+   "id": "m14",
+   "gotowe": "studio/kroniki/media/portret-arnim.jpg"
   },
   {
    "rodzaj": "portret",
@@ -177,8 +170,18 @@
    "kroki": [
     "w28-6-6"
    ],
-   "id": "m15"
+   "id": "m15",
+   "gotowe": "studio/kroniki/media/portret-degaulle.jpg"
   }
+ ],
+ "slownik": [
+  "depresja, depresją | teren położony niżej niż poziom morza",
+  "kapitulacja, podda się bez warunków | złożenie broni przez pokonane wojsko",
+  "Gurkhowie | żołnierze z Nepalu w brytyjskiej armii",
+  "Vichy | rząd Francji, który po klęsce w 1940 r. słuchał Niemiec",
+  "miny, minach, pola minowe | ładunki ukryte w ziemi, wybuchają pod nogą lub gąsienicą",
+  "bagnety | długie noże zakładane na karabin",
+  "tyfusu | groźna choroba, którą roznoszą wszy"
  ],
  "wlasne": [
   {
@@ -281,7 +284,7 @@
    "pkt": [
     [
      31.3,
-     27.0
+     27
     ],
     [
      31.55,
@@ -289,7 +292,7 @@
     ],
     [
      31.7,
-     25.0
+     25
     ],
     [
      32.05,
@@ -395,7 +398,7 @@
      13.3
     ],
     [
-     35.0,
+     35,
      12.5
     ],
     [
@@ -463,7 +466,7 @@
      22.2
     ],
     [
-     32.0,
+     32,
      23.6
     ],
     [
@@ -570,7 +573,7 @@
    "nazwa": "Operacja Battleaxe",
    "data": "15–17 czerwca 1941 r.",
    "lat": 31.6,
-   "lng": 25.0,
+   "lng": 25,
    "symbol": "czolg",
    "kolor": "#ff5252",
    "panstwa": [
@@ -615,7 +618,7 @@
     ],
     [
      31.9,
-     28.0
+     28
     ],
     [
      32.4,
@@ -677,8 +680,8 @@
      24.15
     ],
     [
-     32.0,
-     24.0
+     32,
+     24
     ]
    ],
    "kolor": "#00e5ff",
@@ -728,7 +731,7 @@
    "nazwa": "Początek operacji Crusader",
    "data": "18 listopada 1941 r. (operacja trwała do połowy stycznia 1942 r.)",
    "lat": 31.4,
-   "lng": 25.0,
+   "lng": 25,
    "symbol": "ofensywa",
    "kolor": "#ff5252",
    "panstwa": [
@@ -859,7 +862,7 @@
    "nr": "28.3.5",
    "nazwa": "Bitwa pod Gazalą",
    "data": "26 maja – 21 czerwca 1942 r.",
-   "lat": 32.0,
+   "lat": 32,
    "lng": 23.35,
    "symbol": "bitwa",
    "kolor": "#ff5252",
@@ -999,7 +1002,7 @@
    "nazwa": "Nieudany rajd na Tobruk",
    "data": "noc z 13 na 14 września 1942 r.",
    "lat": 32.08,
-   "lng": 24.0,
+   "lng": 24,
    "symbol": "odrzucenie",
    "kolor": "#ff5252",
    "panstwa": [
@@ -1239,7 +1242,7 @@
    "data": "od 9 listopada 1942 r.",
    "pkt": [
     [
-     38.0,
+     38,
      12.5
     ],
     [
@@ -1685,10 +1688,10 @@
   {
    "typ": "kamera",
    "srodek": [
-    32.0,
-    20.0
+    32,
+    20
    ],
-   "zoom": 5.0,
+   "zoom": 5,
    "lot": 0,
    "kalendarz": false
   },
@@ -2254,39 +2257,82 @@
    "typ": "obiekt",
    "id": "w28-1-1",
    "tekst": "Dzień po wejściu Włoch do wojny Brytyjczycy przecinają druty na granicy.",
-   "kalendarz": "11 czerwca 1940"
+   "kalendarz": "11 czerwca 1940",
+   "efekt": "karabin"
   },
   {
    "typ": "obiekt",
    "id": "w28-1-2",
    "tekst": "Własna artyleria zestrzeliwuje samolot włoskiego marszałka. Ginie jeden z twórców faszyzmu.",
    "kalendarz": "28 czerwca 1940",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch",
+   "portret": "studio/kroniki/media/portret-balbo.jpg",
+   "portretPodpis": "marsz. Italo Balbo",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Italio_Balbo_in_the_mountains.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w28-1-3",
    "tekst": "Włosi przechodzą 90 kilometrów w cztery dni, okopują się i czekają.",
-   "kalendarz": "13 września 1940"
+   "kalendarz": "13 września 1940",
+   "zeton": "ciezarowka",
+   "odglosy": "wiatr",
+   "daty": [
+    {
+     "data": "16 września 1940",
+     "miejsce": "Sidi Barrani",
+     "gdzie": [
+      31.61,
+      25.93
+     ]
+    }
+   ],
+   "portret": "studio/kroniki/media/portret-graziani.jpg",
+   "portretPodpis": "marsz. Rodolfo Graziani",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Rodolfo_Graziani_1940_(Retouched).jpg"
   },
   {
    "typ": "obiekt",
    "id": "w28-1-4",
    "tekst": "Miało być kilka dni wypadu, a wychodzi wielkie zwycięstwo. Do niewoli idzie 130 tysięcy Włochów.",
    "kalendarz": "9 grudnia 1940",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "licznik": {
+    "do": 38300,
+    "opis": "jeńców w pierwsze trzy dni"
+   },
+   "portret": "studio/kroniki/media/portret-wavell.jpg",
+   "portretPodpis": "gen. Archibald Wavell",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Archibald_Wavell2.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w28-1-4a",
    "tekst": "30 tysięcy żołnierzy pędzi przed sobą całą armię.",
-   "kalendarz": "9 grudnia 1940"
+   "kalendarz": "9 grudnia 1940",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "10 grudnia 1940",
+     "miejsce": "Sidi Barrani",
+     "gdzie": [
+      31.61,
+      25.93
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
    "id": "w28-1-5",
    "tekst": "Australijczycy przełamują fosy i druty. Żołnierze są zdziwieni kolejkami jeńców.",
-   "kalendarz": "3 stycznia 1941"
+   "kalendarz": "3–5 stycznia 1941",
+   "ostrzal": "artyleria"
   },
   {
    "typ": "zdjecie",
@@ -2307,7 +2353,11 @@
    "id": "w28-1-7",
    "tekst": "Czołgi skracają drogę przez pustynię i zamykają Włochom jedyną szosę.",
    "kalendarz": "5 lutego 1941",
-   "wazna": true
+   "wazna": true,
+   "okrazenie": {
+    "promien": 14
+   },
+   "efekt": "czolgi"
   },
   {
    "typ": "wyczysc",
@@ -2326,10 +2376,10 @@
   {
    "typ": "kamera",
    "srodek": [
-    32.0,
-    22.0
+    32,
+    22
    ],
-   "zoom": 6.0,
+   "zoom": 6,
    "lot": 2.2
   },
   {
@@ -2888,7 +2938,13 @@
    "kamera": true,
    "zoom": 5.8,
    "kalendarz": "12 lutego 1941",
-   "wazna": true
+   "wazna": true,
+   "zeton": "okret",
+   "odglosy": "morze",
+   "portret": "studio/kroniki/media/portret-erwin-rommel.jpg",
+   "portretPodpis": "gen. Erwin Rommel",
+   "portretZrodlo": "Winkelmann · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-J16362,_Erwin_Rommel.jpg"
   },
   {
    "typ": "kamera",
@@ -2896,7 +2952,7 @@
     31.25,
     22.200000000000003
    ],
-   "zoom": 6.0,
+   "zoom": 6,
    "lot": 1.8
   },
   {
@@ -2905,7 +2961,19 @@
    "tekst": "Miał się tylko bronić. W trzy tygodnie odbiera wszystko, co Włosi stracili.",
    "kamera": false,
    "kalendarz": "24 marca 1941",
-   "wazna": true
+   "wazna": true,
+   "zeton": "czolg",
+   "odglosy": "wiatr",
+   "daty": [
+    {
+     "data": "4 kwietnia 1941",
+     "miejsce": "Bengazi",
+     "gdzie": [
+      32.12,
+      20.07
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2920,14 +2988,26 @@
    "id": "w28-2-3",
    "tekst": "Niemiecki patrol zatrzymuje nocą samochód. W środku siedzą dwaj brytyjscy generałowie.",
    "kalendarz": "6 kwietnia 1941",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-oconnor.jpg",
+   "portretPodpis": "gen. Richard O’Connor",
+   "portretZrodlo": "Hewitt, fotograf armii brytyjskiej · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:RichardO%27Connor.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w28-2-4",
    "tekst": "Tobruk broni się osiem miesięcy. Niemcy nazwali obrońców „szczurami”, a oni zrobili z tego odznakę.",
    "kalendarz": "11 kwietnia 1941",
-   "wazna": true
+   "wazna": true,
+   "okrazenie": {
+    "promien": 14
+   },
+   "ostrzal": "bomby",
+   "licznik": {
+    "do": 832,
+    "opis": "zabitych w australijskiej dywizji i jej oddziałach"
+   }
   },
   {
    "typ": "zdjecie",
@@ -2956,7 +3036,8 @@
    "id": "w28-2-6",
    "tekst": "Niemieckie działa przeciwlotnicze rozbijają brytyjskie czołgi z dwóch kilometrów.",
    "kalendarz": "15 czerwca 1941",
-   "wazna": true
+   "wazna": true,
+   "efekt": "czolgi"
   },
   {
    "typ": "obiekt",
@@ -2964,7 +3045,11 @@
    "tekst": "Churchill traci cierpliwość i zmienia dowódcę.",
    "kamera": true,
    "zoom": 5.8,
-   "kalendarz": "5 lipca 1941"
+   "kalendarz": "5 lipca 1941",
+   "portret": "studio/kroniki/media/portret-auchinleck.jpg",
+   "portretPodpis": "gen. Claude Auchinleck",
+   "portretZrodlo": "Palmer, fotograf armii brytyjskiej · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Auchinleck.jpg"
   },
   {
    "typ": "obiekt",
@@ -2973,7 +3058,21 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "19 sierpnia 1941",
-   "wazna": true
+   "wazna": true,
+   "zeton": "okret",
+   "odglosy": "morze",
+   "portret": "studio/kroniki/media/portret-kopanski.jpg",
+   "portretPodpis": "gen. Stanisław Kopański",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Kopanski_Stanislaw.jpg"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/sikorski-tobruk-1941.jpg",
+   "tytul": "Sikorski w Tobruku",
+   "podpis": "Generał u żołnierzy Brygady Karpackiej, listopad 1941 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:General_Sikorski_visit.jpg"
   },
   {
    "typ": "zdjecie",
@@ -3001,9 +3100,9 @@
    "typ": "kamera",
    "srodek": [
     31.8,
-    23.0
+    23
    ],
-   "zoom": 6.0,
+   "zoom": 6,
    "lot": 2.2
   },
   {
@@ -3013,7 +3112,9 @@
    "kamera": true,
    "zoom": 6.8,
    "kalendarz": "14 listopada 1941",
-   "wazna": true
+   "wazna": true,
+   "efekt": "karabin",
+   "odglosy": "deszcz"
   },
   {
    "typ": "kamera",
@@ -3029,7 +3130,8 @@
    "id": "w28-3-1a",
    "tekst": "Brytyjczycy mają ponad 700 czołgów i chcą przebić się do Tobruku.",
    "kamera": false,
-   "kalendarz": "18 listopada 1941"
+   "kalendarz": "18 listopada 1941",
+   "zeton": "czolg"
   },
   {
    "typ": "obiekt",
@@ -3050,20 +3152,29 @@
    "typ": "obiekt",
    "id": "w28-3-1b",
    "tekst": "Obie strony gubią się w kurzu i strzelają do swoich. Pole zapełniają wraki.",
-   "kalendarz": "19 listopada 1941"
+   "kalendarz": "19 listopada 1941",
+   "ostrzal": "artyleria",
+   "efekt": "czolgi"
   },
   {
    "typ": "obiekt",
    "id": "w28-3-1c",
    "tekst": "Rommel sam prowadzi szarżę na tyły wroga. Brytyjczycy jednak się nie cofają.",
-   "kalendarz": "24 listopada 1941"
+   "kalendarz": "24 listopada 1941",
+   "zeton": "czolg"
   },
   {
    "typ": "obiekt",
    "id": "w28-3-3",
    "tekst": "Polacy przełamują włoskie pozycje na bagnety. Tobruk jest wolny, a Oś się cofa.",
    "kalendarz": "13 grudnia 1941",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal",
+   "licznik": {
+    "do": 1693,
+    "opis": "jeńców biorą Polacy (ich własne dane)"
+   }
   },
   {
    "typ": "rok",
@@ -3594,21 +3705,32 @@
    "typ": "obiekt",
    "id": "w28-3-4",
    "tekst": "Rommel dostaje nowe czołgi i od razu wraca. W dwa tygodnie odzyskuje całą prowincję.",
-   "kalendarz": "21 stycznia 1942"
+   "kalendarz": "21 stycznia 1942",
+   "zeton": "czolg"
   },
   {
    "typ": "obiekt",
    "id": "w28-3-5",
    "tekst": "Rommel obchodzi pola minowe od południa i prawie wpada w pułapkę. Wygrywa jednak szybkością.",
    "kalendarz": "26 maja 1942",
-   "wazna": true
+   "wazna": true,
+   "efekt": "czolgi",
+   "odglosy": "wiatr"
   },
   {
    "typ": "obiekt",
    "id": "w28-3-5a",
    "tekst": "Wolni Francuzi bronią się dwa tygodnie na pustkowiu. Cały świat słyszy: Francja znowu walczy.",
    "kalendarz": "27 maja 1942",
-   "wazna": true
+   "wazna": true,
+   "okrazenie": {
+    "promien": 10
+   },
+   "ostrzal": "bomby",
+   "licznik": {
+    "do": 131,
+    "opis": "zabitych Francuzów"
+   }
   },
   {
    "typ": "zdjecie",
@@ -3623,7 +3745,20 @@
    "id": "w28-3-6",
    "tekst": "Tobruk pada w jeden dzień. Churchill dowiaduje się o tym przy biurku Roosevelta.",
    "kalendarz": "20 czerwca 1942",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     32.6,
+     24
+    ],
+    "ile": 5
+   },
+   "efekt": "samoloty",
+   "portret": "studio/kroniki/media/portret-churchill.jpg",
+   "portretPodpis": "premier Winston Churchill",
+   "portretZrodlo": "brytyjskie Ministerstwo Informacji · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Winston_Churchill_C3519635.jpg"
   },
   {
    "typ": "obiekt",
@@ -3646,12 +3781,42 @@
    "muzyka": "epicka"
   },
   {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Dowódcy pod El Alamein",
+   "podtytul": "październik 1942 r.",
+   "kolumny": [
+    {
+     "nazwa": "Alianci",
+     "flaga": "gb",
+     "wiersze": [
+      "Bliski Wschód | gen. Harold Alexander",
+      "8. Armia | gen. Bernard Montgomery",
+      "30. Korpus, piechota | gen. Oliver Leese",
+      "10. Korpus, czołgi | gen. Herbert Lumsden"
+     ]
+    },
+    {
+     "nazwa": "Oś",
+     "flaga": "de_nazi",
+     "wiersze": [
+      "Armia Pancerna „Afryka” | Erwin Rommel",
+      "W zastępstwie Rommla | Georg Stumme",
+      "Afrika Korps | Wilhelm von Thoma",
+      "Zwierzchnik włoski | Ugo Cavallero"
+     ]
+    }
+   ],
+   "zrodlo": "Imperial War Museums; National Army Museum, Londyn",
+   "kalendarz": false
+  },
+  {
    "typ": "kamera",
    "srodek": [
     30.7,
     28.6
    ],
-   "zoom": 7.0,
+   "zoom": 7,
    "lot": 2.2
   },
   {
@@ -3659,20 +3824,33 @@
    "id": "w28-4-1",
    "tekst": "Do Aleksandrii zostało sto kilometrów. Rommel nie ma już sił ani paliwa.",
    "kalendarz": "1 lipca 1942",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria"
   },
   {
    "typ": "obiekt",
    "id": "w28-4-2",
    "tekst": "Nowy dowódca zapowiada: nie będzie żadnego odwrotu. Czeka i gromadzi czołgi.",
    "kalendarz": "13 sierpnia 1942",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-montgomery.jpg",
+   "portretPodpis": "gen. Bernard Montgomery",
+   "portretZrodlo": "Edward Malindine (prawdopodobnie) · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:General_Sir_Bernard_Montgomery_in_England,_1943_TR1036.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w28-4-3",
    "tekst": "Ostatni atak Rommla utyka na minach. Samoloty bombardują go bez przerwy.",
-   "kalendarz": "30 sierpnia 1942"
+   "kalendarz": "30 sierpnia 1942",
+   "nalot": {
+    "z": [
+     30.3,
+     29.6
+    ],
+    "ile": 5
+   },
+   "efekt": "samoloty"
   },
   {
    "typ": "obiekt",
@@ -3680,16 +3858,31 @@
    "tekst": "Śmiały rajd kończy się klęską. Brytyjczycy tracą trzy okręty i kilkuset ludzi.",
    "kamera": true,
    "zoom": 6.6,
-   "kalendarz": "13 września 1942"
+   "kalendarz": "13 września 1942",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
    "id": "w28-4-5",
    "tekst": "Prawie tysiąc dział strzela naraz. Po 12 dniach front Osi pęka.",
    "kamera": true,
-   "zoom": 7.0,
+   "zoom": 7,
    "kalendarz": "23 października 1942",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal",
+   "licznik": {
+    "do": 13560,
+    "opis": "zabitych, rannych i zaginionych traci 8. Armia"
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/el-alamein-mina-1942.jpg",
+   "tytul": "Pole minowe pod El Alamein",
+   "podpis": "Mina wybucha obok brytyjskiej ciężarówki, październik 1942 r.",
+   "zrodlo": "Mapham, fotograf armii brytyjskiej · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:A_mine_explodes_close_to_a_British_truck_as_it_carries_infantry_through_enemy_minefields_and_wire_to_the_new_front_lines.jpg"
   },
   {
    "typ": "zdjecie",
@@ -3703,7 +3896,8 @@
    "typ": "obiekt",
    "id": "w28-4-5a",
    "tekst": "Brytyjczycy tracą setki czołgów, ale mają ich więcej. Rommel ma na koniec kilkadziesiąt.",
-   "kalendarz": "1 listopada 1942"
+   "kalendarz": "1 listopada 1942",
+   "efekt": "czolgi"
   },
   {
    "typ": "zdjecie",
@@ -3720,7 +3914,26 @@
    "kamera": true,
    "zoom": 5.8,
    "kalendarz": "5 listopada 1942",
-   "wazna": true
+   "wazna": true,
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "13 listopada 1942",
+     "miejsce": "Tobruk",
+     "gdzie": [
+      32.08,
+      23.96
+     ]
+    },
+    {
+     "data": "20 listopada 1942",
+     "miejsce": "Bengazi",
+     "gdzie": [
+      32.12,
+      20.07
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -3761,7 +3974,7 @@
    "typ": "kamera",
    "srodek": [
     34.5,
-    1.0
+    1
    ],
    "zoom": 5.4,
    "lot": 2.2
@@ -3771,7 +3984,12 @@
    "id": "w28-5-1",
    "tekst": "Ponad 100 tysięcy żołnierzy ląduje w trzech miejscach. Część okrętów płynie prosto z Ameryki.",
    "kalendarz": "8 listopada 1942",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "morze",
+   "portret": "studio/kroniki/media/portret-eisenhower.jpg",
+   "portretPodpis": "gen. Dwight Eisenhower",
+   "portretZrodlo": "armia USA · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:(Photograph_of_General_Dwight_D._Eisenhower,_Supreme_Commander,_Allied_Forces)_-_DPLA_-_a3e37bf6d0855a74fe2833dde579e9d0.jpg"
   },
   {
    "typ": "obiekt",
@@ -3795,7 +4013,9 @@
    "tekst": "Francuskie okręty walczą trzy dni z Amerykanami, choć nikt tego nie chciał.",
    "kamera": true,
    "zoom": 6.2,
-   "kalendarz": "8 listopada 1942"
+   "kalendarz": "8 listopada 1942",
+   "efekt": "ostrzal",
+   "odglosy": "morze"
   },
   {
    "typ": "kamera",
@@ -3803,7 +4023,7 @@
     37.475,
     11.585
    ],
-   "zoom": 6.0,
+   "zoom": 6,
    "lot": 1.8
   },
   {
@@ -3812,7 +4032,9 @@
    "tekst": "Niemcy lądują w Tunezji, zanim alianci zdążą tam dojechać.",
    "kamera": false,
    "kalendarz": "9 listopada 1942",
-   "wazna": true
+   "wazna": true,
+   "zeton": "samolot",
+   "efekt": "samoloty"
   },
   {
    "typ": "obiekt",
@@ -3829,7 +4051,11 @@
    "kamera": true,
    "zoom": 5.8,
    "kalendarz": "10 listopada 1942",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-darlan.jpg",
+   "portretPodpis": "adm. François Darlan",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Darlan.jpg"
   },
   {
    "typ": "obiekt",
@@ -3837,14 +4063,15 @@
    "tekst": "Do Tunisu brakuje 20 kilometrów. Zatrzymują ich błoto, deszcz i niemieckie czołgi.",
    "kamera": true,
    "zoom": 6.8,
-   "kalendarz": "11 listopada 1942"
+   "kalendarz": "11 listopada 1942",
+   "odglosy": "deszcz"
   },
   {
    "typ": "obiekt",
    "id": "w28-5-5",
    "tekst": "W Wigilię admirał ginie z ręki młodego Francuza. Dla aliantów znika kłopot.",
    "kamera": true,
-   "zoom": 6.0,
+   "zoom": 6,
    "kalendarz": "24 grudnia 1942",
    "wazna": true
   },
@@ -3855,7 +4082,11 @@
    "kamera": true,
    "zoom": 5.6,
    "kalendarz": "14 stycznia 1943",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-roosevelt.jpg",
+   "portretPodpis": "prezydent Franklin D. Roosevelt",
+   "portretZrodlo": "Leon Perskie · Wikimedia Commons, CC BY 2.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:FDR_1944_Color_Portrait.jpg"
   },
   {
    "typ": "wyczysc",
@@ -3874,7 +4105,7 @@
   {
    "typ": "kamera",
    "srodek": [
-    35.0,
+    35,
     9.8
    ],
    "zoom": 6.8,
@@ -4394,7 +4625,13 @@
    "id": "w28-5-7",
    "tekst": "Niedoświadczeni Amerykanie uciekają w popłochu. Uczą się jednak bardzo szybko.",
    "kalendarz": "14 lutego 1943",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "czolgi",
+   "licznik": {
+    "do": 183,
+    "opis": "czołgi traci amerykański korpus"
+   }
   },
   {
    "typ": "zdjecie",
@@ -4457,13 +4694,19 @@
    "id": "w28-5-9",
    "tekst": "Atak od czoła się nie udaje. Nowozelandczycy obchodzą umocnienia przez pustynię.",
    "kalendarz": "20 marca 1943",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria"
   },
   {
    "typ": "obiekt",
    "id": "w28-5-10",
    "tekst": "Patton odpiera czołgi. To pierwszy amerykański sukces w walce z niemiecką dywizją pancerną.",
-   "kalendarz": "23 marca 1943"
+   "kalendarz": "23 marca 1943",
+   "efekt": "czolgi",
+   "portret": "studio/kroniki/media/portret-patton.jpg",
+   "portretPodpis": "gen. George Patton",
+   "portretZrodlo": "Robert F. Cranston / Harry Warnecke · Wikimedia Commons, CC0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:General_George_Patton_by_Robert_F._Cranston,_Lee_Elkins,_and_Harry_Warnecke,_1945,_color_carbro_print,_from_the_National_Portrait_Gallery_-_NPG-NPG_95_404Patton-000002.jpg"
   },
   {
    "typ": "obiekt",
@@ -4476,14 +4719,17 @@
    "id": "w28-5-12",
    "tekst": "Kilkadziesiąt niemieckich transportowców spada do morza w kilkanaście minut.",
    "kalendarz": "18 kwietnia 1943",
-   "wazna": true
+   "wazna": true,
+   "efekt": "samoloty",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
    "id": "w28-5-13",
    "tekst": "Alianci wjeżdżają tak szybko, że zastają Niemców w kawiarniach.",
    "kalendarz": "7 maja 1943",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum"
   },
   {
    "typ": "obiekt",
@@ -4498,7 +4744,11 @@
    "id": "w28-5-14",
    "tekst": "Do niewoli idzie co najmniej 250 tysięcy żołnierzy. W Niemczech mówią o „Tunisgradzie”.",
    "kalendarz": "13 maja 1943",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-arnim.jpg",
+   "portretPodpis": "gen. Hans-Jürgen von Arnim",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Jurgen_von_Arnim.jpg"
   },
   {
    "typ": "zdjecie",
@@ -4536,8 +4786,8 @@
   {
    "typ": "kamera",
    "srodek": [
-    33.0,
-    14.0
+    33,
+    14
    ],
    "zoom": 4.8,
    "lot": 2.2,
@@ -4557,7 +4807,7 @@
    "id": "w28-6-3",
    "tekst": "Brytyjskie czołgi otaczają pałac i król musi zmienić rząd. Młodzi oficerowie tego nie zapomną.",
    "kamera": true,
-   "zoom": 6.0,
+   "zoom": 6,
    "kalendarz": "4 lutego 1942",
    "wazna": true
   },
@@ -4568,15 +4818,17 @@
    "kamera": true,
    "zoom": 5.8,
    "kalendarz": "19 maja 1942",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
    "id": "w28-6-4",
    "tekst": "Niemcy zmuszają ponad 6 tysięcy Żydów do pracy i każą gminie płacić.",
    "kamera": true,
-   "zoom": 6.0,
-   "kalendarz": "9 listopada 1942"
+   "zoom": 6,
+   "kalendarz": "9 listopada 1942",
+   "muzyka": "napiecie"
   },
   {
    "typ": "obiekt",
@@ -4592,7 +4844,11 @@
    "id": "w28-6-6",
    "tekst": "De Gaulle i Giraud dzielą się władzą. Po kilku miesiącach zostaje sam de Gaulle.",
    "kalendarz": "3 czerwca 1943",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-degaulle.jpg",
+   "portretPodpis": "gen. Charles de Gaulle",
+   "portretZrodlo": "Archiwum Narodowe Wielkiej Brytanii · Wikimedia Commons, bez ograniczeń praw autorskich",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:General_Charles_de_Gaulle_in_1945.jpg"
   },
   {
    "typ": "obiekt",
@@ -4625,7 +4881,9 @@
    "tekst": "W dniu zwycięstwa Algierczycy żądają wolności. Wojsko i osadnicy zabijają tysiące ludzi.",
    "kamera": false,
    "kalendarz": "8 maja 1945",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna",
+   "odglosy": "tlum"
   },
   {
    "typ": "obiekt",
@@ -4637,10 +4895,97 @@
   },
   {
    "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Z Afryki do Europy",
+   "punkty": [
+    "VII 1943 | Alianci lądują na Sycylii",
+    "V 1944 | Polacy zdobywają Monte Cassino",
+    "1951 | Libia ogłasza niepodległość",
+    "1956 | Wolne Maroko i Tunezja",
+    "1962 | Koniec wojny o niepodległą Algierię"
+   ],
+   "tekst": "W pustyni do dziś leżą miliony min z tej wojny.",
+   "zrodlo": "wydarzenia z mapy historycznej, lata 1943–1962; UNMAS (miny w Egipcie i Libii)",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
+   "wazna": true
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Jak nazywał się niemiecki korpus Rommla?",
+     "odpowiedzi": [
+      "Afrika Korps",
+      "Legia Cudzoziemska",
+      "Pustynne Szczury"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Wylądował w Trypolisie w lutym 1941 r."
+    },
+    {
+     "pytanie": "Która polska jednostka broniła Tobruku?",
+     "odpowiedzi": [
+      "1. Dywizja Pancerna",
+      "Brygada Strzelców Karpackich",
+      "Brygada Spadochronowa"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Przypłynęła nocami w sierpniu 1941 r. i walczyła potem pod Gazalą."
+    },
+    {
+     "pytanie": "Dlaczego pod El Alamein nie dało się obejść frontu?",
+     "odpowiedzi": [
+      "Stał tam mur",
+      "Padał śnieg",
+      "Z jednej strony było morze, a z drugiej wielka depresja"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Przejście miało tylko 65 kilometrów."
+    },
+    {
+     "pytanie": "Kto dowodził 8. Armią w bitwie z jesieni 1942 r.?",
+     "odpowiedzi": [
+      "Montgomery",
+      "Patton",
+      "Wavell"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Czekał z atakiem, aż zebrał dużo więcej czołgów niż Rommel."
+    },
+    {
+     "pytanie": "Kto bronił Bir Hakeim?",
+     "odpowiedzi": [
+      "Polacy",
+      "Wolni Francuzi",
+      "Amerykanie"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Trzymali się dwa tygodnie na pustkowiu."
+    },
+    {
+     "pytanie": "Gdzie w maju 1943 r. poddały się wojska Osi?",
+     "odpowiedzi": [
+      "W Egipcie",
+      "W Maroku",
+      "W Tunezji"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Do niewoli poszło co najmniej 250 tysięcy żołnierzy."
+    }
+   ]
+  },
+  {
+   "typ": "plansza",
    "styl": "napisy",
    "kalendarz": false,
    "wazna": true,
-   "czas": 20
+   "czas": 20,
+   "muzyka": "napiecie"
   }
  ]
 }

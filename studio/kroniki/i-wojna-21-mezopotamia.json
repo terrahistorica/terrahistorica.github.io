@@ -1,0 +1,2205 @@
+{
+ "tytul": "Mezopotamia",
+ "opis": "Rozdział 21 kroniki „I Wojna Światowa”. Punkty i strzałki są zapisane w tej kronice (pole „wlasne”), nie ma ich na zwykłej mapie. Numer wpisu z projektu jest w polu „nr”.",
+ "mapa": "mapa-historyczna",
+ "seria": "i-wojna-swiatowa",
+ "rozdzialSerii": 21,
+ "rok": 1914,
+ "tlo": 1914,
+ "muzyka": "natarcie",
+ "czasAuto": true,
+ "rytm": true,
+ "dzwiekSymboli": true,
+ "kalendarz": true,
+ "os": true,
+ "dzienWojny": "28 lipca 1914",
+ "autor": "Terra Historica",
+ "front": "i-wojna-bliski-wschod",
+ "zrodla": [
+  "Opisy wydarzeń | Źródła są pod opisem każdego punktu i każdej strzałki."
+ ],
+ "slownik": [
+  "Gurkhowie | żołnierze z Nepalu służący w armii brytyjskiej",
+  "kanonierki | małe okręty z działami, pływające po rzekach",
+  "Mezopotamia, Mezopotamii | kraina między Tygrysem a Eufratem, dziś głównie Irak"
+ ],
+ "wlasne": [
+  {
+   "id": "iw141-1-1",
+   "typ": "ruch",
+   "nr": "141.1.1",
+   "nazwa": "Armia indyjska → Al-Fau i Basra",
+   "data": "6-22 listopada 1914 r.",
+   "pkt": [
+    [
+     26.228,
+     50.586
+    ],
+    [
+     29.974,
+     48.473
+    ],
+    [
+     30.27,
+     48.4
+    ],
+    [
+     30.4,
+     48.17
+    ],
+    [
+     30.509,
+     47.78
+    ]
+   ],
+   "kolor": "#00e5ff",
+   "rodzajRuchu": "desant-morski",
+   "grubosc": 6,
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "Od 6 do 22 listopada 1914 r. indyjski korpus ekspedycyjny „D” przeszedł od ujścia rzeki Szatt al-Arab do Basry w osmańskiej Mezopotamii. Rząd Indii Brytyjskich kazał mu osłonić rafinerię w Abadanie i rurociąg naftowy, wesprzeć przychylnych Brytyjczykom szejków i zająć miasto. Pierwszy rzut, 16. Brygadę z indyjskiej 6. Dywizji Piechoty, prowadził gen. Walter Delamain, a po 14 listopada całością dowodził gen. Arthur Barrett. Dnia 6 listopada okręt „Odin” uciszył cztery działa fortu, a około 600 żołnierzy zajęło Al-Fau bez strat przy lądowaniu. Od 8 do 10 listopada brygada wyładowała się w Sanijji za Abadanem i następnego dnia odparła nocny atak turecki. Dnia 17 listopada w błocie po ulewie zdobyła pozycję pod Sahilem, tracąc 489 zabitych i rannych. Kanał blokowały statki zatopione przez Turków, lecz okręty „Espiègle” i „Odin” znalazły przejście. Dowódca osmańskiej 38. Dywizji Subhi Bej opuścił Basrę około 20 listopada i cofnął się do Al-Kurny, a w mieście zaczęły się grabieże. Okręty dotarły tam wieczorem 21 listopada, a piechota weszła 22 listopada, główne siły po marszu długości 45 km. Dnia 23 listopada odczytano proklamację brytyjską, a Basra pozostała główną bazą kampanii do końca wojny.",
+   "opisZrodla": "1) [F. J. Moberly, The Campaign in Mesopotamia 1914-1918, t. 1, HMSO, Londyn 1923, s. 104-129](https://archive.org/details/in.ernet.dli.2015.227118); 2) [A. T. Wilson, Loyalties. Mesopotamia 1914-1917, Oxford University Press, Londyn 1930, s. 9-11](https://archive.org/details/in.ernet.dli.2015.77288); 3) [Z. Türkmen, Birinci Dünya Savaşı'nda Irak Cephesi ve 101. Yılında Kutü'l-Amare Zaferi, „Türk Dünyası Araştırmaları”, t. 116, nr 228, 2017, s. 64-68](https://dergipark.org.tr/en/download/article-file/1541999); 4) [A. Beden, Kutü'l-Amare Zaferi, Türk Şehitliği, „Mediterranean Journal of Humanities”, V/2, 2015, s. 152](https://dergipark.org.tr/en/download/article-file/3700029)"
+  },
+  {
+   "id": "iw141-1-2",
+   "typ": "znacznik",
+   "nr": "141.1.2",
+   "nazwa": "Zajęcie Al-Kurny",
+   "data": "4-9 grudnia 1914 r.",
+   "lat": 31.015,
+   "lng": 47.434,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "Od 4 do 9 grudnia 1914 r. brytyjsko-indyjska 6. Dywizja Piechoty zdobyła Al-Kurnę, miasteczko u zbiegu Tygrysu i dawnego koryta Eufratu. Po utracie Basry cofnęły się tam resztki osmańskiej 38. Dywizji i mogły stąd blokować żeglugę w górę obu rzek. Pierwszy oddział prowadził ppłk Frazer ze 110. pułku Mahrattów, a posiłki przywiózł gen. Charles Fry, dowódca 18. Brygady. Obroną kierował Subhi Bej, wali Basry i dowódca dywizji, który miał około 2 tys. ludzi. Dnia 4 grudnia Frazer wyparł Turków z wioski Muzajra po drugiej stronie Tygrysu, lecz z braku sił wrócił do obozu. Fry zajął tę wioskę ponownie 7 grudnia przy wsparciu ognia kanonierek. Nazajutrz trzej saperzy indyjscy, wśród nich hawildar Ghulam Nabi, przepłynęli Tygrys z liną, dzięki której dwa bataliony przeprawiły się powyżej miasta. Odcięty garnizon poddał się 9 grudnia o godzinie 13.30, a do niewoli poszedł Subhi Bej z ponad tysiącem żołnierzy. Dwa ataki na wioskę kosztowały armię brytyjsko-indyjską 30 zabitych i ponad 170 rannych, a Turcy stracili według Brytyjczyków około 200 zabitych tylko 7 grudnia. Zdobycie Al-Kurny dało Brytyjczykom kontrolę nad całą deltą i osłoniło Basrę od północy.",
+   "opisZrodla": "1) [F. J. Moberly, The Campaign in Mesopotamia 1914-1918, t. 1, HMSO, Londyn 1923, s. 141-152](https://archive.org/details/in.ernet.dli.2015.227118); 2) [Z. Türkmen, Birinci Dünya Savaşı'nda Irak Cephesi ve 101. Yılında Kutü'l-Amare Zaferi, „Türk Dünyası Araştırmaları”, t. 116, nr 228, 2017, s. 68](https://dergipark.org.tr/en/download/article-file/1541999); 3) [A. Beden, Kutü'l-Amare Zaferi, Türk Şehitliği, „Mediterranean Journal of Humanities”, V/2, 2015, s. 152](https://dergipark.org.tr/en/download/article-file/3700029); 4) [E. Candler, The Long Road to Baghdad, t. 1, Cassell, Londyn 1919, s. 11](https://archive.org/details/longroadtobaghda01cand)",
+   "opisUwagi": "Lista podawała 3 grudnia: tego dnia wydano rozkaz i oddział wyruszył, walki zaczęły się 4 grudnia."
+  },
+  {
+   "id": "iw141-1-3",
+   "typ": "znacznik",
+   "nr": "141.1.3",
+   "nazwa": "Bitwa pod Szajbą",
+   "data": "12-14 kwietnia 1915 r.",
+   "lat": 30.4,
+   "lng": 47.633,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Imperium Osmańskie"
+   ],
+   "opis": "Od 12 do 14 kwietnia 1915 r. pod Szajbą, na południowy zachód od Basry, wojska brytyjsko-indyjskie odparły osmańską próbę odzyskania miasta. Wylew rzek zamienił okolicę w jezioro, więc obóz w Szajbie łączyły z Basrą głównie płytkie łodzie zwane bellumami. Atakował ppłk Süleyman Askeri, który z powodu wcześniejszej rany wydawał rozkazy z łóżka, mając około 7 tys. żołnierzy i wiele tysięcy arabskich ochotników. W obozie stały 16. i 18. Brygada oraz brygada kawalerii pod dowództwem gen. Charlesa Fry’a. Turcy uderzyli 12 kwietnia o świcie, lecz ich ataki załamały się przed drutami. Wieczorem gen. Charles Melliss przepłynął rozlewisko z batalionem Pendżabczyków i objął dowodzenie, a 13 kwietnia jego ludzie oczyścili przedpole. Dnia 14 kwietnia obie brygady wyszły na odkrytą równinę i po południu zdobyły bagnetami okopy przed lasem Bardżisijja. Turcy cofnęli się o około 140 km do Chamisijji, a po drodze część Arabów ograbiła ich oddziały. Brytyjczycy i Hindusi stracili 1257 ludzi, a straty przeciwnika oceniali na 6 tys., podczas gdy autorzy tureccy piszą o 3-3,8 tys. Askeri odebrał sobie życie, a Basra nie była już poważnie zagrożona do końca wojny.",
+   "opisZrodla": "1) [F. J. Moberly, The Campaign in Mesopotamia 1914-1918, t. 1, HMSO, Londyn 1923, s. 199-219](https://archive.org/details/in.ernet.dli.2015.227118); 2) [A. T. Wilson, Loyalties. Mesopotamia 1914-1917, Oxford University Press, Londyn 1930, s. 33-35](https://archive.org/details/in.ernet.dli.2015.77288); 3) [N. F. Taş, Selmân-ı Pâk Meydan Muhârebesi, „Erzincan Üniversitesi Sosyal Bilimler Enstitüsü Dergisi”, XI-II, 2018, s. 110](https://dergipark.org.tr/en/download/article-file/614269); 4) [G. Çetinsaya, Kut al-Amara, 1914-1918-online. International Encyclopedia of the First World War, 2017](https://encyclopedia.1914-1918-online.net/article/kut-al-amara/)",
+   "opisUwagi": "Siły tureckie: Moberly podaje poniżej 7 tys. regularnych żołnierzy, Wilson 7,6 tys. i 18 tys. Arabów."
+  },
+  {
+   "id": "iw141-1-4",
+   "typ": "ruch",
+   "nr": "141.1.4",
+   "nazwa": "Gen. Townshend → w górę Tygrysu do Amary",
+   "data": "31 maja - 3 czerwca 1915 r.",
+   "pkt": [
+    [
+     31.015,
+     47.434
+    ],
+    [
+     31.325,
+     47.415
+    ],
+    [
+     31.528,
+     47.294
+    ],
+    [
+     31.836,
+     47.145
+    ]
+   ],
+   "kolor": "#00e5ff",
+   "rodzajRuchu": "poscig",
+   "grubosc": 6,
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "Od 31 maja do 3 czerwca 1915 r. brytyjsko-indyjska 6. Dywizja Piechoty przebyła około 150 km w górę Tygrysu z Al-Kurny do Amary. Dowódca sił w Mezopotamii gen. John Nixon chciał zająć Amarę, aby osłonić pola naftowe w perskim Arabistanie i odsunąć Turków od Basry. Operację prowadził gen. Charles Townshend, a okrętami dowodził kmdr Wilfrid Nunn. Wokół Al-Kurny stała woda, więc piechota popłynęła do ataku w około 500 łodziach, z których część miała stalowe tarcze. Dnia 31 maja zdobyła wyspy ufortyfikowane przez Turków, między innymi wzgórze Norfolk, a nazajutrz znalazła dalsze pozycje puste. Townshend ruszył w pościg z kilkoma okrętami i wieczorem 1 czerwca minął Grób Ezdrasza. Turcy porzucili kanonierkę „Marmaris”, a płycizny zmusiły generała do przesiadki na mały parowiec „Comet”. Dnia 3 czerwca parowiec „Shaitan” z ośmioma marynarzami wpłynął do Amary, a kilkudziesięciu ludzi Townshenda przyjęło kapitulację znacznie liczniejszego garnizonu. Brytyjczycy stracili 4 zabitych i 21 rannych, a wzięli około 1770 jeńców i 17 dział. Bataliony piechoty dopłynęły 4 czerwca rano, a Amara stała się wielką bazą zaopatrzenia i szpitali.",
+   "opisZrodla": "1) [F. J. Moberly, The Campaign in Mesopotamia 1914-1918, t. 1, HMSO, Londyn 1923, s. 251-266](https://archive.org/details/in.ernet.dli.2015.227118); 2) [A. T. Wilson, Loyalties. Mesopotamia 1914-1917, Oxford University Press, Londyn 1930, s. 47-49](https://archive.org/details/in.ernet.dli.2015.77288); 3) [E. Candler, The Long Road to Baghdad, t. 1, Cassell, Londyn 1919, s. 15-17](https://archive.org/details/longroadtobaghda01cand); 4) [A. Beden, Kutü'l-Amare Zaferi, Türk Şehitliği, „Mediterranean Journal of Humanities”, V/2, 2015, s. 152](https://dergipark.org.tr/en/download/article-file/3700029)"
+  },
+  {
+   "id": "iw141-1-5",
+   "typ": "znacznik",
+   "nr": "141.1.5",
+   "nazwa": "Zdobycie Nasirijji",
+   "data": "5-25 lipca 1915 r.",
+   "lat": 31.058,
+   "lng": 46.257,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "Od 5 do 25 lipca 1915 r. wojska brytyjsko-indyjskie przebijały się przez bagna Eufratu do Nasirijji i zajęły to miasto. Gen. John Nixon uważał je za bazę, z której Turcy mogli znów zagrozić Basrze i wpływać na arabskie plemiona Muntafik. Wyprawą dowodził gen. George Gorringe, który miał z początku 30. Brygadę, a potem także 12. i część 18. Brygady. Bronił się Ahmed Bej z około 4,2 tys. żołnierzy i 15 działami, wspierany przez miejscowych Arabów. Dnia 5 lipca Brytyjczycy przełamali obronę kanału Akajka, a nazajutrz weszli do Suk asz-Szujuch. W nocy na 14 lipca indyjski 24. pułk Pendżabczyków stracił w nieudanym ataku na wydmy 147 z 436 ludzi. Szturm 24 lipca, prowadzony w upale ponad 40 stopni, udał się po przerzuceniu mostu z barki przez kanał Madżinina. Turcy wycofali się w nocy, a 25 lipca delegacja mieszkańców zaprosiła wojska brytyjskie do miasta. Główna bitwa kosztowała Brytyjczyków i Hindusów 104 zabitych i 429 rannych, a Turków według ocen brytyjskich 2 tys. zabitych i rannych oraz blisko tysiąc jeńców. Zajęcie Nasirijji zamknęło podbój okręgu Basry i pozwoliło skierować siły na Kut.",
+   "opisZrodla": "1) [F. J. Moberly, The Campaign in Mesopotamia 1914-1918, t. 1, HMSO, Londyn 1923, s. 276-298](https://archive.org/details/in.ernet.dli.2015.227118); 2) [A. T. Wilson, Loyalties. Mesopotamia 1914-1917, Oxford University Press, Londyn 1930, s. 58-61](https://archive.org/details/in.ernet.dli.2015.77288); 3) [A. Beden, Kutü'l-Amare Zaferi, Türk Şehitliği, „Mediterranean Journal of Humanities”, V/2, 2015, s. 152-153](https://dergipark.org.tr/en/download/article-file/3700029); 4) [E. Candler, The Long Road to Baghdad, t. 1, Cassell, Londyn 1919, s. 17-18](https://archive.org/details/longroadtobaghda01cand)"
+  },
+  {
+   "id": "iw141-1-6",
+   "typ": "znacznik",
+   "nr": "141.1.6",
+   "nazwa": "Zdobycie Kut",
+   "data": "26-29 września 1915 r.",
+   "lat": 32.506,
+   "lng": 45.825,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "Od 26 do 29 września 1915 r. brytyjsko-indyjska 6. Dywizja Piechoty pobiła Turków przed Kut nad Tygrysem i zajęła to miasto. Kut leżało u wylotu drogi wodnej do Nasirijji, a dowództwo brytyjskie widziało w nim także etap marszu na Bagdad. Atakował gen. Charles Townshend, który miał około 11 tys. ludzi. Płk Nurettin Bej obsadził okopy po obu stronach rzeki, około 11 km poniżej miasta. Dnia 27 września Townshend pozorował atak na prawym brzegu, po czym nocą przerzucił główne siły mostem na lewy. Dnia 28 września gen. Walter Delamain obszedł turecką pozycję, choć jedna z kolumn zabłądziła między bagnami, i do godziny 14 zdobył północne reduty. Pod wieczór spragnieni żołnierze odrzucili bagnetami turecki odwód, a na rzece zginął kmdr ppor. Edgar Cookson, który usuwał zaporę. Turcy odeszli w nocy, a 29 września rano Brytyjczycy weszli do Kut. Stracili ponad 1200 ludzi, w tym blisko 100 zabitych, a straty Turków oceniali na około 4 tys., w tym ponad 1150 jeńców. Pościg stanął w Azizijji 100 km przed Bagdadem, a zwycięstwo skłoniło gen. Johna Nixona do planowania marszu na to miasto.",
+   "opisZrodla": "1) [F. J. Moberly, The Campaign in Mesopotamia 1914-1918, t. 1, HMSO, Londyn 1923, s. 315-338](https://archive.org/details/in.ernet.dli.2015.227118); 2) [A. T. Wilson, Loyalties. Mesopotamia 1914-1917, Oxford University Press, Londyn 1930, s. 79-83](https://archive.org/details/in.ernet.dli.2015.77288); 3) [N. F. Taş, Selmân-ı Pâk Meydan Muhârebesi, „Erzincan Üniversitesi Sosyal Bilimler Enstitüsü Dergisi”, XI-II, 2018, s. 111](https://dergipark.org.tr/en/download/article-file/614269); 4) [E. Candler, The Long Road to Baghdad, t. 1, Cassell, Londyn 1919, s. 18-20](https://archive.org/details/longroadtobaghda01cand)",
+   "opisUwagi": "Taş podaje po stronie osmańskiej 1,8 tys. zabitych, 1,3 tys. jeńców i 1,2 tys. zaginionych. Bitwę stoczono 26-28 września, do samego miasta wkroczono 29 września."
+  },
+  {
+   "id": "iw141-1-7",
+   "typ": "znacznik",
+   "nr": "141.1.7",
+   "nazwa": "Bitwa pod Ktezyfonem",
+   "data": "22-25 listopada 1915 r.",
+   "lat": 33.094,
+   "lng": 44.581,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Imperium Osmańskie"
+   ],
+   "opis": "Od 22 do 25 listopada 1915 r. armia osmańska zatrzymała pod Ktezyfonem, około 30 km od Bagdadu, brytyjsko-indyjski marsz na to miasto. Rząd w Londynie zgodził się na marsz 23 października, licząc na sukces, który zrównoważyłby niepowodzenia pod Gallipoli. Gen. Charles Townshend prowadził 6. Dywizję Piechoty, liczącą około 12-13 tys. żołnierzy, w większości z Indii. Płk Nurettin Bej miał cztery dywizje, a jego siły źródła szacują na od 13 do 25 tys. ludzi, w tym świeżą 51. Dywizję. Dnia 22 listopada kolumna gen. Waltera Delamaina zdobyła główną redutę i osiem dział. Kontrataki 51. Dywizji odebrały działa i zmusiły Brytyjczyków do powrotu na pierwszą linię okopów. Nocne ataki tureckie z 23 na 24 listopada nie przełamały obrony, a Nurettin cofnął się na krótko za rzekę Dijala. Gdy wrócił 25 listopada, Townshend wycofał się nocą do Ladżdż. Brytyjczycy i Hindusi stracili około 4,6 tys. ludzi, czyli jedną trzecią sił, a Turcy ponad 6 tys., według ocen brytyjskich nawet 9,5 tys. Bitwa zakończyła pierwszą próbę zajęcia Bagdadu, a brak statków szpitalnych skazał ponad 3 tys. rannych na wielodniowy transport bez opieki.",
+   "opisZrodla": "1) [F. J. Moberly, The Campaign in Mesopotamia 1914-1918, t. 2, HMSO, Londyn 1924, s. 67-108](https://archive.org/details/in.ernet.dli.2015.285005); 2) [N. F. Taş, Selmân-ı Pâk Meydan Muhârebesi, „Erzincan Üniversitesi Sosyal Bilimler Enstitüsü Dergisi”, XI-II, 2018, s. 114-124](https://dergipark.org.tr/en/download/article-file/614269); 3) [G. Çetinsaya, Kut al-Amara, 1914-1918-online. International Encyclopedia of the First World War, 2017](https://encyclopedia.1914-1918-online.net/article/kut-al-amara/); 4) [A. T. Wilson, Loyalties. Mesopotamia 1914-1917, Oxford University Press, Londyn 1930, s. 84-85](https://archive.org/details/in.ernet.dli.2015.77288); 5) [Z. Türkmen, Birinci Dünya Savaşı'nda Irak Cephesi ve 101. Yılında Kutü'l-Amare Zaferi, „Türk Dünyası Araştırmaları”, t. 116, nr 228, 2017, s. 74-75](https://dergipark.org.tr/en/download/article-file/1541999)",
+   "opisUwagi": "Siły osmańskie: sztab brytyjski szacował je na 13 tys., Herzog i Taş podają około 18-20 tys., Türkmen 25 tys."
+  },
+  {
+   "id": "iw141-1-8",
+   "typ": "ruch",
+   "nr": "141.1.8",
+   "nazwa": "Brytyjczycy → odwrót do Kut",
+   "data": "25 listopada - 3 grudnia 1915 r.",
+   "pkt": [
+    [
+     33.094,
+     44.581
+    ],
+    [
+     33.02,
+     44.75
+    ],
+    [
+     32.909,
+     45.064
+    ],
+    [
+     32.72,
+     45.25
+    ],
+    [
+     32.55,
+     45.55
+    ],
+    [
+     32.506,
+     45.825
+    ]
+   ],
+   "kolor": "#00e5ff",
+   "rodzajRuchu": "odwrot-walczacy",
+   "grubosc": 4,
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "Od 25 listopada do 3 grudnia 1915 r. brytyjsko-indyjska 6. Dywizja Piechoty cofnęła się spod Ktezyfonu do Kut nad Tygrysem. Po stracie jednej trzeciej sił gen. Charles Townshend uznał, że nie utrzyma się pod Bagdadem wobec powrotu przeciwnika. Prowadził wyczerpane brygady piechoty, brygadę kawalerii, kanonierki i statki, które wiozły rannych oraz ponad tysiąc jeńców. Dywizja opuściła Ladżdż w nocy na 26 listopada i 28 listopada stanęła w Azizijji, gdzie odpoczywała i ładowała zapasy. Ruszyła dalej 30 listopada, a noc spędziła pod Umm at-Tubul, nie wiedząc, że tuż obok obozują Turcy. O świcie 1 grudnia brytyjska artyleria ostrzelała odsłonięty obóz osmański, a pod osłoną tego ognia kolumny odeszły. Na płyciznach przepadły kanonierki „Firefly” i „Comet” oraz parowiec „Shaitan”. Płk Nurettin Bej ścigał Brytyjczyków kilkoma dywizjami, lecz po porannych stratach nie zdołał ich już odciąć. Czołowe oddziały weszły do Kut 2 grudnia, a ostatnie 3 grudnia, po odwrocie, który kosztował około 400-500 ludzi. Townshend postanowił bronić miasta i czekać na odsiecz, co zaczęło prawie pięciomiesięczne oblężenie.",
+   "opisZrodla": "1) [F. J. Moberly, The Campaign in Mesopotamia 1914-1918, t. 2, HMSO, Londyn 1924, s. 104-125](https://archive.org/details/in.ernet.dli.2015.285005); 2) [E. Candler, The Long Road to Baghdad, t. 1, Cassell, Londyn 1919, s. 24-26](https://archive.org/details/longroadtobaghda01cand); 3) [A. T. Wilson, Loyalties. Mesopotamia 1914-1917, Oxford University Press, Londyn 1930, s. 86-90](https://archive.org/details/in.ernet.dli.2015.77288); 4) [N. F. Taş, Selmân-ı Pâk Meydan Muhârebesi, „Erzincan Üniversitesi Sosyal Bilimler Enstitüsü Dergisi”, XI-II, 2018, s. 118-124](https://dergipark.org.tr/en/download/article-file/614269)"
+  },
+  {
+   "id": "iw141-1-9",
+   "typ": "znacznik",
+   "nr": "141.1.9",
+   "nazwa": "Oblężenie i kapitulacja Kut",
+   "data": "7 grudnia 1915 r. - 29 kwietnia 1916 r.",
+   "lat": 32.506,
+   "lng": 45.825,
+   "symbol": "kapitulacja",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Imperium Osmańskie"
+   ],
+   "opis": "Od 7 grudnia 1915 r. do 29 kwietnia 1916 r. armia osmańska oblegała w Kut nad Tygrysem brytyjsko-indyjską 6. Dywizję Piechoty i zmusiła ją do kapitulacji. Dywizja schroniła się tam po porażce pod Ktezyfonem, a w mieście zostało około 6 tys. mieszkańców. Oblegających prowadził płk Nurettin Bej, od stycznia Halil Bej, a nadzorował ich niemiecki marsz. Colmar von der Goltz, dowódca 6. Armii. Gen. Charles Townshend miał około 11,6 tys. żołnierzy i 3,5 tys. osób służby pomocniczej, głównie z Indii. Turcy szturmowali w grudniu, lecz po ciężkich stratach w ataku na fort 24 grudnia postanowili wziąć garnizon głodem. Od 21 stycznia obowiązywały połowiczne racje, a wielu żołnierzy indyjskich długo odmawiało z powodów religijnych jedzenia koniny. Wobec klęski odsieczy Brytyjczycy oferowali za wypuszczenie garnizonu działa i do 2 mln funtów, lecz minister wojny Enver Pasza odmówił. Townshend zniszczył działa i 29 kwietnia oddał miasto z ponad 13 tys. ludzi. Oblężenie kosztowało garnizon około 1,7 tys. zmarłych i poległych, zginęło też blisko 250 mieszkańców, a siły odsieczy straciły 23 tys. ludzi. Była to największa kapitulacja wojsk brytyjskich w tej wojnie, a w Turcji Kut stało się symbolem zwycięstwa.",
+   "opisZrodla": "1) [F. J. Moberly, The Campaign in Mesopotamia 1914-1918, t. 2, HMSO, Londyn 1924, s. 157-183, 440-460](https://archive.org/details/in.ernet.dli.2015.285005); 2) [G. Çetinsaya, Kut al-Amara, 1914-1918-online. International Encyclopedia of the First World War, 2017](https://encyclopedia.1914-1918-online.net/article/kut-al-amara/); 3) [O. Avcı, Kutülamare Kuşatmasına Etki Eden İki Faktör: İaşe ve Hastalıklar, „Kırıkkale Üniversitesi Sosyal Bilimler Dergisi”, t. 15, nr 1, 2025, s. 3-9](https://dergipark.org.tr/en/download/article-file/4396766); 4) [A. T. Wilson, Loyalties. Mesopotamia 1914-1917, Oxford University Press, Londyn 1930, s. 91-100](https://archive.org/details/in.ernet.dli.2015.77288); 5) [Z. Türkmen, Birinci Dünya Savaşı'nda Irak Cephesi ve 101. Yılında Kutü'l-Amare Zaferi, „Türk Dünyası Araştırmaları”, t. 116, nr 228, 2017, s. 78-89](https://dergipark.org.tr/en/download/article-file/1541999)"
+  },
+  {
+   "id": "iw141-1-9a",
+   "typ": "znacznik",
+   "nr": "141.1.9a",
+   "nazwa": "Nieudana odsiecz: Szajch Saad, Wadi, Hanna",
+   "data": "6-21 stycznia 1916 r.",
+   "lat": 32.62,
+   "lng": 46.25,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "Od 6 do 21 stycznia 1916 r. brytyjski Korpus Tygrysu trzykrotnie próbował przebić się do Kut: pod Szajch Saad, nad Wadi i pod Hanną. Gen. Charles Townshend zaniżył w meldunkach czas, na jaki starczy mu żywności, więc odsiecz ruszyła przed zebraniem wszystkich sił. Dowodził gen. Fenton Aylmer, a trzon jego wojsk stanowiła indyjska 7. Dywizja Piechoty gen. George’a Younghusbanda, przewieziona z Francji. Turcy, dowodzeni przez płk. Nurettina Beja, a potem Halila Beja, zamykali wąski pas ziemi między Tygrysem i bagnami. Pod Szajch Saad Brytyjczycy i Hindusi walczyli od 6 do 8 stycznia i stracili około 4 tys. ludzi, po czym Turcy odeszli. Nad strumieniem Wadi 13 stycznia obejście nie powiodło się, a obrońcy cofnęli się nocą. Dnia 21 stycznia pod Hanną około 4 tys. żołnierzy ruszyło w ulewie i błocie na okopy, do których dotarły tylko małe grupy. Atak załamał się, a 22 stycznia strony zawarły kilkugodzinny rozejm, aby zebrać rannych. Trzy bitwy kosztowały Korpus Tygrysu ponad 8 tys. ludzi, a w szpitalach polowych miejsc było dla kilkuset. Odsiecz stanęła na sześć tygodni, w czasie których obie armie sprowadzały posiłki.",
+   "opisZrodla": "1) [F. J. Moberly, The Campaign in Mesopotamia 1914-1918, t. 2, HMSO, Londyn 1924, s. 210-276](https://archive.org/details/in.ernet.dli.2015.285005); 2) [A. T. Wilson, Loyalties. Mesopotamia 1914-1917, Oxford University Press, Londyn 1930, s. 103-111](https://archive.org/details/in.ernet.dli.2015.77288); 3) [E. Candler, The Long Road to Baghdad, t. 1, Cassell, Londyn 1919, s. 36-100](https://archive.org/details/longroadtobaghda01cand); 4) [Z. Türkmen, Birinci Dünya Savaşı'nda Irak Cephesi ve 101. Yılında Kutü'l-Amare Zaferi, „Türk Dünyası Araştırmaları”, t. 116, nr 228, 2017, s. 80-81](https://dergipark.org.tr/en/download/article-file/1541999)",
+   "opisUwagi": "Straty pod Szajch Saad: Moberly podaje 4007, Candler 4262."
+  },
+  {
+   "id": "iw141-1-9b",
+   "typ": "znacznik",
+   "nr": "141.1.9b",
+   "nazwa": "Atak na redutę Dudżajla",
+   "data": "8 marca 1916 r.",
+   "lat": 32.488,
+   "lng": 45.954,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "Dnia 8 marca 1916 r. brytyjski Korpus Tygrysu zaatakował redutę Dudżajla, klucz do osmańskich pozycji na południe od oblężonego Kut. Gen. Fenton Aylmer chciał obejść okopy nad rzeką prawym brzegiem Tygrysu, zanim wylew uniemożliwi ruchy wojsk. Około 20 tys. żołnierzy, głównie indyjskich, maszerowało nocą przez pustynię w trzech kolumnach, z których dwie prowadził gen. George Kemball. Po stronie osmańskiej bronili się żołnierze Halila Beja i płk. Alego İhsana Beja, z początku bardzo nieliczni na tym odcinku. Kolumny doszły o świcie niezauważone, a reduta wydawała się prawie pusta. Kemball trzymał się jednak planu i czekał około trzech godzin na artylerię, a jej ogień zdradził natarcie. Turcy przeprawili w tym czasie odwody i odparli dzienne ataki, a po godzinie 17 wyrzucili kontratakiem oddziały 8. Brygady, które wdarły się do reduty. Brak wody zmusił Aylmera do odwrotu 9 marca. Brytyjczycy i Hindusi stracili prawie 3,5 tys. ludzi, a Turcy według własnych danych niespełna 1,3 tys. Aylmera zastąpił gen. George Gorringe, a garnizon Kut stracił najlepszą szansę na ratunek.",
+   "opisZrodla": "1) [F. J. Moberly, The Campaign in Mesopotamia 1914-1918, t. 2, HMSO, Londyn 1924, s. 320-349](https://archive.org/details/in.ernet.dli.2015.285005); 2) [A. T. Wilson, Loyalties. Mesopotamia 1914-1917, Oxford University Press, Londyn 1930, s. 115-119](https://archive.org/details/in.ernet.dli.2015.77288); 3) [E. Candler, The Long Road to Baghdad, t. 1, Cassell, Londyn 1919, s. 130-161](https://archive.org/details/longroadtobaghda01cand); 4) [Z. Türkmen, Birinci Dünya Savaşı'nda Irak Cephesi ve 101. Yılında Kutü'l-Amare Zaferi, „Türk Dünyası Araştırmaları”, t. 116, nr 228, 2017, s. 81](https://dergipark.org.tr/en/download/article-file/1541999)",
+   "opisUwagi": "W literaturze tureckiej bitwa nosi nazwę Sabis."
+  },
+  {
+   "id": "iw141-1-9c",
+   "typ": "znacznik",
+   "nr": "141.1.9c",
+   "nazwa": "Ostatnie próby odsieczy i zrzuty żywności",
+   "data": "5-24 kwietnia 1916 r.",
+   "lat": 32.55,
+   "lng": 46.03,
+   "symbol": "tarcza",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "Od 5 do 24 kwietnia 1916 r. Brytyjczycy podjęli nad Tygrysem ostatnie próby ratowania garnizonu Kut: szturmem, z powietrza i rzeką. Zapasy w mieście kończyły się, a dzienna racja spadła do około 140 g chleba dla Brytyjczyków i 230 g jęczmienia dla Hindusów. Gen. George Gorringe miał około 30 tys. żołnierzy, w tym brytyjską 13. Dywizję Piechoty gen. Stanleya Maude’a, sprowadzoną po walkach na Gallipoli. Bronił się osmański XIII Korpus, liczący według ocen brytyjskich około 20 tys. ludzi. Dnia 5 kwietnia dywizja Maude’a zdobyła okopy pod Hanną i Fallahijją, lecz ataki na Sannajat 6 i 9 kwietnia odparto. Pod Bajt Isa 17 i 18 kwietnia Turcy zatrzymali się dopiero po kosztownym kontrataku, a trzeci szturm Sannajatu 22 kwietnia także się nie udał. Od 15 kwietnia samoloty zrzucały worki z żywnością, ale dostarczały mniej, niż potrzebował garnizon. W nocy na 25 kwietnia parowiec „Julnar” z 270 tonami zapasów utknął pod Makasis, a jego dowódcy Humphrey Firman i Charles Cowley zginęli. Kwietniowe walki kosztowały Brytyjczyków i Hindusów prawie 10 tys. zabitych, rannych i zaginionych. Po niepowodzeniu wyprawy statku Townshend dostał zgodę na rozmowy o kapitulacji.",
+   "opisZrodla": "1) [F. J. Moberly, The Campaign in Mesopotamia 1914-1918, t. 2, HMSO, Londyn 1924, s. 373-437](https://archive.org/details/in.ernet.dli.2015.285005); 2) [A. T. Wilson, Loyalties. Mesopotamia 1914-1917, Oxford University Press, Londyn 1930, s. 119-126](https://archive.org/details/in.ernet.dli.2015.77288); 3) [O. Avcı, Kutülamare Kuşatmasına Etki Eden İki Faktör: İaşe ve Hastalıklar, „Kırıkkale Üniversitesi Sosyal Bilimler Dergisi”, t. 15, nr 1, 2025, s. 3-9](https://dergipark.org.tr/en/download/article-file/4396766); 4) [Z. Türkmen, Birinci Dünya Savaşı'nda Irak Cephesi ve 101. Yılında Kutü'l-Amare Zaferi, „Türk Dünyası Araştırmaları”, t. 116, nr 228, 2017, s. 82-84](https://dergipark.org.tr/en/download/article-file/1541999)",
+   "opisUwagi": "Lista podawała 22 kwietnia jako koniec, lecz ostatnią próbą był rejs „Julnar” w nocy z 24 na 25 kwietnia. Turcy twierdzili, że Cowleya zastrzelono przy próbie ucieczki, a Wilson uważał, że został stracony po schwytaniu."
+  },
+  {
+   "id": "iw141-1-10",
+   "typ": "ruch",
+   "nr": "141.1.10",
+   "nazwa": "Jeńcy z Kut → do Anatolii",
+   "data": "maj - lipiec 1916 r.",
+   "pkt": [
+    [
+     32.53,
+     45.77
+    ],
+    [
+     33.341,
+     44.401
+    ],
+    [
+     34.198,
+     43.874
+    ],
+    [
+     34.61,
+     43.68
+    ],
+    [
+     36.335,
+     43.119
+    ],
+    [
+     37.07,
+     41.215
+    ],
+    [
+     36.85,
+     40.071
+    ]
+   ],
+   "kolor": "#ef5350",
+   "rodzajRuchu": "jency",
+   "grubosc": 5,
+   "panstwa": [
+    "Imperium Osmańskie"
+   ],
+   "opis": "Od maja do lipca 1916 r. władze osmańskie pędziły jeńców z Kut nad Tygrysem przez pustynię i góry do Anatolii. Po kapitulacji 29 kwietnia ludzie byli wycieńczeni głodem, a około 300 zmarło już w obozie Szumran. Minister wojny Enver Pasza zapowiadał traktowanie ich jak honorowych gości, lecz dowództwo rozdzieliło oficerów i szeregowych, a tych skierowało w drogę pieszo. Konwojowali ich osmańscy żołnierze i jazda arabska, którzy bili i okradali maruderów. Szło blisko 12 tys. ludzi, w większości żołnierzy i tragarzy z Indii, przy czym oficerowie i część muzułmanów mieli lepsze warunki. Szeregowi wyruszyli 6 maja, 15 maja doszli do Bagdadu, a z Samarry szli przez Mosul i Nusaybin do kolei w Ras al-Ajn. Gen. Charles Melliss, który jechał za nimi, zbierał po drodze porzuconych chorych i napisał w tej sprawie do Envera. Rząd brytyjski ogłosił raport w 1918 r. i obarczył winą władze osmańskie, a historycy spierają się, ile było w tym złej woli, a ile nieudolności. Według danych brytyjskich zmarło w niewoli ponad 4 tys. jeńców, w tym około 70 procent brytyjskich szeregowych. Ocalałych wysłano między innymi do budowy kolei w górach Taurus i Amanus, a oficerów do Yozgatu i Kastamonu.",
+   "opisZrodla": "1) [F. J. Moberly, The Campaign in Mesopotamia 1914-1918, t. 2, HMSO, Londyn 1924, s. 460-464](https://archive.org/details/in.ernet.dli.2015.285005); 2) [E. W. C. Sandes, In Kut and Captivity with the Sixth Indian Division, J. Murray, Londyn 1919, s. 261-330](https://archive.org/details/inkutcaptivitywi00sand); 3) [G. Çetinsaya, Kut al-Amara, 1914-1918-online. International Encyclopedia of the First World War, 2017](https://encyclopedia.1914-1918-online.net/article/kut-al-amara/); 4) [A. T. Wilson, Loyalties. Mesopotamia 1914-1917, Oxford University Press, Londyn 1930, s. 129-138](https://archive.org/details/in.ernet.dli.2015.77288)",
+   "opisUwagi": "Historia oficjalna Moberly’ego kładzie nacisk na zaniedbania i niewydolność armii osmańskiej, Wilson pisze o celowym okrucieństwie."
+  },
+  {
+   "id": "iw141-2-1",
+   "typ": "znacznik",
+   "nr": "141.2.1",
+   "nazwa": "Druga bitwa o Kut",
+   "data": "13 grudnia 1916 r. - 25 lutego 1917 r.",
+   "lat": 32.506,
+   "lng": 45.825,
+   "symbol": "ofensywa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "Od 13 grudnia 1916 r. do 25 lutego 1917 r. wojska brytyjsko-indyjskie w serii walk wyparły armię osmańską z pozycji wokół Kut nad Tygrysem. Po upadku miasta w kwietniu 1916 r. dowództwo osmańskie wysłało do Persji XIII Korpus, a Brytyjczycy rozbudowali porty, kolej i flotę rzeczną. Ofensywę prowadził gen. Stanley Maude, który miał około 45 tys. żołnierzy piechoty, 3,5 tys. kawalerii i 174 działa. Broniła się 6. Armia Halila Paszy, a nad Tygrysem jej XVIII Korpus płk. Kazıma Karabekira, liczący kilkanaście tysięcy ludzi. Maude do połowy lutego oczyszczał z okopów prawy brzeg rzeki, a w walkach 1 lutego dwa pułki Sikhów straciły prawie 1000 ludzi. Dnia 22 lutego indyjska 7. Dywizja Piechoty uderzyła na Sannajat, gdzie skupiły się główne siły osmańskie. Nazajutrz o świcie wojska brytyjskie i Gurkhowie przepłynęli pontonami Tygrys pod Szumranem, a po południu gotowy był most długości około 270 m. Zagrożone odcięciem oddziały osmańskie odeszły, a rankiem 25 lutego marynarze zajęli puste i zrujnowane Kut. Do 6 lutego atakujący stracili 8254 ludzi, a straty osmańskie Brytyjczycy oceniali na około 10 tys. Zwycięstwo otworzyło drogę do Bagdadu, który nie miał przygotowanej linii obrony.",
+   "opisZrodla": "1) [F. J. Moberly, The Campaign in Mesopotamia 1914-1918, t. 3, HMSO, Londyn 1925, s. 71-184](https://archive.org/details/in.ernet.dli.2015.210668); 2) [A. T. Wilson, Loyalties. Mesopotamia 1914-1917, Oxford University Press, Londyn 1930, s. 214-223](https://archive.org/details/in.ernet.dli.2015.77288); 3) [F. Atabey, Birinci Dünya Savaşı Irak Cephesi Hatıratından: „Bağdat ve Son Hadise-i Ziya'ı”, „Vakanüvis”, t. 4, nr 2, 2019, s. 543-551](https://dergipark.org.tr/tr/download/article-file/799896); 4) [Ch. Herzog, Fall of Baghdad, 1914-1918-online. International Encyclopedia of the First World War, 2024](https://encyclopedia.1914-1918-online.net/pdf/1914-1918-Online-fall_of_baghdad-2024-01-31.pdf)"
+  },
+  {
+   "id": "iw141-2-2",
+   "typ": "ruch",
+   "nr": "141.2.2",
+   "nazwa": "Gen. Maude → do Bagdadu",
+   "data": "25 lutego - 11 marca 1917 r.",
+   "pkt": [
+    [
+     32.506,
+     45.825
+    ],
+    [
+     32.55,
+     45.42
+    ],
+    [
+     32.909,
+     45.064
+    ],
+    [
+     33.094,
+     44.581
+    ],
+    [
+     33.221,
+     44.506
+    ],
+    [
+     33.341,
+     44.401
+    ]
+   ],
+   "kolor": "#00e5ff",
+   "rodzajRuchu": "poscig",
+   "grubosc": 6,
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "Od 25 lutego do 11 marca 1917 r. armia gen. Stanleya Maude’a przeszła wzdłuż Tygrysu z Kut do Bagdadu, ponad 150 km w linii prostej. Maude ścigał rozbity XVIII Korpus osmański, a 28 lutego rząd w Londynie pozwolił mu w pełni wykorzystać sukces. Miał dwa korpusy piechoty, dywizję kawalerii i flotyllę kanonierek, którą dowodził kmdr Wilfrid Nunn. Dnia 26 lutego okręty wyprzedziły piechotę, ostrzelały cofającą się kolumnę i odzyskały utraconą w 1915 r. kanonierkę „Firefly”. Od 1 marca armia stała w Azizijji i czekała na zaopatrzenie, a 5 marca ruszyła dalej. Dnia 7 marca czołowe oddziały stanęły nad rzeką Dijala, której bronili żołnierze płk. Kazıma Karabekira. Dwie nocne próby przeprawy załamały się, a około 40 żołnierzy utrzymało do trzeciej próby skrawek drugiego brzegu. Dywizja kawalerii próbowała obejść miasto od zachodu, lecz 10 marca zatrzymała ją burza piaskowa. Wieczorem 10 marca dowódca 6. Armii Halil Pasza zgodził się na odwrót, a rano 11 marca wojska brytyjskie były u bram miasta. Armia osmańska straciła większość dział i około 7 tys. jeńców, lecz jej resztki uszły na północ.",
+   "opisZrodla": "1) [F. J. Moberly, The Campaign in Mesopotamia 1914-1918, t. 3, HMSO, Londyn 1925, s. 185-246](https://archive.org/details/in.ernet.dli.2015.210668); 2) [A. T. Wilson, Loyalties. Mesopotamia 1914-1917, Oxford University Press, Londyn 1930, s. 223-233](https://archive.org/details/in.ernet.dli.2015.77288); 3) [F. Atabey, Birinci Dünya Savaşı Irak Cephesi Hatıratından: „Bağdat ve Son Hadise-i Ziya'ı”, „Vakanüvis”, t. 4, nr 2, 2019, s. 551-556](https://dergipark.org.tr/tr/download/article-file/799896); 4) [Ch. Herzog, Fall of Baghdad, 1914-1918-online. International Encyclopedia of the First World War, 2024](https://encyclopedia.1914-1918-online.net/pdf/1914-1918-Online-fall_of_baghdad-2024-01-31.pdf)",
+   "opisUwagi": "Atabey podaje, że 10 marca Turcy mieli około 9 tys. karabinów wobec ponad 41 tys. brytyjskich; Brytyjczycy szacowali siły osmańskie o połowę wyżej."
+  },
+  {
+   "id": "iw141-2-3",
+   "typ": "znacznik",
+   "nr": "141.2.3",
+   "nazwa": "Brytyjczycy zajmują Bagdad",
+   "data": "11 marca 1917 r.",
+   "lat": 33.341,
+   "lng": 44.401,
+   "symbol": "zajecie-bez-walk",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "Dnia 11 marca 1917 r. wojska brytyjsko-indyjskie weszły bez walki do Bagdadu, stolicy osmańskiego wilajetu i największego miasta Mezopotamii. W nocy dowódca osmańskiej 6. Armii Halil Pasza wycofał garnizon na północ, a wcześniej przeniósł urzędy do Samarry. Do wejścia do miasta gen. Stanley Maude wyznaczył 35. Brygadę Piechoty, idącą prawym brzegiem Tygrysu. Odchodzący Turcy zerwali most pontonowy, zniszczyli parowozy, samoloty i niemiecką radiostację. Brygada przeprawiała się łodziami, a tymczasem trwało plądrowanie bazaru, więc porządek zaprowadziły też oddziały 13. Dywizji Piechoty. Oficer brytyjskiego pułku Buffs, kpt. Harrison, wywiesił na cytadeli brytyjską flagę, którą potem przeniesiono na wieżę zegarową koszar. Maude przypłynął parowcem po południu, o godzinie 15.30. W szpitalach znaleziono około 600 ciężko chorych i rannych żołnierzy osmańskich, pozostawionych prawie bez opieki. Miasto miało od 150 do 250 tys. mieszkańców, sunnitów, szyitów, około 50 tys. Żydów i 15 tys. chrześcijan. Strata dawnej siedziby kalifów była dla rządu osmańskiego ciosem prestiżowym, a planowana jesienią kontrofensywa nie doszła do skutku.",
+   "opisZrodla": "1) [F. J. Moberly, The Campaign in Mesopotamia 1914-1918, t. 3, HMSO, Londyn 1925, s. 246-250](https://archive.org/details/in.ernet.dli.2015.210668); 2) [A. T. Wilson, Loyalties. Mesopotamia 1914-1917, Oxford University Press, Londyn 1930, s. 233-236](https://archive.org/details/in.ernet.dli.2015.77288); 3) [Ch. Herzog, Fall of Baghdad, 1914-1918-online. International Encyclopedia of the First World War, 2024](https://encyclopedia.1914-1918-online.net/pdf/1914-1918-Online-fall_of_baghdad-2024-01-31.pdf); 4) [F. Atabey, General F. S. Maude'un Bağdat Seferi, „History Studies”, t. 9, nr 2, 2017, s. 887](https://www.historystudies.net/dergi/general-fsmaudeun-bagdat-seferi201706a4bee46.pdf)",
+   "opisUwagi": "Liczba ludności: Moberly podaje około 150 tys., Wilson na podstawie szacunku z 1919 r. 250 tys."
+  },
+  {
+   "id": "iw141-2-4",
+   "typ": "znacznik",
+   "nr": "141.2.4",
+   "nazwa": "Ofensywa na Samarrę",
+   "data": "13 marca - 24 kwietnia 1917 r.",
+   "lat": 34.198,
+   "lng": 43.874,
+   "symbol": "ofensywa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "Od 13 marca do 24 kwietnia 1917 r. Brytyjczycy odsunęli wojska osmańskie na północ od Bagdadu i zajęli Samarrę nad Tygrysem. Musieli zabezpieczyć miasto przed kontratakiem i przed zalaniem okolicy przez przeciwnika, który mógł przerwać groble. Gen. Stanley Maude wysłał kolumny w górę Tygrysu, Eufratu i Dijali. Halil Pasza miał nad Tygrysem osłabiony XVIII Korpus, a z Persji wracał XIII Korpus Alego İhsana Beja. Dnia 14 marca indyjska 7. Dywizja Piechoty wyparła Turków spod Muszahidy, 18 marca zajęto Bakubę, a 19 marca Falludżę. Dnia 25 marca Ali İhsan odparł na wzgórzach Hamrin kolumnę gen. Keary’ego, która straciła 1165 ludzi, i osłonił powrót swojego korpusu. Dnia 21 i 22 kwietnia gen. Alexander Cobbe w upale i kurzu szturmował pozycje pod Istabulat, kluczowe dla obrony kolei. Turcy znów wycofali się nocą, a wojska brytyjskie zajęły 23 kwietnia stację, a 24 kwietnia miasto Samarra. Walki pod Istabulat kosztowały atakujących 2228 ludzi, a straty osmańskie oceniano podobnie. Front ustalił się około 100 km na północ od Bagdadu i do jesieni większe działania ustały z powodu upałów.",
+   "opisZrodla": "1) [F. J. Moberly, The Campaign in Mesopotamia 1914-1918, t. 3, HMSO, Londyn 1925, s. 251-354](https://archive.org/details/in.ernet.dli.2015.210668); 2) [A. H. Burne, Mesopotamia. The Last Phase, Gale & Polden, Aldershot, s. 12-48](https://archive.org/details/mesopotamia031379mbp); 3) [E. M. Demir, Birinci Dünya Savaşı'nda 13. Kolordunun Faaliyetleri, „Gazi Akademik Bakış”, t. 18, nr 36, 2025, s. 251-252](https://dergipark.org.tr/en/download/article-file/4957014); 4) [L. Ünal, Kûtü'l Amâre Zaferi Öncesi ve Sonrasında Irak-İran Cephesi Gelişmeleri, „Karadeniz Uluslararası Bilimsel Dergi”, nr 45, 2020, s. 57-58](https://dergipark.org.tr/en/download/article-file/976830)",
+   "opisUwagi": "Lista podawała 23 kwietnia: tego dnia zajęto stację kolejową, a do miasta wkroczono 24 kwietnia."
+  },
+  {
+   "id": "iw141-2-5",
+   "typ": "znacznik",
+   "nr": "141.2.5",
+   "nazwa": "Proklamacja gen. Maude’a do mieszkańców",
+   "data": "19 marca 1917 r.",
+   "lat": 33.341,
+   "lng": 44.401,
+   "symbol": "mikrofon",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "Dnia 19 marca 1917 r. w zajętym Bagdadzie ogłoszono proklamację do mieszkańców wilajetu podpisaną przez gen. Stanleya Maude’a. Generał miał własny projekt, lecz rząd w Londynie zakazał mu ogłaszania czegokolwiek i przysłał tekst telegraficznie. Ułożył go polityk i podróżnik Mark Sykes, współautor tajnego układu z Francją o podziale ziem arabskich, a zatwierdził gabinet wojenny. Dokument, wydany po angielsku i arabsku, zapewniał, że wojska brytyjskie przyszły „nie jako zdobywcy ani wrogowie, lecz jako wyzwoliciele”. Wspominał upadek miasta od czasów Mongołów, obwiniał Turków i Niemców oraz chwalił powstanie szarifa Mekki Husajna. Zapraszał notabli do udziału w zarządzaniu sprawami cywilnymi u boku brytyjskich przedstawicieli politycznych. Maude uważał tekst za nieodpowiedni dla dowódcy wojsk, a według urzędnika Arnolda Wilsona w Bagdadzie nie wzbudził on entuzjazmu, a gdzieniegdzie drwiny. W Izbie Gmin posłowie irlandzcy ironicznie pytali 21 marca, czy podobna obietnica obejmie Irlandię. Tajne instrukcje z maja przewidywały bezpośrednie rządy brytyjskie w Basrze, a w Bagdadzie władzę arabską pod brytyjską ochroną. Odezwa nie zawierała wiążącego zobowiązania, ale później porównywano z nią praktykę brytyjskiej okupacji.",
+   "opisZrodla": "1) [A. T. Wilson, Loyalties. Mesopotamia 1914-1917, Oxford University Press, Londyn 1930, s. 237-241](https://archive.org/details/in.ernet.dli.2015.77288); 2) [F. J. Moberly, The Campaign in Mesopotamia 1914-1918, t. 3, HMSO, Londyn 1925, s. 250-251](https://archive.org/details/in.ernet.dli.2015.210668); 3) [Ch. Herzog, Fall of Baghdad, 1914-1918-online. International Encyclopedia of the First World War, 2024](https://encyclopedia.1914-1918-online.net/pdf/1914-1918-Online-fall_of_baghdad-2024-01-31.pdf); 4) [F. Atabey, General F. S. Maude'un Bağdat Seferi, „History Studies”, t. 9, nr 2, 2017, s. 879-889](https://www.historystudies.net/dergi/general-fsmaudeun-bagdat-seferi201706a4bee46.pdf)",
+   "opisUwagi": "Herzog pisze o odczytaniu odezwy tuż po zajęciu miasta; Wilson i Atabey podają 19 marca."
+  },
+  {
+   "id": "iw141-2-6",
+   "typ": "znacznik",
+   "nr": "141.2.6",
+   "nazwa": "Bitwa pod Ramadi",
+   "data": "28-29 września 1917 r.",
+   "lat": 33.421,
+   "lng": 43.308,
+   "symbol": "okrazenie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "Dnia 28 i 29 września 1917 r. indyjska 15. Dywizja Piechoty okrążyła i zmusiła do kapitulacji garnizon osmański w Ramadi nad Eufratem. Pierwszy atak na miasto, podjęty w lipcu, nie udał się, a jego zajęcie miało zamknąć szlak zaopatrzenia i osłonić system tam na Eufracie. Dywizją dowodził gen. Harry Brooking, który zebrał ją w połowie września w rejonie Falludży. Osmańską Grupą Eufratu, liczącą około 4 tys. żołnierzy, dowodził Ahmed Bej. Brooking udawał przygotowania na lewym brzegu rzeki, a 28 września uderzył od południa, omijając grzbiet Muszajd. Brygada kawalerii zatoczyła łuk przez pustynię i około godziny 16 przecięła drogę do Hit na tyłach miasta. W nocy Turcy próbowali się przebić, lecz ostrzał kawalerii ich zatrzymał, a rano pułk Garhwalów zajął most na kanale Azizijja. Do godziny 11 poddało się około 3,5 tys. ludzi z dowódcą i 13 działami. Strona brytyjska straciła około 1000 zabitych i rannych, a relacja turecka stwierdzała, że grupa została całkowicie zniszczona. Miejscowe plemię Dulajmów zerwało z Turkami, a Brooking zastosował później ten sam manewr pod Chan Baghdadi.",
+   "opisZrodla": "1) [A. H. Burne, Mesopotamia. The Last Phase, Gale & Polden, Aldershot, s. 61-65](https://archive.org/details/mesopotamia031379mbp); 2) [A. T. Wilson, Loyalties. Mesopotamia 1914-1917, Oxford University Press, Londyn 1930, s. 271-272](https://archive.org/details/in.ernet.dli.2015.77288); 3) [F. J. Moberly, The Campaign in Mesopotamia 1914-1918, t. 4, HMSO, Londyn 1927, s. 60, Qatar Digital Library](https://qdl.qa/en/archive/81055/vdc_100049244984.0x00005a); 4) [F. Atabey, General F. S. Maude'un Bağdat Seferi, „History Studies”, t. 9, nr 2, 2017, s. 889](https://www.historystudies.net/dergi/general-fsmaudeun-bagdat-seferi201706a4bee46.pdf)",
+   "opisUwagi": "Źródła są głównie brytyjskie; relację turecką znamy ze streszczenia w historii oficjalnej Moberly’ego."
+  },
+  {
+   "id": "iw141-2-7",
+   "typ": "znacznik",
+   "nr": "141.2.7",
+   "nazwa": "Zajęcie Tikritu",
+   "data": "5-6 listopada 1917 r.",
+   "lat": 34.61,
+   "lng": 43.68,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "Dnia 5 listopada 1917 r. brytyjski I Korpus zaatakował pozycje osmańskie pod Tikritem nad Tygrysem, a 6 listopada zajął miasto. W październiku wojska osmańskie podeszły pod Samarrę, lecz 2 listopada wyparto je z Daur i cofnęły się do Tikritu, swojej głównej przystani na rzece. Atakował gen. Alexander Cobbe z indyjską 7. Dywizją Piechoty i dywizją kawalerii. Oddziały osmańskiego XVIII Korpusu zajmowały podwójną lub potrójną linię okopów długości około 10 km, opartą o rzekę. Naczelny dowódca gen. Stanley Maude wahał się i dopiero 4 listopada odwołał rozkaz odwrotu. Przed południem 5 listopada 8. Brygada za zasłoną ognia artylerii wdarła się do pierwszej linii i odparła kontrataki. Około godziny 16.30 drugi szturm przełamał prawe skrzydło, a szarża kawalerii przyspieszyła odwrót. Turcy odeszli w nocy, podpalając składy, i zajęli nową pozycję w wąwozie Fatha. Brytyjczycy i Hindusi stracili około 1,8 tys. ludzi, a Turcy według ocen brytyjskich około 1,5 tys., w tym 137 jeńców. Zwycięzcy zniszczyli resztę zapasów i 10 listopada wrócili do Samarry, bo daleko od kolei nie mogli utrzymać miasta.",
+   "opisZrodla": "1) [A. H. Burne, Mesopotamia. The Last Phase, Gale & Polden, Aldershot, s. 66-72](https://archive.org/details/mesopotamia031379mbp); 2) [A. T. Wilson, Loyalties. Mesopotamia 1914-1917, Oxford University Press, Londyn 1930, s. 273-274](https://archive.org/details/in.ernet.dli.2015.77288); 3) [E. Candler, The Long Road to Baghdad, t. 2, Cassell, Londyn 1919, s. 239-245](https://archive.org/details/longroadtobaghd02cand); 4) [F. J. Moberly, The Campaign in Mesopotamia 1914-1918, t. 4, HMSO, Londyn 1927, s. 78, Qatar Digital Library](https://qdl.qa/en/archive/81055/vdc_100049244984.0x000070); 5) [F. Atabey, General F. S. Maude'un Bağdat Seferi, „History Studies”, t. 9, nr 2, 2017, s. 889](https://www.historystudies.net/dergi/general-fsmaudeun-bagdat-seferi201706a4bee46.pdf)",
+   "opisUwagi": "Źródła brytyjskie; praca Atabeya potwierdza tylko datę i wynik."
+  },
+  {
+   "id": "iw141-2-8",
+   "typ": "znacznik",
+   "nr": "141.2.8",
+   "nazwa": "Śmierć gen. Maude’a na cholerę",
+   "data": "18 listopada 1917 r.",
+   "lat": 33.341,
+   "lng": 44.401,
+   "symbol": "trumna",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "Dnia 18 listopada 1917 r. w Bagdadzie zmarł na cholerę gen. Stanley Maude, naczelny dowódca wojsk brytyjskich w Mezopotamii. Choroba występowała wówczas w mieście stale, zmarło na nią kilku oficerów i chorowali żołnierze pułku, który wystawiał wartę przed jego domem. Generał odmówił szczepienia, choć wymagał go od swojego sztabu. Prawdopodobnie zaraził się 14 listopada na przedstawieniu w szkole żydowskiego stowarzyszenia Alliance Israélite, gdzie pił kawę z mlekiem. Dnia 16 listopada poszedł rano do biura mimo złego samopoczucia, a wieczorem lekarze rozpoznali ciężką postać choroby. Mimo opieki płk. Williama Willcoxa zmarł dwa dni później o godzinie 18.25. Dowództwo objął gen. William Marshall, dotychczasowy dowódca III Korpusu. Na bazarze krążyły pogłoski o otruciu, więc policja prowadziła trzymiesięczne śledztwo, które niczego nie wykazało. Mimo to Marshall kazał wywieźć jako jeńców dostawcę poczęstunku i jego pomocnika, a po latach przyznał, że było to prawie na pewno niesłuszne. Maude dowodził od sierpnia 1916 r. i zdobył Bagdad, a cała kampania mezopotamska pochłonęła blisko 13 tys. zmarłych z chorób po stronie brytyjsko-indyjskiej.",
+   "opisZrodla": "1) [A. T. Wilson, Loyalties. Mesopotamia 1914-1917, Oxford University Press, Londyn 1930, s. 274-277](https://archive.org/details/in.ernet.dli.2015.77288); 2) [E. Candler, The Long Road to Baghdad, t. 2, Cassell, Londyn 1919, s. 245-248](https://archive.org/details/longroadtobaghd02cand); 3) [F. Atabey, General F. S. Maude'un Bağdat Seferi, „History Studies”, t. 9, nr 2, 2017, s. 887-889](https://www.historystudies.net/dergi/general-fsmaudeun-bagdat-seferi201706a4bee46.pdf); 4) [F. J. Moberly, The Campaign in Mesopotamia 1914-1918, t. 4, HMSO, Londyn 1927, s. 331 (straty kampanii), Qatar Digital Library](https://qdl.qa/en/archive/81055/vdc_100049244985.0x0000c5)"
+  },
+  {
+   "id": "iw141-2-9",
+   "typ": "znacznik",
+   "nr": "141.2.9",
+   "nazwa": "Powstanie i blokada Nadżafu",
+   "data": "19 marca - 4 maja 1918 r.",
+   "lat": 31.996,
+   "lng": 44.315,
+   "symbol": "powstanie",
+   "kolor": "#69f0ae",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "Od 19 marca do 4 maja 1918 r. wojska brytyjsko-indyjskie blokowały Nadżaf, święte miasto szyitów, po zabójstwie brytyjskiego urzędnika. Nadżaf od 1915 r. rządził się sam, a Brytyjczycy narzucili mu w styczniu grzywnę 50 tys. rupii po ostrzelaniu patrolu. Spisek przygotowało tajne Stowarzyszenie Odrodzenia Islamskiego, w którym działał duchowny Muhammad Bahr al-Ulum, a Brytyjczycy przypisywali jego finansowanie Turkom i Niemcom. Rankiem 19 marca grupa Hadżiego Nadżma al-Bakkala weszła w przebraniu policjantów do siedziby władz i zabiła kpt. Williama Marshalla. Dowódca wojsk brytyjskich gen. William Marshall otoczył miasto brygadą i odciął dostawy żywności oraz wody, co uderzyło w całą ludność. Zażądał wydania sprawców, 1000 karabinów, 50 tys. rupii i zesłania 100 osób do Indii. Dnia 7 kwietnia wojsko zajęło wzgórza Huwajsz nad miastem, a duchowni z Persji i Mezopotamii prosili o łagodność. Po wydaniu poszukiwanych blokadę zniesiono, a sąd wojskowy w Kufie skazał 11 osób na śmierć i kilka na więzienie lub wygnanie. Wyroki śmierci wykonano 25 maja, a liczby ofiar wśród mieszkańców źródła nie podają. Represje osłabiły tajne stowarzyszenia, lecz Nadżaf stał się w 1920 r. jednym z ośrodków powstania przeciw Brytyjczykom.",
+   "opisZrodla": "1) [Y. S. Shukry, H. M. Kadhim, The Najaf Al-Ashraf Uprising in 1918 in British Documents (po arabsku), „Kufa Studies Center Journal”, 2023, s. 144-185](https://iasj.rdd.edu.iq/journals/uploads/2026/03/02/69d6af535e617516242f8f09dfbeaac5.pdf); 2) [A. T. Wilson, Mesopotamia 1917-1920. A Clash of Loyalties, Oxford University Press, Londyn 1931, s. 73-76](https://archive.org/details/mesopotamia1917-1920wilson); 3) [Reports of Administration for 1918 of Divisions and Districts of the Occupied Territories in Mesopotamia, t. 1, 1919, s. 70, British Library / Qatar Digital Library](https://qdl.qa/archive/81055/vdc_100038755285.0x000054)",
+   "opisUwagi": "Artykuł z Kufy datuje zabójstwo na 20-21 marca i koniec blokady na 13 kwietnia; dokumenty brytyjskie podają 19 marca i 4 maja."
+  },
+  {
+   "id": "iw141-2-10",
+   "typ": "znacznik",
+   "nr": "141.2.10",
+   "nazwa": "Bitwa pod Chan Baghdadi",
+   "data": "26-27 marca 1918 r.",
+   "lat": 33.85,
+   "lng": 42.55,
+   "symbol": "okrazenie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "Dnia 26 i 27 marca 1918 r. indyjska 15. Dywizja Piechoty rozbiła pod Chan Baghdadi nad Eufratem osmańską 50. Dywizję Piechoty. Na początku marca Brytyjczycy zajęli Hit, a Turcy wycofali się o ponad 30 km w górę rzeki, gdzie mieli składy przeznaczone na planowany wcześniej marsz na Bagdad. Atakiem kierował gen. Harry Brooking, a brygadą kawalerii i samochodami pancernymi gen. Robert Cassels. Obroną dowodził Nazım Bej, który objął dywizję tuż przed bitwą. Dnia 26 marca piechota uderzyła od czoła, a Cassels obszedł pozycje pustynią i zamknął drogę do Aleppo przy Wadi Hauran. Po południowym szturmie obrońcy próbowali w nocy przebić się na północ, lecz ponad tysiąc z nich się poddało. O świcie 27 marca przed samochodami pancernymi złożyło broń dalszych 2 tys. ludzi. Pościg dotarł za Anę, wziął do niewoli Nazıma Beja i uwolnił dwóch lotników, płk. Tennanta i mjr. Hobarta. Do niewoli poszło ponad 5,2 tys. żołnierzy, w tym 18 Niemców, a Brytyjczycy i Hindusi stracili około 160 ludzi. Osmańskie siły nad Eufratem przestały istnieć, a zapasy amunicji w Anie zniszczono.",
+   "opisZrodla": "1) [F. J. Moberly, The Campaign in Mesopotamia 1914-1918, t. 4, HMSO, Londyn 1927, s. 132-136, Qatar Digital Library](https://qdl.qa/en/archive/81055/vdc_100049244984.0x0000b2); 2) [A. H. Burne, Mesopotamia. The Last Phase, Gale & Polden, Aldershot, s. 77-81](https://archive.org/details/mesopotamia031379mbp); 3) [E. Candler, The Long Road to Baghdad, t. 2, Cassell, Londyn 1919, s. 266-271](https://archive.org/details/longroadtobaghd02cand); 4) [A. T. Wilson, Mesopotamia 1917-1920. A Clash of Loyalties, Oxford University Press, Londyn 1931, s. 6-8](https://archive.org/details/mesopotamia1917-1920wilson)",
+   "opisUwagi": "Wszystkie źródła są brytyjskie, relacji osmańskiej nie znaleziono. Liczba jeńców: Moberly 5254, Candler 5245, Burne 5354."
+  },
+  {
+   "id": "iw141-2-11",
+   "typ": "znacznik",
+   "nr": "141.2.11",
+   "nazwa": "Bitwa pod Szarkat",
+   "data": "23-30 października 1918 r.",
+   "lat": 35.517,
+   "lng": 43.228,
+   "symbol": "kapitulacja",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "Od 23 do 30 października 1918 r. brytyjski I Korpus rozbił i zmusił do kapitulacji osmańską Grupę Tygrysu pod Szarkatem, na drodze do Mosulu. Imperium Osmańskie szukało już pokoju, a rząd w Londynie chciał przed rozejmem zająć jak najwięcej terenu nad Tygrysem. Gen. Alexander Cobbe prowadził indyjskie 17. i 18. Dywizję Piechoty oraz dwie brygady kawalerii. İsmail Hakkı Bej miał około 5,5 tys. karabinów i 42 działa na mocnych pozycjach w wąwozie Fatha i nad Małym Zabem. W nocy na 24 października Turcy opuścili wąwóz, a kawaleria gen. Roberta Casselsa sforsowała Mały Zab. Dnia 26 października Cassels przeszedł w bród Tygrys i zagrodził drogę do Mosulu pod Huwajszem. Piechota atakowała od południa w górach Makhul, a 28 i 29 października Turcy bez powodzenia próbowali się przebić. Rankiem 30 października İsmail Hakkı poddał swoje oddziały. Brytyjczycy naliczyli 11 322 jeńców i 51 dział, a sami stracili 1886 ludzi, głównie z 17. Dywizji. Kapitulacja nastąpiła w dniu podpisania rozejmu w Mudros i pozostawiła do obrony Mosulu tylko resztki 6. Armii.",
+   "opisZrodla": "1) [F. J. Moberly, The Campaign in Mesopotamia 1914-1918, t. 4, HMSO, Londyn 1927, s. 294-321, Qatar Digital Library](https://qdl.qa/en/archive/81055/vdc_100049244985.0x0000b9); 2) [A. T. Wilson, Mesopotamia 1917-1920. A Clash of Loyalties, Oxford University Press, Londyn 1931, s. 11-16](https://archive.org/details/mesopotamia1917-1920wilson); 3) [A. H. Burne, Mesopotamia. The Last Phase, Gale & Polden, Aldershot, s. 90-105](https://archive.org/details/mesopotamia031379mbp); 4) [E. M. Demir, Birinci Dünya Savaşı'nda 13. Kolordunun Faaliyetleri, „Gazi Akademik Bakış”, t. 18, nr 36, 2025, s. 255-256](https://dergipark.org.tr/en/download/article-file/4957014)"
+  },
+  {
+   "id": "iw141-2-12",
+   "typ": "ruch",
+   "nr": "141.2.12",
+   "nazwa": "Brytyjczycy → Mosul po rozejmie",
+   "data": "1-15 listopada 1918 r.",
+   "pkt": [
+    [
+     35.796,
+     43.293
+    ],
+    [
+     36.158,
+     43.258
+    ],
+    [
+     36.335,
+     43.119
+    ]
+   ],
+   "kolor": "#00e5ff",
+   "rodzajRuchu": "wkroczenie",
+   "grubosc": 4,
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "Od 1 do 15 listopada 1918 r., już po rozejmie w Mudros, wojska brytyjskie przeszły z Kajjary do Mosulu i przejęły całą prowincję. Gen. William Marshall powołał się na artykuł 7 rozejmu, który pozwalał zajmować punkty strategiczne, a Londyn chciał wyprzedzić roszczenia francuskie z układu Sykesa i Picota. Na czele szła kawaleria gen. Roberta Casselsa, a za nią kolumna gen. Fanshawe’a. Dnia 1 listopada pod Hammam al-Alil, ponad 20 km od miasta, wysłannicy osmańscy zawiadomili Casselsa o rozejmie i zażądali powrotu do Kajjary. Mimo to 2 listopada jego żołnierze zajęli wzgórza nad Mosulem. Dowódca 6. Armii Ali İhsan Pasza twierdził, że Mosul nie należy do Mezopotamii i że nie musi go oddać. Na spotkaniu 7 listopada Marshall zagroził mu osobistą odpowiedzialnością za rozlew krwi i dał czas do 15 listopada. Rząd osmański uległ, wojska zaczęły odchodzić 8 listopada, a około 10 listopada Brytyjczycy objęli władzę w mieście. Oddziały osmańskie wycofały się z bronią ręczną i lekkimi działami, ale zostawiły ciężką artylerię i składy. Turcja uznała zajęcie za złamanie rozejmu, a spór o Mosul rozstrzygnięto dopiero w 1926 r. na korzyść Iraku.",
+   "opisZrodla": "1) [A. T. Wilson, Mesopotamia 1917-1920. A Clash of Loyalties, Oxford University Press, Londyn 1931, s. 16-22](https://archive.org/details/mesopotamia1917-1920wilson); 2) [N. Esen, Mütareke Sonrası Musul'da İngiliz İşgal Yönetimine Karşı Ayaklanmalar, „Fırat Üniversitesi Sosyal Bilimler Dergisi”, t. 31, nr 3, 2021, s. 1322-1323](https://dergipark.org.tr/en/download/article-file/1616642); 3) [J. Slight, The First World War continues? Britain's dash for Mosul, November 1918, The Open University, 2019](https://www.open.edu/openlearn/history-the-arts/history/the-first-world-war-continues-britains-dash-mosul-iraq-november-1918)",
+   "opisUwagi": "Dzień objęcia miasta źródła podają różnie: 3 listopada (Ünal), 8 listopada (Esen) i 10 listopada (Slight)."
+  }
+ ],
+ "kroki": [
+  {
+   "typ": "kamera",
+   "srodek": [
+    33.3,
+    45.3
+   ],
+   "zoom": 7,
+   "lot": 0,
+   "kalendarz": false
+  },
+  {
+   "typ": "plansza",
+   "styl": "czolowka",
+   "autor": "I wojna światowa · rozdział 21",
+   "tytul": "Mezopotamia",
+   "podtytul": "listopad 1914 - listopad 1918",
+   "tekst": "Brytyjczycy lądują nad Zatoką Perską, by chronić ropę. W drodze do Bagdadu tracą całą dywizję w oblężonym Kut.",
+   "rozdzial": "Wstęp",
+   "kalendarz": false,
+   "wazna": true,
+   "en": {
+    "autor": "World War I · chapter 21",
+    "tytul": "Mesopotamia",
+    "podtytul": "November 1914 – November 1918",
+    "tekst": "The British land on the Persian Gulf to protect the oil. On the way to Baghdad they lose a whole division in the besieged town of Kut.",
+    "rozdzial": "Introduction"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "finlandia-ksiestwo-1914",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "cypr-1914",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "ok-651-1914",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-690-1914",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-692-1914",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-696-1914",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Od Basry do Kut",
+   "podtytul": "1914–1916",
+   "tekst": "Zwycięstwa ciągną Brytyjczyków w górę Tygrysu, coraz dalej od zapasów.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "natarcie",
+   "en": {
+    "tytul": "From Basra to Kut",
+    "podtytul": "1914–1916",
+    "tekst": "Victories draw the British up the Tigris, ever further from their supplies."
+   }
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    32.3,
+    45.8
+   ],
+   "zoom": 7.2,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw141-1-1",
+   "tekst": "Żołnierze z Indii lądują w Al-Fau. Po dwóch tygodniach wchodzą do Basry.",
+   "kalendarz": "6–22 listopada 1914",
+   "kamera": "sledz",
+   "zoom": 7,
+   "wazna": true,
+   "zeton": "okret",
+   "daty": [
+    {
+     "data": "6 listopada 1914",
+     "miejsce": "Al-Fau",
+     "gdzie": [
+      29.974,
+      48.473
+     ]
+    },
+    {
+     "data": "8 listopada 1914",
+     "miejsce": "Sanijja",
+     "gdzie": [
+      30.27,
+      48.4
+     ]
+    },
+    {
+     "data": "17 listopada 1914",
+     "miejsce": "Sahil",
+     "gdzie": [
+      30.4,
+      48.17
+     ]
+    }
+   ],
+   "portret": "studio/kroniki/media/portret-os-walter-sinclair-delamain.jpg",
+   "portretPodpis": "Walter Delamain, generał, dowódca 16. Brygady",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Walter_S_Delamain.jpg",
+   "en": {
+    "tytul": "The Indian Army → Al-Faw and Basra",
+    "tekst": "Soldiers from India land at Al-Faw. Two weeks later they enter Basra.",
+    "notatka": "Point out how many “British” soldiers came from India. Ask: whose war was it?",
+    "daty": [
+     {
+      "miejsce": "Al-Faw"
+     },
+     {
+      "miejsce": "Sanniyat"
+     },
+     {
+      "miejsce": "Sahil"
+     }
+    ],
+    "portretPodpis": "Walter Delamain, General, commander of the 16th Brigade"
+   },
+   "odglosy": "morze",
+   "notatka": "Pokaż, ilu żołnierzy brytyjskich pochodziło z Indii. Zapytaj: czyja to była wojna?",
+   "rysowanie": 4
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw141-1-2",
+   "tekst": "Trzej saperzy indyjscy przepływają Tygrys z liną. Garnizon Al-Kurny kapituluje.",
+   "kalendarz": "4–9 grudnia 1914",
+   "zoom": 7,
+   "en": {
+    "tytul": "The capture of Al-Qurnah",
+    "tekst": "Three Indian sappers swim the Tigris with a line. The garrison of Al-Qurnah surrenders."
+   },
+   "kamera": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw141-1-3",
+   "tekst": "Süleyman Askeri dowodzi atakiem z łóżka. Obóz w Szajbie odpiera Turków.",
+   "kalendarz": "12–14 kwietnia 1915",
+   "zoom": 7,
+   "ostrzal": "artyleria",
+   "portret": "studio/kroniki/media/portret-os-suleyman-askeri.jpg",
+   "portretPodpis": "Süleyman Askeri, podpułkownik, dowódca osmański",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Suleyman_Askeri.jpg",
+   "en": {
+    "tytul": "The Battle of Shaiba",
+    "tekst": "Süleyman Askeri directs the attack from his bed. The camp at Shaiba beats the Turks off.",
+    "portretPodpis": "Süleyman Askeri, Lieutenant Colonel, Ottoman commander"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw141-1-4",
+   "tekst": "Garstka marynarzy i żołnierzy przyjmuje kapitulację Amary. Reszta dywizji płynie daleko z tyłu.",
+   "kalendarz": "31 maja – 3 czerwca 1915",
+   "kamera": "sledz",
+   "zoom": 9.4,
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "1 czerwca 1915",
+     "miejsce": "Grób Ezdrasza",
+     "gdzie": [
+      31.325,
+      47.415
+     ]
+    },
+    {
+     "data": "2 czerwca 1915",
+     "miejsce": "Kalat Salih",
+     "gdzie": [
+      31.528,
+      47.294
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "Gen. Townshend → up the Tigris to Amara",
+    "tekst": "A handful of sailors and soldiers accepts the surrender of Amara. The rest of the division is far behind.",
+    "daty": [
+     {
+      "miejsce": "Ezra's Tomb"
+     },
+     {
+      "miejsce": "Qalat Salih"
+     }
+    ]
+   },
+   "rysowanie": 4,
+   "rzeki": [
+    "Tygrys"
+   ]
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw141-1-5",
+   "tekst": "Wyprawa gen. Gorringe’a idzie przez bagna Eufratu. Po szturmie w upale zajmuje Nasirijję.",
+   "kalendarz": "5–25 lipca 1915",
+   "kamera": true,
+   "zoom": 6.4,
+   "portret": "studio/kroniki/media/portret-os-g-f-gorringe.jpg",
+   "portretPodpis": "George Gorringe, generał, dowódca wyprawy",
+   "portretZrodlo": "Official Photograph · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:GeorgeGorringe.jpg",
+   "en": {
+    "tytul": "The capture of Nasiriyah",
+    "tekst": "Gen. Gorringe's expedition crosses the marshes of the Euphrates. After an assault in the heat it takes Nasiriyah.",
+    "portretPodpis": "George Gorringe, General, commander of the expedition"
+   },
+   "odglosy": "front"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw141-1-6",
+   "tekst": "Townshend udaje atak na jednym brzegu Tygrysu, a uderza na drugim. Turcy opuszczają Kut.",
+   "kalendarz": "26–29 września 1915",
+   "kamera": true,
+   "zoom": 8.2,
+   "portret": "studio/kroniki/media/portret-os-nureddin-pasza.jpg",
+   "portretPodpis": "Nurettin Bej, pułkownik, dowódca osmański",
+   "portretZrodlo": "NA · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Sakalli_Nureddin_Pasha.jpg",
+   "en": {
+    "tytul": "The capture of Kut",
+    "tekst": "Townshend feints on one bank of the Tigris and strikes on the other. The Turks leave Kut.",
+    "portretPodpis": "Nureddin Bey, Colonel, Ottoman commander"
+   }
+  },
+  {
+   "typ": "pytanie",
+   "pytanie": "Kut zdobyte, do Bagdadu około 160 km. Co zrobi Townshend?",
+   "odpowiedzi": [
+    "Pójdzie dalej i zostanie zatrzymany",
+    "Zostanie i umocni miasto",
+    "Wróci do Basry"
+   ],
+   "poprawna": 0,
+   "wyjasnienie": "Ma za mało ludzi i statków, a pod Ktezyfonem czekają silniejsi Turcy.",
+   "kalendarz": false,
+   "en": {
+    "pytanie": "Kut is taken, and Baghdad is about 160 km away. What will Townshend do?",
+    "odpowiedzi": [
+     "Go on and be stopped",
+     "Stay and fortify the town",
+     "Go back to Basra"
+    ],
+    "wyjasnienie": "He has too few men and ships, and stronger Turkish forces are waiting at Ctesiphon."
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Dowódcy",
+   "podtytul": "1915–1917",
+   "kolumny": [
+    {
+     "nazwa": "Wielka Brytania",
+     "flaga": "gb",
+     "wiersze": [
+      "Dowódca do stycznia 1916 r. | John Nixon",
+      "6. Dywizja | Charles Townshend",
+      "Odsiecz dla Kut | Fenton Aylmer",
+      "Dowódca w latach 1916–1917 | Stanley Maude"
+     ]
+    },
+    {
+     "nazwa": "Imperium Osmańskie",
+     "flaga": "tr_ott",
+     "wiersze": [
+      "6. Armia do kwietnia 1916 r. | Colmar von der Goltz",
+      "Pod Ktezyfonem | Nurettin Bej",
+      "6. Armia od kwietnia 1916 r. | Halil Pasza"
+     ]
+    }
+   ],
+   "zrodlo": "Wikipedia, składy dowództw w hasłach o bitwach i armiach",
+   "kalendarz": false,
+   "wazna": true,
+   "en": {
+    "tytul": "Commanders",
+    "podtytul": "1915–1917",
+    "zrodlo": "Wikipedia, commanders listed in the articles on the battles and armies",
+    "kolumny": [
+     {
+      "nazwa": "Britain",
+      "wiersze": [
+       "Commander until January 1916 | John Nixon",
+       "6th Division | Charles Townshend",
+       "Relief of Kut | Fenton Aylmer",
+       "Commander 1916–1917 | Stanley Maude"
+      ]
+     },
+     {
+      "nazwa": "Ottoman Empire",
+      "wiersze": [
+       "6th Army until April 1916 | Colmar von der Goltz",
+       "At Ctesiphon | Nureddin Bey",
+       "6th Army from April 1916 | Halil Pasha"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw141-1-7",
+   "tekst": "Turcy zatrzymują Brytyjczyków około 30 km od Bagdadu. Townshend traci jedną trzecią sił.",
+   "kalendarz": "22–25 listopada 1915",
+   "zoom": 7.3,
+   "wazna": true,
+   "efekt": "ostrzal",
+   "portret": "studio/kroniki/media/portret-os-charles-townshend.png",
+   "portretPodpis": "Charles Townshend, generał, dowódca 6. Dywizji",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Mesopotamian_campaign_General_Townshend.png",
+   "en": {
+    "tytul": "The Battle of Ctesiphon",
+    "tekst": "The Turks stop the British about 30 km from Baghdad. Townshend loses a third of his force.",
+    "portretPodpis": "Charles Townshend, General, commander of the 6th Division",
+    "licznik": {
+     "przed": "about",
+     "opis": "men in Townshend's division"
+    }
+   },
+   "muzyka": "bitwa",
+   "licznik": {
+    "przed": "ok.",
+    "do": "12000–13000",
+    "opis": "ludzi w dywizji Townshenda"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw141-1-8",
+   "tekst": "Dywizja Townshenda cofa się wzdłuż Tygrysu. Pod Umm at-Tubul nocuje tuż obok Turków.",
+   "kalendarz": "25 listopada – 3 grudnia 1915",
+   "zoom": 9.2,
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "26 listopada 1915",
+     "miejsce": "Ladżdż",
+     "gdzie": [
+      33.02,
+      44.75
+     ]
+    },
+    {
+     "data": "28 listopada 1915",
+     "miejsce": "Azizijja",
+     "gdzie": [
+      32.909,
+      45.064
+     ]
+    },
+    {
+     "data": "30 listopada 1915",
+     "miejsce": "Umm at-Tubul",
+     "gdzie": [
+      32.72,
+      45.25
+     ]
+    },
+    {
+     "data": "1 grudnia 1915",
+     "miejsce": "Kala Szadi",
+     "gdzie": [
+      32.55,
+      45.55
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "The British → retreat to Kut",
+    "tekst": "Townshend's division retreats along the Tigris. At Umm at-Tubul it camps right next to the Turks.",
+    "daty": [
+     {
+      "miejsce": "Lajjun"
+     },
+     {
+      "miejsce": "Aziziyah"
+     },
+     {
+      "miejsce": "Umm at-Tubul"
+     },
+     {
+      "miejsce": "Qala Shadi"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw141-1-9",
+   "tekst": "Po niemal pięciu miesiącach głodny garnizon Kut kapituluje. Do niewoli idzie ponad 13 tys. ludzi.",
+   "kalendarz": "7 grudnia 1915",
+   "zoom": 6.7,
+   "wazna": true,
+   "licznik": {
+    "do": 13000,
+    "przed": "ponad",
+    "opis": "ludzi idzie do niewoli"
+   },
+   "portret": "studio/kroniki/media/portret-os-halil-kut.png",
+   "portretPodpis": "Halil Bej, dowódca osmański",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Halil_Kut.png",
+   "en": {
+    "tytul": "The siege and surrender of Kut",
+    "tekst": "After almost five months the starving garrison of Kut surrenders. More than 13,000 men are captured.",
+    "licznik": {
+     "przed": "over",
+     "opis": "men taken prisoner"
+    },
+    "portretPodpis": "Halil Bey, Ottoman commander"
+   },
+   "okrazenie": {
+    "promien": 12
+   },
+   "muzyka": "oblezenie",
+   "rzeki": [
+    "Tygrys"
+   ]
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Townshend%2C_Khalil_Pasha_after_Fall_of_Kut_B.jpg?width=1280",
+   "tytul": "Generał Townshend i Halil Pasza",
+   "podpis": "Po kapitulacji Kut, 1916 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Townshend,_Khalil_Pasha_after_Fall_of_Kut_B.jpg",
+   "en": {
+    "tytul": "General Townshend and Halil Pasha",
+    "podpis": "After the surrender of Kut, 1916."
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Mesopotamian_campaign_6th_Army_Siege_of_Kut.png?width=1280",
+   "tytul": "Osmańscy żołnierze pod Kut",
+   "podpis": "1916 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Mesopotamian_campaign_6th_Army_Siege_of_Kut.png",
+   "en": {
+    "tytul": "Ottoman soldiers at Kut",
+    "podpis": "1916."
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Hospital_Ship_1_on_Tigris_(1916).jpg?width=1280",
+   "tytul": "Statek szpitalny z rannymi i chorymi z Kut",
+   "podpis": "Tygrys koło Falahijji, 1916 r.",
+   "zrodlo": "E. E. Jones · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Hospital_Ship_1_on_Tigris_(1916).jpg",
+   "en": {
+    "tytul": "A hospital ship with sick and wounded men from Kut",
+    "podpis": "The Tigris near Falahiyah, 1916."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw141-1-9a",
+   "tekst": "Korpus Tygrysu trzy razy próbuje dojść do Kut. Pod Hanną atak grzęźnie w ulewie i błocie.",
+   "kalendarz": "6–21 stycznia 1916",
+   "zoom": 8.2,
+   "en": {
+    "tytul": "The failed relief: Sheikh Sa'ad, the Wadi, Hanna",
+    "tekst": "The Tigris Corps tries three times to reach Kut. At Hanna the attack sinks into rain and mud."
+   },
+   "odglosy": "deszcz"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/World_War_I%3B_stretcher_bearers_Wellcome_L0009384.jpg?width=1280",
+   "tytul": "Sanitariusze niosą rannego w Mezopotamii",
+   "podpis": "Lata wojny",
+   "zrodlo": "autor nieznany · Wikimedia Commons, CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:World_War_I;_stretcher_bearers_Wellcome_L0009384.jpg",
+   "en": {
+    "tytul": "Stretcher bearers carry a wounded man in Mesopotamia",
+    "podpis": "The war years"
+   }
+  },
+  {
+   "typ": "tymczasem",
+   "tytul": "Tymczasem…",
+   "data": "7 grudnia 1915 – 29 kwietnia 1916",
+   "czas": 12,
+   "kalendarz": false,
+   "strony": [
+    {
+     "data": "7 grudnia 1915 – 29 kwietnia 1916",
+     "tytul": "Oblężenie i kapitulacja Kut",
+     "tekst": "Po niemal pięciu miesiącach głodny garnizon Kut kapituluje. Do niewoli idzie ponad 13 tys. ludzi.",
+     "srodek": [
+      32.51,
+      45.83
+     ],
+     "zoom": 7.6,
+     "obiekty": [
+      "iw141-1-9"
+     ],
+     "front": "29 kwietnia 1916"
+    },
+    {
+     "data": "6–21 stycznia 1916",
+     "tytul": "Nieudana odsiecz: Szajch Saad, Wadi, Hanna",
+     "tekst": "Korpus Tygrysu trzy razy próbuje dojść do Kut. Pod Hanną atak grzęźnie w ulewie i błocie.",
+     "srodek": [
+      32.62,
+      46.25
+     ],
+     "zoom": 7.6,
+     "obiekty": [
+      "iw141-1-9a"
+     ],
+     "front": "21 stycznia 1916"
+    }
+   ],
+   "en": {
+    "tytul": "Meanwhile…",
+    "strony": [
+     {
+      "tytul": "The siege and surrender of Kut",
+      "tekst": "After almost five months the starving garrison of Kut surrenders. More than 13,000 men are captured."
+     },
+     {
+      "tytul": "The failed relief: Sheikh Sa'ad, the Wadi, Hanna",
+      "tekst": "The Tigris Corps tries three times to reach Kut. At Hanna the attack sinks into rain and mud."
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw141-1-9b",
+   "tekst": "O świcie reduta Dudżajla jest prawie pusta. Brytyjczycy czekają na artylerię, a Turcy ściągają odwody.",
+   "kalendarz": "8 marca 1916",
+   "zoom": 9,
+   "portret": "studio/kroniki/media/portret-os-ali-ihsan-sabis.jpg",
+   "portretPodpis": "Ali İhsan Bej, pułkownik osmański",
+   "portretZrodlo": "NA · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:AISabis.jpg",
+   "en": {
+    "tytul": "The attack on the Dujaila redoubt",
+    "tekst": "At dawn the Dujaila redoubt is almost empty. The British wait for their artillery, and the Turks bring up reserves.",
+    "portretPodpis": "Ali İhsan Bey, Ottoman colonel"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw141-1-9c",
+   "tekst": "Samoloty zrzucają worki z żywnością do Kut. Parowiec „Julnar” z zapasami utyka na Tygrysie.",
+   "kalendarz": "5–24 kwietnia 1916",
+   "zoom": 9,
+   "en": {
+    "tytul": "The last relief attempts and the food drops",
+    "tekst": "Aircraft drop sacks of food into Kut. The supply steamer “Julnar” runs aground on the Tigris."
+   },
+   "efekt": "samoloty"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw141-1-10",
+   "tekst": "Jeńcy z Kut idą pieszo przez pustynię do Anatolii. Tysiące z nich nie przeżyją niewoli.",
+   "kalendarz": "maj – lipiec 1916",
+   "kamera": true,
+   "zoom": 6.7,
+   "daty": [
+    {
+     "data": "15 maja 1916",
+     "miejsce": "Bagdad",
+     "gdzie": [
+      33.341,
+      44.401
+     ]
+    }
+   ],
+   "portret": "studio/kroniki/media/portret-os-ismail-enver.jpg",
+   "portretPodpis": "Enver Pasza, osmański minister wojny",
+   "portretZrodlo": "Unidentified photographer · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Ismail_Enver.jpg",
+   "en": {
+    "tytul": "The prisoners of Kut → to Anatolia",
+    "tekst": "The prisoners of Kut walk through the desert to Anatolia. Thousands of them will not survive captivity.",
+    "notatka": "A difficult topic: the prisoners' march.",
+    "daty": [
+     {
+      "miejsce": "Baghdad"
+     }
+    ],
+    "portretPodpis": "Enver Pasha, Ottoman minister of war",
+    "licznik": {
+     "przed": "nearly",
+     "opis": "prisoners on the march"
+    }
+   },
+   "muzyka": "zalobna",
+   "droga": true,
+   "notatka": "Trudny temat: marsz jeńców.",
+   "licznik": {
+    "przed": "blisko",
+    "do": 12000,
+    "opis": "jeńców w marszu"
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "cytat",
+   "tekst": "Żadne słowa nie oddadzą należycie potwornej nędzy tego marszu.",
+   "autor": "sierżant P. W. Long",
+   "funkcja": "brytyjski jeniec z Kut",
+   "data": "1916 r.",
+   "zrodlo": "za: Wikipedia, „Siege of Kut”; tłumaczenie własne",
+   "kalendarz": false,
+   "en": {
+    "tekst": "No words can adequately describe the appalling misery of that march.",
+    "autor": "Sergeant P. W. Long",
+    "funkcja": "British prisoner from Kut",
+    "zrodlo": "quoted in Wikipedia, “Siege of Kut”"
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "bilans",
+   "tytul": "Klęska w Kut",
+   "podtytul": "1914–1916",
+   "punkty": [
+    "Do niewoli | Ponad 13 tys. ludzi",
+    "Odsiecz | 23 tys. straconych",
+    "Garnizon | Około 1,7 tys. zmarłych i poległych",
+    "Jeńcy | Idą pieszo do Anatolii, wielu ginie po drodze"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "The disaster at Kut",
+    "podtytul": "1914–1916",
+    "punkty": [
+     "Captured | More than 13,000 men",
+     "Relief | 23,000 casualties",
+     "The garrison | About 1,700 died or were killed",
+     "The prisoners | Walk to Anatolia; many die on the way"
+    ]
+   }
+  },
+  {
+   "typ": "wyczysc",
+   "zostawObszary": true
+  },
+  {
+   "typ": "rok",
+   "rok": 1916,
+   "tlo": 1916
+  },
+  {
+   "typ": "obiekt",
+   "id": "persja-1916",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "finlandia-ksiestwo-1916",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-690-1916",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Od Bagdadu do Mosulu",
+   "podtytul": "1916–1918",
+   "tekst": "Gen. Maude odbudowuje armię i zdobywa Bagdad.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "epicka",
+   "en": {
+    "tytul": "From Baghdad to Mosul",
+    "podtytul": "1916–1918",
+    "tekst": "Gen. Maude rebuilds the army and takes Baghdad."
+   }
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    34.2,
+    44.3
+   ],
+   "zoom": 7.4,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw141-2-1",
+   "tekst": "Brytyjczycy i Gurkhowie przepływają Tygrys pontonami. Turcy opuszczają zrujnowane Kut.",
+   "kalendarz": "13 grudnia 1916 – 25 lutego 1917",
+   "zoom": 7.3,
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "portret": "studio/kroniki/media/portret-os-kaz-m-karabekir.jpg",
+   "portretPodpis": "Kazım Karabekir, pułkownik, dowódca XVIII Korpusu (zdjęcie późniejsze, 1939 r.)",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Musa_K%C3%A2z%C4%B1m_Karabekir.jpg",
+   "en": {
+    "tytul": "The Second Battle of Kut",
+    "tekst": "The British and Gurkhas cross the Tigris in pontoons. The Turks leave a ruined Kut.",
+    "portretPodpis": "Kazım Karabekir, colonel, commander of the XVIII Corps (later photograph, 1939)",
+    "licznik": {
+     "przed": "about",
+     "opis": "infantry under Maude"
+    }
+   },
+   "muzyka": "natarcie",
+   "rzeki": [
+    "Tygrys"
+   ],
+   "licznik": {
+    "przed": "ok.",
+    "do": 45000,
+    "opis": "żołnierzy piechoty Maude’a"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw141-2-2",
+   "tekst": "Kanonierki wyprzedzają piechotę i rozbijają cofającą się kolumnę. Armia Maude’a dochodzi do Bagdadu.",
+   "kalendarz": "25 lutego – 11 marca 1917",
+   "kamera": true,
+   "zoom": 8.9,
+   "wazna": true,
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "26 lutego 1917",
+     "miejsce": "Baghajla (dziś An-Numanijja)",
+     "gdzie": [
+      32.55,
+      45.42
+     ]
+    },
+    {
+     "data": "1 marca 1917",
+     "miejsce": "Azizijja",
+     "gdzie": [
+      32.909,
+      45.064
+     ]
+    },
+    {
+     "data": "7 marca 1917",
+     "miejsce": "ujście Dijali",
+     "gdzie": [
+      33.221,
+      44.506
+     ]
+    }
+   ],
+   "portret": "studio/kroniki/media/portret-os-frederick-stanley-maude.jpg",
+   "portretPodpis": "Stanley Maude, generał, dowódca wojsk brytyjskich",
+   "portretZrodlo": "Maull and Fox · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Sir_F._Stanley_Maude.jpg",
+   "en": {
+    "tytul": "Gen. Maude → to Baghdad",
+    "tekst": "Gunboats overtake the infantry and smash the retreating column. Maude's army reaches Baghdad.",
+    "daty": [
+     {
+      "miejsce": "Baghela (now Al-Numaniyah)"
+     },
+     {
+      "miejsce": "Aziziyah"
+     },
+     {
+      "miejsce": "the mouth of the Diyala"
+     }
+    ],
+    "portretPodpis": "Stanley Maude, General, commander of British forces",
+    "licznik": {
+     "przed": "about",
+     "opis": "Ottoman prisoners"
+    }
+   },
+   "licznik": {
+    "przed": "ok.",
+    "do": 7000,
+    "opis": "osmańskich jeńców"
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/British_Gun_boat_on_River_Tigris_(WWI).png?width=1280",
+   "tytul": "Brytyjska kanonierka na Tygrysie",
+   "podpis": "1917 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:British_Gun_boat_on_River_Tigris_(WWI).png",
+   "en": {
+    "tytul": "A British gunboat on the Tigris",
+    "podpis": "1917."
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "biogram",
+   "tytul": "Stanley Maude",
+   "lata": "1864–1917",
+   "podtytul": "generał, dowódca wojsk brytyjskich w Mezopotamii",
+   "tekst": "W marcu 1917 r. zajął Bagdad. W listopadzie zmarł na cholerę.",
+   "plik": "studio/kroniki/media/portret-os-frederick-stanley-maude.jpg",
+   "zrodlo": "Maull and Fox · Wikimedia Commons, domena publiczna",
+   "kalendarz": false,
+   "en": {
+    "tytul": "Stanley Maude",
+    "lata": "1864–1917",
+    "podtytul": "general, commander of the British forces in Mesopotamia",
+    "tekst": "He took Baghdad in March 1917. In November he died of cholera."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw141-2-3",
+   "tekst": "Turcy wychodzą z Bagdadu nocą. Rano wojska brytyjsko-indyjskie wchodzą bez walki.",
+   "kalendarz": "11 marca 1917",
+   "kamera": true,
+   "zoom": 6.4,
+   "wazna": true,
+   "en": {
+    "tytul": "The British take Baghdad",
+    "tekst": "The Turks leave Baghdad at night. In the morning British and Indian troops enter without a fight."
+   },
+   "muzyka": "glowna"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Maude_in_Baghdad.jpg?width=1280",
+   "tytul": "Generał Maude wkracza do Bagdadu",
+   "podpis": "Zdjęcie z 1917 r.",
+   "zrodlo": "Varges, Ariel · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Maude_in_Baghdad.jpg",
+   "en": {
+    "tytul": "General Maude enters Baghdad",
+    "podpis": "Photograph of 1917."
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Troops_in_New_Street%2C_Baghdad%2C_11_March_1917.jpg?width=1280",
+   "tytul": "Indyjscy żołnierze w Bagdadzie",
+   "podpis": "Zdjęcie z 11 marca 1917 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Indian_Troops_in_New_Street,_Baghdad,_11_March_1917.jpg",
+   "en": {
+    "tytul": "Indian soldiers in Baghdad",
+    "podpis": "Photograph of 11 March 1917."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw141-2-4",
+   "tekst": "Brytyjczycy odsuwają front od Bagdadu. Po walkach w upale zajmują stację, a potem miasto Samarra.",
+   "kalendarz": "13 marca – 24 kwietnia 1917",
+   "zoom": 6.8,
+   "en": {
+    "tytul": "The Samarra Offensive",
+    "tekst": "The British push the front away from Baghdad. After fighting in the heat they take the station and then the town of Samarra."
+   },
+   "odglosy": "front"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/World_War_One%3B_transport_of_wounded._Wellcome_L0009424.jpg?width=1280",
+   "tytul": "Ranny żołnierz prowadzony przez towarzyszy",
+   "podpis": "Mezopotamia, lata wojny",
+   "zrodlo": "autor nieznany · Wikimedia Commons, CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:World_War_One;_transport_of_wounded._Wellcome_L0009424.jpg",
+   "en": {
+    "tytul": "A wounded soldier helped along by his comrades",
+    "podpis": "Mesopotamia, the war years"
+   }
+  },
+  {
+   "typ": "pytanie",
+   "pytanie": "Gen. Maude wydaje odezwę do mieszkańców Bagdadu. Za kogo się podaje?",
+   "odpowiedzi": [
+    "Za nowego władcę",
+    "Za wyzwoliciela",
+    "Za kupca"
+   ],
+   "poprawna": 1,
+   "wyjasnienie": "Mieszkańcy zapamiętają te słowa. W 1920 r. wybuchnie powstanie.",
+   "kalendarz": false,
+   "en": {
+    "pytanie": "Gen. Maude issues a proclamation to the people of Baghdad. What does he claim to be?",
+    "odpowiedzi": [
+     "A new ruler",
+     "A liberator",
+     "A merchant"
+    ],
+    "wyjasnienie": "The people will remember these words. In 1920 an uprising will break out."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw141-2-5",
+   "tekst": "„Nie jako zdobywcy ani wrogowie, lecz jako wyzwoliciele”.",
+   "kalendarz": "19 marca 1917",
+   "zoom": 6.4,
+   "portret": "studio/kroniki/media/portret-os-mark-sykes.jpg",
+   "portretPodpis": "Mark Sykes, polityk brytyjski, autor tekstu",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Mark_Sykes00.jpg",
+   "en": {
+    "tytul": "Gen. Maude's proclamation to the people",
+    "tekst": "“Our armies do not come into your cities and lands as conquerors or enemies, but as liberators.”",
+    "notatka": "Compare the words of the proclamation with what happened in Najaf.",
+    "portretPodpis": "Mark Sykes, British politician, author of the text"
+   },
+   "notatka": "Porównajcie słowa odezwy z tym, co stało się w Nadżafie."
+  },
+  {
+   "typ": "plansza",
+   "styl": "cytat",
+   "tekst": "Nasze armie nie przychodzą do waszych miast i ziem jako zdobywcy ani wrogowie, lecz jako wyzwoliciele.",
+   "autor": "Stanley Maude",
+   "funkcja": "dowódca wojsk brytyjskich, proklamacja do mieszkańców Bagdadu",
+   "data": "19 marca 1917 r.",
+   "zrodlo": "za: Wikipedia, „Fall of Baghdad (1917)”; tłumaczenie własne",
+   "kalendarz": false,
+   "en": {
+    "tekst": "Our armies do not come into your cities and lands as conquerors or enemies, but as liberators.",
+    "autor": "Stanley Maude",
+    "funkcja": "British commander, proclamation to the people of Baghdad",
+    "zrodlo": "quoted in Wikipedia, “Fall of Baghdad (1917)”"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw141-2-6",
+   "tekst": "Kawaleria przecina drogę odwrotu z Ramadi. Garnizon osmański kapituluje z dowódcą.",
+   "kalendarz": "28–29 września 1917",
+   "zoom": 6.9,
+   "en": {
+    "tytul": "The Battle of Ramadi",
+    "tekst": "Cavalry cuts the way out of Ramadi. The Ottoman garrison surrenders with its commander."
+   },
+   "okrazenie": {
+    "promien": 12
+   },
+   "rzeki": [
+    "Eufrat"
+   ]
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Mesopotamian_Campaign%2C_1916-1918_Q25175.jpg?width=1280",
+   "tytul": "Indyjscy żołnierze na posterunku w Mezopotamii",
+   "podpis": "1917 r.",
+   "zrodlo": "British official photographer · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:The_Mesopotamian_Campaign,_1916-1918_Q25175.jpg",
+   "en": {
+    "tytul": "Indian soldiers on guard in Mesopotamia",
+    "podpis": "1917."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw141-2-7",
+   "tekst": "Po dwóch szturmach i szarży kawalerii Turcy palą składy i nocą opuszczają Tikrit.",
+   "kalendarz": "5–6 listopada 1917",
+   "zoom": 6.5,
+   "en": {
+    "tytul": "The capture of Tikrit",
+    "tekst": "After two assaults and a cavalry charge the Turks burn their stores and leave Tikrit at night."
+   },
+   "efekt": "ostrzal"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw141-2-8",
+   "tekst": "Dowódca, który zdobył Bagdad, umiera na cholerę. Wcześniej odmówił szczepienia.",
+   "kalendarz": "18 listopada 1917",
+   "zoom": 6.4,
+   "en": {
+    "tytul": "Gen. Maude dies of cholera",
+    "tekst": "The commander who took Baghdad dies of cholera. He had refused to be inoculated."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw141-2-9",
+   "tekst": "Po zabójstwie oficera Brytyjczycy odcinają Nadżafowi żywność i wodę. Sąd skazuje 11 osób na śmierć.",
+   "kalendarz": "19 marca – 4 maja 1918",
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The uprising and blockade of Najaf",
+    "tekst": "After an officer is murdered, the British cut off food and water to Najaf. A court sentences 11 people to death."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw141-2-10",
+   "tekst": "Kawaleria i samochody pancerne zamykają drogę do Aleppo. Osmańska 50. Dywizja idzie do niewoli.",
+   "kalendarz": "26–27 marca 1918",
+   "zoom": 6.5,
+   "en": {
+    "tytul": "The Battle of Khan Baghdadi",
+    "tekst": "Cavalry and armoured cars close the road to Aleppo. The Ottoman 50th Division is captured.",
+    "licznik": {
+     "przed": "over",
+     "opis": "soldiers taken prisoner"
+    }
+   },
+   "okrazenie": {
+    "promien": 18
+   },
+   "licznik": {
+    "przed": "ponad",
+    "do": 5200,
+    "opis": "żołnierzy w niewoli"
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/British_and_Indian_machine_gunners_with_a_Vickers_machine_gun%2C_Lewis_gun_and_range-finder%2C_1917.jpg?width=1280",
+   "tytul": "Brytyjscy i indyjscy strzelcy z karabinami maszynowymi",
+   "podpis": "Mezopotamia, 1917 r.",
+   "zrodlo": "From an album compiled by Lieutenant Kindom relating to 7th Meerut… · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:British_and_Indian_machine_gunners_with_a_Vickers_machine_gun,_Lewis_gun_and_range-finder,_1917.jpg",
+   "en": {
+    "tytul": "British and Indian machine gunners",
+    "podpis": "Mesopotamia, 1917."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw141-2-11",
+   "tekst": "Cassels zagradza drogę do Mosulu. W dniu rozejmu osmańska Grupa Tygrysu składa broń.",
+   "kalendarz": "23–30 października 1918",
+   "zoom": 6.4,
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-os-alexander-cobbe.jpg",
+   "portretPodpis": "Alexander Cobbe, generał, dowódca I Korpusu",
+   "portretZrodlo": "Illustrated London News · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Alexander_Stanhope_Cobbe_(cropped).jpg",
+   "en": {
+    "tytul": "The Battle of Sharqat",
+    "tekst": "Cassels bars the road to Mosul. On the day of the armistice the Ottoman Tigris Group lays down its arms.",
+    "portretPodpis": "Alexander Cobbe, General, commander of the I Corps"
+   },
+   "efekt": "dzwon"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw141-2-12",
+   "tekst": "Rozejm już obowiązuje, a Brytyjczycy idą dalej na Mosul. Armia osmańska musi odejść.",
+   "kalendarz": "1–15 listopada 1918",
+   "kamera": true,
+   "zoom": 9.9,
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "1 listopada 1918",
+     "miejsce": "Hammam al-Alil",
+     "gdzie": [
+      36.158,
+      43.258
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "The British → Mosul after the armistice",
+    "tekst": "The armistice is already in force, but the British march on to Mosul. The Ottoman army has to leave.",
+    "daty": [
+     {
+      "miejsce": "Hammam al-Alil"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "bilans",
+   "tytul": "Droga do Mosulu",
+   "podtytul": "1916–1918",
+   "punkty": [
+    "Bagdad | Zajęty 11 marca 1917 r. bez walki",
+    "Szarkat | 11 322 osmańskich jeńców",
+    "Mosul | Brytyjczycy wchodzą już po rozejmie",
+    "Maude | Umiera na cholerę w Bagdadzie"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "The road to Mosul",
+    "podtytul": "1916–1918",
+    "punkty": [
+     "Baghdad | Taken without a fight on 11 March 1917",
+     "Sharqat | 11,322 Ottoman prisoners",
+     "Mosul | The British enter after the armistice",
+     "Maude | Dies of cholera in Baghdad"
+    ]
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Powstaje Irak",
+   "punkty": [
+    "1920 | Powstanie przeciw Brytyjczykom",
+    "1921 | Fajsal zostaje królem Iraku",
+    "1932 | Irak uzyskuje niepodległość"
+   ],
+   "tekst": "Trzy osmańskie prowincje połączono w jedno państwo pod brytyjską opieką.",
+   "zrodlo": "opisy wydarzeń w tej i następnych kronikach serii",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
+   "wazna": true,
+   "en": {
+    "rozdzial": "What came later",
+    "podtytul": "What came later",
+    "tytul": "Iraq is founded",
+    "punkty": [
+     "1920 | An uprising against the British",
+     "1921 | Faisal becomes king of Iraq",
+     "1932 | Iraq gains independence"
+    ],
+    "tekst": "Three Ottoman provinces are joined into one state under British supervision.",
+    "zrodlo": "event descriptions in this and the following chronicles of the series"
+   }
+  },
+  {
+   "typ": "kolejnosc",
+   "tytul": "Co było pierwsze?",
+   "polecenie": "Ułóż wydarzenia od najwcześniejszego.",
+   "wydarzenia": [
+    "6 listopada 1914 | Armia indyjska → Al-Fau i Basra",
+    "26 września 1915 | Zdobycie Kut",
+    "22 listopada 1915 | Bitwa pod Ktezyfonem",
+    "8 marca 1916 | Atak na redutę Dudżajla",
+    "11 marca 1917 | Brytyjczycy zajmują Bagdad",
+    "18 listopada 1917 | Śmierć gen. Maude’a na cholerę",
+    "23 października 1918 | Bitwa pod Szarkat"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "What came first?",
+    "polecenie": "Arrange the events from the earliest.",
+    "wydarzenia": [
+     "6 November 1914 | The Indian Army → Al-Faw and Basra",
+     "26 September 1915 | The capture of Kut",
+     "22 November 1915 | The Battle of Ctesiphon",
+     "8 March 1916 | The attack on the Dujaila redoubt",
+     "11 March 1917 | The British take Baghdad",
+     "18 November 1917 | Gen. Maude dies of cholera",
+     "23 October 1918 | The Battle of Sharqat"
+    ]
+   }
+  },
+  {
+   "typ": "gra",
+   "tytul": "Gra na mapie",
+   "polecenie": "Popłyń w górę Tygrysu. Ułóż miasta na mapie.",
+   "srodek": [
+    33.42,
+    45.47
+   ],
+   "zoom": 6.4,
+   "elementy": [
+    {
+     "nazwa": "Basra",
+     "gdzie": [
+      30.5,
+      47.8
+     ]
+    },
+    {
+     "nazwa": "Amara",
+     "gdzie": [
+      31.84,
+      47.14
+     ]
+    },
+    {
+     "nazwa": "Kut",
+     "gdzie": [
+      32.51,
+      45.82
+     ]
+    },
+    {
+     "nazwa": "Bagdad",
+     "gdzie": [
+      33.31,
+      44.37
+     ]
+    },
+    {
+     "nazwa": "Samarra",
+     "gdzie": [
+      34.2,
+      43.87
+     ]
+    },
+    {
+     "nazwa": "Mosul",
+     "gdzie": [
+      36.34,
+      43.13
+     ]
+    }
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "Map game",
+    "polecenie": "Sail up the Tigris. Place the cities on the map.",
+    "elementy": [
+     {
+      "nazwa": "Basra"
+     },
+     {
+      "nazwa": "Amara"
+     },
+     {
+      "nazwa": "Kut"
+     },
+     {
+      "nazwa": "Baghdad"
+     },
+     {
+      "nazwa": "Samarra"
+     },
+     {
+      "nazwa": "Mosul"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Co Brytyjczycy chcą chronić, lądując pod Basrą?",
+     "odpowiedzi": [
+      "Ropę",
+      "Kopalnie złota",
+      "Kanał Sueski"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Niedaleko leżą perskie pola naftowe."
+    },
+    {
+     "pytanie": "Kto dowodzi w Kut?",
+     "odpowiedzi": [
+      "Frederick Maude",
+      "Edmund Allenby",
+      "Charles Townshend"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Po niemal pięciu miesiącach poddaje głodny garnizon."
+    },
+    {
+     "pytanie": "Jak próbowano dostarczać żywność do Kut?",
+     "odpowiedzi": [
+      "Tunelem",
+      "Zrzucano ją z samolotów",
+      "Na wielbłądach"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "To jedna z pierwszych takich prób w historii."
+    },
+    {
+     "pytanie": "Co dzieje się 11 marca 1917 r.?",
+     "odpowiedzi": [
+      "Brytyjczycy wchodzą do Bagdadu",
+      "Turcy odbijają Basrę",
+      "Wybucha pożar Mosulu"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Turcy wyszli z miasta nocą."
+    },
+    {
+     "pytanie": "Kiedy Brytyjczycy zajmują Mosul?",
+     "odpowiedzi": [
+      "W 1914 r.",
+      "Razem z Basrą",
+      "Po podpisaniu rozejmu"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Osmańska Grupa Tygrysu składa broń w dniu rozejmu."
+    }
+   ],
+   "en": {
+    "tytul": "Check yourself",
+    "pytania": [
+     {
+      "pytanie": "What do the British want to protect by landing at Basra?",
+      "odpowiedzi": [
+       "Oil",
+       "Gold mines",
+       "The Suez Canal"
+      ],
+      "wyjasnienie": "The Persian oilfields are not far away."
+     },
+     {
+      "pytanie": "Who commands at Kut?",
+      "odpowiedzi": [
+       "Frederick Maude",
+       "Edmund Allenby",
+       "Charles Townshend"
+      ],
+      "wyjasnienie": "After almost five months he surrenders a starving garrison."
+     },
+     {
+      "pytanie": "How did people try to get food into Kut?",
+      "odpowiedzi": [
+       "Through a tunnel",
+       "By dropping it from aircraft",
+       "On camels"
+      ],
+      "wyjasnienie": "It is one of the first attempts of this kind in history."
+     },
+     {
+      "pytanie": "What happens on 11 March 1917?",
+      "odpowiedzi": [
+       "The British enter Baghdad",
+       "The Turks retake Basra",
+       "Mosul catches fire"
+      ],
+      "wyjasnienie": "The Turks left the city at night."
+     },
+     {
+      "pytanie": "When do the British occupy Mosul?",
+      "odpowiedzi": [
+       "In 1914",
+       "Together with Basra",
+       "After the armistice is signed"
+      ],
+      "wyjasnienie": "The Ottoman Tigris Group lays down its arms on the day of the armistice."
+     }
+    ]
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "napisy",
+   "kalendarz": false,
+   "wazna": true,
+   "czas": 20
+  }
+ ],
+ "pytaniaOtwarte": [
+  "Dlaczego ropa naftowa stała się podczas tej wojny tak ważna?",
+  "Jakie błędy doprowadziły do klęski w Kut?"
+ ],
+ "en": {
+  "tytul": "Mesopotamia",
+  "slownik": [
+   "Gurkhas | soldiers from Nepal serving in the British Army",
+   "gunboats | small armed vessels sailing on rivers",
+   "Mesopotamia | the land between the Tigris and Euphrates, today mainly Iraq"
+  ],
+  "pytaniaOtwarte": [
+   "Why did oil become so important during this war?",
+   "Which mistakes led to the disaster at Kut?"
+  ],
+  "wlasne": {
+   "iw141-1-1": {
+    "nazwa": "The Indian Army → Al-Faw and Basra"
+   },
+   "iw141-1-2": {
+    "nazwa": "The capture of Al-Qurnah"
+   },
+   "iw141-1-3": {
+    "nazwa": "The Battle of Shaiba"
+   },
+   "iw141-1-4": {
+    "nazwa": "Gen. Townshend → up the Tigris to Amara"
+   },
+   "iw141-1-5": {
+    "nazwa": "The capture of Nasiriyah"
+   },
+   "iw141-1-6": {
+    "nazwa": "The capture of Kut"
+   },
+   "iw141-1-7": {
+    "nazwa": "The Battle of Ctesiphon"
+   },
+   "iw141-1-8": {
+    "nazwa": "The British → retreat to Kut"
+   },
+   "iw141-1-9": {
+    "nazwa": "The siege and surrender of Kut"
+   },
+   "iw141-1-9a": {
+    "nazwa": "The failed relief: Sheikh Sa'ad, the Wadi, Hanna"
+   },
+   "iw141-1-9b": {
+    "nazwa": "The attack on the Dujaila redoubt"
+   },
+   "iw141-1-9c": {
+    "nazwa": "The last relief attempts and the food drops"
+   },
+   "iw141-1-10": {
+    "nazwa": "The prisoners of Kut → to Anatolia"
+   },
+   "iw141-2-1": {
+    "nazwa": "The Second Battle of Kut"
+   },
+   "iw141-2-2": {
+    "nazwa": "Gen. Maude → to Baghdad"
+   },
+   "iw141-2-3": {
+    "nazwa": "The British take Baghdad"
+   },
+   "iw141-2-4": {
+    "nazwa": "The Samarra Offensive"
+   },
+   "iw141-2-5": {
+    "nazwa": "Gen. Maude's proclamation to the people"
+   },
+   "iw141-2-6": {
+    "nazwa": "The Battle of Ramadi"
+   },
+   "iw141-2-7": {
+    "nazwa": "The capture of Tikrit"
+   },
+   "iw141-2-8": {
+    "nazwa": "Gen. Maude dies of cholera"
+   },
+   "iw141-2-9": {
+    "nazwa": "The uprising and blockade of Najaf"
+   },
+   "iw141-2-10": {
+    "nazwa": "The Battle of Khan Baghdadi"
+   },
+   "iw141-2-11": {
+    "nazwa": "The Battle of Sharqat"
+   },
+   "iw141-2-12": {
+    "nazwa": "The British → Mosul after the armistice"
+   }
+  }
+ },
+ "materialy": [
+  {
+   "rodzaj": "portret",
+   "osoba": "walter-sinclair-delamain",
+   "tytul": "Walter Delamain, generał, dowódca 16. Brygady",
+   "szukaj": "Walter Delamain",
+   "kroki": [
+    "iw141-1-1"
+   ],
+   "id": "m1",
+   "gotowe": "studio/kroniki/media/portret-os-walter-sinclair-delamain.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "suleyman-askeri",
+   "tytul": "Süleyman Askeri, podpułkownik, dowódca osmański",
+   "szukaj": "Süleyman Askeri",
+   "kroki": [
+    "iw141-1-3"
+   ],
+   "id": "m2",
+   "gotowe": "studio/kroniki/media/portret-os-suleyman-askeri.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "g-f-gorringe",
+   "tytul": "George Gorringe, generał, dowódca wyprawy",
+   "szukaj": "George Gorringe",
+   "kroki": [
+    "iw141-1-5"
+   ],
+   "id": "m3",
+   "gotowe": "studio/kroniki/media/portret-os-g-f-gorringe.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "nureddin-pasza",
+   "tytul": "Nurettin Bej, pułkownik, dowódca osmański",
+   "szukaj": "Nurettin Bej",
+   "kroki": [
+    "iw141-1-6"
+   ],
+   "id": "m4",
+   "gotowe": "studio/kroniki/media/portret-os-nureddin-pasza.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "charles-townshend",
+   "tytul": "Charles Townshend, generał, dowódca 6. Dywizji",
+   "szukaj": "Charles Townshend",
+   "kroki": [
+    "iw141-1-7"
+   ],
+   "id": "m5",
+   "gotowe": "studio/kroniki/media/portret-os-charles-townshend.png"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "halil-kut",
+   "tytul": "Halil Bej, dowódca osmański",
+   "szukaj": "Halil Bej",
+   "kroki": [
+    "iw141-1-9"
+   ],
+   "id": "m6",
+   "gotowe": "studio/kroniki/media/portret-os-halil-kut.png"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "ali-ihsan-sabis",
+   "tytul": "Ali İhsan Bej, pułkownik osmański",
+   "szukaj": "Ali İhsan Bej",
+   "kroki": [
+    "iw141-1-9b"
+   ],
+   "id": "m7",
+   "gotowe": "studio/kroniki/media/portret-os-ali-ihsan-sabis.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "ismail-enver",
+   "tytul": "Enver Pasza, osmański minister wojny",
+   "szukaj": "Enver Pasza",
+   "kroki": [
+    "iw141-1-10"
+   ],
+   "id": "m8",
+   "gotowe": "studio/kroniki/media/portret-os-ismail-enver.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "kaz-m-karabekir",
+   "tytul": "Kazım Karabekir, pułkownik, dowódca XVIII Korpusu (zdjęcie późniejsze, 1939 r.)",
+   "szukaj": "Kazım Karabekir",
+   "kroki": [
+    "iw141-2-1"
+   ],
+   "id": "m9",
+   "gotowe": "studio/kroniki/media/portret-os-kaz-m-karabekir.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "frederick-stanley-maude",
+   "tytul": "Stanley Maude, generał, dowódca wojsk brytyjskich",
+   "szukaj": "Stanley Maude",
+   "kroki": [
+    "iw141-2-2"
+   ],
+   "id": "m10",
+   "gotowe": "studio/kroniki/media/portret-os-frederick-stanley-maude.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "mark-sykes",
+   "tytul": "Mark Sykes, polityk brytyjski, autor tekstu",
+   "szukaj": "Mark Sykes",
+   "kroki": [
+    "iw141-2-5"
+   ],
+   "id": "m11",
+   "gotowe": "studio/kroniki/media/portret-os-mark-sykes.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "alexander-cobbe",
+   "tytul": "Alexander Cobbe, generał, dowódca I Korpusu",
+   "szukaj": "Alexander Cobbe",
+   "kroki": [
+    "iw141-2-11"
+   ],
+   "id": "m12",
+   "gotowe": "studio/kroniki/media/portret-os-alexander-cobbe.jpg"
+  }
+ ]
+}

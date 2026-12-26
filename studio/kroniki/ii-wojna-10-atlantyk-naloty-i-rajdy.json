@@ -24,20 +24,11 @@
    "tytul": "adm. Karl Dönitz",
    "szukaj": "Karl Dönitz",
    "kroki": [
-    "w10-4-2",
+    "w10-4-9",
     "w10-1-12"
    ],
-   "id": "m1"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "leopold3",
-   "tytul": "król Leopold III",
-   "szukaj": "Leopold III of Belgium",
-   "kroki": [
-    "w10-4-4"
-   ],
-   "id": "m2"
+   "id": "m1",
+   "gotowe": "studio/kroniki/media/portret-donitz.jpg"
   },
   {
    "rodzaj": "portret",
@@ -47,7 +38,8 @@
    "kroki": [
     "w10-1-5"
    ],
-   "id": "m3"
+   "id": "m3",
+   "gotowe": "studio/kroniki/media/portret-roosevelt.jpg"
   },
   {
    "rodzaj": "zdjecie",
@@ -55,18 +47,8 @@
    "tytul": "Pancernik „Bismarck”",
    "podpis": "Maj 1941 r. Zdjęcie niemieckie.",
    "po": "w10-1-6c",
-   "id": "m4"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "michal",
-   "tytul": "król Michał I",
-   "szukaj": "Michael I of Romania 1944",
-   "kroki": [
-    "w10-1-8",
-    "w10-3-4b"
-   ],
-   "id": "m5"
+   "id": "m4",
+   "gotowe": "studio/kroniki/media/bismarck-1940.jpg"
   },
   {
    "rodzaj": "portret",
@@ -76,7 +58,8 @@
    "kroki": [
     "w10-1-7"
    ],
-   "id": "m6"
+   "id": "m6",
+   "gotowe": "studio/kroniki/media/portret-churchill.jpg"
   },
   {
    "rodzaj": "portret",
@@ -84,9 +67,10 @@
    "tytul": "marsz. lotn. Arthur Harris",
    "szukaj": "Arthur Harris RAF",
    "kroki": [
-    "w10-5-6"
+    "w10-2-10"
    ],
-   "id": "m7"
+   "id": "m7",
+   "gotowe": "studio/kroniki/media/portret-harris.jpg"
   },
   {
    "rodzaj": "portret",
@@ -96,7 +80,8 @@
    "kroki": [
     "w10-2-11"
    ],
-   "id": "m8"
+   "id": "m8",
+   "gotowe": "studio/kroniki/media/portret-spaatz.jpg"
   },
   {
    "rodzaj": "portret",
@@ -106,7 +91,8 @@
    "kroki": [
     "w10-6-3"
    ],
-   "id": "m9"
+   "id": "m9",
+   "gotowe": "studio/kroniki/media/portret-quisling.jpg"
   },
   {
    "rodzaj": "portret",
@@ -116,7 +102,8 @@
    "kroki": [
     "w10-3-4"
    ],
-   "id": "m10"
+   "id": "m10",
+   "gotowe": "studio/kroniki/media/portret-petain.jpg"
   },
   {
    "rodzaj": "portret",
@@ -126,8 +113,19 @@
    "kroki": [
     "w10-6-8"
    ],
-   "id": "m11"
+   "id": "m11",
+   "gotowe": "studio/kroniki/media/portret-moulin.jpg"
   }
+ ],
+ "slownik": [
+  "U-Boot, U-Booty, U-Bootów, U-Boota | niemiecki okręt podwodny",
+  "konwój, konwoje, konwojowi, konwojach | statki, które płyną razem pod osłoną okrętów",
+  "Enigma, Enigmę, Enigmy | niemiecka maszyna do szyfrowania",
+  "eskorta | okręty, które pilnują konwoju",
+  "burza ogniowa, burzę ogniową | tysiące pożarów, które łączą się w jeden i wysysają powietrze",
+  "komandosi | żołnierze do krótkich, niebezpiecznych akcji",
+  "Luftwaffe | niemieckie lotnictwo wojskowe",
+  "ciężka woda, ciężką wodą, ciężkiej wody | rzadka odmiana wody, potrzebna w pierwszych pracach atomowych"
  ],
  "wlasne": [
   {
@@ -2472,15 +2470,19 @@
   {
    "typ": "obiekt",
    "id": "w10-1-1",
-   "tekst": "W pierwszym dniu wojny U-Boot zatapia statek z pasażerami. Ginie ponad sto osób.",
+   "tekst": "Wielka Brytania jest w wojnie od kilku godzin, a U-Boot już zatapia statek z pasażerami. Ginie ponad sto osób.",
    "kalendarz": "3 września 1939",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
    "id": "w10-4-1",
    "tekst": "Lotniskowiec, który miał tropić okręty podwodne, sam zostaje przez jeden zatopiony.",
-   "kalendarz": "17 września 1939"
+   "kalendarz": "17 września 1939",
+   "efekt": "wybuch",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -2489,7 +2491,13 @@
    "kamera": true,
    "zoom": 6,
    "kalendarz": "14 października 1939",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch",
+   "odglosy": "morze",
+   "portret": "studio/kroniki/media/portret-prien.jpg",
+   "portretPodpis": "Günther Prien",
+   "portretZrodlo": "Annelise Schulze · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-2006-1130-500,_Kapit%C3%A4nleutnant_G%C3%BCnther_Prien.jpg"
   },
   {
    "typ": "obiekt",
@@ -2497,7 +2505,9 @@
    "tekst": "Trzy krążowniki uszkadzają niemiecki pancernik. Kapitan zatapia go sam, a trzy dni później się zabija.",
    "kamera": true,
    "zoom": 4.6,
-   "kalendarz": "13 grudnia 1939"
+   "kalendarz": "13 grudnia 1939",
+   "efekt": "ostrzal",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -2570,7 +2580,9 @@
    "tekst": "Okręty podwodne atakują nocą całą grupą. Z 35 statków ginie 20.",
    "kamera": true,
    "zoom": 5.4,
-   "kalendarz": "16 października 1940"
+   "kalendarz": "16 października 1940",
+   "efekt": "wybuch",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -2578,7 +2590,12 @@
    "tekst": "Uzbrojony statek „Jervis Bay” rzuca się na pancernik, żeby konwój zdążył uciec.",
    "kamera": true,
    "zoom": 5,
-   "kalendarz": "5 listopada 1940"
+   "kalendarz": "5 listopada 1940",
+   "licznik": {
+    "do": 190,
+    "przed": "ok.",
+    "opis": "ludzi ginie na „Jervis Bay”; 65 uratował szwedzki statek"
+   }
   },
   {
    "typ": "obiekt",
@@ -2586,7 +2603,19 @@
    "tekst": "Dwa pancerniki przez dwa miesiące polują na statki i zatapiają ich ponad dwadzieścia.",
    "kamera": true,
    "zoom": 3.8,
-   "kalendarz": "23 stycznia 1941"
+   "kalendarz": "23 stycznia 1941",
+   "zeton": "okret",
+   "odglosy": "morze",
+   "daty": [
+    {
+     "data": "22 lutego 1941",
+     "miejsce": "Atlantyk",
+     "gdzie": [
+      45,
+      -46
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2603,7 +2632,11 @@
    "kamera": true,
    "zoom": 4,
    "kalendarz": "11 marca 1941",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-roosevelt.jpg",
+   "portretPodpis": "prezydent Franklin D. Roosevelt",
+   "portretZrodlo": "Leon Perskie · Wikimedia Commons, CC BY 2.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:FDR_1944_Color_Portrait.jpg"
   },
   {
    "typ": "obiekt",
@@ -2612,20 +2645,24 @@
    "kamera": true,
    "zoom": 5,
    "kalendarz": "9 maja 1941",
-   "wazna": true
+   "wazna": true,
+   "efekt": "telegraf"
   },
   {
    "typ": "obiekt",
    "id": "w10-1-6",
    "tekst": "Największy niemiecki pancernik wypływa na ocean, a za nim rusza cała brytyjska flota.",
-   "kalendarz": "24 maja 1941"
+   "kalendarz": "24 maja 1941",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
    "id": "w10-1-6b",
    "tekst": "Po kilku minutach walki dumny brytyjski okręt wylatuje w powietrze. Z 1418 ludzi ocalało trzech.",
    "kalendarz": "24 maja 1941",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -2634,7 +2671,17 @@
    "kamera": true,
    "zoom": 5.4,
    "kalendarz": "27 maja 1941",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch",
+   "odglosy": "morze"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/bismarck-1940.jpg",
+   "tytul": "Pancernik „Bismarck”",
+   "podpis": "Zdjęcie niemieckie z 1940 r.",
+   "zrodlo": "autor nieznany, Bundesarchiv Bild 193-04-1-26 · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "link": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_193-04-1-26,_Schlachtschiff_Bismarck.jpg"
   },
   {
    "typ": "kamera",
@@ -2650,7 +2697,10 @@
    "id": "w10-1-8",
    "tekst": "Statki z bronią dla ZSRR płyną obok lodu, pod nosem Niemców w Norwegii.",
    "kamera": false,
-   "kalendarz": "12 sierpnia 1941"
+   "kalendarz": "12 sierpnia 1941",
+   "zeton": "okret",
+   "odglosy": "wiatr",
+   "snieg": true
   },
   {
    "typ": "obiekt",
@@ -2667,7 +2717,19 @@
    "kamera": true,
    "zoom": 4.6,
    "kalendarz": "14 sierpnia 1941",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-churchill.jpg",
+   "portretPodpis": "premier Winston Churchill",
+   "portretZrodlo": "brytyjskie Ministerstwo Informacji · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Winston_Churchill_C3519635.jpg"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/karta-atlantycka-1941.jpg",
+   "tytul": "Roosevelt i Churchill",
+   "podpis": "Nabożeństwo na pokładzie pancernika „Prince of Wales”, 10 sierpnia 1941 r.",
+   "zrodlo": "Leslie Priest, brytyjska marynarka wojenna · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:President_Roosevelt_and_Winston_Churchill_seated_on_the_quarterdeck_of_HMS_PRINCE_OF_WALES_for_a_Sunday_service_during_the_Atlantic_Conference,_10_August_1941._A4816.jpg"
   },
   {
    "typ": "obiekt",
@@ -2675,7 +2737,8 @@
    "tekst": "Eskorta wygrywa z grupą U-Bootów. Pomaga jej mały lotniskowiec.",
    "kamera": true,
    "zoom": 5,
-   "kalendarz": "14 grudnia 1941"
+   "kalendarz": "14 grudnia 1941",
+   "snieg": false
   },
   {
    "typ": "plansza",
@@ -2703,6 +2766,34 @@
    "kalendarz": false,
    "wazna": true,
    "muzyka": "bitwa"
+  },
+  {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Kto dowodzi na oceanie i w powietrzu",
+   "podtytul": "1942 – 1945",
+   "kolumny": [
+    {
+     "nazwa": "Alianci",
+     "flaga": "gb",
+     "wiersze": [
+      "Brytyjskie bombowce od 1942 r. | Arthur Harris",
+      "Brytyjskie konwoje, Liverpool | Max Horton",
+      "Lotnictwo USA w Europie od 1944 r. | Carl Spaatz",
+      "8. Armia Powietrzna USA od 1944 r. | James Doolittle"
+     ]
+    },
+    {
+     "nazwa": "Niemcy",
+     "flaga": "de_nazi",
+     "wiersze": [
+      "Marynarka do 1943 r. | Erich Raeder",
+      "U-Booty, od 1943 r. cała marynarka | Karl Dönitz"
+     ]
+    }
+   ],
+   "zrodlo": "Imperial War Museums; U.S. Naval History and Heritage Command",
+   "kalendarz": false
   },
   {
    "typ": "kamera",
@@ -3196,14 +3287,16 @@
    "tekst": "Niemcy dodają do Enigmy czwarty wirnik. Brytyjczycy przez dziesięć miesięcy nic nie czytają.",
    "kamera": true,
    "zoom": 5.6,
-   "kalendarz": "1 lutego 1942"
+   "kalendarz": "1 lutego 1942",
+   "efekt": "telegraf"
   },
   {
    "typ": "obiekt",
    "id": "w10-1-9",
    "tekst": "Trzy wielkie okręty przepływają w biały dzień tuż obok Anglii. Brytyjczycy spostrzegają je za późno.",
    "kalendarz": "11 lutego 1942",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "morze"
   },
   {
    "typ": "zdjecie",
@@ -3220,7 +3313,13 @@
    "kamera": true,
    "zoom": 5,
    "kalendarz": "4 lipca 1942",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "morze",
+   "muzyka": "zalobna",
+   "licznik": {
+    "do": 430,
+    "opis": "czołgów idzie na dno, razem z 210 samolotami"
+   }
   },
   {
    "typ": "obiekt",
@@ -3228,7 +3327,12 @@
    "tekst": "U-Boot ratuje rozbitków, ale atakuje go amerykański samolot. Dönitz zakazuje odtąd ratowania.",
    "kamera": true,
    "zoom": 4.6,
-   "kalendarz": "12 września 1942"
+   "kalendarz": "12 września 1942",
+   "muzyka": "bitwa",
+   "portret": "studio/kroniki/media/portret-donitz.jpg",
+   "portretPodpis": "adm. Karl Dönitz",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Karl_D%C3%B6nitz.jpg"
   },
   {
    "typ": "obiekt",
@@ -3237,7 +3341,8 @@
    "kamera": true,
    "zoom": 5.4,
    "kalendarz": "30 października 1942",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -3262,7 +3367,9 @@
    "kamera": true,
    "zoom": 4.6,
    "kalendarz": "16 marca 1943",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -3275,12 +3382,16 @@
    "id": "w10-1-12",
    "tekst": "W jednym miesiącu Niemcy tracą ponad 40 U-Bootów. Dönitz odwołuje je z północnego Atlantyku.",
    "kalendarz": "24 maja 1943",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-donitz.jpg",
+   "portretPodpis": "adm. Karl Dönitz",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Karl_D%C3%B6nitz.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w10-4-14",
-   "tekst": "Miniaturowe okręty podkładają miny pod największy niemiecki pancernik.",
+   "tekst": "Od zatonięcia „Bismarcka” to największy niemiecki pancernik. Miniaturowe okręty podkładają pod niego miny.",
    "kamera": true,
    "zoom": 6,
    "kalendarz": "22 września 1943"
@@ -3292,7 +3403,9 @@
    "kamera": true,
    "zoom": 5,
    "kalendarz": "26 grudnia 1943",
-   "wazna": true
+   "wazna": true,
+   "efekt": "ostrzal",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -3300,7 +3413,15 @@
    "tekst": "Samoloty z lotniskowców trafiają „Tirpitza” kilkanaście razy, ale go nie zatapiają.",
    "kamera": true,
    "zoom": 6,
-   "kalendarz": "3 kwietnia 1944"
+   "kalendarz": "3 kwietnia 1944",
+   "nalot": {
+    "z": [
+     69,
+     26
+    ],
+    "ile": 4
+   },
+   "efekt": "samoloty"
   },
   {
    "typ": "obiekt",
@@ -3317,7 +3438,15 @@
    "kamera": true,
    "zoom": 6,
    "kalendarz": "12 listopada 1944",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     68.5,
+     20.5
+    ],
+    "ile": 4
+   }
   },
   {
    "typ": "obiekt",
@@ -3325,7 +3454,8 @@
    "tekst": "Dönitz każe zakończyć walkę. Z 40 tysięcy marynarzy U-Bootów zginęło około 30 tysięcy.",
    "kamera": true,
    "zoom": 5.4,
-   "kalendarz": "4 maja 1945"
+   "kalendarz": "4 maja 1945",
+   "odglosy": "morze"
   },
   {
    "typ": "plansza",
@@ -3883,7 +4013,8 @@
    "typ": "obiekt",
    "id": "w10-5-2",
    "tekst": "Myśliwce strącają połowę wyprawy. Brytyjczycy przechodzą na naloty nocne.",
-   "kalendarz": "18 grudnia 1939"
+   "kalendarz": "18 grudnia 1939",
+   "efekt": "karabin"
   },
   {
    "typ": "obiekt",
@@ -3921,7 +4052,16 @@
    "tekst": "Stare miasto z drewna i cegły płonie jak pochodnia. Hitler żąda odwetu.",
    "kamera": true,
    "zoom": 6.6,
-   "kalendarz": "28 marca 1942"
+   "kalendarz": "28 marca 1942",
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     54.4,
+     7.5
+    ],
+    "ile": 5
+   },
+   "efekt": "syrena"
   },
   {
    "typ": "obiekt",
@@ -3986,7 +4126,20 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "30 maja 1942",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     51.6,
+     4
+    ],
+    "ile": 6
+   },
+   "efekt": "syrena",
+   "licznik": {
+    "do": "469–486",
+    "opis": "zabitych mieszkańców"
+   }
   },
   {
    "typ": "obiekt",
@@ -4037,7 +4190,15 @@
    "tekst": "Skaczące bomby rozrywają dwie zapory. W falach ginie co najmniej 1200 ludzi, także robotnicy przymusowi.",
    "kamera": false,
    "kalendarz": "16 maja 1943",
-   "wazna": true
+   "wazna": true,
+   "nalot": {
+    "z": [
+     52.1,
+     5
+    ],
+    "ile": 4
+   },
+   "efekt": "wybuch"
   },
   {
    "typ": "obiekt",
@@ -4070,7 +4231,20 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "24 lipca 1943",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     54.2,
+     6.5
+    ],
+    "ile": 6
+   },
+   "muzyka": "zalobna",
+   "licznik": {
+    "do": 277000,
+    "opis": "mieszkań zniszczonych lub ciężko uszkodzonych"
+   }
   },
   {
    "typ": "obiekt",
@@ -4078,7 +4252,16 @@
    "tekst": "Bombowce lecą nad rafinerie na wysokości drzew. Nie wraca ponad 50 maszyn.",
    "kamera": true,
    "zoom": 6,
-   "kalendarz": "1 sierpnia 1943"
+   "kalendarz": "1 sierpnia 1943",
+   "muzyka": "bitwa",
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     43.5,
+     24.5
+    ],
+    "ile": 4
+   }
   },
   {
    "typ": "kamera",
@@ -4119,7 +4302,15 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "17 sierpnia 1943",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     54.8,
+     10.5
+    ],
+    "ile": 5
+   }
   },
   {
    "typ": "obiekt",
@@ -4142,7 +4333,20 @@
    "kamera": true,
    "zoom": 6,
    "kalendarz": "18 listopada 1943",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     53,
+     9
+    ],
+    "ile": 6
+   },
+   "efekt": "syrena",
+   "portret": "studio/kroniki/media/portret-harris.jpg",
+   "portretPodpis": "marsz. lotn. Arthur Harris",
+   "portretZrodlo": "Stannus, fotograf RAF · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Air_Chief_Marshal_Sir_Arthur_Harris.jpg"
   },
   {
    "typ": "wyczysc",
@@ -4667,7 +4871,19 @@
    "tekst": "Przez sześć dni alianci atakują fabryki samolotów. Luftwaffe traci najlepszych pilotów.",
    "kamera": false,
    "kalendarz": "20 lutego 1944",
-   "wazna": true
+   "wazna": true,
+   "nalot": {
+    "z": [
+     52.6,
+     5.5
+    ],
+    "ile": 6
+   },
+   "efekt": "samoloty",
+   "portret": "studio/kroniki/media/portret-spaatz.jpg",
+   "portretPodpis": "gen. Carl Spaatz",
+   "portretZrodlo": "lotnictwo USA · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Carl_Spaatz,_Air_Force_photo_portrait,_color.jpg"
   },
   {
    "typ": "obiekt",
@@ -4689,7 +4905,12 @@
    "typ": "obiekt",
    "id": "w10-2-12",
    "tekst": "Amerykanie lecą nad Berlin w biały dzień, a ich myśliwce osłaniają ich całą drogę.",
-   "kalendarz": "6 marca 1944"
+   "kalendarz": "6 marca 1944",
+   "licznik": {
+    "do": 1600,
+    "przed": "ponad",
+    "opis": "ton bomb"
+   }
   },
   {
    "typ": "kamera",
@@ -4730,7 +4951,8 @@
    "tekst": "W jasną noc myśliwce strącają 95 bombowców. To najgorsza noc RAF.",
    "kamera": true,
    "zoom": 6.4,
-   "kalendarz": "30 marca 1944"
+   "kalendarz": "30 marca 1944",
+   "efekt": "samoloty"
   },
   {
    "typ": "obiekt",
@@ -4771,7 +4993,16 @@
    "tekst": "W pół godziny burza ogniowa zabija około 11 tysięcy ludzi.",
    "kamera": true,
    "zoom": 6.6,
-   "kalendarz": "11 września 1944"
+   "kalendarz": "11 września 1944",
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     50.3,
+     5
+    ],
+    "ile": 4
+   },
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
@@ -4779,7 +5010,13 @@
    "tekst": "Blisko tysiąc bombowców atakuje dworce i dzielnicę rządową.",
    "kamera": true,
    "zoom": 6,
-   "kalendarz": "3 lutego 1945"
+   "kalendarz": "3 lutego 1945",
+   "muzyka": "epicka",
+   "licznik": {
+    "do": 2894,
+    "przed": "co najmniej",
+    "opis": "zabitych"
+   }
   },
   {
    "typ": "obiekt",
@@ -4795,7 +5032,16 @@
    "tekst": "Trzy tygodnie przed końcem wojny płonie dawna siedziba królów Prus.",
    "kamera": true,
    "zoom": 6.4,
-   "kalendarz": "14 kwietnia 1945"
+   "kalendarz": "14 kwietnia 1945",
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     52.7,
+     9
+    ],
+    "ile": 5
+   },
+   "efekt": "syrena"
   },
   {
    "typ": "plansza",
@@ -5317,7 +5563,12 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "25 lutego 1941",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum",
+   "licznik": {
+    "do": 425,
+    "opis": "młodych Żydów wywożą Niemcy; prawie wszyscy zginą"
+   }
   },
   {
    "typ": "obiekt",
@@ -5325,7 +5576,8 @@
    "tekst": "Komandosi palą fabryki oleju, a przy okazji zdobywają części Enigmy.",
    "kamera": true,
    "zoom": 6,
-   "kalendarz": "4 marca 1941"
+   "kalendarz": "4 marca 1941",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -5341,7 +5593,11 @@
    "tekst": "Niemcy pozwalają Quislingowi rządzić, ale naprawdę decydują sami.",
    "kamera": true,
    "zoom": 6,
-   "kalendarz": "1 lutego 1942"
+   "kalendarz": "1 lutego 1942",
+   "portret": "studio/kroniki/media/portret-quisling.jpg",
+   "portretPodpis": "Vidkun Quisling",
+   "portretZrodlo": "Archiwum Narodowe Norwegii · Wikimedia Commons, bez ograniczeń praw autorskich",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Portrett_av_Vidkun_Quisling_i_sivile_kl%C3%A6r,_ukjent_datering_(3x4_cropped).jpg"
   },
   {
    "typ": "obiekt",
@@ -5350,7 +5606,8 @@
    "kamera": true,
    "zoom": 6.8,
    "kalendarz": "27 lutego 1942",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -5359,7 +5616,12 @@
    "kamera": true,
    "zoom": 6.8,
    "kalendarz": "28 marca 1942",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch",
+   "licznik": {
+    "do": 169,
+    "opis": "zabitych Brytyjczyków"
+   }
   },
   {
    "typ": "obiekt",
@@ -5368,7 +5630,14 @@
    "kamera": true,
    "zoom": 6.8,
    "kalendarz": "19 sierpnia 1942",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal",
+   "odglosy": "morze",
+   "licznik": {
+    "do": 907,
+    "opis": "zabitych i zmarłych Kanadyjczyków"
+   }
   },
   {
    "typ": "obiekt",
@@ -5385,7 +5654,11 @@
    "kamera": true,
    "zoom": 6.2,
    "kalendarz": "11 listopada 1942",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-petain.jpg",
+   "portretPodpis": "marsz. Philippe Pétain",
+   "portretZrodlo": "Draeger · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:P%C3%A9tain_-_portrait_photographique.jpg"
   },
   {
    "typ": "obiekt",
@@ -5417,7 +5690,18 @@
    "id": "w10-3-4a",
    "tekst": "Kolumny jadą nad Morze Śródziemne.",
    "kamera": false,
-   "kalendarz": "11 listopada 1942"
+   "kalendarz": "11 listopada 1942",
+   "zeton": "ciezarowka",
+   "daty": [
+    {
+     "data": "11 listopada 1942",
+     "miejsce": "Lyon",
+     "gdzie": [
+      45.76,
+      4.84
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -5450,7 +5734,8 @@
    "id": "w10-3-4b",
    "tekst": "Włosi zajmują Niceę i Korsykę.",
    "kamera": false,
-   "kalendarz": "11 listopada 1942"
+   "kalendarz": "11 listopada 1942",
+   "zeton": "okret"
   },
   {
    "typ": "obiekt",
@@ -5474,7 +5759,8 @@
    "id": "w10-3-4c",
    "tekst": "Francuscy marynarze sami zatapiają około 90 okrętów, żeby nie dostali ich Niemcy.",
    "kalendarz": "27 listopada 1942",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch"
   },
   {
    "typ": "zdjecie",
@@ -5490,7 +5776,8 @@
    "tekst": "Vichy wysyła młodych Francuzów do pracy w Niemczech. Wielu ucieka w góry, do partyzantów.",
    "kamera": true,
    "zoom": 6,
-   "kalendarz": "16 lutego 1943"
+   "kalendarz": "16 lutego 1943",
+   "efekt": "pociag"
   },
   {
    "typ": "obiekt",
@@ -5499,7 +5786,9 @@
    "kamera": true,
    "zoom": 6.8,
    "kalendarz": "27 lutego 1943",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch",
+   "snieg": true
   },
   {
    "typ": "zdjecie",
@@ -5515,7 +5804,8 @@
    "tekst": "Holandia staje przeciw wywózkom do pracy. Niemcy zabijają 175 osób.",
    "kamera": true,
    "zoom": 6.2,
-   "kalendarz": "29 kwietnia 1943"
+   "kalendarz": "29 kwietnia 1943",
+   "snieg": false
   },
   {
    "typ": "obiekt",
@@ -5524,7 +5814,11 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "27 maja 1943",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-moulin.jpg",
+   "portretPodpis": "Jean Moulin",
+   "portretZrodlo": "Studio Harcourt · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Moulin_Harcourt_1937.jpg"
   },
   {
    "typ": "obiekt",
@@ -5557,7 +5851,7 @@
   },
   {
    "typ": "plansza",
-   "tytul": "Ostatnia okupacyjna zima",
+   "tytul": "Ostatnie miesiące okupacji",
    "podtytul": "1944 – 1945",
    "tekst": "Front jest blisko, a okupanci stają się coraz okrutniejsi.",
    "rozdzial": true,
@@ -5993,7 +6287,8 @@
    "kamera": true,
    "zoom": 6.8,
    "kalendarz": "20 lutego 1944",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch"
   },
   {
    "typ": "obiekt",
@@ -6001,7 +6296,11 @@
    "tekst": "Kilkuset partyzantów broni się w śniegu przeciw tysiącom Niemców.",
    "kamera": true,
    "zoom": 6.8,
-   "kalendarz": "26 marca 1944"
+   "kalendarz": "26 marca 1944",
+   "licznik": {
+    "do": "129–155",
+    "opis": "zabitych partyzantów"
+   }
   },
   {
    "typ": "obiekt",
@@ -6010,7 +6309,8 @@
    "kamera": true,
    "zoom": 6.8,
    "kalendarz": "9 czerwca 1944",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
@@ -6018,7 +6318,8 @@
    "tekst": "Partyzanci ogłaszają wolną republikę w górach. Pomoc aliantów nie przychodzi.",
    "kamera": true,
    "zoom": 6.8,
-   "kalendarz": "21 lipca 1944"
+   "kalendarz": "21 lipca 1944",
+   "muzyka": "glowna"
   },
   {
    "typ": "obiekt",
@@ -6027,20 +6328,31 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "17 września 1944",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
    "id": "w10-6-16",
    "tekst": "Gruzini w niemieckich mundurach buntują się. Walczą jeszcze po kapitulacji Niemiec.",
-   "kalendarz": "6 kwietnia 1945"
+   "kalendarz": "6 kwietnia 1945",
+   "muzyka": "glowna"
   },
   {
    "typ": "obiekt",
    "id": "w10-6-17",
    "tekst": "Bombowce zrzucają chleb zamiast bomb. Niemcy obiecali do nich nie strzelać.",
    "kalendarz": "29 kwietnia 1945",
-   "wazna": true
+   "wazna": true,
+   "nalot": {
+    "z": [
+     52.3,
+     2
+    ],
+    "ile": 5
+   },
+   "efekt": "samoloty",
+   "muzyka": "nadzieja"
   },
   {
    "typ": "zdjecie",
@@ -6048,7 +6360,8 @@
    "tytul": "Jedzenie zamiast bomb",
    "podpis": "Obsługa Lancastera ładuje żywność dla Holendrów, 29 kwietnia 1945 r.",
    "zrodlo": "Penfold, RAF · Wikimedia Commons, domena publiczna",
-   "link": "https://commons.wikimedia.org/wiki/File:Ground_crew_loading_supplies_into_the_bomb_bay_of_an_Avro_Lancaster_of_No._514_Squadron_RAF_at_Waterbeach%2C_Cambridgeshire%2C_during_Operation_%27Manna%27%2C_the_dropping_of_food_to_the_starving_Dutch_population%2C_29_Apr_CL2489.jpg"
+   "link": "https://commons.wikimedia.org/wiki/File:Ground_crew_loading_supplies_into_the_bomb_bay_of_an_Avro_Lancaster_of_No._514_Squadron_RAF_at_Waterbeach%2C_Cambridgeshire%2C_during_Operation_%27Manna%27%2C_the_dropping_of_food_to_the_starving_Dutch_population%2C_29_Apr_CL2489.jpg",
+   "muzyka": "glowna"
   },
   {
    "typ": "obiekt",
@@ -6056,7 +6369,93 @@
    "tekst": "Jedyny kawałek Wysp Brytyjskich pod okupacją jest wolny, dzień po końcu wojny.",
    "kamera": true,
    "zoom": 6.6,
-   "kalendarz": "9 maja 1945"
+   "kalendarz": "9 maja 1945",
+   "efekt": "dzwon"
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Droga przez ocean jest wolna",
+   "punkty": [
+    "8 V 1945 | Koniec wojny w Europie",
+    "VIII 1945 | Kończy się pomoc w ramach Lend-Lease",
+    "X 1945 | Dönitz staje przed sądem w Norymberdze",
+    "X 1946 | Dönitz dostaje 10 lat więzienia"
+   ],
+   "tekst": "Zdobyte U-Booty alianci zatopią na Atlantyku. Miasta trzeba będzie odbudowywać przez lata.",
+   "zrodlo": "wydarzenia z mapy historycznej; akta procesu w Norymberdze",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
+   "wazna": true
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Dlaczego statki płynęły przez Atlantyk w konwojach?",
+     "odpowiedzi": [
+      "Okręty wojenne mogły je razem osłaniać",
+      "Tak było taniej",
+      "Bały się zgubić"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Pojedynczy statek był łatwym celem dla U-Boota."
+    },
+    {
+     "pytanie": "Co Brytyjczycy wynieśli z U-110?",
+     "odpowiedzi": [
+      "Złoto",
+      "Działającą Enigmę",
+      "Plany „Tirpitza”"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Dzięki takim zdobyczom łatwiej było czytać niemieckie depesze."
+    },
+    {
+     "pytanie": "Co stało się w maju 1943 r.?",
+     "odpowiedzi": [
+      "Niemcy zatopili „Hooda”",
+      "Francja zatopiła flotę",
+      "Dönitz odwołał U-Booty z północnego Atlantyku"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "W jednym miesiącu Niemcy stracili ponad 40 okrętów podwodnych."
+    },
+    {
+     "pytanie": "Czego nauczył aliantów rajd na Dieppe?",
+     "odpowiedzi": [
+      "Jak trudno zdobyć umocniony port z morza",
+      "Jak budować rakiety",
+      "Jak pływać pod lodem"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Do Normandii alianci przywieźli więc własne, sztuczne porty."
+    },
+    {
+     "pytanie": "Jakie naloty najbardziej zaszkodziły niemieckiemu wojsku?",
+     "odpowiedzi": [
+      "Na zabytki",
+      "Na fabryki paliwa",
+      "Na jeziora"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Czołgi i samoloty zaczęły stać bez benzyny."
+    },
+    {
+     "pytanie": "Co zrzucały bombowce nad Holandią na przełomie kwietnia i maja 1945 r.?",
+     "odpowiedzi": [
+      "Ulotki z żartami",
+      "Miny",
+      "Żywność"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Zimą z głodu zginęło tam około 20 tysięcy osób."
+    }
+   ]
   },
   {
    "typ": "plansza",

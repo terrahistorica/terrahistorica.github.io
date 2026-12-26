@@ -21,23 +21,14 @@
  "materialy": [
   {
    "rodzaj": "portret",
-   "osoba": "michal",
-   "tytul": "król Michał I",
-   "szukaj": "Michael I of Romania 1944",
-   "kroki": [
-    "w22-1-1a"
-   ],
-   "id": "m1"
-  },
-  {
-   "rodzaj": "portret",
    "osoba": "nimitz",
    "tytul": "adm. Chester Nimitz",
    "szukaj": "Chester Nimitz admiral",
    "kroki": [
     "w22-1-1"
    ],
-   "id": "m2"
+   "id": "m2",
+   "gotowe": "studio/kroniki/media/portret-nimitz.jpg"
   },
   {
    "rodzaj": "portret",
@@ -47,7 +38,8 @@
    "kroki": [
     "w22-5-1"
    ],
-   "id": "m3"
+   "id": "m3",
+   "gotowe": "studio/kroniki/media/portret-tojo.jpg"
   },
   {
    "rodzaj": "portret",
@@ -55,19 +47,11 @@
    "tytul": "gen. Douglas MacArthur",
    "szukaj": "Douglas MacArthur 1944",
    "kroki": [
-    "w22-2-1"
+    "w22-2-1",
+    "w22-4-2"
    ],
-   "id": "m4"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "spruance",
-   "tytul": "adm. Raymond Spruance",
-   "szukaj": "Raymond Spruance",
-   "kroki": [
-    "w22-3-2"
-   ],
-   "id": "m5"
+   "id": "m4",
+   "gotowe": "studio/kroniki/media/portret-macarthur.jpg"
   },
   {
    "rodzaj": "portret",
@@ -75,10 +59,10 @@
    "tytul": "wiceadm. Jisaburo Ozawa",
    "szukaj": "Jisaburo Ozawa",
    "kroki": [
-    "w22-3-2",
-    "w22-4-3c"
+    "w22-3-2"
    ],
-   "id": "m6"
+   "id": "m6",
+   "gotowe": "studio/kroniki/media/portret-ozawa.jpg"
   },
   {
    "rodzaj": "portret",
@@ -86,19 +70,10 @@
    "tytul": "adm. William Halsey",
    "szukaj": "William Halsey admiral",
    "kroki": [
-    "w22-4-1"
+    "w22-4-3c"
    ],
-   "id": "m7"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "aungsan",
-   "tytul": "Aung San",
-   "szukaj": "Aung San",
-   "kroki": [
-    "w22-4-3a"
-   ],
-   "id": "m8"
+   "id": "m7",
+   "gotowe": "studio/kroniki/media/portret-halsey.jpg"
   },
   {
    "rodzaj": "portret",
@@ -108,8 +83,17 @@
    "kroki": [
     "w22-4-3a"
    ],
-   "id": "m9"
+   "id": "m9",
+   "gotowe": "studio/kroniki/media/portret-kurita.jpg"
   }
+ ],
+ "slownik": [
+  "atol, atolu | pierścień koralowych wysepek wokół laguny",
+  "marines | amerykańska piechota morska",
+  "B-29 | wielki amerykański bombowiec dalekiego zasięgu",
+  "kamikaze | piloci, którzy ginęli, uderzając samolotem w okręt",
+  "lotniskowiec, lotniskowce | wielki okręt, z którego startują samoloty",
+  "amfibie | pojazdy, które pływają i jeżdżą"
  ],
  "wlasne": [
   {
@@ -1249,20 +1233,35 @@
    "tekst": "Marines zajmują dwie wysepki na północy atolu. Wybuch składu torped zabija dwudziestu z nich.",
    "kamera": true,
    "zoom": 6.2,
-   "kalendarz": "31 stycznia 1944"
+   "kalendarz": "31 stycznia 1944",
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
    "id": "w22-1-1b",
    "tekst": "Piechota ląduje na południu. Po Tarawie wojsko wie już, jak przejść rafę.",
-   "kalendarz": "31 stycznia 1944"
+   "kalendarz": "31 stycznia 1944",
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
    "id": "w22-1-1",
    "tekst": "Największy atol świata pada w cztery dni. Z obrońców przeżywa mało kto.",
-   "kalendarz": "31 stycznia 1944",
-   "wazna": true
+   "kalendarz": "31 stycznia – 4 lutego 1944",
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal",
+   "licznik": {
+    "do": 8400,
+    "przed": "ok.",
+    "opis": "zabitych po stronie japońskiej, także koreańskich robotników"
+   },
+   "portret": "studio/kroniki/media/portret-nimitz.jpg",
+   "portretPodpis": "adm. Chester Nimitz",
+   "portretZrodlo": "Marynarka Wojenna USA · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Adm_Chester_Nimitz-1942.jpg"
   },
   {
    "typ": "obiekt",
@@ -1271,7 +1270,17 @@
    "kamera": true,
    "zoom": 5.8,
    "kalendarz": "17 lutego 1944",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     9,
+     155
+    ],
+    "ile": 5
+   },
+   "efekt": "syrena",
+   "odglosy": "morze"
   },
   {
    "typ": "zdjecie",
@@ -1295,7 +1304,11 @@
    "tekst": "Premier Tojo zostaje też szefem sztabu armii. Tyle władzy nie miał przed nim nikt.",
    "kamera": true,
    "zoom": 4.8,
-   "kalendarz": "21 lutego 1944"
+   "kalendarz": "21 lutego 1944",
+   "portret": "studio/kroniki/media/portret-tojo.jpg",
+   "portretPodpis": "Hideki Tojo",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Hideki_Tojo.jpg"
   },
   {
    "typ": "wyczysc",
@@ -1327,7 +1340,16 @@
    "kamera": true,
    "zoom": 6,
    "kalendarz": "29 lutego 1944",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "morze",
+   "licznik": {
+    "do": 326,
+    "opis": "zabitych Amerykanów"
+   },
+   "portret": "studio/kroniki/media/portret-macarthur.jpg",
+   "portretPodpis": "gen. Douglas MacArthur",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:MacArthur_Manila_(cropped2).jpg"
   },
   {
    "typ": "obiekt",
@@ -1338,13 +1360,21 @@
    "kalendarz": "22 kwietnia 1944",
    "wazna": true,
    "przesuwaFront": "-japonia",
-   "szerokoscFrontu": 60
+   "szerokoscFrontu": 60,
+   "odglosy": "morze",
+   "ostrzal": "artyleria"
   },
   {
    "typ": "obiekt",
    "id": "w22-2-3",
    "tekst": "Japończycy chowają się w jaskiniach nad lotniskiem. Tydzień walk zmienia się w dwa miesiące.",
-   "kalendarz": "27 maja 1944"
+   "kalendarz": "27 maja 1944",
+   "efekt": "ostrzal",
+   "odglosy": "deszcz",
+   "licznik": {
+    "do": 4700,
+    "opis": "zabitych Japończyków"
+   }
   },
   {
    "typ": "obiekt",
@@ -1390,7 +1420,14 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "15 czerwca 1944",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal",
+   "licznik": {
+    "do": 14100,
+    "przed": "ok.",
+    "opis": "zabitych, rannych i zaginionych Amerykanów"
+   }
   },
   {
    "typ": "zdjecie",
@@ -1407,7 +1444,25 @@
    "kamera": true,
    "zoom": 5.4,
    "kalendarz": "19 czerwca 1944",
-   "wazna": true
+   "wazna": true,
+   "nalot": {
+    "z": [
+     15.5,
+     140
+    ],
+    "ile": 6
+   },
+   "efekt": "samoloty",
+   "odglosy": "morze",
+   "licznik": {
+    "do": 330,
+    "przed": "ok.",
+    "opis": "japońskich samolotów pierwszego dnia"
+   },
+   "portret": "studio/kroniki/media/portret-ozawa.jpg",
+   "portretPodpis": "adm. Jisaburo Ozawa",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Ozawa11.jpg"
   },
   {
    "typ": "zdjecie",
@@ -1433,7 +1488,12 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "21 lipca 1944",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "licznik": {
+    "do": 2124,
+    "opis": "zabitych Amerykanów"
+   }
   },
   {
    "typ": "obiekt",
@@ -1448,7 +1508,14 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "15 września 1944",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal",
+   "licznik": {
+    "do": 11000,
+    "przed": "blisko",
+    "opis": "zabitych Japończyków na jednej małej wyspie"
+   }
   },
   {
    "typ": "zdjecie",
@@ -1499,13 +1566,20 @@
    "id": "w22-5-2",
    "tekst": "Dzieci z wielkich miast jadą na wieś, bez rodziców. Śpią w świątyniach i ciągle są głodne.",
    "kalendarz": "30 czerwca 1944",
-   "wazna": true
+   "wazna": true,
+   "efekt": "pociag",
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
    "id": "w22-5-3",
    "tekst": "Nowy premier obiecuje wielką bitwę, która odwróci los wojny.",
-   "kalendarz": "22 lipca 1944"
+   "kalendarz": "22 lipca 1944",
+   "muzyka": "napiecie",
+   "portret": "studio/kroniki/media/portret-koiso.jpg",
+   "portretPodpis": "premier Kuniaki Koiso",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Kuniaki_Koiso.jpg"
   },
   {
    "typ": "obiekt",
@@ -1514,13 +1588,26 @@
    "kamera": true,
    "zoom": 5.6,
    "kalendarz": "22 sierpnia 1944",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch",
+   "odglosy": "morze",
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
    "id": "w22-5-4",
    "tekst": "Naloty palą prawie całą stolicę Okinawy.",
-   "kalendarz": "10 października 1944"
+   "kalendarz": "10 października 1944",
+   "muzyka": "napiecie",
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     25,
+     130.5
+    ],
+    "ile": 5
+   },
+   "efekt": "syrena"
   },
   {
    "typ": "obiekt",
@@ -1529,7 +1616,8 @@
    "kamera": true,
    "zoom": 4.8,
    "kalendarz": "3 listopada 1944",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "wiatr"
   },
   {
    "typ": "obiekt",
@@ -1537,21 +1625,35 @@
    "tekst": "W więzieniu ginie radziecki szpieg. Moskwa udaje, że go nie zna.",
    "kamera": true,
    "zoom": 5.4,
-   "kalendarz": "7 listopada 1944"
+   "kalendarz": "7 listopada 1944",
+   "portret": "studio/kroniki/media/portret-sorge.jpg",
+   "portretPodpis": "Richard Sorge",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1985-1003-020,_Richard_Sorge.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w22-3-7",
    "tekst": "Pierwszy raz od rajdu Doolittle’a bomby spadają na Tokio. Tym razem bombowce będą wracać.",
    "kalendarz": "24 listopada 1944",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     32,
+     142.5
+    ],
+    "ile": 6
+   },
+   "efekt": "syrena"
   },
   {
    "typ": "obiekt",
    "id": "w22-5-7",
    "tekst": "Tonie największy lotniskowiec świata, zanim zdąży wypłynąć na wojnę.",
    "kalendarz": "29 listopada 1944",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -1574,6 +1676,35 @@
    "muzyka": "epicka"
   },
   {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Bitwa w zatoce Leyte: dowódcy",
+   "podtytul": "październik 1944 r.",
+   "kolumny": [
+    {
+     "nazwa": "USA",
+     "flaga": "us48",
+     "wiersze": [
+      "Wojska lądowe | gen. Douglas MacArthur",
+      "3. Flota | adm. William Halsey",
+      "7. Flota | adm. Thomas Kinkaid"
+     ]
+    },
+    {
+     "nazwa": "Japonia",
+     "flaga": "jp",
+     "wiersze": [
+      "Główne siły | Takeo Kurita",
+      "Lotniskowce jako przynęta | Jisaburo Ozawa",
+      "Zespół południowy | Shoji Nishimura",
+      "Wojska na Filipinach | Tomoyuki Yamashita"
+     ]
+    }
+   ],
+   "zrodlo": "U.S. Naval History and Heritage Command",
+   "kalendarz": false
+  },
+  {
    "typ": "kamera",
    "srodek": [
     11.5,
@@ -1589,7 +1720,15 @@
    "kamera": true,
    "zoom": 5.4,
    "kalendarz": "12 października 1944",
-   "wazna": true
+   "wazna": true,
+   "nalot": {
+    "z": [
+     23,
+     125
+    ],
+    "ile": 6
+   },
+   "efekt": "samoloty"
   },
   {
    "typ": "obiekt",
@@ -1598,7 +1737,21 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "20 października 1944",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "morze",
+   "ostrzal": "artyleria",
+   "portret": "studio/kroniki/media/portret-macarthur.jpg",
+   "portretPodpis": "gen. Douglas MacArthur",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:MacArthur_Manila_(cropped2).jpg"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/macarthur-leyte-1944.jpg",
+   "tytul": "„Wróciłem”",
+   "podpis": "Gen. MacArthur schodzi na brzeg wyspy Leyte, 20 października 1944 r.",
+   "zrodlo": "Gaetano Faillace, armia USA · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Douglas_MacArthur_lands_Leyte1.jpg"
   },
   {
    "typ": "obiekt",
@@ -1606,7 +1759,13 @@
    "tekst": "Puste lotniskowce mają zwabić Halseya na północ. Podstęp się udaje.",
    "kamera": true,
    "zoom": 4.8,
-   "kalendarz": "20 października 1944"
+   "kalendarz": "20 października 1944",
+   "zeton": "okret",
+   "odglosy": "morze",
+   "portret": "studio/kroniki/media/portret-halsey.jpg",
+   "portretPodpis": "adm. William Halsey",
+   "portretZrodlo": "Marynarka Wojenna USA · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:W_Halsey.jpg"
   },
   {
    "typ": "obiekt",
@@ -1614,13 +1773,21 @@
    "tekst": "Główne siły z największym pancernikiem świata prześlizgują się przez cieśninę.",
    "kamera": true,
    "zoom": 6,
-   "kalendarz": "22 października 1944"
+   "kalendarz": "22 października 1944",
+   "zeton": "okret",
+   "odglosy": "morze",
+   "portret": "studio/kroniki/media/portret-kurita.jpg",
+   "portretPodpis": "adm. Takeo Kurita",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Takeo_Kurita.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w22-4-3b",
    "tekst": "Mniejszy zespół płynie w pułapkę. Z siedmiu okrętów ocaleje jeden.",
-   "kalendarz": "22 października 1944"
+   "kalendarz": "22 października 1944",
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -1629,7 +1796,9 @@
    "kamera": true,
    "zoom": 5.8,
    "kalendarz": "23 października 1944",
-   "wazna": true
+   "wazna": true,
+   "efekt": "ostrzal",
+   "odglosy": "morze"
   },
   {
    "typ": "zdjecie",
@@ -1644,7 +1813,16 @@
    "id": "w22-4-3d",
    "tekst": "Piloci celowo wbijają się w okręty. Tonie lotniskowiec „St. Lo”.",
    "kalendarz": "25 października 1944",
-   "wazna": true
+   "wazna": true,
+   "nalot": {
+    "z": [
+     12.5,
+     127.5
+    ],
+    "ile": 4
+   },
+   "efekt": "wybuch",
+   "odglosy": "morze"
   },
   {
    "typ": "zdjecie",
@@ -1659,7 +1837,7 @@
    "plik": "https://upload.wikimedia.org/wikipedia/commons/transcoded/d/d8/Kamikaze_attacks_on_U.S._ships.ogv/Kamikaze_attacks_on_U.S._ships.ogv.480p.vp9.webm",
    "od": 137,
    "do": 152,
-   "tytul": "Ataki kamikadze",
+   "tytul": "Ataki kamikaze",
    "podpis": "Japońskie samoloty nad amerykańskimi okrętami.",
    "zrodlo": "Department of Defense · Wikimedia Commons, CC0",
    "link": "https://commons.wikimedia.org/wiki/File:Kamikaze_attacks_on_U.S._ships.ogv",
@@ -1671,7 +1849,8 @@
    "tekst": "Amerykanie lądują za plecami Japończyków i odcinają im jedyny port.",
    "kamera": true,
    "zoom": 6.8,
-   "kalendarz": "7 grudnia 1944"
+   "kalendarz": "7 grudnia 1944",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -1687,9 +1866,84 @@
    "punkty": [
     "Japonia straciła | 4 lotniskowce, 3 pancerniki i ponad 20 innych okrętów",
     "USA straciły | 3 małe lotniskowce i 3 inne okręty",
-    "Nowa broń | Zorganizowane ataki kamikadze"
+    "Nowa broń | Zorganizowane ataki kamikaze"
    ],
    "kalendarz": false
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Ostatni rok wojny",
+   "punkty": [
+    "II 1945 | Zaczyna się bitwa o Iwo Jimę",
+    "III 1945 | Nalot pali dzielnice Tokio",
+    "IV 1945 | Amerykanie lądują na Okinawie",
+    "VIII 1945 | Z Tinianu startuje samolot z bombą atomową"
+   ],
+   "tekst": "Japońska flota prawie nie istnieje. Zostały samobójcze ataki.",
+   "zrodlo": "opisy wydarzeń w tej i następnych kronikach serii",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
+   "wazna": true
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Dlaczego Mariany były tak ważne?",
+     "odpowiedzi": [
+      "Były tam kopalnie złota",
+      "Bombowce mogły stąd dolecieć do Tokio",
+      "Mieszkał tam cesarz"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Po stracie Saipanu upadł rząd generała Tojo."
+    },
+    {
+     "pytanie": "Co powiedział gen. MacArthur na Leyte w październiku 1944 r.?",
+     "odpowiedzi": [
+      "„Wróciłem”",
+      "„Do widzenia”",
+      "„Pokój”"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Obiecał powrót, gdy opuszczał Filipiny w 1942 r."
+    },
+    {
+     "pytanie": "Kim byli kamikaze?",
+     "odpowiedzi": [
+      "Kucharzami na okrętach",
+      "Szpiegami w Waszyngtonie",
+      "Pilotami, którzy celowo uderzali w okręty"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Pierwsze zorganizowane ataki były 25 października 1944 r."
+    },
+    {
+     "pytanie": "Co Japonia straciła w bitwie na Morzu Filipińskim?",
+     "odpowiedzi": [
+      "Trzy lotniskowce i setki pilotów",
+      "Tokio",
+      "Wszystkie wyspy"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Amerykanie mówili o „strzelaniu do indyków”."
+    },
+    {
+     "pytanie": "Dokąd wysyłano dzieci z wielkich japońskich miast?",
+     "odpowiedzi": [
+      "Do Ameryki",
+      "Na wieś",
+      "Na okręty"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Mieszkały w świątyniach, bez rodziców, i były głodne."
+    }
+   ]
   },
   {
    "typ": "plansza",

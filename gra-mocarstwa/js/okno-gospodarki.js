@@ -40,8 +40,7 @@
         <div><span>Skutki</span><span class="kr-skutki"><span class="${g.k ? 'zly' : ''}">wszystkie koszty +${l1((g.k || 0) * 100)}%</span>${g.inf > I.gniew ? `<span class="zly">poparcie −${l1((g.inf - I.gniew) / I.poparcie * 5)}%</span>` : ''}</span></div><div><span>Ostatnie tury</span><span>${wykres(g.h, `Inflacja: ${(g.h || []).map(l1).join('%, ')}%`)}</span></div></div>
       <h3 class="sekcja">Stopy procentowe${cz ? ` <small class="wyciszony">zmiana za ${t(cz)}</small>` : ''}</h3><div class="kr-poziomy">${stopy}</div>
       <div class="rzad" style="margin-top:8px">${akcja({ typ: 'finanse', co: 'dodruk' }, `🖨️ Dodruk +${kasa(kd)} <small>inflacja +${I.dodruk.v} pkt</small>`, cd ? `Następny za ${t(cd)}` : '')}${cd ? `<small class="wyciszony">Następny za ${t(cd)}.</small>` : ''}</div>
-      <h3 class="sekcja">Stal, paliwo i żywność</h3><table class="tabela"><thead><tr><th>Towar</th><th>Masz</th><th>Własna produkcja</th><th>Kontrakty</th><th>Zużycie</th><th></th></tr></thead><tbody>${towar('stal')}${towar('paliwo')}${towar('zywnosc')}</tbody></table>
-      <div class="kr-karty" style="margin-top:8px">${postaw('huta')}${postaw('rafineria')}</div>`;
+      <h3 class="sekcja">Stal, paliwo i żywność</h3><table class="tabela"><thead><tr><th>Towar</th><th>Masz</th><th>Własna produkcja</th><th>Kontrakty</th><th>Zużycie</th><th></th></tr></thead><tbody>${towar('stal')}${towar('paliwo')}${towar('zywnosc')}</tbody></table>`;
   } });
 
   // ---- Prąd i żywność ----
@@ -62,7 +61,7 @@
   // ---- Ceny świata ----
   zak.push({ id: 'ceny', nazwa: 'Ceny świata', html: () => {
     const s = UI.stan, ja = UI.ja, N = narod(ja), zuz = M.zuzycie(s, ja).razem, wyd = M.wydobycie(s, ja);
-    return `<div class="tabela-przewin"><table class="tabela go-ceny"><thead><tr><th>Surowiec</th><th>Cena świata</th><th>Ostatnie tury</th><th>Masz</th><th>Twój bilans na turę</th><th></th></tr></thead><tbody>${Object.entries(M.SUROWCE).map(([x, S]) => {
+    return `<div class="tabela-przewin"><table class="tabela go-ceny"><thead><tr><th>Surowiec</th><th>Cena świata</th><th>Ostatnie tury</th><th>Masz</th><th>Twój bilans na turę</th><th></th></tr></thead><tbody>${Object.entries(M.SUROWCE).filter(([, S]) => !S.spec).map(([x, S]) => {
       const c = cenaS(x), h = (s.cenyH || {})[x], pop = h && h.length > 1 ? c - h[h.length - 2] : 0, w = (s.wstrz || []).find(q => q.s === x), bil = (wyd[x] || 0) + M.zKontraktow(s, ja, x) - (zuz[x] || 0) - M.sprzedane(s, ja, x);
       return `<tr><td>${surowiec(x)} <b>${esc(S.nazwa)}</b></td><td><b class="${klCeny(c)}">${Math.round(c * 100)}%</b> ${Math.abs(pop) >= 0.01 ? `<span class="${pop > 0 ? 'czerwony' : 'zielony'}">${pop > 0 ? '▲' : '▼'} ${Math.round(Math.abs(pop) * 100)}</span>` : ''}<div class="opis">zwykła ${kasa(S.cena)} za ${ilosc(x, 1)}</div>${w ? `<div class="opis">${w.v > 0 ? 'drożeje' : 'tanieje'} jeszcze ${t(Math.max(1, w.do - s.runda + 1))}</div>` : ''}</td>
         <td>${wykres(h, `${S.nazwa}: ${(h || []).map(v => Math.round(v * 100) + '%').join(', ')}`)}</td><td>${ilosc(x, N.sur[x])}</td><td>${bilans(x, bil)}</td>

@@ -4142,19 +4142,22 @@
    "id": "oblezenie-dzielnicy-poselstw-w-pekinie-podczas-powstania-bokserow-1900",
    "kat": "konflikty-1900",
    "typ": "znacznik",
-   "nazwa": "Oblężenie dzielnicy poselstw w Pekinie podczas powstania bokserów",
-   "data": "20 czerwca 1900 r. – 14 sierpnia 1900 r.",
+   "nazwa": "Powstanie bokserów i oblężenie poselstw w Pekinie",
+   "data": "20 czerwca - 14 sierpnia 1900 r.",
    "miejsceRegion": "Dzielnica poselstw, Pekin, Cesarstwo Qing, Chiny",
-   "lat": 39.901,
-   "lng": 116.409,
+   "lat": 39.907,
+   "lng": 116.397,
    "kolor": "#ff5252",
    "symbol": "oblezenie",
    "rozmiar": 1.75,
-   "opis": "Konflikt między ruchem bokserów, władzami Qing i mocarstwami doprowadził do oblężenia poselstw w Pekinie. Dnia 20 czerwca zabito niemieckiego posła Clemensa von Kettelera, a nazajutrz dwór cesarzowej wdowy Cixi wypowiedział wojnę mocarstwom. W dzielnicy dyplomatycznej schroniło się około 900 cudzoziemców i blisko 3 tys. chińskich chrześcijan. Poselstw broniło około 400 żołnierzy straży ośmiu państw oraz ochotnicy. Po stronie oblegających działały oddziały bokserów i część regularnych wojsk Qing. Konflikt doprowadził do interwencji ośmiu państw: Austro-Węgier, Francji, Japonii, Niemiec, Rosji, Stanów Zjednoczonych, Wielkiej Brytanii i Włoch. W lipcu zdobycie Tiencinu umożliwiło przygotowanie odsieczy stolicy. W dniu 14 sierpnia wojska międzynarodowe dotarły do Pekinu. Oblężenie trwało 55 dni. Dwór cesarski uciekł do Xi’anu, a wojska interwencyjne zajęły i splądrowały stolicę. Dnia 7 września 1901 r. władze Qing podpisały protokół końcowy, który nakładał na Chiny 450 mln taeli odszkodowania i zezwalał na stałą obecność wojsk zagranicznych na szlaku z Pekinu do morza.",
+   "opis": "20 czerwca 1900 r. w Pekinie zaczęło się oblężenie dzielnicy poselstw, które trwało do 14 sierpnia, gdy do miasta weszły wojska ośmiu państw. Bokserzy, uczestnicy ruchu wymierzonego w cudzoziemców i chrześcijan, od 1899 r. napadali na misje w północnych Chinach. Na wiosnę ruch dotarł pod stolicę, a do ochrony poselstw sprowadzono z wybrzeża około 340 żołnierzy. 10 czerwca z Tiencinu wyruszył z odsieczą brytyjski adm. Edward Seymour, lecz jego około 2 tys. ludzi zawróciło po stracie 62 zabitych i 228 rannych. Po zajęciu przez obce okręty fortów Taku rząd cesarzowej wdowy Cixi dał dyplomatom dobę na opuszczenie Pekinu. Następnego dnia zginął na ulicy niemiecki poseł Clemens von Ketteler, a ogień na poselstwa otworzyli także żołnierze cesarscy. 4 sierpnia z Tiencinu ruszyła kolumna licząca około 19 tys. ludzi, a do poselstw pierwsi dotarli żołnierze brytyjskiego gen. Alfreda Gaselee. Obrońcy stracili 65 zabitych i 135 rannych, a kolejnych siedmiu ludzi zmarło z chorób. Protokół z 7 września 1901 r. nałożył na Chiny 450 mln liangów odszkodowania, spłacanego przez 39 lat z odsetkami 4 procent. Chiny musiały też zburzyć forty Taku i zgodzić się na stałe obce garnizony przy poselstwach oraz na drodze do morza.",
    "panstwa": [
     "Chiny"
    ],
-   "zrodloInformacji": "dokument-1900"
+   "zrodloInformacji": "kronika-i-wojna",
+   "opisZrodla": "1) J. W. Dyskant, Port Artur 1904, seria Historyczne Bitwy, Bellona, 1996, s. 18; 2) [R. K. Douglas, The Far East, w: The Cambridge Modern History, t. 12, The Latest Age, Cambridge University Press, 1910](https://archive.org/details/in.gov.ignca.34692), s. 518-521; 3) [P. H. Clements, The Boxer Rebellion. A Political and Diplomatic Review, Columbia University, Nowy Jork 1915](https://archive.org/details/boxerrebellionpo00clem), s. 136-141; 4) [F. M. Anderson, A. S. Hershey, Handbook for the Diplomatic History of Europe, Asia, and Africa 1870-1914, Government Printing Office, Waszyngton 1918](https://archive.org/details/handbookfordipl01hersgoog), s. 254-261",
+   "opisUwagi": "Liczebność kolumny odsieczy: 18,8 tys. (Douglas) albo około 20 tys. (Handbook). Otwarte źródła opierają się głównie na relacjach państw interwencji.",
+   "kronika": "iw121-2-4"
   },
   {
    "rok": 1900,
@@ -5379,6 +5382,73 @@
    ],
    "zrodloInformacji": "dokument-ruchy-1900",
    "rodzajRuchu": "odwrot-walczacy"
+  },
+  {
+   "rok": 1900,
+   "rokDo": 1900,
+   "id": "iw121-1-12",
+   "kat": "konflikty-1900",
+   "typ": "znacznik",
+   "nazwa": "Druga wojna burska",
+   "data": "11 października 1899 r. - 31 maja 1902 r.",
+   "lat": -25.745,
+   "lng": 28.188,
+   "kolor": "#ff5252",
+   "symbol": "ofensywa",
+   "rozmiar": 1.35,
+   "opis": "Od 11 października 1899 r. do 31 maja 1902 r. Wielka Brytania prowadziła w Afryce Południowej wojnę z dwiema republikami Burów, Transwalem i Oranią. Spór dotyczył praw cudzoziemców, którzy napłynęli do Transwalu po odkryciu złota w 1886 r., oraz brytyjskich planów zwierzchnictwa nad całym regionem. Rząd prezydenta Transwalu Paula Krugera zażądał 9 października wycofania wojsk brytyjskich, a po odmowie Burowie weszli do Natalu i Kraju Przylądkowego. Obiegli Ladysmith, Kimberley i Mafeking, a w grudniu 1899 r. pokonali Brytyjczyków pod Stormbergiem, Magersfontein i Colenso. Marsz. Frederick Roberts przełamał oblężenia i zajął 13 marca 1900 r. Bloemfontein, a na początku czerwca Pretorię. Burowie przeszli do wojny partyzanckiej, na którą gen. Herbert Kitchener odpowiedział paleniem farm i osadzaniem ludności w obozach. Zmarło w nich od 26 do 28 tys. Burów, głównie kobiet i dzieci, oraz co najmniej 14 tys. czarnych Afrykanów. Wielka Brytania użyła ponad 400 tys. żołnierzy i straciła około 22 tys. zabitych i zmarłych, z czego dwie trzecie z powodu chorób. Pokój z Vereeniging podpisano w Pretorii 31 maja 1902 r., Burowie uznali władzę brytyjską w zamian za obietnicę samorządu, a sprawę praw wyborczych czarnych odłożono. Wojna ujawniła osamotnienie Wielkiej Brytanii i przyspieszyła jej poszukiwanie sojuszników.",
+   "opisZrodla": "1) [Boer War, National Army Museum, Londyn](https://www.nam.ac.uk/explore/boer-war); 2) [The South African War 1899-1902, South African History Online](https://sahistory.org.za/article/south-african-war-1899-1902); 3) [F. M. Anderson, A. S. Hershey, Handbook for the Diplomatic History of Europe, Asia, and Africa 1870-1914, Government Printing Office, Waszyngton 1918](https://archive.org/details/handbookfordipl01hersgoog), s. 232-234, 283",
+   "opisUwagi": "Zajęcie Pretorii datuje się na 31 maja albo 5 czerwca 1900 r. Liczbę ofiar w obozach dla czarnych Afrykanów szacuje się na około 14 tys. (National Army Museum) albo ponad 15 tys. (South African History Online).",
+   "panstwa": [
+    "Wielka Brytania",
+    "Transwal",
+    "Wolne Państwo Orania"
+   ],
+   "zrodloInformacji": "kronika-i-wojna",
+   "kronika": "iw121-1-12"
+  },
+  {
+   "rok": 1900,
+   "rokDo": 1900,
+   "id": "zw91-1-1",
+   "kat": "ruchy-bliski-wschod-1900",
+   "typ": "ruch",
+   "nazwa": "Pierwsza i druga alija → osmańska Palestyna",
+   "data": "1882 - lipiec 1914 r.",
+   "strona": "ludność cywilna",
+   "pkt": [
+    [
+     46.484,
+     30.733
+    ],
+    [
+     41.014,
+     28.955
+    ],
+    [
+     32.052,
+     34.753
+    ],
+    [
+     31.95,
+     34.8
+    ],
+    [
+     31.812,
+     34.777
+    ]
+   ],
+   "kolor": "#ffab40",
+   "rodzajRuchu": "przegrupowanie",
+   "grubosc": 5,
+   "opis": "Od 1882 do 1914 r. do osmańskiej Palestyny przybyło w dwóch falach, zwanych pierwszą i drugą aliją, około 65 tys. Żydów. Wyjeżdżali głównie z Rosji i Rumunii po pogromach z lat 1881-1882 i 1903-1905, a część chciała budować w Palestynie żydowskie życie narodowe. Pierwszą zorganizowaną grupę, stowarzyszenie Bilu, założył w Charkowie student Israel Belkind. Jego członkowie przenieśli siedzibę do Odessy, a przez Konstantynopol dotarli do Jafy, gdzie 6 lipca 1882 r. zeszło na ląd 14 osób. Początkowo pracowali w szkole rolniczej Mikwe Israel, a jesienią 1882 r. jako robotnicy w nowej osadzie Riszon le-Cijon. W grudniu 1884 r. założyli Gederę na około 3300 dunamach kupionych od arabskiej wsi Katra. Władze osmańskie zabraniały osiedlania się i zakupu ziemi, a w 1892 r. ograniczyły pobyt żydowskich przybyszów do miesiąca, lecz urzędnicy często omijali zakazy. Osady pierwszej fali wspierał pieniędzmi baron Edmond de Rothschild, a do 1903 r. powstało ich 28. Imigranci z lat 1904-1914 utworzyli partie robotnicze, pierwszą wspólnotę rolną i straż Haszomer, a ruch przerwał wybuch wojny światowej. Według historyków palestyńskich w 1914 r. mieszkało w kraju około 60 tys. Żydów i ponad 700 tys. muzułmanów i chrześcijan, a spory o ziemię i dzierżawę były już częste.",
+   "opisZrodla": "1) [J. Schneider, Historical Development of Jewish Immigration, Bundeszentrale für politische Bildung, 2008](https://www.bpb.de/gesellschaft/migration/laenderprofile/58400/historical-development); 2) [G. Kressel, Bilu, Encyclopaedia Judaica](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/bilu); 3) [Demography and the Palestine Question (I), Interactive Encyclopedia of the Palestine Question, Institute for Palestine Studies](https://palquest.palestine-studies.org/en/highlight/294/demography-and-palestine-question-i); 4) [İ. Karataş, Jewish Settlements in Palestine: An Analysis of Some Ottoman Documents, „Uluslararası İlişkiler ve Politika Dergisi”, t. 4, nr 1, 2024, s. 52-66](https://dergipark.org.tr/en/download/article-file/3479960); 5) [Historical Aliyah, Agencja Żydowska dla Izraela](https://archive.jewishagency.org/historical-aliyah/content/28841/)",
+   "opisUwagi": "Liczbę Żydów w 1914 r. podaje się od 60 tys. (źródło palestyńskie) do 120 tys. (wykład L. Kesslera z 1918 r.), a pierwszą falę ocenia się na 25 lub 35 tys. osób.",
+   "panstwa": [
+    "Palestyna"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw91-1-1"
   }
  ]
 }

@@ -1,0 +1,583 @@
+{
+  "id": "nazino-1933",
+  "tytul": "Nazino 1933",
+  "podtytul": "Sześć tysięcy ludzi na bezludnej wyspie, bez dachu, narzędzi i chleba",
+  "data": "maj–czerwiec 1933",
+  "miejsce": "wyspa na Obie, Syberia Zachodnia, ZSRR",
+  "minuty": 8,
+  "ostrzezenie": "Ta teczka mówi wprost o śmierci głodowej, zabójstwach i kanibalizmie.",
+  "obraz": {
+    "plik": "barka.jpg",
+    "alt": "Obraz: długa czarna barka pełna ludzi, holowana rzeką przez parowiec",
+    "podpis": "Zesłańcy na barce. Obraz z albumu, który tajna policja przygotowała w 1936 r. dla Moskwy. Nie przedstawia transportu do Nazino. Tam ludzi trzymano pod pokładem i przez całą drogę nikogo nie wypuszczono na powietrze.{2}{6}"
+  },
+  "wstep": [
+    "18 maja 1933 roku dwie barki przybiły do wyspy na Obie.{2}{8}{11} Było ciepło, ktoś próbował się nawet kąpać. Na brzeg wyszło prawie pięć tysięcy ludzi zabranych z ulic i dworców. Część trzeba było wynieść.{2}{8}{14}",
+    "Na wyspie nie było żadnego budynku ani pieca.{2}{8}{12} Następnego dnia spadł śnieg.{2}{4}{8}"
+  ],
+  "przebieg": {
+    "tytul": "Jak do tego doszło",
+    "plansze": [
+      {
+        "id": "kraj",
+        "tytul": "Z Moskwy i Leningradu na Syberię",
+        "opis": "Mapa Związku Radzieckiego: droga z Leningradu i Moskwy przez Omsk do Tomska",
+        "uwaga": "Granice z 1933 r. Przebieg kolei jest poglądowy.",
+        "obszar": [
+          15,
+          44.6,
+          105,
+          65.5
+        ],
+        "rok": 1933,
+        "kraj": 365,
+        "rzekiDo": 4,
+        "rzekiGlowne": [
+          "Ob"
+        ],
+        "trasy": [
+          {
+            "id": "leningrad",
+            "pogladowa": true,
+            "punkty": [
+              [
+                59.93,
+                30.33
+              ],
+              [
+                59.2,
+                39.9
+              ],
+              [
+                58,
+                56.25
+              ],
+              [
+                56.84,
+                60.6
+              ]
+            ]
+          },
+          {
+            "id": "moskwa",
+            "pogladowa": true,
+            "punkty": [
+              [
+                55.75,
+                37.62
+              ],
+              [
+                56.33,
+                44
+              ],
+              [
+                58,
+                56.25
+              ],
+              [
+                56.84,
+                60.6
+              ],
+              [
+                54.99,
+                73.37
+              ],
+              [
+                55.03,
+                82.92
+              ],
+              [
+                56.49,
+                84.95
+              ]
+            ]
+          }
+        ],
+        "punkty": [
+          {
+            "nazwa": "Leningrad",
+            "lat": 59.93,
+            "lng": 30.33,
+            "podpis": "gora"
+          },
+          {
+            "nazwa": "Moskwa",
+            "lat": 55.75,
+            "lng": 37.62,
+            "podpis": "dol"
+          },
+          {
+            "nazwa": "Omsk",
+            "lat": 54.99,
+            "lng": 73.37,
+            "podpis": "dol"
+          },
+          {
+            "nazwa": "Tomsk",
+            "lat": 56.49,
+            "lng": 84.95,
+            "podpis": "gora"
+          },
+          {
+            "nazwa": "Nazino",
+            "lat": 60.107,
+            "lng": 78.944,
+            "podpis": "gora",
+            "cel": true
+          }
+        ]
+      },
+      {
+        "id": "rzeka",
+        "tytul": "Rzeką na północ",
+        "opis": "Mapa: droga barek z Tomska rzekami Tom i Ob do wyspy Nazino",
+        "uwaga": "Bieg rzek według współczesnych danych.",
+        "obszar": [
+          73.5,
+          55.75,
+          90,
+          61.4
+        ],
+        "rok": 1933,
+        "kraj": 365,
+        "rzekiDo": 8,
+        "rzekiGlowne": [
+          "Ob",
+          "Tom’"
+        ],
+        "trasy": [
+          {
+            "id": "barki",
+            "rzeki": [
+              "Tom’",
+              "Ob"
+            ],
+            "od": [
+              56.49,
+              84.95
+            ],
+            "do": [
+              60.107,
+              78.944
+            ]
+          }
+        ],
+        "punkty": [
+          {
+            "nazwa": "Tomsk",
+            "lat": 56.49,
+            "lng": 84.95,
+            "podpis": "prawo"
+          },
+          {
+            "nazwa": "Kołpaszewo",
+            "lat": 58.31,
+            "lng": 82.9,
+            "podpis": "prawo"
+          },
+          {
+            "nazwa": "Aleksandrowskoje",
+            "lat": 60.43,
+            "lng": 77.87,
+            "podpis": "gora"
+          },
+          {
+            "nazwa": "wyspa Nazino",
+            "lat": 60.107,
+            "lng": 78.944,
+            "podpis": "prawo",
+            "cel": true
+          }
+        ],
+        "napisy": [
+          {
+            "tekst": "Ob",
+            "lat": 58.75,
+            "lng": 79.6,
+            "rzeka": true
+          }
+        ]
+      },
+      {
+        "id": "wyspa",
+        "tytul": "Wyspa naprzeciw wsi",
+        "opis": "Fragment mapy topograficznej: wyspa w zakolu Obu, na północ od niej wieś Nazino, wokół bagna i jeziorka",
+        "uwaga": "Amerykańska mapa wojskowa z 1983 r.{5} W 1933 r. wieś stała na lewym brzegu; stary brzeg zabrała rzeka.{4}",
+        "obraz": "mapa-1983.jpg",
+        "znaki": [
+          {
+            "nazwa": "wyspa",
+            "x": 42.6,
+            "y": 51.6,
+            "cel": true
+          },
+          {
+            "nazwa": "ujście rzeki Nazinskiej",
+            "x": 35,
+            "y": 37.5,
+            "podpis": "gora"
+          }
+        ]
+      }
+    ],
+    "kroki": [
+      {
+        "kiedy": "luty–marzec 1933",
+        "tytul": "Milion ludzi na papierze",
+        "plansza": "kraj",
+        "tekst": [
+          "Tajna policja (OGPU) planuje nowe osady na Syberii i w Kazachstanie. Mówi się najpierw o dwóch milionach zesłańców, po milionie na region.{1}{13}{14} Władze Syberii protestują.{1}{3}{13} Według zbioru dokumentów ich szef Robert Eiche pisze do Stalina, że przyjmie najwyżej 300 tysięcy.{1}"
+        ]
+      },
+      {
+        "kiedy": "kwiecień 1933",
+        "tytul": "Łapanki w miastach",
+        "plansza": "kraj",
+        "tekst": [
+          "W dużych miastach trwa wydawanie paszportów, a razem z nim „oczyszczanie” z ludzi uznanych za zbędnych. Milicja zabiera złodziei i bezdomnych, ale też robotników, uczniów i podróżnych między dworcami.{1}{3}{8}{10}",
+          "Dokumenty często nie pomagają.{2}{3}{8}{12} Zatrzymani, których wypytał później Wieliczko, zapamiętali jedną odpowiedź: „Jedźcie, tam się wami zajmą”.{2}"
+        ]
+      },
+      {
+        "kiedy": "29 i 30 kwietnia",
+        "tytul": "Dwa pociągi",
+        "plansza": "kraj",
+        "trasy": [
+          "leningrad",
+          "moskwa"
+        ],
+        "tekst": [
+          "Z Moskwy i Leningradu ruszają dwa transporty. {2}{8}{9} W spisie Wieliczki jest szesnastoletni Nikołaj Kurtiukow. Wysiadł na stacji po wrzątek, wracał pod wagonami do swojego pociągu i straż transportu zabrała go ze sobą.{2}",
+          "Do obozu przejściowego w Tomsku przyjeżdża w kwietniu i maju ponad 25 tysięcy osób. Obóz nie jest na to gotowy.{2}{4}{8}"
+        ]
+      },
+      {
+        "kiedy": "14 maja",
+        "tytul": "Pod pokładem",
+        "plansza": "rzeka",
+        "trasy": [
+          "barki"
+        ],
+        "tekst": [
+          "Prawie pięć tysięcy osób trafia do dwóch barek, które nie nadają się do przewozu ludzi.{1}{2}{8} Dokumenty podają liczbę 4917.{1}{17} Konwojent Kołubajew odnotował 27 zmarłych w drodze i dwóch zastrzelonych.{1}",
+          "Na miejscu nikt nie jest gotowy na ich przyjęcie.{1}{8}{13} Z dokumentów wynika, że komenda dowiedziała się o tylu ludziach 15 maja, na trzy dni przed przyjazdem.{1}"
+        ]
+      },
+      {
+        "kiedy": "18 maja",
+        "tytul": "Wyspa",
+        "plansza": "wyspa",
+        "tekst": [
+          "Ludzie mieli trafić do wsi, ale władze boją się wpuścić ich między mieszkańców. Wysadzają ich na wyspę.{2}{8}{12} Komisja zapisała, że zdecydował o tym sam komendant Cepkow. On powoływał się na władze rejonu.{2}{8} Według raportów ludzi liczono na sztuki, bez listy nazwisk, a większość mąki została za wodą, we wsi Nazino.{1}{2}",
+          "Na wątpliwości eskorty komendant miał odpowiedzieć: „Wypuszczaj… Niech się pasą”. Zapisał to Wasilij Wieliczko, który przyjechał prawie trzy miesiące później.{2}{8}{12}"
+        ]
+      },
+      {
+        "kiedy": "19–22 maja",
+        "tytul": "Śnieg i mąka",
+        "plansza": "wyspa",
+        "tekst": [
+          "Przychodzi mróz i śnieg. Ludzie w wiosennych ubraniach śpią przy ogniskach, niektórzy płoną we śnie.{2}{8}{12}{13} Zamiast chleba dostają surową mąkę. Mieszają ją z wodą z rzeki albo jedzą suchą i się duszą.{2}{4}{8}{12}",
+          "Dwudziestego maja Kołubajew widzi na wyspie około stu ciał. „Wyspa była czymś STRASZNYM, UPIORNYM”, napisze w raporcie wielkimi literami.{1}"
+        ]
+      },
+      {
+        "kiedy": "od 20 maja",
+        "tytul": "Głód",
+        "plansza": "wyspa",
+        "tekst": [
+          "Silniejsi zabierają słabszym mąkę i ubrania. Strażnicy kupują za chleb i tytoń złote zęby. Biją i strzelają.{2}{8}{13}",
+          "Zaczyna się kanibalizm.{1}{3}{4}{8}{10} Raport mówi, że 23 maja strażnik zastał trzech ludzi przy zwłokach; jeden wyjmował wnętrzności.{1} Medycy z wyspy opisują 12 ciał z wyciętymi miękkimi częściami, czasem bez płuc i wątroby.{1}{8} Są też ataki na żywych.{4}{8}{10} Mieszkanka okolicy wspominała kobietę, której na wyspie odcięto łydki.{4}{10}{14}{16}"
+        ]
+      },
+      {
+        "kiedy": "26 maja – połowa czerwca",
+        "tytul": "W górę małej rzeki",
+        "plansza": "wyspa",
+        "tekst": [
+          "Przypływa drugi transport, ponad tysiąc osób.{1}{8}{14} Zdrowszych wywozi się łodziami do osad w górze rzeki Nazinskiej.{1}{8}{13} Raport z 12 czerwca mówi o 157 chorych, którzy zostali na wyspie.{1}{18}",
+          "Na nowych miejscach jest niewiele lepiej.{2}{8}{13} Wieliczko zapisał, że do jednego z nich dopłynęła łódź z 78 osobami. Żyło dwanaście.{1}{2}{13} Baraki zaczęto stawiać dopiero w drugiej połowie lipca.{2}"
+        ],
+        "obraz": {
+          "plik": "tajga.jpg",
+          "alt": "Gęsty las z powalonymi pniami",
+          "podpis": "Tajga w Kraju Narymskim. Ręcznie kolorowane zdjęcie z albumu z 1936 r., miejsce nieznane.{6}"
+        }
+      },
+      {
+        "kiedy": "3–22 sierpnia",
+        "tytul": "„Milczeć byłoby gorzej”",
+        "plansza": "rzeka",
+        "tekst": [
+          "Wasilij Wieliczko, dwudziestokilkuletni instruktor partyjny, objeżdża osady i wypytuje ludzi. Potem pisze list do Stalina, Eichego i swojego przełożonego.{1}{8}{12}",
+          "Zapisuje, że trawa na wyspie ma już wysokość człowieka, a miejscowi, którzy przyszli po jagody, znaleźli w niej ciała i szałasy ze szkieletami.{1}{2}{13}"
+        ]
+      },
+      {
+        "kiedy": "wrzesień 1933 – marzec 1934",
+        "tytul": "Komisja",
+        "plansza": "kraj",
+        "tekst": [
+          "Komisja z Nowosybirska potwierdza główne fakty z listu.{2}{4}{8}{13} Według jej papierów wypuszczono 174 osoby zesłane niesłusznie.{2}{8} Cepkow i kilku innych urzędników traci legitymacje partyjne i idzie pod sąd.{1}{3}{8} Szefowie syberyjskich obozów dostają tylko nagany.{1}{2}{8}",
+          "Uchwała Biura Politycznego z 10 marca 1934 roku kończy sprawę: szefowi Gułagu zwraca się uwagę, a przyszłe zsyłki trzeba lepiej sprawdzać.{1} Dokumenty trafiają do tajnych archiwów na ponad pół wieku.{1}{4}{8}"
+        ]
+      }
+    ]
+  },
+  "liczby": {
+    "tytul": "Ilu zginęło",
+    "wstep": [
+      "Nikt nie prowadził listy zmarłych, więc dokładnej liczby nie ma.{2}{3}{8} Najszerszy rachunek zostawił Wieliczko. Z około 6700 osób wysłanych na wyspę i do osad nad rzeką Nazinską 20 sierpnia było na miejscu 2200.{2}{4}{8}"
+    ],
+    "wykres": {
+      "jednostka": 100,
+      "podpis": "Jeden znak to około 100 osób",
+      "czesci": [
+        {
+          "ile": 2200,
+          "nazwa": "było na miejscu 20 sierpnia",
+          "wyrozniona": true
+        },
+        {
+          "ile": 4500,
+          "nazwa": "zmarło, zginęło albo uciekło"
+        }
+      ]
+    },
+    "poWykresie": [
+      "Ucieczka zwykle też kończyła się śmiercią.{1}{8}{10} Następca Cepkowa napisał we wrześniu, że „ogromna liczba” zapisanych jako zbiegowie w rzeczywistości nie żyje, a uciec „udało się najwyżej nielicznym”.{1}"
+    ],
+    "tabela": {
+      "tytul": "Co podają źródła",
+      "naglowki": [
+        "Kto liczył",
+        "Czego dotyczy",
+        "Zmarli"
+      ],
+      "wiersze": [
+        [
+          "Własow, rejonowy komitet partii",
+          "do 25 maja, razem z drogą{1}",
+          "337"
+        ],
+        [
+          "Urzędnicy z Narymia",
+          "do połowy czerwca: 1099 na wyspie i 374 w osadach{1}",
+          "1473"
+        ],
+        [
+          "Medycy i brygadziści",
+          "18 maja – 18 czerwca; zwierzchnicy uznali to za przesadę{1}",
+          "1970"
+        ],
+        [
+          "Komisja, październik",
+          "wyspa: 31 mogił po 50–70 ciał{2}{8}{10}{13}",
+          "1550–2170"
+        ],
+        [
+          "Komisja, październik",
+          "cała komendantura, 10 289 zesłańców{2}",
+          "3196 i 3691 „zbiegłych”"
+        ]
+      ],
+      "uwaga": "Liczby 1550–2170 komisja nie podała wprost. To wynik mnożenia: 31 mogił razy 50–70 ciał."
+    }
+  },
+  "ludzie": {
+    "tytul": "Ludzie",
+    "wstep": "Nazwiska zesłańców pochodzą z list, na których Wieliczko i komisja spisali w 1933 r. ludzi zesłanych bez powodu. Wieliczko zaznaczył, że spisywał słowa samych ludzi i trzeba je sprawdzić.{2}",
+    "osoby": [
+      {
+        "imie": "Władimir Nowożyłow",
+        "kto": "kierowca z Moskwy, trzy razy nagradzany",
+        "tekst": "Szedł z żoną do kina. Ona się ubierała, on wyszedł po papierosy i został zabrany z ulicy.{2}{3}{12}{13}"
+      },
+      {
+        "imie": "Rachamietzianowa",
+        "kto": "12 lat, nie mówiła po rosyjsku",
+        "tekst": "Jechała z matką przez Moskwę. Matka poszła na dworcu po chleb, a milicja zabrała dziewczynkę i wysłała ją samą na Syberię.{2}{3}{8}"
+      },
+      {
+        "imie": "Galina Gorbunowa",
+        "kto": "żona oficera z krążownika „Aurora”",
+        "tekst": "Zatrzymana w ciąży podczas przesiadki w Moskwie. Urodziła w osadzie nad rzeką Nazinską.{2}"
+      },
+      {
+        "imie": "Fiedosij Artiuch",
+        "kto": "kołchoźnik z Ukrainy, rocznik 1912",
+        "tekst": "Pojechał z trzema sąsiadami do Moskwy po chleb. Wszyscy trzej zmarli na wyspie: Michaił Konski, Iwan Wołocki i Iwan Tichenko.{2}"
+      },
+      {
+        "imie": "Wasilij Wieliczko",
+        "kto": "instruktor partyjny, 1908–1987",
+        "tekst": "Przekonany komunista, który o nadużyciach napisał wprost do Stalina.{1}{8}{12} Stracił stanowisko w komitecie partii. W czasie wojny był korespondentem „Prawdy”.{4}{8}{9}"
+      },
+      {
+        "imie": "Komendant D. A. Cepkow",
+        "kto": "kierował komendanturą, do której należała wyspa",
+        "tekst": "Według raportów rzucał drewnem w tłum czekający na mąkę i pluł na ludzi. Komisji tłumaczył, że wiadomość o transporcie go zaskoczyła. Wyrzucony z partii i oddany pod sąd.{1}{2}{8}"
+      }
+    ],
+    "obraz": {
+      "plik": "berman.jpg",
+      "alt": "Dwaj mężczyźni w mundurach pochyleni nad papierami przy biurku, z boku wklejony portret trzeciego",
+      "podpis": "Matwiej Berman (przy biurku, po prawej), szef Gułagu w latach 1932–1937. Za Nazino zwrócono mu tylko uwagę. Rozstrzelany w 1939 r.{1}{2}{15} Zdjęcie z lipca 1932 r. dotyczy budowy Kanału Białomorskiego.{7}"
+    }
+  },
+  "dokument": {
+    "tytul": "List do Stalina",
+    "opis": "Wasilij Wieliczko, sierpień 1933, z dopiskiem „ściśle tajne”. Fragmenty w tłumaczeniu z rosyjskiego.{2}",
+    "fragmenty": [
+      "Ludzie zaczęli umierać. Płonęli żywcem przy ogniskach we śnie, umierali z wycieńczenia i zimna, od oparzeń i wilgoci, która ich otaczała.",
+      "Dopiero czwartego lub piątego dnia na wyspę dotarła mąka żytnia, którą zaczęto rozdawać zesłańcom po kilkaset gramów.",
+      "Człowiek przestał być człowiekiem. Wszędzie przyjęło się przezwisko i sposób zwracania się: SZAKAL.",
+      "Zdaję sobie trzeźwo sprawę, że napisać taki list to wziąć na siebie wielką odpowiedzialność. Dopuszczam, że niektóre sprawy przedstawiłem niedokładnie, że mogą się nie potwierdzić albo potwierdzić nie w całości, że o wielu rzeczach po prostu nie wiem (…). Ale rozumuję tak: milczeć byłoby jeszcze gorzej."
+    ],
+    "obraz": {
+      "plik": "kolaz.jpg",
+      "alt": "Kolaż: czerwony pociąg towarowy, mapa ZSRR z liniami biegnącymi do Syberii, barka z ludźmi i zesłańcy z wozami pod lasem",
+      "podpis": "Ta sama zsyłka w wersji oficjalnej. Karta „Przesiedlenie się zaczęło” z albumu „Radziecki Narym”, który w 1936 r. zrobiła dla Moskwy syberyjska tajna policja. Zesłańcy mają tu wozy, kufry i maszyny.{6}"
+    }
+  },
+  "ocena": {
+    "tytul": "Co wiemy na pewno, a co jest sporne",
+    "pewne": [
+      "Między 18 a 27 maja wysadzono na wyspie około 6100 osób. Raporty z epoki różnią się o niecałe dwieście.{1}{2}{8}{11}",
+      "Nie było dachu, narzędzi ani chleba na pierwsze dni.{2}{8}{12}",
+      "Na wyspie umarło ponad tysiąc osób, prawdopodobnie od półtora do dwóch tysięcy.{1}{2}{11}{13}",
+      "Doszło do kanibalizmu. Piszą o nim medycy, konwojent, komendant i komisja, a wspominają go mieszkańcy okolicy.{1}{2}{4}{8}"
+    ],
+    "sporne": [
+      {
+        "pytanie": "Czy na samej wyspie zginęło cztery albo pięć tysięcy ludzi?",
+        "odpowiedz": "Tak często się pisze, ale dokumenty tego nie pokazują. Około czterech tysięcy to zmarli i zaginieni do sierpnia, razem z osadami w tajdze i uciekinierami.{2}{3}{4}"
+      },
+      {
+        "pytanie": "Kiedy wydano pierwszą mąkę?",
+        "odpowiedz": "Kołubajew, który był na miejscu, pisze o 19 i 20 maja i dodaje, że mniej więcej połowa ludzi nic nie dostała.{1} Według Wieliczki mąka dotarła dopiero czwartego lub piątego dnia.{2}{12}{13}"
+      },
+      {
+        "pytanie": "Czy przyczyną kanibalizmu był głód?",
+        "odpowiedz": "Urzędnicy i medycy twierdzili, że nie, bo zatrzymani nie wyglądali na wycieńczonych. Mieli jednak powód, by tak pisać: głód obciążał ich samych. Jeden z raportów doszukiwał się nawet „celów politycznych”.{1}"
+      },
+      {
+        "pytanie": "Ilu ludzi skazano?",
+        "odpowiedz": "Zestawienie tajnej policji mówi o 84 oskarżonych i 34 wyrokach śmierci: 11 za kanibalizm, 23 za rabunek i bicie.{1}{10}{14} Nie wyjaśnia, ilu z nich było zesłańcami, a ilu strażnikami, ani czy wyroki wykonano.{1}"
+      },
+      {
+        "pytanie": "Czy liczby komisji się zgadzają?",
+        "odpowiedz": "Nie. Po odjęciu obecnych i wywiezionych zostaje 6324 brakujących osób, a zmarłych i „zbiegłych” wymieniono razem 6887. Komisja sama napisała, że ewidencji właściwie nie było.{2}"
+      },
+      {
+        "pytanie": "Czy można ufać wspomnieniom mieszkańców?",
+        "odpowiedz": "Zebrało je stowarzyszenie Memoriał w latach osiemdziesiątych, po ponad pół wieku. Mylą się w datach i liczbach, a część powtarza cudze opowieści. W głównych sprawach zgadzają się z dokumentami z 1933 r.{1}{4}"
+      }
+    ]
+  },
+  "dzis": {
+    "tytul": "Dziś",
+    "tekst": [
+      "Historycy z Nowosybirska opublikowali list Wieliczki na początku lat dziewięćdziesiątych.{1}{2} W 1993 roku na wyspie stanął krzyż.{4}{11}{12} Co roku w czerwcu mieszkańcy składają pod nim wieniec, albo kwiaty, o ile Ob nie zaleje wyspy.{4}{14}{16}"
+    ]
+  },
+  "mapa": {
+    "adres": "../mapa-historyczna/index.html?rok=1933&widok=60.107,78.944,5&obiekt=teczka-nazino-1933",
+    "tekst": "Pokaż na mapie"
+  },
+  "zrodla": {
+    "wstep": "Prawie wszystko, co wiemy, pochodzi z raportów, które władze radzieckie pisały same o sobie. Źródła 1 i 2 publikują je z archiwów w Nowosybirsku i Moskwie, a Werth zna też dokumenty z archiwum służby bezpieczeństwa (FSB). Osobnym świadectwem są relacje mieszkańców. Cytaty przełożono z rosyjskiego na potrzeby tej teczki. Źródła 8–18 dodano, by każdy fakt miał potwierdzenie w co najmniej trzech opracowaniach. Trzeba jednak pamiętać, że w wielu szczegółach wszystkie sięgają do tych samych papierów z 1933 roku.",
+    "lista": [
+      {
+        "opis": "„1933 g. Nazinskaja tragiedija”, zbiór dokumentów, oprac. S. A. Krasilnikow, red. B. P. Trenin, Tomsk 2002. Stąd: raport Kołubajewa (nr 15), raporty medyków (nr 17 i 19), zestawienie kar (nr 35), uchwała Biura Politycznego (nr 37).",
+        "link": "https://web.archive.org/web/2024/https://nkvd.tomsk.ru/content/editor/Museum%20NKVD/Izdania_Muzeuma/1933-Nazinskaya_tragediya_compressed.pdf",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "W. I. Szyszkin, „Ostrow smierti”, „Sibirskije ogni” 1993, nr 5–6. Pełny tekst listu Wieliczki, raportu komisji z 31 października 1933 r. i uchwały z 1 listopada.",
+        "link": "https://zaimka.ru/shishkin-nazino/",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "N. Werth, „Cannibal Island: Death in a Siberian Gulag”, Princeton 2007 (oryginał francuski: Paryż 2006). Tu na podstawie obszernej recenzji J. Hardy’ego w H-Net i recenzji w serwisie La Cliothèque, nie samej książki.",
+        "link": "https://www.h-net.org/reviews/showrev.php?id=13833",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Relacje mieszkańców zebrane przez Memoriał (Natalja Tanasakowa, Marija Achtina i inni), w aneksie do źródła 1, oraz A. Filimonov i R. Coalson, „Cannibal Island”, Radio Wolna Europa, 5 lipca 2018.",
+        "link": "https://www.rferl.org/a/cannibal-island-in-1933-nearly-5-000-died-in-one-of-stalin-s-most-horrific-labor-camps/29341167.html",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Mapa topograficzna NP 43,44-15 „Nazino, U.S.S.R.”, 1:250 000, Defense Mapping Agency, Waszyngton, stan na 1983 r. Domena publiczna.",
+        "link": "https://commons.wikimedia.org/wiki/File:NP_43_44-15_Nazino,_U.S.S.R_-_PCL_Map_Collection_-_txu-oclc-224096193-np43,44-15.jpg",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Album „Sowietskij Narym. Oswojenije Zapadno-Sibirskogo siewiera trudposielencami, 1930–1936”. Oryginał: Instytut Historii Syberyjskiego Oddziału Rosyjskiej Akademii Nauk; skan: World Digital Library, Biblioteka Kongresu. Bez znanych ograniczeń praw.",
+        "link": "https://www.loc.gov/item/2018685497/",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "Zdjęcie S. Firina i M. Bermana, lipiec 1932, autor nieznany. Wikimedia Commons, domena publiczna.",
+        "link": "https://commons.wikimedia.org/wiki/File:19320700-firin-berman-belomorkanal.jpg",
+        "jezyk": ""
+      },
+      {
+        "opis": "„Ostrow ludojedow”, magazyn „Chołod”, 5 października 2025. Korzysta z listu Wieliczki i dokumentów komisji.",
+        "link": "https://holod.media/2025/10/05/ostrov-lyudoedov/",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "„Prawda ob ostrowie Smierti. Oczerk o Wasilii Wieliczko”, czasopismo „Relga”.",
+        "link": "https://relga.ru/Environ/WebObjects/tgu-www.woa/wa/Main?level1=main&level2=articles&textid=5595",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "B. Jegorow, „The harrowing true story of the USSR’s »Cannibal Island«”, Russia Beyond, 2021. Portal finansowany przez państwo rosyjskie.",
+        "link": "https://www.rbth.com/history/333994-harrowing-true-story-of-cannibals",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Miesto massowoj gibieli spiecposielencew na ostrowie Nazinskij”, mapa pamięci „Nekropol terroru i Gułagu”.",
+        "link": "https://mapofmemory.org/70-12",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "I. Wieniawkin, „Ostrow ludojedow”, „Snob”, 2010.",
+        "link": "https://snob.ru/selected/entry/21514/",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "„Nazinskaja tragiedija”, Ruposters, 2017.",
+        "link": "https://ruposters.ru/news/13-07-2017/nazinskaya-tragediya",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "„Nazino: Stalin’s Cannibal Island of Despair”, Historic Mysteries.",
+        "link": "https://www.historicmysteries.com/history/nazino-island/28513/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Matvei Davydovich Berman”, biogram w katalogu Cyber-Lenin.",
+        "link": "https://cyber-lenin.com/en/commulingo/people/matvei-berman",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "K. Fraga, „Inside Stalin’s »Cannibal Island«”, All That’s Interesting, 2024.",
+        "link": "https://allthatsinteresting.com/cannibal-island",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Artykuł o wyspie Nazino, Zerkalo.io.",
+        "link": "https://news.zerkalo.io/cellar/81510.html",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "„The Island of Cannibals: The hidden crime of Stalin's regime”, Proto Thema.",
+        "link": "https://en.protothema.gr/?p=478470",
+        "jezyk": "ang."
+      }
+    ]
+  }
+}

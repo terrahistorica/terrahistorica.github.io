@@ -24,21 +24,10 @@
    "tytul": "marsz. lotn. Hugh Dowding",
    "szukaj": "Hugh Dowding",
    "kroki": [
-    "w5-1-1"
+    "w5-1-9"
    ],
-   "id": "m1"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "michal",
-   "tytul": "król Michał I",
-   "szukaj": "Michael I of Romania 1944",
-   "kroki": [
-    "w5-1-1a",
-    "w5-1-3a",
-    "w5-1-3b"
-   ],
-   "id": "m2"
+   "id": "m1",
+   "gotowe": "studio/kroniki/media/portret-dowding.jpg"
   },
   {
    "rodzaj": "portret",
@@ -48,7 +37,8 @@
    "kroki": [
     "w5-1-3"
    ],
-   "id": "m3"
+   "id": "m3",
+   "gotowe": "studio/kroniki/media/portret-goring.jpg"
   },
   {
    "rodzaj": "portret",
@@ -58,7 +48,8 @@
    "kroki": [
     "w5-1-3a"
    ],
-   "id": "m4"
+   "id": "m4",
+   "gotowe": "studio/kroniki/media/portret-kesselring.jpg"
   },
   {
    "rodzaj": "portret",
@@ -68,7 +59,8 @@
    "kroki": [
     "w5-3-2"
    ],
-   "id": "m5"
+   "id": "m5",
+   "gotowe": "studio/kroniki/media/portret-churchill.jpg"
   },
   {
    "rodzaj": "portret",
@@ -78,7 +70,8 @@
    "kroki": [
     "w5-1-6"
    ],
-   "id": "m6"
+   "id": "m6",
+   "gotowe": "studio/kroniki/media/portret-urbanowicz.png"
   },
   {
    "rodzaj": "zdjecie",
@@ -86,7 +79,8 @@
    "tytul": "Piloci Dywizjonu 303",
    "podpis": "Lotnisko Northolt, jesień 1940 r.",
    "po": "w5-1-6",
-   "id": "m7"
+   "id": "m7",
+   "gotowe": "studio/kroniki/media/dywizjon-303-1940.jpg"
   },
   {
    "rodzaj": "portret",
@@ -96,7 +90,8 @@
    "kroki": [
     "w5-2-6"
    ],
-   "id": "m8"
+   "id": "m8",
+   "gotowe": "studio/kroniki/media/portret-hess.jpg"
   },
   {
    "rodzaj": "portret",
@@ -106,8 +101,18 @@
    "kroki": [
     "w5-3-10"
    ],
-   "id": "m9"
+   "id": "m9",
+   "gotowe": "studio/kroniki/media/portret-attlee.jpg"
   }
+ ],
+ "slownik": [
+  "Luftwaffe | niemieckie lotnictwo wojskowe",
+  "RAF, RAF-u | brytyjskie lotnictwo wojskowe",
+  "dywizjon, dywizjonu, dywizjonów, dywizjonami | oddział lotnictwa, zwykle kilkanaście samolotów",
+  "konwój, konwoje | statki, które płyną razem pod osłoną okrętów",
+  "Luftflotte, floty, floty lotnicze | niemiecka flota powietrzna, czyli duża część lotnictwa",
+  "bomby zapalające | bomby, które wywołują pożary",
+  "U-Boot | niemiecki okręt podwodny"
  ],
  "wlasne": [
   {
@@ -127,7 +132,7 @@
     ],
     [
      50.75,
-     -3.0
+     -3
     ]
    ],
    "kolor": "#ffab40",
@@ -276,7 +281,7 @@
     ],
     [
      50.3,
-     -2.0
+     -2
     ],
     [
      50.57,
@@ -458,7 +463,7 @@
      1.5
     ],
     [
-     55.0,
+     55,
      -1.4
     ]
    ],
@@ -488,7 +493,7 @@
     ],
     [
      55.2,
-     5.0
+     5
     ],
     [
      54.05,
@@ -610,12 +615,12 @@
      -0.5
     ],
     [
-     53.0,
+     53,
      4.5
     ],
     [
      52.9,
-     9.0
+     9
     ],
     [
      52.52,
@@ -871,7 +876,7 @@
    "nazwa": "Majowe naloty na Liverpool",
    "data": "1–7 maja 1941 r.",
    "lat": 53.43,
-   "lng": -3.0,
+   "lng": -3,
    "symbol": "nalot",
    "kolor": "#367ef2",
    "panstwa": [
@@ -976,7 +981,7 @@
    "typ": "kamera",
    "srodek": [
     52.3,
-    0.0
+    0
    ],
    "zoom": 5.4,
    "lot": 0,
@@ -1145,14 +1150,17 @@
     52.5,
     -1.2
    ],
-   "zoom": 6.0,
+   "zoom": 6,
    "lot": 2.2
   },
   {
    "typ": "obiekt",
    "id": "w5-3-1",
    "tekst": "W trzy dni prawie 1,5 miliona osób, głównie dzieci, wyjeżdża z miast na wieś.",
-   "kalendarz": "1 września 1939"
+   "kalendarz": "1 września 1939",
+   "zeton": "walizka",
+   "efekt": "pociag",
+   "odglosy": "tlum"
   },
   {
    "typ": "obiekt",
@@ -1183,7 +1191,7 @@
    "id": "w5-1-2",
    "tekst": "Hitler każe przygotować lądowanie w Anglii. Najpierw lotnictwo musi pokonać RAF.",
    "kamera": true,
-   "zoom": 5.0,
+   "zoom": 5,
    "kalendarz": "16 lipca 1940",
    "wazna": true
   },
@@ -1202,12 +1210,40 @@
    "muzyka": "bitwa"
   },
   {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Kto dowodzi w powietrzu",
+   "podtytul": "lato 1940 r.",
+   "kolumny": [
+    {
+     "nazwa": "Wielka Brytania",
+     "flaga": "gb",
+     "wiersze": [
+      "Dowództwo Myśliwskie | Hugh Dowding",
+      "11. Grupa, południowy wschód | Keith Park"
+     ]
+    },
+    {
+     "nazwa": "Niemcy",
+     "flaga": "de_nazi",
+     "wiersze": [
+      "Luftwaffe | Hermann Göring",
+      "Luftflotte 2, Belgia | Albert Kesselring",
+      "Luftflotte 3, Francja | Hugo Sperrle",
+      "Luftflotte 5, Norwegia i Dania | Hans-Jürgen Stumpff"
+     ]
+    }
+   ],
+   "zrodlo": "opisy wydarzeń tego rozdziału (źródła przy każdym wydarzeniu)",
+   "kalendarz": false
+  },
+  {
    "typ": "kamera",
    "srodek": [
     51.3,
     0.3
    ],
-   "zoom": 7.0,
+   "zoom": 7,
    "lot": 2.2
   },
   {
@@ -1215,13 +1251,16 @@
    "id": "w5-1-1",
    "tekst": "Walki zaczynają się nad kanałem La Manche, gdzie Niemcy atakują statki i porty.",
    "kalendarz": "10 lipca 1940",
-   "wazna": true
+   "wazna": true,
+   "efekt": "samoloty"
   },
   {
    "typ": "obiekt",
    "id": "w5-1-1a",
    "tekst": "Niemcy atakują konwoje, żeby wyciągnąć brytyjskie myśliwce do walki.",
-   "kalendarz": "10 lipca 1940"
+   "kalendarz": "10 lipca 1940",
+   "zeton": "samolot",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -1258,13 +1297,31 @@
    "id": "w5-1-3",
    "tekst": "Luftwaffe zaczyna wielką ofensywę przeciw lotniskom RAF.",
    "kalendarz": "13 sierpnia 1940",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     50.4,
+     2.6
+    ],
+    "ile": 5
+   },
+   "efekt": "syrena",
+   "portret": "studio/kroniki/media/portret-goring.jpg",
+   "portretPodpis": "Hermann Göring",
+   "portretZrodlo": "Robert Röhr · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Hermann_G%C3%B6ring_-_R%C3%B6hr.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w5-1-3a",
    "tekst": "Dwie niemieckie floty lecą nad Anglię z Belgii i Francji.",
-   "kalendarz": "13 sierpnia 1940"
+   "kalendarz": "13 sierpnia 1940",
+   "zeton": "samolot",
+   "portret": "studio/kroniki/media/portret-kesselring.jpg",
+   "portretPodpis": "feldm. Albert Kesselring",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R93434,_Albert_Kesselring.jpg"
   },
   {
    "typ": "obiekt",
@@ -1296,7 +1353,12 @@
    "id": "w5-1-3b",
    "tekst": "Trzecia leci z Norwegii i Danii. Bez osłony myśliwców ponosi takie straty, że więcej w dzień nie wróci.",
    "kamera": false,
-   "kalendarz": "15 sierpnia 1940"
+   "kalendarz": "15 sierpnia 1940",
+   "zeton": "samolot",
+   "licznik": {
+    "do": 75,
+    "opis": "samolotów tracą Niemcy tego dnia"
+   }
   },
   {
    "typ": "obiekt",
@@ -1320,7 +1382,9 @@
    "id": "w5-1-4",
    "tekst": "W jeden dzień obie strony tracą najwięcej samolotów w całej bitwie.",
    "kamera": false,
-   "kalendarz": "18 sierpnia 1940"
+   "kalendarz": "18 sierpnia 1940",
+   "efekt": "samoloty",
+   "odglosy": "silniki"
   },
   {
    "typ": "obiekt",
@@ -1354,7 +1418,11 @@
    "id": "w5-3-2",
    "tekst": "Churchill dziękuje „nielicznym” lotnikom, którzy bronią całego kraju.",
    "kalendarz": "20 sierpnia 1940",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-churchill.jpg",
+   "portretPodpis": "premier Winston Churchill",
+   "portretZrodlo": "brytyjskie Ministerstwo Informacji · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Winston_Churchill_C3519635.jpg"
   },
   {
    "typ": "plansza",
@@ -1369,7 +1437,16 @@
    "typ": "obiekt",
    "id": "w5-3-3",
    "tekst": "Niemieccy piloci gubią cel i zrzucają bomby na centrum Londynu.",
-   "kalendarz": "24 sierpnia 1940"
+   "kalendarz": "24 sierpnia 1940",
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     51.2,
+     2.9
+    ],
+    "ile": 2
+   },
+   "efekt": "syrena"
   },
   {
    "typ": "obiekt",
@@ -1377,30 +1454,58 @@
    "tekst": "Brytyjczycy odpowiadają nalotem na Berlin. Hitler, wściekły, każe bombardować Londyn.",
    "kamera": true,
    "zoom": 5.6,
-   "kalendarz": "25 sierpnia 1940"
+   "kalendarz": "25 sierpnia 1940",
+   "zeton": "samolot",
+   "efekt": "samoloty"
   },
   {
    "typ": "obiekt",
    "id": "w5-1-6",
    "tekst": "Polacy z Dywizjonu 303 wchodzą do walki. Będą jednym z najskuteczniejszych dywizjonów tej bitwy.",
    "kamera": true,
-   "zoom": 7.0,
+   "zoom": 7,
    "kalendarz": "31 sierpnia 1940",
-   "wazna": true
+   "wazna": true,
+   "efekt": "samoloty",
+   "portret": "studio/kroniki/media/portret-urbanowicz.png",
+   "portretPodpis": "Witold Urbanowicz",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Witold_Urbanowicz.png"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/dywizjon-303-1940.jpg",
+   "tytul": "Piloci Dywizjonu 303",
+   "podpis": "Przy myśliwcu Hawker Hurricane, październik 1940 r.",
+   "zrodlo": "Stanley Devon, fotograf RAF · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Pilots_of_No._303_(Polish)_Squadron_RAF_with_one_of_their_Hawker_Hurricanes,_October_1940._CH1535.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w5-1-7",
    "tekst": "Niemcy rzucają na Londyn wielkie siły, a RAF wciąż ma myśliwce. Straty zmuszają ich do zmiany planów.",
    "kalendarz": "15 września 1940",
-   "wazna": true
+   "wazna": true,
+   "nalot": {
+    "z": [
+     50.7,
+     2
+    ],
+    "ile": 5
+   },
+   "efekt": "karabin",
+   "licznik": {
+    "do": 60,
+    "przed": "ok.",
+    "opis": "samolotów traci Luftwaffe tego dnia"
+   }
   },
   {
    "typ": "obiekt",
    "id": "w5-1-8",
    "tekst": "Hitler odkłada lądowanie w Anglii. Nigdy już do niego nie wróci.",
    "kamera": true,
-   "zoom": 5.0,
+   "zoom": 5,
    "kalendarz": "17 września 1940",
    "wazna": true
   },
@@ -1410,7 +1515,15 @@
    "tekst": "Dzienne naloty słabną. Anglia zostaje niezdobyta i stanie się bazą aliantów.",
    "kamera": true,
    "zoom": 6.4,
-   "kalendarz": "31 października 1940"
+   "kalendarz": "31 października 1940",
+   "licznik": {
+    "do": 449,
+    "opis": "lotników myśliwskich RAF poległo w bitwie"
+   },
+   "portret": "studio/kroniki/media/portret-dowding.jpg",
+   "portretPodpis": "marsz. lotn. Hugh Dowding",
+   "portretZrodlo": "brytyjskie Ministerstwo Informacji · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Hugh_Dowding.jpg"
   },
   {
    "typ": "plansza",
@@ -1420,7 +1533,7 @@
    "punkty": [
     "Niemcy | Ponad 1700 samolotów",
     "Wielka Brytania | Ponad 900 myśliwców",
-    "Załogi myśliwców RAF | Zginęło około 500 lotników",
+    "Załogi myśliwców RAF | Zginęło 449 lotników",
     "Polacy | Walczy 145 pilotów, ginie 29"
    ],
    "kalendarz": false
@@ -1445,7 +1558,7 @@
     52.5,
     -1.5
    ],
-   "zoom": 6.0,
+   "zoom": 6,
    "lot": 2.2
   },
   {
@@ -1455,7 +1568,21 @@
    "kamera": true,
    "zoom": 6.8,
    "kalendarz": "7 września 1940",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     51.1,
+     2
+    ],
+    "ile": 5
+   },
+   "efekt": "syrena",
+   "licznik": {
+    "do": 430,
+    "przed": "co najmniej",
+    "opis": "ofiar pierwszej nocy"
+   }
   },
   {
    "typ": "zdjecie",
@@ -1479,22 +1606,49 @@
    "tekst": "U-Boot zatapia statek z dziećmi płynącymi do Kanady. Ginie 77 z 90 dzieci.",
    "kamera": true,
    "zoom": 4.6,
-   "kalendarz": "17 września 1940"
+   "kalendarz": "17 września 1940",
+   "efekt": "wybuch",
+   "odglosy": "morze"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Londoners_sleeping_in_the_passageway_of_a_London_Underground_station%2C_probably_Aldwych%2C_in_November_1940._D1678.jpg?width=1280",
+   "tytul": "Noc w metrze",
+   "podpis": "Londyńczycy śpią na stacji metra, listopad 1940 r.",
+   "zrodlo": "brytyjskie Ministerstwo Informacji · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Londoners_sleeping_in_the_passageway_of_a_London_Underground_station%2C_probably_Aldwych%2C_in_November_1940._D1678.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w5-2-2",
    "tekst": "Bomby niszczą centrum miasta i średniowieczną katedrę. Ginie ponad 550 osób.",
    "kamera": true,
-   "zoom": 7.0,
+   "zoom": 7,
    "kalendarz": "14 listopada 1940",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     50.6,
+     -1
+    ],
+    "ile": 5
+   },
+   "efekt": "syrena"
   },
   {
    "typ": "obiekt",
    "id": "w5-3-5",
    "tekst": "Tuż przed Bożym Narodzeniem płoną porty i fabryki północnej Anglii.",
-   "kalendarz": "20 grudnia 1940"
+   "kalendarz": "20 grudnia 1940",
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     51.6,
+     -3
+    ],
+    "ile": 4
+   }
   },
   {
    "typ": "obiekt",
@@ -1508,7 +1662,16 @@
    "typ": "obiekt",
    "id": "w5-2-3",
    "tekst": "Bomby zapalające wywołują setki pożarów. Katedra św. Pawła stoi pośród ognia.",
-   "kalendarz": "29 grudnia 1940"
+   "kalendarz": "29 grudnia 1940",
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     50.8,
+     1.4
+    ],
+    "ile": 4
+   },
+   "efekt": "syrena"
   },
   {
    "typ": "zdjecie",
@@ -1524,15 +1687,41 @@
    "tekst": "W szkockim mieście stoczni bez uszkodzeń zostaje zaledwie kilka domów.",
    "kamera": true,
    "zoom": 6.8,
-   "kalendarz": "13 marca 1941"
+   "kalendarz": "13 marca 1941",
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     54.8,
+     -2.4
+    ],
+    "ile": 4
+   },
+   "licznik": {
+    "do": 528,
+    "opis": "zabitych w samym Clydebank"
+   }
   },
   {
    "typ": "obiekt",
    "id": "w5-3-6",
    "tekst": "Siedem ciężkich nalotów zamienia centrum portu w gruzy.",
    "kamera": true,
-   "zoom": 7.0,
-   "kalendarz": "20 marca 1941"
+   "zoom": 7,
+   "kalendarz": "20 marca 1941",
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     49.1,
+     -3
+    ],
+    "ile": 4
+   },
+   "efekt": "wybuch",
+   "licznik": {
+    "do": 900,
+    "przed": "ponad",
+    "opis": "zabitych w Plymouth w marcu i kwietniu"
+   }
   },
   {
    "typ": "obiekt",
@@ -1540,41 +1729,73 @@
    "tekst": "W jedną noc w Belfaście ginie około 900 osób. Pomagają strażacy z neutralnej Irlandii.",
    "kamera": true,
    "zoom": 6.8,
-   "kalendarz": "15 kwietnia 1941"
+   "kalendarz": "15 kwietnia 1941",
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     52.9,
+     -5.6
+    ],
+    "ile": 4
+   },
+   "efekt": "syrena",
+   "licznik": {
+    "do": 100000,
+    "przed": "ok.",
+    "opis": "ludzi traci dach nad głową"
+   }
   },
   {
    "typ": "obiekt",
    "id": "w5-3-7",
    "tekst": "Przez siedem nocy Niemcy próbują zniszczyć port, przez który idzie pomoc z Ameryki.",
    "kamera": true,
-   "zoom": 7.0,
-   "kalendarz": "1 maja 1941"
+   "zoom": 7,
+   "kalendarz": "1 maja 1941",
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     52,
+     -3.3
+    ],
+    "ile": 4
+   },
+   "licznik": {
+    "do": 870,
+    "przed": "ok.",
+    "opis": "ton bomb burzących"
+   }
   },
   {
    "typ": "obiekt",
    "id": "w5-2-6",
    "tekst": "Zastępca Hitlera leci sam do Szkocji i skacze ze spadochronem. Chce pokoju, trafia do więzienia.",
    "kamera": true,
-   "zoom": 6.0,
+   "zoom": 6,
    "kalendarz": "10 maja 1941",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-hess.jpg",
+   "portretPodpis": "Rudolf Hess",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146II-849,_Rudolf_He%C3%9F.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w5-2-7",
    "tekst": "W ostatnim wielkim nalocie płonie sala Izby Gmin. Ginie ponad 1400 osób.",
    "kamera": true,
-   "zoom": 7.0,
+   "zoom": 7,
    "kalendarz": "10 maja 1941",
-   "wazna": true
-  },
-  {
-   "typ": "zdjecie",
-   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Londoners_sleeping_in_the_passageway_of_a_London_Underground_station%2C_probably_Aldwych%2C_in_November_1940._D1678.jpg?width=1280",
-   "tytul": "Noc w metrze",
-   "podpis": "Londyńczycy śpią na stacji metra, listopad 1940 r.",
-   "zrodlo": "brytyjskie Ministerstwo Informacji · Wikimedia Commons, domena publiczna",
-   "link": "https://commons.wikimedia.org/wiki/File:Londoners_sleeping_in_the_passageway_of_a_London_Underground_station%2C_probably_Aldwych%2C_in_November_1940._D1678.jpg"
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     50.7,
+     1.8
+    ],
+    "ile": 5
+   },
+   "efekt": "dzwon"
   },
   {
    "typ": "plansza",
@@ -1631,14 +1852,106 @@
    "id": "w5-3-9",
    "tekst": "W tłumie na schodach do schronu ginie 173 ludzi. Tej nocy na dzielnicę nie spadła żadna bomba.",
    "kalendarz": "3 marca 1943",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
    "id": "w5-3-10",
    "tekst": "Churchill wygrywa wojnę, ale przegrywa wybory. Premierem zostaje Clement Attlee.",
    "kalendarz": "26 lipca 1945",
+   "wazna": true,
+   "muzyka": "epicka",
+   "odglosy": "tlum",
+   "portret": "studio/kroniki/media/portret-attlee.jpg",
+   "portretPodpis": "Clement Attlee",
+   "portretZrodlo": "Yousuf Karsh (prawdopodobnie) · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Person_attlee2.jpg"
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Anglia staje się bazą aliantów",
+   "punkty": [
+    "VI 1941 | Hitler uderza na ZSRR. Naloty na Anglię słabną",
+    "V 1942 | Tysiąc brytyjskich bombowców leci na Kolonię",
+    "6 VI 1944 | Z angielskich portów rusza lądowanie w Normandii",
+    "VI 1944 | Na Londyn spadają pierwsze pociski V-1"
+   ],
+   "tekst": "Hitler po raz pierwszy nie osiągnął celu. Bez wolnej Anglii nie byłoby lądowania w Normandii.",
+   "zrodlo": "opisy wydarzeń w tej i następnych kronikach serii",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
    "wazna": true
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Co musiało zrobić niemieckie lotnictwo przed lądowaniem w Anglii?",
+     "odpowiedzi": [
+      "Zatopić „City of Benares”",
+      "Pokonać RAF",
+      "Zająć Irlandię"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Bez panowania w powietrzu flota nie mogła bezpiecznie przepłynąć kanału La Manche."
+    },
+    {
+     "pytanie": "Co pozwalało Brytyjczykom wcześnie wykryć samoloty wroga?",
+     "odpowiedzi": [
+      "Radar",
+      "Enigma",
+      "Balony"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Radar widział niemieckie samoloty, zanim doleciały do brzegu."
+    },
+    {
+     "pytanie": "W którym dywizjonie walczyli Polacy, którzy weszli do bitwy 31 sierpnia?",
+     "odpowiedzi": [
+      "W 141",
+      "W 19",
+      "W 303"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Dywizjon 303 był jednym z najskuteczniejszych w tej bitwie."
+    },
+    {
+     "pytanie": "Jak nazwano nocne naloty na brytyjskie miasta?",
+     "odpowiedzi": [
+      "Blitz",
+      "Lew Morski",
+      "Dzień Orła"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "„Lew Morski” to plan lądowania w Anglii, a „Dzień Orła” to początek ofensywy przeciw lotniskom."
+    },
+    {
+     "pytanie": "Gdzie nocą chronili się londyńczycy?",
+     "odpowiedzi": [
+      "W Tower",
+      "Na stacjach metra",
+      "Na plażach"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Naloty na Londyn trwały 57 nocy z rzędu."
+    },
+    {
+     "pytanie": "Kto wygrał wybory w lipcu 1945 r.?",
+     "odpowiedzi": [
+      "Winston Churchill",
+      "Neville Chamberlain",
+      "Clement Attlee"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Churchill wygrał wojnę, ale wyborcy wybrali Partię Pracy."
+    }
+   ]
   },
   {
    "typ": "plansza",

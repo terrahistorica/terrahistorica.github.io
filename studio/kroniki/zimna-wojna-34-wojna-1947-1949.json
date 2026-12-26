@@ -1,0 +1,3235 @@
+{
+ "tytul": "Wojna 1947-1949",
+ "opis": "Rozdział 34 kroniki „Zimna wojna”. Punkty i strzałki są zapisane w tej kronice (pole „wlasne”), nie ma ich na zwykłej mapie. Numer wpisu z projektu jest w polu „nr”.",
+ "mapa": "mapa-historyczna",
+ "seria": "zimna-wojna",
+ "rozdzialSerii": 34,
+ "rok": 1947,
+ "tlo": 1947,
+ "muzyka": "bitwa",
+ "czasAuto": true,
+ "rytm": true,
+ "dzwiekSymboli": true,
+ "kalendarz": true,
+ "os": true,
+ "autor": "Terra Historica",
+ "front": "izrael-1948",
+ "zrodla": [
+  "Opisy wydarzeń | Źródła są pod opisem każdego punktu i każdej strzałki."
+ ],
+ "slownik": [
+  "zielona linia, zieloną linię | linia rozejmu z 1949 r., narysowana na mapie zielonym ołówkiem",
+  "konwój, konwoje, konwojów, konwoju | kolumna pojazdów jadąca pod osłoną",
+  "nakba | „katastrofa”, tak Palestyńczycy nazywają utratę domów w 1948 r."
+ ],
+ "wlasne": [
+  {
+   "id": "zw92-1-1",
+   "typ": "znacznik",
+   "nr": "92.1.1",
+   "nazwa": "Walki społeczności żydowskiej i arabskiej",
+   "data": "30 listopada 1947 r. - 14 maja 1948 r.",
+   "lat": 31.95,
+   "lng": 34.95,
+   "symbol": "partyzanci",
+   "kolor": "#69f0ae",
+   "panstwa": [
+    "Społeczność żydowska",
+    "Arabska Palestyny"
+   ],
+   "opis": "Od 30 listopada 1947 r. do 14 maja 1948 r. w Palestynie, którą nadal administrowała Wielka Brytania, trwała wojna domowa między społecznością żydowską a arabską. Wybuchła po uchwale Zgromadzenia Ogólnego ONZ o podziale kraju, którą kierownictwo żydowskie przyjęło, a Wysoki Komitet Arabski odrzucił i na znak protestu ogłosił trzydniowy strajk. Agencji Żydowskiej podlegały Hagana i jej oddziały uderzeniowe Palmach, natomiast Irgun i Lehi prowadziły działania na własną rękę. Po stronie arabskiej walczyły milicje wiejskie, Armia Świętej Wojny Abd al-Kadira al-Husajniego i ochotnicy Arabskiej Armii Wyzwoleńczej Fauziego al-Kawukdżiego. W pierwszych miesiącach Arabowie ostrzeliwali dzielnice i odcinali drogi, a Hagana broniła osiedli, eskortowała konwoje i dokonywała odwetowych wypadów na wsie. Obie strony podkładały też bomby w miejscach publicznych. Pod koniec marca 1948 r. żydowska część Jerozolimy była niemal odcięta, dlatego Hagana przeszła w kwietniu do natarcia. Do połowy maja zajęła Tyberiadę, Hajfę, Safed, Bajsan i Jafę, a przeważająca część ich arabskich mieszkańców uciekła lub została zmuszona do wyjazdu. Według danych ONZ do 3 kwietnia 1948 r. było 6187 zabitych i rannych Żydów i Arabów, mniej więcej po równo, oraz 430 poszkodowanych Brytyjczyków. Izraelczycy nazywają całą wojnę lat 1947-1949 Wojną o niepodległość, a Palestyńczycy mówią o Nakbie, czyli katastrofie.",
+   "opisZrodla": "1) [Developments of the Quarter: Comment and Chronology, „The Middle East Journal”, t. 2, nr 2, 1948, s. 215-221](https://archive.org/details/sim_middle-east-journal_1948-04_2_2); 2) [H. Sacher, Israel: The Establishment of a State, Weidenfeld and Nicolson, Londyn 1952, s. 200-201, 218, 225-246](https://archive.org/details/israeltheestabli006528mbp); 3) [A. Koestler, Promise and Fulfilment: Palestine 1917-1949, Macmillan, Londyn 1949, s. 158-165](https://archive.org/details/promiseandfulfil006754mbp); 4) [Palestine War, Interactive Encyclopedia of the Palestine Question, Institute for Palestine Studies](https://palquest.palestine-studies.org/en/highlight/31109/iv-palestine-war-and-nakba)"
+  },
+  {
+   "id": "zw92-1-1a",
+   "typ": "znacznik",
+   "nr": "92.1.1a",
+   "nazwa": "Rafineria w Hajfie i Balad asz-Szajch",
+   "data": "30 grudnia 1947 r. - 1 stycznia 1948 r.",
+   "lat": 32.7934,
+   "lng": 35.0519,
+   "symbol": "masakra",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Irgun",
+    "Arabscy robotnicy",
+    "Hagana"
+   ],
+   "opis": "30 grudnia 1947 r. członkowie żydowskiej organizacji zbrojnej Irgun rzucili z samochodu bomby w grupę arabskich robotników przed rafinerią w Hajfie, co wywołało dwie masowe zbrodnie odwetowe. Od wybuchów zginęło 6 z około stu oczekujących tam ludzi, a ponad 40 odniosło rany. W zakładzie pracowało wtedy około 1800 Arabów i 400 Żydów. Arabscy robotnicy rzucili się na żydowskich kolegów i zabili 41 osób, a kilkadziesiąt zranili. Hagana nazwała zamach Irgunu nieodpowiedzialnym, ale sama zarządziła odwet na Arabach. W nocy z 31 grudnia 1947 r. na 1 stycznia 1948 r. około 170 ludzi jej oddziałów Palmach wtargnęło do wsi Balad asz-Szajch (dziś Neszer) na wschód od Hajfy. Strzelali do mieszkańców w domach, zabijali także kobiety i dzieci, a kilkadziesiąt budynków zniszczyli. Kronika „The Middle East Journal” podała 17 zabitych i 33 rannych we wsi, prasa żydowska co najmniej 50 zabitych, a palestyński historyk Walid Khalidi około 60. Część ludności opuściła Balad asz-Szajch 7 stycznia, a reszta 24 kwietnia, po zajęciu Hajfy przez Haganę. Wydarzenia te zniszczyły jedno z ostatnich miejsc wspólnej pracy obu społeczności w mieście, a rafinerię zamknięto na ponad trzy tygodnie.",
+   "opisZrodla": "1) [Developments of the Quarter: Comment and Chronology, „The Middle East Journal”, t. 2, nr 2, 1948, s. 218-219](https://archive.org/details/sim_middle-east-journal_1948-04_2_2); 2) [41 Jews Lynched at Haifa Oil Refinery after Irgun Bombs Kill Six Arabs, Jewish Telegraphic Agency, 31 grudnia 1947 r.](https://www.jta.org/archive/41-jews-lynched-at-haifa-oil-refinery-after-irgun-bombs-kill-six-arabs); 3) [W. Khalidi (red.), All That Remains, hasło Balad al-Shaykh, przedruk na stronie organizacji Zochrot](https://www.zochrot.org/villages/village_details/49032/en); 4) [The Jewish Chronicle, Londyn, 2 stycznia 1948 r.](https://archive.org/details/sim_jewish-chronicle_the-jewish-chronicle_1948-01-02_4106); 5) [The Economist, Londyn, 3 lipca 1948 r. (sprawozdanie spółki naftowej)](https://archive.org/details/sim_economist_1948-07-03_155_5471)",
+   "opisUwagi": "Liczba zabitych w Balad asz-Szajch wynosi od 17 do ponad 60, zależnie od źródła."
+  },
+  {
+   "id": "zw92-1-1b",
+   "typ": "znacznik",
+   "nr": "92.1.1b",
+   "nazwa": "Zagłada konwoju trzydziestu pięciu do Gusz Ecjon",
+   "data": "15-16 stycznia 1948 r.",
+   "lat": 31.67,
+   "lng": 35.05,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Hagana",
+    "Arabskie oddziały wiejskie"
+   ],
+   "opis": "W nocy z 15 na 16 stycznia 1948 r. pluton Hagany i Palmachu wyszedł pieszo z Hartuw na pomoc żydowskim osiedlom bloku Gusz Ecjon, a następnego dnia wszystkich 35 żołnierzy zginęło w walce z Arabami. Cztery osiedla na wzgórzach między Betlejem a Hebronem były odcięte od Jerozolimy, bo Arabowie atakowali konwoje na drodze do Hebronu. 14 stycznia obrońcy odparli atak kilkuset ludzi, a leki zrzucano im później z samolotu. Oddziałem ratunkowym dowodził Danny Mas z Palmachu, a jednym z żołnierzy był amerykański ochotnik Mosze Perlstein. Około 23.00 wyruszyło 38 ludzi, z których trzech wkrótce zawróciło. Grupa nie zdążyła dojść przed świtem i została zauważona w okolicy wsi Surif. Otoczyły ją liczniejsze oddziały arabskie, a bitwa na wzgórzach trwała do około 16.30, kiedy zginął ostatni z Żydów. Brytyjska policja z pobliskiego posterunku nie wysłała nikomu pomocy. Straty arabskie ocenia się różnie, na 4 lub 11 zabitych. Trzydziestu pięciu pochowano 19 stycznia w Kfar Ecjon, a po wojnie ich szczątki przeniesiono na wzgórze Herzla w Jerozolimie.",
+   "opisZrodla": "1) [Convoy of 35 Slaughtered on Way to Gush Etzion, Center for Israel Education](https://israeled.org/convoy-of-35-slaughtered-on-way-to-gush-etzion/); 2) [The Battle for Gush Etzion, Jewish Virtual Library](https://jewishvirtuallibrary.org/jsource/History/gush.html); 3) [The Jewish Chronicle, Londyn, 23 stycznia 1948 r.](https://archive.org/details/sim_jewish-chronicle_the-jewish-chronicle_1948-01-23_4109); 4) [Newsweek, Nowy Jork, 26 stycznia 1948 r.](https://archive.org/details/sim_newsweek-us_1948-01-26_31_4); 5) [Developments of the Quarter: Comment and Chronology, „The Middle East Journal”, t. 2, nr 2, 1948, s. 219](https://archive.org/details/sim_middle-east-journal_1948-04_2_2)",
+   "opisUwagi": "Encyklopedia Judaica podaje datę 17 stycznia; relacji arabskiej z tej walki nie udało się otworzyć, więc opis opiera się na źródłach żydowskich i amerykańskich."
+  },
+  {
+   "id": "zw92-1-1c",
+   "typ": "znacznik",
+   "nr": "92.1.1c",
+   "nazwa": "Zamachy bombowe w Jerozolimie",
+   "data": "1 lutego - 11 marca 1948 r.",
+   "lat": 31.7815,
+   "lng": 35.2175,
+   "symbol": "zamach",
+   "kolor": "#69f0ae",
+   "panstwa": [
+    "Armia Świętej Wojny"
+   ],
+   "opis": "Między 1 lutego a 11 marca 1948 r. trzy wybuchy podstawionych samochodów zabiły w żydowskich dzielnicach Jerozolimy ponad 60 osób. Wcześniej, 5 stycznia, Hagana wysadziła w arabskim Katamonie hotel Semiramis, gdzie zginęło około 20 ludzi, a Irgun atakował bombami Arabów na Starym Mieście. Ładunki przygotowywała grupa minerska Armii Świętej Wojny, którą dowodził Abd al-Kadir al-Husajni. 1 lutego zniszczono gmach żydowskiej gazety „The Palestine Post” i raniono około 20 osób. W niedzielę 22 lutego wczesnym rankiem trzy ciężarówki wybuchły na handlowej ulicy Ben Jehudy. Pod gruzami zginęło od 52 do 57 osób, a ponad sto zostało rannych. Tego samego dnia żydowscy napastnicy zabili w odwecie około 10 brytyjskich żołnierzy i policjantów, bo podejrzewano ich o udział w zamachu. 11 marca arabski kierowca konsulatu Stanów Zjednoczonych wjechał służbowym autem na dziedziniec Agencji Żydowskiej, a eksplozja zabiła 12 ludzi i raniła 86. Do zamachów przyznawano się w imieniu al-Husajniego, choć Agencja obwiniała Brytyjczyków, a administracja mandatowa odrzuciła ten zarzut 23 kwietnia. Seria wybuchów pokazała, że Brytyjczycy nie chronią już nawet najpilniej strzeżonych części miasta.",
+   "opisZrodla": "1) [Developments of the Quarter: Comment and Chronology, „The Middle East Journal”, t. 2, nr 2, 1948, s. 220-221](https://archive.org/details/sim_middle-east-journal_1948-04_2_2); 2) [Developments of the Quarter: Comment and Chronology, „The Middle East Journal”, t. 2, nr 3, 1948, s. 329-332](https://archive.org/details/sim_middle-east-journal_1948-07_2_3); 3) [The Fall of Jerusalem in the Memoirs of Anwar Nusseibeh, „Jerusalem Quarterly”, Institute for Palestine Studies, s. 43-44](https://www.palquest.org/sites/default/files/The_Fall_of_Jerusalem_in_the_Memoirs_of_Anwar_Nusseibeh.pdf); 4) [The Jewish Chronicle, Londyn, 27 lutego 1948 r.](https://archive.org/details/sim_jewish-chronicle_the-jewish-chronicle_1948-02-27_4114); 5) [The Jewish Chronicle, Londyn, 19 marca 1948 r.](https://archive.org/details/sim_jewish-chronicle_the-jewish-chronicle_1948-03-19_4117); 6) [A. Koestler, Promise and Fulfilment: Palestine 1917-1949, Macmillan, Londyn 1949, s. 172](https://archive.org/details/promiseandfulfil006754mbp); 7) [Abd al-Qadir al-Husseini, Interactive Encyclopedia of the Palestine Question, Institute for Palestine Studies](https://www.palquest.org/en/biography/9831/abd-al-qadir-al-husseini)",
+   "opisUwagi": "Liczba zabitych 22 lutego wynosi w źródłach 52, 54 albo 57; udziału Brytyjczyków w zamachach nie udowodniono."
+  },
+  {
+   "id": "zw92-1-2",
+   "typ": "ruch",
+   "nr": "92.1.2",
+   "nazwa": "Arabska Armia Wyzwoleńcza → z Syrii do Galilei i Samarii",
+   "data": "styczeń-marzec 1948 r.",
+   "pkt": [
+    [
+     33.51,
+     36.291
+    ],
+    [
+     32.619,
+     36.102
+    ],
+    [
+     31.874,
+     35.541
+    ],
+    [
+     32.321,
+     35.37
+    ],
+    [
+     32.324,
+     35.221
+    ]
+   ],
+   "kolor": "#ce93d8",
+   "rodzajRuchu": "wkroczenie",
+   "grubosc": 4,
+   "panstwa": [
+    "Arabska Armia Wyzwoleńcza"
+   ],
+   "opis": "Od stycznia do marca 1948 r. bataliony Arabskiej Armii Wyzwoleńczej przeszły z Syrii do Galilei i Samarii, choć Palestyną wciąż administrowali Brytyjczycy. Ochotników z Syrii, Iraku, Libanu i samej Palestyny zebrała Liga Arabska, żeby nie dopuścić do podziału kraju. Z Damaszku kierował nimi iracki gen. Ismail Safwat, a w polu dowodził Fauzi al-Kawukdżi, weteran arabskiego powstania z 1936 r. 9 stycznia od 600 do 1000 ludzi z Syrii uderzyło na dwa żydowskie osiedla na północy, ale odparła ich Hagana wspólnie z wojskiem i lotnictwem brytyjskim. 22 stycznia Batalion „Jarmuk” stanął w Darze, gdzie zatrzymały go spory z władzami Transjordanii o prawo przemarszu. Po zgodzie Ammanu żołnierze przejechali przez Most Allenby’ego i około 25 stycznia dotarli do Tubas koło Nablusu. Londyn protestował u rządów arabskich, ale nie usunął przybyszów, a pod koniec miesiąca Brytyjczycy naliczyli dalszych 950 ludzi w rejonie Nablusu, Dżaninu i Tulkarmu. W nocy z 16 na 17 lutego oddział armii nie zdołał zdobyć osiedla Tirat Cwi w dolinie Bajsanu i stracił ponad 30 zabitych. 6 marca al-Kawukdżi wjechał w biały dzień przez ten sam most i założył kwaterę w Dżabie. Pod jego rozkazami było wtedy około 4 tys. żołnierzy w ośmiu batalionach, którzy panowali nad arabską Samarią, ale mieli mało amunicji.",
+   "opisZrodla": "1) [F. al-Qawuqji, Memoirs, 1948, Part I, „Journal of Palestine Studies”, t. 1, nr 4, 1972, s. 27-36](https://www.palquest.org/sites/default/files/al-Qawuqji_-_part_I.pdf); 2) [Developments of the Quarter: Comment and Chronology, „The Middle East Journal”, t. 2, nr 2, 1948, s. 219-221](https://archive.org/details/sim_middle-east-journal_1948-04_2_2); 3) [J. Kimche, Seven Fallen Pillars, Martin Secker and Warburg, Londyn 1950, s. 205-206, 215](https://archive.org/details/dli.ernet.536964); 4) [H. Sacher, Israel: The Establishment of a State, Weidenfeld and Nicolson, Londyn 1952, s. 200, 234-235](https://archive.org/details/israeltheestabli006528mbp)",
+   "opisUwagi": "Al-Kawukdżi podaje liczebność 3-4 tys. ludzi, a Sacher ponad 5 tys. w marcu 1948 r.; Sacher pisze też o przejściu części wojsk innym mostem na Jordanie."
+  },
+  {
+   "id": "zw92-1-3",
+   "typ": "znacznik",
+   "nr": "92.1.3",
+   "nazwa": "Plan Dalet",
+   "data": "10 marca 1948 r.",
+   "lat": 32.08,
+   "lng": 34.78,
+   "symbol": "rozkaz",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Hagana"
+   ],
+   "opis": "10 marca 1948 r. naczelne dowództwo Hagany przyjęło Plan D, od hebrajskiej litery zwany Planem Dalet, który określał zadania jej wojsk na czas odejścia Brytyjczyków. Arabowie odcinali wtedy żydowskie konwoje, a po wygaśnięciu mandatu spodziewano się wkroczenia armii państw arabskich. Plan zastąpił wcześniejszy wariant C z 1946 r., oparty głównie na akcjach odwetowych. Jako cel zapisano opanowanie terenów państwa hebrajskiego i obronę jego granic oraz osiedli żydowskich poza nimi. Wsie przy ważnych drogach należało przeszukać i obsadzić, a gdyby stawiały opór, zniszczyć siły zbrojne i wysiedlić ludność poza granice państwa. W miastach przewidziano otaczanie dzielnic arabskich oraz odcinanie wody, prądu i paliwa. Zadania rozdzielono między brygady polowe, załogi obronne osiedli i Palmach. Pierwszą dużą operacją z tego okresu był „Nachszon” na początku kwietnia, a do połowy maja przeprowadzono ich w całym kraju kilkanaście. Palestyński historyk Walid Khalidi uznał dokument za generalny plan podboju i wypędzenia, natomiast izraelski badacz Benny Morris napisał, że nie był on politycznym projektem wygnania Arabów. Wojska przeszły od obrony do zajmowania terenu, a zapisy o wysiedlaniu dawały dowódcom podstawę do usuwania mieszkańców wsi.",
+   "opisZrodla": "1) [W. Khalidi, Plan Dalet: Master Plan for the Conquest of Palestine, „Journal of Palestine Studies”, t. 18, nr 1, 1988, s. 4-33](https://www.palestine-studies.org/sites/default/files/attachments/jps-articles/Plan%20dalet.pdf); 2) [Plan Dalet for War of Independence, tekst planu z „Sefer Toldot ha-Hagana”, Jewish Virtual Library](https://jewishvirtuallibrary.org/plan-dalet-for-war-of-independence-march-1948); 3) [J. Beinin, No More Tears: Benny Morris and the Road Back from Liberal Zionism, „Middle East Report”, nr 230, 2004](https://www.merip.org/2004/03/no-more-tears/); 4) [H. Sacher, Israel: The Establishment of a State, Weidenfeld and Nicolson, Londyn 1952, s. 218, 223](https://archive.org/details/israeltheestabli006528mbp)",
+   "opisUwagi": "Historycy spierają się, czy był to plan wojskowy na wypadek inwazji, czy plan wypędzenia; tekst zawiera zapisy przywoływane przez obie strony."
+  },
+  {
+   "id": "zw92-1-15",
+   "typ": "znacznik",
+   "nr": "92.1.15",
+   "nazwa": "Rozbicie konwojów pod Nebi Daniel i do Jechiam",
+   "data": "27-28 marca 1948 r.",
+   "lat": 31.6853,
+   "lng": 35.1689,
+   "symbol": "okrazenie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Arabskie oddziały z okolic Betlejem",
+    "Hebronu",
+    "Galilei"
+   ],
+   "opis": "27 i 28 marca 1948 r. arabskie oddziały rozbiły dwa duże konwoje Hagany, jeden wracający z Kfar Ecjon do Jerozolimy, a drugi związany z odciętym osiedlem Jechiam w zachodniej Galilei. Od grudnia Żydzi dowozili żywność i broń do odległych osiedli opancerzonymi ciężarówkami, bo Hagana postanowiła nie opuszczać żadnego z nich. Konwój jerozolimski dotarł na miejsce, ale w drodze powrotnej trafił na blokady koło Nebi Daniel na południe od Betlejem. Brytyjski brygadier radził kolumnie zawrócić, czego dowództwo nie zrobiło. Załogi ustawiły wozy wokół samotnego domu i broniły się tam około trzydziestu godzin, a żydowskie samoloty zrzucały na napastników bomby. Wojsko brytyjskie wywiozło ocalałych, w tym 49 rannych, ale broń i pojazdy oddano Arabom. W Galilei zasadzkę urządzono pod wsią Al-Kabiri i cała obsada konwoju zginęła. Kronika „The Middle East Journal” podała wtedy łącznie około 70 zabitych Żydów, a izraelski rocznik z 1951 r. mówi o 12 poległych pod Nebi Daniel i 46 pod Al-Kabiri. Jerozolimskie dowództwo Hagany straciło większość opancerzonych wozów. Klęska przekonała kierownictwo, że zamiast eskortować konwoje trzeba zajmować wsie przy drogach, i tydzień później zaczęła się operacja „Nachszon”.",
+   "opisZrodla": "1) [Developments of the Quarter: Comment and Chronology, „The Middle East Journal”, t. 2, nr 3, 1948, s. 330](https://archive.org/details/sim_middle-east-journal_1948-07_2_3); 2) [The Jewish Chronicle, Londyn, 2 kwietnia 1948 r.](https://archive.org/details/sim_jewish-chronicle_the-jewish-chronicle_1948-04-02_4119); 3) [The Economist, Londyn, 3 kwietnia 1948 r.](https://archive.org/details/sim_economist_1948-04-03_154_5458); 4) [H. Sacher, Israel: The Establishment of a State, Weidenfeld and Nicolson, Londyn 1952, s. 226, 230, 241, 255-256](https://archive.org/details/israeltheestabli006528mbp); 5) [The War of Independence, The Israel Yearbook 1950/51, kopia Center for Israel Education](https://israeled.org/wp-content/uploads/2012/02/IndWarIsrlYrbk.pdf)",
+   "opisUwagi": "Straty pod Nebi Daniel: „The Economist” podał 16 zabitych, izraelski rocznik 12, a stratę 135 Arabów podaje tylko strona izraelska; „The Middle East Journal” mówi o 6 poległych Arabach."
+  },
+  {
+   "id": "zw92-1-4",
+   "typ": "znacznik",
+   "nr": "92.1.4",
+   "nazwa": "Operacja Nachszon i śmierć Abd al-Kadira al-Husajniego",
+   "data": "3-20 kwietnia 1948 r.",
+   "lat": 31.7956,
+   "lng": 35.1442,
+   "symbol": "ofensywa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Hagana",
+    "Armia Świętej Wojny"
+   ],
+   "opis": "Od 3 do 20 kwietnia 1948 r. Hagana prowadziła operację „Nachszon”, żeby otworzyć drogę z Tel Awiwu do oblężonej Jerozolimy. W marcu arabskie zasadzki rozbiły kilka konwojów, a 28 marca w żydowskiej części miasta wprowadzono racje chleba. Zebrano około 1500 ludzi z Palmachu i wojsk polowych, uzbrojonych częściowo w karabiny z pierwszego transportu z zagranicy. 3 kwietnia batalion Palmachu zajął panującą nad szosą wieś Al-Kastal, a w kolejnych dniach Chuldę i Dajr Muhajsin. Dowódca arabskich sił w rejonie Jerozolimy Abd al-Kadir al-Husajni przebywał wtedy w Damaszku i bezskutecznie prosił Ligę Arabską o broń. Po powrocie poprowadził 8 kwietnia kontratak, w którym zginął, choć jego ludzie odzyskali Al-Kastal. Większość z nich odeszła na pogrzeb w Jerozolimie, więc nocą Palmach zajął opuszczoną wieś i wysadził domy. 11 kwietnia Żydzi zdobyli i spalili Kaluniję, a 16 kwietnia zajęli Saris. Do miasta dotarły trzy wielkie kolumny z żywnością, ale ostatnią, liczącą ponad 260 pojazdów, ostrzelano 20 kwietnia pod Dajr Ajjub, po czym droga znów była zamknięta. Hagana po raz pierwszy działała w sile brygady, a palestyńskie oddziały straciły najbardziej poważanego dowódcę.",
+   "opisZrodla": "1) [H. Sacher, Israel: The Establishment of a State, Weidenfeld and Nicolson, Londyn 1952, s. 222, 226-228](https://archive.org/details/israeltheestabli006528mbp); 2) [al-Qastal, Interactive Encyclopedia of the Palestine Question, Institute for Palestine Studies](https://www.palquest.org/en/place/16868/al-qastal); 3) [Abd al-Qadir al-Husseini, Interactive Encyclopedia of the Palestine Question, Institute for Palestine Studies](https://www.palquest.org/en/biography/9831/abd-al-qadir-al-husseini); 4) [Developments of the Quarter: Comment and Chronology, „The Middle East Journal”, t. 2, nr 3, 1948, s. 331-332](https://archive.org/details/sim_middle-east-journal_1948-07_2_3); 5) [The Jewish Chronicle, Londyn, 23 kwietnia 1948 r.](https://archive.org/details/sim_jewish-chronicle_the-jewish-chronicle_1948-04-23_4122)",
+   "opisUwagi": "Walid Khalidi liczy początek operacji od 1 kwietnia; część źródeł podaje śmierć al-Husajniego 9, a al-Kawukdżi 7 kwietnia."
+  },
+  {
+   "id": "zw92-1-5",
+   "typ": "znacznik",
+   "nr": "92.1.5",
+   "nazwa": "Bitwa o Miszmar ha-Emek",
+   "data": "4-15 kwietnia 1948 r.",
+   "lat": 32.6097,
+   "lng": 35.1417,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Arabska Armia Wyzwoleńcza",
+    "Hagana"
+   ],
+   "opis": "Od 4 do 15 kwietnia 1948 r. Arabska Armia Wyzwoleńcza i Hagana walczyły o żydowski kibuc Miszmar ha-Emek przy szosie z Dżaninu do Hajfy. Zdobycie osiedla odcięłoby Hajfę od doliny Jezreel i pokazało, że ochotnicy Ligi Arabskiej potrafią zająć żydowskie terytorium. Natarciem dowodził Fauzi al-Kawukdżi, który miał około tysiąca ludzi i kilka francuskich armat kalibru 75 mm. Kibucu broniło 170 osób, a z pomocą przyszły im dwie kompanie Palmachu, razem niespełna 300 żołnierzy. Ostrzał zaczął się 4 kwietnia około 17.00 i był pierwszym użyciem artylerii w tej wojnie. Za pośrednictwem brytyjskiego oficera ewakuowano dzieci, lecz obrońcy odrzucili radę, by opuścić osiedle. 9 kwietnia Hagana uderzyła z boku na wsie zajmowane przez Arabów i w kilka dni zdobyła co najmniej siedem z nich. 13 kwietnia w walkach śmiertelnie raniono dowódcę batalionu Mamuna al-Bitara, a dowództwo w Damaszku z braku amunicji nakazało następnego dnia przerwać bitwę. Al-Kawukdżi przyznał się do 6 zabitych i 24 rannych, a przeciwnikowi przypisał ponad 200 zabitych, czego źródła izraelskie nie potwierdzają. Hagana utrzymała szosę i zajęła linię od Megiddo w stronę Dżaninu, a prestiż armii ochotniczej gwałtownie spadł.",
+   "opisZrodla": "1) [F. al-Qawuqji, Memoirs, 1948, Part I, „Journal of Palestine Studies”, t. 1, nr 4, 1972, s. 38-47](https://www.palquest.org/sites/default/files/al-Qawuqji_-_part_I.pdf); 2) [H. Sacher, Israel: The Establishment of a State, Weidenfeld and Nicolson, Londyn 1952, s. 236-237](https://archive.org/details/israeltheestabli006528mbp); 3) [J. Kimche, Seven Fallen Pillars, Martin Secker and Warburg, Londyn 1950, s. 215](https://archive.org/details/dli.ernet.536964); 4) [A. Koestler, Promise and Fulfilment: Palestine 1917-1949, Macmillan, Londyn 1949, s. 159](https://archive.org/details/promiseandfulfil006754mbp); 5) [Developments of the Quarter: Comment and Chronology, „The Middle East Journal”, t. 2, nr 3, 1948, s. 331](https://archive.org/details/sim_middle-east-journal_1948-07_2_3)",
+   "opisUwagi": "Al-Kawukdżi pisze o sześciu armatach i o natarciu 6 tys. Żydów, Kimche o siedmiu armatach; Sacher datuje jego odwrót na 10 kwietnia, a on sam na 14 kwietnia."
+  },
+  {
+   "id": "zw92-1-6",
+   "typ": "znacznik",
+   "nr": "92.1.6",
+   "nazwa": "Masakra w Dajr Jasin",
+   "data": "9 kwietnia 1948 r.",
+   "lat": 31.7858,
+   "lng": 35.1781,
+   "symbol": "masakra",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Irgun",
+    "Lehi"
+   ],
+   "opis": "9 kwietnia 1948 r. około 120 ludzi z żydowskich organizacji zbrojnych Irgun i Lehi napadło na arabską wieś Dajr Jasin na zachodnim skraju Jerozolimy i zabiło około stu mieszkańców. Wieś liczyła około 750 osób i od stycznia miała z sąsiednią żydowską dzielnicą Giwat Szaul umowę o nieatakowaniu się. Napad przygotowały obie organizacje, a dowódca Hagany w Jerozolimie Dawid Szaltiel wiedział o nim i postawił tylko warunek utrzymania wsi. Mieszkańcy zaczęli się bronić, więc napastników wsparł ogniem moździerzy oddział Palmachu. Atakujący wysadzali domy i zabijali ludzi bez względu na wiek i płeć, a część jeńców obwozili po ulicach Jerozolimy. Zginęło czterech lub pięciu napastników. 11 kwietnia do wsi dotarł delegat Czerwonego Krzyża Jacques de Reynier, który widział ciała i uznał wydarzenia za jawne pogwałcenie konwencji genewskich. Agencja Żydowska, dowództwo Hagany i Naczelny Rabinat potępiły zbrodnię, a Irgun zaprzeczał i twierdził, że przez głośnik wzywał ludność do wyjścia. W 1948 r. podawano od 200 do 254 zabitych, natomiast późniejsze badania imienne Uniwersytetu Bir Zeit mówią o 107, a izraelskiego historyka Eliezera Taubera o 101. Wiadomość, nagłośniona przez arabskie radio, wywołała panikę i przyspieszyła ucieczkę Palestyńczyków z innych miejscowości.",
+   "opisZrodla": "1) [Rapport de Jacques de Reynier, chef de la délégation du CICR en Palestine, 13 kwietnia 1948 r., MKCK](https://www.icrc.org/sites/default/files/external/doc/fr/assets/files/2013/deir-yassin-rapport-cicr-1948.pdf); 2) [Deir Yasin, Interactive Encyclopedia of the Palestine Question, Institute for Palestine Studies](https://www.palquest.org/en/place/16983/deir-yasin); 3) [The Fall of Jerusalem in the Memoirs of Anwar Nusseibeh, „Jerusalem Quarterly”, Institute for Palestine Studies, s. 46](https://www.palquest.org/sites/default/files/The_Fall_of_Jerusalem_in_the_Memoirs_of_Anwar_Nusseibeh.pdf); 4) [J. Kimche, Seven Fallen Pillars, Martin Secker and Warburg, Londyn 1950, s. 217-218](https://archive.org/details/dli.ernet.536964); 5) [The Jewish Chronicle, Londyn, 16 kwietnia 1948 r.](https://archive.org/details/sim_jewish-chronicle_the-jewish-chronicle_1948-04-16_4121); 6) [The Jewish Chronicle, Londyn, 23 kwietnia 1948 r.](https://archive.org/details/sim_jewish-chronicle_the-jewish-chronicle_1948-04-23_4122); 7) [M. Bard, The Capture of Deir Yassin, Jewish Virtual Library](https://jewishvirtuallibrary.org/the-capture-of-deir-yassin)",
+   "opisUwagi": "Pierwotna liczba 254 ofiar jest dziś uważana za zawyżoną; Mitchell Bard kwestionuje określenie „masakra” i podkreśla, że we wsi toczyła się walka."
+  },
+  {
+   "id": "zw92-1-7",
+   "typ": "znacznik",
+   "nr": "92.1.7",
+   "nazwa": "Atak na konwój do szpitala Hadassa",
+   "data": "13 kwietnia 1948 r.",
+   "lat": 31.7944,
+   "lng": 35.2319,
+   "symbol": "masakra",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Arabskie oddziały z Jerozolimy"
+   ],
+   "opis": "13 kwietnia 1948 r. arabskie oddziały napadły w jerozolimskiej dzielnicy Szajch Dżarrah na konwój medyczny jadący na górę Skopus i zabiły ponad 70 osób. Szpital Hadassa i Uniwersytet Hebrajski leżały za dzielnicami arabskimi, a droga do nich od grudnia była ostrzeliwana. Cztery dni wcześniej Irgun i Lehi dokonały masakry w Dajr Jasin, a część autorów uważa atak za odwet. Dziesięć pojazdów, w tym oznakowane karetki i autobusy z eskortą Hagany, wyjechało rano po zapewnieniu władz, że trasa jest bezpieczna. Pod pierwszym wozem wybuchła mina, a pięć samochodów utknęło pod ostrzałem. Pozostałe zawróciły, lecz ludzie uwięzieni w autobusach i karetce czekali na pomoc około siedmiu godzin. Brytyjski posterunek był w pobliżu, ale wojsko wkroczyło z większą siłą dopiero po południu i ostrzelało Arabów z moździerzy. Zginęli lekarze, pielęgniarki, pacjenci i wykładowcy, wśród nich dyrektor szpitala Chaim Jaski. Dawniejsze źródła podają od 76 do 77 zabitych Żydów, nowsze 79, a poza nimi padło co najmniej kilku Arabów i żołnierz brytyjski. Hadassa oskarżyła Brytyjczyków o bezczynność, a szpital na górze Skopus wkrótce stracił połączenie z miastem.",
+   "opisZrodla": "1) [The Jewish Chronicle, Londyn, 16 kwietnia 1948 r.](https://archive.org/details/sim_jewish-chronicle_the-jewish-chronicle_1948-04-16_4121); 2) [The Jewish Chronicle, Londyn, 23 kwietnia 1948 r.](https://archive.org/details/sim_jewish-chronicle_the-jewish-chronicle_1948-04-23_4122); 3) [H. Sacher, Israel: The Establishment of a State, Weidenfeld and Nicolson, Londyn 1952, s. 225-226](https://archive.org/details/israeltheestabli006528mbp); 4) [Developments of the Quarter: Comment and Chronology, „The Middle East Journal”, t. 2, nr 3, 1948, s. 331](https://archive.org/details/sim_middle-east-journal_1948-07_2_3); 5) [A. Koestler, Promise and Fulfilment: Palestine 1917-1949, Macmillan, Londyn 1949, s. 154](https://archive.org/details/promiseandfulfil006754mbp); 6) [Hadassah Medical Convoy Massacre Takes Place, Center for Israel Education](https://israeled.org/hadassah-medical-convoy-massacre/); 7) [British Charged with Aiding Arab Attack on Hadassah Medical Convoy, Jewish Telegraphic Agency, 15 kwietnia 1948 r.](https://www.jta.org/archive/british-charged-with-aiding-arab-attack-if-hadassah-medical-convoy-64-jews-massacred)",
+   "opisUwagi": "Pierwsze doniesienia mówiły o 38-39 zabitych Żydach; relacji strony arabskiej nie udało się otworzyć."
+  },
+  {
+   "id": "zw92-1-8",
+   "typ": "znacznik",
+   "nr": "92.1.8",
+   "nazwa": "Tyberiada i Safed w rękach Hagany",
+   "data": "18 kwietnia - 10 maja 1948 r.",
+   "lat": 32.9658,
+   "lng": 35.4983,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Hagana",
+    "Palmach"
+   ],
+   "opis": "Między 18 kwietnia a 10 maja 1948 r. Hagana opanowała Tyberiadę i Safed, dwa mieszane miasta wschodniej Galilei, a cała ich ludność arabska odeszła. W Tyberiadzie Żydzi mieli niewielką przewagę nad ponad 5 tys. Arabów, w Safedzie było ich kilka razy mniej. Rozejm zawarty w Tyberiadzie 9 marca załamał się 8 kwietnia, a cztery dni później Hagana zajęła pobliską wieś Nasir ad-Din, której uciekinierzy przynieśli do miasta strach. O świcie 17 kwietnia pododdziały Brygady „Golani” i Palmachu uderzyły na Stare Miasto, bronione przez około 200 ludzi. Nazajutrz Brytyjczycy przewieźli Arabów autobusami, większość na granicę Transjordanii w Samachu, a część do Nazaretu. Z Safedu wojska brytyjskie wyszły 16 kwietnia i zostawiły najważniejsze budynki stronie arabskiej. Dowódca Palmachu Jigal Allon prowadził we wschodniej Galilei operację „Jiftach”, ale pierwszy szturm 6 maja się nie udał. W nocy z 9 na 10 maja Palmach zdobył cytadelę i posterunki policji, a do 11 maja całe miasto. Bronili go miejscowi i ochotnicy Arabskiej Armii Wyzwoleńczej, a w chwili upadku uciekło stamtąd około 10 tys. osób. Hagana połączyła osiedla w dolinie górnego Jordanu, zanim wojska syryjskie i libańskie przekroczyły granicę.",
+   "opisZrodla": "1) [M. Abbasi, The End of Arab Tiberias, „Journal of Palestine Studies”, t. 37, nr 3, 2008, s. 8-24](https://www.palestine-studies.org/sites/default/files/attachments/jps-articles/jps_2008_37_3_6.pdf); 2) [H. Sacher, Israel: The Establishment of a State, Weidenfeld and Nicolson, Londyn 1952, s. 237-239](https://archive.org/details/israeltheestabli006528mbp); 3) [Operation Yiftach, Interactive Encyclopedia of the Palestine Question, Institute for Palestine Studies](https://www.palquest.org/en/militaryoperations/25297/operation-yiftach); 4) [The Economist, Londyn, 15 maja 1948 r.](https://archive.org/details/sim_economist_1948-05-15_154_5464); 5) [The Jewish Chronicle, Londyn, 23 kwietnia 1948 r.](https://archive.org/details/sim_jewish-chronicle_the-jewish-chronicle_1948-04-23_4122)",
+   "opisUwagi": "Liczbę Arabów w Safedzie źródła podają od 8 do 12 tys.; Abbasi pisze, że Brytyjczycy zachęcali Arabów do wyjazdu z Tyberiady, a strona żydowska tego chciała."
+  },
+  {
+   "id": "zw92-1-9",
+   "typ": "znacznik",
+   "nr": "92.1.9",
+   "nazwa": "Bitwa o Hajfę",
+   "data": "21-22 kwietnia 1948 r.",
+   "lat": 32.8192,
+   "lng": 34.9992,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Hagana"
+   ],
+   "opis": "21 i 22 kwietnia 1948 r. Hagana zdobyła arabskie dzielnice Hajfy, najważniejszego portu Palestyny. Przed wojną żyło tam po około 70 tys. Żydów i Arabów, ale wiele zamożnych rodzin arabskich wyjechało już zimą. Rano 21 kwietnia dowódca brytyjski gen. Hugh Stockwell zawiadomił obie strony, że wycofał wojsko z linii rozdzielających dzielnice i zatrzyma tylko port oraz główne drogi. Komendant Brygady „Karmeli” Mosze Karmel wysłał do natarcia kilka kolumn z góry Karmel i od wschodu. Dowódca arabskiego garnizonu Amin Izz ad-Din opuścił miasto na początku walk, a obrona bez niego się rozpadła. Hagana ostrzeliwała targ z moździerzy i nadawała przez głośniki ostrzeżenia, a tysiące ludzi rzuciły się do portu. 22 kwietnia po południu burmistrz Szabtaj Lewi prosił w ratuszu Arabów, żeby zostali, ale ich delegacja odrzuciła warunki kapitulacji i zażądała transportu. Brytyjskie szacunki mówiły o około 100 zabitych Arabach i 20 Żydach. W ciągu tygodnia miasto opuściło około 50 tys. Arabów, a na miejscu pozostało najwyżej kilka tysięcy. Hagana zyskała port, a historycy spierają się, czy o wyjeździe przesądził ostrzał, czy decyzja miejscowych przywódców, bo rozkazu ewakuacji z zagranicy nie odnaleziono.",
+   "opisZrodla": "1) [W. Khalidi, The Fall of Haifa Revisited, „Journal of Palestine Studies”, t. 37, nr 3, 2008, s. 30-58](https://www.palestine-studies.org/sites/default/files/attachments/jps-articles/haifa.pdf); 2) [H. Sacher, Israel: The Establishment of a State, Weidenfeld and Nicolson, Londyn 1952, s. 240-244](https://archive.org/details/israeltheestabli006528mbp); 3) [J. Kimche, Seven Fallen Pillars, Martin Secker and Warburg, Londyn 1950, s. 219-222](https://archive.org/details/dli.ernet.536964); 4) [Newsweek, Nowy Jork, 3 maja 1948 r.](https://archive.org/details/sim_newsweek-us_1948-05-03_31_18); 5) [The Jewish Chronicle, Londyn, 30 kwietnia 1948 r.](https://archive.org/details/sim_jewish-chronicle_the-jewish-chronicle_1948-04-30_4123)",
+   "opisUwagi": "Kimche podaje około 30 zabitych Żydów i 300 Arabów; Sacher i Kimche pisali, że wyjazd nakazali przywódcy arabscy, czemu Walid Khalidi zaprzecza."
+  },
+  {
+   "id": "zw92-1-10",
+   "typ": "znacznik",
+   "nr": "92.1.10",
+   "nazwa": "Zdobycie Jafy",
+   "data": "25 kwietnia - 13 maja 1948 r.",
+   "lat": 32.0522,
+   "lng": 34.7531,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Irgun",
+    "Hagana"
+   ],
+   "opis": "Od 25 kwietnia do 13 maja 1948 r. siły żydowskie walczyły o Jafę, największe arabskie miasto Palestyny, które poddało się tuż przed końcem brytyjskiego mandatu. ONZ przyznała je państwu arabskiemu, choć ze wszystkich stron otaczały je tereny żydowskie i sąsiadowało bezpośrednio z Tel Awiwem. Natarcie rozpoczęło kilkuset ludzi Irgunu, którzy działali bez uzgodnienia z Haganą i uderzyli na dzielnicę Manszijja. Miasta broniły miejscowe oddziały i ochotnicy Arabskiej Armii Wyzwoleńczej, wzmocnieni 28 kwietnia przez Batalion „Adżnadajn” Michela Isy. Tego samego dnia Irgun dotarł do morza i odciął Manszijję, a jego ciągły ostrzał śródmieścia z moździerzy wywołał panikę. Hagana w operacji „Chamec” zajęła okoliczne wsie, między innymi Salamę i Jazur, i zamknęła pierścień wokół miasta. Brytyjczycy użyli czołgów, artylerii i myśliwców, żeby powstrzymać Irgun, i pod koniec kwietnia wymusili rozejm. Do początku maja z około 65-70 tys. mieszkańców pozostało mniej więcej 15 tys., bo reszta uciekła morzem i szosą do Ramallah. 13 maja arabski komitet podpisał w Tel Awiwie umowę o oddaniu broni i przekazaniu miasta Haganie, gdy zostało w nim około 4 tys. Arabów. Opuszczone domy i sklepy masowo rabowano, a opowieści uchodźców wzmocniły w krajach arabskich żądania wojny.",
+   "opisZrodla": "1) [Al-Manshiyya, Jafa, organizacja Zochrot](https://zochrot.org/villages/village_details/56077/en?alManshiyya_Neighborhood__Yaffa_=); 2) [F. al-Qawuqji, Memoirs, 1948, Part I, „Journal of Palestine Studies”, t. 1, nr 4, 1972, s. 50-58](https://www.palquest.org/sites/default/files/al-Qawuqji_-_part_I.pdf); 3) [Newsweek, Nowy Jork, 10 maja 1948 r.](https://archive.org/details/sim_newsweek-us_1948-05-10_31_19); 4) [The Jewish Chronicle, Londyn, 7 maja 1948 r.](https://archive.org/details/sim_jewish-chronicle_the-jewish-chronicle_1948-05-07_4124); 5) [The Jewish Chronicle, Londyn, 21 maja 1948 r.](https://archive.org/details/sim_jewish-chronicle_the-jewish-chronicle_1948-05-21_4126); 6) [The War of Independence: Operation Hamez, Jewish Virtual Library](https://jewishvirtuallibrary.org/operation-hamez-1948); 7) [J. Kimche, Seven Fallen Pillars, Martin Secker and Warburg, Londyn 1950, s. 222-225](https://archive.org/details/dli.ernet.536964); 8) [A. Koestler, Promise and Fulfilment: Palestine 1917-1949, Macmillan, Londyn 1949, s. 161](https://archive.org/details/promiseandfulfil006754mbp)",
+   "opisUwagi": "Liczebność Irgunu źródła podają od około 600 do 2 tys. ludzi; pełnych danych o stratach w otwartych źródłach nie ma."
+  },
+  {
+   "id": "zw92-1-11",
+   "typ": "znacznik",
+   "nr": "92.1.11",
+   "nazwa": "Upadek Kfar Ecjon",
+   "data": "12-14 maja 1948 r.",
+   "lat": 31.6489,
+   "lng": 35.1153,
+   "symbol": "masakra",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Legion Arabski",
+    "Arabskie oddziały z okolic Hebronu"
+   ],
+   "opis": "Od 12 do 14 maja 1948 r. Legion Arabski króla Transjordanii i uzbrojeni Arabowie z okolic Hebronu zdobyli cztery żydowskie osiedla bloku Gusz Ecjon, a 13 maja w Kfar Ecjon zabito obrońców, którzy się poddali. Osiedla leżały na terenie wyznaczonym państwu arabskiemu i od końca marca były całkowicie odcięte od Jerozolimy. Hagana odrzuciła pomysł ewakuacji, a załoga liczyła około 400 mężczyzn i 100 kobiet. Legion, formalnie wciąż podległy dowództwu brytyjskiemu w Palestynie, użył armat i wozów pancernych. Ostrzał rozpoczęty 12 maja przełamał obronę, a następnego dnia napastnicy weszli do Kfar Ecjon. Według ocalałych po złożeniu broni tłum z okolicy wymordował jeńców i ludność osiedla, a przeżyło tylko kilka osób. Pozostałe trzy osiedla poddały się Legionowi 14 maja, który wywiózł ich mieszkańców do Transjordanii. Kobiety zwolnione w czerwcu za pośrednictwem Czerwonego Krzyża oskarżały Legion, że dał tłumowi wolną rękę, ale o traktowaniu w niewoli mówiły dobrze. Dzisiejsze źródła izraelskie podają 127 zabitych w Kfar Ecjon, a Sacher naliczył w walkach o cały blok od jesieni 1947 r. 232 zabitych i 268 jeńców. Zabudowania zrównano z ziemią, a ciała ofiar wydano Izraelowi dopiero po około półtora roku.",
+   "opisZrodla": "1) [H. Sacher, Israel: The Establishment of a State, Weidenfeld and Nicolson, Londyn 1952, s. 229-230, 255-256](https://archive.org/details/israeltheestabli006528mbp); 2) [The Jewish Chronicle, Londyn, 21 maja 1948 r.](https://archive.org/details/sim_jewish-chronicle_the-jewish-chronicle_1948-05-21_4126); 3) [The Jewish Chronicle, Londyn, 11 czerwca 1948 r.](https://archive.org/details/sim_jewish-chronicle_the-jewish-chronicle_1948-06-11_4129); 4) [The Battle for Gush Etzion, Jewish Virtual Library](https://jewishvirtuallibrary.org/jsource/History/gush.html); 5) [S. Gilboa, Gush Etzyon, Encyclopaedia Judaica](https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/gush-etzyon); 6) [Developments of the Quarter: Comment and Chronology, „The Middle East Journal”, t. 2, nr 3, 1948, s. 333](https://archive.org/details/sim_middle-east-journal_1948-07_2_3)",
+   "opisUwagi": "Relacje z czerwca 1948 r. mówiły o 200 zabitych w Kfar Ecjon; opis opiera się na źródłach żydowskich i amerykańskich, bo relacji arabskiej nie udało się otworzyć."
+  },
+  {
+   "id": "zw92-1-12",
+   "typ": "ruch",
+   "nr": "92.1.12",
+   "nazwa": "Palestyńczycy → ucieczka i wypędzenia",
+   "data": "grudzień 1947 r. - 1949 r.",
+   "pkt": [
+    [
+     32.819,
+     34.999
+    ],
+    [
+     32.928,
+     35.082
+    ],
+    [
+     33.27,
+     35.204
+    ],
+    [
+     33.894,
+     35.502
+    ]
+   ],
+   "kolor": "#8bc34a",
+   "rodzajRuchu": "ewakuacja",
+   "grubosc": 4,
+   "panstwa": [
+    "Palestyńczycy"
+   ],
+   "opis": "Od grudnia 1947 r. do 1949 r. ponad 700 tys. arabskich mieszkańców Palestyny uciekło z domów albo zostało z nich wypędzonych na Zachodni Brzeg, do Strefy Gazy i sąsiednich państw. Zimą wyjeżdżały głównie zamożne rodziny z miast, które liczyły na szybki powrót. Od kwietnia do czerwca 1948 r. ruszyła największa fala, wywołana walkami, ostrzałem, strachem po masakrach i rozpadem arabskiej administracji. Z Hajfy ludzie płynęli przez zatokę do Akki i dalej do Libanu, z Jafy do Gazy, a z Galilei szli do Syrii i Libanu. Wysoki Komitet Arabski kazał wywozić z części wsi kobiety, dzieci i starców, ale powszechnego wezwania do ucieczki badacze nie znaleźli. Nie odnaleziono też jednego izraelskiego rozkazu wygnania wszystkich Arabów, choć w wielu miejscowościach dowódcy wypędzali ludność lub burzyli domy. Raport izraelskiej armii szacował, że do 1 czerwca odeszło około 370 tys. osób, w ponad 80 procentach wskutek działań żydowskich. 16 czerwca premier Dawid Ben Gurion oświadczył rządowi, że trzeba zapobiec powrotowi uchodźców. Zniszczono co najmniej 350 wsi, a w Izraelu pozostało około 150 tys. Arabów. O odpowiedzialność wciąż toczy się spór: Izrael długo winił przywódców arabskich, Palestyńczycy mówią o zaplanowanym wypędzeniu, a żaden układ nie rozwiązał sprawy powrotu.",
+   "opisZrodla": "1) [S. Flapan, The Palestinian Exodus of 1948, „Journal of Palestine Studies”, t. 16, nr 4, 1987, s. 3-26](https://www.palestine-studies.org/sites/default/files/attachments/jps-articles/exodus.pdf); 2) [J. Beinin, No More Tears: Benny Morris and the Road Back from Liberal Zionism, „Middle East Report”, nr 230, 2004](https://www.merip.org/2004/03/no-more-tears/); 3) [The Nakba, Interactive Encyclopedia of the Palestine Question, Institute for Palestine Studies](https://palquest.palestine-studies.org/en/highlight/160/nakba); 4) [Palestine War, Interactive Encyclopedia of the Palestine Question, Institute for Palestine Studies](https://palquest.palestine-studies.org/en/highlight/31109/iv-palestine-war-and-nakba); 5) [H. Sacher, Israel: The Establishment of a State, Weidenfeld and Nicolson, Londyn 1952, s. 127, 149](https://archive.org/details/israeltheestabli006528mbp); 6) [J. Kimche, Seven Fallen Pillars, Martin Secker and Warburg, Londyn 1950, s. 216-222](https://archive.org/details/dli.ernet.536964)",
+   "opisUwagi": "Liczbę uchodźców szacuje się od 600 do 750 tys., a zniszczonych wsi od 350 do ponad 400; trasa na mapie to przykładowy szlak z Hajfy do Libanu."
+  },
+  {
+   "id": "zw92-1-14",
+   "typ": "ruch",
+   "nr": "92.1.14",
+   "nazwa": "Brytyjczycy → opuszczają Palestynę",
+   "data": "5 marca - 30 czerwca 1948 r.",
+   "pkt": [
+    [
+     31.768,
+     35.214
+    ],
+    [
+     32.665,
+     35.179
+    ],
+    [
+     32.819,
+     34.999
+    ]
+   ],
+   "kolor": "#00e5ff",
+   "rodzajRuchu": "ewakuacja-morska",
+   "grubosc": 5,
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "Od marca do 30 czerwca 1948 r. Brytyjczycy wycofali z Palestyny wojsko i administrację, przede wszystkim przez port w Hajfie. 11 grudnia 1947 r. rząd w Londynie zapowiedział, że mandat wygaśnie 15 maja, a ostatni żołnierze odejdą do 1 sierpnia. Wojskami dowodził gen. G. H. A. MacMillan, który w marcu miał jeszcze ponad 40 tys. ludzi, a administracją kierował wysoki komisarz gen. Alan Cunningham. Pierwszy transport, 1800 żołnierzy, wypłynął z Hajfy 5 marca. Z Safedu garnizon wyszedł 16 kwietnia, w Hajfie żołnierze 21 kwietnia cofnęli się do portu, a 28 kwietnia opuszczono całą wschodnią Galileę. 14 maja zdjęto flagę w Jerozolimie, a Cunningham odleciał do Hajfy i o północy odpłynął na krążowniku „Euryalus”. Oddziały osłaniające odwrót interweniowały w Jafie, a 22 maja egipskie samoloty omyłkowo zbombardowały ich lotnisko Ramat Dawid. Londyn nie wpuścił w porę komisji ONZ i nikomu nie przekazał władzy, więc o posterunki i koszary walczyły obie społeczności. 30 czerwca MacMillan wszedł na łódź w Hajfie jako ostatni żołnierz, miesiąc przed terminem. Rząd obliczył, że od końca wojny światowej zginęło w Palestynie 338 Brytyjczyków, a utrzymanie wojsk kosztowało 100 mln funtów.",
+   "opisZrodla": "1) [Palestine: Termination of the Mandate, 15th May, 1948, HMSO, Londyn 1948](https://archive.org/details/PalestineTerminationOfTheMandate15thMay1948); 2) [Developments of the Quarter: Comment and Chronology, „The Middle East Journal”, t. 2, nr 4, 1948, s. 462](https://archive.org/details/sim_middle-east-journal_1948-10_2_4); 3) [Newsweek, Nowy Jork, 24 maja 1948 r.](https://archive.org/details/sim_newsweek-us_1948-05-24_31_21); 4) [Newsweek, Nowy Jork, 12 lipca 1948 r.](https://archive.org/details/sim_newsweek-us_1948-07-12_32_2); 5) [The Jewish Chronicle, Londyn, 2 lipca 1948 r.](https://archive.org/details/sim_jewish-chronicle_the-jewish-chronicle_1948-07-02_4132); 6) [J. Kimche, Seven Fallen Pillars, Martin Secker and Warburg, Londyn 1950, s. 205, 225-226](https://archive.org/details/dli.ernet.536964); 7) [A. Koestler, Promise and Fulfilment: Palestine 1917-1949, Macmillan, Londyn 1949, s. 159, 163-167](https://archive.org/details/promiseandfulfil006754mbp); 8) [H. Sacher, Israel: The Establishment of a State, Weidenfeld and Nicolson, Londyn 1952, s. 235-237](https://archive.org/details/israeltheestabli006528mbp)"
+  },
+  {
+   "id": "zw92-1-13",
+   "typ": "znacznik",
+   "nr": "92.1.13",
+   "nazwa": "Proklamowanie Państwa Izrael",
+   "data": "14 maja 1948 r.",
+   "lat": 32.0628,
+   "lng": 34.7708,
+   "symbol": "mikrofon",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Izrael"
+   ],
+   "opis": "14 maja 1948 r. o godzinie 16.00 Dawid Ben Gurion odczytał w Muzeum Sztuki w Tel Awiwie deklarację powstania państwa żydowskiego o nazwie Izrael. Zgodnie z jej tekstem niepodległość miała się zacząć o północy, w chwili wygaśnięcia brytyjskiego mandatu. Kierownictwo zdecydowało się na ten krok mimo ostrożnej oceny szefa operacji Hagany Jigala Jadina, który uważał, że bez armat i czołgów szanse są małe. Deklaracja powoływała się na historyczne prawo narodu żydowskiego oraz na uchwałę ONZ z 29 listopada 1947 r. Otwierała kraj dla imigracji żydowskiej i obiecywała równe prawa bez względu na religię, rasę i płeć. Arabskich mieszkańców wzywała do zachowania pokoju i udziału w budowie państwa, a konstytucję zapowiadała do 1 października 1948 r. Podpisało ją 37 członków Rady Ludowej, która stała się tymczasowym parlamentem, a Ben Gurion został premierem i ministrem obrony. Kilkanaście minut po północy prezydent Harry Truman uznał nowy rząd de facto, a 17 maja państwo oficjalnie uznał Związek Radziecki. Państwa arabskie nie uznały proklamacji i następnego dnia ich wojska wkroczyły do Palestyny. Dla Żydów było to odzyskanie własnej państwowości, natomiast Palestyńczycy wiążą tę datę z utratą kraju i wspominają jako Nakbę.",
+   "opisZrodla": "1) [The Declaration of the Establishment of the State of Israel, 14 maja 1948 r., Avalon Project, Yale Law School](https://avalon.law.yale.edu/20th_century/israel.asp); 2) [J. Kimche, Seven Fallen Pillars, Martin Secker and Warburg, Londyn 1950, s. 226-227](https://archive.org/details/dli.ernet.536964); 3) [Newsweek, Nowy Jork, 24 maja 1948 r.](https://archive.org/details/sim_newsweek-us_1948-05-24_31_21); 4) [Developments of the Quarter: Comment and Chronology, „The Middle East Journal”, t. 2, nr 3, 1948, s. 333](https://archive.org/details/sim_middle-east-journal_1948-07_2_3); 5) [H. Sacher, Israel: The Establishment of a State, Weidenfeld and Nicolson, Londyn 1952, s. 226-227](https://archive.org/details/israeltheestabli006528mbp); 6) [The Economist, Londyn, 22 maja 1948 r.](https://archive.org/details/sim_economist_1948-05-22_154_5465); 7) [Palestine War, Interactive Encyclopedia of the Palestine Question, Institute for Palestine Studies](https://palquest.palestine-studies.org/en/highlight/31109/iv-palestine-war-and-nakba)"
+  },
+  {
+   "id": "zw92-2-2",
+   "typ": "znacznik",
+   "nr": "92.2.2",
+   "nazwa": "Wejście armii arabskich",
+   "data": "15 maja - 11 czerwca 1948 r.",
+   "lat": 31.95,
+   "lng": 35,
+   "symbol": "inwazja",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Egipt",
+    "Transjordania",
+    "Irak",
+    "Syria",
+    "Liban"
+   ],
+   "opis": "15 maja 1948 r., dzień po proklamowaniu Państwa Izrael, do Palestyny wkroczyły regularne wojska Egiptu, Transjordanii, Iraku, Syrii i Libanu, a walki trwały do rozejmu 11 czerwca. Delegat egipski w Radzie Bezpieczeństwa ONZ tłumaczył, że jego kraj chce zaprowadzić prawo i porządek, a delegat Stanów Zjednoczonych mówił o naruszeniu pokoju. Naczelnym wodzem ogłosił się król Transjordanii Abdullah ibn al-Husajn, ale każda armia słuchała własnego dowództwa. Izraelski dziennikarz Jon Kimche obliczył siły arabskie na około 20 000 żołnierzy, z czego połowę wystawił Egipt. Hagana miała na papierze około 40 000 ludzi, lecz tylko część z nich była przeszkolona i uzbrojona, a dział i samolotów bojowych prawie nie posiadała. Egipcjanie szli wybrzeżem i przez Beer Szewę, Legion Arabski zajął Latrun i Stare Miasto w Jerozolimie, a Irakijczycy okolice Nablusu. Syryjczyków zatrzymano koło Jeziora Tyberiadzkiego, Libańczycy walczyli głównie o Malikijję, a Izraelczycy zajęli 17 maja Akkę. Państwa arabskie odrzuciły 26 maja pierwsze wezwanie Rady Bezpieczeństwa do przerwania ognia, a 1 czerwca przyjęły następne. Do rozejmu sama Syria naliczyła 133 zabitych i 151 rannych żołnierzy. Wojna domowa zmieniła się w międzypaństwową, plan dojścia do Hajfy do 21 maja upadł, a armie arabskie utrzymały głównie ziemie przyznane przez ONZ państwu arabskiemu.",
+   "opisZrodla": "1) [H. Sacher, Israel: The Establishment of a State, Weidenfeld and Nicolson, Londyn 1952, s. 246-268](https://archive.org/details/israeltheestabli006528mbp); 2) [J. Kimche, Seven Fallen Pillars, Martin Secker and Warburg, Londyn 1950, s. 230-247](https://archive.org/details/dli.ernet.536964); 3) [T. N. Dupuy, Elusive Victory: The Arab-Israeli Wars, 1947-1974, Harper & Row, Nowy Jork 1978, s. 43-66](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1793-1978-Dupuy-a-CLH.pdf); 4) [N. Lorch, Israel’s War of Independence 1947-1949, Hartmore House, Hartford 1968, s. 162-164](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1793-1961-Lorch-a-CLH.pdf); 5) [Developments of the Quarter: Comment and Chronology, „The Middle East Journal”, t. 2, nr 3, 1948, s. 332-333](https://archive.org/details/sim_middle-east-journal_1948-07_2_3); 6) [Developments of the Quarter: Comment and Chronology, „The Middle East Journal”, t. 2, nr 4, 1948, s. 458-460](https://archive.org/details/sim_middle-east-journal_1948-10_2_4); 7) [Syrian Army Movements and Casualties, raport CIA, 1948](https://archive.org/details/cia-readingroom-document-cia-rdp82-00457r001700230003-9); 8) [Palestine War, Interactive Encyclopedia of the Palestine Question, Institute for Palestine Studies](https://palquest.palestine-studies.org/en/highlight/31109/iv-palestine-war-and-nakba)",
+   "opisUwagi": "Liczebność stron jest sporna: Kimche podaje mniej niż 10 000 gotowych do walki Izraelczyków, Dupuy około 40 000 ludzi Hagany, a opracowania arabskie nawet 120 000. Łącznych strat z tych czterech tygodni źródła nie podają."
+  },
+  {
+   "id": "zw92-2-2a",
+   "typ": "ruch",
+   "nr": "92.2.2a",
+   "nazwa": "Armia egipska → wybrzeżem do Aszdod",
+   "data": "15-29 maja 1948 r.",
+   "pkt": [
+    [
+     31.132,
+     33.798
+    ],
+    [
+     31.273,
+     34.259
+    ],
+    [
+     31.34,
+     34.306
+    ],
+    [
+     31.508,
+     34.46
+    ],
+    [
+     31.669,
+     34.572
+    ],
+    [
+     31.767,
+     34.666
+    ]
+   ],
+   "kolor": "#f4ff81",
+   "rodzajRuchu": "wkroczenie",
+   "grubosc": 4,
+   "panstwa": [
+    "Egipt"
+   ],
+   "opis": "Od 15 do 29 maja 1948 r. główne siły egipskie przeszły wybrzeżem z Al-Arisz przez Gazę do arabskiego miasteczka Isdud, dziś Aszdod. Rząd w Kairze zdecydował o interwencji dopiero 14 maja, więc bataliony ruszyły bez rozpoznania przeciwnika. Korpusem dowodził gen. mjr Ahmad Ali al-Mawawi, a jego zastępcą był gen. bryg. Muhammad Nagib. Mieli około 7000 żołnierzy w pięciu batalionach piechoty, czołgi, 16 armat i kilkanaście myśliwców. Pierwszego dnia 6. Batalion bez powodzenia zaatakował kibuc Nirim pod Rafah, a inny oddział odparto pod Kfar Darom. Dowództwo ominęło te osiedla i zajęło bez walki Chan Junus oraz Gazę, zamieszkane przez Arabów. Na pięć dni marsz wstrzymała walka o kibuc Jad Mordechaj, po czym 1. Batalion obsadził Madżdal (dziś Aszkelon), a 9. Batalion ruszył do Isdud. Oficer sztabu 6. Batalionu Gamal Abd an-Naser wspominał, że dostał 1000 funtów na ser i oliwki dla żołnierzy, bo nie zapewniono im prowiantu. 29 maja czołówka stanęła w Isdud, 32 km od Tel Awiwu, a wojsko izraelskie zajęło okoliczne wsie i zagrodziło szosę na północ. Korpus okopał się tam z długimi liniami zaopatrzenia, a za jego plecami wciąż broniły się osiedla izraelskie.",
+   "opisZrodla": "1) [G. A. Nasser, Memoirs of the First Palestine War, „Journal of Palestine Studies”, t. 2, nr 2, Institute for Palestine Studies, 1973](https://digitalprojects.palestine-studies.org/jps/fulltext/38228); 2) [T. N. Dupuy, Elusive Victory: The Arab-Israeli Wars, 1947-1974, Harper & Row, Nowy Jork 1978, s. 43, 54-59](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1793-1978-Dupuy-a-CLH.pdf); 3) [H. Sacher, Israel: The Establishment of a State, Weidenfeld and Nicolson, Londyn 1952, s. 253-255](https://archive.org/details/israeltheestabli006528mbp); 4) [The Negev and the South, May 1948, według Sił Obronnych Izraela, Jewish Virtual Library](https://www.jewishvirtuallibrary.org/the-negev-and-the-south-may-1948); 5) [Developments of the Quarter: Comment and Chronology, „The Middle East Journal”, t. 2, nr 3, 1948, s. 333](https://archive.org/details/sim_middle-east-journal_1948-07_2_3)"
+  },
+  {
+   "id": "zw92-2-2b",
+   "typ": "ruch",
+   "nr": "92.2.2b",
+   "nazwa": "Druga kolumna egipska → Beer Szewa, Hebron, Betlejem",
+   "data": "15 maja - początek czerwca 1948 r.",
+   "pkt": [
+    [
+     30.88,
+     34.39
+    ],
+    [
+     31.252,
+     34.787
+    ],
+    [
+     31.41,
+     34.973
+    ],
+    [
+     31.529,
+     35.097
+    ],
+    [
+     31.705,
+     35.204
+    ]
+   ],
+   "kolor": "#f4ff81",
+   "rodzajRuchu": "wkroczenie",
+   "grubosc": 4,
+   "panstwa": [
+    "Egipt"
+   ],
+   "opis": "Od 15 maja do początku czerwca 1948 r. druga, lżejsza kolumna egipska przeszła z Al-Audży na granicy Synaju przez Beer Szewę do Hebronu i Betlejem. Miała osłonić marsz sił głównych, połączyć się z Legionem Arabskim i zaznaczyć, że południe Palestyny nie należy się samej Transjordanii. Dowodził nią ppłk Ahmad Abd al-Aziz, a szli z nim głównie ochotnicy, między innymi z Braci Muzułmanów, oraz regularna artyleria. Jego ludzie weszli do kraju już wcześniej i 10 maja bez powodzenia atakowali kibuc Kfar Darom. 17 maja czołówka dotarła do Beer Szewy, arabskiego miasta, które zajęto bez walki. 20 maja oddziały przeszły przez Hebron i stanęły w Betlejem, gdzie spotkały żołnierzy Legionu. Następnego dnia zdobyły kibuc Ramat Rachel na skraju Jerozolimy, ale Izraelczycy go odbili i odparli dalsze ataki. O władzę nad Betlejem i Hebronem spierali się odtąd dowódcy egipscy i transjordańscy. Kolumna zatrzymała się na wzgórzach pod Jerozolimą, a poprzeczna droga z Madżdal przez Faludżę i Bajt Dżibrin połączyła ją z wybrzeżem. Osiedla izraelskie na Negewie zostały odcięte od północy i dostawały zaopatrzenie głównie z powietrza.",
+   "opisZrodla": "1) [T. N. Dupuy, Elusive Victory: The Arab-Israeli Wars, 1947-1974, Harper & Row, Nowy Jork 1978, s. 43, 54-58, 63](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1793-1978-Dupuy-a-CLH.pdf); 2) [H. Sacher, Israel: The Establishment of a State, Weidenfeld and Nicolson, Londyn 1952, s. 253-258](https://archive.org/details/israeltheestabli006528mbp); 3) [J. Kimche, Seven Fallen Pillars, Martin Secker and Warburg, Londyn 1950, s. 238-240](https://archive.org/details/dli.ernet.536964); 4) [Fi zikra istiszhadihi: Ahmad Abd al-Aziz, batal harb Filastin 1948 (po arabsku), Dar al-Hilal, 22 sierpnia 2021 r.](https://darelhilal.com/News/918268.aspx); 5) [G. A. Nasser, Memoirs of the First Palestine War, „Journal of Palestine Studies”, t. 2, nr 2, Institute for Palestine Studies, 1973](https://digitalprojects.palestine-studies.org/jps/fulltext/38228)",
+   "opisUwagi": "Dupuy datuje walkę o Ramat Rachel na 21 maja, Sacher na 22 maja, a Dar al-Hilal na 24 maja, bo kibuc kilka razy przechodził z rąk do rąk."
+  },
+  {
+   "id": "zw92-2-2e",
+   "typ": "ruch",
+   "nr": "92.2.2e",
+   "nazwa": "Armia iracka → Naharajim, Nablus i Dżanin",
+   "data": "15 maja - 4 czerwca 1948 r.",
+   "pkt": [
+    [
+     32.644,
+     35.573
+    ],
+    [
+     32.62,
+     35.552
+    ],
+    [
+     32.103,
+     35.535
+    ],
+    [
+     32.221,
+     35.254
+    ],
+    [
+     32.312,
+     35.027
+    ],
+    [
+     32.461,
+     35.3
+    ]
+   ],
+   "kolor": "#80cbc4",
+   "rodzajRuchu": "wkroczenie",
+   "grubosc": 4,
+   "panstwa": [
+    "Irak"
+   ],
+   "opis": "Od 15 maja do 4 czerwca 1948 r. iracki korpus ekspedycyjny przeszedł z Transjordanii przez dolinę Jordanu w góry wokół Nablusu i obronił Dżanin. Według planu arabskiego miał przebić się od Jordanu przez Afulę do Hajfy. Dowodził nim gen. Nur ad-Din Mahmud, który na początku dysponował brygadą piechoty i batalionem pancernym. 15 maja Irakijczycy zajęli elektrownię wodną w Naharajim po transjordańskiej stronie rzeki i przeprawili się w bród na zachodni brzeg. W dwóch następnych dniach nie zdołali zdobyć osiedla Geszer i ponieśli tam ciężkie straty. Dowództwo skierowało ich więc na południe, przez mosty Damija i Allenby’ego do Nablusu. Wzmocnieni drugą brygadą piechoty i brygadą pancerną, uderzyli 25 maja na zachód i podeszli na 10 km do Netanji, gdzie 30 maja zatrzymała ich izraelska Brygada Aleksandroni. Na początku czerwca Izraelczycy weszli do Dżaninu, ale 3 i 4 czerwca wyparł ich stamtąd oddział ppłk. Umara Alego, wsparty lotnictwem. Relacja palestyńska mówi o 350 zabitych Żydach i 20 żołnierzach irackich, a Izraelczycy przyznali się do ciężkich strat bez podania liczby. Irakijczycy utrzymali trójkąt Nablus-Tulkarm-Dżanin do 1949 r. i zagrażali stamtąd wąskiemu pasowi wybrzeża.",
+   "opisZrodla": "1) [T. N. Dupuy, Elusive Victory: The Arab-Israeli Wars, 1947-1974, Harper & Row, Nowy Jork 1978, s. 50-52](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1793-1978-Dupuy-a-CLH.pdf); 2) [M. A. Abu Saada, Iraqi Role in Arab-Israeli Wars in Palestine, „The Journal of Academic Social Sciences”, nr 101, 2020, s. 438-454](https://www.researchgate.net/publication/339463098_IRAQI_ROLE_IN_ARAB-ISRAELI_WARS_IN_PALESTINE); 3) [Omar Ali Al-Birkdar: The Iraqi Officer Who Liberated Jenin, Noon Post, 12 listopada 2025 r.](https://english.noonpost.com/p/omar-ali-al-birkdar-the-iraqi-officer); 4) [H. Sacher, Israel: The Establishment of a State, Weidenfeld and Nicolson, Londyn 1952, s. 263-268](https://archive.org/details/israeltheestabli006528mbp); 5) [The Jewish Chronicle, Londyn, 21 maja 1948 r.](https://archive.org/details/sim_jewish-chronicle_the-jewish-chronicle_1948-05-21_4126); 6) [J. Kimche, Seven Fallen Pillars, Martin Secker and Warburg, Londyn 1950, s. 239](https://archive.org/details/dli.ernet.536964)"
+  },
+  {
+   "id": "zw92-2-2d",
+   "typ": "znacznik",
+   "nr": "92.2.2d",
+   "nazwa": "Syryjczycy pod Deganią",
+   "data": "15-21 maja 1948 r.",
+   "lat": 32.7055,
+   "lng": 35.575,
+   "symbol": "tarcza",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Syria"
+   ],
+   "opis": "Od 15 do 21 maja 1948 r. wojska syryjskie nacierały na południe od Jeziora Tyberiadzkiego i zostały zatrzymane pod kibucami Degania Alef i Degania Bet. Pierwotnie miały wejść od strony Libanu, ale już po rozpoczęciu wojny przerzucono je na odcinek Samach. Natarcie prowadziła 1. Brygada płk. Abd al-Wahhaba al-Hakima z czołgami i artylerią, a 18 maja dowodzenie przejął płk Husni az-Zaim. Osadnicy i oddziały Hagany mieli przeciw nim granatniki przeciwpancerne i butelki z benzyną. Po dwudniowym ostrzale Izraelczycy opuścili 18 maja Samach z dużymi stratami, a Syryjczycy zajęli też kibuce Szaar ha-Golan i Massada. 20 maja samochody pancerne i czołgi wdarły się do Deganii Alef, gdzie część z nich podpalili obrońcy. Dowództwo izraelskie przysłało tam całą swoją artylerię polową, dwa działa kalibru 65 mm bez celowników. Pod ich ogniem Syryjczycy, którym kończyła się amunicja, wycofali się i zostawili trzy czołgi i cztery samochody pancerne. Historyk Joshua Landis ocenia ich straty na około 300 zabitych i rannych. Prezydent Syrii Szukri al-Kuwatli zdymisjonował po tej porażce ministra obrony i szefa sztabu, a droga na Nazaret pozostała zamknięta.",
+   "opisZrodla": "1) [T. N. Dupuy, Elusive Victory: The Arab-Israeli Wars, 1947-1974, Harper & Row, Nowy Jork 1978, s. 47-50](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1793-1978-Dupuy-a-CLH.pdf); 2) [H. Sacher, Israel: The Establishment of a State, Weidenfeld and Nicolson, Londyn 1952, s. 265](https://archive.org/details/israeltheestabli006528mbp); 3) [J. Kimche, Seven Fallen Pillars, Martin Secker and Warburg, Londyn 1950, s. 240-241](https://archive.org/details/dli.ernet.536964); 4) [J. Landis, Syria and the 1948 War in Palestine, rozszerzona wersja rozdziału z tomu Rewriting the Palestine War, Cambridge University Press, 2001](https://joshualandis.oucreate.com/Syria_1948.htm); 5) [N. Lorch, Israel’s War of Independence 1947-1949, Hartmore House, Hartford 1968, s. 164](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1793-1961-Lorch-a-CLH.pdf)"
+  },
+  {
+   "id": "zw92-2-2f",
+   "typ": "znacznik",
+   "nr": "92.2.2f",
+   "nazwa": "Legion Arabski i Dzielnica Żydowska w Jerozolimie",
+   "data": "15-28 maja 1948 r.",
+   "lat": 31.7753,
+   "lng": 35.2316,
+   "symbol": "oblezenie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Transjordania"
+   ],
+   "opis": "Od 15 do 28 maja 1948 r. transjordański Legion Arabski walczył o Jerozolimę i zmusił do kapitulacji Dzielnicę Żydowską na Starym Mieście. Po wyjściu Brytyjczyków oddziały żydowskie zajęły większość miasta poza murami, ale około 1700 mieszkańców dzielnicy było oblężonych od zimy. Dowódca Legionu gen. John Glubb nie chciał walk ulicznych, lecz król Abdullah ibn al-Husajn kazał 17 maja wejść do miasta. Dzielnicy broniło około 200 ludzi Hagany i 100 z Irgunu. Legion odebrał Szajch Dżarrah, a od 18 maja jego żołnierze pod dowództwem mjr. Abdullaha at-Talla walczyli wewnątrz murów razem z miejscowymi Arabami. 19 maja oddział Palmachu wdarł się przez Bramę Syjońską i wprowadził 80 ludzi, ale przejścia nie utrzymano. Szturm Legionu na hospicjum Notre Dame, zasłaniające nowe miasto, załamał się 24 maja. 28 maja po południu wyczerpani obrońcy skapitulowali, a około 300 mężczyzn poszło do niewoli. Kobiety, dzieci i starcy przeszli pod opieką Czerwonego Krzyża na stronę żydowską, prasa podała 64 poległych obrońców, a wojsko jordańskie 14 własnych. Większość synagog dzielnicy zniszczono, na Starym Mieście nie został żaden Żyd, a miasto pozostało podzielone.",
+   "opisZrodla": "1) [H. Sacher, Israel: The Establishment of a State, Weidenfeld and Nicolson, Londyn 1952, s. 256-262](https://archive.org/details/israeltheestabli006528mbp); 2) [M. Hughes, The Conduct of Operations: Glubb Pasha, the Arab Legion, and the First Arab-Israeli War, 1948-49, „War in History”, t. 26, nr 4, 2019, s. 540-550](https://bura.brunel.ac.uk/bitstream/2438/16047/6/FullText.pdf); 3) [Wojna 1948 r. (po arabsku), Dowództwo Naczelne Jordańskich Sił Zbrojnych](https://www.jaf.mil.jo/ContentstemplateC/war_of_1948ar.aspx); 4) [The Jewish Chronicle, Londyn, 4 czerwca 1948 r.](https://archive.org/details/sim_jewish-chronicle_the-jewish-chronicle_1948-06-04_4128); 5) [The Jewish Chronicle, Londyn, 11 czerwca 1948 r.](https://archive.org/details/sim_jewish-chronicle_the-jewish-chronicle_1948-06-11_4129); 6) [T. N. Dupuy, Elusive Victory: The Arab-Israeli Wars, 1947-1974, Harper & Row, Nowy Jork 1978, s. 53-54, 61-63](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1793-1978-Dupuy-a-CLH.pdf)",
+   "opisUwagi": "Liczbę jeńców podaje się od 294 (prasa żydowska) do 350 (armia jordańska), a poległych obrońców od 64 do 300. Dupuy datuje zajęcie Szajch Dżarrah na 15 maja, Sacher na 16 maja, a Hughes na 19 maja."
+  },
+  {
+   "id": "zw92-2-2c",
+   "typ": "znacznik",
+   "nr": "92.2.2c",
+   "nazwa": "Obrona Jad Mordechaj",
+   "data": "19-24 maja 1948 r.",
+   "lat": 31.5886,
+   "lng": 34.5583,
+   "symbol": "tarcza",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Izrael"
+   ],
+   "opis": "Od 19 do 24 maja 1948 r. kibuc Jad Mordechaj, położony kilkanaście kilometrów na północ od Gazy, bronił się przed armią egipską maszerującą na Tel Awiw. Osiedle leżało tuż przy szosie nadmorskiej, więc kolumna nie mogła zostawić go na tyłach. Atakowały dwa bataliony piechoty, batalion pancerny i pułk artylerii korpusu gen. mjr. Ahmada Alego al-Mawawiego. Broniła się najwyżej kompania osadników wzmocniona żołnierzami izraelskiej Brygady Negew, uzbrojona w broń ręczną i granaty. 19 maja obrońcy odparli kilka szturmów, z których część zakończyła się walką wręcz. Kilka razy długo wstrzymywali ogień, aż piechota podeszła pod samo ogrodzenie. 22 maja zameldowali, że są wyczerpani, i poprosili o posiłki albo o zabranie kobiet i rannych, a dzień później Egipcjanie znów uderzyli z czołgami. Przed świtem 24 maja załoga opuściła zniszczony kibuc i przeszła do osiedla Gewaram. „The Jewish Chronicle” podał 24 zabitych Żydów i 400 Egipcjan, a egipski oficer Gamal Abd an-Naser wspominał, że radio w Kairze ogłosiło zdobycie kibucu, gdy szpital w Gazie wciąż przyjmował rannych. Pięć dni zwłoki pozwoliło Izraelczykom przygotować linię obrony na północ od Isdud.",
+   "opisZrodla": "1) [The Negev and the South, May 1948, według Sił Obronnych Izraela, Jewish Virtual Library](https://www.jewishvirtuallibrary.org/the-negev-and-the-south-may-1948); 2) [T. N. Dupuy, Elusive Victory: The Arab-Israeli Wars, 1947-1974, Harper & Row, Nowy Jork 1978, s. 57](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1793-1978-Dupuy-a-CLH.pdf); 3) [H. Sacher, Israel: The Establishment of a State, Weidenfeld and Nicolson, Londyn 1952, s. 254](https://archive.org/details/israeltheestabli006528mbp); 4) [The Jewish Chronicle, Londyn, 4 czerwca 1948 r.](https://archive.org/details/sim_jewish-chronicle_the-jewish-chronicle_1948-06-04_4128); 5) [G. A. Nasser, Memoirs of the First Palestine War, „Journal of Palestine Studies”, t. 2, nr 2, Institute for Palestine Studies, 1973](https://digitalprojects.palestine-studies.org/jps/fulltext/38228)",
+   "opisUwagi": "Liczba 400 poległych Egipcjan pochodzi ze źródeł izraelskich, strona egipska jej nie potwierdziła. Dupuy pisze, że załoga wycofała się do Nirim, a Sacher podaje jako dzień upadku 23 maja."
+  },
+  {
+   "id": "zw92-2-2g",
+   "typ": "znacznik",
+   "nr": "92.2.2g",
+   "nazwa": "Pierwsze izraelskie myśliwce i walki pod Aszdod",
+   "data": "29 maja - 3 czerwca 1948 r.",
+   "lat": 31.7667,
+   "lng": 34.6661,
+   "symbol": "lotnictwo",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Izrael"
+   ],
+   "opis": "29 maja 1948 r. cztery izraelskie myśliwce Avia S-199 wykonały pierwszy lot bojowy i zaatakowały kolumnę egipską pod Isdud, dziś Aszdod. Do tego dnia Egipcjanie niemal codziennie bombardowali Tel Awiw, bo Izrael miał tylko lekkie samoloty i brakowało mu dział przeciwlotniczych. Maszyny, czechosłowacką odmianę niemieckiego Messerschmitta 109, przywieziono w częściach samolotami transportowymi. Grupę prowadził amerykański ochotnik Lou Lenart, a lecieli z nim Modi Alon, Ezer Weizman i Eddie Cohen. Ogień z ziemi strącił samolot Cohena, który zginął, uszkodził maszynę Lenarta, a Alon rozbił swoją przy lądowaniu. Następnego dnia Weizman i Milton Rubenfeld uderzyli na kolumnę iracką koło Kfar Jona, a Rubenfeld musiał skakać ze spadochronem. W nocy z 2 na 3 czerwca Brygada Giwati i batalion byłych członków Irgunu zaatakowały Egipcjan w Isdud. Natarcie się nie udało i kosztowało około 400 zabitych i rannych Izraelczyków. Wieczorem 3 czerwca Alon zestrzelił nad okolicą Tel Awiwu dwa egipskie bombowce C-47, co było pierwszym zwycięstwem powietrznym Izraela. Korpus egipski okopał się w Isdud i nie ruszył dalej na północ.",
+   "opisZrodla": "1) [S. Simon, The Israeli Air Force in the War of Independence, World Machal](https://www.machal.org.il/air-force/the-israeli-air-force-iaf-in-the-war-of-independence/); 2) [T. N. Dupuy, Elusive Victory: The Arab-Israeli Wars, 1947-1974, Harper & Row, Nowy Jork 1978, s. 57-59](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1793-1978-Dupuy-a-CLH.pdf); 3) [G. A. Nasser, Memoirs of the First Palestine War, „Journal of Palestine Studies”, t. 2, nr 2, Institute for Palestine Studies, 1973](https://digitalprojects.palestine-studies.org/jps/fulltext/38228); 4) [J. Kimche, Seven Fallen Pillars, Martin Secker and Warburg, Londyn 1950, s. 242](https://archive.org/details/dli.ernet.536964); 5) [H. Sacher, Israel: The Establishment of a State, Weidenfeld and Nicolson, Londyn 1952, s. 217, 254-255](https://archive.org/details/israeltheestabli006528mbp)",
+   "opisUwagi": "Skuteczność nalotu z 29 maja oceniają głównie źródła izraelskie, a Naser o niej nie wspomina."
+  },
+  {
+   "id": "zw92-2-11",
+   "typ": "znacznik",
+   "nr": "92.2.11",
+   "nazwa": "Zdobycie Akki",
+   "data": "16-17 maja 1948 r.",
+   "lat": 32.9281,
+   "lng": 35.0818,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Izrael"
+   ],
+   "opis": "W nocy z 16 na 17 maja 1948 r. wojska izraelskie zdobyły Akkę, arabskie miasto portowe nad zatoką na północ od Hajfy. Przed wojną mieszkało w nim 8000 osób, a plan podziału ONZ przewidywał je dla państwa arabskiego. Atak był częścią operacji Ben-Ami, w której Brygada „Karmeli” płk. Mosze Karmela miała opanować wybrzeże aż do granicy libańskiej. Odcięta od pomocy załoga broniła się w posterunku policji nad morzem i w murach Starego Miasta. Sztab radził rozważyć samo oblężenie, ale Karmel schował depeszę do kieszeni i uderzył. Miasto ostrzelano ze Wzgórza Napoleona i z małych okrętów, a przez głośnik wzywano mieszkańców do poddania się. W nocy wyszedł z murów ksiądz z pytaniem o warunki, a po kilku godzinach przyniósł zgodę arabskich notabli. Akka musiała oddać całą broń, a ochotnicy spoza Palestyny trafiali do niewoli. Większość ludności uciekła do Libanu, a brygada zajęła po kilku dniach wsie Al-Kabri i An-Nahr oraz przejście graniczne Ras an-Nakura. Izrael opanował w ten sposób całe wybrzeże zachodniej Galilei i zamknął drogę ewentualnego natarcia z Libanu.",
+   "opisZrodla": "1) [H. Sacher, Israel: The Establishment of a State, Weidenfeld and Nicolson, Londyn 1952, s. 234, 244-245](https://archive.org/details/israeltheestabli006528mbp); 2) [Operation Ben-Ami, Interactive Encyclopedia of the Palestine Question, Institute for Palestine Studies](https://www.palquest.org/en/militaryoperations/25277/operation-ben-ami); 3) [The Jewish Chronicle, Londyn, 21 maja 1948 r.](https://archive.org/details/sim_jewish-chronicle_the-jewish-chronicle_1948-05-21_4126); 4) [T. N. Dupuy, Elusive Victory: The Arab-Israeli Wars, 1947-1974, Harper & Row, Nowy Jork 1978, s. 46](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1793-1978-Dupuy-a-CLH.pdf); 5) [Newsweek, Nowy Jork, 31 maja 1948 r.](https://archive.org/details/sim_newsweek-us_1948-05-31_31_22)",
+   "opisUwagi": "Dupuy podaje 17 maja, „Newsweek” 18 maja, a „The Jewish Chronicle” pisze o 22 godzinach ciężkich walk. Strat obu stron źródła nie podają."
+  },
+  {
+   "id": "zw92-2-3",
+   "typ": "znacznik",
+   "nr": "92.2.3",
+   "nazwa": "Bitwy o Latrun",
+   "data": "25 maja - 18 lipca 1948 r.",
+   "lat": 31.8319,
+   "lng": 34.9814,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Izrael",
+    "Transjordania"
+   ],
+   "opis": "Od 25 maja do 18 lipca 1948 r. wojsko izraelskie kilka razy szturmowało Latrun, punkt zajęty przez transjordański Legion Arabski na szosie z Tel Awiwu do Jerozolimy. Skrzyżowanie dróg, fort policyjny i przepompownia rozstrzygały o dostawach dla oblężonej żydowskiej części miasta. Premier Izraela Dawid Ben Gurion kazał uderzyć mimo zastrzeżeń szefa operacji Jigaela Jadina. Pozycji bronił 4. Pułk Legionu płk. Habisa al-Madżalego, wsparty artylerią ze wzgórz. 25 maja nowa 7. Brygada płk. Szlomo Szamira i batalion Brygady Aleksandroni ruszyły o kilka godzin za późno i poniosły klęskę. W nocy na 31 maja batalion mjr. Chaima Laskowa doszedł do fortu, ale saperzy cofnęli się pod ogniem. W nocy z 8 na 9 czerwca brygady Harel i Jiftach próbowały bez skutku zdobyć wzgórza od wschodu. W lipcu nie powiodło się ani okrążenie miejscowości 16 lipca, ani ostatni szturm z czołgami dwa dni później. Pierwszy atak kosztował życie co najmniej 73 Izraelczyków, wśród nich niedawnych imigrantów, a lipcowy 19. Latrun pozostało po stronie transjordańskiej, a zaopatrzenie Jerozolimy skierowano na objazd.",
+   "opisZrodla": "1) [T. N. Dupuy, Elusive Victory: The Arab-Israeli Wars, 1947-1974, Harper & Row, Nowy Jork 1978, s. 59, 64-66, 78](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1793-1978-Dupuy-a-CLH.pdf); 2) [Al-Latrun, Interactive Encyclopedia of the Palestine Question, Institute for Palestine Studies](https://www.palquest.org/en/place/16834/al-latrun); 3) [Wojna 1948 r. (po arabsku), Dowództwo Naczelne Jordańskich Sił Zbrojnych](https://www.jaf.mil.jo/ContentstemplateC/war_of_1948ar.aspx); 4) [M. Hughes, The Conduct of Operations: Glubb Pasha, the Arab Legion, and the First Arab-Israeli War, 1948-49, „War in History”, t. 26, nr 4, 2019, s. 549-550](https://bura.brunel.ac.uk/bitstream/2438/16047/6/FullText.pdf); 5) [J. Kimche, Seven Fallen Pillars, Martin Secker and Warburg, Londyn 1950, s. 243-245](https://archive.org/details/dli.ernet.536964); 6) [A. Isseroff, Lessons of the Battles of Latrun, MidEastWeb, 2003](http://www.mideastweb.org/latrun.htm)",
+   "opisUwagi": "Armia jordańska podaje 800 zabitych przeciwników w pierwszej bitwie i zaledwie kilku własnych, czego źródła izraelskie nie potwierdzają. Dupuy datuje zajęcie Latrun przez Legion na 17-19 maja, a armia jordańska na 22 maja."
+  },
+  {
+   "id": "zw92-2-4",
+   "typ": "znacznik",
+   "nr": "92.2.4",
+   "nazwa": "Powstanie Sił Obronnych Izraela",
+   "data": "26 maja 1948 r.",
+   "lat": 32.0628,
+   "lng": 34.7708,
+   "symbol": "rozkaz",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Izrael"
+   ],
+   "opis": "26 maja 1948 r. Rząd Tymczasowy Izraela wydał w Tel Awiwie rozporządzenie o utworzeniu Sił Obronnych Izraela, jedynej armii nowego państwa. Dotąd walczyły cztery części Hagany: Palmach, wojska polowe, obrona terytorialna i bataliony młodzieżowe, a obok nich Irgun i Lehi. Dokument podpisał Dawid Ben Gurion, premier i minister obrony. Przewidywał on siły lądowe, morskie i powietrzne, pobór w czasie zagrożenia oraz przysięgę na wierność państwu. Zakazywał też tworzenia i utrzymywania innych formacji zbrojnych. Lehi ogłosiło przyłączenie 30 maja, a Irgun 1 czerwca, lecz w Jerozolimie obie organizacje działały nadal osobno. Lewicowi dowódcy Palmachu chcieli armii bez stopni i musztry, ale Ben Gurion wybrał wzór brytyjski. Pod koniec czerwca wojsko złożyło przysięgę, sztabem kierował Jaakow Dori, a operacjami Jigael Jadin. Według brytyjskiego autora Harry’ego Sachera 18 procent żołnierzy stanowili ochotnicy z 52 krajów. Oddziały Irgunu w Jerozolimie rozwiązano we wrześniu, osobny sztab Palmachu w listopadzie i dopiero wtedy armia stała się jednolita.",
+   "opisZrodla": "1) [H. Sacher, Israel: The Establishment of a State, Weidenfeld and Nicolson, Londyn 1952, s. 270-276](https://archive.org/details/israeltheestabli006528mbp); 2) [T. N. Dupuy, Elusive Victory: The Arab-Israeli Wars, 1947-1974, Harper & Row, Nowy Jork 1978, s. 69-71](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1793-1978-Dupuy-a-CLH.pdf); 3) [J. Kimche, Seven Fallen Pillars, Martin Secker and Warburg, Londyn 1950, s. 233-238](https://archive.org/details/dli.ernet.536964); 4) [The Jewish Chronicle, Londyn, 4 czerwca 1948 r.](https://archive.org/details/sim_jewish-chronicle_the-jewish-chronicle_1948-06-04_4128); 5) [Developments of the Quarter: Comment and Chronology, „The Middle East Journal”, t. 2, nr 3, 1948, s. 333](https://archive.org/details/sim_middle-east-journal_1948-07_2_3); 6) [M. A. Abu Saada, Iraqi Role in Arab-Israeli Wars in Palestine, „The Journal of Academic Social Sciences”, nr 101, 2020, s. 438-454](https://www.researchgate.net/publication/339463098_IRAQI_ROLE_IN_ARAB-ISRAELI_WARS_IN_PALESTINE)",
+   "opisUwagi": "Rozporządzenie nosi datę 26 maja, ogłoszono je 28 maja, a w życie weszło na przełomie maja i czerwca. Siłę armii w lipcu CIA oceniała na prawie 98 000 ludzi razem z załogami osiedli, a opracowania arabskie podają 120 000 dla całej wojny."
+  },
+  {
+   "id": "zw92-2-1",
+   "typ": "znacznik",
+   "nr": "92.2.1",
+   "nazwa": "„Droga birmańska” do Jerozolimy",
+   "data": "maj - czerwiec 1948 r.",
+   "lat": 31.8136,
+   "lng": 34.9722,
+   "symbol": "zboze",
+   "kolor": "#ffab40",
+   "panstwa": [
+    "Izrael"
+   ],
+   "opis": "Na przełomie maja i czerwca 1948 r. Izraelczycy zbudowali w górach na zachód od Jerozolimy „Drogę birmańską”, która ominęła odcinek szosy pod Latrun zajęty przez transjordański Legion Arabski. Żydowska część Jerozolimy od połowy kwietnia nie dostawała konwojów z żywnością, a wodociąg z nizin przestał działać. Objazd zalecił płk David „Mickey” Marcus, amerykański ochotnik, który 28 maja objął dowództwo na odcinku jerozolimskim. Sztab izraelski zatwierdził jego plan 1 czerwca. Trasa odchodziła od szosy koło Dajr Muhajsin i wracała do niej w wąwozie Bab al-Wad, a wojsko zajęło leżące przy niej wsie Bajt Dżiz i Bajt Susin i usunęło z nich mieszkańców. Kilkuset ochotników kuło skałę przeważnie nocą i prawie bez ciężkich maszyn, żeby nie ściągnąć ognia artylerii. Zanim skończyli, najpilniejsze ładunki przenosili tragarze i muły. 8 czerwca ciężkie działa Legionu ostrzelały drogę, lecz dwa dni później przejechał nią pierwszy konwój. W pierwszych dniach rozejmu do miasta dotarły tędy 46 ciężarówek z żywnością, które ominęły punkt kontrolny ONZ. Wzdłuż objazdu położono też rurociąg, a 1 grudnia otwarto dalej na południe lepszą „Drogę Odwagi”.",
+   "opisZrodla": "1) [H. Sacher, Israel: The Establishment of a State, Weidenfeld and Nicolson, Londyn 1952, s. 260-262](https://archive.org/details/israeltheestabli006528mbp); 2) [T. N. Dupuy, Elusive Victory: The Arab-Israeli Wars, 1947-1974, Harper & Row, Nowy Jork 1978, s. 64-66](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1793-1978-Dupuy-a-CLH.pdf); 3) [Bayt Jiz, Interactive Encyclopedia of the Palestine Question, Institute for Palestine Studies](https://www.palquest.org/en/place/16955/bayt-jiz); 4) [The Jewish Chronicle, Londyn, 2 lipca 1948 r.](https://archive.org/details/sim_jewish-chronicle_the-jewish-chronicle_1948-07-02_4132); 5) [Developments of the Quarter: Comment and Chronology, „The Middle East Journal”, t. 2, nr 4, 1948, s. 460-461](https://archive.org/details/sim_middle-east-journal_1948-10_2_4); 6) [Newsweek, Nowy Jork, 31 maja 1948 r.](https://archive.org/details/sim_newsweek-us_1948-05-31_31_22)"
+  },
+  {
+   "id": "zw92-2-5",
+   "typ": "ruch",
+   "nr": "92.2.5",
+   "nazwa": "Broń z Czechosłowacji → Izrael",
+   "data": "marzec - sierpień 1948 r.",
+   "pkt": [
+    [
+     50.327,
+     13.546
+    ],
+    [
+     41.919,
+     8.738
+    ],
+    [
+     42.441,
+     19.263
+    ],
+    [
+     31.861,
+     34.823
+    ]
+   ],
+   "kolor": "#b0bec5",
+   "rodzajRuchu": "lotniczy",
+   "grubosc": 5,
+   "panstwa": [
+    "Czechosłowacja",
+    "Izrael"
+   ],
+   "opis": "Od marca do sierpnia 1948 r. Czechosłowacja dostarczała broń żydowskim siłom w Palestynie, a po 14 maja Izraelowi, drogą morską i mostem powietrznym z lotniska w Żatcu. Stany Zjednoczone nie wydawały zezwoleń na wywóz broni, a od końca maja obowiązywał też zakaz ONZ. Zakupy prowadziła Hagana, a jej samoloty transportowe C-46 pochodziły ze Stanów Zjednoczonych i latały z zagranicznymi ochotnikami. Pierwszy samolot z karabinami wylądował na południe od Tel Awiwu 31 marca, a następnego dnia przypłynął jeden statek. Przywiózł on 4500 karabinów i 200 karabinów maszynowych, które wzmocniły kwietniowe natarcie Hagany. Myśliwce Avia S-199, kupione w liczbie 25, rozbierano na części i wożono z międzylądowaniem w Ajaccio na Korsyce, a później w Jugosławii. Jeden z nich rozbił się 23 maja we mgle, a nawigator Mosze Rosenbaum zginął. Przez Żatec przeszły też trzy bombowce B-17, które w drodze do Izraela 15 lipca zrzuciły bomby na Kair i Rafah. CIA oceniła, że Praga działała za zgodą Moskwy, ale głównie dla dewiz, bo rozmawiała także z krajami arabskimi. Pod naciskiem Waszyngtonu i Londynu most zamknięto 12 sierpnia, ale broń, za którą zapłacono łącznie około 12 mln dolarów, płynęła dalej morzem.",
+   "opisZrodla": "1) [S. Simon, The Israeli Air Force in the War of Independence, World Machal](https://www.machal.org.il/air-force/the-israeli-air-force-iaf-in-the-war-of-independence/); 2) [Weekly Intelligence Summary No. 37, CIA, Transportation Group, 9 listopada 1948 r.](https://archive.org/details/cia-readingroom-document-cia-rdp78-01617a005000010037-5); 3) [H. Sacher, Israel: The Establishment of a State, Weidenfeld and Nicolson, Londyn 1952, s. 272](https://archive.org/details/israeltheestabli006528mbp); 4) [The Czechoslovak Arms Deals, Stowarzyszenie Palyam](https://www.palyam.org/About_us/displaySOHarticle.php?name=The+Czechoslovak+Arms+Deals&id=t00153&bl=b00153); 5) [J. Kimche, Seven Fallen Pillars, Martin Secker and Warburg, Londyn 1950, s. 214, 242](https://archive.org/details/dli.ernet.536964); 6) [T. Habermann, Československo a Izrael 1947-1949: léta přátelství, praca magisterska, Uniwersytet Karola, 2011, streszczenie](https://invenio.nusl.cz/record/300420?ln=en); 7) [T. N. Dupuy, Elusive Victory: The Arab-Israeli Wars, 1947-1974, Harper & Row, Nowy Jork 1978, s. 69](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1793-1978-Dupuy-a-CLH.pdf)",
+   "opisUwagi": "Pierwsze lądowanie 31 marca Palyam umieszcza w Bajt Daras, a Machal w Akir. CIA pisała jeszcze w listopadzie 1948 r. o tajnych lotach z czechosłowackich lotnisk wojskowych."
+  },
+  {
+   "id": "zw92-2-10",
+   "typ": "znacznik",
+   "nr": "92.2.10",
+   "nazwa": "Syryjski przyczółek w Miszmar ha-Jarden",
+   "data": "6 czerwca - 18 lipca 1948 r.",
+   "lat": 33.005,
+   "lng": 35.5989,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Syria"
+   ],
+   "opis": "Od 6 czerwca do 18 lipca 1948 r. wojska syryjskie walczyły o Miszmar ha-Jarden, osiedle izraelskie przy moście na Jordanie na północ od Jeziora Tyberiadzkiego. Po klęsce pod Deganią Syria chciała przeciąć jedyną drogę do osiedli wysuniętych daleko na północ Galilei i połączyć się z Libańczykami. 2. Brygada płk. Kawasa nie zdołała sforsować rzeki 6 czerwca. 10 czerwca, w przeddzień rozejmu, przeprawiła się pod osłoną czołgów i artylerii i zdobyła osiedle. Podczas czterotygodniowej przerwy obie strony kopały umocnienia. W nocy z 9 na 10 lipca Izraelczycy rozpoczęli operację Barosz, która miała odciąć przyczółek z dwóch stron. Jedna kolumna przepłynęła jezioro Hula, a druga próbowała przekroczyć Jordan, lecz przed świtem przeszła tylko połowa ludzi. Syryjczycy ruszyli do kontrataku z czołgami, bateriami dalekiego zasięgu i lotnictwem, więc oddziały zza rzeki musiano wycofać. Do drugiego rozejmu obie strony poniosły ciężkie straty, a linia prawie się nie zmieniła. Był to jedyny większy skrawek ziemi przyznanej Izraelowi, który utrzymała Syria, i dlatego stał się głównym sporem w późniejszych rokowaniach o rozejm.",
+   "opisZrodla": "1) [H. Sacher, Israel: The Establishment of a State, Weidenfeld and Nicolson, Londyn 1952, s. 266, 281-284](https://archive.org/details/israeltheestabli006528mbp); 2) [T. N. Dupuy, Elusive Victory: The Arab-Israeli Wars, 1947-1974, Harper & Row, Nowy Jork 1978, s. 49-50](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1793-1978-Dupuy-a-CLH.pdf); 3) [J. Landis, Syria and the 1948 War in Palestine, rozszerzona wersja rozdziału z tomu Rewriting the Palestine War, Cambridge University Press, 2001](https://joshualandis.oucreate.com/Syria_1948.htm); 4) [The Jewish Chronicle, Londyn, 16 lipca 1948 r.](https://archive.org/details/sim_jewish-chronicle_the-jewish-chronicle_1948-07-16_4134); 5) [Developments of the Quarter: Comment and Chronology, „The Middle East Journal”, t. 2, nr 4, 1948, s. 460-463](https://archive.org/details/sim_middle-east-journal_1948-10_2_4); 6) [Syrian Army Movements and Casualties, raport CIA, 1948](https://archive.org/details/cia-readingroom-document-cia-rdp82-00457r001700230003-9)",
+   "opisUwagi": "Dupuy datuje zdobycie osiedla na 10 czerwca, Sacher na 11 czerwca, a prasa żydowska twierdziła, że nastąpiło to już po rozpoczęciu rozejmu."
+  },
+  {
+   "id": "zw92-2-6",
+   "typ": "znacznik",
+   "nr": "92.2.6",
+   "nazwa": "Pierwszy rozejm i mediacja Bernadotte’a",
+   "data": "11 czerwca - 9 lipca 1948 r.",
+   "lat": 36.441,
+   "lng": 28.2225,
+   "symbol": "rozmowy",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "ONZ"
+   ],
+   "opis": "11 czerwca 1948 r. wszedł w życie czterotygodniowy rozejm między Izraelem a państwami arabskimi, wynegocjowany przez mediatora ONZ Folkego Bernadotte’a. Wezwała do niego 29 maja Rada Bezpieczeństwa, a po prawie miesiącu walk obie strony były wyczerpane. Szwedzki hrabia miał kwaterę na Rodos, a pomagał mu Ralph Bunche z sekretariatu ONZ. Warunki zabraniały sprowadzania oddziałów i broni, a imigranci w wieku poborowym mieli być trzymani w obozach pod nadzorem. Linii frontów od Libanu po Negew pilnowało na początku tylko 63 obserwatorów z Belgii, Francji i Stanów Zjednoczonych. ONZ zarejestrowała około 500 zajść, a za poważne naruszenia uznała sprawę statku „Altalena”, ostrzelanie konwojów przez Egipcjan i odcięcie wodociągu do Jerozolimy. 28 czerwca Bernadotte zaproponował unię Izraela i Transjordanii, w której Arabowie dostaliby Jerozolimę i Negew, a Izrael zachodnią Galileę. Obie strony odrzuciły plan w pierwszych dniach lipca. Izrael zgodził się przedłużyć rozejm, a Liga Arabska odmówiła, więc walki wróciły 9 lipca, a część starć zaczęła się dzień wcześniej. Według CIA przerwa dała Izraelowi czas na szkolenie i zakup ciężkiej broni, a armie arabskie zyskały niewiele.",
+   "opisZrodla": "1) [Progress Report of the United Nations Mediator on Palestine: Supervision of the Two Truces, ONZ, 16 września 1948 r., pkt 1-3, 35-52](https://www.un.org/unispal/document/auto-insert-184863); 2) [Yearbook of the United Nations 1947-48, ONZ, Lake Success 1949, s. 307-310](https://archive.org/details/in.ernet.dli.2015.125725); 3) [Developments of the Quarter: Comment and Chronology, „The Middle East Journal”, t. 2, nr 4, 1948, s. 458-463](https://archive.org/details/sim_middle-east-journal_1948-10_2_4); 4) [Possible Developments from the Palestine Truce, ORE 38-48, CIA, 27 lipca 1948 r., s. 5](https://archive.org/details/cia-readingroom-document-0000258352); 5) [H. Sacher, Israel: The Establishment of a State, Weidenfeld and Nicolson, Londyn 1952, s. 268, 276-277](https://archive.org/details/israeltheestabli006528mbp); 6) [J. Kimche, Seven Fallen Pillars, Martin Secker and Warburg, Londyn 1950, s. 245-248](https://archive.org/details/dli.ernet.536964)",
+   "opisUwagi": "Bernadotte podał jako dzień wygaśnięcia rozejmu 9 lipca, a kronika „The Middle East Journal” 8 lipca."
+  },
+  {
+   "id": "zw92-2-7",
+   "typ": "znacznik",
+   "nr": "92.2.7",
+   "nazwa": "Sprawa statku „Altalena”",
+   "data": "20-22 czerwca 1948 r.",
+   "lat": 32.08,
+   "lng": 34.765,
+   "symbol": "statek",
+   "kolor": "#40c4ff",
+   "panstwa": [
+    "Izrael",
+    "Irgun"
+   ],
+   "opis": "Od 20 do 22 czerwca 1948 r. armia izraelska siłą przerwała wyładunek broni, którą żydowska organizacja Irgun sprowadziła na statku „Altalena”. Jednostka wypłynęła 11 czerwca z francuskiego Port-de-Bouc z około 900 pasażerami, 5000 karabinów i 250 ręcznymi karabinami maszynowymi. Irgun wchodził właśnie w skład armii, ale jego przywódca Menachem Begin chciał, by część broni dostali jego ludzie, zwłaszcza w Jerozolimie. Premier Dawid Ben Gurion uznał to za budowanie drugiej armii, a dostawa łamała też rozejm ONZ. 20 czerwca statek stanął pod Kfar Witkin na północ od Tel Awiwu, gdzie większość ludzi zeszła na brzeg. Następnego dnia Brygada Aleksandroni otoczyła plażę i postawiła ultimatum, a w strzelaninie zginęło sześciu ludzi Irgunu i dwóch żołnierzy. Statek z Beginem na pokładzie odpłynął do Tel Awiwu, gdzie 22 czerwca po południu wojskowe działo wywołało na nim pożar. Łącznie zginęło 16 członków Irgunu i trzech żołnierzy, a ponad 200 osób aresztowano. Dwóch ministrów podało się na krótko do dymisji, a Begin zakazał swoim ludziom walki z armią. Osobne bataliony Irgunu w wojsku zlikwidowano, a rząd potwierdził, że tylko on dysponuje siłą zbrojną.",
+   "opisZrodla": "1) [Y. Lapidot, The Altalena Affair, Jewish Virtual Library](https://jewishvirtuallibrary.org/history-wing/israeli-history/miscellaneous-2/the-altalena-affair); 2) [H. Sacher, Israel: The Establishment of a State, Weidenfeld and Nicolson, Londyn 1952, s. 274-275](https://archive.org/details/israeltheestabli006528mbp); 3) [The Jewish Chronicle, Londyn, 25 czerwca 1948 r.](https://archive.org/details/sim_jewish-chronicle_the-jewish-chronicle_1948-06-25_4131); 4) [Progress Report of the United Nations Mediator on Palestine: Supervision of the Two Truces, ONZ, 16 września 1948 r., pkt 36](https://www.un.org/unispal/document/auto-insert-184863); 5) [Developments of the Quarter: Comment and Chronology, „The Middle East Journal”, t. 2, nr 4, 1948, s. 461](https://archive.org/details/sim_middle-east-journal_1948-10_2_4); 6) [T. N. Dupuy, Elusive Victory: The Arab-Israeli Wars, 1947-1974, Harper & Row, Nowy Jork 1978, s. 70-71](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1793-1978-Dupuy-a-CLH.pdf)",
+   "opisUwagi": "Kronika „The Middle East Journal” podała po zajściu 12 zabitych i 40 rannych, a Lapidot, dawny członek Irgunu, 19 zabitych. ONZ uznała, że rząd Izraela nie jest całkiem wolny od odpowiedzialności za złamanie rozejmu."
+  },
+  {
+   "id": "zw92-2-8",
+   "typ": "znacznik",
+   "nr": "92.2.8",
+   "nazwa": "Operacja Dekel i zajęcie Nazaretu",
+   "data": "8-18 lipca 1948 r.",
+   "lat": 32.7019,
+   "lng": 35.3033,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Izrael"
+   ],
+   "opis": "Od 8 do 18 lipca 1948 r. wojsko izraelskie w operacji Dekel zajęło Nazaret i południe arabskiej Galilei. W mieście miał sztab Fauzi al-Kawukdżi, dowódca Arabskiej Armii Wyzwoleńczej, który w tym czasie atakował osiedle Sedżera przy drodze do Tyberiady. Izraelskim frontem północnym dowodził płk Mosze Karmel, a główne uderzenie wykonała 7. Brygada płk. Bena Dunkelmana, ochotnika z Kanady. Zaczęła od wsi na wschód od Akki, a w nocy z 13 na 14 lipca weszła do Szafa Amr. Al-Kawukdżi spodziewał się ataku z południa, tymczasem brygada zajęła 16 lipca Saffurijję i ruszyła na Nazaret od północy. Na szosie starła się z dziewięcioma samochodami pancernymi i sześć unieszkodliwiła. Wieczorem tego dnia miasto się poddało, a al-Kawukdżi wymknął się nocą na północ. Karmel zakazał żołnierzom rabunku i wchodzenia do kościołów. Dunkelman wspominał, że odmówił wykonania rozkazu wypędzenia mieszkańców, i rozkaz cofnięto, więc ludność Nazaretu w większości pozostała. Do rozejmu 18 lipca zajęto dalsze wsie i odblokowano Sedżerę, a w rękach arabskich została tylko środkowa i północna Galilea.",
+   "opisZrodla": "1) [H. Sacher, Israel: The Establishment of a State, Weidenfeld and Nicolson, Londyn 1952, s. 284-288](https://archive.org/details/israeltheestabli006528mbp); 2) [T. N. Dupuy, Elusive Victory: The Arab-Israeli Wars, 1947-1974, Harper & Row, Nowy Jork 1978, s. 85-86](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1793-1978-Dupuy-a-CLH.pdf); 3) [S. Flapan, The Palestinian Exodus of 1948, „Journal of Palestine Studies”, t. 16, nr 4, 1987, s. 14-15](https://www.palestine-studies.org/sites/default/files/attachments/jps-articles/exodus.pdf); 4) [J. Cook, Why Israel Has Silenced the 1948 Story of Nazareth’s Survival, Mondoweiss, 12 stycznia 2016 r.](https://mondoweiss.net/2016/01/silenced-nazareths-survival/); 5) [Developments of the Quarter: Comment and Chronology, „The Middle East Journal”, t. 2, nr 4, 1948, s. 463](https://archive.org/details/sim_middle-east-journal_1948-10_2_4); 6) [The Nakba, Interactive Encyclopedia of the Palestine Question, Institute for Palestine Studies](https://palquest.palestine-studies.org/en/highlight/160/nakba); 7) [The Jewish Chronicle, Londyn, 23 lipca 1948 r.](https://archive.org/details/sim_jewish-chronicle_the-jewish-chronicle_1948-07-23_4135)",
+   "opisUwagi": "Strat obu stron źródła nie podają, a prasa żydowska pisała o zdobyciu Nazaretu bez strat własnych."
+  },
+  {
+   "id": "zw92-2-9",
+   "typ": "znacznik",
+   "nr": "92.2.9",
+   "nazwa": "Operacja Danny: Lod i Ramla",
+   "data": "9-18 lipca 1948 r.",
+   "lat": 31.9519,
+   "lng": 34.8881,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Izrael"
+   ],
+   "opis": "Od 9 do 18 lipca 1948 r. wojsko izraelskie w operacji Danny zdobyło arabskie miasta Lod i Ramla oraz pobliskie lotnisko. Miasta leżały kilkanaście kilometrów od Tel Awiwu, ONZ przyznała je państwu arabskiemu, a schroniły się w nich tysiące uciekinierów z Jafy. Całością dowodził Jigal Allon, a sztabem operacyjnym kierował ppłk Icchak Rabin. Załogę Lod tworzyło 125 żołnierzy 5. Kompanii Legionu Arabskiego i miejscowi ochotnicy, bo gen. John Glubb uznał, że miast na równinie nie utrzyma. 10 lipca dwie grupy izraelskie zajęły lotnisko i zamknęły pierścień wokół obu miast. Zmotoryzowany batalion mjr. Mosze Dajana przejechał przez Lod, strzelając na boki, a wieczorem 11 lipca do centrum weszła piechota Brygady Jiftach. 12 lipca Ramla poddała się bez walki. Tego samego dnia do Lod wjechały samochody pancerne Legionu, a żołnierze izraelscy odpowiedzieli na strzały ogniem do mieszkańców na ulicach i do zatrzymanych w meczecie Dahmasz. Izraelskie dokumenty mówią o około 250 zabitych Arabach i 2-4 własnych żołnierzach, a źródła palestyńskie o ponad 400 ofiarach. Tel Awiw przestał być zagrożony od wschodu, ludność obu miast wypędzono, ale Latrun Izrael nie zdobył.",
+   "opisZrodla": "1) [H. Sacher, Israel: The Establishment of a State, Weidenfeld and Nicolson, Londyn 1952, s. 277-281](https://archive.org/details/israeltheestabli006528mbp); 2) [T. N. Dupuy, Elusive Victory: The Arab-Israeli Wars, 1947-1974, Harper & Row, Nowy Jork 1978, s. 75-78](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1793-1978-Dupuy-a-CLH.pdf); 3) [S. Munayyer, The Fall of Lydda, wstęp i przypisy W. Khalidi, „Journal of Palestine Studies”, t. 27, nr 4, 1998, s. 81-98](https://www.palquest.org/sites/default/files/The_Fall_of_Lydda.pdf); 4) [Lydda, 9-13 July 1948, Interactive Encyclopedia of the Palestine Question, Institute for Palestine Studies](http://www.palquest.org/en/highlight/24073/lydda-9-13-july-1948); 5) [B. Morris, The New Historiography: Israel Confronts Its Past, w: Making Israel, University of Michigan Press, 2007, s. 11-13](https://www.press.umich.edu/pdf/9780472115419-ch1.pdf); 6) [M. Hughes, The Conduct of Operations: Glubb Pasha, the Arab Legion, and the First Arab-Israeli War, 1948-49, „War in History”, t. 26, nr 4, 2019, s. 547-548](https://bura.brunel.ac.uk/bitstream/2438/16047/6/FullText.pdf)",
+   "opisUwagi": "Liczbę zabitych w meczecie Dahmasz podaje się od 80 do 176. Rajd Dajana Munayyer datuje na 10 lipca, a Dupuy na 11 lipca."
+  },
+  {
+   "id": "zw92-2-9a",
+   "typ": "ruch",
+   "nr": "92.2.9a",
+   "nazwa": "Mieszkańcy Lod i Ramli → wypędzenie w stronę Ramallah",
+   "data": "12-14 lipca 1948 r.",
+   "pkt": [
+    [
+     31.952,
+     34.888
+    ],
+    [
+     31.916,
+     34.985
+    ],
+    [
+     31.9,
+     35.204
+    ]
+   ],
+   "kolor": "#8bc34a",
+   "rodzajRuchu": "ewakuacja",
+   "grubosc": 4,
+   "panstwa": [
+    "Palestyńscy mieszkańcy Lod",
+    "Ramli"
+   ],
+   "opis": "Od 12 do 14 lipca 1948 r. wojsko izraelskie wypędziło z Lod i Ramli od 50 000 do 60 000 palestyńskich mieszkańców i uchodźców w stronę Ramallah. Rozkaz dla Lod, podpisany przez ppłk. Icchaka Rabina, mówił, że ludność trzeba usunąć szybko i bez względu na wiek. Podobne polecenie dostała w Ramli Brygada Kirjati, a historyk Benny Morris ustalił, że działo się to za zgodą sztabu generalnego lub rządu. Wielu ludzi z Ramli podwieziono autobusami i ciężarówkami pod linie Legionu Arabskiego. Mieszkańcy Lod poszli pieszo przez pola i wzgórza ku Barfilii i dalej na wschód. W cieniu było około 38 stopni, brakowało wody, a ludzie po drodze porzucali dobytek. Świadek Spiro Munajjir opisał posterunki, na których żołnierze rewidowali idących i odbierali im złoto oraz pieniądze. Palestyński historyk Arif al-Arif ocenił, że 350 osób zmarło z pragnienia i wyczerpania, a na miejscu w Lod zostało około tysiąca mieszkańców. Na widok uchodźców mieszkańcy Ramallah i wschodniej Jerozolimy obrzucali kamieniami żołnierzy Legionu za to, że nie obronili miast. Oficjalne izraelskie opracowania długo twierdziły, że ludność odeszła dobrowolnie, a cenzura usunęła opis wypędzenia ze wspomnień Rabina.",
+   "opisZrodla": "1) [S. Munayyer, The Fall of Lydda, wstęp i przypisy W. Khalidi, „Journal of Palestine Studies”, t. 27, nr 4, 1998, s. 81-82, 93-98](https://www.palquest.org/sites/default/files/The_Fall_of_Lydda.pdf); 2) [B. Morris, The New Historiography: Israel Confronts Its Past, w: Making Israel, University of Michigan Press, 2007, s. 11-13, 20](https://www.press.umich.edu/pdf/9780472115419-ch1.pdf); 3) [Lydda, 9-13 July 1948, Interactive Encyclopedia of the Palestine Question, Institute for Palestine Studies](http://www.palquest.org/en/highlight/24073/lydda-9-13-july-1948); 4) [T. N. Dupuy, Elusive Victory: The Arab-Israeli Wars, 1947-1974, Harper & Row, Nowy Jork 1978, s. 77](https://web.stanford.edu/group/tomzgroup/pmwiki/uploads/1793-1978-Dupuy-a-CLH.pdf); 5) [M. Hughes, The Conduct of Operations: Glubb Pasha, the Arab Legion, and the First Arab-Israeli War, 1948-49, „War in History”, t. 26, nr 4, 2019, s. 548](https://bura.brunel.ac.uk/bitstream/2438/16047/6/FullText.pdf)",
+   "opisUwagi": "Liczbę wypędzonych podaje się od 50 000 do 70 000, a razem z okolicznymi wsiami do 80 000. Liczba zmarłych w drodze jest szacunkiem, encyklopedia palestyńska wymienia około 1000 ofiar razem z zabitymi w mieście."
+  },
+  {
+   "id": "zw92-3-1",
+   "typ": "znacznik",
+   "nr": "92.3.1",
+   "nazwa": "Zabójstwo Folkego Bernadotte’a",
+   "data": "17 września 1948 r.",
+   "lat": 31.763,
+   "lng": 35.209,
+   "symbol": "zamach",
+   "kolor": "#69f0ae",
+   "panstwa": [
+    "Lehi"
+   ],
+   "opis": "17 września 1948 r. w dzielnicy Katamon w izraelskiej części Jerozolimy zamachowcy zastrzelili mediatora ONZ Folkego Bernadotte’a. Szwedzki hrabia dzień wcześniej podpisał raport, w którym proponował oddać Arabom Negew, umiędzynarodowić Jerozolimę i pozwolić uchodźcom na powrót. Zamachu dokonała żydowska organizacja Lehi, nazywana też grupą Sterna, która widziała w nim narzędzie brytyjskiej polityki. Mediator jechał bez broni i eskorty na spotkanie z izraelskim gubernatorem wojskowym Bernardem Josephem, a o wizycie zawiadomiono wcześniej władze miasta. Około 17.05 drogę trzem samochodom zablokował jeep podobny do wojskowych. Do ostatniego auta podeszli ludzie w izraelskich mundurach, a jeden z nich oddał serie przez okno. Zginął też francuski obserwator płk André Serot, a siedzący obok gen. Åge Lundström ocalał. Kierowca Frank Begley pojechał do szpitala Hadassa, lecz ratunek przyszedł za późno. Rząd Izraela zatrzymał około 200 podejrzanych i zakazał działalności organizacji podziemnych, ale bezpośrednich sprawców nie ujął. Obowiązki przejął Ralph Bunche, a raport ONZ stwierdził zaniedbania izraelskiej ochrony.",
+   "opisZrodla": "1) [Assassination of the UN Mediator, raport R. Bunche’a dla Rady Bezpieczeństwa, ONZ, 27 września 1948 r.](https://www.un.org/unispal/document/auto-insert-189552/); 2) [Developments of the Quarter: Comment and Chronology, „The Middle East Journal”, t. 3, nr 1, 1949, s. 75-78](https://archive.org/details/sim_middle-east-journal_1949-01_3_1); 3) [Newsweek, Nowy Jork, 27 września 1948 r.](https://archive.org/details/sim_newsweek-us_1948-09-27_32_13); 4) [J. Kimche, Seven Fallen Pillars, Martin Secker and Warburg, Londyn 1950, s. 261-262](https://archive.org/details/dli.ernet.536964); 5) [H. Sacher, Israel: The Establishment of a State, Weidenfeld and Nicolson, Londyn 1952, s. 292-293](https://archive.org/details/israeltheestabli006528mbp); 6) [Palestine War, Interactive Encyclopedia of the Palestine Question, Institute for Palestine Studies](https://palquest.palestine-studies.org/en/highlight/31109/iv-palestine-war-and-nakba)",
+   "opisUwagi": "Sprawstwo Lehi przyjmują dziś źródła izraelskie i palestyńskie, a wtedy do zamachu przyznała się grupa o nazwie Front Ojczyzny (Hazit ha-Moledet)."
+  },
+  {
+   "id": "zw92-3-10",
+   "typ": "znacznik",
+   "nr": "92.3.10",
+   "nazwa": "Rząd Całej Palestyny i kongres w Jerychu",
+   "data": "20 września - 13 grudnia 1948 r.",
+   "lat": 31.5075,
+   "lng": 34.4597,
+   "symbol": "rzad",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Egipt",
+    "Transjordania"
+   ],
+   "opis": "Od 20 września do 13 grudnia 1948 r. Egipt i Transjordania rozegrały między sobą spór o to, kto będzie rządził arabską częścią Palestyny. Mandat brytyjski wygasł, a państwa arabskiego, które przewidywał plan ONZ, nikt nie utworzył. 20 września Liga Arabska ogłosiła w Aleksandrii powstanie Rządu Całej Palestyny w Gazie, na którego czele stanął Ahmad Hilmi Abd al-Baki. Rada Narodowa, której przewodniczył mufti Amin al-Husajni, zebrała się tam na przełomie września i października i ogłosiła niepodległość ze stolicą w Jerozolimie. Gabinet nie miał wojska ani pieniędzy i zależał od Egiptu, ale wydał około 14 000 paszportów. Król Transjordanii Abdullah ibn al-Husajn nie uznał go i zwołał w Ammanie kongres swoich zwolenników. Uznały go za to Egipt, Irak, Syria, Liban i Arabia Saudyjska. Po październikowej klęsce wojsk egipskich ministrów przeniesiono do Kairu, gdzie urząd z czasem stracił znaczenie. 1 grudnia około 3000 delegatów w Jerychu poprosiło Abdullaha o połączenie Palestyny z jego krajem, a 13 grudnia poparł to parlament w Ammanie. Palestyńczycy zostali bez własnego państwa, Gaza pod zarządem Egiptu, a Zachodni Brzeg w rękach Abdullaha.",
+   "opisZrodla": "1) [A. Shlaim, The Rise and Fall of the All-Palestine Government in Gaza, „Journal of Palestine Studies”, t. 20, nr 1, 1990, s. 37-53](https://palquest.palestine-studies.org/sites/default/files/The_Rise_and_Fall_of_All-Palestine_Government_in_Gaza-Avi_Shlaim.pdf); 2) [A. Manna, Nakba and Survival: The Story of Palestinians Who Remained in Haifa and the Galilee, 1948-1956, University of California Press, Oakland 2022, s. 55-56](https://archive.org/details/oapen-20.500.12657-57873); 3) [Developments of the Quarter: Comment and Chronology, „The Middle East Journal”, t. 3, nr 1, 1949, s. 75-78](https://archive.org/details/sim_middle-east-journal_1949-01_3_1); 4) [H. Sacher, Israel: The Establishment of a State, Weidenfeld and Nicolson, Londyn 1952, s. 293, 304](https://archive.org/details/israeltheestabli006528mbp); 5) [The Economist, Londyn, 18 grudnia 1948 r., s. 1001-1002](https://archive.org/details/sim_economist_1948-12-18_155_5495)",
+   "opisUwagi": "Shlaim podaje, że kongres w Ammanie odbył się 30 września, tego samego dnia co rada w Gazie. „The Economist” datuje zjazd w Jerychu na 10 grudnia, pozostałe źródła na 1 grudnia."
+  },
+  {
+   "id": "zw92-3-2",
+   "typ": "znacznik",
+   "nr": "92.3.2",
+   "nazwa": "Operacja Joaw i zajęcie Beer Szewy",
+   "data": "15-22 października 1948 r.",
+   "lat": 31.2522,
+   "lng": 34.7867,
+   "symbol": "ofensywa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Izrael"
+   ],
+   "opis": "Od 15 do 22 października 1948 r. wojska izraelskie w operacji Joaw przełamały front egipski na południu Palestyny i zajęły Beer Szewę. Egipcjanie trzymali długi i płytki pas od Isdud do Gazy oraz drogę przez Faludżę do Betlejem, którą odcinali osiedla na Negewie. Dowódca południa Jigal Allon miał brygady Giwati, Negew i Jiftach, wsparte częścią Harel. Izrael wysłał konwój, który według źródeł palestyńskich miał sprowokować ostrzał, i 15 października jego lotnictwo uderzyło na egipskie lotniska. Atak na Irak al-Manszijję załamał się następnego dnia ze znacznymi stratami. Po czterech dobach walk o skrzyżowanie i Hulajkat droga na południe stanęła otworem. 21 października o świcie poddała się Beer Szewa, której broniło około 300 żołnierzy i 150 ochotników. Dzień później Izraelczycy odcięli szosę do Gazy, a ich marynarka zatopiła egipski okręt flagowy „Faruk”. Rozejm ONZ zaczął obowiązywać 22 października, ale Izrael odmówił cofnięcia się na dawne linie. Egipcjanie opuścili potem Isdud i Madżdal, a ludność wielu wsi uciekła przed bombardowaniami.",
+   "opisZrodla": "1) [H. Sacher, Israel: The Establishment of a State, Weidenfeld and Nicolson, Londyn 1952, s. 294-299](https://archive.org/details/israeltheestabli006528mbp); 2) [Operation Yoav, Interactive Encyclopedia of the Palestine Question, Institute for Palestine Studies](https://www.palquest.org/en/militaryoperations/25299/operation-yoav); 3) [Developments of the Quarter: Comment and Chronology, „The Middle East Journal”, t. 3, nr 1, 1949, s. 78-80](https://archive.org/details/sim_middle-east-journal_1949-01_3_1); 4) [J. Kimche, Seven Fallen Pillars, Martin Secker and Warburg, Londyn 1950, s. 263-264](https://archive.org/details/dli.ernet.536964); 5) [Newsweek, Nowy Jork, 1 listopada 1948 r.](https://archive.org/details/sim_newsweek-us_1948-11-01_32_18)",
+   "opisUwagi": "Encyklopedia palestyńska podaje jako koniec operacji 4 listopada, bo liczy też zajęcie Madżdal. Łącznych strat źródła nie podają, a według Kimchego Egipcjanie mieli trzykrotną przewagę liczebną."
+  },
+  {
+   "id": "zw92-3-3",
+   "typ": "znacznik",
+   "nr": "92.3.3",
+   "nazwa": "Oblężony kocioł pod Faludżą",
+   "data": "22 października 1948 r. - 28 lutego 1949 r.",
+   "lat": 31.6247,
+   "lng": 34.7478,
+   "symbol": "oblezenie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Egipt"
+   ],
+   "opis": "Od 22 października 1948 r. do końca lutego 1949 r. brygada egipska broniła się w okrążeniu wokół palestyńskich wsi Faludża i Irak al-Manszijja. Drogi na wschód i zachód przecięły wojska izraelskie podczas październikowej ofensywy. Garnizonem dowodził Sudańczyk as-Sajjid Taha, a w jego sztabie służył Gamal Abd an-Naser, późniejszy prezydent Egiptu. W pasie długości siedmiu kilometrów utknęło około 3000 żołnierzy i ponad 3000 cywilów, którzy dzielili się z nimi żywnością. 9 listopada padł fort w Irak Suwajdan i kocioł skurczył się o prawie połowę. Taha odrzucał wezwania do kapitulacji, a grudniowe szturmy nie przyniosły rozstrzygnięcia. 1 grudnia Izraelczycy zawrócili konwój ONZ, w którym obok żywności znaleźli broń. Mediator Ralph Bunche uznał blokadę za przeszkodę w rozmowach o rozejmie. Po podpisaniu układu na Rodos Egipcjanie wyjechali od 26 do 28 lutego z bronią i zostali w Gazie powitani jak bohaterowie. Pozostałych mieszkańców, którym układ gwarantował bezpieczeństwo, izraelscy żołnierze zmusili zastraszaniem do odejścia do kwietnia.",
+   "opisZrodla": "1) [H. Sacher, Israel: The Establishment of a State, Weidenfeld and Nicolson, Londyn 1952, s. 298-299, 303-304](https://archive.org/details/israeltheestabli006528mbp); 2) [The Jewish Chronicle, Londyn, 4 marca 1949 r.](https://archive.org/details/sim_jewish-chronicle_the-jewish-chronicle_1949-03-04_4167); 3) [Developments of the Quarter: Comment and Chronology, „The Middle East Journal”, t. 3, nr 2, 1949, s. 194-197](https://archive.org/details/sim_middle-east-journal_1949-04_3_2); 4) [United Nations Bulletin, 15 stycznia 1949 r., s. 63-64](https://archive.org/details/sim_united-nations-bulletin_1949-01-15_6_2); 5) [Al-Faluja, Our Palestine](https://pal48.ps/en/article/530/al-faluja); 6) [M. Sz. Ajjub, Al-liwa Ahmad Fuad Sadik, al-kaid al-masri allazi ankaza Ghazza am 1948 (po arabsku), Al Jazeera, 19 grudnia 2023 r.](https://aljazeera.net/history/2023/12/19/%D8%A7%D9%84%D9%84%D9%88%D8%A7%D8%A1-%D8%A3%D8%AD%D9%85%D8%AF-%D9%81%D8%A4%D8%A7%D8%AF-%D8%B5%D8%A7%D8%AF%D9%82-%D8%A7%D9%84%D9%82%D8%A7%D8%A6%D8%AF-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A)",
+   "opisUwagi": "Liczebność garnizonu podaje się od 2000 do 3000 ludzi. Prasa żydowska pisała, że 3000 cywilów wyjechało razem z wojskiem, a źródło palestyńskie, że tylko niewielka część."
+  },
+  {
+   "id": "zw92-3-5",
+   "typ": "znacznik",
+   "nr": "92.3.5",
+   "nazwa": "Operacja Hiram w Galilei",
+   "data": "28-31 października 1948 r.",
+   "lat": 33.0286,
+   "lng": 35.3942,
+   "symbol": "okrazenie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Izrael"
+   ],
+   "opis": "Od 28 do 31 października 1948 r. wojska izraelskie w operacji Hiram zajęły środkową i północną Galileę oraz pas południowego Libanu. W tak zwanej kieszeni galilejskiej mieszkało w 50 wsiach około 60 000 Arabów, a plan ONZ przyznawał jej większość państwu arabskiemu. Dowódca północy Mosze Karmel wykorzystał jako powód atak Arabskiej Armii Wyzwoleńczej na kibuc Manara z 22 października. Tą armią, liczącą trzy słabe brygady, kierował Fauzi al-Kawukdżi. Pierwszy nocny szturm na Tarszihę się nie udał, lecz po bombardowaniu miasteczko poddało się 30 października. Druga kolumna wyszła z Safedu przez Safsaf i Dżisz, a pod Sasą oba zgrupowania zamknęły okrążenie. W 60 godzin było po walkach, a rozbite oddziały uciekły górami do Libanu. Żołnierze zabijali jeńców i cywilów między innymi w Safsaf, Salisze, Ajlabun i libańskiej Huli, a skazano za to tylko jednego oficera. 31 października Karmel nakazał jak najszybciej oczyścić teren z wrogich elementów i pomagać mieszkańcom w odejściu. Według zapisków Dawida Ben Guriona odeszła około połowa ludności, a cała Galilea znalazła się w rękach Izraela.",
+   "opisZrodla": "1) [H. Sacher, Israel: The Establishment of a State, Weidenfeld and Nicolson, Londyn 1952, s. 300-302](https://archive.org/details/israeltheestabli006528mbp); 2) [A. Manna, Nakba and Survival: The Story of Palestinians Who Remained in Haifa and the Galilee, 1948-1956, University of California Press, Oakland 2022, s. 60-63, 77-82](https://archive.org/details/oapen-20.500.12657-57873); 3) [Developments of the Quarter: Comment and Chronology, „The Middle East Journal”, t. 3, nr 1, 1949, s. 80](https://archive.org/details/sim_middle-east-journal_1949-01_3_1); 4) [B. Morris, The New Historiography: Israel Confronts Its Past, w: Making Israel, University of Michigan Press, 2007, s. 23](https://www.press.umich.edu/pdf/9780472115419-ch1.pdf); 5) [J. Beinin, No More Tears: Benny Morris and the Road Back from Liberal Zionism, Middle East Research and Information Project, 2004](https://www.merip.org/2004/03/no-more-tears/); 6) [J. Kimche, Seven Fallen Pillars, Martin Secker and Warburg, Londyn 1950, s. 264](https://archive.org/details/dli.ernet.536964)",
+   "opisUwagi": "Manna liczy w tej operacji piętnaście masakr i 94 ofiary w Huli. Sacher pisze tylko o setkach poległych i jeńców i o zbrodniach nie wspomina."
+  },
+  {
+   "id": "zw92-3-4",
+   "typ": "znacznik",
+   "nr": "92.3.4",
+   "nazwa": "Masakra w Ad-Dawajima",
+   "data": "29 października 1948 r.",
+   "lat": 31.5361,
+   "lng": 34.9119,
+   "symbol": "masakra",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Izrael"
+   ],
+   "opis": "29 października 1948 r. żołnierze izraelscy zabili od około stu do kilkuset mieszkańców palestyńskiej wsi Ad-Dawajima na zachód od Hebronu. Miejscowość liczyła około 4300 osób, nie licząc uchodźców, i pilnowało jej dwudziestu wartowników. Po przełamaniu frontu egipskiego wojsko izraelskie zajmowało kolejne wsie w tym rejonie, a źródła nie wskazują pisemnego rozkazu zabijania. Zbrodni dokonał 89. Batalion 8. Brygady. Ofiarami byli mężczyźni, kobiety i dzieci, w tym starcy, którzy schronili się w meczecie. Wójt Hasan Mahmud Ihdajb zeznał, że samochody pancerne wjechały z trzech stron, a nocą znalazł około 60 ciał w meczecie i 85 przy jaskini, w której ukryły się rodziny. Żołnierz izraelski opisał zabijanie w liście, który trafił do partii Mapam, a obserwatorów ONZ wpuszczono dopiero 8 listopada. Komitet ministrów omawiał sprawę w grudniu, lecz nikt nie poniósł odpowiedzialności karnej. Spis wójta obejmował 455 zaginionych, w tym 280 mężczyzn, a świadek izraelski mówił o 80-100 zabitych w pierwszej fali. Ocalałych mieszkańców wypędzono, a na ruinach wsi w 1955 r. powstało izraelskie osiedle Amacja.",
+   "opisZrodla": "1) [J. Ofir, The Mukhtar’s Sworn Testimony: More on the 1948 Dawaymeh Massacre, Mondoweiss, 12 lutego 2016 r. (raport arabskiego Kongresu Uchodźców dla ONZ, Com. Tech/W.3, 14 czerwca 1949 r.)](https://mondoweiss.net/2016/02/the-mukhtars-sworn-testimony-more-on-the-dawaymeh-massacre/); 2) [The al-Dawayima Massacre, 1948: The Mosque, the Cave and a Soldier’s Testimony, Our Palestine](https://pal48.ps/en/article/43/the-al-dawayima-massacre-1948-the-mosque-the-cave-and-a-soldiers-testimony); 3) [B. Morris, The New Historiography: Israel Confronts Its Past, w: Making Israel, University of Michigan Press, 2007, s. 23](https://www.press.umich.edu/pdf/9780472115419-ch1.pdf); 4) [The Nakba, Interactive Encyclopedia of the Palestine Question, Institute for Palestine Studies](https://palquest.palestine-studies.org/en/highlight/160/nakba)",
+   "opisUwagi": "Liczbę zabitych szacuje się od 80 do 1000, a Benny Morris pisze o setkach. Raport uchodźców podaje 28 października, ale był to piątek 29 października."
+  },
+  {
+   "id": "zw92-3-6",
+   "typ": "znacznik",
+   "nr": "92.3.6",
+   "nazwa": "Uchwała ONZ nr 194",
+   "data": "11 grudnia 1948 r.",
+   "lat": 48.862,
+   "lng": 2.288,
+   "symbol": "traktat",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "ONZ"
+   ],
+   "opis": "11 grudnia 1948 r. Zgromadzenie Ogólne ONZ na sesji w Paryżu przyjęło uchwałę nr 194 w sprawie Palestyny. Wielka Brytania chciała oprzeć ją na ostatnim planie zamordowanego mediatora Folkego Bernadotte’a, czyli oddać Negew Arabom. Projekt okrojono, bo przeciw niemu głosowały razem państwa arabskie, kraje bloku radzieckiego i zwolennicy Izraela. Dokument powołał Komisję Rozjemczą, która miała doprowadzić do ostatecznego pokoju, a weszły do niej Francja, Turcja i Stany Zjednoczone. Punkt 11 mówił, że uchodźcom, którzy chcą wrócić do domów i żyć w pokoju z sąsiadami, należy na to jak najszybciej pozwolić, a pozostałym zapłacić za majątek. Jerozolima miała dostać osobny ustrój międzynarodowy, zostać zdemilitaryzowana i być dostępna dla wszystkich. Kraje arabskie głosowały przeciw, bo nie uznawały istnienia Izraela, ale już w 1949 r. same żądały powrotu uchodźców. Izrael nie był jeszcze członkiem ONZ, a powrót uchodźców uzależniał od zawarcia pokoju. Za głosowało 35 państw, przeciw 15, a osiem się wstrzymało. Uchwała nie dawała środków przymusu i jej głównych punktów nie wykonano, lecz Palestyńczycy do dziś opierają na niej swoje żądania.",
+   "opisZrodla": "1) [United Nations Bulletin, 1 stycznia 1949 r., s. 10-11](https://archive.org/details/sim_united-nations-bulletin_1949-01-01_6_1); 2) [Developments of the Quarter: Comment and Chronology, „The Middle East Journal”, t. 3, nr 2, 1949, s. 194-195](https://archive.org/details/sim_middle-east-journal_1949-04_3_2); 3) [A. Manna, Nakba and Survival: The Story of Palestinians Who Remained in Haifa and the Galilee, 1948-1956, University of California Press, Oakland 2022, s. 121, 127-128](https://archive.org/details/oapen-20.500.12657-57873); 4) [J. Kimche, Seven Fallen Pillars, Martin Secker and Warburg, Londyn 1950, s. 265](https://archive.org/details/dli.ernet.536964); 5) [The Economist, Londyn, 18 grudnia 1948 r.](https://archive.org/details/sim_economist_1948-12-18_155_5495)",
+   "opisUwagi": "Strona palestyńska czyta punkt 11 jako prawo do powrotu, a Izrael jako niewiążące zalecenie zależne od pokoju."
+  },
+  {
+   "id": "zw92-3-7",
+   "typ": "znacznik",
+   "nr": "92.3.7",
+   "nazwa": "Operacja Chorew na Synaju",
+   "data": "22 grudnia 1948 r. - 7 stycznia 1949 r.",
+   "lat": 30.84,
+   "lng": 34.12,
+   "symbol": "ofensywa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Izrael"
+   ],
+   "opis": "Od 22 grudnia 1948 r. do 7 stycznia 1949 r. wojska izraelskie w operacji Chorew wyparły Egipcjan z Negewu i weszły na Synaj. Rokowania o rozejm utknęły na sprawie kotła pod Faludżą, a Ralph Bunche, pełniący obowiązki mediatora ONZ, nie stwierdził prowokacji, która tłumaczyłaby atak. Izraelczykami dowodził Jigal Allon, a siłami egipskimi gen. mjr Ahmad Fuad Sadik. Natarcie w pasie Gazy związało obrońców, którzy pod Dajr al-Balah utrzymali Wzgórze 86. Główne kolumny ruszyły starą piaszczystą drogą, uznaną przez Egipcjan za nieprzejezdną, i zdobyły węzeł Al-Audża. 29 grudnia zajęły Abu Adżejlę i doszły w pobliże Al-Arisz, niszcząc lotniska. Londyn zagroził pomocą na podstawie traktatu z Egiptem z 1936 r., a 31 grudnia ostrą notę przekazał ambasador amerykański James McDonald. Rząd Dawida Ben Guriona wycofał oddziały z Synaju, lecz walki pod Rafah trwały do 7 stycznia. Sztab izraelski oceniał egipskie straty na 700 zabitych i 2500 rannych, a do 29 grudnia wzięto 534 jeńców. Egipt pierwszy z państw arabskich zgodził się na rozmowy o rozejmie, a jego wojsku pozostał wąski pas wokół Gazy.",
+   "opisZrodla": "1) [H. Sacher, Israel: The Establishment of a State, Weidenfeld and Nicolson, Londyn 1952, s. 304-307](https://archive.org/details/israeltheestabli006528mbp); 2) [J. Kimche, Seven Fallen Pillars, Martin Secker and Warburg, Londyn 1950, s. 266-267](https://archive.org/details/dli.ernet.536964); 3) [Developments of the Quarter: Comment and Chronology, „The Middle East Journal”, t. 3, nr 2, 1949, s. 195-196](https://archive.org/details/sim_middle-east-journal_1949-04_3_2); 4) [United Nations Bulletin, 15 stycznia 1949 r., s. 63-64](https://archive.org/details/sim_united-nations-bulletin_1949-01-15_6_2); 5) [J. G. McDonald, My Mission in Israel 1948-1951, Simon and Schuster, Nowy Jork 1951, s. 117-122](https://archive.org/details/mymissioninisrae002443mbp); 6) [M. Sz. Ajjub, Al-liwa Ahmad Fuad Sadik, al-kaid al-masri allazi ankaza Ghazza am 1948 (po arabsku), Al Jazeera, 19 grudnia 2023 r.](https://aljazeera.net/history/2023/12/19/%D8%A7%D9%84%D9%84%D9%88%D8%A7%D8%A1-%D8%A3%D8%AD%D9%85%D8%AF-%D9%81%D8%A4%D8%A7%D8%AF-%D8%B5%D8%A7%D8%AF%D9%82-%D8%A7%D9%84%D9%82%D8%A7%D8%A6%D8%AF-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A); 7) [J. Sulajman, Hamlat Horew 1948-1949 (po arabsku), Arab48, 10 października 2020 r.](https://www.arab48.com/%D9%85%D8%AD%D9%84%D9%8A%D8%A7%D8%AA/%D8%AF%D8%B1%D8%A7%D8%B3%D8%A7%D8%AA-%D9%88%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1/2020/10/10/72-%D8%B9%D8%A7%D9%85%D8%A7-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%86%D9%83%D8%A8%D8%A9-%D8%AD%D9%85%D9%84%D8%A9-%D8%AD%D9%88%D8%B1%D9%8A%DA%A4-1948-1949-30-4-)",
+   "opisUwagi": "Sacher datuje początek głównego uderzenia na 26 grudnia, a pozostałe źródła liczą operację od 22 grudnia. Liczby strat pochodzą tylko od strony izraelskiej."
+  },
+  {
+   "id": "zw92-3-7a",
+   "typ": "znacznik",
+   "nr": "92.3.7a",
+   "nazwa": "Zestrzelenie brytyjskich myśliwców",
+   "data": "7 stycznia 1949 r.",
+   "lat": 31.2725,
+   "lng": 34.2586,
+   "symbol": "zestrzelenie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Izrael"
+   ],
+   "opis": "7 stycznia 1949 r., tuż przed zawieszeniem broni, Izraelczycy zestrzelili w rejonie Rafah pięć samolotów brytyjskiego lotnictwa RAF. Londyn wysyłał je ze strefy Kanału Sueskiego, żeby sprawdzić, jak głęboko wojska izraelskie weszły do Egiptu. Przed południem nadleciały cztery Spitfire’y 208. Dywizjonu, prowadzone przez por. G. S. Coopera. Piloci mieli naładowaną broń, ale rozkaz unikania walki. Jedną maszynę trafił ogień z ziemi, a trzy pozostałe myśliwce izraelskie. Po południu większa grupa szukała zaginionych i straciła nad Rafah Tempesta, a trzy inne wróciły uszkodzone. Oznaczenia brytyjskie i egipskie były podobne, a tego ranka Egipcjanie atakowali izraelskie pozycje z powietrza. Dwaj lotnicy zginęli, w tym David Tattersfield, dwaj trafili do niewoli i wkrótce wrócili, a rannego Coopera znaleźli Beduini. Londyn kazał traktować izraelskie samoloty nad Egiptem jako wrogie i wysłał żołnierzy do Akaby, lecz w Izbie Gmin skrytykowano politykę rządu. Do starcia obu państw nie doszło, a pod koniec stycznia Wielka Brytania uznała Izrael de facto.",
+   "opisZrodla": "1) [The Jewish Chronicle, Londyn, 14 stycznia 1949 r.](https://archive.org/details/sim_jewish-chronicle_the-jewish-chronicle_1949-01-14_4160); 2) [British House of Commons Extract Concerning 5 RAF Aircraft Shot Down, oświadczenie ministra lotnictwa A. Hendersona, World Machal](https://www.machal.org.il/air-force/british-house-of-commons-extract-concerning-5-raf-aircraft-shot-down/); 3) [Newsweek, Nowy Jork, 17 stycznia 1949 r.](https://archive.org/details/sim_newsweek-us_1949-01-17_33_3); 4) [H. Sacher, Israel: The Establishment of a State, Weidenfeld and Nicolson, Londyn 1952, s. 307-308](https://archive.org/details/israeltheestabli006528mbp); 5) [Developments of the Quarter: Comment and Chronology, „The Middle East Journal”, t. 3, nr 2, 1949, s. 196-197](https://archive.org/details/sim_middle-east-journal_1949-04_3_2)",
+   "opisUwagi": "Brytyjczycy twierdzili, że wraki Spitfire’ów leżały kilkanaście mil w głębi Egiptu, a Izraelczycy, że piloci wlecieli nad Palestynę. Egipskiej relacji nie znalazłem."
+  },
+  {
+   "id": "zw92-3-8",
+   "typ": "znacznik",
+   "nr": "92.3.8",
+   "nazwa": "Układy rozejmowe i zielona linia",
+   "data": "24 lutego - 20 lipca 1949 r.",
+   "lat": 36.451,
+   "lng": 28.223,
+   "symbol": "pioro",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Izrael",
+    "Egipt",
+    "Liban",
+    "Jordania",
+    "Syria"
+   ],
+   "opis": "Od 24 lutego do 20 lipca 1949 r. Izrael podpisał układy rozejmowe z Egiptem, Libanem, Jordanią i Syrią, które zakończyły pierwszą wojnę izraelsko-arabską. Izraelczycy nazywają ją wojną o niepodległość, a Palestyńczycy mówią o Nakbie, czyli katastrofie. Rozmowy, wezwane przez Radę Bezpieczeństwa, prowadził Ralph Bunche z ONZ, najpierw na wyspie Rodos, z każdym krajem osobno. Egipt podpisał 24 lutego i zatrzymał Strefę Gazy, a Liban 23 marca w Ras an-Nakura. Delegacja jordańska była tylko zasłoną, bo prawdziwe rozmowy toczyły się nocami w pałacu króla Abdullaha w Szunie. Układ z 3 kwietnia oddał Izraelowi pas zwany Trójkątem z 31 000 Palestyńczyków, których nikt nie pytał o zdanie. Syria zgodziła się 20 lipca opuścić Miszmar ha-Jarden, gdzie utworzono strefę zdemilitaryzowaną. Linie rozejmowe, później nazwane zieloną linią, miały nie być granicami, ale stały się nimi na lata. Izrael wyszedł z wojny z terytorium większym, niż przewidywał plan ONZ, Irak odmówił podpisu, a państwo palestyńskie nie powstało. Bunche zamówił dla delegatów pamiątkowe talerze i żartował, że rozbije je im na głowach, jeśli się nie dogadają, ale traktatów pokojowych potem nie zawarto.",
+   "opisZrodla": "1) [United Nations Bulletin, 15 sierpnia 1949 r., s. 167-170](https://archive.org/details/sim_united-nations-bulletin_1949-08-15_7_4); 2) [W. Eytan, The First Ten Years: A Diplomatic History of Israel, Simon and Schuster, Nowy Jork 1958, s. 28-45](https://archive.org/details/firsttenyearsadi001996mbp); 3) [Developments of the Quarter: Comment and Chronology, „The Middle East Journal”, t. 3, nr 3, 1949, s. 324-326](https://archive.org/details/sim_middle-east-journal_1949-07_3_3); 4) [Developments of the Quarter: Comment and Chronology, „The Middle East Journal”, t. 3, nr 4, 1949, s. 441](https://archive.org/details/sim_middle-east-journal_1949-10_3_4); 5) [A. Manna, Nakba and Survival: The Story of Palestinians Who Remained in Haifa and the Galilee, 1948-1956, University of California Press, Oakland 2022, s. 127-128, 165](https://archive.org/details/oapen-20.500.12657-57873); 6) [J. Kimche, Seven Fallen Pillars, Martin Secker and Warburg, Londyn 1950, s. 270-271](https://archive.org/details/dli.ernet.536964)",
+   "opisUwagi": "Eytan, szef delegacji izraelskiej, pisze, że linię z Jordanią wyznaczyły względy terenowe. Manna podkreśla, że wieśniaków z Trójkąta nawet nie uprzedzono."
+  },
+  {
+   "id": "zw92-3-9",
+   "typ": "ruch",
+   "nr": "92.3.9",
+   "nazwa": "Armia izraelska → Umm Raszrasz (Ejlat)",
+   "data": "5-10 marca 1949 r.",
+   "pkt": [
+    [
+     31.252,
+     34.787
+    ],
+    [
+     30.609,
+     34.801
+    ],
+    [
+     29.95,
+     34.94
+    ],
+    [
+     29.558,
+     34.948
+    ]
+   ],
+   "kolor": "#448aff",
+   "rodzajRuchu": "wkroczenie",
+   "grubosc": 4,
+   "panstwa": [
+    "Izrael"
+   ],
+   "opis": "Od 5 do 10 marca 1949 r. dwie brygady izraelskie przeszły przez Negew do Umm Raszrasz (dziś Ejlat) nad zatoką Akaba. Plan podziału przyznawał ten brzeg Izraelowi, ale placówki trzymał tam transjordański Legion Arabski, a rozmowy z Transjordanią na Rodos właśnie się zaczęły. Marsz nosił nazwę Uwda, czyli „fakt”, i miał przesądzić o granicy przed podpisaniem układu. Brygada Negew wyszła z Beer Szewy i pojechała środkiem pustyni przez krater Ramon. Na płaskowyżu żołnierze oczyścili lądowisko, a samoloty dowiozły posiłki i paliwo. Brygada Golani szła doliną Wadi al-Araba wzdłuż granicy i minęła Gharandal, a po drodze wymieniono tylko pojedyncze strzały z patrolem Legionu. Brytyjski oddział w Akabie dostał w ostatniej chwili zakaz przekraczania granicy Palestyny. 10 marca rano kilku legionistów opuściło posterunek, a około 15.00 wjechała do niego Brygada Negew, dwie godziny przed Golani. Flagę narysowano atramentem na prześcieradle. Transjordania i Londyn oskarżyły Izrael o złamanie rozejmu, Bunche przyznał, że tak było, ale nowe państwo zyskało dostęp do Morza Czerwonego.",
+   "opisZrodla": "1) [Operation Uvda, Jewish Virtual Library](https://jewishvirtuallibrary.org/operation-uvda); 2) [J. Kimche, Seven Fallen Pillars, Martin Secker and Warburg, Londyn 1950, s. 268-270](https://archive.org/details/dli.ernet.536964); 3) [Developments of the Quarter: Comment and Chronology, „The Middle East Journal”, t. 3, nr 3, 1949, s. 324](https://archive.org/details/sim_middle-east-journal_1949-07_3_3); 4) [The Jewish Chronicle, Londyn, 18 marca 1949 r.](https://archive.org/details/sim_jewish-chronicle_the-jewish-chronicle_1949-03-18_4169); 5) [The Economist, Londyn, 19 marca 1949 r., s. 508](https://archive.org/details/sim_economist_1949-03-19_156_5508); 6) [H. Sacher, Israel: The Establishment of a State, Weidenfeld and Nicolson, Londyn 1952, s. 309](https://archive.org/details/israeltheestabli006528mbp)",
+   "opisUwagi": "Amman mówił o 3000 izraelskich żołnierzy, a obserwatorzy ONZ na miejscu naliczyli 150 ludzi i 25 pojazdów. „The Middle East Journal” odnotował zajęcie wybrzeża pod datą 11 marca."
+  }
+ ],
+ "kroki": [
+  {
+   "typ": "kamera",
+   "srodek": [
+    32.2,
+    34.9
+   ],
+   "zoom": 7.5,
+   "lot": 0,
+   "kalendarz": false
+  },
+  {
+   "typ": "plansza",
+   "styl": "czolowka",
+   "autor": "Zimna wojna · Izrael · rozdział 34",
+   "tytul": "Wojna 1947-1949",
+   "podtytul": "",
+   "tekst": "Najpierw walczą ze sobą sąsiedzi, potem armie. Izrael powstaje i się broni, a setki tysięcy Palestyńczyków tracą domy.",
+   "rozdzial": "Wstęp",
+   "kalendarz": false,
+   "wazna": true,
+   "en": {
+    "autor": "Cold War · Israel · chapter 34",
+    "tytul": "The War of 1947–1949",
+    "podtytul": "",
+    "tekst": "First neighbours fight each other, then armies. Israel is founded and holds its ground, and hundreds of thousands of Palestinians lose their homes.",
+    "rozdzial": "Introduction"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-665-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-352-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Wojna domowa w Palestynie",
+   "podtytul": "30 listopada 1947 – 14 maja 1948",
+   "tekst": "Brytyjczycy pakują się do wyjścia. Drogi do Jerozolimy bronią konwoje.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "bitwa",
+   "en": {
+    "tytul": "Civil war in Palestine",
+    "podtytul": "30 November 1947 – 14 May 1948",
+    "tekst": "The British are packing to leave. Convoys fight to keep the road to Jerusalem open."
+   }
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    32.4,
+    35.2
+   ],
+   "zoom": 7.5,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-1-1",
+   "tekst": "Po uchwale ONZ o podziale Palestyny wybucha wojna domowa. Drogi i miasta stają się polem walki.",
+   "kalendarz": "30 listopada 1947",
+   "kamera": true,
+   "zoom": 9,
+   "wazna": true,
+   "en": {
+    "tytul": "Fighting between the Jewish and Arab communities",
+    "tekst": "After the UN resolution on the partition of Palestine civil war breaks out. Roads and cities become a battlefield.",
+    "licznik": {
+     "opis": "killed and wounded by 3 April 1948"
+    }
+   },
+   "licznik": {
+    "do": 6187,
+    "opis": "zabitych i rannych do 3 kwietnia 1948 r."
+   },
+   "efekt": "wybuch"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-1-1a",
+   "tekst": "Bomby Irgunu zabijają Arabów pod rafinerią. Robotnicy mordują 41 Żydów, a Hagana mści się na wsi.",
+   "kalendarz": "30 grudnia 1947 – 1 stycznia 1948",
+   "zoom": 8.9,
+   "en": {
+    "tytul": "The Haifa refinery and Balad al-Shaykh",
+    "tekst": "Irgun bombs kill Arabs outside the refinery. Workers murder 41 Jews, and the Haganah takes revenge on a village."
+   },
+   "efekt": "wybuch",
+   "muzyka": "zalobna"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-1-1b",
+   "tekst": "Trzydziestu pięciu żołnierzy Hagany idzie nocą na pomoc Gusz Ecjon. Żaden nie dociera na miejsce.",
+   "kalendarz": "15–16 stycznia 1948",
+   "zoom": 9,
+   "ostrzal": "artyleria",
+   "en": {
+    "tytul": "The end of the Convoy of 35 to Gush Etzion",
+    "tekst": "Thirty-five Haganah soldiers set out at night to help Gush Etzion. None of them gets there."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-1-1c",
+   "tekst": "Trzy samochody z bombami wybuchają w żydowskich dzielnicach Jerozolimy. Ginie ponad 60 osób.",
+   "kalendarz": "1 lutego – 11 marca 1948",
+   "zoom": 9,
+   "en": {
+    "tytul": "Bomb attacks in Jerusalem",
+    "tekst": "Three car bombs explode in Jewish districts of Jerusalem. More than 60 people are killed."
+   },
+   "efekt": "wybuch"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-1-2",
+   "tekst": "Arabscy ochotnicy wjeżdżają do Samarii, choć Palestyną wciąż administrują Brytyjczycy.",
+   "kalendarz": "styczeń-marzec 1948",
+   "kamera": true,
+   "zoom": 8.3,
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "22 stycznia 1948",
+     "miejsce": "Dara",
+     "gdzie": [
+      32.619,
+      36.102
+     ]
+    },
+    {
+     "data": "25 stycznia 1948",
+     "miejsce": "Tubas",
+     "gdzie": [
+      32.321,
+      35.37
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "The Arab Liberation Army → from Syria to Galilee and Samaria",
+    "tekst": "Arab volunteers drive into Samaria although the British still administer Palestine.",
+    "daty": [
+     {
+      "miejsce": "Daraa"
+     },
+     {
+      "miejsce": "Tubas"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-1-3",
+   "tekst": "Hagana przyjmuje Plan Dalet: ma opanować teren przyszłego państwa przed końcem mandatu.",
+   "kalendarz": "10 marca 1948",
+   "kamera": true,
+   "zoom": 5.8,
+   "en": {
+    "tytul": "Plan Dalet",
+    "tekst": "The Haganah adopts Plan Dalet: it is to take control of the future state's territory before the mandate ends."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-1-15",
+   "tekst": "Arabowie okrążają konwój Hagany koło Nebi Daniel. Wozy i broń trzeba oddać.",
+   "kalendarz": "27–28 marca 1948",
+   "kamera": true,
+   "zoom": 9,
+   "en": {
+    "tytul": "The convoys at Nebi Daniel and to Yehiam are shattered",
+    "tekst": "Arabs surround a Haganah convoy near Nebi Daniel. Vehicles and weapons have to be handed over."
+   },
+   "odglosy": "morze",
+   "okrazenie": {
+    "promien": 22
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-1-4",
+   "tekst": "Hagana przebija drogę do Jerozolimy. W walce o Al-Kastal ginie Abd al-Kadir al-Husajni.",
+   "kalendarz": "3–20 kwietnia 1948",
+   "zoom": 9,
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "portret": "studio/kroniki/media/portret-os-abd-al-qadir-al-husajni.jpg",
+   "portretPodpis": "Abd al-Kadir al-Husajni, dowódca Armii Świętej Wojny",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Husayni.jpg",
+   "en": {
+    "tytul": "Operation Nachshon and the death of Abd al-Qadir al-Husayni",
+    "tekst": "The Haganah breaks open the road to Jerusalem. Abd al-Qadir al-Husayni is killed in the fight for al-Qastal.",
+    "portretPodpis": "Abd al-Qadir al-Husayni, commander of the Army of the Holy War"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-1-5",
+   "tekst": "Armaty al-Kawukdżiego ostrzeliwują kibuc Miszmar ha-Emek. Po dziesięciu dniach atakujący się cofają.",
+   "kalendarz": "4–15 kwietnia 1948",
+   "kamera": true,
+   "zoom": 7.9,
+   "portret": "studio/kroniki/media/portret-os-fawzi-al-qawuqji.jpg",
+   "portretPodpis": "Fauzi al-Kawukdżi, dowódca Arabskiej Armii Wyzwoleńczej",
+   "portretZrodlo": "Agence de presse Meurisse · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Fawzi_al-Qawuqji_1936.jpg",
+   "en": {
+    "tytul": "The Battle of Mishmar HaEmek",
+    "tekst": "Al-Qawuqji's guns shell the kibbutz of Mishmar HaEmek. After ten days the attackers fall back.",
+    "portretPodpis": "Fawzi al-Qawuqji, commander of the Arab Liberation Army"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-1-6",
+   "tekst": "Irgun i Lehi zabijają około stu mieszkańców Dajr Jasin. Wiadomość wywołuje panikę w całym kraju.",
+   "kalendarz": "9 kwietnia 1948",
+   "zoom": 9,
+   "wazna": true,
+   "muzyka": "zalobna",
+   "en": {
+    "tytul": "The Deir Yassin massacre",
+    "tekst": "The Irgun and Lehi kill about a hundred residents of Deir Yassin. The news causes panic all over the country.",
+    "notatka": "Compare it with the attack on the Hadassah convoy four days later. Violence fuelled revenge."
+   },
+   "notatka": "Porównaj z atakiem na konwój Hadassy cztery dni później. Przemoc napędzała odwet."
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-1-7",
+   "tekst": "Konwój lekarzy i pielęgniarek wpada w zasadzkę w Szajch Dżarrah. Ginie ponad 70 osób.",
+   "kalendarz": "13 kwietnia 1948",
+   "zoom": 9,
+   "en": {
+    "tytul": "The attack on the convoy to Hadassah Hospital",
+    "tekst": "A convoy of doctors and nurses is ambushed in Sheikh Jarrah. More than 70 people are killed."
+   },
+   "muzyka": "zalobna",
+   "odglosy": "morze"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Hadassah_ambulance.jpg?width=1280",
+   "tytul": "Karetka przed wyjazdem",
+   "podpis": "Szykuje się do konwoju na górę Skopus, 13 kwietnia 1948 r.",
+   "zrodlo": "Moti Slimobitz · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Hadassah_ambulance.jpg",
+   "en": {
+    "tytul": "An ambulance before departure",
+    "podpis": "It gets ready to join the convoy to Mount Scopus, 13 April 1948."
+   }
+  },
+  {
+   "typ": "tymczasem",
+   "tytul": "Tymczasem…",
+   "data": "4–15 kwietnia 1948",
+   "czas": 12,
+   "kalendarz": false,
+   "strony": [
+    {
+     "data": "13 kwietnia 1948",
+     "tytul": "Atak na konwój do szpitala Hadassa",
+     "tekst": "Konwój lekarzy i pielęgniarek wpada w zasadzkę w Szajch Dżarrah. Ginie ponad 70 osób.",
+     "srodek": [
+      31.79,
+      35.23
+     ],
+     "zoom": 7.6,
+     "obiekty": [
+      "zw92-1-7"
+     ],
+     "front": "13 kwietnia 1948"
+    },
+    {
+     "data": "4–15 kwietnia 1948",
+     "tytul": "Bitwa o Miszmar ha-Emek",
+     "tekst": "Armaty al-Kawukdżiego ostrzeliwują kibuc Miszmar ha-Emek. Po dziesięciu dniach atakujący się cofają.",
+     "srodek": [
+      32.61,
+      35.14
+     ],
+     "zoom": 7.6,
+     "obiekty": [
+      "zw92-1-5"
+     ],
+     "front": "15 kwietnia 1948"
+    }
+   ],
+   "en": {
+    "tytul": "Meanwhile…",
+    "strony": [
+     {
+      "tytul": "The attack on the convoy to Hadassah Hospital",
+      "tekst": "A convoy of doctors and nurses is ambushed in Sheikh Jarrah. More than 70 people are killed."
+     },
+     {
+      "tytul": "The Battle of Mishmar HaEmek",
+      "tekst": "Al-Qawuqji's guns shell the kibbutz of Mishmar HaEmek. After ten days the attackers fall back."
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-1-8",
+   "tekst": "Hagana zajmuje Tyberiadę i Safed. Arabowie wyjeżdżają pod eskortą albo uciekają.",
+   "kalendarz": "18 kwietnia – 10 maja 1948",
+   "zoom": 7.9,
+   "muzyka": "bitwa",
+   "en": {
+    "tytul": "Tiberias and Safed in the Haganah's hands",
+    "tekst": "The Haganah takes Tiberias and Safed. The Arabs leave under escort or flee."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-1-9",
+   "tekst": "Hagana zdobywa Hajfę w półtorej doby. Dziesiątki tysięcy Arabów uciekają przez port.",
+   "kalendarz": "21–22 kwietnia 1948",
+   "zoom": 7.9,
+   "en": {
+    "tytul": "The Battle of Haifa",
+    "tekst": "The Haganah captures Haifa in a day and a half. Tens of thousands of Arabs flee through the port.",
+    "licznik": {
+     "przed": "about",
+     "opis": "Arabs leave the city"
+    }
+   },
+   "licznik": {
+    "przed": "ok.",
+    "do": 50000,
+    "opis": "Arabów opuszcza miasto"
+   },
+   "odglosy": "front"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Haifa_1948_expulsion.jpg?width=1280",
+   "tytul": "Hajfa pustoszeje",
+   "podpis": "Arabscy mieszkańcy opuszczają miasto pod okiem ludzi Hagany, kwiecień 1948 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Haifa_1948_expulsion.jpg",
+   "en": {
+    "tytul": "Haifa empties",
+    "podpis": "Arab residents leave the city under the eyes of Haganah men, April 1948."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-1-10",
+   "tekst": "Irgun i Hagana odcinają Jafę. Większość mieszkańców ucieka, a miasto się poddaje.",
+   "kalendarz": "25 kwietnia – 13 maja 1948",
+   "zoom": 9,
+   "en": {
+    "tytul": "The capture of Jaffa",
+    "tekst": "The Irgun and the Haganah cut off Jaffa. Most of the residents flee, and the city surrenders."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-1-11",
+   "tekst": "Kfar Ecjon pada po ostrzale. Obrońcy, którzy złożyli broń, giną z rąk tłumu.",
+   "kalendarz": "12–14 maja 1948",
+   "zoom": 9,
+   "en": {
+    "tytul": "The fall of Kfar Etzion",
+    "tekst": "Kfar Etzion falls after shelling. Defenders who have laid down their arms are killed by a mob."
+   },
+   "odglosy": "tlum"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-1-12",
+   "tekst": "Setki tysięcy Palestyńczyków tracą domy. Uciekają przed walkami albo są wypędzani.",
+   "kalendarz": "grudzień 1947 – 1949",
+   "zoom": 9,
+   "wazna": true,
+   "zeton": "walizka",
+   "en": {
+    "tytul": "The Palestinians → flight and expulsion",
+    "tekst": "Hundreds of thousands of Palestinians lose their homes. They flee from the fighting or are driven out."
+   },
+   "muzyka": "zalobna"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Palestinian_refugees.jpg?width=1280",
+   "tytul": "Uchodźcy z Galilei",
+   "podpis": "Palestyńczycy w drodze do Libanu, jesień 1948 r.",
+   "zrodlo": "Fred Csasznik · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Palestinian_refugees.jpg",
+   "en": {
+    "tytul": "Refugees from Galilee",
+    "podpis": "Palestinians on the road to Lebanon, autumn 1948."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-1-14",
+   "tekst": "Brytyjczycy schodzą do portu w Hajfie. Po ponad trzydziestu latach odpływa ostatni żołnierz.",
+   "kalendarz": "5 marca 1948",
+   "zoom": 9,
+   "zeton": "okret",
+   "en": {
+    "tytul": "The British → leave Palestine",
+    "tekst": "The British go down to the port of Haifa. After more than thirty years the last soldier sails away."
+   },
+   "odglosy": "morze"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-1-13",
+   "tekst": "Ben Gurion: „ogłaszamy powstanie państwa żydowskiego w Palestynie, które będzie nosić nazwę Izrael”.",
+   "kalendarz": "14 maja 1948",
+   "zoom": 6.7,
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-os-dawid-ben-gurion.jpg",
+   "portretPodpis": "Dawid Ben Gurion, premier rządu tymczasowego (zdjęcie późniejsze, 1960 r.)",
+   "portretZrodlo": "Fritz Cohen · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:David_Ben-Gurion_(D597-087).jpg",
+   "en": {
+    "tytul": "The State of Israel is proclaimed",
+    "tekst": "Ben-Gurion declares “the establishment of a Jewish state in Eretz-Israel, to be known as the State of Israel”.",
+    "portretPodpis": "David Ben-Gurion, prime minister of the provisional government (later photograph, 1960)"
+   },
+   "odglosy": "tlum",
+   "muzyka": "hymn",
+   "reflektor": true
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Last_paragraph_along_with_the_seal_and_signatures_of_Israel's_Declaration_of_Independence.jpg?width=1280",
+   "tytul": "Podpisy pod deklaracją niepodległości Izraela",
+   "podpis": "Dokument z 14 maja 1948 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Last_paragraph_along_with_the_seal_and_signatures_of_Israel%27s_Declaration_of_Independence.jpg",
+   "en": {
+    "tytul": "Signatures on Israel's Declaration of Independence",
+    "podpis": "The document of 14 May 1948."
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Declaration_of_State_of_Israel_1948.jpg?width=1280",
+   "tytul": "Ben Gurion czyta deklarację",
+   "podpis": "Tel Awiw, 14 maja 1948 r.",
+   "zrodlo": "Rudi Weissenstein · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Declaration_of_State_of_Israel_1948.jpg",
+   "en": {
+    "tytul": "Ben-Gurion reads the declaration",
+    "podpis": "Tel Aviv, 14 May 1948."
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "biogram",
+   "tytul": "Dawid Ben Gurion",
+   "lata": "1886–1973",
+   "podtytul": "pierwszy premier Izraela",
+   "tekst": "Urodził się w Płońsku i w 1906 r. wyjechał do Palestyny. Od 1935 r. kierował Agencją Żydowską. 14 maja 1948 r. odczytał w Tel Awiwie deklarację niepodległości.",
+   "plik": "studio/kroniki/media/portret-os-dawid-ben-gurion.jpg",
+   "zrodlo": "Fritz Cohen · Wikimedia Commons, domena publiczna",
+   "kalendarz": false,
+   "en": {
+    "tytul": "Dawid Ben Gurion",
+    "lata": "1886–1973",
+    "podtytul": "first prime minister of Israel",
+    "tekst": "He was born in Płońsk and left for Palestine in 1906. From 1935 he headed the Jewish Agency. On 14 May 1948 he read out the declaration of independence in Tel Aviv."
+   }
+  },
+  {
+   "typ": "pytanie",
+   "pytanie": "Mandat kończy się o północy. Dlaczego Ben Gurion ogłasza państwo już po południu?",
+   "odpowiedzi": [
+    "Spieszy się na samolot",
+    "Prosi o to Londyn",
+    "Zaczyna się szabat"
+   ],
+   "poprawna": 2,
+   "wyjasnienie": "USA uznają nowe państwo po 11 minutach od wygaśnięcia mandatu.",
+   "kalendarz": false,
+   "en": {
+    "pytanie": "The mandate ends at midnight. Why does Ben-Gurion proclaim the state in the afternoon?",
+    "odpowiedzi": [
+     "He is in a hurry to catch a plane",
+     "London asks him to",
+     "The Sabbath is about to begin"
+    ],
+    "wyjasnienie": "The USA recognises the new state 11 minutes after the mandate expires."
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "bilans",
+   "tytul": "Pierwsze miesiące",
+   "podtytul": "30 listopada 1947 – 14 maja 1948",
+   "punkty": [
+    "Do 3 kwietnia 1948 r. | 6187 zabitych i rannych Żydów i Arabów",
+    "Dajr Jasin | 101–107 zabitych według badań imiennych",
+    "Uchodźcy | Setki tysięcy Palestyńczyków",
+    "14 maja | Ben Gurion ogłasza niepodległość"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "The first months",
+    "podtytul": "30 November 1947 – 14 May 1948",
+    "punkty": [
+     "Up to 3 April 1948 | 6,187 Jews and Arabs killed and wounded",
+     "Deir Yassin | 101–107 killed according to name-by-name research",
+     "Refugees | Hundreds of thousands of Palestinians",
+     "14 May | Ben-Gurion proclaims independence"
+    ]
+   }
+  },
+  {
+   "typ": "wyczysc",
+   "zostawObszary": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Inwazja państw arabskich",
+   "podtytul": "15 maja – 18 lipca 1948",
+   "tekst": "Dzień po ogłoszeniu niepodległości wkraczają sąsiednie armie.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "natarcie",
+   "en": {
+    "tytul": "The invasion by Arab states",
+    "podtytul": "15 May – 18 July 1948",
+    "tekst": "The day after independence is proclaimed the neighbouring armies enter."
+   }
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    32.2,
+    34.7
+   ],
+   "zoom": 7.5,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-2-2",
+   "tekst": "Pięć armii arabskich przekracza granice dawnej Palestyny. Każda słucha własnego dowództwa.",
+   "kalendarz": "15 maja – 11 czerwca 1948",
+   "kamera": true,
+   "zoom": 9,
+   "wazna": true,
+   "en": {
+    "tytul": "The Arab armies enter",
+    "tekst": "Five Arab armies cross the borders of former Palestine. Each obeys its own command.",
+    "licznik": {
+     "przed": "about",
+     "opis": "Arab soldiers (an estimate)"
+    }
+   },
+   "muzyka": "natarcie",
+   "licznik": {
+    "przed": "ok.",
+    "do": 20000,
+    "opis": "arabskich żołnierzy (szacunek)"
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Dowódcy",
+   "podtytul": "maj 1948 r.",
+   "kolumny": [
+    {
+     "nazwa": "Izrael",
+     "flaga": "il",
+     "wiersze": [
+      "Premier | Dawid Ben Gurion",
+      "Szef sztabu | Yaakov Dori",
+      "Szef operacji | Yigael Yadin",
+      "Brygady Palmachu | Yigal Allon",
+      "Jerozolima | David Shaltiel"
+     ]
+    },
+    {
+     "nazwa": "Kraje arabskie",
+     "flaga": "jo",
+     "wiersze": [
+      "Król Transjordanii | Abdullah I",
+      "Legion Arabski | John Glubb",
+      "Jerozolima | Abdullah el Tell",
+      "Armia egipska | Ahmed Ali al-Mwawi",
+      "Arabska Armia Ocalenia | Fawzi al-Kawukdżi"
+     ]
+    }
+   ],
+   "zrodlo": "Wikipedia, składy dowództw w hasłach o bitwach i armiach",
+   "kalendarz": false,
+   "wazna": true,
+   "en": {
+    "tytul": "Commanders",
+    "podtytul": "May 1948",
+    "zrodlo": "Wikipedia, commanders listed in the articles on the battles and armies",
+    "kolumny": [
+     {
+      "nazwa": "Israel",
+      "wiersze": [
+       "Prime minister | David Ben-Gurion",
+       "Chief of staff | Yaakov Dori",
+       "Chief of operations | Yigael Yadin",
+       "Palmach brigades | Yigal Allon",
+       "Jerusalem | David Shaltiel"
+      ]
+     },
+     {
+      "nazwa": "Arab countries",
+      "wiersze": [
+       "King of Transjordan | Abdullah I",
+       "Arab Legion | John Glubb",
+       "Jerusalem | Abdullah el Tell",
+       "Egyptian army | Ahmed Ali al-Mwawi",
+       "Arab Liberation Army | Fawzi al-Qawuqji"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-2-2a",
+   "tekst": "Kolumna egipska idzie wybrzeżem na północ. W Isdud staje 32 km od Tel Awiwu.",
+   "kalendarz": "15–29 maja 1948",
+   "zoom": 9.5,
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "15 maja 1948",
+     "miejsce": "Rafah",
+     "gdzie": [
+      31.273,
+      34.259
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "The Egyptian army → along the coast to Ashdod",
+    "tekst": "An Egyptian column moves north along the coast. In Isdud it stands 32 km from Tel Aviv.",
+    "daty": [
+     {
+      "miejsce": "Rafah"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Egyptian_bombing_1948.jpg?width=1280",
+   "tytul": "Ranny z Tel Awiwu",
+   "podpis": "Ochotnicy wynoszą człowieka po egipskim nalocie, 1948 r.",
+   "zrodlo": "Frank Scherschel · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Egyptian_bombing_1948.jpg",
+   "en": {
+    "tytul": "A wounded man in Tel Aviv",
+    "podpis": "Volunteers carry a man away after an Egyptian air raid, 1948."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-2-2b",
+   "tekst": "Egipscy ochotnicy dochodzą przez pustynię aż pod Jerozolimę i spotykają tam Legion Arabski.",
+   "kalendarz": "15 maja – początek czerwca 1948",
+   "kamera": true,
+   "zoom": 9.4,
+   "daty": [
+    {
+     "data": "17 maja 1948",
+     "miejsce": "Beer Szewa",
+     "gdzie": [
+      31.252,
+      34.787
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "The second Egyptian column → Beersheba, Hebron, Bethlehem",
+    "tekst": "Egyptian volunteers cross the desert right up to Jerusalem and meet the Arab Legion there.",
+    "daty": [
+     {
+      "miejsce": "Beersheba"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-2-2e",
+   "tekst": "Irakijczycy nie zdobywają Geszer i zawracają do Nablusu. W czerwcu odbijają Dżanin.",
+   "kalendarz": "15 maja – 4 czerwca 1948",
+   "kamera": true,
+   "zoom": 9.2,
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "16 maja 1948",
+     "miejsce": "Geszer",
+     "gdzie": [
+      32.62,
+      35.552
+     ]
+    },
+    {
+     "data": "25 maja 1948",
+     "miejsce": "Tulkarm",
+     "gdzie": [
+      32.312,
+      35.027
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "The Iraqi army → Naharayim, Nablus and Jenin",
+    "tekst": "The Iraqis fail to take Gesher and turn back to Nablus. In June they recapture Jenin.",
+    "daty": [
+     {
+      "miejsce": "Gesher"
+     },
+     {
+      "miejsce": "Tulkarm"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-2-2d",
+   "tekst": "Syryjskie czołgi wdzierają się do kibucu. Obrońcy palą je butelkami z benzyną.",
+   "kalendarz": "15–21 maja 1948",
+   "zoom": 8.8,
+   "en": {
+    "tytul": "The Syrians at Degania",
+    "tekst": "Syrian tanks break into the kibbutz. The defenders set them on fire with bottles of petrol."
+   },
+   "efekt": "czolgi"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-2-2f",
+   "tekst": "Po dwóch tygodniach walk dom po domu Dzielnica Żydowska kapituluje. Mężczyźni idą do niewoli.",
+   "kalendarz": "15–28 maja 1948",
+   "zoom": 9.2,
+   "wazna": true,
+   "efekt": "ostrzal",
+   "portret": "studio/kroniki/media/portret-os-john-bagot-glubb.jpg",
+   "portretPodpis": "John Glubb, dowódca Legionu Arabskiego",
+   "portretZrodlo": "Willem van de Poll · Wikimedia Commons, CC0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Glubb_Pasha_(1953).jpg",
+   "en": {
+    "tytul": "The Arab Legion and the Jewish Quarter in Jerusalem",
+    "tekst": "After two weeks of house-to-house fighting the Jewish Quarter surrenders. The men are taken prisoner.",
+    "portretPodpis": "John Glubb, commander of the Arab Legion"
+   },
+   "okrazenie": {
+    "promien": 19
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Arab_Legion_Platoon_on_the_walls_of_Old_Jerusalem_(1948).jpg?width=1280",
+   "tytul": "Legion Arabski na murach",
+   "podpis": "Żołnierze na murach Starego Miasta w Jerozolimie, 1948 r.",
+   "zrodlo": "Glubb Pasha · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Arab_Legion_Platoon_on_the_walls_of_Old_Jerusalem_(1948).jpg",
+   "en": {
+    "tytul": "The Arab Legion on the walls",
+    "podpis": "Soldiers on the walls of the Old City of Jerusalem, 1948."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-2-2c",
+   "tekst": "Osadnicy z bronią ręczną i granatami przez pięć dni zatrzymują kolumnę z czołgami.",
+   "kalendarz": "19–24 maja 1948",
+   "kamera": true,
+   "zoom": 8,
+   "en": {
+    "tytul": "The defence of Yad Mordechai",
+    "tekst": "For five days settlers with small arms and grenades hold up a column with tanks."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-2-2g",
+   "tekst": "Cztery myśliwce spadają na kolumnę pod Isdud. Eddie Cohen nie wraca z lotu.",
+   "kalendarz": "29 maja – 3 czerwca 1948",
+   "zoom": 8.7,
+   "en": {
+    "tytul": "The first Israeli fighters and the fighting at Ashdod",
+    "tekst": "Four fighters dive on the column at Isdud. Eddie Cohen does not return from the flight."
+   },
+   "efekt": "samoloty"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-2-11",
+   "tekst": "Nocą z murów wychodzi ksiądz z pytaniem o warunki. Rano Akka jest w rękach Izraela.",
+   "kalendarz": "16–17 maja 1948",
+   "zoom": 8,
+   "en": {
+    "tytul": "The capture of Acre",
+    "tekst": "At night a priest comes out from the walls to ask about terms. In the morning Acre is in Israel's hands."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-2-3",
+   "tekst": "Świeżo utworzona brygada rusza na Latrun za późno. Legion Arabski odpiera szturm.",
+   "kalendarz": "25 maja – 18 lipca 1948",
+   "zoom": 9,
+   "wazna": true,
+   "efekt": "ostrzal",
+   "en": {
+    "tytul": "The battles of Latrun",
+    "tekst": "A newly formed brigade attacks Latrun too late. The Arab Legion beats off the assault."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-2-4",
+   "tekst": "Ben Gurion podpisuje rozporządzenie o armii. Innych formacji zbrojnych ma nie być.",
+   "kalendarz": "26 maja 1948",
+   "zoom": 6.7,
+   "en": {
+    "tytul": "The Israel Defense Forces are formed",
+    "tekst": "Ben-Gurion signs an order on the army. There are to be no other armed formations."
+   }
+  },
+  {
+   "typ": "porownanie",
+   "zrodlo": "reczne",
+   "tytul": "Armia Izraela rośnie",
+   "podtytul": "1948–1949",
+   "strony": [
+    {
+     "nazwa": "Maj 1948 r.",
+     "kolor": "#4a90e2"
+    },
+    {
+     "nazwa": "Koniec wojny",
+     "kolor": "#e5534b"
+    }
+   ],
+   "wiersze": [
+    {
+     "nazwa": "Żołnierze",
+     "a": "29 677",
+     "b": "117 500",
+     "jednostka": ""
+    }
+   ],
+   "zrodloOpis": "Wikipedia, „1948 Arab–Israeli War”",
+   "czas": 10,
+   "kalendarz": false,
+   "en": {
+    "tytul": "Israel's army grows",
+    "strony": [
+     {
+      "nazwa": "May 1948"
+     },
+     {
+      "nazwa": "End of the war"
+     }
+    ],
+    "wiersze": [
+     {
+      "nazwa": "Soldiers"
+     }
+    ],
+    "zrodloOpis": "Wikipedia, “1948 Arab–Israeli War”"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-2-1",
+   "tekst": "Nocami, prawie bez maszyn, ochotnicy kują w skale objazd. Pierwszy konwój omija Latrun.",
+   "kalendarz": "maj – czerwiec 1948",
+   "zoom": 6.7,
+   "en": {
+    "tytul": "The “Burma Road” to Jerusalem",
+    "tekst": "At night, almost without machines, volunteers cut a bypass through the rock. The first convoy goes round Latrun."
+   },
+   "odglosy": "morze"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-2-5",
+   "tekst": "Rozebrane myśliwce lecą z Żatca w ładowniach transportowców. Płaci się za nie dolarami.",
+   "kalendarz": "marzec 1948",
+   "kamera": true,
+   "zoom": 4.5,
+   "zeton": "samolot",
+   "en": {
+    "tytul": "Weapons from Czechoslovakia → Israel",
+    "tekst": "Dismantled fighters fly from Žatec in the holds of transport planes. They are paid for in dollars."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-2-10",
+   "tekst": "Syryjczycy przekraczają Jordan i zdobywają osiedle. Lipcowa kontrofensywa ich nie wypiera.",
+   "kalendarz": "6 czerwca – 18 lipca 1948",
+   "kamera": true,
+   "zoom": 8,
+   "en": {
+    "tytul": "The Syrian bridgehead at Mishmar HaYarden",
+    "tekst": "The Syrians cross the Jordan and take the settlement. A counter-offensive in July does not drive them out."
+   },
+   "ostrzal": "artyleria"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-2-6",
+   "tekst": "Na froncie cichną strzały. Bernadotte ma miesiąc, żeby przekonać obie strony do pokoju.",
+   "kalendarz": "11 czerwca – 9 lipca 1948",
+   "kamera": true,
+   "zoom": 5,
+   "en": {
+    "tytul": "The first truce and Bernadotte's mediation",
+    "tekst": "The guns fall silent at the front. Bernadotte has a month to persuade both sides to make peace."
+   }
+  },
+  {
+   "typ": "pytanie",
+   "pytanie": "Rozejm trwa miesiąc. Kto lepiej go wykorzysta?",
+   "odpowiedzi": [
+    "Izrael, bo sprowadzi broń i ludzi",
+    "Egipt, bo zbuduje flotę",
+    "Nikt, bo wszyscy wrócą do domów"
+   ],
+   "poprawna": 0,
+   "wyjasnienie": "Gdy walki wracają, układ sił jest już inny.",
+   "kalendarz": false,
+   "en": {
+    "pytanie": "The truce lasts a month. Who makes better use of it?",
+    "odpowiedzi": [
+     "Israel, because it brings in weapons and people",
+     "Egypt, because it builds a fleet",
+     "Nobody, because everyone goes home"
+    ],
+    "wyjasnienie": "When the fighting resumes, the balance of forces has changed."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-2-7",
+   "tekst": "Wojskowe działo trafia statek z bronią dla Irgunu. „Altalena” płonie u brzegów Tel Awiwu.",
+   "kalendarz": "20–22 czerwca 1948",
+   "zoom": 5.8,
+   "portret": "studio/kroniki/media/portret-os-menachem-begin.jpg",
+   "portretPodpis": "Menachem Begin, przywódca Irgunu (zdjęcie późniejsze, 1978 r.)",
+   "portretZrodlo": "Menachem Begin 1978.jpg : USAF personnel derivative work: Ladislav… · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Menachem_Begin,_Andrews_AFB,_1978.JPG",
+   "en": {
+    "tytul": "The affair of the ship “Altalena”",
+    "tekst": "An army gun hits a ship carrying weapons for the Irgun. The “Altalena” burns off the coast of Tel Aviv.",
+    "portretPodpis": "Menachem Begin, leader of the Irgun (later photograph, 1978)"
+   },
+   "odglosy": "morze",
+   "efekt": "ostrzal"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Flickr_-_Government_Press_Office_(GPO)_-_Burning_%22Altalena%22.jpg?width=1280",
+   "tytul": "„Altalena” w ogniu",
+   "podpis": "Statek Irgunu płonie przy plaży w Tel Awiwie, czerwiec 1948 r.",
+   "zrodlo": "GPO photographer · Wikimedia Commons, CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_Burning_%22Altalena%22.jpg",
+   "en": {
+    "tytul": "The “Altalena” in flames",
+    "podpis": "The Irgun ship burns off the beach in Tel Aviv, June 1948."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-2-8",
+   "tekst": "Brygada Dunkelmana wchodzi do Nazaretu od północy. Mieszkańcy zostają w mieście.",
+   "kalendarz": "8–18 lipca 1948",
+   "kamera": true,
+   "zoom": 8.1,
+   "portret": "studio/kroniki/media/portret-os-ben-dunkelman.jpg",
+   "portretPodpis": "Ben Dunkelman, dowódca 7. Brygady",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Ben_Dunkelman_Oct_1948.jpg",
+   "en": {
+    "tytul": "Operation Dekel and the capture of Nazareth",
+    "tekst": "Dunkelman's brigade enters Nazareth from the north. The residents stay in the town.",
+    "portretPodpis": "Ben Dunkelman, commander of the 7th Brigade"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-2-9",
+   "tekst": "Pierścień wokół Lod i Ramli się zamyka. W Lod giną setki mieszkańców.",
+   "kalendarz": "9–18 lipca 1948",
+   "zoom": 9,
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-os-icchak-rabin.jpg",
+   "portretPodpis": "Icchak Rabin, oficer operacyjny (zdjęcie późniejsze, 1994 r.)",
+   "portretZrodlo": "Yaakov Saar · Wikimedia Commons, CC BY-SA 3.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Life_of_Lt._Gen._Yitzhak_Rabin,_7th_IDF_Chief_of_Staff_in_photos_(11).jpg",
+   "en": {
+    "tytul": "Operation Danny: Lydda and Ramle",
+    "tekst": "The ring around Lydda and Ramle closes. Hundreds of residents are killed in Lydda.",
+    "portretPodpis": "Yitzhak Rabin, operations officer (later photograph, 1994)"
+   },
+   "okrazenie": {
+    "promien": 7
+   },
+   "odglosy": "front"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-2-9a",
+   "tekst": "W lipcowym upale tysiące ludzi idą bez wody na wschód. Do domów już nie wrócą.",
+   "kalendarz": "12–14 lipca 1948",
+   "kamera": true,
+   "zoom": 10,
+   "zeton": "walizka",
+   "en": {
+    "tytul": "The people of Lydda and Ramle → expulsion towards Ramallah",
+    "tekst": "In the July heat thousands of people walk east without water. They will not return to their homes."
+   },
+   "muzyka": "zalobna"
+  },
+  {
+   "typ": "wyczysc",
+   "zostawObszary": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Rozstrzygnięcie i rozejmy",
+   "podtytul": "wrzesień 1948 – lipiec 1949",
+   "tekst": "Izrael przechodzi do ataku. Linia rozejmu zostaje na dwadzieścia lat granicą.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "epicka",
+   "en": {
+    "tytul": "The decision and the armistices",
+    "podtytul": "September 1948 – July 1949",
+    "tekst": "Israel goes over to the attack. The armistice line remains the border for almost twenty years."
+   }
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    31.8,
+    34.5
+   ],
+   "zoom": 7.5,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-3-1",
+   "tekst": "Jeep zagradza drogę konwojowi ONZ. Mediator Bernadotte i płk Serot giną od serii przez okno.",
+   "kalendarz": "17 września 1948",
+   "zoom": 7.5,
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-os-folke-bernadotte.jpg",
+   "portretPodpis": "Folke Bernadotte, mediator ONZ",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Folke-Bernadotte.jpg",
+   "en": {
+    "tytul": "The assassination of Folke Bernadotte",
+    "tekst": "A jeep blocks the road for a UN convoy. The mediator Bernadotte and Col. Sérot are killed by a burst of fire through the window.",
+    "portretPodpis": "Folke Bernadotte, UN mediator"
+   },
+   "efekt": "karabin"
+  },
+  {
+   "typ": "plansza",
+   "styl": "cytat",
+   "tekst": "Żadne porozumienie nie będzie sprawiedliwe i pełne, jeśli nie uzna się prawa arabskiego uchodźcy do powrotu do domu, z którego go usunięto.",
+   "autor": "Folke Bernadotte",
+   "funkcja": "mediator ONZ, dzień przed śmiercią",
+   "data": "16 września 1948 r.",
+   "zrodlo": "za: Wikipedia, „1948 Palestinian expulsion and flight”; tłumaczenie z angielskiego",
+   "kalendarz": false,
+   "en": {
+    "tekst": "No settlement can be just and complete if recognition is not accorded to the right of the Arab refugee to return to the home from which he has been dislodged.",
+    "autor": "Folke Bernadotte",
+    "funkcja": "UN mediator, the day before his death",
+    "zrodlo": "quoted in Wikipedia, “1948 Palestinian expulsion and flight”"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-3-10",
+   "tekst": "W Gazie powstaje rząd bez wojska i pieniędzy. W Jerychu notable wolą króla Abdullaha.",
+   "kalendarz": "20 września – 13 grudnia 1948",
+   "zoom": 6.7,
+   "en": {
+    "tytul": "The All-Palestine Government and the Jericho congress",
+    "tekst": "In Gaza a government without an army or money is formed. In Jericho the notables prefer King Abdullah."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-3-2",
+   "tekst": "Droga na Negew jest otwarta. O świcie poddaje się Beer Szewa.",
+   "kalendarz": "15–22 października 1948",
+   "zoom": 8.2,
+   "wazna": true,
+   "efekt": "ostrzal",
+   "en": {
+    "tytul": "Operation Yoav and the capture of Beersheba",
+    "tekst": "The road to the Negev is open. At dawn Beersheba surrenders."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-3-3",
+   "tekst": "Okrążona brygada nie składa broni. Po czterech miesiącach wyjeżdża ze swoją bronią.",
+   "kalendarz": "22 października 1948",
+   "zoom": 8.2,
+   "portret": "studio/kroniki/media/portret-os-gamal-abdel-naser.jpg",
+   "portretPodpis": "Gamal Abd an-Naser, oficer sztabu (zdjęcie późniejsze, 1964 r.)",
+   "portretZrodlo": "Press · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Official_Portrait_-_Gamal_Abdel_Nasser.jpg",
+   "en": {
+    "tytul": "The besieged Faluja pocket",
+    "tekst": "A surrounded brigade does not lay down its arms. Four months later it leaves with its weapons.",
+    "portretPodpis": "Gamal Abdel Nasser, staff officer (later photograph, 1964)"
+   },
+   "okrazenie": {
+    "promien": 6
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-3-5",
+   "tekst": "Dwie kolumny spotykają się pod Sasą. Po 60 godzinach cała Galilea jest w rękach Izraela.",
+   "kalendarz": "28–31 października 1948",
+   "zoom": 7.3,
+   "en": {
+    "tytul": "Operation Hiram in Galilee",
+    "tekst": "Two columns meet at Sasa. After 60 hours the whole of Galilee is in Israel's hands."
+   },
+   "okrazenie": {
+    "promien": 60
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-3-4",
+   "tekst": "Samochody pancerne wjeżdżają do wsi z trzech stron. Giną ludzie szukający schronienia w meczecie.",
+   "kalendarz": "29 października 1948",
+   "zoom": 8.3,
+   "en": {
+    "tytul": "The massacre in al-Dawayima",
+    "tekst": "Armoured cars drive into the village from three sides. People who took shelter in the mosque are killed."
+   },
+   "muzyka": "zalobna"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-3-6",
+   "tekst": "W Paryżu ONZ uznaje, że uchodźcy powinni móc wrócić do domów. Uchwała pozostaje na papierze.",
+   "kalendarz": "11 grudnia 1948",
+   "kamera": true,
+   "zoom": 5,
+   "en": {
+    "tytul": "UN Resolution 194",
+    "tekst": "In Paris the UN declares that refugees should be able to return to their homes. The resolution stays on paper."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-3-7",
+   "tekst": "Kolumny Allona jadą zasypaną drogą przez pustynię i wychodzą na tyły Egipcjan.",
+   "kalendarz": "22 grudnia 1948 – 7 stycznia 1949",
+   "kamera": true,
+   "zoom": 7.3,
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "portret": "studio/kroniki/media/portret-os-jigal-allon.jpg",
+   "portretPodpis": "Jigal Allon, dowódca frontu południowego",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Yigal_Allon.jpg",
+   "en": {
+    "tytul": "Operation Horev in the Sinai",
+    "tekst": "Allon's columns drive along a sand-covered road through the desert and come out behind the Egyptians.",
+    "portretPodpis": "Yigal Allon, commander of the southern front"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-3-7a",
+   "tekst": "Cztery Spitfire’y robią zdjęcia pola walki. Żaden nie wraca do bazy.",
+   "kalendarz": "7 stycznia 1949",
+   "zoom": 7.9,
+   "en": {
+    "tytul": "British fighters are shot down",
+    "tekst": "Four Spitfires photograph the battlefield. None of them returns to base."
+   },
+   "efekt": "samoloty"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-3-8",
+   "tekst": "Bunche obiecuje delegatom talerze na pamiątkę. Rozbije je im na głowach, jeśli się nie dogadają.",
+   "kalendarz": "24 lutego 1949",
+   "kamera": true,
+   "zoom": 5,
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-os-ralph-bunche.jpg",
+   "portretPodpis": "Ralph Bunche, mediator ONZ",
+   "portretZrodlo": "U.S. Information Agency. · Wikimedia Commons, CC BY-SA 2.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Ralph_Bunche_-_1963_March_on_Washington.jpg",
+   "en": {
+    "tytul": "The armistice agreements and the Green Line",
+    "tekst": "Bunche promises the delegates plates as souvenirs. He will break them over their heads if they do not agree.",
+    "notatka": "Show the Green Line on today's map. It is still the basis for talks about borders.",
+    "portretPodpis": "Ralph Bunche, UN mediator"
+   },
+   "notatka": "Pokaż zieloną linię na dzisiejszej mapie. Dalej jest podstawą rozmów o granicach.",
+   "efekt": "dzwon"
+  },
+  {
+   "typ": "linia",
+   "plan": true,
+   "kamera": true,
+   "pkt": [
+    [
+     32.4,
+     35.56
+    ],
+    [
+     32.52,
+     35.42
+    ],
+    [
+     32.55,
+     35.2
+    ],
+    [
+     32.42,
+     35.03
+    ],
+    [
+     32.2,
+     34.98
+    ],
+    [
+     31.97,
+     34.99
+    ],
+    [
+     31.83,
+     35.02
+    ],
+    [
+     31.83,
+     35.18
+    ],
+    [
+     31.77,
+     35.22
+    ],
+    [
+     31.7,
+     35.1
+    ],
+    [
+     31.6,
+     34.94
+    ],
+    [
+     31.4,
+     34.89
+    ],
+    [
+     31.34,
+     35.05
+    ],
+    [
+     31.36,
+     35.25
+    ],
+    [
+     31.48,
+     35.46
+    ]
+   ],
+   "tytul": "Zielona Linia",
+   "data": "kwiecień 1949 r.",
+   "tekst": "Oficerowie rysują ją na mapie zielonym ołówkiem. Dzieli Jerozolimę i odcina wsie od ich pól.",
+   "gdzie": [
+    31.95,
+    34
+   ],
+   "czas": 9,
+   "rysowanie": 4,
+   "zrodlo": "Wikipedia, „Green Line (Israel)”; przebieg uproszczony",
+   "kalendarz": "kwiecień 1949",
+   "en": {
+    "tytul": "The Green Line",
+    "tekst": "Officers draw it on the map with a green pencil. It divides Jerusalem and cuts villages off from their fields.",
+    "zrodlo": "Wikipedia, “Green Line (Israel)”; simplified route"
+   },
+   "srodek": [
+    31.95,
+    34.78
+   ],
+   "zoom": 8.6
+  },
+  {
+   "typ": "komentarz",
+   "autor": "Avi Shlaim",
+   "funkcja": "izraelsko-brytyjski historyk",
+   "tekst": "Każda ze stron trzyma się innej wersji wydarzeń.",
+   "zrodlo": "za: Wikipedia, „1948 Arab–Israeli War”; tłumaczenie własne",
+   "kalendarz": false,
+   "en": {
+    "autor": "Avi Shlaim",
+    "funkcja": "Israeli-British historian",
+    "tekst": "Each side subscribes to a different version of events.",
+    "zrodlo": "quoted in Wikipedia, “1948 Arab–Israeli War”"
+   }
+  },
+  {
+   "typ": "przedpo",
+   "tytul": "Palestyna przed wojną i po niej",
+   "srodek": [
+    31.5,
+    35
+   ],
+   "zoom": 7.3,
+   "czas": 16,
+   "kalendarz": false,
+   "strony": [
+    {
+     "podpis": "Mandat brytyjski, 1947 r.",
+     "rok": 1947,
+     "obiekty": [
+      {
+       "id": "gw665-1947",
+       "geo": {
+        "gw": [
+         665
+        ],
+        "rok": 1947
+       },
+       "kolor": "#ffb300",
+       "nazwa": "Palestyna",
+       "gdzie": [
+        31.2,
+        34.8
+       ]
+      },
+      {
+       "id": "gw663-1947",
+       "geo": {
+        "gw": [
+         663
+        ],
+        "rok": 1947
+       },
+       "kolor": "#26c6da",
+       "nazwa": "Transjordania",
+       "gdzie": [
+        31.4,
+        36.4
+       ]
+      }
+     ]
+    },
+    {
+     "podpis": "Po rozejmach, 1949 r.",
+     "rok": 1949,
+     "obiekty": [
+      {
+       "id": "gw666-1949",
+       "geo": {
+        "gw": [
+         666
+        ],
+        "rok": 1949
+       },
+       "kolor": "#4a90e2",
+       "nazwa": "Izrael",
+       "gdzie": [
+        30.9,
+        34.8
+       ]
+      },
+      {
+       "id": "gw6631-1949",
+       "geo": {
+        "gw": [
+         6631
+        ],
+        "rok": 1949
+       },
+       "kolor": "#7cb342",
+       "nazwa": "Zachodni Brzeg",
+       "gdzie": [
+        32.1,
+        35.3
+       ]
+      },
+      {
+       "id": "gw6511-1949",
+       "geo": {
+        "gw": [
+         6511
+        ],
+        "rok": 1949
+       },
+       "kolor": "#e57373",
+       "nazwa": "Gaza",
+       "gdzie": [
+        31.4,
+        34.2
+       ]
+      },
+      {
+       "id": "gw663-1949",
+       "geo": {
+        "gw": [
+         663
+        ],
+        "rok": 1949
+       },
+       "kolor": "#26c6da",
+       "nazwa": "Jordania",
+       "gdzie": [
+        31.4,
+        36.4
+       ]
+      }
+     ]
+    }
+   ],
+   "snieg": false,
+   "wazna": true,
+   "en": {
+    "tytul": "Palestine before and after the war",
+    "strony": [
+     {
+      "podpis": "The British mandate, 1947",
+      "obiekty": [
+       {
+        "id": "gw665-1947",
+        "geo": {
+         "gw": [
+          665
+         ],
+         "rok": 1947
+        },
+        "kolor": "#ffb300",
+        "nazwa": "Palestine",
+        "gdzie": [
+         31.2,
+         34.8
+        ]
+       },
+       {
+        "id": "gw663-1947",
+        "geo": {
+         "gw": [
+          663
+         ],
+         "rok": 1947
+        },
+        "kolor": "#26c6da",
+        "nazwa": "Transjordan",
+        "gdzie": [
+         31.4,
+         36.4
+        ]
+       }
+      ]
+     },
+     {
+      "podpis": "After the armistices, 1949",
+      "obiekty": [
+       {
+        "id": "gw666-1949",
+        "geo": {
+         "gw": [
+          666
+         ],
+         "rok": 1949
+        },
+        "kolor": "#4a90e2",
+        "nazwa": "Israel",
+        "gdzie": [
+         30.9,
+         34.8
+        ]
+       },
+       {
+        "id": "gw6631-1949",
+        "geo": {
+         "gw": [
+          6631
+         ],
+         "rok": 1949
+        },
+        "kolor": "#7cb342",
+        "nazwa": "West Bank",
+        "gdzie": [
+         32.1,
+         35.3
+        ]
+       },
+       {
+        "id": "gw6511-1949",
+        "geo": {
+         "gw": [
+          6511
+         ],
+         "rok": 1949
+        },
+        "kolor": "#e57373",
+        "nazwa": "Gaza",
+        "gdzie": [
+         31.4,
+         34.2
+        ]
+       },
+       {
+        "id": "gw663-1949",
+        "geo": {
+         "gw": [
+          663
+         ],
+         "rok": 1949
+        },
+        "kolor": "#26c6da",
+        "nazwa": "Jordan",
+        "gdzie": [
+         31.4,
+         36.4
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw92-3-9",
+   "tekst": "Dwie brygady ścigają się przez pustynię do morza. Flagę rysują atramentem na prześcieradle.",
+   "kalendarz": "5–10 marca 1949",
+   "kamera": true,
+   "zoom": 8.3,
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "6 marca 1949",
+     "miejsce": "płaskowyż Uwda",
+     "gdzie": [
+      29.95,
+      34.94
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "The Israeli army → Umm al-Rashrash (Eilat)",
+    "tekst": "Two brigades race through the desert to the sea. They draw the flag on a sheet in ink.",
+    "daty": [
+     {
+      "miejsce": "the Uvda plateau"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Raising_the_Ink_Flag_at_Umm_Rashrash_(Eilat).jpg?width=1280",
+   "tytul": "Flaga malowana atramentem",
+   "podpis": "Umm Raszrasz, dziś Ejlat, 10 marca 1949 r.",
+   "zrodlo": "Micha Perry · Wikimedia Commons, CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Raising_the_Ink_Flag_at_Umm_Rashrash_(Eilat).jpg",
+   "en": {
+    "tytul": "The flag painted in ink",
+    "podpis": "Umm Rashrash, today Eilat, 10 March 1949."
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "wykres",
+   "tytul": "Jak przesuwał się front",
+   "podtytul": "obszar dawnego mandatu Palestyny zajęty przez Izrael",
+   "wykres": {
+    "rodzaj": "linia",
+    "jednostka": "tys. km²",
+    "serie": [
+     {
+      "nazwa": "Izrael",
+      "kolor": "#ffd600",
+      "punkty": [
+       "15 maja 1948 | 5,4",
+       "21 czerwca 1948 | 5,6",
+       "29 lipca 1948 | 6,8",
+       "4 września 1948 | 6,8",
+       "12 października 1948 | 6,8",
+       "18 listopada 1948 | 9,8",
+       "25 grudnia 1948 | 13",
+       "1 lutego 1949 | 14,2",
+       "10 marca 1949 | 20"
+      ]
+     }
+    ],
+    "uwaga": "Wartości są przybliżone, tak jak linia frontu na mapie."
+   },
+   "czas": 11,
+   "kalendarz": false,
+   "zrodlo": "wyliczone z linii frontu pokazanej w tej kronice",
+   "en": {
+    "tytul": "How the front moved",
+    "podtytul": "area of the former Palestine Mandate held by Israel",
+    "wykres": {
+     "jednostka": "thousand km²",
+     "serie": [
+      {
+       "nazwa": "Israel"
+      }
+     ],
+     "uwaga": "The values are approximate, like the front line on the map."
+    },
+    "zrodlo": "calculated from the front line shown in this chronicle"
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "bilans",
+   "tytul": "Wynik wojny",
+   "podtytul": "wrzesień 1948 – lipiec 1949",
+   "punkty": [
+    "Izrael | Zajmuje więcej ziemi, niż dawał mu plan ONZ",
+    "Zachodni Brzeg | W rękach Jordanii",
+    "Gaza | W rękach Egiptu",
+    "Państwo palestyńskie | Nie powstaje"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "The result of the war",
+    "podtytul": "September 1948 – July 1949",
+    "punkty": [
+     "Israel | Holds more land than the UN plan gave it",
+     "The West Bank | In Jordan's hands",
+     "Gaza | In Egypt's hands",
+     "A Palestinian state | Is not created"
+    ]
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Pokoju nie ma",
+   "punkty": [
+    "1950 | Jordania przyłącza Zachodni Brzeg",
+    "1956 | Wojna sueska",
+    "1967 | Izrael zajmuje Zachodni Brzeg i Gazę"
+   ],
+   "tekst": "Dla Izraelczyków to wojna o niepodległość, dla Palestyńczyków nakba, czyli katastrofa.",
+   "zrodlo": "opisy wydarzeń w tej i następnych kronikach serii",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
+   "wazna": true,
+   "en": {
+    "rozdzial": "What came later",
+    "podtytul": "What came later",
+    "tytul": "There is no peace",
+    "punkty": [
+     "1950 | Jordan annexes the West Bank",
+     "1956 | The Suez War",
+     "1967 | Israel occupies the West Bank and Gaza"
+    ],
+    "tekst": "For Israelis it is the War of Independence, for Palestinians the Nakba, the catastrophe.",
+    "zrodlo": "event descriptions in this and the following chronicles of the series"
+   }
+  },
+  {
+   "typ": "kolejnosc",
+   "tytul": "Co było pierwsze?",
+   "polecenie": "Ułóż wydarzenia od najwcześniejszego.",
+   "wydarzenia": [
+    "30 grudnia 1947 | Rafineria w Hajfie i Balad asz-Szajch",
+    "3 kwietnia 1948 | Operacja Nachszon i śmierć Abd al-Kadira al-Husajniego",
+    "9 kwietnia 1948 | Masakra w Dajr Jasin",
+    "14 maja 1948 | Proklamowanie Państwa Izrael",
+    "19 maja 1948 | Obrona Jad Mordechaj",
+    "11 czerwca 1948 | Pierwszy rozejm i mediacja Bernadotte’a",
+    "17 września 1948 | Zabójstwo Folkego Bernadotte’a",
+    "28 października 1948 | Operacja Hiram w Galilei",
+    "24 lutego 1949 | Układy rozejmowe i zielona linia"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "What came first?",
+    "polecenie": "Arrange the events from the earliest.",
+    "wydarzenia": [
+     "30 December 1947 | The Haifa refinery and Balad al-Shaykh",
+     "3 April 1948 | Operation Nachshon and the death of Abd al-Qadir al-Husayni",
+     "9 April 1948 | The Deir Yassin massacre",
+     "14 May 1948 | The State of Israel is proclaimed",
+     "19 May 1948 | The defence of Yad Mordechai",
+     "11 June 1948 | The first truce and Bernadotte's mediation",
+     "17 September 1948 | The assassination of Folke Bernadotte",
+     "28 October 1948 | Operation Hiram in Galilee",
+     "24 February 1949 | The armistice agreements and the Green Line"
+    ]
+   }
+  },
+  {
+   "typ": "gra",
+   "tytul": "Gra na mapie",
+   "polecenie": "Gdzie rozstrzyga się wojna 1948 r.?",
+   "srodek": [
+    32.03,
+    35
+   ],
+   "zoom": 8,
+   "elementy": [
+    {
+     "nazwa": "Tel Awiw, proklamacja",
+     "gdzie": [
+      32.07,
+      34.78
+     ]
+    },
+    {
+     "nazwa": "Jerozolima",
+     "gdzie": [
+      31.78,
+      35.23
+     ]
+    },
+    {
+     "nazwa": "Latrun",
+     "gdzie": [
+      31.84,
+      34.98
+     ]
+    },
+    {
+     "nazwa": "Hajfa",
+     "gdzie": [
+      32.82,
+      34.99
+     ]
+    },
+    {
+     "nazwa": "Beer Szewa",
+     "gdzie": [
+      31.25,
+      34.79
+     ]
+    }
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "Map game",
+    "polecenie": "Where is the war of 1948 decided?",
+    "elementy": [
+     {
+      "nazwa": "Tel Aviv, the proclamation"
+     },
+     {
+      "nazwa": "Jerusalem"
+     },
+     {
+      "nazwa": "Latrun"
+     },
+     {
+      "nazwa": "Haifa"
+     },
+     {
+      "nazwa": "Beersheba"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Kto ogłasza powstanie Izraela?",
+     "odpowiedzi": [
+      "Theodor Herzl",
+      "Golda Meir",
+      "Dawid Ben Gurion"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Dzieje się to 14 maja 1948 r. w Tel Awiwie."
+    },
+    {
+     "pytanie": "Ile armii arabskich wkracza 15 maja?",
+     "odpowiedzi": [
+      "Dwie",
+      "Pięć",
+      "Dziesięć"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Nie mają wspólnego dowództwa."
+    },
+    {
+     "pytanie": "Skąd Izrael dostaje broń w 1948 r.?",
+     "odpowiedzi": [
+      "Z Czechosłowacji",
+      "Z Wielkiej Brytanii",
+      "Z Turcji"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Transporty idą mimo embarga."
+    },
+    {
+     "pytanie": "Co omija „Droga birmańska”?",
+     "odpowiedzi": [
+      "Kanał Sueski",
+      "Górę Hermon",
+      "Twierdzę Latrun"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Dzięki niej zaopatrzenie dociera do Jerozolimy."
+    },
+    {
+     "pytanie": "Kto ginie w Jerozolimie 17 września 1948 r.?",
+     "odpowiedzi": [
+      "Król Abdullah",
+      "Mediator ONZ Folke Bernadotte",
+      "Mosze Dajan"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Zabijają go żydowscy ekstremiści."
+    }
+   ],
+   "en": {
+    "tytul": "Check yourself",
+    "pytania": [
+     {
+      "pytanie": "Who proclaims the founding of Israel?",
+      "odpowiedzi": [
+       "Theodor Herzl",
+       "Golda Meir",
+       "David Ben-Gurion"
+      ],
+      "wyjasnienie": "It happens on 14 May 1948 in Tel Aviv."
+     },
+     {
+      "pytanie": "How many Arab armies enter on 15 May?",
+      "odpowiedzi": [
+       "Two",
+       "Five",
+       "Ten"
+      ],
+      "wyjasnienie": "They have no joint command."
+     },
+     {
+      "pytanie": "Where does Israel get weapons from in 1948?",
+      "odpowiedzi": [
+       "Czechoslovakia",
+       "Britain",
+       "Turkey"
+      ],
+      "wyjasnienie": "The transports run despite an embargo."
+     },
+     {
+      "pytanie": "What does the “Burma Road” go round?",
+      "odpowiedzi": [
+       "The Suez Canal",
+       "Mount Hermon",
+       "The fortress of Latrun"
+      ],
+      "wyjasnienie": "Thanks to it supplies reach Jerusalem."
+     },
+     {
+      "pytanie": "Who is killed in Jerusalem on 17 September 1948?",
+      "odpowiedzi": [
+       "King Abdullah",
+       "UN mediator Folke Bernadotte",
+       "Moshe Dayan"
+      ],
+      "wyjasnienie": "Jewish extremists kill him."
+     }
+    ]
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "napisy",
+   "kalendarz": false,
+   "wazna": true,
+   "czas": 20
+  }
+ ],
+ "pytaniaOtwarte": [
+  "Dlaczego ta sama wojna ma dwie nazwy: wojna o niepodległość i nakba?",
+  "Czy uchodźcy powinni mieć prawo powrotu po wojnie?"
+ ],
+ "en": {
+  "tytul": "The War of 1947–1949",
+  "slownik": [
+   "Green Line | the 1949 armistice line, drawn on the map in green pencil",
+   "convoy, convoys | a column of vehicles travelling under protection",
+   "Nakba | “catastrophe”, the Palestinian name for the loss of their homes in 1948"
+  ],
+  "pytaniaOtwarte": [
+   "Why does the same war have two names: the War of Independence and the Nakba?",
+   "Should refugees have the right to return after a war?"
+  ],
+  "wlasne": {
+   "zw92-1-1": {
+    "nazwa": "Fighting between the Jewish and Arab communities"
+   },
+   "zw92-1-1a": {
+    "nazwa": "The Haifa refinery and Balad al-Shaykh"
+   },
+   "zw92-1-1b": {
+    "nazwa": "The end of the Convoy of 35 to Gush Etzion"
+   },
+   "zw92-1-1c": {
+    "nazwa": "Bomb attacks in Jerusalem"
+   },
+   "zw92-1-2": {
+    "nazwa": "The Arab Liberation Army → from Syria to Galilee and Samaria"
+   },
+   "zw92-1-3": {
+    "nazwa": "Plan Dalet"
+   },
+   "zw92-1-15": {
+    "nazwa": "The convoys at Nebi Daniel and to Yehiam are shattered"
+   },
+   "zw92-1-4": {
+    "nazwa": "Operation Nachshon and the death of Abd al-Qadir al-Husayni"
+   },
+   "zw92-1-5": {
+    "nazwa": "The Battle of Mishmar HaEmek"
+   },
+   "zw92-1-6": {
+    "nazwa": "The Deir Yassin massacre"
+   },
+   "zw92-1-7": {
+    "nazwa": "The attack on the convoy to Hadassah Hospital"
+   },
+   "zw92-1-8": {
+    "nazwa": "Tiberias and Safed in the Haganah's hands"
+   },
+   "zw92-1-9": {
+    "nazwa": "The Battle of Haifa"
+   },
+   "zw92-1-10": {
+    "nazwa": "The capture of Jaffa"
+   },
+   "zw92-1-11": {
+    "nazwa": "The fall of Kfar Etzion"
+   },
+   "zw92-1-12": {
+    "nazwa": "The Palestinians → flight and expulsion"
+   },
+   "zw92-1-14": {
+    "nazwa": "The British → leave Palestine"
+   },
+   "zw92-1-13": {
+    "nazwa": "The State of Israel is proclaimed"
+   },
+   "zw92-2-2": {
+    "nazwa": "The Arab armies enter"
+   },
+   "zw92-2-2a": {
+    "nazwa": "The Egyptian army → along the coast to Ashdod"
+   },
+   "zw92-2-2b": {
+    "nazwa": "The second Egyptian column → Beersheba, Hebron, Bethlehem"
+   },
+   "zw92-2-2e": {
+    "nazwa": "The Iraqi army → Naharayim, Nablus and Jenin"
+   },
+   "zw92-2-2d": {
+    "nazwa": "The Syrians at Degania"
+   },
+   "zw92-2-2f": {
+    "nazwa": "The Arab Legion and the Jewish Quarter in Jerusalem"
+   },
+   "zw92-2-2c": {
+    "nazwa": "The defence of Yad Mordechai"
+   },
+   "zw92-2-2g": {
+    "nazwa": "The first Israeli fighters and the fighting at Ashdod"
+   },
+   "zw92-2-11": {
+    "nazwa": "The capture of Acre"
+   },
+   "zw92-2-3": {
+    "nazwa": "The battles of Latrun"
+   },
+   "zw92-2-4": {
+    "nazwa": "The Israel Defense Forces are formed"
+   },
+   "zw92-2-1": {
+    "nazwa": "The “Burma Road” to Jerusalem"
+   },
+   "zw92-2-5": {
+    "nazwa": "Weapons from Czechoslovakia → Israel"
+   },
+   "zw92-2-10": {
+    "nazwa": "The Syrian bridgehead at Mishmar HaYarden"
+   },
+   "zw92-2-6": {
+    "nazwa": "The first truce and Bernadotte's mediation"
+   },
+   "zw92-2-7": {
+    "nazwa": "The affair of the ship “Altalena”"
+   },
+   "zw92-2-8": {
+    "nazwa": "Operation Dekel and the capture of Nazareth"
+   },
+   "zw92-2-9": {
+    "nazwa": "Operation Danny: Lydda and Ramle"
+   },
+   "zw92-2-9a": {
+    "nazwa": "The people of Lydda and Ramle → expulsion towards Ramallah"
+   },
+   "zw92-3-1": {
+    "nazwa": "The assassination of Folke Bernadotte"
+   },
+   "zw92-3-10": {
+    "nazwa": "The All-Palestine Government and the Jericho congress"
+   },
+   "zw92-3-2": {
+    "nazwa": "Operation Yoav and the capture of Beersheba"
+   },
+   "zw92-3-3": {
+    "nazwa": "The besieged Faluja pocket"
+   },
+   "zw92-3-5": {
+    "nazwa": "Operation Hiram in Galilee"
+   },
+   "zw92-3-4": {
+    "nazwa": "The massacre in al-Dawayima"
+   },
+   "zw92-3-6": {
+    "nazwa": "UN Resolution 194"
+   },
+   "zw92-3-7": {
+    "nazwa": "Operation Horev in the Sinai"
+   },
+   "zw92-3-7a": {
+    "nazwa": "British fighters are shot down"
+   },
+   "zw92-3-8": {
+    "nazwa": "The armistice agreements and the Green Line"
+   },
+   "zw92-3-9": {
+    "nazwa": "The Israeli army → Umm al-Rashrash (Eilat)"
+   }
+  }
+ },
+ "materialy": [
+  {
+   "rodzaj": "portret",
+   "osoba": "abd-al-qadir-al-husajni",
+   "tytul": "Abd al-Kadir al-Husajni, dowódca Armii Świętej Wojny",
+   "szukaj": "Abd al-Kadir al-Husajni",
+   "kroki": [
+    "zw92-1-4"
+   ],
+   "id": "m1",
+   "gotowe": "studio/kroniki/media/portret-os-abd-al-qadir-al-husajni.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "fawzi-al-qawuqji",
+   "tytul": "Fauzi al-Kawukdżi, dowódca Arabskiej Armii Wyzwoleńczej",
+   "szukaj": "Fauzi al-Kawukdżi",
+   "kroki": [
+    "zw92-1-5"
+   ],
+   "id": "m2",
+   "gotowe": "studio/kroniki/media/portret-os-fawzi-al-qawuqji.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "dawid-ben-gurion",
+   "tytul": "Dawid Ben Gurion, premier rządu tymczasowego (zdjęcie późniejsze, 1960 r.)",
+   "szukaj": "Dawid Ben Gurion",
+   "kroki": [
+    "zw92-1-13"
+   ],
+   "id": "m3",
+   "gotowe": "studio/kroniki/media/portret-os-dawid-ben-gurion.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "john-bagot-glubb",
+   "tytul": "John Glubb, dowódca Legionu Arabskiego",
+   "szukaj": "John Glubb",
+   "kroki": [
+    "zw92-2-2f"
+   ],
+   "id": "m4",
+   "gotowe": "studio/kroniki/media/portret-os-john-bagot-glubb.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "menachem-begin",
+   "tytul": "Menachem Begin, przywódca Irgunu (zdjęcie późniejsze, 1978 r.)",
+   "szukaj": "Menachem Begin",
+   "kroki": [
+    "zw92-2-7"
+   ],
+   "id": "m5",
+   "gotowe": "studio/kroniki/media/portret-os-menachem-begin.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "ben-dunkelman",
+   "tytul": "Ben Dunkelman, dowódca 7. Brygady",
+   "szukaj": "Ben Dunkelman",
+   "kroki": [
+    "zw92-2-8"
+   ],
+   "id": "m6",
+   "gotowe": "studio/kroniki/media/portret-os-ben-dunkelman.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "icchak-rabin",
+   "tytul": "Icchak Rabin, oficer operacyjny (zdjęcie późniejsze, 1994 r.)",
+   "szukaj": "Icchak Rabin",
+   "kroki": [
+    "zw92-2-9"
+   ],
+   "id": "m7",
+   "gotowe": "studio/kroniki/media/portret-os-icchak-rabin.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "folke-bernadotte",
+   "tytul": "Folke Bernadotte, mediator ONZ",
+   "szukaj": "Folke Bernadotte",
+   "kroki": [
+    "zw92-3-1"
+   ],
+   "id": "m8",
+   "gotowe": "studio/kroniki/media/portret-os-folke-bernadotte.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "gamal-abdel-naser",
+   "tytul": "Gamal Abd an-Naser, oficer sztabu (zdjęcie późniejsze, 1964 r.)",
+   "szukaj": "Gamal Abd an-Naser",
+   "kroki": [
+    "zw92-3-3"
+   ],
+   "id": "m9",
+   "gotowe": "studio/kroniki/media/portret-os-gamal-abdel-naser.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "jigal-allon",
+   "tytul": "Jigal Allon, dowódca frontu południowego",
+   "szukaj": "Jigal Allon",
+   "kroki": [
+    "zw92-3-7"
+   ],
+   "id": "m10",
+   "gotowe": "studio/kroniki/media/portret-os-jigal-allon.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "ralph-bunche",
+   "tytul": "Ralph Bunche, mediator ONZ",
+   "szukaj": "Ralph Bunche",
+   "kroki": [
+    "zw92-3-8"
+   ],
+   "id": "m11",
+   "gotowe": "studio/kroniki/media/portret-os-ralph-bunche.jpg"
+  }
+ ]
+}

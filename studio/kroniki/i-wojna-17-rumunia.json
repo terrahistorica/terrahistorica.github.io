@@ -1,0 +1,2790 @@
+{
+ "tytul": "Rumunia",
+ "opis": "Rozdział 17 kroniki „I Wojna Światowa”. Punkty i strzałki są zapisane w tej kronice (pole „wlasne”), nie ma ich na zwykłej mapie. Numer wpisu z projektu jest w polu „nr”.",
+ "mapa": "mapa-historyczna",
+ "seria": "i-wojna-swiatowa",
+ "rozdzialSerii": 17,
+ "rok": 1915,
+ "tlo": 1915,
+ "muzyka": "bitwa",
+ "czasAuto": true,
+ "rytm": true,
+ "dzwiekSymboli": true,
+ "kalendarz": true,
+ "os": true,
+ "dzienWojny": "28 lipca 1914",
+ "autor": "Terra Historica",
+ "front": "i-wojna-rumunia",
+ "zrodla": [
+  "Opisy wydarzeń | Źródła są pod opisem każdego punktu i każdej strzałki."
+ ],
+ "slownik": [
+  "Siedmiogród, Siedmiogrodu, Siedmiogrodzie | kraina otoczona Karpatami, do 1918 r. w Królestwie Węgier",
+  "dzierżawa, dzierżawę, dzierżawie | oddanie w użytkowanie na określony czas"
+ ],
+ "wlasne": [
+  {
+   "id": "iw137-1-2",
+   "typ": "znacznik",
+   "nr": "137.1.2",
+   "nazwa": "Traktat sojuszniczy Rumunii z Ententą",
+   "data": "17 sierpnia 1916 r.",
+   "lat": 44.4323,
+   "lng": 26.1063,
+   "symbol": "pakt",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Rumunia",
+    "Ententa"
+   ],
+   "opis": "Dnia 17 sierpnia 1916 r. (4 sierpnia według kalendarza juliańskiego) Rumunia podpisała w Bukareszcie konwencję polityczną i wojskową z Rosją, Francją, Wielką Brytanią i Włochami. Kończyło to dwa lata rumuńskiej neutralności i rokowań, w których Rosja już w 1914 r. uznała prawa Rumunii do ziem monarchii austro-węgierskiej zamieszkanych przez Rumunów. W imieniu Rumunii podpis złożył premier Ion Brătianu, a za mocarstwa ich posłowie: Stanisław Poklewski-Koziełł, hrabia de Saint-Aulaire, sir George Barclay i baron Fasciotti. Rumunia zobowiązała się wypowiedzieć wojnę Austro-Węgrom i uderzyć najpóźniej 28 sierpnia. Mocarstwa przyznały jej w zamian Siedmiogród, Banat i część Bukowiny, z granicą sięgającą Cisy, a także równe prawa na konferencji pokojowej. Strony wykluczyły odrębny pokój i utajniły tekst do końca wojny. Rosja miała wysłać do Dobrudży trzy dywizje, a alianci z Salonik rozpocząć natarcie 20 sierpnia. Sojusznicy obiecali też dostawy co najmniej 300 ton amunicji i sprzętu dziennie przez Rosję. Główne uderzenie armii rumuńskiej skierowano przez Siedmiogród w stronę Budapesztu, a południową granicę miały zabezpieczyć słabsze siły. Odrębny pokój z 1918 r. naruszył tę umowę i osłabił później pozycję Rumunii wobec sojuszników.",
+   "opisZrodla": "1) [G. A. Dabija, Armata română în răsboiul mondial (1916-1918), t. 1, Editura Ig. Hertz, București, s. 19-26](https://archive.org/details/dabija-g.-a.-armata-romaniei-in-razboiul-mondial-1916-1918); 2) [C. Kirițescu, Istoria războiului pentru întregirea României 1916-1919, t. 1, București, ISBN 973-29-0048-2, s. 8, 201-204](https://archive.org/details/kiritescu-constantin-istoria-razboiului-pentru-intregirea-romaniei-vol.-1-scan); 3) [H. Heppner, R. Gräf, Romania, [w:] 1914-1918-online. International Encyclopedia of the First World War, 2018](https://encyclopedia.1914-1918-online.net/article/romania-1-1/); 4) [D. Cain, Conflicts over Dobruja during the Great War, „Balcanica” XLIX, Instytut Studiów Bałkańskich SANU, Belgrad 2018, s. 79-88](https://core.ac.uk/download/225624354.pdf)"
+  },
+  {
+   "id": "iw137-1-4",
+   "typ": "znacznik",
+   "nr": "137.1.4",
+   "nazwa": "Rumunia przystępuje do wojny",
+   "data": "27 sierpnia 1916 r.",
+   "lat": 44.4323,
+   "lng": 26.1063,
+   "symbol": "alarm",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Rumunia"
+   ],
+   "opis": "Dnia 27 sierpnia 1916 r. (14 sierpnia według kalendarza juliańskiego) Rumunia wypowiedziała wojnę Austro-Węgrom i stanęła po stronie Ententy. Państwo pozostawało neutralne od 1914 r., choć z monarchią habsburską wiązał je dawny sojusz. Rano w pałacu Cotroceni w Bukareszcie król Ferdynand I zebrał Radę Koronną, której przedstawił decyzję uzgodnioną z premierem Ionem Brătianu. Premier przekonywał, że przewagę mają państwa o większych rezerwach, a cztery mocarstwa uznały rumuńskie żądania. Konserwatysta Alexandru Marghiloman zgłosił zastrzeżenia, a Petre Carp otwarcie życzył armii porażki, bo za większe zagrożenie uważał Rosję. Obrady skończyły się około godziny 13, po czym ogłoszono stan oblężenia i powszechną mobilizację. O godzinie 21 poseł rumuński złożył deklarację w ministerstwie spraw zagranicznych w Wiedniu, powołując się w niej na położenie Rumunów w monarchii. Niemcy odpowiedziały wypowiedzeniem wojny następnego dnia, a Bułgaria 1 września. Według danych rumuńskich pod broń powołano ponad 833 tys. żołnierzy, lecz brakowało im ciężkiej artylerii, amunicji i nowoczesnego sprzętu. Zaskoczenie w Berlinie przyspieszyło zmianę na szczycie: 29 sierpnia kierownictwo niemieckich działań wojennych objął feldmarsz. Paul von Hindenburg.",
+   "opisZrodla": "1) [C. Kirițescu, Istoria războiului pentru întregirea României 1916-1919, t. 1, București, ISBN 973-29-0048-2, s. 201-204, 207, 219](https://archive.org/details/kiritescu-constantin-istoria-razboiului-pentru-intregirea-romaniei-vol.-1-scan); 2) [P. von Hindenburg, Out of My Life, Cassell, Londyn 1920, s. 199](https://archive.org/details/outofmylife00hinduoft); 3) [H. Heppner, R. Gräf, Romania, [w:] 1914-1918-online. International Encyclopedia of the First World War, 2018](https://encyclopedia.1914-1918-online.net/article/romania-1-1/); 4) [D. Cain, Conflicts over Dobruja during the Great War, „Balcanica” XLIX, Instytut Studiów Bałkańskich SANU, Belgrad 2018, s. 79-88](https://core.ac.uk/download/225624354.pdf)",
+   "opisUwagi": "Datę wypowiedzenia wojny przez Niemcy Kirițescu podaje na jednej stronie jako 28, a na innej jako 29 sierpnia."
+  },
+  {
+   "id": "iw137-1-1",
+   "typ": "ruch",
+   "nr": "137.1.1",
+   "nazwa": "Rosjanie gen. Zajonczkowskiego → Dobrudża",
+   "data": "27 sierpnia - 15 września 1916 r.",
+   "pkt": [
+    [
+     45.267,
+     28.467
+    ],
+    [
+     44.34,
+     28.033
+    ],
+    [
+     44.25,
+     28.283
+    ],
+    [
+     43.817,
+     28.2
+    ],
+    [
+     43.565,
+     27.831
+    ],
+    [
+     44.083,
+     28.217
+    ]
+   ],
+   "kolor": "#ff1744",
+   "rodzajRuchu": "przegrupowanie",
+   "grubosc": 5,
+   "panstwa": [
+    "Rosja"
+   ],
+   "opis": "Od 27 sierpnia (14 sierpnia według kalendarza juliańskiego) do 15 września 1916 r. rosyjski 47. Korpus Armijny przeszedł z Besarabii do rumuńskiej Dobrudży i na granicę z Bułgarią. Rosja zobowiązała się do tego w konwencji wojskowej z 17 sierpnia, która przewidywała dwie dywizje piechoty i jedną kawalerii. Korpusem dowodził gen. Andriej Zajonczkowski, a w jego skład weszły rosyjskie 61. Dywizja Piechoty i 3. Dywizja Kawalerii oraz serbska dywizja ochotników z jeńców armii austro-węgierskiej. Wieczorem 27 sierpnia czołowe oddziały weszły do Rumunii, a kawaleria przeprawiła się przez Dunaj po moście w Isaccei. Piechotę wożono rzeką i koleją do Cernavody, po czym zbierała się w rejonie Medgidii. Równocześnie zespół rosyjskiej Floty Czarnomorskiej wpłynął do Konstancy. Zajonczkowski uważał te siły za zbyt słabe i prosił o zwolnienie z dowództwa, lecz szef sztabu rosyjskiej Kwatery Głównej gen. Michaił Aleksiejew odmówił. Bułgarzy zajęli Dobricz już 4 września, zanim korpus skończył koncentrację, więc jego natarcie z 6 i 7 września nie odzyskało miasta. Po odwrocie przez Caraomer (dziś Negru Vodă) wojska rosyjskie, serbskie i rumuńskie obsadziły w połowie września linię Rasova-Cobadin-Tuzla. Rosja wysłała potem do Dobrudży następną, 115. Dywizję Piechoty, co osłabiło jej rezerwy na innych odcinkach.",
+   "opisZrodla": "1) [F. I. Wasiljew, Stratiegiczeskij oczerk wojny 1914-1918 gg. Rumynskij front, Moskwa 1922, s. 74-75, 79-84, 87](https://archive.org/details/strategicheskijocherkvojny19141918ggr85); 2) [C. Kirițescu, Istoria războiului pentru întregirea României 1916-1919, t. 1, București, ISBN 973-29-0048-2, s. 315-316, 341, 344-352](https://archive.org/details/kiritescu-constantin-istoria-razboiului-pentru-intregirea-romaniei-vol.-1-scan); 3) [D. Cain, Conflicts over Dobruja during the Great War, „Balcanica” XLIX, Instytut Studiów Bałkańskich SANU, Belgrad 2018, s. 79-88](https://core.ac.uk/download/225624354.pdf)",
+   "opisUwagi": "Siły korpusu źródła podają różnie: Wasiljew pisze o 30 tys. ludzi zamiast obiecanych 50 tys., Kirițescu o niespełna 42 tys. Daty dojścia do Cernavody i Medgidii nie są podane w otwartych źródłach."
+  },
+  {
+   "id": "iw137-1-3",
+   "typ": "ruch",
+   "nr": "137.1.3",
+   "nazwa": "Rumuni → Siedmiogród",
+   "data": "27 sierpnia - 16 września 1916 r.",
+   "pkt": [
+    [
+     45.5,
+     25.567
+    ],
+    [
+     45.649,
+     25.606
+    ],
+    [
+     45.85,
+     24.967
+    ],
+    [
+     46.033,
+     25.217
+    ]
+   ],
+   "kolor": "#ff9e80",
+   "rodzajRuchu": "wkroczenie",
+   "grubosc": 4,
+   "panstwa": [
+    "Rumunia"
+   ],
+   "opis": "Od wieczora 27 sierpnia do 16 września 1916 r. trzy armie rumuńskie przekroczyły Karpaty i zajęły południowo-wschodni skraj Siedmiogrodu, należącego do Austro-Węgier. Rumuński plan stawiał na zdobycie tej prowincji, dlatego skierowano tam około 369 tys. z 623 tys. żołnierzy wojsk polowych. Od zachodu szły 1. Armia gen. Ioana Culcera, 2. Armia gen. Alexandru Averescu i Armia Północna gen. Constantina Prezana. Oddziały osłonowe opanowały przełęcze w nocy na 28 sierpnia, a pod Predealem walka trwała od godziny 20.15. Dnia 29 sierpnia po południu 2. Armia weszła do Braszowa, a kolumna z doliny Jiu do górniczego Petroșani. Armia Północna zdobyła do 8 września Miercurea-Ciuc, a 15 września 2. Armia sforsowała rzekę Olt i zajęła Făgăraș. Pochód spowalniały rozrzucenie kolumn po górskich dolinach, brak mostów i rozkaz zatrzymania wydany 7 września po klęsce pod Turtucaią. Austro-węgierska 1. Armia gen. Arthura Arza von Straussenburga cofała się i dostawała co kilka dni nowe dywizje niemieckie. W połowie września natarcie ustało na linii od przedpola Sybinu za Olt, bo trzy dywizje 2. Armii odwołano. Zajęcie przełęczy nie dało Rumunom przewagi, gdyż ich armie pozostały rozdzielone.",
+   "opisZrodla": "1) [C. Kirițescu, Istoria războiului pentru întregirea României 1916-1919, t. 1, București, ISBN 973-29-0048-2, s. 231-235, 248-257, 354](https://archive.org/details/kiritescu-constantin-istoria-razboiului-pentru-intregirea-romaniei-vol.-1-scan); 2) [E. von Falkenhayn, Der Feldzug der 9. Armee gegen die Rumänen und Russen 1916/17, E. S. Mittler & Sohn, Berlin 1921, s. 18-22](https://archive.org/details/derfeldzugderar00falkgoog); 3) [S. G. Nelipowicz, Rumynskaja kampanija: potieri storon (sientiabr 1916 - janwar 1917 g.), „Pietierburgskij istoriczeskij żurnał”, nr 3, 2025, s. 55](https://hist.spbiiran.ru/wp-content/uploads/2025/09/pizh-№3-47-2025-—-s.-g.-nelipovich-rumynskaya-kampaniya-poteri-storon-sentyabr-1916-—-yanvar-1917-g.pdf)",
+   "opisUwagi": "Trasa pokazuje tylko oś 2. Armii; pozostałe kolumny szły równolegle innymi przełęczami. Armia Północna posuwała się lokalnie jeszcze do 18 września, gdy zajęła Odorhei."
+  },
+  {
+   "id": "iw137-1-5",
+   "typ": "znacznik",
+   "nr": "137.1.5",
+   "nazwa": "Bitwa pod Turtucaią",
+   "data": "2-6 września 1916 r.",
+   "lat": 44.0491,
+   "lng": 26.6121,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Bułgaria",
+    "Niemcy"
+   ],
+   "opis": "Od 2 do 6 września 1916 r. wojska bułgarskie i oddział niemiecki zdobyły rumuńską twierdzę Turtucaia (dziś Tutrakan) na prawym brzegu Dunaju. Rumunia miała ją od 1913 r., a dowódca wojsk państw centralnych na tym froncie, feldmarsz. August von Mackensen, chciał ją zająć przed marszem w głąb Dobrudży. Atakował gen. Pantelej Kisełow z 4. Dywizją Piechoty, brygadą 1. Dywizji i mieszanym oddziałem mjr. von Hammersteina, razem 28 batalionów. Obroną kierował gen. Constantin Teodorescu, którego załoga wzrosła dzięki posiłkom do około 39 tys. ludzi. W nocy na 2 września napastnicy odrzucili rumuńskie posterunki z granicy, a dwa kolejne dni poświęcili na ustawienie artylerii. Dnia 5 września przełamali główną linię umocnień w południowym sektorze pod Daidirem. Nazajutrz obrona rozpadła się, Teodorescu odpłynął na drugi brzeg, a mostu przez Dunaj nie było. Około godziny 16.30 załogę poddał płk Nicolae Mărășescu, zaś odsiecz z Silistry zawróciła 15 km od twierdzy. Bułgarzy stracili blisko 8 tys. ludzi, Rumuni około 6 tys. zabitych i rannych oraz 28,5 tys. jeńców. Klęska wywołała panikę w Bukareszcie i skłoniła dowództwo rumuńskie do wstrzymania ofensywy w Siedmiogrodzie.",
+   "opisZrodla": "1) [C. Kirițescu, Istoria războiului pentru întregirea României 1916-1919, t. 1, București, ISBN 973-29-0048-2, s. 319-343, 354](https://archive.org/details/kiritescu-constantin-istoria-razboiului-pentru-intregirea-romaniei-vol.-1-scan); 2) [G. A. Dabija, Armata română în răsboiul mondial (1916-1918), t. 1, Editura Ig. Hertz, București, s. 190-193, 245-248](https://archive.org/details/dabija-g.-a.-armata-romaniei-in-razboiul-mondial-1916-1918); 3) [S. G. Nelipowicz, Rumynskaja kampanija: potieri storon (sientiabr 1916 - janwar 1917 g.), „Pietierburgskij istoriczeskij żurnał”, nr 3, 2025, s. 61](https://hist.spbiiran.ru/wp-content/uploads/2025/09/pizh-№3-47-2025-—-s.-g.-nelipovich-rumynskaya-kampaniya-poteri-storon-sentyabr-1916-—-yanvar-1917-g.pdf); 4) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson, Londyn 1919, s. 286](https://archive.org/details/mywarmemories19101lude); 5) [S. Lambru, 100 Years since the Battle of Tutrakan (wypowiedź historyka S. Cristescu), Radio Romania International, 2016](https://www.rri.ro/en/features-and-reports/the-history-show/100-years-since-the-battle-of-tutrakan-id129672.html)",
+   "opisUwagi": "Rumuńskie straty podawane są jako około 6 tys. zabitych i rannych (Kirițescu, Lambru) albo 36 176 ludzi razem z jeńcami (Dabija, Nelipowicz). Posterunki graniczne atakowano już przed 2 września."
+  },
+  {
+   "id": "iw137-1-6",
+   "typ": "znacznik",
+   "nr": "137.1.6",
+   "nazwa": "Bitwa pod Dobriczem (Bazargic)",
+   "data": "5-7 września 1916 r.",
+   "lat": 43.5649,
+   "lng": 27.8314,
+   "symbol": "tarcza",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Bułgaria"
+   ],
+   "opis": "Od 5 do 7 września 1916 r. wojska rumuńskie, rosyjskie i serbskie bez powodzenia próbowały odebrać Bułgarom Dobricz, nazywany po rumuńsku Bazargic. Miasto w rumuńskiej wówczas południowej Dobrudży załoga opuściła 3 września, a Bułgarzy weszli do niego następnego dnia bez walki. Całością sił sprzymierzonych kierował rosyjski gen. Andriej Zajonczkowski, a 19. Dywizją rumuńską gen. Nicolae Arghirescu. Bronił się gen. Todor Kantardżiew z oddziałami garnizonu Warny, a wspierały go brygada 6. Dywizji Widyńskiej, dywizja kawalerii gen. Iwana Kolewa i pierwszy pułk turecki. Rankiem 5 września jedna brygada rumuńska uderzyła od północy i zajęła dworzec, ale po kilku godzinach dostała rozkaz odwrotu. Dnia 6 września sprzymierzeni zdobyli wieś Gelengic, po czym cofnęli się na wieść o upadku Turtucai. Nazajutrz brygada serbskich ochotników rozbiła bułgarski 36. Pułk Piechoty, lecz około godziny 16 kawaleria Kolewa wyszła na jej tyły. Zajonczkowski przerwał bitwę i zarządził odwrót na Caraomer, a Bułgarzy go nie ścigali. Bułgarski 36. Pułk stracił ponad połowę ludzi, natomiast rumuńskie straty w tym rejonie do 20 września szacuje się na prawie 5 tys. żołnierzy. Bułgarzy po raz pierwszy walczyli tu z Rosjanami i wbrew obawom żywionym w Sofii nie odmówili udziału w boju.",
+   "opisZrodla": "1) [C. Kirițescu, Istoria războiului pentru întregirea României 1916-1919, t. 1, București, ISBN 973-29-0048-2, s. 340-348](https://archive.org/details/kiritescu-constantin-istoria-razboiului-pentru-intregirea-romaniei-vol.-1-scan); 2) [F. I. Wasiljew, Stratiegiczeskij oczerk wojny 1914-1918 gg. Rumynskij front, Moskwa 1922, s. 81-82](https://archive.org/details/strategicheskijocherkvojny19141918ggr85); 3) [S. G. Nelipowicz, Rumynskaja kampanija: potieri storon (sientiabr 1916 - janwar 1917 g.), „Pietierburgskij istoriczeskij żurnał”, nr 3, 2025, s. 55, 61](https://hist.spbiiran.ru/wp-content/uploads/2025/09/pizh-№3-47-2025-—-s.-g.-nelipovich-rumynskaya-kampaniya-poteri-storon-sentyabr-1916-—-yanvar-1917-g.pdf); 4) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson, Londyn 1919, s. 286](https://archive.org/details/mywarmemories19101lude)",
+   "opisUwagi": "Pełnych strat bułgarskich i rosyjskich otwarte źródła nie podają; przebieg opisuje szczegółowo głównie autor rumuński."
+  },
+  {
+   "id": "iw137-1-7",
+   "typ": "znacznik",
+   "nr": "137.1.7",
+   "nazwa": "Pierwsza bitwa pod Cobadinem",
+   "data": "17-19 września 1916 r.",
+   "lat": 44.0833,
+   "lng": 28.2167,
+   "symbol": "tarcza",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Rumunia",
+    "Rosja",
+    "Serbowie"
+   ],
+   "opis": "Od 17 do 19 września 1916 r. wojska rumuńskie, rosyjskie i serbskie zatrzymały na linii Rasova-Cobadin-Tuzla w Dobrudży natarcie państw centralnych. Po upadku Turtucai i Silistry sprzymierzeni wycofali się na te umocnienia, które przygotowano jeszcze przed wojną. Atakowała bułgarska 3. Armia gen. Stefana Toszewa, wzmocniona niemiecką brygadą Bodego i oddziałami tureckimi, a całością kierował feldmarsz. August von Mackensen. Obroną dowodził rosyjski gen. Andriej Zajonczkowski, który miał kilka osłabionych dywizji rumuńskich, rosyjską 61. Dywizję Piechoty i dywizję serbską. Niemcy uderzyli wzdłuż Dunaju ku mostowi w Cernavodzie, lecz pod Arabagi odparły ich rumuńskie posiłki. Dnia 18 września Bułgarzy wdarli się w środek linii koło Cocargei, gdzie następnego dnia odrzuciły ich kontrataki. Pod samym Cobadinem 19 bułgarskich batalionów nacierało 19 września bez skutku na pozycje rosyjskie i rumuńskie. W nocy na 20 września Toszew nakazał odwrót o 8-12 km, na przygotowane wcześniej okopy. Bułgarski 35. Pułk Piechoty został pod Cobadinem niemal zniszczony, lecz pełnych strat obu stron otwarte źródła nie podają. Mackensen poprosił o niemiecką dywizję i ciężką amunicję, dlatego kolejne uderzenie odłożono do października.",
+   "opisZrodla": "1) [C. Kirițescu, Istoria războiului pentru întregirea României 1916-1919, t. 1, București, ISBN 973-29-0048-2, s. 357-365](https://archive.org/details/kiritescu-constantin-istoria-razboiului-pentru-intregirea-romaniei-vol.-1-scan); 2) [F. I. Wasiljew, Stratiegiczeskij oczerk wojny 1914-1918 gg. Rumynskij front, Moskwa 1922, s. 84-85](https://archive.org/details/strategicheskijocherkvojny19141918ggr85); 3) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson, Londyn 1919, s. 286-287](https://archive.org/details/mywarmemories19101lude)",
+   "opisUwagi": "Kirițescu przedstawia bitwę jako wyraźną klęskę Mackensena, a Ludendorff tylko jako porzuconą próbę zdobycia linii. Walki wstępne trwały od 16 września."
+  },
+  {
+   "id": "iw137-1-8",
+   "typ": "znacznik",
+   "nr": "137.1.8",
+   "nazwa": "Bitwa pod Sybinem",
+   "data": "26-29 września 1916 r.",
+   "lat": 45.8,
+   "lng": 24.15,
+   "symbol": "okrazenie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy",
+    "Austro-Węgry"
+   ],
+   "opis": "Od 26 do 29 września 1916 r. niemiecka 9. Armia pobiła rumuński Korpus Olt pod Sybinem w Siedmiogrodzie. Rumuni stali od początku września na południe od opuszczonego miasta, odcięci górami od sąsiednich zgrupowań. Atak poprowadził gen. Erich von Falkenhayn, do 29 sierpnia szef niemieckiego Sztabu Generalnego, mający cztery dywizje piechoty i dwie kawalerii, w części austro-węgierskie. Broniły się 13. i 23. Dywizja gen. Ioana Popovicia, razem 25 batalionów. Od 22 września Korpus Alpejski gen. Konrada Kraffta von Dellmensingena obchodził rumuńskie skrzydło górami i 26 września stanął nad przełęczą Czerwonej Wieży. Tego samego dnia XXXIX Korpus Rezerwowy gen. Hermanna von Staabsa uderzył od czoła, ale przez dwie doby posuwał się wolno. W nocy na 29 września Popovici wycofał wojska wąską doliną Oltu, pod ogniem z obu zboczy, i po południu czoło kolumny dotarło do Câineni. Odsiecz rumuńskiej 2. Armii przyszła za późno, więc Niemcy zamknęli przełęcz dopiero za cofającymi się. Falkenhayn twierdził, że rozbił około 36 batalionów, lecz przyznał, że jeńców wzięto niewielu, a własnych strat nie podał. Zwycięstwo odebrało Rumunii inicjatywę w Siedmiogrodzie i pozwoliło 9. Armii zwrócić się przeciw Braszowowi.",
+   "opisZrodla": "1) [E. von Falkenhayn, Der Feldzug der 9. Armee gegen die Rumänen und Russen 1916/17, E. S. Mittler & Sohn, Berlin 1921, s. 38-61](https://archive.org/details/derfeldzugderar00falkgoog); 2) [C. Kirițescu, Istoria războiului pentru întregirea României 1916-1919, t. 1, București, ISBN 973-29-0048-2, s. 260-275](https://archive.org/details/kiritescu-constantin-istoria-razboiului-pentru-intregirea-romaniei-vol.-1-scan); 3) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson, Londyn 1919, s. 283-285](https://archive.org/details/mywarmemories19101lude); 4) [F. I. Wasiljew, Stratiegiczeskij oczerk wojny 1914-1918 gg. Rumynskij front, Moskwa 1922, s. 86-87](https://archive.org/details/strategicheskijocherkvojny19141918ggr85)",
+   "opisUwagi": "Falkenhayn pisze, że Rumuni stracili prawie całą artylerię, a Kirițescu, że niemal całą uratowali. Ludendorff przeciąga walki do 30 września."
+  },
+  {
+   "id": "iw137-1-9",
+   "typ": "ruch",
+   "nr": "137.1.9",
+   "nazwa": "Rumuni → przez Dunaj pod Flămândą i odwrót",
+   "data": "1-5 października 1916 r.",
+   "pkt": [
+    [
+     44.095,
+     26.227
+    ],
+    [
+     44.04,
+     26.27
+    ],
+    [
+     44,
+     26.29
+    ],
+    [
+     43.943,
+     26.205
+    ],
+    [
+     44.04,
+     26.27
+    ]
+   ],
+   "kolor": "#ff9e80",
+   "rodzajRuchu": "natarcie",
+   "grubosc": 5,
+   "panstwa": [
+    "Rumunia"
+   ],
+   "opis": "Od 1 do 5 października 1916 r. (od 18 do 22 września według kalendarza juliańskiego) rumuńska 3. Armia przeprawiła się pod Flămândą na bułgarski brzeg Dunaju i wróciła. Miała wyjść na tyły wojsk feldmarsz. Augusta von Mackensena w czasie, gdy Armia Dobrudży zaatakuje je od czoła. Operację przygotował gen. Alexandru Averescu, który zebrał pięć dywizji piechoty i jedną kawalerii, a na brzegu około 250 łodzi. O godzinie 3 w nocy 1 października pierwsze pułki 10. Dywizji popłynęły ku wsi Riachowo i zajęły ją po krótkiej walce. Do wieczora na drugim brzegu były dwie dywizje, a o godzinie 19 ukończono most pontonowy. W kolejnym dniu Rumuni opanowali Babowo i Kasyklar (dziś Sliwo Pole). Wieczorna burza zerwała jednak most, a potem uszkadzały go lotnicze bomby, dryfujące barki i miny, za którymi stała austro-węgierska Flotylla Dunajska. Niemcy i Bułgarzy ściągnęli bataliony z Turtucai, Silistry i Ruse, choć byli znacznie słabsi. Kwatera Główna przerwała operację 3 października z powodu klęski pod Sybinem, a do 5 października wojska wróciły na rumuński brzeg, nękane tylko przez słabsze oddziały przeciwnika. Dwie dywizje wysłano w Karpaty, natomiast odciążenie Dobrudży się nie udało.",
+   "opisZrodla": "1) [A. Averescu, Operațiile de la Flămânda, București, s. 5-6, 85-86, 104-109, 130-132](https://archive.org/details/averescu-alexandru-operatiile-de-la-flamanda); 2) [C. Kirițescu, Istoria războiului pentru întregirea României 1916-1919, t. 1, București, ISBN 973-29-0048-2, s. 366-373](https://archive.org/details/kiritescu-constantin-istoria-razboiului-pentru-intregirea-romaniei-vol.-1-scan); 3) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson, Londyn 1919, s. 287](https://archive.org/details/mywarmemories19101lude)",
+   "opisUwagi": "Ludendorff przypisuje odwrót Rumunów siłom zebranym przez Mackensena, a Averescu i Kirițescu decyzji własnego dowództwa. Położenie przeprawy na mapie jest przybliżone."
+  },
+  {
+   "id": "iw137-1-10",
+   "typ": "znacznik",
+   "nr": "137.1.10",
+   "nazwa": "Bitwa pod Braszowem",
+   "data": "7-9 października 1916 r.",
+   "lat": 45.6486,
+   "lng": 25.6061,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy",
+    "Austro-Węgry"
+   ],
+   "opis": "Od 7 do 9 października 1916 r. niemiecka 9. Armia odebrała rumuńskiej 2. Armii Braszów, zajęty przez nią pod koniec sierpnia. Po porażkach nad Oltem i w Lesie Duchów Rumuni cofali się ku przełęczom, ale Kwatera Główna kazała bronić miasta. Nacierał gen. Erich von Falkenhayn siłami XXXIX i I Korpusu Rezerwowego, do których należała też austro-węgierska 51. Dywizja Honwedów. Rumuńską 2. Armią dowodził gen. Grigore Crăiniceanu, a wsparły ją dywizje 21. i 22., przewiezione znad Dunaju. Po południu 7 października niemiecka 187. Dywizja wdarła się do północnych dzielnic i przez całą noc walczyła na ulicach. Następnego dnia najcięższe boje toczyły się na równinie pod Sânpetru, gdzie rumuńskie kontrataki krwawo przerzedziły niemiecką piechotę. Pod dworcem Bartolomeu niemal cała rumuńska kompania, 168 ludzi, zginęła zaskoczona z tyłu ogniem karabinów maszynowych. W nocy na 9 października Rumuni opuścili miasto i odeszli na górską granicę. Niemcy wzięli według Falkenhayna 1175 jeńców i 25 dział, mniej, niż liczył, bo spóźniła się dywizja mająca przeciąć odwrót. Bitwa zakończyła rumuńską ofensywę w Siedmiogrodzie, a walki przesunęły się na przełęcze Karpat.",
+   "opisZrodla": "1) [E. von Falkenhayn, Der Feldzug der 9. Armee gegen die Rumänen und Russen 1916/17, E. S. Mittler & Sohn, Berlin 1921, s. 83-97](https://archive.org/details/derfeldzugderar00falkgoog); 2) [C. Kirițescu, Istoria războiului pentru întregirea României 1916-1919, t. 1, București, ISBN 973-29-0048-2, s. 289-299](https://archive.org/details/kiritescu-constantin-istoria-razboiului-pentru-intregirea-romaniei-vol.-1-scan); 3) [F. I. Wasiljew, Stratiegiczeskij oczerk wojny 1914-1918 gg. Rumynskij front, Moskwa 1922, s. 87](https://archive.org/details/strategicheskijocherkvojny19141918ggr85)",
+   "opisUwagi": "Wasiljew datuje zajęcie Braszowa na 10 października, Falkenhayn i Kirițescu na noc z 8 na 9 października. Liczbę jeńców znamy z danych niemieckich przytoczonych przez Kirițescu."
+  },
+  {
+   "id": "iw137-1-11",
+   "typ": "znacznik",
+   "nr": "137.1.11",
+   "nazwa": "Walki o przełęcze karpackie",
+   "data": "10 października - 11 listopada 1916 r.",
+   "lat": 45.5,
+   "lng": 25.5667,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy",
+    "Austro-Węgry"
+   ],
+   "opis": "Od 10 października do 11 listopada 1916 r. wojska niemieckie i austro-węgierskie próbowały przejść przez przełęcze Karpat do Rumunii, ale żadnej w tym czasie nie otworzyły na stałe. Rozkaz wydano tuż po bitwie pod Braszowem, licząc, że uda się przekroczyć góry równocześnie z cofającym się przeciwnikiem. Atakowała niemiecka 9. Armia gen. Ericha von Falkenhayna, a na granicy Mołdawii austro-węgierska 1. Armia gen. Arthura Arza von Straussenburga. Gór broniły rumuńska 1. Armia, 2. Armia i Armia Północna gen. Constantina Prezana, zmęczone odwrotem i niemal pozbawione rezerw. Austro-węgierska 8. Brygada Górska obeszła masyw Piatra Craiului i 14 października umożliwiła zajęcie Rucăru, lecz natarcie stanęło na wzgórzu Mateiaș przed Câmpulungiem. W dolinie Oituzu 15. Dywizja gen. Eremii Grigorescu do 27 października odrzuciła austro-węgierską 71. Dywizję z powrotem na granicę. Predeal padł pod koniec października po walkach o dworzec i pojedyncze domy, jednak Rumuni zatrzymali Niemców przed Azugą. Falkenhayn przyznał, że próba zawiodła, i wskazał na załamanie pogody 17 października, brak wyposażenia górskiego, niewydolne koleje węgierskie i rozproszenie sił. Pełnych strat źródła nie podają, a rumuńskiej 21. Dywizji zostało po obronie Predealu około trzech tysięcy żołnierzy. Państwa centralne utrzymały jednak północne wejścia do przełęczy, a na miejsce następnego uderzenia wybrały dolinę Jiu.",
+   "opisZrodla": "1) [C. Kirițescu, Istoria războiului pentru întregirea României 1916-1919, t. 1, București, ISBN 973-29-0048-2, s. 395-429, 442](https://archive.org/details/kiritescu-constantin-istoria-razboiului-pentru-intregirea-romaniei-vol.-1-scan); 2) [E. von Falkenhayn, Der Feldzug der 9. Armee gegen die Rumänen und Russen 1916/17, E. S. Mittler & Sohn, Berlin 1921, s. 16-37](https://archive.org/details/derfeldzugderar00falkgoog); 3) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson, Londyn 1919, s. 296-297](https://archive.org/details/mywarmemories19101lude)",
+   "opisUwagi": "Liczby żołnierzy podaje tylko strona rumuńska. Falkenhayn tłumaczy porażkę głównie pogodą i zaopatrzeniem, Kirițescu przede wszystkim obroną rumuńską."
+  },
+  {
+   "id": "iw137-1-12",
+   "typ": "znacznik",
+   "nr": "137.1.12",
+   "nazwa": "Druga bitwa pod Cobadinem i upadek Konstancy",
+   "data": "19-25 października 1916 r.",
+   "lat": 44.0833,
+   "lng": 28.2167,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy",
+    "Bułgaria",
+    "Imperium Osmańskie"
+   ],
+   "opis": "Od 19 do 25 października 1916 r. wojska feldmarsz. Augusta von Mackensena przełamały front pod Cobadinem w Dobrudży i zajęły rumuński port Konstanca (Constanța). Miesiąc wcześniej ta sama linia między Dunajem a Morzem Czarnym zatrzymała ich pierwszy atak. Mackensen dysponował dywizjami bułgarskimi i tureckimi, a na główny kierunek dostał świeżą niemiecką 217. Dywizję Piechoty. Rosyjski gen. Andriej Zajonczkowski dowodził obroną, w której cztery dywizje rumuńskie stały na skrzydłach, a rosyjskie i serbska w środku. Rumuńska 19. Dywizja przez dwa dni utrzymywała Topraisar pod ogniem ciężkiej artylerii. Dnia 21 października załamały się jednak pozycje rosyjskie i nadmorskie, Bułgarzy zdobyli Cobadin, a obrońcy zaczęli się cofać. Nazajutrz niemieckie, bułgarskie i tureckie siły ścigały ich ku linii kolejowej, a oddziały niemiecko-bułgarskie weszły do opuszczonej Konstancy z jej zapasami ropy. W nocy na 25 października Rumuni opuścili Cernavodę, a wielki most kolejowy na Dunaju, mimo prób zniszczenia, pozostał prawie nietknięty. Rosyjski badacz Siergiej Nelipowicz wyliczył, że stan wojsk rumuńskich zmalał o 937 oficerów i 47 109 żołnierzy, Niemcy zaś zgłosili początkowo tylko 3300 jeńców. Rumunia straciła główny port, a Mackensen mógł przerzucić większość sił nad Dunaj, na południe od Bukaresztu.",
+   "opisZrodla": "1) [C. Kirițescu, Istoria războiului pentru întregirea României 1916-1919, t. 1, București, ISBN 973-29-0048-2, s. 378-386](https://archive.org/details/kiritescu-constantin-istoria-razboiului-pentru-intregirea-romaniei-vol.-1-scan); 2) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson, Londyn 1919, s. 295-296](https://archive.org/details/mywarmemories19101lude); 3) [S. G. Nelipowicz, Rumynskaja kampanija: potieri storon (sientiabr 1916 - janwar 1917 g.), „Pietierburgskij istoriczeskij żurnał”, nr 3, 2025, s. 61](https://hist.spbiiran.ru/wp-content/uploads/2025/09/pizh-№3-47-2025-—-s.-g.-nelipovich-rumynskaya-kampaniya-poteri-storon-sentyabr-1916-—-yanvar-1917-g.pdf)",
+   "opisUwagi": "Ludendorff podaje, że Konstanca była w niemieckich rękach „do 23 października”, Kirițescu datuje wejście na 22 października w południe. Liczba Nelipowicza to różnica stanów, obejmuje więc też zaginionych i rozproszonych."
+  },
+  {
+   "id": "iw137-1-13",
+   "typ": "znacznik",
+   "nr": "137.1.13",
+   "nazwa": "Bitwy nad Jiu",
+   "data": "27 października - 17 listopada 1916 r.",
+   "lat": 45.05,
+   "lng": 23.2833,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy",
+    "Rumunia"
+   ],
+   "opis": "Od 27 października do 17 listopada 1916 r. w dolinie górnego Jiu stoczono dwie bitwy, z których pierwszą wygrali Rumuni, a drugą Niemcy. Dolina była najwęższym miejscem Karpat Południowych, a jej obrońców osłabiono, wysyłając część oddziałów na inne odcinki. Od 23 października nacierała tu grupa bawarskiego gen. Kneussla z 11. Dywizją Bawarską, 301. Dywizją i kawalerią. Dowódca rumuńskiej 1. Armii gen. Ion Dragalina przygotował kontruderzenie, lecz 25 października został ciężko ranny i 9 listopada zmarł. Rankiem 27 października we mgle Rumuni uderzyli na rozciągnięte kolumny, a mostu w Târgu Jiu bronili milicjanci, policjanci, skauci i mieszkańcy. Do 30 października Niemcy cofnęli się w góry, porzucając działa i pojazdy na zalanych deszczem ścieżkach. Dnia 11 listopada zaatakowali ponownie, już czterema dywizjami piechoty i dwiema kawalerii pod dowództwem gen. Kühnego, i 15 listopada zajęli Târgu Jiu. W śnieżnej bitwie na południe od miasta 16 i 17 listopada rozbili słabsze siły rumuńskie, których posiłki wysiadały z pociągów wprost do walki. Rumuni zgłosili po pierwszej bitwie 1600 jeńców i 25 zdobytych dział, a w drugiej ich 17. Dywizja straciła znaczną część batalionów. Otwarcie doliny pozwoliło niemieckiej 9. Armii wyjść na równiny Oltenii i Wołoszczyzny.",
+   "opisZrodla": "1) [C. Kirițescu, Istoria războiului pentru întregirea României 1916-1919, t. 1, București, ISBN 973-29-0048-2, s. 429-441, 458-466](https://archive.org/details/kiritescu-constantin-istoria-razboiului-pentru-intregirea-romaniei-vol.-1-scan); 2) [E. von Falkenhayn, Der Feldzug der 9. Armee gegen die Rumänen und Russen 1916/17, E. S. Mittler & Sohn, Berlin 1921, s. 24-51](https://archive.org/details/derfeldzugderar00falkgoog); 3) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson, Londyn 1919, s. 297-298](https://archive.org/details/mywarmemories19101lude)",
+   "opisUwagi": "Lista zaczyna wpis od rumuńskiego kontruderzenia, natarcie niemieckie ruszyło 23 października. Liczby jeńców i dział pochodzą ze źródła rumuńskiego, a łącznych strat obu stron źródła nie podają."
+  },
+  {
+   "id": "iw137-1-14",
+   "typ": "ruch",
+   "nr": "137.1.14",
+   "nazwa": "9. Armia gen. von Falkenhayna → przez Karpaty na Bukareszt",
+   "data": "11 listopada - 6 grudnia 1916 r.",
+   "pkt": [
+    [
+     45.417,
+     23.367
+    ],
+    [
+     45.05,
+     23.283
+    ],
+    [
+     44.317,
+     23.8
+    ],
+    [
+     44.117,
+     24.5
+    ],
+    [
+     44.117,
+     24.983
+    ],
+    [
+     44.444,
+     25.718
+    ],
+    [
+     44.432,
+     26.106
+    ]
+   ],
+   "kolor": "#ffd600",
+   "rodzajRuchu": "przelamanie",
+   "grubosc": 6,
+   "panstwa": [
+    "Niemcy",
+    "Austro-Węgry"
+   ],
+   "opis": "Od 11 listopada do 6 grudnia 1916 r. niemiecka 9. Armia przeszła z Siedmiogrodu doliną Jiu przez Karpaty i dotarła do Bukaresztu. Miała wyjść na tyły rumuńskich oddziałów w górach i połączyć się na równinie z wojskami idącymi znad Dunaju. Armią dowodził gen. Erich von Falkenhayn, a na czele szły cztery dywizje piechoty gen. Kühnego i dwie dywizje kawalerii gen. Schmettowa. W ciągu dziesięciu dni grupa pokonała około 200 km złych dróg i 21 listopada zajęła Krajową (Craiova). Dnia 24 listopada kawaleria przekroczyła Alutę (Olt) pod Stoenești koło Caracalu, po moście, którego obrońcy nie zdążyli zniszczyć. Pod Slatiną piechota przez dwa dni bezskutecznie próbowała przeprawy, bo mosty wysadzono, a wschodni brzeg górował nad rzeką. Wschodnie skrzydło gen. Kraffta von Dellmensingena przebiło się tymczasem doliną Aluty i 29 listopada zajęło Pitești. Rumuni cofali się na wschód, niszcząc mosty, a odcięta grupa spod Orszowy poddała się nad dolną Alutą w liczbie około dziesięciu tysięcy ludzi. Po przejściu Ardżeszu oddziały 9. Armii weszły 6 grudnia jako pierwsze do stolicy Rumunii, a tego samego dnia także do Ploeszti. Marsz oddał państwom centralnym Oltenię i większość Wołoszczyzny z jej zbożem oraz zniszczonymi polami naftowymi.",
+   "opisZrodla": "1) [E. von Falkenhayn, Der Feldzug der 9. Armee gegen die Rumänen und Russen 1916/17, E. S. Mittler & Sohn, Berlin 1921, s. 35-92](https://archive.org/details/derfeldzugderar00falkgoog); 2) [C. Kirițescu, Istoria războiului pentru întregirea României 1916-1919, t. 1, București, ISBN 973-29-0048-2, s. 457-479, 560](https://archive.org/details/kiritescu-constantin-istoria-razboiului-pentru-intregirea-romaniei-vol.-1-scan); 3) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson, Londyn 1919, s. 297-300](https://archive.org/details/mywarmemories19101lude)",
+   "opisUwagi": "Trasa pokazuje grupę Kühnego i Schmettowa, inne części armii wyszły z gór dalej na wschód. Falkenhayn i Kirițescu datują przejście Aluty pod Stoenești na 24 listopada, Ludendorff pisze o zajęciu mostu już 23 listopada."
+  },
+  {
+   "id": "iw137-1-16",
+   "typ": "ruch",
+   "nr": "137.1.16",
+   "nazwa": "Wojska Mackensena → przez Dunaj pod Zimnicą na Bukareszt",
+   "data": "23 listopada - 6 grudnia 1916 r.",
+   "pkt": [
+    [
+     43.619,
+     25.35
+    ],
+    [
+     43.656,
+     25.365
+    ],
+    [
+     44.124,
+     25.68
+    ],
+    [
+     44.327,
+     25.908
+    ],
+    [
+     44.432,
+     26.106
+    ]
+   ],
+   "kolor": "#ffd600",
+   "rodzajRuchu": "wielkie-natarcie",
+   "grubosc": 7,
+   "panstwa": [
+    "Niemcy",
+    "Bułgaria",
+    "Imperium Osmańskie",
+    "Austro-Węgry"
+   ],
+   "opis": "Od 23 listopada do 6 grudnia 1916 r. wojska feldmarsz. Augusta von Mackensena przeszły Dunaj między Swisztowem a Zimnicą i ruszyły ku Bukaresztowi. Uderzenie z południa miało trafić w tyły Rumunów, związanych walką w Karpatach i nad Alutą. Armią Dunajską dowodził gen. Robert Kosch, a tworzyły ją niemiecka 217. Dywizja, dwie dywizje bułgarskie, turecka 26. Dywizja i kawaleria. O świcie 23 listopada pierwsze kompanie przepłynęły rzekę łodziami w gęstej mgle, a do wieczora przeprawiły się trzy dywizje. Austro-węgierscy saperzy zbudowali potem most, po którym od 25 listopada szły główne siły. Do 27 listopada zajęto Aleksandrię, Prunaru i Giurgiu, które po ostrzale splądrowały wojska bułgarskie. Północnego brzegu strzegła rozciągnięta rumuńska 18. Dywizja, złożona głównie z milicjantów ze starymi karabinami. Dnia 28 listopada 2. Pułk Roșiori szarżował konno pod Prunaru na karabiny maszynowe i stracił ponad 250 ludzi, ale nie odzyskał wsi. Dnia 1 grudnia czołówki stanęły nad Ardżeszem pod Mihăilești, gdzie zatrzymał je rumuński zwrot zaczepny, a do stolicy weszły dopiero 6 grudnia, tuż po oddziałach 9. Armii. Przeprawa odebrała Rumunii ostatnią naturalną osłonę Bukaresztu od południa i zmusiła ją do walki na trzech frontach.",
+   "opisZrodla": "1) [C. Kirițescu, Istoria războiului pentru întregirea României 1916-1919, t. 1, București, ISBN 973-29-0048-2, s. 480-487, 500, 560](https://archive.org/details/kiritescu-constantin-istoria-razboiului-pentru-intregirea-romaniei-vol.-1-scan); 2) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson, Londyn 1919, s. 298-300](https://archive.org/details/mywarmemories19101lude); 3) [S. G. Nelipowicz, Rumynskaja kampanija: potieri storon (sientiabr 1916 - janwar 1917 g.), „Pietierburgskij istoriczeskij żurnał”, nr 3, 2025, s. 56](https://hist.spbiiran.ru/wp-content/uploads/2025/09/pizh-№3-47-2025-—-s.-g.-nelipovich-rumynskaya-kampaniya-poteri-storon-sentyabr-1916-—-yanvar-1917-g.pdf)",
+   "opisUwagi": "Rosyjska i część rumuńskich publikacji podaje daty także według kalendarza juliańskiego, w którym przeprawa przypadła 10 listopada. Nelipowicz ocenia siły Mackensena na 178 726 ludzi, lecz zapisuje dzień przeprawy z błędem przeliczenia."
+  },
+  {
+   "id": "iw137-1-17",
+   "typ": "ruch",
+   "nr": "137.1.17",
+   "nazwa": "Rząd, dwór i urzędy rumuńskie → Jassy",
+   "data": "25 listopada - 31 grudnia 1916 r.",
+   "pkt": [
+    [
+     44.432,
+     26.106
+    ],
+    [
+     45.15,
+     26.833
+    ],
+    [
+     46.232,
+     27.669
+    ],
+    [
+     46.967,
+     27.517
+    ],
+    [
+     47.167,
+     27.6
+    ]
+   ],
+   "kolor": "#ff9e80",
+   "rodzajRuchu": "ewakuacja",
+   "grubosc": 4,
+   "panstwa": [
+    "Rumunia"
+   ],
+   "opis": "Od 25 listopada do końca grudnia 1916 r. rumuński dwór, rząd i urzędy przeniosły się z Bukaresztu do Jass w Mołdawii. Decyzję przyspieszyły przejście Mackensena przez Dunaj i załamanie obrony nad Alutą, po których stolicy groziło odcięcie. Rano 25 listopada ministerstwa dowiedziały się o wyjeździe, a wybrani urzędnicy mieli ruszyć specjalnymi pociągami tego samego lub następnego dnia. Wieczorem odjechała królowa Maria z dziećmi, zostawiając w kaplicy pałacu Cotroceni świeży grób najmłodszego syna Mircei. Jej pociąg dotarł 26 listopada do stacji Grajduri pod Jassami, gdzie z braku mieszkań rodzina żyła w wagonach blisko dwa tygodnie. Król Ferdynand I wyjechał 2 grudnia, a rząd premiera Iona Brătianu dzień później, gdy rozstrzygała się bitwa nad Ardżeszem. Drogi i dworce zapełnili uchodźcy, choć spis z pierwszych dni okupacji wykazał, że miasto opuściło nie więcej niż 10 procent ludności cywilnej. W ministerstwach zostali sekretarze generalni, a poseł amerykański Charles Vopicka przejął opiekę nad interesami kilku państw. Jassy nie były gotowe na taki napływ, więc brakowało mieszkań i opału, a wkrótce wybuchł tyfus. Miasto pozostało tymczasową stolicą przez niemal dwa lata i tam zebrał się parlament.",
+   "opisZrodla": "1) [C. Kirițescu, Istoria războiului pentru întregirea României 1916-1919, t. 1, București, ISBN 973-29-0048-2, s. 515-516, 553-557](https://archive.org/details/kiritescu-constantin-istoria-razboiului-pentru-intregirea-romaniei-vol.-1-scan); 2) [Marie, Queen of Roumania, Ordeal: The Story of My Life, Charles Scribner's Sons, Nowy Jork 1935, s. 83-91, 104](https://archive.org/details/ordealstoryofmyl00mari); 3) [C. J. Vopicka, Secrets of the Balkans, Rand McNally, Chicago 1921, s. 100](https://archive.org/details/secretsofbalkans00vopiuoft); 4) [C. Stoleru, The ‘war capital’ of Romania, Europe Centenary, 19 grudnia 2018](https://europecentenary.eu/?p=809)",
+   "opisUwagi": "Datę wyjazdu króla podaje Vopicka, sam rząd według Kirițescu czekał w Bukareszcie do 3 grudnia. Trasa jest uproszczona i pokazuje kierunek kolejowy, a daty dotyczą pociągu królowej."
+  },
+  {
+   "id": "iw137-1-15",
+   "typ": "znacznik",
+   "nr": "137.1.15",
+   "nazwa": "Zniszczenie rumuńskich pól naftowych",
+   "data": "listopad - grudzień 1916 r.",
+   "lat": 44.95,
+   "lng": 26.0167,
+   "symbol": "przemysl",
+   "kolor": "#d4e157",
+   "panstwa": [
+    "Wielka Brytania",
+    "Rumunia"
+   ],
+   "opis": "Od 26 listopada do 6 grudnia 1916 r. zniszczono rumuńskie szyby, rafinerie i składy ropy w dolinie Prahovy i sąsiednich okręgach, aby nie przejęli ich Niemcy. Rumunia była ważnym producentem ropy, a zagłębie wokół Ploeszti i Câmpiny leżało na drodze cofającej się armii. Plan przygotował rząd brytyjski, który wysłał do Bukaresztu inżyniera i ppłk. Johna Norton-Griffithsa. Przyjechał on 18 listopada, a rumuńska Kwatera Główna i powołana 23 listopada komisja zgodziły się na działanie pod naciskiem sojuszników. Prace zaczęto 26 listopada w Târgoviște, a w następnych dniach objęły one Moreni. Dnia 5 i 6 grudnia, tuż przed wejściem Niemców, zapalono zbiorniki i rafinerie w Câmpinie oraz Ploeszti, a dym na trzy dni zasłonił niebo nad doliną. Według rumuńskiego zestawienia unieruchomiono 1677 szybów, w tym 1017 czynnych, około 20 rafinerii i 827 tysięcy ton ropy oraz jej przetworów. Rząd w Londynie obiecał 3 grudnia pokryć straty, a wspólna komisja oszacowała je później na niemal dziesięć milionów funtów szterlingów. Niemcy uruchomili rafinerię w Câmpinie już w lutym 1917 r. i w całym tym roku wykorzystali około 461 tysięcy ton rumuńskiej ropy. Zniszczenie opóźniło więc eksploatację o kilka miesięcy, a spory o odszkodowania między firmami i rządami ciągnęły się jeszcze w latach dwudziestych.",
+   "opisZrodla": "1) [C. Kirițescu, Istoria războiului pentru întregirea României 1916-1919, t. 1, București, ISBN 973-29-0048-2, s. 520](https://archive.org/details/kiritescu-constantin-istoria-razboiului-pentru-intregirea-romaniei-vol.-1-scan); 2) [Papers Relating to the Foreign Relations of the United States 1928, t. 2, Departament Stanu USA, dok. 931](https://history.state.gov/historicaldocuments/frus1928v02/d931); 3) [I. Simbeteanu, John Norton-Griffiths, the Englishman who destroyed the Romanian oil refineries and reserves, Europe Centenary, 21 września 2018](https://europecentenary.eu/?p=431)",
+   "opisUwagi": "Liczba rafinerii waha się od około 20 (Kirițescu) do około 70 (Simbeteanu). Rząd brytyjski podkreślał później, że zniszczenia wykonały wojska rumuńskie na rumuński rozkaz, Kirițescu przypisuje kierownictwo Norton-Griffithsowi."
+  },
+  {
+   "id": "iw137-1-18",
+   "typ": "znacznik",
+   "nr": "137.1.18",
+   "nazwa": "Bitwa nad Ardżeszem",
+   "data": "30 listopada - 3 grudnia 1916 r.",
+   "lat": 44.3267,
+   "lng": 25.9083,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Rumunia",
+    "Niemcy",
+    "Bułgaria",
+    "Imperium Osmańskie"
+   ],
+   "opis": "Od 30 listopada do 3 grudnia 1916 r. armia rumuńska stoczyła nad Ardżeszem i Neajlovem przegraną bitwę w obronie Bukaresztu, największą w kampanii tego roku. Między niemiecką 9. Armią a Armią Dunajską powstała luka, którą rumuńskie dowództwo chciało wykorzystać, bijąc przeciwników po kolei. Plan z udziałem francuskiego gen. Henriego Berthelota wykonywał gen. Constantin Prezan, który zgromadził grupę uderzeniową z trzech dywizji. Celem była Armia Dunajska gen. Roberta Koscha, a rumuńska 1. Armia miała tymczasem wiązać wojska Falkenhayna. Dnia 1 grudnia Rumuni odcięli za Neajlovem niemiecką 217. Dywizję, lecz pełne okrążenie powstrzymała turecka 26. Dywizja. Tego samego dnia Niemcy zatrzymali samochód z dwoma oficerami sztabowymi, którzy wieźli rozkaz ujawniający rumuński zamiar. Dnia 3 grudnia bawarska 11. Dywizja uderzyła na tyły atakujących, a w połączonej Dywizji 2/5 wybuchła panika. Stojące obok rosyjskie oddziały odmówiły szerszego udziału, a resztki grupy uszły przez most w Mihăilești. Niemcy zgłosili blisko 20 tysięcy jeńców i 100 dział, liczby podważane w Rumunii, a rumuńskiej Dywizji 9/19 zostało cztery z szesnastu tysięcy ludzi. Klęska odsłoniła Bukareszt, ale ocalałe wojska zdołały odejść na wschód.",
+   "opisZrodla": "1) [C. Kirițescu, Istoria războiului pentru întregirea României 1916-1919, t. 1, București, ISBN 973-29-0048-2, s. 487-512](https://archive.org/details/kiritescu-constantin-istoria-razboiului-pentru-intregirea-romaniei-vol.-1-scan); 2) [E. von Falkenhayn, Der Feldzug der 9. Armee gegen die Rumänen und Russen 1916/17, E. S. Mittler & Sohn, Berlin 1921, s. 77-87](https://archive.org/details/derfeldzugderar00falkgoog); 3) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson, Londyn 1919, s. 299-300](https://archive.org/details/mywarmemories19101lude)",
+   "opisUwagi": "Niemieckie dane o jeńcach Kirițescu uważa za wyraźnie zawyżone. Autorzy rumuńscy winią za porażkę bezczynność Rosjan, Falkenhayn podkreśla przechwycony rozkaz i uderzenie swojej armii."
+  },
+  {
+   "id": "iw137-1-21",
+   "typ": "ruch",
+   "nr": "137.1.21",
+   "nazwa": "Rumuni i Rosjanie → odwrót nad Seret",
+   "data": "grudzień 1916 r. - styczeń 1917 r.",
+   "pkt": [
+    [
+     44.432,
+     26.106
+    ],
+    [
+     44.95,
+     26.017
+    ],
+    [
+     45.15,
+     26.833
+    ],
+    [
+     45.383,
+     27.05
+    ],
+    [
+     45.7,
+     27.183
+    ],
+    [
+     45.536,
+     27.552
+    ]
+   ],
+   "kolor": "#ff9e80",
+   "rodzajRuchu": "odwrot-walczacy",
+   "grubosc": 4,
+   "panstwa": [
+    "Rumunia",
+    "Rosja"
+   ],
+   "opis": "Od 4 grudnia 1916 do 9 stycznia 1917 r. wojska rumuńskie i rosyjskie cofnęły się spod Bukaresztu na linię Seretu i Putny w Mołdawii. Po klęsce nad Ardżeszem należało ocalić resztę armii i zyskać czas na nadejście rosyjskich korpusów. W górach i na pogórzu cofała się rumuńska 2. Armia gen. Alexandru Averescu, a równiny i Dobrudżę stopniowo przejmowali Rosjanie pod dowództwem gen. Władimira Sacharowa. Od 8 do 11 grudnia Rumuni bronili się nad Cricovem, a kilka dni później utracono Buzău. Najdłużej trzymano linię Râmnicu Sărat, gdzie bitwa trwała od 22 do 27 grudnia i gdzie Niemcy wzięli, według własnych danych, ponad dziesięć tysięcy jeńców. W pierwszych dniach stycznia padły Braiła i ostatnie pozycje w Dobrudży, a 8 stycznia niemiecka 9. Armia weszła do Fokszan. Marsz odbywał się w deszczu, śniegu i mrozie, po drogach zatłoczonych uchodźcami, przy brakach żywności. Ścigający też byli wyczerpani, a odmrożenia w ciągu jednego tygodnia kosztowały ich, według Falkenhayna, ponad jedną czwartą tego, co cztery miesiące walk. Według danych Siergieja Nelipowicza Rumunia do 20 stycznia straciła w całej kampanii ponad 540 tysięcy żołnierzy, w większości zaginionych i jeńców. Front ustalił się na pół roku, a przy Rumunii pozostała tylko część Mołdawii.",
+   "opisZrodla": "1) [C. Kirițescu, Istoria războiului pentru întregirea României 1916-1919, t. 1, București, ISBN 973-29-0048-2, s. 513-543](https://archive.org/details/kiritescu-constantin-istoria-razboiului-pentru-intregirea-romaniei-vol.-1-scan); 2) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson, Londyn 1919, s. 300-303](https://archive.org/details/mywarmemories19101lude); 3) [E. von Falkenhayn, Der Feldzug der 9. Armee gegen die Rumänen und Russen 1916/17, E. S. Mittler & Sohn, Berlin 1921, s. 93-125](https://archive.org/details/derfeldzugderar00falkgoog); 4) [S. G. Nelipowicz, Rumynskaja kampanija: potieri storon (sientiabr 1916 - janwar 1917 g.), „Pietierburgskij istoriczeskij żurnał”, nr 3, 2025, s. 57-65](https://hist.spbiiran.ru/wp-content/uploads/2025/09/pizh-№3-47-2025-—-s.-g.-nelipovich-rumynskaya-kampaniya-poteri-storon-sentyabr-1916-—-yanvar-1917-g.pdf)",
+   "opisUwagi": "Straty rumuńskie są sporne: półoficjalne dane u Kirițescu mówią o około 50 tysiącach zabitych i 111 725 jeńcach, Nelipowicz o 18 462 zabitych i 344 227 zaginionych oraz jeńcach. Wejście do Buzău datowane jest na 13 albo 15 grudnia."
+  },
+  {
+   "id": "iw137-1-19",
+   "typ": "znacznik",
+   "nr": "137.1.19",
+   "nazwa": "Państwa centralne zajmują Bukareszt",
+   "data": "6 grudnia 1916 r.",
+   "lat": 44.4323,
+   "lng": 26.1063,
+   "symbol": "zajecie-bez-walk",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Dnia 6 grudnia 1916 r. wojska niemieckie zajęły bez walki Bukareszt, stolicę Rumunii. Miasto otaczał pierścień fortów z XIX wieku, więc Niemcy szykowali ciężką artylerię i obawiali się długiego oblężenia. Rumuni rozbroili jednak twierdzę jeszcze przed wojną, a działa przekazali armii polowej. Gdy gen. Erich von Falkenhayn przełamał obronę nad Ardżeszem, wojska rumuńskie i rosyjskie odeszły na wschód, a w mieście pozostała policja. W nocy na 6 grudnia patrole 6. Dywizji Kawalerii i 115. Dywizji Piechoty zastały północno-zachodnie forty puste. Burmistrz Emil Petrescu przekazał pismo, że miasto nie stawi oporu, i prosił o ochronę mieszkańców. Około południa pierwsi żołnierze 9. Armii szli ulicą Griviței, a część z nich wsiadła do tramwajów. Niedługo potem samochodem przyjechał feldmarsz. August von Mackensen, a następnego dnia ogłosił zdobycie stolicy przez swoje wojska i wprowadził prawo wojenne. Na głównej ulicy Niemców witali zwolnieni z internowania rodacy, co prasa niemiecka przedstawiała jako radość całej ludności, a czemu zaprzeczali rumuńscy świadkowie. W Pszczynie, siedzibie niemieckiej Kwatery Głównej, bito z tej okazji w dzwony, a miasto pozostało pod okupacją do listopada 1918 r.",
+   "opisZrodla": "1) [C. Kirițescu, Istoria războiului pentru întregirea României 1916-1919, t. 1, București, ISBN 973-29-0048-2, s. 556-561](https://archive.org/details/kiritescu-constantin-istoria-razboiului-pentru-intregirea-romaniei-vol.-1-scan); 2) [E. von Falkenhayn, Der Feldzug der 9. Armee gegen die Rumänen und Russen 1916/17, E. S. Mittler & Sohn, Berlin 1921, s. 88-92](https://archive.org/details/derfeldzugderar00falkgoog); 3) [P. von Hindenburg, Out of My Life, Cassell, Londyn 1920, s. 204-205](https://archive.org/details/outofmylife00hinduoft); 4) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson, Londyn 1919, s. 300](https://archive.org/details/mywarmemories19101lude)",
+   "opisUwagi": "Falkenhayn i Mackensen spierali się, czyje wojska zdobyły miasto, a źródła wskazują na pierwszeństwo 9. Armii. Tekst wspomnień Hindenburga łączy ostatni akt kampanii z 8 grudnia, pozostałe źródła zgodnie podają 6 grudnia."
+  },
+  {
+   "id": "iw137-1-20",
+   "typ": "znacznik",
+   "nr": "137.1.20",
+   "nazwa": "Rumuńskie złoto i skarby w Moskwie",
+   "data": "grudzień 1916 r. - sierpień 1917 r.",
+   "lat": 55.752,
+   "lng": 37.6178,
+   "symbol": "moneta",
+   "kolor": "#d4e157",
+   "panstwa": [
+    "Rumunia",
+    "Rosja"
+   ],
+   "opis": "Od grudnia 1916 do sierpnia 1917 r. rząd rumuński wywiózł do Moskwy rezerwę złota Banku Narodowego, a potem także dzieła sztuki, archiwa i depozyty. Wcześniej skarbiec ewakuowano z zagrożonego Bukaresztu do Jass, które również mogły paść. Rozważano także Londyn, lecz z obawy przed niemieckimi okrętami podwodnymi wybrano sojuszniczą Rosję, która zagwarantowała bezpieczeństwo i zwrot. Zgodę wydały w połowie grudnia rząd i rada banku, a protokół podpisano 27 grudnia (14 grudnia według kalendarza juliańskiego). Pierwszy pociąg zabrał 1740 skrzyń, w tym dwie z klejnotami królowej Marii, a ich wartość określono na 321,6 miliona lei w złocie. Drugi, z 24 wagonami, wyjechał latem 1917 r. i dotarł do Moskwy w sierpniu. Dnia 26 stycznia 1918 r., po wkroczeniu wojsk rumuńskich do Besarabii, władze radzieckie zerwały stosunki i uznały złoto za nietykalne dla rumuńskiej „oligarchii”. ZSRR oddał archiwa w 1935 r., a obrazy, monety i starożytny skarb z Pietroasele w 1956 r., lecz nie zwrócił złota banku. Parlament Europejski ocenia jego ilość na 91,5 tony, a badaczka Viorica Moisuc na około 93,4 tony. Rumunia nadal żąda zwrotu, natomiast Rosja odpowiada, że rumuńskie długi i szkody wojenne są wyższe od wartości depozytu.",
+   "opisZrodla": "1) [V. Moisuc, Romania-Treasure-Moscow, Augusta, Timișoara 2001, s. 9, 17-25, 33-34](https://biblioteca-digitala.ro/reviste/carte/moisuc/Moisuc_Romania-Treasure-Moscow_2001.pdf); 2) [T. A. Pokiwajłowa, Sud’ba „rumynskogo zołota” w Rossii 1916-2020, Aletejja i Instytut Słowianoznawstwa RAN, Petersburg 2021, s. 8-14, 30-37](https://inslav.ru/sites/default/files/editions/2021pokivaylova.pdf); 3) [Parlament Europejski, Resolution on the return of Romanian national treasure illegally appropriated by Russia, 14 marca 2024](https://oeil.europarl.europa.eu/oeil/en/document-summary?id=1780616); 4) [G. Bowt, Istorija „rumynskogo zołota”: tut pomnim, a tut niet, „Rossijskaja gazieta”, 17 marca 2024](https://rg.ru/2024/03/17/georgij-bovt-o-tom-pochemu-v-es-snova-vspomnili-o-rumynskom-zolote.html)",
+   "opisUwagi": "Moisuc podaje wyjazd pierwszego pociągu na 15 grudnia i przyjazd na 20 grudnia, Pokiwajłowa na 14 i 21 grudnia, zawsze według kalendarza juliańskiego. Przyjazd drugiego transportu datują odpowiednio na 18 i 16 sierpnia 1917 r."
+  },
+  {
+   "id": "iw137-1-22",
+   "typ": "znacznik",
+   "nr": "137.1.22",
+   "nazwa": "Katastrofa kolejowa w Ciurea",
+   "data": "13 stycznia 1917 r.",
+   "lat": 47.05,
+   "lng": 27.5667,
+   "symbol": "katastrofa",
+   "kolor": "#ffab40",
+   "panstwa": [
+    "Rumunia"
+   ],
+   "opis": "W nocy na 13 stycznia 1917 r. (31 grudnia 1916 r. według kalendarza juliańskiego) przepełniony pociąg z Gałacza do Jass wykoleił się na stacji Ciurea, tuż przed celem podróży. Po utracie większości kraju koleje Mołdawii wiozły wojsko, rannych i uchodźców, a tabor i tory były zużyte. Skład nie zdołał wyhamować na długim spadku przed stacją, a hamulcowi nie mogli przecisnąć się do ręcznych hamulców. Według historyka Dorina Stănescu w wagonach o około tysiącu miejsc jechało co najmniej pięć tysięcy osób, część na dachach. Byli wśród nich cywile, żołnierze rumuńscy i rosyjscy oraz były minister Emil Costinescu. Wagony wypadły z szyn i uderzyły w tabor stojący na stacji, a pożar i eksplozje objęły cysterny z ropą. Rannych przewieziono do szpitali w Jassach, gdzie po południu odwiedzała ich królowa Maria z dziećmi, wspominając w dzienniku o setkach zabitych. Dokładnej liczby ofiar nigdy nie ustalono, a szacunki mówią o 600 do 1000 zmarłych. Rodziny skarżyły koleje i armię, lecz sprawy utknęły i nikt nie poniósł odpowiedzialności. Była to najcięższa katastrofa w dziejach rumuńskich kolei, o której w czasie wojny mało mówiono.",
+   "opisZrodla": "1) [S. Lambru, The railway accident in Ciurea (wypowiedzi historyka D. Stănescu), Radio Romania International, 18 stycznia 2021](https://rri.ro/en/features-and-reports/the-history-show/the-railway-accident-in-ciurea-id131136.html); 2) [V. Barză, Cele mai grave dezastre feroviare din istorie, HotNews, 24 kwietnia 2021](https://hotnews.ro/?p=197501); 3) [Marie, Queen of Roumania, Ordeal: The Story of My Life, Charles Scribner's Sons, Nowy Jork 1935, s. 114](https://archive.org/details/ordealstoryofmyl00mari)",
+   "opisUwagi": "HotNews pisze o wybuchu wagonów z amunicją i twierdzi, że śledztwa nie było, Stănescu mówi o cysternach i o dochodzeniu, które winą obarczyło pasażerów. Szacunki ofiar pochodzą z przekazów, nie z dokumentów urzędowych."
+  },
+  {
+   "id": "iw137-2-1",
+   "typ": "znacznik",
+   "nr": "137.2.1",
+   "nazwa": "Misja gen. Berthelota i odbudowa armii",
+   "data": "styczeń - czerwiec 1917 r.",
+   "lat": 47.1667,
+   "lng": 27.6,
+   "symbol": "tarcza",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Rumunia",
+    "Francja"
+   ],
+   "opis": "Od stycznia do czerwca 1917 r. francuska misja wojskowa gen. Henriego Berthelota pomogła odbudować w Mołdawii armię rumuńską, rozbitą w kampanii poprzedniego roku. Rumunia straciła wcześniej blisko 250 tysięcy żołnierzy, a front na Serecie trzymali głównie Rosjanie. Berthelot przybył do kraju w październiku 1916 r., był doradcą króla Ferdynanda I i generalnym inspektorem armii. W lutym 1917 r. podlegało mu około 430 oficerów oraz 1200 podoficerów i szeregowych, których przydzielono do rumuńskich oddziałów piechoty, artylerii, lotnictwa i marynarki. Francuzi uczyli obsługi nowoczesnej broni i walki pozycyjnej, a sprzęt płynął z Francji do rosyjskich portów arktycznych i dalej jechał koleją. Szkolenie opóźniał tyfus, który przy głodzie i braku opału zabijał tysiące żołnierzy i cywilów. W Jassach, liczących przed wojną około 90 tysięcy mieszkańców, było wtedy ponad 300 tysięcy uchodźców. Chorym pomagały szpitale królowej Marii, pociągi kąpielowe i czterdziestoosobowa misja amerykańskiego Czerwonego Krzyża. W maju Berthelot ocenił, że w ciągu miesiąca dziesięć dywizji będzie gotowych do natarcia. Latem na front wróciły dwie armie rumuńskie, które w lipcu i sierpniu stoczyły bitwy o Mołdawię.",
+   "opisZrodla": "1) [K. Bene, Berthelot tábornok romániai tevékenységének mérlege és emlékezete, „Közép-Európai Közlemények” 48, 2020, s. 170-172](https://ojs.bibl.u-szeged.hu/index.php/vikekkek/article/download/33435/33063/37850); 2) [G. Hetzer, On the Romanian Campaign of the Central Powers 1916/17, Freie Universität Berlin, 2015](https://www.geschkult.fu-berlin.de/en/e/mwme/Essays-Files/Hetzer_Rumanien.pdf); 3) [Henri Mathias Berthelot 1861-1931, Chemins de mémoire, francuskie Ministerstwo Obrony](https://www.cheminsdememoire.gouv.fr/en/node/2616); 4) [C. J. Vopicka, Secrets of the Balkans, Rand McNally, Chicago 1921, s. 132-135](https://archive.org/details/secretsofbalkans00vopiuoft)",
+   "opisUwagi": "Liczebność misji podawana jest różnie: od blisko 1200 instruktorów (Hetzer) przez około 1630 osób w lutym 1917 r. (Bene) do prawie dwóch tysięcy oficerów i podoficerów (Ministerstwo Obrony Francji)."
+  },
+  {
+   "id": "iw137-2-2",
+   "typ": "znacznik",
+   "nr": "137.2.2",
+   "nazwa": "Bitwa pod Mărăști",
+   "data": "22 lipca - 1 sierpnia 1917 r.",
+   "lat": 46.0132,
+   "lng": 26.8451,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Rumunia",
+    "Rosja"
+   ],
+   "opis": "Od 22 lipca do 1 sierpnia 1917 r. rumuńska 2. Armia przełamała pod Mărăști górskie pozycje wojsk niemieckich i austro-węgierskich na południowym skraju Karpat Mołdawskich. Natarcie miało wesprzeć rosyjską ofensywę w Galicji i związać siły, które Niemcy chcieli skierować przeciw Mołdawii. Atakował gen. Alexandru Averescu z 56 batalionami i ponad 300 działami, a obok niego rosyjski VIII Korpus z 4. Armii. Bronił się odcinek gen. Friedricha von Geroka, gdzie niemiecka 218. Dywizja Piechoty zajmowała 28 km frontu i nie miała drugiej pozycji. Po dwóch dobach ostrzału piechota ruszyła 24 lipca i wdarła się w linie obrońców między dolinami Șușity i Putny. Następnego dnia rumuńskie dowództwo nakazało wstrzymać ofensywę z powodu klęski Rosjan w Galicji. Averescu zaprotestował i uzyskał zgodę na dojście do dogodnych pozycji, więc jego dywizje zajęły jeszcze kotlinę Soveja. Front przesunął się o około 20 km, a Rumuni przejęli około 500 km² terenu. Zdobyto 43 działa i ponad trzy tysiące jeńców, a rumuńska 2. Armia straciła blisko siedem tysięcy ludzi. Uderzenie zmusiło feldmarsz. Augusta von Mackensena do zmiany planu ofensywy, którą zamierzał rozpocząć nad dolnym Seretem.",
+   "opisZrodla": "1) [Österreich-Ungarns letzter Krieg 1914-1918, t. 6, red. E. Glaise-Horstenau, Wiedeń 1936, s. 341, 348-364](https://archive.org/details/sterreichungar06austuoft); 2) [D. Preda, N. Ciobanu, Bătălia de la Mărășești, Editura Militară, București 2017, s. 17-18](https://archive.org/details/preda-dumitru-ciobanu-nicolae-batalia-de-la-marasesti-scan_202509); 3) [F. I. Wasiljew, Stratiegiczeskij oczerk wojny 1914-1918 gg. Rumynskij front, Moskwa 1922, s. 122](https://archive.org/details/strategicheskijocherkvojny19141918ggr85); 4) [D. Tasić, Warfare 1914-1918 (South East Europe), [w:] 1914-1918-online. International Encyclopedia of the First World War, 2014](https://encyclopedia.1914-1918-online.net/article/warfare-1914-1918-south-east-europe/)",
+   "opisUwagi": "Wasiljew i większość źródeł rumuńskich liczą bitwę od przełamania 24 lipca (11 lipca według kalendarza juliańskiego), austriacka historia oficjalna od rozpoczęcia ostrzału 22 lipca. W tej ostatniej starcie nosi nazwę włamania w kotlinę Soveja."
+  },
+  {
+   "id": "iw137-2-3",
+   "typ": "znacznik",
+   "nr": "137.2.3",
+   "nazwa": "Bitwa pod Mărășești",
+   "data": "6 sierpnia - 3 września 1917 r.",
+   "lat": 45.8833,
+   "lng": 27.2333,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Rumunia",
+    "Rosja",
+    "Niemcy",
+    "Austro-Węgry"
+   ],
+   "opis": "Od 6 sierpnia do 3 września 1917 r. wojska rumuńskie i rosyjskie zatrzymały pod Mărășești niemiecką ofensywę w dolinie Seretu. Niemiecki feldmarszałek August von Mackensen chciał przebić się na północ i zamknąć obrońców Mołdawii w kleszczach. Nacierała niemiecka 9. Armia gen. Johannesa von Ebena, wzmocniona Korpusem Alpejskim i oddziałami austro-węgierskimi. Pierwszy cios przyjęła rosyjska 4. Armia gen. Aleksandra Ragozy, a obok niej weszła do walki rumuńska 1. Armia gen. Constantina Christescu. Po stratach 11 sierpnia dowódcą 1. Armii został gen. Eremia Grigorescu, który odmówił oddania miasta i wydał hasło „Tędy się nie przechodzi”. Hasło to wiązano z nim już od walk nad Oituzem w 1916 r., kiedy dowodził 15. Dywizją. Dnia 19 sierpnia Niemcy zdobyli dworzec w Mărășești, lecz rumuńskie odwody odrzuciły ich z większości zajętego terenu. Ostatnie natarcie pod Muncelu, zaczęte 28 sierpnia, dało niewielki zysk, a 3 września obie strony przeszły do obrony. Armia rumuńska straciła 27 410 ludzi, rosyjska około 25 650, a straty niemieckie rumuńscy historycy szacują na 60-65 tysięcy. Klęska planu Mackensena uratowała niezajętą część Rumunii, a wojska niemieckie i austro-węgierskie potrzebne były już na innych frontach.",
+   "opisZrodla": "1) [Österreich-Ungarns letzter Krieg 1914-1918, t. 6, red. E. Glaise-Horstenau, Wiedeń 1936, s. 366-374, 383-394](https://archive.org/details/sterreichungar06austuoft); 2) [D. Preda, N. Ciobanu, Bătălia de la Mărășești, Editura Militară, București 2017, s. 17-27, 103, 109, 183-191](https://archive.org/details/preda-dumitru-ciobanu-nicolae-batalia-de-la-marasesti-scan_202509); 3) [F. I. Wasiljew, Stratiegiczeskij oczerk wojny 1914-1918 gg. Rumynskij front, Moskwa 1922, s. 125-127](https://archive.org/details/strategicheskijocherkvojny19141918ggr85); 4) [E. Ludendorff, My War Memories 1914-1918, t. 2, Hutchinson, Londyn 1919, s. 447-448](https://archive.org/details/in.ernet.dli.2015.45378)",
+   "opisUwagi": "Straty niemieckie znane są tylko z szacunków rumuńskich, austriacka historia oficjalna ich nie podaje. Część źródeł kończy bitwę 8 września, a nazwa niemiecka to bitwa pod Fokszanami."
+  },
+  {
+   "id": "iw137-2-4",
+   "typ": "znacznik",
+   "nr": "137.2.4",
+   "nazwa": "Bitwa pod Oituzem",
+   "data": "8-22 sierpnia 1917 r.",
+   "lat": 46.2,
+   "lng": 26.6167,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Rumunia",
+    "Austro-Węgry",
+    "Niemcy",
+    "Rosja"
+   ],
+   "opis": "Od 8 do 22 sierpnia 1917 r. wojska austro-węgierskie i niemieckie próbowały przebić się doliną rzeki Oituz z Karpat w dolinę Trotușu. Miały wyjść na tyły Rumunów i spotkać się z niemiecką 9. Armią, idącą znad dolnego Seretu. Natarcie w grupie gen. Friedricha von Geroka prowadził austro-węgierski VIII Korpus gen. Siegmunda Benigniego z dwiema dywizjami austro-węgierskimi i niemiecką 117. Dywizją Piechoty. Bronił się korpus z rumuńskiej 2. Armii gen. Alexandru Averescu, głównie 6. i 7. Dywizja Piechoty, przy słabnącym wsparciu Rosjan. W pierwszych dniach atakujący zepchnęli obrońców na wschód i wzięli ponad tysiąc jeńców, a 11 sierpnia zdobyli szczyt Cireșoaia. Dnia 12 sierpnia rumuński i rosyjski przeciwatak odrzucił z części masywu brygadę honwedów. Dnia 19 sierpnia niemiecka 117. Dywizja zajęła wzgórze Coșna, którego Rumuni nie zdołali odbić w atakach 20 i 21 sierpnia. Ofensywa zgasła po zysku od dwóch do sześciu kilometrów, bez przerwania frontu. Pełnych strat stron źródła nie podają, a tylko 16 sierpnia Austriacy naliczyli 1600 jeńców. Obrona ocaliła zagłębie naftowe i węglowe koło Ocny, a Niemcy wycofali potem 117. Dywizję na inny front.",
+   "opisZrodla": "1) [Österreich-Ungarns letzter Krieg 1914-1918, t. 6, red. E. Glaise-Horstenau, Wiedeń 1936, s. 374-377, 384-393](https://archive.org/details/sterreichungar06austuoft); 2) [C. Stoleru, The Battle of Oituz – the last battle for Moldova, Europe Centenary, 2019](https://europecentenary.eu/?p=1153); 3) [F. I. Wasiljew, Stratiegiczeskij oczerk wojny 1914-1918 gg. Rumynskij front, Moskwa 1922, s. 126-127](https://archive.org/details/strategicheskijocherkvojny19141918ggr85); 4) [D. Tasić, Warfare 1914-1918 (South East Europe), [w:] 1914-1918-online. International Encyclopedia of the First World War, 2014](https://encyclopedia.1914-1918-online.net/article/warfare-1914-1918-south-east-europe/)",
+   "opisUwagi": "Źródła rumuńskie mówią o zwycięstwie taktycznym, austriacka historia oficjalna podkreśla zdobycie Coșny. Walki o Cireșoaię odżyły jeszcze we wrześniu, a Tasić kończy bitwę 21 sierpnia."
+  },
+  {
+   "id": "iw137-2-5",
+   "typ": "znacznik",
+   "nr": "137.2.5",
+   "nazwa": "Rozejm w Fokszanach",
+   "data": "9 grudnia 1917 r.",
+   "lat": 45.7,
+   "lng": 27.1833,
+   "symbol": "rozmowy",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Rumunia",
+    "Rosja",
+    "Państwa centralne"
+   ],
+   "opis": "Dnia 9 grudnia 1917 r. (26 listopada według kalendarza juliańskiego) delegaci Rumunii i rosyjskiego dowództwa podpisali w Fokszanach (Focșani) rozejm z państwami centralnymi. Po przejęciu władzy przez bolszewików armia rosyjska na froncie rumuńskim rozpadała się, a część jej oddziałów zawierała lokalne rozejmy. Gen. Dmitrij Szczerbaczow nie uznawał rozkazów nowych władz i sam zwrócił się do Mackensena o zawieszenie broni. Rząd rumuński nie chciał zostać sam na froncie i dołączył do rozmów, lecz powierzył je wojskowym, aby nie miały charakteru politycznego. Rokowania zaczęły się 7 grudnia, a prowadzili je między innymi gen. Curt von Morgen, rosyjski gen. Anatolij Kelczewski i rumuński gen. Alexandru Lupescu. Rumuni chcieli zablokować przerzut wojsk na zachód, więc zapisano, że odejść mogą tylko jednostki wcześniej otrzymujące takie rozkazy. Sprawę żeglugi po Dunaju przekazano osobnej komisji, a do pasa neutralnego żadna strona nie miała wchodzić. Posłowie Ententy przyjęli rozejm niechętnie, a gen. Henri Berthelot ostro się sprzeciwiał. W następnych tygodniach rosyjscy żołnierze porzucali front, dochodziło też do rabunków i starć z Rumunami. Rozejm przerwał walki, ale odsłonił Rumunię na żądania pokojowe, które doprowadziły w maju do traktatu w Bukareszcie.",
+   "opisZrodla": "1) [C. Stoleru, Romania’s strategy in the Focșani negotiations, Europe Centenary, 17 lutego 2020](https://europecentenary.eu/?p=1722); 2) [C. J. Vopicka, Secrets of the Balkans, Rand McNally, Chicago 1921, s. 139-140, 163-167](https://archive.org/details/secretsofbalkans00vopiuoft); 3) [K. Bene, Berthelot tábornok romániai tevékenységének mérlege és emlékezete, „Közép-Európai Közlemények” 48, 2020, s. 172](https://ojs.bibl.u-szeged.hu/index.php/vikekkek/article/download/33435/33063/37850); 4) [E. Ludendorff, My War Memories 1914-1918, t. 2, Hutchinson, Londyn 1919, s. 512](https://archive.org/details/in.ernet.dli.2015.45378)",
+   "opisUwagi": "Stoleru pisze, że delegaci rozpoczęli rozmowy 7 grudnia. Vopicka przypisuje podpis gen. Prezanowi, który dowodził armią, ale nie był delegatem."
+  },
+  {
+   "id": "iw137-2-6",
+   "typ": "ruch",
+   "nr": "137.2.6",
+   "nazwa": "Wojska rumuńskie → Besarabia",
+   "data": "21 stycznia - 7 lutego 1918 r.",
+   "pkt": [
+    [
+     47.167,
+     27.6
+    ],
+    [
+     47.133,
+     27.783
+    ],
+    [
+     47.21,
+     27.8
+    ],
+    [
+     47.009,
+     28.859
+    ],
+    [
+     46.832,
+     29.477
+    ]
+   ],
+   "kolor": "#ff9e80",
+   "rodzajRuchu": "wkroczenie",
+   "grubosc": 4,
+   "panstwa": [
+    "Rumunia"
+   ],
+   "opis": "Od 21 stycznia do 7 lutego 1918 r. wojska rumuńskie przekroczyły Prut i zajęły środkową oraz północną Besarabię, należącą dotąd do Rosji. Rząd w Jassach uzasadniał to ochroną składów i kolei zaopatrujących front przed rozpadającymi się oddziałami rosyjskimi. O pomoc prosiła część władz Sfatul Țării, mołdawskiej rady w Kiszyniowie, a krok popierali posłowie Ententy. Rozkaz z 20 stycznia wyznaczył cztery dywizje, a 11. Dywizją Piechoty dowodził gen. Ernest Broșteanu. Pierwsza ruszyła 21 stycznia pod Țuțorą 1. Dywizja Kawalerii gen. Mihaila Schiny, a dwa dni później Prut przeszła 11. Dywizja koło Ungheni i Leovy. Dnia 26 stycznia (13 stycznia według kalendarza juliańskiego) wieczorem Rumuni weszli bez walki do Kiszyniowa, skąd bolszewicy wycofali się ku Benderom. O Bendery walczono od 29 stycznia, miasto przechodziło z rąk do rąk i ostatecznie padło 7 lutego, a dwa dni wcześniej kawaleria zajęła Bielce. Tego samego dnia co Kiszyniów rząd radziecki zerwał stosunki z Rumunią. Rumuńskie zestawienie z kwietnia podaje 25 zabitych, 312 rannych i 151 zaginionych, lecz inne dokumenty mówią o 141 zabitych pod samymi Benderami. Rosyjskie i lokalne środowiska opisywały wejście jako okupację, strona rumuńska jako przywrócenie porządku, a w kwietniu rada ogłosiła zjednoczenie.",
+   "opisZrodla": "1) [D. Prisăcaru, Intervenția Armatei Române în Basarabia, „Akademos” 1/2026, Supliment 1, s. 147-151](https://akademos.asm.md/index.php/akademos/en/article/download/348/442/668); 2) [V. Repin, Political Struggle in Bessarabia and at the Romanian Front, „Czech-Polish Historical and Pedagogical Journal” 10/1, 2018, s. 90-95](https://journals.muni.cz/cphpjournal/article/download/15108/12107); 3) [The Case for Bessarabia. A Collection of Documents on the Rumanian Occupation, Londyn 1919, s. 9-10, 40](https://archive.org/details/caseforbessarabi00russ); 4) [T. A. Pokiwajłowa, Sud’ba „rumynskogo zołota” w Rossii 1916-2020, Aletejja i Instytut Słowianoznawstwa RAN, Petersburg 2021, s. 30-37](https://inslav.ru/sites/default/files/editions/2021pokivaylova.pdf)",
+   "opisUwagi": "Lista kończy ruch 26 stycznia, lecz walki o Bendery trwały do 7 lutego. Strat przeciwników Rumunii źródła nie podają, a ruch części oddziałów przez Prut Repin datuje już na początek stycznia."
+  },
+  {
+   "id": "iw137-2-7",
+   "typ": "znacznik",
+   "nr": "137.2.7",
+   "nazwa": "Zjednoczenie Besarabii z Rumunią",
+   "data": "9 kwietnia 1918 r.",
+   "lat": 47.009,
+   "lng": 28.8594,
+   "symbol": "urna",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Rada Kraju Besarabii",
+    "Rumunia"
+   ],
+   "opis": "9 kwietnia 1918 r. (27 marca starego stylu) Rada Kraju w Kiszyniowie, zwana Sfatul Țării, uchwaliła połączenie Besarabii z Rumunią. Prowincja należała do Rosji od 1812 r., a rada zebrała się 4 grudnia 1917 r. jako przedstawicielstwo Republiki Mołdawskiej. Delegatów wybierano według zawodów, między innymi spośród nauczycieli, rzemieślników, duchownych i żołnierzy. W styczniu, wobec zagrożenia ze strony bolszewików, rada poprosiła o pomoc armię rumuńską, która zajęła Kiszyniów. Na posiedzenie przyjechał premier Rumunii Alexandru Marghiloman, występujący w imieniu króla Ferdynanda I. Za połączeniem opowiedziało się 86 członków rady, przeciw było 3, wstrzymało się 36, a 13 nie przyszło. Wynik ogłosił przewodniczący Ion Inculeț, który podpisał akt razem z sekretarzem Ionem Buzduganem. Według historyka Ioana Scurtu od głosu wstrzymali się przedstawiciele mniejszości, którzy mieli mandat do żądania autonomii, a nie połączenia. Besarabia wysłała do parlamentu w Bukareszcie 90 posłów i 35 senatorów, a reforma rolna objęła ponad 300 tys. rodzin. Granica pozostała sporna do 1940 r., gdy Związek Radziecki zajął prowincję po postawieniu Rumunii ultimatum.",
+   "opisZrodla": "1) [100 years since the union of Bessarabia with Romania, Radio Romania International, 2018](https://rri.ro/en/features-and-reports/the-history-show/100-years-since-the-union-of-bessarabia-with-romania-id130332.html); 2) [H. Plugaru, 27 martie – Ziua Unirii Basarabiei cu România, Agerpres, 2026](https://agerpres.ro/documentare/2026/03/27/27-martie---ziua-unirii-basarabiei-cu-romania--1541606); 3) [Artykuł o zjednoczeniu Besarabii z Rumunią, Radio Moldova, 2026](https://radiomoldova.md/p/72923)",
+   "opisUwagi": "Wszystkie trzy źródła są rumuńskie lub mołdawskie."
+  },
+  {
+   "id": "iw137-2-8",
+   "typ": "znacznik",
+   "nr": "137.2.8",
+   "nazwa": "Pokój Rumunii z państwami centralnymi w Bukareszcie",
+   "data": "7 maja 1918 r.",
+   "lat": 44.4323,
+   "lng": 26.1063,
+   "symbol": "traktat",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Niemcy",
+    "Austro-Węgry",
+    "Bułgaria",
+    "Imperium Osmańskie",
+    "Rumunia"
+   ],
+   "opis": "Dnia 7 maja 1918 r. rząd Rumunii podpisał w okupowanym Bukareszcie pokój z Niemcami, Austro-Węgrami, Bułgarią i Turcją. Po pokoju brzeskim z Rosją rumuńska armia została na wschodzie sama, a Mackensen zagroził wznowieniem walk i 5 marca wymusił w Buftei układ wstępny. Król Ferdynand I powołał w marcu na premiera konserwatystę Alexandru Marghilomana, przychylnego państwom centralnym. Traktat odebrał Rumunii Dobrudżę, której południe wracało do Bułgarii, a północ przechodziła pod wspólną władzę zwycięzców. Granicę w Karpatach przesunięto na korzyść Austro-Węgier, które uzyskały przełęcze i według Rauchensteinera około 5600 km². Armię ograniczono do ośmiu słabych dywizji w Mołdawii o łącznym stanie 20 tysięcy piechurów, a dwie dywizje mogły pozostać w Besarabii. Wojska okupacyjne w sile do sześciu dywizji zachowały prawo rekwizycji zboża i nafty, a pola naftowe oddano w dzierżawę na 90 lat. Traktat zapowiadał też obywatelstwo dla bezpaństwowych Żydów, którzy byli dotąd uznawani za cudzoziemców. Król Ferdynand nie podpisał dokumentu, przez co traktat nie wszedł formalnie w życie. Państwa centralne zyskały surowce i wojska do przerzutu, a Bułgaria czuła się oszukana, bo nie dostała całej Dobrudży.",
+   "opisZrodla": "1) [Papers Relating to the Foreign Relations of the United States 1918, Supplement 1, t. 1, Departament Stanu USA, dok. 768 (tekst traktatu)](https://history.state.gov/historicaldocuments/frus1918Supp01v01/d768); 2) [Traité de Bucarest, 7 mai 1918, Digithèque MJP, Université de Perpignan](https://mjp.univ-perp.fr/traites/1918bucarest.htm); 3) [M. Rauchensteiner, The First World War and the End of the Habsburg Monarchy, 1914-1918, Böhlau, Wiedeń 2014, s. 883-885](https://archive.org/details/oapen-20.500.12657-33393); 4) [H. Heppner, R. Gräf, Romania, [w:] 1914-1918-online. International Encyclopedia of the First World War, 2018](https://encyclopedia.1914-1918-online.net/article/romania-1-1/); 5) [The Treaty of Bucharest (wypowiedzi historyka S. Cristescu), Radio Romania International, 6 marca 2017](https://www.rri.ro/en/features-and-reports/the-history-show/the-treaty-of-bucharest-id129888.html)",
+   "opisUwagi": "Rauchensteiner datuje układ w Buftei na 5 maja, inne źródła na 5 marca. Według Cristescu parlament ratyfikował traktat latem, lecz król go nie ogłosił, Heppner i Gräf piszą o braku ratyfikacji."
+  },
+  {
+   "id": "iw137-2-10",
+   "typ": "ruch",
+   "nr": "137.2.10",
+   "nazwa": "Rumuni → Bukowina i Siedmiogród",
+   "data": "6 listopada 1918 r. - 22 stycznia 1919 r.",
+   "pkt": [
+    [
+     47.633,
+     26.25
+    ],
+    [
+     48.29,
+     25.932
+    ],
+    [
+     46.35,
+     25.8
+    ],
+    [
+     46.543,
+     24.558
+    ],
+    [
+     46.767,
+     23.6
+    ],
+    [
+     46.95,
+     22.817
+    ]
+   ],
+   "kolor": "#ff9e80",
+   "rodzajRuchu": "wkroczenie",
+   "grubosc": 4,
+   "panstwa": [
+    "Rumunia"
+   ],
+   "opis": "Od 6 listopada 1918 do 22 stycznia 1919 r. wojska rumuńskie zajęły Bukowinę i większą część Siedmiogrodu, które opuszczały rozpadające się Austro-Węgry. Rumunia chciała objąć te ziemie przed konferencją pokojową, a poprosiły ją o to rady narodowe tamtejszych Rumunów. Do Bukowiny weszła 8. Dywizja gen. Iacoba Zadika, w Siedmiogrodzie działał gen. Traian Moșoiu, a rozkaz marszu przez Karpaty wydał 18 listopada gen. Constantin Prezan. Dnia 6 listopada zajęto Suczawę, a 11 listopada w południe Zadik wkroczył bez strzału do Czerniowiec, skąd odeszły oddziały ukraińskie. W Siedmiogrodzie Rumuni weszli 26 listopada do Miercurea-Ciuc, 2 grudnia do Târgu Mureș, a 7 grudnia do Braszowa. Konwencja z Belgradu wyznaczała granicę na rzece Marusza (Mureș), lecz Berthelot 12 grudnia pozwolił ją przekroczyć. Dnia 24 grudnia wojska rumuńskie uroczyście wkroczyły do Klużu, z radością Rumunów i niechęcią Węgrów. Rząd węgierski miał w regionie około trzech tysięcy żołnierzy i cofał ich niemal bez walki, poza potyczką z pociągiem pancernym i starciami z górnikami w dolinie Jiu. Marsz stanął na linii od Syhotu przez Ciucea do Zam, według węgierskich badaczy 22 stycznia. Sprawa granicy nie została rozstrzygnięta i wiosną 1919 r. doszło do wojny rumuńsko-węgierskiej.",
+   "opisZrodla": "1) [C. Ungureanu, The Union of Bukovina with Romania in 1918, „Transylvanian Review” 27/4, 2018, s. 17-30](https://dspace.bcucluj.ro/bitstream/123456789/194469/1/TR%204%202018%20Ungureanu.pdf); 2) [L. Leuștean, La France et la reprise du statut de pays allié par la Roumanie à la fin de la Grande Guerre, „Transylvanian Review” 27, Supplement 2, 2018, s. 42-47](https://dspace.bcucluj.ro/jspui/bitstream/123456789/194898/1/Leustean.pdf); 3) [A.-M. Stan, Considérations sur les interlocuteurs du général Berthelot en Transylvanie, „Transylvanian Review” 27, Supplement 2, 2018, s. 135-137](https://dspace.bcucluj.ro/bitstream/123456789/194925/1/Stan.pdf); 4) [Z. Szász, Revolutions and National Movements after the Collapse of the Monarchy (1918-1919), [w:] red. B. Köpeczi, History of Transylvania, Social Science Monographs, 2002](https://mek.oszk.hu/03400/03407/html/439.html); 5) [B. L. Balogh, Erdély 1918 őszén, repozytorium Węgierskiej Akademii Nauk, s. 21-23, 38](https://real.mtak.hu/231117/1/02-19-39_LBaloghBeni_Erdely_1918.pdf); 6) [H. Heppner, R. Gräf, Romania, [w:] 1914-1918-online. International Encyclopedia of the First World War, 2018](https://encyclopedia.1914-1918-online.net/article/romania-1-1/)",
+   "opisUwagi": "Pierwsze patrole weszły do Klużu już 23 grudnia, a linię Syhot - Zam datuje się na początek albo koniec stycznia. Trasa łączy dwa osobne kierunki marszu i jest umowna."
+  },
+  {
+   "id": "iw137-2-9",
+   "typ": "znacznik",
+   "nr": "137.2.9",
+   "nazwa": "Rumunia wraca do wojny",
+   "data": "10 listopada 1918 r.",
+   "lat": 47.1667,
+   "lng": 27.6,
+   "symbol": "alarm",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Rumunia"
+   ],
+   "opis": "Dnia 10 listopada 1918 r. rząd rumuński ponownie wypowiedział wojnę Niemcom, niespełna dobę przed rozejmem na zachodzie. Bułgaria i Turcja zawarły już rozejmy, a Austro-Węgry rozpadały się, więc wojska okupacyjne zostały na Wołoszczyźnie odcięte. Król Ferdynand I zdymisjonował 6 listopada rząd Marghilomana i powierzył gabinet gen. Constantinowi Coandzie, a ministrem wojny został gen. Eremia Grigorescu. Dnia 8 listopada gen. Henri Berthelot, dowódca alianckiej Armii Dunaju, wezwał króla do natychmiastowej mobilizacji. Wieczorem następnego dnia rząd i posłowie Ententy w Jassach uzgodnili ultimatum, które dawało Niemcom 24 godziny na opuszczenie kraju. Mobilizacja objęła między innymi siedem dywizji piechoty i dwie kawalerii, lecz jej znaczenie było głównie moralne. Dnia 10 listopada francuskie oddziały przekroczyły Dunaj i zajęły Giurgiu, a Niemcy wysadzali mosty nad Ardżeszem. Rozejm z 11 listopada przerwał starcia, zanim doszło do większej bitwy, a feldmarsz. August von Mackensen rozpoczął odwrót przez Siedmiogród. Do rozejmu Dunaj osiągnęło tylko sześć batalionów Berthelota. Ponowne wejście do wojny pozwoliło Rumunii odrzucić traktat z maja i wystąpić na konferencji pokojowej jako państwo sprzymierzone.",
+   "opisZrodla": "1) [C. Stoleru, The re-entry of Romania in the First World War, Europe Centenary, 2020](https://europecentenary.eu/the-re-entry-of-romania-in-the-first-world-war/); 2) [D. S. Niculae, Cooperarea aliaţilor la reintrarea României în Primul Război Mondial, [w:] Gândirea militară românească, materiały konferencji, 2021, s. 310-313](https://gmr.mapn.ro/webroot/fileslib/upload/files/arhiva%20GMR/2021%20gmr/2021/4%20proceedings%202021/NICULAE.pdf); 3) [C. J. Vopicka, Secrets of the Balkans, Rand McNally, Chicago 1921, s. 274-276](https://archive.org/details/secretsofbalkans00vopiuoft); 4) [Marie, Queen of Roumania, Ordeal: The Story of My Life, Charles Scribner's Sons, Nowy Jork 1935, s. 399-400](https://archive.org/details/ordealstoryofmyl00mari); 5) [L. Leuștean, La France et la reprise du statut de pays allié par la Roumanie à la fin de la Grande Guerre, „Transylvanian Review” 27, Supplement 2, 2018, s. 42-51](https://dspace.bcucluj.ro/jspui/bitstream/123456789/194898/1/Leustean.pdf)",
+   "opisUwagi": "Vopicka pisze, że mobilizację ogłoszono już wieczorem 9 listopada, a Niculae łączy decyzję z 8 listopada. Prawa Rumunii do statusu sojusznika były potem w Paryżu sporne."
+  },
+  {
+   "id": "iw137-2-11",
+   "typ": "znacznik",
+   "nr": "137.2.11",
+   "nazwa": "Zgromadzenie w Alba Iulia: Siedmiogród łączy się z Rumunią",
+   "data": "1 grudnia 1918 r.",
+   "lat": 46.0667,
+   "lng": 23.5833,
+   "symbol": "tlum",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Rumuni z Siedmiogrodu"
+   ],
+   "opis": "Dnia 1 grudnia 1918 r. zgromadzenie Rumunów z Siedmiogrodu, Banatu i wschodnich Węgier uchwaliło w Alba Iulia (po węgiersku Gyulafehérvár) zjednoczenie z Rumunią. Zwołała je Rumuńska Rada Narodowa, złożona po połowie z działaczy Partii Narodowej i socjaldemokratów, gdy Austro-Węgry się rozpadły. Rząd węgierski nie przeszkadzał, a dla uczestników przygotowano specjalne pociągi. Przybyło 1228 delegatów, z których większość wybrano na zebraniach w rumuńskich miejscowościach, a część zasiadła z urzędu, jak biskupi. Rezolucja głosiła bezwarunkowe zjednoczenie, a autonomię regionu utrzymywała tylko do zwołania konstytuanty. Zapowiadała też powszechne prawo wyborcze, wolność prasy, reformę rolną oraz pełną swobodę i szkoły w języku ojczystym dla innych narodowości. Przyjęto ją jednomyślnie przez aklamację, bez głosowania, a na zamkowych błoniach ogłoszono tłumowi liczącemu kilkadziesiąt tysięcy ludzi. Zgromadzenie wybrało dwustuosobową Wielką Radę Narodową i piętnastoosobowy rząd tymczasowy, którym kierował Iuliu Maniu. Węgrzy odrzucili uchwałę jako podjętą bez ich zgody i 22 grudnia zorganizowali w Klużu wielki wiec, natomiast Sasi siedmiogrodzcy poparli zjednoczenie w styczniu 1919 roku. Granicę uznał dopiero w 1920 r. traktat w Trianon, a obietnice dla mniejszości stały się przedmiotem długiego sporu.",
+   "opisZrodla": "1) [Z. Szász, Revolutions and National Movements after the Collapse of the Monarchy (1918-1919), [w:] red. B. Köpeczi, History of Transylvania, Social Science Monographs, 2002, rozdz. The Romanian Assembly at Gyulafehérvár](https://mek.oszk.hu/03400/03407/html/438.html); 2) [Z. Szász, Revolutions and National Movements after the Collapse of the Monarchy (1918-1919), [w:] red. B. Köpeczi, History of Transylvania, Social Science Monographs, 2002](https://mek.oszk.hu/03400/03407/html/439.html); 3) [B. L. Balogh, Erdély 1918 őszén, repozytorium Węgierskiej Akademii Nauk, s. 31-36](https://real.mtak.hu/231117/1/02-19-39_LBaloghBeni_Erdely_1918.pdf); 4) [S. Lambru, Alba Iulia 100 Years Ago (wypowiedzi historyka D. Barbu), Radio Romania International, 3 grudnia 2018](https://rri.ro/en/features-and-reports/the-history-show/alba-iulia-100-years-ago-id130487.html); 5) [H. Heppner, R. Gräf, Romania, [w:] 1914-1918-online. International Encyclopedia of the First World War, 2018](https://encyclopedia.1914-1918-online.net/article/romania-1-1/)",
+   "opisUwagi": "Rumuńska tradycja mówi o stu tysiącach uczestników, Balogh o kilkudziesięciu tysiącach, a Szász uważa pierwszą liczbę za legendę. Historycy spierają się, czy rezolucja obiecywała mniejszościom autonomię terytorialną."
+  }
+ ],
+ "kroki": [
+  {
+   "typ": "kamera",
+   "srodek": [
+    45.5,
+    26.4
+   ],
+   "zoom": 7.3,
+   "lot": 0,
+   "kalendarz": false
+  },
+  {
+   "typ": "plansza",
+   "styl": "czolowka",
+   "autor": "I wojna światowa · rozdział 17",
+   "tytul": "Rumunia",
+   "podtytul": "1916-1918",
+   "tekst": "Rumunia przystępuje do wojny, by zdobyć Siedmiogród. W cztery miesiące traci stolicę, a dwa lata później i tak osiąga cel.",
+   "rozdzial": "Wstęp",
+   "kalendarz": false,
+   "wazna": true,
+   "en": {
+    "autor": "World War I · chapter 17",
+    "tytul": "Romania",
+    "podtytul": "1916-1918",
+    "tekst": "Romania enters the war to win Transylvania. In four months it loses its capital, but two years later it reaches its goal all the same.",
+    "rozdzial": "Introduction"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "dodekanez-okupacja-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "at-bih-aneksja-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "finlandia-ksiestwo-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Kampania 1916 roku",
+   "podtytul": "sierpień 1916 – styczeń 1917",
+   "tekst": "Atak na Siedmiogród zamienia się w obronę własnego kraju.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "bitwa",
+   "en": {
+    "tytul": "The campaign of 1916",
+    "podtytul": "August 1916 – January 1917",
+    "tekst": "The attack on Transylvania turns into a defence of the homeland."
+   }
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    44.9,
+    26.6
+   ],
+   "zoom": 7.5,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw137-1-2",
+   "tekst": "Rumunia obiecuje uderzyć na Austro-Węgry. Ententa przyznaje jej Siedmiogród, Banat i część Bukowiny.",
+   "kalendarz": "17 sierpnia 1916",
+   "zoom": 6.7,
+   "portret": "studio/kroniki/media/portret-os-ion-i-c-bratianu.jpg",
+   "portretPodpis": "Ion Brătianu, premier Rumunii",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Ion_I_C_Bratianu_-_Foto01.jpg",
+   "en": {
+    "tytul": "Romania's treaty of alliance with the Entente",
+    "tekst": "Romania promises to strike Austria-Hungary. The Entente grants it Transylvania, the Banat and part of Bukovina.",
+    "portretPodpis": "Ion Brătianu, prime minister of Romania"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw137-1-4",
+   "tekst": "Król Ferdynand I zbiera Radę Koronną. O 21 rumuński poseł składa w Wiedniu wypowiedzenie wojny.",
+   "kalendarz": "27 sierpnia 1916",
+   "zoom": 6.7,
+   "wazna": true,
+   "efekt": "telegraf",
+   "portret": "studio/kroniki/media/portret-os-ferdynand-i-koburg.jpg",
+   "portretPodpis": "Ferdynand I, król Rumunii",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Zar_Ferdinand_Bulgarien.jpg",
+   "en": {
+    "tytul": "Romania enters the war",
+    "tekst": "King Ferdinand I gathers the Crown Council. At 9 p.m. the Romanian envoy delivers the declaration of war in Vienna.",
+    "portretPodpis": "Ferdinand I, king of Romania",
+    "licznik": {
+     "przed": "over",
+     "opis": "soldiers under arms in Romania"
+    }
+   },
+   "licznik": {
+    "przed": "ponad",
+    "do": 833000,
+    "opis": "żołnierzy pod bronią w Rumunii"
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Romanian_troops_at_Marasesti_in_1917.jpg?width=1280",
+   "tytul": "Rumuńscy żołnierze pod Mărășești",
+   "podpis": "Zdjęcie z 1917 r.",
+   "zrodlo": "Gheorghe Ionescu/Constantin Ivanovici/Tudor Posmantir/Eftimie… · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Romanian_troops_at_Marasesti_in_1917.jpg",
+   "en": {
+    "tytul": "Romanian soldiers at Mărășești",
+    "podpis": "Photograph of 1917."
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "biogram",
+   "tytul": "Maria I",
+   "lata": "1875–1938",
+   "podtytul": "królowa Rumunii",
+   "tekst": "Wnuczka królowej Wiktorii i cara Aleksandra II. Namawiała króla Ferdynanda do sojuszu z ententą.",
+   "plik": "studio/kroniki/media/portret-os-maria-koburg.jpg",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "kalendarz": false,
+   "en": {
+    "tytul": "Queen Marie",
+    "lata": "1875–1938",
+    "podtytul": "queen of Romania",
+    "tekst": "A granddaughter of Queen Victoria and of Tsar Alexander II. She urged King Ferdinand to side with the Entente."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw137-1-1",
+   "tekst": "Rosyjski korpus przechodzi Dunaj w Isaccei i rusza do Dobrudży. Dobricza nie odzyskuje.",
+   "kalendarz": "27 sierpnia – 15 września 1916",
+   "zoom": 7.9,
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "6 września 1916",
+     "miejsce": "przedpole Dobricza",
+     "gdzie": [
+      43.565,
+      27.831
+     ]
+    }
+   ],
+   "portret": "studio/kroniki/media/portret-os-andriej-zajonczkowski.jpg",
+   "portretPodpis": "Andriej Zajonczkowski, dowódca rosyjskiego 47. Korpusu Armijnego",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Andrey_M._Zaionchkovsky.jpeg",
+   "en": {
+    "tytul": "Gen. Zayonchkovsky's Russians → Dobruja",
+    "tekst": "The Russian corps crosses the Danube at Isaccea and moves into Dobruja. It does not regain Dobrich.",
+    "daty": [
+     {
+      "miejsce": "the approaches to Dobrich"
+     }
+    ],
+    "portretPodpis": "Andrei Zayonchkovski, commander of the Russian 47th Army Corps"
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Dowódcy",
+   "podtytul": "1916 r.",
+   "kolumny": [
+    {
+     "nazwa": "Rumunia",
+     "flaga": "ro",
+     "wiersze": [
+      "Wódz naczelny | król Ferdynand I",
+      "2. Armia | Alexandru Averescu",
+      "Armia Północna | Constantin Prezan",
+      "Francuska misja wojskowa | Henri Berthelot"
+     ]
+    },
+    {
+     "nazwa": "Państwa centralne",
+     "flaga": "de_emp",
+     "wiersze": [
+      "9. Armia | Erich von Falkenhayn",
+      "Wojska w Dobrudży | August von Mackensen",
+      "Austro-węgierska 1. Armia | Arthur Arz von Straussenburg",
+      "Bułgarska 3. Armia | Stefan Toszew"
+     ]
+    }
+   ],
+   "zrodlo": "Wikipedia, składy dowództw w hasłach o bitwach i armiach",
+   "kalendarz": false,
+   "wazna": true,
+   "en": {
+    "tytul": "Commanders",
+    "podtytul": "1916",
+    "zrodlo": "Wikipedia, commanders listed in the articles on the battles and armies",
+    "kolumny": [
+     {
+      "nazwa": "Romania",
+      "wiersze": [
+       "Supreme commander | King Ferdinand I",
+       "2nd Army | Alexandru Averescu",
+       "Northern Army | Constantin Prezan",
+       "French military mission | Henri Berthelot"
+      ]
+     },
+     {
+      "nazwa": "Central Powers",
+      "wiersze": [
+       "9th Army | Erich von Falkenhayn",
+       "Forces in Dobruja | August von Mackensen",
+       "Austro-Hungarian 1st Army | Arthur Arz von Straussenburg",
+       "Bulgarian 3rd Army | Stefan Toshev"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw137-1-3",
+   "tekst": "Rumuni przechodzą Karpaty i po dwóch dniach są w Braszowie. W połowie września ofensywa staje.",
+   "kalendarz": "27 sierpnia – 16 września 1916",
+   "kamera": true,
+   "zoom": 9.4,
+   "daty": [
+    {
+     "data": "29 sierpnia 1916",
+     "miejsce": "Braszów",
+     "gdzie": [
+      45.649,
+      25.606
+     ]
+    },
+    {
+     "data": "15 września 1916",
+     "miejsce": "Făgăraș",
+     "gdzie": [
+      45.85,
+      24.967
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "The Romanians → Transylvania",
+    "tekst": "The Romanians cross the Carpathians and two days later are in Brașov. In mid-September the offensive halts.",
+    "daty": [
+     {
+      "miejsce": "Brașov"
+     },
+     {
+      "miejsce": "Făgăraș"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "pytanie",
+   "pytanie": "Rumuni są w Siedmiogrodzie. Gdzie uderzą państwa centralne?",
+   "odpowiedzi": [
+    "Na Lwów",
+    "Na Saloniki",
+    "Od południa, w Dobrudży i nad Dunajem"
+   ],
+   "poprawna": 2,
+   "wyjasnienie": "Rumunia musi nagle bronić dwóch frontów naraz.",
+   "kalendarz": false,
+   "en": {
+    "pytanie": "The Romanians are in Transylvania. Where will the Central Powers strike?",
+    "odpowiedzi": [
+     "At Lwów",
+     "At Salonika",
+     "From the south, in Dobruja and on the Danube"
+    ],
+    "wyjasnienie": "Romania suddenly has to defend two fronts at once."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw137-1-5",
+   "tekst": "Rumuńska załoga zostaje na brzegu Dunaju bez mostu. Do niewoli trafia 28,5 tys. żołnierzy.",
+   "kalendarz": "2–6 września 1916",
+   "kamera": true,
+   "zoom": 7.5,
+   "wazna": true,
+   "licznik": {
+    "do": 28500,
+    "opis": "rumuńskich jeńców"
+   },
+   "en": {
+    "tytul": "The Battle of Turtucaia",
+    "tekst": "The Romanian garrison is left on the bank of the Danube without a bridge. 28,500 soldiers are captured.",
+    "licznik": {
+     "opis": "Romanian prisoners"
+    }
+   },
+   "rzeki": [
+    "Dunaj"
+   ],
+   "okrazenie": {
+    "promien": 9
+   },
+   "odglosy": "front"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw137-1-6",
+   "tekst": "Kawaleria Kolewa wychodzi na tyły serbskiej brygady. Dobricz zostaje w rękach Bułgarów.",
+   "kalendarz": "5–7 września 1916",
+   "zoom": 7.5,
+   "en": {
+    "tytul": "The Battle of Dobrich (Bazargic)",
+    "tekst": "Kolev's cavalry gets behind a Serbian brigade. Dobrich stays in Bulgarian hands."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw137-1-7",
+   "tekst": "Linia Rasova-Cobadin-Tuzla wytrzymuje. Bułgarzy cofają się o 8-12 km.",
+   "kalendarz": "17–19 września 1916",
+   "zoom": 7.3,
+   "en": {
+    "tytul": "The First Battle of Cobadin",
+    "tekst": "The Rasova–Cobadin–Tuzla line holds. The Bulgarians withdraw 8–12 km."
+   },
+   "ostrzal": "artyleria"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw137-1-8",
+   "tekst": "Korpus Alpejski staje na tyłach Rumunów. Droga odwrotu prowadzi wąską doliną Oltu, pod ogniem.",
+   "kalendarz": "26–29 września 1916",
+   "zoom": 7.4,
+   "wazna": true,
+   "en": {
+    "tytul": "The Battle of Sibiu",
+    "tekst": "The Alpine Corps stands behind the Romanians. Their way back leads through the narrow Olt valley, under fire."
+   },
+   "okrazenie": {
+    "promien": 14
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/1916_-_Echipament_abandonat_de_trupele_romane_in_pasul_Turnu_Rosu.png?width=1280",
+   "tytul": "Sprzęt porzucony przez wojska rumuńskie",
+   "podpis": "Przełom Czerwonej Wieży (Turnu Roșu), wrzesień 1916 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:1916_-_Echipament_abandonat_de_trupele_romane_in_pasul_Turnu_Rosu.png",
+   "en": {
+    "tytul": "Equipment left behind by Romanian troops",
+    "podpis": "The Turnu Roșu pass, September 1916."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw137-1-9",
+   "tekst": "Rumuni w nocy przepływają Dunaj na łodziach. Burza zrywa most, a po kilku dniach armia wraca.",
+   "kalendarz": "1–5 października 1916",
+   "kamera": true,
+   "zoom": 10,
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "1 października 1916",
+     "miejsce": "Flămânda",
+     "gdzie": [
+      44.04,
+      26.27
+     ]
+    },
+    {
+     "data": "1 października 1916",
+     "miejsce": "Riachowo",
+     "gdzie": [
+      44,
+      26.29
+     ]
+    },
+    {
+     "data": "2 października 1916",
+     "miejsce": "Kasyklar (Sliwo Pole)",
+     "gdzie": [
+      43.943,
+      26.205
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "The Romanians → across the Danube at Flămânda and back",
+    "tekst": "The Romanians cross the Danube in boats at night. A storm breaks the bridge, and a few days later the army returns.",
+    "daty": [
+     {
+      "miejsce": "Flămânda"
+     },
+     {
+      "miejsce": "Ryahovo"
+     },
+     {
+      "miejsce": "Kasaklar (Slivo Pole)"
+     }
+    ]
+   },
+   "odglosy": "front"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw137-1-10",
+   "tekst": "Walki trwają na ulicach i przy dworcu Bartolomeu. W nocy Rumuni opuszczają Braszów.",
+   "kalendarz": "7–9 października 1916",
+   "kamera": true,
+   "zoom": 6.5,
+   "en": {
+    "tytul": "The Battle of Brașov",
+    "tekst": "Fighting goes on in the streets and by Bartolomeu station. At night the Romanians leave Brașov."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw137-1-11",
+   "tekst": "Państwa centralne szturmują przełęcze Karpat. Śnieg i rumuńska obrona zatrzymują natarcie.",
+   "kalendarz": "10 października – 11 listopada 1916",
+   "zoom": 6.5,
+   "ostrzal": "artyleria",
+   "en": {
+    "tytul": "The fighting for the Carpathian passes",
+    "tekst": "The Central Powers storm the Carpathian passes. Snow and the Romanian defence stop the attack."
+   },
+   "snieg": true
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Ein_Sanit%C3%A4tszug_auf_dem_Borgopass_an_der_Grenze_zu_Rum%C3%A4nien%2C_31.10.1916_(BildID_15549054).jpg?width=1280",
+   "tytul": "Austro-węgierski pociąg sanitarny w Karpatach",
+   "podpis": "Przełęcz Borgo przy granicy Rumunii, 31 października 1916 r.",
+   "zrodlo": "K.u.k. Kriegspressequartier, Lichtbildstelle - Wien · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Ein_Sanit%C3%A4tszug_auf_dem_Borgopass_an_der_Grenze_zu_Rum%C3%A4nien,_31.10.1916_(BildID_15549054).jpg",
+   "en": {
+    "tytul": "An Austro-Hungarian medical train in the Carpathians",
+    "podpis": "The Borgo Pass near the Romanian border, 31 October 1916."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw137-1-12",
+   "tekst": "Front pod Cobadinem pęka. Wojska Mackensena wchodzą do opuszczonej Konstancy.",
+   "kalendarz": "19–25 października 1916",
+   "zoom": 6.5,
+   "portret": "studio/kroniki/media/portret-os-august-von-mackensen.png",
+   "portretPodpis": "August von Mackensen, niemiecki feldmarszałek",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:General_Feldmarschall_August_Von_Mackensen_(cropped).png",
+   "en": {
+    "tytul": "The Second Battle of Cobadin and the fall of Constanța",
+    "tekst": "The front at Cobadin breaks. Mackensen's troops enter an abandoned Constanța.",
+    "portretPodpis": "August von Mackensen, German field marshal"
+   },
+   "snieg": false
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw137-1-13",
+   "tekst": "W październiku Rumuni odrzucają Niemców. W listopadzie silniejsza grupa Kühnego przełamuje front.",
+   "kalendarz": "27 października – 17 listopada 1916",
+   "zoom": 6.5,
+   "portret": "studio/kroniki/media/portret-os-viktor-kuhne.jpg",
+   "portretPodpis": "Viktor Kühne, dowódca niemieckiej grupy uderzeniowej",
+   "portretZrodlo": "Berliner August Scherl Verlag · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:GeneralViktorKuehne.jpg",
+   "en": {
+    "tytul": "The battles of the Jiu",
+    "tekst": "In October the Romanians throw the Germans back. In November Kühne's stronger group breaks the front.",
+    "portretPodpis": "Viktor Kühne, commander of the German assault group"
+   },
+   "odglosy": "front"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw137-1-14",
+   "tekst": "9. Armia wychodzi z Karpat doliną Jiu. W dziesięć dni pokonuje około 200 km do Krajowej.",
+   "kalendarz": "11 listopada – 6 grudnia 1916",
+   "kamera": "sledz",
+   "zoom": 7.7,
+   "wazna": true,
+   "zeton": "helm",
+   "portret": "studio/kroniki/media/portret-os-erich-von-falkenhayn.jpg",
+   "portretPodpis": "Erich von Falkenhayn, dowódca niemieckiej 9. Armii",
+   "portretZrodlo": "Albert Meyer · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-2004-0023,_Erich_von_Falkenhayn_(2).jpg",
+   "en": {
+    "tytul": "Gen. von Falkenhayn's 9th Army → through the Carpathians to Bucharest",
+    "tekst": "The 9th Army leaves the Carpathians by the Jiu valley. In ten days it covers about 200 km to Craiova.",
+    "portretPodpis": "Erich von Falkenhayn, commander of the German 9th Army"
+   },
+   "rysowanie": 4,
+   "muzyka": "natarcie",
+   "efekt": "ostrzal"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw137-1-16",
+   "tekst": "W gęstej mgle pierwsze kompanie przepływają Dunaj. Droga na Bukareszt prowadzi przez Prunaru.",
+   "kalendarz": "23 listopada – 6 grudnia 1916",
+   "kamera": true,
+   "zoom": 9.1,
+   "daty": [
+    {
+     "data": "23 listopada 1916",
+     "miejsce": "Zimnica (Zimnicea)",
+     "gdzie": [
+      43.656,
+      25.365
+     ]
+    },
+    {
+     "data": "26 listopada 1916",
+     "miejsce": "Prunaru",
+     "gdzie": [
+      44.124,
+      25.68
+     ]
+    },
+    {
+     "data": "1 grudnia 1916",
+     "miejsce": "Mihăilești nad Ardżeszem",
+     "gdzie": [
+      44.327,
+      25.908
+     ]
+    }
+   ],
+   "portret": "studio/kroniki/media/portret-os-robert-kosch.jpg",
+   "portretPodpis": "Robert Kosch, dowódca Armii Dunajskiej",
+   "portretZrodlo": "Bain · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Robert_Paul_Theodor_Kosch_circa_1915.jpg",
+   "en": {
+    "tytul": "Mackensen's troops → across the Danube at Zimnicea to Bucharest",
+    "tekst": "In thick fog the first companies cross the Danube. The road to Bucharest leads through Prunaru.",
+    "daty": [
+     {
+      "miejsce": "Zimnicea"
+     },
+     {
+      "miejsce": "Prunaru"
+     },
+     {
+      "miejsce": "Mihăilești on the Argeș"
+     }
+    ],
+    "portretPodpis": "Robert Kosch, commander of the Danube Army"
+   }
+  },
+  {
+   "typ": "tymczasem",
+   "tytul": "Tymczasem…",
+   "data": "11 listopada – 6 grudnia 1916",
+   "czas": 12,
+   "kalendarz": false,
+   "strony": [
+    {
+     "data": "11 listopada – 6 grudnia 1916",
+     "tytul": "9. Armia gen. von Falkenhayna → przez Karpaty na Bukareszt",
+     "tekst": "9. Armia wychodzi z Karpat doliną Jiu. W dziesięć dni pokonuje około 200 km do Krajowej.",
+     "srodek": [
+      44.77,
+      24.69
+     ],
+     "zoom": 7.5,
+     "obiekty": [
+      "iw137-1-14"
+     ],
+     "front": "6 grudnia 1916"
+    },
+    {
+     "data": "23 listopada – 6 grudnia 1916",
+     "tytul": "Wojska Mackensena → przez Dunaj pod Zimnicą na Bukareszt",
+     "tekst": "W gęstej mgle pierwsze kompanie przepływają Dunaj. Droga na Bukareszt prowadzi przez Prunaru.",
+     "srodek": [
+      44.03,
+      25.73
+     ],
+     "zoom": 7.6,
+     "obiekty": [
+      "iw137-1-16"
+     ],
+     "front": "6 grudnia 1916"
+    }
+   ],
+   "en": {
+    "tytul": "Meanwhile…",
+    "strony": [
+     {
+      "tytul": "Gen. von Falkenhayn's 9th Army → through the Carpathians to Bucharest",
+      "tekst": "The 9th Army leaves the Carpathians by the Jiu valley. In ten days it covers about 200 km to Craiova."
+     },
+     {
+      "tytul": "Mackensen's troops → across the Danube at Zimnicea to Bucharest",
+      "tekst": "In thick fog the first companies cross the Danube. The road to Bucharest leads through Prunaru."
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw137-1-17",
+   "tekst": "Dwór i ministerstwa wyjeżdżają do Jass. Królowa z dziećmi mieszka w wagonach.",
+   "kalendarz": "25 listopada – 31 grudnia 1916",
+   "kamera": true,
+   "zoom": 7.3,
+   "zeton": "walizka",
+   "daty": [
+    {
+     "data": "26 listopada 1916",
+     "miejsce": "Grajduri",
+     "gdzie": [
+      46.967,
+      27.517
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "The Romanian government, court and offices → Iași",
+    "tekst": "The court and ministries leave for Iași. The queen and her children live in railway carriages.",
+    "daty": [
+     {
+      "miejsce": "Grajduri"
+     }
+    ]
+   },
+   "droga": true,
+   "muzyka": "zalobna",
+   "efekt": "pociag"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw137-1-15",
+   "tekst": "Płoną szyby i rafinerie wokół Ploeszti. Ropa nie ma trafić w ręce Niemców.",
+   "kalendarz": "listopad – grudzień 1916",
+   "zoom": 6.7,
+   "en": {
+    "tytul": "The destruction of the Romanian oilfields",
+    "tekst": "Oil wells and refineries around Ploiești are burning. The oil must not fall into German hands.",
+    "notatka": "Ask: is it right to destroy your own wealth so that the enemy does not get it?"
+   },
+   "efekt": "wybuch",
+   "notatka": "Zapytaj: czy wolno zniszczyć własne bogactwo, żeby nie dostał go wróg?"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw137-1-18",
+   "tekst": "Rumuni odcinają niemiecką dywizję za Neajlovem. Dwa dni później sami dostają cios w tyły.",
+   "kalendarz": "30 listopada – 3 grudnia 1916",
+   "kamera": true,
+   "zoom": 9,
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "portret": "studio/kroniki/media/portret-os-constantin-prezan.jpg",
+   "portretPodpis": "Constantin Prezan, dowódca rumuńskiej grupy armii",
+   "portretZrodlo": "Iskra16 · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Prezan-Constantin.jpg",
+   "en": {
+    "tytul": "The Battle of the Argeș",
+    "tekst": "The Romanians cut off a German division beyond the Neajlov. Two days later they are struck from behind themselves.",
+    "portretPodpis": "Constantin Prezan, commander of a Romanian army group"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw137-1-21",
+   "tekst": "Rumuni i Rosjanie cofają się w mrozie na linię Seretu. Front zatrzymuje się na pół roku.",
+   "kalendarz": "grudzień 1916 – styczeń 1917",
+   "kamera": true,
+   "zoom": 8.2,
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "6 grudnia 1916",
+     "miejsce": "Ploeszti (Ploiești)",
+     "gdzie": [
+      44.95,
+      26.017
+     ]
+    },
+    {
+     "data": "13 grudnia 1916",
+     "miejsce": "Buzău",
+     "gdzie": [
+      45.15,
+      26.833
+     ]
+    },
+    {
+     "data": "27 grudnia 1916",
+     "miejsce": "Râmnicu Sărat",
+     "gdzie": [
+      45.383,
+      27.05
+     ]
+    },
+    {
+     "data": "8 stycznia 1917",
+     "miejsce": "Fokszany (Focșani)",
+     "gdzie": [
+      45.7,
+      27.183
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "Romanians and Russians → retreat to the Siret",
+    "tekst": "The Romanians and Russians retreat in the frost to the Siret line. The front stands still for half a year.",
+    "daty": [
+     {
+      "miejsce": "Ploiești"
+     },
+     {
+      "miejsce": "Buzău"
+     },
+     {
+      "miejsce": "Râmnicu Sărat"
+     },
+     {
+      "miejsce": "Focșani"
+     }
+    ]
+   },
+   "snieg": true,
+   "odglosy": "wiatr"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw137-1-19",
+   "tekst": "Forty Bukaresztu stoją puste. Niemcy wchodzą do miasta bez walki, część wsiada do tramwajów.",
+   "kalendarz": "6 grudnia 1916",
+   "zoom": 8.2,
+   "wazna": true,
+   "en": {
+    "tytul": "The Central Powers take Bucharest",
+    "tekst": "The forts of Bucharest stand empty. The Germans enter the city without a fight; some of them board the trams."
+   },
+   "snieg": false
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Austro-Hungarian_cavalry_entering_Bucharest%2C_6_December_1916.jpg?width=1280",
+   "tytul": "Austro-węgierska kawaleria wkracza do Bukaresztu",
+   "podpis": "6 grudnia 1916 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Austro-Hungarian_cavalry_entering_Bucharest,_6_December_1916.jpg",
+   "en": {
+    "tytul": "Austro-Hungarian cavalry enters Bucharest",
+    "podpis": "6 December 1916."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw137-1-20",
+   "tekst": "Do Moskwy jedzie 1740 skrzyń ze złotem i klejnotami. Złoto banku nigdy nie wraca.",
+   "kalendarz": "grudzień 1916",
+   "kamera": true,
+   "zoom": 5,
+   "en": {
+    "tytul": "Romania's gold and treasures in Moscow",
+    "tekst": "1,740 crates of gold and jewels travel to Moscow. The bank's gold never returns.",
+    "notatka": "Add: the question of the Romanian gold in Moscow still comes up between the two countries today."
+   },
+   "notatka": "Dodaj: sprawa rumuńskiego złota w Moskwie wraca w rozmowach obu państw do dziś."
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw137-1-22",
+   "tekst": "Przepełniony pociąg nie może wyhamować na spadku pod Jassami. Giną setki ludzi.",
+   "kalendarz": "13 stycznia 1917",
+   "zoom": 5.2,
+   "en": {
+    "tytul": "The Ciurea rail disaster",
+    "tekst": "An overcrowded train cannot brake on the slope near Iași. Hundreds of people die."
+   },
+   "efekt": "pociag"
+  },
+  {
+   "typ": "plansza",
+   "styl": "bilans",
+   "tytul": "Kampania 1916 r.",
+   "podtytul": "sierpień 1916 – styczeń 1917",
+   "punkty": [
+    "Turtucaia | 28,5 tys. rumuńskich jeńców",
+    "Marsz 9. Armii | Około 200 km w dziesięć dni",
+    "Bukareszt | Zajęty bez walki 6 grudnia",
+    "Ropa | Alianci niszczą pola naftowe przed odejściem"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "The campaign of 1916",
+    "podtytul": "August 1916 – January 1917",
+    "punkty": [
+     "Turtucaia | 28,500 Romanian prisoners",
+     "The 9th Army's march | About 200 km in ten days",
+     "Bucharest | Taken without a fight on 6 December",
+     "Oil | The Allies destroy the oilfields before they leave"
+    ]
+   }
+  },
+  {
+   "typ": "wyczysc",
+   "zostawObszary": true
+  },
+  {
+   "typ": "rok",
+   "rok": 1916,
+   "tlo": 1916
+  },
+  {
+   "typ": "obiekt",
+   "id": "dodekanez-okupacja-1916",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "at-bih-aneksja-1916",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "finlandia-ksiestwo-1916",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Mołdawia, pokój i powrót do wojny",
+   "podtytul": "1917–1918",
+   "tekst": "Mołdawia się broni. Kraj musi podpisać pokój, ale wraca do gry.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "nadzieja",
+   "en": {
+    "tytul": "Moldavia, peace and the return to war",
+    "podtytul": "1917–1918",
+    "tekst": "Moldavia holds out. The country has to sign a peace, but it comes back into the game."
+   }
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    46.5,
+    26.2
+   ],
+   "zoom": 7.5,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw137-2-1",
+   "tekst": "Francuscy instruktorzy szkolą rumuńskie oddziały. W Jassach szerzy się tyfus.",
+   "kalendarz": "styczeń 1917",
+   "zoom": 7.3,
+   "portret": "studio/kroniki/media/portret-os-henri-mathias-berthelot.jpg",
+   "portretPodpis": "Henri Berthelot, szef francuskiej misji wojskowej",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 4.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Berthelot-Metz_1920_2.jpg",
+   "en": {
+    "tytul": "Gen. Berthelot's mission and the rebuilding of the army",
+    "tekst": "French instructors train Romanian units. Typhus spreads in Iași.",
+    "portretPodpis": "Henri Berthelot, head of the French military mission"
+   }
+  },
+  {
+   "typ": "linia",
+   "umocnienia": 13,
+   "kamera": true,
+   "pkt": [
+    [
+     45.7,
+     27.18
+    ],
+    [
+     45.6,
+     27.55
+    ],
+    [
+     45.44,
+     28.05
+    ]
+   ],
+   "tytul": "Linia Fokszany–Gałacz",
+   "data": "front w 1917 r.",
+   "tekst": "Dawne fortyfikacje i rzeka Seret osłaniają Mołdawię. Tu Rumuni i Rosjanie zatrzymują front.",
+   "gdzie": [
+    45,
+    26.2
+   ],
+   "czas": 8,
+   "rysowanie": 3,
+   "zrodlo": "linia forteczna z lat 1888–1893; przebieg uproszczony",
+   "kalendarz": "styczeń 1917",
+   "en": {
+    "tytul": "The Focșani–Galați line",
+    "tekst": "Old fortifications and the Siret river shield Moldavia. Here the Romanians and Russians halt the front.",
+    "zrodlo": "fortified line of 1888–1893; simplified route",
+    "data": "the front in 1917"
+   },
+   "srodek": [
+    45.35,
+    27.13
+   ],
+   "zoom": 8.6
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw137-2-2",
+   "tekst": "Rumuńska piechota przełamuje front pod Mărăști. Zdobywa 43 działa.",
+   "kalendarz": "22 lipca – 1 sierpnia 1917",
+   "zoom": 7.8,
+   "wazna": true,
+   "efekt": "ostrzal",
+   "portret": "studio/kroniki/media/portret-os-alexandru-averescu.jpg",
+   "portretPodpis": "Alexandru Averescu, dowódca rumuńskiej 2. Armii",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Alexandru_Averescu_-_Foto01.jpg",
+   "en": {
+    "tytul": "The Battle of Mărăști",
+    "tekst": "Romanian infantry breaks the front at Mărăști. It captures 43 guns.",
+    "portretPodpis": "Alexandru Averescu, commander of the Romanian 2nd Army"
+   },
+   "kamera": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw137-2-3",
+   "tekst": "Rumuni i Rosjanie zatrzymują Niemców pod Mărășești. „Tędy się nie przechodzi”.",
+   "kalendarz": "6 sierpnia – 3 września 1917",
+   "zoom": 7.5,
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-os-eremia-grigorescu.jpg",
+   "portretPodpis": "Eremia Grigorescu, dowódca rumuńskiej 1. Armii",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:EremiaGrigorescu.JPG",
+   "en": {
+    "tytul": "The Battle of Mărășești",
+    "tekst": "The Romanians and Russians stop the Germans at Mărășești. “They shall not pass here.”",
+    "portretPodpis": "Eremia Grigorescu, commander of the Romanian 1st Army",
+    "licznik": {
+     "opis": "men lost by the Romanian army"
+    }
+   },
+   "muzyka": "bitwa",
+   "licznik": {
+    "do": 27410,
+    "opis": "ludzi traci armia rumuńska"
+   },
+   "ostrzal": "artyleria"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Convoi_de_caissons_d'artillerie_de_montagne%2C_se_dirigeant_vers_le_front_-_Marasesti_-_M%C3%A9diath%C3%A8que_de_l'architecture_et_du_patrimoine_-_AP62T122964.jpg?width=1280",
+   "tytul": "Artyleria górska w drodze na front",
+   "podpis": "Mołdawia, 1917 r.",
+   "zrodlo": "Service photographique de l'armée roumaine. · Wikimedia Commons, CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Convoi_de_caissons_d%27artillerie_de_montagne,_se_dirigeant_vers_le_front_-_Marasesti_-_M%C3%A9diath%C3%A8que_de_l%27architecture_et_du_patrimoine_-_AP62T122964.jpg",
+   "en": {
+    "tytul": "Mountain artillery on the way to the front",
+    "podpis": "Moldavia, 1917."
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "cytat",
+   "tekst": "Jedyny jasny punkt na Wschodzie.",
+   "autor": "„The Times”",
+   "funkcja": "londyński dziennik, o froncie rumuńskim",
+   "data": "1917 r.",
+   "zrodlo": "za: Wikipedia, „Romania in World War I”; tłumaczenie własne",
+   "kalendarz": false,
+   "en": {
+    "tekst": "The only point of light in the East.",
+    "autor": "The Times",
+    "funkcja": "London daily, on the Romanian front",
+    "zrodlo": "quoted in Wikipedia, “Romania in World War I”"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw137-2-4",
+   "tekst": "Wzgórza nad Oituzem przechodzą z rąk do rąk. Front ugina się, ale nie pęka.",
+   "kalendarz": "8–22 sierpnia 1917",
+   "zoom": 7.5,
+   "en": {
+    "tytul": "The Battle of Oituz",
+    "tekst": "The heights above Oituz change hands again and again. The front bends but does not break."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw137-2-5",
+   "tekst": "W Fokszanach cichną działa. Rumunia, opuszczana przez Rosję, przyjmuje rozejm.",
+   "kalendarz": "9 grudnia 1917",
+   "zoom": 6.7,
+   "en": {
+    "tytul": "The armistice of Focșani",
+    "tekst": "The guns fall silent at Focșani. Abandoned by Russia, Romania accepts an armistice."
+   },
+   "efekt": "dzwon"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw137-2-6",
+   "tekst": "Rumuni przekraczają Prut i wchodzą bez walki do Kiszyniowa. O Bendery biją się do lutego.",
+   "kalendarz": "21 stycznia – 7 lutego 1918",
+   "kamera": true,
+   "zoom": 8.7,
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "21 stycznia 1918",
+     "miejsce": "Țuțora nad Prutem",
+     "gdzie": [
+      47.133,
+      27.783
+     ]
+    },
+    {
+     "data": "23 stycznia 1918",
+     "miejsce": "Ungheni",
+     "gdzie": [
+      47.21,
+      27.8
+     ]
+    },
+    {
+     "data": "26 stycznia 1918",
+     "miejsce": "Kiszyniów",
+     "gdzie": [
+      47.009,
+      28.859
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "Romanian troops → Bessarabia",
+    "tekst": "The Romanians cross the Prut and enter Chișinău without a fight. They fight for Bender until February.",
+    "daty": [
+     {
+      "miejsce": "Țuțora on the Prut"
+     },
+     {
+      "miejsce": "Ungheni"
+     },
+     {
+      "miejsce": "Chișinău"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw137-2-7",
+   "tekst": "W Kiszyniowie 86 głosów za połączeniem z Rumunią, 3 przeciw, 36 wstrzymujących się.",
+   "kalendarz": "9 kwietnia 1918",
+   "kamera": true,
+   "zoom": 5.8,
+   "en": {
+    "tytul": "Bessarabia unites with Romania",
+    "tekst": "In Chișinău 86 votes are cast for union with Romania, 3 against, and 36 abstain."
+   },
+   "muzyka": "dyplomacja"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw137-2-8",
+   "tekst": "Rumunia traci Dobrudżę i oddaje pola naftowe w dzierżawę na 90 lat. Król nie podpisuje.",
+   "kalendarz": "7 maja 1918",
+   "zoom": 5.8,
+   "wazna": true,
+   "efekt": "dzwon",
+   "portret": "studio/kroniki/media/portret-os-alexandru-marghiloman.jpg",
+   "portretPodpis": "Alexandru Marghiloman, premier Rumunii",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Marghiloman_2.jpg",
+   "en": {
+    "tytul": "Romania makes peace with the Central Powers in Bucharest",
+    "tekst": "Romania loses Dobruja and leases its oilfields for 90 years. The king does not sign.",
+    "portretPodpis": "Alexandru Marghiloman, prime minister of Romania",
+    "licznik": {
+     "przed": "about",
+     "opis": "km² given up by Romania"
+    }
+   },
+   "licznik": {
+    "przed": "ok.",
+    "do": 5600,
+    "opis": "km² oddaje Rumunia"
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/RomanianPMMarghilomanSigningBucharestPeaceTreaty1918.jpeg?width=1280",
+   "tytul": "Premier Marghiloman podpisuje pokój",
+   "podpis": "Bukareszt, 7 maja 1918 r.",
+   "zrodlo": "Bruckmann, F. Photo Bild und Film Umt · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:RomanianPMMarghilomanSigningBucharestPeaceTreaty1918.jpeg",
+   "en": {
+    "tytul": "Prime Minister Marghiloman signs the peace",
+    "podpis": "Bucharest, 7 May 1918."
+   }
+  },
+  {
+   "typ": "pytanie",
+   "pytanie": "Rumunia podpisała niekorzystny pokój. Czy to koniec jej wojny?",
+   "odpowiedzi": [
+    "Nie, wróci do walki tuż przed końcem",
+    "Tak, na zawsze",
+    "Nie, zaatakuje Rosję"
+   ],
+   "poprawna": 0,
+   "wyjasnienie": "10 listopada 1918 r., dzień przed rozejmem, Rumunia znów staje po stronie Ententy.",
+   "kalendarz": false,
+   "en": {
+    "pytanie": "Romania has signed a harsh peace. Is this the end of its war?",
+    "odpowiedzi": [
+     "No, it will return just before the end",
+     "Yes, for good",
+     "No, it will attack Russia"
+    ],
+    "wyjasnienie": "On 10 November 1918, a day before the Armistice, Romania rejoins the Entente's side."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw137-2-10",
+   "tekst": "Rumuni wchodzą do Czerniowiec bez strzału. W Wigilię ich wojska są w Klużu.",
+   "kalendarz": "6 listopada 1918 – 22 stycznia 1919",
+   "kamera": true,
+   "zoom": 7,
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "11 listopada 1918",
+     "miejsce": "Czerniowce",
+     "gdzie": [
+      48.29,
+      25.932
+     ]
+    },
+    {
+     "data": "26 listopada 1918",
+     "miejsce": "Miercurea-Ciuc",
+     "gdzie": [
+      46.35,
+      25.8
+     ]
+    },
+    {
+     "data": "2 grudnia 1918",
+     "miejsce": "Târgu Mureș",
+     "gdzie": [
+      46.543,
+      24.558
+     ]
+    },
+    {
+     "data": "24 grudnia 1918",
+     "miejsce": "Kluż",
+     "gdzie": [
+      46.767,
+      23.6
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "The Romanians → Bukovina and Transylvania",
+    "tekst": "The Romanians enter Chernivtsi without firing a shot. On Christmas Eve their troops are in Cluj.",
+    "daty": [
+     {
+      "miejsce": "Czernowitz (Chernivtsi)"
+     },
+     {
+      "miejsce": "Miercurea-Ciuc"
+     },
+     {
+      "miejsce": "Târgu Mureș"
+     },
+     {
+      "miejsce": "Cluj"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw137-2-9",
+   "tekst": "Rumunia daje Niemcom 24 godziny na odejście. Francuzi przekraczają Dunaj pod Giurgiu.",
+   "kalendarz": "10 listopada 1918",
+   "zoom": 6.7,
+   "en": {
+    "tytul": "Romania returns to the war",
+    "tekst": "Romania gives the Germans 24 hours to leave. The French cross the Danube at Giurgiu."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw137-2-11",
+   "tekst": "1228 delegatów jednomyślnie uchwala zjednoczenie z Rumunią. Węgrzy uchwałę odrzucają.",
+   "kalendarz": "1 grudnia 1918",
+   "zoom": 6.1,
+   "wazna": true,
+   "odglosy": "tlum",
+   "en": {
+    "tytul": "The assembly at Alba Iulia: Transylvania unites with Romania",
+    "tekst": "1,228 delegates vote unanimously for union with Romania. The Hungarians reject the resolution.",
+    "notatka": "Ask: how did Romanians and Hungarians see the same resolution?"
+   },
+   "muzyka": "triumf",
+   "notatka": "Zapytaj: jak na tę samą uchwałę patrzyli Rumuni, a jak Węgrzy?"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/AsambleaDeAlbaIulia19181201.jpg?width=1280",
+   "tytul": "Wielkie Zgromadzenie w Alba Iulia",
+   "podpis": "Rumuni z Siedmiogrodu ogłaszają zjednoczenie, 1 grudnia 1918 r.",
+   "zrodlo": "Samoilă Mârza · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:AsambleaDeAlbaIulia19181201.jpg",
+   "en": {
+    "tytul": "The Great Assembly at Alba Iulia",
+    "podpis": "The Romanians of Transylvania proclaim union, 1 December 1918."
+   }
+  },
+  {
+   "typ": "przedpo",
+   "tytul": "Rumunia przed wojną i po niej",
+   "srodek": [
+    45.8,
+    25.2
+   ],
+   "zoom": 6.1,
+   "czas": 16,
+   "kalendarz": false,
+   "strony": [
+    {
+     "podpis": "Granice z 1914 r.",
+     "rok": 1914,
+     "obiekty": [
+      {
+       "id": "gw360-1914",
+       "geo": {
+        "gw": [
+         360
+        ],
+        "rok": 1914
+       },
+       "kolor": "#ffd740",
+       "nazwa": "Rumunia",
+       "gdzie": [
+        44.6,
+        25.6
+       ]
+      },
+      {
+       "id": "gw300-1914",
+       "geo": {
+        "gw": [
+         300
+        ],
+        "rok": 1914
+       },
+       "kolor": "#ffb300",
+       "nazwa": "Austro-Węgry",
+       "gdzie": [
+        47,
+        20.6
+       ]
+      },
+      {
+       "id": "gw365-1914",
+       "geo": {
+        "gw": [
+         365
+        ],
+        "rok": 1914
+       },
+       "kolor": "#e5534b",
+       "nazwa": "Rosja",
+       "gdzie": [
+        48.4,
+        29.6
+       ]
+      }
+     ]
+    },
+    {
+     "podpis": "Granice z 1921 r.",
+     "rok": 1921,
+     "obiekty": [
+      {
+       "id": "gw360-1921",
+       "geo": {
+        "gw": [
+         360
+        ],
+        "rok": 1921
+       },
+       "kolor": "#ffd740",
+       "nazwa": "Rumunia",
+       "gdzie": [
+        45.8,
+        25
+       ]
+      },
+      {
+       "id": "gw310-1921",
+       "geo": {
+        "gw": [
+         310
+        ],
+        "rok": 1921
+       },
+       "kolor": "#ff7043",
+       "nazwa": "Węgry"
+      }
+     ]
+    }
+   ],
+   "snieg": false,
+   "wazna": true,
+   "en": {
+    "tytul": "Romania before and after the war",
+    "strony": [
+     {
+      "podpis": "Borders of 1914",
+      "obiekty": [
+       {
+        "id": "gw360-1914",
+        "geo": {
+         "gw": [
+          360
+         ],
+         "rok": 1914
+        },
+        "kolor": "#ffd740",
+        "nazwa": "Romania",
+        "gdzie": [
+         44.6,
+         25.6
+        ]
+       },
+       {
+        "id": "gw300-1914",
+        "geo": {
+         "gw": [
+          300
+         ],
+         "rok": 1914
+        },
+        "kolor": "#ffb300",
+        "nazwa": "Austria-Hungary",
+        "gdzie": [
+         47,
+         20.6
+        ]
+       },
+       {
+        "id": "gw365-1914",
+        "geo": {
+         "gw": [
+          365
+         ],
+         "rok": 1914
+        },
+        "kolor": "#e5534b",
+        "nazwa": "Russia",
+        "gdzie": [
+         48.4,
+         29.6
+        ]
+       }
+      ]
+     },
+     {
+      "podpis": "Borders of 1921",
+      "obiekty": [
+       {
+        "id": "gw360-1921",
+        "geo": {
+         "gw": [
+          360
+         ],
+         "rok": 1921
+        },
+        "kolor": "#ffd740",
+        "nazwa": "Romania",
+        "gdzie": [
+         45.8,
+         25
+        ]
+       },
+       {
+        "id": "gw310-1921",
+        "geo": {
+         "gw": [
+          310
+         ],
+         "rok": 1921
+        },
+        "kolor": "#ff7043",
+        "nazwa": "Hungary"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "bilans",
+   "tytul": "Od klęski do Wielkiej Rumunii",
+   "podtytul": "1917–1918",
+   "punkty": [
+    "Mărășești | Rumuni tracą ponad 27 tys. ludzi, Niemcy się zatrzymują",
+    "Pokój | Dobrudża stracona, ropa w dzierżawie na 90 lat",
+    "Powrót | 10 listopada 1918 r. znów po stronie Ententy",
+    "Zjednoczenie | Besarabia, Bukowina i Siedmiogród"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "From defeat to Greater Romania",
+    "podtytul": "1917–1918",
+    "punkty": [
+     "Mărășești | The Romanians lose more than 27,000 men; the Germans are stopped",
+     "Peace | Dobruja lost, oil leased for 90 years",
+     "Return | On 10 November 1918 back on the Entente's side",
+     "Union | Bessarabia, Bukovina and Transylvania"
+    ]
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Większy kraj",
+   "punkty": [
+    "VIII 1919 | Rumuni w Budapeszcie",
+    "VI 1920 | Traktat w Trianon potwierdza utratę Siedmiogrodu przez Węgry",
+    "VIII 1920 | Powstaje Mała Ententa"
+   ],
+   "tekst": "Rumunia kończy wojnę ponad dwa razy większa. Sąsiedzi nie pogodzą się z tą zmianą.",
+   "zrodlo": "opisy wydarzeń w tej i następnych kronikach serii",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
+   "wazna": true,
+   "en": {
+    "rozdzial": "What came later",
+    "podtytul": "What came later",
+    "tytul": "A bigger country",
+    "punkty": [
+     "Aug 1919 | The Romanians in Budapest",
+     "Jun 1920 | The Treaty of Trianon confirms Hungary's loss of Transylvania",
+     "Aug 1920 | The Little Entente is founded"
+    ],
+    "tekst": "Romania ends the war more than twice as big. Its neighbours will not accept the change.",
+    "zrodlo": "event descriptions in this and the following chronicles of the series"
+   }
+  },
+  {
+   "typ": "kolejnosc",
+   "tytul": "Co było pierwsze?",
+   "polecenie": "Ułóż wydarzenia od najwcześniejszego.",
+   "wydarzenia": [
+    "27 sierpnia 1916 | Rumunia przystępuje do wojny",
+    "2 września 1916 | Bitwa pod Turtucaią",
+    "26 września 1916 | Bitwa pod Sybinem",
+    "6 grudnia 1916 | Państwa centralne zajmują Bukareszt",
+    "6 sierpnia 1917 | Bitwa pod Mărășești",
+    "7 maja 1918 | Pokój Rumunii z państwami centralnymi w Bukareszcie",
+    "1 grudnia 1918 | Zgromadzenie w Alba Iulia: Siedmiogród łączy się z Rumunią"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "What came first?",
+    "polecenie": "Arrange the events from the earliest.",
+    "wydarzenia": [
+     "27 August 1916 | Romania enters the war",
+     "2 September 1916 | The Battle of Turtucaia",
+     "26 September 1916 | The Battle of Sibiu",
+     "6 December 1916 | The Central Powers take Bucharest",
+     "6 August 1917 | The Battle of Mărășești",
+     "7 May 1918 | Romania makes peace with the Central Powers in Bucharest",
+     "1 December 1918 | The assembly at Alba Iulia: Transylvania unites with Romania"
+    ]
+   }
+  },
+  {
+   "typ": "gra",
+   "tytul": "Gra na mapie",
+   "polecenie": "Pokaż najważniejsze miejsca rumuńskiej wojny.",
+   "srodek": [
+    45.61,
+    25.58
+   ],
+   "zoom": 7,
+   "elementy": [
+    {
+     "nazwa": "Bukareszt",
+     "gdzie": [
+      44.43,
+      26.1
+     ]
+    },
+    {
+     "nazwa": "Jassy",
+     "gdzie": [
+      47.16,
+      27.59
+     ]
+    },
+    {
+     "nazwa": "Turtucaia",
+     "gdzie": [
+      44.05,
+      26.61
+     ]
+    },
+    {
+     "nazwa": "Ploeszti",
+     "gdzie": [
+      44.94,
+      26.03
+     ]
+    },
+    {
+     "nazwa": "Alba Iulia",
+     "gdzie": [
+      46.07,
+      23.57
+     ]
+    },
+    {
+     "nazwa": "Mărășești",
+     "gdzie": [
+      45.88,
+      27.23
+     ]
+    }
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "Map game",
+    "polecenie": "Show the key places of Romania's war.",
+    "elementy": [
+     {
+      "nazwa": "Bucharest"
+     },
+     {
+      "nazwa": "Iași"
+     },
+     {
+      "nazwa": "Turtucaia"
+     },
+     {
+      "nazwa": "Ploiești"
+     },
+     {
+      "nazwa": "Alba Iulia"
+     },
+     {
+      "nazwa": "Mărășești"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Czego chce Rumunia, wchodząc do wojny?",
+     "odpowiedzi": [
+      "Konstantynopola",
+      "Krymu",
+      "Siedmiogrodu"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Obiecuje go jej tajny traktat z Ententą."
+    },
+    {
+     "pytanie": "Dlaczego załoga Turtucai trafia do niewoli?",
+     "odpowiedzi": [
+      "Zabrakło chleba",
+      "Za plecami ma Dunaj bez mostu",
+      "Zdradził ją król"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Do niewoli idzie 28,5 tys. żołnierzy."
+    },
+    {
+     "pytanie": "Jak Niemcy zajmują Bukareszt?",
+     "odpowiedzi": [
+      "Bez walki",
+      "Po rocznym oblężeniu",
+      "Desantem z morza"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Część żołnierzy wsiada do tramwajów."
+    },
+    {
+     "pytanie": "Jakie hasło wiąże się z bitwą pod Mărășești?",
+     "odpowiedzi": [
+      "„Plecami do muru”",
+      "„Bóg z nami”",
+      "„Tędy się nie przechodzi”"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Rumuni i Rosjanie zatrzymują tam Niemców."
+    },
+    {
+     "pytanie": "Co uchwala zgromadzenie w Alba Iulia?",
+     "odpowiedzi": [
+      "Wojnę z Rosją",
+      "Połączenie Siedmiogrodu z Rumunią",
+      "Powrót monarchii w Austrii"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Głosuje za tym 1228 delegatów."
+    }
+   ],
+   "en": {
+    "tytul": "Check yourself",
+    "pytania": [
+     {
+      "pytanie": "What does Romania want when it enters the war?",
+      "odpowiedzi": [
+       "Constantinople",
+       "Crimea",
+       "Transylvania"
+      ],
+      "wyjasnienie": "A secret treaty with the Entente promises it."
+     },
+     {
+      "pytanie": "Why is the garrison of Turtucaia captured?",
+      "odpowiedzi": [
+       "Bread runs out",
+       "It has the Danube behind it and no bridge",
+       "The king betrays it"
+      ],
+      "wyjasnienie": "28,500 soldiers go into captivity."
+     },
+     {
+      "pytanie": "How do the Germans take Bucharest?",
+      "odpowiedzi": [
+       "Without a fight",
+       "After a year's siege",
+       "By a landing from the sea"
+      ],
+      "wyjasnienie": "Some of the soldiers board the trams."
+     },
+     {
+      "pytanie": "Which slogan is linked with the Battle of Mărășești?",
+      "odpowiedzi": [
+       "“Backs to the wall”",
+       "“God with us”",
+       "“They shall not pass here”"
+      ],
+      "wyjasnienie": "The Romanians and Russians stop the Germans there."
+     },
+     {
+      "pytanie": "What does the assembly at Alba Iulia decide?",
+      "odpowiedzi": [
+       "War with Russia",
+       "The union of Transylvania with Romania",
+       "The monarchy's return in Austria"
+      ],
+      "wyjasnienie": "1,228 delegates vote for it."
+     }
+    ]
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "napisy",
+   "kalendarz": false,
+   "wazna": true,
+   "czas": 20
+  }
+ ],
+ "pytaniaOtwarte": [
+  "Dlaczego Rumunia przegrała kampanię 1916 r., choć atakowała pierwsza?",
+  "Co zadecydowało, że przegrane państwo skończyło wojnę ze zdobyczami?"
+ ],
+ "en": {
+  "tytul": "Romania",
+  "slownik": [
+   "Transylvania | a region ringed by the Carpathians, in the Kingdom of Hungary until 1918",
+   "lease, leases, leased | handing over for use for a fixed time"
+  ],
+  "pytaniaOtwarte": [
+   "Why did Romania lose the campaign of 1916 although it attacked first?",
+   "What made it possible for a defeated country to end the war with gains?"
+  ],
+  "wlasne": {
+   "iw137-1-2": {
+    "nazwa": "Romania's treaty of alliance with the Entente"
+   },
+   "iw137-1-4": {
+    "nazwa": "Romania enters the war"
+   },
+   "iw137-1-1": {
+    "nazwa": "Gen. Zayonchkovsky's Russians → Dobruja"
+   },
+   "iw137-1-3": {
+    "nazwa": "The Romanians → Transylvania"
+   },
+   "iw137-1-5": {
+    "nazwa": "The Battle of Turtucaia"
+   },
+   "iw137-1-6": {
+    "nazwa": "The Battle of Dobrich (Bazargic)"
+   },
+   "iw137-1-7": {
+    "nazwa": "The First Battle of Cobadin"
+   },
+   "iw137-1-8": {
+    "nazwa": "The Battle of Sibiu"
+   },
+   "iw137-1-9": {
+    "nazwa": "The Romanians → across the Danube at Flămânda and back"
+   },
+   "iw137-1-10": {
+    "nazwa": "The Battle of Brașov"
+   },
+   "iw137-1-11": {
+    "nazwa": "The fighting for the Carpathian passes"
+   },
+   "iw137-1-12": {
+    "nazwa": "The Second Battle of Cobadin and the fall of Constanța"
+   },
+   "iw137-1-13": {
+    "nazwa": "The battles of the Jiu"
+   },
+   "iw137-1-14": {
+    "nazwa": "Gen. von Falkenhayn's 9th Army → through the Carpathians to Bucharest"
+   },
+   "iw137-1-16": {
+    "nazwa": "Mackensen's troops → across the Danube at Zimnicea to Bucharest"
+   },
+   "iw137-1-17": {
+    "nazwa": "The Romanian government, court and offices → Iași"
+   },
+   "iw137-1-15": {
+    "nazwa": "The destruction of the Romanian oilfields"
+   },
+   "iw137-1-18": {
+    "nazwa": "The Battle of the Argeș"
+   },
+   "iw137-1-21": {
+    "nazwa": "Romanians and Russians → retreat to the Siret"
+   },
+   "iw137-1-19": {
+    "nazwa": "The Central Powers take Bucharest"
+   },
+   "iw137-1-20": {
+    "nazwa": "Romania's gold and treasures in Moscow"
+   },
+   "iw137-1-22": {
+    "nazwa": "The Ciurea rail disaster"
+   },
+   "iw137-2-1": {
+    "nazwa": "Gen. Berthelot's mission and the rebuilding of the army"
+   },
+   "iw137-2-2": {
+    "nazwa": "The Battle of Mărăști"
+   },
+   "iw137-2-3": {
+    "nazwa": "The Battle of Mărășești"
+   },
+   "iw137-2-4": {
+    "nazwa": "The Battle of Oituz"
+   },
+   "iw137-2-5": {
+    "nazwa": "The armistice of Focșani"
+   },
+   "iw137-2-6": {
+    "nazwa": "Romanian troops → Bessarabia"
+   },
+   "iw137-2-7": {
+    "nazwa": "Bessarabia unites with Romania"
+   },
+   "iw137-2-8": {
+    "nazwa": "Romania makes peace with the Central Powers in Bucharest"
+   },
+   "iw137-2-10": {
+    "nazwa": "The Romanians → Bukovina and Transylvania"
+   },
+   "iw137-2-9": {
+    "nazwa": "Romania returns to the war"
+   },
+   "iw137-2-11": {
+    "nazwa": "The assembly at Alba Iulia: Transylvania unites with Romania"
+   }
+  }
+ },
+ "materialy": [
+  {
+   "rodzaj": "portret",
+   "osoba": "ion-i-c-bratianu",
+   "tytul": "Ion Brătianu, premier Rumunii",
+   "szukaj": "Ion Brătianu",
+   "kroki": [
+    "iw137-1-2"
+   ],
+   "id": "m1",
+   "gotowe": "studio/kroniki/media/portret-os-ion-i-c-bratianu.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "ferdynand-i-koburg",
+   "tytul": "Ferdynand I, król Rumunii",
+   "szukaj": "Ferdynand I",
+   "kroki": [
+    "iw137-1-4"
+   ],
+   "id": "m2",
+   "gotowe": "studio/kroniki/media/portret-os-ferdynand-i-koburg.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "andriej-zajonczkowski",
+   "tytul": "Andriej Zajonczkowski, dowódca rosyjskiego 47. Korpusu Armijnego",
+   "szukaj": "Andriej Zajonczkowski",
+   "kroki": [
+    "iw137-1-1"
+   ],
+   "id": "m3",
+   "gotowe": "studio/kroniki/media/portret-os-andriej-zajonczkowski.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "august-von-mackensen",
+   "tytul": "August von Mackensen, niemiecki feldmarszałek",
+   "szukaj": "August von Mackensen",
+   "kroki": [
+    "iw137-1-12"
+   ],
+   "id": "m4",
+   "gotowe": "studio/kroniki/media/portret-os-august-von-mackensen.png"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "viktor-kuhne",
+   "tytul": "Viktor Kühne, dowódca niemieckiej grupy uderzeniowej",
+   "szukaj": "Viktor Kühne",
+   "kroki": [
+    "iw137-1-13"
+   ],
+   "id": "m5",
+   "gotowe": "studio/kroniki/media/portret-os-viktor-kuhne.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "erich-von-falkenhayn",
+   "tytul": "Erich von Falkenhayn, dowódca niemieckiej 9. Armii",
+   "szukaj": "Erich von Falkenhayn",
+   "kroki": [
+    "iw137-1-14"
+   ],
+   "id": "m6",
+   "gotowe": "studio/kroniki/media/portret-os-erich-von-falkenhayn.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "robert-kosch",
+   "tytul": "Robert Kosch, dowódca Armii Dunajskiej",
+   "szukaj": "Robert Kosch",
+   "kroki": [
+    "iw137-1-16"
+   ],
+   "id": "m7",
+   "gotowe": "studio/kroniki/media/portret-os-robert-kosch.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "constantin-prezan",
+   "tytul": "Constantin Prezan, dowódca rumuńskiej grupy armii",
+   "szukaj": "Constantin Prezan",
+   "kroki": [
+    "iw137-1-18"
+   ],
+   "id": "m8",
+   "gotowe": "studio/kroniki/media/portret-os-constantin-prezan.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "henri-mathias-berthelot",
+   "tytul": "Henri Berthelot, szef francuskiej misji wojskowej",
+   "szukaj": "Henri Berthelot",
+   "kroki": [
+    "iw137-2-1"
+   ],
+   "id": "m9",
+   "gotowe": "studio/kroniki/media/portret-os-henri-mathias-berthelot.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "alexandru-averescu",
+   "tytul": "Alexandru Averescu, dowódca rumuńskiej 2. Armii",
+   "szukaj": "Alexandru Averescu",
+   "kroki": [
+    "iw137-2-2"
+   ],
+   "id": "m10",
+   "gotowe": "studio/kroniki/media/portret-os-alexandru-averescu.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "eremia-grigorescu",
+   "tytul": "Eremia Grigorescu, dowódca rumuńskiej 1. Armii",
+   "szukaj": "Eremia Grigorescu",
+   "kroki": [
+    "iw137-2-3"
+   ],
+   "id": "m11",
+   "gotowe": "studio/kroniki/media/portret-os-eremia-grigorescu.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "alexandru-marghiloman",
+   "tytul": "Alexandru Marghiloman, premier Rumunii",
+   "szukaj": "Alexandru Marghiloman",
+   "kroki": [
+    "iw137-2-8"
+   ],
+   "id": "m12",
+   "gotowe": "studio/kroniki/media/portret-os-alexandru-marghiloman.jpg"
+  }
+ ]
+}

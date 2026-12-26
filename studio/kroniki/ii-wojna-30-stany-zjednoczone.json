@@ -23,16 +23,10 @@
    "tytul": "Franklin D. Roosevelt",
    "szukaj": "Franklin D. Roosevelt 1941",
    "kroki": [
-    "w30-1-1",
-    "w30-1-2",
-    "w30-1-6",
-    "w30-1-7",
-    "w30-1-8",
-    "w30-3-2",
-    "w30-3-9",
-    "w30-3-11"
+    "w30-1-1"
    ],
-   "id": "m1"
+   "id": "m1",
+   "gotowe": "studio/kroniki/media/portret-roosevelt.jpg"
   },
   {
    "rodzaj": "portret",
@@ -40,10 +34,10 @@
    "tytul": "Winston Churchill",
    "szukaj": "Winston Churchill 1941",
    "kroki": [
-    "w30-1-4",
-    "w30-4-5"
+    "w30-1-4"
    ],
-   "id": "m2"
+   "id": "m2",
+   "gotowe": "studio/kroniki/media/portret-churchill.jpg"
   },
   {
    "rodzaj": "portret",
@@ -53,17 +47,8 @@
    "kroki": [
     "w30-1-15"
    ],
-   "id": "m3"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "michal",
-   "tytul": "król Michał I",
-   "szukaj": "Michael I of Romania 1944",
-   "kroki": [
-    "w30-2-1"
-   ],
-   "id": "m4"
+   "id": "m3",
+   "gotowe": "studio/kroniki/media/portret-lindbergh.jpg"
   },
   {
    "rodzaj": "portret",
@@ -73,17 +58,8 @@
    "kroki": [
     "w30-2-1"
    ],
-   "id": "m5"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "leopold3",
-   "tytul": "król Leopold III",
-   "szukaj": "Leopold III of Belgium",
-   "kroki": [
-    "w30-3-2a"
-   ],
-   "id": "m6"
+   "id": "m5",
+   "gotowe": "studio/kroniki/media/portret-donitz.jpg"
   },
   {
    "rodzaj": "portret",
@@ -93,7 +69,8 @@
    "kroki": [
     "w30-3-14"
    ],
-   "id": "m7"
+   "id": "m7",
+   "gotowe": "studio/kroniki/media/portret-truman.jpg"
   },
   {
    "rodzaj": "portret",
@@ -103,7 +80,8 @@
    "kroki": [
     "w30-4-1"
    ],
-   "id": "m8"
+   "id": "m8",
+   "gotowe": "studio/kroniki/media/portret-einstein.jpg"
   },
   {
    "rodzaj": "portret",
@@ -111,9 +89,10 @@
    "tytul": "gen. Leslie Groves",
    "szukaj": "Leslie Groves",
    "kroki": [
-    "w30-4-2"
+    "w30-4-4"
    ],
-   "id": "m9"
+   "id": "m9",
+   "gotowe": "studio/kroniki/media/portret-groves.jpg"
   },
   {
    "rodzaj": "portret",
@@ -121,9 +100,10 @@
    "tytul": "Robert Oppenheimer",
    "szukaj": "Robert Oppenheimer",
    "kroki": [
-    "w30-4-4"
+    "w30-4-2"
    ],
-   "id": "m10"
+   "id": "m10",
+   "gotowe": "studio/kroniki/media/portret-oppenheimer.jpg"
   },
   {
    "rodzaj": "portret",
@@ -133,8 +113,19 @@
    "kroki": [
     "w30-4-3"
    ],
-   "id": "m11"
+   "id": "m11",
+   "gotowe": "studio/kroniki/media/portret-fermi.jpg"
   }
+ ],
+ "slownik": [
+  "neutralność, neutralnie | niemieszanie się do wojny",
+  "niszczyciel, niszczycieli | szybki okręt, który osłania większe",
+  "U-Boot, U-Booty | niemiecki okręt podwodny",
+  "pobór | przymusowe wzięcie do wojska",
+  "sabotażystów | ludzie wysłani, żeby coś zniszczyć",
+  "reaktor, reaktora | urządzenie, w którym rozpad uranu daje energię",
+  "zasiłek | pieniądze od państwa na trudny czas",
+  "FBI | amerykańska policja federalna"
  ],
  "wlasne": [
   {
@@ -350,16 +341,16 @@
      -79.93
     ],
     [
-     40.0,
-     -68.0
+     40,
+     -68
     ],
     [
      47.3,
-     -54.0
+     -54
     ],
     [
-     58.0,
-     -38.0
+     58,
+     -38
     ],
     [
      64.15,
@@ -458,7 +449,7 @@
    "pkt": [
     [
      40.3,
-     -72.0
+     -72
     ],
     [
      38.5,
@@ -867,7 +858,7 @@
    "nazwa": "Wyrok w sprawie Korematsu",
    "data": "18 grudnia 1944 r.",
    "lat": 38.89,
-   "lng": -77.0,
+   "lng": -77,
    "symbol": "stol",
    "kolor": "#ffd740",
    "panstwa": [
@@ -979,7 +970,7 @@
    "nazwa": "Utworzenie Projektu Manhattan",
    "data": "13 sierpnia 1942 r.",
    "lat": 40.71,
-   "lng": -74.0,
+   "lng": -74,
    "symbol": "atom",
    "kolor": "#ea80fc",
    "panstwa": [
@@ -1094,8 +1085,8 @@
   {
    "typ": "kamera",
    "srodek": [
-    39.0,
-    -95.0
+    39,
+    -95
    ],
    "zoom": 4.4,
    "lot": 0,
@@ -1261,8 +1252,8 @@
   {
    "typ": "kamera",
    "srodek": [
-    40.0,
-    -70.0
+    40,
+    -70
    ],
    "zoom": 4.6,
    "lot": 2.2
@@ -1272,7 +1263,12 @@
    "id": "w30-1-1",
    "tekst": "Prezydent mówi: nie weźmiemy udziału w tej wojnie. Dodaje jednak, że nie każe nikomu myśleć neutralnie.",
    "kalendarz": "5 września 1939",
-   "wazna": true
+   "wazna": true,
+   "efekt": "telegraf",
+   "portret": "studio/kroniki/media/portret-roosevelt.jpg",
+   "portretPodpis": "prezydent Franklin D. Roosevelt",
+   "portretZrodlo": "Leon Perskie · Wikimedia Commons, CC BY 2.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:FDR_1944_Color_Portrait.jpg"
   },
   {
    "typ": "film",
@@ -1299,24 +1295,33 @@
    "kamera": true,
    "zoom": 5.2,
    "kalendarz": "19 lipca 1940",
-   "wazna": true
+   "wazna": true,
+   "licznik": {
+    "do": 1325000,
+    "opis": "ton nowych okrętów bojowych"
+   }
   },
   {
    "typ": "obiekt",
    "id": "w30-1-4",
    "tekst": "50 starych niszczycieli za bazy na wyspach. Churchill bardzo ich potrzebuje.",
    "kamera": true,
-   "zoom": 5.0,
+   "zoom": 5,
    "kalendarz": "2 września 1940",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-churchill.jpg",
+   "portretPodpis": "premier Winston Churchill",
+   "portretZrodlo": "brytyjskie Ministerstwo Informacji · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Winston_Churchill_C3519635.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w30-1-5",
    "tekst": "Pierwszy pobór w czasie pokoju. Zapisuje się ponad 16 milionów mężczyzn.",
    "kamera": true,
-   "zoom": 5.0,
-   "kalendarz": "16 września 1940"
+   "zoom": 5,
+   "kalendarz": "16 września 1940",
+   "odglosy": "tlum"
   },
   {
    "typ": "obiekt",
@@ -1329,7 +1334,8 @@
    "id": "w30-1-7",
    "tekst": "Prezydent mówi przez radio: musimy być „arsenałem demokracji”.",
    "kalendarz": "29 grudnia 1940",
-   "wazna": true
+   "wazna": true,
+   "efekt": "telegraf"
   },
   {
    "typ": "obiekt",
@@ -1357,24 +1363,27 @@
    "id": "w30-1-11",
    "tekst": "Prezydent ogłasza: grozi nam niebezpieczeństwo. Kraj przestawia się na wojnę.",
    "kamera": true,
-   "zoom": 5.0,
-   "kalendarz": "27 maja 1941"
+   "zoom": 5,
+   "kalendarz": "27 maja 1941",
+   "efekt": "syrena"
   },
   {
    "typ": "obiekt",
    "id": "w30-1-13",
    "tekst": "Amerykańscy żołnierze płyną pilnować wyspy na Atlantyku, choć ich kraj nadal nie walczy.",
    "kamera": true,
-   "zoom": 4.0,
+   "zoom": 4,
    "kalendarz": "22 czerwca 1941",
-   "wazna": true
+   "wazna": true,
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
    "id": "w30-1-12",
    "tekst": "Czarni robotnicy grożą marszem na Waszyngton. Prezydent otwiera im drzwi fabryk.",
    "kamera": true,
-   "zoom": 5.0,
+   "zoom": 5,
    "kalendarz": "25 czerwca 1941",
    "wazna": true
   },
@@ -1384,16 +1393,23 @@
    "tekst": "Niszczyciel i U-Boot strzelają do siebie pierwszy raz. Nikt nie ginie.",
    "kamera": true,
    "zoom": 4.6,
-   "kalendarz": "4 września 1941"
+   "kalendarz": "4 września 1941",
+   "efekt": "wybuch",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
    "id": "w30-1-15",
    "tekst": "Słynny lotnik oskarża Żydów o pchanie kraju do wojny. Wielu Amerykanów jest oburzonych.",
    "kamera": true,
-   "zoom": 5.0,
+   "zoom": 5,
    "kalendarz": "11 września 1941",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum",
+   "portret": "studio/kroniki/media/portret-lindbergh.jpg",
+   "portretPodpis": "Charles Lindbergh",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Col_Charles_Lindbergh,_original,_hec.21329.jpg"
   },
   {
    "typ": "obiekt",
@@ -1402,7 +1418,10 @@
    "kamera": true,
    "zoom": 4.4,
    "kalendarz": "31 października 1941",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch",
+   "odglosy": "morze",
+   "muzyka": "zalobna"
   },
   {
    "typ": "plansza",
@@ -1415,7 +1434,8 @@
     "11 grudnia | Niemcy i Włochy wypowiadają wojnę USA",
     "Plan | Najpierw Niemcy"
    ],
-   "kalendarz": false
+   "kalendarz": false,
+   "muzyka": "glowna"
   },
   {
    "typ": "wyczysc",
@@ -1434,8 +1454,8 @@
   {
    "typ": "kamera",
    "srodek": [
-    35.0,
-    -85.0
+    35,
+    -85
    ],
    "zoom": 4.6,
    "lot": 2.2
@@ -1586,7 +1606,13 @@
    "id": "w30-2-1",
    "tekst": "Miasta świecą światłami, a na ich tle widać statki. U-Booty topią je prawie bez przeszkód.",
    "kalendarz": "11 stycznia 1942",
-   "wazna": true
+   "wazna": true,
+   "zeton": "okret",
+   "odglosy": "morze",
+   "portret": "studio/kroniki/media/portret-donitz.jpg",
+   "portretPodpis": "adm. Karl Dönitz",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Karl_D%C3%B6nitz.jpg"
   },
   {
    "typ": "obiekt",
@@ -1595,15 +1621,20 @@
    "kamera": true,
    "zoom": 5.6,
    "kalendarz": "24 lutego 1942",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "reflektor": true,
+   "efekt": "syrena"
   },
   {
    "typ": "obiekt",
    "id": "w30-2-3",
    "tekst": "Płoną zbiornikowce z ropą z Teksasu. W 2001 roku znaleziono tu wrak U-Boota.",
    "kamera": true,
-   "zoom": 5.0,
-   "kalendarz": "4 maja 1942"
+   "zoom": 5,
+   "kalendarz": "4 maja 1942",
+   "efekt": "wybuch",
+   "odglosy": "morze"
   },
   {
    "typ": "kamera",
@@ -1620,7 +1651,8 @@
    "tekst": "Ośmiu sabotażystów wychodzi nocą na plażę. Jeden z nich sam dzwoni do FBI.",
    "kamera": false,
    "kalendarz": "13 czerwca 1942",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -1637,7 +1669,8 @@
    "kamera": true,
    "zoom": 5.4,
    "kalendarz": "5 maja 1945",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
@@ -1645,7 +1678,10 @@
    "tekst": "Tuż przed końcem wojny U-Boot topi jeszcze jeden statek i sam ginie.",
    "kamera": true,
    "zoom": 5.6,
-   "kalendarz": "5 maja 1945"
+   "kalendarz": "5 maja 1945",
+   "muzyka": "bitwa",
+   "efekt": "wybuch",
+   "odglosy": "morze"
   },
   {
    "typ": "wyczysc",
@@ -1664,8 +1700,8 @@
   {
    "typ": "kamera",
    "srodek": [
-    39.0,
-    -98.0
+    39,
+    -98
    ],
    "zoom": 4.4,
    "lot": 2.2
@@ -1675,9 +1711,10 @@
    "id": "w30-3-5",
    "tekst": "Miliony kobiet budują samoloty, statki i czołgi. Ich symbolem jest nitowaczka Rosie.",
    "kamera": true,
-   "zoom": 5.0,
+   "zoom": 5,
    "kalendarz": "1 stycznia 1942",
-   "wazna": true
+   "wazna": true,
+   "efekt": "samoloty"
   },
   {
    "typ": "zdjecie",
@@ -1692,9 +1729,10 @@
    "id": "w30-3-1",
    "tekst": "Nowy urząd decyduje, co wolno produkować. Fabryki aut przechodzą na czołgi i samoloty.",
    "kamera": true,
-   "zoom": 5.0,
+   "zoom": 5,
    "kalendarz": "16 stycznia 1942",
-   "wazna": true
+   "wazna": true,
+   "efekt": "czolgi"
   },
   {
    "typ": "zdjecie",
@@ -1725,7 +1763,9 @@
    "tekst": "Saperzy budują w osiem miesięcy drogę przez góry i bagna, długą na 2,5 tysiąca kilometrów.",
    "kamera": true,
    "zoom": 4.4,
-   "kalendarz": "8 marca 1942"
+   "kalendarz": "8 marca 1942",
+   "snieg": false,
+   "odglosy": "silniki"
   },
   {
    "typ": "zdjecie",
@@ -1750,7 +1790,10 @@
    "tekst": "Ponad 110 tysięcy ludzi trafia za druty. Wolno im zabrać tyle, ile uniosą.",
    "kamera": false,
    "kalendarz": "24 marca 1942",
-   "wazna": true
+   "wazna": true,
+   "zeton": "walizka",
+   "efekt": "pociag",
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
@@ -1770,18 +1813,27 @@
   },
   {
    "typ": "zdjecie",
+   "plik": "studio/kroniki/media/rodzina-mochida-1942.jpg",
+   "tytul": "Rodzina Mochida czeka na autobus",
+   "podpis": "Hayward w Kalifornii, 8 maja 1942 r. Każdy ma przypiętą kartkę z numerem.",
+   "zrodlo": "Dorothea Lange · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Photograph_of_Members_of_the_Mochida_Family_Awaiting_Evacuation_-_NARA_-_537505_-_Restoration.jpg"
+  },
+  {
+   "typ": "zdjecie",
    "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Manzanar_Relocation_Center%2C_Manzanar%2C_California._Street_scene_of_barrack_homes..._-_NARA_-_538128_-_restored.png?width=1280",
    "tytul": "Obóz Manzanar",
    "podpis": "Baraki na pustyni w Kalifornii, 3 lipca 1942 r.",
    "zrodlo": "Dorothea Lange · Wikimedia Commons, domena publiczna",
-   "link": "https://commons.wikimedia.org/wiki/File:Manzanar_Relocation_Center%2C_Manzanar%2C_California._Street_scene_of_barrack_homes..._-_NARA_-_538128_-_restored.png"
+   "link": "https://commons.wikimedia.org/wiki/File:Manzanar_Relocation_Center%2C_Manzanar%2C_California._Street_scene_of_barrack_homes..._-_NARA_-_538128_-_restored.png",
+   "muzyka": "marsz"
   },
   {
    "typ": "obiekt",
    "id": "w30-3-4",
    "tekst": "Meksykańscy robotnicy zbierają plony zamiast Amerykanów, którzy poszli na front.",
    "kamera": true,
-   "zoom": 5.0,
+   "zoom": 5,
    "kalendarz": "4 sierpnia 1942"
   },
   {
@@ -1790,7 +1842,8 @@
    "tekst": "Górnicy odkładają kilofy w środku wojny. Prezydent przejmuje kopalnie.",
    "kamera": true,
    "zoom": 5.2,
-   "kalendarz": "1 maja 1943"
+   "kalendarz": "1 maja 1943",
+   "odglosy": "tlum"
   },
   {
    "typ": "obiekt",
@@ -1798,7 +1851,8 @@
    "tekst": "Marynarze biją młodych Meksykanów za modne, szerokie garnitury. Policja zamyka pobitych.",
    "kamera": true,
    "zoom": 5.6,
-   "kalendarz": "3 czerwca 1943"
+   "kalendarz": "3 czerwca 1943",
+   "odglosy": "tlum"
   },
   {
    "typ": "obiekt",
@@ -1807,7 +1861,13 @@
    "kamera": true,
    "zoom": 5.4,
    "kalendarz": "20 czerwca 1943",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum",
+   "licznik": {
+    "do": 675,
+    "przed": "ok.",
+    "opis": "rannych"
+   }
   },
   {
    "typ": "obiekt",
@@ -1823,7 +1883,13 @@
    "kamera": true,
    "zoom": 5.6,
    "kalendarz": "17 lipca 1944",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch",
+   "licznik": {
+    "do": 5000,
+    "przed": "ponad",
+    "opis": "ton bomb i pocisków wybucha naraz"
+   }
   },
   {
    "typ": "zdjecie",
@@ -1846,13 +1912,18 @@
    "id": "w30-3-12",
    "tekst": "Sąd uznaje, że wysiedlenie Japończyków było zgodne z prawem. Po latach kraj przeprosi.",
    "kalendarz": "18 grudnia 1944",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-korematsu.jpg",
+   "portretPodpis": "Fred Korematsu",
+   "portretZrodlo": "rodzina Freda Korematsu · Wikimedia Commons, CC BY 2.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Fred_Korematsu.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w30-3-13",
    "tekst": "Samolot gubi się we mgle i wbija się w najwyższy budynek świata. Ginie 14 osób.",
-   "kalendarz": "28 lipca 1945"
+   "kalendarz": "28 lipca 1945",
+   "efekt": "samoloty"
   },
   {
    "typ": "zdjecie",
@@ -1866,7 +1937,11 @@
    "typ": "obiekt",
    "id": "w30-3-14",
    "tekst": "Wojna skończona, więc dostawy ustają z dnia na dzień. Brytyjczycy zostają bez pieniędzy.",
-   "kalendarz": "21 sierpnia 1945"
+   "kalendarz": "21 sierpnia 1945",
+   "portret": "studio/kroniki/media/portret-truman.jpg",
+   "portretPodpis": "prezydent Harry Truman",
+   "portretZrodlo": "Archiwum Narodowe USA · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:TRUMAN_58-766-06_(cropped).jpg"
   },
   {
    "typ": "plansza",
@@ -1898,8 +1973,8 @@
   {
    "typ": "kamera",
    "srodek": [
-    39.0,
-    -97.0
+    39,
+    -97
    ],
    "zoom": 4.4,
    "lot": 2.2
@@ -1909,9 +1984,14 @@
    "id": "w30-4-1",
    "tekst": "Słynny fizyk ostrzega prezydenta przed nową bombą. List napisał razem z Leo Szilardem.",
    "kamera": true,
-   "zoom": 5.0,
+   "zoom": 5,
    "kalendarz": "11 października 1939",
-   "wazna": true
+   "wazna": true,
+   "efekt": "telegraf",
+   "portret": "studio/kroniki/media/portret-einstein.jpg",
+   "portretPodpis": "Albert Einstein",
+   "portretZrodlo": "Oren Jack Turner · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg"
   },
   {
    "typ": "kamera",
@@ -1928,7 +2008,11 @@
    "tekst": "Radzieccy szpiedzy wiedzą o bombie prawie od początku.",
    "kamera": false,
    "kalendarz": "1 września 1941",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-fuchs.jpg",
+   "portretPodpis": "Klaus Fuchs",
+   "portretZrodlo": "Archiwum Narodowe Wielkiej Brytanii · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Klaus_Fuchs_-_police_photograph.jpg"
   },
   {
    "typ": "obiekt",
@@ -1943,9 +2027,13 @@
    "id": "w30-4-2",
    "tekst": "Wojsko przejmuje tajny program. Kosztuje on 2 miliardy dolarów.",
    "kamera": true,
-   "zoom": 5.0,
+   "zoom": 5,
    "kalendarz": "13 sierpnia 1942",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-oppenheimer.jpg",
+   "portretPodpis": "Robert Oppenheimer",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Oppenheimer_(cropped).jpg"
   },
   {
    "typ": "kamera",
@@ -1962,7 +2050,11 @@
    "tekst": "Powstają trzy tajne miasta, których nie ma na żadnej mapie. Robotnicy nie wiedzą, co budują.",
    "kamera": false,
    "kalendarz": "1 listopada 1942",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-groves.jpg",
+   "portretPodpis": "gen. Leslie Groves",
+   "portretZrodlo": "armia USA · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:LTG_Leslie_R._Groves_(cropped).jpg"
   },
   {
    "typ": "obiekt",
@@ -1995,7 +2087,16 @@
    "kamera": true,
    "zoom": 5.2,
    "kalendarz": "2 grudnia 1942",
-   "wazna": true
+   "wazna": true,
+   "licznik": {
+    "do": 350,
+    "przed": "ok.",
+    "opis": "ton grafitu w stosie"
+   },
+   "portret": "studio/kroniki/media/portret-fermi.jpg",
+   "portretPodpis": "Enrico Fermi",
+   "portretZrodlo": "Departament Energii USA · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Enrico_Fermi_1943-49.jpg"
   },
   {
    "typ": "zdjecie",
@@ -2010,7 +2111,7 @@
    "id": "w30-4-5",
    "tekst": "Amerykanie i Brytyjczycy znowu dzielą się tajemnicą. O bombie zdecydują wspólnie.",
    "kamera": true,
-   "zoom": 5.0,
+   "zoom": 5,
    "kalendarz": "19 sierpnia 1943"
   },
   {
@@ -2018,8 +2119,89 @@
    "id": "w30-4-6",
    "tekst": "Specjalny zespół szuka niemieckiej bomby. Okazuje się, że Niemcy byli daleko w tyle.",
    "kamera": true,
-   "zoom": 5.0,
-   "kalendarz": "1 grudnia 1943"
+   "zoom": 5,
+   "kalendarz": "1 grudnia 1943",
+   "licznik": {
+    "do": 1100,
+    "przed": "ok.",
+    "opis": "ton rudy uranu znajduje zespół w niemieckiej kopalni"
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Supermocarstwo",
+   "punkty": [
+    "IV 1948 | Plan Marshalla pomaga odbudować Europę",
+    "IV 1949 | Powstaje NATO",
+    "VIII 1949 | ZSRR ma własną bombę atomową",
+    "1954 | Sąd Najwyższy zakazuje osobnych szkół dla czarnych i białych",
+    "1988 | Ameryka przeprasza wysiedlonych Japończyków"
+   ],
+   "tekst": "Kraj, który nie chciał wojny, wyszedł z niej najsilniejszy na świecie.",
+   "zrodlo": "wydarzenia z mapy historycznej, lata 1948–1954; Civil Liberties Act z 1988 r. (National Archives, Waszyngton)",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
+   "wazna": true
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Co znaczyło „arsenał demokracji”?",
+     "odpowiedzi": [
+      "Ameryka da broń tym, którzy walczą z Hitlerem",
+      "Ameryka kupi broń w Europie",
+      "Muzeum w Waszyngtonie"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Roosevelt powiedział to przez radio w grudniu 1940 r."
+    },
+    {
+     "pytanie": "Kogo wysiedlono na mocy rozkazu nr 9066?",
+     "odpowiedzi": [
+      "Marynarzy",
+      "Mieszkańców japońskiego pochodzenia",
+      "Górników"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Ponad 110 tysięcy ludzi trafiło do obozów. Kraj przeprosił ich w 1988 r."
+    },
+    {
+     "pytanie": "Kim była „nitowaczka Rosie”?",
+     "odpowiedzi": [
+      "Szpiegiem",
+      "Aktorką z Paryża",
+      "Symbolem kobiet pracujących w fabrykach"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Kobiety budowały samoloty, statki i czołgi."
+    },
+    {
+     "pytanie": "Czym był Projekt Manhattan?",
+     "odpowiedzi": [
+      "Budową bomby atomowej",
+      "Planem miasta",
+      "Filmem"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Program kosztował 2 miliardy dolarów."
+    },
+    {
+     "pytanie": "Kto podpisał list ostrzegający prezydenta przed nową bombą?",
+     "odpowiedzi": [
+      "Lindbergh",
+      "Einstein",
+      "Korematsu"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "List napisał razem z Leo Szilardem."
+    }
+   ]
   },
   {
    "typ": "plansza",

@@ -28,7 +28,16 @@ export const FRONTY = [
   { id: 'wlochy', nazwa: 'Włochy 1943–1945' }, { id: '1944-zachod', nazwa: 'Front zachodni 1944' }, { id: '1945', nazwa: 'Niemcy 1945 (dwa fronty)' },
   { id: 'mandzuria', nazwa: 'Mandżuria 1931–1933' }, { id: 'chiny', nazwa: 'Chiny 1937–1945' }, { id: 'pacyfik', nazwa: 'Zasięg Japonii 1941–1945 (morze i ląd)' },
   { id: 'afryka-wschodnia', nazwa: 'Afryka Wschodnia 1940–1941 i Madagaskar 1942' }, { id: 'afryka-polnocna', nazwa: 'Afryka Północna 1940–1943' },
-  { id: '1941-bliski-wschod', nazwa: 'Irak, Syria i Iran 1941' }
+  { id: '1941-bliski-wschod', nazwa: 'Irak, Syria i Iran 1941' },
+  { id: 'i-wojna-zachod', nazwa: 'Front zachodni 1914–1918' }, { id: 'i-wojna-wschod', nazwa: 'Front wschodni 1914–1918' },
+  { id: 'i-wojna-wlochy', nazwa: 'Front włoski 1915–1918' }, { id: 'i-wojna-balkany', nazwa: 'Serbia, Czarnogóra i Macedonia 1914–1918' },
+  { id: 'i-wojna-rumunia', nazwa: 'Rumunia 1916–1918' }, { id: 'i-wojna-bliski-wschod', nazwa: 'Imperium Osmańskie 1914–1918 (Kaukaz, Mezopotamia, Palestyna, Hidżaz)' },
+  { id: 'polska-1919', nazwa: 'Polska i Rosja Radziecka 1919–1920' }, { id: 'rosja-1918', nazwa: 'Wojna domowa w Rosji 1918–1920 (biali)' },
+  { id: 'chiny-1946', nazwa: 'Chiny 1945–1950 (komuniści)' }, { id: 'korea', nazwa: 'Korea 1950–1953' },
+  { id: 'wietnam-1975', nazwa: 'Wietnam Południowy 1975' }, { id: 'izrael-1948', nazwa: 'Palestyna 1947–1949 (Izrael)' },
+  { id: 'izrael-1956-1973', nazwa: 'Izrael i sąsiedzi 1956–1973' }, { id: 'irak-iran', nazwa: 'Irak i Iran 1980–1988' },
+  { id: 'kuwejt-1990', nazwa: 'Kuwejt 1990–1991' }, { id: 'irak-2003', nazwa: 'Inwazja na Irak 2003' },
+  { id: 'panstwo-islamskie', nazwa: 'Państwo Islamskie 2014–2019' }, { id: 'syria-2024', nazwa: 'Syria, listopad i grudzień 2024' }
 ];
 
 const pliki = new Map();

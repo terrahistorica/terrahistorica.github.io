@@ -1,0 +1,822 @@
+{
+ "teczka": "my-lai-1968",
+ "zasada": "Każdy fakt: cytaty z co najmniej 3 niezależnych źródeł. „rozbieznosc” = źródła podają co innego.",
+ "zrodla": [
+  {
+   "nr": 1,
+   "opis": "„The Untold Story of My Lai”, „The Nation”.",
+   "link": "https://www.thenation.com/article/archive/the-untold-story-of-my-lai-how-and-why-the-official-investigation-covered-up-general-westmorelands-responsibility/"
+  },
+  {
+   "nr": 2,
+   "opis": "„War Criminal or Scapegoat: William Calley and the Enduring Memory of the My Lai Massacre”, Military.com.",
+   "link": "https://military.com/history/war-criminal-or-scapegoat-william-calley-and-enduring-memory-of-my-lai-massacre.html"
+  },
+  {
+   "nr": 3,
+   "opis": "„50 Years On, My Lai Massacre Remains A Gaping Wound”, NPR, 2018.",
+   "link": "https://www.npr.org/2018/03/16/594364462/my-lai-massacre-of-1968-continues-to-resonate-in-america"
+  },
+  {
+   "nr": 4,
+   "opis": "Podsumowanie raportu Peersa, Digital History, University of Houston.",
+   "link": "https://www.digitalhistory.uh.edu/active_learning/explorations/vietnam/peers_report.cfm"
+  },
+  {
+   "nr": 5,
+   "opis": "Wystąpienie Hugh Thompsona, Digital History, University of Houston.",
+   "link": "https://www.digitalhistory.uh.edu/active_learning/explorations/vietnam/h_thompson.cfm"
+  },
+  {
+   "nr": 6,
+   "opis": "„My Lai Massacre”, Digital History, University of Houston.",
+   "link": "https://www.digitalhistory.uh.edu/active_learning/explorations/vietnam/vietnam_mylai.cfm"
+  },
+  {
+   "nr": 7,
+   "opis": "„Charlie Company and the Massacre”, PBS American Experience.",
+   "link": "https://www.pbs.org/wgbh/americanexperience/features/my-lai-charlie-company-and-massacre"
+  },
+  {
+   "nr": 8,
+   "opis": "„Meet the Participants”, PBS American Experience.",
+   "link": "https://www.pbs.org/wgbh/americanexperience/features/my-lai-selected-men-involved-my-lai"
+  },
+  {
+   "nr": 9,
+   "opis": "„American Massacre of Vietnamese Civilians at My Lai Is Revealed”, EBSCO Research Starters.",
+   "link": "https://www.ebsco.com/research-starters/history/american-massacre-vietnamese-civilians-my-lai-revealed"
+  },
+  {
+   "nr": 10,
+   "opis": "„Calley Is Court-Martialed for My Lai Massacre”, EBSCO Research Starters.",
+   "link": "https://www.ebsco.com/research-starters/history/calley-court-martialed-my-lai-massacre"
+  },
+  {
+   "nr": 11,
+   "opis": "„William Calley Jr. and the My Lai Massacre”, New Georgia Encyclopedia.",
+   "link": "https://www.georgiaencyclopedia.org/articles/history-archaeology/william-calley-jr-and-my-lai-massacre"
+  },
+  {
+   "nr": 12,
+   "opis": "„Rights Breached, Responsibilities Neglected”, praca z fragmentami raportu Peersa, National History Day.",
+   "link": "https://site.nhd.org/40399153/Army_Cover_Up"
+  },
+  {
+   "nr": 13,
+   "opis": "„William Calley, convicted in My Lai massacre, dies”, „Los Angeles Times” za AOL, 2024.",
+   "link": "https://www.aol.com/news/william-calley-convicted-lai-massacre-164923005.html"
+  },
+  {
+   "nr": 14,
+   "opis": "„William Calley, who led My Lai massacre in Vietnam, has died”, NPR, 2024.",
+   "link": "https://www.npr.org/2024/07/30/g-s1-14339/william-calley-lai-massacre-vietnam-death-obituary"
+  },
+  {
+   "nr": 15,
+   "opis": "„William Calley Court-Martial: 1970”, Encyclopedia.com.",
+   "link": "https://www.encyclopedia.com/law/law-magazines/william-calley-court-martial-1970"
+  }
+ ],
+ "fakty": [
+  {
+   "gdzie": "wstęp",
+   "fakt": "16 marca 1968 roku rano kompania amerykańskich żołnierzy wchodzi do wsi Mỹ Lai. Spodziewa się oddziału Wietkongu.",
+   "dowody": [
+    {
+     "zrodlo": 6,
+     "cytat": "On the morning of March 16, 1968, soldiers of Charlie Company"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "expected to encounter two armed Viet Cong companies"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "the haven for the 48th Vietcong Battalion"
+    }
+   ]
+  },
+  {
+   "gdzie": "wstęp",
+   "fakt": "Zastaje kobiety, dzieci i starców.",
+   "dowody": [
+    {
+     "zrodlo": 6,
+     "cytat": "they saw no males of fighting age"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "violence against the unarmed villagers"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "These were infants, two-, three-, four-, five-year-olds, women, very old men, no draft-age people whatsoever"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "None of the Vietnamese is armed"
+    }
+   ]
+  },
+  {
+   "gdzie": "wstęp",
+   "fakt": "Przed południem setki z nich nie żyją.",
+   "dowody": [
+    {
+     "zrodlo": 6,
+     "cytat": "over the next three hours they killed as many as 504 Vietnamese civilians"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "Most eyewitnesses estimate the body count to have been between 350 and 500"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "Vietnamese government’s figure of 504"
+    }
+   ]
+  },
+  {
+   "gdzie": "wstęp",
+   "fakt": "Przez ponad rok armia ukrywa prawdę.",
+   "dowody": [
+    {
+     "zrodlo": 6,
+     "cytat": "The massacre was covered up until"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "covered up within the Americal Division for a year"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "attempted to prevent news of the massacre from reaching the press"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "officers who engineered the subsequent coverup"
+    }
+   ]
+  },
+  {
+   "gdzie": "Kompania, która traci ludzi",
+   "fakt": "Kompania C przyjechała do Wietnamu kilka miesięcy wcześniej. Od min i pułapek straciła wielu ludzi, choć wroga prawie nie widziała.",
+   "dowody": [
+    {
+     "zrodlo": 4,
+     "cytat": "received casualties from enemy fire, mines, and boobytraps"
+    },
+    {
+     "zrodlo": 6,
+     "cytat": "Charlie Company had suffered 28 casualties, including five dead"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "they have little direct contact"
+    }
+   ]
+  },
+  {
+   "gdzie": "Kompania, która traci ludzi",
+   "fakt": "Dwa dni przed akcją ginie lubiany sierżant.",
+   "dowody": [
+    {
+     "zrodlo": 6,
+     "cytat": "on March 14, a \"C\" Company squadron encountered a booby trap, killing a popular sergeant"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "the popular Sergeant George Cox is killed by a booby trap"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "a popular sergeant had been blown apart by a booby trap"
+    }
+   ]
+  },
+  {
+   "gdzie": "Rozkaz",
+   "fakt": "Kapitan Ernest Medina każe palić domy i zabijać zwierzęta.",
+   "dowody": [
+    {
+     "zrodlo": 4,
+     "cytat": "mention was also apparently made of the burning of dwellings"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "had instructed his officers to burn the houses and destroy the livestock, crops, and foodstuffs in My Lai"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "Medina encourages his men to destroy the crops and kill any livestock seen"
+    }
+   ]
+  },
+  {
+   "gdzie": "Rozkaz",
+   "fakt": "Czy kazał też zabijać ludzi? Część żołnierzy zeznała, że tak. Medina zaprzeczał.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "Medina later denied such statements"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "Medina denied it and was acquitted"
+    },
+    {
+     "zrodlo": 1,
+     "cytat": "he had orders to kill everybody that was in that village"
+    },
+    {
+     "zrodlo": 2,
+     "cytat": "a charge Medina denied and was later acquitted of"
+    }
+   ]
+  },
+  {
+   "gdzie": "Nikt nie strzela",
+   "fakt": "Po ostrzale artylerii śmigłowce wysadzają żołnierzy pod wsią. Oddziału Wietkongu tam nie ma.",
+   "dowody": [
+    {
+     "zrodlo": 6,
+     "cytat": "The unit met no resistance in My Lai"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "entered the village after a barrage of artillery and helicopter gunfire but could not find any Viet Cong"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "This intelligence will later prove faulty at best"
+    }
+   ]
+  },
+  {
+   "gdzie": "Nikt nie strzela",
+   "fakt": "Mimo to żołnierze zabijają ludzi i wrzucają granaty do domów i schronów.",
+   "dowody": [
+    {
+     "zrodlo": 6,
+     "cytat": "civilians were clubbed and stabbed"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "raped, shot, and burned their way through the area"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "They throw hand grenades into houses and bunkers and destroy livestock and crops"
+    }
+   ]
+  },
+  {
+   "gdzie": "Nikt nie strzela",
+   "fakt": "Gwałcą kobiety.",
+   "dowody": [
+    {
+     "zrodlo": 6,
+     "cytat": "Vietnamese women were raped"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "they raped and murdered"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "saw the American soldiers rape women"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "at least two rapes are committed"
+    }
+   ]
+  },
+  {
+   "gdzie": "Rów",
+   "fakt": "Dziesiątki mieszkańców zapędzono do rowu i zastrzelono.",
+   "dowody": [
+    {
+     "zrodlo": 6,
+     "cytat": "Some were lined up in a drainage ditch before being shot"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "soldiers herded villagers into an irrigation ditch and then shot and killed them"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "Lieutenant Calley reaches the drainage ditch into which the civilians had been herded and gives the order to start killing them"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "drainage ditch where dozens of villagers were huddled"
+    }
+   ]
+  },
+  {
+   "gdzie": "Rów",
+   "fakt": "Rozkaz wydał porucznik William Calley. Strzelał też sam.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "Calley took a weapon from one of his subordinates"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "gives the order to start killing them"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "Calley ordered his soldiers to aim their M-16 assault rifles into a drainage ditch"
+    }
+   ]
+  },
+  {
+   "gdzie": "Rów",
+   "fakt": "Nie wszyscy posłuchali. Kilku żołnierzy odmówiło strzelania.",
+   "dowody": [
+    {
+     "zrodlo": 6,
+     "cytat": "refused an order to fire his machine gun on people in a ditch"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "Seven of Calley's men refused to follow his orders"
+    },
+    {
+     "zrodlo": 15,
+     "cytat": "not everyone at My Lai that day blindly followed such outrageous orders"
+    }
+   ]
+  },
+  {
+   "gdzie": "Pilot",
+   "fakt": "Hugh Thompson widzi z góry stosy ciał. Ląduje między żołnierzami a grupą cywilów.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "noticed a large number of dead and dying civilians as he flew over the villages"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "we started noticing the large number of bodies everywhere"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "Thompson lands his craft between Charlie Company and the civilians"
+    }
+   ]
+  },
+  {
+   "gdzie": "Pilot",
+   "fakt": "Swojej załodze każe strzelać do Amerykanów, jeśli zaatakują tych ludzi.",
+   "dowody": [
+    {
+     "zrodlo": 6,
+     "cytat": "ordered his gunner to fire on any American who interfered"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "instructing his men to open fire on any soldier firing at the villagers"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "Thompson tells them to fire if the GI's begin shooting at the civilians"
+    }
+   ]
+  },
+  {
+   "gdzie": "Pilot",
+   "fakt": "Kilkunastu cywilów odlatuje w bezpieczne miejsce.",
+   "dowody": [
+    {
+     "zrodlo": 6,
+     "cytat": "in order to rescue Vietnamese women and children from the slaughter"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "Thompson rescued more than one dozen people and flew them to safety"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "fly nine or 10 civilians four miles away towards Quang Ngai City"
+    }
+   ]
+  },
+  {
+   "gdzie": "Raport o zwycięstwie",
+   "fakt": "Dowództwo ogłasza, że zabito 128 żołnierzy Wietkongu.",
+   "dowody": [
+    {
+     "zrodlo": 6,
+     "cytat": "claimed to have killed 128 Viet Cong"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "128 Viet Cong soldiers killed"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "The official Task Force report reported 128 Vietcong casualties"
+    }
+   ]
+  },
+  {
+   "gdzie": "Raport o zwycięstwie",
+   "fakt": "Broni zdobyto przy tym zaskakująco mało: trzy sztuki.",
+   "dowody": [
+    {
+     "zrodlo": 6,
+     "cytat": "the Brigade reported only 3 weapons captured"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "All of three enemy weapons were recovered"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "about the high body count and the low number of weapons"
+    }
+   ]
+  },
+  {
+   "gdzie": "Raport o zwycięstwie",
+   "fakt": "Rok później weteran Ron Ridenhour opisuje masakrę w listach do polityków i wojskowych.",
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "bringing the Massacre to"
+    },
+    {
+     "zrodlo": 6,
+     "cytat": "wrote letters to 30 congressional and military officials a year later"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "a letter from a Vietnam veteran, Ronald Ridenhour"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "letter written by Ronald Ridenhour"
+    }
+   ]
+  },
+  {
+   "gdzie": "Raport o zwycięstwie",
+   "fakt": "W listopadzie 1969 roku nagłaśnia ją dziennikarz Seymour Hersh.",
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "Seymour Hersh was the first to break the story of the My Lai Massacre"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "newspapers carried Seymour Hersh"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "He broke the story of My Lai in a three-part news report that began on November 13, 1969"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "the investigative journalist Seymour Hersh interviewed Calley"
+    }
+   ]
+  },
+  {
+   "gdzie": "Raport o zwycięstwie",
+   "fakt": "Do gazet trafiają zdjęcia wojskowego fotografa Rona Haeberle’a.",
+   "dowody": [
+    {
+     "zrodlo": 10,
+     "cytat": "photographs of the massacred victims were printed in Life magazine"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "Sergeant Ron Haeberle, an army photographer"
+    },
+    {
+     "zrodlo": 15,
+     "cytat": "coupled with Ronald Haeberle's photographs"
+    }
+   ]
+  },
+  {
+   "gdzie": "liczby",
+   "fakt": "Armia nie policzyła zabitych na miejscu. Podaje się dwie główne liczby.",
+   "dowody": [
+    {
+     "zrodlo": 4,
+     "cytat": "estimates that 347 Vietnamese residents"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "The Army chose not to conduct a definitive body count"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "Vietnamese government’s figure of 504"
+    }
+   ]
+  },
+  {
+   "gdzie": "tabela",
+   "fakt": "347",
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "census concluded that Charlie Company killed 347"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "The official death count by the U.S. Army is 347"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "puts the figure at 347 people"
+    }
+   ]
+  },
+  {
+   "gdzie": "tabela",
+   "fakt": "504",
+   "dowody": [
+    {
+     "zrodlo": 6,
+     "cytat": "as many as 504 Vietnamese civilians"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "engraved with the names of 504 persons"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "Vietnamese government’s figure of 504"
+    }
+   ]
+  },
+  {
+   "gdzie": "pod tabelą",
+   "fakt": "Większa liczba obejmuje też zabitych w sąsiednim przysiółku.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "in the hamlets of My Lai and My Khe"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "includes those killed in a neighboring hamlet"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "in My Lai and a neighboring community"
+    }
+   ]
+  },
+  {
+   "gdzie": "William Calley",
+   "fakt": "Skazany w 1971 roku za zabicie co najmniej 22 osób na dożywocie.",
+   "dowody": [
+    {
+     "zrodlo": 11,
+     "cytat": "guilty on twenty-two counts of premeditated murder"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "22"
+    },
+    {
+     "zrodlo": 15,
+     "cytat": "Verdict: Guilty Sentence: Life imprisonment"
+    }
+   ]
+  },
+  {
+   "gdzie": "William Calley",
+   "fakt": "Prezydent Nixon przeniósł go do aresztu domowego, a karę skracano. W 1974 roku wyszedł na wolność.",
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "released on parole on November 9, 1"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "placed under house arrest"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "In 1974, he was paroled"
+    },
+    {
+     "zrodlo": 15,
+     "cytat": "the Army announced that Lieutenant Calley had been paroled"
+    }
+   ]
+  },
+  {
+   "gdzie": "Ernest Medina",
+   "fakt": "Sąd wojskowy go uniewinnił.",
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "acquitted Ernest Medina of all charges"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "His superior officer was acquitted"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "Medina denied it and was acquitted"
+    },
+    {
+     "zrodlo": 15,
+     "cytat": "only to be acquitted after a month-long trial"
+    }
+   ]
+  },
+  {
+   "gdzie": "Hugh Thompson",
+   "fakt": "Zgłosił zabijanie dowódcom. Po latach dostał Medal Żołnierza.",
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "In March 1998, Hugh Thompson was awarded the Soldier's Medal"
+    },
+    {
+     "zrodlo": 6,
+     "cytat": "When Hugh Thompson, the helicopter pilot, claimed that civilians had been murdered"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "alerting higher authorities"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "were honored 30 years later with the Soldier's Medal"
+    }
+   ]
+  },
+  {
+   "gdzie": "Ron Ridenhour",
+   "fakt": "Nie był w Mỹ Lai. O masakrze opowiedzieli mu koledzy, a on napisał o niej do Waszyngtonu.",
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "told Ridenhour the story of what happened on March 16"
+    },
+    {
+     "zrodlo": 6,
+     "cytat": "a 22-year-old helicopter gunner in another unit, Ron Ridenhour"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "to Secretary of Defense Melvin Laird"
+    }
+   ]
+  },
+  {
+   "gdzie": "dokument",
+   "fakt": "Hugh Thompson o tym, co widział z powietrza. Wystąpienie publiczne zapisane przez Digital History, tłumaczenie na potrzeby teczki.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 5,
+     "cytat": "I was a helicopter pilot that day"
+    }
+   ]
+  },
+  {
+   "gdzie": "pewne",
+   "fakt": "Zabici byli cywilami i nie stawiali oporu.",
+   "dowody": [
+    {
+     "zrodlo": 6,
+     "cytat": "they saw no males of fighting age"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "violence against the unarmed villagers"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "These were infants, two-, three-, four-, five-year-olds, women, very old men, no draft-age people whatsoever"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "None of the Vietnamese is armed"
+    }
+   ]
+  },
+  {
+   "gdzie": "pewne",
+   "fakt": "Zbrodnię zatajono, a ujawniły ją dopiero listy weterana i prasa.",
+   "dowody": [
+    {
+     "zrodlo": 6,
+     "cytat": "The massacre was covered up until"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "brought to light by a Vietnam veteran's letter"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "the investigative journalist Seymour Hersh"
+    }
+   ]
+  },
+  {
+   "gdzie": "pewne",
+   "fakt": "Za zabijanie skazano tylko jednego człowieka.",
+   "dowody": [
+    {
+     "zrodlo": 11,
+     "cytat": "only Calley was convicted"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "Of the six men tried, only Calley was convicted"
+    },
+    {
+     "zrodlo": 15,
+     "cytat": "Calley remains the only man ever convicted"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Calley mówił, że wykonywał rozkazy. Medina temu zaprzeczył, a świadkowie zeznawali różnie.",
+   "dowody": [
+    {
+     "zrodlo": 14,
+     "cytat": "owing orders, which had been his defense"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "both supported and disputed by other witnesses"
+    },
+    {
+     "zrodlo": 2,
+     "cytat": "a charge Medina denied and was later acquitted of"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Źródła wymieniają gniew po stracie kolegów, złe rozpoznanie i rozkazy zachęcające do agresji.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "instructions from their commanding officer to aggressively seek out Viet Cong"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "Frustration and anger from the loss of their companions led to aggression from traumatized soldiers"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "a culture of impunity"
+    }
+   ]
+  },
+  {
+   "gdzie": "dziś",
+   "fakt": "W miejscu masakry jest muzeum i tablica z nazwiskami 504 osób.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "engraved with the names of 504 persons"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "a marble plaque lists 504 victims by name"
+    },
+    {
+     "zrodlo": 3,
+     "cytat": "listing all the names and ages of the 504 people killed that day"
+    }
+   ]
+  },
+  {
+   "gdzie": "dziś",
+   "fakt": "Calley publicznie przeprosił w 2009 roku. Zmarł w 2024.",
+   "dowody": [
+    {
+     "zrodlo": 11,
+     "cytat": "2009"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "before that appearance in 2009"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "2009"
+    }
+   ]
+  }
+ ]
+}

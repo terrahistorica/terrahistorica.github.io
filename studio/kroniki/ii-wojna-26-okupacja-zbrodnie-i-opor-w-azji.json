@@ -23,10 +23,10 @@
    "tytul": "Subhas Chandra Bose",
    "szukaj": "Subhas Chandra Bose",
    "kroki": [
-    "w26-6-4",
-    "w26-6-14"
+    "w26-6-4"
    ],
-   "id": "m1"
+   "id": "m1",
+   "gotowe": "studio/kroniki/media/portret-bose.jpg"
   },
   {
    "rodzaj": "portret",
@@ -36,7 +36,8 @@
    "kroki": [
     "w26-3-3"
    ],
-   "id": "m2"
+   "id": "m2",
+   "gotowe": "studio/kroniki/media/portret-gandhi.jpg"
   },
   {
    "rodzaj": "portret",
@@ -46,18 +47,17 @@
    "kroki": [
     "w26-3-1"
    ],
-   "id": "m3"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "michal",
-   "tytul": "król Michał I",
-   "szukaj": "Michael I of Romania 1944",
-   "kroki": [
-    "w26-6-19"
-   ],
-   "id": "m4"
+   "id": "m3",
+   "gotowe": "studio/kroniki/media/portret-hochiminh.jpg"
   }
+ ],
+ "slownik": [
+  "dżuma, dżumą | bardzo groźna choroba zakaźna roznoszona przez pchły",
+  "opium | narkotyk z maku",
+  "partyzanci, partyzantów, partyzantka | walczący poza regularnym wojskiem",
+  "sabotaż | celowe niszczenie, żeby zaszkodzić wrogowi",
+  "reglamentacja, na kartki | sprzedaż tylko na kartki i w małych ilościach",
+  "regent | osoba, która rządzi krajem zamiast króla"
  ],
  "wlasne": [
   {
@@ -147,7 +147,7 @@
     ],
     [
      36.5,
-     132.0
+     132
     ],
     [
      38.9,
@@ -159,7 +159,7 @@
     ],
     [
      46.5,
-     130.0
+     130
     ]
    ],
    "kolor": "#ff6d00",
@@ -266,7 +266,7 @@
    "nazwa": "Bazy i partyzantka komunistów w północnych Chinach",
    "data": "1937–1945 r.",
    "lat": 37.2,
-   "lng": 113.0,
+   "lng": 113,
    "symbol": "partyzanci",
    "kolor": "#69f0ae",
    "panstwa": [
@@ -283,8 +283,8 @@
    "nr": "26.4.3",
    "nazwa": "Japońska broń chemiczna w Chinach",
    "data": "1937–1945 r.",
-   "lat": 30.0,
-   "lng": 115.0,
+   "lat": 30,
+   "lng": 115,
    "symbol": "gaz",
    "kolor": "#367ef2",
    "panstwa": [
@@ -409,7 +409,7 @@
    "nr": "26.4.6",
    "nazwa": "Masakra w Panjiayu",
    "data": "25 stycznia 1941 r.",
-   "lat": 40.0,
+   "lat": 40,
    "lng": 118.1,
    "symbol": "masakra",
    "kolor": "#367ef2",
@@ -464,7 +464,7 @@
    "nazwa": "Masakra w Beitanie",
    "data": "27 maja 1942 r.",
    "lat": 38.52,
-   "lng": 115.0,
+   "lng": 115,
    "symbol": "masakra",
    "kolor": "#367ef2",
    "panstwa": [
@@ -605,7 +605,7 @@
    "nr": "26.4.10",
    "nazwa": "Praca przymusowa Chińczyków w Japonii",
    "data": "1943–1945 r.",
-   "lat": 39.0,
+   "lat": 39,
    "lng": 117.7,
    "symbol": "lancuch",
    "kolor": "#367ef2",
@@ -757,11 +757,11 @@
    "data": "1942–1945 r.",
    "pkt": [
     [
-     -7.0,
+     -7,
      110.4
     ],
     [
-     -5.0,
+     -5,
      106.5
     ],
     [
@@ -769,8 +769,8 @@
      103.9
     ],
     [
-     6.0,
-     99.0
+     6,
+     99
     ],
     [
      14.4,
@@ -796,16 +796,16 @@
    "data": "1942–1945 r.",
    "pkt": [
     [
-     -7.0,
+     -7,
      110.4
     ],
     [
-     -3.0,
-     112.0
+     -3,
+     112
     ],
     [
-     1.0,
-     109.0
+     1,
+     109
     ]
    ],
    "kolor": "#ffab40",
@@ -1059,32 +1059,32 @@
      10.1
     ],
     [
-     61.0,
-     -8.0
+     61,
+     -8
     ],
     [
-     40.0,
-     -30.0
+     40,
+     -30
     ],
     [
-     0.0,
-     -25.0
+     0,
+     -25
     ],
     [
-     -37.0,
-     10.0
+     -37,
+     10
     ],
     [
-     -37.0,
-     35.0
+     -37,
+     35
     ],
     [
-     -25.0,
-     60.0
+     -25,
+     60
     ],
     [
-     -5.0,
-     85.0
+     -5,
+     85
     ],
     [
      5.9,
@@ -1396,8 +1396,8 @@
      80.3
     ],
     [
-     4.0,
-     92.0
+     4,
+     92
     ],
     [
      -4.5,
@@ -1447,10 +1447,10 @@
   {
    "typ": "kamera",
    "srodek": [
-    22.0,
-    112.0
+    22,
+    112
    ],
-   "zoom": 4.0,
+   "zoom": 4,
    "lot": 0,
    "kalendarz": false
   },
@@ -1774,8 +1774,8 @@
   {
    "typ": "kamera",
    "srodek": [
-    42.0,
-    126.0
+    42,
+    126
    ],
    "zoom": 5.6,
    "lot": 2.2
@@ -1787,7 +1787,8 @@
    "kamera": true,
    "zoom": 5.4,
    "kalendarz": "1 stycznia 1932",
-   "wazna": true
+   "wazna": true,
+   "muzyka": false
   },
   {
    "typ": "obiekt",
@@ -1796,13 +1797,17 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "16 września 1932",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
    "id": "w26-5-2",
    "tekst": "Partyzanci walczą wśród mrozów, w lasach. Po pięciu latach zostaje ich garstka.",
-   "kalendarz": "20 lutego 1936"
+   "kalendarz": "20 lutego 1936",
+   "muzyka": false,
+   "snieg": true,
+   "odglosy": "wiatr"
   },
   {
    "typ": "obiekt",
@@ -1811,7 +1816,12 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "23 kwietnia 1936",
-   "wazna": true
+   "wazna": true,
+   "licznik": {
+    "do": 3000,
+    "przed": "ok.",
+    "opis": "ofiar samego Pingfangu (szacunek badaczy)"
+   }
   },
   {
    "typ": "zdjecie",
@@ -1826,8 +1836,11 @@
    "id": "w26-5-3",
    "tekst": "Biedni japońscy rolnicy dostają ziemię, którą zabrano Chińczykom.",
    "kamera": true,
-   "zoom": 5.0,
-   "kalendarz": "25 sierpnia 1936"
+   "zoom": 5,
+   "kalendarz": "25 sierpnia 1936",
+   "snieg": false,
+   "zeton": "walizka",
+   "efekt": "pociag"
   },
   {
    "typ": "zdjecie",
@@ -1868,18 +1881,22 @@
    "tekst": "Dowódca partyzantów ginie samotnie w lesie. W jego żołądku znajdują tylko korę i watę.",
    "kamera": true,
    "zoom": 6.4,
-   "kalendarz": "23 lutego 1940"
+   "kalendarz": "23 lutego 1940",
+   "snieg": true
   },
   {
    "typ": "obiekt",
    "id": "w26-4-7",
    "tekst": "Po wybuchu odcięto dopływ powietrza, choć pod ziemią byli ludzie. Ginie 1549 górników.",
    "kalendarz": "26 kwietnia 1942",
-   "wazna": true
+   "wazna": true,
+   "snieg": false,
+   "muzyka": "zalobna"
   },
   {
    "typ": "wyczysc",
-   "zostawObszary": true
+   "zostawObszary": true,
+   "muzyka": false
   },
   {
    "typ": "plansza",
@@ -1893,7 +1910,7 @@
   {
    "typ": "kamera",
    "srodek": [
-    34.0,
+    34,
     114.5
    ],
    "zoom": 5.4,
@@ -1906,7 +1923,8 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "13 grudnia 1937",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
@@ -1915,7 +1933,9 @@
    "kamera": true,
    "zoom": 5.8,
    "kalendarz": "13 grudnia 1937",
-   "wazna": true
+   "wazna": true,
+   "muzyka": false,
+   "odglosy": false
   },
   {
    "typ": "obiekt",
@@ -1946,7 +1966,16 @@
    "kamera": true,
    "zoom": 5.6,
    "kalendarz": "1 lutego 1938",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     29.8,
+     109
+    ],
+    "ile": 4
+   },
+   "efekt": "syrena"
   },
   {
    "typ": "obiekt",
@@ -1961,7 +1990,8 @@
    "kamera": true,
    "zoom": 6.2,
    "kalendarz": "27 października 1940",
-   "wazna": true
+   "wazna": true,
+   "efekt": "samoloty"
   },
   {
    "typ": "obiekt",
@@ -1970,7 +2000,8 @@
    "kamera": true,
    "zoom": 5.8,
    "kalendarz": "1 stycznia 1941",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
@@ -1978,14 +2009,19 @@
    "tekst": "Dwa dni przed Nowym Rokiem żołnierze zabijają ponad tysiąc mieszkańców górskiej wsi.",
    "kamera": true,
    "zoom": 6.4,
-   "kalendarz": "25 stycznia 1941"
+   "kalendarz": "25 stycznia 1941",
+   "muzyka": false,
+   "licznik": {
+    "do": 1230,
+    "opis": "zabitych według źródeł chińskich, w tym 658 kobiet i dzieci"
+   }
   },
   {
    "typ": "obiekt",
    "id": "w26-4-5a",
-   "tekst": "Dżuma wraca do tego samego miasta także w następnym roku.",
+   "tekst": "Z samolotu znowu spadają zakażone ziarna i pchły. Wybucha dżuma, która wróci także w następnym roku.",
    "kamera": true,
-   "zoom": 6.0,
+   "zoom": 6,
    "kalendarz": "4 listopada 1941"
   },
   {
@@ -2010,7 +2046,9 @@
    "kamera": true,
    "zoom": 5.6,
    "kalendarz": "1 czerwca 1942",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "wiatr",
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
@@ -2019,7 +2057,8 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "18 lutego 1943",
-   "wazna": true
+   "wazna": true,
+   "muzyka": false
   },
   {
    "typ": "obiekt",
@@ -2027,11 +2066,13 @@
    "tekst": "W cztery dni żołnierze zabijają tysiące jeńców i mieszkańców nad jeziorem.",
    "kamera": true,
    "zoom": 6.2,
-   "kalendarz": "9 maja 1943"
+   "kalendarz": "9 maja 1943",
+   "muzyka": false
   },
   {
    "typ": "wyczysc",
-   "zostawObszary": true
+   "zostawObszary": true,
+   "muzyka": false
   },
   {
    "typ": "plansza",
@@ -2046,7 +2087,7 @@
    "typ": "kamera",
    "srodek": [
     36.5,
-    136.0
+    136
    ],
    "zoom": 5.2,
    "lot": 2.2
@@ -2084,18 +2125,27 @@
    "id": "w26-4-10",
    "tekst": "Blisko 39 tysięcy Chińczyków trafia do japońskich kopalń i portów. Prawie co szósty umiera.",
    "kamera": true,
-   "zoom": 5.0,
+   "zoom": 5,
    "kalendarz": "1 kwietnia 1943",
-   "wazna": true
+   "wazna": true,
+   "licznik": {
+    "do": 6830,
+    "opis": "zmarłych według powojennego raportu"
+   }
   },
   {
    "typ": "obiekt",
    "id": "w26-4-10a",
    "tekst": "Głodni robotnicy zabijają strażników i uciekają w góry. Prawie wszystkich złapano.",
    "kamera": true,
-   "zoom": 6.0,
+   "zoom": 6,
    "kalendarz": "30 czerwca 1945",
-   "wazna": true
+   "wazna": true,
+   "efekt": "karabin",
+   "licznik": {
+    "do": 418,
+    "opis": "zmarłych i zabitych od sierpnia 1944 r."
+   }
   },
   {
    "typ": "wyczysc",
@@ -2113,8 +2163,8 @@
   {
    "typ": "kamera",
    "srodek": [
-    4.0,
-    111.0
+    4,
+    111
    ],
    "zoom": 4.8,
    "lot": 2.2
@@ -2124,17 +2174,19 @@
    "id": "w26-6-5",
    "tekst": "130 tysięcy cywilów trafia za druty. Najwięcej to Holendrzy z Jawy, także małe dzieci.",
    "kamera": true,
-   "zoom": 5.0,
+   "zoom": 5,
    "kalendarz": "1 stycznia 1942",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
    "id": "w26-1-4",
    "tekst": "Marynarze zabijają przy lotnisku około 300 jeńców.",
    "kamera": true,
-   "zoom": 6.0,
-   "kalendarz": "6 lutego 1942"
+   "zoom": 6,
+   "kalendarz": "6 lutego 1942",
+   "muzyka": false
   },
   {
    "typ": "obiekt",
@@ -2143,14 +2195,17 @@
    "kamera": true,
    "zoom": 6.2,
    "kalendarz": "16 lutego 1942",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "morze",
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
    "id": "w26-1-6",
    "tekst": "Chińscy mężczyźni muszą stawić się do kontroli. Tysiące z nich już nie wracają.",
    "kalendarz": "18 lutego 1942",
-   "wazna": true
+   "wazna": true,
+   "muzyka": false
   },
   {
    "typ": "obiekt",
@@ -2159,7 +2214,8 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "9 kwietnia 1942",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
@@ -2168,7 +2224,9 @@
    "kamera": true,
    "zoom": 6.2,
    "kalendarz": "1 czerwca 1942",
-   "wazna": true
+   "wazna": true,
+   "muzyka": false,
+   "odglosy": "deszcz"
   },
   {
    "typ": "kamera",
@@ -2184,7 +2242,8 @@
    "id": "w26-6-13",
    "tekst": "Miliony Jawajczyków zmuszono do pracy. Co najmniej 160 tysięcy wywieziono z wyspy, a wielu umarło.",
    "kamera": false,
-   "kalendarz": "10 lipca 1942"
+   "kalendarz": "10 lipca 1942",
+   "efekt": "pociag"
   },
   {
    "typ": "obiekt",
@@ -2207,7 +2266,7 @@
    "id": "w26-6-16",
    "tekst": "Marynarka zabija sułtanów, lekarzy i urzędników. Miasto traci swoich wykształconych ludzi.",
    "kamera": true,
-   "zoom": 6.0,
+   "zoom": 6,
    "kalendarz": "23 października 1943"
   },
   {
@@ -2215,9 +2274,10 @@
    "id": "w26-1-9",
    "tekst": "Z około 2400 jeńców, którzy byli tam na początku 1945 roku, przeżyło sześciu. Uciekli.",
    "kamera": true,
-   "zoom": 6.0,
+   "zoom": 6,
    "kalendarz": "28 stycznia 1945",
-   "wazna": true
+   "wazna": true,
+   "muzyka": false
   },
   {
    "typ": "obiekt",
@@ -2226,7 +2286,8 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "3 lutego 1945",
-   "wazna": true
+   "wazna": true,
+   "muzyka": false
   },
   {
    "typ": "wyczysc",
@@ -2245,10 +2306,10 @@
   {
    "typ": "kamera",
    "srodek": [
-    22.0,
-    80.0
+    22,
+    80
    ],
-   "zoom": 5.0,
+   "zoom": 5,
    "lot": 2.2
   },
   {
@@ -2256,7 +2317,12 @@
    "id": "w26-6-1",
    "tekst": "Jeden Brytyjczyk ogłasza wojnę w imieniu całych Indii. Nikogo o zdanie nie pyta.",
    "kalendarz": "3 września 1939",
-   "wazna": true
+   "wazna": true,
+   "licznik": {
+    "do": 87000,
+    "przed": "ok.",
+    "opis": "żołnierzy Armii Indyjskiej zginie na wojnie"
+   }
   },
   {
    "typ": "obiekt",
@@ -2265,7 +2331,11 @@
    "kamera": true,
    "zoom": 5.2,
    "kalendarz": "22 marca 1940",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-jinnah.jpg",
+   "portretPodpis": "Muhammad Ali Jinnah",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Jinnah1945c.jpg"
   },
   {
    "typ": "obiekt",
@@ -2274,7 +2344,12 @@
    "kamera": true,
    "zoom": 5.4,
    "kalendarz": "17 stycznia 1941",
-   "wazna": true
+   "wazna": true,
+   "efekt": "pociag",
+   "portret": "studio/kroniki/media/portret-bose.jpg",
+   "portretPodpis": "Subhas Bose",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Subhas_Chandra_Bose_NRB.jpg"
   },
   {
    "typ": "obiekt",
@@ -2282,7 +2357,11 @@
    "tekst": "Londyn obiecuje wolność, ale dopiero po wojnie. Gandhi nie wierzy w takie obietnice.",
    "kamera": true,
    "zoom": 5.2,
-   "kalendarz": "22 marca 1942"
+   "kalendarz": "22 marca 1942",
+   "portret": "studio/kroniki/media/portret-cripps.jpg",
+   "portretPodpis": "Stafford Cripps",
+   "portretZrodlo": "Yousuf Karsh · Wikimedia Commons, CC0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Stafford_Cripps_1947.jpg"
   },
   {
    "typ": "obiekt",
@@ -2291,7 +2370,17 @@
    "kamera": true,
    "zoom": 5.4,
    "kalendarz": "8 sierpnia 1942",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum",
+   "licznik": {
+    "do": 100000,
+    "przed": "ponad",
+    "opis": "uwięzionych"
+   },
+   "portret": "studio/kroniki/media/portret-gandhi.jpg",
+   "portretPodpis": "Mahatma Gandhi",
+   "portretZrodlo": "Elliott & Fry · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg"
   },
   {
    "typ": "obiekt",
@@ -2299,20 +2388,39 @@
    "tekst": "Fala morska zabija ponad 14 tysięcy ludzi i niszczy zbiory ryżu.",
    "kamera": true,
    "zoom": 5.8,
-   "kalendarz": "16 października 1942"
+   "kalendarz": "16 października 1942",
+   "odglosy": "wiatr"
   },
   {
    "typ": "obiekt",
    "id": "w26-6-10",
    "tekst": "Szkody są małe, ale z miasta uciekają setki tysięcy ludzi.",
-   "kalendarz": "20 grudnia 1942"
+   "kalendarz": "20 grudnia 1942",
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     21,
+     91
+    ],
+    "ile": 4
+   },
+   "efekt": "syrena"
   },
   {
    "typ": "obiekt",
    "id": "w26-2-2",
    "tekst": "Ryż jest, lecz biednych na niego nie stać. Władze reagują za późno i umierają miliony.",
    "kalendarz": "1 stycznia 1943",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/bengal-sieroty-1943.jpg",
+   "tytul": "Sieroty z Bengalu",
+   "podpis": "Dzieci, które przeżyły głód, ale straciły rodziców.",
+   "zrodlo": "Kalyani Bhattacharyee · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:OrphansWhoSurvivedBengalFamine1943.jpg"
   },
   {
    "typ": "obiekt",
@@ -2320,7 +2428,10 @@
    "tekst": "Bose płynie trzy miesiące i na oceanie przesiada się z niemieckiego okrętu na japoński.",
    "kamera": true,
    "zoom": 2.6,
-   "kalendarz": "8 lutego 1943"
+   "kalendarz": "8 lutego 1943",
+   "muzyka": "epicka",
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -2329,7 +2440,9 @@
    "kamera": true,
    "zoom": 5.6,
    "kalendarz": "14 kwietnia 1944",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -2338,7 +2451,8 @@
    "kamera": true,
    "zoom": 5.4,
    "kalendarz": "5 listopada 1945",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum"
   },
   {
    "typ": "obiekt",
@@ -2347,7 +2461,8 @@
    "kamera": true,
    "zoom": 5.4,
    "kalendarz": "18 lutego 1946",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum"
   },
   {
    "typ": "wyczysc",
@@ -2365,8 +2480,8 @@
   {
    "typ": "kamera",
    "srodek": [
-    10.0,
-    108.0
+    10,
+    108
    ],
    "zoom": 4.6,
    "lot": 2.2
@@ -2377,16 +2492,21 @@
    "tekst": "Chłopi chwytają za broń przeciw Francuzom. Odpowiedzią są bomby.",
    "kamera": true,
    "zoom": 5.8,
-   "kalendarz": "22 listopada 1940"
+   "kalendarz": "22 listopada 1940",
+   "efekt": "samoloty"
   },
   {
    "typ": "obiekt",
    "id": "w26-3-1",
    "tekst": "W jaskini przy granicy Ho Chi Minh tworzy ruch, który wygra z kilkoma mocarstwami.",
    "kamera": true,
-   "zoom": 6.0,
+   "zoom": 6,
    "kalendarz": "19 maja 1941",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-hochiminh.jpg",
+   "portretPodpis": "Ho Chi Minh",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_1946.jpg"
   },
   {
    "typ": "obiekt",
@@ -2394,7 +2514,13 @@
    "tekst": "Kilkuset Australijczyków przez rok wiąże duże japońskie siły. Pomagają im Timorczycy.",
    "kamera": true,
    "zoom": 5.8,
-   "kalendarz": "20 lutego 1942"
+   "kalendarz": "20 lutego 1942",
+   "odglosy": "deszcz",
+   "licznik": {
+    "do": 40000,
+    "przed": "co najmniej",
+    "opis": "Timorczyków umrze pod okupacją"
+   }
   },
   {
    "typ": "obiekt",
@@ -2435,22 +2561,26 @@
    "kamera": true,
    "zoom": 5.8,
    "kalendarz": "1 października 1944",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "deszcz",
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
    "id": "w26-3-4",
    "tekst": "Jawajscy żołnierze buntują się przeciw swoim japońskim nauczycielom.",
    "kamera": true,
-   "zoom": 6.0,
-   "kalendarz": "14 lutego 1945"
+   "zoom": 6,
+   "kalendarz": "14 lutego 1945",
+   "muzyka": "epicka",
+   "efekt": "karabin"
   },
   {
    "typ": "obiekt",
    "id": "w26-6-18",
    "tekst": "Mongolia rusza na Japonię razem z Armią Czerwoną.",
    "kamera": true,
-   "zoom": 5.0,
+   "zoom": 5,
    "kalendarz": "10 sierpnia 1945"
   },
   {
@@ -2467,7 +2597,9 @@
    "id": "w26-6-19",
    "tekst": "Brytyjczycy mają rozbroić Japończyków, a wchodzą w sam środek dwóch rewolucji.",
    "kamera": false,
-   "kalendarz": "8 września 1945"
+   "kalendarz": "8 września 1945",
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -2480,11 +2612,106 @@
   {
    "typ": "obiekt",
    "id": "w26-6-20",
-   "tekst": "Trzy tygodnie walk o miasto. Dzień ich początku jest dziś w Indonezji Dniem Bohaterów.",
+   "tekst": "10 listopada Brytyjczycy zaczynają wielki szturm, który trwa trzy tygodnie. Ten dzień jest dziś w Indonezji Dniem Bohaterów.",
    "kamera": true,
-   "zoom": 6.0,
-   "kalendarz": "27 października 1945",
+   "zoom": 6,
+   "kalendarz": "10 listopada 1945",
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal",
+   "licznik": {
+    "do": "6000–16000",
+    "opis": "zabitych Indonezyjczyków"
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "bilans",
+   "tytul": "Cena okupacji w Azji",
+   "podtytul": "1932 – 1946",
+   "punkty": [
+    "Chiny | Masakry, głód i praca przymusowa. Zginęło wiele milionów cywilów",
+    "Głód w Bengalu | Od 2 do 3 milionów zmarłych",
+    "Głód w Tonkinie | Od 600 tysięcy do 2 milionów zmarłych",
+    "Praca przymusowa | Miliony Jawajczyków, Koreańczyków i Chińczyków",
+    "Skutek | Po wojnie kolonie jedna po drugiej żądają wolności"
+   ],
+   "zrodlo": "opisy wydarzeń na mapie historycznej; liczby to szacunki historyków"
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Azja po wojnie",
+   "punkty": [
+    "VIII 1947 | Niepodległość Indii i Pakistanu",
+    "XI 1948 | Sąd w Tokio skazuje przywódców Japonii",
+    "XII 1949 | Holandia uznaje niepodległą Indonezję",
+    "1954 | Francja opuszcza Wietnam po ośmiu latach wojny"
+   ],
+   "tekst": "O wielu zbrodniach długo milczano. Część ofiar do dziś czeka na przeprosiny.",
+   "zrodlo": "opisy wydarzeń w tej i następnych kronikach serii",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
    "wazna": true
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Czym zajmowała się Jednostka 731?",
+     "odpowiedzi": [
+      "Budową mostów",
+      "Zbrodniczymi doświadczeniami na ludziach",
+      "Nauką języków"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Lekarze w mundurach zabijali więźniów, żeby stworzyć broń z bakterii."
+    },
+    {
+     "pytanie": "Jak wieśniacy w Hebei bronili się przed japońską armią?",
+     "odpowiedzi": [
+      "Kopali tunele między wsiami",
+      "Zbudowali czołgi",
+      "Wypłynęli na morze"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Wejście bywało pod piecem albo w studni."
+    },
+    {
+     "pytanie": "Co oznaczało hasło „Quit India”?",
+     "odpowiedzi": [
+      "„Kochaj Indie”",
+      "„Zwiedzaj Indie”",
+      "„Opuśćcie Indie”"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Wezwał do tego Gandhi, a Brytyjczycy uwięzili przywódców."
+    },
+    {
+     "pytanie": "Kto stworzył Viet Minh?",
+     "odpowiedzi": [
+      "Ho Chi Minh",
+      "Subhas Bose",
+      "Aung San"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Ruch powstał w 1941 r. w jaskini przy granicy z Chinami."
+    },
+    {
+     "pytanie": "Dlaczego w Bengalu umierali ludzie, choć był ryż?",
+     "odpowiedzi": [
+      "Nikt nie lubił ryżu",
+      "Biednych nie było na niego stać",
+      "Ryż był zatruty"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Władze zareagowały za późno. Zmarło od 2 do 3 milionów ludzi."
+    }
+   ]
   },
   {
    "typ": "plansza",

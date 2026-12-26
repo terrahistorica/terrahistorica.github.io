@@ -1,0 +1,683 @@
+{
+ "teczka": "stasi",
+ "zasada": "Każdy fakt: cytaty z co najmniej 3 niezależnych źródeł. „rozbieznosc” = źródła podają co innego.",
+ "zrodla": [
+  {
+   "nr": 1,
+   "opis": "„The Stasi at Home and Abroad”, German Historical Institute, 2014 (PDF).",
+   "link": "https://www.ghi-dc.org/fileadmin/publications/Bulletin_Supplement/Supplement_9/supp9.pdf"
+  },
+  {
+   "nr": 2,
+   "opis": "H. Müller-Enbergs, „Inoffizielle Mitarbeiter des MfS. Statistiken”, 2008 (PDF).",
+   "link": "https://mueller-enbergs.de/files/115/2008-01-buch.pdf"
+  },
+  {
+   "nr": 3,
+   "opis": "„Wer war Erich Mielke?”, Bundeszentrale für politische Bildung.",
+   "link": "https://www.bpb.de/themen/deutsche-teilung/stasi/258235/wer-war-erich-mielke/"
+  },
+  {
+   "nr": 4,
+   "opis": "Teksty do zestawu ilustracji o Stasi, Archiwum Akt Stasi, Bundesarchiv, 2026 (PDF).",
+   "link": "https://www.bundesarchiv.de/assets/bundesarchiv/de/Bildungsmaterialien/bildung_foliensatz_begleittexte_2026.pdf"
+  },
+  {
+   "nr": 5,
+   "opis": "„Ex-Stasi chief sentenced in 1931 killings”, „Deseret News”, za UPI, 1993.",
+   "link": "https://www.deseret.com/1993/10/26/19072846/ex-stasi-chief-sentenced-in-1931-killings/"
+  },
+  {
+   "nr": 6,
+   "opis": "„Feared East German spy-master who controlled the hated Stasi”, „The Irish Times”, 2000.",
+   "link": "https://www.irishtimes.com/news/feared-east-german-spy-master-who-controlled-the-hated-stasi-1.285631"
+  },
+  {
+   "nr": 7,
+   "opis": "„From Stasi prison to parliament and back again”, „The Berliner”.",
+   "link": "https://www.the-berliner.com/politics/from-stasi-prison-to-parliament-and-back-again/"
+  },
+  {
+   "nr": 8,
+   "opis": "„»No forgiveness without repentance«”, Al Jazeera, 2009.",
+   "link": "https://www.aljazeera.com/news/2009/11/13/no-forgiveness-without-repentance"
+  },
+  {
+   "nr": 9,
+   "opis": "„Was war die Stasi?”, Archiwum Akt Stasi, Bundesarchiv.",
+   "link": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/staatssicherheit/was-war-die-stasi/"
+  },
+  {
+   "nr": 10,
+   "opis": "„Inoffizieller Mitarbeiter (IM)”, MfS-Lexikon, Bundesarchiv.",
+   "link": "https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/inoffizieller-mitarbeiter-im/"
+  },
+  {
+   "nr": 11,
+   "opis": "Artykuł o funkcjonariuszach Stasi, Bundeszentrale für politische Bildung.",
+   "link": "https://www.bpb.de/geschichte/deutsche-geschichte/stasi/219122/auftraggeber-sed"
+  },
+  {
+   "nr": 12,
+   "opis": "„Stasi files catalogue tragedy and trauma of four toxic decades”, „The Irish Times”, 2019.",
+   "link": "https://www.irishtimes.com/news/world/europe/stasi-files-catalogue-tragedy-and-trauma-of-four-toxic-decades-1.4073507"
+  },
+  {
+   "nr": 13,
+   "opis": "„The Stasi: East Germany’s Secret Police”, Berlin Wall Map.",
+   "link": "https://berlinwallmap.info/stasi-secret-police"
+  },
+  {
+   "nr": 14,
+   "opis": "„The Stasi (1950–1990)”, Keep the Tale. Korzysta z prac J. Giesekego i H. Müllera-Enbergsa.",
+   "link": "https://keepthetale.com/events/stasi"
+  }
+ ],
+ "fakty": [
+  {
+   "gdzie": "wstęp",
+   "fakt": "Berlin Wschodni, 15 stycznia 1990 roku. Tysiące ludzi wchodzą do centrali tajnej policji przy Normannenstrasse.",
+   "dowody": [
+    {
+     "zrodlo": 13,
+     "cytat": "15 January 1990"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "determined East Germans who occupied the Stasi buildings in the winter of 1989/1990"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "On January 15, 1990, thousands of protesters entered the central Stasi headquarters"
+    }
+   ]
+  },
+  {
+   "gdzie": "wstęp",
+   "fakt": "Znajdują akta milionów osób.",
+   "dowody": [
+    {
+     "zrodlo": 13,
+     "cytat": "It accumulated personal files on around six million people"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "41 million file cards"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "41 million index cards"
+    }
+   ]
+  },
+  {
+   "gdzie": "wstęp",
+   "fakt": "Wielu dowie się z nich, że donosił na nich kolega z pracy, sąsiad albo mąż.",
+   "dowody": [
+    {
+     "zrodlo": 13,
+     "cytat": "husbands and wives on each other"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "her father lead a double life"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "had systematically reported on her for years"
+    }
+   ]
+  },
+  {
+   "gdzie": "Tarcza i miecz partii",
+   "fakt": "Powstaje Ministerstwo Bezpieczeństwa Państwowego, w skrócie Stasi.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "Es wurde am 8. Februar 1950 gegründet"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "Sie hat 1950 das Ministerium für Staatssicherheit ins Leben gerufen"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "was founded on 8 February 1950"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "Founded on February 8, 1950"
+    }
+   ]
+  },
+  {
+   "gdzie": "Tarcza i miecz partii",
+   "fakt": "Wzoruje się na radzieckich służbach.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "unter direkter Anleitung des sowjetischen Geheimdienstes"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "in den ersten Jahren hatten allerdings Instrukteure des sowjetischen KGB einen noch größeren Einfluss"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "Modelled on the Soviet secret police"
+    }
+   ]
+  },
+  {
+   "gdzie": "Tarcza i miecz partii",
+   "fakt": "Samo nazywa się „tarczą i mieczem partii”.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "„Schild und Schwert der Partei“"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "“shield and sword of the party”"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "“sword and shield” of East Germany’s ruling SED party"
+    }
+   ]
+  },
+  {
+   "gdzie": "Tarcza i miecz partii",
+   "fakt": "Nie kontroluje go parlament ani wolna prasa, tylko komunistyczna SED.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "Es unterlag ausschließlich der Kontrolle durch die Parteiführung der SED"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "die SED und ihre Parteiführung"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "it answered neither to parliament nor to the courts but to the ruling SED party"
+    }
+   ]
+  },
+  {
+   "gdzie": "Era Mielkego",
+   "fakt": "Szefem zostaje Erich Mielke. Rządzi 32 lata.",
+   "dowody": [
+    {
+     "zrodlo": 11,
+     "cytat": "Der Minister für Staatssicherheit, Erich Mielke"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "minister for state security for 32 years"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "directed by Erich Mielke from November 1957 until his resignation on November 7, 1989"
+    }
+   ]
+  },
+  {
+   "gdzie": "Przemoc",
+   "fakt": "Na początku Stasi używa przemocy: aresztuje ludzi i wymusza zeznania.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "von körperlicher Gewalt über willkürliche Verhaftungen"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "Verhaftungen und nächtelangen Verhöre bis zum Geständnis"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "gradually traded physical brutality for psychological methods"
+    }
+   ]
+  },
+  {
+   "gdzie": "Rozkład",
+   "fakt": "Potem przychodzi cichsza metoda, nazwana „rozkładem”. W 1976 roku opisuje ją dyrektywa 1/76.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "sogenannte Zersetzungsmaßnahmen"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "in 1976 the ministry codified a subtler weapon in its directive 1/76"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "Mielke issued Directive 1/76"
+    }
+   ]
+  },
+  {
+   "gdzie": "Rozkład",
+   "fakt": "Stasi rozsiewa plotki, psuje kariery i rozbija małżeństwa. Ofiara nie wie, kto za tym stoi.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "Freundschaften wurden zerstört, berufliche Laufbahnen zunichte gemacht, ohne dass die Betroffenen die Hintergründe erkennen konnten"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "Marriages were broken up with forged letters hinting at affairs"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "Because the state's role remained hidden"
+    }
+   ]
+  },
+  {
+   "gdzie": "Rozkład",
+   "fakt": "Agenci wchodzą też do mieszkań i przestawiają rzeczy.",
+   "dowody": [
+    {
+     "zrodlo": 4,
+     "cytat": "Gegenstände in ihrer Wohnung"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "simply moved things – furniture shifted, pictures rehung, alarm clocks reset"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "nothing was stolen but household items were subtly moved"
+    }
+   ]
+  },
+  {
+   "gdzie": "Zapach w słoiku",
+   "fakt": "Stasi otwiera listy i podsłuchuje telefony.",
+   "dowody": [
+    {
+     "zrodlo": 4,
+     "cytat": "Das Abhören von Telefongesprächen"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "opened private mail by the steam-kettle load, tapped telephones"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "intercepted, steamed open, inspected, and resealed approximately 90,000 letters"
+    }
+   ]
+  },
+  {
+   "gdzie": "Zapach w słoiku",
+   "fakt": "Zbiera nawet zapachy. Materiał z krzesła, na którym siedział przesłuchiwany, trafia do słoika.",
+   "dowody": [
+    {
+     "zrodlo": 4,
+     "cytat": "mit Hilfe präparierter Stühle"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "the Stasi kept Geruchskonserven"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "maintained a systematic scent archive"
+    }
+   ]
+  },
+  {
+   "gdzie": "Dym nad urzędem",
+   "fakt": "Mur berliński już upadł. Stasi niszczy akta.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "ersten Befehl zur Vernichtung von Unterlagen"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "As officers destroyed the most incriminating files"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "the panic after the Berlin Wall fell"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "to halt the destruction of paper files"
+    }
+   ]
+  },
+  {
+   "gdzie": "Dym nad urzędem",
+   "fakt": "4 grudnia 1989 roku ludzie zajmują jej urzędy, żeby to przerwać.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "Am 4. Dezember 1989 besetzten dann mutige Bürgerinnen und Bürger die Dienststellen"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "On 4 December 1989 demonstrators occupied"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "On December 4, 1989, citizen groups occupied regional Stasi offices"
+    }
+   ]
+  },
+  {
+   "gdzie": "Centrala otwarta",
+   "fakt": "Ludzie wchodzą do siedziby Stasi w Berlinie.",
+   "dowody": [
+    {
+     "zrodlo": 13,
+     "cytat": "Normannenstra"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "who occupied the Stasi buildings in the winter of 1989/1990"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "thousands of protesters entered the central Stasi headquarters"
+    }
+   ]
+  },
+  {
+   "gdzie": "Centrala otwarta",
+   "fakt": "Większość akt przetrwała. Ich półki mają dziś 111 kilometrów.",
+   "dowody": [
+    {
+     "zrodlo": 13,
+     "cytat": "about 111 kilometres of shelved files"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "111 so-called “linear kilometres” of files"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "111 linear kilometers of paper files"
+    }
+   ]
+  },
+  {
+   "gdzie": "liczby",
+   "fakt": "W 1989 roku Stasi miała około 91 tysięcy pracowników.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "1989 arbeiteten rund 91.000 Menschen hauptamtlich für die Staatssicherheit"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "Zuletzt brachte er es auf rund 91.000 Mitarbeiter"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "the Stasi had around 91,000 full-time employees"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "91,000 full-time employees"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "roughly 91,000 full-time staff members"
+    }
+   ]
+  },
+  {
+   "gdzie": "liczby",
+   "fakt": "Donosicieli było mniej więcej dwa razy tyle.",
+   "dowody": [
+    {
+     "zrodlo": 10,
+     "cytat": "ungefähr 189.000 IM"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "at least 170,000 unofficial informants"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "who ran twice as many again \"inofficial\" informers"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "reached 189,000 in 1989"
+    }
+   ]
+  },
+  {
+   "gdzie": "liczby",
+   "fakt": "NRD miała niecałe 17 milionów mieszkańców. Jeden pracownik Stasi przypadał na około 180 osób.",
+   "dowody": [
+    {
+     "zrodlo": 11,
+     "cytat": "auf einen hauptamtlichen Stasi-Mitarbeiter etwa 180 Einwohner"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "one full-time officer for every 180 East German citizens"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "approximately sixteen and a half million people"
+    }
+   ]
+  },
+  {
+   "gdzie": "Erich Mielke",
+   "fakt": "Trafił do więzienia, ale nie za Stasi. Skazano go w 1993 roku za zabicie dwóch policjantów w 1931 roku.",
+   "dowody": [
+    {
+     "zrodlo": 13,
+     "cytat": "in 1993 a reunified Germany convicted the 85-year-old Mielke for them"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "EX-STASI CHIEF SENTENCED IN 1931 KILLINGS"
+    },
+    {
+     "zrodlo": 6,
+     "cytat": "six-year sentence for that crime"
+    }
+   ]
+  },
+  {
+   "gdzie": "Vera Lengsfeld",
+   "fakt": "Z akt dowiedziała się, że latami donosił na nią mąż, pseudonim „Donald”. Rozwiodła się z nim w 1992 roku.",
+   "dowody": [
+    {
+     "zrodlo": 14,
+     "cytat": "under the code name IM \"Donald\""
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "She divorced him in 1"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "Under the codename ‘Donald’"
+    }
+   ]
+  },
+  {
+   "gdzie": "Petra Riemann",
+   "fakt": "Opowiedziała „The Irish Times”, że po latach odkryła drugie życie ojca. Był donosicielem „Richardem Königiem”.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 12,
+     "cytat": "was Stasi informer “Richard König”"
+    }
+   ]
+  },
+  {
+   "gdzie": "pewne",
+   "fakt": "Stasi działała od 1950 roku i słuchała tylko partii SED.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "Es unterlag ausschließlich der Kontrolle durch die Parteiführung der SED"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "die SED und ihre Parteiführung"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "to the ruling SED party"
+    }
+   ]
+  },
+  {
+   "gdzie": "pewne",
+   "fakt": "W 1989 roku miała około 91 tysięcy pracowników.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "1989 arbeiteten rund 91.000 Menschen hauptamtlich für die Staatssicherheit"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "Zuletzt brachte er es auf rund 91.000 Mitarbeiter"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "the Stasi had around 91,000 full-time employees"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "91,000 full-time employees"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "roughly 91,000 full-time staff members"
+    }
+   ]
+  },
+  {
+   "gdzie": "pewne",
+   "fakt": "Niszczyła ludziom życie skrycie, bez wyroków.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "Durch Manipulation und gezielte Gerüchte"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "Instead of arresting a target, the Stasi would quietly dismantle their life"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "without resorting to formal arrest or trial"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Najczęściej podaje się około 189 tysięcy w 1989 roku. Inne opracowania piszą ostrożniej: co najmniej 170 tysięcy.",
+   "dowody": [
+    {
+     "zrodlo": 11,
+     "cytat": "bis zu 189.000 IM"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "ungefähr 189.000 IM"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "at least 170,000 unofficial informants"
+    },
+    {
+     "zrodlo": 3,
+     "cytat": "bis zu 189.000 inoffizielle Mitarbeiter"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Nie. Krąży liczba ponad 620 tysięcy, ale to suma z czterdziestu lat, a nie z jednej chwili.",
+   "dowody": [
+    {
+     "zrodlo": 10,
+     "cytat": "insgesamt ca. 620.000 IM"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "treats them as if they were active all at once"
+    },
+    {
+     "zrodlo": 1,
+     "cytat": "a total number of 620,000 unofficial collaborators from 1950 to 1989"
+    },
+    {
+     "zrodlo": 2,
+     "cytat": "hochgerechnet 624 000 IM"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Dokładnie nie wiadomo. Zostało ponad 15 tysięcy worków podartych kartek, które archiwum skleja.",
+   "dowody": [
+    {
+     "zrodlo": 13,
+     "cytat": "more than 15,000 sacks of torn paper"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "15,500 sacks of torn and shredded files"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "roughly 16,000 sacks of manually torn documents"
+    }
+   ]
+  },
+  {
+   "gdzie": "dziś",
+   "fakt": "Każdy, kogo Stasi śledziła, może przeczytać swoją teczkę.",
+   "dowody": [
+    {
+     "zrodlo": 13,
+     "cytat": "until they read their files decades later"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "She applied to see his file"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "granting citizens legal authorization to review their personal surveillance files"
+    }
+   ]
+  },
+  {
+   "gdzie": "dziś",
+   "fakt": "Od 2021 roku aktami opiekuje się niemieckie Archiwum Federalne.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "Am 17. Juni 2021 hat das Bundesarchiv die Verantwortung für die Stasi"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "integrating his agency into Germany’s federal archives"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "operated until 2021"
+    }
+   ]
+  }
+ ]
+}

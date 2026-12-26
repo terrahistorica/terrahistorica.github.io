@@ -23,22 +23,10 @@
    "tytul": "premier Mackenzie King",
    "szukaj": "Mackenzie King",
    "kroki": [
-    "w31-1-1",
-    "w31-1-4",
-    "w31-1-8",
-    "w31-1-13"
+    "w31-1-1"
    ],
-   "id": "m1"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "pius12",
-   "tytul": "papież Pius XII",
-   "szukaj": "Pope Pius XII",
-   "kroki": [
-    "w31-1-3"
-   ],
-   "id": "m2"
+   "id": "m1",
+   "gotowe": "studio/kroniki/media/portret-king.jpg"
   },
   {
    "rodzaj": "portret",
@@ -48,7 +36,8 @@
    "kroki": [
     "w31-1-6"
    ],
-   "id": "m3"
+   "id": "m3",
+   "gotowe": "studio/kroniki/media/portret-degaulle.jpg"
   },
   {
    "rodzaj": "portret",
@@ -56,11 +45,10 @@
    "tytul": "Franklin D. Roosevelt",
    "szukaj": "Franklin D. Roosevelt 1941",
    "kroki": [
-    "w31-1-10",
-    "w31-1-12",
-    "w31-4-6"
+    "w31-1-4"
    ],
-   "id": "m4"
+   "id": "m4",
+   "gotowe": "studio/kroniki/media/portret-roosevelt.jpg"
   },
   {
    "rodzaj": "portret",
@@ -71,7 +59,8 @@
     "w31-1-10",
     "w31-1-12"
    ],
-   "id": "m5"
+   "id": "m5",
+   "gotowe": "studio/kroniki/media/portret-churchill.jpg"
   },
   {
    "rodzaj": "portret",
@@ -81,7 +70,8 @@
    "kroki": [
     "w31-2-2"
    ],
-   "id": "m6"
+   "id": "m6",
+   "gotowe": "studio/kroniki/media/portret-hull.jpg"
   },
   {
    "rodzaj": "portret",
@@ -89,10 +79,10 @@
    "tytul": "płk Juan Perón",
    "szukaj": "Juan Domingo Perón",
    "kroki": [
-    "w31-3-6",
     "w31-3-12"
    ],
-   "id": "m7"
+   "id": "m7",
+   "gotowe": "studio/kroniki/media/portret-peron.jpg"
   },
   {
    "rodzaj": "portret",
@@ -100,13 +90,20 @@
    "tytul": "Getúlio Vargas",
    "szukaj": "Getulio Vargas",
    "kroki": [
-    "w31-4-1",
-    "w31-4-4",
-    "w31-4-6",
-    "w31-4-11"
+    "w31-4-4"
    ],
-   "id": "m8"
+   "id": "m8",
+   "gotowe": "studio/kroniki/media/portret-vargas.jpg"
   }
+ ],
+ "slownik": [
+  "boksytu | ruda, z której robi się aluminium",
+  "referendum, kraj głosuje | głosowanie, w którym decydują wszyscy obywatele",
+  "szyfrant | osoba, która zapisuje wiadomości tajnym szyfrem",
+  "kauczuk, gumę | surowiec z soku drzew, z którego robi się opony",
+  "cynę | metal potrzebny do puszek i lutowania",
+  "U-Boot, U-Booty | niemiecki okręt podwodny",
+  "malarię | choroba tropikalna przenoszona przez komary"
  ],
  "wlasne": [
   {
@@ -1645,7 +1642,11 @@
    "kamera": true,
    "zoom": 5,
    "kalendarz": "10 września 1939",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-king.jpg",
+   "portretPodpis": "premier William Lyon Mackenzie King",
+   "portretZrodlo": "Biuro Informacji Wojennej USA · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Wm_Lyon_Mackenzie_King.jpg"
   },
   {
    "typ": "obiekt",
@@ -1654,7 +1655,19 @@
    "kamera": true,
    "zoom": 4,
    "kalendarz": "10 grudnia 1939",
-   "wazna": true
+   "wazna": true,
+   "zeton": "okret",
+   "odglosy": "morze",
+   "daty": [
+    {
+     "data": "17 grudnia 1939",
+     "miejsce": "Wielka Brytania",
+     "gdzie": [
+      55.95,
+      -4.75
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -1663,21 +1676,35 @@
    "kamera": true,
    "zoom": 4.8,
    "kalendarz": "17 grudnia 1939",
-   "wazna": true
+   "wazna": true,
+   "nalot": {
+    "z": [
+     52,
+     -97
+    ],
+    "ile": 4
+   },
+   "efekt": "samoloty"
   },
   {
    "typ": "obiekt",
    "id": "w31-1-4",
    "tekst": "Roosevelt i King umawiają się w wagonie kolejowym, że będą bronić się razem.",
-   "kalendarz": "17 sierpnia 1940"
+   "kalendarz": "17 sierpnia 1940",
+   "portret": "studio/kroniki/media/portret-roosevelt.jpg",
+   "portretPodpis": "prezydent Franklin D. Roosevelt",
+   "portretZrodlo": "Leon Perskie · Wikimedia Commons, CC BY 2.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:FDR_1944_Color_Portrait.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w31-1-5",
-   "tekst": "Prawie 2 tysiące słabo wyszkolonych żołnierzy płynie do Azji. Za trzy tygodnie zacznie się tam bitwa.",
+   "tekst": "Prawie 2 tysiące słabo wyszkolonych żołnierzy płynie do Azji. Trzy tygodnie po ich przyjeździe zacznie się tam bitwa.",
    "kamera": true,
    "zoom": 3,
-   "kalendarz": "23 października 1941"
+   "kalendarz": "23 października 1941",
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "zdjecie",
@@ -1694,7 +1721,12 @@
    "kamera": true,
    "zoom": 5.4,
    "kalendarz": "24 grudnia 1941",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "morze",
+   "portret": "studio/kroniki/media/portret-degaulle.jpg",
+   "portretPodpis": "gen. Charles de Gaulle",
+   "portretZrodlo": "Archiwum Narodowe Wielkiej Brytanii · Wikimedia Commons, bez ograniczeń praw autorskich",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:General_Charles_de_Gaulle_in_1945.jpg"
   },
   {
    "typ": "wyczysc",
@@ -1866,7 +1898,10 @@
    "kamera": true,
    "zoom": 5.6,
    "kalendarz": "14 stycznia 1942",
-   "wazna": true
+   "wazna": true,
+   "zeton": "walizka",
+   "efekt": "pociag",
+   "muzyka": "zalobna"
   },
   {
    "typ": "zdjecie",
@@ -1874,7 +1909,8 @@
    "tytul": "„Do wszystkich Japończyków”",
    "podpis": "Ogłoszenie o wysiedleniu, 1942 r.",
    "zrodlo": "Komisja Bezpieczeństwa Kolumbii Brytyjskiej · Wikimedia Commons, domena publiczna",
-   "link": "https://commons.wikimedia.org/wiki/File:Notice_to_all_Japanese_Persons_and_Persons_of_Japanese_Racial_Origin_-_British_Columbia_Security_Commission_Japanese_internment_notice_%281942%29.jpg"
+   "link": "https://commons.wikimedia.org/wiki/File:Notice_to_all_Japanese_Persons_and_Persons_of_Japanese_Racial_Origin_-_British_Columbia_Security_Commission_Japanese_internment_notice_%281942%29.jpg",
+   "muzyka": "glowna"
   },
   {
    "typ": "kamera",
@@ -1891,7 +1927,8 @@
    "tekst": "Kraj głosuje za poborem, ale francuski Quebec mówi „nie”.",
    "kamera": false,
    "kalendarz": "27 kwietnia 1942",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum"
   },
   {
    "typ": "obiekt",
@@ -1907,7 +1944,9 @@
    "tekst": "U-Booty wpływają w głąb kraju. Ludzie widzą z brzegu płonące statki.",
    "kamera": true,
    "zoom": 5.2,
-   "kalendarz": "11 maja 1942"
+   "kalendarz": "11 maja 1942",
+   "efekt": "wybuch",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -1916,7 +1955,10 @@
    "kamera": true,
    "zoom": 5.8,
    "kalendarz": "14 października 1942",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch",
+   "odglosy": "morze",
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
@@ -1925,7 +1967,12 @@
    "kamera": true,
    "zoom": 5.2,
    "kalendarz": "14 sierpnia 1943",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "glowna",
+   "portret": "studio/kroniki/media/portret-churchill.jpg",
+   "portretPodpis": "premier Winston Churchill",
+   "portretZrodlo": "brytyjskie Ministerstwo Informacji · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Winston_Churchill_C3519635.jpg"
   },
   {
    "typ": "obiekt",
@@ -1934,7 +1981,8 @@
    "kamera": true,
    "zoom": 4.8,
    "kalendarz": "22 października 1943",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "morze"
   },
   {
    "typ": "zdjecie",
@@ -1950,20 +1998,29 @@
    "tekst": "Przywódcy planują, co zrobić z Niemcami po zwycięstwie.",
    "kamera": true,
    "zoom": 5.2,
-   "kalendarz": "11 września 1944"
+   "kalendarz": "11 września 1944",
+   "portret": "studio/kroniki/media/portret-churchill.jpg",
+   "portretPodpis": "premier Winston Churchill",
+   "portretZrodlo": "brytyjskie Ministerstwo Informacji · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Winston_Churchill_C3519635.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w31-1-13",
    "tekst": "Brakuje ochotników i rząd zmienia zdanie: poborowi pojadą na front.",
-   "kalendarz": "18 października 1944"
+   "kalendarz": "18 października 1944",
+   "odglosy": "tlum"
   },
   {
    "typ": "obiekt",
    "id": "w31-1-14",
    "tekst": "Szyfrant ucieka z ambasady ze 109 tajnymi dokumentami. Przez dwa dni nikt nie chce go słuchać.",
    "kalendarz": "5 września 1945",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-guzenko.jpg",
+   "portretPodpis": "Igor Guzenko",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Igor_Gouzenko_1946.jpg"
   },
   {
    "typ": "wyczysc",
@@ -2143,7 +2200,11 @@
    "tekst": "Ameryka postanawia: Niemcy nie dostaną tu żadnej kolonii.",
    "kamera": true,
    "zoom": 5,
-   "kalendarz": "21 lipca 1940"
+   "kalendarz": "21 lipca 1940",
+   "portret": "studio/kroniki/media/portret-hull.jpg",
+   "portretPodpis": "sekretarz stanu Cordell Hull",
+   "portretZrodlo": "Harris & Ewing · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:HULL,_CORDELL._HONORABLE_LCCN2016862713_(cropped).jpg"
   },
   {
    "typ": "obiekt",
@@ -2160,7 +2221,9 @@
    "tekst": "Ameryka pilnuje kopalni boksytu. Bez niego nie ma aluminium ani samolotów.",
    "kamera": true,
    "zoom": 5.2,
-   "kalendarz": "24 listopada 1941"
+   "kalendarz": "24 listopada 1941",
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "kamera",
@@ -2422,7 +2485,9 @@
    "tekst": "U-Booty strzelają do tankowców przy samej rafinerii. Nocą płonie morze.",
    "kamera": false,
    "kalendarz": "16 lutego 1942",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -2439,7 +2504,8 @@
    "kamera": true,
    "zoom": 5.4,
    "kalendarz": "30 czerwca 1943",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum"
   },
   {
    "typ": "wyczysc",
@@ -2612,7 +2678,13 @@
    "kamera": true,
    "zoom": 5.8,
    "kalendarz": "5 lipca 1941",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "licznik": {
+    "do": 500,
+    "przed": "ok.",
+    "opis": "zabitych Ekwadorczyków, Peruwiańczyków do stu"
+   }
   },
   {
    "typ": "kamera",
@@ -2652,7 +2724,15 @@
    "tekst": "Port zajmuje trzech spadochroniarzy. To pierwszy taki skok w Ameryce.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "23 lipca 1941"
+   "kalendarz": "23 lipca 1941",
+   "zeton": "helm",
+   "nalot": {
+    "z": [
+     -2.6,
+     -80.6
+    ],
+    "ile": 3
+   }
   },
   {
    "typ": "obiekt",
@@ -2833,7 +2913,9 @@
    "id": "w31-3-4",
    "tekst": "U-Booty topią dwa meksykańskie zbiornikowce, choć Meksyk nie walczy.",
    "kamera": false,
-   "kalendarz": "13 maja 1942"
+   "kalendarz": "13 maja 1942",
+   "efekt": "wybuch",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -2858,7 +2940,8 @@
    "kamera": true,
    "zoom": 5,
    "kalendarz": "22 maja 1942",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum"
   },
   {
    "typ": "obiekt",
@@ -2875,7 +2958,8 @@
    "kamera": true,
    "zoom": 5,
    "kalendarz": "4 czerwca 1943",
-   "wazna": true
+   "wazna": true,
+   "efekt": "czolgi"
   },
   {
    "typ": "obiekt",
@@ -2917,7 +3001,9 @@
    "kamera": true,
    "zoom": 3.2,
    "kalendarz": "27 marca 1945",
-   "wazna": true
+   "wazna": true,
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "zdjecie",
@@ -2934,7 +3020,12 @@
    "kamera": true,
    "zoom": 5.4,
    "kalendarz": "17 października 1945",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum",
+   "portret": "studio/kroniki/media/portret-peron.jpg",
+   "portretPodpis": "Juan Perón",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Juan_Domingo_Per%C3%B3n_(cropped_2).jpg"
   },
   {
    "typ": "zdjecie",
@@ -2951,7 +3042,7 @@
   {
    "typ": "plansza",
    "tytul": "Brazylia",
-   "podtytul": "1942 – 1945 r.",
+   "podtytul": "grudzień 1941 – 1945 r.",
    "tekst": "Jedyny kraj Ameryki Południowej, który wysłał do Europy całą dywizję.",
    "rozdzial": true,
    "kalendarz": false,
@@ -3113,7 +3204,8 @@
    "id": "w31-4-2",
    "tekst": "Stąd do Afryki jest najbliżej. Lotnisko w Natalu nazwą „trampoliną do zwycięstwa”.",
    "kalendarz": "19 grudnia 1941",
-   "wazna": true
+   "wazna": true,
+   "efekt": "samoloty"
   },
   {
    "typ": "obiekt",
@@ -3130,7 +3222,14 @@
    "kamera": true,
    "zoom": 5.4,
    "kalendarz": "15 sierpnia 1942",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch",
+   "odglosy": "morze",
+   "licznik": {
+    "do": 270,
+    "przed": "ok.",
+    "opis": "ofiar na jednym tylko statku „Baependi”"
+   }
   },
   {
    "typ": "obiekt",
@@ -3139,7 +3238,16 @@
    "kamera": true,
    "zoom": 5,
    "kalendarz": "22 sierpnia 1942",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum",
+   "licznik": {
+    "do": 642,
+    "opis": "ludzi traci Brazylia do 19 sierpnia"
+   },
+   "portret": "studio/kroniki/media/portret-vargas.jpg",
+   "portretPodpis": "prezydent Getúlio Vargas",
+   "portretZrodlo": "rząd Brazylii · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Getulio_Vargas_(1930).jpg"
   },
   {
    "typ": "obiekt",
@@ -3148,7 +3256,9 @@
    "kamera": true,
    "zoom": 4.6,
    "kalendarz": "30 listopada 1942",
-   "wazna": true
+   "wazna": true,
+   "zeton": "helm",
+   "odglosy": "deszcz"
   },
   {
    "typ": "obiekt",
@@ -3165,7 +3275,23 @@
    "kamera": true,
    "zoom": 3.4,
    "kalendarz": "2 lipca 1944",
-   "wazna": true
+   "wazna": true,
+   "zeton": "okret",
+   "odglosy": "morze",
+   "licznik": {
+    "do": 451,
+    "opis": "zabitych Brazylijczyków w całej kampanii"
+   },
+   "daty": [
+    {
+     "data": "18 września 1944",
+     "miejsce": "Camaiore",
+     "gdzie": [
+      43.94,
+      10.3
+     ]
+    }
+   ]
   },
   {
    "typ": "zdjecie",
@@ -3459,19 +3585,35 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "21 lutego 1945",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/monte-castello-1944.jpg",
+   "tytul": "Brazylijczycy pod Monte Castello",
+   "podpis": "Wcześniejszy, nieudany szturm z 29 listopada 1944 r.",
+   "zrodlo": "Brazylijski Korpus Ekspedycyjny · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Soldados_da_FEB_no_segundo_assalto_da_batalha_de_Monte_Castelo.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w31-4-9",
    "tekst": "Najkrwawsza bitwa Brazylii w tej wojnie. Miasteczko zamienia się w ruiny.",
-   "kalendarz": "14 kwietnia 1945"
+   "kalendarz": "14 kwietnia 1945",
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal",
+   "licznik": {
+    "do": 426,
+    "opis": "zabitych i rannych Brazylijczyków"
+   }
   },
   {
    "typ": "obiekt",
    "id": "w31-4-10",
    "tekst": "Cała niemiecka dywizja poddaje się Brazylijczykom. To prawie 15 tysięcy ludzi.",
-   "kalendarz": "28 kwietnia 1945",
+   "kalendarz": "28–30 kwietnia 1945",
    "wazna": true
   },
   {
@@ -3481,6 +3623,96 @@
    "kamera": true,
    "zoom": 5,
    "kalendarz": "29 października 1945"
+  },
+  {
+   "typ": "plansza",
+   "styl": "bilans",
+   "tytul": "Zachodnia półkula na wojnie",
+   "podtytul": "1939 – 1945",
+   "punkty": [
+    "Kanada | Program szkolenia dał 130 tysięcy lotników",
+    "Brazylia | Cała dywizja walczyła we Włoszech",
+    "Meksyk | Eskadra 201 walczyła nad Filipinami",
+    "Karaiby | Ropa i boksyt dla aliantów",
+    "Argentyna | Wypowiedziała wojnę dopiero w marcu 1945 r."
+   ],
+   "zrodlo": "opisy wydarzeń na mapie historycznej"
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Po wojnie",
+   "punkty": [
+    "II 1946 | Perón wygrywa wybory w Argentynie",
+    "1947 | Kraje Ameryki podpisują w Rio układ o wspólnej obronie",
+    "IV 1949 | Kanada zakłada z sojusznikami NATO",
+    "1988 | Kanada przeprasza wysiedlonych Japończyków",
+    "1998 | Peru i Ekwador kończą spór o granicę"
+   ],
+   "tekst": "Do Argentyny uciekło też wielu nazistów, wśród nich Adolf Eichmann.",
+   "zrodlo": "wydarzenia z mapy historycznej, lata 1946–1949 i 1998; The Canadian Encyclopedia",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
+   "wazna": true
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Po co przyjeżdżali do Kanady piloci z całej Wspólnoty Brytyjskiej?",
+     "odpowiedzi": [
+      "Na szkolenie",
+      "Na narty",
+      "Po złoto"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Nad kanadyjskimi polami nikt nie strzelał. Wyszkolono tam 130 tysięcy lotników."
+    },
+    {
+     "pytanie": "Co Niemcy ukryli na Labradorze?",
+     "odpowiedzi": [
+      "Złoto",
+      "Tajną stację pogodową",
+      "Fabrykę"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Kanadyjczycy znaleźli ją dopiero po ponad 30 latach."
+    },
+    {
+     "pytanie": "Który kraj Ameryki Południowej wysłał dywizję do Europy?",
+     "odpowiedzi": [
+      "Chile",
+      "Argentyna",
+      "Brazylia"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Jej żołnierze nosili naszywkę z wężem palącym fajkę."
+    },
+    {
+     "pytanie": "Kto walczył między sobą w lipcu 1941 r.?",
+     "odpowiedzi": [
+      "Peru i Ekwador",
+      "Meksyk i Kuba",
+      "Chile i Boliwia"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Spór o tę granicę zakończył się dopiero w 1998 r."
+    },
+    {
+     "pytanie": "Jak nazwano meksykańskich lotników na Filipinach?",
+     "odpowiedzi": [
+      "Pustynne Szczury",
+      "Azteckie Orły",
+      "Latające Tygrysy"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Była to Eskadra 201."
+    }
+   ]
   },
   {
    "typ": "plansza",

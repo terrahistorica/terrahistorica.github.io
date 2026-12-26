@@ -1,0 +1,3154 @@
+{
+ "tytul": "Wojna amerykańska",
+ "opis": "Rozdział 30 kroniki „Zimna wojna”. Punkty i strzałki są zapisane w tej kronice (pole „wlasne”), nie ma ich na zwykłej mapie. Numer wpisu z projektu jest w polu „nr”.",
+ "mapa": "mapa-historyczna",
+ "seria": "zimna-wojna",
+ "rozdzialSerii": 30,
+ "rok": 1965,
+ "tlo": 1965,
+ "muzyka": "natarcie",
+ "czasAuto": true,
+ "rytm": true,
+ "dzwiekSymboli": true,
+ "kalendarz": true,
+ "os": true,
+ "autor": "Terra Historica",
+ "zrodla": [
+  "Opisy wydarzeń | Źródła są pod opisem każdego punktu i każdej strzałki."
+ ],
+ "slownik": [
+  "eskalacja, eskalację | stopniowe zwiększanie walk i sił",
+  "kawaleria powietrzna | piechota przewożona i wspierana przez śmigłowce",
+  "strefa zdemilitaryzowana | pas ziemi, w którym nie wolno trzymać wojsk"
+ ],
+ "wlasne": [
+  {
+   "id": "zw86-1-1",
+   "typ": "znacznik",
+   "nr": "86.1.1",
+   "nazwa": "Atak na Pleiku i naloty odwetowe",
+   "data": "7 lutego 1965 r.",
+   "lat": 13.973,
+   "lng": 108.031,
+   "symbol": "dynamit",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Viet Cong"
+   ],
+   "opis": "7 lutego 1965 r. oddziały Viet Congu zaatakowały dwa amerykańskie obiekty koło Pleiku na płaskowyżu centralnym. Uderzyły zaraz po świętach Tet, gdy czujność południowowietnamskiej ochrony była obniżona. Do ośrodka doradców wdarło się od sześciu do dziesięciu ludzi, a na lotnisko Camp Holloway, bazę 52. Batalionu Lotniczego armii USA, dwa zespoły z ładunkami i moździerzami. Zginęło ośmiu lub dziewięciu Amerykanów, 128 zostało rannych, a pięć śmigłowców spłonęło. W Sajgonie przebywał wtedy McGeorge Bundy, doradca prezydenta USA do spraw bezpieczeństwa, który wraz z gen. Williamem Westmorelandem zalecił natychmiastowy odwet. Prezydent Lyndon Johnson zgodził się na naloty mimo wizyty radzieckiego premiera Aleksieja Kosygina w Hanoi, a sprzeciwił się im tylko senator Mike Mansfield. Jeszcze tego samego dnia w operacji „Flaming Dart” 29 samolotów z lotniskowców „Coral Sea” i „Hancock” zbombardowało koszary w Dong Hoi, a jeden z nich został zestrzelony. 10 lutego Viet Cong wysadził kwatery amerykańskich żołnierzy w Qui Nhon, zabijając 23 żołnierzy USA i siedmiu Wietnamczyków. Następnego dnia lotnictwo marynarki USA i Wietnamu Południowego uderzyło na koszary w Chanh Hoa i Chap Le. Hanoi, Moskwa i Pekin potępiły naloty, a Waszyngton przeszedł w marcu od pojedynczych odwetów do stałego bombardowania Północy.",
+   "opisZrodla": "1) [J. Van Staaveren, Gradual Failure. The Air War over North Vietnam 1965-1966, Air Force History and Museums Program, Waszyngton 2002, s. 9-24](https://archive.org/details/DTIC_ADA440196); 2) [G. A. Cosmas, The Joint Chiefs of Staff and the War in Vietnam 1960-1968, cz. 2, Office of Joint History, Waszyngton 2012, s. 213-217](https://archive.org/details/DTIC_ADA557393); 3) [J. Shulimson, C. M. Johnson, U.S. Marines in Vietnam. The Landing and the Buildup 1965, U.S. Marine Corps, Waszyngton 1978, s. 5](https://archive.org/details/usmarinesinvietn00jack_1); 4) A. Dmochowski, Wietnam 1962-1975, Bellona, Warszawa 2003, s. 102-103; 5) [„Peking Review”, Pekin, nr 7/1965, s. 4-10](https://archive.org/details/peking-review-1965-07)",
+   "opisUwagi": "Zabici w Pleiku: ośmiu według historii lotnictwa USA, dziewięciu według historii piechoty morskiej i A. Dmochowskiego. Prasa chińska podawała 234 zabitych i rannych."
+  },
+  {
+   "id": "zw86-1-11",
+   "typ": "ruch",
+   "nr": "86.1.11",
+   "nazwa": "Pomoc ZSRR i Chin → Wietnam Północny",
+   "data": "1965-1973",
+   "pkt": [
+    [
+     22.817,
+     108.317
+    ],
+    [
+     21.976,
+     106.712
+    ],
+    [
+     21.853,
+     106.761
+    ],
+    [
+     21.025,
+     105.841
+    ]
+   ],
+   "kolor": "#ff1744",
+   "rodzajRuchu": "zaopatrzenie",
+   "grubosc": 5,
+   "panstwa": [
+    "ZSRR",
+    "Chiny"
+   ],
+   "opis": "W latach 1965-1973 ZSRR i Chiny przysyłały do Wietnamu Północnego broń, paliwo, żywność, sprzęt przemysłowy i ludzi do jego obsługi. Bez tej pomocy kraj o słabym przemyśle nie mógłby odpierać nalotów i zaopatrywać walczących na Południu. Impuls dała wizyta radzieckiego premiera Aleksieja Kosygina w Hanoi w lutym 1965 r., a wiosną układy podpisał w Moskwie przywódca partii Le Duan. Ładunki szły dwiema drogami: morzem do Hajfongu, przez który wpływało około 4300 ton dziennie, i koleją z Chin przez Lang Son, którą jechało do 1500 ton. Statki przywoziły głównie ropę, ciężarówki i żywność, a pociągi większość uzbrojenia. ZSRR dostarczył rakiety przeciwlotnicze, myśliwce, radary i czołgi oraz instruktorów. Chiny przysyłały broń strzelecką, amunicję i ryż, a od 1965 r. również saperów, kolejarzy i artylerię przeciwlotniczą, łącznie w kilku latach ponad 300 tys. żołnierzy. Lotnictwo USA niszczyło mosty i tory, lecz do 1972 r. nie wolno mu było zaminować portów, a chińskie oddziały stale naprawiały linie. Według historyków wietnamskich chińska pomoc gospodarcza do 1974 r. wyniosła 2872 mln rubli, a radziecka 1831 mln. Hanoi umiało korzystać z obu skłóconych mocarstw, ale przyjaźń z Pekinem osłabła po jego zbliżeniu z USA w 1972 r.",
+   "opisZrodla": "1) [Luong Thi Hong, Brotherly Support. Economic Aid to Vietnam during the American War 1954-1975, „Vestnik NSU” 22 (10), Nowosybirsk 2023, s. 113-121](https://vestnik.nsu.ru/historyphilology/files/a137193084195f59b1de6e2ef251ce56.pdf); 2) [Le Minh Nam, Su giup do cua Trung Quoc trong khang chien chong My cuu nuoc, „Nguoi Quan Sat”, Hanoi 2025](https://nguoiquansat.vn/su-giup-do-cua-trung-quoc-trong-khang-chien-chong-my-cuu-nuoc-212841.html); 3) [W. Thompson, To Hanoi and Back. The United States Air Force and North Vietnam 1966-1973, Air Force History and Museums Program, Waszyngton 2000, s. 33-35, 71](https://archive.org/details/DTIC_ADA439924); 4) A. Dmochowski, Wietnam 1962-1975, Bellona, Warszawa 2003, s. 105, 129, 151",
+   "opisUwagi": "Wartość pomocy zależy od przeliczników i od tego, czy liczyć broń. Wojska chińskie: 310 tys. do 1968 r. według historyka wietnamskiego, a nawet ponad 320 tys. w innych opracowaniach."
+  },
+  {
+   "id": "zw86-1-12",
+   "typ": "ruch",
+   "nr": "86.1.12",
+   "nazwa": "Wojska sojuszników USA → Wietnam Południowy",
+   "data": "1965-1967",
+   "pkt": [
+    [
+     10.945,
+     106.824
+    ],
+    [
+     10.346,
+     107.084
+    ],
+    [
+     13.777,
+     109.224
+    ],
+    [
+     11.31,
+     106.098
+    ],
+    [
+     10.835,
+     106.96
+    ]
+   ],
+   "kolor": "#fff176",
+   "rodzajRuchu": "przerzut",
+   "grubosc": 5,
+   "panstwa": [
+    "Sojusznicy Stanów Zjednoczonych"
+   ],
+   "opis": "W latach 1965-1967 u boku armii USA stanęły w Wietnamie Południowym oddziały bojowe i pomocnicze z Korei Południowej, Australii, Nowej Zelandii, Tajlandii i Filipin. Już w kwietniu 1964 r. prezydent USA Lyndon Johnson wezwał inne państwa, by pokazały w tym kraju „więcej flag”. Waszyngton chciał dowieść, że nie prowadzi wojny sam, i w zamian za kontyngenty płacił, zbroił i dawał gwarancje. Pierwsi, w marcu 1965 r., rozlokowali się koło Bien Hoa południowokoreańscy saperzy i lekarze z jednostki „Dove”. W czerwcu do Vung Tau i Bien Hoa przybyli Australijczycy, a jesienią rejon Qui Nhon objęła pierwsza dywizja z Korei. Do października 1966 r. w Tay Ninh rozwinęła się filipińska grupa saperska i medyczna, a latem 1967 r. koło Long Thanh wylądował tajski pułk ochotniczy „Kobry Królowej”. Każdy rząd stawiał własne ograniczenia, więc nie powstało wspólne dowództwo, a jedynie rada uzgadniająca zadania. Viet Cong i Hanoi nazywały te wojska najemnikami i atakowały je tak samo jak Amerykanów. A. Dmochowski podaje około 50 tys. Koreańczyków, ponad 7 tys. Australijczyków, 6 tys. Tajów, 2 tys. Filipińczyków i kilkuset Nowozelandczyków. Poza koreańskimi były to siły raczej symboliczne, a europejscy sojusznicy USA nie przysłali wojsk bojowych.",
+   "opisZrodla": "1) [S. R. Larsen, J. L. Collins Jr., Allied Participation in Vietnam, Department of the Army, Waszyngton 1975, s. 2-5, 13-17, 22, 32-34, 60](https://archive.org/details/CMHPub90-5); 2) A. Dmochowski, Wietnam 1962-1975, Bellona, Warszawa 2003, s. 159-160; 3) [W. Stroock, South Koreans in Vietnam. A Force to Be Reckoned With, „Military Heritage”, 2012](https://warfarehistorynetwork.com/article/south-koreans-in-vietnam-a-force-to-be-reckoned-with/)",
+   "opisUwagi": "Liczebność kontyngentów zmieniała się co roku; podano wielkości z książki A. Dmochowskiego. Brak otwartego źródła wietnamskiego o całości."
+  },
+  {
+   "id": "zw86-1-12a",
+   "typ": "ruch",
+   "nr": "86.1.12a",
+   "nazwa": "Australijczycy i Nowozelandczycy → Bien Hoa",
+   "data": "27 maja - 21 lipca 1965 r.",
+   "pkt": [
+    [
+     -33.868,
+     151.207
+    ],
+    [
+     10.346,
+     107.084
+    ],
+    [
+     10.977,
+     106.818
+    ]
+   ],
+   "kolor": "#00e5ff",
+   "rodzajRuchu": "przerzut",
+   "grubosc": 5,
+   "panstwa": [
+    "Australia",
+    "Nowa Zelandia"
+   ],
+   "opis": "Od 27 maja do lipca 1965 r. Australia i Nowa Zelandia przerzuciły do Bien Hoa pod Sajgonem swoje pierwsze oddziały bojowe w tej wojnie. Oba rządy uważały obecność USA w Azji za podstawę własnego bezpieczeństwa i odpowiedziały na prośbę Waszyngtonu. Trzonem sił był 1. Batalion Królewskiego Pułku Australijskiego, a całością kontyngentu dowodził płk Oliver Jackson. 27 maja z Sydney wypłynął dawny lotniskowiec HMAS „Sydney” z 347 żołnierzami, pojazdami i zapasami. Po czternastu dniach, 10 czerwca, statek dotarł do Vung Tau, gdzie wojsko przejęły amerykańskie barki. Resztę batalionu przewiozły w dwa tygodnie wynajęte odrzutowce linii Qantas z bazy Richmond do Sajgonu. W lipcu dołączyła nowozelandzka 161. Bateria Artylerii z haubicami 105 mm. Batalion wszedł w skład amerykańskiej 173. Brygady Powietrznodesantowej, ale do września rząd w Canberze pozwalał mu tylko na obronę bazy i jej okolic. W styczniu 1966 r., już bez tych ograniczeń, odkrył pod Cu Chi rozległy zespół tuneli z dowództwem Viet Congu, a przez rok stracił 23 żołnierzy. Doświadczenia ze współpracy z Amerykanami skłoniły Australijczyków do utworzenia w 1966 r. samodzielnej grupy zadaniowej w Nui Dat.",
+   "opisZrodla": "1) [50th Anniversary of the Deployment of the First Australian Combat Troops, Australian War Memorial, Canberra 2015](https://www.awm.gov.au/media/press-releases/1rar-02); 2) [1st Battalion, Royal Australian Regiment, Australian War Memorial](https://www.awm.gov.au/unit/U53496); 3) [Bien Hoa Province, Anzac Portal, Department of Veterans’ Affairs, Canberra](https://anzacportal.dva.gov.au/node/574); 4) [S. R. Larsen, J. L. Collins Jr., Allied Participation in Vietnam, Department of the Army, Waszyngton 1975, s. 89-93, 106](https://archive.org/details/CMHPub90-5)",
+   "opisUwagi": "Bateria nowozelandzka: 21 lipca jako data przybycia według armii USA, 16 lipca jako początek działań według komisji upamiętnienia wojny."
+  },
+  {
+   "id": "zw86-1-12b",
+   "typ": "ruch",
+   "nr": "86.1.12b",
+   "nazwa": "Dywizje południowokoreańskie → Qui Nhon",
+   "data": "29 września 1965 r. - 8 października 1966 r.",
+   "pkt": [
+    [
+     35.102,
+     129.03
+    ],
+    [
+     11.921,
+     109.159
+    ],
+    [
+     13.777,
+     109.224
+    ],
+    [
+     13.096,
+     109.321
+    ],
+    [
+     12.492,
+     109.125
+    ]
+   ],
+   "kolor": "#7986cb",
+   "rodzajRuchu": "przerzut",
+   "grubosc": 5,
+   "panstwa": [
+    "Korea Południowa"
+   ],
+   "opis": "Od września 1965 r. do października 1966 r. Korea Południowa przerzuciła do środkowego Wietnamu dwie dywizje piechoty i brygadę piechoty morskiej. Prezydent Park Chung-hee uzyskał w zamian opłacenie żołnierzy przez USA, nową broń i gwarancję pozostawienia wojsk amerykańskich w Korei. Zgromadzenie Narodowe w Seulu wyraziło zgodę 19 sierpnia 1965 r. Pierwsza ruszyła Stołeczna Dywizja Piechoty „Tygrys” gen. Chae Myung-shina, której główna część stanęła w listopadzie około 10 km na zachód od Qui Nhon. 2. Brygada Piechoty Morskiej „Błękitny Smok” wylądowała w Cam Ranh, a w grudniu przeszła pod Tuy Hoa, gdzie działał północnowietnamski 95. Pułk. Od 5 września do 8 października 1966 r. przybyła 9. Dywizja Piechoty „Biały Koń”, rozmieszczona wokół Ninh Hoa. Koreańczycy chronili drogi nr 1 i 19 oraz porty, a dowodzili sobą sami, współdziałając z Amerykanami na zasadzie próśb. W pierwszym roku Dywizja „Tygrys” ogłosiła zabicie ponad 3 tys. przeciwników przy 290 własnych poległych. Później ujawniono, że koreańskie oddziały zabijały też ludność wiosek, którą podejrzewały o sprzyjanie Viet Congowi. Kontyngent, liczący pod koniec 1966 r. około 45 tys. ludzi, był największy po amerykańskim, a do 1973 r. przez Wietnam przeszło ponad 300 tys. Koreańczyków, z których zginęło 5099.",
+   "opisZrodla": "1) [S. R. Larsen, J. L. Collins Jr., Allied Participation in Vietnam, Department of the Army, Waszyngton 1975, s. 125-143](https://archive.org/details/CMHPub90-5); 2) [W. Stroock, South Koreans in Vietnam. A Force to Be Reckoned With, „Military Heritage”, 2012](https://warfarehistorynetwork.com/article/south-koreans-in-vietnam-a-force-to-be-reckoned-with/); 3) [The Vietnam War and Dispatched Troops, Korea 100, Academy of Korean Studies, Seongnam](https://dh.aks.ac.kr/Korea100/wiki/index.php/The_Vietnam_War_and_Dispatched_Troops); 4) A. Dmochowski, Wietnam 1962-1975, Bellona, Warszawa 2003, s. 159-160",
+   "opisUwagi": "Na liście: X 1965 - 1966. Pierwszy rzut dywizji miał wyruszyć 29 września 1965 r."
+  },
+  {
+   "id": "zw86-1-2",
+   "typ": "znacznik",
+   "nr": "86.1.2",
+   "nazwa": "Operacja Rolling Thunder",
+   "data": "2 marca 1965 r. - 1 listopada 1968 r.",
+   "lat": 19.5,
+   "lng": 105.6,
+   "symbol": "nalot",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Stany Zjednoczone"
+   ],
+   "opis": "Od 2 marca 1965 r. do 1 listopada 1968 r. lotnictwo USA prowadziło operację „Rolling Thunder”, czyli stałe bombardowanie Wietnamu Północnego. Miała ona stopniowanym naciskiem skłonić Hanoi do zaprzestania wspierania wojny na Południu, a zarazem nie sprowokować Chin i ZSRR. O celach decydowali prezydent Lyndon Johnson i sekretarz obrony Robert McNamara, a wykonaniem kierował dowódca sił na Pacyfiku, adm. Ulysses Grant Sharp. Pierwszego dnia ponad sto samolotów zaatakowało skład amunicji w Xom Bang i bazę morską w Quang Khe, tracąc pięć maszyn. Naloty przesuwano stopniowo na północ, od dróg i mostów po przemysł, ale długo wyłączano z nich rejon Hanoi i Hajfongu oraz pas przy granicy chińskiej. Obrona, oparta na sprzęcie radzieckim, liczyła w 1965 r. około 5 tys. dział, a dwa lata później 10 tys. W lipcu 1965 r. radziecka obsługa po raz pierwszy zestrzeliła amerykański samolot rakietą. Wiosną 1968 r. prezydent ograniczył naloty do południowej części kraju, a jesienią wstrzymał je całkowicie. Amerykanie wykonali ponad 300 tys. lotów bojowych, zrzucili 864 tys. ton bomb i rakiet i stracili 922 samoloty, podczas gdy Hanoi ogłosiło zestrzelenie 3243. CIA oceniała w maju 1967 r., że zginęło dotąd około 21 tys. mieszkańców Północy, a operacja nie zatrzymała przerzutu na Południe.",
+   "opisZrodla": "1) [J. Van Staaveren, Gradual Failure. The Air War over North Vietnam 1965-1966, Air Force History and Museums Program, Waszyngton 2002, s. 83-84](https://archive.org/details/DTIC_ADA440196); 2) A. Dmochowski, Wietnam 1962-1975, Bellona, Warszawa 2003, s. 102-104, 150-151; 3) [S. J. Cox, H-Gram 017, Naval History and Heritage Command, Waszyngton 2018](https://www.history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-017/h-017-2.html); 4) [J. T. Correll, Rolling Thunder, „Air & Space Forces Magazine”, 2017](https://www.airandspaceforces.com/article/rolling-thunder/); 5) [„Vietnam Courier”, Hanoi, 11.11.1968, s. 1, 4](https://archive.org/details/vietnam-courier.1968-11-11); 6) [Estimated Casualties in North Vietnam Resulting From the Rolling Thunder Program, CIA, 21 maja 1967](https://archive.org/details/cia-readingroom-document-cia-rdp78s02149r000200020003-4)",
+   "opisUwagi": "Straty lotnictwa: 922 samoloty według źródeł amerykańskich, 3243 według władz w Hanoi. Koniec operacji: rozkaz ogłoszono 31 października, w Wietnamie obowiązywał od 1 listopada."
+  },
+  {
+   "id": "zw86-1-2a",
+   "typ": "znacznik",
+   "nr": "86.1.2a",
+   "nazwa": "Pierwsze naloty na most w Thanh Hoa",
+   "data": "3-4 kwietnia 1965 r.",
+   "lat": 19.8381,
+   "lng": 105.7942,
+   "symbol": "nalot",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Stany Zjednoczone"
+   ],
+   "opis": "3 i 4 kwietnia 1965 r. samoloty Sił Powietrznych USA po raz pierwszy zaatakowały most kolejowo-drogowy Ham Rong („Smocza Paszcza”) pod Thanh Hoa, około 120 km na południe od Hanoi. Przeprawa na rzece Ma miała 165 m długości i leżała na głównej drodze zaopatrzenia na południe kraju. Zniszczoną w wojnie z Francuzami, odbudowano ją i oddano do użytku w 1964 r. w obecności Ho Chi Minha. Pierwszym uderzeniem 79 samolotów dowodził ppłk Robinson Risner. Zrzucono 254 bomby 340-kilogramowe i odpalono 266 rakiet, lecz przęsła się nie zawaliły. Następnego dnia Risner poprowadził 48 myśliwców bombardujących F-105, które wyrwały dziury w jezdni i przerwały ruch tylko na krótko. Północnowietnamskie MiG-i-17 zaskoczyły krążące przed atakiem maszyny i strąciły dwie z nich. Według historii lotnictwa USA w rejonie mostu stracono przez dwa dni pięć samolotów. Prowincja Thanh Hoa do dziś podaje, że jej obrońcy, w tym milicja, zniszczyli 47 maszyn. Most stał się w Wietnamie symbolem oporu i mimo wielu nalotów runął dopiero w 1972 r., trafiony bombami kierowanymi.",
+   "opisZrodla": "1) [J. Van Staaveren, Gradual Failure. The Air War over North Vietnam 1965-1966, Air Force History and Museums Program, Waszyngton 2002, s. 105-109](https://archive.org/details/DTIC_ADA440196); 2) [W. Thompson, To Hanoi and Back. The United States Air Force and North Vietnam 1966-1973, Air Force History and Museums Program, Waszyngton 2000, s. 27](https://archive.org/details/DTIC_ADA439924); 3) [Mai Luan, Ham Rong - ban hung ca chien thang, „Nhan Dan”, Hanoi 2025](https://nhandan.vn/ham-rong-ban-hung-ca-chien-thang-post868363.html); 4) A. Dmochowski, Wietnam 1962-1975, Bellona, Warszawa 2003, s. 254",
+   "opisUwagi": "Strona amerykańska podaje utratę 5 samolotów przy moście, wietnamska 47 w całej prowincji. Przęsła runęły 14 maja 1972 r. według historii lotnictwa USA."
+  },
+  {
+   "id": "zw86-1-3",
+   "typ": "ruch",
+   "nr": "86.1.3",
+   "nazwa": "Amerykańska piechota morska → Da Nang",
+   "data": "8 marca 1965 r.",
+   "pkt": [
+    [
+     26.196,
+     127.646
+    ],
+    [
+     16.118,
+     108.21
+    ],
+    [
+     16.092,
+     108.145
+    ],
+    [
+     16.044,
+     108.199
+    ]
+   ],
+   "kolor": "#e040fb",
+   "rodzajRuchu": "desant-morski",
+   "grubosc": 6,
+   "panstwa": [
+    "Stany Zjednoczone"
+   ],
+   "opis": "8 marca 1965 r. 9. Ekspedycyjna Brygada Piechoty Morskiej USA zaczęła lądować w Da Nang, jako pierwsza amerykańska jednostka bojowa wojsk lądowych w Wietnamie Południowym. O ochronę tamtejszej bazy lotniczej poprosił gen. William Westmoreland, który obawiał się ataków Viet Congu. Brygada, dowodzona przez gen. Fredericka Karcha, składała się z dwóch batalionów i oddziałów wsparcia, razem około 3500 ludzi. O 5.45 cztery okręty wiceadmirała Dona Wulzena stanęły na kotwicy cztery kilometry od brzegu. Wysoka fala zrywała liny i opóźniła desant o godzinę, więc pierwszy rzut 3. Batalionu 9. Pułku dotarł na plażę „Red Beach 2” dopiero po dziewiątej. Na piasku czekali dowódca I Korpusu gen. Nguyen Chanh Thi, burmistrz i dziewczęta z girlandami kwiatów. Kolumna ruszyła potem drogą nr 1 na lotnisko, a z Okinawy przyleciały pierwsze samoloty z 1. Batalionem 3. Pułku. Rozkaz zakazywał brygadzie działań przeciw partyzantom poza obroną bazy, a do walki tego dnia nie doszło. Rząd premiera Phan Huy Quata, który o wojska nie prosił, dał zgodę tydzień wcześniej, natomiast Chiny potępiły desant oświadczeniem z 12 marca. W ciągu kilku miesięcy obrona baz zmieniła się w działania zaczepne, które stopniowo wciągnęły do walki setki tysięcy żołnierzy.",
+   "opisZrodla": "1) [J. Shulimson, C. M. Johnson, U.S. Marines in Vietnam. The Landing and the Buildup 1965, U.S. Marine Corps, Waszyngton 1978, s. 10-15](https://archive.org/details/usmarinesinvietn00jack_1); 2) [G. A. Cosmas, MACV. The Joint Command in the Years of Escalation 1962-1967, U.S. Army Center of Military History, Waszyngton 2006, s. 177-179](https://archive.org/details/CMHPub91-6); 3) A. Dmochowski, Wietnam 1962-1975, Bellona, Warszawa 2003, s. 107; 4) [„Peking Review”, Pekin, nr 12/1965, s. 3-5](https://archive.org/details/peking-review-1965-12)",
+   "opisUwagi": "Prasa chińska podawała początek desantu na 7 marca, co wynika z różnicy czasu."
+  },
+  {
+   "id": "zw86-1-4",
+   "typ": "znacznik",
+   "nr": "86.1.4",
+   "nazwa": "Zamach na ambasadę USA w Sajgonie",
+   "data": "30 marca 1965 r.",
+   "lat": 10.7712,
+   "lng": 106.7051,
+   "symbol": "zamach",
+   "kolor": "#69f0ae",
+   "panstwa": [
+    "Viet Cong"
+   ],
+   "opis": "30 marca 1965 r. przed południem Viet Cong zdetonował samochód z materiałem wybuchowym przed ambasadą Stanów Zjednoczonych w Sajgonie. Celem był pięciopiętrowy budynek w śródmieściu, siedziba kierownictwa amerykańskiej misji. Ambasador Maxwell Taylor przebywał wtedy na naradach w Waszyngtonie, a placówką kierował jego zastępca U. Alexis Johnson. Kierowca zatrzymał wóz kilka metrów od gmachu, a gdy policjant kazał mu odjechać, doszło do strzelaniny. Eksplozja zburzyła wnętrze parteru, wybiła wszystkie okna i zniszczyła restaurację po drugiej stronie ulicy. Zginęło dwoje Amerykanów, sekretarka CIA Barbara Robbins i podoficer marynarki Manolito Castillo, oraz około 20 Wietnamczyków. Rannych zostało blisko 200 osób, przeważnie miejscowych przechodniów i pracowników, a wśród nich Johnson i szef placówki CIA Peer de Silva, który częściowo stracił wzrok. Prezydent USA Lyndon Johnson potępił zamach, ale nie zarządził osobnego nalotu odwetowego, bo stałe bombardowanie Północy już trwało. 1 kwietnia zwrócił się do Kongresu o milion dolarów na nowy gmach. Robbins uważa się za pierwszą kobietę z CIA, która zginęła na służbie, a zamach pokazał, że Amerykanie nie są bezpieczni nawet w stolicy.",
+   "opisZrodla": "1) [Foreign Relations of the United States 1964-1968, t. II, dok. 221, Departament Stanu USA](https://history.state.gov/historicaldocuments/frus1964-68v02/d221); 2) [Viet Cong Bombing of the U.S. Embassy in Saigon, The United States of America Vietnam War Commemoration](https://vietnamwar50th.com/1965_stemming_the_tide/Viet-Cong-Bombing-of-the-U-S-Embassy-in-Saigon); 3) [G. A. Cosmas, MACV. The Joint Command in the Years of Escalation 1962-1967, U.S. Army Center of Military History, Waszyngton 2006, s. 197](https://archive.org/details/CMHPub91-6); 4) [Foreign Relations. Outrages like This, „Time”, 9 kwietnia 1965](https://time.com/archive/6833564/foreign-relations-outrages-like-this/)",
+   "opisUwagi": "Wybuch nastąpił około 10.00 według Departamentu Stanu, o 10.46 według „Time”; oba źródła podają 22 zabitych. Źródła wietnamskiego nie udało się otworzyć."
+  },
+  {
+   "id": "zw86-1-5",
+   "typ": "znacznik",
+   "nr": "86.1.5",
+   "nazwa": "Pierwszy wielki marsz antywojenny w Waszyngtonie",
+   "data": "17 kwietnia 1965 r.",
+   "lat": 38.8881,
+   "lng": -77.035,
+   "symbol": "tlum",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Studenci na rzecz Społeczeństwa Demokratycznego"
+   ],
+   "opis": "17 kwietnia 1965 r. w Waszyngtonie odbyła się pierwsza ogólnokrajowa demonstracja przeciw wojnie w Wietnamie, a zarazem największy dotąd marsz pokojowy w tym mieście. Zwołano ją kilka tygodni po rozpoczęciu stałych nalotów na Północ i lądowaniu piechoty morskiej w Da Nang. Organizatorem byli Studenci na rzecz Społeczeństwa Demokratycznego (SDS), na których czele stał 26-letni Paul Potter. Rano uczestnicy pikietowali Biały Dom, a około 13 zebrali się w amfiteatrze Sylvan przy pomniku Waszyngtona. Przemawiali tam senator Ernest Gruening, dziennikarz I. F. Stone i historyk Staughton Lynd, a śpiewały Joan Baez i Judy Collins. W ostatnim wystąpieniu Potter wezwał, by nazwać po imieniu ustrój, który prowadzi do takich wojen. Potem tłum przeszedł około dwóch kilometrów pod Kapitol. Liczbę uczestników oceniono na 15-25 tys., z czego trzy czwarte stanowili studenci, czyli było ich mniej więcej tylu, ilu żołnierzy USA w Wietnamie. Do października liczba kół SDS wzrosła z 41 do 89, a członków było już około 10 tys. Marsz uczynił z niewielkiej organizacji główną siłę studenckiego sprzeciwu i zapoczątkował serię coraz większych demonstracji.",
+   "opisZrodla": "1) [J. P. Drury, Paul Potter, „The Incredible War”, „Voices of Democracy” 4, University of Maryland, 2009, s. 23-40](https://voicesofdemocracy.umd.edu/wp-content/uploads/2010/08/drury-potter.pdf); 2) [1968. The Global Revolutions, Columbia University Libraries, Nowy Jork](https://exhibitions.library.columbia.edu/exhibits/show/global-revolutions/student_movement/1965_demonstration); 3) [April 17, 1965. Largest Anti-War Protest, Zinn Education Project](https://www.zinnedproject.org/news/tdih/largest-antiwar-protest/)",
+   "opisUwagi": "Liczba uczestników: od 15 tys. według prasy do 25 tys. według policji."
+  },
+  {
+   "id": "zw86-1-6",
+   "typ": "znacznik",
+   "nr": "86.1.6",
+   "nazwa": "Bitwa pod Dong Xoai",
+   "data": "9-13 czerwca 1965 r.",
+   "lat": 11.5372,
+   "lng": 106.8961,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Viet Cong"
+   ],
+   "opis": "Od 9 do 13 czerwca 1965 r. pod Dong Xoai, około 85 km na północ od Sajgonu, Viet Cong zadał armii Wietnamu Południowego jej najcięższą porażkę od początku roku. Bitwa była częścią ofensywy, która miała rozbijać główne siły rządowe i połączyć bazy wokół stolicy z płaskowyżem centralnym. Atakowały dwa pułki, 272. i 273., w sile co najmniej 1500 ludzi. Obozu sił specjalnych i siedziby dystryktu broniło około 400 żołnierzy miejscowych oddziałów z garstką Amerykanów, wśród nich por. Charlesem Williamsem i podoficerem marynarki Marvinem Shieldsem. Szturm zaczął się przed północą ostrzałem z moździerzy, a do południa 10 czerwca napastnicy zajęli większość obozu. Śmigłowce wywiozły ocalałych obrońców siedziby dystryktu, a obaj ranni Amerykanie dostali później Medal Honoru, Shields pośmiertnie. Lądujące na odsiecz bataliony piechoty i komandosów wpadały w przygotowane zasadzki, a 12 czerwca ten sam los spotkał spadochroniarzy. Potem Viet Cong odszedł, nie próbując utrzymać miasta, a wysłana w ten rejon amerykańska 173. Brygada Powietrznodesantowa nie zdążyła wejść do walki. Wojska rządowe straciły według danych amerykańskich 416 zabitych, 174 rannych i 233 zaginionych. Klęska wzmocniła żądania gen. Williama Westmorelanda, by przysłać wielkie jednostki USA i pozwolić im atakować.",
+   "opisZrodla": "1) [J. M. Carland, Stemming the Tide, May 1965 to October 1966, U.S. Army Center of Military History, Waszyngton 2000, s. 27-28, 45-47](https://archive.org/details/CMHPub91-5); 2) [G. A. Cosmas, MACV. The Joint Command in the Years of Escalation 1962-1967, U.S. Army Center of Military History, Waszyngton 2006, s. 228](https://archive.org/details/CMHPub91-6); 3) [Week of June 11. Battle of Dong Xoai, The United States of America Vietnam War Commemoration](https://vietnamwar50th.com/education/week_of_june_11); 4) [„Peking Review”, Pekin, nr 25/1965, s. 26-27](https://archive.org/details/peking-review-1965-25)",
+   "opisUwagi": "Amerykańska komisja upamiętnienia wojny podaje numery pułków 762. i 763. Prasa chińska twierdziła, że oddział sił specjalnych został zniszczony w całości."
+  },
+  {
+   "id": "zw86-1-7",
+   "typ": "znacznik",
+   "nr": "86.1.7",
+   "nazwa": "Johnson zwiększa siły do 125 tysięcy",
+   "data": "28 lipca 1965 r.",
+   "lat": 38.8977,
+   "lng": -77.0365,
+   "symbol": "mikrofon",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Stany Zjednoczone"
+   ],
+   "opis": "28 lipca 1965 r. prezydent USA Lyndon Johnson ogłosił na konferencji prasowej w Białym Domu zwiększenie sił w Wietnamie z 75 do 125 tys. żołnierzy. Wiosenna ofensywa Viet Congu rozbiła wiele batalionów rządowych i groziła upadkiem Wietnamu Południowego. Gen. William Westmoreland prosił w czerwcu o łącznie 44 bataliony bojowe, a sekretarz obrony Robert McNamara poparł go po wizycie w Sajgonie. Przed wciągnięciem kraju w wojnę bez wyjścia ostrzegał podsekretarz stanu George Ball, lecz na naradzie nikt inny nie zgłosił sprzeciwu. Johnson zapowiedział natychmiastowe wysłanie 1. Dywizji Kawalerii Powietrznej i dodał, że później pojadą następni. Miesięczny pobór podniósł z 17 do 35 tys. ludzi, ale nie powołał rezerw i nie wystąpił do Kongresu o wypowiedzenie wojny. Zadeklarował zarazem gotowość przejścia „z pola bitwy do stołu konferencyjnego”. Pekin odpowiedział, że Stany Zjednoczone przechodzą od wojny prowadzonej rękami Sajgonu do własnej wojny lokalnej. W ciągu dwóch lat liczba żołnierzy USA zbliżyła się do pół miliona. Historycy uznają tę decyzję za właściwy początek wielkiej wojny lądowej, bo Johnson publicznie pomniejszył jej skalę i nie podał końcowej liczby wojsk.",
+   "opisZrodla": "1) [The President’s News Conference, 28 lipca 1965, The American Presidency Project, University of California, Santa Barbara](https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1038); 2) [G. A. Cosmas, The Joint Chiefs of Staff and the War in Vietnam 1960-1968, cz. 2, Office of Joint History, Waszyngton 2012, s. 306-310](https://archive.org/details/DTIC_ADA557393); 3) A. Dmochowski, Wietnam 1962-1975, Bellona, Warszawa 2003, s. 108-109; 4) [„Peking Review”, Pekin, nr 32/1965, s. 17-18](https://archive.org/details/peking-review-1965-32)"
+  },
+  {
+   "id": "zw86-1-8",
+   "typ": "znacznik",
+   "nr": "86.1.8",
+   "nazwa": "Operacja Starlite",
+   "data": "18-24 sierpnia 1965 r.",
+   "lat": 15.299,
+   "lng": 108.84,
+   "symbol": "desant",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Stany Zjednoczone"
+   ],
+   "opis": "Od 18 do 24 sierpnia 1965 r. piechota morska USA przeprowadziła na półwyspie Van Tuong, na południe od bazy Chu Lai, operację „Starlite”. Było to jej pierwsze duże starcie z regularnym oddziałem Viet Congu, 1. Pułkiem, zwanym przez stronę wietnamską pułkiem Ba Gia. Rozpoznanie meldowało, że pułk zbliża się do Chu Lai, więc gen. Lewis Walt postanowił uderzyć pierwszy. Atakiem kierował płk Oscar Peatross: 3. Batalion 3. Pułku lądował z morza, a 2. Batalion 4. Pułku śmigłowcami w głębi lądu. O 6.30 pierwsze kompanie wyszły na plażę niemal bez oporu, lecz przy lądowisku „Blue” obrońcy, ukryci w wioskach i na wzgórzach, wzięli Amerykanów w krzyżowy ogień. Pod An Cuong wpadła w zasadzkę kolumna transporterów z zaopatrzeniem. Wsparcie zapewniały samoloty, artyleria i okręty, a w nocy większość oddziałów wietnamskich wymknęła się z okrążenia. Przeszukiwanie wiosek i tuneli trwało jeszcze pięć dni. Amerykanie stracili 45 zabitych i 203 rannych, a straty przeciwnika policzyli na 614 zabitych; strona wietnamska ogłosiła wyeliminowanie 919 Amerykanów. Obie uznały się za zwycięzców: marines uwierzyli w skuteczność desantów, a Hanoi w to, że wojska USA można pokonać.",
+   "opisZrodla": "1) [J. Shulimson, C. M. Johnson, U.S. Marines in Vietnam. The Landing and the Buildup 1965, U.S. Marine Corps, Waszyngton 1978, s. 69-83](https://archive.org/details/usmarinesinvietn00jack_1); 2) [G. A. Cosmas, MACV. The Joint Command in the Years of Escalation 1962-1967, U.S. Army Center of Military History, Waszyngton 2006, s. 249](https://archive.org/details/CMHPub91-6); 3) [Nguyen Trang, Ky niem 60 nam Chien thang Van Tuong, „Sai Gon Giai Phong”, Ho Chi Minh 2025](https://www.sggp.org.vn/ky-niem-60-nam-chien-thang-van-tuong-post808919.html)",
+   "opisUwagi": "Każda strona podaje tylko straty przeciwnika według własnych obliczeń. W późniejszym opracowaniu armii USA mowa o 700 zabitych i rannych Wietnamczykach."
+  },
+  {
+   "id": "zw86-1-9",
+   "typ": "znacznik",
+   "nr": "86.1.9",
+   "nazwa": "Oblężenie Plei Me",
+   "data": "19-25 października 1965 r.",
+   "lat": 13.6175,
+   "lng": 107.9175,
+   "symbol": "oblezenie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wietnam Północny"
+   ],
+   "opis": "Od 19 do 25 października 1965 r. wojska Wietnamu Północnego oblegały obóz sił specjalnych Plei Me, 45 km na południowy zachód od Pleiku. Gen. Chu Huy Man, dowódca Frontu B3, chciał zmusić przeciwnika do wysłania odsieczy i zniszczyć ją po drodze. 33. Pułk miał otoczyć obóz, a 320. Pułk, w dokumentach amerykańskich 32., zaczaić się przy jedynej szosie. Bazy bronili górale z miejscowych oddziałów, dowodzeni przez Wietnamczyków i wspierani przez amerykańskich doradców. Oblężonych ratowało lotnictwo, które w ciągu pierwszej doby wykonało ponad sto nalotów i zrzucało żywność oraz amunicję. 22 października do środka przebiło się około 175 komandosów mjr. Charlesa Beckwitha. Dzień później kolumna 1400 ludzi z czołgami, wysłana z Pleiku przez gen. Vinh Loca, wpadła w zasadzkę, ale odparła atak dzięki artylerii i samolotom, a po dwóch dniach dotarła do obozu. Nad ranem 26 października 33. Pułk, osłabiony stratami, wycofywał się już w stronę granicy kambodżańskiej. Według źródeł amerykańskich stracił dwóch dowódców batalionów, a jeden z jego batalionów około 250 ludzi; Hanoi podało natomiast, że zniszczono kolumnę odsieczy i kilkadziesiąt pojazdów. Pościg 1. Dywizji Kawalerii USA za odchodzącymi pułkami doprowadził trzy tygodnie później do bitwy w dolinie Ia Drang.",
+   "opisZrodla": "1) [J. M. Carland, Stemming the Tide, May 1965 to October 1966, U.S. Army Center of Military History, Waszyngton 2000, s. 99-106](https://archive.org/details/CMHPub91-5); 2) [Ho Khang, Chien dich Plei Me, „Nhan Dan”, Hanoi 2005](https://special.nhandan.vn/chien-dich-plei-me/index.html); 3) [M. L. Pribbenow, The Fog of War. The Vietnamese View of the Ia Drang Battle, 2001](https://cherrieswriter.com/2017/01/17/the-fog-of-war-the-vietnamese-view-of-the-ia-drang-battle/)",
+   "opisUwagi": "Straty kolumny odsieczy: strona wietnamska pisze o zniszczeniu 86-89 pojazdów, amerykańska o odparciu zasadzki."
+  },
+  {
+   "id": "zw86-1-10",
+   "typ": "znacznik",
+   "nr": "86.1.10",
+   "nazwa": "Bitwa w dolinie Ia Drang",
+   "data": "14-18 listopada 1965 r.",
+   "lat": 13.5667,
+   "lng": 107.7167,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Stany Zjednoczone",
+    "Wietnam Północny"
+   ],
+   "opis": "Od 14 do 18 listopada 1965 r. w dolinie Ia Drang, u stóp masywu Chu Pong przy granicy kambodżańskiej, amerykańska 1. Dywizja Kawalerii stoczyła pierwszą dużą bitwę z regularną armią Wietnamu Północnego. Dywizja, przerzucana śmigłowcami, szukała pułków cofających się spod Plei Me. 14 listopada przed południem ppłk Harold Moore wylądował z 1. Batalionem 7. Pułku Kawalerii na polanie oznaczonej „X-Ray”. Nie wiedział, że w pobliżu stoją świeży 66. Pułk i część 33. Pułku, którymi na miejscu kierował Nguyen Huu An z dowództwa Frontu B3. Przez dwa dni Wietnamczycy szturmowali lądowisko, często z bardzo bliska, aby uniknąć ognia artylerii. Odrzuciły ich haubice, śmigłowce szturmowe i bombowce B-52, użyte po raz pierwszy do bezpośredniego wsparcia piechoty. 17 listopada 2. Batalion 7. Pułku ppłk. Roberta McDade’a, maszerujący do polany „Albany”, wpadł na 8. Batalion 66. Pułku i w walce wręcz stracił niemal 40% ludzi. Amerykanie stracili 79 zabitych na „X-Ray” i 151-155 pod „Albany”, a straty przeciwnika ocenili w całej kampanii na 3561 zabitych. Hanoi ogłosiło zniszczenie dwóch amerykańskich batalionów. Obie strony uznały bitwę za swój sukces: gen. William Westmoreland zobaczył w niej potwierdzenie wojny na wyniszczenie, a dowódcy Północy dowód, że walka na małą odległość odbiera USA przewagę ognia.",
+   "opisZrodla": "1) [J. M. Carland, Stemming the Tide, May 1965 to October 1966, U.S. Army Center of Military History, Waszyngton 2000, s. 113-149](https://archive.org/details/CMHPub91-5); 2) [M. L. Pribbenow, The Fog of War. The Vietnamese View of the Ia Drang Battle, 2001](https://cherrieswriter.com/2017/01/17/the-fog-of-war-the-vietnamese-view-of-the-ia-drang-battle/); 3) [Ho Khang, Chien dich Plei Me, „Nhan Dan”, Hanoi 2005](https://special.nhandan.vn/chien-dich-plei-me/index.html); 4) [SIGINT and the Battle of the Ia Drang Valley, National Security Agency](https://archive.org/details/SIGINT_and_the_Battle_of_the_Ia_Drang_Valley-nsa)",
+   "opisUwagi": "Straty Północy (3561 zabitych) to szacunek armii USA; w raporcie Północy z 1966 r. mowa z kolei o 559 zabitych Amerykanach, gdy armia USA podała 305 w całej kampanii."
+  },
+  {
+   "id": "zw86-2-1",
+   "typ": "znacznik",
+   "nr": "86.2.1",
+   "nazwa": "Operacja Masher",
+   "data": "24 stycznia - 6 marca 1966 r.",
+   "lat": 14.4291,
+   "lng": 109.0156,
+   "symbol": "desant",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Stany Zjednoczone"
+   ],
+   "opis": "Od 24 stycznia do 6 marca 1966 r. amerykańska 1. Dywizja Kawalerii prowadziła na równinie Bong Son w prowincji Binh Dinh operację „Masher”, jedną z pierwszych wielkich akcji „znajdź i zniszcz”. Dywizja była osłabiona po bitwie w dolinie Ia Drang, w której straciła wielu doświadczonych żołnierzy. Dowodził nią gen. Harry Kinnard, który główne zadanie powierzył 3. Brygadzie płk. Harolda Moore’a; obok działały oddziały południowowietnamskie i koreańskie. Przeciwnikiem była północnowietnamska 3. Dywizja z miejscowymi partyzantami. 28 stycznia kompanie 2. Batalionu 7. Pułku Kawalerii wylądowały w wiosce Phung Du wprost pod ogniem okopanego batalionu i przez dobę nie mogły się stamtąd wydostać. Na początku lutego, po uwagach doradcy prezydenta McGeorge’a Bundy’ego, nazwę „Masher” („miażdżyciel”) zmieniono na „White Wing” („białe skrzydło”). 7 lutego dwie brygady przeszukały dolinę An Lao, skąd około 4500 mieszkańców odeszło pod amerykańską eskortą, a potem dolinę Kim Son, gdzie doszło do cięższych walk. 4 marca Kinnard uznał, że główne siły przeciwnika odeszły, i zakończył akcję. Amerykanie stracili 228 zabitych i 834 rannych, a straty drugiej strony obliczyli na ponad 1300 zabitych; prasa chińska podawała, że już pierwszego dnia walk ubyło 500 Amerykanów. Dywizja Północy została osłabiona, lecz nie rozbita, i wojska USA wracały do Binh Dinh jeszcze w tym samym roku.",
+   "opisZrodla": "1) [J. M. Carland, Stemming the Tide, May 1965 to October 1966, U.S. Army Center of Military History, Waszyngton 2000, s. 202-215](https://archive.org/details/CMHPub91-5); 2) [Operation MASHER/WHITE WING Begins, The United States of America Vietnam War Commemoration](https://vietnamwar50th.com/1966-1967_taking_the_offensive/Operation-MASHER-47-WHITE-WING-Begins); 3) [J. Shulimson, U.S. Marines in Vietnam. An Expanding War 1966, U.S. Marine Corps, Waszyngton 1982, s. 34](https://archive.org/details/AnExpandingWar); 4) [„Peking Review”, Pekin, nr 7/1966, s. 29](https://archive.org/details/peking-review-1966-07)",
+   "opisUwagi": "Straty Północy to dane amerykańskie; historia piechoty morskiej pisze o około 2000 zabitych i rannych. Do strat USA nie wliczono 42 żołnierzy, którzy zginęli w katastrofie samolotu transportowego w drodze na operację."
+  },
+  {
+   "id": "zw86-2-3",
+   "typ": "znacznik",
+   "nr": "86.2.3",
+   "nazwa": "Upadek obozu A Shau",
+   "data": "9-10 marca 1966 r.",
+   "lat": 16.12,
+   "lng": 107.33,
+   "symbol": "oblezenie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wietnam Północny"
+   ],
+   "opis": "9 i 10 marca 1966 r. wojska Wietnamu Północnego zdobyły obóz sił specjalnych A Shau, leżący pięć mil od granicy Laosu, na południowy zachód od Hue. Placówka śledziła szlak przerzutu na Południe, a dwa sąsiednie obozy w dolinie opuszczono już w grudniu 1965 r. Nacierał 95. Pułk 325. Dywizji, który według Amerykanów miał trzy lub cztery bataliony. Bronili się miejscowi nieregularni, kompania odwodowa i 17 żołnierzy amerykańskich Sił Specjalnych pod dowództwem kpt. Johna Blaira, razem około 400 ludzi. Nad ranem 9 marca ostrzał z moździerzy zranił lub zabił około 50 obrońców, a niskie chmury utrudniały pomoc z powietrza. Przed świtem 10 marca piechota wdarła się przez południowy narożnik i zepchnęła załogę pod północny wał. Mimo 210 lotów wsparcia tego dnia zarządzono ewakuację śmigłowcami piechoty morskiej. Przy lądowisku wybuchła panika, a Amerykanie strzelali do części nieregularnych, którzy tłoczyli się do maszyn; ostatnich ocalałych zabrano z dżungli dopiero 12 marca. Eskadra ppłk. Charlesa House’a musiała potem wymienić 21 z 24 śmigłowców, a dokładnych strat obu stron źródła nie podają zgodnie. Upadek obozu otworzył Północy dolinę A Shau, która przez następne lata służyła jej za zaplecze pod Hue.",
+   "opisZrodla": "1) [J. Shulimson, U.S. Marines in Vietnam. An Expanding War 1966, U.S. Marine Corps, Waszyngton 1982, s. 56-65](https://archive.org/details/AnExpandingWar); 2) [K. Sams, The Fall of A Shau, Project CHECO, HQ PACAF, 1966, s. 1-9](https://archive.org/details/DTIC_ADA487011); 3) [F. J. Kelly, U.S. Army Special Forces 1961-1971, Department of the Army, Waszyngton 1973, s. 92-93](https://archive.org/details/CMHPub90-23); 4) A. Dmochowski, Wietnam 1962-1975, Bellona, Warszawa 2003, s. 117",
+   "opisUwagi": "Liczba obrońców: około 400 według historii piechoty morskiej, blisko 430 po zsumowaniu danych Sił Specjalnych. Źródeł północnowietnamskich nie udało się otworzyć."
+  },
+  {
+   "id": "zw86-2-2",
+   "typ": "znacznik",
+   "nr": "86.2.2",
+   "nazwa": "Bunt buddystów w Hue i Da Nang",
+   "data": "marzec - czerwiec 1966 r.",
+   "lat": 16.0678,
+   "lng": 108.2208,
+   "symbol": "tlum",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Wietnam Południowy"
+   ],
+   "opis": "Od marca do czerwca 1966 r. Hue i Da Nang wypowiedziały posłuszeństwo rządowi w Sajgonie w ruchu, na którego czele stanęli buddyści. Od czerwca 1965 r. krajem rządziła junta generałów, a premierem był marsz. lotnictwa Nguyen Cao Ky. 11 marca Ky ogłosił zdymisjonowanie popularnego dowódcy I Korpusu, gen. Nguyen Chanh Thi. Zwolennicy generała, studenci i buddyści skupieni wokół mnicha Thich Tri Quanga zażądali wyborów i rządu cywilnego, a poparła ich część wojska, policji i urzędników. Strajki zatrzymały port w Da Nang, a wielotysięczne pochody miały też wydźwięk antyamerykański. W kwietniu rząd obiecał wybory, lecz gdy Ky odsunął ich termin, protesty wybuchły na nowo. 15 maja przerzucone samolotami bataliony piechoty morskiej i spadochroniarzy zajęły Da Nang, a 23 maja poddała się ostatnia broniona pagoda, Tinh Hoi. W Hue tłum spalił bibliotekę amerykańską i splądrował konsulat, buddyści zastawiali ulice domowymi ołtarzami, a kilkoro mnichów i mniszek odebrało sobie życie w proteście. W Da Nang zginęło około 150 Wietnamczyków obu stron, a około 700 odniosło rany; Hue policja płk. Nguyen Ngoc Loana opanowała do 19 czerwca niemal bez strzałów. Bunt sparaliżował działania na północy kraju, a zarazem przyspieszył wybory do zgromadzenia konstytucyjnego.",
+   "opisZrodla": "1) [J. J. Clarke, Advice and Support. The Final Years 1965-1973, U.S. Army Center of Military History, Waszyngton 1988, s. 128-142](https://archive.org/details/CMHPub91-3-B); 2) [J. Shulimson, U.S. Marines in Vietnam. An Expanding War 1966, U.S. Marine Corps, Waszyngton 1982, s. 73-91](https://archive.org/details/AnExpandingWar); 3) A. Dmochowski, Wietnam 1962-1975, Bellona, Warszawa 2003, s. 142-143; 4) [„Peking Review”, Pekin, nr 17/1966, s. 29](https://archive.org/details/peking-review-1966-17)",
+   "opisUwagi": "A. Dmochowski podaje zajęcie Hue 8 czerwca, historia piechoty morskiej USA koniec oporu 18-19 czerwca. Desant w Da Nang datuje on na 14 maja, źródła amerykańskie na 15 maja."
+  },
+  {
+   "id": "zw86-2-4",
+   "typ": "znacznik",
+   "nr": "86.2.4",
+   "nazwa": "Naloty na zbiorniki paliw w Hanoi i Hajfongu",
+   "data": "29 czerwca 1966 r.",
+   "lat": 21.0245,
+   "lng": 105.8412,
+   "symbol": "nalot",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Stany Zjednoczone"
+   ],
+   "opis": "29 czerwca 1966 r. lotnictwo USA po raz pierwszy zbombardowało wielkie zbiorniki paliw na obrzeżach Hanoi i Hajfongu. Kolegium szefów sztabów domagało się tego od 1964 r., licząc, że brak paliwa zatrzyma ciężarówki jadące na Południe. Prezydent Lyndon Johnson zwlekał z obawy przed reakcją ZSRR i Chin, a rozkaz wykonawczy wydał adm. Ulysses Grant Sharp, dowódca sił na Pacyfiku. Stolicy broniły rakiety przeciwlotnicze, bardzo silna artyleria i myśliwce MiG-17. O 13.50 czasu sajgońskiego samoloty z lotniskowców „Constellation” i „Ranger” uderzyły na składy w Hajfongu, a potem w Do Son. 25 minut później 25 myśliwców bombardujących F-105 zrzuciło 188 bomb na zbiorniki niecałe sześć kilometrów od centrum Hanoi. Z 32 zbiorników ocalały dwa, a dym wzniósł się na ponad dziesięć kilometrów. Amerykanie stracili nad Hanoi jeden samolot, którego pilot, kpt. Murphy Neal, dostał się do niewoli; władze w Hanoi mówiły o czterech zestrzelonych i o bombach na dzielnice mieszkalne. Pekin uznał nalot za rozszerzenie wojny, skrytykowały go też Wielka Brytania, Francja i Indie, a stolicę opuszczało według zagranicznej prasy 10 tys. ludzi dziennie. Do 11 lipca trafiono 25 składów, ale Północ zdążyła rozproszyć paliwo w beczkach po całym kraju i przerzut na Południe nie ustał.",
+   "opisZrodla": "1) [J. Van Staaveren, Gradual Failure. The Air War over North Vietnam 1965-1966, Air Force History and Museums Program, Waszyngton 2002, s. 6, 279-293](https://archive.org/details/DTIC_ADA440196); 2) A. Dmochowski, Wietnam 1962-1975, Bellona, Warszawa 2003, s. 150-151; 3) [„Peking Review”, Pekin, nr 28/1966, s. 19-20](https://archive.org/details/peking-review-1966-28)"
+  },
+  {
+   "id": "zw86-2-5",
+   "typ": "znacznik",
+   "nr": "86.2.5",
+   "nazwa": "Operacja Hastings",
+   "data": "15 lipca - 3 sierpnia 1966 r.",
+   "lat": 16.808,
+   "lng": 106.9941,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Stany Zjednoczone",
+    "Wietnam Południowy"
+   ],
+   "opis": "Od 15 lipca do 3 sierpnia 1966 r. piechota morska USA i wojska Wietnamu Południowego prowadziły tuż pod strefą zdemilitaryzowaną operację „Hastings”, największą do tej pory w tej wojnie. Zwiadowcy i jeńcy donosili, że północnowietnamska 324B Dywizja przekroczyła strefę, by zająć prowincję Quang Tri. Zgrupowaniem „Delta”, liczącym około 8 tys. marines, dowodził gen. Lowell English, a obok w operacji „Lam Son 289” walczyło 3 tys. żołnierzy Południa. Po drugiej stronie stały trzy pułki 324B Dywizji: 90., 803. i 812. Pierwszego dnia śmigłowce wysadziły bataliony na tyłach przeciwnika w dolinie rzeki Ngan, a w ciasnym lądowisku zderzyły się dwie maszyny i żołnierze nazwali ją Doliną Śmigłowców. Przez następne dni kompanie walczyły w dżungli o przeprawy i ścieżki, wspierane stu nalotami na dobę. W Górach Dong Ha odkryto stanowisko dowodzenia i zapasy dla 500 ludzi. Pod koniec lipca dywizja wycofała się za strefę lub w góry na zachodzie, osłabiona, ale cała. Marines stracili 126 zabitych i 448 rannych, wojska Południa 21 i 40, a straty Północy strona amerykańska oceniła na ponad 700 zabitych i 17 jeńców. Operacja przeniosła ciężar walk piechoty morskiej z wiosek na wybrzeżu nad 17. równoleżnik, gdzie w sierpniu zaczęto następną akcję, „Prairie”.",
+   "opisZrodla": "1) [J. Shulimson, U.S. Marines in Vietnam. An Expanding War 1966, U.S. Marine Corps, Waszyngton 1982, s. 159-177](https://archive.org/details/AnExpandingWar); 2) [W. Pearson, The War in the Northern Provinces 1966-1968, Department of the Army, Waszyngton 1975, s. 9-11](https://archive.org/details/CMHPub90-24); 3) [Operation HASTINGS, The United States of America Vietnam War Commemoration](https://vietnamwar50th.com/1966-1967_taking_the_offensive/Operation-HASTINGS)",
+   "opisUwagi": "Amerykańska komisja upamiętnienia wojny liczy operację od 7 lipca, historie piechoty morskiej i armii od 15 lipca. Straty Północy podaje tylko strona amerykańska, wietnamskiego źródła nie udało się otworzyć."
+  },
+  {
+   "id": "zw86-2-6",
+   "typ": "znacznik",
+   "nr": "86.2.6",
+   "nazwa": "Bitwa pod Long Tan",
+   "data": "18 sierpnia 1966 r.",
+   "lat": 10.5539,
+   "lng": 107.2589,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Australia"
+   ],
+   "opis": "18 sierpnia 1966 r. na plantacji kauczuku koło wsi Long Tan w prowincji Phuoc Tuy australijska kompania odparła wielokrotnie liczniejsze siły Viet Congu i armii Północy. Kilka kilometrów dalej, w Nui Dat, Australijczycy od niedawna budowali bazę swojej 1. Grupy Bojowej, którą poprzedniej nocy ostrzelano z moździerzy, raniąc 24 ludzi. Śladem napastników poszła Kompania D 6. Batalionu Królewskiego Pułku Australijskiego, 105 żołnierzy mjr. Harry’ego Smitha z trzema nowozelandzkimi obserwatorami artylerii. Naprzeciw miała 275. Pułk, batalion D445 i oddziały z Północy, według Australijczyków około 2500 ludzi, z których co najmniej tysiąc weszło do walki. Po 16.00 pod ciężkim ogniem znalazł się 11. pluton, którego dowódca zginął, a zaraz potem spadła tropikalna ulewa. Baterie australijskie, nowozelandzkie i amerykańska w Nui Dat kładły ogień tuż przed własnymi żołnierzami. Około 18.00 dwa śmigłowce zrzuciły amunicję zawiniętą w koce. O zmierzchu na plantację wjechały transportery opancerzone z odsieczą i przeciwnik się wycofał. Zginęło 18 Australijczyków, a 24 zostało rannych; na polu bitwy naliczono 245 zabitych przeciwników, natomiast badacz dokumentów Ernie Chamberlain znalazł nazwiska 190 poległych z 275. Pułku. Była to najkrwawsza bitwa Australijczyków w Wietnamie, a jej rocznicę obchodzi się od 1987 r. jako Dzień Weteranów Wietnamu.",
+   "opisZrodla": "1) [Battle of Long Tan 1966, Anzac Portal, Department of Veterans’ Affairs, Canberra](https://anzacportal.dva.gov.au/wars-and-missions/vietnam-war/operations/battle-long-tan-1966); 2) [Long Tan, Australian War Memorial, Canberra](https://www.awm.gov.au/commemoration/long-tan); 3) [E. Chamberlain, analiza dokumentów 275. Pułku, UNSW Canberra](https://vietnam.unsw.adfa.edu.au/?p=3993)",
+   "opisUwagi": "Zabitych Australijczyków: 17 na miejscu i jeden zmarły z ran. Straty Viet Congu: 245 ciał według Australijczyków, 190 nazwisk z jednego pułku i 20-30 poległych z batalionu D445 według E. Chamberlaina, który korzystał z dokumentów wietnamskich."
+  },
+  {
+   "id": "zw86-2-7",
+   "typ": "znacznik",
+   "nr": "86.2.7",
+   "nazwa": "Operacja Attleboro",
+   "data": "14 września - 24 listopada 1966 r.",
+   "lat": 11.2741,
+   "lng": 106.3588,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Stany Zjednoczone"
+   ],
+   "opis": "Od 14 września do 24 listopada 1966 r. wojska amerykańskie prowadziły na północny zachód od Sajgonu, w prowincji Tay Ninh, operację „Attleboro”. Zaczęła się od drobnych wypadów niedoświadczonej 196. Brygady Piechoty Lekkiej gen. Edwarda de Saussure’a, która miesiąc wcześniej przybyła z USA. W tym samym czasie płk Hoang Cam, dowódca 9. Dywizji Viet Congu, wzmocnionej 101. Pułkiem armii Północy, szykował uderzenie na bazę brygady i obóz w Suoi Da. Gdy na początku listopada Amerykanie weszli w dżunglę pod Dau Tieng po znalezione zapasy ryżu, wpadli na te oddziały. W trzydniowej walce stracili 60 zabitych i 159 rannych, a gen. William Westmoreland uznał, że brygada potrzebuje nowego dowódcy. Dowodzenie przejął gen. William DePuy z 1. Dywizji Piechoty, a akcja objęła ponad 20 batalionów. 8 listopada batalion ppłk. Jacka Whitteda odparł pod Suoi Da nocny szturm 101. Pułku. Amerykanie zabrali 2400 ton ryżu i 24 tys. granatów, zanim przeciwnik odszedł w stronę granicy. Ogłosili zabicie ponad tysiąca żołnierzy, lecz w zdobytym dokumencie 9. Dywizja przyznawała się do połowy tej liczby, a sama głosiła zniszczenie dwóch amerykańskich batalionów. „Attleboro” utwierdziło dowództwo USA w przekonaniu, że wielkie operacje w bazach Viet Congu mają sens, i stało się wzorem dla kampanii w 1967 r.",
+   "opisZrodla": "1) [G. L. MacGarrigle, Taking the Offensive, October 1966 to October 1967, U.S. Army Center of Military History, Waszyngton 1998, s. 31-59](https://archive.org/details/CMHPub91-4); 2) [G. A. Cosmas, The Joint Chiefs of Staff and the War in Vietnam 1960-1968, cz. 2, Office of Joint History, Waszyngton 2012, s. 451](https://archive.org/details/DTIC_ADA557393); 3) [„Peking Review”, Pekin, nr 49/1966, s. 49](https://archive.org/details/peking-review-1966-49); 4) [Attleboro Battered Reds’ Supply System, „Stars and Stripes”, 28 listopada 1966](https://www.stripes.com/news/1966-11-28/from-the-stars-and-stripes-archivesattleboro-battered-reds-supply-system-1953793.html)",
+   "opisUwagi": "Zabici po stronie Viet Congu: 1016-1106 według armii USA, około połowy według dokumentu 9. Dywizji."
+  },
+  {
+   "id": "zw86-2-8",
+   "typ": "znacznik",
+   "nr": "86.2.8",
+   "nazwa": "Masakra w Binh Hoa",
+   "data": "3-6 grudnia 1966 r.",
+   "lat": 15.2978,
+   "lng": 108.7612,
+   "symbol": "masakra",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Korea Południowa"
+   ],
+   "opis": "Od 3 do 6 grudnia 1966 r. żołnierze południowokoreańskiej piechoty morskiej zabili w gminie Binh Hoa, w dystrykcie Binh Son prowincji Quang Ngai, około 430 cywilów. Brygada „Błękitny Smok” stacjonowała w pobliskim Chu Lai i od jesieni przeszukiwała okoliczne wsie, uznawane za zaplecze Viet Congu. Dostępne źródła nie podają, kto wydał rozkaz. Według dziennikarzy koreańskiego radia CBS o świcie 5 grudnia wszedł do gminy batalion, natomiast redakcja „Newstapa” pisze o jednej kompanii. Ofiarami byli głównie ludzie, którzy nie opuścili domów: kobiety, dzieci i starcy. Pierwszego dnia rozstrzelano 36 lub 37 osób w leju po bombie przy wjeździe do gminy, a 6 grudnia w osadzie Cau zginęło ponad 270. Sprawa stała się szerzej znana w Korei Południowej dopiero w 1999 r. dzięki prasie. Nikt nie stanął przed sądem, prezydent Kim Dae-jung wyraził w 1998 r. ogólne ubolewanie, a organizacje weteranów zaprzeczają, że mordowano cywilów. Miejscowy pomnik podaje 430 zabitych, w tym 268 kobiet, 109 osób starszych i 182 dzieci. Była to jedna z największych zbrodni przypisywanych wojskom koreańskim w Wietnamie, a jej ocaleni i koreańskie organizacje pokojowe nadal domagają się od Seulu uznania odpowiedzialności.",
+   "opisZrodla": "1) [Central Province Marks the 50th Anniversary of Massacre, „Viet Nam News”, Hanoi 2016](https://vietnamnews.vn/politics-laws/347321/central-province-marks-the-50th-anniversary-of-massacre.html); 2) [Kim Kwang-il, Łzy Wietnamu, cz. 3 (kor.), CBS NoCut News, Seul, 15 listopada 2017](https://www.nocutnews.co.kr/news/4877062); 3) [Wojna bez odpowiedzialności, cz. 2 (kor.), Newstapa, Seul, 27 maja 2016](https://newstapa.org/article/YbQfZ); 4) [Choi Ha-young, Korean Troops’ Killings in Vietnam Still Unresolved, „South China Morning Post”, Hongkong](https://amp.scmp.com/news/asia/east-asia/article/2066768/korean-troops-killings-vietnam-still-unresolved)",
+   "opisUwagi": "Kategorie ofiar na pomniku się nakładają; liczba dzieci waha się od 166 do 182. Niektóre artykuły nazywają brygadę 2. Dywizją Piechoty Morskiej, a jej związek osobowy ze zbrodnią opiera się na relacjach ocalonych i ustaleniach dziennikarzy."
+  },
+  {
+   "id": "zw86-3-1",
+   "typ": "znacznik",
+   "nr": "86.3.1",
+   "nazwa": "Operacja Bolo",
+   "data": "2 stycznia 1967 r.",
+   "lat": 21.2139,
+   "lng": 105.8031,
+   "symbol": "lotnictwo",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Stany Zjednoczone"
+   ],
+   "opis": "2 stycznia 1967 r. amerykańskie myśliwce F-4 wciągnęły w pułapkę myśliwce MiG-21 Wietnamu Północnego nad ich bazą Phuc Yen koło Hanoi. Waszyngton nie zgadzał się na bombardowanie lotnisk, więc MiG-i można było zniszczyć tylko w powietrzu. Operację „Bolo” wymyślił płk Robin Olds, as z drugiej wojny światowej i dowódca 8. Skrzydła Myśliwców Taktycznych, a zatwierdził ją gen. William Momyer z 7. Armii Lotniczej. Jego F-4 leciały trasą, wysokością i szykiem ciężkich maszyn F-105 z bombami i niosły takie same zasobniki zakłócające radary. Druga grupa, startująca z Da Nang, z powodu pogody prawie w całości zawróciła. Olds pojawił się nad Phuc Yen o 15.00 nad zwartą warstwą chmur i początkowo nie spotkał nikogo. Potem spod chmur wyszło kilkanaście MiG-ów, których kontrolerzy byli przekonani, że trafią na obciążone bombowce. W ciągu 12 minut Amerykanie zgłosili siedem zestrzeleń rakietami, sami nie tracąc żadnej maszyny; według badacza Istvana Toperczera Północ straciła pięć MiG-ów. Hanoi ogłosiło natomiast, że jego lotnictwo strąciło tego dnia dwa F-4. Kilka dni później podobny podstęp kosztował Północ dwa następne samoloty, po czym jej piloci na kilka tygodni przerwali loty i wrócili do szkolenia.",
+   "opisZrodla": "1) [W. Thompson, To Hanoi and Back. The United States Air Force and North Vietnam 1966-1973, Air Force History and Museums Program, Waszyngton 2000, s. 52-55](https://archive.org/details/DTIC_ADA439924); 2) [R. F. Futrell i in., Aces and Aerial Victories. The United States Air Force in Southeast Asia 1965-1973, Office of Air Force History, Waszyngton 1976, s. 11, 35-42](https://archive.org/details/DTIC_ADA476450); 3) [„Vietnam Courier”, Hanoi, 9.01.1967, s. 1](https://archive.org/details/vietnam-courier.1967-01-09)",
+   "opisUwagi": "Straty: siedem MiG-ów według USA, pięć według badań I. Toperczera cytowanych przez W. Thompsona. Zestrzeleń ogłoszonych przez Hanoi źródła amerykańskie nie potwierdzają."
+  },
+  {
+   "id": "zw86-3-2",
+   "typ": "znacznik",
+   "nr": "86.3.2",
+   "nazwa": "Operacja Cedar Falls",
+   "data": "8-26 stycznia 1967 r.",
+   "lat": 11.15,
+   "lng": 106.6,
+   "symbol": "okrazenie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Stany Zjednoczone"
+   ],
+   "opis": "Od 8 do 26 stycznia 1967 r. wojska amerykańskie i południowowietnamskie prowadziły na północ od Sajgonu operację „Cedar Falls” przeciw „Żelaznemu Trójkątowi”. Ten zalesiony obszar był od dwudziestu lat schronieniem partyzantów, pełnym tuneli i składów, i służył dowództwu Viet Congu dla rejonu stolicy. Akcją kierował gen. Jonathan Seaman z II Zgrupowania Polowego, który użył 1. i 25. Dywizji Piechoty, 173. Brygady Powietrznodesantowej i 11. Pułku Kawalerii Pancernej, łącznie około 30 tys. ludzi. Rano 8 stycznia 60 śmigłowców wysadziło batalion ppłk. Alexandra Haiga w środku wsi Ben Suc, uważanej za główny punkt zaopatrzenia. Mieszkańców tej i sąsiednich wsi, ponad 6 tys. osób, głównie kobiet i dzieci, przewieziono do obozu pod Phu Cuong, a domy zrównano z ziemią. Buldożery wycięły 11 km² dżungli, a ochotnicy zwani „szczurami tunelowymi” przeszukiwali podziemia. Oddziały Viet Congu unikały walki i większość ich wymknęła się z okrążenia. Amerykanie zdobyli 3700 ton ryżu i pół miliona stron dokumentów, stracili 72 zabitych, a ich sojusznicy 11. Straty przeciwnika oceniali na ponad 700 zabitych, natomiast Hanoi ogłosiło wyeliminowanie 2500 Amerykanów i nazwało wysiedlenie zbrodnią. Partyzanci wrócili do Trójkąta wkrótce po odejściu wojsk, a zburzenie Ben Suc wywołało krytykę także w USA.",
+   "opisZrodla": "1) [G. L. MacGarrigle, Taking the Offensive, October 1966 to October 1967, U.S. Army Center of Military History, Waszyngton 1998, s. 96-113](https://archive.org/details/CMHPub91-4); 2) [B. W. Rogers, Cedar Falls-Junction City. A Turning Point, Department of the Army, Waszyngton 1974, s. 15-79](https://archive.org/details/CMHPub90-7); 3) A. Dmochowski, Wietnam 1962-1975, Bellona, Warszawa 2003, s. 120-122; 4) [„Vietnam Courier”, Hanoi, 6.02.1967, s. 1](https://archive.org/details/vietnam-courier.1967-02-06)",
+   "opisUwagi": "Przesiedlonych było ponad 6 tys. według historii armii USA, 8 tys. według prasy Hanoi. A. Dmochowski pisze o spadochroniarzach, lecz historia armii USA nie potwierdza tu desantu na spadochronach."
+  },
+  {
+   "id": "zw86-3-3",
+   "typ": "znacznik",
+   "nr": "86.3.3",
+   "nazwa": "Operacja Junction City",
+   "data": "22 lutego - 14 maja 1967 r.",
+   "lat": 11.62,
+   "lng": 106.2,
+   "symbol": "ofensywa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Stany Zjednoczone"
+   ],
+   "opis": "Od 22 lutego do 14 maja 1967 r. wojska USA przeczesywały przy granicy z Kambodżą tak zwaną Strefę Wojenną C w operacji „Junction City”, największej do tej pory w tej wojnie. Szukały kwatery głównej komunistów na Południu, znanej jako COSVN, i 9. Dywizji Viet Congu. Pierwszą fazą kierował gen. Jonathan Seaman, a następną jego zastępca na stanowisku, gen. Bruce Palmer. Atak rozpoczęło 249 śmigłowców, a 845 spadochroniarzy ze 173. Brygady wykonało pod Katum jedyny amerykański skok bojowy na spadochronach w tej wojnie. Brygady ustawiły się w kształt podkowy, do której od południa wjechały czołgi, lecz sztabu w niej nie znaleziono. Od marca Viet Cong sam atakował bazy i kolumny pod Prek Klok, Bau Bang i Ap Gu. Najkrwawsza bitwa rozegrała się 21 marca w bazie ogniowej „Gold” koło Suoi Tre, gdzie naliczono 647 zabitych napastników. Amerykanie stracili w całej operacji 282 zabitych, a straty przeciwnika ocenili na 2728; dowództwo komunistów twierdziło, że zabiło 13 500 Amerykanów. Kwatera COSVN przeniosła się głębiej w stronę Kambodży, a 9. Dywizja odeszła na uzupełnienia. Amerykanie nie mieli dość wojsk, by zostać w strefie na stałe, więc w następnych miesiącach baza partyzantów zaczęła się odradzać.",
+   "opisZrodla": "1) [G. L. MacGarrigle, Taking the Offensive, October 1966 to October 1967, U.S. Army Center of Military History, Waszyngton 1998, s. 113-143](https://archive.org/details/CMHPub91-4); 2) [B. W. Rogers, Cedar Falls-Junction City. A Turning Point, Department of the Army, Waszyngton 1974, s. 83-153](https://archive.org/details/CMHPub90-7); 3) [„Vietnam Courier”, Hanoi, 17.04.1967, s. 8](https://archive.org/details/vietnam-courier.1967-04-17)",
+   "opisUwagi": "Koniec operacji: 14 maja 1967 r. Straty Viet Congu pochodzą z amerykańskiego liczenia ciał, które często zawyżano."
+  },
+  {
+   "id": "zw86-3-4",
+   "typ": "znacznik",
+   "nr": "86.3.4",
+   "nazwa": "Walki o wzgórza wokół Khe Sanh",
+   "data": "24 kwietnia - 11 maja 1967 r.",
+   "lat": 16.6542,
+   "lng": 106.7242,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Stany Zjednoczone"
+   ],
+   "opis": "Od 24 kwietnia do 11 maja 1967 r. piechota morska USA walczyła o wzgórza 861, 881 Południe i 881 Północ, górujące nad jej bazą Khe Sanh przy granicy z Laosem. Baza strzegła drogi nr 9 i lotniska, a zbocza wokół niej porastała słoniowa trawa i gęsta dżungla. Starcia zaczęły się, gdy patrol kompanii B osłaniający obserwatorów artylerii natknął się na oddziały północnowietnamskiej 325C Dywizji, które przygotowywały szturm. Na pomoc przyleciały dwa bataliony 3. Pułku, dowodzone przez ppłk. Gary’ego Wildera i ppłk. Earla Delonga. 28 kwietnia zajęto opuszczone po bombardowaniach wzgórze 861. Na wzgórzu 881 Południe marines trafili na bunkry kryte belkami i ziemią, które przetrwały ciężkie bomby, i zdobyli je dopiero po kilku dniach. W nocy na 3 maja przeciwnik wdarł się w ich pozycje na stoku 881 Północ, zabijając 27 żołnierzy, lecz 5 maja szczyt wpadł w ręce Delonga. Zginęło 155 marines, a 425 zostało rannych; swoich obliczeń strat Północy, 940 zabitych, strona amerykańska używała jako dowodu sukcesu, a Hanoi ogłosiło wyeliminowanie 1500 Amerykanów. Żołnierze skarżyli się na nowe karabiny M16, które często się zacinały. Rozbita dywizja odeszła do Laosu, a baza zyskała kilka miesięcy spokoju przed wielkim oblężeniem w 1968 r.",
+   "opisZrodla": "1) [G. L. Telfer, L. Rogers, V. K. Fleming Jr., U.S. Marines in Vietnam. Fighting the North Vietnamese 1967, U.S. Marine Corps, Waszyngton 1984, s. 31-47](https://archive.org/details/usmarinesinvietn00gary); 2) [W. Pearson, The War in the Northern Provinces 1966-1968, Department of the Army, Waszyngton 1975, s. 17-18](https://archive.org/details/CMHPub90-24); 3) [„Vietnam Courier”, Hanoi, 15.05.1967, s. 1](https://archive.org/details/vietnam-courier.1967-05-15)",
+   "opisUwagi": "Liczby strat przeciwnika każda strona ustalała sama i nie da się ich pogodzić."
+  },
+  {
+   "id": "zw86-3-5",
+   "typ": "znacznik",
+   "nr": "86.3.5",
+   "nazwa": "Oddział „Tiger Force”",
+   "data": "maj - listopad 1967 r.",
+   "lat": 14.95,
+   "lng": 108.75,
+   "symbol": "masakra",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Stany Zjednoczone"
+   ],
+   "opis": "Od maja do listopada 1967 r. żołnierze zwiadu „Tiger Force” ze 101. Dywizji Powietrznodesantowej USA zabijali cywilów i jeńców w prowincjach Quang Ngai i Quang Nam. Oddział liczył 45 ochotników i miał tropić wojska przeciwnika w rejonach, z których ludność przesiedlano do obozów. Śledztwo armii nie wykazało pisemnego rozkazu, ale według gazety „The Blade” z Toledo dowódcy batalionu wiedzieli o zabójstwach i ich nie powstrzymali. Sprawcami była część żołnierzy i podoficerów, podczas gdy dwóch ich kolegów protestowało bez skutku. Ofiarami padali rolnicy, którzy nie chcieli odejść z ziemi, kobiety i dzieci ukryte w schronach oraz schwytani partyzanci. 28 lipca 1967 r. w dolinie Song Ve oddział otworzył ogień do dziesięciu starszych rolników na polu ryżowym, zabijając czterech. Wojskowe śledztwo ruszyło w 1971 r. po zeznaniu jednego z sierżantów, trwało cztery i pół roku i objęło 137 świadków. Potwierdziło ono 20 zbrodni wojennych popełnionych przez 18 żołnierzy, lecz w listopadzie 1975 r. sprawę zamknięto i nikogo nie oskarżono. Akta mówią o co najmniej 81 zabitych, a dziennikarze szacują, że zginęły ich setki. Opinia publiczna dowiedziała się o tym w październiku 2003 r., a cykl artykułów otrzymał w następnym roku Nagrodę Pulitzera.",
+   "opisZrodla": "1) [M. Sallah, M. Weiss, J. Mahr, Buried Secrets, Brutal Truths, „The Blade”, Toledo 2003, The Pulitzer Prizes](https://www.pulitzer.org/winners/michael-d-sallah-mitch-weiss-and-joe-mahr); 2) [US Probes Killing of Vietnamese, Al Jazeera, 15 lutego 2004](https://www.aljazeera.com/news/2004/2/15/us-probes-killing-of-vietnamese); 3) [Elite Platoon Murdered Hundreds in Vietnam, „Taipei Times”, 21 października 2003](https://www.taipeitimes.com/News/world/archives/2003/10/21/2003072771)",
+   "opisUwagi": "Wszystkie trzy źródła korzystają z akt wojskowych ujawnionych przez „The Blade”, więc nie są w pełni niezależne. Nazwisk nie podano, bo nikt nie został skazany."
+  },
+  {
+   "id": "zw86-3-12",
+   "typ": "znacznik",
+   "nr": "86.3.12",
+   "nazwa": "Program Phoenix",
+   "data": "1967-1972",
+   "lat": 10.7807,
+   "lng": 106.6994,
+   "symbol": "konspiracja",
+   "kolor": "#69f0ae",
+   "panstwa": [
+    "Wietnam Południowy",
+    "Stany Zjednoczone"
+   ],
+   "opis": "W latach 1967-1972 władze Wietnamu Południowego i Stany Zjednoczone prowadziły program „Phoenix” („Phung Hoang”), wymierzony w tajną administrację Viet Congu na wsi. Partyzanci mieli w wioskach własnych urzędników, poborców i sądy, których zwykłe operacje wojskowe nie dosięgały. W czerwcu 1967 r. ambasador Robert Komer uzyskał zgodę na wspólny system wywiadu według planu CIA, a 1 lipca 1968 r. prezydent Nguyen Van Thieu nadał mu moc dekretem. W około 250 dystryktach powstały ośrodki, w których policja, wojsko i służby zbierały dane o podejrzanych. Schwytanie, nakłonienie do przejścia na stronę rządu lub zabicie nazywano „neutralizacją” i wyznaczano prowincjom jej miesięczne normy. W akcjach uczestniczyła policja, wojsko i prowincjonalne jednostki rozpoznawcze (PRU), opłacane przez CIA, a doradzali im Amerykanie. W 1971 r. William Colby, który kierował amerykańską stroną pacyfikacji, zeznał w Kongresie, że od 1968 r. zabito 20 587 osób, a CIA twierdziła, że większość zginęła w zwykłych starciach. Komisja Izby Reprezentantów wytknęła, że część ofiar stanowili niewinni cywile, a świadkowie mówili o torturach i zabójstwach na zlecenie, czemu Colby zaprzeczył. W 1972 r. doradców wycofano, a zadania przejęła policja. Badacze RAND uznali, że program nie był planem masowych zabójstw, lecz dochodziło w nim do nadużyć, które wiele kosztowały USA politycznie.",
+   "opisZrodla": "1) [W. J. Webb, The Joint Chiefs of Staff and the War in Vietnam 1969-1970, Office of Joint History, Waszyngton 2002, s. 258, 263-266](https://archive.org/details/DTIC_ADA407433); 2) [W. Rosenau, A. Long, The Phoenix Program and Contemporary Counterinsurgency, RAND, Santa Monica 2009, s. 5-14](https://www.rand.org/pubs/occasional_papers/OP258.html); 3) A. Dmochowski, Wietnam 1962-1975, Bellona, Warszawa 2003, s. 175-176; 4) [R. E. Ward, artykuł o raporcie Izby Reprezentantów w sprawie „Phoenix”, zbiory CIA](https://archive.org/details/cia-rdp80r01720r001100090041-2); 5) [W. J. Webb, W. S. Poole, The Joint Chiefs of Staff and the War in Vietnam 1971-1973, Office of Joint History, Waszyngton 2007, s. 238-240](https://archive.org/details/DTIC_ADA473119)",
+   "opisUwagi": "Dmochowski podaje za całość 20 tys. zabitych, ponad 30 tys. schwytanych oraz 18 tys. poddanych, natomiast CIA ponad 80 tys. „zneutralizowanych” w latach 1968-1972. Otwarto tylko źródła amerykańskie i polskie."
+  },
+  {
+   "id": "zw86-3-6",
+   "typ": "znacznik",
+   "nr": "86.3.6",
+   "nazwa": "Pożar na lotniskowcu „Forrestal”",
+   "data": "29 lipca 1967 r.",
+   "lat": 17.5,
+   "lng": 108.5,
+   "symbol": "katastrofa",
+   "kolor": "#ffab40",
+   "panstwa": [
+    "Stany Zjednoczone"
+   ],
+   "opis": "29 lipca 1967 r. na lotniskowcu USA „Forrestal”, stojącym na stacji Yankee u wybrzeży Wietnamu Północnego, wybuchł wielki pożar. Okręt kmdr. Johna Belinga był w tym rejonie dopiero od czterech dni, a na pokładzie leżały stare, źle przechowane bomby z 1953 r., które przyjęto, by nie odwoływać lotów. Około 10.50 przy przełączaniu zasilania samoczynnie odpaliła rakieta Zuni zawieszona pod myśliwcem F-4. Trafiła w zbiornik paliwa jednego ze szturmowych A-4 czekających na start, a płonące paliwo rozlało się pod samoloty. Po około półtorej minuty wybuchła pierwsza stara bomba i zabiła prawie całą drużynę ratunkową, którą prowadził bosman Gerald Farrier. Kolejne eksplozje przebiły pancerny pokład i przeniosły ogień do pomieszczeń, w których spała nocna zmiana. Ogień na pokładzie startowym opanowano w około godzinę, ale pod nim gaszono pożary do 4.00 następnego dnia. Zginęło 134 marynarzy i lotników, a 161 zostało rannych; spłonęło 21 samolotów, a naprawa okrętu miała kosztować 72 mln dolarów. Komisja uznała, że nikt z załogi nie odpowiadał bezpośrednio za wypadek, i wskazała na wadliwe procedury uzbrajania rakiet. Marynarka wprowadziła obowiązkowe szkolenie przeciwpożarowe załóg, zraszacze na pokładach i nowe zasady przechowywania amunicji.",
+   "opisZrodla": "1) [S. J. Cox, H-008-6 USS Forrestal Disaster, Naval History and Heritage Command, Waszyngton](https://www.history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-008/h-008-6.html); 2) [J. M. Caiella, Dissecting a Carrier Disaster, „Naval History” 36 (4), U.S. Naval Institute, Annapolis 2022](https://www.usni.org/magazines/naval-history-magazine/2022/august/dissecting-carrier-disaster); 3) [J. Gillin, Posts Wrongly Blame John McCain for Deadly 1967 Fire Aboard USS Forrestal, PolitiFact, 2017](https://politifact.com/factchecks/2017/aug/07/blog-posting/posts-blame-john-mccain-deadly-1967-fire-aboard-us/)",
+   "opisUwagi": "Źródła marynarki różnią się liczbą bomb, które wybuchły na pokładzie: siedem albo co najmniej dziewięć."
+  },
+  {
+   "id": "zw86-3-7",
+   "typ": "znacznik",
+   "nr": "86.3.7",
+   "nazwa": "Nalot na most Doumera w Hanoi",
+   "data": "11 sierpnia 1967 r.",
+   "lat": 21.0433,
+   "lng": 105.8589,
+   "symbol": "nalot",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Stany Zjednoczone"
+   ],
+   "opis": "11 sierpnia 1967 r. lotnictwo USA po raz pierwszy zbombardowało most Long Bien w Hanoi, przez Amerykanów nazywany dawnym francuskim imieniem Paula Doumera. Przez tę przeprawę na Rzece Czerwonej, najdłuższą w kraju, przechodziły wszystkie pociągi z Chin i z portu w Hajfongu na południe. Oszczędzano ją długo, bo jej koniec sięgał śródmieścia, a prezydent Lyndon Johnson zgodził się na atak dopiero 9 sierpnia, gdy Senat przesłuchiwał wojskowych w sprawie ograniczeń nalotów. Zadanie wykonało 36 myśliwców bombardujących ze skrzydeł w Tajlandii, a mostu broniły działa i rakiety przeciwlotnicze. Rozkaz przyszedł tego samego ranka i załogi w pośpiechu zmieniały uzbrojenie na bomby po 1360 kg. Samoloty nadleciały wzdłuż grzbietu zwanego „Thud Ridge” i zrzuciły ładunki z wysokości ponad półtora kilometra. Jedno z dziewiętnastu przęseł kolejowych runęło, a jezdnia po obu stronach torów została uszkodzona. Towary trzeba było przeładowywać na ciężarówki i przewozić promami. Hanoi podało, że bomby spadły też na dzielnice mieszkalne i że tego dnia strącono dwa samoloty. Most naprawiono, lecz naloty z października i grudnia znów go przerwały, za ostatnim razem niszcząc siedem przęseł, i pociągi nie jeździły nim do wiosny 1968 r.",
+   "opisZrodla": "1) [W. Thompson, To Hanoi and Back. The United States Air Force and North Vietnam 1966-1973, Air Force History and Museums Program, Waszyngton 2000, s. 83-85, 109-110](https://archive.org/details/DTIC_ADA439924); 2) [„Vietnam Courier”, Hanoi, 21.08.1967, s. 1](https://archive.org/details/vietnam-courier.1967-08-21); 3) [The Joint Chiefs of Staff and the War in Vietnam 1960-1968, cz. 3, Historical Division, Joint Chiefs of Staff, Waszyngton 1970, s. 44-2](https://archive.org/details/TheJointChiefsofStaffandtheWarinVietnam19601968Part3)"
+  },
+  {
+   "id": "zw86-3-8",
+   "typ": "znacznik",
+   "nr": "86.3.8",
+   "nazwa": "Ostrzał Con Thien",
+   "data": "wrzesień - październik 1967 r.",
+   "lat": 16.9097,
+   "lng": 106.98,
+   "symbol": "oblezenie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wietnam Północny"
+   ],
+   "opis": "We wrześniu i październiku 1967 r. artyleria Wietnamu Północnego ostrzeliwała Con Thien, bazę piechoty morskiej USA trzy kilometry na południe od strefy zdemilitaryzowanej. Wzgórze, zwane przez misjonarzy Wzgórzem Aniołów, mieściło najwyżej wzmocniony batalion. Miało być narożnikiem bariery z zasieków i czujników, którą na polecenie sekretarza obrony Roberta McNamary budowano wzdłuż strefy. Obrońcami byli żołnierze 9. Pułku Piechoty Morskiej, a ostrzał prowadziły działa i rakiety ukryte w strefie i za nią. Codziennie spadało na bazę co najmniej 200 pocisków, 25 września ponad 1200, a w najgorszym tygodniu, od 19 do 27 września, 3077. Pod osłoną ognia piechota Północy próbowała podejść od południa i wschodu, ale odparto ją w walkach na przedpolu. Deszcze monsunowe zalały okopy i rozmyły jedyną drogę zaopatrzenia. Amerykanie odpowiedzieli ogniem artylerii, okrętów i nalotami, w tym bombowców B-52, i pod koniec września ostrzał osłabł. W całej operacji „Kingfisher”, trwającej od lipca do końca października, marines stracili 340 zabitych i 1461 rannych, a straty Północy ocenili na 1117 zabitych; Hanoi podało, że samo wyeliminowało 960 żołnierzy w cztery dni września. Obrona wzgórza stała się w USA symbolem wojny pozycyjnej, a historycy widzą w tych walkach próbę odciągnięcia wojsk od miast przed ofensywą Tet.",
+   "opisZrodla": "1) [G. L. Telfer, L. Rogers, V. K. Fleming Jr., U.S. Marines in Vietnam. Fighting the North Vietnamese 1967, U.S. Marine Corps, Waszyngton 1984, s. 125-140](https://archive.org/details/usmarinesinvietn00gary); 2) [W. Pearson, The War in the Northern Provinces 1966-1968, Department of the Army, Waszyngton 1975, s. 18-20](https://archive.org/details/CMHPub90-24); 3) [G. A. Cosmas, MACV. The Joint Command in the Years of Withdrawal 1968-1973, U.S. Army Center of Military History, Waszyngton 2007, s. 28](https://archive.org/details/CMHPub91-7); 4) [„Vietnam Courier”, Hanoi, 9.10.1967, s. 1](https://archive.org/details/vietnam-courier.1967-10-09)",
+   "opisUwagi": "Dane o stratach każdej strony pochodzą od jej przeciwnika."
+  },
+  {
+   "id": "zw86-3-9",
+   "typ": "znacznik",
+   "nr": "86.3.9",
+   "nazwa": "Wybory, Nguyen Van Thieu prezydentem",
+   "data": "3 września 1967 r.",
+   "lat": 10.7807,
+   "lng": 106.6994,
+   "symbol": "urna",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Wietnam Południowy"
+   ],
+   "opis": "3 września 1967 r. w Wietnamie Południowym odbyły się wybory prezydenta i senatu, pierwsze po uchwaleniu w marcu nowej konstytucji. Od dwóch lat krajem rządziła junta, a przyspieszenie wyborów wymusiły bunt buddystów i naciski Waszyngtonu. O fotel prezydenta rywalizowali początkowo przewodniczący junty, gen. Nguyen Van Thieu, i premier, marsz. lotnictwa Nguyen Cao Ky, ale generałowie skłonili Ky do kandydowania na wiceprezydenta. Zgromadzenie konstytucyjne odebrało prawo startu dwóm politykom, których oskarżono o chęć neutralizacji kraju. Przyjechało 574 dziennikarzy z samych Stanów Zjednoczonych i amerykańska delegacja obserwatorów. Thieu i Ky zdobyli 35% głosów, a drugie miejsce, z 17%, zajął zwolennik rokowań, adwokat Truong Dinh Dzu. Viet Cong nawoływał do bojkotu i według źródeł zachodnich zabił w dniu głosowania 62 osoby, natomiast Hanoi nazwało wybory farsą, która miała uprawomocnić wojskowych. Pokonani kandydaci zarzucali generałom oszustwa, a Dzu wkrótce trafił do więzienia, w którym spędził wiele lat. Władze podały, że głosowało ponad 4,7 mln ludzi, czyli 83% zarejestrowanych, lecz spis nie obejmował terenów Viet Congu. Thieu rządził do kwietnia 1975 r., a niski wynik pokazał, jak słabe poparcie mieli wojskowi.",
+   "opisZrodla": "1) [J. J. Clarke, Advice and Support. The Final Years 1965-1973, U.S. Army Center of Military History, Waszyngton 1988, s. 256-266, 310](https://archive.org/details/CMHPub91-3-B); 2) A. Dmochowski, Wietnam 1962-1975, Bellona, Warszawa 2003, s. 143-145; 3) [„Vietnam Courier”, Hanoi, 4.09.1967, s. 1](https://archive.org/details/vietnam-courier.1967-09-04)",
+   "opisUwagi": "Frekwencja: 4,7 mln według danych urzędowych cytowanych przez armię USA, 4,9 mln według A. Dmochowskiego. Oficjalna historia armii USA ocenia nadużycia jako niewielkie."
+  },
+  {
+   "id": "zw86-3-10",
+   "typ": "znacznik",
+   "nr": "86.3.10",
+   "nazwa": "Marsz na Pentagon",
+   "data": "21 października 1967 r.",
+   "lat": 38.8708,
+   "lng": -77.055,
+   "symbol": "tlum",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Ruch antywojenny w USA"
+   ],
+   "opis": "21 października 1967 r. przeciwnicy wojny w Wietnamie przeszli przez Waszyngton pod gmach Pentagonu, siedzibę Departamentu Obrony USA. Demonstrację zwołał Narodowy Komitet Mobilizacyjny na rzecz Zakończenia Wojny, a pomysł marszu na Pentagon wysunęli David Dellinger i Jerry Rubin. W kraju rósł wtedy opór przeciw poborowi i kosztom wojny, a w Wietnamie było już blisko pół miliona żołnierzy. Na wiecu przy pomniku Lincolna, gdzie przemawiał między innymi lekarz Benjamin Spock, zebrało się od 50 do 100 tys. ludzi. Około 35 tys. przeszło następnie przez most na rzece Potomak. Budynku pilnowało 300 szeryfów federalnych i żandarmeria, a w środku czekało pięć lub sześć tysięcy żołnierzy; sekretarz obrony Robert McNamara patrzył na tłum z dachu. Część uczestników, z Abbiem Hoffmanem na czele, urządziła żartobliwe „egzorcyzmy”, które miały unieść gmach w powietrze, inni próbowali przerwać kordon. Doszło do przepychanek, w których rannych zostało co najmniej 47 osób po obu stronach. Do niedzieli zatrzymano 682 demonstrantów, w tym pisarza Normana Mailera i językoznawcę Noama Chomsky’ego. Marsz pokazał, że protest wyszedł z uczelni na ulice, a ruch podzielił się na zwolenników pokojowych pochodów i obywatelskiego nieposłuszeństwa.",
+   "opisZrodla": "1) [U.S. Marshals and the Pentagon Riot of October 21, 1967, U.S. Marshals Service](https://edit.usmarshals.gov/es/node/2196); 2) [I. Sans, Flower Power, an Exorcism, and the Resistance, WETA, Boundary Stones, 2025](https://boundarystones.weta.org/2025/10/21/flower-power-exorcism-and-resistance-1967-march-pentagon); 3) [Protest March on the Pentagon, The United States of America Vietnam War Commemoration](https://vietnamwar50th.com/1966-1967_taking_the_offensive/Protest-March-on-the-Pentagon)",
+   "opisUwagi": "Uczestników wiecu było 50 tys. według służby szeryfów, do 100 tys. według pozostałych źródeł."
+  },
+  {
+   "id": "zw86-3-11",
+   "typ": "znacznik",
+   "nr": "86.3.11",
+   "nazwa": "Bitwa pod Dak To",
+   "data": "3-23 listopada 1967 r.",
+   "lat": 14.6511,
+   "lng": 107.7986,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Stany Zjednoczone",
+    "Wietnam Północny"
+   ],
+   "opis": "Od 3 do 23 listopada 1967 r. wojska amerykańskie i północnowietnamskie walczyły o wzgórza wokół Dak To na płaskowyżu centralnym, blisko granic Laosu i Kambodży. Plan przeciwnika zdradził 2 listopada zbiegły podoficer: 1. Dywizja miała zniszczyć dużą jednostkę USA i ściągnąć w góry odwody. Północnym Frontem B3 dowodził gen. Hoang Minh Thao, a dywizją płk Nguyen Huu An. Obroną kierował gen. William Peers, dowódca 4. Dywizji Piechoty, wzmocnionej 173. Brygadą Powietrznodesantową, częścią 1. Dywizji Kawalerii i batalionami południowowietnamskimi. Przez dwa tygodnie Amerykanie zdobywali wzgórze po wzgórzu, a Północ broniła się w przygotowanych wcześniej bunkrach. 19 listopada 2. Batalion 503. Pułku utknął na zboczu wzgórza 875 i został otoczony, a wieczorem amerykańska bomba spadła przez pomyłkę na jego środek, zabijając 42 ludzi. Odsiecz dotarła następnego dnia, a szczyt zajęto 23 listopada, gdy obrońcy już odchodzili. Według historii armii USA zginęło 283 Amerykanów i 61 żołnierzy Południa, a straty Północy obliczono na 1644 zabitych. Hanoi ogłosiło zabicie, zranienie lub wzięcie do niewoli 2800 Amerykanów i rozbicie 173. Brygady. Bitwa odciągnęła uwagę dowództwa USA od miast, na które dwa miesiące później ruszyła ofensywa Tet.",
+   "opisZrodla": "1) [E. B. Villard, Staying the Course, October 1967 to September 1968, U.S. Army Center of Military History, Waszyngton 2017, s. 147-180](https://archive.org/details/cmh-pub-91-15-combat-operations-staying-the-course-october-1967-to-september-1968-by-erik-villard); 2) [L. B. Scott, The Battle for Hill 875, Dak To, Vietnam 1967, US Army War College, Carlisle 1988, s. 5-35](https://archive.org/details/DTIC_ADA195360); 3) [„Vietnam Courier”, Hanoi, 4.12.1967, s. 1](https://archive.org/details/vietnam-courier.1967-12-04); 4) [Battle of Dak To, The United States of America Vietnam War Commemoration](https://vietnamwar50th.com/1966-1967_taking_the_offensive/Battle-of-Dak-To)",
+   "opisUwagi": "Zabici Amerykanie: 283 według historii armii USA, 376 według D. Bennera („Vietnam Magazine”). Lista podawała koniec 22 listopada, ale szczyt wzgórza 875 zajęto 23 listopada."
+  },
+  {
+   "id": "zw86-3-13",
+   "typ": "znacznik",
+   "nr": "86.3.13",
+   "nazwa": "Amerykańscy lotnicy w więzieniach Hanoi",
+   "data": "5 sierpnia 1964 r. - 1 kwietnia 1973 r.",
+   "lat": 21.0257,
+   "lng": 105.8461,
+   "symbol": "wiezienie",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Wietnam Północny"
+   ],
+   "opis": "Od sierpnia 1964 r. do wiosny 1973 r. władze Wietnamu Północnego przetrzymywały w więzieniach w Hanoi i okolicy kilkuset amerykańskich lotników. Pierwszym był por. marynarki Everett Alvarez, zestrzelony 5 sierpnia 1964 r., którego osadzono w Hoa Lo, dawnym więzieniu francuskim, nazwanym przez jeńców „Hanoi Hilton”. Rząd w Hanoi uznał ich nie za jeńców, lecz za przestępców wojennych, bo wojny formalnie nie wypowiedziano, i nie wpuszczał Czerwonego Krzyża. Nadzór sprawowali wojskowi strażnicy i śledczy w kilkunastu ośrodkach, które więźniowie nazywali między innymi „Zoo” i „Alcatraz”. Uwięzieni byli głównie oficerami lotnictwa i marynarki, wśród nich płk Robinson Risner i kmdr James Stockdale, którzy potajemnie kierowali oporem. Od jesieni 1965 r. śledczy torturami wymuszali zeznania i oświadczenia do propagandy, a 6 lipca 1966 r. poprowadzono kilkudziesięciu jeńców ulicami miasta wśród wrogiego tłumu. Po śmierci Ho Chi Minha jesienią 1969 r. traktowano ich wyraźnie lepiej, a więzienne muzeum i prasa wietnamska do dziś piszą o humanitarnej opiece. Nikt w Wietnamie nie odpowiedział za przemoc przed sądem. Wiosną 1973 r. wróciło 591 Amerykanów ze wszystkich miejsc uwięzienia, a w całych Indochinach zmarło w niewoli 113. Los jeńców stał się dla rządu USA jednym z głównych warunków rozejmu.",
+   "opisZrodla": "1) [S. I. Rochester, F. Kiley, Honor Bound. The History of American Prisoners of War in Southeast Asia 1961-1973, Office of the Secretary of Defense, Waszyngton 1998, s. 86-99, 141-207, 478-500](https://archive.org/details/DTIC_ADA357624); 2) [S. M. Powell, Honor Bound, „Air Force Magazine”, 1999](https://www.airandspaceforces.com/article/0899honor/); 3) A. Dmochowski, Wietnam 1962-1975, Bellona, Warszawa 2003, s. 207; 4) [Tuyet Loan, Giot nuoc mat nguoi cuu tu phi cong My, „Nhan Dan”, Hanoi 2017](https://nhandan.vn/ocop/giot-nuoc-mat-nguoi-cuu-tu-phi-cong-my-post312368.html)",
+   "opisUwagi": "Relacje byłych jeńców i badacze amerykańscy opisują tortury, strona wietnamska im zaprzecza. Lista podawała lata 1964-1973, dni dodano według zestrzelenia E. Alvareza i końca zwolnień."
+  }
+ ],
+ "kroki": [
+  {
+   "typ": "kamera",
+   "srodek": [
+    16.4,
+    107.5
+   ],
+   "zoom": 5.9,
+   "lot": 0,
+   "kalendarz": false
+  },
+  {
+   "typ": "plansza",
+   "styl": "czolowka",
+   "autor": "Zimna wojna · Wietnam · rozdział 30",
+   "tytul": "Wojna amerykańska",
+   "podtytul": "",
+   "tekst": "Ameryka bombarduje Północ i wysyła na Południe pół miliona żołnierzy. Wygrywa bitwy, ale nie widać końca wojny.",
+   "rozdzial": "Wstęp",
+   "kalendarz": false,
+   "wazna": true,
+   "en": {
+    "autor": "Cold War · Vietnam · chapter 30",
+    "tytul": "The American War",
+    "podtytul": "",
+    "tekst": "America bombs the North and sends half a million soldiers to the South. It wins battles, but there is no end of the war in sight.",
+    "rozdzial": "Introduction"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "berlin-sektor-us-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "berlin-sektor-gb-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "berlin-sektor-fr-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "riukiu-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gaza-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "zachodni-brzeg-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-681-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-694-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-696-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-571-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-570-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-572-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-590-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-31-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-80-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-110-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-950-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-940-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "pt-540-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "pt-541-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "pt-404-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "pt-402-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "pt-makau-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "es-609-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "es-411-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "nl-115-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "us-6-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "us-strefa-kanału-panamskiego-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "dom-565-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "su-712-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "ff-522-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "ff-585-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "fa-120-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "ff-65-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "ff-66-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "ff-930-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-borneo-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-hongkong-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "pt-860-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "su-290-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "su-360-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "su-355-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "su-310-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "dom-760-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "ff-581-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "su-315-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "su-339-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "su-731-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "su-265-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "dom-910-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "es-ifni-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "bazy-brytyjskie-cypr-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-53-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-692-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-2001-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-935-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "dom-sikkim-1965",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Eskalacja",
+   "podtytul": "1965",
+   "tekst": "Na plaży w Da Nang czekają kwiaty. Pół roku później jest dolina Ia Drang.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "natarcie",
+   "en": {
+    "tytul": "Escalation",
+    "podtytul": "1965",
+    "tekst": "Flowers wait on the beach at Da Nang. Half a year later comes the Ia Drang Valley."
+   }
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    16.8,
+    107.5
+   ],
+   "zoom": 5.8,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw86-1-1",
+   "tekst": "Viet Cong atakuje bazę śmigłowców pod Pleiku. Jeszcze tego dnia amerykańskie samoloty bombardują Dong Hoi.",
+   "kalendarz": "7 lutego 1965",
+   "zoom": 6.4,
+   "efekt": "wybuch",
+   "en": {
+    "tytul": "The attack on Pleiku and reprisal raids",
+    "tekst": "The Viet Cong attacks a helicopter base near Pleiku. That same day American aircraft bomb Dong Hoi."
+   }
+  },
+  {
+   "typ": "film",
+   "plik": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/ea/1965-02-08_Showdown_in_Vietnam.ogv/1965-02-08_Showdown_in_Vietnam.ogv.240p.vp9.webm",
+   "od": 4,
+   "do": 31,
+   "tytul": "Pleiku po ataku",
+   "podpis": "Zniszczone śmigłowce i samoloty. Amerykańska kronika filmowa z 8 lutego 1965 r.",
+   "zrodlo": "Universal Newsreel · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:1965-02-08_Showdown_in_Vietnam.ogv",
+   "en": {
+    "tytul": "Pleiku after the attack",
+    "podpis": "Destroyed helicopters and planes. American newsreel, 8 February 1965.",
+    "zrodlo": "Universal Newsreel · Wikimedia Commons, public domain"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw86-1-11",
+   "tekst": "Pociągi z Chin i statki z ZSRR wiozą broń do Hanoi. Dwa skłócone mocarstwa wspierają tego samego sojusznika.",
+   "kalendarz": false,
+   "kamera": true,
+   "zoom": 8.1,
+   "zeton": "ciezarowka",
+   "portret": "studio/kroniki/media/portret-os-aleksiej-kosygin.jpg",
+   "portretPodpis": "Aleksiej Kosygin, premier ZSRR",
+   "portretZrodlo": "United Press International ; processing by Roman Kubanskiy · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:1971_Wire_Photo_press_conference_in_Ottawa_Canada_Soviet_Premier_Alexei_Kosygin.jpg",
+   "en": {
+    "tytul": "Soviet and Chinese aid → North Vietnam",
+    "tekst": "Trains from China and ships from the USSR carry weapons to Hanoi. Two quarrelling powers support the same ally.",
+    "portretPodpis": "Alexei Kosygin, premier of the USSR",
+    "licznik": {
+     "przed": "about",
+     "opis": "tonnes a day through Haiphong"
+    }
+   },
+   "licznik": {
+    "przed": "ok.",
+    "do": 4300,
+    "opis": "ton dziennie przez Hajfong"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw86-1-12",
+   "tekst": "Waszyngton prosi o „więcej flag”. Do Wietnamu jadą Koreańczycy, Australijczycy, Filipińczycy i Tajowie.",
+   "kalendarz": false,
+   "kamera": true,
+   "zoom": 6.5,
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "10 czerwca 1965",
+     "miejsce": "Vung Tau (Australijczycy)",
+     "gdzie": [
+      10.346,
+      107.084
+     ]
+    },
+    {
+     "data": "1 listopada 1965",
+     "miejsce": "Qui Nhon (dywizja koreańska)",
+     "gdzie": [
+      13.777,
+      109.224
+     ]
+    },
+    {
+     "data": "15 października 1966",
+     "miejsce": "Tay Ninh (Filipińczycy)",
+     "gdzie": [
+      11.31,
+      106.098
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "Troops of America's allies → South Vietnam",
+    "tekst": "Washington asks for “more flags”. Koreans, Australians, Filipinos and Thais go to Vietnam.",
+    "daty": [
+     {
+      "miejsce": "Vung Tau (Australians)"
+     },
+     {
+      "miejsce": "Qui Nhon (Korean division)"
+     },
+     {
+      "miejsce": "Tay Ninh (Filipinos)"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw86-1-12a",
+   "tekst": "Z Sydney wypływają pierwsi australijscy żołnierze. Po czternastu dniach schodzą na ląd w Vung Tau.",
+   "kalendarz": "27 maja – 21 lipca 1965",
+   "kamera": true,
+   "zoom": 3.5,
+   "daty": [
+    {
+     "data": "10 czerwca 1965",
+     "miejsce": "Vung Tau",
+     "gdzie": [
+      10.346,
+      107.084
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "Australians and New Zealanders → Bien Hoa",
+    "tekst": "The first Australian soldiers sail from Sydney. Fourteen days later they come ashore in Vung Tau.",
+    "daty": [
+     {
+      "miejsce": "Vung Tau"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw86-1-12b",
+   "tekst": "Seul wysyła do Wietnamu dywizje „Tygrys” i „Biały Koń”. To największy kontyngent po amerykańskim.",
+   "kalendarz": "29 września 1965",
+   "kamera": true,
+   "zoom": 4.6,
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "10 października 1965",
+     "miejsce": "Cam Ranh",
+     "gdzie": [
+      11.921,
+      109.159
+     ]
+    },
+    {
+     "data": "1 listopada 1965",
+     "miejsce": "Qui Nhon",
+     "gdzie": [
+      13.777,
+      109.224
+     ]
+    },
+    {
+     "data": "31 grudnia 1965",
+     "miejsce": "Tuy Hoa",
+     "gdzie": [
+      13.096,
+      109.321
+     ]
+    }
+   ],
+   "portret": "studio/kroniki/media/portret-os-park-chung-hee.jpg",
+   "portretPodpis": "Park Chung-hee, prezydent Korei Południowej",
+   "portretZrodlo": "Korea.net / Korean Culture and Information Service · Wikimedia Commons, CC BY-SA 2.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Park_Chung_Hee_(%EB%B0%95%EC%A0%95%ED%9D%AC)_Presidential_Portrait.jpg",
+   "en": {
+    "tytul": "South Korean divisions → Qui Nhon",
+    "tekst": "Seoul sends the “Tiger” and “White Horse” divisions to Vietnam. It is the largest contingent after the American one.",
+    "notatka": "Compare: Korea, which the UN defended in 1950, now sends troops itself.",
+    "daty": [
+     {
+      "miejsce": "Cam Ranh"
+     },
+     {
+      "miejsce": "Qui Nhon"
+     },
+     {
+      "miejsce": "Tuy Hoa"
+     }
+    ],
+    "portretPodpis": "Park Chung-hee, president of South Korea"
+   },
+   "notatka": "Porównaj: Korea, której ONZ broniła w 1950 r., sama wysyła wojsko."
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw86-1-2",
+   "tekst": "Amerykańskie samoloty zaczynają stałe bombardowanie Wietnamu Północnego. Naloty potrwają do jesieni 1968 r.",
+   "kalendarz": "2 marca 1965",
+   "kamera": true,
+   "zoom": 6.4,
+   "wazna": true,
+   "efekt": "samoloty",
+   "en": {
+    "tytul": "Operation Rolling Thunder",
+    "tekst": "American aircraft begin the constant bombing of North Vietnam. The raids will last until the autumn of 1968."
+   },
+   "nalot": {
+    "z": [
+     17.8,
+     109
+    ],
+    "ile": 6
+   },
+   "reflektor": true
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/F-105Ds_34th_TFS_drop_bombs_on_Vietnam.jpg?width=1280",
+   "tytul": "Amerykańskie samoloty F-105 zrzucają bomby",
+   "podpis": "Naloty na Wietnam Północny, ok. 1966 r.",
+   "zrodlo": "USAF · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:F-105Ds_34th_TFS_drop_bombs_on_Vietnam.jpg",
+   "en": {
+    "tytul": "American F-105 aircraft drop bombs",
+    "podpis": "Air raids on North Vietnam, about 1966."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw86-1-2a",
+   "tekst": "Kilkadziesiąt samolotów bombarduje most pod Thanh Hoa. „Smocza Paszcza” jest podziurawiona, ale stoi.",
+   "kalendarz": "3–4 kwietnia 1965",
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The first raids on the Thanh Hoa bridge",
+    "tekst": "Dozens of aircraft bomb the bridge at Thanh Hoa. The “Dragon's Jaw” is full of holes but still stands."
+   },
+   "nalot": {
+    "z": [
+     16.5,
+     107
+    ],
+    "ile": 4
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw86-1-3",
+   "tekst": "Amerykańska piechota morska ląduje w Da Nang. Na plaży zamiast wroga czekają dziewczęta z kwiatami.",
+   "kalendarz": "8 marca 1965",
+   "kamera": true,
+   "zoom": 5.3,
+   "wazna": true,
+   "zeton": "okret",
+   "daty": [
+    {
+     "data": "8 marca 1965",
+     "miejsce": "zatoka Da Nang",
+     "gdzie": [
+      16.118,
+      108.21
+     ]
+    },
+    {
+     "data": "8 marca 1965",
+     "miejsce": "plaża Red Beach 2",
+     "gdzie": [
+      16.092,
+      108.145
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "US Marines → Da Nang",
+    "tekst": "US Marines land in Da Nang. Instead of an enemy, girls with flowers wait on the beach.",
+    "daty": [
+     {
+      "miejsce": "Da Nang Bay"
+     },
+     {
+      "miejsce": "Red Beach 2"
+     }
+    ],
+    "licznik": {
+     "przed": "about",
+     "opis": "Marines"
+    }
+   },
+   "odglosy": "morze",
+   "licznik": {
+    "przed": "ok.",
+    "do": 3500,
+    "opis": "żołnierzy piechoty morskiej"
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Bruce_Crandall's_UH-1D.jpg?width=1280",
+   "tytul": "Śmigłowiec i piechota w dolinie Ia Drang",
+   "podpis": "Zdjęcie z listopada 1965 r.",
+   "zrodlo": "United States Army · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Bruce_Crandall%27s_UH-1D.jpg",
+   "en": {
+    "tytul": "A helicopter and infantry in the Ia Drang valley",
+    "podpis": "Photograph of November 1965."
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Marine_da_nang.jpg?width=1280",
+   "tytul": "Na plaży w Da Nang",
+   "podpis": "Młody szeregowy piechoty morskiej w czasie lądowania, sierpień 1965 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Marine_da_nang.jpg",
+   "en": {
+    "tytul": "On the beach at Da Nang",
+    "podpis": "A young Marine private during a landing, August 1965."
+   }
+  },
+  {
+   "typ": "pytanie",
+   "pytanie": "Marines mają pilnować lotniska. Co stanie się w ciągu trzech lat?",
+   "odpowiedzi": [
+    "Marines wrócą do domu",
+    "Lotnisko zostanie sprzedane",
+    "W Wietnamie będzie ponad pół miliona żołnierzy"
+   ],
+   "poprawna": 2,
+   "wyjasnienie": "Każda nowa jednostka potrzebuje następnych do ochrony.",
+   "kalendarz": false,
+   "en": {
+    "pytanie": "The marines are to guard an airfield. What will happen within three years?",
+    "odpowiedzi": [
+     "The marines will go home",
+     "The airfield will be sold",
+     "There will be more than half a million soldiers in Vietnam"
+    ],
+    "wyjasnienie": "Every new unit needs more units to protect it."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw86-1-4",
+   "tekst": "Samochód z ładunkiem wybucha przed ambasadą USA w Sajgonie. Giną Wietnamczycy z ulicy i dwoje Amerykanów.",
+   "kalendarz": "30 marca 1965",
+   "kamera": true,
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The bombing of the US embassy in Saigon",
+    "tekst": "A car loaded with explosives blows up outside the US embassy in Saigon. Vietnamese in the street and two Americans are killed."
+   },
+   "efekt": "wybuch"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw86-1-5",
+   "tekst": "Tysiące studentów idą pod Kapitol. To pierwszy wielki marsz przeciw wojnie w Wietnamie.",
+   "kalendarz": "17 kwietnia 1965",
+   "kamera": true,
+   "zoom": 5,
+   "en": {
+    "tytul": "The first great anti-war march in Washington",
+    "tekst": "Thousands of students march to the Capitol. It is the first great march against the war in Vietnam."
+   },
+   "odglosy": "tlum"
+  },
+  {
+   "typ": "tymczasem",
+   "tytul": "Tymczasem…",
+   "data": "3–17 kwietnia 1965",
+   "czas": 12,
+   "kalendarz": false,
+   "strony": [
+    {
+     "data": "17 kwietnia 1965",
+     "tytul": "Pierwszy wielki marsz antywojenny w Waszyngtonie",
+     "tekst": "Tysiące studentów idą pod Kapitol. To pierwszy wielki marsz przeciw wojnie w Wietnamie.",
+     "srodek": [
+      38.89,
+      -77.03
+     ],
+     "zoom": 7.6,
+     "obiekty": [
+      "zw86-1-5"
+     ]
+    },
+    {
+     "data": "3–4 kwietnia 1965",
+     "tytul": "Pierwsze naloty na most w Thanh Hoa",
+     "tekst": "Kilkadziesiąt samolotów bombarduje most pod Thanh Hoa. „Smocza Paszcza” jest podziurawiona, ale stoi.",
+     "srodek": [
+      19.84,
+      105.79
+     ],
+     "zoom": 7.6,
+     "obiekty": [
+      "zw86-1-2a"
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "Meanwhile…",
+    "strony": [
+     {
+      "tytul": "The first great anti-war march in Washington",
+      "tekst": "Thousands of students march to the Capitol. It is the first great march against the war in Vietnam."
+     },
+     {
+      "tytul": "The first raids on the Thanh Hoa bridge",
+      "tekst": "Dozens of aircraft bomb the bridge at Thanh Hoa. The “Dragon's Jaw” is full of holes but still stands."
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw86-1-6",
+   "tekst": "Viet Cong zdobywa obóz pod Dong Xoai i czeka na odsiecz. Kolejne bataliony lądują wprost w zasadzkach.",
+   "kalendarz": "9–13 czerwca 1965",
+   "kamera": true,
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The Battle of Dong Xoai",
+    "tekst": "The Viet Cong captures the camp at Dong Xoai and waits for the relief force. One battalion after another lands straight into ambushes."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw86-1-7",
+   "tekst": "„Później potrzebne będą dodatkowe siły i zostaną wysłane, gdy o nie poproszą”.",
+   "kalendarz": "28 lipca 1965",
+   "kamera": true,
+   "zoom": 5,
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-os-lyndon-b-johnson.jpg",
+   "portretPodpis": "Lyndon Johnson, prezydent USA",
+   "portretZrodlo": "Arnold Newman · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Lyndon_B._Johnson,_photo_portrait,_leaning_on_chair,_color_cropped.jpg",
+   "en": {
+    "tytul": "Johnson raises troop strength to 125,000",
+    "tekst": "“Additional forces will be needed later, and they will be sent as requested.”",
+    "portretPodpis": "Lyndon Johnson, US president"
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "biogram",
+   "tytul": "Lyndon Johnson",
+   "lata": "1908–1973",
+   "podtytul": "prezydent USA w latach 1963–1969",
+   "tekst": "Objął urząd po zabójstwie Kennedy’ego. W kraju zniósł segregację rasową i wprowadził ubezpieczenia zdrowotne dla starszych. Wojna w Wietnamie odebrała mu poparcie i nie walczył o kolejną kadencję.",
+   "plik": "studio/kroniki/media/portret-os-lyndon-b-johnson.jpg",
+   "zrodlo": "Arnold Newman · Wikimedia Commons, domena publiczna",
+   "kalendarz": false,
+   "en": {
+    "tytul": "Lyndon Johnson",
+    "lata": "1908–1973",
+    "podtytul": "president of the USA, 1963–1969",
+    "tekst": "He took office after Kennedy was assassinated. At home he ended racial segregation and brought in health insurance for the elderly. The war in Vietnam cost him his support and he did not seek another term."
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Dowódcy",
+   "podtytul": "1965 r.",
+   "kolumny": [
+    {
+     "nazwa": "USA i Wietnam Południowy",
+     "flaga": "us",
+     "wiersze": [
+      "Prezydent USA | Lyndon Johnson",
+      "Sekretarz obrony | Robert McNamara",
+      "Dowódca w Wietnamie | William Westmoreland",
+      "Premier Wietnamu Południowego | Nguyen Cao Ky"
+     ]
+    },
+    {
+     "nazwa": "Wietnam Północny i Wietkong",
+     "flaga": "vn",
+     "wiersze": [
+      "Prezydent | Ho Chi Minh",
+      "Szef partii | Le Duan",
+      "Minister obrony | Vo Nguyen Giap",
+      "Dowództwo na Południu | Nguyen Chi Thanh"
+     ]
+    }
+   ],
+   "zrodlo": "Wikipedia, składy dowództw w hasłach o bitwach i armiach",
+   "kalendarz": false,
+   "wazna": true,
+   "en": {
+    "tytul": "Commanders",
+    "podtytul": "1965",
+    "zrodlo": "Wikipedia, commanders listed in the articles on the battles and armies",
+    "kolumny": [
+     {
+      "nazwa": "USA and South Vietnam",
+      "wiersze": [
+       "US president | Lyndon Johnson",
+       "Secretary of Defense | Robert McNamara",
+       "Commander in Vietnam | William Westmoreland",
+       "Prime minister of South Vietnam | Nguyen Cao Ky"
+      ]
+     },
+     {
+      "nazwa": "North Vietnam and the Viet Cong",
+      "wiersze": [
+       "President | Ho Chi Minh",
+       "Party leader | Le Duan",
+       "Minister of defence | Vo Nguyen Giap",
+       "Command in the South | Nguyen Chi Thanh"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw86-1-8",
+   "tekst": "Marines lądują z morza i powietrza wokół pułku Viet Congu. Pod Van Tuong czeka ich krzyżowy ogień.",
+   "kalendarz": "18–24 sierpnia 1965",
+   "kamera": true,
+   "zoom": 6.4,
+   "en": {
+    "tytul": "Operation Starlite",
+    "tekst": "Marines land from the sea and the air around a Viet Cong regiment. Crossfire awaits them at Van Tuong."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw86-1-9",
+   "tekst": "Dwa pułki Północy otaczają obóz Plei Me i czekają na odsiecz. Kolumna z Pleiku wpada w zasadzkę.",
+   "kalendarz": "19–25 października 1965",
+   "zoom": 6.4,
+   "ostrzal": "artyleria",
+   "en": {
+    "tytul": "The siege of Plei Me",
+    "tekst": "Two regiments from the North surround the Plei Me camp and wait for the relief force. A column from Pleiku is ambushed."
+   },
+   "okrazenie": {
+    "promien": 6
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw86-1-10",
+   "tekst": "Kawaleria powietrzna ląduje w dolinie Ia Drang, obok pułków Północy. Pierwsza wielka bitwa trwa pięć dni.",
+   "kalendarz": "14–18 listopada 1965",
+   "zoom": 6.4,
+   "wazna": true,
+   "en": {
+    "tytul": "The Battle of the Ia Drang Valley",
+    "tekst": "Air cavalry land in the Ia Drang Valley, next to regiments from the North. The first great battle lasts five days."
+   },
+   "efekt": "karabin",
+   "muzyka": "bitwa"
+  },
+  {
+   "typ": "porownanie",
+   "zrodlo": "reczne",
+   "tytul": "Dolina Ia Drang",
+   "podtytul": "listopad 1965 r.",
+   "strony": [
+    {
+     "nazwa": "Amerykanie",
+     "kolor": "#4a90e2"
+    },
+    {
+     "nazwa": "Armia Północy",
+     "kolor": "#e5534b"
+    }
+   ],
+   "wiersze": [
+    {
+     "nazwa": "Żołnierze",
+     "a": "1 000",
+     "b": "2 500",
+     "jednostka": ""
+    },
+    {
+     "nazwa": "Zabici (własne dane stron)",
+     "a": "237",
+     "b": "554",
+     "jednostka": ""
+    }
+   ],
+   "zrodloOpis": "Wikipedia, „Battle of Ia Drang”",
+   "czas": 10,
+   "kalendarz": false,
+   "en": {
+    "tytul": "The Ia Drang Valley",
+    "strony": [
+     {
+      "nazwa": "The Americans"
+     },
+     {
+      "nazwa": "The North's army"
+     }
+    ],
+    "wiersze": [
+     {
+      "nazwa": "Soldiers"
+     },
+     {
+      "nazwa": "Killed (each side's own figures)"
+     }
+    ],
+    "zrodloOpis": "Wikipedia, “Battle of Ia Drang”",
+    "podtytul": "November 1965"
+   }
+  },
+  {
+   "typ": "pytanie",
+   "pytanie": "Po bitwie obie strony ogłaszają zwycięstwo. Czego uczy się dowództwo Północy?",
+   "odpowiedzi": [
+    "Walczyć tuż przy Amerykanach, by nie mogli użyć bomb",
+    "Unikać dżungli",
+    "Atakować tylko w dzień"
+   ],
+   "poprawna": 0,
+   "wyjasnienie": "Tę zasadę nazwano „chwytaniem wroga za pasek”.",
+   "kalendarz": false,
+   "en": {
+    "pytanie": "After the battle both sides claim victory. What does the North's command learn?",
+    "odpowiedzi": [
+     "To fight right next to the Americans so that they cannot use bombs",
+     "To avoid the jungle",
+     "To attack only by day"
+    ],
+    "wyjasnienie": "This rule was called “grabbing the enemy by the belt”."
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "bilans",
+   "tytul": "Rok wejścia do wojny",
+   "podtytul": "1965",
+   "punkty": [
+    "Marzec | Pierwsi marines na plaży",
+    "Lipiec | Johnson zwiększa siły do 125 tys.",
+    "Ia Drang | Ponad 230 zabitych Amerykanów w kilka dni",
+    "Przeciwnik | 3561 zabitych według oceny USA"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "The year of entering the war",
+    "podtytul": "1965",
+    "punkty": [
+     "March | The first marines on the beach",
+     "July | Johnson raises troop strength to 125,000",
+     "Ia Drang | More than 230 Americans killed in a few days",
+     "The enemy | 3,561 killed by US estimates"
+    ]
+   }
+  },
+  {
+   "typ": "wyczysc",
+   "zostawObszary": true
+  },
+  {
+   "typ": "rok",
+   "rok": 1966,
+   "tlo": 1966
+  },
+  {
+   "typ": "obiekt",
+   "id": "pt-makau-1966",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-hongkong-1966",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Rok 1966",
+   "podtytul": "styczeń – grudzień 1966",
+   "tekst": "Śmigłowce wożą żołnierzy z jednej operacji na drugą.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "bitwa",
+   "en": {
+    "tytul": "The year 1966",
+    "podtytul": "January – December 1966",
+    "tekst": "Helicopters carry soldiers from one operation to the next."
+   }
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    14,
+    107.6
+   ],
+   "zoom": 6.9,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw86-2-1",
+   "tekst": "Kompanie amerykańskiej kawalerii lądują w Phung Du wprost pod ogniem. Operacja „Masher” zmienia nazwę na łagodniejszą.",
+   "kalendarz": "24 stycznia – 6 marca 1966",
+   "zoom": 6.9,
+   "en": {
+    "tytul": "Operation Masher",
+    "tekst": "Companies of American cavalry land in Phung Du straight under fire. Operation “Masher” is given a gentler name."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw86-2-3",
+   "tekst": "Pułk Północy wdziera się do obozu A Shau. Śmigłowce zabierają załogę pod ogniem, na lądowisku wybucha panika.",
+   "kalendarz": "9–10 marca 1966",
+   "zoom": 6.9,
+   "en": {
+    "tytul": "The fall of the A Shau camp",
+    "tekst": "A regiment from the North breaks into the A Shau camp. Helicopters lift out the garrison under fire, and panic breaks out on the landing zone."
+   },
+   "efekt": "wybuch",
+   "okrazenie": {
+    "promien": 60
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw86-2-2",
+   "tekst": "Hue i Da Nang wypowiadają posłuszeństwo Sajgonowi. Mieszkańcy zastawiają ulice domowymi ołtarzami.",
+   "kalendarz": "marzec 1966",
+   "zoom": 6.7,
+   "en": {
+    "tytul": "The Buddhist uprising in Hue and Da Nang",
+    "tekst": "Hue and Da Nang defy Saigon. The residents block the streets with family altars."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw86-2-4",
+   "tekst": "Zbiorniki paliw pod Hanoi płoną, a słup dymu widać z daleka. Większość zapasów jest już jednak rozproszona po kraju.",
+   "kalendarz": "29 czerwca 1966",
+   "kamera": true,
+   "zoom": 6.4,
+   "en": {
+    "tytul": "Air raids on fuel tanks in Hanoi and Haiphong",
+    "tekst": "Fuel tanks near Hanoi burn, and the column of smoke is visible from afar. But most of the stocks have already been dispersed around the country."
+   },
+   "efekt": "samoloty",
+   "nalot": {
+    "z": [
+     18.5,
+     108.5
+    ],
+    "ile": 4
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Hanoi_POL_site_burning_1966.jpg?width=1280",
+   "tytul": "Płonące zbiorniki",
+   "podpis": "Skład paliwa w Hanoi po nalocie, czerwiec 1966 r.",
+   "zrodlo": "U.S. Army · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Hanoi_POL_site_burning_1966.jpg",
+   "en": {
+    "tytul": "Burning tanks",
+    "podpis": "A fuel depot in Hanoi after an air raid, June 1966."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw86-2-5",
+   "tekst": "Marines lądują na tyłach dywizji Północy pod strefą zdemilitaryzowaną. Rusza największa dotąd operacja tej wojny.",
+   "kalendarz": "15 lipca – 3 sierpnia 1966",
+   "zoom": 6.4,
+   "ostrzal": "artyleria",
+   "en": {
+    "tytul": "Operation Hastings",
+    "tekst": "Marines land behind a division from the North near the demilitarised zone. The largest operation of the war so far begins."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw86-2-6",
+   "tekst": "Australijska kompania walczy w ulewie na plantacji kauczuku. Śmigłowce zrzucają jej amunicję w kocach.",
+   "kalendarz": "18 sierpnia 1966",
+   "kamera": true,
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The Battle of Long Tan",
+    "tekst": "An Australian company fights in a downpour on a rubber plantation. Helicopters drop it ammunition wrapped in blankets."
+   },
+   "odglosy": "deszcz",
+   "muzyka": "bitwa"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Australian_troops_with_weapons_captured_at_Long_Tan_(AWM_FOR660667VN).JPG?width=1280",
+   "tytul": "Zdobyta broń",
+   "podpis": "Australijczycy na plantacji pod Long Tan, 19 sierpnia 1966 r.",
+   "zrodlo": "Not stated on the AWM database · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Australian_troops_with_weapons_captured_at_Long_Tan_(AWM_FOR660667VN).JPG",
+   "en": {
+    "tytul": "Captured weapons",
+    "podpis": "Australians in the plantation at Long Tan, 19 August 1966."
+   }
+  },
+  {
+   "typ": "porownanie",
+   "zrodlo": "reczne",
+   "tytul": "Bitwa pod Long Tan",
+   "podtytul": "18 sierpnia 1966 r.",
+   "strony": [
+    {
+     "nazwa": "Australijczycy",
+     "kolor": "#4a90e2"
+    },
+    {
+     "nazwa": "Wietkong",
+     "kolor": "#e5534b"
+    }
+   ],
+   "wiersze": [
+    {
+     "nazwa": "Żołnierze kompanii i szacunek Australijczyków",
+     "a": "108",
+     "b": "2 000",
+     "jednostka": ""
+    },
+    {
+     "nazwa": "Zabici",
+     "a": "18",
+     "b": "245",
+     "jednostka": ""
+    }
+   ],
+   "zrodloOpis": "Wikipedia, „Battle of Long Tan”; dla Wietkongu dane australijskie",
+   "czas": 10,
+   "kalendarz": false,
+   "en": {
+    "tytul": "The Battle of Long Tan",
+    "strony": [
+     {
+      "nazwa": "The Australians"
+     },
+     {
+      "nazwa": "Viet Cong"
+     }
+    ],
+    "wiersze": [
+     {
+      "nazwa": "Men in the company and the Australian estimate"
+     },
+     {
+      "nazwa": "Killed"
+     }
+    ],
+    "zrodloOpis": "Wikipedia, “Battle of Long Tan”; Australian figures for the Viet Cong",
+    "podtytul": "18 August 1966"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw86-2-7",
+   "tekst": "Świeża brygada USA szuka ryżu, a wpada na całą dywizję Viet Congu. Do walki rusza ponad 20 batalionów.",
+   "kalendarz": "14 września – 24 listopada 1966",
+   "zoom": 6.4,
+   "en": {
+    "tytul": "Operation Attleboro",
+    "tekst": "A fresh US brigade looks for rice and runs into a whole Viet Cong division. More than 20 battalions join the fight."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw86-2-8",
+   "tekst": "Koreańscy żołnierze zabijają w Binh Hoa setki cywilów. Większość ofiar to kobiety, dzieci i starcy.",
+   "kalendarz": "3–6 grudnia 1966",
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The Binh Hoa massacre",
+    "tekst": "Korean soldiers kill hundreds of civilians in Binh Hoa. Most of the victims are women, children and old people.",
+    "notatka": "Different armies committed crimes. Ask why all of them must be spoken about.",
+    "licznik": {
+     "przed": "about",
+     "opis": "civilians killed"
+    }
+   },
+   "muzyka": "zalobna",
+   "notatka": "Zbrodnie popełniały różne armie. Zapytaj, dlaczego trzeba mówić o wszystkich.",
+   "licznik": {
+    "przed": "ok.",
+    "do": 430,
+    "opis": "zabitych cywilów"
+   }
+  },
+  {
+   "typ": "wyczysc",
+   "zostawObszary": true
+  },
+  {
+   "typ": "rok",
+   "rok": 1967,
+   "tlo": 1967
+  },
+  {
+   "typ": "obiekt",
+   "id": "riukiu-1967",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gaza-1967",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "zachodni-brzeg-1967",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "synaj-okupowany-1967",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "golan-okupowany-1967",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-694-1967",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-696-1967",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-31-1967",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-80-1967",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "pt-404-1967",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "pt-402-1967",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "pt-makau-1967",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "es-609-1967",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "nl-115-1967",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "us-6-1967",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "us-strefa-kanału-panamskiego-1967",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "su-712-1967",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "ff-522-1967",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "fa-120-1967",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "ff-65-1967",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "ff-66-1967",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-borneo-1967",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-hongkong-1967",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "su-360-1967",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "su-355-1967",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "su-310-1967",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "dom-760-1967",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "su-339-1967",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "su-731-1967",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "es-ifni-1967",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "bazy-brytyjskie-cypr-1967",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-692-1967",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "dom-sikkim-1967",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Rok 1967",
+   "podtytul": "1967",
+   "tekst": "Rośnie liczba ofiar i liczba demonstrantów pod Pentagonem.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "napiecie",
+   "en": {
+    "tytul": "The year 1967",
+    "podtytul": "1967",
+    "tekst": "The number of victims grows, and so does the number of demonstrators outside the Pentagon."
+   }
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    16,
+    107.2
+   ],
+   "zoom": 6,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw86-3-1",
+   "tekst": "Amerykańskie myśliwce udają ciężkie bombowce. MiG-i wychodzą z chmur wprost w pułapkę.",
+   "kalendarz": "2 stycznia 1967",
+   "zoom": 6.4,
+   "en": {
+    "tytul": "Operation Bolo",
+    "tekst": "American fighters pretend to be heavy bombers. The MiGs come out of the clouds straight into a trap."
+   },
+   "efekt": "samoloty"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw86-3-2",
+   "tekst": "Śmigłowce lądują w środku wsi Ben Suc. Mieszkańcy trafiają do obozu, a domy znikają z powierzchni ziemi.",
+   "kalendarz": "8–26 stycznia 1967",
+   "kamera": true,
+   "zoom": 7.7,
+   "en": {
+    "tytul": "Operation Cedar Falls",
+    "tekst": "Helicopters land in the middle of the village of Ben Suc. The residents are sent to a camp, and the houses disappear from the face of the earth."
+   },
+   "okrazenie": {
+    "promien": 10
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw86-3-3",
+   "tekst": "845 spadochroniarzy skacze pod Katum. Amerykanie szukają kwatery głównej komunistów i jej nie znajdują.",
+   "kalendarz": "22 lutego – 14 maja 1967",
+   "zoom": 7.7,
+   "ostrzal": "artyleria",
+   "en": {
+    "tytul": "Operation Junction City",
+    "tekst": "845 paratroopers jump at Katum. The Americans look for the communists' headquarters and do not find it.",
+    "licznik": {
+     "opis": "helicopters in the attack"
+    }
+   },
+   "licznik": {
+    "do": 249,
+    "opis": "śmigłowców w ataku"
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/JunctionCity1967SupplyDrop.jpg?width=1280",
+   "tytul": "Zrzut zaopatrzenia",
+   "podpis": "Operacja Junction City, 1967 r.",
+   "zrodlo": "'Illustrations are from Department of Defense files' · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:JunctionCity1967SupplyDrop.jpg",
+   "en": {
+    "tytul": "A supply drop",
+    "podpis": "Operation Junction City, 1967."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw86-3-4",
+   "tekst": "Marines wspinają się na wzgórza wokół Khe Sanh. W ukrytych bunkrach czeka dywizja z Północy.",
+   "kalendarz": "24 kwietnia – 11 maja 1967",
+   "kamera": true,
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The fight for the hills around Khe Sanh",
+    "tekst": "Marines climb the hills around Khe Sanh. A division from the North waits in hidden bunkers."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw86-3-5",
+   "tekst": "Żołnierze „Tiger Force” zabijają cywilów w dolinie Song Ve. Śledztwo potwierdzi zbrodnie, lecz procesu nie będzie.",
+   "kalendarz": "maj 1967",
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The “Tiger Force” unit",
+    "tekst": "“Tiger Force” soldiers kill civilians in the Song Ve valley. An investigation will confirm the crimes, but there will be no trial."
+   },
+   "muzyka": "zalobna"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw86-3-12",
+   "tekst": "Policja i wywiad szukają w wioskach tajnych urzędników Viet Congu. Prowincje mają na to miesięczne normy.",
+   "kalendarz": false,
+   "zoom": 5.9,
+   "en": {
+    "tytul": "The Phoenix Program",
+    "tekst": "Police and intelligence look for secret Viet Cong officials in the villages. The provinces have monthly quotas."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw86-3-6",
+   "tekst": "Zabłąkana rakieta trafia w samolot na lotniskowcu „Forrestal”. Płonące paliwo dosięga starych bomb.",
+   "kalendarz": "29 lipca 1967",
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The fire on the aircraft carrier “Forrestal”",
+    "tekst": "A stray rocket hits an aircraft on the carrier “Forrestal”. Burning fuel reaches old bombs."
+   },
+   "efekt": "wybuch",
+   "odglosy": "morze"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw86-3-7",
+   "tekst": "Bomby spadają na najdłuższy most Wietnamu. Pociągi z Chin i Hajfongu nie mogą wjechać do Hanoi.",
+   "kalendarz": "11 sierpnia 1967",
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The raid on the Doumer Bridge in Hanoi",
+    "tekst": "Bombs fall on the longest bridge in Vietnam. Trains from China and Haiphong cannot enter Hanoi."
+   },
+   "nalot": {
+    "z": [
+     18.5,
+     108.5
+    ],
+    "ile": 4
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw86-3-8",
+   "tekst": "Na małe wzgórze Con Thien spada jednego dnia ponad 1200 pocisków. Marines siedzą w zalanych okopach.",
+   "kalendarz": "wrzesień – październik 1967",
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The shelling of Con Thien",
+    "tekst": "In a single day more than 1,200 shells fall on the small hill of Con Thien. The marines sit in flooded trenches."
+   },
+   "odglosy": "deszcz",
+   "okrazenie": {
+    "promien": 60
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw86-3-9",
+   "tekst": "Generał Thieu wygrywa wybory z 35% głosów. Drugi jest adwokat, który chce rokowań.",
+   "kalendarz": "3 września 1967",
+   "zoom": 5.9,
+   "portret": "studio/kroniki/media/portret-os-nguyen-van-thieu.jpg",
+   "portretPodpis": "Nguyen Van Thieu, gen., wybrany prezydentem",
+   "portretZrodlo": "The Press secretary to the president of the Republic of Vietnam · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:His_Excellency_NGUYEN_VAN_THIEU,_President_of_the_Republic_of_Viet-Nam.jpg",
+   "en": {
+    "tytul": "Elections; Nguyen Van Thieu becomes president",
+    "tekst": "General Thieu wins the elections with 35% of the votes. A lawyer who wants negotiations comes second.",
+    "portretPodpis": "Nguyen Van Thieu, general, elected president"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw86-3-10",
+   "tekst": "Tłum idzie przez Potomak pod Pentagon. McNamara patrzy na demonstrantów z dachu gmachu.",
+   "kalendarz": "21 października 1967",
+   "kamera": true,
+   "zoom": 5,
+   "portret": "studio/kroniki/media/portret-os-robert-mcnamara.jpg",
+   "portretPodpis": "Robert McNamara, sekretarz obrony USA",
+   "portretZrodlo": "DoD photo by Oscar Porter, U.S. Army. · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Robert_McNamara_official_portrait.jpg",
+   "en": {
+    "tytul": "The March on the Pentagon",
+    "tekst": "The crowd crosses the Potomac to the Pentagon. McNamara watches the demonstrators from the roof of the building.",
+    "portretPodpis": "Robert McNamara, US secretary of defense"
+   },
+   "odglosy": "tlum"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Vietnamprotestors.jpg?width=1280",
+   "tytul": "Protest przed Pentagonem",
+   "podpis": "Demonstranci i żandarmeria, 21 października 1967 r.",
+   "zrodlo": "US Army · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Vietnamprotestors.jpg",
+   "en": {
+    "tytul": "A protest outside the Pentagon",
+    "podpis": "Demonstrators and military police, 21 October 1967."
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/A_female_demonstrator_offers_a_flower_to_military_police_on_guard_at_the_Pentagon_during_an_anti-Vietnam_demonstration._Arlington%2C_Virginia%2C_USA.jpg?width=1280",
+   "tytul": "Kwiat dla żołnierza",
+   "podpis": "Dziewczyna przed Pentagonem, 21 października 1967 r.",
+   "zrodlo": "By S.Sgt. Albert R. Simpson. Department of Defense. Department of… · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:A_female_demonstrator_offers_a_flower_to_military_police_on_guard_at_the_Pentagon_during_an_anti-Vietnam_demonstration._Arlington,_Virginia,_USA.jpg",
+   "en": {
+    "tytul": "A flower for a soldier",
+    "podpis": "A girl outside the Pentagon, 21 October 1967."
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "cytat",
+   "tekst": "Jeśli dusza Ameryki zostanie całkiem zatruta, w protokole z sekcji zwłok trzeba będzie wpisać: Wietnam.",
+   "autor": "Martin Luther King",
+   "funkcja": "pastor, przywódca ruchu praw obywatelskich",
+   "data": "1967 r.",
+   "zrodlo": "za: Wikipedia, „Opposition to United States involvement in the Vietnam War”; tłumaczenie z angielskiego",
+   "kalendarz": false,
+   "en": {
+    "tekst": "If America's soul becomes totally poisoned, part of the autopsy must read “Vietnam.”",
+    "autor": "Martin Luther King",
+    "funkcja": "pastor, civil rights leader",
+    "zrodlo": "quoted in Wikipedia, “Opposition to United States involvement in the Vietnam War”"
+   }
+  },
+  {
+   "typ": "komentarz",
+   "autor": "Howard Zinn",
+   "funkcja": "amerykański historyk",
+   "tekst": "W czasie tej wojny powstał w Stanach Zjednoczonych największy ruch antywojenny, jakiego naród kiedykolwiek doświadczył.",
+   "zrodlo": "za: Wikipedia, „Opposition to United States involvement in the Vietnam War”; tłumaczenie własne",
+   "kalendarz": false,
+   "en": {
+    "autor": "Howard Zinn",
+    "funkcja": "American historian",
+    "tekst": "In the course of the war, there developed in the United States the greatest anti-war movement the nation had ever experienced.",
+    "zrodlo": "quoted in Wikipedia, “Opposition to United States involvement in the Vietnam War”"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw86-3-11",
+   "tekst": "Amerykanie zdobywają wzgórza wokół Dak To, bunkier po bunkrze. Na wzgórzu 875 trafia ich własna bomba.",
+   "kalendarz": "3–23 listopada 1967",
+   "kamera": true,
+   "zoom": 6.4,
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "en": {
+    "tytul": "The Battle of Dak To",
+    "tekst": "The Americans take the hills around Dak To bunker by bunker. On Hill 875 they are hit by a bomb of their own.",
+    "licznik": {
+     "opis": "Americans killed"
+    }
+   },
+   "licznik": {
+    "do": 283,
+    "opis": "zabitych Amerykanów"
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/NARA_photo_111-CCV-634-CC44225.jpg?width=1280",
+   "tytul": "Amerykański żołnierz pod Dak To",
+   "podpis": "Zdjęcie z 22 listopada 1967 r.",
+   "zrodlo": "NARA photo 111-CCV-634-CC44225 by SSG Alfred Batungbacal · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:NARA_photo_111-CCV-634-CC44225.jpg",
+   "en": {
+    "tytul": "An American soldier near Dak To",
+    "podpis": "Photograph of 22 November 1967."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw86-3-13",
+   "tekst": "W więzieniu Hoa Lo w Hanoi siedzą zestrzeleni lotnicy. Przemoc ustępuje dopiero jesienią 1969 r.",
+   "kalendarz": "5 sierpnia 1964",
+   "kamera": true,
+   "zoom": 5,
+   "en": {
+    "tytul": "American airmen in Hanoi's prisons",
+    "tekst": "Airmen who were shot down sit in Hoa Lo prison in Hanoi. The violence eases only in the autumn of 1969."
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "bilans",
+   "tytul": "Naloty na Północ",
+   "podtytul": "1967",
+   "punkty": [
+    "Loty | Ponad 300 tys.",
+    "Bomby i rakiety | 864 tys. ton",
+    "Stracone samoloty | 922 według USA, 3243 według Hanoi",
+    "Skutek | Szlak Ho Chi Minha działa dalej"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "Air raids on the North",
+    "podtytul": "1967",
+    "punkty": [
+     "Sorties | More than 300,000",
+     "Bombs and rockets | 864,000 tons",
+     "Aircraft lost | 922 according to the USA, 3,243 according to Hanoi",
+     "Result | The Ho Chi Minh Trail goes on working"
+    ]
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Punkt zwrotny",
+   "punkty": [
+    "I 1968 | Ofensywa Tet",
+    "III 1968 | Johnson rezygnuje z wyborów",
+    "1969 | Zaczyna się wycofywanie wojsk",
+    "1973 | Ostatni żołnierze USA opuszczają Wietnam"
+   ],
+   "tekst": "Dowódcy liczą zabitych wrogów. Wojna rozstrzyga się jednak gdzie indziej.",
+   "zrodlo": "opisy wydarzeń w tej i następnych kronikach serii",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
+   "wazna": true,
+   "en": {
+    "rozdzial": "What came later",
+    "podtytul": "What came later",
+    "tytul": "The turning point",
+    "punkty": [
+     "Jan 1968 | The Tet Offensive",
+     "Mar 1968 | Johnson pulls out of the election",
+     "1969 | Troop withdrawals begin",
+     "1973 | The last US soldiers leave Vietnam"
+    ],
+    "tekst": "The commanders count enemy dead. But the war is decided elsewhere.",
+    "zrodlo": "event descriptions in this and the following chronicles of the series"
+   }
+  },
+  {
+   "typ": "kolejnosc",
+   "tytul": "Co było pierwsze?",
+   "polecenie": "Ułóż wydarzenia od najwcześniejszego.",
+   "wydarzenia": [
+    "2 marca 1965 | Operacja Rolling Thunder",
+    "8 marca 1965 | Amerykańska piechota morska → Da Nang",
+    "28 lipca 1965 | Johnson zwiększa siły do 125 tysięcy",
+    "14 listopada 1965 | Bitwa w dolinie Ia Drang",
+    "18 sierpnia 1966 | Bitwa pod Long Tan",
+    "22 lutego 1967 | Operacja Junction City",
+    "21 października 1967 | Marsz na Pentagon",
+    "3 listopada 1967 | Bitwa pod Dak To"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "What came first?",
+    "polecenie": "Arrange the events from the earliest.",
+    "wydarzenia": [
+     "2 March 1965 | Operation Rolling Thunder",
+     "8 March 1965 | US Marines → Da Nang",
+     "28 July 1965 | Johnson raises troop strength to 125,000",
+     "14 November 1965 | The Battle of the Ia Drang Valley",
+     "18 August 1966 | The Battle of Long Tan",
+     "22 February 1967 | Operation Junction City",
+     "21 October 1967 | The March on the Pentagon",
+     "3 November 1967 | The Battle of Dak To"
+    ]
+   }
+  },
+  {
+   "typ": "gra",
+   "tytul": "Gra na mapie",
+   "polecenie": "Gdzie walczą Amerykanie?",
+   "srodek": [
+    15.79,
+    107.04
+   ],
+   "zoom": 5.7,
+   "elementy": [
+    {
+     "nazwa": "Da Nang, lądowanie",
+     "gdzie": [
+      16.07,
+      108.22
+     ]
+    },
+    {
+     "nazwa": "Dolina Ia Drang",
+     "gdzie": [
+      13.57,
+      107.71
+     ]
+    },
+    {
+     "nazwa": "Hanoi, naloty",
+     "gdzie": [
+      21.03,
+      105.85
+     ]
+    },
+    {
+     "nazwa": "Long Tan, Australijczycy",
+     "gdzie": [
+      10.55,
+      107.26
+     ]
+    },
+    {
+     "nazwa": "Dak To",
+     "gdzie": [
+      14.65,
+      107.8
+     ]
+    }
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "Map game",
+    "polecenie": "Where do the Americans fight?",
+    "elementy": [
+     {
+      "nazwa": "Da Nang, the landing"
+     },
+     {
+      "nazwa": "The Ia Drang Valley"
+     },
+     {
+      "nazwa": "Hanoi, air raids"
+     },
+     {
+      "nazwa": "Long Tan, the Australians"
+     },
+     {
+      "nazwa": "Dak To"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Jak nazywa się kampania nalotów z lat 1965–1968?",
+     "odpowiedzi": [
+      "Desert Storm",
+      "Barbarossa",
+      "Rolling Thunder"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Ma zmusić Hanoi do rozmów, ale się nie udaje."
+    },
+    {
+     "pytanie": "Gdzie ląduje amerykańska piechota morska w marcu 1965 r.?",
+     "odpowiedzi": [
+      "W Hanoi",
+      "W Da Nang",
+      "W Hue"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Na plaży witają ją dziewczęta z kwiatami."
+    },
+    {
+     "pytanie": "Co przywozi żołnierzy do doliny Ia Drang?",
+     "odpowiedzi": [
+      "Śmigłowce",
+      "Pociągi",
+      "Łodzie"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "To pierwsza wielka bitwa kawalerii powietrznej."
+    },
+    {
+     "pytanie": "Kto walczy pod Long Tan?",
+     "odpowiedzi": [
+      "Francuzi",
+      "Polacy",
+      "Australijczycy"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Są jednym z sojuszników USA w tej wojnie."
+    },
+    {
+     "pytanie": "Co dzieje się w Waszyngtonie w październiku 1967 r.?",
+     "odpowiedzi": [
+      "Podpisanie rozejmu",
+      "Marsz na Pentagon",
+      "Wybory"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Protestujący żądają końca wojny."
+    }
+   ],
+   "en": {
+    "tytul": "Check yourself",
+    "pytania": [
+     {
+      "pytanie": "What is the bombing campaign of 1965–1968 called?",
+      "odpowiedzi": [
+       "Desert Storm",
+       "Barbarossa",
+       "Rolling Thunder"
+      ],
+      "wyjasnienie": "It is meant to force Hanoi to talk but fails."
+     },
+     {
+      "pytanie": "Where do US Marines land in March 1965?",
+      "odpowiedzi": [
+       "In Hanoi",
+       "In Da Nang",
+       "In Hue"
+      ],
+      "wyjasnienie": "Girls with flowers greet them on the beach."
+     },
+     {
+      "pytanie": "What brings the soldiers to the Ia Drang Valley?",
+      "odpowiedzi": [
+       "Helicopters",
+       "Trains",
+       "Boats"
+      ],
+      "wyjasnienie": "It is the first great battle of the air cavalry."
+     },
+     {
+      "pytanie": "Who fights at Long Tan?",
+      "odpowiedzi": [
+       "The French",
+       "The Poles",
+       "The Australians"
+      ],
+      "wyjasnienie": "They are one of America's allies in this war."
+     },
+     {
+      "pytanie": "What happens in Washington in October 1967?",
+      "odpowiedzi": [
+       "The signing of an armistice",
+       "The March on the Pentagon",
+       "Elections"
+      ],
+      "wyjasnienie": "The protesters demand an end to the war."
+     }
+    ]
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "napisy",
+   "kalendarz": false,
+   "wazna": true,
+   "czas": 20
+  }
+ ],
+ "pytaniaOtwarte": [
+  "Czy liczba zabitych wrogów może być miarą zwycięstwa?",
+  "Dlaczego młodzi Amerykanie protestowali przeciw tej wojnie?"
+ ],
+ "en": {
+  "tytul": "The American War",
+  "slownik": [
+   "escalation | a step-by-step increase in fighting and forces",
+   "air cavalry | infantry carried and supported by helicopters",
+   "demilitarised zone | a strip of land where no troops may be kept"
+  ],
+  "pytaniaOtwarte": [
+   "Can the number of enemy dead be a measure of victory?",
+   "Why did young Americans protest against this war?"
+  ],
+  "wlasne": {
+   "zw86-1-1": {
+    "nazwa": "The attack on Pleiku and reprisal raids"
+   },
+   "zw86-1-11": {
+    "nazwa": "Soviet and Chinese aid → North Vietnam"
+   },
+   "zw86-1-12": {
+    "nazwa": "Troops of America's allies → South Vietnam"
+   },
+   "zw86-1-12a": {
+    "nazwa": "Australians and New Zealanders → Bien Hoa"
+   },
+   "zw86-1-12b": {
+    "nazwa": "South Korean divisions → Qui Nhon"
+   },
+   "zw86-1-2": {
+    "nazwa": "Operation Rolling Thunder"
+   },
+   "zw86-1-2a": {
+    "nazwa": "The first raids on the Thanh Hoa bridge"
+   },
+   "zw86-1-3": {
+    "nazwa": "US Marines → Da Nang"
+   },
+   "zw86-1-4": {
+    "nazwa": "The bombing of the US embassy in Saigon"
+   },
+   "zw86-1-5": {
+    "nazwa": "The first great anti-war march in Washington"
+   },
+   "zw86-1-6": {
+    "nazwa": "The Battle of Dong Xoai"
+   },
+   "zw86-1-7": {
+    "nazwa": "Johnson raises troop strength to 125,000"
+   },
+   "zw86-1-8": {
+    "nazwa": "Operation Starlite"
+   },
+   "zw86-1-9": {
+    "nazwa": "The siege of Plei Me"
+   },
+   "zw86-1-10": {
+    "nazwa": "The Battle of the Ia Drang Valley"
+   },
+   "zw86-2-1": {
+    "nazwa": "Operation Masher"
+   },
+   "zw86-2-3": {
+    "nazwa": "The fall of the A Shau camp"
+   },
+   "zw86-2-2": {
+    "nazwa": "The Buddhist uprising in Hue and Da Nang"
+   },
+   "zw86-2-4": {
+    "nazwa": "Air raids on fuel tanks in Hanoi and Haiphong"
+   },
+   "zw86-2-5": {
+    "nazwa": "Operation Hastings"
+   },
+   "zw86-2-6": {
+    "nazwa": "The Battle of Long Tan"
+   },
+   "zw86-2-7": {
+    "nazwa": "Operation Attleboro"
+   },
+   "zw86-2-8": {
+    "nazwa": "The Binh Hoa massacre"
+   },
+   "zw86-3-1": {
+    "nazwa": "Operation Bolo"
+   },
+   "zw86-3-2": {
+    "nazwa": "Operation Cedar Falls"
+   },
+   "zw86-3-3": {
+    "nazwa": "Operation Junction City"
+   },
+   "zw86-3-4": {
+    "nazwa": "The fight for the hills around Khe Sanh"
+   },
+   "zw86-3-5": {
+    "nazwa": "The “Tiger Force” unit"
+   },
+   "zw86-3-12": {
+    "nazwa": "The Phoenix Program"
+   },
+   "zw86-3-6": {
+    "nazwa": "The fire on the aircraft carrier “Forrestal”"
+   },
+   "zw86-3-7": {
+    "nazwa": "The raid on the Doumer Bridge in Hanoi"
+   },
+   "zw86-3-8": {
+    "nazwa": "The shelling of Con Thien"
+   },
+   "zw86-3-9": {
+    "nazwa": "Elections; Nguyen Van Thieu becomes president"
+   },
+   "zw86-3-10": {
+    "nazwa": "The March on the Pentagon"
+   },
+   "zw86-3-11": {
+    "nazwa": "The Battle of Dak To"
+   },
+   "zw86-3-13": {
+    "nazwa": "American airmen in Hanoi's prisons"
+   }
+  }
+ },
+ "materialy": [
+  {
+   "rodzaj": "portret",
+   "osoba": "aleksiej-kosygin",
+   "tytul": "Aleksiej Kosygin, premier ZSRR",
+   "szukaj": "Aleksiej Kosygin",
+   "kroki": [
+    "zw86-1-11"
+   ],
+   "id": "m1",
+   "gotowe": "studio/kroniki/media/portret-os-aleksiej-kosygin.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "park-chung-hee",
+   "tytul": "Park Chung-hee, prezydent Korei Południowej",
+   "szukaj": "Park Chung-hee",
+   "kroki": [
+    "zw86-1-12b"
+   ],
+   "id": "m2",
+   "gotowe": "studio/kroniki/media/portret-os-park-chung-hee.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "lyndon-b-johnson",
+   "tytul": "Lyndon Johnson, prezydent USA",
+   "szukaj": "Lyndon Johnson",
+   "kroki": [
+    "zw86-1-7"
+   ],
+   "id": "m3",
+   "gotowe": "studio/kroniki/media/portret-os-lyndon-b-johnson.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "nguyen-van-thieu",
+   "tytul": "Nguyen Van Thieu, gen., wybrany prezydentem",
+   "szukaj": "Nguyen Van Thieu",
+   "kroki": [
+    "zw86-3-9"
+   ],
+   "id": "m4",
+   "gotowe": "studio/kroniki/media/portret-os-nguyen-van-thieu.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "robert-mcnamara",
+   "tytul": "Robert McNamara, sekretarz obrony USA",
+   "szukaj": "Robert McNamara",
+   "kroki": [
+    "zw86-3-10"
+   ],
+   "id": "m5",
+   "gotowe": "studio/kroniki/media/portret-os-robert-mcnamara.jpg"
+  }
+ ]
+}

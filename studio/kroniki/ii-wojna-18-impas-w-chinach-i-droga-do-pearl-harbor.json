@@ -25,10 +25,10 @@
    "tytul": "Cordell Hull",
    "szukaj": "Cordell Hull",
    "kroki": [
-    "w18-7-2",
     "w18-4-8"
    ],
-   "id": "m1"
+   "id": "m1",
+   "gotowe": "studio/kroniki/media/portret-hull.jpg"
   },
   {
    "rodzaj": "portret",
@@ -38,7 +38,8 @@
    "kroki": [
     "w18-3-1"
    ],
-   "id": "m2"
+   "id": "m2",
+   "gotowe": "studio/kroniki/media/portret-wang.jpg"
   },
   {
    "rodzaj": "portret",
@@ -48,7 +49,8 @@
    "kroki": [
     "w18-4-1"
    ],
-   "id": "m3"
+   "id": "m3",
+   "gotowe": "studio/kroniki/media/portret-churchill.jpg"
   },
   {
    "rodzaj": "portret",
@@ -58,7 +60,8 @@
    "kroki": [
     "w18-7-4"
    ],
-   "id": "m4"
+   "id": "m4",
+   "gotowe": "studio/kroniki/media/portret-konoe.jpg"
   },
   {
    "rodzaj": "portret",
@@ -68,7 +71,8 @@
    "kroki": [
     "w18-3-3"
    ],
-   "id": "m5"
+   "id": "m5",
+   "gotowe": "studio/kroniki/media/portret-peng.jpg"
   },
   {
    "rodzaj": "portret",
@@ -78,7 +82,8 @@
    "kroki": [
     "w18-7-8"
    ],
-   "id": "m6"
+   "id": "m6",
+   "gotowe": "studio/kroniki/media/portret-nomura.jpg"
   },
   {
    "rodzaj": "portret",
@@ -88,7 +93,8 @@
    "kroki": [
     "w18-4-5"
    ],
-   "id": "m7"
+   "id": "m7",
+   "gotowe": "studio/kroniki/media/portret-matsuoka.png"
   },
   {
    "rodzaj": "portret",
@@ -98,7 +104,8 @@
    "kroki": [
     "w18-7-9"
    ],
-   "id": "m8"
+   "id": "m8",
+   "gotowe": "studio/kroniki/media/portret-hirohito.jpg"
   },
   {
    "rodzaj": "portret",
@@ -108,7 +115,8 @@
    "kroki": [
     "w18-4-6"
    ],
-   "id": "m9"
+   "id": "m9",
+   "gotowe": "studio/kroniki/media/portret-roosevelt.jpg"
   },
   {
    "rodzaj": "portret",
@@ -118,7 +126,8 @@
    "kroki": [
     "w18-6-9"
    ],
-   "id": "m10"
+   "id": "m10",
+   "gotowe": "studio/kroniki/media/portret-chennault.jpg"
   },
   {
    "rodzaj": "portret",
@@ -128,7 +137,8 @@
    "kroki": [
     "w18-4-7"
    ],
-   "id": "m11"
+   "id": "m11",
+   "gotowe": "studio/kroniki/media/portret-tojo.jpg"
   },
   {
    "rodzaj": "portret",
@@ -138,8 +148,18 @@
    "kroki": [
     "w18-4-8a"
    ],
-   "id": "m12"
+   "id": "m12",
+   "gotowe": "studio/kroniki/media/portret-nagumo.jpg"
   }
+ ],
+ "slownik": [
+  "embargo, odcina ropę | zakaz sprzedawania czegoś jakiemuś krajowi",
+  "koncesja, dzielnicy cudzoziemców, dzielnicę Brytyjczyków | część chińskiego miasta, którą rządziły obce państwa",
+  "ultimatum | żądanie z groźbą",
+  "lotniskowiec, lotniskowców | wielki okręt, z którego startują samoloty",
+  "kocioł, kotle | teren, na którym wojsko jest otoczone ze wszystkich stron",
+  "partyzanci, partyzantów | walczący poza regularnym wojskiem",
+  "rozejm | umowa o przerwaniu walk"
  ],
  "wlasne": [
   {
@@ -1881,10 +1901,12 @@
    "tekst": "Japończycy zajmują wielką wyspę na południu. Stąd bliżej do Indochin i Malajów.",
    "kamera": true,
    "zoom": 6.2,
-   "kalendarz": "10 lutego 1939",
+   "kalendarz": "10–23 lutego 1939",
    "przesuwaFront": "japonia",
    "przesuwaOd": 0.72,
-   "szerokoscFrontu": 130
+   "szerokoscFrontu": 130,
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -1892,7 +1914,7 @@
    "tekst": "Pada stolica Jiangxi. Ucieka z niej prawie cała ludność.",
    "kamera": true,
    "zoom": 6.2,
-   "kalendarz": "20 marca 1939"
+   "kalendarz": "20–27 marca 1939"
   },
   {
    "typ": "obiekt",
@@ -1925,7 +1947,21 @@
    "kamera": true,
    "zoom": 6,
    "kalendarz": "3 maja 1939",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     29.9,
+     109
+    ],
+    "ile": 4
+   },
+   "efekt": "syrena",
+   "licznik": {
+    "do": 200000,
+    "przed": "ok.",
+    "opis": "ludzi traci dach nad głową"
+   }
   },
   {
    "typ": "zdjecie",
@@ -1941,7 +1977,8 @@
    "tekst": "Japońscy marynarze wchodzą do dzielnicy cudzoziemców. Brytyjczycy i Amerykanie wysyłają okręty.",
    "kamera": true,
    "zoom": 6.6,
-   "kalendarz": "11 maja 1939"
+   "kalendarz": "11 maja 1939",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -1991,6 +2028,31 @@
    "wazna": true
   },
   {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Kto walczy nad Chałchin-Goł",
+   "podtytul": "sierpień 1939 r.",
+   "kolumny": [
+    {
+     "nazwa": "ZSRR i Mongolia",
+     "flaga": "su",
+     "wiersze": [
+      "Wojska na miejscu | Gieorgij Żukow"
+     ]
+    },
+    {
+     "nazwa": "Japonia",
+     "flaga": "jp",
+     "wiersze": [
+      "6. Armia | Rippei Ogisu",
+      "23. Dywizja | Michitaro Komatsubara"
+     ]
+    }
+   ],
+   "zrodlo": "U.S. Army, Leavenworth Papers nr 2 (Edward Drea)",
+   "kalendarz": false
+  },
+  {
    "typ": "kamera",
    "srodek": [
     47.6,
@@ -2005,7 +2067,14 @@
    "id": "w18-2-1",
    "tekst": "Spór o kilkanaście kilometrów stepu zmienia się w bitwę czołgów i setek samolotów.",
    "kalendarz": "11 maja 1939",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "czolgi",
+   "odglosy": "wiatr",
+   "licznik": {
+    "do": "17000–18000",
+    "opis": "zabitych i rannych Japończyków; po stronie radzieckiej blisko 25 tysięcy"
+   }
   },
   {
    "typ": "kamera",
@@ -2025,7 +2094,19 @@
    "portret": "studio/kroniki/media/zukow.jpg",
    "portretPodpis": "gen. Gieorgij Żukow",
    "portretZrodlo": "Ministerstwo Obrony Rosji · Wikimedia Commons, CC BY 4.0",
-   "portretLink": "https://commons.wikimedia.org/wiki/File:Georgy_Zhukov_1.jpg"
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Georgy_Zhukov_1.jpg",
+   "zeton": "czolg",
+   "ostrzal": "artyleria",
+   "daty": [
+    {
+     "data": "26 sierpnia 1939",
+     "miejsce": "Nomonhan",
+     "gdzie": [
+      47.75,
+      118.75
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2055,11 +2136,12 @@
   {
    "typ": "obiekt",
    "id": "w18-2-1b",
-   "tekst": "Rozejm. Dzień po nim Armia Czerwona wchodzi do Polski.",
+   "tekst": "Walki mają ustać 16 września. Następnego dnia Armia Czerwona wchodzi do Polski.",
    "kamera": true,
    "zoom": 4.4,
    "kalendarz": "15 września 1939",
-   "wazna": true
+   "wazna": true,
+   "efekt": "telegraf"
   },
   {
    "typ": "wyczysc",
@@ -2091,7 +2173,9 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "14 września 1939",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "karabin"
   },
   {
    "typ": "obiekt",
@@ -2100,7 +2184,8 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "7 listopada 1939",
-   "wazna": true
+   "wazna": true,
+   "efekt": "karabin"
   },
   {
    "typ": "obiekt",
@@ -2111,13 +2196,15 @@
    "kalendarz": "15 listopada 1939",
    "przesuwaFront": "japonia",
    "przesuwaOd": 0.35,
-   "szerokoscFrontu": 70
+   "szerokoscFrontu": 70,
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
    "id": "w18-1-5",
    "tekst": "Miasto pada w dziewięć dni od lądowania.",
-   "kalendarz": "21 listopada 1939"
+   "kalendarz": "21–24 listopada 1939"
   },
   {
    "typ": "obiekt",
@@ -2126,7 +2213,15 @@
    "kamera": true,
    "zoom": 5,
    "kalendarz": "12 grudnia 1939",
-   "wazna": true
+   "wazna": true,
+   "snieg": true,
+   "ostrzal": "artyleria",
+   "odglosy": "wiatr",
+   "licznik": {
+    "do": 8000,
+    "przed": "ok.",
+    "opis": "zabitych i rannych traci jedna japońska armia"
+   }
   },
   {
    "typ": "obiekt",
@@ -2135,7 +2230,8 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "18 grudnia 1939",
-   "wazna": true
+   "wazna": true,
+   "efekt": "karabin"
   },
   {
    "typ": "obiekt",
@@ -2143,7 +2239,8 @@
    "tekst": "Na mrozie Japończycy zajmują stepy nad Żółtą Rzeką, ale nie mogą się tam utrzymać.",
    "kamera": true,
    "zoom": 6.2,
-   "kalendarz": "28 stycznia 1940"
+   "kalendarz": "28 stycznia 1940",
+   "odglosy": "wiatr"
   },
   {
    "typ": "obiekt",
@@ -2158,7 +2255,12 @@
    "kamera": true,
    "zoom": 6,
    "kalendarz": "30 marca 1940",
-   "wazna": true
+   "wazna": true,
+   "snieg": false,
+   "portret": "studio/kroniki/media/portret-wang.jpg",
+   "portretPodpis": "Wang Jingwei",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:%E6%B1%AA%E7%B2%BE%E8%A1%9B%E7%85%A7%E7%89%87.jpg"
   },
   {
    "typ": "wyczysc",
@@ -2467,7 +2569,11 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "16 maja 1940",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-zhangzizhong.jpg",
+   "portretPodpis": "gen. Zhang Zizhong",
+   "portretZrodlo": "armia Republiki Chińskiej · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Tzu-Chung_Chang.jpg"
   },
   {
    "typ": "obiekt",
@@ -2476,7 +2582,29 @@
    "kamera": true,
    "zoom": 5.6,
    "kalendarz": "18 maja 1940",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     29.9,
+     109
+    ],
+    "ile": 5
+   },
+   "efekt": "syrena",
+   "licznik": {
+    "do": 5312,
+    "przed": "co najmniej",
+    "opis": "zabitych w mieście w całym 1940 r."
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/chongqing-nalot-1940.jpg",
+   "tytul": "Bombowiec nad Chongqing",
+   "podpis": "Japońska maszyna zrzuca bomby na chińską stolicę. Zdjęcie z japońskiej gazety.",
+   "zrodlo": "Asahi Shimbun · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:%E8%BD%9F%E7%82%B8%E9%87%8D%E6%85%B6.jpg"
   },
   {
    "typ": "obiekt",
@@ -2484,7 +2612,7 @@
    "tekst": "Pada port, od którego zaczyna się górska droga do Chongqingu.",
    "kamera": true,
    "zoom": 6.2,
-   "kalendarz": "18 maja 1940"
+   "kalendarz": "12 czerwca 1940"
   },
   {
    "typ": "obiekt",
@@ -2493,7 +2621,11 @@
    "kamera": true,
    "zoom": 4.6,
    "kalendarz": "18 lipca 1940",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-churchill.jpg",
+   "portretPodpis": "premier Winston Churchill",
+   "portretZrodlo": "brytyjskie Ministerstwo Informacji · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Winston_Churchill_C3519635.jpg"
   },
   {
    "typ": "obiekt",
@@ -2501,7 +2633,11 @@
    "tekst": "Nowy rząd uchwala: zakończyć wojnę w Chinach i ruszyć na południe po surowce.",
    "kamera": true,
    "zoom": 5,
-   "kalendarz": "22 lipca 1940"
+   "kalendarz": "22 lipca 1940",
+   "portret": "studio/kroniki/media/portret-konoe.jpg",
+   "portretPodpis": "premier Fumimaro Konoe",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Fumimaro_Konoe_suit.jpg"
   },
   {
    "typ": "obiekt",
@@ -2510,7 +2646,12 @@
    "kamera": true,
    "zoom": 6,
    "kalendarz": "20 sierpnia 1940",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch",
+   "portret": "studio/kroniki/media/portret-peng.jpg",
+   "portretPodpis": "gen. Peng Dehuai",
+   "portretZrodlo": "Zheng Jingkang, Xinhua · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:General_Peng_Dehuai.jpg"
   },
   {
    "typ": "obiekt",
@@ -2519,7 +2660,15 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "13 września 1940",
-   "wazna": true
+   "wazna": true,
+   "nalot": {
+    "z": [
+     29.9,
+     108.5
+    ],
+    "ile": 4
+   },
+   "efekt": "samoloty"
   },
   {
    "typ": "kamera",
@@ -2535,7 +2684,18 @@
    "id": "w18-4-2a",
    "tekst": "Wojsko wchodzi z dwóch stron, choć umowa z Francuzami była już podpisana.",
    "kamera": false,
-   "kalendarz": "22 września 1940"
+   "kalendarz": "22 września 1940",
+   "zeton": "ciezarowka",
+   "daty": [
+    {
+     "data": "25 września 1940",
+     "miejsce": "Langson",
+     "gdzie": [
+      21.85,
+      106.76
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2594,7 +2754,8 @@
    "kamera": true,
    "zoom": 5,
    "kalendarz": "10 listopada 1940",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum"
   },
   {
    "typ": "obiekt",
@@ -2894,7 +3055,8 @@
    "tekst": "Tajlandia chce odebrać osłabionej Francji dawne ziemie. O pokoju decyduje Japonia.",
    "kamera": true,
    "zoom": 6,
-   "kalendarz": "24 listopada 1940"
+   "kalendarz": "24 listopada 1940",
+   "efekt": "ostrzal"
   },
   {
    "typ": "obiekt",
@@ -2911,7 +3073,9 @@
    "tekst": "Stary francuski krążownik zaskakuje o świcie tajską flotę.",
    "kamera": true,
    "zoom": 6.8,
-   "kalendarz": "17 stycznia 1941"
+   "kalendarz": "17 stycznia 1941",
+   "efekt": "ostrzal",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -2928,7 +3092,11 @@
    "kamera": true,
    "zoom": 4,
    "kalendarz": "8 marca 1941",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-nomura.jpg",
+   "portretPodpis": "ambasador Kichisaburo Nomura",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Vice_Admiral_Kichisabur%C5%8D_Nomura.jpg"
   },
   {
    "typ": "obiekt",
@@ -2946,7 +3114,11 @@
    "kamera": true,
    "zoom": 4.4,
    "kalendarz": "13 kwietnia 1941",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-matsuoka.png",
+   "portretPodpis": "minister Yosuke Matsuoka",
+   "portretZrodlo": "ACME · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Yosuke_Matsuoka_Photo_22_Oct_1932.png"
   },
   {
    "typ": "obiekt",
@@ -2979,7 +3151,11 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "7 maja 1941",
-   "wazna": true
+   "wazna": true,
+   "licznik": {
+    "do": 35000,
+    "opis": "chińskich jeńców (dane japońskie)"
+   }
   },
   {
    "typ": "obiekt",
@@ -2988,11 +3164,18 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "5 czerwca 1941",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna",
+   "efekt": "syrena",
+   "licznik": {
+    "do": "992–12000",
+    "opis": "ofiar: tak bardzo różnią się szacunki"
+   }
   },
   {
    "typ": "wyczysc",
-   "zostawObszary": true
+   "zostawObszary": true,
+   "muzyka": "bitwa"
   },
   {
    "typ": "plansza",
@@ -3028,7 +3211,12 @@
    "kamera": true,
    "zoom": 5,
    "kalendarz": "2 lipca 1941",
-   "wazna": true
+   "wazna": true,
+   "efekt": "telegraf",
+   "portret": "studio/kroniki/media/portret-hirohito.jpg",
+   "portretPodpis": "cesarz Hirohito",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Hirohito_in_dress_uniform.jpg"
   },
   {
    "typ": "obiekt",
@@ -3036,7 +3224,9 @@
    "tekst": "Na wszelki wypadek Japonia zbiera w Mandżurii 700 tysięcy ludzi, gotowych na ZSRR.",
    "kamera": true,
    "zoom": 5,
-   "kalendarz": "7 lipca 1941"
+   "kalendarz": "7 lipca 1941",
+   "zeton": "ciezarowka",
+   "efekt": "pociag"
   },
   {
    "typ": "kamera",
@@ -3052,7 +3242,9 @@
    "id": "w18-4-2b",
    "tekst": "Japońskie lotniska są teraz o krok od Malajów, Filipin i holenderskiej ropy.",
    "kamera": false,
-   "kalendarz": "24 lipca 1941"
+   "kalendarz": "24 lipca 1941",
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -3069,7 +3261,11 @@
    "kamera": true,
    "zoom": 4,
    "kalendarz": "26 lipca 1941",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-roosevelt.jpg",
+   "portretPodpis": "prezydent Franklin D. Roosevelt",
+   "portretZrodlo": "Leon Perskie · Wikimedia Commons, CC BY 2.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:FDR_1944_Color_Portrait.jpg"
   },
   {
    "typ": "obiekt",
@@ -3078,7 +3274,12 @@
    "kamera": true,
    "zoom": 5.8,
    "kalendarz": "1 sierpnia 1941",
-   "wazna": true
+   "wazna": true,
+   "efekt": "samoloty",
+   "portret": "studio/kroniki/media/portret-chennault.jpg",
+   "portretPodpis": "Claire Chennault",
+   "portretZrodlo": "Harry Warnecke and Robert F. Cranston · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:General_Claire_Lee_Chennault_by_Harry_Warnecke_and_Robert_F._Cranston,_1943,_color_carbro_print,_from_the_National_Portrait_Gallery_-_NPG-NPG_95_399Chennault-000005.jpg"
   },
   {
    "typ": "zdjecie",
@@ -3111,14 +3312,22 @@
    "kamera": true,
    "zoom": 5,
    "kalendarz": "18 października 1941",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-tojo.jpg",
+   "portretPodpis": "Hideki Tojo",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Hideki_Tojo.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w18-7-11",
    "tekst": "Policja łapie najlepszego radzieckiego szpiega. Uprzedził Moskwę, że Japonia nie uderzy na ZSRR.",
    "kalendarz": "18 października 1941",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-sorge.jpg",
+   "portretPodpis": "Richard Sorge",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1985-1003-020,_Richard_Sorge.jpg"
   },
   {
    "typ": "obiekt",
@@ -3134,7 +3343,12 @@
    "kamera": true,
    "zoom": 4,
    "kalendarz": "26 listopada 1941",
-   "wazna": true
+   "wazna": true,
+   "efekt": "telegraf",
+   "portret": "studio/kroniki/media/portret-hull.jpg",
+   "portretPodpis": "sekretarz stanu Cordell Hull",
+   "portretZrodlo": "Harris & Ewing · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:HULL,_CORDELL._HONORABLE_LCCN2016862713_(cropped).jpg"
   },
   {
    "typ": "obiekt",
@@ -3143,7 +3357,111 @@
    "kamera": true,
    "zoom": 3.4,
    "kalendarz": "26 listopada 1941",
+   "wazna": true,
+   "zeton": "okret",
+   "odglosy": "morze",
+   "portret": "studio/kroniki/media/portret-nagumo.jpg",
+   "portretPodpis": "adm. Chuichi Nagumo",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Chuichi_Nagumo.jpg"
+  },
+  {
+   "typ": "plansza",
+   "styl": "bilans",
+   "tytul": "Dlaczego Japonia wybrała wojnę?",
+   "podtytul": "1939 – 1941",
+   "punkty": [
+    "Chiny | Ogromna armia stoi w miejscu i nie może wygrać",
+    "Północ | Po klęsce nad Chałchin-Goł nie chce wojny z ZSRR",
+    "Ropa | Ameryka odcina dostawy, a na południu są pola naftowe",
+    "Rozmowy | USA żądają wyjścia z Chin. Wojsko się nie zgadza"
+   ],
+   "zrodlo": "opisy wydarzeń na mapie historycznej"
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Za chwilę Pearl Harbor",
+   "punkty": [
+    "7 XII 1941 | Japońskie samoloty atakują Hawaje",
+    "15 II 1942 | Poddaje się Singapur",
+    "VI 1942 | Japonia traci pod Midway cztery lotniskowce",
+    "VIII 1945 | ZSRR zrywa z neutralnością i uderza na Mandżurię"
+   ],
+   "tekst": "Japonia liczyła na krótką wojnę. Potrwa prawie cztery lata.",
+   "zrodlo": "opisy wydarzeń w tej i następnych kronikach serii",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
    "wazna": true
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Gdzie Armia Czerwona pobiła Japończyków latem 1939 r.?",
+     "odpowiedzi": [
+      "Nad Chałchin-Goł",
+      "Pod Kantonem",
+      "Na Hawajach"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Dowodził Gieorgij Żukow. Po tej klęsce Japonia nie chciała wojny z ZSRR."
+    },
+    {
+     "pytanie": "Jak mieszkańcy Chongqingu chronili się przed bombami?",
+     "odpowiedzi": [
+      "Na dachach",
+      "W tunelach wykutych w skale",
+      "Na łodziach"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "W 1940 r. naloty trwały ponad sto dni."
+    },
+    {
+     "pytanie": "Dlaczego Wielka Brytania zamknęła Drogę Birmańską w 1940 r.?",
+     "odpowiedzi": [
+      "Zasypał ją śnieg",
+      "Zabrakło ciężarówek",
+      "Była sama przeciw Niemcom i ustąpiła Japonii"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Po trzech miesiącach otworzyła ją znowu."
+    },
+    {
+     "pytanie": "Co USA zrobiły po zajęciu przez Japonię południa Indochin?",
+     "odpowiedzi": [
+      "Odcięły jej ropę",
+      "Oddały jej Filipiny",
+      "Podpisały sojusz"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Japonia kupowała w Ameryce większość paliwa."
+    },
+    {
+     "pytanie": "Kim był Richard Sorge?",
+     "odpowiedzi": [
+      "Pilotem „Latających Tygrysów”",
+      "Radzieckim szpiegiem w Tokio",
+      "Ambasadorem USA"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Uprzedził Moskwę, że Japonia nie uderzy na ZSRR."
+    },
+    {
+     "pytanie": "Dokąd w listopadzie 1941 r. popłynęło sześć lotniskowców?",
+     "odpowiedzi": [
+      "Do Szanghaju",
+      "Do Birmy",
+      "Na Hawaje"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Płynęły w ciszy radiowej, żeby nikt ich nie zauważył."
+    }
+   ]
   },
   {
    "typ": "plansza",

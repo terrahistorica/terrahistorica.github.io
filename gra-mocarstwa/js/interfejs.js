@@ -240,18 +240,33 @@
   const NIE_COFNIESZ = new Set(['koniecTury', 'sledztwo', 'zwiad', 'atak', 'specjalna', 'operacja', 'szturm', 'wybierzZestaw', 'zestawZetonow', 'obstaw', 'samouczek']);
   const COFEK = 8;
   let cofki = [];
-  const akcjaGry = M.akcja;
+  const akcjaGry = M.akcja, losy = s => Object.keys(s).filter(k => k.startsWith('los')).map(k => s[k]).join();   // każda część gry ma własny ciąg losowań
   M.akcja = function (stan, n, a) {
     if (stan !== UI.stan || !n || n !== UI.ja || UI.faza !== 'gra') return akcjaGry(stan, n, a);
-    const przed = NIE_COFNIESZ.has(a.typ) ? null : JSON.stringify(stan), los = stan.los, w = akcjaGry(stan, n, a);
-    if (!w.ok && stan.los === los) return w;
-    if (przed && w.ok && stan.los === los && !stan.koniec) { cofki.push(przed); if (cofki.length > COFEK) cofki.shift(); } else if (a.typ !== 'samouczek') cofki = [];
+    const przed = NIE_COFNIESZ.has(a.typ) ? null : JSON.stringify(stan), los = losy(stan), w = akcjaGry(stan, n, a), nowy = losy(stan);
+    ruchow++; if (!w.ok && nowy === los) return w;
+    if (przed && w.ok && nowy === los && !stan.koniec) { cofki.push(przed); if (cofki.length > COFEK) cofki.shift(); } else if (a.typ !== 'samouczek') cofki = [];
     return w;
   };
   function cofnij() {
     if (!cofki.length) { komunikat('Nie ma czego cofnąć. Ruchów z losowaniem nie da się cofnąć.', 'blad'); return; }
     UI.stan = JSON.parse(cofki.pop());
-    zamknijOkno(); renderuj(); komunikat('↩ Cofnięto ostatni ruch.');
+    renderuj(); odswiezOkno(); komunikat('↩ Cofnięto ostatni ruch.');
+  }
+  // ---- Okno zostaje otwarte po cofnięciu ruchu: każde okno pamięta, czym zostało otwarte, i otwiera się jeszcze raz ze świeżym stanem gry ----
+  //      (funkcja, która po drodze wykonała ruch, się nie liczy – np. „Zbuduj” koszary – wtedy pamiętane jest okno otwarte po tym ruchu)
+  let otwieracz = null, ruchow = 0;
+  const pamietaj = f => function (...a) {
+    const przed = $('#okno'), ile = ruchow;
+    try { return f.apply(this, a); }
+    finally { const o = $('#okno'); if (ile === ruchow && o && o !== przed) otwieracz = { o, otworz: () => pamietaj(f)(...a) }; }
+  };
+  function odswiezOkno() {
+    const o = $('#okno'); if (!o) return;
+    const zak = o.querySelector('.zakladki .aktywna, .wp-zakladki .aktywna'), tenSam = otwieracz && otwieracz.o === o;
+    try { if (tenSam) otwieracz.otworz(); else if (zak && zak.onclick) zak.click(); else zamknijOkno(); }
+    catch (e) { console.error(e); zamknijOkno(); }   // np. okno rzeczy, która po cofnięciu już nie istnieje
+    if ($('#okno') === o) zamknijOkno();              // nie odświeżyło się: lepiej zamknąć, niż pokazywać stare liczby
   }
 
   // cicho: bez dymku przy odmowie (gdy odpowiedź pokazuje samo okno)
@@ -387,10 +402,11 @@
     return `<div class="opis">Na start: ${esc(l || 'bez różnic')}${s.skarb ? `, pieniądze ×${M.liczba(s.skarb, 1)}` : ''}${soj.length ? ` · sojusznicy: ${esc(soj.join(', '))}` : ''}</div>`;
   }
   let kontWybor = '';   // tryb kontynentu: '' = cały świat (js/kontynent.js)
+  const OBRAZY_LAT = new Set(['1914', '1936', '1936h', '1945', '1962', '2026']);   // obrazy kart: grafika/lata/<id>.webp (narzedzia/grafiki-lat.js)
   function wyborScenariusza() {
     const opisK = s => { const K = M.krajeKontynentu(s.id, kontWybor); return `${Object.keys(K.narody).length} krajów · gra ${M.graczeKontynentu(s.id, kontWybor, []).length} państw`; };
     const karty = Object.values(window.SCENARIUSZE).filter(s => !s.ukryty && (!kontWybor || !s.historyczny)).sort((a, b) => a.rok - b.rok || (a.id < b.id ? -1 : 1)).map(s => `
-      <button class="karta" data-scen="${s.id}">
+      <button class="karta" data-scen="${s.id}"${OBRAZY_LAT.has(s.id) ? ` style="--obraz:url(grafika/lata/${s.id}.webp)"` : ''}>
         <div class="rok">${s.rok}</div>
         <h3>${esc(kontWybor ? M.KONTYNENTY[kontWybor].nazwa : s.nazwa.replace(/ [0-9]{4}$/, ''))}</h3><p><span class="znaczek">${s.historyczny ? '📜 Prawdziwe siły' : '⚖️ Równy start'}</span></p>
         ${kontWybor ? `<p>${opisK(s)}</p>` : `<p>${esc(s.opis)}</p>
@@ -689,7 +705,7 @@
     const ocena = bz > R.bezrobocie.prog ? '<span class="czerwony">za mało pracy</span>' : bz < 0.08 ? '<span class="czerwony">brakuje ludzi</span>' : '<span class="zielony">w porządku</span>';
     const pasek = (cz, kl = '') => `<div class="miasto-pasek ${kl}"><span style="width:${Math.min(100, Math.round(cz * 100))}%"></span></div>`;
     const przyciski = [['', { nazwa: 'Neutralna', ikona: '⚖️', opis: 'bez kosztów i skutków' }]].concat(Object.entries(M.POLITYKI)).map(([k, P]) =>
-      `<button class="polityka ${k === pol ? 'wybrana' : ''}" data-polityka="${k}" ${k === pol || za ? 'disabled' : ''}><b>${P.ikona} ${esc(P.nazwa)}</b><small>${P.koszt ? `${kasa(M.kosztPolityki(s, ja, k))} na turę` : 'bez kosztu'}</small></button>`).join('');
+      `<button class="polityka ${k === pol ? 'wybrana' : ''}" data-polityka="${k}" ${k === pol || za ? 'disabled' : ''}><b>${P.ikona} ${esc(P.nazwa)}</b><small>${P.koszt ? `${kasa(M.kosztPolityki(s, ja, k))} na turę` : 'bez kosztu'}${k && k === pol && N.pol.stop ? ' · czeka na pieniądze' : ''}</small></button>`).join('');
     const miasta = M.miasta(s, ja).filter(m => !m.wl && !m.okr);
     if (!miasta.some(m => m.id === przesiedlenie.z)) przesiedlenie.z = (miasta.slice().sort((a, b) => M.zatrudnienie(s, b).wolni - M.zatrudnienie(s, a).wolni)[0] || {}).id;
     if (!miasta.some(m => m.id === przesiedlenie.do) || przesiedlenie.do === przesiedlenie.z) przesiedlenie.do = (miasta.filter(m => m.id !== przesiedlenie.z).sort((a, b) => M.zatrudnienie(s, a).wolni - M.zatrudnienie(s, b).wolni)[0] || {}).id;
@@ -709,11 +725,11 @@
     const s = UI.stan, ja = UI.ja, N = narod(ja), R = M.ZASADY.miasta, P = R.przedmiescia, lista = miasta.filter(m => !(m.za > 0));
     if (!lista.length) return '';
     if (!lista.some(m => m.id === miastoLudzi)) miastoLudzi = lista.slice().sort((a, b) => M.zatrudnienie(s, a).wolni - M.zatrudnienie(s, b).wolni)[0].id;
-    const m = M.miasto(s, miastoLudzi), kp = M.kosztPrzedmiesc(s, ja, m), lim = M.limitSprowadzenia(s, ja, m), kr = M.kosztRobotyzacji(s, ja), rob = N.robot || 0;
+    const m = M.miasto(s, miastoLudzi), kp = M.kosztPrzedmiesc(s, ja, m), lim = M.limitSprowadzenia(s, ja, m), kr = M.kosztRobotyzacji(s, ja), rob = N.robot || 0, pw = M.planPrzedmiesc(s, ja);
     const ile = [50, 100, 150].filter(x => x <= lim); if (!ile.length && lim >= 10) ile.push(lim);
     return `<h3 class="sekcja">👷 Więcej rąk do pracy ${temat('ludnosc')}</h3><div class="szansa">
       <div class="rzad"><span>Miasto:</span><select id="lu-miasto">${lista.map(x => `<option value="${x.id}" ${x.id === miastoLudzi ? 'selected' : ''}>${esc(x.n)} · ${ludn(x.lud)} z ${ludn(M.maxLudnosc(x))} · wolnych rąk ${M.liczba(M.zatrudnienie(s, x).wolni, 0)} tys.</option>`).join('')}</select></div>
-      <div class="rzad" style="margin-top:8px"><b>🏘️ Przedmieścia ${m.przed || 0}/${P.max}</b>${kp ? `<button class="maly glowny" id="lu-przedm" ${m.przedR === s.runda || N.skarb < kp.pieniadze ? 'disabled' : ''}>${m.przedR === s.runda ? 'już w tej turze' : `+${P.lud} tys. miejsc, +${P.odRazu} tys. ludzi · ${kasa(kp.pieniadze)}`}</button>` : '<span class="wyciszony">komplet</span>'}</div>
+      <div class="rzad" style="margin-top:8px"><b>🏘️ Przedmieścia ${m.przed || 0}/${P.max}</b>${kp ? `<button class="maly glowny" id="lu-przedm" ${m.przedR === s.runda || N.skarb < kp.pieniadze ? 'disabled' : ''}>${m.przedR === s.runda ? 'już w tej turze' : `+${P.lud} tys. miejsc, +${P.odRazu} tys. ludzi · ${kasa(kp.pieniadze)}`}</button>` : '<span class="wyciszony">komplet</span>'}${pw.miasta > 1 ? `<button class="maly" id="lu-przedm-wsz" ${pw.stac.length ? '' : 'disabled'}>Zbuduj wszędzie przedmieścia · ${pw.stac.length === pw.miasta ? `${pw.miasta} miast · ${kasa(pw.razem)}` : pw.stac.length ? `stać cię na ${pw.stac.length} z ${pw.miasta} miast · ${kasa(pw.koszt)}` : `${pw.miasta} miast · ${kasa(pw.razem)}`}</button>` : ''}</div>
       <div class="rzad" style="margin-top:8px"><b>🧳 Pracownicy z zagranicy</b>${ile.map(x => { const c = M.kosztSprowadzenia(s, ja, x); return `<button class="maly" data-lu-sprow="${x}" ${N.skarb < c ? 'disabled' : ''}>+${x} tys. · ${kasa(c)}</button>`; }).join('') || '<span class="wyciszony">brak miejsca w mieście albo limit tury</span>'}</div>
       <div class="rzad" style="margin-top:8px"><b>🤖 Robotyzacja ${rob}/${R.robotyzacja.koszt.length - 1}</b>${rob ? `<span class="zielony">−${Math.round(rob * R.robotyzacja.czesc * 100)}% pracowników</span>` : ''}${kr ? `<button class="maly glowny" id="lu-robot" ${N.robotR === s.runda || !stacNa(kr, N) ? 'disabled' : ''}>${N.robotR === s.runda ? 'już w tej turze' : `⬆ Poziom ${kr.poziom}`}</button><span class="opis">${kosztHtml(kr, N)}</span>` : '<span class="wyciszony">najwyższy poziom</span>'}</div></div>`;
   }
@@ -721,6 +737,7 @@
     const lm = o.querySelector('#lu-miasto'), lp = o.querySelector('#lu-przedm'), lr = o.querySelector('#lu-robot');
     if (lm) lm.onchange = () => { miastoLudzi = lm.value; powrot(); };
     if (lp) lp.onclick = () => { wykonaj({ typ: 'przedmiescia', m: miastoLudzi }); powrot(); };
+    const lw = o.querySelector('#lu-przedm-wsz'); if (lw) lw.onclick = () => { wykonaj({ typ: 'przedmiesciaWszedzie' }); powrot(); };
     if (lr) lr.onclick = () => { wykonaj({ typ: 'robotyzacja' }); powrot(); };
     o.querySelectorAll('[data-lu-sprow]').forEach(b => b.onclick = () => { wykonaj({ typ: 'sprowadz', m: miastoLudzi, ile: +b.dataset.luSprow }); powrot(); });
     o.querySelectorAll('[data-polityka]').forEach(b => b.onclick = () => { wykonaj({ typ: 'polityka', co: b.dataset.polityka }); powrot(); });
@@ -1008,7 +1025,7 @@
       const s = UI.stan, T = s.t[tid], N = narod(T.w);
       let h = `<b>${esc(M.nazwaT(s, tid))}</b><br>${kropka(N.kolor)}${esc(N.nazwa)}`;
       // eksport kraju: ile jest jeszcze do kupienia, a ile sprzedaje w ogóle (to samo, co na rynku w Kontraktach)
-      const zl = Object.keys(M.SUROWCE).map(x => [x, M.podazEksportu(s, T.w, x)]).filter(x => x[1] > 0);
+      const zl = M.surowceSwiata(s).map(x => [x, M.podazEksportu(s, T.w, x)]).filter(x => x[1] > 0);
       if (zl.length) h += `<br><span class="wyciszony">Eksport kraju na turę:</span>${zl.map(([x, q]) => { const w = M.wolnyEksport(s, T.w, x); return `<br>${esc(M.SUROWCE[x].nazwa)}: ${w > 0 ? `<span class="zielony">wolne ${ilosc(x, w)}</span> z ${ilosc(x, q)}` : `<span class="czerwony">sprzedane</span> <span class="wyciszony">(${ilosc(x, q)})</span>`}`; }).join('')}`;
       if (T.r !== T.w) h += `<br><span class="wyciszony">okupowane (${esc(narod(T.r).nazwa)})</span>`;
       const pat = M.patron(s, T.w);
@@ -1030,6 +1047,11 @@
     wznow: d => wznow(d), wczytajZPliku, zapiszDoPliku, zapiszLokalnie, potegaDla: n => potegaDla(n), silaDla: n => silaDla(n), dzialRap: () => DZIALY_Z_RAPORTU, sym });
   UI.wplywy = WO;
   for (const f of window.OknoWplywowDodatki || []) f(WO);
+  // okna, które po „Cofnij” mają zostać otwarte (pamietaj – wyżej)
+  for (const k of Object.keys(WO)) if (typeof WO[k] === 'function' && !/Html$|^(dymek|obsluz|frontObsluz|poAkcji|poZwyciestwie|scenaMisji)$/.test(k)) WO[k] = pamietaj(WO[k]);
+  sklep = pamietaj(sklep); dyplomacja = pamietaj(dyplomacja); wojna = pamietaj(wojna); wojska = pamietaj(wojska); oknoKart = pamietaj(oknoKart); widokMiasta = pamietaj(widokMiasta); oknoFuzji = pamietaj(oknoFuzji);
+  oknoBudowy = pamietaj(oknoBudowy); wyborZloza = pamietaj(wyborZloza); placowkaOkno = pamietaj(placowkaOkno); ultimatum = pamietaj(ultimatum); oknoZamowienia = pamietaj(oknoZamowienia); pomoc = pamietaj(pomoc);
+  negocjacje = pamietaj(negocjacje); ciesniny = pamietaj(ciesniny); ranking = pamietaj(ranking); wyborOperacji = pamietaj(wyborOperacji); otworzDane = pamietaj(otworzDane);
 
   function petla() {
     const m = $('#mysli'); m.hidden = false;
@@ -1048,7 +1070,7 @@
 
   let pierwszyWidok;
   function rozpocznijTure(n) {
-    UI.ja = n; UI.wybrane = null; cofki = [];
+    UI.ja = n; UI.wybrane = null; cofki = []; otwieracz = null;
     const N = narod(n);
     const dalej = () => {
       zamknijOkno();
@@ -1431,7 +1453,7 @@
         <div class="siatka" style="margin-top:10px"><span>Kontrakty</span><span>${zwykle.length} z ${limit}</span><span>Przemyt</span><span>${przemyty.length} z ${K.czarny.max}</span><span>Stały koszt na turę</span><span>${kasa(naTure)}</span><span>Podatki na turę</span><span>${kasa(M.podatki(s, ja).netto)}</span></div>`;
     } else if (zakKontr === 'eksport') {
       const inne = Object.keys(s.narody).filter(x => x !== ja && narod(x).zyje && M.mocarstwo(s, x)).sort((a, b) => narod(a).nazwa.localeCompare(narod(b).nazwa, 'pl'));
-      const wiersze = Object.keys(M.SUROWCE).map(x => {
+      const wiersze = Object.keys(M.SUROWCE).filter(x => !M.SUROWCE[x].spec).map(x => {
         const e = (N.eksport || {})[x] || { ile: 0, zakaz: [] }, sprzedane = M.sprzedane(s, ja, x), kupcy = sprzedaje.filter(k => k.s === x);
         return `<tr><td>${surowiec(x)} <b>${esc(M.SUROWCE[x].nazwa)}</b><div class="opis">złoże: ${zloze(x)}</div></td>
           <td>${ilosc(x, N.sur[x])}<div class="opis">bilans ${plus(bilans(x) - sprzedane, x)} na turę</div></td>
@@ -1685,9 +1707,9 @@
   // Sklep → Państwo: naukowcy (limit z laboratoriów), technologia wojska i dofinansowanie uczelni i szkół
   function naukaHtml() {
     const s = UI.stan, ja = UI.ja, N = narod(ja), RN = M.ZASADY.nauka, krok = M.DZIALY.technologia.jedn.krok;
-    const lim = M.limitNaukowcow(N), lab = M.mocBudynkow(s, ja, 'laboratorium'), pk = M.pakiet(s, ja), szkoly = ['szkola', 'liceum', 'uczelnia', 'centrum', 'akademia', 'szkolaKW', 'osrodek'].some(t => N.bud[t] > 0);
+    const lim = M.limitNaukowcow(N), lab = M.mocBudynkow(s, ja, 'laboratorium'), pk = M.pakiet(s, ja), szkoly = ['liceum', 'uczelnia', 'centrum', 'akademia', 'szkolaKW'].some(t => N.bud[t] > 0);
     const pakiety = Object.entries(RN.pakiety).map(([r, P]) => { const k = Math.round(P.koszt * doplataN(N) * 100) / 100;
-      return `<button class="maly" data-pakiet="${r}" ${N.skarb < k ? 'disabled' : ''} title="Przez ${RN.tury} tury szkoły, uczelnie, centra badawcze i szkoły wywiadu kształcą o ${Math.round(P.premia * 100)}% więcej">${esc(P.nazwa)}: +${Math.round(P.premia * 100)}% · ${kasa(k)}</button>`; }).join(' ');
+      return `<button class="maly" data-pakiet="${r}" ${N.skarb < k ? 'disabled' : ''} title="Przez ${RN.tury} tury licea, uczelnie, centra badawcze i szkoły wywiadu kształcą o ${Math.round(P.premia * 100)}% więcej">${esc(P.nazwa)}: +${Math.round(P.premia * 100)}% · ${kasa(k)}</button>`; }).join(' ');
     return `<h3 class="sekcja">🔬 Nauka i technologia ${temat('nauka')}</h3><div class="szansa">
       <div>Naukowcy: <b>${M.fmtStan(s, ja, 'technologia')}</b> z limitu <b class="${M.poziomy(N).technologia >= lim - 1e-9 ? 'czerwony' : ''}">${M.fmtDzial('technologia', lim)}</b></div>
       <div>Technologia wojska: <b>${M.fmtTw(M.techWojska(N))}</b> <span class="wyciszony">– ${lab ? `+${M.liczba(RN.tw * lab, 2)} na turę za ${ilosc('kobalt', RN.kobalt * lab)} kobaltu` : 'nie masz laboratorium (Sklep → Buduj)'}</span></div>
@@ -1716,7 +1738,7 @@
     }
     if (O.wybor === 'co') return sel('co', '<option value="">elektrownia, a gdy jej nie ma – kolej</option><option value="elektrownia">elektrownia</option><option value="kolej">kolej</option>', 'Cel:');
     if (O.wybor === 'miasto') return sel('miasto', `<option value="">miasto z największą liczbą firm</option>${miasta}`, 'Miasto:');
-    if (O.wybor === 's') return sel('s', `<option value="">najcenniejszy zapas</option>${Object.entries(M.SUROWCE).map(([x, S]) => `<option value="${x}">${esc(S.nazwa)}</option>`).join('')}`, 'Surowiec:');
+    if (O.wybor === 's') return sel('s', `<option value="">najcenniejszy zapas</option>${Object.entries(M.SUROWCE).filter(([x]) => M.jestSurowiec(UI.stan, x)).map(([x, S]) => `<option value="${x}">${esc(S.nazwa)}</option>`).join('')}`, 'Surowiec:');
     if (O.wybor === 'wobec') return sel('wobec', `<option value="">jego najbliższy przyjaciel</option>${zywi(ja).filter(x => x !== cel).map(x => `<option value="${x}">${esc(narod(x).nazwa)}</option>`).join('')}`, 'Poróżnij z:');
     if (O.wybor === 'sprzet') {
       const R = M.raport(s, ja, cel, 'wojsko'), typy = R ? Object.keys(R.d.sprzet || {}).filter(t => M.SPRZET[t] && !M.SPRZET[t].piechota) : [];
@@ -1821,8 +1843,8 @@
 
   // Zakładki Sklepu – od najczęściej używanych. Budynki do postawienia i operacje tajne są pogrupowane; grupę można zwinąć.
   const ZAKLADKI = [['miasta', 'Miasta i ludność'], ['budowa', 'Buduj'], ['budynki', 'Moje budynki'], ['surowce', 'Surowce'], ['rozwoj', 'Państwo'], ['sprzet', 'Zbrojenia'], ['tajne', 'Operacje tajne']];
-  const GRUPY_BUDYNKOW = [['🏭 Gospodarka i surowce', ['firma', 'warsztat', 'farma', 'kopalnia', 'szyb', 'huta', 'rafineria', 'port', 'recykling', 'magazyn', 'sklad']], ['⚡ Prąd', ['elektrownia', 'atomowa', 'wiatrak', 'panele']], ['👪 Mieszkańcy', ['osiedle', 'szpital', 'automat']],
-    ['🎓 Nauka i wywiad', ['szkola', 'liceum', 'uczelnia', 'centrum', 'laboratorium', 'osrodek', 'akademia', 'szkolaKW']], ['⚔️ Wojsko i fabryki zbrojeniowe', ['koszary', 'zaklPancerne', 'zaklArtylerii', 'zaklRakietowe', 'zaklSmiglowcow', 'zaklPojazdow', 'zaklLotnicze', 'stoczniaWoj']]];
+  const GRUPY_BUDYNKOW = [['🏭 Gospodarka i surowce', ['firma', 'warsztat', 'farma', 'kopalnia', 'szyb', 'huta', 'rafineria', 'hutaAl', 'fabElek', 'chemia', 'cementownia', 'port', 'recykling', 'magazyn', 'sklad']], ['⚡ Prąd', ['elektrownia', 'atomowa', 'wiatrak', 'panele']], ['👪 Mieszkańcy', ['osiedle', 'szpital', 'automat']],
+    ['🎓 Nauka i wywiad', ['liceum', 'uczelnia', 'centrum', 'laboratorium', 'akademia', 'szkolaKW']], ['⚔️ Wojsko i fabryki zbrojeniowe', ['koszary', 'zaklPancerne', 'zaklArtylerii', 'zaklRakietowe', 'zaklSmiglowcow', 'zaklPojazdow', 'zaklLotnicze', 'stoczniaWoj']]];
   const grupaBudynku = typ => Math.max(0, GRUPY_BUDYNKOW.findIndex(g => g[1].includes(typ)));   // nowy typ bez grupy trafia do pierwszej
   const GRUPY_OPERACJI = [['💥 Zamachy i sabotaż', ['terror', 'sabotaz', 'cyber', 'zamach', 'dywersja', 'dywersjaF', 'dywersjaL']], ['🎭 Wpływ na politykę', ['korupcja', 'wplywy', 'strajki', 'dezinformacja']], ['🕵️ Kradzież i werbunek', ['kradziez', 'magazyn', 'werbunek', 'podwojni']]];
   let zakladka = 'miasta', celOperacji = null;
@@ -1848,7 +1870,7 @@
         return `<tr><td><div class="nazwa-dane">${sym(M.znakBudynku({ typ }))} <b>${esc(B.nazwa)}</b>${przyciskDanych('budynek:' + typ)}</div>${B.wybor ? wyborZloza(typ) : ''}</td>
           <td>${ile}${wBud ? ` <small class="wyciszony">(+${wBud} w budowie)</small>` : ''}</td>
           <td><button class="maly" data-buduj="${typ}:budowa" ${nb ? 'disabled' : ''}>Buduj · ${kb.tury} ${tury(kb.tury)}</button><div class="opis">${kosztHtml(kb, N)}</div>${atom ? `<div class="opis czerwony">${esc(atom)}</div>` : ''}</td>
-          <td>${kk ? `<button class="maly" data-buduj="${typ}:kupno" ${pelne || atom || N.skarb < kk.pieniadze ? 'disabled' : ''}>Odkup · 1 turę</button><div class="opis">${kosztHtml(kk, N)}</div>` : '<span class="wyciszony">–</span>'}</td></tr>`;
+          <td>${kk ? `<button class="maly" data-buduj="${typ}:kupno" ${pelne || atom || !M.zostaloOdkupu(s, ja, typ) || N.skarb < kk.pieniadze ? 'disabled' : ''}>Odkup · 1 turę</button><div class="opis">${M.zostaloOdkupu(s, ja, typ) ? `${kosztHtml(kk, N)} · zostało ${M.zostaloOdkupu(s, ja, typ)} z ${M.ZASADY.odkup}` : 'odkupiono komplet'}</div>` : '<span class="wyciszony">–</span>'}</td></tr>`;
       };
       tresc = `<div class="rzad" style="margin-bottom:8px">${temat('budynki', 'Jak budować')} <span class="opis">${miastoBudowy ? `Budujesz w mieście: <b>${esc(wybraneM.n)}</b> <button class="maly" id="b-bez-miasta">zmień</button>` : ''}</span></div>`
         + (N.budowy.length ? `<div class="szansa"><b>🏗️ W budowie:</b> ${N.budowy.map(b => { const m = b.m && M.miasto(s, b.m); return `${sym(M.znakBudynku(b), 15)} ${esc(M.BUDYNKI[b.typ].nazwa)}${b.s ? ' (' + esc(M.SUROWCE[b.s].nazwa) + ')' : ''}${m ? ` <span class="wyciszony">${b.poza ? 'przy' : 'w'} ${esc(m.n)}</span>` : ''} – za ${b.za} ${tury(b.za)}`; }).join(' · ')}</div>` : '')
@@ -1871,7 +1893,7 @@
     } else {
       const zuz = M.zuzycie(s, ja), cap = M.pojemnosc(s, ja), wyd = M.wydobycie(s, ja), blok = M.blokadySurowcow(s, ja);
       const RR = M.ZASADY.rynek;
-      tresc = `<div class="rzad" style="margin-bottom:8px">${temat('rynek', 'Sprzedaż')} ${temat('utrzymanie', 'Zużycie')} ${temat('zloza', 'Złoża')}</div><h3 class="sekcja">📦 Magazyn i sprzedaż</h3><table class="tabela"><thead><tr><th>Surowiec</th><th>Zapas (magazyn)</th><th>Zużycie / turę</th><th>Wydobycie</th><th>Złoże</th><th>W drodze</th><th>Sprzedaż</th></tr></thead><tbody>` + Object.entries(M.SUROWCE).map(([x, S]) => {
+      tresc = `<div class="rzad" style="margin-bottom:8px">${temat('rynek', 'Sprzedaż')} ${temat('utrzymanie', 'Zużycie')} ${temat('zloza', 'Złoża')} <button class="maly" data-otworz="gospodarka:materialy">Materiały i zakłady</button> <button class="maly" data-otworz="gospodarka:specjalne">Surowce specjalne</button></div><h3 class="sekcja">📦 Magazyn i sprzedaż</h3><table class="tabela"><thead><tr><th>Surowiec</th><th>Zapas (magazyn)</th><th>Zużycie / turę</th><th>Wydobycie</th><th>Złoże</th><th>W drodze</th><th>Sprzedaż</th></tr></thead><tbody>` + Object.entries(M.SUROWCE).filter(([x, S]) => !S.spec || N.sur[x] > 0).map(([x, S]) => {
         const zost = M.porcjeDoSprzedazy(s, ja, x), ile = Math.max(0, Math.min(zost, Math.floor(N.sur[x] / RR.porcja))), dw = M.doWyczerpania(s, ja, x), kop = (N.kopalnie[x] || 0) + (N.szyby[x] || 0);
         const cena = M.cenaRynkowa(s, x);
         return `<tr><td>${surowiec(x)} <b>${esc(S.nazwa)}</b>${blok.has(x) ? ' <span class="czerwony" title="blokada cieśniny">⛔</span>' : ''}</td><td><b>${ilosc(x, N.sur[x])}</b> <small class="wyciszony">z ${ilosc(x, cap)}</small></td>
@@ -1893,7 +1915,7 @@
             <button class="maly" data-bank="bankSprzedaj:${N.bank.ile}" ${N.bank.ile < 1 ? 'disabled' : ''}>Sprzedaj wszystko</button>
             <button class="maly" data-bank="bankWyplac:${N.bank.ile}" ${N.bank.ile < 1 ? 'disabled' : ''}>Wypłać do magazynu (bez premii)</button>
           </div></div>
-        ${zaZlotoHtml()}
+        ${WO.zlotoHtml()}
         <div class="szansa"><b>⚙️ Premia przetwórstwa</b>: ${M.przetworstwo(s, ja) ? '<b class="zielony">masz ją teraz</b>' : '<span class="wyciszony">teraz jej nie masz</span>'} ${temat('kontrakty')}</div>`;
     }
     const o = okno(`<h2>${ikona("sklep")} Sklep <small class="wyciszony" style="font-size:14px;font-weight:400">· skarbiec ${ikona("skarb")} ${kasa(N.skarb)}</small></h2>
@@ -1997,24 +2019,9 @@
   }
   let budowaScroll = 0;
 
-  // Sklep → Surowce: zakupy za złoto i własne kopalnie za granicą
-  let miastoZlota = null, celZlota = null;
-  function zaZlotoHtml() {
-    const s = UI.stan, ja = UI.ja, N = narod(ja), miasta = M.miasta(s, ja).filter(m => !m.wl && !m.okr && !(m.za > 0)), panstwa = zywi(ja).filter(x => !M.wWojnie(s, ja, x));
-    if (!miasta.some(m => m.id === miastoZlota)) miastoZlota = (miasta[0] || {}).id;
-    if (!panstwa.includes(celZlota)) celZlota = panstwa[0];
-    return `<h3 class="sekcja">🥇 Zakupy za złoto ${temat('zloto')}</h3><table class="tabela"><tbody>${Object.entries(M.ZA_ZLOTO).map(([k, P]) => {
-      const cena = M.cenaZaZloto(s, ja, k), byl = ((N.zaZloto || {})[k] || {}).r === s.runda;
-      const wybor = P.cel === 'miasto' ? `<select id="zl-miasto">${miasta.map(m => `<option value="${m.id}" ${m.id === miastoZlota ? 'selected' : ''}>${esc(m.n)} · ${ludn(m.lud)} z ${ludn(M.maxLudnosc(m))}</option>`).join('')}</select>`
-        : P.cel === 'panstwo' ? `<select id="zl-cel">${panstwa.map(x => `<option value="${x}" ${x === celZlota ? 'selected' : ''}>${esc(narod(x).nazwa)} (${M.relacja(s, ja, x)})</option>`).join('')}</select>` : '';
-      return `<tr><td>${P.ikona} <b>${esc(P.nazwa)}</b></td><td>${{ fachowcy: `+${P.ludzie} tys. ludzi`, najemnicy: '+50 tys. żołnierzy', naukowcy: '+5 tys. naukowców', dar: `+${P.relacje} relacji` }[k]}</td><td>${wybor}</td>
-        <td class="akcje"><button class="maly glowny" data-za-zloto="${k}" ${byl || N.sur.zloto + N.bank.ile < cena ? 'disabled' : ''}>${byl ? 'już w tej turze' : `${surowiec('zloto')} ${ilosc('zloto', cena)}`}</button></td></tr>`; }).join('')}</tbody></table>`;
-  }
+  // Sklep → Surowce: złoto na czas kryzysu (js/okno-zlota.js) i własne kopalnie za granicą
   function obsluzZloto(o, powrot) {
-    const zm = o.querySelector('#zl-miasto'), zc = o.querySelector('#zl-cel');
-    if (zm) zm.onchange = () => { miastoZlota = zm.value; };
-    if (zc) zc.onchange = () => { celZlota = zc.value; };
-    o.querySelectorAll('[data-za-zloto]').forEach(b => b.onclick = () => { wykonaj({ typ: 'zaZloto', co: b.dataset.zaZloto, m: miastoZlota, cel: celZlota }); powrot(); });
+    WO.obsluz(o, powrot); WO.obsluzZloto(o, powrot);
     o.querySelectorAll('[data-kop-zag-sprzedaj]').forEach(b => b.onclick = () => pytaj('Sprzedać kopalnię za granicą?\n\n' + b.title, { tak: 'Sprzedaj', grozne: true, ikona: '⛏️' }).then(ok => { if (ok) { wykonaj({ typ: 'sprzedajKopalnieZag', id: b.dataset.kopZagSprzedaj }); powrot(); } }));
     const kz = o.querySelector('#kz-nowa');
     if (kz) kz.onclick = () => oknoKart('zloza', undefined, null);
@@ -2137,6 +2144,7 @@
             M.mocarstwo(s, ja) && !soj && !mojSat && !mojPat ? (M.sankcjeOd(s, ja).some(x => x.cel === r.id) ? `<button class="maly" data-znies="${r.id}" title="Relacje +${M.ZASADY.sankcje.znies}">Znieś sankcje</button>` : `<button class="maly wojna" data-sankcje="${r.id}" title="Na ${M.ZASADY.sankcje.tury} tur: jego podatki −${Math.round(M.ZASADY.sankcje.podatki * 100)}% za każde mocarstwo w koalicji (najwyżej −${Math.round(M.ZASADY.sankcje.max * 100)}%), bez kontraktów i umów; relacje −${M.ZASADY.sankcje.relacje}">🚫 Sankcje</button>`) : '',
             sasiedzi.has(r.id) && !soj ? `<button class="maly" data-tranzyt="${r.id}" title="Dostawy koleją przez twój kraj do i od tego państwa: zablokowane jadą turę dłużej i drożeją o ${Math.round(M.ZASADY.tranzyt.cena * 100)}%; relacje −${M.ZASADY.tranzyt.relacje}">${M.blokujeTranzyt(s, ja, r.id) ? 'Odblokuj tranzyt' : '⛔ Tranzyt'}</button>` : '',
             mojPat || (soj && !mojSat) ? '' : `<button class="maly wojna" data-ultimatum="${r.id}" title="Zażądaj koncesji pod groźbą ataku">Ultimatum</button>`,
+            M.mocarstwo(s, ja) && !soj && !mojPat ? `<button class="maly wojna" data-szykuj="${r.id}" title="Przygotowanie ataku i wspólny atak z sojusznikami przed wypowiedzeniem wojny">🎯 Szykuj atak</button>` : '',
             `<button class="maly wojna" data-wojna="${r.id}" ${M.wojnaDozwolona(s) ? '' : `disabled title="Pokój na start: wojnę można wypowiedzieć od tury ${M.ZASADY.pokojStart + 1}"`}>${mojPat ? 'Bunt' : 'Wojna'}</button>`
           ].join('');
           return glowne + `<details class="wiecej"><summary title="Pozostałe działania">⋯ Więcej</summary><div class="wiecej-menu"><small>Współpraca</small><div>${wsp}</div>${nacisk ? `<small>Nacisk</small><div>${nacisk}</div>` : ''}</div></details>`;
@@ -2188,7 +2196,7 @@
         + (M.pakt(s, ja, cel) ? `\n\nUwaga: macie pakt o nieagresji! Złamanie go kosztuje ${M.ZASADY.pakt.stabilnosc * 5}% poparcia i ${M.ZASADY.pakt.opinia} punktów relacji ze wszystkimi mocarstwami.` : '');
       if (await pytaj(tekst, { tak: 'Wypowiedz wojnę', grozne: true, ikona: '⚔️' })) { wykonaj({ typ: 'wojna', cel }); dyplomacja(); }
     });
-    akcja('ultimatum', cel => ultimatum(cel)); akcja('satelita', cel => WO.satelita(cel));
+    akcja('ultimatum', cel => ultimatum(cel)); akcja('szykuj', cel => WO.szykujAtak(cel)); akcja('satelita', cel => WO.satelita(cel));
     akcja('uwolnij', cel => pytaj(`Uwolnić ${narod(cel).nazwa} z zależności?\n\nPrzestanie płacić trybut, relacje +40.`, { tak: 'Uwolnij', ikona: '🕊️' }).then(ok => { if (ok) { wykonaj({ typ: 'uwolnij', cel }); dyplomacja(); } }));
     akcja('kontyngent', cel => prosOKontyngent(cel).then(ok => { if (ok) dyplomacja(); }));
     akcja('sojusz', cel => negocjacje(cel, true));   // sojusz z warunkami: w negocjacjach można dołożyć zapłatę
@@ -2266,7 +2274,7 @@
     const wiersze = Object.entries(M.KONCESJE).map(([r, K]) => {
       const juz = s.koncesje.find(k => k.od === cel && k.dla === ja && k.typ === r);
       const wybor = r === 'embargo' ? `<div class="opis">z kim ma przestać handlować: <select id="u-na">${zywi(ja).filter(x => x !== cel).map(x => `<option value="${x}">${esc(narod(x).nazwa)}</option>`).join('')}</select></div>`
-        : r === 'gospodarcza' ? `<div class="opis">surowiec: <select id="u-s"><option value="">najcenniejszy z jego wydobycia</option>${Object.keys(M.SUROWCE).map(x => `<option value="${x}">${esc(M.SUROWCE[x].nazwa)}</option>`).join('')}</select></div>` : '';
+        : r === 'gospodarcza' ? `<div class="opis">surowiec: <select id="u-s"><option value="">najcenniejszy z jego wydobycia</option>${M.surowceSwiata(s).map(x => `<option value="${x}">${esc(M.SUROWCE[x].nazwa)}</option>`).join('')}</select></div>` : '';
       return `<tr><td>${K.ikona} <b>${esc(K.nazwa)}</b>${wybor}</td>
         <td class="akcje"><button class="maly wojna" data-zadaj="${r}" ${powod || juz ? 'disabled' : ''}>${juz ? `obowiązuje jeszcze ${juz.do - s.runda} tur` : powod || 'Postaw ultimatum'}</button></td></tr>`;
     }).join('');
@@ -2532,7 +2540,7 @@
       const skarb = jaw ? kasa(K.skarb) : Rg ? '≈' + kasa(Rg.d.skarb) : '? <span title="Zwiad gospodarki w panelu państwa">(bez zwiadu)</span>';
       const cies = M.ciesninyNarodu(s, kto);
       // kontrakt: dostawca = ta strona, kupiec = druga (kupuje tylko mocarstwo); zwykłe państwo sprzedaje ze złóż
-      const zloza = M.mocarstwo(s, kto) ? Object.keys(M.SUROWCE) : Object.keys(M.zlozaNarodu(s, kto));
+      const zloza = M.mocarstwo(s, kto) ? Object.keys(M.SUROWCE).filter(x => !M.SUROWCE[x].spec) : Object.keys(M.zlozaNarodu(s, kto));
       const kontrakt = !M.mocarstwo(s, drugi) ? '' : zloza.length ? `<label>📦 Kontrakt <select id="n-${p}-ks"><option value="">–</option>${zloza.map(x => `<option value="${x}" ${zKontraktem && p === 'c' && x === zloza[0] ? 'selected' : ''}>${esc(M.SUROWCE[x].nazwa)}</option>`).join('')}</select>
           <input type="number" id="n-${p}-kile" min="0" value="0"> <span id="n-${p}-kjedn"></span> na turę przez <select id="n-${p}-kt">${Object.keys(R.kontrakty.czas).map(x => `<option value="${x}">${x} tur</option>`).join('')}</select></label>
 ` : `<div class="wyciszony" style="font-size:12px">${esc(K.nazwa)} nie ma surowców na kontrakt.</div>`;
@@ -2744,7 +2752,8 @@
   function renderPasek() {
     const s = UI.stan, ja = UI.ja, N = narod(ja), p = M.podatki(s, ja);
     const zuz = M.zuzycie(s, ja).razem, cap = M.pojemnosc(s, ja);
-    const sur = Object.entries(M.SUROWCE).map(([x, S]) => {
+    // pasek: kopaliny i żywność, materiały, a na końcu surowce specjalne, które państwo ma
+    const sur = Object.entries(M.SUROWCE).filter(([x, S]) => !S.spec || N.sur[x] > 0).map(([x, S]) => {
       const malo = zuz[x] && N.sur[x] < zuz[x] * 2;
       return `<span class="${malo ? 'czerwony' : ''}" title="${esc(S.nazwa)}: ${ilosc(x, N.sur[x])} (magazyn ${ilosc(x, cap)}) · zużycie ${ilosc(x, zuz[x] || 0)}/turę · w drodze ${ilosc(x, M.wDrodze(s, ja, x))}">${surowiec(x)}<span><small>${esc(S.nazwa)}</small>${ilosc(x, N.sur[x])}</span></span>`;
     }).join('');
@@ -2903,7 +2912,7 @@
     if (!moje) html = html.replace('<div class="siatka">', () => WO.panelHtml(kto) + '<div class="siatka">');
     if (!moje && M.wglad(s, ja, kto)) html += `<h3>🛰️ Zwiad lotniczy</h3><div class="raport" style="font-size:12.5px">
       <div>Skarbiec: <b>${kasa(N.skarb)}</b> · w drodze: ${N.dostawy.length ? N.dostawy.map(d => `${surowiec(d.s)} ${ilosc(d.s, d.ile)}`).join(' ') : 'nic'}</div>
-      <div>${Object.keys(M.SUROWCE).map(x => `${surowiec(x)} ${ilosc(x, N.sur[x])}`).join(' · ')}</div>
+      <div>${Object.keys(M.SUROWCE).filter(x => !M.SUROWCE[x].spec || N.sur[x] > 0).map(x => `${surowiec(x)} ${ilosc(x, N.sur[x])}`).join(' · ')}</div>
       ${N.zad ? zadaniaSkrot(kto) : ''}</div>`;
     const wr = M.wrogowie(s, kto);
     if (wr.length) html += `<h3>Wojny</h3>` + wr.map(x => { const po = M.postep(s, kto, x); return `<div class="front" ${moje ? `data-front="${x}" style="cursor:pointer" title="Działania wojenne"` : ''}><span>${moje ? '⚔ ' : ''}${esc(narod(x).nazwa)}</span><span class="${po > 0 ? 'zielony' : po < 0 ? 'czerwony' : ''}">${po > 0 ? '+' : ''}${Math.round(po)}/100</span></div>`; }).join('');

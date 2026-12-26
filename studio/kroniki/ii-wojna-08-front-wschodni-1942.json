@@ -21,39 +21,14 @@
  "materialy": [
   {
    "rodzaj": "portret",
-   "osoba": "michal",
-   "tytul": "król Michał I",
-   "szukaj": "Michael I of Romania 1944",
-   "kroki": [
-    "w8-1-8",
-    "w8-1-2a",
-    "w8-1-2b",
-    "w8-1-2c",
-    "w8-3-1a"
-   ],
-   "id": "m1"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "leopold3",
-   "tytul": "król Leopold III",
-   "szukaj": "Leopold III of Belgium",
-   "kroki": [
-    "w8-1-9"
-   ],
-   "id": "m2"
-  },
-  {
-   "rodzaj": "portret",
    "osoba": "anders",
    "tytul": "gen. Władysław Anders",
    "szukaj": "Władysław Anders",
    "kroki": [
-    "w8-1-9",
-    "w8-3-8",
     "w8-3-8"
    ],
-   "id": "m3"
+   "id": "m3",
+   "gotowe": "studio/kroniki/media/portret-anders.jpg"
   },
   {
    "rodzaj": "portret",
@@ -63,7 +38,8 @@
    "kroki": [
     "w8-1-7"
    ],
-   "id": "m4"
+   "id": "m4",
+   "gotowe": "studio/kroniki/media/portret-hitler.jpg"
   },
   {
    "rodzaj": "portret",
@@ -71,10 +47,10 @@
    "tytul": "marsz. Siemion Timoszenko",
    "szukaj": "Semyon Timoshenko",
    "kroki": [
-    "w8-2-2a",
     "w8-2-2a"
    ],
-   "id": "m5"
+   "id": "m5",
+   "gotowe": "studio/kroniki/media/portret-timoszenko.jpg"
   },
   {
    "rodzaj": "portret",
@@ -85,7 +61,8 @@
     "w8-3-1b",
     "w8-4-1a"
    ],
-   "id": "m6"
+   "id": "m6",
+   "gotowe": "studio/kroniki/media/portret-paulus.jpg"
   },
   {
    "rodzaj": "portret",
@@ -95,7 +72,8 @@
    "kroki": [
     "w8-3-4a"
    ],
-   "id": "m7"
+   "id": "m7",
+   "gotowe": "studio/kroniki/media/portret-list.jpg"
   },
   {
    "rodzaj": "portret",
@@ -105,7 +83,8 @@
    "kroki": [
     "w8-3-5"
    ],
-   "id": "m8"
+   "id": "m8",
+   "gotowe": "studio/kroniki/media/portret-stalin.jpg"
   },
   {
    "rodzaj": "zdjecie",
@@ -114,7 +93,8 @@
    "podpis": "Radziecki plakat propagandowy z 1942 r.",
    "po": "w8-3-5",
    "propaganda": true,
-   "id": "m9"
+   "id": "m9",
+   "gotowe": "studio/kroniki/media/ani-kroku-wstecz-znaczek.jpg"
   },
   {
    "rodzaj": "zdjecie",
@@ -133,7 +113,8 @@
    "kroki": [
     "w8-4-5"
    ],
-   "id": "m11"
+   "id": "m11",
+   "gotowe": "studio/kroniki/media/portret-czujkow.jpg"
   },
   {
    "rodzaj": "portret",
@@ -151,7 +132,8 @@
    "tytul": "Fontanna z tańczącymi dziećmi",
    "podpis": "Stalingrad po nalocie z 23 sierpnia 1942 r. Jedno z najsłynniejszych radzieckich zdjęć wojny.",
    "po": "w8-4-5a",
-   "id": "m13"
+   "id": "m13",
+   "gotowe": "studio/kroniki/media/fontanna-stalingrad-1942.jpg"
   },
   {
    "rodzaj": "portret",
@@ -161,7 +143,8 @@
    "kroki": [
     "w8-5-1"
    ],
-   "id": "m14"
+   "id": "m14",
+   "gotowe": "studio/kroniki/media/portret-wasilewski.jpg"
   },
   {
    "rodzaj": "portret",
@@ -171,7 +154,8 @@
    "kroki": [
     "w8-5-1a"
    ],
-   "id": "m15"
+   "id": "m15",
+   "gotowe": "studio/kroniki/media/portret-watutin.jpg"
   },
   {
    "rodzaj": "portret",
@@ -181,7 +165,8 @@
    "kroki": [
     "w8-5-1b"
    ],
-   "id": "m16"
+   "id": "m16",
+   "gotowe": "studio/kroniki/media/portret-jeremienko.jpg"
   },
   {
    "rodzaj": "portret",
@@ -191,18 +176,17 @@
    "kroki": [
     "w8-5-2"
    ],
-   "id": "m17"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "pius12",
-   "tytul": "papież Pius XII",
-   "szukaj": "Pope Pius XII",
-   "kroki": [
-    "w8-5-5"
-   ],
-   "id": "m18"
+   "id": "m17",
+   "gotowe": "studio/kroniki/media/portret-goring.jpg"
   }
+ ],
+ "slownik": [
+  "kocioł, kotła, kotle | teren, na którym wojsko jest otoczone ze wszystkich stron",
+  "odsiecz | pomoc idąca do oblężonych lub okrążonych",
+  "przyczółki, przyczółków | zajęte kawałki terenu po drugiej stronie rzeki",
+  "kleszcze, kleszczy, kleszczach | dwa uderzenia, które mają się spotkać za plecami wroga",
+  "łagry | radzieckie obozy pracy przymusowej",
+  "gwardii | tutaj: wyróżniona, lepiej wyposażona dywizja radziecka"
  ],
  "wlasne": [
   {
@@ -2176,7 +2160,9 @@
    "tekst": "Armia Czerwona próbuje przebić się do głodującego Leningradu. Grzęźnie w lasach i bagnach.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "7 stycznia 1942"
+   "kalendarz": "7 stycznia 1942",
+   "snieg": true,
+   "odglosy": "wiatr"
   },
   {
    "typ": "film",
@@ -2195,7 +2181,9 @@
    "tekst": "Żołnierze idą po lodzie jeziora Ilmen na tyły Niemców.",
    "kamera": true,
    "zoom": 7.6,
-   "kalendarz": "7 stycznia 1942"
+   "kalendarz": "7 stycznia 1942",
+   "zeton": "helm",
+   "odglosy": "wiatr"
   },
   {
    "typ": "obiekt",
@@ -2208,7 +2196,9 @@
    "portret": "studio/kroniki/media/portret-koniew.jpg",
    "portretPodpis": "gen. Iwan Koniew",
    "portretZrodlo": "Wadim Kowrigin, TASS, 1946 r. · Wikimedia Commons, domena publiczna",
-   "portretLink": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BD%D0%B5%D0%B2_%D0%98%D0%B2%D0%B0%D0%BD_%D0%A1%D1%82%D0%B5%D0%BF%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_1946.jpg"
+   "portretLink": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BD%D0%B5%D0%B2_%D0%98%D0%B2%D0%B0%D0%BD_%D0%A1%D1%82%D0%B5%D0%BF%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_1946.jpg",
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal"
   },
   {
    "typ": "obiekt",
@@ -2218,7 +2208,11 @@
    "portret": "studio/kroniki/media/zukow.jpg",
    "portretPodpis": "gen. Gieorgij Żukow",
    "portretZrodlo": "Ministerstwo Obrony Rosji · Wikimedia Commons, CC BY 4.0",
-   "portretLink": "https://commons.wikimedia.org/wiki/File:Georgy_Zhukov_1.jpg"
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Georgy_Zhukov_1.jpg",
+   "licznik": {
+    "do": 776889,
+    "opis": "zabitych, zaginionych, rannych i chorych po stronie ZSRR"
+   }
   },
   {
    "typ": "obiekt",
@@ -2232,7 +2226,26 @@
    "typ": "obiekt",
    "id": "w8-1-2b",
    "tekst": "Uderzenie idzie najdalej, bo Niemcy mają tu mało wojska.",
-   "kalendarz": "9 stycznia 1942"
+   "kalendarz": "9 stycznia 1942",
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "10 stycznia 1942",
+     "miejsce": "Pieno",
+     "gdzie": [
+      56.92,
+      32.73
+     ]
+    },
+    {
+     "data": "21 stycznia 1942",
+     "miejsce": "Toropiec",
+     "gdzie": [
+      56.5,
+      31.64
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2268,7 +2281,9 @@
    "id": "w8-1-2c",
    "tekst": "Spadochroniarze skaczą nocą na tyły Niemców. Odsiecz do nich nie dochodzi.",
    "kamera": false,
-   "kalendarz": "18 stycznia 1942"
+   "kalendarz": "18 stycznia 1942",
+   "zeton": "samolot",
+   "efekt": "samoloty"
   },
   {
    "typ": "obiekt",
@@ -2284,14 +2299,26 @@
    "tekst": "Około pięciu tysięcy Niemców broni się w okrążeniu ponad trzy miesiące.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "22 stycznia 1942"
+   "kalendarz": "22 stycznia 1942",
+   "okrazenie": {
+    "promien": 9
+   },
+   "ostrzal": "artyleria"
   },
   {
    "typ": "obiekt",
    "id": "w8-1-6",
    "tekst": "W pierścieniu zostaje sześć niemieckich dywizji. Żywność i amunicję dowożą im samoloty.",
    "kalendarz": "9 lutego 1942",
-   "wazna": true
+   "wazna": true,
+   "okrazenie": {
+    "promien": 35
+   },
+   "odglosy": "wiatr",
+   "licznik": {
+    "do": 300,
+    "opis": "ton zaopatrzenia trzeba dowieźć każdego dnia"
+   }
   },
   {
    "typ": "plansza",
@@ -2312,7 +2339,9 @@
    "tekst": "Pierwsi żołnierze i cywile z Armii Andersa opuszczają ZSRR. Wielu przeżyło łagry.",
    "kamera": true,
    "zoom": 5.6,
-   "kalendarz": "24 marca 1942"
+   "kalendarz": "24 marca 1942",
+   "zeton": "walizka",
+   "efekt": "pociag"
   },
   {
    "typ": "obiekt",
@@ -2321,7 +2350,11 @@
    "kamera": true,
    "zoom": 5,
    "kalendarz": "5 kwietnia 1942",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-hitler.jpg",
+   "portretPodpis": "Adolf Hitler",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Adolf_Hitler_cropped_restored_3x4.jpg"
   },
   {
    "typ": "obiekt",
@@ -2329,7 +2362,8 @@
    "tekst": "Niemcy przebijają korytarz do okrążonych. Hitler uwierzy, że każde okrążone wojsko da się wyżywić z powietrza.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "21 kwietnia 1942"
+   "kalendarz": "21 kwietnia 1942",
+   "snieg": false
   },
   {
    "typ": "wyczysc",
@@ -2359,7 +2393,14 @@
    "tekst": "Niemcy w 12 dni rozbijają trzy radzieckie armie.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "8 maja 1942"
+   "kalendarz": "8 maja 1942",
+   "ostrzal": "bomby",
+   "efekt": "samoloty",
+   "licznik": {
+    "do": 176000,
+    "przed": "ok.",
+    "opis": "ludzi traci Front Krymski"
+   }
   },
   {
    "typ": "kamera",
@@ -2375,7 +2416,12 @@
    "id": "w8-2-2a",
    "tekst": "Armia Czerwona naciera na Charków z dwóch stron.",
    "kamera": false,
-   "kalendarz": "12 maja 1942"
+   "kalendarz": "12 maja 1942",
+   "zeton": "czolg",
+   "portret": "studio/kroniki/media/portret-timoszenko.jpg",
+   "portretPodpis": "marsz. Siemion Timoszenko",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY 4.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Semyon_Timoshenko.jpg"
   },
   {
    "typ": "obiekt",
@@ -2404,7 +2450,9 @@
    "portret": "studio/kroniki/media/portret-kleist.jpg",
    "portretPodpis": "gen. Ewald von Kleist",
    "portretZrodlo": "Hartmann, Fritz, Bundesarchiv Bild 183-1986-0210-503 · Wikimedia Commons, CC BY-SA 3.0 DE (kadr)",
-   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1986-0210-503,_General_Ewald_von_Kleist.jpg"
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1986-0210-503,_General_Ewald_von_Kleist.jpg",
+   "zeton": "czolg",
+   "efekt": "czolgi"
   },
   {
    "typ": "obiekt",
@@ -2413,7 +2461,11 @@
    "kamera": true,
    "zoom": 7.2,
    "kalendarz": "22 maja 1942",
-   "wazna": true
+   "wazna": true,
+   "okrazenie": {
+    "promien": 28
+   },
+   "efekt": "karabin"
   },
   {
    "typ": "obiekt",
@@ -2421,7 +2473,8 @@
    "tekst": "Moskwa tworzy jeden sztab, który kieruje partyzantami za linią frontu.",
    "kamera": true,
    "zoom": 6,
-   "kalendarz": "30 maja 1942"
+   "kalendarz": "30 maja 1942",
+   "efekt": "telegraf"
   },
   {
    "typ": "obiekt",
@@ -2429,7 +2482,8 @@
    "tekst": "Radziecka armia ginie w bagnach. Jej dowódca Własow trafi do niewoli i przejdzie do Niemców.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "31 maja 1942"
+   "kalendarz": "31 maja 1942",
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
@@ -2437,8 +2491,16 @@
    "tekst": "Niemcy ściągają największe działo świata. Port pada po 250 dniach oblężenia.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "2 czerwca 1942",
-   "wazna": true
+   "kalendarz": "2 czerwca – 4 lipca 1942",
+   "wazna": true,
+   "muzyka": "bitwa",
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal",
+   "licznik": {
+    "do": 90000,
+    "przed": "ponad",
+    "opis": "jeńców (dane niemieckie)"
+   }
   },
   {
    "typ": "wyczysc",
@@ -2452,6 +2514,36 @@
    "rozdzial": true,
    "kalendarz": false,
    "wazna": true
+  },
+  {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Kto dowodzi na południu",
+   "podtytul": "lato 1942 r.",
+   "kolumny": [
+    {
+     "nazwa": "Niemcy",
+     "flaga": "de_nazi",
+     "wiersze": [
+      "Grupa Armii „Południe” | Fedor von Bock",
+      "6. Armia | Friedrich Paulus",
+      "4. Armia Pancerna | Hermann Hoth",
+      "1. Armia Pancerna | Ewald von Kleist"
+     ]
+    },
+    {
+     "nazwa": "ZSRR",
+     "flaga": "su",
+     "wiersze": [
+      "Front Południowo-Zachodni | Siemion Timoszenko",
+      "Front Południowy | Rodion Malinowski",
+      "Front Północnokaukaski | Siemion Budionny",
+      "Front Stalingradzki, od sierpnia | Andriej Jeriomienko"
+     ]
+    }
+   ],
+   "zrodlo": "opisy wydarzeń tego rozdziału (źródła przy każdym wydarzeniu)",
+   "kalendarz": false
   },
   {
    "typ": "kamera",
@@ -2786,7 +2878,9 @@
    "kamera": true,
    "zoom": 6,
    "kalendarz": "28 czerwca 1942",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "czolgi"
   },
   {
    "typ": "obiekt",
@@ -2794,7 +2888,26 @@
    "tekst": "Czołgi w kilka dni dojeżdżają do Donu.",
    "kamera": true,
    "zoom": 7.4,
-   "kalendarz": "28 czerwca 1942"
+   "kalendarz": "28 czerwca 1942",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "1 lipca 1942",
+     "miejsce": "65 km od Woroneża",
+     "gdzie": [
+      51.7,
+      38.2
+     ]
+    },
+    {
+     "data": "5 lipca 1942",
+     "miejsce": "Woroneż",
+     "gdzie": [
+      51.67,
+      39.1
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2802,7 +2915,29 @@
    "tekst": "6. Armia idzie wzdłuż Donu na południowy wschód.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "30 czerwca 1942"
+   "kalendarz": "30 czerwca 1942",
+   "daty": [
+    {
+     "data": "1 lipca 1942",
+     "miejsce": "rzeka Oskoł",
+     "gdzie": [
+      50.3,
+      37.8
+     ]
+    },
+    {
+     "data": "7 lipca 1942",
+     "miejsce": "Rossosz",
+     "gdzie": [
+      50.2,
+      39.57
+     ]
+    }
+   ],
+   "portret": "studio/kroniki/media/portret-paulus.jpg",
+   "portretPodpis": "Friedrich Paulus",
+   "portretZrodlo": "Heinz Mittelstaedt · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-B24575,_Friedrich_Paulus.jpg"
   },
   {
    "typ": "obiekt",
@@ -2826,7 +2961,13 @@
    "id": "w8-3-1c",
    "tekst": "Tym razem Armia Czerwona ucieka przed okrążeniem. Niemcy biorą mniej jeńców, niż liczyli.",
    "kamera": false,
-   "kalendarz": "7 lipca 1942"
+   "kalendarz": "7 lipca 1942",
+   "zeton": "helm",
+   "licznik": {
+    "do": 420000,
+    "przed": "ponad",
+    "opis": "ludzi traci Armia Czerwona od 28 czerwca do 24 lipca"
+   }
   },
   {
    "typ": "obiekt",
@@ -2875,7 +3016,22 @@
    "typ": "obiekt",
    "id": "w8-3-4a",
    "tekst": "Niemcy w upale pędzą przez step ku polom naftowym.",
-   "kalendarz": "25 lipca 1942"
+   "kalendarz": "25 lipca 1942",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "25 sierpnia 1942",
+     "miejsce": "Mozdok",
+     "gdzie": [
+      43.74,
+      44.65
+     ]
+    }
+   ],
+   "portret": "studio/kroniki/media/portret-list.jpg",
+   "portretPodpis": "feldm. Wilhelm List",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-S36487,_Wilhelm_List.jpg"
   },
   {
    "typ": "obiekt",
@@ -2892,7 +3048,20 @@
    "kamera": true,
    "zoom": 5.6,
    "kalendarz": "28 lipca 1942",
-   "wazna": true
+   "wazna": true,
+   "efekt": "telegraf",
+   "portret": "studio/kroniki/media/portret-stalin.jpg",
+   "portretPodpis": "Józef Stalin",
+   "portretZrodlo": "zbiory Biblioteki F. D. Roosevelta · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:StalinCropped1943.jpg"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/ani-kroku-wstecz-znaczek.jpg",
+   "tytul": "„Ani kroku wstecz!”",
+   "podpis": "Hasło z rozkazu nr 227 na radzieckim znaczku z 1945 r. Materiał propagandowy.",
+   "zrodlo": "G. Sawicki, Poczta ZSRR · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Voennaia_marka_Ni_shagu_nazad!.jpg"
   },
   {
    "typ": "obiekt",
@@ -2908,7 +3077,18 @@
    "tekst": "Czołgi Hotha zawracają z drogi na Kaukaz i uderzają na Stalingrad z południa.",
    "kamera": true,
    "zoom": 7.4,
-   "kalendarz": "31 lipca 1942"
+   "kalendarz": "31 lipca 1942",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "3 sierpnia 1942",
+     "miejsce": "Żutowo",
+     "gdzie": [
+      47.8,
+      43.5
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2917,7 +3097,8 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "9 sierpnia 1942",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch"
   },
   {
    "typ": "obiekt",
@@ -2925,7 +3106,13 @@
    "tekst": "Reszta armii gen. Andersa jedzie do Iranu. Razem z ZSRR wydostaje się prawie 116 tysięcy ludzi.",
    "kamera": true,
    "zoom": 5.6,
-   "kalendarz": "9 sierpnia 1942"
+   "kalendarz": "9 sierpnia 1942",
+   "zeton": "walizka",
+   "odglosy": "morze",
+   "portret": "studio/kroniki/media/portret-anders.jpg",
+   "portretPodpis": "gen. Władysław Anders",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Wladyslaw_Anders.jpg"
   },
   {
    "typ": "obiekt",
@@ -2941,7 +3128,8 @@
    "tekst": "Niemiecki pancernik szuka konwojów na Morzu Karskim. Lód i mgła niweczą plan.",
    "kamera": true,
    "zoom": 4.6,
-   "kalendarz": "16 sierpnia 1942"
+   "kalendarz": "16 sierpnia 1942",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -2949,7 +3137,8 @@
    "tekst": "Alpiniści wnoszą flagę na najwyższą górę Kaukazu. Hitler wścieka się na stratę czasu.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "21 sierpnia 1942"
+   "kalendarz": "21 sierpnia 1942",
+   "odglosy": "wiatr"
   },
   {
    "typ": "plansza",
@@ -2993,7 +3182,21 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "23 sierpnia 1942",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     48.6,
+     43.2
+    ],
+    "ile": 6
+   },
+   "efekt": "syrena",
+   "licznik": {
+    "do": 1000,
+    "przed": "ok.",
+    "opis": "ton bomb do wieczora"
+   }
   },
   {
    "typ": "obiekt",
@@ -3003,7 +3206,12 @@
    "zoom": 8.4,
    "kalendarz": "23 sierpnia 1942",
    "przesuwaFront": "niemcy",
-   "szerokoscFrontu": 16
+   "szerokoscFrontu": 16,
+   "zeton": "czolg",
+   "portret": "studio/kroniki/media/portret-paulus.jpg",
+   "portretPodpis": "Friedrich Paulus",
+   "portretZrodlo": "Heinz Mittelstaedt · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-B24575,_Friedrich_Paulus.jpg"
   },
   {
    "typ": "obiekt",
@@ -3035,7 +3243,7 @@
    "tekst": "Niemcy zajmują port, ale jego skrawek zostaje w rękach obrońców.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "6 września 1942"
+   "kalendarz": "6–11 września 1942"
   },
   {
    "typ": "obiekt",
@@ -3044,7 +3252,13 @@
    "kamera": true,
    "zoom": 7.2,
    "kalendarz": "13 września 1942",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "karabin",
+   "portret": "studio/kroniki/media/portret-czujkow.jpg",
+   "portretPodpis": "gen. Wasilij Czujkow",
+   "portretZrodlo": "Archiwum Główne Moskwy · Wikimedia Commons, CC BY 4.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Vasily_Chuikov%27s_photo_from_autograf.jpg"
   },
   {
    "typ": "zdjecie",
@@ -3060,7 +3274,16 @@
    "tekst": "Dywizja gwardii przepływa Wołgę pod ostrzałem i ratuje przystań.",
    "kamera": true,
    "zoom": 8.6,
-   "kalendarz": "14 września 1942"
+   "kalendarz": "14 września 1942",
+   "zeton": "okret"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/fontanna-stalingrad-1942.jpg",
+   "tytul": "Fontanna z tańczącymi dziećmi",
+   "podpis": "Stalingrad po nalocie z 23 sierpnia 1942 r. Jedno z najsłynniejszych radzieckich zdjęć wojny.",
+   "zrodlo": "Emmanuił Jewzierichin · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%BE%D0%BD%D1%82%D0%B0%D0%BD_%C2%AB%D0%94%D0%B5%D1%82%D1%81%D0%BA%D0%B8%D0%B9_%D1%85%D0%BE%D1%80%D0%BE%D0%B2%D0%BE%D0%B4%C2%BB_%D0%B2_%D0%A1%D1%82%D0%B0%D0%BB%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D0%B5_%D0%BF%D0%BE%D1%81%D0%BB%D0%B5_%D0%BD%D0%B0%D0%BB%D0%B5%D1%82%D0%B0_%D0%BD%D0%B5%D0%BC%D0%B5%D1%86%D0%BA%D0%BE%D0%B9_%D0%B0%D0%B2%D0%B8%D0%B0%D1%86%D0%B8%D0%B8.jpg"
   },
   {
    "typ": "obiekt",
@@ -3077,7 +3300,9 @@
    "kamera": true,
    "zoom": 7.2,
    "kalendarz": "14 października 1942",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal"
   },
   {
    "typ": "obiekt",
@@ -3125,7 +3350,15 @@
    "id": "w8-5-1",
    "tekst": "O świcie rusza kontratak, przygotowany w wielkiej tajemnicy.",
    "kalendarz": "19 listopada 1942",
-   "wazna": true
+   "wazna": true,
+   "snieg": true,
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal",
+   "odglosy": "wiatr",
+   "portret": "studio/kroniki/media/portret-wasilewski.jpg",
+   "portretPodpis": "Aleksandr Wasilewski",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY 4.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Aleksandr_Vasilevsky_4.jpg"
   },
   {
    "typ": "obiekt",
@@ -3133,7 +3366,22 @@
    "tekst": "Pierwsze ramię kleszczy idzie z północy.",
    "kamera": true,
    "zoom": 8.2,
-   "kalendarz": "19 listopada 1942"
+   "kalendarz": "19 listopada 1942",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "22 listopada 1942",
+     "miejsce": "most koło Kałacza",
+     "gdzie": [
+      48.69,
+      43.53
+     ]
+    }
+   ],
+   "portret": "studio/kroniki/media/portret-watutin.jpg",
+   "portretPodpis": "gen. Nikołaj Watutin",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY 4.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D1%83%D1%8E%D1%89%D0%B8%D0%B9_%D0%92%D0%BE%D1%80%D0%BE%D0%BD%D0%B5%D0%B6%D1%81%D0%BA%D0%B8%D0%BC_%D1%84%D1%80%D0%BE%D0%BD%D1%82%D0%BE%D0%BC_%D0%B3%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D0%BB_%D0%B0%D1%80%D0%BC%D0%B8%D0%B8_%D0%9D.%D0%A4._%D0%92%D0%B0%D1%82%D1%83%D1%82%D0%B8%D0%BD.jpg"
   },
   {
    "typ": "film",
@@ -3152,7 +3400,22 @@
    "tekst": "Drugie rusza dzień później z południa.",
    "kamera": true,
    "zoom": 8.4,
-   "kalendarz": "20 listopada 1942"
+   "kalendarz": "20 listopada 1942",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "21 listopada 1942",
+     "miejsce": "Zety",
+     "gdzie": [
+      48.25,
+      44.1
+     ]
+    }
+   ],
+   "portret": "studio/kroniki/media/portret-jeremienko.jpg",
+   "portretPodpis": "gen. Andriej Jeriomienko",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY 4.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%88%D0%B0%D0%BB_%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%A1%D0%BE%D1%8E%D0%B7%D0%B0_%D0%93%D0%B5%D1%80%D0%BE%D0%B9_%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%A1%D0%BE%D1%8E%D0%B7%D0%B0_%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B9_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_%D0%95%D1%80%D1%91%D0%BC%D0%B5%D0%BD%D0%BA%D0%BE_(cropped).jpg"
   },
   {
    "typ": "obiekt",
@@ -3161,13 +3424,28 @@
    "kamera": true,
    "zoom": 7.2,
    "kalendarz": "23 listopada 1942",
-   "wazna": true
+   "wazna": true,
+   "okrazenie": {
+    "promien": 45
+   },
+   "odglosy": "wiatr"
   },
   {
    "typ": "obiekt",
    "id": "w8-5-2",
    "tekst": "Göring obiecuje wyżywić armię z powietrza. Samoloty dowożą ledwie część tego, co trzeba.",
-   "kalendarz": "24 listopada 1942"
+   "kalendarz": "24 listopada 1942",
+   "zeton": "samolot",
+   "efekt": "samoloty",
+   "licznik": {
+    "do": 90,
+    "przed": "średnio",
+    "opis": "ton dziennie zamiast 300"
+   },
+   "portret": "studio/kroniki/media/portret-goring.jpg",
+   "portretPodpis": "Hermann Göring",
+   "portretZrodlo": "Robert Röhr · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Hermann_G%C3%B6ring_-_R%C3%B6hr.jpg"
   },
   {
    "typ": "obiekt",
@@ -3187,7 +3465,8 @@
    "portret": "studio/kroniki/media/zukow.jpg",
    "portretPodpis": "gen. Gieorgij Żukow",
    "portretZrodlo": "Ministerstwo Obrony Rosji · Wikimedia Commons, CC BY 4.0",
-   "portretLink": "https://commons.wikimedia.org/wiki/File:Georgy_Zhukov_1.jpg"
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Georgy_Zhukov_1.jpg",
+   "ostrzal": "artyleria"
   },
   {
    "typ": "obiekt",
@@ -3195,7 +3474,10 @@
    "tekst": "Armia Czerwona otacza niemiecką załogę miasta. Odsiecz staje kilka kilometrów przed nim.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "25 listopada 1942"
+   "kalendarz": "25 listopada 1942",
+   "okrazenie": {
+    "promien": 12
+   }
   },
   {
    "typ": "obiekt",
@@ -3208,7 +3490,8 @@
    "portret": "studio/kroniki/media/portret-hoth.jpg",
    "portretPodpis": "gen. Hermann Hoth",
    "portretZrodlo": "Moosdorf, Bundesarchiv · Wikimedia Commons, CC BY-SA 3.0 DE (kadr)",
-   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv,_Hermann_Hoth.jpg"
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv,_Hermann_Hoth.jpg",
+   "efekt": "czolgi"
   },
   {
    "typ": "kamera",
@@ -3224,7 +3507,13 @@
    "id": "w8-5-5",
    "tekst": "Armia Czerwona rozbija Włochów nad Donem. Tysiące żołnierzy wracają pieszo przez śnieg.",
    "kamera": false,
-   "kalendarz": "16 grudnia 1942"
+   "kalendarz": "16 grudnia 1942",
+   "zeton": "czolg",
+   "licznik": {
+    "do": 60000,
+    "przed": "ok.",
+    "opis": "jeńców do końca grudnia"
+   }
   },
   {
    "typ": "obiekt",
@@ -3241,7 +3530,11 @@
    "kamera": true,
    "zoom": 7.2,
    "kalendarz": "19 grudnia 1942",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-manstein.jpg",
+   "portretPodpis": "feldm. Erich von Manstein",
+   "portretZrodlo": "autor nieznany, Bundesarchiv Bild 183-H01757 · Wikimedia Commons, CC BY-SA 3.0 DE (kadr)",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H01757,_Erich_von_Manstein.jpg"
   },
   {
    "typ": "obiekt",
@@ -3249,7 +3542,8 @@
    "tekst": "W Wigilię radzieckie czołgi wjeżdżają na lotnisko, z którego latały dostawy do Stalingradu.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "24 grudnia 1942"
+   "kalendarz": "24 grudnia 1942",
+   "efekt": "czolgi"
   },
   {
    "typ": "obiekt",
@@ -3266,11 +3560,96 @@
    "podtytul": "koniec 1942 r.",
    "punkty": [
     "W środku | 6. Armia Paulusa, głód i mróz",
-    "Dostawy | Potrzeba co najmniej 300 ton dziennie, dociera około 100",
+    "Dostawy | Potrzeba co najmniej 300 ton dziennie, dociera średnio około 90",
     "Odsiecz | Zatrzymana nad rzeką Myszkową",
     "Kaukaz | Niemcy wycofują się bez ropy"
    ],
    "kalendarz": false
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Kocioł przed ostatnim szturmem",
+   "punkty": [
+    "10 I 1943 | Zaczyna się ostatni szturm na 6. Armię",
+    "2 II 1943 | Ostatni Niemcy w Stalingradzie składają broń",
+    "III 1943 | Niemcy opuszczają Rżew",
+    "VII 1943 | Hitler atakuje ostatni raz z wielkim rozmachem, pod Kurskiem"
+   ],
+   "tekst": "Niemcy nie zdobyli ani ropy z Baku, ani Stalingradu. Na wschodzie zaczyna się ich odwrót.",
+   "zrodlo": "opisy wydarzeń w tej i następnych kronikach serii",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
+   "wazna": true
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Czego Hitler szukał latem 1942 r. na Kaukazie?",
+     "odpowiedzi": [
+      "Ropy",
+      "Złota",
+      "Węgla"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Pierwsze pole naftowe, w Majkopie, zastał zniszczone i w ogniu."
+    },
+    {
+     "pytanie": "Co zrobił Stalin pod Charkowem w maju 1942 r.?",
+     "odpowiedzi": [
+      "Oddał miasto bez walki",
+      "Nie przerwał natarcia mimo groźby okrążenia",
+      "Poprosił o rozejm"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Armia Czerwona straciła ponad 170 tysięcy zabitych i zaginionych."
+    },
+    {
+     "pytanie": "Co mówił rozkaz nr 227?",
+     "odpowiedzi": [
+      "„Wszyscy na Berlin”",
+      "„Do domu przed zimą”",
+      "„Ani kroku wstecz”"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Kto cofał się bez rozkazu, mógł zostać rozstrzelany."
+    },
+    {
+     "pytanie": "Dokąd z ZSRR wyszła Armia Andersa?",
+     "odpowiedzi": [
+      "Do Iranu",
+      "Do Turcji",
+      "Do Chin"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "W dwóch turach wydostało się prawie 116 tysięcy ludzi, także cywile i dzieci."
+    },
+    {
+     "pytanie": "Dlaczego kleszcze operacji „Uran” ruszyły po bokach miasta?",
+     "odpowiedzi": [
+      "Tam nie padał śnieg",
+      "Boków pilnowały słabiej uzbrojone wojska rumuńskie",
+      "Tam stała ludność cywilna"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "23 listopada 1942 r. w kotle zostało ponad 250 tysięcy ludzi."
+    },
+    {
+     "pytanie": "Co obiecał Göring?",
+     "odpowiedzi": [
+      "Nowe czołgi",
+      "Odsiecz w tydzień",
+      "Wyżywienie okrążonej armii z powietrza"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Potrzeba było co najmniej 300 ton dziennie. Docierała tylko część."
+    }
+   ]
   },
   {
    "typ": "plansza",

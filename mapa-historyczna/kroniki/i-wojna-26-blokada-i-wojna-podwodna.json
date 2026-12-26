@@ -1,0 +1,2324 @@
+{
+ "tytul": "Blokada i wojna podwodna",
+ "mapa": "mapa-historyczna",
+ "seria": "i-wojna-swiatowa",
+ "rozdzialSerii": 26,
+ "rok": 1915,
+ "tlo": 1915,
+ "muzyka": "morze",
+ "czasAuto": true,
+ "rytm": true,
+ "dzwiekSymboli": true,
+ "kalendarz": true,
+ "os": true,
+ "dzienWojny": "28 lipca 1914",
+ "autor": "Terra Historica",
+ "zrodla": [
+  "Opisy wydarzeń | Źródła są pod opisem każdego punktu i każdej strzałki."
+ ],
+ "slownik": [
+  "blokada, blokady, blokadę, blokadą | odcięcie kraju od dostaw, tu przez flotę",
+  "konwój, konwoje, konwojów, konwoju | grupa statków płynących pod osłoną okrętów",
+  "torpeda, torpedą, torpedy | pocisk poruszający się pod wodą własnym napędem"
+ ],
+ "wlasne": [
+  {
+   "id": "iw146-1-1",
+   "typ": "znacznik",
+   "nr": "146.1.1",
+   "nazwa": "Brytyjska blokada morska Niemiec",
+   "data": "1 sierpnia 1914 r. - 31 lipca 1919 r.",
+   "lat": 60.3,
+   "lng": -3.5,
+   "symbol": "zboze",
+   "kolor": "#ffab40",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "Od sierpnia 1914 r. do lipca 1919 r. brytyjskie władze prowadziły na Morzu Północnym blokadę gospodarczą Niemiec. Przed wojną Niemcy sprowadzały według komisji Eltzbachera około 20 procent żywności liczonej w kaloriach i 42 procent tłuszczów. Brytyjska marynarka chciała odciąć ten przywóz, także płynący przez kraje neutralne. Rozporządzenia rządu z 20 sierpnia i 29 października 1914 r. rozszerzyły zakres kontrabandy, a rozporządzenie z 11 marca 1915 r. objęło cały handel Niemiec. Wejścia na Morze Północne pilnowały patrole w cieśninie Dover i 10. Eskadra Krążowników na północy, która w 1915 r. zatrzymała ponad 3000 statków. Od połowy 1915 r. ograniczano też przywóz do państw neutralnych według ich własnych potrzeb, a w 1917 r. do blokady dołączyły Stany Zjednoczone. Kraje neutralne protestowały, a Niemcy uzasadniały nią wojnę podwodną. Do 1918 r. przywóz do Niemiec spadł do około jednej piątej przedwojennej objętości, a po rozejmie blokadę utrzymano i złagodzono dopiero w marcu 1919 r. Niemieckie władze przypisały jej 763 tysiące zgonów cywilów, a późniejsze szacunki wahają się od 478,5 do 800 tysięcy. Historycy spierają się, czy głód przesądził o klęsce Niemiec, choć większość uznaje blokadę za ważną przyczynę wyniku wojny.",
+   "opisZrodla": "1) [A. C. Bell, A History of the Blockade of Germany, HMSO, Londyn 1937, s. 671-673](https://archive.org/details/history-blockade-germany); 2) [C. E. Fayle, Seaborne Trade, t. 2, John Murray, Londyn 1923, s. 148-149](https://archive.org/details/seabornetrade02char); 3) [A. Kramer, Naval Blockade (of Germany), 1914-1918-online, Freie Universität Berlin](https://encyclopedia.1914-1918-online.net/article/naval_blockade_of_germany); 4) [The blockade of Germany, The National Archives (Wielka Brytania)](https://www.nationalarchives.gov.uk/pathways/firstworldwar/spotlights/blockade.htm)",
+   "opisUwagi": "Liczba 763 tys. pochodzi ze statystyk niemieckich; A. Kramer podaje przedział 478,5-800 tys., a inne prace jeszcze niższe wartości. The National Archives kończy blokadę w czerwcu 1919 r. (podpisanie traktatu), a Kramer w lipcu."
+  },
+  {
+   "id": "iw146-1-2",
+   "typ": "znacznik",
+   "nr": "146.1.2",
+   "nazwa": "U-21 zatapia „Pathfindera”",
+   "data": "5 września 1914 r.",
+   "lat": 56.12,
+   "lng": -2.15,
+   "symbol": "zatopienie",
+   "kolor": "#40c4ff",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Dnia 5 września 1914 r. niemiecki okręt podwodny U-21 zatopił brytyjski krążownik „Pathfinder” u wybrzeża Szkocji, na wschód od zatoki Firth of Forth. Szukał brytyjskich okrętów wychodzących z bazy w Rosyth. Dowodził nim kpt. mar. Otto Hersing, który wcześniej wycofał się z zatoki pod ogniem baterii nadbrzeżnej. „Pathfinder” pod dowództwem kpt. Francisa Martina Leake’a przewodził flotylli niszczycieli patrolujących to wejście. Torpedę zauważono około 15.45, a kilka minut później trafiła pod mostek. Wybuch objął prawdopodobnie magazyn amunicji i zniszczył część kadłuba przed pierwszym kominem. Według oficjalnej historii brytyjskiej okręt zatonął w ciągu czterech minut, więc załoga nie zdążyła spuścić łodzi. Rozbitków szukały kutry rybackie z Eyemouth oraz niszczyciele „Stag” i „Express”, a wśród nielicznych ocalonych był ranny dowódca. Rejestr brytyjskich grobów wojennych wymienia 261 poległych z załogi liczącej 268 osób. Admiralicja podała najpierw, że krążownik wszedł na minę, a gdy ranny kapitan wykluczył tę wersję, okazało się, że jest to pierwszy brytyjski okręt stracony w tej wojnie od torpedy okrętu podwodnego.",
+   "opisZrodla": "1) [J. S. Corbett, Naval Operations, t. 1, Longmans, Green and Co., Londyn 1920, s. 163](https://archive.org/details/navaloperations01corb); 2) [L. Thomas, Raiders of the Deep, Doubleday, Doran & Co., Garden City 1928, s. 46](https://archive.org/details/raidersofdeep00thom); 3) [The Loss of HMS Pathfinder, The Western Front Association](https://www.westernfrontassociation.com/world-war-i-articles/the-loss-of-hms-pathfinder/)",
+   "opisUwagi": "Liczba ocalonych jest niepewna: „The Times” pisał o 58 uratowanych, a rejestr grobów wymienia 261 poległych."
+  },
+  {
+   "id": "iw146-1-3",
+   "typ": "znacznik",
+   "nr": "146.1.3",
+   "nazwa": "U-9 zatapia trzy brytyjskie krążowniki",
+   "data": "22 września 1914 r.",
+   "lat": 52.3,
+   "lng": 3.68,
+   "symbol": "zatopienie",
+   "kolor": "#40c4ff",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Dnia 22 września 1914 r. niemiecki okręt podwodny U-9 zatopił na południu Morza Północnego trzy brytyjskie krążowniki pancerne: „Aboukir”, „Hogue” i „Cressy”. Stare krążowniki patrolowały wody na zachód od Holandii, by strzec południowej części tego morza. Okrętem podwodnym dowodził kpt. mar. Otto Weddigen, a jego zastępcą był Johannes Spiess. Brytyjskim zespołem kierował kpt. John Drummond, bo kontradmirał Arthur Christian odpłynął po węgiel, a niszczyciele odesłał sztorm. Okręty szły prostym kursem z prędkością 10 węzłów. Około 6.30 torpeda trafiła „Aboukira”, a dowódcy pozostałych krążowników zatrzymali się i spuścili łodzie. „Hogue” dostał wtedy dwie torpedy i zatonął w dziesięć minut, a „Cressy” trafiono kwadrans po siódmej. Rozbitków podjęły holenderskie parowce „Flora” i „Titan”, dwa trawlery z Lowestoft oraz niszczyciele z Harwich. Uratowano 837 ludzi, a zginęło prawie 1460, w tym wielu żonatych rezerwistów zmobilizowanych na początku wojny. Śledztwo wytknęło starszemu oficerowi, że nie trzymał się zaleceń o ochronie przed okrętami podwodnymi, a admiralicja zakazała potem dużym okrętom zatrzymywać się przy trafionych jednostkach.",
+   "opisZrodla": "1) [J. S. Corbett, Naval Operations, t. 1, Longmans, Green and Co., Londyn 1920, s. 173-177](https://archive.org/details/navaloperations01corb); 2) [L. Thomas, Raiders of the Deep, Doubleday, Doran & Co., Garden City 1928, s. 20-28](https://archive.org/details/raidersofdeep00thom); 3) [M. Schwarte (red.), Der große Krieg 1914-1918, t. 4: Der Seekrieg, J. A. Barth, Lipsk 1922, s. 37](https://archive.org/details/grosserriegvierterband)"
+  },
+  {
+   "id": "iw146-1-4",
+   "typ": "znacznik",
+   "nr": "146.1.4",
+   "nazwa": "Zatopienie „Glitry”, pierwszego statku handlowego",
+   "data": "20 października 1914 r.",
+   "lat": 59.07,
+   "lng": 4.85,
+   "symbol": "lodz-podwodna",
+   "kolor": "#40c4ff",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Dnia 20 października 1914 r. niemiecki okręt podwodny U-17 zatopił u wybrzeży Norwegii brytyjski parowiec „Glitra”. Okręt przez tydzień szukał na północy Morza Północnego okrętów wojennych, lecz żadnego nie napotkał. Dowodził nim por. mar. Johannes Feldkirchner, który zaatakował statek z własnej inicjatywy. „Glitra” miała 866 ton, nie była uzbrojona i wiozła z Grangemouth do Stavanger węgiel, koks, blachy i olej. Niemcy zatrzymali ją strzałem i sygnałem około 14 mil morskich na zachód-południowy zachód od Skudesnes, gdy wzywała pilota. Kapitan L. A. Johnston i jego ludzie dostali dziesięć minut na wejście do łodzi, bez prawa zabrania rzeczy. Oficer i mechanik z U-17 podpłynęli do parowca składaną łodzią, zabrali papiery i otworzyli zawory denne. Potem okręt podwodny odholował szalupy w stronę czekających w pobliżu łodzi pilotów. Nikt z 17-osobowej załogi nie zginął, a stratą był statek z ładunkiem. „Glitra” była pierwszym statkiem handlowym zatopionym w tej wojnie przez okręt podwodny, a zdarzenie to pokazało sztabowi możliwość takiego użycia nowej broni.",
+   "opisZrodla": "1) [A. Hurd, The Merchant Navy, t. 1, John Murray, Londyn 1921, s. 269-271](https://archive.org/details/merchantnavy01hurduoft); 2) [C. E. Fayle, Seaborne Trade, t. 1, John Murray, Londyn 1920, s. 285](https://archive.org/details/seabornetrade01fayluoft); 3) [A. Spindler, Der Handelskrieg mit U-Booten, t. 1, E. S. Mittler & Sohn, Berlin 1932, s. 30](https://archive.org/details/der-handelskrieg-mit-u-booten-book-1-1.1); 4) [Glitra, uboat.net (baza strat żeglugi 1914-1918)](https://uboat.net/wwi/ships_hit/2544.html)",
+   "opisUwagi": "A. Hurd pisze o 21 października, a źródło niemieckie i uboat.net podają 20 października. Według Spindlera statek był około 7 mil od lądu."
+  },
+  {
+   "id": "iw146-1-5",
+   "typ": "znacznik",
+   "nr": "146.1.5",
+   "nazwa": "Zatopienie pancernika „Formidable”",
+   "data": "1 stycznia 1915 r.",
+   "lat": 50.2,
+   "lng": -3.05,
+   "symbol": "zatopienie",
+   "kolor": "#40c4ff",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Dnia 1 stycznia 1915 r. niemiecki okręt podwodny U-24 zatopił w kanale La Manche brytyjski pancernik „Formidable”. Dowodził nim kpt. mar. Rudolf Schneider, a niemieckie okręty podwodne miały wtedy atakować na kanale okręty i transporty wojskowe. Pancernik należał do 5. Eskadry Liniowej, którą wiceadmirał Lewis Bayly prowadził po ćwiczeniach koło Portland. Eskadra płynęła nocą prostym kursem z prędkością 10 węzłów, a towarzyszyły jej tylko lekkie krążowniki „Topaze” i „Diamond”. Około 2.20 torpeda trafiła „Formidable”, płynący na końcu szyku. Mniej więcej 45 minut później uderzyła druga, a wzburzone morze utrudniało spuszczanie łodzi. Okręt zatonął około 4.45, a jego dowódca, kpt. Arthur Noel Loxley, pozostał na mostku. Trawler „Provident” szypra Williama Pillara zdjął z jednej z łodzi 71 marynarzy, a inna dopłynęła do Lyme Regis. Z około 780 ludzi zginęło 547, w tym 35 oficerów. Wiceadmirał bronił się, że kazano mu ćwiczyć bez osłony niszczycieli, lecz admiralicja uznała to za zaniedbanie zwykłych środków ostrożności i zastąpiła go wiceadmirałem Alexandrem Bethellem.",
+   "opisZrodla": "1) [J. S. Corbett, Naval Operations, t. 2, Longmans, Green and Co., Londyn 1921, s. 57-59](https://archive.org/details/in.ernet.dli.2015.523436); 2) [A. Spindler, Der Handelskrieg mit U-Booten, t. 1, E. S. Mittler & Sohn, Berlin 1932, s. 173](https://archive.org/details/der-handelskrieg-mit-u-booten-book-1-1.1); 3) [Every Man for Himself: The Loss of HMS Formidable, 1 January 1915, The Western Front Association](https://www.westernfrontassociation.com/world-war-i-articles/every-man-for-himself-the-loss-of-hms-formidable-1-january-1915/)"
+  },
+  {
+   "id": "iw146-1-6",
+   "typ": "znacznik",
+   "nr": "146.1.6",
+   "nazwa": "Niemcy ogłaszają strefę wojenną wokół Wysp Brytyjskich",
+   "data": "4 lutego 1915 r.",
+   "lat": 53.515,
+   "lng": 8.145,
+   "symbol": "rozkaz",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Dnia 4 lutego 1915 r. Niemcy ogłosiły wody wokół Wielkiej Brytanii i Irlandii strefą wojenną. Decyzja zapadła po bitwie na Dogger Bank, gdy szef sztabu admiralicji Hugo von Pohl obejmował dowództwo floty. Pohl przekonał 1 lutego kanclerza Theobalda von Bethmanna Hollwega, a zgodę wyraził cesarz Wilhelm II podczas wizyty we flocie w Wilhelmshaven. Od 18 lutego każdy wrogi statek handlowy miał tam być niszczony, nawet gdy nie dało się ocalić ludzi. Obwieszczenie ostrzegało też neutralnych, że mogą zostać trafieni przez pomyłkę, ponieważ Brytyjczycy używali obcych bander. Za bezpieczną uznano drogę na północ od Szetlandów, a Berlin przedstawiał ten krok jako odwet za brytyjskie ograniczenia handlu, a Londyn odpowiedział 1 marca zapowiedzią zatrzymywania wszystkich towarów dla Niemiec i z Niemiec. Stany Zjednoczone uprzedziły, że pociągną Niemcy do odpowiedzialności za straty swoich obywateli. Do działań wyznaczono tylko 22 okręty podwodne, z czego osiem starszych z silnikami naftowymi. Zatapianie statków bez ostrzeżenia zrywało z dotychczasową praktyką prawa morskiego.",
+   "opisZrodla": "1) [A. Hurd, The Merchant Navy, t. 1, John Murray, Londyn 1921, s. 280-284](https://archive.org/details/merchantnavy01hurduoft); 2) [A. Spindler, Der Handelskrieg mit U-Booten, t. 1, E. S. Mittler & Sohn, Berlin 1932, s. 77-92, 173](https://archive.org/details/der-handelskrieg-mit-u-booten-book-1-1.1); 3) [R. Scheer, Germany's High Sea Fleet in the World War, Cassell, Londyn 1920, s. 86-88, 216-225](https://archive.org/details/germanyshighsea00schegoog); 4) [Bryan do Gerarda, nota w sprawie strefy wojennej, Foreign Relations of the United States, 1915 Supplement, Office of the Historian](https://history.state.gov/historicaldocuments/frus1915Supp/d133)"
+  },
+  {
+   "id": "iw146-1-7",
+   "typ": "znacznik",
+   "nr": "146.1.7",
+   "nazwa": "Zatopienie „Falaby”",
+   "data": "28 marca 1915 r.",
+   "lat": 51.533,
+   "lng": -6.6,
+   "symbol": "zatopienie",
+   "kolor": "#40c4ff",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Dnia 28 marca 1915 r. niemiecki okręt podwodny U-28 zatopił brytyjski statek pasażerski „Falaba” na zachód od wysp Smalls. Okręt zwalczał żeglugę w ogłoszonej w lutym strefie wojennej. Dowodził nim kpt. mar. Georg-Günther von Forstner. „Falaba” (4806 ton) pod dowództwem kpt. F. J. Daviesa płynęła bez eskorty z Liverpoolu do Sierra Leone ze 147 pasażerami i 95 członkami załogi. O 11.40 oficer zauważył okręt podwodny, a statek próbował uciec. Po zatrzymaniu Forstner nakazał zejść do łodzi, lecz około 12.10 wystrzelił torpedę z około stu jardów, gdy ludzie byli jeszcze na pokładzie. Lord Mersey, prowadzący brytyjskie śledztwo, uznał, że czasu było za mało, a dowódca U-28 twierdził, że dał łącznie 23 minuty i strzelił, bo nadpływał inny statek. „Falaba” zatonęła w osiem minut, a w ładunku miała też około 13 ton naboi i prochu. Zginęły 104 osoby, w tym amerykański inżynier Leon Thrasher. Była pierwszym statkiem pasażerskim zatopionym w kampanii podwodnej, a śmierć Thrashera otworzyła spór Waszyngtonu z Berlinem.",
+   "opisZrodla": "1) [A. Hurd, The Merchant Navy, t. 1, John Murray, Londyn 1921, s. 308-311](https://archive.org/details/merchantnavy01hurduoft); 2) [A. Spindler, Der Handelskrieg mit U-Booten, t. 2, E. S. Mittler & Sohn, Berlin 1933, s. 47-50](https://archive.org/details/der-krieg-zur-see-1914-1918-der-handelskriek-mit-u-booten-book-2-ver-1.0); 3) [The Sinking of the RMS Falaba, The Western Front Association](https://www.westernfrontassociation.com/world-war-i-articles/2021/march/the-sinking-of-the-rms-falaba/)",
+   "opisUwagi": "Według strony brytyjskiej pasażerowie mieli zaledwie kilka minut na opuszczenie statku, według dziennika U-28 łącznie 23 minuty."
+  },
+  {
+   "id": "iw146-1-8",
+   "typ": "znacznik",
+   "nr": "146.1.8",
+   "nazwa": "Zatopienie „Lusitanii”",
+   "data": "7 maja 1915 r.",
+   "lat": 51.42,
+   "lng": -8.55,
+   "symbol": "zatopienie",
+   "kolor": "#40c4ff",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Dnia 7 maja 1915 r. niemiecki okręt podwodny U-20 zatopił koło przylądka Old Head of Kinsale u wybrzeża Irlandii brytyjski liniowiec „Lusitania”. Okręt miał atakować transporty i statki handlowe na zachodnich podejściach do Anglii. Dowodził nim kpt. mar. Walther Schwieger. Liniowiec kpt. Williama Turnera płynął bez eskorty z Nowego Jorku do Liverpoolu i miał na pokładzie 1959 osób. Turner dostał ostrzeżenia o okrętach podwodnych, lecz szedł prosto z prędkością 18 węzłów. Około 14.10 trafiła go jedna torpeda, a zaraz potem nastąpił drugi, silniejszy wybuch. Statek tonął mniej niż 20 minut, a silny przechył uniemożliwił spuszczenie wielu łodzi. W ładunku było około 4200 skrzyń naboi karabinowych i skrzynie szrapneli, razem 173 tony, lecz badania wraku nie potwierdziły wybuchu amunicji, a drugi wstrząs przypisuje się między innymi kotłom lub pyłowi węglowemu. Zginęło 1198 osób, w tym 128 Amerykanów. Prezydent Stanów Zjednoczonych Woodrow Wilson zażądał od Niemiec zaprzestania takich ataków, a w czerwcu Berlin potajemnie zakazał zatapiania dużych liniowców.",
+   "opisZrodla": "1) [J. S. Corbett, Naval Operations, t. 2, Longmans, Green and Co., Londyn 1921, s. 391-394](https://archive.org/details/in.ernet.dli.2015.523436); 2) [A. Spindler, Der Handelskrieg mit U-Booten, t. 2, E. S. Mittler & Sohn, Berlin 1933, s. 85-95](https://archive.org/details/der-krieg-zur-see-1914-1918-der-handelskriek-mit-u-booten-book-2-ver-1.0); 3) [Lusitania, National Geographic](https://www.nationalgeographic.com/history/article/lusitania-sinking-world-war-i-germany-u-boat); 4) [The Sinking of the Lusitania, Library of Congress, 2015](https://blogs.loc.gov/law/2015/05/the-sinking-of-the-lusitania/)",
+   "opisUwagi": "Przyczyna drugiego wybuchu nie jest ustalona; w dzienniku U-20 wymieniono kocioł, węgiel lub proch."
+  },
+  {
+   "id": "iw146-1-9",
+   "typ": "znacznik",
+   "nr": "146.1.9",
+   "nazwa": "Zatopienie „Arabica”",
+   "data": "19 sierpnia 1915 r.",
+   "lat": 50.8,
+   "lng": -8.5,
+   "symbol": "zatopienie",
+   "kolor": "#40c4ff",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Dnia 19 sierpnia 1915 r. niemiecki okręt podwodny U-24 zatopił na południe od Irlandii brytyjski liniowiec „Arabic”. Jego dowódca, kpt. mar. Rudolf Schneider, niszczył właśnie ogniem działa parowiec „Dunsley”. „Arabic” (15 801 ton) pod dowództwem kpt. W. Fincha wypłynął dzień wcześniej z Liverpoolu do Nowego Jorku. Na pokładzie było ponad 420 osób, w tym 26 obywateli amerykańskich, a statek nie miał eskorty. Schneider zobaczył duży parowiec bez widocznej bandery, który zmieniał kurs w jego stronę, i zanurzył okręt. O 11.30 czasu niemieckiego wystrzelił bez ostrzeżenia torpedę, która trafiła w rufę. Liniowiec zatonął w ciągu dziesięciu minut, ale większość łodzi udało się spuścić, a rozbitków przejęły patrolowce. Zginęły 44 osoby, w tym dwoje obywateli Stanów Zjednoczonych. Schneider tłumaczył, że statek chciał go staranować, czemu brytyjscy oficerowie zaprzeczyli w zeznaniach pod przysięgą. Dnia 5 października ambasador Niemiec w Waszyngtonie Johann von Bernstorff przyznał, że atak złamał instrukcje, i zaproponował odszkodowanie za śmierć Amerykanów, co zażegnało groźbę zerwania stosunków.",
+   "opisZrodla": "1) [A. Hurd, The Merchant Navy, t. 2, John Murray, Londyn 1924, s. 25-28](https://archive.org/details/merchantnavy02hurduoft); 2) [J. S. Corbett, Naval Operations, t. 3, Longmans, Green and Co., Londyn 1923, s. 130-131](https://archive.org/details/navaloperations03corb); 3) [A. Spindler, Der Handelskrieg mit U-Booten, t. 2, E. S. Mittler & Sohn, Berlin 1933, s. 260, 270](https://archive.org/details/der-krieg-zur-see-1914-1918-der-handelskriek-mit-u-booten-book-2-ver-1.0); 4) [Bernstorff do Lansinga, 5 października 1915, World War I Document Archive, Brigham Young University](https://net.lib.byu.edu/~rdh7/wwi/1915/arabic.html)"
+  },
+  {
+   "id": "iw146-1-10",
+   "typ": "znacznik",
+   "nr": "146.1.10",
+   "nazwa": "Sprawa „Baralonga”",
+   "data": "19 sierpnia 1915 r.",
+   "lat": 50.37,
+   "lng": -8.12,
+   "symbol": "masakra",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "Dnia 19 sierpnia 1915 r. marynarze brytyjskiego statku pułapki „Baralong” zabili rozbitków z zatopionego niemieckiego okrętu podwodnego U-27 na zachód od wysp Scilly. Okręt ten ostrzeliwał parowiec „Nicosian”, wiozący muły z Nowego Orleanu, którego załoga zeszła już do łodzi. Statek pułapka, dowodzony przez kmdra ppor. Godfreya Herberta, podszedł pod amerykańską banderą, podniósł brytyjską i z 600 jardów zatopił U-27 z ukrytych dział. Gdy około tuzina Niemców płynęło do „Nicosiana”, Herbert kazał strzelać, a żołnierze piechoty morskiej zabili także tych, którzy weszli na pokład. Wśród ofiar był dowódca, kpt. mar. Bernd Wegener, a z 37-osobowej załogi U-27 nikt nie ocalał. Według brytyjskiego historyka Juliana Corbetta Herbert obawiał się, że rozbitkowie zatopią statek z ładunkiem. Niemcy powołały się na zeznania amerykańskich poganiaczy mułów, według których Wegener podnosił ręce, i 28 listopada zażądały procesu o morderstwo. Londyn zaproponował sąd z oficerów marynarki amerykańskiej, który zbadałby też zatopienie „Arabica” i dwa inne ataki. Berlin odmówił i zapowiedział odwet, a winnych nigdy nie osądzono. Sprawa zaostrzyła spór o używanie obcych bander i o traktowanie rozbitków.",
+   "opisZrodla": "1) [J. S. Corbett, Naval Operations, t. 3, Longmans, Green and Co., Londyn 1923, s. 131-134](https://archive.org/details/navaloperations03corb); 2) [A. Spindler, Der Handelskrieg mit U-Booten, t. 2, E. S. Mittler & Sohn, Berlin 1933, s. 251-255](https://archive.org/details/der-krieg-zur-see-1914-1918-der-handelskriek-mit-u-booten-book-2-ver-1.0); 3) [E. K. Chatterton, Q-Ships and Their Story, Sidgwick & Jackson, Londyn 1922, s. 21-24](https://archive.org/details/qshipstheirstory00chatuoft); 4) [SM U 27, uboat.net](https://uboat.net/wwi/boats/?boat=27); 5) [The German Reply to Sir E. Grey’s Proposal, „The Spectator”, 22 stycznia 1916](https://archive.spectator.co.uk/article/22nd-january-1916/2/the-german-reply-to-sir-e-greys-proposal-that-the)",
+   "opisUwagi": "Corbett pisze o około tuzinie płynących rozbitków i braku oznak poddania się; świadkowie z niemieckiej noty mówili o podniesionych rękach."
+  },
+  {
+   "id": "iw146-1-11",
+   "typ": "znacznik",
+   "nr": "146.1.11",
+   "nazwa": "Niemcy ograniczają wojnę podwodną",
+   "data": "18 września 1915 r.",
+   "lat": 52.517,
+   "lng": 13.38,
+   "symbol": "rozkaz",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Dnia 18 września 1915 r. niemiecka admiralicja wycofała okręty podwodne z zachodnich wybrzeży Wielkiej Brytanii i z kanału La Manche. Przyczyną był spór ze Stanami Zjednoczonymi, zaostrzony przez zatopienie liniowca „Arabic”. Kanclerz Theobald von Bethmann Hollweg chciał uniknąć zerwania stosunków, a wielki adm. Alfred von Tirpitz i dowódca floty, adm. Hugo von Pohl, bronili kampanii. Cesarz Wilhelm II poparł kanclerza, a dowódcom nakazano ostrzegać statki pasażerskie i ratować ludzi. Dnia 1 września ambasador Johann von Bernstorff obiecał w Waszyngtonie, że liniowce nie będą zatapiane bez ostrzeżenia, o ile nie spróbują ucieczki lub oporu. Szef sztabu admiralicji Gustav Bachmann ustąpił, a jego miejsce zajął adm. Henning von Holtzendorff, zaufany kanclerza. Pohl poprosił o dymisję, lecz jej nie dostał, a Tirpitz wolał przenieść siły gdzie indziej niż walczyć według złagodzonych reguł. Na Morzu Północnym działało nadal około dziesięciu okrętów, a flotylla flandryjska stawiała miny. Główny ciężar walki z żeglugą przeszedł na Morze Śródziemne, gdzie rzadziej pływali Amerykanie. Kampanię wokół Anglii wznowiono w zaostrzonej formie dopiero na początku 1916 r.",
+   "opisZrodla": "1) [J. S. Corbett, Naval Operations, t. 3, Longmans, Green and Co., Londyn 1923, s. 140-143, 282-283](https://archive.org/details/navaloperations03corb); 2) [R. Scheer, Germany's High Sea Fleet in the World War, Cassell, Londyn 1920, s. 231-233](https://archive.org/details/germanyshighsea00schegoog); 3) [A. Spindler, Der Handelskrieg mit U-Booten, t. 2, E. S. Mittler & Sohn, Berlin 1933, s. 264-286](https://archive.org/details/der-krieg-zur-see-1914-1918-der-handelskriek-mit-u-booten-book-2-ver-1.0); 4) [Lansing o obietnicy ambasadora Niemiec, Foreign Relations of the United States, 1915 Supplement, Office of the Historian](https://history.state.gov/historicaldocuments/frus1915Supp/d780)"
+  },
+  {
+   "id": "iw146-1-12",
+   "typ": "znacznik",
+   "nr": "146.1.12",
+   "nazwa": "Zatopienie włoskiego liniowca „Ancona”",
+   "data": "7 listopada 1915 r.",
+   "lat": 38.2,
+   "lng": 10.1,
+   "symbol": "zatopienie",
+   "kolor": "#40c4ff",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Dnia 7 listopada 1915 r. niemiecki okręt podwodny U-38 zatopił na północny zachód od Cieśniny Sycylijskiej włoski liniowiec „Ancona”. Okręt płynął z Niemiec do Cattaro (dziś Kotor) i po drodze zwalczał żeglugę. Dowodził nim kpt. mar. Max Valentiner, a na maszcie powiewała bandera Austro-Węgier, bo Niemcy nie były jeszcze w stanie wojny z Włochami. „Ancona” (8210 ton) pod dowództwem kpt. Pietra Massarda wiozła do Nowego Jorku 332 pasażerów, głównie emigrantów, i 173 członków załogi. Około 11.40 Valentiner dostrzegł statek we mgle i otworzył ogień, a liniowiec próbował uciec. Po zatrzymaniu wybuchła panika i część łodzi się wywróciła. O 12.35 torpeda trafiła statek, choć na pokładzie byli jeszcze ludzie, a niecałą godzinę później „Ancona” zatonęła. Zginęło 206 osób, w tym kobiety, dzieci i obywatele amerykańscy, a holownik „Pluton” z Bizerty podjął wielu rozbitków. Stany Zjednoczone zażądały 9 grudnia od Wiednia potępienia ataku, ukarania oficera i odszkodowań. Austro-Węgry odpowiedziały 29 grudnia, że dowódcę ukarano za przekroczenie instrukcji, ale winą za większość ofiar obarczyły załogę statku.",
+   "opisZrodla": "1) [A. Spindler, Der Handelskrieg mit U-Booten, t. 3, E. S. Mittler & Sohn, Berlin 1934, s. 25-30](https://archive.org/details/der-krieg-zur-see-1914-1918-der-handelskeirg-mit-u-booten-3); 2) [Affondamento del piroscafo Ancona, Difesa Online](https://en.difesaonline.it/news-forze-armate/storia/07-novembre-1915-affondamento-del-piroscafo-ancona); 3) [Nota Austro-Węgier w sprawie „Ancony”, Foreign Relations of the United States, 1915 Supplement, Office of the Historian](https://history.state.gov/historicaldocuments/frus1915Supp/d909); 4) [Relacja prefekta Bizerty, Foreign Relations of the United States, 1915 Supplement, Office of the Historian](https://history.state.gov/historicaldocuments/frus1915Supp/d864)",
+   "opisUwagi": "Według relacji świadków z Bizerty strzelano także po zatrzymaniu statku, czemu zaprzeczyła nota austro-węgierska."
+  },
+  {
+   "id": "iw146-1-13",
+   "typ": "znacznik",
+   "nr": "146.1.13",
+   "nazwa": "Zatopienie liniowca „Persia”",
+   "data": "30 grudnia 1915 r.",
+   "lat": 34.017,
+   "lng": 26,
+   "symbol": "zatopienie",
+   "kolor": "#40c4ff",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Dnia 30 grudnia 1915 r. brytyjski liniowiec „Persia” został storpedowany i zatonął na południe od Krety. Ataku dokonał niemiecki okręt podwodny, który zwalczał żeglugę na drodze do Kanału Sueskiego. Był to U-38 kpt. mar. Maxa Valentinera. „Persia” (7974 tony) linii P&O płynęła bez eskorty z Tilbury do Bombaju (dziś Mumbaj) i miała na rufie jedno działo. Dowodził nią kpt. W. H. S. Hall, a w Marsylii i na Malcie zmieniła się część pasażerów. Około 13.10, podczas obiadu, drugi oficer Harold Wood zobaczył ślad torpedy tuż przy burcie. Po trafieniu wybuchł kocioł, statek przewrócił się na lewą burtę i zatonął w pięć minut, więc spuszczono tylko pięć lub sześć łodzi. Rozbitków podjęły trawler, okręt „Mallow” i parowiec „Ningchow”, który znalazł jedną z łodzi po około 32 godzinach. Zginęły 334 osoby, w tym kpt. Hall, konsul amerykański w Adenie McNeely oraz Eleanor Thornton, sekretarka ocalałego lorda Johna Montagu. Niemcy i Austro-Węgry oświadczyły Stanom Zjednoczonym, że ich okręty nie zgłosiły takiego zatopienia, choć Waszyngton uznał, że statek zniszczył okręt podwodny.",
+   "opisZrodla": "1) [A. Hurd, The Merchant Navy, t. 2, John Murray, Londyn 1924, s. 198-206](https://archive.org/details/merchantnavy02hurduoft); 2) [SS Persia and SS Clan Macfarlane, MaritimeQuest](https://maritimequest.com/daily_event_archive/2008/12_dec/30_ss_persia_and_ss_clan_macfarlane.htm); 3) [Oświadczenia Niemiec i Austro-Węgier o „Persii”, Foreign Relations of the United States, 1916 Supplement, Office of the Historian](https://history.state.gov/historicaldocuments/frus1916Supp/d211); 4) [Pomnik Eleanor Thornton (M1265), Royal Museums Greenwich](https://memorials.rmg.co.uk/m1265/)",
+   "opisUwagi": "Liczba ofiar w źródłach waha się od 334 do 343."
+  },
+  {
+   "id": "iw146-1-14",
+   "typ": "znacznik",
+   "nr": "146.1.14",
+   "nazwa": "Zatopienie transportowca „Provence II”",
+   "data": "26 lutego 1916 r.",
+   "lat": 35.9,
+   "lng": 22.6,
+   "symbol": "zatopienie",
+   "kolor": "#40c4ff",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Dnia 26 lutego 1916 r. niemiecki okręt podwodny U-35 zatopił na południe od Grecji, koło wyspy Cerigo (dziś Kithira), francuski krążownik pomocniczy „Provence II”. Okręt od kilku dni szukał na zachód od Krety transportów z wojskiem i materiałem dla frontu w Salonikach. Dowodził nim kpt. mar. Lothar von Arnauld de la Perière. „Provence II” (13 753 tony), przed wojną liniowiec „La Provence” na trasie z Hawru do Nowego Jorku, płynęła z Tulonu do Salonik. Na pokładzie był batalion 3. Pułku Piechoty Kolonialnej, a okrętem dowodził kpt. Vesco. Po trafieniu torpedą statek szybko się przechylił, a woda dotarła do kotłów, które wybuchały. Według ocalałego posła Bokanowskiego dowódca został na mostku i pożegnał żołnierzy, a okrzyk „Vive la France” rozległ się tuż przed zatonięciem. Brytyjski patrolowiec i francuski torpedowiec podjęły rozbitków dopiero po około 18 godzinach. Zginęło około 990 żołnierzy i marynarzy, choć liczba zaokrętowanych nie jest pewna. Była to jedna z największych francuskich strat na morzu w tej wojnie i pokazała, jak zagrożone są transporty na Bałkany.",
+   "opisZrodla": "1) [A. Spindler, Der Handelskrieg mit U-Booten, t. 3, E. S. Mittler & Sohn, Berlin 1934, s. 40-43](https://archive.org/details/der-krieg-zur-see-1914-1918-der-handelskeirg-mit-u-booten-3); 2) [La Provence, uboat.net (baza strat żeglugi 1914-1918)](https://uboat.net/wwi/ships_hit/3447.html); 3) [Loss of the Provence. A Survivor’s Story, „Dominion”, 8 marca 1916, s. 5, Papers Past](https://dynamic-rsnz.natlib.govt.nz/newspapers/DOM19160308.2.25.8)"
+  },
+  {
+   "id": "iw146-1-15",
+   "typ": "znacznik",
+   "nr": "146.1.15",
+   "nazwa": "Storpedowanie „Sussex” i obietnica Niemiec",
+   "data": "24 marca - 4 maja 1916 r.",
+   "lat": 50.7,
+   "lng": 1.183,
+   "symbol": "pioro",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Od 24 marca do 4 maja 1916 r. trwał kryzys między Stanami Zjednoczonymi a Niemcami po storpedowaniu na kanale La Manche francuskiego parowca pasażerskiego „Sussex”. Statek (1353 tony) płynął z Folkestone do Dieppe z ponad 320 pasażerami. Niemiecki okręt podwodny UB-29 por. mar. Herberta Pustkuchena strzelił o 15.55 czasu niemieckiego bez ostrzeżenia, bo dowódca wziął parowiec za okręt wojenny. Wybuch urwał dziób aż do masztu, lecz „Sussex” utrzymał się na wodzie i trafił do Boulogne. Według danych amerykańskich zginęło lub odniosło rany około 80 osób, w tym obywatele Stanów Zjednoczonych. Berlin początkowo zaprzeczał, lecz śledczy znaleźli we wraku części niemieckiej torpedy. Prezydent Woodrow Wilson zagroził 20 kwietnia zerwaniem stosunków, jeśli Niemcy nie zmienią metod walki. Dnia 4 maja sekretarz stanu Gottlieb von Jagow odpowiedział, że statki handlowe nie będą zatapiane bez ostrzeżenia i ratowania ludzi, o ile nie uciekają lub nie stawiają oporu. Niemcy zastrzegły jednak „pełną swobodę decyzji”, gdyby Wielka Brytania nie przestrzegała prawa morskiego. Dowódca floty, adm. Reinhard Scheer, odwołał wtedy okręty podwodne z walki z żeglugą wokół Anglii.",
+   "opisZrodla": "1) [A. Spindler, Der Handelskrieg mit U-Booten, t. 3, E. S. Mittler & Sohn, Berlin 1934, s. 124-147](https://archive.org/details/der-krieg-zur-see-1914-1918-der-handelskeirg-mit-u-booten-3); 2) [A. Hurd, The Merchant Navy, t. 2, John Murray, Londyn 1924, s. 303-305](https://archive.org/details/merchantnavy02hurduoft); 3) [R. Scheer, Germany's High Sea Fleet in the World War, Cassell, Londyn 1920, s. 241-242](https://archive.org/details/germanyshighsea00schegoog); 4) [Nota niemiecka z 4 maja 1916, Foreign Relations of the United States, 1916 Supplement, Office of the Historian](https://history.state.gov/historicaldocuments/frus1916Supp/d337); 5) [Nota niemiecka z 8 maja 1916, Foreign Relations of the United States, 1916 Supplement, Office of the Historian](https://history.state.gov/historicaldocuments/frus1916Supp/d346)"
+  },
+  {
+   "id": "iw146-1-20",
+   "typ": "znacznik",
+   "nr": "146.1.20",
+   "nazwa": "Zatopienie transportowca „Principe Umberto”",
+   "data": "8 czerwca 1916 r.",
+   "lat": 40.28,
+   "lng": 19.07,
+   "symbol": "zatopienie",
+   "kolor": "#40c4ff",
+   "panstwa": [
+    "Austro-Węgry"
+   ],
+   "opis": "Wieczorem 8 czerwca 1916 r. austro-węgierski okręt podwodny U-5 zatopił w Cieśninie Otranto, około 15 mil od przylądka Linguetta w Albanii, włoski transportowiec „Principe Umberto”. Statek przewoził z Valony (dziś Vlorë) do Tarentu żołnierzy 55. Pułku Piechoty z Brygady „Marche”. Atakiem kierował por. mar. Friedrich Schlosser. Przed wojną był to parowiec pasażerski towarzystwa Navigazione Generale Italiana, zbudowany w Palermo, a po przystąpieniu Włoch do wojny zarekwirowała go armia. Na pokład weszły dowództwo pułku, dwa bataliony i część trzeciego, a statkiem dowodził kpt. Giuseppe Sartorio. Konwój, w którym płynął też transportowiec „Ravenna”, wypłynął około dziewiętnastej, a „Principe Umberto” osłaniały niszczyciele „Pontiere” i „Espero”. Torpeda trafiła go około 20.54, po czym statek zatonął w ciągu kilku minut, niemal pionowo. Uratowano około 895 osób, a „Ravenna” dopłynęła do Tarentu 10 czerwca. Zginęło 1926 ludzi, w tym 52 oficerów, 1764 żołnierzy i 110 marynarzy, a ciała wyrzucone na brzeg pochowano koło Valony i później przeniesiono do Bari. Liczba zabitych przewyższyła straty „Titanica” (1517 osób), a wrak odnaleziono dopiero w 2022 r. na głębokości 930 metrów.",
+   "opisZrodla": "1) [M. Gemignani, Navi italiane per sempre a Valona, Valona 2021, s. 64-75](https://tirana.aics.gov.it/wp-content/uploads/2024/09/Navi-italiane-per-sempre-a-Valona.pdf); 2) [S. Aluisini, artykuł o „Principe Umberto”, „Gazzetta della Spezia”, wrzesień 2014](https://www.brindisiweb.it/storia/doc/gazzetta_laspezia_set2014.pdf); 3) [Wreck discovery from the First World War: Principe Umberto, taucher.net](https://taucher.net/diveinside-wreck_discovery_from_the_first_world_war__principe_umberto-kaz8787)"
+  },
+  {
+   "id": "iw146-1-16",
+   "typ": "ruch",
+   "nr": "146.1.16",
+   "nazwa": "Podwodny statek handlowy „Deutschland” → Baltimore i z powrotem",
+   "data": "23 czerwca - 23 sierpnia 1916 r.",
+   "pkt": [
+    [
+     54.18,
+     7.89
+    ],
+    [
+     60,
+     -2.5
+    ],
+    [
+     36.93,
+     -76
+    ],
+    [
+     39.27,
+     -76.58
+    ],
+    [
+     59.8,
+     -5
+    ],
+    [
+     53.85,
+     8.1
+    ]
+   ],
+   "kolor": "#ffd600",
+   "rodzajRuchu": "zaopatrzenie",
+   "grubosc": 5,
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Od 23 czerwca do 23 sierpnia 1916 r. niemiecki podwodny statek handlowy „Deutschland” popłynął z Helgolandu do Baltimore i wrócił do ujścia Wezery. Miał ominąć brytyjską blokadę i przywieźć surowce, a zbudowała go spółka założona przez bremeńskiego kupca Alfreda Lohmanna. Nieuzbrojoną jednostką dowodził kpt. Paul König, wcześniej kapitan liniowców Norddeutscher Lloyd, z około 29 ludźmi załogi. Z Bremy wypłynęła 14 czerwca i przez dziewięć dni czekała koło Helgolandu, by zmylić przeciwnika. Potem okrążyła Szkocję od północy, a po Atlantyku płynęła głównie na powierzchni, zanurzając się na widok dymu. W nocy z 8 na 9 lipca minęła przylądek Henry i weszła do zatoki Chesapeake, gdzie czekał holownik „Timmins”. W Baltimore wyładowała 750 ton barwników i chemikaliów wartych około miliona dolarów, a zabrała kauczuk, nikiel i cynę. Alianci żądali, by traktować ją jak okręt wojenny, lecz władze amerykańskie uznały ją za statek handlowy. Wypłynęła 1 sierpnia, przeszła zanurzona pod okrętami czekającymi za granicą wód terytorialnych i dotarła bez strat do domu. Odbyła jeszcze jeden rejs do Ameryki, a potem przebudowano ją na okręt bojowy U-155.",
+   "opisZrodla": "1) [P. König, The Voyage of the Deutschland, Hearst, Nowy Jork 1916, s. 5-7, 63-135, 164-217](https://archive.org/details/voyageofdeutschl00knuoft); 2) [Navy Department, German Submarine Activities on the Atlantic Coast of the United States and Canada, GPO, Waszyngton 1920, s. 15-18](https://archive.org/details/germansubmarinea00unitrich); 3) [A. Spindler, Der Handelskrieg mit U-Booten, t. 3, E. S. Mittler & Sohn, Berlin 1934, s. 238](https://archive.org/details/der-krieg-zur-see-1914-1918-der-handelskeirg-mit-u-booten-3); 4) [A Political Submarine, 1916, Scientific American](https://www.scientificamerican.com/blog/anecdotes-from-the-archive/a-political-submarine-1916/)",
+   "opisUwagi": "A. Spindler podaje powrót 24 sierpnia, a König i marynarka amerykańska 23 sierpnia. Liczebność załogi podawana jest od 29 do 34 osób."
+  },
+  {
+   "id": "iw146-1-17",
+   "typ": "znacznik",
+   "nr": "146.1.17",
+   "nazwa": "Zatopienie transportowca „Gallia”",
+   "data": "4 października 1916 r.",
+   "lat": 38.2,
+   "lng": 8.7,
+   "symbol": "zatopienie",
+   "kolor": "#40c4ff",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Dnia 4 października 1916 r. niemiecki okręt podwodny U-35 zatopił między Sardynią a Tunezją francuski krążownik pomocniczy „Gallia”. Okręt polował na transporty dla wojsk alianckich na Bałkanach. Dowodził nim kpt. mar. Lothar von Arnauld de la Perière, któremu została jedna torpeda. „Gallia” (14 900 ton), przed wojną liniowiec, wiozła bez eskorty około 2000 lub więcej francuskich i serbskich żołnierzy oraz artylerię i amunicję. Statek szedł zygzakiem z prędkością około 18 węzłów, co utrudniało celowanie. Torpeda wystrzelona z rury rufowej z około 800 jardów trafiła w ładownię, a wybuch amunicji zniszczył radiostację, więc nie nadano wezwania o pomoc. „Gallia” zatonęła w około 20 minut, a na przepełnionym pokładzie wybuchła panika. Ewakuacją kierował oficer Kerboul, który zginął ze statkiem, a krążownik „Châteaurenault” podjął następnego dnia 1362 rozbitków. Liczba zabitych jest niepewna, bo szacunki wahają się od około 600 do 1852 osób, a dwie łodzie dotarły same do Sardynii. Arnauld wspominał po latach, że po tym, co zobaczył w peryskopie, nie czuł radości z sukcesu.",
+   "opisZrodla": "1) [A. Spindler, Der Handelskrieg mit U-Booten, t. 3, E. S. Mittler & Sohn, Berlin 1934, s. 167-168](https://archive.org/details/der-krieg-zur-see-1914-1918-der-handelskeirg-mit-u-booten-3); 2) [L. Thomas, Raiders of the Deep, Doubleday, Doran & Co., Garden City 1928, s. 151-153](https://archive.org/details/raidersofdeep00thom); 3) [La guerre en mer, sierpień-grudzień 1916, Hydroretro, s. 3-4](https://www.hydroretro.net/etudegh/1916_la_guerre_en_mer_aout_decembre.pdf); 4) [Gallia, MaritimeQuest](https://maritimequest.com/daily_event_archive/2012/10_oct/04_gallia.htm)",
+   "opisUwagi": "L. Thomas podaje 1852 zabitych, inne opracowania od 600 do 1800; nie ma pewnego spisu osób na pokładzie."
+  },
+  {
+   "id": "iw146-1-18",
+   "typ": "znacznik",
+   "nr": "146.1.18",
+   "nazwa": "U-53 u wybrzeży Stanów Zjednoczonych",
+   "data": "7-8 października 1916 r.",
+   "lat": 40.6,
+   "lng": -69.6,
+   "symbol": "lodz-podwodna",
+   "kolor": "#40c4ff",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "W dniach 7-8 października 1916 r. niemiecki okręt podwodny U-53 wszedł do amerykańskiego portu Newport, a następnego dnia zatopił statki u wybrzeży Stanów Zjednoczonych. Miał zaatakować brytyjskie okręty, które mogły czyhać na statek podwodny „Bremen”, a potem zwalczać żeglugę według prawa pryzowego. Dowodził nim kpt. mar. Hans Rose, który wypłynął 17 września z Helgolandu. W Newport okręt stał około trzech godzin, nie brał zapasów, a zwiedzali go oficerowie i mieszkańcy. Rose odwiedził kontradmirała Alberta Gleavesa i odpłynął przed kontrolą sanitarną. Dnia 8 października koło latarniowca Nantucket zatrzymywał statki, sprawdzał papiery i puszczał neutralne bez kontrabandy, w tym amerykański „Kansan”. Zatopił brytyjskie „Strathdene”, „West Point” i „Stephano”, norweski „Christian Knudsen” i holenderski „Blommersdijk”. Załogi i pasażerowie zeszli wcześniej do łodzi, a zabrało ich 16 amerykańskich niszczycieli, więc nikt nie zginął. Brytyjczycy zarzucali Amerykanom bierność, a prezydent Woodrow Wilson dał ambasadorowi Niemiec do zrozumienia, że takich działań nie chce. Okręt wrócił 28 października po 41 dniach i 7550 milach bez uzupełniania paliwa, co było wtedy rekordem.",
+   "opisZrodla": "1) [A. Spindler, Der Handelskrieg mit U-Booten, t. 3, E. S. Mittler & Sohn, Berlin 1934, s. 238-242](https://archive.org/details/der-krieg-zur-see-1914-1918-der-handelskeirg-mit-u-booten-3); 2) [Navy Department, German Submarine Activities on the Atlantic Coast of the United States and Canada, GPO, Waszyngton 1920, s. 18-24](https://archive.org/details/germansubmarinea00unitrich); 3) [Rear Admiral Albert Gleaves…, Documentary Histories: WWI, Naval History and Heritage Command](https://www.history.navy.mil/research/publications/documentary-histories/wwi/1916/rear-admiral-albert.html); 4) [B. L. Wallin, U-boat in Newport Harbor, Online Review of Rhode Island History, 2018](https://smallstatebighistory.com/u-boat-newport-harbor)",
+   "opisUwagi": "Część depesz z 1916 r. mówiła o 6-9 zatopionych statkach; dziennik U-53 i marynarka amerykańska potwierdzają pięć."
+  },
+  {
+   "id": "iw146-1-19",
+   "typ": "znacznik",
+   "nr": "146.1.19",
+   "nazwa": "Zatopienie statku szpitalnego „Britannic”",
+   "data": "21 listopada 1916 r.",
+   "lat": 37.7,
+   "lng": 24.28,
+   "symbol": "szpital",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Dnia 21 listopada 1916 r. brytyjski statek szpitalny „Britannic” zatonął w cieśninie koło wyspy Kea na Morzu Egejskim. Miał zabrać z Mudros na Lemnos rannych i chorych żołnierzy do Anglii. Wszedł najpewniej na minę z zapory, którą pod koniec października postawił niemiecki okręt podwodny U-73 kpt. mar. Gustava Siessa. „Britannic” (48 158 ton), siostrzany statek „Titanica”, płynął bez eskorty pod dowództwem kpt. Charlesa Bartletta, a na pokładzie było ponad tysiąc osób. O 8.12 potężny wybuch rozerwał prawą burtę przy dziobie. Uszkodzone grodzie wodoszczelne i otwarte bulaje przyspieszyły zalewanie, a próba osadzenia statku na brzegu nie powiodła się. Dwie łodzie spuszczone zbyt wcześnie wciągnęły pracujące śruby, co spowodowało większość ofiar. Statek zatonął o 9.07, a rozbitków zabrały między innymi okręty „Scourge”, „Heroic” i „Foxhound” oraz greccy rybacy. Zginęło 30 osób, a ponad tysiąc ocalało, bo na statku nie było jeszcze rannych. Brytyjska komisja uznała minę za prawdopodobną, a rząd niemiecki zarzucał, że statki szpitalne wożą wojsko, czemu Londyn zaprzeczał.",
+   "opisZrodla": "1) [Hospital ship Britannic, The National Archives (Wielka Brytania)](https://blog.nationalarchives.gov.uk/hospital-ship-britannic/); 2) [Lost Liners: Britannic, PBS](https://www.pbs.org/lostliners/britannic.html); 3) [A. Spindler, Der Handelskrieg mit U-Booten, t. 3, E. S. Mittler & Sohn, Berlin 1934, s. 343-344](https://archive.org/details/der-krieg-zur-see-1914-1918-der-handelskeirg-mit-u-booten-3); 4) [Britannic, uboat.net (baza strat żeglugi 1914-1918)](https://uboat.net/wwi/ships_hit/6696.html)",
+   "opisUwagi": "Uboat.net podaje, że na pokładzie było około 40 rannych; pozostałe źródła mówią o rejsie po rannych do Mudros."
+  },
+  {
+   "id": "iw146-2-1",
+   "typ": "znacznik",
+   "nr": "146.2.1",
+   "nazwa": "Narada w Pszczynie: decyzja o wojnie bez ograniczeń",
+   "data": "9 stycznia 1917 r.",
+   "lat": 49.978,
+   "lng": 18.941,
+   "symbol": "stol",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Dnia 9 stycznia 1917 r. na naradzie w kwaterze głównej na zamku w Pszczynie cesarz Wilhelm II zgodził się na rozpoczęcie wojny podwodnej bez ograniczeń. Ententa odrzuciła wcześniej niemiecką propozycję rokowań, a armia nie widziała szans na szybkie zwycięstwo na lądzie. Za kampanią byli szef sztabu admiralicji Henning von Holtzendorff, marszałek Paul von Hindenburg i gen. Erich Ludendorff, a kanclerz Theobald von Bethmann Hollweg miał wątpliwości. Holtzendorff w memoriale z 22 grudnia 1916 r. zapewnił, że zatapianie 600 tysięcy ton miesięcznie zmusi Wielką Brytanię do pokoju w pięć miesięcy. Hindenburg uznał, że armia jest gotowa na wszystkie następstwa, także na wojnę z Ameryką, i naciskał na szybki początek. Ludendorff liczył na ulgę dla frontu zachodniego dzięki brakowi drewna i węgla w brytyjskich fabrykach amunicji. Kanclerz nazwał kampanię „ostatnią kartą” i oświadczył, że nie może sprzeciwić się ocenie wojskowych. Cesarz rozkazał zacząć 1 lutego z całą siłą i zachować plan w tajemnicy przed przeciwnikiem i neutralnymi. Flotę zawiadomiono jeszcze tego samego dnia dwoma telegramami. Założenie, że Stany Zjednoczone nie zdążą wpłynąć na wynik wojny, okazało się błędne.",
+   "opisZrodla": "1) [German Discussions Concerning Unrestricted Submarine Warfare, World War I Document Archive, Brigham Young University](https://net.lib.byu.edu/~rdh/wwi/1917/uboot.html); 2) [R. Scheer, Germany's High Sea Fleet in the World War, Cassell, Londyn 1920, s. 248-254](https://archive.org/details/germanyshighsea00schegoog); 3) [Memoriał Holtzendorffa z 22 grudnia 1916, Documentary Histories: WWI, Naval History and Heritage Command](https://history.navy.mil/research/publications/documentary-histories/wwi/1916/chief-of-the-admiral.html); 4) [H. Newbolt, Naval Operations, t. 4, Longmans, Green and Co., Londyn 1928, s. 273-274](https://archive.org/details/navaloperations04corb)"
+  },
+  {
+   "id": "iw146-2-2",
+   "typ": "znacznik",
+   "nr": "146.2.2",
+   "nazwa": "Wznowienie nieograniczonej wojny podwodnej",
+   "data": "1 lutego 1917 r.",
+   "lat": 50,
+   "lng": -6,
+   "symbol": "lodz-podwodna",
+   "kolor": "#40c4ff",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Dnia 1 lutego 1917 r. marynarka niemiecka wznowiła wojnę podwodną bez ograniczeń przeciw żegludze płynącej do państw Ententy. Do tego czasu okręty podwodne miały przeważnie zatrzymywać statki i sprawdzać papiery. Cesarz Wilhelm II wydał rozkaz trzy tygodnie wcześniej, a ambasador Johann von Bernstorff miał milczeć do ostatniej chwili. Notę wręczył amerykańskiemu sekretarzowi stanu Robertowi Lansingowi 31 stycznia o piątej po południu. Strefy zamknięte objęły wody wokół Wielkiej Brytanii, Francji i Włoch oraz wschodnią część Morza Śródziemnego. Każdy napotkany tam statek, także neutralny, mógł być zatopiony bez ostrzeżenia, a wolny był tylko wąski pas wzdłuż wybrzeży Holandii i Norwegii. Dnia 3 lutego prezydent Woodrow Wilson zerwał stosunki dyplomatyczne z Niemcami, a Bernstorff tego samego wieczoru otrzymał paszporty. Na służbie w rejonie działań było jednocześnie około 35-40 okrętów podwodnych. Straty alianckich i neutralnych statków wzrosły według Winstona Churchilla ze 181 w styczniu do 259 w lutym i 325 w marcu. Na wniosek Wilsona z początku kwietnia Stany Zjednoczone przystąpiły do wojny przeciw Niemcom.",
+   "opisZrodla": "1) [H. Newbolt, Naval Operations, t. 4, Longmans, Green and Co., Londyn 1928, s. 273-275, 346-347](https://archive.org/details/navaloperations04corb); 2) [C. E. Fayle, Seaborne Trade, t. 3, John Murray, Londyn 1924, s. 38-40](https://archive.org/details/seabornetrade03char); 3) [R. Scheer, Germany's High Sea Fleet in the World War, Cassell, Londyn 1920, s. 252-256](https://archive.org/details/germanyshighsea00schegoog); 4) [W. S. Churchill, The World Crisis 1916-1918, Thornton Butterworth, Londyn 1927, s. 360](https://archive.org/details/in.ernet.dli.2015.206774)"
+  },
+  {
+   "id": "iw146-2-3",
+   "typ": "znacznik",
+   "nr": "146.2.3",
+   "nazwa": "Zatonięcie „Mendi” z robotnikami z Afryki Południowej",
+   "data": "21 lutego 1917 r.",
+   "lat": 50.46,
+   "lng": -1.35,
+   "symbol": "katastrofa",
+   "kolor": "#ffab40",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "Dnia 21 lutego 1917 r. brytyjski transportowiec „Mendi” zatonął na południe od wyspy Wight po zderzeniu z parowcem „Darro”, a z nim zginęło ponad 600 robotników z Afryki Południowej. Wiózł do Hawru ponad 800 ludzi z Południowoafrykańskiego Korpusu Pracy Tubylców, werbowanych do pracy na tyłach frontu we Francji. Rząd premiera Louisa Bothy zgodził się na taki zaciąg na prośbę Londynu, bo nie chciał uzbrajać czarnych mieszkańców. Ochotnicy pochodzili z różnych stron kraju, między innymi z okolic Lovedale, Healdtown i Blythswood, a wielu liczyło, że wierność zostanie nagrodzona prawami politycznymi. „Mendi” wypłynął z Plymouth poprzedniego dnia pod dowództwem kpt. Henry’ego Yardleya, eskortowany przez niszczyciel „Brisk”. Około piątej rano w gęstej mgle „Darro” uderzył go z prędkością dwunastu węzłów w bok, a statek zatonął w dwadzieścia minut. Spuszczono tylko dwie łodzie, a kpt. Henry Stump z „Darro” nie wysłał na wodę swoich. Zginęło 616-618 mężczyzn z korpusu oraz około 30 członków załogi, także z Sierra Leone. Śledztwo obciążyło Stumpa za prędkość i brak pomocy, lecz stracił licencję tylko na rok. W Republice Południowej Afryki statek stał się symbolem nierównego traktowania, a jego imię nosi order za odwagę.",
+   "opisZrodla": "1) [The sinking of SS Mendi: an avoidable tragedy, The National Archives (Wielka Brytania)](https://blog.nationalarchives.gov.uk/sinking-ss-mendi-avoidable-tragedy/); 2) [The South African Native Labour Corps and the wreck of the SS Mendi, Historic England](https://historicengland.org.uk/whats-new/first-world-war-home-front/what-we-already-know/sea/ssmendi); 3) [SS Mendi, South African History Online](https://sahistory.org.za/article/ss-mendi)"
+  },
+  {
+   "id": "iw146-2-4",
+   "typ": "znacznik",
+   "nr": "146.2.4",
+   "nazwa": "Największe straty żeglugi alianckiej",
+   "data": "1-30 kwietnia 1917 r.",
+   "lat": 51,
+   "lng": -10.5,
+   "symbol": "zatopienie",
+   "kolor": "#40c4ff",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "W kwietniu 1917 r. żegluga aliancka i neutralna poniosła na wodach wokół Wielkiej Brytanii i na Morzu Śródziemnym największe miesięczne straty w tej wojnie. Trwał trzeci miesiąc kampanii podwodnej bez ograniczeń, a patrole przeciwpodwodne były za słabe, by strzec szlaków. Statki płynęły pojedynczo i skupiały się w kilku rejonach u wejść do portów, co ułatwiało okrętom podwodnym wybór celu. Do połowy miesiąca zatopiono blisko 420 tysięcy ton, a 17 kwietnia straty jeszcze wzrosły. Dnia 23 kwietnia adm. John Jellicoe, pierwszy lord morski, ostrzegł rząd, że sytuacja wymaga natychmiastowego działania. Według Charlesa Ernesta Fayle’a w całym miesiącu ubyło 881 tysięcy ton statków, z czego 847 tysięcy zatopiły okręty podwodne. Najwięcej, około 545 tysięcy ton, straciła Wielka Brytania, a z jej portów nie wracał co czwarty statek wychodzący na ocean. Niemieccy planiści liczyli na 600 tysięcy ton miesięcznie, więc ich założenia przekroczono. Amerykański kontradmirał William Sims alarmował Waszyngton, że alianci w tej chwili przegrywają wojnę. Straty skłoniły admiralicję do prób z systemem konwojów, a późniejsze miesiące nie dorównały kwietniowi.",
+   "opisZrodla": "1) [C. E. Fayle, Seaborne Trade, t. 3, John Murray, Londyn 1924, s. 90-93](https://archive.org/details/seabornetrade03char); 2) [H. Newbolt, Naval Operations, t. 4, Longmans, Green and Co., Londyn 1928, s. 378-379](https://archive.org/details/navaloperations04corb); 3) [W. S. Churchill, The World Crisis 1916-1918, Thornton Butterworth, Londyn 1927, s. 351, 360-362](https://archive.org/details/in.ernet.dli.2015.206774); 4) [W. S. Sims, The Victory at Sea, Doubleday, Page & Company, Garden City 1920, s. 43, 294](https://archive.org/details/victoryatsea00sims)",
+   "opisUwagi": "W. S. Churchill podaje łącznie 849 tys. ton, J. Jellicoe i W. Sims około 875-900 tys. ton, a C. E. Fayle 881 tys. ton z minami."
+  },
+  {
+   "id": "iw146-2-14",
+   "typ": "znacznik",
+   "nr": "146.2.14",
+   "nazwa": "Statki pułapki (Q-ships)",
+   "data": "1 stycznia 1915 r. - 31 grudnia 1918 r.",
+   "lat": 50,
+   "lng": -7.5,
+   "symbol": "statek",
+   "kolor": "#40c4ff",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "Od 1915 do 1918 r. brytyjska marynarka wysyłała na wody wokół Wysp Brytyjskich i na Morze Śródziemne statki pułapki, zwane Q-ships. Wyglądały jak zwykłe statki handlowe, lecz miały ukryte działa i załogę z marynarki. Okręty podwodne oszczędzały torpedy i często wynurzały się, by zatopić ofiarę ogniem działa. Po trafieniu część załogi udawała panikę i odpływała łodziami, a reszta czekała, aż przeciwnik podejdzie blisko. Pierwszy sukces odniósł 24 lipca 1915 r. statek „Prince Charles” por. Williama Marka-Wardlawa, który zatopił niemiecki okręt podwodny. W lutym 1917 r. „Farnborough” kmdra Gordona Campbella zniszczył okręt U-83, a dowódca dostał Krzyż Wiktorii. Niemcy nauczyli się wtedy strzelać torpedami z zanurzenia i pułapki traciły skuteczność, a w 1918 r. notowano najwyżej trzy możliwe zwycięstwa. Do służby weszło w sumie 180-193 takich statków, z których utracono 38. Przypisuje się im zatopienie około 15 okrętów podwodnych, ale rejestry są przybliżone. Sprawa „Baralonga” pokazała zarazem, że ukrywanie uzbrojenia pod cudzą flagą budziło sprzeciw, a Niemcy uzasadniali nim zatapianie bez ostrzeżenia.",
+   "opisZrodla": "1) [E. K. Chatterton, Q-Ships and Their Story, Sidgwick & Jackson, Londyn 1922, s. 15-16, 24-28](https://archive.org/details/qshipstheirstory00chatuoft); 2) [Pantomime at Sea: Q-ships in the First World War, The Western Front Association](https://www.westernfrontassociation.com/world-war-i-articles/pantomime-at-sea-q-ships-in-the-first-world-war/); 3) [British Special Service or Q-Ships, Naval-History.Net](https://naval-history.net/WW1NavyBritishQships.htm); 4) [W. S. Churchill, The World Crisis 1916-1918, Thornton Butterworth, Londyn 1927, s. 353-354](https://archive.org/details/in.ernet.dli.2015.206774); 5) [A. Spindler, Der Handelskrieg mit U-Booten, t. 2, E. S. Mittler & Sohn, Berlin 1933, s. 251-255](https://archive.org/details/der-krieg-zur-see-1914-1918-der-handelskriek-mit-u-booten-book-2-ver-1.0)"
+  },
+  {
+   "id": "iw146-2-5",
+   "typ": "znacznik",
+   "nr": "146.2.5",
+   "nazwa": "Zatopienie transportowca „Transylvania”",
+   "data": "4 maja 1917 r.",
+   "lat": 44.21,
+   "lng": 8.46,
+   "symbol": "zatopienie",
+   "kolor": "#40c4ff",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Dnia 4 maja 1917 r. niemiecki okręt podwodny U-63 zatopił koło przylądka Vado w Zatoce Genueńskiej brytyjski transportowiec „Transylvania”. Statek wiózł z Marsylii do Aleksandrii około 3000 żołnierzy dla wojsk na Bliskim Wschodzie. Atakujący ścigał transporty na włoskim wybrzeżu, a w pobliżu zatonął poprzedniego dnia parowiec „Washington”. Osłonę stanowiły japońskie niszczyciele „Matsu” i „Sakaki” z zespołu kontradmirała K. Satō, który od kwietnia pomagał aliantom na Morzu Śródziemnym. „Transylvania” szła zygzakiem z prędkością 14 węzłów, dwie mile od lądu. Około dziesiątej torpeda trafiła w maszynownię z lewej burty, a „Matsu” podpłynął, by zabrać ludzi. Dwadzieścia minut później torpeda skierowana na niszczyciel minęła go i uderzyła w transportowiec, który zatonął przed upływem godziny od pierwszego trafienia. Japończycy, włoskie okręty patrolowe i holownik oraz łodzie statku uratowali większość żołnierzy. Zginęło około 410 wojskowych i marynarzy, w tym kapitan Breuell, a brytyjska historia oficjalna mówi o 270 osobach. Część pochowano na cmentarzu w Savonie, a pomnik wymienia 274 poległych bez znanego grobu.",
+   "opisZrodla": "1) [H. Newbolt, Naval Operations, t. 4, Longmans, Green and Co., Londyn 1928, s. 295-297](https://archive.org/details/navaloperations04corb); 2) [The Loss of the HMT Transylvania, The Western Front Association](https://www.westernfrontassociation.com/world-war-i-articles/2021/may/the-loss-of-the-hmt-transylvania/); 3) [Savona Memorial, Commonwealth War Graves Commission](https://www.cwgc.org/find-a-cemetery/cemetery/70402/)",
+   "opisUwagi": "Liczba ofiar: 270 według H. Newbolta, ponad 400 według rejestru brytyjskich grobów wojennych i Western Front Association."
+  },
+  {
+   "id": "iw146-2-6",
+   "typ": "znacznik",
+   "nr": "146.2.6",
+   "nazwa": "Początek systemu konwojów",
+   "data": "10 maja 1917 r.",
+   "lat": 36.14,
+   "lng": -5.36,
+   "symbol": "tarcza",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "Dnia 10 maja 1917 r. z Gibraltaru do Wielkiej Brytanii wyruszył pierwszy próbny konwój oceaniczny tej wojny. Admiralicja długo wahała się przed konwojami, bo obawiała się braku eskorty i trudności w trzymaniu szyku przez statki handlowe. Zmienił to wzrost strat, a admiralicja, w której pierwszym lordem morskim był adm. John Jellicoe, zgodziła się w kwietniu na próbę. Przygotował ją kpt. H. C. Lockyer, który przypłynął do Gibraltaru 7 maja i dowodził z parowca „Clan Gordon”. Konwój liczył szesnaście statków ustawionych w trzech kolumnach, a towarzyszyły mu dwa statki specjalne i trzy uzbrojone jachty. Średnia prędkość wyniosła 6,5 węzła, a sygnały i szyk okazały się znośne. Dnia 18 maja sześć niszczycieli z Devonport przejęło osłonę na podejściach do Anglii. Część statków poszła do portów zachodnich, a reszta dotarła do Plymouth 20 maja i do Downs dwa dni później. Nie stracono żadnej jednostki, a w czasie rejsu nie spotkano okrętu podwodnego. Dwa tygodnie po Gibraltarze ruszył drugi próbny konwój z Hampton Roads w Stanach Zjednoczonych, a od lata system objął regularną żeglugę przez Atlantyk.",
+   "opisZrodla": "1) [H. Newbolt, Naval Operations, t. 5, Longmans, Green and Co., Londyn 1931, s. 42-46](https://archive.org/details/in.ernet.dli.2015.279088); 2) [C. E. Fayle, Seaborne Trade, t. 3, John Murray, Londyn 1924, s. 128-131](https://archive.org/details/seabornetrade03char); 3) [J. Jellicoe, The Crisis of the Naval War, Cassell, Londyn 1920, s. 117-118](https://archive.org/details/crisisofnavalwar00jellrich); 4) [W. S. Sims, The Victory at Sea, Doubleday, Page & Company, Garden City 1920, s. 110-117](https://archive.org/details/victoryatsea00sims)",
+   "opisUwagi": "J. Jellicoe pisze o 15 statkach, C. E. Fayle o 17, a H. Newbolt o 16."
+  },
+  {
+   "id": "iw146-2-7",
+   "typ": "znacznik",
+   "nr": "146.2.7",
+   "nazwa": "Zatopienie transportowca „Tuscania”",
+   "data": "5 lutego 1918 r.",
+   "lat": 55.42,
+   "lng": -6.2,
+   "symbol": "zatopienie",
+   "kolor": "#40c4ff",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Dnia 5 lutego 1918 r. niemiecki okręt podwodny UB-77 zatopił w Kanale Północnym między Irlandią a szkocką wyspą Islay brytyjski transportowiec „Tuscania” z wojskiem amerykańskim. Statek linii Anchor (14 348 ton) płynął w czternastostatkowym konwoju HX20 z Halifaksu do Liverpoolu, który wyszedł w morze 27 stycznia. Na pokładzie było ponad 2000 żołnierzy, wielu z 20. Pułku Inżynieryjnego, i prawie 400 ludzi załogi. Okrętem podwodnym dowodził kpt. mar. Wilhelm Meyer, a konwoju pilnowały niszczyciele i patrole. Meyer wykrył zespół po piątej po południu, lecz do strzału doszedł dopiero w zapadającym zmroku. O 19.40 z odległości około 1200 metrów wystrzelił dwie torpedy, z których jedna trafiła w lewą burtę za drugim kominem. Niszczyciele „Pigeon”, „Grasshopper” i „Mosquito” zdejmowały ludzi przez około cztery godziny, a około 1500 przewieziono do Irlandii. Inne łodzie rozbiły się o skaliste brzegi Islay, gdzie miejscowi, w tym farmer Robert Morrison, przygarnęli rozbitków. Zginęło od 166 do ponad 200 osób, w tym 47 z załogi. Amerykańskie gazety przez wiele dni podawały sprzeczne listy zabitych, a Czerwony Krzyż postawił ofiarom pomnik na Islay w 1920 r.",
+   "opisZrodla": "1) [E. K. Chatterton, Danger Zone. The Story of the Queenstown Command, Rich & Cowan, Londyn 1934, s. 330](https://archive.org/details/dangerzonequeenstown); 2) [Drowned Close to Shore: The Loss of Two American Troopships in 1918, The Western Front Association](https://www.westernfrontassociation.com/world-war-i-articles/2022/january/drowned-close-to-shore-the-loss-of-two-american-troopships-in-1918/); 3) [J. Clark, Tuscania, Indiana Historical Bureau, 2022](https://blog.history.in.gov/tag/tuscania/); 4) [UB 77, uboat.net](https://uboat.net/wwi/boats/?boat=UB+77)"
+  },
+  {
+   "id": "iw146-2-8",
+   "typ": "znacznik",
+   "nr": "146.2.8",
+   "nazwa": "Północna Zapora Minowa",
+   "data": "2 marca - 26 października 1918 r.",
+   "lat": 59.5,
+   "lng": 1.5,
+   "symbol": "tarcza",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Stany Zjednoczone"
+   ],
+   "opis": "Od 2 marca do 26 października 1918 r. okręty brytyjskie i amerykańskie stawiały między Orkadami a Norwegią zagrodę minową zwaną Północną Zaporą Minową. Miała zamknąć niemieckim okrętom podwodnym drogę z Morza Północnego na Atlantyk. Pomysł zgłosiło amerykańskie biuro uzbrojenia, które opracowało w 1917 r. nową minę z antenami i liczyło koszt 125 tysięcy sztuk na 40 milionów dolarów. Amerykańskim zespołem minowym dowodził kpt. R. R. Belknap, a Brytyjczycy stawiali miny w swojej części zapory. Podczas brytyjskich prac 22 marca zatonął okręt „Gaillardia”, który ustawiał boje. Pierwsza wyprawa amerykańska wyszła 7 czerwca, a przerwy w pracy powodowały oczekiwanie na eskortę i poprawki min, które wybuchały przedwcześnie. Norwegia ogłosiła 29 września, że zaminuje własne wody terytorialne, którymi okręty podwodne omijały zaporę. Razem postawiono 70 263 miny, w tym 56 611 amerykańskich, a do ukończenia zapory zabrakło około 6400 sztuk. Marynarka amerykańska szacowała, że w zaporze zatonęło sześć okrętów podwodnych, wśród nich U-156 we wrześniu i UB-123 w październiku. Winston Churchill uważał, że skuteczności przedsięwzięcia nie da się ocenić, bo zaporę kończono dopiero przed zawieszeniem broni.",
+   "opisZrodla": "1) [Navy Department, The Northern Barrage and Other Mining Activities, GPO, Waszyngton 1920, s. 20-23, 104-124](https://archive.org/details/northernbarrageo00unitrich); 2) [W. S. Churchill, The World Crisis 1916-1918, Thornton Butterworth, Londyn 1927, s. 371-372](https://archive.org/details/in.ernet.dli.2015.206774); 3) [H. Newbolt, Naval Operations, t. 5, Longmans, Green and Co., Londyn 1931, s. 342-350](https://archive.org/details/in.ernet.dli.2015.279088)"
+  },
+  {
+   "id": "iw146-2-9",
+   "typ": "znacznik",
+   "nr": "146.2.9",
+   "nazwa": "Okręty podwodne u wybrzeży USA i Kanady",
+   "data": "maj - październik 1918 r.",
+   "lat": 41.5,
+   "lng": -68.5,
+   "symbol": "lodz-podwodna",
+   "kolor": "#40c4ff",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Od maja do października 1918 r. niemieckie okręty podwodne dalekiego zasięgu atakowały statki u wybrzeży Stanów Zjednoczonych i Kanady. Miały przerwać przybrzeżną żeglugę i zmusić Amerykanów do odwołania niszczycieli z Europy. Pierwszy był U-151, który wyszedł z Niemiec 14 kwietnia, a po nim działało jeszcze pięć takich okrętów. Marynarka amerykańska wysłała patrole i trałowce, a kanadyjska miała na wschodnim wybrzeżu tylko jedenaście jednostek, z tego pięć zdolnych do działań na otwartym morzu. U-151 zatopił 22 statki o łącznej pojemności ponad 52 tysięcy ton. Na minie U-156 zatonął 19 lipca koło Nowego Jorku krążownik „San Diego”, a dwa dni później okręt ostrzelał holownik i barki u Cape Cod. W sierpniu U-156 zdobył kanadyjski trawler „Triumph”, uzbroił go i użył do zatapiania szkunerów rybackich. U-140 zniszczył 6 sierpnia latarniowiec Diamond Shoals, a miny U-117 dosięgły pancernik „Minnesota”. Do połowy sierpnia zatopiono tam 36 żaglowców i 29 parowców, często małych, a wiele załóg ocalało w łodziach. Konwoje do Europy przeszły jednak w tym czasie przez zagrożone wody bez strat.",
+   "opisZrodla": "1) [Navy Department, German Submarine Activities on the Atlantic Coast of the United States and Canada, GPO, Waszyngton 1920, s. 7-8, 24-126](https://archive.org/details/germansubmarinea00unitrich); 2) [Canada and Antisubmarine Warfare in the First World War, The Canadian Encyclopedia](https://www.thecanadianencyclopedia.ca/en/article/canada-and-antisubmarine-warfare-in-the-first-world-war); 3) [H. Newbolt, Naval Operations, t. 5, Longmans, Green and Co., Londyn 1931, s. 341-345](https://archive.org/details/in.ernet.dli.2015.279088)"
+  },
+  {
+   "id": "iw146-2-10",
+   "typ": "znacznik",
+   "nr": "146.2.10",
+   "nazwa": "Zatopienie statku szpitalnego „Llandovery Castle”",
+   "data": "27 czerwca 1918 r.",
+   "lat": 51.3,
+   "lng": -12.5,
+   "symbol": "masakra",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Wieczorem 27 czerwca 1918 r. niemiecki okręt podwodny U-86 storpedował kanadyjski statek szpitalny „Llandovery Castle” około 116 mil na zachód od przylądka Fastnet w Irlandii. Statek (11 423 tony) wracał z Halifaksu do Liverpoolu bez rannych, był oświetlony i oznaczony czerwonymi krzyżami. Atakiem kierował kpt. mar. Helmut Patzig, który twierdził, że statek wiezie amerykańskich lotników i amunicję. Po zatonięciu, które trwało około dziesięciu minut, kazał pytać rozbitków, a potem ostrzelać łodzie z działa. Pomagali mu por. Ludwig Dithmar i por. John Boldt, a na pokładzie było 258 osób, w tym 94 z korpusu medycznego. Kapitan R. A. Sylvester i 23 inne osoby z jednej łodzi ocalały dzięki niszczycielowi „Lysander”. Zginęły 234 osoby, w tym wszystkie 14 pielęgniarek. Władze Kanady jeszcze w tym samym roku ogłosiły zeznania ocalałych. W lipcu 1921 r. niemiecki sąd w Lipsku skazał Dithmara i Boldta na cztery lata więzienia, a Patzig zbiegł i uniknął kary. Sąd odrzucił tłumaczenie rozkazem, bo zabijanie rozbitków w łodziach było oczywistym bezprawiem.",
+   "opisZrodla": "1) [Sinking of HMHS Llandovery Castle, The Canadian Encyclopedia](https://thecanadianencyclopedia.ca/en/article/sinking-of-hmhs-llandovery-castle); 2) [The sinking of the Llandovery Castle, Canadian Journal of Surgery, 2018, 61(3)](https://www.canjsurg.ca/content/61/3/155); 3) [E. K. Chatterton, Danger Zone. The Story of the Queenstown Command, Rich & Cowan, Londyn 1934, s. 361](https://archive.org/details/dangerzonequeenstown); 4) [The Sinking of the H.M.H.S. Llandovery Castle, Director of Public Information, Ottawa 1918, s. 3-15](https://archive.org/details/31761120625900)",
+   "opisUwagi": "E. K. Chatterton podaje 146 ofiar, co nie obejmuje najpewniej personelu medycznego."
+  },
+  {
+   "id": "iw146-2-11",
+   "typ": "znacznik",
+   "nr": "146.2.11",
+   "nazwa": "Zatopienie „Leinster”",
+   "data": "10 października 1918 r.",
+   "lat": 53.3,
+   "lng": -5.83,
+   "symbol": "zatopienie",
+   "kolor": "#40c4ff",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Dnia 10 października 1918 r. niemiecki okręt podwodny UB-123 zatopił na Morzu Irlandzkim, koło mielizny Kish, pocztowy parowiec „Leinster”. Statek płynął z Kingstown (dziś Dún Laoghaire) do Holyhead w Walii i przewoził pocztę, cywilów oraz żołnierzy wracających z urlopów. Okrętem podwodnym dowodził por. mar. Robert Ramm. „Leinster” był pomalowany w pasy maskujące, miał na rufie małe działo i wypłynął około dziewiątej rano. Tuż przed dziesiątą torpeda trafiła w dziób, a radiotelegrafista nadał wezwanie o pomoc. Drugi pocisk uderzył w kotłownię podczas spuszczania łodzi i statek zatonął w ciągu kilku minut. Bliźniaczy „Ulster” przekazał sygnał dalej, a po półgodzinie na miejsce dotarły niszczyciele „Lively”, „Mallard” i „Seal”. Według irlandzkiego muzeum morskiego z 771 osób ocalało 270, a nowsze badania podnoszą liczbę zabitych do 564, w tym ponad 300 żołnierzy z wielu krajów. Zginęli też kpt. William Birch i prawie wszyscy pocztowcy, a cenzura kazała przemilczeć obecność wojska na pokładzie. Prezydent Woodrow Wilson oświadczył, że rozejm nie jest możliwy, dopóki trwają ataki na statki pasażerskie, a UB-123 zaginął około tydzień później na Morzu Północnym.",
+   "opisZrodla": "1) [The sinking of the RMS Leinster, 10 October 1918, Royal Irish Academy](https://www.ria.ie/node/97474); 2) [RMS Leinster, National Maritime Museum of Ireland](https://www.mariner.ie/rms-leinster/); 3) [E. K. Chatterton, Danger Zone. The Story of the Queenstown Command, Rich & Cowan, Londyn 1934, s. 369](https://archive.org/details/dangerzonequeenstown); 4) [Navy Department, The Northern Barrage and Other Mining Activities, GPO, Waszyngton 1920, s. 125 (errata)](https://archive.org/details/northernbarrageo00unitrich)",
+   "opisUwagi": "E. K. Chatterton podaje tylko 176 zabitych; wojskowe ofiary utajniała cenzura."
+  },
+  {
+   "id": "iw146-2-12",
+   "typ": "znacznik",
+   "nr": "146.2.12",
+   "nazwa": "Niemcy przerywają atakowanie statków pasażerskich",
+   "data": "20 października 1918 r.",
+   "lat": 52.517,
+   "lng": 13.38,
+   "symbol": "telegram",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Dnia 20 października 1918 r. rząd Niemiec powiadomił prezydenta Stanów Zjednoczonych Woodrowa Wilsona, że okręty podwodne nie będą już torpedować statków pasażerskich. Trwała wymiana not o rozejmie, a Wilson napisał 14 października, że zawieszenie broni nie jest możliwe, dopóki Niemcy zatapiają takie statki i ich łodzie ratunkowe. Kanclerz Max von Baden i jego gabinet przyjęli ten warunek 19 października mimo sprzeciwu naczelnego dowództwa. Notę podpisał sekretarz stanu Wilhelm Solf, a do Waszyngtonu przekazała ją Szwajcaria. Berlin zaprzeczył, by marynarka celowo niszczyła łodzie z rozbitkami, i zaproponował zbadanie zarzutów przez komisje neutralne. Zastrzegł też, że rozkaz może nie dotrzeć do wszystkich okrętów na morzu przed ich powrotem. Dnia 21 października szef sztabu admiralicji, adm. Reinhard Scheer, odwołał okręty podwodne z walki z żeglugą. Oznaczało to w praktyce koniec kampanii handlowej, rozpoczętej w pełni w lutym 1917 r. Flota dostała zarazem rozkaz przygotowania wyprawy przeciw Brytyjczykom, do której okręty podwodne były potrzebne. Wilson odpowiedział 23 października, że rozejm musi uniemożliwić Niemcom wznowienie walki.",
+   "opisZrodla": "1) [R. Scheer, Germany's High Sea Fleet in the World War, Cassell, Londyn 1920, s. 348-353](https://archive.org/details/germanyshighsea00schegoog); 2) [20. Oktober 1918, Revolutionskalender, Deutscher Bundestag](https://www.bundestag.de/dokumente/textarchiv/1918-10-20-revolutionskalender-18-201018-569860); 3) [Nota niemiecka z 20 października 1918, Foreign Relations of the United States, 1918 Supplement 1, Office of the Historian](https://history.state.gov/historicaldocuments/frus1918Supp01v01/d326); 4) [International Notes: Diplomatic Notes, „Proceedings”, U.S. Naval Institute, listopad 1918](https://www.usni.org/magazines/proceedings/1918/november/international-notes-diplomatic-notes)"
+  },
+  {
+   "id": "iw146-2-13",
+   "typ": "znacznik",
+   "nr": "146.2.13",
+   "nazwa": "Bilans wojny podwodnej",
+   "data": "1 sierpnia 1914 r. - 11 listopada 1918 r.",
+   "lat": 50.5,
+   "lng": -9,
+   "symbol": "waga",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "W latach 1914-1918 niemieckie okręty podwodne zatapiały statki na Atlantyku, morzach europejskich i u wybrzeży Ameryki, a 11 listopada 1918 r. można było podsumować tę kampanię. Przed wojną Niemcy miały tylko około 28 takich okrętów i nie planowały ich do walki z handlem. Do zmiany skłoniły je brytyjska blokada i brak przewagi na powierzchni morza. Kolejne rządy najpierw kampanię ograniczały, a w lutym 1917 r. zniosły większość ograniczeń. W 1915 r. okręty podwodne zatopiły około 749 tysięcy ton statków brytyjskich, w 1916 r. 889 tysięcy, a w 1917 r. ponad 3,3 miliona ton. W 1918 r. liczba ta spadła do 1,67 miliona ton, bo alianci wprowadzili konwoje, zapory minowe i ofensywne patrole. Według brytyjskiego historyka Charlesa Ernesta Fayle’a okręty podwodne zatopiły w sumie 11,15 miliona ton, a niemieckie opracowanie Maxa Schwartego podaje 16 milionów ton. Z około 370 wcielonych okrętów Niemcy stracili 178 w walce, a z ich załóg zginęło 5087 marynarzy. W zatopieniach zginęło według uboat.net około 15 tysięcy ludzi. Kampania nie zmusiła Wielkiej Brytanii do pokoju, lecz przyczyniła się do przystąpienia Stanów Zjednoczonych do wojny.",
+   "opisZrodla": "1) [C. E. Fayle, Seaborne Trade, t. 3, John Murray, Londyn 1924, s. 465-466](https://archive.org/details/seabornetrade03char); 2) [M. Schwarte (red.), Der große Krieg 1914-1918, t. 4: Der Seekrieg, J. A. Barth, Lipsk 1922, s. 287-288](https://archive.org/details/grosserriegvierterband); 3) [The U-boat War in World War One, cz. 6, uboat.net](https://uboat.net/history/wwi/part6.htm); 4) [W. S. Churchill, The World Crisis 1916-1918, Thornton Butterworth, Londyn 1927, s. 361-374](https://archive.org/details/in.ernet.dli.2015.206774)",
+   "opisUwagi": "Tonaż zależy od sposobu liczenia: dane brytyjskie mówią o 11,15 mln ton, uboat.net o ponad 12 mln, a niemieckie o 16 mln."
+  }
+ ],
+ "kroki": [
+  {
+   "typ": "kamera",
+   "srodek": [
+    47.2,
+    1.4
+   ],
+   "zoom": 4.7,
+   "lot": 0,
+   "kalendarz": false
+  },
+  {
+   "typ": "plansza",
+   "styl": "czolowka",
+   "autor": "I wojna światowa · rozdział 26",
+   "tytul": "Blokada i wojna podwodna",
+   "podtytul": "sierpień 1914 - lipiec 1919",
+   "tekst": "Wielka Brytania odcina Niemcy od morza. Niemcy odpowiadają okrętami podwodnymi i w końcu wciągają do wojny Amerykę.",
+   "rozdzial": "Wstęp",
+   "kalendarz": false,
+   "wazna": true,
+   "en": {
+    "autor": "World War I · chapter 26",
+    "tytul": "The blockade and the submarine war",
+    "podtytul": "August 1914 – July 1919",
+    "tekst": "Britain cuts Germany off from the sea. Germany answers with submarines and in the end draws America into the war.",
+    "rozdzial": "Introduction"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "wwi-belgia-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "wwi-luksemburg-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "wwi-serbia-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "wwi-ober-ost-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "irak-1-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "persja-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "dodekanez-okupacja-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "dom-20-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-21-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "dk-3901-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "dep-395-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "at-bih-aneksja-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "finlandia-ksiestwo-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-338-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "cypr-2-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "ok-651-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "it-620-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "fr-615-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "fr-616-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "fr-600-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "es-602-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "es-610-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-690-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Od blokady do obietnicy z „Sussex”",
+   "podtytul": "1914–1916",
+   "tekst": "Pierwsze torpedy topią okręty wojenne, potem statki pasażerskie.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "morze",
+   "en": {
+    "tytul": "From the blockade to the “Sussex” pledge",
+    "podtytul": "1914–1916",
+    "tekst": "The first torpedoes sink warships, and then passenger ships."
+   }
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    48.4,
+    5.3
+   ],
+   "zoom": 4.4,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw146-1-1",
+   "tekst": "Brytyjska blokada odcina Niemcy od dostaw. Przywóz spada do jednej piątej, a ofiary głodu liczy się w setkach tysięcy.",
+   "kalendarz": "1 sierpnia 1914",
+   "zoom": 4.8,
+   "wazna": true,
+   "en": {
+    "tytul": "The British naval blockade of Germany",
+    "tekst": "The British blockade cuts off supplies to Germany. Imports fall to a fifth, and hunger claims hundreds of thousands of victims.",
+    "notatka": "Ask: is a food blockade a weapon against soldiers or against civilians?"
+   },
+   "odglosy": "morze",
+   "notatka": "Zapytaj: czy blokada żywności to broń, która uderza w żołnierzy, czy w cywilów?"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/DisturbiosPorHambreEnBerl%C3%ADn.png?width=1280",
+   "tytul": "Splądrowany sklep w Berlinie",
+   "podpis": "Zamieszki głodowe, 1918 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:DisturbiosPorHambreEnBerl%C3%ADn.png",
+   "en": {
+    "tytul": "A looted shop in Berlin",
+    "podpis": "Food riots, 1918."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw146-1-2",
+   "tekst": "U-21 trafia torpedą krążownik „Pathfinder”. Okręt tonie w ciągu czterech minut.",
+   "kalendarz": "5 września 1914",
+   "zoom": 5.3,
+   "odglosy": "morze",
+   "en": {
+    "tytul": "U-21 sinks the “Pathfinder”",
+    "tekst": "U-21 torpedoes the cruiser “Pathfinder”. The ship sinks within four minutes."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw146-1-3",
+   "tekst": "U-9 zatapia rano trzy brytyjskie krążowniki. Ginie prawie 1460 ludzi.",
+   "kalendarz": "22 września 1914",
+   "zoom": 5.3,
+   "wazna": true,
+   "en": {
+    "tytul": "U-9 sinks three British cruisers",
+    "tekst": "In one morning U-9 sinks three British cruisers. Almost 1,460 men die.",
+    "licznik": {
+     "przed": "almost",
+     "opis": "sailors killed"
+    }
+   },
+   "licznik": {
+    "przed": "prawie",
+    "do": 1460,
+    "opis": "zabitych marynarzy"
+   },
+   "efekt": "wybuch"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/U9Submarine.jpg?width=1280",
+   "tytul": "Niemiecki okręt podwodny",
+   "podpis": "Zdjęcie z 1914 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:U9Submarine.jpg",
+   "en": {
+    "tytul": "A German submarine",
+    "podpis": "Photograph of 1914."
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Capt._Weddigen_%26_crew_of_%22U-9%22_LCCN2014703470.jpg?width=1280",
+   "tytul": "Kapitan Weddigen i załoga U-9",
+   "podpis": "1914 r.",
+   "zrodlo": "Bain News Service, publisher · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Capt._Weddigen_%26_crew_of_%22U-9%22_LCCN2014703470.jpg",
+   "en": {
+    "tytul": "Captain Weddigen and the crew of U-9",
+    "podpis": "1914."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw146-1-4",
+   "tekst": "U-17 zatrzymuje „Glitrę” i daje załodze dziesięć minut na zejście do łodzi. Nikt nie ginie.",
+   "kalendarz": "20 października 1914",
+   "zoom": 5.3,
+   "en": {
+    "tytul": "The sinking of the “Glitra”, the first merchant ship",
+    "tekst": "U-17 stops the “Glitra” and gives its crew ten minutes to get into the boats. Nobody dies."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw146-1-5",
+   "tekst": "U-24 trafia nocą pancernik „Formidable” dwiema torpedami. Ginie 547 ludzi.",
+   "kalendarz": "1 stycznia 1915",
+   "zoom": 5.3,
+   "en": {
+    "tytul": "The sinking of the battleship “Formidable”",
+    "tekst": "At night U-24 hits the battleship “Formidable” with two torpedoes. 547 men die."
+   },
+   "odglosy": "morze"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw146-1-6",
+   "tekst": "Niemcy ogłaszają strefę wojenną wokół Wysp Brytyjskich. Od 18 lutego chcą tam niszczyć każdy wrogi statek handlowy.",
+   "kalendarz": "4 lutego 1915",
+   "zoom": 4.8,
+   "wazna": true,
+   "portret": "media/portret-os-theobald-von-bethmann-hollweg.jpg",
+   "portretPodpis": "Theobald von Bethmann Hollweg, kanclerz Niemiec",
+   "portretZrodlo": "Internet Archive Book Images · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Theobald_von_Bethmann_Hollweg_by_E._Bieber.jpg",
+   "en": {
+    "tytul": "Germany declares a war zone around the British Isles",
+    "tekst": "Germany declares a war zone around the British Isles. From 18 February it means to destroy every enemy merchant ship there.",
+    "portretPodpis": "Theobald von Bethmann Hollweg, chancellor of Germany"
+   }
+  },
+  {
+   "typ": "pytanie",
+   "pytanie": "Na liniowcu „Lusitania” płyną także Amerykanie. Co zrobią USA po jego zatopieniu?",
+   "odpowiedzi": [
+    "Od razu wypowiedzą wojnę",
+    "Nic nie powiedzą",
+    "Zaprotestują, ale nie wejdą do wojny"
+   ],
+   "poprawna": 2,
+   "wyjasnienie": "Wilson wysyła noty. Do wojny Stany Zjednoczone przystępują dopiero dwa lata później.",
+   "kalendarz": false,
+   "en": {
+    "pytanie": "There are Americans aboard the liner “Lusitania” too. What will the USA do after it is sunk?",
+    "odpowiedzi": [
+     "Declare war at once",
+     "Say nothing",
+     "Protest, but stay out of the war"
+    ],
+    "wyjasnienie": "Wilson sends notes. The United States enters the war only two years later."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw146-1-7",
+   "tekst": "U-28 torpeduje „Falabę”, gdy ludzie są jeszcze na pokładzie. Giną 104 osoby.",
+   "kalendarz": "28 marca 1915",
+   "kamera": true,
+   "zoom": 5.7,
+   "en": {
+    "tytul": "The sinking of the “Falaba”",
+    "tekst": "U-28 torpedoes the “Falaba” while people are still on board. 104 people die."
+   },
+   "efekt": "wybuch"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw146-1-8",
+   "tekst": "U-20 trafia „Lusitanię” jedną torpedą. Ginie 1198 osób, w tym 128 Amerykanów.",
+   "kalendarz": "7 maja 1915",
+   "zoom": 6.1,
+   "wazna": true,
+   "odglosy": "morze",
+   "en": {
+    "tytul": "The sinking of the “Lusitania”",
+    "tekst": "U-20 hits the “Lusitania” with a single torpedo. 1,198 people die, 128 of them Americans.",
+    "licznik": {
+     "opis": "dead"
+    }
+   },
+   "muzyka": "zalobna",
+   "efekt": "wybuch",
+   "reflektor": true,
+   "licznik": {
+    "do": 1198,
+    "opis": "ofiar"
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv_DVM_10_Bild-23-61-17%2C_Untergang_der_%22Lusitania%22.jpg?width=1280",
+   "tytul": "Zatonięcie „Lusitanii”",
+   "podpis": "Rysunek z epoki. To wyobrażenie artysty, nie zdjęcie.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "link": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_DVM_10_Bild-23-61-17,_Untergang_der_%22Lusitania%22.jpg",
+   "en": {
+    "tytul": "The sinking of the Lusitania",
+    "podpis": "A drawing from the period. This is the artist's vision, not a photograph."
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "cytat",
+   "tekst": "Istnieje coś takiego jak człowiek zbyt dumny, by się bić.",
+   "autor": "Woodrow Wilson",
+   "funkcja": "prezydent USA, trzy dni po zatopieniu „Lusitanii”",
+   "data": "10 maja 1915 r.",
+   "zrodlo": "za: Wikipedia, „Sinking of the RMS Lusitania”; tłumaczenie własne",
+   "kalendarz": false,
+   "en": {
+    "tekst": "There is such a thing as a man being too proud to fight.",
+    "autor": "Woodrow Wilson",
+    "funkcja": "US president, three days after the sinking of the Lusitania",
+    "zrodlo": "quoted in Wikipedia, “Sinking of the RMS Lusitania”"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw146-1-9",
+   "tekst": "U-24 torpeduje bez ostrzeżenia liniowiec „Arabic”. Giną 44 osoby, w tym dwoje Amerykanów.",
+   "kalendarz": "19 sierpnia 1915",
+   "zoom": 5.9,
+   "en": {
+    "tytul": "The sinking of the “Arabic”",
+    "tekst": "U-24 torpedoes the liner “Arabic” without warning. 44 people die, including two Americans."
+   },
+   "muzyka": "glowna"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw146-1-10",
+   "tekst": "Załoga „Baralonga” zabija rozbitków z U-27. Niemcy żądają procesu, lecz nikt nie zostaje osądzony.",
+   "kalendarz": "19 sierpnia 1915",
+   "zoom": 5.8,
+   "en": {
+    "tytul": "The “Baralong” affair",
+    "tekst": "The crew of the “Baralong” kills survivors of U-27. Germany demands a trial, but nobody is ever tried.",
+    "notatka": "A difficult topic: a crime on the winning side. Why was nobody put on trial?"
+   },
+   "notatka": "Trudny temat: zbrodnia po stronie, która wygrała. Dlaczego nikt nie stanął przed sądem?"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw146-1-11",
+   "tekst": "Niemcy wycofują okręty podwodne z kanału La Manche i zachodnich wybrzeży Anglii, by nie zrywać z Ameryką.",
+   "kalendarz": "18 września 1915",
+   "zoom": 5.7,
+   "portret": "media/portret-os-alfred-von-tirpitz.jpg",
+   "portretPodpis": "Alfred von Tirpitz, wielki admirał, sekretarz stanu marynarki",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_134-C1743,_Alfred_von_Tirpitz.jpg",
+   "en": {
+    "tytul": "Germany limits the submarine war",
+    "tekst": "Germany withdraws its submarines from the English Channel and England's western coast, so as not to break with America.",
+    "portretPodpis": "Alfred von Tirpitz, Grand Admiral, secretary of state for the navy"
+   },
+   "odglosy": "morze"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw146-1-12",
+   "tekst": "U-38 pod banderą Austro-Węgier zatapia włoską „Anconę”. Ginie 206 osób.",
+   "kalendarz": "7 listopada 1915",
+   "kamera": true,
+   "zoom": 5.3,
+   "en": {
+    "tytul": "The sinking of the Italian liner “Ancona”",
+    "tekst": "Under the Austro-Hungarian flag U-38 sinks the Italian “Ancona”. 206 people die."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw146-1-13",
+   "tekst": "„Persia” tonie w pięć minut po trafieniu torpedą. Giną 334 osoby.",
+   "kalendarz": "30 grudnia 1915",
+   "zoom": 5.3,
+   "en": {
+    "tytul": "The sinking of the liner “Persia”",
+    "tekst": "The “Persia” sinks five minutes after being torpedoed. 334 people die."
+   },
+   "efekt": "wybuch"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw146-1-14",
+   "tekst": "U-35 zatapia „Provence II” z żołnierzami płynącymi do Salonik. Ginie około 990 ludzi.",
+   "kalendarz": "26 lutego 1916",
+   "zoom": 5.3,
+   "odglosy": "morze",
+   "en": {
+    "tytul": "The sinking of the troopship “Provence II”",
+    "tekst": "U-35 sinks the “Provence II” with soldiers bound for Salonika. About 990 people die."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw146-1-15",
+   "tekst": "Po ataku na „Sussex” Niemcy obiecują nie zatapiać statków handlowych bez ostrzeżenia.",
+   "kalendarz": "24 marca – 4 maja 1916",
+   "kamera": true,
+   "zoom": 4.8,
+   "wazna": true,
+   "en": {
+    "tytul": "The torpedoing of the “Sussex” and Germany's pledge",
+    "tekst": "After the attack on the “Sussex” Germany promises not to sink merchant ships without warning."
+   },
+   "efekt": "wybuch"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw146-1-20",
+   "tekst": "U-5 zatapia włoski transportowiec „Principe Umberto”. Ginie 1926 ludzi, głównie z 55. Pułku Piechoty.",
+   "kalendarz": "8 czerwca 1916",
+   "zoom": 5.3,
+   "en": {
+    "tytul": "The sinking of the troopship “Principe Umberto”",
+    "tekst": "U-5 sinks the Italian troopship “Principe Umberto”. 1,926 people die, most of them from the 55th Infantry Regiment."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw146-1-16",
+   "tekst": "Podwodny statek „Deutschland” omija blokadę. Wiezie barwniki do Baltimore, a wraca z kauczukiem, niklem i cyną.",
+   "kalendarz": "23 czerwca – 23 sierpnia 1916",
+   "kamera": "sledz",
+   "zoom": 2.5,
+   "zeton": "ciezarowka",
+   "daty": [
+    {
+     "data": "9 lipca 1916",
+     "miejsce": "przylądek Henry",
+     "gdzie": [
+      36.93,
+      -76
+     ]
+    },
+    {
+     "data": "9 lipca 1916",
+     "miejsce": "Baltimore",
+     "gdzie": [
+      39.27,
+      -76.58
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "The merchant submarine “Deutschland” → Baltimore and back",
+    "tekst": "The merchant submarine “Deutschland” slips past the blockade. It takes dyes to Baltimore and returns with rubber, nickel and tin.",
+    "daty": [
+     {
+      "miejsce": "Cape Henry"
+     },
+     {
+      "miejsce": "Baltimore"
+     }
+    ]
+   },
+   "rysowanie": 4,
+   "odglosy": "morze"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Submarine_Deutschland.png?width=1280",
+   "tytul": "Handlowy okręt podwodny „Deutschland”",
+   "podpis": "Zdjęcie z ok. 1916 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Submarine_Deutschland.png",
+   "en": {
+    "tytul": "The merchant submarine Deutschland",
+    "podpis": "Photograph of about 1916."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw146-1-17",
+   "tekst": "U-35 trafia „Gallię” z francuskimi i serbskimi żołnierzami. Uratowano 1362 osoby.",
+   "kalendarz": "4 października 1916",
+   "kamera": true,
+   "zoom": 5.3,
+   "en": {
+    "tytul": "The sinking of the troopship “Gallia”",
+    "tekst": "U-35 hits the “Gallia” with French and Serbian soldiers on board. 1,362 people are rescued."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw146-1-18",
+   "tekst": "U-53 wpływa do Newport, a następnego dnia zatapia pięć statków u wybrzeży Stanów Zjednoczonych. Nikt nie ginie.",
+   "kalendarz": "7–8 października 1916",
+   "kamera": true,
+   "zoom": 5.3,
+   "portret": "media/portret-os-albert-gleaves.jpg",
+   "portretPodpis": "Albert Gleaves, kontradmirał, dowódca niszczycieli w Newport",
+   "portretZrodlo": "Bain · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Albert_Gleaves_LCCN2014704998_(cropped).jpg",
+   "en": {
+    "tytul": "U-53 off the coast of the United States",
+    "tekst": "U-53 enters Newport, and the next day sinks five ships off the coast of the United States. Nobody dies.",
+    "portretPodpis": "Albert Gleaves, Rear Admiral, commander of the destroyers at Newport"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw146-1-19",
+   "tekst": "Statek szpitalny „Britannic” wchodzi koło Kei prawdopodobnie na minę i tonie w niespełna godzinę.",
+   "kalendarz": "21 listopada 1916",
+   "kamera": true,
+   "zoom": 4.8,
+   "en": {
+    "tytul": "The sinking of the hospital ship “Britannic”",
+    "tekst": "Off Kea the hospital ship “Britannic” probably hits a mine and sinks in less than an hour."
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Britannic_during_WWI.jpg?width=1280",
+   "tytul": "Statek szpitalny „Britannic”",
+   "podpis": "1916 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Britannic_during_WWI.jpg",
+   "en": {
+    "tytul": "The hospital ship “Britannic”",
+    "podpis": "1916."
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "bilans",
+   "tytul": "Głośne zatopienia",
+   "podtytul": "1914–1916",
+   "punkty": [
+    "22 IX 1914 | U-9 topi trzy krążowniki, ginie prawie 1460 ludzi",
+    "7 V 1915 | „Lusitania”: 1198 ofiar, w tym 128 Amerykanów",
+    "24 III 1916 | „Sussex”: około 80 zabitych i rannych",
+    "Skutek | Niemcy obiecują ostrzegać statki"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "Sinkings that shocked the world",
+    "podtytul": "1914–1916",
+    "punkty": [
+     "22 Sep 1914 | U-9 sinks three cruisers; almost 1,460 men die",
+     "7 May 1915 | The “Lusitania”: 1,198 victims, 128 of them Americans",
+     "24 Mar 1916 | The “Sussex”: about 80 killed and wounded",
+     "Result | Germany promises to warn ships"
+    ]
+   }
+  },
+  {
+   "typ": "wyczysc",
+   "zostawObszary": true
+  },
+  {
+   "typ": "rok",
+   "rok": 1917,
+   "tlo": 1917
+  },
+  {
+   "typ": "obiekt",
+   "id": "wwi-belgia-1917",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "wwi-luksemburg-1917",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "wwi-serbia-1917",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "wwi-czarnogora-1917",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "wwi-albania-1917",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "wwi-rumunia-1917",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "wwi-ober-ost-1917",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "wwi-friuli-1917",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "irak-2-1917",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "pal-1917-1917",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "dodekanez-okupacja-1917",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "dom-20-1917",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-21-1917",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "dk-3901-1917",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "dep-395-1917",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "at-bih-aneksja-1917",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-338-1917",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "cypr-2-1917",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "ok-651-1917",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "it-620-1917",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "fr-615-1917",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "fr-616-1917",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "fr-600-1917",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "es-602-1917",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Nieograniczona wojna podwodna",
+   "podtytul": "1917–1918",
+   "tekst": "Niemcy stawiają wszystko na jedną kartę. Ratunkiem okazują się konwoje.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "bitwa",
+   "en": {
+    "tytul": "Unrestricted submarine warfare",
+    "podtytul": "1917–1918",
+    "tekst": "Germany stakes everything on one card. Convoys turn out to be the rescue."
+   }
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    48.8,
+    -1
+   ],
+   "zoom": 5.6,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw146-2-1",
+   "tekst": "W Pszczynie cesarz zgadza się na wojnę podwodną bez ograniczeń. Admirał obiecuje pokonać Anglię w pięć miesięcy.",
+   "kalendarz": "9 stycznia 1917",
+   "zoom": 5.6,
+   "en": {
+    "tytul": "The Pless meeting: the decision on unrestricted warfare",
+    "tekst": "At Pless the emperor agrees to unrestricted submarine warfare. An admiral promises to defeat Britain in five months."
+   },
+   "muzyka": "napiecie"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw146-2-2",
+   "tekst": "Niemcy wznawiają wojnę podwodną bez ograniczeń. W strefach zamkniętych zatapiają statki bez ostrzeżenia.",
+   "kalendarz": "1 lutego 1917",
+   "zoom": 6.4,
+   "wazna": true,
+   "portret": "media/portret-os-wilhelm-ii-hohenzollern.jpg",
+   "portretPodpis": "Wilhelm II, cesarz Niemiec",
+   "portretZrodlo": "Studio of Thomas Heinrich Voigt · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Kaiser_Wilhelm_II_of_Germany_-_1902.jpg",
+   "en": {
+    "tytul": "Unrestricted submarine warfare resumes",
+    "tekst": "Germany resumes unrestricted submarine warfare. In the closed zones it sinks ships without warning.",
+    "portretPodpis": "Wilhelm II, German emperor"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw146-2-3",
+   "tekst": "W gęstej mgle „Darro” taranuje „Mendi”. Ginie ponad 600 robotników z Afryki Południowej.",
+   "kalendarz": "21 lutego 1917",
+   "zoom": 5.6,
+   "en": {
+    "tytul": "The “Mendi” sinks with labourers from South Africa",
+    "tekst": "In thick fog the “Darro” rams the “Mendi”. More than 600 labourers from South Africa die.",
+    "notatka": "Add: the families of the “Mendi” victims waited a long time for a memorial. Ask why."
+   },
+   "notatka": "Dodaj: rodziny ofiar „Mendi” długo czekały na upamiętnienie. Zapytaj dlaczego."
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw146-2-4",
+   "tekst": "Okręty podwodne zatapiają w jednym miesiącu 847 tysięcy ton statków. To szczyt strat w tej wojnie.",
+   "kalendarz": "1–30 kwietnia 1917",
+   "zoom": 6.4,
+   "wazna": true,
+   "odglosy": "morze",
+   "licznik": {
+    "do": 847000,
+    "opis": "ton zatopionych w jednym miesiącu"
+   },
+   "portret": "media/portret-os-john-jellicoe.jpg",
+   "portretPodpis": "John Jellicoe, admirał, pierwszy lord morski",
+   "portretZrodlo": "Richard Speaight · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:John_Jellicoe_medals.jpg",
+   "en": {
+    "tytul": "The heaviest losses of Allied shipping",
+    "tekst": "In a single month submarines sink 847,000 tons of shipping. It is the peak of losses in this war.",
+    "licznik": {
+     "opis": "tonnes sunk in one month"
+    },
+    "portretPodpis": "John Jellicoe, Admiral, First Sea Lord"
+   },
+   "efekt": "wybuch"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/The_German_U-boat_U-35_cruising_in_the_Mediterranean%2C_April_1917.jpg?width=1280",
+   "tytul": "Niemiecki okręt podwodny U-35 na Morzu Śródziemnym",
+   "podpis": "Kwiecień 1917 r.",
+   "zrodlo": "German official photographer · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:The_German_U-boat_U-35_cruising_in_the_Mediterranean,_April_1917.jpg",
+   "en": {
+    "tytul": "The German submarine U-35 in the Mediterranean",
+    "podpis": "April 1917."
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "wykres",
+   "tytul": "Rok 1917 na morzu",
+   "podtytul": "tonaż statków zatopionych przez okręty podwodne",
+   "wykres": {
+    "rodzaj": "slupki",
+    "jednostka": "tys. BRT",
+    "strony": [
+     {
+      "kolor": "#e5534b"
+     }
+    ],
+    "wiersze": [
+     "styczeń | 369",
+     "luty | 540",
+     "marzec | 594",
+     "kwiecień | 881",
+     "maj | 597",
+     "czerwiec | 688",
+     "lipiec | 558",
+     "sierpień | 512",
+     "wrzesień | 352",
+     "październik | 459",
+     "listopad | 289",
+     "grudzień | 399"
+    ],
+    "uwaga": "BRT to pojemność statku: 1 BRT to 2,83 m³."
+   },
+   "czas": 12,
+   "kalendarz": false,
+   "zrodlo": "Wikipedia, „U-boat campaign”, zestawienie miesięczne",
+   "en": {
+    "tytul": "1917 at sea",
+    "podtytul": "tonnage of ships sunk by submarines",
+    "wykres": {
+     "jednostka": "thousand GRT",
+     "wiersze": [
+      "January | 369",
+      "February | 540",
+      "March | 594",
+      "April | 881",
+      "May | 597",
+      "June | 688",
+      "July | 558",
+      "August | 512",
+      "September | 352",
+      "October | 459",
+      "November | 289",
+      "December | 399"
+     ],
+     "uwaga": "GRT is a ship's volume: 1 GRT is 2.83 m³."
+    },
+    "zrodlo": "Wikipedia, “U-boat campaign”, monthly table"
+   }
+  },
+  {
+   "typ": "pytanie",
+   "pytanie": "Wielka Brytania może zagłodzić się w kilka miesięcy. Co ją uratuje?",
+   "odpowiedzi": [
+    "Statki płynące razem pod osłoną",
+    "Tunel pod kanałem",
+    "Dostawy samolotami"
+   ],
+   "poprawna": 0,
+   "wyjasnienie": "W konwojach straty gwałtownie spadają, bo okrętom podwodnym trudniej znaleźć i zaatakować statki.",
+   "kalendarz": false,
+   "en": {
+    "pytanie": "Britain could be starved out within months. What will save it?",
+    "odpowiedzi": [
+     "Ships sailing together under escort",
+     "A tunnel under the Channel",
+     "Supplies by air"
+    ],
+    "wyjasnienie": "In convoys losses fall sharply, because submarines find it harder to find and attack ships."
+   }
+  },
+  {
+   "typ": "tymczasem",
+   "tytul": "Tymczasem…",
+   "data": "1 lutego – 30 kwietnia 1917",
+   "czas": 12,
+   "kalendarz": false,
+   "strony": [
+    {
+     "data": "1–30 kwietnia 1917",
+     "tytul": "Największe straty żeglugi alianckiej",
+     "tekst": "Okręty podwodne zatapiają w jednym miesiącu 847 tysięcy ton statków. To szczyt strat w tej wojnie.",
+     "srodek": [
+      51,
+      -10.5
+     ],
+     "zoom": 7.6,
+     "obiekty": [
+      "iw146-2-4"
+     ]
+    },
+    {
+     "data": "1 lutego 1917",
+     "tytul": "Wznowienie nieograniczonej wojny podwodnej",
+     "tekst": "Niemcy wznawiają wojnę podwodną bez ograniczeń. W strefach zamkniętych zatapiają statki bez ostrzeżenia.",
+     "srodek": [
+      50,
+      -6
+     ],
+     "zoom": 7.6,
+     "obiekty": [
+      "iw146-2-2"
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "Meanwhile…",
+    "strony": [
+     {
+      "tytul": "The heaviest losses of Allied shipping",
+      "tekst": "In a single month submarines sink 847,000 tons of shipping. It is the peak of losses in this war."
+     },
+     {
+      "tytul": "Unrestricted submarine warfare resumes",
+      "tekst": "Germany resumes unrestricted submarine warfare. In the closed zones it sinks ships without warning."
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw146-2-14",
+   "tekst": "Brytyjskie statki pułapki udają handlowe i kryją działa. Przypisuje się im około 15 zatopionych okrętów podwodnych.",
+   "kalendarz": "1 stycznia 1915",
+   "zoom": 5.6,
+   "en": {
+    "tytul": "Decoy ships (Q-ships)",
+    "tekst": "British Q-ships pose as merchantmen and hide guns. They are credited with sinking about 15 submarines."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw146-2-5",
+   "tekst": "U-63 zatapia transportowiec „Transylvania” koło Savony. Większość żołnierzy ratują Japończycy i Włosi.",
+   "kalendarz": "4 maja 1917",
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The sinking of the troopship “Transylvania”",
+    "tekst": "U-63 sinks the troopship “Transylvania” off Savona. The Japanese and Italians rescue most of the soldiers."
+   },
+   "odglosy": "morze"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw146-2-6",
+   "tekst": "Z Gibraltaru wyrusza pierwszy próbny konwój. Szesnaście statków dociera do Anglii bez strat.",
+   "kalendarz": "10 maja 1917",
+   "kamera": true,
+   "zoom": 6.4,
+   "wazna": true,
+   "en": {
+    "tytul": "The convoy system begins",
+    "tekst": "The first trial convoy leaves Gibraltar. Sixteen ships reach Britain without loss."
+   },
+   "muzyka": "nadzieja",
+   "odglosy": "morze"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/WWI_convoy_approaching_Brest.jpg?width=1280",
+   "tytul": "Konwój w drodze do Brestu",
+   "podpis": "Zdjęcie z 1 listopada 1918 r.",
+   "zrodlo": "Robert W. Neeser, U.S. Navy · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:WWI_convoy_approaching_Brest.jpg",
+   "en": {
+    "tytul": "A convoy on the way to Brest",
+    "podpis": "Photograph of 1 November 1918."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw146-2-7",
+   "tekst": "UB-77 trafia „Tuscanię” z amerykańskimi żołnierzami koło wyspy Islay. Miejscowi ratują rozbitków.",
+   "kalendarz": "5 lutego 1918",
+   "kamera": true,
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The sinking of the troopship “Tuscania”",
+    "tekst": "UB-77 hits the “Tuscania” with American soldiers on board off the island of Islay. Local people rescue the survivors."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw146-2-8",
+   "tekst": "Między Orkadami a Norwegią powstaje zapora z ponad 70 tysięcy min przeciw okrętom podwodnym.",
+   "kalendarz": "2 marca 1918",
+   "kamera": true,
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The North Sea Mine Barrage",
+    "tekst": "A barrier of more than 70,000 mines against submarines is laid between Orkney and Norway.",
+    "licznik": {
+     "opis": "mines in the barrage"
+    }
+   },
+   "licznik": {
+    "do": 70263,
+    "opis": "miny w zaporze"
+   },
+   "ostrzal": "artyleria"
+  },
+  {
+   "typ": "linia",
+   "kamera": true,
+   "pkt": [
+    [
+     59,
+     -2.4
+    ],
+    [
+     59.2,
+     0
+    ],
+    [
+     59.4,
+     2.5
+    ],
+    [
+     59.3,
+     4.9
+    ]
+   ],
+   "tytul": "Północna Zapora Minowa",
+   "data": "1918 r.",
+   "tekst": "Pole minowe od Orkadów po Norwegię ma zamknąć okrętom podwodnym drogę na Atlantyk.",
+   "gdzie": [
+    57.4,
+    3.2
+   ],
+   "czas": 8,
+   "rysowanie": 4,
+   "zrodlo": "Wikipedia, „North Sea Mine Barrage”; przebieg uproszczony",
+   "kalendarz": "czerwiec 1918",
+   "en": {
+    "tytul": "The Northern Barrage",
+    "tekst": "A minefield from Orkney to Norway is meant to bar submarines from the Atlantic.",
+    "zrodlo": "Wikipedia, “North Sea Mine Barrage”; simplified route"
+   },
+   "srodek": [
+    58.4,
+    1.25
+   ],
+   "zoom": 7.1
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw146-2-9",
+   "tekst": "Niemieckie okręty podwodne atakują żeglugę u wybrzeży Ameryki. Jeden z nich używa zdobycznego trawlera „Triumph”.",
+   "kalendarz": "maj 1918",
+   "kamera": true,
+   "zoom": 6.4,
+   "en": {
+    "tytul": "Submarines off the coasts of the USA and Canada",
+    "tekst": "German submarines attack shipping off America. One of them uses a captured trawler, the “Triumph”."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw146-2-10",
+   "tekst": "U-86 zatapia statek szpitalny „Llandovery Castle” i ostrzeliwuje łodzie. Giną 234 osoby.",
+   "kalendarz": "27 czerwca 1918",
+   "kamera": true,
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The sinking of the hospital ship “Llandovery Castle”",
+    "tekst": "U-86 sinks the hospital ship “Llandovery Castle” and fires on its lifeboats. 234 people die."
+   },
+   "muzyka": "zalobna"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Wounded_being_carried_from_a_British_Hospital_Ship_Wellcome_L0030198.jpg?width=1280",
+   "tytul": "Ranni znoszeni z brytyjskiego statku szpitalnego",
+   "podpis": "Lata 1914-1918",
+   "zrodlo": "autor nieznany · Wikimedia Commons, CC BY 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Wounded_being_carried_from_a_British_Hospital_Ship_Wellcome_L0030198.jpg",
+   "en": {
+    "tytul": "The wounded carried off a British hospital ship",
+    "podpis": "1914-1918"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw146-2-11",
+   "tekst": "UB-123 trafia parowiec „Leinster” dwiema torpedami. Ginie kapitan i prawie wszyscy pocztowcy.",
+   "kalendarz": "10 października 1918",
+   "zoom": 6.4,
+   "odglosy": "morze",
+   "en": {
+    "tytul": "The sinking of the “Leinster”",
+    "tekst": "UB-123 hits the steamer “Leinster” with two torpedoes. The captain and almost all the postal sorters die."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw146-2-12",
+   "tekst": "Niemcy przyrzekają Wilsonowi, że nie będą atakować statków pasażerskich. Okręty podwodne wracają do baz.",
+   "kalendarz": "20 października 1918",
+   "kamera": true,
+   "zoom": 5,
+   "portret": "media/portret-os-max-von-baden.jpg",
+   "portretPodpis": "Max von Baden, kanclerz Niemiec",
+   "portretZrodlo": "German official court photographer, Voigt T H (of Frankfurt) · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Prince_Max_of_Baden,_1902.jpg",
+   "en": {
+    "tytul": "Germany stops attacking passenger ships",
+    "tekst": "Germany promises Wilson not to attack passenger ships. The submarines return to base.",
+    "portretPodpis": "Max of Baden, chancellor of Germany"
+   },
+   "muzyka": "glowna",
+   "efekt": "telegraf"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw146-2-13",
+   "tekst": "Okręty podwodne zatapiają w całej wojnie ponad 11 milionów ton statków, a 178 z nich ginie w walce.",
+   "kalendarz": "1 sierpnia 1914",
+   "zoom": 5.4,
+   "en": {
+    "tytul": "The toll of the submarine war",
+    "tekst": "In the whole war submarines sink more than 11 million tons of shipping, and 178 of them are lost in action."
+   }
+  },
+  {
+   "typ": "komentarz",
+   "autor": "Jay Winter",
+   "funkcja": "amerykański historyk",
+   "tekst": "Blokada spowodowała w Niemczech ok. 300 tysięcy nadmiarowych zgonów, bez ofiar grypy (streszczenie szacunku).",
+   "zrodlo": "za: Wikipedia, „Blockade of Germany (1914–1919)”",
+   "kalendarz": false,
+   "en": {
+    "autor": "Jay Winter",
+    "funkcja": "American historian",
+    "tekst": "The blockade caused about 300,000 excess deaths in Germany, not counting influenza (summary of his estimate).",
+    "zrodlo": "quoted in Wikipedia, “Blockade of Germany (1914–1919)”"
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "bilans",
+   "tytul": "Kryzys 1917 r.",
+   "podtytul": "1917–1918",
+   "punkty": [
+    "Kwiecień | 847 tys. ton zatopionych statków w miesiąc",
+    "Statki | Straty rosną ze 181 w styczniu do 325 w marcu",
+    "Maj | Pierwszy konwój dociera bez strat",
+    "Skutek | USA przystępują do wojny"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "The crisis of 1917",
+    "podtytul": "1917–1918",
+    "punkty": [
+     "April | 847,000 tons of shipping sunk in a month",
+     "Ships | Losses rise from 181 in January to 325 in March",
+     "May | The first convoy arrives without loss",
+     "Result | The USA enters the war"
+    ]
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Głód i pokój",
+   "punkty": [
+    "XI 1918 | Rozejm nie znosi blokady",
+    "VII 1919 | Koniec blokady Niemiec",
+    "1939 | Niemieckie okręty podwodne znów na Atlantyku"
+   ],
+   "tekst": "Blokada i głód osłabiają Niemcy bardziej niż niejedna bitwa.",
+   "zrodlo": "opisy wydarzeń w tej i następnych kronikach serii",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
+   "wazna": true,
+   "en": {
+    "rozdzial": "What came later",
+    "podtytul": "What came later",
+    "tytul": "Hunger and peace",
+    "punkty": [
+     "Nov 1918 | The Armistice does not lift the blockade",
+     "Jul 1919 | The end of the blockade of Germany",
+     "1939 | German submarines in the Atlantic again"
+    ],
+    "tekst": "The blockade and hunger weaken Germany more than many a battle.",
+    "zrodlo": "event descriptions in this and the following chronicles of the series"
+   }
+  },
+  {
+   "typ": "kolejnosc",
+   "tytul": "Co było pierwsze?",
+   "polecenie": "Ułóż wydarzenia od najwcześniejszego.",
+   "wydarzenia": [
+    "22 września 1914 | U-9 zatapia trzy brytyjskie krążowniki",
+    "4 lutego 1915 | Niemcy ogłaszają strefę wojenną wokół Wysp Brytyjskich",
+    "7 maja 1915 | Zatopienie „Lusitanii”",
+    "24 marca 1916 | Storpedowanie „Sussex” i obietnica Niemiec",
+    "1 lutego 1917 | Wznowienie nieograniczonej wojny podwodnej",
+    "10 maja 1917 | Początek systemu konwojów",
+    "2 marca 1918 | Północna Zapora Minowa"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "What came first?",
+    "polecenie": "Arrange the events from the earliest.",
+    "wydarzenia": [
+     "22 September 1914 | U-9 sinks three British cruisers",
+     "4 February 1915 | Germany declares a war zone around the British Isles",
+     "7 May 1915 | The sinking of the “Lusitania”",
+     "24 March 1916 | The torpedoing of the “Sussex” and Germany's pledge",
+     "1 February 1917 | Unrestricted submarine warfare resumes",
+     "10 May 1917 | The convoy system begins",
+     "2 March 1918 | The North Sea Mine Barrage"
+    ]
+   }
+  },
+  {
+   "typ": "gra",
+   "tytul": "Gra na mapie",
+   "polecenie": "Gdzie zatonęły te statki?",
+   "srodek": [
+    46.55,
+    7.87
+   ],
+   "zoom": 4.5,
+   "elementy": [
+    {
+     "nazwa": "„Lusitania”",
+     "gdzie": [
+      51.42,
+      -8.55
+     ]
+    },
+    {
+     "nazwa": "Trzy krążowniki",
+     "gdzie": [
+      52.3,
+      3.7
+     ]
+    },
+    {
+     "nazwa": "„Britannic”",
+     "gdzie": [
+      37.7,
+      24.28
+     ]
+    },
+    {
+     "nazwa": "„Tuscania”",
+     "gdzie": [
+      55.4,
+      -6.5
+     ]
+    },
+    {
+     "nazwa": "„Mendi”",
+     "gdzie": [
+      50.3,
+      -1.4
+     ]
+    }
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "Map game",
+    "polecenie": "Where did these ships sink?",
+    "elementy": [
+     {
+      "nazwa": "“Lusitania”"
+     },
+     {
+      "nazwa": "Three cruisers"
+     },
+     {
+      "nazwa": "“Britannic”"
+     },
+     {
+      "nazwa": "“Tuscania”"
+     },
+     {
+      "nazwa": "“Mendi”"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Ile okrętów zatapia U-9 jednego ranka?",
+     "odpowiedzi": [
+      "Jeden",
+      "Dziesięć",
+      "Trzy"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Były to stare brytyjskie krążowniki."
+    },
+    {
+     "pytanie": "Co obiecują Niemcy po ataku na „Sussex”?",
+     "odpowiedzi": [
+      "Oddać Belgię",
+      "Nie zatapiać statków bez ostrzeżenia",
+      "Wycofać flotę"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Obietnicę złamią w lutym 1917 r."
+    },
+    {
+     "pytanie": "Co wiezie „Deutschland” w 1916 r.?",
+     "odpowiedzi": [
+      "Towary do Ameryki",
+      "Żołnierzy na Kaukaz",
+      "Czołgi"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "To podwodny statek handlowy."
+    },
+    {
+     "pytanie": "Co ratuje żeglugę aliantów?",
+     "odpowiedzi": [
+      "Balony",
+      "Większe pancerniki",
+      "Konwoje"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Pierwszych szesnaście statków dopływa bez strat."
+    },
+    {
+     "pytanie": "Co przede wszystkim odcina Niemcy od żywności?",
+     "odpowiedzi": [
+      "Bombardowanie",
+      "Blokada morska",
+      "Trzęsienie ziemi"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Przywóz spada do jednej piątej."
+    }
+   ],
+   "en": {
+    "tytul": "Check yourself",
+    "pytania": [
+     {
+      "pytanie": "How many ships does U-9 sink in one morning?",
+      "odpowiedzi": [
+       "One",
+       "Ten",
+       "Three"
+      ],
+      "wyjasnienie": "They were old British cruisers."
+     },
+     {
+      "pytanie": "What does Germany promise after the attack on the “Sussex”?",
+      "odpowiedzi": [
+       "To give up Belgium",
+       "Not to sink ships without warning",
+       "To withdraw its fleet"
+      ],
+      "wyjasnienie": "It will break the promise in February 1917."
+     },
+     {
+      "pytanie": "What does the “Deutschland” carry in 1916?",
+      "odpowiedzi": [
+       "Goods to America",
+       "Soldiers to the Caucasus",
+       "Tanks"
+      ],
+      "wyjasnienie": "It is a merchant submarine."
+     },
+     {
+      "pytanie": "What saves Allied shipping?",
+      "odpowiedzi": [
+       "Balloons",
+       "Bigger battleships",
+       "Convoys"
+      ],
+      "wyjasnienie": "The first sixteen ships arrive without loss."
+     },
+     {
+      "pytanie": "What cuts Germany off from food above all?",
+      "odpowiedzi": [
+       "Bombing",
+       "The naval blockade",
+       "An earthquake"
+      ],
+      "wyjasnienie": "Imports fall to a fifth."
+     }
+    ]
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "napisy",
+   "kalendarz": false,
+   "wazna": true,
+   "czas": 20
+  }
+ ],
+ "pytaniaOtwarte": [
+  "Dlaczego Niemcy zaryzykowali wojnę z Ameryką?",
+  "Porównaj blokadę i wojnę podwodną: co je łączy, a co dzieli?"
+ ],
+ "en": {
+  "tytul": "The blockade and the submarine war",
+  "slownik": [
+   "blockade | cutting a country off from supplies, here with a fleet",
+   "convoy, convoys | a group of ships sailing under naval escort",
+   "torpedo, torpedoes | a weapon that moves under water with its own engine"
+  ],
+  "pytaniaOtwarte": [
+   "Why did Germany risk war with America?",
+   "Compare the blockade and the submarine war: what do they share, and how do they differ?"
+  ],
+  "wlasne": {
+   "iw146-1-1": {
+    "nazwa": "The British naval blockade of Germany"
+   },
+   "iw146-1-2": {
+    "nazwa": "U-21 sinks the “Pathfinder”"
+   },
+   "iw146-1-3": {
+    "nazwa": "U-9 sinks three British cruisers"
+   },
+   "iw146-1-4": {
+    "nazwa": "The sinking of the “Glitra”, the first merchant ship"
+   },
+   "iw146-1-5": {
+    "nazwa": "The sinking of the battleship “Formidable”"
+   },
+   "iw146-1-6": {
+    "nazwa": "Germany declares a war zone around the British Isles"
+   },
+   "iw146-1-7": {
+    "nazwa": "The sinking of the “Falaba”"
+   },
+   "iw146-1-8": {
+    "nazwa": "The sinking of the “Lusitania”"
+   },
+   "iw146-1-9": {
+    "nazwa": "The sinking of the “Arabic”"
+   },
+   "iw146-1-10": {
+    "nazwa": "The “Baralong” affair"
+   },
+   "iw146-1-11": {
+    "nazwa": "Germany limits the submarine war"
+   },
+   "iw146-1-12": {
+    "nazwa": "The sinking of the Italian liner “Ancona”"
+   },
+   "iw146-1-13": {
+    "nazwa": "The sinking of the liner “Persia”"
+   },
+   "iw146-1-14": {
+    "nazwa": "The sinking of the troopship “Provence II”"
+   },
+   "iw146-1-15": {
+    "nazwa": "The torpedoing of the “Sussex” and Germany's pledge"
+   },
+   "iw146-1-20": {
+    "nazwa": "The sinking of the troopship “Principe Umberto”"
+   },
+   "iw146-1-16": {
+    "nazwa": "The merchant submarine “Deutschland” → Baltimore and back"
+   },
+   "iw146-1-17": {
+    "nazwa": "The sinking of the troopship “Gallia”"
+   },
+   "iw146-1-18": {
+    "nazwa": "U-53 off the coast of the United States"
+   },
+   "iw146-1-19": {
+    "nazwa": "The sinking of the hospital ship “Britannic”"
+   },
+   "iw146-2-1": {
+    "nazwa": "The Pless meeting: the decision on unrestricted warfare"
+   },
+   "iw146-2-2": {
+    "nazwa": "Unrestricted submarine warfare resumes"
+   },
+   "iw146-2-3": {
+    "nazwa": "The “Mendi” sinks with labourers from South Africa"
+   },
+   "iw146-2-4": {
+    "nazwa": "The heaviest losses of Allied shipping"
+   },
+   "iw146-2-14": {
+    "nazwa": "Decoy ships (Q-ships)"
+   },
+   "iw146-2-5": {
+    "nazwa": "The sinking of the troopship “Transylvania”"
+   },
+   "iw146-2-6": {
+    "nazwa": "The convoy system begins"
+   },
+   "iw146-2-7": {
+    "nazwa": "The sinking of the troopship “Tuscania”"
+   },
+   "iw146-2-8": {
+    "nazwa": "The North Sea Mine Barrage"
+   },
+   "iw146-2-9": {
+    "nazwa": "Submarines off the coasts of the USA and Canada"
+   },
+   "iw146-2-10": {
+    "nazwa": "The sinking of the hospital ship “Llandovery Castle”"
+   },
+   "iw146-2-11": {
+    "nazwa": "The sinking of the “Leinster”"
+   },
+   "iw146-2-12": {
+    "nazwa": "Germany stops attacking passenger ships"
+   },
+   "iw146-2-13": {
+    "nazwa": "The toll of the submarine war"
+   }
+  }
+ }
+}

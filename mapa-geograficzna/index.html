@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mapa geograficzna</title>
+  <link rel="icon" type="image/png" href="../wspolne/ikona.png">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <link rel="stylesheet" href="../wspolne/styl.css?v=2026-12-18-ludy">
   <link rel="stylesheet" href="../wspolne/atlas.css?v=2026-12-18-tlo">
@@ -13,7 +14,7 @@
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="https://unpkg.com/@turf/turf@6.5.0/turf.min.js"></script>
-  <script src="../wspolne/silnik.js?v=2026-12-18-atlas"></script>
+  <script src="../wspolne/silnik.js?v=2026-12-25-teczki"></script>
   <script src="../wspolne/atlas.js?v=2026-12-18-tlo"></script>
   <script>
     // Mapa geograficzna: współczesny świat – granice państw z 2026 r. (bez osi czasu i zestawów; w menu „Warstwy” tylko „Ludy”), podkład fizyczny, informacje o państwach,
@@ -50,7 +51,7 @@
       koloryPanstw: DANE + 'dane/kolory-panstw.json',
       zestawy: false,              // bez panelu „Zestawy”
       ustawienia: true,
-      obiektyOdZoomu: 5,
+      obiektyOdZoomu: 4,
       podklady: true,              // brak / fizyczna / fizyczna szczegółowa
       podkladStart: 'fizyczna',    // przy pierwszym otwarciu – mapa fizyczna (potem zapamiętany wybór)
       kopieSwiata: 'widoczne'

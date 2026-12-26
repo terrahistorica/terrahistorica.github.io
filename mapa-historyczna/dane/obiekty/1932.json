@@ -8,20 +8,22 @@
    "id": "holodomor-na-ukrainie-1932",
    "kat": "katastrofy-1932",
    "typ": "znacznik",
-   "nazwa": "Hołodomor na Ukrainie – Charków",
+   "nazwa": "Wielki Głód w ZSRR",
    "data": "1932–1933 r.",
    "miejsceRegion": "Ukraińska SRR, ZSRR, zwłaszcza obwody kijowski i charkowski",
-   "lat": 49.994,
-   "lng": 36.233,
+   "lat": 49.99,
+   "lng": 36.23,
    "kolor": "#ffab40",
-   "symbol": "zboze",
+   "symbol": "trumna",
    "rozmiar": 1.75,
-   "opis": "Przymusowa kolektywizacja i nadmierne dostawy zboża na rzecz państwa, wymuszane represjami, doprowadziły do katastrofy żywnościowej. Władze stosowały sankcje wobec miejscowości niewykonujących planów skupu, a na początku 1933 r. ograniczyły możliwość wyjazdu głodujących chłopów. Szczególnie dotknięta została centralna część republiki. Rekonstrukcja demograficzna ukraińskiego Instytutu Demografii i Badań Społecznych określa nadwyżkę zgonów w latach 1932–1934 na około 3,9 mln, z czego około 90% przypadło na 1933 r.; odrębnie oszacowano niedobór urodzeń na 600 tys. Dane te dotyczą Ukrainy radzieckiej, nie wszystkich obszarów głodu w ZSRR. Hołodomor jest szeroko uznawany za ludobójstwo, choć w historiografii dyskutuje się o kwalifikacji zamiaru władz i relacji do głodu w pozostałych regionach ZSRR. Badania demograficzne wykorzystują rekonstrukcje ludności według wieku, płci i miejsca zamieszkania. W obwodach kijowskim i charkowskim oszacowano najwyższe względne straty wśród obwodów Ukraińskiej SRR. W wyliczeniach uwzględniano korekty spisów z lat 1926, 1937 i 1939 oraz statystyk ruchu naturalnego i migracji. Szacunek 3,9 mln dotyczy nadwyżki zgonów względem hipotetycznego przebiegu demograficznego bez głodu.",
+   "opis": "W latach 1932-1933 miliony mieszkańców ZSRR, przede wszystkim na radzieckiej Ukrainie, zmarły z głodu wywołanego polityką państwa. Od końca lat dwudziestych władze Józefa Stalina odbierały chłopom ziemię i zmuszały ich do pracy w kołchozach, na co wieś ukraińska odpowiedziała około 4 tys. buntów. Zboże zabierano między innymi na eksport, z którego opłacano industrializację, a w 1932 r. ściągnięto z Ukrainy 4,27 mln ton. Dekret z 7 sierpnia 1932 r. karał nawet drobną kradzież zboża z kołchozu rozstrzelaniem lub co najmniej dziesięcioma latami więzienia. Od listopada wsie, które nie oddały wyznaczonych dostaw, trafiały na „czarne listy” i traciły prawo do zaopatrzenia, a specjalne brygady przeszukiwały domy i zabierały żywność. 22 stycznia 1933 r. zakazano chłopom z Ukrainy i Kubania wyjazdu po chleb do innych regionów, a w czerwcu śmiertelność była najwyższa. Pomoc z pierwszej połowy 1933 r., 176 tys. ton żywności dla całej Ukrainy, rozdzielono nierówno, a władze zaprzeczały głodowi i odrzucały pomoc zagraniczną. Demografowie ukraińscy i amerykańscy szacują liczbę dodatkowych zgonów w latach 1932-1934 na 3,9 mln na Ukrainie i 3,3 mln w Rosji. W Kazachstanie, gdzie głód zaczął się już w 1930 r. po przymusowym osiedlaniu koczowników, zmarło około 1,5 mln ludzi, w tym ponad jedna trzecia Kazachów. Ukraina i Polska oraz część historyków uznają Wielki Głód (Hołodomor) za ludobójstwo, natomiast Rosja zaprzecza, że głód celowo wywołano przeciw Ukraińcom.",
    "panstwa": [
-    "Ukraina",
     "ZSRR"
    ],
-   "zrodloInformacji": "dokument-1932"
+   "zrodloInformacji": "kronika-ii-wojna",
+   "opisZrodla": "1) [N. Levchuk i in., Regional 1932-1933 Famine Losses, „Nationalities Papers”, t. 48, nr 3, Cambridge University Press, 2020, s. 492-512](https://www.cambridge.org/core/product/F5C798BC03F12BB0D08CB24DE3D13F00); 2) [Holodomor, Center for Holocaust and Genocide Studies, University of Minnesota](https://cla.umn.edu/chgs/holocaust-genocide-education/resource-guides/holodomor); 3) [S. Cameron, The Kazakh Famine of the 1930s, Biblioteka Kongresu, 2016](https://blogs.loc.gov/kluge/2016/08/the-kazakh-famine-of-the-1930s/). Pomocniczo: [O. Wolowyna i in., Regional variations of 1932-34 famine losses in Ukraine, „Canadian Studies in Population”, t. 43, 2016, s. 175-202](https://core.ac.uk/download/304662573.pdf). Pomocniczo: [M. Szukała, artykuł o Wielkim Głodzie, dzieje.pl, Polska Agencja Prasowa, 2022](https://dzieje.pl/node/144080).",
+   "opisUwagi": "Szacunki dla samej Ukrainy wahają się od 3,5 do około 7 mln zmarłych. Przyjęto 3,9 mln, bo tę liczbę oparto na spisach ludności i statystyce zgonów.",
+   "kronika": "w0-1-13"
   },
   {
    "rok": 1932,
@@ -150,20 +152,23 @@
    "id": "walki-chinsko-japonskie-w-szanghaju-1932",
    "kat": "konflikty-1932",
    "typ": "znacznik",
-   "nazwa": "Walki chińsko-japońskie w Szanghaju",
-   "data": "28 stycznia 1932 r. – 5 maja 1932 r.",
+   "nazwa": "Pierwsza bitwa o Szanghaj",
+   "data": "28 stycznia – 3 marca 1932 r.",
    "miejsceRegion": "Szanghaj, Republika Chińska, w tym obszary sąsiadujące z międzynarodową osadą",
-   "lat": 31.23,
-   "lng": 121.47,
+   "lat": 31.26,
+   "lng": 121.48,
    "kolor": "#ff5252",
-   "symbol": "bitwa",
+   "symbol": "nalot",
    "rozmiar": 1.35,
-   "opis": "W następstwie eskalacji napięć między Japonią i Chinami doszło do walk w Szanghaju. Miasto, będące ważnym ośrodkiem gospodarczym i siedzibą zagranicznych osad, stało się drugim obok Mandżurii ogniskiem konfliktu. Po walkach podjęto negocjacje z udziałem przedstawicieli innych państw. Porozumienie z 5 maja ustanowiło definitywne zawieszenie działań wojennych, przewidywało czasowe ograniczenia rozmieszczenia sił chińskich i wycofywanie jednostek japońskich do określonych stref. Wspólna komisja z udziałem mocarstw miała nadzorować wykonanie ustaleń oraz przekazywanie administracji policyjnej. Porozumienie dotyczyło Szanghaju, nie rozstrzygało sprawy Mandżurii. Podstawą mediacji była rezolucja Zgromadzenia Ligi Narodów z 4 marca 1932 r.",
+   "opis": "Pierwsza bitwa o Szanghaj toczyła się od 28 stycznia do 3 marca 1932 r. między wojskami japońskimi a chińską 19. Armią Drogi i 5. Armią. Poprzedził ją bojkot japońskich towarów, ogłoszony po zajęciu Mandżurii, oraz żądania konsula Japonii, które burmistrz miasta przyjął. Mimo to około 23.00 japońska piechota morska weszła do chińskiej dzielnicy Zhabei, by obsadzić linię kolejową do Wusongu. Bronili jej żołnierze 19. Armii Drogi, dowodzeni przez gen. Jiang Guangnaia i gen. Cai Tingkaia. Lotnictwo japońskie zbombardowało Zhabei, gdzie spłonęła między innymi Biblioteka Orientalna z drukarnią Commercial Press. Po nieudanych szturmach do walki weszła 9. Dywizja gen. Kenkichiego Uedy, ale jej natarcie z 20 lutego nie przełamało obrony, którą wzmocniła już 5. Armia gen. Zhang Zhizhonga. 1 marca gen. Yoshinori Shirakawa wysadził 11. Dywizję na skrzydle obrońców i zmusił ich do odejścia ponad 20 km od miasta. W bitwie poległo około 8,3 tys. żołnierzy, a 11,7 tys. odniosło rany, z czego według danych japońskich 2,5 tys. zabitych i rannych straciła ich armia, a około tysiąca marynarka. Ludność poniosła straty liczone w dziesiątkach tysięcy, a setki tysięcy mieszkańców uciekły z domów. Była to pierwsza duża bitwa miejska tego okresu, w której wojska chińskie przez ponad miesiąc powstrzymywały armię japońską.",
    "panstwa": [
-    "Chiny",
-    "Japonia"
+    "Japonia",
+    "Chiny"
    ],
-   "zrodloInformacji": "dokument-1932"
+   "zrodloInformacji": "kronika-ii-wojna",
+   "opisZrodla": "1) M. Klimecki, Pekin - Szanghaj - Nankin 1937-1945, Bellona, 2008, s. 75-82; 2) C. Henriot, [The Battle of Shanghai (January-March 1932)](https://halshs.archives-ouvertes.fr/halshs-03253428/file/Henriot_Henriot_REVISION_The%20Battle%20of%20Shanghai.pdf), Journal of Military History 85 (1), 2021, s. 1-23 (na materiałach japońskich i chińskich); 3) Międzynarodowy Trybunał Wojskowy dla Dalekiego Wschodu, [wyrok, rozdz. V](https://ibiblio.org/hyperwar/PTO/IMTFE/IMTFE-5.html), 1948, s. 587-600. Pomocniczo: Academy of Chinese Studies (Hongkong), [The January 28th Incident](https://chiculture.org.hk/en/photo-story/3153).",
+   "opisUwagi": "Straty japońskie: około 3,5 tys. według dowództwa japońskiego (Henriot), ponad 10 tys. według Academy of Chinese Studies. Klimecki przesuwa początek walk na noc z 29 na 30 stycznia, pozostałe źródła podają 28 stycznia.",
+   "kronika": "w16-1-2"
   },
   {
    "rok": 1932,
@@ -249,20 +254,22 @@
    "id": "proklamowanie-mandzukuo-1932",
    "kat": "dyplomacja-1932",
    "typ": "znacznik",
-   "nazwa": "Proklamowanie Mandżukuo",
-   "data": "1 marca 1932 r.",
-   "miejsceRegion": "Mukden (Shenyang) i Mandżuria, formalnie terytorium Chin, pod kontrolą japońską",
-   "lat": 41.805,
-   "lng": 123.432,
+   "nazwa": "Powstanie Mandżukuo",
+   "data": "1–9 marca 1932 r.",
+   "lat": 43.88,
+   "lng": 125.32,
    "kolor": "#ffd740",
-   "symbol": "flaga",
+   "symbol": "panstwo-satelickie",
    "rozmiar": 1.75,
-   "opis": "Ogłoszono utworzenie państwa Mandżukuo i zerwanie więzi z Republiką Chińską. Proklamacja następowała po zajęciu znacznej części Mandżurii przez siły japońskie od września 1931 r. Na czele nowego organizmu państwowego postawiono Puyi, ostatniego cesarza dynastii Qing; początkowo nie używał on w Mandżukuo tytułu cesarza. Japońskie władze wojskowe zachowały decydujący wpływ na funkcjonowanie państwa, mimo deklarowanej samodzielności jego instytucji. Chiny nie uznały utraty suwerenności nad regionem. Powołanie Mandżukuo zmieniło faktyczną administrację północno-wschodnich Chin, ale nie doprowadziło do powszechnego międzynarodowego uznania nowego państwa. W deklaracji zapowiedziano poszanowanie zobowiązań dłużnych obszaru i zasad otwartych drzwi. Były to deklarowane cele nowych władz, a nie dowód samodzielności państwa.",
+   "opis": "Mandżukuo, państwo zależne od Japonii, proklamowano 1 marca 1932 r. na ziemiach chińskich zajętych przez Armię Kwantuńską. Plan jego utworzenia opracował sztab gen. Shigeru Honjo, a rząd w Tokio zatwierdził go dopiero po fakcie, 12 marca. Wykonaniem zajmowali się płk Seishiro Itagaki i płk Kenji Doihara, którzy skłonili do współpracy miejscowych gubernatorów. 18 lutego zależna od Japończyków Najwyższa Rada Administracyjna ogłosiła oderwanie Mandżurii od Chin, a 29 lutego w Mukdenie poparł to zorganizowany zjazd. Na czele państwa stanął Puyi, ostatni cesarz Chin z dynastii Qing, wywieziony przez Japończyków z Tiencinu jesienią 1931 r. Urząd regenta objął 9 marca w Changchunie, nowej stolicy nazwanej Xinjing. Ministrami byli przeważnie Chińczycy, ale przy każdym działał japoński zastępca, a już w kwietniu w urzędach centralnych pracowało ponad 200 Japończyków. Chiny i Liga Narodów nie uznały Mandżukuo, a uczyniły to z czasem Japonia, Salwador, Włochy, Niemcy i Polska. Spośród niespełna 31 mln mieszkańców około 90 procent stanowili Chińczycy. Państwo to istniało do sierpnia 1945 r. i służyło Japonii jako zaplecze surowcowe oraz baza wojskowa przeciw Chinom i ZSRR.",
    "panstwa": [
-    "Chiny",
-    "Japonia"
+    "Japonia",
+    "Chiny"
    ],
-   "zrodloInformacji": "dokument-1932"
+   "zrodloInformacji": "kronika-ii-wojna",
+   "opisZrodla": "1) M. Klimecki, Pekin - Szanghaj - Nankin 1937-1945, Bellona, 2008, s. 72-74, 83-84; 2) Międzynarodowy Trybunał Wojskowy dla Dalekiego Wschodu, [wyrok, rozdz. V](https://ibiblio.org/hyperwar/PTO/IMTFE/IMTFE-5.html), 1948, s. 570-571, 590-604; 3) Academy of Chinese Studies (Hongkong), [The Establishment of the Puppet State of Manchukuo](https://chiculture.org.hk/en/photo-story/3152).",
+   "opisUwagi": "Academy of Chinese Studies pisze, że Puyi przybył do Mandżurii w marcu 1932 r.; według wyroku trybunału opuścił Tiencin 10 listopada 1931 r.",
+   "kronika": "w16-1-3"
   },
   {
    "rok": 1932,
@@ -349,19 +356,22 @@
    "id": "zabojstwo-premiera-inukaia-tsuyoshiego-i-kryzys-rzadow-partyjnych-w-japonii-1932",
    "kat": "represje-1932",
    "typ": "znacznik",
-   "nazwa": "Zabójstwo premiera Inukaia Tsuyoshiego i kryzys rządów partyjnych w Japonii",
+   "nazwa": "Zabójstwo premiera Inukaia w Tokio",
    "data": "15 maja 1932 r.",
    "miejsceRegion": "Tokio, Cesarstwo Japonii",
-   "lat": 35.68,
-   "lng": 139.69,
+   "lat": 35.673,
+   "lng": 139.744,
    "kolor": "#367ef2",
    "symbol": "zamach",
    "rozmiar": 1.35,
-   "opis": "Premier Inukai Tsuyoshi został zamordowany przez młodych oficerów marynarki wojennej w wydarzeniu znanym jako incydent 15 maja. Zabójstwo nastąpiło w okresie narastającego nacisku środowisk wojskowych na życie polityczne oraz ekspansji japońskiej w Mandżurii. Po kryzysie związanym z wyborem następcy Saionji Kinmochi rekomendował cesarzowi admirała Saitō Makoto. Nowy gabinet łączył urzędników państwowych z przedstawicielami głównych partii. Zmiana oznaczała odejście od praktyki tworzenia w pełni partyjnych gabinetów, która nie została przywrócona przed zakończeniem II wojny światowej. Nie oznaczała natychmiastowego formalnego zniesienia parlamentu. 22 maja Saionji przedstawił cesarzowi kandydaturę Saitō.",
+   "opis": "15 maja 1932 r. młodzi oficerowie japońskiej marynarki zastrzelili w Tokio premiera Tsuyoshiego Inukaia w jego urzędowej rezydencji. Chcieli obalić rządy partii politycznych i doprowadzić do przejęcia władzy przez wojskowych. Inukai kierował gabinetem od 13 grudnia 1931 r. i sprzeciwiał się uznaniu Mandżukuo. Potajemnie szukał też porozumienia z Czang Kaj-szekiem, co rozgniewało ministerstwo wojny gen. Sadao Arakiego. W spisku uczestniczyli marynarze, kadeci armii oraz cywilni nacjonaliści, a pistolety dostarczył ideolog Shumei Okawa. Tego samego dnia grupy zamachowców obrzuciły granatami między innymi siedzibę partii, policję i bank, po czym same oddały się w ręce władz. 22 maja książę Kinmochi Saionji wskazał na nowego premiera adm. Makoto Saito, który stworzył gabinet jedności narodowej. Na procesach oskarżeni występowali jako patrioci, a w ich obronie napłynęło około 350 tys. listów. Główni sprawcy z marynarki dostali w 1933 r. najwyżej 15 lat więzienia, a skazanych później łagodnie traktowano i ułaskawiano. Zamach zakończył okres przedwojennych rządów partyjnych i pokazał bezkarność przemocy skrajnych wojskowych.",
    "panstwa": [
     "Japonia"
    ],
-   "zrodloInformacji": "dokument-1932"
+   "zrodloInformacji": "kronika-ii-wojna",
+   "opisZrodla": "1) M. Klimecki, Pekin - Szanghaj - Nankin 1937-1945, Bellona, 2008, s. 56-57; 2) D. Orbach, [Pure Spirits: Imperial Japanese Justice and Right-Wing Terrorists, 1878-1936](https://journals.uni-lj.si/as/article/download/7675/8230/18288), Asian Studies VI (2), 2018, s. 131, 144-149; 3) National Diet Library (Tokio), [5.15 Incident of 1932](https://www.ndl.go.jp/modern/e/cha4/description02.html). Pomocniczo: Międzynarodowy Trybunał Wojskowy dla Dalekiego Wschodu, [wyrok, rozdz. V](https://ibiblio.org/hyperwar/PTO/IMTFE/IMTFE-5.html), 1948, s. 606-607; Foreign Relations of the United States, [1933, t. III, dok. 771](https://history.state.gov/historicaldocuments/frus1933v03/d771).",
+   "opisUwagi": "Klimecki pisze, że zamachowców ułaskawiono po kilkunastu miesiącach; Orbach i depesza ambasady USA podają wyroki do 15 lat więzienia, ogłoszone w listopadzie 1933 r., część z nich w zawieszeniu.",
+   "kronika": "w16-3-6"
   },
   {
    "rok": 1932,
@@ -431,20 +441,22 @@
    "id": "wojna-o-chaco-1932",
    "kat": "konflikty-1932",
    "typ": "znacznik",
-   "nazwa": "Wojna o Chaco",
-   "data": "15 czerwca 1932 r. – 14 czerwca 1935 r.",
-   "miejsceRegion": "Chaco Boreal, sporne pogranicze Boliwii i Paragwaju",
-   "lat": -22.823,
-   "lng": -59.956,
+   "nazwa": "Wojna o Chaco (Boliwia-Paragwaj)",
+   "data": "czerwiec 1932 – czerwiec 1935 r.",
+   "lat": -21,
+   "lng": -60.5,
    "kolor": "#ff5252",
    "symbol": "bitwa",
    "rozmiar": 1.35,
-   "opis": "Wieloletni spór o słabo rozgraniczony obszar na północ od Pilcomayo przekształcił się w otwartą wojnę po zajęciu przez wojska boliwijskie paragwajskiej placówki nad jeziorem Pitiantuta 15 czerwca 1932 r. Paragwaj odzyskał placówkę w lipcu, po czym konflikt rozszerzył się na inne forty. We wrześniu 1932 r. siły paragwajskie dowodzone przez José Félixa Estigarribię zdobyły Boquerón. W 1933 r. klęska wojsk boliwijskich pod Campo Vía doprowadziła do odwołania ich dowódcy Hansa Kundta. Na działania obu armii wpływały trudności zaopatrzeniowe, brak wody i warunki terenowe. Porozumienie podpisane 12 czerwca 1935 r. w Buenos Aires doprowadziło do zaprzestania walk 14 czerwca. Układ pokojowy z 1938 r. rozstrzygnął zasadniczą część sporu na korzyść Paragwaju. W dniu rozpoczęcia konfliktu nie istniała uzgodniona granica państwowa w całym regionie. W spornym regionie żyły społeczności rdzenne. W porze deszczowej grząskie drogi dodatkowo utrudniały transport. Międzynarodowy Komitet Czerwonego Krzyża dokumentował m.in. sytuację jeńców wojennych.",
+   "opis": "Od czerwca 1932 r. do 12 czerwca 1935 r. Boliwia i Paragwaj toczyły wojnę o Chaco Boreal, suchą i prawie bezludną krainę między Andami a rzeką Paragwaj. Boliwia, która w XIX wieku straciła na rzecz Chile dostęp do morza, chciała zyskać port rzeczny, a oba państwa liczyły na złoża ropy. Zaczęło się od walk o posterunek nad jeziorem Pitiantuta, cennym źródłem wody w suchym terenie. Wojskami Paragwaju dowodził José Félix Estigarribia, a boliwijskimi od końca 1932 r. niemiecki gen. Hans Kundt. 29 września 1932 r. Paragwajczycy odbili Boquerón po trzytygodniowym oblężeniu, w którym obrońcom zabrakło wody. Ataki Kundta na Nanawę nie powiodły się, a w grudniu 1933 r. w okrążeniu pod Campo Vía Boliwia straciła ponad 7 tys. ludzi. Następca Kundta gen. Enrique Peñaranda utracił w 1934 r. Ballivián, a w listopadzie wojskowi obalili prezydenta Daniela Salamankę. Wyczerpane państwa przerwały ogień w czerwcu 1935 r., a pokój z Buenos Aires z 1938 r. przyznał Paragwajowi około trzech czwartych spornego obszaru. Zginęło około 36 tys. Paragwajczyków i od 52 do 57 tys. Boliwijczyków, w większości od chorób. Konflikt zrujnował finanse obu krajów i przyniósł w nich przewroty wojskowe.",
    "panstwa": [
-    "Paragwaj",
-    "Boliwia"
+    "Boliwia",
+    "Paragwaj"
    ],
-   "zrodloInformacji": "dokument-1932"
+   "zrodloInformacji": "kronika-ii-wojna",
+   "opisZrodla": "1) [R. Scheina, Chaco War, „Encyclopedia of Latin American History and Culture”](https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/chaco-war); 2) [P. G. Smith, War in Green Hell, HistoryNet](https://www.historynet.com/war-green-hell/); 3) [guerra del Chaco, Gran Enciclopèdia Catalana](https://www.enciclopedia.cat/EC-GEC-0017275).",
+   "opisUwagi": "Straty Boliwii R. Scheina podaje jako około 57 tys., a P. G. Smith jako 52 397. Rozejm zawarto 12 czerwca, a wszedł w życie 14 czerwca (R. Scheina).",
+   "kronika": "w0-5-1"
   },
   {
    "rok": 1932,
@@ -811,19 +823,20 @@
    "id": "uznanie-mandzukuo-przez-japonie-i-podpisanie-protokolu-dwustronnego-1932",
    "kat": "dyplomacja-1932",
    "typ": "znacznik",
-   "nazwa": "Uznanie Mandżukuo przez Japonię i podpisanie protokołu dwustronnego",
+   "nazwa": "Japonia uznaje Mandżukuo",
    "data": "15 września 1932 r.",
    "miejsceRegion": "Mandżukuo, Mandżuria (północno-wschodnie Chiny); Japonia",
-   "lat": 43.817,
-   "lng": 125.323,
+   "lat": 43.9,
+   "lng": 125.3,
    "kolor": "#ffd740",
-   "symbol": "traktat",
-   "opis": "Japonia podpisała z władzami Mandżukuo protokół, w którym uznała powstały w marcu 1932 r. organizm polityczny za niepodległy. Dokument gwarantował zachowanie japońskich praw i interesów wynikających z wcześniejszych umów z Chinami, chyba że przyszłe uzgodnienia stanowiłyby inaczej. Strony przyjęły zobowiązania dotyczące wspólnego bezpieczeństwa, przy czym protokół przewidywał stacjonowanie potrzebnych do tego celu oddziałów japońskich w Mandżukuo. Umowa weszła w życie z chwilą podpisania. Uznanie przez Japonię nie oznaczało powszechnego uznania międzynarodowego ani swobodnego wykonywania suwerenności przez Mandżukuo. Utrwaliło ono zależność państwa od Japonii, podczas gdy rząd chiński kwestionował jego odłączenie. W przypadku różnic interpretacyjnych między wersją chińską a japońską rozstrzygający miał być tekst japoński. 16 września rząd chiński wystąpił z protestem.",
+   "symbol": "pioro",
+   "opis": "15 września 1932 r. Japonia jako pierwsze państwo uznała Mandżukuo, podpisując z nim protokół w Changchunie. W imieniu Tokio złożył podpis gen. Nobuyoshi Muto, zarazem dowódca Armii Kwantuńskiej i ambasador w nowym państwie. Premier Inukai zwlekał z tym krokiem, lecz po jego śmierci rząd adm. Makoto Saito uległ naciskom wojska. 13 września dokument zaakceptowała jednomyślnie Tajna Rada, choć jej członkowie przyznawali, że może naruszać traktat dziewięciu mocarstw. Mandżukuo potwierdziło wszystkie wcześniejsze prawa i interesy Japonii na swoim terytorium. Obie strony zapowiedziały wspólną obronę, co pozwalało trzymać tam wojska japońskie bez ograniczenia czasu. Dołączone noty utajniono, a oddawały one Japonii koleje, linie lotnicze, koncesje górnicze i prawo obsadzania urzędów. Puyi zeznał po wojnie, że protokół zobaczył dopiero w dniu podpisania. Uznanie ogłoszono, gdy raport komisji lorda Lyttona był już gotowy, lecz jeszcze nieopublikowany. Chiny i Liga Narodów nie uznały tego kroku, a kolejne państwo, Salwador, poszło w ślady Japonii dopiero w 1934 r.",
    "panstwa": [
-    "Chiny",
     "Japonia"
    ],
-   "zrodloInformacji": "dokument-1932"
+   "zrodloInformacji": "kronika-ii-wojna",
+   "opisZrodla": "1) M. Klimecki, Pekin - Szanghaj - Nankin 1937-1945, Bellona, 2008, s. 73, 83; 2) Międzynarodowy Trybunał Wojskowy dla Dalekiego Wschodu, [wyrok, rozdz. V](https://ibiblio.org/hyperwar/PTO/IMTFE/IMTFE-5.html), 1948, s. 607-613; 3) Library of Congress, Events Leading Up to World War II, [1932](https://ibiblio.org/pha/events/1932.html) i [1934](https://ibiblio.org/pha/events/1934.html), 1944, wpisy z 15 września 1932 i 21 maja 1934. Pomocniczo: Academy of Chinese Studies (Hongkong), [The Establishment of the Puppet State of Manchukuo](https://chiculture.org.hk/en/photo-story/3152).",
+   "kronika": "w16-3-7"
   },
   {
    "rok": 1932,
@@ -890,21 +903,24 @@
    "id": "publikacja-raportu-komisji-lyttona-w-sprawie-mandzurii-1932",
    "kat": "dyplomacja-1932",
    "typ": "znacznik",
-   "nazwa": "Publikacja raportu komisji Lyttona w sprawie Mandżurii",
-   "data": "2 października 1932 r.",
+   "nazwa": "Raport Lyttona i uchwała Ligi Narodów",
+   "data": "2 października 1932 r. - 24 lutego 1933 r.",
    "miejsceRegion": "Genewa, Szwajcaria; Mandżuria i Chiny",
-   "lat": 46.2,
-   "lng": 6.15,
+   "lat": 46.226,
+   "lng": 6.137,
    "kolor": "#ffd740",
-   "symbol": "gazeta",
+   "symbol": "waga",
    "rozmiar": 0.75,
-   "opis": "Opublikowano raport komisji dochodzeniowej Ligi Narodów kierowanej przez Victora Bulwera-Lyttona, powołanej po wybuchu konfliktu chińsko-japońskiego w 1931 r. Komisja nie uznała wydarzeń z 18 września 1931 r. za wystarczające uzasadnienie japońskiej operacji wojskowej. Stwierdziła, że powstanie Mandżukuo pozostawało pod decydującym wpływem Japonii, a nie było wyłącznie wynikiem samodzielnej woli ludności Mandżurii. Raport stał się podstawą dalszych obrad Ligi, w trakcie których rozpatrywano status regionu i możliwości rozwiązania konfliktu. Jego publikacja nie spowodowała wycofania wojsk japońskich i nie zmieniła faktycznej kontroli terytorium. Rozbieżność między stanowiskiem Ligi a działaniami Japonii pogłębiła kryzys systemu bezpieczeństwa zbiorowego. Komisja przybyła do Chin w kwietniu 1932 r., gdy Mandżukuo już istniało. Raport zawierał mapy sytuacji wojskowej i sieci kolejowej Mandżurii.",
+   "opis": "2 października 1932 r. Liga Narodów ogłosiła raport komisji lorda Victora Lyttona o konflikcie w Mandżurii, a 24 lutego 1933 r. oparła na nim swoją uchwałę. Komisję powołała Rada Ligi 10 grudnia 1931 r. na wniosek samej Japonii. Obok Brytyjczyka Lyttona zasiadali w niej gen. Frank McCoy, gen. Henri Claudel, Heinrich Schnee i Luigi Aldrovandi Marescotti. Od lutego do lata 1932 r. odwiedziła Tokio, Nankin, Pekin i Mandżurię, gdzie japońska żandarmeria nadzorowała jej rozmówców. Raport uznał, że działań wojsk japońskich z nocy 18 września nie można uważać za samoobronę, a Mandżukuo nie powstało z woli ludności. Zalecał szeroką autonomię Mandżurii pod zwierzchnictwem Chin, zastąpienie wojsk żandarmerią i traktaty chroniące interesy Japonii. Krytykował też Chiny za bojkot japońskich towarów i słabość władz centralnych. Delegat Yosuke Matsuoka odrzucił te propozycje, a próby pojednania podjęte przez Komitet Dziewiętnastu zawiodły w lutym 1933 r. Zgromadzenie przyjęło sprawozdanie 42 głosami przeciw głosowi Japonii i wezwało do nieuznawania Mandżukuo. Liga nie nałożyła żadnych sankcji, więc uchwała nie zmieniła położenia na miejscu.",
    "panstwa": [
-    "Szwajcaria",
+    "Japonia",
     "Chiny",
-    "Japonia"
+    "Wielka Brytania"
    ],
-   "zrodloInformacji": "dokument-1932"
+   "zrodloInformacji": "kronika-ii-wojna",
+   "opisZrodla": "1) Międzynarodowy Trybunał Wojskowy dla Dalekiego Wschodu, [wyrok, rozdz. V](https://ibiblio.org/hyperwar/PTO/IMTFE/IMTFE-5.html), 1948, s. 576-577, 595, 605-606, 615-620; 2) Time, [Japan-China: Five Wise Westerners](https://time.com/archive/6750113/japan-china-five-wise-westerners/), 10 października 1932; 3) United Press, [Japan stuns world, withdraws from league](https://www.upi.com/Archives/1933/02/24/Japan-stuns-world-withdraws-from-league/2231840119817/), 24 lutego 1933. Pomocniczo: M. Klimecki, Pekin - Szanghaj - Nankin 1937-1945, Bellona, 2008, s. 70, 82-83; Library of Congress, [Events Leading Up to World War II, 1932](https://ibiblio.org/pha/events/1932.html), 1944.",
+   "opisUwagi": "Część opracowań podaje 46 głosów za (EBSCO Research Starters); depesza z dnia głosowania mówi o 42 głosach przeciw jednemu.",
+   "kronika": "w16-3-8"
   },
   {
    "rok": 1932,
@@ -4861,6 +4877,210 @@
     "Chiny"
    ],
    "opis": "Tybet centralny i zachodni (Lhasa, Szigace) oraz zachodnia część Kham, w przybliżeniu dzisiejszy Tybetański Region Autonomiczny. Wschodni Kham i Amdo pozostawały pod Chinami.\n\nPo rewolucji Xinhai, która obaliła dynastię Qing, wojska chińskie zostały wyparte z Lhasy, a XIII Dalajlama po powrocie w 1913 r. wydał proklamację uważaną przez Tybetańczyków za deklarację niepodległości. Na konferencji w Simli (1913–1914) Wielka Brytania i Tybet uzgodniły m.in. linię McMahona, ale Chiny nie ratyfikowały porozumienia, a niepodległości Tybetu formalnie nie uznało żadne mocarstwo. Granicę z Chinami wyznaczyły walki w Kham w latach 1917–1918 i 1930–1932, po których Lhasa utrzymała zachodnią część tej krainy z Czamdo, a wschodni Kham i Amdo pozostały w rękach chińskich generałów. Państwem rządził rząd Ganden Phodrang z Dalajlamą i radą ministrów Kaszag, opierający się na klasztorach i arystokracji, z własną walutą, znaczkami, paszportami i niewielką armią. Po śmierci XIII Dalajlamy w 1933 r. władzę sprawowali regenci, a jego następcę odnaleziono w 1937 r. w Amdo, pod władzą chińskiego watażki Ma Bufanga. W październiku 1950 r. Chińska Armia Ludowo-Wyzwoleńcza rozbiła armię tybetańską pod Czamdo, otwierając sobie drogę w głąb kraju. W maju 1951 r. tybetańska delegacja podpisała w Pekinie „Porozumienie 17 punktów”, a jesienią tego roku chińskie wojska wkroczyły do Lhasy, co zakończyło okres faktycznej niezależności."
+  },
+  {
+   "rok": 1932,
+   "rokDo": 1932,
+   "id": "w16-3-2",
+   "kat": "konflikty-1932",
+   "typ": "znacznik",
+   "nazwa": "Zajęcie Jinzhou",
+   "data": "3 stycznia 1932 r.",
+   "lat": 41.1,
+   "lng": 121.13,
+   "kolor": "#ff5252",
+   "symbol": "zdobycie",
+   "opis": "3 stycznia 1932 r. rano japońska Armia Kwantuńska zajęła Jinzhou, ostatnią dużą bazę chińskiej administracji w południowej Mandżurii. Po utracie Mukdenu przeniósł się tam rząd prowincji Liaoning i sztab podległy marsz. Zhang Xueliangowi. Już na początku października 1931 r. japońskie samoloty zrzuciły na miasto kilkadziesiąt bomb, co wywołało protesty zagraniczne. Pierwszy marsz z końca listopada przerwano na rozkaz Tokio, gdyż minister Kijuro Shidehara obiecał Amerykanom, że ataku nie będzie. Po upadku tego rządu nowy minister wojny gen. Sadao Araki poparł plan gen. Shigeru Honjo i 23 grudnia natarcie wznowiono. Chiny proponowały wycofanie wojsk za Wielki Mur w zamian za przerwanie walk, lecz bez skutku. 31 grudnia oddziały chińskie opuszczały już miasto, a ostatni pociąg z żołnierzami odjechał 1 stycznia o godzinie 11. Na miejscu zostali burmistrz i policja, więc 2. Dywizja i inne jednostki japońskie wkroczyły niemal bez walki. Sekretarz stanu USA Henry Stimson oświadczył 7 stycznia, że nie uzna zmian dokonanych siłą. Japończycy doszli następnie do Shanhaiguanu, a Zhang Xueliang stracił ostatni przyczółek w Mandżurii.",
+   "opisZrodla": "1) Międzynarodowy Trybunał Wojskowy dla Dalekiego Wschodu, [wyrok, rozdz. V](https://ibiblio.org/hyperwar/PTO/IMTFE/IMTFE-5.html), 1948, s. 573-581; 2) Foreign Relations of the United States, [1932, t. III, dok. 2](https://history.state.gov/historicaldocuments/frus1932v03/d2), Office of the Historian (depesza posła N. T. Johnsona); 3) Library of Congress, Events Leading Up to World War II, [1931](https://ibiblio.org/pha/events/1931.html) i [1932](https://ibiblio.org/pha/events/1932.html), 1944.",
+   "opisUwagi": "Wyrok trybunału datuje bombardowanie na 8 listopada 1931 r., ale amerykańskie protesty w tej sprawie pochodzą już z 10 i 11 października. W otwartych źródłach nie znalazłem danych o stratach.",
+   "panstwa": [
+    "Japonia",
+    "Chiny"
+   ],
+   "zrodloInformacji": "kronika-ii-wojna",
+   "kronika": "w16-3-2"
+  },
+  {
+   "rok": 1932,
+   "rokDo": 1932,
+   "id": "w16-3-3",
+   "kat": "konflikty-1932",
+   "typ": "znacznik",
+   "nazwa": "Zajęcie Harbinu",
+   "data": "5 lutego 1932 r.",
+   "lat": 45.75,
+   "lng": 126.65,
+   "kolor": "#ff5252",
+   "symbol": "zdobycie",
+   "opis": "5 lutego 1932 r. wojska japońskie zajęły Harbin, węzeł Kolei Wschodniochińskiej i największe miasto północnej Mandżurii. Miasto zamieszkiwali Chińczycy, liczni Rosjanie oraz spora, w większości uboga społeczność polska. W styczniu przeciw miastu ruszył gen. Xi Xia, chiński gubernator Jilin współpracujący z Japonią, ale pobiły go oddziały gen. Ding Chao. Płk Kenji Doihara wykorzystał zamieszki, w których zginęli Japończyk i trzech Koreańczyków, jako powód do wezwania Armii Kwantuńskiej. Japońska 2. Dywizja wyruszyła 28 stycznia koleją, lecz zatrzymywały ją braki taboru. 29 stycznia japońskie lotnictwo zbombardowało pozycje na przedpolach, a w pierwszych dniach lutego doszło do dwudniowej bitwy na południe od miasta. Około 5 tys. dobrze uzbrojonych Japończyków pokonało tam mniej więcej 15 tys. słabo wyposażonych obrońców. 5 lutego rano Chińczycy odeszli za rzekę Sungari, a o godzinie 13 pierwsze japońskie oddziały wkroczyły bez oporu. Szacowano, że rannych zostało około 500 żołnierzy chińskich, a w mieście zginęło sześciu Rosjan. Wraz z Harbinem Japonia opanowała ostatni wielki ośrodek regionu i przejęła tam kontrolę nad łącznością oraz urzędami.",
+   "opisZrodla": "1) M. Klimecki, Pekin - Szanghaj - Nankin 1937-1945, Bellona, 2008, s. 63; 2) Foreign Relations of the United States, [1932, t. III, dok. 269](https://history.state.gov/historicaldocuments/frus1932v03/d269), Office of the Historian (raport konsula USA w Harbinie); 3) Międzynarodowy Trybunał Wojskowy dla Dalekiego Wschodu, [wyrok, rozdz. V](https://ibiblio.org/hyperwar/PTO/IMTFE/IMTFE-5.html), 1948, s. 585-589.",
+   "opisUwagi": "Liczby wojsk i rannych pochodzą z szacunków konsula USA; danych japońskich o stratach nie znalazłem.",
+   "panstwa": [
+    "Japonia",
+    "Chiny",
+    "Polska"
+   ],
+   "zrodloInformacji": "kronika-ii-wojna",
+   "kronika": "w16-3-3"
+  },
+  {
+   "rok": 1932,
+   "rokDo": 1932,
+   "id": "w16-3-4",
+   "kat": "opor-1932",
+   "typ": "znacznik",
+   "nazwa": "Zamach Yun Bong-gila w Szanghaju",
+   "data": "29 kwietnia 1932 r.",
+   "lat": 31.274,
+   "lng": 121.478,
+   "kolor": "#69f0ae",
+   "symbol": "zamach",
+   "opis": "29 kwietnia 1932 r. w parku Hongkou w Szanghaju Koreańczyk Yun Bong-gil rzucił bombę na trybunę z dowódcami japońskimi. Trwał tam obchód urodzin cesarza Hirohito, połączony z uczczeniem zwycięstwa w walkach o miasto. Zamachowiec należał do Koreańskiego Korpusu Patriotycznego, tajnej grupy Kim Gu, działacza Tymczasowego Rządu Korei na wychodźstwie. Dążyła ona do odzyskania niepodległości Korei, którą Japonia rządziła jako swoją posiadłością. Ładunek ukryto w pojemniku przypominającym termos i wniesiono między widzów uroczystości. Zginął przewodniczący miejscowych Japończyków Sadaji Kawabata, a dowódca wojsk w Szanghaju gen. Yoshinori Shirakawa zmarł z ran w maju. Poseł Mamoru Shigemitsu stracił nogę, wiceadm. Kichisaburo Nomura oko, a ranni zostali też gen. Kenkichi Ueda i konsul Kuramatsu Murai. Yuna schwytano na miejscu, 25 maja sąd wojskowy skazał go na śmierć, a wyrok wykonano 19 grudnia w Japonii. Zamach nie przerwał rokowań o rozejm, który Shigemitsu podpisał w szpitalu. Zyskał za to Koreańczykom uznanie w Chinach, a rząd Czang Kaj-szeka zaczął szkolić ich ochotników.",
+   "opisZrodla": "1) M. Klimecki, Pekin - Szanghaj - Nankin 1937-1945, Bellona, 2008, s. 81-82; 2) Academy of Korean Studies, [Hongkou Park Incident (Encyklopedia kultury koreańskiej)](https://encykorea.aks.ac.kr/Article/E0065823); 3) Weekly Kyunghyang, [artykuł o skutkach zamachu Yun Bong-gila](https://weekly.khan.co.kr/article/202308181047321), 2023. Pomocniczo: Time, [Japan: An End to Toadying](https://time.com/archive/6763682/japan-an-end-to-toadying/); Korea.net, [sylwetka Yun Bong-gila](https://www.korea.net/NewsFocus/People/view?articleId=129702), 2015.",
+   "opisUwagi": "Śmierć Shirakawy datuje się na 24 lub 26 maja, a egzekucję na 18 grudnia w Osace albo 19 grudnia pod Kanazawą.",
+   "panstwa": [
+    "Korea",
+    "Japonia"
+   ],
+   "zrodloInformacji": "kronika-ii-wojna",
+   "kronika": "w16-3-4"
+  },
+  {
+   "rok": 1932,
+   "rokDo": 1932,
+   "id": "w16-3-5",
+   "kat": "dyplomacja-1932",
+   "typ": "znacznik",
+   "nazwa": "Rozejm w Szanghaju",
+   "data": "5 maja 1932 r.",
+   "lat": 31.23,
+   "lng": 121.44,
+   "kolor": "#ffd740",
+   "symbol": "traktat",
+   "opis": "5 maja 1932 r. w Szanghaju przedstawiciele Chin i Japonii podpisali porozumienie, które ostatecznie przerywało walki trwające tam od 28 stycznia. Faktyczne zawieszenie broni obowiązywało od początku marca, gdy do rokowań wezwało strony Zgromadzenie Ligi Narodów. Rozmowy rozpoczęły się 10 marca i utknęły w kwietniu na sporze o termin wycofania wojsk japońskich. Pośredniczyli brytyjski poseł Miles Lampson oraz przedstawiciele Stanów Zjednoczonych, Francji i Włoch. W imieniu Chin podpisał umowę wiceminister Guo Taiqi, a w imieniu Japonii ranny w zamachu poseł Mamoru Shigemitsu i gen. Kenkichi Ueda. Wojska chińskie miały pozostać na zajmowanych stanowiskach, czyli z dala od miasta. Japończycy zobowiązali się wrócić do Osiedla Międzynarodowego i przyległych ulic Hongkou, gdzie stali przed bitwą. Wykonania umowy pilnowała dwunastoosobowa komisja z udziałem czterech mocarstw, a porządek w opuszczanych dzielnicach przejęła chińska policja. Ostatnie jednostki armii japońskiej odpłynęły 31 maja, natomiast piechota morska zachowała swój garnizon. Dla armii chińskiej Szanghaj stał się odtąd strefą zdemilitaryzowaną, a układ przetrwał do sierpnia 1937 r.",
+   "opisZrodla": "1) Foreign Relations of the United States, [Japan 1931-1941, t. I, dok. 163](https://history.state.gov/historicaldocuments/frus1931-41v01/d163), Office of the Historian (tekst umowy); 2) Międzynarodowy Trybunał Wojskowy dla Dalekiego Wschodu, [wyrok, rozdz. V](https://ibiblio.org/hyperwar/PTO/IMTFE/IMTFE-5.html), 1948, s. 598-599; 3) Academy of Chinese Studies (Hongkong), [The January 28th Incident](https://chiculture.org.hk/en/photo-story/3153). Pomocniczo: Library of Congress, [Events Leading Up to World War II, 1932](https://ibiblio.org/pha/events/1932.html), 1944; M. Klimecki, Pekin - Szanghaj - Nankin 1937-1945, Bellona, 2008, s. 82; M. R. Peattie, [The Dragon's Seed](https://web.tohoku.ac.jp/modern-japan/wp-content/uploads/Battle-for-China-CH2-copy.pdf), w: The Battle for China, s. 67.",
+   "panstwa": [
+    "Japonia",
+    "Chiny"
+   ],
+   "zrodloInformacji": "kronika-ii-wojna",
+   "kronika": "w16-3-5"
+  },
+  {
+   "rok": 1932,
+   "rokDo": 1932,
+   "id": "w26-4-2",
+   "kat": "represje-1932",
+   "typ": "znacznik",
+   "nazwa": "System „kobiet pocieszycielek”",
+   "data": "1932–1945 r.",
+   "lat": 31.26,
+   "lng": 121.48,
+   "kolor": "#367ef2",
+   "symbol": "lancuch",
+   "rozmiar": 1.35,
+   "opis": "Od stycznia 1932 r., gdy pierwsze placówki powstały w Szanghaju, do sierpnia 1945 r. japońskie wojsko utrzymywało domy publiczne, w których wykorzystywano kobiety nazywane „pocieszycielkami”. Dowództwo tłumaczyło to potrzebą ograniczenia gwałtów na ludności i chorób wśród żołnierzy. Kobiety do Szanghaju zamówił w prefekturze Nagasaki jeden z tamtejszych dowódców Yasuji Okamura, a w 1938 r. naborem zajęły się okólniki ministerstwa wojny i sztabów. Lokale prowadzili prywatni przedsiębiorcy lub samo wojsko, które ustalało regulaminy, godziny i badania lekarskie oraz zapewniało transport. Trafiały do nich Koreanki, Chinki, Tajwanki, Japonki, Filipinki, Indonezyjki i Holenderki, często niepełnoletnie. Wiele zwerbowano obietnicą zwykłej pracy albo za długi rodziny, a na terenach okupowanych także porywano, i trzymano je bez możliwości odejścia. Trybunał w Tokio pominął sprawę, a w 1948 r. holenderski sąd w Batawii skazał sprawców zmuszania Holenderek z obozów na Jawie. W 1991 r. publicznie wystąpiła Koreanka Kim Hak-sun, a 4 sierpnia 1993 r. rząd Japonii w oświadczeniu Yohei Kono uznał udział wojska i przymus. Liczba kobiet jest szacunkowa: Ikuhiko Hata podał około 20 tysięcy, Yoshiaki Yoshimi od 45 do 200 tysięcy, a Su Zhiliang 360-410 tysięcy. W 2007 r. premier Shinzo Abe twierdził, że brak dowodów przymusu ze strony władz, i spór ten nadal obciąża stosunki Japonii z Koreą i Chinami.",
+   "opisZrodla": "1) Su Zhiliang i in., [artykuł o placówkach w Szanghaju](https://apjjf.org/2021/5/Su), „Asia-Pacific Journal”, 2021; 2) U. Dolgopol, S. Paranjape, [Comfort Women: An Unfinished Ordeal](https://www.icj.org/wp-content/uploads/1994/01/Japan-comfort-women-fact-finding-report-1994-eng.pdf), Międzynarodowa Komisja Prawników, 1994, s. 7-8, 16-17, 30-43; 3) [Number of Comfort Stations and Comfort Women](https://www.awf.or.jp/e1/facts-07.html), Asian Women's Fund, Tokio. Pomocniczo: [Fact Sheet on Japanese Military „Comfort Women”](https://apjjf.org/asia-pacific-journal-feature/4829/article), „Asia-Pacific Journal”, 2015; [Researching Japanese War Crimes Records](https://www.archives.gov/files/iwg/japanese-war-crimes/introductory-essays.pdf), National Archives, 2006, s. 15.",
+   "opisUwagi": "Szacunki różnią się, bo badacze przyjmują inną liczbę żołnierzy przypadających na jedną kobietę i inną częstość wymiany. Ikuhiko Hata w 1993 r. sam podawał 90 tysięcy, a w 1999 r. obniżył tę liczbę.",
+   "panstwa": [
+    "Japonia",
+    "Holandia",
+    "Korea",
+    "Indonezja"
+   ],
+   "zrodloInformacji": "kronika-ii-wojna",
+   "kronika": "w26-4-2"
+  },
+  {
+   "rok": 1932,
+   "rokDo": 1932,
+   "id": "w26-4-1",
+   "kat": "represje-1932",
+   "typ": "znacznik",
+   "nazwa": "Masakra w Pingdingshanie",
+   "data": "16 września 1932 r.",
+   "lat": 41.83,
+   "lng": 123.9,
+   "kolor": "#367ef2",
+   "symbol": "masakra",
+   "opis": "16 września 1932 r. żołnierze japońscy zabili większość mieszkańców wsi Pingdingshan koło Fushunu w Mandżurii. Poprzedniej nocy chiński oddział partyzancki Tang Juwu zaatakował Fushun i tamtejszą kopalnię węgla, będącą w rękach japońskich. Decyzję o odwecie na wsi podjęto na nadzwyczajnej naradzie dowództwa miejscowego garnizonu z żandarmerią. Wykonała ją 2. Kompania 2. Batalionu Samodzielnej Straży Garnizonowej Armii Kwantuńskiej, którą według prac chińskich dowodził kpt. Seiichi Kawakami. We wsi stało około 400 domostw, a ofiarami byli głównie cywile, w tym kobiety, dzieci i starcy. Mieszkańców zebrano pod pozorem wspólnej fotografii, otoczono i ostrzelano z karabinów maszynowych, po czym spalono ciała i wysadzono skarpę, aby je przysypać. Pod koniec listopada wiadomość podał Reuters, a chińskie ministerstwo spraw zagranicznych przekazało opis zdarzenia dyplomatom amerykańskim. Troje ocalałych pozwało Japonię w 1996 r., lecz sądy uznały sam fakt masakry i odmówiły odszkodowań, co w maju 2006 r. utrzymał Sąd Najwyższy. Źródła chińskie mówią o około 3000 zabitych, a nota chińska z 1932 r. o ponad 700 zabitych na miejscu i 60-70 zmarłych później w trzech wsiach. Ocalało kilkadziesiąt osób, a w 2009 r. 24 członków japońskiego parlamentu wysłało im list z przeprosinami.",
+   "opisZrodla": "1) [nota chińskiego ministerstwa spraw zagranicznych o wydarzeniach w Pingdingshanie](https://history.state.gov/historicaldocuments/frus1932v04/d363), Foreign Relations of the United States 1932, t. IV, dok. 363; 2) [平頂山事件](https://www.ne.jp/asahi/suopei/net/2_higai/6_heityozan/higai_heityozan.htm), Stowarzyszenie wspierające chińskich powodów, Tokio (opracowanie japońskie); 3) [Court recognizes 1932 massacre, rejects redress](https://japantimes.co.jp/news/2002/06/29/national/court-recognizes-1932-massacre-rejects-redress), „The Japan Times”, 29 VI 2002. Pomocniczo: [„China Daily” o wyroku z 2006 r.](https://www.chinadaily.com.cn/china/2006-05/19/content_595748.htm); [„Shimbun Akahata”, 9 XII 2004](https://www.jcp.or.jp/akahata/aik3/2004-12-09/2004-12-09faq.html); [Ambasada Chin w Manili o liście z 2009 r.](https://ph.china-embassy.gov.cn/eng/xwdt/200905/t20090506_1156692.htm); [artykuł o sprawcach](https://www.sohu.com/a/990202998_121157396), Sohu, 2026.",
+   "opisUwagi": "Liczba około 3000 zabitych pochodzi z ustaleń chińskich i relacji ocalałych, a nota z 1932 r. podaje, że żołnierze spędzili około 3000 ludzi, lecz ofiar wymienia znacznie mniej. Nazwisko dowódcy kompanii podaje tylko artykuł chiński.",
+   "panstwa": [
+    "Chiny",
+    "Japonia"
+   ],
+   "zrodloInformacji": "kronika-ii-wojna",
+   "kronika": "w26-4-1"
+  },
+  {
+   "rok": 1932,
+   "rokDo": 1932,
+   "id": "zw62-1-6d",
+   "kat": "konflikty-1932",
+   "typ": "znacznik",
+   "nazwa": "Czwarta kampania okrążająca przeciw komunistom",
+   "data": "grudzień 1932 – marzec 1933 r.",
+   "lat": 27.1,
+   "lng": 115.93,
+   "kolor": "#ff5252",
+   "symbol": "okrazenie",
+   "rozmiar": 0.75,
+   "opis": "Od grudnia 1932 r. do marca 1933 r. Kuomintang prowadził czwartą kampanię przeciw centralnej bazie komunistów w Jiangxi. Czang Kaj-szek przerzucił tam około 400 tys. żołnierzy, gdy jesienią zniszczył bazy w Hubei i na sąsiednich pograniczach. Główne uderzenie miał wykonać gen. Chen Cheng z 12 dywizjami w trzech kolumnach, a reszta wojsk blokowała okolicę. Armią Czerwoną, liczącą 40–70 tys. ludzi, dowodzili Zhu De i komisarz Zhou Enlai, bo Mao Zedonga odsunięto od spraw wojskowych. Na żądanie kierownictwa partii oblegała ona najpierw Nanfeng, lecz 13 lutego odstąpiła od miasta. Pozorowany atak 11. Armii rozdzielił potem kolumny Chen Chenga, a 27 i 28 lutego w deszczu pod Huangpi zniszczono 52. i 59. Dywizję, przy czym gen. Li Ming zginął, a gen. Chen Shiji dostał się do niewoli. 20–21 marca pod Caotaigang rozbito elitarną 11. Dywizję gen. Xiao Qiana. Kuomintang stracił większość trzech dywizji i około 10 tys. jeńców, a historyk z Tajpej uznaje te straty za najcięższe w dotychczasowych kampaniach. W kwietniu wojska odeszły także z powodu walk z Japończykami przy Wielkim Murze, a Chen Chenga ukarano obniżeniem stopnia.",
+   "opisZrodla": "1) [Wilbur W. Hsu, Survival through Adaptation. The Chinese Red Army and the Encirclement Campaigns, 1927–1936, praca magisterska, U.S. Army Command and General Staff College, Fort Leavenworth 2012, s. 170–176](https://archive.org/details/DTIC_ADA563174); 2) [Lin Bohan, Dabai zaiqi. Chen Cheng Jiangxi jiaogong zhi yanjiu (1931–1934), „Zhengda Shicui”, nr 17, National Chengchi University, Tajpej 2009, s. 123–125](https://ah.lib.nccu.edu.tw/bitstream/140.119/126119/1/103.pdf); 3) [Chen Cheng (Ch’en Ch’eng), w: H. L. Boorman (red.), Biographical Dictionary of Republican China, Columbia University Press, wersja cyfrowa ENP-China](https://xboorman.enpchina.eu/biographie/chen-cheng/); 4) [Zhongguo gongchandang dashiji (Kronika wydarzeń KPCh), 1933 r., serwis KPCh „Renmin Ribao”](https://cpc.people.com.cn/BIG5/64162/64164/4415979.html); 5) [Edgar Snow, Red Star over China, Victor Gollancz (relacja Mao Zedonga), s. 185–186](https://archive.org/details/in.ernet.dli.2015.52426)",
+   "opisUwagi": "Siłę atakujących podaje się od 400 do 500 tys., a Armii Czerwonej od 40 do 70 tys.",
+   "panstwa": [
+    "Chiny"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw62-1-6d"
+  },
+  {
+   "rok": 1932,
+   "rokDo": 1932,
+   "id": "zw62-1-8",
+   "kat": "ruchy-chiny-1932",
+   "typ": "ruch",
+   "nazwa": "Czwarta Armia Czerwona → do Syczuanu",
+   "data": "październik 1932 – luty 1933 r.",
+   "strona": "Chińscy komuniści",
+   "pkt": [
+    [
+     31.288,
+     114.618
+    ],
+    [
+     32.129,
+     112.772
+    ],
+    [
+     33.226,
+     110.053
+    ],
+    [
+     33.153,
+     107.33
+    ],
+    [
+     31.912,
+     107.245
+    ],
+    [
+     31.868,
+     106.748
+    ]
+   ],
+   "kolor": "#c51162",
+   "rodzajRuchu": "odwrot-walczacy",
+   "grubosc": 4,
+   "opis": "Od 10 października 1932 r. do lutego 1933 r. komunistyczna 4. Armia Frontowa przeszła z pogranicza Hubei, Henanu i Anhui do północnego Syczuanu. Baza na północ od Wuhanu nie wytrzymała ataku ponad 300 tys. żołnierzy Kuomintangu i partia zdecydowała o wymarszu ponad 20 tys. ludzi. Kierowali nim Zhang Guotao, członek władz partii, i dowódca wojskowy Xu Xiangqian, a na miejscu zostały mniejsze oddziały. Kolumna przekroczyła linię Pekin–Hankou i w rejonie Zaoyangu stoczyła ciężkie walki z pościgiem. 11 listopada na przełęczy Manchuan w górach Qinling zagrodziło jej drogę pięć dywizji, a wyrwała się po trzech dniach. Potem doszła blisko Xi’anu, jeszcze raz przekroczyła góry i 9 grudnia stanęła pod Chenggu nad rzeką Han. Dzień później dowódcy dywizji zebrali się tam na naradzie o dalszej drodze. Za rzeką naliczono około 14,4 tys. ludzi, którzy 18 grudnia przez zimowe góry Daba weszli do Syczuanu. Miejscowi generałowie walczyli wtedy między sobą, dlatego wojsko bez większego trudu zajęło Tongjiang, Nanjiang i Bazhong. 7 lutego 1933 r. ogłoszono tam rząd rad, a nowa baza przetrwała do wiosny 1935 r.",
+   "opisZrodla": "1) [Xu Xiangqian (Hsü Hsiang-ch’ien); Zhang Guotao (Chang Kuo-t’ao), w: H. L. Boorman (red.), Biographical Dictionary of Republican China, Columbia University Press, wersja cyfrowa ENP-China](https://xboorman.enpchina.eu/biographie/xu-xiangqian/); 2) [Zhongguo gongchandang dashiji (Kronika wydarzeń KPCh), 1932 i 1933 r., serwis KPCh „Renmin Ribao”](https://cpc.people.com.cn/BIG5/64162/64164/4415973.html); 3) [Xu Xiangqian huazhuan (Biografia Xu Xiangqiana w obrazach), rozdział o marszu na zachód, Biblioteka Prowincji Shaanxi](https://www.sxlib.org.cn/dfzy/rwk/bqjsldr/xxq/qwts/xxqhz/201707/t20170719_822634.html); 4) [Komuniści w Syczuanie, depesza z Szanghaju, „Hokitika Guardian”, 2 marca 1933 r., s. 6, Papers Past, National Library of New Zealand](https://paperspast.natlib.govt.nz/newspapers/HOG19330302.2.50); 5) [Edgar Snow, Red Star over China, Victor Gollancz (relacja Mao Zedonga), s. 331 i 212](https://archive.org/details/in.ernet.dli.2015.52426)",
+   "opisUwagi": "Boorman datuje wymarsz na 25 listopada 1932 r., źródła chińskie na październik. Przebieg marszu znany jest głównie z relacji komunistów, którzy winę za porażkę przypisali Zhangowi.",
+   "panstwa": [
+    "Chiny"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw62-1-8"
   }
  ]
 }

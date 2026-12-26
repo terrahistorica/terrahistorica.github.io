@@ -416,7 +416,7 @@ W scenie otwórz zakładkę **Wygląd** (albo „Data i efekty”). Widać tylko
 | Nalot | punkt, napis | samoloty lecą z miejsca wskazanego na mapie (✈ można przeciągać) |
 | Reflektor | każdy obiekt, napis | reszta mapy ciemnieje |
 | Wzór na obszarze | obszar | paski, kropki albo kratka; tylko w kronice |
-| Podświetlone rzeki | każdy obiekt, napis, pauza | rzeka z podpisem; 34 rzeki do wyboru |
+| Podświetlone rzeki | każdy obiekt, napis, pauza | rzeka z podpisem; 61 rzek do wyboru |
 | Śnieg | każdy krok | pada od tej sceny aż do sceny z „przestaje padać” |
 
 Lista efektów w obu kronikach: `studio/kroniki/EFEKTY.md`.
@@ -483,8 +483,20 @@ Zakładka **Narzędzia** w lewym oknie edytora:
 - Punkty rozdziałów są zapisane w kronikach (pole `wlasne`), więc zwykła mapa roku wygląda jak dotąd. Pole `nr` to numer wpisu z projektu.
 - **Zakładka „Materiały”** (w tym samym panelu) to lista portretów, zdjęć i nagrań, które trzeba jeszcze wybrać (pole `materialy` w pliku rozdziału).
   Studio szuka ich w Wikimedia Commons. Wybrany portret trafia do wszystkich strzałek i punktów tej osoby, także w innych rozdziałach.
-- Zdjęcia, plakaty, filmy i nagrania w rozdziałach są wczytywane prosto z Wikimedia Commons (adres `https://…` w polu `plik`), więc do oglądania
+- **Portrety i 52 zdjęcia** dodane 25.12.2026 są zapisane w `studio/kroniki/media/` (pliki `portret-….jpg` i zdjęcia wydarzeń). Pełna lista ze źródłami i poprawkami tekstów: `studio/kroniki/ULEPSZENIA-II-WOJNA.md`.
+- Pozostałe zdjęcia, plakaty, filmy i nagrania w rozdziałach są wczytywane prosto z Wikimedia Commons (adres `https://…` w polu `plik`), więc do oglądania
   potrzebny jest internet. Autor i licencja są pod każdym zdjęciem. Plakaty i ulotki mają dopisek „Materiał propagandowy”.
+
+### Serie „I Wojna Światowa” i „Zimna wojna” (25 grudnia 2026)
+- **I Wojna Światowa**: 36 rozdziałów (`studio/kroniki/i-wojna-01-….json` do `36`), numery wpisów 121–156 z projektu „Kronika I Wojny Światowej”.
+- **Zimna wojna**: 56 rozdziałów (`studio/kroniki/zimna-wojna-01-….json` do `56`), numery wpisów 41–119 z projektu „Kronika Wojen”.
+  Nazwa jest umowna: seria obejmuje wojny od 1905 do 2026 r. (Polska, Rosja, Chiny, Korea, Wietnam, Izrael, Zatoka Perska, wojny po 11 września).
+- Od 26 grudnia 2026 r. wszystkie 92 rozdziały są też na mapie historycznej (przycisk „Kronika”). Po poprawkach w rozdziale trzeba go opublikować jeszcze raz.
+- Obsługa jest taka sama jak w serii „II Wojna Światowa”. Każdy rozdział ma wstęp, części, epilog i quiz.
+- Obie serie mają te same dodatki co „II Wojna Światowa”: tablice dowódców, biogramy, cytaty, komentarze historyków, filmy, liczniki, linie, „przed i po”, „tymczasem”, pytania w trakcie, układanie kolejności, grę na mapie i wersję angielską. Listy: `studio/kroniki/ULEPSZENIA-I-WOJNA.md` i `studio/kroniki/ULEPSZENIA-ZIMNA-WOJNA.md`.
+- Obiekty są zapisane w kronikach (pole `wlasne`), więc zwykła mapa roku się nie zmienia. Pole `nr` to numer wpisu z projektu, np. `126.1.7`.
+- Portrety są w `studio/kroniki/media/portret-os-….jpg`. Zdjęcia wydarzeń wczytują się z Wikimedia Commons, więc do oglądania potrzebny jest internet.
+- Front w tych seriach jest policzony z dat zajęcia miast i ma dopisek „linia przybliżona”. Lista: `studio/kroniki/FRONT-I-PLANY.md`.
 
 ### Format pliku `studio/kroniki/<nazwa>.json`
 ```json

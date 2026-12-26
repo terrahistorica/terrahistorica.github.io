@@ -61,7 +61,7 @@
   // ---- Prognoza: pieniądze i surowce na kolejne tury, gdy nic się nie zmieni ----
   // zwraca [{ tura, skarb, dochod, kontrakty, sur: { … } }]
   Z.prognoza = function (stan, n, ile = R.prognoza.tury) {
-    const N = stan.narody[n], p = Z.podatki(stan, n), doch = zaokr(p.netto + p.dostaje + p.inne), zuz = Z.zuzycie(stan, n).razem, wyd = Z.wydobycie(stan, n), cap = Z.pojemnosc(stan, n);
+    const N = stan.narody[n], p = Z.podatki(stan, n), doch = zaokr(p.netto + p.dostaje + p.inne), zuz = Z.zuzycie(stan, n).razem, wyd = Z.wydobycie(stan, n), cap = Z.pojemnosc(stan, n), zz = Z.zuzycieZastosowan ? Z.zuzycieZastosowan(stan, n) : {};   // zz = zastosowania i amunicja (js/materialy.js)
     const kon = Z.kontraktyNarodu(stan, n).filter(k => !k.wstrzymany), pol = N.pol && Z.POLITYKI[N.pol.typ] ? Z.kosztPolityki(stan, n, N.pol.typ) : 0;
     const sur = Object.assign({}, N.sur), w = [];
     let skarb = N.skarb;
@@ -73,7 +73,7 @@
         if (k.zostalo > (i - 1) * na) kosztK += Z.kosztPierwszejDostawy(stan, n, k.od, k.s, k.ile, k.cena);
         if (i > 1 && k.zostalo > (i - 2) * na) sur[k.s] = Math.min(cap, sur[k.s] + k.ile * na);   // zapłacone w poprzedniej turze
       }
-      for (const s of Object.keys(sur)) sur[s] = Math.max(-1, Math.min(cap, sur[s] + (wyd[s] || 0)) - (zuz[s] || 0));
+      for (const s of Object.keys(sur)) sur[s] = Math.max(-1, Math.min(cap, sur[s] + (wyd[s] || 0)) - (zuz[s] || 0) - (zz[s] || 0));
       const brak = {}; for (const s of Object.keys(sur)) if (sur[s] < 0) { brak[s] = 1; sur[s] = 0; }
       skarb = zaokr(skarb + doch - kosztK - pol);
       w.push({ tura: stan.runda + i, skarb, dochod: doch, kontrakty: zaokr(kosztK), sur: Object.assign({}, sur), brak });

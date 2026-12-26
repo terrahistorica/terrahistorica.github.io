@@ -25,16 +25,10 @@
    "tytul": "gen. George S. Patton",
    "szukaj": "George S. Patton",
    "kroki": [
-    "w13-1-1",
-    "w13-2-5b",
-    "w13-2-5b",
-    "w13-2-7b",
-    "w13-3-4",
-    "w13-3-4",
-    "w13-5-3a",
-    "w13-5-3a"
+    "w13-2-5b"
    ],
-   "id": "m1"
+   "id": "m1",
+   "gotowe": "studio/kroniki/media/portret-patton.jpg"
   },
   {
    "rodzaj": "zdjecie",
@@ -43,21 +37,8 @@
    "podpis": "Feldmarszałek ogląda zapory na plaży, 1944 r. Zdjęcie propagandowe.",
    "po": "w13-1-1",
    "propaganda": true,
-   "id": "m2"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "michal",
-   "tytul": "król Michał I",
-   "szukaj": "Michael I of Romania 1944",
-   "kroki": [
-    "w13-1-2a",
-    "w13-1-2c",
-    "w13-1-2d",
-    "w13-2-7a",
-    "w13-3-1a"
-   ],
-   "id": "m3"
+   "id": "m2",
+   "gotowe": "studio/kroniki/media/rommel-wal-atlantycki-1944.jpg"
   },
   {
    "rodzaj": "portret",
@@ -67,7 +48,8 @@
    "kroki": [
     "w13-1-2"
    ],
-   "id": "m4"
+   "id": "m4",
+   "gotowe": "studio/kroniki/media/portret-eisenhower.jpg"
   },
   {
    "rodzaj": "portret",
@@ -75,10 +57,10 @@
    "tytul": "gen. Omar Bradley",
    "szukaj": "Omar Bradley",
    "kroki": [
-    "w13-1-2c",
-    "w13-2-5"
+    "w13-1-2c"
    ],
-   "id": "m5"
+   "id": "m5",
+   "gotowe": "studio/kroniki/media/portret-bradley.jpg"
   },
   {
    "rodzaj": "portret",
@@ -86,10 +68,10 @@
    "tytul": "gen. Bernard Montgomery",
    "szukaj": "Bernard Montgomery 1943",
    "kroki": [
-    "w13-1-2d",
     "w13-4-1"
    ],
-   "id": "m6"
+   "id": "m6",
+   "gotowe": "studio/kroniki/media/portret-montgomery.jpg"
   },
   {
    "rodzaj": "portret",
@@ -99,7 +81,8 @@
    "kroki": [
     "w13-2-4"
    ],
-   "id": "m7"
+   "id": "m7",
+   "gotowe": "studio/kroniki/media/portret-stauffenberg.jpg"
   },
   {
    "rodzaj": "portret",
@@ -109,7 +92,8 @@
    "kroki": [
     "w13-3-1b"
    ],
-   "id": "m8"
+   "id": "m8",
+   "gotowe": "studio/kroniki/media/portret-delattre.jpg"
   },
   {
    "rodzaj": "portret",
@@ -119,7 +103,8 @@
    "kroki": [
     "w13-3-3"
    ],
-   "id": "m9"
+   "id": "m9",
+   "gotowe": "studio/kroniki/media/portret-model.jpg"
   },
   {
    "rodzaj": "portret",
@@ -127,10 +112,10 @@
    "tytul": "gen. Philippe Leclerc",
    "szukaj": "Philippe Leclerc de Hauteclocque",
    "kroki": [
-    "w13-3-2",
-    "w13-4-6"
+    "w13-3-2"
    ],
-   "id": "m10"
+   "id": "m10",
+   "gotowe": "studio/kroniki/media/portret-leclerc.png"
   },
   {
    "rodzaj": "portret",
@@ -140,7 +125,8 @@
    "kroki": [
     "w13-4-1c"
    ],
-   "id": "m11"
+   "id": "m11",
+   "gotowe": "studio/kroniki/media/portret-sosabowski.jpg"
   },
   {
    "rodzaj": "portret",
@@ -150,7 +136,8 @@
    "kroki": [
     "w13-6-8"
    ],
-   "id": "m12"
+   "id": "m12",
+   "gotowe": "studio/kroniki/media/portret-erwin-rommel.jpg"
   },
   {
    "rodzaj": "portret",
@@ -160,7 +147,8 @@
    "kroki": [
     "w13-6-10"
    ],
-   "id": "m13"
+   "id": "m13",
+   "gotowe": "studio/kroniki/media/portret-degaulle.jpg"
   },
   {
    "rodzaj": "portret",
@@ -170,7 +158,8 @@
    "kroki": [
     "w13-5-1"
    ],
-   "id": "m14"
+   "id": "m14",
+   "gotowe": "studio/kroniki/media/portret-rundstedt.jpg"
   },
   {
    "rodzaj": "portret",
@@ -180,7 +169,8 @@
    "kroki": [
     "w13-5-1b"
    ],
-   "id": "m15"
+   "id": "m15",
+   "gotowe": "studio/kroniki/media/portret-manteuffel.jpg"
   },
   {
    "rodzaj": "portret",
@@ -190,8 +180,18 @@
    "kroki": [
     "w13-5-3"
    ],
-   "id": "m16"
+   "id": "m16",
+   "gotowe": "studio/kroniki/media/portret-mcauliffe.jpg"
   }
+ ],
+ "slownik": [
+  "desant, desantem | lądowanie wojska z morza albo z powietrza",
+  "przyczółek, przyczółku | zajęty kawałek brzegu, z którego rusza dalsze natarcie",
+  "V-1 | latająca bomba bez pilota",
+  "V-2 | pierwsza rakieta użyta w wojnie na dużą skalę",
+  "szybowce, szybowcami | samoloty bez silnika, które siadają cicho",
+  "kocioł, worek, worku | teren, na którym wojsko jest prawie całkiem otoczone",
+  "klif | wysoki, stromy brzeg morza"
  ],
  "wlasne": [
   {
@@ -2558,12 +2558,22 @@
    "wazna": true
   },
   {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/rommel-wal-atlantycki-1944.jpg",
+   "tytul": "Rommel na Wale Atlantyckim",
+   "podpis": "Feldmarszałek ogląda zapory na plaży, kwiecień 1944 r. Zdjęcie propagandowe.",
+   "zrodlo": "Jesse, Bundesarchiv Bild 101I-719-0243-33 · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "link": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-719-0243-33,_Atlantikwall,_Inspektion_Erwin_Rommel_mit_Offizieren.jpg"
+  },
+  {
    "typ": "obiekt",
    "id": "w13-6-1",
    "tekst": "Niemieckie kutry atakują ćwiczenia przed desantem. Ginie około 750 Amerykanów, a sprawę utajniono.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "28 kwietnia 1944"
+   "kalendarz": "28 kwietnia 1944",
+   "efekt": "wybuch",
+   "odglosy": "morze"
   },
   {
    "typ": "wyczysc",
@@ -2578,6 +2588,36 @@
    "kalendarz": false,
    "wazna": true,
    "muzyka": "epicka"
+  },
+  {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Dowódcy inwazji",
+   "podtytul": "6 czerwca 1944 r.",
+   "kolumny": [
+    {
+     "nazwa": "Alianci",
+     "flaga": "us48",
+     "wiersze": [
+      "Naczelny dowódca | gen. Dwight Eisenhower",
+      "Wojska lądowe | gen. Bernard Montgomery",
+      "1. Armia USA | gen. Omar Bradley",
+      "2. Armia brytyjska | gen. Miles Dempsey",
+      "Flota | adm. Bertram Ramsay"
+     ]
+    },
+    {
+     "nazwa": "Niemcy",
+     "flaga": "de_nazi",
+     "wiersze": [
+      "Wojska na Zachodzie | Gerd von Rundstedt",
+      "Grupa Armii „B” | Erwin Rommel",
+      "7. Armia w Normandii | Friedrich Dollmann"
+     ]
+    }
+   ],
+   "zrodlo": "U.S. Army Center of Military History; Imperial War Museums",
+   "kalendarz": false
   },
   {
    "typ": "kamera",
@@ -2631,7 +2671,13 @@
    "typ": "obiekt",
    "id": "w13-1-2a",
    "tekst": "Amerykańscy spadochroniarze lądują w nocy, rozrzuceni po polach i bagnach.",
-   "kalendarz": "5 czerwca 1944"
+   "kalendarz": "5 czerwca 1944",
+   "zeton": "samolot",
+   "efekt": "samoloty",
+   "licznik": {
+    "do": 2499,
+    "opis": "zabitych, rannych i zaginionych spadochroniarzy USA"
+   }
   },
   {
    "typ": "film",
@@ -2648,14 +2694,22 @@
    "typ": "obiekt",
    "id": "w13-1-2b",
    "tekst": "Brytyjczycy szybowcami siadają tuż obok mostów i zdobywają je w kilkanaście minut.",
-   "kalendarz": "5 czerwca 1944"
+   "kalendarz": "5 czerwca 1944",
+   "zeton": "samolot"
   },
   {
    "typ": "obiekt",
    "id": "w13-1-2",
    "tekst": "O świcie pod plaże podpływa blisko siedem tysięcy statków i okrętów.",
    "kalendarz": "6 czerwca 1944",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal",
+   "odglosy": "morze",
+   "portret": "studio/kroniki/media/portret-eisenhower.jpg",
+   "portretPodpis": "gen. Dwight Eisenhower",
+   "portretZrodlo": "armia USA · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:(Photograph_of_General_Dwight_D._Eisenhower,_Supreme_Commander,_Allied_Forces)_-_DPLA_-_a3e37bf6d0855a74fe2833dde579e9d0.jpg"
   },
   {
    "typ": "zdjecie",
@@ -2669,7 +2723,13 @@
    "typ": "obiekt",
    "id": "w13-1-2c",
    "tekst": "Na plaży Omaha w kilka godzin ginie lub zostaje rannych ponad dwa tysiące Amerykanów.",
-   "kalendarz": "6 czerwca 1944"
+   "kalendarz": "6 czerwca 1944",
+   "zeton": "okret",
+   "odglosy": "morze",
+   "portret": "studio/kroniki/media/portret-bradley.jpg",
+   "portretPodpis": "gen. Omar Bradley",
+   "portretZrodlo": "armia USA · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Omar_Bradley,_official_military_photo,_1949.JPEG"
   },
   {
    "typ": "obiekt",
@@ -2683,7 +2743,9 @@
    "typ": "obiekt",
    "id": "w13-1-2d",
    "tekst": "Brytyjczycy lądują na plażach Gold i Sword, ale Caen nie zdobywają.",
-   "kalendarz": "6 czerwca 1944"
+   "kalendarz": "6 czerwca 1944",
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -2697,14 +2759,21 @@
    "typ": "obiekt",
    "id": "w13-1-2e",
    "tekst": "Kanadyjczycy dochodzą tego dnia najdalej w głąb lądu.",
-   "kalendarz": "6 czerwca 1944"
+   "kalendarz": "6 czerwca 1944",
+   "zeton": "okret",
+   "odglosy": "morze",
+   "licznik": {
+    "do": 340,
+    "opis": "zabitych i zmarłych z ran"
+   }
   },
   {
    "typ": "obiekt",
    "id": "w13-1-2f",
    "tekst": "Żołnierze wspinają się po linach na 30-metrowy klif. Dział na górze nie ma, stoją ukryte dalej.",
    "kalendarz": "6 czerwca 1944",
-   "wazna": true
+   "wazna": true,
+   "efekt": "karabin"
   },
   {
    "typ": "plansza",
@@ -2759,7 +2828,8 @@
    "typ": "obiekt",
    "id": "w13-1-5",
    "tekst": "Kilka czołgów Tygrys zatrzymuje całą brytyjską dywizję pancerną.",
-   "kalendarz": "13 czerwca 1944"
+   "kalendarz": "13 czerwca 1944",
+   "efekt": "czolgi"
   },
   {
    "typ": "obiekt",
@@ -2768,7 +2838,16 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "13 czerwca 1944",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     50.7,
+     1.3
+    ],
+    "ile": 3
+   },
+   "efekt": "syrena"
   },
   {
    "typ": "obiekt",
@@ -2776,7 +2855,17 @@
    "tekst": "Amerykanie przecinają półwysep i odcinają port.",
    "kamera": true,
    "zoom": 8.6,
-   "kalendarz": "14 czerwca 1944"
+   "kalendarz": "14 czerwca 1944",
+   "daty": [
+    {
+     "data": "16 czerwca 1944",
+     "miejsce": "Saint-Sauveur-le-Vicomte",
+     "gdzie": [
+      49.39,
+      -1.53
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2785,7 +2874,8 @@
    "kamera": true,
    "zoom": 7.2,
    "kalendarz": "19 czerwca 1944",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "morze"
   },
   {
    "typ": "zdjecie",
@@ -2808,7 +2898,12 @@
    "kalendarz": "27 czerwca 1944",
    "wazna": true,
    "przesuwaFront": "alianci",
-   "szerokoscFrontu": 16
+   "szerokoscFrontu": 16,
+   "ostrzal": "artyleria",
+   "licznik": {
+    "do": 39000,
+    "opis": "jeńców od 6 czerwca do 1 lipca"
+   }
   },
   {
    "typ": "wyczysc",
@@ -2836,7 +2931,20 @@
    "typ": "obiekt",
    "id": "w13-2-1",
    "tekst": "Po miesiącu walk i wielkim nalocie alianci wchodzą w gruzy miasta.",
-   "kalendarz": "9 lipca 1944"
+   "kalendarz": "9 lipca 1944",
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     50,
+     -0.9
+    ],
+    "ile": 5
+   },
+   "licznik": {
+    "do": 2200,
+    "przed": "ponad",
+    "opis": "ton bomb na skraj miasta"
+   }
   },
   {
    "typ": "obiekt",
@@ -2857,7 +2965,12 @@
    "kamera": true,
    "zoom": 6,
    "kalendarz": "20 lipca 1944",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch",
+   "portret": "studio/kroniki/media/portret-stauffenberg.jpg",
+   "portretPodpis": "płk Claus von Stauffenberg",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Claus_von_Stauffenberg_Portrait_Photograph.jpg"
   },
   {
    "typ": "obiekt",
@@ -2866,7 +2979,16 @@
    "kamera": true,
    "zoom": 7.2,
    "kalendarz": "25 lipca 1944",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     50,
+     -1.8
+    ],
+    "ile": 6
+   },
+   "efekt": "samoloty"
   },
   {
    "typ": "obiekt",
@@ -2874,7 +2996,8 @@
    "tekst": "W kilka dni Amerykanie wychodzą na otwartą przestrzeń.",
    "kamera": true,
    "zoom": 8.6,
-   "kalendarz": "26 lipca 1944"
+   "kalendarz": "26 lipca 1944",
+   "zeton": "czolg"
   },
   {
    "typ": "kamera",
@@ -2890,7 +3013,30 @@
    "id": "w13-2-5b",
    "tekst": "Czołgi Pattona rozjeżdżają się w dwie strony naraz.",
    "kamera": false,
-   "kalendarz": "1 sierpnia 1944"
+   "kalendarz": "1 sierpnia 1944",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "4 sierpnia 1944",
+     "miejsce": "Rennes",
+     "gdzie": [
+      48.11,
+      -1.68
+     ]
+    },
+    {
+     "data": "7 sierpnia 1944",
+     "miejsce": "Brest",
+     "gdzie": [
+      48.4,
+      -4.4
+     ]
+    }
+   ],
+   "portret": "studio/kroniki/media/portret-patton.jpg",
+   "portretPodpis": "gen. George Patton",
+   "portretZrodlo": "Robert F. Cranston / Harry Warnecke · Wikimedia Commons, CC0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:General_George_Patton_by_Robert_F._Cranston,_Lee_Elkins,_and_Harry_Warnecke,_1945,_color_carbro_print,_from_the_National_Portrait_Gallery_-_NPG-NPG_95_404Patton-000002.jpg"
   },
   {
    "typ": "obiekt",
@@ -2910,7 +3056,19 @@
    "typ": "obiekt",
    "id": "w13-2-6",
    "tekst": "Hitler każe uderzyć na zachód. Lotnictwo zatrzymuje czołgi, a Niemcy wchodzą głębiej w worek.",
-   "kalendarz": "7 sierpnia 1944"
+   "kalendarz": "7 sierpnia 1944",
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     49.3,
+     -1.3
+    ],
+    "ile": 4
+   },
+   "portret": "studio/kroniki/media/portret-hitler.jpg",
+   "portretPodpis": "Adolf Hitler",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Adolf_Hitler_cropped_restored_3x4.jpg"
   },
   {
    "typ": "obiekt",
@@ -2922,7 +3080,22 @@
    "portret": "studio/kroniki/media/portret-maczek.jpg",
    "portretPodpis": "gen. Stanisław Maczek",
    "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
-   "portretLink": "https://commons.wikimedia.org/wiki/File:Stanis%C5%82aw_Maczek_1.jpg"
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Stanis%C5%82aw_Maczek_1.jpg",
+   "zeton": "czolg",
+   "licznik": {
+    "do": 325,
+    "opis": "poległych z dywizji gen. Maczka w całej bitwie"
+   },
+   "daty": [
+    {
+     "data": "15 sierpnia 1944",
+     "miejsce": "Jort",
+     "gdzie": [
+      48.97,
+      -0.08
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2930,7 +3103,18 @@
    "tekst": "Od południa nadciąga Patton.",
    "kamera": true,
    "zoom": 8.4,
-   "kalendarz": "10 sierpnia 1944"
+   "kalendarz": "10 sierpnia 1944",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "12 sierpnia 1944",
+     "miejsce": "Alençon",
+     "gdzie": [
+      48.43,
+      0.09
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2939,14 +3123,19 @@
    "kamera": true,
    "zoom": 7.2,
    "kalendarz": "12 sierpnia 1944",
-   "wazna": true
+   "wazna": true,
+   "okrazenie": {
+    "promien": 13
+   },
+   "ostrzal": "artyleria"
   },
   {
    "typ": "obiekt",
    "id": "w13-2-7c",
    "tekst": "Polacy na wzgórzu „Maczuga” są sami okrążeni, ale trzymają drogę ucieczki Niemców.",
    "kalendarz": "19 sierpnia 1944",
-   "wazna": true
+   "wazna": true,
+   "efekt": "karabin"
   },
   {
    "typ": "plansza",
@@ -2968,7 +3157,7 @@
   {
    "typ": "plansza",
    "tytul": "Pościg przez Francję",
-   "podtytul": "15 sierpnia – 16 września 1944 r.",
+   "podtytul": "15 sierpnia – 19 września 1944 r.",
    "tekst": "W miesiąc alianci dochodzą od plaż aż do granicy Niemiec.",
    "rozdzial": true,
    "kalendarz": false,
@@ -3164,7 +3353,9 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "15 sierpnia 1944",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "morze",
+   "ostrzal": "bomby"
   },
   {
    "typ": "obiekt",
@@ -3172,13 +3363,28 @@
    "tekst": "Amerykanie i Francuzi gonią Niemców doliną Rodanu.",
    "kamera": true,
    "zoom": 7.6,
-   "kalendarz": "18 sierpnia 1944"
+   "kalendarz": "18 sierpnia 1944",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "21 sierpnia 1944",
+     "miejsce": "Montélimar",
+     "gdzie": [
+      44.56,
+      4.75
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
    "id": "w13-3-1b",
    "tekst": "Francuzi sami zdobywają dwa wielkie porty.",
-   "kalendarz": "20 sierpnia 1944"
+   "kalendarz": "20–28 sierpnia 1944",
+   "portret": "studio/kroniki/media/portret-delattre.jpg",
+   "portretPodpis": "gen. Jean de Lattre de Tassigny",
+   "portretZrodlo": "Willem van de Poll · Wikimedia Commons, CC BY-SA 3.0 NL",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Jean_de_Lattre_de_Tassigny_(1946).jpg"
   },
   {
    "typ": "obiekt",
@@ -3194,7 +3400,12 @@
    "tekst": "Niemcy przepływają Sekwanę na czym się da i zostawiają czołgi na brzegu.",
    "kamera": true,
    "zoom": 8,
-   "kalendarz": "20 sierpnia 1944"
+   "kalendarz": "20 sierpnia 1944",
+   "zeton": "okret",
+   "portret": "studio/kroniki/media/portret-model.jpg",
+   "portretPodpis": "Walter Model",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Walther_Model_on_the_front.jpg"
   },
   {
    "typ": "obiekt",
@@ -3203,7 +3414,17 @@
    "kamera": true,
    "zoom": 6.8,
    "kalendarz": "25 sierpnia 1944",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum",
+   "efekt": "dzwon",
+   "licznik": {
+    "do": 582,
+    "opis": "zabitych mieszkańców Paryża"
+   },
+   "portret": "studio/kroniki/media/portret-leclerc.png",
+   "portretPodpis": "gen. Philippe Leclerc",
+   "portretZrodlo": "fotograf armii USA · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:G%C3%A9n%C3%A9ral_Leclerc.png"
   },
   {
    "typ": "zdjecie",
@@ -3215,19 +3436,18 @@
   },
   {
    "typ": "obiekt",
-   "id": "w13-3-9",
-   "tekst": "Hitler każe bronić portu do końca. Gdy pada, nadaje się już tylko do odbudowy.",
-   "kamera": true,
-   "zoom": 6.8,
-   "kalendarz": "25 sierpnia 1944"
-  },
-  {
-   "typ": "obiekt",
    "id": "w13-6-3",
    "tekst": "Tysiące ciężarówek dzień i noc wozi paliwo. Większość kierowców to czarnoskórzy żołnierze.",
    "kamera": true,
    "zoom": 7.6,
-   "kalendarz": "25 sierpnia 1944"
+   "kalendarz": "25 sierpnia 1944",
+   "zeton": "ciezarowka",
+   "odglosy": "silniki",
+   "licznik": {
+    "do": 8209,
+    "przed": "średnio",
+    "opis": "ton zaopatrzenia każdego dnia"
+   }
   },
   {
    "typ": "zdjecie",
@@ -3243,7 +3463,18 @@
    "tekst": "Patton dojeżdża do Mozeli i staje, bo brakuje benzyny.",
    "kamera": true,
    "zoom": 7.6,
-   "kalendarz": "26 sierpnia 1944"
+   "kalendarz": "26 sierpnia 1944",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "31 sierpnia 1944",
+     "miejsce": "Verdun",
+     "gdzie": [
+      49.16,
+      5.38
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -3251,7 +3482,34 @@
    "tekst": "Brytyjczycy w pięć dni przejeżdżają prawie 400 kilometrów.",
    "kamera": true,
    "zoom": 7.6,
-   "kalendarz": "30 sierpnia 1944"
+   "kalendarz": "30 sierpnia 1944",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "1 września 1944",
+     "miejsce": "Arras",
+     "gdzie": [
+      50.29,
+      2.78
+     ]
+    },
+    {
+     "data": "3 września 1944",
+     "miejsce": "Bruksela",
+     "gdzie": [
+      50.85,
+      4.35
+     ]
+    },
+    {
+     "data": "4 września 1944",
+     "miejsce": "Antwerpia",
+     "gdzie": [
+      51.22,
+      4.4
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -3260,7 +3518,8 @@
    "kamera": true,
    "zoom": 6.8,
    "kalendarz": "3 września 1944",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum"
   },
   {
    "typ": "obiekt",
@@ -3269,7 +3528,8 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "8 września 1944",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch"
   },
   {
    "typ": "obiekt",
@@ -3306,7 +3566,16 @@
    "portret": "studio/kroniki/media/portret-maczek.jpg",
    "portretPodpis": "gen. Stanisław Maczek",
    "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
-   "portretLink": "https://commons.wikimedia.org/wiki/File:Stanis%C5%82aw_Maczek_1.jpg"
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Stanis%C5%82aw_Maczek_1.jpg",
+   "zeton": "czolg"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w13-3-9",
+   "tekst": "Hitler każe bronić portu do końca. Gdy pada, nadaje się już tylko do odbudowy.",
+   "kamera": true,
+   "zoom": 6.8,
+   "kalendarz": "19 września 1944"
   },
   {
    "typ": "wyczysc",
@@ -3345,7 +3614,7 @@
    ],
    "czas": 4,
    "rysowanie": 2,
-   "tekst": "Niemcy budują po swojej stronie 630 km bunkrów i zapór przeciwczołgowych, od Kleve do Szwajcarii.",
+   "tekst": "Stare niemieckie bunkry sprzed wojny znowu są potrzebne. Zatrzymają aliantów na całą zimę.",
    "pkt": [
     [
      51.79,
@@ -3452,7 +3721,19 @@
    "id": "w13-4-1",
    "tekst": "Desant ma zdobyć mosty aż po Ren. Ostatniego, w Arnhem, nie udaje się utrzymać.",
    "kalendarz": "17 września 1944",
-   "wazna": true
+   "wazna": true,
+   "nalot": {
+    "z": [
+     51.6,
+     3.6
+    ],
+    "ile": 6
+   },
+   "efekt": "samoloty",
+   "portret": "studio/kroniki/media/portret-montgomery.jpg",
+   "portretPodpis": "feldm. Bernard Montgomery",
+   "portretZrodlo": "Edward Malindine (prawdopodobnie) · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:General_Sir_Bernard_Montgomery_in_England,_1943_TR1036.jpg"
   },
   {
    "typ": "kamera",
@@ -3468,7 +3749,18 @@
    "id": "w13-4-1a",
    "tekst": "Trzy dywizje skaczą w biały dzień.",
    "kamera": false,
-   "kalendarz": "17 września 1944"
+   "kalendarz": "17 września 1944",
+   "zeton": "samolot",
+   "daty": [
+    {
+     "data": "18 września 1944",
+     "miejsce": "Eindhoven",
+     "gdzie": [
+      51.44,
+      5.48
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -3502,7 +3794,26 @@
    "zoom": 8.6,
    "kalendarz": "17 września 1944",
    "przesuwaFront": "alianci",
-   "szerokoscFrontu": 16
+   "szerokoscFrontu": 16,
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "18 września 1944",
+     "miejsce": "Son",
+     "gdzie": [
+      51.51,
+      5.5
+     ]
+    },
+    {
+     "data": "19 września 1944",
+     "miejsce": "Nijmegen",
+     "gdzie": [
+      51.84,
+      5.86
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -3519,7 +3830,9 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "19 września 1944",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "odglosy": "deszcz"
   },
   {
    "typ": "obiekt",
@@ -3527,7 +3840,17 @@
    "tekst": "Polska brygada skacze pod ogniem po złej stronie Renu, gdy bitwa jest już przegrana.",
    "kamera": true,
    "zoom": 7.4,
-   "kalendarz": "21 września 1944"
+   "kalendarz": "21 września 1944",
+   "zeton": "samolot",
+   "efekt": "karabin",
+   "licznik": {
+    "do": 97,
+    "opis": "poległych spadochroniarzy gen. Sosabowskiego"
+   },
+   "portret": "studio/kroniki/media/portret-sosabowski.jpg",
+   "portretPodpis": "gen. Stanisław Sosabowski",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Stanis%C5%82aw_Sosabowski.jpg"
   },
   {
    "typ": "obiekt",
@@ -3542,13 +3865,19 @@
    "id": "w13-4-3",
    "tekst": "Akwizgran to pierwsze duże niemieckie miasto w rękach aliantów.",
    "kalendarz": "2 października 1944",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria"
   },
   {
    "typ": "obiekt",
    "id": "w13-4-4",
    "tekst": "Kanadyjczycy brodzą po zalanych polach, żeby otworzyć drogę do portu w Antwerpii.",
-   "kalendarz": "2 października 1944"
+   "kalendarz": "2 października 1944",
+   "odglosy": "deszcz",
+   "licznik": {
+    "do": 12707,
+    "opis": "jeńców z przyczółka pod Breskens"
+   }
   },
   {
    "typ": "obiekt",
@@ -3556,7 +3885,11 @@
    "tekst": "Hitler daje Rommlowi wybór: trucizna albo proces. Niemcom mówi, że marszałek zmarł od ran.",
    "kamera": true,
    "zoom": 6.6,
-   "kalendarz": "14 października 1944"
+   "kalendarz": "14 października 1944",
+   "portret": "studio/kroniki/media/portret-erwin-rommel.jpg",
+   "portretPodpis": "feldm. Erwin Rommel",
+   "portretZrodlo": "Winkelmann · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-J16362,_Erwin_Rommel.jpg"
   },
   {
    "typ": "obiekt",
@@ -3573,7 +3906,11 @@
    "tekst": "Wielkie mocarstwa wreszcie uznają rząd de Gaulle’a.",
    "kamera": true,
    "zoom": 6.4,
-   "kalendarz": "23 października 1944"
+   "kalendarz": "23 października 1944",
+   "portret": "studio/kroniki/media/portret-degaulle.jpg",
+   "portretPodpis": "gen. Charles de Gaulle",
+   "portretZrodlo": "Archiwum Narodowe Wielkiej Brytanii · Wikimedia Commons, bez ograniczeń praw autorskich",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:General_Charles_de_Gaulle_in_1945.jpg"
   },
   {
    "typ": "obiekt",
@@ -3588,7 +3925,12 @@
    "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
    "portretLink": "https://commons.wikimedia.org/wiki/File:Stanis%C5%82aw_Maczek_1.jpg",
    "przesuwaFront": "alianci",
-   "szerokoscFrontu": 14
+   "szerokoscFrontu": 14,
+   "odglosy": "tlum",
+   "licznik": {
+    "do": 151,
+    "opis": "poległych Polaków"
+   }
   },
   {
    "typ": "zdjecie",
@@ -3602,7 +3944,9 @@
    "typ": "obiekt",
    "id": "w13-6-11",
    "tekst": "Komandosi lądują na wyspie zalanej morzem.",
-   "kalendarz": "1 listopada 1944"
+   "kalendarz": "1 listopada 1944",
+   "odglosy": "morze",
+   "ostrzal": "artyleria"
   },
   {
    "typ": "obiekt",
@@ -3610,7 +3954,7 @@
    "tekst": "Dawne forty pod Metzem zatrzymują Pattona na ponad dwa miesiące.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "8 listopada 1944",
+   "kalendarz": "8–22 listopada 1944",
    "przesuwaFront": "alianci",
    "szerokoscFrontu": 16
   },
@@ -3621,7 +3965,8 @@
    "kalendarz": "23 listopada 1944",
    "wazna": true,
    "przesuwaFront": "alianci",
-   "szerokoscFrontu": 16
+   "szerokoscFrontu": 16,
+   "efekt": "dzwon"
   },
   {
    "typ": "obiekt",
@@ -3630,7 +3975,8 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "28 listopada 1944",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "morze"
   },
   {
    "typ": "wyczysc",
@@ -3646,6 +3992,35 @@
    "wazna": true
   },
   {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Kto walczy w Ardenach",
+   "podtytul": "grudzień 1944 r.",
+   "kolumny": [
+    {
+     "nazwa": "Alianci",
+     "flaga": "us48",
+     "wiersze": [
+      "12. Grupa Armii | gen. Omar Bradley",
+      "1. Armia USA | gen. Courtney Hodges",
+      "3. Armia USA | gen. George Patton",
+      "Obrona Bastogne | gen. Anthony McAuliffe"
+     ]
+    },
+    {
+     "nazwa": "Niemcy",
+     "flaga": "de_nazi",
+     "wiersze": [
+      "Grupa Armii „B” | Walter Model",
+      "6. Armia Pancerna SS | Sepp Dietrich",
+      "5. Armia Pancerna | Hasso von Manteuffel"
+     ]
+    }
+   ],
+   "zrodlo": "U.S. Army Center of Military History (Hugh Cole)",
+   "kalendarz": false
+  },
+  {
    "typ": "kamera",
    "srodek": [
     50.2,
@@ -3659,7 +4034,15 @@
    "id": "w13-5-1",
    "tekst": "We mgle uderza ponad 200 tysięcy Niemców. Amerykanie są całkiem zaskoczeni.",
    "kalendarz": "16 grudnia 1944",
-   "wazna": true
+   "wazna": true,
+   "snieg": true,
+   "ostrzal": "artyleria",
+   "odglosy": "wiatr",
+   "efekt": "ostrzal",
+   "portret": "studio/kroniki/media/portret-rundstedt.jpg",
+   "portretPodpis": "feldm. Gerd von Rundstedt",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-L08129,_Gerd_v._Rundstedt.jpg"
   },
   {
    "typ": "obiekt",
@@ -3667,13 +4050,39 @@
    "tekst": "Dywizje SS mają dojść do Mozy w cztery dni. Zatrzymują się w połowie drogi.",
    "kamera": true,
    "zoom": 8.6,
-   "kalendarz": "16 grudnia 1944"
+   "kalendarz": "16 grudnia 1944",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "17 grudnia 1944",
+     "miejsce": "Stavelot",
+     "gdzie": [
+      50.39,
+      5.93
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
    "id": "w13-5-1b",
    "tekst": "Druga armia pancerna idzie dalej i omija Bastogne.",
-   "kalendarz": "16 grudnia 1944"
+   "kalendarz": "16 grudnia 1944",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "21 grudnia 1944",
+     "miejsce": "Bastogne",
+     "gdzie": [
+      50,
+      5.71
+     ]
+    }
+   ],
+   "portret": "studio/kroniki/media/portret-manteuffel.jpg",
+   "portretPodpis": "gen. Hasso von Manteuffel",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1976-143-21,_Hasso_von_Manteuffel.jpg"
   },
   {
    "typ": "obiekt",
@@ -3681,7 +4090,11 @@
    "tekst": "Dwa świeże amerykańskie pułki poddają się, zanim zrozumieją, co się dzieje.",
    "kamera": true,
    "zoom": 7.2,
-   "kalendarz": "16 grudnia 1944"
+   "kalendarz": "16 grudnia 1944",
+   "licznik": {
+    "do": "7000–9000",
+    "opis": "Amerykanów trafia do niewoli"
+   }
   },
   {
    "typ": "obiekt",
@@ -3695,14 +4108,30 @@
    "id": "w13-5-2",
    "tekst": "SS strzela do 84 jeńców z podniesionymi rękami.",
    "kalendarz": "17 grudnia 1944",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
    "id": "w13-5-3",
    "tekst": "Na żądanie kapitulacji amerykański generał odpowiada jednym słowem: „Nuts!”.",
    "kalendarz": "21 grudnia 1944",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "bitwa",
+   "okrazenie": {
+    "promien": 9
+   },
+   "ostrzal": "artyleria",
+   "odglosy": "wiatr",
+   "licznik": {
+    "do": 2000,
+    "przed": "ok.",
+    "opis": "ludzi tracą obrońcy"
+   },
+   "portret": "studio/kroniki/media/portret-mcauliffe.jpg",
+   "portretPodpis": "gen. Anthony McAuliffe",
+   "portretZrodlo": "armia USA · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:LTG_Anthony_C._McAuliffe_(cropped).jpg"
   },
   {
    "typ": "zdjecie",
@@ -3720,7 +4149,8 @@
    "zoom": 8.6,
    "kalendarz": "22 grudnia 1944",
    "przesuwaFront": "alianci",
-   "szerokoscFrontu": 26
+   "szerokoscFrontu": 26,
+   "zeton": "czolg"
   },
   {
    "typ": "obiekt",
@@ -3729,7 +4159,15 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "23 grudnia 1944",
-   "wazna": true
+   "wazna": true,
+   "nalot": {
+    "z": [
+     50.6,
+     4
+    ],
+    "ile": 6
+   },
+   "efekt": "samoloty"
   },
   {
    "typ": "obiekt",
@@ -3750,6 +4188,91 @@
     "24 XII | Niemcy zatrzymani w Ardenach"
    ],
    "kalendarz": false
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Droga nad Ren",
+   "punkty": [
+    "I 1945 | Alianci odbierają cały teren stracony w Ardenach",
+    "7 III 1945 | Amerykanie zdobywają most na Renie w Remagen",
+    "25 IV 1945 | Żołnierze USA i ZSRR spotykają się nad Łabą",
+    "8 V 1945 | Koniec wojny w Europie"
+   ],
+   "tekst": "W Ardenach Hitler stracił ostatnie rezerwy. Zabraknie ich także na wschodzie.",
+   "zrodlo": "opisy wydarzeń w tej i następnych kronikach serii",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
+   "wazna": true
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Gdzie Niemcy spodziewali się głównego lądowania?",
+     "odpowiedzi": [
+      "W Portugalii",
+      "W Calais",
+      "Na Sycylii"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Alianci oszukali ich gumowymi czołgami i fałszywymi rozmowami przez radio."
+    },
+    {
+     "pytanie": "Na której plaży Amerykanie ponieśli największe straty?",
+     "odpowiedzi": [
+      "Omaha",
+      "Juno",
+      "Gold"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "W kilka godzin zginęło lub zostało rannych ponad dwa tysiące żołnierzy."
+    },
+    {
+     "pytanie": "Jak Polacy nazwali wzgórze Mont Ormel pod Falaise?",
+     "odpowiedzi": [
+      "„Most”",
+      "„Klasztor”",
+      "„Maczuga”"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Dywizja gen. Maczka trzymała je, choć sama była okrążona."
+    },
+    {
+     "pytanie": "Co nie udało się w operacji Market Garden?",
+     "odpowiedzi": [
+      "Utrzymać mostu w Arnhem",
+      "Wystartować z Anglii",
+      "Zdobyć Eindhoven"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Zabrakło ostatniego mostu na Renie."
+    },
+    {
+     "pytanie": "Jakie miasto wyzwoliła prawie bez zniszczeń dywizja gen. Maczka?",
+     "odpowiedzi": [
+      "Akwizgran",
+      "Bredę",
+      "Caen"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Mieszkańcy do dziś pamiętają o polskich żołnierzach."
+    },
+    {
+     "pytanie": "Co odpowiedział amerykański generał na żądanie poddania Bastogne?",
+     "odpowiedzi": [
+      "„Jutro”",
+      "„Zgoda”",
+      "„Nuts!”"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "To potocznie „bzdura”. Miasto obroniło się do przyjścia Pattona."
+    }
+   ]
   },
   {
    "typ": "plansza",

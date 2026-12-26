@@ -1,0 +1,536 @@
+{
+  "id": "oblawa-augustowska-1945",
+  "tytul": "Obława augustowska",
+  "podtytul": "Wojna już się skończyła, a setki ludzi zabrano z domów i nikt ich więcej nie zobaczył",
+  "data": "Lipiec 1945",
+  "miejsce": "Puszcza Augustowska i okolice",
+  "minuty": 8,
+  "ostrzezenie": "Teczka opisuje masowe zabójstwo i los zaginionych.",
+  "obraz": {
+    "plik": "pomnik.jpg",
+    "alt": "Pomnik ofiar obławy augustowskiej w Gibach",
+    "podpis": "Pomnik ofiar obławy w Gibach. Zdjęcie z 2018 r.{19}"
+  },
+  "wstep": [
+    "Lipiec 1945 roku. Od dwóch miesięcy w Europie jest pokój. W Puszczy Augustowskiej dziesiątki tysięcy radzieckich żołnierzy idą tyralierą przez lasy i wsie.{10}{13}{14}{15}",
+    "Zatrzymują ponad 7 tysięcy osób. Prawie 600 z nich nie wraca nigdy.{9}{10}{12}{14}{15}{16}"
+  ],
+  "przebieg": {
+    "tytul": "Lipiec 1945 i lata szukania",
+    "plansze": [
+      {
+        "id": "puszcza",
+        "tytul": "Puszcza Augustowska i pogranicze",
+        "opis": "Mapa północno-wschodniej Polski z zaznaczonym Augustowem, Suwałkami, Gibami, jeziorem Brożane, Grodnem i Oleckiem",
+        "uwaga": "Granice z końca 1945 r. Kalety to tylko jedno z miejsc, w których podejrzewa się groby.",
+        "obszar": [
+          22,
+          53.45,
+          24.3,
+          54.45
+        ],
+        "rok": 1945,
+        "kraj": 290,
+        "rzekiDo": 10,
+        "rzekiGlowne": [
+          "Neman",
+          "Niemen"
+        ],
+        "trasy": [
+          {
+            "id": "wywoz",
+            "pogladowa": true,
+            "punkty": [
+              [
+                53.84,
+                22.98
+              ],
+              [
+                53.87,
+                23.47
+              ]
+            ]
+          }
+        ],
+        "punkty": [
+          {
+            "nazwa": "Augustów",
+            "lat": 53.84,
+            "lng": 22.98,
+            "podpis": "dol"
+          },
+          {
+            "nazwa": "Suwałki",
+            "lat": 54.1,
+            "lng": 22.93,
+            "podpis": "gora"
+          },
+          {
+            "nazwa": "Giby",
+            "lat": 54.04,
+            "lng": 23.36,
+            "podpis": "prawo"
+          },
+          {
+            "nazwa": "Jezioro Brożane",
+            "lat": 53.9,
+            "lng": 23.22,
+            "podpis": "gora",
+            "cel": true
+          },
+          {
+            "nazwa": "Olecko",
+            "lat": 54.03,
+            "lng": 22.5,
+            "podpis": "lewo"
+          },
+          {
+            "nazwa": "Kalety",
+            "lat": 53.87,
+            "lng": 23.47,
+            "podpis": "prawo"
+          },
+          {
+            "nazwa": "Grodno",
+            "lat": 53.68,
+            "lng": 23.83,
+            "podpis": "dol"
+          }
+        ]
+      },
+      {
+        "id": "rachunek",
+        "tytul": "Rachunek z meldunku",
+        "opis": "Lista: 7049 zatrzymanych, 5115 zwolnionych, 514 Litwinów, 828 do sprawdzenia i 592 do zabicia",
+        "uwaga": "Meldunek z 21 lipca 1945 r. w omówieniu IPN.{17} Litwini to suma 252 i 262 osób.",
+        "schemat": [
+          {
+            "nazwa": "7049",
+            "opis": "zatrzymano"
+          },
+          {
+            "nazwa": "5115",
+            "opis": "zwolniono"
+          },
+          {
+            "nazwa": "514",
+            "opis": "Litwini, liczeni osobno"
+          },
+          {
+            "nazwa": "828",
+            "opis": "do dalszego sprawdzenia"
+          },
+          {
+            "nazwa": "592",
+            "opis": "do zabicia",
+            "cel": true
+          }
+        ]
+      }
+    ],
+    "kroki": [
+      {
+        "kiedy": "1944 – wiosna 1945",
+        "tytul": "Podziemie w puszczy",
+        "plansza": "puszcza",
+        "punkty": [
+          "Augustów",
+          "Suwałki"
+        ],
+        "tekst": [
+          "Latem 1944 roku „Łupaszka” rozwiązuje swoją brygadę AK, żeby ocalić ludzi przed NKWD. Część z nich przedziera się do Puszczy Augustowskiej, pisze Leszek Kania w książce „Wilno 1944”.{18}",
+          "Na Suwalszczyźnie działa Armia Krajowa Obywatelska. Nie uznaje komunistycznej władzy.{10}{14}{15} Do końca maja 1945 roku w powiecie suwalskim rozbito 17 z 18 posterunków milicji.{1}{5}{16}",
+          "„Super Express” liczy, że AKO ma od 2 do 2,5 tysiąca ludzi. Sowieci szacują podziemie na 8 tysięcy.{15}"
+        ]
+      },
+      {
+        "kiedy": "12 lipca 1945",
+        "tytul": "Początek obławy",
+        "plansza": "puszcza",
+        "punkty": [
+          "Augustów",
+          "Suwałki",
+          "Giby"
+        ],
+        "tekst": [
+          "Do puszczy wchodzi 50. Armia z 3. Frontu Białoruskiego.{9}{14}{15} Armia Czerwona otacza kolejne miejscowości. Pomagają jej polscy żołnierze i funkcjonariusze Urzędu Bezpieczeństwa.{9}{10}{11}{14}",
+          "Autorzy artykułu „Stalin’s broom” opisują, jak to wygląda. Za dnia żołnierze idą dwiema liniami, sześć do ośmiu metrów od siebie. Mają zatrzymać każdego, kto ma od 16 do 60 lat.{9} Od dziewiątej wieczorem do ósmej rano obowiązuje godzina policyjna, dodaje Warsaw Institute.{14}"
+        ]
+      },
+      {
+        "kiedy": "Lipiec 1945",
+        "tytul": "Polscy pomocnicy",
+        "plansza": "puszcza",
+        "punkty": [
+          "Augustów",
+          "Suwałki"
+        ],
+        "tekst": [
+          "Polska bezpieka wskazuje Rosjanom, kogo zatrzymać. Listy ludzi z AK są gotowe wcześniej.{5}{9}{14} Idą też dwie kompanie 1. Praskiego Pułku Piechoty, około 160 ludzi.{14}{15}{16}",
+          "Miejscowy szef UB Aleksander Kuczyński melduje: 15 lipca zatrzymano 477 osób, 17 lipca 441, a 18 lipca 280. Cytują go autorzy „Stalin’s broom”.{9}"
+        ]
+      },
+      {
+        "kiedy": "Lipiec 1945",
+        "tytul": "Bitwa nad jeziorem",
+        "plansza": "puszcza",
+        "punkty": [
+          "Jezioro Brożane"
+        ],
+        "tekst": [
+          "Nad jeziorem Brożane Rosjanie rozbijają oddział „Groma”.{9}{14}{15}{16} Partyzanci giną albo trafiają do niewoli. Uciec udaje się tylko nielicznym.{9}{14}{16}",
+          "Warsaw Institute podaje, że walczyło około 170 partyzantów. Siedemdziesięciu zginęło, a 57 trafiło do niewoli. Nie wiadomo, co się z nimi stało.{14}"
+        ]
+      },
+      {
+        "kiedy": "12–19 lipca 1945",
+        "tytul": "Zabrani z domów",
+        "plansza": "puszcza",
+        "punkty": [
+          "Giby",
+          "Suwałki"
+        ],
+        "tekst": [
+          "„Przyszli w nocy i otoczyli dom”, opowiadała Helena Kondracka. 14 lipca zabrali jej męża Pawła. Cytują ją autorzy „Stalin’s broom”.{9}",
+          "Gdy ojciec się ukrywa, żołnierze biorą nastoletniego syna jako zakładnika. Zatrzymują też starszych ludzi i kobiety w ciąży. Tak opisuje to Warsaw Institute.{14}",
+          "„Lepiej by było, gdyby zginął z rąk Niemców”, mówili później bliscy zaginionych. Przytacza to Warsaw Institute.{14}"
+        ]
+      },
+      {
+        "kiedy": "Lipiec 1945",
+        "tytul": "Obozy w stodołach",
+        "plansza": "puszcza",
+        "punkty": [
+          "Augustów",
+          "Suwałki",
+          "Giby"
+        ],
+        "tekst": [
+          "Zatrzymanych trzyma się w stodołach, chlewach i piwnicach.{14}{15}{16} Takich miejsc jest około pięćdziesięciu, piszą Warsaw Institute i „Kuryer Polski”.{14}{16}",
+          "Przesłuchuje ich Smiersz, radziecki kontrwywiad wojskowy. Bije i torturuje.{10}{15}{16} „Kuryer Polski” pisze o ludziach skrępowanych drutem kolczastym i trzymanych w zalanych wodą dołach.{16} Mieszkańcy wspominali podłogi i ściany czerwone od krwi, podaje Warsaw Institute.{14}"
+        ]
+      },
+      {
+        "kiedy": "21 lipca 1945",
+        "tytul": "Rachunek Abakumowa",
+        "plansza": "rachunek",
+        "tekst": [
+          "Szef Smiersza Wiktor Abakumow pisze do Ławrientija Berii. Melduje, że ma 592 „bandytów”, i przedstawia plan ich zabicia.{13}{15}{17}",
+          "W omówieniu IPN widać cały rachunek. Zatrzymano 7049 osób, a zwolniono 5115. Zostało 844 „bandytów” i 1090 osób do sprawdzenia. Po odjęciu Litwinów daje to 592 i 828.{17}"
+        ]
+      },
+      {
+        "kiedy": "20–24 lipca 1945",
+        "tytul": "„Zlikwidować”",
+        "plansza": "puszcza",
+        "trasy": [
+          "wywoz"
+        ],
+        "punkty": [
+          "Olecko",
+          "Augustów",
+          "Kalety"
+        ],
+        "tekst": [
+          "Zabijać ma batalion Smiersza 3. Frontu Białoruskiego. Abakumow zapewnia, że jest już sprawdzony.{14}{17} Żołnierze mają zostać dokładnie pouczeni, a nikt nie może uciec. Pozostałych 828 trzeba sprawdzić w pięć dni i „ujawnionych bandytów” też zabić. Te punkty przytacza IPN.{17}",
+          "Do Olecka leci z Moskwy generał Iwan Gorgonow.{9}{13}{17} Razem z nim odpowiada za wszystko Paweł Zielenin, szef kontrwywiadu frontu, wynika z meldunku.{9}{17}",
+          "Drugi meldunek, z 24 lipca, wylicza zdobycz: 11 moździerzy, 31 karabinów maszynowych, 123 pistolety automatyczne i dwie radiostacje. Żołnierze znaleźli też 439 ziemianek, podaje IPN.{17}"
+        ]
+      },
+      {
+        "kiedy": "Od jesieni 1945",
+        "tytul": "Cisza",
+        "plansza": "puszcza",
+        "punkty": [
+          "Giby",
+          "Suwałki"
+        ],
+        "tekst": [
+          "Zatrzymani znikają. Rodziny nie dostają żadnej wiadomości.{9}{15}{16} Bliscy pytają na milicji i w Czerwonym Krzyżu, piszą do polskiej ambasady w Moskwie. Pisma zostają bez odpowiedzi, podają „Super Express” i Warsaw Institute.{14}{15}",
+          "W listopadzie 1945 roku delegacja z Gib jedzie do Bolesława Bieruta, piszą Warsaw Institute i „Kuryer Polski”.{14}{16}",
+          "W latach pięćdziesiątych Stefan Chełmiński z Czerwonego Krzyża spisuje ponad 1130 nazwisk zaginionych, podaje Warsaw Institute.{14}",
+          "Wiele rodzin prosi po 1956 roku o uznanie bliskich za zmarłych, pisze „Super Express”.{15}"
+        ]
+      },
+      {
+        "kiedy": "1987–1991",
+        "tytul": "Groby koło Gib",
+        "plansza": "puszcza",
+        "punkty": [
+          "Giby"
+        ],
+        "tekst": [
+          "W 1987 roku w lesie koło Gib rozkopano groby. Leżeli w nich niemieccy żołnierze.{5}{9}{15}{16}",
+          "Powstaje Obywatelski Komitet Poszukiwań Mieszkańców Suwalszczyzny Zaginionych w Lipcu 1945 roku.{9}{14}{15}{16} Układa listę zaginionych, a władze zakazują mu działalności, pisze „Super Express”.{15}",
+          "Dwa lata później rodziny wspierają Andrzej Wajda i Bronisław Geremek, a Alicja Maciejowska przygotowuje o obławie cykl dokumentalny, podaje „Stalin’s broom”.{9}",
+          "W 1991 roku na symbolicznym grobie w Gibach staje krzyż z 530 nazwiskami, podaje „Kuryer Polski”.{16}"
+        ]
+      },
+      {
+        "kiedy": "1992–2015",
+        "tytul": "Meldunek z archiwum",
+        "plansza": "puszcza",
+        "punkty": [
+          "Suwałki"
+        ],
+        "tekst": [
+          "Śledztwo zaczyna w 1992 roku prokuratura w Suwałkach, a potem przejmuje je IPN.{14}{15}{16} W 2003 roku Rosja odpowiada, że nie ma dokumentów potwierdzających rozstrzelania, podaje Warsaw Institute.{14}",
+          "W 2011 roku rosyjski historyk Nikita Pietrow ujawnia meldunek Abakumowa.{9}{12}{15} Rok później prezes IPN odbiera w Moskwie jego poświadczoną kopię. Śledczy przesłuchali do tego czasu około 700 osób, podaje IPN.{17}",
+          "Inne państwa pomagają mało. Litwa przysyła kopie znanych już dokumentów, a Mińsk odmawia zgody na badania. W 2015 roku historycy przeglądają ponad 2 tysiące stron z rosyjskiego ministerstwa obrony, a miejsca pochówku nadal nie znają. Tak podsumowuje to „Super Express”.{15}"
+        ]
+      },
+      {
+        "kiedy": "2019–2022",
+        "tytul": "Jeden odnaleziony",
+        "plansza": "puszcza",
+        "punkty": [
+          "Augustów"
+        ],
+        "tekst": [
+          "W 2019 roku IPN znalazł szczątki Wacława Sobolewskiego „Sęka”. To jedyna odnaleziona i zidentyfikowana ofiara.{6}{7}{11}"
+        ]
+      }
+    ]
+  },
+  "liczby": {
+    "tytul": "Co stało się z zatrzymanymi",
+    "wstep": [
+      "Radziecki meldunek wylicza 7049 zatrzymanych. Zwolniono 5115 osób.{9}{12}{16}",
+      "Ponad 500 Litwinów oddano radzieckim władzom Litwy.{9}{10}{14} Los części pozostałych nadal nie jest wyjaśniony.{9}{10}{13}"
+    ],
+    "poWykresie": [],
+    "tabela": {
+      "tytul": "Ile było ofiar? Co podają źródła",
+      "naglowki": [
+        "Kto podaje",
+        "Czego dotyczy",
+        "Liczba"
+      ],
+      "wiersze": [
+        [
+          "Meldunek Abakumowa{17}",
+          "ludzie do zabicia",
+          "592"
+        ],
+        [
+          "Krzyż w Gibach{16}",
+          "nazwiska zaginionych",
+          "530"
+        ],
+        [
+          "Stefan Chełmiński, Czerwony Krzyż{14}",
+          "nazwiska zaginionych",
+          "ponad 1130"
+        ],
+        [
+          "„Stalin’s broom”{9}",
+          "o nieznanym losie, poza 592",
+          "około 1000"
+        ],
+        [
+          "Warsaw Institute{14}",
+          "wszystkie ofiary",
+          "około 2000"
+        ]
+      ]
+    }
+  },
+  "ludzie": {
+    "tytul": "Ludzie",
+    "wstep": "",
+    "osoby": [
+      {
+        "imie": "Wacław Sobolewski „Sęk”",
+        "kto": "dowódca oddziału AKO",
+        "tekst": "Zastrzelono go, gdy próbował uciec spod konwoju.{3}{7}{11} Pochowano go w 2022 roku.{3}{6}"
+      },
+      {
+        "imie": "Stanisław Cieślukowski",
+        "kto": "mieszkaniec gminy Giby",
+        "tekst": "Historycy opisują, że uciekł w trzciny i oddychał przez słomkę. IPN pisze, że wśród ofiar jest jego szesnastoletni syn o tym samym imieniu, a szukano pewnie ojca.{8}{9}"
+      },
+      {
+        "imie": "Wiktor Abakumow",
+        "kto": "szef Smiersza",
+        "tekst": "Podpisał plan zabicia 592 ludzi.{13}{15}{17} Jego dalsze losy opisuje teczka „Smiersz”."
+      },
+      {
+        "imie": "Mirosław Milewski",
+        "kto": "funkcjonariusz UB w Augustowie",
+        "tekst": "Brał udział w obławie. W stanie wojennym był sekretarzem Komitetu Centralnego PZPR, podaje Warsaw Institute.{14}{16}"
+      },
+      {
+        "imie": "Jan Szostak",
+        "kto": "funkcjonariusz UB",
+        "tekst": "Wskazywał ludzi do aresztowania. Warsaw Institute pisze, że nazywano go „katem Augustowa”.{14}"
+      },
+      {
+        "imie": "Nikita Pietrow",
+        "kto": "rosyjski historyk, Memoriał",
+        "tekst": "Znalazł meldunek Abakumowa. Bez niego nie byłoby dowodu, kto zabijał.{9}{12}{15}"
+      }
+    ]
+  },
+  "dokument": {
+    "tytul": "„Wszystkich (…) zlikwidować”",
+    "opis": "Meldunek Wiktora Abakumowa do Ławrientija Berii, 21 lipca 1945 r. Cytat za „Super Expressem”, zgodny z innymi opracowaniami.{14}{15}{17}",
+    "fragmenty": [
+      "Wszystkich wykrytych bandytów w liczbie 592 ludzi zlikwidować."
+    ]
+  },
+  "ocena": {
+    "tytul": "Co wiemy na pewno, a co jest sporne",
+    "pewne": [
+      "W obławie zatrzymano ponad 7 tysięcy ludzi.{9}{10}{12}{14}{16}",
+      "Co najmniej 592 osoby nie wróciły. Smiersz planował je zabić.{9}{10}{12}{15}",
+      "Pomagali w tym polscy żołnierze i Urząd Bezpieczeństwa.{9}{10}{11}{13}",
+      "Grobów nie znaleziono.{9}{10}{12}{15}{16}"
+    ],
+    "sporne": [
+      {
+        "pytanie": "Gdzie leżą ofiary?",
+        "odpowiedz": "Wskazywano kilka miejsc po białoruskiej stronie granicy: okolice wsi Kalety, jezioro Szlamy i forty pod Grodnem. Żadnego nie wolno było dotąd zbadać.{12}{15}{16} Według Warsaw Institute najbardziej prawdopodobne jest, że zabito je tuż po przekroczeniu nowej granicy. Inna hipoteza mówi o Puszczy Rominckiej.{14}"
+      },
+      {
+        "pytanie": "Ile było ofiar?",
+        "odpowiedz": "Dokument mówi o 592 osobach. Dziś pisze się nawet o 2 tysiącach, licząc wszystkich zaginionych.{3}{12}{14}{15}"
+      },
+      {
+        "pytanie": "Po co była tak wielka obława?",
+        "odpowiedz": "Podziemie na pograniczu przeszkadzało nowej władzy. Część historyków wskazuje też na podróż Stalina do Poczdamu.{9}{14}{15}"
+      },
+      {
+        "pytanie": "Kiedy rozbito oddział „Groma”?",
+        "odpowiedz": "Nie ma zgody. „Kuryer Polski” podaje 12 lipca, Historykon 15 lipca, a Warsaw Institute pisze o pięciu dniach walk.{2}{14}{16}"
+      },
+      {
+        "pytanie": "Kto wydał rozkaz?",
+        "odpowiedz": "Autorzy „Stalin’s broom” przytaczają pismo rosyjskiej prokuratury z 1995 roku. Wynika z niego, że obława była skutkiem rozkazu Naczelnego Wodza, czyli Stalina.{9} Warsaw Institute też pisze o rozkazie Stalina.{14}"
+      },
+      {
+        "pytanie": "Dlaczego w meldunku są dwie liczby?",
+        "odpowiedz": "W omówieniu IPN plan zabicia mówi o 562 ludziach, choć wyżej ten sam dokument podaje 592.{17} „Super Express” cytuje to samo zdanie z liczbą 592. Nie wiadomo, skąd ta różnica.{15}"
+      },
+      {
+        "pytanie": "Kto był „Gromem”?",
+        "odpowiedz": "Warsaw Institute i „Stalin’s broom” podają nazwisko Władysław Stefanowski.{9}{14} W meldunku Abakumowa pod tym pseudonimem występuje Szymon Krupiński.{15}{17}"
+      },
+      {
+        "pytanie": "Czy brała w tym udział 62. Dywizja NKWD?",
+        "odpowiedz": "Warsaw Institute wymienia ją wśród oddziałów.{14} Autorzy „Stalin’s broom” sprawdzili pułki NKWD i twierdzą, że nie.{9}"
+      }
+    ]
+  },
+  "dzis": {
+    "tytul": "Dziś",
+    "tekst": [
+      "Rosja nie udostępnia pozostałych dokumentów.{10}{12}{16} „Super Express” pisze, że IPN zebrał od krewnych materiał genetyczny, na wypadek znalezienia grobów.{15}",
+      "Co roku w lipcu rodziny spotykają się w Gibach. „Ile jeszcze takich niedziel musi minąć?”, pytają, cytuje Warsaw Institute.{14}",
+      "Od 2015 roku 12 lipca jest w Polsce Dniem Pamięci Ofiar Obławy Augustowskiej.{4}{11}{16} W Augustowie działa Dom Pamięci Obławy Augustowskiej.{10}"
+    ]
+  },
+  "mapa": {
+    "adres": "../mapa-historyczna/index.html?rok=1945&widok=53.9,23.22,6&obiekt=teczka-oblawa-augustowska-1945",
+    "tekst": "Pokaż na mapie"
+  },
+  "zrodla": {
+    "wstep": "Liczby pochodzą głównie z meldunków Smiersza, które ujawnił Nikita Pietrow. Powtarzają je wszystkie późniejsze opracowania. Źródło 18 to książka drukowana, numer strony jest w pliku z dowodami.",
+    "lista": [
+      {
+        "opis": "„Obława Augustowska – lipiec 1945”, CiekawostkiHistoryczne.pl, 2023.",
+        "link": "https://ciekawostkihistoryczne.pl/2023/07/28/maly-katyn-oblawa-augustowska/",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„Obława augustowska – zbrodnia bez grobu, pamięć bez końca”, Historykon.pl.",
+        "link": "https://historykon.pl/oblawa-augustowska-zbrodnia-bez-grobu-pamiec-bez-konca/",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„Pogrzeb pierwszej odnalezionej ofiary obławy augustowskiej”, dzieje.pl, 2022.",
+        "link": "https://dzieje.pl/node/140491",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "Ustawa z 9 lipca 2015 r. o ustanowieniu Dnia Pamięci Ofiar Obławy Augustowskiej, Dz.U. 2015 poz. 1181.",
+        "link": "https://eli.gov.pl/api/acts/DU/2015/1181/text/T/D20151181L.pdf",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„Obława augustowska w lipcu 1945 roku”, „Żołnierze Wyklęci – Zapomniani Bohaterowie”, IPN (PDF).",
+        "link": "https://wykleci.ipn.gov.pl/zol/teksty-historyczne/90687,Oblawa-augustowska-w-lipcu-1945-roku.pdf",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„Oddaliśmy hołd zmarłym w Obławie Augustowskiej”, Urząd Miejski w Augustowie, 2022.",
+        "link": "https://urzad.augustow.pl/print/aktualnosci/oddalismy-hold-zmarlym-w-oblawie-augustowskiej",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "Relacja Mieczysława Sobolewskiego, bratanka „Sęka”, Archiwum Instytutu Pileckiego, 2022.",
+        "link": "https://archiwum.instytutpileckiego.pl/dlibra/publication/24302/edition/22272/content",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„Nie pozostał żaden ślad”, Przystanek Historia, IPN.",
+        "link": "https://przystanekhistoria.pl/pa2/teksty/39238,Nie-pozostal-zaden-slad.html",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„Stalin’s broom. New findings of Polish historians about the Augustów Roundup”, Centrum Polsko-Rosyjskiego Dialogu i Porozumienia, Historians.in.ua.",
+        "link": "http://www.historians.in.ua/index.php/en/istoriya-i-pamyat-vazhki-pitannya/2674-stalin-s-broom-new-findings-of-polish-historians-about-the-august-w-roundup-in-the-north-western-poland-in-1945",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Augustów Roundup”, Dom Pamięci Obławy Augustowskiej, Instytut Pileckiego.",
+        "link": "https://augustow.instytutpileckiego.pl/en/idea/oblawa-augustowska",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„12 lipca – Dzień Pamięci Ofiar Obławy Augustowskiej”, materiały IPN.",
+        "link": "https://ipn.gov.pl/pl/dla-mediow/materialy-do-pobrania/188200,12-lipca-Dzien-Pamieci-Ofiar-Oblawy-Augustowskiej-80-rocznica-komunistycznej-zbr.pdf",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„Obława augustowska – kolejne sondaże archeologiczne bez rezultatów”, PAP, dzieje.pl.",
+        "link": "https://dzieje.pl/node/22570",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "Artykuł o śledztwie IPN w sprawie obławy, PAP, dzieje.pl.",
+        "link": "https://dzieje.pl/aktualnosci/12-lipca-1945-r-oddzialy-nkwd-i-smiersz-rozpoczely-oblawe-augustowska",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„The Augustów Roundup: Genocide in the shadow of Potsdam”, Warsaw Institute.",
+        "link": "https://warsawinstitute.org/augustow-roundup-genocide-shadow-potsdam/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Na tropie ofiar Obławy Augustowskiej”, „Super Historia”, „Super Express”.",
+        "link": "https://www.se.pl/wiadomosci/polska/super-historia-na-tropie-ofiar-oblawy-augustowskiej-aa-g4HS-ydRH-z1oM.html",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„Augustów Roundup – Little Katyn”, „Kuryer Polski”.",
+        "link": "https://kuryerpolski.us/en/Page/View/oblawa-augustowska-lipiec-1945",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Abakumow melduje: »Bandytów zlikwidować«”, omówienie szyfrogramów przekazanych IPN przez Memoriał.",
+        "link": "https://podziemiezbrojne.ipn.gov.pl/zol/teksty-historyczne/90642,UBeckie-zbrodnie-Abakumow-melduje-Bandytow-zlikwidowac.html",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "L. Kania, „Wilno 1944”, seria „Historyczne Bitwy”, Bellona, Warszawa. Książka drukowana, bez wersji w sieci.",
+        "link": "",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "Witia, „Augustów Roundup Memorial in Giby 01”, Wikimedia Commons, CC BY-SA 4.0.",
+        "link": "https://commons.wikimedia.org/wiki/File:Augustów_Roundup_Memorial_in_Giby_01.jpg",
+        "jezyk": ""
+      }
+    ]
+  }
+}

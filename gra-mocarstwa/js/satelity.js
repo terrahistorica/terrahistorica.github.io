@@ -12,12 +12,16 @@
   const F = Z.ZASADY.zaleznosc = {
     krok: 5, bezOporu: 0.2,                                    // suwaki co 5%; podatki do 20% nie budzą oporu
     // zmiana oporu na turę: spokój, pełne podatki, wszystkie surowce, izolacja, dyktatura (i jej mnożnik na wzrost)
-    opor: { spokoj: -3, podatki: 12, surowce: 12, izolacja: 2, dyktatura: 1, dlawi: 0.6 },
+    opor: { spokoj: -3, podatki: 12, surowce: 12, izolacja: 2, dyktatura: 0, dlawi: 0.4 },
     powstanie: { od: 70, baza: 60, piechota: 2 },              // szansa na turę = (opór − baza)%, od progu „od”; powstańcy dostają kroki piechoty
     opozycja: { koszt: 18, opor: -25, co: 4, relacje: 6 }, wojsko: { sprzet: 0.8, opor: 12, co: 6 },
     // gniew świata w punktach na turę: za wyzysk powyżej „od”, izolację i dyktaturę; przy „sankcje” i więcej skłócone mocarstwa mogą nałożyć sankcje
-    gniew: { od: 0.4, wyzysk: 3, izolacja: 1, dyktatura: 1.5, dno: -60, sankcje: 3, szansa: 0.06 },
+    gniew: { od: 0.4, wyzysk: 3, izolacja: 1, dyktatura: 2.5, dno: -60, sankcje: 3, szansa: 0.06 },
     bieda: { od: 0.4, tempo: 0.05, powrot: 0.01, max: 0.4 }, dyktaturaWplywy: 0.5,
+    // surowce: najwięcej jednostek jednego surowca z jednego kraju na turę (t = masowe, kg = cenne); branie ponad „od” % niszczy złoże, przy łagodniejszym braniu złoże wraca
+    limit: { t: 9, kg: 4 }, zloze: { od: 50, tempo: 0.05, powrot: 0.02, min: 0.4 }, nadwyzka: 0.1,   // nadwyzka = za ile (część ceny) sprzedaje się danina, która nie mieści się w magazynie
+    // dyktatura w kraju satelickim: mniejsze wydobycie, opór o połowę wolniejszy, bieda na turę, izolacja, brak powstań i zamachów
+    dyktatura: { wydobycie: 0.7, bieda: 0.03 },
     wcielenie: { relacje: 6, mocarstwo: 15, tury: 2 }
   };
   const zle = blad => ({ ok: false, blad }), naz = (stan, n) => stan.narody[n].nazwa, los = W.los;
@@ -25,14 +29,18 @@
   const wpisSat = (stan, p, s) => (stan.satelity || []).find(x => x.p === p && x.s === s) || null;
   const BRAK = { pod: null, sur: {}, op: 0 };
   // ustawienia patrona wobec satelity (bez zmian: zwykły trybut, żadnych surowców)
-  Z.nakazy = function (stan, p, s) { const x = wpisSat(stan, p, s), u = (x && x.u) || BRAK; return { pod: u.pod === null || u.pod === undefined ? Math.round(Z.ZASADY.satelita.trybut * 100) : u.pod, sur: u.sur || {}, izol: !!u.izol, dykt: !!u.dykt, op: u.op || 0, opo: u.opo, woj: u.woj }; };
+  Z.nakazy = function (stan, p, s) { const x = wpisSat(stan, p, s), u = (x && x.u) || BRAK; return { pod: u.pod === null || u.pod === undefined ? Math.round(Z.ZASADY.satelita.trybut * 100) : u.pod, sur: u.sur || {}, izol: !!(u.izol || u.dykt), dykt: !!u.dykt, op: u.op || 0, opo: u.opo, woj: u.woj }; };
   // surowce, które satelita może oddawać: mniejszy kraj – eksport ze złóż, mocarstwo – własne wydobycie
-  Z.surowceSatelity = (stan, s) => { const o = Z.mocarstwo(stan, s) ? Z.wydobycie(stan, s) : Z.zlozaNarodu(stan, s), w = {}; for (const k of Object.keys(Z.SUROWCE)) if (o[k] > 0) w[k] = o[k]; return w; };
+  // (najwyżej F.limit na turę; mniej, gdy złoże jest wyniszczone albo w kraju trwa dyktatura)
+  Z.limitDaniny = k => (Z.SUROWCE[k].tony ? F.limit.t : F.limit.kg);
+  Z.stanZloza = (stan, s, k) => { const z = (stan.narody[s].zlS || {})[k]; return z === undefined ? 1 : z; };
+  Z.podDyktatura = (stan, s) => (stan.satelity || []).some(x => x.s === s && x.u && x.u.dykt);
+  Z.surowceSatelity = (stan, s) => { const o = Z.mocarstwo(stan, s) ? Z.wydobycie(stan, s) : Z.zlozaNarodu(stan, s), d = Z.podDyktatura(stan, s) ? F.dyktatura.wydobycie : 1, w = {}; for (const k of Object.keys(Z.SUROWCE)) if (o[k] > 0) { const q = Math.round(Math.min(o[k], Z.limitDaniny(k)) * d * Z.stanZloza(stan, s, k) * 10) / 10; if (q > 0) w[k] = q; } return w; };
   // ile jednostek na turę dostaje patron p (przy dwóch patronach każdy bierze ze swojej połowy)
   Z.daninaSurowcow = function (stan, p, s) {
     const u = Z.nakazy(stan, p, s), w = {}; if (!Object.keys(u.sur).length) return w;
-    const o = Z.surowceSatelity(stan, s), ilu = Z.patroni(stan, s).length || 1, moc = Z.mocarstwo(stan, s);
-    for (const [k, q] of Object.entries(u.sur)) if (o[k]) { let ile = Math.floor(o[k] * q / 100 / ilu + 1e-9); if (moc) ile = Math.min(ile, Math.floor(stan.narody[s].sur[k] || 0)); if (ile > 0) w[k] = ile; }
+    const o = Z.surowceSatelity(stan, s), ilu = Z.patroni(stan, s).length || 1;
+    for (const [k, q] of Object.entries(u.sur)) if (o[k]) { const ile = Math.round(o[k] * q / ilu / 10) / 10; if (ile > 0) w[k] = ile; }   // ułamki odkładają się w u.dl
     return w;
   };
   const wartosc = l => Object.entries(l).reduce((a, [k, q]) => a + q * Z.SUROWCE[k].cena, 0);
@@ -47,7 +55,7 @@
     if (u.dykt) plus = plus * O.dlawi + O.dyktatura;
     return Math.round((plus + O.spokoj) * 10) / 10;
   };
-  Z.szansaPowstania = (stan, p, s) => { const op = Z.nakazy(stan, p, s).op; return op < F.powstanie.od ? 0 : ogr((op - F.powstanie.baza) / 100 + (op >= 100 ? 1 : 0), 0, 1); };
+  Z.szansaPowstania = (stan, p, s) => { const u = Z.nakazy(stan, p, s), op = u.op; if (u.dykt) return 0; return op < F.powstanie.od ? 0 : ogr((op - F.powstanie.baza) / 100 + (op >= 100 ? 1 : 0), 0, 1); };
   // gniew świata za jednego satelitę i razem za wszystkich (punkty relacji na turę)
   Z.gniewSatelity = function (stan, p, s) { const u = Z.nakazy(stan, p, s), w = Z.wyzysk(stan, p, s).razem, G = F.gniew; return Math.round((G.wyzysk * Math.max(0, w - G.od) / (1 - G.od) + (u.izol ? G.izolacja : 0) + (u.dykt ? G.dyktatura : 0)) * 10) / 10; };
   Z.gniewSwiata = (stan, p) => Math.round(Z.satelityNarodu(stan, p).reduce((a, s) => a + Z.gniewSatelity(stan, p, s), 0) * 10) / 10;
@@ -69,8 +77,8 @@
     if (a.co === 'ustaw') {
       if (a.pod !== undefined) u.pod = proc(a.pod);
       if (a.sur && typeof a.sur === 'object') { const moze = Z.surowceSatelity(stan, s); for (const k of Object.keys(a.sur)) if (Object.hasOwn(Z.SUROWCE, k)) { const q = moze[k] ? proc(a.sur[k]) : 0; if (q) u.sur[k] = q; else delete u.sur[k]; } }
-      if (a.izol !== undefined) { if (a.izol) { u.izol = 1; izoluj(stan, n, s); } else delete u.izol; }
-      if (a.dykt !== undefined) { if (a.dykt && !u.dykt) { u.dykt = 1; wpis(stan, `⛓ ${N.nazwa} wprowadza dyktaturę w państwie: ${S.nazwa}.`, 'wazne', [n, s]); } else if (!a.dykt) delete u.dykt; }
+      if (a.izol !== undefined && !(a.izol ? 0 : u.dykt)) { if (a.izol) { u.izol = 1; izoluj(stan, n, s); } else delete u.izol; }
+      if (a.dykt !== undefined) { if (a.dykt && !u.dykt) { u.dykt = 1; izoluj(stan, n, s); wpis(stan, `⛓ ${N.nazwa} wprowadza dyktaturę w państwie: ${S.nazwa}.`, 'wazne', [n, s]); } else if (!a.dykt) delete u.dykt; }
       const zm = Z.zmianaOporuSatelity(stan, n, s);
       return { ok: true, tekst: `${S.nazwa}: rozkazy zmienione. Opór ${zm > 0 ? '+' : zm < 0 ? '−' : ''}${W.lb(Math.abs(zm))} na turę.` };
     }
@@ -99,18 +107,36 @@
     for (const y of Z.umowyNarodu(stan, s).slice()) if (y !== p) W.usunUmowe(stan, s, y);
     for (const pl of (stan.placowki || []).slice()) if (pl.w === s && pl.kto !== p) W.zamknijPlacowki(stan, pl.kto, s, 'izolacja');
   }
-  const izolowany = (stan, s) => (stan.satelity || []).find(x => x.s === s && x.u && x.u.izol) || null;
+  const izolowany = (stan, s) => (stan.satelity || []).find(x => x.s === s && x.u && (x.u.izol || x.u.dykt)) || null;
   Z.haki.cenaKontraktu.push((stan, n, od) => { for (const [a, b] of [[od, n], [n, od]]) { const x = izolowany(stan, a); if (x && x.p !== b) return { m: 1, odmowa: 'kraj izolowany przez patrona' }; } return null; });
   WP.blokady.push((stan, n, k) => { const x = izolowany(stan, k); return x && !Z.jestPatronem(stan, n, k) ? `Kraj izolowany – patron: ${naz(stan, x.p)}.` : null; });
   function swiat(stan, n, s, ile) { for (const x of Object.keys(stan.narody)) if (x !== n && x !== s && stan.narody[x].zyje && !Z.jestPatronem(stan, n, x) && Z.relacja(stan, n, x) > F.gniew.dno) Z.zmienRelacje(stan, n, x, -(Z.mocarstwo(stan, x) ? ile : ile / 2)); }
+
+  // ---- Podbite mocarstwo zużywa surowce w swojej turze, zanim przyjdzie kolej patrona. Dlatego danina schodzi z jego wydobycia
+  //      od razu, przed hutą i zużyciem (js/logika.js), i czeka na patrona w x.u.mag. towary = drugi krok: stal i paliwo z przerobu
+  const PRZEROB = new Set(['stal', 'paliwo']);
+  Z.odlozDanine = function (stan, s, towary) {
+    if (!Z.mocarstwo(stan, s)) return;
+    const S = stan.narody[s];
+    for (const x of stan.satelity || []) if (x.s === s && x.u && stan.narody[x.p].zyje) for (const [k, q] of Object.entries(Z.daninaSurowcow(stan, x.p, s))) {
+      if (PRZEROB.has(k) !== !!towary) continue;
+      const ile = pelne(x.u, k, q, S.sur[k]); if (!ile) continue;
+      S.sur[k] = zaokr(S.sur[k] - ile, 1000); (x.u.mag = x.u.mag || {})[k] = (x.u.mag[k] || 0) + ile;
+    }
+  };
+  // ułamki odkładają się w u.dl, aż uzbiera się pełna jednostka; czego satelita nie ma, to przepada
+  function pelne(u, k, q, ma) { const d = u.dl = u.dl || {}, r = Math.round(((d[k] || 0) + q) * 1000) / 1000, ile = Math.max(0, Math.min(Math.floor(r + 1e-9), ma === undefined ? Infinity : Math.floor(ma || 0))); d[k] = Math.min(1, Math.round((r - ile) * 1000) / 1000); if (!d[k]) delete d[k]; return ile; }
 
   // ---- Początek tury patrona: surowce od satelitów; komputer najpierw ustawia rozkazy ----
   Z.haki.tura.push((stan, n, N) => {
     const l = Z.satelityNarodu(stan, n); if (!l.length) return;
     for (const s of l) {
       if (N.gracz !== 'czlowiek') rozkazyKomputera(stan, n, s, N);
-      const d = Z.daninaSurowcow(stan, n, s), k = Object.entries(d); if (!k.length) continue;
-      for (const [q, ile] of k) { if (Z.mocarstwo(stan, s)) stan.narody[s].sur[q] = zaokr(stan.narody[s].sur[q] - ile, 1000); W.dodajSurowiec(stan, n, q, ile); }
+      const x = wpisSat(stan, n, s), k = [];
+      if (Z.mocarstwo(stan, s)) { for (const [q, ile] of Object.entries((x.u && x.u.mag) || {})) if (ile > 0) k.push([q, ile]); if (x.u) delete x.u.mag; }
+      else for (const [q, d] of Object.entries(Z.daninaSurowcow(stan, n, s))) { const ile = pelne(x.u, q, d); if (ile) k.push([q, ile]); }
+      if (!k.length) continue;
+      for (const [q, ile] of k) W.dodajSurowiec(stan, n, q, ile, F.nadwyzka);
       N.raport.push(`⛓ ${naz(stan, s)} przysyła: ${k.map(([q, ile]) => `${Z.SUROWCE[q].nazwa.toLowerCase()} ${Z.ilosc(q, ile)}`).join(', ')}.`);
     }
   });
@@ -128,7 +154,8 @@
       const S = stan.narody[x.s], P = stan.narody[x.p]; if (!S.zyje || !P.zyje) continue;
       const w = x.u ? Z.wyzysk(stan, x.p, x.s).razem : 0;
       if (x.u) x.u.op = ogr(Math.round((x.u.op + Z.zmianaOporuSatelity(stan, x.p, x.s)) * 10) / 10, 0, 100);
-      if (w > F.bieda.od) S.wyn = Math.min(F.bieda.max, Math.round(((S.wyn || 0) + F.bieda.tempo * w + F.bieda.powrot) * 1000) / 1000);
+      const bieda = (w > F.bieda.od ? F.bieda.tempo * w : 0) + (x.u && x.u.dykt ? F.dyktatura.bieda : 0);
+      if (bieda) S.wyn = Math.min(F.bieda.max, Math.round(((S.wyn || 0) + bieda + F.bieda.powrot) * 1000) / 1000);
       if (!x.u || S.gracz === 'czlowiek') continue;
       const sz = Z.szansaPowstania(stan, x.p, x.s);
       if (sz > 0 && los(stan) < sz && !Z.nietykalny(stan, x.p)) {
@@ -137,6 +164,7 @@
         W.wypowiedzWojne(stan, x.s, x.p);
       }
     }
+    zlozaSatelitow(stan);
     for (const N of Object.values(stan.narody)) if (N.wyn) { N.wyn = Math.round((N.wyn - F.bieda.powrot) * 1000) / 1000; if (N.wyn <= 0) delete N.wyn; }
     for (const p of new Set((stan.satelity || []).filter(x => x.u).map(x => x.p))) {
       const g = Z.gniewSwiata(stan, p); if (g <= 0) continue;
@@ -146,6 +174,17 @@
     if (stan.poZw) { stan.poZw = stan.poZw.filter(d => stan.runda - d.r < F.wcielenie.tury && wpisSat(stan, d.zw, d.prz)); if (!stan.poZw.length) delete stan.poZw; }
   });
   Z.haki.mnoznikPodatkow.push((stan, n) => -(stan.narody[n].wyn || 0));
+  // złoża satelity: ostre branie (ponad F.zloze.od %, wszyscy patroni razem) je niszczy, łagodne pozwala im wrócić
+  function zlozaSatelitow(stan) {
+    const X = F.zloze, biora = {};
+    for (const x of stan.satelity || []) for (const [k, q] of Object.entries((x.u && x.u.sur) || {})) { const w = biora[x.s] = biora[x.s] || {}; w[k] = (w[k] || 0) + q / (Z.patroni(stan, x.s).length || 1); }
+    for (const [s, N] of Object.entries(stan.narody)) {
+      const w = biora[s] || {}; if (!N.zlS && !Object.values(w).some(q => q > X.od)) continue;
+      const z = N.zlS = N.zlS || {};
+      for (const k of new Set([...Object.keys(z), ...Object.keys(w)])) { const q = w[k] || 0, v = ogr(Math.round(((z[k] === undefined ? 1 : z[k]) + (q > X.od ? -X.tempo * (q - X.od) / (100 - X.od) : X.powrot)) * 1000) / 1000, X.min, 1); if (v < 1) z[k] = v; else delete z[k]; }
+      if (!Object.keys(z).length) delete N.zlS;
+    }
+  }
 
   // ---- Wybór po wygranej wojnie ----
   Z.decyzjePoWojnie = (stan, n) => (stan.poZw || []).filter(d => d.zw === n && stan.narody[d.prz].zyje && wpisSat(stan, n, d.prz));

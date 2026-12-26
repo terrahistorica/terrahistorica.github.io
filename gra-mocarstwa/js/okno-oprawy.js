@@ -10,7 +10,7 @@
   // ---- Dźwięki po ruchach -----------------------------------------------------------------------------------------------------
   const DZWIEK = {
     buduj: 'budowa', rozbuduj: 'budowa', rozbudujHurt: 'budowa', rozbudujMiasto: 'budowa', umocnijMiasto: 'budowa', miasto: 'budowa', umocnij: 'budowa', postaw: 'budowa', kolej: 'budowa', baza: 'budowa', odbuduj: 'budowa', przedmiescia: 'budowa', fuzja: 'budowa',
-    kontrakt: 'kasa', eksport: 'kasa', sprzedaj: 'kasa', sprzedajBudynek: 'kasa', inwestuj: 'kasa', ulepszInwestycje: 'kasa', wykupFirme: 'kasa', gielda: 'kasa', kopalniaZag: 'kasa', bankWplac: 'kasa', bankSprzedaj: 'kasa', zaZloto: 'kasa', kredyt: 'kasa', zamow: 'kasa', ofertaBroni: 'kasa',
+    kontrakt: 'kasa', eksport: 'kasa', sprzedaj: 'kasa', sprzedajBudynek: 'kasa', inwestuj: 'kasa', ulepszInwestycje: 'kasa', wykupFirme: 'kasa', gielda: 'kasa', kopalniaZag: 'kasa', bankWplac: 'kasa', bankSprzedaj: 'kasa', zloto: 'kasa', kredyt: 'kasa', zamow: 'kasa', ofertaBroni: 'kasa',
     wojna: 'wojna', mobilizacja: 'wojna', atak: 'bitwa', szturm: 'bitwa', specjalna: 'bitwa', cwiczenia: 'bitwa', uderzenie: 'wybuch', wiadomosc: 'wiadomosc', sojusz: 'pokoj', zgoda: 'pokoj'
   };
   WO.poAkcji = function (a, w) {

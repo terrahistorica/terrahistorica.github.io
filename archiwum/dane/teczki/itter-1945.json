@@ -1,0 +1,354 @@
+{
+  "id": "itter-1945",
+  "tytul": "Zamek Itter",
+  "podtytul": "Bitwa, w której Amerykanie i Niemcy razem bronili Francuzów przed SS",
+  "data": "4–5 maja 1945",
+  "miejsce": "Itter w Tyrolu, Austria",
+  "minuty": 3,
+  "obraz": {
+    "plik": "zamek.jpg",
+    "alt": "Zamek z wieżami na zalesionym wzgórzu, w tle Alpy",
+    "podpis": "Zamek Itter w 1979 r. Zdjęcie powojenne.{11}"
+  },
+  "wstep": [
+    "Piąty maja 1945 roku, Alpy. Hitler nie żyje, wojna w Europie skończy się za trzy dni.{4}{7}{8} Na murach małego zamku stoją obok siebie amerykańscy czołgiści i żołnierze Wehrmachtu. Strzelają do nich esesmani.{5}{7}{9}",
+    "W środku są byli premierzy Francji.{5}{6}{7}{9}"
+  ],
+  "przebieg": {
+    "tytul": "Dwa ostatnie dni",
+    "plansze": [
+      {
+        "id": "tyrol",
+        "tytul": "Okolice zamku Itter",
+        "opis": "Mapa północnego Tyrolu: Itter, Wörgl, Kufstein i Innsbruck oraz Dachau w Bawarii",
+        "uwaga": "Granice z końca 1945 r. Linie łączą miejsca i nie pokazują dokładnej trasy.",
+        "obszar": [
+          11.1,
+          47.12,
+          12.75,
+          48.4
+        ],
+        "rok": 1945,
+        "kraj": 305,
+        "rzekiDo": 9,
+        "rzekiGlowne": [],
+        "trasy": [
+          {
+            "id": "gangl",
+            "pogladowa": true,
+            "punkty": [
+              [
+                47.49,
+                12.06
+              ],
+              [
+                47.58,
+                12.17
+              ]
+            ]
+          },
+          {
+            "id": "lee",
+            "pogladowa": true,
+            "punkty": [
+              [
+                47.58,
+                12.17
+              ],
+              [
+                47.49,
+                12.06
+              ],
+              [
+                47.47,
+                12.14
+              ]
+            ]
+          }
+        ],
+        "punkty": [
+          {
+            "nazwa": "Itter",
+            "lat": 47.47,
+            "lng": 12.14,
+            "podpis": "dol",
+            "cel": true
+          },
+          {
+            "nazwa": "Wörgl",
+            "lat": 47.49,
+            "lng": 12.06,
+            "podpis": "lewo"
+          },
+          {
+            "nazwa": "Kufstein",
+            "lat": 47.58,
+            "lng": 12.17,
+            "podpis": "gora"
+          },
+          {
+            "nazwa": "Innsbruck",
+            "lat": 47.27,
+            "lng": 11.39,
+            "podpis": "gora"
+          },
+          {
+            "nazwa": "Dachau",
+            "lat": 48.26,
+            "lng": 11.43,
+            "podpis": "prawo"
+          }
+        ]
+      }
+    ],
+    "kroki": [
+      {
+        "kiedy": "1943",
+        "tytul": "Więzienie dla sławnych",
+        "plansza": "tyrol",
+        "punkty": [
+          "Itter",
+          "Dachau"
+        ],
+        "tekst": [
+          "Zamek Itter zostaje więzieniem dla cennych zakładników. Podlega obozowi w Dachau.{5}{6}{7}",
+          "Trafiają tu politycy, generałowie i mistrz tenisa Jean Borotra, a także siostra generała de Gaulle’a.{4}{5}{7}{8}"
+        ]
+      },
+      {
+        "kiedy": "4 maja 1945",
+        "tytul": "Strażnicy uciekają",
+        "plansza": "tyrol",
+        "punkty": [
+          "Itter",
+          "Wörgl"
+        ],
+        "tekst": [
+          "Komendant Sebastian Wimmer i jego ludzie porzucają zamek. Więźniowie są wolni, ale nie mogą wyjść, bo w okolicy krążą oddziały SS.{3}{5}{7}{8} Biorą broń z opuszczonej zbrojowni.{3}{7}{8}",
+          "Czeski kucharz Andreas Krobot jedzie rowerem po pomoc do Wörgl.{4}{7}{8}"
+        ]
+      },
+      {
+        "kiedy": "4 maja, po południu",
+        "tytul": "Major z białą flagą",
+        "plansza": "tyrol",
+        "trasy": [
+          "gangl"
+        ],
+        "punkty": [
+          "Wörgl",
+          "Kufstein"
+        ],
+        "tekst": [
+          "W Wörgl kucharz trafia na majora Wehrmachtu Josefa Gangla. Major stracił wiarę w nazizm i pomaga austriackiemu ruchowi oporu.{5}{7}{8} Ma za mało ludzi, żeby bronić zamku.{5}{7}{8}",
+          "Bierze więc białą flagę i jedzie do Amerykanów.{3}{5}{7}"
+        ]
+      },
+      {
+        "kiedy": "4 maja, wieczór",
+        "tytul": "Jeden czołg",
+        "plansza": "tyrol",
+        "trasy": [
+          "lee"
+        ],
+        "punkty": [
+          "Kufstein",
+          "Itter"
+        ],
+        "tekst": [
+          "Dowódca kompanii czołgów Jack Lee zgadza się pomóc.{5}{7}{8}{9} Do zamku dociera z jednym Shermanem, garstką swoich żołnierzy i ludźmi Gangla.{3}{8}{9}"
+        ]
+      },
+      {
+        "kiedy": "5 maja, rano",
+        "tytul": "Szturm",
+        "plansza": "tyrol",
+        "punkty": [
+          "Itter"
+        ],
+        "tekst": [
+          "Atakuje od 100 do 150 esesmanów.{4}{7}{8} Czołg przy bramie płonie.{4}{5}{8}{9} Francuzi strzelają razem z żołnierzami.{4}{7}{9}",
+          "Major Gangl ginie.{4}{8}{9}"
+        ],
+        "obraz": {
+          "plik": "wejscie.jpg",
+          "alt": "Droga prowadząca do bramy zamku",
+          "podpis": "Droga do bramy zamku, 1979 r. Przy bramie stał amerykański czołg.{12}"
+        }
+      },
+      {
+        "kiedy": "5 maja, po południu",
+        "tytul": "Tenisista biegnie przez las",
+        "plansza": "tyrol",
+        "punkty": [
+          "Itter"
+        ],
+        "tekst": [
+          "Obrońcom kończy się amunicja.{4}{7}{8} Około szesnastej nadjeżdża amerykańska odsiecz i esesmani się wycofują.{7}{8}{9}",
+          "Jean Borotra, dawny mistrz tenisa, wymyka się z zamku. Przechodzi między stanowiskami SS, żeby sprowadzić pomoc.{2}{4}{8}{10}"
+        ]
+      }
+    ]
+  },
+  "liczby": {
+    "tytul": "Mała bitwa",
+    "wstep": [
+      "Po obu stronach stało niewielu ludzi. W zamku było około dwudziestu Niemców, kilku Amerykanów i czternastu Francuzów.{5}{7}{9}"
+    ],
+    "wykres": {
+      "jednostka": 1,
+      "podpis": "Jeden znak to jedna osoba w zamku, według Towarzystwa Historycznego Hrabstwa Chenango",
+      "czesci": [
+        {
+          "ile": 7,
+          "nazwa": "Amerykanie",
+          "wyrozniona": true
+        },
+        {
+          "ile": 20,
+          "nazwa": "Niemcy"
+        },
+        {
+          "ile": 14,
+          "nazwa": "Francuzi"
+        }
+      ]
+    },
+    "poWykresie": []
+  },
+  "ludzie": {
+    "tytul": "Ludzie",
+    "wstep": "",
+    "osoby": [
+      {
+        "imie": "Josef Gangl",
+        "kto": "major Wehrmachtu",
+        "tekst": "Walczył na froncie wschodnim, miał wysokie odznaczenia. Pod koniec wojny przeszedł do austriackiego ruchu oporu.{5}{7}{8}{10}"
+      },
+      {
+        "imie": "Jack Lee",
+        "kto": "dowódca kompanii czołgów z Norwich w stanie Nowy Jork",
+        "tekst": "Za obronę zamku dostał Krzyż za Wybitną Służbę.{4}{8}{9}"
+      },
+      {
+        "imie": "Édouard Daladier i Paul Reynaud",
+        "kto": "byli premierzy Francji",
+        "tekst": "Kierowali rządem przed klęską 1940 roku i w jej trakcie. Obaj wrócili z zamku żywi.{4}{5}{8}{10}"
+      },
+      {
+        "imie": "Zvonimir Čučković",
+        "kto": "więzień Dachau, elektryk w zamku",
+        "tekst": "Aresztowany w Belgradzie za opór. Przed bitwą wymknął się po pomoc i dotarł do Amerykanów pod Innsbruckiem.{3}{6}{8}{10}"
+      }
+    ]
+  },
+  "dokument": {
+    "tytul": "„Nie wolno panu bić więźnia”",
+    "opis": "Relacja Zvonimira Čučkovicia o komendancie zamku Sebastianie Wimmerze. Miejsce Pamięci Dachau, fragment w tłumaczeniu z niemieckiego na potrzeby teczki.{6}",
+    "fragmenty": [
+      "Wimmer wchodzi niepostrzeżenie do garażu i bez słowa uderza mnie pięścią w twarz.",
+      "Generał Gamelin podszedł całkiem blisko do Wimmera i powiedział mu: „Nie wolno panu bić więźnia”, i poszedł dalej. Wimmer zniknął i nie widziałem go przez dwa dni."
+    ]
+  },
+  "ocena": {
+    "tytul": "Co wiemy na pewno, a co jest sporne",
+    "pewne": [
+      "Amerykanie i żołnierze Wehrmachtu walczyli w zamku po tej samej stronie.{5}{7}{9}",
+      "Zamek był filią obozu w Dachau.{5}{6}{7}",
+      "Major Gangl zginął w obronie zamku.{4}{8}{9}"
+    ],
+    "sporne": [
+      {
+        "pytanie": "Ilu obrońców zginęło?",
+        "odpowiedz": "Jedni piszą, że tylko Gangl. Towarzystwo historyczne z rodzinnych stron Lee podaje pięciu Niemców: Gangla, dwóch jego ludzi i dwóch strażników.{4}{7}{9}"
+      },
+      {
+        "pytanie": "Czy to jedyna taka bitwa?",
+        "odpowiedz": "Najpewniej tak. Nie znamy innego starcia tej wojny, w którym amerykańscy i niemieccy żołnierze walczyli po jednej stronie. BBC zastrzega, że tak się uważa.{1}{5}{7}"
+      },
+      {
+        "pytanie": "Czy SS miało rozkaz zabić więźniów?",
+        "odpowiedz": "Więźniowie się tego spodziewali.{3}{8}{9} Część autorów pisze o takim rozkazie, ale w użytych źródłach nie ma dokumentu, który by to potwierdzał."
+      },
+      {
+        "pytanie": "Dlaczego Gangl pojechał do Amerykanów?",
+        "odpowiedz": "Współpracował z austriackim ruchem oporu. Stephen Harding dodaje, że major chciał też poddać się na dobrych warunkach. Jedno nie wyklucza drugiego.{2}{3}{5}{8}"
+      }
+    ]
+  },
+  "dzis": {
+    "tytul": "Dziś",
+    "tekst": [
+      "Historia długo była mało znana. Szerzej opowiedziała ją dopiero książka Stephena Hardinga „The Last Battle” z 2013 roku.{4}{5}{9}"
+    ]
+  },
+  "mapa": {
+    "adres": "../mapa-historyczna/index.html?rok=1945&widok=47.47,12.14,7&obiekt=teczka-itter-1945",
+    "tekst": "Pokaż na mapie"
+  },
+  "zrodla": {
+    "wstep": "Przebieg walk ustalił głównie Stephen Harding, a większość późniejszych opisów z niego korzysta. Źródła 3 i 4 to jego artykuł i omówienie jego książki, więc liczono je jako jedno. Własny materiał mają Miejsce Pamięci Dachau (6), BBC, która rozmawiała ze świadkiem (5), i źródło 9 z dokumentami Lee.",
+    "lista": [
+      {
+        "opis": "A. Roberts, „World War II’s Strangest Battle: When Americans and Germans Fought Together”, The Daily Beast.",
+        "link": "https://www.thedailybeast.com/world-war-iis-strangest-battle-when-americans-and-germans-fought-together",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Castle Itter and the strangest battle of World War II”, „Stars and Stripes”.",
+        "link": "https://europe.stripes.com/military-life/military-history/strangest-battle-world-war-ii-castle-itter.html",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "S. Harding, „The Battle for Castle Itter”, „World War II”, HistoryNet.",
+        "link": "https://historynet.com/the-battle-for-castle-itter/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„The strangest battle of World War II”, Task & Purpose, 2025. Omówienie książki S. Hardinga.",
+        "link": "https://taskandpurpose.com/history/ww2-battle-of-castle-itter/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„The Austrian castle where Nazis lost to German-US force”, BBC News, 2015. Rozmowy ze świadkiem i z S. Hardingiem.",
+        "link": "https://www.bbc.com/news/world-europe-32622651",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Materiały o podobozach Dachau, Dom Historii Bawarii i Miejsce Pamięci Dachau (PDF).",
+        "link": "https://hdbg.de/dachau/pdfs/10/10_01/10_01_01.PDF",
+        "jezyk": "niem."
+      },
+      {
+        "opis": "„The day Germans and Americans fought side by side during WW2”, Sky History.",
+        "link": "https://www.history.co.uk/articles/the-day-germans-and-americans-fought-side-by-side-during-ww2",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„The Battle of Castle Itter”, Beaches of Normandy Tours.",
+        "link": "https://www.beachesofnormandy.com/articles/The_Battle_of_Castle_Itter/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Captain John Cary Lee Jr. and the Battle of Schloss Itter”, Chenango County Historical Society. Zawiera uzasadnienie odznaczenia.",
+        "link": "https://chenangohistorical.org/journal/captain-jack-lee-schloss-itter/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„A csata, amiben a szövetségesek és a németek együtt harcoltak a nácik ellen”, Telex, 2025.",
+        "link": "https://telex.hu/eszkombajn/2025/08/24/itter-kastely-csata-szovetsegesek-wehrmacht-ss",
+        "jezyk": "węg."
+      },
+      {
+        "opis": "S. J. Morgan, „Schloss Itter in 1979”, Wikimedia Commons, CC BY-SA 3.0. Zdjęcie przycięto.",
+        "link": "https://commons.wikimedia.org/wiki/File:Schloss_Itter_in_1979.jpg",
+        "jezyk": ""
+      },
+      {
+        "opis": "S. J. Morgan, „Schloss Itter and entrance pathway in 1979”, Wikimedia Commons, CC BY-SA 3.0. Zdjęcie przycięto.",
+        "link": "https://commons.wikimedia.org/wiki/File:Schloss_Itter_and_entrance_pathway_in_1979.jpg",
+        "jezyk": ""
+      }
+    ]
+  }
+}

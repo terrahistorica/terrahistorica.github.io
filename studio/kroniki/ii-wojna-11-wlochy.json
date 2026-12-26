@@ -27,7 +27,8 @@
    "kroki": [
     "w11-1-1"
    ],
-   "id": "m1"
+   "id": "m1",
+   "gotowe": "studio/kroniki/media/portret-eisenhower.jpg"
   },
   {
    "rodzaj": "portret",
@@ -35,10 +36,10 @@
    "tytul": "gen. George S. Patton",
    "szukaj": "George S. Patton",
    "kroki": [
-    "w11-1-1a",
     "w11-1-1a"
    ],
-   "id": "m2"
+   "id": "m2",
+   "gotowe": "studio/kroniki/media/portret-patton.jpg"
   },
   {
    "rodzaj": "portret",
@@ -48,7 +49,8 @@
    "kroki": [
     "w11-1-1b"
    ],
-   "id": "m3"
+   "id": "m3",
+   "gotowe": "studio/kroniki/media/portret-montgomery.jpg"
   },
   {
    "rodzaj": "portret",
@@ -56,9 +58,12 @@
    "tytul": "Benito Mussolini",
    "szukaj": "Benito Mussolini",
    "kroki": [
-    "w11-1-3"
+    "w11-1-3",
+    "w11-2-4",
+    "w11-5-4"
    ],
-   "id": "m4"
+   "id": "m4",
+   "gotowe": "studio/kroniki/media/portret-mussolini.jpg"
   },
   {
    "rodzaj": "portret",
@@ -68,19 +73,8 @@
    "kroki": [
     "w11-2-2"
    ],
-   "id": "m5"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "michal",
-   "tytul": "król Michał I",
-   "szukaj": "Michael I of Romania 1944",
-   "kroki": [
-    "w11-2-2a",
-    "w11-3-2a",
-    "w11-5-1b"
-   ],
-   "id": "m6"
+   "id": "m5",
+   "gotowe": "studio/kroniki/media/portret-badoglio.jpg"
   },
   {
    "rodzaj": "portret",
@@ -91,7 +85,8 @@
     "w11-2-2a",
     "w11-6-19"
    ],
-   "id": "m7"
+   "id": "m7",
+   "gotowe": "studio/kroniki/media/portret-kesselring.jpg"
   },
   {
    "rodzaj": "portret",
@@ -99,10 +94,10 @@
    "tytul": "gen. Mark W. Clark",
    "szukaj": "Mark W. Clark general",
    "kroki": [
-    "w11-2-3",
     "w11-6-18"
    ],
-   "id": "m8"
+   "id": "m8",
+   "gotowe": "studio/kroniki/media/portret-clark.jpg"
   },
   {
    "rodzaj": "zdjecie",
@@ -111,7 +106,8 @@
    "podpis": "Gran Sasso, 12 września 1943 r. Zdjęcie propagandowe.",
    "po": "w11-2-4",
    "propaganda": true,
-   "id": "m9"
+   "id": "m9",
+   "gotowe": "studio/kroniki/media/gran-sasso-1943.jpg"
   },
   {
    "rodzaj": "portret",
@@ -119,11 +115,11 @@
    "tytul": "gen. Władysław Anders",
    "szukaj": "Władysław Anders",
    "kroki": [
-    "w11-6-4",
     "w11-3-5",
-    "w11-6-8"
+    "w11-4-2"
    ],
-   "id": "m10"
+   "id": "m10",
+   "gotowe": "studio/kroniki/media/portret-anders.jpg"
   },
   {
    "rodzaj": "portret",
@@ -133,7 +129,8 @@
    "kroki": [
     "w11-6-5"
    ],
-   "id": "m11"
+   "id": "m11",
+   "gotowe": "studio/kroniki/media/portret-juin.jpg"
   },
   {
    "rodzaj": "zdjecie",
@@ -141,7 +138,8 @@
    "tytul": "Amerykanie w Rzymie",
    "podpis": "Czerwiec 1944 r.",
    "po": "w11-3-6",
-   "id": "m12"
+   "id": "m12",
+   "gotowe": "studio/kroniki/media/rzym-koloseum-1944.jpg"
   },
   {
    "rodzaj": "portret",
@@ -151,7 +149,8 @@
    "kroki": [
     "w11-6-16"
    ],
-   "id": "m13"
+   "id": "m13",
+   "gotowe": "studio/kroniki/media/portret-wolff.jpg"
   },
   {
    "rodzaj": "portret",
@@ -161,7 +160,8 @@
    "kroki": [
     "w11-5-2"
    ],
-   "id": "m14"
+   "id": "m14",
+   "gotowe": "studio/kroniki/media/portret-bohusz.jpg"
   },
   {
    "rodzaj": "portret",
@@ -171,8 +171,17 @@
    "kroki": [
     "w11-6-17"
    ],
-   "id": "m15"
+   "id": "m15",
+   "gotowe": "studio/kroniki/media/portret-tito.jpg"
   }
+ ],
+ "slownik": [
+  "korpus, korpusu | duża część armii, zwykle kilka dywizji",
+  "Linia Gustawa, Linię Gustawa | niemieckie umocnienia przez całe Włochy, oparte o Monte Cassino",
+  "Linia Gotów, Linię Gotów | ostatnie duże niemieckie umocnienia we Włoszech, w Apeninach",
+  "partyzanci | walczący na tyłach wroga, poza regularnym wojskiem",
+  "proporzec | mała chorągiewka oddziału",
+  "Oś, Osi | sojusz Niemiec, Włoch i Japonii oraz ich sprzymierzeńców"
  ],
  "wlasne": [
   {
@@ -2277,7 +2286,20 @@
    "id": "w11-1-1",
    "tekst": "Przy silnym wietrze ląduje na wyspie około 160 tysięcy żołnierzy.",
    "kalendarz": "10 lipca 1943",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "morze",
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     36.2,
+     13
+    ],
+    "ile": 4
+   },
+   "portret": "studio/kroniki/media/portret-eisenhower.jpg",
+   "portretPodpis": "gen. Dwight Eisenhower",
+   "portretZrodlo": "armia USA · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:(Photograph_of_General_Dwight_D._Eisenhower,_Supreme_Commander,_Allied_Forces)_-_DPLA_-_a3e37bf6d0855a74fe2833dde579e9d0.jpg"
   },
   {
    "typ": "zdjecie",
@@ -2293,7 +2315,34 @@
    "tekst": "Patton miał tylko osłaniać Brytyjczyków, a sam pędzi do Palermo.",
    "kamera": true,
    "zoom": 7.8,
-   "kalendarz": "10 lipca 1943"
+   "kalendarz": "10 lipca 1943",
+   "zeton": "czolg",
+   "licznik": {
+    "do": 53000,
+    "opis": "jeńców bierze korpus Keyesa"
+   },
+   "daty": [
+    {
+     "data": "16 lipca 1943",
+     "miejsce": "Agrigento",
+     "gdzie": [
+      37.31,
+      13.58
+     ]
+    },
+    {
+     "data": "22 lipca 1943",
+     "miejsce": "Palermo",
+     "gdzie": [
+      38.11,
+      13.36
+     ]
+    }
+   ],
+   "portret": "studio/kroniki/media/portret-patton.jpg",
+   "portretPodpis": "gen. George Patton",
+   "portretZrodlo": "Robert F. Cranston / Harry Warnecke · Wikimedia Commons, CC0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:General_George_Patton_by_Robert_F._Cranston,_Lee_Elkins,_and_Harry_Warnecke,_1945,_color_carbro_print,_from_the_National_Portrait_Gallery_-_NPG-NPG_95_404Patton-000002.jpg"
   },
   {
    "typ": "obiekt",
@@ -2301,7 +2350,29 @@
    "tekst": "Montgomery idzie wschodnim brzegiem i grzęźnie pod Etną.",
    "kamera": true,
    "zoom": 8.2,
-   "kalendarz": "10 lipca 1943"
+   "kalendarz": "10 lipca 1943",
+   "daty": [
+    {
+     "data": "10 lipca 1943",
+     "miejsce": "Syrakuzy",
+     "gdzie": [
+      37.08,
+      15.28
+     ]
+    },
+    {
+     "data": "16 lipca 1943",
+     "miejsce": "most Primosole",
+     "gdzie": [
+      37.4,
+      15.06
+     ]
+    }
+   ],
+   "portret": "studio/kroniki/media/portret-montgomery.jpg",
+   "portretPodpis": "gen. Bernard Montgomery",
+   "portretZrodlo": "Edward Malindine (prawdopodobnie) · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:General_Sir_Bernard_Montgomery_in_England,_1943_TR1036.jpg"
   },
   {
    "typ": "obiekt",
@@ -2309,7 +2380,8 @@
    "tekst": "Mieszkańcy witają Amerykanów owocami i kwiatami.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "22 lipca 1943"
+   "kalendarz": "22 lipca 1943",
+   "odglosy": "tlum"
   },
   {
    "typ": "obiekt",
@@ -2318,7 +2390,12 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "25 lipca 1943",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum",
+   "portret": "studio/kroniki/media/portret-mussolini.jpg",
+   "portretPodpis": "Benito Mussolini",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Mussolini_mezzobusto.jpg"
   },
   {
    "typ": "kamera",
@@ -2334,7 +2411,9 @@
    "id": "w11-1-4a",
    "tekst": "Niemcy wywożą przez cieśninę prawie całe wojsko. Alianci im nie przeszkodzili.",
    "kamera": false,
-   "kalendarz": "11 sierpnia 1943"
+   "kalendarz": "11 sierpnia 1943",
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -2382,14 +2461,20 @@
    "tekst": "Brytyjczycy lądują na czubku włoskiego buta i prawie nie spotykają oporu.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "3 września 1943"
+   "kalendarz": "3 września 1943",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
    "id": "w11-2-2",
    "tekst": "Włochy ogłaszają kapitulację. Żołnierze słyszą o tym w radiu i nie wiedzą, co robić.",
    "kalendarz": "8 września 1943",
-   "wazna": true
+   "wazna": true,
+   "efekt": "telegraf",
+   "portret": "studio/kroniki/media/portret-badoglio.jpg",
+   "portretPodpis": "marsz. Pietro Badoglio",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Pietro_Badoglio_3.jpg"
   },
   {
    "typ": "kamera",
@@ -2405,7 +2490,12 @@
    "id": "w11-2-2a",
    "tekst": "Niemcy mają gotowy plan. W kilka dni rozbrajają włoską armię.",
    "kamera": false,
-   "kalendarz": "8 września 1943"
+   "kalendarz": "8 września 1943",
+   "zeton": "czolg",
+   "portret": "studio/kroniki/media/portret-kesselring.jpg",
+   "portretPodpis": "feldm. Albert Kesselring",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R93434,_Albert_Kesselring.jpg"
   },
   {
    "typ": "obiekt",
@@ -2453,7 +2543,13 @@
    "id": "w11-2-2b",
    "tekst": "Setki tysięcy Włochów na Bałkanach trafiają do niewoli.",
    "kamera": false,
-   "kalendarz": "8 września 1943"
+   "kalendarz": "8 września 1943",
+   "zeton": "ciezarowka",
+   "licznik": {
+    "do": 800000,
+    "przed": "ok.",
+    "opis": "włoskich żołnierzy w niemieckiej niewoli"
+   }
   },
   {
    "typ": "obiekt",
@@ -2502,13 +2598,18 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "9 września 1943",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
    "id": "w11-2-3b",
    "tekst": "Brytyjczycy zajmują bez walki porty na południu.",
-   "kalendarz": "9 września 1943"
+   "kalendarz": "9 września 1943",
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -2517,7 +2618,20 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "12 września 1943",
-   "wazna": true
+   "wazna": true,
+   "efekt": "samoloty",
+   "portret": "studio/kroniki/media/portret-mussolini.jpg",
+   "portretPodpis": "Benito Mussolini",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Mussolini_mezzobusto.jpg"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/gran-sasso-1943.jpg",
+   "tytul": "Uwolnienie Mussoliniego",
+   "podpis": "Gran Sasso, 12 września 1943 r. Zdjęcie propagandowe.",
+   "zrodlo": "Toni Schneiders, Bundesarchiv Bild 101I-567-1503A-07 · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "link": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_101I-567-1503A-07,_Gran_Sasso,_Mussolini_mit_deutschen_Fallschirmj%C3%A4gern.jpg"
   },
   {
    "typ": "obiekt",
@@ -2526,7 +2640,12 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "15 września 1943",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna",
+   "licznik": {
+    "do": "2200–4000",
+    "opis": "zamordowanych jeńców (szacunki)"
+   }
   },
   {
    "typ": "obiekt",
@@ -2534,7 +2653,26 @@
    "tekst": "Amerykanie idą na Neapol.",
    "kamera": true,
    "zoom": 8.4,
-   "kalendarz": "19 września 1943"
+   "kalendarz": "19 września 1943",
+   "muzyka": "glowna",
+   "daty": [
+    {
+     "data": "30 września 1943",
+     "miejsce": "Pompeje",
+     "gdzie": [
+      40.75,
+      14.5
+     ]
+    },
+    {
+     "data": "1 października 1943",
+     "miejsce": "Neapol",
+     "gdzie": [
+      40.85,
+      14.27
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2551,8 +2689,9 @@
    "tekst": "Miasto samo wypędza Niemców w cztery dni. Walczą nawet kilkunastoletni chłopcy.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "27 września 1943",
-   "wazna": true
+   "kalendarz": "27 września – 1 października 1943",
+   "wazna": true,
+   "efekt": "karabin"
   },
   {
    "typ": "obiekt",
@@ -2564,7 +2703,10 @@
    "typ": "obiekt",
    "id": "w11-6-2",
    "tekst": "Dziesięć dni walki o jedną wieś na zboczu góry. Potem nikt już tam nie zamieszka.",
-   "kalendarz": "8 grudnia 1943"
+   "kalendarz": "8 grudnia 1943",
+   "ostrzal": "artyleria",
+   "odglosy": "wiatr",
+   "snieg": true
   },
   {
    "typ": "film",
@@ -2582,7 +2724,14 @@
    "id": "w11-2-9",
    "tekst": "Kanadyjczycy przebijają się przez ściany domów, bo na ulicach czekają miny.",
    "kalendarz": "20 grudnia 1943",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "karabin",
+   "licznik": {
+    "do": 1300,
+    "przed": "ok.",
+    "opis": "zabitych mieszkańców"
+   }
   },
   {
    "typ": "plansza",
@@ -2610,6 +2759,36 @@
    "kalendarz": false,
    "wazna": true,
    "muzyka": "epicka"
+  },
+  {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Dowódcy we Włoszech",
+   "podtytul": "wiosna 1944 r.",
+   "kolumny": [
+    {
+     "nazwa": "Alianci",
+     "flaga": "gb",
+     "wiersze": [
+      "Całość wojsk we Włoszech | gen. Harold Alexander",
+      "5. Armia USA | gen. Mark Clark",
+      "8. Armia brytyjska | gen. Oliver Leese",
+      "2. Korpus Polski | gen. Władysław Anders",
+      "Korpus francuski | gen. Alphonse Juin"
+     ]
+    },
+    {
+     "nazwa": "Niemcy",
+     "flaga": "de_nazi",
+     "wiersze": [
+      "Całość wojsk | feldm. Albert Kesselring",
+      "10. Armia | gen. Heinrich von Vietinghoff",
+      "14. Armia | gen. Eberhard von Mackensen"
+     ]
+    }
+   ],
+   "zrodlo": "U.S. Army Center of Military History; opisy wydarzeń na mapie",
+   "kalendarz": false
   },
   {
    "typ": "kamera",
@@ -2872,13 +3051,17 @@
    "id": "w11-3-1",
    "tekst": "Alianci atakują Linię Gustawa. Pierwsza bitwa kończy się bez zwycięzcy.",
    "kalendarz": "17 stycznia 1944",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal",
+   "odglosy": "deszcz"
   },
   {
    "typ": "obiekt",
    "id": "w11-6-3",
    "tekst": "Amerykanie toną i giną w lodowatej rzece. W dwa dni tracą około 1700 ludzi.",
-   "kalendarz": "20 stycznia 1944"
+   "kalendarz": "20 stycznia 1944",
+   "odglosy": "deszcz"
   },
   {
    "typ": "obiekt",
@@ -2886,14 +3069,18 @@
    "tekst": "Z Neapolu wypływa korpus, który ma otworzyć drogę na Rzym.",
    "kamera": true,
    "zoom": 8.2,
-   "kalendarz": "22 stycznia 1944"
+   "kalendarz": "22 stycznia 1944",
+   "zeton": "okret",
+   "odglosy": "morze",
+   "snieg": false
   },
   {
    "typ": "obiekt",
    "id": "w11-3-2",
    "tekst": "Alianci lądują na tyłach Niemców, ale nie ruszają od razu w głąb. Niemcy zdążą ściągnąć wojska.",
    "kalendarz": "22 stycznia 1944",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "morze"
   },
   {
    "typ": "zdjecie",
@@ -2910,7 +3097,21 @@
    "kamera": true,
    "zoom": 7.2,
    "kalendarz": "15 lutego 1944",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     41.9,
+     13.2
+    ],
+    "ile": 6
+   },
+   "efekt": "samoloty",
+   "licznik": {
+    "do": 600,
+    "przed": "prawie",
+    "opis": "ton bomb na klasztor i wzgórze"
+   }
   },
   {
    "typ": "obiekt",
@@ -2926,7 +3127,14 @@
    "tekst": "Bomby zamieniają miasto Cassino w gruz, ale w piwnicach przetrwali spadochroniarze.",
    "kamera": true,
    "zoom": 7.2,
-   "kalendarz": "15 marca 1944"
+   "kalendarz": "15 marca 1944",
+   "ostrzal": "bomby",
+   "efekt": "ostrzal",
+   "licznik": {
+    "do": 1000,
+    "przed": "prawie",
+    "opis": "ton bomb na miasto"
+   }
   },
   {
    "typ": "zdjecie",
@@ -2942,13 +3150,20 @@
    "tekst": "2. Korpus Polski zajmuje pozycje pod wzgórzem. Pierwsze natarcie kończy się wielkimi stratami.",
    "kamera": true,
    "zoom": 8.6,
-   "kalendarz": "23 kwietnia 1944"
+   "kalendarz": "23 kwietnia 1944",
+   "zeton": "helm",
+   "efekt": "karabin"
   },
   {
    "typ": "obiekt",
    "id": "w11-6-5",
    "tekst": "Marokańczycy i Algierczycy przechodzą przez góry, które Niemcy uważali za nie do przejścia.",
-   "kalendarz": "11 maja 1944"
+   "kalendarz": "11 maja 1944",
+   "zeton": "helm",
+   "portret": "studio/kroniki/media/portret-juin.jpg",
+   "portretPodpis": "gen. Alphonse Juin",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:USA-MTO-NWA-p651_Alphonse_Juin.jpg"
   },
   {
    "typ": "obiekt",
@@ -2956,7 +3171,8 @@
    "tekst": "Rusza wielka ofensywa na całej linii.",
    "kalendarz": "11 maja 1944",
    "przesuwaFront": "alianci",
-   "szerokoscFrontu": 16
+   "szerokoscFrontu": 16,
+   "efekt": "ostrzal"
   },
   {
    "typ": "obiekt",
@@ -2970,7 +3186,25 @@
    "typ": "obiekt",
    "id": "w11-6-6",
    "tekst": "Brytyjczycy i Kanadyjczycy przebijają się doliną rzeki Liri.",
-   "kalendarz": "11 maja 1944"
+   "kalendarz": "11 maja 1944",
+   "daty": [
+    {
+     "data": "15 maja 1944",
+     "miejsce": "Pignataro",
+     "gdzie": [
+      41.44,
+      13.79
+     ]
+    },
+    {
+     "data": "31 maja 1944",
+     "miejsce": "Frosinone",
+     "gdzie": [
+      41.64,
+      13.35
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2979,13 +3213,31 @@
    "kamera": true,
    "zoom": 7.2,
    "kalendarz": "18 maja 1944",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna",
+   "licznik": {
+    "do": 923,
+    "opis": "poległych Polaków, 2931 rannych"
+   },
+   "portret": "studio/kroniki/media/portret-anders.jpg",
+   "portretPodpis": "gen. Władysław Anders",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Wladyslaw_Anders.jpg"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/hejnal-monte-cassino-1944.jpg",
+   "tytul": "Hejnał na Monte Cassino",
+   "podpis": "Polski żołnierz gra hejnał mariacki w ruinach klasztoru, 18 maja 1944 r.",
+   "zrodlo": "Instytut Polski i Muzeum im. gen. Sikorskiego · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Polish_Bugler_Monte_Cassino.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w11-6-7",
    "tekst": "Polacy zdobywają jeszcze jedno umocnione miasteczko i otwierają drogę dalej.",
-   "kalendarz": "20 maja 1944"
+   "kalendarz": "20–25 maja 1944",
+   "muzyka": "epicka"
   },
   {
    "typ": "obiekt",
@@ -2996,13 +3248,45 @@
    "kalendarz": "23 maja 1944",
    "przesuwaFront": "alianci",
    "przesuwaOd": 0.35,
-   "szerokoscFrontu": 16
+   "szerokoscFrontu": 16,
+   "zeton": "czolg"
   },
   {
    "typ": "obiekt",
    "id": "w11-6-18",
    "tekst": "Gen. Clark zamiast odciąć Niemców skręca na Rzym.",
-   "kalendarz": "23 maja 1944"
+   "kalendarz": "23 maja 1944",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "25 maja 1944",
+     "miejsce": "Cisterna",
+     "gdzie": [
+      41.59,
+      12.83
+     ]
+    },
+    {
+     "data": "1 czerwca 1944",
+     "miejsce": "Velletri",
+     "gdzie": [
+      41.69,
+      12.78
+     ]
+    },
+    {
+     "data": "4 czerwca 1944",
+     "miejsce": "Rzym",
+     "gdzie": [
+      41.9,
+      12.5
+     ]
+    }
+   ],
+   "portret": "studio/kroniki/media/portret-clark.jpg",
+   "portretPodpis": "gen. Mark Clark",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:General_Mark_Wayne_Clark,_Comandante_do_5%C2%BA_Ex%C3%A9rcito_Norte_Americano.tif"
   },
   {
    "typ": "obiekt",
@@ -3011,7 +3295,17 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "4 czerwca 1944",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum",
+   "efekt": "dzwon"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/rzym-koloseum-1944.jpg",
+   "tytul": "Amerykanie w Rzymie",
+   "podpis": "Amerykańskie niszczyciele czołgów przy Koloseum, 5 czerwca 1944 r.",
+   "zrodlo": "armia USA · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:TD_al_Colosseo_1944.jpg"
   },
   {
    "typ": "plansza",
@@ -3054,7 +3348,11 @@
    "typ": "obiekt",
    "id": "w11-6-19",
    "tekst": "Niemcy wycofują się powoli i niszczą mosty.",
-   "kalendarz": "1 czerwca 1944"
+   "kalendarz": "1 czerwca 1944",
+   "portret": "studio/kroniki/media/portret-kesselring.jpg",
+   "portretPodpis": "feldm. Albert Kesselring",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R93434,_Albert_Kesselring.jpg"
   },
   {
    "typ": "obiekt",
@@ -3084,7 +3382,18 @@
    "tekst": "Polacy ścigają Niemców wzdłuż Adriatyku.",
    "kamera": true,
    "zoom": 8,
-   "kalendarz": "15 czerwca 1944"
+   "kalendarz": "15 czerwca 1944",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "21 czerwca 1944",
+     "miejsce": "rzeka Chienti",
+     "gdzie": [
+      43.29,
+      13.74
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -3092,7 +3401,9 @@
    "tekst": "Siedem dywizji odpływa do południowej Francji. We Włoszech zaczyna brakować wojska.",
    "kamera": true,
    "zoom": 6.6,
-   "kalendarz": "15 czerwca 1944"
+   "kalendarz": "15 czerwca 1944",
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -3101,7 +3412,15 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "18 lipca 1944",
-   "wazna": true
+   "wazna": true,
+   "licznik": {
+    "do": 388,
+    "opis": "poległych Polaków"
+   },
+   "portret": "studio/kroniki/media/portret-anders.jpg",
+   "portretPodpis": "gen. Władysław Anders",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Wladyslaw_Anders.jpg"
   },
   {
    "typ": "obiekt",
@@ -3116,14 +3435,16 @@
    "id": "w11-4-3",
    "tekst": "Niemcy wysadzili wszystkie mosty oprócz Ponte Vecchio.",
    "kalendarz": "4 sierpnia 1944",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch"
   },
   {
    "typ": "obiekt",
    "id": "w11-6-11",
    "tekst": "SS morduje w górskiej wsi około 560 osób, w tym ponad sto dzieci.",
    "kalendarz": "12 sierpnia 1944",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna"
   },
   {
    "typ": "linia",
@@ -3181,7 +3502,8 @@
    "opis": "Linia Gotów to niemieckie umocnienia w północnych Apeninach. Pas o głębokości około 16 km i długości ponad 300 km biegł od okolic Carrary i Massy do Pesaro nad Adriatykiem. Umocnienia zasłaniały Nizinę Padańską, najbogatszą część Włoch. Alianci uderzyli na nią pod koniec sierpnia 1944 r. nad Adriatykiem, a potem w górach na północ od Florencji. Przełamali ją w kilku miejscach, ale jesienne deszcze i straty zatrzymały ich przed Bolonią. Niemcy utrzymali się w górach do kwietnia 1945 r.",
    "zrodlo": "1) [Gothic Line](https://www.encyclopedia.com/history/dictionaries-thesauruses-pictures-and-press-releases/gothic-line), Encyclopedia.com; 2) [Fighting On The Gustav Line](https://www.warhistoryonline.com/guest-bloggers/gustav-line-italy-september-1943-may-1944-m.html), War History Online. Przebieg na mapie jest uproszczony.",
    "kamera": false,
-   "kalendarz": false
+   "kalendarz": false,
+   "muzyka": "glowna"
   },
   {
    "typ": "obiekt",
@@ -3197,7 +3519,8 @@
    "tekst": "Kanadyjczycy, Brytyjczycy i Polacy łamią pierwsze umocnienia.",
    "kamera": true,
    "zoom": 8.6,
-   "kalendarz": "25 sierpnia 1944"
+   "kalendarz": "25 sierpnia 1944",
+   "zeton": "czolg"
   },
   {
    "typ": "obiekt",
@@ -3213,13 +3536,15 @@
    "tekst": "Grecy, Kanadyjczycy i Nowozelandczycy wchodzą na skraj wielkiej równiny.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "21 września 1944"
+   "kalendarz": "21 września 1944",
+   "ostrzal": "artyleria"
   },
   {
    "typ": "obiekt",
    "id": "w11-4-6",
    "tekst": "Deszcz, błoto i straty zatrzymują aliantów o kilkanaście kilometrów od miasta.",
-   "kalendarz": "27 października 1944"
+   "kalendarz": "27 października 1944",
+   "odglosy": "deszcz"
   },
   {
    "typ": "obiekt",
@@ -3233,7 +3558,9 @@
    "typ": "obiekt",
    "id": "w11-6-14",
    "tekst": "Ostatni atak Niemców i żołnierzy Mussoliniego daje im tylko kilka kilometrów.",
-   "kalendarz": "26 grudnia 1944"
+   "kalendarz": "26 grudnia 1944",
+   "snieg": true,
+   "odglosy": "wiatr"
   },
   {
    "typ": "obiekt",
@@ -3247,7 +3574,11 @@
    "tekst": "Generał SS za plecami Hitlera rozmawia z Amerykanami. Stalin jest oburzony.",
    "kamera": true,
    "zoom": 6.4,
-   "kalendarz": "25 lutego 1945"
+   "kalendarz": "25 lutego 1945",
+   "portret": "studio/kroniki/media/portret-wolff.jpg",
+   "portretPodpis": "gen. SS Karl Wolff",
+   "portretZrodlo": "Friedrich Franz Bauer · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1969-171-29,_Karl_Wolff.jpg"
   },
   {
    "typ": "wyczysc",
@@ -3277,7 +3608,10 @@
    "id": "w11-5-1",
    "tekst": "Setki bombowców otwierają ostatnią ofensywę.",
    "kalendarz": "9 kwietnia 1945",
-   "wazna": true
+   "wazna": true,
+   "snieg": false,
+   "ostrzal": "bomby",
+   "efekt": "ostrzal"
   },
   {
    "typ": "obiekt",
@@ -3285,13 +3619,33 @@
    "tekst": "Brytyjczycy przebijają się wąskim pasem między zalanymi polami.",
    "kamera": true,
    "zoom": 8.6,
-   "kalendarz": "9 kwietnia 1945"
+   "kalendarz": "9 kwietnia 1945",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "10 kwietnia 1945",
+     "miejsce": "Lugo",
+     "gdzie": [
+      44.42,
+      11.91
+     ]
+    },
+    {
+     "data": "18 kwietnia 1945",
+     "miejsce": "Argenta",
+     "gdzie": [
+      44.61,
+      11.84
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
    "id": "w11-5-1b",
    "tekst": "Amerykanie wychodzą z gór i dochodzą do Padu.",
-   "kalendarz": "14 kwietnia 1945"
+   "kalendarz": "14 kwietnia 1945",
+   "zeton": "czolg"
   },
   {
    "typ": "obiekt",
@@ -3300,7 +3654,17 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "21 kwietnia 1945",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum",
+   "licznik": {
+    "do": 1600,
+    "przed": "blisko",
+    "opis": "wziętych do niewoli Niemców"
+   },
+   "portret": "studio/kroniki/media/portret-bohusz.jpg",
+   "portretPodpis": "gen. Zygmunt Bohusz-Szyszko",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Gen_Bohusz-Szyszko.jpg"
   },
   {
    "typ": "kamera",
@@ -3317,7 +3681,8 @@
    "tekst": "Partyzanci i robotnicy opanowują miasta przed przyjściem aliantów.",
    "kamera": false,
    "kalendarz": "25 kwietnia 1945",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum"
   },
   {
    "typ": "obiekt",
@@ -3332,7 +3697,11 @@
    "id": "w11-5-4",
    "tekst": "Partyzanci łapią Mussoliniego w drodze do Szwajcarii i rozstrzeliwują go.",
    "kalendarz": "28 kwietnia 1945",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-mussolini.jpg",
+   "portretPodpis": "Benito Mussolini",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Mussolini_mezzobusto.jpg"
   },
   {
    "typ": "obiekt",
@@ -3340,8 +3709,9 @@
    "tekst": "Prawie milion żołnierzy przestaje walczyć. To pierwsza tak wielka kapitulacja Niemców.",
    "kamera": true,
    "zoom": 6.4,
-   "kalendarz": "29 kwietnia 1945",
-   "wazna": true
+   "kalendarz": "29 kwietnia – 2 maja 1945",
+   "wazna": true,
+   "efekt": "dzwon"
   },
   {
    "typ": "obiekt",
@@ -3349,7 +3719,96 @@
    "tekst": "Jugosłowianie i alianci spotykają się w jednym mieście. Zaczyna się spór, który potrwa do 1954 r.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "1 maja 1945"
+   "kalendarz": "1 maja 1945",
+   "portret": "studio/kroniki/media/portret-tito.jpg",
+   "portretPodpis": "Josip Broz Tito",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Josip_Broz_Tito_uniform_portrait.jpg"
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Włochy bez króla",
+   "punkty": [
+    "V 1945 | Żołnierze gen. Andersa zostają na obczyźnie",
+    "VI 1946 | Włosi głosują za republiką. Król wyjeżdża",
+    "II 1947 | Traktat pokojowy: Włochy tracą kolonie i Istrię",
+    "1954 | Triest wraca do Włoch"
+   ],
+   "tekst": "Droga przez Włochy trwała prawie dwa lata. Za nią leżą dziesiątki wojennych cmentarzy, także polskie.",
+   "zrodlo": "opisy wydarzeń w tej i następnych kronikach serii",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
+   "wazna": true
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Co stało się z Mussolinim po lądowaniu na Sycylii?",
+     "odpowiedzi": [
+      "Uciekł do Japonii",
+      "Król odwołał go i kazał aresztować",
+      "Został królem"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "W Rzymie ludzie zrywali faszystowskie znaki."
+    },
+    {
+     "pytanie": "Dlaczego alianci szli przez Włochy tak wolno?",
+     "odpowiedzi": [
+      "Góry, rzeki i kolejne linie obrony",
+      "Brak map",
+      "Strajk marynarzy"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "W górach kilku obrońców mogło zatrzymać cały pułk."
+    },
+    {
+     "pytanie": "Kto zawiesił flagę na ruinach klasztoru Monte Cassino 18 maja 1944 r.?",
+     "odpowiedzi": [
+      "Amerykanie",
+      "Kanadyjczycy",
+      "Polacy"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "W walkach o wzgórze zginęło ponad 900 żołnierzy 2. Korpusu Polskiego."
+    },
+    {
+     "pytanie": "Co zrobił gen. Clark po wyjściu z Anzio?",
+     "odpowiedzi": [
+      "Wrócił do Neapolu",
+      "Skręcił na Rzym zamiast odciąć Niemców",
+      "Poszedł na Sycylię"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Rzym zdobyto 4 czerwca, ale większość niemieckiego wojska uciekła na północ."
+    },
+    {
+     "pytanie": "Jaki port zdobyli Polacy w lipcu 1944 r.?",
+     "odpowiedzi": [
+      "Ankonę",
+      "Livorno",
+      "Tarent"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Alianci dostali przez niego zaopatrzenie nad Adriatykiem."
+    },
+    {
+     "pytanie": "Kto rozstrzelał Mussoliniego?",
+     "odpowiedzi": [
+      "Amerykanie",
+      "Niemcy",
+      "Włoscy partyzanci"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Złapali go w drodze do Szwajcarii pod koniec kwietnia 1945 r."
+    }
+   ]
   },
   {
    "typ": "plansza",

@@ -1,0 +1,552 @@
+{
+  "id": "struma-1942",
+  "tytul": "„Struma”",
+  "podtytul": "Prawie 800 uchodźców na statku, którego nikt nie chciał przyjąć",
+  "data": "grudzień 1941 – luty 1942",
+  "miejsce": "Konstanca, Stambuł, Morze Czarne",
+  "minuty": 8,
+  "ostrzezenie": "Ta teczka opowiada o śmierci setek osób, w tym dzieci.",
+  "obraz": {
+    "plik": "struma.jpg",
+    "alt": "Stary, niski statek z wysokim kominem, zdjęcie czarno-białe",
+    "podpis": "„Struma” w dawnych latach, gdy była jeszcze jachtem.{21}"
+  },
+  "wstep": [
+    "Rankiem 24 lutego 1942 roku stary statek dryfuje po Morzu Czarnym bez działającego silnika. Na pokładzie jest prawie 800 Żydów, którzy uciekli z Rumunii.{12}{15}{17}",
+    "Uderza torpeda.{9}{12}{15} Przeżyje jeden człowiek.{9}{11}{12}"
+  ],
+  "przebieg": {
+    "tytul": "Dziesięć tygodni w porcie",
+    "plansze": [
+      {
+        "id": "morze",
+        "tytul": "Droga „Strumy”",
+        "opis": "Mapa Morza Czarnego i wschodniej części Morza Śródziemnego: Bukareszt, Konstanca, Stambuł, miejsce zatonięcia i Hajfa",
+        "uwaga": "Granice z końca 1942 r. Linia łączy miejsca i nie pokazuje dokładnej trasy. Miejsce zatonięcia jest przybliżone.",
+        "obszar": [
+          22,
+          31.5,
+          38,
+          46
+        ],
+        "rok": 1942,
+        "kraj": 640,
+        "rzekiDo": 3,
+        "rzekiGlowne": [],
+        "trasy": [
+          {
+            "id": "stambul",
+            "pogladowa": true,
+            "punkty": [
+              [
+                44.17,
+                28.65
+              ],
+              [
+                43.2,
+                28.9
+              ],
+              [
+                41.9,
+                29.2
+              ],
+              [
+                41.02,
+                28.98
+              ]
+            ]
+          },
+          {
+            "id": "koniec",
+            "pogladowa": true,
+            "punkty": [
+              [
+                41.02,
+                28.98
+              ],
+              [
+                41.25,
+                29.15
+              ],
+              [
+                41.45,
+                29.3
+              ]
+            ]
+          }
+        ],
+        "punkty": [
+          {
+            "nazwa": "Bukareszt",
+            "lat": 44.43,
+            "lng": 26.1,
+            "podpis": "gora"
+          },
+          {
+            "nazwa": "Konstanca",
+            "lat": 44.17,
+            "lng": 28.65,
+            "podpis": "prawo"
+          },
+          {
+            "nazwa": "Stambuł",
+            "lat": 41.02,
+            "lng": 28.98,
+            "podpis": "lewo"
+          },
+          {
+            "nazwa": "Zatonięcie",
+            "lat": 41.45,
+            "lng": 29.3,
+            "podpis": "prawo"
+          },
+          {
+            "nazwa": "Hajfa",
+            "lat": 32.8,
+            "lng": 35,
+            "podpis": "lewo"
+          }
+        ]
+      }
+    ],
+    "kroki": [
+      {
+        "kiedy": "1941",
+        "tytul": "Bilet z piekła",
+        "plansza": "morze",
+        "punkty": [
+          "Bukareszt",
+          "Konstanca"
+        ],
+        "tekst": [
+          "Rumunia jest sojuszniczką Niemiec, a Żydzi giną tam w pogromach.{9}{12}{17} W samych Jassach zamordowano w czerwcu 1941 roku ponad 13 tysięcy ludzi, podaje Żydowski Instytut Historyczny (ŻIH).{12}",
+          "Bogatsi szukają drogi do Palestyny, którą rządzą Brytyjczycy.{12}{14}{16}{20} Od 1939 roku Londyn mocno ogranicza legalny przyjazd.{9}{11}{15}",
+          "Organizatorzy sprzedają miejsca na „Strumie” za ogromne pieniądze.{10}{12}{15} Wpis na listę kosztował najpierw 30 tysięcy lei, a we wrześniu już 204 tysiące. Tak podaje Yad Vashem.{10}"
+        ]
+      },
+      {
+        "kiedy": "lato 1941",
+        "tytul": "Student z politechniki",
+        "plansza": "morze",
+        "punkty": [
+          "Bukareszt"
+        ],
+        "tekst": [
+          "David Stoliar ma osiemnaście lat. Z politechniki w Bukareszcie wyrzucono go, bo jest Żydem. Latem trafia na roboty przymusowe. Jego historię spisał Yad Vashem.{10}",
+          "Ojciec płaci za jego zwolnienie, podaje to samo źródło.{10} Potem kupuje synowi miejsce na „Strumie”.{10}{11}{19} Przed drogą chłopaka błogosławi rabin Zwi Gutman, żeby bezpiecznie dotarł do Palestyny.{10}"
+        ]
+      },
+      {
+        "kiedy": "jesień 1941",
+        "tytul": "Statek z obietnic",
+        "plansza": "morze",
+        "punkty": [
+          "Konstanca"
+        ],
+        "tekst": [
+          "Rejs organizują działacze syjonistyczni i agent okrętowy Jean Pandelis.{7}{12}{15}",
+          "Reklamują go jako wycieczkę turystyczną, pisze ŻIH. Pasażerowie słyszą, że statek ma nowoczesny silnik Diesla, dodaje Yad Vashem.{10}{12}",
+          "W rzeczywistości to stary statek, którym wożono bydło.{9}{11}{12}{20} Mieści najwyżej 150 osób, podają ŻIH i Jewish Virtual Library.{7}{12}"
+        ]
+      },
+      {
+        "kiedy": "8–12 grudnia 1941",
+        "tytul": "Tylko obrączki",
+        "plansza": "morze",
+        "punkty": [
+          "Bukareszt",
+          "Konstanca"
+        ],
+        "tekst": [
+          "Prawie 800 osób jedzie pociągiem z Bukaresztu do Konstancy. Kontrola trwa cztery dni. Tak opisują to Yad Vashem i ŻIH.{10}{12}",
+          "Urzędnicy zabierają pieniądze, biżuterię i rumuńskie dokumenty. Wolno zatrzymać tylko obrączki, podaje Yad Vashem.{10}",
+          "Jednego mężczyzny brakuje na liście, bo ktoś skreślił go przez pomyłkę. Musi wrócić do domu. Dzięki tej pomyłce nie wsiada na statek.{10}"
+        ]
+      },
+      {
+        "kiedy": "12–15 grudnia 1941",
+        "tytul": "Silnik milknie",
+        "plansza": "morze",
+        "trasy": [
+          "stambul"
+        ],
+        "punkty": [
+          "Konstanca",
+          "Stambuł"
+        ],
+        "tekst": [
+          "„Struma” wychodzi z Konstancy 12 grudnia. Wkrótce staje, bo zawodzi silnik.{10}{11}{14}{20}",
+          "Mechanik z Konstancy żąda trzech milionów lei. Pasażerowie nie mają już pieniędzy, więc bierze 250 złotych obrączek. Opisuje to Yad Vashem.{10}",
+          "Rejs, który miał trwać czternaście godzin, zajmuje trzy dni, podaje Jewish Virtual Library.{7} Do Stambułu statek dociera w połowie miesiąca.{11}{13}{15}"
+        ]
+      },
+      {
+        "kiedy": "grudzień 1941",
+        "tytul": "„Nie wolno zejść”",
+        "plansza": "morze",
+        "punkty": [
+          "Stambuł"
+        ],
+        "tekst": [
+          "Turcy nie pozwalają pasażerom zejść na ląd.{11}{12}{13} Brytyjczycy nie chcą ich wpuścić do Palestyny.{12}{13}{15} Na liście wyjątków jest zaledwie kilka osób.{9}{12}{15}",
+          "Wśród wypuszczonych jest ciężarna kobieta, która trafia do szpitala, piszą Yad Vashem i Bianet.{10}{15}",
+          "Brytyjczycy tłumaczą, że wśród uchodźców mogą być niemieccy agenci. Rumunia jest już przecież w stanie wojny z Wielką Brytanią, przypomina ŻIH.{12}",
+          "Turcja nie może być schronieniem dla ludzi, których nikt inny nie chce, mówi premier Refik Saydam. Cytuje go ŻIH.{12}"
+        ]
+      },
+      {
+        "kiedy": "grudzień 1941 – luty 1942",
+        "tytul": "Dziesięć tygodni",
+        "plansza": "morze",
+        "punkty": [
+          "Stambuł"
+        ],
+        "tekst": [
+          "Statek stoi koło Stambułu ponad dwa miesiące. Panuje tłok, brakuje jedzenia i urządzeń sanitarnych.{9}{11}{12} Pasażerom pomagają gmina żydowska w Stambule i kupiec Simon Brod.{5}{7}{8}{9}{10}{12} Brod przekupuje strażników, żeby przepuścili wodę i jedzenie, pisze ŻIH.{12}",
+          "W styczniu Panama, pod której banderą płynie „Struma”, przystępuje do wojny po stronie aliantów. Bułgarska załoga odmawia wtedy służby, podaje ŻIH.{12}",
+          "Na pokładzie działa grupa trzydziestu lekarzy i pielęgniarek. Turcy nie pozwalają dowieźć im nawet insuliny, podaje Yad Vashem.{10}",
+          "Niektórzy pasażerowie całymi dniami cicho płaczą, opisuje Bianet.{15}",
+          "„Nasze położenie jest zupełnie rozpaczliwe”, pisze ktoś z pasażerów na pocztówce z 14 lutego. Pokazuje ją Yad Vashem.{9}"
+        ]
+      },
+      {
+        "kiedy": "luty 1942",
+        "tytul": "Dzieci",
+        "plansza": "morze",
+        "punkty": [
+          "Stambuł"
+        ],
+        "tekst": [
+          "W lutym pojawia się szansa. Londyn jest gotów przyjąć dzieci od 11 do 16 lat.{1}{12}{13} Nic z tego nie wychodzi. Według rządu brytyjskiego to Turcy nie pozwolili dzieciom zejść na ląd.{13}",
+          "Yad Vashem pisze, że odrzucono też prośby o wypuszczenie starszych ludzi.{10}"
+        ]
+      },
+      {
+        "kiedy": "23 lutego 1942",
+        "tytul": "Holownik",
+        "plansza": "morze",
+        "trasy": [
+          "koniec"
+        ],
+        "punkty": [
+          "Stambuł",
+          "Zatonięcie"
+        ],
+        "tekst": [
+          "Turecka straż bierze statek na hol i wyprowadza go na Morze Czarne.{9}{11}{13} Zostawia go tam bez napędu.{9}{11}{15}{19}",
+          "Na pokładzie nie ma wody, jedzenia ani paliwa, piszą Yad Vashem i Muzeum Holokaustu w Waszyngtonie.{9}{11}"
+        ]
+      },
+      {
+        "kiedy": "24 lutego 1942, rano",
+        "tytul": "Jedna torpeda",
+        "plansza": "morze",
+        "punkty": [
+          "Zatonięcie"
+        ],
+        "tekst": [
+          "Rano statek trafia torpeda z radzieckiego okrętu podwodnego.{9}{12}{15} „Struma” tonie niemal od razu.{10}{15}{19}",
+          "Ponad sto osób wpada do lodowatej wody, podaje Jewish Virtual Library.{7}",
+          "ŻIH szacuje, że około pięciuset osób ginie od wybuchu. Reszta umiera w wodzie, z ran, wyczerpania i zimna.{12}"
+        ]
+      },
+      {
+        "kiedy": "24–25 lutego 1942",
+        "tytul": "Doba w wodzie",
+        "plansza": "morze",
+        "punkty": [
+          "Zatonięcie"
+        ],
+        "tekst": [
+          "Dziewiętnastoletni już David Stoliar trzyma się kawałka drewna w lodowatej wodzie.{10}{12}{17}",
+          "Do Stoliara dołącza oficer statku Lazar. Stoliar wciąga go na szczątki pokładu, ale Lazar zamarza i tonie, podaje Yad Vashem.{10}",
+          "Dopiero po mniej więcej dobie Stoliara wyciągają Turcy.{10}{12}{17}"
+        ]
+      },
+      {
+        "kiedy": "luty – kwiecień 1942",
+        "tytul": "Więzień",
+        "plansza": "morze",
+        "punkty": [
+          "Stambuł",
+          "Hajfa"
+        ],
+        "tekst": [
+          "Ocalony trafia do szpitala, a potem na wiele tygodni do tureckiego więzienia.{10}{12}{17}{20} Lekarze ratują mu odmrożone palce, dodaje Yad Vashem.{10} Na wolność wychodzi 23 kwietnia.{10}",
+          "Dopiero po tym Brytyjczycy dają mu zgodę na wjazd do Palestyny. Jemu jednemu.{10}{12}{17} Nawet temu sprzeciwia się Harold MacMichael, brytyjski Wysoki Komisarz w Palestynie. Twierdzi, że jeden wyjątek podważy całą politykę wobec nielegalnych imigrantów, pisze ŻIH.{12}"
+        ]
+      },
+      {
+        "kiedy": "od lutego 1942",
+        "tytul": "„Poszukiwany za morderstwo”",
+        "plansza": "morze",
+        "punkty": [
+          "Hajfa"
+        ],
+        "tekst": [
+          "W Palestynie Żydowska Rada Narodowa odwołuje zabawy z okazji święta Purim i wzywa do żałoby, podaje Yad Vashem.{9}",
+          "Na murach pojawiają się plakaty z podobizną MacMichaela i napisem „poszukiwany za morderstwo”.{7}{12}{15}",
+          "Ofiary i ich bliskich wspierają publicznie Albert Einstein i Eleanor Roosevelt, pisze ŻIH.{12}",
+          "Poseł Daniel Lipson przypomina w Izbie Gmin, że to drugi taki statek w ciągu roku. Rząd odpowiada, że polityki nie zmieni.{13}",
+          "Londyn łagodzi zakaz dopiero w lipcu 1943 roku. Żydzi z krajów zajętych przez Niemcy mogą odtąd starać się o wjazd, podaje ŻIH.{12}"
+        ]
+      }
+    ]
+  },
+  "liczby": {
+    "tytul": "Ilu ich było",
+    "wstep": [
+      "Źródła podają od 766 do ponad 790 pasażerów. Zgadzają się co do jednego: przeżyła jedna osoba.{9}{11}{12}"
+    ],
+    "wykres": {
+      "jednostka": 1,
+      "podpis": "Jeden znak to jedna osoba. Liczba 769 według listy przywołanej w brytyjskim parlamencie",
+      "czesci": [
+        {
+          "ile": 1,
+          "nazwa": "przeżył",
+          "wyrozniona": true
+        },
+        {
+          "ile": 768,
+          "nazwa": "zginęło"
+        }
+      ]
+    },
+    "poWykresie": [],
+    "tabela": {
+      "tytul": "Co podają źródła",
+      "naglowki": [
+        "Kto podaje",
+        "Czego dotyczy",
+        "Liczba osób"
+      ],
+      "wiersze": [
+        [
+          "Izba Gmin, marzec 1942{13}",
+          "pasażerowie, w tym 270 kobiet i 70 dzieci",
+          "769"
+        ],
+        [
+          "Muzeum Holokaustu w Waszyngtonie{11}",
+          "Żydzi, którzy weszli na pokład w Konstancy",
+          "767"
+        ],
+        [
+          "Yad Vashem{9}",
+          "Żydzi, którzy weszli na pokład w Konstancy",
+          "około 780"
+        ],
+        [
+          "Żydowski Instytut Historyczny{12}",
+          "pasażerowie, w tym ponad 100 dzieci",
+          "około 800"
+        ],
+        [
+          "Jewish Virtual Library{7}",
+          "dzieci wśród ofiar",
+          "103"
+        ],
+        [
+          "Yad Vashem{9}",
+          "członkowie załogi wśród ofiar",
+          "10"
+        ]
+      ]
+    }
+  },
+  "ludzie": {
+    "tytul": "Ludzie",
+    "wstep": "",
+    "osoby": [
+      {
+        "imie": "David Stoliar",
+        "kto": "jedyny ocalony",
+        "tekst": "W 1943 roku wstąpił do armii brytyjskiej i służył w Afryce Północnej. O „Strumie” prawie nie mówił. Zmarł w 2014 roku w Stanach Zjednoczonych.{12}{17}{18}{19}{20} Jego matkę wywieziono we wrześniu 1942 roku z Francji do Auschwitz, gdzie została zamordowana, podają Yad Vashem i Jewish Virtual Library.{7}{10}"
+      },
+      {
+        "imie": "Harold MacMichael",
+        "kto": "brytyjski Wysoki Komisarz w Palestynie",
+        "tekst": "Sprzeciwiał się wpuszczeniu uchodźców.{7}{12}{15} W 1944 roku żydowskie podziemie, Irgun, próbowało go zabić, podaje Jewish Virtual Library.{7}"
+      },
+      {
+        "imie": "Simon Brod",
+        "kto": "kupiec ze Stambułu",
+        "tekst": "Pomagał pasażerom przez dziesięć tygodni.{5}{7}{8}{9}{10}{12} Potem codziennie odwiedzał Stoliara w szpitalu, podaje Yad Vashem.{10} Berlińskie muzeum Stille Helden zalicza go do „cichych bohaterów”.{8}"
+      },
+      {
+        "imie": "Lazar",
+        "kto": "oficer „Strumy”",
+        "tekst": "Po wybuchu dostał się razem ze Stoliarem na szczątki statku. Znamy go tylko z relacji ocalonego, którą spisał Yad Vashem.{10}"
+      },
+      {
+        "imie": "Max Ludovik",
+        "kto": "strażnik pamięci",
+        "tekst": "Zabiegał o pomnik ofiar w Bukareszcie i zgłosił ich nazwiska do Yad Vashem, podaje ta instytucja.{9}"
+      }
+    ]
+  },
+  "dokument": {
+    "tytul": "Głos z parlamentu",
+    "opis": "Odpowiedź brytyjskiego rządu w Izbie Gmin, 11 marca 1942 r. Fragmenty protokołu w tłumaczeniu na potrzeby teczki.{13}",
+    "fragmenty": [
+      "Rząd Palestyny, przy poparciu Rządu Jego Królewskiej Mości, jasno dał do zrozumienia, że nie mogą zostać wpuszczeni do Palestyny.",
+      "Rząd Jego Królewskiej Mości szczerze ma nadzieję, że taka tragedia się nie powtórzy. (…) Nie może jednak wziąć udziału w niczym, co podważałoby obecną politykę wobec nielegalnej imigracji do Palestyny."
+    ]
+  },
+  "ocena": {
+    "tytul": "Co wiemy na pewno, a co jest sporne",
+    "pewne": [
+      "Ani Turcja, ani Wielka Brytania nie zgodziły się przyjąć uchodźców.{11}{13}{17}",
+      "Tureckie władze odholowały na morze statek, który nie miał jak płynąć.{9}{15}{19}",
+      "Zatonięcie „Strumy” wywołało protesty przeciw brytyjskiej polityce w Palestynie.{9}{11}{12}"
+    ],
+    "sporne": [
+      {
+        "pytanie": "Pomyłka czy rozkaz?",
+        "odpowiedz": "Zwykle pisze się, że okręt trafił „Strumę” przez pomyłkę.{3}{6}{11} Dziennikarze Douglas Frantz i Catherine Collins twierdzą, że był rozkaz Stalina: zatapiać na Morzu Czarnym także statki neutralne, by odciąć Niemcom dostawy. O takiej wojnie ze wszystkimi statkami piszą też inni.{4}{14}{15}{16}{19}"
+      },
+      {
+        "pytanie": "Dlaczego nie uratowano choć dzieci?",
+        "odpowiedz": "Londyn był gotów przyjąć dzieci od 11 do 16 lat. W parlamencie tłumaczył, że to Turcy nie pozwolili im zejść na ląd.{1}{12}{13} Frantz i Collins piszą, że Turcy nie zgodzili się na podróż lądem, a obiecany przez Brytyjczyków statek nigdy nie przypłynął.{15}"
+      },
+      {
+        "pytanie": "Ile osób zeszło z pokładu?",
+        "odpowiedz": "Najczęściej podaje się dziewięć osób. Żydowski Instytut Historyczny pisze o czterech.{2}{9}{12}"
+      },
+      {
+        "pytanie": "Czy od początku wiedziano, że to torpeda?",
+        "odpowiedz": "Nie. Brytyjski rząd mówił w marcu 1942 roku, że statek mógł wejść na minę, choć nie wykluczał torpedy.{13}"
+      },
+      {
+        "pytanie": "Czy uchodźcy mieli wrócić do Rumunii?",
+        "odpowiedz": "Jewish Virtual Library pisze, że Brytyjczycy naciskali na Turcję, żeby odesłała statek.{7} Wspomina też o liście niemieckiego przedstawiciela w Bukareszcie, według którego uchodźców miano odesłać. Znaleziono go przy procesie Eichmanna w 1961 roku.{7}"
+      },
+      {
+        "pytanie": "Jak długo Stoliar siedział w więzieniu?",
+        "odpowiedz": "ŻIH podaje sześć tygodni, Yad Vashem 48 dni, a Jewish Virtual Library pisze o 71 dniach w Turcji.{7}{10}{12}"
+      }
+    ]
+  },
+  "dzis": {
+    "tytul": "Dziś",
+    "tekst": [
+      "Pomniki ofiar stoją między innymi w Izraelu, a ulice tamtejszych miast noszą nazwę statku.{9}{12}{20} W 2000 roku rodziny ofiar spotkały się w Turcji na uroczystości ku ich pamięci, podaje ŻIH.{12}",
+      "Wraku szukała wyprawa brytyjskiego nurka Grega Buxtona, pisze Bianet.{15}"
+    ]
+  },
+  "mapa": {
+    "adres": "../mapa-historyczna/index.html?rok=1942&widok=41.45,29.3,6&obiekt=teczka-struma-1942",
+    "tekst": "Pokaż na mapie"
+  },
+  "zrodla": {
+    "wstep": "Źródła 9 i 10 pochodzą z Yad Vashem, a 14, 15 i 16 omawiają tę samą książkę Frantza i Collins, więc każdą z tych grup liczono jako jedno źródło. Większość wiedzy o samym zatonięciu pochodzi od jedynego świadka.",
+    "lista": [
+      {
+        "opis": "„The Struma Tragedy: A Forgotten Holocaust Escape Gone Wrong”, Historic Times.",
+        "link": "https://historic-times.com/the-struma-tragedy-a-forgotten-holocaust-escape-gone-wrong/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„SS Struma: Tragic shipwreck of the Holocaust”, Jewish Telegraphic Agency.",
+        "link": "https://www.jta.org/2012/04/15/default/ss-struma-tragic-shipwreck-of-the-holocaust",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Sinking of the Struma”, „The Australian Jewish Times”, 1987, za JewishGen.",
+        "link": "https://romania.jewishgen.org/research/historical-news-articles/sinking-of-the-struma",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Who Perished on the Struma?”, JewishGen.",
+        "link": "https://www.jewishgen.org/databases/holocaust/0140_Struma.html",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Vasul Struma or the Bankruptcy of Humanity”, We Refugees Archive.",
+        "link": "https://en.we-refugees-archive.org/?p=3932",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Russian Sub Sinks Refugee Ship Struma”, Center for Israel Education.",
+        "link": "https://israeled.org/ss-struma",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Immigration to Israel: »Struma«”, Jewish Virtual Library.",
+        "link": "https://www.jewishvirtuallibrary.org/quot-struma-quot-illegal-immigration-ship",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Simon Brod”, Miejsce Pamięci Stille Helden, Berlin.",
+        "link": "https://www.gedenkstaette-stille-helden.de/en/silent-heroes/biographies/biographie/detail-288",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„The Struma”, wystawa internetowa Yad Vashem.",
+        "link": "https://yadvashem.org/exhibitions/struma/overview.html",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„David Stoliar”, Yad Vashem. Obszerna relacja ocalonego.",
+        "link": "https://www.yadvashem.org/exhibitions/struma/david-stoliar.html",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Voyage of the Struma”, Holocaust Encyclopedia, Muzeum Holokaustu w Waszyngtonie.",
+        "link": "https://encyclopedia.ushmm.org/narrative/5161/en",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„The ‘Struma’ Tragedy”, Żydowski Instytut Historyczny.",
+        "link": "https://www.jhi.pl/en/articles/the-struma-tragedy,292",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Loss of Steamship ‘Struma’”, protokół Izby Gmin, 11 marca 1942.",
+        "link": "https://api.parliament.uk/historic-hansard/commons/1942/mar/11/loss-of-steamship-struma",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "W. Armstrong, „Holocaust at Sea: The Struma”, „Hürriyet Daily News”. Recenzja książki D. Frantza i C. Collins „Death on the Black Sea”.",
+        "link": "https://www.hurriyetdailynews.com/opinion/william-armstrong/holocaust-at-sea--the-struma-48612",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "M. Price, recenzja tej samej książki z „Chicago Tribune”, przedruk: Bianet.",
+        "link": "https://bianet.org/haber/struma-death-on-the-black-sea-in-1942-16675",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Recenzja tej samej książki, „Kirkus Reviews”.",
+        "link": "https://kirkusreviews.com/book-reviews/douglas-frantz/death-on-the-black-sea",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„The last survivor of the Struma passes away”, „Hürriyet Daily News”.",
+        "link": "https://hurriyetdailynews.com/the-last-survivor-of-the-struma-passes-away-68388",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Bend resident, Holocaust survivor dies at 91”, „The Bulletin”, 2014.",
+        "link": "https://bendbulletin.com/?p=968492",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„David Stoliar, sole survivor of the Struma, remembered”, JTA / „St. Louis Jewish Light”, 2016.",
+        "link": "https://stljewishlight.org/world-news/david-stoliar-sole-survivor-of-the-struma-remembered",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "L. Roney, „Sole Survivor of Forgotten WWII Disaster Has Died”, Newser, 2016, za „The New York Times”.",
+        "link": "https://amp.newser.com/story/219448/sole-survivor-of-forgotten-wwii-disaster-has-died.html",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Zdjęcie statku „Struma”, przed 1940 r. Wikimedia Commons, domena publiczna.",
+        "link": "https://commons.wikimedia.org/wiki/File:The_Ship_Struma.jpg",
+        "jezyk": ""
+      }
+    ]
+  }
+}

@@ -26,7 +26,8 @@
    "kroki": [
     "w16-1-1"
    ],
-   "id": "m1"
+   "id": "m1",
+   "gotowe": "studio/kroniki/media/portret-honjo.jpg"
   },
   {
    "rodzaj": "portret",
@@ -34,10 +35,10 @@
    "tytul": "marsz. Zhang Xueliang",
    "szukaj": "Zhang Xueliang",
    "kroki": [
-    "w16-1-1a",
-    "w16-2-3"
+    "w16-1-1a"
    ],
-   "id": "m2"
+   "id": "m2",
+   "gotowe": "studio/kroniki/media/portret-zhang.jpg"
   },
   {
    "rodzaj": "portret",
@@ -45,9 +46,10 @@
    "tytul": "Puyi",
    "szukaj": "Puyi emperor Manchukuo",
    "kroki": [
-    "w16-1-3"
+    "w16-3-11"
    ],
-   "id": "m3"
+   "id": "m3",
+   "gotowe": "studio/kroniki/media/portret-puyi.jpg"
   },
   {
    "rodzaj": "portret",
@@ -57,7 +59,8 @@
    "kroki": [
     "w16-3-6"
    ],
-   "id": "m4"
+   "id": "m4",
+   "gotowe": "studio/kroniki/media/portret-inukai.jpg"
   },
   {
    "rodzaj": "portret",
@@ -67,7 +70,8 @@
    "kroki": [
     "w16-1-5"
    ],
-   "id": "m5"
+   "id": "m5",
+   "gotowe": "studio/kroniki/media/portret-matsuoka.png"
   },
   {
    "rodzaj": "portret",
@@ -75,9 +79,10 @@
    "tytul": "Czang Kaj-szek",
    "szukaj": "Chiang Kai-shek",
    "kroki": [
-    "w16-3-10"
+    "w16-2-3"
    ],
-   "id": "m6"
+   "id": "m6",
+   "gotowe": "studio/kroniki/media/portret-czang.jpg"
   },
   {
    "rodzaj": "portret",
@@ -87,7 +92,8 @@
    "kroki": [
     "w16-2-1"
    ],
-   "id": "m7"
+   "id": "m7",
+   "gotowe": "studio/kroniki/media/portret-mao.jpg"
   },
   {
    "rodzaj": "portret",
@@ -97,7 +103,8 @@
    "kroki": [
     "w16-3-15"
    ],
-   "id": "m8"
+   "id": "m8",
+   "gotowe": "studio/kroniki/media/portret-hirohito.jpg"
   },
   {
    "rodzaj": "portret",
@@ -107,7 +114,8 @@
    "kroki": [
     "w16-2-2"
    ],
-   "id": "m9"
+   "id": "m9",
+   "gotowe": "studio/kroniki/media/portret-ribbentrop.jpg"
   },
   {
    "rodzaj": "portret",
@@ -117,8 +125,16 @@
    "kroki": [
     "w16-3-18"
    ],
-   "id": "m10"
+   "id": "m10",
+   "gotowe": "studio/kroniki/media/portret-konoe.jpg"
   }
+ ],
+ "slownik": [
+  "pretekst | wymyślony powód",
+  "rozejm | umowa o przerwaniu walk",
+  "Liga Narodów, Ligę, Ligi Narodów | organizacja państw sprzed ONZ, która miała pilnować pokoju",
+  "ekspansja, ekspansję | zdobywanie cudzych ziem i wpływów",
+  "cesarz | władca; w Japonii miał wtedy ogromny autorytet"
  ],
  "wlasne": [
   {
@@ -703,8 +719,8 @@
   {
    "typ": "kamera",
    "srodek": [
-    38.0,
-    122.0
+    38,
+    122
    ],
    "zoom": 4.6,
    "lot": 0,
@@ -979,7 +995,12 @@
    "kamera": true,
    "zoom": 7.2,
    "kalendarz": "18 września 1931",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch",
+   "portret": "studio/kroniki/media/portret-honjo.jpg",
+   "portretPodpis": "gen. Shigeru Honjo",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Shigeru_Honjo,_genera%C5%82.jpg"
   },
   {
    "typ": "zdjecie",
@@ -1004,7 +1025,22 @@
    "tekst": "W pięć miesięcy Japończycy zajmują kraj większy niż Francja i Niemcy razem.",
    "kamera": false,
    "kalendarz": "18 września 1931",
-   "wazna": true
+   "wazna": true,
+   "zeton": "ciezarowka",
+   "daty": [
+    {
+     "data": "19 września 1931",
+     "miejsce": "Changchun",
+     "gdzie": [
+      43.88,
+      125.32
+     ]
+    }
+   ],
+   "portret": "studio/kroniki/media/portret-zhang.jpg",
+   "portretPodpis": "marsz. Zhang Xueliang",
+   "portretZrodlo": "Central Archive Press · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Chang_Shueliang.jpg"
   },
   {
    "typ": "obiekt",
@@ -1036,7 +1072,14 @@
    "tekst": "Generał Ma Zhanshan broni przeprawy przez rzekę. Chińczycy zbierają na jego żołnierzy pieniądze.",
    "kamera": true,
    "zoom": 6.6,
-   "kalendarz": "4 listopada 1931"
+   "kalendarz": "4 listopada 1931",
+   "ostrzal": "artyleria",
+   "snieg": true,
+   "odglosy": "wiatr",
+   "portret": "studio/kroniki/media/portret-mazhanshan.jpg",
+   "portretPodpis": "gen. Ma Zhanshan",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Ma_Zhanshan3.jpg"
   },
   {
    "typ": "zdjecie",
@@ -1060,14 +1103,16 @@
    "tekst": "Japończycy zajmują wielkie miasto, w którym mieszka też wielu Rosjan i Polaków.",
    "kamera": true,
    "zoom": 6.6,
-   "kalendarz": "5 lutego 1932"
+   "kalendarz": "5 lutego 1932",
+   "snieg": true
   },
   {
    "typ": "obiekt",
    "id": "w16-1-3",
    "tekst": "Powstaje nowe państwo. Ma własną flagę, ale rządzą w nim japońscy oficerowie.",
    "kalendarz": "1 marca 1932",
-   "wazna": true
+   "wazna": true,
+   "snieg": false
   },
   {
    "typ": "zdjecie",
@@ -1094,10 +1139,10 @@
   {
    "typ": "kamera",
    "srodek": [
-    33.0,
-    128.0
+    33,
+    128
    ],
-   "zoom": 5.0,
+   "zoom": 5,
    "lot": 2.2
   },
   {
@@ -1105,21 +1150,37 @@
    "id": "w16-1-2",
    "tekst": "Japończycy bombardują gęsto zaludnione dzielnice. Chiński opór zaskakuje cały świat.",
    "kamera": true,
-   "zoom": 7.0,
+   "zoom": 7,
    "kalendarz": "28 stycznia 1932",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     31.2,
+     123.5
+    ],
+    "ile": 4
+   },
+   "odglosy": "morze",
+   "licznik": {
+    "do": 8300,
+    "przed": "ok.",
+    "opis": "poległych żołnierzy po obu stronach"
+   }
   },
   {
    "typ": "obiekt",
    "id": "w16-3-4",
    "tekst": "Koreańczyk rzuca bombę na trybunę japońskich dowódców. Walczy o wolność swojego kraju.",
-   "kalendarz": "29 kwietnia 1932"
+   "kalendarz": "29 kwietnia 1932",
+   "efekt": "wybuch"
   },
   {
    "typ": "obiekt",
    "id": "w16-3-5",
    "tekst": "Obie strony podpisują rozejm. Chińskie wojsko nie może wrócić do miasta.",
-   "kalendarz": "5 maja 1932"
+   "kalendarz": "5 maja 1932",
+   "efekt": "telegraf"
   },
   {
    "typ": "obiekt",
@@ -1128,14 +1189,19 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "15 maja 1932",
-   "wazna": true
+   "wazna": true,
+   "efekt": "karabin",
+   "portret": "studio/kroniki/media/portret-inukai.jpg",
+   "portretPodpis": "premier Tsuyoshi Inukai",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Tsuyoshi_Inukai_facing_left_cropped.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w16-3-7",
    "tekst": "Japonia jako pierwsza uznaje państwo, które sama stworzyła.",
    "kamera": true,
-   "zoom": 6.0,
+   "zoom": 6,
    "kalendarz": "15 września 1932"
   },
   {
@@ -1145,7 +1211,8 @@
    "kamera": true,
    "zoom": 5.4,
    "kalendarz": "2 października 1932",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum"
   },
   {
    "typ": "zdjecie",
@@ -1182,7 +1249,9 @@
    "id": "w16-1-4",
    "tekst": "Chińczycy bronią przejść w starym murze, często szablami przeciw czołgom.",
    "kalendarz": "1 stycznia 1933",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "karabin"
   },
   {
    "typ": "obiekt",
@@ -1191,14 +1260,19 @@
    "kamera": true,
    "zoom": 5.4,
    "kalendarz": "27 marca 1933",
-   "wazna": true
+   "wazna": true,
+   "efekt": "telegraf",
+   "portret": "studio/kroniki/media/portret-matsuoka.png",
+   "portretPodpis": "minister Yosuke Matsuoka",
+   "portretZrodlo": "ACME · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Yosuke_Matsuoka_Photo_22_Oct_1932.png"
   },
   {
    "typ": "obiekt",
    "id": "w16-3-9",
    "tekst": "Chiny muszą wycofać wojsko spod Wielkiego Muru. Droga do Pekinu stoi otworem.",
    "kamera": true,
-   "zoom": 7.0,
+   "zoom": 7,
    "kalendarz": "31 maja 1933"
   },
   {
@@ -1206,8 +1280,12 @@
    "id": "w16-3-11",
    "tekst": "Ostatni cesarz Chin znowu dostaje tron, tym razem z łaski Japonii.",
    "kamera": true,
-   "zoom": 6.0,
-   "kalendarz": "1 marca 1934"
+   "zoom": 6,
+   "kalendarz": "1 marca 1934",
+   "portret": "studio/kroniki/media/portret-puyi.jpg",
+   "portretPodpis": "cesarz Puyi",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:%E6%BA%A5%E4%BB%AA.jpg"
   },
   {
    "typ": "wyczysc",
@@ -1226,8 +1304,8 @@
   {
    "typ": "kamera",
    "srodek": [
-    31.0,
-    110.0
+    31,
+    110
    ],
    "zoom": 4.8,
    "lot": 2.2
@@ -1237,8 +1315,12 @@
    "id": "w16-3-10",
    "tekst": "Wojsko rządowe otacza komunistów pierścieniem bunkrów i odcina im żywność.",
    "kamera": true,
-   "zoom": 6.0,
-   "kalendarz": "28 września 1933"
+   "zoom": 6,
+   "kalendarz": "28 września 1933",
+   "okrazenie": {
+    "promien": 90
+   },
+   "ostrzal": "artyleria"
   },
   {
    "typ": "obiekt",
@@ -1247,7 +1329,12 @@
    "kamera": true,
    "zoom": 4.8,
    "kalendarz": "16 października 1934",
-   "wazna": true
+   "wazna": true,
+   "odglosy": false,
+   "portret": "studio/kroniki/media/portret-mao.jpg",
+   "portretPodpis": "Mao Zedong",
+   "portretZrodlo": "Chen Zhengqing · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Mao_Tse_Tung.jpg"
   },
   {
    "typ": "linia",
@@ -1309,7 +1396,7 @@
     ],
     [
      34.1,
-     104.0
+     104
     ],
     [
      35.6,
@@ -1347,7 +1434,14 @@
    "id": "w16-3-14",
    "tekst": "Tysiące studentów wychodzi na mróz i żąda walki z Japonią. Policja bije ich i polewa wodą.",
    "kalendarz": "9 grudnia 1935",
-   "wazna": true
+   "wazna": true,
+   "snieg": true,
+   "odglosy": "tlum",
+   "licznik": {
+    "do": 10000,
+    "przed": "ponad",
+    "opis": "ludzi na ulicach Pekinu 16 grudnia"
+   }
   },
   {
    "typ": "obiekt",
@@ -1356,7 +1450,14 @@
    "kamera": true,
    "zoom": 6.2,
    "kalendarz": "14 listopada 1936",
-   "wazna": true
+   "wazna": true,
+   "snieg": true,
+   "efekt": "karabin",
+   "licznik": {
+    "do": 7000,
+    "przed": "ok.",
+    "opis": "ludzi tracą napastnicy, z jeńcami i zbiegami"
+   }
   },
   {
    "typ": "obiekt",
@@ -1365,7 +1466,12 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "12 grudnia 1936",
-   "wazna": true
+   "wazna": true,
+   "snieg": false,
+   "portret": "studio/kroniki/media/portret-czang.jpg",
+   "portretPodpis": "Czang Kaj-szek",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Chiang_Kai-shek%EF%BC%88%E8%94%A3%E4%B8%AD%E6%AD%A3%EF%BC%89.jpg"
   },
   {
    "typ": "wyczysc",
@@ -1384,10 +1490,10 @@
   {
    "typ": "kamera",
    "srodek": [
-    36.0,
-    137.0
+    36,
+    137
    ],
-   "zoom": 5.0,
+   "zoom": 5,
    "lot": 2.2,
    "front": false
   },
@@ -1651,15 +1757,23 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "26 lutego 1936",
-   "wazna": true
+   "wazna": true,
+   "snieg": true,
+   "efekt": "karabin",
+   "odglosy": "wiatr",
+   "portret": "studio/kroniki/media/portret-hirohito.jpg",
+   "portretPodpis": "cesarz Hirohito",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Hirohito_in_dress_uniform.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w16-3-16",
    "tekst": "Rząd zapisuje w planach ekspansję w Chinach i na morzach południowych.",
    "kamera": true,
-   "zoom": 5.0,
-   "kalendarz": "7 sierpnia 1936"
+   "zoom": 5,
+   "kalendarz": "7 sierpnia 1936",
+   "snieg": false
   },
   {
    "typ": "obiekt",
@@ -1668,7 +1782,12 @@
    "kamera": true,
    "zoom": 4.8,
    "kalendarz": "25 listopada 1936",
-   "wazna": true
+   "wazna": true,
+   "efekt": "telegraf",
+   "portret": "studio/kroniki/media/portret-ribbentrop.jpg",
+   "portretPodpis": "minister Joachim von Ribbentrop",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H04810,_Joachim_von_Ribbentrop_(cropped)_2.jpg"
   },
   {
    "typ": "obiekt",
@@ -1676,7 +1795,100 @@
    "tekst": "Premierem zostaje lubiany książę. Miesiąc później zacznie się wojna z Chinami.",
    "kamera": true,
    "zoom": 5.4,
-   "kalendarz": "4 czerwca 1937"
+   "kalendarz": "4 czerwca 1937",
+   "portret": "studio/kroniki/media/portret-konoe.jpg",
+   "portretPodpis": "premier Fumimaro Konoe",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Fumimaro_Konoe_suit.jpg"
+  },
+  {
+   "typ": "plansza",
+   "styl": "bilans",
+   "tytul": "Jak Azja doszła do wojny?",
+   "podtytul": "1931 – 1937",
+   "punkty": [
+    "IX 1931 | Japonia zajmuje Mandżurię",
+    "III 1933 | Japonia ogłasza odejście z Ligi Narodów",
+    "XI 1936 | Pakt Niemiec z Japonią",
+    "XII 1936 | Rząd Chin i komuniści przestają ze sobą walczyć",
+    "Liga Narodów | Przyznaje Chinom rację, ale nie pomaga"
+   ],
+   "zrodlo": "opisy wydarzeń na mapie historycznej"
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Miesiąc później",
+   "punkty": [
+    "7 VII 1937 | Strzały na moście Marco Polo pod Pekinem",
+    "XI 1937 | Upada Szanghaj",
+    "XII 1937 | Masakra w Nankinie",
+    "VIII 1945 | Armia Czerwona zajmuje Mandżurię i kończy Mandżukuo"
+   ],
+   "tekst": "Zaczyna się wojna, która potrwa osiem lat i pochłonie miliony ludzi.",
+   "zrodlo": "opisy wydarzeń w tej i następnych kronikach serii",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
+   "wazna": true
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Kto podłożył bombę pod tory koło Mukdenu?",
+     "odpowiedzi": [
+      "Chińscy żołnierze",
+      "Japońscy oficerowie",
+      "Rosyjscy szpiedzy"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Oskarżyli o to Chińczyków i mieli pretekst do zajęcia Mandżurii."
+    },
+    {
+     "pytanie": "Czym było Mandżukuo?",
+     "odpowiedzi": [
+      "Państwem posłusznym Japonii",
+      "Chińską partią",
+      "Rosyjskim portem"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Miało flagę i cesarza, ale rządzili w nim japońscy oficerowie."
+    },
+    {
+     "pytanie": "Co zrobiła Japonia, gdy Liga Narodów ją skrytykowała?",
+     "odpowiedzi": [
+      "Oddała Mandżurię",
+      "Zapłaciła karę",
+      "Odeszła z Ligi"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "W głosowaniu tylko Japonia była przeciw raportowi komisji Lyttona."
+    },
+    {
+     "pytanie": "Kogo Czang Kaj-szek chciał pokonać najpierw?",
+     "odpowiedzi": [
+      "Komunistów",
+      "Anglików",
+      "Mongołów"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Komuniści uciekli przed nim w Długim Marszu."
+    },
+    {
+     "pytanie": "Co stało się w Xi’an w grudniu 1936 r.?",
+     "odpowiedzi": [
+      "Trzęsienie ziemi",
+      "Porwano Czang Kaj-szeka",
+      "Koronowano cesarza"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Porywacze żądali, żeby pogodził się z komunistami i walczył z Japonią."
+    }
+   ]
   },
   {
    "typ": "plansza",

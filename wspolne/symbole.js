@@ -440,6 +440,12 @@
         <path d="M4.6 12.8 H6.8 V18.4 H4.6 Z M8.8 12.8 H11 V18.4 H8.8 Z M13 12.8 H15.2 V18.4 H13 Z M17.2 12.8 H19.4 V18.4 H17.2 Z"/>
         <path d="M2.6 19.4 H21.4 V21.8 H2.6 Z"/>`
     },
+    'teczka': {
+      nazwa: 'Teczka (archiwum)', grupa: 'polityka', opis: 'teczka z dokumentami: wydarzenie opowiedziane w archiwum',
+      rysunek: `
+        <path d="M2 6 A1.800 1.800 0 0 1 3.800 4.200 H9 L11.200 6.600 H20.200 A1.800 1.800 0 0 1 22 8.400 V18.800 A1.800 1.800 0 0 1 20.200 20.600 H3.800 A1.800 1.800 0 0 1 2 18.800 Z"/>
+        <path class="c" d="M2 9.200 H22 V10.300 H2 Z M7.500 13.300 H16.500 V14.700 H7.500 Z M7.500 16.200 H13.500 V17.600 H7.500 Z"/>`
+    },
     'traktat': {
       nazwa: 'Traktat / układ', grupa: 'polityka', opis: 'zwój: traktat pokojowy, układ, deklaracja',
       rysunek: `

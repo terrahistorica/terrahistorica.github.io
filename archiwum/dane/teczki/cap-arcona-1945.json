@@ -1,0 +1,371 @@
+{
+  "id": "cap-arcona-1945",
+  "tytul": "Cap Arcona",
+  "podtytul": "Statki pełne więźniów obozów, zatopione przez tych, którzy szli ich wyzwolić",
+  "data": "3 maja 1945",
+  "miejsce": "Zatoka Lubecka, Niemcy",
+  "minuty": 3,
+  "ostrzezenie": "Teczka mówi o śmierci tysięcy ludzi w ogniu i w wodzie.",
+  "obraz": {
+    "plik": "przed.jpg",
+    "alt": "Duży statek pasażerski z trzema kominami na wodzie",
+    "podpis": "„Cap Arcona” jako statek pasażerski, 1927 r.{15}"
+  },
+  "wstep": [
+    "Zatoka Lubecka, 3 maja 1945 roku, wczesne popołudnie. Brytyjskie samoloty atakują dawny luksusowy liniowiec „Cap Arcona”.{9}{10}{14} Piloci myślą, że na pokładzie jest niemieckie wojsko.{8}{9}{10}{13}{14}",
+    "Na pokładzie są tysiące więźniów obozów koncentracyjnych. Do końca wojny w Europie zostało pięć dni.{7}{9}{10}{14}"
+  ],
+  "przebieg": {
+    "tytul": "Od obozu do zatoki",
+    "plansze": [
+      {
+        "id": "zatoka",
+        "tytul": "Droga więźniów z Neuengamme",
+        "opis": "Mapa północnych Niemiec: obóz Neuengamme pod Hamburgiem, Lubeka i Neustadt nad Zatoką Lubecką",
+        "uwaga": "Granice z końca 1945 r. Linie łączą miejsca i nie pokazują dokładnej trasy.",
+        "obszar": [
+          9.4,
+          53.2,
+          11.6,
+          54.4
+        ],
+        "rok": 1945,
+        "kraj": 260,
+        "rzekiDo": 9,
+        "rzekiGlowne": [],
+        "trasy": [
+          {
+            "id": "lad",
+            "pogladowa": true,
+            "punkty": [
+              [
+                53.43,
+                10.23
+              ],
+              [
+                53.89,
+                10.69
+              ]
+            ]
+          },
+          {
+            "id": "morze",
+            "pogladowa": true,
+            "punkty": [
+              [
+                53.89,
+                10.69
+              ],
+              [
+                53.96,
+                10.87
+              ],
+              [
+                54.06,
+                10.86
+              ]
+            ]
+          }
+        ],
+        "punkty": [
+          {
+            "nazwa": "Neuengamme",
+            "lat": 53.43,
+            "lng": 10.23,
+            "podpis": "dol"
+          },
+          {
+            "nazwa": "Hamburg",
+            "lat": 53.55,
+            "lng": 9.99,
+            "podpis": "lewo"
+          },
+          {
+            "nazwa": "Lubeka",
+            "lat": 53.87,
+            "lng": 10.69,
+            "podpis": "lewo"
+          },
+          {
+            "nazwa": "Neustadt",
+            "lat": 54.1,
+            "lng": 10.81,
+            "podpis": "gora"
+          },
+          {
+            "nazwa": "„Cap Arcona”",
+            "lat": 54.06,
+            "lng": 10.86,
+            "podpis": "prawo",
+            "cel": true
+          }
+        ]
+      }
+    ],
+    "kroki": [
+      {
+        "kiedy": "1927–1939",
+        "tytul": "Luksusowy liniowiec",
+        "plansza": "zatoka",
+        "punkty": [
+          "Hamburg"
+        ],
+        "tekst": [
+          "„Cap Arcona” to jeden z najbardziej znanych niemieckich liniowców. Od 1927 roku wozi pasażerów między Hamburgiem a Ameryką Południową.{10}{13}{14} Po wybuchu wojny zabiera ją marynarka i robi z niej pływającą kwaterę na Bałtyku.{10}{13}{14}"
+        ]
+      },
+      {
+        "kiedy": "Kwiecień 1945",
+        "tytul": "Opróżniony obóz",
+        "plansza": "zatoka",
+        "trasy": [
+          "lad"
+        ],
+        "punkty": [
+          "Neuengamme",
+          "Lubeka"
+        ],
+        "tekst": [
+          "Do Hamburga zbliżają się Brytyjczycy. SS wywozi więźniów z obozu Neuengamme do Lubeki, koleją i pieszo.{6}{8}{10}{12}"
+        ]
+      },
+      {
+        "kiedy": "Koniec kwietnia",
+        "tytul": "Statki zamiast baraków",
+        "plansza": "zatoka",
+        "trasy": [
+          "morze"
+        ],
+        "punkty": [
+          "Lubeka",
+          "„Cap Arcona”"
+        ],
+        "tekst": [
+          "W Lubece ludzi upycha się na statkach: „Cap Arcona”, „Thielbek” i „Athen”.{8}{10}{12} Przejęcie statków zarządził hamburski dowódca partii nazistowskiej, Karl Kaufmann. Tak piszą historyk Daniel Long i Miejsce Pamięci Neuengamme.{6}{9}",
+          "Brakuje jedzenia i wody. Ludzie umierają jeszcze przed nalotem.{6}{8}{10}"
+        ]
+      },
+      {
+        "kiedy": "3 maja, po południu",
+        "tytul": "Atak z powietrza",
+        "plansza": "zatoka",
+        "punkty": [
+          "„Cap Arcona”",
+          "Neustadt"
+        ],
+        "tekst": [
+          "Myśliwce bombardujące Typhoon atakują statki w zatoce. Brytyjczycy chcą zatrzymać Niemców uciekających przez Bałtyk.{6}{10}{14} „Cap Arcona” staje w ogniu i przewraca się na bok.{7}{10}{11}{13} „Thielbek” szybko tonie.{7}{10}{11}"
+        ]
+      },
+      {
+        "kiedy": "3 maja, zatoka",
+        "tytul": "Woda i ogień",
+        "plansza": "zatoka",
+        "punkty": [
+          "„Cap Arcona”",
+          "Neustadt"
+        ],
+        "tekst": [
+          "Wielu więźniów jest zamkniętych pod pokładem i nie może uciec przed ogniem.{6}{10}{14} Inni skaczą do lodowatej wody, z dala od brzegu.{8}{9}{10}",
+          "Do ludzi w wodzie i na brzegu strzelano.{6}{8}{10}{13}"
+        ]
+      },
+      {
+        "kiedy": "3 maja, port w Neustadt",
+        "tytul": "Trzeci statek",
+        "plansza": "zatoka",
+        "punkty": [
+          "Neustadt"
+        ],
+        "tekst": [
+          "„Athen” stoi w tym czasie w porcie w Neustadt. Nie zostaje zatopiony, więc wielu ludzi na pokładzie przeżywa.{4}{10}{12}"
+        ]
+      }
+    ]
+  },
+  "liczby": {
+    "tytul": "Ilu zginęło",
+    "wstep": [
+      "Dokładnej liczby nikt nie zna. Najczęściej podaje się około 7000 ofiar na „Cap Arconie” i „Thielbeku” łącznie.{6}{10}{11}"
+    ],
+    "poWykresie": [],
+    "tabela": {
+      "tytul": "Co podają źródła",
+      "naglowki": [
+        "Źródło",
+        "Zginęło",
+        "Przeżyło"
+      ],
+      "wiersze": [
+        [
+          "Miejsce Pamięci Neuengamme",
+          "prawie 7000{6}",
+          "450{6}"
+        ],
+        [
+          "Archiwum Arolsen",
+          "ponad 6000{8}",
+          "około 600{8}"
+        ],
+        [
+          "Muzeum Holokaustu w Waszyngtonie",
+          "nie podaje{7}",
+          "około 600{7}"
+        ],
+        [
+          "Kraj związkowy Szlezwik-Holsztyn",
+          "ponad 7000{11}",
+          "500{11}"
+        ]
+      ],
+      "uwaga": "„Nordkurier” wyjaśnia, że liczba 7000 bywa podawana dla wszystkich ofiar tego dnia, a nie tylko dla jednego statku.{10}"
+    }
+  },
+  "ludzie": {
+    "tytul": "Ludzie",
+    "wstep": "",
+    "osoby": [
+      {
+        "imie": "Heinrich Bertram",
+        "kto": "kapitan „Cap Arcony”",
+        "tekst": "Najpierw odmówił przyjęcia więźniów. Ustąpił dopiero pod groźbami SS.{4}{10}{12}"
+      },
+      {
+        "imie": "Erwin Geschonneck",
+        "kto": "więzień, po wojnie aktor",
+        "tekst": "Przeżył zatopienie statku.{2}{3}{10}"
+      },
+      {
+        "imie": "Manfred Goldberg",
+        "kto": "więzień obozu Stutthof",
+        "tekst": "Opowiadał, że do zatoki przywieziono go na barce. Nalot widział z brzegu, stojąc w kolumnie pilnowanej przez SS.{5}{14}"
+      },
+      {
+        "imie": "Walery Bronicki",
+        "kto": "polski jeniec, więzień podobozu Neuengamme",
+        "tekst": "Według Archiwum Arolsen policja w Neustadt zapisała w czerwcu 1945 roku numer obozowy z jego ubrania. Dzięki temu po latach ustalono, kim był.{8}"
+      }
+    ]
+  },
+  "dokument": {
+    "tytul": "„Trzeba będzie odkazić statek”",
+    "opis": "Dwa głosy z „Thielbeka” na planszy Miejsca Pamięci Neuengamme: kapitan John Jacobsen w liście do armatora z 23 kwietnia 1945 r. i drugi oficer Walter Felgner w wywiadzie z 1983 r. Tłumaczenie z angielskiego na potrzeby teczki.{6}",
+    "fragmenty": [
+      "Po zakończeniu tej operacji statek trzeba będzie prawdopodobnie odkazić.",
+      "A potem przyszli ci ludzie. Wiedzieliśmy, że w Niemczech są obozy koncentracyjne, powiedziałbym, że wiedzieli o nich prawie wszyscy. Ale nie wiedzieliśmy, jak ci ludzie wyglądają. To był dla nas wstrząs."
+    ]
+  },
+  "ocena": {
+    "tytul": "Co wiemy na pewno, a co jest sporne",
+    "pewne": [
+      "Brytyjskie samoloty zaatakowały statki pełne więźniów, bo wzięto je za transport wojska.{8}{9}{10}{13}{14}",
+      "Na dwóch zatopionych statkach byli głównie więźniowie z obozu Neuengamme.{8}{11}{13}",
+      "Przeżyło najwyżej kilkaset osób.{6}{7}{11}{13}"
+    ],
+    "sporne": [
+      {
+        "pytanie": "Czy naziści chcieli zatopić statki razem z ludźmi?",
+        "odpowiedz": "Tak przypuszczają Archiwum Arolsen, władze Szlezwika-Holsztyna i niemiecka centrala edukacji obywatelskiej.{8}{11}{12} Historyk Daniel Long widzi w statkach raczej prowizoryczne przedłużenie obozu.{9} Inne opracowania piszą o pływającym obozie koncentracyjnym.{1}{4}{12} „Nordkurier” pisze, że sprawa nie jest wyjaśniona.{10}"
+      },
+      {
+        "pytanie": "Czy Brytyjczycy wiedzieli o więźniach?",
+        "odpowiedz": "Czerwony Krzyż ich ostrzegł. Wiadomość nie dotarła na czas do pilotów.{4}{9}{12}"
+      },
+      {
+        "pytanie": "Czy akta są utajnione do 2045 roku?",
+        "odpowiedz": "Tak pisano w prasie. Według Daniela Longa, który z tych akt korzystał, udostępniono je już w 1972 roku.{9}"
+      }
+    ]
+  },
+  "dzis": {
+    "tytul": "Dziś",
+    "tekst": [
+      "Morze jeszcze długo wyrzucało na brzeg szczątki ofiar.{6}{10}{13} Pochowano je w kilku miejscach nad zatoką. Główny cmentarz jest w Neustadt.{8}{11}{13}",
+      "Archiwum Arolsen wciąż ustala nazwiska i szuka rodzin.{8}"
+    ]
+  },
+  "mapa": {
+    "adres": "../mapa-historyczna/index.html?rok=1945&widok=54.06,10.86,7&obiekt=teczka-cap-arcona-1945",
+    "tekst": "Pokaż na mapie"
+  },
+  "zrodla": {
+    "wstep": "Teczka opiera się na opracowaniach miejsc pamięci i archiwów oraz na artykułach historyków. Przy liczbach pokazuje rozbieżności.",
+    "lista": [
+      {
+        "opis": "„Victims' families remember Nazi ship sunk with prisoners on board”, 60 Minutes, CBS News.",
+        "link": "https://www.cbsnews.com/amp/news/cap-arcona-victim-families-remember-nazi-ship-sunk-with-prisoners-60-minutes-transcript",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Der Querkopf”, wspomnienie o Erwinie Geschonnecku, „Berliner Zeitung”, 2008.",
+        "link": "https://www.berliner-zeitung.de/article/der-schauspieler-erwin-geschonneck-ist-im-alter-von-101-jahren-in-berlin-gestorben-der-querkopf-29534",
+        "jezyk": "niem."
+      },
+      {
+        "opis": "„Erwin Geschonneck”, Den Store Danske, Lex.dk.",
+        "link": "https://lex.dk/Erwin_Geschonneck",
+        "jezyk": "duń."
+      },
+      {
+        "opis": "D. Baas, „Tödliche Bomben der Befreier”, „Jüdische Allgemeine”, 2015.",
+        "link": "https://www.juedische-allgemeine.de/unsere-woche/toedliche-bomben-der-befreier",
+        "jezyk": "niem."
+      },
+      {
+        "opis": "„We remember Holocaust survivor Manfred Goldberg, 95”, USC Shoah Foundation, 2025.",
+        "link": "https://sfi.usc.edu/news/2025/11/37546-we-remember-holocaust-survivor-manfred-goldberg-95",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Plansza o statkach z więźniami, wystawa „Traces of History”, Miejsce Pamięci Neuengamme (PDF).",
+        "link": "https://www.lernwerkstatt-neuengamme.de/medien/pdf/zeitspuren_hpt_KZ_Schiffe_engl.pdf",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„British Forces Approach Neuengamme”, Holocaust Encyclopedia, United States Holocaust Memorial Museum.",
+        "link": "https://encyclopedia.ushmm.org/content/en/timeline-event/holocaust/1942-1945/british-forces-arrive-at-neuengamme",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Investigating a Tragedy”, Arolsen Archives.",
+        "link": "https://arolsen-archives.org/stories/en/investigating-a-tragedy/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "D. Long, „Why the RAF destroyed a Nazi ship with 4,500 concentration camp prisoners on board”, IBTimes UK.",
+        "link": "https://www.ibtimes.co.uk/why-raf-destroyed-nazi-ship-4500-concentration-camp-prisoners-board-1618728",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Grausamer Tod auf der Ostsee”, „Nordkurier”.",
+        "link": "https://www.nordkurier.de/regional/nordwestmecklenburg/grausamer-tod-auf-der-ostsee-als-tausende-auf-brennenden-schiffen-starben-4543451",
+        "jezyk": "niem."
+      },
+      {
+        "opis": "„Untergang der Cap Arcona”, serwis historyczny kraju związkowego Szlezwik-Holsztyn.",
+        "link": "https://www.schleswig-holstein.de/DE/fachinhalte/L/landeskundegeschichte/Chronologie_Augenblicke_Landesgeschichte/1945_CapArcona",
+        "jezyk": "niem."
+      },
+      {
+        "opis": "„Cap Arcona Museum”, Federalna Centrala Kształcenia Obywatelskiego (bpb).",
+        "link": "https://www.bpb.de/themen/holocaust/erinnerungsorte/503043/cap-arcona-museum/",
+        "jezyk": "niem."
+      },
+      {
+        "opis": "„Cap Arcona”, baza wraków MaSS holenderskiej Agencji Dziedzictwa Kulturowego.",
+        "link": "https://mass.cultureelerfgoed.nl/cap-arcona-1945",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Holocaust survivors who witnessed the Cap Arcona bombing share their stories”, CBS News „60 Minutes”.",
+        "link": "https://cbsnews.com/news/surviving-cap-arcona-world-war-2-bombing-60-minutes",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Cap Arcona 1”, czasopismo „Werft Reederei Hafen”, 1927, Wikimedia Commons, domena publiczna.",
+        "link": "https://commons.wikimedia.org/wiki/File:Cap_Arcona_1.JPG",
+        "jezyk": ""
+      }
+    ]
+  }
+}

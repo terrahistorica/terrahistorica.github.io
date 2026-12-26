@@ -21,28 +21,14 @@
  "materialy": [
   {
    "rodzaj": "portret",
-   "osoba": "michal",
-   "tytul": "król Michał I",
-   "szukaj": "Michael I of Romania 1944",
-   "kroki": [
-    "w14-1-1a",
-    "w14-1-1b",
-    "w14-1-1c",
-    "w14-1-1d",
-    "w14-2-3a",
-    "w14-3-11a"
-   ],
-   "id": "m1"
-  },
-  {
-   "rodzaj": "portret",
    "osoba": "czerniachowski",
    "tytul": "gen. Iwan Czerniachowski",
    "szukaj": "Ivan Chernyakhovsky",
    "kroki": [
     "w14-1-1b"
    ],
-   "id": "m2"
+   "id": "m2",
+   "gotowe": "studio/kroniki/media/portret-czerniachowski.jpg"
   },
   {
    "rodzaj": "portret",
@@ -50,26 +36,10 @@
    "tytul": "gen. Konstanty Rokossowski",
    "szukaj": "Konstantin Rokossovsky",
    "kroki": [
-    "w14-1-1d",
-    "w14-1-10",
-    "w14-4-3c",
-    "w14-4-3c"
+    "w14-1-1d"
    ],
-   "id": "m3"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "leopold3",
-   "tytul": "król Leopold III",
-   "szukaj": "Leopold III of Belgium",
-   "kroki": [
-    "w14-1-4a",
-    "w14-2-10a",
-    "w14-2-10b",
-    "w14-2-10c",
-    "w14-4-1a"
-   ],
-   "id": "m4"
+   "id": "m3",
+   "gotowe": "studio/kroniki/media/portret-rokossowski.jpg"
   },
   {
    "rodzaj": "portret",
@@ -79,7 +49,8 @@
    "kroki": [
     "w14-1-6"
    ],
-   "id": "m5"
+   "id": "m5",
+   "gotowe": "studio/kroniki/media/portret-poplawski.jpg"
   },
   {
    "rodzaj": "portret",
@@ -89,7 +60,8 @@
    "kroki": [
     "w14-2-4"
    ],
-   "id": "m6"
+   "id": "m6",
+   "gotowe": "studio/kroniki/media/portret-delattre.jpg"
   },
   {
    "rodzaj": "portret",
@@ -97,10 +69,10 @@
    "tytul": "Franklin D. Roosevelt",
    "szukaj": "Franklin D. Roosevelt 1941",
    "kroki": [
-    "w14-2-5",
     "w14-3-3"
    ],
-   "id": "m7"
+   "id": "m7",
+   "gotowe": "studio/kroniki/media/portret-roosevelt.jpg"
   },
   {
    "rodzaj": "zdjecie",
@@ -108,7 +80,8 @@
    "tytul": "„Wielka Trójka” w Jałcie",
    "podpis": "Churchill, Roosevelt i Stalin, luty 1945 r.",
    "po": "w14-2-5",
-   "id": "m8"
+   "id": "m8",
+   "gotowe": "studio/kroniki/media/jalta-1945.jpg"
   },
   {
    "rodzaj": "portret",
@@ -116,11 +89,10 @@
    "tytul": "gen. Bernard Montgomery",
    "szukaj": "Bernard Montgomery 1943",
    "kroki": [
-    "w14-2-10",
-    "w14-2-10b",
-    "w14-3-9"
+    "w14-2-10b"
    ],
-   "id": "m9"
+   "id": "m9",
+   "gotowe": "studio/kroniki/media/portret-montgomery.jpg"
   },
   {
    "rodzaj": "portret",
@@ -130,7 +102,8 @@
    "kroki": [
     "w14-2-10a"
    ],
-   "id": "m10"
+   "id": "m10",
+   "gotowe": "studio/kroniki/media/portret-patton.jpg"
   },
   {
    "rodzaj": "portret",
@@ -138,10 +111,10 @@
    "tytul": "gen. Dwight D. Eisenhower",
    "szukaj": "Dwight D. Eisenhower 1944",
    "kroki": [
-    "w14-6-4",
-    "w14-5-1"
+    "w14-6-4"
    ],
-   "id": "m11"
+   "id": "m11",
+   "gotowe": "studio/kroniki/media/portret-eisenhower.jpg"
   },
   {
    "rodzaj": "zdjecie",
@@ -149,7 +122,8 @@
    "tytul": "Wysadzenie swastyki w Norymberdze",
    "podpis": "22 kwietnia 1945 r.",
    "po": "w14-3-5",
-   "id": "m12"
+   "id": "m12",
+   "gotowe": "studio/kroniki/media/norymberga-zeppelin-1945.jpg"
   },
   {
    "rodzaj": "portret",
@@ -159,7 +133,8 @@
    "kroki": [
     "w14-4-4"
    ],
-   "id": "m13"
+   "id": "m13",
+   "gotowe": "studio/kroniki/media/portret-swierczewski.jpg"
   },
   {
    "rodzaj": "zdjecie",
@@ -168,7 +143,8 @@
    "podpis": "Zdjęcie z Torgau odegrano dla fotoreporterów dzień po pierwszym spotkaniu. Fotografia propagandowa.",
    "po": "w14-4-5",
    "propaganda": true,
-   "id": "m14"
+   "id": "m14",
+   "gotowe": "studio/kroniki/media/torgau-1945.jpg"
   },
   {
    "rodzaj": "portret",
@@ -178,7 +154,8 @@
    "kroki": [
     "w14-4-6"
    ],
-   "id": "m15"
+   "id": "m15",
+   "gotowe": "studio/kroniki/media/portret-hitler.jpg"
   },
   {
    "rodzaj": "zdjecie",
@@ -187,7 +164,8 @@
    "podpis": "Słynne zdjęcie Jewgienija Chałdeja zrobiono 2 maja 1945 r. i poprawiono przed publikacją. Zdjęcie propagandowe.",
    "po": "w14-4-6",
    "propaganda": true,
-   "id": "m16"
+   "id": "m16",
+   "gotowe": "studio/kroniki/media/reichstag-1945.jpg"
   },
   {
    "rodzaj": "portret",
@@ -197,7 +175,8 @@
    "kroki": [
     "w14-4-7"
    ],
-   "id": "m17"
+   "id": "m17",
+   "gotowe": "studio/kroniki/media/portret-czujkow.jpg"
   },
   {
    "rodzaj": "portret",
@@ -207,7 +186,8 @@
    "kroki": [
     "w14-6-8"
    ],
-   "id": "m18"
+   "id": "m18",
+   "gotowe": "studio/kroniki/media/portret-donitz.jpg"
   },
   {
    "rodzaj": "portret",
@@ -217,7 +197,8 @@
    "kroki": [
     "w14-5-2"
    ],
-   "id": "m19"
+   "id": "m19",
+   "gotowe": "studio/kroniki/media/portret-keitel.jpg"
   },
   {
    "rodzaj": "portret",
@@ -227,7 +208,8 @@
    "kroki": [
     "w14-6-14"
    ],
-   "id": "m20"
+   "id": "m20",
+   "gotowe": "studio/kroniki/media/portret-okulicki.jpg"
   },
   {
    "rodzaj": "zdjecie",
@@ -236,7 +218,8 @@
    "podpis": "Plac Czerwony, 24 czerwca 1945 r. Zdjęcie propagandowe.",
    "po": "w14-6-15",
    "propaganda": true,
-   "id": "m21"
+   "id": "m21",
+   "gotowe": "studio/kroniki/media/parada-moskwa-1945.jpg"
   },
   {
    "rodzaj": "portret",
@@ -246,7 +229,8 @@
    "kroki": [
     "w14-6-16"
    ],
-   "id": "m22"
+   "id": "m22",
+   "gotowe": "studio/kroniki/media/portret-mikolajczyk.jpg"
   },
   {
    "rodzaj": "portret",
@@ -256,7 +240,8 @@
    "kroki": [
     "w14-5-4"
    ],
-   "id": "m23"
+   "id": "m23",
+   "gotowe": "studio/kroniki/media/portret-truman.jpg"
   },
   {
    "rodzaj": "portret",
@@ -266,8 +251,18 @@
    "kroki": [
     "w14-5-5"
    ],
-   "id": "m24"
+   "id": "m24",
+   "gotowe": "studio/kroniki/media/portret-goring.jpg"
   }
+ ],
+ "slownik": [
+  "Wał Pomorski, bunkrów | niemiecki pas umocnień na dawnej granicy",
+  "przyczółek, przyczółku | zajęty kawałek terenu po drugiej stronie rzeki",
+  "kapitulacja, kapitulację, kapitulacji | złożenie broni przez pokonane wojsko",
+  "garnizon | wojsko, które stoi w mieście lub twierdzy",
+  "strefy, strefy okupacyjne | części Niemiec, którymi rządziły kolejne mocarstwa",
+  "NKWD | radziecka policja polityczna",
+  "Luftwaffe | niemieckie lotnictwo wojskowe"
  ],
  "wlasne": [
   {
@@ -2696,9 +2691,19 @@
    "kalendarz": "12 stycznia 1945",
    "wazna": true,
    "portret": "studio/kroniki/media/portret-koniew.jpg",
-   "portretPodpis": "gen. Iwan Koniew",
+   "portretPodpis": "marsz. Iwan Koniew",
    "portretZrodlo": "Wadim Kowrigin, TASS, 1946 r. · Wikimedia Commons, domena publiczna",
-   "portretLink": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BD%D0%B5%D0%B2_%D0%98%D0%B2%D0%B0%D0%BD_%D0%A1%D1%82%D0%B5%D0%BF%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_1946.jpg"
+   "portretLink": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BD%D0%B5%D0%B2_%D0%98%D0%B2%D0%B0%D0%BD_%D0%A1%D1%82%D0%B5%D0%BF%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_1946.jpg",
+   "snieg": true,
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal",
+   "odglosy": "front",
+   "odglosyDalej": true,
+   "licznik": {
+    "do": 500,
+    "przed": "blisko",
+    "opis": "km na zachód przesuwa się front"
+   }
   },
   {
    "typ": "obiekt",
@@ -2706,9 +2711,20 @@
    "tekst": "Koniew idzie na Kraków i Śląsk.",
    "kalendarz": "12 stycznia 1945",
    "portret": "studio/kroniki/media/portret-koniew.jpg",
-   "portretPodpis": "gen. Iwan Koniew",
+   "portretPodpis": "marsz. Iwan Koniew",
    "portretZrodlo": "Wadim Kowrigin, TASS, 1946 r. · Wikimedia Commons, domena publiczna",
-   "portretLink": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BD%D0%B5%D0%B2_%D0%98%D0%B2%D0%B0%D0%BD_%D0%A1%D1%82%D0%B5%D0%BF%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_1946.jpg"
+   "portretLink": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BD%D0%B5%D0%B2_%D0%98%D0%B2%D0%B0%D0%BD_%D0%A1%D1%82%D0%B5%D0%BF%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_1946.jpg",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "15 stycznia 1945",
+     "miejsce": "Kielce",
+     "gdzie": [
+      50.87,
+      20.63
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2724,7 +2740,12 @@
    "tekst": "W Prusach Wschodnich obrona jest najmocniejsza i ofensywa posuwa się powoli.",
    "kamera": true,
    "zoom": 7.8,
-   "kalendarz": "13 stycznia 1945"
+   "kalendarz": "13 stycznia 1945",
+   "zeton": "czolg",
+   "portret": "studio/kroniki/media/portret-czerniachowski.jpg",
+   "portretPodpis": "gen. Iwan Czerniachowski",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:%D0%98%D0%B2%D0%B0%D0%BD_%D0%A7%D0%B5%D1%80%D0%BD%D1%8F%D1%85%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_1943-01.jpg"
   },
   {
    "typ": "zdjecie",
@@ -2750,9 +2771,28 @@
    "kamera": false,
    "kalendarz": "14 stycznia 1945",
    "portret": "studio/kroniki/media/zukow.jpg",
-   "portretPodpis": "gen. Gieorgij Żukow",
+   "portretPodpis": "marsz. Gieorgij Żukow",
    "portretZrodlo": "Ministerstwo Obrony Rosji · Wikimedia Commons, CC BY 4.0",
-   "portretLink": "https://commons.wikimedia.org/wiki/File:Georgy_Zhukov_1.jpg"
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Georgy_Zhukov_1.jpg",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "19 stycznia 1945",
+     "miejsce": "Łódź",
+     "gdzie": [
+      51.77,
+      19.46
+     ]
+    },
+    {
+     "data": "22 stycznia 1945",
+     "miejsce": "Poznań",
+     "gdzie": [
+      52.41,
+      16.93
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2768,7 +2808,30 @@
    "tekst": "Rokossowski skręca nad Bałtyk i odcina Prusy.",
    "kamera": true,
    "zoom": 7.8,
-   "kalendarz": "14 stycznia 1945"
+   "kalendarz": "14 stycznia 1945",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "18 stycznia 1945",
+     "miejsce": "Mława",
+     "gdzie": [
+      53.11,
+      20.38
+     ]
+    },
+    {
+     "data": "23 stycznia 1945",
+     "miejsce": "Elbląg",
+     "gdzie": [
+      54.16,
+      19.4
+     ]
+    }
+   ],
+   "portret": "studio/kroniki/media/portret-rokossowski.jpg",
+   "portretPodpis": "Konstanty Rokossowski",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY 4.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%88%D0%B0%D0%BB_%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%A1%D0%BE%D1%8E%D0%B7%D0%B0_%D0%B4%D0%B2%D0%B0%D0%B6%D0%B4%D1%8B_%D0%93%D0%B5%D1%80%D0%BE%D0%B9_%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%A1%D0%BE%D1%8E%D0%B7%D0%B0_%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD_%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_%D0%A0%D0%BE%D0%BA%D0%BE%D1%81%D1%81%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9.jpg"
   },
   {
    "typ": "obiekt",
@@ -2777,7 +2840,9 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "17 stycznia 1945",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna",
+   "odglosy": false
   },
   {
    "typ": "zdjecie",
@@ -2785,7 +2850,8 @@
    "tytul": "Warszawa, styczeń 1945 r.",
    "podpis": "Tak wyglądało miasto, do którego weszły polskie i radzieckie oddziały.",
    "zrodlo": "fotograf Polskiej Agencji Prasowej · Wikimedia Commons, domena publiczna",
-   "link": "https://commons.wikimedia.org/wiki/File:Warsaw_Old_Town_1945.jpg"
+   "link": "https://commons.wikimedia.org/wiki/File:Warsaw_Old_Town_1945.jpg",
+   "muzyka": "bitwa"
   },
   {
    "typ": "obiekt",
@@ -2815,7 +2881,9 @@
    "id": "w14-1-4a",
    "tekst": "Setki tysięcy Niemców ucieka po lodzie zalewu i statkami przez Bałtyk. Tysiące giną.",
    "kamera": false,
-   "kalendarz": "20 stycznia 1945"
+   "kalendarz": "20 stycznia 1945",
+   "zeton": "walizka",
+   "odglosy": "wiatr"
   },
   {
    "typ": "obiekt",
@@ -2838,7 +2906,10 @@
    "id": "w14-1-4b",
    "tekst": "Radziecka torpeda topi statek pełen uchodźców. Ginie ponad sześć tysięcy ludzi, a może nawet dziewięć.",
    "kalendarz": "30 stycznia 1945",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch",
+   "odglosy": "morze",
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
@@ -2847,13 +2918,21 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "31 stycznia 1945",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "bitwa",
+   "odglosy": "wiatr"
   },
   {
    "typ": "obiekt",
    "id": "w14-1-6",
    "tekst": "Polska 1. Armia w śniegu i mrozie przebija pas bunkrów na Pomorzu.",
-   "kalendarz": "31 stycznia 1945"
+   "kalendarz": "31 stycznia 1945",
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal",
+   "portret": "studio/kroniki/media/portret-poplawski.jpg",
+   "portretPodpis": "gen. Stanisław Popławski",
+   "portretZrodlo": "Ministerstwo Obrony Rosji · Wikimedia Commons, CC BY 4.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Stanislav_Poplavsky.jpg"
   },
   {
    "typ": "obiekt",
@@ -2868,7 +2947,8 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "13 lutego 1945",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria"
   },
   {
    "typ": "obiekt",
@@ -2877,13 +2957,22 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "15 lutego 1945",
-   "wazna": true
+   "wazna": true,
+   "okrazenie": {
+    "promien": 9
+   },
+   "snieg": false,
+   "ostrzal": "artyleria"
   },
   {
    "typ": "obiekt",
    "id": "w14-1-9",
    "tekst": "Po miesiącu walk pada poznańska Cytadela. Szturmować pomagają mieszkańcy miasta.",
-   "kalendarz": "23 lutego 1945"
+   "kalendarz": "23 lutego 1945",
+   "licznik": {
+    "do": "5000–6000",
+    "opis": "zabitych Niemców; żołnierzy radzieckich co najmniej 6000"
+   }
   },
   {
    "typ": "wyczysc",
@@ -2892,7 +2981,7 @@
   {
    "typ": "plansza",
    "tytul": "Od Ardenów do Renu",
-   "podtytul": "styczeń – marzec 1945 r.",
+   "podtytul": "31 grudnia 1944 – marzec 1945 r.",
    "tekst": "Zachodni alianci odpierają ostatnie ataki i podchodzą pod Ren.",
    "rozdzial": true,
    "kalendarz": false,
@@ -2918,7 +3007,20 @@
    "id": "w14-2-1",
    "tekst": "W Nowy Rok Luftwaffe niszczy setki samolotów na lotniskach. Sama traci pilotów, których już nie zastąpi.",
    "kalendarz": "1 stycznia 1945",
-   "wazna": true
+   "wazna": true,
+   "nalot": {
+    "z": [
+     50.5,
+     7
+    ],
+    "ile": 5
+   },
+   "efekt": "samoloty",
+   "licznik": {
+    "do": 200,
+    "przed": "ponad",
+    "opis": "pilotów traci Luftwaffe"
+   }
   },
   {
    "typ": "kamera",
@@ -2934,7 +3036,9 @@
    "id": "w14-2-3a",
    "tekst": "Alianci ściskają niemiecki klin z dwóch stron.",
    "kamera": false,
-   "kalendarz": "3 stycznia 1945"
+   "kalendarz": "3 stycznia 1945",
+   "zeton": "czolg",
+   "snieg": true
   },
   {
    "typ": "obiekt",
@@ -2950,7 +3054,8 @@
    "tekst": "Dwie amerykańskie armie spotykają się w śniegu. Bitwa w Ardenach się kończy.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "16 stycznia 1945"
+   "kalendarz": "16 stycznia 1945",
+   "snieg": false
   },
   {
    "typ": "obiekt",
@@ -2958,7 +3063,11 @@
    "tekst": "Francuzi i Amerykanie usuwają ostatni niemiecki przyczółek w Alzacji.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "20 stycznia 1945"
+   "kalendarz": "20 stycznia – 9 lutego 1945",
+   "portret": "studio/kroniki/media/portret-delattre.jpg",
+   "portretPodpis": "gen. Jean de Lattre de Tassigny",
+   "portretZrodlo": "Willem van de Poll · Wikimedia Commons, CC BY-SA 3.0 NL",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Jean_de_Lattre_de_Tassigny_(1946).jpg"
   },
   {
    "typ": "obiekt",
@@ -2968,6 +3077,14 @@
    "zoom": 5.4,
    "kalendarz": "4 lutego 1945",
    "wazna": true
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/jalta-1945.jpg",
+   "tytul": "„Wielka Trójka” w Jałcie",
+   "podpis": "Churchill, Roosevelt i Stalin, luty 1945 r.",
+   "zrodlo": "fotograf rządu USA · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Yalta_Conference_(Churchill,_Roosevelt,_Stalin)_(B%26W).jpg"
   },
   {
    "typ": "obiekt",
@@ -2984,7 +3101,17 @@
    "kamera": true,
    "zoom": 6.8,
    "kalendarz": "13 lutego 1945",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     52,
+     10.5
+    ],
+    "ile": 6
+   },
+   "efekt": "syrena",
+   "muzyka": "zalobna"
   },
   {
    "typ": "zdjecie",
@@ -2992,7 +3119,8 @@
    "tytul": "Drezno po nalotach",
    "podpis": "Wypalone centrum miasta, 1945 r.",
    "zrodlo": "G. Beyer, Bundesarchiv · Wikimedia Commons, CC BY-SA 3.0 DE",
-   "link": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-Z0309-310%2C_Zerst%C3%B6rtes_Dresden.jpg"
+   "link": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-Z0309-310%2C_Zerst%C3%B6rtes_Dresden.jpg",
+   "muzyka": "bitwa"
   },
   {
    "typ": "obiekt",
@@ -3000,7 +3128,12 @@
    "tekst": "Kolonia to gruzowisko, nad którym stoi katedra.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "5 marca 1945"
+   "kalendarz": "5–7 marca 1945",
+   "licznik": {
+    "do": 20000,
+    "przed": "ok.",
+    "opis": "ludzi żyje w ruinach miasta, które miało 770 tysięcy"
+   }
   },
   {
    "typ": "obiekt",
@@ -3009,7 +3142,8 @@
    "kalendarz": "7 marca 1945",
    "wazna": true,
    "przesuwaFront": "alianci",
-   "szerokoscFrontu": 12
+   "szerokoscFrontu": 12,
+   "efekt": "karabin"
   },
   {
    "typ": "zdjecie",
@@ -3040,7 +3174,12 @@
    "tekst": "Patton robi to po cichu, łodziami, dzień przed Montgomerym.",
    "kamera": true,
    "zoom": 8.6,
-   "kalendarz": "22 marca 1945"
+   "kalendarz": "22 marca 1945",
+   "zeton": "okret",
+   "portret": "studio/kroniki/media/portret-patton.jpg",
+   "portretPodpis": "gen. George Patton",
+   "portretZrodlo": "Robert F. Cranston / Harry Warnecke · Wikimedia Commons, CC0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:General_George_Patton_by_Robert_F._Cranston,_Lee_Elkins,_and_Harry_Warnecke,_1945,_color_carbro_print,_from_the_National_Portrait_Gallery_-_NPG-NPG_95_404Patton-000002.jpg"
   },
   {
    "typ": "obiekt",
@@ -3048,7 +3187,13 @@
    "tekst": "Montgomery przygotował ponad milion żołnierzy i tysiące dział.",
    "kamera": true,
    "zoom": 8.6,
-   "kalendarz": "23 marca 1945"
+   "kalendarz": "23 marca 1945",
+   "zeton": "okret",
+   "efekt": "ostrzal",
+   "portret": "studio/kroniki/media/portret-montgomery.jpg",
+   "portretPodpis": "feldm. Bernard Montgomery",
+   "portretZrodlo": "Edward Malindine (prawdopodobnie) · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:General_Sir_Bernard_Montgomery_in_England,_1943_TR1036.jpg"
   },
   {
    "typ": "obiekt",
@@ -3056,7 +3201,9 @@
    "tekst": "Dwie dywizje w jeden dzień lądują za rzeką.",
    "kamera": true,
    "zoom": 8,
-   "kalendarz": "24 marca 1945"
+   "kalendarz": "24 marca 1945",
+   "zeton": "samolot",
+   "efekt": "samoloty"
   },
   {
    "typ": "obiekt",
@@ -3094,7 +3241,11 @@
    "tekst": "Dwa fronty zajmują wybrzeże Bałtyku od Odry po Wisłę.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "24 lutego 1945"
+   "kalendarz": "24 lutego 1945",
+   "licznik": {
+    "do": 2575,
+    "opis": "poległych i zaginionych Polaków na Pomorzu"
+   }
   },
   {
    "typ": "obiekt",
@@ -3102,7 +3253,9 @@
    "tekst": "Hitler wysyła najlepsze dywizje SS na Węgry po resztkę ropy. Czołgi toną w błocie.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "6 marca 1945"
+   "kalendarz": "6 marca 1945",
+   "efekt": "czolgi",
+   "odglosy": "deszcz"
   },
   {
    "typ": "obiekt",
@@ -3118,7 +3271,8 @@
    "tekst": "Droga na Wiedeń stoi otworem.",
    "kamera": true,
    "zoom": 8,
-   "kalendarz": "16 marca 1945"
+   "kalendarz": "16 marca 1945",
+   "zeton": "czolg"
   },
   {
    "typ": "obiekt",
@@ -3129,7 +3283,8 @@
    "kalendarz": "18 marca 1945",
    "wazna": true,
    "przesuwaFront": "zsrr",
-   "szerokoscFrontu": 16
+   "szerokoscFrontu": 16,
+   "ostrzal": "artyleria"
   },
   {
    "typ": "kamera",
@@ -3145,7 +3300,7 @@
    "id": "w14-1-10c",
    "tekst": "Gdańsk płonie jeszcze długo po zdobyciu. Na Dworze Artusa powiewa polska flaga.",
    "kamera": false,
-   "kalendarz": "28 marca 1945",
+   "kalendarz": "28–30 marca 1945",
    "przesuwaFront": "zsrr",
    "szerokoscFrontu": 22
   },
@@ -3164,7 +3319,13 @@
    "id": "w14-4-2",
    "tekst": "Królewiec poddaje się po trzech dniach szturmu.",
    "kalendarz": "9 kwietnia 1945",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "licznik": {
+    "do": 70000,
+    "przed": "ponad",
+    "opis": "wziętych do niewoli"
+   }
   },
   {
    "typ": "obiekt",
@@ -3205,7 +3366,10 @@
    "id": "w14-3-1",
    "tekst": "Alianci zamykają wokół Zagłębia Ruhry ponad 300 tysięcy Niemców.",
    "kalendarz": "1 kwietnia 1945",
-   "wazna": true
+   "wazna": true,
+   "okrazenie": {
+    "promien": 42
+   }
   },
   {
    "typ": "kamera",
@@ -3242,7 +3406,11 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "4 kwietnia 1945",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-eisenhower.jpg",
+   "portretPodpis": "gen. Dwight Eisenhower",
+   "portretZrodlo": "armia USA · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:(Photograph_of_General_Dwight_D._Eisenhower,_Supreme_Commander,_Allied_Forces)_-_DPLA_-_a3e37bf6d0855a74fe2833dde579e9d0.jpg"
   },
   {
    "typ": "obiekt",
@@ -3256,7 +3424,8 @@
    "tekst": "Amerykanie dojeżdżają do Łaby i tam stają. Berlin zostawiają Stalinowi.",
    "kamera": true,
    "zoom": 7.8,
-   "kalendarz": "5 kwietnia 1945"
+   "kalendarz": "5 kwietnia 1945",
+   "zeton": "czolg"
   },
   {
    "typ": "obiekt",
@@ -3265,7 +3434,11 @@
    "kamera": true,
    "zoom": 4.4,
    "kalendarz": "12 kwietnia 1945",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-roosevelt.jpg",
+   "portretPodpis": "prezydent Franklin D. Roosevelt",
+   "portretZrodlo": "Leon Perskie · Wikimedia Commons, CC BY 2.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:FDR_1944_Color_Portrait.jpg"
   },
   {
    "typ": "obiekt",
@@ -3284,7 +3457,11 @@
    "typ": "obiekt",
    "id": "w14-3-1b",
    "tekst": "Do niewoli idzie 317 tysięcy ludzi. Feldmarszałek Model się zabija.",
-   "kalendarz": "14 kwietnia 1945"
+   "kalendarz": "14–18 kwietnia 1945",
+   "portret": "studio/kroniki/media/portret-model.jpg",
+   "portretPodpis": "Walter Model",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Walther_Model_on_the_front.jpg"
   },
   {
    "typ": "obiekt",
@@ -3292,9 +3469,17 @@
    "tekst": "Amerykanie wysadzają swastykę nad stadionem, na którym przemawiał Hitler.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "16 kwietnia 1945",
+   "kalendarz": "16–20 kwietnia 1945",
    "przesuwaFront": "alianci",
    "szerokoscFrontu": 22
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/norymberga-zeppelin-1945.jpg",
+   "tytul": "Amerykanie na trybunie Hitlera",
+   "podpis": "Norymberga, kwiecień 1945 r. Swastykę widoczną nad żołnierzami wysadzono 22 kwietnia.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberg_im_April_1945_15.jpg"
   },
   {
    "typ": "obiekt",
@@ -3325,6 +3510,37 @@
    "muzyka": "bitwa"
   },
   {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Ostatnia bitwa",
+   "podtytul": "16 kwietnia 1945 r.",
+   "kolumny": [
+    {
+     "nazwa": "ZSRR i Polacy",
+     "flaga": "su",
+     "wiersze": [
+      "1. Front Białoruski | Gieorgij Żukow",
+      "1. Front Ukraiński | Iwan Koniew",
+      "2. Front Białoruski | Konstanty Rokossowski",
+      "1. Armia Wojska Polskiego | Stanisław Popławski",
+      "2. Armia Wojska Polskiego | Karol Świerczewski"
+     ]
+    },
+    {
+     "nazwa": "Niemcy",
+     "flaga": "de_nazi",
+     "wiersze": [
+      "Grupa Armii „Wisła” | Gotthard Heinrici",
+      "9. Armia | Theodor Busse",
+      "Grupa Armii „Środek” | Ferdinand Schörner",
+      "Obrona Berlina | Helmuth Weidling"
+     ]
+    }
+   ],
+   "zrodlo": "opisy wydarzeń na mapie; Instytut Pamięci Narodowej",
+   "kalendarz": false
+  },
+  {
    "typ": "kamera",
    "srodek": [
     52.4,
@@ -3340,9 +3556,12 @@
    "kalendarz": "16 kwietnia 1945",
    "wazna": true,
    "portret": "studio/kroniki/media/zukow.jpg",
-   "portretPodpis": "gen. Gieorgij Żukow",
+   "portretPodpis": "marsz. Gieorgij Żukow",
    "portretZrodlo": "Ministerstwo Obrony Rosji · Wikimedia Commons, CC BY 4.0",
-   "portretLink": "https://commons.wikimedia.org/wiki/File:Georgy_Zhukov_1.jpg"
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Georgy_Zhukov_1.jpg",
+   "reflektor": 22,
+   "efekt": "ostrzal",
+   "ostrzal": "artyleria"
   },
   {
    "typ": "obiekt",
@@ -3352,9 +3571,25 @@
    "zoom": 8.6,
    "kalendarz": "16 kwietnia 1945",
    "portret": "studio/kroniki/media/zukow.jpg",
-   "portretPodpis": "gen. Gieorgij Żukow",
+   "portretPodpis": "marsz. Gieorgij Żukow",
    "portretZrodlo": "Ministerstwo Obrony Rosji · Wikimedia Commons, CC BY 4.0",
-   "portretLink": "https://commons.wikimedia.org/wiki/File:Georgy_Zhukov_1.jpg"
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Georgy_Zhukov_1.jpg",
+   "zeton": "czolg",
+   "licznik": {
+    "do": 30000,
+    "przed": "ponad",
+    "opis": "zabitych i rannych żołnierzy radzieckich"
+   },
+   "daty": [
+    {
+     "data": "18 kwietnia 1945",
+     "miejsce": "Müncheberg",
+     "gdzie": [
+      52.5,
+      14.14
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -3362,9 +3597,10 @@
    "tekst": "Koniew dostaje zgodę Stalina i skręca na Berlin od południa.",
    "kalendarz": "16 kwietnia 1945",
    "portret": "studio/kroniki/media/portret-koniew.jpg",
-   "portretPodpis": "gen. Iwan Koniew",
+   "portretPodpis": "marsz. Iwan Koniew",
    "portretZrodlo": "Wadim Kowrigin, TASS, 1946 r. · Wikimedia Commons, domena publiczna",
-   "portretLink": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BD%D0%B5%D0%B2_%D0%98%D0%B2%D0%B0%D0%BD_%D0%A1%D1%82%D0%B5%D0%BF%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_1946.jpg"
+   "portretLink": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BD%D0%B5%D0%B2_%D0%98%D0%B2%D0%B0%D0%BD_%D0%A1%D1%82%D0%B5%D0%BF%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_1946.jpg",
+   "zeton": "czolg"
   },
   {
    "typ": "obiekt",
@@ -3380,13 +3616,20 @@
    "tekst": "Polska 2. Armia wpada w niemiecki kontratak. Traci około 18 tysięcy ludzi w tydzień.",
    "kamera": true,
    "zoom": 7.2,
-   "kalendarz": "21 kwietnia 1945"
+   "kalendarz": "21 kwietnia 1945",
+   "portret": "studio/kroniki/media/portret-swierczewski.jpg",
+   "portretPodpis": "gen. Karol Świerczewski",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Karol_%C5%9Awierczewski.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w14-6-6",
    "tekst": "W lasach pod Berlinem ginie dziewiąta armia, razem z tysiącami uchodźców.",
-   "kalendarz": "24 kwietnia 1945"
+   "kalendarz": "24 kwietnia 1945",
+   "okrazenie": {
+    "promien": 14
+   }
   },
   {
    "typ": "obiekt",
@@ -3394,6 +3637,14 @@
    "tekst": "Amerykanie i żołnierze Armii Czerwonej podają sobie ręce na zerwanym moście. Niemcy są przecięte na pół.",
    "kalendarz": "25 kwietnia 1945",
    "wazna": true
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/torgau-1945.jpg",
+   "tytul": "Spotkanie nad Łabą",
+   "podpis": "Robertson i Silwaszko. Zdjęcie z Torgau odegrano dla fotoreporterów dzień po pierwszym spotkaniu. Fotografia propagandowa.",
+   "zrodlo": "William Poulson, armia USA · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:ElbeDay1945_(NARA_ww2-121).jpg"
   },
   {
    "typ": "obiekt",
@@ -3419,7 +3670,21 @@
    "id": "w14-4-6",
    "tekst": "Hitler zabija się w bunkrze. Nad Reichstagiem żołnierze wieszają czerwoną flagę.",
    "kalendarz": "30 kwietnia 1945",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal",
+   "portret": "studio/kroniki/media/portret-hitler.jpg",
+   "portretPodpis": "Adolf Hitler",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Adolf_Hitler_cropped_restored_3x4.jpg"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/reichstag-1945.jpg",
+   "tytul": "Flaga nad Reichstagiem",
+   "podpis": "Słynne zdjęcie Jewgienija Chałdeja zrobiono 2 maja 1945 r. i poprawiono przed publikacją. Zdjęcie propagandowe.",
+   "zrodlo": "Jewgienij Chałdej · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Raising_a_flag_over_the_Reichstag_-_Restoration.jpg"
   },
   {
    "typ": "zdjecie",
@@ -3434,7 +3699,11 @@
    "id": "w14-4-7",
    "tekst": "Garnizon Berlina składa broń. W zdobyciu miasta brali udział także Polacy.",
    "kalendarz": "2 maja 1945",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-czujkow.jpg",
+   "portretPodpis": "gen. Wasilij Czujkow",
+   "portretZrodlo": "Archiwum Główne Moskwy · Wikimedia Commons, CC BY 4.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Vasily_Chuikov%27s_photo_from_autograf.jpg"
   },
   {
    "typ": "zdjecie",
@@ -3473,7 +3742,11 @@
    "tekst": "Następca Hitlera rządzi trzy tygodnie i chce tylko jednego: żeby Niemcy uciekli przed Armią Czerwoną.",
    "kamera": true,
    "zoom": 6.8,
-   "kalendarz": "1 maja 1945"
+   "kalendarz": "1 maja 1945",
+   "portret": "studio/kroniki/media/portret-donitz.jpg",
+   "portretPodpis": "adm. Karl Dönitz",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Karl_D%C3%B6nitz.jpg"
   },
   {
    "typ": "obiekt",
@@ -3486,7 +3759,16 @@
    "id": "w14-6-9",
    "tekst": "Brytyjskie samoloty przez pomyłkę topią statki pełne więźniów obozów. Ginie około siedmiu tysięcy.",
    "kalendarz": "3 maja 1945",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     53.5,
+     10
+    ],
+    "ile": 4
+   },
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -3494,8 +3776,9 @@
    "tekst": "Montgomery w namiocie przyjmuje kapitulację północnych Niemiec, Holandii i Danii.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "3 maja 1945",
-   "wazna": true
+   "kalendarz": "4 maja 1945",
+   "wazna": true,
+   "efekt": "telegraf"
   },
   {
    "typ": "kamera",
@@ -3544,7 +3827,9 @@
    "tekst": "Holandia i Dania są wolne. Ludzie tańczą na ulicach.",
    "kamera": false,
    "kalendarz": "5 maja 1945",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum",
+   "efekt": "dzwon"
   },
   {
    "typ": "obiekt",
@@ -3561,7 +3846,12 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "5 maja 1945",
-   "wazna": true
+   "wazna": true,
+   "efekt": "karabin",
+   "licznik": {
+    "do": 2898,
+    "opis": "zabitych po stronie czeskiej, znanych z nazwiska"
+   }
   },
   {
    "typ": "obiekt",
@@ -3584,9 +3874,20 @@
    "zoom": 8.4,
    "kalendarz": "6 maja 1945",
    "portret": "studio/kroniki/media/portret-koniew.jpg",
-   "portretPodpis": "gen. Iwan Koniew",
+   "portretPodpis": "marsz. Iwan Koniew",
    "portretZrodlo": "Wadim Kowrigin, TASS, 1946 r. · Wikimedia Commons, domena publiczna",
-   "portretLink": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BD%D0%B5%D0%B2_%D0%98%D0%B2%D0%B0%D0%BD_%D0%A1%D1%82%D0%B5%D0%BF%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_1946.jpg"
+   "portretLink": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BD%D0%B5%D0%B2_%D0%98%D0%B2%D0%B0%D0%BD_%D0%A1%D1%82%D0%B5%D0%BF%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_1946.jpg",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "9 maja 1945",
+     "miejsce": "Praga",
+     "gdzie": [
+      50.08,
+      14.43
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -3595,7 +3896,8 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "7 maja 1945",
-   "wazna": true
+   "wazna": true,
+   "efekt": "telegraf"
   },
   {
    "typ": "nagranie",
@@ -3630,8 +3932,13 @@
    "tekst": "Stalin żąda powtórzenia kapitulacji w Berlinie. W Moskwie jest już 9 maja, stąd dwie daty święta.",
    "kamera": true,
    "zoom": 6.8,
-   "kalendarz": "7 maja 1945",
-   "wazna": true
+   "kalendarz": "8–9 maja 1945",
+   "wazna": true,
+   "efekt": "dzwon",
+   "portret": "studio/kroniki/media/portret-keitel.jpg",
+   "portretPodpis": "feldm. Wilhelm Keitel",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H30220,_Wilhelm_Keitel.jpg"
   },
   {
    "typ": "zdjecie",
@@ -3730,7 +4037,7 @@
   {
    "typ": "obiekt",
    "id": "w14-6-12",
-   "tekst": "Ostatnia duża bitwa toczy się tydzień po kapitulacji.",
+   "tekst": "Jedna z ostatnich bitew w Europie toczy się tydzień po kapitulacji.",
    "kamera": true,
    "zoom": 7,
    "kalendarz": "14 maja 1945"
@@ -3944,7 +4251,11 @@
    "kamera": true,
    "zoom": 5.4,
    "kalendarz": "18 czerwca 1945",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-okulicki.jpg",
+   "portretPodpis": "gen. Leopold Okulicki",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Okulicki.jpg"
   },
   {
    "typ": "obiekt",
@@ -3952,17 +4263,30 @@
    "tekst": "Żołnierze rzucają niemieckie sztandary pod mauzoleum Lenina.",
    "kalendarz": "24 czerwca 1945",
    "portret": "studio/kroniki/media/zukow.jpg",
-   "portretPodpis": "gen. Gieorgij Żukow",
+   "portretPodpis": "marsz. Gieorgij Żukow",
    "portretZrodlo": "Ministerstwo Obrony Rosji · Wikimedia Commons, CC BY 4.0",
-   "portretLink": "https://commons.wikimedia.org/wiki/File:Georgy_Zhukov_1.jpg"
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Georgy_Zhukov_1.jpg",
+   "odglosy": "tlum"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/parada-moskwa-1945.jpg",
+   "tytul": "Parada zwycięstwa",
+   "podpis": "Żołnierze rzucają niemieckie sztandary na bruk placu Czerwonego, 24 czerwca 1945 r. Kadr z filmu propagandowego.",
+   "zrodlo": "Centralne Studio Filmów Dokumentalnych w Moskwie · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Parad_pobedy_1945.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w14-6-16",
-   "tekst": "W nowym rządzie rządzą komuniści, a wielkie mocarstwa go uznają.",
+   "tekst": "W nowym rządzie najważniejsze miejsca mają komuniści. Mimo to wielkie mocarstwa go uznają.",
    "kamera": true,
    "zoom": 6.4,
-   "kalendarz": "28 czerwca 1945"
+   "kalendarz": "28 czerwca 1945",
+   "portret": "studio/kroniki/media/portret-mikolajczyk.jpg",
+   "portretPodpis": "Stanisław Mikołajczyk",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Mikolajczyk.jpg"
   },
   {
    "typ": "obiekt",
@@ -3979,7 +4303,13 @@
    "kamera": true,
    "zoom": 6.8,
    "kalendarz": "12 lipca 1945",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna",
+   "licznik": {
+    "do": 592,
+    "przed": "co najmniej",
+    "opis": "zabitych"
+   }
   },
   {
    "typ": "obiekt",
@@ -3988,7 +4318,12 @@
    "kamera": true,
    "zoom": 6,
    "kalendarz": "17 lipca 1945",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "glowna",
+   "portret": "studio/kroniki/media/portret-truman.jpg",
+   "portretPodpis": "prezydent Harry Truman",
+   "portretZrodlo": "Archiwum Narodowe USA · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:TRUMAN_58-766-06_(cropped).jpg"
   },
   {
    "typ": "obiekt",
@@ -3997,7 +4332,12 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "20 listopada 1945",
-   "wazna": true
+   "wazna": true,
+   "muzyka": false,
+   "portret": "studio/kroniki/media/portret-goring.jpg",
+   "portretPodpis": "Hermann Göring",
+   "portretZrodlo": "Robert Röhr · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Hermann_G%C3%B6ring_-_R%C3%B6hr.jpg"
   },
   {
    "typ": "plansza",
@@ -4011,7 +4351,93 @@
     "Niemcy | Około 6 – 7 milionów",
     "Jugosławia | Około miliona"
    ],
-   "kalendarz": false
+   "kalendarz": false,
+   "muzyka": "glowna"
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Pokój i nowy podział Europy",
+   "punkty": [
+    "VIII 1945 | Na Japonię spadają dwie bomby atomowe",
+    "X 1946 | W Norymberdze zapadają wyroki",
+    "1947 | Wybory w Polsce komuniści wygrywają przez oszustwo",
+    "1949 | Powstają dwa państwa niemieckie"
+   ],
+   "tekst": "Hitlera pokonano, ale Europę Środkową na ponad 40 lat zajął Stalin.",
+   "zrodlo": "wydarzenia z mapy historycznej, lata 1945–1949",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
+   "wazna": true
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Co zastali żołnierze w Warszawie 17 stycznia 1945 r.?",
+     "odpowiedzi": [
+      "Morze ruin",
+      "Wielką bitwę",
+      "Świętujące miasto"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Po powstaniu Niemcy palili i wysadzali miasto dom po domu."
+    },
+    {
+     "pytanie": "Co ustalili w Jałcie Stalin, Roosevelt i Churchill?",
+     "odpowiedzi": [
+      "Datę igrzysk",
+      "Podział Niemiec na strefy i nowe granice Polski",
+      "Koniec wojny z Japonią tego samego dnia"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Polaków nie zaproszono do rozmów."
+    },
+    {
+     "pytanie": "Dlaczego Remagen było tak ważne?",
+     "odpowiedzi": [
+      "Były tam złoża ropy",
+      "Urodził się tam Hitler",
+      "Niemcy nie zdołali wysadzić mostu na Renie"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Amerykanie od razu przeszli na drugi brzeg."
+    },
+    {
+     "pytanie": "Kto wyzwolił dziewczyny z powstania warszawskiego w Oberlangen?",
+     "odpowiedzi": [
+      "Dywizja gen. Maczka",
+      "Armia Czerwona",
+      "Szwedzi"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "W obozie było około 1700 kobiet z Armii Krajowej."
+    },
+    {
+     "pytanie": "Kiedy Berlin się poddał?",
+     "odpowiedzi": [
+      "17 stycznia",
+      "2 maja",
+      "9 sierpnia"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Dwa dni po samobójstwie Hitlera. W walkach brali udział także Polacy."
+    },
+    {
+     "pytanie": "Dlaczego są dwie daty końca wojny: 8 i 9 maja?",
+     "odpowiedzi": [
+      "Pomylono kalendarze",
+      "Japonia walczyła dalej",
+      "W Moskwie było już po północy"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Kapitulacja zaczęła działać 8 maja o 23.01. W Moskwie był już wtedy 9 maja."
+    }
+   ]
   },
   {
    "typ": "plansza",

@@ -1,0 +1,467 @@
+{
+ "opis": "Znaczniki teczek na mapie historycznej (menu Warstwy → Teczki). Nowa teczka = nowy obiekt z polem \"teczka\" (id teczki).",
+ "warstwy": [
+  {
+   "grupa": "Archiwum",
+   "id": "teczki",
+   "nazwa": "Teczki",
+   "ikona": "🗂",
+   "opis": "wydarzenia i organizacje opowiedziane w archiwum",
+   "wlaczona": true
+  }
+ ],
+ "obiekty": [
+  {
+   "id": "teczka-nazino-1933",
+   "teczka": "nazino-1933",
+   "typ": "znacznik",
+   "warstwa": "teczki",
+   "nazwa": "Nazino 1933",
+   "data": "maj–czerwiec 1933",
+   "rok": 1933,
+   "rokDo": 1933,
+   "lat": 60.107,
+   "lng": 78.944,
+   "kolor": "#efc686",
+   "symbol": "teczka",
+   "rozmiar": 1.3,
+   "dymek": "Sześć tysięcy ludzi na bezludnej wyspie, bez dachu, narzędzi i chleba",
+   "opis": "18 maja 1933 r. władze radzieckie wysadziły na bezludnej wyspie na Obie prawie pięć tysięcy ludzi zabranych z ulic i dworców. Nie było tam dachu, narzędzi ani chleba. W ciągu miesiąca na wyspie umarło ponad tysiąc osób, prawdopodobnie od półtora do dwóch tysięcy.",
+   "panstwa": [
+    "ZSRR"
+   ]
+  },
+  {
+   "id": "teczka-smiersz",
+   "teczka": "smiersz",
+   "typ": "znacznik",
+   "warstwa": "teczki",
+   "nazwa": "Smiersz",
+   "data": "kwiecień 1943 – maj 1946",
+   "rok": 1943,
+   "rokDo": 1946,
+   "lat": 55.7607,
+   "lng": 37.6287,
+   "kolor": "#efc686",
+   "symbol": "teczka",
+   "rozmiar": 1.3,
+   "dymek": "„Śmierć szpiegom”: służba, która podlegała tylko Stalinowi",
+   "opis": "Centrala Smiersza mieściła się w Moskwie, w gmachu na Łubiance. Radziecki kontrwywiad wojskowy łapał niemieckich agentów, ale przede wszystkim pilnował własnej armii i rozprawiał się z ludźmi uznanymi za wrogów na zajętych ziemiach, także w Polsce.",
+   "panstwa": [
+    "ZSRR"
+   ]
+  },
+  {
+   "id": "teczka-castle-bravo-1954",
+   "teczka": "castle-bravo-1954",
+   "typ": "znacznik",
+   "warstwa": "teczki",
+   "nazwa": "Castle Bravo",
+   "data": "1 marca 1954",
+   "rok": 1954,
+   "rokDo": 1954,
+   "lat": 11.6,
+   "lng": 165.4,
+   "kolor": "#efc686",
+   "symbol": "teczka",
+   "rozmiar": 1.3,
+   "dymek": "Bomba, która wybuchła mocniej, niż obliczono, i śnieg, który nie był śniegiem",
+   "opis": "Amerykańska próba bomby wodorowej. Wybuch był dwa i pół raza silniejszy, niż zakładano, a pył spadł na zamieszkane atole i japoński kuter.",
+   "panstwa": [
+    "USA",
+    "Wyspy Marshalla",
+    "Japonia"
+   ]
+  },
+  {
+   "id": "teczka-nowoczerkask-1962",
+   "teczka": "nowoczerkask-1962",
+   "typ": "znacznik",
+   "warstwa": "teczki",
+   "nazwa": "Nowoczerkask",
+   "data": "1–3 czerwca 1962",
+   "rok": 1962,
+   "rokDo": 1962,
+   "lat": 47.42,
+   "lng": 40.09,
+   "kolor": "#efc686",
+   "symbol": "teczka",
+   "rozmiar": 1.3,
+   "dymek": "Robotnicy szli z portretem Lenina. Wojsko otworzyło ogień",
+   "opis": "Wojsko strzelało do strajkujących robotników fabryki lokomotyw. ZSRR ukrywał to przez ćwierć wieku.",
+   "panstwa": [
+    "ZSRR",
+    "Rosja"
+   ]
+  },
+  {
+   "id": "teczka-able-archer-1983",
+   "teczka": "able-archer-1983",
+   "typ": "znacznik",
+   "warstwa": "teczki",
+   "nazwa": "Able Archer 83",
+   "data": "Listopad 1983",
+   "rok": 1983,
+   "rokDo": 1983,
+   "lat": 49.44,
+   "lng": 7.6,
+   "kolor": "#efc686",
+   "symbol": "teczka",
+   "rozmiar": 1.3,
+   "dymek": "Ćwiczenia NATO, które Moskwa mogła wziąć za początek wojny",
+   "opis": "NATO ćwiczyło na niby wojnę jądrową, a radzieckie samoloty w NRD postawiono w stan gotowości. Historycy spierają się, jak blisko było do prawdziwej wojny.",
+   "panstwa": [
+    "RFN",
+    "NRD",
+    "USA",
+    "ZSRR"
+   ]
+  },
+  {
+   "id": "teczka-majak-1957",
+   "teczka": "majak-1957",
+   "typ": "znacznik",
+   "warstwa": "teczki",
+   "nazwa": "Majak",
+   "data": "29 września 1957",
+   "rok": 1957,
+   "rokDo": 1957,
+   "lat": 55.71,
+   "lng": 60.85,
+   "kolor": "#efc686",
+   "symbol": "teczka",
+   "rozmiar": 1.3,
+   "dymek": "Katastrofa jądrowa w mieście, którego nie było na mapie",
+   "opis": "Wybuchł zbiornik z odpadami promieniotwórczymi w tajnym zakładzie. ZSRR przyznał się do tego dopiero w 1989 roku.",
+   "panstwa": [
+    "ZSRR",
+    "Rosja"
+   ]
+  },
+  {
+   "id": "teczka-struma-1942",
+   "teczka": "struma-1942",
+   "typ": "znacznik",
+   "warstwa": "teczki",
+   "nazwa": "„Struma”",
+   "data": "grudzień 1941 – luty 1942",
+   "rok": 1942,
+   "rokDo": 1942,
+   "lat": 41.45,
+   "lng": 29.3,
+   "kolor": "#efc686",
+   "symbol": "teczka",
+   "rozmiar": 1.3,
+   "dymek": "Prawie 800 uchodźców na statku, którego nikt nie chciał przyjąć",
+   "opis": "Statek z prawie 800 żydowskimi uchodźcami przez ponad dwa miesiące stał w Stambule. Turcy nie wpuścili ludzi na ląd, Brytyjczycy do Palestyny. Odholowany na morze zatonął od radzieckiej torpedy. Przeżyła jedna osoba.",
+   "panstwa": [
+    "Turcja",
+    "ZSRR",
+    "Rumunia"
+   ]
+  },
+  {
+   "id": "teczka-mincemeat-1943",
+   "teczka": "mincemeat-1943",
+   "typ": "znacznik",
+   "warstwa": "teczki",
+   "nazwa": "Mincemeat",
+   "data": "styczeń – lipiec 1943",
+   "rok": 1943,
+   "rokDo": 1943,
+   "lat": 37.26,
+   "lng": -6.95,
+   "kolor": "#efc686",
+   "symbol": "teczka",
+   "rozmiar": 1.3,
+   "dymek": "Martwy bezdomny z fałszywymi listami, który oszukał Hitlera",
+   "opis": "Pod Huelvą rybak znalazł ciało „majora Martina” z teczką pełną tajnych listów. Major nigdy nie istniał, a listy miały odciągnąć Niemców od Sycylii.",
+   "panstwa": [
+    "Wielka Brytania",
+    "Hiszpania"
+   ]
+  },
+  {
+   "id": "teczka-itter-1945",
+   "teczka": "itter-1945",
+   "typ": "znacznik",
+   "warstwa": "teczki",
+   "nazwa": "Zamek Itter",
+   "data": "4–5 maja 1945",
+   "rok": 1945,
+   "rokDo": 1945,
+   "lat": 47.47,
+   "lng": 12.14,
+   "kolor": "#efc686",
+   "symbol": "teczka",
+   "rozmiar": 1.3,
+   "dymek": "Bitwa, w której Amerykanie i Niemcy razem bronili Francuzów przed SS",
+   "opis": "W ostatnich dniach wojny amerykańscy czołgiści i żołnierze Wehrmachtu razem bronili zamku, w którym byli francuscy więźniowie. Atakowało SS.",
+   "panstwa": [
+    "Austria",
+    "USA",
+    "Niemcy",
+    "Francja"
+   ]
+  },
+  {
+   "id": "teczka-cap-arcona-1945",
+   "teczka": "cap-arcona-1945",
+   "typ": "znacznik",
+   "warstwa": "teczki",
+   "nazwa": "Cap Arcona",
+   "data": "3 maja 1945",
+   "rok": 1945,
+   "rokDo": 1945,
+   "lat": 54.06,
+   "lng": 10.86,
+   "kolor": "#efc686",
+   "symbol": "teczka",
+   "rozmiar": 1.3,
+   "dymek": "Statki pełne więźniów obozów, zatopione przez tych, którzy szli ich wyzwolić",
+   "opis": "Brytyjskie lotnictwo zatopiło statki, na których SS stłoczyło tysiące więźniów obozu Neuengamme.",
+   "panstwa": [
+    "Niemcy",
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "id": "teczka-bari-1943",
+   "teczka": "bari-1943",
+   "typ": "znacznik",
+   "warstwa": "teczki",
+   "nazwa": "Nalot na Bari",
+   "data": "2 grudnia 1943",
+   "rok": 1943,
+   "rokDo": 1943,
+   "lat": 41.13,
+   "lng": 16.87,
+   "kolor": "#efc686",
+   "symbol": "teczka",
+   "rozmiar": 1.3,
+   "dymek": "Gaz bojowy, o którym nikt nie powiedział lekarzom",
+   "opis": "Niemieckie bombowce trafiły w port pełen statków. Jeden z nich wiózł gaz musztardowy, o którym nie uprzedzono lekarzy.",
+   "panstwa": [
+    "Włochy",
+    "Niemcy",
+    "USA",
+    "Wielka Brytania"
+   ]
+  },
+  {
+   "id": "teczka-vajont-1963",
+   "teczka": "vajont-1963",
+   "typ": "znacznik",
+   "warstwa": "teczki",
+   "nazwa": "Vajont",
+   "data": "9 października 1963",
+   "rok": 1963,
+   "rokDo": 1963,
+   "lat": 46.267,
+   "lng": 12.33,
+   "kolor": "#efc686",
+   "symbol": "teczka",
+   "rozmiar": 1.3,
+   "dymek": "Zapora wytrzymała. Zbocze nie",
+   "opis": "Zbocze góry osunęło się do zbiornika. Woda przelała się nad zaporą i zniszczyła miasteczko Longarone.",
+   "panstwa": [
+    "Włochy"
+   ]
+  },
+  {
+   "id": "teczka-oblawa-augustowska-1945",
+   "teczka": "oblawa-augustowska-1945",
+   "typ": "znacznik",
+   "warstwa": "teczki",
+   "nazwa": "Obława augustowska",
+   "data": "Lipiec 1945",
+   "rok": 1945,
+   "rokDo": 1945,
+   "lat": 53.9,
+   "lng": 23.22,
+   "kolor": "#efc686",
+   "symbol": "teczka",
+   "rozmiar": 1.3,
+   "dymek": "Wojna już się skończyła, a setki ludzi zabrano z domów i nikt ich więcej nie zobaczył",
+   "opis": "Radzieckie wojsko otoczyło Puszczę Augustowską i zatrzymało ponad 7 tysięcy ludzi. Prawie 600 z nich zginęło bez śladu.",
+   "panstwa": [
+    "Polska",
+    "ZSRR"
+   ]
+  },
+  {
+   "id": "teczka-operacja-polska-nkwd",
+   "teczka": "operacja-polska-nkwd",
+   "typ": "znacznik",
+   "warstwa": "teczki",
+   "nazwa": "Operacja polska NKWD",
+   "data": "11 sierpnia 1937 – listopad 1938",
+   "rok": 1937,
+   "rokDo": 1938,
+   "lat": 55.75,
+   "lng": 37.62,
+   "kolor": "#efc686",
+   "symbol": "teczka",
+   "rozmiar": 1.3,
+   "dymek": "W ZSRR wystarczyło mieć polskie nazwisko, żeby zostać „szpiegiem”",
+   "opis": "NKWD aresztowało Polaków mieszkających w ZSRR jako rzekomych szpiegów. Rozstrzelano ponad 111 tysięcy ludzi.",
+   "panstwa": [
+    "ZSRR",
+    "Polska"
+   ]
+  },
+  {
+   "id": "teczka-operacja-kondor",
+   "teczka": "operacja-kondor",
+   "typ": "znacznik",
+   "warstwa": "teczki",
+   "nazwa": "Operacja Kondor",
+   "data": "1975 – początek lat 80.",
+   "rok": 1975,
+   "rokDo": 1980,
+   "lat": -33.45,
+   "lng": -70.67,
+   "kolor": "#efc686",
+   "symbol": "teczka",
+   "rozmiar": 1.3,
+   "dymek": "Dyktatury Ameryki Południowej łączą siły, żeby ścigać przeciwników za granicą",
+   "opis": "Służby pięciu dyktatur umówiły się w Santiago, że będą razem ścigać przeciwników za granicą.",
+   "panstwa": [
+    "Chile",
+    "Argentyna",
+    "Urugwaj",
+    "Paragwaj",
+    "Boliwia",
+    "Brazylia"
+   ]
+  },
+  {
+   "id": "teczka-jednostka-731",
+   "teczka": "jednostka-731",
+   "typ": "znacznik",
+   "warstwa": "teczki",
+   "nazwa": "Jednostka 731",
+   "data": "1936–1945",
+   "rok": 1939,
+   "rokDo": 1945,
+   "lat": 45.6,
+   "lng": 126.63,
+   "kolor": "#efc686",
+   "symbol": "teczka",
+   "rozmiar": 1.3,
+   "dymek": "Japońscy lekarze robili doświadczenia na ludziach. USA dały im bezkarność w zamian za wyniki",
+   "opis": "Japońscy lekarze wojskowi robili śmiertelne doświadczenia na więźniach. Po wojnie USA dały im bezkarność w zamian za wyniki.",
+   "panstwa": [
+    "Japonia",
+    "Chiny",
+    "Mandżukuo"
+   ]
+  },
+  {
+   "id": "teczka-most-iii-1944",
+   "teczka": "most-iii-1944",
+   "typ": "znacznik",
+   "warstwa": "teczki",
+   "nazwa": "Most III",
+   "data": "25–26 lipca 1944",
+   "rok": 1944,
+   "rokDo": 1944,
+   "lat": 50.14,
+   "lng": 20.8,
+   "kolor": "#efc686",
+   "symbol": "teczka",
+   "rozmiar": 1.3,
+   "dymek": "Samolot ugrzązł w błocie, a w środku były części tajnej rakiety Hitlera",
+   "opis": "Aliancki samolot wylądował w okupowanej Polsce i zabrał części niemieckiej rakiety V-2 zdobyte przez Armię Krajową.",
+   "panstwa": [
+    "Polska",
+    "Wielka Brytania",
+    "Niemcy"
+   ]
+  },
+  {
+   "id": "teczka-akcja-goral-1943",
+   "teczka": "akcja-goral-1943",
+   "typ": "znacznik",
+   "warstwa": "teczki",
+   "nazwa": "Akcja „Góral”",
+   "data": "12 sierpnia 1943",
+   "rok": 1943,
+   "rokDo": 1943,
+   "lat": 52.2469,
+   "lng": 21.0118,
+   "kolor": "#efc686",
+   "symbol": "teczka",
+   "rozmiar": 1.3,
+   "dymek": "Armia Krajowa zabiera Niemcom ponad 100 milionów złotych w dwie i pół minuty",
+   "opis": "Armia Krajowa zatrzymała w centrum Warszawy konwój okupacyjnego banku i zabrała ponad 100 milionów złotych.",
+   "panstwa": [
+    "Polska",
+    "Niemcy"
+   ]
+  },
+  {
+   "id": "teczka-my-lai-1968",
+   "teczka": "my-lai-1968",
+   "typ": "znacznik",
+   "warstwa": "teczki",
+   "nazwa": "Mỹ Lai",
+   "data": "16 marca 1968",
+   "rok": 1968,
+   "rokDo": 1968,
+   "lat": 15.18,
+   "lng": 108.87,
+   "kolor": "#efc686",
+   "symbol": "teczka",
+   "rozmiar": 1.3,
+   "dymek": "Poranek, w którym amerykańscy żołnierze zabili setki mieszkańców wietnamskiej wsi",
+   "opis": "Żołnierze amerykańskiej kompanii zabili setki bezbronnych mieszkańców wsi. Armia ukrywała to przez ponad rok.",
+   "panstwa": [
+    "Wietnam",
+    "USA"
+   ]
+  },
+  {
+   "id": "teczka-stasi",
+   "teczka": "stasi",
+   "typ": "znacznik",
+   "warstwa": "teczki",
+   "nazwa": "Stasi",
+   "data": "1950–1990",
+   "rok": 1950,
+   "rokDo": 1989,
+   "lat": 52.51,
+   "lng": 13.49,
+   "kolor": "#efc686",
+   "symbol": "teczka",
+   "rozmiar": 1.3,
+   "dymek": "Tajna policja NRD zbierała nawet zapachy ludzi",
+   "opis": "Centrala tajnej policji NRD. W 1989 roku Stasi miała około 91 tysięcy pracowników i do 189 tysięcy donosicieli. W styczniu 1990 roku mieszkańcy zajęli jej siedzibę.",
+   "panstwa": [
+    "NRD",
+    "Niemcy"
+   ]
+  },
+  {
+   "id": "teczka-cuszima-1905",
+   "teczka": "cuszima-1905",
+   "typ": "znacznik",
+   "warstwa": "teczki",
+   "nazwa": "Cuszima 1905",
+   "data": "27–28 maja 1905",
+   "rok": 1905,
+   "rokDo": 1905,
+   "lat": 34.57,
+   "lng": 130.15,
+   "kolor": "#efc686",
+   "symbol": "teczka",
+   "rozmiar": 1.3,
+   "dymek": "Flota, która płynęła siedem miesięcy przez pół świata, żeby zginąć w dwa dni",
+   "opis": "Rosyjska flota płynęła tu z Bałtyku siedem miesięcy. W dwa dni straciła prawie wszystkie okręty i około pięciu tysięcy ludzi. Japończycy stracili trzy torpedowce.",
+   "panstwa": [
+    "Japonia",
+    "Rosja"
+   ]
+  }
+ ]
+}

@@ -21,33 +21,14 @@
  "materialy": [
   {
    "rodzaj": "portret",
-   "osoba": "michal",
-   "tytul": "król Michał I",
-   "szukaj": "Michael I of Romania 1944",
-   "kroki": [
-    "w9-1-1",
-    "w9-1-5a",
-    "w9-1-6a",
-    "w9-1-6b",
-    "w9-3-1b",
-    "w9-4-4a",
-    "w9-4-1a",
-    "w9-4-2a",
-    "w9-5-1a",
-    "w9-5-5a"
-   ],
-   "id": "m1"
-  },
-  {
-   "rodzaj": "portret",
    "osoba": "rokossowski",
    "tytul": "gen. Konstanty Rokossowski",
    "szukaj": "Konstantin Rokossovsky",
    "kroki": [
-    "w9-1-5a",
     "w9-4-2a"
    ],
-   "id": "m2"
+   "id": "m2",
+   "gotowe": "studio/kroniki/media/portret-rokossowski.jpg"
   },
   {
    "rodzaj": "portret",
@@ -55,11 +36,10 @@
    "tytul": "gen. Nikołaj Watutin",
    "szukaj": "Nikolai Vatutin",
    "kroki": [
-    "w9-1-6a",
-    "w9-5-2a",
-    "w9-5-5a"
+    "w9-5-2a"
    ],
-   "id": "m3"
+   "id": "m3",
+   "gotowe": "studio/kroniki/media/portret-watutin.jpg"
   },
   {
    "rodzaj": "portret",
@@ -69,17 +49,8 @@
    "kroki": [
     "w9-1-5b"
    ],
-   "id": "m4"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "leopold3",
-   "tytul": "król Leopold III",
-   "szukaj": "Leopold III of Belgium",
-   "kroki": [
-    "w9-2-2"
-   ],
-   "id": "m5"
+   "id": "m4",
+   "gotowe": "studio/kroniki/media/portret-paulus.jpg"
   },
   {
    "rodzaj": "portret",
@@ -87,10 +58,10 @@
    "tytul": "gen. Walter Model",
    "szukaj": "Walter Model",
    "kroki": [
-    "w9-2-2",
     "w9-3-1a"
    ],
-   "id": "m6"
+   "id": "m6",
+   "gotowe": "studio/kroniki/media/portret-model.jpg"
   },
   {
    "rodzaj": "zdjecie",
@@ -99,7 +70,8 @@
    "podpis": "Wiosna 1943 r. Zbrodnia była prawdziwa, ale Niemcy wykorzystali ją do propagandy.",
    "po": "w9-2-4",
    "propaganda": true,
-   "id": "m7"
+   "id": "m7",
+   "gotowe": "studio/kroniki/media/katyn-1943.jpg"
   },
   {
    "rodzaj": "portret",
@@ -109,7 +81,8 @@
    "kroki": [
     "w9-2-4a"
    ],
-   "id": "m8"
+   "id": "m8",
+   "gotowe": "studio/kroniki/media/portret-sikorski.jpg"
   },
   {
    "rodzaj": "portret",
@@ -117,10 +90,10 @@
    "tytul": "gen. Zygmunt Berling",
    "szukaj": "Zygmunt Berling",
    "kroki": [
-    "w9-6-2",
-    "w9-4-5"
+    "w9-6-2"
    ],
-   "id": "m9"
+   "id": "m9",
+   "gotowe": "studio/kroniki/media/portret-berling.jpg"
   },
   {
    "rodzaj": "portret",
@@ -130,7 +103,8 @@
    "kroki": [
     "w9-3-2"
    ],
-   "id": "m10"
+   "id": "m10",
+   "gotowe": "studio/kroniki/media/portret-rotmistrow.jpg"
   },
   {
    "rodzaj": "portret",
@@ -140,7 +114,8 @@
    "kroki": [
     "w9-5-4"
    ],
-   "id": "m11"
+   "id": "m11",
+   "gotowe": "studio/kroniki/media/portret-roosevelt.jpg"
   },
   {
    "rodzaj": "zdjecie",
@@ -148,8 +123,18 @@
    "tytul": "„Wielka Trójka” w Teheranie",
    "podpis": "Stalin, Roosevelt i Churchill, 1943 r.",
    "po": "w9-5-4",
-   "id": "m12"
+   "id": "m12",
+   "gotowe": "studio/kroniki/media/teheran-1943.jpg"
   }
+ ],
+ "slownik": [
+  "kocioł | teren, na którym wojsko jest otoczone ze wszystkich stron",
+  "przyczółek, przyczółki | zajęty kawałek brzegu po drugiej stronie wody",
+  "blokada, blokady, blokadę | odcięcie miasta od żywności i pomocy",
+  "partyzanci | walczący za linią frontu, poza regularnym wojskiem",
+  "NKWD | radziecka policja polityczna",
+  "front, frontu, fronty, froncie | linia walk; w ZSRR także nazwa wielkiej grupy armii",
+  "desant, desantu | wysadzenie wojska na brzeg albo z powietrza"
  ],
  "wlasne": [
   {
@@ -2294,7 +2279,10 @@
    "id": "w9-1-1",
    "tekst": "Niemcy uciekają z Kaukazu, zanim Armia Czerwona zamknie im drogę pod Rostowem.",
    "kamera": false,
-   "kalendarz": "1 stycznia 1943"
+   "kalendarz": "1 stycznia 1943",
+   "snieg": true,
+   "zeton": "helm",
+   "odglosy": "wiatr"
   },
   {
    "typ": "obiekt",
@@ -2318,7 +2306,19 @@
    "id": "w9-1-5a",
    "tekst": "Paulus odrzuca kapitulację. Zaczyna się ostatni szturm na kocioł.",
    "kamera": false,
-   "kalendarz": "10 stycznia 1943"
+   "kalendarz": "10 stycznia 1943",
+   "zeton": "helm",
+   "efekt": "ostrzal",
+   "daty": [
+    {
+     "data": "17 stycznia 1943",
+     "miejsce": "Woroponowo",
+     "gdzie": [
+      48.66,
+      44.32
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2335,7 +2335,13 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "12 stycznia 1943",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "pociag",
+   "licznik": {
+    "do": 115082,
+    "opis": "żołnierzy tracą obrońcy w tej operacji, licząc rannych"
+   }
   },
   {
    "typ": "obiekt",
@@ -2344,7 +2350,12 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "12 stycznia 1943",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "wiatr",
+   "licznik": {
+    "do": "100000–125000",
+    "opis": "węgierskich zabitych, rannych i jeńców (szacunki)"
+   }
   },
   {
    "typ": "obiekt",
@@ -2366,7 +2377,18 @@
    "id": "w9-1-6a",
    "tekst": "Czołgi pędzą ku Dnieprowi, ale kończy im się paliwo.",
    "kamera": false,
-   "kalendarz": "29 stycznia 1943"
+   "kalendarz": "29 stycznia 1943",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "17 lutego 1943",
+     "miejsce": "Pawłograd",
+     "gdzie": [
+      48.53,
+      35.87
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2383,14 +2405,20 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "31 stycznia 1943",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "wiatr",
+   "portret": "studio/kroniki/media/portret-paulus.jpg",
+   "portretPodpis": "Friedrich Paulus",
+   "portretZrodlo": "Heinz Mittelstaedt · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-B24575,_Friedrich_Paulus.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w9-1-5",
    "tekst": "Poddają się ostatni żołnierze 6. Armii. Z niewoli wróci tylko około sześciu tysięcy z 91 tysięcy.",
    "kalendarz": "2 lutego 1943",
-   "wazna": true
+   "wazna": true,
+   "muzyka": false
   },
   {
    "typ": "zdjecie",
@@ -2398,7 +2426,8 @@
    "tytul": "Niemieccy jeńcy",
    "podpis": "Stalingrad, 1943 r. Z około 91 tysięcy jeńców do domu wróci około 6 tysięcy.",
    "zrodlo": "fotograf radziecki · Wikimedia Commons, domena publiczna",
-   "link": "https://commons.wikimedia.org/wiki/File:German_pows_stalingrad_1943.jpg"
+   "link": "https://commons.wikimedia.org/wiki/File:German_pows_stalingrad_1943.jpg",
+   "muzyka": "bitwa"
   },
   {
    "typ": "kamera",
@@ -2430,7 +2459,9 @@
    "tekst": "Kilkuset żołnierzy zdobywa skrawek brzegu. „Mała Ziemia” wytrzyma 225 dni.",
    "kamera": true,
    "zoom": 8.6,
-   "kalendarz": "4 lutego 1943"
+   "kalendarz": "4 lutego 1943",
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -2446,7 +2477,8 @@
    "tekst": "Hiszpańska Błękitna Dywizja odpiera pod Leningradem wielokrotnie silniejszego przeciwnika.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "10 lutego 1943"
+   "kalendarz": "10 lutego 1943",
+   "ostrzal": "artyleria"
   },
   {
    "typ": "obiekt",
@@ -2492,7 +2524,7 @@
   {
    "typ": "plansza",
    "tytul": "Kontratak Mansteina",
-   "podtytul": "19 lutego – 4 lipca 1943 r.",
+   "podtytul": "17 lutego – 4 lipca 1943 r.",
    "tekst": "Niemcy odzyskują Charków. Powstaje wybrzuszenie frontu pod Kurskiem.",
    "rozdzial": true,
    "kalendarz": false,
@@ -2531,9 +2563,32 @@
    "kamera": false,
    "kalendarz": "19 lutego 1943",
    "portret": "studio/kroniki/media/portret-manstein.jpg",
-   "portretPodpis": "gen. Erich von Manstein",
+   "portretPodpis": "feldm. Erich von Manstein",
    "portretZrodlo": "autor nieznany, Bundesarchiv Bild 183-H01757 · Wikimedia Commons, CC BY-SA 3.0 DE (kadr)",
-   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H01757,_Erich_von_Manstein.jpg"
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H01757,_Erich_von_Manstein.jpg",
+   "zeton": "czolg",
+   "licznik": {
+    "do": "100–150",
+    "opis": "km na wschód przesuwa się front"
+   },
+   "daty": [
+    {
+     "data": "20 lutego 1943",
+     "miejsce": "Nowomoskowsk",
+     "gdzie": [
+      48.63,
+      35.25
+     ]
+    },
+    {
+     "data": "24 lutego 1943",
+     "miejsce": "Pawłograd",
+     "gdzie": [
+      48.53,
+      35.87
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2557,7 +2612,9 @@
    "id": "w9-2-2",
    "tekst": "Niemcy skracają front i opuszczają Rżew. Po drodze niszczą wsie i wywożą ludzi.",
    "kamera": false,
-   "kalendarz": "1 marca 1943"
+   "kalendarz": "1 marca 1943",
+   "snieg": false,
+   "zeton": "ciezarowka"
   },
   {
    "typ": "obiekt",
@@ -2574,7 +2631,8 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "15 marca 1943",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria"
   },
   {
    "typ": "obiekt",
@@ -2593,7 +2651,16 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "13 kwietnia 1943",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/katyn-1943.jpg",
+   "tytul": "Groby w Katyniu",
+   "podpis": "Kwiecień 1943 r. Zbrodnia była prawdziwa, ale Niemcy wykorzystali ją do propagandy. Zdjęcie propagandowe.",
+   "zrodlo": "autor nieznany, Bundesarchiv Bild 183-J15385 · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "link": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-J15385,_Katyn,_%C3%96ffnung_der_Massengr%C3%A4ber,_Gr%C3%A4ber_polnischer_Generale.jpg"
   },
   {
    "typ": "obiekt",
@@ -2601,7 +2668,17 @@
    "tekst": "Setki samolotów walczą o niebo nad Kubaniem.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "17 kwietnia 1943"
+   "kalendarz": "17 kwietnia 1943",
+   "muzyka": "bitwa",
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     45.6,
+     38.5
+    ],
+    "ile": 5
+   },
+   "efekt": "samoloty"
   },
   {
    "typ": "obiekt",
@@ -2610,13 +2687,23 @@
    "kamera": true,
    "zoom": 6,
    "kalendarz": "25 kwietnia 1943",
-   "wazna": true
+   "wazna": true,
+   "efekt": "telegraf",
+   "portret": "studio/kroniki/media/portret-sikorski.jpg",
+   "portretPodpis": "gen. Władysław Sikorski",
+   "portretZrodlo": "Biuro Informacji Wojennej USA · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Wladyslaw_Sikorski_2.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w9-6-2",
    "tekst": "W ZSRR powstaje polska dywizja podległa Moskwie.",
-   "kalendarz": "14 maja 1943"
+   "kalendarz": "14 maja 1943",
+   "odglosy": "tlum",
+   "portret": "studio/kroniki/media/portret-berling.jpg",
+   "portretPodpis": "ppłk Zygmunt Berling",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Zygmunt_Berling.jpg"
   },
   {
    "typ": "plansza",
@@ -2645,6 +2732,37 @@
    "wazna": true
   },
   {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Kto walczy pod Kurskiem",
+   "podtytul": "5 lipca 1943 r.",
+   "kolumny": [
+    {
+     "nazwa": "Niemcy",
+     "flaga": "de_nazi",
+     "wiersze": [
+      "Grupa Armii „Południe” | Erich von Manstein",
+      "Grupa Armii „Środek” | Günther von Kluge",
+      "9. Armia, z północy | Walter Model",
+      "4. Armia Pancerna, z południa | Hermann Hoth"
+     ]
+    },
+    {
+     "nazwa": "ZSRR",
+     "flaga": "su",
+     "wiersze": [
+      "Front Centralny | Konstanty Rokossowski",
+      "Front Woroneski | Nikołaj Watutin",
+      "Front Stepowy | Iwan Koniew",
+      "1. Armia Pancerna | Michaił Katukow",
+      "5. Gwardyjska Armia Pancerna | Paweł Rotmistrow"
+     ]
+    }
+   ],
+   "zrodlo": "opisy wydarzeń tego rozdziału (źródła przy każdym wydarzeniu)",
+   "kalendarz": false
+  },
+  {
    "typ": "kamera",
    "srodek": [
     51.6,
@@ -2658,7 +2776,15 @@
    "id": "w9-3-1",
    "tekst": "Zaczyna się największa bitwa pancerna wojny. Obrońcy czekali na ten atak.",
    "kalendarz": "5 lipca 1943",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal",
+   "odglosy": "front",
+   "odglosyDalej": true,
+   "licznik": {
+    "do": 257,
+    "opis": "samolotów traci lotnictwo radzieckie jednego dnia"
+   }
   },
   {
    "typ": "zdjecie",
@@ -2674,7 +2800,22 @@
    "tekst": "Na północy Niemcy posuwają się o kilkanaście kilometrów i grzęzną.",
    "kamera": true,
    "zoom": 8.4,
-   "kalendarz": "5 lipca 1943"
+   "kalendarz": "5 lipca 1943",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "7 lipca 1943",
+     "miejsce": "Ponyri",
+     "gdzie": [
+      52.31,
+      36.3
+     ]
+    }
+   ],
+   "portret": "studio/kroniki/media/portret-model.jpg",
+   "portretPodpis": "Walter Model",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Walther_Model_on_the_front.jpg"
   },
   {
    "typ": "obiekt",
@@ -2686,7 +2827,18 @@
    "portret": "studio/kroniki/media/portret-hoth.jpg",
    "portretPodpis": "gen. Hermann Hoth",
    "portretZrodlo": "Moosdorf, Bundesarchiv · Wikimedia Commons, CC BY-SA 3.0 DE (kadr)",
-   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv,_Hermann_Hoth.jpg"
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv,_Hermann_Hoth.jpg",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "12 lipca 1943",
+     "miejsce": "Prochorowka",
+     "gdzie": [
+      51.05,
+      36.65
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2695,7 +2847,17 @@
    "kamera": true,
    "zoom": 7.2,
    "kalendarz": "12 lipca 1943",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "czolgi",
+   "licznik": {
+    "do": 359,
+    "opis": "czołgów i dział pancernych traci armia Rotmistrowa"
+   },
+   "portret": "studio/kroniki/media/portret-rotmistrow.jpg",
+   "portretPodpis": "gen. Paweł Rotmistrow",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Rotmistrov_PA.jpg"
   },
   {
    "typ": "obiekt",
@@ -2703,7 +2865,8 @@
    "tekst": "Jeńcy i komuniści wzywają Niemców do obalenia Hitlera.",
    "kamera": true,
    "zoom": 6.4,
-   "kalendarz": "12 lipca 1943"
+   "kalendarz": "12 lipca 1943",
+   "odglosy": false
   },
   {
    "typ": "kamera",
@@ -2719,7 +2882,8 @@
    "id": "w9-3-4a",
    "tekst": "Armia Czerwona uderza na tyły Niemców pod Orłem.",
    "kamera": false,
-   "kalendarz": "12 lipca 1943"
+   "kalendarz": "12 lipca 1943",
+   "zeton": "czolg"
   },
   {
    "typ": "obiekt",
@@ -2756,7 +2920,8 @@
    "portret": "studio/kroniki/media/portret-koniew.jpg",
    "portretPodpis": "gen. Iwan Koniew",
    "portretZrodlo": "Wadim Kowrigin, TASS, 1946 r. · Wikimedia Commons, domena publiczna",
-   "portretLink": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BD%D0%B5%D0%B2_%D0%98%D0%B2%D0%B0%D0%BD_%D0%A1%D1%82%D0%B5%D0%BF%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_1946.jpg"
+   "portretLink": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BD%D0%B5%D0%B2_%D0%98%D0%B2%D0%B0%D0%BD_%D0%A1%D1%82%D0%B5%D0%BF%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_1946.jpg",
+   "zeton": "czolg"
   },
   {
    "typ": "obiekt",
@@ -2765,7 +2930,8 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "3 sierpnia 1943",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch"
   },
   {
    "typ": "kamera",
@@ -2782,7 +2948,8 @@
    "tekst": "Padają Orzeł i Biełgorod. W Moskwie po raz pierwszy strzelają salwy zwycięstwa.",
    "kamera": false,
    "kalendarz": "5 sierpnia 1943",
-   "wazna": true
+   "wazna": true,
+   "efekt": "ostrzal"
   },
   {
    "typ": "obiekt",
@@ -2852,7 +3019,25 @@
    "id": "w9-4-4a",
    "tekst": "Na północy celem jest Smoleńsk.",
    "kamera": false,
-   "kalendarz": "7 sierpnia 1943"
+   "kalendarz": "7 sierpnia 1943",
+   "daty": [
+    {
+     "data": "30 sierpnia 1943",
+     "miejsce": "Jelnia",
+     "gdzie": [
+      54.57,
+      33.18
+     ]
+    },
+    {
+     "data": "25 września 1943",
+     "miejsce": "Smoleńsk",
+     "gdzie": [
+      54.78,
+      32.05
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2876,7 +3061,11 @@
    "id": "w9-4-1a",
    "tekst": "Na południu Armia Czerwona wraca do kopalń i hut Donbasu.",
    "kamera": false,
-   "kalendarz": "13 sierpnia 1943"
+   "kalendarz": "13 sierpnia 1943",
+   "licznik": {
+    "do": 273522,
+    "opis": "żołnierzy to straty radzieckie, z rannymi"
+   }
   },
   {
    "typ": "obiekt",
@@ -2892,7 +3081,29 @@
    "tekst": "Front Rokossowskiego przebija się i biegnie ku Dnieprowi.",
    "kamera": true,
    "zoom": 7.4,
-   "kalendarz": "26 sierpnia 1943"
+   "kalendarz": "26 sierpnia 1943",
+   "daty": [
+    {
+     "data": "30 sierpnia 1943",
+     "miejsce": "Głuchów",
+     "gdzie": [
+      51.68,
+      33.91
+     ]
+    },
+    {
+     "data": "21 września 1943",
+     "miejsce": "Czernihów",
+     "gdzie": [
+      51.5,
+      31.3
+     ]
+    }
+   ],
+   "portret": "studio/kroniki/media/portret-rokossowski.jpg",
+   "portretPodpis": "Konstanty Rokossowski",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY 4.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%88%D0%B0%D0%BB_%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%A1%D0%BE%D1%8E%D0%B7%D0%B0_%D0%B4%D0%B2%D0%B0%D0%B6%D0%B4%D1%8B_%D0%93%D0%B5%D1%80%D0%BE%D0%B9_%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%A1%D0%BE%D1%8E%D0%B7%D0%B0_%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD_%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_%D0%A0%D0%BE%D0%BA%D0%BE%D1%81%D1%81%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9.jpg"
   },
   {
    "typ": "obiekt",
@@ -2900,7 +3111,8 @@
    "tekst": "Wracają zniszczone miasta górnicze. Niemcy zalali kopalnie i wywieźli maszyny.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "8 września 1943"
+   "kalendarz": "8 września 1943",
+   "efekt": "czolgi"
   },
   {
    "typ": "obiekt",
@@ -2908,7 +3120,13 @@
    "tekst": "Niemcy i Rumuni przepływają na Krym.",
    "kamera": true,
    "zoom": 8,
-   "kalendarz": "8 września 1943"
+   "kalendarz": "8 września 1943",
+   "zeton": "okret",
+   "odglosy": "morze",
+   "licznik": {
+    "do": 239669,
+    "opis": "żołnierzy przewieziono na Krym"
+   }
   },
   {
    "typ": "kamera",
@@ -2926,9 +3144,10 @@
    "kamera": false,
    "kalendarz": "15 września 1943",
    "portret": "studio/kroniki/media/portret-manstein.jpg",
-   "portretPodpis": "gen. Erich von Manstein",
+   "portretPodpis": "feldm. Erich von Manstein",
    "portretZrodlo": "autor nieznany, Bundesarchiv Bild 183-H01757 · Wikimedia Commons, CC BY-SA 3.0 DE (kadr)",
-   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H01757,_Erich_von_Manstein.jpg"
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H01757,_Erich_von_Manstein.jpg",
+   "zeton": "helm"
   },
   {
    "typ": "obiekt",
@@ -2954,7 +3173,9 @@
    "zoom": 7,
    "kalendarz": "16 września 1943",
    "przesuwaFront": "-niemcy",
-   "szerokoscFrontu": 14
+   "szerokoscFrontu": 14,
+   "odglosy": "morze",
+   "ostrzal": "artyleria"
   },
   {
    "typ": "obiekt",
@@ -2979,7 +3200,8 @@
    "id": "w9-4-2c",
    "tekst": "Przeprawiają się na tratwach, beczkach i łódkach.",
    "kamera": false,
-   "kalendarz": "21 września 1943"
+   "kalendarz": "21 września 1943",
+   "zeton": "okret"
   },
   {
    "typ": "obiekt",
@@ -3004,7 +3226,8 @@
    "kamera": true,
    "zoom": 7.2,
    "kalendarz": "24 września 1943",
-   "wazna": true
+   "wazna": true,
+   "efekt": "samoloty"
   },
   {
    "typ": "obiekt",
@@ -3038,7 +3261,13 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "12 października 1943",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "karabin",
+   "licznik": {
+    "do": 510,
+    "opis": "zabitych kościuszkowców; 1776 rannych, 652 zaginionych"
+   }
   },
   {
    "typ": "obiekt",
@@ -3402,7 +3631,9 @@
    "kalendarz": "1 listopada 1943",
    "przesuwaFront": "-niemcy",
    "przesuwaOd": 0.55,
-   "szerokoscFrontu": 18
+   "szerokoscFrontu": 18,
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -3418,7 +3649,13 @@
    "tekst": "Czołgi Rybałki uderzają na Kijów nocą, z zapalonymi światłami i syrenami.",
    "kamera": true,
    "zoom": 8.6,
-   "kalendarz": "3 listopada 1943"
+   "kalendarz": "3 listopada 1943",
+   "zeton": "czolg",
+   "efekt": "syrena",
+   "portret": "studio/kroniki/media/portret-watutin.jpg",
+   "portretPodpis": "gen. Nikołaj Watutin",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY 4.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D1%83%D1%8E%D1%89%D0%B8%D0%B9_%D0%92%D0%BE%D1%80%D0%BE%D0%BD%D0%B5%D0%B6%D1%81%D0%BA%D0%B8%D0%BC_%D1%84%D1%80%D0%BE%D0%BD%D1%82%D0%BE%D0%BC_%D0%B3%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D0%BB_%D0%B0%D1%80%D0%BC%D0%B8%D0%B8_%D0%9D.%D0%A4._%D0%92%D0%B0%D1%82%D1%83%D1%82%D0%B8%D0%BD.jpg"
   },
   {
    "typ": "obiekt",
@@ -3427,7 +3664,8 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "6 listopada 1943",
-   "wazna": true
+   "wazna": true,
+   "efekt": "czolgi"
   },
   {
    "typ": "obiekt",
@@ -3437,9 +3675,10 @@
    "zoom": 8.2,
    "kalendarz": "12 listopada 1943",
    "portret": "studio/kroniki/media/portret-manstein.jpg",
-   "portretPodpis": "gen. Erich von Manstein",
+   "portretPodpis": "feldm. Erich von Manstein",
    "portretZrodlo": "autor nieznany, Bundesarchiv Bild 183-H01757 · Wikimedia Commons, CC BY-SA 3.0 DE (kadr)",
-   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H01757,_Erich_von_Manstein.jpg"
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H01757,_Erich_von_Manstein.jpg",
+   "zeton": "czolg"
   },
   {
    "typ": "obiekt",
@@ -3447,7 +3686,12 @@
    "tekst": "Homel jest pierwszym dużym miastem Białorusi odebranym Niemcom.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "26 listopada 1943"
+   "kalendarz": "26 listopada 1943",
+   "licznik": {
+    "do": 15000,
+    "przed": "mniej niż",
+    "opis": "mieszkańców zostaje w zrujnowanym mieście"
+   }
   },
   {
    "typ": "obiekt",
@@ -3456,7 +3700,20 @@
    "kamera": true,
    "zoom": 5,
    "kalendarz": "28 listopada 1943",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum",
+   "portret": "studio/kroniki/media/portret-roosevelt.jpg",
+   "portretPodpis": "prezydent Franklin D. Roosevelt",
+   "portretZrodlo": "Leon Perskie · Wikimedia Commons, CC BY 2.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:FDR_1944_Color_Portrait.jpg"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/teheran-1943.jpg",
+   "tytul": "„Wielka Trójka” w Teheranie",
+   "podpis": "Stalin, Roosevelt i Churchill, 1943 r.",
+   "zrodlo": "armia USA · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Teheran_conference-1943.jpg"
   },
   {
    "typ": "obiekt",
@@ -3464,7 +3721,8 @@
    "tekst": "W Wigilię rusza nowe natarcie.",
    "kamera": true,
    "zoom": 8.2,
-   "kalendarz": "24 grudnia 1943"
+   "kalendarz": "24 grudnia 1943",
+   "zeton": "czolg"
   },
   {
    "typ": "obiekt",
@@ -3486,6 +3744,91 @@
     "Dalej | Do dawnej granicy Polski zostaje niecałe sto kilometrów"
    ],
    "kalendarz": false
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Armia Czerwona idzie na zachód",
+   "punkty": [
+    "27 I 1944 | Koniec blokady Leningradu",
+    "V 1944 | Armia Czerwona odbija Krym",
+    "VI 1944 | Zaczyna się operacja „Bagration” na Białorusi",
+    "VII 1944 | Front dochodzi do Wisły"
+   ],
+   "tekst": "Od Kurska Niemcy na wschodzie już tylko się bronią.",
+   "zrodlo": "opisy wydarzeń w tej i następnych kronikach serii",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
+   "wazna": true
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Co zrobił Paulus dzień po awansie na feldmarszałka?",
+     "odpowiedzi": [
+      "Uciekł samolotem",
+      "Poszedł do niewoli",
+      "Przebił się z kotła"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Z około 91 tysięcy jeńców do domu wróciło tylko około 6 tysięcy."
+    },
+    {
+     "pytanie": "Kto zamordował polskich oficerów w Katyniu?",
+     "odpowiedzi": [
+      "NKWD",
+      "Gestapo",
+      "Wehrmacht"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Stało się to w 1940 r. Moskwa zaprzeczała do 1990 r."
+    },
+    {
+     "pytanie": "Dlaczego Niemcy nie zaskoczyli nikogo pod Kurskiem?",
+     "odpowiedzi": [
+      "Zaatakowali w grudniu",
+      "Napisali o tym w gazecie",
+      "Wywiad radziecki znał ich plan"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Obrońcy mieli czas wykopać osiem pasów okopów."
+    },
+    {
+     "pytanie": "Co wydarzyło się 10 lipca 1943 r., kilka dni przed przerwaniem „Cytadeli”?",
+     "odpowiedzi": [
+      "Alianci wylądowali na Sycylii",
+      "Padł Leningrad",
+      "Zmarł Roosevelt"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Hitler przerwał bitwę 13 lipca."
+    },
+    {
+     "pytanie": "Gdzie po raz pierwszy walczyła Dywizja Kościuszkowska?",
+     "odpowiedzi": [
+      "Pod Kurskiem",
+      "Pod Lenino",
+      "Pod Kijowem"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "W październiku 1943 r. straciła tam około jednej czwartej żołnierzy."
+    },
+    {
+     "pytanie": "Co ustalono w Teheranie bez udziału Polaków?",
+     "odpowiedzi": [
+      "Kształt Afryki",
+      "Pokój z Japonią",
+      "Zarys nowych granic Polski"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Rozmawiali Stalin, Roosevelt i Churchill."
+    }
+   ]
   },
   {
    "typ": "plansza",

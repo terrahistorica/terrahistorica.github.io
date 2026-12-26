@@ -217,6 +217,7 @@ Wartość z kolumny **Klucz** wpisujesz w polu `"symbol"`. W edytorze te same sy
 | `gazeta` | Prasa / komunikat | gazeta: prasa, komunikat prasowy, propaganda, ogłoszenie |
 | `tlum` | Wiec / manifestacja / strajk | tłum: wiec, manifestacja, strajk, protest, zgromadzenie |
 | `moneta` | Finanse / reparacje | moneta: finanse, pożyczka, reparacje, waluta, pomoc finansowa |
+| `teczka` | Teczka | teczka z dokumentami: punkty warstwy „Teczki” z Archiwum |
 | `glob` | Organizacja międzynarodowa | globus: Liga Narodów, ONZ, polityka światowa, konferencja międzynarodowa |
 | `rozkaz` | Dekret / rozkaz / ustawa | dokument z pieczęcią: dekret, rozkaz, ustawa, nakaz, decyzja władz |
 | `zerwanie` | Zerwanie umowy / wypowiedzenie | kartka przerwana na pół: zerwanie traktatu, wypowiedzenie paktu lub deklaracji (np. przez Hitlera) |

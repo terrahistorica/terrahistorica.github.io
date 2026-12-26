@@ -106,3 +106,44 @@ południe Francji i strefa włoska (10), El Oro (31). W rozdziałach 5, 15, 26, 
 - natarć, które się nie udały albo dały teren tylko na chwilę (np. Charków w maju 1942, Kursk, Bzura, Saara),
 - lotów, rejsów, ewakuacji i przerzutów wojsk,
 - ruchów poza terenem danego frontu (np. Wyspy Owcze) i wejść do stref okupacyjnych po wojnie.
+
+## Front w seriach „I Wojna Światowa” i „Zimna wojna” (25 grudnia 2026)
+
+Wszystkie 18 frontów jest **policzonych** z dat zajęcia miast, a nie odrysowanych z map. W kronice mają dopisek „linia przybliżona”.
+
+| Seria | Rozdziały (numery z projektu) | Dane frontu (`wspolne/kronika/front-….json`) |
+|---|---|---|
+| I Wojna Światowa | 123–129 front zachodni | `i-wojna-zachod` |
+| I Wojna Światowa | 130–133 front wschodni | `i-wojna-wschod` |
+| I Wojna Światowa | 134, 138 Serbia i Macedonia | `i-wojna-balkany` |
+| I Wojna Światowa | 135–136 Włochy | `i-wojna-wlochy` |
+| I Wojna Światowa | 137 Rumunia | `i-wojna-rumunia` |
+| I Wojna Światowa | 140–142 Kaukaz, Mezopotamia, Palestyna | `i-wojna-bliski-wschod` |
+| Zimna wojna | 45 wojna polsko-bolszewicka | `polska-1919` |
+| Zimna wojna | 52, 54 wojna domowa w Rosji | `rosja-1918` |
+| Zimna wojna | 64–66 wojna domowa w Chinach | `chiny-1946` |
+| Zimna wojna | 72–74 Korea | `korea` |
+| Zimna wojna | 88 Wietnam 1975 | `wietnam-1975` |
+| Zimna wojna | 92 Izrael 1948 | `izrael-1948` |
+| Zimna wojna | 94, 96, 97 wojny Izraela 1956–1973 | `izrael-1956-1973` |
+| Zimna wojna | 102–103 Irak i Iran | `irak-iran` |
+| Zimna wojna | 105–106 Kuwejt | `kuwejt-1990` |
+| Zimna wojna | 115 Irak 2003 | `irak-2003` |
+| Zimna wojna | 118 Państwo Islamskie | `panstwo-islamskie` |
+| Zimna wojna | 119 Syria 2024 | `syria-2024` |
+
+Bez frontu są rozdziały o polityce, zamachach, partyzantce, wojnie na morzu i w powietrzu oraz o zapleczu. W miastach linia jest
+najdokładniejsza, a na pustyni i w górach może się mylić o dziesiątki kilometrów.
+
+## Puste kółka na froncie (26 grudnia 2026)
+
+- **Wszystkie kroniki z frontem:** plan frontu ma na końcu porządki (`wspolne/kronika/kronika-porzadki-frontu.js`). Fałszywe dziury i oderwane skrawki znikają. Kocioł widać w czasie walk, a oblężone miasto do dnia zajęcia.
+- **Barbarossa, scena 104:** skraj Karelii pojawiał się przy kontrofensywie pod Tichwinem. Teraz wchodzi dopiero w scenach 121–124, razem z Finami.
+- **Poprawione dane:**
+
+| Plik | Co było źle | Co jest |
+|---|---|---|
+| `front-1941.json` | przy granicy z 1941 r. miejsca „zajęte” dopiero po 50–190 dniach i przypadkowe utraty | data zajęcia taka jak w okolicy, bez utrat; kocioł pod Białymstokiem do 3 lipca |
+| `front-1941.json` | – | nowe pole `spoznienie`: linia z mapy może być do 25 dni późniejsza niż koniec opowieści o rejonie |
+| `front-1943.json` | okolice Jejska znów zajęte latem 1943 r. | wyzwolone na stałe w lutym 1943 r. |
+| `front-1944-wschod.json` | skrawki pod Ładogą, Oranienbaumem, na Tamanie i w Kerczu niemieckie do końca 1944 r. | utracone w dniu wyzwolenia (styczeń 1944, jesień 1943, 11 kwietnia 1944) |

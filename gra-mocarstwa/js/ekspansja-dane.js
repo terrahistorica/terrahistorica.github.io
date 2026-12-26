@@ -20,7 +20,11 @@
     kosmos: { nazwa: 'Kosmos', ikona: '🚀', od: 1960, temat: 'kosmos', poziomy: ['', 'lądownik', 'baza księżycowa', 'osada księżycowa'], powody: ['Spór o granicę strefy na Księżycu', 'Niebezpieczne zbliżenie statków'] },
     antarktyda: { nazwa: 'Antarktyda', ikona: '🐧', od: 1960, temat: 'antarktyda', poziomy: ['', 'obóz badawczy', 'stacja badawcza', 'wielka stacja badawcza'], powody: ['Spór o granicę strefy na lodzie', 'Zatrzymany konwój z zaopatrzeniem'] },
     budowy: { nazwa: 'Tamy i pustynie', ikona: '🏗️', od: 1945, temat: 'budowy', poziomy: ['', 'mała elektrownia słoneczna', 'elektrownia słoneczna', 'wielka elektrownia słoneczna'], powody: ['Spór o granicę budowy', 'Zatrzymani inżynierowie'] },
-    cyber: { nazwa: 'Cyberprzestrzeń', ikona: '💻', od: 2000, temat: 'cyber', poziomy: ['', 'węzeł sieci', 'sieć regionalna', 'wielka sieć'], powody: ['Podsłuch w cudzej sieci', 'Wyciek danych'] }
+    cyber: { nazwa: 'Cyberprzestrzeń', ikona: '💻', od: 2000, temat: 'cyber', poziomy: ['', 'węzeł sieci', 'sieć regionalna', 'wielka sieć'], powody: ['Podsłuch w cudzej sieci', 'Wyciek danych'] },
+    dzungle: { nazwa: 'Dżungle i lasy', ikona: '🌴', od: 0, temat: 'dzungle', poziomy: ['', 'obóz w lesie', 'plantacja i laboratorium', 'wielki ośrodek leśny'], powody: ['Spór o granicę koncesji', 'Zatrzymani badacze'] },
+    gory: { nazwa: 'Wysokie góry', ikona: '⛰️', od: 0, temat: 'gory', poziomy: ['', 'obóz górski', 'kopalnia górska', 'górska twierdza'], powody: ['Strzały na przełęczy', 'Spór o granicę na lodowcu'] },
+    korytarze: { nazwa: 'Korytarze lądowe', ikona: '🚂', od: 0, temat: 'korytarze', poziomy: ['', 'pierwszy odcinek', 'czynny szlak', 'wielka magistrala'], powody: ['Zatrzymany pociąg', 'Uszkodzony odcinek szlaku'] },
+    kanaly: { nazwa: 'Kanały i cieśniny', ikona: '⚓', od: 0, temat: 'kanaly', poziomy: ['', 'stacja pilotów', 'port przeładunkowy', 'twierdza nad przejściem'], powody: ['Zatrzymany statek', 'Kolizja w wąskim przejściu'] }
   };
 
   // Regiony mórz: rządzi ten, kto ma na wyspach akwenu najwięcej (suma poziomów baz)
@@ -104,6 +108,7 @@
   const kabel = (nazwa, p) => ocean('Kable podmorskie', nazwa, p, 'kabel', { mod: { podatki: 0.012, zwiad: 0.012 } }, { kabel: true, jeden: true, koszt: 1.1, poziomy: ['', 'stacja kablowa', 'węzeł kablowy', 'centrum kablowe'] });
   const wiatr = (nazwa, p) => ocean('Wiatraki na morzu', nazwa, p, 'wiatr', { mod: { prad: 0.05, emisja: -0.02 } }, { od: 2000, koszt: 0.9, poziomy: ['', 'park wiatrowy', 'duży park wiatrowy', 'wielki park wiatrowy'] });
   const kopalnia = (nazwa, p, sur) => ocean('Kopalnie na dnie', nazwa, p, 'dno', { sur }, { od: 1960, dno: true, wyprawa: true, koszt: 1.3, poziomy: ['', 'odwiert próbny', 'kopalnia dna', 'wielka kopalnia dna'] });
+  const przyBrzegu = (nazwa, p) => ocean('Mangan przy brzegu', nazwa, p, 'dno', { sur: { mangan: 0.5 } }, { koszt: 0.9, poziomy: ['', 'pogłębiarka', 'kopalnia przybrzeżna', 'wielka kopalnia przybrzeżna'] });
   Object.assign(Z.SEKTORY, {
     lowNowaF: lowisko('Ławice Nowej Fundlandii', [45.4, -50.4], 2.4),
     lowPeru: lowisko('Wody Peru', [-13, -80.5], 2.6),
@@ -121,6 +126,11 @@
     kabelInd: kabel('Kabel Indie – Europa', [14, 63]),
     kabelPac: kabel('Kabel transpacyficzny', [39, -168]),
     kabelPol: kabel('Kabel południowy', [-12, -27]),
+    // mangan przy brzegu: dostępny we wszystkich epokach
+    brzegBlake: przyBrzegu('Płaskowyż Blake’a', [30.5, -77.5]),
+    brzegBotnia: przyBrzegu('Zatoka Botnicka', [62.6, 19.6]),
+    brzegNamibia: przyBrzegu('Wybrzeże Szkieletowe', [-21.5, 11.6]),
+    brzegIndie: przyBrzegu('Wybrzeże Malabarskie', [10.5, 74.2]),
     dnoClar: kopalnia('Strefa Clarion-Clipperton', [13, -138], { kobalt: 0.8, rzadkie: 0.4 }),
     dnoCook: kopalnia('Dno przy Wyspach Cooka', [-19, -160], { kobalt: 1 }),
     dnoInd: kopalnia('Basen Środkowoindyjski', [-16, 84], { kobalt: 0.5, rzadkie: 0.6 }),
@@ -159,7 +169,12 @@
   // Tamy (kraj = gospodarz, dol = kraje w dole rzeki; po dwa kody: 2026 i dawne scenariusze) i elektrownie słoneczne na pustyniach
   const tama = (nazwa, p, kraj, dol) => ({ o: 'budowy', grupa: 'Tamy na wielkich rzekach', nazwa, p, kraj, dol, znak: 'tama', tama: true, jeden: true, koszt: 1.2, kor: { mod: { prad: 0.08, podatki: 0.01 } }, poziomy: ['', 'mała tama', 'tama', 'wielka tama'] });
   const pustynia = (nazwa, p, ...kraj) => ({ o: 'budowy', grupa: 'Elektrownie słoneczne na pustyniach', nazwa, p, kraj, od: 2000, znak: 'slonce', miejsc: 3, koszt: 1, kor: { mod: { prad: 0.1, podatki: 0.006, emisja: -0.03 } } });
+  const solnisko = (nazwa, p, ...kraj) => ({ o: 'budowy', grupa: 'Lit ze słonych pustyń', nazwa, p, kraj, znak: 'rzadkie', miejsc: 3, koszt: 1, kor: { sur: { lit: 0.6 } }, poziomy: ['', 'zbiorniki solanki', 'zakład litu', 'wielki zakład litu'] });
   Object.assign(Z.SEKTORY, {
+    litUyuni: solnisko('Solnisko Uyuni', [-20.3, -66.6], 'BOL', '145'),
+    litAtakama: solnisko('Solnisko Atakama', [-27.2, -69.3], 'CHL', '155'),
+    litGobi: solnisko('Solniska Gobi', [45.6, 109.5], 'MNG', '712'),
+    litAfgan: solnisko('Solniska Sistanu', [31, 62.6], 'AFG', '700'),
     tamaNil: tama('Tama na Nilu', [10.6, 35.6], ['ETH', '530'], [['SDN', '625'], ['EGY', '651']]),
     tamaMekong: tama('Tama na Mekongu', [19.6, 101.6], ['LAO', '812'], [['KHM', '811'], ['VNM', '817']]),
     tamaParana: tama('Tama na Paranie', [-25.2, -55.2], ['PRY', '150'], [['ARG', '160']]),
@@ -187,6 +202,69 @@
     daneSzwecja: dane('Centrum danych pod kołem podbiegunowym', [67, 20]),
     daneSingapur: dane('Centrum danych w Singapurze', [1.4, 103.8])
   });
+  // Dżungle i lasy (kraj = gospodarz, potrzebne wpływy): rośliny na leki i kauczuk; prowadzący wybiera eksploatację albo ochronę (js/ekspansja-swiat.js)
+  const las = (nazwa, p, kor, ...kraj) => ({ o: 'dzungle', nazwa, p, kraj, las: true, miejsc: 3, znak: 'las', koszt: 0.9, kor });
+  // Wysokie góry: beryl, rzadkie złoża, obserwatoria, przełęcze; rzeki = regionalne wpływy dla prowadzącego
+  const szczyt = (nazwa, p, znak, kor, ...kraj) => ({ o: 'gory', nazwa, p, kraj, gora: true, miejsc: 3, znak, koszt: 1, kor });
+  // Korytarze lądowe: trasa = punkty na mapie; mniejsze kraje blisko trasy ulegają wpływom prowadzącego, a jemu tanieją kontrakty
+  const szlak = (nazwa, trasa, x) => Object.assign({ o: 'korytarze', nazwa, trasa, p: trasa[Math.floor(trasa.length / 2)], miejsc: 3, znak: 'szlak', koszt: 1.2, kor: { mod: { kontrakty: 0.03, podatki: 0.006, zaop: 0.02 } } }, x);
+  // Kanały i cieśniny: opłaty za przepływ; prowadzący może zamknąć przejście wrogowi
+  const przejscie = (nazwa, p, znak, x) => Object.assign({ o: 'kanaly', nazwa, p, przejscie: true, miejsc: 3, znak, koszt: 1.2, kor: { mod: { podatki: 0.012, sila_flota: 0.008 } } }, x);
+  Object.assign(Z.SEKTORY, {
+    lasAmazonia: las('Amazonia', [-4.6, -74.4], { mod: { ludnosc: 0.02 } }, 'PER', '135'),
+    lasOrinoko: las('Lasy Orinoko', [3.4, -65.6], { sur: { zelazo: 0.6 } }, 'VEN', '101'),
+    lasDarien: las('Lasy Darién', [7.9, -77.7], { mod: { ludnosc: 0.02 } }, 'PAN', '95'),
+    lasLiberia: las('Lasy Liberii', [6.4, -9.2], { sur: { zelazo: 0.5 } }, 'LBR', '450'),
+    lasSyjam: las('Lasy Tenasserimu', [12.6, 99.2], { sur: { rzadkie: 0.2 } }, 'THA', '800'),
+    lasKongo: las('Dorzecze Konga', [0.4, 22], { sur: { kobalt: 0.4 } }, 'COD', '490'),
+    lasGabon: las('Lasy Gabonu', [-0.6, 11.8], { sur: { ropa: 0.4 } }, 'GAB', '481'),
+    lasMadagaskar: las('Lasy Madagaskaru', [-17.4, 49], { mod: { nauka: 0.02 } }, 'MDG', '580'),
+    lasBorneo: las('Lasy Borneo', [4.4, 116], { sur: { gaz: 0.4 } }, 'MYS'),
+    lasGwinea: las('Lasy Nowej Gwinei', [-6.2, 143.4], { sur: { zloto: 0.15 } }, 'PNG'),
+    gorHimalaje: szczyt('Himalaje', [28.4, 84], 'gora', { mod: { nauka: 0.02, sila_wojsko: 0.008 } }, 'NPL', '790'),
+    gorBhutan: szczyt('Wschodnie Himalaje', [27.6, 90.4], 'gora', { mod: { prad: 0.03 } }, 'BTN', '760'),
+    gorTybet: szczyt('Wyżyna Tybetańska', [31.6, 88], 'rzadkie', { sur: { rzadkie: 0.4 } }, '711'),
+    gorAndy: szczyt('Andy Boliwijskie', [-16.6, -68], 'gora', { sur: { rzadkie: 0.4 } }, 'BOL', '145'),
+    gorEkwador: szczyt('Andy Równikowe', [-1.4, -78.6], 'badania', { mod: { nauka: 0.04 } }, 'ECU', '130'),
+    gorHindukusz: szczyt('Hindukusz', [35.6, 70.8], 'gora', { mod: { sila_wojsko: 0.015 } }, 'AFG', '700'),
+    gorEtiopia: szczyt('Wyżyna Abisyńska', [13, 38.4], 'gora', { sur: { zloto: 0.15 } }, 'ETH', '530'),
+    gorTienszan: szczyt('Tien-szan', [41.6, 75.4], 'rzadkie', { sur: { uran: 0.4 } }, 'KGZ'),
+    gorKaukaz: szczyt('Kaukaz', [42.9, 43.4], 'gora', { mod: { sila_wojsko: 0.015 } }, 'GEO'),
+    gorAtlas: szczyt('Atlas Wysoki', [31.2, -7.8], 'badania', { mod: { nauka: 0.04 } }, 'MAR', '600'),
+    szlSyberia: szlak('Kolej Transsyberyjska', [[55.8, 37.6], [56.8, 60.6], [55, 82.9], [52.3, 104.3], [43.1, 131.9]]),
+    szlKair: szlak('Kolej Kair – Kapsztad', [[30, 31.2], [15.6, 32.5], [0.3, 32.6], [-12.9, 28.6], [-33.9, 18.4]]),
+    szlPanam: szlak('Droga Panamerykańska', [[19.4, -99.1], [9, -79.5], [-0.2, -78.5], [-12, -77], [-33.4, -70.7]]),
+    szlSahara: szlak('Szlak przez Saharę', [[36.7, 3], [22.8, 5.5], [13.5, 2.1], [6.5, 3.4]]),
+    szlBagdad: szlak('Kolej Bagdadzka', [[41, 29], [37.9, 32.5], [36.2, 37.2], [33.3, 44.4], [30.5, 47.8]], { dopoki: 1959 }),
+    szlOrient: szlak('Orient Express', [[48.9, 2.3], [48.2, 16.4], [44.8, 20.5], [42.7, 23.3], [41, 29]], { dopoki: 1959 }),
+    szlPrzyjazn: szlak('Rurociąg Przyjaźń', [[53.2, 50.1], [52, 31], [52.5, 13.4]], { od: 1960, dopoki: 1999, kor: { mod: { kontrakty: 0.02, zuzycie: -0.03 }, sur: { ropa: 0.8 } } }),
+    szlJedwab: szlak('Nowy Jedwabny Szlak', [[34.3, 108.9], [43.2, 76.9], [41.3, 69.2], [35.7, 51.4], [41, 29]], { od: 2000 }),
+    szlPolPd: szlak('Korytarz Północ – Południe', [[55.8, 37.6], [40.4, 49.9], [35.7, 51.4], [27.2, 56.3], [19, 72.8]], { od: 2000 }),
+    szlLobito: szlak('Korytarz Lobito', [[-12.4, 13.5], [-11.7, 24.5], [-12.9, 28.6]], { od: 2000, kor: { mod: { kontrakty: 0.02, podatki: 0.004 }, sur: { kobalt: 0.4 } } }),
+    kanSuez: przejscie('Obsługa Kanału Sueskiego', [29.2, 33.6], 'kanal'),
+    kanPanama: przejscie('Obsługa Kanału Panamskiego', [8, -81.2], 'kanal'),
+    kanGibraltar: przejscie('Cieśnina Gibraltarska', [35.9, -5.8], 'ciesnina'),
+    kanBosfor: przejscie('Obsługa Bosforu', [42.2, 30.4], 'ciesnina'),
+    kanBab: przejscie('Porty przy Bab al-Mandab', [11.6, 44.8], 'ciesnina'),
+    kanOrmuz: przejscie('Porty przy Ormuzie', [25.2, 57.6], 'ciesnina'),
+    kanMalakka: przejscie('Porty przy Malakce', [4.4, 99.6], 'ciesnina'),
+    kanSund: przejscie('Cieśniny Duńskie', [56.4, 11.6], 'ciesnina'),
+    kanMagellan: przejscie('Cieśnina Magellana', [-53.4, -71.4], 'ciesnina', { koszt: 0.9 })
+  });
+  // surowce specjalne: każdy obszar daje swój (js/logika.js, SUROWCE z „spec”); hel-3 dopisuje js/ekspansja-wielka.js
+  const dajSur = (id, s, q) => { const S = Z.SEKTORY[id], k = S.kor = S.kor || {}; k.sur = Object.assign({}, k.sur, { [s]: q }); };
+  for (const [id, S] of Object.entries(Z.SEKTORY)) {
+    if (S.o === 'wyspy' && !S.sztuczna) dajSur(id, 'kauczuk', S.bezludna ? 0.2 : 0.3);
+    else if (S.o === 'bieguny') dajSur(id, 'nikiel', 0.6);
+    else if (S.o === 'arktyka') dajSur(id, 'nikiel', S.lod ? 0.5 : 0.35);
+    else if (S.o === 'grenlandia') dajSur(id, 'neodym', S.znak === 'rzadkie' ? 0.8 : 0.5);
+    else if (S.dno) dajSur(id, 'mangan', 0.8);
+    else if (S.znak === 'slonce') dajSur(id, 'lit', 0.3);
+    else if (S.o === 'antarktyda') { dajSur(id, 'iryd', 0.4); S.korSur = Object.assign({}, S.korSur, { iryd: 0.4 }); }   // iryd z meteorytów zbieranych na lodzie
+    else if (S.o === 'cyber') dajSur(id, 'dane', S.siec ? 0.4 : 0.8);
+    else if (S.las) { dajSur(id, 'rosliny', 0.6); dajSur(id, 'kauczuk', 0.25); }
+    else if (S.gora) dajSur(id, 'beryl', 0.6);
+  }
   // siła wszystkich korzyści naraz (jedna liczba do dostrajania całej ekspansji)
   Z.SILA_EKSPANSJI = 1.35;
   for (const S of Object.values(Z.SEKTORY)) for (const k of [S.kor && S.kor.mod, S.kor && S.kor.sur, S.korSur]) if (k) for (const x of Object.keys(k)) k[x] = Math.round(k[x] * Z.SILA_EKSPANSJI * 1000) / 1000;

@@ -25,20 +25,10 @@
    "tytul": "gen. Douglas MacArthur",
    "szukaj": "Douglas MacArthur 1944",
    "kroki": [
-    "w24-1-1"
+    "w24-1-1a"
    ],
-   "id": "m1"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "michal",
-   "tytul": "król Michał I",
-   "szukaj": "Michael I of Romania 1944",
-   "kroki": [
-    "w24-1-1b",
-    "w24-5-4b"
-   ],
-   "id": "m2"
+   "id": "m1",
+   "gotowe": "studio/kroniki/media/portret-macarthur.jpg"
   },
   {
    "rodzaj": "portret",
@@ -48,7 +38,8 @@
    "kroki": [
     "w24-4-1"
    ],
-   "id": "m3"
+   "id": "m3",
+   "gotowe": "studio/kroniki/media/portret-slim.jpg"
   },
   {
    "rodzaj": "portret",
@@ -58,7 +49,8 @@
    "kroki": [
     "w24-4-5"
    ],
-   "id": "m4"
+   "id": "m4",
+   "gotowe": "studio/kroniki/media/portret-aungsan.jpg"
   },
   {
    "rodzaj": "portret",
@@ -68,7 +60,8 @@
    "kroki": [
     "w24-7-1"
    ],
-   "id": "m5"
+   "id": "m5",
+   "gotowe": "studio/kroniki/media/portret-konoe.jpg"
   },
   {
    "rodzaj": "portret",
@@ -78,7 +71,8 @@
    "kroki": [
     "w24-2-1"
    ],
-   "id": "m6"
+   "id": "m6",
+   "gotowe": "studio/kroniki/media/portret-kuribayashi.jpg"
   },
   {
    "rodzaj": "portret",
@@ -86,19 +80,10 @@
    "tytul": "gen. Curtis LeMay",
    "szukaj": "Curtis LeMay 1945",
    "kroki": [
-    "w24-3-1"
+    "w24-3-1b"
    ],
-   "id": "m7"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "leopold3",
-   "tytul": "król Leopold III",
-   "szukaj": "Leopold III of Belgium",
-   "kroki": [
-    "w24-2-2a"
-   ],
-   "id": "m8"
+   "id": "m7",
+   "gotowe": "studio/kroniki/media/portret-lemay.jpg"
   },
   {
    "rodzaj": "portret",
@@ -108,7 +93,8 @@
    "kroki": [
     "w24-2-2"
    ],
-   "id": "m9"
+   "id": "m9",
+   "gotowe": "studio/kroniki/media/portret-ushijima.jpg"
   },
   {
    "rodzaj": "portret",
@@ -118,7 +104,8 @@
    "kroki": [
     "w24-6-2"
    ],
-   "id": "m10"
+   "id": "m10",
+   "gotowe": "studio/kroniki/media/portret-stalin.jpg"
   },
   {
    "rodzaj": "portret",
@@ -128,7 +115,8 @@
    "kroki": [
     "w24-6-4"
    ],
-   "id": "m11"
+   "id": "m11",
+   "gotowe": "studio/kroniki/media/portret-mao.jpg"
   },
   {
    "rodzaj": "portret",
@@ -138,7 +126,8 @@
    "kroki": [
     "w24-6-5"
    ],
-   "id": "m12"
+   "id": "m12",
+   "gotowe": "studio/kroniki/media/portret-czang.jpg"
   },
   {
    "rodzaj": "portret",
@@ -148,7 +137,8 @@
    "kroki": [
     "w24-7-5"
    ],
-   "id": "m13"
+   "id": "m13",
+   "gotowe": "studio/kroniki/media/portret-molotow.jpg"
   },
   {
    "rodzaj": "portret",
@@ -158,7 +148,8 @@
    "kroki": [
     "w24-7-6"
    ],
-   "id": "m14"
+   "id": "m14",
+   "gotowe": "studio/kroniki/media/portret-suzuki.jpg"
   },
   {
    "rodzaj": "portret",
@@ -168,8 +159,19 @@
    "kroki": [
     "w24-7-10"
    ],
-   "id": "m15"
+   "id": "m15",
+   "gotowe": "studio/kroniki/media/portret-hirohito.jpg"
   }
+ ],
+ "slownik": [
+  "kapitulacja, kapitulacji | złożenie broni przez pokonane państwo lub wojsko",
+  "marines | amerykańska piechota morska",
+  "kamikaze | piloci, którzy ginęli, uderzając samolotem w okręt",
+  "pancernik, pancerniki | wielki okręt z grubym pancerzem i najcięższymi działami",
+  "lotniskowiec, lotniskowców | wielki okręt, z którego startują samoloty",
+  "monsun, deszczami | wiatr, który w Azji przynosi miesiące ulew",
+  "amfibie | pojazdy, które pływają i jeżdżą",
+  "neutralności | niemieszanie się do wojny"
  ],
  "wlasne": [
   {
@@ -1872,20 +1874,28 @@
    "id": "w24-1-1",
    "tekst": "Amerykanie lądują na tej samej plaży, na której trzy lata wcześniej lądowali Japończycy.",
    "kalendarz": "9 stycznia 1945",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
    "id": "w24-1-1a",
    "tekst": "MacArthur ponagla wszystkich. Boi się o jeńców zamkniętych w Manili.",
-   "kalendarz": "9 stycznia 1945"
+   "kalendarz": "9 stycznia 1945",
+   "zeton": "czolg",
+   "portret": "studio/kroniki/media/portret-macarthur.jpg",
+   "portretPodpis": "gen. Douglas MacArthur",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:MacArthur_Manila_(cropped2).jpg"
   },
   {
    "typ": "obiekt",
    "id": "w24-1-2",
    "tekst": "Komandosi czołgają się przez pole i w pół godziny uwalniają ponad 500 jeńców.",
    "kalendarz": "30 stycznia 1945",
-   "wazna": true
+   "wazna": true,
+   "efekt": "karabin"
   },
   {
    "typ": "obiekt",
@@ -1893,20 +1903,32 @@
    "tekst": "Druga grupa rusza na stolicę od południa.",
    "kamera": true,
    "zoom": 7.8,
-   "kalendarz": "31 stycznia 1945"
+   "kalendarz": "31 stycznia 1945",
+   "zeton": "ciezarowka"
   },
   {
    "typ": "obiekt",
    "id": "w24-1-3",
    "tekst": "Miesiąc walk o każdy dom. Japończycy mordują mieszkańców. Ginie około 100 tysięcy cywilów.",
    "kalendarz": "3 lutego 1945",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
    "id": "w24-1-4",
    "tekst": "Spadochroniarze lądują na szczycie twierdzy, którą Amerykanie musieli oddać w 1942 roku.",
-   "kalendarz": "16 lutego 1945"
+   "kalendarz": "16 lutego 1945",
+   "muzyka": "bitwa",
+   "nalot": {
+    "z": [
+     14,
+     119.8
+    ],
+    "ile": 3
+   },
+   "efekt": "samoloty"
   },
   {
    "typ": "obiekt",
@@ -1950,7 +1972,13 @@
    "id": "w24-4-1",
    "tekst": "Brytyjczycy przepływają rzekę szeroką na dwa kilometry tam, gdzie nikt się ich nie spodziewa.",
    "kalendarz": "9 stycznia 1945",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "odglosy": "morze",
+   "portret": "studio/kroniki/media/portret-slim.jpg",
+   "portretPodpis": "gen. William Slim",
+   "portretZrodlo": "brytyjskie Ministerstwo Informacji · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:FM_william_Slim.jpg"
   },
   {
    "typ": "obiekt",
@@ -2031,8 +2059,14 @@
    "tekst": "Czołgi nagle zjawiają się na tyłach. Japończycy tracą magazyny całej armii.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "28 lutego 1945",
-   "wazna": true
+   "kalendarz": "28 lutego – 4 marca 1945",
+   "wazna": true,
+   "efekt": "czolgi",
+   "licznik": {
+    "do": 2000,
+    "przed": "ponad",
+    "opis": "zabitych Japończyków w samym mieście"
+   }
   },
   {
    "typ": "zdjecie",
@@ -2046,7 +2080,7 @@
    "typ": "obiekt",
    "id": "w24-4-4",
    "tekst": "Pada stara stolica królów. Pałac w twierdzy płonie.",
-   "kalendarz": "8 marca 1945"
+   "kalendarz": "8–20 marca 1945"
   },
   {
    "typ": "obiekt",
@@ -2055,13 +2089,28 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "27 marca 1945",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-aungsan.jpg",
+   "portretPodpis": "Aung San",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Aung_San_color_portrait.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w24-4-6a",
    "tekst": "500 kilometrów w niecały miesiąc. Kto pierwszy: czołgi czy monsun?",
-   "kalendarz": "5 kwietnia 1945"
+   "kalendarz": "5 kwietnia 1945",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "22 kwietnia 1945",
+     "miejsce": "Toungoo",
+     "gdzie": [
+      18.94,
+      96.43
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2070,7 +2119,9 @@
    "kalendarz": "1 maja 1945",
    "przesuwaFront": "-japonia",
    "przesuwaOd": 0.85,
-   "szerokoscFrontu": 90
+   "szerokoscFrontu": 90,
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "zdjecie",
@@ -2117,13 +2168,25 @@
    "kamera": true,
    "zoom": 5,
    "kalendarz": "14 lutego 1945",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-konoe.jpg",
+   "portretPodpis": "premier Fumimaro Konoe",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Fumimaro_Konoe_suit.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w24-7-2",
    "tekst": "Tysiąc samolotów z lotniskowców atakuje okolice Tokio.",
-   "kalendarz": "16 lutego 1945"
+   "kalendarz": "16 lutego 1945",
+   "nalot": {
+    "z": [
+     33,
+     142.5
+    ],
+    "ile": 6
+   },
+   "efekt": "samoloty"
   },
   {
    "typ": "obiekt",
@@ -2132,7 +2195,26 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "19 lutego 1945",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal",
+   "odglosy": "morze",
+   "licznik": {
+    "do": 216,
+    "opis": "tylko tylu Japończyków trafia do niewoli marines"
+   },
+   "portret": "studio/kroniki/media/portret-kuribayashi.jpg",
+   "portretPodpis": "gen. Tadamichi Kuribayashi",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Tadamichi_Kuribayashi.jpg"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/iwo-jima-flaga-1945.jpg",
+   "tytul": "Flaga na górze Suribachi",
+   "podpis": "23 lutego 1945 r. To druga flaga wciągnięta tam tego dnia.",
+   "zrodlo": "Joe Rosenthal · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Raising_the_Flag_on_Iwo_Jima,_larger_-_edit1.jpg"
   },
   {
    "typ": "zdjecie",
@@ -2190,7 +2272,21 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "9 marca 1945",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     32,
+     142
+    ],
+    "ile": 6
+   },
+   "efekt": "syrena",
+   "muzyka": "zalobna",
+   "licznik": {
+    "do": 267171,
+    "opis": "spalonych budynków"
+   }
   },
   {
    "typ": "zdjecie",
@@ -2198,13 +2294,27 @@
    "tytul": "Spalona dzielnica Tokio",
    "podpis": "Ryogoku po nalotach, 1945 r. Zostały tylko betonowe domy.",
    "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
-   "link": "https://commons.wikimedia.org/wiki/File:Wartime_Ryogoku%2C_1945.jpg"
+   "link": "https://commons.wikimedia.org/wiki/File:Wartime_Ryogoku%2C_1945.jpg",
+   "muzyka": "napiecie"
   },
   {
    "typ": "obiekt",
    "id": "w24-3-1b",
    "tekst": "W dziesięć dni płoną trzy kolejne wielkie miasta. Naloty kończą się, bo brakuje bomb.",
-   "kalendarz": "11 marca 1945"
+   "kalendarz": "11–19 marca 1945",
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     32.5,
+     138
+    ],
+    "ile": 6
+   },
+   "efekt": "syrena",
+   "portret": "studio/kroniki/media/portret-lemay.jpg",
+   "portretPodpis": "gen. Curtis LeMay",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Curtis_LeMay_(USAF).jpg"
   },
   {
    "typ": "obiekt",
@@ -2237,14 +2347,22 @@
    "kamera": true,
    "zoom": 5.8,
    "kalendarz": "18 marca 1945",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
    "id": "w24-3-2",
    "tekst": "Miny zrzucane z bombowców zamykają porty. Operacja nosi nazwę „Głód”.",
    "kalendarz": "27 marca 1945",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "morze",
+   "licznik": {
+    "do": 12000,
+    "przed": "ponad",
+    "opis": "min do połowy sierpnia"
+   }
   },
   {
    "typ": "wyczysc",
@@ -2261,6 +2379,35 @@
    "muzyka": "bitwa"
   },
   {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Ostatnie wielkie bitwy: dowódcy",
+   "podtytul": "luty – czerwiec 1945 r.",
+   "kolumny": [
+    {
+     "nazwa": "USA",
+     "flaga": "us48",
+     "wiersze": [
+      "Flota | adm. Raymond Spruance",
+      "Iwo Jima, marines | gen. Holland Smith",
+      "Okinawa, 10. Armia | gen. Simon Buckner",
+      "Bombowce B-29 | gen. Curtis LeMay"
+     ]
+    },
+    {
+     "nazwa": "Japonia",
+     "flaga": "jp",
+     "wiersze": [
+      "Iwo Jima | gen. Tadamichi Kuribayashi",
+      "Okinawa, 32. Armia | gen. Mitsuru Ushijima",
+      "Sztab obrony Okinawy | Isamu Cho"
+     ]
+    }
+   ],
+   "zrodlo": "U.S. Army Center of Military History; National WWII Museum, New Orleans",
+   "kalendarz": false
+  },
+  {
    "typ": "kamera",
    "srodek": [
     26.4,
@@ -2273,13 +2420,17 @@
    "typ": "obiekt",
    "id": "w24-2-2a",
    "tekst": "Amerykanie zdobywają wysepki i znajdują setki łodzi dla samobójców.",
-   "kalendarz": "26 marca 1945"
+   "kalendarz": "26 marca 1945",
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
    "id": "w24-2-2b",
    "tekst": "W prima aprilis 60 tysięcy ludzi schodzi na ląd prawie bez strzału. Wróg czeka na południu.",
-   "kalendarz": "1 kwietnia 1945"
+   "kalendarz": "1 kwietnia 1945",
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "zdjecie",
@@ -2294,14 +2445,35 @@
    "id": "w24-2-2",
    "tekst": "Prawie trzy miesiące walk w deszczu i błocie. Ginie ponad 200 tysięcy ludzi, bardzo wielu cywilów.",
    "kalendarz": "1 kwietnia 1945",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal",
+   "odglosy": "deszcz",
+   "portret": "studio/kroniki/media/portret-ushijima.jpg",
+   "portretPodpis": "gen. Mitsuru Ushijima",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Mitsuru_Ushijima.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w24-2-2c",
    "tekst": "Setki samolotów naraz spadają na okręty. Tak będzie jeszcze dziewięć razy.",
    "kalendarz": "6 kwietnia 1945",
-   "wazna": true
+   "wazna": true,
+   "nalot": {
+    "z": [
+     29.5,
+     130
+    ],
+    "ile": 6
+   },
+   "efekt": "samoloty",
+   "odglosy": "morze",
+   "licznik": {
+    "do": 4900,
+    "przed": "ponad",
+    "opis": "marynarzy USA ginie w całej kampanii"
+   }
   },
   {
    "typ": "zdjecie",
@@ -2318,7 +2490,13 @@
    "kamera": true,
    "zoom": 6,
    "kalendarz": "7 kwietnia 1945",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch",
+   "odglosy": "morze",
+   "licznik": {
+    "do": 269,
+    "opis": "ocalałych z 3332 ludzi na „Yamato”"
+   }
   },
   {
    "typ": "zdjecie",
@@ -2387,7 +2565,11 @@
    "kamera": true,
    "zoom": 4.2,
    "kalendarz": "11 lutego 1945",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-stalin.jpg",
+   "portretPodpis": "Józef Stalin",
+   "portretZrodlo": "zbiory Biblioteki F. D. Roosevelta · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:StalinCropped1943.jpg"
   },
   {
    "typ": "kamera",
@@ -2404,7 +2586,8 @@
    "tekst": "W jedną noc Japończycy aresztują Francuzów i przejmują całe Indochiny.",
    "kamera": false,
    "kalendarz": "9 marca 1945",
-   "wazna": true
+   "wazna": true,
+   "efekt": "karabin"
   },
   {
    "typ": "obiekt",
@@ -2429,7 +2612,8 @@
    "kamera": true,
    "zoom": 6,
    "kalendarz": "9 kwietnia 1945",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria"
   },
   {
    "typ": "obiekt",
@@ -2437,7 +2621,11 @@
    "tekst": "Mao zostaje niekwestionowanym przywódcą partii, która ma już ponad milion członków.",
    "kamera": true,
    "zoom": 5.4,
-   "kalendarz": "23 kwietnia 1945"
+   "kalendarz": "23 kwietnia 1945",
+   "portret": "studio/kroniki/media/portret-mao.jpg",
+   "portretPodpis": "Mao Zedong",
+   "portretZrodlo": "Chen Zhengqing · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Mao_Tse_Tung.jpg"
   },
   {
    "typ": "obiekt",
@@ -2445,7 +2633,11 @@
    "tekst": "Partia Czanga też ma zjazd. Obiecuje konstytucję i szykuje się do starcia z komunistami.",
    "kamera": true,
    "zoom": 5.2,
-   "kalendarz": "5 maja 1945"
+   "kalendarz": "5 maja 1945",
+   "portret": "studio/kroniki/media/portret-czang.jpg",
+   "portretPodpis": "Czang Kaj-szek",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Chiang_Kai-shek%EF%BC%88%E8%94%A3%E4%B8%AD%E6%AD%A3%EF%BC%89.jpg"
   },
   {
    "typ": "obiekt",
@@ -2456,7 +2648,13 @@
    "kalendarz": "5 maja 1945",
    "przesuwaFront": "-japonia",
    "przesuwaOd": 0.92,
-   "szerokoscFrontu": 80
+   "szerokoscFrontu": 80,
+   "zeton": "okret",
+   "odglosy": "morze",
+   "licznik": {
+    "do": 225,
+    "opis": "zabitych Australijczyków"
+   }
   },
   {
    "typ": "kamera",
@@ -2500,7 +2698,9 @@
    "kalendarz": "4 czerwca 1945",
    "przesuwaFront": "-japonia",
    "przesuwaOd": 0.88,
-   "szerokoscFrontu": 90
+   "szerokoscFrontu": 90,
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -2519,7 +2719,9 @@
    "kalendarz": "26 czerwca 1945",
    "przesuwaFront": "-japonia",
    "przesuwaOd": 0.9,
-   "szerokoscFrontu": 90
+   "szerokoscFrontu": 90,
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "wyczysc",
@@ -2551,7 +2753,11 @@
    "kamera": true,
    "zoom": 3.8,
    "kalendarz": "5 kwietnia 1945",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-molotow.jpg",
+   "portretPodpis": "Wiaczesław Mołotow",
+   "portretZrodlo": "G. Weil, TASS · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:V.M._Molotov_TASS_Portrait_Trim_Edit.jpg"
   },
   {
    "typ": "obiekt",
@@ -2560,7 +2766,11 @@
    "kamera": true,
    "zoom": 5,
    "kalendarz": "7 kwietnia 1945",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-suzuki.jpg",
+   "portretPodpis": "premier Kantaro Suzuki",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Kantaro_Suzuki_c._1944.jpg"
   },
   {
    "typ": "obiekt",
@@ -2568,7 +2778,16 @@
    "tekst": "Płoną resztki stolicy i część pałacu cesarza.",
    "kamera": true,
    "zoom": 6,
-   "kalendarz": "24 maja 1945"
+   "kalendarz": "24 maja 1945",
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     33.5,
+     141.5
+    ],
+    "ile": 6
+   },
+   "efekt": "syrena"
   },
   {
    "typ": "zdjecie",
@@ -2582,7 +2801,20 @@
    "typ": "obiekt",
    "id": "w24-7-8",
    "tekst": "W ciągu jednego przedpołudnia płonie jedna trzecia wielkiego miasta portowego.",
-   "kalendarz": "29 maja 1945"
+   "kalendarz": "29 maja 1945",
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     33.5,
+     141
+    ],
+    "ile": 5
+   },
+   "licznik": {
+    "do": 3649,
+    "przed": "co najmniej",
+    "opis": "zabitych według policji"
+   }
   },
   {
    "typ": "obiekt",
@@ -2591,7 +2823,11 @@
    "kamera": true,
    "zoom": 5,
    "kalendarz": "8 czerwca 1945",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-hirohito.jpg",
+   "portretPodpis": "cesarz Hirohito",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Hirohito_in_dress_uniform.jpg"
   },
   {
    "typ": "obiekt",
@@ -2644,7 +2880,9 @@
    "id": "w24-3-3",
    "tekst": "Amerykańskie pancerniki podpływają pod brzeg i strzelają do hut. Nikt nie odpowiada.",
    "kalendarz": "14 lipca 1945",
-   "wazna": true
+   "wazna": true,
+   "efekt": "ostrzal",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -2652,7 +2890,15 @@
    "tekst": "Ostatnie duże okręty osiadają na dnie w swoim porcie. Nie miały paliwa, by wypłynąć.",
    "kamera": true,
    "zoom": 6,
-   "kalendarz": "24 lipca 1945"
+   "kalendarz": "24 lipca 1945",
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     32.5,
+     134
+    ],
+    "ile": 5
+   }
   },
   {
    "typ": "obiekt",
@@ -2670,14 +2916,97 @@
    "kamera": true,
    "zoom": 5,
    "kalendarz": "30 lipca 1945",
+   "wazna": true,
+   "efekt": "wybuch",
+   "odglosy": "morze",
+   "muzyka": "zalobna",
+   "licznik": {
+    "do": 879,
+    "opis": "zabitych z 1195 ludzi"
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Ostatnie dni",
+   "punkty": [
+    "6 VIII 1945 | Bomba atomowa niszczy Hiroszimę",
+    "9 VIII 1945 | ZSRR atakuje Mandżurię, druga bomba spada na Nagasaki",
+    "15 VIII 1945 | Cesarz ogłasza kapitulację",
+    "2 IX 1945 | Koniec drugiej wojny światowej"
+   ],
+   "tekst": "Do planowanego lądowania na wyspach japońskich nigdy nie dojdzie.",
+   "zrodlo": "opisy wydarzeń w tej i następnych kronikach serii",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
    "wazna": true
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Co utrwaliło słynne zdjęcie z góry Suribachi?",
+     "odpowiedzi": [
+      "Wybuch wulkanu",
+      "Podniesienie amerykańskiej flagi",
+      "Podpisanie pokoju"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "To Iwo Jima, 23 lutego 1945 r. Walki trwały jeszcze ponad miesiąc."
+    },
+    {
+     "pytanie": "Dlaczego nalot na Tokio w marcu 1945 r. zabił tak wielu ludzi?",
+     "odpowiedzi": [
+      "Bomby zapalające spadły na drewniane domy",
+      "Była to bomba atomowa",
+      "Zawaliły się wieżowce"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "W jedną noc zginęło około 100 tysięcy osób."
+    },
+    {
+     "pytanie": "Która bitwa była ostatnia i najkrwawsza na Pacyfiku?",
+     "odpowiedzi": [
+      "O Midway",
+      "O Guam",
+      "O Okinawę"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Zginęło ponad 200 tysięcy ludzi, bardzo wielu cywilów."
+    },
+    {
+     "pytanie": "Co robiła operacja „Głód”?",
+     "odpowiedzi": [
+      "Zamykała japońskie porty minami",
+      "Rozdawała ryż",
+      "Karmiła jeńców"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Statki nie mogły dowozić żywności i paliwa."
+    },
+    {
+     "pytanie": "Co przewoził krążownik „Indianapolis”, zanim zatonął?",
+     "odpowiedzi": [
+      "Złoto",
+      "Części bomby atomowej",
+      "Cesarza"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Rozbitków zaczęto ratować dopiero po czterech dniach."
+    }
+   ]
   },
   {
    "typ": "plansza",
    "styl": "napisy",
    "kalendarz": false,
    "wazna": true,
-   "czas": 20
+   "czas": 20,
+   "muzyka": "napiecie"
   }
  ]
 }

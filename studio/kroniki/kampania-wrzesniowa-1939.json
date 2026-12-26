@@ -1018,7 +1018,8 @@
    "zrodlo": "Wikiźródła, przemówienie Józefa Becka w Sejmie RP",
    "en": {
     "tekst": "We in Poland do not know the idea of peace at any price. There is only one thing in the life of men, nations and states that is beyond price. That thing is honour.",
-    "funkcja": "Minister of Foreign Affairs, speech in the Sejm (parliament)"
+    "funkcja": "Minister of Foreign Affairs, speech in the Sejm (parliament)",
+    "autor": "Józef Beck"
    }
   },
   {
@@ -1356,7 +1357,8 @@
    "zrodlo": "Wikiźródła, skan orędzia",
    "en": {
     "tekst": "Last night our age-old enemy began hostile operations against the Polish State. I declare this before God and history.",
-    "funkcja": "President of the Republic of Poland, proclamation"
+    "funkcja": "President of the Republic of Poland, proclamation",
+    "autor": "Ignacy Mościcki"
    }
   },
   {
@@ -1367,7 +1369,8 @@
    "tytul": "Niemcy podstępnie zaatakowali Polskę",
    "zrodlo": "„Kurjer Warszawski” nr 241, skan w Wikimedia Commons, domena publiczna",
    "en": {
-    "tytul": "Germans treacherously attack Poland"
+    "tytul": "Germans treacherously attack Poland",
+    "gazeta": "Kurjer Warszawski"
    }
   },
   {
@@ -1585,6 +1588,9 @@
     "daty": [
      {
       "miejsce": "Krojanty"
+     },
+     {
+      "miejsce": "Brda"
      }
     ],
     "portretPodpis": "Gen. Władysław Bortnowski"
@@ -1705,7 +1711,12 @@
    "wpis": "2.1.1b",
    "en": {
     "tytul": "The Corridor is cut",
-    "tekst": "On 3 September 4th and 3rd Armies link up. The Polish coast is cut off from the rest of the country."
+    "tekst": "On 3 September 4th and 3rd Armies link up. The Polish coast is cut off from the rest of the country.",
+    "daty": [
+     {
+      "miejsce": "Grudziądz"
+     }
+    ]
    }
   },
   {
@@ -1791,7 +1802,9 @@
     "tytul": "8th Army on the Prosna and Warta",
     "tekst": "About 180,000 soldiers cover the flank of 10th Army. On 5 September the Germans break through the Warta line near Sieradz.",
     "daty": [
-     null,
+     {
+      "miejsce": "Kępno"
+     },
      {
       "miejsce": "on the Warta"
      }
@@ -1827,7 +1840,12 @@
    "wpis": "2.1.1e",
    "en": {
     "tytul": "14th Army towards Kraków",
-    "tekst": "Gen. List's army attacks from Silesia and Slovakia. It is to encircle the Polish forces near Kraków."
+    "tekst": "Gen. List's army attacks from Silesia and Slovakia. It is to encircle the Polish forces near Kraków.",
+    "daty": [
+     {
+      "miejsce": "Kraków"
+     }
+    ]
    }
   },
   {
@@ -2131,7 +2149,8 @@
    "zrodlo": "„Express Poranny” nr 244, skan: Aw58, Wikimedia Commons, CC BY-SA 4.0",
    "en": {
     "tytul": "France and England at Poland's side",
-    "podtytul": "yesterday they entered the war against Germany"
+    "podtytul": "yesterday they entered the war against Germany",
+    "gazeta": "Express Poranny"
    }
   },
   {
@@ -2272,8 +2291,12 @@
     "tekst": "The ministries head for Lublin and General Headquarters for Brest. Mayor Starzyński stays in the capital.",
     "notatka": "Ask: should the authorities have stayed in the besieged capital? Collect arguments for and against.",
     "daty": [
-     null,
-     null,
+     {
+      "miejsce": "Lublin"
+     },
+     {
+      "miejsce": "Łuck"
+     },
      {
       "miejsce": "Krzemieniec (diplomats)"
      }
@@ -2310,7 +2333,12 @@
    "wpis": "2.1.1d",
    "en": {
     "tytul": "Breakthrough at Piotrków",
-    "tekst": "On 5 September Gen. Hoepner's tanks take Piotrków. The road to Warsaw is open."
+    "tekst": "On 5 September Gen. Hoepner's tanks take Piotrków. The road to Warsaw is open.",
+    "daty": [
+     {
+      "miejsce": "Piotrków"
+     }
+    ]
    }
   },
   {
@@ -2362,7 +2390,12 @@
    "wpis": "2.1.1a",
    "en": {
     "tytul": "Across the Narew at Różan",
-    "tekst": "On 6 September the Germans cross the Narew at Różan. Army Modlin falls back to the line of the Vistula and Narew."
+    "tekst": "On 6 September the Germans cross the Narew at Różan. Army Modlin falls back to the line of the Vistula and Narew.",
+    "daty": [
+     {
+      "miejsce": "Różan"
+     }
+    ]
    }
   },
   {
@@ -2469,7 +2502,12 @@
    "wpis": "2.1.1c",
    "en": {
     "tytul": "To Łódź and the Bzura",
-    "tekst": "On 8–9 September the Germans take Łódź. Their further advance exposes their northern flank."
+    "tekst": "On 8–9 September the Germans take Łódź. Their further advance exposes their northern flank.",
+    "daty": [
+     {
+      "miejsce": "Łódź"
+     }
+    ]
    }
   },
   {
@@ -2528,7 +2566,8 @@
    "en": {
     "funkcja": "historian, article on the IPN website “Przystanek Historia”",
     "tekst": "A French attack, even one meant only to relieve pressure, could have changed a great deal. The German covering forces would not have held back the offensive […].",
-    "zrodlo": "W. Suleja, “Wrzesień 1939 roku”, przystanekhistoria.pl, 9 September 2022; our translation"
+    "zrodlo": "W. Suleja, “Wrzesień 1939 roku”, przystanekhistoria.pl, 9 September 2022; our translation",
+    "autor": "Włodzimierz Suleja"
    }
   },
   {
@@ -2584,7 +2623,12 @@
    "wpis": "2.2.4",
    "en": {
     "tytul": "Towards Wizna",
-    "tekst": "Fighting at Wizna begins on 7 September. The main forces of the corps join in on 9 September."
+    "tekst": "Fighting at Wizna begins on 7 September. The main forces of the corps join in on 9 September.",
+    "daty": [
+     {
+      "miejsce": "Wizna"
+     }
+    ]
    }
   },
   {
@@ -2616,7 +2660,8 @@
    "zrodlo": "autor nieznany, Centralne Archiwum Wojskowe · Wikimedia Commons, domena publiczna",
    "en": {
     "podtytul": "captain, commander of the defence of Wizna",
-    "tekst": "He died on 10 September in a bunker at Góra Strękowa, unwilling to be taken prisoner."
+    "tekst": "He died on 10 September in a bunker at Góra Strękowa, unwilling to be taken prisoner.",
+    "tytul": "Władysław Raginis"
    }
   },
   {
@@ -2714,7 +2759,15 @@
    "wpis": "2.1.1e",
    "en": {
     "tytul": "Tarnów and Rzeszów",
-    "tekst": "The Germans enter Tarnów on 7 September and take Rzeszów on 9 September."
+    "tekst": "The Germans enter Tarnów on 7 September and take Rzeszów on 9 September.",
+    "daty": [
+     {
+      "miejsce": "Tarnów"
+     },
+     {
+      "miejsce": "Rzeszów"
+     }
+    ]
    }
   },
   {
@@ -2756,7 +2809,9 @@
     "tytul": "Across the San to Lwów",
     "tekst": "Mountain troops take Sanok and Sambor. On 12 September they drive into Lwów but are repelled.",
     "daty": [
-     null,
+     {
+      "miejsce": "San"
+     },
      {
       "miejsce": "near Lwów"
      }
@@ -2849,7 +2904,8 @@
    "zrodlo": "autor nieznany, Instytut Polski w Londynie · Wikimedia Commons, domena publiczna",
    "en": {
     "podtytul": "general, commander of Army Poznań",
-    "tekst": "He devised the attack on the Bzura. On 28 September he signed the surrender of Warsaw. He spent the war in German camps for officers."
+    "tekst": "He devised the attack on the Bzura. On 28 September he signed the surrender of Warsaw. He spent the war in German camps for officers.",
+    "tytul": "Tadeusz Kutrzeba"
    }
   },
   {
@@ -2939,7 +2995,9 @@
     "tytul": "The ring around Warsaw",
     "tekst": "On 15 September the Germans cut Warsaw off from the east. They will close the full ring after 20 September.",
     "daty": [
-     null,
+     {
+      "miejsce": "Bug"
+     },
      {
       "miejsce": "outskirts of Praga"
      }
@@ -3092,7 +3150,8 @@
    "razem": true,
    "dymek": false,
    "czas": 9,
-   "rysowanie": 4
+   "rysowanie": 4,
+   "zrodlo": "West Point, „Campaign in Poland, 1939”, mapa niemieckiego planu, domena publiczna"
   },
   {
    "typ": "linia",
@@ -3117,7 +3176,8 @@
    "razem": true,
    "dymek": false,
    "czas": 9,
-   "rysowanie": 2.4
+   "rysowanie": 2.4,
+   "zrodlo": "West Point, „Campaign in Poland, 1939”, mapa niemieckiego planu, domena publiczna"
   },
   {
    "typ": "linia",
@@ -3142,7 +3202,8 @@
    "razem": true,
    "dymek": false,
    "czas": 9,
-   "rysowanie": 2.4
+   "rysowanie": 2.4,
+   "zrodlo": "West Point, „Campaign in Poland, 1939”, mapa niemieckiego planu, domena publiczna"
   },
   {
    "typ": "linia",
@@ -3167,7 +3228,8 @@
    "razem": true,
    "dymek": false,
    "czas": 9,
-   "rysowanie": 2.4
+   "rysowanie": 2.4,
+   "zrodlo": "West Point, „Campaign in Poland, 1939”, mapa niemieckiego planu, domena publiczna"
   },
   {
    "typ": "linia",
@@ -3192,7 +3254,8 @@
    "razem": true,
    "dymek": false,
    "czas": 9,
-   "rysowanie": 2.4
+   "rysowanie": 2.4,
+   "zrodlo": "West Point, „Campaign in Poland, 1939”, mapa niemieckiego planu, domena publiczna"
   },
   {
    "typ": "linia",
@@ -3217,7 +3280,8 @@
    "razem": true,
    "dymek": false,
    "czas": 9,
-   "rysowanie": 2.4
+   "rysowanie": 2.4,
+   "zrodlo": "West Point, „Campaign in Poland, 1939”, mapa niemieckiego planu, domena publiczna"
   },
   {
    "typ": "linia",
@@ -3246,7 +3310,8 @@
    "razem": true,
    "dymek": false,
    "czas": 9,
-   "rysowanie": 2.4
+   "rysowanie": 2.4,
+   "zrodlo": "West Point, „Campaign in Poland, 1939”, mapa niemieckiego planu, domena publiczna"
   },
   {
    "typ": "linia",
@@ -3267,7 +3332,8 @@
    "razem": true,
    "dymek": false,
    "czas": 9,
-   "rysowanie": 2.4
+   "rysowanie": 2.4,
+   "zrodlo": "West Point, „Campaign in Poland, 1939”, mapa niemieckiego planu, domena publiczna"
   },
   {
    "typ": "zdjecie",
@@ -3369,8 +3435,12 @@
     "tytul": "The Bank of Poland's gold is evacuated",
     "tekst": "Buses carry the Bank of Poland's gold out of Warsaw. About 75 tonnes reach France by way of Romania, Turkey and Lebanon.",
     "daty": [
-     null,
-     null,
+     {
+      "miejsce": "Lublin"
+     },
+     {
+      "miejsce": "Łuck"
+     },
      {
       "miejsce": "Śniatyn"
      },
@@ -3456,7 +3526,8 @@
    "zrodlo": "„Kurjer Warszawski” nr 259, skan w Wikimedia Commons, domena publiczna",
    "en": {
     "tytul": "The eastern border violated",
-    "podtytul": "On the pretext of protecting the population, the Soviets break the non-aggression pact"
+    "podtytul": "On the pretext of protecting the population, the Soviets break the non-aggression pact",
+    "gazeta": "Kurjer Warszawski"
    }
   },
   {
@@ -3497,7 +3568,18 @@
    "wpis": "2.3.1b",
    "en": {
     "tytul": "5th Army of the Ukrainian Front in Volhynia",
-    "tekst": "The Red Army takes Równe on 17 September and then Łuck. On 21 September it takes Kowel."
+    "tekst": "The Red Army takes Równe on 17 September and then Łuck. On 21 September it takes Kowel.",
+    "daty": [
+     {
+      "miejsce": "Łuck"
+     },
+     {
+      "miejsce": "Włodzimierz"
+     },
+     {
+      "miejsce": "Kowel"
+     }
+    ]
    }
   },
   {
@@ -3812,7 +3894,15 @@
    "data": "17–22 września 1939 r.",
    "en": {
     "tytul": "6th Army of the Ukrainian Front advances on Lwów",
-    "tekst": "The Red Army enters Tarnopol on 17 September. On the night of 18–19 September its tanks attack Lwów."
+    "tekst": "The Red Army enters Tarnopol on 17 September. On the night of 18–19 September its tanks attack Lwów.",
+    "daty": [
+     {
+      "miejsce": "Tarnopol"
+     },
+     {
+      "miejsce": "Lwów"
+     }
+    ]
    }
   },
   {
@@ -3850,7 +3940,12 @@
    "wpis": "2.3.1a",
    "en": {
     "tytul": "The Belorussian Front advances on Grodno",
-    "tekst": "A tank corps and a cavalry corps move on Grodno. They attack the city on 20 September."
+    "tekst": "A tank corps and a cavalry corps move on Grodno. They attack the city on 20 September.",
+    "daty": [
+     {
+      "miejsce": "Grodno"
+     }
+    ]
    }
   },
   {
@@ -3890,7 +3985,8 @@
    "en": {
     "funkcja": "historian, article on the IPN website “Przystanek Historia”",
     "tekst": "In those few cases where the Poles put up stiff resistance, the pace of the Soviet offensive slackened and the Red Army suffered considerable losses.",
-    "zrodlo": "M. Szumiło, “Z bolszewikami nie walczyć…”, przystanekhistoria.pl, 16 September 2022; our translation"
+    "zrodlo": "M. Szumiło, “Z bolszewikami nie walczyć…”, przystanekhistoria.pl, 16 September 2022; our translation",
+    "autor": "Mirosław Szumiło"
    }
   },
   {
@@ -4095,7 +4191,8 @@
    "zrodlo": "Przystanek Historia (IPN)",
    "en": {
     "tekst": "I wanted Warsaw to be great. I believed that it would be great. […] And Warsaw is great.",
-    "funkcja": "Mayor of Warsaw, radio speech"
+    "funkcja": "Mayor of Warsaw, radio speech",
+    "autor": "Stefan Starzyński"
    }
   },
   {
@@ -5488,8 +5585,10 @@
     "podtytul": "area of Poland occupied by Germany and the USSR",
     "wykres": {
      "jednostka": "thousand km²"
-    }
-   }
+    },
+    "zrodlo": "calculated from the front lines shown in this chronicle (historical map)"
+   },
+   "zrodlo": "wyliczone z linii frontu pokazanych w tej kronice (mapa historyczna)"
   },
   {
    "typ": "plansza",
@@ -5581,7 +5680,8 @@
       "Tanks | 200–300 |"
      ],
      "uwaga": "Sources give different figures, so ranges are shown here."
-    }
+    },
+    "podtytul": "September and October 1939"
    }
   },
   {
@@ -5662,7 +5762,7 @@
     "9 września | Początek bitwy nad Bzurą",
     "17 września | Atak ZSRR",
     "28 września | Kapitulacja Warszawy",
-    "6 października | Koniec bitwy pod Kockiem"
+    "6 października | Kapitulacja pod Kockiem"
    ],
    "en": {
     "tytul": "What came first?",
@@ -5674,7 +5774,7 @@
      "9 September | The Battle of the Bzura begins",
      "17 September | The USSR attacks",
      "28 September | Warsaw surrenders",
-     "6 October | The Battle of Kock ends"
+     "6 October | Surrender near Kock"
     ]
    }
   },

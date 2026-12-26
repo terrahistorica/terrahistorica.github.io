@@ -1,0 +1,755 @@
+{
+  "id": "smiersz",
+  "tytul": "Smiersz",
+  "podtytul": "„Śmierć szpiegom”: służba, która podlegała tylko Stalinowi",
+  "data": "kwiecień 1943 – maj 1946",
+  "miejsce": "Moskwa i ziemie zajęte przez Armię Czerwoną",
+  "minuty": 8,
+  "ostrzezenie": "Ta teczka mówi wprost o egzekucjach i o zbrodni na cywilach.",
+  "obraz": {
+    "plik": "legitymacja.jpg",
+    "alt": "Pożółkła, naddarta kartka z maszynopisem po rosyjsku i nazwiskiem wpisanym fioletowym atramentem",
+    "podpis": "Zaświadczenie majora Michaiła Kazakowa ze Smiersza Frontu Stepowego, sierpień 1943 r. Daje mu prawo poruszać się w strefie frontu „o każdej porze doby”.{10}"
+  },
+  "wstep": [
+    "Berlin, maj 1945 roku. Sierżant Nikołaj Nikulin widzi, jak radziecki oficer wciąga do bramy krzyczącą Niemkę. Zwykły sierżant nie może rozkazywać oficerowi. Woła więc: „Dowódca pododdziału Smiersz (…) major Potapow! (…) Kru-gom! Marsz! Biegiem!”.{4}",
+    "Żadnego majora Potapowa nie było. Wystarczyło słowo. „Wszyscy zamieraliśmy ze strachu, kiedy je słyszeliśmy”, zapisał Nikulin.{4}"
+  ],
+  "przebieg": {
+    "tytul": "Trzy lata Smiersza",
+    "plansze": [
+      {
+        "id": "schemat",
+        "tytul": "Kto komu podlegał",
+        "opis": "Schemat: Stalin, pod nim Abakumow i centrala w Moskwie, niżej zarządy frontów, oddziały armii, dywizji i oficerowie w pułkach",
+        "uwaga": "Liczby funkcjonariuszy według regulaminu z 1943 r.{1}",
+        "schemat": [
+          {
+            "nazwa": "Józef Stalin",
+            "opis": "komisarz obrony",
+            "cel": true
+          },
+          {
+            "nazwa": "Wiktor Abakumow",
+            "opis": "centrala w Moskwie, 646 osób"
+          },
+          {
+            "nazwa": "Zarząd frontu",
+            "opis": "112–130 oficerów, 15 zarządów"
+          },
+          {
+            "nazwa": "Oddział armii",
+            "opis": "57 osób"
+          },
+          {
+            "nazwa": "Oddział dywizji",
+            "opis": "21 osób"
+          },
+          {
+            "nazwa": "Pułk",
+            "opis": "3 oficerów"
+          }
+        ]
+      },
+      {
+        "id": "front",
+        "tytul": "Od Moskwy po Berlin",
+        "opis": "Mapa Europy Środkowej i Wschodniej z miejscami opisanymi w teczce: Moskwa, Ostaszków, Białystok, Świękity, Budapeszt i Berlin",
+        "uwaga": "Granice z końca 1945 r. Linie łączą miejsca i nie pokazują dokładnej trasy.",
+        "obszar": [
+          9.5,
+          45.2,
+          42.5,
+          59.5
+        ],
+        "rok": 1945,
+        "kraj": 365,
+        "rzekiDo": 3,
+        "rzekiGlowne": [],
+        "trasy": [
+          {
+            "id": "ostaszkow",
+            "pogladowa": true,
+            "punkty": [
+              [
+                53.13,
+                23.16
+              ],
+              [
+                57.15,
+                33.1
+              ]
+            ]
+          },
+          {
+            "id": "budapeszt",
+            "pogladowa": true,
+            "punkty": [
+              [
+                47.5,
+                19.05
+              ],
+              [
+                55.75,
+                37.62
+              ]
+            ]
+          },
+          {
+            "id": "swiekity",
+            "pogladowa": true,
+            "punkty": [
+              [
+                54.03,
+                20.25
+              ],
+              [
+                53.26,
+                19.4
+              ],
+              [
+                55.75,
+                37.62
+              ]
+            ]
+          }
+        ],
+        "punkty": [
+          {
+            "nazwa": "Moskwa",
+            "lat": 55.75,
+            "lng": 37.62,
+            "podpis": "gora"
+          },
+          {
+            "nazwa": "Ostaszków",
+            "lat": 57.15,
+            "lng": 33.1,
+            "podpis": "gora"
+          },
+          {
+            "nazwa": "Białystok",
+            "lat": 53.13,
+            "lng": 23.16,
+            "podpis": "dol"
+          },
+          {
+            "nazwa": "Świękity",
+            "lat": 54.03,
+            "lng": 20.25,
+            "podpis": "gora"
+          },
+          {
+            "nazwa": "Budapeszt",
+            "lat": 47.5,
+            "lng": 19.05,
+            "podpis": "dol"
+          },
+          {
+            "nazwa": "Berlin",
+            "lat": 52.52,
+            "lng": 13.4,
+            "podpis": "gora"
+          }
+        ]
+      },
+      {
+        "id": "augustow",
+        "tytul": "Augustowszczyzna i Suwalszczyzna",
+        "opis": "Mapa okolic Puszczy Augustowskiej: Olecko, Suwałki, Giby, Augustów i Sokółka",
+        "uwaga": "Granice z końca 1945 r.",
+        "obszar": [
+          21.9,
+          53.25,
+          24.5,
+          54.42
+        ],
+        "rok": 1945,
+        "kraj": 290,
+        "rzekiDo": 10,
+        "rzekiGlowne": [],
+        "punkty": [
+          {
+            "nazwa": "Olecko",
+            "lat": 54.03,
+            "lng": 22.5,
+            "podpis": "gora"
+          },
+          {
+            "nazwa": "Suwałki",
+            "lat": 54.1,
+            "lng": 22.93,
+            "podpis": "gora"
+          },
+          {
+            "nazwa": "Giby",
+            "lat": 54.04,
+            "lng": 23.36,
+            "podpis": "prawo"
+          },
+          {
+            "nazwa": "Augustów",
+            "lat": 53.84,
+            "lng": 22.98,
+            "podpis": "dol"
+          },
+          {
+            "nazwa": "Sokółka",
+            "lat": 53.41,
+            "lng": 23.5,
+            "podpis": "gora"
+          }
+        ]
+      }
+    ],
+    "kroki": [
+      {
+        "kiedy": "kwiecień 1943",
+        "tytul": "Nazwa",
+        "plansza": "schemat",
+        "tekst": [
+          "Stalin wyjmuje kontrwywiad wojskowy spod NKWD i bierze go pod siebie.{1}{15}{16}{17} Projekt nosi nazwę „Smierinsz”, czyli „śmierć szpiegom zagranicznym”.{1}{15}{44} W ostatecznej wersji zostaje krótsze „śmierć szpiegom”: smiert’ szpionam, Smiersz.{1}{15}{16}",
+          "Według historyka z moskiewskiego muzeum Stalin sam wykreślił z nazwy słowo „niemieckim”. Miał powiedzieć, że walczyć trzeba będzie nie tylko z Niemcami.{2}"
+        ],
+        "obraz": {
+          "plik": "okladka.jpg",
+          "alt": "Czerwona okładka legitymacji z gwiazdą, sierpem i młotem i napisem „Smiersz” cyrylicą",
+          "podpis": "Okładka legitymacji centrali Smiersza z 1943 r.{10}"
+        }
+      },
+      {
+        "kiedy": "od kwietnia 1943",
+        "tytul": "Oficer, który nie słucha dowódcy",
+        "plansza": "schemat",
+        "tekst": [
+          "Tak opisuje to historyk Vadim Birstein: Smiersz ma swoich ludzi przy każdym pułku. Dowódca może się od nich dowiedzieć, co robią, ale rozkazy dostają tylko od własnych przełożonych.{1}",
+          "Resztę robią donosiciele. Według Nikity Pietrowa poprzednicy Smiersza zwerbowali w wojsku w półtora roku ponad milion informatorów.{3} „The Moscow Times” podaje, że później przypadał mniej więcej jeden na dziesięciu żołnierzy.{2}"
+        ]
+      },
+      {
+        "kiedy": "1943–1945",
+        "tytul": "Fałszywe meldunki",
+        "plansza": "front",
+        "punkty": [
+          "Moskwa"
+        ],
+        "tekst": [
+          "Smiersz łapie też prawdziwych agentów. Schwytany radiotelegrafista nadaje do Niemców dalej, tyle że pod dyktando. Niemcy przysyłają mu ludzi i sprzęt prosto w ręce kontrwywiadu.{5}{15}{16}",
+          "Rosyjska służba bezpieczeństwa (FSB) podaje dziś liczbę 183 takich gier i ponad 400 schwytanych dzięki nim ludzi.{5}{15}{46} Inne rosyjskie źródła piszą o 186.{16}{45}{47} Abakumow chwalił się w 1945 roku, że 697 przewerbowanych agentów pomogło ująć 703 innych.{1}"
+        ]
+      },
+      {
+        "kiedy": "listopad 1943",
+        "tytul": "Jeden miesiąc, jeden front",
+        "plansza": "front",
+        "tekst": [
+          "Liczby zna się z meldunku, który ogłosiła FSB. Smiersz 4. Frontu Ukraińskiego aresztuje w miesiąc 624 osoby. Szpiegów jest w tym rachunku 39, dywersantów 16. Najwięcej, bo 309, to ludzie uznani za pomocników Niemców.{6}",
+          "Sąd skazuje 340 osób, w tym 69 na śmierć.{6}"
+        ]
+      },
+      {
+        "kiedy": "1944–1945",
+        "tytul": "Wracający z niewoli",
+        "plansza": "front",
+        "tekst": [
+          "Żołnierz, który był w niemieckiej niewoli albo wyszedł z okrążenia, musi się wytłumaczyć przed Smierszem.{3}{5}{17} RT podaje, że od września 1944 do czerwca 1945 roku około 1,2 miliona byłych jeńców przeszło kontrolę i wróciło do wojska.{5}",
+          "Nie wszystkim się udało. Historyk Nikita Pietrow pisze, że wśród aresztowanych przeważał zwykły żołnierz: taki, który nie umiał się wytłumaczyć, powiedział coś o klęskach albo zrobił skręta z niemieckiej ulotki.{3}"
+        ]
+      },
+      {
+        "kiedy": "listopad 1944",
+        "tytul": "Białystok",
+        "plansza": "front",
+        "trasy": [
+          "ostaszkow"
+        ],
+        "punkty": [
+          "Białystok",
+          "Ostaszków"
+        ],
+        "tekst": [
+          "Abakumow przyjeżdża osobiście. Razem z szefem bezpieczeństwa Białorusi, Ławrientijem Canawą, ma rozbić miejscową Armię Krajową.{7}{26}{34} Historyk Marcin Zwolski podaje, że dostali trzy pułki NKWD i dwustu oficerów Smiersza i NKGB.{7}",
+          "Ósmego listopada pierwszy transport jedzie z białostockiego więzienia do obozu w Ostaszkowie.{7}{25}{35} Było w nim około 1030 osób, a cztery dni później wysłano kolejne 1014.{7}{35}"
+        ]
+      },
+      {
+        "kiedy": "styczeń 1945",
+        "tytul": "Dyplomata z Budapesztu",
+        "plansza": "front",
+        "trasy": [
+          "budapeszt"
+        ],
+        "punkty": [
+          "Budapeszt",
+          "Moskwa"
+        ],
+        "tekst": [
+          "Szwed Raoul Wallenberg, który ratował budapeszteńskich Żydów, jedzie rozmawiać z Rosjanami.{8}{19}{20} Raporty obu stron, szwedzkiej i rosyjskiej, datują rozkaz aresztowania na 17 stycznia.{8}{20} Szwedzki raport zaznacza, że powodu nie podano, a wykonać miał go Smiersz.{8}",
+          "Szóstego lutego Wallenberg i jego kierowca trafiają na Łubiankę. Wallenberg nigdy nie odzyskał wolności.{8}{19}{20}"
+        ],
+        "obraz": {
+          "plik": "wallenberg.jpg",
+          "alt": "Mężczyzna w garniturze przy biurku, patrzy w bok",
+          "podpis": "Raoul Wallenberg. Zdjęcie sprzed aresztowania.{11}"
+        }
+      },
+      {
+        "kiedy": "9 lutego 1945",
+        "tytul": "Listy kapitana",
+        "plansza": "front",
+        "trasy": [
+          "swiekity"
+        ],
+        "punkty": [
+          "Świękity",
+          "Moskwa"
+        ],
+        "tekst": [
+          "W Prusach Wschodnich Smiersz aresztuje kapitana artylerii.{9}{23}{24} PAP podaje, że było to w Świękitach na Warmii. Dwaj oficerowie zerwali mu pagony i gwiazdę z czapki.{9} Tydzień wcześniej, według PAP i kalendarium jego życia, zgłoszono go do orderu.{9}{24}",
+          "Kapitan krytykował Stalina w listach do przyjaciela z innego frontu, a cenzura je przeczytała. Dostaje osiem lat obozu.{9}{23}{24} Nazywa się Aleksander Sołżenicyn. Napisze potem „Archipelag GUŁag”.{9}{23}{41}"
+        ]
+      },
+      {
+        "kiedy": "maj 1945",
+        "tytul": "Ciało z bunkra",
+        "plansza": "front",
+        "punkty": [
+          "Berlin"
+        ],
+        "tekst": [
+          "Smiersz odnajduje i rozpoznaje zwłoki Hitlera. Szczątki są potem zakopywane w tajnych miejscach w Niemczech. Według KGB w 1970 roku spalono je, a popiół wrzucono do rzeki.{2}{21}{22}",
+          "Szczękę Hitlera wysłano do Moskwy. Leży w archiwum FSB.{2}{21}{22}"
+        ]
+      },
+      {
+        "kiedy": "12–21 lipca 1945",
+        "tytul": "Lasy augustowskie",
+        "plansza": "augustow",
+        "punkty": [
+          "Augustów",
+          "Olecko"
+        ],
+        "tekst": [
+          "Wojna w Europie skończyła się dwa miesiące temu. Ponad 40 tysięcy żołnierzy przeczesuje lasy i wsie wokół Augustowa.{12}{28}{30} Armia Czerwona zatrzymuje ponad 7 tysięcy osób.{12}{28}{29}",
+          "Smiersz wybiera spośród nich 592 osoby. Do Olecka przylatuje z Moskwy generał Iwan Gorgonow z zadaniem „przeprowadzenia likwidacji”.{12}{13}{30} Nikt z tych ludzi nie wrócił. Ich grobów do dziś nie znaleziono.{12}{14}{28}"
+        ]
+      },
+      {
+        "kiedy": "wiosna 1946",
+        "tytul": "Zmiana szyldu",
+        "plansza": "schemat",
+        "tekst": [
+          "Smiersz znika, a kontrwywiad wojskowy wraca do ministerstwa bezpieczeństwa.{2}{15}{27} Ministrem zostaje Abakumow.{8}{17}{18}",
+          "W 1951 roku trafia do więzienia.{8}{17}{18} Rozstrzelano go w grudniu 1954 roku, już po śmierci Stalina.{3}{8}{17}{18}"
+        ]
+      }
+    ]
+  },
+  "liczby": {
+    "tytul": "Kogo aresztował kontrwywiad",
+    "wstep": [
+      "W maju 1945 roku Abakumow podsumował dla Stalina całą wojnę: 627 636 aresztowanych.{2} Russia Beyond podaje mniej, 594 tysiące.{46} Wśród nich było około 30 tysięcy osób uznanych za szpiegów, 6 tysięcy za terrorystów i 3,5 tysiąca za dywersantów.{2}{5}{16}{39}",
+      "Rachunek zaczyna się w 1941 roku, więc obejmuje też służbę sprzed powstania Smiersza. Osobnej liczby dla samego Smiersza w użytych źródłach nie ma."
+    ],
+    "wykres": {
+      "jednostka": 5000,
+      "podpis": "Jeden znak to około 5000 aresztowanych w latach 1941–1945",
+      "czesci": [
+        {
+          "ile": 39500,
+          "nazwa": "jako szpiedzy, terroryści i dywersanci",
+          "wyrozniona": true
+        },
+        {
+          "ile": 588100,
+          "nazwa": "z innych powodów"
+        }
+      ]
+    },
+    "poWykresie": [
+      "Te „inne powody” to przede wszystkim dezercja (około 135 tysięcy osób), udział w „organizacjach i grupach kontrrewolucyjnych” (121 tysięcy) i „agitacja antyradziecka” (84 tysiące).{2} Są to zarzuty, które stawiała sama służba, a nie udowodnione winy."
+    ],
+    "tabela": {
+      "tytul": "Co podają źródła",
+      "naglowki": [
+        "Kto podaje",
+        "Czego dotyczy",
+        "Liczba osób"
+      ],
+      "wiersze": [
+        [
+          "Abakumow, maj 1945",
+          "aresztowani, 1941–1945{2}",
+          "627 636"
+        ],
+        [
+          "Nikita Pietrow",
+          "aresztowani, czerwiec 1941 – 10 maja 1946{3}",
+          "699 741"
+        ],
+        [
+          "Nikita Pietrow",
+          "w tym oskarżeni o szpiegostwo{3}",
+          "43 505"
+        ],
+        [
+          "Dokument znany Memoriałowi",
+          "rozstrzelani po śledztwach kontrwywiadu{2}",
+          "66 500"
+        ],
+        [
+          "Nikita Pietrow",
+          "rozstrzelani, do maja 1946{3}",
+          "prawie 70 000"
+        ]
+      ],
+      "uwaga": "Nikita Pietrow i Nikita Ochotin, który opisał raport Abakumowa, to historycy Memoriału. Memoriał badał zbrodnie stalinowskie i dostał kopię raportu z archiwum FSB."
+    }
+  },
+  "ludzie": {
+    "tytul": "Ludzie",
+    "wstep": "Trzej ludzie, którzy wydawali rozkazy, i trzej, których te rozkazy dosięgły.",
+    "osoby": [
+      {
+        "imie": "Wiktor Abakumow",
+        "kto": "szef Smiersza przez cały czas jego istnienia",
+        "tekst": "Miał niespełna 35 lat, gdy obejmował służbę.{5}{17}{42} Rosyjski sąd wrócił do jego sprawy w 1997 r. i zamienił wyrok śmierci na 25 lat więzienia, czterdzieści trzy lata po egzekucji.{3}{17}{18}"
+      },
+      {
+        "imie": "Wacław Sobolewski „Sęk”",
+        "kto": "dowódca oddziału AK i jej następczyni, AKO",
+        "tekst": "Walczył pod Mławą i w obronie Warszawy, siedział w radzieckim więzieniu. Zatrzymany w obławie augustowskiej, zginął przy próbie ucieczki z konwoju. Według IPN odnaleziono go w 2019 r. i zidentyfikowano jako pierwszą ofiarę obławy.{14}{31}{48}"
+      },
+      {
+        "imie": "Paweł Mieszyk",
+        "kto": "zastępca Abakumowa",
+        "tekst": "W marcu 1945 r. przyjechał do Polski. Jako doradca kierował tworzeniem polskiej bezpieki.{4}{32}{33} Rozstrzelany w sprawie Berii w grudniu 1953 r.{4}{32}{33}"
+      },
+      {
+        "imie": "Vilmos Langfelder",
+        "kto": "kierowca Raoula Wallenberga",
+        "tekst": "Aresztowany razem z nim.{8}{19}{20} Według radzieckich danych zmarł w więzieniu w marcu 1948 r.{8}"
+      },
+      {
+        "imie": "Iwan Gorgonow",
+        "kto": "generał Smiersza",
+        "tekst": "Birstein pisze, że w centrali nadzorował informatorów w wojsku.{1} W lipcu 1945 r. poleciał do Olecka.{12}{13}{30} Abakumow pisał o nim i o generale Zieleninie, że to „dobrzy i doświadczeni czekiści i to zadanie wykonają”.{13}"
+      },
+      {
+        "imie": "Nikołaj Witkiewicz",
+        "kto": "kapitan, przyjaciel Sołżenicyna",
+        "tekst": "To z nim Sołżenicyn wymieniał listy.{9}{23}{24} PAP podaje, że Smiersz aresztował go 22 kwietnia 1945 r. pod Berlinem. Sąd wojskowy dał mu dziesięć lat.{9}"
+      }
+    ],
+    "obraz": {
+      "plik": "abakumow.jpg",
+      "alt": "Portret mężczyzny w mundurze generalskim z orderami",
+      "podpis": "Wiktor Abakumow w mundurze generała pułkownika. Autor i data nieznane.{11}"
+    }
+  },
+  "dokument": {
+    "tytul": "„Zlikwidować”",
+    "opis": "Szyfrogram Wiktora Abakumowa do Ławrientija Berii, 21 lipca 1945 r. Fragmenty w tłumaczeniu opublikowanym przez IPN. „Bandytami” Abakumow nazywa osoby zatrzymane w obławie, których nie sądził żaden sąd.{13}",
+    "fragmenty": [
+      "Zgodnie z Waszym poleceniem rankiem 20 lipca br. wysłałem samolotem do Treuburga [Olecko] zastępcę naczelnika Głównego Zarządu „Smiersz” generała majora Gorgonowa z grupą doświadczonych funkcjonariuszy kontrwywiadu w celu przeprowadzenia likwidacji bandytów aresztowanych w lasach augustowskich.",
+      "Wszystkich ujawnionych bandytów, w liczbie 562 ludzi, zlikwidować.",
+      "Podczas operacji zostaną podjęte niezbędne kroki w celu zapobieżenia ucieczki któregokolwiek z bandytów.",
+      "Pozostałych zatrzymanych 828 ludzi zostanie sprawdzonych w okresie pięciu dni i wszyscy ujawnieni bandyci zostaną zlikwidowani w ten sam sposób."
+    ]
+  },
+  "ocena": {
+    "tytul": "Co wiemy na pewno, a co jest sporne",
+    "pewne": [
+      "Smiersz przy armii podlegał bezpośrednio Stalinowi, z pominięciem dowódców i NKWD.{1}{5}{15}{16}",
+      "Łapał prawdziwych szpiegów i skutecznie oszukiwał niemiecki wywiad. Przyznają to także jego krytycy.{2}{3}{15}",
+      "Z liczb Abakumowa i z liczb Pietrowa wynika to samo: zdecydowanej większości aresztowanych sam kontrwywiad nie zarzucał szpiegostwa.{2}{3}",
+      "Abakumow osobiście kierował aresztowaniami w Białostockiem.{7}{26}{34} Na piśmie zaproponował zabicie ludzi zatrzymanych pod Augustowem.{12}{13}{30}"
+    ],
+    "sporne": [
+      {
+        "pytanie": "Czy był to najlepszy kontrwywiad tej wojny?",
+        "odpowiedz": "Tak przedstawia go FSB, która sama wybiera dokumenty do publikacji.{5} W 2003 roku jej wystawa przemilczała kontrole jeńców i oddziały, które strzelały do wycofujących się bez rozkazu.{2} Historyk bez pełnego dostępu do archiwów nie może tego ani potwierdzić, ani obalić."
+      },
+      {
+        "pytanie": "Ile osób zginęło w obławie augustowskiej?",
+        "odpowiedz": "IPN przyjmuje około 600.{12} Szyfrogram podaje raz 592, raz 562 osoby i zapowiada zabijanie kolejnych spośród 828 sprawdzanych. Nikita Pietrow mówił o ponad tysiącu ofiar.{13}"
+      },
+      {
+        "pytanie": "Czy Smiersz działał w Polsce sam?",
+        "odpowiedz": "Nie. Aresztowania w Białostockiem prowadził razem z NKWD i NKGB.{7}{26}{34} W obławie augustowskiej brały udział wojsko, NKWD, polska bezpieka i milicja.{12}{14}{40} Trudno więc podzielić ofiary między poszczególne służby."
+      },
+      {
+        "pytanie": "Kto kazał aresztować Wallenberga?",
+        "odpowiedz": "Rozkaz podpisał wiceminister obrony Nikołaj Bułganin.{8}{20}{36} Szwedzcy badacze uważają, że był tylko wykonawcą, a decyzja zapadła wyżej, być może u samego Stalina.{8}"
+      },
+      {
+        "pytanie": "Kiedy i jak zginął Wallenberg?",
+        "odpowiedz": "W 1957 roku Moskwa ogłosiła, że zmarł na serce 17 lipca 1947 roku. Jedynym dowodem był raport więziennego lekarza do Abakumowa. Szwedzka strona nie uznała go za wystarczający.{8}{19}{20}"
+      },
+      {
+        "pytanie": "Czy istniał jeden Smiersz?",
+        "odpowiedz": "Formalnie były trzy: przy armii, przy marynarce i przy NKWD.{1}{15}{16} Ten ostatni podlegał Berii i według Birsteina pilnował między innymi Smiersza Abakumowa. Teczka opowiada o największym, przy armii.{1}"
+      },
+      {
+        "pytanie": "A ten z Jamesa Bonda?",
+        "odpowiedz": "Ian Fleming umieścił Smiersz w latach pięćdziesiątych. Służba o tej nazwie już wtedy nie istniała.{2}{27}{37}"
+      }
+    ]
+  },
+  "dzis": {
+    "tytul": "Dziś",
+    "tekst": [
+      "W Rosji Smiersz jest legendą. W 2003 roku generał FSB zapewniał w rozmowie z „The Moscow Times”, że wojskowy kontrwywiad „nie prowadził represji na froncie”.{2} „Nowaja Gazieta” opisała w 2025 roku, jak jeden z rosyjskich polityków zażądał rehabilitacji Abakumowa.{4}",
+      "W Polsce 12 lipca jest od 2015 roku Dniem Pamięci Ofiar Obławy Augustowskiej.{12}{38}{43} IPN podaje, że na zdjęciach lotniczych wskazano ponad 60 miejsc na Białorusi, w których mogą być groby.{12}{43} Białoruś odmówiła pomocy.{12}{40}{43}"
+    ]
+  },
+  "mapa": {
+    "adres": "../mapa-historyczna/index.html?rok=1943&widok=55.76,37.63,5&obiekt=teczka-smiersz",
+    "tekst": "Pokaż na mapie"
+  },
+  "zrodla": {
+    "wstep": "Większość archiwum Smiersza jest wciąż tajna. Źródła 5 i 6 przekazują oficjalną wersję FSB, ale cytują dokumenty z epoki. Źródła 2 i 3 opierają się na badaniach Memoriału, źródła 7, 12, 13 i 14 na badaniach polskich, źródło 8 na szwedzkich. Fragmenty rosyjskie z pozycji 4 przełożono na potrzeby tej teczki. Źródła 15–48 dodano, by każdy fakt miał potwierdzenie w co najmniej trzech miejscach. Gdzie potwierdzeń jest mniej, tekst mówi, kto tak twierdzi.",
+    "lista": [
+      {
+        "opis": "V. J. Birstein, „SMERSH: Stalin’s Secret Weapon”, Londyn 2011. Tu rozdział 16 o powstaniu i budowie Smiersza, nie cała książka.",
+        "link": "https://www.bitebackpublishing.com/books/smersh",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "A. Zolotov Jr., „‘Death to Spies’ and Thousands of Others”, „The Moscow Times”, 28 maja 2003. Relacja z wystawy o Smierszu i liczby z raportu Abakumowa podane przez Nikitę Ochotina z Memoriału.",
+        "link": "https://www.themoscowtimes.com/archive/death-to-spies-and-thousands-of-others",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "N. Pietrow, „25 let zakluczenija posle rasstrieła”, „Nowaja Gazieta”, 27 czerwca 2012.",
+        "link": "https://novayagazeta.ru/articles/2012/06/27/50329-25-let-zaklyucheniya-posle-rasstrela",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "„Wsie zamirali ot stracha, usłyszaw eto słowo”, „Nowaja Gazieta”, 29 kwietnia 2025. Stąd wspomnienia Nikołaja Nikulina i losy zastępców Abakumowa.",
+        "link": "https://novayagazeta.ru/articles/2025/04/29/vse-zamirali-ot-strakha-uslyshav-eto-slovo",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "RT, 2023: dokumenty o utworzeniu Smiersza ogłoszone przez FSB. RT to rosyjska telewizja państwowa.",
+        "link": "https://russian.rt.com/science/article/1137772-sozdanie-kontrrazvedka-smersh",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "RT, 2025: meldunek Smiersza 4. Frontu Ukraińskiego za listopad 1943 r., ogłoszony przez FSB.",
+        "link": "https://russian.rt.com/science/article/1465541-smersh-fsb-dokumenty-godovschina",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "M. Zwolski, „Deportacje internowanych Polaków z województwa białostockiego 1944–1945”, „Pamięć i Sprawiedliwość” 2005, nr 2 (8), s. 89–107.",
+        "link": "https://bazhum.muzhp.pl/media/texts/pamiec-i-sprawiedliwosc/2005-tom-4-numer-2-8/pamiec_i_sprawiedliwosc-r2005-t4-n2_8-s89-107.pdf",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„Raoul Wallenberg. Report of the Swedish-Russian Working Group”, Ministerstwo Spraw Zagranicznych Szwecji, Sztokholm 2000.",
+        "link": "https://government.se/contentassets/fcff80f3361f446da8d240e777c894f2/raoul-wallenberg--report-of-the-swedish-russian-working-group.pdf",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„80 lat temu Aleksander Sołżenicyn został aresztowany przez sowiecki kontrwywiad w Świękitach”, PAP, dzieje.pl, 2025.",
+        "link": "https://dzieje.pl/node/162568",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "Zaświadczenie M. A. Kazakowa (skan A. Turbajewskiego) i okładka legitymacji Smiersza (zdjęcie: Vizu), 1943. Wikimedia Commons, domena publiczna. Obrazy przycięto.",
+        "link": "https://commons.wikimedia.org/wiki/Category:SMERSh",
+        "jezyk": ""
+      },
+      {
+        "opis": "Portret W. Abakumowa (autor nieznany, TASS) i zdjęcie R. Wallenberga (Pressens Bild). Wikimedia Commons, domena publiczna. Zdjęcia przycięto.",
+        "link": "https://commons.wikimedia.org/wiki/File:Viktor_Abakumov.jpg",
+        "jezyk": ""
+      },
+      {
+        "opis": "„75 lat temu oddziały NKWD i Smiersz rozpoczęły obławę augustowską”, PAP, dzieje.pl, 2020. Ustalenia śledztwa IPN.",
+        "link": "https://dzieje.pl/aktualnosci/12-lipca-1945-r-oddzialy-nkwd-i-smiersz-rozpoczely-oblawe-augustowska",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„UBeckie zbrodnie – Abakumow melduje: »Bandytów zlikwidować«”, portal IPN o podziemiu. Tekst szyfrogramu z 21 lipca 1945 r., który odnalazł Nikita Pietrow.",
+        "link": "https://podziemiezbrojne.ipn.gov.pl/zol/teksty-historyczne/90642,UBeckie-zbrodnie-Abakumow-melduje-Bandytow-zlikwidowac.html",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„Obława Augustowska. Największa powojenna zbrodnia sowiecka na Polakach”, komunikat IPN. Biogram Wacława Sobolewskiego.",
+        "link": "https://ipn.gov.pl/pl/dla-mediow/komunikaty/224856,Oblawa-Augustowska-Najwieksza-powojenna-zbrodnia-sowiecka-na-Polakach.html",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„Gławnaja zadacza — wziat’ objekt żywym”, Lenta.ru, 2023. Rozmowa o historii Smiersza.",
+        "link": "https://lenta.ru/articles/2023/04/20/smersh/",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "„Kontrrazwiedka SMIERSZ otmieczajet 70-letnij jubilej”, „Rossijskaja Gazieta”, 2013. Dziennik rządowy.",
+        "link": "https://rg.ru/2013/04/19/smersh.html",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "„Dieło Abakumowa”, „Argumenty i Fakty”.",
+        "link": "https://aif.ru/society/history/delo_abakumova_za_chto_byl_rasstrelyan_glava_legendarnogo_smersha",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "„Wiktor Abakumow: poczemu srok zakluczenija…”, Russkaja Siemiorka.",
+        "link": "https://russian7.ru/post/viktor-abakumov-pochemu-srok-zaklyuchen/",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "„Soviet Prisoner No. 7: The Mysterious Case of Raoul Wallenberg”, „The Moscow Times”, 2016.",
+        "link": "https://www.themoscowtimes.com/2016/09/30/the-mysterious-case-of-raoul-wallenberg-soviet-prisoner-a55533",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Raport rosyjskiej części rosyjsko-szwedzkiej grupy roboczej w sprawie Wallenberga, 2000 (PDF).",
+        "link": "https://www.government.se/contentassets/aa2f6dec4d254d95937161f23a19fd0f/raoul-wallenberg---report-of-the-russian-side-of-the-working-group.pdf",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„KGB chief ordered Hitler’s remains destroyed”, CNN, 2009, za History News Network.",
+        "link": "https://www.historynewsnetwork.org/article/official-kgb-chief-ordered-hitlers-remains-destroy",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "N. Ascherson, „Hitler’s End”, „The New York Review of Books”, 2026.",
+        "link": "https://www.nybooks.com/articles/2026/06/11/hitlers-end-long-death-of-adolf-hitler-sharples/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "A. Sołżenicyn, życiorys dla Komitetu Noblowskiego, NobelPrize.org.",
+        "link": "https://www.nobelprize.org/prizes/literature/1970/solzhenitsyn/biographical/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Military Service 1941–1945”, kalendarium życia A. Sołżenicyna.",
+        "link": "https://www.thewriterwhochangedhistory.com/timeline/military-service/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Czapki Ostaszkowskie”, Kresy24.pl.",
+        "link": "https://kresy24.pl/czapki-ostaszkowskie-jako-swoj-slad-jedyny-je-w-ostaszkowie-zostawili/",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "D. Boćkowski, „Rok 1944 na Białostocczyźnie”, „Studia Podlaskie”, t. XV, Białystok 2005 (PDF).",
+        "link": "https://repozytorium.uwb.edu.pl/jspui/bitstream/11320/2954/1/Studia_Podlaskie_15_Bockowski.pdf",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„Tajemnice Smiersza. Jak działał sowiecki kontrwywiad na ziemiach polskich”, Onet.",
+        "link": "https://wiadomosci.onet.pl/kiosk/tajemnice-smiersza-jak-dzialal-sowiecki-kontrwywiad-na-ziemiach-polskich/09862",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„Augustów Roundup”, Dom Pamięci Obławy Augustowskiej, Instytut Pileckiego.",
+        "link": "https://augustow.instytutpileckiego.pl/en/idea/oblawa-augustowska",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Augustów Roundup – Little Katyn”, „Kuryer Polski”.",
+        "link": "https://kuryerpolski.us/en/Page/View/oblawa-augustowska-lipiec-1945",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Stalin’s broom. New findings of Polish historians about the Augustów Roundup”, Historians.in.ua.",
+        "link": "http://www.historians.in.ua/index.php/en/istoriya-i-pamyat-vazhki-pitannya/2674-stalin-s-broom-new-findings-of-polish-historians-about-the-august-w-roundup-in-the-north-western-poland-in-1945",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Relacja Mieczysława Sobolewskiego, bratanka „Sęka”, Archiwum Instytutu Pileckiego, 2022.",
+        "link": "https://archiwum.instytutpileckiego.pl/dlibra/publication/24302/edition/22272/content",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„Mieszik Pawieł Jakowlewicz”, historia Rosatomu, Biblioatom.",
+        "link": "http://www.biblioatom.ru/founders/meshik_pavel_yakovlevich/",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "„Mieszik Pawieł Jakowlewicz”, Chronos (Hrono.ru).",
+        "link": "http://hrono.ru/biograf/bio_m/meshik_p.php",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "T. Łabuszewski, „Sowiecka »operacja polska« 1944–1945”, Przystanek Historia, IPN.",
+        "link": "https://przystanekhistoria.pl/pa2/teksty/101718,Sowiecka-operacja-polska-19441945.html",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "E. Kowalska, „Stygmaty sowieckiego dominium na Wileńszczyźnie”, Centralne Muzeum Jeńców Wojennych (PDF).",
+        "link": "https://www.cmjw.pl/gfx/cmjw/userfiles/_public/lrm/lrm_48/lrm_48-str.210.pdf",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "S. Grundberg, „The Soviet arrest on Raoul Wallenberg”, International Raoul Wallenberg Foundation.",
+        "link": "https://www.raoulwallenberg.net/wallenberg/fate/essay/soviet-arrest-raoul-wallenberg/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "J. Duns, „Smersh vs Smersh”. O Smierszu w powieściach Iana Fleminga.",
+        "link": "https://www.jeremy-duns.com/bond/smersh",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Ustawa z 9 lipca 2015 r. o ustanowieniu Dnia Pamięci Ofiar Obławy Augustowskiej, Dz.U. 2015 poz. 1181.",
+        "link": "https://eli.gov.pl/api/acts/DU/2015/1181/text/T/D20151181L.pdf",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„Priblizaja pobiedu: smiert’ szpionam!”, 1rodina.ru.",
+        "link": "https://1rodina.ru/content/priblizhaya-pobedu-smert-shpionam",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "„Na tropie ofiar Obławy Augustowskiej”, „Super Historia”, „Super Express”.",
+        "link": "https://www.se.pl/wiadomosci/polska/super-historia-na-tropie-ofiar-oblawy-augustowskiej-aa-g4HS-ydRH-z1oM.html",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„Biography”, Aleksandr Solzhenitsyn Center.",
+        "link": "https://www.solzhenitsyncenter.org/his-life",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Czast’ wtoraja: Wiktor Abakumow”, „Kommiersant”.",
+        "link": "https://www.kommersant.ru/doc/322678",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "„12 lipca – Dzień Pamięci Ofiar Obławy Augustowskiej”, materiały IPN (PDF).",
+        "link": "https://ipn.gov.pl/pl/dla-mediow/materialy-do-pobrania/188200,12-lipca-Dzien-Pamieci-Ofiar-Oblawy-Augustowskiej-80-rocznica-komunistycznej-zbr.pdf",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„Smiert’ szpionam: w FSB rasskazali o samoj effiektiwnoj kontrrazwiedkie mira”, Rambler.",
+        "link": "https://weekend.rambler.ru/read/54470370-smert-shpionam-v-fsb-rasskazali-o-samoy-effektivnoy-kontrrazvedke-mira/",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "„Dla kogo straszen Smiersz?”, „Parłamientskaja Gazieta”.",
+        "link": "https://www.pnp.ru/social/dlya-kogo-strashen-smersh.html",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "„»Death to Spies«: How the most successful Soviet military counterintelligence service was born”, Russia Beyond. Portal finansowany przez państwo rosyjskie.",
+        "link": "https://www.rbth.com/history/328183-death-to-spies-how-most-successful-counterintelligence-was-born",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„80 let nazad raspustili Smiersz”, Rambler.",
+        "link": "https://weekend.rambler.ru/read/56459850-ya-nichego-ne-delal-sam-80-let-nazad-raspustili-smersh-kak-odin-donos-razrushil-imperiyu-lyubimtsa-stalina/",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "„Pogrzeb pierwszej odnalezionej ofiary obławy augustowskiej”, dzieje.pl, 2022.",
+        "link": "https://dzieje.pl/node/140491",
+        "jezyk": "pol."
+      }
+    ]
+  }
+}

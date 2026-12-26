@@ -1,0 +1,2193 @@
+{
+ "tytul": "Niemieckie ofensywy wiosenne",
+ "opis": "Rozdział 8 kroniki „I Wojna Światowa”. Punkty i strzałki są zapisane w tej kronice (pole „wlasne”), nie ma ich na zwykłej mapie. Numer wpisu z projektu jest w polu „nr”.",
+ "mapa": "mapa-historyczna",
+ "seria": "i-wojna-swiatowa",
+ "rozdzialSerii": 8,
+ "rok": 1917,
+ "tlo": 1917,
+ "muzyka": "natarcie",
+ "czasAuto": true,
+ "rytm": true,
+ "dzwiekSymboli": true,
+ "kalendarz": true,
+ "os": true,
+ "dzienWojny": "28 lipca 1914",
+ "autor": "Terra Historica",
+ "front": "i-wojna-zachod",
+ "zrodla": [
+  "Opisy wydarzeń | Źródła są pod opisem każdego punktu i każdej strzałki."
+ ],
+ "slownik": [
+  "ofensywa, ofensywy, ofensywę, ofensyw, ofensywie | wielkie działanie zaczepne wielu oddziałów",
+  "inicjatywa, inicjatywę, inicjatywy | przewaga strony, która decyduje, gdzie i kiedy toczy się walka"
+ ],
+ "wlasne": [
+  {
+   "id": "iw128-1-2",
+   "typ": "ruch",
+   "nr": "128.1.2",
+   "nazwa": "Niemieckie dywizje → ze wschodu do Francji",
+   "data": "listopad 1917 r. - marzec 1918 r.",
+   "pkt": [
+    [
+     56.946,
+     24.106
+    ],
+    [
+     52.098,
+     23.734
+    ],
+    [
+     52.23,
+     21.012
+    ],
+    [
+     52.524,
+     13.411
+    ],
+    [
+     50.933,
+     6.95
+    ],
+    [
+     50.172,
+     3.241
+    ],
+    [
+     49.849,
+     3.288
+    ]
+   ],
+   "kolor": "#ffd600",
+   "rodzajRuchu": "transport-kolejowy",
+   "grubosc": 5,
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Od listopada 1917 do marca 1918 r. niemieckie dowództwo przewiozło koleją kilkadziesiąt dywizji z frontu wschodniego i z Włoch do Francji i Belgii. Rozejm z Rosją zdjął z armii niemieckiej ciężar wojny na dwa fronty, a gen. Erich Ludendorff chciał uderzyć przed przybyciem głównych sił amerykańskich. Transportami kierowało Naczelne Dowództwo Armii, które zostawiało na Wschodzie żołnierzy starszych niż 35 lat. Jako jedna z pierwszych jechała 107. Dywizja, której czoło wysiadło pod Cambrai w dniu brytyjskiego ataku 20 listopada. Do przewiezienia jednej dywizji potrzeba było około trzydziestu pociągów i dwóch-trzech dni. Liczba niemieckich dywizji na Zachodzie wzrosła ze 150 do 160 w końcu listopada, 171 w końcu grudnia i 180 w końcu lutego. Dywizje kierowano najpierw na tyły na trzytygodniowe szkolenie do natarcia. Wywiad brytyjski śledził transporty i już w lutym spodziewał się uderzenia, ale nie znał od razu jego miejsca. 21 marca 1918 r. na Zachodzie stały 192 dywizje i ponad 3,4 mln żołnierzy, a na Wschodzie zostały 53 dywizje i około miliona ludzi. Transporty dały Niemcom siły do wiosennej ofensywy, lecz pozostawione na Wschodzie wojska nadal pilnowały okupowanych ziem.",
+   "opisZrodla": "1) [J. E. Edmonds, Military Operations. France and Belgium, 1918, t. 1, Macmillan, Londyn 1935, s. 142](https://archive.org/details/in.ernet.dli.2015.210686); 2) [E. Ludendorff, My War Memories 1914-1918, t. 2, Hutchinson, Londyn 1919, s. 494-496, 542-543](https://archive.org/details/in.ernet.dli.2015.45378); 3) [Sir Douglas Haig’s Despatches, red. J. H. Boraston, Dent, Londyn 1919, s. 181](https://archive.org/details/sirdouglashaigsd00haiguoft); 4) [P. von Hindenburg, Out of My Life, Cassell, Londyn 1920, s. 336](https://archive.org/details/outofmylife00hinduoft); 5) [M. Wichmann, Die Frühjahrsoffensive 1918, LeMO, Deutsches Historisches Museum, 2014](https://www.dhm.de/lemo/kapitel/erster-weltkrieg/kriegsverlauf/fruehjahrsoffensive-1918.html)",
+   "opisUwagi": "Gen. von Kuhl liczył 40 dywizji ze Wschodu i 8 z Włoch, netto 42, a Haig meldował o 28 i 6 do połowy lutego; w innych pracach spotyka się około 33. Punkty trasy są przykładowe."
+  },
+  {
+   "id": "iw128-1-1",
+   "typ": "znacznik",
+   "nr": "128.1.1",
+   "nazwa": "Narada w Mons: decyzja o ofensywie na zachodzie",
+   "data": "11 listopada 1917 r.",
+   "lat": 50.4541,
+   "lng": 3.9523,
+   "symbol": "stol",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "11 listopada 1917 r. w Mons w okupowanej Belgii niemieccy sztabowcy pod przewodnictwem gen. Ericha Ludendorffa uznali, że w 1918 r. armia uderzy na froncie zachodnim. Załamanie Rosji i klęska Włoch pod Caporetto pozwalały przerzucić na Zachód część dywizji, a czas liczono do przybycia dużych sił amerykańskich. W kwaterze grupy armii księcia Rupprechta obradowali szefowie sztabów grup armii, gen. Hermann von Kuhl i płk Friedrich von der Schulenburg, oraz ppłk Georg Wetzell z Oddziału Operacyjnego. Kuhl proponował natarcie we Flandrii w stronę Hazebrouck, a Schulenburg i Wetzell wskazywali Verdun. Ludendorff wspomniał o trzeciej możliwości, uderzeniu pod Saint-Quentin. Podsumował, że sił wystarczy na jedną wielką ofensywę, że trzeba zacząć w końcu lutego albo na początku marca i że należy pobić Brytyjczyków. Cesarza, marsz. Paula von Hindenburga i rządu w naradzie nie było. Sztaby zaczęły opracowywać kilka wariantów o kryptonimach między innymi „Michael”, „Mars” i „Święty Jerzy”. Na potrzeby ataku liczono około 35 dywizji i tysiąc ciężkich dział, a w styczniu 1918 r. wybrano plan „Michael”. Ustalenia z Mons wyznaczyły ostatnią próbę rozstrzygnięcia wojny siłą przez Niemcy, zanim Amerykanie zmienią układ sił.",
+   "opisZrodla": "1) [J. E. Edmonds, Military Operations. France and Belgium, 1918, t. 1, Macmillan, Londyn 1935, s. 137-141](https://archive.org/details/in.ernet.dli.2015.210686); 2) [W. S. Churchill, The World Crisis 1916-1918, cz. 2, Thornton Butterworth, Londyn 1927, s. 406-407](https://archive.org/details/in.ernet.dli.2015.206774); 3) [E. Ludendorff, My War Memories 1914-1918, t. 2, Hutchinson, Londyn 1919, s. 537-545](https://archive.org/details/in.ernet.dli.2015.45378); 4) [P. von Hindenburg, Out of My Life, Cassell, Londyn 1920, s. 325-331](https://archive.org/details/outofmylife00hinduoft)",
+   "opisUwagi": "Protokół narady znany jest głównie z relacji uczestników, przytoczonych w historiach oficjalnych. Datę ostatecznego wyboru „Michaela” podaje się na 21 albo 24 stycznia 1918 r."
+  },
+  {
+   "id": "iw128-1-3",
+   "typ": "znacznik",
+   "nr": "128.1.3",
+   "nazwa": "Operacja Michael",
+   "data": "21 marca - 5 kwietnia 1918 r.",
+   "lat": 49.8489,
+   "lng": 3.2876,
+   "symbol": "ofensywa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Od 21 marca do 5 kwietnia 1918 r. trzy armie niemieckie prowadziły między Arras a La Fère operację „Michael”, największe natarcie na Zachodzie od 1914 r. Gen. Erich Ludendorff chciał rozerwać front brytyjski, oddzielić go od francuskiego i zepchnąć Brytyjczyków w stronę morza. Atakowały 17. Armia gen. Ottona von Belowa, 2. Armia gen. Georga von der Marwitza i 18. Armia gen. Oskara von Hutiera. Bronił się rozciągnięty front brytyjskiej 5. Armii gen. Huberta Gougha i 3. Armii gen. Juliana Bynga. 21 marca po kilkugodzinnym ostrzale z użyciem gazu piechota szturmowa ruszyła we mgle na odcinku około 70 km. Obrona 5. Armii pękła, a jej wojska cofały się przez Sommę, podczas gdy 17. Armia pod Arras prawie nie posunęła się naprzód. Do walki weszły dywizje francuskie, które zamknęły lukę między sojusznikami. Ostatnie szturmy na Amiens 4 i 5 kwietnia nie powiodły się i Ludendorff przerwał operację. Brytyjczycy stracili około 160-178 tys. ludzi, a Niemcy wzięli blisko 90 tys. jeńców, sami ponosząc straty podobnego rzędu co alianci. Atakujący zdobyli rozległy teren, lecz nie osiągnęli celu, a ich front wydłużył się i wymagał nowych wojsk.",
+   "opisZrodla": "1) [J. E. Edmonds, Military Operations. France and Belgium, 1918, t. 1, Macmillan, Londyn 1935, s. 142-160](https://archive.org/details/in.ernet.dli.2015.210686); 2) [J. E. Edmonds, Military Operations. France and Belgium, 1918, t. 2, Macmillan, Londyn 1937, s. 108-137, 489-490](https://archive.org/details/in.ernet.dli.2015.210684); 3) [E. Ludendorff, My War Memories 1914-1918, t. 2, Hutchinson, Londyn 1919, s. 595-601](https://archive.org/details/in.ernet.dli.2015.45378); 4) [M. Wichmann, Die Frühjahrsoffensive 1918, LeMO, Deutsches Historisches Museum, 2014](https://www.dhm.de/lemo/kapitel/erster-weltkrieg/kriegsverlauf/fruehjahrsoffensive-1918.html); 5) [W. S. Churchill, The World Crisis 1916-1918, cz. 2, Thornton Butterworth, Londyn 1927, s. 412-421](https://archive.org/details/in.ernet.dli.2015.206774)",
+   "opisUwagi": "Straty niemieckie zebrano tylko łącznie dla okresu 21 marca - 30 kwietnia: 348 300, wobec 329-332 tys. strat alianckich. Pierwszego dnia atakowało od 37 do ponad 60 dywizji, zależnie od sposobu liczenia."
+  },
+  {
+   "id": "iw128-1-3a",
+   "typ": "ruch",
+   "nr": "128.1.3a",
+   "nazwa": "2. i 18. Armia niemiecka → Péronne, Albert i Montdidier",
+   "data": "21 marca - 4 kwietnia 1918 r.",
+   "pkt": [
+    [
+     49.849,
+     3.288
+    ],
+    [
+     49.753,
+     3.07
+    ],
+    [
+     49.926,
+     2.926
+    ],
+    [
+     49.76,
+     2.912
+    ],
+    [
+     50.004,
+     2.652
+    ],
+    [
+     49.648,
+     2.566
+    ],
+    [
+     49.77,
+     2.477
+    ]
+   ],
+   "kolor": "#ffd600",
+   "rodzajRuchu": "przelamanie",
+   "grubosc": 6,
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Od 21 marca do 4 kwietnia 1918 r. niemieckie 2. i 18. Armia przeszły z rejonu Saint-Quentin za Sommę i dotarły pod Albert i Montdidier. 18. Armia miała początkowo tylko osłaniać skrzydło od strony Francuzów, ale jej powodzenie skłoniło gen. Ericha Ludendorffa do skierowania głównego wysiłku na Amiens. 2. Armią dowodził gen. Georg von der Marwitz, a 18. Armią gen. Oskar von Hutier. 22 i 23 marca oddziały Hutiera przekroczyły Sommę pod Ham, gdzie nie zniszczono wszystkich mostów, a Brytyjczycy oddali przyczółek pod Péronne. W nocy z 25 na 26 marca Niemcy weszli do Noyon, zajęli Nesle i minęli linię Bapaume - Combles. W nocy na 27 marca 2. Armia opanowała Albert, a 27 marca 18. Armia wzięła Montdidier. Marsz spowalniały stare leje z 1916 r., zerwane drogi, brak amunicji i postoje oddziałów przy zdobytych magazynach żywności. Francuzi zamknęli lukę pod Montdidier, a Brytyjczycy i Australijczycy zatrzymali 2. Armię przed Amiens. 4 kwietnia ostatnie uderzenie obu armii zakończyło się kilkanaście kilometrów od miasta. W dwa tygodnie front przesunięto miejscami o około 50 km, lecz węzeł kolejowy Amiens pozostał w rękach aliantów.",
+   "opisZrodla": "1) [E. Ludendorff, My War Memories 1914-1918, t. 2, Hutchinson, Londyn 1919, s. 597-600](https://archive.org/details/in.ernet.dli.2015.45378); 2) [Sir Douglas Haig’s Despatches, red. J. H. Boraston, Dent, Londyn 1919, s. 195-209](https://archive.org/details/sirdouglashaigsd00haiguoft); 3) [J. E. Edmonds, Military Operations. France and Belgium, 1918, t. 2, Macmillan, Londyn 1937, s. 9-19, 108-137](https://archive.org/details/in.ernet.dli.2015.210684); 4) [P. von Hindenburg, Out of My Life, Cassell, Londyn 1920, s. 347-351](https://archive.org/details/outofmylife00hinduoft)"
+  },
+  {
+   "id": "iw128-1-3b",
+   "typ": "znacznik",
+   "nr": "128.1.3b",
+   "nazwa": "Działo dalekonośne zaczyna ostrzał Paryża",
+   "data": "23 marca 1918 r.",
+   "lat": 48.8878,
+   "lng": 2.3745,
+   "symbol": "alarm",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "23 marca 1918 r. o 7:20 w Paryżu wybuchł pierwszy pocisk niemieckiego działa dalekonośnego, strzelającego z odległości około 120 km. Dotąd miastu zagrażały tylko samoloty i sterowce, bo zwykła artyleria nosiła najwyżej kilkadziesiąt kilometrów. Działo zbudowały zakłady Kruppa w Essen pod kierunkiem prof. Fritza Rausenbergera, a trzy stanowiska urządzono w lesie pod Crépy-en-Laon. Ostrzał zgrano z ofensywą rozpoczętą dwa dni wcześniej, licząc na osłabienie nastrojów w stolicy. Lotnicy na próżno szukali bombowców, a wybuchy powtarzały się co kilkanaście minut. Jeszcze tego samego dnia artylerzyści rozpoznali z odłamków, że to pociski, i wskazali okolice Laon. Do 14:45 na miasto i przedmieścia spadło około 25 pocisków, od których zginęło 16 osób. Alarm przerwał przedstawienia w teatrach i zatrzymał metro, lecz jeszcze tego popołudnia miasto wracało do zwykłych zajęć. Do 9 sierpnia 1918 r. w czterech okresach wystrzelono około 320 pocisków, które według C. Dutrône’a zabiły 256 osób i raniły 625. Działo nie wywołało paniki i nie wpłynęło na przebieg ofensywy, lecz zapowiadało rażenie miast z daleka.",
+   "opisZrodla": "1) [H. W. Miller, The Paris Gun, Jonathan Cape and Harrison Smith, Nowy Jork 1930, s. 1-27](https://archive.org/details/parisgun); 2) [C. Dutrône, Paris Guns, 1914-1918-online, Freie Universität Berlin, 2014](https://encyclopedia.1914-1918-online.net/pdf/1914-1918-Online-paris_guns-2014-10-08.pdf); 3) [E. Ludendorff, My War Memories 1914-1918, t. 2, Hutchinson, Londyn 1919, s. 602-603](https://archive.org/details/in.ernet.dli.2015.45378)",
+   "opisUwagi": "Ludendorff pisał o wielkim wrażeniu, jakie ostrzał wywarł w Paryżu, a C. Dutrône ocenia, że mieszkańców nie sterroryzowano. Liczbę pierwszych pocisków podaje się na 22-25."
+  },
+  {
+   "id": "iw128-1-3c",
+   "typ": "znacznik",
+   "nr": "128.1.3c",
+   "nazwa": "Operacja Mars pod Arras",
+   "data": "28 marca 1918 r.",
+   "lat": 50.293,
+   "lng": 2.7819,
+   "symbol": "tarcza",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "28 marca 1918 r. niemiecka 17. Armia gen. Ottona von Belowa uderzyła po obu brzegach Scarpe pod Arras, a operacja „Mars” załamała się w ciągu jednego dnia. Gen. Erich Ludendorff chciał zdobyć punkt oparcia brytyjskiej obrony, bo natarcie na północnym skrzydle ofensywy nie posuwało się naprzód. Główny atak prowadziło dziewięć dywizji, a dwie następne szły w drugim rzucie. Odpierały je cztery dywizje brytyjskiej 3. Armii gen. Juliana Bynga i 1. Armii gen. Henry’ego Horne’a. Ogień artylerii rozpoczął się o 3:00, a piechota ruszyła około 7:30 w dobrej widoczności, bez osłony mgły. Niemcy zajęli część pierwszej strefy, lecz przed główną linią zatrzymały ich działa i karabiny maszynowe. Próby ponowienia ataku na południowym brzegu rzeki ustały po południu. Wzgórza Vimy i miasto Arras pozostały w rękach brytyjskich. Dokładnych strat z tego dnia nie ogłoszono, a brytyjska historia oficjalna pisze o bardzo ciężkich stratach niemieckich. Wieczorem Ludendorff odwołał dalsze ataki pod Arras i polecił przygotować uderzenie nad Lys.",
+   "opisZrodla": "1) [J. E. Edmonds, Military Operations. France and Belgium, 1918, t. 2, Macmillan, Londyn 1937, s. 41, 53, 59-74](https://archive.org/details/in.ernet.dli.2015.210684); 2) [Sir Douglas Haig’s Despatches, red. J. H. Boraston, Dent, Londyn 1919, s. 211-213](https://archive.org/details/sirdouglashaigsd00haiguoft); 3) [W. S. Churchill, The World Crisis 1916-1918, cz. 2, Thornton Butterworth, Londyn 1927, s. 419](https://archive.org/details/in.ernet.dli.2015.206774); 4) [E. Ludendorff, My War Memories 1914-1918, t. 2, Hutchinson, Londyn 1919, s. 604](https://archive.org/details/in.ernet.dli.2015.45378)",
+   "opisUwagi": "Przebieg opisują tu głównie źródła brytyjskie; Ludendorff wspomina o niepowodzeniu tylko ogólnie."
+  },
+  {
+   "id": "iw128-1-3d",
+   "typ": "znacznik",
+   "nr": "128.1.3d",
+   "nazwa": "Pocisk w kościele Saint-Gervais w Paryżu",
+   "data": "29 marca 1918 r.",
+   "lat": 48.8556,
+   "lng": 2.3546,
+   "symbol": "trumna",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "29 marca 1918 r., w Wielki Piątek, pocisk niemieckiego działa dalekonośnego trafił w kościół Saint-Gervais w centrum Paryża. Ostrzał miał osłabić morale mieszkańców, a działo nie pozwalało celować w wybrany budynek. Strzelała bateria spod Crépy-en-Laon, oddalona od miasta o około 120 km. Do popołudnia tego dnia miasta nie ostrzeliwano, więc wielu mieszkańców sądziło, że dzień minie spokojnie. Około 16:30 kościół był pełen wiernych, którzy przyszli na wielkopiątkowe nabożeństwo i śpiew. Pocisk uderzył w filar, a kamienne sklepienie runęło na modlących się w nawie. Żołnierze francuscy i amerykańscy, sanitariusze, księża i przechodnie wynosili rannych spod kamieni. Na miejsce przybyli prezydent Raymond Poincaré i premier Georges Clemenceau. Władze Paryża podają 91 zabitych, w tym 52 kobiety, a wśród ofiar byli też cudzoziemcy, między innymi szwajcarski dyplomata Henri Stroehlin. Było to najtragiczniejsze pojedyncze trafienie w czasie ostrzału stolicy, a ofiary upamiętnia dziś kaplica w południowej nawie bocznej tego kościoła, którego dach odbudowano dopiero po wojnie.",
+   "opisZrodla": "1) [H. W. Miller, The Paris Gun, Jonathan Cape and Harrison Smith, Nowy Jork 1930, s. 59-61](https://archive.org/details/parisgun); 2) [C. Dutrône, Paris Guns, 1914-1918-online, Freie Universität Berlin, 2014](https://encyclopedia.1914-1918-online.net/pdf/1914-1918-Online-paris_guns-2014-10-08.pdf); 3) [1 lieu, 3 histoires: l’église Saint-Gervais-Saint-Protais, Ville de Paris](https://www.paris.fr/pages/1-lieu-3-histoires-l-eglise-saint-gervais-saint-protais-35355); 4) [En images: Paris bombardée pendant la Première Guerre mondiale, Ville de Paris](https://www.paris.fr/pages/images-d-archives-paris-bombardee-pendant-la-premiere-guerre-mondiale-6112)",
+   "opisUwagi": "Liczbę zabitych podaje się na około 75 (C. Dutrône), 88 (H. W. Miller) i 91 (Ville de Paris), a rannych na 60-90."
+  },
+  {
+   "id": "iw128-1-4",
+   "typ": "znacznik",
+   "nr": "128.1.4",
+   "nazwa": "Gen. Foch koordynuje wojska alianckie (Doullens)",
+   "data": "26 marca 1918 r.",
+   "lat": 50.1515,
+   "lng": 2.3516,
+   "symbol": "pioro",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Francja",
+    "Wielka Brytania"
+   ],
+   "opis": "26 marca 1918 r. w ratuszu w Doullens przywódcy Francji i Wielkiej Brytanii powierzyli gen. Ferdinandowi Fochowi koordynację wojsk alianckich na froncie zachodnim. Niemcy zbliżali się do Amiens, a między armią brytyjską i francuską otwierała się luka. Obradowali między innymi prezydent Raymond Poincaré, premier Georges Clemenceau, brytyjski minister Alfred Milner, marsz. Douglas Haig, gen. Philippe Pétain i gen. Henry Wilson. Pétain przedstawił sytuację pesymistycznie, a Foch domagał się obrony każdego kawałka terenu przed Amiens. Pierwszy projekt dawał Fochowi koordynację tylko wokół Amiens. Haig poprosił o rozszerzenie jego uprawnień na cały front zachodni, co Milner i Clemenceau podpisali. Naczelni dowódcy mieli dostarczać Fochowi informacji, ale nie podlegali mu w pełni. Już tego dnia Foch objeżdżał sztaby i nakazywał trzymać pozycje oraz przyspieszyć przybycie odwodów francuskich. 3 kwietnia w Beauvais, z udziałem Amerykanów, dostał kierownictwo strategiczne, a 14 kwietnia ustalono dla niego tytuł naczelnego dowódcy armii sprzymierzonych we Francji. Po ponad trzech latach wojny alianci mieli na Zachodzie jednego dowódcę, choć każdy z rządów zachował prawo odwołania w sprawie własnej armii.",
+   "opisZrodla": "1) [J. E. Edmonds, Military Operations. France and Belgium, 1918, t. 1, Macmillan, Londyn 1935, s. 538-543](https://archive.org/details/in.ernet.dli.2015.210686); 2) [F. Foch, The Memoirs of Marshal Foch, tłum. T. Bentley Mott, Heinemann, Londyn 1931, s. 296-299, 312-315](https://archive.org/details/in.ernet.dli.2015.66355); 3) [W. S. Churchill, The World Crisis 1916-1918, cz. 2, Thornton Butterworth, Londyn 1927, s. 424-425](https://archive.org/details/in.ernet.dli.2015.206774); 4) [J. E. Edmonds, Military Operations. France and Belgium, 1918, t. 2, Macmillan, Londyn 1937, s. 7, 115](https://archive.org/details/in.ernet.dli.2015.210684)",
+   "opisUwagi": "Foch, Haig i Clemenceau różnie opisywali potem, kto pierwszy zaproponował wspólne dowództwo. Sam tytuł nadano dopiero w kwietniu."
+  },
+  {
+   "id": "iw128-1-5",
+   "typ": "znacznik",
+   "nr": "128.1.5",
+   "nazwa": "Operacja Georgette nad Lys",
+   "data": "9-29 kwietnia 1918 r.",
+   "lat": 50.6458,
+   "lng": 2.637,
+   "symbol": "ofensywa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Od 9 do 29 kwietnia 1918 r. niemieckie 6. i 4. Armia prowadziły we Flandrii operację „Georgette”, zwaną też bitwą nad Lys. Celem był węzeł kolejowy Hazebrouck i odcięcie Brytyjczyków od portów nad kanałem La Manche. Atakiem kierowała grupa armii księcia Rupprechta, w której 6. Armią dowodził gen. Ferdinand von Quast, a 4. Armią gen. Friedrich Sixt von Armin. Broniły się brytyjskie 1. Armia gen. Henry’ego Horne’a i 2. Armia gen. Herberta Plumera, osłabione po walkach nad Sommą. Pierwszego dnia Niemcy przełamali front między Armentières a La Bassée i doszli do Lys. 10 kwietnia zajęli Messines, 11 kwietnia Armentières i Merville, a w nocy z 15 na 16 kwietnia Bailleul. Hazebrouck zasłoniły między innymi brytyjskie brygady gwardii i australijska 1. Dywizja, a Plumer oddał bez walki grzbiet Passchendaele. Gen. Ferdinand Foch przysłał dywizje francuskie, a po nieudanym szturmie 29 kwietnia Ludendorff przerwał ofensywę. Brytyjczycy stracili tu w kwietniu około 76-82 tys. ludzi, a straty niemieckie portugalska telewizja publiczna RTP szacuje na około 90 tys. Porty pozostały w rękach aliantów, a zdobyty łuk frontu był dla Niemców trudny do obrony.",
+   "opisZrodla": "1) [J. E. Edmonds, Military Operations. France and Belgium, 1918, t. 2, Macmillan, Londyn 1937, s. 153-168, 249, 490](https://archive.org/details/in.ernet.dli.2015.210684); 2) [E. Ludendorff, My War Memories 1914-1918, t. 2, Hutchinson, Londyn 1919, s. 604-608](https://archive.org/details/in.ernet.dli.2015.45378); 3) [Sir Douglas Haig’s Despatches, red. J. H. Boraston, Dent, Londyn 1919, s. 219-234](https://archive.org/details/sirdouglashaigsd00haiguoft); 4) [F. Ribeiro de Meneses, Lys, Battle of the, 1914-1918-online, Freie Universität Berlin, 2019](https://encyclopedia.1914-1918-online.net/article/lys-battle-of-the/); 5) [A operação Georgette: como as trincheiras portuguesas foram atacadas, RTP, Portugal na I Grande Guerra](https://www.rtp.pt/noticias/primeira-guerra-mundial/a-operao-georgette-como-as-trincheiras-portuguesas-foram-atacadas_n1064177)",
+   "opisUwagi": "Dla obu kwietniowych i marcowych ofensyw razem źródło niemieckie podaje 348 300 strat. Pewnych danych niemieckich dla samej „Georgette” w otwartych źródłach nie ma."
+  },
+  {
+   "id": "iw128-1-5a",
+   "typ": "znacznik",
+   "nr": "128.1.5a",
+   "nazwa": "Klęska korpusu portugalskiego nad Lys",
+   "data": "9 kwietnia 1918 r.",
+   "lat": 50.6094,
+   "lng": 2.7884,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Portugalia",
+    "Niemcy"
+   ],
+   "opis": "9 kwietnia 1918 r. niemiecka 6. Armia rozbiła nad Lys portugalską 2. Dywizję z Portugalskiego Korpusu Ekspedycyjnego. Portugalczycy trzymali około 11 km frontu, od miesięcy nie dostawali uzupełnień, a następnej nocy mieli zostać zluzowani. Osiem dywizji pierwszego rzutu prowadził gen. Ferdinand von Quast. Portugalską dywizją dowodził gen. Manuel Gomes da Costa, podległy brytyjskiemu XI Korpusowi gen. Richarda Hakinga. O 4:15 zaczął się ostrzał, który przerwał łączność i trafił w kwatery sztabów. Około 8:00 piechota niemiecka wyszła z mgły i obeszła punkty oporu od skrzydeł. Część batalionów broniła się do południa, między innymi pod La Couture, gdzie według relacji portugalskiej opór trwał do rana 10 kwietnia. Do wieczora dywizja przestała istnieć jako zwarta jednostka, a Niemcy doszli do rzek Lawe i Lys. Zginęło około 400 Portugalczyków, a 6-7,4 tys. dostało się do niewoli; straty niemieckie na tym odcinku nie są znane. Korpusu nie odbudowano jako siły frontowej, a w Portugalii klęska stała się sporem o odpowiedzialność rządu i dowódców.",
+   "opisZrodla": "1) [J. E. Edmonds, Military Operations. France and Belgium, 1918, t. 2, Macmillan, Londyn 1937, s. 147-168, 177](https://archive.org/details/in.ernet.dli.2015.210684); 2) [F. Ribeiro de Meneses, Lys, Battle of the, 1914-1918-online, Freie Universität Berlin, 2019](https://encyclopedia.1914-1918-online.net/article/lys-battle-of-the/); 3) [G. Mota, Batalha de La Lys: um relato pessoal, „Revista Portuguesa de História” t. 38, 2006, s. 82-90](https://ap1.sib.uc.pt/bitstream/10316.2/44999/1/batalha_de_la_lys.pdf); 4) [A operação Georgette: como as trincheiras portuguesas foram atacadas, RTP, Portugal na I Grande Guerra](https://www.rtp.pt/noticias/primeira-guerra-mundial/a-operao-georgette-como-as-trincheiras-portuguesas-foram-atacadas_n1064177); 5) [Batalha de La Lys, Infopédia, Porto Editora](https://www.infopedia.pt/artigos/$batalha-de-la-lys)",
+   "opisUwagi": "Brytyjska historia oficjalna pisała o słabym oporze, a strona portugalska odpowiedziała, że sąsiednie dywizje brytyjskie odsłoniły jej skrzydła. Infopédia podaje 1341 zabitych, zapewne razem z zaginionymi lub za dłuższy okres."
+  },
+  {
+   "id": "iw128-1-5b",
+   "typ": "znacznik",
+   "nr": "128.1.5b",
+   "nazwa": "Rozkaz Haiga „plecami do muru”",
+   "data": "11 kwietnia 1918 r.",
+   "lat": 50.4654,
+   "lng": 1.777,
+   "symbol": "rozkaz",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "11 kwietnia 1918 r. marsz. Douglas Haig wydał do wojsk brytyjskich we Francji i Flandrii specjalny rozkaz dzienny, zapamiętany dzięki słowom o plecach przy murze. Niemcy przełamali front nad Lys, a za nim zostawało niewiele miejsca do odwrotu przed portami. Haig napisał tekst odręcznie, a rękopis podarował później swojemu sekretarzowi Philipowi Sassoonowi. Przypomniał, że przeciwnik rzucił do walki 106 dywizji i chce rozdzielić sojuszników oraz zająć porty nad kanałem. Podziękował żołnierzom i zapewnił, że armia francuska szybko idzie z pomocą. Nakazał bronić każdej pozycji do ostatniego człowieka i zakazał odwrotu. Brytyjska historia oficjalna twierdzi, że rozkaz umocnił wolę walki, natomiast ppor. Huntly Gordon wspominał, że w jego baterii przyjęto go w milczeniu. 13 kwietnia tekst wydrukowały gazety w Wielkiej Brytanii. Od 21 marca do 5 kwietnia armia brytyjska straciła już około 160 tys. ludzi. W praktyce wojska cofały się nadal, między innymi z grzbietu Passchendaele, a sam rozkaz stał się jednym z najczęściej przytaczanych tekstów tej wojny.",
+   "opisZrodla": "1) [J. E. Edmonds, Military Operations. France and Belgium, 1918, t. 2, Macmillan, Londyn 1937, s. 249, 489, 512](https://archive.org/details/in.ernet.dli.2015.210684); 2) [M. Day, With our backs to the wall: Sir Douglas Haig’s Special Order, British Library, 2018](https://www.bl.uk/stories/blogs/posts/with-our-backs-to-the-wall-sir-douglas-haigs-special-order-1918); 3) [W. S. Churchill, The World Crisis 1916-1918, cz. 2, Thornton Butterworth, Londyn 1927, s. 433](https://archive.org/details/in.ernet.dli.2015.206774); 4) [Backs to the wall, Anzac Voices, Australian War Memorial](https://www.awm.gov.au/visit/exhibitions/anzac-voices/backs-wall)",
+   "opisUwagi": "Wersja drukowana pomija ostatnie zdanie rękopisu, w którym Haig wzywał do zachowania otuchy. Ocena wpływu rozkazu na żołnierzy jest sporna."
+  },
+  {
+   "id": "iw128-1-5c",
+   "typ": "znacznik",
+   "nr": "128.1.5c",
+   "nazwa": "Niemcy zdobywają Kemmelberg",
+   "data": "25-26 kwietnia 1918 r.",
+   "lat": 50.779,
+   "lng": 2.814,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "25 kwietnia 1918 r. wojska niemieckie zdobyły wzgórze Kemmel na południowy zachód od Ypres, a 26 kwietnia odparły próbę jego odzyskania. Wzniesienie dawało wgląd w brytyjskie pozycje i drogi wokół Ypres. Uderzenie prowadziła 4. Armia gen. Friedricha Sixta von Armina, a na samo wzgórze skierowano Korpus Alpejski, odpowiadający siłą dywizji. Wzgórza broniła francuska 28. Dywizja, która kilka dni wcześniej zluzowała Brytyjczyków, oraz niewielki oddział brytyjski. O 2:30 zaczął się ostrzał pociskami gazowymi i burzącymi, który uciszył większość francuskich baterii. O 6:00 ruszyły trzy i pół dywizji, a po 7:00 bawarski pułk lejbgwardii był na szczycie, zanim odwody wyszły z podziemnych schronów. Po południu Niemcy zatrzymali się nad potokiem Kemmelbeek, a sąsiednie oddziały brytyjskie musiały się cofnąć. 26 kwietnia 25. Dywizja brytyjska weszła do wsi Kemmel, lecz bez wsparcia musiała się wycofać. Korpus Alpejski zgłosił 2600 jeńców, a w ossuarium pod wzgórzem spoczywa 5294 Francuzów poległych w tych tygodniach. Brytyjczycy skrócili front pod Ypres, ale Niemcy nie wykorzystali wyłomu, a gen. Erich Ludendorff nazwał zdobycie wzgórza szczytem walk nad Lys.",
+   "opisZrodla": "1) [J. E. Edmonds, Military Operations. France and Belgium, 1918, t. 2, Macmillan, Londyn 1937, s. 410-435](https://archive.org/details/in.ernet.dli.2015.210684); 2) [Sir Douglas Haig’s Despatches, red. J. H. Boraston, Dent, Londyn 1919, s. 232-234](https://archive.org/details/sirdouglashaigsd00haiguoft); 3) [E. Ludendorff, My War Memories 1914-1918, t. 2, Hutchinson, Londyn 1919, s. 607](https://archive.org/details/in.ernet.dli.2015.45378); 4) [Le Mont Kemmel et la 3e bataille des Flandres, Horizon 14-18](https://horizon14-18.eu/kemmel.html)",
+   "opisUwagi": "Hindenburg pisze o załamaniu obrony angielskiej, choć szczytu bronili przede wszystkim Francuzi. Ossuarium obejmuje poległych z całej bitwy, nie tylko z 25 i 26 kwietnia."
+  },
+  {
+   "id": "iw128-1-6",
+   "typ": "znacznik",
+   "nr": "128.1.6",
+   "nazwa": "Amerykanie pod Seicheprey",
+   "data": "20 kwietnia 1918 r.",
+   "lat": 48.87,
+   "lng": 5.79,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Stany Zjednoczone",
+    "Niemcy"
+   ],
+   "opis": "20 kwietnia 1918 r. niemieckie oddziały szturmowe wtargnęły do wsi Seicheprey w Lotaryngii, bronionej przez amerykańską 26. Dywizję. Dywizja, złożona z gwardii narodowej Nowej Anglii, od niedawna trzymała spokojny odcinek na południe od występu Saint-Mihiel. Wypad o kryptonimie „Kirschblüte” przygotował 259. Rezerwowy Pułk Piechoty wspierany przez batalion szturmowy i saperów, razem co najmniej 1000-1200 ludzi. Amerykańskim 102. Pułkiem Piechoty dowodził płk John Parker, w samej wsi mjr George Rau, a dywizją gen. Clarence Edwards. Nad ranem silny ogień odciął odcinek od odwodów, a gęsta mgła zasłoniła podejście. Napastnicy przeszli przez pierwszą linię, po szóstej weszli do Seicheprey i zniszczyli schrony, punkt opatrunkowy i kuchnie. We wsi mjr Rau zebrał do obrony także kucharzy, piekarzy i pisarzy, a przed ósmą Niemcy odeszli do zajętych okopów. Wieczorem atakujący wrócili na swoje pozycje, a kontratak wyznaczony na świt 21 kwietnia odwołano. Niemcy uprowadzili 183 jeńców, Amerykanie mieli około 80 zabitych i 400 rannych, a strona niemiecka oceniała własne straty na 300-400 ludzi. Było to pierwsze większe starcie Amerykanów z doświadczonym przeciwnikiem, a Niemcy ogłosili je w komunikatach jako dowód swojej przewagi.",
+   "opisZrodla": "1) [S. Laudan, Landsknechte v Sportsmen: Operation Kirschblüte, Seicheprey, „Stand To!” nr 92, Western Front Association, 2011](https://www.westernfrontassociation.com/world-war-i-articles/2011/september/landsknechte-v-sportsmen-operation-kirschbluete-seicheprey-20-april-1918/); 2) [J. Hodges, Seicheprey, Crucible of the 26th Division, cz. 2, National Archives, 2020](https://text-message.blogs.archives.gov/2020/04/23/seicheprey-crucible-of-the-26th-division-part-ii/); 3) [American Armies and Battlefields in Europe, American Battle Monuments Commission, Waszyngton 1938, s. 126](https://archive.org/details/americanarmiesba00wash); 4) [H. A. Benwell, History of the Yankee Division, Cornhill, Boston 1919, s. 70-74](https://archive.org/details/historyofyankeed00benw)",
+   "opisUwagi": "Dowódca dywizji twierdził, że Niemcy stracili 1200 ludzi, czego dokumenty niemieckie nie potwierdzają. Liczby strat amerykańskich wahają się od 278 do 1064, zależnie od tego, czy liczono zatrutych gazem."
+  },
+  {
+   "id": "iw128-1-7",
+   "typ": "znacznik",
+   "nr": "128.1.7",
+   "nazwa": "Villers-Bretonneux i pierwsza walka czołgów z czołgami",
+   "data": "24-25 kwietnia 1918 r.",
+   "lat": 49.8627,
+   "lng": 2.5183,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy",
+    "Wielka Brytania",
+    "Australia"
+   ],
+   "opis": "24 kwietnia 1918 r. Niemcy zdobyli Villers-Bretonneux pod Amiens, a następnego dnia odebrały je wojska australijskie i brytyjskie. Ze wzgórz przy miasteczku można było ostrzeliwać ważny węzeł kolejowy Amiens. Niemiecka 2. Armia gen. Georga von der Marwitza użyła czterech dywizji i trzynastu własnych czołgów A7V. Broniła się brytyjska 8. Dywizja z III Korpusu, uzupełniona młodymi żołnierzami po marcowych stratach. Rano we mgle czołgi otworzyły przejście piechocie, a obrońcy bez broni przeciwpancernej stracili miasteczko. Koło Cachy trzy brytyjskie czołgi Mark IV spotkały A7V „Nixe” por. Wilhelma Biltza, który uszkodził dwa z nich, uzbrojone tylko w karabiny maszynowe. Trzeci, z działami, pod dowództwem ppor. Franka Mitchella trafił „Nixe” kilka razy i załoga ją opuściła, lecz potem wróciła wozem do swoich linii. O 22:00 bez przygotowania artyleryjskiego uderzyły australijskie 13. i 15. Brygada, które okrążyły miasteczko, oczyszczone 25 kwietnia z pomocą Brytyjczyków. Wzięto blisko 1000 jeńców, a niemiecka 77. Rezerwowa Dywizja podała 2945 strat; Niemcy ogłosili wzięcie 2400 jeńców i utracili co najmniej dwa A7V. Bój zakończył ostatnią niemiecką próbę zbliżenia się do Amiens i przyniósł pierwsze starcie czołgów z czołgami.",
+   "opisZrodla": "1) [J. E. Edmonds, Military Operations. France and Belgium, 1918, t. 2, Macmillan, Londyn 1937, s. 383-405](https://archive.org/details/in.ernet.dli.2015.210684); 2) [Sir Douglas Haig’s Despatches, red. J. H. Boraston, Dent, Londyn 1919, s. 231-232](https://archive.org/details/sirdouglashaigsd00haiguoft); 3) [C. G. Sweeting, Tank versus Panzer, HistoryNet](https://historynet.com/tank-versus-panzer/); 4) [A7V 561 „Nixe”, zbiory Australian War Memorial](https://www.awm.gov.au/collection/C261693); 5) [E. Ludendorff, My War Memories 1914-1918, t. 2, Hutchinson, Londyn 1919, s. 599](https://archive.org/details/in.ernet.dli.2015.45378)",
+   "opisUwagi": "Pełnych strat obu stron źródła nie podają. Nazwisko dowódcy zapisuje się jako Biltz albo Blitz."
+  },
+  {
+   "id": "iw128-2-1",
+   "typ": "znacznik",
+   "nr": "128.2.1",
+   "nazwa": "Operacja Blücher-Yorck",
+   "data": "27 maja - 6 czerwca 1918 r.",
+   "lat": 49.4492,
+   "lng": 3.6803,
+   "symbol": "ofensywa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Od 27 maja do 6 czerwca 1918 r. Niemcy prowadzili nad Aisne operację „Blücher-Yorck”, zwaną też trzecią bitwą nad Aisne. Gen. Erich Ludendorff chciał ściągnąć tu francuskie odwody z Flandrii, by potem rozbić tam Brytyjczyków. Uderzały 7. Armia i skrzydło 1. Armii z grupy armii niemieckiego następcy tronu, wspierane przez około cztery tysiące dział. Broniła się francuska 6. Armia gen. Denisa Duchêne’a, w której skład wchodził brytyjski IX Korpus, przysłany tu na odpoczynek. Duchêne wbrew zaleceniom gen. Philippe’a Pétaina skupił piechotę w pierwszej pozycji, gdzie zniszczył ją nocny ostrzał. Łatwy sukces skłonił Ludendorffa do rozszerzenia celów, choć pierwotny plan kończył się tuż za rzeką Vesle. Pétain wprowadził do walki ponad 35 dywizji francuskich, a gen. John Pershing oddał mu dwie amerykańskie. Pod Reims, nad Marną i przed lasem Villers-Cotterêts natarcie stanęło w pierwszych dniach czerwca. Do 6 czerwca Francuzi stracili ponad 98 tys. ludzi, Brytyjczycy do 19 czerwca blisko 29 tys., a Niemcy według własnych danych około 130 tys. do połowy miesiąca. Niemcy zajęli głęboki występ z jedną główną linią kolejową, narażony na uderzenie z boku, a plan ataku we Flandrii odłożono.",
+   "opisZrodla": "1) [J. E. Edmonds, Military Operations. France and Belgium, 1918, t. 3, Macmillan, Londyn 1939, s. 27-29, 39-41, 142, 156-164](https://archive.org/details/in.ernet.dli.2015.210685); 2) [E. Ludendorff, My War Memories 1914-1918, t. 2, Hutchinson, Londyn 1919, s. 614-632](https://archive.org/details/in.ernet.dli.2015.45378); 3) [L’offensive allemande du 27 mai au 1 juin 1918 dans l’Aisne, Horizon 14-18](https://horizon14-18.eu/champagne-suite.html); 4) [1918: the Second Battle of the Marne (27 May - 6 August), Chemins de mémoire, Ministère des Armées](https://www.cheminsdememoire.gouv.fr/en/1918-second-battle-marne-27-may-6-august)",
+   "opisUwagi": "W części prac bitwa kończy się 3 albo 4 czerwca. Dane niemieckie nie obejmują lżej rannych, a obliczenia francuskie dają Niemcom za sam maj 240 tys. strat."
+  },
+  {
+   "id": "iw128-2-1a",
+   "typ": "ruch",
+   "nr": "128.2.1a",
+   "nazwa": "7. Armia niemiecka → przez Aisne nad Marnę",
+   "data": "27 maja - 3 czerwca 1918 r.",
+   "pkt": [
+    [
+     49.478,
+     3.516
+    ],
+    [
+     49.411,
+     3.599
+    ],
+    [
+     49.299,
+     3.618
+    ],
+    [
+     49.308,
+     3.679
+    ],
+    [
+     49.183,
+     3.513
+    ],
+    [
+     49.088,
+     3.532
+    ],
+    [
+     49.046,
+     3.403
+    ]
+   ],
+   "kolor": "#ffd600",
+   "rodzajRuchu": "przelamanie",
+   "grubosc": 6,
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Od 27 maja do 3 czerwca 1918 r. niemiecka 7. Armia przeszła z doliny Ailette przez grzbiet Chemin des Dames, Aisne i Vesle nad Marnę. Początkowo wyznaczono jej linię kilka kilometrów za Vesle, a dalszy marsz nakazano dopiero po udanym pierwszym dniu. Dowodził gen. Max von Boehn, a w środku szły cztery korpusy, wśród nich korpus gen. Richarda von Conty. 27 maja po ostrzale trwającym od 1:00 piechota ruszyła przed 4:00 przez Ailette po przygotowanych kładkach. Przed południem dywizje były nad Aisne, gdzie zdobyły niezniszczone mosty, a wieczorem pierwsze bataliony przekroczyły Vesle, około 20 km od linii wyjścia. 28 maja padło Fismes, 29 maja Soissons i Fère-en-Tardenois. 30 maja czołówki stanęły nad Marną między Château-Thierry a Dormans, lecz most pod Jaulgonne był już wysadzony. Francuskie dywizje, zwożone koleją i ciężarówkami, zagrodziły drogę po obu stronach występu. 3 czerwca Francuzi zlikwidowali mały niemiecki przyczółek pod Jaulgonne, a zmęczone wojska 7. Armii cierpiały na brak zaopatrzenia. W tydzień zdobyto około 50 km terenu, a Niemcy zameldowali ponad 50 tys. jeńców i 800 dział już do 30 maja.",
+   "opisZrodla": "1) [J. E. Edmonds, Military Operations. France and Belgium, 1918, t. 3, Macmillan, Londyn 1939, s. 28, 85-102, 142-157](https://archive.org/details/in.ernet.dli.2015.210685); 2) [E. Ludendorff, My War Memories 1914-1918, t. 2, Hutchinson, Londyn 1919, s. 628-630](https://archive.org/details/in.ernet.dli.2015.45378); 3) [L’offensive allemande du 27 mai au 1 juin 1918 dans l’Aisne, Horizon 14-18](https://horizon14-18.eu/champagne-suite.html); 4) [1918: the Second Battle of the Marne (27 May - 6 August), Chemins de mémoire, Ministère des Armées](https://www.cheminsdememoire.gouv.fr/en/1918-second-battle-marne-27-may-6-august)"
+  },
+  {
+   "id": "iw128-2-1b",
+   "typ": "znacznik",
+   "nr": "128.2.1b",
+   "nazwa": "Amerykanie pod Château-Thierry",
+   "data": "31 maja - 4 czerwca 1918 r.",
+   "lat": 49.0464,
+   "lng": 3.403,
+   "symbol": "tarcza",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Stany Zjednoczone",
+    "Francja"
+   ],
+   "opis": "Od 31 maja do 4 czerwca 1918 r. amerykańska 3. Dywizja pomagała Francuzom bronić przepraw przez Marnę w Château-Thierry. Niemcy dotarli nad rzekę dzień wcześniej, a droga do Paryża liczyła stąd niecałe sto kilometrów. Dywizją dowodził gen. Joseph Dickman, a pierwszy przybył zmotoryzowany 7. Batalion Karabinów Maszynowych mjr. Edwarda Taylora. Miasta broniła francuska 10. Dywizja Kolonialna, w której służyli także strzelcy senegalscy z Afryki Zachodniej. Wieczorem 31 maja batalion ustawił broń na południowym brzegu i wziął pod ogień oba mosty. Por. John Bissell przeszedł z dwoma karabinami maszynowymi na północny brzeg, by wesprzeć Francuzów. W nocy z 1 na 2 czerwca francuscy saperzy wysadzili most drogowy, a oddział Bissella przebił się z powrotem przez most kolejowy. 2 czerwca odparto próbę przejścia Niemców tą drugą przeprawą, a w nocy z 3 na 4 czerwca batalion zluzowano. Północna część miasta pozostała w rękach niemieckich aż do lipca, a pełnych strat obu stron źródła nie podają. Był to pierwszy udział amerykańskiej dywizji w obronie linii Marny, szeroko opisywany przez prasę jako znak przybycia nowych sił.",
+   "opisZrodla": "1) [American Armies and Battlefields in Europe, American Battle Monuments Commission, Waszyngton 1938, s. 31, 58](https://archive.org/details/americanarmiesba00wash); 2) [G. T. Raach, American Stand at Chateau-Thierry, Warfare History Network](https://warfarehistorynetwork.com/article/american-stand-at-chateau-thierry/); 3) [J. E. Edmonds, Military Operations. France and Belgium, 1918, t. 3, Macmillan, Londyn 1939, s. 145-149](https://archive.org/details/in.ernet.dli.2015.210685)",
+   "opisUwagi": "Historia brytyjska datuje walkę batalionu na 3 czerwca, źródła amerykańskie na 31 maja - 3 czerwca. Opis opiera się na źródłach alianckich."
+  },
+  {
+   "id": "iw128-2-2",
+   "typ": "znacznik",
+   "nr": "128.2.2",
+   "nazwa": "Bitwa pod Cantigny",
+   "data": "28-31 maja 1918 r.",
+   "lat": 49.6642,
+   "lng": 2.4893,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Stany Zjednoczone"
+   ],
+   "opis": "Od 28 do 31 maja 1918 r. amerykańska 1. Dywizja zdobyła i utrzymała wieś Cantigny na zachód od Montdidier. Położona na wzgórzu miejscowość dawała Niemcom dobry wgląd w pozycje sojuszników i już dwukrotnie przechodziła z rąk do rąk. Dywizją, podporządkowaną francuskiemu X Korpusowi, dowodził gen. Robert Lee Bullard, a do szturmu wyznaczono 28. Pułk Piechoty. Wsi broniła niemiecka 82. Rezerwowa Dywizja. Żołnierze ćwiczyli wcześniej natarcie na podobnym terenie za frontem. 28 maja o 6:45, po godzinnym ostrzale, piechota ruszyła za wałem ogniowym z francuskimi czołgami i miotaczami ognia i o 7:20 osiągnęła wszystkie cele. Tego dnia Francuzi zaczęli zabierać swoje ciężkie działa nad Aisne, więc niemiecka artyleria mogła silnie ostrzeliwać zdobyte pozycje. Do 30 maja obrońcy odparli kilka kontrataków, a następnej nocy 16. Pułk Piechoty zluzował wykrwawione bataliony. Amerykanie stracili w tych dniach 1067 ludzi, w tym 199 zabitych, natomiast pełnych strat niemieckich otwarte źródła nie podają. Było to pierwsze natarcie przeprowadzone przez amerykańską dywizję, niewielkie, lecz ważne dla oceny jej wartości przez sojuszników i Niemców.",
+   "opisZrodla": "1) [History of the First Division during the World War 1917-1919, Society of the First Division, Winston, Filadelfia 1922, s. 77-86](https://archive.org/details/cu31924027817547); 2) [American Armies and Battlefields in Europe, American Battle Monuments Commission, Waszyngton 1938, s. 413-416](https://archive.org/details/americanarmiesba00wash); 3) [J. E. Edmonds, Military Operations. France and Belgium, 1918, t. 3, Macmillan, Londyn 1939, s. 148](https://archive.org/details/in.ernet.dli.2015.210685)",
+   "opisUwagi": "Dwa główne źródła są amerykańskie, a historia brytyjska tylko potwierdza udział dywizji na tym odcinku. Opis jest więc oparty na danych jednej strony."
+  },
+  {
+   "id": "iw128-2-3",
+   "typ": "znacznik",
+   "nr": "128.2.3",
+   "nazwa": "Bitwa o las Belleau",
+   "data": "1-26 czerwca 1918 r.",
+   "lat": 49.073,
+   "lng": 3.29,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Stany Zjednoczone"
+   ],
+   "opis": "Od 1 do 26 czerwca 1918 r. amerykańska 2. Dywizja walczyła o las Belleau na północny zachód od Château-Thierry. Dywizja najpierw zagrodziła Niemcom szosę do Paryża i do 5 czerwca odparła ich ataki. Dowodził nią gen. Omar Bundy, a jej 4. Brygadą, złożoną z piechoty morskiej, gen. James Harbord. Las trzymał głównie 461. Pułk z niemieckiej 237. Dywizji, później wspierany przez następne jednostki. 6 czerwca z rozkazu francuskiego gen. Jeana Degoutte’a brygada zdobyła wzgórze 142 i wieś Bouresches, lecz w lesie utknęła, tracąc 1087 ludzi. 9 czerwca oddziały wycofano na skraj, aby artyleria mogła ostrzelać całe zarośla. Od 10 czerwca Amerykanie zajmowali las częściami, a obie strony ponawiały ataki i używały gazu. Nocą z 25 na 26 czerwca, po długim ostrzale, batalion piechoty morskiej oczyścił północny kraniec. W całym rejonie dywizja straciła ponad 8 tys. ludzi, a Niemcy od 6 do 25 czerwca według ich danych 3518. Francuzi nazwali las imieniem Brygady Piechoty Morskiej, a bój stał się ważną tradycją tej formacji, choć ofensywę niemiecką wstrzymano jeszcze przed głównym szturmem.",
+   "opisZrodla": "1) [M. R. Folse, The Battle of Belleau Wood, Marine Corps History Division, Marine Corps University](https://www.usmcu.edu/Portals/218/HD/Brief%20Histories/Belleau%20Wood.pdf); 2) [American Armies and Battlefields in Europe, American Battle Monuments Commission, Waszyngton 1938, s. 33-47](https://archive.org/details/americanarmiesba00wash); 3) [D. T. Zabecki, U.S. Marines’ Mythic Fight at Belleau Wood, HistoryNet, 2017 („Military History”, 2012)](https://historynet.com/u-s-marines-mythic-fight-belleau-wood/); 4) [J. E. Edmonds, Military Operations. France and Belgium, 1918, t. 3, Macmillan, Londyn 1939, s. 155, 213](https://archive.org/details/in.ernet.dli.2015.210685)",
+   "opisUwagi": "Brygada piechoty morskiej liczyła 4327 strat, a D. Zabecki podaje dla całej dywizji 1811 zabitych i 7966 rannych. Przydomek „Teufel Hunden”, rzekomo nadany przez Niemców, nie ma potwierdzenia w ich dokumentach."
+  },
+  {
+   "id": "iw128-2-4",
+   "typ": "znacznik",
+   "nr": "128.2.4",
+   "nazwa": "Operacja Gneisenau",
+   "data": "9-13 czerwca 1918 r.",
+   "lat": 49.534,
+   "lng": 2.7318,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Od 9 do 13 czerwca 1918 r. niemiecka 18. Armia prowadziła między Montdidier a Noyon operację „Gneisenau”, znaną też jako bitwa nad Matz. Niemcy chcieli poszerzyć zdobyty w maju występ i uwolnić linię kolejową przez Compiègne. Armią dowodził gen. Oskar von Hutier, który miał w pierwszym rzucie jedenaście dywizji. Naprzeciw stała francuska 3. Armia gen. Georges’a Humberta, uprzedzona o ataku przez jeńców i zbiegów. 9 czerwca po ostrzale rozpoczętym o północy Niemcy przeszli w środku około 10 km i wzięli ponad 8 tys. jeńców. 10 czerwca natarcie zwolniło, a prawe skrzydło obrony cofnęło się ku Oise. 11 czerwca przed południem gen. Charles Mangin uderzył z zachodu czterema dywizjami i 163 czołgami. Francuzi posunęli się około 4 km i stracili blisko połowę czołgów, ale zatrzymali przeciwnika, a 12 czerwca nie powiódł się także niemiecki atak pomocniczy pod Soissons. Francuska 3. Armia straciła około 35 tys. ludzi, z tego do 15 tys. jeńców, a straty niemieckie szacuje się na 30 tys. Niemcy nie osiągnęli Compiègne, a szybki kontratak z czołgami bez długiego ostrzału zapowiadał lipcowe działania Mangina.",
+   "opisZrodla": "1) [J. E. Edmonds, Military Operations. France and Belgium, 1918, t. 3, Macmillan, Londyn 1939, s. 171-182, 160](https://archive.org/details/in.ernet.dli.2015.210685); 2) [E. R. J. Wils, La bataille du Matz: de strijd in juni 1918 bij Compiègne, „De Groote Oorlog”, Western Front Association Nederland, 2013](https://wereldoorlog1418.nl/bataille-du-matz/La%20Bataille%20du%20Matz.pdf); 3) [E. Ludendorff, My War Memories 1914-1918, t. 2, Hutchinson, Londyn 1919, s. 632-634](https://archive.org/details/in.ernet.dli.2015.45378); 4) [1918: the Second Battle of the Marne (27 May - 6 August), Chemins de mémoire, Ministère des Armées](https://www.cheminsdememoire.gouv.fr/en/1918-second-battle-marne-27-may-6-august)",
+   "opisUwagi": "Jedne źródła kończą bitwę 12, inne 13 lub 14 czerwca. Straty niemieckie są szacunkiem."
+  },
+  {
+   "id": "iw128-2-5",
+   "typ": "znacznik",
+   "nr": "128.2.5",
+   "nazwa": "Bitwa pod Le Hamel",
+   "data": "4 lipca 1918 r.",
+   "lat": 49.8953,
+   "lng": 2.5794,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Australia",
+    "Wielka Brytania",
+    "Stany Zjednoczone"
+   ],
+   "opis": "4 lipca 1918 r. Korpus Australijski z żołnierzami amerykańskimi zdobył w około półtorej godziny wieś Le Hamel na wschód od Amiens. Niemiecki klin zasłaniał dolinę Sommy i utrudniał przygotowanie większej ofensywy. Plan opracował sztab gen. Johna Monasha, a zatwierdził go gen. Henry Rawlinson z brytyjskiej 4. Armii. Bronili się żołnierze osłabionych niemieckich dywizji, razem około 5 tys. ludzi. Cztery amerykańskie kompanie rozdzielono plutonami między bataliony australijskie, choć gen. John Pershing próbował je wycofać tuż przed atakiem. Samoloty zagłuszyły podjeżdżanie sześćdziesięciu brytyjskich czołgów, a o 3:10 działa położyły ruchomy wał ognia. Piechota i czołgi szły razem, omijając umocniony las i wieś, które oczyszczały osobne oddziały. Amunicję dowoziły czołgi zaopatrzeniowe i zrzucały na spadochronach samoloty. Wzięto około 1500-1600 jeńców, Australijczycy stracili od 775 do 1062 ludzi, Amerykanie od 134 do 176, a Niemcy zapewne ponad 2 tys. Sposób współdziałania piechoty, artylerii, czołgów i lotnictwa opisano w instrukcji brytyjskiego sztabu i użyto na większą skalę w sierpniu.",
+   "opisZrodla": "1) [J. E. Edmonds, Military Operations. France and Belgium, 1918, t. 3, Macmillan, Londyn 1939, s. 197-209](https://archive.org/details/in.ernet.dli.2015.210685); 2) [Battle of Hamel 4 July 1918, Anzac Portal, Department of Veterans’ Affairs (Australia)](https://anzacportal.dva.gov.au/wars-and-missions/ww1/where-australians-served/western-front/battle-of-hamel); 3) [The battle of Hamel: 100 years on, Australian War Memorial, 2018](https://www.awm.gov.au/articles/blog/the-battle-of-hamel-100-years-on); 4) [J. Monash, The Australian Victories in France in 1918, Hutchinson, Londyn 1920, s. 44-64](https://archive.org/details/australianvictor00mona)",
+   "opisUwagi": "Dolne liczby strat pochodzą z brytyjskiej historii oficjalnej i dotyczą głównego ataku, górne z danych australijskich. Straty niemieckie to ocena strony australijskiej."
+  },
+  {
+   "id": "iw128-2-6",
+   "typ": "znacznik",
+   "nr": "128.2.6",
+   "nazwa": "Druga bitwa nad Marną",
+   "data": "15 lipca - 6 sierpnia 1918 r.",
+   "lat": 49.1833,
+   "lng": 3.5126,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Francja",
+    "Stany Zjednoczone",
+    "Wielka Brytania",
+    "Włochy",
+    "Niemcy"
+   ],
+   "opis": "Od 15 lipca do 6 sierpnia 1918 r. toczyła się między Soissons a Reims druga bitwa nad Marną, po której inicjatywa na Zachodzie przeszła do aliantów. Niemcy planowali zdobyć Reims i odciągnąć francuskie odwody, aby następnie uderzyć na Brytyjczyków we Flandrii. Gen. Erich Ludendorff użył do ataku trzech armii, które miały blisko pięćdziesiąt dywizji. Siłami sprzymierzonych kierował gen. Ferdinand Foch, a grupami armii francuskich gen. Philippe Pétain. Alianci znali z zeznań jeńców dzień i godzinę szturmu, więc natarcie załamało się w ciągu trzech dni. Foch nie zgodził się odwołać przygotowanego kontruderzenia, choć Pétain chciał je wstrzymać. 18 lipca francuskie 10. i 6. Armia uderzyły w bok niemieckiego występu, a po obu stronach frontu walczyły też dywizje amerykańskie, brytyjskie i włoskie. Niemcy opuścili brzeg Marny, a na początku sierpnia oddali Soissons i zatrzymali się za Vesle. Alianci wzięli około 35 tys. jeńców i 700 dział, Niemcy stracili według obliczeń francuskich 168 tys. ludzi, a Francuzi od 95 do 200 tys. zależnie od źródła. Ofensywy we Flandrii Ludendorff już nie rozpoczął, a Foch otrzymał 6 sierpnia tytuł marszałka Francji.",
+   "opisZrodla": "1) [J. E. Edmonds, Military Operations. France and Belgium, 1918, t. 3, Macmillan, Londyn 1939, s. 218-240, 288-292](https://archive.org/details/in.ernet.dli.2015.210685); 2) [1918: the Second Battle of the Marne (27 May - 6 August), Chemins de mémoire, Ministère des Armées](https://www.cheminsdememoire.gouv.fr/en/1918-second-battle-marne-27-may-6-august); 3) [E. Ludendorff, My War Memories 1914-1918, t. 2, Hutchinson, Londyn 1919, s. 662-674](https://archive.org/details/in.ernet.dli.2015.45378); 4) [American Armies and Battlefields in Europe, American Battle Monuments Commission, Waszyngton 1938, s. 33-41](https://archive.org/details/americanarmiesba00wash); 5) [P. von Hindenburg, Out of My Life, Cassell, Londyn 1920, s. 369-386](https://archive.org/details/outofmylife00hinduoft); 6) [Second Battle of the Marne, World History Encyclopedia](https://www.worldhistory.org/article/2899/second-battle-of-the-marne/)",
+   "opisUwagi": "Historia brytyjska liczy bitwę od 18 lipca, a walki 15-18 lipca nazywa czwartą bitwą w Szampanii. Dolną liczbę strat francuskich podaje World History Encyclopedia, górną francuskie ministerstwo."
+  },
+  {
+   "id": "iw128-2-6b",
+   "typ": "ruch",
+   "nr": "128.2.6b",
+   "nazwa": "Niemcy → przez Marnę i pod Reims",
+   "data": "15-17 lipca 1918 r.",
+   "pkt": [
+    [
+     49.183,
+     3.513
+    ],
+    [
+     49.088,
+     3.532
+    ],
+    [
+     49.064,
+     3.645
+    ],
+    [
+     49.104,
+     3.773
+    ],
+    [
+     49.168,
+     3.904
+    ]
+   ],
+   "kolor": "#ffd600",
+   "rodzajRuchu": "natarcie",
+   "grubosc": 5,
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Od 15 do 17 lipca 1918 r. trzy armie niemieckie nacierały po obu stronach Reims, a ich zachodnie skrzydło przeszło Marnę. Obie części miały się spotkać pod Épernay i odciąć Reims, przez co 7. Armia zyskałaby drugą linię kolejową. Na zachód od miasta szła 7. Armia gen. Maxa von Boehna, a na wschód 1. i 3. Armia. 15 lipca przed świtem saperzy przeprawili pod zasłoną dymną piechotę koło Dormans i zbudowali mosty pontonowe. Do wieczora powstał tam przyczółek głęboki na około 5 km i szeroki na kilkanaście. Koło Mézy amerykańska 3. Dywizja utrzymała się nad rzeką, a do południa 16 lipca usunęła Niemców ze swojego odcinka. Na wschód od Reims francuska 4. Armia gen. Henriego Gourauda oddała pustą pierwszą linię i zatrzymała szturm przed pozycją pośrednią. Alianckie lotnictwo i artyleria niszczyły mosty na Marnie, przez co brakowało amunicji i żywności. Wieczorem 16 lipca wstrzymano działania na wschód od Reims, a następnego dnia dowództwo uznało odwrót zza rzeki za konieczny. Sześć do ośmiu dywizji pozostało na południowym brzegu do nocy z 19 na 20 lipca, a Reims i Épernay nie zostały zdobyte.",
+   "opisZrodla": "1) [J. E. Edmonds, Military Operations. France and Belgium, 1918, t. 3, Macmillan, Londyn 1939, s. 228-237](https://archive.org/details/in.ernet.dli.2015.210685); 2) [E. Ludendorff, My War Memories 1914-1918, t. 2, Hutchinson, Londyn 1919, s. 662-668](https://archive.org/details/in.ernet.dli.2015.45378); 3) [American Armies and Battlefields in Europe, American Battle Monuments Commission, Waszyngton 1938, s. 34-36](https://archive.org/details/americanarmiesba00wash); 4) [P. von Hindenburg, Out of My Life, Cassell, Londyn 1920, s. 372-378](https://archive.org/details/outofmylife00hinduoft)",
+   "opisUwagi": "Ludendorff podaje odejście zza Marny w nocy z 20 na 21 lipca, historia brytyjska i amerykańska w nocy z 19 na 20 lipca."
+  },
+  {
+   "id": "iw128-2-6a",
+   "typ": "znacznik",
+   "nr": "128.2.6a",
+   "nazwa": "Korpus włoski pod Bligny",
+   "data": "15-24 lipca 1918 r.",
+   "lat": 49.1935,
+   "lng": 3.8596,
+   "symbol": "tarcza",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Włochy"
+   ],
+   "opis": "Od 15 do 24 lipca 1918 r. włoski II Korpus walczył w dolinie Ardre pod Bligny na południowy zachód od Reims. Od czerwca zajmował około 12 km frontu na drodze do Épernay, w składzie francuskiej 5. Armii. Korpus liczył prawie 41 tys. ludzi, a dowodził nim gen. Alberico Albricci, który miał 3. i 8. Dywizję Piechoty. Uderzyły na niego oddziały niemieckiej 7. Armii, które chciały wyjść na tyły Reims. 15 lipca po nocnym ostrzale przerwała się łączność, a jeźdźcy zastępujący telefony ponosili ciężkie straty. Mocniej zaatakowana 8. Dywizja wycofała się wieczorem, tracąc ponad 6 tys. żołnierzy, a 3. Dywizja cofnęła jedno skrzydło, zachowując styczność z obroną miasta. 16 lipca w dolinie Ardre prawie przestał istnieć 75. Pułk Piechoty, ale druga pozycja wytrzymała. 18 lipca Brygada „Salerno” przeszła do kontrataku, a 19 lipca Włochów zluzował brytyjski XXII Korpus. Po bitwie brakowało 327 oficerów i około 10 tys. żołnierzy, z których część zaginęła; osobnych strat niemieckich na tym odcinku źródła nie podają. Część włoskiej artylerii strzelała tu do 24 lipca, a na cmentarzu w Bligny spoczywa dziś ponad 3 tys. Włochów.",
+   "opisZrodla": "1) [M. Fassero, The II Italian Corps Deployment on the Western Front during the First World War, U.S. Army Command and General Staff College, Fort Leavenworth 2015](https://apps.dtic.mil/sti/pdfs/ADA623275.pdf); 2) [The other fronts, Esercito Italiano](https://www.esercito.difesa.it/en/History/The-Great-War/Pagine/The-other-fronts.aspx); 3) [Italians in France 1914-18, Chemins de mémoire, Ministère des Armées](https://www.cheminsdememoire.gouv.fr/en/italians-france-1914-18); 4) [J. E. Edmonds, Military Operations. France and Belgium, 1918, t. 3, Macmillan, Londyn 1939, s. 231-243, 268](https://archive.org/details/in.ernet.dli.2015.210685)",
+   "opisUwagi": "Strona armii włoskiej podaje stratę 22 tys. ludzi do sierpnia, czego inne źródła nie potwierdzają. Piechota korpusu zeszła z frontu 19 lipca, a do 24 lipca pozostała artyleria."
+  },
+  {
+   "id": "iw128-2-6c",
+   "typ": "ruch",
+   "nr": "128.2.6c",
+   "nazwa": "Francuzi i Amerykanie → od Villers-Cotterêts nad Vesle",
+   "data": "18 lipca - 6 sierpnia 1918 r.",
+   "pkt": [
+    [
+     49.253,
+     3.09
+    ],
+    [
+     49.287,
+     3.276
+    ],
+    [
+     49.046,
+     3.403
+    ],
+    [
+     49.183,
+     3.513
+    ],
+    [
+     49.382,
+     3.324
+    ],
+    [
+     49.308,
+     3.679
+    ]
+   ],
+   "kolor": "#00e5ff",
+   "rodzajRuchu": "poscig",
+   "grubosc": 6,
+   "panstwa": [
+    "Francja",
+    "Stany Zjednoczone"
+   ],
+   "opis": "Od 18 lipca do 6 sierpnia 1918 r. armie francuskie z dywizjami amerykańskimi przeszły od lasów Villers-Cotterêts i spod Château-Thierry nad rzekę Vesle. Miały odciąć niemiecki występ od węzła w Soissons i uwolnić linię kolejową wzdłuż Marny. Od zachodu szły 10. Armia gen. Charles’a Mangina i 6. Armia gen. Jeana Degoutte’a, razem 24 dywizje, około 490 czołgów i ponad 1100 samolotów. 18 lipca wojska wyszły z lasu bez długiego ostrzału i przeszły do 7 km. 21 lipca Francuzi i Amerykanie byli za Marną i zajęli opuszczone Château-Thierry. 28 lipca amerykańska 42. Dywizja przeszła Ourcq, a Francuzi odebrali Fère-en-Tardenois. Niemieckie straże tylne broniły się na kolejnych liniach karabinami maszynowymi, a zajęte wsie, jak Sergy, kilkakrotnie zmieniały właściciela. Niemcy odchodzili nocami, wywożąc zapasy, a w nocy z 1 na 2 sierpnia cofnęli się ku Vesle i oddali Soissons. 4 sierpnia amerykańska 32. Dywizja wzięła Fismes, a 6 sierpnia Foch zatrzymał główne natarcie na linii rzeki. Alianci zlikwidowali występ głęboki na około 40 km, lecz nie zdołali okrążyć cofających się wojsk.",
+   "opisZrodla": "1) [J. E. Edmonds, Military Operations. France and Belgium, 1918, t. 3, Macmillan, Londyn 1939, s. 238-245, 282-309](https://archive.org/details/in.ernet.dli.2015.210685); 2) [American Armies and Battlefields in Europe, American Battle Monuments Commission, Waszyngton 1938, s. 36-41](https://archive.org/details/americanarmiesba00wash); 3) [1918: the Second Battle of the Marne (27 May - 6 August), Chemins de mémoire, Ministère des Armées](https://www.cheminsdememoire.gouv.fr/en/1918-second-battle-marne-27-may-6-august); 4) [E. Ludendorff, My War Memories 1914-1918, t. 2, Hutchinson, Londyn 1919, s. 666-674](https://archive.org/details/in.ernet.dli.2015.45378)",
+   "opisUwagi": "Datę wejścia do Château-Thierry podaje się na 20 albo 21 lipca. Zdobycie Fismes przypisuje się różnym dywizjom amerykańskim."
+  },
+  {
+   "id": "iw128-2-6d",
+   "typ": "znacznik",
+   "nr": "128.2.6d",
+   "nazwa": "Bitwa pod Soissons",
+   "data": "18-22 lipca 1918 r.",
+   "lat": 49.3353,
+   "lng": 3.2491,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Francja",
+    "Stany Zjednoczone"
+   ],
+   "opis": "Od 18 do 22 lipca 1918 r. francuski XX Korpus z dwiema dywizjami amerykańskimi walczył o płaskowyż na południowy zachód od Soissons. Szosa i linia kolejowa z tego miasta zaopatrywały większość wojsk niemieckich nad Marną. W korpusie znalazły się amerykańska 1. Dywizja gen. Charles’a Summeralla, 2. Dywizja gen. Jamesa Harborda i między nimi francuska Dywizja Marokańska. Bronił się lewy odcinek niemieckiej 9. Armii i skrzydło 7. Armii, które nie spodziewały się tu dużego ataku. Część oddziałów 2. Dywizji maszerowała całą noc i dobiegła na stanowiska tuż przed 4:35 rano 18 lipca. Do 8:00 przebito się o blisko 5 km i zajęto stanowiska dział, a po południu Amerykanie weszli do Vierzy. Niemcy ściągnęli odwody i 19 lipca odrzucili 2. Dywizję spod szosy do Château-Thierry, po czym ją zluzowano. 21 lipca 1. Dywizja zdobyła Berzy-le-Sec i przecięła szosę, a następnej nocy zastąpiła ją szkocka 15. Dywizja. 1. Dywizja straciła około 7 tys. ludzi, 2. Dywizja 4300, a obie wzięły co najmniej 6500 jeńców; pełnych strat niemieckich tego odcinka nie ustalono. Zagrożenie dla Soissons zmusiło niemieckie dowództwo do rozkazu stopniowego opuszczenia całego występu nad Marną.",
+   "opisZrodla": "1) [American Armies and Battlefields in Europe, American Battle Monuments Commission, Waszyngton 1938, s. 36-39](https://archive.org/details/americanarmiesba00wash); 2) [History of the First Division during the World War 1917-1919, Society of the First Division, Winston, Filadelfia 1922, s. 100-142](https://archive.org/details/cu31924027817547); 3) [J. E. Edmonds, Military Operations. France and Belgium, 1918, t. 3, Macmillan, Londyn 1939, s. 239-250](https://archive.org/details/in.ernet.dli.2015.210685); 4) [E. Ludendorff, My War Memories 1914-1918, t. 2, Hutchinson, Londyn 1919, s. 666-671](https://archive.org/details/in.ernet.dli.2015.45378)",
+   "opisUwagi": "Straty amerykańskiej dywizji gen. Summeralla podaje się na 6900 albo 7317 ludzi."
+  },
+  {
+   "id": "iw128-2-7",
+   "typ": "znacznik",
+   "nr": "128.2.7",
+   "nazwa": "Amerykanie w Fismes i Fismette",
+   "data": "3 sierpnia - 1 września 1918 r.",
+   "lat": 49.308,
+   "lng": 3.6794,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Stany Zjednoczone"
+   ],
+   "opis": "Od 3 sierpnia do 1 września 1918 r. dywizje amerykańskie walczyły nad Vesle o Fismes i położoną za rzeką Fismette. Niemcy zatrzymali się na północnych wzgórzach po odwrocie znad Marny i ostrzeliwali przeprawy. Rejonem dowodził gen. Robert Lee Bullard z amerykańskiego III Korpusu, podległy francuskiej 6. Armii gen. Jeana Degoutte’a. 4 sierpnia 32. Dywizja zdobyła Fismes, a w nocy z 6 na 7 sierpnia zastąpiła ją 28. Dywizja gen. Charles’a Muira, złożona z gwardii narodowej Pensylwanii. Jej pierwszy atak na Fismette nie powiódł się, ale 10 sierpnia miejscowość była zajęta. Przez następne dwa tygodnie walczono tam prawie codziennie w ruinach domów. 26 sierpnia Muir i Bullard chcieli wycofać załogę, lecz Degoutte odwołał ten rozkaz. 27 sierpnia rano około tysiąca niemieckich szturmowców okrążyło dwie kompanie 112. Pułku Piechoty, liczące około 230 ludzi. Zginęło około 75 Amerykanów, 127 trafiło do niewoli, a trzydziestu kilku przepłynęło rzekę; strat niemieckich źródła nie podają. Przyczółek przepadł, a Niemcy odeszli znad Vesle dopiero na początku września, gdy Francuzi zagrozili im od zachodu.",
+   "opisZrodla": "1) [American Armies and Battlefields in Europe, American Battle Monuments Commission, Waszyngton 1938, s. 40-41, 78-79](https://archive.org/details/americanarmiesba00wash); 2) [E. G. Lengel, Tragedy at Fismette, HistoryNet](https://historynet.com/tragedy-at-fismette-france-1918/); 3) [S. Reilly, Schwerpunkt at Fismette: August 27, 1918, Army Heritage and Education Center, 2010](https://www.army.mil/article/44329/schwerpunkt_at_fismette_august_27_1918)",
+   "opisUwagi": "Wszystkie trzy źródła są amerykańskie. Zakres dat obejmuje całe walki o miasto, a samą Fismette Niemcy odzyskali 27 sierpnia."
+  }
+ ],
+ "kroki": [
+  {
+   "typ": "kamera",
+   "srodek": [
+    49.9,
+    3.2
+   ],
+   "zoom": 7.5,
+   "lot": 0,
+   "kalendarz": false
+  },
+  {
+   "typ": "plansza",
+   "styl": "czolowka",
+   "autor": "I wojna światowa · rozdział 8",
+   "tytul": "Niemieckie ofensywy wiosenne",
+   "podtytul": "listopad 1917 - sierpień 1918",
+   "tekst": "Po wyjściu Rosji z wojny Niemcy przerzucają wojska na zachód. Mają kilka miesięcy, zanim przewagę dadzą aliantom Amerykanie.",
+   "rozdzial": "Wstęp",
+   "kalendarz": false,
+   "wazna": true,
+   "en": {
+    "autor": "World War I · chapter 8",
+    "tytul": "The German Spring Offensives",
+    "podtytul": "November 1917 – August 1918",
+    "tekst": "After Russia leaves the war Germany moves its troops west. It has a few months before the Americans give the Allies the upper hand.",
+    "rozdzial": "Introduction"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "wwi-friuli-1917",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Operacje Michael i Georgette",
+   "podtytul": "marzec – kwiecień 1918",
+   "tekst": "Niemcy łamią front brytyjski, ale nie docierają ani do Amiens, ani do portów.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "natarcie",
+   "en": {
+    "tytul": "Operations Michael and Georgette",
+    "podtytul": "March – April 1918",
+    "tekst": "The Germans break the British front, but reach neither Amiens nor the ports."
+   }
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    50.9,
+    7.9
+   ],
+   "zoom": 7.1,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw128-1-2",
+   "tekst": "Pociągi wiozą dywizje ze Wschodu do Francji. W marcu 1918 r. na Zachodzie stoją już 192.",
+   "kalendarz": "listopad 1917",
+   "kamera": "sledz",
+   "zoom": 4.9,
+   "wazna": true,
+   "efekt": "pociag",
+   "daty": [
+    {
+     "data": "20 listopada 1917",
+     "miejsce": "Cambrai",
+     "gdzie": [
+      50.172,
+      3.241
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "German divisions → from the east to France",
+    "tekst": "Trains carry divisions from the east to France. By March 1918 there are 192 in the west.",
+    "daty": [
+     {
+      "miejsce": "Cambrai"
+     }
+    ]
+   },
+   "rysowanie": 4
+  },
+  {
+   "typ": "pytanie",
+   "pytanie": "Dlaczego Niemcy spieszą się z ofensywą na zachodzie?",
+   "odpowiedzi": [
+    "Kończy się lato",
+    "Prosi ich o to Rosja",
+    "Do Francji płyną Amerykanie"
+   ],
+   "poprawna": 2,
+   "wyjasnienie": "Latem 1918 r. do Francji przybywa co miesiąc ponad 200 tys. Amerykanów.",
+   "kalendarz": false,
+   "en": {
+    "pytanie": "Why is Germany in a hurry to attack in the west?",
+    "odpowiedzi": [
+     "Summer is ending",
+     "Russia asks it to",
+     "The Americans are on their way to France"
+    ],
+    "wyjasnienie": "In the summer of 1918 more than 200,000 Americans reach France every month."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw128-1-1",
+   "tekst": "W Mons Ludendorff przesądza o ofensywie na Zachodzie: trzeba pobić Brytyjczyków, nim przybędą Amerykanie.",
+   "kalendarz": "11 listopada 1917",
+   "zoom": 5.8,
+   "portret": "studio/kroniki/media/portret-os-erich-ludendorff.jpg",
+   "portretPodpis": "Erich Ludendorff, pierwszy generalny kwatermistrz",
+   "portretZrodlo": "Alexander Binder · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Erich_Ludendorff.jpg",
+   "en": {
+    "tytul": "The Mons meeting: the decision to attack in the west",
+    "tekst": "At Mons Ludendorff settles on an offensive in the west: the British must be beaten before the Americans arrive.",
+    "portretPodpis": "Erich Ludendorff, First Quartermaster General"
+   },
+   "kamera": true
+  },
+  {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Dowódcy",
+   "podtytul": "21 marca 1918 r.",
+   "kolumny": [
+    {
+     "nazwa": "Niemcy",
+     "flaga": "de_emp",
+     "wiersze": [
+      "Naczelne Dowództwo | Hindenburg i Ludendorff",
+      "17. Armia | Otto von Below",
+      "2. Armia | Georg von der Marwitz",
+      "18. Armia | Oskar von Hutier"
+     ]
+    },
+    {
+     "nazwa": "Alianci",
+     "flaga": "gb",
+     "wiersze": [
+      "Wojska brytyjskie | Douglas Haig",
+      "3. Armia | Julian Byng",
+      "5. Armia | Hubert Gough",
+      "Armia francuska | Philippe Pétain",
+      "Koordynator od 26 marca | Ferdinand Foch"
+     ]
+    }
+   ],
+   "zrodlo": "Wikipedia, składy dowództw w hasłach o bitwach i armiach",
+   "kalendarz": false,
+   "wazna": true,
+   "en": {
+    "tytul": "Commanders",
+    "podtytul": "21 March 1918",
+    "zrodlo": "Wikipedia, commanders listed in the articles on the battles and armies",
+    "kolumny": [
+     {
+      "nazwa": "Germany",
+      "wiersze": [
+       "Supreme Command | Hindenburg and Ludendorff",
+       "17th Army | Otto von Below",
+       "2nd Army | Georg von der Marwitz",
+       "18th Army | Oskar von Hutier"
+      ]
+     },
+     {
+      "nazwa": "Allies",
+      "wiersze": [
+       "British forces | Douglas Haig",
+       "3rd Army | Julian Byng",
+       "5th Army | Hubert Gough",
+       "French Army | Philippe Pétain",
+       "Coordinator from 26 March | Ferdinand Foch"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw128-1-3",
+   "tekst": "Niemcy ruszają na odcinku około 70 km i przełamują brytyjską 5. Armię. Amiens pozostaje poza ich zasięgiem.",
+   "kalendarz": "21 marca – 5 kwietnia 1918",
+   "kamera": true,
+   "zoom": 7,
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-os-oskar-von-hutier.jpg",
+   "portretPodpis": "Oskar von Hutier, dowódca niemieckiej 18. Armii",
+   "portretZrodlo": "Halsey, Francis Whiting, · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:General_von_hutier.jpg",
+   "en": {
+    "tytul": "Operation Michael",
+    "tekst": "The Germans attack along about 70 km and break the British 5th Army. Amiens stays out of their reach.",
+    "notatka": "Ask: what is the difference between gaining ground and winning?",
+    "portretPodpis": "Oskar von Hutier, commander of the German 18th Army",
+    "licznik": {
+     "przed": "nearly",
+     "opis": "prisoners taken by the Germans"
+    }
+   },
+   "odglosy": "front",
+   "notatka": "Zapytaj: czym różni się zdobycie terenu od wygranej?",
+   "licznik": {
+    "przed": "blisko",
+    "do": 90000,
+    "opis": "jeńców biorą Niemcy"
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv_Bild_104-0984A%2C_Bei_Etricourt%2C_Truppen_auf_Landstra%C3%9Fe.jpg?width=1280",
+   "tytul": "Niemieckie wojska na drodze pod Étricourt",
+   "podpis": "24 marca 1918 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "link": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_104-0984A,_Bei_Etricourt,_Truppen_auf_Landstra%C3%9Fe.jpg",
+   "en": {
+    "tytul": "German troops on the road near Étricourt",
+    "podpis": "24 March 1918."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw128-1-3a",
+   "tekst": "Dwie armie idą przez Sommę. Biorą Péronne, Albert i Montdidier, ale do Amiens nie docierają.",
+   "kalendarz": "21 marca – 4 kwietnia 1918",
+   "kamera": "sledz",
+   "zoom": 8.7,
+   "zeton": "helm",
+   "portret": "studio/kroniki/media/portret-os-georg-von-der-marwitz.png",
+   "portretPodpis": "Georg von der Marwitz, dowódca niemieckiej 2. Armii",
+   "portretZrodlo": "Albert Meyer · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Georg_von_der_Marwitz_(c._1915).png",
+   "en": {
+    "tytul": "The German 2nd and 18th Armies → Péronne, Albert and Montdidier",
+    "tekst": "Two armies cross the Somme. They take Péronne, Albert and Montdidier, but do not reach Amiens.",
+    "portretPodpis": "Georg von der Marwitz, commander of the German 2nd Army"
+   },
+   "rysowanie": 4
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/60pdrMkIRetreat1918.jpg?width=1280",
+   "tytul": "Odwrót brytyjskiego działa",
+   "podpis": "Działo sześćdziesięciofuntowe ciągnięte drogą, 28 marca 1918 r.",
+   "zrodlo": "David McLellan · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:60pdrMkIRetreat1918.jpg",
+   "en": {
+    "tytul": "A British gun in retreat",
+    "podpis": "A 60-pounder being towed along the road, 28 March 1918."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw128-1-3b",
+   "tekst": "O 7:20 w Paryżu wybucha pocisk wystrzelony z około 120 km. Mieszkańcy szukają na niebie samolotów.",
+   "kalendarz": "23 marca 1918",
+   "kamera": true,
+   "zoom": 5.8,
+   "en": {
+    "tytul": "A long-range gun begins to shell Paris",
+    "tekst": "At 7.20 a.m. a shell fired from about 120 km away explodes in Paris. People search the sky for aircraft."
+   },
+   "efekt": "wybuch"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Photograph_Q65801A.jpg?width=1280",
+   "tytul": "Niemieckie działo, które ostrzeliwało Paryż",
+   "podpis": "Zdjęcie z 1918 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Photograph_Q65801A.jpg",
+   "en": {
+    "tytul": "The German gun that shelled Paris",
+    "podpis": "Photograph of 1918."
+   }
+  },
+  {
+   "typ": "tymczasem",
+   "tytul": "Tymczasem…",
+   "data": "21 marca – 4 kwietnia 1918",
+   "czas": 12,
+   "kalendarz": false,
+   "strony": [
+    {
+     "data": "21 marca – 4 kwietnia 1918",
+     "tytul": "2. i 18. Armia niemiecka → Péronne, Albert i Montdidier",
+     "tekst": "Dwie armie idą przez Sommę. Biorą Péronne, Albert i Montdidier, ale do Amiens nie docierają.",
+     "srodek": [
+      49.83,
+      2.88
+     ],
+     "zoom": 7.6,
+     "obiekty": [
+      "iw128-1-3a"
+     ],
+     "front": "4 kwietnia 1918"
+    },
+    {
+     "data": "23 marca 1918",
+     "tytul": "Działo dalekonośne zaczyna ostrzał Paryża",
+     "tekst": "O 7:20 w Paryżu wybucha pocisk wystrzelony z około 120 km. Mieszkańcy szukają na niebie samolotów.",
+     "srodek": [
+      48.89,
+      2.37
+     ],
+     "zoom": 7.6,
+     "obiekty": [
+      "iw128-1-3b"
+     ],
+     "front": "23 marca 1918"
+    }
+   ],
+   "en": {
+    "tytul": "Meanwhile…",
+    "strony": [
+     {
+      "tytul": "The German 2nd and 18th Armies → Péronne, Albert and Montdidier",
+      "tekst": "Two armies cross the Somme. They take Péronne, Albert and Montdidier, but do not reach Amiens."
+     },
+     {
+      "tytul": "A long-range gun begins to shell Paris",
+      "tekst": "At 7.20 a.m. a shell fired from about 120 km away explodes in Paris. People search the sky for aircraft."
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw128-1-3c",
+   "tekst": "Niemcy uderzają pod Arras bez osłony mgły. Obrona wytrzymuje, a wieczorem atak zostaje odwołany.",
+   "kalendarz": "28 marca 1918",
+   "kamera": true,
+   "zoom": 7.8,
+   "portret": "studio/kroniki/media/portret-os-julian-byng-1-wicehrabia-byng-of-vimy.jpg",
+   "portretPodpis": "Julian Byng, dowódca brytyjskiej 3. Armii",
+   "portretZrodlo": "Rice studio (see other versions) Credit: Canada. Patent and… · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Lord-byng.jpg",
+   "en": {
+    "tytul": "Operation Mars at Arras",
+    "tekst": "The Germans strike at Arras without the cover of fog. The defence holds, and in the evening the attack is called off.",
+    "portretPodpis": "Julian Byng, commander of the British 3rd Army"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw128-1-3d",
+   "tekst": "W Wielki Piątek pocisk trafia w kościół pełen wiernych. Według władz miasta ginie 91 osób.",
+   "kalendarz": "29 marca 1918",
+   "zoom": 6.7,
+   "en": {
+    "tytul": "A shell hits the church of Saint-Gervais in Paris",
+    "tekst": "On Good Friday a shell hits a church full of worshippers. According to the city authorities 91 people die.",
+    "notatka": "A difficult topic: the dead among worshippers in a church."
+   },
+   "notatka": "Trudny temat: ofiary wśród wiernych w kościele."
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Eglise_St_Gervais_Paris_bombardement_1918_(cropped).jpg?width=1280",
+   "tytul": "Kościół Saint-Gervais w Paryżu po trafieniu pociskiem",
+   "podpis": "1918 r.",
+   "zrodlo": "Agence Rol · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Eglise_St_Gervais_Paris_bombardement_1918_(cropped).jpg",
+   "en": {
+    "tytul": "The church of Saint-Gervais in Paris after the hit",
+    "podpis": "1918."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw128-1-4",
+   "tekst": "W Doullens alianci powierzają Fochowi koordynację całego frontu zachodniego. Haig się zgadza.",
+   "kalendarz": "26 marca 1918",
+   "zoom": 6.7,
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-os-ferdinand-foch.png",
+   "portretPodpis": "Ferdinand Foch, szef francuskiego Sztabu Generalnego",
+   "portretZrodlo": "R. Melcy · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Ferdinand_Foch_by_Melcy,_1921.png",
+   "en": {
+    "tytul": "Gen. Foch coordinates the Allied armies (Doullens)",
+    "tekst": "At Doullens the Allies entrust Foch with coordinating the whole Western Front. Haig agrees.",
+    "portretPodpis": "Ferdinand Foch, chief of the French General Staff"
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/The_German_Spring_Offensive%2C_March-july_1918_Q8752.jpg?width=1280",
+   "tytul": "Pociąg szpitalny w Doullens",
+   "podpis": "Załadunek brytyjskich i francuskich rannych, 27 kwietnia 1918 r.",
+   "zrodlo": "David McLellan · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:The_German_Spring_Offensive,_March-july_1918_Q8752.jpg",
+   "en": {
+    "tytul": "A hospital train at Doullens",
+    "podpis": "British and French wounded being loaded, 27 April 1918."
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "biogram",
+   "tytul": "Ferdinand Foch",
+   "lata": "1851–1929",
+   "podtytul": "generał, od 1918 r. naczelny wódz aliantów na zachodzie",
+   "tekst": "Dowodził nad Marną w 1914 r., potem we Flandrii i Artois. Wiosną 1918 r. zaczął kierować działaniami Francuzów, Brytyjczyków i Amerykanów. W listopadzie przyjął niemiecką prośbę o rozejm.",
+   "plik": "studio/kroniki/media/portret-os-ferdinand-foch.png",
+   "zrodlo": "R. Melcy · Wikimedia Commons, domena publiczna",
+   "kalendarz": false,
+   "en": {
+    "tytul": "Ferdinand Foch",
+    "lata": "1851–1929",
+    "podtytul": "general, Allied supreme commander in the west from 1918",
+    "tekst": "He fought on the Marne in 1914, then in Flanders and Artois. In spring 1918 he began to coordinate the French, British and Americans. In November he received the German request for an armistice."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw128-1-5",
+   "tekst": "Niemcy uderzają nad Lys w stronę Hazebrouck. Zajmują Armentières, ale do portów nie docierają.",
+   "kalendarz": "9–29 kwietnia 1918",
+   "zoom": 7.8,
+   "wazna": true,
+   "efekt": "ostrzal",
+   "portret": "studio/kroniki/media/portret-os-herbert-onslow-plumer.jpg",
+   "portretPodpis": "Herbert Plumer, dowódca brytyjskiej 2. Armii",
+   "portretZrodlo": "Halsey, Francis Whiting, · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Gen_sir_herbert_plumer.jpg",
+   "en": {
+    "tytul": "Operation Georgette on the Lys",
+    "tekst": "The Germans strike on the Lys towards Hazebrouck. They take Armentières, but do not reach the ports.",
+    "portretPodpis": "Herbert Plumer, commander of the British 2nd Army"
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/British_Lewis_gun_team_Battle_of_Hazebrouck_1918_IWM_Q_10902.jpg?width=1280",
+   "tytul": "Brytyjska obsługa karabinu Lewis nad kanałem",
+   "podpis": "Bitwa o Hazebrouck, 15 kwietnia 1918 r.",
+   "zrodlo": "Aitken T K (2nd Lt) · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:British_Lewis_gun_team_Battle_of_Hazebrouck_1918_IWM_Q_10902.jpg",
+   "en": {
+    "tytul": "A British Lewis gun team on the bank of a canal",
+    "podpis": "The Battle of Hazebrouck, 15 April 1918."
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/British_55th_Division_gas_casualties_10_April_1918.jpg?width=1280",
+   "tytul": "Brytyjczycy oślepieni gazem łzawiącym",
+   "podpis": "Punkt opatrunkowy koło Béthune, 10 kwietnia 1918 r.",
+   "zrodlo": "Thomas Keith Aitken (Second Lieutenant) · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:British_55th_Division_gas_casualties_10_April_1918.jpg",
+   "en": {
+    "tytul": "British soldiers blinded by tear gas",
+    "podpis": "A dressing station near Béthune, 10 April 1918."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw128-1-5a",
+   "tekst": "Niemcy uderzają we mgle na osłabioną portugalską dywizję. Co najmniej 6 tys. żołnierzy trafia do niewoli.",
+   "kalendarz": "9 kwietnia 1918",
+   "zoom": 8,
+   "portret": "studio/kroniki/media/portret-os-richard-haking.jpg",
+   "portretPodpis": "Richard Haking, dowódca brytyjskiego XI Korpusu",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Richard_Haking.jpg",
+   "en": {
+    "tytul": "The Portuguese corps is crushed on the Lys",
+    "tekst": "The Germans strike a weakened Portuguese division in the fog. At least 6,000 soldiers are captured.",
+    "portretPodpis": "Richard Haking, commander of the British XI Corps",
+    "licznik": {
+     "przed": "at least",
+     "opis": "soldiers taken prisoner"
+    }
+   },
+   "licznik": {
+    "przed": "co najmniej",
+    "do": 6000,
+    "opis": "żołnierzy idzie do niewoli"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw128-1-5b",
+   "tekst": "„Z plecami przy murze (...) każdy z nas musi walczyć do końca”.",
+   "kalendarz": "11 kwietnia 1918",
+   "zoom": 6.7,
+   "portret": "studio/kroniki/media/portret-os-douglas-haig.jpg",
+   "portretPodpis": "Douglas Haig, naczelny dowódca wojsk brytyjskich we Francji",
+   "portretZrodlo": "Bain News Service, publisher · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:G%C3%A9n%C3%A9ral_Douglas_Haig.jpg",
+   "en": {
+    "tytul": "Haig's “backs to the wall” order",
+    "tekst": "“With our backs to the wall […] each one of us must fight on to the end.”",
+    "portretPodpis": "Douglas Haig, commander-in-chief of British forces in France"
+   },
+   "muzyka": "epicka"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/The_German_Spring_Offensive%2C_March-july_1918_Q7862.jpg?width=1280",
+   "tytul": "Ranni czekają na ambulans w Merville",
+   "podpis": "11 kwietnia 1918 r., dzień rozkazu Haiga",
+   "zrodlo": "John Warwick Brooke · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:The_German_Spring_Offensive,_March-july_1918_Q7862.jpg",
+   "en": {
+    "tytul": "Wounded men wait for an ambulance at Merville",
+    "podpis": "11 April 1918, the day of Haig’s order"
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "cytat",
+   "tekst": "Plecami do muru i z wiarą w słuszność naszej sprawy, każdy z nas musi walczyć do końca.",
+   "autor": "Douglas Haig",
+   "funkcja": "dowódca wojsk brytyjskich we Francji, rozkaz dzienny",
+   "data": "11 kwietnia 1918 r.",
+   "zrodlo": "treść rozkazu: Wikipedia, „German spring offensive”; tłumaczenie własne",
+   "kalendarz": false,
+   "en": {
+    "tekst": "With our backs to the wall and believing in the justice of our cause, each one of us must fight on to the end.",
+    "autor": "Douglas Haig",
+    "funkcja": "commander of British forces in France, order of the day",
+    "zrodlo": "text of the order: Wikipedia, “German spring offensive”"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw128-1-5c",
+   "tekst": "O 6:00 rusza szturm na Kemmel. Po 7:00 Bawarczycy są na szczycie i biorą tego dnia 2600 jeńców.",
+   "kalendarz": "25–26 kwietnia 1918",
+   "zoom": 7.8,
+   "en": {
+    "tytul": "The Germans take Kemmelberg",
+    "tekst": "At 6 a.m. the assault on Kemmel begins. After 7 a.m. the Bavarians are on the summit; they take 2,600 prisoners that day."
+   },
+   "odglosy": "front"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw128-1-6",
+   "tekst": "Niemieccy szturmowcy wchodzą we mgle do Seicheprey. Uprowadzają 183 Amerykanów i wieczorem odchodzą.",
+   "kalendarz": "20 kwietnia 1918",
+   "zoom": 7.3,
+   "en": {
+    "tytul": "The Americans at Seicheprey",
+    "tekst": "German stormtroopers enter Seicheprey in the fog. They carry off 183 Americans and leave in the evening."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw128-1-7",
+   "tekst": "Pod Cachy czołg Mitchella trafia niemiecki A7V. Nocą Australijczycy okrążają Villers-Bretonneux.",
+   "kalendarz": "24–25 kwietnia 1918",
+   "zoom": 7.8,
+   "en": {
+    "tytul": "Villers-Bretonneux and the first tank-versus-tank battle",
+    "tekst": "Near Cachy Mitchell's tank hits a German A7V. At night the Australians surround Villers-Bretonneux."
+   },
+   "efekt": "czolgi"
+  },
+  {
+   "typ": "plansza",
+   "styl": "bilans",
+   "tytul": "Dwa wielkie uderzenia",
+   "podtytul": "marzec – kwiecień 1918",
+   "punkty": [
+    "Michael | Brytyjczycy tracą 160–178 tys. ludzi, w tym blisko 90 tys. jeńców",
+    "Georgette | W kwietniu ubywa 76–82 tys. Brytyjczyków",
+    "Niemcy | Ponoszą podobne straty, których nie mogą uzupełnić",
+    "Alianci | Oddają kierownictwo Fochowi"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "Two great blows",
+    "podtytul": "March – April 1918",
+    "punkty": [
+     "Michael | The British lose 160,000–178,000 men, nearly 90,000 of them captured",
+     "Georgette | 76,000–82,000 British casualties in April",
+     "The Germans | Suffer similar losses, which they cannot replace",
+     "The Allies | Give overall direction to Foch"
+    ]
+   }
+  },
+  {
+   "typ": "wyczysc",
+   "zostawObszary": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Od Aisne do drugiej bitwy nad Marną",
+   "podtytul": "maj – sierpień 1918",
+   "tekst": "Niemcy znów stają nad Marną. Tym razem naprzeciw są też Amerykanie.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "bitwa",
+   "en": {
+    "tytul": "From the Aisne to the Second Battle of the Marne",
+    "podtytul": "May – August 1918",
+    "tekst": "The Germans stand on the Marne again. This time the Americans face them too."
+   }
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    49.3,
+    3.4
+   ],
+   "zoom": 7.5,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw128-2-1",
+   "tekst": "Niemcy uderzają nad Aisne, by ściągnąć francuskie odwody z Flandrii. Zajmują głęboki występ aż po Marnę.",
+   "kalendarz": "27 maja – 6 czerwca 1918",
+   "zoom": 8.2,
+   "wazna": true,
+   "efekt": "ostrzal",
+   "portret": "studio/kroniki/media/portret-os-philippe-petain.jpg",
+   "portretPodpis": "Philippe Pétain, naczelny dowódca armii francuskiej (zdjęcie późniejsze, 1941 r.)",
+   "portretZrodlo": "Imprimerie Draeger à Montrouge en région parisienne · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:P%C3%A9tain_-_portrait_photographique.jpg",
+   "en": {
+    "tytul": "Operation Blücher-Yorck",
+    "tekst": "The Germans strike on the Aisne to draw French reserves away from Flanders. They seize a deep salient down to the Marne.",
+    "portretPodpis": "Philippe Pétain, commander-in-chief of the French Army (later photograph, 1941)"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw128-2-1a",
+   "tekst": "7. Armia przechodzi w jeden dzień Aisne i dociera za Vesle. 30 maja staje nad Marną.",
+   "kalendarz": "27 maja – 3 czerwca 1918",
+   "kamera": true,
+   "zoom": 9.9,
+   "zeton": "helm",
+   "en": {
+    "tytul": "The German 7th Army → across the Aisne to the Marne",
+    "tekst": "The 7th Army crosses the Aisne in a day and gets beyond the Vesle. On 30 May it stands on the Marne.",
+    "licznik": {
+     "przed": "over",
+     "opis": "prisoners by 30 May"
+    }
+   },
+   "licznik": {
+    "przed": "ponad",
+    "do": 50000,
+    "opis": "jeńców do 30 maja"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw128-2-1b",
+   "tekst": "Amerykańskie karabiny maszynowe pilnują mostów na Marnie. W nocy Francuzi wysadzają jeden z nich.",
+   "kalendarz": "31 maja – 4 czerwca 1918",
+   "zoom": 9,
+   "en": {
+    "tytul": "The Americans at Château-Thierry",
+    "tekst": "American machine guns guard the bridges over the Marne. At night the French blow one of them up."
+   },
+   "efekt": "wybuch"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw128-2-2",
+   "tekst": "O 6:45 amerykański pułk rusza na Cantigny. O 7:20 wieś i wszystkie cele są zdobyte.",
+   "kalendarz": "28–31 maja 1918",
+   "kamera": true,
+   "zoom": 7.1,
+   "en": {
+    "tytul": "The Battle of Cantigny",
+    "tekst": "At 6.45 a.m. an American regiment attacks Cantigny. By 7.20 the village and all objectives are taken."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw128-2-3",
+   "tekst": "Amerykańska brygada wchodzi do lasu Belleau. Walczy o niego blisko trzy tygodnie.",
+   "kalendarz": "1–26 czerwca 1918",
+   "kamera": true,
+   "zoom": 8.3,
+   "wazna": true,
+   "efekt": "ostrzal",
+   "portret": "studio/kroniki/media/portret-os-james-harbord.jpg",
+   "portretPodpis": "James Harbord, dowódca 4. Brygady",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:James_Harbord.jpg",
+   "en": {
+    "tytul": "The Battle of Belleau Wood",
+    "tekst": "An American brigade enters Belleau Wood. It fights for it for almost three weeks.",
+    "notatka": "Ask: what did the presence of the Americans mean before there were many of them?",
+    "portretPodpis": "James Harbord, commander of the 4th Brigade",
+    "licznik": {
+     "przed": "over",
+     "opis": "men lost by the division"
+    }
+   },
+   "notatka": "Zapytaj: jakie znaczenie miała obecność Amerykanów, zanim jeszcze było ich wielu?",
+   "licznik": {
+    "przed": "ponad",
+    "do": 8000,
+    "opis": "ludzi traci dywizja"
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/US_Army_Infantrymen%2C_2nd_Infantry_Division%2C_Battle_of_Belleau_Wood%2C_June_1918.jpg?width=1280",
+   "tytul": "Amerykańska piechota podczas walk o las Belleau",
+   "podpis": "Zdjęcie z 5 czerwca 1918 r.",
+   "zrodlo": "US Army Signal Corps · Wikimedia Commons, CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:US_Army_Infantrymen,_2nd_Infantry_Division,_Battle_of_Belleau_Wood,_June_1918.jpg",
+   "en": {
+    "tytul": "American infantry in the fighting for Belleau Wood",
+    "podpis": "Photograph of 5 June 1918."
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Shell-torn_trees_in_Belleau_Wood_following_the_nearly_month-long_Battle_of_Belleau_Wood.jpg?width=1280",
+   "tytul": "Drzewa połamane pociskami w lesie Belleau",
+   "podpis": "1918 r.",
+   "zrodlo": "Adolph B. Miller (COLL/1068) · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Shell-torn_trees_in_Belleau_Wood_following_the_nearly_month-long_Battle_of_Belleau_Wood.jpg",
+   "en": {
+    "tytul": "Shell-torn trees in Belleau Wood",
+    "podpis": "1918."
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "cytat",
+   "tekst": "Bitwa o las Belleau była dla Stanów Zjednoczonych największą bitwą od czasu Appomattox.",
+   "autor": "John Pershing",
+   "funkcja": "dowódca wojsk amerykańskich we Francji",
+   "data": "1918 r.",
+   "zrodlo": "za: Wikipedia, „Battle of Belleau Wood”; tłumaczenie własne",
+   "kalendarz": false,
+   "en": {
+    "tekst": "The Battle of Belleau Wood was for the U.S. the biggest battle since Appomattox.",
+    "autor": "John Pershing",
+    "funkcja": "commander of American forces in France",
+    "zrodlo": "quoted in Wikipedia, “Battle of Belleau Wood”"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw128-2-4",
+   "tekst": "Niemcy idą na Compiègne. 11 czerwca Mangin uderza z boku czterema dywizjami i 163 czołgami.",
+   "kalendarz": "9–13 czerwca 1918",
+   "zoom": 8.3,
+   "portret": "studio/kroniki/media/portret-os-charles-mangin.jpg",
+   "portretPodpis": "Charles Mangin, dowódca kontrataku",
+   "portretZrodlo": "Agence de presse Meurisse · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:G%C3%A9n%C3%A9ral_Charles_Mangin_agence_Meurisse_BNF_Gallica.jpg",
+   "en": {
+    "tytul": "Operation Gneisenau",
+    "tekst": "The Germans advance on Compiègne. On 11 June Mangin strikes their flank with four divisions and 163 tanks.",
+    "portretPodpis": "Charles Mangin, commander of the counter-attack"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw128-2-5",
+   "tekst": "O 3:10 ruszają piechota i 60 czołgów. Po półtorej godziny Le Hamel jest w rękach Australijczyków.",
+   "kalendarz": "4 lipca 1918",
+   "zoom": 7.8,
+   "en": {
+    "tytul": "The Battle of Hamel",
+    "tekst": "At 3.10 a.m. infantry and 60 tanks go in. After an hour and a half Hamel is in Australian hands."
+   },
+   "efekt": "czolgi"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw128-2-6",
+   "tekst": "Niemiecka ofensywa staje po trzech dniach. 18 lipca Foch uderza i inicjatywa przechodzi do aliantów.",
+   "kalendarz": "15 lipca – 6 sierpnia 1918",
+   "zoom": 8.9,
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "en": {
+    "tytul": "The Second Battle of the Marne",
+    "tekst": "The German offensive stops after three days. On 18 July Foch strikes and the initiative passes to the Allies.",
+    "licznik": {
+     "przed": "about",
+     "opis": "prisoners taken by the Allies"
+    }
+   },
+   "rzeki": [
+    "Marna"
+   ],
+   "licznik": {
+    "przed": "ok.",
+    "do": 35000,
+    "opis": "jeńców biorą alianci"
+   }
+  },
+  {
+   "typ": "pytanie",
+   "pytanie": "Niemcy przekroczyli Marnę. Co zrobi Foch?",
+   "odpowiedzi": [
+    "Uderzy na bok ich klina",
+    "Poprosi o rozejm",
+    "Odda Paryż"
+   ],
+   "poprawna": 0,
+   "wyjasnienie": "18 lipca z lasów pod Villers-Cotterêts ruszają dywizje z czołgami.",
+   "kalendarz": false,
+   "en": {
+    "pytanie": "The Germans have crossed the Marne. What will Foch do?",
+    "odpowiedzi": [
+     "Strike the flank of their wedge",
+     "Ask for an armistice",
+     "Give up Paris"
+    ],
+    "wyjasnienie": "On 18 July divisions with tanks emerge from the woods of Villers-Cotterêts."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw128-2-6b",
+   "tekst": "Niemcy budują mosty na Marnie i zajmują przyczółek pod Dormans. Na wschód od Reims szturm staje od razu.",
+   "kalendarz": "15–17 lipca 1918",
+   "kamera": true,
+   "zoom": 10,
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "15 lipca 1918",
+     "miejsce": "Jaulgonne",
+     "gdzie": [
+      49.088,
+      3.532
+     ]
+    },
+    {
+     "data": "15 lipca 1918",
+     "miejsce": "Dormans",
+     "gdzie": [
+      49.064,
+      3.645
+     ]
+    },
+    {
+     "data": "15 lipca 1918",
+     "miejsce": "Châtillon-sur-Marne",
+     "gdzie": [
+      49.104,
+      3.773
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "The Germans → across the Marne and at Reims",
+    "tekst": "The Germans build bridges over the Marne and seize a bridgehead at Dormans. East of Reims the assault stops at once.",
+    "daty": [
+     {
+      "miejsce": "Jaulgonne"
+     },
+     {
+      "miejsce": "Dormans"
+     },
+     {
+      "miejsce": "Châtillon-sur-Marne"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw128-2-6a",
+   "tekst": "Włoski korpus zagradza Niemcom drogę do Épernay. Po czterech dniach brakuje około 10 tys. żołnierzy.",
+   "kalendarz": "15–24 lipca 1918",
+   "zoom": 9.1,
+   "licznik": {
+    "do": 10000,
+    "przed": "ok.",
+    "opis": "żołnierzy traci włoski korpus"
+   },
+   "en": {
+    "tytul": "The Italian corps at Bligny",
+    "tekst": "An Italian corps bars the Germans' way to Épernay. After four days about 10,000 men are missing.",
+    "licznik": {
+     "przed": "about",
+     "opis": "men lost by the Italian corps"
+    }
+   },
+   "odglosy": "front"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/British%2C_French_and_Italian_wounded_soldiers_in_a_group%2C_as_cheery_as_ever_(4687985161).jpg?width=1280",
+   "tytul": "Ranni Brytyjczycy, Francuzi i Włosi",
+   "podpis": "Okolice Reims, 1918 r.",
+   "zrodlo": "National Library of Scotland · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:British,_French_and_Italian_wounded_soldiers_in_a_group,_as_cheery_as_ever_(4687985161).jpg",
+   "en": {
+    "tytul": "British, French and Italian wounded",
+    "podpis": "Near Reims, 1918."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw128-2-6c",
+   "tekst": "Z lasów Villers-Cotterêts ruszają 24 dywizje i setki czołgów. 4 sierpnia Amerykanie są w Fismes nad Vesle.",
+   "kalendarz": "18 lipca – 6 sierpnia 1918",
+   "zoom": 10,
+   "wazna": true,
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "18 lipca 1918",
+     "miejsce": "Vierzy",
+     "gdzie": [
+      49.287,
+      3.276
+     ]
+    },
+    {
+     "data": "21 lipca 1918",
+     "miejsce": "Château-Thierry",
+     "gdzie": [
+      49.046,
+      3.403
+     ]
+    },
+    {
+     "data": "28 lipca 1918",
+     "miejsce": "Fère-en-Tardenois",
+     "gdzie": [
+      49.183,
+      3.513
+     ]
+    },
+    {
+     "data": "2 sierpnia 1918",
+     "miejsce": "Soissons",
+     "gdzie": [
+      49.382,
+      3.324
+     ]
+    }
+   ],
+   "portret": "studio/kroniki/media/portret-os-jean-marie-degoutte.jpg",
+   "portretPodpis": "Jean Degoutte, dowódca francuskiej 6. Armii",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Jean_Marie_Degoutte.jpg",
+   "en": {
+    "tytul": "The French and Americans → from Villers-Cotterêts to the Vesle",
+    "tekst": "24 divisions and hundreds of tanks emerge from the woods of Villers-Cotterêts. On 4 August the Americans are in Fismes on the Vesle.",
+    "daty": [
+     {
+      "miejsce": "Vierzy"
+     },
+     {
+      "miejsce": "Château-Thierry"
+     },
+     {
+      "miejsce": "Fère-en-Tardenois"
+     },
+     {
+      "miejsce": "Soissons"
+     }
+    ],
+    "portretPodpis": "Jean Degoutte, commander of the French 6th Army"
+   },
+   "muzyka": "natarcie",
+   "efekt": "czolgi"
+  },
+  {
+   "typ": "film",
+   "plik": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/39/Flashes_of_Action-_Actualities_of_the_World_War.webm/Flashes_of_Action-_Actualities_of_the_World_War.webm.480p.vp9.webm",
+   "od": 1394,
+   "do": 1424,
+   "tytul": "Świt pod Torcy, 18 lipca 1918 r.",
+   "podpis": "Według napisu w filmie: amerykański 103. pułk piechoty rusza do natarcia o 4.35.",
+   "zrodlo": "US Army Signal Corps, National Archives · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Flashes_of_Action-_Actualities_of_the_World_War.webm",
+   "dzwiek": false,
+   "en": {
+    "tytul": "Dawn near Torcy, 18 July 1918",
+    "podpis": "According to the film's caption: the US 103rd Infantry goes over the top at 4.35 a.m.",
+    "zrodlo": "US Army Signal Corps, National Archives · Wikimedia Commons, public domain"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw128-2-6d",
+   "tekst": "Amerykanie i Dywizja Marokańska uderzają pod Soissons. 21 lipca przecinają szosę do Château-Thierry.",
+   "kalendarz": "18–22 lipca 1918",
+   "zoom": 9.1,
+   "en": {
+    "tytul": "The Battle of Soissons",
+    "tekst": "The Americans and the Moroccan Division strike at Soissons. On 21 July they cut the road to Château-Thierry."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw128-2-7",
+   "tekst": "Amerykanie zdobywają Fismes i Fismette. 27 sierpnia dwie kompanie zostają tam okrążone.",
+   "kalendarz": "3 sierpnia – 1 września 1918",
+   "zoom": 9.9,
+   "en": {
+    "tytul": "The Americans at Fismes and Fismette",
+    "tekst": "The Americans take Fismes and Fismette. On 27 August two companies are surrounded there."
+   },
+   "ostrzal": "artyleria"
+  },
+  {
+   "typ": "plansza",
+   "styl": "wykres",
+   "tytul": "Jak przesuwał się front",
+   "podtytul": "obszar Francji, Belgii i Luksemburga zajęty przez Niemcy",
+   "wykres": {
+    "rodzaj": "linia",
+    "jednostka": "tys. km²",
+    "serie": [
+     {
+      "nazwa": "Niemcy",
+      "kolor": "#ffd600",
+      "punkty": [
+       "21 marca 1918 | 49,7",
+       "7 kwietnia 1918 | 52,8",
+       "25 kwietnia 1918 | 53,5",
+       "12 maja 1918 | 53,6",
+       "29 maja 1918 | 54,4",
+       "15 czerwca 1918 | 56,3",
+       "3 lipca 1918 | 56,3",
+       "20 lipca 1918 | 56,1",
+       "6 sierpnia 1918 | 54,9"
+      ]
+     }
+    ],
+    "uwaga": "Wartości są przybliżone, tak jak linia frontu na mapie."
+   },
+   "czas": 11,
+   "kalendarz": false,
+   "zrodlo": "wyliczone z linii frontu pokazanej w tej kronice",
+   "en": {
+    "tytul": "How the front moved",
+    "podtytul": "area of France, Belgium and Luxembourg held by Germany",
+    "wykres": {
+     "jednostka": "thousand km²",
+     "serie": [
+      {
+       "nazwa": "Germany"
+      }
+     ],
+     "uwaga": "The values are approximate, like the front line on the map."
+    },
+    "zrodlo": "calculated from the front line shown in this chronicle"
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "bilans",
+   "tytul": "Odwrócenie losu",
+   "podtytul": "maj – sierpień 1918",
+   "punkty": [
+    "15 lipca | Ostatnia niemiecka ofensywa",
+    "18 lipca | Foch uderza z lasów Villers-Cotterêts",
+    "Zdobycz | Około 35 tys. jeńców i 700 dział",
+    "Skutek | Od tej chwili atakują alianci"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "The tide turns",
+    "podtytul": "May – August 1918",
+    "punkty": [
+     "15 July | The last German offensive",
+     "18 July | Foch strikes from the woods of Villers-Cotterêts",
+     "Gains | About 35,000 prisoners and 700 guns",
+     "Result | From now on the Allies attack"
+    ]
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Inicjatywa u aliantów",
+   "punkty": [
+    "8 VIII 1918 | „Czarny dzień” armii niemieckiej pod Amiens",
+    "26 IX 1918 | Ofensywa Moza-Argonny",
+    "29 IX 1918 | Ludendorff żąda rozejmu",
+    "11 XI 1918 | Rozejm"
+   ],
+   "tekst": "Niemcy zdobywają dużo terenu, ale tracą najlepszych żołnierzy. Nie mają już kim atakować.",
+   "zrodlo": "opisy wydarzeń w tej i następnych kronikach serii",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
+   "wazna": true,
+   "en": {
+    "rozdzial": "What came later",
+    "podtytul": "What came later",
+    "tytul": "The Allies have the initiative",
+    "punkty": [
+     "8 Aug 1918 | The “black day” of the German army at Amiens",
+     "26 Sep 1918 | The Meuse–Argonne Offensive",
+     "29 Sep 1918 | Ludendorff demands an armistice",
+     "11 Nov 1918 | The Armistice"
+    ],
+    "tekst": "The Germans win a great deal of ground but lose their best soldiers. They have nobody left to attack with.",
+    "zrodlo": "event descriptions in this and the following chronicles of the series"
+   }
+  },
+  {
+   "typ": "kolejnosc",
+   "tytul": "Co było pierwsze?",
+   "polecenie": "Ułóż wydarzenia od najwcześniejszego.",
+   "wydarzenia": [
+    "11 listopada 1917 | Narada w Mons: decyzja o ofensywie na zachodzie",
+    "21 marca 1918 | Operacja Michael",
+    "26 marca 1918 | Gen. Foch koordynuje wojska alianckie (Doullens)",
+    "9 kwietnia 1918 | Operacja Georgette nad Lys",
+    "27 maja 1918 | Operacja Blücher-Yorck",
+    "15 lipca 1918 | Niemcy → przez Marnę i pod Reims",
+    "18 lipca 1918 | Francuzi i Amerykanie → od Villers-Cotterêts nad Vesle"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "What came first?",
+    "polecenie": "Arrange the events from the earliest.",
+    "wydarzenia": [
+     "11 November 1917 | The Mons meeting: the decision to attack in the west",
+     "21 March 1918 | Operation Michael",
+     "26 March 1918 | Gen. Foch coordinates the Allied armies (Doullens)",
+     "9 April 1918 | Operation Georgette on the Lys",
+     "27 May 1918 | Operation Blücher-Yorck",
+     "15 July 1918 | The Germans → across the Marne and at Reims",
+     "18 July 1918 | The French and Americans → from Villers-Cotterêts to the Vesle"
+    ]
+   }
+  },
+  {
+   "typ": "gra",
+   "tytul": "Gra na mapie",
+   "polecenie": "Dokąd dotarły niemieckie ofensywy? Znajdź te miejsca.",
+   "srodek": [
+    49.79,
+    3.17
+   ],
+   "zoom": 7.6,
+   "elementy": [
+    {
+     "nazwa": "Amiens",
+     "gdzie": [
+      49.89,
+      2.3
+     ]
+    },
+    {
+     "nazwa": "Hazebrouck",
+     "gdzie": [
+      50.72,
+      2.54
+     ]
+    },
+    {
+     "nazwa": "Château-Thierry",
+     "gdzie": [
+      49.04,
+      3.4
+     ]
+    },
+    {
+     "nazwa": "Paryż",
+     "gdzie": [
+      48.86,
+      2.35
+     ]
+    },
+    {
+     "nazwa": "Reims",
+     "gdzie": [
+      49.25,
+      4.03
+     ]
+    }
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "Map game",
+    "polecenie": "How far did the German offensives reach? Find these places.",
+    "elementy": [
+     {
+      "nazwa": "Amiens"
+     },
+     {
+      "nazwa": "Hazebrouck"
+     },
+     {
+      "nazwa": "Château-Thierry"
+     },
+     {
+      "nazwa": "Paris"
+     },
+     {
+      "nazwa": "Reims"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Skąd Niemcy biorą dywizje na ofensywę?",
+     "odpowiedzi": [
+      "Z Turcji",
+      "Z Austrii",
+      "Z frontu wschodniego"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "W marcu 1918 r. na Zachodzie stoją już 192 dywizje."
+    },
+    {
+     "pytanie": "Kto koordynuje wojska alianckie od marca 1918 r.?",
+     "odpowiedzi": [
+      "Philippe Pétain",
+      "Ferdinand Foch",
+      "John Pershing"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Decyzja zapada w Doullens, w chwili największego zagrożenia."
+    },
+    {
+     "pytanie": "Jak brzmi słynny rozkaz Haiga z kwietnia?",
+     "odpowiedzi": [
+      "„Plecami do muru”",
+      "„Nie przejdą”",
+      "„Naprzód do Renu”"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Haig wzywa do obrony każdej pozycji."
+    },
+    {
+     "pytanie": "Co dzieje się pierwszy raz pod Villers-Bretonneux?",
+     "odpowiedzi": [
+      "Użyto gazu",
+      "Lądują spadochroniarze",
+      "Czołgi walczą z czołgami"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Dzieje się to 24 kwietnia 1918 r."
+    },
+    {
+     "pytanie": "Kto walczy o las Belleau?",
+     "odpowiedzi": [
+      "Portugalczycy",
+      "Amerykanie",
+      "Rosjanie"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Brygada walczy o las blisko trzy tygodnie."
+    }
+   ],
+   "en": {
+    "tytul": "Check yourself",
+    "pytania": [
+     {
+      "pytanie": "Where does Germany get the divisions for its offensive?",
+      "odpowiedzi": [
+       "From Turkey",
+       "From Austria",
+       "From the Eastern Front"
+      ],
+      "wyjasnienie": "In March 1918 there are already 192 divisions in the west."
+     },
+     {
+      "pytanie": "Who coordinates the Allied armies from March 1918?",
+      "odpowiedzi": [
+       "Philippe Pétain",
+       "Ferdinand Foch",
+       "John Pershing"
+      ],
+      "wyjasnienie": "The decision is made at Doullens, at the moment of greatest danger."
+     },
+     {
+      "pytanie": "What are the famous words of Haig's order in April?",
+      "odpowiedzi": [
+       "“With our backs to the wall”",
+       "“They shall not pass”",
+       "“Forward to the Rhine”"
+      ],
+      "wyjasnienie": "Haig calls for every position to be defended."
+     },
+     {
+      "pytanie": "What happens for the first time at Villers-Bretonneux?",
+      "odpowiedzi": [
+       "Gas is used",
+       "Parachutists land",
+       "Tanks fight tanks"
+      ],
+      "wyjasnienie": "It happens on 24 April 1918."
+     },
+     {
+      "pytanie": "Who fights for Belleau Wood?",
+      "odpowiedzi": [
+       "The Portuguese",
+       "The Americans",
+       "The Russians"
+      ],
+      "wyjasnienie": "A brigade fights for the wood for almost three weeks."
+     }
+    ]
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "napisy",
+   "kalendarz": false,
+   "wazna": true,
+   "czas": 20
+  }
+ ],
+ "pytaniaOtwarte": [
+  "Dlaczego niemieckie sukcesy z wiosny 1918 r. nie dały zwycięstwa?",
+  "Co dało aliantom jedno dowództwo?"
+ ],
+ "en": {
+  "tytul": "The German Spring Offensives",
+  "slownik": [
+   "offensive, offensives | a large attack by many units",
+   "initiative | the advantage of the side that decides where and when to fight"
+  ],
+  "pytaniaOtwarte": [
+   "Why did Germany's successes in the spring of 1918 not bring victory?",
+   "What did the Allies gain from a single command?"
+  ],
+  "wlasne": {
+   "iw128-1-2": {
+    "nazwa": "German divisions → from the east to France"
+   },
+   "iw128-1-1": {
+    "nazwa": "The Mons meeting: the decision to attack in the west"
+   },
+   "iw128-1-3": {
+    "nazwa": "Operation Michael"
+   },
+   "iw128-1-3a": {
+    "nazwa": "The German 2nd and 18th Armies → Péronne, Albert and Montdidier"
+   },
+   "iw128-1-3b": {
+    "nazwa": "A long-range gun begins to shell Paris"
+   },
+   "iw128-1-3c": {
+    "nazwa": "Operation Mars at Arras"
+   },
+   "iw128-1-3d": {
+    "nazwa": "A shell hits the church of Saint-Gervais in Paris"
+   },
+   "iw128-1-4": {
+    "nazwa": "Gen. Foch coordinates the Allied armies (Doullens)"
+   },
+   "iw128-1-5": {
+    "nazwa": "Operation Georgette on the Lys"
+   },
+   "iw128-1-5a": {
+    "nazwa": "The Portuguese corps is crushed on the Lys"
+   },
+   "iw128-1-5b": {
+    "nazwa": "Haig's “backs to the wall” order"
+   },
+   "iw128-1-5c": {
+    "nazwa": "The Germans take Kemmelberg"
+   },
+   "iw128-1-6": {
+    "nazwa": "The Americans at Seicheprey"
+   },
+   "iw128-1-7": {
+    "nazwa": "Villers-Bretonneux and the first tank-versus-tank battle"
+   },
+   "iw128-2-1": {
+    "nazwa": "Operation Blücher-Yorck"
+   },
+   "iw128-2-1a": {
+    "nazwa": "The German 7th Army → across the Aisne to the Marne"
+   },
+   "iw128-2-1b": {
+    "nazwa": "The Americans at Château-Thierry"
+   },
+   "iw128-2-2": {
+    "nazwa": "The Battle of Cantigny"
+   },
+   "iw128-2-3": {
+    "nazwa": "The Battle of Belleau Wood"
+   },
+   "iw128-2-4": {
+    "nazwa": "Operation Gneisenau"
+   },
+   "iw128-2-5": {
+    "nazwa": "The Battle of Hamel"
+   },
+   "iw128-2-6": {
+    "nazwa": "The Second Battle of the Marne"
+   },
+   "iw128-2-6b": {
+    "nazwa": "The Germans → across the Marne and at Reims"
+   },
+   "iw128-2-6a": {
+    "nazwa": "The Italian corps at Bligny"
+   },
+   "iw128-2-6c": {
+    "nazwa": "The French and Americans → from Villers-Cotterêts to the Vesle"
+   },
+   "iw128-2-6d": {
+    "nazwa": "The Battle of Soissons"
+   },
+   "iw128-2-7": {
+    "nazwa": "The Americans at Fismes and Fismette"
+   }
+  }
+ },
+ "materialy": [
+  {
+   "rodzaj": "portret",
+   "osoba": "erich-ludendorff",
+   "tytul": "Erich Ludendorff, pierwszy generalny kwatermistrz",
+   "szukaj": "Erich Ludendorff",
+   "kroki": [
+    "iw128-1-1"
+   ],
+   "id": "m1",
+   "gotowe": "studio/kroniki/media/portret-os-erich-ludendorff.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "oskar-von-hutier",
+   "tytul": "Oskar von Hutier, dowódca niemieckiej 18. Armii",
+   "szukaj": "Oskar von Hutier",
+   "kroki": [
+    "iw128-1-3"
+   ],
+   "id": "m2",
+   "gotowe": "studio/kroniki/media/portret-os-oskar-von-hutier.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "georg-von-der-marwitz",
+   "tytul": "Georg von der Marwitz, dowódca niemieckiej 2. Armii",
+   "szukaj": "Georg von der Marwitz",
+   "kroki": [
+    "iw128-1-3a"
+   ],
+   "id": "m3",
+   "gotowe": "studio/kroniki/media/portret-os-georg-von-der-marwitz.png"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "julian-byng-1-wicehrabia-byng-of-vimy",
+   "tytul": "Julian Byng, dowódca brytyjskiej 3. Armii",
+   "szukaj": "Julian Byng",
+   "kroki": [
+    "iw128-1-3c"
+   ],
+   "id": "m4",
+   "gotowe": "studio/kroniki/media/portret-os-julian-byng-1-wicehrabia-byng-of-vimy.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "ferdinand-foch",
+   "tytul": "Ferdinand Foch, szef francuskiego Sztabu Generalnego",
+   "szukaj": "Ferdinand Foch",
+   "kroki": [
+    "iw128-1-4"
+   ],
+   "id": "m5",
+   "gotowe": "studio/kroniki/media/portret-os-ferdinand-foch.png"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "herbert-onslow-plumer",
+   "tytul": "Herbert Plumer, dowódca brytyjskiej 2. Armii",
+   "szukaj": "Herbert Plumer",
+   "kroki": [
+    "iw128-1-5"
+   ],
+   "id": "m6",
+   "gotowe": "studio/kroniki/media/portret-os-herbert-onslow-plumer.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "richard-haking",
+   "tytul": "Richard Haking, dowódca brytyjskiego XI Korpusu",
+   "szukaj": "Richard Haking",
+   "kroki": [
+    "iw128-1-5a"
+   ],
+   "id": "m7",
+   "gotowe": "studio/kroniki/media/portret-os-richard-haking.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "douglas-haig",
+   "tytul": "Douglas Haig, naczelny dowódca wojsk brytyjskich we Francji",
+   "szukaj": "Douglas Haig",
+   "kroki": [
+    "iw128-1-5b"
+   ],
+   "id": "m8",
+   "gotowe": "studio/kroniki/media/portret-os-douglas-haig.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "philippe-petain",
+   "tytul": "Philippe Pétain, naczelny dowódca armii francuskiej (zdjęcie późniejsze, 1941 r.)",
+   "szukaj": "Philippe Pétain",
+   "kroki": [
+    "iw128-2-1"
+   ],
+   "id": "m9",
+   "gotowe": "studio/kroniki/media/portret-os-philippe-petain.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "james-harbord",
+   "tytul": "James Harbord, dowódca 4. Brygady",
+   "szukaj": "James Harbord",
+   "kroki": [
+    "iw128-2-3"
+   ],
+   "id": "m10",
+   "gotowe": "studio/kroniki/media/portret-os-james-harbord.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "charles-mangin",
+   "tytul": "Charles Mangin, dowódca kontrataku",
+   "szukaj": "Charles Mangin",
+   "kroki": [
+    "iw128-2-4"
+   ],
+   "id": "m11",
+   "gotowe": "studio/kroniki/media/portret-os-charles-mangin.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "jean-marie-degoutte",
+   "tytul": "Jean Degoutte, dowódca francuskiej 6. Armii",
+   "szukaj": "Jean Degoutte",
+   "kroki": [
+    "iw128-2-6c"
+   ],
+   "id": "m12",
+   "gotowe": "studio/kroniki/media/portret-os-jean-marie-degoutte.jpg"
+  }
+ ]
+}

@@ -1,0 +1,2373 @@
+{
+ "tytul": "Front wschodni w 1916 roku",
+ "opis": "Rozdział 12 kroniki „I Wojna Światowa”. Punkty i strzałki są zapisane w tej kronice (pole „wlasne”), nie ma ich na zwykłej mapie. Numer wpisu z projektu jest w polu „nr”.",
+ "mapa": "mapa-historyczna",
+ "seria": "i-wojna-swiatowa",
+ "rozdzialSerii": 12,
+ "rok": 1915,
+ "tlo": 1915,
+ "muzyka": "zima",
+ "czasAuto": true,
+ "rytm": true,
+ "dzwiekSymboli": true,
+ "kalendarz": true,
+ "os": true,
+ "dzienWojny": "28 lipca 1914",
+ "autor": "Terra Historica",
+ "front": "i-wojna-wschod",
+ "zrodla": [
+  "Opisy wydarzeń | Źródła są pod opisem każdego punktu i każdej strzałki."
+ ],
+ "slownik": [
+  "brygada, brygady, brygad, brygadę | oddział liczący zwykle kilka tysięcy żołnierzy",
+  "przyczółek, przyczółki, przyczółku | teren zdobyty na drugim brzegu rzeki lub morza"
+ ],
+ "wlasne": [
+  {
+   "id": "iw132-1-1",
+   "typ": "ruch",
+   "nr": "132.1.1",
+   "nazwa": "Rosyjskie brygady → przez Azję i morzem do Marsylii",
+   "data": "3 lutego - 20 kwietnia 1916 r.",
+   "pkt": [
+    [
+     55.752,
+     37.618
+    ],
+    [
+     52.296,
+     104.291
+    ],
+    [
+     38.912,
+     121.602
+    ],
+    [
+     6.936,
+     79.849
+    ],
+    [
+     29.974,
+     32.526
+    ],
+    [
+     43.297,
+     5.381
+    ],
+    [
+     48.665,
+     4.213
+    ]
+   ],
+   "kolor": "#ff1744",
+   "rodzajRuchu": "przerzut",
+   "grubosc": 5,
+   "panstwa": [
+    "Rosja"
+   ],
+   "opis": "Od 3 lutego do 20 kwietnia 1916 r. rosyjska 1. Samodzielna Brygada Piechoty przejechała koleją przez Syberię i Mandżurię, a potem przepłynęła dookoła Azji do Marsylii. Francuzi prosili o żołnierzy w zamian za broń, a rozmowy w Piotrogrodzie prowadził pod koniec 1915 r. senator Paul Doumer. Chciał kilkuset tysięcy ludzi, lecz szef sztabu Stawki gen. Michaił Aleksiejew zgodził się tylko na około 40 tys. Brygadę sformowano w styczniu 1916 r.: sztab i 1. Pułk w Moskwie, a 2. Pułk w Samarze. Dowodził nią gen. mjr Nikołaj Łochwicki i miała 180 oficerów oraz 8762 szeregowych, w tym grupę Francuzów. Port w Archangielsku był zamarznięty, a na Bałtyku działały niemieckie okręty podwodne, dlatego wybrano drogę wschodnią. Pociągi jechały przez Irkuck i Kuanczendzy (dziś Changchun) do portu Dairen (dziś Dalian), gdzie żołnierze przesiedli się na zatłoczone statki. Płynęli przez Morze Południowochińskie, Ocean Indyjski i Kanał Sueski, a podczas postoju w Kolombo na Cejlonie urządzili defiladę. W Marsylii mieszkańcy witali ich kwiatami i winem, po czym brygada pojechała na szkolenie do obozu Mailly w Szampanii. Do końca roku Rosja wysłała cztery takie brygady, dwie do Francji i dwie do Salonik, razem około 45 tys. ludzi.",
+   "opisZrodla": "1) [S. Anisimova, G. Piégais, Russian Expeditionary Force, 1914-1918-online, Freie Universität Berlin, 2025](https://encyclopedia.1914-1918-online.net/?p=1089623); 2) [A. Wasiljew, Zabytyj podwig: Legion russkoj czesti, HISTORYillustrated nr 55, NB-Media, s. 55-73](https://nbpublish.com/library_get_pdf.php?id=30144); 3) [J. H. Cockfield, Sold for Shells, HistoryNet](https://historynet.com/sold-for-shells/); 4) [Korpus ekspiedicyonnyj, Parłamientskaja gazieta, 10 lipca 2014](https://www.pnp.ru/archive/2014/07/10/korpus-ekspedicionnyy.html)",
+   "opisUwagi": "Wasiljew podaje wyjazd 3 lutego bez wskazania kalendarza (jeśli to styl juliański, był to 16 lutego). Według niego Doumer chciał 300 tys. ludzi, według Cockfielda 400 tys."
+  },
+  {
+   "id": "iw132-1-2",
+   "typ": "znacznik",
+   "nr": "132.1.2",
+   "nazwa": "Ofensywa rosyjska nad jeziorem Narocz",
+   "data": "18-30 marca 1916 r.",
+   "lat": 54.85,
+   "lng": 26.77,
+   "symbol": "ofensywa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Rosja",
+    "Niemcy"
+   ],
+   "opis": "Od 18 do 30 marca 1916 r. (5-17 marca według kalendarza juliańskiego) armia rosyjska bez powodzenia nacierała na pozycje niemieckie między Postawami a jeziorami Narocz i Wiszniewskim. Natarcie miało odciążyć Francuzów pod Verdun i otworzyć przez Święciany drogę w kierunku Wiłkomierza. Uderzała 2. Armia Frontu Zachodniego, którą w zastępstwie dowodził gen. Aleksander Ragoza, licząca około 370 batalionów. Broniła się część niemieckiej 10. Armii gen. Hermanna von Eichhorna, na początku cztery dywizje piechoty i jedna kawalerii. Po dwudniowym ostrzale piechota ruszyła 18 marca i jednego dnia straciła ponad 15 tys. zabitych i rannych, nie utrzymując zdobytych okopów. 21 marca grupa gen. Piotra Bałujewa zajęła trzy linie okopów między jeziorami, co było największym sukcesem operacji. Odwilż zamieniła teren w bagno, a artyleria nie mogła zmienić stanowisk i nie miała ciężkich pocisków. 29 marca szef sztabu Stawki gen. Michaił Aleksiejew kazał wstrzymać działania, a dzień później wykonał to dowódca frontu gen. Aleksiej Ewert. 2. Armia straciła 1018 oficerów i 77 427 żołnierzy, a straty niemieckie szacuje się na 20-40 tys. 28 kwietnia Niemcy odebrali utracony teren, a klęska zniechęciła Ewerta i gen. Aleksieja Kuropatkina do następnych ofensyw.",
+   "opisZrodla": "1) S. Czerep, Łuck 1916, seria Historyczne Bitwy 102, Bellona, Warszawa 2002, s. 33-35; 2) [N. Podorożny, Naroczskaja opieracyja w marte 1916 g., Wojenizdat, Moskwa 1938, s. 145, 152-155](https://archive.org/details/podorozhnyjnenarochskajaoperatsijavmar90); 3) [Österreich-Ungarns letzter Krieg 1914-1918, t. 4, red. E. Glaise-Horstenau, Wiedeń 1933, s. 237-240](https://archive.org/details/sterreichungar04austuoft); 4) [A. Knox, With the Russian Army 1914-1917, t. 2, Hutchinson, Londyn 1921, s. 404-407](https://archive.org/details/withrussianarmy02alfr); 5) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson, Londyn 1919, s. 210-213](https://archive.org/details/mywarmemories19101lude)",
+   "opisUwagi": "Straty rosyjskie: Podorożny liczy 78 tys. w 2. Armii, historia austro-węgierska około 100 tys., Hindenburg co najmniej 140 tys. Straty niemieckie: 20 tys. według źródeł niemieckich, 30-40 tys. według Podorożnego."
+  },
+  {
+   "id": "iw132-1-3",
+   "typ": "znacznik",
+   "nr": "132.1.3",
+   "nazwa": "Narada w Mohylewie: plan ofensywy",
+   "data": "14 kwietnia 1916 r.",
+   "lat": 53.9088,
+   "lng": 30.3404,
+   "symbol": "stol",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Rosja"
+   ],
+   "opis": "14 kwietnia 1916 r. (1 kwietnia według kalendarza juliańskiego) w Stawce, czyli rosyjskiej kwaterze głównej w Mohylewie, narada dowódców ustaliła plan letniej ofensywy. Zwołano ją dwa tygodnie po klęsce nad jeziorem Narocz, w ramach uzgodnień z Chantilly o wspólnym natarciu sojuszników. Obradom przewodniczył car Mikołaj II, a obok dowódców frontów byli minister wojny gen. Dmitrij Szuwajew i inspektor artylerii wielki książę Sergiusz Michajłowicz. Szef sztabu gen. Michaił Aleksiejew zaproponował, żeby główny cios zadał Front Zachodni z rejonu Mołodeczna na Oszmianę i Wilno. Front Północny miał uderzyć między Dyneburgiem a Widzami, a Front Południowo-Zachodni czekać na sukces sąsiadów. Dowódcy obu północnych frontów, gen. Aleksiej Kuropatkin i gen. Aleksiej Ewert, uznali przełamanie obrony niemieckiej za mało realne z powodu braku ciężkich pocisków. Gen. Aleksiej Brusiłow, od niedawna dowódca Frontu Południowo-Zachodniego, oświadczył, że może i powinien atakować równocześnie z nimi. Aleksiejew zgodził się, ale zastrzegł, że Brusiłow nie dostanie dodatkowych wojsk ani amunicji. Według ówczesnych wyliczeń Rosjanie mieli 1732 tys. żołnierzy przeciw 1061 tys., a na północ od Polesia niemal dwukrotną przewagę. Dyrektywa z 24 kwietnia potwierdziła plan, lecz pomocnicze uderzenie Brusiłowa stało się potem główną operacją roku.",
+   "opisZrodla": "1) S. Czerep, Łuck 1916, seria Historyczne Bitwy 102, Bellona, Warszawa 2002, s. 36-41; 2) [A. Brusiłow, Moi wospominanija, Gosizdat, Moskwa-Leningrad 1929, s. 165-167](https://archive.org/details/brusilovaamoivospominanijaml192911); 3) [Nastuplenije Jugo-Zapadnogo fronta w maje-iunie 1916 goda. Sbornik dokumentow, Wojenizdat, Moskwa 1940, s. 15-16](https://archive.org/details/nastupleniejugozapadnogofrontavmaeijun113)",
+   "opisUwagi": "Opis dyskusji pochodzi głównie ze wspomnień Brusiłowa. Wszystkie źródła opierają się na materiałach rosyjskich."
+  },
+  {
+   "id": "iw132-2-1",
+   "typ": "znacznik",
+   "nr": "132.2.1",
+   "nazwa": "Strzelcy łotewscy na „Wyspie Śmierci” nad Dźwiną",
+   "data": "15 kwietnia - 11 października 1916 r.",
+   "lat": 56.834,
+   "lng": 24.4968,
+   "symbol": "tarcza",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Rosja"
+   ],
+   "opis": "Od 15 kwietnia (2 kwietnia według kalendarza juliańskiego) do pierwszej połowy października 1916 r. łotewscy strzelcy armii rosyjskiej bronili na zmianę „Wyspy Śmierci”, przyczółka na lewym brzegu Dźwiny pod Ikšķile, na południowy wschód od Rygi. Wojska rosyjskie trzymały ten skrawek ziemi od października 1915 r., gdy reszta lewego brzegu przypadła Niemcom. Pozycja miała około 3 km szerokości i 1,5 km głębokości, a z prawym brzegiem łączył ją most. Służbę pełniły tam 3. Kurlandzki Batalion Strzelców Łotewskich ppłk. Jānisa Kalniņša i 2. Ryski Batalion Jānisa Francisa. Przyczółka strzegło razem ponad 3 tys. żołnierzy z około 50 działami. Pierwszy batalion spędził tam 89 dni w czterech turach, a drugi 50 dni w dwóch. W czerwcu obaj dowódcy zostali ranni, a najcięższego dnia Łotysze naliczyli około 600 wybuchów pocisków. O świcie 8 października (25 września według tego kalendarza) wojska niemieckie wypuściły z butli gaz, od którego zginęło około 240 żołnierzy 173. Kamienieckiego Pułku Piechoty, lecz trzy szturmy piechoty odparto. Łotewskie bataliony straciły w ciągu roku 145-149 zabitych i około 665 rannych. Rosjanie opuścili przyczółek dopiero w nocy na 27 lipca 1917 r., a w 1924 r. stanął tam pierwszy na Łotwie pomnik poległych w tej wojnie.",
+   "opisZrodla": "1) [J. Hartmanis, Latviešu strēlnieki Nāves salā, 2014 (tekst książki)](https://latviesustrelniekusaraksts.lv/Kaujas_darbiba/Book_2.html); 2) [D. Dedumietis, Nāves sala, Nacionālā enciklopēdija (Łotwa), 2025](https://enciklopedija.lv/skirklis/30789-N%C4%81ves-sala); 3) [V. Mangulis, Latvia in the Wars of the 20th Century, rozdz. III, 1983, s. 13-16](https://old.historia.lv/publikacijas/gramat/mangulis/03.nod.htm)",
+   "opisUwagi": "Lista podawała III-X 1916 r.; daty wzięto z książki Hartmanisa (styl juliański przeliczony). Większość źródeł mówi o fosgenie, Mangulis o chlorze i tysiącach zabitych; wszystkie trzy opracowania są łotewskie."
+  },
+  {
+   "id": "iw132-2-2",
+   "typ": "znacznik",
+   "nr": "132.2.2",
+   "nazwa": "Ofensywa Brusiłowa",
+   "data": "4 czerwca - 20 września 1916 r.",
+   "lat": 50.7578,
+   "lng": 25.3502,
+   "symbol": "ofensywa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Rosja"
+   ],
+   "opis": "Od 4 czerwca (22 maja według kalendarza juliańskiego) do 20 września 1916 r. rosyjski Front Południowo-Zachodni nacierał od bagien Prypeci po granicę Rumunii, a operację nazwano później od jego dowódcy ofensywą Brusiłowa. Miała ona odciążyć Włochów, zaatakowanych w maju pod Trydentem, i związać siły przed głównym uderzeniem rosyjskiego Frontu Zachodniego. Gen. Aleksiej Brusiłow kazał czterem armiom atakować jednocześnie w wielu miejscach, żeby przeciwnik nie wiedział, dokąd skierować odwody. Po drugiej stronie stało około 620 tys. piechoty austro-węgierskiej i dywizje niemieckie, a austro-węgierskim sztabem generalnym kierował gen. Franz Conrad von Hötzendorf. W pierwszym tygodniu Rosjanie przełamali front na Wołyniu i na Bukowinie, a do 12 czerwca zgłosili 193 tys. jeńców. Dalszy marsz powstrzymały dywizje ściągnięte z Francji, z Włoch i z północnego odcinka frontu. Od 28 lipca główne natarcia szły na węzeł kolejowy Kowel, którego mimo ogromnych ofiar nie zdobyto. Do jesieni front przesunął się o 70-75 km na Wołyniu i do 120 km na południe od Dniestru. Obie strony straciły po kilkaset tysięcy żołnierzy. Austro-węgierska historia oficjalna uznała ofensywę za najskuteczniejszą operację pierwszego półrocza 1916 r., ale zarzuciła Brusiłowowi, że nie wykorzystał otwartej drogi na Lwów.",
+   "opisZrodla": "1) S. Czerep, Łuck 1916, seria Historyczne Bitwy 102, Bellona, Warszawa 2002, s. 164-230; 2) [Österreich-Ungarns letzter Krieg 1914-1918, t. 4, red. E. Glaise-Horstenau, Wiedeń 1933, s. 660-663](https://archive.org/details/sterreichungar04austuoft); 3) [A. Zajonczkowski, Stratiegiczeskij oczerk wojny 1914-1918 gg., cz. 6, Moskwa 1923, s. 40-90](https://archive.org/details/strategicheskijocherkvojny19141918ggc91); 4) [M. Rauchensteiner, The First World War and the End of the Habsburg Monarchy, 1914-1918, Böhlau, Wiedeń 2014, s. 525-543](https://archive.org/details/oapen-20.500.12657-33393)",
+   "opisUwagi": "Koniec ofensywy podawany jest różnie: ostatni zorganizowany szturm 8. Armii odparto 20 września, ale ataki pod Kowlem i Brzeżanami trwały do października."
+  },
+  {
+   "id": "iw132-2-2b",
+   "typ": "ruch",
+   "nr": "132.2.2b",
+   "nazwa": "Rosyjska 8. Armia → Łuck i Stochód",
+   "data": "4-15 czerwca 1916 r.",
+   "pkt": [
+    [
+     50.723,
+     25.812
+    ],
+    [
+     50.758,
+     25.35
+    ],
+    [
+     50.916,
+     25.271
+    ],
+    [
+     51,
+     25.1
+    ]
+   ],
+   "kolor": "#ff1744",
+   "rodzajRuchu": "przelamanie",
+   "grubosc": 6,
+   "panstwa": [
+    "Rosja"
+   ],
+   "opis": "Od 4 do 15 czerwca 1916 r. (od 22 maja do 2 czerwca według kalendarza juliańskiego) rosyjska 8. Armia przeszła spod Ołyki przez Łuck nad rzekę Stochód na Wołyniu. Uderzała na głównym kierunku ofensywy, a jej dalszym celem był węzeł kolejowy Kowel. Prowadził ją gen. Aleksiej Kaledin, który w pasie natarcia skupił około stu batalionów i 320 dział. Dwa dni po szturmie okopów piechota dotarła do Łucka, a 8 czerwca części armii przeprawiły się przez Styr. 10 czerwca XXXIX Korpus zajął Rożyszcze na linii kolejowej do Kowla. 13 czerwca świeży V Korpus Syberyjski stanął nad Stochodem, a na zachodzie czołówki sięgnęły Błudowa. Na północnym skrzydle kawaleria nie przebiła się przez lasy i mokradła, a w niektórych pułkach straciła do połowy ludzi. Brusiłow odrzucił zalecony przez Kwaterę Główną marsz na Rawę Ruską, a niemiecki gen. Alexander von Linsingen zbierał tymczasem pod Kowlem grupę do przeciwuderzenia. 15 czerwca dowództwo frontu wstrzymało marsz na zachód, a po 12 dniach armia stała do 75 km od dawnych pozycji i brakowało jej ciężkich pocisków. W obronie przeciwnika powstał wyłom szeroki na 80 km, lecz przerwy w natarciu dały mu czas na podwiezienie posiłków.",
+   "opisZrodla": "1) S. Czerep, Łuck 1916, seria Historyczne Bitwy 102, Bellona, Warszawa 2002, s. 130-177, 210; 2) [Österreich-Ungarns letzter Krieg 1914-1918, t. 4, red. E. Glaise-Horstenau, Wiedeń 1933, s. 470-484, 660-661](https://archive.org/details/sterreichungar04austuoft); 3) [Nastuplenije Jugo-Zapadnogo fronta w maje-iunie 1916 goda. Sbornik dokumentow, Wojenizdat, Moskwa 1940, s. 254](https://archive.org/details/nastupleniejugozapadnogofrontavmaeijun113); 4) [M. Rauchensteiner, The First World War and the End of the Habsburg Monarchy, 1914-1918, Böhlau, Wiedeń 2014, s. 526-528](https://archive.org/details/oapen-20.500.12657-33393)"
+  },
+  {
+   "id": "iw132-2-2a",
+   "typ": "ruch",
+   "nr": "132.2.2a",
+   "nazwa": "Rosyjska 9. Armia → Okna, Czerniowce i Kołomyja",
+   "data": "4 czerwca - 1 lipca 1916 r.",
+   "pkt": [
+    [
+     48.571,
+     25.972
+    ],
+    [
+     48.641,
+     25.732
+    ],
+    [
+     48.29,
+     25.932
+    ],
+    [
+     47.533,
+     25.567
+    ],
+    [
+     48.525,
+     25.037
+    ]
+   ],
+   "kolor": "#ff1744",
+   "rodzajRuchu": "wielkie-natarcie",
+   "grubosc": 7,
+   "panstwa": [
+    "Rosja"
+   ],
+   "opis": "Od 4 czerwca (22 maja według kalendarza juliańskiego) do 1 lipca 1916 r. rosyjska 9. Armia przeszła znad Dniestru przez Okna i Czerniowce do Kołomyi. Tworzyła lewe skrzydło ofensywy i miała rozbić austro-węgierską 7. Armię gen. Karla von Pflanzer-Baltina. Dowodził nią gen. Płaton Leczycki, który miał cztery korpusy piechoty i III Korpus Kawalerii. Pierwszego dnia żołnierze zajęli przednią linię okopów, a 10 czerwca przełamali front pod Oknami i wzięli tego dnia ponad 18 tys. jeńców. W nocy z 11 na 12 czerwca obrońcy opuścili Zaleszczyki i cofnęli się w dwóch rozdzielonych grupach, na zachód i za Prut. Po zajęciu Czerniowiec osobna grupa ruszyła na południe Bukowiny i 23 czerwca walczyła pod Kimpolungiem u stóp Karpat. Marsz hamowały wezbrany Prut i trudności z dowozem, dlatego dwa korpusy stały nad rzeką aż do 28 czerwca. Dowództwo austro-węgierskie wysłało na pomoc dywizje z Tyrolu, które wyładowywano w Kołomyi. Gdy natarcie objęło prawą flankę obrońców, Pflanzer-Baltin oddał miasto w nocy z 29 na 30 czerwca, a w dwa dni stracił prawie 40 tys. ludzi. Armia Leczyckiego zajęła prawie całą Bukowinę, zagroziła przełęczom prowadzącym na Węgry i zrobiła wrażenie na neutralnej Rumunii.",
+   "opisZrodla": "1) [Österreich-Ungarns letzter Krieg 1914-1918, t. 4, red. E. Glaise-Horstenau, Wiedeń 1933, s. 437-448, 505-514, 548-562](https://archive.org/details/sterreichungar04austuoft); 2) S. Czerep, Łuck 1916, seria Historyczne Bitwy 102, Bellona, Warszawa 2002, s. 164, 172, 183; 3) [W. Kłembowski, Stratiegiczeskij oczerk wojny 1914-1918 gg., cz. 5, Moskwa 1920, s. 49, 67-69](https://archive.org/details/strategicheskijocherkvojny19141918ggc11); 4) [T. Bălan, Bucovina în războiul mondial, Czerniowce 1929, s. 33](https://archive.org/details/teodor-balan-bucovina-in-razboiul-mondial-1929)",
+   "opisUwagi": "Austro-węgierska historia oficjalna uważa skręt na południe za błąd, bo droga między Prutem a Dniestrem była otwarta."
+  },
+  {
+   "id": "iw132-2-2c",
+   "typ": "znacznik",
+   "nr": "132.2.2c",
+   "nazwa": "Przełamanie pod Ołyką i zdobycie Łucka",
+   "data": "4-7 czerwca 1916 r.",
+   "lat": 50.7578,
+   "lng": 25.3502,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Rosja"
+   ],
+   "opis": "Od 4 do 7 czerwca 1916 r. (22-25 maja według kalendarza juliańskiego) wojska rosyjskie przełamały pod Ołyką umocnione pozycje austro-węgierskie i zajęły Łuck nad Styrem. Obrońcy budowali tam okopy i schrony od jesieni i uważali je za nie do zdobycia. Nacierały XXXIX, XL i VIII Korpus z rosyjskiej 8. Armii gen. Aleksieja Kaledina. Broniła się austro-węgierska 4. Armia arcyksięcia Józefa Ferdynanda. Ostrzał zaczął się tuż po północy 4 czerwca i trwał 29 godzin, a piechota ruszyła rano 5 czerwca. Do wieczora XL Korpus przerwał obronę 2. Dywizji Piechoty i wziął około 6 tys. jeńców, a kontrataki odwodów wprowadzanych po kolei nie zamknęły wyłomu. 6 czerwca 4. Armia cofnęła się na przedmoście Łucka, następnego dnia arcyksięcia odwołano, a na jego miejsce wyznaczono gen. Karla Tersztyánszkyego. Po południu 7 czerwca przedmoście padło, wojska austro-węgierskie wysadziły mosty, a około 21.00 do miasta wszedł rosyjski 16. Pułk Strzelców. 4. Armia straciła w tych dniach około 82 tys. ludzi, z tego ponad 44 tys. jeńców, a także 66 dział. Klęska otworzyła lukę między armiami austro-węgierskimi i przyspieszyła przejmowanie dowodzenia na wschodzie przez Niemców.",
+   "opisZrodla": "1) S. Czerep, Łuck 1916, seria Historyczne Bitwy 102, Bellona, Warszawa 2002, s. 130-160; 2) [Österreich-Ungarns letzter Krieg 1914-1918, t. 4, red. E. Glaise-Horstenau, Wiedeń 1933, s. 370-435](https://archive.org/details/sterreichungar04austuoft); 3) [M. Rauchensteiner, The First World War and the End of the Habsburg Monarchy, 1914-1918, Böhlau, Wiedeń 2014, s. 526-528](https://archive.org/details/oapen-20.500.12657-33393)",
+   "opisUwagi": "Straty podano według danych austro-węgierskich za Czerepem; pewnych strat rosyjskich dla tych czterech dni brak."
+  },
+  {
+   "id": "iw132-2-2d",
+   "typ": "znacznik",
+   "nr": "132.2.2d",
+   "nazwa": "Kontrofensywa grupy gen. Linsingena",
+   "data": "16-25 czerwca 1916 r.",
+   "lat": 50.739,
+   "lng": 24.6487,
+   "symbol": "ofensywa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy",
+    "Austro-Węgry"
+   ],
+   "opis": "Od 16 do 25 czerwca 1916 r. niemieckie i austro-węgierskie dywizje grupy gen. Alexandra von Linsingena nacierały na Wołyniu z trzech stron w kierunku Łucka. Po utracie miasta sztaby obu państw uzgodniły 8 czerwca w Berlinie, że pod Kowlem zbierze się grupa uderzeniowa. Miała ona zlikwidować rosyjski wyłom i odebrać przeciwnikowi inicjatywę. Linsingen dysponował początkowo 12,5 dywizji, a głównym zgrupowaniem dowodził gen. Georg von der Marwitz. Gen. Aleksiej Kaledin mógł przeciwstawić mu podobną liczbę dywizji rosyjskiej 8. Armii. Pierwszego dnia uderzenie wyprzedziło o dobę planowany rosyjski atak na Kowel, ale Rosjanie bronili się uporczywie i sami kontratakowali. Od 19 czerwca nadeszły dwie świeże dywizje niemieckie, a między austro-węgierskimi 1. i 4. Armią powstała grupa gen. Eugena von Falkenhayna, brata szefa niemieckiego sztabu. Najcięższe walki toczyły się pod Kisielinem i Hruziatynem, który kilka razy przechodził z rąk do rąk. Do 25 czerwca atakujący zyskali niewiele terenu i nie odzyskali Łucka, ale zatrzymali 8. Armię. Cały rosyjski Front Południowo-Zachodni stracił między 4 a 29 czerwca ponad 289 tys. zabitych, rannych i zaginionych, a następne natarcie musiał odłożyć do lipca.",
+   "opisZrodla": "1) S. Czerep, Łuck 1916, seria Historyczne Bitwy 102, Bellona, Warszawa 2002, s. 178-184; 2) [Österreich-Ungarns letzter Krieg 1914-1918, t. 4, red. E. Glaise-Horstenau, Wiedeń 1933, s. 479-505](https://archive.org/details/sterreichungar04austuoft); 3) [E. von Falkenhayn, General Headquarters 1914-1916 and Its Critical Decisions, Hutchinson, Londyn 1919, s. 249-251](https://archive.org/details/generalheadquart00falk)",
+   "opisUwagi": "Osobnych danych o stratach w tych dziesięciu dniach źródła nie podają."
+  },
+  {
+   "id": "iw132-2-2e",
+   "typ": "znacznik",
+   "nr": "132.2.2e",
+   "nazwa": "Rosjanie zajmują Czerniowce",
+   "data": "18 czerwca 1916 r.",
+   "lat": 48.2904,
+   "lng": 25.9324,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Rosja"
+   ],
+   "opis": "18 czerwca 1916 r. (5 czerwca według kalendarza juliańskiego) wojska rosyjskie zajęły Czerniowce, stolicę austriackiej Bukowiny. Było to trzecie zajęcie miasta przez Rosjan w tej wojnie, a austriackie urzędy wyjechały stamtąd w pośpiechu. Natarcie prowadził XI Korpus rosyjskiej 9. Armii gen. Płatona Leczyckiego. Broniła się grupa gen. Ignaza Kordy z austro-węgierskiej 7. Armii, złożona w dużej części z oddziałów pospolitego ruszenia. 17 czerwca po trzech godzinach ostrzału Rosjanie wdarli się na przedmoście, a cofający się obrońcy zniszczyli mosty na Prucie. W nocy żołnierze rosyjscy przepłynęli wezbraną rzekę łodziami i przed świtem weszli na przedmieście Kaliczanka. Korda nie miał pod ręką odwodów, więc około 3.00 nakazał odwrót nad Seret. Rano miasto było w rękach rosyjskich, a jego mieszkańcy wybrali tymczasową radę z notariuszem Miculim na czele. Na ulicach zatłoczonych taborami austro-węgierskie oddziały straciły dwie baterie, a brygady straży tylnej poniosły duże straty. Rosjanie ustanowili w mieście gubernatora i ruszyli dalej na południe Bukowiny, a austriacki rząd krajowy schronił się w Vatra Dornei.",
+   "opisZrodla": "1) [Österreich-Ungarns letzter Krieg 1914-1918, t. 4, red. E. Glaise-Horstenau, Wiedeń 1933, s. 505-508](https://archive.org/details/sterreichungar04austuoft); 2) [T. Bălan, Bucovina în războiul mondial, Czerniowce 1929, s. 33-34](https://archive.org/details/teodor-balan-bucovina-in-razboiul-mondial-1929); 3) S. Czerep, Łuck 1916, seria Historyczne Bitwy 102, Bellona, Warszawa 2002, s. 183"
+  },
+  {
+   "id": "iw132-2-2f",
+   "typ": "znacznik",
+   "nr": "132.2.2f",
+   "nazwa": "Walki nad Stochodem",
+   "data": "26 czerwca - 11 lipca 1916 r.",
+   "lat": 51.2938,
+   "lng": 25.5306,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Rosja"
+   ],
+   "opis": "Od 26 czerwca do 11 lipca 1916 r. rosyjskie 3. i 8. Armia przygotowały i przeprowadziły na Wołyniu natarcie, które odrzuciło przeciwnika za rzekę Stochód, lecz tam utknęło. Kwatera Główna podporządkowała 3. Armię gen. Leonida Lesza Frontowi Południowo-Zachodniemu, aby mogła uderzyć razem z 8. Armią gen. Aleksieja Kaledina. Celem był Kowel, a natarcie skierowano na najsłabiej obsadzone lasy i bagna w łuku Styru. Grupa armii gen. Alexandra von Linsingena miała tam austro-węgierskie korpusy gen. Heinricha Fatha i gen. Leopolda Hauera oraz Legiony Polskie. Atak ruszył 4 lipca, a w ciągu trzech dni Rosjanie włamali się na obu skrzydłach korpusu Fatha i zagrozili mu okrążeniem. Linsingen kazał więc całemu północnemu skrzydłu odejść do 8 lipca za Stochód. Rosyjska kawaleria spóźniła się z pościgiem, między innymi przez grabienie zdobytych magazynów w Maniewiczach. 10 i 11 lipca próby sforsowania rzeki odparły dywizje austro-węgierskie i niemieckie. Korpus Fatha skurczył się od 4 lipca z 34,4 tys. do 16 tys. żołnierzy zdolnych do walki. Erich Ludendorff zaliczył ten odwrót do największych kryzysów na wschodzie, a Brusiłow przesunął kolejny szturm, aby przygotować go lepiej.",
+   "opisZrodla": "1) S. Czerep, Łuck 1916, seria Historyczne Bitwy 102, Bellona, Warszawa 2002, s. 184-194; 2) [Österreich-Ungarns letzter Krieg 1914-1918, t. 4, red. E. Glaise-Horstenau, Wiedeń 1933, s. 578-592, 610-613](https://archive.org/details/sterreichungar04austuoft); 3) [A. Zajonczkowski, Stratiegiczeskij oczerk wojny 1914-1918 gg., cz. 6, Moskwa 1923, s. 42-47](https://archive.org/details/strategicheskijocherkvojny19141918ggc91); 4) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson, Londyn 1919, s. 226-227](https://archive.org/details/mywarmemories19101lude)",
+   "opisUwagi": "Zakres dat przyjęto za Czerepem; właściwe natarcie trwało od 4 do 11 lipca. Walki Legionów pod Kostiuchnówką opisuje osobny wpis."
+  },
+  {
+   "id": "iw132-2-2h",
+   "typ": "znacznik",
+   "nr": "132.2.2h",
+   "nazwa": "Rosjanie zajmują Brody",
+   "data": "28 lipca 1916 r.",
+   "lat": 50.0885,
+   "lng": 25.1461,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Rosja"
+   ],
+   "opis": "28 lipca 1916 r. (15 lipca według kalendarza juliańskiego) pułk rosyjskiego XVII Korpusu wkroczył do Brodów, miasta przy linii kolejowej z Równego do Lwowa. W połowie lipca rosyjska 11. Armia wyparła przeciwnika z łuku Lipy i Styru na północ od miasta. Jej dowódca, gen. Władimir Sacharow, uderzył teraz trzema korpusami, wzmocnionymi korpusem syberyjskim i kawalerią. Na jej drodze stało lewe skrzydło austro-węgierskiej 2. Armii gen. Eduarda von Böhm-Ermolliego, a wschodnich podejść strzegła grupa gen. Ferdinanda Kosaka. Bitwa zaczęła się 25 lipca pod Leszniowem i Radziwiłłowem, a jeszcze tego dnia dowództwo austro-węgierskiej 1. Armii zostało bez wojsk i je rozwiązano. Przez dwa dni obrońcy odpierali kolejne szturmy granatami i w walce wręcz. 27 lipca po 16.00 atak wzdłuż szosy z Radziwiłłowa rozbił linie Kosaka, który wieczorem opuścił miasto. Nowy front powstał w nocy na 29 lipca dalej na zachód, za górnym Seretem i Graberką. Grupa Kosaka miała na początku bitwy około 33 tys. strzelców i 176 dział, a Rosjanie zapłacili za zwycięstwo tysiącami ofiar. Wiadomość o utracie Brodów skłoniła Austro-Węgry do oddania marsz. Paulowi von Hindenburgowi dowództwa nad większą częścią frontu.",
+   "opisZrodla": "1) [Österreich-Ungarns letzter Krieg 1914-1918, t. 4, red. E. Glaise-Horstenau, Wiedeń 1933, s. 651-658](https://archive.org/details/sterreichungar04austuoft); 2) [E. von Falkenhayn, General Headquarters 1914-1916 and Its Critical Decisions, Hutchinson, Londyn 1919, s. 270](https://archive.org/details/generalheadquart00falk); 3) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson, Londyn 1919, s. 229](https://archive.org/details/mywarmemories19101lude); 4) [A. Knox, With the Russian Army 1914-1917, t. 2, Hutchinson, Londyn 1921, s. 460](https://archive.org/details/withrussianarmy02alfr)",
+   "opisUwagi": "Miasto opuszczono wieczorem 27 lipca, a Rosjanie weszli rano 28 lipca."
+  },
+  {
+   "id": "iw132-2-2g",
+   "typ": "znacznik",
+   "nr": "132.2.2g",
+   "nazwa": "Bitwy o Kowel",
+   "data": "28 lipca - 20 września 1916 r.",
+   "lat": 51.2155,
+   "lng": 24.7008,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Rosja"
+   ],
+   "opis": "Od 28 lipca do 20 września 1916 r. wojska rosyjskie kilkakrotnie szturmowały pozycje osłaniające Kowel, węzeł kolejowy na Wołyniu. Miasto łączyło niemiecki i austro-węgierski odcinek frontu, dlatego gen. Aleksiej Brusiłow uważał je za klucz do dalszej ofensywy. Do natarcia weszła oszczędzana dotąd Armia Gwardii gen. Władimira Bezobrazowa, licząca 134 tys. żołnierzy, a obok niej 3. i 8. Armia. Kowla broniła grupa armii gen. Alexandra von Linsingena złożona z dywizji niemieckich i austro-węgierskich. Gwardia nacierała na wąskim odcinku, gdzie przez bagna Stochodu prowadziły tylko trzy groble. W pierwszych dniach zajęła Rajmiesto, Szczuryn i Trysteń oraz wzięła około 11 tys. jeńców i 46 dział, ale za rzekę się nie przebiła. Szturm z 8 sierpnia także się nie udał, a Bezobrazow stracił dowództwo. We wrześniu Rosjanie próbowali obejść Kowel od południa, lecz natarcia 8. Armii pod Szelwowem i Korytnicą 16 i 20 września załamały się w ogniu artylerii. Gwardia straciła do początku sierpnia około 30 tys. ludzi, a po ostatnim szturmie w jej 3. Dywizji zostało 26 oficerów. Obrona utrzymała węzeł, a rosyjski historyk Andriej Zajonczkowski wytykał dowództwu powtarzanie ataków w tych samych miejscach.",
+   "opisZrodla": "1) [A. Zajonczkowski, Stratiegiczeskij oczerk wojny 1914-1918 gg., cz. 6, Moskwa 1923, s. 50-89, 110-111](https://archive.org/details/strategicheskijocherkvojny19141918ggc91); 2) [A. Knox, With the Russian Army 1914-1917, t. 2, Hutchinson, Londyn 1921, s. 460-477](https://archive.org/details/withrussianarmy02alfr); 3) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson, Londyn 1919, s. 230-236](https://archive.org/details/mywarmemories19101lude); 4) [Österreich-Ungarns letzter Krieg 1914-1918, t. 4, red. E. Glaise-Horstenau, Wiedeń 1933, s. 658-660](https://archive.org/details/sterreichungar04austuoft)",
+   "opisUwagi": "Łączne straty nie są pewne; liczby dla gwardii pochodzą od brytyjskiego attaché Alfreda Knoxa i z rosyjskich meldunków. Dalsze ataki trwały w październiku."
+  },
+  {
+   "id": "iw132-2-2i",
+   "typ": "znacznik",
+   "nr": "132.2.2i",
+   "nazwa": "Rosjanie zajmują Stanisławów",
+   "data": "10 sierpnia 1916 r.",
+   "lat": 48.9231,
+   "lng": 24.7125,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Rosja"
+   ],
+   "opis": "10 sierpnia 1916 r. (28 lipca według kalendarza juliańskiego) oddziały rosyjskiej 9. Armii zajęły Stanisławów (dziś Iwano-Frankiwsk) w Galicji Wschodniej. Armia odpoczywała od połowy lipca na linii Dniestr-Delatyn, a 28 lipca wznowiła natarcie i wzięła około 8 tys. jeńców i 33 działa. Dowodził nią gen. Płaton Leczycki, którego celem był teraz Stanisławów i linie kolejowe na południe od Dniestru. Naprzeciw stała austro-węgierska 3. Armia gen. Hermanna Kövessa, przeniesiona z Tyrolu, w której walczyły też oddziały niemieckie. 7 sierpnia Rosjanie uderzyli ponownie i zajęli Tłumacz. Tego dnia do niewoli dostało się ponad 8 tys. żołnierzy, w tym 3,5 tys. Niemców. Obrońcy cofnęli się o około 30 km za Złotą Bystrzycę, a 12 sierpnia Rosjanie weszli także do Nadwórnej. Miasto zachowało się w dobrym stanie, lecz front stanął tak blisko, że jesienią niemal codziennie je ostrzeliwano. Od 1 do 10 sierpnia 9. Armia zgłosiła wzięcie 141 oficerów i 10 440 żołnierzy, a własnych strat w tych walkach źródła nie wydzielają. Utrata miasta odsłoniła bok Armii Południowej gen. Felixa von Bothmera, która od 11 sierpnia opuszczała pozycje nad Strypą, trzymane przez całą zimę.",
+   "opisZrodla": "1) [A. Knox, With the Russian Army 1914-1917, t. 2, Hutchinson, Londyn 1921, s. 477, 494](https://archive.org/details/withrussianarmy02alfr); 2) [A. Brusiłow, Moi wospominanija, Gosizdat, Moskwa-Leningrad 1929, s. 187](https://archive.org/details/brusilovaamoivospominanijaml192911); 3) [Österreich-Ungarns letzter Krieg 1914-1918, t. 4, red. E. Glaise-Horstenau, Wiedeń 1933, s. 608](https://archive.org/details/sterreichungar04austuoft); 4) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson, Londyn 1919, s. 236](https://archive.org/details/mywarmemories19101lude); 5) [E. von Falkenhayn, General Headquarters 1914-1916 and Its Critical Decisions, Hutchinson, Londyn 1919, s. 270-271](https://archive.org/details/generalheadquart00falk)",
+   "opisUwagi": "Lista podawała 10-11 sierpnia; Knox pisze o 10 sierpnia. Meldunki rosyjskie o jeńcach (8 tys. jednego dnia i 10,4 tys. od 1 do 10 sierpnia) nie w pełni się zgadzają."
+  },
+  {
+   "id": "iw132-2-3",
+   "typ": "znacznik",
+   "nr": "132.2.3",
+   "nazwa": "Straty i skutki ofensywy",
+   "data": "czerwiec - październik 1916 r.",
+   "lat": 50.7578,
+   "lng": 25.3502,
+   "symbol": "trumna",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Rosja",
+    "Austro-Węgry",
+    "Niemcy"
+   ],
+   "opis": "Między czerwcem a październikiem 1916 r. ofensywa Brusiłowa kosztowała obie strony na froncie od Prypeci po Karpaty setki tysięcy zabitych, rannych i jeńców. Przed jej początkiem Austro-Węgry miały na wschodzie około 620 tys. żołnierzy piechoty i uważały front za bezpieczny. Straty były tak wielkie, bo Rosjanie atakowali falami i ponawiali szturmy, a przełamane dywizje austro-węgierskie w całości trafiały do niewoli. Dowództwo w Cieszynie wcieliło do pułków około 260 tys. ludzi z uzupełnień i wraz z sojusznikiem ściągnęło 19 dywizji piechoty. W czerwcu i lipcu ubyło mu 475 138 żołnierzy, z czego blisko 266 tys. stanowili jeńcy i zaginieni. Front Południowo-Zachodni stracił do 26 lipca 497 967 ludzi, w tym 62 155 zabitych, a późniejsze walki o Kowel powiększyły ten bilans. Włosi skorzystali z odpływu wojsk przeciwnika i w sierpniu ruszyli nad Soczą, a Rumunia wypowiedziała wojnę Austro-Węgrom. W sierpniu gen. Erich von Falkenhayn stracił stanowisko, a od 6 września wojskami państw centralnych kierowało wspólne dowództwo pod zwierzchnictwem cesarza Niemiec. Rosjanie podawali, że wzięli 417 tys. jeńców i 581 dział. Historycy spierają się o znaczenie ofensywy: armia austro-węgierska nie odzyskała dawnej samodzielności, ale rosyjskie ofiary bez rozstrzygnięcia osłabiły gotowość do dalszej wojny.",
+   "opisZrodla": "1) S. Czerep, Łuck 1916, seria Historyczne Bitwy 102, Bellona, Warszawa 2002, s. 196-205, 227-230; 2) [Österreich-Ungarns letzter Krieg 1914-1918, t. 4, red. E. Glaise-Horstenau, Wiedeń 1933, s. 663](https://archive.org/details/sterreichungar04austuoft); 3) [M. Rauchensteiner, The First World War and the End of the Habsburg Monarchy, 1914-1918, Böhlau, Wiedeń 2014, s. 525-543](https://archive.org/details/oapen-20.500.12657-33393); 4) [W. Kłembowski, Stratiegiczeskij oczerk wojny 1914-1918 gg., cz. 5, Moskwa 1920, s. 73, 108](https://archive.org/details/strategicheskijocherkvojny19141918ggc11)",
+   "opisUwagi": "Liczba 1,5 mln strat austro-węgierskich, powtarzana za autorami radzieckimi, jest według Czerepa mocno zawyżona; J. Dąbrowski szacował czerwiec i lipiec na 613 tys."
+  },
+  {
+   "id": "iw132-2-5",
+   "typ": "ruch",
+   "nr": "132.2.5",
+   "nazwa": "Dywizje niemieckie → z Francji pod Kowel",
+   "data": "8-19 czerwca 1916 r.",
+   "pkt": [
+    [
+     49.571,
+     3.894
+    ],
+    [
+     49.756,
+     6.639
+    ],
+    [
+     51.34,
+     12.371
+    ],
+    [
+     51.1,
+     17.033
+    ],
+    [
+     51.216,
+     24.701
+    ]
+   ],
+   "kolor": "#ffd600",
+   "rodzajRuchu": "transport-kolejowy",
+   "grubosc": 5,
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Od 8 do 19 czerwca 1916 r. koleje przewiozły z północnej Francji pod Kowel na Wołyniu niemiecki X Korpus, a za nim 43. Dywizję Rezerwową. Rosjanie zajęli właśnie Łuck i mogli zwinąć z boku sąsiednie armie austro-węgierskie, a następnie przeciąć front w połowie. Szef niemieckiego sztabu gen. Erich von Falkenhayn obiecał 8 czerwca pomoc, choć jego armia walczyła pod Verdun i spodziewała się brytyjskiego ataku nad Sommą. Z zachodu wyruszyły 19. i 20. Dywizja Piechoty z Hanoweru, które wypoczywały lub trzymały spokojny odcinek na północ od rzeki Aisne. 19. Dywizja opuściła obóz Sissonne około 8 czerwca i jechała przez Laon, Trewir, Lipsk i Wrocław. Do Kowla dotarła 12 czerwca, po czterech dniach drogi. 43. Dywizja Rezerwowa, która straciła wielu ludzi pod Verdun, ruszyła 14 czerwca przez Akwizgran, Hanower i Brześć. Pułki wchodziły do walki zaraz po wyładunku, a 16 czerwca X Korpus gen. Walthera von Lüttwitza uderzył w składzie grupy gen. Georga von der Marwitza. Razem z wojskami z innych odcinków wschodu zebrano pod Kowlem cztery-pięć niemieckich dywizji. Rosjan zatrzymano, lecz Falkenhayn musiał zrezygnować z planowanego przeciwuderzenia na Brytyjczyków.",
+   "opisZrodla": "1) [Histories of Two Hundred and Fifty-One Divisions of the German Army, U.S. War Department, Waszyngton 1920, hasła: 19., 20. Dywizja i 43. Dywizja Rezerwowa](https://www.gutenberg.org/ebooks/55620); 2) [E. von Falkenhayn, General Headquarters 1914-1916 and Its Critical Decisions, Hutchinson, Londyn 1919, s. 248-261](https://archive.org/details/generalheadquart00falk); 3) [Österreich-Ungarns letzter Krieg 1914-1918, t. 4, red. E. Glaise-Horstenau, Wiedeń 1933, s. 480-485, 501](https://archive.org/details/sterreichungar04austuoft); 4) S. Czerep, Łuck 1916, seria Historyczne Bitwy 102, Bellona, Warszawa 2002, s. 178-181",
+   "opisUwagi": "Trasę podano według amerykańskiego opracowania wywiadowczego z 1920 r.; punkty na mapie są uproszczone."
+  },
+  {
+   "id": "iw132-2-4",
+   "typ": "ruch",
+   "nr": "132.2.4",
+   "nazwa": "Dywizje austro-węgierskie → z Trydentu do Galicji",
+   "data": "8-30 czerwca 1916 r.",
+   "pkt": [
+    [
+     46.068,
+     11.121
+    ],
+    [
+     47.263,
+     11.395
+    ],
+    [
+     48.209,
+     16.372
+    ],
+    [
+     49.838,
+     24.023
+    ],
+    [
+     48.525,
+     25.037
+    ]
+   ],
+   "kolor": "#bdb76b",
+   "rodzajRuchu": "transport-kolejowy",
+   "grubosc": 5,
+   "panstwa": [
+    "Austro-Węgry"
+   ],
+   "opis": "Od 8 do końca czerwca 1916 r. koleje przewiozły kilka austro-węgierskich dywizji piechoty spod Trydentu i z frontu włoskiego na Wołyń i do Galicji. Wojska te miały wzmocnić ofensywę przeciw Włochom, ale klęski pod Łuckiem i Oknami wymagały natychmiastowej pomocy na wschodzie. Rozkazy wydawał szef Sztabu Generalnego gen. Franz Conrad von Hötzendorf, naciskany przez Niemców, a oddziały oddawała grupa arcyksięcia Eugeniusza. Jako pierwszą zawrócono 61. Dywizję, która dopiero przyjeżdżała do Tyrolu, i wyładowano ją pod Stojanowem na północ od Lwowa. 10 czerwca Conrad kazał wysłać 48. Dywizję, skierowaną najpierw pod Halicz, a 19 czerwca przerzuconą przez Lwów do 1. Armii. Pod koniec miesiąca do Kołomyi i Siedmiogrodu ruszyły 44. i 59. Dywizja ze sztabem VIII Korpusu. Przewozy opóźniała mała przepustowość kolei tyrolskich, a pułki szły do walki wprost z wagonów. Włosi zauważyli osłabienie przeciwnika, a sam Conrad musiał w trzecim tygodniu czerwca wstrzymać natarcie na równinę wenecką. 61. Dywizja już po kilku dniach walk na Wołyniu poniosła dotkliwe straty, a VIII Korpus zatrzymał Rosjan na zachód od Kołomyi. Transporty pomogły odbudować front na wschodzie, ale pozbawiły Austro-Węgry inicjatywy we Włoszech.",
+   "opisZrodla": "1) [Österreich-Ungarns letzter Krieg 1914-1918, t. 4, red. E. Glaise-Horstenau, Wiedeń 1933, s. 340-342, 474, 501-502, 514-520, 548-553](https://archive.org/details/sterreichungar04austuoft); 2) S. Czerep, Łuck 1916, seria Historyczne Bitwy 102, Bellona, Warszawa 2002, s. 179, 183, 200; 3) [M. Rauchensteiner, The First World War and the End of the Habsburg Monarchy, 1914-1918, Böhlau, Wiedeń 2014, s. 531-533](https://archive.org/details/oapen-20.500.12657-33393)",
+   "opisUwagi": "Lista podawała cały czerwiec; pierwszy rozkaz wydano 8 czerwca, a część transportów docierała jeszcze w lipcu."
+  },
+  {
+   "id": "iw132-2-6",
+   "typ": "znacznik",
+   "nr": "132.2.6",
+   "nazwa": "Bitwa pod Baranowiczami",
+   "data": "2-29 lipca 1916 r.",
+   "lat": 53.3246,
+   "lng": 26.0079,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Rosja"
+   ],
+   "opis": "Od 2 do 29 lipca 1916 r. wojska rosyjskie dwukrotnie próbowały przełamać front na północ od Baranowicz, ważnego węzła kolejowego. Rosyjski Front Zachodni gen. Aleksieja Ewerta miał według planu wykonać główne uderzenie roku, ale odkładał je i przeniósł spod Wilna. Atak powierzono 4. Armii gen. Aleksandra Ragozy, która liczyła kilkanaście dywizji. Broniła się armia niemieckiego gen. Remusa von Woyrscha, a najbardziej zagrożony odcinek trzymał austro-węgierski XII Korpus gen. Johanna Henriqueza. Po całodziennym ostrzale 3 lipca o 2.00 piechota ruszyła i wdarła się w środek korpusu pod Skrobową. Niemieckie rezerwy, dowożone nawet samochodami, zasklepiły wyłom, a szturmy 4, 7 i 8 lipca nie zdołały go poszerzyć. 25 lipca Rosjanie ponowili natarcie, które wygasło po czterech dniach. Zyskali tylko skrawki terenu pod Horodyszczem i na południe od Baranowicz. W pierwszej fazie stracili według większości opracowań około 80 tys. ludzi, a jedna austro-węgierska brygada zgłosiła ubytek 5 tys. Klęska rozstrzygnęła, że odwody i gwardię przekazano gen. Aleksiejowi Brusiłowowi, a próby ofensywy na północ od Prypeci zarzucono.",
+   "opisZrodla": "1) [Österreich-Ungarns letzter Krieg 1914-1918, t. 4, red. E. Glaise-Horstenau, Wiedeń 1933, s. 573-578, 608-609, 625-626](https://archive.org/details/sterreichungar04austuoft); 2) [A. Zajonczkowski, Stratiegiczeskij oczerk wojny 1914-1918 gg., cz. 6, Moskwa 1923, s. 42-43](https://archive.org/details/strategicheskijocherkvojny19141918ggc91); 3) S. Czerep, Łuck 1916, seria Historyczne Bitwy 102, Bellona, Warszawa 2002, s. 189; 4) [M. Rauchensteiner, The First World War and the End of the Habsburg Monarchy, 1914-1918, Böhlau, Wiedeń 2014, s. 533-534](https://archive.org/details/oapen-20.500.12657-33393)",
+   "opisUwagi": "Czerep podaje 40 tys. strat rosyjskich. Lista miała datę 2-25 lipca; druga faza trwała od 25 do 29 lipca."
+  },
+  {
+   "id": "iw132-2-8",
+   "typ": "znacznik",
+   "nr": "132.2.8",
+   "nazwa": "Hindenburg obejmuje dowództwo nad większą częścią frontu wschodniego",
+   "data": "30 lipca - 2 sierpnia 1916 r.",
+   "lat": 49.9804,
+   "lng": 18.9538,
+   "symbol": "rozkaz",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Między 30 lipca a 2 sierpnia 1916 r. marsz. Paul von Hindenburg objął dowództwo nad frontem wschodnim od Zatoki Ryskiej do okolic Brodów. Dotąd podlegał mu tylko odcinek północny, a wojskami na południe od Prypeci kierowało dowództwo austro-węgierskie w Cieszynie. O zmianie zdecydował 27 lipca cesarz Wilhelm II na naradzie w zamku w Pszczynie z arcyksięciem Fryderykiem, gen. Franzem Conradem von Hötzendorfem i Hindenburgiem. Conrad opierał się od tygodni, bo bał się utraty prestiżu monarchii, a szef niemieckiego sztabu gen. Erich von Falkenhayn nie chciał wzmacniać rywala. W czasie obrad nadeszła wiadomość o utracie Brodów i opór austro-węgierski osłabł. Hindenburg przejął grupę armii gen. Alexandra von Linsingena i austro-węgierską 2. Armię. Trzy armie na południu otrzymał następca tronu arcyksiążę Karol, ale szefem jego sztabu był niemiecki gen. Hans von Seeckt. Nowy dowódca przeniósł kwaterę z Kowna do Brześcia i z szefem sztabu gen. Erichem Ludendorffem objechał podległe armie. Z północnego odcinka zabrano wojska dla zagrożonej Galicji, aż w odwodzie całego frontu pozostała tylko brygada kawalerii. Podział dowodzenia przetrwał miesiąc: pod koniec sierpnia Hindenburg zastąpił Falkenhayna, a 6 września wprowadzono wspólne naczelne dowództwo.",
+   "opisZrodla": "1) [M. Rauchensteiner, The First World War and the End of the Habsburg Monarchy, 1914-1918, Böhlau, Wiedeń 2014, s. 535-540](https://archive.org/details/oapen-20.500.12657-33393); 2) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson, Londyn 1919, s. 227-235](https://archive.org/details/mywarmemories19101lude); 3) [P. von Hindenburg, Out of My Life, Cassell, Londyn 1920, s. 158](https://archive.org/details/outofmylife00hinduoft); 4) S. Czerep, Łuck 1916, seria Historyczne Bitwy 102, Bellona, Warszawa 2002, s. 202; 5) [A. Knox, With the Russian Army 1914-1917, t. 2, Hutchinson, Londyn 1921, s. 477](https://archive.org/details/withrussianarmy02alfr)",
+   "opisUwagi": "Naradę odbyto 27 lipca; źródła niemieckie nie podają dnia objęcia dowództwa, a Czerep i Knox piszą o 2 sierpnia."
+  },
+  {
+   "id": "iw132-2-7",
+   "typ": "ruch",
+   "nr": "132.2.7",
+   "nazwa": "Turecki XV Korpus → Galicja Wschodnia",
+   "data": "1-20 sierpnia 1916 r.",
+   "pkt": [
+    [
+     41.269,
+     26.686
+    ],
+    [
+     44.846,
+     20.401
+    ],
+    [
+     47.498,
+     19.04
+    ],
+    [
+     49.261,
+     23.848
+    ],
+    [
+     49.838,
+     24.023
+    ],
+    [
+     49.35,
+     24.8
+    ]
+   ],
+   "kolor": "#ef5350",
+   "rodzajRuchu": "transport-kolejowy",
+   "grubosc": 5,
+   "panstwa": [
+    "Imperium Osmańskie"
+   ],
+   "opis": "Od przełomu lipca i sierpnia do 20 sierpnia 1916 r. osmański XV Korpus przejechał koleją z Tracji do Galicji Wschodniej. Państwa centralne szukały tam żołnierzy po klęskach zadanych przez ofensywę Brusiłowa, a wysłanie korpusu uzgodnił z sojusznikami minister wojny Enver Pasza. Dowodził nim płk Yakup Şevki, który miał 19. i 20. Dywizję Piechoty, razem ponad 32 tys. żołnierzy. Rozkaz przygotowań wydano około 9 lipca, a pierwsze oddziały odjechały z Uzunköprü. Transporty jechały przez Zemun pod Belgradem, gdzie żołnierzy poddano kwarantannie, i przez Budapeszt. Potem kierowano je przez Stryj i Lwów do Podwysokiego, a sztab korpusu stanął tam 20 sierpnia. Niemcy chcieli początkowo użyć korpusu na Wołyniu, lecz kryzys nad Dniestrem i brak pociągów zmieniły plan. Żołnierze musieli też poznać nieznane im dotąd sposoby walki i niemiecki sprzęt. Korpus wszedł w skład Armii Południowej gen. Felixa von Bothmera i zajął odcinek nad Złotą Lipą na południe od Brzeżan. Walczył tam przez rok, a według badacza Piotra Nykiela stracił około 18 tys. zabitych, rannych i zaginionych.",
+   "opisZrodla": "1) [P. Nykiel, The 15th Corps of the Ottoman Army on the Eastern Galician Front (1916-1917), „Belleten”, s. 335-350](https://belleten.gov.tr/tam-metin-pdf/2649/eng); 2) [XV Army Corps in Galicia, Turkey in the First World War, 2023](https://turkeyswar.com/campaigns/europe/galicia/); 3) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson, Londyn 1919, s. 235, 251](https://archive.org/details/mywarmemories19101lude); 4) [Österreich-Ungarns letzter Krieg 1914-1918, t. 4, red. E. Glaise-Horstenau, Wiedeń 1933, s. 608](https://archive.org/details/sterreichungar04austuoft)",
+   "opisUwagi": "Początek przewozu nie jest pewny: Nykiel mówi o przełomie lipca i sierpnia, strona Turkey in the First World War o 11 lipca, a ÖULK o około 20 lipca. Straty całego roku podawane są od 18 do 25 tys."
+  },
+  {
+   "id": "iw132-2-9",
+   "typ": "znacznik",
+   "nr": "132.2.9",
+   "nazwa": "Walki o Brzeżany i Łysonię",
+   "data": "2 września - 22 października 1916 r.",
+   "lat": 49.4458,
+   "lng": 24.9369,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Rosja"
+   ],
+   "opis": "Od 2 września do 22 października 1916 r. rosyjska 7. Armia próbowała zdobyć Brzeżany i górującą nad nimi od południowego wschodu Łysonię w Galicji Wschodniej. Armia Południowa cofnęła się w sierpniu za Złotą Lipę, a jej nowe pozycje zamykały drogę na Lwów. Nacierał gen. Dmitrij Szczerbaczow, który kolejno rzucał do walki pięć korpusów. Bronił się gen. Felix von Bothmer, a w jego armii walczyli obok siebie Niemcy, Austriacy, Węgrzy, Turcy i Ukraińcy. 2 września Rosjanie wdarli się na Łysonię, lecz przez dwa następne dni austro-węgierska 55. Dywizja z Ukraińskimi Strzelcami Siczowymi odzyskała wzgórze. 16 i 17 września osmański XV Korpus i oddziały niemieckie odparły szturm nad Złotą Lipą, kontratakowały i zadały ciężkie straty rosyjskiemu XXXIII Korpusowi. 30 września rosyjski XVI Korpus zajął Potutory, wziął około 4 tys. jeńców i rozbił otoczonych tam strzelców siczowych. Ostatnie natarcie z 15 października utknęło, a Rosjanie wycofali się nawet za Narajówkę. Ukraiński pułk stracił na początku września 81 zabitych, 293 rannych i 285 jeńców, a osmański korpus do 17 września około 7 tys. ludzi. Brzeżany pozostały w rękach państw centralnych, a front stanął tam do lata 1917 r.",
+   "opisZrodla": "1) [A. Zajonczkowski, Stratiegiczeskij oczerk wojny 1914-1918 gg., cz. 6, Moskwa 1923, s. 109-111](https://archive.org/details/strategicheskijocherkvojny19141918ggc91); 2) [P. Nykiel, The 15th Corps of the Ottoman Army on the Eastern Galician Front (1916-1917), „Belleten”, s. 335-350](https://belleten.gov.tr/tam-metin-pdf/2649/eng); 3) [R. Marcenjuk, Ukraina Sitši küttide leegion (1914-1918), 2018, s. 57-84](http://publications.tlu.ee/index.php/eymh/article/download/886/668); 4) [R. Jakel, Newykorinena pamjat Łysoni, „Dzerkało Tyżnia”, 6 października 2006](https://zn.ua/ukr/SOCIUM/nevikorinena_pamyat_lisoni.html)",
+   "opisUwagi": "Lista podawała 1 IX - 18 X. Według artykułu Jakela pierwszy atak ruszył 31 sierpnia, a według Zajonczkowskiego ostatnie walki trwały tydzień od 15 października."
+  },
+  {
+   "id": "iw132-2-10",
+   "typ": "znacznik",
+   "nr": "132.2.10",
+   "nazwa": "Bitwy pod Mitawą (operacja bożonarodzeniowa)",
+   "data": "5-11 stycznia 1917 r.",
+   "lat": 56.7991,
+   "lng": 23.615,
+   "symbol": "ofensywa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Rosja"
+   ],
+   "opis": "Od 5 do 11 stycznia 1917 r. (od 23 do 29 grudnia 1916 r. według kalendarza juliańskiego) rosyjska 12. Armia nacierała z przedpola Rygi w stronę Mitawy (dziś Jełgawa). Dowództwo Frontu Północnego chciało przełamać rozciągnięte pozycje niemieckie, zanim nadejdą odwody, choć Kwatera Główna nie planowała dużej operacji zimą. Gen. Radko Dimitriew miał 184 bataliony, a główny cios powierzył VI Korpusowi Syberyjskiemu z dwiema brygadami strzelców łotewskich. Broniła się niemiecka 8. Armia, która miała 66 batalionów, ale więcej ciężkich dział. Łotysze zaatakowali przed świtem bez ostrzału, przecięli druty na bagnach Tirul i zajęli dwie linie okopów na wschód od Kalnciems. 7 stycznia z Syberyjczykami zdobyli Wzgórze Karabinów Maszynowych, a z nim około 30 dział i kilkuset jeńców. Mróz, zmęczenie i brak świeżych sił zatrzymały natarcie, które Dimitriew przerwał 11 stycznia. Zyskano około 30 km² umocnień, ale Mitawy nie osiągnięto. Łotewskie pułki straciły w pierwszym tygodniu ponad 5 tys., a w całych styczniowych walkach około 9 tys. zabitych, rannych i zaginionych, czyli mniej więcej jedną trzecią strat rosyjskich. Od 23 stycznia Niemcy odzyskali większość terenu, a wśród Łotyszy narosła nieufność do carskiego dowództwa.",
+   "opisZrodla": "1) [A. Zajonczkowski, Stratiegiczeskij oczerk wojny 1914-1918 gg., cz. 6, Moskwa 1923, s. 125-129](https://archive.org/details/strategicheskijocherkvojny19141918ggc91); 2) [Ē. Jēkabsons, Latvian Riflemen, 1914-1918-online, 2014](https://encyclopedia.1914-1918-online.net/article/latvian-riflemen/?format=pdf); 3) [Ziemassvētku kaujas, broszura monety kolekcjonerskiej, Latvijas Banka, Ryga 2016](https://cdn.latvijasbanka.lv/images/stories/pielikumi/publikacijas/monetu-bukleti/Ziemssv.Kaujas_2016a.pdf); 4) [Christmas Battles, Military Heritage Tourism (Łotwa, Estonia, Litwa), 2021](https://militaryheritagetourism.info/en/military/topics/view/81); 5) [Österreich-Ungarns letzter Krieg 1914-1918, t. 6, red. E. Glaise-Horstenau, Wiedeń 1936, s. 87](https://archive.org/details/sterreichungar06austuoft)",
+   "opisUwagi": "Straty całej 12. Armii w tygodniu ofensywy podawane są bardzo różnie, od 19 do 45 tys. ludzi."
+  }
+ ],
+ "kroki": [
+  {
+   "typ": "kamera",
+   "srodek": [
+    49.2,
+    19.6
+   ],
+   "zoom": 6.2,
+   "lot": 0,
+   "kalendarz": false
+  },
+  {
+   "typ": "plansza",
+   "styl": "czolowka",
+   "autor": "I wojna światowa · rozdział 12",
+   "tytul": "Front wschodni w 1916 roku",
+   "podtytul": "marzec 1916 - styczeń 1917",
+   "tekst": "Rosja atakuje, żeby pomóc sojusznikom. Gen. Brusiłow łamie front austro-węgierski, ale zwycięstwo kosztuje ogromnie dużo.",
+   "rozdzial": "Wstęp",
+   "kalendarz": false,
+   "wazna": true,
+   "en": {
+    "autor": "World War I · chapter 12",
+    "tytul": "The Eastern Front in 1916",
+    "podtytul": "March 1916 – January 1917",
+    "tekst": "Russia attacks to help its allies. Gen. Brusilov breaks the Austro-Hungarian front, but the victory comes at an enormous cost.",
+    "rozdzial": "Introduction"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "wwi-belgia-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "wwi-luksemburg-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "wwi-serbia-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "wwi-ober-ost-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "irak-1-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "persja-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "de-460-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "jiaozhou-jp-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "au-912-ok-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "dodekanez-okupacja-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "nieuznane-tybet-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "dk-3901-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "dep-395-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "at-bih-aneksja-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "finlandia-ksiestwo-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-338-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "cypr-2-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "ok-651-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "sudan-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "darfur-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-521-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "fr-522-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "it-531-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "it-5200-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "it-620-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "fr-615-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "fr-616-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "fr-600-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "es-602-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "es-610-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "es-411-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "fr-435-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "fr-430-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "fr-433-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "fr-434-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "fr-437-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "fr-438-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "fr-481-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "fr-484-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "fr-482-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "fr-483-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-420-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-451-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-452-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "pt-402-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "pt-404-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-475-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "de-470-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "de-510-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "be-490-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-500-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-501-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-511-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-690-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-692-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-696-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-681-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-6812-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "ru-7020-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "ru-7030-1915",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Przed ofensywą Brusiłowa",
+   "podtytul": "luty – kwiecień 1916",
+   "tekst": "Rosjanie nacierają nad jeziorem Narocz, żeby odciążyć Verdun.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "zima",
+   "en": {
+    "tytul": "Before the Brusilov Offensive",
+    "podtytul": "February – April 1916",
+    "tekst": "The Russians attack at Lake Naroch to relieve Verdun."
+   }
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    42.4,
+    54.8
+   ],
+   "zoom": 3.9,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw132-1-1",
+   "tekst": "Rosyjska brygada jedzie przez Syberię, a potem płynie dookoła Azji. 20 kwietnia schodzi na ląd w Marsylii.",
+   "kalendarz": "3 lutego – 20 kwietnia 1916",
+   "kamera": true,
+   "zoom": 2.2,
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "20 kwietnia 1916",
+     "miejsce": "Marsylia",
+     "gdzie": [
+      43.297,
+      5.381
+     ]
+    }
+   ],
+   "front": false,
+   "en": {
+    "tytul": "Russian brigades → across Asia and by sea to Marseille",
+    "tekst": "A Russian brigade crosses Siberia and then sails round Asia. On 20 April it lands in Marseille.",
+    "daty": [
+     {
+      "miejsce": "Marseille"
+     }
+    ]
+   },
+   "odglosy": "morze"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Russian_troops_arriving_in_France.jpg?width=1280",
+   "tytul": "Rosyjscy żołnierze przypływają do Francji",
+   "podpis": "Kwiecień 1916 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Russian_troops_arriving_in_France.jpg",
+   "en": {
+    "tytul": "Russian soldiers arrive in France",
+    "podpis": "April 1916."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw132-1-2",
+   "tekst": "Rosjanie atakują nad jeziorem Narocz, by odciążyć Verdun. Natarcie grzęźnie w błocie, tracą ponad 77 tys. ludzi.",
+   "kalendarz": "18–30 marca 1916",
+   "kamera": true,
+   "zoom": 5,
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "licznik": {
+    "do": 77000,
+    "przed": "ponad",
+    "opis": "ludzi tracą Rosjanie"
+   },
+   "portret": "studio/kroniki/media/portret-os-hermann-von-eichhorn.jpg",
+   "portretPodpis": "Hermann von Eichhorn, dowódca niemieckiej 10. Armii",
+   "portretZrodlo": "Reinhold Lepsius · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Hermann_von_Eichhorn.jpg",
+   "en": {
+    "tytul": "The Russian offensive at Lake Naroch",
+    "tekst": "The Russians attack at Lake Naroch to relieve Verdun. The attack sinks into the mud, and they lose more than 77,000 men.",
+    "notatka": "Ask: why does one army die to help another at the far end of Europe?",
+    "licznik": {
+     "przed": "over",
+     "opis": "men lost by the Russians"
+    },
+    "portretPodpis": "Hermann von Eichhorn, commander of the German 10th Army"
+   },
+   "odglosy": "deszcz",
+   "notatka": "Zapytaj: dlaczego jedna armia ginie, żeby pomóc drugiej na drugim końcu Europy?"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Russian_artillery_during_Lake_Naroch_offensive.jpg?width=1280",
+   "tytul": "Rosyjska artyleria nad jeziorem Narocz",
+   "podpis": "Zdjęcie z 1916 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Russian_artillery_during_Lake_Naroch_offensive.jpg",
+   "en": {
+    "tytul": "Russian artillery at Lake Naroch",
+    "podpis": "Photograph of 1916."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw132-1-3",
+   "tekst": "Dwaj dowódcy frontów wątpią w sukces. Brusiłow oświadcza, że może i powinien atakować.",
+   "kalendarz": "14 kwietnia 1916",
+   "zoom": 5.1,
+   "portret": "studio/kroniki/media/portret-os-mikolaj-ii-romanow.jpg",
+   "portretPodpis": "Mikołaj II, cesarz Rosji i naczelny wódz",
+   "portretZrodlo": "Boissonnas & Eggler · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Nicolas_II_de_russie.jpg",
+   "en": {
+    "tytul": "The Mogilev conference: planning the offensive",
+    "tekst": "Two front commanders doubt it will succeed. Brusilov declares that he can and must attack.",
+    "portretPodpis": "Nicholas II, emperor of Russia and commander-in-chief"
+   },
+   "muzyka": "napiecie"
+  },
+  {
+   "typ": "pytanie",
+   "pytanie": "Inni dowódcy zbierają siły w jednym miejscu. Co zrobi Brusiłow?",
+   "odpowiedzi": [
+    "Uderzy czterema armiami naraz",
+    "Poczeka na zimę",
+    "Zaatakuje tylko nocą"
+   ],
+   "poprawna": 0,
+   "wyjasnienie": "Austro-Węgry nie wiedzą, gdzie wysłać odwody, bo atak idzie wszędzie.",
+   "kalendarz": false,
+   "en": {
+    "pytanie": "Other commanders gather their forces in one place. What will Brusilov do?",
+    "odpowiedzi": [
+     "Strike with four armies at once",
+     "Wait for winter",
+     "Attack only at night"
+    ],
+    "wyjasnienie": "Austria-Hungary does not know where to send its reserves, because the attack comes everywhere."
+   }
+  },
+  {
+   "typ": "wyczysc",
+   "zostawObszary": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Ofensywa Brusiłowa",
+   "podtytul": "czerwiec – wrzesień 1916",
+   "tekst": "Cztery armie uderzają naraz na froncie od Prypeci po Rumunię.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "natarcie",
+   "en": {
+    "tytul": "The Brusilov Offensive",
+    "podtytul": "June – September 1916",
+    "tekst": "Four armies strike at once on a front from the Pripyat to Romania."
+   }
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    49.4,
+    21.1
+   ],
+   "zoom": 6.9,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw132-2-1",
+   "tekst": "Łotewscy strzelcy na zmianę bronią przyczółka pod Ikšķile. Pozycja ma 3 km szerokości.",
+   "kalendarz": "15 kwietnia 1916",
+   "kamera": true,
+   "zoom": 6.4,
+   "front": true,
+   "en": {
+    "tytul": "Latvian riflemen on the “Island of Death” on the Daugava",
+    "tekst": "Latvian riflemen take turns defending the bridgehead at Ikšķile. The position is 3 km wide."
+   },
+   "odglosy": "front"
+  },
+  {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Dowódcy",
+   "podtytul": "czerwiec 1916 r.",
+   "kolumny": [
+    {
+     "nazwa": "Rosja",
+     "flaga": "ru",
+     "wiersze": [
+      "Front Południowo-Zachodni | Aleksiej Brusiłow",
+      "8. Armia | Aleksiej Kaledin",
+      "11. Armia | Władimir Sacharow",
+      "7. Armia | Dmitrij Szczerbaczow",
+      "9. Armia | Płaton Leczycki"
+     ]
+    },
+    {
+     "nazwa": "Państwa centralne",
+     "flaga": "ah",
+     "wiersze": [
+      "Austro-węgierski sztab | Franz Conrad von Hötzendorf",
+      "4. Armia | arcyksiążę Józef Ferdynand",
+      "2. Armia | Eduard von Böhm-Ermolli",
+      "Armia Południowa | Felix von Bothmer",
+      "7. Armia | Karl von Pflanzer-Baltin",
+      "Grupa pod Kowlem | Alexander von Linsingen"
+     ]
+    }
+   ],
+   "zrodlo": "Wikipedia, składy dowództw w hasłach o bitwach i armiach",
+   "kalendarz": false,
+   "wazna": true,
+   "en": {
+    "tytul": "Commanders",
+    "podtytul": "June 1916",
+    "zrodlo": "Wikipedia, commanders listed in the articles on the battles and armies",
+    "kolumny": [
+     {
+      "nazwa": "Russia",
+      "wiersze": [
+       "South-Western Front | Aleksei Brusilov",
+       "8th Army | Alexey Kaledin",
+       "11th Army | Vladimir Sakharov",
+       "7th Army | Dmitry Shcherbachev",
+       "9th Army | Platon Lechitsky"
+      ]
+     },
+     {
+      "nazwa": "Central Powers",
+      "wiersze": [
+       "Austro-Hungarian staff | Franz Conrad von Hötzendorf",
+       "4th Army | Archduke Joseph Ferdinand",
+       "2nd Army | Eduard von Böhm-Ermolli",
+       "South Army | Felix von Bothmer",
+       "7th Army | Karl von Pflanzer-Baltin",
+       "Group at Kovel | Alexander von Linsingen"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw132-2-2",
+   "tekst": "Cztery armie gen. Brusiłowa atakują naraz od Prypeci po Rumunię. Front austro-węgierski pęka na Wołyniu i Bukowinie.",
+   "kalendarz": "4 czerwca 1916",
+   "kamera": true,
+   "zoom": 7.1,
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "portret": "studio/kroniki/media/portret-os-aleksiej-brusilow.jpg",
+   "portretPodpis": "Aleksiej Brusiłow, dowódca rosyjskiego Frontu Południowo-Zachodniego",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Brusilov_Aleksei_in_1917.jpg",
+   "en": {
+    "tytul": "The Brusilov Offensive",
+    "tekst": "Gen. Brusilov's four armies attack at once from the Pripyat to Romania. The Austro-Hungarian front breaks in Volhynia and Bukovina.",
+    "portretPodpis": "Aleksei Brusilov, commander of the Russian South-Western Front",
+    "licznik": {
+     "przed": "about",
+     "opis": "prisoners by 12 June (Russian figures)"
+    }
+   },
+   "muzyka": "natarcie",
+   "odglosy": "front",
+   "licznik": {
+    "przed": "ok.",
+    "do": 193000,
+    "opis": "jeńców do 12 czerwca (dane rosyjskie)"
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Defenders_NGM-v31-p369-A.jpg?width=1280",
+   "tytul": "Rosyjska piechota w okopie",
+   "podpis": "Zdjęcie z lat wojny, wydane w 1917 r.",
+   "zrodlo": "George H. Mewes · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Defenders_NGM-v31-p369-A.jpg",
+   "en": {
+    "tytul": "Russian infantry in a trench",
+    "podpis": "Wartime photograph, published in 1917."
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/With_bayonets!.jpg?width=1280",
+   "tytul": "Rosyjski atak na bagnety",
+   "podpis": "Obraz Iwana Władimirowa z 1916 r.",
+   "zrodlo": "I. Vladimirov · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:With_bayonets!.jpg",
+   "en": {
+    "tytul": "A Russian bayonet charge",
+    "podpis": "Painting by Ivan Vladimirov, 1916."
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "biogram",
+   "tytul": "Aleksiej Brusiłow",
+   "lata": "1853–1926",
+   "podtytul": "generał, dowódca rosyjskiego Frontu Południowo-Zachodniego",
+   "tekst": "Z wyszkolenia kawalerzysta. Jego ofensywa z 1916 r. była ostatnim wielkim sukcesem armii carskiej. Później służył w Armii Czerwonej.",
+   "plik": "studio/kroniki/media/portret-os-aleksiej-brusilow.jpg",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "kalendarz": false,
+   "en": {
+    "tytul": "Aleksei Brusilov",
+    "lata": "1853–1926",
+    "podtytul": "general, commander of the Russian South-Western Front",
+    "tekst": "A cavalryman by training. His offensive of 1916 was the last great success of the tsar's army. He later served in the Red Army."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw132-2-2b",
+   "tekst": "8. Armia gen. Kaledina zajmuje Łuck, przekracza Styr i dochodzi do Stochodu, do 75 km od dawnych pozycji.",
+   "kalendarz": "4–15 czerwca 1916",
+   "kamera": "sledz",
+   "zoom": 9.9,
+   "wazna": true,
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "7 czerwca 1916",
+     "miejsce": "Łuck",
+     "gdzie": [
+      50.758,
+      25.35
+     ]
+    },
+    {
+     "data": "10 czerwca 1916",
+     "miejsce": "Rożyszcze",
+     "gdzie": [
+      50.916,
+      25.271
+     ]
+    }
+   ],
+   "portret": "studio/kroniki/media/portret-os-aleksiej-kaledin.png",
+   "portretPodpis": "Aleksiej Kaledin, dowódca rosyjskiej 8. Armii",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%BE%D0%B9%D1%81%D0%BA%D0%BE%D0%B2%D0%BE%D0%B9_%D0%90%D1%82%D0%B0%D0%BC%D0%B0%D0%BD_%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B8_%D0%92%D0%BE%D0%B9%D1%81%D0%BA%D0%B0_%D0%94%D0%BE%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE,_%D0%B3%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D0%BB_%D0%BE%D1%82_%D0%BA%D0%B0%D0%B2%D0%B0%D0%BB%D0%B5%D1%80%D0%B8%D0%B8_%D0%9A%D0%B0%D0%BB%D0%B5%D0%B4%D0%B8%D0%BD_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B9_%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC%D0%BE%D0%B2%D0%B8%D1%87.PNG",
+   "en": {
+    "tytul": "The Russian 8th Army → Łuck and the Stokhid",
+    "tekst": "Gen. Kaledin's 8th Army takes Łuck, crosses the Styr and reaches the Stokhid, up to 75 km from its old positions.",
+    "daty": [
+     {
+      "miejsce": "Lutsk"
+     },
+     {
+      "miejsce": "Rozhyshche"
+     }
+    ],
+    "portretPodpis": "Alexey Kaledin, commander of the Russian 8th Army"
+   },
+   "rysowanie": 4,
+   "rzeki": [
+    "Styr"
+   ],
+   "odglosy": "front"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw132-2-2a",
+   "tekst": "9. Armia gen. Leczyckiego przełamuje front pod Oknami i idzie przez Czerniowce ku Kołomyi i Karpatom.",
+   "kalendarz": "4 czerwca – 1 lipca 1916",
+   "kamera": true,
+   "zoom": 7.9,
+   "daty": [
+    {
+     "data": "12 czerwca 1916",
+     "miejsce": "Zaleszczyki",
+     "gdzie": [
+      48.641,
+      25.732
+     ]
+    },
+    {
+     "data": "18 czerwca 1916",
+     "miejsce": "Czerniowce",
+     "gdzie": [
+      48.29,
+      25.932
+     ]
+    },
+    {
+     "data": "23 czerwca 1916",
+     "miejsce": "Kimpolung",
+     "gdzie": [
+      47.533,
+      25.567
+     ]
+    }
+   ],
+   "portret": "studio/kroniki/media/portret-os-karl-pflanzer-baltin.jpg",
+   "portretPodpis": "Karl von Pflanzer-Baltin, dowódca austro-węgierskiej 7. Armii",
+   "portretZrodlo": "Oskar Brüch (1869-1943) · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Portrait_-_Karl_von_Pflanzer-Baltin.jpg",
+   "en": {
+    "tytul": "The Russian 9th Army → Okna, Chernivtsi and Kolomyia",
+    "tekst": "Gen. Lechitsky's 9th Army breaks the front at Okna and advances through Chernivtsi to Kolomyia and the Carpathians.",
+    "daty": [
+     {
+      "miejsce": "Zalishchyky"
+     },
+     {
+      "miejsce": "Czernowitz (Chernivtsi)"
+     },
+     {
+      "miejsce": "Kimpolung"
+     }
+    ],
+    "portretPodpis": "Karl von Pflanzer-Baltin, commander of the Austro-Hungarian 7th Army",
+    "licznik": {
+     "przed": "over",
+     "opis": "prisoners in one day"
+    }
+   },
+   "licznik": {
+    "przed": "ponad",
+    "do": 18000,
+    "opis": "jeńców jednego dnia"
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/01916_Operationssaal_in_Buczacz_am_12.05.1916.jpg?width=1280",
+   "tytul": "Austro-węgierska sala operacyjna w Buczaczu",
+   "podpis": "Szkolna klasa na trzy tygodnie przed ofensywą, 12 maja 1916 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:01916_Operationssaal_in_Buczacz_am_12.05.1916.jpg",
+   "en": {
+    "tytul": "An Austro-Hungarian operating room in Buczacz",
+    "podpis": "A school classroom three weeks before the offensive, 12 May 1916."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw132-2-2c",
+   "tekst": "Po 29 godzinach ostrzału Rosjanie przełamują front pod Ołyką, a 7 czerwca wchodzą do Łucka.",
+   "kalendarz": "4–7 czerwca 1916",
+   "kamera": true,
+   "zoom": 7.1,
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-os-jozef-ferdynand.jpg",
+   "portretPodpis": "Józef Ferdynand, dowódca austro-węgierskiej 4. Armii",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Joseph_Ferdinand_Salvator_Austria_1872_1942_photo1895.jpg",
+   "en": {
+    "tytul": "The breakthrough at Ołyka and the capture of Łuck",
+    "tekst": "After 29 hours of shelling the Russians break the front at Ołyka, and on 7 June they enter Łuck.",
+    "portretPodpis": "Archduke Joseph Ferdinand, commander of the Austro-Hungarian 4th Army"
+   },
+   "efekt": "ostrzal"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw132-2-2d",
+   "tekst": "Grupa gen. Linsingena uderza w stronę Łucka. Nie odzyskuje miasta, ale zatrzymuje rosyjską 8. Armię.",
+   "kalendarz": "16–25 czerwca 1916",
+   "zoom": 7.5,
+   "portret": "studio/kroniki/media/portret-os-alexander-von-linsingen.jpg",
+   "portretPodpis": "Alexander von Linsingen, dowódca niemieckiej grupy armii",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Linsingen.gif",
+   "en": {
+    "tytul": "Gen. Linsingen's counter-offensive",
+    "tekst": "Gen. Linsingen's group strikes towards Łuck. It does not regain the town, but it stops the Russian 8th Army.",
+    "portretPodpis": "Alexander von Linsingen, commander of a German army group"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw132-2-2e",
+   "tekst": "Nocą rosyjscy żołnierze przepływają łodziami Prut. Rano 18 czerwca Czerniowce są w ich rękach.",
+   "kalendarz": "18 czerwca 1916",
+   "kamera": true,
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The Russians take Chernivtsi",
+    "tekst": "At night Russian soldiers cross the Prut by boat. On the morning of 18 June Chernivtsi is in their hands."
+   },
+   "rzeki": [
+    "Prut"
+   ],
+   "odglosy": "front"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw132-2-2f",
+   "tekst": "Wojska Linsingena cofają się za Stochód. 10 i 11 lipca odpierają tam rosyjskie próby przeprawy.",
+   "kalendarz": "26 czerwca – 11 lipca 1916",
+   "zoom": 7.2,
+   "ostrzal": "artyleria",
+   "en": {
+    "tytul": "The fighting on the Stokhid",
+    "tekst": "Linsingen's troops withdraw behind the Stokhid. On 10 and 11 July they beat off Russian attempts to cross it."
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/%D0%92_%D0%B0%D1%82%D0%B0%D0%BA%D1%83!_(1916).jpg?width=1280",
+   "tytul": "„Do ataku!”",
+   "podpis": "Rosyjskie zdjęcie z albumu o wojnie, 1916 r.",
+   "zrodlo": "штабс-капитан Сергей Александрович Корсаков · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:%D0%92_%D0%B0%D1%82%D0%B0%D0%BA%D1%83!_(1916).jpg",
+   "en": {
+    "tytul": "“To the attack!”",
+    "podpis": "A Russian photo from an album about the war, 1916."
+   }
+  },
+  {
+   "typ": "pytanie",
+   "pytanie": "Front austro-węgierski pęka. Kto przyjdzie mu z pomocą?",
+   "odpowiedzi": [
+    "Bułgarzy",
+    "Niemcy i Turcy",
+    "Włosi"
+   ],
+   "poprawna": 1,
+   "wyjasnienie": "Dywizje jadą koleją z Francji, a turecki korpus z okolic Gallipoli.",
+   "kalendarz": false,
+   "en": {
+    "pytanie": "The Austro-Hungarian front is breaking. Who will come to its aid?",
+    "odpowiedzi": [
+     "Bulgarians",
+     "Germans and Turks",
+     "Italians"
+    ],
+    "wyjasnienie": "Divisions come by rail from France, and a Turkish corps from the Gallipoli area."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw132-2-2h",
+   "tekst": "Po trzech dniach szturmów 11. Armia gen. Sacharowa zajmuje Brody na drodze do Lwowa.",
+   "kalendarz": "28 lipca 1916",
+   "zoom": 6.9,
+   "portret": "studio/kroniki/media/portret-os-wladimir-sacharow.jpg",
+   "portretPodpis": "Władimir Sacharow, dowódca rosyjskiej 11. Armii",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Vladimir_Sakharov.jpg",
+   "en": {
+    "tytul": "The Russians take Brody",
+    "tekst": "After three days of assaults Gen. Sakharov's 11th Army takes Brody on the road to Lwów.",
+    "portretPodpis": "Vladimir Sakharov, commander of the Russian 11th Army"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw132-2-2g",
+   "tekst": "Rosyjska gwardia szturmuje przez bagna Stochodu. Kowel pozostaje w rękach państw centralnych.",
+   "kalendarz": "28 lipca – 20 września 1916",
+   "zoom": 7.1,
+   "en": {
+    "tytul": "The battles for Kowel",
+    "tekst": "The Russian Guard attacks through the marshes of the Stokhid. Kowel stays in the hands of the Central Powers."
+   },
+   "odglosy": "front"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Krankenzug_der_Deutschen_V.A.22%2C_Kowel_(BildID_15737938).jpg?width=1280",
+   "tytul": "Niemiecki pociąg szpitalny w Kowlu",
+   "podpis": "Lata okupacji",
+   "zrodlo": "K.u.k. Kriegspressequartier, Lichtbildstelle - Wien · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Krankenzug_der_Deutschen_V.A.22,_Kowel_(BildID_15737938).jpg",
+   "en": {
+    "tytul": "A German hospital train in Kowel",
+    "podpis": "The years of the occupation"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw132-2-2i",
+   "tekst": "9. Armia gen. Leczyckiego zajmuje Stanisławów. Armia Południowa musi opuścić linię Strypy.",
+   "kalendarz": "10 sierpnia 1916",
+   "zoom": 6.4,
+   "portret": "studio/kroniki/media/portret-os-hermann-kovess-von-kovesshaza.jpg",
+   "portretPodpis": "Hermann Kövess, dowódca austro-węgierskiej 3. Armii",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Kovess_Hermann_Fieldmarshal.jpg",
+   "en": {
+    "tytul": "The Russians take Stanisławów",
+    "tekst": "Gen. Lechitsky's 9th Army takes Stanisławów. The South Army has to leave the Strypa line.",
+    "portretPodpis": "Hermann Kövess, commander of the Austro-Hungarian 3rd Army"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw132-2-3",
+   "tekst": "Austro-Węgry tracą w dwa miesiące 475 138 żołnierzy, a rosyjski front do 26 lipca prawie tyle samo: 497 967.",
+   "kalendarz": "czerwiec 1916",
+   "zoom": 6.4,
+   "licznik": {
+    "do": 475138,
+    "opis": "żołnierzy tracą Austro-Węgry"
+   },
+   "en": {
+    "tytul": "The losses and effects of the offensive",
+    "tekst": "In two months Austria-Hungary loses 475,138 soldiers; by 26 July the Russian front has lost almost as many: 497,967.",
+    "notatka": "Compare the losses of both sides. Ask: who could afford this victory?",
+    "licznik": {
+     "opis": "men lost by Austria-Hungary"
+    }
+   },
+   "muzyka": "zalobna",
+   "notatka": "Porównajcie straty obu stron. Zapytaj: kto na to zwycięstwo mógł sobie pozwolić?"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Gewonde_militairen_in_een_ziekenzaal_met_verplegend_personeel%2C_Bestanddeelnr_19_18.jpg?width=1280",
+   "tytul": "Ranni w szpitalu holenderskiej misji w Piotrogrodzie",
+   "podpis": "1916 r.",
+   "zrodlo": "Visser, Philips Christiaan · Wikimedia Commons, CC0",
+   "link": "https://commons.wikimedia.org/wiki/File:Gewonde_militairen_in_een_ziekenzaal_met_verplegend_personeel,_Bestanddeelnr_19_18.jpg",
+   "en": {
+    "tytul": "Wounded men in the Dutch mission’s hospital in Petrograd",
+    "podpis": "1916."
+   }
+  },
+  {
+   "typ": "komentarz",
+   "autor": "Graydon Tunstall",
+   "funkcja": "amerykański historyk",
+   "tekst": "Ofensywa Brusiłowa była dla Austro-Węgier najcięższym kryzysem tej wojny, a dla Ententy największym zwycięstwem (streszczenie poglądu).",
+   "zrodlo": "G. Tunstall (2008), za: Wikipedia, „Brusilov offensive”",
+   "kalendarz": false,
+   "en": {
+    "autor": "Graydon Tunstall",
+    "funkcja": "American historian",
+    "tekst": "The Brusilov offensive was Austria-Hungary's worst crisis of the war and the Entente's greatest victory (summary of his view).",
+    "zrodlo": "G. Tunstall (2008), quoted in Wikipedia, “Brusilov offensive”"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw132-2-5",
+   "tekst": "19. Dywizja jedzie z Sissonne przez Lipsk i Wrocław. Po czterech dniach wysiada w Kowlu.",
+   "kalendarz": "8–19 czerwca 1916",
+   "kamera": true,
+   "zoom": 5.4,
+   "efekt": "pociag",
+   "portret": "studio/kroniki/media/portret-os-erich-von-falkenhayn.jpg",
+   "portretPodpis": "Erich von Falkenhayn, szef niemieckiego Sztabu Generalnego",
+   "portretZrodlo": "Albert Meyer · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-2004-0023,_Erich_von_Falkenhayn_(2).jpg",
+   "en": {
+    "tytul": "German divisions → from France to Kowel",
+    "tekst": "The 19th Division travels from Sissonne through Leipzig and Breslau. Four days later it gets off the train in Kowel.",
+    "portretPodpis": "Erich von Falkenhayn, chief of the German General Staff"
+   },
+   "muzyka": "glowna"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw132-2-4",
+   "tekst": "Conrad zabiera dywizje z frontu włoskiego i wysyła je koleją na wschód. Ofensywa pod Trydentem ustaje.",
+   "kalendarz": "8–30 czerwca 1916",
+   "zoom": 5.7,
+   "daty": [
+    {
+     "data": "19 czerwca 1916",
+     "miejsce": "Lwów",
+     "gdzie": [
+      49.838,
+      24.023
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "Austro-Hungarian divisions → from Trentino to Galicia",
+    "tekst": "Conrad takes divisions from the Italian front and sends them east by rail. The offensive in Trentino stops.",
+    "daty": [
+     {
+      "miejsce": "Lviv"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "tymczasem",
+   "tytul": "Tymczasem…",
+   "data": "4–30 czerwca 1916",
+   "czas": 12,
+   "kalendarz": false,
+   "strony": [
+    {
+     "data": "4–7 czerwca 1916",
+     "tytul": "Przełamanie pod Ołyką i zdobycie Łucka",
+     "tekst": "Po 29 godzinach ostrzału Rosjanie przełamują front pod Ołyką, a 7 czerwca wchodzą do Łucka.",
+     "srodek": [
+      50.76,
+      25.35
+     ],
+     "zoom": 7.6,
+     "obiekty": [
+      "iw132-2-2c"
+     ],
+     "front": "7 czerwca 1916"
+    },
+    {
+     "data": "8–30 czerwca 1916",
+     "tytul": "Dywizje austro-węgierskie → z Trydentu do Galicji",
+     "tekst": "Conrad zabiera dywizje z frontu włoskiego i wysyła je koleją na wschód. Ofensywa pod Trydentem ustaje.",
+     "srodek": [
+      47.95,
+      18.08
+     ],
+     "zoom": 5.7,
+     "obiekty": [
+      "iw132-2-4"
+     ],
+     "front": "30 czerwca 1916"
+    }
+   ],
+   "en": {
+    "tytul": "Meanwhile…",
+    "strony": [
+     {
+      "tytul": "The breakthrough at Ołyka and the capture of Łuck",
+      "tekst": "After 29 hours of shelling the Russians break the front at Ołyka, and on 7 June they enter Łuck."
+     },
+     {
+      "tytul": "Austro-Hungarian divisions → from Trentino to Galicia",
+      "tekst": "Conrad takes divisions from the Italian front and sends them east by rail. The offensive in Trentino stops."
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw132-2-6",
+   "tekst": "4. Armia gen. Ragozy wdziera się pod Skrobową, ale nie przełamuje obrony. Traci około 80 tys. ludzi.",
+   "kalendarz": "2–29 lipca 1916",
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The Battle of Baranovichi",
+    "tekst": "Gen. Ragoza's 4th Army forces its way in at Skrobowa but does not break the defences. It loses about 80,000 men.",
+    "licznik": {
+     "przed": "about",
+     "opis": "men lost by the Russian army"
+    }
+   },
+   "licznik": {
+    "przed": "ok.",
+    "do": 80000,
+    "opis": "ludzi traci armia rosyjska"
+   },
+   "ostrzal": "artyleria"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Roman_Salavei_-_Soldier_writing_in_trench_on_Ksendzovskoye_Lake_near_Pastavy_(1916-1917)_-_Hrodna_Museum.jpg?width=1280",
+   "tytul": "Żołnierz pisze w okopie",
+   "podpis": "Okolice Postaw, dziś Białoruś.",
+   "zrodlo": "Roman Yakovlevich Salavei (1887–1943) · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Roman_Salavei_-_Soldier_writing_in_trench_on_Ksendzovskoye_Lake_near_Pastavy_(1916-1917)_-_Hrodna_Museum.jpg",
+   "en": {
+    "tytul": "A soldier writing in a trench",
+    "podpis": "Near Pastavy, now in Belarus."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw132-2-8",
+   "tekst": "Po utracie Brodów Austro-Węgry ustępują. Hindenburg dowodzi frontem od Zatoki Ryskiej po okolice Brodów.",
+   "kalendarz": "30 lipca – 2 sierpnia 1916",
+   "zoom": 5.4,
+   "portret": "studio/kroniki/media/portret-os-paul-von-hindenburg.jpg",
+   "portretPodpis": "Paul von Hindenburg, dowódca na wschodzie",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-C06886,_Paul_v._Hindenburg.jpg",
+   "en": {
+    "tytul": "Hindenburg takes command of most of the Eastern Front",
+    "tekst": "After losing Brody, Austria-Hungary gives way. Hindenburg commands the front from the Gulf of Riga to the area of Brody.",
+    "portretPodpis": "Paul von Hindenburg, commander in the east"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw132-2-7",
+   "tekst": "Osmański XV Korpus jedzie koleją przez Budapeszt i Lwów do Galicji. Ma ponad 32 tys. żołnierzy.",
+   "kalendarz": "1–20 sierpnia 1916",
+   "kamera": true,
+   "zoom": 5.6,
+   "efekt": "pociag",
+   "en": {
+    "tytul": "The Turkish XV Corps → Eastern Galicia",
+    "tekst": "The Ottoman XV Corps travels by rail through Budapest and Lwów to Galicia. It has more than 32,000 soldiers."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw132-2-9",
+   "tekst": "7. Armia gen. Szczerbaczowa szturmuje Łysonię i Potutory. Brzeżan nie zdobywa.",
+   "kalendarz": "2 września – 22 października 1916",
+   "zoom": 6.4,
+   "portret": "studio/kroniki/media/portret-os-dmitrij-szczerbaczow.jpg",
+   "portretPodpis": "Dmitrij Szczerbaczow, dowódca rosyjskiej 7. Armii",
+   "portretZrodlo": "Garitan · Wikimedia Commons, CC BY-SA 3.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:LPDF_89_9_Scherbatcheff.jpg",
+   "en": {
+    "tytul": "The fighting for Brzeżany and Łysonia",
+    "tekst": "Gen. Shcherbachev's 7th Army storms Łysonia and Potutory. It does not take Brzeżany.",
+    "notatka": "Add that Ukrainian Sich Riflemen fought here, and the Polish Legions at Kostiuchnówka in July 1916.",
+    "portretPodpis": "Dmitry Shcherbachev, commander of the Russian 7th Army"
+   },
+   "notatka": "Dodaj, że w tym rejonie walczyli ukraińscy Strzelcy Siczowi, a pod Kostiuchnówką w lipcu 1916 r. Legiony Polskie."
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw132-2-10",
+   "tekst": "Łotewscy strzelcy zdobywają Wzgórze Karabinów Maszynowych. Mitawa pozostaje w rękach niemieckich.",
+   "kalendarz": "5–11 stycznia 1917",
+   "kamera": true,
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The battles at Jelgava (the Christmas operation)",
+    "tekst": "Latvian riflemen take Machine Gun Hill. Jelgava stays in German hands.",
+    "licznik": {
+     "przed": "about",
+     "opis": "killed, wounded and missing"
+    }
+   },
+   "snieg": true,
+   "odglosy": "wiatr",
+   "muzyka": "zima",
+   "licznik": {
+    "przed": "ok.",
+    "do": 9000,
+    "opis": "zabitych, rannych i zaginionych"
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "bilans",
+   "tytul": "Skutki ofensywy",
+   "podtytul": "czerwiec – wrzesień 1916",
+   "punkty": [
+    "Pierwszy tydzień | Front pęka na Wołyniu i Bukowinie",
+    "Jeńcy | 193 tys. do 12 czerwca według Rosjan",
+    "Łuck | Pokonana armia traci około 82 tys. ludzi",
+    "Sojusznicy | Niemcy ściągają dywizje z Francji, a Austro-Węgry z Trydentu"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "The effects of the offensive",
+    "podtytul": "June – September 1916",
+    "punkty": [
+     "The first week | The front breaks in Volhynia and Bukovina",
+     "Prisoners | 193,000 by 12 June, according to the Russians",
+     "Łuck | The beaten army loses about 82,000 men",
+     "Allies | Germany brings divisions from France, Austria-Hungary from Trentino"
+    ]
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Zwycięstwo bez końca wojny",
+   "punkty": [
+    "27 VIII 1916 | Rumunia przystępuje do wojny",
+    "5 XI 1916 | Akt 5 listopada",
+    "III 1917 | Rewolucja lutowa w Rosji",
+    "VII 1917 | Ofensywa Kiereńskiego się załamuje"
+   ],
+   "tekst": "Austro-Węgry już nigdy nie odzyskają samodzielności. Rosyjska armia też jest u kresu sił.",
+   "zrodlo": "opisy wydarzeń w tej i następnych kronikach serii",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
+   "wazna": true,
+   "en": {
+    "rozdzial": "What came later",
+    "podtytul": "What came later",
+    "tytul": "A victory that does not end the war",
+    "punkty": [
+     "27 Aug 1916 | Romania enters the war",
+     "5 Nov 1916 | The Act of 5 November",
+     "Mar 1917 | The February Revolution in Russia",
+     "Jul 1917 | The Kerensky Offensive collapses"
+    ],
+    "tekst": "Austria-Hungary will never regain its independence of action. The Russian army is at the end of its strength too.",
+    "zrodlo": "event descriptions in this and the following chronicles of the series"
+   },
+   "snieg": false
+  },
+  {
+   "typ": "kolejnosc",
+   "tytul": "Co było pierwsze?",
+   "polecenie": "Ułóż wydarzenia od najwcześniejszego.",
+   "wydarzenia": [
+    "18 marca 1916 | Ofensywa rosyjska nad jeziorem Narocz",
+    "4 czerwca 1916 | Ofensywa Brusiłowa",
+    "18 czerwca 1916 | Rosjanie zajmują Czerniowce",
+    "30 lipca 1916 | Hindenburg obejmuje dowództwo nad większą częścią frontu wschodniego",
+    "10 sierpnia 1916 | Rosjanie zajmują Stanisławów",
+    "5 stycznia 1917 | Bitwy pod Mitawą (operacja bożonarodzeniowa)"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "What came first?",
+    "polecenie": "Arrange the events from the earliest.",
+    "wydarzenia": [
+     "18 March 1916 | The Russian offensive at Lake Naroch",
+     "4 June 1916 | The Brusilov Offensive",
+     "18 June 1916 | The Russians take Chernivtsi",
+     "30 July 1916 | Hindenburg takes command of most of the Eastern Front",
+     "10 August 1916 | The Russians take Stanisławów",
+     "5 January 1917 | The battles at Jelgava (the Christmas operation)"
+    ]
+   }
+  },
+  {
+   "typ": "gra",
+   "tytul": "Gra na mapie",
+   "polecenie": "Gdzie uderzały cztery armie Brusiłowa? Znajdź miasta.",
+   "srodek": [
+    49.75,
+    25.33
+   ],
+   "zoom": 7,
+   "elementy": [
+    {
+     "nazwa": "Łuck",
+     "gdzie": [
+      50.75,
+      25.33
+     ]
+    },
+    {
+     "nazwa": "Brody",
+     "gdzie": [
+      50.08,
+      25.15
+     ]
+    },
+    {
+     "nazwa": "Czerniowce",
+     "gdzie": [
+      48.29,
+      25.94
+     ]
+    },
+    {
+     "nazwa": "Stanisławów",
+     "gdzie": [
+      48.92,
+      24.71
+     ]
+    },
+    {
+     "nazwa": "Kowel",
+     "gdzie": [
+      51.21,
+      24.71
+     ]
+    }
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "Map game",
+    "polecenie": "Where did Brusilov's four armies strike? Find the towns.",
+    "elementy": [
+     {
+      "nazwa": "Łuck"
+     },
+     {
+      "nazwa": "Brody"
+     },
+     {
+      "nazwa": "Chernivtsi"
+     },
+     {
+      "nazwa": "Stanisławów"
+     },
+     {
+      "nazwa": "Kowel"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Po co Rosjanie atakują nad jeziorem Narocz?",
+     "odpowiedzi": [
+      "Aby odciążyć Verdun",
+      "Aby zdobyć Berlin",
+      "Aby połączyć się z Rumunią"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Natarcie grzęźnie w błocie i kosztuje ponad 77 tys. ludzi."
+    },
+    {
+     "pytanie": "Co jest nowego w planie Brusiłowa?",
+     "odpowiedzi": [
+      "Atak prowadzą tylko czołgi",
+      "Nie używa się dział",
+      "Cztery armie atakują naraz"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Przeciwnik nie wie, gdzie wysłać odwody."
+    },
+    {
+     "pytanie": "Które miasto Rosjanie zajmują 7 czerwca?",
+     "odpowiedzi": [
+      "Kowel",
+      "Łuck",
+      "Warszawę"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Wcześniej przełamują front pod Ołyką."
+    },
+    {
+     "pytanie": "Które państwo wysyła do Galicji swój korpus na pomoc Austro-Węgrom?",
+     "odpowiedzi": [
+      "Turcja",
+      "Hiszpania",
+      "Szwecja"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Turecki XV Korpus przybywa w sierpniu 1916 r."
+    },
+    {
+     "pytanie": "Gdzie płyną rosyjskie brygady wysłane przez Azję?",
+     "odpowiedzi": [
+      "Do Japonii",
+      "Na Gallipoli",
+      "Do Marsylii"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Będą walczyć na froncie we Francji."
+    }
+   ],
+   "en": {
+    "tytul": "Check yourself",
+    "pytania": [
+     {
+      "pytanie": "Why do the Russians attack at Lake Naroch?",
+      "odpowiedzi": [
+       "To relieve Verdun",
+       "To take Berlin",
+       "To link up with Romania"
+      ],
+      "wyjasnienie": "The attack sinks into the mud and costs more than 77,000 men."
+     },
+     {
+      "pytanie": "What is new in Brusilov's plan?",
+      "odpowiedzi": [
+       "Only tanks attack",
+       "No guns are used",
+       "Four armies attack at once"
+      ],
+      "wyjasnienie": "The enemy does not know where to send its reserves."
+     },
+     {
+      "pytanie": "Which town do the Russians take on 7 June?",
+      "odpowiedzi": [
+       "Kowel",
+       "Łuck",
+       "Warsaw"
+      ],
+      "wyjasnienie": "First they break the front at Ołyka."
+     },
+     {
+      "pytanie": "Which state sends a corps to Galicia to help Austria-Hungary?",
+      "odpowiedzi": [
+       "Turkey",
+       "Spain",
+       "Sweden"
+      ],
+      "wyjasnienie": "The Turkish XV Corps arrives in August 1916."
+     },
+     {
+      "pytanie": "Where do the Russian brigades sent round Asia sail to?",
+      "odpowiedzi": [
+       "Japan",
+       "Gallipoli",
+       "Marseille"
+      ],
+      "wyjasnienie": "They will fight on the front in France."
+     }
+    ]
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "napisy",
+   "kalendarz": false,
+   "wazna": true,
+   "czas": 20
+  }
+ ],
+ "pytaniaOtwarte": [
+  "Czy ofensywa Brusiłowa była zwycięstwem Rosji? Rozważ zyski i straty.",
+  "Jak ta ofensywa wpłynęła na walki pod Verdun i we Włoszech?"
+ ],
+ "en": {
+  "tytul": "The Eastern Front in 1916",
+  "slownik": [
+   "brigade, brigades | a unit that usually has a few thousand soldiers",
+   "bridgehead, bridgeheads | ground held on the far bank of a river or sea"
+  ],
+  "pytaniaOtwarte": [
+   "Was the Brusilov Offensive a Russian victory? Weigh the gains and the losses.",
+   "How did this offensive affect the fighting at Verdun and in Italy?"
+  ],
+  "wlasne": {
+   "iw132-1-1": {
+    "nazwa": "Russian brigades → across Asia and by sea to Marseille"
+   },
+   "iw132-1-2": {
+    "nazwa": "The Russian offensive at Lake Naroch"
+   },
+   "iw132-1-3": {
+    "nazwa": "The Mogilev conference: planning the offensive"
+   },
+   "iw132-2-1": {
+    "nazwa": "Latvian riflemen on the “Island of Death” on the Daugava"
+   },
+   "iw132-2-2": {
+    "nazwa": "The Brusilov Offensive"
+   },
+   "iw132-2-2b": {
+    "nazwa": "The Russian 8th Army → Łuck and the Stokhid"
+   },
+   "iw132-2-2a": {
+    "nazwa": "The Russian 9th Army → Okna, Chernivtsi and Kolomyia"
+   },
+   "iw132-2-2c": {
+    "nazwa": "The breakthrough at Ołyka and the capture of Łuck"
+   },
+   "iw132-2-2d": {
+    "nazwa": "Gen. Linsingen's counter-offensive"
+   },
+   "iw132-2-2e": {
+    "nazwa": "The Russians take Chernivtsi"
+   },
+   "iw132-2-2f": {
+    "nazwa": "The fighting on the Stokhid"
+   },
+   "iw132-2-2h": {
+    "nazwa": "The Russians take Brody"
+   },
+   "iw132-2-2g": {
+    "nazwa": "The battles for Kowel"
+   },
+   "iw132-2-2i": {
+    "nazwa": "The Russians take Stanisławów"
+   },
+   "iw132-2-3": {
+    "nazwa": "The losses and effects of the offensive"
+   },
+   "iw132-2-5": {
+    "nazwa": "German divisions → from France to Kowel"
+   },
+   "iw132-2-4": {
+    "nazwa": "Austro-Hungarian divisions → from Trentino to Galicia"
+   },
+   "iw132-2-6": {
+    "nazwa": "The Battle of Baranovichi"
+   },
+   "iw132-2-8": {
+    "nazwa": "Hindenburg takes command of most of the Eastern Front"
+   },
+   "iw132-2-7": {
+    "nazwa": "The Turkish XV Corps → Eastern Galicia"
+   },
+   "iw132-2-9": {
+    "nazwa": "The fighting for Brzeżany and Łysonia"
+   },
+   "iw132-2-10": {
+    "nazwa": "The battles at Jelgava (the Christmas operation)"
+   }
+  }
+ },
+ "materialy": [
+  {
+   "rodzaj": "portret",
+   "osoba": "hermann-von-eichhorn",
+   "tytul": "Hermann von Eichhorn, dowódca niemieckiej 10. Armii",
+   "szukaj": "Hermann von Eichhorn",
+   "kroki": [
+    "iw132-1-2"
+   ],
+   "id": "m1",
+   "gotowe": "studio/kroniki/media/portret-os-hermann-von-eichhorn.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "mikolaj-ii-romanow",
+   "tytul": "Mikołaj II, cesarz Rosji i naczelny wódz",
+   "szukaj": "Mikołaj II",
+   "kroki": [
+    "iw132-1-3"
+   ],
+   "id": "m2",
+   "gotowe": "studio/kroniki/media/portret-os-mikolaj-ii-romanow.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "aleksiej-brusilow",
+   "tytul": "Aleksiej Brusiłow, dowódca rosyjskiego Frontu Południowo-Zachodniego",
+   "szukaj": "Aleksiej Brusiłow",
+   "kroki": [
+    "iw132-2-2"
+   ],
+   "id": "m3",
+   "gotowe": "studio/kroniki/media/portret-os-aleksiej-brusilow.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "aleksiej-kaledin",
+   "tytul": "Aleksiej Kaledin, dowódca rosyjskiej 8. Armii",
+   "szukaj": "Aleksiej Kaledin",
+   "kroki": [
+    "iw132-2-2b"
+   ],
+   "id": "m4",
+   "gotowe": "studio/kroniki/media/portret-os-aleksiej-kaledin.png"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "karl-pflanzer-baltin",
+   "tytul": "Karl von Pflanzer-Baltin, dowódca austro-węgierskiej 7. Armii",
+   "szukaj": "Karl von Pflanzer-Baltin",
+   "kroki": [
+    "iw132-2-2a"
+   ],
+   "id": "m5",
+   "gotowe": "studio/kroniki/media/portret-os-karl-pflanzer-baltin.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "jozef-ferdynand",
+   "tytul": "Józef Ferdynand, dowódca austro-węgierskiej 4. Armii",
+   "szukaj": "Józef Ferdynand",
+   "kroki": [
+    "iw132-2-2c"
+   ],
+   "id": "m6",
+   "gotowe": "studio/kroniki/media/portret-os-jozef-ferdynand.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "alexander-von-linsingen",
+   "tytul": "Alexander von Linsingen, dowódca niemieckiej grupy armii",
+   "szukaj": "Alexander von Linsingen",
+   "kroki": [
+    "iw132-2-2d"
+   ],
+   "id": "m7",
+   "gotowe": "studio/kroniki/media/portret-os-alexander-von-linsingen.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "wladimir-sacharow",
+   "tytul": "Władimir Sacharow, dowódca rosyjskiej 11. Armii",
+   "szukaj": "Władimir Sacharow",
+   "kroki": [
+    "iw132-2-2h"
+   ],
+   "id": "m8",
+   "gotowe": "studio/kroniki/media/portret-os-wladimir-sacharow.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "hermann-kovess-von-kovesshaza",
+   "tytul": "Hermann Kövess, dowódca austro-węgierskiej 3. Armii",
+   "szukaj": "Hermann Kövess",
+   "kroki": [
+    "iw132-2-2i"
+   ],
+   "id": "m9",
+   "gotowe": "studio/kroniki/media/portret-os-hermann-kovess-von-kovesshaza.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "erich-von-falkenhayn",
+   "tytul": "Erich von Falkenhayn, szef niemieckiego Sztabu Generalnego",
+   "szukaj": "Erich von Falkenhayn",
+   "kroki": [
+    "iw132-2-5"
+   ],
+   "id": "m10",
+   "gotowe": "studio/kroniki/media/portret-os-erich-von-falkenhayn.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "paul-von-hindenburg",
+   "tytul": "Paul von Hindenburg, dowódca na wschodzie",
+   "szukaj": "Paul von Hindenburg",
+   "kroki": [
+    "iw132-2-8"
+   ],
+   "id": "m11",
+   "gotowe": "studio/kroniki/media/portret-os-paul-von-hindenburg.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "dmitrij-szczerbaczow",
+   "tytul": "Dmitrij Szczerbaczow, dowódca rosyjskiej 7. Armii",
+   "szukaj": "Dmitrij Szczerbaczow",
+   "kroki": [
+    "iw132-2-9"
+   ],
+   "id": "m12",
+   "gotowe": "studio/kroniki/media/portret-os-dmitrij-szczerbaczow.jpg"
+  }
+ ]
+}

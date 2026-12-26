@@ -27,17 +27,8 @@
    "kroki": [
     "w19-1-1"
    ],
-   "id": "m1"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "kimmel",
-   "tytul": "adm. Husband Kimmel",
-   "szukaj": "Husband Kimmel admiral",
-   "kroki": [
-    "w19-1-1"
-   ],
-   "id": "m2"
+   "id": "m1",
+   "gotowe": "studio/kroniki/media/portret-yamamoto.jpg"
   },
   {
    "rodzaj": "portret",
@@ -47,7 +38,8 @@
    "kroki": [
     "w19-1-3"
    ],
-   "id": "m3"
+   "id": "m3",
+   "gotowe": "studio/kroniki/media/portret-roosevelt.jpg"
   },
   {
    "rodzaj": "portret",
@@ -55,10 +47,10 @@
    "tytul": "gen. Tomoyuki Yamashita",
    "szukaj": "Tomoyuki Yamashita general",
    "kroki": [
-    "w19-1-2a",
-    "w19-2-4"
+    "w19-1-2a"
    ],
-   "id": "m4"
+   "id": "m4",
+   "gotowe": "studio/kroniki/media/portret-yamashita.jpg"
   },
   {
    "rodzaj": "portret",
@@ -68,7 +60,8 @@
    "kroki": [
     "w19-7-4"
    ],
-   "id": "m5"
+   "id": "m5",
+   "gotowe": "studio/kroniki/media/portret-chennault.jpg"
   },
   {
    "rodzaj": "portret",
@@ -78,7 +71,8 @@
    "kroki": [
     "w19-2-4"
    ],
-   "id": "m6"
+   "id": "m6",
+   "gotowe": "studio/kroniki/media/portret-percival.jpg"
   },
   {
    "rodzaj": "portret",
@@ -88,29 +82,8 @@
    "kroki": [
     "w19-3-1"
    ],
-   "id": "m7"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "pius12",
-   "tytul": "papież Pius XII",
-   "szukaj": "Pope Pius XII",
-   "kroki": [
-    "w19-3-1b",
-    "w19-4-1"
-   ],
-   "id": "m8"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "michal",
-   "tytul": "król Michał I",
-   "szukaj": "Michael I of Romania 1944",
-   "kroki": [
-    "w19-3-3a",
-    "w19-5-8b"
-   ],
-   "id": "m9"
+   "id": "m7",
+   "gotowe": "studio/kroniki/media/portret-homma.jpg"
   },
   {
    "rodzaj": "portret",
@@ -118,21 +91,10 @@
    "tytul": "gen. Douglas MacArthur",
    "szukaj": "Douglas MacArthur 1944",
    "kroki": [
-    "w19-3-3a"
+    "w19-3-3b"
    ],
-   "id": "m10"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "leopold3",
-   "tytul": "król Leopold III",
-   "szukaj": "Leopold III of Belgium",
-   "kroki": [
-    "w19-3-3b",
-    "w19-4-10a",
-    "w19-4-11"
-   ],
-   "id": "m11"
+   "id": "m10",
+   "gotowe": "studio/kroniki/media/portret-macarthur.jpg"
   },
   {
    "rodzaj": "portret",
@@ -142,7 +104,8 @@
    "kroki": [
     "w19-3-4"
    ],
-   "id": "m12"
+   "id": "m12",
+   "gotowe": "studio/kroniki/media/portret-wainwright.jpg"
   },
   {
    "rodzaj": "portret",
@@ -152,7 +115,8 @@
    "kroki": [
     "w19-7-6"
    ],
-   "id": "m13"
+   "id": "m13",
+   "gotowe": "studio/kroniki/media/portret-czang.jpg"
   },
   {
    "rodzaj": "portret",
@@ -162,7 +126,8 @@
    "kroki": [
     "w19-7-7"
    ],
-   "id": "m14"
+   "id": "m14",
+   "gotowe": "studio/kroniki/media/portret-gandhi.jpg"
   },
   {
    "rodzaj": "portret",
@@ -172,7 +137,8 @@
    "kroki": [
     "w19-7-9"
    ],
-   "id": "m15"
+   "id": "m15",
+   "gotowe": "studio/kroniki/media/portret-stilwell.jpg"
   },
   {
    "rodzaj": "portret",
@@ -182,7 +148,8 @@
    "kroki": [
     "w19-7-12"
    ],
-   "id": "m16"
+   "id": "m16",
+   "gotowe": "studio/kroniki/media/portret-tojo.jpg"
   },
   {
    "rodzaj": "portret",
@@ -192,8 +159,18 @@
    "kroki": [
     "w19-5-8a"
    ],
-   "id": "m17"
+   "id": "m17",
+   "gotowe": "studio/kroniki/media/portret-slim.jpg"
   }
+ ],
+ "slownik": [
+  "marines | amerykańska piechota morska",
+  "miasto otwarte, miastem otwartym | miasto, którego wojsko nie broni, żeby nie zostało zniszczone",
+  "niszczyciel, niszczyciele | szybki okręt, który osłania większe",
+  "lotniskowiec, lotniskowce | wielki okręt, z którego startują samoloty",
+  "kolonia, kolonie | kraj, którym rządzi inne, dalekie państwo",
+  "kleszcze | dwa uderzenia, które mają się spotkać za plecami wroga",
+  "malaria, malarię | choroba tropikalna przenoszona przez komary"
  ],
  "wlasne": [
   {
@@ -2296,7 +2273,21 @@
    "id": "w19-1-1",
    "tekst": "W niedzielny poranek 350 samolotów atakuje śpiącą flotę. Ginie 2403 Amerykanów.",
    "kalendarz": "7 grudnia 1941",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     23.5,
+     -157.5
+    ],
+    "ile": 6
+   },
+   "efekt": "syrena",
+   "odglosy": "morze",
+   "portret": "studio/kroniki/media/portret-yamamoto.jpg",
+   "portretPodpis": "adm. Isoroku Yamamoto",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Portrait_of_Yamamoto_Isoroku.jpg"
   },
   {
    "typ": "zdjecie",
@@ -2332,7 +2323,12 @@
    "kamera": true,
    "zoom": 4,
    "kalendarz": "8 grudnia 1941",
-   "wazna": true
+   "wazna": true,
+   "efekt": "telegraf",
+   "portret": "studio/kroniki/media/portret-roosevelt.jpg",
+   "portretPodpis": "prezydent Franklin D. Roosevelt",
+   "portretZrodlo": "Leon Perskie · Wikimedia Commons, CC BY 2.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:FDR_1944_Color_Portrait.jpg"
   },
   {
    "typ": "zdjecie",
@@ -2391,7 +2387,15 @@
    "tekst": "Choć od ataku na Hawaje minęło dziewięć godzin, bombowce stoją na ziemi. Płonie połowa z nich.",
    "kamera": true,
    "zoom": 6,
-   "kalendarz": "8 grudnia 1941"
+   "kalendarz": "8 grudnia 1941",
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     17,
+     120.5
+    ],
+    "ile": 4
+   }
   },
   {
    "typ": "obiekt",
@@ -2418,7 +2422,13 @@
    "kalendarz": "8 grudnia 1941",
    "przesuwaFront": "japonia",
    "przesuwaOd": 0.85,
-   "szerokoscFrontu": 70
+   "szerokoscFrontu": 70,
+   "zeton": "okret",
+   "odglosy": "morze",
+   "portret": "studio/kroniki/media/portret-yamashita.jpg",
+   "portretPodpis": "gen. Tomoyuki Yamashita",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Yamashita_Tomoyuki.jpg"
   },
   {
    "typ": "obiekt",
@@ -2435,7 +2445,8 @@
    "typ": "obiekt",
    "id": "w19-1-2b",
    "tekst": "Tajlandia broni się kilka godzin, potem przepuszcza Japończyków.",
-   "kalendarz": "8 grudnia 1941"
+   "kalendarz": "8 grudnia 1941",
+   "zeton": "ciezarowka"
   },
   {
    "typ": "obiekt",
@@ -2457,7 +2468,9 @@
    "kalendarz": "8 grudnia 1941",
    "przesuwaFront": "japonia",
    "przesuwaOd": 0.5,
-   "szerokoscFrontu": 45
+   "szerokoscFrontu": 45,
+   "zeton": "helm",
+   "ostrzal": "artyleria"
   },
   {
    "typ": "obiekt",
@@ -2466,7 +2479,14 @@
    "kamera": true,
    "zoom": 5,
    "kalendarz": "8 grudnia 1941",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "odglosy": "morze",
+   "licznik": {
+    "do": 820,
+    "przed": "ok.",
+    "opis": "zabitych Japończyków (ocena amerykańska)"
+   }
   },
   {
    "typ": "obiekt",
@@ -2483,7 +2503,20 @@
    "kamera": true,
    "zoom": 6,
    "kalendarz": "10 grudnia 1941",
-   "wazna": true
+   "wazna": true,
+   "nalot": {
+    "z": [
+     5.5,
+     103.5
+    ],
+    "ile": 5
+   },
+   "efekt": "samoloty",
+   "odglosy": "morze",
+   "licznik": {
+    "do": 845,
+    "opis": "marynarzy ginie na obu okrętach"
+   }
   },
   {
    "typ": "zdjecie",
@@ -2515,7 +2548,12 @@
    "tekst": "„Latające Tygrysy” odpędzają bombowce od Kunmingu. Chińczycy witają pilotów jak bohaterów.",
    "kamera": true,
    "zoom": 5.8,
-   "kalendarz": "20 grudnia 1941"
+   "kalendarz": "20 grudnia 1941",
+   "efekt": "samoloty",
+   "portret": "studio/kroniki/media/portret-chennault.jpg",
+   "portretPodpis": "Claire Chennault",
+   "portretZrodlo": "Harry Warnecke and Robert F. Cranston · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:General_Claire_Lee_Chennault_by_Harry_Warnecke_and_Robert_F._Cranston,_1943,_color_carbro_print,_from_the_National_Portrait_Gallery_-_NPG-NPG_95_399Chennault-000005.jpg"
   },
   {
    "typ": "obiekt",
@@ -2532,7 +2570,8 @@
    "kamera": true,
    "zoom": 6.8,
    "kalendarz": "25 grudnia 1941",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna"
   },
   {
    "typ": "zdjecie",
@@ -2540,7 +2579,8 @@
    "tytul": "Kanadyjczycy w Hongkongu",
    "podpis": "Dzień przyjazdu, 16 listopada 1941 r. Pięć tygodni później miasto padło.",
    "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
-   "link": "https://commons.wikimedia.org/wiki/File:Canadian_Troops_Arriving_in_Hong_Kong.jpg"
+   "link": "https://commons.wikimedia.org/wiki/File:Canadian_Troops_Arriving_in_Hong_Kong.jpg",
+   "muzyka": "napiecie"
   },
   {
    "typ": "wyczysc",
@@ -2557,6 +2597,36 @@
    "muzyka": "bitwa"
   },
   {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Kto dowodzi na południu",
+   "podtytul": "grudzień 1941 r.",
+   "kolumny": [
+    {
+     "nazwa": "Alianci",
+     "flaga": "gb",
+     "wiersze": [
+      "Malaje i Singapur | gen. Arthur Percival",
+      "Filipiny | gen. Douglas MacArthur",
+      "Hongkong | gen. Christopher Maltby",
+      "Flota na Wschodzie | adm. Tom Phillips"
+     ]
+    },
+    {
+     "nazwa": "Japonia",
+     "flaga": "jp",
+     "wiersze": [
+      "25. Armia, Malaje | Tomoyuki Yamashita",
+      "14. Armia, Filipiny | Masaharu Homma",
+      "15. Armia, Birma | Shojiro Iida",
+      "16. Armia, Jawa | Hitoshi Imamura"
+     ]
+    }
+   ],
+   "zrodlo": "opisy wydarzeń na mapie; Australian War Memorial",
+   "kalendarz": false
+  },
+  {
    "typ": "kamera",
    "srodek": [
     3.5,
@@ -2571,14 +2641,40 @@
    "tekst": "Brytyjczycy tracą główną linię obrony w dwa dni. Czołgów nie mają wcale.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "11 grudnia 1941"
+   "kalendarz": "11 grudnia 1941",
+   "ostrzal": "artyleria",
+   "odglosy": "deszcz",
+   "licznik": {
+    "do": 500,
+    "przed": "ponad",
+    "opis": "ludzi traci w jeden wieczór batalion Gurkhów"
+   }
   },
   {
    "typ": "obiekt",
    "id": "w19-2-3a",
    "tekst": "Tam, gdzie droga jest zamknięta, Japończycy omijają obronę dżunglą albo łodziami.",
    "kalendarz": "11 grudnia 1941",
-   "wazna": true
+   "wazna": true,
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "28 grudnia 1941",
+     "miejsce": "Ipoh",
+     "gdzie": [
+      4.6,
+      101.09
+     ]
+    },
+    {
+     "data": "14 stycznia 1942",
+     "miejsce": "Gemas",
+     "gdzie": [
+      2.58,
+      102.61
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2587,7 +2683,8 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "7 stycznia 1942",
-   "wazna": true
+   "wazna": true,
+   "efekt": "czolgi"
   },
   {
    "typ": "obiekt",
@@ -2603,7 +2700,9 @@
    "zoom": 8.6,
    "kalendarz": "8 lutego 1942",
    "przesuwaFront": "japonia",
-   "szerokoscFrontu": 45
+   "szerokoscFrontu": 45,
+   "zeton": "okret",
+   "efekt": "ostrzal"
   },
   {
    "typ": "obiekt",
@@ -2612,7 +2711,20 @@
    "kamera": true,
    "zoom": 7.2,
    "kalendarz": "15 lutego 1942",
-   "wazna": true
+   "wazna": true,
+   "efekt": "telegraf",
+   "portret": "studio/kroniki/media/portret-percival.jpg",
+   "portretPodpis": "gen. Arthur Percival",
+   "portretZrodlo": "fotograf urzędowy · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Lieutenant_General_Arthur_Percival_(cropped).jpg"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/singapur-percival-1942.jpg",
+   "tytul": "W drodze na rozmowy",
+   "podpis": "Gen. Percival (pierwszy z prawej) i jego oficerowie idą poddać Singapur, 15 lutego 1942 r.",
+   "zrodlo": "fotograf urzędowy · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Surrender_Singapore.jpg"
   },
   {
    "typ": "zdjecie",
@@ -2648,13 +2760,29 @@
    "typ": "obiekt",
    "id": "w19-3-1",
    "tekst": "Główne siły Japończyków lądują nad zatoką na północ od Manili.",
-   "kalendarz": "22 grudnia 1941"
+   "kalendarz": "22 grudnia 1941",
+   "odglosy": "morze",
+   "portret": "studio/kroniki/media/portret-homma.jpg",
+   "portretPodpis": "gen. Masaharu Homma",
+   "portretZrodlo": "biuro prasowe armii japońskiej · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Honma_Masaharu.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w19-3-1a",
    "tekst": "W jedenaście dni Japończycy dochodzą do stolicy.",
-   "kalendarz": "22 grudnia 1941"
+   "kalendarz": "22 grudnia 1941",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "24 grudnia 1941",
+     "miejsce": "Binalonan",
+     "gdzie": [
+      16.05,
+      120.59
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2663,7 +2791,9 @@
    "kalendarz": "24 grudnia 1941",
    "przesuwaFront": "japonia",
    "przesuwaOd": 0.7,
-   "szerokoscFrontu": 60
+   "szerokoscFrontu": 60,
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "kamera",
@@ -2679,7 +2809,8 @@
    "id": "w19-3-3a",
    "tekst": "MacArthur wycofuje wszystkich na półwysep. Zapasy żywności zostają po drodze.",
    "kamera": false,
-   "kalendarz": "24 grudnia 1941"
+   "kalendarz": "24 grudnia 1941",
+   "zeton": "ciezarowka"
   },
   {
    "typ": "obiekt",
@@ -2700,7 +2831,14 @@
    "id": "w19-3-3",
    "tekst": "80 tysięcy ludzi broni się trzy miesiące, coraz bardziej głodnych i chorych na malarię.",
    "kalendarz": "7 stycznia 1942",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal",
+   "licznik": {
+    "do": 7000,
+    "przed": "prawie",
+    "opis": "ludzi tracą Japończycy do 1 marca"
+   }
   },
   {
    "typ": "obiekt",
@@ -2708,7 +2846,13 @@
    "tekst": "MacArthur ucieka na rozkaz prezydenta i obiecuje: „Wrócę”.",
    "kamera": true,
    "zoom": 4,
-   "kalendarz": "11 marca 1942"
+   "kalendarz": "11 marca 1942",
+   "zeton": "okret",
+   "odglosy": "morze",
+   "portret": "studio/kroniki/media/portret-macarthur.jpg",
+   "portretPodpis": "gen. Douglas MacArthur",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:MacArthur_Manila_(cropped2).jpg"
   },
   {
    "typ": "obiekt",
@@ -2717,7 +2861,13 @@
    "kamera": true,
    "zoom": 7.2,
    "kalendarz": "9 kwietnia 1942",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna",
+   "licznik": {
+    "do": 75000,
+    "przed": "ponad",
+    "opis": "jeńców rusza w drogę"
+   }
   },
   {
    "typ": "zdjecie",
@@ -2725,14 +2875,21 @@
    "tytul": "„Pamiętasz mnie? Byłem na Bataanie”",
    "podpis": "Materiał propagandowy. Amerykański plakat prosi o pieniądze na wojnę.",
    "zrodlo": "autor nieznany, NARA · Wikimedia Commons, domena publiczna",
-   "link": "https://commons.wikimedia.org/wiki/File:REMEMBER_ME%5E_I_WAS_AT_BATAAN._BUY_WAR_BONDS_-_NARA_-_515292.jpg"
+   "link": "https://commons.wikimedia.org/wiki/File:REMEMBER_ME%5E_I_WAS_AT_BATAAN._BUY_WAR_BONDS_-_NARA_-_515292.jpg",
+   "muzyka": "glowna"
   },
   {
    "typ": "obiekt",
    "id": "w19-3-4",
    "tekst": "Poddaje się ostatnia twierdza. Załoga miesiąc żyła w tunelu pod ostrzałem.",
    "kalendarz": "6 maja 1942",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal",
+   "portret": "studio/kroniki/media/portret-wainwright.jpg",
+   "portretPodpis": "gen. Jonathan Wainwright",
+   "portretZrodlo": "armia USA · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Jonathan_Wainright.jpg"
   },
   {
    "typ": "wyczysc",
@@ -2771,7 +2928,9 @@
    "id": "w19-4-1",
    "tekst": "Pierwsze pola naftowe padają, ale Brytyjczycy zdążyli podpalić szyby.",
    "kamera": false,
-   "kalendarz": "16 grudnia 1941"
+   "kalendarz": "16 grudnia 1941",
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -2787,7 +2946,8 @@
    "tekst": "Na Celebesie Japończycy pierwszy raz zrzucają spadochroniarzy.",
    "kamera": true,
    "zoom": 5.2,
-   "kalendarz": "11 stycznia 1942"
+   "kalendarz": "11 stycznia 1942",
+   "efekt": "samoloty"
   },
   {
    "typ": "obiekt",
@@ -2797,7 +2957,12 @@
    "zoom": 5.4,
    "kalendarz": "23 stycznia 1942",
    "przesuwaFront": "japonia",
-   "szerokoscFrontu": 60
+   "szerokoscFrontu": 60,
+   "licznik": {
+    "do": 150,
+    "przed": "ponad",
+    "opis": "jeńców zabitych pod Tol"
+   }
   },
   {
    "typ": "obiekt",
@@ -2822,8 +2987,9 @@
    "tekst": "Spadochroniarze zdobywają rafinerie prawie całe. Japonia ma to, po co przyszła.",
    "kamera": true,
    "zoom": 6,
-   "kalendarz": "14 lutego 1942",
-   "wazna": true
+   "kalendarz": "14–16 lutego 1942",
+   "wazna": true,
+   "efekt": "wybuch"
   },
   {
    "typ": "obiekt",
@@ -2832,7 +2998,16 @@
    "kamera": true,
    "zoom": 5,
    "kalendarz": "19 lutego 1942",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     -11.5,
+     132
+    ],
+    "ile": 5
+   },
+   "efekt": "syrena"
   },
   {
    "typ": "obiekt",
@@ -2847,7 +3022,9 @@
    "id": "w19-4-9",
    "tekst": "Flota czterech państw nie ma wspólnego planu ani kodu. Traci pięć okrętów, Japończycy żadnego.",
    "kalendarz": "27 lutego 1942",
-   "wazna": true
+   "wazna": true,
+   "efekt": "ostrzal",
+   "odglosy": "morze"
   },
   {
    "typ": "kamera",
@@ -2863,7 +3040,9 @@
    "id": "w19-4-10a",
    "tekst": "Trzy zgrupowania lądują na głównej wyspie. Wystarczy osiem dni.",
    "kamera": false,
-   "kalendarz": "1 marca 1942"
+   "kalendarz": "1 marca 1942",
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -2902,7 +3081,9 @@
    "id": "w19-4-11",
    "tekst": "Japończycy stają na Nowej Gwinei. Naprzeciw leży już tylko Australia.",
    "kamera": false,
-   "kalendarz": "8 marca 1942"
+   "kalendarz": "8 marca 1942",
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -2958,7 +3139,13 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "22 lutego 1942",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch",
+   "licznik": {
+    "do": 5000,
+    "przed": "ok.",
+    "opis": "ludzi traci dywizja"
+   }
   },
   {
    "typ": "obiekt",
@@ -2982,7 +3169,20 @@
    "kamera": true,
    "zoom": 5,
    "kalendarz": "31 marca 1942",
-   "wazna": true
+   "wazna": true,
+   "nalot": {
+    "z": [
+     7.5,
+     81.5
+    ],
+    "ile": 5
+   },
+   "efekt": "samoloty",
+   "odglosy": "morze",
+   "licznik": {
+    "do": 424,
+    "opis": "marynarzy ginie na dwóch krążownikach"
+   }
   },
   {
    "typ": "obiekt",
@@ -2990,7 +3190,9 @@
    "tekst": "Brytyjczycy tracą lotniskowiec, na którym nie było ani jednego myśliwca.",
    "kamera": true,
    "zoom": 6,
-   "kalendarz": "9 kwietnia 1942"
+   "kalendarz": "9 kwietnia 1942",
+   "efekt": "wybuch",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -2999,7 +3201,8 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "11 kwietnia 1942",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch"
   },
   {
    "typ": "obiekt",
@@ -3010,7 +3213,11 @@
    "kalendarz": "29 kwietnia 1942",
    "wazna": true,
    "przesuwaFront": "japonia",
-   "szerokoscFrontu": 45
+   "szerokoscFrontu": 45,
+   "licznik": {
+    "do": 44000,
+    "opis": "ton zaopatrzenia dla Chin wpada w ręce Japończyków"
+   }
   },
   {
    "typ": "wyczysc",
@@ -3042,7 +3249,9 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "24 grudnia 1941",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "karabin"
   },
   {
    "typ": "obiekt",
@@ -3050,7 +3259,11 @@
    "tekst": "Czang Kaj-szek dowodzi teraz sojusznikami w całych Chinach.",
    "kamera": true,
    "zoom": 5,
-   "kalendarz": "3 stycznia 1942"
+   "kalendarz": "3 stycznia 1942",
+   "portret": "studio/kroniki/media/portret-czang.jpg",
+   "portretPodpis": "Czang Kaj-szek",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Chiang_Kai-shek%EF%BC%88%E8%94%A3%E4%B8%AD%E6%AD%A3%EF%BC%89.jpg"
   },
   {
    "typ": "obiekt",
@@ -3059,7 +3272,11 @@
    "kamera": true,
    "zoom": 5,
    "kalendarz": "4 lutego 1942",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-gandhi.jpg",
+   "portretPodpis": "Mahatma Gandhi",
+   "portretZrodlo": "Elliott & Fry · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg"
   },
   {
    "typ": "obiekt",
@@ -3067,7 +3284,8 @@
    "tekst": "Chińskie dywizje idą na pomoc Brytyjczykom w Birmie.",
    "kamera": true,
    "zoom": 6,
-   "kalendarz": "28 lutego 1942"
+   "kalendarz": "28 lutego 1942",
+   "zeton": "ciezarowka"
   },
   {
    "typ": "obiekt",
@@ -3075,7 +3293,11 @@
    "tekst": "Amerykański generał ma dowodzić Chińczykami. Z Czang Kaj-szekiem pokłóci się od razu.",
    "kamera": true,
    "zoom": 5,
-   "kalendarz": "6 marca 1942"
+   "kalendarz": "6 marca 1942",
+   "portret": "studio/kroniki/media/portret-stilwell.jpg",
+   "portretPodpis": "gen. Joseph Stilwell",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Stilwell001.jpg"
   },
   {
    "typ": "obiekt",
@@ -3090,7 +3312,9 @@
    "kamera": true,
    "zoom": 6,
    "kalendarz": "8 kwietnia 1942",
-   "wazna": true
+   "wazna": true,
+   "zeton": "samolot",
+   "efekt": "samoloty"
   },
   {
    "typ": "film",
@@ -3132,7 +3356,11 @@
    "tekst": "W Japonii odbywają się wybory. Ponad cztery piąte miejsc zdobywają ludzie wskazani przez rząd.",
    "kamera": true,
    "zoom": 4.6,
-   "kalendarz": "30 kwietnia 1942"
+   "kalendarz": "30 kwietnia 1942",
+   "portret": "studio/kroniki/media/portret-tojo.jpg",
+   "portretPodpis": "Hideki Tojo",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Hideki_Tojo.jpg"
   },
   {
    "typ": "obiekt",
@@ -3146,13 +3374,36 @@
    "typ": "obiekt",
    "id": "w19-5-8a",
    "tekst": "Żołnierze, chorzy i cywile idą do Indii prawie 1500 kilometrów.",
-   "kalendarz": "1 maja 1942"
+   "kalendarz": "1 maja 1942",
+   "zeton": "helm",
+   "odglosy": "deszcz",
+   "licznik": {
+    "do": 12000,
+    "przed": "ok.",
+    "opis": "wyczerpanych żołnierzy dochodzi do Indii"
+   },
+   "portret": "studio/kroniki/media/portret-slim.jpg",
+   "portretPodpis": "gen. William Slim",
+   "portretZrodlo": "brytyjskie Ministerstwo Informacji · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:FM_william_Slim.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w19-5-8b",
    "tekst": "Tysiące Chińczyków giną w dżungli z głodu i chorób, nie od kul.",
-   "kalendarz": "1 maja 1942"
+   "kalendarz": "1 maja 1942",
+   "zeton": "helm",
+   "odglosy": "deszcz",
+   "daty": [
+    {
+     "data": "8 maja 1942",
+     "miejsce": "Myitkyina",
+     "gdzie": [
+      25.38,
+      97.39
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -3169,7 +3420,8 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "5 maja 1942",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch"
   },
   {
    "typ": "plansza",
@@ -3184,6 +3436,92 @@
     "Zysk | Ropa, kauczuk, cyna i ryż"
    ],
    "kalendarz": false
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Szczyt potęgi Japonii",
+   "punkty": [
+    "VI 1942 | Pod Midway Japonia traci cztery lotniskowce",
+    "II 1943 | Japończycy opuszczają Guadalcanal",
+    "X 1944 | MacArthur wraca na Filipiny",
+    "V 1945 | Brytyjczycy odzyskują Rangun",
+    "IX 1945 | Kapitulacja Japonii w Singapurze"
+   ],
+   "tekst": "Kolonie zobaczyły, że Europejczyków można pokonać. Po wojnie zażądają wolności.",
+   "zrodlo": "opisy wydarzeń w tej i następnych kronikach serii",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
+   "wazna": true
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Co Japonia zaatakowała 7 grudnia 1941 r.?",
+     "odpowiedzi": [
+      "Bazę Pearl Harbor na Hawajach",
+      "Los Angeles",
+      "Londyn"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Zginęło 2403 Amerykanów. Dzień później USA wypowiedziały Japonii wojnę."
+    },
+    {
+     "pytanie": "Czym Japończycy jechali przez Malaje?",
+     "odpowiedzi": [
+      "Końmi",
+      "Rowerami",
+      "Tramwajami"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Omijali obronę dżunglą i łodziami. W dwa miesiące doszli do Singapuru."
+    },
+    {
+     "pytanie": "Co obiecał gen. MacArthur, opuszczając Filipiny?",
+     "odpowiedzi": [
+      "„Poddajcie się”",
+      "„Nigdy więcej”",
+      "„Wrócę”"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Wrócił w październiku 1944 r."
+    },
+    {
+     "pytanie": "Czego Japonia szukała na Borneo, Sumatrze i Jawie?",
+     "odpowiedzi": [
+      "Ropy",
+      "Śniegu",
+      "Bursztynu"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "To po ropę zaczęła tę wojnę."
+    },
+    {
+     "pytanie": "Co zrobiło lotnictwo, gdy Japończycy przecięli Drogę Birmańską?",
+     "odpowiedzi": [
+      "Przestało latać",
+      "Woziło towary nad Himalajami",
+      "Zbombardowało Chiny"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Lotnicy nazwali tę trasę „Hump”, czyli „Garb”."
+    },
+    {
+     "pytanie": "Co spotkało jeńców z Bataanu?",
+     "odpowiedzi": [
+      "Szybki powrót do domu",
+      "Praca w kinie",
+      "Marsz śmierci"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Szli około stu kilometrów bez wody. Kto upadł, ginął."
+    }
+   ]
   },
   {
    "typ": "plansza",

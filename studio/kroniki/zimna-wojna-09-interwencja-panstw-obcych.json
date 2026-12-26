@@ -1,0 +1,2048 @@
+{
+ "tytul": "Interwencja państw obcych",
+ "opis": "Rozdział 9 kroniki „Zimna wojna”. Punkty i strzałki są zapisane w tej kronice (pole „wlasne”), nie ma ich na zwykłej mapie. Numer wpisu z projektu jest w polu „nr”.",
+ "mapa": "mapa-historyczna",
+ "seria": "zimna-wojna",
+ "rozdzialSerii": 9,
+ "rok": 1918,
+ "tlo": 1918,
+ "muzyka": "zima",
+ "czasAuto": true,
+ "rytm": true,
+ "dzwiekSymboli": true,
+ "kalendarz": true,
+ "os": true,
+ "autor": "Terra Historica",
+ "zrodla": [
+  "Opisy wydarzeń | Źródła są pod opisem każdego punktu i każdej strzałki."
+ ],
+ "slownik": [
+  "interwencja, interwencję, interwencji | wkroczenie obcych wojsk w sprawy innego państwa",
+  "bufor, buforowym, buforowe | państwo lub pas ziemi oddzielający przeciwników"
+ ],
+ "wlasne": [
+  {
+   "id": "zw53-1-1",
+   "typ": "znacznik",
+   "nr": "53.1.1",
+   "nazwa": "Brytyjczycy lądują w Murmańsku",
+   "data": "6 marca 1918 r.",
+   "lat": 68.9678,
+   "lng": 33.0992,
+   "symbol": "desant",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "6 marca 1918 r. brytyjska piechota morska zeszła na ląd w Murmańsku, co zapoczątkowało obecność wojsk Ententy na północy Rosji. Port nie zamarzał, miał połączenie kolejowe z Piotrogrodem i od dawna gościł brytyjskie okręty pod dowództwem kontradm. Thomasa Kempa. Trzy dni wcześniej Rosja Radziecka podpisała pokój brzeski, a w Murmańsku obawiano się ataku Niemców i Białych Finów na linię kolejową. 1 marca miejscowa rada spytała Moskwę, czy przyjąć pomoc, a komisarz spraw zagranicznych Lew Trocki polecił ją przyjąć. Następnego dnia Aleksiej Jurjew, szef murmańskiej rady, zawarł z aliantami ustną umowę o wspólnym dowództwie i nieingerowaniu w sprawy wewnętrzne. Pierwszy oddział był mały, a War Office oceniało go później na 150 żołnierzy. Do końca marca przypłynął francuski krążownik, a w koszarach stało już około 200 żołnierzy. 26 marca Włodzimierz Lenin i Józef Stalin radzili Jurjewowi poprosić aliantów o potwierdzenie, że nie zamierzają okupować kraju. W maju poseł niemiecki zażądał usunięcia tych wojsk, a 1 lipca Moskwa ogłosiła Jurjewa wrogiem ludu, bo stanął po stronie aliantów. Z małej załogi portu wyrosła interwencja, w której kontyngent brytyjski na północy osiągnął 18 400 ludzi.",
+   "opisZrodla": "1) [Zapis rozmowy W. Lenina i J. Stalina z A. Jurjewem, 26 marca 1918, z przypisami wydawców, w: W. I. Lenin, Nieizwiestnyje dokumienty 1891–1922, ROSSPEN, 2017 (Elektronnaja bibliotieka istoriczeskich dokumientow)](https://docs.historyrussia.org/ru/nodes/30824); 2) [Papers Relating to the Foreign Relations of the United States, 1918, Russia, t. 2, Departament Stanu USA, 1932, s. 469–473](https://archive.org/details/ForeignRelations1918Russia2); 3) [War Office, Army. The Evacuation of North Russia, 1919 (Cmd. 818), HMSO, 1920, pismo wstępne, pkt 12](https://archive.org/details/armyevacuationof00greauoft); 4) [K. Tolley, Our Russian War of 1918–1919, „Proceedings” 95/2/792, U.S. Naval Institute, 1969](https://www.usni.org/magazines/proceedings/1969/february/our-russian-war-1918-1919)",
+   "opisUwagi": "Liczebność pierwszego oddziału: 150 (War Office, które datuje lądowanie na kwiecień), 170 (A. Sabow), „kilkuset” (attaché USA). Część autorów podaje 8–9 marca, a historiografia radziecka za początek interwencji uznawała desanty z czerwca i lipca."
+  },
+  {
+   "id": "zw53-1-2",
+   "typ": "znacznik",
+   "nr": "53.1.2",
+   "nazwa": "Alianci zajmują Archangielsk",
+   "data": "2 sierpnia 1918 r.",
+   "lat": 64.5461,
+   "lng": 40.5518,
+   "symbol": "desant",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Alianci"
+   ],
+   "opis": "2 sierpnia 1918 r. wojska alianckie zajęły Archangielsk, największy port północnej Rosji, niemal równocześnie z przewrotem przeciw bolszewikom. Alianci chcieli odtworzyć front przeciw Niemcom, zabezpieczyć składy broni i nawiązać łączność z Legionem Czechosłowackim. Dowodził brytyjski gen. Frederick Poole, który miał około 1500 ludzi, głównie Brytyjczyków i Francuzów. Radziecka załoga miasta liczyła około 600 żołnierzy, a część dowództwa sprzyjała przeciwnikom. Wyprawa opuściła Murmańsk 30 lipca, wcześniej niż planowano, bo spiskowcy kpt. Gieorgija Czaplina nie mogli dłużej czekać. 1 sierpnia krążownik „Attentive” i wodnosamoloty z okrętu „Nairana” uciszyły baterie na wyspie Mudjug u ujścia Dwiny. W nocy władze radzieckie odpłynęły w górę rzeki, a dwa lodołamacze zatopiono, by zagrodzić tor wodny. O czwartej rano 2 sierpnia spiskowcy opanowali miasto, a wieczorem mieszkańcy witali aliantów na nabrzeżu. Poole meldował o dwóch rannych Francuzach i około 30 jeńcach wziętych na Mudjugu. Powstał rząd dawnego rewolucjonisty Nikołaja Czajkowskiego, a Archangielsk pozostał bazą interwencji do września 1919 r.",
+   "opisZrodla": "1) [Naval and Military Despatches: North Russia Expeditionary Force 1918–1919 (meldunki gen. F. Poole’a i gen. E. Ironside’a), London Gazette, 6 kwietnia 1920, meldunek gen. Poole’a](https://archive.org/details/despatchesnorthrussiaef); 2) [K. Tolley, Our Russian War of 1918–1919, „Proceedings” 95/2/792, U.S. Naval Institute, 1969](https://www.usni.org/magazines/proceedings/1969/february/our-russian-war-1918-1919); 3) [Oktiabrskaja riewolucija i intierwiencyja na Siewierie, Archangielsk, 1927, s. 285–290](https://archive.org/details/B-001-017-717); 4) [N. E. Kakurin, Kak srażałas rewolucija, t. 1, Moskwa–Leningrad (Gosizdat), 1925, s. 230–232](https://archive.org/details/kakurin-n.-e.-kak-srazhalas-revoljuciya.-t.-i)",
+   "opisUwagi": "Liczebność sił: 1200 (A. Bisno), 1300 (K. Tolley), prawie 1500 (Poole). Datę 1 sierpnia podają źródła, które liczą od walki o Mudjug."
+  },
+  {
+   "id": "zw53-1-2a",
+   "typ": "ruch",
+   "nr": "53.1.2a",
+   "nazwa": "Alianci → wzdłuż Dwiny i kolei wołogodzkiej na południe",
+   "data": "sierpień–październik 1918 r.",
+   "pkt": [
+    [
+     64.546,
+     40.552
+    ],
+    [
+     64.228,
+     41.651
+    ],
+    [
+     63.472,
+     41.78
+    ],
+    [
+     62.858,
+     42.702
+    ],
+    [
+     62.109,
+     42.901
+    ]
+   ],
+   "kolor": "#00e5ff",
+   "rodzajRuchu": "natarcie",
+   "grubosc": 5,
+   "panstwa": [
+    "Alianci"
+   ],
+   "opis": "Od sierpnia do października 1918 r. wojska alianckie posuwały się z Archangielska na południe wzdłuż Dwiny Północnej i kolei wołogodzkiej. Gen. Frederick Poole chciał dojść do Wołogdy i Kotłasu, skąd liczył na połączenie z Legionem Czechosłowackim. Obiema kolumnami kierował brytyjski gen. Robert Finlayson, a szli w nich Brytyjczycy, Francuzi, Polacy, Rosjanie i Amerykanie. Kolumna kolejowa ppłk. Guarda zajęła 4 września stację Obozierską, ponad 100 km na południe od Archangielska. Kolumna rzeczna umocniła się w Bierezniku u ujścia Wagi, a potem przegnała radziecką flotyllę aż pod Dolną Tojmę. We wrześniu do walki weszło około 4600 Amerykanów, wśród nich 339. Pułk Piechoty, który część sił wysłał do Szenkurska nad Wagą. Poza torami i rzeką leżały lasy i bagna, więc żołnierze brodzili po pas w wodzie, a Rosjanie palili mosty i minowali Dwinę. Oddziały radzieckie stawiały coraz silniejszy opór i we wrześniu zatrzymały marsz trzech kolumn na Plesieck. W połowie października front kolejowy stanął na 445. wiorście, a na Dwinie alianci cofnęli się z Selca pod Tułgas. Zamiast marszu w głąb kraju zaczęła się zimowa obrona wysuniętych wiosek, bo rzeka zamarzła i odcięła dostawy.",
+   "opisZrodla": "1) [Naval and Military Despatches: North Russia Expeditionary Force 1918–1919 (meldunki gen. F. Poole’a i gen. E. Ironside’a), London Gazette, 6 kwietnia 1920, meldunek gen. Poole’a](https://archive.org/details/despatchesnorthrussiaef); 2) [J. R. Moore, H. H. Mead, L. E. Jahns, The History of the American Expedition Fighting the Bolsheviki: Campaigning in North Russia 1918–1919, Polar Bear Publishing, 1920 (Project Gutenberg), rozdz. III–V](https://www.gutenberg.org/ebooks/22523); 3) [A. Bisno, USS Olympia and the Russian Civil War: The Allied Intervention at Archangel and Murmansk in 1918, Naval History and Heritage Command, 2019](https://history.navy.mil/browse-by-topic/heritage/usn-lessons-learned/archangel-murmansk.html)",
+   "opisUwagi": "Trasa na mapie pokazuje skrzydło rzeczne. Kolumna kolejowa szła równolegle przez Obozierską w stronę Plesiecka."
+  },
+  {
+   "id": "zw53-1-3",
+   "typ": "znacznik",
+   "nr": "53.1.3",
+   "nazwa": "Bitwa pod Tułgasem",
+   "data": "11–14 listopada 1918 r.",
+   "lat": 62.6014,
+   "lng": 43.4909,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Rosja Radziecka"
+   ],
+   "opis": "Od 11 do 14 listopada 1918 r. oddziały Armii Czerwonej atakowały aliancką placówkę w Tułgasie nad Dwiną Północną. Bitwa zaczęła się w dniu rozejmu na froncie zachodnim, który nie objął północnej Rosji. Wioski broniło około 600 ludzi: kompania amerykańskiego 339. Pułku Piechoty, kompania Royal Scots i 57 kanadyjskich artylerzystów z dwoma działami. Dowodził kpt. Robert Boyd, a brytyjski gen. Robert Finlayson dzień wcześniej uznał obejście przez bagna za niemożliwe. O świcie czerwonoarmiści uderzyli od czoła, a około 600 innych po trzydniowym marszu przez las wyszło na tyły i zajęło szpital. Kanadyjczycy obrócili działa i z odległości około 50 metrów zatrzymali szturm szrapnelami. W kolejnych dniach dwie kanonierki i ciężkie działa rozbijały drewniane umocnienia, a obrońcy odparli próby przejścia przez most. 14 listopada Amerykanie obeszli przeciwnika lasem i wyparli go z górnej wioski, którą potem spalono. Alianci stracili około stu zabitych i rannych, a straty radzieckie oceniali na sto zabitych i więcej, w tym dowódcę Foukesa. Tułgas utrzymano, ale bitwa pokazała, że Rosjanie przeszli na północy do działań zaczepnych.",
+   "opisZrodla": "1) [[J. Cudahy], Archangel: The American War with Russia, by a Chronicler, A. C. McClurg, 1924, s. 140–158](https://archive.org/details/archangelamerica00bych); 2) [J. R. Moore, H. H. Mead, L. E. Jahns, The History of the American Expedition Fighting the Bolsheviki: Campaigning in North Russia 1918–1919, Polar Bear Publishing, 1920 (Project Gutenberg), rozdz. Winter Defense of Toulgas](https://www.gutenberg.org/ebooks/22523); 3) [J. L. Granatstein, Gunners on ice, „Legion Magazine”, 2020](https://legionmagazine.com/gunners-on-ice); 4) [E. M. Halliday, Where Ignorant Armies Clashed by Night, „American Heritage”, s. 4 wydania internetowego](https://www.americanheritage.com/where-ignorant-armies-clashed-night?page=4)",
+   "opisUwagi": "Opis opiera się na relacjach alianckich, a źródła radzieckiego o tej bitwie nie udało się otworzyć. Straty radzieckie: 60 zabitych i rannych (J. L. Granatstein), stu zabitych (J. Cudahy), 400 zabitych i rannych (J. Moore)."
+  },
+  {
+   "id": "zw53-1-5",
+   "typ": "znacznik",
+   "nr": "53.1.5",
+   "nazwa": "Brytyjska flota na Bałtyku",
+   "data": "grudzień 1918 r. – sierpień 1919 r.",
+   "lat": 60.3662,
+   "lng": 28.6061,
+   "symbol": "kotwica",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "Od grudnia 1918 r. do sierpnia 1919 r. brytyjska eskadra blokowała na Bałtyku radziecką flotę i wspierała Estonię oraz Łotwę. Po klęsce Niemiec oddziały radzieckie weszły do krajów bałtyckich, a rząd Estonii prosił Londyn o pomoc. Pierwszym zespołem dowodził kontradm. Edwyn Alexander-Sinclair, a od 6 stycznia 1919 r. zastąpił go kontradm. Walter Cowan. W drodze, na początku grudnia, krążownik „Cassandra” zatonął na minie i zginęło 11 marynarzy. 12 grudnia okręty przybyły do Rewla (dziś Tallinn), a potem ostrzelały wojska radzieckie pod Kundą. 26 i 27 grudnia zdobyły niszczyciele „Spartak” i „Awtroił”, na pierwszym z nich był komisarz Fiodor Raskolnikow, i oddały je Estonii. Późną wiosną Cowan przeniósł bazę do fińskiego Björkö (dziś Primorsk) i pilnował wyjścia z Zatoki Piotrogrodzkiej. W czerwcu niszczyciele radzieckie zatopiły okręt podwodny L-55, a kuter por. Augustusa Agara storpedował krążownik „Oleg”. Na wodach pełnych min przepadły też dwa trałowce, a 31 sierpnia okręt podwodny „Pantiera” zatopił niszczyciel „Vittoria”. Blokada osłoniła estońskie wybrzeże, a w całej kampanii do początku 1920 r. zginęło około 110 brytyjskich marynarzy i lotników.",
+   "opisZrodla": "1) [Meldunek kontradm. W. Cowana o działaniach na Bałtyku w 1919 r., London Gazette nr 31856, 9 kwietnia 1920](https://www.thegazette.co.uk/London/issue/31856/data.pdf); 2) [Grażdanskaja wojna. Bojewyje diejstwija na moriach, riecznych i oziornych sistiemach, t. II, cz. 1: Bałtijskij fłot, 1926, s. 125–135, 172–174 i 211](https://archive.org/details/grazhdanskajavojnaboevyedejstvijanamorj96); 3) [S. R. Dunn, artykuł na podstawie książki Battle in the Baltic (Seaforth, 2020), Deep Baltic, 2024](https://deepbaltic.com/?p=32831); 4) [Ministry of Defence, Royal Navy wrecks discovered in the Baltic, GOV.UK, 2010](https://www.gov.uk/government/news/royal-navy-wrecks-discovered-in-the-baltic)",
+   "opisUwagi": "Zabici: 107 marynarzy i 5 lotników (brytyjskie Ministerstwo Obrony), 118 (meldunek Cowana), 111 (radio estońskie ERR). Zatopienie „Vittorii” datuje się na 31 sierpnia lub 1 września, a L-55 według Cowana wpadł na minę."
+  },
+  {
+   "id": "zw53-1-5a",
+   "typ": "znacznik",
+   "nr": "53.1.5a",
+   "nazwa": "Rajd kutrów torpedowych na Kronsztad",
+   "data": "17–18 sierpnia 1919 r.",
+   "lat": 59.992,
+   "lng": 29.7762,
+   "symbol": "bitwa-morska",
+   "kolor": "#40c4ff",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "W nocy z 17 na 18 sierpnia 1919 r. brytyjskie kutry torpedowe zaatakowały okręty radzieckiej Floty Bałtyckiej w porcie Kronsztad. Kontradm. Walter Cowan chciał usunąć groźbę wypadu pancerników i osłonić skrzydło białych idących na Piotrogród. Osiem kutrów prowadził kmdr Claude Dobson, ale jeden odstał po drodze i do portu dotarło siedem. Redy strzegł niszczyciel „Gawriił”, a cele wskazały wcześniejsze zdjęcia lotnicze. Około czwartej rano samoloty zbombardowały port, dzięki czemu załogi dział ukryły się przed nalotem. Kutry weszły do basenu i trafiły torpedami okręt-bazę „Pamiat´ Azowa”, który zatonął, oraz pancernik „Andriej Pierwozwannyj”. „Gawriił” uniknął torpedy, zatopił ogniem trzy kutry, po czym jego szalupa wyłowiła dziewięciu Brytyjczyków. Brytyjczycy ogłosili zatopienie dwóch pancerników, ale szkody były mniejsze, niż sądzili po obejrzeniu zdjęć lotniczych. Zginęło 12 Brytyjczyków, a dziewięciu dostało się do niewoli, z której zwalniano ich w 1920 r. Dobson i por. Gordon Steele otrzymali Krzyże Wiktorii, a Cowan pisał, że większe okręty nie opuszczały już potem portu.",
+   "opisZrodla": "1) [Grażdanskaja wojna. Bojewyje diejstwija na moriach, riecznych i oziornych sistiemach, t. II, cz. 1: Bałtijskij fłot, 1926, s. 183–188](https://archive.org/details/grazhdanskajavojnaboevyedejstvijanamorj96); 2) [The National Archives, Britain’s secret war against the Soviets (blog archiwum)](https://blog.nationalarchives.gov.uk/britains-secret-war-soviets); 3) [G. Smith, Royal Navy in the Baltic 1919, Naval-History.Net, 2011](https://naval-history.net/WW1AreaBaltic1919.htm); 4) [Meldunek kontradm. W. Cowana o działaniach na Bałtyku w 1919 r., London Gazette nr 31856, 9 kwietnia 1920](https://www.thegazette.co.uk/London/issue/31856/data.pdf)",
+   "opisUwagi": "Źródła brytyjskie wymieniają też „Pietropawłowsk” wśród trafionych, a G. Smith podaje, że osiadł na płytkim dnie. Radziecki opis podaje tylko „Pamiat´ Azowa” i „Andrieja Pierwozwannego”."
+  },
+  {
+   "id": "zw53-1-4",
+   "typ": "znacznik",
+   "nr": "53.1.4",
+   "nazwa": "Bitwa pod Szenkurskiem",
+   "data": "19–25 stycznia 1919 r.",
+   "lat": 62.109,
+   "lng": 42.9006,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Rosja Radziecka"
+   ],
+   "opis": "Od 19 do 25 stycznia 1919 r. radziecka 6. Armia odebrała aliantom Szenkursk, najdalej wysunięte miasto na froncie północnym. Alianci trzymali je nad Wagą głównie z powodów politycznych, choć od Archangielska dzieliło je ponad 250 km. Aleksandr Samojło, dowódca 6. Armii, zaplanował okrążenie załogi natarciem z trzech stron. Obrońcami byli Amerykanie z 339. Pułku Piechoty kpt. Otto Odjarda, kanadyjscy artylerzyści i około 1200 Rosjan. 19 stycznia przy około 40 stopniach mrozu piechota w białych strojach uderzyła na Ust´-Padiengę, 24 km na południe od miasta. Z 47 Amerykanów z wysuniętego plutonu tylko siedmiu wróciło bez ran. Po kilku dniach walk resztki kompanii wycofały się do Szenkurska, który ostrzeliwały już ciężkie działa. W nocy z 24 na 25 stycznia około dwóch tysięcy żołnierzy i cywilów wymknęło się nieznaną przeciwnikowi leśną drogą. Zostawili wszystkie zapasy, a strona radziecka podała, że zdobyła 15 dział i 60 karabinów maszynowych. Front cofnął się do Kicy, około 100 km na północ, a gen. Edmund Ironside musiał prosić o posiłki.",
+   "opisZrodla": "1) [[J. Cudahy], Archangel: The American War with Russia, by a Chronicler, A. C. McClurg, 1924, s. 181–189](https://archive.org/details/archangelamerica00bych); 2) [J. R. Moore, H. H. Mead, L. E. Jahns, The History of the American Expedition Fighting the Bolsheviki: Campaigning in North Russia 1918–1919, Polar Bear Publishing, 1920 (Project Gutenberg), rozdz. Retreat from Shenkursk](https://www.gutenberg.org/ebooks/22523); 3) [P. Sittenauer, Lessons in Operational Art: An Analysis of the Allied Expeditionary Forces in North Russia, 1918–1919, U.S. Army Command and General Staff College, 2014 (DTIC ADA612155), s. 28](https://apps.dtic.mil/sti/citations/ADA612155); 4) [N. Griszczenko, Szenkurskaja opieracyja, „Rossijskaja gazieta”, 2021](https://rg.ru/2021/01/19/shenkurskaia-operaciia-kak-krasnaia-armiia-razbila-amerikancev-v-1919-godu.html)",
+   "opisUwagi": "J. Moore datuje rozkaz odwrotu na 23 stycznia, a E. M. Halliday wymarsz na wczesny ranek 25 stycznia. Zdobycz podaje strona radziecka."
+  },
+  {
+   "id": "zw53-1-6",
+   "typ": "ruch",
+   "nr": "53.1.6",
+   "nazwa": "Alianci → ewakuacja z Archangielska i Murmańska",
+   "data": "wrzesień–październik 1919 r.",
+   "pkt": [
+    [
+     62.858,
+     42.702
+    ],
+    [
+     64.546,
+     40.552
+    ],
+    [
+     67.151,
+     32.413
+    ],
+    [
+     68.968,
+     33.099
+    ]
+   ],
+   "kolor": "#00e5ff",
+   "rodzajRuchu": "ewakuacja-morska",
+   "grubosc": 5,
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "We wrześniu i październiku 1919 r. wojska brytyjskie i ich sojusznicy opuściły drogą morską Archangielsk i Murmańsk. Londyn chciał wyjść z północnej Rosji przed zimą, bo wojska Kołczaka cofały się i nadzieja na połączenie z nimi przepadła. Odwrotem kierował od 12 sierpnia gen. Henry Rawlinson, a w Archangielsku dowodził gen. Edmund Ironside. Amerykanie odpłynęli głównie w czerwcu, a ich ostatni okręt opuścił port 14 września. 12 września oddziały gen. Sadleira-Jacksona opuściły Troicę nad Dwiną i zeszły w dół rzeki. 23 września Brytyjczycy stali na wewnętrznej linii obrony, a 27 września ostatnie statki wyszły z Archangielska. W Murmańsku przed odejściem uderzono na wojska radzieckie przy jeziorze Onega, by nie przeszkadzały w odwrocie. 4 października Brytyjczycy byli już na północ od Kandałakszy, a 12 października opuścili Murmańsk. Od czerwca wywieziono 48 975 osób, w tym 6535 cywilów, a cała kampania kosztowała Brytyjczyków 327 zabitych. Gen. Jewgienij Miller odmówił przeniesienia swoich najlepszych oddziałów do Murmańska i został z białą armią w Archangielsku.",
+   "opisZrodla": "1) [War Office, Army. The Evacuation of North Russia, 1919 (Cmd. 818), HMSO, 1920, s. 17–19 i tabela końcowa](https://archive.org/details/armyevacuationof00greauoft); 2) [K. Tolley, Our Russian War of 1918–1919, „Proceedings” 95/2/792, U.S. Naval Institute, 1969](https://www.usni.org/magazines/proceedings/1969/february/our-russian-war-1918-1919); 3) [W. Barr, General Miller’s flight from Arkhangel’sk, February 1920, „Polar Record” 20/125, Cambridge University Press, 1980, s. 119–125 (streszczenie i pierwsza strona)](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S0032247400003120)",
+   "opisUwagi": "K. Tolley podaje koniec ewakuacji Archangielska 26 września, a raport War Office i W. Barr 27 września. Trasa na mapie łączy dwa osobne odwroty: dwiński i murmański."
+  },
+  {
+   "id": "zw53-1-7",
+   "typ": "ruch",
+   "nr": "53.1.7",
+   "nazwa": "Gen. Miller → z Archangielska do Norwegii",
+   "data": "19–26 lutego 1920 r.",
+   "pkt": [
+    [
+     64.546,
+     40.552
+    ],
+    [
+     70.371,
+     31.111
+    ],
+    [
+     70.663,
+     23.681
+    ],
+    [
+     69.649,
+     18.955
+    ]
+   ],
+   "kolor": "#cfd8dc",
+   "rodzajRuchu": "ewakuacja-morska",
+   "grubosc": 5,
+   "panstwa": [
+    "Biali"
+   ],
+   "opis": "Od 19 do 26 lutego 1920 r. gen. Jewgienij Miller, dowódca białych na północy Rosji, uciekł lodołamaczem z Archangielska do Norwegii. 8 lutego załamał się odcinek onieski, wojsko odmawiało walki, a 18 lutego rząd zebrał się na ostatnie posiedzenie. 19 lutego przed południem lodołamacz „Koźma Minin” ruszył przez lód i ciągnął przepełniony jacht „Jarosławna”. Na pokładach byli głównie oficerowie sztabowi, urzędnicy, ranni, duńscy ochotnicy i rodziny, a wielu chętnych zostało na brzegu. 20 lutego porzucono jacht, którego lód nie przepuszczał, a jego pasażerowie przeszli na lodołamacz. Nazajutrz zabrano ludzi z trzech statków unieruchomionych przez lód i brak węgla, w sumie płynęło około tysiąca osób. Tego dnia dogonił ich radziecki lodołamacz „Kanada”, ale po wymianie strzałów zawrócił. 24 lutego „Minin” minął Vardø, nazajutrz dotarł do Hammerfest, a 26 lutego do Tromsø. Oddziały radzieckie weszły do Archangielska 20 i 21 lutego bez walki, a pozostawieni żołnierze poddali się albo ruszyli na zachód, w stronę Murmańska. Ponad 600 uchodźców umieszczono w marcu w obozie pod Trondheim, a Miller wyjechał później do Paryża.",
+   "opisZrodla": "1) [M. Blinow, Siewiernaja armija i Obszczestwo siewierian, katalog obozów wojskowych i uchodźczych 1918–1955 (na podstawie wspomnień S. Dobrowolskiego i listów J. Millera), 2011–2013](https://paris1814.com/sever); 2) [O. M. Morozowa, T. I. Troszyna, Organy pieriechodnoj własti na zakluczitielnom etapie Grażdanskoj wojny, „Wiestnik SPbGU. Istorija” 2021, t. 66, z. 3](https://history-journal.spbu.ru/article/download/15651/10510/52811); 3) [February 1920 in the Arkhangelsk Gubernia: Chain Reaction of the “Bloodless Revolution” in Arkhangelsk, „Herald of an Archivist” 2021, nr 1, s. 259–274 (streszczenie)](https://www.sciencegate.app/document/10.28995/2073-0101-2021-1-259-274); 4) [K. Tolley, Our Russian War of 1918–1919, „Proceedings” 95/2/792, U.S. Naval Institute, 1969](https://www.usni.org/magazines/proceedings/1969/february/our-russian-war-1918-1919)",
+   "opisUwagi": "Lista miała 19–21 lutego, ale podróż do Norwegii trwała do 26 lutego. M. Blinow podaje około 1000 osób przy wyjściu z Morza Białego, a Miller w liście z Tromsø około 650, bo część przeszła na parowiec „Łomonosow”."
+  },
+  {
+   "id": "zw53-2-1",
+   "typ": "znacznik",
+   "nr": "53.2.1",
+   "nazwa": "Japończycy i Brytyjczycy lądują we Władywostoku",
+   "data": "5 kwietnia 1918 r.",
+   "lat": 43.1056,
+   "lng": 131.8735,
+   "symbol": "desant",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Japonia",
+    "Wielka Brytania"
+   ],
+   "opis": "5 kwietnia 1918 r. japońska i brytyjska piechota morska wylądowała we Władywostoku, rosyjskim porcie nad Oceanem Spokojnym. Od stycznia stały tam okręty japońskie, brytyjskie i amerykańskie, a w mieście rządziła rada delegatów. Pretekstem był napad z poprzedniego dnia, w którym uzbrojeni ludzie zastrzelili pracowników japońskiego biura. Rozkaz wydał adm. Hiroharu Kato, który ogłosił, że chroni tylko życie i mienie japońskich obywateli. O piątej rano zeszły na ląd dwie kompanie z dwóch japońskich krążowników i zaczęły patrolować ulice. Z brytyjskiego krążownika „Suffolk” wysadzono 50 ludzi, a następnego dnia Kato dosłał jeszcze 250 marynarzy. Amerykanie nie wzięli udziału w lądowaniu, a Waszyngton miał wcześniej zapewnienie, że takich kroków nie będzie bez zgody sojuszników. Rząd radziecki oskarżył Japonię o przygotowaną wcześniej próbę zajęcia Syberii i wezwał tamtejsze rady do oporu. Nie doszło jednak do walk, a rada utrzymała się we Władywostoku do końca czerwca, gdy obalili ją Czechosłowacy. Była to pierwsza akcja zbrojna Ententy na rosyjskim Dalekim Wschodzie, a wielkie siły lądowe Japonia wysłała dopiero w sierpniu.",
+   "opisZrodla": "1) [Papers Relating to the Foreign Relations of the United States, 1918, Russia, t. 2, Departament Stanu USA, 1932, s. 99–107 i 237](https://archive.org/details/ForeignRelations1918Russia2); 2) [Oświadczenie rządu radzieckiego z 5 kwietnia 1918, za: J. Kluczników, A. Sabanin, t. II, s. 137, Marxists Internet Archive](https://www.marxists.org/history/ussr/government/foreign-relations/1917-1918/1918/April/5.htm); 3) [H. K. Norton, The Far Eastern Republic of Siberia, George Allen & Unwin, 1923, s. 54–57](https://archive.org/details/fareasternrepubl00nort); 4) [B. Jegorow, artykuł o japońskiej interwencji w Rosji, Russia Beyond, 2022](https://www.rbth.com/history/334654-japanese-intervention-russia)",
+   "opisUwagi": "Ofiary napadu: jeden zabity i ranni (konsul USA), dwóch zabitych (rząd radziecki), trzech (Departament Stanu). Źródła nazywają Kato kontradmirałem albo wiceadmirałem."
+  },
+  {
+   "id": "zw53-2-2",
+   "typ": "ruch",
+   "nr": "53.2.2",
+   "nazwa": "Wojska USA, Japonii, Wielkiej Brytanii i Kanady → Władywostok",
+   "data": "sierpień 1918 r. – styczeń 1919 r.",
+   "pkt": [
+    [
+     22.278,
+     114.175
+    ],
+    [
+     43.106,
+     131.874
+    ],
+    [
+     43.805,
+     131.957
+    ],
+    [
+     48.462,
+     135.097
+    ]
+   ],
+   "kolor": "#00e5ff",
+   "rodzajRuchu": "przerzut",
+   "grubosc": 5,
+   "panstwa": [
+    "Alianci"
+   ],
+   "opis": "Od sierpnia 1918 r. do początku 1919 r. wojska Japonii, USA, Wielkiej Brytanii, Francji i Kanady przybywały drogą morską do Władywostoku. Rządy tych państw ogłosiły, że chcą pomóc Legionowi Czechosłowackiemu i pilnować składów wojennych. Naczelne dowództwo objął jako najstarszy stopniem japoński gen. Kikuzo Otani. Pierwszy przypłynął 3 sierpnia z Hongkongu brytyjski 25. Batalion Pułku Middlesex ppłk. Johna Warda. Po tygodniu wylądowały cztery kompanie Annamitów z armii francuskiej, a 12 sierpnia pierwszy batalion japoński. 16 sierpnia z Manili dotarł amerykański 27. Pułk Piechoty płk. Henry’ego Styera, a 26 października straż przednia Kanadyjczyków gen. Jamesa Elmsleya. Brytyjczycy i Japończycy wsparli Czechosłowaków na froncie ussuryjskim i oddziały radzieckie oddały Chabarowsk. Waszyngton proponował po 7 tys. żołnierzy z każdego państwa, ale Japonia wysłała 72,4 tys. ludzi, także do Mandżurii i nad Amur. Amerykanów było 8–9 tys., a Kanadyjczyków około 4,2 tys. i ci zaczęli wracać już w kwietniu 1919 r. Alianci opanowali kolej do Bajkału, lecz ich cele się rozeszły, a Japonia wspierała miejscowych atamanów.",
+   "opisZrodla": "1) [H. K. Norton, The Far Eastern Republic of Siberia, George Allen & Unwin, 1923, s. 76–79](https://archive.org/details/fareasternrepubl00nort); 2) [W. S. Graves, America’s Siberian Adventure 1918–1920, 1931, rozdz. II](https://archive.org/details/americas-siberian-adventure-1918-20); 3) [J. Boileau, Canadian Siberian Expeditionary Force, The Canadian Encyclopedia](https://thecanadianencyclopedia.ca/en/article/canadian-siberian-expeditionary-force); 4) [Papers Relating to the Foreign Relations of the United States, 1918, Russia, t. 2, Departament Stanu USA, 1932, s. 436](https://archive.org/details/ForeignRelations1918Russia2); 5) [J. Ward, With the „Die-Hards” in Siberia, George H. Doran, 1920, s. 17–21](https://archive.org/details/withdiehardsinsi00ward)",
+   "opisUwagi": "Trasa pokazuje drogę batalionu brytyjskiego, bo pozostałe wojska płynęły z Manili, Japonii, Kanady i San Francisco. H. Norton datuje przybycie pierwszych Amerykanów na 15 sierpnia, W. Graves na 16 sierpnia."
+  },
+  {
+   "id": "zw53-2-3",
+   "typ": "znacznik",
+   "nr": "53.2.3",
+   "nazwa": "Rządy atamana Siemionowa w Zabajkalu",
+   "data": "wrzesień 1918 r. – październik 1920 r.",
+   "lat": 52.0431,
+   "lng": 113.4917,
+   "symbol": "masakra",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Biali"
+   ],
+   "opis": "Od września 1918 r. do października 1920 r. ataman Grigorij Siemionow rządził z Czyty Zabajkalem, a jego oddziały dopuszczały się tam zbrodni. Czytę zajął z pomocą wojsk japońskich, które potem dostarczały mu pieniędzy i broni oraz osłaniały go przed przeciwnikami. Adm. Aleksandr Kołczak w grudniu 1918 r. usunął go ze wszystkich stanowisk, ale nie miał sił, by to wykonać, i w maju 1919 r. go przywrócił. Wyroki sądów polowych i samowolne egzekucje wykonywały jego wojska, w tym oddział z Makkawiejewa i załogi pociągów pancernych. Ginęli jeńcy, więźniowie polityczni, mieszkańcy wsi podejrzanych o pomoc partyzantom i ludzie rabowani na kolei. W sierpniu 1919 r. na stacji Adrianowka rozstrzelano pociąg jeńców, a źródła podają od 350 do ponad 1600 zabitych. Amerykański gen. William Graves przesyłał do Waszyngtonu relacje świadków, lecz Japonia nadal popierała atamana. Siemionow uciekł z Czyty samolotem w październiku 1920 r., a w 1946 r. przed sądem w Moskwie przyznał się do masowych rozstrzeliwań. Radziecki sąd mówił o około 6,5 tys. zabitych, a dokumenty z Makkawiejewa potwierdzają na razie 190 nazwisk i nie potwierdzają radzieckiej liczby 5 tys. Przemoc wzmocniła partyzantkę i sprawiła, że w 1920 r. ludność Zabajkala poparła Republikę Dalekiego Wschodu.",
+   "opisZrodla": "1) [A. Tieplakow, Tierror atamanow i intierwientow protiw krasnych partizan Sibiri i Dalniego Wostoka: mify i fakty, w: Aktualnyje woprosy fiłosofii, istorii i jurisprudiencyi, Nowosybirsk, 2016, s. 168–187](https://rusk.ru/st.php?idar=76859); 2) [W. S. Graves, America’s Siberian Adventure 1918–1920, 1931, rozdz. o Omsku i odwrocie](https://archive.org/details/americas-siberian-adventure-1918-20); 3) [H. K. Norton, The Far Eastern Republic of Siberia, George Allen & Unwin, 1923, s. 90–91 i 97–99](https://archive.org/details/fareasternrepubl00nort); 4) [A. Romanow, Osobyj mańczżurskij otriad atamana G. M. Siemionowa (autoreferat pracy doktorskiej), Irkuck, 2011](https://cheloveknauka.com/osobyy-manchzhurskiy-otryad-atamana-g-m-semenova-v-grazhdanskoy-voyne-v-zabaykalie-v-1918-1920-godah); 5) [Materiał o procesie G. Siemionowa w 1946 r. na podstawie akt i relacji „Gudka” z 28 sierpnia 1946, RAPSI, 2024](https://rapsinews.ru/historical_memory_publication/20240410/309802682.html)",
+   "opisUwagi": "A. Tieplakow uważa liczby radzieckie i relacje amerykańskie za zawyżone. W. Graves i H. Norton opisują terror jako masowy, a część autorów radzieckich pisała nawet o 30 tys. ofiar."
+  },
+  {
+   "id": "zw53-2-8",
+   "typ": "ruch",
+   "nr": "53.2.8",
+   "nazwa": "Legion Czechosłowacki → przez Władywostok do Europy",
+   "data": "grudzień 1919 r. – wrzesień 1920 r.",
+   "pkt": [
+    [
+     52.296,
+     104.291
+    ],
+    [
+     51.827,
+     107.6
+    ],
+    [
+     45.75,
+     126.65
+    ],
+    [
+     43.106,
+     131.874
+    ],
+    [
+     1.29,
+     103.85
+    ],
+    [
+     29.974,
+     32.526
+    ],
+    [
+     45.65,
+     13.777
+    ]
+   ],
+   "kolor": "#b0bec5",
+   "rodzajRuchu": "ewakuacja",
+   "grubosc": 4,
+   "panstwa": [
+    "Czechosłowacja"
+   ],
+   "opis": "Od grudnia 1919 r. do 2 września 1920 r. Legion Czechosłowacki wycofał się pociągami z Syberii do Władywostoku i odpłynął do Europy. Rząd w Pradze wydał rozkaz powrotu latem 1919 r., a po klęsce Kołczaka droga na wschód była jedynym wyjściem. Wojskiem dowodził gen. Jan Syrový, który w listopadzie nakazał przejąć pełną kontrolę nad koleją. Pociągi legionistów miały pierwszeństwo przed transportami białych, a w Niżnieudińsku zatrzymały pod koniec grudnia skład Kołczaka i pociąg ze złotem. 7 lutego 1920 r. na stacji Kujtun Czechosłowacy zawarli rozejm z armią radziecką i zgodzili się oddać jej złoto w zamian za przejazd. Ostatni ich pociąg opuścił Irkuck 1 marca, po czym jechał przez Zabajkale i Mandżurię. W styczniu i kwietniu dochodziło do starć z wojskami Siemionowa i Japończykami, którzy utrudniali ruch i naprawę lokomotyw. Z portu statki płynęły głównie przez Singapur i Kanał Sueski do Triestu, a inne przez Kanadę, USA lub Kanał Panamski. 2 września odpłynął „Heffron”, ostatni z 36 transportów, które od początku 1919 r. zabrały 67 730 osób, w tym 56 459 żołnierzy. Na przewóz rząd USA pożyczył Czechosłowacji 12 mln dolarów, a ostatni legioniści z Syberii dotarli do kraju 17 listopada 1920 r.",
+   "opisZrodla": "1) [Legionářský směr. Transporty, Speciál 1, red. M. Rak, Československá obec legionářská, 2020](https://www.csol.cz/wp-content/uploads/2022/08/LS_transporty_spec_2020.pdf); 2) [J. Vaculík, Repatriace válečných zajatců a legionářů z Ruska do ČSR po Velké válce, „Paginae historiae” 30/1, 2022, s. 149–161, s. 153–158](https://www.nacr.cz/wp-content/uploads/2024/03/PH_30_1_2022_Vaculik_149_161.pdf); 3) [J. W. Wołkow, Czechoslovak Legions (Russian Empire), 1914-1918-online, Freie Universität Berlin, 2014](https://encyclopedia.1914-1918-online.net/article/czechoslovak-legions-russian-empire/?format=pdf); 4) [The Czechoslovak Legions in World War I, praca magisterska, Marine Corps University, 2012, s. 30 i 45–46](https://archive.org/details/DTIC_ADA601118); 5) [W. S. Graves, America’s Siberian Adventure 1918–1920, 1931, rozdz. o odwrocie](https://archive.org/details/americas-siberian-adventure-1918-20)",
+   "opisUwagi": "J. Wołkow podaje ponad 56 tys. żołnierzy, 6 tys. cywilów oraz 2 tys. kobiet i dzieci. Czeskie zestawienia mówią o 67 730 osobach."
+  },
+  {
+   "id": "zw53-2-4",
+   "typ": "znacznik",
+   "nr": "53.2.4",
+   "nazwa": "Walki i masowa przemoc w Nikołajewsku nad Amurem",
+   "data": "marzec–czerwiec 1920 r.",
+   "lat": 53.1466,
+   "lng": 140.7229,
+   "symbol": "masakra",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Partyzanci czerwoni"
+   ],
+   "opis": "Od marca do czerwca 1920 r. partyzanci Jakowa Triapicyna zabili w Nikołajewsku nad Amurem tysiące mieszkańców i całą japońską załogę. Po klęsce Kołczaka około trzech tysięcy partyzantów obległo miasto, a 28 lutego weszło do niego na mocy układu z Japończykami. O represjach decydowali Triapicyn, który działał w imieniu władzy radzieckiej, i jego szefowa sztabu Nina Lebiediewa. Pierwszych aresztowanych białych zabito 8 i 9 marca, a trzy dni później Japończycy, od których zażądano broni, uderzyli na sztab partyzantów. Po kilku dniach walk japońską załogę rozbito, a partyzanci zabijali też japońskich cywilów i około 600 Rosjan. Pod koniec maja, przed przybyciem japońskiej odsieczy, stracono około 130 jeńców i w trzy dni około trzech tysięcy mieszkańców. Miasto spalono, a Japończycy, którzy weszli 3 czerwca, zastali ruiny. W lipcu sami partyzanci osądzili Triapicyna, Lebiediewą i ich wspólników w wiosce Kerbi i ich rozstrzelali. Rząd Japonii ogłosił śmierć 350 cywilów i 306 żołnierzy, a liczbę wszystkich ofiar szacowano w ZSRR na około sześć tysięcy. Tokio uznało zbrodnię za powód, by zająć północny Sachalin i dłużej utrzymywać wojska w Rosji.",
+   "opisZrodla": "1) [M. Aronowa, Kak krasnyje partizany unicztożyli Nikołajewsk-na-Amurie, Radio Swoboda, 2024](https://www.svoboda.org/a/kak-krasnye-partizany-unichtozhili-nikolaevsk-na-amure-i-ego-zhiteley/32856663.html); 2) [H. K. Norton, The Far Eastern Republic of Siberia, George Allen & Unwin, 1923, s. 118–121](https://archive.org/details/fareasternrepubl00nort); 3) [Japanese Intervention in the Russian Far East, Specjalna Delegacja Republiki Dalekiego Wschodu, Waszyngton, 1922, s. 30–34](https://archive.org/details/japaneseinterve00respgoog); 4) [Papers Relating to the Foreign Relations of the United States, 1920, t. III, dok. 567 i 577, Departament Stanu USA](https://history.state.gov/historicaldocuments/frus1920v03/d577); 5) [W. Bołdyriew, Diriektorija. Kołczak. Intierwienty, Nowonikołajewsk (Sibkrajizdat), 1925, s. 367](https://archive.org/details/direktoriiakolch00bold)",
+   "opisUwagi": "Według Republiki Dalekiego Wschodu Japończycy złamali 12 marca rozejm, a według Tokio napadli ich bolszewicy. H. Norton datuje pożar na 27 maja i egzekucję przywódców na 25 lipca, M. Aronowa na 1 czerwca i 9 lipca."
+  },
+  {
+   "id": "zw53-2-5",
+   "typ": "znacznik",
+   "nr": "53.2.5",
+   "nazwa": "Ostatni żołnierze USA opuszczają Władywostok",
+   "data": "1 kwietnia 1920 r.",
+   "lat": 43.1056,
+   "lng": 131.8735,
+   "symbol": "odwrot",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "USA"
+   ],
+   "opis": "1 kwietnia 1920 r. ostatni żołnierze Amerykańskich Sił Ekspedycyjnych na Syberii odpłynęli z Władywostoku. Oddziały te od września 1918 r. strzegły składów wojennych oraz odcinków kolei koło Władywostoku i nad Bajkałem. Prezydent Woodrow Wilson ogłosił ich wycofanie 12 stycznia 1920 r., gdy front białych się rozpadł, a w Senacie protestowano przeciw wojnie bez zgody Kongresu. Dowodził nimi gen. William Graves, który trzymał się zakazu mieszania się w rosyjskie spory i nie wspierał Kołczaka. Dwa dni przed komunikatem pociąg pancerny Siemionowa ostrzelał amerykański posterunek w Posolskiej, a Amerykanie go zdobyli. Pierwszy transport odpłynął 17 stycznia, a ostatni zabrał Gravesa statkiem „Great Northern” do Manili. Przed odjazdem generał przyjął parady oddziału rosyjskiego i japońskiego, a japońska orkiestra zagrała na nabrzeżu. Tokio ogłosiło dzień wcześniej, że jego wojska zostaną, bo muszą chronić swoich obywateli, Koreę i Mandżurię. Łącznie przez Syberię przeszło około 8–9 tys. Amerykanów, a w Kraju Nadmorskim zostało kilkadziesiąt tysięcy Japończyków. Trzy dni po odpłynięciu statku Japończycy zaatakowali rosyjskie garnizony w całym kraju.",
+   "opisZrodla": "1) [W. S. Graves, America’s Siberian Adventure 1918–1920, 1931, rozdz. końcowe](https://archive.org/details/americas-siberian-adventure-1918-20); 2) [H. K. Norton, The Far Eastern Republic of Siberia, George Allen & Unwin, 1923, s. 105](https://archive.org/details/fareasternrepubl00nort); 3) [Japanese Intervention in the Russian Far East, Specjalna Delegacja Republiki Dalekiego Wschodu, Waszyngton, 1922, s. 35–36](https://archive.org/details/japaneseinterve00respgoog); 4) [P. Dunscomb, Siberian Intervention 1918–1922, 1914-1918-online, Freie Universität Berlin, 2018](https://encyclopedia.1914-1918-online.net/article/siberian-intervention-1918-1922/?format=pdf); 5) [G. B. Smith, artykuł o wojskach USA w Rosji, „Prologue”, National Archives, 2002](https://www.archives.gov/publications/prologue/2002/winter/us-army-in-russia)",
+   "opisUwagi": "G. B. Smith pisze o wyjeździe w marcu 1920 r., a W. Graves, który dowodził, i P. Dunscomb podają 1 kwietnia."
+  },
+  {
+   "id": "zw53-2-6",
+   "typ": "znacznik",
+   "nr": "53.2.6",
+   "nazwa": "Japoński atak na garnizony w Kraju Nadmorskim",
+   "data": "4–6 kwietnia 1920 r.",
+   "lat": 48.462,
+   "lng": 135.0971,
+   "symbol": "tlum",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Japonia"
+   ],
+   "opis": "Od 4 do 6 kwietnia 1920 r. wojska japońskie zaatakowały rosyjskie garnizony we Władywostoku, Chabarowsku i innych miastach Kraju Nadmorskiego. Od stycznia rządził tam tymczasowy rząd ziemski, w którym duży wpływ mieli bolszewicy, a po odejściu Amerykanów Japończycy zostali najsilniejsi. Dowodził nimi gen. Oi, który twierdził, że Rosjanie pierwsi strzelali do japońskich patroli. Rosyjskim wojskiem kierowała Rada Wojskowa, a jeden z jej członków, Siergiej Łazo, kazał nie stawiać oporu. Wieczorem 4 kwietnia obie strony uzgodniły układ, a kilka godzin później Japończycy obsadzili dworzec i ostrzelali siedzibę rządu. 5 kwietnia rozbroili załogę Nikolska Ussuryjskiego, a w Chabarowsku ostrzelali z dział i karabinów maszynowych centrum pełne ludzi. Łazo i dwaj jego towarzysze, Sibircew i Łucki, zostali aresztowani, a według rosyjskich relacji wydano ich białym, którzy ich zabili. 29 kwietnia Rosjanie podpisali układ, który zakazał im trzymania wojska w pasie 30 kilometrów od japońskich posterunków i kolei. We Władywostoku zginęło około 30 osób, w Chabarowsku około 600 według H. Nortona, a rosyjski historyk J. Cypkin ocenia wszystkie ofiary na ponad 7 tys. Atak nie obalił rządu, ale na wiele miesięcy opóźnił połączenie wybrzeża z Republiką Dalekiego Wschodu.",
+   "opisZrodla": "1) [H. K. Norton, The Far Eastern Republic of Siberia, George Allen & Unwin, 1923, s. 113–118](https://archive.org/details/fareasternrepubl00nort); 2) [W. Bołdyriew, Diriektorija. Kołczak. Intierwienty, Nowonikołajewsk (Sibkrajizdat), 1925, s. 330–335](https://archive.org/details/direktoriiakolch00bold); 3) [Japanese Intervention in the Russian Far East, Specjalna Delegacja Republiki Dalekiego Wschodu, Waszyngton, 1922, s. 37–41](https://archive.org/details/japaneseinterve00respgoog); 4) [Dalniewostocznyj Cze Giewara (Siergiej Łazo), „Dalnij Wostok” (dv.land), Rambler, 2020](https://weekend.rambler.ru/other/43969074-dalnevostochnyy-che-gevara/); 5) [J. Cypkin, komentarz historyczny do wystawy zdjęć z Chabarowska z kwietnia 1920, ROSFOTO i Muzeum im. Grodekowa](https://rosphoto.org/?p=53095)",
+   "opisUwagi": "Japońskie ministerstwo wojny podało, że walki zaczęli Rosjanie, a rząd we Władywostoku i H. Norton temu zaprzeczają. Liczby ofiar bardzo się różnią."
+  },
+  {
+   "id": "zw53-2-7",
+   "typ": "znacznik",
+   "nr": "53.2.7",
+   "nazwa": "Powstanie Republiki Dalekiego Wschodu",
+   "data": "6 kwietnia 1920 r.",
+   "lat": 51.8265,
+   "lng": 107.5998,
+   "symbol": "flaga",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Republika Dalekiego Wschodu"
+   ],
+   "opis": "6 kwietnia 1920 r. zjazd delegatów w Wierchnieudińsku (dziś Ułan Ude) ogłosił powstanie niepodległej Republiki Dalekiego Wschodu. Moskwa chciała utworzyć między sobą a wojskami japońskimi państwo buforowe, by uniknąć wojny na wschodzie. Zadanie dostał bolszewik Aleksandr Krasnoszczokow, który 7 marca przybył do miasta zdobytego właśnie przez partyzantów. Około 400 delegatów z Zabajkala i uchodźców z Amuru obradowało przez tydzień, a wielu wolało przyłączenie do Rosji Radzieckiej. Krasnoszczokow napisał deklarację po angielsku i dopiero potem przełożył ją na rosyjski. Obiecywała demokratyczny rząd i wolności obywatelskie w Zabajkalu, obwodzie amurskim, Kraju Nadmorskim i na Sachalinie. Następnego dnia powstał rząd tymczasowy z Krasnoszczokowem na czele, a jego armią dowodził gen. Eiche. Rosja Radziecka uznała nowe państwo 14 maja, natomiast Japończycy osłaniali atamana Siemionowa i dwa razy nie dopuścili republikanów do Czyty. Republika panowała początkowo nad pasem ziemi po obu stronach miasta, a połączenie z wybrzeżem opóźnił japoński atak z tych samych dni. Państwo prowadziło własną dyplomację, choć kierowali nim komuniści, i w listopadzie 1922 r. weszło w skład Rosji Radzieckiej.",
+   "opisZrodla": "1) [H. K. Norton, The Far Eastern Republic of Siberia, George Allen & Unwin, 1923, s. 134–140](https://archive.org/details/fareasternrepubl00nort); 2) [A Short Outline of the History of the Far Eastern Republic, Specjalna Delegacja Republiki Dalekiego Wschodu, Waszyngton, 1922, s. 14–17](https://archive.org/details/shortoutlineofhi00dalniala); 3) [B. Jegorow, artykuł o japońskiej interwencji w Rosji, Russia Beyond, 2022](https://www.rbth.com/history/334654-japanese-intervention-russia); 4) [P. Dunscomb, Siberian Intervention 1918–1922, 1914-1918-online, Freie Universität Berlin, 2018](https://encyclopedia.1914-1918-online.net/article/siberian-intervention-1918-1922/?format=pdf)"
+  },
+  {
+   "id": "zw53-3-1",
+   "typ": "znacznik",
+   "nr": "53.3.1",
+   "nazwa": "Rząd w Aszchabadzie i brytyjska misja Mallesona",
+   "data": "lipiec 1918 r. – kwiecień 1919 r.",
+   "lat": 37.95,
+   "lng": 58.3833,
+   "symbol": "rzad",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Rząd Zakaspijski",
+    "Wielka Brytania"
+   ],
+   "opis": "Od lipca 1918 r. do kwietnia 1919 r. antybolszewicki rząd w Aszchabadzie walczył o Zakaspię z pomocą brytyjskiej misji gen. Wilfreda Mallesona. 12 lipca kolejarze w Kizył-Arwacie (dziś Serdar) zabili szefa Czeki Frołowa, który przedtem kazał rozstrzeliwać przywódców robotniczych w Aszchabadzie. Dwa dni później powstał Komitet Wykonawczy na czele z eserowcem F. Funtikowem, który także rozstrzeliwał przeciwników bez sądu. Malleson rezydował w Meszhedzie w Persji i miał powstrzymywać wpływy Niemiec i Turcji na drodze do Indii. 19 sierpnia parafowano układ, w którym Brytyjczycy obiecali broń, pieniądze i oddziały, a Aszchabad udostępnił kolej i port w Krasnowodsku (dziś Turkmenbaszy). 28 sierpnia indyjscy żołnierze 19. Pułku Pendżabskiego pomogli odeprzeć pod Kaachką wojska Taszkenckiej Rady. W październiku rozbili je pod Duszakiem, tracąc 47 zabitych i 139 rannych, a 1 listopada sojusznicy zajęli Merw (dziś Mary). Na przełomie roku, po demonstracjach w Aszchabadzie, Funtikow stracił władzę i nowy komitet zdominował szef policji Druszkin. W lutym 1919 r. Londyn nakazał odwrót, a ostatni z około 950 żołnierzy brytyjskich i indyjskich opuścili Aszchabad w kwietniu. Armia Czerwona wkroczyła do miasta w lipcu, a na początku 1920 r. zajęła Krasnowodsk i całą Zakaspię.",
+   "opisZrodla": "1) [C. H. Ellis, The British “Intervention” in Transcaspia 1918–1919, University of California Press, 1963, s. 26–28, 42–44, 76–80 i 155–157](https://archive.org/details/britishintervent002569mbp); 2) [M. Sargent, British Military Involvement in Transcaspia (1918–1919), Conflict Studies Research Centre, 2004, s. 9–22 i 31–34](https://www.files.ethz.ch/isn/87659/04_apr.pdf); 3) [Journal of the Central Asian Society, t. 5–9, 1918–1922, relacja o misjach brytyjskich w Turkiestanie](https://archive.org/details/jourcentralasiansoc1918vol5to9)",
+   "opisUwagi": "C. Ellis, uczestnik misji, datuje wyjazd ostatnich oddziałów na 1 kwietnia, M. Sargent na 14 kwietnia 1919 r. Oba główne opracowania są brytyjskie."
+  },
+  {
+   "id": "zw53-3-2",
+   "typ": "znacznik",
+   "nr": "53.3.2",
+   "nazwa": "Brytyjczycy w Baku (Dunsterforce)",
+   "data": "4 sierpnia – 14 września 1918 r.",
+   "lat": 40.3777,
+   "lng": 49.892,
+   "symbol": "tarcza",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "Od 4 sierpnia do 14 września 1918 r. brytyjski oddział zwany Dunsterforce bronił Baku przed wojskami osmańskimi. Pod koniec lipca radę bakińskich bolszewików zastąpiła Dyktatura Centrokaspijska, która od razu poprosiła Brytyjczyków o pomoc. Miasto i pola naftowe atakowała Kaukaska Armia Islamu Nuriego Paszy, złożona z dwóch osmańskich dywizji i oddziałów azerbejdżańskich. Gen. Lionel Dunsterville przywiózł z perskiego portu Enzeli około tysiąca żołnierzy, a miejscowe wojsko, głównie Ormianie i Rosjanie, liczyło kilka tysięcy ludzi. Pierwszą grupę przyprowadził 4 sierpnia płk Stokes, a sam Dunsterville przypłynął 17 sierpnia parowcem „President Kruger”. 26 sierpnia Turcy zdobyli Brudny Wulkan na północ od miasta, a pod koniec miesiąca wzgórze Binagadi. 14 września przed świtem przełamali linię pod Wilczą Bramą i dotarli nad miasto, więc Dunsterville zarządził ewakuację. Mimo sprzeciwu dyktatury statki z żołnierzami i rannymi odpłynęły nocą do Enzeli, a nazajutrz wojska osmańskie i azerbejdżańskie wkroczyły do Baku. Brytyjczycy stracili ostatniego dnia 180 ludzi, a w całej obronie co najmniej 330 zabitych, rannych i zaginionych. Po wejściu napastników zamordowano tysiące ormiańskich mieszkańców, a Imperium Osmańskie utrzymało miasto tylko do swojej kapitulacji jesienią.",
+   "opisZrodla": "1) [L. C. Dunsterville, The Adventures of Dunsterforce, Edward Arnold, 1920, rozdz. XII–XVII, s. 261–312](https://archive.org/details/adventuresofduns00dunsrich); 2) [L. R. Missen, The History of the 7th (Service) Battalion Prince of Wales’s North Staffordshire Regiment 1914–1919, s. 89–120](https://archive.org/details/7thbattnorthstaffordshirereg); 3) [A. Bati, 1918 – Azerbaijan at War, Visions of Azerbaijan](http://www.visions.az/en/news/686/ecbd8399/); 4) [A. Vagnini, Great War in Transcaucasia: From Ottoman Occupation to the Treaty of Kars, „Mediterranean Journal of Social Sciences” 3(2), 2012, s. 93–102, s. 93–102](https://www.richtmann.org/journal/index.php/mjss/article/download/11004/10617/41866); 5) [C. H. Ellis, The British “Intervention” in Transcaspia 1918–1919, University of California Press, 1963, s. 57–58](https://archive.org/details/britishintervent002569mbp)",
+   "opisUwagi": "A. Vagnini ocenia rdzeń Armii Islamu na 14–25 tys. ludzi, a turecki dezerter podał Brytyjczykom około 10 tys. Liczby zabitych Ormian źródła nie ustalają, mówią o „kilku” lub „wielu tysiącach”."
+  },
+  {
+   "id": "zw53-3-3",
+   "typ": "znacznik",
+   "nr": "53.3.3",
+   "nazwa": "Rozstrzelanie dwudziestu sześciu komisarzy bakińskich",
+   "data": "20 września 1918 r.",
+   "lat": 39.35,
+   "lng": 55,
+   "symbol": "masakra",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Rząd Zakaspijski"
+   ],
+   "opis": "W nocy na 20 września 1918 r. przy linii kolejowej z Krasnowodska (dziś Turkmenbaszy) do Aszchabadu rozstrzelano bez sądu 26 działaczy zwanych komisarzami bakińskimi. Po upadku Baku chcieli dopłynąć parowcem „Turkmen” do Astrachania, ale statek zawinął do Krasnowodska, gdzie ich aresztowano. O ich losie zdecydował zakaspijski rząd eserowców w Aszchabadzie, a polecenie wydał według C. Ellisa jego szef F. Funtikow. Wykonał je komendant Krasnowodska Kuhn ze swoimi ludźmi, którym pomagali wysłannicy Aszchabadu. Zginęli przywódca bakińskiej Rady Komisarzy Ludowych Stiepan Szaumian, jej członkowie, dowódcy oddziałów i osoby ujęte razem z nimi. Więźniom powiedziano, że jadą do Aszchabadu, po czym pociąg zatrzymano na pustyni przy 207. wiorście. Sprawę ujawnił w 1919 r. eserowski dziennikarz Wadim Czajkin, a Moskwa oskarżyła o zbrodnię gen. Mallesona i kpt. Teague’a-Jonesa. Londyn temu zaprzeczył, natomiast Funtikowa sąd radziecki skazał w Baku na śmierć i w maju 1926 r. go stracono. Liczbę 26 zabitych podają zgodnie strona radziecka i brytyjska, choć nie wszyscy należeli do władz Baku. W ZSRR rozstrzelani zostali bohaterami rewolucji, a w 2009 r. władze Azerbejdżanu rozebrały ich pomnik i przeniosły szczątki na cmentarz.",
+   "opisZrodla": "1) [C. H. Ellis, The British “Intervention” in Transcaspia 1918–1919, University of California Press, 1963, s. 58–64](https://archive.org/details/britishintervent002569mbp); 2) [N. Smirnow, Dieło ob ubijstwie bakinskich komissarow, w: Nieotwratimoje wozmiezdije (wersja radziecka)](http://militera.lib.ru/h/sb_neotvratimoe_vozmezdie/04.html); 3) [J. I. Czyrwa, Bakynśka komuna w konteksti nacionalno-wyzwolnych zmahań w Zakawkazzi 1918 r., s. 28–37, Krzyworoski Państwowy Uniwersytet Pedagogiczny, s. 28–36](https://elibrary.kdpu.edu.ua/bitstream/123456789/9997/1/%d0%a7%d0%b8%d1%80%d0%b2%d0%b0%20%d1%81.28-37.pdf); 4) [J. Stalin, artykuł o rozstrzelaniu komisarzy bakińskich, „Izwiestija” nr 85, 23 kwietnia 1919 (stanowisko radzieckie)](https://www.marxists.org/russkij/stalin/t4/shooting_baku_comrades.htm); 5) [M. Sargent, British Military Involvement in Transcaspia (1918–1919), Conflict Studies Research Centre, 2004, s. 20](https://www.files.ethz.ch/isn/87659/04_apr.pdf)",
+   "opisUwagi": "Według wersji radzieckiej wyrok uzgodniono z Mallesonem i Teague’em-Jonesem. Według wersji brytyjskiej Malleson chciał wziąć więźniów jako zakładników do Indii i o egzekucji dowiedział się po fakcie."
+  },
+  {
+   "id": "zw53-3-4",
+   "typ": "znacznik",
+   "nr": "53.3.4",
+   "nazwa": "Francuzi lądują w Odessie",
+   "data": "17–18 grudnia 1918 r.",
+   "lat": 46.4857,
+   "lng": 30.7438,
+   "symbol": "desant",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Francja"
+   ],
+   "opis": "17 i 18 grudnia 1918 r. w Odessie nad Morzem Czarnym wylądowały pierwsze oddziały francuskiej 156. Dywizji. Po kapitulacji Niemiec wojska państw centralnych wychodziły z Ukrainy, a Francja chciała przejąć porty i powstrzymać bolszewików. Desantem dowodził gen. Borius, a operacjami w Rumunii i na Ukrainie kierował gen. Henri Berthelot. Miasto zajmowały od tygodnia wojska Dyrektoriatu Ukraińskiej Republiki Ludowej Symona Petlury, które odmówiły jego oddania. W wydzielonej strefie pod francuską flagą schronił się oddział rosyjskich ochotników gen. Griszyna-Ałmazowa. Generał zaproponował Boriusowi, że sam oczyści miasto, by Francuzi nie musieli go zdobywać. 18 grudnia po dziesięciu godzinach walk ulicznych Ukraińcy, których było do 4 tys., wycofali się na przedmieścia. Griszyn-Ałmazow został gubernatorem wojskowym, jednak prawdziwa władza zależała od francuskiego dowództwa. Straty ochotników wyniosły według gen. Antona Denikina do 150 ludzi, a strat ukraińskich źródła nie podają. Francuzi rozszerzyli potem strefę na Chersoń i Mikołajów, ale spór z Denikinem i Ukraińcami oraz niechęć żołnierzy do walki osłabiały wyprawę.",
+   "opisZrodla": "1) [A. I. Denikin i in., Francuzy w Odiessie. Iz biełych miemuarow, red. P. Szczegolew, Krasnaja Gazieta, 1928, s. 21–24 i 59–60](https://archive.org/details/frantsuzyvodesse58); 2) [I. D. Stefanidis, Fighting in a Foreign Land: High Politics and Human Experience during the Greek Campaign in Southern Ukraine, 1919, „Balkan Studies” 55, 2022–2023, s. 96–98](https://www.imxa.gr/files/bsfiles/55/4_Ioannis%20Stefanidis.pdf); 3) [S. Pywowarow, 105 years ago, Odesa became a French province for one hundred days, Babel, 2023](https://babel.ua/en/texts/74304-105-years-ago-odesa-became-a-french-province-for-one-hundred-days-the-french-wanted-to-put-an-end-to-the-bolsheviks-but-they-quickly-got-confused-about-who-fought-whom-and-why-history-in-archival-phot); 4) [S. Ferreira, Odessa 1918–1919 : l’expédition française tourne au fiasco, Le Diplomate, 2024](https://lediplomate.media/2024/04/odessa-1918-1919-lexpedition-francaise-tourne-au-fiasco/sylvain-ferreira/monde/)",
+   "opisUwagi": "S. Pywowarow pisze o 15 tys. Francuzów w Odessie pod koniec grudnia, S. Ferreira o około 3 tys. na początku 1919 r. Opis walk opiera się głównie na wspomnieniach A. Denikina."
+  },
+  {
+   "id": "zw53-3-5",
+   "typ": "znacznik",
+   "nr": "53.3.5",
+   "nazwa": "Francuska i grecka ewakuacja Odessy",
+   "data": "2–7 kwietnia 1919 r.",
+   "lat": 46.4857,
+   "lng": 30.7438,
+   "symbol": "odwrot",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Francja",
+    "Grecja"
+   ],
+   "opis": "Od 2 do 7 kwietnia 1919 r. wojska francuskie i greckie w pośpiechu opuściły Odessę, do której weszły oddziały radzieckie. W marcu ataman Nykyfor Hryhorjew, walczący już po stronie bolszewików, wyparł aliantów z Chersonia i zajął Mikołajów. Gen. Franchet d’Espèrey uznał położenie za beznadziejne, a premier Francji Georges Clemenceau zgodził się na odwrót. Dowódca w Odessie gen. Philippe d’Anselme ogłosił rozkaz 2 kwietnia i dał na ewakuację 48 godzin. W mieście wybuchła panika, bo statków brakowało, a marynarze handlowi strajkowali. Wyjechało około 30 tys. cywilów, a wielu uchodźców zostało na nabrzeżach albo ruszyło pieszo ku Rumunii. Greckie jednostki osłaniały odwrót i około 15 tys. ludzi przeszło przez Dniestr do Besarabii. W marszu do Besarabii poszła też sześciotysięczna rosyjska brygada gen. Timanowskiego, której Francuzi odmówili pieniędzy. Według gen. Antona Denikina do miasta weszło tylko około 2 tys. czerwonych, a alianci porzucili w nim ogromne zapasy. Upadek Odessy przekreślił francuskie plany na południu Rosji i pod koniec miesiąca alianci opuścili również Sewastopol.",
+   "opisZrodla": "1) [A. I. Denikin i in., Francuzy w Odiessie. Iz biełych miemuarow, red. P. Szczegolew, Krasnaja Gazieta, 1928, s. 59–60 i 71–73](https://archive.org/details/frantsuzyvodesse58); 2) [I. D. Stefanidis, Fighting in a Foreign Land: High Politics and Human Experience during the Greek Campaign in Southern Ukraine, 1919, „Balkan Studies” 55, 2022–2023, s. 116–117](https://www.imxa.gr/files/bsfiles/55/4_Ioannis%20Stefanidis.pdf); 3) [S. Ferreira, Odessa 1918–1919 : l’expédition française tourne au fiasco, Le Diplomate, 2024](https://lediplomate.media/2024/04/odessa-1918-1919-lexpedition-francaise-tourne-au-fiasco/sylvain-ferreira/monde/); 4) [S. Pywowarow, 105 years ago, Odesa became a French province for one hundred days, Babel, 2023](https://babel.ua/en/texts/74304-105-years-ago-odesa-became-a-french-province-for-one-hundred-days-the-french-wanted-to-put-an-end-to-the-bolsheviks-but-they-quickly-got-confused-about-who-fought-whom-and-why-history-in-archival-phot)",
+   "opisUwagi": "Wejście oddziałów Hryhorjewa S. Pywowarow datuje na 6 kwietnia, a S. Ferreira na 7 kwietnia. Rozkaz odwrotu nosi datę 1 albo 2 kwietnia."
+  },
+  {
+   "id": "zw53-3-6",
+   "typ": "znacznik",
+   "nr": "53.3.6",
+   "nazwa": "Bunt na francuskiej flocie na Morzu Czarnym",
+   "data": "16–29 kwietnia 1919 r.",
+   "lat": 44.608,
+   "lng": 33.5213,
+   "symbol": "tlum",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Francja"
+   ],
+   "opis": "Od 16 do 29 kwietnia 1919 r. na okrętach francuskiej floty na Morzu Czarnym wybuchały bunty marynarzy. Załogi czekały na demobilizację, skarżyły się na jedzenie i uważały, że Francja nie jest w stanie wojny z Rosjanami. 16 kwietnia w rumuńskim Gałaczu aresztowano mechanika André Marty’ego, który planował opanować niszczyciel „Protet”. Na pancerniku „France” w Sewastopolu marynarze odmówili 19 kwietnia ładowania węgla w święta i uwolnili aresztowanych kolegów. Następnego dnia wciągnęli czerwoną flagę na „France” i „Jean Bart”, a wiceadm. Amet usłyszał żądanie powrotu do kraju. Marynarze poszli potem z mieszkańcami w pochodzie przez Sewastopol, do którego strzelali greccy żołnierze i część francuskiego patrolu. Zginęło według greckich danych pięcioro cywilów i trzech francuskich marynarzy. Pod koniec miesiąca zbuntował się krążownik „Waldeck-Rousseau” koło Odessy, a dowództwo zaczęło wycofywać okręty z Morza Czarnego. Sądy wojenne skazały uczestników na kary do 20 lat ciężkich robót, a w lipcu 1922 r. objęła ich amnestia. Francuska Partia Komunistyczna uczyniła z Marty’ego przywódcę buntu, choć w czasie głównych wydarzeń siedział on już w areszcie.",
+   "opisZrodla": "1) [T. Jossifort, The Black Sea Revolt, „Revolutionary History” 8/2, 2002](https://www.marxists.org/history/etol/revhist/backiss/vol8/no2/blacksea.html); 2) [A. Marty, The Epic of the Black Sea Revolt, Workers Library Publishers, 1941 (relacja uczestnika), s. 28–46](https://core.ac.uk/download/329163074.pdf); 3) [I. D. Stefanidis, Fighting in a Foreign Land: High Politics and Human Experience during the Greek Campaign in Southern Ukraine, 1919, „Balkan Studies” 55, 2022–2023, s. 119–120](https://www.imxa.gr/files/bsfiles/55/4_Ioannis%20Stefanidis.pdf); 4) [N. Heath, The Black Sea Mutiny: the Marty Myth and the Role of the Anarchists, libcom.org, 2011](https://libcom.org/history/black-sea-mutiny-marty-myth-role-anarchists); 5) [S. Ferreira, Odessa 1918–1919 : l’expédition française tourne au fiasco, Le Diplomate, 2024](https://lediplomate.media/2024/04/odessa-1918-1919-lexpedition-francaise-tourne-au-fiasco/sylvain-ferreira/monde/); 6) [1919. Un Noiséen, mutin de la mer Noire, Noisy-le-Sec Histoire(s), 2014](http://www.noisylesec-histoire.fr/2014/12/1919-un-noiseen-mutin-de-la-mer-noire/)",
+   "opisUwagi": "T. Jossifort pisze o bardzo wielu zabitych, S. Ferreira o jednym marynarzu. I. Stefanidis datuje strzały na 19 kwietnia, pozostali na 20 kwietnia."
+  },
+  {
+   "id": "zw53-3-7",
+   "typ": "znacznik",
+   "nr": "53.3.7",
+   "nazwa": "Alianci znoszą blokadę Rosji Radzieckiej",
+   "data": "16 stycznia 1920 r.",
+   "lat": 48.8566,
+   "lng": 2.3522,
+   "symbol": "stol",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Wielka Brytania",
+    "Francja",
+    "Włochy"
+   ],
+   "opis": "16 stycznia 1920 r. Rada Najwyższa mocarstw sprzymierzonych zgodziła się w Paryżu na wymianę towarów z Rosją, co w praktyce kończyło blokadę. Alianci ograniczali handel z bolszewikami od końca 1917 r., a w październiku 1919 r. blokadę zaostrzyli, lecz armie białych właśnie przegrywały. W posiedzeniu brali udział premierzy Wielkiej Brytanii David Lloyd George, Francji Georges Clemenceau i Włoch Francesco Nitti. Projekt przygotowali eksperci pod kierunkiem Brytyjczyka Wise’a, a wcześniej wysłuchano Aleksandra Berkenheima z rosyjskiej spółdzielczości. Handel miał się odbywać przez spółdzielnie, które sprowadzałyby odzież, leki i maszyny rolnicze w zamian za zboże i len. Komunikat zastrzegał, że polityka aliantów wobec rządu radzieckiego się nie zmienia. Przedstawiciele USA i Japonii odłożyli zgodę do czasu otrzymania instrukcji, a Włodzimierz Lenin nazwał decyzję faktem o wielkim znaczeniu międzynarodowym. Do Europy wyruszyła potem delegacja handlowa Leonida Krasina, a spółdzielnie okazały się narzędziem państwa radzieckiego. Eksperci liczyli na co najmniej milion ton rosyjskiego zboża i chcieli z góry finansować do jednej czwartej wartości kontraktów. Był to wstęp do brytyjsko-radzieckiej umowy handlowej z marca 1921 r., która formalnie otworzyła Rosji Radzieckiej drogę do handlu z Zachodem.",
+   "opisZrodla": "1) [Papers Relating to the Foreign Relations of the United States, The Paris Peace Conference, 1919, t. 9, dok. 45: protokół z 16 stycznia 1920, Departament Stanu USA](https://history.state.gov/historicaldocuments/frus1919Parisv09/d45); 2) [S. W. Karpienko, artykuł o brytyjskich dokumentach dyplomatycznych z 1920 r., „Istorija i archiwy” 2020, nr 2, s. 73–102, s. 73–102](https://documentation.rsuh.ru/jour/article/download/207/208); 3) [W. I. Lenin, Report on the Work of the All-Russia Central Executive Committee, 2 lutego 1920, Collected Works, t. 30, s. 315–336, s. 315–336](https://www.marxists.org/archive/lenin/works/1920/feb/02.htm); 4) [W. Grinkiewicz, Kak sto let nazad Rossija borolaś s zapadnymi sankcyjami i pobiediła, „Profil”, 2022](https://profile.ru/?p=1045702); 5) [P. F. Stickland, War, Trade & Diplomacy: Re-assessing Britain’s Entry into Relations with Soviet Russia, praca, York St John University, 2023, s. 11–19](https://ray.yorksj.ac.uk/id/eprint/8529/1/WAR,%20TRADE%20AND%20DIPLOMACY%20-%20RE-ASSESSING%20BRITAINS%20ENTRY%20INTO%20RELATIONS%20WITH%20SOVIET%20RUSSIA.pdf)",
+   "opisUwagi": "Komunikat nie używa słowa „blokada”. D. Lloyd George twierdził na posiedzeniu, że żadnej blokady już nie ma, a W. Lenin i ówczesna prasa pisali o jej zniesieniu."
+  }
+ ],
+ "kroki": [
+  {
+   "typ": "kamera",
+   "srodek": [
+    53.8,
+    80.8
+   ],
+   "zoom": 3.9,
+   "lot": 0,
+   "kalendarz": false
+  },
+  {
+   "typ": "plansza",
+   "styl": "czolowka",
+   "autor": "Zimna wojna · Rosja · rozdział 9",
+   "tytul": "Interwencja państw obcych",
+   "podtytul": "",
+   "tekst": "Dawni sojusznicy Rosji wysyłają wojska na jej krańce. Chcą chronić magazyny i pomóc białym, ale nie chcą nowej wielkiej wojny.",
+   "rozdzial": "Wstęp",
+   "kalendarz": false,
+   "wazna": true,
+   "en": {
+    "autor": "Cold War · Russia · chapter 9",
+    "tytul": "Foreign Intervention",
+    "podtytul": "",
+    "tekst": "Russia's former allies send troops to its edges. They want to protect stores and help the Whites, but they do not want another great war.",
+    "rozdzial": "Introduction"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "wwi-ober-ost2-1918",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "rosja-polnoc-1918",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "rosja-wschod-1918",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Północ Rosji i Bałtyk",
+   "podtytul": "1918–1920",
+   "tekst": "Alianci walczą w śniegu pod Archangielskiem i na Bałtyku.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "zima",
+   "en": {
+    "tytul": "Northern Russia and the Baltic",
+    "podtytul": "1918–1920",
+    "tekst": "The Allies fight in the snow near Arkhangelsk and on the Baltic."
+   }
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    65.9,
+    35.8
+   ],
+   "zoom": 5.2,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw53-1-1",
+   "tekst": "Brytyjska piechota morska schodzi na ląd w Murmańsku. Miejscowa rada zgadza się na jej obecność.",
+   "kalendarz": "6 marca 1918",
+   "zoom": 6.1,
+   "portret": "studio/kroniki/media/portret-os-lew-trocki.jpg",
+   "portretPodpis": "Lew Trocki, komisarz spraw zagranicznych",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Leon_Trotsky_(3x4_cropped).jpg",
+   "en": {
+    "tytul": "The British land in Murmansk",
+    "tekst": "British marines go ashore in Murmansk. The local soviet agrees to their presence.",
+    "portretPodpis": "Leon Trotsky, commissar for foreign affairs"
+   },
+   "odglosy": "morze",
+   "snieg": true
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/The_North_Russian_Expeditionary_Force%2C_1919._Q69417.jpg?width=1280",
+   "tytul": "Polacy na dalekiej północy",
+   "podpis": "Oficerowie polscy, brytyjscy i francuscy oglądają polski oddział, 1919 r.",
+   "zrodlo": "American official photographer · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:The_North_Russian_Expeditionary_Force,_1919._Q69417.jpg",
+   "en": {
+    "tytul": "Poles in the far north",
+    "podpis": "Polish, British and French officers inspect a Polish detachment, 1919."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw53-1-2",
+   "tekst": "Spiskowcy obalają władze radzieckie w Archangielsku. Tego samego dnia lądują alianci.",
+   "kalendarz": "2 sierpnia 1918",
+   "zoom": 6.1,
+   "wazna": true,
+   "en": {
+    "tytul": "The Allies occupy Arkhangelsk",
+    "tekst": "Conspirators overthrow Soviet rule in Arkhangelsk. The same day the Allies land.",
+    "notatka": "Ask: is a landing with the consent of some locals help or an invasion?"
+   },
+   "snieg": false,
+   "notatka": "Zapytaj: czy lądowanie za zgodą części miejscowych to pomoc, czy inwazja?"
+  },
+  {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Dowódcy",
+   "podtytul": "1918–1920",
+   "kolumny": [
+    {
+     "nazwa": "Interwencja na północy",
+     "flaga": "gb",
+     "wiersze": [
+      "Archangielsk | Frederick Poole, potem Edmund Ironside",
+      "Murmańsk | Charles Maynard",
+      "Rosjanie | Jewgienij Miller"
+     ]
+    },
+    {
+     "nazwa": "Interwencja na Syberii",
+     "flaga": "jp",
+     "wiersze": [
+      "Japończycy | Kikuzō Ōtani",
+      "Amerykanie | William Graves",
+      "Brytyjczycy i Kanadyjczycy | James Elmsley",
+      "Zabajkale | Grigorij Siemionow"
+     ]
+    }
+   ],
+   "zrodlo": "Wikipedia, składy dowództw w hasłach o bitwach i armiach",
+   "kalendarz": false,
+   "wazna": true,
+   "en": {
+    "tytul": "Commanders",
+    "podtytul": "1918–1920",
+    "zrodlo": "Wikipedia, commanders listed in the articles on the battles and armies",
+    "kolumny": [
+     {
+      "nazwa": "Intervention in the north",
+      "wiersze": [
+       "Arkhangelsk | Frederick Poole, then Edmund Ironside",
+       "Murmansk | Charles Maynard",
+       "Russians | Yevgeny Miller"
+      ]
+     },
+     {
+      "nazwa": "Intervention in Siberia",
+      "wiersze": [
+       "The Japanese | Kikuzō Ōtani",
+       "The Americans | William Graves",
+       "British and Canadians | James Elmsley",
+       "Transbaikalia | Grigory Semyonov"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw53-1-2a",
+   "tekst": "Alianci idą wzdłuż Dwiny i torów na południe. Bagna, lasy i opór zatrzymują ich przed zimą.",
+   "kalendarz": "sierpień–październik 1918",
+   "kamera": true,
+   "zoom": 6.9,
+   "zeton": "helm",
+   "en": {
+    "tytul": "The Allies → south along the Dvina and the Vologda railway",
+    "tekst": "The Allies advance south along the Dvina and the railway. Swamps, forests and resistance stop them before winter."
+   },
+   "odglosy": "front"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Bolprisoners.jpg?width=1280",
+   "tytul": "Jeńcy w Archangielsku",
+   "podpis": "Bolszewicy pod strażą Amerykanów, 1918 r.",
+   "zrodlo": "Ray Mentzer (atominfo@aol.com) · Wikimedia Commons, GPL",
+   "link": "https://commons.wikimedia.org/wiki/File:Bolprisoners.jpg",
+   "en": {
+    "tytul": "Prisoners in Arkhangelsk",
+    "podpis": "Bolsheviks under American guard, 1918."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw53-1-3",
+   "tekst": "W dniu rozejmu na Zachodzie czerwonoarmiści atakują Tułgas od czoła i od tyłu.",
+   "kalendarz": "11–14 listopada 1918",
+   "zoom": 6.9,
+   "ostrzal": "artyleria",
+   "en": {
+    "tytul": "The Battle of Tulgas",
+    "tekst": "On the day of the armistice in the West, Red Army men attack Tulgas from the front and the rear."
+   },
+   "snieg": true
+  },
+  {
+   "typ": "pytanie",
+   "pytanie": "Na Zachodzie zawarto rozejm. Co robią alianccy żołnierze pod Tułgasem?",
+   "odpowiedzi": [
+    "Wracają do domów",
+    "Świętują z czerwonoarmistami",
+    "Walczą dalej"
+   ],
+   "poprawna": 2,
+   "wyjasnienie": "Tego samego dnia odpierają atak. Wielu pyta, po co tu jeszcze są.",
+   "kalendarz": false,
+   "en": {
+    "pytanie": "An armistice has been signed in the West. What do the Allied soldiers at Tulgas do?",
+    "odpowiedzi": [
+     "They go home",
+     "They celebrate with the Red Army men",
+     "They go on fighting"
+    ],
+    "wyjasnienie": "The same day they beat off an attack. Many ask why they are still there."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw53-1-5",
+   "tekst": "Brytyjska eskadra zamyka radziecką flotę pod Piotrogrodem i osłania wybrzeże Estonii.",
+   "kalendarz": "grudzień 1918",
+   "kamera": true,
+   "zoom": 6.1,
+   "en": {
+    "tytul": "The British fleet in the Baltic",
+    "tekst": "A British squadron locks up the Soviet fleet near Petrograd and shields the coast of Estonia."
+   },
+   "snieg": false,
+   "odglosy": "morze"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw53-1-5a",
+   "tekst": "Siedem kutrów wpada nocą do Kronsztadu. Trafiają pancernik i okręt-bazę, tracą trzy łodzie.",
+   "kalendarz": "17–18 sierpnia 1919",
+   "zoom": 6.1,
+   "en": {
+    "tytul": "The torpedo boat raid on Kronstadt",
+    "tekst": "Seven boats burst into Kronstadt at night. They hit a battleship and a depot ship and lose three boats."
+   },
+   "efekt": "wybuch"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Inglise_laevastik_Koporje_lahes.jpg?width=1280",
+   "tytul": "Brytyjskie okręty w Zatoce Koporskiej",
+   "podpis": "Ostrzał baterii na brzegu, październik 1919 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Inglise_laevastik_Koporje_lahes.jpg",
+   "en": {
+    "tytul": "British ships in Koporye Bay",
+    "podpis": "Shelling a battery on the shore, October 1919."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw53-1-4",
+   "tekst": "6. Armia okrąża Szenkursk. Alianci uciekają nocą leśną drogą i zostawiają zapasy.",
+   "kalendarz": "19–25 stycznia 1919",
+   "zoom": 6.1,
+   "en": {
+    "tytul": "The Battle of Shenkursk",
+    "tekst": "The 6th Army surrounds Shenkursk. The Allies escape at night along a forest road and leave their supplies behind."
+   },
+   "snieg": true,
+   "okrazenie": {
+    "promien": 10
+   },
+   "odglosy": "wiatr"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw53-1-6",
+   "tekst": "Ostatni Brytyjczycy odpływają z Archangielska i Murmańska. Biali gen. Millera zostają sami.",
+   "kalendarz": "wrzesień–październik 1919",
+   "kamera": "sledz",
+   "zoom": 5.4,
+   "zeton": "okret",
+   "daty": [
+    {
+     "data": "23 września 1919",
+     "miejsce": "Archangielsk",
+     "gdzie": [
+      64.546,
+      40.552
+     ]
+    },
+    {
+     "data": "4 października 1919",
+     "miejsce": "Kandałaksza",
+     "gdzie": [
+      67.151,
+      32.413
+     ]
+    }
+   ],
+   "portret": "studio/kroniki/media/portret-os-jewgienij-miller.jpg",
+   "portretPodpis": "Jewgienij Miller, gen., dowódca białych na północy",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Evgenij_Miller.jpg",
+   "en": {
+    "tytul": "The Allies → evacuation from Arkhangelsk and Murmansk",
+    "tekst": "The last British troops sail from Arkhangelsk and Murmansk. Gen. Miller's Whites are left alone.",
+    "daty": [
+     {
+      "miejsce": "Arkhangelsk"
+     },
+     {
+      "miejsce": "Kandalaksha"
+     }
+    ],
+    "portretPodpis": "Yevgeny Miller, general, commander of the Whites in the north"
+   },
+   "snieg": false
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw53-1-7",
+   "tekst": "Gen. Miller ucieka lodołamaczem z Archangielska. Pościg „Kanady” kończy się wymianą strzałów.",
+   "kalendarz": "19–26 lutego 1920",
+   "kamera": true,
+   "zoom": 5.1,
+   "daty": [
+    {
+     "data": "24 lutego 1920",
+     "miejsce": "Vardø",
+     "gdzie": [
+      70.371,
+      31.111
+     ]
+    },
+    {
+     "data": "25 lutego 1920",
+     "miejsce": "Hammerfest",
+     "gdzie": [
+      70.663,
+      23.681
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "Gen. Miller → from Arkhangelsk to Norway",
+    "tekst": "Gen. Miller escapes from Arkhangelsk on an icebreaker. The chase by the “Kanada” ends in an exchange of fire.",
+    "daty": [
+     {
+      "miejsce": "Vardø"
+     },
+     {
+      "miejsce": "Hammerfest"
+     }
+    ],
+    "licznik": {
+     "przed": "over",
+     "opis": "refugees go to a camp in Norway"
+    }
+   },
+   "snieg": true,
+   "licznik": {
+    "przed": "ponad",
+    "do": 600,
+    "opis": "uchodźców trafia do obozu w Norwegii"
+   },
+   "odglosy": "morze"
+  },
+  {
+   "typ": "wyczysc",
+   "zostawObszary": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Daleki Wschód i Syberia",
+   "podtytul": "1918–1920",
+   "tekst": "Do Władywostoku płyną Japończycy, Amerykanie, Brytyjczycy i Kanadyjczycy.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "napiecie",
+   "en": {
+    "tytul": "The Far East and Siberia",
+    "podtytul": "1918–1920",
+    "tekst": "Japanese, Americans, British and Canadians sail to Vladivostok."
+   },
+   "snieg": false
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    41,
+    119.5
+   ],
+   "zoom": 4.5,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw53-2-1",
+   "tekst": "Japońska i brytyjska piechota morska schodzi na ląd we Władywostoku. Walk nie ma.",
+   "kalendarz": "5 kwietnia 1918",
+   "zoom": 5.4,
+   "wazna": true,
+   "en": {
+    "tytul": "The Japanese and British land in Vladivostok",
+    "tekst": "Japanese and British marines go ashore in Vladivostok. There is no fighting."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw53-2-2",
+   "tekst": "Brytyjczycy, Francuzi, Japończycy i Amerykanie schodzą na ląd we Władywostoku.",
+   "kalendarz": "sierpień 1918",
+   "zoom": 4.5,
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "3 sierpnia 1918",
+     "miejsce": "Władywostok",
+     "gdzie": [
+      43.106,
+      131.874
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "Troops of the USA, Japan, Britain and Canada → Vladivostok",
+    "tekst": "British, French, Japanese and American troops go ashore in Vladivostok.",
+    "notatka": "Show on the map the distance from Vladivostok to Moscow.",
+    "daty": [
+     {
+      "miejsce": "Vladivostok"
+     }
+    ]
+   },
+   "notatka": "Pokaż na mapie odległość z Władywostoku do Moskwy."
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/American_troops_in_Vladivostok_1918_HD-SN-99-02013.JPEG?width=1280",
+   "tytul": "Amerykańscy żołnierze we Władywostoku",
+   "podpis": "Przemarsz przed siedzibą sztabu Czechosłowaków, sierpień 1918 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:American_troops_in_Vladivostok_1918_HD-SN-99-02013.JPEG",
+   "en": {
+    "tytul": "American soldiers in Vladivostok",
+    "podpis": "A march past the Czechoslovak headquarters, August 1918."
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/American_soldiers_from_the_31st_Infantry_marching_near_Vladivostok_Russia_April_27_1919.jpg?width=1280",
+   "tytul": "Marsz pod Władywostokiem",
+   "podpis": "Amerykanie z 31. Pułku Piechoty, 1919 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:American_soldiers_from_the_31st_Infantry_marching_near_Vladivostok_Russia_April_27_1919.jpg",
+   "en": {
+    "tytul": "A march near Vladivostok",
+    "podpis": "Americans of the 31st Infantry Regiment, 1919."
+   }
+  },
+  {
+   "typ": "porownanie",
+   "zrodlo": "reczne",
+   "tytul": "Obcy żołnierze na Syberii",
+   "podtytul": "1918–1920",
+   "strony": [
+    {
+     "nazwa": "Japonia",
+     "kolor": "#4a90e2"
+    },
+    {
+     "nazwa": "Stany Zjednoczone",
+     "kolor": "#e5534b"
+    }
+   ],
+   "wiersze": [
+    {
+     "nazwa": "Żołnierze",
+     "a": "70 000",
+     "b": "8 763",
+     "jednostka": ""
+    }
+   ],
+   "zrodloOpis": "Wikipedia, „Siberian intervention”",
+   "czas": 10,
+   "kalendarz": false,
+   "en": {
+    "tytul": "Foreign soldiers in Siberia",
+    "strony": [
+     {
+      "nazwa": "Japan"
+     },
+     {
+      "nazwa": "United States"
+     }
+    ],
+    "wiersze": [
+     {
+      "nazwa": "Soldiers"
+     }
+    ],
+    "zrodloOpis": "Wikipedia, “Siberian intervention”"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw53-2-3",
+   "tekst": "Ataman Siemionow rządzi Zabajkalem z japońską pomocą. Jego oddziały rozstrzeliwują jeńców.",
+   "kalendarz": "wrzesień 1918",
+   "zoom": 5.4,
+   "portret": "studio/kroniki/media/portret-os-grigorij-siemionow.jpg",
+   "portretPodpis": "Grigorij Siemionow, ataman zabajkalski",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Ataman_semenov.jpg",
+   "en": {
+    "tytul": "Ataman Semyonov's rule in Transbaikalia",
+    "tekst": "Ataman Semyonov rules Transbaikalia with Japanese help. His units shoot prisoners.",
+    "portretPodpis": "Grigory Semyonov, ataman of Transbaikalia"
+   },
+   "efekt": "karabin"
+  },
+  {
+   "typ": "plansza",
+   "styl": "cytat",
+   "tekst": "Na pierwszy rzut oka widać, że wszyscy tu nie ufają wszystkim innym.",
+   "autor": "James Elmsley",
+   "funkcja": "dowódca wojsk brytyjskich i kanadyjskich na Syberii, list do ministra",
+   "data": "1918 r.",
+   "zrodlo": "za: S. Beattie, 1957 (Wikipedia, „Siberian intervention”); tłumaczenie własne",
+   "kalendarz": false,
+   "en": {
+    "tekst": "At first glance one assumes that everyone distrusts everyone else.",
+    "autor": "James Elmsley",
+    "funkcja": "commander of British and Canadian forces in Siberia, letter to a minister",
+    "zrodlo": "quoted in S. Beattie, 1957 (Wikipedia, “Siberian intervention”)"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw53-2-8",
+   "tekst": "Legion Czechosłowacki jedzie do Władywostoku i wsiada na statki. Ostatni odpływa „Heffron”.",
+   "kalendarz": "grudzień 1919",
+   "kamera": "sledz",
+   "zoom": 2.4,
+   "zeton": "walizka",
+   "daty": [
+    {
+     "data": "2 września 1920",
+     "miejsce": "Władywostok",
+     "gdzie": [
+      43.106,
+      131.874
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "The Czechoslovak Legion → through Vladivostok to Europe",
+    "tekst": "The Czechoslovak Legion travels to Vladivostok and boards ships. The last to sail is the “Heffron”.",
+    "daty": [
+     {
+      "miejsce": "Vladivostok"
+     }
+    ]
+   },
+   "efekt": "pociag"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw53-2-4",
+   "tekst": "Partyzanci Triapicyna mordują mieszkańców i Japończyków, a potem palą Nikołajewsk.",
+   "kalendarz": "marzec 1920",
+   "kamera": true,
+   "zoom": 5.4,
+   "en": {
+    "tytul": "Fighting and mass violence in Nikolayevsk-on-Amur",
+    "tekst": "Triapitsyn's partisans murder residents and Japanese, then burn down Nikolayevsk."
+   },
+   "muzyka": "zalobna"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Nikolayevsk_Incident-3.jpg?width=1280",
+   "tytul": "Ruiny Nikołajewska",
+   "podpis": "Miasto spalone wiosną 1920 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Nikolayevsk_Incident-3.jpg",
+   "en": {
+    "tytul": "The ruins of Nikolayevsk",
+    "podpis": "The town burned down in spring 1920."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw53-2-5",
+   "tekst": "Ostatni Amerykanie odpływają z Władywostoku. Na nabrzeżu gra japońska orkiestra.",
+   "kalendarz": "1 kwietnia 1920",
+   "kamera": true,
+   "zoom": 5.4,
+   "portret": "studio/kroniki/media/portret-os-woodrow-wilson.jpg",
+   "portretPodpis": "Woodrow Wilson, prezydent USA",
+   "portretZrodlo": "Harris & Ewing, photographer · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:President_Woodrow_Wilson_Harris_%26_Ewing_(3x4_cropped_b).jpg",
+   "en": {
+    "tytul": "The last US soldiers leave Vladivostok",
+    "tekst": "The last Americans sail from Vladivostok. A Japanese band plays on the quay.",
+    "portretPodpis": "Woodrow Wilson, US president"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw53-2-6",
+   "tekst": "Kilka godzin po uzgodnieniu układu Japończycy atakują rosyjskie garnizony.",
+   "kalendarz": "4–6 kwietnia 1920",
+   "zoom": 5.4,
+   "odglosy": "tlum",
+   "en": {
+    "tytul": "The Japanese attack on garrisons in the Maritime Province",
+    "tekst": "A few hours after an agreement is reached the Japanese attack Russian garrisons."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw53-2-7",
+   "tekst": "Zjazd w Wierchnieudińsku ogłasza nowe państwo: bufor między Rosją Radziecką a Japonią.",
+   "kalendarz": "6 kwietnia 1920",
+   "kamera": true,
+   "zoom": 4.9,
+   "en": {
+    "tytul": "The Far Eastern Republic is created",
+    "tekst": "A congress in Verkhneudinsk proclaims a new state: a buffer between Soviet Russia and Japan."
+   }
+  },
+  {
+   "typ": "wyczysc",
+   "zostawObszary": true
+  },
+  {
+   "typ": "rok",
+   "rok": 1919,
+   "tlo": 1919
+  },
+  {
+   "typ": "obiekt",
+   "id": "nadrenia-1919",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "fiume-1919",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "wwi-adriatyk-1919",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "tur-konstantynopol-1919",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "tur-smyrna-1919",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "tur-cylicja-1919",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "irak-3-1919",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "syr-oeta-1919",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "persja-1919",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "rosja-polnoc-1919",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "rosja-wschod-1919",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "dodekanez-okupacja-1919",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-338-1919",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "cypr-2-1919",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "fr-615-1919",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "fr-616-1919",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "fr-600-1919",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "es-602-1919",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-750-1919",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-sikkim-1919",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "pt-goa-1919",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Południe: Morze Czarne, Kaukaz i Azja Środkowa",
+   "podtytul": "1918–1920",
+   "tekst": "Francuzi w Odessie, Brytyjczycy w Baku. Żołnierze chcą do domu.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "okupacja",
+   "en": {
+    "tytul": "The south: the Black Sea, the Caucasus and Central Asia",
+    "podtytul": "1918–1920",
+    "tekst": "The French are in Odessa, the British in Baku. The soldiers want to go home."
+   }
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    42.9,
+    42.9
+   ],
+   "zoom": 5.9,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw53-3-1",
+   "tekst": "Kolejarze obalają władzę bolszewików w Aszchabadzie. Nowy rząd prosi o pomoc Brytyjczyków.",
+   "kalendarz": "lipiec 1918",
+   "zoom": 5.9,
+   "portret": "studio/kroniki/media/portret-os-wilfrid-malleson.jpg",
+   "portretPodpis": "Wilfred Malleson, gen., szef misji brytyjskiej",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Malleson-i-413x600.jpg",
+   "en": {
+    "tytul": "The government in Ashgabat and the British Malleson mission",
+    "tekst": "Railwaymen overthrow Bolshevik rule in Ashgabat. The new government asks the British for help.",
+    "portretPodpis": "Wilfred Malleson, general, head of the British mission"
+   },
+   "efekt": "pociag"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw53-3-2",
+   "tekst": "Tysiąc Brytyjczyków pomaga bronić Baku i jego ropy przed armią Nuriego Paszy.",
+   "kalendarz": "4 sierpnia – 14 września 1918",
+   "zoom": 6.4,
+   "portret": "studio/kroniki/media/portret-os-lionel-dunsterville.jpg",
+   "portretPodpis": "Lionel Dunsterville, gen., dowódca Dunsterforce",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:LCDunsterville.jpg",
+   "en": {
+    "tytul": "The British in Baku (Dunsterforce)",
+    "tekst": "A thousand British soldiers help defend Baku and its oil against Nuri Pasha's army.",
+    "portretPodpis": "Lionel Dunsterville, general, commander of Dunsterforce"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw53-3-3",
+   "tekst": "Pociąg z więźniami staje na pustyni. Bez sądu ginie 26 bakińskich działaczy.",
+   "kalendarz": "20 września 1918",
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The shooting of the twenty-six Baku commissars",
+    "tekst": "A train with prisoners stops in the desert. Twenty-six Baku activists are killed without trial."
+   },
+   "muzyka": "zalobna",
+   "efekt": "karabin"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw53-3-4",
+   "tekst": "Francuzi lądują w Odessie, a rosyjscy ochotnicy wypierają z miasta wojska ukraińskie.",
+   "kalendarz": "17–18 grudnia 1918",
+   "zoom": 6.4,
+   "portret": "studio/kroniki/media/portret-os-henri-mathias-berthelot.jpg",
+   "portretPodpis": "Henri Berthelot, gen., dowódca operacji w Rumunii i na Ukrainie",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 4.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Berthelot-Metz_1920_2.jpg",
+   "en": {
+    "tytul": "The French land in Odessa",
+    "tekst": "The French land in Odessa, and Russian volunteers drive the Ukrainian troops out of the city.",
+    "portretPodpis": "Henri Berthelot, general, commander of the operation in Romania and Ukraine"
+   }
+  },
+  {
+   "typ": "tymczasem",
+   "tytul": "Tymczasem…",
+   "data": "12 grudnia 1918 – 31 sierpnia 1919",
+   "czas": 12,
+   "kalendarz": false,
+   "strony": [
+    {
+     "data": "17–18 grudnia 1918",
+     "tytul": "Francuzi lądują w Odessie",
+     "tekst": "Francuzi lądują w Odessie, a rosyjscy ochotnicy wypierają z miasta wojska ukraińskie.",
+     "srodek": [
+      46.49,
+      30.74
+     ],
+     "zoom": 7.6,
+     "obiekty": [
+      "zw53-3-4"
+     ]
+    },
+    {
+     "data": "12 grudnia 1918 – 31 sierpnia 1919",
+     "tytul": "Brytyjska flota na Bałtyku",
+     "tekst": "Brytyjska eskadra zamyka radziecką flotę pod Piotrogrodem i osłania wybrzeże Estonii.",
+     "srodek": [
+      60.37,
+      28.61
+     ],
+     "zoom": 7.6,
+     "obiekty": [
+      "zw53-1-5"
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "Meanwhile…",
+    "strony": [
+     {
+      "tytul": "The French land in Odessa",
+      "tekst": "The French land in Odessa, and Russian volunteers drive the Ukrainian troops out of the city."
+     },
+     {
+      "tytul": "The British fleet in the Baltic",
+      "tekst": "A British squadron locks up the Soviet fleet near Petrograd and shields the coast of Estonia."
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw53-3-5",
+   "tekst": "Francuzi dają Odessie 48 godzin na ewakuację. Na nabrzeżach wybucha panika.",
+   "kalendarz": "2–7 kwietnia 1919",
+   "zoom": 6.4,
+   "portret": "studio/kroniki/media/portret-os-matwij-hryhorijiw.jpg",
+   "portretPodpis": "Nykyfor Hryhorjew, ataman, dowódca wojsk czerwonych",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Ataman_Nikifor_Grigoriev_1919.jpg",
+   "en": {
+    "tytul": "The French and Greek evacuation of Odessa",
+    "tekst": "The French give Odessa 48 hours to evacuate. Panic breaks out on the quays.",
+    "portretPodpis": "Nykyfor Hryhoriv, ataman, commander of Red troops"
+   },
+   "odglosy": "tlum"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw53-3-6",
+   "tekst": "Na francuskich pancernikach w Sewastopolu powiewa czerwona flaga. Załogi chcą wracać do domu.",
+   "kalendarz": "16–29 kwietnia 1919",
+   "zoom": 5.9,
+   "odglosy": "tlum",
+   "en": {
+    "tytul": "The mutiny in the French fleet on the Black Sea",
+    "tekst": "A red flag flies on French battleships at Sevastopol. The crews want to go home."
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Andr%C3%A9_Marty_et_Badina_mutins_de_la_Mer_Noire_1919.jpg?width=1280",
+   "tytul": "Pocztówka z buntownikami floty czarnomorskiej",
+   "podpis": "Materiał propagandowy Francuskiej Partii Komunistycznej z początku lat 20., która żądała uwolnienia dwóch marynarzy.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9_Marty_et_Badina_mutins_de_la_Mer_Noire_1919.jpg",
+   "en": {
+    "tytul": "A postcard with the Black Sea Fleet mutineers",
+    "podpis": "Propaganda material of the French Communist Party from the early 1920s, which demanded the release of two sailors."
+   }
+  },
+  {
+   "typ": "pytanie",
+   "pytanie": "Na francuskich pancernikach wiszą czerwone flagi. Czego chcą marynarze?",
+   "odpowiedzi": [
+    "Wracać do domu",
+    "Zdobyć Moskwę",
+    "Przejść do Armii Czerwonej"
+   ],
+   "poprawna": 0,
+   "wyjasnienie": "Wojna z Niemcami się skończyła, więc nie rozumieją, za co mają ginąć.",
+   "kalendarz": false,
+   "en": {
+    "pytanie": "Red flags hang on French battleships. What do the sailors want?",
+    "odpowiedzi": [
+     "To go home",
+     "To capture Moscow",
+     "To join the Red Army"
+    ],
+    "wyjasnienie": "The war with Germany is over, so they do not understand what they are to die for."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw53-3-7",
+   "tekst": "Alianci zgadzają się w Paryżu na handel z Rosją przez spółdzielnie: maszyny za zboże.",
+   "kalendarz": "16 stycznia 1920",
+   "kamera": true,
+   "zoom": 5,
+   "portret": "studio/kroniki/media/portret-os-david-lloyd-george.jpg",
+   "portretPodpis": "David Lloyd George, premier Wielkiej Brytanii",
+   "portretZrodlo": "Harris & Ewing · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:David_Lloyd_George.jpg",
+   "en": {
+    "tytul": "The Allies lift the blockade of Soviet Russia",
+    "tekst": "In Paris the Allies agree to trade with Russia through cooperatives: machines for grain.",
+    "portretPodpis": "David Lloyd George, prime minister of the United Kingdom"
+   }
+  },
+  {
+   "typ": "komentarz",
+   "autor": "Robert Maddox",
+   "funkcja": "historyk",
+   "tekst": "Bezpośrednim skutkiem interwencji było przedłużenie krwawej wojny domowej, a więc śmierć dalszych tysięcy ludzi.",
+   "zrodlo": "za: Wikipedia, „Allied intervention in the Russian Civil War”; tłumaczenie własne",
+   "kalendarz": false,
+   "en": {
+    "autor": "Robert Maddox",
+    "funkcja": "historian",
+    "tekst": "The immediate effect of the intervention was to prolong a bloody civil war, thereby costing thousands of additional lives.",
+    "zrodlo": "quoted in Wikipedia, “Allied intervention in the Russian Civil War”"
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "bilans",
+   "tytul": "Dlaczego interwencja zawodzi?",
+   "podtytul": "1918–1920",
+   "punkty": [
+    "Cel | Każde państwo chce czegoś innego",
+    "Żołnierze | Po rozejmie 1918 r. nie chcą walczyć",
+    "Flota francuska | Buntuje się na Morzu Czarnym",
+    "Skutek | Bolszewicy pokazują białych jako sługi obcych"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "Why does the intervention fail?",
+    "podtytul": "1918–1920",
+    "punkty": [
+     "Aim | Each state wants something different",
+     "Soldiers | After the 1918 armistice they do not want to fight",
+     "The French fleet | Mutinies on the Black Sea",
+     "Result | The Bolsheviks portray the Whites as servants of foreigners"
+    ]
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Ostatni wychodzą Japończycy",
+   "punkty": [
+    "I 1920 | Alianci znoszą blokadę",
+    "X 1922 | Japończycy opuszczają Władywostok",
+    "1924 | Wielka Brytania uznaje ZSRR",
+    "1933 | Uznają go Stany Zjednoczone"
+   ],
+   "tekst": "W ZSRR pamięć o interwencji długo służyła do straszenia Zachodem.",
+   "zrodlo": "opisy wydarzeń w tej i następnych kronikach serii",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
+   "wazna": true,
+   "en": {
+    "rozdzial": "What came later",
+    "podtytul": "What came later",
+    "tytul": "The Japanese are the last to leave",
+    "punkty": [
+     "Jan 1920 | The Allies lift the blockade",
+     "Oct 1922 | The Japanese leave Vladivostok",
+     "1924 | Britain recognises the USSR",
+     "1933 | The United States recognises it"
+    ],
+    "tekst": "In the USSR the memory of the intervention long served to stir up fear of the West.",
+    "zrodlo": "event descriptions in this and the following chronicles of the series"
+   }
+  },
+  {
+   "typ": "kolejnosc",
+   "tytul": "Co było pierwsze?",
+   "polecenie": "Ułóż wydarzenia od najwcześniejszego.",
+   "wydarzenia": [
+    "6 marca 1918 | Brytyjczycy lądują w Murmańsku",
+    "2 sierpnia 1918 | Alianci zajmują Archangielsk",
+    "11 listopada 1918 | Bitwa pod Tułgasem",
+    "19 stycznia 1919 | Bitwa pod Szenkurskiem",
+    "17 sierpnia 1919 | Rajd kutrów torpedowych na Kronsztad",
+    "1 kwietnia 1920 | Ostatni żołnierze USA opuszczają Władywostok",
+    "6 kwietnia 1920 | Powstanie Republiki Dalekiego Wschodu"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "What came first?",
+    "polecenie": "Arrange the events from the earliest.",
+    "wydarzenia": [
+     "6 March 1918 | The British land in Murmansk",
+     "2 August 1918 | The Allies occupy Arkhangelsk",
+     "11 November 1918 | The Battle of Tulgas",
+     "19 January 1919 | The Battle of Shenkursk",
+     "17 August 1919 | The torpedo boat raid on Kronstadt",
+     "1 April 1920 | The last US soldiers leave Vladivostok",
+     "6 April 1920 | The Far Eastern Republic is created"
+    ]
+   }
+  },
+  {
+   "typ": "gra",
+   "tytul": "Gra na mapie",
+   "polecenie": "Gdzie lądują obce wojska?",
+   "srodek": [
+    54.69,
+    81.31
+   ],
+   "zoom": 3.5,
+   "elementy": [
+    {
+     "nazwa": "Murmańsk",
+     "gdzie": [
+      68.97,
+      33.08
+     ]
+    },
+    {
+     "nazwa": "Archangielsk",
+     "gdzie": [
+      64.54,
+      40.54
+     ]
+    },
+    {
+     "nazwa": "Odessa",
+     "gdzie": [
+      46.48,
+      30.73
+     ]
+    },
+    {
+     "nazwa": "Baku",
+     "gdzie": [
+      40.41,
+      49.87
+     ]
+    },
+    {
+     "nazwa": "Władywostok",
+     "gdzie": [
+      43.12,
+      131.89
+     ]
+    }
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "Map game",
+    "polecenie": "Where do foreign troops land?",
+    "elementy": [
+     {
+      "nazwa": "Murmansk"
+     },
+     {
+      "nazwa": "Arkhangelsk"
+     },
+     {
+      "nazwa": "Odessa"
+     },
+     {
+      "nazwa": "Baku"
+     },
+     {
+      "nazwa": "Vladivostok"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Gdzie alianci lądują 2 sierpnia 1918 r.?",
+     "odpowiedzi": [
+      "W Petersburgu",
+      "W Rostowie",
+      "W Archangielsku"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Tego samego dnia spiskowcy obalają tam władze radzieckie."
+    },
+    {
+     "pytanie": "Które państwo zostaje na Dalekim Wschodzie najdłużej?",
+     "odpowiedzi": [
+      "Kanada",
+      "Japonia",
+      "Francja"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Wycofuje się dopiero w 1922 r."
+    },
+    {
+     "pytanie": "Co robią francuscy marynarze w kwietniu 1919 r.?",
+     "odpowiedzi": [
+      "Buntują się",
+      "Zdobywają Moskwę",
+      "Zatapiają flotę"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Chcą wrócić do domu."
+    },
+    {
+     "pytanie": "Czego szukają Brytyjczycy w Baku?",
+     "odpowiedzi": [
+      "Złota cara",
+      "Portu na zimę",
+      "Ropy i drogi do Indii"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Bronią miasta przed Turkami, ale szybko odpływają."
+    },
+    {
+     "pytanie": "Czym jest Republika Dalekiego Wschodu?",
+     "odpowiedzi": [
+      "Kolonią japońską",
+      "Państwem buforowym zależnym od Moskwy",
+      "Częścią Chin"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Istnieje od 1920 do 1922 r."
+    }
+   ],
+   "en": {
+    "tytul": "Check yourself",
+    "pytania": [
+     {
+      "pytanie": "Where do the Allies land on 2 August 1918?",
+      "odpowiedzi": [
+       "In St Petersburg",
+       "In Rostov",
+       "In Arkhangelsk"
+      ],
+      "wyjasnienie": "The same day conspirators overthrow Soviet rule there."
+     },
+     {
+      "pytanie": "Which state stays longest in the Far East?",
+      "odpowiedzi": [
+       "Canada",
+       "Japan",
+       "France"
+      ],
+      "wyjasnienie": "It withdraws only in 1922."
+     },
+     {
+      "pytanie": "What do French sailors do in April 1919?",
+      "odpowiedzi": [
+       "They mutiny",
+       "They capture Moscow",
+       "They scuttle the fleet"
+      ],
+      "wyjasnienie": "They want to go home."
+     },
+     {
+      "pytanie": "What are the British after in Baku?",
+      "odpowiedzi": [
+       "The Tsar's gold",
+       "A winter port",
+       "Oil and the road to India"
+      ],
+      "wyjasnienie": "They defend the city against the Turks but soon sail away."
+     },
+     {
+      "pytanie": "What is the Far Eastern Republic?",
+      "odpowiedzi": [
+       "A Japanese colony",
+       "A buffer state dependent on Moscow",
+       "Part of China"
+      ],
+      "wyjasnienie": "It exists from 1920 to 1922."
+     }
+    ]
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "napisy",
+   "kalendarz": false,
+   "wazna": true,
+   "czas": 20
+  }
+ ],
+ "pytaniaOtwarte": [
+  "Czy większe siły aliantów zmieniłyby wynik wojny domowej?",
+  "Jak interwencja wpłynęła na późniejsze stosunki ZSRR z Zachodem?"
+ ],
+ "en": {
+  "tytul": "Foreign Intervention",
+  "slownik": [
+   "intervention | foreign troops stepping into another country's affairs",
+   "buffer | a state or strip of land separating opponents"
+  ],
+  "pytaniaOtwarte": [
+   "Would larger Allied forces have changed the outcome of the civil war?",
+   "How did the intervention affect later relations between the USSR and the West?"
+  ],
+  "wlasne": {
+   "zw53-1-1": {
+    "nazwa": "The British land in Murmansk"
+   },
+   "zw53-1-2": {
+    "nazwa": "The Allies occupy Arkhangelsk"
+   },
+   "zw53-1-2a": {
+    "nazwa": "The Allies → south along the Dvina and the Vologda railway"
+   },
+   "zw53-1-3": {
+    "nazwa": "The Battle of Tulgas"
+   },
+   "zw53-1-5": {
+    "nazwa": "The British fleet in the Baltic"
+   },
+   "zw53-1-5a": {
+    "nazwa": "The torpedo boat raid on Kronstadt"
+   },
+   "zw53-1-4": {
+    "nazwa": "The Battle of Shenkursk"
+   },
+   "zw53-1-6": {
+    "nazwa": "The Allies → evacuation from Arkhangelsk and Murmansk"
+   },
+   "zw53-1-7": {
+    "nazwa": "Gen. Miller → from Arkhangelsk to Norway"
+   },
+   "zw53-2-1": {
+    "nazwa": "The Japanese and British land in Vladivostok"
+   },
+   "zw53-2-2": {
+    "nazwa": "Troops of the USA, Japan, Britain and Canada → Vladivostok"
+   },
+   "zw53-2-3": {
+    "nazwa": "Ataman Semyonov's rule in Transbaikalia"
+   },
+   "zw53-2-8": {
+    "nazwa": "The Czechoslovak Legion → through Vladivostok to Europe"
+   },
+   "zw53-2-4": {
+    "nazwa": "Fighting and mass violence in Nikolayevsk-on-Amur"
+   },
+   "zw53-2-5": {
+    "nazwa": "The last US soldiers leave Vladivostok"
+   },
+   "zw53-2-6": {
+    "nazwa": "The Japanese attack on garrisons in the Maritime Province"
+   },
+   "zw53-2-7": {
+    "nazwa": "The Far Eastern Republic is created"
+   },
+   "zw53-3-1": {
+    "nazwa": "The government in Ashgabat and the British Malleson mission"
+   },
+   "zw53-3-2": {
+    "nazwa": "The British in Baku (Dunsterforce)"
+   },
+   "zw53-3-3": {
+    "nazwa": "The shooting of the twenty-six Baku commissars"
+   },
+   "zw53-3-4": {
+    "nazwa": "The French land in Odessa"
+   },
+   "zw53-3-5": {
+    "nazwa": "The French and Greek evacuation of Odessa"
+   },
+   "zw53-3-6": {
+    "nazwa": "The mutiny in the French fleet on the Black Sea"
+   },
+   "zw53-3-7": {
+    "nazwa": "The Allies lift the blockade of Soviet Russia"
+   }
+  }
+ },
+ "materialy": [
+  {
+   "rodzaj": "portret",
+   "osoba": "lew-trocki",
+   "tytul": "Lew Trocki, komisarz spraw zagranicznych",
+   "szukaj": "Lew Trocki",
+   "kroki": [
+    "zw53-1-1"
+   ],
+   "id": "m1",
+   "gotowe": "studio/kroniki/media/portret-os-lew-trocki.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "jewgienij-miller",
+   "tytul": "Jewgienij Miller, gen., dowódca białych na północy",
+   "szukaj": "Jewgienij Miller",
+   "kroki": [
+    "zw53-1-6"
+   ],
+   "id": "m2",
+   "gotowe": "studio/kroniki/media/portret-os-jewgienij-miller.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "grigorij-siemionow",
+   "tytul": "Grigorij Siemionow, ataman zabajkalski",
+   "szukaj": "Grigorij Siemionow",
+   "kroki": [
+    "zw53-2-3"
+   ],
+   "id": "m3",
+   "gotowe": "studio/kroniki/media/portret-os-grigorij-siemionow.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "woodrow-wilson",
+   "tytul": "Woodrow Wilson, prezydent USA",
+   "szukaj": "Woodrow Wilson",
+   "kroki": [
+    "zw53-2-5"
+   ],
+   "id": "m4",
+   "gotowe": "studio/kroniki/media/portret-os-woodrow-wilson.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "wilfrid-malleson",
+   "tytul": "Wilfred Malleson, gen., szef misji brytyjskiej",
+   "szukaj": "Wilfred Malleson",
+   "kroki": [
+    "zw53-3-1"
+   ],
+   "id": "m5",
+   "gotowe": "studio/kroniki/media/portret-os-wilfrid-malleson.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "lionel-dunsterville",
+   "tytul": "Lionel Dunsterville, gen., dowódca Dunsterforce",
+   "szukaj": "Lionel Dunsterville",
+   "kroki": [
+    "zw53-3-2"
+   ],
+   "id": "m6",
+   "gotowe": "studio/kroniki/media/portret-os-lionel-dunsterville.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "henri-mathias-berthelot",
+   "tytul": "Henri Berthelot, gen., dowódca operacji w Rumunii i na Ukrainie",
+   "szukaj": "Henri Berthelot",
+   "kroki": [
+    "zw53-3-4"
+   ],
+   "id": "m7",
+   "gotowe": "studio/kroniki/media/portret-os-henri-mathias-berthelot.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "matwij-hryhorijiw",
+   "tytul": "Nykyfor Hryhorjew, ataman, dowódca wojsk czerwonych",
+   "szukaj": "Nykyfor Hryhorjew",
+   "kroki": [
+    "zw53-3-5"
+   ],
+   "id": "m8",
+   "gotowe": "studio/kroniki/media/portret-os-matwij-hryhorijiw.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "david-lloyd-george",
+   "tytul": "David Lloyd George, premier Wielkiej Brytanii",
+   "szukaj": "David Lloyd George",
+   "kroki": [
+    "zw53-3-7"
+   ],
+   "id": "m9",
+   "gotowe": "studio/kroniki/media/portret-os-david-lloyd-george.jpg"
+  }
+ ]
+}

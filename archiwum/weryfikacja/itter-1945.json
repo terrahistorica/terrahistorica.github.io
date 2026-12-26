@@ -1,0 +1,703 @@
+{
+ "teczka": "itter-1945",
+ "zasada": "Każdy fakt: cytaty z co najmniej 3 niezależnych źródeł. „rozbieznosc” = źródła podają co innego.",
+ "zrodla": [
+  {
+   "nr": 1,
+   "opis": "A. Roberts, „World War II’s Strangest Battle: When Americans and Germans Fought Together”, The Daily Beast.",
+   "link": "https://www.thedailybeast.com/world-war-iis-strangest-battle-when-americans-and-germans-fought-together"
+  },
+  {
+   "nr": 2,
+   "opis": "„Castle Itter and the strangest battle of World War II”, „Stars and Stripes”.",
+   "link": "https://europe.stripes.com/military-life/military-history/strangest-battle-world-war-ii-castle-itter.html"
+  },
+  {
+   "nr": 3,
+   "opis": "S. Harding, „The Battle for Castle Itter”, „World War II”, HistoryNet.",
+   "link": "https://historynet.com/the-battle-for-castle-itter/"
+  },
+  {
+   "nr": 4,
+   "opis": "„The strangest battle of World War II”, Task & Purpose, 2025. Omówienie książki S. Hardinga.",
+   "link": "https://taskandpurpose.com/history/ww2-battle-of-castle-itter/"
+  },
+  {
+   "nr": 5,
+   "opis": "„The Austrian castle where Nazis lost to German-US force”, BBC News, 2015. Rozmowy ze świadkiem i z S. Hardingiem.",
+   "link": "https://www.bbc.com/news/world-europe-32622651"
+  },
+  {
+   "nr": 6,
+   "opis": "Materiały o podobozach Dachau, Dom Historii Bawarii i Miejsce Pamięci Dachau (PDF).",
+   "link": "https://hdbg.de/dachau/pdfs/10/10_01/10_01_01.PDF"
+  },
+  {
+   "nr": 7,
+   "opis": "„The day Germans and Americans fought side by side during WW2”, Sky History.",
+   "link": "https://www.history.co.uk/articles/the-day-germans-and-americans-fought-side-by-side-during-ww2"
+  },
+  {
+   "nr": 8,
+   "opis": "„The Battle of Castle Itter”, Beaches of Normandy Tours.",
+   "link": "https://www.beachesofnormandy.com/articles/The_Battle_of_Castle_Itter/"
+  },
+  {
+   "nr": 9,
+   "opis": "„Captain John Cary Lee Jr. and the Battle of Schloss Itter”, Chenango County Historical Society. Zawiera uzasadnienie odznaczenia.",
+   "link": "https://chenangohistorical.org/journal/captain-jack-lee-schloss-itter/"
+  },
+  {
+   "nr": 10,
+   "opis": "„A csata, amiben a szövetségesek és a németek együtt harcoltak a nácik ellen”, Telex, 2025.",
+   "link": "https://telex.hu/eszkombajn/2025/08/24/itter-kastely-csata-szovetsegesek-wehrmacht-ss"
+  }
+ ],
+ "fakty": [
+  {
+   "gdzie": "wstęp",
+   "fakt": "Piąty maja 1945 roku, Alpy. Hitler nie żyje, wojna w Europie skończy się za trzy dni.",
+   "dowody": [
+    {
+     "zrodlo": 4,
+     "cytat": "Hitler was dead, having killed himself in his bunker"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "just four days before the official surrender of Nazi Germany"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "the formal surrender of the German armed forces in World War II on May 8, 1945"
+    }
+   ]
+  },
+  {
+   "gdzie": "wstęp",
+   "fakt": "Na murach małego zamku stoją obok siebie amerykańscy czołgiści i żołnierze Wehrmachtu. Strzelają do nich esesmani.",
+   "dowody": [
+    {
+     "zrodlo": 5,
+     "cytat": "American and German soldiers fought together against the Nazi SS"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "American troops, French VIPs and German soldiers fought side-by-side"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "joined the twenty German and seven American soldiers"
+    }
+   ]
+  },
+  {
+   "gdzie": "wstęp",
+   "fakt": "W środku są byli premierzy Francji.",
+   "dowody": [
+    {
+     "zrodlo": 5,
+     "cytat": "two former prime ministers of France, Edouard Daladier and Paul Reynaud"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "two former French Prime Ministers, Paul Reynaud and Édouard Daladier"
+    },
+    {
+     "zrodlo": 6,
+     "cytat": "unter ihnen der ehemalige Ministerpräsident Daladier"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "ex-French prime ministers Paul Reynaud and Édouard Daladier"
+    }
+   ]
+  },
+  {
+   "gdzie": "Więzienie dla sławnych",
+   "fakt": "Zamek Itter zostaje więzieniem dla cennych zakładników. Podlega obozowi w Dachau.",
+   "dowody": [
+    {
+     "zrodlo": 5,
+     "cytat": "was a sub-unit of the Dachau concentration camp"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "In 1943, it was converted by the Nazis into a prison"
+    },
+    {
+     "zrodlo": 6,
+     "cytat": "Das Schloss Itter in Tirol wurde 1943 von 27 Dachauer Häftlingen zum Gefängnis für prominente Geiseln umgebaut"
+    }
+   ]
+  },
+  {
+   "gdzie": "Więzienie dla sławnych",
+   "fakt": "Trafiają tu politycy, generałowie i mistrz tenisa Jean Borotra, a także siostra generała de Gaulle’a.",
+   "dowody": [
+    {
+     "zrodlo": 4,
+     "cytat": "Charles de Gaulle’s sister was there as well"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "the elder sister of Gen Charles de Gaulle"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "French tennis star Jean Borotra as well as Marie-Agnes Cailliau"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "Marie-Agnès Cailliau, the elder sister of Free French leader Charles de Gaulle"
+    }
+   ]
+  },
+  {
+   "gdzie": "Strażnicy uciekają",
+   "fakt": "Komendant Sebastian Wimmer i jego ludzie porzucają zamek. Więźniowie są wolni, ale nie mogą wyjść, bo w okolicy krążą oddziały SS.",
+   "dowody": [
+    {
+     "zrodlo": 3,
+     "cytat": "who abruptly fled the castle with his wife early on May 4"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "the French prisoners were trapped, as the woods around the castle were full of roaming units of the Waffen SS"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "units of Waffen-SS and Gestapo secret police still were present in the surrounding area"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "Wimmer and his men decided to abandon the castle"
+    }
+   ]
+  },
+  {
+   "gdzie": "Strażnicy uciekają",
+   "fakt": "Biorą broń z opuszczonej zbrojowni.",
+   "dowody": [
+    {
+     "zrodlo": 3,
+     "cytat": "the former prisoners broke into the weapons room and armed themselves"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "choosing to grab some small arms and join the others on the front line"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "using guns found in the castle’s abandoned armory"
+    }
+   ]
+  },
+  {
+   "gdzie": "Strażnicy uciekają",
+   "fakt": "Czeski kucharz Andreas Krobot jedzie rowerem po pomoc do Wörgl.",
+   "dowody": [
+    {
+     "zrodlo": 4,
+     "cytat": "Andreas Krobot, a Czech prisoner who served as a cook, was sent out via bicycle"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "they sent out the castle cook, a man named Andreas Krobot"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "Czech cook Andreas Krobot agreed to take with him while he left on a bicycle"
+    }
+   ]
+  },
+  {
+   "gdzie": "Major z białą flagą",
+   "fakt": "W Wörgl kucharz trafia na majora Wehrmachtu Josefa Gangla. Major stracił wiarę w nazizm i pomaga austriackiemu ruchowi oporu.",
+   "dowody": [
+    {
+     "zrodlo": 5,
+     "cytat": "Gangl had become opposed to the Nazis and was collaborating with the Austrian resistance"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "He had become disillusioned with Nazi ideology"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "who grew disillusioned with the Nazis"
+    }
+   ]
+  },
+  {
+   "gdzie": "Major z białą flagą",
+   "fakt": "Ma za mało ludzi, żeby bronić zamku.",
+   "dowody": [
+    {
+     "zrodlo": 5,
+     "cytat": "he only had about 20 soldiers who were loyal to him"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "his 10-20 loyal troops wouldn’t be enough to adequately protect the prisoners"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "he only had 20 to 30 men still under his command"
+    }
+   ]
+  },
+  {
+   "gdzie": "Major z białą flagą",
+   "fakt": "Bierze więc białą flagę i jedzie do Amerykanów.",
+   "dowody": [
+    {
+     "zrodlo": 3,
+     "cytat": "with a huge white flag fluttering from his vehicle"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "Taking a big white flag, Gangl met up with the closest American unit"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "he grabbed a white flag and drove towards the nearest American unit"
+    }
+   ]
+  },
+  {
+   "gdzie": "Jeden czołg",
+   "fakt": "Dowódca kompanii czołgów Jack Lee zgadza się pomóc.",
+   "dowody": [
+    {
+     "zrodlo": 5,
+     "cytat": "led by Capt Jack Lee"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "Without hesitation, Lee decided to help out"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "was told to act as he saw fit"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "Jack Lee decided to see for himself"
+    }
+   ]
+  },
+  {
+   "gdzie": "Jeden czołg",
+   "fakt": "Do zamku dociera z jednym Shermanem, garstką swoich żołnierzy i ludźmi Gangla.",
+   "dowody": [
+    {
+     "zrodlo": 3,
+     "cytat": "What they got was a lone tank, seven Americans"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "Besotten Jenny , and a less than 20 American and German soldiers, who moved on to the castle"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "with Szymeyk and five of his soldiers, drove up the dark and narrow road to the castle"
+    }
+   ]
+  },
+  {
+   "gdzie": "Szturm",
+   "fakt": "Atakuje od 100 do 150 esesmanów.",
+   "dowody": [
+    {
+     "zrodlo": 4,
+     "cytat": "More than 100 SS troops appeared out of the woods that morning"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "between 100-150 men from the nearby Waffen-SS division"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "the Waffen-SS had about 100 to 150 men"
+    }
+   ]
+  },
+  {
+   "gdzie": "Szturm",
+   "fakt": "Czołg przy bramie płonie.",
+   "dowody": [
+    {
+     "zrodlo": 4,
+     "cytat": "Lee’s tank, Besotten Jenny, was hit by the 88mm gun"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "The tank was still burning"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "turning her into a flaming wreck"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "The Besotted Jenny was hit six times by the 88s"
+    }
+   ]
+  },
+  {
+   "gdzie": "Szturm",
+   "fakt": "Francuzi strzelają razem z żołnierzami.",
+   "dowody": [
+    {
+     "zrodlo": 4,
+     "cytat": "French politicians all fired back at them"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "American troops, French VIPs and German soldiers fought side-by-side"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "All fourteen French prisoners, including the women, joined"
+    }
+   ]
+  },
+  {
+   "gdzie": "Szturm",
+   "fakt": "Major Gangl ginie.",
+   "dowody": [
+    {
+     "zrodlo": 4,
+     "cytat": "killed by an SS sniper"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "a German sniper killed him"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "Major Gangl and two of his men were killed"
+    }
+   ]
+  },
+  {
+   "gdzie": "Tenisista biegnie przez las",
+   "fakt": "Obrońcom kończy się amunicja.",
+   "dowody": [
+    {
+     "zrodlo": 4,
+     "cytat": "the defenders were soon low on ammo"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "the defenders were running low on ammunition"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "running out of ammunition by the afternoon"
+    }
+   ]
+  },
+  {
+   "gdzie": "Tenisista biegnie przez las",
+   "fakt": "Około szesnastej nadjeżdża amerykańska odsiecz i esesmani się wycofują.",
+   "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "a relief force stormed in from the north"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "just after 4 p.m."
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "at 4 pm when a large American relief column of Sherman tanks and infantry rolled up to the main gate"
+    }
+   ]
+  },
+  {
+   "gdzie": "Tenisista biegnie przez las",
+   "fakt": "Jean Borotra, dawny mistrz tenisa, wymyka się z zamku. Przechodzi między stanowiskami SS, żeby sprowadzić pomoc.",
+   "dowody": [
+    {
+     "zrodlo": 4,
+     "cytat": "Borotra took off and somehow, against all odds, did not get shot by the SS"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "Borotra önként jelentkezett a veszélyes küldetésre"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "volunteered to cross the SS lines and bring information"
+    },
+    {
+     "zrodlo": 2,
+     "cytat": "Borotra voluntarily jumped the castle walls"
+    }
+   ]
+  },
+  {
+   "gdzie": "liczby",
+   "fakt": "Po obu stronach stało niewielu ludzi. W zamku było około dwudziestu Niemców, kilku Amerykanów i czternastu Francuzów.",
+   "dowody": [
+    {
+     "zrodlo": 5,
+     "cytat": "he only had about 20 soldiers who were loyal to him"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "the prisoner count at Castle Itter was just 14"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "All fourteen French prisoners, including the women, joined the twenty German and seven American soldiers"
+    }
+   ]
+  },
+  {
+   "gdzie": "Josef Gangl",
+   "fakt": "Walczył na froncie wschodnim, miał wysokie odznaczenia. Pod koniec wojny przeszedł do austriackiego ruchu oporu.",
+   "dowody": [
+    {
+     "zrodlo": 5,
+     "cytat": "A highly decorated Wehrmacht officer"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "keleti és nyugati frontot is megjárt veterán"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "A highly decorated Wehrmacht Major"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "Gangl was a veteran of the Eastern Front"
+    }
+   ]
+  },
+  {
+   "gdzie": "Jack Lee",
+   "fakt": "Za obronę zamku dostał Krzyż za Wybitną Służbę.",
+   "dowody": [
+    {
+     "zrodlo": 4,
+     "cytat": "Lee would eventually be awarded the Distinguished Service Cross"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "decorated with the Distinguished Service Cross"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "Captain Jack Lee was awarded the Distinguished Service Cross"
+    }
+   ]
+  },
+  {
+   "gdzie": "Édouard Daladier i Paul Reynaud",
+   "fakt": "Kierowali rządem przed klęską 1940 roku i w jej trakcie. Obaj wrócili z zamku żywi.",
+   "dowody": [
+    {
+     "zrodlo": 4,
+     "cytat": "the VIPs were repatriated to their home countries"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "Edouard Daladier and Paul Reynaud"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "Paul Reynaud – Franciaország miniszterelnöke 1940-ben"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "posing with (from left to right) Paul Reynaud, Marie-Renée-Joséphine Weygand, Maurice Gamelin, Édouard Daladier and Maxime Weygand at his headquarters"
+    }
+   ]
+  },
+  {
+   "gdzie": "Zvonimir Čučković",
+   "fakt": "Aresztowany w Belgradzie za opór. Przed bitwą wymknął się po pomoc i dotarł do Amerykanów pod Innsbruckiem.",
+   "dowody": [
+    {
+     "zrodlo": 3,
+     "cytat": "Cuckovic encountered elements of the 103rd Infantry Division"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "ezért a 60 kilométerre levő Innsbruck felé indult"
+    },
+    {
+     "zrodlo": 6,
+     "cytat": "im Dezember 1941 in Belgrad wegen Widerstands von der Gestapo verhaftet"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "encountering soldiers from the U.S. 103rd Infantry Division"
+    }
+   ]
+  },
+  {
+   "gdzie": "dokument",
+   "fakt": "Relacja Zvonimira Čučkovicia o komendancie zamku Sebastianie Wimmerze. Miejsce Pamięci Dachau, fragment w tłumaczeniu z niemieckiego na potrzeby teczki.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 6,
+     "cytat": "schlägt er mir mit seiner Faust ins Gesicht"
+    }
+   ]
+  },
+  {
+   "gdzie": "pewne",
+   "fakt": "Amerykanie i żołnierze Wehrmachtu walczyli w zamku po tej samej stronie.",
+   "dowody": [
+    {
+     "zrodlo": 5,
+     "cytat": "American and German soldiers fought together against the Nazi SS"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "American troops, French VIPs and German soldiers fought side-by-side"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "joined the twenty German and seven American soldiers"
+    }
+   ]
+  },
+  {
+   "gdzie": "pewne",
+   "fakt": "Zamek był filią obozu w Dachau.",
+   "dowody": [
+    {
+     "zrodlo": 5,
+     "cytat": "was a sub-unit of the Dachau concentration camp"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "In 1943, it was converted by the Nazis into a prison"
+    },
+    {
+     "zrodlo": 6,
+     "cytat": "Das Schloss Itter in Tirol wurde 1943 von 27 Dachauer Häftlingen zum Gefängnis für prominente Geiseln umgebaut"
+    }
+   ]
+  },
+  {
+   "gdzie": "pewne",
+   "fakt": "Major Gangl zginął w obronie zamku.",
+   "dowody": [
+    {
+     "zrodlo": 4,
+     "cytat": "killed by an SS sniper"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "a German sniper killed him"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "Major Gangl and two of his men were killed"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Jedni piszą, że tylko Gangl. Towarzystwo historyczne z rodzinnych stron Lee podaje pięciu Niemców: Gangla, dwóch jego ludzi i dwóch strażników.",
+   "dowody": [
+    {
+     "zrodlo": 4,
+     "cytat": "Only one of the defenders had died — Gangl"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "suffered only one casualty that day, Josef Gangl"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "Major Gangl and two of his men were killed along with two of the German army castle guards"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Najpewniej tak. Nie znamy innego starcia tej wojny, w którym amerykańscy i niemieccy żołnierze walczyli po jednej stronie. BBC zastrzega, że tak się uważa.",
+   "dowody": [
+    {
+     "zrodlo": 5,
+     "cytat": "It is believed to be the only battle in the war in which Americans and Germans fought as allies"
+    },
+    {
+     "zrodlo": 1,
+     "cytat": "For one time only, Germans and Allies fought together"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "the only recorded case of the entire war"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Więźniowie się tego spodziewali.",
+   "dowody": [
+    {
+     "zrodlo": 3,
+     "cytat": "the lives of all the French prisoners were in the SS officer’s hands"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "they grew afraid that the many Waffen-SS units roaming the countryside might kill them"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "They all expected to be murdered by the SS"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Współpracował z austriackim ruchem oporu. Stephen Harding dodaje, że major chciał też poddać się na dobrych warunkach. Jedno nie wyklucza drugiego.",
+   "dowody": [
+    {
+     "zrodlo": 3,
+     "cytat": "no doubt realizing that aiding in their rescue would reflect well on him and his men"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "was collaborating with the Austrian resistance"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "started supplying them with information and weapons"
+    },
+    {
+     "zrodlo": 2,
+     "cytat": "actively been working with the local Austrian resistance"
+    }
+   ]
+  },
+  {
+   "gdzie": "dziś",
+   "fakt": "Historia długo była mało znana. Szerzej opowiedziała ją dopiero książka Stephena Hardinga „The Last Battle” z 2013 roku.",
+   "dowody": [
+    {
+     "zrodlo": 4,
+     "cytat": "The fight at Castle Itter was the focus of “The Last Battle” by Stephen Harding"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "Stephen Harding, author of the book The Last Battle"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "Stephen Harding’s 2013 book, The Last Battle"
+    }
+   ]
+  }
+ ]
+}

@@ -1467,7 +1467,8 @@
    "en": {
     "funkcja": "American military historian",
     "tekst": "[…] the battle for Smolensk was much larger-scale than previously believed […] it damaged Army Group Center far more than previously thought […].",
-    "zrodlo": "D. M. Glantz, Barbarossa Derailed, vol. 1, Helion 2010, preface"
+    "zrodlo": "D. M. Glantz, Barbarossa Derailed, vol. 1, Helion 2010, preface",
+    "autor": "David M. Glantz"
    }
   },
   {
@@ -2511,7 +2512,12 @@
     "licznik": {
      "opis": "people on board",
      "przed": "about"
-    }
+    },
+    "daty": [
+     {
+      "miejsce": "Juminda"
+     }
+    ]
    }
   },
   {
@@ -2899,7 +2905,12 @@
    ],
    "en": {
     "tytul": "Kleist on the Sea of Azov",
-    "tekst": "After the battle of Kyiv Kleist heads for the sea. The Germans take Mariupol on 8 October."
+    "tekst": "After the battle of Kyiv Kleist heads for the sea. The Germans take Mariupol on 8 October.",
+    "daty": [
+     {
+      "miejsce": "Mariupol"
+     }
+    ]
    }
   },
   {
@@ -3303,7 +3314,8 @@
    "en": {
     "funkcja": "military historian, author of books on the Eastern Front",
     "tekst": "Long before the first snows of winter began to fall […] in fact as early as the summer of 1941, it was evident that Barbarossa was a spent exercise, unavoidably doomed to failure.",
-    "zrodlo": "D. Stahel, Operation Barbarossa and Germany’s Defeat in the East, Cambridge University Press 2009, p. 2"
+    "zrodlo": "D. Stahel, Operation Barbarossa and Germany’s Defeat in the East, Cambridge University Press 2009, p. 2",
+    "autor": "David Stahel"
    }
   },
   {
@@ -3542,7 +3554,12 @@
    "wpis": "7.3.3",
    "en": {
     "tytul": "The advance on Kalinin",
-    "tekst": "After the encirclement at Vyazma some of the tanks turn north, towards the upper Volga."
+    "tekst": "After the encirclement at Vyazma some of the tanks turn north, towards the upper Volga.",
+    "daty": [
+     {
+      "miejsce": "Kalinin"
+     }
+    ]
    }
   },
   {
@@ -3823,7 +3840,12 @@
    "wpis": "7.3.10",
    "en": {
     "tytul": "The advance on Klin",
-    "tekst": "The Germans take Klin on 23 November. At the end of the month they reach the Moscow–Volga Canal."
+    "tekst": "The Germans take Klin on 23 November. At the end of the month they reach the Moscow–Volga Canal.",
+    "daty": [
+     {
+      "miejsce": "Klin"
+     }
+    ]
    }
   },
   {
@@ -4054,7 +4076,12 @@
    "en": {
     "tytul": "The counter-offensive of the Kalinin Front",
     "tekst": "Gen. Konev's front attacks on 5 December, before the main attack of the Western Front.",
-    "portretPodpis": "Gen. Ivan Konev"
+    "portretPodpis": "Gen. Ivan Konev",
+    "daty": [
+     {
+      "miejsce": "Kalinin"
+     }
+    ]
    },
    "zoom": 6,
    "data": "5–16 grudnia 1941 r."
@@ -4103,7 +4130,9 @@
     "tytul": "The counter-offensive at Klin",
     "tekst": "The Red Army retakes Solnechnogorsk on 12 December and Klin on 15 December.",
     "daty": [
-     null,
+     {
+      "miejsce": "Klin"
+     },
      {
       "miejsce": "Volokolamsk"
      }
@@ -4499,8 +4528,10 @@
     "podtytul": "area of the USSR occupied by Germany and its allies",
     "wykres": {
      "jednostka": "thousand km²"
-    }
-   }
+    },
+    "zrodlo": "calculated from the front lines shown in this chronicle (historical map)"
+   },
+   "zrodlo": "wyliczone z linii frontu pokazanych w tej kronice (mapa historyczna)"
   },
   {
    "typ": "plansza",

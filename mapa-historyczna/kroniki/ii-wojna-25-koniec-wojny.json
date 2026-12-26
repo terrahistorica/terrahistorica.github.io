@@ -1,0 +1,2961 @@
+{
+ "tytul": "Koniec wojny",
+ "mapa": "mapa-historyczna",
+ "seria": "ii-wojna-swiatowa",
+ "rozdzialSerii": 25,
+ "rok": 1944,
+ "tlo": 1942,
+ "muzyka": "napiecie",
+ "czasAuto": true,
+ "rytm": true,
+ "dzwiekSymboli": true,
+ "kalendarz": true,
+ "os": true,
+ "dzienWojny": "1 września 1939",
+ "autor": "Terra Historica",
+ "front": "pacyfik",
+ "zrodla": [
+  "Opisy wydarzeń | Źródła są pod opisem każdego punktu i każdej strzałki."
+ ],
+ "slownik": [
+  "kapitulacja, kapitulacji, kapitulację | złożenie broni przez pokonane państwo lub wojsko",
+  "pucz, zbuntowani oficerowie | próba przejęcia władzy siłą",
+  "rozejm, rozejmu | umowa o przerwaniu walk",
+  "marines | amerykańska piechota morska",
+  "flotylli | grupa mniejszych okrętów, tu na rzekach",
+  "kolonie | kraje, którymi rządzą inne, dalekie państwa"
+ ],
+ "wlasne": [
+  {
+   "id": "w25-1-1",
+   "typ": "znacznik",
+   "nr": "25.1.1",
+   "nazwa": "Próba Trinity w Nowym Meksyku",
+   "data": "16 lipca 1945 r.",
+   "lat": 33.68,
+   "lng": -106.48,
+   "symbol": "atom",
+   "kolor": "#ea80fc",
+   "panstwa": [
+    "Meksyk"
+   ],
+   "opis": "16 lipca 1945 r. o godzinie 5.30 na poligonie Alamogordo w stanie Nowy Meksyk Amerykanie zdetonowali pierwszy w dziejach ładunek jądrowy, nazwany próbą Trinity. Sprawdzano bombę plutonową, której mechanizm implozji był zbyt złożony, by użyć go bez doświadczenia. Prostszą bombę uranową wysłano w drogę na Pacyfik dwa dni wcześniej, bez próby. Programem kierował gen. Leslie Groves, laboratorium w Los Alamos fizyk Robert Oppenheimer, a samą próbą Kenneth Bainbridge. Ładunek umieszczono na stalowej wieży o wysokości 30 metrów, a obserwatorzy zajęli schrony oddalone o 9 kilometrów. Deszcz opóźnił wybuch o półtorej godziny względem planu. Siłę wybuchu, którego błysk dostrzeżono nawet 260 kilometrów dalej, obliczono na 21 kiloton trotylu. Opad promieniotwórczy przesunął się na północny wschód i najsilniej skaził płaskowyż Chupadera, odległy o blisko 50 kilometrów. Mieszkańców nie ewakuowano ani nie ostrzeżono, a prasie podano, że wybuchł skład amunicji. Wiadomość o sukcesie dotarła do Poczdamu, gdzie prezydent Harry Truman omówił z doradcami użycie nowej broni przeciw Japonii.",
+   "opisZrodla": "1) [The Trinity Test](https://osti.gov/opennet/manhattan-project-history/Events/1945/trinity.htm), The Manhattan Project: an interactive history, Departament Energii USA; 2) [Trinity Test Downwinders](https://www.nps.gov/articles/000/trinity-test-downwinders.htm), National Park Service, 2025; 3) Wesley F. Craven, James L. Cate (red.), [The Army Air Forces in World War II, t. V](https://www.ibiblio.org/hyperwar/AAF/V/AAF-V-23.html), University of Chicago Press, 1953, s. 713."
+  },
+  {
+   "id": "w25-1-2",
+   "typ": "znacznik",
+   "nr": "25.1.2",
+   "nazwa": "Deklaracja poczdamska",
+   "data": "26 lipca 1945 r.",
+   "lat": 52.41,
+   "lng": 13.07,
+   "symbol": "megafon",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Japonia",
+    "Stany Zjednoczone",
+    "Wielka Brytania",
+    "Chiny"
+   ],
+   "opis": "26 lipca 1945 r. w Poczdamie ogłoszono wspólną deklarację USA, Wielkiej Brytanii i Chin, która wzywała Japonię do bezwarunkowej kapitulacji jej sił zbrojnych. Wydali ją prezydent Harry Truman i premier Winston Churchill, a Czang Kaj-szek zgodził się na umieszczenie swojego nazwiska depeszą. Amerykański sztab chciał w ten sposób uniknąć wielkich strat, jakie przyniosłaby walka do końca. Dokument żądał odsunięcia od władzy ludzi odpowiedzialnych za podboje oraz okupacji wskazanych punktów kraju. Suwerenność Japonii ograniczał do wysp Honsiu, Hokkaido, Kiusiu i Sikoku oraz mniejszych, które wybiorą alianci. Rozbrojeni żołnierze mieli wrócić do domów, a zbrodniarze wojenni stanąć przed sądem. Zapowiadał wolność słowa, wyznania i myśli oraz utrzymanie przemysłu pokojowego. Nie wspominał o losie cesarza ani o bombie atomowej, choć jedynym innym wyjściem nazywał szybkie i całkowite zniszczenie. Japońskie wojsko usunęło z wersji dla prasy fragmenty, które uznało za zbyt zachęcające. ZSRR przyłączył się do deklaracji 8 sierpnia, a po jej przyjęciu przez Japonię stała się ona podstawą okupacji.",
+   "opisZrodla": "1) [The Potsdam Proclamation](https://www.ibiblio.org/pha/policy/1945/450726a.html), tekst deklaracji, 1945; 2) M. Klimecki, Pekin - Szanghaj - Nankin 1937-1945, Bellona, 2008, s. 210; 3) Ray S. Cline, [Washington Command Post: The Operations Division](https://www.ibiblio.org/hyperwar/USA/USA-WD-Ops/USA-WD-Ops-17.html), Center of Military History, s. 345-346. Pomocniczo: Wesley F. Craven, James L. Cate (red.), [The Army Air Forces in World War II, t. V](https://www.ibiblio.org/hyperwar/AAF/V/AAF-V-23.html), s. 713, 729-730; [Declaration by the U.S.S.R. of a State of War with Japan](https://www.ibiblio.org/pha/policy/1945/450808a.html), 1945.",
+   "opisUwagi": "Klimecki wymienia jako współautora Clementa Attlee, a Craven i Cate Winstona Churchilla."
+  },
+  {
+   "id": "w25-1-3",
+   "typ": "znacznik",
+   "nr": "25.1.3",
+   "nazwa": "Bomba atomowa na Hiroszimę",
+   "data": "6 sierpnia 1945 r.",
+   "lat": 34.394,
+   "lng": 132.455,
+   "symbol": "atom",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Stany Zjednoczone",
+    "Japonia"
+   ],
+   "opis": "6 sierpnia 1945 r. o godzinie 8.15 amerykański bombowiec B-29 „Enola Gay” zrzucił na Hiroszimę bombę atomową, pierwszą użytą w wojnie. Do ataku wyznaczono miasto dotąd oszczędzane przez lotnictwo, z portem wojskowym oraz sztabem 2. Armii Ogólnej. Lotem z wyspy Tinian dowodził płk Paul Tibbets z 509. Grupy Mieszanej, a jego maszynie towarzyszyły dwa samoloty obserwacyjne. Załoga wystartowała o 2.45 i uzbroiła ładunek dopiero w powietrzu. Nad miastem odwołano właśnie alarm lotniczy, więc ludzie szli do pracy, a uczniowie rozbierali domy pod pasy przeciwpożarowe. Bomba wybuchła około 600 metrów nad gęsto zabudowanym śródmieściem i wywołała burzę ogniową. Zniszczeniu uległo 40 653 spośród 50 160 budynków. Zginęło 270 z 298 lekarzy, dlatego pomoc dla rannych prawie nie działała. Władze japońskie naliczyły najpierw 71 379 zabitych i zaginionych, a miasto szacuje, że do końca 1945 r. zmarło około 140 tys. ludzi, w tym Koreańczycy i Chińczycy. Szesnaście godzin po wybuchu prezydent USA Harry Truman ujawnił istnienie nowej broni i zapowiedział dalsze zniszczenia, jeśli Japonia się nie podda.",
+   "opisZrodla": "1) Wesley F. Craven, James L. Cate (red.), [The Army Air Forces in World War II, t. V](https://www.ibiblio.org/hyperwar/AAF/V/AAF-V-23.html), University of Chicago Press, 1953, s. 715-723; 2) United States Strategic Bombing Survey, [The Effects of Atomic Bombs on Hiroshima and Nagasaki](https://www.ibiblio.org/hyperwar/AAF/USSBS/AtomicEffects/AtomicEffects-2.html), 1946, s. 3-9; 3) [How many people died because of the atomic bombing?](https://www.city.hiroshima.lg.jp/english/peace/1029875/1010074.html), Miasto Hiroszima (dane japońskie). Pomocniczo: [Atomic Bombing of Hiroshima, oświadczenie prezydenta Trumana](https://www.ibiblio.org/pha/policy/1945/450806a.html), 1945.",
+   "opisUwagi": "Amerykańska komisja oceniała liczbę zabitych na 70-80 tys. i pomijała zmarłych w następnych miesiącach. Miasto Hiroszima zaznacza, że dokładna liczba pozostaje nieznana."
+  },
+  {
+   "id": "w25-2-1",
+   "typ": "znacznik",
+   "nr": "25.2.1",
+   "nazwa": "ZSRR wypowiada wojnę Japonii",
+   "data": "8 sierpnia 1945 r.",
+   "lat": 55.755,
+   "lng": 37.617,
+   "symbol": "pioro",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "ZSRR",
+    "Japonia"
+   ],
+   "opis": "8 sierpnia 1945 r. po południu ludowy komisarz spraw zagranicznych Wiaczesław Mołotow wręczył w Moskwie japońskiemu ambasadorowi Naotake Sato deklarację, że od następnego dnia ZSRR znajduje się w stanie wojny z Japonią. Dyplomata przyszedł po odpowiedź na prośbę o pośrednictwo w rokowaniach pokojowych, o którą Tokio zabiegało od tygodni. Rząd radziecki uznał, że po odrzuceniu deklaracji poczdamskiej mediacja straciła podstawę. Zapewnił, że wchodzi do wojny na wniosek aliantów, aby ją skrócić, i przyłączył się do poczdamskich warunków. W rzeczywistości zobowiązał się do tego w Jałcie, w tajnym porozumieniu przewidującym atak w ciągu trzech miesięcy od klęski Niemiec. Pakt o neutralności z 1941 r., wypowiedziany w kwietniu, formalnie obowiązywał jeszcze kilka miesięcy. Józef Stalin przyspieszył przygotowania po wybuchu bomby nad Hiroszimą. Walki zaczęły się około północy czasu miejscowego, a w Tokio dowiedziano się o nich z radia moskiewskiego. Formalną notę ambasador Jakow Malik doręczył ministrowi Shigenori Togo dopiero 10 sierpnia. Sekretarz stanu USA James Byrnes powitał decyzję z zadowoleniem, a śladem ZSRR wojnę Japonii wypowiedziała Mongolska Republika Ludowa.",
+   "opisZrodla": "1) [Declaration by the U.S.S.R. of a State of War with Japan](https://www.ibiblio.org/pha/policy/1945/450808a.html), 1945; 2) M. Klimecki, Pekin - Szanghaj - Nankin 1937-1945, Bellona, 2008, s. 212-216; 3) [Japanese Monograph nr 154](https://ibiblio.org/hyperwar/Japan/Monos/pdfs/JM-154/JM-154.pdf), Headquarters, Army Forces Far East, 1954, s. 3-7 (materiały japońskie). Pomocniczo: Tsuyoshi Hasegawa, [The Atomic Bombs and the Soviet Invasion](https://apjjf.org/?p=22204), „The Asia-Pacific Journal: Japan Focus”, t. 5, nr 8, 2007; [oświadczenie Jamesa Byrnesa](https://www.ibiblio.org/pha/policy/1945/450808b.html), 1945."
+  },
+  {
+   "id": "w25-1-4",
+   "typ": "znacznik",
+   "nr": "25.1.4",
+   "nazwa": "Bomba atomowa na Nagasaki",
+   "data": "9 sierpnia 1945 r.",
+   "lat": 32.774,
+   "lng": 129.863,
+   "symbol": "atom",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Stany Zjednoczone"
+   ],
+   "opis": "9 sierpnia 1945 r. o godzinie 11.02 amerykański bombowiec B-29 „Bock’s Car” zrzucił na Nagasaki drugą bombę atomową, nowszego typu niż pierwsza. Głównym celem była Kokura z wielkim arsenałem, a Nagasaki, ośrodek czterech zakładów Mitsubishi, stanowiło cel zapasowy. Samolot prowadził mjr Charles Sweeney. Nad Kokurą chmury trzykrotnie uniemożliwiły celowanie, a zapas paliwa szybko malał. Nad Nagasaki załoga podchodziła według radaru, lecz w ostatniej chwili bombardier dostrzegł prześwit w chmurach. Mieszkańcy nie zeszli do tuneli, ponieważ alarm odwołano o 8.30, a następny ogłoszono już po wybuchu. Bomba eksplodowała nad doliną rzeki Urakami, a wzgórza osłoniły dawne centrum. Zniszczeniu uległo 68 procent powierzchni przemysłowej poza stoczniami oraz szpital uniwersytecki i Akademia Medyczna, w której zginęło 600 z 850 studentów. Amerykańscy badacze ocenili liczbę zabitych na ponad 35 tys., a miasto podaje 73 884 zmarłych do końca 1945 r. Samolotowi kończyło się paliwo, więc lądował awaryjnie na Okinawie, a trzeciej bomby Amerykanie już nie użyli.",
+   "opisZrodla": "1) Wesley F. Craven, James L. Cate (red.), [The Army Air Forces in World War II, t. V](https://www.ibiblio.org/hyperwar/AAF/V/AAF-V-23.html), University of Chicago Press, 1953, s. 718-725; 2) United States Strategic Bombing Survey, [The Effects of Atomic Bombs on Hiroshima and Nagasaki](https://www.ibiblio.org/hyperwar/AAF/USSBS/AtomicEffects/AtomicEffects-2.html), 1946, s. 3-5, 9-11; 3) [Damage Caused by Atomic Bombing](https://nagasakipeace.jp/en/reference/materials/kids/higai.html), Miasto Nagasaki, 2021 (dane japońskie). Pomocniczo: M. Klimecki, Pekin - Szanghaj - Nankin 1937-1945, Bellona, 2008, s. 211.",
+   "opisUwagi": "Klimecki i wiele dawnych prac podają, że bombę zrzucił „The Great Artiste”, lecz raport z lotu wskazuje „Bock’s Car”. Craven i Cate piszą o zrzucie o 10.58 i wybuchu o 11.01."
+  },
+  {
+   "id": "w25-2-2",
+   "typ": "znacznik",
+   "nr": "25.2.2",
+   "nazwa": "Atak ZSRR na Mandżurię",
+   "data": "9 sierpnia – 2 września 1945 r.",
+   "lat": 45.3,
+   "lng": 124.5,
+   "symbol": "inwazja",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "ZSRR",
+    "Japonia",
+    "Chiny"
+   ],
+   "opis": "W nocy z 8 na 9 sierpnia 1945 r. Armia Czerwona uderzyła z trzech stron na Mandżukuo, państwo utworzone przez Japonię w chińskiej Mandżurii. Operacją kierował marsz. Aleksandr Wasilewski, który miał około 1,75 mln żołnierzy, 5,2 tys. czołgów i dział samobieżnych oraz tyle samo samolotów. Uderzenia trzech frontów miały zbiec się w środku kraju i odciąć Armię Kwantuńską gen. Otozo Yamady. Liczyła ona 960 tys. ludzi, lecz najlepsze dywizje wysłano wcześniej na inne fronty i zastąpiono świeżo powołanymi rekrutami. Pierwszej nocy bomby spadły na stolicę, Xinjing (dziś Changchun), a dowództwo przeniosło się do Tonghua. 17 sierpnia japoński sztab otrzymał z Tokio rozkaz przerwania ognia, a dwa dni później oddziały radzieckie wylądowały w stolicy i Mukdenie, lecz potyczki trwały jeszcze tygodniami. Japońskie dane mówią o ponad 30 tys. zabitych cywilów i tylu samych zaginionych. 14 sierpnia pod Gegenmiao kolumna pancerna zaatakowała około 1,5 tys. uchodźców, głównie kobiety i dzieci, z których większość zginęła. W Mukdenie armia japońska bezskutecznie prosiła radzieckie dowództwo o powstrzymanie grabieży i przemocy wobec mieszkańców. Straty radzieckie wyniosły ponad 12 tys. zabitych, a rozbrojonych jeńców wywieziono do obozów pracy w ZSRR.",
+   "opisZrodla": "1) M. Klimecki, Pekin - Szanghaj - Nankin 1937-1945, Bellona, 2008, s. 212-219; 2) Japanese Monographs [nr 154](https://ibiblio.org/hyperwar/Japan/Monos/pdfs/JM-154/JM-154.pdf), s. 3-24, i [nr 155](https://ibiblio.org/hyperwar/Japan/Monos/pdfs/JM-155/JM-155.pdf), s. 45, 120, Headquarters, Army Forces Far East, 1954 (materiały japońskie); 3) Mark Ealey, [An August Storm: the Soviet-Japan Endgame in the Pacific War](https://apjjf.org/Mark-Ealey/1988/article), „The Asia-Pacific Journal: Japan Focus”, t. 4, nr 2, 2006. Pomocniczo: David M. Glantz, [August Storm: Soviet Tactical and Operational Combat in Manchuria, 1945](https://apps.dtic.mil/sti/tr/pdf/ADA143942.pdf), Combat Studies Institute, 1983, s. 1-6.",
+   "opisUwagi": "Ealey podaje według danych japońskich około 26 tys. poległych żołnierzy japońskich. Lebiediew przytacza radziecki szacunek ponad 80 tys. zabitych."
+  },
+  {
+   "id": "w25-2-2a",
+   "typ": "ruch",
+   "nr": "25.2.2a",
+   "nazwa": "Front Zabajkalski → przez Wielki Chingan na Changchun i Mukden",
+   "data": "9–19 sierpnia 1945 r.",
+   "pkt": [
+    [
+     47.25,
+     117.3
+    ],
+    [
+     46.3,
+     120.4
+    ],
+    [
+     45.4,
+     122.2
+    ],
+    [
+     43.88,
+     125.2
+    ]
+   ],
+   "kolor": "#ff1744",
+   "rodzajRuchu": "wielkie-natarcie",
+   "grubosc": 7,
+   "panstwa": [
+    "ZSRR",
+    "Japonia",
+    "Mongolia"
+   ],
+   "opis": "Od 9 do 19 sierpnia 1945 r. radziecki Front Zabajkalski przeszedł z Mongolii i Zabajkala przez stepy i góry Wielkiego Chinganu do Changchunu i Mukdenu (dziś Shenyang). Jego dowódca, marsz. Rodion Malinowski, miał obejść Armię Kwantuńską od zachodu i spotkać się z frontami nacierającymi od wschodu. Na czele szła 6. Armia Pancerna gen. Andrieja Krawczenki, wspierana przez armie ogólnowojskowe i mongolsko-radziecką grupę konno-zmechanizowaną. Pierwszego dnia czołgi pokonały aż 150 kilometrów, a do 11 sierpnia utrzymywały tempo 100 kilometrów na dobę. Na północnym skrzydle inne kolumny odcięły w Hailarze japońską 80. Samodzielną Brygadę Mieszaną. Gen. Jun Ushiroku, dowódca 3. Armii Frontowej, już 10 sierpnia cofnął z zachodu 44. Armię, by bronić linii kolejowej Dalian - Changchun. Drogę zastępowała głównie 107. Dywizja Piechoty oraz lotnictwo, które 12 sierpnia wysłało 56 samolotów i na krótko spowolniło marsz. Dwa dni później Ushiroku zgodził się na dalszy odwrót, którego nie zdążono wykonać. 19 sierpnia radzieccy wysłannicy przylecieli do Changchunu i Mukdenu, a pod stolicę podeszła straż przednia. Natarcie 17. Armii gen. Aleksieja Daniłowa zmusiło też Japończyków do ustąpienia sprzed oddziałów chińskich komunistów.",
+   "opisZrodla": "1) M. Klimecki, Pekin - Szanghaj - Nankin 1937-1945, Bellona, 2008, s. 213, 216-219; 2) Japanese Monographs [nr 154](https://ibiblio.org/hyperwar/Japan/Monos/pdfs/JM-154/JM-154.pdf), s. 10-18, i [nr 155](https://ibiblio.org/hyperwar/Japan/Monos/pdfs/JM-155/JM-155.pdf), s. 16-17, 44-45, 58, Headquarters, Army Forces Far East, 1954 (materiały japońskie); 3) David M. Glantz, [August Storm: Soviet Tactical and Operational Combat in Manchuria, 1945](https://apps.dtic.mil/sti/tr/pdf/ADA143942.pdf), Combat Studies Institute, 1983, s. 1-6."
+  },
+  {
+   "id": "w25-2-2a-2",
+   "typ": "ruch",
+   "nr": "25.2.2a",
+   "nazwa": "Front Zabajkalski → przez Wielki Chingan na Changchun i Mukden",
+   "data": "9–19 sierpnia 1945 r.",
+   "pkt": [
+    [
+     45,
+     118.5
+    ],
+    [
+     43.6,
+     121.3
+    ],
+    [
+     41.8,
+     123.3
+    ]
+   ],
+   "kolor": "#ff1744",
+   "rodzajRuchu": "wielkie-natarcie",
+   "grubosc": 7,
+   "panstwa": [
+    "ZSRR",
+    "Japonia",
+    "Mongolia"
+   ],
+   "opis": "Od 9 do 19 sierpnia 1945 r. radziecki Front Zabajkalski przeszedł z Mongolii i Zabajkala przez stepy i góry Wielkiego Chinganu do Changchunu i Mukdenu (dziś Shenyang). Jego dowódca, marsz. Rodion Malinowski, miał obejść Armię Kwantuńską od zachodu i spotkać się z frontami nacierającymi od wschodu. Na czele szła 6. Armia Pancerna gen. Andrieja Krawczenki, wspierana przez armie ogólnowojskowe i mongolsko-radziecką grupę konno-zmechanizowaną. Pierwszego dnia czołgi pokonały aż 150 kilometrów, a do 11 sierpnia utrzymywały tempo 100 kilometrów na dobę. Na północnym skrzydle inne kolumny odcięły w Hailarze japońską 80. Samodzielną Brygadę Mieszaną. Gen. Jun Ushiroku, dowódca 3. Armii Frontowej, już 10 sierpnia cofnął z zachodu 44. Armię, by bronić linii kolejowej Dalian - Changchun. Drogę zastępowała głównie 107. Dywizja Piechoty oraz lotnictwo, które 12 sierpnia wysłało 56 samolotów i na krótko spowolniło marsz. Dwa dni później Ushiroku zgodził się na dalszy odwrót, którego nie zdążono wykonać. 19 sierpnia radzieccy wysłannicy przylecieli do Changchunu i Mukdenu, a pod stolicę podeszła straż przednia. Natarcie 17. Armii gen. Aleksieja Daniłowa zmusiło też Japończyków do ustąpienia sprzed oddziałów chińskich komunistów.",
+   "opisZrodla": "1) M. Klimecki, Pekin - Szanghaj - Nankin 1937-1945, Bellona, 2008, s. 213, 216-219; 2) Japanese Monographs [nr 154](https://ibiblio.org/hyperwar/Japan/Monos/pdfs/JM-154/JM-154.pdf), s. 10-18, i [nr 155](https://ibiblio.org/hyperwar/Japan/Monos/pdfs/JM-155/JM-155.pdf), s. 16-17, 44-45, 58, Headquarters, Army Forces Far East, 1954 (materiały japońskie); 3) David M. Glantz, [August Storm: Soviet Tactical and Operational Combat in Manchuria, 1945](https://apps.dtic.mil/sti/tr/pdf/ADA143942.pdf), Combat Studies Institute, 1983, s. 1-6."
+  },
+  {
+   "id": "w25-2-2b",
+   "typ": "ruch",
+   "nr": "25.2.2b",
+   "nazwa": "1. Front Dalekowschodni → Mudanjiang i Harbin",
+   "data": "9–20 sierpnia 1945 r.",
+   "pkt": [
+    [
+     44.4,
+     131.8
+    ],
+    [
+     44.55,
+     129.65
+    ],
+    [
+     45.1,
+     128.3
+    ],
+    [
+     45.7,
+     126.8
+    ]
+   ],
+   "kolor": "#ff1744",
+   "rodzajRuchu": "natarcie",
+   "grubosc": 5,
+   "panstwa": [
+    "ZSRR",
+    "Japonia"
+   ],
+   "opis": "Od 9 do 20 sierpnia 1945 r. radziecki 1. Front Dalekowschodni przebijał się z Kraju Nadmorskiego do Mudanjiangu i Harbinu we wschodniej Mandżurii. Miał rozbić japońską 1. Armię Frontową gen. Seiichi Kity i połączyć się z wojskami idącymi z zachodu. Dowódca frontu marsz. Kiriłł Mierieckow użył czterech armii ogólnowojskowych, a najsilniejsza 5. Armia gen. płk. N. Kryłowa liczyła 12 dywizji i 692 czołgi oraz działa samobieżne. Ruszyła około pierwszej w nocy, bez przygotowania artyleryjskiego, i omijała umocnienia Suifenhe. Do wieczora 11 sierpnia pokonała 80 kilometrów i sforsowała rzekę Muling. Równolegle 1. Armia Czerwonosztandarowa gen. Afanasija Biełoborodowa szła przez tajgę, torując sobie drogi. Następnego dnia pod Mulingiem przełamano pozycje 124. Dywizji Piechoty, a 14 sierpnia główną linię 126. Dywizji. Japońska 5. Armia gen. por. Noritsune Shimizu wycofała się wtedy w stronę Hengdaohezi. Mudanjiang padł do 16 sierpnia, dziesięć dni przed planowanym terminem. 1. Armia Frontowa oceniała własne straty na 40 tys. ludzi, a do Harbinu oddziały radzieckie dotarły już po japońskim rozkazie przerwania ognia.",
+   "opisZrodla": "1) David M. Glantz, [August Storm: Soviet Tactical and Operational Combat in Manchuria, 1945](https://apps.dtic.mil/sti/tr/pdf/ADA143942.pdf), Combat Studies Institute, 1983, s. 3-5, 7-39; 2) [Japanese Monograph nr 154](https://ibiblio.org/hyperwar/Japan/Monos/pdfs/JM-154/JM-154.pdf), Headquarters, Army Forces Far East, 1954, s. 63-71 (materiały japońskie); 3) M. Klimecki, Pekin - Szanghaj - Nankin 1937-1945, Bellona, 2008, s. 217. Pomocniczo: Raymond L. Garthoff, [Soviet Operations in the War with Japan, August 1945](https://www.usni.org/magazines/proceedings/1966/may/soviet-operations-war-japan-august-1945), „Proceedings”, U.S. Naval Institute, maj 1966.",
+   "opisUwagi": "Sztab japoński oceniał straty radzieckie na tym odcinku na 10 tys. ludzi i 600 czołgów. Klimecki podaje 12 031 żołnierzy i 1030 marynarzy poległych w całej kampanii."
+  },
+  {
+   "id": "w25-2-2c",
+   "typ": "ruch",
+   "nr": "25.2.2c",
+   "nazwa": "2. Front Dalekowschodni → wzdłuż Sungari na Harbin",
+   "data": "9–21 sierpnia 1945 r.",
+   "pkt": [
+    [
+     47.9,
+     132.6
+    ],
+    [
+     47.25,
+     132
+    ],
+    [
+     46.8,
+     130.4
+    ],
+    [
+     46.3,
+     129.6
+    ],
+    [
+     45.8,
+     126.8
+    ]
+   ],
+   "kolor": "#ff1744",
+   "rodzajRuchu": "natarcie",
+   "grubosc": 5,
+   "panstwa": [
+    "Japonia",
+    "ZSRR"
+   ],
+   "opis": "Od 9 do 21 sierpnia 1945 r. radziecki 2. Front Dalekowschodni i Flotylla Amurska posuwały się od Amuru w górę rzeki Sungari do Harbinu. Miały związać japońską 4. Armię i odciąć jej odwrót, podczas gdy główne uderzenia szły z zachodu i wschodu. Frontem dowodził gen. armii Maksim Purkajew, a flotyllą liczącą ponad 200 jednostek kontradm. N. Antonow. W nocy z 9 na 10 sierpnia 4 tys. żołnierzy przeprawiło się przez Amur pod Tongjiang. Dzień później okręty i piechota zaatakowały Fujin, którego broniła 134. Dywizja Piechoty. Japończycy odeszli do Jiamusi, a miasto to zostało zajęte 16 sierpnia. Drugie skrzydło frontu, idące od Błagowieszczeńska na Qiqihar, walczyło pod Aihun jeszcze po ogłoszeniu kapitulacji, do 19 sierpnia. 18 sierpnia sztab japońskiej dywizji zgłosił gotowość złożenia broni. Następnego dnia w Harbinie wylądowały z powietrza małe oddziały, a 21 i 22 sierpnia przybył cały 394. Pułk. Do końca miesiąca front przerzucił przez Amur ponad 104 tys. ludzi i 649 czołgów.",
+   "opisZrodla": "1) Raymond L. Garthoff, [Soviet Operations in the War with Japan, August 1945](https://www.usni.org/magazines/proceedings/1966/may/soviet-operations-war-japan-august-1945), „Proceedings”, U.S. Naval Institute, maj 1966; 2) [Japanese Monograph nr 155](https://ibiblio.org/hyperwar/Japan/Monos/pdfs/JM-155/JM-155.pdf), Headquarters, Army Forces Far East, 1954, s. II (materiały japońskie); 3) M. Klimecki, Pekin - Szanghaj - Nankin 1937-1945, Bellona, 2008, s. 213, 217. Pomocniczo: [Japanese Monograph nr 154](https://ibiblio.org/hyperwar/Japan/Monos/pdfs/JM-154/JM-154.pdf), 1954, s. 10."
+  },
+  {
+   "id": "w25-2-2d",
+   "typ": "ruch",
+   "nr": "25.2.2d",
+   "nazwa": "Flota Pacyfiku → porty północnej Korei",
+   "data": "9–22 sierpnia 1945 r.",
+   "pkt": [
+    [
+     43.1,
+     131.9
+    ],
+    [
+     42.3,
+     130.5
+    ],
+    [
+     41.78,
+     129.85
+    ],
+    [
+     40.6,
+     129.4
+    ],
+    [
+     39.17,
+     127.5
+    ]
+   ],
+   "kolor": "#ff1744",
+   "rodzajRuchu": "desant-morski",
+   "grubosc": 6,
+   "panstwa": [
+    "ZSRR",
+    "Japonia",
+    "Korea"
+   ],
+   "opis": "Od 9 do 22 sierpnia 1945 r. radziecka Flota Pacyfiku atakowała i zajmowała porty północnej Korei, należącej wówczas do Japonii. Miała odciąć Armię Kwantuńską od morza i wesprzeć 25. Armię, która szła wzdłuż wybrzeża. Flotą dowodził adm. I. Jumaszew, a jej lotnictwo wykonało w pierwszych dniach setki lotów na Unggi i Najin. Oba porty zajęto 11 i 12 sierpnia, niemal bez oporu, bo garnizony wycofały się w głąb lądu. 13 sierpnia w południe około 600 ludzi wylądowało w Chongjin, gdzie z pierwszego oddziału liczącego 181 żołnierzy ocalało 39. Obroną kierował gen. por. Sokichi Nishiwaki, komendant okręgu Nanam. Walki uliczne trwały do przybycia 13. Brygady Piechoty Morskiej w nocy z 14 na 15 sierpnia. Port opanowano 16 sierpnia, choć japońskie oddziały odcięte od łączności strzelały dalej do 18 sierpnia. 21 sierpnia dwutysięczny desant wszedł bez walki do Wonsanu, a dzień później garnizon się poddał. Oddziały radzieckie usadowiły się w ten sposób na północ od 38. równoleżnika.",
+   "opisZrodla": "1) Raymond L. Garthoff, [Soviet Operations in the War with Japan, August 1945](https://www.usni.org/magazines/proceedings/1966/may/soviet-operations-war-japan-august-1945), „Proceedings”, U.S. Naval Institute, maj 1966; 2) [Japanese Monograph nr 155](https://ibiblio.org/hyperwar/Japan/Monos/pdfs/JM-155/JM-155.pdf), Headquarters, Army Forces Far East, 1954, s. II, 257-265 (materiały japońskie); 3) M. Klimecki, Pekin - Szanghaj - Nankin 1937-1945, Bellona, 2008, s. 216-217.",
+   "opisUwagi": "Garthoff podaje japońskie straty w Chongjin na ponad 3 tys. ludzi, głównie jeńców, a monografia japońska mówi o około 230 poległych."
+  },
+  {
+   "id": "w25-2-3",
+   "typ": "ruch",
+   "nr": "25.2.3",
+   "nazwa": "Armia Czerwona → południowy Sachalin",
+   "data": "11–25 sierpnia 1945 r.",
+   "pkt": [
+    [
+     50.3,
+     142.75
+    ],
+    [
+     49.23,
+     143.05
+    ],
+    [
+     46.96,
+     142.74
+    ]
+   ],
+   "kolor": "#ff1744",
+   "rodzajRuchu": "natarcie",
+   "grubosc": 5,
+   "panstwa": [
+    "Japonia",
+    "ZSRR"
+   ],
+   "opis": "Od 11 do 25 sierpnia 1945 r. wojska radzieckie opanowały południową część Sachalinu, czyli japońską prefekturę Karafuto, utraconą przez Rosję w 1905 r. Walkę prowadziła 16. Armia gen. mjr. L. Czeremisowa, przede wszystkim 56. Korpus Strzelecki gen. por. A. Djakonowa. Wyspy broniła 88. Dywizja Piechoty, licząca około 20 tys. ludzi. Natarcie wzdłuż jedynej drogi na południe utknęło na umocnionej linii pod Kotonem (dziś Pobiedino), głębokiej na 30 kilometrów. 16 sierpnia na tyłach obrońców, w porcie Toro (dziś Szachtiorsk), wylądował pierwszy desant morski. 20 sierpnia drugi desant, liczący 3,5 tys. ludzi, zajął po walce Maokę (dziś Chołmsk), gdzie na ewakuację czekało około 18 tys. uchodźców. Według japońskich zapisów, przytoczonych przez Marka Ealeya, zginęło tam tego ranka około tysiąca osób. 22 sierpnia bomby spadły na tłum w Toyoharze (dziś Jużnosachalińsk), a u brzegów Hokkaido zatopiono statki z uciekinierami. 25 sierpnia padł port Otomari (dziś Korsakow), a do niewoli trafiło ponad 18 tys. żołnierzy. Większość Japończyków wyjechała w następnych latach, natomiast około 43 tys. koreańskich robotników pozostało na wyspie.",
+   "opisZrodla": "1) Raymond L. Garthoff, [Soviet Operations in the War with Japan, August 1945](https://www.usni.org/magazines/proceedings/1966/may/soviet-operations-war-japan-august-1945), „Proceedings”, U.S. Naval Institute, maj 1966; 2) Mark Ealey, [An August Storm: the Soviet-Japan Endgame in the Pacific War](https://apjjf.org/Mark-Ealey/1988/article), „The Asia-Pacific Journal: Japan Focus”, t. 4, nr 2, 2006; 3) M. Klimecki, Pekin - Szanghaj - Nankin 1937-1945, Bellona, 2008, s. 217. Pomocniczo: [Japanese Monograph nr 155](https://ibiblio.org/hyperwar/Japan/Monos/pdfs/JM-155/JM-155.pdf), 1954, s. 281 (repatriacja z Karafuto).",
+   "opisUwagi": "Garthoff podaje dla Maoki co najmniej 200 zabitych i 600 jeńców po stronie japońskiej, a Ealey około tysiąca ofiar ostrzału. Klimecki wymienia tylko początek natarcia, 11 sierpnia."
+  },
+  {
+   "id": "w25-2-3-2",
+   "typ": "ruch",
+   "nr": "25.2.3",
+   "nazwa": "Armia Czerwona → południowy Sachalin",
+   "data": "11–25 sierpnia 1945 r.",
+   "pkt": [
+    [
+     48.97,
+     140.3
+    ],
+    [
+     47.6,
+     141.2
+    ],
+    [
+     47.05,
+     142.03
+    ]
+   ],
+   "kolor": "#ff1744",
+   "rodzajRuchu": "natarcie",
+   "grubosc": 5,
+   "panstwa": [
+    "Japonia",
+    "ZSRR"
+   ],
+   "opis": "Od 11 do 25 sierpnia 1945 r. wojska radzieckie opanowały południową część Sachalinu, czyli japońską prefekturę Karafuto, utraconą przez Rosję w 1905 r. Walkę prowadziła 16. Armia gen. mjr. L. Czeremisowa, przede wszystkim 56. Korpus Strzelecki gen. por. A. Djakonowa. Wyspy broniła 88. Dywizja Piechoty, licząca około 20 tys. ludzi. Natarcie wzdłuż jedynej drogi na południe utknęło na umocnionej linii pod Kotonem (dziś Pobiedino), głębokiej na 30 kilometrów. 16 sierpnia na tyłach obrońców, w porcie Toro (dziś Szachtiorsk), wylądował pierwszy desant morski. 20 sierpnia drugi desant, liczący 3,5 tys. ludzi, zajął po walce Maokę (dziś Chołmsk), gdzie na ewakuację czekało około 18 tys. uchodźców. Według japońskich zapisów, przytoczonych przez Marka Ealeya, zginęło tam tego ranka około tysiąca osób. 22 sierpnia bomby spadły na tłum w Toyoharze (dziś Jużnosachalińsk), a u brzegów Hokkaido zatopiono statki z uciekinierami. 25 sierpnia padł port Otomari (dziś Korsakow), a do niewoli trafiło ponad 18 tys. żołnierzy. Większość Japończyków wyjechała w następnych latach, natomiast około 43 tys. koreańskich robotników pozostało na wyspie.",
+   "opisZrodla": "1) Raymond L. Garthoff, [Soviet Operations in the War with Japan, August 1945](https://www.usni.org/magazines/proceedings/1966/may/soviet-operations-war-japan-august-1945), „Proceedings”, U.S. Naval Institute, maj 1966; 2) Mark Ealey, [An August Storm: the Soviet-Japan Endgame in the Pacific War](https://apjjf.org/Mark-Ealey/1988/article), „The Asia-Pacific Journal: Japan Focus”, t. 4, nr 2, 2006; 3) M. Klimecki, Pekin - Szanghaj - Nankin 1937-1945, Bellona, 2008, s. 217. Pomocniczo: [Japanese Monograph nr 155](https://ibiblio.org/hyperwar/Japan/Monos/pdfs/JM-155/JM-155.pdf), 1954, s. 281 (repatriacja z Karafuto).",
+   "opisUwagi": "Garthoff podaje dla Maoki co najmniej 200 zabitych i 600 jeńców po stronie japońskiej, a Ealey około tysiąca ofiar ostrzału. Klimecki wymienia tylko początek natarcia, 11 sierpnia."
+  },
+  {
+   "id": "w25-2-4",
+   "typ": "ruch",
+   "nr": "25.2.4",
+   "nazwa": "Armia Czerwona → Wyspy Kurylskie (Szumszu)",
+   "data": "18 sierpnia – 5 września 1945 r.",
+   "pkt": [
+    [
+     53,
+     158.7
+    ],
+    [
+     51.4,
+     157.2
+    ],
+    [
+     50.75,
+     156.25
+    ]
+   ],
+   "kolor": "#ff1744",
+   "rodzajRuchu": "desant-morski",
+   "grubosc": 6,
+   "panstwa": [
+    "ZSRR",
+    "Japonia"
+   ],
+   "opis": "Od 18 sierpnia do 5 września 1945 r. wojska radzieckie zajęły należące do Japonii Wyspy Kurylskie, zaczynając od północnej Szumszu. Rozkaz wydano 15 sierpnia, w dniu, w którym cesarz ogłosił zakończenie wojny. Desantem z Kamczatki dowodził gen. mjr Aleksiej Gnieczko, a trzonem sił była 101. Dywizja Strzelecka. Nad ranem, we mgle, na Szumszu zaczęło lądować 8,8 tys. żołnierzy, pod ogniem baterii nadbrzeżnych. Podobnie liczny garnizon z 91. Dywizji Piechoty gen. por. Fusakiego Tsutsumiego odpowiedział kontratakiem 11. Pułku Czołgów płk. Sueo Ikedy. Rozmowy o zawieszeniu broni przeplatały się ze strzelaniną do 23 sierpnia, gdy załoga wyspy się poddała. Dalsze wyspy, Paramushiro, Urup, Etorofu i Kunashiri, zajmowano już bez walki, a 5 września ostatnie wysepki koło Hokkaido. Garthoff podaje blisko 64 tys. jeńców z całego archipelagu. Dziennik bojowy desantu odnotował za pierwszy dzień 516 poległych własnych oraz 234 zabitych Japończyków. Archipelag obiecano ZSRR w Jałcie, ale Japonia nie uznała utraty wysp najbliższych Hokkaido i ich status pozostał sporny.",
+   "opisZrodla": "1) Raymond L. Garthoff, [Soviet Operations in the War with Japan, August 1945](https://www.usni.org/magazines/proceedings/1966/may/soviet-operations-war-japan-august-1945), „Proceedings”, U.S. Naval Institute, maj 1966; 2) Mark Ealey, [An August Storm: the Soviet-Japan Endgame in the Pacific War](https://apjjf.org/Mark-Ealey/1988/article), „The Asia-Pacific Journal: Japan Focus”, t. 4, nr 2, 2006; 3) M. Klimecki, Pekin - Szanghaj - Nankin 1937-1945, Bellona, 2008, s. 217-218. Pomocniczo: Yutaka Itani, [占守島・1945年8月](https://src-h.slav.hokudai.ac.jp/publictn/JapanBorderReview/no2/02_itani.pdf) (Szumszu, sierpień 1945), „Kyokai Kenkyu”, nr 2, 2011, s. 31-64 (materiały japońskie i radzieckie).",
+   "opisUwagi": "Klimecki podaje 17 sierpnia, czyli dzień wyjścia desantu w morze. Według Ealeya poległo ponad tysiąc żołnierzy radzieckich i mniej więcej o połowę mniej japońskich."
+  },
+  {
+   "id": "w25-2-4-2",
+   "typ": "ruch",
+   "nr": "25.2.4",
+   "nazwa": "Armia Czerwona → Wyspy Kurylskie (Szumszu)",
+   "data": "18 sierpnia – 5 września 1945 r.",
+   "pkt": [
+    [
+     50.6,
+     155.9
+    ],
+    [
+     47.5,
+     152.9
+    ],
+    [
+     45,
+     147.8
+    ]
+   ],
+   "kolor": "#ff1744",
+   "rodzajRuchu": "desant-morski",
+   "grubosc": 6,
+   "panstwa": [
+    "ZSRR",
+    "Japonia"
+   ],
+   "opis": "Od 18 sierpnia do 5 września 1945 r. wojska radzieckie zajęły należące do Japonii Wyspy Kurylskie, zaczynając od północnej Szumszu. Rozkaz wydano 15 sierpnia, w dniu, w którym cesarz ogłosił zakończenie wojny. Desantem z Kamczatki dowodził gen. mjr Aleksiej Gnieczko, a trzonem sił była 101. Dywizja Strzelecka. Nad ranem, we mgle, na Szumszu zaczęło lądować 8,8 tys. żołnierzy, pod ogniem baterii nadbrzeżnych. Podobnie liczny garnizon z 91. Dywizji Piechoty gen. por. Fusakiego Tsutsumiego odpowiedział kontratakiem 11. Pułku Czołgów płk. Sueo Ikedy. Rozmowy o zawieszeniu broni przeplatały się ze strzelaniną do 23 sierpnia, gdy załoga wyspy się poddała. Dalsze wyspy, Paramushiro, Urup, Etorofu i Kunashiri, zajmowano już bez walki, a 5 września ostatnie wysepki koło Hokkaido. Garthoff podaje blisko 64 tys. jeńców z całego archipelagu. Dziennik bojowy desantu odnotował za pierwszy dzień 516 poległych własnych oraz 234 zabitych Japończyków. Archipelag obiecano ZSRR w Jałcie, ale Japonia nie uznała utraty wysp najbliższych Hokkaido i ich status pozostał sporny.",
+   "opisZrodla": "1) Raymond L. Garthoff, [Soviet Operations in the War with Japan, August 1945](https://www.usni.org/magazines/proceedings/1966/may/soviet-operations-war-japan-august-1945), „Proceedings”, U.S. Naval Institute, maj 1966; 2) Mark Ealey, [An August Storm: the Soviet-Japan Endgame in the Pacific War](https://apjjf.org/Mark-Ealey/1988/article), „The Asia-Pacific Journal: Japan Focus”, t. 4, nr 2, 2006; 3) M. Klimecki, Pekin - Szanghaj - Nankin 1937-1945, Bellona, 2008, s. 217-218. Pomocniczo: Yutaka Itani, [占守島・1945年8月](https://src-h.slav.hokudai.ac.jp/publictn/JapanBorderReview/no2/02_itani.pdf) (Szumszu, sierpień 1945), „Kyokai Kenkyu”, nr 2, 2011, s. 31-64 (materiały japońskie i radzieckie).",
+   "opisUwagi": "Klimecki podaje 17 sierpnia, czyli dzień wyjścia desantu w morze. Według Ealeya poległo ponad tysiąc żołnierzy radzieckich i mniej więcej o połowę mniej japońskich."
+  },
+  {
+   "id": "w25-5-2",
+   "typ": "znacznik",
+   "nr": "25.5.2",
+   "nazwa": "Pojmanie Puyi w Mukdenie",
+   "data": "19 sierpnia 1945 r.",
+   "lat": 41.8,
+   "lng": 123.45,
+   "symbol": "wiezienie",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Japonia",
+    "ZSRR"
+   ],
+   "opis": "19 sierpnia 1945 r. na lotnisku w Mukdenie (dziś Shenyang) radzieccy żołnierze oddziału powietrznodesantowego pojmali Puyi, cesarza zależnego od Japonii Mandżukuo. Kilka dni wcześniej opuścił on stolicę Changchun, a po drodze widział tłumy uciekających japońskich cywilów. Na lotnisku czekał na samolot do Japonii razem ze świtą i ministrami swojego rządu. Tego samego dnia zawieziono go do sztabu armii gen. płk. Andrieja Krawczenki, o czym marsz. Aleksandr Wasilewski zameldował Józefowi Stalinowi. Nazajutrz internowany przyleciał do Czyty, gdzie umieszczono go z dziewięcioosobową świtą i około piętnastoma ministrami w obiekcie nr 30 w Mołokowce. W czasie przesłuchań prosił o pozostawienie go w ZSRR, bo obawiał się śmierci w Japonii. W październiku przeniesiono go do obiektu specjalnego pod Chabarowskiem. Latem 1946 r. zeznawał w Tokio jako świadek na procesie japońskich przywódców. W 1950 r. władze radzieckie przekazały go Chińskiej Republice Ludowej, gdzie więziono go do amnestii w 1959 r. Jego pojmanie zakończyło istnienie Mandżukuo, utworzonego przez Japonię w 1932 r.",
+   "opisZrodla": "1) S. I. Kuzniecow, S. W. Karasiew, [Internowanie w ZSRR najwyższego dowództwa Armii Kwantuńskiej, cesarza i rządu Mandżukuo](https://src-h.slav.hokudai.ac.jp/publictn/81/page_0312.pdf), Slavic Research Center, Hokkaido University, s. 3-12; 2) M. Klimecki, Pekin - Szanghaj - Nankin 1937-1945, Bellona, 2008, s. 218; 3) [Ostatni cesarz Chin](https://chiculture.org.hk/en/photo-story/3152), chiculture.org.hk, Hongkong (źródło chińskie). Pomocniczo: [Depesza Aleksandra Wasilewskiego do Stalina z 20 sierpnia 1945 r.](https://digitalarchive.wilsoncenter.org/document/122336), Wilson Center Digital Archive.",
+   "opisUwagi": "Autorzy rosyjscy podają jako dzień przekazania Chinom raz 1, raz 2 lipca 1950 r."
+  },
+  {
+   "id": "w25-4-1",
+   "typ": "znacznik",
+   "nr": "25.4.1",
+   "nazwa": "Narady cesarskie i decyzja o kapitulacji",
+   "data": "9–10 i 14 sierpnia 1945 r.",
+   "lat": 35.683,
+   "lng": 139.755,
+   "symbol": "korona",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "ZSRR"
+   ],
+   "opis": "W nocy z 9 na 10 sierpnia i rankiem 14 sierpnia 1945 r. cesarz Hirohito na dwóch naradach w Tokio rozstrzygnął spór rządu i dowództwa, nakazując przyjęcie warunków kapitulacji. Najwyższa Rada Kierowania Wojną, która zebrała się po ataku ZSRR, podzieliła się trzech na trzech. Premier adm. Kantaro Suzuki, minister spraw zagranicznych Shigenori Togo i minister marynarki adm. Mitsumasa Yonai chcieli jedynie zachowania pozycji cesarza. Minister wojny gen. Korechika Anami i szefowie sztabów, gen. Yoshijiro Umezu i adm. Soemu Toyoda, żądali też, by nie było okupacji, a Japonia sama rozbroiła wojska i sądziła przestępców. Gabinet również się podzielił, więc Suzuki zwołał na 23.30 naradę przed cesarzem. Przed świtem Hirohito poparł Togo, a noty wysłano przez Szwajcarię i Szwecję. Alianci odpisali 11 sierpnia, że cesarz będzie podlegał ich naczelnemu dowódcy, a ustrój wybierze naród. Szefowie sztabów domagali się wyjaśnień i nie zgodzili się na kolejną naradę. 14 sierpnia cesarz zwołał ją sam, na godzinę dziesiątą, i uznał odpowiedź za możliwą do przyjęcia. Polecił przygotować reskrypt i zaproponował, że osobiście przemówi przez radio.",
+   "opisZrodla": "1) United States Strategic Bombing Survey, [Japan's Struggle to End the War](https://ibiblio.org/hyperwar/AAF/USSBS/JapansStruggle/index.html), 1946, s. 8-9; 2) M. Klimecki, Pekin - Szanghaj - Nankin 1937-1945, Bellona, 2008, s. 220-222; 3) Tsuyoshi Hasegawa, [The Atomic Bombs and the Soviet Invasion: What Drove Japan's Decision to Surrender?](https://apjjf.org/?p=22204), „The Asia-Pacific Journal: Japan Focus”, t. 5, nr 8, 2007. Pomocniczo: [Zeznanie adm. Soemu Toyody](https://ibiblio.org/hyperwar/AAF/USSBS/IJO/IJO-75.html), United States Strategic Bombing Survey, 1945, s. 321-322 (relacja japońska); [odpowiedź sekretarza stanu Jamesa Byrnesa](https://www.ibiblio.org/pha/policy/1945/450811a.html), 1945.",
+   "opisUwagi": "Klimecki datuje pierwszą naradę na noc z 10 na 11 sierpnia, a pozostałe źródła na noc z 9 na 10 sierpnia."
+  },
+  {
+   "id": "w25-4-2",
+   "typ": "znacznik",
+   "nr": "25.4.2",
+   "nazwa": "Nieudany pucz w pałacu cesarskim",
+   "data": "14–15 sierpnia 1945 r.",
+   "lat": 35.687,
+   "lng": 139.753,
+   "symbol": "karabin",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Japonia"
+   ],
+   "opis": "W nocy z 14 na 15 sierpnia 1945 r. grupa oficerów japońskiej armii opanowała teren pałacu cesarskiego w Tokio, próbując nie dopuścić do ogłoszenia kapitulacji. Spisek zawiązali ppłk Jiro Shiizaki i mjr Kenji Hatanaka z Biura Spraw Wojskowych oraz dwaj oficerowie sztabu 1. Dywizji Gwardii Cesarskiej, mjr Sadakichi Ishihara i mjr Hisashi Koga. Liczyli, że za przykładem tej jednostki pójdą całe siły lądowe. Dowódca dywizji gen. por. Takeshi Mori odmówił złamania rozkazów i został zastrzelony. Spiskowcy wydali w jego imieniu fałszywy rozkaz, na którego podstawie 2. Pułk Gwardii Cesarskiej wzmocnił straże i odciął pałac od świata. Hatanaka bez skutku szukał płyty z nagranym poprzedniego wieczoru przemówieniem cesarza. Minister wojny gen. Korechika Anami, na którego poparcie liczono, nie przyłączył się do buntu. Gen. Shizuichi Tanaka, dowódca 12. Armii Frontowej, na wieść o śmierci Moriego osobiście przejął dowodzenie dywizją, przybył do pałacu i rankiem zakończył zajścia. Shiizaki, Hatanaka i Koga odebrali sobie życie, a Ishihara zginął później, gdy próbował rozproszyć w parku Ueno demonstrację podobnych przeciwników kapitulacji. W południe 15 sierpnia radio nadało nagranie zgodnie z planem.",
+   "opisZrodla": "1) [Japanese Monographs nr 17-20](https://www.ibiblio.org/hyperwar/Japan/Monos/), Headquarters, Army Forces Far East, s. 240-242 (materiały japońskie); 2) M. Klimecki, Pekin - Szanghaj - Nankin 1937-1945, Bellona, 2008, s. 222-223; 3) Ian W. Toll, fragment książki „Twilight of the Gods”, [„TIME”](https://time.com/5877433), 2020. Pomocniczo: [Japanese Monograph nr 45](https://www.ibiblio.org/hyperwar/Japan/Monos/JM-45/), s. 341-342; Kazutoshi Hando, fragment książki o najdłuższym dniu Japonii, [Bunshun Online](https://bunshun.jp/articles/-/64680?page=3), 2023.",
+   "opisUwagi": "Japanese Monograph nr 45 przesuwa rozmowę z Morim na południe 14 sierpnia, a monografie nr 17-20 podają północ."
+  },
+  {
+   "id": "w25-1-5",
+   "typ": "znacznik",
+   "nr": "25.1.5",
+   "nazwa": "Cesarz ogłasza kapitulację Japonii",
+   "data": "15 sierpnia 1945 r.",
+   "lat": 35.68,
+   "lng": 139.76,
+   "symbol": "radio",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Japonia",
+    "ZSRR",
+    "Stany Zjednoczone",
+    "Szwajcaria"
+   ],
+   "opis": "15 sierpnia 1945 r. w południe japońskie radio nadało nagrane przemówienie cesarza Hirohito, który zawiadomił poddanych o przyjęciu warunków aliantów. Rząd przekazał tę decyzję czterem mocarstwom dzień wcześniej, za pośrednictwem Szwajcarii. Większość Japończyków po raz pierwszy usłyszała głos władcy. Cesarz przyznał, że wojna nie potoczyła się na korzyść kraju, lecz słowa „kapitulacja” nie wypowiedział. Jako powód wskazał nową, okrutną bombę, a wojnę z USA i Wielką Brytanią tłumaczył obroną bytu państwa. Osobny reskrypt do żołnierzy z 17 sierpnia wymieniał już przystąpienie ZSRR do wojny, a o bombie milczał. W Waszyngtonie prezydent Harry Truman ogłosił koniec walk wieczorem 14 sierpnia czasu miejscowego i dał pracownikom dwa dni wolne. Historycy spierają się, co przesądziło o decyzji Tokio. Sadao Asada i Richard Frank wskazują na zniszczenie Hiroszimy, a Tsuyoshi Hasegawa na atak ZSRR, który przekreślił nadzieje na mediację Moskwy. Amerykańska komisja do oceny bombardowań uznała w 1946 r., że Japonia poddałaby się przed końcem roku także bez obu wydarzeń, co Barton Bernstein podważył.",
+   "opisZrodla": "1) Tsuyoshi Hasegawa, [The Atomic Bombs and the Soviet Invasion: What Drove Japan's Decision to Surrender?](https://apjjf.org/?p=22204), „The Asia-Pacific Journal: Japan Focus”, t. 5, nr 8, 2007; 2) M. Klimecki, Pekin - Szanghaj - Nankin 1937-1945, Bellona, 2008, s. 222-223; 3) United States Strategic Bombing Survey, [Japan's Struggle to End the War](https://ibiblio.org/hyperwar/AAF/USSBS/JapansStruggle/index.html), 1946, s. 8-9, 13. Pomocniczo: [Przemówienie cesarza](https://www.ibiblio.org/pha/policy/1945/450814c.html) i [reskrypt do wojsk](https://www.ibiblio.org/pha/policy/1945/450817a.html), 1945; [Reactions to Japan's Capitulation](https://www.ibiblio.org/hyperwar/OnlineLibrary/photos/events/wwii-pac/japansur/js-2.htm), Naval Historical Center."
+  },
+  {
+   "id": "w25-4-3",
+   "typ": "znacznik",
+   "nr": "25.4.3",
+   "nazwa": "Rząd księcia Higashikuniego",
+   "data": "17 sierpnia 1945 r.",
+   "lat": 35.675,
+   "lng": 139.745,
+   "symbol": "zmiana-rzadu",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Japonia"
+   ],
+   "opis": "17 sierpnia 1945 r. książę Naruhiko Higashikuni, generał armii japońskiej, objął urząd premiera Japonii po ustąpieniu gabinetu adm. Kantaro Suzukiego. Misję utworzenia rządu cesarz powierzył mu dzień wcześniej. Po raz pierwszy na czele rządu stanął członek rodziny cesarskiej, którego autorytet miał ułatwić posłuszeństwo wojska wobec kapitulacji. Premier początkowo sam kierował ministerstwem wojny, a 23 sierpnia przekazał je Sadamu Shimomurze. Marynarką nadal zarządzał Mitsumasa Yonai, sprawy zagraniczne objął Mamoru Shigemitsu, a miejsce w gabinecie dostał także były premier Fumimaro Konoe. W pierwszym przemówieniu Higashikuni zapowiedział obronę ustroju cesarskiego, ale także swobodę dyskusji i zakładania stowarzyszeń oraz poprawę zaopatrzenia w żywność, odzież i mieszkania. 5 września przedstawił parlamentowi przyczyny klęski, wśród nich spadek przewozów morskich do jednej czwartej, a kolejowych poniżej połowy dawnego poziomu. Wezwał wtedy cały naród do powszechnej skruchy. Jego rząd przeprowadził wojsko przez kapitulację i pierwsze tygodnie okupacji. Upadł na początku października, sprzeciwiwszy się amerykańskiemu nakazowi zwolnienia więźniów politycznych, a zastąpił go gabinet Kijuro Shidehary.",
+   "opisZrodla": "1) M. Klimecki, Pekin - Szanghaj - Nankin 1937-1945, Bellona, 2008, s. 223-224; 2) [Gabinet Higashikuniego](https://www.ndl.go.jp/constitution/gaisetsu/43rd.html), Narodowa Biblioteka Parlamentarna Japonii (źródło japońskie); 3) Jason Dawsey, [The End of World War II in Japan and the Question of Democracy](https://www.nationalww2museum.org/war/articles/end-of-war-in-japan-american-occupation), The National WWII Museum, 2020; Uwaga: dzień dymisji (9 października) podają Dawsey i Archiwum Narodowe Japonii. Pomocniczo: [Przemówienie premiera z 17 sierpnia](https://www.ibiblio.org/pha/policy/1945/450817c.html) i [wystąpienie w parlamencie 5 września 1945 r.](https://www.ibiblio.org/pha/policy/1945/450905a.html); [Od kapitulacji do okupacji](https://www.archives.go.jp/exhibition/digital/s20/contents/6_01.html), Archiwum Narodowe Japonii."
+  },
+  {
+   "id": "w25-4-4",
+   "typ": "znacznik",
+   "nr": "25.4.4",
+   "nazwa": "Delegacja japońska w Manili",
+   "data": "19–20 sierpnia 1945 r.",
+   "lat": 14.6,
+   "lng": 120.98,
+   "symbol": "rozmowy",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Japonia"
+   ],
+   "opis": "19 i 20 sierpnia 1945 r. japońska delegacja omówiła w Manili z oficerami sztabu gen. armii Douglasa MacArthura wykonanie kapitulacji. Szesnastu wysłanników prowadził zastępca szefa Sztabu Generalnego gen. por. Torashiro Kawabe. Rankiem opuścili Kisarazu nad Zatoką Tokijską dwoma rozbrojonymi bombowcami, pomalowanymi na biało i oznaczonymi zielonymi krzyżami. Na wysepce Ie Shima koło Okinawy przesiedli się do amerykańskiego transportowca i około osiemnastej wylądowali na Nichols Field. MacArthur nie przyszedł na spotkanie, a rozmowy w ratuszu prowadził jego szef sztabu gen. por. Richard Sutherland. Japończycy przekazali mapy i zestawienia swoich sił, które tłumacze opracowywali przez całą noc. Kawabe obawiał się nieobliczalnych reakcji wojska i ludności, więc uzyskał przesunięcie pierwszych lądowań z 25 na 28 sierpnia. Uzgodniono, że Japończycy sami rozbroją swoje oddziały pod nadzorem zwycięzców. Goście otrzymali projekt aktu kapitulacji, proklamacji cesarza i rozkazu ogólnego nr 1. W drodze powrotnej ich samolot lądował przymusowo na plaży pod Hamamatsu, przez co dotarli do premiera z siedmiogodzinnym opóźnieniem.",
+   "opisZrodla": "1) [Reports of General MacArthur, t. I](https://www.ibiblio.org/hyperwar/USA/RptsMacA/I/RptsI-14.html), Center of Military History, s. 446-449; 2) M. Klimecki, Pekin - Szanghaj - Nankin 1937-1945, Bellona, 2008, s. 224; 3) [Japanese Envoys Fly to Manila, 19-20 August 1945](https://www.ibiblio.org/hyperwar/OnlineLibrary/photos/events/wwii-pac/japansur/js-3a.htm), Naval Historical Center. Pomocniczo: [Exchange of Messages Between General MacArthur and Japanese General Headquarters on Manila Meeting](https://www.ibiblio.org/pha/policy/1945/450815b.html), 1945.",
+   "opisUwagi": "Klimecki podaje jako przewodniczącego gen. Masakazu Kawabe, a źródła amerykańskie gen. por. Torashiro Kawabe."
+  },
+  {
+   "id": "w25-5-3",
+   "typ": "znacznik",
+   "nr": "25.5.3",
+   "nazwa": "Rozmowy kapitulacyjne w Zhijiangu",
+   "data": "21–23 sierpnia 1945 r.",
+   "lat": 27.44,
+   "lng": 109.68,
+   "symbol": "kapitulacja",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Chiny",
+    "Japonia",
+    "Stany Zjednoczone"
+   ],
+   "opis": "Od 21 do 23 sierpnia 1945 r. w Zhijiangu w prowincji Hunan wysłannicy japońskiej Armii Ekspedycyjnej w Chinach odbierali od dowództwa chińskiego instrukcje w sprawie kapitulacji. Miejscowość miała lotnisko używane w czasie wojny przez lotnictwo chińskie i amerykańskie, a front nigdy do niej nie dotarł. Delegacji przewodniczył Takeo Imai, zastępca szefa sztabu gen. Yasuji Okamury. Stronę chińską reprezentował gen. Xiao Yisu, szef sztabu naczelnego dowódcy wojsk lądowych gen. He Yingqina, a obok niego zasiedli gen. Leng Xin i Amerykanin gen. bryg. Haydon Boatner. Pierwsze spotkanie zaczęło się 21 sierpnia około 15.20 w drewnianej sali o wymiarach 20 na 8 metrów, a wypowiedzi tłumaczono na trzy języki. Imai przekazał mapę rozmieszczenia wojsk, lecz nie miał ich wykazu i zaznaczył, że Okamurze nie podlegają siły na Formozie i w Indochinach. Otrzymał memorandum nr 1, które nakazywało Japończykom poddać się wyznaczonym chińskim dowódcom. Pokwitował je podpisem i pieczęcią. Przez następne dwa dni Japończycy odpowiadali na szczegółowe pytania sztabowców. 23 sierpnia He Yingqin zawiadomił Imaiego, że sam akt zostanie podpisany w Nankinie, po czym delegacja odleciała.",
+   "opisZrodla": "1) Motohiro Fujii, [The Kuomintang Army in the War Termination Process of 1945](https://www.nids.mod.go.jp/english/publication/security/pdf/2022/01/08.pdf), „Security & Strategy”, t. 2, National Institute for Defense Studies, 2022, s. 79-97 (praca japońska); 2) [Przyjęcie kapitulacji w Nankinie](https://news.bjd.com.cn/2022/09/09/10152301.shtml), „Beijing Ribao”, 2022 (źródło chińskie); 3) Hu Jian, [Rozmowy w Zhijiangu](https://m.thepaper.cn/baijiahao_31443117), „The Paper”, 2025, na podstawie „Lao zhaopian”, nr 97 (źródło chińskie).",
+   "opisUwagi": "Fujii podaje, że z Imaim przybyły cztery osoby, a Hu Jian mówi o czteroosobowej delegacji; uczestniczący Amerykanin w źródłach chińskich nosi zniekształcone nazwisko."
+  },
+  {
+   "id": "w25-1-6a",
+   "typ": "ruch",
+   "nr": "25.1.6a",
+   "nazwa": "Amerykanie → Atsugi i Zatoka Tokijska",
+   "data": "27 sierpnia – 2 września 1945 r.",
+   "pkt": [
+    [
+     26.4,
+     127.8
+    ],
+    [
+     31,
+     134.5
+    ],
+    [
+     35.3,
+     139.4
+    ]
+   ],
+   "kolor": "#e040fb",
+   "rodzajRuchu": "wkroczenie",
+   "grubosc": 4,
+   "panstwa": [
+    "Japonia",
+    "Stany Zjednoczone"
+   ],
+   "opis": "Od 27 sierpnia do 2 września 1945 r. amerykańska 3. Flota i oddziały 8. Armii USA zajęły brzegi Zatoki Tokijskiej, rozpoczynając okupację Japonii. Miały opanować stolicę i jej porty, zanim większe siły rozejdą się po kraju. Flotą dowodził adm. William F. Halsey, a wojskami lądowymi gen. por. Robert L. Eichelberger. 27 sierpnia okręty, prowadzone przez japońskich pilotów, stanęły w zatoce Sagami, a następnego dnia pierwsze wpłynęły do Zatoki Tokijskiej. Tajfun opóźnił działania o dwa dni, dlatego dopiero 28 sierpnia 150 łącznościowców i saperów wylądowało w Atsugi, około 30 km od Tokio. 30 sierpnia od szóstej rano samoloty z Okinawy lądowały tam co trzy minuty i do wieczora przywiozły 4200 żołnierzy 11. Dywizji Powietrznodesantowej. W tym czasie 4. Pułk Piechoty Morskiej zajął bazę Yokosuka, a załoga pryzowa pancernik „Nagato”. Japończycy unieszkodliwili wcześniej działa i nie stawiali oporu. Zespoły ratunkowe wywiozły pierwszej nocy 739 jeńców alianckich z okolicznych obozów. Spadochroniarze zajęli port w Jokohamie, gdzie 2 września zaczęła wyładunek 1. Dywizja Kawalerii.",
+   "opisZrodla": "1) [Reports of General MacArthur, t. I](https://www.ibiblio.org/hyperwar/USA/RptsMacA/I/RptsI-14.html), Center of Military History, s. 450-454; 2) Benis M. Frank, Henry I. Shaw, [Victory and Occupation](https://www.ibiblio.org/hyperwar/USMC/V/USMC-V-IV-1.html), History of U.S. Marine Corps Operations in World War II, t. V, s. 475-487; 3) [Initial Occupation of Japan, 28 August - 2 September 1945](https://www.ibiblio.org/hyperwar/OnlineLibrary/photos/events/wwii-pac/japansur/js-6.htm), Naval Historical Center. Pomocniczo: [Przybycie oddziału wstępnego do Atsugi](https://www.nippon.com/ja/articles/print/11626), Nippon Communications Foundation, 2025 (źródło japońskie)."
+  },
+  {
+   "id": "w25-1-6a-2",
+   "typ": "ruch",
+   "nr": "25.1.6a",
+   "nazwa": "Amerykanie → Atsugi i Zatoka Tokijska",
+   "data": "27 sierpnia – 2 września 1945 r.",
+   "pkt": [
+    [
+     32.5,
+     142
+    ],
+    [
+     34.6,
+     140
+    ],
+    [
+     35.3,
+     139.75
+    ]
+   ],
+   "kolor": "#e040fb",
+   "rodzajRuchu": "wkroczenie",
+   "grubosc": 4,
+   "panstwa": [
+    "Japonia",
+    "Stany Zjednoczone"
+   ],
+   "opis": "Od 27 sierpnia do 2 września 1945 r. amerykańska 3. Flota i oddziały 8. Armii USA zajęły brzegi Zatoki Tokijskiej, rozpoczynając okupację Japonii. Miały opanować stolicę i jej porty, zanim większe siły rozejdą się po kraju. Flotą dowodził adm. William F. Halsey, a wojskami lądowymi gen. por. Robert L. Eichelberger. 27 sierpnia okręty, prowadzone przez japońskich pilotów, stanęły w zatoce Sagami, a następnego dnia pierwsze wpłynęły do Zatoki Tokijskiej. Tajfun opóźnił działania o dwa dni, dlatego dopiero 28 sierpnia 150 łącznościowców i saperów wylądowało w Atsugi, około 30 km od Tokio. 30 sierpnia od szóstej rano samoloty z Okinawy lądowały tam co trzy minuty i do wieczora przywiozły 4200 żołnierzy 11. Dywizji Powietrznodesantowej. W tym czasie 4. Pułk Piechoty Morskiej zajął bazę Yokosuka, a załoga pryzowa pancernik „Nagato”. Japończycy unieszkodliwili wcześniej działa i nie stawiali oporu. Zespoły ratunkowe wywiozły pierwszej nocy 739 jeńców alianckich z okolicznych obozów. Spadochroniarze zajęli port w Jokohamie, gdzie 2 września zaczęła wyładunek 1. Dywizja Kawalerii.",
+   "opisZrodla": "1) [Reports of General MacArthur, t. I](https://www.ibiblio.org/hyperwar/USA/RptsMacA/I/RptsI-14.html), Center of Military History, s. 450-454; 2) Benis M. Frank, Henry I. Shaw, [Victory and Occupation](https://www.ibiblio.org/hyperwar/USMC/V/USMC-V-IV-1.html), History of U.S. Marine Corps Operations in World War II, t. V, s. 475-487; 3) [Initial Occupation of Japan, 28 August - 2 September 1945](https://www.ibiblio.org/hyperwar/OnlineLibrary/photos/events/wwii-pac/japansur/js-6.htm), Naval Historical Center. Pomocniczo: [Przybycie oddziału wstępnego do Atsugi](https://www.nippon.com/ja/articles/print/11626), Nippon Communications Foundation, 2025 (źródło japońskie)."
+  },
+  {
+   "id": "w25-4-5",
+   "typ": "znacznik",
+   "nr": "25.4.5",
+   "nazwa": "MacArthur ląduje w Atsugi",
+   "data": "30 sierpnia 1945 r.",
+   "lat": 35.45,
+   "lng": 139.45,
+   "symbol": "lotnisko",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Japonia"
+   ],
+   "opis": "30 sierpnia 1945 r. około 14.20 gen. armii Douglas MacArthur, naczelny dowódca sił sprzymierzonych, wylądował na lotnisku Atsugi na południowy zachód od Tokio. Przyleciał czterosilnikowym C-54 z napisem „Bataan” razem ze swoim szefem sztabu gen. por. Richardem Sutherlandem. Kilkanaście dni wcześniej stacjonująca w bazie 302. Grupa Lotnicza japońskiej marynarki odmawiała złożenia broni i do rozbrojenia nakłaniał ją wysłany na miejsce książę Takamatsu. Amerykanów było w tym rejonie wielokrotnie mniej niż Japończyków z dostępem do broni, dlatego sztab uważał lądowanie za skalkulowane ryzyko. Naczelnego dowódcę powitał gen. por. Robert L. Eichelberger, dowódca 8. Armii USA, który przybył rano, aby osobiście sprawdzić sytuację. MacArthur oświadczył, że w okolicy rozbrojono już 300 tys. żołnierzy, a strona japońska działa w dobrej wierze. Potem odjechał samochodem do Jokohamy, gdzie zamieszkał w hotelu New Grand i urządził tymczasową kwaterę. Wzdłuż 24 kilometrów drogi rozstawiono tysiące japońskich żołnierzy, którzy pilnowali przejazdu. Nigdzie nie doszło do oporu. Rządy MacArthura w okupowanej Japonii trwały ponad pięć lat.",
+   "opisZrodla": "1) [Reports of General MacArthur, t. I](https://www.ibiblio.org/hyperwar/USA/RptsMacA/I/RptsI-14.html), Center of Military History, s. 452-453; 2) Benis M. Frank, Henry I. Shaw, [Victory and Occupation](https://www.ibiblio.org/hyperwar/USMC/V/USMC-V-IV-1.html), History of U.S. Marine Corps Operations in World War II, t. V, s. 485-487; 3) [Przybycie oddziału wstępnego do Atsugi](https://www.nippon.com/ja/articles/print/11626), Nippon Communications Foundation, 2025 (źródło japońskie). Pomocniczo: [Kalendarium Jokohamy](https://www.city.yokohama.lg.jp/city-info/yokohamashi/gaiyo/shishiryo/showa/digital-archives/saisei/ks-nenpyou4.html), Miasto Jokohama."
+  },
+  {
+   "id": "w25-1-6",
+   "typ": "znacznik",
+   "nr": "25.1.6",
+   "nazwa": "Podpisanie kapitulacji na „Missouri”",
+   "data": "2 września 1945 r.",
+   "lat": 35.355,
+   "lng": 139.76,
+   "symbol": "pioro",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Stany Zjednoczone",
+    "Japonia",
+    "Wielka Brytania",
+    "Chiny"
+   ],
+   "opis": "2 września 1945 r. na pokładzie amerykańskiego pancernika „Missouri”, stojącego w Zatoce Tokijskiej, podpisano akt kapitulacji Japonii. Okręt pełnił funkcję flagowego adm. Williama F. Halseya, dowódcy 3. Floty USA, i kotwiczył wśród jednostek amerykańskich i brytyjskich. Ceremonii przewodniczył gen. armii Douglas MacArthur, wyznaczony na naczelnego dowódcę sił sprzymierzonych. Jedenastoosobowa delegacja japońska weszła na pokład o 8.56, dowieziona w pobliże przez niszczyciel „Lansdowne”. O 9.04 minister spraw zagranicznych Mamoru Shigemitsu podpisał dokument w imieniu cesarza i rządu, a po nim gen. Yoshijiro Umezu w imieniu Cesarskiej Kwatery Głównej. MacArthur złożył podpis w obecności gen. Jonathana Wainwrighta i gen. por. Arthura Percivala, zwolnionych niedawno z niewoli. Kolejno podpisali się przedstawiciele USA, Chin, Wielkiej Brytanii, ZSRR, Australii, Kanady, Francji, Holandii i Nowej Zelandii. Stany Zjednoczone reprezentował adm. floty Chester W. Nimitz, a Chiny gen. Xu Yongchang. Akt nakazywał bezwarunkowe złożenie broni przez wszystkie wojska japońskie oraz uwolnienie jeńców, a władzę cesarza i rządu podporządkował naczelnemu dowódcy. Tego samego dnia poddały się też garnizony Truk i wysp Palau.",
+   "opisZrodla": "1) [Reports of General MacArthur, t. I](https://www.ibiblio.org/hyperwar/USA/RptsMacA/I/RptsI-14.html), Center of Military History, s. 454-457; 2) [Surrender Ceremonies](https://www.ibiblio.org/hyperwar/OnlineLibrary/photos/events/wwii-pac/japansur/js-8c.htm) i [Preparations on the Morning of 2 September 1945](https://www.ibiblio.org/hyperwar/OnlineLibrary/photos/events/wwii-pac/japansur/js-8a.htm), Naval Historical Center; 3) M. Klimecki, Pekin - Szanghaj - Nankin 1937-1945, Bellona, 2008, s. 224-225. Pomocniczo: Robert J. Cressman, [The Official Chronology of the U.S. Navy in World War II](https://www.ibiblio.org/hyperwar/USN/USN-Chron/USN-Chron-1945.html), Naval Historical Center; [The Japanese Surrender Documents](https://www.ibiblio.org/pha/policy/1945/450729a.html).",
+   "opisUwagi": "Klimecki pisze o dziewięciu członkach delegacji japońskiej, a źródła amerykańskie wymieniają jedenastu."
+  },
+  {
+   "id": "w25-3-2",
+   "typ": "znacznik",
+   "nr": "25.3.2",
+   "nazwa": "Podział Korei na 38. równoleżniku",
+   "data": "10/11 sierpnia – 9 września 1945 r.",
+   "lat": 38,
+   "lng": 127.3,
+   "symbol": "podzial",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "ZSRR",
+    "Stany Zjednoczone",
+    "Korea",
+    "Japonia"
+   ],
+   "opis": "W nocy z 10 na 11 sierpnia 1945 r. w Waszyngtonie wyznaczono 38. równoleżnik jako linię podziału Korei, należącej do Japonii, na strefy radziecką i amerykańską. Pośpiech wynikał z tego, że Tokio zgłosiło gotowość kapitulacji, a ZSRR właśnie wkraczał na północ kraju. Granicę zaproponowali na mapie dwaj oficerowie Departamentu Wojny USA, płk Charles H. Bonesteel i płk Dean Rusk. Rusk wspominał, że brakowało wojsk, które mogłyby dotrzeć dalej, a chodziło o utrzymanie po stronie amerykańskiej stolicy. Linia przecinała wsie i gospodarstwa bez względu na teren. Moskwa przyjęła propozycję bez sprzeciwu, co zaskoczyło jej autorów. Rozkaz ogólny nr 1 polecił Japończykom na północ od równoleżnika poddać się dowództwu radzieckiemu, a na południe Amerykanom. Pod koniec sierpnia, gdy na południu nie było jeszcze wojsk USA, oddziały radzieckie zamknęły tam ruch ludzi i towarów. 9 września w Seulu gubernator generalny Nobuyuki Abe i gen. por. Yoshio Kozuki podpisali kapitulację południowej części przed gen. por. Johnem R. Hodge’em. Koreańczyków nie pytano o zdanie, a podział pomyślany jako tymczasowy doprowadził w 1948 r. do powstania dwóch państw.",
+   "opisZrodla": "1) [Notatka Deana Ruska, 12 lipca 1950 r.](https://history.state.gov/historicaldocuments/frus1945v06/d771), Foreign Relations of the United States 1945, t. VI, dok. 771, s. 1037-1040; 2) [Reports of General MacArthur, t. I](https://www.ibiblio.org/hyperwar/USA/RptsMacA/I/RptsI-14.html), Center of Military History, s. 450, 466; 3) Kim Un-tae, [Okres administracji wojskowej USA i ZSRR](https://encykorea.aks.ac.kr/Article/E0019962), Academy of Korean Studies, 1995 (źródło koreańskie). Pomocniczo: [Korea: Origins](https://history.navy.mil/browse-by-topic/wars-conflicts-and-operations/korean-war/korea-operations/korea-origins.html), Naval History and Heritage Command; [Wyznaczenie 38. równoleżnika](https://m.seoul.co.kr/news/1995/01/15/19950115008001), „Seoul Shinmun”, 1995; [Japanese Monograph nr 155](https://ibiblio.org/hyperwar/Japan/Monos/pdfs/JM-155/JM-155.pdf), s. 243-245 (materiały japońskie).",
+   "opisUwagi": "Według „Seoul Shinmun” linię nakreślił gen. bryg. Lincoln na naradzie z Bonesteelem i Ruskiem, a Rusk przypisał propozycję sobie i Bonesteelowi."
+  },
+  {
+   "id": "w25-5-1",
+   "typ": "znacznik",
+   "nr": "25.5.1",
+   "nazwa": "Układ chińsko-radziecki",
+   "data": "14 sierpnia 1945 r.",
+   "lat": 55.75,
+   "lng": 37.62,
+   "symbol": "traktat",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Chiny",
+    "ZSRR"
+   ],
+   "opis": "14 sierpnia 1945 r. w Moskwie ministrowie spraw zagranicznych Wiaczesław Mołotow i Wang Shijie podpisali układ o przyjaźni i sojuszu między ZSRR a Republiką Chińską. Czang Kaj-szek poznał wcześniej tajne ustalenia z Jałty i mimo sprzeciwu zgodził się na rokowania, bo Armia Czerwona i tak miała wkroczyć do Mandżurii. Strony obiecały wspólnie walczyć z Japonią, nie zawierać z nią odrębnego pokoju oraz nie mieszać się w swoje sprawy wewnętrzne. Traktat zawarto na 30 lat. Główne linie kolejowe Mandżurii miały odtąd należeć wspólnie do obu państw i przejść w całości na Chiny po upływie tego okresu. Port Artur (dziś dzielnica Lüshunkou w Dalianie) stał się wspólną bazą morską, której obronę powierzono ZSRR, a Dalian wolnym portem pod chińskim zarządem. Mołotow potwierdził suwerenność Chin nad Mandżurią i przyrzekł pomoc wyłącznie rządowi narodowemu. Wang zapowiedział uznanie niepodległości Mongolii Zewnętrznej, jeśli poprze ją plebiscyt. Głosowanie z 20 października dało oficjalnie sto procent głosów za oderwaniem od Chin, a jego uczciwość kwestionuje Jakub Polit. Ratyfikowany układ dał Moskwie podstawę prawną obecności w Mandżurii, lecz nie powstrzymał jej przed wspieraniem chińskich komunistów.",
+   "opisZrodla": "1) [Agreement of Alliance and Friendship between the U.S.S.R. and China](https://www.ibiblio.org/pha/policy/1945/450826a.html), tekst układu i umów dodatkowych, 1945; 2) J. Polit, Chiny 1946-1949, Bellona, s. 56-61; 3) Benis M. Frank, Henry I. Shaw, [Victory and Occupation](https://www.ibiblio.org/hyperwar/USMC/V/USMC-V-V-1.html), History of U.S. Marine Corps Operations in World War II, t. V, Historical Branch, USMC, 1968, s. 530-531.",
+   "opisUwagi": "Tekst ogłoszono dopiero 26 sierpnia, dlatego część zestawień dokumentów nosi tę datę."
+  },
+  {
+   "id": "w25-3-1",
+   "typ": "znacznik",
+   "nr": "25.3.1",
+   "nazwa": "Proklamacja niepodległości Indonezji",
+   "data": "17 sierpnia 1945 r.",
+   "lat": -6.2,
+   "lng": 106.85,
+   "symbol": "megafon",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Japonia",
+    "Indonezja",
+    "Holandia"
+   ],
+   "opis": "17 sierpnia 1945 r. o godzinie dziesiątej Sukarno, stojąc obok Mohammada Hatty, ogłosił w Dżakarcie niepodległość Indonezji, do 1942 r. posiadłości Holandii. Archipelag zajmowali wtedy Japończycy, którzy we wrześniu 1944 r. obiecali mu w przyszłości samodzielność, a dwa dni wcześniej skapitulowali. Działacze młodzieżowi, między innymi Chaerul Saleh, Sukarni i Wikana, żądali natychmiastowego wystąpienia bez oglądania się na okupanta. Gdy Sukarno odmówił, przed świtem 16 sierpnia wywieźli jego i Hattę do Rengasdengklok. Obu przywódców uwolniono wieczorem, kiedy Ahmad Soebardjo poręczył, że ogłoszenie nastąpi nazajutrz. Gen. Nishimura z armii japońskiej zabronił jednak zebrania komitetu przygotowującego niepodległość. Nocne narady odbyły się więc w domu adm. Tadashiego Maedy, przedstawiciela japońskiej marynarki, który sprzyjał sprawie i zostawił Indonezyjczykom swobodę. Krótki tekst zapisał Sukarno, Sajuti Melik przepisał go na maszynie, a podpisali obaj przywódcy w imieniu narodu. Uroczystość urządzono przed domem Sukarno przy Pegangsaan Timur 56, gdzie wciągnięto czerwono-białą flagę uszytą przez jego żonę Fatmawati. Pracownicy agencji Domei rozpowszechnili wiadomość mimo zakazu, a Holandia nie uznała nowego państwa i próbowała odzyskać posiadłość.",
+   "opisZrodla": "1) Anthony Reid, [Indonesia: From Briefcase to Samurai Sword](https://openresearch-repository.anu.edu.au/bitstream/1885/143269/2/01%20Reid%20Anthony%20Indonesis%20from%20briefcase%201980.pdf), 1980, s. 15-32; 2) [Detik-Detik Proklamasi, 17 Agustus 1945](https://www.setneg.go.id/baca/index/membuka_catatan_sejarah_detik_detik_proklamasi_17_agustus_1945/1000), Ministerstwo Sekretariatu Stanu Republiki Indonezji (źródło indonezyjskie); 3) Greg Poulgrain, [Intriguing days ahead of independence](https://www.thejakartapost.com/news/2015/08/20/intriguing-days-ahead-independence.html), „The Jakarta Post”, 2015. Pomocniczo: George McT. Kahin, [Sukarno's Proclamation of Indonesian Independence](https://ecommons.cornell.edu/bitstream/handle/1813/54189/INDO_69_0_1106943303_1_4.pdf%3Fsequence=1&isAllowed=y), „Indonesia”, nr 69, 2000, s. 1-3.",
+   "opisUwagi": "Reid podkreśla udział Japończyków z otoczenia Maedy w naradach nad tekstem, a wersja indonezyjska przypisuje autorstwo Sukarno, Hatcie i Soebardjo."
+  },
+  {
+   "id": "w25-5-5",
+   "typ": "ruch",
+   "nr": "25.5.5",
+   "nazwa": "Wojska chińskie → północne Indochiny",
+   "data": "koniec sierpnia – 28 września 1945 r.",
+   "pkt": [
+    [
+     23.4,
+     103.4
+    ],
+    [
+     22.5,
+     103.97
+    ],
+    [
+     21.7,
+     104.9
+    ],
+    [
+     21.1,
+     105.8
+    ]
+   ],
+   "kolor": "#aab6ff",
+   "rodzajRuchu": "wkroczenie",
+   "grubosc": 4,
+   "panstwa": [
+    "Chiny",
+    "Wietnam",
+    "Francja",
+    "Japonia",
+    "Wielka Brytania"
+   ],
+   "opis": "Na przełomie sierpnia i września 1945 r. wojska Republiki Chińskiej wkroczyły z prowincji Yunnan i Guangxi do Indochin Francuskich, by przejąć obszar na północ od 16. równoleżnika. Podział ten ustalono na konferencji w Poczdamie, południe powierzając Brytyjczykom. 1. Armią Frontową dowodził gen. Lu Han z Yunnanu, a przeciwnikiem do rozbrojenia była japońska 38. Armia. 93. Korpus posuwał się wzdłuż Rzeki Czerwonej przez Lao Cai do Hanoi. 62. Korpus szedł od strony Guangxi przez Lang Son i Cao Bang, a 52. i 60. Korpus przeznaczono do Hajfongu i dalej na południe. Marsz opóźniały brak transportu i choroby, a według strony wietnamskiej do kolumn siłą wcielano po drodze ludzi. Lu Han przyleciał do Hanoi w połowie września i pozwolił rządowi Ho Chi Minha utrzymywać porządek. W Lang Son i Cao Bang doszło jednak do sporów, bo Chińczycy chcieli rozbroić tamtejsze oddziały wietnamskie i popierali konkurencyjnych nacjonalistów. 28 września Japończycy podpisali kapitulację, a Francuzi zbojkotowali uroczystość, ponieważ nie pozwolono wywiesić ich flagi. Większość wojsk chińskich odeszła do lata 1946 r. po układzie z Francją.",
+   "opisZrodla": "1) David Marr, [The Chinese Army Enters Indochina, 1945](https://chinaww2.com/?p=2070), za Nordic Institute of Asian Studies; 2) Peter M. Worthing, [Occupation and Revolution: China and the Vietnamese August Revolution of 1945](https://ieas.directfrompublisher.com/sites/ieas.directfrompublisher.com/files/previews/CRM54%20Occupation%20and%20Revolution_excerpt.pdf), Institute of East Asian Studies, University of California, 2001 (fragment); 3) Vo Nguyen Giap, [Unforgettable Days](https://www.marxists.org/archive/giap/works/1975/unforgettable-days/part1-ch06.htm), 1975 (wspomnienia strony wietnamskiej). Pomocniczo: J. Polit, Chiny 1946-1949, Bellona, s. 44.",
+   "opisUwagi": "Marr ocenia siły chińskie najwyżej na około 100 tysięcy ludzi, a Giap pisze o 180-200 tysiącach; przylot Lu Hana Marr datuje na 14, a Giap na 11 września."
+  },
+  {
+   "id": "w25-5-5-2",
+   "typ": "ruch",
+   "nr": "25.5.5",
+   "nazwa": "Wojska chińskie → północne Indochiny",
+   "data": "koniec sierpnia – 28 września 1945 r.",
+   "pkt": [
+    [
+     22.1,
+     106.75
+    ],
+    [
+     21.6,
+     106.4
+    ],
+    [
+     21.05,
+     105.9
+    ]
+   ],
+   "kolor": "#aab6ff",
+   "rodzajRuchu": "wkroczenie",
+   "grubosc": 4,
+   "panstwa": [
+    "Chiny",
+    "Wietnam",
+    "Francja",
+    "Japonia",
+    "Wielka Brytania"
+   ],
+   "opis": "Na przełomie sierpnia i września 1945 r. wojska Republiki Chińskiej wkroczyły z prowincji Yunnan i Guangxi do Indochin Francuskich, by przejąć obszar na północ od 16. równoleżnika. Podział ten ustalono na konferencji w Poczdamie, południe powierzając Brytyjczykom. 1. Armią Frontową dowodził gen. Lu Han z Yunnanu, a przeciwnikiem do rozbrojenia była japońska 38. Armia. 93. Korpus posuwał się wzdłuż Rzeki Czerwonej przez Lao Cai do Hanoi. 62. Korpus szedł od strony Guangxi przez Lang Son i Cao Bang, a 52. i 60. Korpus przeznaczono do Hajfongu i dalej na południe. Marsz opóźniały brak transportu i choroby, a według strony wietnamskiej do kolumn siłą wcielano po drodze ludzi. Lu Han przyleciał do Hanoi w połowie września i pozwolił rządowi Ho Chi Minha utrzymywać porządek. W Lang Son i Cao Bang doszło jednak do sporów, bo Chińczycy chcieli rozbroić tamtejsze oddziały wietnamskie i popierali konkurencyjnych nacjonalistów. 28 września Japończycy podpisali kapitulację, a Francuzi zbojkotowali uroczystość, ponieważ nie pozwolono wywiesić ich flagi. Większość wojsk chińskich odeszła do lata 1946 r. po układzie z Francją.",
+   "opisZrodla": "1) David Marr, [The Chinese Army Enters Indochina, 1945](https://chinaww2.com/?p=2070), za Nordic Institute of Asian Studies; 2) Peter M. Worthing, [Occupation and Revolution: China and the Vietnamese August Revolution of 1945](https://ieas.directfrompublisher.com/sites/ieas.directfrompublisher.com/files/previews/CRM54%20Occupation%20and%20Revolution_excerpt.pdf), Institute of East Asian Studies, University of California, 2001 (fragment); 3) Vo Nguyen Giap, [Unforgettable Days](https://www.marxists.org/archive/giap/works/1975/unforgettable-days/part1-ch06.htm), 1975 (wspomnienia strony wietnamskiej). Pomocniczo: J. Polit, Chiny 1946-1949, Bellona, s. 44.",
+   "opisUwagi": "Marr ocenia siły chińskie najwyżej na około 100 tysięcy ludzi, a Giap pisze o 180-200 tysiącach; przylot Lu Hana Marr datuje na 14, a Giap na 11 września."
+  },
+  {
+   "id": "w25-5-4",
+   "typ": "znacznik",
+   "nr": "25.5.4",
+   "nazwa": "Rozmowy Czang Kaj-szeka z Mao Zedongiem w Chongqing",
+   "data": "28 sierpnia – 10 października 1945 r.",
+   "lat": 29.56,
+   "lng": 106.55,
+   "symbol": "rozmowy",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Chiny",
+    "Stany Zjednoczone"
+   ],
+   "opis": "Od 28 sierpnia do 10 października 1945 r. w Chongqingu Czang Kaj-szek, przywódca rządu narodowego, i Mao Zedong, przywódca Komunistycznej Partii Chin, prowadzili rokowania o powojennym ustroju państwa. Czang wysłał trzy zaproszenia, a do rozmów nakłaniał obie strony ambasador USA Patrick Hurley, który towarzyszył komuniście w locie z Yan’anu. Przywódcy spotykali się osobiście, lecz szczegóły ustalali Zhou Enlai i Wang Ruofei z wysłannikami Kuomintangu, między innymi Zhang Qunem i Shao Lizi. Najtrudniejsza była sprawa wojska, które rząd chciał zmniejszyć z 254 do 80-100 dywizji. Komuniści zażądali 48, a otrzymali ofertę 20. Spierano się również o to, kto obsadzi urzędy w prowincjach zajętych przez ich oddziały. 10 października podpisano protokół zwany Porozumieniem Podwójnej Dziesiątki. Przewidywał on unikanie wojny domowej, równość partii, zwolnienie więźniów politycznych i zwołanie konferencji konsultatywnej. Nie rozstrzygnął natomiast kontroli nad obszarami komunistycznymi, a dalsze ustalenia wojskowe powierzono osobnej komisji. Mao wrócił do Yan’anu, a obie strony nadal ścigały się o miasta i linie kolejowe północy.",
+   "opisZrodla": "1) J. Polit, Chiny 1946-1949, Bellona, s. 46-48; 2) Depesze [Patricka Hurleya z 23 września](https://history.state.gov/historicaldocuments/frus1945v07/d321) i [chargé d'affaires Robertsona z 12 października 1945 r.](https://history.state.gov/historicaldocuments/frus1945v07/d328), Foreign Relations of the United States 1945, t. VII, s. 467-468, 474; 3) [Rokowania w Chongqingu](https://m.thepaper.cn/baijiahao_13646145), „The Paper”, 2021 (źródło chińskie, historia partii komunistycznej). Pomocniczo: Shen Jingran, [Rozmowy w Chongqingu](https://cpc.people.com.cn/n1/2026/0614/c64387-40739816.html), „Renmin Ribao”, 2026.",
+   "opisUwagi": "Polit pisze, że rząd oferował komunistom 12 dywizji i że rozmowy od początku nie miały szans, a Hurley meldował o ofercie 20 dywizji i zgodzie co do zasad."
+  },
+  {
+   "id": "w25-3-3",
+   "typ": "znacznik",
+   "nr": "25.3.3",
+   "nazwa": "Proklamacja niepodległości Wietnamu",
+   "data": "2 września 1945 r.",
+   "lat": 21.036,
+   "lng": 105.835,
+   "symbol": "megafon",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Wietnam",
+    "Francja",
+    "Japonia"
+   ],
+   "opis": "2 września 1945 r. Ho Chi Minh, przywódca komunistycznego ruchu Viet Minh, ogłosił w Hanoi niepodległość Wietnamu, należącego dotąd do Indochin Francuskich. Kilkanaście dni wcześniej, zaraz po kapitulacji Japonii, miejscowi działacze przejęli w mieście władzę podczas tak zwanej rewolucji sierpniowej. Cesarz Bao Dai abdykował 30 sierpnia i przyjął tytuł najwyższego doradcy nowego rządu. Na placu Ba Dinh zebrały się tłumy liczone w setkach tysięcy osób. Ho Chi Minh rozpoczął od słów amerykańskiej deklaracji niepodległości, a w trakcie przemówienia zapytał zgromadzonych, czy dobrze go słychać. Zarzucił Francuzom ponad osiemdziesiąt lat ucisku i wspólną z Japończykami odpowiedzialność za głód, na który według niego umarły dwa miliony ludzi. Podkreślił, że Wietnamczycy odebrali kraj Japonii, a nie Francji. Powstała Demokratyczna Republika Wietnamu z nim jako prezydentem. W tym czasie partia komunistyczna miała zaledwie około 5 tysięcy członków, a w kilku miejscowościach jej aktywiści zabijali przeciwników politycznych. Paryż nie wyrzekł się posiadłości i jeszcze we wrześniu jego żołnierze odzyskali Sajgon pod osłoną Brytyjczyków.",
+   "opisZrodla": "1) Stein Tonnesson, [The August Revolution of 1945](https://core-prod.cambridgecore.org/core/services/aop-cambridge-core/content/view/A614B3A305F48E97202B1AC844155B15/9781107105089c7_106-124.pdf/the-august-revolution-of-1945.pdf), Cambridge University Press, s. 106-124; 2) [Deklaracja niepodległości Demokratycznej Republiki Wietnamu](https://historymatters.gmu.edu/d/5139), George Mason University (tekst źródłowy); 3) James M. Lindsay, [Remembering Ho Chi Minh's 1945 Declaration of Vietnam's Independence](https://www.cfr.org/articles/remembering-ho-chi-minhs-1945-declaration-vietnams-independence), Council on Foreign Relations, 2016.",
+   "opisUwagi": "Deklaracja mówi o ponad dwóch milionach ofiar głodu, a Tonnesson przyjmuje około miliona."
+  },
+  {
+   "id": "w25-3-2a",
+   "typ": "ruch",
+   "nr": "25.3.2a",
+   "nazwa": "Amerykanie → Inczon",
+   "data": "8–9 września 1945 r.",
+   "pkt": [
+    [
+     26.3,
+     127.8
+    ],
+    [
+     32,
+     124.3
+    ],
+    [
+     36.8,
+     125.6
+    ],
+    [
+     37.46,
+     126.6
+    ]
+   ],
+   "kolor": "#e040fb",
+   "rodzajRuchu": "desant-morski",
+   "grubosc": 6,
+   "panstwa": [
+    "Japonia",
+    "Korea",
+    "Stany Zjednoczone"
+   ],
+   "opis": "8 września 1945 r. pierwsze oddziały 24. Korpusu Armii USA, przewiezione morzem z Okinawy, wylądowały w Inczon (japońskie Jinsen), porcie Seulu. Miały przyjąć kapitulację Japończyków i objąć administrację Korei na południe od 38. równoleżnika. Korpusem dowodził gen. por. John R. Hodge, a transport zapewniła 7. Flota Desantowa wiceadm. Daniela E. Barbeya. Wcześniej samoloty zrzuciły nad miastami ulotki, a w pierwszych dniach września na lotnisko Gimpo przybył oddział wstępny gen. bryg. C. S. Harrisa. Obaj dowódcy obserwowali operację z okrętu „Catoctin”, podczas gdy samoloty marynarki osłaniały redę. Na brzeg zeszła 7. Dywizja Piechoty USA, która nie napotkała oporu. Około czternastej japońska policja otworzyła jednak ogień do Koreańczyków idących witać Amerykanów, zabijając Kwon Pyong-guna i Yi Sok-u oraz raniąc około dziesięciu osób. 17. Pułk Piechoty pozostał w porcie, a reszta dywizji 9 września rano ruszyła do Seulu. Po południu w gmachu generalnego gubernatorstwa podpisano kapitulację i opuszczono japońską flagę. Według danych japońskich na południu Korei stało wtedy ponad 230 tysięcy żołnierzy cesarskiej armii, których należało rozbroić i odesłać.",
+   "opisZrodla": "1) [Occupation and Surrender of Southern Korea, 8-9 September 1945](https://www.ibiblio.org/hyperwar/OnlineLibrary/photos/events/wwii-pac/japansur/js-10t.htm), Naval Historical Center; 2) Benis M. Frank, Henry I. Shaw, [Victory and Occupation](https://www.ibiblio.org/hyperwar/USMC/V/USMC-V-V-1.html), History of U.S. Marine Corps Operations in World War II, t. V, Historical Branch, USMC, 1968, s. 533-534; 3) [Ustanowienie administracji wojskowej](https://www.seoul.co.kr/news/1995/01/29/19950129005001) i [Przybycie wojsk USA](https://www.seoul.co.kr/news/1995/01/22/19950122010001), „Seoul Shinmun”, 1995 (źródło koreańskie). Pomocniczo: [Reports of General MacArthur, t. I](https://www.ibiblio.org/hyperwar/USA/RptsMacA/I/RptsI-14.html), s. 450, 466; [Wjazd wojsk USA do Seulu](https://www.newsis.com/view/NISX20200121_0000895164), Newsis, 2020.",
+   "opisUwagi": "O strzałach japońskiej policji piszą tylko źródła koreańskie, a oficjalna historia wojsk USA w Korei, cytowana przez portal [Newstapa](https://newstapa.org/article/fxrg3), mówi o lądowaniu bez większych zajść."
+  },
+  {
+   "id": "w25-3-4",
+   "typ": "znacznik",
+   "nr": "25.3.4",
+   "nazwa": "Kapitulacja wojsk japońskich w Chinach (Nankin)",
+   "data": "9 września 1945 r.",
+   "lat": 32.06,
+   "lng": 118.79,
+   "symbol": "kapitulacja",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Chiny",
+    "Japonia"
+   ],
+   "opis": "9 września 1945 r. o godzinie dziewiątej w Nankinie gen. Yasuji Okamura, dowódca japońskiej Armii Ekspedycyjnej w Chinach, podpisał kapitulację podległych mu wojsk. Akt przyjął gen. He Yingqin, naczelny dowódca chińskich wojsk lądowych, działający w imieniu rządu Czang Kaj-szeka. Ceremonia trwała około 20 minut i odbyła się w auli dawnej Centralnej Akademii Wojskowej, w której mieścił się japoński sztab. Miejsce miało dodatkową wymowę, ponieważ przed wojną miasto było stolicą republiki. Uroczystość odłożono o kilka dni, bo transport lotniczy chińskich oddziałów jeszcze się nie zakończył. Kapitulacja objęła Chiny, Formozę i północ Indochin Francuskich, a pominęła Mandżurię, gdzie Japończycy złożyli broń przed Armią Czerwoną. W samych Chinach Okamura miał 1283 tysiące żołnierzy, zwykle lepiej uzbrojonych od rządowych. Wódz komunistycznych sił Zhu De żądał, by oddawali broń także jego oddziałom, lecz Czang Kaj-szek zabronił im tego i kazał do czasu przybycia swoich wojsk pilnować porządku. Komuniści zajmowali tymczasem miasta i linie kolejowe na północy, a pod Xuzhou do końca października przerwali ruch wojskowy około 300 razy. Formalnie zakończyło to wojnę chińsko-japońską, lecz wyścig o przejęcie terenu i broni przybliżył wojnę domową.",
+   "opisZrodla": "1) Motohiro Fujii, [The Kuomintang Army in the War Termination Process of 1945](https://www.nids.mod.go.jp/english/publication/security/pdf/2022/01/08.pdf), „Security & Strategy”, t. 2, National Institute for Defense Studies, 2022, s. 79-97 (praca japońska); 2) [Reports of General MacArthur, t. I](https://www.ibiblio.org/hyperwar/USA/RptsMacA/I/RptsI-14.html), Center of Military History, s. 465-466; 3) [Przyjęcie kapitulacji w Nankinie](https://news.bjd.com.cn/2022/09/09/10152301.shtml), „Beijing Ribao”, 2022 (źródło chińskie). Pomocniczo: J. Polit, Chiny 1946-1949, Bellona, s. 44-45."
+  },
+  {
+   "id": "w25-3-5",
+   "typ": "znacznik",
+   "nr": "25.3.5",
+   "nazwa": "Kapitulacja wojsk japońskich w Singapurze",
+   "data": "12 września 1945 r.",
+   "lat": 1.29,
+   "lng": 103.852,
+   "symbol": "kapitulacja",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Japonia",
+    "Wielka Brytania"
+   ],
+   "opis": "12 września 1945 r. w Singapurze, brytyjskiej posiadłości, podpisano kapitulację wszystkich wojsk japońskich w Azji Południowo-Wschodniej. Tamtejszy garnizon oddał miasto już 4 września na pokładzie brytyjskiego okrętu, a wstępną umowę zawarto 27 sierpnia w Rangunie (dziś Yangon). Uroczystość odbyła się przed południem w gmachu rady miejskiej, na oczach około 400 zaproszonych gości, wśród nich sułtana Johoru. W imieniu aliantów podpis złożył adm. Louis Mountbatten, naczelny dowódca sojuszniczy w Azji Południowo-Wschodniej. Stronę japońską reprezentował gen. Seishiro Itagaki, zastępca dowódcy Południowej Grupy Armii. Jego przełożony, feldm. Hisaichi Terauchi, przebywał w Sajgonie po udarze i nie mógł przyjechać. Akt obejmował wszystkie siły lądowe, morskie i lotnicze podległe Terauchiemu na obszarze działania Mountbattena. Zobowiązywał je do bezwarunkowego wykonywania rozkazów sojuszniczych, a za obowiązujący uznawał wyłącznie tekst angielski. Po podpisaniu wciągnięto brytyjską flagę, którą gen. por. Arthur Percival miał w 1942 r. przy poddaniu miasta, a jeńcy ukryli w obozie Changi. Terauchi poddał się osobiście w Sajgonie 30 września, co dopełniło formalnego końca japońskiego panowania w tej części Azji.",
+   "opisZrodla": "1) [Japanese surrender](https://eresources.nlb.gov.sg/infopedia/articles/SIP_123_2005-02-03.html), Singapore Infopedia, National Library Board (źródło singapurskie); 2) [Akt kapitulacji wojsk japońskich w Azji Południowo-Wschodniej](https://www.ibiblio.org/pha/policy/1945/450729a.html), 1945 (dokument); 3) [Reports of General MacArthur, t. I](https://www.ibiblio.org/hyperwar/USA/RptsMacA/I/RptsI-14.html), Center of Military History, s. 465-466."
+  },
+  {
+   "id": "w25-5-6",
+   "typ": "znacznik",
+   "nr": "25.5.6",
+   "nazwa": "Kapitulacja wojsk japońskich w Hongkongu",
+   "data": "16 września 1945 r.",
+   "lat": 22.28,
+   "lng": 114.16,
+   "symbol": "flaga",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Wielka Brytania",
+    "Japonia",
+    "Stany Zjednoczone",
+    "Chiny"
+   ],
+   "opis": "16 września 1945 r. w siedzibie gubernatora Hongkongu, brytyjskiej posiadłości, podpisano kapitulację tamtejszych wojsk japońskich. Zakończyło to formalnie okupację, która trwała trzy lata i osiem miesięcy. Zaraz po ogłoszeniu klęski Japonii Londyn polecił sekretarzowi kolonialnemu F. C. Gimsonowi utworzyć na miejscu tymczasową administrację. Zespół brytyjskich okrętów kontradm. Cecila Harcourta wszedł do Portu Wiktorii 30 sierpnia i objął kontrolę nad miastem. Akt podpisali najpierw gen. mjr Umekichi Okada za wojsko i wiceadm. Ruitaro Fujita za marynarkę, a obaj oddali następnie miecze. Potem w imieniu zwycięzców złożył podpis Harcourt, po czym oddano salut artyleryjski, a nad miastem przeleciały samoloty. Obecni byli przedstawiciel Chin gen. mjr Pan Huaguo, amerykański płk Adrian Williamson, delegat Kanady i uwolnieni jeńcy indyjscy. Hongkong leżał w chińskiej strefie działań, więc rząd Czang Kaj-szeka domagał się prawa przyjęcia kapitulacji, a Londyn odmówił. Czang ustąpił wobec poparcia Stanów Zjednoczonych dla Brytyjczyków, w zamian za możliwość przerzutu swoich wojsk przez port i przejęcia japońskiego sprzętu. Gubernator Mark Young wrócił na urząd 30 kwietnia 1946 r., a posiadłość pozostała brytyjska.",
+   "opisZrodla": "1) [Kapitulacja Japonii w Hongkongu](https://chiculture.org.hk/en/photo-story/3051), chiculture.org.hk, Hongkong (źródło chińskie); 2) [Surrender Ceremony at Hong Kong](https://www.iwm.org.uk/collections/item/object/1060020387), Imperial War Museums; 3) Penny Allen, [Instrument of Surrender](https://www.rmg.co.uk/stories/maritime-history/library-archive/instrument-surrender), Royal Museums Greenwich. Pomocniczo: [Przemówienie Czang Kaj-szeka z 24 sierpnia 1945 r.](https://www.ibiblio.org/pha/policy/1945/450824c.html); [Kalendarium okupacji](https://www.ffchk2020.hku.hk/occupation4), University of Hong Kong.",
+   "opisUwagi": "Nie znaleziono osobnego opracowania japońskiego tej uroczystości."
+  },
+  {
+   "id": "w25-5-7",
+   "typ": "ruch",
+   "nr": "25.5.7",
+   "nazwa": "Amerykańska piechota morska → Tiencin i Pekin",
+   "data": "30 września – 11 października 1945 r.",
+   "pkt": [
+    [
+     26.3,
+     127.8
+    ],
+    [
+     33,
+     123.5
+    ],
+    [
+     38.3,
+     119.8
+    ],
+    [
+     38.98,
+     117.7
+    ],
+    [
+     39.9,
+     116.4
+    ]
+   ],
+   "kolor": "#e040fb",
+   "rodzajRuchu": "desant-morski",
+   "grubosc": 6,
+   "panstwa": [
+    "Stany Zjednoczone",
+    "Japonia",
+    "Chiny"
+   ],
+   "opis": "30 września 1945 r. amerykański 3. Korpus Amfibijny zaczął lądować u ujścia rzeki Hai He, skąd piechota morska ruszyła do Tiencinu (dziś Tianjin) i Pekinu. Miała w imieniu rządu Czang Kaj-szeka przyjąć kapitulację Japończyków, zorganizować ich powrót do kraju i utrzymać porty do przybycia wojsk chińskich. Korpusem dowodził gen. mjr Keller Rockey, a w skład pierwszego rzutu wchodziła 1. Dywizja Piechoty Morskiej gen. mjr. DeWitta Pecka. Pierwszego dnia zeszło na brzeg w Tanggu ponad 5,4 tys. ludzi, a batalion wysłany koleją dotarł wieczorem do Tiencinu, gdzie witały go tłumy. Inny batalion zajął niezamarzający port Qinhuangdao. 6 października Rockey przyjął w Tiencinie kapitulację około 50 tys. żołnierzy gen. por. Ginnosuke Uchidy. Tego samego dnia saperzy usuwający zapory na drodze do Pekinu zostali ostrzelani, prawdopodobnie przez komunistów, i trzech odniosło rany. Nazajutrz kolumna 5. Pułku dojechała do dawnej stolicy pod osłoną czołgów i samolotów. 11 października 6. Dywizja Piechoty Morskiej wylądowała w Qingdao, natomiast z zajętego przez komunistów Zhifu (dziś Yantai) zrezygnowano. Do lipca 1946 r. korpus nadzorował wyjazd ponad 540 tys. Japończyków, ale jego obecność wciągnęła Stany Zjednoczone w chiński konflikt wewnętrzny.",
+   "opisZrodla": "1) Benis M. Frank, Henry I. Shaw, [Victory and Occupation](https://www.ibiblio.org/hyperwar/USMC/V/USMC-V-V-2.html), History of U.S. Marine Corps Operations in World War II, t. V, Historical Branch, USMC, 1968, s. 532-563, 606; 2) [President Truman's Statement on U.S. Policy toward China](https://www.ibiblio.org/pha/policy/post-war/1945-12-15a.html), 15 grudnia 1945; 3) J. Polit, Chiny 1946-1949, Bellona, s. 45, 53, 131-132.",
+   "opisUwagi": "Dowództwo chińskich komunistów odrzucało oskarżenia o ataki na Amerykanów, a gen. Peck odnotował, że Japończycy brali pod uwagę także pomyłkę własnych żołnierzy."
+  },
+  {
+   "id": "w25-5-8",
+   "typ": "znacznik",
+   "nr": "25.5.8",
+   "nazwa": "Chiny przejmują Tajwan",
+   "data": "25 października 1945 r.",
+   "lat": 25.04,
+   "lng": 121.51,
+   "symbol": "flaga",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Chiny",
+    "Japonia"
+   ],
+   "opis": "25 października 1945 r. w Taihoku (dziś Tajpej) gen. Rikichi Ando, ostatni japoński gubernator generalny Formozy, przekazał wyspę przedstawicielowi Republiki Chińskiej Chen Yi. Japonia rządziła nią przez 50 lat, a na mocy rozkazu ogólnego nr 1 tamtejsze wojska miały poddać się Czang Kaj-szekowi. Chen został 29 sierpnia mianowany szefem administracji prowincji. W połowie października okręty 7. Floty USA doprowadziły do Keelungu i Kaohsiungu ponad 12 tysięcy chińskich żołnierzy. Chen przyleciał 24 października, a nazajutrz w sali miejskiej odebrał od Ando pokwitowanie swojego pierwszego rozkazu. Ogłosił, że ziemia, ludność i władza należą odtąd do Chin. Mieszkańcy świętowali przez tydzień, lecz wkrótce zaczęli postrzegać przybyszów jako obcych. Na wyspie znajdowało się około 170 tysięcy japońskich żołnierzy i ponad 300 tysięcy cywilów, których później odesłano. Urząd prezydenta w Tajpej wywodził stąd suwerenność Republiki Chińskiej na podstawie deklaracji kairskiej i poczdamskiej, a Pekin powołuje się na jej następstwo. Część historyków mówi o okupacji w imieniu aliantów, bo w traktacie z 1951 r. Japonia zrzekła się wyspy bez wskazania następcy.",
+   "opisZrodla": "1) Han Cheung, [Taiwan in Time: After the war](https://www.taipeitimes.com/News/feat/archives/2015/08/09/2003624918), 2015, i [Jan. 1 to Jan. 7](https://www.taipeitimes.com/News/feat/archives/2017/12/31/2003684929), 2017, „Taipei Times” (źródło tajwańskie); 2) George H. Kerr, [Formosa Betrayed, rozdz. III](https://pinyin.info/books/formosabetrayed/chap03.html) (relacja amerykańskiego świadka); 3) [Komunikat z 25 października 2015 r.](https://english.president.gov.tw/NEWS/4773), Urząd Prezydenta Republiki Chińskiej (Tajwan). Pomocniczo: J. Polit, Chiny 1946-1949, Bellona, s. 52; [Taiwan status](https://www.taipeitimes.com/News/taiwan/archives/2013/10/27/2003575490), „Taipei Times”, 2013; [Ceremonia w Tajpej](https://chiculture.org.hk/en/photo-story/3472), chiculture.org.hk, Hongkong.",
+   "opisUwagi": "Status prawny wyspy jest sporny: Urząd Prezydenta mówi o przejęciu suwerenności, a badacz Chen Yi-shen z Academia Sinica o kapitulacji wobec aliantów. Nie znaleziono otwartego źródła japońskiego o ceremonii."
+  },
+  {
+   "id": "w25-5-9",
+   "typ": "znacznik",
+   "nr": "25.5.9",
+   "nazwa": "Misja Marshalla i rozejm",
+   "data": "20 grudnia 1945 – 13 stycznia 1946 r.",
+   "lat": 29.56,
+   "lng": 106.57,
+   "symbol": "stol",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Chiny",
+    "Stany Zjednoczone"
+   ],
+   "opis": "20 grudnia 1945 r. gen. armii George Marshall, były szef sztabu armii amerykańskiej, przybył do Chin jako wysłannik prezydenta Harry’ego Trumana, aby zapobiec wojnie domowej w Chinach. Zastąpił ambasadora Patricka Hurleya, który 26 listopada demonstracyjnie zrezygnował. Truman ogłosił 15 grudnia, że oczekuje przerwania walk, ogólnokrajowej konferencji politycznej i włączenia oddziałów komunistycznych do jednej armii. Zastrzegł zarazem, że podzielone Chiny nie mogą liczyć na pełną pomoc, a Stany Zjednoczone nie wkroczą zbrojnie do sporu. Marshall utworzył komitet trzech, w którym komunistów reprezentował Zhou Enlai, a rząd gen. Zhang Qun. 10 stycznia 1946 r. ogłoszono rozejm, obowiązujący od 13 stycznia. Zakazywał on przesuwania wojsk i niszczenia torów, lecz pozwalał rządowi przejmować Mandżurię po wycofujących się oddziałach radzieckich. Nadzór objęła w Pekinie wspólna Kwatera Wykonawcza, która wysyłała w teren trójstronne zespoły kontrolne. Jednocześnie 38 delegatów różnych partii rozpoczęło konferencję konsultatywną w sprawie nowego rządu i konstytucji. W pierwszych tygodniach walki osłabły, ale w Mandżurii komuniści zaatakowali już 25 stycznia i do wiosny porozumienie straciło znaczenie.",
+   "opisZrodla": "1) J. Polit, Chiny 1946-1949, Bellona, s. 54-55, 77-82, 91-92; 2) Benis M. Frank, Henry I. Shaw, [Victory and Occupation](https://www.ibiblio.org/hyperwar/USMC/V/USMC-V-V-4.html), History of U.S. Marine Corps Operations in World War II, t. V, Historical Branch, USMC, 1968, s. 573, 593-602; 3) [President Truman's Statement on U.S. Policy toward China](https://www.ibiblio.org/pha/policy/post-war/1945-12-15a.html), 15 grudnia 1945.",
+   "opisUwagi": "Frank i Shaw podają przyjazd Marshalla do Chin 20 grudnia, a Polit przybycie do Chongqingu 22 grudnia i jako przedstawiciela rządu wymienia gen. por. Zheng Jianmina."
+  },
+  {
+   "id": "w25-5-10",
+   "typ": "znacznik",
+   "nr": "25.5.10",
+   "nazwa": "Wycofanie wojsk radzieckich z Mandżurii",
+   "data": "12 marca – koniec kwietnia 1946 r.",
+   "lat": 43.88,
+   "lng": 125.32,
+   "symbol": "odwrot",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "ZSRR",
+    "Chiny"
+   ],
+   "opis": "Od 12 marca do końca kwietnia 1946 r. wojska radzieckie marsz. Rodiona Malinowskiego opuściły Mandżurię, którą zajęły w sierpniu 1945 r. Termin odejścia, wyznaczony na 30 listopada, przesuwano trzykrotnie, a rząd chiński zdążył w tym czasie sprowadzić tylko niewielkie garnizony do kilku miast. W tym czasie Moskwa domagała się wspólnych spółek w przemyśle, a w lutym sprzeciwiły się temu Stany Zjednoczone. Z fabryk i kopalń wywożono maszyny jako zdobycz wojenną, w stalowni w Anshanie według świadków ponad dwie trzecie najważniejszych urządzeń. Mukden (dziś Shenyang) Armia Czerwona opuściła bez uzgodnień, a wojska rządowe weszły tam dzień później. Dowództwo radzieckie zapowiedziało, że w pozostałych miastach przekaże porządek siłom, które będą na miejscu. Skorzystali na tym komuniści, którzy w marcu zdobyli Siping, a 18 kwietnia Changchun. Przejęli też wielkie zapasy japońskiej broni, zebrane wcześniej przez Armię Czerwoną. Czerwcowa komisja Edwina Pauleya zastała sparaliżowaną produkcję, a szkody szacowano na około 2 miliardy dolarów. Wycofanie nie przyniosło pokoju, lecz otworzyło walkę obu chińskich stron o najbardziej uprzemysłowioną część kraju.",
+   "opisZrodla": "1) Victor Cheng, [China between Peace and War, rozdz. 5](https://press-files.anu.edu.au/downloads/press/n10954/pdf/ch05.pdf), ANU Press, 2023, s. 141-170; 2) J. Polit, Chiny 1946-1949, Bellona, s. 60-71, 91-94; 3) Benis M. Frank, Henry I. Shaw, [Victory and Occupation](https://www.ibiblio.org/hyperwar/USMC/V/USMC-V-V-3.html), History of U.S. Marine Corps Operations in World War II, t. V, Historical Branch, USMC, 1968, s. 571-572, 583-584. Pomocniczo: M. Klimecki, Pekin - Szanghaj - Nankin 1937-1945, Bellona, 2008, s. 226.",
+   "opisUwagi": "Cheng podaje, że ostatnie oddziały bojowe wyszły pod koniec kwietnia, dlatego datę z listy (maj) skrócono; Polit traktuje wywóz jako grabież, a Moskwa uznawała maszyny za zdobycz wojenną."
+  },
+  {
+   "id": "w25-4-10",
+   "typ": "ruch",
+   "nr": "25.4.10",
+   "nazwa": "Japończycy → z Azji i Pacyfiku do Japonii (repatriacja)",
+   "data": "wrzesień 1945 – 1947 r.",
+   "pkt": [
+    [
+     40.7,
+     121
+    ],
+    [
+     37.5,
+     123.3
+    ],
+    [
+     33.6,
+     127.5
+    ],
+    [
+     33.2,
+     129.7
+    ]
+   ],
+   "kolor": "#ff6d00",
+   "rodzajRuchu": "ewakuacja-morska",
+   "grubosc": 5,
+   "panstwa": [
+    "Japonia"
+   ],
+   "opis": "W latach 1945-1947 większość Japończyków, których koniec wojny zastał w Azji i na wyspach Pacyfiku, wróciła statkami do ojczyzny. W chwili kapitulacji przebywało za granicą około 6,6 miliona osób, mniej więcej po połowie wojskowych i cywilów. Najpierw przewożono zdemobilizowanych, bo rząd w Tokio początkowo zalecał ludności cywilnej osiedlanie się na miejscu. Powracających przyjmowało 18 wyznaczonych portów, w tym Hakata, Sasebo, Maizuru i Uraga. Z Tsingtao (dziś Qingdao) okręty desantowe piechoty morskiej USA zabierały od 19 listopada 1945 r. po około 1200 osób z bagażem podręcznym. Z Mandżurii, gdzie mieszkało około 1,55 miliona Japończyków, transporty ruszyły dopiero w maju 1946 r. z portu Huludao, a około 245 tysięcy ludzi nie doczekało powrotu. Wiosną 1946 r. na statku zawijającym do Uragi wybuchła cholera, dlatego na redzie zatrzymano 20 jednostek z około 70 tysiącami pasażerów. Według danych japońskich z 1950 r. z Chin właściwych przybyło 1,5 miliona osób, z Mandżurii ponad milion, a z południowej Korei prawie 600 tysięcy. Łącznie do kraju wróciło wtedy 6,25 miliona ludzi, a 369 tysięcy nadal brakowało. Ostatnie transporty przybyły do Maizuru w 1958 r.",
+   "opisZrodla": "1) [Japanese Monograph nr 155](https://ibiblio.org/hyperwar/Japan/Monos/pdfs/JM-155/JM-155.pdf), Headquarters, Army Forces Far East, 1954, s. 280-281 (dane japońskie z 1950 r.); 2) Benis M. Frank, Henry I. Shaw, [Victory and Occupation](https://www.ibiblio.org/hyperwar/USMC/V/USMC-V-V-4.html), History of U.S. Marine Corps Operations in World War II, t. V, Historical Branch, USMC, 1968, s. 579-583, 595, 606; 3) Katsuhisa Saito, [Repatriacja w Pamięci Świata](https://www.nippon.com/ja/articles/print/6743), Nippon Communications Foundation, 2023 (źródło japońskie). Pomocniczo: [Repatriation and Demobilization](https://archive.mith.umd.edu/gcr/public/displayTheme.php%3Fid=16.html), Occupied Japan 1945-1952, University of Maryland."
+  },
+  {
+   "id": "w25-4-10-2",
+   "typ": "ruch",
+   "nr": "25.4.10",
+   "nazwa": "Japończycy → z Azji i Pacyfiku do Japonii (repatriacja)",
+   "data": "wrzesień 1945 – 1947 r.",
+   "pkt": [
+    [
+     31.2,
+     122
+    ],
+    [
+     32,
+     126
+    ],
+    [
+     33.2,
+     129.6
+    ]
+   ],
+   "kolor": "#ff6d00",
+   "rodzajRuchu": "ewakuacja-morska",
+   "grubosc": 5,
+   "panstwa": [
+    "Japonia"
+   ],
+   "opis": "W latach 1945-1947 większość Japończyków, których koniec wojny zastał w Azji i na wyspach Pacyfiku, wróciła statkami do ojczyzny. W chwili kapitulacji przebywało za granicą około 6,6 miliona osób, mniej więcej po połowie wojskowych i cywilów. Najpierw przewożono zdemobilizowanych, bo rząd w Tokio początkowo zalecał ludności cywilnej osiedlanie się na miejscu. Powracających przyjmowało 18 wyznaczonych portów, w tym Hakata, Sasebo, Maizuru i Uraga. Z Tsingtao (dziś Qingdao) okręty desantowe piechoty morskiej USA zabierały od 19 listopada 1945 r. po około 1200 osób z bagażem podręcznym. Z Mandżurii, gdzie mieszkało około 1,55 miliona Japończyków, transporty ruszyły dopiero w maju 1946 r. z portu Huludao, a około 245 tysięcy ludzi nie doczekało powrotu. Wiosną 1946 r. na statku zawijającym do Uragi wybuchła cholera, dlatego na redzie zatrzymano 20 jednostek z około 70 tysiącami pasażerów. Według danych japońskich z 1950 r. z Chin właściwych przybyło 1,5 miliona osób, z Mandżurii ponad milion, a z południowej Korei prawie 600 tysięcy. Łącznie do kraju wróciło wtedy 6,25 miliona ludzi, a 369 tysięcy nadal brakowało. Ostatnie transporty przybyły do Maizuru w 1958 r.",
+   "opisZrodla": "1) [Japanese Monograph nr 155](https://ibiblio.org/hyperwar/Japan/Monos/pdfs/JM-155/JM-155.pdf), Headquarters, Army Forces Far East, 1954, s. 280-281 (dane japońskie z 1950 r.); 2) Benis M. Frank, Henry I. Shaw, [Victory and Occupation](https://www.ibiblio.org/hyperwar/USMC/V/USMC-V-V-4.html), History of U.S. Marine Corps Operations in World War II, t. V, Historical Branch, USMC, 1968, s. 579-583, 595, 606; 3) Katsuhisa Saito, [Repatriacja w Pamięci Świata](https://www.nippon.com/ja/articles/print/6743), Nippon Communications Foundation, 2023 (źródło japońskie). Pomocniczo: [Repatriation and Demobilization](https://archive.mith.umd.edu/gcr/public/displayTheme.php%3Fid=16.html), Occupied Japan 1945-1952, University of Maryland."
+  },
+  {
+   "id": "w25-4-10-3",
+   "typ": "ruch",
+   "nr": "25.4.10",
+   "nazwa": "Japończycy → z Azji i Pacyfiku do Japonii (repatriacja)",
+   "data": "wrzesień 1945 – 1947 r.",
+   "pkt": [
+    [
+     1.3,
+     104
+    ],
+    [
+     12,
+     113
+    ],
+    [
+     22,
+     124
+    ],
+    [
+     33,
+     131.8
+    ]
+   ],
+   "kolor": "#ff6d00",
+   "rodzajRuchu": "ewakuacja-morska",
+   "grubosc": 5,
+   "panstwa": [
+    "Japonia"
+   ],
+   "opis": "W latach 1945-1947 większość Japończyków, których koniec wojny zastał w Azji i na wyspach Pacyfiku, wróciła statkami do ojczyzny. W chwili kapitulacji przebywało za granicą około 6,6 miliona osób, mniej więcej po połowie wojskowych i cywilów. Najpierw przewożono zdemobilizowanych, bo rząd w Tokio początkowo zalecał ludności cywilnej osiedlanie się na miejscu. Powracających przyjmowało 18 wyznaczonych portów, w tym Hakata, Sasebo, Maizuru i Uraga. Z Tsingtao (dziś Qingdao) okręty desantowe piechoty morskiej USA zabierały od 19 listopada 1945 r. po około 1200 osób z bagażem podręcznym. Z Mandżurii, gdzie mieszkało około 1,55 miliona Japończyków, transporty ruszyły dopiero w maju 1946 r. z portu Huludao, a około 245 tysięcy ludzi nie doczekało powrotu. Wiosną 1946 r. na statku zawijającym do Uragi wybuchła cholera, dlatego na redzie zatrzymano 20 jednostek z około 70 tysiącami pasażerów. Według danych japońskich z 1950 r. z Chin właściwych przybyło 1,5 miliona osób, z Mandżurii ponad milion, a z południowej Korei prawie 600 tysięcy. Łącznie do kraju wróciło wtedy 6,25 miliona ludzi, a 369 tysięcy nadal brakowało. Ostatnie transporty przybyły do Maizuru w 1958 r.",
+   "opisZrodla": "1) [Japanese Monograph nr 155](https://ibiblio.org/hyperwar/Japan/Monos/pdfs/JM-155/JM-155.pdf), Headquarters, Army Forces Far East, 1954, s. 280-281 (dane japońskie z 1950 r.); 2) Benis M. Frank, Henry I. Shaw, [Victory and Occupation](https://www.ibiblio.org/hyperwar/USMC/V/USMC-V-V-4.html), History of U.S. Marine Corps Operations in World War II, t. V, Historical Branch, USMC, 1968, s. 579-583, 595, 606; 3) Katsuhisa Saito, [Repatriacja w Pamięci Świata](https://www.nippon.com/ja/articles/print/6743), Nippon Communications Foundation, 2023 (źródło japońskie). Pomocniczo: [Repatriation and Demobilization](https://archive.mith.umd.edu/gcr/public/displayTheme.php%3Fid=16.html), Occupied Japan 1945-1952, University of Maryland."
+  },
+  {
+   "id": "w25-4-10-4",
+   "typ": "ruch",
+   "nr": "25.4.10",
+   "nazwa": "Japończycy → z Azji i Pacyfiku do Japonii (repatriacja)",
+   "data": "wrzesień 1945 – 1947 r.",
+   "pkt": [
+    [
+     7.4,
+     151.8
+    ],
+    [
+     20,
+     146
+    ],
+    [
+     34.9,
+     139.8
+    ]
+   ],
+   "kolor": "#ff6d00",
+   "rodzajRuchu": "ewakuacja-morska",
+   "grubosc": 5,
+   "panstwa": [
+    "Japonia"
+   ],
+   "opis": "W latach 1945-1947 większość Japończyków, których koniec wojny zastał w Azji i na wyspach Pacyfiku, wróciła statkami do ojczyzny. W chwili kapitulacji przebywało za granicą około 6,6 miliona osób, mniej więcej po połowie wojskowych i cywilów. Najpierw przewożono zdemobilizowanych, bo rząd w Tokio początkowo zalecał ludności cywilnej osiedlanie się na miejscu. Powracających przyjmowało 18 wyznaczonych portów, w tym Hakata, Sasebo, Maizuru i Uraga. Z Tsingtao (dziś Qingdao) okręty desantowe piechoty morskiej USA zabierały od 19 listopada 1945 r. po około 1200 osób z bagażem podręcznym. Z Mandżurii, gdzie mieszkało około 1,55 miliona Japończyków, transporty ruszyły dopiero w maju 1946 r. z portu Huludao, a około 245 tysięcy ludzi nie doczekało powrotu. Wiosną 1946 r. na statku zawijającym do Uragi wybuchła cholera, dlatego na redzie zatrzymano 20 jednostek z około 70 tysiącami pasażerów. Według danych japońskich z 1950 r. z Chin właściwych przybyło 1,5 miliona osób, z Mandżurii ponad milion, a z południowej Korei prawie 600 tysięcy. Łącznie do kraju wróciło wtedy 6,25 miliona ludzi, a 369 tysięcy nadal brakowało. Ostatnie transporty przybyły do Maizuru w 1958 r.",
+   "opisZrodla": "1) [Japanese Monograph nr 155](https://ibiblio.org/hyperwar/Japan/Monos/pdfs/JM-155/JM-155.pdf), Headquarters, Army Forces Far East, 1954, s. 280-281 (dane japońskie z 1950 r.); 2) Benis M. Frank, Henry I. Shaw, [Victory and Occupation](https://www.ibiblio.org/hyperwar/USMC/V/USMC-V-V-4.html), History of U.S. Marine Corps Operations in World War II, t. V, Historical Branch, USMC, 1968, s. 579-583, 595, 606; 3) Katsuhisa Saito, [Repatriacja w Pamięci Świata](https://www.nippon.com/ja/articles/print/6743), Nippon Communications Foundation, 2023 (źródło japońskie). Pomocniczo: [Repatriation and Demobilization](https://archive.mith.umd.edu/gcr/public/displayTheme.php%3Fid=16.html), Occupied Japan 1945-1952, University of Maryland."
+  },
+  {
+   "id": "w25-4-11",
+   "typ": "ruch",
+   "nr": "25.4.11",
+   "nazwa": "Jeńcy japońscy → obozy pracy w ZSRR",
+   "data": "od września 1945 do 26 grudnia 1956 r.",
+   "pkt": [
+    [
+     41.8,
+     123.4
+    ],
+    [
+     45.75,
+     126.65
+    ],
+    [
+     47.35,
+     123.95
+    ],
+    [
+     49.6,
+     117.4
+    ],
+    [
+     52,
+     113.5
+    ],
+    [
+     52.3,
+     104.3
+    ]
+   ],
+   "kolor": "#ffab40",
+   "rodzajRuchu": "transport-kolejowy",
+   "grubosc": 5,
+   "panstwa": [
+    "Japonia",
+    "ZSRR",
+    "Korea",
+    "Mongolia"
+   ],
+   "opis": "Od września 1945 r. władze radzieckie wywoziły jeńców japońskich z Mandżurii i północnej Korei do obozów pracy w ZSRR i Mongolii, a ostatni wrócili 26 grudnia 1956 r. Podstawą była podpisana przez Józefa Stalina 23 sierpnia 1945 r. decyzja nr 9898 Państwowego Komitetu Obrony o użyciu 500 tysięcy jeńców. Żołnierzy grupowano w bataliony po około 1500 ludzi, często zapewniając ich, że jadą do Japonii. Do końca października przewieziono mniej więcej 70 procent. Obozy leżały na Dalekim Wschodzie, na Syberii, w Azji Środkowej, a nawet pod Moskwą. Więźniowie wyrąbywali lasy, wydobywali węgiel i stawiali budynki. Pierwszej zimy zmarło ich najwięcej, głównie z niedożywienia, zapalenia płuc, gruźlicy i tyfusu. Masowe powroty umożliwiło porozumienie z USA z grudnia 1946 r., przy czym w 1947 r. odesłano około 200 tysięcy ludzi. Część więźniów przetrzymano aż do przywrócenia stosunków dyplomatycznych w październiku 1956 r., po czym statek „Koan Maru” dowiózł ostatnią grupę do Maizuru. Ministerstwo zdrowia Japonii szacuje liczbę wywiezionych na 575 tysięcy, a zmarłych na 55 tysięcy, natomiast Akina Kobayashi podaje 611 tysięcy pojmanych i około 60 tysięcy zgonów.",
+   "opisZrodla": "1) Akina Kobayashi, [Ślad życia 600 tysięcy ludzi: historia internowania na Syberii](https://jiia.or.jp/jic/2024/11/20241101-01.pdf), Japan Institute of International Affairs, 2024 (źródło japońskie); 2) [Badanie materiałów o zmarłych podczas internowania na Syberii](https://www.mhlw.go.jp/seisaku/2009/11/01.html), Ministerstwo Zdrowia, Pracy i Opieki Społecznej Japonii, 2009; 3) [Japanese Monograph nr 155](https://ibiblio.org/hyperwar/Japan/Monos/pdfs/JM-155/JM-155.pdf), Headquarters, Army Forces Far East, 1954, s. 58, 274-276, 281 (relacje jeńców). Pomocniczo: Mark Ealey, [As World War II Entered Its Final Stages](https://apjjf.org/Mark-Ealey/1988/article), „The Asia-Pacific Journal: Japan Focus”, t. 4, nr 2, 2006; [recenzja książki „Eleven Winters of Discontent”](https://japantimes.co.jp/culture/2022/03/06/books/book-reviews/eleven-winters-of-discontent), „The Japan Times”, 2022.",
+   "opisUwagi": "Japoński szacunek z 1954 r. mówił o 700 tysiącach wywiezionych i 252 811 zmarłych, a dzisiejsze zestawienia podają 575-611 tysięcy i 55-60 tysięcy."
+  },
+  {
+   "id": "w25-4-11-2",
+   "typ": "ruch",
+   "nr": "25.4.11",
+   "nazwa": "Jeńcy japońscy → obozy pracy w ZSRR",
+   "data": "od września 1945 do 26 grudnia 1956 r.",
+   "pkt": [
+    [
+     45.75,
+     126.65
+    ],
+    [
+     50.25,
+     127.5
+    ],
+    [
+     48.5,
+     135.1
+    ]
+   ],
+   "kolor": "#ffab40",
+   "rodzajRuchu": "transport-kolejowy",
+   "grubosc": 5,
+   "panstwa": [
+    "Japonia",
+    "ZSRR",
+    "Korea",
+    "Mongolia"
+   ],
+   "opis": "Od września 1945 r. władze radzieckie wywoziły jeńców japońskich z Mandżurii i północnej Korei do obozów pracy w ZSRR i Mongolii, a ostatni wrócili 26 grudnia 1956 r. Podstawą była podpisana przez Józefa Stalina 23 sierpnia 1945 r. decyzja nr 9898 Państwowego Komitetu Obrony o użyciu 500 tysięcy jeńców. Żołnierzy grupowano w bataliony po około 1500 ludzi, często zapewniając ich, że jadą do Japonii. Do końca października przewieziono mniej więcej 70 procent. Obozy leżały na Dalekim Wschodzie, na Syberii, w Azji Środkowej, a nawet pod Moskwą. Więźniowie wyrąbywali lasy, wydobywali węgiel i stawiali budynki. Pierwszej zimy zmarło ich najwięcej, głównie z niedożywienia, zapalenia płuc, gruźlicy i tyfusu. Masowe powroty umożliwiło porozumienie z USA z grudnia 1946 r., przy czym w 1947 r. odesłano około 200 tysięcy ludzi. Część więźniów przetrzymano aż do przywrócenia stosunków dyplomatycznych w październiku 1956 r., po czym statek „Koan Maru” dowiózł ostatnią grupę do Maizuru. Ministerstwo zdrowia Japonii szacuje liczbę wywiezionych na 575 tysięcy, a zmarłych na 55 tysięcy, natomiast Akina Kobayashi podaje 611 tysięcy pojmanych i około 60 tysięcy zgonów.",
+   "opisZrodla": "1) Akina Kobayashi, [Ślad życia 600 tysięcy ludzi: historia internowania na Syberii](https://jiia.or.jp/jic/2024/11/20241101-01.pdf), Japan Institute of International Affairs, 2024 (źródło japońskie); 2) [Badanie materiałów o zmarłych podczas internowania na Syberii](https://www.mhlw.go.jp/seisaku/2009/11/01.html), Ministerstwo Zdrowia, Pracy i Opieki Społecznej Japonii, 2009; 3) [Japanese Monograph nr 155](https://ibiblio.org/hyperwar/Japan/Monos/pdfs/JM-155/JM-155.pdf), Headquarters, Army Forces Far East, 1954, s. 58, 274-276, 281 (relacje jeńców). Pomocniczo: Mark Ealey, [As World War II Entered Its Final Stages](https://apjjf.org/Mark-Ealey/1988/article), „The Asia-Pacific Journal: Japan Focus”, t. 4, nr 2, 2006; [recenzja książki „Eleven Winters of Discontent”](https://japantimes.co.jp/culture/2022/03/06/books/book-reviews/eleven-winters-of-discontent), „The Japan Times”, 2022.",
+   "opisUwagi": "Japoński szacunek z 1954 r. mówił o 700 tysiącach wywiezionych i 252 811 zmarłych, a dzisiejsze zestawienia podają 575-611 tysięcy i 55-60 tysięcy."
+  },
+  {
+   "id": "w25-4-6",
+   "typ": "znacznik",
+   "nr": "25.4.6",
+   "nazwa": "Aresztowanie Hidekiego Tojo",
+   "data": "11 września 1945 r.",
+   "lat": 35.64,
+   "lng": 139.64,
+   "symbol": "wiezienie",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Stany Zjednoczone",
+    "Japonia"
+   ],
+   "opis": "11 września 1945 r. władze amerykańskie w Japonii nakazały zatrzymanie 39 osób podejrzanych o zbrodnie wojenne, w tym byłego premiera gen. Hidekiego Tojo. Rozkaz wydano dziewięć dni po podpisaniu kapitulacji na pancerniku „Missouri”. Lista objęła wszystkich członków gabinetu, który rządził w chwili ataku na Pearl Harbor. Tojo był wcześniej szefem sztabu Armii Kwantuńskiej, od lipca 1940 r. ministrem wojny, a od października 1941 do lipca 1944 r. premierem. Próbował popełnić samobójstwo, lecz przeżył dzięki amerykańskim lekarzom wojskowym. Wśród poszukiwanych znaleźli się także gen. por. Masaharu Homma, który dowodził inwazją na Filipiny, i płk Kingoro Hashimoto. W listopadzie nakazano ująć 11 następnych osób, między innymi gen. Sadao Arakiego, gen. Kuniakiego Koiso i byłego ministra spraw zagranicznych Yosuke Matsuokę. Tojo odpowiadał potem przed Międzynarodowym Trybunałem Wojskowym dla Dalekiego Wschodu w grupie 28 oskarżonych. Twierdził, że Japonia działała w samoobronie, a sędziowie odrzucili to tłumaczenie jako całkowicie bezpodstawne. Przypisali mu główną odpowiedzialność za zbrodnicze ataki na sąsiadów i obciążyli go też winą za złe traktowanie jeńców.",
+   "opisZrodla": "1) Raport Roberta Feareya, [Foreign Relations of the United States 1945, t. VI, dok. 712](https://history.state.gov/historicaldocuments/frus1945v06/d712), Departament Stanu USA, s. 974 i nast; 2) [Wyrok Międzynarodowego Trybunału Wojskowego dla Dalekiego Wschodu, rozdz. X](https://www.ibiblio.org/hyperwar/PTO/IMTFE/IMTFE-10.html), 1948, s. 1206-1208; 3) [Dec. 23, 1948: Japan's Wartime Leader Is Executed](https://abajournal.com/magazine/article/tojo_military_tribunal_1948), „ABA Journal”, 2017.",
+   "opisUwagi": "Wszystkie trzy źródła powstały po stronie zwycięzców, a stanowisko Tojo pochodzi z wyroku."
+  },
+  {
+   "id": "w25-4-7",
+   "typ": "znacznik",
+   "nr": "25.4.7",
+   "nazwa": "Spotkanie cesarza z MacArthurem",
+   "data": "27 września 1945 r.",
+   "lat": 35.668,
+   "lng": 139.743,
+   "symbol": "uscisk",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Japonia",
+    "Stany Zjednoczone"
+   ],
+   "opis": "27 września 1945 r. cesarz Hirohito po raz pierwszy odwiedził gen. armii Douglasa MacArthura, naczelnego dowódcę sił sprzymierzonych, w jego rezydencji w ambasadzie USA w Tokio. Zwycięski dowódca nie złożył wcześniej wizyty w pałacu, więc to monarcha przyjechał do niego. Towarzyszyli mu między innymi wielki szambelan Hisanori Fujita i minister dworu Sotaro Ishiwata. Rozmowa trwała około 37 minut, a w pokoju poza nimi był tylko tłumacz Katsuzo Okumura. Przez mniej więcej 20 minut mówił sam MacArthur. Generał opowiadał później, że cesarz wziął na siebie wyłączną odpowiedzialność za wojnę. Takiego zdania nie ma jednak w japońskim zapisie rozmowy sporządzonym przez tłumacza. Zrobiono też zdjęcie, na którym wysoki Amerykanin w koszuli bez krawata stoi obok sztywno wyprostowanego władcy w stroju oficjalnym. Gdy fotografia ukazała się 29 września w prasie, japońskie Biuro Informacji zabroniło rozpowszechniania gazet, lecz sztab okupacyjny uchylił zakaz. Obraz uświadomił Japończykom, kto sprawuje władzę, ale pokazał również, że okupanci nie zamierzają usuwać cesarza, a do następnych spotkań doszło jeszcze około dziesięciu razy.",
+   "opisZrodla": "1) Matsuo, [Studium pierwszego spotkania cesarza Showa z gen. MacArthurem](https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/2b9ea48a-f151-4589-8357-88221e517618/content), Uniwersytet w Kioto, 1990 (źródło japońskie); 2) [MacArthur, Emperor Hirohito and PM Yoshida](https://www.pbs.org/wgbh/americanexperience/features/macarthur-emperor-hirohito-and-pm-yoshida), American Experience, PBS; 3) [27 września w historii](https://www.nippon.com/ru/japan-topics/today0927/), Nippon Communications Foundation.",
+   "opisUwagi": "Relacja MacArthura o wzięciu przez cesarza pełnej odpowiedzialności nie znajduje potwierdzenia w japońskim zapisie rozmowy."
+  },
+  {
+   "id": "w25-4-8",
+   "typ": "znacznik",
+   "nr": "25.4.8",
+   "nazwa": "Dyrektywy o swobodach obywatelskich i reformach",
+   "data": "4–11 października 1945 r.",
+   "lat": 35.677,
+   "lng": 139.76,
+   "symbol": "klucz",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Japonia"
+   ],
+   "opis": "Między 4 a 11 października 1945 r. dowództwo okupacyjne gen. armii Douglasa MacArthura nakazało rządowi Japonii przywrócenie swobód obywatelskich i przeprowadzenie reform. Dyrektywa z 4 października unieważniła kilkanaście ustaw ograniczających wolność słowa, zgromadzeń i wyznania, z ustawą o utrzymaniu porządku publicznego na czele. Kazała do 10 października wypuścić więźniów politycznych. Rozwiązywała Specjalną Wyższą Policję, która ścigała przekonania, i usuwała ze stanowisk ministra spraw wewnętrznych oraz szefów policji. Pozwalała też publicznie dyskutować o cesarzu i ustroju. Gabinet księcia Naruhiko Higashikuniego nie chciał wykonać tych poleceń i ustąpił, a premierem został Kijuro Shidehara. Z więzienia wyszedł między innymi przywódca komunistów Kyuichi Tokuda. 11 października MacArthur przyjął Shideharę i przekazał mu wytyczne zwane pięcioma wielkimi reformami, wśród nich prawa wyborcze dla kobiet, swobodę związków zawodowych i ograniczenie władzy wielkich koncernów. Zalecił także liberalizację konstytucji, więc 13 października gabinet postanowił powołać komisję pod kierunkiem Jojiego Matsumoto. W grudniu parlament dał kobietom prawo głosu, a w wyborach 10 kwietnia 1946 r. mandaty zdobyło 39 posłanek.",
+   "opisZrodla": "1) [SCAPIN-93, Removal of Restrictions on Political, Civil, and Religious Liberties](https://jahis.law.nagoya-u.ac.jp/scapindb/docs/scapin-93), 1945, baza Uniwersytetu w Nagoi; 2) Jason Dawsey, [The End of World War II in Japan and the Question of Democracy](https://www.nationalww2museum.org/war/articles/end-of-war-in-japan-american-occupation), The National WWII Museum, 2020; 3) [Dyrektywa o prawach człowieka](https://www.archives.go.jp/exhibition/digital/s20/contents/6_04.html) i [Prawa wyborcze kobiet](https://www.archives.go.jp/exhibition/digital/woman/contents/22.html), Archiwum Narodowe Japonii (źródło japońskie). Pomocniczo: [Komisja do spraw konstytucji](https://www.ndl.go.jp/constitution/e/shiryo/01/033shoshi.html) i [dyrektywa o swobodach](https://www.ndl.go.jp/modern/e/cha5/description03.html), Narodowa Biblioteka Parlamentarna Japonii.",
+   "opisUwagi": "Archiwum Narodowe Japonii datuje przekazanie pięciu reform na 9 października, a Narodowa Biblioteka Parlamentarna i Dawsey na 11 października."
+  },
+  {
+   "id": "w25-4-9",
+   "typ": "znacznik",
+   "nr": "25.4.9",
+   "nazwa": "Cesarz wyrzeka się boskości",
+   "data": "1 stycznia 1946 r.",
+   "lat": 35.683,
+   "lng": 139.753,
+   "symbol": "korona",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Japonia"
+   ],
+   "opis": "1 stycznia 1946 r. japońska prasa ogłosiła reskrypt noworoczny, w którym cesarz Hirohito odrzucił pogląd o swojej boskości. Dokument powstał podczas okupacji, gdy alianci nie rozstrzygnęli jeszcze o przyszłości monarchii. Tekst napisał po angielsku premier Kijuro Shidehara, który chciał przede wszystkim wpłynąć na opinię zagraniczną. Na życzenie samego władcy początek uzupełniono Pięcioma Artykułami Przysięgi cesarza Meiji, zapowiadającymi zgromadzenia obradujące i decyzje zgodne z opinią publiczną. Dalej reskrypt opisywał zniszczone miasta, zastój handlu, brak żywności i bezrobocie. Kluczowy fragment stwierdzał, że więzi między cesarzem a narodem opierają się na wzajemnym zaufaniu i przywiązaniu, a nie na legendach i mitach czy fałszywej wierze w boskość władcy. W tekście znalazł się nawet zwrot o otchłani zwątpienia, zaczerpnięty z Johna Bunyana. Gen. armii Douglas MacArthur tego samego dnia oświadczył, że słowa monarchy bardzo go ucieszyły, i widział w nich wpływ zdrowej idei, której nie da się powstrzymać. W Japonii reskrypt nazwano później deklaracją człowieczeństwa. Oddzielał on tron od przedwojennej doktryny, a odwołanie do epoki Meiji pozwalało przedstawić demokrację jako powrót do własnej tradycji.",
+   "opisZrodla": "1) [Reskrypt noworoczny z 1 stycznia 1946 r.](https://worldjpn.net/documents/texts/docs/19460101.S1E.html), baza dokumentów „The World and Japan”; 2) [Reskrypt cesarski o budowie nowej Japonii](https://www.archives.go.jp/exhibition/digital/tanjo_kenpo/contents/1_04.html), Archiwum Narodowe Japonii (źródło japońskie); 3) [Komentarz do reskryptu](https://ndl.go.jp/constitution/e/shiryo/03/056shoshi.html) i [oświadczenie MacArthura](https://www.ndl.go.jp/constitution/e/shiryo/03/057/057tx.html), Narodowa Biblioteka Parlamentarna Japonii."
+  },
+  {
+   "id": "w25-5-11",
+   "typ": "znacznik",
+   "nr": "25.5.11",
+   "nazwa": "Procesy zbrodniarzy wojennych w Nankinie",
+   "data": "15 lutego 1946 – 18 grudnia 1947 r.",
+   "lat": 32.06,
+   "lng": 118.79,
+   "symbol": "waga",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Japonia",
+    "Chiny"
+   ],
+   "opis": "15 lutego 1946 r. w Nankinie powstał przy ministerstwie obrony Republiki Chińskiej trybunał wojskowy do sądzenia japońskich zbrodniarzy wojennych. Był jednym z dziesięciu takich sądów w kraju, a szczególnie zajmował się masakrą miasta z przełomu lat 1937 i 1938. Pierwszym głośnym oskarżonym był gen. por. Takashi Sakai, po zdobyciu Hongkongu jego pierwszy japoński gubernator. Jego proces ruszył 30 maja, 27 sierpnia zapadł wyrok śmierci, a 30 września wykonano go. Gen. por. Hisao Taniego, dowódcę 6. Dywizji Piechoty podczas zajęcia Nankinu, skazano 10 marca 1947 r. i stracono 26 kwietnia na wzgórzu Yuhuatai. Sąd ustalił, że zamordowano wtedy ponad 300 tysięcy cywilów i jeńców. 18 grudnia skład pod przewodnictwem Shi Meiyu skazał na śmierć Toshiakiego Mukaia, Tsuyoshiego Nodę i Gunkichiego Tanakę, wydanych przez okupowaną Japonię. Wyrok wykonano 28 stycznia 1948 r. Według Liu Daquna trybunał osądził 24 osoby, z których osiem skazał na śmierć, a czternaście na więzienie. W styczniu 1949 r. uniewinnił gen. Yasuji Okamurę, którego chronił Czang Kaj-szek, i tę decyzję badacze do dziś krytykują.",
+   "opisZrodla": "1) Zhang Tianshu, [The Forgotten Legacy: China's Post-Second World War Trials of Japanese War Criminals](https://legal-tools.org/doc/76e925/pdf), Torkel Opsahl Academic EPublisher, 2014, s. 267-300; 2) Yan Haijian, [Proces Mukaia, Nody i Tanaki](https://m.thepaper.cn/baijiahao_18392168), Jiangsu Renmin Chubanshe, 2022 (źródło chińskie); 3) Ming-hsi Chu, [Competing interpretations of international law](https://www.cambridge.org/core/product/95F650A7277D570B0420E40C53E009E7/core-reader), „Leiden Journal of International Law”, t. 38, nr 2, 2025, s. 299-321. Pomocniczo: Liu Daqun, [przedmowa do tomu o procesach w Nankinie](https://fichl.org/pbs/27-liu-zhang), Torkel Opsahl Academic EPublisher.",
+   "opisUwagi": "Zhang pisze o 52 sprawach przekazanych trybunałowi, a Liu o 24 osądzonych; liczba 300 tysięcy ofiar pochodzi z ustaleń sądu, a szacunki historyków są rozbieżne."
+  },
+  {
+   "id": "w25-3-6",
+   "typ": "znacznik",
+   "nr": "25.3.6",
+   "nazwa": "Początek procesu tokijskiego",
+   "data": "3 maja 1946 r.",
+   "lat": 35.693,
+   "lng": 139.728,
+   "symbol": "waga",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Japonia"
+   ],
+   "opis": "3 maja 1946 r. w Tokio, w dawnym gmachu ministerstwa wojny w dzielnicy Ichigaya, rozpoczął się proces głównych japońskich oskarżonych o zbrodnie wojenne. Międzynarodowy Trybunał Wojskowy dla Dalekiego Wschodu powołał 19 stycznia gen. Douglas MacArthur, naczelny dowódca wojsk sojuszniczych. Składał się z sędziów jedenastu państw, a przewodniczył mu Australijczyk William Webb. Oskarżeniem kierował Amerykanin Joseph Keenan. Akt z 29 kwietnia zawierał 55 zarzutów wobec 28 osób, w tym zbrodnie przeciw pokojowi popełnione od 1928 r. Odczytywano go przez dwa dni, a 6 maja obecni oskarżeni, z byłym premierem Hidekim Tojo na czele, nie przyznali się do winy. Obrona podważała właściwość sądu, lecz wnioski te oddalono, i 3 czerwca prokuratura zaczęła przedstawiać dowody. Cesarza Hirohito nie oskarżono, co wytknęła część sędziów. Przez salę przeszło 419 świadków, a wyrok ogłoszony w listopadzie 1948 r. uznał winę wszystkich 25 sądzonych do końca, z których siedmiu skazano na śmierć. Indyjski sędzia Radhabinod Pal głosował za uniewinnieniem wszystkich, a zarzut sprawiedliwości zwycięzców towarzyszy ocenom procesu do dziś.",
+   "opisZrodla": "1) [Judgment, International Military Tribunal for the Far East](https://www.ibiblio.org/hyperwar/PTO/IMTFE/IMTFE-1.html), 1948, cz. A, rozdz. I, s. 5-16; 2) [Tokyo War Crimes Trial](https://www.nationalww2museum.org/war/topics/tokyo-war-crimes-trial), The National WWII Museum; 3) [Dec. 23, 1948: Japan's Wartime Leader Is Executed](https://abajournal.com/magazine/article/tojo_military_tribunal_1948), „ABA Journal”, 2017."
+  }
+ ],
+ "kroki": [
+  {
+   "typ": "kamera",
+   "srodek": [
+    36,
+    132
+   ],
+   "zoom": 4.2,
+   "lot": 0,
+   "kalendarz": false
+  },
+  {
+   "typ": "plansza",
+   "styl": "czolowka",
+   "autor": "II wojna światowa · rozdział 25",
+   "tytul": "Koniec wojny",
+   "podtytul": "lipiec 1945 – maj 1946 r.",
+   "tekst": "Dwie bomby atomowe i atak Armii Czerwonej zmuszają Japonię do kapitulacji. W Azji od razu zaczynają się nowe wojny.",
+   "rozdzial": "Wstęp",
+   "kalendarz": false,
+   "wazna": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-950-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "us-3-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "us-4-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "ff-930-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "ff-960-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-935-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "hongkong-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "malaje-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "borneo-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "indie-holenderskie-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "filipiny-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "timor-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "birma-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "kengtung-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "malaje-tajlandia-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "andamany-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "nowa-gwinea-jp-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "salomony-jp-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "tajlandia-zdobycze-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "wang-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "hajnan-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "jp-mengjiang-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-750-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-775-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-780-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-760-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-80-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-940-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "jp-730-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "jp-713-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "jp-7351-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "jp-kraj-kwantuński-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "jp-mandżukuo-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "pt-makau-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "nl-850-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "dom-911-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "dom-912-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "su-712-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "vichy-815-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "vichy-812-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "vichy-811-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "kuangczouwan-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "ichigo-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-sikkim-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "nieuznane-tybet-1944",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Ostatnie wezwanie",
+   "podtytul": "16 – 26 lipca 1945 r.",
+   "tekst": "Ameryka ma nową broń i daje Japonii ostatnią szansę.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "napiecie"
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    40,
+    -100
+   ],
+   "zoom": 4,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-1-1",
+   "tekst": "Pierwszy wybuch atomowy w dziejach. Stalowa wieża z bombą po prostu wyparowuje.",
+   "kamera": true,
+   "zoom": 5.4,
+   "kalendarz": "16 lipca 1945",
+   "wazna": true,
+   "efekt": "wybuch",
+   "licznik": {
+    "do": 21,
+    "opis": "kiloton: taka była siła wybuchu"
+   },
+   "portret": "media/portret-oppenheimer.jpg",
+   "portretPodpis": "Robert Oppenheimer",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Oppenheimer_(cropped).jpg"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Trinity_explosion_%28color%29.jpg?width=1280",
+   "tytul": "Pierwszy wybuch atomowy",
+   "podpis": "Jedno z nielicznych kolorowych zdjęć próby, 16 lipca 1945 r.",
+   "zrodlo": "NNSA · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Trinity_explosion_%28color%29.jpg"
+  },
+  {
+   "typ": "film",
+   "plik": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/85/Trinity_test.ogv/Trinity_test.ogv.240p.vp9.webm",
+   "od": 3,
+   "do": 13,
+   "tytul": "Pierwszy wybuch atomowy",
+   "podpis": "Próba „Trinity” w Nowym Meksyku, 16 lipca 1945 r.",
+   "zrodlo": "U.S. Department of Energy · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Trinity_test.ogv",
+   "dzwiek": false
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-1-2",
+   "tekst": "Alianci żądają poddania się bez warunków. Grożą zagładą, ale o nowej bombie nie mówią.",
+   "kamera": true,
+   "zoom": 4.4,
+   "kalendarz": "26 lipca 1945",
+   "wazna": true,
+   "portret": "media/portret-truman.jpg",
+   "portretPodpis": "prezydent Harry Truman",
+   "portretZrodlo": "Archiwum Narodowe USA · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:TRUMAN_58-766-06_(cropped).jpg"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Firebombing_leaflet.jpg?width=1280",
+   "tytul": "Ulotka z ostrzeżeniem",
+   "podpis": "Materiał propagandowy. Amerykanie zrzucali takie kartki z nazwami miast, które mogą być zbombardowane.",
+   "zrodlo": "OWI · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Firebombing_leaflet.jpg"
+  },
+  {
+   "typ": "wyczysc",
+   "zostawObszary": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Dwie bomby",
+   "podtytul": "6 – 9 sierpnia 1945 r.",
+   "tekst": "W trzy dni wszystko się zmienia.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    33.7,
+    131.3
+   ],
+   "zoom": 6.6,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-1-3",
+   "tekst": "Jedna bomba niszczy miasto. Do końca roku umiera około 140 tysięcy ludzi.",
+   "kalendarz": "6 sierpnia 1945",
+   "wazna": true,
+   "muzyka": "zalobna"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Atomic_cloud_over_Hiroshima.jpg?width=1280",
+   "tytul": "Chmura nad Hiroszimą",
+   "podpis": "Zdjęcie z samolotu, 6 sierpnia 1945 r.",
+   "zrodlo": "George R. Caron, USAAF · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Atomic_cloud_over_Hiroshima.jpg",
+   "muzyka": "glowna"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Hiroshima_aerial_view_after_atomic_bomb_8-1945.jpeg?width=1280",
+   "tytul": "Miasto, którego nie ma",
+   "podpis": "Hiroszima z powietrza po wybuchu.",
+   "zrodlo": "US Navy · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Hiroshima_aerial_view_after_atomic_bomb_8-1945.jpeg"
+  },
+  {
+   "typ": "nagranie",
+   "plik": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Truman_on_Hiroshima.oga",
+   "do": 25.7,
+   "tytul": "Harry S. Truman, 9 sierpnia 1945 r.",
+   "podpis": "Fragment przemówienia radiowego prezydenta USA. Hiroszima była dużym miastem, a większość ofiar stanowili cywile. Nagranie w języku angielskim, napisy to tłumaczenie.",
+   "zrodlo": "Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Truman_on_Hiroshima.oga",
+   "napisy": [
+    {
+     "od": 0,
+     "tekst": "Świat zapamięta, że pierwszą bombę atomową zrzucono na Hiroszimę, bazę wojskową."
+    },
+    {
+     "od": 7,
+     "tekst": "Wygraliśmy z Niemcami wyścig o to odkrycie."
+    },
+    {
+     "od": 10.6,
+     "tekst": "Użyliśmy jej, żeby skrócić mękę wojny"
+    },
+    {
+     "od": 14.3,
+     "tekst": "i ocalić życie tysięcy młodych Amerykanów."
+    },
+    {
+     "od": 18.6,
+     "tekst": "Będziemy jej używać dalej,"
+    },
+    {
+     "od": 21.6,
+     "tekst": "aż całkowicie zniszczymy zdolność Japonii do prowadzenia wojny."
+    }
+   ]
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-2-1",
+   "tekst": "Stalin dotrzymuje obietnicy: trzy miesiące po klęsce Niemiec wypowiada wojnę Japonii.",
+   "kamera": true,
+   "zoom": 3.8,
+   "kalendarz": "8 sierpnia 1945",
+   "wazna": true,
+   "efekt": "telegraf",
+   "portret": "media/portret-stalin.jpg",
+   "portretPodpis": "Józef Stalin",
+   "portretZrodlo": "zbiory Biblioteki F. D. Roosevelta · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:StalinCropped1943.jpg"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-1-4",
+   "tekst": "Nad pierwszym celem jest dym, więc samolot leci dalej. Ginie ponad 70 tysięcy ludzi.",
+   "kamera": true,
+   "zoom": 6.8,
+   "kalendarz": "9 sierpnia 1945",
+   "wazna": true,
+   "muzyka": false
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Nagasakibomb.jpg?width=1280",
+   "tytul": "Chmura nad Nagasaki",
+   "podpis": "9 sierpnia 1945 r.",
+   "zrodlo": "Charles Levy, USAAF · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Nagasakibomb.jpg",
+   "muzyka": "glowna"
+  },
+  {
+   "typ": "wyczysc",
+   "zostawObszary": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Armia Czerwona w Mandżurii",
+   "podtytul": "9 – 25 sierpnia 1945 r.",
+   "tekst": "Półtora miliona żołnierzy uderza z trzech stron.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "bitwa"
+  },
+  {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Trzy fronty przeciw jednej armii",
+   "podtytul": "9 sierpnia 1945 r.",
+   "kolumny": [
+    {
+     "nazwa": "ZSRR",
+     "flaga": "su",
+     "wiersze": [
+      "Całość wojsk | Aleksandr Wasilewski",
+      "Front Zabajkalski | Rodion Malinowski",
+      "1. Front Dalekowschodni | Kiriłł Mierieckow",
+      "2. Front Dalekowschodni | Maksim Purkajew"
+     ]
+    },
+    {
+     "nazwa": "Japonia",
+     "flaga": "jp",
+     "wiersze": [
+      "Armia Kwantuńska | Otozo Yamada",
+      "3. Armia Frontowa, zachód | Jun Ushiroku"
+     ]
+    }
+   ],
+   "zrodlo": "U.S. Army, Leavenworth Papers nr 7 (David Glantz)",
+   "kalendarz": false
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    45,
+    124
+   ],
+   "zoom": 5.2,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-2-2",
+   "tekst": "Armia Kwantuńska, kiedyś duma Japonii, rozpada się w dziesięć dni.",
+   "kalendarz": "9 sierpnia 1945",
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "czolgi",
+   "licznik": {
+    "do": 30000,
+    "przed": "ponad",
+    "opis": "zabitych japońskich cywilów"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-2-2a",
+   "tekst": "Czołgi przechodzą góry, które Japończycy uważali za nie do przebycia. Paliwo dowożą samoloty.",
+   "kalendarz": "9 sierpnia 1945",
+   "zeton": "czolg",
+   "portret": "media/portret-malinowski.jpg",
+   "portretPodpis": "Rodion Malinowski",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY 4.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Rodion_Malinovsky_1.jpg"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-2-2a-2",
+   "razem": true,
+   "po": 0.4,
+   "dymek": false,
+   "kamera": false
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-2-2b",
+   "tekst": "Najcięższe walki toczą się o Mudanjiang. Japończycy rzucają się z minami pod czołgi.",
+   "kamera": true,
+   "zoom": 6,
+   "kalendarz": "9 sierpnia 1945",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "16 sierpnia 1945",
+     "miejsce": "Mudanjiang",
+     "gdzie": [
+      44.58,
+      129.6
+     ]
+    }
+   ]
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-2-2c",
+   "tekst": "Trzecie uderzenie idzie rzeką, na okrętach flotylli.",
+   "kalendarz": "9 sierpnia 1945",
+   "zeton": "okret",
+   "daty": [
+    {
+     "data": "16 sierpnia 1945",
+     "miejsce": "Jiamusi",
+     "gdzie": [
+      46.8,
+      130.35
+     ]
+    }
+   ]
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-2-2d",
+   "tekst": "Marynarze zajmują jeden po drugim porty Korei.",
+   "kamera": true,
+   "zoom": 6,
+   "kalendarz": "9 sierpnia 1945",
+   "zeton": "okret",
+   "odglosy": "morze",
+   "daty": [
+    {
+     "data": "13 sierpnia 1945",
+     "miejsce": "Chongjin",
+     "gdzie": [
+      41.78,
+      129.8
+     ]
+    }
+   ]
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    48.629999999999995,
+    141.675
+   ],
+   "zoom": 5.4,
+   "lot": 1.8
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-2-3",
+   "tekst": "ZSRR odbiera ziemię, którą Rosja straciła w wojnie z Japonią w 1905 roku.",
+   "kamera": false,
+   "kalendarz": "11 sierpnia 1945",
+   "zeton": "czolg",
+   "licznik": {
+    "do": 18000,
+    "przed": "ponad",
+    "opis": "japońskich jeńców"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-2-3-2",
+   "razem": true,
+   "po": 0.4,
+   "dymek": false,
+   "kamera": false
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    49,
+    153.25
+   ],
+   "zoom": 4.8,
+   "lot": 1.8
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-2-4",
+   "tekst": "Ostatnia bitwa tej wojny toczy się na małej wyspie, już po przemówieniu cesarza.",
+   "kamera": false,
+   "kalendarz": "18 sierpnia 1945",
+   "zeton": "okret",
+   "odglosy": "morze",
+   "licznik": {
+    "do": 516,
+    "opis": "poległych żołnierzy radzieckich pierwszego dnia"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-2-4-2",
+   "razem": true,
+   "po": 0.4,
+   "dymek": false,
+   "kamera": false
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-5-2",
+   "tekst": "Spadochroniarze chwytają cesarza Mandżukuo na lotnisku, gdy próbuje uciec.",
+   "kamera": true,
+   "zoom": 5.8,
+   "kalendarz": "19 sierpnia 1945",
+   "wazna": true,
+   "portret": "media/portret-puyi.jpg",
+   "portretPodpis": "cesarz Puyi",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:%E6%BA%A5%E4%BB%AA.jpg"
+  },
+  {
+   "typ": "wyczysc",
+   "zostawObszary": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Japonia się poddaje",
+   "podtytul": "9 sierpnia – 2 września 1945 r.",
+   "tekst": "Rząd dzieli się po równo i o pokoju decyduje cesarz.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "epicka"
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    35.6,
+    139.7
+   ],
+   "zoom": 6.4,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-4-1",
+   "tekst": "Trzech ministrów chce pokoju, trzech walki. Cesarz mówi: trzeba znieść to, co nie do zniesienia.",
+   "kalendarz": "9 sierpnia 1945",
+   "wazna": true,
+   "portret": "media/portret-hirohito.jpg",
+   "portretPodpis": "cesarz Hirohito",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Hirohito_in_dress_uniform.jpg"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-4-2",
+   "tekst": "Zbuntowani oficerowie szukają w pałacu płyty z nagraniem cesarza. Nie znajdują jej.",
+   "kalendarz": "14 sierpnia 1945",
+   "wazna": true,
+   "efekt": "karabin"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-1-5",
+   "tekst": "Japończycy pierwszy raz słyszą głos cesarza. Słowo „kapitulacja” w ogóle nie pada.",
+   "kamera": true,
+   "zoom": 5,
+   "kalendarz": "15 sierpnia 1945",
+   "wazna": true,
+   "efekt": "telegraf"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/V-J_Day_Times_Square_NYWTS.jpg?width=1280",
+   "tytul": "Radość w Nowym Jorku",
+   "podpis": "Tłum na Times Square na wieść o kapitulacji Japonii, 14 sierpnia 1945 r.",
+   "zrodlo": "„New York World-Telegram” · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:V-J_Day_Times_Square_NYWTS.jpg"
+  },
+  {
+   "typ": "nagranie",
+   "plik": "https://upload.wikimedia.org/wikipedia/commons/4/42/Imperial_Rescript_on_the_Termination_of_the_War.ogg",
+   "do": 32.5,
+   "tytul": "Cesarz Hirohito, 15 sierpnia 1945 r.",
+   "podpis": "Po raz pierwszy Japończycy słyszą w radiu głos cesarza. Nagranie w dawnym, dworskim języku japońskim, napisy to tłumaczenie.",
+   "zrodlo": "Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Imperial_Rescript_on_the_Termination_of_the_War.ogg",
+   "napisy": [
+    {
+     "od": 1,
+     "tekst": "Po głębokim namyśle nad położeniem świata i naszego cesarstwa"
+    },
+    {
+     "od": 7.5,
+     "tekst": "postanowiliśmy zakończyć obecną sytuację, sięgając po środek nadzwyczajny."
+    },
+    {
+     "od": 14,
+     "tekst": "Poleciliśmy rządowi zawiadomić Stany Zjednoczone, Wielką Brytanię, Chiny i Związek Radziecki,"
+    },
+    {
+     "od": 26.5,
+     "tekst": "że nasze cesarstwo przyjmuje warunki ich wspólnej deklaracji."
+    }
+   ]
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-4-3",
+   "tekst": "Pierwszy raz rządem kieruje książę z rodziny cesarza. Ma sprawić, że wojsko posłucha.",
+   "kalendarz": "17 sierpnia 1945",
+   "portret": "media/portret-higashikuni.jpg",
+   "portretPodpis": "książę Naruhiko Higashikuni",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:HIGASHIKUNI_Naruhiko.jpg"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-4-4",
+   "tekst": "Japońscy wysłannicy lecą białymi samolotami po instrukcje, jak oddać kraj.",
+   "kamera": true,
+   "zoom": 5,
+   "kalendarz": "19 sierpnia 1945"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-5-3",
+   "tekst": "Japończycy przylatują po rozkazy tam, gdzie wiosną przegrali ostatnią bitwę.",
+   "kamera": true,
+   "zoom": 5.4,
+   "kalendarz": "21 sierpnia 1945"
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    30.849999999999998,
+    134.9
+   ],
+   "zoom": 5.2,
+   "lot": 1.8
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-1-6a",
+   "tekst": "Amerykanie lądują w Japonii. Nie pada ani jeden strzał.",
+   "kamera": false,
+   "kalendarz": "27 sierpnia 1945",
+   "zeton": "okret",
+   "odglosy": "morze",
+   "licznik": {
+    "do": 739,
+    "opis": "jeńców uwolnionych pierwszej nocy"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-1-6a-2",
+   "razem": true,
+   "po": 0.4,
+   "dymek": false,
+   "kamera": false
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-4-5",
+   "tekst": "MacArthur wysiada bez broni, z fajką w ustach. Wokół stacjonują jeszcze setki tysięcy japońskich żołnierzy.",
+   "kamera": true,
+   "zoom": 6.4,
+   "kalendarz": "30 sierpnia 1945",
+   "wazna": true,
+   "efekt": "samoloty",
+   "portret": "media/portret-macarthur.jpg",
+   "portretPodpis": "gen. Douglas MacArthur",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:MacArthur_Manila_(cropped2).jpg"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-1-6",
+   "tekst": "Po sześciu latach i jednym dniu kończy się druga wojna światowa.",
+   "kalendarz": "2 września 1945",
+   "wazna": true,
+   "odglosy": "morze",
+   "portret": "media/portret-shigemitsu.jpg",
+   "portretPodpis": "minister Mamoru Shigemitsu",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Shigemitsu_Mamoru.jpg"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "media/missouri-1945.jpg",
+   "tytul": "Podpis na „Missouri”",
+   "podpis": "Minister Shigemitsu podpisuje kapitulację Japonii, 2 września 1945 r.",
+   "zrodlo": "Stephen Korpanty, armia USA · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Mamoru_Shigemitsu_signs_the_Instrument_of_Surrender,_officially_ending_the_Second_World_War.jpg"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/USS_Missouri_%28BB-63%29_flyover%2C_Tokyo_Bay%2C_2_September_1945_%2880-G-421130%29.jpg?width=1280",
+   "tytul": "Samoloty nad „Missouri”",
+   "podpis": "Zatoka Tokijska, 2 września 1945 r.",
+   "zrodlo": "US Navy · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:USS_Missouri_%28BB-63%29_flyover%2C_Tokyo_Bay%2C_2_September_1945_%2880-G-421130%29.jpg"
+  },
+  {
+   "typ": "plansza",
+   "styl": "bilans",
+   "tytul": "Druga wojna światowa",
+   "podtytul": "1 września 1939 – 2 września 1945 r.",
+   "punkty": [
+    "Czas | 6 lat i 1 dzień",
+    "Państwa | Ponad 60 po obu stronach",
+    "Zginęło | Od 60 do 80 milionów ludzi",
+    "Cywile | Więcej niż połowa ofiar",
+    "Polska | Prawie 6 milionów obywateli"
+   ],
+   "kalendarz": false
+  },
+  {
+   "typ": "wyczysc",
+   "zostawObszary": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Nowa Azja",
+   "podtytul": "sierpień 1945 – kwiecień 1946 r.",
+   "tekst": "Dawne kolonie nie chcą powrotu Europejczyków, a Chińczycy szykują się do walki między sobą.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "napiecie"
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    22,
+    112
+   ],
+   "zoom": 4.4,
+   "lot": 2.2,
+   "front": false
+  },
+  {
+   "typ": "rok",
+   "rok": 1945,
+   "tlo": 1944
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-950-1945",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "us-3-1945",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "us-4-1945",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "ff-930-1945",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "ff-960-1945",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-935-1945",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "tajlandia-zdobycze-1945",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-750-1945",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-775-1945",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-780-1945",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-760-1945",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-80-1945",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-940-1945",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "jp-713-1945",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "jp-7351-1945",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "jp-kraj-kwantuński-1945",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "jp-mandżukuo-1945",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "pt-makau-1945",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "nl-850-1945",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "dom-911-1945",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "dom-912-1945",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "su-712-1945",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-hongkong-1945",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "pt-860-1945",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "us-840-1945",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-sikkim-1945",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "nieuznane-tybet-1945",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-3-2",
+   "tekst": "Dwaj amerykańscy oficerowie rysują linię na mapie w pół godziny. Korea jest podzielona do dziś.",
+   "kamera": true,
+   "zoom": 6,
+   "kalendarz": "10 sierpnia 1945",
+   "wazna": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-5-1",
+   "tekst": "Chiny dostają obietnicę pomocy, ale muszą uznać niepodległość Mongolii.",
+   "kamera": true,
+   "zoom": 4,
+   "kalendarz": "14 sierpnia 1945"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-3-1",
+   "tekst": "Sukarno czyta dwa krótkie zdania i ogłasza wolną Indonezję. Holendrzy będą z nią walczyć cztery lata.",
+   "kamera": true,
+   "zoom": 5.4,
+   "kalendarz": "17 sierpnia 1945",
+   "wazna": true,
+   "odglosy": "tlum",
+   "portret": "media/portret-sukarno.jpg",
+   "portretPodpis": "Sukarno",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Presiden_Sukarno.jpg"
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    22.225,
+    105.075
+   ],
+   "zoom": 5.6,
+   "lot": 1.8
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-5-5",
+   "tekst": "Prawie 200 tysięcy chińskich żołnierzy wchodzi rozbroić Japończyków. Zjadają, co znajdą.",
+   "kamera": false,
+   "kalendarz": "28 sierpnia 1945",
+   "zeton": "helm"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-5-5-2",
+   "razem": true,
+   "po": 0.4,
+   "dymek": false,
+   "kamera": false
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-5-4",
+   "tekst": "Czang i Mao wznoszą razem toasty. Obaj wiedzą, że będzie wojna.",
+   "kamera": true,
+   "zoom": 5.4,
+   "kalendarz": "28 sierpnia 1945",
+   "wazna": true,
+   "portret": "media/portret-mao.jpg",
+   "portretPodpis": "Mao Zedong",
+   "portretZrodlo": "Chen Zhengqing · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Mao_Tse_Tung.jpg"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-3-3",
+   "tekst": "Ho Chi Minh ogłasza wolny Wietnam. Zaczyna od słów amerykańskiej Deklaracji Niepodległości.",
+   "kamera": true,
+   "zoom": 5.6,
+   "kalendarz": "2 września 1945",
+   "wazna": true,
+   "odglosy": "tlum",
+   "portret": "media/portret-hochiminh.jpg",
+   "portretPodpis": "Ho Chi Minh",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_1946.jpg"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-3-2a",
+   "tekst": "Amerykanie przychodzą na południe Korei i zostawiają na razie japońskich urzędników.",
+   "kamera": true,
+   "zoom": 5.4,
+   "kalendarz": "8 września 1945",
+   "zeton": "okret",
+   "odglosy": "morze"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-3-4",
+   "tekst": "W mieście, które najbardziej ucierpiało, poddaje się milion japońskich żołnierzy.",
+   "kamera": true,
+   "zoom": 5.8,
+   "kalendarz": "9 września 1945",
+   "wazna": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-3-5",
+   "tekst": "Mountbatten przyjmuje poddanie się wojsk z całej Azji Południowo-Wschodniej.",
+   "kamera": true,
+   "zoom": 5.8,
+   "kalendarz": "12 września 1945",
+   "wazna": true,
+   "portret": "media/portret-mountbatten.jpg",
+   "portretPodpis": "adm. Louis Mountbatten",
+   "portretZrodlo": "fotograf armii brytyjskiej · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:SE_000014_Mountbatten_as_SACSEA_during_Arakan_tour.jpg"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-5-6",
+   "tekst": "Brytyjczycy wracają do Hongkongu, choć Czang chciał go odzyskać dla Chin.",
+   "kamera": true,
+   "zoom": 5.8,
+   "kalendarz": "16 września 1945"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-5-7",
+   "tekst": "Marines rozbrajają Japończyków i pilnują, żeby miast nie zajęli komuniści.",
+   "kamera": true,
+   "zoom": 5.4,
+   "kalendarz": "30 września 1945",
+   "zeton": "okret",
+   "odglosy": "morze",
+   "daty": [
+    {
+     "data": "6 października 1945",
+     "miejsce": "Tiencin",
+     "gdzie": [
+      39.1,
+      117.2
+     ]
+    }
+   ]
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-5-8",
+   "tekst": "Po 50 latach Tajwan wraca do Chin. Radość mieszkańców nie potrwa długo.",
+   "kamera": true,
+   "zoom": 5.8,
+   "kalendarz": "25 października 1945"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-5-9",
+   "tekst": "Generał Marshall doprowadza do rozejmu. Utrzyma się tylko kilka miesięcy.",
+   "kamera": true,
+   "zoom": 5.2,
+   "kalendarz": "20 grudnia 1945",
+   "portret": "media/portret-marshall.jpg",
+   "portretPodpis": "gen. George Marshall",
+   "portretZrodlo": "NASA on The Commons · Wikimedia Commons, bez ograniczeń praw autorskich",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:General_George_C._Marshall_(4616939916).jpg"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-5-10",
+   "tekst": "Armia Czerwona odchodzi i zabiera maszyny z fabryk. Broń po Japończykach trafia do komunistów.",
+   "kamera": true,
+   "zoom": 5.4,
+   "kalendarz": "12 marca 1946",
+   "wazna": true,
+   "efekt": "pociag"
+  },
+  {
+   "typ": "wyczysc",
+   "zostawObszary": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Rozliczenia",
+   "podtytul": "wrzesień 1945 – maj 1946 r.",
+   "tekst": "Miliony ludzi wracają do domu, a winni stają przed sądem.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "epicka"
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    35,
+    133
+   ],
+   "zoom": 4.6,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-4-10",
+   "tekst": "6,6 miliona Japończyków wraca statkami do kraju, który leży w gruzach.",
+   "kalendarz": "1 września 1945",
+   "wazna": true,
+   "zeton": "okret",
+   "odglosy": "morze"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-4-10-2",
+   "razem": true,
+   "po": 0.4,
+   "dymek": false,
+   "kamera": false
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-4-10-3",
+   "razem": true,
+   "po": 0.4,
+   "dymek": false,
+   "kamera": false
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-4-10-4",
+   "razem": true,
+   "po": 0.4,
+   "dymek": false,
+   "kamera": false
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    47.05,
+    119.69999999999999
+   ],
+   "zoom": 4.2,
+   "lot": 1.8
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-4-11",
+   "tekst": "Około 600 tysięcy jeńców jedzie do obozów w ZSRR. Co dziesiąty nie wróci.",
+   "kamera": false,
+   "kalendarz": "1 września 1945",
+   "wazna": true,
+   "zeton": "walizka",
+   "efekt": "pociag",
+   "muzyka": "zalobna"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-4-11-2",
+   "razem": true,
+   "po": 0.4,
+   "dymek": false,
+   "kamera": false
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-4-6",
+   "tekst": "Na widok żołnierzy Tojo strzela do siebie. Amerykańscy lekarze ratują go dla sądu.",
+   "kamera": true,
+   "zoom": 6,
+   "kalendarz": "11 września 1945",
+   "wazna": true,
+   "muzyka": "epicka",
+   "portret": "media/portret-tojo.jpg",
+   "portretPodpis": "Hideki Tojo",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Hideki_Tojo.jpg"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-4-7",
+   "tekst": "Wysoki generał bez marynarki i mały cesarz w fraku. To zdjęcie mówi Japończykom, kto teraz rządzi.",
+   "kalendarz": "27 września 1945",
+   "wazna": true
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "media/macarthur-hirohito-1945.jpg",
+   "tytul": "MacArthur i Hirohito",
+   "podpis": "Pierwsze spotkanie, Tokio, 27 września 1945 r.",
+   "zrodlo": "Gaetano Faillace, armia USA · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Emperor_Hirohito_and_General_MacArthur.jpg"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-4-8",
+   "tekst": "Więźniowie polityczni wychodzą na wolność, a kobiety dostaną prawo głosu.",
+   "kalendarz": "4 października 1945",
+   "wazna": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-4-9",
+   "tekst": "Cesarz ogłasza, że nie jest bogiem. Na tronie zostaje jeszcze 43 lata.",
+   "kalendarz": "1 stycznia 1946",
+   "wazna": true,
+   "portret": "media/portret-hirohito.jpg",
+   "portretPodpis": "cesarz Hirohito",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Hirohito_in_dress_uniform.jpg"
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-5-11",
+   "tekst": "Chiński sąd skazuje na śmierć między innymi dowódcę dywizji, która mordowała w Nankinie.",
+   "kamera": true,
+   "zoom": 5.8,
+   "kalendarz": "15 lutego 1946",
+   "wazna": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "w25-3-6",
+   "tekst": "Przed sądem staje 28 przywódców. Siedmiu z nich zostanie powieszonych. Cesarza nikt nie oskarża.",
+   "kamera": true,
+   "zoom": 6,
+   "kalendarz": "3 maja 1946",
+   "wazna": true
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Pokój, zimna wojna i nowe państwa",
+   "punkty": [
+    "VIII 1947 | Niepodległość Indii i Pakistanu",
+    "XI 1948 | Sąd w Tokio ogłasza wyroki",
+    "1949 | W Chinach wygrywają komuniści Mao",
+    "VI 1950 | Zaczyna się wojna w Korei",
+    "1952 | Japonia odzyskuje pełną niepodległość"
+   ],
+   "tekst": "W 1945 r. powstała ONZ. Miała pilnować, żeby taka wojna nigdy się nie powtórzyła.",
+   "zrodlo": "wydarzenia z mapy historycznej, lata 1945–1952",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
+   "wazna": true
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Na które miasto spadła pierwsza bomba atomowa?",
+     "odpowiedzi": [
+      "Na Hiroszimę",
+      "Na Tokio",
+      "Na Kioto"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Do końca 1945 r. zmarło tam około 140 tysięcy ludzi."
+    },
+    {
+     "pytanie": "Kto uderzył na Mandżurię 9 sierpnia 1945 r.?",
+     "odpowiedzi": [
+      "Chiny",
+      "ZSRR",
+      "Australia"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Półtora miliona żołnierzy uderzyło z trzech stron."
+    },
+    {
+     "pytanie": "Jak Japończycy dowiedzieli się o kapitulacji?",
+     "odpowiedzi": [
+      "Z telewizji",
+      "Od sąsiadów",
+      "Cesarz przemówił w radiu"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Pierwszy raz usłyszeli jego głos. Słowo „kapitulacja” nie padło."
+    },
+    {
+     "pytanie": "Gdzie podpisano kapitulację Japonii 2 września 1945 r.?",
+     "odpowiedzi": [
+      "Na pancerniku „Missouri”",
+      "W pałacu cesarza",
+      "W Waszyngtonie"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Wojna trwała sześć lat i jeden dzień."
+    },
+    {
+     "pytanie": "Jak podzielono Koreę?",
+     "odpowiedzi": [
+      "Rzeką",
+      "Wzdłuż 38. równoleżnika",
+      "Losowaniem"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Linię narysowali na mapie dwaj amerykańscy oficerowie. Korea jest podzielona do dziś."
+    },
+    {
+     "pytanie": "Kto ogłosił niepodległość Wietnamu?",
+     "odpowiedzi": [
+      "Sukarno",
+      "Gandhi",
+      "Ho Chi Minh"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Zrobił to 2 września 1945 r. w Hanoi."
+    }
+   ]
+  },
+  {
+   "typ": "plansza",
+   "styl": "napisy",
+   "kalendarz": false,
+   "wazna": true,
+   "czas": 20
+  }
+ ]
+}

@@ -1,0 +1,325 @@
+{
+  "id": "stasi",
+  "tytul": "Stasi",
+  "podtytul": "Tajna policja NRD zbierała nawet zapachy ludzi",
+  "data": "1950–1990",
+  "miejsce": "Niemiecka Republika Demokratyczna",
+  "minuty": 3,
+  "obraz": {
+    "plik": "biuro.jpg",
+    "alt": "Gabinet Ericha Mielkego z biurkiem i telefonami",
+    "podpis": "Gabinet Ericha Mielkego w dawnej centrali Stasi, dziś muzeum. Zdjęcie z 2012 r.{15}"
+  },
+  "wstep": [
+    "Berlin Wschodni, 15 stycznia 1990 roku. Tysiące ludzi wchodzą do centrali tajnej policji przy Normannenstrasse.{12}{13}{14}",
+    "Znajdują akta milionów osób.{12}{13}{14} Wielu dowie się z nich, że donosił na nich kolega z pracy, sąsiad albo mąż.{12}{13}{14}"
+  ],
+  "przebieg": {
+    "tytul": "Od założenia do końca",
+    "plansze": [
+      {
+        "id": "uklad",
+        "tytul": "Kto komu podlegał",
+        "opis": "Schemat Stasi: partia, minister, urzędy i donosiciele",
+        "uwaga": "Schemat uproszczony. Stan z lat 80.",
+        "schemat": [
+          {
+            "nazwa": "Partia SED",
+            "opis": "Wydaje Stasi polecenia."
+          },
+          {
+            "nazwa": "Minister Erich Mielke",
+            "opis": "Szef od 1957 do 1989 roku.",
+            "cel": true
+          },
+          {
+            "nazwa": "15 zarządów okręgowych",
+            "opis": "Jeden na okręg NRD."
+          },
+          {
+            "nazwa": "209 urzędów powiatowych",
+            "opis": "Prowadzą donosicieli."
+          },
+          {
+            "nazwa": "Donosiciele (IM)",
+            "opis": "Około 189 tysięcy w 1989 roku."
+          }
+        ]
+      },
+      {
+        "id": "nrd",
+        "tytul": "NRD i centrala w Berlinie",
+        "opis": "Mapa NRD z zaznaczonym Berlinem, Erfurtem, Lipskiem i Rostockiem",
+        "uwaga": "Granice z końca 1989 r.",
+        "obszar": [
+          9.3,
+          50,
+          15.3,
+          54.8
+        ],
+        "rok": 1989,
+        "kraj": 265,
+        "rzekiDo": 6,
+        "rzekiGlowne": [
+          "Elbe",
+          "Oder"
+        ],
+        "trasy": [],
+        "punkty": [
+          {
+            "nazwa": "Berlin",
+            "lat": 52.51,
+            "lng": 13.49,
+            "podpis": "prawo",
+            "cel": true
+          },
+          {
+            "nazwa": "Erfurt",
+            "lat": 50.98,
+            "lng": 11.03,
+            "podpis": "dol"
+          },
+          {
+            "nazwa": "Lipsk",
+            "lat": 51.34,
+            "lng": 12.37,
+            "podpis": "prawo"
+          },
+          {
+            "nazwa": "Rostock",
+            "lat": 54.09,
+            "lng": 12.13,
+            "podpis": "dol"
+          }
+        ]
+      }
+    ],
+    "kroki": [
+      {
+        "kiedy": "8 lutego 1950",
+        "tytul": "Tarcza i miecz partii",
+        "plansza": "uklad",
+        "tekst": [
+          "Powstaje Ministerstwo Bezpieczeństwa Państwowego, w skrócie Stasi.{9}{11}{13}{14} Wzoruje się na radzieckich służbach.{9}{11}{13}",
+          "Samo nazywa się „tarczą i mieczem partii”.{9}{12}{13} Nie kontroluje go parlament ani wolna prasa, tylko komunistyczna SED.{9}{11}{13}"
+        ]
+      },
+      {
+        "kiedy": "Od 1957",
+        "tytul": "Era Mielkego",
+        "plansza": "uklad",
+        "tekst": [
+          "Szefem zostaje Erich Mielke. Rządzi 32 lata.{11}{13}{14}"
+        ]
+      },
+      {
+        "kiedy": "Lata 50. i 60.",
+        "tytul": "Przemoc",
+        "plansza": "uklad",
+        "tekst": [
+          "Na początku Stasi używa przemocy: aresztuje ludzi i wymusza zeznania.{9}{11}{13}"
+        ]
+      },
+      {
+        "kiedy": "Lata 70. i 80.",
+        "tytul": "Rozkład",
+        "plansza": "uklad",
+        "tekst": [
+          "Potem przychodzi cichsza metoda, nazwana „rozkładem”. W 1976 roku opisuje ją dyrektywa 1/76.{9}{13}{14}",
+          "Stasi rozsiewa plotki, psuje kariery i rozbija małżeństwa. Ofiara nie wie, kto za tym stoi.{9}{13}{14}",
+          "Agenci wchodzą też do mieszkań i przestawiają rzeczy.{4}{13}{14}"
+        ]
+      },
+      {
+        "kiedy": "Na co dzień",
+        "tytul": "Zapach w słoiku",
+        "plansza": "uklad",
+        "tekst": [
+          "Stasi otwiera listy i podsłuchuje telefony.{4}{13}{14} Zbiera nawet zapachy. Materiał z krzesła, na którym siedział przesłuchiwany, trafia do słoika.{4}{13}{14}"
+        ]
+      },
+      {
+        "kiedy": "4 grudnia 1989",
+        "tytul": "Dym nad urzędem",
+        "plansza": "nrd",
+        "punkty": [
+          "Erfurt",
+          "Lipsk",
+          "Rostock"
+        ],
+        "tekst": [
+          "Mur berliński już upadł. Stasi niszczy akta.{9}{12}{13}{14} 4 grudnia 1989 roku ludzie zajmują jej urzędy, żeby to przerwać.{9}{13}{14}"
+        ]
+      },
+      {
+        "kiedy": "15 stycznia 1990",
+        "tytul": "Centrala otwarta",
+        "plansza": "nrd",
+        "punkty": [
+          "Berlin"
+        ],
+        "tekst": [
+          "Ludzie wchodzą do siedziby Stasi w Berlinie.{12}{13}{14} Większość akt przetrwała. Ich półki mają dziś 111 kilometrów.{12}{13}{14}"
+        ]
+      }
+    ]
+  },
+  "liczby": {
+    "tytul": "Ilu ludzi pracowało dla Stasi",
+    "wstep": [
+      "W 1989 roku Stasi miała około 91 tysięcy pracowników.{9}{11}{12}{13}{14} Donosicieli było mniej więcej dwa razy tyle.{10}{12}{13}{14}"
+    ],
+    "wykres": {
+      "jednostka": 1000,
+      "podpis": "Jeden znak to 1000 osób. Stasi w 1989 roku, dane Archiwum Akt Stasi",
+      "czesci": [
+        {
+          "ile": 91000,
+          "nazwa": "Pracownicy etatowi",
+          "wyrozniona": false
+        },
+        {
+          "ile": 189000,
+          "nazwa": "Donosiciele",
+          "wyrozniona": true
+        }
+      ]
+    },
+    "poWykresie": [
+      "NRD miała niecałe 17 milionów mieszkańców. Jeden pracownik Stasi przypadał na około 180 osób.{11}{13}{14}"
+    ]
+  },
+  "ludzie": {
+    "tytul": "Ludzie",
+    "wstep": "",
+    "osoby": [
+      {
+        "imie": "Erich Mielke",
+        "kto": "minister, szef Stasi",
+        "tekst": "Trafił do więzienia, ale nie za Stasi. Skazano go w 1993 roku za zabicie dwóch policjantów w 1931 roku.{5}{6}{13}"
+      },
+      {
+        "imie": "Vera Lengsfeld",
+        "kto": "działaczka praw obywatelskich",
+        "tekst": "Z akt dowiedziała się, że latami donosił na nią mąż, pseudonim „Donald”. Rozwiodła się z nim w 1992 roku.{7}{8}{14}"
+      },
+      {
+        "imie": "Petra Riemann",
+        "kto": "córka aktora",
+        "tekst": "Opowiedziała „The Irish Times”, że po latach odkryła drugie życie ojca. Był donosicielem „Richardem Königiem”.{12}"
+      }
+    ]
+  },
+  "ocena": {
+    "tytul": "Co wiemy na pewno, a co jest sporne",
+    "pewne": [
+      "Stasi działała od 1950 roku i słuchała tylko partii SED.{9}{11}{13}",
+      "W 1989 roku miała około 91 tysięcy pracowników.{9}{11}{12}{13}{14}",
+      "Niszczyła ludziom życie skrycie, bez wyroków.{9}{13}{14}"
+    ],
+    "sporne": [
+      {
+        "pytanie": "Ilu było donosicieli?",
+        "odpowiedz": "Najczęściej podaje się około 189 tysięcy w 1989 roku. Inne opracowania piszą ostrożniej: co najmniej 170 tysięcy.{3}{10}{11}{13}"
+      },
+      {
+        "pytanie": "Czy donosił „co drugi”?",
+        "odpowiedz": "Nie. Krąży liczba ponad 620 tysięcy, ale to suma z czterdziestu lat, a nie z jednej chwili.{1}{2}{10}{14}"
+      },
+      {
+        "pytanie": "Ile akt zniszczono?",
+        "odpowiedz": "Dokładnie nie wiadomo. Zostało ponad 15 tysięcy worków podartych kartek, które archiwum skleja.{12}{13}{14}"
+      }
+    ]
+  },
+  "dzis": {
+    "tytul": "Dziś",
+    "tekst": [
+      "Każdy, kogo Stasi śledziła, może przeczytać swoją teczkę.{12}{13}{14} Od 2021 roku aktami opiekuje się niemieckie Archiwum Federalne.{9}{12}{14}"
+    ]
+  },
+  "mapa": {
+    "adres": "../mapa-historyczna/index.html?rok=1950&widok=52.51,13.49,6&obiekt=teczka-stasi",
+    "tekst": "Pokaż na mapie"
+  },
+  "zrodla": {
+    "wstep": "Najpewniejsze dane daje Archiwum Akt Stasi, dziś część niemieckiego Archiwum Federalnego.",
+    "lista": [
+      {
+        "opis": "„The Stasi at Home and Abroad”, German Historical Institute, 2014 (PDF).",
+        "link": "https://www.ghi-dc.org/fileadmin/publications/Bulletin_Supplement/Supplement_9/supp9.pdf",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "H. Müller-Enbergs, „Inoffizielle Mitarbeiter des MfS. Statistiken”, 2008 (PDF).",
+        "link": "https://mueller-enbergs.de/files/115/2008-01-buch.pdf",
+        "jezyk": "niem."
+      },
+      {
+        "opis": "„Wer war Erich Mielke?”, Bundeszentrale für politische Bildung.",
+        "link": "https://www.bpb.de/themen/deutsche-teilung/stasi/258235/wer-war-erich-mielke/",
+        "jezyk": "niem."
+      },
+      {
+        "opis": "Teksty do zestawu ilustracji o Stasi, Archiwum Akt Stasi, Bundesarchiv, 2026 (PDF).",
+        "link": "https://www.bundesarchiv.de/assets/bundesarchiv/de/Bildungsmaterialien/bildung_foliensatz_begleittexte_2026.pdf",
+        "jezyk": "niem."
+      },
+      {
+        "opis": "„Ex-Stasi chief sentenced in 1931 killings”, „Deseret News”, za UPI, 1993.",
+        "link": "https://www.deseret.com/1993/10/26/19072846/ex-stasi-chief-sentenced-in-1931-killings/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Feared East German spy-master who controlled the hated Stasi”, „The Irish Times”, 2000.",
+        "link": "https://www.irishtimes.com/news/feared-east-german-spy-master-who-controlled-the-hated-stasi-1.285631",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„From Stasi prison to parliament and back again”, „The Berliner”.",
+        "link": "https://www.the-berliner.com/politics/from-stasi-prison-to-parliament-and-back-again/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„»No forgiveness without repentance«”, Al Jazeera, 2009.",
+        "link": "https://www.aljazeera.com/news/2009/11/13/no-forgiveness-without-repentance",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Was war die Stasi?”, Archiwum Akt Stasi, Bundesarchiv.",
+        "link": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/staatssicherheit/was-war-die-stasi/",
+        "jezyk": "niem."
+      },
+      {
+        "opis": "„Inoffizieller Mitarbeiter (IM)”, MfS-Lexikon, Bundesarchiv.",
+        "link": "https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/inoffizieller-mitarbeiter-im/",
+        "jezyk": "niem."
+      },
+      {
+        "opis": "Artykuł o funkcjonariuszach Stasi, Bundeszentrale für politische Bildung.",
+        "link": "https://www.bpb.de/geschichte/deutsche-geschichte/stasi/219122/auftraggeber-sed",
+        "jezyk": "niem."
+      },
+      {
+        "opis": "„Stasi files catalogue tragedy and trauma of four toxic decades”, „The Irish Times”, 2019.",
+        "link": "https://www.irishtimes.com/news/world/europe/stasi-files-catalogue-tragedy-and-trauma-of-four-toxic-decades-1.4073507",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„The Stasi: East Germany’s Secret Police”, Berlin Wall Map.",
+        "link": "https://berlinwallmap.info/stasi-secret-police",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„The Stasi (1950–1990)”, Keep the Tale. Korzysta z prac J. Giesekego i H. Müllera-Enbergsa.",
+        "link": "https://keepthetale.com/events/stasi",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Anagoria, Wikimedia Commons, CC BY 3.0.",
+        "link": "https://commons.wikimedia.org/wiki/File:2012-06-Stasimuseum_Berlin_Buero_Erich_Mielke_01_anagoria.JPG",
+        "jezyk": ""
+      }
+    ]
+  }
+}

@@ -157,6 +157,34 @@ const SLOWA = {
   "Tryb lekcji": "Lesson mode",
   "Następna scena dopiero po kliknięciu, spacji albo →. Widać notatki dla prowadzącego.": "The next scene starts only after a click, space or →. Teacher's notes are shown.",
   "linia przybliżona": "approximate line",
+  "Linia frontu": "Front line",
+  "Nacjonaliści generała Franco": "General Franco’s Nationalists",
+  "Armia Czerwona": "Red Army",
+  "Grecja": "Greece",
+  "Wielka Brytania i sojusznicy": "Britain and allies",
+  "Alianci zachodni": "Western Allies",
+  "Armia Czerwona i sojusznicy": "Red Army and allies",
+  "Oś (Niemcy i Włochy)": "Axis (Germany and Italy)",
+  "Alianci": "Allies",
+  "Brytyjczycy na Madagaskarze": "The British on Madagascar",
+  "Komuniści": "Communists",
+  "Japonia": "Japan",
+  "Austro-Węgry, Niemcy i Bułgaria": "Austria-Hungary, Germany and Bulgaria",
+  "Wielka Brytania, Rosja i powstańcy arabscy": "Britain, Russia and the Arab rebels",
+  "Niemcy, Austro-Węgry i Bułgaria": "Germany, Austria-Hungary and Bulgaria",
+  "Austro-Węgry i Niemcy": "Austria-Hungary and Germany",
+  "Niemcy i Austro-Węgry": "Germany and Austria-Hungary",
+  "Rosja": "Russia",
+  "Koalicja": "Coalition",
+  "Irak": "Iraq",
+  "Izrael": "Israel",
+  "Ziemie zajęte przez Izrael": "Land taken by Israel",
+  "Korea Północna i Chiny": "North Korea and China",
+  "Zasięg Japonii": "Japanese advance",
+  "Państwo Islamskie": "Islamic State",
+  "Biali i ich sojusznicy": "The Whites and their allies",
+  "Opozycja syryjska": "Syrian opposition",
+  "Wietnam Północny i Viet Cong": "North Vietnam and the Viet Cong",
   "Ludność zajętych ziem": "Population of the occupied lands",
   "ludność wg spisu z 1931 r.": "population according to the 1931 census",
   "ludność wg spisu z 1939 r.": "population according to the 1939 census",
@@ -276,6 +304,9 @@ const SLOWA = {
   "gru": "Dec"
 };
 /** Napis interfejsu w języku widza. */
+/** nazwy rzek z rzeki.json po angielsku (gdy inne niż polskie) */
+const RZEKI = {"Wisła": "Vistula", "Bug": "Bug", "Odra": "Oder", "Niemen": "Neman", "Wilia": "Neris", "Dźwina": "Daugava", "Prypeć": "Pripyat", "Horyń": "Horyn", "Dniestr": "Dniester", "Boh": "Southern Bug", "Berezyna": "Berezina", "Dniepr": "Dnieper", "Soż": "Sozh", "Ługa": "Luga", "Newa": "Neva", "Wołchow": "Volkhov", "Świr": "Svir", "Wołga": "Volga", "Doniec": "Donets", "Dunaj": "Danube", "Ren": "Rhine", "Moza": "Meuse", "Tygrys": "Tigris", "Eufrat": "Euphrates", "Sawa": "Sava", "Somma": "Somme", "Piawa": "Piave", "Marna": "Marne", "Jangcy": "Yangtze", "Huang He": "Yellow River", "Jalu": "Yalu", "Naktong": "Nakdong", "Rzeka Czerwona": "Red River", "Szatt al-Arab": "Shatt al-Arab", "Kanał Sueski": "Suez Canal", "Nil": "Nile"};
+export const nazwaRzeki = n => (jezyk === 'en' ? RZEKI[n] ?? n : n);
 export const T = t => (jezyk === 'en' ? SLOWA[t] ?? t : t);
 export const braki = lista => lista.filter(t => !(t in SLOWA));
 
@@ -364,6 +395,7 @@ const WZORY = [
   [/Centralny Urząd Statystyczny ZSRR/, 'Central Statistical Administration of the USSR'], [/Mały Rocznik Statystyczny 1939, GUS/, 'Concise Statistical Year-Book of Poland 1939 (Mały Rocznik Statystyczny, GUS)'], [/(p\. \d+[–\d]*) i (?=\d)/, '$1 and '],
   [/meldunki niemieckie/, 'German reports'], [/liczba radziecka/, 'Soviet figure'], [/straty niemieckie/, 'German losses'], [/tajny protokół z 23 sierpnia 1939 r\. z uściśleniem z 28 sierpnia/, 'secret protocol of 23 August 1939, amended on 28 August'], [/Dyrektywa nr 21/, 'Directive No. 21'], [/\(dokument\)/, '(document)'],
   [/^▶ (.+)$/, (_, t) => `▶ ${T(t)}`], [/^↺ (.+)$/, (_, t) => `↺ ${T(t)}`], [/^🖨 (.+)$/, (_, t) => `🖨 ${T(t)}`],
+  [/^((?:od )?)(\d{4}(?:[–\/]\d{2,4})?) r\.$/, (_, o, r) => (o ? 'since ' : '') + r],
   [/^▶ Następna kronika: (.*)$/, '▶ Next chronicle: $1'],
   [/Źródło: ?/, 'Source: '], [/^Dane mapy: .*/, 'Map data: War potential of the countries, 1939–1943'],
   [/^Wstrzymano – wznowienie za (\d+) s$/, 'Paused. Resuming in $1 s'],

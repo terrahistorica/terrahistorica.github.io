@@ -1,0 +1,2353 @@
+{
+ "tytul": "Wybuch wojny domowej",
+ "mapa": "mapa-historyczna",
+ "seria": "zimna-wojna",
+ "rozdzialSerii": 8,
+ "rok": 1918,
+ "tlo": 1918,
+ "muzyka": "bitwa",
+ "czasAuto": true,
+ "rytm": true,
+ "dzwiekSymboli": true,
+ "kalendarz": true,
+ "os": true,
+ "autor": "Terra Historica",
+ "front": "rosja-1918",
+ "zrodla": [
+  "Opisy wydarzeń | Źródła są pod opisem każdego punktu i każdej strzałki."
+ ],
+ "slownik": [
+  "biali, białych, białym, białymi | przeciwnicy bolszewików w wojnie domowej",
+  "rekwizycja, rekwizycje, rekwizycjom, rekwizycyjne | przymusowe zabieranie żywności lub mienia",
+  "ataman, atamanem, atamana | wódz kozacki"
+ ],
+ "wlasne": [
+  {
+   "id": "zw52-1-1",
+   "typ": "znacznik",
+   "nr": "52.1.1",
+   "nazwa": "Powstanie Armii Ochotniczej w Nowoczerkasku",
+   "data": "listopad 1917 r. - styczeń 1918 r.",
+   "lat": 47.4222,
+   "lng": 40.0937,
+   "symbol": "tarcza",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Armia Ochotnicza"
+   ],
+   "opis": "Od listopada 1917 r. do stycznia 1918 r. w Nowoczerkasku, stolicy Kozaków dońskich, powstała Armia Ochotnicza, pierwsza większa formacja przeciwników bolszewików. Gen. Michaił Aleksiejew, były naczelny wódz armii rosyjskiej, zaczął ją organizować 15 listopada, tydzień po przewrocie w Piotrogrodzie. Nad Donem rządził ataman Aleksiej Kaledin, który nie uznał nowej władzy i pozwolił ochotnikom się gromadzić. 17 listopada z napływających oficerów utworzono pierwszą kompanię, a z czasem także oddziały junkrów. W grudniu dotarli generałowie zbiegli z aresztu w Bychowie, wśród nich Ławr Korniłow i Anton Denikin. 9 stycznia 1918 r. (27 grudnia starego stylu) oddziały oficjalnie nazwano Armią Ochotniczą, którą dowodził Korniłow, a sprawami politycznymi kierował Aleksiejew. Dowódcy chcieli jednej i niepodzielnej Rosji w sojuszu z Ententą, co źle godziło się z dążeniem Kozaków do autonomii. Na początku stycznia armia liczyła około 2 tys. ludzi, a pod koniec miesiąca około 3500 z ośmioma działami. Główne siły przeniosły się wtedy do Rostowa nad Donem i broniły podejść od Taganrogu i Batajska. Większość Kozaków nie poparła ochotników, którzy w końcu lutego opuścili Don, ale ich armia stała się trzonem białych na południu.",
+   "opisZrodla": "1) [I. Kriwuszyn, Dobrowolczeskaja armija, encyklopedia „Krugoswiet”](https://www.krugosvet.ru/enc/istoriya/DOBROVOLCHESKAYA_ARMIYA.html); 2) [J. W. Wołkow, Volunteer Army, 1914-1918-online, Freie Universität Berlin](https://encyclopedia.1914-1918-online.net/article/volunteer_army); 3) [W. Dornik, G. Kasianov, H. Leidinger, P. Lieb, A. Miller, B. Musial, V. Rasevych, The Emergence of Ukraine: Self-Determination, Occupation, and War in Ukraine, 1917–1922, Canadian Institute of Ukrainian Studies Press, 2015, s. 15](https://library.oapen.org/handle/20.500.12657/32934); 4) [S. Peeling, Kornilov, Lavr Georgievich, 1914-1918-online, Freie Universität Berlin, 2014](https://encyclopedia.1914-1918-online.net/article/kornilov-lavr-georgievich/?format=pdf)"
+  },
+  {
+   "id": "zw52-1-2",
+   "typ": "znacznik",
+   "nr": "52.1.2",
+   "nazwa": "Pierwsze walki o Rostów",
+   "data": "9-15 grudnia 1917 r.",
+   "lat": 47.22,
+   "lng": 39.7077,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Kozacy dońscy",
+    "Ochotnicy",
+    "Czerwona Gwardia"
+   ],
+   "opis": "Od 9 do 15 grudnia 1917 r. (26 listopada - 2 grudnia starego stylu) Kozacy atamana Aleksieja Kaledina i ochotnicy gen. Michaiła Aleksiejewa walczyli z Czerwoną Gwardią o Rostów nad Donem. W mieście działał komitet wojskowo-rewolucyjny wspierany przez marynarzy, którzy przypłynęli statkami z Morza Czarnego. W nocy na 9 grudnia około 50 oficerów i junkrów napadło na siedzibę bolszewików w teatrze Mars i zabiło cztery osoby. Kozacki Krąg Wojskowy poparł stłumienie powstania, a Kaledin zebrał siły w stanicy Aleksandrowskiej. 10 grudnia rozpoczęły się walki w gaju Bałabanowskim i o dworzec, gdzie nazajutrz poddał się gen. Potocki ze swoim oddziałem. Junkrzy musieli się cofnąć, a przez następne dwa dni strony ostrzeliwały się na skraju Nachiczewania. O świcie 15 grudnia biali uderzyli we mgle, przerwali linię Czerwonej Gwardii i wieczorem weszli do Rostowa. Spisy wykazywały po stronie Kaledina ponad 6600 ludzi, lecz biło się 1500-2000 z nich przeciw 1000-1200 czerwonym. Jeden z przywódców powstania szacował własne straty na około 200 zabitych, a biali podawali 5 zabitych i 28 rannych. Miasto stało się bazą Armii Ochotniczej, która przeszła tu chrzest bojowy i utrzymała się do lutego 1918 r.",
+   "opisZrodla": "1) [N. A. Zayats, V. F. Zabolotin, Rostov Armed Uprising (November 26 – December 3, 1917), The Historical Reporter, t. 57, 2026, s. 166–197](https://historicalreporter.ru/upload/iblock/409/lu5ba5u1xln7kqy5500vlafnu6rh275r/The-Historical-Reporter-_-2026c2-_-LVII-_-Nikolay-A.-Zayats-_-Vitaly-F.-Zabolotin.pdf); 2) [J. W. Wołkow, Volunteer Army, 1914-1918-online, Freie Universität Berlin](https://encyclopedia.1914-1918-online.net/article/volunteer_army); 3) [I. Kriwuszyn, Dobrowolczeskaja armija, encyklopedia „Krugoswiet”](https://www.krugosvet.ru/enc/istoriya/DOBROVOLCHESKAYA_ARMIYA.html)",
+   "opisUwagi": "Szczegóły walk pochodzą z jednego opracowania, pozostałe źródła potwierdzają datę, strony i wynik. Autorzy uważają straty białych za zaniżone."
+  },
+  {
+   "id": "zw52-1-3",
+   "typ": "ruch",
+   "nr": "52.1.3",
+   "nazwa": "Oddziały bolszewickie → Rostów i Nowoczerkask",
+   "data": "styczeń - luty 1918 r.",
+   "pkt": [
+    [
+     49.982,
+     36.255
+    ],
+    [
+     48.925,
+     40.4
+    ],
+    [
+     48.152,
+     40.179
+    ],
+    [
+     47.236,
+     38.905
+    ],
+    [
+     47.22,
+     39.708
+    ],
+    [
+     47.422,
+     40.094
+    ]
+   ],
+   "kolor": "#ff1744",
+   "rodzajRuchu": "natarcie",
+   "grubosc": 5,
+   "panstwa": [
+    "Rosja Radziecka"
+   ],
+   "opis": "W styczniu i lutym 1918 r. oddziały bolszewickie uderzyły z Zagłębia Donieckiego i spod Woroneża na Rostów nad Donem oraz Nowoczerkask, siedziby Kozaków dońskich i Armii Ochotniczej. Dowódca frontu Władimir Antonow-Owsiejenko chciał rozbić główne siły atamana Aleksieja Kaledina, zanim ten zdąży je powiększyć. Początkowo miał najwyżej 7 tys. ludzi w kilku kolumnach, które poruszały się głównie pociągami. Rudolf Siwers szedł od Charkowa przez zagłębie, a 17 stycznia 1918 r. (4 stycznia starego stylu) połączył się z uzbrojonymi górnikami. Kolumna Jurija Sablina nacierała na węzły kolejowe Zwieriewo i Lichaja, które traciła i odzyskała 8 lutego, a oddział Pietrowa zszedł od Woroneża na Millerowo. Ochotnicy dwa razy pobili Siwersa pod Matwiejewym Kurganem, lecz musieli się cofnąć po powstaniu 5 tys. robotników w Taganrogu. Partyzantów kozackich esauła Wasilija Czerniecowa rozbito w styczniu, a on sam zginął w niewoli z rąk Fiodora Podtiołkowa. Większość pułków kozackich odmówiła walki, Kaledin popełnił samobójstwo, a 22 lutego Armia Ochotnicza opuściła Rostów. Siwers zajął miasto 23 lutego, a dwa dni później kozacka brygada Nikołaja Gołubowa weszła do Nowoczerkaska i rozpędziła zgromadzenie Kozaków. Atamana Anatolija Nazarowa, następcę Kaledina, rozstrzelano, a w maju oba miasta przeszły spod władzy bolszewików w ręce Niemców i Kozaków.",
+   "opisZrodla": "1) [N. E. Kakurin, Kak srażałas rewolucija, t. 1, Moskwa–Leningrad (Gosizdat), 1925, s. 175–183](https://archive.org/details/kakurin-n.-e.-kak-srazhalas-revoljuciya.-t.-i); 2) [A. I. Denikin, Oczerki russkoj smuty, t. 2: Borba generała Korniłowa, Paryż (Povolozky), 1922, s. 213–224](https://archive.org/details/ocherkirusskojsmutyt2borbageneralako1); 3) [L. Trotsky, How the Revolution Armed, t. 1: 1918, New Park, 1979 (wyd. ros. 1923), Marxists Internet Archive, kalendarium](https://www.marxists.org/archive/trotsky/1918/military/ch38.htm)",
+   "opisUwagi": "Kalendarium w pismach Trockiego podaje zajęcie Rostowa 21 lutego, Kakurin 23 lutego."
+  },
+  {
+   "id": "zw52-1-4",
+   "typ": "znacznik",
+   "nr": "52.1.4",
+   "nazwa": "Bitwa pod Krutami",
+   "data": "29 stycznia 1918 r.",
+   "lat": 51.0597,
+   "lng": 32.1063,
+   "symbol": "tarcza",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Ukraińska Republika Ludowa",
+    "Rosja Radziecka"
+   ],
+   "opis": "29 stycznia 1918 r. (16 stycznia starego stylu) pod stacją Kruty, około 150 km od Kijowa, ukraińscy ochotnicy stoczyli bitwę z nacierającymi wojskami radzieckimi. Tego samego dnia w Kijowie wybuchło powstanie bolszewików, dlatego Centralna Rada zatrzymała większość wojska w stolicy. Od wschodu szło na miasto około 4 tys. ludzi pod dowództwem Michaiła Murawjowa, byłego oficera carskiego. Drogę zagrodziło im około 500 żołnierzy kpt. Awerkija Honczarenki. Byli to głównie studenci z kurenia Strzelców Siczowych, junkrzy szkoły wojskowej imienia Bohdana Chmielnickiego i hajdamacy. Obrona trwała około pięciu godzin i skończyła się odwrotem, gdy zabrakło amunicji. Około 30 studentów trafiło do niewoli, a następnego dnia ich rozstrzelano. W walce zginęli też Hryhorij Pipski i Iwan Sorokewycz, uczniowie ukraińskiego gimnazjum w Przemyślu. Ukraiński Instytut Pamięci Narodowej ocenia straty obrońców na najwyżej 100 poległych, a starsza literatura pisała o połowie oddziału. Starcie opóźniło marsz na Kijów o kilka dni, a na Ukrainie stało się symbolem poświęcenia młodzieży.",
+   "opisZrodla": "1) [Battle of Kruty, Encyclopedia of Ukraine, t. 2, 1988, Internet Encyclopedia of Ukraine](https://encyclopediaofukraine.com/pages%5CK%5CR%5CKrutyBattleof.htm); 2) [Ukraine remembers decisive 1918 battle of Kruty, UA TV / Euromaidan Press, 2018](https://euromaidanpress.com/2018/01/30/ukraine-remembers-decisive-1918-battle-of-kruty-against-russian-bolsheviks/); 3) [S. Pyvovarov, 106 years ago the Bolsheviks destroyed Kyiv with artillery, Babel, 2024](https://babel.ua/en/texts/89479-106-years-ago-the-bolsheviks-destroyed-kyiv-with-artillery-and-then-robbed-and-killed-its-inhabitants-we-recall-how-terror-became-and-still-remains-the-basis-of-russian-policy); 4) [W. Dornik, G. Kasianov, H. Leidinger, P. Lieb, A. Miller, B. Musial, V. Rasevych, The Emergence of Ukraine: Self-Determination, Occupation, and War in Ukraine, 1917–1922, Canadian Institute of Ukrainian Studies Press, 2015, s. 94](https://library.oapen.org/handle/20.500.12657/32934)",
+   "opisUwagi": "Liczebność obrońców źródła podają od 300 do 600 ludzi. Wszystkie opracowania bitwy są ukraińskie, a strat strony radzieckiej nie podają."
+  },
+  {
+   "id": "zw52-1-5",
+   "typ": "znacznik",
+   "nr": "52.1.5",
+   "nazwa": "Wojska Murawjowa zdobywają Kijów",
+   "data": "5-8 lutego 1918 r.",
+   "lat": 50.4547,
+   "lng": 30.5238,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Rosja Radziecka",
+    "Radziecki rząd Ukrainy"
+   ],
+   "opis": "Od 5 do 8 lutego 1918 r. (23-26 stycznia starego stylu) wojska radzieckie Michaiła Murawjowa szturmowały i zajęły Kijów, stolicę Ukraińskiej Republiki Ludowej. W mieście od 29 stycznia trwało powstanie bolszewików, na którego stłumienie Centralna Rada skierowała swoje najsilniejsze oddziały. Murawjow, były oficer carski, nadszedł od Połtawy i Czernihowa, zajął Browary oraz Darnicę i 5 lutego wydał rozkaz szturmu. Według jednego z szacunków około 1700 obrońców miało przeciw sobie 7 tys. żołnierzy. Artyleria wystrzeliła w cztery dni około 15 tys. pocisków, głównie na Peczersk, Lipki i Stare Miasto. Ostrzelano także gmach Centralnej Rady, a według ukraińskiego autora przy zdobywaniu mostów na Dnieprze użyto broni chemicznej. W nocy 8 lutego ostatnie oddziały republiki opuściły Kijów, a rząd wyjechał do Żytomierza. Murawjow kazał zabijać na ulicach oficerów, hajdamaków i monarchistów, a konsul amerykański Douglas Jenkins donosił o 300-400 rozstrzelanych oficerach. Jenkins szacował liczbę zabitych w walkach na 2-3 tys., natomiast nowsze ukraińskie opracowanie podaje około 5 tys. ofiar następnych tygodni. Od 12 lutego rezydował tu radziecki rząd Ukrainy, który 28 lutego uciekł przed Niemcami wezwanymi na pomoc przez Radę.",
+   "opisZrodla": "1) [W. Dornik, G. Kasianov, H. Leidinger, P. Lieb, A. Miller, B. Musial, V. Rasevych, The Emergence of Ukraine: Self-Determination, Occupation, and War in Ukraine, 1917–1922, Canadian Institute of Ukrainian Studies Press, 2015, s. 94–95](https://library.oapen.org/handle/20.500.12657/32934); 2) [D. Jenkins, raport konsula USA w Kijowie z 1 marca 1918 r., Foreign Relations of the United States, 1918, Russia, t. II, dok. 788, Office of the Historian](https://history.state.gov/historicaldocuments/frus1918Russiav02/d788); 3) [S. Pyvovarov, 106 years ago the Bolsheviks destroyed Kyiv with artillery, Babel, 2024](https://babel.ua/en/texts/89479-106-years-ago-the-bolsheviks-destroyed-kyiv-with-artillery-and-then-robbed-and-killed-its-inhabitants-we-recall-how-terror-became-and-still-remains-the-basis-of-russian-policy)",
+   "opisUwagi": "Liczba ofiar nie jest ustalona, źródła podają od 2 do 5 tys. zabitych. Stosunek sił szacuje się na 3:1 do 7:1."
+  },
+  {
+   "id": "zw52-1-6",
+   "typ": "znacznik",
+   "nr": "52.1.6",
+   "nazwa": "Marsz lodowy białych",
+   "data": "22 lutego - 13 maja 1918 r.",
+   "lat": 45.4672,
+   "lng": 39.4492,
+   "symbol": "odwrot",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Armia Ochotnicza"
+   ],
+   "opis": "Od 22 lutego do 13 maja 1918 r. Armia Ochotnicza przeszła z Rostowa nad Donem na Kubań i z powrotem, co biali nazwali marszem lodowym lub pierwszym pochodem kubańskim. Opuściła miasto, ponieważ zbliżały się wojska bolszewickie, które 14 lutego zajęły Batajsk i przecięły linię kolejową na południe. Dowodził gen. Ławr Korniłow, a razem z nim szedł gen. Michaił Aleksiejew, który kierował sprawami politycznymi. Wyruszyło 3423 żołnierzy, w tym 36 generałów i 2320 oficerów, lecz tylko 630 szeregowych. Towarzyszyły im 122 siostry miłosierdzia, 24 lekarzy i 118 cywilnych uchodźców, między innymi Michaił Rodzianko, dawny przewodniczący Dumy. Dowódcy liczyli na oparcie w Jekaterynodarze, stolicy Kubania, ale 14 marca zajęli go bolszewicy. Po połączeniu z oddziałem rządu kubańskiego armia urosła do około 6 tys. ludzi, lecz szturm miasta w kwietniu się nie udał. Po śmierci Korniłowa dowództwo objął gen. Anton Denikin, który zarządził odwrót. W ciągu 80 dni kolumna pokonała około 1400 km i zatrzymała się w stanicach Mieczetinskiej i Jegorłyckiej na skraju ziemi dońskiej. W maju dołączył około trzytysięczny oddział Michaiła Drozdowskiego, a ocalała armia mogła latem przejść do ofensywy.",
+   "opisZrodla": "1) [Ledianoj (pierwyj Kubanskij) pochod, encyklopedia „Krugoswiet”](https://www.krugosvet.ru/enc/istoriya/LEDYANO_PERVI_KUBANSKI_POHOD.html); 2) [J. W. Wołkow, Volunteer Army, 1914-1918-online, Freie Universität Berlin](https://encyclopedia.1914-1918-online.net/article/volunteer_army); 3) [A. Sumpf, Russian Civil War, 1914-1918-online, Freie Universität Berlin, 2014](https://encyclopedia.1914-1918-online.net/article/russian-civil-war/?format=pdf)"
+  },
+  {
+   "id": "zw52-1-6a",
+   "typ": "ruch",
+   "nr": "52.1.6a",
+   "nazwa": "Armia Ochotnicza → z Rostowa na Kubań",
+   "data": "22 lutego - 9 kwietnia 1918 r.",
+   "pkt": [
+    [
+     47.22,
+     39.708
+    ],
+    [
+     47.187,
+     39.952
+    ],
+    [
+     46.566,
+     40.657
+    ],
+    [
+     45.467,
+     39.449
+    ],
+    [
+     45.214,
+     39.688
+    ],
+    [
+     44.833,
+     38.879
+    ],
+    [
+     45.046,
+     38.795
+    ]
+   ],
+   "kolor": "#cfd8dc",
+   "rodzajRuchu": "odwrot-walczacy",
+   "grubosc": 4,
+   "panstwa": [
+    "Armia Ochotnicza"
+   ],
+   "opis": "Od 22 lutego do 9 kwietnia 1918 r. biała Armia Ochotnicza cofała się z walkami z Rostowa nad Donem przez stepy pod Jekaterynodar (dziś Krasnodar). Gen. Ławr Korniłow wybrał Kubań, bo spodziewał się tam pomocy miejscowych Kozaków i zapasów. W stanicy Olginskiej połączył drobne oddziały w trzy pułki piechoty, po czym ruszył dalej z długim taborem rannych. Aby ominąć pociągi pancerne, kolumna przechodziła nocą przez tory i pokonywała nawet około 60 wiorst na dobę. 6 marca oddział oficerski gen. Siergieja Markowa rozbił czerwonych we wsi Leżanka, gdzie według uczestnika Romana Gula znaleziono 507 ciał. 17 marca pod Korenowską armia odparła tysiące ludzi Iwana Sorokina, lecz w serii starć straciła do 400 zabitych i rannych. Tam dowiedziała się, że Jekaterynodar wpadł w ręce bolszewików, i skręciła na południe za rzekę Kubań. 28 marca żołnierze szli w deszczu, śniegu i mrozie na stanicę Nowodmitrijewską, a od tego dnia cały pochód nazwano lodowym. W stanicy dołączył oddział rządu kubańskiego, który dowodził się osobno od utraty swojej stolicy. Około 9 tys. ludzi wraz z uchodźcami przeprawiło się promami pod Jelizawietinską, skąd 9 kwietnia Korniłow ruszył do szturmu miasta.",
+   "opisZrodla": "1) [A. I. Denikin, Oczerki russkoj smuty, t. 2: Borba generała Korniłowa, Paryż (Povolozky), 1922, s. 232–284](https://archive.org/details/ocherkirusskojsmutyt2borbageneralako1); 2) [Ledianoj (pierwyj Kubanskij) pochod, encyklopedia „Krugoswiet”](https://www.krugosvet.ru/enc/istoriya/LEDYANO_PERVI_KUBANSKI_POHOD.html); 3) [R. B. Gul, Ledianoj pochod (s Korniłowym), Berlin, 1921, cz. 1](https://archive.org/details/ledjanojpohod0)",
+   "opisUwagi": "Przebieg marszu opisali głównie jego uczestnicy po stronie białej."
+  },
+  {
+   "id": "zw52-1-6b",
+   "typ": "znacznik",
+   "nr": "52.1.6b",
+   "nazwa": "Szturm Jekaterynodaru i śmierć gen. Korniłowa",
+   "data": "9-13 kwietnia 1918 r.",
+   "lat": 45.0453,
+   "lng": 38.9818,
+   "symbol": "oblezenie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Armia Ochotnicza",
+    "Wojska bolszewickie"
+   ],
+   "opis": "W dniach 9-13 kwietnia 1918 r. biała Armia Ochotnicza bez powodzenia szturmowała Jekaterynodar (dziś Krasnodar), a jej dowódca gen. Ławr Korniłow zginął. Stolica Kubania była od marca w rękach bolszewików, a jej zdobycie miało dać białym bazę i zapasy. Korniłow miał około 6 tys. żołnierzy, lecz trzecią część zostawił początkowo za rzeką do osłony rannych. Obrońcy pod dowództwem Aleksieja Awtonomowa i Iwana Sorokina liczyli według wywiadu białych około 18 tys. ludzi, wspieranych pociągami pancernymi. Pierwszego dnia biali odrzucili ich na odległość trzech wiorst od miasta i zajęli fermę towarzystwa rolniczego, w której stanął sztab. Potem zdobyli przedmieście z garbarnią, ale utknęli pod koszarami artylerii, a dowódca pułku Mitrofan Nieżencew poległ. Jeden oddział gen. Borysa Kazanowicza wdarł się nocą do miasta, lecz bez wsparcia musiał o świcie zawrócić. 13 kwietnia (31 marca starego stylu) o 7.30 pocisk trafił w fermę i zabił Korniłowa, który na następny dzień szykował nowy szturm. Biali stracili około 400 zabitych i 1500 rannych, a prasa bolszewicka przyznawała się później do 15 tys. zabitych i rannych. Gen. Anton Denikin przejął dowództwo, wieczorem przerwał oblężenie i wyprowadził armię na północ, co uratowało ją przed rozbiciem.",
+   "opisZrodla": "1) [A. I. Denikin, Oczerki russkoj smuty, t. 2: Borba generała Korniłowa, Paryż (Povolozky), 1922, s. 284–306](https://archive.org/details/ocherkirusskojsmutyt2borbageneralako1); 2) [Ledianoj (pierwyj Kubanskij) pochod, encyklopedia „Krugoswiet”](https://www.krugosvet.ru/enc/istoriya/LEDYANO_PERVI_KUBANSKI_POHOD.html); 3) [J. W. Wołkow, Volunteer Army, 1914-1918-online, Freie Universität Berlin](https://encyclopedia.1914-1918-online.net/article/volunteer_army)",
+   "opisUwagi": "Lista podawała 10 kwietnia jako początek walk, Denikin i „Krugoswiet” podają 9 kwietnia (27 marca starego stylu). Straty czerwonych znane są tylko z relacji Denikina."
+  },
+  {
+   "id": "zw52-1-7",
+   "typ": "znacznik",
+   "nr": "52.1.7",
+   "nazwa": "Trocki komisarzem spraw wojskowych",
+   "data": "13 marca 1918 r.",
+   "lat": 55.7517,
+   "lng": 37.6178,
+   "symbol": "rozkaz",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Rosja Radziecka"
+   ],
+   "opis": "13 marca 1918 r. ogłoszono, że Lew Trocki odchodzi z urzędu komisarza spraw zagranicznych Rosji Radzieckiej i zostaje komisarzem ludowym spraw wojskowych. Dziesięć dni wcześniej podpisano pokój brzeski, a Trocki prowadził dotąd rokowania z Niemcami i sprzeciwiał się ich warunkom. Objął też przewodnictwo Najwyższej Rady Wojennej, którą utworzono na początku marca. Fachowym kierownikiem rady był gen. Michaił Boncz-Brujewicz, a zastępcą Trockiego w komisariacie dwudziestosześcioletni Efraim Sklanski. Nowy komisarz nie miał wykształcenia wojskowego, a wojnę znał z pracy korespondenta na Bałkanach. 19 marca w moskiewskiej radzie zapowiedział zatrudnienie dawnych oficerów carskich, nazwanych specjalistami wojskowymi. Pilnowali ich komisarze polityczni, a żołnierze stracili prawo wyboru dowódców. 22 kwietnia wprowadzono powszechne szkolenie wojskowe, a po wybuchu walk z Czechosłowakami pobór roczników. W czasie wojny domowej do służby liniowej trafiło 48 409 byłych oficerów carskich, a armia urosła z niespełna 200 tys. ludzi w kwietniu 1918 r. do około 3 mln pod koniec 1919 r. Trocki kierował wojskiem do 1925 r., a sprzeciw wobec byłych carskich oficerów stał się osią jego sporów w partii.",
+   "opisZrodla": "1) [L. Trotsky, My Life, rozdz. 30 („In Moscow”), Charles Scribner’s Sons, 1930](https://www.marxists.org/archive/trotsky/1930/mylife/ch30.htm); 2) [L. Trocki, Soczinienija, t. 17, cz. 1, Moskwa–Leningrad (Gosizdat), 1926, przedmowa redakcji, s. IX](https://www.marxists.org/russkij/trotsky/works-pdf/sochineniy/tom-xvii-1.pdf); 3) [T. Cliff, Trotsky, t. 2: The Sword of the Revolution 1917–1923, Bookmarks, 1990, rozdz. 3–4, Marxists Internet Archive](https://www.marxists.org/archive/cliff/works/1990/trotsky2/04-structure.html); 4) [L. Siegelbaum, State-Building: the Red Army, Seventeen Moments in Soviet History, Michigan State University](https://soviethistory.msu.edu/1917/red-guard-into-army/)",
+   "opisUwagi": "Tony Cliff datuje objęcie urzędu na 4 marca, czyli na dzień powołania Najwyższej Rady Wojennej."
+  },
+  {
+   "id": "zw52-1-8",
+   "typ": "znacznik",
+   "nr": "52.1.8",
+   "nazwa": "Piotr Krasnow atamanem dońskim",
+   "data": "16 maja 1918 r.",
+   "lat": 47.4222,
+   "lng": 40.0937,
+   "symbol": "zmiana-rzadu",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Kozacy dońscy"
+   ],
+   "opis": "16 maja 1918 r. (3 maja starego stylu) w Nowoczerkasku zgromadzenie Kozaków, zwane Kręgiem Ocalenia Donu, wybrało gen. Piotra Krasnowa na atamana dońskiego. Powstanie Kozaków przeciw bolszewikom ogarnęło wiosną część obwodu, a na początku maja do Rostowa weszły wojska niemieckie. Krasnow dowodził korpusem w wojnie światowej i w listopadzie 1917 r. próbował odbić Piotrogród dla Aleksandra Kiereńskiego. Głosowało na niego 107 delegatów, 13 było przeciw, a 10 się wstrzymało. Krąg uchwalił ułożone przez atamana prawa, które dawały mu pełnię władzy i unieważniały dekrety bolszewików oraz Rządu Tymczasowego. Krasnow napisał do cesarza Niemiec Wilhelma II, obiecał mu neutralność i pierwszeństwo w wywozie zboża oraz surowców. W zamian dostał działa, karabiny maszynowe, ponad 10 tys. sztuk broni i 12 mln pocisków. Umowa z Niemcami poróżniła go z gen. Antonem Denikinem, dowódcą Armii Ochotniczej, która pozostała wierna Entencie. Do początku sierpnia Kozacy zajęli prawie cały obwód, choć stanowili tylko około połowy jego mieszkańców. Po klęsce Niemiec i załamaniu frontu Krasnow ustąpił w lutym 1919 r., a władzę przejął gen. Afrikan Bogajewski, sojusznik Denikina.",
+   "opisZrodla": "1) [A. I. Denikin, Oczerki russkoj smuty, t. 3: Biełoje dwiżenije i borba Dobrowolczeskoj armii, Berlin (Słowo), 1924, s. 58–68](https://archive.org/details/ocherkirusskosmu03deniuoft); 2) [S. W. Denisow, Zapiski. Grażdanskaja wojna na Jugie Rossii 1918–1920 gg., kn. 1, Konstantynopol, 1921, s. 110–111](https://archive.org/details/B-001-030-565-PDF); 3) [W. Dornik, G. Kasianov, H. Leidinger, P. Lieb, A. Miller, B. Musial, V. Rasevych, The Emergence of Ukraine: Self-Determination, Occupation, and War in Ukraine, 1917–1922, Canadian Institute of Ukrainian Studies Press, 2015, s. 15](https://library.oapen.org/handle/20.500.12657/32934); 4) [J. D. Smele, Krasnov, Pyotr Nikolayevich, Encyclopedia of Russian History, encyclopedia.com](https://www.encyclopedia.com/doc/1G2-3404100691.html)",
+   "opisUwagi": "Gen. Swiatosław Denisow podaje jako dzień wyboru 5 maja starego stylu, Denikin 3 maja."
+  },
+  {
+   "id": "zw52-1-9",
+   "typ": "ruch",
+   "nr": "52.1.9",
+   "nazwa": "Armia Ochotnicza → drugi marsz kubański",
+   "data": "23 czerwca - listopad 1918 r.",
+   "pkt": [
+    [
+     46.771,
+     40.456
+    ],
+    [
+     46.475,
+     41.542
+    ],
+    [
+     46.081,
+     40.874
+    ],
+    [
+     45.853,
+     40.119
+    ],
+    [
+     45.045,
+     38.982
+    ],
+    [
+     44.732,
+     37.762
+    ],
+    [
+     45.034,
+     41.964
+    ]
+   ],
+   "kolor": "#cfd8dc",
+   "rodzajRuchu": "wielkie-natarcie",
+   "grubosc": 7,
+   "panstwa": [
+    "Armia Ochotnicza"
+   ],
+   "opis": "Od 23 czerwca do 20 listopada 1918 r. biała Armia Ochotnicza gen. Antona Denikina opanowała Kubań i Stawropol w czasie drugiego marszu kubańskiego. Denikin odrzucił wezwania atamana dońskiego Piotra Krasnowa do marszu na Carycyn, bo wolał zdobyć bazę i dostęp do Morza Czarnego. Miał 8-9 tys. ludzi, a siły czerwonych na północnym Kaukazie oceniał na 80-100 tys. 25 czerwca zajął stację Torgowaja i przeciął kolej łączącą Kaukaz z centrum Rosji, ale stracił gen. Siergieja Markowa. 6 lipca pobił czerwonych pod Biełą Gliną, gdzie wziął tysiące jeńców, a płk Michaił Drozdowski kazał wielu z nich rozstrzelać. 14 lipca rozbił około trzydziestotysięczne zgrupowanie w Tichoriecku i zdobył trzy pociągi pancerne oraz około 50 dział. Jekaterynodar (dziś Krasnodar) wpadł w jego ręce 16 sierpnia, a Noworosyjsk 26 sierpnia. Czerwoni pod dowództwem Iwana Sorokina zebrali siły i odzyskali Stawropol, a armia tamańska przebiła się do nich znad morza. Po 28 dniach walk biali zwyciężyli 20 listopada pod Stawropolem, lecz w pułkach ochotniczych zostało po 100-150 żołnierzy. Denikin zyskał ziemie bogate w zboże i port, do którego wkrótce zawinęły okręty Ententy.",
+   "opisZrodla": "1) [A. I. Denikin, Oczerki russkoj smuty, t. 3: Biełoje dwiżenije i borba Dobrowolczeskoj armii, Berlin (Słowo), 1924, s. 148–238](https://archive.org/details/ocherkirusskosmu03deniuoft); 2) [I. Kriwuszyn, Dobrowolczeskaja armija, encyklopedia „Krugoswiet”](https://www.krugosvet.ru/enc/istoriya/DOBROVOLCHESKAYA_ARMIYA.html); 3) [J. W. Wołkow, Volunteer Army, 1914-1918-online, Freie Universität Berlin](https://encyclopedia.1914-1918-online.net/article/volunteer_army)",
+   "opisUwagi": "Liczebność wojsk czerwonych pochodzi z szacunków Denikina."
+  },
+  {
+   "id": "zw52-1-10",
+   "typ": "znacznik",
+   "nr": "52.1.10",
+   "nazwa": "Walki o Carycyn",
+   "data": "lipiec 1918 r. - luty 1919 r.",
+   "lat": 48.7138,
+   "lng": 44.4976,
+   "symbol": "oblezenie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Rosja Radziecka",
+    "Kozacy dońscy"
+   ],
+   "opis": "Od lipca 1918 r. do lutego 1919 r. Armia Dońska atamana Piotra Krasnowa kilka razy bez powodzenia próbowała zdobyć Carycyn (dziś Wołgograd). Miasto było węzłem kolejowym i portem na Wołdze, przez który szło zboże z południa do Moskwy i Piotrogrodu. Pierwsze uderzenie prowadził gen. Konstantin Mamontow, ale kontrnatarcie z końca sierpnia odrzuciło Kozaków za Don. Obroną dowodził Kliment Woroszyłow, wkrótce dowódca 10. Armii, a w radzie wojennej zasiadał Józef Stalin, wysłany na południe po żywność. W październiku Kozacy nacierali wzdłuż trzech linii kolejowych i 17 października podeszli pod Woroponowo oraz Sareptę. Zatrzymał ich zmasowany ogień artylerii, a dywizja Dmitrija Żłoby zaatakowała ich tyły od południa. Stalin i Woroszyłow nie chcieli słuchać gen. Pawła Sytina, byłego oficera carskiego, który dowodził Frontem Południowym. Lew Trocki, komisarz spraw wojskowych, zażądał odwołania Stalina i w październiku je uzyskał. W styczniu 1919 r. Mamontow znów stanął pod miastem, lecz Armia Dońska, osłabiona dezercjami i zmęczeniem, w lutym musiała się wycofać. Utrzymanie Carycyna nie pozwoliło Kozakom połączyć się z białymi za Wołgą, a propaganda radziecka przypisała później tę obronę głównie Stalinowi.",
+   "opisZrodla": "1) [N. E. Kakurin, Kak srażałas rewolucija, t. 1, Moskwa–Leningrad (Gosizdat), 1925, s. 238–241](https://archive.org/details/kakurin-n.-e.-kak-srazhalas-revoljuciya.-t.-i); 2) [A. I. Denikin, Oczerki russkoj smuty, t. 4: Woorużonnyje siły Juga Rossii, Berlin (Słowo), 1925, s. 61–62, 76](https://archive.org/details/ocherkirusskosmu04deniuoft); 3) [T. Cliff, Trotsky, t. 2: The Sword of the Revolution 1917–1923, Bookmarks, 1990, rozdz. 7, Marxists Internet Archive](https://www.marxists.org/archive/cliff/works/1990/trotsky2/07-opposition.html); 4) [A. L. Kleitman, E. G. Petrova, RussianStudiesHu, t. 6, nr 2, 2024, s. 81–89 (historiografia obrony Carycyna)](https://real.mtak.hu/215570/1/RS_2024-2_Kleitman.pdf)",
+   "opisUwagi": "Radziecki autor W. Mielikow (1938) podaje do 18 tys. zabitych i rannych Kozaków w ciągu miesiąca, ale jego książka służyła kultowi Stalina. Badacze dzielą walki na trzy lub cztery okrążenia miasta."
+  },
+  {
+   "id": "zw52-2-1",
+   "typ": "znacznik",
+   "nr": "52.2.1",
+   "nazwa": "Bunt Legionu Czechosłowackiego",
+   "data": "14 maja - sierpień 1918 r.",
+   "lat": 55.1611,
+   "lng": 61.4288,
+   "symbol": "powstanie",
+   "kolor": "#69f0ae",
+   "panstwa": [
+    "Legion Czechosłowacki"
+   ],
+   "opis": "Od 14 maja do sierpnia 1918 r. Legion Czechosłowacki, przemieszczający się przez Rosję na wschód, zbuntował się przeciw bolszewikom i pozbawił ich władzy nad Syberią oraz częścią Powołża. Korpus powstał w armii rosyjskiej z Czechów i Słowaków, głównie jeńców austro-węgierskich, a w grudniu 1917 r. uznano go za część wojsk francuskich. Umowa z 26 marca 1918 r. pozwalała mu dotrzeć do Władywostoku i dalej do Francji, ale z ograniczoną liczbą broni. 14 maja na stacji w Czelabińsku legioniści zabili jeńca, który śmiertelnie ranił ich kolegę, a potem siłą uwolnili aresztowanych za to żołnierzy. Lew Trocki, komisarz spraw wojskowych, nakazał 25 maja rozbroić cały korpus i rozstrzeliwać tych, u których znajdzie się broń. W nocy na 26 maja oddziały kpt. Radoli Gajdy zajęły Nowonikołajewsk (dziś Nowosybirsk), a grupa płk. Siergieja Wojciechowskiego Czelabińsk. Młoda Armia Czerwona miała na wschodzie tylko słabe garnizony i ochotnicze oddziały robotnicze. Pod osłoną legionistów powstały antybolszewickie rządy w Samarze i Omsku, a w lipcu mocarstwa Ententy postanowiły zatrzymać korpus w Rosji. Według różnych szacunków liczył on od około 35 do 50 tys. żołnierzy, rozrzuconych w kilku grupach od Penzy po Władywostok. Bunt zamienił lokalne starcia w wielki front na wschodzie i dał Entencie powód do wysłania wojsk na Syberię.",
+   "opisZrodla": "1) [J. W. Wołkow, Czechoslovak Legions (Russian Empire), 1914-1918-online, Freie Universität Berlin, 2014](https://encyclopedia.1914-1918-online.net/article/czechoslovak-legions-russian-empire/?format=pdf); 2) [K. J. McNamara, Epic Misadventure, Historic Achievement: The Remarkable Story of the Czecho-Slovak Legion, Foreign Policy Research Institute, 2016](https://www.fpri.org/article/2016/06/epic-misadventure-historic-achievement-remarkable-story-czecho-slovak-legion); 3) [The Czechoslovak Legions in World War I, praca magisterska, Marine Corps University, 2012, s. 21–26](https://archive.org/details/DTIC_ADA601118); 4) [L. Trotsky, How the Revolution Armed, t. 1, rozdz. „The Czechoslovak Mutiny”, Marxists Internet Archive](https://www.marxists.org/archive/trotsky/1918/military/ch32.htm)",
+   "opisUwagi": "Trocki przypisywał bunt agitacji białych oficerów i Ententy, autorzy czescy i zachodni próbie rozbrojenia korpusu. Suma czterech grup u J. Wołkowa to około 35 tys. ludzi, K. McNamara podaje około 50 tys."
+  },
+  {
+   "id": "zw52-2-1a",
+   "typ": "ruch",
+   "nr": "52.2.1a",
+   "nazwa": "Czechosłowacy → wzdłuż Kolei Transsyberyjskiej",
+   "data": "maj - sierpień 1918 r.",
+   "pkt": [
+    [
+     53.196,
+     45.011
+    ],
+    [
+     53.159,
+     48.468
+    ],
+    [
+     53.208,
+     50.136
+    ],
+    [
+     54.743,
+     55.968
+    ],
+    [
+     55.161,
+     61.429
+    ],
+    [
+     52.296,
+     104.291
+    ],
+    [
+     43.106,
+     131.874
+    ]
+   ],
+   "kolor": "#b0bec5",
+   "rodzajRuchu": "transport-kolejowy",
+   "grubosc": 5,
+   "panstwa": [
+    "Legion Czechosłowacki"
+   ],
+   "opis": "Od 26 maja do końca sierpnia 1918 r. Legion Czechosłowacki, jadąc pociągami, opanował Kolej Transsyberyjską od Wołgi po Władywostok. Jego grupy, odcięte od siebie na tysiącach kilometrów, chciały połączyć się i utorować sobie drogę do statków Ententy. Najdalej na zachodzie stało około 8 tys. żołnierzy por. Stanislava Čečka, którzy 29 maja zajęli Penzę. Przeszli przez Wołgę po moście pod Syzranią, 8 czerwca zdobyli Samarę, a 5 lipca Ufę. Grupa z Czelabińska weszła 7 czerwca do Omska i trzy dni później spotkała oddziały Radoli Gajdy z Nowonikołajewska. W pierwszej połowie lipca grupa Čečka połączyła się na Uralu z syberyjską, a 25 lipca wojska legionu zajęły Jekaterynburg. Pociągi pancerne przewoziły piechotę, która zaskakiwała garnizony czerwonych od tyłu. Największą przeszkodą były tunele nad Bajkałem, które bolszewicy mogli wysadzić, więc płk Uszakow obszedł ich pozycje przez jezioro. Około 14 tys. legionistów gen. Michaiła Diterichsa, którzy już dotarli do Władywostoku, 6 lipca obaliło tam radę i zawróciło na zachód. Zamiast odpłynąć do Francji, korpus zaczął na prośbę Ententy tworzyć front na Wołdze i Uralu.",
+   "opisZrodla": "1) [J. W. Wołkow, Czechoslovak Legions (Russian Empire), 1914-1918-online, Freie Universität Berlin, 2014](https://encyclopedia.1914-1918-online.net/article/czechoslovak-legions-russian-empire/?format=pdf); 2) [The Czechoslovak Legions in World War I, praca magisterska, Marine Corps University, 2012, s. 23–25, 42–43](https://archive.org/details/DTIC_ADA601118); 3) [N. Kakurin, Wosstanije czecho-słowakow i borba s Kołczakom, Moskwa–Leningrad (Gosudarstwiennoje izdatielstwo), 1928, s. 19–25](https://archive.org/details/vosstanie_cheho_slovakov_i_voina_s_kolchakom)",
+   "opisUwagi": "Praca wydana przez Marine Corps University przypisuje dowództwo grupy czelabińskiej ppłk. Janowi Syrovemu, J. Wołkow płk. Siergiejowi Wojciechowskiemu."
+  },
+  {
+   "id": "zw52-2-2",
+   "typ": "znacznik",
+   "nr": "52.2.2",
+   "nazwa": "Komucz przejmuje władzę w Samarze",
+   "data": "8 czerwca 1918 r.",
+   "lat": 53.2077,
+   "lng": 50.1355,
+   "symbol": "rzad",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Komitet Członków Konstytuanty"
+   ],
+   "opis": "8 czerwca 1918 r. w Samarze władzę przejął Komitet Członków Konstytuanty, zwany Komuczem, utworzony przez rosyjskich eserowców. Tego samego dnia miasto zdobyli żołnierze Legionu Czechosłowackiego, z którymi miejscowi spiskowcy nawiązali wcześniej łączność. Komitet tworzyło najpierw pięciu posłów do rozpędzonego w styczniu Zgromadzenia Konstytucyjnego, a kierował nim Władimir Wolski, podczas gdy Boris Fortunatow spędzał czas na froncie. Pierwszy rozkaz odsunął komisarzy, przywrócił rady miejskie i ziemstwa oraz wolność słowa, prasy i zebrań. Komucz odrzucił pokój brzeski i zapowiedział wojnę z Niemcami u boku Ententy. Obiecał utrzymać reformę rolną, ale nie poparli go ani przemysłowcy, ani zwołana w Samarze konferencja robotnicza. Do Armii Ludowej zgłosiło się niewielu ochotników, więc 30 czerwca ogłoszono pobór dwóch roczników. Na początku września na liście było 121 tys. żołnierzy, ale broń miało najwyżej 30 tys. Od czerwca do sierpnia nowa władza rozszerzyła się na Ufę, Symbirsk i Kazań. 23 września jej miejsce zajął ogólnorosyjski Dyrektoriat, a 8 października Samarę odzyskała Armia Czerwona.",
+   "opisZrodla": "1) [V. M. Fic, Komuch, Encyclopedia of Russian History, Macmillan Reference USA](https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/komuch); 2) [Grażdanskaja wojna na Wołgie w 1918 g., t. 1, Praga (Obszczestwo uczastnikow Wołżskogo dwiżenija), 1930, s. 5, 39–46, 85–86](https://archive.org/details/1918-.-.-1-1930); 3) [N. Kakurin, Wosstanije czecho-słowakow i borba s Kołczakom, Moskwa–Leningrad (Gosudarstwiennoje izdatielstwo), 1928, s. 21–23, 29](https://archive.org/details/vosstanie_cheho_slovakov_i_voina_s_kolchakom)",
+   "opisUwagi": "Uczestnik z Komuczu podaje 8-15 tys. uzbrojonych żołnierzy przed zajęciem Kazania i po nim, N. Kakurin broń dla 25-30 tys."
+  },
+  {
+   "id": "zw52-2-3",
+   "typ": "znacznik",
+   "nr": "52.2.3",
+   "nazwa": "Wystąpienie lewicowych eserowców i zabójstwo ambasadora Mirbacha",
+   "data": "6-7 lipca 1918 r.",
+   "lat": 55.7517,
+   "lng": 37.6178,
+   "symbol": "zamach",
+   "kolor": "#69f0ae",
+   "panstwa": [
+    "Lewicowi eserowcy",
+    "Rosja Radziecka"
+   ],
+   "opis": "6 lipca 1918 r. w Moskwie lewicowi eserowcy zabili ambasadora Niemiec Wilhelma von Mirbacha i wystąpili przeciw rządowi bolszewików, a następnego dnia ich pokonano. Partia ta wyszła z rządu po pokoju brzeskim, a na trwającym właśnie Zjeździe Rad domagała się jego zerwania. Jakow Blumkin i Nikołaj Andriejew, pracownicy Czeki, weszli do ambasady około godziny 15 z pismem podpisanym nazwiskiem Feliksa Dzierżyńskiego. Podczas rozmowy strzelali do ambasadora, rzucili bombę i uciekli do koszar oddziału Czeki dowodzonego przez Popowa. Dzierżyński pojechał ich aresztować, ale marynarze Popowa rozbroili go i uwięzili. W nocy buntownicy zajęli główny telegraf, lecz nie próbowali zdobyć Kremla. Strzelcy łotewscy Jukumsa Vācietisa i oddział węgierski Béli Kuna rozbili ich 7 lipca przed południem. Zatrzymano prawie 300 lewicowych eserowców, a Wiaczesława Aleksandrowicza, zastępcę Dzierżyńskiego, rozstrzelano. Siły buntowników szacowano na 800-2000 ludzi z kilkoma działami i samochodami pancernymi. Niemcy nie zerwali pokoju, a bolszewicy pozostali jedyną partią rządzącą w Rosji Radzieckiej.",
+   "opisZrodla": "1) [V. Serge, Year One of the Russian Revolution, rozdz. 8: The July-August Crisis, Marxists Internet Archive (autor był działaczem bolszewickim)](https://www.marxists.org/archive/serge/1930/year-one/ch08.htm); 2) [Krasnaja kniga WCzK, t. 1, red. P. Makincian, Moskwa (Gosizdat), 1920, dział „Miatież lewych eserow”](https://archive.org/details/krasnaya_kniga_vchk_1); 3) [Papers Relating to the Foreign Relations of the United States, 1918, Russia, t. 1, Departament Stanu USA, 1931, s. 572–573](https://archive.org/details/ForeignRelations1918Russia1); 4) [L. Trotsky, How the Revolution Armed, t. 1, rozdz. „The Revolt of the Left SRs”, Marxists Internet Archive](https://www.marxists.org/archive/trotsky/1918/military/ch34.htm)",
+   "opisUwagi": "Bolszewicy uznali wystąpienie za próbę przejęcia władzy, lewicowi eserowcy twierdzili, że chcieli tylko zerwać pokój z Niemcami. Konsul USA podał najpierw, że bombę wrzucono przez okno."
+  },
+  {
+   "id": "zw52-2-4",
+   "typ": "znacznik",
+   "nr": "52.2.4",
+   "nazwa": "Powstanie w Jarosławiu",
+   "data": "6-21 lipca 1918 r.",
+   "lat": 57.6299,
+   "lng": 39.8737,
+   "symbol": "powstanie",
+   "kolor": "#69f0ae",
+   "panstwa": [
+    "Związek Obrony Ojczyzny",
+    "Wolności",
+    "Rosja Radziecka"
+   ],
+   "opis": "Od 6 do 21 lipca 1918 r. w Jarosławiu nad górną Wołgą trwało powstanie przeciwników bolszewików. Wywołał je tajny Związek Obrony Ojczyzny i Wolności Borisa Sawinkowa, który liczył na pomoc wojsk Ententy z północy. W nocy z 5 na 6 lipca nieco ponad 100 ludzi płk. Aleksandra Pierchurowa zebrało się na cmentarzu i zajęło skład broni, a potem miasto. Podczas przewrotu zginęli kierujący miastem bolszewicy, w tym komisarz okręgu wojskowego Siemion Nachimson. Około 200 aresztowanych zamknięto na barce na Wołdze, skąd po 13 dniach bez stałych dostaw żywności wyszło żywych 109. Zapisało się około 6 tys. mieszkańców, ale na linii walczyło najwyżej 700. Czerwoni ostrzeliwali miasto z dział i pociągów pancernych oraz bombardowali je z samolotów. Pierchurow wydostał się statkiem, a reszta oddała się 21 lipca niemieckiej komisji do spraw jeńców, która wydała ją bolszewikom. Według komunikatu komisji śledczej rozstrzelano 57 oficerów na miejscu i 350 innych osób, a w walce padło około 600 powstańców. Spłonęło lub runęło 2147 z około 7,6 tys. domów, a bez dachu nad głową zostało 28-40 tys. ludzi.",
+   "opisZrodla": "1) [V. Serge, Year One of the Russian Revolution, rozdz. 8: The July-August Crisis, Marxists Internet Archive (autor był działaczem bolszewickim)](https://www.marxists.org/archive/serge/1930/year-one/ch08.htm); 2) [Artykuł o powstaniu w Jarosławiu, „The Insider”, 2018](https://theins.ru/history/110139); 3) [Krasnaja kniga WCzK, t. 1, red. P. Makincian, Moskwa (Gosizdat), 1920, dział o powstaniu w Jarosławiu](https://archive.org/details/krasnaya_kniga_vchk_1)",
+   "opisUwagi": "V. Serge pisze o 40 tys. bezdomnych i 7618 domach w mieście, „The Insider” o 28 tys. i 7688 domach."
+  },
+  {
+   "id": "zw52-2-5",
+   "typ": "znacznik",
+   "nr": "52.2.5",
+   "nazwa": "Zamordowanie Mikołaja II z rodziną",
+   "data": "17 lipca 1918 r.",
+   "lat": 56.8573,
+   "lng": 60.6153,
+   "symbol": "masakra",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Rosja Radziecka"
+   ],
+   "opis": "W nocy z 16 na 17 lipca 1918 r. w domu Ipatiewa w Jekaterynburgu bolszewicy zamordowali Mikołaja II, byłego cesarza Rosji, wraz z rodziną. Do miasta zbliżał się Legion Czechosłowacki, a zapowiadany w Moskwie proces byłego władcy nie doszedł do skutku. Uralska Rada Obwodowa podjęła decyzję 12 lipca, a jej związek z rozkazem Moskwy pozostaje przedmiotem sporu. Egzekucją dowodził komendant domu Jakow Jurowski, a wykonali ją strażnicy i funkcjonariusze Czeki. Zginęli Mikołaj II, cesarzowa Aleksandra, ich dzieci Olga, Tatiana, Maria, Anastazja i trzynastoletni Aleksy, a także lekarz Jewgienij Botkin i troje służby. Jurowski kazał im zejść do piwnicy, a ciała po rozstrzelaniu wywieziono do lasu pod wsią Koptiaki. 19 lipca ogłoszono jedynie śmierć byłego cara i podano fałszywie, że jego żonę i syna przewieziono w bezpieczne miejsce. Śledczy białych Nikołaj Sokołow przypisał winę Jakowowi Swierdłowowi i Filippowi Gołoszczokinowi, ale sprawcy nie stanęli przed sądem. Dziewięć szkieletów wydobyto w 1991 r., a szczątki Aleksego i jednej z sióstr odnaleziono w 2007 r. i rozpoznano badaniami DNA. Zbrodnia objęła jedenaście osób, a w następnych dniach bolszewicy zabili na Uralu także innych Romanowów.",
+   "opisZrodla": "1) [N. Sokołow, Ubijstwo carskoj siemji, Berlin (Słowo), 1925, s. 226–256](https://archive.org/details/1925_20240219); 2) [V. Serge, Year One of the Russian Revolution, rozdz. 8: The July-August Crisis, Marxists Internet Archive (autor był działaczem bolszewickim)](https://www.marxists.org/archive/serge/1930/year-one/ch08.htm); 3) [On This Day in 1918 the Romanov Family Was Killed, „The Moscow Times”, 2019](https://www.themoscowtimes.com/2019/07/17/otd-july-17-romanov-murder-a66433); 4) [M. D. Coble i in., Mystery Solved: The Identification of the Two Missing Romanov Children Using DNA Analysis, „PLoS ONE”, t. 4, nr 3, 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2652717)",
+   "opisUwagi": "V. Serge podaje, że decyzję podjęto na Uralu wobec zbliżania się wroga, Sokołow wskazuje na Swierdłowa w Moskwie. „The Moscow Times” datuje uchwałę rady na 29 czerwca i pisze o wstępnej zgodzie Moskwy."
+  },
+  {
+   "id": "zw52-2-6",
+   "typ": "znacznik",
+   "nr": "52.2.6",
+   "nazwa": "Zajęcie Kazania i rosyjskiego złota",
+   "data": "6-7 sierpnia 1918 r.",
+   "lat": 55.7887,
+   "lng": 49.1221,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Komitet Członków Konstytuanty",
+    "Legion Czechosłowacki"
+   ],
+   "opis": "6 i 7 sierpnia 1918 r. oddziały Armii Ludowej Komuczu i Legionu Czechosłowackiego zdobyły Kazań, w którym przechowywano rosyjski zapas złota. W mieście mieścił się sztab radzieckiego Frontu Wschodniego, a kruszec zwieziono tam wcześniej dla bezpieczeństwa. Natarcie prowadzili rosyjski dowódca pułku czechosłowackiego A. Stiepanow i płk Władimir Kappel. Komitet w Samarze i dowódca frontu Stanislav Čeček zakazali tej wyprawy, bo ważniejszy był dla nich kierunek na Saratów. Statki z desantem minęły przystanie bez jednego strzału, ale strzelcy łotewscy zepchnęli pierwsze oddziały do Wołgi. Następnego dnia napastnicy weszli do miasta, a serbski oddział załogi przeszedł na ich stronę. Głównodowodzący czerwonych Jukums Vācietis przebił się z sześcioma strzelcami i wycofał do Swijażska. Zwycięzcy zajęli kasy, składy amunicji oraz złoto o wartości nominalnej około 650 mln rubli, które do końca sierpnia przewieziono do Samary. W mieście rozstrzeliwano schwytanych komunistów, a z 10 tys. mieszkających tam oficerów zgłosiło się do walki około tysiąca. Złoto przeszło później w ręce adm. Aleksandra Kołczaka, a długi front na Wołdze osłabił obronę Samary.",
+   "opisZrodla": "1) [Grażdanskaja wojna na Wołgie w 1918 g., t. 1, Praga (Obszczestwo uczastnikow Wołżskogo dwiżenija), 1930, s. 99–101, 122–123, 209–211](https://archive.org/details/1918-.-.-1-1930); 2) [Borba za Kazań. Sbornik matieriałow o czecho-uczriediłowskoj intierwiencyi w 1918 g., Kazań (Istpart), 1924, wspomnienia uczestników](https://archive.org/details/borbazakazansbornikmaterialovochehou73); 3) [N. Kakurin, Wosstanije czecho-słowakow i borba s Kołczakom, Moskwa–Leningrad (Gosudarstwiennoje izdatielstwo), 1928, s. 26](https://archive.org/details/vosstanie_cheho_slovakov_i_voina_s_kolchakom); 4) [L. Trotsky, How the Revolution Armed, t. 1, rozdz. „The Fight for Kazan” z przypisami redakcji, Marxists Internet Archive](https://www.marxists.org/archive/trotsky/1918/military/ch33.htm)",
+   "opisUwagi": "Kakurin podaje 650 mln rubli w złocie, komitet z Samary 657 mln. Wojska weszły do Kazania 6 sierpnia według Kakurina, a 7 sierpnia według Trockiego i szefa sztabu Armii Ludowej."
+  },
+  {
+   "id": "zw52-2-7",
+   "typ": "znacznik",
+   "nr": "52.2.7",
+   "nazwa": "Powstanie robotników w Iżewsku i Wotkińsku",
+   "data": "8 sierpnia - 13 listopada 1918 r.",
+   "lat": 56.8522,
+   "lng": 53.1986,
+   "symbol": "powstanie",
+   "kolor": "#69f0ae",
+   "panstwa": [
+    "Powstańcy iżewscy",
+    "Rosja Radziecka"
+   ],
+   "opis": "Od 8 sierpnia do 13 listopada 1918 r. robotnicy fabryk zbrojeniowych w Iżewsku i Wotkińsku między Wołgą a Uralem walczyli przeciw władzy bolszewików. W Iżewsku działał kilkutysięczny związek byłych żołnierzy frontowych, w którym przewagę mieli oficerowie i eserowcy. Gdy miasto wysłało pod Kazań 900 najwierniejszych komunistów i ogłosiło pobór, tłum opanował magazyn karabinów fabryki. 17 sierpnia przyłączył się Wotkińsk, a rządy objął Prikamski Komitet Członków Konstytuanty. Armią powstańczą dowodził płk Dmitrij Fiediczkin, a od połowy października kpt. Gieorgij Jurjew. 31 sierpnia powstańcy weszli do Sarapułu nad Kamą, ale nie zdołali połączyć się z wojskami w Kazaniu. Aresztowanych komunistów trzymano na barkach, a ostatniego dnia część więźniów w Iżewsku zabito. 2. Armia radziecka zajęła Iżewsk wieczorem 7 listopada, a w następnych dniach Wotkińsk, skąd powstańcy odeszli za Kamę. Kakurin szacował ich siły na 20-25 tys. ludzi, Radola Gajda na około 10 tys., a prasa radziecka nawet na 50-70 tys. Był to największy bunt robotników przeciw bolszewikom w tej wojnie, a jego uczestnicy walczyli potem u adm. Aleksandra Kołczaka.",
+   "opisZrodla": "1) [J. Reniew, Iżewsko-Wotkinskij miatież: nowoje o starom, „Wiestnik Udmurtskogo uniwiersitieta. Istorija i fiłołogija”, t. 30, z. 4, 2020, s. 674–686](https://journals.udsu.ru/history-philology/article/download/5413/5022); 2) [W. Maksimow, Kułackaja kontrriewolucyja i iżewskoje wosstanije, Iżewsk (Udpartizdat), 1933, s. 47–53, 61–66](https://archive.org/details/maksimov-v.-a.-kulackaya-kontrrevoljuciya-i-izhevskoe-vosstanie-1918-g.); 3) [N. Kakurin, Wosstanije czecho-słowakow i borba s Kołczakom, Moskwa–Leningrad (Gosudarstwiennoje izdatielstwo), 1928, s. 27–28, 40](https://archive.org/details/vosstanie_cheho_slovakov_i_voina_s_kolchakom); 4) [W. Bołdyriew, Diriektorija. Kołczak. Intierwienty, Nowonikołajewsk (Sibkrajizdat), 1925, przypisy](https://archive.org/details/direktoriiakolch00bold)",
+   "opisUwagi": "Początek powstania datowano na 7 lub 8 sierpnia. Historyk J. Reniew podważa zdobycie Iżewska 7 listopada, bo depesza do Lenina miała wyprzedzić koniec walk."
+  },
+  {
+   "id": "zw52-2-8",
+   "typ": "znacznik",
+   "nr": "52.2.8",
+   "nazwa": "Armia Czerwona odzyskuje Kazań",
+   "data": "10 września 1918 r.",
+   "lat": 55.7887,
+   "lng": 49.1221,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Rosja Radziecka"
+   ],
+   "opis": "10 września 1918 r. Armia Czerwona odbiła Kazań z rąk Armii Ludowej Komuczu i Legionu Czechosłowackiego. Przez miesiąc front stał pod Swijażskiem, gdzie Lew Trocki, komisarz spraw wojskowych, przyjechał pociągiem, by zaprowadzić porządek. Wprowadził surowe kary za ucieczkę z pola walki i sam popłynął z flotyllą w nocny wypad pod Kazań. Miasta broniło najwyżej 2,5 tys. ludzi, a idące z Symbirska posiłki rozbito 27 sierpnia. Nacierała 5. Armia dowodzona przez Sławina, licząca około 9 tys. żołnierzy na obu brzegach Wołgi. Z północnego wschodu podchodziła część 2. Armii pod dowództwem Azina, a rzeką flotylla Fiodora Raskolnikowa. Wcześniej w mieście wybuchło powstanie robotników zakładów prochowych, które obrońcy stłumili ogniem karabinów maszynowych. Po walkach ulicznych czerwoni zajęli miasto, ale zapasu złota już w nim nie było. Dwa dni później 1. Armia Michaiła Tuchaczewskiego wzięła Symbirsk, a 8 października padła Samara. Bitwa była pierwszym wielkim sukcesem nowej armii, a jej dowódca Jukums Vācietis stanął we wrześniu na czele wszystkich wojsk republiki.",
+   "opisZrodla": "1) [L. Trotsky, How the Revolution Armed, t. 1, rozdz. „The Fight for Kazan” z przypisami redakcji, Marxists Internet Archive](https://www.marxists.org/archive/trotsky/1918/military/ch33.htm); 2) [N. Kakurin, Wosstanije czecho-słowakow i borba s Kołczakom, Moskwa–Leningrad (Gosudarstwiennoje izdatielstwo), 1928, s. 28–29](https://archive.org/details/vosstanie_cheho_slovakov_i_voina_s_kolchakom); 3) [T. Cliff, Trotsky: The Sword of the Revolution, rozdz. 6 „The Red Army Blooded”, Bookmarks, 1990](https://www.marxists.org/archive/cliff/works/1990/trotsky2/06-blooded.html); 4) [Borba za Kazań. Sbornik matieriałow o czecho-uczriediłowskoj intierwiencyi w 1918 g., Kazań (Istpart), 1924, s. 87](https://archive.org/details/borbazakazansbornikmaterialovochehou73)",
+   "opisUwagi": "Wszystkie wykorzystane relacje o szturmie pochodzą od strony radzieckiej lub autorów jej przychylnych."
+  },
+  {
+   "id": "zw52-2-9",
+   "typ": "znacznik",
+   "nr": "52.2.9",
+   "nazwa": "Dyrektoriat w Ufie",
+   "data": "23 września 1918 r.",
+   "lat": 54.7431,
+   "lng": 55.9678,
+   "symbol": "rzad",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Dyrektoriat"
+   ],
+   "opis": "23 września 1918 r. narada państwowa w Ufie powołała Dyrektoriat, wspólny rząd rosyjskich przeciwników bolszewików. Obradowała od 8 września, gdy Armia Czerwona odzyskiwała Kazań i Symbirsk, a obwody rządziły się osobno. Spierali się głównie eserowcy z Komuczu w Samarze i bardziej prawicowy Tymczasowy Rząd Syberyjski w Omsku. Eserowcy chcieli rządu podległego Konstytuancie z 1917 r., a delegaci z Omska władzy niezależnej, która odpowie dopiero przed nową. Wybrano pięć osób: Nikołaja Awksientjewa, gen. Wasilija Bołdyriewa, Piotra Wołogodskiego, Nikołaja Czajkowskiego i Nikołaja Astrowa. Dwaj ostatni byli w Archangielsku i na południu, więc zastąpili ich Władimir Zienzinow i Władimir Winogradow. Do ugody przyczyniła się próba przewrotu w Omsku, podczas której 22 września Kozacy zabili ministra A. Nowosiołowa. Komucz rozwiązał się, a Bołdyriew został naczelnym wodzem. Dyrektoriat przeniósł się około 9 października do Omska, gdzie 4 listopada powstała rada ministrów pod kierunkiem Wołogodskiego. Nie miał silnego zaplecza politycznego i już po ośmiu tygodniach obaliła go prawica.",
+   "opisZrodla": "1) [S. Lyandres, D. Wulff, P. V. Vologodskii and His Diary, w: A Chronicle of the Civil War in Siberia and Exile in China, Hoover Institution Press, s. 29–35](https://hoover-s3-website.s3.us-west-2.amazonaws.com/s3fs-public/uploads/documents/081792972X_intro.pdf); 2) [W. Bołdyriew, Diriektorija. Kołczak. Intierwienty, Nowonikołajewsk (Sibkrajizdat), 1925, rozdz. „Obrazowanije Diriektorii”](https://archive.org/details/direktoriiakolch00bold); 3) [N. Kakurin, Wosstanije czecho-słowakow i borba s Kołczakom, Moskwa–Leningrad (Gosudarstwiennoje izdatielstwo), 1928, s. 32–34](https://archive.org/details/vosstanie_cheho_slovakov_i_voina_s_kolchakom)"
+  },
+  {
+   "id": "zw52-2-10",
+   "typ": "znacznik",
+   "nr": "52.2.10",
+   "nazwa": "Adm. Kołczak przejmuje władzę w Omsku",
+   "data": "18 listopada 1918 r.",
+   "lat": 54.9924,
+   "lng": 73.3686,
+   "symbol": "zmiana-rzadu",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Biali na Syberii"
+   ],
+   "opis": "18 listopada 1918 r. w Omsku adm. Aleksandr Kołczak, minister wojny i marynarki, przejął władzę dyktatorską po obaleniu Dyrektoriatu. Rząd ten spierał się wewnętrznie, a prawicowi politycy i oficerowie winili zasiadających w nim eserowców za klęski na froncie. W nocy oficerowie z oddziału atamana Krasilnikowa aresztowali Nikołaja Awksientjewa, Władimira Zienzinowa i wiceministra Rogowskiego. Rano rada ministrów pod kierunkiem Piotra Wołogodskiego uznała, że Dyrektoriat przestał istnieć, i sama przejęła jego uprawnienia. Natychmiast przekazała je Kołczakowi i nadała mu tytuł Najwyższego Rządcy Rosji. Admirał zapowiedział, że nie wybierze ani reakcji, ani polityki partyjnej, a jego celem jest silna armia i pokonanie bolszewików. Naczelny wódz gen. Wasilij Bołdyriew zażądał z Ufy uwolnienia zatrzymanych, lecz nie użył wojska i wyjechał do Japonii. Aresztowanych wywieziono pod strażą do Chin, a przywódcy Legionu Czechosłowackiego potępili przewrót i stracili ochotę do walki. W Omsku stał wtedy batalion brytyjski ppłk. Johna Warda, który ochraniał Kołczaka po objęciu władzy. Zamach zakończył próbę współpracy białych z socjalistami, a w następnym roku władzę admirała uznali także inni dowódcy białych.",
+   "opisZrodla": "1) [S. Lyandres, D. Wulff, P. V. Vologodskii and His Diary, w: A Chronicle of the Civil War in Siberia and Exile in China, Hoover Institution Press, s. 33–35](https://hoover-s3-website.s3.us-west-2.amazonaws.com/s3fs-public/uploads/documents/081792972X_intro.pdf); 2) [W. Bołdyriew, Diriektorija. Kołczak. Intierwienty, Nowonikołajewsk (Sibkrajizdat), 1925, s. 106–108](https://archive.org/details/direktoriiakolch00bold); 3) [Papers Relating to the Foreign Relations of the United States, 1918, Russia, t. 2, Departament Stanu USA, 1932, s. 435–436](https://archive.org/details/ForeignRelations1918Russia2); 4) [J. Ward, With the „Die-Hards” in Siberia, George H. Doran, 1920](https://archive.org/details/withdiehardsinsi00ward)",
+   "opisUwagi": "Historiografia radziecka i część Francuzów przypisywały przewrót Brytyjczykom, ppłk Ward zaprzeczał, że wiedział o nim wcześniej."
+  },
+  {
+   "id": "zw52-2-11",
+   "typ": "znacznik",
+   "nr": "52.2.11",
+   "nazwa": "Biali zajmują Perm",
+   "data": "24-25 grudnia 1918 r.",
+   "lat": 58.0105,
+   "lng": 56.2502,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Biali na Syberii"
+   ],
+   "opis": "24 i 25 grudnia 1918 r. Armia Syberyjska adm. Aleksandra Kołczaka zajęła Perm, wielki ośrodek przemysłu zbrojeniowego na Uralu. Biali chcieli przebić się przez Wiatkę ku wojskom Ententy i białych pod Archangielskiem. Ofensywą kierował gen. Radola Gajda, a na miasto szedł korpus dwudziestosiedmioletniego gen. Anatolija Piepielajewa. Broniła go 3. Armia radziecka, która pod koniec listopada miała około 35 tys. żołnierzy, 115 dział i żadnych odwodów. 30 listopada biali rozcięli jej front na stacji Wyja, a potem przejmowali kolejne odcinki kolei przy mrozie sięgającym 35 stopni. 23 grudnia kolumny Piepielajewa pokonały około 50 wiorst w śniegu i rano następnego dnia stanęły na przedmieściach. Po południu weszły do centrum, a dowódca artylerii i kilka oddziałów czerwonych przeszło na ich stronę. Biali ogłosili wzięcie około 8 tys. jeńców oraz wielkich zapasów, a most na Kamie wpadł w ich ręce niezniszczony. 3. Armia straciła w dwadzieścia dni 18 tys. ludzi i cofnęła się o ponad 300 wiorst w stronę Głazowa. Klęskę zbadała komisja Józefa Stalina i Feliksa Dzierżyńskiego, a biali nie zdołali już ruszyć dalej na północ.",
+   "opisZrodla": "1) [J. Stalin, F. Dzierżyński, Report to Comrade Lenin (o przyczynach upadku Permu, 31 stycznia 1919), w: J. V. Stalin, Works, t. 4, Moskwa, 1953, s. 202–232](https://www.marxists.org/reference/archive/stalin/works/1919/01/31b.htm); 2) [G. Gins, Sibir, sojuzniki i Kołczak, t. 2, Pekin, 1921, s. 99–101](https://archive.org/details/ginsgksibirsojuznikiikolchakpovorot5); 3) [N. Kakurin, Wosstanije czecho-słowakow i borba s Kołczakom, Moskwa–Leningrad (Gosudarstwiennoje izdatielstwo), 1928, s. 50–51](https://archive.org/details/vosstanie_cheho_slovakov_i_voina_s_kolchakom); 4) [The Czechoslovak Legions in World War I, praca magisterska, Marine Corps University, 2012, s. 43](https://archive.org/details/DTIC_ADA601118)",
+   "opisUwagi": "Liczbę jeńców podał minister rządu Kołczaka G. Gins, a straty 3. Armii komisja Stalina i Dzierżyńskiego."
+  },
+  {
+   "id": "zw52-3-1",
+   "typ": "znacznik",
+   "nr": "52.3.1",
+   "nazwa": "Dyktatura żywnościowa i oddziały rekwizycyjne",
+   "data": "13 maja 1918 r.",
+   "lat": 55.7517,
+   "lng": 37.6178,
+   "symbol": "zboze",
+   "kolor": "#ffab40",
+   "panstwa": [
+    "Rosja Radziecka"
+   ],
+   "opis": "13 maja 1918 r. władze Rosji Radzieckiej wydały w Moskwie dekret, który dał komisarzowi ds. żywności nadzwyczajne uprawnienia i zapoczątkował dyktaturę żywnościową. Po utracie Ukrainy miasta północy głodowały, a handel wymienny z chłopami zawiódł. Rząd obwiniał bogatszych chłopów, zwanych kułakami, o ukrywanie zboża i czekanie na wyższe ceny. Każdy gospodarz miał w ciągu tygodnia od ogłoszenia dekretu we włości zgłosić nadwyżki ponad ustaloną normę. Ukrywającym groziło co najmniej dziesięć lat więzienia i utrata majątku, a donosicielowi należała się połowa wartości ziarna. Komisarz Aleksandr Ciurupa mógł użyć wojska oraz usuwać i aresztować urzędników, którzy mu się sprzeciwiali. Robotnicy z Piotrogrodu i Moskwy tworzyli oddziały rekwizycyjne, a od czerwca pomagały im komitety biednych chłopów. Chłopi bronili zboża, dochodziło do starć i zabójstw, a Lenin przyznał, że część oddziałów zmieniła się w bandy. Państwo zebrało od wsi 108 mln pudów ziarna w 1919 r. i 212 mln w 1920 r., ale w 1919 r. 60 procent żywności w miastach pochodziło z nielegalnego handlu. System przymusowych dostaw przetrwał do 1921 r. i stał się główną przyczyną chłopskich buntów.",
+   "opisZrodla": "1) [Dekret Ogólnorosyjskiego Centralnego Komitetu Wykonawczego o zaopatrzeniu w żywność z 13 maja 1918 r., tłum. E. Aronsberg, Marxists Internet Archive](https://www.marxists.org/history/ussr/events/revolution/documents/1918/05/13.htm); 2) [V. Serge, Year One of the Russian Revolution, rozdz. 7: The Famine and the Czechoslovak Intervention, Marxists Internet Archive (autor był działaczem bolszewickim)](https://www.marxists.org/archive/serge/1930/year-one/ch07.htm); 3) [T. Cliff, Lenin, t. 3: Revolution Besieged, rozdz. 7 „War Communism”, Bookmarks, 1978](https://www.marxists.org/archive/cliff/works/1978/lenin3/ch07.html); 4) [M. Harrison, A. Markevich, Russia’s Home Front, 1914–1922: The Economy, University of Warwick, 2012](https://warwick.ac.uk/markharrison/public/rgwr_postprint.pdf)"
+  },
+  {
+   "id": "zw52-3-2",
+   "typ": "znacznik",
+   "nr": "52.3.2",
+   "nazwa": "Nacjonalizacja przemysłu i komunizm wojenny",
+   "data": "28 czerwca 1918 r.",
+   "lat": 55.7517,
+   "lng": 37.6178,
+   "symbol": "przemysl",
+   "kolor": "#d4e157",
+   "panstwa": [
+    "Rosja Radziecka"
+   ],
+   "opis": "28 czerwca 1918 r. Rada Komisarzy Ludowych w Moskwie upaństwowiła wielki przemysł, co otworzyło okres zwany później komunizmem wojennym. Do lata przejęto z woli rządu około stu fabryk, a ponad 400 zajęły z własnej inicjatywy władze lokalne. Wojna domowa odcięła węgiel i rudę, a właściciele porzucali zakłady albo wywozili zapasy. Dekret objął górnictwo, metalurgię, przemysł włókienniczy, elektrotechniczny, skórzany, cementowy i inne przedsiębiorstwa z kapitałem od pół miliona rubli. Kierowała nimi Najwyższa Rada Gospodarki Narodowej, a dotychczasowi dyrektorzy mieli zostać na stanowiskach. W listopadzie 1920 r. upaństwowiono nawet warsztaty zatrudniające ponad pięciu ludzi, jeśli używały silnika. Handel prywatny zwalczano, towary rozdzielano na kartki, płace coraz częściej wydawano w naturze, a pieniądz tracił wartość. Produkcja dużych zakładów spadła do 31 procent poziomu z 1913 r. w 1918 r. i do 17 procent w 1920 r. Pod koniec 1920 r. na liście państwowych było 37 tys. przedsiębiorstw, a w ponad 5 tys. z nich pracował jeden robotnik. Historycy spierają się, czy tę politykę wymusiła wojna, czy ideologia, a zastąpiła ją w 1921 r. nowa polityka gospodarcza.",
+   "opisZrodla": "1) [V. Serge, Year One of the Russian Revolution, rozdz. 7: The Famine and the Czechoslovak Intervention, Marxists Internet Archive (autor był działaczem bolszewickim)](https://www.marxists.org/archive/serge/1930/year-one/ch07.htm); 2) [T. Cliff, Lenin, t. 3: Revolution Besieged, rozdz. 7 „War Communism”, Bookmarks, 1978](https://www.marxists.org/archive/cliff/works/1978/lenin3/ch07.html); 3) [M. Harrison, A. Markevich, Russia’s Home Front, 1914–1922: The Economy, University of Warwick, 2012](https://warwick.ac.uk/markharrison/public/rgwr_postprint.pdf)",
+   "opisUwagi": "V. Serge raz datuje dekret na 26, a raz na 28 czerwca. T. Cliff podaje datę 28 czerwca."
+  },
+  {
+   "id": "zw52-3-3",
+   "typ": "znacznik",
+   "nr": "52.3.3",
+   "nazwa": "Konstytucja Rosji Radzieckiej",
+   "data": "10 lipca 1918 r.",
+   "lat": 55.7517,
+   "lng": 37.6178,
+   "symbol": "pioro",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Rosja Radziecka"
+   ],
+   "opis": "10 lipca 1918 r. V Ogólnorosyjski Zjazd Rad w Moskwie uchwalił pierwszą konstytucję Rosyjskiej Federacyjnej Socjalistycznej Republiki Radzieckiej. Kilka dni wcześniej obrady przerwał bunt lewicowych eserowców, których delegatów zatrzymano. Projekt przygotował Jakow Swierdłow, przewodniczący Centralnego Komitetu Wykonawczego. Ustawa ogłaszała dyktaturę proletariatu i najbiedniejszych chłopów oraz znosiła prywatną własność ziemi. Najwyższą władzą był Zjazd Rad, a między jego sesjami komitet liczący najwyżej 200 członków, który powoływał Radę Komisarzy Ludowych. Miasta wysyłały jednego delegata na 25 tys. wyborców, a gubernie jednego na 125 tys. mieszkańców, co dawało robotnikom przewagę nad wsią. Głosować mogły kobiety i mężczyźni od 18 lat, ale nie pracodawcy, kupcy, duchowni i dawni policjanci. Kościół oddzielono od państwa, a pracę uznano za obowiązek według hasła, że kto nie pracuje, ten nie je. Tekst wydrukowały 19 lipca „Izwiestija”, a zjazd nakazał nauczać go w szkołach. W praktyce rządziła partia bolszewicka, a jej zasady przejęła konstytucja Związku Radzieckiego, przyjęta w lipcu 1923 r.",
+   "opisZrodla": "1) [Konstytucja RFSRR z 10 lipca 1918 r. (tekst angielski), Marxists Internet Archive](https://www.marxists.org/history/ussr/government/constitution/1918/index.htm); 2) [FRUS, 1918, Russia, t. 1, dok. 579 (tekst konstytucji przesłany przez konsula D. C. Poole’a), Departament Stanu USA](https://history.state.gov/historicaldocuments/frus1918Russiav01/d579); 3) [V. Serge, Year One of the Russian Revolution, rozdz. 8: The July-August Crisis, Marxists Internet Archive (autor był działaczem bolszewickim)](https://www.marxists.org/archive/serge/1930/year-one/ch08.htm)",
+   "opisUwagi": "Pierwsze dwa źródła to dwa niezależnie ogłoszone przekłady tego samego tekstu."
+  },
+  {
+   "id": "zw52-3-4",
+   "typ": "znacznik",
+   "nr": "52.3.4",
+   "nazwa": "Pociąg Trockiego i dyscyplina w Armii Czerwonej",
+   "data": "sierpień 1918 r.",
+   "lat": 55.7733,
+   "lng": 48.6605,
+   "symbol": "rozkaz",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Rosja Radziecka"
+   ],
+   "opis": "8 sierpnia 1918 r. Lew Trocki, komisarz spraw wojskowych Rosji Radzieckiej, wyruszył z Moskwy pod Kazań pociągiem, z którego przez ponad dwa lata kierował Armią Czerwoną. Skład zestawiono w nocy po wieści o utracie miasta, gdy jednostki na Wołdze rozpadały się i uciekały. Załogę stanowili maszyniści, telegrafiści, stenografowie, drukarze i uzbrojona ochrona. W wagonach mieściły się sekretariat, drukarnia, telegraf, radiostacja, elektrownia, biblioteka, garaż i łaźnia, a skład ciągnęły dwa parowozy. Trocki żądał z pociągu butów, żywności i amunicji wprost od Moskwy, a jego dyktowane teksty drukowała gazeta „W drodze”. W wagonach działał też trybunał wojskowy z nieograniczonymi uprawnieniami wzdłuż linii kolejowej. Rozkaz spod Swijażska przewidywał, że za odwrót bez rozkazu zginie najpierw komisarz oddziału, a potem dowódca. 29 sierpnia z wyroku sądu polowego 5. Armii rozstrzelano dwudziestu dezerterów, wśród nich dowódców i komisarzy. Według notatki w jego pismach pociąg odbył 36 podróży i przejechał ponad 105 tys. km. Kary i zaopatrzenie pomogły utrzymać front, ale surowość Trockiego stała się potem zarzutem w sporach w partii.",
+   "opisZrodla": "1) [L. Trotsky, My Life, rozdz. 33–34, Charles Scribner’s Sons, 1930](https://www.marxists.org/archive/trotsky/1930/mylife/ch34.htm); 2) [T. Cliff, Trotsky: The Sword of the Revolution, rozdz. 6 „The Red Army Blooded”, Bookmarks, 1990](https://www.marxists.org/archive/cliff/works/1990/trotsky2/06-blooded.html); 3) [L. Trotsky, How the Revolution Armed, t. 1, rozdz. „The Fight for Kazan” z przypisami redakcji, Marxists Internet Archive](https://www.marxists.org/archive/trotsky/1918/military/ch33.htm)",
+   "opisUwagi": "Opis pociągu opiera się głównie na wspomnieniach samego Trockiego."
+  },
+  {
+   "id": "zw52-3-5",
+   "typ": "znacznik",
+   "nr": "52.3.5",
+   "nazwa": "Zamach na Lenina i zabójstwo Mojsieja Urickiego",
+   "data": "30 sierpnia 1918 r.",
+   "lat": 55.7248,
+   "lng": 37.6256,
+   "symbol": "zamach",
+   "kolor": "#69f0ae",
+   "panstwa": [
+    "Rosja Radziecka",
+    "Eserowcy"
+   ],
+   "opis": "30 sierpnia 1918 r. w Moskwie postrzelono Włodzimierza Lenina, przywódcę bolszewików, a w Piotrogrodzie zabito Mojsieja Urickiego, szefa miejscowej Czeki. Bolszewicy walczyli wtedy z Legionem Czechosłowackim na Wołdze i z eserowcami, których wykluczyli z władzy. W Piotrogrodzie strzelał student Leonid Kannegiser, który schronił się w budynku brytyjskim i tam go ujęto. Zeznał, że działał sam, a chciał pomścić rozstrzelanego przyjaciela. Wieczorem Lenin przemawiał w zakładach Michelsona i wychodził do samochodu bez ochrony. Padły trzy strzały, z których dwa ciężko raniły go w szyję i ramię, a jeden trafił stojącą obok kobietę. Zatrzymano Fanny Kaplan, dawną anarchistkę związaną z eserowcami, która przyznała się i odmówiła podania wspólników. 3 września rozstrzelano ją na Kremlu bez procesu, z polecenia Jakowa Swierdłowa. Na procesie w 1922 r. byli członkowie organizacji bojowej obciążyli kierownictwo eserowców, które od początku wypierało się udziału. Część historyków wątpi, czy strzelała Kaplan, a oba zamachy stały się powodem masowego terroru.",
+   "opisZrodla": "1) [V. Serge, Year One of the Russian Revolution, rozdz. 9: The Terror and the Will to Victory, Marxists Internet Archive (autor był działaczem bolszewickim)](https://www.marxists.org/archive/serge/1930/year-one/ch09.htm); 2) [Fanya Kaplan, EBSCO Research Starters](https://ebsco.com/research-starters/history/fanya-kaplan); 3) [D. Bird, artykuł o czerwonym terrorze, „Time”, 5 września 2018](https://time.com/5386789/red-terror-soviet-history); 4) [S. Mielgunow, Red Terror in Russia 1918–1923, 1924, przekład angielski (autor był przeciwnikiem bolszewików), rozdz. 1–2](https://archive.org/details/melgunov-s-p-red-terror-in-russia-1918-1923-1924)",
+   "opisUwagi": "V. Serge opisuje spisek grupy bojowej eserowców, S. Lyandres i R. Service uważają udział Kaplan za mało prawdopodobny."
+  },
+  {
+   "id": "zw52-3-6",
+   "typ": "znacznik",
+   "nr": "52.3.6",
+   "nazwa": "Dekret o czerwonym terrorze",
+   "data": "5 września 1918 r.",
+   "lat": 55.7517,
+   "lng": 37.6178,
+   "symbol": "masakra",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Rosja Radziecka"
+   ],
+   "opis": "5 września 1918 r. Rada Komisarzy Ludowych w Moskwie wydała dekret o czerwonym terrorze przeciw przeciwnikom władzy bolszewików. Egzekucje i branie zakładników trwały już od kilku dni, a prasa partyjna wzywała do masowego odwetu. Dekret upoważniał Czekę do rozstrzeliwania osób związanych ze spiskami białych i zamykania „wrogów klasowych” w obozach koncentracyjnych. Wykonywały go miejscowe komisje, które same wydawały i wykonywały wyroki bez sądu. Ofiarami padali oficerowie, urzędnicy carscy, duchowni, przedsiębiorcy i politycy, ale też chłopi oraz robotnicy. W Piotrogrodzie ogłoszono rozstrzelanie 512 osób, w Kronsztadzie około 500, a w Moskwie w dziesięć dni około sześćdziesięciu, w tym trzech byłych ministrów. Zgodnie z dekretem gazety drukowały nazwiska straconych, a przedstawiciele państw neutralnych złożyli protest. Kierowana przez Feliksa Dzierżyńskiego Czeka urosła do 37 tys. ludzi w styczniu 1919 r., a jej sprawców nie sądzono. Dane Czeki mówią o ponad 6 tys. egzekucji w drugiej połowie 1918 r., a prasa z tego okresu wskazuje na 10-15 tys. ofiar. Dekret uczynił z represji stałe narzędzie państwa, a za cały okres wojny szacunki wahają się od 12,7 tys. do ponad 50 tys. rozstrzelanych.",
+   "opisZrodla": "1) [Rada Komisarzy Ludowych, Resolution on Red Terror, 5 września 1918, w: Seventeen Moments in Soviet History, Michigan State University](https://soviethistory.msu.edu/1917/state-security/state-security-texts/resolution-on-red-terror/); 2) [V. Serge, Year One of the Russian Revolution, rozdz. 9: The Terror and the Will to Victory, Marxists Internet Archive (autor był działaczem bolszewickim)](https://www.marxists.org/archive/serge/1930/year-one/ch09.htm); 3) [D. Bird, artykuł o czerwonym terrorze, „Time”, 5 września 2018](https://time.com/5386789/red-terror-soviet-history); 4) [S. Mielgunow, Red Terror in Russia 1918–1923, 1924, przekład angielski (autor był przeciwnikiem bolszewików), rozdz. 1–6](https://archive.org/details/melgunov-s-p-red-terror-in-russia-1918-1923-1924); 5) [W. Dornik, G. Kasianov, H. Leidinger, P. Lieb, A. Miller, B. Musial, V. Rasevych, The Emergence of Ukraine: Self-Determination, Occupation, and War in Ukraine, 1917–1922, Canadian Institute of Ukrainian Studies Press, 2015, s. 26](https://library.oapen.org/handle/20.500.12657/32934); 6) [Papers Relating to the Foreign Relations of the United States, 1918, Russia, t. 1, Departament Stanu USA, 1931](https://archive.org/details/ForeignRelations1918Russia1)",
+   "opisUwagi": "Serge, działacz bolszewicki, uznawał dane Czeki za zaniżone, a W. H. Chamberlin przyjmował 50 tys. ofiar. Emigracyjne szacunki 1,7 mln ofiar sam S. Mielgunow uważał za niesprawdzone."
+  },
+  {
+   "id": "zw52-3-8",
+   "typ": "znacznik",
+   "nr": "52.3.8",
+   "nazwa": "Dyrektywa o „rozkozaczeniu”",
+   "data": "24 stycznia 1919 r.",
+   "lat": 49.6308,
+   "lng": 41.7252,
+   "symbol": "masakra",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Rosja Radziecka"
+   ],
+   "opis": "24 stycznia 1919 r. Biuro Organizacyjne Komitetu Centralnego partii bolszewickiej wydało w Moskwie tajną dyrektywę o represjach wobec Kozaków, zwaną dyrektywą o „rozkozaczeniu”. Front Armii Dońskiej gen. Piotra Krasnowa właśnie się załamał, a Armia Czerwona zajmowała północ obwodu. Nazwisko autora nie jest znane, choć dokument wiąże się z Jakowem Swierdłowem, który kierował Biurem. Wykonywały go trybunały, Czeka i Biuro Dońskie partii, w którym ważną rolę odgrywał Siergiej Syrcow. Represje miały objąć wszystkich Kozaków, którzy brali udział w walce z władzą radziecką. W obwodzie górnodońskim rozstrzelano na początku 1919 r. około 600 osób, a władzę miejscowi komuniści opierali na przybyszach spoza kozaczyzny. W marcu wybuchło powstanie z ośrodkiem w stanicy Wieszeńskiej, a około 15 tys. Kozaków stanęło na tyłach 9. Armii. Partia wstrzymała dyrektywę 16 marca, ale nikt nie odpowiedział za nią przed sądem, a represje wróciły w 1920 r. Komisja Denikina szacowała liczbę zabitych Kozaków na Donie na 3500, a współczesne szacunki idące w miliony historycy uważają za bezpodstawne. Wybuch buntu na tyłach pomógł Denikinowi przejść wiosną do ofensywy, a część badaczy nazywa tę politykę ludobójstwem.",
+   "opisZrodla": "1) [A. Skorik, Raskazacziwanije: katiegorialno-poniatijnyj i piersonificyrowannyj istoriczeskij diskurs, „Gumanitarnyje i juridiczeskije issledowanija”, t. 9, nr 3, 2022, s. 437–447](https://humanitieslaw.ncfu.ru/jour/article/download/1187/1154); 2) [A. Aleksandrow, artykuł o autorze dyrektywy o rozkozaczeniu (rozmowy z W. Trutem i I. Ratkowskim), NEWS.ru, 24 stycznia 2022](https://news.ru/society/avtor-prikaza-o-raskazachivanii-do-sih-por-neizvesten); 3) [A. Sumpf, Russian Civil War, 1914-1918-online, Freie Universität Berlin, 2014](https://encyclopedia.1914-1918-online.net/article/russian-civil-war/?format=pdf); 4) [N. E. Kakurin, Kak srażałas rewolucija, t. 1, Moskwa–Leningrad (Gosizdat), 1925, rozdz. o powstaniach na tyłach](https://archive.org/details/kakurin-n.-e.-kak-srazhalas-revoljuciya.-t.-i)",
+   "opisUwagi": "Liczba 3500 ofiar pochodzi od strony białej. Historyk W. Trut twierdzi, że dyrektywy nigdy formalnie nie odwołano."
+  },
+  {
+   "id": "zw52-3-7",
+   "typ": "znacznik",
+   "nr": "52.3.7",
+   "nazwa": "Biały terror na południu i na Syberii",
+   "data": "1918-1920",
+   "lat": 56.0374,
+   "lng": 92.9314,
+   "symbol": "masakra",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Biali"
+   ],
+   "opis": "W latach 1918-1920 oddziały białych na południu Rosji i na Syberii mordowały jeńców, zwolenników bolszewików, chłopów i Żydów. Biali walczyli na obszarach, gdzie część ludności była im wroga, a komuniści i Żydzi uchodzili w ich propagandzie za jednego przeciwnika. Na Syberii gen. Siergiej Rozanow, podwładny adm. Aleksandra Kołczaka, 27 marca 1919 r. kazał rozstrzeliwać co dziesiątego mieszkańca wsi, która nie wyda przywódców partyzantki. Osady stawiające opór miano spalić, a dorosłych mężczyzn zabić. Na Dalekim Wschodzie ludzi więzili i zabijali żołnierze atamanów Grigorija Siemionowa i Kałmykowa. Na północnym Kaukazie Armia Ochotnicza rozstrzeliwała oficerów służących wcześniej w Armii Czerwonej, a oddział gen. Wiktora Pokrowskiego zabił w Majkopie według V. Serge'a około 4 tys. ludzi. We wrześniu 1919 r. w Fastowie pod Kijowem oddziały gen. Antona Denikina zabiły według radzieckiego badacza około 1800 Żydów. Denikin przyznał w pamiętnikach, że jego żołnierze nieraz rozstrzeliwali wziętych do niewoli, lecz uważał bolszewików za okrutniejszych. W pogromach wszystkich stron zginęło w Rosji i na Ukrainie od 50 do 200 tys. Żydów, a ogólnej liczby ofiar białych nikt nie ustalił. W odróżnieniu od czerwonego terroru nie prowadził ich jeden urząd, ale przemoc odpychała chłopów i osłabiała zaplecze białych.",
+   "opisZrodla": "1) [W. S. Graves, America’s Siberian Adventure 1918–1920, 1931, wspomnienia dowódcy wojsk USA](https://archive.org/details/americas-siberian-adventure-1918-20); 2) [W. Dornik, G. Kasianov, H. Leidinger, P. Lieb, A. Miller, B. Musial, V. Rasevych, The Emergence of Ukraine: Self-Determination, Occupation, and War in Ukraine, 1917–1922, Canadian Institute of Ukrainian Studies Press, 2015, s. 23](https://library.oapen.org/handle/20.500.12657/32934); 3) [A. I. Denikin, Oczerki russkoj smuty, t. 4: Woorużonnyje siły Juga Rossii, Berlin (Słowo), 1925, s. 90–93](https://archive.org/details/ocherkirusskosmu04deniuoft); 4) [Z. Ostrowski, Jewriejskije pogromy 1918–1921, Moskwa, 1926](https://archive.org/details/1918-1921-1926); 5) [V. Serge, Year One of the Russian Revolution, rozdz. 9: The Terror and the Will to Victory, Marxists Internet Archive (autor był działaczem bolszewickim)](https://www.marxists.org/archive/serge/1930/year-one/ch09.htm)",
+   "opisUwagi": "Liczby z Majkopu i Fastowa podali autorzy ze strony radzieckiej. Gen. Graves twierdził, że we wschodniej Syberii przeciwnicy bolszewików zabili sto razy więcej ludzi niż bolszewicy."
+  },
+  {
+   "id": "zw52-3-9",
+   "typ": "znacznik",
+   "nr": "52.3.9",
+   "nazwa": "Głód i wyludnienie Piotrogrodu i Moskwy",
+   "data": "1918-1920",
+   "lat": 59.9386,
+   "lng": 30.3141,
+   "symbol": "zboze",
+   "kolor": "#ffab40",
+   "panstwa": [
+    "Rosja Radziecka"
+   ],
+   "opis": "W latach 1918-1920 Piotrogród i Moskwa straciły z powodu głodu, chłodu i chorób znaczną część mieszkańców. W 1917 r. pierwsze z tych miast liczyło około 2,4 mln ludzi, a drugie około 2 mln. Wojna odcięła je od zboża z Ukrainy, Powołża i Syberii oraz od węgla i ropy, a kolej ledwie działała. Władze zmusiły chłopów do dostaw, a we wrześniu 1918 r. Moskwa podzieliła mieszkańców na cztery kategorie kartek w stosunku 4:3:2:1. Wiosną 1918 r. robotnicy dostawali 100-200 gramów chleba dziennie, a w najgorszym okresie dwie uncje co drugi dzień. Wiosną 1919 r. robotnik w Piotrogrodzie zjadał poniżej 1600 kalorii na dobę, około połowy dawnej normy. Ludzie wyjeżdżali na wieś, kupowali jedzenie u nielegalnych handlarzy, a ponad 300 tys. moskwian powołano do wojska. W Moskwie między 1917 a 1920 r. urodziło się około 110 tys. osób, zmarło 200 tys., a wyjechało około 900 tys. W sierpniu 1920 r. w Piotrogrodzie zostało 574-700 tys. mieszkańców, a w Moskwie około miliona. Najszybciej ubywało metalowców, na których bolszewicy opierali swoją władzę, a miasta zaczęły się zaludniać dopiero po wojnie.",
+   "opisZrodla": "1) [D. Koenker, Urbanization and Deurbanization in the Russian Revolution and Civil War, „The Journal of Modern History”, t. 57, nr 3, 1985, s. 424–450](https://sites.bu.edu/revolutionaryrussia/files/2013/09/Urbanization-and-Deurbanization.pdf); 2) [T. Cliff, Lenin, t. 3: Revolution Besieged, rozdz. 7 „War Communism”, Bookmarks, 1978](https://www.marxists.org/archive/cliff/works/1978/lenin3/ch07.html); 3) [M. Harrison, A. Markevich, Russia’s Home Front, 1914–1922: The Economy, University of Warwick, 2012](https://warwick.ac.uk/markharrison/public/rgwr_postprint.pdf); 4) [V. Serge, Year One of the Russian Revolution, rozdz. 7: The Famine and the Czechoslovak Intervention, Marxists Internet Archive (autor był działaczem bolszewickim)](https://www.marxists.org/archive/serge/1930/year-one/ch07.htm)",
+   "opisUwagi": "Ludność Piotrogrodu w 1920 r. T. Cliff podaje jako 574 tys., a D. Koenker jako około 700 tys."
+  },
+  {
+   "id": "zw52-3-10",
+   "typ": "znacznik",
+   "nr": "52.3.10",
+   "nazwa": "Epidemia tyfusu",
+   "data": "1918-1922",
+   "lat": 47.22,
+   "lng": 39.7077,
+   "symbol": "szpital",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Wszystkie strony wojny domowej"
+   ],
+   "opis": "W latach 1918-1922 przez Rosję, Ukrainę i Syberię przeszła epidemia tyfusu plamistego, jedna z największych w historii. Choroba występowała tam od dawna, a do 1917 r. notowano jej najwyżej około 100 tys. przypadków rocznie. Przenosiły ją wszy, którym sprzyjały głód, brak mydła i opału, tłok na dworcach oraz marsze armii i uchodźców. W 1919 r. zapisano ponad 2 mln zachorowań, a w następnym roku ponad 3 mln. Zarazę roznosiła kolej, a szczególnie ciężko ucierpiały Powołże, Kaukaz Północny, Ukraina i zachodnia Syberia. W grudniu 1919 r. w okolicach Rostowa nad Donem było około 1,5 mln uchodźców, a na Syberii marły tysiące ludzi z cofającej się armii adm. Aleksandra Kołczaka. Władze radzieckie urządziły około 250 tys. łóżek i 300 stacji odkażania, a Włodzimierz Lenin ostrzegł w grudniu 1919 r., że albo wszy pokonają socjalizm, albo socjalizm wszy. Zmarło 2-3 mln osób, wśród nich co najmniej 100 tys. żołnierzy Armii Czerwonej i 800 z 4 tys. zakażonych lekarzy. Epidemiolog Lew Tarasiewicz ocenił liczbę chorych na 25-30 mln, choć urzędy zapisały około 7 mln. Tyfus zabił prawdopodobnie więcej ludzi niż walki, a wygasł dopiero po klęsce głodu z lat 1921-1922.",
+   "opisZrodla": "1) [K. D. Patterson, Typhus and its Control in Russia, 1870–1940, „Medical History”, t. 37, 1993, s. 361–381, s. 361–381](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S0025727300058725); 2) [T. Cliff, Lenin, t. 3: Revolution Besieged, rozdz. 7 „War Communism”, Bookmarks, 1978](https://www.marxists.org/archive/cliff/works/1978/lenin3/ch07.html); 3) [Specter of Epidemic Typhus, „Emerging Infectious Diseases” (CDC), t. 29, nr 4, 2023](https://wwwnc.cdc.gov/eid/article/29/4/ac-2904_article)",
+   "opisUwagi": "Dla lat 1918-1920 T. Cliff podaje za F. Lorimerem 1,6 mln zgonów. K. D. Patterson przyjmuje 2-3 mln zgonów do 1922 r."
+  }
+ ],
+ "kroki": [
+  {
+   "typ": "kamera",
+   "srodek": [
+    50.5,
+    46.9
+   ],
+   "zoom": 5.4,
+   "lot": 0,
+   "kalendarz": false
+  },
+  {
+   "typ": "plansza",
+   "styl": "czolowka",
+   "autor": "Zimna wojna · Rosja · rozdział 8",
+   "tytul": "Wybuch wojny domowej",
+   "podtytul": "",
+   "tekst": "Przeciw bolszewikom występują generałowie, Kozacy, socjaliści i czechosłowaccy żołnierze. Obie strony sięgają po terror.",
+   "rozdzial": "Wstęp",
+   "kalendarz": false,
+   "wazna": true,
+   "en": {
+    "autor": "Cold War · Russia · chapter 8",
+    "tytul": "The Civil War Breaks Out",
+    "podtytul": "",
+    "tekst": "Generals, Cossacks, socialists and Czechoslovak soldiers turn against the Bolsheviks. Both sides resort to terror.",
+    "rozdzial": "Introduction"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "wwi-rumunia-1918",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "wwi-ober-ost2-1918",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "tur-konstantynopol-1918",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "rosja-polnoc-1918",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "rosja-wschod-1918",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "dodekanez-okupacja-1918",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Don, Kubań i Ukraina",
+   "podtytul": "listopad 1917 – listopad 1918",
+   "tekst": "Na południu rodzi się armia białych. Jest mała, ale doświadczona.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "bitwa",
+   "en": {
+    "tytul": "The Don, the Kuban and Ukraine",
+    "podtytul": "November 1917 – November 1918",
+    "tekst": "In the south the army of the Whites is born. It is small but experienced."
+   }
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    47.5,
+    39.2
+   ],
+   "zoom": 6.5,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw52-1-1",
+   "tekst": "W Nowoczerkasku oficerowie tworzą Armię Ochotniczą. Dowodzi nią gen. Korniłow.",
+   "kalendarz": "listopad 1917 – styczeń 1918",
+   "zoom": 6.5,
+   "portret": "media/portret-os-lawr-kornilow.jpg",
+   "portretPodpis": "Ławr Korniłow, gen., dowódca Armii Ochotniczej",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Kornilov1916.jpeg",
+   "front": false,
+   "en": {
+    "tytul": "The Volunteer Army is formed in Novocherkassk",
+    "tekst": "In Novocherkassk officers form the Volunteer Army. Gen. Kornilov commands it.",
+    "portretPodpis": "Lavr Kornilov, general, commander of the Volunteer Army",
+    "licznik": {
+     "przed": "about",
+     "opis": "men in early January 1918"
+    }
+   },
+   "snieg": true,
+   "licznik": {
+    "przed": "ok.",
+    "do": 2000,
+    "opis": "ludzi na początku stycznia 1918 r."
+   },
+   "ostrzal": "artyleria"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw52-1-2",
+   "tekst": "Po tygodniu walk Kozacy i ochotnicy odbierają Rostów Czerwonej Gwardii.",
+   "kalendarz": "9–15 grudnia 1917",
+   "zoom": 6.5,
+   "ostrzal": "artyleria",
+   "en": {
+    "tytul": "The first fighting for Rostov",
+    "tekst": "After a week of fighting Cossacks and volunteers take Rostov from the Red Guard."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw52-1-3",
+   "tekst": "Kolumny czerwonych jadą koleją na Don. 23 lutego Siwers zajmuje Rostów.",
+   "kalendarz": "styczeń – luty 1918",
+   "zoom": 6.7,
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "8 lutego 1918",
+     "miejsce": "Lichaja",
+     "gdzie": [
+      48.152,
+      40.179
+     ]
+    },
+    {
+     "data": "8 lutego 1918",
+     "miejsce": "Taganrog",
+     "gdzie": [
+      47.236,
+      38.905
+     ]
+    },
+    {
+     "data": "23 lutego 1918",
+     "miejsce": "Rostów nad Donem",
+     "gdzie": [
+      47.22,
+      39.708
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "Bolshevik units → Rostov and Novocherkassk",
+    "tekst": "Red columns travel by rail to the Don. On 23 February Sivers takes Rostov.",
+    "daty": [
+     {
+      "miejsce": "Likhaya"
+     },
+     {
+      "miejsce": "Taganrog"
+     },
+     {
+      "miejsce": "Rostov-on-Don"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw52-1-4",
+   "tekst": "Około 500 studentów i junkrów przez pięć godzin broni stacji Kruty.",
+   "kalendarz": "29 stycznia 1918",
+   "zoom": 6.5,
+   "en": {
+    "tytul": "The Battle of Kruty",
+    "tekst": "About 500 students and cadets defend Kruty station for five hours.",
+    "notatka": "The Battle of Kruty is an important symbol in Ukraine. Compare it with the Lwów Eaglets."
+   },
+   "notatka": "Bitwa pod Krutami jest ważnym symbolem na Ukrainie. Porównaj ją z Orlętami Lwowskimi.",
+   "odglosy": "front"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw52-1-5",
+   "tekst": "Po czterech dniach ostrzału wojska Murawjowa zajmują Kijów. Zaczynają się rozstrzeliwania.",
+   "kalendarz": "5–8 lutego 1918",
+   "zoom": 6.5,
+   "portret": "media/portret-os-michail-murawjow.jpg",
+   "portretPodpis": "Michaił Murawjow, dowódca wojsk radzieckich",
+   "portretZrodlo": "н. · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:%D0%9C%D1%83%D1%80%D0%B0%D0%B2%D0%B9%D0%BE%D0%B2_%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE_%D0%90%D1%80%D1%82%D0%B5%D0%BC%D0%BE%D0%B2%D0%B8%D1%87.jpg",
+   "en": {
+    "tytul": "Muravyov's troops capture Kyiv",
+    "tekst": "After four days of shelling Muravyov's troops take Kyiv. Shootings begin.",
+    "portretPodpis": "Mikhail Muravyov, commander of the Soviet troops"
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Dowódcy",
+   "podtytul": "1918 r.",
+   "kolumny": [
+    {
+     "nazwa": "Biali i ich sojusznicy",
+     "flaga": "ru",
+     "wiersze": [
+      "Armia Ochotnicza | Ławr Korniłow, potem Anton Denikin",
+      "Kozacy dońscy | Piotr Krasnow",
+      "Armia Ludowa w Samarze | Władimir Kappel",
+      "Czechosłowacy | Radola Gajda, Stanislav Čeček",
+      "Najwyższy Rządca | Aleksandr Kołczak"
+     ]
+    },
+    {
+     "nazwa": "Armia Czerwona",
+     "flaga": "",
+     "wiersze": [
+      "Komisarz do spraw wojskowych | Lew Trocki",
+      "Naczelny dowódca | Jukums Vācietis",
+      "Pod Kazaniem | Fiodor Raskolnikow"
+     ]
+    }
+   ],
+   "zrodlo": "Wikipedia, składy dowództw w hasłach o bitwach i armiach",
+   "kalendarz": false,
+   "wazna": true,
+   "en": {
+    "tytul": "Commanders",
+    "podtytul": "1918",
+    "zrodlo": "Wikipedia, commanders listed in the articles on the battles and armies",
+    "kolumny": [
+     {
+      "nazwa": "The Whites and their allies",
+      "wiersze": [
+       "Volunteer Army | Lavr Kornilov, then Anton Denikin",
+       "Don Cossacks | Pyotr Krasnov",
+       "People's Army in Samara | Vladimir Kappel",
+       "Czechoslovaks | Radola Gajda, Stanislav Čeček",
+       "Supreme Ruler | Alexander Kolchak"
+      ]
+     },
+     {
+      "nazwa": "Red Army",
+      "wiersze": [
+       "Commissar for military affairs | Leon Trotsky",
+       "Commander-in-chief | Jukums Vācietis",
+       "At Kazan | Fyodor Raskolnikov"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw52-1-6",
+   "tekst": "3423 ludzi wychodzi z Rostowa. W 80 dni armia pokona około 1400 km.",
+   "kalendarz": "22 lutego – 13 maja 1918",
+   "zoom": 6.5,
+   "wazna": true,
+   "licznik": {
+    "do": 3423,
+    "opis": "ludzi wychodzi z Rostowa"
+   },
+   "en": {
+    "tytul": "The Whites' Ice March",
+    "tekst": "3,423 people leave Rostov. In 80 days the army will cover about 1,400 km.",
+    "licznik": {
+     "opis": "people leave Rostov"
+    }
+   },
+   "odglosy": "wiatr"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Volunteer_Army_recruitment_poster.jpg?width=1280",
+   "tytul": "Plakat werbunkowy Armii Ochotniczej",
+   "podpis": "Materiał propagandowy białych, 1919 r. Matka mówi do syna: „Idź i ratuj ojczyznę”.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Volunteer_Army_recruitment_poster.jpg",
+   "en": {
+    "tytul": "A recruiting poster of the Volunteer Army",
+    "podpis": "White propaganda material, 1919. A mother says to her son: “Go and save the homeland.”"
+   }
+  },
+  {
+   "typ": "porownanie",
+   "zrodlo": "reczne",
+   "tytul": "Marsz Lodowy",
+   "podtytul": "luty – maj 1918 r.",
+   "strony": [
+    {
+     "nazwa": "Armia Ochotnicza",
+     "kolor": "#4a90e2"
+    },
+    {
+     "nazwa": "Czerwoni",
+     "kolor": "#e5534b"
+    }
+   ],
+   "wiersze": [
+    {
+     "nazwa": "Żołnierze",
+     "a": "6 000",
+     "b": "24 000",
+     "jednostka": ""
+    }
+   ],
+   "zrodloOpis": "Wikipedia, „Ice March”; dla Czerwonych najniższy szacunek",
+   "czas": 10,
+   "kalendarz": false,
+   "en": {
+    "tytul": "The Ice March",
+    "strony": [
+     {
+      "nazwa": "Volunteer Army"
+     },
+     {
+      "nazwa": "The Reds"
+     }
+    ],
+    "wiersze": [
+     {
+      "nazwa": "Soldiers"
+     }
+    ],
+    "zrodloOpis": "Wikipedia, “Ice March”; lowest estimate for the Reds",
+    "podtytul": "February – May 1918"
+   }
+  },
+  {
+   "typ": "komentarz",
+   "autor": "Peter Kenez",
+   "funkcja": "historyk Rosji",
+   "tekst": "Połączeni bezgraniczną nienawiścią do wroga, żołnierze dokonywali cudów wojennego rzemiosła.",
+   "zrodlo": "za: Wikipedia, „Ice March”; tłumaczenie własne",
+   "kalendarz": false,
+   "en": {
+    "autor": "Peter Kenez",
+    "funkcja": "historian of Russia",
+    "tekst": "United by a boundless hatred of the enemy, the soldiers performed miracles of military accomplishment.",
+    "zrodlo": "quoted in Wikipedia, “Ice March”"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw52-1-6a",
+   "tekst": "Armia Ochotnicza idzie przez deszcz, śnieg i mróz. Celem jest Jekaterynodar.",
+   "kalendarz": "22 lutego – 9 kwietnia 1918",
+   "zoom": 7.4,
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "17 marca 1918",
+     "miejsce": "Korenowska",
+     "gdzie": [
+      45.467,
+      39.449
+     ]
+    },
+    {
+     "data": "28 marca 1918",
+     "miejsce": "Nowodmitrijewska",
+     "gdzie": [
+      44.833,
+      38.879
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "The Volunteer Army → from Rostov to the Kuban",
+    "tekst": "The Volunteer Army marches through rain, snow and frost. Its goal is Yekaterinodar.",
+    "daty": [
+     {
+      "miejsce": "Korenovskaya"
+     },
+     {
+      "miejsce": "Novodmitriyevskaya"
+     }
+    ]
+   },
+   "kamera": "sledz",
+   "odglosy": "wiatr"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw52-1-6b",
+   "tekst": "O 7.30 pocisk trafia w sztab. Ginie gen. Korniłow, biali odstępują od miasta.",
+   "kalendarz": "9–13 kwietnia 1918",
+   "zoom": 6.5,
+   "en": {
+    "tytul": "The assault on Yekaterinodar and the death of Gen. Kornilov",
+    "tekst": "At 7.30 a.m. a shell hits the headquarters. Gen. Kornilov is killed, and the Whites give up the city."
+   },
+   "efekt": "wybuch",
+   "muzyka": "zalobna",
+   "okrazenie": {
+    "promien": 60
+   },
+   "kamera": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw52-1-7",
+   "tekst": "Lew Trocki zostaje komisarzem spraw wojskowych. Do armii bierze carskich oficerów.",
+   "kalendarz": "13 marca 1918",
+   "kamera": true,
+   "zoom": 5,
+   "portret": "media/portret-os-lew-trocki.jpg",
+   "portretPodpis": "Lew Trocki, komisarz ludowy spraw wojskowych",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Leon_Trotsky_(3x4_cropped).jpg",
+   "en": {
+    "tytul": "Trotsky becomes commissar for military affairs",
+    "tekst": "Leon Trotsky becomes commissar for military affairs. He takes the Tsar's officers into the army.",
+    "portretPodpis": "Leon Trotsky, people's commissar for military affairs"
+   },
+   "snieg": false,
+   "muzyka": "bitwa"
+  },
+  {
+   "typ": "film",
+   "plik": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4a/1918._%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD_%D0%B8_%D0%A2%D1%80%D0%BE%D1%86%D0%BA%D0%B8%D0%B9._%D0%9A%D0%B8%D0%BD%D0%BE%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%BA%D0%B0..ogv/1918._%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD_%D0%B8_%D0%A2%D1%80%D0%BE%D1%86%D0%BA%D0%B8%D0%B9._%D0%9A%D0%B8%D0%BD%D0%BE%D1%85%D1%80%D0%BE%D0%BD%D0%B8%D0%BA%D0%B0..ogv.480p.vp9.webm",
+   "od": 14.5,
+   "do": 50,
+   "tytul": "Trocki przyjmuje defiladę",
+   "podpis": "Napis w filmie: „Komisarz ludowy do spraw wojskowych L. Trocki przyjmuje defiladę”.",
+   "zrodlo": "kronika filmowa z epoki · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:1918._Ленин_и_Троцкий._Кинохроника..ogv",
+   "dzwiek": false,
+   "en": {
+    "tytul": "Trotsky reviews a parade",
+    "podpis": "The caption in the film reads: “People’s Commissar for Military Affairs L. Trotsky reviews a parade”.",
+    "zrodlo": "kronika filmowa z epoki · Wikimedia Commons, public domain"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw52-1-8",
+   "tekst": "Kozacy dońscy wybierają gen. Krasnowa na atamana. Broń da mu cesarz Niemiec.",
+   "kalendarz": "16 maja 1918",
+   "zoom": 5.1,
+   "portret": "media/portret-os-piotr-krasnow.jpg",
+   "portretPodpis": "Piotr Krasnow, gen., ataman Kozaków dońskich",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:KomandovanieDobrarmii-2.jpg",
+   "en": {
+    "tytul": "Pyotr Krasnov becomes ataman of the Don",
+    "tekst": "The Don Cossacks elect Gen. Krasnov as ataman. The German emperor will give him weapons.",
+    "portretPodpis": "Pyotr Krasnov, general, ataman of the Don Cossacks"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw52-1-9",
+   "tekst": "Armia Denikina rusza na Kubań. W sierpniu zajmuje Jekaterynodar i Noworosyjsk.",
+   "kalendarz": "23 czerwca 1918",
+   "kamera": true,
+   "zoom": 6.5,
+   "zeton": "helm",
+   "portret": "media/portret-os-anton-denikin.png",
+   "portretPodpis": "Anton Denikin, gen., dowódca Armii Ochotniczej",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Denikin1.PNG",
+   "en": {
+    "tytul": "The Volunteer Army → the Second Kuban Campaign",
+    "tekst": "Denikin's army advances into the Kuban. In August it takes Yekaterinodar and Novorossiysk.",
+    "portretPodpis": "Anton Denikin, general, commander of the Volunteer Army"
+   },
+   "odglosy": "front"
+  },
+  {
+   "typ": "plansza",
+   "styl": "biogram",
+   "tytul": "Anton Denikin",
+   "lata": "1872–1947",
+   "podtytul": "generał, dowódca białych na południu Rosji",
+   "tekst": "W I wojnie światowej dowodził „Żelazną Brygadą”. Współtworzył Armię Ochotniczą i objął ją po śmierci Korniłowa. W 1920 r. oddał dowództwo Wranglowi i wyjechał z Rosji.",
+   "plik": "media/portret-os-anton-denikin.png",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "kalendarz": false,
+   "en": {
+    "tytul": "Anton Denikin",
+    "lata": "1872–1947",
+    "podtytul": "general, commander of the Whites in southern Russia",
+    "tekst": "In the First World War he led the “Iron Brigade”. He co-founded the Volunteer Army and took it over after Kornilov's death. In 1920 he handed command to Wrangel and left Russia."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw52-1-10",
+   "tekst": "Kozacy Krasnowa szturmują Carycyn. Obroną dowodzi Woroszyłow, a w radzie zasiada Stalin.",
+   "kalendarz": "lipiec 1918",
+   "zoom": 6.5,
+   "wazna": true,
+   "efekt": "ostrzal",
+   "portret": "media/portret-os-klimient-woroszylow.jpg",
+   "portretPodpis": "Kliment Woroszyłow, dowódca 10. Armii (zdjęcie późniejsze, 1961 r.)",
+   "portretZrodlo": "Anefo · Wikimedia Commons, CC0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Russische_oud_president_Worosjilow_uit_de_gratie,_Bestanddeelnr_913-1533_(cropped)_(c).jpg",
+   "en": {
+    "tytul": "The fight for Tsaritsyn",
+    "tekst": "Krasnov's Cossacks storm Tsaritsyn. Voroshilov commands the defence, and Stalin sits on the council.",
+    "portretPodpis": "Kliment Woroszyłow, commander of the 10th Army (later photograph, 1961)"
+   },
+   "okrazenie": {
+    "promien": 20
+   },
+   "rzeki": [
+    "Wołga"
+   ]
+  },
+  {
+   "typ": "wyczysc",
+   "zostawObszary": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Wołga, Ural i Syberia",
+   "podtytul": "maj – grudzień 1918",
+   "tekst": "Kilkadziesiąt tysięcy Czechosłowaków zajmuje kolej przez całą Syberię.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "natarcie",
+   "en": {
+    "tytul": "The Volga, the Urals and Siberia",
+    "podtytul": "May – December 1918",
+    "tekst": "Tens of thousands of Czechoslovaks seize the railway across all of Siberia."
+   }
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    55,
+    59.2
+   ],
+   "zoom": 5.7,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw52-2-1",
+   "tekst": "Legion Czechosłowacki odmawia oddania broni i zajmuje miasta wzdłuż kolei.",
+   "kalendarz": "14 maja 1918",
+   "zoom": 6.4,
+   "wazna": true,
+   "front": true,
+   "en": {
+    "tytul": "The revolt of the Czechoslovak Legion",
+    "tekst": "The Czechoslovak Legion refuses to give up its weapons and seizes towns along the railway.",
+    "licznik": {
+     "przed": "up to",
+     "opis": "soldiers in the corps"
+    }
+   },
+   "licznik": {
+    "przed": "do",
+    "do": 50000,
+    "opis": "żołnierzy liczy korpus"
+   }
+  },
+  {
+   "typ": "pytanie",
+   "pytanie": "Dlaczego 40-tysięczny legion może zająć prawie całą Syberię?",
+   "odpowiedzi": [
+    "Ma tysiące samolotów",
+    "Trzyma pociągi i stacje na jedynej kolei",
+    "Bolszewicy oddają mu władzę"
+   ],
+   "poprawna": 1,
+   "wyjasnienie": "Rosja na wschód od Wołgi to jedna linia torów. Kto ma stacje, ten ma miasta.",
+   "kalendarz": false,
+   "en": {
+    "pytanie": "How can a legion of 40,000 men seize almost all of Siberia?",
+    "odpowiedzi": [
+     "It has thousands of aircraft",
+     "It holds the trains and stations on the only railway",
+     "The Bolsheviks give it power"
+    ],
+    "wyjasnienie": "East of the Volga Russia is a single railway line. Whoever has the stations has the towns."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw52-2-1a",
+   "tekst": "Legioniści jadą pociągami od Wołgi po Pacyfik i zajmują stację za stacją.",
+   "kalendarz": "maj 1918",
+   "kamera": "sledz",
+   "zoom": 3.5,
+   "daty": [
+    {
+     "data": "30 maja 1918",
+     "miejsce": "Syzrań",
+     "gdzie": [
+      53.159,
+      48.468
+     ]
+    },
+    {
+     "data": "8 czerwca 1918",
+     "miejsce": "Samara",
+     "gdzie": [
+      53.208,
+      50.136
+     ]
+    },
+    {
+     "data": "5 lipca 1918",
+     "miejsce": "Ufa",
+     "gdzie": [
+      54.743,
+      55.968
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "The Czechoslovaks → along the Trans-Siberian Railway",
+    "tekst": "The legionaries travel by train from the Volga to the Pacific, taking station after station.",
+    "daty": [
+     {
+      "miejsce": "Syzran"
+     },
+     {
+      "miejsce": "Samara"
+     },
+     {
+      "miejsce": "Ufa"
+     }
+    ]
+   },
+   "efekt": "pociag"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Traintop1.jpg?width=1280",
+   "tytul": "Pociąg Korpusu Czechosłowackiego",
+   "podpis": "Karabiny maszynowe na dachach wagonów, 1918 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Traintop1.jpg",
+   "en": {
+    "tytul": "A train of the Czechoslovak Legion",
+    "podpis": "Machine guns on the roofs of the wagons, 1918."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw52-2-2",
+   "tekst": "Eserowcy ogłaszają w Samarze rząd Konstytuanty. Miasto zdobyli dla nich Czechosłowacy.",
+   "kalendarz": "8 czerwca 1918",
+   "kamera": true,
+   "zoom": 5,
+   "en": {
+    "tytul": "Komuch takes power in Samara",
+    "tekst": "In Samara the Socialist Revolutionaries proclaim a government of the Constituent Assembly. The Czechoslovaks took the city for them."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw52-2-3",
+   "tekst": "W ambasadzie w Moskwie ginie ambasador Niemiec. Bunt lewicowych eserowców upada po dobie.",
+   "kalendarz": "6–7 lipca 1918",
+   "kamera": true,
+   "zoom": 6.4,
+   "portret": "media/portret-os-wilhelm-von-mirbach-harff.png",
+   "portretPodpis": "Wilhelm von Mirbach, ambasador Niemiec",
+   "portretZrodlo": "Atelier Alice Matzdorf · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Wilhelm_von_Mirbach-Harff_(c._1918).png",
+   "en": {
+    "tytul": "The Left SR uprising and the murder of Ambassador Mirbach",
+    "tekst": "The German ambassador is killed in his embassy in Moscow. The Left SR revolt collapses within a day.",
+    "portretPodpis": "Wilhelm von Mirbach, German ambassador"
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/5-%D1%8B%D0%B9_%D0%A1%D1%8A%D0%B5%D0%B7%D0%B4_%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D0%BE%D0%B2._%D0%98%D1%8E%D0%BB%D1%8C_1918.JPG?width=1280",
+   "tytul": "Strzelcy łotewscy przed Teatrem Bolszoj",
+   "podpis": "Pilnują V Zjazdu Rad w Moskwie, lipiec 1918 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:5-%D1%8B%D0%B9_%D0%A1%D1%8A%D0%B5%D0%B7%D0%B4_%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D0%BE%D0%B2._%D0%98%D1%8E%D0%BB%D1%8C_1918.JPG",
+   "en": {
+    "tytul": "Latvian riflemen outside the Bolshoi Theatre",
+    "podpis": "They guard the Fifth Congress of Soviets in Moscow, July 1918."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw52-2-4",
+   "tekst": "Oficerowie Sawinkowa zajmują Jarosław. Artyleria czerwonych burzy 2147 domów.",
+   "kalendarz": "6–21 lipca 1918",
+   "zoom": 6.4,
+   "portret": "media/portret-os-borys-sawinkow.jpg",
+   "portretPodpis": "Boris Sawinkow, przywódca Związku Obrony Ojczyzny i Wolności",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Boris_Savinkov_(cleaned).jpg",
+   "en": {
+    "tytul": "The Yaroslavl uprising",
+    "tekst": "Savinkov's officers seize Yaroslavl. Red artillery destroys 2,147 houses.",
+    "portretPodpis": "Boris Savinkov, leader of the Union for the Defence of the Motherland and Freedom"
+   }
+  },
+  {
+   "typ": "pytanie",
+   "pytanie": "Trocki potrzebuje dowódców. Kogo bierze do Armii Czerwonej?",
+   "odpowiedzi": [
+    "Tylko robotników",
+    "Oficerów niemieckich",
+    "Oficerów dawnej armii carskiej"
+   ],
+   "poprawna": 2,
+   "wyjasnienie": "Pilnują ich komisarze, a rodziny odpowiadają za ucieczkę.",
+   "kalendarz": false,
+   "en": {
+    "pytanie": "Trotsky needs commanders. Whom does he take into the Red Army?",
+    "odpowiedzi": [
+     "Only workers",
+     "German officers",
+     "Officers of the former imperial army"
+    ],
+    "wyjasnienie": "Commissars watch them, and their families answer for any desertion."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw52-2-5",
+   "tekst": "W piwnicy domu Ipatiewa giną Mikołaj II, jego żona, pięcioro dzieci, lekarz i troje służby.",
+   "kalendarz": "17 lipca 1918",
+   "kamera": true,
+   "zoom": 6.4,
+   "wazna": true,
+   "muzyka": "zalobna",
+   "portret": "media/portret-os-mikolaj-ii-romanow.jpg",
+   "portretPodpis": "Mikołaj II, były cesarz Rosji",
+   "portretZrodlo": "Boissonnas & Eggler · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Nicolas_II_de_russie.jpg",
+   "en": {
+    "tytul": "The murder of Nicholas II and his family",
+    "tekst": "In the cellar of the Ipatiev House Nicholas II, his wife, five children, a doctor and three servants are killed.",
+    "notatka": "Ask why the Bolsheviks concealed the death of the Tsar's children for years.",
+    "portretPodpis": "Nicholas II, former emperor of Russia"
+   },
+   "efekt": "karabin",
+   "reflektor": true,
+   "notatka": "Zapytaj, dlaczego bolszewicy przez lata ukrywali śmierć dzieci cara."
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Ipatyev_house_basement.jpg?width=1280",
+   "tytul": "Piwnica domu Ipatiewa w Jekaterynburgu",
+   "podpis": "Ścianę rozebrali śledczy, którzy szukali kul i innych śladów.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Ipatyev_house_basement.jpg",
+   "en": {
+    "tytul": "The cellar of the Ipatiev House in Yekaterinburg",
+    "podpis": "The wall was taken apart by investigators looking for bullets and other traces."
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Otmaincaptivity1917.jpg?width=1280",
+   "tytul": "Córki cara w niewoli",
+   "podpis": "Maria, Olga, Anastazja i Tatiana, 1917 r. Rok później zostaną zamordowane.",
+   "zrodlo": "Pierre Gilliard · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Otmaincaptivity1917.jpg",
+   "en": {
+    "tytul": "The tsar's daughters in captivity",
+    "podpis": "Maria, Olga, Anastasia and Tatiana, 1917. A year later they will be murdered."
+   }
+  },
+  {
+   "typ": "tymczasem",
+   "tytul": "Tymczasem…",
+   "data": "6–21 lipca 1918",
+   "czas": 12,
+   "kalendarz": false,
+   "strony": [
+    {
+     "data": "17 lipca 1918",
+     "tytul": "Zamordowanie Mikołaja II z rodziną",
+     "tekst": "W piwnicy domu Ipatiewa giną Mikołaj II, jego żona, pięcioro dzieci, lekarz i troje służby.",
+     "srodek": [
+      56.86,
+      60.62
+     ],
+     "zoom": 7.6,
+     "obiekty": [
+      "zw52-2-5"
+     ],
+     "front": "17 lipca 1918"
+    },
+    {
+     "data": "6–21 lipca 1918",
+     "tytul": "Powstanie w Jarosławiu",
+     "tekst": "Oficerowie Sawinkowa zajmują Jarosław. Artyleria czerwonych burzy 2147 domów.",
+     "srodek": [
+      57.63,
+      39.87
+     ],
+     "zoom": 7.6,
+     "obiekty": [
+      "zw52-2-4"
+     ],
+     "front": "21 lipca 1918"
+    }
+   ],
+   "en": {
+    "tytul": "Meanwhile…",
+    "strony": [
+     {
+      "tytul": "The murder of Nicholas II and his family",
+      "tekst": "In the cellar of the Ipatiev House Nicholas II, his wife, five children, a doctor and three servants are killed."
+     },
+     {
+      "tytul": "The Yaroslavl uprising",
+      "tekst": "Savinkov's officers seize Yaroslavl. Red artillery destroys 2,147 houses."
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw52-2-6",
+   "tekst": "Armia Komuczu i Czechosłowacy zajmują Kazań oraz złoto warte około 650 mln rubli.",
+   "kalendarz": "6–7 sierpnia 1918",
+   "zoom": 6.4,
+   "muzyka": "natarcie",
+   "en": {
+    "tytul": "The capture of Kazan and Russia's gold",
+    "tekst": "Komuch's army and the Czechoslovaks take Kazan and gold worth about 650 million roubles."
+   },
+   "rzeki": [
+    "Wołga"
+   ]
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw52-2-7",
+   "tekst": "Robotnicy fabryk broni w Iżewsku i Wotkińsku chwytają za karabiny przeciw bolszewikom.",
+   "kalendarz": "8 sierpnia – 13 listopada 1918",
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The workers' uprising in Izhevsk and Votkinsk",
+    "tekst": "Workers at the arms factories in Izhevsk and Votkinsk take up rifles against the Bolsheviks.",
+    "licznik": {
+     "przed": "up to",
+     "opis": "insurgents (estimates)"
+    }
+   },
+   "licznik": {
+    "przed": "do",
+    "do": 25000,
+    "opis": "powstańców (szacunki)"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw52-2-8",
+   "tekst": "Armia Czerwona odbija Kazań. To jej pierwszy wielki sukces na wschodzie.",
+   "kalendarz": "10 września 1918",
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The Red Army recaptures Kazan",
+    "tekst": "The Red Army wins back Kazan. It is its first great success in the east."
+   },
+   "odglosy": "front"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw52-2-9",
+   "tekst": "W Ufie pięciu polityków tworzy Dyrektoriat, wspólny rząd przeciwników bolszewików.",
+   "kalendarz": "23 września 1918",
+   "zoom": 5.9,
+   "en": {
+    "tytul": "The Directory in Ufa",
+    "tekst": "In Ufa five politicians form a Directory, a joint government of the Bolsheviks' opponents."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw52-2-10",
+   "tekst": "Oficerowie aresztują członków Dyrektoriatu. Ministrowie oddają władzę adm. Kołczakowi.",
+   "kalendarz": "18 listopada 1918",
+   "zoom": 5.9,
+   "wazna": true,
+   "portret": "media/portret-os-aleksandr-kolczak.jpg",
+   "portretPodpis": "Aleksandr Kołczak, adm., Najwyższy Rządca Rosji",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Kolchak07.jpg",
+   "en": {
+    "tytul": "Admiral Kolchak takes power in Omsk",
+    "tekst": "Officers arrest members of the Directory. The ministers hand power to Admiral Kolchak.",
+    "portretPodpis": "Alexander Kolchak, admiral, Supreme Ruler of Russia"
+   },
+   "muzyka": "napiecie"
+  },
+  {
+   "typ": "plansza",
+   "styl": "cytat",
+   "tekst": "Nie pójdę ani drogą reakcji, ani zgubną drogą partyjnictwa. Moim głównym celem jest stworzenie sprawnej armii, zwycięstwo nad bolszewizmem i przywrócenie prawa i porządku.",
+   "autor": "Aleksandr Kołczak",
+   "funkcja": "admirał, odezwa do ludności",
+   "data": "listopad 1918 r.",
+   "zrodlo": "za: Wikipedia, „Alexander Kolchak”; tłumaczenie z angielskiego",
+   "kalendarz": false,
+   "en": {
+    "tekst": "I shall not go either on the road of reaction or on the fatal road of Party partisanship. I set as my main objective the creation of an efficient army, victory over Bolshevism and the establishment of law and order.",
+    "autor": "Alexander Kolchak",
+    "funkcja": "admiral, appeal to the population",
+    "zrodlo": "quoted in Wikipedia, “Alexander Kolchak”"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw52-2-11",
+   "tekst": "W mrozie i śniegu korpus Piepielajewa zdobywa Perm. 3. Armia cofa się ku Głazowowi.",
+   "kalendarz": "24–25 grudnia 1918",
+   "zoom": 6.4,
+   "portret": "media/portret-os-anatolij-piepielajew.jpg",
+   "portretPodpis": "Anatolij Piepielajew, gen., dowódca korpusu",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Analolij_Piepielajew.jpg",
+   "en": {
+    "tytul": "The Whites take Perm",
+    "tekst": "In frost and snow Pepelyayev's corps captures Perm. The 3rd Army falls back towards Glazov.",
+    "portretPodpis": "Anatoly Pepelyayev, general, corps commander"
+   },
+   "snieg": true,
+   "odglosy": "wiatr"
+  },
+  {
+   "typ": "plansza",
+   "styl": "wykres",
+   "tytul": "Jak przesuwał się front",
+   "podtytul": "obszar zajęty przez białych i ich sojuszników",
+   "wykres": {
+    "rodzaj": "linia",
+    "jednostka": "tys. km²",
+    "serie": [
+     {
+      "nazwa": "biali i sojusznicy",
+      "kolor": "#ffd600",
+      "punkty": [
+       "1 maja 1918 | 11,2",
+       "1 czerwca 1918 | 5499,5",
+       "1 lipca 1918 | 6635,6",
+       "1 sierpnia 1918 | 6997",
+       "31 sierpnia 1918 | 7157,3",
+       "1 października 1918 | 7169,4",
+       "31 października 1918 | 7192,8",
+       "1 grudnia 1918 | 7199,3",
+       "31 grudnia 1918 | 7218,8"
+      ]
+     }
+    ],
+    "uwaga": "Wartości są przybliżone, tak jak linia frontu na mapie."
+   },
+   "czas": 11,
+   "kalendarz": false,
+   "zrodlo": "wyliczone z linii frontu pokazanej w tej kronice",
+   "en": {
+    "tytul": "How the front moved",
+    "podtytul": "area held by the Whites and their allies",
+    "wykres": {
+     "jednostka": "thousand km²",
+     "serie": [
+      {
+       "nazwa": "the Whites and allies"
+      }
+     ],
+     "uwaga": "The values are approximate, like the front line on the map."
+    },
+    "zrodlo": "calculated from the front line shown in this chronicle"
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "bilans",
+   "tytul": "Rosja w ogniu",
+   "podtytul": "maj – grudzień 1918",
+   "punkty": [
+    "Marsz lodowy | 3423 ludzi, 80 dni, około 1400 km",
+    "Rodzina carska | Zamordowana w Jekaterynburgu 17 lipca 1918 r.",
+    "Czechosłowacy | Trzymają kolej od Wołgi po Pacyfik",
+    "Omsk | Adm. Kołczak przejmuje władzę"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "Russia in flames",
+    "podtytul": "May – December 1918",
+    "punkty": [
+     "The Ice March | 3,423 people, 80 days, about 1,400 km",
+     "The Tsar's family | Murdered in Yekaterinburg on 17 July 1918",
+     "The Czechoslovaks | Hold the railway from the Volga to the Pacific",
+     "Omsk | Admiral Kolchak takes power"
+    ]
+   }
+  },
+  {
+   "typ": "wyczysc",
+   "zostawObszary": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Terror, gospodarka i ludność",
+   "podtytul": "1918–1921",
+   "tekst": "Głód, tyfus i egzekucje zabijają więcej ludzi niż bitwy.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "zalobna",
+   "en": {
+    "tytul": "Terror, the economy and the people",
+    "podtytul": "1918–1921",
+    "tekst": "Hunger, typhus and executions kill more people than battles do."
+   },
+   "snieg": false
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    52.8,
+    43.1
+   ],
+   "zoom": 6,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw52-3-1",
+   "tekst": "Komisarz ds. żywności dostaje prawo użycia wojska. Oddziały robotnicze ruszają po zboże.",
+   "kalendarz": "13 maja 1918",
+   "zoom": 5.9,
+   "front": false,
+   "en": {
+    "tytul": "The food dictatorship and requisitioning squads",
+    "tekst": "The food commissar gets the right to use troops. Squads of workers go out to seize grain."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw52-3-2",
+   "tekst": "Państwo przejmuje wielkie fabryki. Zaczyna się okres komunizmu wojennego.",
+   "kalendarz": "28 czerwca 1918",
+   "zoom": 5.9,
+   "en": {
+    "tytul": "Industry is nationalised and War Communism begins",
+    "tekst": "The state takes over the big factories. The period of War Communism begins."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw52-3-3",
+   "tekst": "Zjazd Rad uchwala konstytucję. Kupcy i duchowni tracą prawo głosu.",
+   "kalendarz": "10 lipca 1918",
+   "zoom": 5.9,
+   "en": {
+    "tytul": "The constitution of Soviet Russia",
+    "tekst": "The Congress of Soviets passes a constitution. Merchants and clergy lose the right to vote."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw52-3-4",
+   "tekst": "Trocki jedzie pociągiem pod Kazań. W wagonach ma drukarnię, radio i sąd wojskowy.",
+   "kalendarz": "sierpień 1918",
+   "zoom": 5.9,
+   "en": {
+    "tytul": "Trotsky's train and discipline in the Red Army",
+    "tekst": "Trotsky travels by train to Kazan. In his carriages he has a printing press, a radio and a military court."
+   },
+   "efekt": "pociag"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Leon_Trotsky's_Armored_Train_2.jpg?width=1280",
+   "tytul": "Pociąg Trockiego",
+   "podpis": "Z tego składu dowodził na wielu frontach, 1918 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Leon_Trotsky%27s_Armored_Train_2.jpg",
+   "en": {
+    "tytul": "Trotsky's train",
+    "podpis": "From this train he commanded on many fronts, 1918."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw52-3-5",
+   "tekst": "Przed fabryką w Moskwie padają strzały do Lenina. W Piotrogrodzie ginie szef Czeki.",
+   "kalendarz": "30 sierpnia 1918",
+   "kamera": true,
+   "zoom": 9,
+   "portret": "media/portret-os-wlodzimierz-lenin.jpg",
+   "portretPodpis": "Włodzimierz Lenin, przewodniczący Rady Komisarzy Ludowych",
+   "portretZrodlo": "Pavel Zhukov · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Vlad%C3%ADmir_Lenin_(fotograf%C3%ADa_coloreada).jpg",
+   "en": {
+    "tytul": "The attempt on Lenin's life and the murder of Moisei Uritsky",
+    "tekst": "Outside a factory in Moscow shots are fired at Lenin. In Petrograd the head of the Cheka is killed.",
+    "portretPodpis": "Vladimir Lenin, chairman of the Council of People's Commissars"
+   },
+   "efekt": "karabin"
+  },
+  {
+   "typ": "film",
+   "plik": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/5a/Kinonedelja_No._22_%281918%29.webm/Kinonedelja_No._22_%281918%29.webm.480p.vp9.webm",
+   "od": 15,
+   "do": 46,
+   "tytul": "Lenin po zamachu",
+   "podpis": "Lenin wraca do zdrowia i pokazuje się przed kamerą. Radziecka kronika „Kinoniedziela” nr 22, październik 1918 r.",
+   "zrodlo": "Dziga Wiertow · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Kinonedelja_No._22_(1918).webm",
+   "dzwiek": false,
+   "en": {
+    "tytul": "Lenin after the attack",
+    "podpis": "Lenin recovers and shows himself to the camera. Soviet newsreel “Kino-Nedelya” no. 22, October 1918.",
+    "zrodlo": "Dziga Wiertow · Wikimedia Commons, public domain"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw52-3-6",
+   "tekst": "Dekret daje Czece prawo rozstrzeliwania bez sądu. W Piotrogrodzie ginie ponad 500 osób.",
+   "kalendarz": "5 września 1918",
+   "kamera": true,
+   "zoom": 6.4,
+   "wazna": true,
+   "en": {
+    "tytul": "The decree on Red Terror",
+    "tekst": "A decree gives the Cheka the right to shoot people without trial. More than 500 people are killed in Petrograd.",
+    "notatka": "Compare the terror of both sides. Avoid a contest of numbers."
+   },
+   "notatka": "Porównaj terror obu stron. Unikaj licytacji na liczby."
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/19180902-red_terror-banner.jpg?width=1280",
+   "tytul": "Pogrzeb Urickiego",
+   "podpis": "Transparent grozi śmiercią burżuazji. Piotrogród, 2 września 1918 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:19180902-red_terror-banner.jpg",
+   "en": {
+    "tytul": "Uritsky's funeral",
+    "podpis": "The banner threatens the bourgeoisie with death. Petrograd, 2 September 1918."
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "cytat",
+   "tekst": "Nie prowadzimy wojny przeciw poszczególnym osobom. Likwidujemy burżuazję jako klasę.",
+   "autor": "Martin Łacis",
+   "funkcja": "szef ukraińskiej Czeki, gazeta „Krasnyj Tierror”",
+   "data": "1918 r.",
+   "zrodlo": "za: Wikipedia, „Red Terror”; tłumaczenie z angielskiego",
+   "kalendarz": false,
+   "en": {
+    "tekst": "We are not waging war against individual persons. We are exterminating the bourgeoisie as a class.",
+    "autor": "Martin Latsis",
+    "funkcja": "head of the Ukrainian Cheka, newspaper “Red Terror”",
+    "zrodlo": "quoted in Wikipedia, “Red Terror”"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw52-3-8",
+   "tekst": "Partia bolszewicka nakazuje represje wobec Kozaków. W marcu Don odpowiada powstaniem.",
+   "kalendarz": "24 stycznia 1919",
+   "kamera": true,
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The directive on “decossackisation”",
+    "tekst": "The Bolshevik party orders repressions against the Cossacks. In March the Don answers with an uprising."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw52-3-7",
+   "tekst": "Oddziały białych rozstrzeliwują jeńców i zakładników, palą wsie i mordują Żydów.",
+   "kalendarz": false,
+   "kamera": true,
+   "zoom": 6.4,
+   "en": {
+    "tytul": "White terror in the south and in Siberia",
+    "tekst": "White units shoot prisoners and hostages, burn villages and murder Jews."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw52-3-9",
+   "tekst": "Głód wygania ludzi z miast. Piotrogród traci w trzy lata ponad dwie trzecie mieszkańców.",
+   "kalendarz": false,
+   "kamera": true,
+   "zoom": 5,
+   "en": {
+    "tytul": "Hunger empties Petrograd and Moscow",
+    "tekst": "Hunger drives people out of the cities. In three years Petrograd loses more than two thirds of its inhabitants."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw52-3-10",
+   "tekst": "Wszy roznoszą tyfus w pociągach i koszarach. W kilka lat umierają 2-3 mln ludzi.",
+   "kalendarz": false,
+   "kamera": true,
+   "zoom": 5,
+   "licznik": {
+    "do": "2000000–3000000",
+    "opis": "ludzi umiera na tyfus"
+   },
+   "en": {
+    "tytul": "The typhus epidemic",
+    "tekst": "Lice spread typhus in trains and barracks. In a few years 2–3 million people die.",
+    "licznik": {
+     "opis": "people die of typhus"
+    }
+   },
+   "efekt": "pociag"
+  },
+  {
+   "typ": "plansza",
+   "styl": "bilans",
+   "tytul": "Czerwony i biały terror",
+   "podtytul": "1918–1921",
+   "punkty": [
+    "Druga połowa 1918 r. | Od 6 do 15 tys. ofiar egzekucji Czeki",
+    "Biali | Mordują jeńców i cywilów na południu i Syberii",
+    "Miasta | Piotrogród i Moskwa pustoszeją z głodu",
+    "Tyfus | Zabija setki tysięcy ludzi"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "Red and White terror",
+    "podtytul": "1918–1921",
+    "punkty": [
+     "Second half of 1918 | From 6,000 to 15,000 victims of Cheka executions",
+     "The Whites | Murder prisoners and civilians in the south and in Siberia",
+     "The cities | Petrograd and Moscow empty because of hunger",
+     "Typhus | Kills hundreds of thousands of people"
+    ]
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Rozstrzygnięcie w 1919 r.",
+   "punkty": [
+    "III 1919 | Ofensywa Kołczaka",
+    "VII 1919 | Denikin rusza na Moskwę",
+    "X 1919 | Judenicz pod Piotrogrodem",
+    "XI 1920 | Koniec białych na Krymie"
+   ],
+   "tekst": "Bolszewicy trzymają środek kraju, fabryki i koleje. To da im przewagę.",
+   "zrodlo": "opisy wydarzeń w tej i następnych kronikach serii",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
+   "wazna": true,
+   "en": {
+    "rozdzial": "What came later",
+    "podtytul": "What came later",
+    "tytul": "The decision comes in 1919",
+    "punkty": [
+     "Mar 1919 | Kolchak's offensive",
+     "Jul 1919 | Denikin marches on Moscow",
+     "Oct 1919 | Yudenich at Petrograd",
+     "Nov 1920 | The end of the Whites in Crimea"
+    ],
+    "tekst": "The Bolsheviks hold the centre of the country, the factories and the railways. This will give them the advantage.",
+    "zrodlo": "event descriptions in this and the following chronicles of the series"
+   }
+  },
+  {
+   "typ": "kolejnosc",
+   "tytul": "Co było pierwsze?",
+   "polecenie": "Ułóż wydarzenia od najwcześniejszego.",
+   "wydarzenia": [
+    "9 grudnia 1917 | Pierwsze walki o Rostów",
+    "29 stycznia 1918 | Bitwa pod Krutami",
+    "9 kwietnia 1918 | Szturm Jekaterynodaru i śmierć gen. Korniłowa",
+    "8 czerwca 1918 | Komucz przejmuje władzę w Samarze",
+    "17 lipca 1918 | Zamordowanie Mikołaja II z rodziną",
+    "10 września 1918 | Armia Czerwona odzyskuje Kazań",
+    "18 listopada 1918 | Adm. Kołczak przejmuje władzę w Omsku",
+    "24 grudnia 1918 | Biali zajmują Perm"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "What came first?",
+    "polecenie": "Arrange the events from the earliest.",
+    "wydarzenia": [
+     "9 December 1917 | The first fighting for Rostov",
+     "29 January 1918 | The Battle of Kruty",
+     "9 April 1918 | The assault on Yekaterinodar and the death of Gen. Kornilov",
+     "8 June 1918 | Komuch takes power in Samara",
+     "17 July 1918 | The murder of Nicholas II and his family",
+     "10 September 1918 | The Red Army recaptures Kazan",
+     "18 November 1918 | Admiral Kolchak takes power in Omsk",
+     "24 December 1918 | The Whites take Perm"
+    ]
+   }
+  },
+  {
+   "typ": "gra",
+   "tytul": "Gra na mapie",
+   "polecenie": "Kto walczy z bolszewikami i gdzie?",
+   "srodek": [
+    52.53,
+    56.62
+   ],
+   "zoom": 5.1,
+   "elementy": [
+    {
+     "nazwa": "Armia Ochotnicza",
+     "gdzie": [
+      47.42,
+      40.09
+     ]
+    },
+    {
+     "nazwa": "Rząd Komucz w Samarze",
+     "gdzie": [
+      53.2,
+      50.15
+     ]
+    },
+    {
+     "nazwa": "Adm. Kołczak w Omsku",
+     "gdzie": [
+      54.99,
+      73.37
+     ]
+    },
+    {
+     "nazwa": "Powstanie w Jarosławiu",
+     "gdzie": [
+      57.63,
+      39.87
+     ]
+    },
+    {
+     "nazwa": "Robotnicy Iżewska",
+     "gdzie": [
+      56.85,
+      53.2
+     ]
+    }
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "Map game",
+    "polecenie": "Who fights the Bolsheviks, and where?",
+    "elementy": [
+     {
+      "nazwa": "The Volunteer Army"
+     },
+     {
+      "nazwa": "The Komuch government in Samara"
+     },
+     {
+      "nazwa": "Admiral Kolchak in Omsk"
+     },
+     {
+      "nazwa": "The Yaroslavl uprising"
+     },
+     {
+      "nazwa": "The workers of Izhevsk"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Czym jest „marsz lodowy”?",
+     "odpowiedzi": [
+      "Wyprawą na biegun",
+      "Zimowym przejściem Armii Ochotniczej na Kubań",
+      "Szturmem Kronsztadu"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "W 80 dni armia pokonuje około 1400 km."
+    },
+    {
+     "pytanie": "Kto zajmuje miasta wzdłuż Kolei Transsyberyjskiej?",
+     "odpowiedzi": [
+      "Legion Czechosłowacki",
+      "Japończycy",
+      "Polacy"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Wcześniej odmówił oddania broni."
+    },
+    {
+     "pytanie": "Kto ginie w domu Ipatiewa?",
+     "odpowiedzi": [
+      "Lenin",
+      "Adm. Kołczak",
+      "Mikołaj II z rodziną"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Bolszewicy zabijają też lekarza i służbę."
+    },
+    {
+     "pytanie": "Kto buduje Armię Czerwoną?",
+     "odpowiedzi": [
+      "Piotr Krasnow",
+      "Lew Trocki",
+      "Aleksandr Kiereński"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Jeździ na front własnym pociągiem."
+    },
+    {
+     "pytanie": "Czym jest komunizm wojenny?",
+     "odpowiedzi": [
+      "Państwową kontrolą fabryk i zboża",
+      "Planem podboju Europy",
+      "Rodzajem broni"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Oddziały zabierają chłopom żywność."
+    }
+   ],
+   "en": {
+    "tytul": "Check yourself",
+    "pytania": [
+     {
+      "pytanie": "What is the “Ice March”?",
+      "odpowiedzi": [
+       "An expedition to the Pole",
+       "The Volunteer Army's winter march to the Kuban",
+       "The storming of Kronstadt"
+      ],
+      "wyjasnienie": "In 80 days the army covers about 1,400 km."
+     },
+     {
+      "pytanie": "Who seizes the towns along the Trans-Siberian Railway?",
+      "odpowiedzi": [
+       "The Czechoslovak Legion",
+       "The Japanese",
+       "The Poles"
+      ],
+      "wyjasnienie": "Earlier it refused to give up its weapons."
+     },
+     {
+      "pytanie": "Who is killed in the Ipatiev House?",
+      "odpowiedzi": [
+       "Lenin",
+       "Admiral Kolchak",
+       "Nicholas II and his family"
+      ],
+      "wyjasnienie": "The Bolsheviks also kill the doctor and the servants."
+     },
+     {
+      "pytanie": "Who builds the Red Army?",
+      "odpowiedzi": [
+       "Pyotr Krasnov",
+       "Leon Trotsky",
+       "Alexander Kerensky"
+      ],
+      "wyjasnienie": "He travels to the front in his own train."
+     },
+     {
+      "pytanie": "What is War Communism?",
+      "odpowiedzi": [
+       "State control of factories and grain",
+       "A plan to conquer Europe",
+       "A kind of weapon"
+      ],
+      "wyjasnienie": "Squads take food from the peasants."
+     }
+    ]
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "napisy",
+   "kalendarz": false,
+   "wazna": true,
+   "czas": 20
+  }
+ ],
+ "pytaniaOtwarte": [
+  "Dlaczego przeciwnicy bolszewików nie umieli się połączyć?",
+  "Czy w czasie wojny domowej można usprawiedliwić terror?"
+ ],
+ "en": {
+  "tytul": "The Civil War Breaks Out",
+  "slownik": [
+   "Whites, White | opponents of the Bolsheviks in the civil war",
+   "requisition, requisitioning | taking food or property by force",
+   "ataman | a Cossack chief"
+  ],
+  "pytaniaOtwarte": [
+   "Why were the opponents of the Bolsheviks unable to unite?",
+   "Can terror be justified in a civil war?"
+  ],
+  "wlasne": {
+   "zw52-1-1": {
+    "nazwa": "The Volunteer Army is formed in Novocherkassk"
+   },
+   "zw52-1-2": {
+    "nazwa": "The first fighting for Rostov"
+   },
+   "zw52-1-3": {
+    "nazwa": "Bolshevik units → Rostov and Novocherkassk"
+   },
+   "zw52-1-4": {
+    "nazwa": "The Battle of Kruty"
+   },
+   "zw52-1-5": {
+    "nazwa": "Muravyov's troops capture Kyiv"
+   },
+   "zw52-1-6": {
+    "nazwa": "The Whites' Ice March"
+   },
+   "zw52-1-6a": {
+    "nazwa": "The Volunteer Army → from Rostov to the Kuban"
+   },
+   "zw52-1-6b": {
+    "nazwa": "The assault on Yekaterinodar and the death of Gen. Kornilov"
+   },
+   "zw52-1-7": {
+    "nazwa": "Trotsky becomes commissar for military affairs"
+   },
+   "zw52-1-8": {
+    "nazwa": "Pyotr Krasnov becomes ataman of the Don"
+   },
+   "zw52-1-9": {
+    "nazwa": "The Volunteer Army → the Second Kuban Campaign"
+   },
+   "zw52-1-10": {
+    "nazwa": "The fight for Tsaritsyn"
+   },
+   "zw52-2-1": {
+    "nazwa": "The revolt of the Czechoslovak Legion"
+   },
+   "zw52-2-1a": {
+    "nazwa": "The Czechoslovaks → along the Trans-Siberian Railway"
+   },
+   "zw52-2-2": {
+    "nazwa": "Komuch takes power in Samara"
+   },
+   "zw52-2-3": {
+    "nazwa": "The Left SR uprising and the murder of Ambassador Mirbach"
+   },
+   "zw52-2-4": {
+    "nazwa": "The Yaroslavl uprising"
+   },
+   "zw52-2-5": {
+    "nazwa": "The murder of Nicholas II and his family"
+   },
+   "zw52-2-6": {
+    "nazwa": "The capture of Kazan and Russia's gold"
+   },
+   "zw52-2-7": {
+    "nazwa": "The workers' uprising in Izhevsk and Votkinsk"
+   },
+   "zw52-2-8": {
+    "nazwa": "The Red Army recaptures Kazan"
+   },
+   "zw52-2-9": {
+    "nazwa": "The Directory in Ufa"
+   },
+   "zw52-2-10": {
+    "nazwa": "Admiral Kolchak takes power in Omsk"
+   },
+   "zw52-2-11": {
+    "nazwa": "The Whites take Perm"
+   },
+   "zw52-3-1": {
+    "nazwa": "The food dictatorship and requisitioning squads"
+   },
+   "zw52-3-2": {
+    "nazwa": "Industry is nationalised and War Communism begins"
+   },
+   "zw52-3-3": {
+    "nazwa": "The constitution of Soviet Russia"
+   },
+   "zw52-3-4": {
+    "nazwa": "Trotsky's train and discipline in the Red Army"
+   },
+   "zw52-3-5": {
+    "nazwa": "The attempt on Lenin's life and the murder of Moisei Uritsky"
+   },
+   "zw52-3-6": {
+    "nazwa": "The decree on Red Terror"
+   },
+   "zw52-3-8": {
+    "nazwa": "The directive on “decossackisation”"
+   },
+   "zw52-3-7": {
+    "nazwa": "White terror in the south and in Siberia"
+   },
+   "zw52-3-9": {
+    "nazwa": "Hunger empties Petrograd and Moscow"
+   },
+   "zw52-3-10": {
+    "nazwa": "The typhus epidemic"
+   }
+  }
+ }
+}

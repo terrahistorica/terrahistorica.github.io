@@ -11,6 +11,8 @@
 // Przełącznik „Efekty na mapie” (kronika-ustawienia.js) wyłącza to, co miga i się rusza: śnieg, ostrzał, reflektor i ruch
 // pierścienia. Żetony, drogi, rzeki i wzory zostają, bo niosą treść.
 
+import { nazwaRzeki } from './kronika-jezyk.js';
+
 const esc = t => String(t ?? '').replace(/[&<>"']/g, z => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[z]));
 const punkt = p => Array.isArray(p) && p.length === 2 && p.every(v => Number.isFinite(+v));
 
@@ -209,7 +211,7 @@ export function utworzEfekty({ mapa, L, dodaj, usun, rend, animuj, czas, klatki,
         const wybor = widac.length ? widac : pkt, zajete = znaki().map(z => mapa.latLngToContainerPoint(z));
         const kandydaci = [0.5, 0.35, 0.65, 0.2, 0.8, 0.1, 0.9].map(u => wybor[Math.floor((wybor.length - 1) * u)]);
         const s = kandydaci.find(p => { const c = mapa.latLngToContainerPoint(p); return zajete.every(z => Math.hypot(z.x - c.x, z.y - c.y + 12) > 48); }) ?? kandydaci[0];
-        const w = naMapie(L.latLng(s), 'kronikaEfekty', `<div class="kronika-rzeka-nazwa">${esc(n)}</div>`);
+        const w = naMapie(L.latLng(s), 'kronikaEfekty', `<div class="kronika-rzeka-nazwa">${esc(nazwaRzeki(n))}</div>`);
         requestAnimationFrame(() => w.el()?.classList.add('widoczny'));
         warstwy.push(w);
       }

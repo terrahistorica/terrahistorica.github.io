@@ -607,43 +607,50 @@
    "id": "ruch-natarcie-amerykanskiej-3-dywizji-piechoty-z-kuwejtu-na-bagdad-2003",
    "kat": "ruchy-bliski-wschod-2003",
    "typ": "ruch",
-   "nazwa": "Natarcie amerykańskiej 3. Dywizji Piechoty z Kuwejtu na Bagdad",
-   "data": "20 marca – 9 kwietnia 2003 r.",
-   "miejsceRegion": "Kuwejt; Irak: okolice An-Nasirijji, As-Samawy, An-Nadżafu, Karbali i Bagdadu",
+   "nazwa": "3. Dywizja Piechoty i piechota morska → Bagdad",
+   "data": "20 marca - 9 kwietnia 2003 r.",
    "strona": "Stany Zjednoczone",
    "pkt": [
     [
      29.37,
-     47.98
+     47.978
     ],
     [
-     31.04,
-     46.26
+     30.936,
+     46.09
     ],
     [
-     31.99,
-     44.34
+     31.332,
+     45.294
     ],
     [
-     32.62,
-     44.02
+     32.026,
+     44.346
     ],
     [
-     33.31,
-     44.37
+     32.616,
+     44.025
+    ],
+    [
+     33.263,
+     44.235
+    ],
+    [
+     33.341,
+     44.401
     ]
    ],
    "kolor": "#e040fb",
    "grubosc": 4,
-   "trasa": "Kuwejt; Irak: okolice An-Nasirijji, As-Samawy, An-Nadżafu, Karbali i Bagdadu",
-   "opis": "20 marca 2003 r. siły koalicji rozpoczęły lądową inwazję na Irak z Kuwejtu. Amerykańska 3. Dywizja Piechoty (zmechanizowana) stanowiła główną formację zachodniej osi ofensywy na Bagdad. Dowodził nią gen. dyw. Buford C. Blount III. Dywizja podlegała V Korpusowi gen. por. Williama S. Wallace’a. W kolejnych dniach jej elementy działały w rejonach An-Nasirijji, As-Samawy i An-Nadżafu. Oporowi irackiemu towarzyszyły trudności logistyczne i burze piaskowe. Na początku kwietnia dywizja prowadziła działania w rejonie Karbali. 4 kwietnia dotarła do międzynarodowego lotniska w Bagdadzie. W następnych dniach jej brygady uczestniczyły w walkach o stolicę. 9 kwietnia zorganizowany opór iracki w mieście zasadniczo się załamał. Zajęcie Bagdadu doprowadziło do utraty przez reżim Saddama Husajna kontroli nad stolicą, lecz nie zakończyło wojny ani nie oznaczało aneksji Iraku.",
+   "opis": "20 marca 2003 r. amerykańska 3. Dywizja Piechoty i 1. Dywizja Piechoty Morskiej ruszyły z Kuwejtu na Bagdad, do którego centrum dotarły 7-9 kwietnia. Dowództwo chciało szybko odciąć stolicę i obalić rząd, dlatego wojska miały omijać miasta południa i nie wdawać się w walki uliczne. Kolumną zachodnią, należącą do V Korpusu gen. Williama Wallace’a, prowadził gen. Buford Blount, a wschodnią, z I Korpusu Ekspedycyjnego Piechoty Morskiej, gen. James Mattis. Przez wał i rowy na granicy, pas szerokości 10 kilometrów, przeszło około 10 tysięcy pojazdów samego V Korpusu. 3. Dywizja zajęła bazę Talil koło Nasirii i 23 marca przekazała tamtejszy most piechocie morskiej, a sama poszła zachodnim brzegiem Eufratu przez As-Samawę pod An-Nadżaf. 1-2 kwietnia przeszła przez przesmyk pod Karbalą, a 4 kwietnia jej 1. Brygada opanowywała lotnisko w Bagdadzie. Pochód opóźniły kilkudniowa burza piaskowa, która zaczęła się 24 marca, przerwane dostawy oraz ataki Fedainów Saddama na kolumny zaopatrzenia. Saddam Husajn do początku kwietnia spodziewał się głównego uderzenia od strony Jordanii i tam odesłał część Gwardii Republikańskiej. Piechota morska przekroczyła Tygrys pod An-Numanijją 2-3 kwietnia i weszła do stolicy od wschodu. Dywizje Gwardii Republikańskiej osłabiło lotnictwo, a obrona miasta rozpadła się po niespełna trzech tygodniach marszu.",
    "panstwa": [
-    "Stany Zjednoczone",
-    "Irak",
-    "Kuwejt"
+    "Stany Zjednoczone"
    ],
-   "zrodloInformacji": "dokument-ruchy-2003",
-   "rodzajRuchu": "natarcie"
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "rodzajRuchu": "wielkie-natarcie",
+   "opisZrodla": "1) [J. Rayburn, F. Sobchak (red.), The U.S. Army in the Iraq War, t. 1, U.S. Army War College Press, 2019, s. 84-102](https://archive.org/details/the-u.-s.-army-in-the-iraq-war-invasion-insurgency-and-civil-war-2003-2006-volume-1-of-2); 2) [G. Fontenot, E. J. Degen, D. Tohn, On Point: The United States Army in Operation Iraqi Freedom, Combat Studies Institute Press, 2004, s. 86-91, 141-177](https://archive.org/details/DTIC_ADA524388); 3) [N. E. Reynolds, U.S. Marines in Iraq, 2003: Basrah, Baghdad and Beyond, History Division USMC, 2007, s. 57-107](https://archive.org/details/u.-s.-marines-in-iraq-2003-basrah-baghdad-and-beyond); 4) [K. M. Woods i in., Iraqi Perspectives Project: A View of Operation Iraqi Freedom from Saddam’s Senior Leadership, Joint Center for Operational Analysis, 2006, s. 131-150](https://archive.org/details/DTIC_ADA446305)",
+   "opisUwagi": "Trasa na mapie pokazuje drogę 3. Dywizji Piechoty; piechota morska szła na wschód od niej, przez An-Numanijję.",
+   "kronika": "zw115-2-1b"
   },
   {
    "rok": 2003,
@@ -1060,19 +1067,22 @@
    "id": "swiatowe-protesty-przeciw-wojnie-w-iraku-rzym-2003",
    "kat": "opor-2003",
    "typ": "znacznik",
-   "nazwa": "Światowe protesty przeciw wojnie w Iraku – Rzym",
-   "data": "15 lutego 2003 r. (w części miast także 16 lutego)",
+   "nazwa": "Światowe protesty przeciw wojnie",
+   "data": "15 lutego 2003 r.",
    "miejsceRegion": "Rzym, Londyn, Madryt, Berlin, Nowy Jork i ponad 600 innych miast",
-   "lat": 41.886,
-   "lng": 12.505,
-   "kolor": "#69f0ae",
+   "lat": 41.8919,
+   "lng": 12.5113,
+   "kolor": "#ffd740",
    "symbol": "tlum",
    "rozmiar": 1.35,
-   "opis": "Na początku 2003 r. Stany Zjednoczone i Wielka Brytania przygotowywały zbrojne uderzenie na Irak, któremu zarzucały ukrywanie broni masowego rażenia. Ponieważ Rada Bezpieczeństwa ONZ była podzielona, organizacje pokojowe z wielu państw uzgodniły wspólny dzień demonstracji pod hasłem „Świat mówi nie wojnie”.\n\n15 lutego na ulice ponad 600 miast w około sześćdziesięciu państwach wyszło łącznie, według różnych ocen, od sześciu do dziesięciu milionów ludzi. Największy pochód przeszedł przez Rzym: policja mówiła o milionie, a organizatorzy o trzech milionach uczestników. W Londynie zebrało się co najmniej 750 tys. osób, w Madrycie ponad 600 tys., a w Berlinie od 300 do 500 tys. Kilkaset tysięcy protestowało w Nowym Jorku, a mniejsze wiece zwołano w około 150 miastach amerykańskich. Najliczniejsze manifestacje odbyły się w państwach europejskich, których rządy popierały Waszyngton.\n\nProtesty nie zatrzymały przygotowań i 20 marca rozpoczęła się inwazja. Pokazały jednak rozdźwięk między rządami Wielkiej Brytanii, Hiszpanii i Włoch a znaczną częścią ich społeczeństw. Uważa się je za jedną z największych skoordynowanych demonstracji w dziejach, a wiec w Rzymie trafił do Księgi rekordów Guinnessa. Stały się też przedmiotem międzynarodowych badań nad współczesnym protestem ulicznym.",
+   "opis": "15 lutego 2003 r. w około 600 miastach świata odbyły się demonstracje przeciw przygotowywanej przez USA wojnie z Irakiem. Dzień wcześniej szef inspektorów ONZ Hans Blix złożył Radzie Bezpieczeństwa sprawozdanie i mówił o lepszej współpracy Bagdadu. Protesty uzgodniły ze sobą grupy pokojowe z wielu stolic, a marsz w Londynie przygotowały Koalicja Zatrzymać Wojnę, Kampania na rzecz Rozbrojenia Nuklearnego i Muzułmańskie Stowarzyszenie Brytanii. W Rzymie organizatorzy doliczyli się trzech milionów uczestników, a policja około 600 tysięcy. Do Hyde Parku w Londynie przeszło według różnych szacunków od 750 tysięcy do dwóch milionów ludzi, a przemawiali tam między innymi burmistrz Ken Livingstone i amerykański pastor Jesse Jackson. Policja hiszpańska oceniła liczbę manifestantów w Barcelonie, Madrycie i Sewilli łącznie na milion. W Berlinie protestowało około 500 tysięcy osób, w Damaszku około 200 tysięcy, a w Warszawie około 2,5 tysiąca. Premier Wielkiej Brytanii Tony Blair i premier Australii John Howard oświadczyli, że protesty nie zmienią ich stanowiska. Radio Wolna Europa podało łącznie od 4 do 6 milionów uczestników, agencja Reutera do 10 milionów, a Księga rekordów Guinnessa od 10 do 15 milionów. Był to jeden z największych jednodniowych protestów w historii, lecz inwazji, rozpoczętej niecałe pięć tygodni później, nie zatrzymał.",
    "panstwa": [
     "Włochy"
    ],
-   "zrodloInformacji": "dokument-2003"
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "opisZrodla": "1) [C. Recknagel, relacja z protestów, RFE/RL, 17 II 2003](https://www.rferl.org/a/1102248.html); 2) [Millions march against war on Baghdad, Reuters/Dawn, 16 II 2003](https://www.dawn.com/news/82392); 3) [Stop the War 2003: London’s largest ever protest, London Museum](https://www.londonmuseum.org.uk/collections/london-stories/stop-war-londons-largest-ever-protest/); 4) [Relacja agencji MTI z protestów, Index.hu, 15 II 2003](https://index.hu/politika/kulfold/demo0215/); 5) [Largest anti-war rally, Guinness World Records](https://www.guinnessworldrecords.com/world-records/74335-largest-anti-war-rally)",
+   "opisUwagi": "Dane organizatorów i policji różnią się nawet pięciokrotnie, a szacunki dla całego świata wahają się od 4 do 15 milionów uczestników.",
+   "kronika": "zw115-1-4"
   },
   {
    "rok": 2003,
@@ -1238,21 +1248,22 @@
    "id": "inwazja-na-irak-i-obalenie-saddama-husajna-2003",
    "kat": "konflikty-2003",
    "typ": "znacznik",
-   "nazwa": "Inwazja na Irak i obalenie Saddama Husajna",
-   "data": "20 marca – 1 maja 2003 r.",
+   "nazwa": "Inwazja na Irak",
+   "data": "20 marca - 1 maja 2003 r.",
    "miejsceRegion": "Irak",
-   "lat": 33.31,
-   "lng": 44.37,
+   "lat": 33.3406,
+   "lng": 44.4009,
    "kolor": "#ff5252",
    "symbol": "inwazja",
    "rozmiar": 1.75,
-   "opis": "Po zamachach z 11 września 2001 r. administracja George’a W. Busha uznała Irak za zagrożenie, oskarżając go o posiadanie broni masowego rażenia i związki z terroryzmem. W listopadzie 2002 r. Rada Bezpieczeństwa rezolucją 1441 dała Bagdadowi „ostatnią szansę” na rozbrojenie i do kraju wrócili inspektorzy ONZ. 5 lutego 2003 r. sekretarz stanu Colin Powell przedstawił Radzie dane wywiadu, które później okazały się błędne. Szefowie inspekcji Hans Blix i Mohamed ElBaradei nie potwierdzali istnienia zakazanej broni i prosili o czas. Przeciw wojnie wystąpiły m.in. Francja, Niemcy i Rosja. Nie uzyskawszy zgody Rady, Bush 17 marca zażądał, by Husajn w ciągu 48 godzin opuścił kraj.\n\nOperacja „Iracka Wolność” rozpoczęła się 20 marca od nalotu na Bagdad. Z Kuwejtu uderzyły wojska amerykańskie i brytyjskie, a w działaniach uczestniczyły też oddziały australijskie i polskie. Na północy współdziałali z nimi Kurdowie. 9 kwietnia Amerykanie opanowali Bagdad, następnie padły Kirkuk, Mosul i Tikrit. Upadkowi reżimu towarzyszyły masowe grabieże, m.in. zbiorów Muzeum Irackiego. 1 maja Bush ogłosił zakończenie głównych działań bojowych. Husajna ujęto dopiero 13 grudnia.\n\nW Iraku nie odnaleziono broni masowego rażenia, a sekretarz generalny ONZ Kofi Annan określił w 2004 r. inwazję jako niezgodną z Kartą Narodów Zjednoczonych. Wojna podzieliła Unię Europejską i sojuszników w NATO, pogorszyła stosunki Rosji z USA i zapoczątkowała okupację, w której siły koalicji musiały zmagać się z narastającym powstaniem zbrojnym.",
+   "opis": "20 marca 2003 r. wojska USA, Wielkiej Brytanii, Australii i Polski rozpoczęły inwazję na Irak, która w trzy tygodnie obaliła rządy Saddama Husajna. Waszyngton i Londyn uzasadniały ją bronią masowego rażenia i lekceważeniem uchwał ONZ, lecz Rada Bezpieczeństwa nie wydała zgody na użycie siły. Całością dowodził amerykański gen. Tommy Franks, a wojskami lądowymi gen. David McKiernan. Po stronie irackiej broniły się armia, Gwardia Republikańska i oddziały Fedainów Saddama, a prezydent podzielił kraj na cztery regiony wojskowe. Przed świtem rakiety i samoloty F-117 uderzyły w farmę Dora pod Bagdadem, gdzie według mylnych doniesień miał przebywać Saddam. Główne siły weszły z Kuwejtu, a że Turcja nie przepuściła amerykańskiej dywizji, front północny utworzyli spadochroniarze, siły specjalne i Kurdowie. Kolumny omijały większość miast południa i 9 kwietnia opanowały centrum Bagdadu. Do połowy kwietnia padły Kirkuk, Mosul i Tikrit, a 1 maja prezydent George W. Bush ogłosił koniec głównych walk. Instytut Project on Defense Alternatives oszacował liczbę zabitych Irakijczyków na 11-15 tysięcy, z tego około 30 procent cywilów, a koalicja straciła około 200 żołnierzy. Inwazja zakończyła dwudziestoczteroletnie rządy Saddama, ale zakazanej broni nie znaleziono, a brak planu na czas po wojnie ułatwił wybuch powstania.",
    "panstwa": [
-    "Irak",
-    "Stany Zjednoczone",
-    "Wielka Brytania"
+    "Stany Zjednoczone"
    ],
-   "zrodloInformacji": "dokument-2003"
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "opisZrodla": "1) [J. Rayburn, F. Sobchak (red.), The U.S. Army in the Iraq War, t. 1, U.S. Army War College Press, 2019, s. 79-102, 126](https://archive.org/details/the-u.-s.-army-in-the-iraq-war-invasion-insurgency-and-civil-war-2003-2006-volume-1-of-2); 2) [G. Fontenot, E. J. Degen, D. Tohn, On Point: The United States Army in Operation Iraqi Freedom, Combat Studies Institute Press, 2004, s. 86-91](https://archive.org/details/DTIC_ADA524388); 3) [The Report of the Iraq Inquiry (raport Chilcota), Londyn 2016, streszczenie, s. 3-6; sekcja 8, s. 3-24](https://archive.org/details/iraq-inquiry-report-combined); 4) [C. Conetta, The Wages of War: Iraqi Combatant and Noncombatant Fatalities in the 2003 Conflict, Project on Defense Alternatives, 2003](https://comw.org/pda/0310rm8exsum.html)",
+   "opisUwagi": "Historia armii USA podaje początek marszu wojsk lądowych na godzinę 4.00 dnia 21 marca, a raport Chilcota zajęcie portu Umm Kasr na ranek 20 marca.",
+   "kronika": "zw115-2-1"
   },
   {
    "rok": 2003,
@@ -1300,18 +1311,21 @@
    "id": "spladrowanie-muzeum-irackiego-w-bagdadzie-2003",
    "kat": "represje-2003",
    "typ": "znacznik",
-   "nazwa": "Splądrowanie Muzeum Irackiego w Bagdadzie",
-   "data": "10–12 kwietnia 2003 r.",
+   "nazwa": "Splądrowanie Muzeum Irackiego",
+   "data": "10-12 kwietnia 2003 r.",
    "miejsceRegion": "Bagdad (Irak)",
-   "lat": 33.328,
-   "lng": 44.385,
-   "kolor": "#367ef2",
-   "symbol": "ruiny",
-   "opis": "Muzeum Irackie w Bagdadzie przechowywało najważniejszy na świecie zbiór zabytków Mezopotamii, m.in. znaleziska z Uruk i Ur oraz tysiące pieczęci cylindrycznych. Przed inwazją eksperci zwracali się do władz amerykańskich o ochronę placówki przed walkami i rabunkiem. Część zbiorów ukryto, zanim wojska koalicji weszły 9 kwietnia do stolicy, a władza Saddama Husajna się załamała.\n\nW mieście zapanował chaos i szerzyły się grabieże. Między 10 a 12 kwietnia do opuszczonego gmachu wdzierali się złodzieje. Wojsko amerykańskie, zajęte walkami w okolicy, objęło go ochroną dopiero 16 kwietnia. Zginęło około 15 tys. obiektów, w tym alabastrowa waza z Warki, maska z Warki, posąg z Bassetki i około 5 tys. pieczęci. Początkowe doniesienia o 170 tys. skradzionych zabytków okazały się mylne.\n\nUtrata zbiorów wywołała oburzenie; na znak protestu ustąpił m.in. przewodniczący prezydenckiego komitetu doradczego do spraw dóbr kultury Martin Sullivan. Śledztwo prowadził pułkownik Matthew Bogdanos, prokurator z Nowego Jorku. Do 2006 r. odzyskano około 10 tys. przedmiotów, w tym wazę i maskę z Warki. Muzeum częściowo otwarto w 2009 r. Grabież stała się symbolem niedostatecznej ochrony dziedzictwa kulturowego w czasie wojny.",
+   "lat": 33.3283,
+   "lng": 44.3853,
+   "kolor": "#ffd740",
+   "symbol": "kultura",
+   "opis": "Od 10 do 12 kwietnia 2003 r. rabusie splądrowali Muzeum Irackie w Bagdadzie, jeden z najważniejszych zbiorów sztuki Mezopotamii. 8 kwietnia, gdy walki dotarły w pobliże gmachu, wyszli z niego ostatni pracownicy, a strażnicy uciekli wcześniej. Przed wojną muzealnicy ukryli 8366 eksponatów i blisko 40 tysięcy rękopisów, a złoto z Nimrud leżało w sejfach banku centralnego. Przez około 36 godzin nikt nie pilnował budynku, choć wojska USA były już w mieście. Złodzieje zniszczyli ponad 120 drzwi oraz złotą lirę z Ur i zabrali około 15 tysięcy przedmiotów, w tym ponad 5 tysięcy pieczęci cylindrycznych. 12 kwietnia wrócili pierwsi pracownicy, a amerykańscy żołnierze stanęli przy muzeum dopiero 16 kwietnia. Pierwsze doniesienia mówiły o 170 tysiącach skradzionych zabytków, co okazało się nieprawdą. Śledztwo prowadził od 20 kwietnia płk Matthew Bogdanos z piechoty morskiej USA, który ogłosił, że zwracający zabytki nie będą karani. Odzyskano między innymi wazę z Uruk (Warka) sprzed 5 tysięcy lat, a do 2018 r. około 7 tysięcy przedmiotów, ale ponad 8 tysięcy nadal brakowało. Dyrektor muzeum Donny George porządkował potem zbiory, a sale częściowo otwarto w lutym 2009 r.",
    "panstwa": [
     "Irak"
    ],
-   "zrodloInformacji": "dokument-2003"
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "opisZrodla": "1) [R. M. Poole, Looting Iraq, „Smithsonian Magazine”, luty 2008](https://www.smithsonianmag.com/arts-culture/looting-iraq-16813540/); 2) [D. George Youkhanna, recenzja w „American Journal of Archaeology” 114.4, 2010](https://ajaonline.org/?p=556); 3) [Iraq Museum looting: 15 years on, University of Sydney, 10 IV 2018](https://sydney.edu.au/news-opinion/news/2018/04/10/iraq-museum-looting--15-years-on.html)",
+   "opisUwagi": "Datę ustawienia straży amerykańskiej podaje się na 16 albo 17 kwietnia.",
+   "kronika": "zw115-2-2"
   },
   {
    "rok": 2003,
@@ -1641,18 +1655,20 @@
    "id": "przejecie-przez-nato-dowodztwa-nad-silami-isaf-w-afganistanie-2003",
    "kat": "konflikty-2003",
    "typ": "znacznik",
-   "nazwa": "Przejęcie przez NATO dowództwa nad siłami ISAF w Afganistanie",
+   "nazwa": "NATO przejmuje dowództwo ISAF",
    "data": "11 sierpnia 2003 r.",
    "miejsceRegion": "Kabul (Afganistan)",
-   "lat": 34.555,
-   "lng": 69.207,
+   "lat": 34.5253,
+   "lng": 69.1783,
    "kolor": "#ff5252",
-   "symbol": "sojusz",
-   "opis": "Po obaleniu rządów talibów Rada Bezpieczeństwa ONZ powołała w grudniu 2001 r. Międzynarodowe Siły Wsparcia Bezpieczeństwa (ISAF). Miały one chronić Kabul i okolice, aby umożliwić działanie tymczasowym władzom Hamida Karzaja. Równolegle Stany Zjednoczone prowadziły przeciw talibom i Al-Kaidzie operację „Trwała Wolność”. Co sześć miesięcy trzeba było szukać państwa gotowego do kierowania ISAF, choć ponad 90% żołnierzy pochodziło z państw NATO.\n\n16 kwietnia 2003 r. sojusz zgodził się przejąć odpowiedzialność za misję, o co wnioskowały ONZ i rząd afgański. 11 sierpnia w Kabulu zastępca sekretarza generalnego Alessandro Minuto Rizzo ogłosił, że NATO obejmuje strategiczne dowodzenie, kontrolę i koordynację sił. Nazwa i mandat pozostały bez zmian, a w operacji nadal mogły uczestniczyć państwa spoza sojuszu. 13 października rezolucja 1510 Rady Bezpieczeństwa pozwoliła rozszerzyć działania poza stolicę, począwszy od niemieckiego kontyngentu w rejonie Kunduzu.\n\nDla sojuszu oznaczało to długotrwałe zaangażowanie daleko poza Europą. Misja ochronna przekształciła się z czasem w otwartą walkę z odradzającym się ruchem talibów; w szczytowym okresie siły ISAF liczyły 130 tys. żołnierzy. Zakończono ją w grudniu 2014 r., a zadania szkoleniowe przejęła misja „Zdecydowane Wsparcie”.",
+   "symbol": "tarcza",
+   "opis": "11 sierpnia 2003 r. podczas uroczystości w Kabulu NATO przejęło dowodzenie Międzynarodowymi Siłami Wsparcia Bezpieczeństwa (ISAF) w Afganistanie. Wcześniej co kilka miesięcy szukano nowego państwa kierującego, a ostatnio robiły to wspólnie Niemcy i Holandia. Holenderskiego gen. Norberta van Heysta zastąpił Niemiec gen. Götz Gliemeroth. Obecni byli prezydent Hamid Karzaj, niemiecki minister obrony Peter Struck i naczelny dowódca sił NATO w Europie gen. James Jones. Siły liczyły ponad 5 tysięcy żołnierzy z około 30 krajów, najwięcej z Kanady i Niemiec. Mandat, zadania i oznaki pozostały te same, a działania nadal ograniczały się do stolicy i okolic. Karzaj i ONZ prosili o wysłanie żołnierzy na prowincję, lecz rzecznik Sojuszu uznał to na razie za przedwczesne. W październiku 2003 r. Rada Bezpieczeństwa rezolucją 1510 pozwoliła jednak na działania w całym kraju. W tamtym roku w atakach przypisywanych talibom zginęło już około stu żołnierzy, policjantów i urzędników afgańskich. Była to pierwsza operacja NATO poza Europą w 54-letniej historii Sojuszu, a do października 2009 r. siły te urosły do 71 tysięcy ludzi.",
    "panstwa": [
     "Afganistan"
    ],
-   "zrodloInformacji": "dokument-2003"
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "opisZrodla": "1) [NATO, NATO assumes command of ISAF, 11 sierpnia 2003](https://www.nato.int/docu/update/2003/08-august/e0811a.htm); 2) [NATO takes historic step into Afghanistan, Al Jazeera, 11 sierpnia 2003](https://www.aljazeera.com/news/2003/8/11/nato-takes-historic-step-into-afghanistan); 3) [NATO przejmuje ISAF, RFE/RL, 11 sierpnia 2003](https://www.rferl.org/a/1104017.html); 4) [V. Morelli, P. Belkin, NATO in Afghanistan: A Test of the Transatlantic Alliance, Congressional Research Service, 2009](https://archive.org/details/crs-rl33627.24); 5) [Kanadyjskie Ministerstwo Obrony, International Security Assistance Force](https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/past-operations/asia-pacific/athena.html)",
+   "kronika": "zw112-3-2"
   },
   {
    "rok": 2003,
@@ -1723,16 +1739,18 @@
    "nazwa": "Zamach na siedzibę ONZ w Bagdadzie",
    "data": "19 sierpnia 2003 r.",
    "miejsceRegion": "Bagdad (Irak)",
-   "lat": 33.3367,
-   "lng": 44.4703,
-   "kolor": "#367ef2",
+   "lat": 33.3406,
+   "lng": 44.4009,
+   "kolor": "#69f0ae",
    "symbol": "zamach",
    "rozmiar": 1.35,
-   "opis": "Po obaleniu Saddama Husajna w kwietniu 2003 r. władzę w Iraku sprawowała administracja okupacyjna Stanów Zjednoczonych i Wielkiej Brytanii. ONZ wysłała do Bagdadu misję mającą pomagać w odbudowie i w tworzeniu irackich instytucji. Kierował nią doświadczony brazylijski dyplomata Sérgio Vieira de Mello, wcześniej administrator Timoru Wschodniego. Misja mieściła się w hotelu Canal, słabo chronionym, by był dostępny dla Irakijczyków.\n\nPo południu 19 sierpnia 2003 r. zamachowiec samobójca zdetonował pod budynkiem ciężarówkę wypełnioną materiałami wybuchowymi. Zginęły co najmniej 22 osoby, w tym Vieira de Mello, a ponad sto odniosło rany. Do odpowiedzialności przyznało się ugrupowanie jordańskiego dżihadysty Abu Musaba az-Zarkawiego, który uzasadniał wybór ofiary m.in. rolą Vieiry de Mello w uniezależnieniu się Timoru Wschodniego od Indonezji.\n\n22 września doszło do drugiego ataku w pobliżu siedziby ONZ. Organizacja wycofała z Iraku większość z około 600 zagranicznych pracowników, a podobnie postąpiło wiele organizacji humanitarnych. Zamach osłabił międzynarodowy udział w odbudowie kraju. Wstrząsnął także samą ONZ, która gruntownie zmieniła zasady ochrony personelu. Dzień 19 sierpnia ogłoszono później Światowym Dniem Pomocy Humanitarnej.",
+   "opis": "19 sierpnia 2003 r. około 16.30 zamachowiec samobójca wysadził ciężarówkę pod siedzibą ONZ w hotelu Canal w Bagdadzie, zabijając 22 osoby. Celem była misja, która miała pomagać w odbudowie Iraku i tworzeniu jego władz. Według historii armii USA atak przygotowała grupa Jordańczyka Abu Musaba az-Zarkawiego, choć zaraz po wybuchu przyznały się do niego Brygady Abu Hafsa al-Masriego. Kierownictwo misji, niechętne widocznej obecności wojska, poprosiło wcześniej Amerykanów o usunięcie zapory z drogi dojazdowej i posterunku na dachu. Kierowca wjechał tą drogą pod mur budynku i zdetonował ładunek tuż pod gabinetem szefa misji. Specjalny przedstawiciel sekretarza generalnego, Brazylijczyk Sergio Vieira de Mello, zmarł uwięziony w gruzach. Szyby wypadły w promieniu ponad kilometra, a rannych zostało około 150 osób. 22 września drugi zamachowiec uderzył obok tej samej siedziby, po czym sekretarz generalny Kofi Annan wycofał z Iraku zagraniczny personel. Komisja byłego prezydenta Finlandii Marttiego Ahtisaariego uznała w październiku system bezpieczeństwa ONZ za niesprawny i stwierdziła, że zlekceważono ostrzeżenia. Zamach pozbawił koalicję wsparcia, na które liczyła, a rocznicę 19 sierpnia ONZ obchodzi jako Światowy Dzień Pomocy Humanitarnej.",
    "panstwa": [
     "Irak"
    ],
-   "zrodloInformacji": "dokument-2003"
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "opisZrodla": "1) [J. Rayburn, F. Sobchak (red.), The U.S. Army in the Iraq War, t. 1, U.S. Army War College Press, 2019, s. 176, 199](https://archive.org/details/the-u.-s.-army-in-the-iraq-war-invasion-insurgency-and-civil-war-2003-2006-volume-1-of-2); 2) [The Report of the Iraq Inquiry (raport Chilcota), Londyn 2016, sekcja 9.2, s. 120; sekcja 10.1, s. 110](https://archive.org/details/iraq-inquiry-report-combined); 3) [R. McMahon, Iraq: Report Says UN Ignored Warnings, RFE/RL, 23 X 2003](https://www.rferl.org/a/1104765.html); 4) [Panel Finds UN Security System in Iraq “Dysfunctional”, Washington File, 22 X 2003](https://www.globalsecurity.org/wmd/library/news/iraq/2003/10/iraq-031022-usia04.htm); 5) [UN News, 18 VIII 2023](https://news.un.org/en/story/2023/08/1139892); 6) [PBS NewsHour, 19 VIII 2003](https://www.pbs.org/newshour/nation/middle_east-july-dec03-baghdad_08-19)",
+   "kronika": "zw115-3-4"
   },
   {
    "rok": 2003,
@@ -1778,18 +1796,21 @@
    "id": "zamach-w-nadzafie-i-smierc-ajatollaha-muhammada-bakira-al-hakima-2003",
    "kat": "represje-2003",
    "typ": "znacznik",
-   "nazwa": "Zamach w Nadżafie i śmierć ajatollaha Muhammada Bakira al-Hakima",
+   "nazwa": "Zamach w Nadżafie i śmierć Bakira al-Hakima",
    "data": "29 sierpnia 2003 r.",
    "miejsceRegion": "Nadżaf (Irak)",
-   "lat": 31.996,
-   "lng": 44.3145,
-   "kolor": "#367ef2",
+   "lat": 32.0259,
+   "lng": 44.3462,
+   "kolor": "#69f0ae",
    "symbol": "zamach",
-   "opis": "Szyici stanowią większość mieszkańców Iraku, ale za rządów Saddama Husajna byli odsunięci od władzy i prześladowani. Ajatollah Muhammad Bakir al-Hakim był duchowym przywódcą Najwyższej Rady Rewolucji Islamskiej w Iraku, jednego z najważniejszych szyickich ugrupowań. Po upadku dyktatury działał w Nadżafie, świętym mieście szyitów, gdzie znajduje się mauzoleum imama Alego.\n\n29 sierpnia 2003 r., gdy tłum wiernych opuszczał mauzoleum imama Alego po piątkowych modłach, eksplodował ładunek o wielkiej sile umieszczony w samochodach. Zginęło od 82 do 95 osób, w tym al-Hakim, a ponad dwieście odniosło rany. W kondukcie pogrzebowym szło około 300 tys. ludzi. Wielu z nich obwiniało zwolenników Saddama Husajna, który w nagraniu dźwiękowym zaprzeczył udziałowi.\n\nWładze amerykańskie i irackie przypisały atak Abu Musabowi az-Zarkawiemu, sunnickiemu dżihadyście, a za bezpośredniego sprawcę uznały jego teścia. Był to najkrwawszy zamach w Iraku w 2003 r. Zapowiadał serię uderzeń w szyickie miejsca kultu i procesje, które w następnych latach pogłębiały konflikt między wyznaniami. Śmierć al-Hakima pozbawiła szyitów jednego z najbardziej poważanych przywódców w chwili tworzenia nowych władz Iraku.",
+   "opis": "29 sierpnia 2003 r. około 14.00 samochód pułapka wybuchł przed meczetem imama Alego w Nadżafie, gdy wierni wychodzili z piątkowych modłów. Głównym celem był ajatollah Muhammad Bakir al-Hakim, przywódca Najwyższej Rady Rewolucji Islamskiej w Iraku, najlepiej zorganizowanej siły politycznej szyitów. Według historii armii USA zamach zorganizował Abu Musab az-Zarkawi, a samochód prowadził jego teść Jasin al-Dżarad. Al-Hakim, który miał 66 lat, wrócił do kraju 10 maja po 23 latach wygnania w Iranie i godził się na współpracę z władzami koalicyjnymi. Pięć dni wcześniej w tym samym mieście próbowano zabić innego duchownego, wielkiego ajatollaha Muhammada Saida al-Hakima. Wybuch zabił ajatollaha i wielu jego zwolenników oraz zniszczył budynki naprzeciw świątyni. Sam grobowiec imama Alego, jedno z najświętszych miejsc szyitów, został tylko powierzchownie uszkodzony. Wojska koalicji nie patrolowały tej okolicy, bo prosili o to duchowni. Projekt Iraq Body Count zanotował od 83 do 126 zabitych, a w pogrzebach uczestniczyły tysiące ludzi, z których część winiła okupantów za brak bezpieczeństwa. Kierownictwo partii przejął brat zabitego Abd al-Aziz al-Hakim, a organizacja Human Rights Watch przypomniała, że umyślny atak na cywilów jest zbrodnią wojenną.",
    "panstwa": [
     "Irak"
    ],
-   "zrodloInformacji": "dokument-2003"
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "opisZrodla": "1) [J. Rayburn, F. Sobchak (red.), The U.S. Army in the Iraq War, t. 1, U.S. Army War College Press, 2019, s. 176-179](https://archive.org/details/the-u.-s.-army-in-the-iraq-war-invasion-insurgency-and-civil-war-2003-2006-volume-1-of-2); 2) [Iraq Body Count, zdarzenie k1100](https://www.iraqbodycount.org/database/incidents/k1100); 3) [Iraq: End Deliberate Attacks on Civilians, Human Rights Watch, 29 VIII 2003](https://www.hrw.org/news/2003/08/29/iraq-end-deliberate-attacks-civilians); 4) [S. Bobb, Voice of America, 30 VIII 2003](https://www.globalsecurity.org/wmd/library/news/iraq/2003/08/iraq-030830-27e5b47d.htm); 5) [Iraq: Shi’ite Leader Reportedly Killed In Al-Najaf, RFE/RL, 29 VIII 2003](https://www.rferl.org/a/1104194.html); 6) [The Report of the Iraq Inquiry (raport Chilcota), Londyn 2016, sekcja 9.2, s. 258](https://archive.org/details/iraq-inquiry-report-combined)",
+   "opisUwagi": "Historia armii USA datuje zamach na 28 sierpnia, wszystkie pozostałe źródła na piątek 29 sierpnia.",
+   "kronika": "zw115-3-5"
   },
   {
    "rok": 2003,
@@ -2122,20 +2143,22 @@
    "id": "ujecie-saddama-husajna-2003",
    "kat": "konflikty-2003",
    "typ": "znacznik",
-   "nazwa": "Ujęcie Saddama Husajna",
+   "nazwa": "Schwytanie Saddama Husajna",
    "data": "13 grudnia 2003 r.",
    "miejsceRegion": "Ad-Daur koło Tikritu (Irak)",
-   "lat": 34.455,
-   "lng": 43.8,
+   "lat": 34.456,
+   "lng": 43.7934,
    "kolor": "#ff5252",
-   "symbol": "wiezienie",
+   "symbol": "komandos",
    "rozmiar": 1.35,
-   "opis": "Po zajęciu Bagdadu przez wojska amerykańskie w kwietniu 2003 r. Saddam Husajn zniknął. 22 lipca w Mosulu zabito jego synów Udaja i Kusaja. Przeprowadzono wiele nieudanych akcji i przesłuchano setki osób, zanim od członka jego otoczenia uzyskano informację o kryjówce.\n\nWieczorem 13 grudnia 2003 r. około 600 żołnierzy amerykańskich, głównie z 4. Dywizji Piechoty gen. Raymonda Odierna, i oddział specjalny Task Force 121 przeszukali zabudowania pod miejscowością Ad-Daur, w pobliżu rodzinnych stron Husajna. Około 20.30 znaleźli go w wąskiej jamie wykopanej w ziemi. Nie stawiał oporu. Miał przy sobie broń i 750 tys. dolarów. Przewieziono go śmigłowcem z Tikritu do Bagdadu.\n\nPo ujęciu byłego dyktatora ataki na siły amerykańskie w tym rejonie przejściowo osłabły, jednak wiosną 2004 r. walki w Iraku się nasiliły. Husajna przekazano irackiemu Trybunałowi Specjalnemu. W listopadzie 2006 r. skazano go na śmierć za zabicie 148 szyitów z Dudżailu w 1982 r. i 30 grudnia 2006 r. stracono. Jego zatrzymanie zamknęło symbolicznie dzieje reżimu partii Baas, lecz nie doprowadziło do uspokojenia kraju.",
+   "opis": "13 grudnia 2003 r. wieczorem żołnierze amerykańskiej 4. Dywizji Piechoty i sił specjalnych pojmali Saddama Husajna koło miejscowości Ad-Daur, około 15 kilometrów na południe od Tikritu. Obalony prezydent ukrywał się od kwietnia i często zmieniał kryjówki, według gen. Raymonda Odierno, dowódcy 4. Dywizji, nawet co trzy godziny. Operację „Czerwony Świt” prowadzili płk James Hickey, dowódca 1. Brygady 4. Dywizji, i dowódcy zespołu specjalnego. Miejsce wskazał im po zatrzymaniu krewny i dawny ochroniarz Saddama nazwiskiem al-Muslit. Około 600 żołnierzy otoczyło dwa gospodarstwa nad Tygrysem, a przeszukanie zaczęło się przed 20.00. Przy drugim domu dwaj pomocnicy prezydenta próbowali ucieczką odciągnąć pościg. Saddam siedział w niewielkiej ziemnej skrytce przykrytej styropianową klapą i nie stawiał oporu, a obok znaleziono dwa karabinki i 750 tysięcy dolarów. Tożsamość potwierdziły badania DNA, a 14 grudnia szef władz koalicyjnych Paul Bremer ogłosił dziennikarzom schwytanie. Podczas akcji nie padł ani jeden strzał, a do końca roku liczba zamachów z użyciem min zmalała według dowództwa o 39 procent. Poprawa okazała się krótkotrwała, a były prezydent stanął później przed irackim trybunałem.",
    "panstwa": [
-    "Irak",
     "Stany Zjednoczone"
    ],
-   "zrodloInformacji": "dokument-2003"
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "opisZrodla": "1) [J. Rayburn, F. Sobchak (red.), The U.S. Army in the Iraq War, t. 1, U.S. Army War College Press, 2019, s. 236-239](https://archive.org/details/the-u.-s.-army-in-the-iraq-war-invasion-insurgency-and-civil-war-2003-2006-volume-1-of-2); 2) [Iraq: Saddam Hussein Captured Near Tikrit, RFE/RL, 14 XII 2003](https://www.globalsecurity.org/military/library/news/2003/12/mil-031214-rferl-171647.htm); 3) [Operation RED DAWN nets Saddam Hussein, USAICoE Command History Office, 2013](https://www.army.mil/article/116559/Operation_RED_DAWN_nets_Saddam_Hussein)",
+   "opisUwagi": "O przebiegu akcji piszą głównie źródła amerykańskie.",
+   "kronika": "zw115-3-7"
   },
   {
    "rok": 2003,
@@ -2176,6 +2199,384 @@
     "Iran"
    ],
    "zrodloInformacji": "dokument-2003"
+  },
+  {
+   "rok": 2003,
+   "rokDo": 2003,
+   "id": "zw115-1-3",
+   "kat": "dyplomacja-2003",
+   "typ": "znacznik",
+   "nazwa": "Colin Powell w Radzie Bezpieczeństwa",
+   "data": "5 lutego 2003 r.",
+   "lat": 40.7489,
+   "lng": -73.968,
+   "kolor": "#ffd740",
+   "symbol": "mikrofon",
+   "opis": "Sekretarz stanu USA Colin Powell 5 lutego 2003 r. przedstawił Radzie Bezpieczeństwa ONZ w Nowym Jorku dane wywiadu, które miały dowodzić, że Irak ukrywa broń masowego rażenia. Prezydent George W. Bush zgodził się 31 stycznia na prośbę premiera brytyjskiego Tony’ego Blaira, by zabiegać o drugą uchwałę, i liczył, że wystąpienie przekona Radę. Według wspomnień Busha Powell przez cztery dni i noce sprawdzał w siedzibie CIA każde zdanie tekstu. W ciągu około godziny pokazał zdjęcia satelitarne i odtworzył nagrania rozmów irackich wojskowych. Mówił o ruchomych laboratoriach do wytwarzania broni biologicznej, o broni chemicznej, programie jądrowym i rakietach dalekiego zasięgu. Zarzucił też Irakowi związki z Al-Kaidą i organizacją Ansar al-Islam. Brytyjski minister spraw zagranicznych Jack Straw poparł te wnioski, a szefowie dyplomacji Rosji Igor Iwanow i Francji Dominique de Villepin domagali się dalszych inspekcji. Większość członków Rady chciała najpierw zbadać przedstawione informacje, a projekt drugiej uchwały wycofano 17 marca bez głosowania. Amerykańska komisja do spraw wywiadu ustaliła w 2005 r., że oskarżenia o broń biologiczną oparto na niewiarygodnym informatorze „Curveball”, a Powellowi nie przekazano wątpliwości na jego temat. Po inwazji zapasów zakazanej broni nie znaleziono, a sam Powell nazwał później to przemówienie plamą na swoim życiorysie.",
+   "opisZrodla": "1) [The Report of the Iraq Inquiry (raport Chilcota), Londyn 2016, sekcja 3.7, s. 188-192; sekcja 4.3, s. 342](https://archive.org/details/iraq-inquiry-report-combined); 2) [Commission on the Intelligence Capabilities of the United States Regarding Weapons of Mass Destruction, Report to the President, 2005, s. 11, 48-50, 85](https://archive.org/details/TheCommissionOnTheIntelligenceCapabilitiesOfTheUnitedStatesRegardingWeaponsOfMassDestruction); 3) [20 years ago, the U.S. warned of Iraq’s alleged ‘weapons of mass destruction’, NPR, 3 II 2023](https://www.npr.org/2023/02/03/1151160567/colin-powell-iraq-un-weapons-mass-d); 4) [RFE/RL Iraq Report, 20 III 2003](https://www.rferl.org/a/1343110.html)",
+   "panstwa": [
+    "Stany Zjednoczone"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw115-1-3"
+  },
+  {
+   "rok": 2003,
+   "rokDo": 2003,
+   "id": "zw115-1-5",
+   "kat": "dyplomacja-2003",
+   "typ": "znacznik",
+   "nazwa": "Ultimatum dla Saddama",
+   "data": "17-19 marca 2003 r.",
+   "lat": 38.8977,
+   "lng": -77.0365,
+   "kolor": "#ffd740",
+   "symbol": "alarm",
+   "rozmiar": 0.75,
+   "opis": "Prezydent USA George W. Bush 17 marca 2003 r. o 20.01 czasu waszyngtońskiego zażądał, by Saddam Husajn i jego synowie Udaj i Kusaj w ciągu 48 godzin opuścili Irak. Tego samego dnia USA, Wielka Brytania i Hiszpania wycofały z Rady Bezpieczeństwa ONZ projekt drugiej uchwały, dla której nie miały większości. Według historii oficjalnej wojsk lądowych USA Bush zdecydował o wojnie dzień przed ultimatum. W przemówieniu z Białego Domu twierdził, że dane wywiadu nie pozostawiają wątpliwości co do posiadania przez Irak groźnej broni, czego później nie potwierdzono. Żołnierzy irackich wezwał, by nie walczyli za ginący reżim i nie podpalali szybów naftowych. Sekretarz generalny ONZ Kofi Annan wycofał inspektorów i pracowników pomocy, którzy 18 marca odlecieli z Bagdadu na Cypr. Iracki minister spraw zagranicznych Nadżi Sabri odrzucił żądanie, a 19 marca zrobiło to także Zgromadzenie Narodowe. Francja uznała ultimatum za jednostronne i sprzeczne z wolą społeczności międzynarodowej, a brytyjska Izba Gmin 18 marca poparła udział w wojnie stosunkiem głosów 412 do 149. Waszyngton mówił o około 30 państwach koalicji, a prezydent Polski Aleksander Kwaśniewski 17 marca zgodził się na użycie polskiego kontyngentu. Saddam pozostał w kraju, który już 15 marca podzielił na cztery regiony wojskowe, i po upływie terminu na Bagdad spadły pierwsze pociski.",
+   "opisZrodla": "1) [G. W. Bush, Address to the Nation on Iraq, 17 III 2003, The American Presidency Project](https://www.presidency.ucsb.edu/documents/address-the-nation-iraq); 2) [RFE/RL Iraq Report, 20 III 2003](https://www.rferl.org/a/1343110.html); 3) [The Report of the Iraq Inquiry (raport Chilcota), Londyn 2016, streszczenie, s. 5-6, 36-39](https://archive.org/details/iraq-inquiry-report-combined); 4) [G. Fontenot, E. J. Degen, D. Tohn, On Point: The United States Army in Operation Iraqi Freedom, Combat Studies Institute Press, 2004, s. 86](https://archive.org/details/DTIC_ADA524388); 5) [T. Koziełło, Stosunki polsko-amerykańskie a wojna w Iraku w koncepcjach politycznych LPR, „Historia i Polityka” 2013, nr 10, s. 75-93](https://apcz.umk.pl/HiP/article/download/HiP.2013.013/3945/12576)",
+   "panstwa": [
+    "Stany Zjednoczone"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw115-1-5"
+  },
+  {
+   "rok": 2003,
+   "rokDo": 2003,
+   "id": "zw115-2-1a",
+   "kat": "konflikty-2003",
+   "typ": "znacznik",
+   "nazwa": "Umm Kasr i platformy naftowe, udział GROM",
+   "data": "20-25 marca 2003 r.",
+   "lat": 30.0362,
+   "lng": 47.9195,
+   "kolor": "#ff5252",
+   "symbol": "komandos",
+   "rozmiar": 0.75,
+   "opis": "W nocy z 20 na 21 marca 2003 r. siły specjalne USA i Polski zajęły irackie platformy naftowe w Zatoce Perskiej, a wojska koalicji walczyły w tym czasie o port Umm Kasr (Umm Qasr). Przez dwa terminale morskie przechodziło około 90 procent irackiego eksportu ropy, a Umm Kasr był jedynym głębokowodnym portem kraju. Terminal KAAOT opanowała polska Jednostka Wojskowa GROM, której zespołem dowodził ppłk Andrzej Kruczyński, a drugi terminal, ABOT, zajęli komandosi Navy SEALs i piechota morska USA. Polacy ćwiczyli wcześniej szturm na makiecie zbudowanej na pustyni. Obie platformy zdobyto w stanie nieuszkodzonym, bez strat własnych, a znalezione na nich ładunki wybuchowe rozbrojono. Port zaatakowała 15. Jednostka Ekspedycyjna Piechoty Morskiej USA, podporządkowana brytyjskiej 3. Brygadzie Komandosów. Natrafiła tam na silny opór, zwłaszcza Fedainów Saddama, ale we wczesnych godzinach 23 marca Brytyjczycy mieli miasto pod kontrolą. 25 marca żołnierze Royal Marines patrolowali ulice już w beretach zamiast hełmów, a trałowce oczyszczały tor wodny z min. W całej operacji „Iracka Wolność” uczestniczyło w marcu 56 żołnierzy GROM pod dowództwem płk. Romana Polki. 28 marca do portu wpłynął brytyjski okręt „Sir Galahad” z 200 tonami pomocy, a dla Wojska Polskiego była to pierwsza operacja bojowa od końca II wojny światowej.",
+   "opisZrodla": "1) [The Report of the Iraq Inquiry (raport Chilcota), Londyn 2016, sekcja 8, s. 13-28; sekcja 10.1, s. 11](https://archive.org/details/iraq-inquiry-report-combined); 2) [M. Szopa, 11. rocznica ataku na Umm Kasr, Defence24, 2014](https://defence24.pl/sily-zbrojne/11-rocznica-ataku-na-umm-kasr-akcja-grom-rozpoczela-nowy-rozdzial-polskiej-armii); 3) [C. Harmer, Flying the first night of war in Iraq…, The War Zone, 2020](https://www.twz.com/31108/flying-the-first-night-of-war-in-iraq-without-a-wingman-and-two-polish-snipers-in-back); 4) [GROM wraca z Iraku, „Wprost”, 20 XII 2004](https://www.wprost.pl/71348); 5) [Rozmowa z płk. A. Kruczyńskim, RMF24, 2023](https://www.rmf24.pl/radio-rmf24/news-plk-a-kruczynski-oficer-grom-na-makiecie-platformy-trenowali,nId,6666641); 6) [Polish GROM Special Forces, SOFREP](https://sofrep.com/news/polish-grom-special-forces-thunder-a-valuable-ally-during-the-gwot)",
+   "opisUwagi": "Historia armii USA datuje zajęcie platform już na 19 marca wieczorem, inne źródła na noc po rozpoczęciu inwazji. O udziale GROM piszą głównie prasa i uczestnicy.",
+   "panstwa": [
+    "Stany Zjednoczone"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw115-2-1a"
+  },
+  {
+   "rok": 2003,
+   "rokDo": 2003,
+   "id": "zw115-2-1e",
+   "kat": "konflikty-2003",
+   "typ": "znacznik",
+   "nazwa": "Brytyjczycy zdobywają Basrę",
+   "data": "20 marca - 7 kwietnia 2003 r.",
+   "lat": 30.5085,
+   "lng": 47.7804,
+   "kolor": "#ff5252",
+   "symbol": "zdobycie",
+   "rozmiar": 1.35,
+   "opis": "Od 20 marca do 7 kwietnia 2003 r. brytyjska 1. Dywizja Pancerna otaczała i zajmowała Basrę, drugie miasto Iraku. Zadaniem Brytyjczyków było ochronić pola naftowe południa i skrzydło Amerykanów, a plan nie wymagał wejścia do samego miasta. Dywizją dowodził gen. Robin Brims, który miał 7. Brygadę Pancerną, 16. Brygadę Szturmowo-Powietrzną i 3. Brygadę Komandosów piechoty morskiej. Południowym regionem Iraku kierował kuzyn prezydenta gen. Ali Hasan al-Madżid, a opór stawiali głównie Fedaini Saddama i milicja partii Baas. Kampanię rozpoczął śmigłowcowy desant na półwysep Al-Fau, a pod koniec marca Brytyjczycy opanowali większość miasta Az-Zubajr. Zamiast szturmu Brims wybrał nocne rajdy na kwatery przeciwnika, które wskazywali miejscowi Irakijczycy. 4 kwietnia lotnictwo zbombardowało domniemaną kwaterę Al-Madżida; ocalał, ale plotka o jego śmierci osłabiła milicje. 6 kwietnia rozpoznanie napotkało niewielki opór, więc Brims posłał do miasta główne siły z trzech stron, a rankiem 7 kwietnia Basra była pod jego kontrolą. Do 1 maja w całej operacji „Telic” zginęło 33 brytyjskich żołnierzy, a pełnych danych o stratach irackich w mieście brak. Zaraz po walkach zaczęły się grabieże, na które Brytyjczycy nie byli przygotowani, a ich działania w południowym Iraku trwały jeszcze sześć lat.",
+   "opisZrodla": "1) [J. Rayburn, F. Sobchak (red.), The U.S. Army in the Iraq War, t. 1, U.S. Army War College Press, 2019, s. 98-99](https://archive.org/details/the-u.-s.-army-in-the-iraq-war-invasion-insurgency-and-civil-war-2003-2006-volume-1-of-2); 2) [The Report of the Iraq Inquiry (raport Chilcota), Londyn 2016, streszczenie, s. 86-88; sekcja 6.3, s. 78; sekcja 8, s. 13-70](https://archive.org/details/iraq-inquiry-report-combined); 3) [Iraq War: Invasion, National Army Museum, Londyn](https://www.nam.ac.uk/explore/iraq-war-invasion); 4) [230320 Al Faw becomes Corps Memorable Date, Royal Navy, 2023](https://www.royalnavy.mod.uk/news/2023/march/20/230320-al-faw-becomes-corps-memorable-date)",
+   "opisUwagi": "Muzeum armii brytyjskiej datuje zajęcie Basry na 6 kwietnia, raport Chilcota na noc z 6 na 7 kwietnia, a historia armii USA na ranek 7 kwietnia.",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw115-2-1e"
+  },
+  {
+   "rok": 2003,
+   "rokDo": 2003,
+   "id": "zw115-2-1c",
+   "kat": "konflikty-2003",
+   "typ": "znacznik",
+   "nazwa": "Bitwa o Nasiriję",
+   "data": "23 marca - 2 kwietnia 2003 r.",
+   "lat": 31.058,
+   "lng": 46.2573,
+   "kolor": "#ff5252",
+   "symbol": "bitwa",
+   "rozmiar": 0.75,
+   "opis": "Od 23 marca do 2 kwietnia 2003 r. piechota morska USA walczyła o Nasiriję (An-Nasiriyah), miasto z mostami na Eufracie i Kanale Saddama. Przez miasto biegła droga nr 7 do Al-Kut, której potrzebowała 1. Dywizja Piechoty Morskiej w marszu na Bagdad. Nacierała Grupa Zadaniowa „Tarawa”, czyli 2. Brygada Ekspedycyjna Piechoty Morskiej, licząca około 5800 ludzi, pod dowództwem gen. Richarda Natonskiego. Bronili się żołnierze irackiej 11. Dywizji Piechoty, Fedaini Saddama i milicja partii Baas, często w cywilnych ubraniach. Rankiem 23 marca do miasta wjechała przez pomyłkę 507. Kompania Remontowa wojsk lądowych, która w zasadzce straciła 11 zabitych i 7 wziętych do niewoli. Tego dnia poległo też 18 żołnierzy piechoty morskiej z kompanii C 1. batalionu, a część trafił omyłkowo amerykański samolot szturmowy A-10. 24 i 25 marca Amerykanie przeprowadzili przez miasto kolumny idące na północ, a potem oczyszczali kolejne dzielnice. W nocy z 1 na 2 kwietnia siły specjalne wywiozły ze szpitala ranną szer. Jessicę Lynch, której miejsce pobytu wskazał iracki prawnik Mohammed. Komisja wojskowa ustaliła, że co najmniej 8 z 18 poległych zginęło od ognia irackiego, a w sprawie pozostałych 10 nie dało się tego rozstrzygnąć. Bitwa pokazała, że ludność i nieregularne oddziały południa nie poddadzą się tak łatwo, jak przewidywali planiści.",
+   "opisZrodla": "1) [R. Andrew, U.S. Marines in Battle: An-Nasiriyah, 23 March - 2 April 2003, History Division USMC, s. 5-42](https://archive.org/details/u.-s.-marines-in-battle-an-nasiriyah-23-march-2-april-2003); 2) [G. Fontenot, E. J. Degen, D. Tohn, On Point: The United States Army in Operation Iraqi Freedom, Combat Studies Institute Press, 2004, s. 89, 154-160](https://archive.org/details/DTIC_ADA524388); 3) [J. Rayburn, F. Sobchak (red.), The U.S. Army in the Iraq War, t. 1, U.S. Army War College Press, 2019, s. 88-93](https://archive.org/details/the-u.-s.-army-in-the-iraq-war-invasion-insurgency-and-civil-war-2003-2006-volume-1-of-2); 4) [N. E. Reynolds, U.S. Marines in Iraq, 2003: Basrah, Baghdad and Beyond, History Division USMC, 2007, s. 66-75](https://archive.org/details/u.-s.-marines-in-iraq-2003-basrah-baghdad-and-beyond)",
+   "opisUwagi": "Opisy pochodzą ze źródeł amerykańskich, a pewnych danych o stratach irackich brak.",
+   "panstwa": [
+    "Stany Zjednoczone"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw115-2-1c"
+  },
+  {
+   "rok": 2003,
+   "rokDo": 2003,
+   "id": "zw115-2-1d",
+   "kat": "ruchy-bliski-wschod-2003",
+   "typ": "ruch",
+   "nazwa": "Spadochroniarze 173. Brygady → północny Irak",
+   "data": "26 marca 2003 r.",
+   "strona": "Stany Zjednoczone",
+   "pkt": [
+    [
+     45.547,
+     11.548
+    ],
+    [
+     46.071,
+     12.595
+    ],
+    [
+     36.534,
+     44.34
+    ],
+    [
+     35.468,
+     44.392
+    ]
+   ],
+   "kolor": "#e040fb",
+   "rodzajRuchu": "desant-powietrzny",
+   "grubosc": 5,
+   "opis": "Wieczorem 26 marca 2003 r. spadochroniarze amerykańskiej 173. Brygady Powietrznodesantowej skoczyli na lotnisko Baszur (Bashur) w irackim Kurdystanie. Mieli zastąpić 4. Dywizję Piechoty, której Turcja nie pozwoliła przejść przez swoje terytorium, i zagrozić Irakijczykom od północy. Brygadą, podporządkowaną siłom specjalnym na północy kraju, dowodził płk William Mayville, który o 20.10 wyskoczył jako pierwszy. Samoloty transportowe C-17 leciały z bazy Aviano we Włoszech około czterech i pół godziny, a brygada stacjonowała w Vicenzy. W 58 sekund na ziemię skoczyło łącznie około 960 żołnierzy, a 32 nie zdążyło opuścić maszyn. Lotnisko zabezpieczali już kurdyjscy peszmergowie i amerykańskie siły specjalne, więc walki nie było. Skoczkowie wylądowali w głębokim błocie na odcinku około 9 kilometrów i zbierali się 15 godzin, a 19 z nich odniosło obrażenia. W ciągu 96 godzin samoloty wykonały 62 loty i dowiozły resztę sił, łącznie 2160 ludzi i 381 sztuk sprzętu, w tym czołgi Abrams. Dowódcy iraccy pozostawili na północy dywizje, które mogły wesprzeć obronę Bagdadu, a brygada ruszyła później ku Kirkukowi, porzuconemu przez armię 10 kwietnia. Był to pierwszy skok bojowy całej brygady od inwazji na Panamę w 1989 r.",
+   "opisZrodla": "1) [G. Fontenot, E. J. Degen, D. Tohn, On Point: The United States Army in Operation Iraqi Freedom, Combat Studies Institute Press, 2004, s. 78, 222-231](https://archive.org/details/DTIC_ADA524388); 2) [J. Rayburn, F. Sobchak (red.), The U.S. Army in the Iraq War, t. 1, U.S. Army War College Press, 2019, s. 94-95, 118-119](https://archive.org/details/the-u.-s.-army-in-the-iraq-war-invasion-insurgency-and-civil-war-2003-2006-volume-1-of-2); 3) [Rumsfeld: U.S., Kurds Capture Another Key Northern City, RFE/RL, 11 IV 2003](https://www.globalsecurity.org/wmd/library/news/iraq/2003/iraq-030411-rfel-083844.htm)",
+   "opisUwagi": "Szczegóły skoku pochodzą tylko z dwóch historii oficjalnych armii USA, które podają 963 albo 965 skoczków; trzecie źródło potwierdza jedynie sytuację pod Kirkukiem.",
+   "panstwa": [
+    "Stany Zjednoczone"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw115-2-1d"
+  },
+  {
+   "rok": 2003,
+   "rokDo": 2003,
+   "id": "zw115-2-1f",
+   "kat": "konflikty-2003",
+   "typ": "znacznik",
+   "nazwa": "Rajdy pancerne na Bagdad",
+   "data": "5-7 kwietnia 2003 r.",
+   "lat": 33.308,
+   "lng": 44.391,
+   "kolor": "#ff5252",
+   "symbol": "zdobycie",
+   "rozmiar": 1.35,
+   "opis": "5 i 7 kwietnia 2003 r. 2. Brygada amerykańskiej 3. Dywizji Piechoty przeprowadziła dwa rajdy pancerne w głąb Bagdadu, nazwane przez żołnierzy „thunder runs”. Dowódca V Korpusu gen. William Wallace zamierzał przez około miesiąc uderzać w cele w mieście z baz na jego obrzeżach. Brygadą dowodził płk David Perkins, a zgodę na natarcia dał dowódca dywizji gen. Buford Blount. Stolicy broniły nieskoordynowane grupy Specjalnej Gwardii Republikańskiej, Fedainów Saddama i ochotników. 5 kwietnia batalion czołgów ppłk. Erica Schwartza przebił się autostradą nr 8 na lotnisko w 2 godziny i 20 minut, tracąc jeden czołg i jednego zabitego. Iracki minister informacji Muhammad Said as-Sahhaf zaprzeczył w telewizji, że Amerykanie w ogóle byli w mieście. 7 kwietnia Perkins poprowadził całą brygadę do dzielnicy rządowej i placu defilad, a jego piechota broniła trzech skrzyżowań na drodze zaopatrzenia. Rozkaz wycofania się po kilku godzinach do niego nie dotarł, więc został w centrum na noc, choć pocisk rakietowy trafił w stanowisko dowodzenia brygady. 3. Brygada od 6 kwietnia zamykała miasto od północy i przez 60 godzin odpierała kontrataki. Saddam Husajn omawiał jeszcze obronę stolicy, gdy czołgi stały przed jego pałacem, a historycy armii uznali, że rajd skrócił walki o tygodnie.",
+   "opisZrodla": "1) [J. Rayburn, F. Sobchak (red.), The U.S. Army in the Iraq War, t. 1, U.S. Army War College Press, 2019, s. 99-102](https://archive.org/details/the-u.-s.-army-in-the-iraq-war-invasion-insurgency-and-civil-war-2003-2006-volume-1-of-2); 2) [G. Fontenot, E. J. Degen, D. Tohn, On Point: The United States Army in Operation Iraqi Freedom, Combat Studies Institute Press, 2004, s. 335-374](https://archive.org/details/DTIC_ADA524388); 3) [K. M. Woods i in., Iraqi Perspectives Project: A View of Operation Iraqi Freedom from Saddam’s Senior Leadership, Joint Center for Operational Analysis, 2006, s. 147-150](https://archive.org/details/DTIC_ADA446305)",
+   "opisUwagi": "Przebieg walk opisują historie wojskowe USA; stronę iracką znamy z przesłuchań i dokumentów zdobytych przez Amerykanów.",
+   "panstwa": [
+    "Stany Zjednoczone"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw115-2-1f"
+  },
+  {
+   "rok": 2003,
+   "rokDo": 2003,
+   "id": "zw115-2-1g",
+   "kat": "konflikty-2003",
+   "typ": "znacznik",
+   "nazwa": "Upadek Bagdadu",
+   "data": "9 kwietnia 2003 r.",
+   "lat": 33.3145,
+   "lng": 44.4205,
+   "kolor": "#ff5252",
+   "symbol": "zdobycie",
+   "rozmiar": 1.75,
+   "opis": "9 kwietnia 2003 r. rząd Saddama Husajna stracił panowanie nad Bagdadem, a piechota morska USA obaliła jego pomnik na placu Firdaus. Dwa dni wcześniej czołgi 3. Dywizji Piechoty zajęły dzielnicę rządową na zachodnim brzegu Tygrysu. Wschodnią część miasta oczyszczała 1. Dywizja Piechoty Morskiej gen. Jamesa Mattisa. Obrońcy byli rozproszeni, a Saddam po raz ostatni pokazał się publicznie w dzielnicy Al-Azamijja, po czym opuścił stolicę. Około 17.00 na plac przed hotelem „Palestyna”, w którym przebywało co najmniej 200 dziennikarzy, wjechał 3. batalion 4. pułku piechoty morskiej ppłk. Bryana McCoya. Grupa Irakijczyków uderzała w cokół młotem, a gdy nie dała rady, McCoy za zgodą przełożonego pozwolił użyć wozu ewakuacyjnego M88. Kpr. Edward Chin zakrył twarz posągu flagą USA, którą po kilkudziesięciu sekundach zastąpiono iracką. Reporter Peter Maass ustalił, że na placu było najwyżej kilkaset osób, w tym wielu dziennikarzy i żołnierzy, choć w telewizji wyglądało to na masowe święto. 10 kwietnia trwały jeszcze walki o pałac Al-Azamijja, w których 5. pułk stracił jednego zabitego i 42 rannych. Upadek stolicy zakończył zorganizowany opór armii irackiej, ale władzy nie miał kto przejąć i w mieście zaczęły się grabieże.",
+   "opisZrodla": "1) [J. Rayburn, F. Sobchak (red.), The U.S. Army in the Iraq War, t. 1, U.S. Army War College Press, 2019, s. 102-103](https://archive.org/details/the-u.-s.-army-in-the-iraq-war-invasion-insurgency-and-civil-war-2003-2006-volume-1-of-2); 2) [N. E. Reynolds, U.S. Marines in Iraq, 2003: Basrah, Baghdad and Beyond, History Division USMC, 2007, s. 101-104](https://archive.org/details/u.-s.-marines-in-iraq-2003-basrah-baghdad-and-beyond); 3) [P. Maass, The Toppling: How the Media Inflated a Minor Moment in a Long War, ProPublica/„The New Yorker”, 2011](https://www.propublica.org/article/the-toppling-saddam-statue-firdos-square-baghdad); 4) [G. Fontenot, E. J. Degen, D. Tohn, On Point: The United States Army in Operation Iraqi Freedom, Combat Studies Institute Press, 2004, s. 336-337](https://archive.org/details/DTIC_ADA524388)",
+   "opisUwagi": "Relacja zespołu operacji psychologicznych armii przypisuje pomysł obalenia pomnika pułkownikowi piechoty morskiej, a Maass wskazuje na sierżanta z wozu ewakuacyjnego i prośby Irakijczyków.",
+   "panstwa": [
+    "Stany Zjednoczone"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw115-2-1g"
+  },
+  {
+   "rok": 2003,
+   "rokDo": 2003,
+   "id": "zw115-2-1h",
+   "kat": "konflikty-2003",
+   "typ": "znacznik",
+   "nazwa": "Kirkuk, Mosul i Tikrit",
+   "data": "10-15 kwietnia 2003 r.",
+   "lat": 35.4681,
+   "lng": 44.3922,
+   "kolor": "#ff5252",
+   "symbol": "zdobycie",
+   "rozmiar": 1.35,
+   "opis": "Od 10 do 15 kwietnia 2003 r. Kurdowie i wojska USA zajęli Kirkuk, Mosul i Tikrit, ostatnie duże miasta w rękach irackiej armii. Po upadku Bagdadu iracki I i V Korpus na północy rozpadały się, a żołnierze porzucali broń. Atakowali peszmergowie Patriotycznej Unii Kurdystanu i Demokratycznej Partii Kurdystanu, amerykańskie siły specjalne płk. Charlesa Clevelanda oraz piechota morska. 10 kwietnia oddziały Dżalala Talabaniego weszły do Kirkuku niemal bez walki, wbrew wcześniejszym ustaleniom z Amerykanami. Turcja obawiała się powstania państwa kurdyjskiego i uspokoiła się dopiero, gdy Waszyngton obiecał usunąć Kurdów z miasta. 11 kwietnia dowódca V Korpusu podpisał zawieszenie broni pod Mosulem, a w mieście splądrowano urzędy i podpalono targ. 12 kwietnia na Tikrit, rodzinne strony Saddama, wyruszyła spod Bagdadu Grupa Zadaniowa „Tripoli” gen. Johna Kelly’ego, która po drodze uwolniła w Samarze siedmioro jeńców. Do 14 kwietnia weszła do miasta, a 15 kwietnia walki tam ustały. Tego dnia i następnego piechota morska strzelała do tłumu w Mosulu; dowództwo mówiło o uzbrojonych napastnikach, a agencja AFP o 12 zabitych i 60 rannych. Tikrit był ostatnim dużym ośrodkiem bronionym przez zwolenników Saddama, a spór Kurdów, Arabów i Turkmenów o Kirkuk trwał jeszcze przez lata.",
+   "opisZrodla": "1) [J. Rayburn, F. Sobchak (red.), The U.S. Army in the Iraq War, t. 1, U.S. Army War College Press, 2019, s. 114-119](https://archive.org/details/the-u.-s.-army-in-the-iraq-war-invasion-insurgency-and-civil-war-2003-2006-volume-1-of-2); 2) [N. E. Reynolds, U.S. Marines in Iraq, 2003: Basrah, Baghdad and Beyond, History Division USMC, 2007, s. 107-120](https://archive.org/details/u.-s.-marines-in-iraq-2003-basrah-baghdad-and-beyond); 3) [RFE/RL Iraq Report, 18 IV 2003](https://www.rferl.org/a/1343118.html); 4) [K. Moore, Iraq: Mosul Falls, RFE/RL, 11 IV 2003](https://www.rferl.org/a/1102910.html); 5) [Kirkuk Falls to Kurdish Fighters, PBS NewsHour, 10 IV 2003](https://www.pbs.org/newshour/nation/middle_east-jan-june03-kirkuk_04-10)",
+   "opisUwagi": "Lista podawała 14 kwietnia, ale historia piechoty morskiej USA datuje wygaśnięcie walk o Tikrit na 15 kwietnia.",
+   "panstwa": [
+    "Stany Zjednoczone",
+    "Irak"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw115-2-1h"
+  },
+  {
+   "rok": 2003,
+   "rokDo": 2003,
+   "id": "zw115-2-3",
+   "kat": "dyplomacja-2003",
+   "typ": "znacznik",
+   "nazwa": "Bush ogłasza koniec głównych walk w Iraku",
+   "data": "1 maja 2003 r.",
+   "lat": 32.7157,
+   "lng": -117.1611,
+   "kolor": "#ffd740",
+   "symbol": "mikrofon",
+   "opis": "Prezydent USA George W. Bush 1 maja 2003 r. ogłosił na lotniskowcu „Abraham Lincoln” koniec głównych działań bojowych w Iraku. Okręt płynął wtedy koło San Diego w Kalifornii, a przemówienie transmitowała telewizja. Bush przyleciał na pokład w kabinie samolotu S-3B Viking, w kombinezonie lotniczym, a o 18.00 zaczął mówić do załogi zebranej na pokładzie. Podziękował wojskom Wielkiej Brytanii, Australii i Polski, które „dzieliły trudy wojny”. Zastrzegł, że w Iraku zostało dużo trudnej pracy: przywrócenie porządku, ściganie ludzi Saddama Husajna i budowa demokratycznego rządu. Zapowiedział sprawdzenie setek miejsc, w których mogła być ukryta broń chemiczna i biologiczna, i twierdził, że schwytano lub zabito już blisko połowę dowódców Al-Kaidy. Za jego plecami wisiał transparent „Mission Accomplished” („Zadanie wykonane”), później wielokrotnie przypominany prezydentowi. Tego samego dnia dowództwo oficjalnie przeszło do fazy stabilizacji, a sztab wojsk lądowych przekształcono w połączone zgrupowanie CJTF-7. Do tego dnia zginęło około 148 Amerykanów i 33 Brytyjczyków, przy czym brytyjskie straty były mniejsze, niż zakładano przed inwazją. Według historyków armii USA optymizm przemówienia rozmijał się z chaosem w kraju, w którym wkrótce wybuchło powstanie.",
+   "opisZrodla": "1) [G. W. Bush, Address to the Nation on Iraq from the U.S.S. Abraham Lincoln, 1 V 2003, The American Presidency Project](https://www.presidency.ucsb.edu/documents/address-the-nation-iraq-from-the-uss-abraham-lincoln); 2) [J. Rayburn, F. Sobchak (red.), The U.S. Army in the Iraq War, t. 1, U.S. Army War College Press, 2019, s. 126-127](https://archive.org/details/the-u.-s.-army-in-the-iraq-war-invasion-insurgency-and-civil-war-2003-2006-volume-1-of-2); 3) [J. Singal, C. Lim, M. J. Stephey, May 2003: Victory Lap, „Time”, 19 III 2010](https://content.time.com/time/specials/packages/article/0,28804,1967340_1967342_1967408,00.html); 4) [C. Conetta, The Wages of War: Iraqi Combatant and Noncombatant Fatalities in the 2003 Conflict, Project on Defense Alternatives, 2003](https://comw.org/pda/0310rm8exsum.html); 5) [The Report of the Iraq Inquiry (raport Chilcota), Londyn 2016, sekcja 6.3, s. 78](https://archive.org/details/iraq-inquiry-report-combined)",
+   "panstwa": [
+    "Stany Zjednoczone"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw115-2-3"
+  },
+  {
+   "rok": 2003,
+   "rokDo": 2003,
+   "id": "zw115-3-1",
+   "kat": "dyplomacja-2003",
+   "typ": "znacznik",
+   "nazwa": "Zakaz partii Baas i rozwiązanie armii irackiej",
+   "data": "16-23 maja 2003 r.",
+   "lat": 33.3406,
+   "lng": 44.4009,
+   "kolor": "#ffd740",
+   "symbol": "rozkaz",
+   "opis": "16 i 23 maja 2003 r. Tymczasowe Władze Koalicyjne (CPA) w Bagdadzie wydały dwa rozporządzenia, które usunęły z urzędów członków partii Baas i rozwiązały iracką armię. Irak po obaleniu Saddama Husajna nie miał rządu, a 22 maja Rada Bezpieczeństwa ONZ uznała w rezolucji nr 1483 uprawnienia państw okupujących. Rozporządzenia podpisał szef CPA Paul Bremer, który przybył do Bagdadu kilka dni wcześniej. Pierwsze zakazywało pracy w administracji osobom z czterech najwyższych szczebli Baas, partii liczącej około dwóch milionów ludzi. Wywiad USA oceniał, że obejmie to 20 tysięcy osób, lecz historia armii amerykańskiej podaje od 30 do 50 tysięcy zwolnionych. Drugie, przygotowane przez doradcę do spraw bezpieczeństwa Waltera Slocombe’a, likwidowało ministerstwo obrony, siły zbrojne i służby wywiadu oraz wstrzymywało wypłaty. Przeciw szerokiej czystce protestował gen. Jay Garner, poprzednik Bremera, a sekretarz stanu Colin Powell mówił później, że o rozwiązaniu armii nikt go nie uprzedził. Zwolnieni żołnierze demonstrowali w miastach, padli zabici, więc w czerwcu CPA przywróciły część wypłat. Nowe wojsko miało liczyć około 40 tysięcy ludzi i powstać w ciągu dwóch i pół roku. Slocombe bronił decyzji, wskazując, że dawna armia i tak się rozeszła, ale amerykański inspektor do spraw odbudowy Iraku uznał, że oba kroki poważnie utrudniły rządzenie krajem.",
+   "opisZrodla": "1) [Special Inspector General for Iraq Reconstruction, Hard Lessons: The Iraq Reconstruction Experience, 2009, rozdz. 6, s. 72-76](https://archive.org/details/DTIC_ADA493696); 2) [J. Rayburn, F. Sobchak (red.), The U.S. Army in the Iraq War, t. 1, U.S. Army War College Press, 2019, s. 141-145](https://archive.org/details/the-u.-s.-army-in-the-iraq-war-invasion-insurgency-and-civil-war-2003-2006-volume-1-of-2); 3) [The Report of the Iraq Inquiry (raport Chilcota), Londyn 2016, sekcja 11.1 i 12.1, s. 93](https://archive.org/details/iraq-inquiry-report-combined)",
+   "panstwa": [
+    "Irak"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw115-3-1"
+  },
+  {
+   "rok": 2003,
+   "rokDo": 2003,
+   "id": "zw115-3-2",
+   "kat": "ruchy-bliski-wschod-2003",
+   "typ": "ruch",
+   "nazwa": "Wojska polskie i sojusznicy → strefa Środkowo-Południowa",
+   "data": "31 lipca - 3 września 2003 r.",
+   "strona": "Polska",
+   "pkt": [
+    [
+     53.429,
+     14.553
+    ],
+    [
+     53.564,
+     14.829
+    ],
+    [
+     29.37,
+     47.978
+    ],
+    [
+     32.464,
+     44.42
+    ]
+   ],
+   "kolor": "#ffffff",
+   "rodzajRuchu": "przerzut",
+   "grubosc": 5,
+   "opis": "Od 31 lipca do 3 września 2003 r. polscy żołnierze i ich sojusznicy przerzucili się przez Kuwejt do środkowego Iraku i przejęli tam strefę Środkowo-Południową. Mieli zluzować amerykańską piechotę morską, a prezydent Aleksander Kwaśniewski zgodził się 6 czerwca na wysłanie do 2500 żołnierzy. Wielonarodową Dywizją Centrum-Południe dowodził gen. Andrzej Tyszkiewicz, a trzon polskich sił dała 12. Szczecińska Dywizja Zmechanizowana. Grupa przygotowawcza, 96 Polaków, już od czerwca urządzała kwaterę w obozie Babilon koło Al-Hilli. Po pożegnaniu w Szczecinie 31 lipca pierwszy samolot z 200 żołnierzami odleciał 4 sierpnia z Goleniowa. Żołnierze przyzwyczajali się do upału w obozie Kojot na kuwejckiej pustyni, a potem przez kilka tygodni ruszali na północ konwojami, z których ostatni wyjechał 31 sierpnia. Przejęcie Nadżafu, przewidzianego dla Hiszpanów, opóźnił zamach z 29 sierpnia, dlatego batalion piechoty morskiej USA został tam na dłużej. 3 września gen. James Conway przekazał w Babilonie pięć prowincji: Karbalę, Babil, Nadżaf, Kadisiję i Wasit. Dywizja liczyła od 8 do 10 tysięcy ludzi z około 20 państw, w tym blisko 2400 Polaków, 1600 Ukraińców i 1300 Hiszpanów. Wiele kontyngentów musiało pytać swoje stolice o zgodę na rozkazy, więc dywizja, choć uważana za siłę stabilizacyjną, z trudem prowadziła wspólne działania bojowe.",
+   "opisZrodla": "1) [J. Rayburn, F. Sobchak (red.), The U.S. Army in the Iraq War, t. 1, U.S. Army War College Press, 2019, s. 159-160](https://archive.org/details/the-u.-s.-army-in-the-iraq-war-invasion-insurgency-and-civil-war-2003-2006-volume-1-of-2); 2) [Ł. Kulesa, Wielonarodowa Dywizja Centrum-Południe w Iraku: próba bilansu, „Biuletyn PISM” 2005, nr 33](https://digit.pism.pl//Content/4032/Biuletyn%20PISM%20nr%2033%20(278)%205%20maja%202005%20r.pdf); 3) [M. Lasoń, Początki misji stabilizacyjnej Polskiego Kontyngentu Wojskowego w Iraku, „Doctrina. Studia Społeczno-Polityczne” 2010, nr 7](https://czasopisma.uph.edu.pl/doctrina/article/download/1424/1236/2352); 4) [Ostatnia grupa polskich żołnierzy wyruszyła z Kuwejtu do Iraku, Wirtualna Polska, 31 VIII 2003](https://wiadomosci.wp.pl/ostatnia-grupa-polskich-zolnierzy-wyruszyla-z-kuwejtu-do-iraku-6039102680196225a); 5) [A. Tarczykowska, Z misją do Iraku, „Głos Szczeciński”, 5 VIII 2003](https://gs24.pl/z-misja-do-iraku/ar/5091090); 6) [I MEF transfers authority for southern Iraq to Polish-led division, U.S. Marine Corps, 2003](https://www.imef.marines.mil/Media-Room/Stories/Article/Article/534663/i-mef-transfers-authority-for-southern-iraq-to-polish-led-division); 7) [A. Jabłońska, Przekleństwo Babilonu, „Wprost”, 5 VII 2003](https://www.wprost.pl/46183)",
+   "opisUwagi": "Liczbę państw źródła podają od 19 do 23, zależnie od miesiąca i sposobu liczenia. Trasa na mapie pokazuje drogę Polaków; inne kontyngenty przybywały osobno.",
+   "panstwa": [
+    "Polska"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw115-3-2"
+  },
+  {
+   "rok": 2003,
+   "rokDo": 2003,
+   "id": "zw115-3-3",
+   "kat": "represje-2003",
+   "typ": "znacznik",
+   "nazwa": "Zamach na ambasadę Jordanii w Bagdadzie",
+   "data": "7 sierpnia 2003 r.",
+   "lat": 33.3406,
+   "lng": 44.4009,
+   "kolor": "#69f0ae",
+   "symbol": "zamach",
+   "opis": "7 sierpnia 2003 r. przed ambasadą Jordanii w Bagdadzie wybuchł samochód pułapka, który zabił co najmniej 11, a według późniejszych danych 17 osób. Celem była placówka arabskiego państwa, które przed wojną utrzymywało bliskie stosunki z Irakiem, a potem, w oczach części Irakijczyków, pomagało Amerykanom. Do ataku nikt się wtedy nie przyznał, a dopiero pod koniec roku dowództwo koalicji miało dowody wskazujące na grupę Jordańczyka Abu Musaba az-Zarkawiego. Tydzień wcześniej król Jordanii Abdullah II udzielił azylu dwóm córkom Saddama Husajna i ich dzieciom. Wybuch zburzył część zewnętrznego muru, podpalił kilka samochodów i lekko uszkodził budynek ambasady. Według kpt. Ahmada Sulajmana z irackiej policji wszyscy zabici znajdowali się poza terenem placówki. Zaraz potem na dziedziniec wszedł tłum Irakijczyków, który zniszczył jordańską flagę i portrety króla. Dowódca wojsk koalicji gen. Ricardo Sanchez nazwał zamach największym atakiem na cel cywilny od zakończenia głównych walk. Rannych zostało od 40 do ponad 60 osób, w tym według pierwszych doniesień jordański konsul, a rząd w Ammanie zapowiedział, że nadal będzie pomagał Irakowi. Był to początek serii zamachów na ambasady, organizacje międzynarodowe i sojuszników USA, która miała odciąć Amerykanów od zagranicznej pomocy.",
+   "opisZrodla": "1) [J. Rayburn, F. Sobchak (red.), The U.S. Army in the Iraq War, t. 1, U.S. Army War College Press, 2019, s. 176, 199, 238-240](https://archive.org/details/the-u.-s.-army-in-the-iraq-war-invasion-insurgency-and-civil-war-2003-2006-volume-1-of-2); 2) [A. Krushelnycky, Iraq: At Least 11 Dead In Jordanian Embassy Bombing In Baghdad, RFE/RL, 7 VIII 2003](https://www.rferl.org/a/1103998.html); 3) [Chronology of bomb attacks in Iraq, Al Jazeera, 28 X 2003](https://www.aljazeera.com/news/2003/10/28/chronology-of-bomb-attacks-in-iraq)",
+   "opisUwagi": "Pierwsze doniesienia mówiły o 11 zabitych, historia armii USA i Al Jazeera podają 17.",
+   "panstwa": [
+    "Irak"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw115-3-3"
+  },
+  {
+   "rok": 2003,
+   "rokDo": 2003,
+   "id": "zw115-3-10",
+   "kat": "represje-2003",
+   "typ": "znacznik",
+   "nazwa": "Zamachy na Czerwony Krzyż i komisariaty w Bagdadzie",
+   "data": "27 października 2003 r.",
+   "lat": 33.3406,
+   "lng": 44.4009,
+   "kolor": "#69f0ae",
+   "symbol": "zamach",
+   "opis": "27 października 2003 r., na początku ramadanu, zamachowcy samobójcy zaatakowali w Bagdadzie siedzibę Międzynarodowego Komitetu Czerwonego Krzyża i kilka komisariatów. Uderzyli w organizację, która działała w Iraku od 1980 r., oraz w policję odbudowywaną z pomocą Amerykanów. Nikt nie przyznał się do ataku, a historia armii USA wiąże go z „ofensywą ramadanową”, na którą umówiło się kilka sunnickich grup zbrojnych. Dzień wcześniej rakiety trafiły w hotel Raszid, w którym mieszkał zastępca sekretarza obrony USA Paul Wolfowitz. Około 8.30 pod siedzibę Czerwonego Krzyża podjechał pojazd przypominający karetkę i wybuchł na zaporach kilkanaście metrów od wejścia. W ciągu 45 minut eksplodowały kolejne samochody przy komisariatach w dzielnicach Asz-Szaab, Al-Bajja i Al-Chadra. Jeden z ataków policjanci udaremnili, zatrzymując rannego napastnika. Iracki wiceminister spraw wewnętrznych Ahmad Ibrahim podał, że zginęły 34 osoby, w tym 8 policjantów, a ponad 200 odniosło rany. Przy siedzibie Czerwonego Krzyża zginęło co najmniej 10 ludzi, głównie iraccy strażnicy i robotnicy. Był to najkrwawszy dzień w stolicy od upadku Saddama Husajna, a ONZ i część organizacji pomocowych wycofały potem zagranicznych pracowników.",
+   "opisZrodla": "1) [J. Rayburn, F. Sobchak (red.), The U.S. Army in the Iraq War, t. 1, U.S. Army War College Press, 2019, s. 229-233](https://archive.org/details/the-u.-s.-army-in-the-iraq-war-invasion-insurgency-and-civil-war-2003-2006-volume-1-of-2); 2) [R. Russell, M. Georgy, Iraq bombs at Red Cross and police kill 33 in Baghdad, Reuters/ReliefWeb, 27 X 2003](https://reliefweb.int/report/iraq/iraq-bombs-red-cross-and-police-kill-33-baghdad); 3) [S. Danilochkin, Iraq: Four Suicide Bombers Kill At Least 34 In Baghdad, RFE/RL, 27 X 2003](https://www.globalsecurity.org/military/library/news/2003/10/mil-031027-rferl-165321.htm); 4) [NBC News, 19 VIII 2004](https://www.nbcnews.com/id/wbna5757637)",
+   "opisUwagi": "Agencje pisały o czterech zamachach, historia armii USA wymienia sześć; liczbę zabitych podawano od 33 do 35.",
+   "panstwa": [
+    "Irak"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw115-3-10"
+  },
+  {
+   "rok": 2003,
+   "rokDo": 2003,
+   "id": "zw115-3-6",
+   "kat": "represje-2003",
+   "typ": "znacznik",
+   "nazwa": "Zamach na włoską bazę w Nasirii",
+   "data": "12 listopada 2003 r.",
+   "lat": 31.058,
+   "lng": 46.2573,
+   "kolor": "#69f0ae",
+   "symbol": "zamach",
+   "opis": "12 listopada 2003 r. o 10.40 cysterna z materiałem wybuchowym eksplodowała przed włoską bazą „Maestrale” w Nasirii na południu Iraku. Baza mieściła się w dawnej siedzibie izby handlowej i służyła karabinierom z Wielonarodowej Jednostki Specjalistycznej (MSU). Historia armii USA przypisuje zamach siatce Jordańczyka Abu Musaba az-Zarkawiego, a przygotowanie ładunku miał przyznać aresztowany w 2005 r. Abu Omar al-Kurdi. Był to czas nasilonych ataków w miesiącu ramadan, wymierzonych także w sojuszników Stanów Zjednoczonych. Wartownik Andrea Filippa ostrzelał kabinę cysterny, która przełamała szlaban i zatrzymała się na umocnieniach około 25 metrów od budynku. Wybuch objął też skład amunicji znajdujący się na terenie bazy. Zginęło 28 osób: 12 karabinierów, 5 żołnierzy i 2 cywilów z Włoch oraz 9 Irakijczyków, licząc z dwoma napastnikami. Rannych zostało 20 Włochów i co najmniej 100 mieszkańców miasta. Włoskie sądy uniewinniły dowódców w sprawie karnej, ale w 2019 r. sąd kasacyjny nakazał gen. Brunowi Stano wypłatę odszkodowań, bo zlekceważył ostrzeżenia. Była to największa jednorazowa strata włoskiego wojska od II wojny światowej, po której rząd w Rzymie ograniczył zadania swoich oddziałów w Iraku.",
+   "opisZrodla": "1) [J. Rayburn, F. Sobchak (red.), The U.S. Army in the Iraq War, t. 1, U.S. Army War College Press, 2019, s. 231-233, 266](https://archive.org/details/the-u.-s.-army-in-the-iraq-war-invasion-insurgency-and-civil-war-2003-2006-volume-1-of-2); 2) [L’attentato di Nassiriya, 20 anni fa, Il Post, 2023](https://www.ilpost.it/2023/11/12/nassiriya-20-anni/); 3) [Anniversario della strage di Nassiriya, Geopop](https://www.geopop.it/anniversario-della-strage-di-nassiriya-la-ricostruzione-dellattentato-accaduto-23-anni-fa/)",
+   "opisUwagi": "Historia armii USA mówi o 19 włoskich żołnierzach i 8 Irakijczykach; źródła włoskie liczą wśród 19 Włochów dwóch cywilów.",
+   "panstwa": [
+    "Irak"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw115-3-6"
+  },
+  {
+   "rok": 2003,
+   "rokDo": 2003,
+   "id": "zw116-3-7",
+   "kat": "konflikty-2003",
+   "typ": "znacznik",
+   "nazwa": "Bilans wojny w Iraku",
+   "data": "2003-2011 r.",
+   "lat": 33.3406,
+   "lng": 44.4009,
+   "kolor": "#367ef2",
+   "symbol": "trumna",
+   "rozmiar": 1.35,
+   "opis": "W latach 2003-2011 wojna w Iraku pochłonęła ponad sto tysięcy ofiar i zmieniła układ sił na Bliskim Wschodzie. Przed inwazją krajem rządził od 1979 r. Saddam Husajn, a gospodarkę osłabiały sankcje ONZ. Do wojny doprowadziła decyzja Stanów Zjednoczonych i sojuszników, uzasadniana bronią masowego rażenia, której po inwazji nie znaleziono. O przebiegu przesądziły rozwiązanie armii irackiej w 2003 r., zmiana strategii w 2007 r. i układ o wycofaniu z 2008 r. Pierwsza faza walk trwała kilka tygodni, potem przyszło powstanie, a w latach 2006-2007 wojna domowa z największą liczbą ofiar. Od 2008 r. przemoc malała, ale w latach 2010-2011 nadal ginęło po około cztery tysiące cywilów rocznie. Na odbudowę Iraku Stany Zjednoczone przeznaczyły ponad 61 miliardów dolarów. Życie straciło blisko 4,5 tysiąca żołnierzy USA, 178 brytyjskich i 22 polskich, a miliony Irakijczyków musiały opuścić domy. Projekt Iraq Body Count udokumentował 114 212 zabitych cywilów, a badanie w „PLOS Medicine” oszacowało wszystkie dodatkowe zgony na około 461 tysięcy. Spór trwa o legalność inwazji i o to, czy wycofanie wojsk ułatwiło odrodzenie Państwa Islamskiego.",
+   "opisZrodla": "1) [Iraq Body Count, Civilian deaths from violence in 2003-2011](https://www.iraqbodycount.org/analysis/numbers/2011/); 2) [A. Hagopian i in., Mortality in Iraq Associated with the 2003-2011 War and Occupation, PLOS Medicine, 2013](https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1001533); 3) [Special Inspector General for Iraq Reconstruction, Quarterly Report to Congress, IV 2012](https://archive.org/details/DTIC_ADA591636); 4) [The Report of the Iraq Inquiry (raport Chilcota), Londyn 2016, tom 12, s. 76 (sekcja 16.3)](https://archive.org/details/iraq-inquiry-report-combined); 5) [Associated Press, MPR News, 18 XII 2011](https://www.mprnews.org/story/2011/12/18/last-us-troops-leave-iraq)",
+   "opisUwagi": "Iraq Body Count liczy tylko udokumentowane zgony cywilów od przemocy. Szacunek „PLOS Medicine” obejmuje także zgony pośrednie, a jego przedział ufności jest bardzo szeroki (dla badanych rodzin 48-751 tysięcy).",
+   "panstwa": [
+    "Irak",
+    "Stany Zjednoczone"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw116-3-7"
   }
  ]
 }

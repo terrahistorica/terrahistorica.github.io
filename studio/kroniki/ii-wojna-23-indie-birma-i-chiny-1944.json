@@ -25,9 +25,10 @@
    "tytul": "gen. William Slim",
    "szukaj": "William Slim general Burma",
    "kroki": [
-    "w23-1-1"
+    "w23-1-2"
    ],
-   "id": "m1"
+   "id": "m1",
+   "gotowe": "studio/kroniki/media/portret-slim.jpg"
   },
   {
    "rodzaj": "portret",
@@ -37,17 +38,8 @@
    "kroki": [
     "w23-2-1"
    ],
-   "id": "m2"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "leopold3",
-   "tytul": "król Leopold III",
-   "szukaj": "Leopold III of Belgium",
-   "kroki": [
-    "w23-1-2a"
-   ],
-   "id": "m3"
+   "id": "m2",
+   "gotowe": "studio/kroniki/media/portret-wingate.jpg"
   },
   {
    "rodzaj": "portret",
@@ -57,7 +49,8 @@
    "kroki": [
     "w23-1-2a"
    ],
-   "id": "m4"
+   "id": "m4",
+   "gotowe": "studio/kroniki/media/portret-mutaguchi.jpg"
   },
   {
    "rodzaj": "portret",
@@ -67,20 +60,8 @@
    "kroki": [
     "w23-1-2b"
    ],
-   "id": "m5"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "michal",
-   "tytul": "król Michał I",
-   "szukaj": "Michael I of Romania 1944",
-   "kroki": [
-    "w23-2-2a",
-    "w23-3-1a",
-    "w23-3-1b",
-    "w23-3-1c"
-   ],
-   "id": "m6"
+   "id": "m5",
+   "gotowe": "studio/kroniki/media/portret-bose.jpg"
   },
   {
    "rodzaj": "portret",
@@ -88,9 +69,11 @@
    "tytul": "gen. Joseph Stilwell",
    "szukaj": "Joseph Stilwell general",
    "kroki": [
-    "w23-2-2a"
+    "w23-2-2a",
+    "w23-3-6"
    ],
-   "id": "m7"
+   "id": "m7",
+   "gotowe": "studio/kroniki/media/portret-stilwell.jpg"
   },
   {
    "rodzaj": "portret",
@@ -98,19 +81,10 @@
    "tytul": "Mao Zedong",
    "szukaj": "Mao Zedong 1937",
    "kroki": [
-    "w23-4-3"
+    "w23-4-6"
    ],
-   "id": "m8"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "czang",
-   "tytul": "Czang Kaj-szek",
-   "szukaj": "Chiang Kai-shek",
-   "kroki": [
-    "w23-3-6"
-   ],
-   "id": "m9"
+   "id": "m8",
+   "gotowe": "studio/kroniki/media/portret-mao.jpg"
   },
   {
    "rodzaj": "portret",
@@ -120,8 +94,17 @@
    "kroki": [
     "w23-4-7"
    ],
-   "id": "m10"
+   "id": "m10",
+   "gotowe": "studio/kroniki/media/portret-wang.jpg"
   }
+ ],
+ "slownik": [
+  "szybowce | samoloty bez silnika, które siadają cicho",
+  "odsiecz | pomoc idąca do oblężonych",
+  "monsun, deszczami, ulewach | wiatr, który w Azji przynosi miesiące ulew",
+  "muły | wytrzymałe zwierzęta juczne",
+  "B-29 | wielki amerykański bombowiec dalekiego zasięgu",
+  "saperzy | żołnierze od min, mostów i materiałów wybuchowych"
  ],
  "wlasne": [
   {
@@ -1474,6 +1457,35 @@
    "muzyka": "bitwa"
   },
   {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Kto walczy o Imphal",
+   "podtytul": "wiosna 1944 r.",
+   "kolumny": [
+    {
+     "nazwa": "Alianci",
+     "flaga": "gb",
+     "wiersze": [
+      "14. Armia | gen. William Slim",
+      "4. Korpus w Imphalu | gen. Geoffry Scoones",
+      "33. Korpus, odsiecz | gen. Montagu Stopford",
+      "Chindici | gen. Orde Wingate"
+     ]
+    },
+    {
+     "nazwa": "Japonia",
+     "flaga": "jp",
+     "wiersze": [
+      "15. Armia | Renya Mutaguchi",
+      "31. Dywizja, Kohima | Kotoku Sato",
+      "Indyjska Armia Narodowa | Subhas Bose"
+     ]
+    }
+   ],
+   "zrodlo": "Imperial War Museums; opisy wydarzeń na mapie",
+   "kalendarz": false
+  },
+  {
    "typ": "kamera",
    "srodek": [
     24.8,
@@ -1489,7 +1501,19 @@
    "kamera": true,
    "zoom": 6.8,
    "kalendarz": "4 lutego 1944",
-   "wazna": true
+   "wazna": true,
+   "nalot": {
+    "z": [
+     20,
+     91
+    ],
+    "ile": 4
+   },
+   "efekt": "samoloty",
+   "licznik": {
+    "do": 4500,
+    "opis": "zabitych i rannych Japończyków z 7000"
+   }
   },
   {
    "typ": "obiekt",
@@ -1498,7 +1522,12 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "5 marca 1944",
-   "wazna": true
+   "wazna": true,
+   "efekt": "samoloty",
+   "portret": "studio/kroniki/media/portret-wingate.jpg",
+   "portretPodpis": "Orde Wingate",
+   "portretZrodlo": "armia USA · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Ordecharleswingate.jpg"
   },
   {
    "typ": "kamera",
@@ -1516,7 +1545,13 @@
    "kamera": false,
    "kalendarz": "8 marca 1944",
    "przesuwaFront": "japonia",
-   "szerokoscFrontu": 45
+   "szerokoscFrontu": 45,
+   "zeton": "helm",
+   "odglosy": "deszcz",
+   "portret": "studio/kroniki/media/portret-mutaguchi.jpg",
+   "portretPodpis": "gen. Renya Mutaguchi",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Mutaguchi_Renya.jpg"
   },
   {
    "typ": "obiekt",
@@ -1534,7 +1569,8 @@
    "tekst": "Cała dywizja przechodzi przez góry, przez które miał się przedrzeć najwyżej pułk.",
    "kalendarz": "15 marca 1944",
    "przesuwaFront": "japonia",
-   "szerokoscFrontu": 40
+   "szerokoscFrontu": 40,
+   "zeton": "helm"
   },
   {
    "typ": "obiekt",
@@ -1552,7 +1588,12 @@
    "tekst": "Hinduscy żołnierze Bosego wchodzą do Indii z okrzykiem „Do Delhi!”.",
    "kamera": true,
    "zoom": 6.6,
-   "kalendarz": "15 marca 1944"
+   "kalendarz": "15 marca 1944",
+   "zeton": "helm",
+   "portret": "studio/kroniki/media/portret-bose.jpg",
+   "portretPodpis": "Subhas Bose",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Subhas_Chandra_Bose_NRB.jpg"
   },
   {
    "typ": "zdjecie",
@@ -1569,7 +1610,14 @@
    "kamera": true,
    "zoom": 7.2,
    "kalendarz": "4 kwietnia 1944",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "karabin",
+   "licznik": {
+    "do": 4000,
+    "przed": "ok.",
+    "opis": "ludzi tracą Brytyjczycy i Hindusi"
+   }
   },
   {
    "typ": "zdjecie",
@@ -1584,7 +1632,20 @@
    "id": "w23-1-2",
    "tekst": "Miasto jest odcięte ponad trzy miesiące. Samoloty przywożą żywność i wywożą rannych.",
    "kalendarz": "4 kwietnia 1944",
-   "wazna": true
+   "wazna": true,
+   "okrazenie": {
+    "promien": 22
+   },
+   "ostrzal": "artyleria",
+   "odglosy": "deszcz",
+   "licznik": {
+    "do": 30502,
+    "opis": "zabitych, zmarłych i zaginionych traci do września 15. Armia"
+   },
+   "portret": "studio/kroniki/media/portret-slim.jpg",
+   "portretPodpis": "gen. William Slim",
+   "portretZrodlo": "brytyjskie Ministerstwo Informacji · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:FM_william_Slim.jpg"
   },
   {
    "typ": "obiekt",
@@ -1593,13 +1654,24 @@
    "kalendarz": "22 czerwca 1944"
   },
   {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/droga-imphal-kohima-1944.jpg",
+   "tytul": "Droga Imphal–Kohima",
+   "podpis": "Gurkhowie i czołgi Lee usuwają Japończyków z drogi, 1944 r.",
+   "zrodlo": "brytyjska służba informacyjna · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Gurkhas_advancing_with_Lee_tanks_to_clear_the_Japanese_from_Imphal-Kohima_road.jpg"
+  },
+  {
    "typ": "obiekt",
    "id": "w23-1-2c",
    "tekst": "Chorzy i głodni żołnierze idą w ulewach przez błoto. Nazwą tę ścieżkę „drogą kości”.",
    "kalendarz": "18 lipca 1944",
    "wazna": true,
    "przesuwaFront": "-japonia",
-   "szerokoscFrontu": 110
+   "szerokoscFrontu": 110,
+   "zeton": "helm",
+   "odglosy": "deszcz",
+   "muzyka": "zalobna"
   },
   {
    "typ": "plansza",
@@ -1612,7 +1684,8 @@
     "Alianci | Około 17 tys. strat",
     "Skutek | Otwarta droga do Birmy"
    ],
-   "kalendarz": false
+   "kalendarz": false,
+   "muzyka": "glowna"
   },
   {
    "typ": "wyczysc",
@@ -1643,7 +1716,13 @@
    "tekst": "Amerykanie i Chińczycy przechodzą przez góry wysokie na 1800 metrów. Muły spadają w przepaść.",
    "kamera": true,
    "zoom": 7.6,
-   "kalendarz": "28 kwietnia 1944"
+   "kalendarz": "28 kwietnia 1944",
+   "zeton": "helm",
+   "odglosy": "deszcz",
+   "portret": "studio/kroniki/media/portret-stilwell.jpg",
+   "portretPodpis": "gen. Joseph Stilwell",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Stilwell001.jpg"
   },
   {
    "typ": "zdjecie",
@@ -1669,7 +1748,9 @@
    "kamera": false,
    "kalendarz": "10 maja 1944",
    "przesuwaFront": "-japonia",
-   "szerokoscFrontu": 45
+   "szerokoscFrontu": 45,
+   "zeton": "helm",
+   "odglosy": "deszcz"
   },
   {
    "typ": "obiekt",
@@ -1690,35 +1771,47 @@
   },
   {
    "typ": "obiekt",
-   "id": "w23-2-2b",
-   "tekst": "Miasto pada. Samoloty do Chin nie muszą już latać nad najwyższymi górami.",
-   "kalendarz": "18 maja 1944"
+   "id": "w23-4-1",
+   "tekst": "Pół roku walk w deszczu na wysokości ponad 2000 metrów.",
+   "kalendarz": "16 czerwca 1944",
+   "odglosy": "deszcz"
   },
   {
    "typ": "obiekt",
-   "id": "w23-4-1",
-   "tekst": "Pół roku walk w deszczu na wysokości ponad 2000 metrów.",
-   "kalendarz": "16 czerwca 1944"
+   "id": "w23-2-2b",
+   "tekst": "Po jedenastu tygodniach Myitkyina pada. Samoloty do Chin nie muszą już latać nad najwyższymi górami.",
+   "kalendarz": "3 sierpnia 1944",
+   "licznik": {
+    "do": 972,
+    "opis": "zabitych Chińczyków i 272 Amerykanów"
+   }
   },
   {
    "typ": "obiekt",
    "id": "w23-4-1a",
    "tekst": "Saperzy kopią tunel i wysadzają szczyt góry razem z obrońcami.",
-   "kalendarz": "16 czerwca 1944",
-   "wazna": true
+   "kalendarz": "7 września 1944",
+   "wazna": true,
+   "efekt": "wybuch",
+   "licznik": {
+    "do": 7600,
+    "przed": "ponad",
+    "opis": "zabitych Chińczyków"
+   }
   },
   {
    "typ": "obiekt",
    "id": "w23-4-1b",
    "tekst": "Walki o każdy dom za starym murem. Z miasta nie zostaje prawie nic.",
-   "kalendarz": "2 lipca 1944",
-   "wazna": true
+   "kalendarz": "14 września 1944",
+   "wazna": true,
+   "ostrzal": "artyleria"
   },
   {
    "typ": "obiekt",
    "id": "w23-4-1c",
    "tekst": "Za trzecim razem Chińczycy odzyskują węzeł Drogi Birmańskiej.",
-   "kalendarz": "29 października 1944"
+   "kalendarz": "29 października – 3 listopada 1944"
   },
   {
    "typ": "wyczysc",
@@ -1748,7 +1841,9 @@
    "id": "w23-3-1",
    "tekst": "Największa operacja lądowa w dziejach japońskiej armii. Chiński front w Henanie się rozpada.",
    "kalendarz": "17 kwietnia 1944",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal"
   },
   {
    "typ": "kamera",
@@ -1766,7 +1861,18 @@
    "kamera": false,
    "kalendarz": "17 kwietnia 1944",
    "przesuwaFront": "japonia",
-   "szerokoscFrontu": 60
+   "szerokoscFrontu": 60,
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "1 maja 1944",
+     "miejsce": "Xuchang",
+     "gdzie": [
+      34.02,
+      113.83
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -1782,7 +1888,7 @@
    "typ": "obiekt",
    "id": "w23-3-2",
    "tekst": "Miasto broni się tydzień po tym, jak dowództwo z niego uciekło.",
-   "kalendarz": "19 maja 1944"
+   "kalendarz": "19–25 maja 1944"
   },
   {
    "typ": "obiekt",
@@ -1790,7 +1896,18 @@
    "tekst": "Kolumny idą na południe wzdłuż rzeki i linii kolejowej.",
    "kamera": true,
    "zoom": 6.6,
-   "kalendarz": "27 maja 1944"
+   "kalendarz": "27 maja 1944",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "18 czerwca 1944",
+     "miejsce": "Changsha",
+     "gdzie": [
+      28.2,
+      112.97
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -1799,7 +1916,12 @@
    "kamera": true,
    "zoom": 5,
    "kalendarz": "15 czerwca 1944",
-   "wazna": true
+   "wazna": true,
+   "efekt": "samoloty",
+   "licznik": {
+    "do": 322,
+    "opis": "zabitych w pięciu miastach"
+   }
   },
   {
    "typ": "obiekt",
@@ -1807,8 +1929,9 @@
    "tekst": "Miasto, które obroniło się trzy razy, tym razem pada w dwa dni.",
    "kamera": true,
    "zoom": 6.2,
-   "kalendarz": "16 czerwca 1944",
-   "wazna": true
+   "kalendarz": "16–18 czerwca 1944",
+   "wazna": true,
+   "ostrzal": "artyleria"
   },
   {
    "typ": "obiekt",
@@ -1825,7 +1948,12 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "23 czerwca 1944",
-   "wazna": true
+   "wazna": true,
+   "okrazenie": {
+    "promien": 14
+   },
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal"
   },
   {
    "typ": "wyczysc",
@@ -1874,13 +2002,21 @@
    "kamera": true,
    "zoom": 5,
    "kalendarz": "18 października 1944",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-stilwell.jpg",
+   "portretPodpis": "gen. Joseph Stilwell",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Stilwell001.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w23-4-5",
    "tekst": "Nowy amerykański dowódca umie rozmawiać z Czangiem i szkoli dla niego dywizje.",
-   "kalendarz": "31 października 1944"
+   "kalendarz": "31 października 1944",
+   "portret": "studio/kroniki/media/portret-wedemeyer.jpg",
+   "portretPodpis": "gen. Albert Wedemeyer",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Albert_C._Wedemeyer.jpg"
   },
   {
    "typ": "obiekt",
@@ -1888,7 +2024,11 @@
    "tekst": "Wysłannik Roosevelta wita Mao indiańskim okrzykiem. Zgody nie udaje się zawrzeć.",
    "kamera": true,
    "zoom": 5.4,
-   "kalendarz": "7 listopada 1944"
+   "kalendarz": "7 listopada 1944",
+   "portret": "studio/kroniki/media/portret-mao.jpg",
+   "portretPodpis": "Mao Zedong",
+   "portretZrodlo": "Chen Zhengqing · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Mao_Tse_Tung.jpg"
   },
   {
    "typ": "obiekt",
@@ -1896,7 +2036,11 @@
    "tekst": "Szef rządu w Nankinie umiera w japońskim szpitalu. W Chinach do dziś uchodzi za zdrajcę.",
    "kamera": true,
    "zoom": 5,
-   "kalendarz": "10 listopada 1944"
+   "kalendarz": "10 listopada 1944",
+   "portret": "studio/kroniki/media/portret-wang.jpg",
+   "portretPodpis": "Wang Jingwei",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:%E6%B1%AA%E7%B2%BE%E8%A1%9B%E7%85%A7%E7%89%87.jpg"
   },
   {
    "typ": "wyczysc",
@@ -1927,20 +2071,41 @@
    "tekst": "Amerykanie sami wysadzają swoje lotniska, zanim przyjdą Japończycy.",
    "kamera": true,
    "zoom": 6.8,
-   "kalendarz": "29 sierpnia 1944"
+   "kalendarz": "29 sierpnia 1944",
+   "zeton": "ciezarowka",
+   "daty": [
+    {
+     "data": "8 września 1944",
+     "miejsce": "Lingling",
+     "gdzie": [
+      26.22,
+      111.6
+     ]
+    },
+    {
+     "data": "14 września 1944",
+     "miejsce": "Quanzhou",
+     "gdzie": [
+      25.93,
+      111.07
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
    "id": "w23-3-7",
    "tekst": "Padają dwa miasta z wielkimi bazami. Setki tysięcy uciekinierów tłoczą się na torach.",
    "kalendarz": "9 listopada 1944",
-   "wazna": true
+   "wazna": true,
+   "efekt": "pociag",
+   "odglosy": "tlum"
   },
   {
    "typ": "obiekt",
    "id": "w23-3-8",
    "tekst": "Miasto zmienia pana już trzeci raz w tej wojnie.",
-   "kalendarz": "15 listopada 1944"
+   "kalendarz": "15–24 listopada 1944"
   },
   {
    "typ": "obiekt",
@@ -1964,7 +2129,96 @@
    "tekst": "Bomby zapalające palą japońskie magazyny i dużą część miasta. To próba przed Tokio.",
    "kamera": true,
    "zoom": 5.8,
-   "kalendarz": "18 grudnia 1944"
+   "kalendarz": "18 grudnia 1944",
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     29.5,
+     112
+    ],
+    "ile": 5
+   },
+   "efekt": "syrena",
+   "licznik": {
+    "do": 500,
+    "przed": "ok.",
+    "opis": "ton bomb"
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Birma wraca, w Chinach czeka nowa wojna",
+   "punkty": [
+    "I 1945 | Pierwszy konwój rusza drogą z Ledo do Chin",
+    "V 1945 | Alianci zajmują Rangun",
+    "VIII 1945 | Japonia ogłasza kapitulację",
+    "1949 | Komuniści Mao wygrywają wojnę domową w Chinach"
+   ],
+   "tekst": "Ofensywa Ichi-Go nie uratowała Japonii, ale mocno osłabiła rząd Czang Kaj-szeka.",
+   "zrodlo": "opisy wydarzeń w tej i następnych kronikach serii",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
+   "wazna": true
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Na co liczyła japońska armia, idąc na Indie prawie bez zapasów?",
+     "odpowiedzi": [
+      "Na pomoc Niemców",
+      "Na zdobycie brytyjskich magazynów",
+      "Na zimę"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Zapasów nie zdobyła. Głód i choroby zabiły więcej ludzi niż walka."
+    },
+    {
+     "pytanie": "Jak dowożono jedzenie do oblężonego Imphalu?",
+     "odpowiedzi": [
+      "Samolotami",
+      "Pociągiem",
+      "Łodziami"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "W drodze powrotnej samoloty zabierały rannych."
+    },
+    {
+     "pytanie": "Jak żołnierze nazwali ścieżkę japońskiego odwrotu?",
+     "odpowiedzi": [
+      "Drogą kwiatów",
+      "Drogą złota",
+      "Drogą kości"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Chorzy i głodni ludzie szli w ulewach przez błoto."
+    },
+    {
+     "pytanie": "Jaki był cel ofensywy Ichi-Go?",
+     "odpowiedzi": [
+      "Zniszczyć amerykańskie lotniska w Chinach",
+      "Zdobyć Moskwę",
+      "Zająć Australię"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Brało w niej udział około pół miliona Japończyków."
+    },
+    {
+     "pytanie": "Dlaczego gen. Stilwell musiał wyjechać z Chin?",
+     "odpowiedzi": [
+      "Zachorował",
+      "Czang Kaj-szek nie chciał oddać mu armii",
+      "Przegrał zakład"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Zastąpił go gen. Wedemeyer, który umiał z Czangiem rozmawiać."
+    }
+   ]
   },
   {
    "typ": "plansza",

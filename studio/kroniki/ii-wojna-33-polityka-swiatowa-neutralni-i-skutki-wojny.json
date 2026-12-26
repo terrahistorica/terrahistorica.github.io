@@ -23,11 +23,10 @@
    "tytul": "gen. Francisco Franco",
    "szukaj": "Francisco Franco 1939",
    "kroki": [
-    "w33-2-1",
-    "w33-2-4",
-    "w33-2-13"
+    "w33-2-4"
    ],
-   "id": "m1"
+   "id": "m1",
+   "gotowe": "studio/kroniki/media/portret-franco.jpg"
   },
   {
    "rodzaj": "portret",
@@ -37,17 +36,8 @@
    "kroki": [
     "w33-2-3"
    ],
-   "id": "m2"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "hitler",
-   "tytul": "Adolf Hitler",
-   "szukaj": "Adolf Hitler 1938 Bundesarchiv",
-   "kroki": [
-    "w33-2-4"
-   ],
-   "id": "m3"
+   "id": "m2",
+   "gotowe": "studio/kroniki/media/portret-guisan.jpg"
   },
   {
    "rodzaj": "portret",
@@ -57,17 +47,8 @@
    "kroki": [
     "w33-2-10"
    ],
-   "id": "m4"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "sikorski",
-   "tytul": "gen. Władysław Sikorski",
-   "szukaj": "Władysław Sikorski",
-   "kroki": [
-    "w33-1-1"
-   ],
-   "id": "m5"
+   "id": "m4",
+   "gotowe": "studio/kroniki/media/portret-pius12.jpg"
   },
   {
    "rodzaj": "portret",
@@ -75,13 +56,10 @@
    "tytul": "Józef Stalin",
    "szukaj": "Joseph Stalin 1942",
    "kroki": [
-    "w33-1-2",
-    "w33-1-3",
-    "w33-1-8",
-    "w33-1-12",
-    "w33-1-17"
+    "w33-1-8"
    ],
-   "id": "m6"
+   "id": "m6",
+   "gotowe": "studio/kroniki/media/portret-stalin.jpg"
   },
   {
    "rodzaj": "portret",
@@ -89,13 +67,10 @@
    "tytul": "Franklin D. Roosevelt",
    "szukaj": "Franklin D. Roosevelt 1941",
    "kroki": [
-    "w33-1-4",
-    "w33-1-5",
-    "w33-1-7",
-    "w33-1-11",
-    "w33-1-18"
+    "w33-1-4"
    ],
-   "id": "m7"
+   "id": "m7",
+   "gotowe": "studio/kroniki/media/portret-roosevelt.jpg"
   },
   {
    "rodzaj": "portret",
@@ -103,15 +78,11 @@
    "tytul": "Winston Churchill",
    "szukaj": "Winston Churchill 1941",
    "kroki": [
-    "w33-1-4",
-    "w33-1-7",
-    "w33-1-8",
-    "w33-1-11",
-    "w33-1-17",
-    "w33-1-18",
+    "w33-1-2",
     "w33-3-7"
    ],
-   "id": "m8"
+   "id": "m8",
+   "gotowe": "studio/kroniki/media/portret-churchill.jpg"
   },
   {
    "rodzaj": "portret",
@@ -120,20 +91,10 @@
    "szukaj": "Vyacheslav Molotov",
    "kroki": [
     "w33-1-6",
-    "w33-1-13",
-    "w33-1-22"
-   ],
-   "id": "m9"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "hull",
-   "tytul": "Cordell Hull",
-   "szukaj": "Cordell Hull",
-   "kroki": [
     "w33-1-13"
    ],
-   "id": "m10"
+   "id": "m9",
+   "gotowe": "studio/kroniki/media/portret-molotow.jpg"
   },
   {
    "rodzaj": "portret",
@@ -143,7 +104,8 @@
    "kroki": [
     "w33-1-15"
    ],
-   "id": "m11"
+   "id": "m11",
+   "gotowe": "studio/kroniki/media/portret-keynes.jpg"
   },
   {
    "rodzaj": "portret",
@@ -153,18 +115,8 @@
    "kroki": [
     "w33-2-16"
    ],
-   "id": "m12"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "michal",
-   "tytul": "król Michał I",
-   "szukaj": "Michael I of Romania 1944",
-   "kroki": [
-    "w33-3-4",
-    "w33-3-1"
-   ],
-   "id": "m13"
+   "id": "m12",
+   "gotowe": "studio/kroniki/media/portret-devalera.jpg"
   },
   {
    "rodzaj": "portret",
@@ -174,7 +126,8 @@
    "kroki": [
     "w33-3-6"
    ],
-   "id": "m14"
+   "id": "m14",
+   "gotowe": "studio/kroniki/media/portret-braun.jpg"
   },
   {
    "rodzaj": "portret",
@@ -184,8 +137,17 @@
    "kroki": [
     "w33-3-10"
    ],
-   "id": "m15"
+   "id": "m15",
+   "gotowe": "studio/kroniki/media/portret-goring.jpg"
   }
+ ],
+ "slownik": [
+  "kondolencje | wyrazy współczucia po czyjejś śmierci",
+  "repatriacja, oddają Kozaków | odesłanie ludzi do ich kraju, czasem siłą",
+  "dipisi, dipisów | ludzie, których wojna zostawiła poza ojczyzną",
+  "podżegaczem | ktoś, kto namawia do wojny",
+  "łagier | radziecki obóz pracy",
+  "uchodźcy, uchodźców | ludzie uciekający przed wojną lub prześladowaniem"
  ],
  "wlasne": [
   {
@@ -337,7 +299,7 @@
     ],
     [
      46.6,
-     2.0
+     2
     ],
     [
      49.7,
@@ -396,7 +358,7 @@
    "nazwa": "Szwajcaria zamyka granicę dla uchodźców",
    "data": "13 sierpnia 1942 r.",
    "lat": 47.4,
-   "lng": 7.0,
+   "lng": 7,
    "symbol": "szlaban",
    "kolor": "#367ef2",
    "panstwa": [
@@ -1162,7 +1124,7 @@
     ],
     [
      53.55,
-     10.0
+     10
     ]
    ],
    "kolor": "#ffd600",
@@ -1232,7 +1194,7 @@
    "nazwa": "Obozy dla przesiedleńców (dipisów)",
    "data": "1945–1947 r.",
    "lat": 53.55,
-   "lng": 10.0,
+   "lng": 10,
    "symbol": "namiot",
    "kolor": "#ffab40",
    "panstwa": [
@@ -1277,8 +1239,8 @@
      2.35
     ],
     [
-     50.0,
-     -20.0
+     50,
+     -20
     ],
     [
      39.68,
@@ -1380,10 +1342,10 @@
   {
    "typ": "kamera",
    "srodek": [
-    50.0,
-    10.0
+    50,
+    10
    ],
-   "zoom": 4.0,
+   "zoom": 4,
    "lot": 0,
    "kalendarz": false
   },
@@ -1392,7 +1354,7 @@
    "styl": "czolowka",
    "autor": "II wojna światowa · rozdział 33",
    "tytul": "Polityka, neutralni i skutki wojny",
-   "podtytul": "1940 – 1947 r.",
+   "podtytul": "1939 – 1947 r.",
    "tekst": "O świecie decydują trzej ludzie przy stole. Miliony innych muszą się spakować.",
    "rozdzial": "Wstęp",
    "kalendarz": false,
@@ -2289,7 +2251,7 @@
   {
    "typ": "plansza",
    "tytul": "Neutralni w środku burzy",
-   "podtytul": "1940 – 1942 r.",
+   "podtytul": "1939 – 1942 r.",
    "tekst": "Kilka krajów nie walczy. Każdy płaci za to jakąś cenę.",
    "rozdzial": true,
    "kalendarz": false,
@@ -2299,8 +2261,8 @@
   {
    "typ": "kamera",
    "srodek": [
-    47.0,
-    5.0
+    47,
+    5
    ],
    "zoom": 4.4,
    "lot": 2.2
@@ -2327,8 +2289,9 @@
    "id": "w33-2-2",
    "tekst": "Niemieccy żołnierze jadą pociągami przez neutralny kraj. Szwedzi boją się odmówić.",
    "kamera": true,
-   "zoom": 5.0,
-   "kalendarz": "8 lipca 1940"
+   "zoom": 5,
+   "kalendarz": "8 lipca 1940",
+   "efekt": "pociag"
   },
   {
    "typ": "obiekt",
@@ -2337,7 +2300,11 @@
    "kamera": true,
    "zoom": 5.8,
    "kalendarz": "25 lipca 1940",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-guisan.jpg",
+   "portretPodpis": "gen. Henri Guisan",
+   "portretZrodlo": "Theodor Strübin · Wikimedia Commons, CC BY-SA 4.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Guisan_Visp_1942_D2.8916.jpg"
   },
   {
    "typ": "obiekt",
@@ -2346,7 +2313,11 @@
    "kamera": true,
    "zoom": 5.2,
    "kalendarz": "23 października 1940",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-franco.jpg",
+   "portretPodpis": "gen. Francisco Franco",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:RETRATO_DEL_GRAL._FRANCISCO_FRANCO_BAHAMONDE_(adjusted_levels).jpg"
   },
   {
    "typ": "rok",
@@ -3360,15 +3331,30 @@
    "kamera": true,
    "zoom": 5.6,
    "kalendarz": "31 maja 1941",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     54.2,
+     -5
+    ],
+    "ile": 4
+   },
+   "efekt": "syrena",
+   "licznik": {
+    "do": 300,
+    "przed": "ok.",
+    "opis": "zniszczonych i uszkodzonych domów"
+   }
   },
   {
    "typ": "obiekt",
    "id": "w33-2-6",
    "tekst": "Cała uzbrojona dywizja jedzie przez Szwecję na wojnę z ZSRR. Drugi raz Szwedzi się nie zgodzą.",
    "kamera": true,
-   "zoom": 5.0,
-   "kalendarz": "25 czerwca 1941"
+   "zoom": 5,
+   "kalendarz": "25 czerwca 1941",
+   "efekt": "pociag"
   },
   {
    "typ": "obiekt",
@@ -3377,7 +3363,9 @@
    "kamera": true,
    "zoom": 4.2,
    "kalendarz": "13 lipca 1941",
-   "wazna": true
+   "wazna": true,
+   "zeton": "helm",
+   "efekt": "pociag"
   },
   {
    "typ": "zdjecie",
@@ -3776,7 +3764,12 @@
    "kamera": true,
    "zoom": 5.4,
    "kalendarz": "24 grudnia 1942",
-   "wazna": true
+   "wazna": true,
+   "efekt": "dzwon",
+   "portret": "studio/kroniki/media/portret-pius12.jpg",
+   "portretPodpis": "papież Pius XII",
+   "portretZrodlo": "Michael Pitcairn · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Pius_XII_with_tabard,_by_Michael_Pitcairn,_1951_(retouched).jpg"
   },
   {
    "typ": "wyczysc",
@@ -3795,10 +3788,10 @@
   {
    "typ": "kamera",
    "srodek": [
-    50.0,
-    5.0
+    50,
+    5
    ],
-   "zoom": 4.0,
+   "zoom": 4,
    "lot": 2.2
   },
   {
@@ -4821,7 +4814,11 @@
    "kamera": true,
    "zoom": 4.8,
    "kalendarz": "12 lipca 1941",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-churchill.jpg",
+   "portretPodpis": "premier Winston Churchill",
+   "portretZrodlo": "brytyjskie Ministerstwo Informacji · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Winston_Churchill_C3519635.jpg"
   },
   {
    "typ": "obiekt",
@@ -4836,7 +4833,11 @@
    "kamera": true,
    "zoom": 4.8,
    "kalendarz": "22 grudnia 1941",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-roosevelt.jpg",
+   "portretPodpis": "prezydent Franklin D. Roosevelt",
+   "portretZrodlo": "Leon Perskie · Wikimedia Commons, CC BY 2.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:FDR_1944_Color_Portrait.jpg"
   },
   {
    "typ": "rok",
@@ -5359,8 +5360,12 @@
    "id": "w33-1-6",
    "tekst": "Sojusz na 20 lat. Przetrwa tylko do zimnej wojny.",
    "kamera": true,
-   "zoom": 5.0,
-   "kalendarz": "26 maja 1942"
+   "zoom": 5,
+   "kalendarz": "26 maja 1942",
+   "portret": "studio/kroniki/media/portret-molotow.jpg",
+   "portretPodpis": "Wiaczesław Mołotow",
+   "portretZrodlo": "G. Weil, TASS · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:V.M._Molotov_TASS_Portrait_Trim_Edit.jpg"
   },
   {
    "typ": "obiekt",
@@ -5369,7 +5374,8 @@
    "kamera": true,
    "zoom": 4.8,
    "kalendarz": "19 czerwca 1942",
-   "wazna": true
+   "wazna": true,
+   "efekt": "telegraf"
   },
   {
    "typ": "obiekt",
@@ -5378,14 +5384,18 @@
    "kamera": true,
    "zoom": 4.8,
    "kalendarz": "12 sierpnia 1942",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-stalin.jpg",
+   "portretPodpis": "Józef Stalin",
+   "portretZrodlo": "zbiory Biblioteki F. D. Roosevelta · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:StalinCropped1943.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w33-1-9",
    "tekst": "Świat słyszy oficjalnie: Niemcy mordują wszystkich Żydów. Wcześniej alarmował o tym polski rząd.",
    "kamera": true,
-   "zoom": 5.0,
+   "zoom": 5,
    "kalendarz": "17 grudnia 1942",
    "wazna": true
   },
@@ -5406,8 +5416,8 @@
   {
    "typ": "kamera",
    "srodek": [
-    48.0,
-    -10.0
+    48,
+    -10
    ],
    "zoom": 3.8,
    "lot": 2.2
@@ -5912,7 +5922,8 @@
    "tekst": "Portugalia wpuszcza Brytyjczyków na Azory. U-Booty nie mają już gdzie się ukryć.",
    "kamera": true,
    "zoom": 4.8,
-   "kalendarz": "8 października 1943"
+   "kalendarz": "8 października 1943",
+   "efekt": "samoloty"
   },
   {
    "typ": "zdjecie",
@@ -5929,7 +5940,11 @@
    "kamera": true,
    "zoom": 4.8,
    "kalendarz": "19 października 1943",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-molotow.jpg",
+   "portretPodpis": "Wiaczesław Mołotow",
+   "portretZrodlo": "G. Weil, TASS · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:V.M._Molotov_TASS_Portrait_Trim_Edit.jpg"
   },
   {
    "typ": "obiekt",
@@ -5938,7 +5953,11 @@
    "kamera": true,
    "zoom": 4.8,
    "kalendarz": "9 listopada 1943",
-   "wazna": true
+   "wazna": true,
+   "licznik": {
+    "do": "24000000",
+    "opis": "ton towarów dostanie siedemnaście krajów"
+   }
   },
   {
    "typ": "rok",
@@ -6312,14 +6331,23 @@
    "kamera": true,
    "zoom": 5.8,
    "kalendarz": "1 kwietnia 1944",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     48.5,
+     8.8
+    ],
+    "ile": 5
+   },
+   "efekt": "syrena"
   },
   {
    "typ": "obiekt",
    "id": "w33-2-13",
    "tekst": "Alianci zakręcają kurek z ropą i Franco ogranicza sprzedaż metalu na pociski.",
    "kamera": true,
-   "zoom": 5.0,
+   "zoom": 5,
    "kalendarz": "2 maja 1944"
   },
   {
@@ -6329,16 +6357,25 @@
    "kamera": true,
    "zoom": 4.8,
    "kalendarz": "17 czerwca 1944",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "deszcz"
   },
   {
    "typ": "obiekt",
    "id": "w33-1-15",
    "tekst": "Dolar staje się pieniądzem całego świata. Powstają Bank Światowy i Fundusz Walutowy.",
    "kamera": true,
-   "zoom": 5.0,
+   "zoom": 5,
    "kalendarz": "1 lipca 1944",
-   "wazna": true
+   "wazna": true,
+   "licznik": {
+    "do": 730,
+    "opis": "delegatów w jednym hotelu"
+   },
+   "portret": "studio/kroniki/media/portret-keynes.jpg",
+   "portretPodpis": "John Maynard Keynes",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Keynes_1933.jpg"
   },
   {
    "typ": "obiekt",
@@ -6372,8 +6409,8 @@
   {
    "typ": "kamera",
    "srodek": [
-    48.0,
-    -5.0
+    48,
+    -5
    ],
    "zoom": 3.8,
    "lot": 2.2
@@ -6673,12 +6710,24 @@
    "wazna": true
   },
   {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/karta-narodow-zjednoczonych.jpg",
+   "tytul": "„My, ludy Narodów Zjednoczonych”",
+   "podpis": "Amerykański plakat z wstępem Karty Narodów Zjednoczonych.",
+   "zrodlo": "Archiwum Narodowe USA · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:UNITED_NATIONS_-_PREAMBLE_TO_THE_CHARTER_OF_THE_UNITED_NATIONS_-_NARA_-_515901.jpg"
+  },
+  {
    "typ": "obiekt",
    "id": "w33-2-16",
    "tekst": "Premier Irlandii składa kondolencje po Hitlerze. Tłumaczy to zasadami, a świat jest oburzony.",
    "kamera": true,
    "zoom": 5.2,
-   "kalendarz": "2 maja 1945"
+   "kalendarz": "2 maja 1945",
+   "portret": "studio/kroniki/media/portret-devalera.jpg",
+   "portretPodpis": "premier Éamon de Valera",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:%C3%89amon_de_Valera_02.jpg"
   },
   {
    "typ": "obiekt",
@@ -6711,7 +6760,12 @@
    "kamera": true,
    "zoom": 4.6,
    "kalendarz": "5 marca 1946",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum",
+   "portret": "studio/kroniki/media/portret-churchill.jpg",
+   "portretPodpis": "premier Winston Churchill",
+   "portretZrodlo": "brytyjskie Ministerstwo Informacji · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Winston_Churchill_C3519635.jpg"
   },
   {
    "typ": "wyczysc",
@@ -6720,7 +6774,7 @@
   {
    "typ": "plansza",
    "tytul": "Ludzie w drodze",
-   "podtytul": "1944 – 1946 r.",
+   "podtytul": "1944 – 1947 r.",
    "tekst": "Granice przesunięto na mapie. Teraz przesuwa się ludzi.",
    "rozdzial": true,
    "kalendarz": false,
@@ -6731,7 +6785,7 @@
    "typ": "kamera",
    "srodek": [
     51.5,
-    19.0
+    19
    ],
    "zoom": 5.2,
    "lot": 2.2
@@ -6751,7 +6805,9 @@
    "tekst": "Ponad milion Polaków zostawia domy na Kresach. Jadą tygodniami w wagonach towarowych.",
    "kamera": false,
    "kalendarz": "9 września 1944",
-   "wazna": true
+   "wazna": true,
+   "zeton": "walizka",
+   "efekt": "pociag"
   },
   {
    "typ": "obiekt",
@@ -6767,7 +6823,7 @@
     50.345,
     24.18
    ],
-   "zoom": 6.0,
+   "zoom": 6,
    "lot": 1.8
   },
   {
@@ -6775,7 +6831,9 @@
    "id": "w33-3-3",
    "tekst": "482 tysiące Ukraińców wyjeżdża z Polski, z czasem pod lufami wojska.",
    "kamera": false,
-   "kalendarz": "9 września 1944"
+   "kalendarz": "9 września 1944",
+   "zeton": "walizka",
+   "efekt": "pociag"
   },
   {
    "typ": "obiekt",
@@ -6792,7 +6850,13 @@
    "kamera": true,
    "zoom": 5.4,
    "kalendarz": "1 maja 1945",
-   "wazna": true
+   "wazna": true,
+   "zeton": "ciezarowka",
+   "muzyka": "zalobna",
+   "licznik": {
+    "do": 17702,
+    "opis": "osoby wydane w pierwszym tygodniu z doliny Drawy"
+   }
   },
   {
    "typ": "kamera",
@@ -6801,7 +6865,8 @@
     14.325
    ],
    "zoom": 5.2,
-   "lot": 1.8
+   "lot": 1.8,
+   "muzyka": "glowna"
   },
   {
    "typ": "obiekt",
@@ -6809,7 +6874,9 @@
    "tekst": "Miliony Niemców tracą domy, w których ich rodziny żyły od wieków. Setki tysięcy nie przeżyją drogi.",
    "kamera": false,
    "kalendarz": "1 maja 1945",
-   "wazna": true
+   "wazna": true,
+   "zeton": "walizka",
+   "efekt": "pociag"
   },
   {
    "typ": "obiekt",
@@ -6873,16 +6940,28 @@
    "kamera": true,
    "zoom": 3.6,
    "kalendarz": "20 lipca 1945",
-   "wazna": true
+   "wazna": true,
+   "zeton": "samolot",
+   "efekt": "samoloty",
+   "licznik": {
+    "do": 1500,
+    "przed": "ponad",
+    "opis": "sprowadzonych osób"
+   },
+   "portret": "studio/kroniki/media/portret-braun.jpg",
+   "portretPodpis": "Wernher von Braun",
+   "portretZrodlo": "NASA · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Wernher_von_Braun_1960.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w33-3-8",
    "tekst": "Plotka o porwanym chłopcu wystarcza. Tłum, milicjanci i żołnierze zabijają około 40 osób, głównie Żydów.",
    "kamera": true,
-   "zoom": 6.0,
+   "zoom": 6,
    "kalendarz": "4 lipca 1946",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna"
   },
   {
    "typ": "zdjecie",
@@ -6890,7 +6969,8 @@
    "tytul": "Planty 7 w Kielcach",
    "podpis": "Dom, w którym mieszkali ocaleni Żydzi. Zdjęcie współczesne, 2006 r.",
    "zrodlo": "Grzegorz Pietrzak · Wikimedia Commons, CC BY 2.5",
-   "link": "https://commons.wikimedia.org/wiki/File:Kielce_planty_7.jpg"
+   "link": "https://commons.wikimedia.org/wiki/File:Kielce_planty_7.jpg",
+   "muzyka": "glowna"
   },
   {
    "typ": "obiekt",
@@ -6899,7 +6979,8 @@
    "kamera": true,
    "zoom": 4.8,
    "kalendarz": "4 lipca 1946",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum"
   },
   {
    "typ": "zdjecie",
@@ -6916,7 +6997,11 @@
    "kamera": true,
    "zoom": 5.6,
    "kalendarz": "30 września 1946",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-goring.jpg",
+   "portretPodpis": "Hermann Göring",
+   "portretZrodlo": "Robert Röhr · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Hermann_G%C3%B6ring_-_R%C3%B6hr.jpg"
   },
   {
    "typ": "zdjecie",
@@ -6944,6 +7029,92 @@
     "Dipisi żydowscy w 1947 r. | Około 250 tys."
    ],
    "kalendarz": false
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Świat po tej wojnie",
+   "punkty": [
+    "III 1947 | Doktryna Trumana: Ameryka przeciw komunizmowi",
+    "VI 1948 | Stalin blokuje Berlin Zachodni",
+    "XII 1948 | Powszechna deklaracja praw człowieka",
+    "1949 | Dwa państwa niemieckie i NATO",
+    "1989 | Upada mur berliński i komunizm w Polsce"
+   ],
+   "tekst": "Zimna wojna trwała ponad czterdzieści lat. Trzeciej wojny światowej udało się uniknąć.",
+   "zrodlo": "wydarzenia z mapy historycznej, lata 1947–1989; ONZ",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
+   "wazna": true
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Czego Franco chciał od Hitlera w Hendaye?",
+     "odpowiedzi": [
+      "Zboża, broni i pół Afryki",
+      "Pokoju z Anglią",
+      "Biletów do Berlina"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Hitler się nie zgodził i Hiszpania nie weszła do wojny."
+    },
+    {
+     "pytanie": "Co znaczyło hasło „łódź jest pełna”?",
+     "odpowiedzi": [
+      "Zatonął prom",
+      "Szwajcaria nie chce przyjmować uchodźców",
+      "Brakuje ryb"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Straż odsyłała ludzi, także Żydów uciekających przed śmiercią."
+    },
+    {
+     "pytanie": "Kiedy powstała Organizacja Narodów Zjednoczonych?",
+     "odpowiedzi": [
+      "W 1939 r.",
+      "W 1920 r.",
+      "W 1945 r."
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Jej Karta weszła w życie 24 października 1945 r."
+    },
+    {
+     "pytanie": "Co Churchill nazwał „żelazną kurtyną”?",
+     "odpowiedzi": [
+      "Podział Europy na wolną i komunistyczną",
+      "Mur w Berlinie",
+      "Kurtynę w teatrze"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Powiedział to w Fulton w marcu 1946 r. Mur berliński powstał dopiero w 1961 r."
+    },
+    {
+     "pytanie": "Co się stało z Polakami z dawnych Kresów?",
+     "odpowiedzi": [
+      "Zostali na miejscu",
+      "Ponad milion przeniesiono do nowej Polski",
+      "Wyjechali do Ameryki"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Jechali tygodniami w wagonach towarowych."
+    },
+    {
+     "pytanie": "Kto stanął przed sądem w Norymberdze?",
+     "odpowiedzi": [
+      "Rosyjscy piloci",
+      "Kupcy z Hiszpanii",
+      "Przywódcy III Rzeszy"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Dwunastu z nich skazano na śmierć."
+    }
+   ]
   },
   {
    "typ": "plansza",

@@ -25,28 +25,10 @@
    "tytul": "król Michał I",
    "szukaj": "Michael I of Romania 1944",
    "kroki": [
-    "w12-1-2a",
-    "w12-1-4a",
-    "w12-2-4a",
-    "w12-2-5a",
-    "w12-2-5c",
-    "w12-4-1a",
-    "w12-4-1b",
-    "w12-4-2a",
-    "w12-4-6"
+    "w12-4-1b"
    ],
-   "id": "m1"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "leopold3",
-   "tytul": "król Leopold III",
-   "szukaj": "Leopold III of Belgium",
-   "kroki": [
-    "w12-1-4b",
-    "w12-1-6"
-   ],
-   "id": "m2"
+   "id": "m1",
+   "gotowe": "studio/kroniki/media/portret-michal1.jpg"
   },
   {
    "rodzaj": "portret",
@@ -54,20 +36,10 @@
    "tytul": "adm. Miklós Horthy",
    "szukaj": "Miklós Horthy",
    "kroki": [
-    "w12-1-5",
     "w12-5-13"
    ],
-   "id": "m3"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "wasilewski",
-   "tytul": "gen. Aleksandr Wasilewski",
-   "szukaj": "Aleksandr Vasilevsky",
-   "kroki": [
-    "w12-2-2"
-   ],
-   "id": "m4"
+   "id": "m3",
+   "gotowe": "studio/kroniki/media/portret-horthy.jpg"
   },
   {
    "rodzaj": "portret",
@@ -75,10 +47,10 @@
    "tytul": "gen. Konstanty Rokossowski",
    "szukaj": "Konstantin Rokossovsky",
    "kroki": [
-    "w12-2-2a",
-    "w12-2-5a"
+    "w12-2-2"
    ],
-   "id": "m5"
+   "id": "m5",
+   "gotowe": "studio/kroniki/media/portret-rokossowski.jpg"
   },
   {
    "rodzaj": "zdjecie",
@@ -87,7 +59,8 @@
    "podpis": "17 lipca 1944 r. Pochód zorganizowano także dla propagandy.",
    "po": "w12-2-2c",
    "propaganda": true,
-   "id": "m6"
+   "id": "m6",
+   "gotowe": "studio/kroniki/media/marsz-jencow-moskwa-1944.jpg"
   },
   {
    "rodzaj": "portret",
@@ -97,7 +70,8 @@
    "kroki": [
     "w12-3-1"
    ],
-   "id": "m7"
+   "id": "m7",
+   "gotowe": "studio/kroniki/media/portret-bor.jpg"
   },
   {
    "rodzaj": "zdjecie",
@@ -105,7 +79,8 @@
    "tytul": "Powstańcy na barykadzie",
    "podpis": "Warszawa, sierpień 1944 r.",
    "po": "w12-3-1b",
-   "id": "m8"
+   "id": "m8",
+   "gotowe": "studio/kroniki/media/powstanie-zielna-1944.jpg"
   },
   {
    "rodzaj": "portret",
@@ -113,10 +88,10 @@
    "tytul": "gen. Zygmunt Berling",
    "szukaj": "Zygmunt Berling",
    "kroki": [
-    "w12-3-1d",
     "w12-3-1d"
    ],
-   "id": "m9"
+   "id": "m9",
+   "gotowe": "studio/kroniki/media/portret-berling.jpg"
   },
   {
    "rodzaj": "portret",
@@ -127,7 +102,8 @@
     "w12-4-1a",
     "w12-4-10a"
    ],
-   "id": "m10"
+   "id": "m10",
+   "gotowe": "studio/kroniki/media/portret-malinowski.jpg"
   },
   {
    "rodzaj": "portret",
@@ -137,7 +113,8 @@
    "kroki": [
     "w12-4-9"
    ],
-   "id": "m11"
+   "id": "m11",
+   "gotowe": "studio/kroniki/media/portret-tito.jpg"
   },
   {
    "rodzaj": "portret",
@@ -147,8 +124,19 @@
    "kroki": [
     "w12-5-14"
    ],
-   "id": "m12"
+   "id": "m12",
+   "gotowe": "studio/kroniki/media/portret-goebbels.jpg"
   }
+ ],
+ "slownik": [
+  "kocioł, kotłach, kotły | teren, na którym wojsko jest otoczone ze wszystkich stron",
+  "AK | Armia Krajowa, wojsko polskiego państwa podziemnego",
+  "NKWD | radziecka policja polityczna",
+  "przyczółek, przyczółka | zajęty kawałek terenu po drugiej stronie rzeki",
+  "RONA | oddział złożony z Rosjan i innych obywateli ZSRR po stronie Niemiec",
+  "pancerniacy | żołnierze wojsk pancernych, załogi czołgów",
+  "rozejm, przerywa walkę | umowa o zatrzymaniu walk",
+  "regent | osoba, która rządzi krajem zamiast króla"
  ],
  "wlasne": [
   {
@@ -2413,7 +2401,20 @@
    "id": "w12-1-2a",
    "tekst": "Dwa fronty odrzucają Niemców spod Leningradu aż pod Estonię.",
    "kamera": false,
-   "kalendarz": "14 stycznia 1944"
+   "kalendarz": "14 stycznia 1944",
+   "snieg": true,
+   "zeton": "czolg",
+   "odglosy": "wiatr",
+   "daty": [
+    {
+     "data": "20 stycznia 1944",
+     "miejsce": "Nowogród",
+     "gdzie": [
+      58.52,
+      31.27
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2434,7 +2435,15 @@
    "portret": "studio/kroniki/media/portret-koniew.jpg",
    "portretPodpis": "gen. Iwan Koniew",
    "portretZrodlo": "Wadim Kowrigin, TASS, 1946 r. · Wikimedia Commons, domena publiczna",
-   "portretLink": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BD%D0%B5%D0%B2_%D0%98%D0%B2%D0%B0%D0%BD_%D0%A1%D1%82%D0%B5%D0%BF%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_1946.jpg"
+   "portretLink": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BD%D0%B5%D0%B2_%D0%98%D0%B2%D0%B0%D0%BD_%D0%A1%D1%82%D0%B5%D0%BF%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_1946.jpg",
+   "okrazenie": {
+    "promien": 30
+   },
+   "odglosy": "wiatr",
+   "licznik": {
+    "do": "30000–40000",
+    "opis": "Niemców wychodzi z kotła"
+   }
   },
   {
    "typ": "obiekt",
@@ -2443,13 +2452,16 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "27 stycznia 1944",
-   "wazna": true
+   "wazna": true,
+   "efekt": "ostrzal"
   },
   {
    "typ": "obiekt",
    "id": "w12-5-1",
    "tekst": "Niemcy i Estończycy przez pół roku nie wpuszczają Armii Czerwonej do Estonii.",
-   "kalendarz": "2 lutego 1944"
+   "kalendarz": "2 lutego 1944",
+   "snieg": false,
+   "ostrzal": "artyleria"
   },
   {
    "typ": "obiekt",
@@ -2467,15 +2479,27 @@
    "zoom": 7,
    "kalendarz": "4 marca 1944",
    "portret": "studio/kroniki/media/zukow.jpg",
-   "portretPodpis": "gen. Gieorgij Żukow",
+   "portretPodpis": "marsz. Gieorgij Żukow",
    "portretZrodlo": "Ministerstwo Obrony Rosji · Wikimedia Commons, CC BY 4.0",
-   "portretLink": "https://commons.wikimedia.org/wiki/File:Georgy_Zhukov_1.jpg"
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Georgy_Zhukov_1.jpg",
+   "odglosy": "deszcz"
   },
   {
    "typ": "obiekt",
    "id": "w12-1-4a",
    "tekst": "Czołgi dochodzą pod Karpaty i rozcinają niemiecki front.",
-   "kalendarz": "4 marca 1944"
+   "kalendarz": "4 marca 1944",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "29 marca 1944",
+     "miejsce": "Czerniowce",
+     "gdzie": [
+      48.29,
+      25.94
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2491,7 +2515,8 @@
    "tekst": "Drugi front przekracza trzy wielkie rzeki i staje na granicy Rumunii.",
    "kamera": true,
    "zoom": 7.6,
-   "kalendarz": "5 marca 1944"
+   "kalendarz": "5 marca 1944",
+   "zeton": "czolg"
   },
   {
    "typ": "obiekt",
@@ -2500,7 +2525,13 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "19 marca 1944",
-   "wazna": true
+   "wazna": true,
+   "efekt": "czolgi",
+   "licznik": {
+    "do": 437000,
+    "przed": "ok.",
+    "opis": "Żydów wywożą Niemcy i Węgrzy od maja do lipca"
+   }
   },
   {
    "typ": "obiekt",
@@ -2516,7 +2547,12 @@
    "tekst": "200 tysięcy Niemców przebija się z okrążenia na zachód.",
    "kamera": true,
    "zoom": 8.4,
-   "kalendarz": "25 marca 1944"
+   "kalendarz": "25 marca 1944",
+   "zeton": "czolg",
+   "portret": "studio/kroniki/media/portret-hube.jpg",
+   "portretPodpis": "gen. Hans-Valentin Hube",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Hans_Hube1.jpg"
   },
   {
    "typ": "kamera",
@@ -2532,7 +2568,18 @@
    "id": "w12-1-8a",
    "tekst": "Armia Czerwona wchodzi na Krym z dwóch stron.",
    "kamera": false,
-   "kalendarz": "8 kwietnia 1944"
+   "kalendarz": "8 kwietnia 1944",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "11 kwietnia 1944",
+     "miejsce": "Kercz",
+     "gdzie": [
+      45.36,
+      36.47
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2556,10 +2603,12 @@
    "tekst": "W 1942 r. Niemcy zdobywali miasto miesiącami. Teraz tracą je w kilka dni.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "5 maja 1944",
+   "kalendarz": "5–12 maja 1944",
    "wazna": true,
    "przesuwaFront": "-niemcy",
-   "szerokoscFrontu": 18
+   "szerokoscFrontu": 18,
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal"
   },
   {
    "typ": "wyczysc",
@@ -2573,6 +2622,35 @@
    "rozdzial": true,
    "kalendarz": false,
    "wazna": true
+  },
+  {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Kto dowodzi na Białorusi",
+   "podtytul": "czerwiec 1944 r.",
+   "kolumny": [
+    {
+     "nazwa": "ZSRR",
+     "flaga": "su",
+     "wiersze": [
+      "1. Front Nadbałtycki | Iwan Bagramian",
+      "3. Front Białoruski | Iwan Czerniachowski",
+      "2. Front Białoruski | Gieorgij Zacharow",
+      "1. Front Białoruski | Konstanty Rokossowski"
+     ]
+    },
+    {
+     "nazwa": "Niemcy",
+     "flaga": "de_nazi",
+     "wiersze": [
+      "Grupa Armii „Środek” do 28 czerwca | Ernst Busch",
+      "Grupa Armii „Środek” od 28 czerwca | Walter Model",
+      "9. Armia | Hans Jordan"
+     ]
+    }
+   ],
+   "zrodlo": "U.S. Army Center of Military History; opisy wydarzeń na mapie",
+   "kalendarz": false
   },
   {
    "typ": "kamera",
@@ -2598,13 +2676,22 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "22 czerwca 1944",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal",
+   "odglosy": "front",
+   "odglosyDalej": true,
+   "portret": "studio/kroniki/media/portret-rokossowski.jpg",
+   "portretPodpis": "Konstanty Rokossowski",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY 4.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D1%88%D0%B0%D0%BB_%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%A1%D0%BE%D1%8E%D0%B7%D0%B0_%D0%B4%D0%B2%D0%B0%D0%B6%D0%B4%D1%8B_%D0%93%D0%B5%D1%80%D0%BE%D0%B9_%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%A1%D0%BE%D1%8E%D0%B7%D0%B0_%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD_%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_%D0%A0%D0%BE%D0%BA%D0%BE%D1%81%D1%81%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w12-2-2a",
    "tekst": "Cztery fronty rozrywają niemiecką obronę w wielu miejscach naraz.",
-   "kalendarz": "22 czerwca 1944"
+   "kalendarz": "22 czerwca 1944",
+   "zeton": "czolg"
   },
   {
    "typ": "obiekt",
@@ -2634,7 +2721,10 @@
    "typ": "obiekt",
    "id": "w12-2-2b",
    "tekst": "Hitler zakazał odwrotu, więc dwa wielkie zgrupowania giną w kotłach.",
-   "kalendarz": "24 czerwca 1944"
+   "kalendarz": "24 czerwca 1944",
+   "okrazenie": {
+    "promien": 22
+   }
   },
   {
    "typ": "obiekt",
@@ -2651,7 +2741,9 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "25 czerwca 1944",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "odglosy": false
   },
   {
    "typ": "obiekt",
@@ -2660,7 +2752,16 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "3 lipca 1944",
-   "wazna": true
+   "wazna": true,
+   "efekt": "czolgi"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/marsz-jencow-moskwa-1944.jpg",
+   "tytul": "Marsz jeńców przez Moskwę",
+   "podpis": "17 lipca 1944 r. Pochód zorganizowano także dla propagandy.",
+   "zrodlo": "Michaił Trachman, RIA Nowosti · Wikimedia Commons, CC BY-SA 3.0",
+   "link": "https://commons.wikimedia.org/wiki/File:RIAN_archive_129359_German_prisoners-of-war_in_Moscow.jpg"
   },
   {
    "typ": "obiekt",
@@ -2668,10 +2769,11 @@
    "tekst": "AK i Armia Czerwona razem zdobywają Wilno. Potem NKWD rozbraja i wywozi Polaków.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "7 lipca 1944",
+   "kalendarz": "7–13 lipca 1944",
    "wazna": true,
    "przesuwaFront": "-niemcy",
-   "szerokoscFrontu": 25
+   "szerokoscFrontu": 25,
+   "efekt": "karabin"
   },
   {
    "typ": "obiekt",
@@ -2681,7 +2783,7 @@
    "zoom": 7,
    "kalendarz": "13 lipca 1944",
    "portret": "studio/kroniki/media/portret-koniew.jpg",
-   "portretPodpis": "gen. Iwan Koniew",
+   "portretPodpis": "marsz. Iwan Koniew",
    "portretZrodlo": "Wadim Kowrigin, TASS, 1946 r. · Wikimedia Commons, domena publiczna",
    "portretLink": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BD%D0%B5%D0%B2_%D0%98%D0%B2%D0%B0%D0%BD_%D0%A1%D1%82%D0%B5%D0%BF%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_1946.jpg"
   },
@@ -2689,7 +2791,22 @@
    "typ": "obiekt",
    "id": "w12-2-4a",
    "tekst": "Czołgi obchodzą Lwów i jadą dalej, aż za Wisłę.",
-   "kalendarz": "13 lipca 1944"
+   "kalendarz": "13 lipca 1944",
+   "zeton": "czolg",
+   "licznik": {
+    "do": 17000,
+    "opis": "jeńców pod Brodami"
+   },
+   "daty": [
+    {
+     "data": "27 lipca 1944",
+     "miejsce": "Lwów",
+     "gdzie": [
+      49.84,
+      24.03
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2711,7 +2828,26 @@
    "tekst": "Czołgi dochodzą do Wisły. Po drodze żołnierze odkrywają obóz na Majdanku.",
    "kamera": true,
    "zoom": 8,
-   "kalendarz": "18 lipca 1944"
+   "kalendarz": "18 lipca 1944",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "20 lipca 1944",
+     "miejsce": "Bug",
+     "gdzie": [
+      51.17,
+      23.8
+     ]
+    },
+    {
+     "data": "25 lipca 1944",
+     "miejsce": "Dęblin",
+     "gdzie": [
+      51.56,
+      21.85
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2720,13 +2856,18 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "22 lipca 1944",
-   "wazna": true
+   "wazna": true,
+   "efekt": "telegraf"
   },
   {
    "typ": "obiekt",
    "id": "w12-2-4b",
    "tekst": "AK pomaga zdobyć Lwów. Jej dowódcy zostają zaproszeni na rozmowy i aresztowani.",
-   "kalendarz": "27 lipca 1944"
+   "kalendarz": "27 lipca 1944",
+   "licznik": {
+    "do": 30,
+    "opis": "poległych żołnierzy AK, 160 rannych"
+   }
   },
   {
    "typ": "obiekt",
@@ -2735,7 +2876,9 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "27 lipca 1944",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "czolgi"
   },
   {
    "typ": "obiekt",
@@ -2757,7 +2900,8 @@
    "id": "w12-2-5c",
    "tekst": "Pod Sandomierzem i Magnuszewem Armia Czerwona przechodzi Wisłę.",
    "kamera": false,
-   "kalendarz": "29 lipca 1944"
+   "kalendarz": "29 lipca 1944",
+   "zeton": "czolg"
   },
   {
    "typ": "obiekt",
@@ -2773,7 +2917,9 @@
    "tekst": "Polscy pancerniacy przez tydzień bronią przyczółka za Wisłą.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "9 sierpnia 1944"
+   "kalendarz": "9 sierpnia 1944",
+   "ostrzal": "artyleria",
+   "efekt": "czolgi"
   },
   {
    "typ": "plansza",
@@ -2797,12 +2943,40 @@
   {
    "typ": "plansza",
    "tytul": "Powstanie warszawskie",
-   "podtytul": "1 sierpnia – 2 października 1944 r.",
+   "podtytul": "sierpień – październik 1944 r.",
    "tekst": "Armia Krajowa chce sama wyzwolić stolicę, zanim wejdzie Stalin.",
    "rozdzial": true,
    "kalendarz": false,
    "wazna": true,
    "muzyka": "napiecie"
+  },
+  {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Dwie strony powstania",
+   "podtytul": "sierpień 1944 r.",
+   "kolumny": [
+    {
+     "nazwa": "Polacy",
+     "flaga": "pl",
+     "wiersze": [
+      "Komendant główny AK | gen. Tadeusz Komorowski „Bór”",
+      "Dowódca walk w mieście | płk Antoni Chruściel „Monter”",
+      "Wola i Stare Miasto | ppłk Jan Mazurkiewicz „Radosław”"
+     ]
+    },
+    {
+     "nazwa": "Niemcy",
+     "flaga": "de_nazi",
+     "wiersze": [
+      "Całość sił | Erich von dem Bach",
+      "Wola | Heinz Reinefarth",
+      "Brygada z karnych żołnierzy | Oskar Dirlewanger"
+     ]
+    }
+   ],
+   "zrodlo": "Muzeum Powstania Warszawskiego; opisy wydarzeń na mapie",
+   "kalendarz": false
   },
   {
    "typ": "kamera",
@@ -2820,7 +2994,14 @@
    "kamera": true,
    "zoom": 7.2,
    "kalendarz": "1 sierpnia 1944",
-   "wazna": true
+   "wazna": true,
+   "efekt": "syrena",
+   "odglosy": "front",
+   "odglosyDalej": true,
+   "portret": "studio/kroniki/media/portret-bor.jpg",
+   "portretPodpis": "gen. Tadeusz „Bór” Komorowski",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Tadeusz_Bor_Komorowski.jpg"
   },
   {
    "typ": "zdjecie",
@@ -2834,7 +3015,14 @@
    "typ": "obiekt",
    "id": "w12-5-6",
    "tekst": "Oddziały RONA i Niemcy mordują i rabują mieszkańców Ochoty.",
-   "kalendarz": "4 sierpnia 1944"
+   "kalendarz": "4 sierpnia 1944",
+   "odglosy": false,
+   "muzyka": "zalobna",
+   "licznik": {
+    "do": 10000,
+    "przed": "ok.",
+    "opis": "zabitych na Ochocie"
+   }
   },
   {
    "typ": "obiekt",
@@ -2842,7 +3030,14 @@
    "tekst": "Lotnicy z Włoch lecą po dziesięć godzin, żeby zrzucić broń. Wielu nie wraca.",
    "kamera": true,
    "zoom": 6,
-   "kalendarz": "4 sierpnia 1944"
+   "kalendarz": "4 sierpnia 1944",
+   "muzyka": "napiecie",
+   "zeton": "samolot",
+   "efekt": "samoloty",
+   "licznik": {
+    "do": "60–90",
+    "opis": "ton zrzutów trafia do powstańców z około 200"
+   }
   },
   {
    "typ": "obiekt",
@@ -2851,7 +3046,8 @@
    "kamera": true,
    "zoom": 7.2,
    "kalendarz": "5 sierpnia 1944",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
@@ -2859,7 +3055,9 @@
    "tekst": "Setki tysięcy wypędzonych warszawiaków przechodzi przez obóz w Pruszkowie.",
    "kamera": true,
    "zoom": 8.6,
-   "kalendarz": "6 sierpnia 1944"
+   "kalendarz": "6 sierpnia 1944",
+   "muzyka": "napiecie",
+   "zeton": "walizka"
   },
   {
    "typ": "obiekt",
@@ -2868,13 +3066,27 @@
    "kamera": true,
    "zoom": 7.2,
    "kalendarz": "1 września 1944",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "licznik": {
+    "do": 2500,
+    "przed": "ok.",
+    "opis": "ciężko rannych zostaje w piwnicach"
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/powstanie-zielna-1944.jpg",
+   "tytul": "Powstańcy na barykadzie",
+   "podpis": "Żołnierze batalionu „Kiliński” strzelają do gmachu PAST-y przy ulicy Zielnej, 20 sierpnia 1944 r.",
+   "zrodlo": "Eugeniusz Lokajski · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Lokajski_-_Powstancy_w_%C5%9Ar%C3%B3dmie%C5%9Bciu_(1944).jpg"
   },
   {
    "typ": "obiekt",
    "id": "w12-3-1c",
    "tekst": "Armia Czerwona i kościuszkowcy zajmują Pragę. Od powstania dzieli ich tylko Wisła.",
-   "kalendarz": "10 września 1944"
+   "kalendarz": "10–15 września 1944"
   },
   {
    "typ": "obiekt",
@@ -2882,7 +3094,13 @@
    "tekst": "Żołnierze Berlinga przepływają Wisłę prawie bez wsparcia. Z 1254 ludzi wraca 293.",
    "kamera": true,
    "zoom": 8.6,
-   "kalendarz": "16 września 1944"
+   "kalendarz": "16 września 1944",
+   "zeton": "helm",
+   "efekt": "karabin",
+   "portret": "studio/kroniki/media/portret-berling.jpg",
+   "portretPodpis": "gen. Zygmunt Berling",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Zygmunt_Berling.jpg"
   },
   {
    "typ": "obiekt",
@@ -2891,14 +3109,17 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "2 października 1944",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
    "id": "w12-5-15",
    "tekst": "Hitler każe zrównać miasto z ziemią. Specjalne oddziały palą i wysadzają dom po domu.",
    "kalendarz": "9 października 1944",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "napiecie",
+   "efekt": "wybuch"
   },
   {
    "typ": "zdjecie",
@@ -3132,7 +3353,13 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "20 sierpnia 1944",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal",
+   "licznik": {
+    "do": 98000,
+    "opis": "niemieckich jeńców"
+   }
   },
   {
    "typ": "kamera",
@@ -3148,7 +3375,22 @@
    "id": "w12-4-1a",
    "tekst": "Kleszcze zamykają się nad Prutem.",
    "kamera": false,
-   "kalendarz": "20 sierpnia 1944"
+   "kalendarz": "20 sierpnia 1944",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "21 sierpnia 1944",
+     "miejsce": "Jassy",
+     "gdzie": [
+      47.16,
+      27.59
+     ]
+    }
+   ],
+   "portret": "studio/kroniki/media/portret-malinowski.jpg",
+   "portretPodpis": "Rodion Malinowski",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY 4.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Rodion_Malinovsky_1.jpg"
   },
   {
    "typ": "obiekt",
@@ -3165,7 +3407,12 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "23 sierpnia 1944",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum",
+   "portret": "studio/kroniki/media/portret-michal1.jpg",
+   "portretPodpis": "król Michał I",
+   "portretZrodlo": "Jozef Trylinski · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Mihai.jpg"
   },
   {
    "typ": "obiekt",
@@ -3174,7 +3421,17 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "29 sierpnia 1944",
-   "wazna": true
+   "wazna": true,
+   "efekt": "karabin",
+   "licznik": {
+    "do": 2000,
+    "przed": "ok.",
+    "opis": "zabitych powstańców"
+   },
+   "portret": "studio/kroniki/media/portret-tiso.jpg",
+   "portretPodpis": "ks. Jozef Tiso",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-2010-0049,_Josef_Tiso.jpg"
   },
   {
    "typ": "obiekt",
@@ -3198,7 +3455,8 @@
    "id": "w12-4-4",
    "tekst": "Bułgaria nie broni się i wypowiada wojnę Niemcom.",
    "kamera": false,
-   "kalendarz": "8 września 1944"
+   "kalendarz": "8 września 1944",
+   "zeton": "czolg"
   },
   {
    "typ": "obiekt",
@@ -3216,7 +3474,9 @@
    "zoom": 8.6,
    "kalendarz": "8 września 1944",
    "przesuwaFront": "-niemcy",
-   "szerokoscFrontu": 22
+   "szerokoscFrontu": 22,
+   "zeton": "helm",
+   "odglosy": "deszcz"
   },
   {
    "typ": "obiekt",
@@ -3224,7 +3484,8 @@
    "tekst": "Na węgierskiej równinie czołgi krążą i okrążają się nawzajem.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "6 października 1944"
+   "kalendarz": "6 października 1944",
+   "efekt": "czolgi"
   },
   {
    "typ": "obiekt",
@@ -3232,7 +3493,18 @@
    "tekst": "Niemcy opuszczają Grecję, zanim odetnie ich Armia Czerwona.",
    "kamera": true,
    "zoom": 6.6,
-   "kalendarz": "10 października 1944"
+   "kalendarz": "10 października 1944",
+   "zeton": "ciezarowka",
+   "daty": [
+    {
+     "data": "31 października 1944",
+     "miejsce": "Saloniki",
+     "gdzie": [
+      40.64,
+      22.94
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -3241,7 +3513,8 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "12 października 1944",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum"
   },
   {
    "typ": "obiekt",
@@ -3250,7 +3523,11 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "15 października 1944",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-horthy.jpg",
+   "portretPodpis": "adm. Miklós Horthy",
+   "portretZrodlo": "Adolf Szenes · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Horthy_Mikl%C3%B3s_1930.jpg"
   },
   {
    "typ": "obiekt",
@@ -3259,7 +3536,17 @@
    "kamera": true,
    "zoom": 6.8,
    "kalendarz": "20 października 1944",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "licznik": {
+    "do": 3000,
+    "przed": "do",
+    "opis": "zabitych partyzantów"
+   },
+   "portret": "studio/kroniki/media/portret-tito.jpg",
+   "portretPodpis": "Josip Broz Tito",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Josip_Broz_Tito_uniform_portrait.jpg"
   },
   {
    "typ": "obiekt",
@@ -3267,7 +3554,12 @@
    "tekst": "Stalin żąda zajęcia Budapesztu z marszu. Nie udaje się.",
    "kamera": true,
    "zoom": 8.4,
-   "kalendarz": "29 października 1944"
+   "kalendarz": "29 października 1944",
+   "zeton": "czolg",
+   "portret": "studio/kroniki/media/portret-malinowski.jpg",
+   "portretPodpis": "Rodion Malinowski",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY 4.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Rodion_Malinovsky_1.jpg"
   },
   {
    "typ": "obiekt",
@@ -3276,7 +3568,12 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "26 grudnia 1944",
-   "wazna": true
+   "wazna": true,
+   "okrazenie": {
+    "promien": 14
+   },
+   "snieg": true,
+   "odglosy": "wiatr"
   },
   {
    "typ": "wyczysc",
@@ -3312,7 +3609,8 @@
    "portret": "studio/kroniki/media/portret-mannerheim.jpg",
    "portretPodpis": "marsz. Carl Gustaf Mannerheim",
    "portretZrodlo": "Ulrich Romberg · Wikimedia Commons, domena publiczna",
-   "portretLink": "https://commons.wikimedia.org/wiki/File:Carl_Gustaf_Mannerheim_3.jpg"
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Carl_Gustaf_Mannerheim_3.jpg",
+   "snieg": false
   },
   {
    "typ": "obiekt",
@@ -3334,7 +3632,8 @@
    "typ": "obiekt",
    "id": "w12-4-5a",
    "tekst": "Trzy fronty idą na Rygę, a czwarty na Tallin.",
-   "kalendarz": "14 września 1944"
+   "kalendarz": "14 września 1944",
+   "zeton": "czolg"
   },
   {
    "typ": "obiekt",
@@ -3390,7 +3689,9 @@
    "tekst": "Cofający się Niemcy palą stolicę fińskiej Laponii.",
    "kamera": true,
    "zoom": 6.2,
-   "kalendarz": "28 września 1944"
+   "kalendarz": "28 września 1944",
+   "snieg": true,
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
@@ -3398,7 +3699,28 @@
    "tekst": "Za kołem podbiegunowym Armia Czerwona wchodzi do Norwegii.",
    "kamera": true,
    "zoom": 7.4,
-   "kalendarz": "7 października 1944"
+   "kalendarz": "7 października 1944",
+   "muzyka": "napiecie",
+   "zeton": "helm",
+   "odglosy": "wiatr",
+   "daty": [
+    {
+     "data": "15 października 1944",
+     "miejsce": "Petsamo",
+     "gdzie": [
+      69.55,
+      31.2
+     ]
+    },
+    {
+     "data": "25 października 1944",
+     "miejsce": "Kirkenes",
+     "gdzie": [
+      69.73,
+      30.05
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -3407,7 +3729,9 @@
    "kamera": true,
    "zoom": 6.8,
    "kalendarz": "10 października 1944",
-   "wazna": true
+   "wazna": true,
+   "snieg": false,
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -3423,7 +3747,7 @@
    "tekst": "Ryga zmienia okupanta: po Niemcach wraca władza radziecka.",
    "kamera": true,
    "zoom": 6.8,
-   "kalendarz": "13 października 1944"
+   "kalendarz": "13–15 października 1944"
   },
   {
    "typ": "obiekt",
@@ -3432,7 +3756,11 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "16 października 1944",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-goebbels.jpg",
+   "portretPodpis": "Joseph Goebbels",
+   "portretZrodlo": "Heinrich Hoffmann · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1968-101-20A,_Joseph_Goebbels.jpg"
   },
   {
    "typ": "obiekt",
@@ -3463,6 +3791,91 @@
     "Zostaje | Słowacja, Chorwacja i rząd Mussoliniego"
    ],
    "kalendarz": false
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Ostatnia zima wojny",
+   "punkty": [
+    "12 I 1945 | Rusza ofensywa znad Wisły",
+    "17 I 1945 | Armia Czerwona wchodzi do ruin Warszawy",
+    "II 1945 | Budapeszt pada po siedmiu tygodniach oblężenia",
+    "2 V 1945 | Berlin się poddaje"
+   ],
+   "tekst": "Kraje wyzwolone spod okupacji niemieckiej trafiają pod władzę Stalina.",
+   "zrodlo": "opisy wydarzeń w tej i następnych kronikach serii",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
+   "wazna": true
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Jak nazwano wielką ofensywę na Białorusi latem 1944 r.?",
+     "odpowiedzi": [
+      "Uran",
+      "Bagration",
+      "Cytadela"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Niemcy czekali na atak na Ukrainie, a uderzenie przyszło na Białorusi."
+    },
+    {
+     "pytanie": "Co spotykało żołnierzy AK po wspólnych walkach o Wilno i Lwów?",
+     "odpowiedzi": [
+      "Aresztowania",
+      "Awanse",
+      "Powrót do domów"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "NKWD rozbrajało Polaków i wywoziło ich w głąb ZSRR."
+    },
+    {
+     "pytanie": "Ile dni trwało powstanie warszawskie?",
+     "odpowiedzi": [
+      "7",
+      "30",
+      "63"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Zginęło około 16 tysięcy powstańców i co najmniej 150 tysięcy cywilów."
+    },
+    {
+     "pytanie": "Co Niemcy zrobili na Woli w sierpniu 1944 r.?",
+     "odpowiedzi": [
+      "Wymordowali dziesiątki tysięcy cywilów",
+      "Wypuścili mieszkańców",
+      "Oddali dzielnicę"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "W kilka dni zginęło tam od 40 do 60 tysięcy ludzi."
+    },
+    {
+     "pytanie": "Który sojusznik Hitlera zmienił stronę 23 sierpnia 1944 r.?",
+     "odpowiedzi": [
+      "Finlandia",
+      "Rumunia",
+      "Słowacja"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Młody król Michał I kazał aresztować dyktatora Antonescu."
+    },
+    {
+     "pytanie": "Jak skończyła wojnę Finlandia?",
+     "odpowiedzi": [
+      "Zajęła ją Szwecja",
+      "Weszła do ZSRR",
+      "Przerwała walkę i została niepodległa"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Oddała część ziem i musiała sama wypędzić Niemców z Laponii."
+    }
+   ]
   },
   {
    "typ": "plansza",

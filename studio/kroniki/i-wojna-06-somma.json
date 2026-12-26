@@ -1,0 +1,2076 @@
+{
+ "tytul": "Somma",
+ "opis": "Rozdział 6 kroniki „I Wojna Światowa”. Punkty i strzałki są zapisane w tej kronice (pole „wlasne”), nie ma ich na zwykłej mapie. Numer wpisu z projektu jest w polu „nr”.",
+ "mapa": "mapa-historyczna",
+ "seria": "i-wojna-swiatowa",
+ "rozdzialSerii": 6,
+ "rok": 1916,
+ "tlo": 1916,
+ "muzyka": "bitwa",
+ "czasAuto": true,
+ "rytm": true,
+ "dzwiekSymboli": true,
+ "kalendarz": true,
+ "os": true,
+ "dzienWojny": "28 lipca 1914",
+ "autor": "Terra Historica",
+ "front": "i-wojna-zachod",
+ "zrodla": [
+  "Opisy wydarzeń | Źródła są pod opisem każdego punktu i każdej strzałki."
+ ],
+ "slownik": [
+  "przełamanie, przełamania, przełamaniu | przerwanie linii obrony, przez które można wprowadzić dalsze wojska",
+  "mina, miny, min | tu: ładunek wybuchowy podłożony w tunelu pod okopami wroga"
+ ],
+ "wlasne": [
+  {
+   "id": "iw126-1-1",
+   "typ": "znacznik",
+   "nr": "126.1.1",
+   "nazwa": "Walki o leje pod Saint-Éloi",
+   "data": "27 marca - 16 kwietnia 1916 r.",
+   "lat": 50.81,
+   "lng": 2.892,
+   "symbol": "dynamit",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania",
+    "Kanada"
+   ],
+   "opis": "Od 27 marca do 16 kwietnia 1916 r. brytyjska 2. Armia i Niemcy walczyli o leje po minach pod Saint-Éloi, około 5 km na południe od Ypres. Niemcy trzymali tam wysunięty odcinek o szerokości około 550 m ze sztucznym nasypem zwanym Mound, z którego obserwowali okoliczne okopy. Natarcie nakazał gen. Herbert Plumer, a wykonała je 9. Brygada z brytyjskiej 3. Dywizji gen. mjr. Aylmera Haldane’a. Obrony strzegł świeżo wprowadzony batalion strzelców z niemieckiej 46. Dywizji Rezerwowej gen. Wasielewskiego. 27 marca o godz. 4.15 wybuchło sześć min, a prawe skrzydło Brytyjczyków dotarło do celu niemal bez strat, podczas gdy lewe utknęło pod ogniem. Resztę pozycji zdobyto dopiero 3 kwietnia, a następnej nocy wyczerpane oddziały zmieniła kanadyjska 2. Dywizja gen. mjr. Richarda Turnera. 6 kwietnia dwa niemieckie bataliony odebrały cztery największe leje, a zryty teren sprawił, że kanadyjskie sztaby przez wiele dni źle oceniały położenie własnych żołnierzy. Dopiero zdjęcia lotnicze z 16 kwietnia pokazały, że leje są w rękach niemieckich, i dalsze natarcia odwołano. Kanadyjczycy stracili 1373 ludzi, brytyjska 9. Brygada pierwszego dnia około 850, a Niemcy w walkach od 6 kwietnia według własnych danych 483. Skutkiem porażki była między innymi zmiana dowódcy Korpusu Kanadyjskiego: gen. Edwina Aldersona zastąpił w maju gen. Julian Byng.",
+   "opisZrodla": "1) [J. E. Edmonds, Military Operations: France and Belgium, 1916, t. 1, Macmillan, 1932, s. 177-193](https://archive.org/details/in.ernet.dli.2015.210679); 2) [St. Eloi, w: Canada and the First World War, Canadian War Museum](https://www.warmuseum.ca/firstworldwar/history/battles-and-fighting/land-battles/st-eloi/); 3) [J. Tattrie, Battle of St. Eloi Craters, The Canadian Encyclopedia, 2014](https://thecanadianencyclopedia.ca/en/article/battle-of-st-eloi-craters); 4) [A. Conan Doyle, The British Campaign in France and Flanders, 1916, Hodder and Stoughton, 1918, s. 12-17](https://www.gutenberg.org/ebooks/65044)"
+  },
+  {
+   "id": "iw126-1-2",
+   "typ": "znacznik",
+   "nr": "126.1.2",
+   "nazwa": "Niemiecki atak gazowy pod Hulluch",
+   "data": "27-29 kwietnia 1916 r.",
+   "lat": 50.4867,
+   "lng": 2.8175,
+   "symbol": "alarm",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "27 i 29 kwietnia 1916 r. wojska niemieckie dwa razy zaatakowały chlorem brytyjskie okopy pod Hulluch, na północ od Lens. Linie obu stron, oddalone o 110-270 m, prawie się tam nie zmieniły od jesiennej bitwy pod Loos. Atak przygotowały trzy pułki bawarskiej 4. Dywizji z II Korpusu Bawarskiego, które po wypuszczeniu gazu miały wykonać ograniczony wypad. Główny cios spadł na 16. Dywizję (Irlandzką) gen. mjr. Williama Hickiego, złożoną z ochotników, a częściowo na szkocką 15. Dywizję. Brytyjczycy spodziewali się uderzenia, ponieważ w nocy z 23 na 24 kwietnia uprzedził ich o nim niemiecki zbieg. 27 kwietnia po godz. 5 rano Niemcy wypuścili dwie chmury i wdarli się w trzech miejscach do okopów, lecz szybko ich wyparto. 29 kwietnia o godz. 3.45 gaz najpierw zawisł nad pozycją irlandzką, po czym wiatr się odwrócił i chmura wróciła nad niemieckie okopy. Linia frontu się nie zmieniła, ale okazało się, że używane przez Brytyjczyków hełmy przeciwgazowe słabo chronią przy dużym stężeniu. Według brytyjskiej historii oficjalnej zatruciu uległo 1260 żołnierzy, z których 338 zmarło, a sam bawarski 9. Pułk stracił 133 zabitych i 286 zatrutych. Wysokie straty niesłusznie tłumaczono złą dyscypliną Irlandczyków, a dowództwo przyspieszyło produkcję skuteczniejszych masek pochłaniaczowych.",
+   "opisZrodla": "1) [J. E. Edmonds, Military Operations: France and Belgium, 1916, t. 1, Macmillan, 1932, s. 193-198](https://archive.org/details/in.ernet.dli.2015.210679); 2) [P. Crook, The 16th (Irish) Division and the Gas Attacks at Hulluch, April 1916, The Western Front Association](https://www.westernfrontassociation.com/world-war-i-articles/2026/march/the-16th-irish-division-and-the-gas-attacks-at-hulluch-april-1916/); 3) [A. Conan Doyle, The British Campaign in France and Flanders, 1916, Hodder and Stoughton, 1918, s. 18-19](https://www.gutenberg.org/ebooks/65044)",
+   "opisUwagi": "Edmonds podaje straty całej 16. Dywizji osobno dla obu dni, a P. Crook łącznie 570 zabitych i 1410 rannych między 27 a 29 kwietnia. Doyle przytacza bawarski list mówiący o 1300 własnych zatrutych, czego historia oficjalna nie potwierdza."
+  },
+  {
+   "id": "iw126-1-3",
+   "typ": "znacznik",
+   "nr": "126.1.3",
+   "nazwa": "Niemiecki atak na grzbiecie Vimy",
+   "data": "21-24 maja 1916 r.",
+   "lat": 50.3733,
+   "lng": 2.8114,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "21 maja 1916 r. wojska niemieckie zdobyły około 1,5 km brytyjskich okopów na północnej części wzgórza Vimy w Artois. Brytyjczycy przejęli ten odcinek od Francuzów w marcu i zyskali przewagę w walce minowej, której Niemcy nie mogli już powstrzymać pod ziemią. Atak zaplanował gen. Hugo von Freytag-Loringhoven, zastępca szefa niemieckiego Sztabu Generalnego, który czasowo dowodził IX Korpusem Rezerwowym. Broniła się głównie 47. Dywizja (Londyńska) z IV Korpusu gen. Henry’ego Wilsona, która objęła okopy dopiero w nocy z 19 na 20 maja. Niemcy zgromadzili 80 baterii, a na wąski odcinek spadło według brytyjskiego szacunku 70 tys. pocisków w cztery godziny. O godz. 19.45 piechota trzech niemieckich dywizji opanowała pierwszą i drugą linię oraz prawie wszystkie wejścia do brytyjskich chodników minowych. Przeciwnatarcie wieczorem 23 maja nie powiodło się, ponieważ część batalionów nie mogła wyjść z okopów pod ogniem zaporowym. 27 maja gen. Douglas Haig zrezygnował z odbicia terenu, aby nie zużywać dział i amunicji przygotowywanych na bitwę nad Sommą. Straty brytyjskie wyniosły 2475 ludzi, a niemieckie według relacji Freytaga-Loringhovena 1344. Niemcy zyskali lepszą obserwację i spokój od min, a położenie na wzgórzu pozostało niezmienione do kwietnia 1917 r.",
+   "opisZrodla": "1) [J. E. Edmonds, Military Operations: France and Belgium, 1916, t. 1, Macmillan, 1932, s. 210-226](https://archive.org/details/in.ernet.dli.2015.210679); 2) [D. Tattersfield (oprac.), General Sir Henry Wilson and the Disaster at Vimy, The Western Front Association](https://www.westernfrontassociation.com/world-war-i-articles/general-sir-henry-wilson-and-the-disaster-at-vimy-the-german-attack-on-iv-corps); 3) [A. Conan Doyle, The British Campaign in France and Flanders, 1916, Hodder and Stoughton, 1918, s. 19-20](https://www.gutenberg.org/ebooks/65044)",
+   "opisUwagi": "Lista podaje 21-22 maja, ale brytyjskie przeciwnatarcia trwały do nocy z 23 na 24 maja. Długość utraconego odcinka źródła określają na około 1000-1800 jardów."
+  },
+  {
+   "id": "iw126-1-4",
+   "typ": "znacznik",
+   "nr": "126.1.4",
+   "nazwa": "Kanadyjczycy w bitwie o Mount Sorrel",
+   "data": "2-13 czerwca 1916 r.",
+   "lat": 50.8272,
+   "lng": 2.9419,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Kanada"
+   ],
+   "opis": "Od 2 do 13 czerwca 1916 r. Korpus Kanadyjski walczył z Niemcami o Mount Sorrel i sąsiednie wzgórza na wschód od Ypres. Był to ostatni fragment grzbietu pod Ypres w rękach brytyjskich, a Niemcy chcieli też związać siły przeciwnika przed spodziewaną ofensywą. Atakował XIII Korpus z Wirtembergii, którym dowodził gen. von Watter i który przygotowywał się do uderzenia sześć tygodni. Główny cios przyjęła kanadyjska 3. Dywizja z korpusu gen. Juliana Bynga, dowodzącego nim dopiero od kilku dni. 2 czerwca po kilkugodzinnym ostrzale i wybuchu min Niemcy zajęli Mount Sorrel oraz wzgórza 61 i 62. Podczas ostrzału zginął dowódca dywizji gen. mjr Malcolm Mercer, a ranny gen. bryg. Victor Williams trafił do niewoli. Pospieszne kanadyjskie przeciwnatarcie 3 czerwca załamało się, a 6 czerwca Niemcy wysadzili miny pod Hooge i zajęli także tamtejsze okopy. 13 czerwca o godz. 1.30 kanadyjska 1. Dywizja gen. mjr. Arthura Curriego odzyskała po starannym ostrzale wzgórza, ale Hooge pozostało niemieckie. Kanadyjczycy stracili około 8 tys. ludzi, w tym ponad 1100 zabitych, a Niemcy 5765 zabitych, rannych i zaginionych. Według Edmondsa było to pierwsze starannie zaplanowane natarcie Kanadyjczyków w większej sile i zakończyło się pełnym powodzeniem.",
+   "opisZrodla": "1) [J. E. Edmonds, Military Operations: France and Belgium, 1916, t. 1, Macmillan, 1932, s. 227-245](https://archive.org/details/in.ernet.dli.2015.210679); 2) [B. Greenhous, J. Tattrie, Battle of Mont Sorrel, The Canadian Encyclopedia, 2014](https://thecanadianencyclopedia.ca/en/article/mont-sorrel); 3) [Battle Honours: Mount Sorrel, Directorate of History and Heritage, Department of National Defence, Kanada, 2019](https://www.canada.ca/en/department-national-defence/services/military-history/history-heritage/battle-honours-honorary-distinctions/mount-sorrel.html); 4) [A. Conan Doyle, The British Campaign in France and Flanders, 1916, Hodder and Stoughton, 1918, s. 21-28](https://www.gutenberg.org/ebooks/65044)",
+   "opisUwagi": "Edmonds podaje 8000 strat kanadyjskich od 2 do 14 czerwca, a The Canadian Encyclopedia 8430."
+  },
+  {
+   "id": "iw126-1-5",
+   "typ": "znacznik",
+   "nr": "126.1.5",
+   "nazwa": "Tydzień ostrzału artyleryjskiego",
+   "data": "24 czerwca - 1 lipca 1916 r.",
+   "lat": 50.0003,
+   "lng": 2.6528,
+   "symbol": "ofensywa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania",
+    "Francja"
+   ],
+   "opis": "Od 24 czerwca do rana 1 lipca 1916 r. artyleria brytyjska i francuska ostrzeliwała niemieckie pozycje po obu stronach Sommy w Pikardii. Niemcy umacniali ten odcinek przez wiele miesięcy, a pod okopami mieli głębokie schrony, które często miały dwie kondygnacje. Brytyjski ostrzał prowadziła 4. Armia gen. Henry’ego Rawlinsona, a na południu do natarcia przygotowywała się francuska 6. Armia gen. Émile’a Fayolle’a. Broniła się niemiecka 2. Armia gen. Fritza von Belowa, której dowództwo naczelne przydzieliło mniej dział i samolotów, niż prosiła. Pierwsze dni przeznaczono na niszczenie zasieków, następne na okopy, schrony, baterie i drogi zaopatrzenia, a nocami wysyłano patrole. 25 czerwca lotnicy zaatakowali niemieckie balony obserwacyjne, dzięki którym obrońcy kierowali ogniem swoich dział. Atak zaplanowano na 29 czerwca, lecz z powodu deszczu i niskich chmur przełożono go o dwa dni. Raporty z ostatniej nocy były sprzeczne: na południu zasieki przeważnie przerwano, a na północy wiele z nich nadal stało. W siedem dni 4. Armia zużyła według Edmondsa od 1,5 do 1,6 mln pocisków, ale miała na metr frontu ponad dwa razy mniej dział niż rok później pod Messines. Okopy były zniszczone, lecz większość załóg przetrwała pod ziemią i wyszła do karabinów maszynowych, gdy 1 lipca o godz. 7.30 ogień przeniesiono w głąb.",
+   "opisZrodla": "1) [J. E. Edmonds, Military Operations: France and Belgium, 1916, t. 1, Macmillan, 1932, s. 299-318](https://archive.org/details/in.ernet.dli.2015.210679); 2) [Sir Douglas Haig's Despatches, red. J. H. Boraston, Dent, 1919, s. 34-35](https://archive.org/details/sirdouglashaigsd00haiguoft); 3) [E. von Falkenhayn, General Headquarters 1914-1916 and Its Critical Decisions, Hutchinson, 1919, s. 261-263](https://archive.org/details/generalheadquart00falk); 4) [The Somme, t. 1: The First Battle of the Somme (1916-1917), Michelin, 1919](https://www.gutenberg.org/ebooks/49122)",
+   "opisUwagi": "Haig pisze o dziewięciu zniszczonych balonach, a Edmonds o pięciu strąconych 25 czerwca i trzech następnego dnia."
+  },
+  {
+   "id": "iw126-1-7",
+   "typ": "znacznik",
+   "nr": "126.1.7",
+   "nazwa": "Pierwszy dzień bitwy nad Sommą",
+   "data": "1 lipca 1916 r.",
+   "lat": 50.0319,
+   "lng": 2.6986,
+   "symbol": "ofensywa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "1 lipca 1916 r. wojska brytyjskie i francuskie rozpoczęły piechotą bitwę nad Sommą, a dla armii brytyjskiej był to najkrwawszy dzień w jej dziejach. Porę ataku, godz. 7.30, wybrano na życzenie Francuzów, którzy chcieli przy dziennym świetle obserwować ogień artylerii. Między Serre a Maricourt nacierała 4. Armia gen. Henry’ego Rawlinsona, a na północy pozorujący atak na Gommecourt prowadziła 3. Armia gen. Edmunda Allenby’ego. Po stronie niemieckiej bronił się głównie XIV Korpus Rezerwowy z 2. Armii gen. Fritza von Belowa. Żołnierze nieśli około 30 kg wyposażenia i szli falami w wolnym tempie, bo oczekiwano, że ostrzał zniszczył niemiecką obronę. Załogi schronów zdążyły jednak wystawić karabiny maszynowe, a ogień zaporowy brytyjskiej artylerii przesuwał się w głąb szybciej niż piechota. Na północ od drogi Albert-Bapaume natarcie prawie wszędzie się załamało, natomiast na południu padły Mametz i Montauban. Dowódcy długo nie znali rozmiarów klęski: Rawlinson zapisał wieczorem w dzienniku 16 tys. strat, czyli mniej niż jedną trzecią rzeczywistych. Według skorygowanych danych Brytyjczycy stracili 57 470 ludzi, w tym 19 240 zabitych, a Niemcy od 1 do 10 lipca ponad 40 tys. Zdobyto pas o szerokości około 5,5 km i głębokości 1,5 km, a dowództwo postanowiło nacierać dalej tylko na południowym odcinku.",
+   "opisZrodla": "1) [J. E. Edmonds, Military Operations: France and Belgium, 1916, t. 1, Macmillan, 1932, s. 314-316, 372-499](https://archive.org/details/in.ernet.dli.2015.210679); 2) [Sir Douglas Haig's Despatches, red. J. H. Boraston, Dent, 1919, s. 35-37](https://archive.org/details/sirdouglashaigsd00haiguoft); 3) [E. von Falkenhayn, General Headquarters 1914-1916 and Its Critical Decisions, Hutchinson, 1919, s. 262-265](https://archive.org/details/generalheadquart00falk); 4) [The Somme, t. 1: The First Battle of the Somme (1916-1917), Michelin, 1919](https://www.gutenberg.org/ebooks/49122)",
+   "opisUwagi": "Liczba 57 470 obejmuje tylko straty brytyjskie. Osobnych niemieckich danych za sam 1 lipca nie ma, a szacunki, np. około 8 tys. w The Canadian Encyclopedia, są niepewne."
+  },
+  {
+   "id": "iw126-1-7a",
+   "typ": "znacznik",
+   "nr": "126.1.7a",
+   "nazwa": "Miny pod La Boisselle i Beaumont-Hamel",
+   "data": "1 lipca 1916 r.",
+   "lat": 50.0156,
+   "lng": 2.6972,
+   "symbol": "dynamit",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "1 lipca 1916 r. przed natarciem nad Sommą Brytyjczycy zdetonowali wielkie miny pod niemieckimi pozycjami w La Boisselle i pod Beaumont-Hamel. Pod La Boisselle walka minowa trwała od zimy 1914-1915, gdy bronili się tam jeszcze Francuzi. Dwa chodniki, Lochnagar i Y Sap, ukończyła brytyjska 179. Kompania Tunelowa, a minę pod redutą Hawthorn przygotowała 252. Kompania. Saperzy pracowali boso i bagnetami odłupywali kredę, żeby Niemcy ich nie usłyszeli. Minę Hawthorn wysadzono już o godz. 7.20, a wybuch sfilmował operator Geoffrey Malins. Dziesięć minut wystarczyło Niemcom, by obsadzić przeciwległy brzeg krateru i otworzyć ogień do gromadzącej się 29. Dywizji. O godz. 7.28 wybuchły miny pod La Boisselle, a lej Lochnagar miał około 80 m średnicy i 20 m głębokości. Obie flanki wsi pozostały mimo to groźne, gdyż Niemcy wcześniej opuścili okopy nad Y Sap i podsłuchali rozkaz zapowiadający atak. Nacierająca tu 34. Dywizja straciła w pierwszych dziesięciu minutach około 80 proc. ludzi z czołowych batalionów, a La Boisselle padła dopiero 4 lipca. Niemiecka historia oficjalna uznała przedwczesny wybuch pod Hawthorn za ostrzeżenie dla obrońców.",
+   "opisZrodla": "1) [J. E. Edmonds, Military Operations: France and Belgium, 1916, t. 1, Macmillan, 1932, s. 374-392, 429-435](https://archive.org/details/in.ernet.dli.2015.210679); 2) [The Somme, t. 1: The First Battle of the Somme (1916-1917), Michelin, 1919](https://www.gutenberg.org/ebooks/49122); 3) [G. H. Malins, How I Filmed the War, Herbert Jenkins, 1920](https://www.gutenberg.org/ebooks/30285); 4) [Sir Douglas Haig's Despatches, red. J. H. Boraston, Dent, 1919, s. 35-37](https://archive.org/details/sirdouglashaigsd00haiguoft)",
+   "opisUwagi": "Datę zdobycia La Boisselle źródła podają jako 3 lub 4 lipca."
+  },
+  {
+   "id": "iw126-1-7b",
+   "typ": "znacznik",
+   "nr": "126.1.7b",
+   "nazwa": "Nowofundlandczycy pod Beaumont-Hamel",
+   "data": "1 lipca 1916 r.",
+   "lat": 50.0736,
+   "lng": 2.6481,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Nowa Fundlandia"
+   ],
+   "opis": "1 lipca 1916 r. Pułk Nowofundlandzki poniósł pod Beaumont-Hamel nad Ancre straty, które niemal go unicestwiły. Nowa Fundlandia była wtedy odrębnym dominium brytyjskim, a pierwszych 537 ochotników wysłała do Europy w październiku 1914 r. Pułk, zaprawiony w walkach na Gallipoli, należał do 88. Brygady z brytyjskiej 29. Dywizji gen. mjr. de Lisle’a. Naprzeciw, wzdłuż jaru zwanego Y Ravine, stał wirtemberski 119. Pułk Rezerwowy. Pierwsze dwie brygady dywizji zostały zatrzymane, ale sztab wziął białe rakiety za sygnał powodzenia i wysłał odwody. O godz. 9.05 Nowofundlandczycy ruszyli sami i bez osłony artylerii, ponieważ sąsiedni batalion Essex utknął w okopach zapchanych rannymi. Większość żołnierzy trafiono już przy przejściach we własnych zasiekach, a tylko nieliczni dotarli do niemieckiej linii. Po południu wstrzymano dalsze ataki w tym miejscu, a Beaumont-Hamel zdobyto dopiero 13 listopada. Z około 800 ludzi stracono 710, w tym 324 zabitych i zaginionych, a na apel stawiło się 68. Mieszkańcy Nowej Fundlandii wykupili pole walki i założyli tam park pamięci, a 1 lipca jest na wyspie dniem żałoby od 1917 r.",
+   "opisZrodla": "1) [J. E. Edmonds, Military Operations: France and Belgium, 1916, t. 1, Macmillan, 1932, s. 426-438](https://archive.org/details/in.ernet.dli.2015.210679); 2) [B. Dubreuil, T. Marshall, Battle of Beaumont-Hamel, The Canadian Encyclopedia, 2021](https://thecanadianencyclopedia.ca/en/article/battle-of-beaumont-hamel); 3) [R. Cramm, The First Five Hundred, C. F. Williams & Son, 1921, s. 57-59](https://archive.org/details/firstfivehundred00cramuoft)",
+   "opisUwagi": "R. Cramm podaje według wczesnych meldunków 100 zabitych, 210 zaginionych i 374 rannych."
+  },
+  {
+   "id": "iw126-1-7c",
+   "typ": "znacznik",
+   "nr": "126.1.7c",
+   "nazwa": "Dywizja Ulsterska pod Thiepval",
+   "data": "1 lipca 1916 r.",
+   "lat": 50.0613,
+   "lng": 2.6803,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "1 lipca 1916 r. brytyjska 36. Dywizja (Ulsterska) zdobyła Redutę Szwabską pod Thiepval, ale wieczorem musiała ją opuścić. Dywizję utworzono w 1914 r. z ochotników z Ulsteru, a data ataku przypadała w rocznicę bitwy nad Boyne według dawnego kalendarza. Dowodził nią gen. mjr Oliver Nugent, a nacierała w składzie X Korpusu gen. Morlanda. Odcinek nad rzeką Ancre utrzymywały pułki niemieckiej 26. Dywizji Rezerwowej z Wirtembergii. Czołowe bataliony podeszły pod ogniem artylerii na około 90 m od okopów, dzięki czemu przekroczyły je, zanim obrońcy wyszli ze schronów. Do godz. 8.30 żołnierze zajęli redutę i posunęli się o ponad kilometr, a brygada odwodowa dotarła pod drugą pozycję niemiecką. Tam wpadła we własny ogień zaporowy, który miał się przesunąć dopiero o godz. 10.10. Sąsiednie dywizje nie zdobyły Thiepval ani Beaumont-Hamel, więc Ulsterczycy byli ostrzeliwani z trzech stron i nie otrzymywali amunicji. Po niemieckich przeciwnatarciach, około godz. 22, opuścili redutę, a dywizja straciła 5104 ludzi, w tym ponad 1800 zabitych. Do niewoli wzięła 543 żołnierzy, natomiast samą redutę Brytyjczycy opanowali na trwałe dopiero w październiku.",
+   "opisZrodla": "1) [J. E. Edmonds, Military Operations: France and Belgium, 1916, t. 1, Macmillan, 1932, s. 403-422](https://archive.org/details/in.ernet.dli.2015.210679); 2) [C. Falls, The History of the 36th (Ulster) Division, M'Caw, Stevenson & Orr, 1922](https://www.gutenberg.org/ebooks/48716); 3) [J. Buchan, The Battle of the Somme, George H. Doran, 1917](https://archive.org/details/battleofsomme00buch)",
+   "opisUwagi": "C. Falls ocenia straty z dwóch dni na 5500 ludzi, a Edmonds podaje 5104 za sam 1 lipca."
+  },
+  {
+   "id": "iw126-1-7d",
+   "typ": "znacznik",
+   "nr": "126.1.7d",
+   "nazwa": "Sukces pod Montauban i na odcinku francuskim",
+   "data": "1 lipca 1916 r.",
+   "lat": 50.0072,
+   "lng": 2.78,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Francja",
+    "Wielka Brytania"
+   ],
+   "opis": "1 lipca 1916 r. prawe skrzydło brytyjskie zdobyło Montauban, a francuska 6. Armia osiągnęła wszystkie cele po obu stronach Sommy. Ten odcinek był słabiej umocniony niż północny, a niemieckie dowództwo nie spodziewało się tutaj Francuzów, zajętych pod Verdun. Pod Montauban nacierał XIII Korpus gen. Waltera Congreve’a, obok niego XX Korpus gen. Balfouriera, a na południe od rzeki I Korpus Kolonialny. Obrońcy z niemieckiej 12. Dywizji i bawarskiego 6. Pułku Rezerwowego stracili w ostrzale większość dział i nie dostawali żywności. Dwaj dowódcy sąsiednich batalionów, płk Fairfax i mjr Le Petit, poprowadzili atak na styku armii ramię w ramię. Około godz. 10 bataliony z Manchesteru i szkoccy fizylierzy weszli do opuszczonego i całkowicie zniszczonego Montauban. Francuzi na południu ruszyli dopiero o godz. 9.30, czym zaskoczyli Niemców, i zajęli Dompierre, Becquincourt oraz Fay. Do wieczora wzięli ponad 4 tys. jeńców, natomiast ich własne straty były niewielkie. Brytyjskie 30. i 18. Dywizja zapłaciły za sukces po około 3 tys. ludzi, a bawarski pułk stracił 1810 żołnierzy. Powodzenia nie wykorzystano, gdyż XIII Korpus otrzymał rozkaz umocnienia się na zdobytej linii.",
+   "opisZrodla": "1) [J. E. Edmonds, Military Operations: France and Belgium, 1916, t. 1, Macmillan, 1932, s. 320-345, 482](https://archive.org/details/in.ernet.dli.2015.210679); 2) [The Somme, t. 1: The First Battle of the Somme (1916-1917), Michelin, 1919](https://www.gutenberg.org/ebooks/49122); 3) [E. von Falkenhayn, General Headquarters 1914-1916 and Its Critical Decisions, Hutchinson, 1919, s. 262-265](https://archive.org/details/generalheadquart00falk); 4) [J. Buchan, The Battle of the Somme, George H. Doran, 1917](https://archive.org/details/battleofsomme00buch)"
+  },
+  {
+   "id": "iw126-1-6",
+   "typ": "znacznik",
+   "nr": "126.1.6",
+   "nazwa": "Bitwa nad Sommą",
+   "data": "1 lipca - 18 listopada 1916 r.",
+   "lat": 50.0072,
+   "lng": 2.78,
+   "symbol": "ofensywa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania",
+    "Francja"
+   ],
+   "opis": "Od 1 lipca do 18 listopada 1916 r. wojska brytyjskie i francuskie prowadziły nad Sommą w Pikardii ofensywę przeciw armii niemieckiej. Wspólny plan powstał po naradach sojuszników pod koniec 1915 r., ale bitwa pod Verdun zmniejszyła udział Francuzów i przyspieszyła uderzenie. Brytyjczykami dowodził gen. Douglas Haig, a francuską grupą armii gen. Ferdinand Foch. Obrony strzegła niemiecka 2. Armia gen. Fritza von Belowa, w lipcu podzielona na dwie armie, a drugą z nich objął gen. Max von Gallwitz. Pierwszego dnia Francuzi osiągnęli cele, natomiast Brytyjczycy na północ od Montauban ponieśli największe jednodniowe straty w swoich dziejach. Od połowy lipca do początku września walczono o pojedyncze wsie i lasy, między innymi o Pozières, Delville i Guillemont. Wrześniowe natarcia, wsparte 15 września pierwszymi czołgami, dały sojusznikom Combles i Thiepval, a w październiku deszcz zamienił teren w błoto. Do listopada Brytyjczycy przesunęli front najwyżej o około 8 km, Francuzi o 12 km, lecz ani Bapaume, ani Péronne nie zdobyto. Brytyjska historia oficjalna podaje 419 654 straconych Brytyjczyków i 194 451 Francuzów, a straty niemieckie szacuje się od 437 tys. do prawie 600 tys. Bitwa odciążyła Verdun i wyczerpała rezerwy niemieckie, a na początku 1917 r. Niemcy wycofali się na Linię Hindenburga.",
+   "opisZrodla": "1) [J. E. Edmonds, Military Operations: France and Belgium, 1916, t. 1, Macmillan, 1932, s. x-xi, 485-497](https://archive.org/details/in.ernet.dli.2015.210679); 2) [E. von Falkenhayn, General Headquarters 1914-1916 and Its Critical Decisions, Hutchinson, 1919, s. 262-269](https://archive.org/details/generalheadquart00falk); 3) [Le bilan des batailles de Verdun et de la Somme, Mémorial de Verdun i Historial de la Grande Guerre, 2021](https://memorial-verdun.fr/files/6a80fff1/le_bilan_des_batailles_de_verdun_et_de_la_somme.pdf); 4) [C. Baker, The Battles of the Somme, 1916, The Long, Long Trail](https://www.longlongtrail.co.uk/battles/battles-of-the-western-front-in-france-and-flanders/the-battles-of-the-somme-1916/)",
+   "opisUwagi": "Wyższy szacunek strat niemieckich pochodzi od brytyjskiego historyka Jamesa Edmondsa i jest kwestionowany, niższy od Niemca Hermanna Wendta. Mémorial/Historial podaje 202 559 strat francuskich."
+  },
+  {
+   "id": "iw126-1-12",
+   "typ": "ruch",
+   "nr": "126.1.12",
+   "nazwa": "Niemieckie dywizje i artyleria → spod Verdun nad Sommę",
+   "data": "lipiec 1916 r.",
+   "pkt": [
+    [
+     49.491,
+     5.186
+    ],
+    [
+     49.703,
+     4.939
+    ],
+    [
+     49.772,
+     4.716
+    ],
+    [
+     49.922,
+     4.084
+    ],
+    [
+     49.986,
+     3.452
+    ],
+    [
+     49.929,
+     2.933
+    ]
+   ],
+   "kolor": "#ffd600",
+   "rodzajRuchu": "transport-kolejowy",
+   "grubosc": 5,
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Od 2 lipca 1916 r. niemieckie dowództwo przerzucało dywizje i ciężką artylerię spod Verdun nad Sommę. Przyczyną była ofensywa brytyjsko-francuska, którą 2. Armia mogła powstrzymać tylko świeżymi wojskami. Decyzje podejmował gen. Erich von Falkenhayn, szef Sztabu Generalnego Wojsk Lądowych, a siły oddawała 5. Armia następcy tronu Wilhelma. Już 2 lipca odesłano 14 baterii ciężkich, a wkrótce potem 4. i 21. Dywizję oraz trzy wzmocnione brygady. Oddziały jechały koleją przez Ardeny i północną Francję, a część dywizji wycofanych spod Verdun wcześniej czekała już w pobliżu Cambrai i Saint-Quentin. 2 lipca 22. Dywizja Rezerwowa zebrała się na południowy wschód od Péronne i weszła do walki pod Biaches. Wojska wchodziły do walki częściami, dlatego 11. i 12. Dywizja Rezerwowa poniosły bardzo duże straty już w pierwszych dniach lipca. 11 lipca, po nieudanym natarciu na Souville, Falkenhayn nakazał pod Verdun obronę i zabrał dalszą dywizję oraz 47 baterii. Nad Sommę odszedł też gen. Max von Gallwitz, który objął 2. Armię i nową grupę armii. Do września spod Verdun wycofano 98 baterii, a niemiecka ofensywa nad Mozą faktycznie się skończyła.",
+   "opisZrodla": "1) R. Centek, Verdun 1916, Bellona, Historyczne Bitwy, s. 164-168, 186; 2) [E. von Falkenhayn, General Headquarters 1914-1916 and Its Critical Decisions, Hutchinson, 1919, s. 262-268](https://archive.org/details/generalheadquart00falk); 3) [Histories of Two Hundred and Fifty-One Divisions of the German Army, American Expeditionary Forces, Government Printing Office, 1920, noty o 11., 12. i 22. Dywizji Rezerwowej](https://www.gutenberg.org/ebooks/55620)",
+   "opisUwagi": "Trasa na mapie jest umowna: odpowiada linii kolejowej, którą według amerykańskiego opracowania jechała spod Verdun nad Sommę 121. Dywizja. Falkenhayn nie wspomina, że odesłanie sił przerwało ofensywę, tylko tłumaczy to ogólną sytuacją."
+  },
+  {
+   "id": "iw126-1-8",
+   "typ": "znacznik",
+   "nr": "126.1.8",
+   "nazwa": "Legia Cudzoziemska pod Belloy-en-Santerre",
+   "data": "4-5 lipca 1916 r.",
+   "lat": 49.8889,
+   "lng": 2.8561,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Francja"
+   ],
+   "opis": "4 i 5 lipca 1916 r. pułk marszowy francuskiej Legii Cudzoziemskiej zdobył i utrzymał wieś Belloy-en-Santerre na południe od Sommy. Wcześniej I Korpus Kolonialny przełamał dwie niemieckie pozycje i 3 lipca zajął Assevillers, skąd miał wyjść następny atak. Legionistami, około 2 tys. ludzi, dowodził mjr Cot, a walczyli wśród nich ochotnicy z wielu krajów, także z neutralnych Stanów Zjednoczonych i Hiszpanii. Niemcy zamienili Belloy w umocniony punkt swojej drugiej linii i ukryli karabiny maszynowe w drodze do Estrées. 4 lipca o godz. 18 dwa bataliony ruszyły na bagnety przez płaskie pole o szerokości ponad 800 m. Około 300 m przed wsią ogień z boku zatrzymał dwie kompanie, a w jednej z nich zginęli lub zostali ranni wszyscy oficerowie. Pozostali żołnierze wdarli się do Belloy i oczyścili je w walce wręcz. W nocy Niemcy odzyskali część wsi oraz park zamkowy, ale rano legioniści odcięli im odwrót i odbili miejscowość prawie w całości. Pułk wziął około 750 jeńców, lecz stracił ponad 800 ludzi, w tym większość oficerów. Wśród poległych byli amerykański poeta Alan Seeger i kataloński poeta Camil Campanyà, a wieś została zupełnie zniszczona.",
+   "opisZrodla": "1) [The Somme, t. 1: The First Battle of the Somme (1916-1917), Michelin, 1919](https://www.gutenberg.org/ebooks/49122); 2) [100th Anniversary: Battle of Belloy-en-Santerre, Foreign Legion Info, 2016](https://foreignlegion.info/2016/07/25/100th-anniversary-battle-of-belloy-en-santerre/); 3) [Letters and Diary of Alan Seeger, Charles Scribner's Sons, 1917, s. 212-218](https://archive.org/details/diaryalanseeger00alanrich); 4) [J. Buchan, The Battle of the Somme, George H. Doran, 1917](https://archive.org/details/battleofsomme00buch)",
+   "opisUwagi": "Źródła są francuskie i alianckie, a strat niemieckich poza jeńcami nie podają."
+  },
+  {
+   "id": "iw126-1-9",
+   "typ": "znacznik",
+   "nr": "126.1.9",
+   "nazwa": "Walki o las Mametz",
+   "data": "7-12 lipca 1916 r.",
+   "lat": 50.0139,
+   "lng": 2.7564,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "Od 7 do 12 lipca 1916 r. brytyjska 38. Dywizja (Walijska) zdobywała las Mametz, największy kompleks leśny na polu bitwy nad Sommą. Las leżał około 300 m przed drugą niemiecką pozycją, więc bez niego nie można było zaatakować grzbietu Bazentin. Dywizja składała się z ochotników zwerbowanych w Walii i podlegała XV Korpusowi gen. Henry’ego Horne’a. Lasu broniły pododdziały kilku pułków, między innymi pułku szkolnego (Lehr) gwardii pruskiej i bawarskiego 16. Pułku. Pierwszy atak 7 lipca zatrzymał ogień karabinów maszynowych, a dwa dni później odwołano dowódcę dywizji gen. mjr. Ivora Philippsa. 10 lipca o godz. 4.15 dwie brygady przeszły prawie 500 m odkrytego stoku i wdarły się między powalone drzewa. W gęstych zaroślach oddziały traciły łączność, ale do popołudnia dotarły w pobliże północnego skraju lasu. Resztę oczyściła następnego dnia świeża 115. Brygada, a 12 lipca walijskie jednostki zastąpiła 21. Dywizja. Walijczycy stracili około 4 tys. ludzi, w tym mniej więcej 600 zabitych, a wzięli 398 jeńców. Zdobycie lasu otworzyło drogę do nocnego ataku z 14 lipca, choć przełożeni jeszcze długo krytykowali dywizję za powolność.",
+   "opisZrodla": "1) [J. E. Munby (red.), A History of the 38th (Welsh) Division, Hugh Rees, 1920, s. 17-20](https://archive.org/details/hist38thwelshdivision); 2) [P. Crook, One of Haig's omissions? 38th (Welsh) Division at Mametz Wood, July 1916, The Western Front Association](https://www.westernfrontassociation.com/world-war-i-articles/2026/july/one-of-haig-s-omissions-38th-welsh-division-at-mametz-wood-july-1916/); 3) [A. Conan Doyle, The British Campaign in France and Flanders, 1916, Hodder and Stoughton, 1918, s. 121-131](https://www.gutenberg.org/ebooks/65044); 4) [Sir Douglas Haig's Despatches, red. J. H. Boraston, Dent, 1919, s. 27-28](https://archive.org/details/sirdouglashaigsd00haiguoft)",
+   "opisUwagi": "Strat niemieckich źródła nie podają, a Doyle uważa je tylko za zbliżone do walijskich."
+  },
+  {
+   "id": "iw126-1-11",
+   "typ": "znacznik",
+   "nr": "126.1.11",
+   "nazwa": "Nocny atak na grzbiet Bazentin",
+   "data": "14-17 lipca 1916 r.",
+   "lat": 50.0311,
+   "lng": 2.7639,
+   "symbol": "ofensywa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "Od 14 do 17 lipca 1916 r. brytyjska 4. Armia przełamała drugą niemiecką pozycję nad Sommą między Bazentin-le-Petit a Longueval. Po stratach z 1 lipca gen. Henry Rawlinson zaproponował podejście po ciemku, chociaż francuscy sojusznicy uważali taki plan za zbyt ryzykowny. Nacierały cztery dywizje XIII i XV Korpusu, a czas ostatecznego ostrzału skrócono do pięciu minut. Odcinka broniły przemieszane oddziały niemieckiej 2. Armii, w tym batalion pułku szkolnego gwardii. Nocą około 25 tys. żołnierzy podeszło po rozłożonych taśmach na 300-500 m od okopów i nie zostało wykrytych. O godz. 3.25 piechota ruszyła i zaskoczyła obrońców, a dowódca pułku szkolnego trafił do niewoli. Przed południem padły obie wsie Bazentin oraz las Trônes, a w Longueval walczono o każdy dom. Wieczorem do High Wood weszła 7. Dywizja, a obok niej konno walczyły szwadrony brytyjskich dragonów i indyjskiego pułku Deccan Horse. Na wykorzystanie luki było już za późno, a High Wood opuszczono w nocy z 15 na 16 lipca. Atak dowiódł, że zaskoczenie i skupiony ogień dają lepsze wyniki niż natarcie w pełnym świetle, ale przełomu nie przyniósł.",
+   "opisZrodla": "1) [Sir Douglas Haig's Despatches, red. J. H. Boraston, Dent, 1919, s. 28-30](https://archive.org/details/sirdouglashaigsd00haiguoft); 2) [A. Conan Doyle, The British Campaign in France and Flanders, 1916, Hodder and Stoughton, 1918, s. 144-160](https://www.gutenberg.org/ebooks/65044); 3) [J. Buchan, The Battle of the Somme, George H. Doran, 1917](https://archive.org/details/battleofsomme00buch); 4) [C. Baker, The Battles of the Somme, 1916, The Long, Long Trail](https://www.longlongtrail.co.uk/battles/battles-of-the-western-front-in-france-and-flanders/the-battles-of-the-somme-1916/)",
+   "opisUwagi": "Doyle pisze o wycofaniu z High Wood wieczorem 15 lipca, a Haig o nocy z 15 na 16 lipca. Pełnych strat obu stron za te dni otwarte źródła nie podają."
+  },
+  {
+   "id": "iw126-1-10",
+   "typ": "znacznik",
+   "nr": "126.1.10",
+   "nazwa": "Walki o las Delville i High Wood",
+   "data": "14 lipca - 15 września 1916 r.",
+   "lat": 50.0278,
+   "lng": 2.8099,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania",
+    "Związek Południowej Afryki"
+   ],
+   "opis": "Od 14 lipca do 15 września 1916 r. Brytyjczycy walczyli z Niemcami o las Delville i High Wood, dwa ważne punkty na wzgórzach nad Sommą. Z obu miejsc obserwowano rozległy teren, a Delville osłaniał ponadto prawy bok nowej brytyjskiej linii pod Longueval. Las Delville powierzono Brygadzie Południowoafrykańskiej gen. bryg. Henry’ego Lukina z 9. Dywizji, liczącej 3153 żołnierzy. Niemcy skierowali przeciw niej kolejno bawarską 10. Dywizję oraz 8. i 5. Dywizję z IV i III Korpusu. Brygada weszła do lasu 15 lipca, zajęła go prawie cały, ale trzy dni później po bardzo silnym ostrzale straciła większość terenu. Oddział ppłk. E.F. Thackeraya utrzymał południowo-zachodni skraj do 20 lipca i wyszedł z niego w sile 143 ludzi. Ostatnich Niemców wyparto z Delville dopiero pod koniec sierpnia i na początku września. High Wood Brytyjczycy osiągnęli 14 lipca i po niespełna dwóch dniach opuścili, a zajęła go ostatecznie 15 września 47. Dywizja (Londyńska). Brygada południowoafrykańska straciła około 2,3 tys. ludzi, a brytyjskie i niemieckie dywizje wymieniały się tam przez dwa miesiące. Las Delville stał się po wojnie miejscem pamięci Związku Południowej Afryki, a jego pomnik odsłonięto w 1926 r.",
+   "opisZrodla": "1) [J. Buchan, The History of the South African Forces in France, Thomas Nelson and Sons, 1920, rozdz. o lesie Delville](https://www.gutenberg.org/ebooks/76673); 2) [P. McFadden, Delville Wood, The Heritage Portal, 2022](https://www.theheritageportal.co.za/article/delville-wood-costliest-action-south-african-brigade-fought-western-front); 3) [A. Conan Doyle, The British Campaign in France and Flanders, 1916, Hodder and Stoughton, 1918, s. 150-183, 240-241](https://www.gutenberg.org/ebooks/65044); 4) [Sir Douglas Haig's Despatches, red. J. H. Boraston, Dent, 1919, s. 29-30, 42](https://archive.org/details/sirdouglashaigsd00haiguoft)",
+   "opisUwagi": "Buchan za datę opanowania lasu Delville uznaje 25 sierpnia, a McFadden 26 sierpnia, natomiast ostatnie walki na skraju trwały do 3 września."
+  },
+  {
+   "id": "iw126-1-13",
+   "typ": "znacznik",
+   "nr": "126.1.13",
+   "nazwa": "Bitwa pod Fromelles",
+   "data": "19-20 lipca 1916 r.",
+   "lat": 50.6069,
+   "lng": 2.8558,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Australia",
+    "Wielka Brytania"
+   ],
+   "opis": "W dniach 19-20 lipca 1916 r. australijska 5. Dywizja i brytyjska 61. Dywizja bez powodzenia zaatakowały niemieckie pozycje pod Fromelles we Flandrii Francuskiej. Uderzenie miało związać siły niemieckie na tym odcinku i nie dopuścić do wysłania rezerw nad Sommę, gdzie od prawie trzech tygodni trwała ofensywa. Plan opracował brytyjski gen. Richard Haking, a Australijczykami dowodził gen. mjr James McCay. Odcinka z umocnionym występem Sugar Loaf broniła bawarska 6. Dywizja Rezerwowa. Obserwujący teren Niemcy już przed południem 19 lipca zaczęli ostrzeliwać zatłoczone okopy wyjściowe. Piechota ruszyła wieczorem, jeszcze przy dziennym świetle, a pod Sugar Loaf atak załamał się w kilkanaście minut. Na lewym skrzydle dwie brygady australijskie wdarły się do niemieckich okopów, lecz w nocy zagroziło im odcięcie. Rano 20 lipca resztki oddziałów wycofały się, a około 400 Australijczyków dostało się do niewoli. Australijczycy stracili 5533 ludzi, w tym blisko 2 tys. zabitych, Brytyjczycy 1547, a Niemcy ponad tysiąc. O poległych przypomina cmentarz VC Corner z ponad 400 bezimiennymi pochówkami, a w 2008 r. odnaleziono w okolicy zbiorowy grób australijskich żołnierzy.",
+   "opisZrodla": "1) [Battle of Fromelles, Anzac Portal, Department of Veterans' Affairs (Australia)](https://anzacportal.dva.gov.au/wars-and-missions/ww1/where-australians-served/western-front/battle-of-fromelles); 2) [The worst night in Australian military history: Fromelles, Australian War Memorial, 2008](https://www.awm.gov.au/articles/blog/the-worst-night-in-australian-military-history-fromelles); 3) [A. Conan Doyle, The British Campaign in France and Flanders, 1916, Hodder and Stoughton, 1918, s. 187-188](https://www.gutenberg.org/ebooks/65044); 4) [C. Baker, The Battles of the Somme, 1916, The Long, Long Trail](https://www.longlongtrail.co.uk/battles/battles-of-the-western-front-in-france-and-flanders/the-battles-of-the-somme-1916/)",
+   "opisUwagi": "Doyle przypisuje atak omyłkowo australijskiej 2. Dywizji. Straty niemieckie podają tu wyłącznie źródła australijskie."
+  },
+  {
+   "id": "iw126-1-14",
+   "typ": "znacznik",
+   "nr": "126.1.14",
+   "nazwa": "Australijczycy pod Pozières i Mouquet",
+   "data": "23 lipca - 5 września 1916 r.",
+   "lat": 50.04,
+   "lng": 2.725,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Australia",
+    "Wielka Brytania"
+   ],
+   "opis": "Od 23 lipca do 5 września 1916 r. trzy australijskie dywizje walczyły o Pozières i farmę Mouquet na wzgórzach nad Sommą. Wieś przy szosie Albert-Bapaume leżała na grzbiecie, z którego można było zagrozić od tyłu niemieckim umocnieniom w Thiepval. Atakowała Armia Rezerwowa gen. Huberta Gougha, a obok Australijczyków gen. Williama Birdwooda walczyła brytyjska 48. Dywizja. Po stronie niemieckiej kolejno wchodziły do boju między innymi 117. Dywizja, 18. Dywizja Rezerwowa oraz 16. Dywizja. Australijska 1. Dywizja ruszyła 23 lipca o godz. 0.30, w godzinę dotarła do szosy, a do 25 lipca zajęła wieś. Niemcy odpowiedzieli kontratakami i nieprzerwanym ostrzałem, natomiast nocny atak 2. Dywizji gen. mjr. Jamesa Legge’a 29 lipca kosztował 3500 ludzi. Powtórzone 4 sierpnia uderzenie dało Australijczykom szczyt grzbietu, a niemiecki kontratak z 7 sierpnia odparto. Potem dywizje posuwały się ku farmie Mouquet, której do początku września nie zdobyły, i zastąpili je Kanadyjczycy. Straty australijskie wyniosły około 23 tys. ludzi, w tym 6,8 tys. zabitych i zmarłych z ran, a bardzo ciężkie poniosła też niemiecka 16. Dywizja. Zdobyty grzbiet dał Brytyjczykom obserwację w stronę Courcelette, ale farma padła dopiero 26 września.",
+   "opisZrodla": "1) [Battle of Pozières, Anzac Portal, Department of Veterans' Affairs (Australia)](https://anzacportal.dva.gov.au/wars-and-missions/ww1/where-australians-served/western-front/battle-of-pozieres); 2) [A. Conan Doyle, The British Campaign in France and Flanders, 1916, Hodder and Stoughton, 1918, s. 189-204](https://www.gutenberg.org/ebooks/65044); 3) [Sir Douglas Haig's Despatches, red. J. H. Boraston, Dent, 1919, s. 32-40](https://archive.org/details/sirdouglashaigsd00haiguoft); 4) [Histories of Two Hundred and Fifty-One Divisions of the German Army, American Expeditionary Forces, Government Printing Office, 1920, noty o 16. i 117. Dywizji oraz 18. Dywizji Rezerwowej](https://www.gutenberg.org/ebooks/55620)",
+   "opisUwagi": "Portal rządu australijskiego i Baker kończą walki 3 września, a lista 5 września, gdy zakończono luzowanie. Łącznych strat niemieckich na tym odcinku otwarte źródła nie podają."
+  },
+  {
+   "id": "iw126-1-15",
+   "typ": "znacznik",
+   "nr": "126.1.15",
+   "nazwa": "Film „Bitwa nad Sommą” w kinach",
+   "data": "21 sierpnia 1916 r.",
+   "lat": 51.5072,
+   "lng": -0.1275,
+   "symbol": "kultura",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "21 sierpnia 1916 r. w 34 londyńskich kinach zaczęto wyświetlać brytyjski film dokumentalny „The Battle of the Somme”. Na froncie brytyjskim wojsko dopuszczało tylko dwóch operatorów, a prawa do zdjęć należały do grupy wytwórni kronik filmowych. Zdjęcia wykonali Geoffrey Malins, przydzielony do 29. Dywizji, oraz John McDowell, który pracował przy 7. Dywizji pod Mametz. Obaj sfilmowali 1 lipca pierwszy dzień ofensywy, a 10 lipca wrócili do Londynu z materiałem liczącym około 2400 m taśmy. Charles Urban zmontował z niego obraz trwający ponad godzinę, a przed premierą kopię obejrzeli cenzorzy wojskowi. Ujęcia piechoty wychodzącej z okopów odtworzono później w szkole za frontem, ale sceny inscenizowane trwają łącznie około minuty. W ciągu pierwszych sześciu tygodni film pokazano w około 2 tys. brytyjskich kin, a potem także w krajach sojuszniczych i neutralnych. Widzów poruszyły ujęcia rannych i poległych, polityk David Lloyd George zachęcał do oglądania, a jeden z kierowników kin odmówił pokazu. Liczbę widzów szacuje się na ponad 10 mln, a według Imperial War Museums sięgnęła nawet 20 mln. W 2006 r. film wpisano na listę UNESCO „Pamięć Świata”, gromadzącą najcenniejsze zabytki piśmiennictwa i filmu.",
+   "opisZrodla": "1) [N. Hiley, The Battle of the Somme (film), 1914-1918-online. International Encyclopedia of the First World War, 2015](https://encyclopedia.1914-1918-online.net/article/the-battle-of-the-somme-film/?format=pdf); 2) [Geoffrey Malins and the Battle of the Somme film, Imperial War Museums](https://www.iwm.org.uk/history/first-world-war/battle-of-the-somme/geoffrey-malins-and-the-battle-of-the-somme-film); 3) [G. Malins, How I Filmed the War, Herbert Jenkins, 1920, rozdz. XI-XVI](https://www.gutenberg.org/ebooks/30285)",
+   "opisUwagi": "Imperial War Museums podają pierwszy pokaz 7 sierpnia, a Hiley początek wyświetlania w kinach 21 sierpnia."
+  },
+  {
+   "id": "iw126-1-16",
+   "typ": "znacznik",
+   "nr": "126.1.16",
+   "nazwa": "Hindenburg i Ludendorff przejmują dowództwo",
+   "data": "29 sierpnia 1916 r.",
+   "lat": 49.983,
+   "lng": 18.95,
+   "symbol": "rozkaz",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "29 sierpnia 1916 r. w kwaterze głównej w Pszczynie cesarz Wilhelm II mianował feldmarsz. Paula von Hindenburga szefem niemieckiego Sztabu Generalnego wojsk polowych. Pozycję jego poprzednika osłabiły niepowodzenie pod Verdun, bitwa nad Sommą i rosyjska ofensywa gen. Aleksieja Brusiłowa. Bezpośrednim powodem stało się wypowiedzenie wojny Austro-Węgrom przez Rumunię 27 sierpnia. Następnego dnia cesarz, bez uprzedzenia szefa sztabu, wezwał na naradę Hindenburga, dotąd dowodzącego na froncie wschodnim. Gen. Erich von Falkenhayn uznał to za utratę zaufania i poprosił o dymisję, którą przyjęto 29 sierpnia rano. Hindenburg przyjechał z Brześcia Litewskiego z gen. Erichem Ludendorffem, a o nominacji dowiedział się od szefa gabinetu wojskowego na dworcu. Ludendorff otrzymał współodpowiedzialność za decyzje i sam wybrał tytuł pierwszego kwatermistrza generalnego. Według Hindenburga zmiana zaskoczyła nawet kanclerza Theobalda von Bethmanna Hollwega, a jej przyczyn cesarz mu nie wyjaśnił. Na początku września nowe dowództwo wstrzymało ataki pod Verdun, a na naradzie w Cambrai uznano, że nad Sommę trzeba kierować jedną świeżą dywizję dziennie. Na zachodzie Niemcy przeszły do obrony i zaczęły budować tyłową pozycję, nazwaną przez Brytyjczyków Linią Hindenburga.",
+   "opisZrodla": "1) R. Centek, Verdun 1916, Bellona, Historyczne Bitwy, s. 178-180, 186-187; 2) [E. von Falkenhayn, General Headquarters 1914-1916 and Its Critical Decisions, Hutchinson, 1919, s. 283-284](https://archive.org/details/generalheadquart00falk); 3) [P. von Hindenburg, Out of My Life, Cassell, 1920, s. 158-165](https://archive.org/details/outofmylife00hinduoft); 4) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson, 1919, s. 239-241](https://archive.org/details/mywarmemories19101lude)",
+   "opisUwagi": "Wspomnienia pokazują punkt widzenia samych zainteresowanych: Falkenhayn pisze o zasadzie podziału kompetencji, a Centek o skutkach klęski pod Verdun."
+  },
+  {
+   "id": "iw126-2-1",
+   "typ": "znacznik",
+   "nr": "126.2.1",
+   "nazwa": "Bitwy pod Guillemont i Ginchy",
+   "data": "3-9 września 1916 r.",
+   "lat": 50.0144,
+   "lng": 2.8258,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "Od 3 do 9 września 1916 r. wojska brytyjskie zdobyły nad Sommą wsie Guillemont i Ginchy na prawym skrzydle swojego frontu. Guillemont opierało się od lipca, a 30 lipca brytyjski batalion wszedł do wsi, lecz musiał się wycofać. Atak prowadziła 4. Armia gen. Henry’ego Rawlinsona równocześnie z Francuzami, którzy nacierali na południe od niej. Wsi broniły między innymi niemiecka 111. Dywizja oraz bawarska 5. Dywizja, wprowadzona do walki około 7 września. 3 września w południe 20. Dywizja z brygadą irlandzkiej 16. Dywizji uderzyła na Guillemont i opanowała je w niespełna półtorej godziny. Jednocześnie 7. Dywizja weszła do Ginchy, lecz kontrataki odebrały jej większość wsi na sześć dni. Ufortyfikowaną farmę Falfemont zajmowano po kawałku do 5 września, a las Leuze oczyszczono dzień później. 9 września po południu Ginchy zdobyła 16. Dywizja, złożona głównie z ochotników z Irlandii, w tym batalionów z Dublina i Munsteru. Brytyjczycy wzięli łącznie ponad 1500 jeńców, ale jedna z irlandzkich brygad straciła prawie połowę żołnierzy, a niemiecka 111. Dywizja miała poważne straty. Upadek obu wsi usunął klin w linii sojuszników i dał miejsce do wielkiego natarcia 15 września.",
+   "opisZrodla": "1) [Sir Douglas Haig's Despatches, red. J. H. Boraston, Dent, 1919, s. 36-38](https://archive.org/details/sirdouglashaigsd00haiguoft); 2) [A. Conan Doyle, The British Campaign in France and Flanders, 1916, Hodder and Stoughton, 1918, s. 222-231](https://www.gutenberg.org/ebooks/65044); 3) [Histories of Two Hundred and Fifty-One Divisions of the German Army, American Expeditionary Forces, Government Printing Office, 1920, noty o 111. Dywizji i bawarskiej 5. Dywizji](https://www.gutenberg.org/ebooks/55620); 4) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson, 1919, s. 276](https://archive.org/details/mywarmemories19101lude)",
+   "opisUwagi": "Haig liczy ponad tysiąc jeńców z pierwszych dni i ponad 500 od 9 września, a Doyle mówi o co najmniej 2 tys. Pełnych strat obu stron otwarte źródła nie podają."
+  },
+  {
+   "id": "iw126-2-2",
+   "typ": "znacznik",
+   "nr": "126.2.2",
+   "nazwa": "Francuzi zdobywają Bouchavesnes",
+   "data": "12 września 1916 r.",
+   "lat": 49.9858,
+   "lng": 2.9219,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Francja"
+   ],
+   "opis": "12 września 1916 r. francuska 6. Armia zdobyła wieś Bouchavesnes przy szosie Bapaume-Péronne na północ od Sommy. Na początku miesiąca Francuzi zajęli Le Forest i Cléry, więc stanęli przed dwiema kolejnymi liniami niemieckiej obrony. Natarcie prowadziły oddziały gen. Émile’a Fayolle’a, a na samą wieś uderzyła 6. Brygada Strzelców płk. Messimy’ego. Drugą linię oparto na Rancourt, Bouchavesnes i Kanale Północnym, a w tym rejonie walczyła między innymi 54. Dywizja Rezerwowa. Piechota ruszyła o 12.30 za ruchomą zasłoną ognia i w pół godziny zajęła pierwszą linię. Lewe skrzydło dotarło do szosy, a prawe do doliny rzeczki Tortille. Wieś nie należała do wyznaczonych celów, ale wieczorem zaatakowano ją siłami strzelców i 44. Pułku Piechoty, a około 19.30-20.00 była już w rękach francuskich. 44. Pułk wziął we wsi około 400 jeńców, a w walkach o wieś zginął dowódca jego 2. batalionu. 54. Dywizja Rezerwowa poniosła między 8 a 18 września bardzo ciężkie straty, natomiast francuskich strat za ten dzień otwarte źródła nie podają. Francuzi przecięli ważną szosę, lecz Péronne nie zagrozili bezpośrednio, a front pod Bouchavesnes niewiele zmienił się do końca roku.",
+   "opisZrodla": "1) [The Somme, t. 1: The First Battle of the Somme (1916-1917), Michelin, 1919](https://www.gutenberg.org/ebooks/49122); 2) [Historique du 44e régiment d'infanterie, rozdz. o Bouchavesnes](http://www.nepaslesoublier.org/guereins/pdf/44eRI.pdf); 3) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson, 1919, s. 276](https://archive.org/details/mywarmemories19101lude); 4) [Histories of Two Hundred and Fifty-One Divisions of the German Army, American Expeditionary Forces, Government Printing Office, 1920, nota o 54. Dywizji Rezerwowej](https://www.gutenberg.org/ebooks/55620)",
+   "opisUwagi": "Przebieg walki o wieś pochodzi głównie ze źródeł francuskich, w tym z historii pułkowej. Zdobycie wsi datują one na 19.30 albo 20.00."
+  },
+  {
+   "id": "iw126-2-3",
+   "typ": "znacznik",
+   "nr": "126.2.3",
+   "nazwa": "Bitwa pod Flers-Courcelette",
+   "data": "15-22 września 1916 r.",
+   "lat": 50.0492,
+   "lng": 2.8222,
+   "symbol": "ofensywa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "Od 15 do 22 września 1916 r. trwała bitwa pod Flers-Courcelette, największe brytyjskie natarcie nad Sommą od lipca. Gen. Douglas Haig liczył na przerwanie ostatnich przygotowanych linii i trzymał kawalerię gotową do wejścia w wyłom. Uderzały 4. Armia gen. Henry’ego Rawlinsona i Armia Rezerwowa gen. Huberta Gougha, a obok Brytyjczyków szły dywizje kanadyjskie i nowozelandzka. Obronę tworzyły między innymi bawarskie 4., 5. i 6. Dywizja oraz 45. Dywizja Rezerwowa. Po trzydniowym ostrzale piechota ruszyła 15 września o godz. 6.20, a na części odcinków towarzyszyły jej czołgi. Przed południem zajęto Flers, a po całodniowych walkach 47. Dywizja oczyściła High Wood. Po południu Szkoci z 15. Dywizji wzięli Martinpuich, a kanadyjska 2. Dywizja, w tym batalion francuskojęzyczny, zdobyła Courcelette. Do 22 września oczyszczono też umocniony Czworobok pod Ginchy, ale Morval, Lesbœufs i Gueudecourt pozostały w niemieckich rękach. Brytyjczycy wzięli ponad 4 tys. jeńców, a obrońcy, zwłaszcza 45. Dywizja Rezerwowa, ponieśli ciężkie straty. Front przesunął się średnio o 1,5 km na odcinku około 10 km, najwięcej od lipca, lecz przełamania nie osiągnięto.",
+   "opisZrodla": "1) [Sir Douglas Haig's Despatches, red. J. H. Boraston, Dent, 1919, s. 41-42](https://archive.org/details/sirdouglashaigsd00haiguoft); 2) [A. Conan Doyle, The British Campaign in France and Flanders, 1916, Hodder and Stoughton, 1918, s. 204, 237-261](https://www.gutenberg.org/ebooks/65044); 3) [Histories of Two Hundred and Fifty-One Divisions of the German Army, American Expeditionary Forces, Government Printing Office, 1920, noty o bawarskich 5. i 6. Dywizji oraz 45. Dywizji Rezerwowej](https://www.gutenberg.org/ebooks/55620); 4) [C. Baker, The Battles of the Somme, 1916, The Long, Long Trail](https://www.longlongtrail.co.uk/battles/battles-of-the-western-front-in-france-and-flanders/the-battles-of-the-somme-1916/)",
+   "opisUwagi": "Haig zapewniał, że straty były małe, jednak żadne z otwartych źródeł nie podaje pełnej liczby. Michelin ocenia postęp na 2 km."
+  },
+  {
+   "id": "iw126-2-3a",
+   "typ": "znacznik",
+   "nr": "126.2.3a",
+   "nazwa": "Pierwsze użycie czołgów",
+   "data": "15 września 1916 r.",
+   "lat": 50.0492,
+   "lng": 2.8222,
+   "symbol": "przemysl",
+   "kolor": "#d4e157",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "15 września 1916 r. nad Sommą armia brytyjska po raz pierwszy w dziejach użyła w walce czołgów. Pomysł opancerzonego pojazdu gąsienicowego omawiano od jesieni 1914 r., gdy okopy i drut kolczasty zatrzymały piechotę. Projekt popierali między innymi ppłk E.D. Swinton i Winston Churchill, a pierwsze maszyny budowano w Lincoln. Załogi szkolono w tajemnicy koło Thetford w ramach Ciężkiej Sekcji Korpusu Karabinów Maszynowych, a do Francji wysyłano je od połowy sierpnia. Do bitwy przydzielono 49 maszyn, ale tylko 32 dojechały na pozycje wyjściowe. Dziewięć wyprzedziło piechotę, dziewięć innych pomagało jej w oczyszczaniu terenu, a czternaście zepsuło się lub ugrzęzło. Najwięcej zdziałały czołgi XV Korpusu, z których jeden wjechał rano do Flers, a inny doprowadził do poddania się około 300 Niemców. Według National Army Museum wielu bawarskich żołnierzy wpadło w przerażenie, a dowództwo niemieckie miało wcześniejsze, niepełne ostrzeżenia. Haig ocenił próbę przychylnie, a jesienią postanowiono zbudować tysiąc maszyn w ulepszonej wersji. Część oficerów uważała jednak, że nowej broni użyto za wcześnie, w zbyt małej liczbie i ze zbyt słabo wyszkolonymi załogami.",
+   "opisZrodla": "1) [J. F. C. Fuller, Tanks in the Great War 1914-1918, John Murray, 1920, rozdz. II-VI](https://www.gutenberg.org/ebooks/49808); 2) [Attack of the tanks, National Army Museum](https://www.nam.ac.uk/explore/attack-tanks); 3) [Sir Douglas Haig's Despatches, red. J. H. Boraston, Dent, 1919, s. 42](https://archive.org/details/sirdouglashaigsd00haiguoft)",
+   "opisUwagi": "National Army Museum podaje, że w chwili ataku na ziemię niczyją wjechało tylko 15 czołgów, a Fuller liczy 32 na pozycjach wyjściowych."
+  },
+  {
+   "id": "iw126-2-4",
+   "typ": "znacznik",
+   "nr": "126.2.4",
+   "nazwa": "Bitwa pod Morval i upadek Combles",
+   "data": "25-28 września 1916 r.",
+   "lat": 50.01,
+   "lng": 2.8661,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania",
+    "Francja"
+   ],
+   "opis": "Od 25 do 28 września 1916 r. Brytyjczycy i Francuzi zdobyli nad Sommą Morval, Lesbœufs, Gueudecourt i miasteczko Combles. Wsie te pozostały niezdobyte po natarciu z 15 września, a deszcz opóźnił następne uderzenie. Nacierały 4. Armia gen. Henry’ego Rawlinsona i francuskie oddziały gen. Émile’a Fayolle’a, które atakowały na wschód od Combles. Po niemieckiej stronie walczyła między innymi 51. Dywizja Rezerwowa, dopiero co przerzucona spod Ypres. Atak zaczęto 25 września o 12.35, a wieczorem 5. Dywizja miała Morval, zaś 6. Dywizja i Gwardia Lesbœufs. Francuzi zajęli Rancourt i w nocy Frégicourt, więc załodze Combles pozostało wąskie wyjście. Niemcy zawczasu opuścili większość miasteczka, a 26 września patrole obu sojuszniczych armii spotkały się na jego placu. Tego samego dnia padło Gueudecourt, gdzie czołg wspierany przez samolot zmusił do poddania ponad 360 żołnierzy przy pięciu brytyjskich stratach. 51. Dywizja Rezerwowa poniosła bardzo ciężkie straty, a gen. Erich Ludendorff nazwał te walki najcięższymi z całej bitwy. W piwnicach Combles znaleziono duże zapasy, a następne natarcia skierowano na Le Transloy i Sailly-Saillisel.",
+   "opisZrodla": "1) [Sir Douglas Haig's Despatches, red. J. H. Boraston, Dent, 1919, s. 43-45](https://archive.org/details/sirdouglashaigsd00haiguoft); 2) [A. Conan Doyle, The British Campaign in France and Flanders, 1916, Hodder and Stoughton, 1918, s. 288-295](https://www.gutenberg.org/ebooks/65044); 3) [The Somme, t. 1: The First Battle of the Somme (1916-1917), Michelin, 1919](https://www.gutenberg.org/ebooks/49122); 4) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson, 1919, s. 276-278](https://archive.org/details/mywarmemories19101lude); 5) [Histories of Two Hundred and Fifty-One Divisions of the German Army, American Expeditionary Forces, Government Printing Office, 1920, nota o 51. Dywizji Rezerwowej](https://www.gutenberg.org/ebooks/55620)",
+   "opisUwagi": "Łącznych strat brytyjskich i francuskich za te cztery dni otwarte źródła nie podają."
+  },
+  {
+   "id": "iw126-2-5",
+   "typ": "znacznik",
+   "nr": "126.2.5",
+   "nazwa": "Brytyjczycy zdobywają Thiepval",
+   "data": "26-28 września 1916 r.",
+   "lat": 50.0553,
+   "lng": 2.6897,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania",
+    "Kanada"
+   ],
+   "opis": "Od 26 do 28 września 1916 r. Brytyjczycy i Kanadyjczycy zdobyli Thiepval, wieś na wzgórzu, której Niemcy bronili nad Ancre od dwóch lat. Pierwszy szturm 1 lipca nie powiódł się, a potem wzgórze odcinano powoli od strony Pozières. Atakiem kierował gen. Hubert Gough, a główne zadanie dostały 18. i 11. Dywizja z II Korpusu. Załogę stanowili Wirtemberczycy z rozkazem utrzymania pozycji za wszelką cenę, wspierani przez kilkaset dział. 26 września o 12.35 piechota ruszyła tuż za ruchomym ogniem artylerii i w wielu miejscach zaskoczyła Niemców w schronach. W samej wsi pomógł jeden z czterech czołgów, ale walki trwały całą noc, a ostatni narożnik zajęto 27 września rano. Obok 11. Dywizja opanowała farmę Mouquet i redutę Zollern, a Kanadyjczycy weszli na grzbiet pod Courcelette. 28 września 18. Dywizja zdobyła południową część reduty Schwaben, lecz północna pozostała niemiecka. Szturm na Thiepval kosztował 18. Dywizję około 1500 ludzi, 11. Dywizja straciła ponad 3600, a do niewoli trafiło 2300 Niemców. Brytyjczycy zyskali widok na dolinę Ancre, a Ludendorff wymienił utratę Thiepval wśród wielkich strat końca września.",
+   "opisZrodla": "1) [Sir Douglas Haig's Despatches, red. J. H. Boraston, Dent, 1919, s. 44-45](https://archive.org/details/sirdouglashaigsd00haiguoft); 2) [A. Conan Doyle, The British Campaign in France and Flanders, 1916, Hodder and Stoughton, 1918, s. 263-276](https://www.gutenberg.org/ebooks/65044); 3) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson, 1919, s. 278](https://archive.org/details/mywarmemories19101lude); 4) [C. Baker, The Battles of the Somme, 1916, The Long, Long Trail](https://www.longlongtrail.co.uk/battles/battles-of-the-western-front-in-france-and-flanders/the-battles-of-the-somme-1916/)",
+   "opisUwagi": "Straty 11. Dywizji Doyle podaje za cały pobyt na odcinku do 30 września. Strat zabitych i rannych Niemców otwarte źródła nie określają."
+  },
+  {
+   "id": "iw126-2-7",
+   "typ": "znacznik",
+   "nr": "126.2.7",
+   "nazwa": "Bitwa pod Le Transloy",
+   "data": "1 października - 5 listopada 1916 r.",
+   "lat": 50.06,
+   "lng": 2.8942,
+   "symbol": "odrzucenie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "Od 1 października do 5 listopada 1916 r. brytyjska 4. Armia bez powodzenia próbowała zdobyć niemiecką linię pod Le Transloy. Po wrześniowych sukcesach Haig planował dojść za Bapaume i zagrozić niemieckim pozycjom aż po rzekę Scarpe. Brytyjczykami dowodził gen. Henry Rawlinson, a na ich prawym skrzydle Francuzi szli na Sailly-Saillisel. Niemcy wprowadzali świeże dywizje i usprawnili obronę, którą nadzorowała grupa armii następcy tronu Bawarii Rupprechta. Do 3 października zajęto Eaucourt l’Abbaye, a cztery dni później 23. Dywizja zdobyła Le Sars. Potem niemal bez przerwy padało, drogi rozmokły, a artyleria nie widziała celów. Ataki 12, 18 i 23 października dały niewielkie zyski, a okopy wielokrotnie przechodziły z rąk do rąk. Francuzi w połowie października wdarli się do Sailly, lecz Saillisel zajęli dopiero w listopadzie. Natarcie z 5 listopada, w którym walczyli także Australijczycy, utknęło, a Ludendorff uznał je za odparte; pełnych strat obu stron źródła nie podają. Front stanął kilkaset metrów przed Le Transloy i drogą do Bapaume, a Haig musiał ograniczyć plany do uderzenia nad Ancre.",
+   "opisZrodla": "1) [Sir Douglas Haig's Despatches, red. J. H. Boraston, Dent, 1919, s. 45-48](https://archive.org/details/sirdouglashaigsd00haiguoft); 2) [A. Conan Doyle, The British Campaign in France and Flanders, 1916, Hodder and Stoughton, 1918, s. 295-306](https://www.gutenberg.org/ebooks/65044); 3) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson, 1919, s. 278, 290](https://archive.org/details/mywarmemories19101lude); 4) [The Somme, t. 1: The First Battle of the Somme (1916-1917), Michelin, 1919](https://www.gutenberg.org/ebooks/49122)",
+   "opisUwagi": "Baker wyznacza koniec bitwy na 18 października, a lista na 5 listopada, gdy przeprowadzono ostatni większy atak."
+  },
+  {
+   "id": "iw126-2-6",
+   "typ": "znacznik",
+   "nr": "126.2.6",
+   "nazwa": "Walki o wzgórza nad Ancre",
+   "data": "1 października - 11 listopada 1916 r.",
+   "lat": 50.0589,
+   "lng": 2.7478,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania",
+    "Kanada"
+   ],
+   "opis": "Od 1 października do 11 listopada 1916 r. Brytyjczycy i Kanadyjczycy walczyli z Niemcami o resztę wzgórz nad rzeką Ancre. Po upadku Thiepval Niemcy trzymali jeszcze północny skraj grzbietu z częścią redut Schwaben i Stuff oraz okop Regina. Natarciami kierował gen. Hubert Gough, a prowadziły je dywizje II Korpusu i Korpus Kanadyjski gen. Juliana Bynga. Bronili się między innymi żołnierze 5. Dywizji Ersatz i 28. Dywizji Rezerwowej, którzy często przechodzili do kontrataków. 8 października Kanadyjczycy uderzyli na okop Regina i wzięli jeńców, lecz prawie nie zyskali terenu. Do połowy miesiąca 25. i 39. Dywizja oczyściły reduty Stuff i Schwaben, odpierając niemieckie próby ich odzyskania. 21 października w krótkim okresie pogodnych, zimnych dni cztery dywizje zajęły okop Stuff i większość okopu Regina. Wschodnią część Reginy, długości około 900 m, kanadyjska 4. Dywizja zdobyła 10 listopada. W ataku z 21 października wzięto ponad tysiąc jeńców, a brytyjskie straty Haig ocenił na niewiele większe; cały Korpus Kanadyjski stracił nad Sommą 24 029 ludzi. Niemcom pozostały okopy na zboczu ku Ancre, dlatego Gough mógł uderzyć 13 listopada wzdłuż obu brzegów.",
+   "opisZrodla": "1) [Sir Douglas Haig's Despatches, red. J. H. Boraston, Dent, 1919, s. 46-48](https://archive.org/details/sirdouglashaigsd00haiguoft); 2) [A. Conan Doyle, The British Campaign in France and Flanders, 1916, Hodder and Stoughton, 1918, s. 273-280](https://www.gutenberg.org/ebooks/65044); 3) [Courcelette, w: Canada and the First World War, Canadian War Museum](https://www.warmuseum.ca/firstworldwar/history/battles-and-fighting/land-battles/courcelette/); 4) [C. Baker, The Battles of the Somme, 1916, The Long, Long Trail](https://www.longlongtrail.co.uk/battles/battles-of-the-western-front-in-france-and-flanders/the-battles-of-the-somme-1916/)",
+   "opisUwagi": "Otwarte źródła są brytyjskie i kanadyjskie, więc straty niemieckie znamy tylko z liczby jeńców."
+  },
+  {
+   "id": "iw126-2-8",
+   "typ": "znacznik",
+   "nr": "126.2.8",
+   "nazwa": "Bitwa nad Ancre",
+   "data": "13-18 listopada 1916 r.",
+   "lat": 50.0839,
+   "lng": 2.6572,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Wielka Brytania"
+   ],
+   "opis": "Od 13 do 18 listopada 1916 r. brytyjska 5. Armia stoczyła bitwę nad Ancre, ostatnie starcie ofensywy nad Sommą. Niemcy utrzymywali tam umocnienia, które 1 lipca oparły się pierwszemu szturmowi, a złe warunki kilka razy odkładały atak. Gen. Hubert Gough użył II i V Korpusu, a do wsi nad rzeką wyznaczono 51. Dywizję (Górską) i 63. Dywizję Marynarki Królewskiej. Pod Beaumont-Hamel stała między innymi niemiecka 12. Dywizja ze Śląska. 13 listopada o 5.45 wybuchła mina, a piechota wyszła w gęstej mgle i zajęła pierwszą linię. 51. Dywizja przez cały dzień oczyszczała Beaumont-Hamel i wąwóz Y, a 39. Dywizja zdobyła Saint-Pierre-Divion. Nazajutrz ppłk Bernard Freyberg poprowadził szturm na Beaucourt, którego załoga, około 800 ludzi, poddała się. Pod Serre atak ugrzązł w błocie, a 18 listopada ostatnie natarcie dało niewiele i zakończyło całą ofensywę. Do niewoli trafiło ponad 7200 Niemców, 63. Dywizja straciła w listopadzie ponad 4200 zabitych i rannych, a 51. Dywizja prawie 2500 ludzi. Ludendorff uznał utratę tych pozycji za szczególnie ciężki cios, bo nie spodziewał się już takiego ataku.",
+   "opisZrodla": "1) [Sir Douglas Haig's Despatches, red. J. H. Boraston, Dent, 1919, s. 49-50](https://archive.org/details/sirdouglashaigsd00haiguoft); 2) [D. Jerrold, The Royal Naval Division, Hutchinson, 1923, s. 190-206](https://archive.org/details/in.ernet.dli.2015.523461); 3) [F. W. Bewsher, The History of the 51st (Highland) Division 1914-1918, William Blackwood and Sons, 1921, rozdz. o Beaumont-Hamel](https://www.gutenberg.org/ebooks/45934); 4) [E. Ludendorff, My War Memories 1914-1918, t. 1, Hutchinson, 1919, s. 290](https://archive.org/details/mywarmemories19101lude); 5) [Histories of Two Hundred and Fifty-One Divisions of the German Army, American Expeditionary Forces, Government Printing Office, 1920, nota o 12. Dywizji](https://www.gutenberg.org/ebooks/55620)",
+   "opisUwagi": "Straty dywizji pochodzą z ich własnych historii i dotyczą całego listopada. Niemieckich strat poza jeńcami źródła nie podają."
+  },
+  {
+   "id": "iw126-2-9",
+   "typ": "znacznik",
+   "nr": "126.2.9",
+   "nazwa": "Bilans bitwy i pomnik w Thiepval",
+   "data": "1916-1932",
+   "lat": 50.0506,
+   "lng": 2.6858,
+   "symbol": "waga",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Wielka Brytania",
+    "Francja"
+   ],
+   "opis": "Bilans bitwy nad Sommą z 1916 r. ustalano latami, a jej głównym brytyjskim upamiętnieniem stał się pomnik w Thiepval, odsłonięty w 1932 r. W walkach od lipca do listopada uczestniczyło według francuskich muzeów około 4 mln żołnierzy, z których mniej więcej co czwarty zginął, zaginął lub został ranny. Wielkość strat wynikała ze skupienia artylerii na wąskim froncie i z powtarzanych przez cztery i pół miesiąca natarć oraz kontrataków. Pod koniec września 1916 r. Niemcy zaczęli budować tyłową linię obrony, a w lutym i marcu 1917 r. wycofali się na nią, niszcząc teren. Wojna zniszczyła w departamencie 238 gmin, z czego 157 całkowicie, oraz ponad 18 tys. domów. Kilka miejscowości, w tym Frégicourt i Bovent, nigdy nie odbudowano w dawnym miejscu. W 1928 r. zaczęto wznosić pomnik według projektu Edwina Lutyensa, a 1 sierpnia 1932 r. odsłonił go książę Walii. Umieszczono na nim ponad 72 tys. nazwisk zaginionych żołnierzy brytyjskich i południowoafrykańskich, a obok urządzono cmentarz 300 Francuzów i 300 żołnierzy Wspólnoty. James Edmonds obliczył straty sojuszników na 614 105 ludzi, a niemieckie na niespełna 600 tys., podczas gdy Hermann Wendt naliczył 437 322. Historycy spierają się o te wyliczenia, ponieważ Niemcy inaczej wykazywali lekko rannych, a od wyniku zależy ocena, która strona wyczerpała się bardziej.",
+   "opisZrodla": "1) [Le bilan des batailles de Verdun et de la Somme, Mémorial de Verdun i Historial de la Grande Guerre, 2021](https://memorial-verdun.fr/files/6a80fff1/le_bilan_des_batailles_de_verdun_et_de_la_somme.pdf); 2) [G. Prysor, Thiepval Memorial, 1914-1918-online. International Encyclopedia of the First World War, 2014](https://encyclopedia.1914-1918-online.net/article/thiepval-memorial/); 3) [J. E. Edmonds, Military Operations: France and Belgium, 1916, t. 1, Macmillan, 1932, s. 494-497](https://archive.org/details/in.ernet.dli.2015.210679)",
+   "opisUwagi": "Straty francuskie Edmonds podaje jako 194 451, a francuskie muzea jako 202 559. Edmonds doliczał do strat niemieckich szacunkową liczbę lekko rannych, dlatego jego wynik jest sporny."
+  }
+ ],
+ "kroki": [
+  {
+   "typ": "kamera",
+   "srodek": [
+    50.2,
+    3.4
+   ],
+   "zoom": 7.5,
+   "lot": 0,
+   "kalendarz": false
+  },
+  {
+   "typ": "plansza",
+   "styl": "czolowka",
+   "autor": "I wojna światowa · rozdział 6",
+   "tytul": "Somma",
+   "podtytul": "czerwiec - listopad 1916",
+   "tekst": "Brytyjczycy i Francuzi chcą przełamać front nad Sommą. Pierwszy dzień jest najkrwawszym w dziejach armii brytyjskiej.",
+   "rozdzial": "Wstęp",
+   "kalendarz": false,
+   "wazna": true,
+   "en": {
+    "autor": "World War I · chapter 6",
+    "tytul": "The Somme",
+    "podtytul": "June – November 1916",
+    "tekst": "The British and French want to break the front on the Somme. The first day is the bloodiest in the history of the British Army.",
+    "rozdzial": "Introduction"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "finlandia-ksiestwo-1916",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Lato",
+   "podtytul": "czerwiec – sierpień 1916",
+   "tekst": "Po tygodniu ostrzału piechota wychodzi z okopów. Druty i karabiny maszynowe czekają.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "bitwa",
+   "en": {
+    "tytul": "Summer",
+    "podtytul": "June – August 1916",
+    "tekst": "After a week of shelling the infantry climbs out of the trenches. Wire and machine guns are waiting."
+   }
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    50.2,
+    3.7
+   ],
+   "zoom": 7.5,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw126-1-1",
+   "tekst": "Pod Saint-Éloi wybucha sześć min. O leje po nich armie walczą prawie trzy tygodnie.",
+   "kalendarz": "27 marca – 16 kwietnia 1916",
+   "zoom": 8,
+   "efekt": "wybuch",
+   "portret": "studio/kroniki/media/portret-os-herbert-onslow-plumer.jpg",
+   "portretPodpis": "Herbert Plumer, dowódca brytyjskiej 2. Armii",
+   "portretZrodlo": "Halsey, Francis Whiting, · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Gen_sir_herbert_plumer.jpg",
+   "en": {
+    "tytul": "The fighting for the craters at Saint-Éloi",
+    "tekst": "Six mines explode at Saint-Éloi. The armies fight over the craters for almost three weeks.",
+    "portretPodpis": "Herbert Plumer, commander of the British 2nd Army"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw126-1-2",
+   "tekst": "Niemcy dwa razy wypuszczają chlor pod Hulluch. 29 kwietnia wiatr zawraca chmurę na ich własne okopy.",
+   "kalendarz": "27–29 kwietnia 1916",
+   "zoom": 6.7,
+   "en": {
+    "tytul": "The German gas attack at Hulluch",
+    "tekst": "The Germans release chlorine twice at Hulluch. On 29 April the wind turns the cloud back over their own trenches."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw126-1-3",
+   "tekst": "80 niemieckich baterii rozbija okopy na wzgórzu Vimy. Brytyjczycy tracą chodniki minowe.",
+   "kalendarz": "21–24 maja 1916",
+   "zoom": 8,
+   "en": {
+    "tytul": "The German attack on Vimy Ridge",
+    "tekst": "80 German batteries smash the trenches on Vimy Ridge. The British lose their mine shafts."
+   },
+   "ostrzal": "artyleria"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw126-1-4",
+   "tekst": "Kanadyjczycy tracą wzgórza pod Ypres 2 czerwca, a 13 czerwca odbierają je nocnym natarciem.",
+   "kalendarz": "2–13 czerwca 1916",
+   "zoom": 7.9,
+   "portret": "studio/kroniki/media/portret-os-julian-byng-1-wicehrabia-byng-of-vimy.jpg",
+   "portretPodpis": "Julian Byng, dowódca Korpusu Kanadyjskiego",
+   "portretZrodlo": "Rice studio (see other versions) Credit: Canada. Patent and… · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Lord-byng.jpg",
+   "en": {
+    "tytul": "The Canadians at the Battle of Mount Sorrel",
+    "tekst": "The Canadians lose the heights at Ypres on 2 June and win them back in a night attack on 13 June.",
+    "portretPodpis": "Julian Byng, commander of the Canadian Corps"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw126-1-5",
+   "tekst": "Artyleria 4. Armii wystrzeliwuje w tydzień około 1,5 mln pocisków. Załogi schronów czekają pod ziemią.",
+   "kalendarz": "24 czerwca – 1 lipca 1916",
+   "kamera": true,
+   "zoom": 9,
+   "portret": "studio/kroniki/media/portret-os-marie-emile-fayolle.jpg",
+   "portretPodpis": "Émile Fayolle, dowódca francuskiej 6. Armii",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Marie_%C3%89mile_Fayolle_(1852_%E2%80%93_1928)_.jpg",
+   "en": {
+    "tytul": "A week of shelling",
+    "tekst": "In a week the artillery of the 4th Army fires about 1.5 million shells. The men in the dugouts wait underground.",
+    "portretPodpis": "Émile Fayolle, commander of the French 6th Army",
+    "licznik": {
+     "przed": "about",
+     "opis": "shells in one week"
+    }
+   },
+   "odglosy": "front",
+   "licznik": {
+    "przed": "ok.",
+    "do": 1500000,
+    "opis": "pocisków w ciągu tygodnia"
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "biogram",
+   "tytul": "Henry Rawlinson",
+   "lata": "1864–1925",
+   "podtytul": "generał, dowódca brytyjskiej 4. Armii",
+   "tekst": "Jego armia ruszyła do ataku 1 lipca 1916 r. Dwa lata później dowodził też pod Amiens i przy przełamaniu Linii Hindenburga.",
+   "plik": "studio/kroniki/media/portret-os-henry-rawlinson.jpg",
+   "zrodlo": "John Warwick Brooke · Wikimedia Commons, domena publiczna",
+   "kalendarz": false,
+   "en": {
+    "tytul": "Henry Rawlinson",
+    "lata": "1864–1925",
+    "podtytul": "general, commander of the British Fourth Army",
+    "tekst": "His army attacked on 1 July 1916. Two years later he also commanded at Amiens and at the breaking of the Hindenburg Line."
+   }
+  },
+  {
+   "typ": "film",
+   "plik": "https://upload.wikimedia.org/wikipedia/commons/3/31/The_Battle_of_the_Somme_%281916%29.webm",
+   "od": 1186,
+   "do": 1212,
+   "tytul": "Ciężka haubica nad Sommą",
+   "podpis": "Fragment brytyjskiego filmu dokumentalnego i propagandowego „The Battle of the Somme”, 1916 r.",
+   "zrodlo": "Geoffrey Malins, John McDowell · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:The_Battle_of_the_Somme_(1916).webm",
+   "dzwiek": false,
+   "en": {
+    "tytul": "A heavy howitzer on the Somme",
+    "podpis": "From “The Battle of the Somme”, a British documentary and propaganda film, 1916.",
+    "zrodlo": "Geoffrey Malins, John McDowell · Wikimedia Commons, public domain"
+   }
+  },
+  {
+   "typ": "pytanie",
+   "pytanie": "Tydzień ostrzału, 1,5 mln pocisków. Czy niemieckie schrony przestaną istnieć?",
+   "odpowiedzi": [
+    "Nie, większość wytrzyma",
+    "Tak, wszystkie",
+    "Tak, na północy"
+   ],
+   "poprawna": 0,
+   "wyjasnienie": "Załogi czekają głęboko pod ziemią i zdążą wrócić do karabinów maszynowych.",
+   "kalendarz": false,
+   "en": {
+    "pytanie": "A week of shelling, 1.5 million shells. Will the German dugouts be destroyed?",
+    "odpowiedzi": [
+     "No, most will hold",
+     "Yes, all of them",
+     "Yes, in the north"
+    ],
+    "wyjasnienie": "The crews wait deep underground and get back to their machine guns in time."
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Dowódcy",
+   "podtytul": "lipiec 1916 r.",
+   "kolumny": [
+    {
+     "nazwa": "Wielka Brytania i Francja",
+     "flaga": "gb",
+     "wiersze": [
+      "Wojska brytyjskie | Douglas Haig",
+      "4. Armia | Henry Rawlinson",
+      "3. Armia | Edmund Allenby",
+      "Armia Rezerwowa | Hubert Gough",
+      "Francuska Grupa Północna | Ferdinand Foch",
+      "Francuska 6. Armia | Émile Fayolle"
+     ]
+    },
+    {
+     "nazwa": "Niemcy",
+     "flaga": "de_emp",
+     "wiersze": [
+      "Szef Sztabu Generalnego | Erich von Falkenhayn",
+      "2. Armia (1 lipca) | Fritz von Below",
+      "2. Armia od 19 lipca | Max von Gallwitz",
+      "Grupa armii od sierpnia | Rupprecht Bawarski"
+     ]
+    }
+   ],
+   "zrodlo": "Wikipedia, składy dowództw w hasłach o bitwach i armiach",
+   "kalendarz": false,
+   "wazna": true,
+   "en": {
+    "tytul": "Commanders",
+    "podtytul": "July 1916",
+    "zrodlo": "Wikipedia, commanders listed in the articles on the battles and armies",
+    "kolumny": [
+     {
+      "nazwa": "Britain and France",
+      "wiersze": [
+       "British forces | Douglas Haig",
+       "4th Army | Henry Rawlinson",
+       "3rd Army | Edmund Allenby",
+       "Reserve Army | Hubert Gough",
+       "French Northern Army Group | Ferdinand Foch",
+       "French 6th Army | Émile Fayolle"
+      ]
+     },
+     {
+      "nazwa": "Germany",
+      "wiersze": [
+       "Chief of the General Staff | Erich von Falkenhayn",
+       "2nd Army (1 July) | Fritz von Below",
+       "2nd Army from 19 July | Max von Gallwitz",
+       "Army group from August | Rupprecht of Bavaria"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw126-1-7",
+   "tekst": "Brytyjska piechota rusza o 7.30. Do wieczora traci 57 470 ludzi, w tym 19 240 zabitych.",
+   "kalendarz": "1 lipca 1916",
+   "zoom": 9,
+   "wazna": true,
+   "licznik": {
+    "do": 57470,
+    "opis": "żołnierzy traci armia brytyjska w jeden dzień"
+   },
+   "portret": "studio/kroniki/media/portret-os-henry-rawlinson.jpg",
+   "portretPodpis": "Henry Rawlinson, dowódca brytyjskiej 4. Armii",
+   "portretZrodlo": "John Warwick Brooke · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:General_Sir_Henry_S_Rawlinson.jpg",
+   "en": {
+    "tytul": "The first day of the Battle of the Somme",
+    "tekst": "The British infantry goes over the top at 7.30. By evening it has lost 57,470 men, 19,240 of them killed.",
+    "notatka": "Ask: why did the commanders go on with the battle after such a day?",
+    "licznik": {
+     "opis": "men lost by the British in one day"
+    },
+    "portretPodpis": "Henry Rawlinson, commander of the British 4th Army"
+   },
+   "efekt": "karabin",
+   "reflektor": true,
+   "notatka": "Zapytaj: dlaczego dowódcy kontynuowali bitwę po takim dniu?"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Gordon_Highlanders_Mametz_1_July_1916.jpg?width=1280",
+   "tytul": "Brytyjska piechota idzie do ataku pod Mametz",
+   "podpis": "1 lipca 1916 r., najpewniej 2. batalion Gordon Highlanders.",
+   "zrodlo": "Royal Engineers No 1 Printing Company · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Gordon_Highlanders_Mametz_1_July_1916.jpg",
+   "en": {
+    "tytul": "British infantry attack near Mametz",
+    "podpis": "1 July 1916, most likely the 2nd Battalion, Gordon Highlanders."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw126-1-7a",
+   "tekst": "Mina pod Hawthorn wybucha dziesięć minut przed atakiem i ostrzega obrońców.",
+   "kalendarz": "1 lipca 1916",
+   "zoom": 9,
+   "en": {
+    "tytul": "The mines at La Boisselle and Beaumont-Hamel",
+    "tekst": "The Hawthorn mine explodes ten minutes before the attack and warns the defenders."
+   },
+   "efekt": "wybuch"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Hawthorn_Ridge_mine_1_July_1916.jpg?width=1280",
+   "tytul": "Wybuch miny pod Hawthorn Ridge",
+   "podpis": "1 lipca 1916 r., dziesięć minut przed natarciem.",
+   "zrodlo": "Ernest Brooks · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Hawthorn_Ridge_Redoubt_mine_(1_July_1916)_1.jpg",
+   "en": {
+    "tytul": "The mine explodes under Hawthorn Ridge",
+    "podpis": "1 July 1916, ten minutes before the attack."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw126-1-7b",
+   "tekst": "Pułk Nowofundlandzki rusza sam i bez osłony. Z około 800 ludzi na apelu staje 68.",
+   "kalendarz": "1 lipca 1916",
+   "zoom": 9,
+   "en": {
+    "tytul": "The Newfoundlanders at Beaumont-Hamel",
+    "tekst": "The Newfoundland Regiment attacks alone and without cover. Of about 800 men, 68 answer the roll call."
+   },
+   "muzyka": "zalobna"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw126-1-7c",
+   "tekst": "Ulsterczycy zdobywają Redutę Szwabską. Bez wsparcia z boków muszą ją wieczorem oddać.",
+   "kalendarz": "1 lipca 1916",
+   "zoom": 9,
+   "en": {
+    "tytul": "The Ulster Division at Thiepval",
+    "tekst": "The Ulstermen take the Schwaben Redoubt. With no support on their flanks they have to give it up in the evening."
+   },
+   "ostrzal": "artyleria"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Royal_Irish_Rifles_ration_party_Somme_July_1916.jpg?width=1280",
+   "tytul": "Królewscy Strzelcy Irlandzcy w rowie łącznikowym",
+   "podpis": "Oddział niosący prowiant, lipiec 1916 r.",
+   "zrodlo": "Royal Engineers No 1 Printing Company. · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Royal_Irish_Rifles_ration_party_Somme_July_1916.jpg",
+   "en": {
+    "tytul": "The Royal Irish Rifles in a communication trench",
+    "podpis": "A ration party, July 1916."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw126-1-7d",
+   "tekst": "Brytyjczycy wchodzą do pustego Montauban. Francuzi biorą ponad 4 tys. jeńców.",
+   "kalendarz": "1 lipca 1916",
+   "zoom": 9,
+   "en": {
+    "tytul": "Success at Montauban and on the French sector",
+    "tekst": "The British enter an empty Montauban. The French take more than 4,000 prisoners.",
+    "licznik": {
+     "przed": "over",
+     "opis": "prisoners taken by the French"
+    }
+   },
+   "muzyka": "natarcie",
+   "licznik": {
+    "przed": "ponad",
+    "do": 4000,
+    "opis": "jeńców biorą Francuzi"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw126-1-6",
+   "tekst": "Brytyjczycy i Francuzi atakują nad Sommą. Do listopada front przesuwa się najwyżej o 12 km.",
+   "kalendarz": "1 lipca 1916",
+   "zoom": 9,
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "portret": "studio/kroniki/media/portret-os-douglas-haig.jpg",
+   "portretPodpis": "Douglas Haig, dowódca brytyjskich wojsk we Francji",
+   "portretZrodlo": "Bain News Service, publisher · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:G%C3%A9n%C3%A9ral_Douglas_Haig.jpg",
+   "en": {
+    "tytul": "The Battle of the Somme",
+    "tekst": "The British and French attack on the Somme. By November the front has moved by 12 km at most.",
+    "portretPodpis": "Douglas Haig, commander of British forces in France",
+    "licznik": {
+     "opis": "British killed, wounded and missing"
+    }
+   },
+   "muzyka": "natarcie",
+   "rzeki": [
+    "Somma"
+   ],
+   "licznik": {
+    "do": 419654,
+    "opis": "Brytyjczyków zabitych, rannych i zaginionych"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw126-1-12",
+   "tekst": "14 ciężkich baterii opuszcza Verdun już 2 lipca. Za nimi jadą dywizje nad Sommę.",
+   "kalendarz": "lipiec 1916",
+   "kamera": true,
+   "zoom": 8.5,
+   "portret": "studio/kroniki/media/portret-os-erich-von-falkenhayn.jpg",
+   "portretPodpis": "Erich von Falkenhayn, szef niemieckiego Sztabu Generalnego",
+   "portretZrodlo": "Albert Meyer · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-2004-0023,_Erich_von_Falkenhayn_(2).jpg",
+   "en": {
+    "tytul": "German divisions and artillery → from Verdun to the Somme",
+    "tekst": "14 heavy batteries leave Verdun as early as 2 July. Divisions follow them to the Somme.",
+    "portretPodpis": "Erich von Falkenhayn, chief of the German General Staff"
+   }
+  },
+  {
+   "typ": "tymczasem",
+   "tytul": "Tymczasem…",
+   "data": "1–31 lipca 1916",
+   "czas": 12,
+   "kalendarz": false,
+   "strony": [
+    {
+     "data": "1 lipca 1916",
+     "tytul": "Pierwszy dzień bitwy nad Sommą",
+     "tekst": "Brytyjska piechota rusza o 7.30. Do wieczora traci 57 470 ludzi, w tym 19 240 zabitych.",
+     "srodek": [
+      50.03,
+      2.7
+     ],
+     "zoom": 7.6,
+     "obiekty": [
+      "iw126-1-7"
+     ],
+     "front": "1 lipca 1916"
+    },
+    {
+     "data": "2–31 lipca 1916",
+     "tytul": "Niemieckie dywizje i artyleria → spod Verdun nad Sommę",
+     "tekst": "14 ciężkich baterii opuszcza Verdun już 2 lipca. Za nimi jadą dywizje nad Sommę.",
+     "srodek": [
+      49.74,
+      4.06
+     ],
+     "zoom": 7.6,
+     "obiekty": [
+      "iw126-1-12"
+     ],
+     "front": "31 lipca 1916"
+    }
+   ],
+   "en": {
+    "tytul": "Meanwhile…",
+    "strony": [
+     {
+      "tytul": "The first day of the Battle of the Somme",
+      "tekst": "The British infantry goes over the top at 7.30. By evening it has lost 57,470 men, 19,240 of them killed."
+     },
+     {
+      "tytul": "German divisions and artillery → from Verdun to the Somme",
+      "tekst": "14 heavy batteries leave Verdun as early as 2 July. Divisions follow them to the Somme."
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw126-1-8",
+   "tekst": "Legia Cudzoziemska bierze Belloy atakiem na bagnety. Ginie amerykański poeta Alan Seeger.",
+   "kalendarz": "4–5 lipca 1916",
+   "zoom": 9,
+   "portret": "studio/kroniki/media/portret-os-alan-seeger.jpg",
+   "portretPodpis": "Alan Seeger, poeta i legionista",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Alan_Seeger.jpg",
+   "en": {
+    "tytul": "The Foreign Legion at Belloy-en-Santerre",
+    "tekst": "The Foreign Legion takes Belloy in a bayonet attack. The American poet Alan Seeger is killed.",
+    "portretPodpis": "Alan Seeger, poet and legionnaire"
+   },
+   "odglosy": "front"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw126-1-9",
+   "tekst": "Walijska dywizja bierze las Mametz drzewo po drzewie. Traci około 4 tys. ludzi.",
+   "kalendarz": "7–12 lipca 1916",
+   "zoom": 9,
+   "portret": "studio/kroniki/media/portret-os-henry-horne-1st-baron-horne.jpg",
+   "portretPodpis": "Henry Horne, dowódca brytyjskiego XV Korpusu",
+   "portretZrodlo": "Bassano Ltd · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Henry_Horne,_1st_Baron_Horne.jpg",
+   "en": {
+    "tytul": "The fighting for Mametz Wood",
+    "tekst": "A Welsh division takes Mametz Wood tree by tree. It loses about 4,000 men.",
+    "portretPodpis": "Henry Horne, commander of the British XV Corps",
+    "licznik": {
+     "przed": "about",
+     "opis": "men lost by the Welsh"
+    }
+   },
+   "licznik": {
+    "przed": "ok.",
+    "do": 4000,
+    "opis": "ludzi tracą Walijczycy"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw126-1-11",
+   "tekst": "O 3.25 Brytyjczycy atakują po nocnym podejściu i przełamują drugą niemiecką pozycję.",
+   "kalendarz": "14–17 lipca 1916",
+   "zoom": 9,
+   "en": {
+    "tytul": "The night attack on Bazentin Ridge",
+    "tekst": "At 3.25 the British attack after approaching by night and break the second German position."
+   },
+   "ostrzal": "artyleria"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/British_wounded_Bernafay_Wood_19_July_1916.jpg?width=1280",
+   "tytul": "Niemiecki jeniec pomaga rannym Brytyjczykom",
+   "podpis": "Droga koło lasu Bernafay, 19 lipca 1916 r.",
+   "zrodlo": "Ernest Brooks · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:British_wounded_Bernafay_Wood_19_July_1916.jpg",
+   "en": {
+    "tytul": "A German prisoner helps wounded British soldiers",
+    "podpis": "The road near Bernafay Wood, 19 July 1916."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw126-1-10",
+   "tekst": "Brygada z Południowej Afryki wchodzi do lasu Delville z 3153 ludźmi. Ostatni oddział liczy 143.",
+   "kalendarz": "14 lipca – 15 września 1916",
+   "zoom": 9,
+   "en": {
+    "tytul": "The fighting for Delville Wood and High Wood",
+    "tekst": "The South African Brigade enters Delville Wood with 3,153 men. The last party to come out numbers 143.",
+    "licznik": {
+     "przed": "about",
+     "opis": "men lost by the brigade"
+    }
+   },
+   "licznik": {
+    "przed": "ok.",
+    "do": 2300,
+    "opis": "ludzi traci brygada"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw126-1-13",
+   "tekst": "Australijska 5. Dywizja traci pod Fromelles 5533 ludzi w ciągu jednej nocy.",
+   "kalendarz": "19–20 lipca 1916",
+   "zoom": 8.5,
+   "ostrzal": "artyleria",
+   "licznik": {
+    "do": 5533,
+    "opis": "ludzi traci australijska dywizja"
+   },
+   "portret": "studio/kroniki/media/portret-os-richard-haking.jpg",
+   "portretPodpis": "Richard Haking, brytyjski generał, autor planu",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Richard_Haking.jpg",
+   "en": {
+    "tytul": "The Battle of Fromelles",
+    "tekst": "The Australian 5th Division loses 5,533 men at Fromelles in a single night.",
+    "licznik": {
+     "opis": "men lost by the Australian division"
+    },
+    "portretPodpis": "Richard Haking, British general, author of the plan"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw126-1-14",
+   "tekst": "Australijczycy zdobywają Pozières. W kilka tygodni tracą około 23 tys. ludzi.",
+   "kalendarz": "23 lipca – 5 września 1916",
+   "zoom": 9,
+   "wazna": true,
+   "licznik": {
+    "do": 23000,
+    "przed": "ok.",
+    "opis": "Australijczyków zabitych, rannych i zaginionych"
+   },
+   "portret": "studio/kroniki/media/portret-os-hubert-gough.jpg",
+   "portretPodpis": "Hubert Gough, dowódca brytyjskiej Armii Rezerwowej",
+   "portretZrodlo": "Official British military photographer · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:LtGenHubert_de_la_Poer_Gough.jpg",
+   "en": {
+    "tytul": "The Australians at Pozières and Mouquet Farm",
+    "tekst": "The Australians take Pozières. In a few weeks they lose about 23,000 men.",
+    "licznik": {
+     "przed": "about",
+     "opis": "Australians killed, wounded and missing"
+    },
+    "portretPodpis": "Hubert Gough, commander of the British Reserve Army"
+   },
+   "odglosy": "front"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Battle_of_the_Somme%2C_July-november_1916_Q4058.jpg?width=1280",
+   "tytul": "Ranni jeńcy niemieccy w punkcie opatrunkowym",
+   "podpis": "Okolice Carnoy, 30 lipca 1916 r.",
+   "zrodlo": "John Warwick Brooke · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:The_Battle_of_the_Somme,_July-november_1916_Q4058.jpg",
+   "en": {
+    "tytul": "Wounded German prisoners at a dressing station",
+    "podpis": "Near Carnoy, 30 July 1916."
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "cytat",
+   "tekst": "Wyglądali jak ludzie, którzy byli w piekle: wymizerowani i tak oszołomieni, jakby szli we śnie, a oczy mieli szkliste.",
+   "autor": "Edgar Rule",
+   "funkcja": "australijski sierżant, o żołnierzach schodzących spod Pozières",
+   "data": "lipiec 1916 r.",
+   "zrodlo": "za: Ch. Bean, historia oficjalna Australii (Wikipedia, „Battle of Pozières”); tłumaczenie własne",
+   "kalendarz": false,
+   "en": {
+    "tekst": "They looked like men who had been in Hell… drawn and haggard and so dazed that they appeared to be walking in a dream and their eyes looked glassy and starey.",
+    "autor": "Edgar Rule",
+    "funkcja": "Australian sergeant, on the men leaving Pozières",
+    "zrodlo": "quoted in Ch. Bean, the Australian official history (Wikipedia, “Battle of Pozières”)"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw126-1-15",
+   "tekst": "34 kina w Londynie pokazują film z trwającej bitwy. Obejrzy go ponad 10 mln widzów.",
+   "kalendarz": "21 sierpnia 1916",
+   "kamera": true,
+   "zoom": 5.3,
+   "en": {
+    "tytul": "The film “The Battle of the Somme” in cinemas",
+    "tekst": "34 cinemas in London show a film of the battle still being fought. More than 10 million people will see it.",
+    "notatka": "Ask: what did cinema audiences see, and what did the film leave out?"
+   },
+   "muzyka": "glowna",
+   "notatka": "Zapytaj: co widzowie w kinie zobaczyli, a czego film nie pokazał?"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Battle_of_the_Somme_film_image2.jpg?width=1280",
+   "tytul": "Kadr z filmu: żołnierz niesie rannego towarzysza",
+   "podpis": "„Bitwa nad Sommą”, 1916 r.",
+   "zrodlo": "Geoffrey Malins · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:The_Battle_of_the_Somme_film_image2.jpg",
+   "en": {
+    "tytul": "A still from the film: a soldier carries a wounded comrade",
+    "podpis": "“The Battle of the Somme”, 1916."
+   }
+  },
+  {
+   "typ": "film",
+   "plik": "https://upload.wikimedia.org/wikipedia/commons/3/31/The_Battle_of_the_Somme_%281916%29.webm",
+   "od": 796,
+   "do": 817,
+   "tytul": "Kadry, które zobaczyły miliony widzów",
+   "podpis": "Brytyjscy żołnierze w drodze do okopów. „The Battle of the Somme”, film dokumentalny i propagandowy, 1916 r.",
+   "zrodlo": "Geoffrey Malins, John McDowell · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:The_Battle_of_the_Somme_(1916).webm",
+   "dzwiek": false,
+   "en": {
+    "tytul": "Pictures that millions of people saw",
+    "podpis": "British soldiers on the way to the trenches. “The Battle of the Somme”, a documentary and propaganda film, 1916.",
+    "zrodlo": "Geoffrey Malins, John McDowell · Wikimedia Commons, public domain"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw126-1-16",
+   "tekst": "Hindenburg i Ludendorff przejmują dowodzenie w Pszczynie. Falkenhayn odchodzi.",
+   "kalendarz": "29 sierpnia 1916",
+   "zoom": 5.3,
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-os-paul-von-hindenburg.jpg",
+   "portretPodpis": "Paul von Hindenburg, szef niemieckiego Sztabu Generalnego",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-C06886,_Paul_v._Hindenburg.jpg",
+   "en": {
+    "tytul": "Hindenburg and Ludendorff take command",
+    "tekst": "Hindenburg and Ludendorff take over command at Pless. Falkenhayn goes.",
+    "portretPodpis": "Paul von Hindenburg, chief of the German General Staff"
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "bilans",
+   "tytul": "Pierwszy dzień, 1 lipca",
+   "podtytul": "czerwiec – sierpień 1916",
+   "punkty": [
+    "Straty brytyjskie | 57 470 ludzi, w tym 19 240 zabitych",
+    "Zdobyty teren | Pas szeroki na 5,5 km i głęboki na 1,5 km",
+    "Północ | Atak załamuje się prawie wszędzie",
+    "Południe | Sukces pod Montauban i na odcinku francuskim"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "The first day, 1 July",
+    "podtytul": "June – August 1916",
+    "punkty": [
+     "British losses | 57,470 men, 19,240 of them killed",
+     "Ground gained | A strip 5.5 km wide and 1.5 km deep",
+     "North | The attack fails almost everywhere",
+     "South | Success at Montauban and on the French sector"
+    ]
+   }
+  },
+  {
+   "typ": "wyczysc",
+   "zostawObszary": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Jesień",
+   "podtytul": "wrzesień – listopad 1916",
+   "tekst": "Na pole bitwy wjeżdżają pierwsze czołgi. Front dalej prawie stoi.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "natarcie",
+   "en": {
+    "tytul": "Autumn",
+    "podtytul": "September – November 1916",
+    "tekst": "The first tanks drive onto the battlefield. The front still hardly moves."
+   }
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    50,
+    2.8
+   ],
+   "zoom": 7.5,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw126-2-1",
+   "tekst": "Guillemont pada 3 września, Ginchy sześć dni później. Klin w linii sojuszników znika.",
+   "kalendarz": "3–9 września 1916",
+   "kamera": true,
+   "zoom": 9,
+   "en": {
+    "tytul": "The battles of Guillemont and Ginchy",
+    "tekst": "Guillemont falls on 3 September, Ginchy six days later. The wedge in the Allied line disappears."
+   },
+   "efekt": "ostrzal"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Stretcher_bearers_Battle_of_Ginchy_09-09-1916_IWM_Q_1303.jpg?width=1280",
+   "tytul": "Sanitariusze niosą rannego pod ostrzałem",
+   "podpis": "Pole bitwy pod Ginchy, 9 września 1916 r.",
+   "zrodlo": "Ernest Brooks · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Stretcher_bearers_Battle_of_Ginchy_09-09-1916_IWM_Q_1303.jpg",
+   "en": {
+    "tytul": "Stretcher bearers carry a wounded man under shellfire",
+    "podpis": "The battlefield at Ginchy, 9 September 1916."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw126-2-2",
+   "tekst": "Francuzi wieczorem zajmują Bouchavesnes, choć wieś nie była wyznaczonym celem.",
+   "kalendarz": "12 września 1916",
+   "zoom": 9,
+   "en": {
+    "tytul": "The French take Bouchavesnes",
+    "tekst": "In the evening the French take Bouchavesnes, although the village was not a set objective."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw126-2-3",
+   "tekst": "Flers, Martinpuich i Courcelette padają w jeden dzień. Przełamania nie ma.",
+   "kalendarz": "15–22 września 1916",
+   "zoom": 9,
+   "wazna": true,
+   "efekt": "ostrzal",
+   "en": {
+    "tytul": "The Battle of Flers–Courcelette",
+    "tekst": "Flers, Martinpuich and Courcelette fall in one day. There is no breakthrough.",
+    "licznik": {
+     "przed": "over",
+     "opis": "prisoners taken by the British"
+    }
+   },
+   "licznik": {
+    "przed": "ponad",
+    "do": 4000,
+    "opis": "jeńców biorą Brytyjczycy"
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Dressing_wounded_in_trench_during_the_battle_of_Courcelette._Sept._15%2C_1916.jpg?width=1280",
+   "tytul": "Kanadyjczycy opatrują rannych w okopie",
+   "podpis": "Courcelette, 15 września 1916 r.",
+   "zrodlo": "Castle, W.I. (William Ivor), official Canadian War photographer · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Dressing_wounded_in_trench_during_the_battle_of_Courcelette._Sept._15,_1916.jpg",
+   "en": {
+    "tytul": "Canadians dress wounds in a trench",
+    "podpis": "Courcelette, 15 September 1916."
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Canadian_wounded_Flers-Courcelette_1916_IWM_CO_811.jpg?width=1280",
+   "tytul": "Kanadyjscy ranni na konnej kolejce polowej",
+   "podpis": "Okolice Courcelette, wrzesień 1916 r.",
+   "zrodlo": "Canadian Official photographer : Castle, William Ivor (Lieutenant) · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Canadian_wounded_Flers-Courcelette_1916_IWM_CO_811.jpg",
+   "en": {
+    "tytul": "Canadian wounded on a horse-drawn light railway",
+    "podpis": "Near Courcelette, September 1916."
+   }
+  },
+  {
+   "typ": "pytanie",
+   "pytanie": "Wrzesień 1916 r. Jaka nowa broń ma ruszyć front?",
+   "odpowiedzi": [
+    "Iperyt",
+    "Czołg",
+    "Działo kolejowe"
+   ],
+   "poprawna": 1,
+   "wyjasnienie": "Pierwsze czołgi są powolne i często się psują, ale budzą strach.",
+   "kalendarz": false,
+   "en": {
+    "pytanie": "September 1916. Which new weapon is meant to get the front moving?",
+    "odpowiedzi": [
+     "Mustard gas",
+     "The tank",
+     "The railway gun"
+    ],
+    "wyjasnienie": "The first tanks are slow and often break down, but they spread fear."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw126-2-3a",
+   "tekst": "Pierwsze czołgi ruszają do walki. Z 49 przydzielonych na pozycje dociera 32.",
+   "kalendarz": "15 września 1916",
+   "kamera": true,
+   "zoom": 8.6,
+   "wazna": true,
+   "en": {
+    "tytul": "Tanks are used for the first time",
+    "tekst": "The first tanks go into battle. Of the 49 assigned, 32 reach their positions.",
+    "notatka": "Compare the first tank with a modern one."
+   },
+   "efekt": "czolgi",
+   "notatka": "Porównajcie pierwszy czołg z dzisiejszym."
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/British_Mark_I_male_tank_Somme_25_September_1916.jpg?width=1280",
+   "tytul": "Brytyjski czołg Mark I pod Thiepval",
+   "podpis": "Zdjęcie z 25 września 1916 r.",
+   "zrodlo": "Ernest Brooks · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:British_Mark_I_male_tank_Somme_25_September_1916.jpg",
+   "en": {
+    "tytul": "A British Mark I tank near Thiepval",
+    "podpis": "Photograph of 25 September 1916."
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Troops_with_tank_Flers-Courcelette_1916_IWM_Q_5578.jpg?width=1280",
+   "tytul": "Czołg i żołnierze pod Flers",
+   "podpis": "Czołg Mark I o numerze D 17, 17 września 1916 r.",
+   "zrodlo": "John Warwick Brooke · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Troops_with_tank_Flers-Courcelette_1916_IWM_Q_5578.jpg",
+   "en": {
+    "tytul": "A tank and soldiers at Flers",
+    "podpis": "The Mark I tank D 17, 17 September 1916."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw126-2-4",
+   "tekst": "Patrole brytyjskie i francuskie spotykają się na placu w Combles.",
+   "kalendarz": "25–28 września 1916",
+   "kamera": true,
+   "zoom": 9,
+   "en": {
+    "tytul": "The Battle of Morval and the fall of Combles",
+    "tekst": "British and French patrols meet in the square at Combles."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw126-2-5",
+   "tekst": "Thiepval pada po dwóch latach niemieckiej obrony. 2300 Niemców idzie do niewoli.",
+   "kalendarz": "26–28 września 1916",
+   "zoom": 9,
+   "en": {
+    "tytul": "The British take Thiepval",
+    "tekst": "Thiepval falls after two years of German defence. 2,300 Germans are captured."
+   },
+   "odglosy": "front"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw126-2-7",
+   "tekst": "Deszcz i błoto zatrzymują Brytyjczyków kilkaset metrów przed Le Transloy.",
+   "kalendarz": "1 października – 5 listopada 1916",
+   "zoom": 9,
+   "en": {
+    "tytul": "The Battle of Le Transloy",
+    "tekst": "Rain and mud stop the British a few hundred metres short of Le Transloy."
+   },
+   "odglosy": "deszcz"
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw126-2-6",
+   "tekst": "Sześć tygodni walk o reduty i okop Regina. Niemcy tracą ostatni skraj grzbietu.",
+   "kalendarz": "1 października – 11 listopada 1916",
+   "zoom": 9,
+   "en": {
+    "tytul": "The fighting for the Ancre Heights",
+    "tekst": "Six weeks of fighting for redoubts and Regina Trench. The Germans lose the last edge of the ridge.",
+    "licznik": {
+     "opis": "men lost by the Canadian Corps"
+    }
+   },
+   "licznik": {
+    "do": 24029,
+    "opis": "ludzi traci korpus kanadyjski"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw126-2-8",
+   "tekst": "We mgle Brytyjczycy biorą Beaumont-Hamel i Beaucourt. To koniec ofensywy nad Sommą.",
+   "kalendarz": "13–18 listopada 1916",
+   "zoom": 9,
+   "ostrzal": "artyleria",
+   "en": {
+    "tytul": "The Battle of the Ancre",
+    "tekst": "In the fog the British take Beaumont-Hamel and Beaucourt. This is the end of the Somme offensive."
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Battle_of_the_Somme%2C_July-november_1916_Q4547.jpg?width=1280",
+   "tytul": "Gorąca kawa dla rannych",
+   "podpis": "Hamel nad Ancre, listopad 1916 r.",
+   "zrodlo": "John Warwick Brooke · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:The_Battle_of_the_Somme,_July-november_1916_Q4547.jpg",
+   "en": {
+    "tytul": "Hot coffee for the wounded",
+    "podpis": "Hamel on the Ancre, November 1916."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "iw126-2-9",
+   "tekst": "Pomnik w Thiepval nosi ponad 72 tys. nazwisk zaginionych.",
+   "kalendarz": false,
+   "kamera": true,
+   "zoom": 8.6,
+   "en": {
+    "tytul": "The cost of the battle and the memorial at Thiepval",
+    "tekst": "The Thiepval memorial bears more than 72,000 names of the missing."
+   },
+   "muzyka": "zalobna"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Thiepval_cimeti%C3%A8re_derri%C3%A8re_m%C3%A9morial_1.jpg?width=1280",
+   "tytul": "Pomnik w Thiepval",
+   "podpis": "Zdjęcie współczesne, 2006 r.",
+   "zrodlo": "Amanda Slater , from Coventry (England) · Wikimedia Commons, CC BY-SA 2.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Thiepval_cimeti%C3%A8re_derri%C3%A8re_m%C3%A9morial_1.jpg",
+   "en": {
+    "tytul": "The memorial at Thiepval",
+    "podpis": "Modern photograph, 2006."
+   }
+  },
+  {
+   "typ": "komentarz",
+   "autor": "John Keegan",
+   "funkcja": "brytyjski historyk wojskowości",
+   "tekst": "Somma oznaczała koniec epoki żywotnego optymizmu, którego Brytyjczycy nigdy już nie odzyskali.",
+   "zrodlo": "J. Keegan, „The First World War”, s. 321; tłumaczenie własne",
+   "kalendarz": false,
+   "en": {
+    "autor": "John Keegan",
+    "funkcja": "British military historian",
+    "tekst": "The Somme marked the end of an age of vital optimism in British life that has never been recovered.",
+    "zrodlo": "J. Keegan, “The First World War”, p. 321"
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "bilans",
+   "tytul": "Bilans bitwy",
+   "podtytul": "wrzesień – listopad 1916",
+   "punkty": [
+    "Wielka Brytania | Prawie 420 tys. straconych ludzi",
+    "Francja | Ponad 194 tys.",
+    "Niemcy | Od 437 tys. do prawie 600 tys., zależnie od obliczeń",
+    "Front | Przesuwa się najwyżej o 12 km"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "The toll of the battle",
+    "podtytul": "September – November 1916",
+    "punkty": [
+     "Britain | Almost 420,000 casualties",
+     "France | More than 194,000",
+     "Germany | From 437,000 to almost 600,000, depending on the calculation",
+     "The front | Moves by 12 km at most"
+    ]
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Po Sommie",
+   "punkty": [
+    "II 1917 | Niemcy cofają się na Linię Hindenburga",
+    "IV 1917 | Bitwa pod Arras",
+    "XI 1917 | Setki czołgów pod Cambrai",
+    "VIII 1918 | Alianci znów idą przez pola nad Sommą"
+   ],
+   "tekst": "Przełamania nie ma. Niemcy są jednak tak osłabieni, że sami oddają teren.",
+   "zrodlo": "opisy wydarzeń w tej i następnych kronikach serii",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
+   "wazna": true,
+   "en": {
+    "rozdzial": "What came later",
+    "podtytul": "What came later",
+    "tytul": "After the Somme",
+    "punkty": [
+     "Feb 1917 | The Germans withdraw to the Hindenburg Line",
+     "Apr 1917 | The Battle of Arras",
+     "Nov 1917 | Hundreds of tanks at Cambrai",
+     "Aug 1918 | The Allies cross the Somme battlefields again"
+    ],
+    "tekst": "There is no breakthrough. But the Germans are so weakened that they give up ground themselves.",
+    "zrodlo": "event descriptions in this and the following chronicles of the series"
+   }
+  },
+  {
+   "typ": "kolejnosc",
+   "tytul": "Co było pierwsze?",
+   "polecenie": "Ułóż wydarzenia od najwcześniejszego.",
+   "wydarzenia": [
+    "24 czerwca 1916 | Tydzień ostrzału artyleryjskiego",
+    "1 lipca 1916 | Pierwszy dzień bitwy nad Sommą",
+    "19 lipca 1916 | Bitwa pod Fromelles",
+    "29 sierpnia 1916 | Hindenburg i Ludendorff przejmują dowództwo",
+    "15 września 1916 | Pierwsze użycie czołgów",
+    "13 listopada 1916 | Bitwa nad Ancre"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "What came first?",
+    "polecenie": "Arrange the events from the earliest.",
+    "wydarzenia": [
+     "24 June 1916 | A week of shelling",
+     "1 July 1916 | The first day of the Battle of the Somme",
+     "19 July 1916 | The Battle of Fromelles",
+     "29 August 1916 | Hindenburg and Ludendorff take command",
+     "15 September 1916 | Tanks are used for the first time",
+     "13 November 1916 | The Battle of the Ancre"
+    ]
+   }
+  },
+  {
+   "typ": "gra",
+   "tytul": "Gra na mapie",
+   "polecenie": "Kto walczył w tym miejscu? Przeciągnij nazwy na mapę.",
+   "srodek": [
+    49.99,
+    2.76
+   ],
+   "zoom": 8,
+   "elementy": [
+    {
+     "nazwa": "Nowofundlandczycy",
+     "gdzie": [
+      50.075,
+      2.65
+     ]
+    },
+    {
+     "nazwa": "Australijczycy",
+     "gdzie": [
+      50.053,
+      2.72
+     ]
+    },
+    {
+     "nazwa": "Południowoafrykańczycy",
+     "gdzie": [
+      50.026,
+      2.812
+     ]
+    },
+    {
+     "nazwa": "Walijczycy",
+     "gdzie": [
+      50,
+      2.755
+     ]
+    },
+    {
+     "nazwa": "Legia Cudzoziemska",
+     "gdzie": [
+      49.895,
+      2.86
+     ]
+    }
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "Map game",
+    "polecenie": "Who fought here? Drag the names onto the map.",
+    "elementy": [
+     {
+      "nazwa": "Newfoundlanders"
+     },
+     {
+      "nazwa": "Australians"
+     },
+     {
+      "nazwa": "South Africans"
+     },
+     {
+      "nazwa": "Welsh"
+     },
+     {
+      "nazwa": "Foreign Legion"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Ilu ludzi tracą Brytyjczycy 1 lipca 1916 r.?",
+     "odpowiedzi": [
+      "57 470",
+      "5700",
+      "157 000"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "W tej liczbie jest 19 240 zabitych."
+    },
+    {
+     "pytanie": "Gdzie atak pierwszego dnia się udaje?",
+     "odpowiedzi": [
+      "Pod Beaumont-Hamel",
+      "Pod Thiepval",
+      "Pod Montauban"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Na południowym odcinku i u Francuzów ostrzał lepiej zniszczył obronę."
+    },
+    {
+     "pytanie": "Jaka broń pojawia się 15 września?",
+     "odpowiedzi": [
+      "Miotacz ognia",
+      "Czołg",
+      "Okręt podwodny"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Z 49 przydzielonych maszyn na pozycje dociera 32."
+    },
+    {
+     "pytanie": "Kto zdobywa Pozières?",
+     "odpowiedzi": [
+      "Australijczycy",
+      "Belgowie",
+      "Amerykanie"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "W kilka tygodni tracą około 23 tys. ludzi."
+    },
+    {
+     "pytanie": "Kto przejmuje dowodzenie po Falkenhaynie?",
+     "odpowiedzi": [
+      "Moltke",
+      "Wilhelm II osobiście",
+      "Hindenburg i Ludendorff"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Decyzja zapada w Pszczynie pod koniec sierpnia."
+    }
+   ],
+   "en": {
+    "tytul": "Check yourself",
+    "pytania": [
+     {
+      "pytanie": "How many men do the British lose on 1 July 1916?",
+      "odpowiedzi": [
+       "57,470",
+       "5,700",
+       "157,000"
+      ],
+      "wyjasnienie": "Of these, 19,240 are killed."
+     },
+     {
+      "pytanie": "Where does the attack succeed on the first day?",
+      "odpowiedzi": [
+       "At Beaumont-Hamel",
+       "At Thiepval",
+       "At Montauban"
+      ],
+      "wyjasnienie": "On the southern sector and on the French sector the shelling destroyed more of the defences."
+     },
+     {
+      "pytanie": "Which weapon appears on 15 September?",
+      "odpowiedzi": [
+       "The flamethrower",
+       "The tank",
+       "The submarine"
+      ],
+      "wyjasnienie": "Of the 49 machines assigned, 32 reach their positions."
+     },
+     {
+      "pytanie": "Who takes Pozières?",
+      "odpowiedzi": [
+       "The Australians",
+       "The Belgians",
+       "The Americans"
+      ],
+      "wyjasnienie": "In a few weeks they lose about 23,000 men."
+     },
+     {
+      "pytanie": "Who takes over command after Falkenhayn?",
+      "odpowiedzi": [
+       "Moltke",
+       "Wilhelm II in person",
+       "Hindenburg and Ludendorff"
+      ],
+      "wyjasnienie": "The decision is made at Pless at the end of August."
+     }
+    ]
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "napisy",
+   "kalendarz": false,
+   "wazna": true,
+   "czas": 20
+  }
+ ],
+ "pytaniaOtwarte": [
+  "Dlaczego 1 lipca 1916 r. skończył się klęską na północy, a sukcesem na południu?",
+  "Czy bitwa nad Sommą miała sens? Podaj argument za i przeciw."
+ ],
+ "en": {
+  "tytul": "The Somme",
+  "slownik": [
+   "breakthrough, break | cutting through a line of defence so that more troops can pour through",
+   "mine, mines | here: an explosive charge laid in a tunnel under enemy trenches"
+  ],
+  "pytaniaOtwarte": [
+   "Why did 1 July 1916 end in disaster in the north and in success in the south?",
+   "Was there any point to the Battle of the Somme? Give one argument for and one against."
+  ],
+  "wlasne": {
+   "iw126-1-1": {
+    "nazwa": "The fighting for the craters at Saint-Éloi"
+   },
+   "iw126-1-2": {
+    "nazwa": "The German gas attack at Hulluch"
+   },
+   "iw126-1-3": {
+    "nazwa": "The German attack on Vimy Ridge"
+   },
+   "iw126-1-4": {
+    "nazwa": "The Canadians at the Battle of Mount Sorrel"
+   },
+   "iw126-1-5": {
+    "nazwa": "A week of shelling"
+   },
+   "iw126-1-7": {
+    "nazwa": "The first day of the Battle of the Somme"
+   },
+   "iw126-1-7a": {
+    "nazwa": "The mines at La Boisselle and Beaumont-Hamel"
+   },
+   "iw126-1-7b": {
+    "nazwa": "The Newfoundlanders at Beaumont-Hamel"
+   },
+   "iw126-1-7c": {
+    "nazwa": "The Ulster Division at Thiepval"
+   },
+   "iw126-1-7d": {
+    "nazwa": "Success at Montauban and on the French sector"
+   },
+   "iw126-1-6": {
+    "nazwa": "The Battle of the Somme"
+   },
+   "iw126-1-12": {
+    "nazwa": "German divisions and artillery → from Verdun to the Somme"
+   },
+   "iw126-1-8": {
+    "nazwa": "The Foreign Legion at Belloy-en-Santerre"
+   },
+   "iw126-1-9": {
+    "nazwa": "The fighting for Mametz Wood"
+   },
+   "iw126-1-11": {
+    "nazwa": "The night attack on Bazentin Ridge"
+   },
+   "iw126-1-10": {
+    "nazwa": "The fighting for Delville Wood and High Wood"
+   },
+   "iw126-1-13": {
+    "nazwa": "The Battle of Fromelles"
+   },
+   "iw126-1-14": {
+    "nazwa": "The Australians at Pozières and Mouquet Farm"
+   },
+   "iw126-1-15": {
+    "nazwa": "The film “The Battle of the Somme” in cinemas"
+   },
+   "iw126-1-16": {
+    "nazwa": "Hindenburg and Ludendorff take command"
+   },
+   "iw126-2-1": {
+    "nazwa": "The battles of Guillemont and Ginchy"
+   },
+   "iw126-2-2": {
+    "nazwa": "The French take Bouchavesnes"
+   },
+   "iw126-2-3": {
+    "nazwa": "The Battle of Flers–Courcelette"
+   },
+   "iw126-2-3a": {
+    "nazwa": "Tanks are used for the first time"
+   },
+   "iw126-2-4": {
+    "nazwa": "The Battle of Morval and the fall of Combles"
+   },
+   "iw126-2-5": {
+    "nazwa": "The British take Thiepval"
+   },
+   "iw126-2-7": {
+    "nazwa": "The Battle of Le Transloy"
+   },
+   "iw126-2-6": {
+    "nazwa": "The fighting for the Ancre Heights"
+   },
+   "iw126-2-8": {
+    "nazwa": "The Battle of the Ancre"
+   },
+   "iw126-2-9": {
+    "nazwa": "The cost of the battle and the memorial at Thiepval"
+   }
+  }
+ },
+ "materialy": [
+  {
+   "rodzaj": "portret",
+   "osoba": "herbert-onslow-plumer",
+   "tytul": "Herbert Plumer, dowódca brytyjskiej 2. Armii",
+   "szukaj": "Herbert Plumer",
+   "kroki": [
+    "iw126-1-1"
+   ],
+   "id": "m1",
+   "gotowe": "studio/kroniki/media/portret-os-herbert-onslow-plumer.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "julian-byng-1-wicehrabia-byng-of-vimy",
+   "tytul": "Julian Byng, dowódca Korpusu Kanadyjskiego",
+   "szukaj": "Julian Byng",
+   "kroki": [
+    "iw126-1-4"
+   ],
+   "id": "m2",
+   "gotowe": "studio/kroniki/media/portret-os-julian-byng-1-wicehrabia-byng-of-vimy.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "marie-emile-fayolle",
+   "tytul": "Émile Fayolle, dowódca francuskiej 6. Armii",
+   "szukaj": "Émile Fayolle",
+   "kroki": [
+    "iw126-1-5"
+   ],
+   "id": "m3",
+   "gotowe": "studio/kroniki/media/portret-os-marie-emile-fayolle.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "henry-rawlinson",
+   "tytul": "Henry Rawlinson, dowódca brytyjskiej 4. Armii",
+   "szukaj": "Henry Rawlinson",
+   "kroki": [
+    "iw126-1-7"
+   ],
+   "id": "m4",
+   "gotowe": "studio/kroniki/media/portret-os-henry-rawlinson.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "douglas-haig",
+   "tytul": "Douglas Haig, dowódca brytyjskich wojsk we Francji",
+   "szukaj": "Douglas Haig",
+   "kroki": [
+    "iw126-1-6"
+   ],
+   "id": "m5",
+   "gotowe": "studio/kroniki/media/portret-os-douglas-haig.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "erich-von-falkenhayn",
+   "tytul": "Erich von Falkenhayn, szef niemieckiego Sztabu Generalnego",
+   "szukaj": "Erich von Falkenhayn",
+   "kroki": [
+    "iw126-1-12"
+   ],
+   "id": "m6",
+   "gotowe": "studio/kroniki/media/portret-os-erich-von-falkenhayn.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "alan-seeger",
+   "tytul": "Alan Seeger, poeta i legionista",
+   "szukaj": "Alan Seeger",
+   "kroki": [
+    "iw126-1-8"
+   ],
+   "id": "m7",
+   "gotowe": "studio/kroniki/media/portret-os-alan-seeger.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "henry-horne-1st-baron-horne",
+   "tytul": "Henry Horne, dowódca brytyjskiego XV Korpusu",
+   "szukaj": "Henry Horne",
+   "kroki": [
+    "iw126-1-9"
+   ],
+   "id": "m8",
+   "gotowe": "studio/kroniki/media/portret-os-henry-horne-1st-baron-horne.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "richard-haking",
+   "tytul": "Richard Haking, brytyjski generał, autor planu",
+   "szukaj": "Richard Haking",
+   "kroki": [
+    "iw126-1-13"
+   ],
+   "id": "m9",
+   "gotowe": "studio/kroniki/media/portret-os-richard-haking.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "hubert-gough",
+   "tytul": "Hubert Gough, dowódca brytyjskiej Armii Rezerwowej",
+   "szukaj": "Hubert Gough",
+   "kroki": [
+    "iw126-1-14"
+   ],
+   "id": "m10",
+   "gotowe": "studio/kroniki/media/portret-os-hubert-gough.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "paul-von-hindenburg",
+   "tytul": "Paul von Hindenburg, szef niemieckiego Sztabu Generalnego",
+   "szukaj": "Paul von Hindenburg",
+   "kroki": [
+    "iw126-1-16"
+   ],
+   "id": "m11",
+   "gotowe": "studio/kroniki/media/portret-os-paul-von-hindenburg.jpg"
+  }
+ ]
+}

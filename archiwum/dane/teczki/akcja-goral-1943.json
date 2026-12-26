@@ -1,0 +1,500 @@
+{
+  "id": "akcja-goral-1943",
+  "tytul": "Akcja „Góral”",
+  "podtytul": "Armia Krajowa zabiera Niemcom ponad 100 milionów złotych w dwie i pół minuty",
+  "data": "12 sierpnia 1943",
+  "miejsce": "Ulica Senatorska, Warszawa",
+  "minuty": 8,
+  "obraz": {
+    "plik": "senatorska.jpg",
+    "alt": "Ulica Senatorska w Warszawie na przedwojennym zdjęciu",
+    "podpis": "Ulica Senatorska przed wojną, ale inny odcinek niż miejsce napadu.{16}"
+  },
+  "wstep": [
+    "Warszawa, 12 sierpnia 1943 roku, po jedenastej. Ciężarówka z pieniędzmi okupacyjnego banku wjeżdża w ulicę Senatorską. Pod koła wytacza się wózek ze skrzynkami.{8}{9}{11}{13}",
+    "Dwie i pół minuty później ciężarówka odjeżdża z ludźmi z Armii Krajowej.{7}{8}{11} Wiozą ponad 100 milionów złotych.{7}{9}{11}{12}{13}{14}"
+  ],
+  "przebieg": {
+    "tytul": "Plan i napad",
+    "plansze": [
+      {
+        "id": "miasto",
+        "tytul": "Śródmieście i Wola",
+        "opis": "Schematyczna mapa Warszawy z zaznaczonym bankiem przy Bielańskiej, ulicą Senatorską i kryjówką na Woli",
+        "uwaga": "Trasy pokazano poglądowo. Położenie kryjówki jest przybliżone.",
+        "obszar": [
+          20.93,
+          52.215,
+          21.05,
+          52.262
+        ],
+        "rok": 1943,
+        "kraj": 260,
+        "rzekiDo": 12,
+        "rzekiGlowne": [
+          "Wisła",
+          "Vistula"
+        ],
+        "trasy": [
+          {
+            "id": "konwoj",
+            "pogladowa": true,
+            "punkty": [
+              [
+                52.2456,
+                21.0035
+              ],
+              [
+                52.2437,
+                21.0085
+              ],
+              [
+                52.2469,
+                21.0118
+              ]
+            ]
+          },
+          {
+            "id": "ucieczka",
+            "pogladowa": true,
+            "punkty": [
+              [
+                52.2469,
+                21.0118
+              ],
+              [
+                52.2455,
+                20.985
+              ],
+              [
+                52.232,
+                20.951
+              ]
+            ]
+          }
+        ],
+        "punkty": [
+          {
+            "nazwa": "Bank Emisyjny",
+            "lat": 52.2456,
+            "lng": 21.0035,
+            "podpis": "dol"
+          },
+          {
+            "nazwa": "Senatorska",
+            "lat": 52.2469,
+            "lng": 21.0118,
+            "podpis": "prawo",
+            "cel": true
+          },
+          {
+            "nazwa": "Szklarnia na Woli",
+            "lat": 52.232,
+            "lng": 20.951,
+            "podpis": "dol"
+          }
+        ]
+      },
+      {
+        "id": "trasy",
+        "tytul": "Trzy trasy konwoju",
+        "opis": "Lista trzech tras: most Poniatowskiego w remoncie, Miodowa zamknięta przez AK, Senatorska z zasadzką",
+        "uwaga": "Według serwisów dzieje.pl i Onet.{5}{9}",
+        "schemat": [
+          {
+            "nazwa": "Trasa 1",
+            "opis": "most Poniatowskiego w remoncie"
+          },
+          {
+            "nazwa": "Trasa 2",
+            "opis": "Miodowa, fałszywe roboty drogowe"
+          },
+          {
+            "nazwa": "Trasa 3",
+            "opis": "Senatorska, zasadzka",
+            "cel": true
+          }
+        ]
+      }
+    ],
+    "kroki": [
+      {
+        "kiedy": "Wiosna 1942",
+        "tytul": "Brakuje pieniędzy",
+        "plansza": "miasto",
+        "punkty": [
+          "Bank Emisyjny"
+        ],
+        "tekst": [
+          "Armii Krajowej kończą się pieniądze na broń i działanie. Zrzuty z Londynu nie wystarczają.{7}{8}{13}{14}",
+          "Generał Stefan Rowecki „Grot” i Emil Kumor „Krzyś” wybierają cel: konwój Banku Emisyjnego.{7}{9}{13} „Trzeba będzie im te pieniądze zabrać”, miał powiedzieć Kumor o Niemcach. Cytuje go Onet.{5}",
+          "Histmag przypomina, że to stara metoda. W 1908 roku Józef Piłsudski z towarzyszami obrabował rosyjski pociąg pocztowy.{11}",
+          "Kryptonim „Góral” to potoczna nazwa banknotu 500 zł, bo był na nim portret górala.{7}{11}{13}{14}"
+        ]
+      },
+      {
+        "kiedy": "1942",
+        "tytul": "Odrzucone plany",
+        "plansza": "miasto",
+        "punkty": [
+          "Bank Emisyjny"
+        ],
+        "tekst": [
+          "Przygotowania potrwają czternaście miesięcy.{5}{6}{14} Najpierw padają inne pomysły: włamać się do skarbca albo napaść na pociąg do Krakowa. Oba są zbyt ryzykowne, pisze Onet.{5}",
+          "Ktoś proponuje dosypać eskorcie środek nasenny do posiłków, podaje PAP. To też odpada.{8} Zostaje uderzenie na ulicy, gdy pieniądze jadą z banku przy Bielańskiej na Dworzec Wschodni.{5}{6}{14}"
+        ]
+      },
+      {
+        "kiedy": "1942–1943",
+        "tytul": "Ludzie w środku",
+        "plansza": "miasto",
+        "punkty": [
+          "Bank Emisyjny"
+        ],
+        "tekst": [
+          "Dwaj bankowcy, Ferdynand Żyła i Jan Wołoszyn, przekazują, kiedy pojadą pieniądze.{9}{11}{13} Miliony jeżdżą zwykłą ciężarówką zakładu oczyszczania miasta.{4}{5}{9} Nie jest opancerzona. Pilnuje jej od czterech do sześciu policjantów z pistoletami maszynowymi, a od początku 1943 roku także drugi samochód, podaje PAP.{8}",
+          "Jest jeszcze jeden kłopot. Niemcy znają numery nowych banknotów i mogliby je unieważnić. Dlatego ludzie AK w banku miesiącami mieszają serie, piszą PAP i Wirtualna Polska.{6}{8}"
+        ]
+      },
+      {
+        "kiedy": "5 czerwca 1943",
+        "tytul": "Aresztowania na ślubie",
+        "plansza": "miasto",
+        "punkty": [
+          "Senatorska"
+        ],
+        "tekst": [
+          "Napad ma wykonać oddział „Osa”, od wiosny „Kosa 30”. To doświadczeni dywersanci, pisze dzieje.pl.{5}{9}",
+          "Gestapo aresztuje jednak prawie cały oddział na ślubie kolegi.{8}{9}{11}{13} Dzieje się to 5 czerwca w kościele świętego Aleksandra. Wpada około 25 ludzi.{4}{5}{8}",
+          "Jerzy Kleczkowski „Jurek”, który planował napad, spóźnia się na ślub. To go ratuje, podaje PAP.{8}",
+          "Pod koniec miesiąca Niemcy łapią też generała Roweckiego. Jego następca, Tadeusz Komorowski „Bór”, nie odwołuje akcji.{4}{5}{6}{9} Zadanie przejmuje grupa porucznika Romana Kiźnego „Poli”.{7}{8}{11}{14} Jego ludzie należą do jednego z najstarszych oddziałów Kedywu, czyli dywersji AK. Pisze o tym „Polska Zbrojna”.{4} Całość nadzoruje major Jan Kiwerski „Dyrektor”, podaje to samo pismo.{4}"
+        ]
+      },
+      {
+        "kiedy": "Lipiec 1943",
+        "tytul": "Trzy trasy",
+        "plansza": "trasy",
+        "tekst": [
+          "Konwój ma do wyboru trzy trasy. Pierwsza odpada sama, bo most Poniatowskiego jest w remoncie.{5}{8}{9}",
+          "Drugą, przez Miodową, AK zamknie sama. Zostanie Senatorska, wąska i brukowana.{5}{8}{9}{14}",
+          "Osłonę dają patrole młodych żołnierzy z Grup Szturmowych. Dowodzi nimi Sławomir Bittner „Maciek”, podaje Onet. Pod koniec lipca wszystko jest gotowe.{5}"
+        ]
+      },
+      {
+        "kiedy": "5 sierpnia 1943",
+        "tytul": "Pierwsza próba",
+        "plansza": "miasto",
+        "punkty": [
+          "Bank Emisyjny",
+          "Senatorska"
+        ],
+        "tekst": [
+          "Wszyscy są na stanowiskach, a niemieckie kable telefoniczne przecięte.{4}{8}{14} Nic z tego. Na miejsce nie dociera grupa z pistoletami maszynowymi.{8}{11}{14}",
+          "Konwój przejeżdża spokojnie. Wiózł około 50 milionów złotych, ustalono później. Podaje to Onet.{5} Kolejny konwój ma jechać za tydzień, 12 sierpnia.{4}{5}{8}{9}{11} Pieniędzy będzie dwa razy więcej, zaznacza dzieje.pl.{9}"
+        ]
+      },
+      {
+        "kiedy": "12 sierpnia, rano",
+        "tytul": "„Ciocia wyjechała”",
+        "plansza": "miasto",
+        "punkty": [
+          "Bank Emisyjny",
+          "Senatorska"
+        ],
+        "tekst": [
+          "Dzień wcześniej Jan Wołoszyn uprzedza, że eskorta szykuje się do przewozu dużej sumy, podaje „Polska Zbrojna”.{4}",
+          "Rano na Senatorskiej czeka 43 żołnierzy i dwie łączniczki, piszą „Polska Zbrojna” i PAP.{4}{8}",
+          "W konspiracyjnym lokalu dzwoni telefon. Człowiek z banku mówi tylko dwa słowa: „ciocia wyjechała”. Pieniądze są w drodze.{4}{5}{11}"
+        ]
+      },
+      {
+        "kiedy": "12 sierpnia, 11.17",
+        "tytul": "Dwie i pół minuty",
+        "plansza": "miasto",
+        "trasy": [
+          "konwoj"
+        ],
+        "punkty": [
+          "Bank Emisyjny",
+          "Senatorska"
+        ],
+        "tekst": [
+          "Na Miodowej stoją fałszywe barierki, więc konwój musi jechać prosto, w Senatorską.{8}{9}{11}{13} Ludzie, którzy je ustawili, są przebrani za robotników drogowych.{4}{8}{11}",
+          "Tam drogę blokują ciężarówka i wózek.{8}{9}{11}{14} Ciężarówka AK to ford, zwany „kitajcem”. Na jego skrzyni czekają strzelcy, opisują Onet i Histmag.{5}{11}",
+          "Wózek pcha Zbigniew Skoworotko „Jarko”.{5}{8}{9} „Pola” strzela w dach ciężarówki. To sygnał, piszą „Polska Zbrojna” i Onet.{4}{5}",
+          "Zaczyna się strzelanina. Giną Niemcy z eskorty, ale też trzej polscy pracownicy banku.{8}{11}{12}{14} Ginie też oficer Wehrmachtu, który próbuje się wtrącić.{1}{8}{14} Czterech innych pracowników banku jest rannych, podaje Onet.{5}",
+          "Andrzej Żupański, który strzelał do eskorty, wspominał, że jego koledzy opanowali skrzynię i wyrzucali policjantów na ulicę. Jego relację przytacza dzieje.pl.{9}"
+        ]
+      },
+      {
+        "kiedy": "12 sierpnia, południe",
+        "tytul": "Worki w szklarni",
+        "plansza": "miasto",
+        "trasy": [
+          "ucieczka"
+        ],
+        "punkty": [
+          "Senatorska",
+          "Szklarnia na Woli"
+        ],
+        "tekst": [
+          "Za kierownicą zdobytej ciężarówki siada Stanisław Matych „Mila”, podają dzieje.pl i Onet.{5}{9} Niemiecka policja przyjeżdża za późno, podaje PAP.{8}",
+          "Zdobyta ciężarówka jedzie na Wolę. Worki trafiają do dołu w gospodarstwie ogrodnika.{8}{9}{11}{14} To Bronisław Ruchowski „Bratek” z ulicy Sowińskiego. Worki przysypuje ziemniakami, piszą dzieje.pl i Onet.{5}{9} Według Wirtualnej Polski dół zamaskowano sadzonkami.{6}",
+          "Pustą ciężarówkę ktoś porzuca na uboczu. Okoliczni mieszkańcy rozkradają ją na części, podaje PAP.{8}"
+        ]
+      },
+      {
+        "kiedy": "Sierpień 1943",
+        "tytul": "Liczenie",
+        "plansza": "miasto",
+        "punkty": [
+          "Szklarnia na Woli",
+          "Bank Emisyjny"
+        ],
+        "tekst": [
+          "Potem banknoty jadą do tajnego lokalu przy ulicy Śliskiej.{5}{6}{8} PAP i Wirtualna Polska piszą, że ukryto je w skrzynkach po warzywach.{6}{8}{9} Wirtualna Polska dodaje kosze z pomidorami.{6}",
+          "Banknoty pochodzą z kilku różnych emisji, zaznacza „Polska Zbrojna”. Niemcy nie mogą więc po prostu unieważnić jednej serii.{4}{6}",
+          "W workach jest też 80 kilogramów niemieckich monet, wylicza PAP.{8}",
+          "Emil Kumor stwierdza, że brakuje półtora miliona złotych. Sprawą zajmuje się podziemny sąd, ale winnego nie znajduje i umarza śledztwo, opisuje Onet.{5}"
+        ]
+      },
+      {
+        "kiedy": "Po akcji",
+        "tytul": "Nagroda i żarty",
+        "plansza": "miasto",
+        "punkty": [
+          "Senatorska"
+        ],
+        "tekst": [
+          "Z Krakowa przyjeżdża specjalna ekipa gestapo, podaje PAP.{8} Najpierw jest milion złotych nagrody za sprawców.{4}{5}{11} Potem Niemcy obiecują pięć milionów za odzyskanie pieniędzy.{10}{11}{12}{13} Nikt się nie zgłasza, podaje dzieje.pl.{9}",
+          "Podziemie dokleja swoje kartki: 10 milionów dla tego, kto wskaże następny transport.{8}{11}{12}",
+          "Gestapo dostaje też donos od świadka, który mieszka pod adresem plac Zamkowy 1. To kolumna króla Zygmunta.{8}{11}{13}{14} Bezradność Niemców staje się w Warszawie tematem żartów, pisze E-kartka z Warszawy.{14}"
+        ]
+      },
+      {
+        "kiedy": "Jesień 1943",
+        "tytul": "Bez odwetu",
+        "plansza": "miasto",
+        "punkty": [
+          "Senatorska"
+        ],
+        "tekst": [
+          "Tym razem Niemcy nie mszczą się na mieszkańcach.{5}{11}{14} Za to konwoje z pieniędzmi jeżdżą odtąd w asyście wozów pancernych, pisze „Polska Zbrojna”.{4}",
+          "Sprawców i pieniędzy nigdy nie znajdują.{8}{10}{12}{14}",
+          "Zdobyte miliony idą na broń i dalsze akcje, podaje PAP.{8}"
+        ]
+      }
+    ]
+  },
+  "liczby": {
+    "tytul": "Ile zdobyto, ilu zginęło",
+    "wstep": [
+      "Kwota waha się w źródłach od 105 do prawie 110 milionów złotych. Na czarnym rynku był to około milion dolarów.{8}{11}{14}{15}",
+      "Onet podaje dokładniejszy rachunek: 98,5 miliona w okupacyjnych złotych, a reszta w markach.{5}",
+      "Gestapo liczyło własne straty na dziewięciu zabitych i sześciu rannych, podaje „Polska Zbrojna”.{4}"
+    ],
+    "poWykresie": [],
+    "tabela": {
+      "tytul": "Zabici Niemcy",
+      "naglowki": [
+        "Źródło",
+        "Liczba"
+      ],
+      "wiersze": [
+        [
+          "IPN",
+          "6{7}"
+        ],
+        [
+          "Muzeum Armii Krajowej",
+          "od 6 do 9{12}"
+        ],
+        [
+          "PAP, historyk IPN",
+          "9{8}"
+        ]
+      ],
+      "uwaga": "Większe liczby biorą się stąd, że oprócz sześciu ludzi z eskorty zginęli też dwaj policjanci i przypadkowy oficer.{1}{2}{14}"
+    }
+  },
+  "ludzie": {
+    "tytul": "Ludzie",
+    "wstep": "",
+    "osoby": [
+      {
+        "imie": "Roman Kiźny „Pola”",
+        "kto": "porucznik, dowódca akcji",
+        "tekst": "Jego grupa zastąpiła rozbity oddział i po dwóch miesiącach wykonała napad.{7}{8}{11}"
+      },
+      {
+        "imie": "Jerzy Kleczkowski „Jurek”",
+        "kto": "zastępca dowódcy",
+        "tekst": "Rozpoznał trasę i opracował plan, podaje PAP. Po aresztowaniach został zastępcą „Poli”. Onet pisze, że formalnie dowodził „Pola”, a faktycznie „Jurek”.{5}{8}"
+      },
+      {
+        "imie": "Emil Kumor „Krzyś”",
+        "kto": "pomysłodawca, kapitan AK",
+        "tekst": "Na co dzień kierował komórką AK, która zajmowała się dokumentami i legalizacją, podaje „Polska Zbrojna”.{4} PAP pisze, że to on zaproponował, by wziąć pieniądze z banku.{8}"
+      },
+      {
+        "imie": "Andrzej Żupański „Andrzej”",
+        "kto": "strzelec z pistoletem maszynowym",
+        "tekst": "Razem ze Stanisławem Zołocińskim „Domanem” ostrzelał eskortę. Po latach opowiedział, jak wyglądała strzelanina.{9}{11}"
+      },
+      {
+        "imie": "Ferdynand Żyła i Jan Wołoszyn",
+        "kto": "bankowcy, „Michał I” i „Michał II”",
+        "tekst": "Uprzedzali o transportach z wnętrza banku.{9}{11}{13}"
+      },
+      {
+        "imie": "Urszula Katarzyńska „Ula”",
+        "kto": "łączniczka",
+        "tekst": "Przecinała niemieckie kable telefoniczne. 12 sierpnia leżała z gorączką i nie mogła wziąć udziału, pisze Onet.{5}"
+      },
+      {
+        "imie": "Bronisław Ruchowski „Bratek”",
+        "kto": "ogrodnik z Woli",
+        "tekst": "Ukrył miliony we własnej szklarni. Opowiedział o tym publicznie w 1972 roku, podaje dzieje.pl.{9}"
+      },
+      {
+        "imie": "Trzej pracownicy banku",
+        "kto": "Polacy, którzy jechali z konwojem",
+        "tekst": "Zginęli podczas napadu.{8}{11}{12}{14} Nazywali się Tadeusz Buczek, Mieczysław Wachniewski i Władysław Perzanowski. Onet zapisuje to ostatnie nazwisko „Pyżanowski”, a resztę podaje tak samo jak PAP.{5}{8}"
+      }
+    ]
+  },
+  "ocena": {
+    "tytul": "Co wiemy na pewno, a co jest sporne",
+    "pewne": [
+      "Konwój Banku Emisyjnego zatrzymano na Senatorskiej 12 sierpnia 1943 roku.{7}{9}{13}{14}",
+      "Zginęli także polscy pracownicy banku.{8}{11}{12}{14}",
+      "Niemcy nie znaleźli sprawców ani pieniędzy.{8}{10}{12}{14}"
+    ],
+    "sporne": [
+      {
+        "pytanie": "Ile było pieniędzy?",
+        "odpowiedz": "IPN podaje ponad 105 milionów, dzieje.pl 106 milionów, a Muzeum Armii Krajowej blisko 110 milionów.{4}{5}{7}{9}{12}"
+      },
+      {
+        "pytanie": "Dlaczego nie było odwetu?",
+        "odpowiedz": "Zwykle Niemcy za takie akcje mścili się na mieszkańcach. Tym razem mogli uznać napad za zwykły rabunek, bo zginęli Polacy.{9}{12}{14}"
+      },
+      {
+        "pytanie": "Ile trwały przygotowania?",
+        "odpowiedz": "Onet, Wirtualna Polska i E-kartka z Warszawy piszą o czternastu miesiącach.{5}{6}{14} Dzieje.pl podaje blisko rok.{9}"
+      },
+      {
+        "pytanie": "O której to było?",
+        "odpowiedz": "PAP i Onet podają 11.17, „Polska Zbrojna” 10.47, a E-kartka z Warszawy pisze „krótko po dziesiątej”.{4}{5}{8}{14}"
+      },
+      {
+        "pytanie": "Ile samochodów jechało w konwoju?",
+        "odpowiedz": "Onet i PAP piszą o ciężarówce i jednym aucie osobowym, a „Polska Zbrojna” o ciężarówce i dwóch autach.{4}{5}{8}"
+      },
+      {
+        "pytanie": "Jak brzmiało hasło?",
+        "odpowiedz": "„Polska Zbrojna” podaje „ciocia wyjechała”, a Histmag „ciocia zajechała”.{4}{11}"
+      },
+      {
+        "pytanie": "Czy ktoś z AK został ranny?",
+        "odpowiedz": "„Polska Zbrojna” pisze, że obyło się bez strat. Onet i E-kartka z Warszawy podają dwóch rannych.{4}{5}{14}"
+      }
+    ]
+  },
+  "dzis": {
+    "tytul": "Dziś",
+    "tekst": [
+      "„Góral” uchodzi za jedną z najlepszych akcji polskiego podziemia. IPN wydał o nim komiks i film animowany.{3}{7}{8}",
+      "Przypomina o niej tablica pamiątkowa Światowego Związku Żołnierzy Armii Krajowej.{3}"
+    ]
+  },
+  "mapa": {
+    "adres": "../mapa-historyczna/index.html?rok=1943&widok=52.2469,21.0118,6&obiekt=teczka-akcja-goral-1943",
+    "tekst": "Pokaż na mapie"
+  },
+  "zrodla": {
+    "wstep": "Opisy opierają się na wspomnieniach uczestników i pracach historyków. Szczegóły, na przykład godziny i liczba zabitych, różnią się między źródłami.",
+    "lista": [
+      {
+        "opis": "„12 sierpnia 1943 roku miała miejsce akcja »Góral«”, Historykon.pl.",
+        "link": "https://historykon.pl/12-sierpnia-1943-roku-miala-miejsce-akcja-goral/",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„Brawurowa akcja »Góral«”, CiekawostkiHistoryczne.pl, 2021.",
+        "link": "https://ciekawostkihistoryczne.pl/2021/12/19/brawurowa-akcja-goral/",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "Tablica pamiątkowa nr 293, Światowy Związek Żołnierzy Armii Krajowej.",
+        "link": "http://armiakrajowa.home.pl/szzak/tabliczki/293.html",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„150 sekund profesjonalizmu”, „Polska Zbrojna”.",
+        "link": "http://polska-zbrojna.pl/home/articleinmagazineshow/20131?t=150-sekund-profesjonalizmu-",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„Akcja »Góral« zasiliła kasę Armii Krajowej”, Onet, „Wokół Ponurego”.",
+        "link": "https://www.onet.pl/informacje/wokol-ponurego/akcja-goral-zasilila-kase-armii-krajowej-zdobyto-okolo-110-mln-zl/0fpwk5s,0666d3f1",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„Wielki skok polskiego podziemia. Co zrobili z milionami?”, Wirtualna Polska.",
+        "link": "https://informacje.wp.pl/wiadomosci/wielki-skok-polskiego-podziemia-co-zrobili-z-milionami-7346036826438112a",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„Akcja »Góral«”, Instytut Pamięci Narodowej.",
+        "link": "https://ipn.gov.pl/pl/historia-z-ipn/227469,Akcja-Goral.pdf",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„80 lat temu AK przeprowadziła akcję »Góral«”, PAP, dzieje.pl, 2023.",
+        "link": "https://dzieje.pl/wiadomosci/80-lat-temu-ak-przeprowadzila-akcje-goral",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„75 lat temu oddział AK »Osa-Kosa« przeprowadził słynny napad na warszawski Bank Emisyjny”, dzieje.pl, 2018. Z relacją A. Żupańskiego.",
+        "link": "https://dzieje.pl/node/94366",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "Artykuł o cichociemnym z wypowiedzią M. Gruszczyńskiego, dzieje.pl.",
+        "link": "https://dzieje.pl/node/145743",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„Akcja »Góral«: napad na bank w imieniu Polski Podziemnej”, Histmag.org. Korzysta z prac T. Strzembosza i S. Kopfa.",
+        "link": "https://histmag.org/Akcja-Goral-napad-na-bank-w-imieniu-Polski-Podziemnej-6956",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„Akcja Góral”, kalendarium Muzeum Armii Krajowej w Krakowie.",
+        "link": "https://muzeum-ak.pl/kalendarium-ak-wpis/akcja-goral/90/",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„Jak ukraść Niemcom 100 milionów. Akcja »Góral«”, „Do Rzeczy Historia”.",
+        "link": "https://historia.dorzeczy.pl/druga-wojna-swiatowa/927637/jak-ukrasc-niemcom-100-milionow-akcja-goral.html",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„Akcja Góral”, e-kartka z Warszawy.",
+        "link": "https://ekartkazwarszawy.pl/kartka/akcja-goral/",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "G. Cygonik, „2,5 minuty – historia operacji »Góral«”, „Rzeczpospolita”, 2026 (część dostępna bez opłat).",
+        "link": "https://historia.rp.pl/historia-polski/art44371141-2-5-minuty-historia-operacji-goral",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "A. Jeżewski, „Warszawa na starej fotografii”, 1960, Wikimedia Commons, domena publiczna.",
+        "link": "https://commons.wikimedia.org/wiki/File:Ulica_Senatorska_w_kierunku_placu_Teatralnego_przed_1939.jpg",
+        "jezyk": ""
+      }
+    ]
+  }
+}

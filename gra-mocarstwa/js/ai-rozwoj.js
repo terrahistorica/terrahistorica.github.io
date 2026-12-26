@@ -11,11 +11,15 @@
     // rozwoj = część wolnych pieniędzy na inwestycje, które zwracają się w mniej niż: [tury, część]…; najdluzej = dłuższych zwrotów nie bierze;
     // krokow = najwyżej tyle inwestycji na turę; wojsko / wplywy = część dochodu odkładana na turę (wojna: wojskoWojna); atak = chęć do wojen z planem i nacisku na lidera;
     // tech = [co tyle tur chce poziom technologii wojska wyżej, najwyżej]
-    latwy:  { rozwoj: [[4, 0.5], [8, 0.35], [14, 0.2]], najdluzej: 14, krokow: 4, wojsko: 0.08, wojskoWojna: 0.35, wplywy: 0.16, atak: 0, tech: [10, 4] },
-    sredni: { rozwoj: [[4, 0.75], [8, 0.6], [14, 0.4]], najdluzej: 18, krokow: 9, wojsko: 0.14, wojskoWojna: 0.45, wplywy: 0.24, atak: 0.5, tech: [7, 8] },
-    trudny: { rozwoj: [[4, 0.85], [8, 0.7], [14, 0.5]], najdluzej: 22, krokow: 14, wojsko: 0.18, wojskoWojna: 0.5, wplywy: 0.28, atak: 1, tech: [5, 10] },
-    rezerwa: 8, rezerwaWojna: 30, wojskoOd: 5, wplywyOd: 2
+    latwy:  { rozwoj: [[4, 0.5], [8, 0.35], [14, 0.2]], najdluzej: 14, krokow: 4, wojsko: 0.1, wojskoWojna: 0.35, wplywy: 0.08, atak: 0, tech: [10, 4] },
+    sredni: { rozwoj: [[4, 0.75], [8, 0.6], [14, 0.4]], najdluzej: 18, krokow: 9, wojsko: 0.2, wojskoWojna: 0.5, wplywy: 0.11, atak: 0.5, tech: [7, 8] },
+    trudny: { rozwoj: [[4, 0.85], [8, 0.7], [14, 0.5]], najdluzej: 22, krokow: 14, wojsko: 0.26, wojskoWojna: 0.55, wplywy: 0.13, atak: 1, tech: [5, 10] },
+    rezerwa: 8, rezerwaWojna: 30, wojskoOd: 4, wplywyOd: 2,
+    skarbiec: 0.5,                         // tyle podatków jednej tury zostaje w skarbcu (decyzja użytkownika), resztę komputer inwestuje
+    poziom: 4, doPoziomu: 0.6,             // ważne budynki idą najpierw do tego poziomu: ich zwrot liczy się jak krótszy
+    ekspansja: 0.5, ekspansjaWojna: 0.2    // część podatków tury na ekspansję (dostępna reszta skarbca ją ogranicza)
   };
+  AI.skarbiec = (stan, n) => K.skarbiec * M.podatki(stan, n).netto;
   AI.styl = stan => K[stan.poziom] || K.sredni;
   // średnia siła wojska mocarstw (raz na turę): kto ma wyraźnie więcej, szuka okazji; kto wyraźnie mniej, sam jest okazją
   const sily = new WeakMap();
@@ -48,7 +52,7 @@
       if (o.typ === 'kopalnia' || o.typ === 'szyb') z += (o.typ === 'szyb' ? M.wydobycieSzybu(o.s) : M.SUROWCE[o.s].wydobycie) * M.mnoznikZloza(stan, n, o.s) * d * M.SUROWCE[o.s].cena * ((zuz[o.s] || 0) > 0 ? przem : 0.45);
       if (o.typ === 'recykling') z += 6 * d * przem;
       if (o.typ === 'uczelnia' || o.typ === 'centrum') z += p.brutto * 0.004 * d;
-      if (z > 0) dodaj('rozbuduj', M.kosztRozbudowy(stan, n, i), z, () => M.akcja(stan, n, { typ: 'rozbuduj', i }));
+      if (z > 0) dodaj('rozbuduj', M.kosztRozbudowy(stan, n, i), z / (poz < K.poziom ? K.doPoziomu : 1), () => M.akcja(stan, n, { typ: 'rozbuduj', i }));
     });
     // nowe firmy i warsztaty: potrzebne wolne ręce i miejsce w mieście; brak rąk – najpierw ludzie (zwrot liczony razem z firmą)
     const rynek = M.rynekPracy(stan, n), miasta = M.miasta(stan, n).filter(x => !x.wl && !x.okr), stany = miasta.map(x => ({ x, z: M.zatrudnienie(stan, x) }));
@@ -100,9 +104,9 @@
   // plan na początku tury; zapisuje N.plan = { r, wojsko, wplywy } – pieniądze odłożone na później
   AI.plan = function (stan, n, N) {
     if (!M.mocarstwo(stan, n) || !N.zyje) return;
-    const S = AI.styl(stan), wrogowie = M.wrogowie(stan, n), wojna = wrogowie.length > 0, p = M.podatki(stan, n), doch = p.netto + p.dostaje + p.inne, rez = rezerwa(stan, n, wojna), zuz = M.zuzycie(stan, n).razem;
+    const S = AI.styl(stan), wrogowie = M.wrogowie(stan, n), wojna = wrogowie.length > 0, p = M.podatki(stan, n), doch = p.netto + p.dostaje + p.inne, rez = Math.max(rezerwa(stan, n, wojna), AI.skarbiec(stan, n)), zuz = M.zuzycie(stan, n).razem;
     const grozi = !wojna && M.sasiedniNarody(stan, n).some(x => stan.narody[x].zyje && M.relacja(stan, n, x) < -35 && M.silaWojska(stan, x) > M.silaWojska(stan, n) * 0.9);
-    const zbierane = N.plan && N.plan.reszta && stan.runda - N.plan.r <= 2 ? N.plan.reszta : 0, wojsko = stan.runda < K.wojskoOd && !wojna ? 0 : Math.min(zbierane, doch) + doch * (wojna ? S.wojskoWojna : grozi ? (S.wojsko + S.wojskoWojna) / 2 : S.wojsko), wplywy = stan.runda < K.wplywyOd ? 0 : doch * S.wplywy * (wojna ? 0.5 : 1);
+    const zbierane = N.plan && N.plan.reszta && stan.runda - N.plan.r <= 2 ? N.plan.reszta : 0, wojsko = stan.runda < K.wojskoOd && !wojna ? 0 : Math.min(zbierane, doch) + doch * Math.min(0.6, (wojna ? S.wojskoWojna : grozi ? (S.wojsko + S.wojskoWojna) / 2 : S.wojsko) * (!wojna && AI.wyscigZbrojen ? AI.wyscigZbrojen(stan, n) : 1)), wplywy = stan.runda < K.wplywyOd ? 0 : doch * S.wplywy * (wojna ? 0.5 : 1);
     const odloz = Math.min(wojsko + wplywy, Math.max(0, N.skarb - rez) * 0.6);
     N.plan = { r: stan.runda, wojsko: wojsko + wplywy > 0 ? odloz * wojsko / (wojsko + wplywy) : 0, wplywy: wojsko + wplywy > 0 ? odloz * wplywy / (wojsko + wplywy) : 0 };
     const wolne = Math.max(0, N.skarb - rez - odloz); let wydane = 0, brak = {};
@@ -123,7 +127,7 @@
     // surowce na rozbudowę w następnych turach: zamawia je jak inne potrzeby (kontrakty)
     if (wolne > wydane || Object.keys(brak).length) for (const x of AI.inwestycjeDoWyboru(stan, n).filter(x => x.zwrot < 8).slice(0, 5)) for (const [s, q] of Object.entries(x.sur)) if (!(brak[s] > 12)) brak[s] = (brak[s] || 0) + q;
     if (naBron.zelazo) brak.zelazo = (brak.zelazo || 0) + naBron.zelazo;
-    for (const s in brak) { brak[s] = Math.min(14, Math.ceil(brak[s] + (zuz[s] || 0) * 2 - N.sur[s])); if (!(brak[s] > 0)) delete brak[s]; }
+    for (const s in brak) { brak[s] = Math.min(N.skarb > 1.5 * AI.skarbiec(stan, n) ? 30 : 14, Math.ceil(brak[s] + (zuz[s] || 0) * 2 - N.sur[s])); if (!(brak[s] > 0)) delete brak[s]; }
     if (Object.keys(brak).length) N.brakRozwoju = { r: stan.runda, sur: brak };
   };
   // ile z odłożonych pieniędzy zostało na dany cel w tej turze

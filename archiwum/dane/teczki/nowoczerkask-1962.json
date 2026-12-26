@@ -1,0 +1,315 @@
+{
+  "id": "nowoczerkask-1962",
+  "tytul": "Nowoczerkask",
+  "podtytul": "Robotnicy szli z portretem Lenina. Wojsko otworzyło ogień",
+  "data": "1–3 czerwca 1962",
+  "miejsce": "Nowoczerkask koło Rostowa nad Donem, ZSRR",
+  "minuty": 3,
+  "ostrzezenie": "Teczka opisuje strzelanie do demonstrantów.",
+  "obraz": {
+    "plik": "fabryka.jpg",
+    "alt": "Budynek fabryki lokomotyw w Nowoczerkasku",
+    "podpis": "Fabryka lokomotyw w Nowoczerkasku. Zdjęcie współczesne.{14}"
+  },
+  "wstep": [
+    "Nowoczerkask, 2 czerwca 1962 roku, południe. Przed siedzibą władz miasta stoją tysiące ludzi z czerwonymi flagami i portretami Lenina.{8}{10}{12} Chcą tańszego mięsa i wyższych płac.{7}{9}{12}",
+    "Żołnierze strzelają. Ginie co najmniej dwadzieścia kilka osób.{8}{12}{13} Władze ukrywają tę zbrodnię aż do czasów pierestrojki.{5}{12}{13}"
+  ],
+  "przebieg": {
+    "tytul": "Trzy dni",
+    "plansze": [
+      {
+        "id": "don",
+        "tytul": "Nowoczerkask nad Donem",
+        "opis": "Mapa południa europejskiej części ZSRR z zaznaczonym Nowoczerkaskiem, Rostowem nad Donem i Moskwą",
+        "uwaga": "Granice z końca 1962 r.",
+        "obszar": [
+          32,
+          44.5,
+          46,
+          56.8
+        ],
+        "rok": 1962,
+        "kraj": 365,
+        "rzekiDo": 8,
+        "rzekiGlowne": [
+          "Don"
+        ],
+        "trasy": [
+          {
+            "id": "kreml",
+            "pogladowa": true,
+            "punkty": [
+              [
+                55.75,
+                37.62
+              ],
+              [
+                47.42,
+                40.09
+              ]
+            ]
+          }
+        ],
+        "punkty": [
+          {
+            "nazwa": "Nowoczerkask",
+            "lat": 47.42,
+            "lng": 40.09,
+            "podpis": "prawo",
+            "cel": true
+          },
+          {
+            "nazwa": "Rostów nad Donem",
+            "lat": 47.23,
+            "lng": 39.7,
+            "podpis": "lewo"
+          },
+          {
+            "nazwa": "Moskwa",
+            "lat": 55.75,
+            "lng": 37.62,
+            "podpis": "prawo"
+          }
+        ]
+      }
+    ],
+    "kroki": [
+      {
+        "kiedy": "Do 1 czerwca",
+        "tytul": "Droższe mięso, niższe płace",
+        "plansza": "don",
+        "punkty": [
+          "Nowoczerkask",
+          "Moskwa"
+        ],
+        "tekst": [
+          "1 czerwca władze ZSRR podnoszą ceny mięsa o około 30 procent. Drożeje też masło.{9}{11}{12} W fabryce lokomotyw w Nowoczerkasku dopiero co podniesiono normy, więc robotnicy zarabiają mniej.{5}{9}{10}{12}"
+        ]
+      },
+      {
+        "kiedy": "1 czerwca, rano",
+        "tytul": "„Jedzcie pierożki”",
+        "plansza": "don",
+        "punkty": [
+          "Nowoczerkask"
+        ],
+        "tekst": [
+          "Dyrektor Kuroczkin mówi robotnikom, że jak nie mają na mięso, to niech jedzą pierożki z podrobami.{5}{8}{9}{11}",
+          "Fabryka staje. Robotnicy zatrzymują pociąg i piszą na lokomotywie: „Chruszczowa na mięso!”.{8}{9}{10}"
+        ]
+      },
+      {
+        "kiedy": "Noc z 1 na 2 czerwca",
+        "tytul": "Czołgi",
+        "plansza": "don",
+        "trasy": [
+          "kreml"
+        ],
+        "punkty": [
+          "Moskwa",
+          "Nowoczerkask"
+        ],
+        "tekst": [
+          "Do miasta wjeżdża wojsko.{6}{8}{10} Z Moskwy przyjeżdżają najbliżsi ludzie Chruszczowa, między innymi Anastas Mikojan i Froł Kozłow.{5}{6}{9}"
+        ]
+      },
+      {
+        "kiedy": "2 czerwca, przed południem",
+        "tytul": "Pochód",
+        "plansza": "don",
+        "punkty": [
+          "Nowoczerkask"
+        ],
+        "tekst": [
+          "Tysiące ludzi idą do centrum. Są wśród nich kobiety z dziećmi.{8}{10}{13} Nikt z władz nie wychodzi z nimi rozmawiać.{3}{9}{13} Część tłumu wdziera się do budynku.{4}{5}{8}"
+        ]
+      },
+      {
+        "kiedy": "2 czerwca, południe",
+        "tytul": "Strzały",
+        "plansza": "don",
+        "punkty": [
+          "Nowoczerkask"
+        ],
+        "tekst": [
+          "Pierwsze strzały idą w powietrze, następne w ludzi.{5}{9}{13} Potem z placu zmywa się krew.{5}{9}{13}",
+          "Ciał nie oddano rodzinom. Pochowano je potajemnie, poza miastem.{5}{6}{7}{8}"
+        ]
+      },
+      {
+        "kiedy": "Lato 1962",
+        "tytul": "Wyroki",
+        "plansza": "don",
+        "punkty": [
+          "Nowoczerkask"
+        ],
+        "tekst": [
+          "Milicja i KGB szukają przywódców. Siedem osób dostaje karę śmierci, ponad sto idzie do łagrów.{5}{8}{11}{12}"
+        ]
+      }
+    ]
+  },
+  "liczby": {
+    "tytul": "Ofiary i skazani",
+    "wstep": [
+      "Najczęściej podaje się 26 zabitych i blisko 90 rannych.{8}{12}{13}"
+    ],
+    "poWykresie": [],
+    "tabela": {
+      "tytul": "Ilu ludzi skazano",
+      "naglowki": [
+        "Źródło",
+        "Kara śmierci",
+        "Więzienie i łagier"
+      ],
+      "wiersze": [
+        [
+          "Pravo.ru",
+          "7{12}",
+          "107{12}"
+        ],
+        [
+          "News.ru, „Meduza” i dwa inne serwisy",
+          "7{4}{10}{11}",
+          "103{4}{10}{11}"
+        ],
+        [
+          "„Rossijskaja Gazieta”",
+          "7{8}",
+          "120{8}"
+        ]
+      ],
+      "uwaga": "Pewnej listy zabitych nie ma, bo władze pochowały ciała potajemnie i przez lata milczały.{5}{9}{10}{12}"
+    }
+  },
+  "ludzie": {
+    "tytul": "Ludzie",
+    "wstep": "",
+    "osoby": [
+      {
+        "imie": "Piotr Siuda",
+        "kto": "ślusarz, 25 lat",
+        "tekst": "Namawiał do spokojnego strajku. Aresztowano go rano 2 czerwca, jeszcze zanim padły strzały.{3}{5}{9}"
+      },
+      {
+        "imie": "Walentina Wodianicka",
+        "kto": "suwnicowa, 24 lata",
+        "tekst": "Dostała 10 lat łagru.{5}{6}{8} Odsiedziała pięć, a jej syn trafił do domu dziecka.{1}{2}{5}{8}"
+      },
+      {
+        "imie": "Anastas Mikojan i Froł Kozłow",
+        "kto": "wysłannicy Chruszczowa",
+        "tekst": "Robotnicy chcieli rozmawiać z Mikojanem. Nie doczekali się.{3}{8}{9}"
+      }
+    ]
+  },
+  "ocena": {
+    "tytul": "Co wiemy na pewno, a co jest sporne",
+    "pewne": [
+      "Wojsko strzelało do nieuzbrojonych ludzi, którzy chcieli wyższych płac i tańszego jedzenia.{5}{7}{8}",
+      "Siedem osób skazano na śmierć.{5}{7}{8}{11}{12}",
+      "Zabitych pochowano w tajemnicy.{5}{6}{7}{8}"
+    ],
+    "sporne": [
+      {
+        "pytanie": "Kto strzelał?",
+        "odpowiedz": "Świadkowie mówili o żołnierzach na placu i o strzałach z dachów. Rola snajperów nie jest wyjaśniona.{5}{8}{9}{10}"
+      },
+      {
+        "pytanie": "Kto wydał rozkaz?",
+        "odpowiedz": "Według „Wokrug Swieta” Chruszczow pozwolił wezwać wojsko, ale nie pozwolił użyć broni.{9} Użyte źródła nie wskazują jednej osoby, która kazała strzelać."
+      },
+      {
+        "pytanie": "Co dokładnie powiedział dyrektor?",
+        "odpowiedz": "Przekazy różnią się nadzieniem. W aktach sprawy z lat 90. pierożki są z kapustą, u Sołżenicyna z dżemem.{5}"
+      }
+    ]
+  },
+  "dzis": {
+    "tytul": "Dziś",
+    "tekst": [
+      "W latach 90. władze Rosji zrehabilitowały skazanych i przyznały odszkodowania rodzinom.{8}{12}{13}",
+      "W 2020 roku Andriej Konczałowski nakręcił o tych dniach film „Drodzy towarzysze!”.{4}{10}{13}"
+    ]
+  },
+  "mapa": {
+    "adres": "../mapa-historyczna/index.html?rok=1962&widok=47.42,40.09,6&obiekt=teczka-nowoczerkask-1962",
+    "tekst": "Pokaż na mapie"
+  },
+  "zrodla": {
+    "wstep": "Akta otwarto dopiero po upadku ZSRR. Teczka korzysta z rosyjskich reportaży i opracowań, które powołują się na te akta i na świadków.",
+    "lista": [
+      {
+        "opis": "Spotkanie ze świadkami wydarzeń z 1962 roku, „Błoknot Nowoczerkassk”.",
+        "link": "https://bloknot-novocherkassk.ru/news/o-rasstrele-mirnoj-demonstracii-v-1962-godu-v-novocherkasske-molodezhi-rasskazali-ochevidcy-sobytij",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "„Puli chruszczowskoj ottiepieli”, Argumentua.",
+        "link": "https://argumentua.com/stati/puli-khrushchevskoi-ottepeli-rasskazy-zhertv-i-odnogo-palacha-novocherkasskogo-rasstrela",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "P. Siuda, „1962: The Novocherkassk tragedy”, relacja uczestnika, Libcom.org.",
+        "link": "https://libcom.org/library/1962-novocherkassk-tragedy",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Новочеркасский расстрел: трагедия, показавшая изнанку хрущёвской »оттепели«”, DTF, 2020.",
+        "link": "https://dtf.ru/life/255294",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "D. Turowski, „Вторая Катынь”, Meduza, 2017. Korzysta z akt śledztwa z lat 90.",
+        "link": "https://meduza.io/feature/2017/10/26/vtoraya-katyn",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "„Сорокалетнее эхо новочеркасского расстрела”, Radio Swoboda, 2002. Rozmowy z historykiem W. Kozłowem i świadkami.",
+        "link": "https://www.svoboda.org/a/24204212.html",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "„Полвека новочеркасской трагедии”, Radio Swoboda, 2012.",
+        "link": "https://www.svoboda.org/a/24601768.html",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "„Какие уроки надо извлечь из Новочеркасской трагедии 1962 года?”, „Российская газета”, 2011.",
+        "link": "https://rg.ru/2011/03/15/rasstrel.html",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "„Хронология Новочеркасского бунта 1962 года”, „Вокруг света”.",
+        "link": "https://www.vokrugsveta.ru/vs/article/7740",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "„Настоящие «дорогие товарищи»”, „Аргументы и факты”.",
+        "link": "https://aif.ru/society/history/nastoyashchie_dorogie_tovarishchi_chto_proizoshlo_v_novocherkasske_v_1962_godu",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "„Новочеркасский расстрел, или Как рабочая власть убивала рабочих”, News.ru, 2022.",
+        "link": "https://news.ru/society/novocherkasskij-rasstrel-ili-kak-rabochaya-vlast-ubivala-rabochih/",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "Omówienie orzeczenia Sądu Najwyższego Rosji w sprawie Nowoczerkaska, Pravo.ru.",
+        "link": "https://pravo.ru/news/view/85374/",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "„В Новочеркасске произошли трагические события”, Calend.ru.",
+        "link": "https://www.calend.ru/events/7012/",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "„Новочеркасский электровозостроительный завод”, Wikimedia Commons.",
+        "link": "https://commons.wikimedia.org/wiki/File:Новочеркасский_электровозостроительный_завод.JPG",
+        "jezyk": ""
+      }
+    ]
+  }
+}

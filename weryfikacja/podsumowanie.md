@@ -93,7 +93,27 @@ BRAK POTWIERDZENIA: 0 wpisów.
 - **Transkei (1976):** usunięty krótszy z dwóch takich samych wpisów, został dłuższy.
 - **Kopia sprzed zmian:** `mapa-historyczna/dane/_kopie/2026-12-24-przed-reszta-poprawek/`. Skrypt: `skrypty/reszta-poprawki.js`.
 
-Sporne wpisy wymagają Twojej decyzji: zostawić, zmienić datę albo dopisać, że źródła się różnią.
+## Wpisy sporne – załatwione 25 grudnia 2026
+
+Zasada: wersja podawana przez większość źródeł, a bez wyraźnej przewagi krótki dopisek o różnicy. Źródła są w `proba-200.md`.
+
+| Nr | Wpis | Co jest teraz |
+|---:|---|---|
+| 7 | Wielki głód w Bengalu (1943) | bez zmian; opis potwierdza [Banglapedia](https://en.banglapedia.org/index.php/Famine,_1943) |
+| 8 | Pierwszy kontyngent kanadyjski (1914) | data 3–14 października; w opisie zostaje wzmianka o 15 października |
+| 9 | Zabójstwo prezydenta Remóna (1955) | zawieszenie Guizada: 14 lub 15 stycznia |
+| 13 | Przejęcie Pekinu (1949) | data 19–31 stycznia; w opisie obie wersje daty porozumienia |
+| 18 | Strajk w Hondurasie (1954), 4 punkty | data bez zmian, dopisek o różnych datach początku i końca |
+| 20 | Strajk kolejarzy w Indiach (1974), 2 punkty | data 8–28 maja, decyzja 27 maja |
+| 26 | Goeben i Breslau (1914) | rozkaz w nocy z 3 na 4 sierpnia |
+| 28 | Ofensywa na Phnom Penh (1978), 2 punkty | początek 22–25 grudnia; usunięte niepotwierdzone powołanie na trybunał |
+| 29 | Problemy Hilberta (1900) | bez zmian, decyzja z 24 grudnia |
+| 81 | Rajd 3. Floty (1945) | wyjście w nocy z 20 na 21 stycznia |
+| 119 | Wybory w Kanadzie (1935) | 171–173 mandaty, zależnie od sposobu liczenia |
+| 127 | Konwoje HX 229 i SC 122 (1943) | HX 229 stracił 13 statków, część źródeł podaje 12 |
+| 174 | Powstanie łódzkie (1905) | data 22–24 czerwca; w opisie wyjaśnienie szerszych ram |
+
+Te same daty poprawione też w dwóch ruchach z 1914 r. (kontyngent kanadyjski, rejs z Mesyny do Dardaneli). Kopia sprzed zmian: `mapa-historyczna/dane/_kopie/2026-12-25-przed-sporne/`. Skrypt: `skrypty/sporne-poprawki.js`.
 
 ## Pliki
 

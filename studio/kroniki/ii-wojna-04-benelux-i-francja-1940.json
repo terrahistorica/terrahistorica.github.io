@@ -21,37 +21,14 @@
  "materialy": [
   {
    "rodzaj": "portret",
-   "osoba": "michal",
-   "tytul": "król Michał I",
-   "szukaj": "Michael I of Romania 1944",
-   "kroki": [
-    "w4-1-1a",
-    "w4-1-3a",
-    "w4-5-1",
-    "w4-3-6a",
-    "w4-3-7"
-   ],
-   "id": "m1"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "student",
-   "tytul": "gen. Kurt Student",
-   "szukaj": "Kurt Student general",
-   "kroki": [
-    "w4-1-1b"
-   ],
-   "id": "m2"
-  },
-  {
-   "rodzaj": "portret",
    "osoba": "churchill",
    "tytul": "Winston Churchill",
    "szukaj": "Winston Churchill 1941",
    "kroki": [
     "w4-1-2"
    ],
-   "id": "m3"
+   "id": "m3",
+   "gotowe": "studio/kroniki/media/portret-churchill.jpg"
   },
   {
    "rodzaj": "portret",
@@ -61,7 +38,8 @@
    "kroki": [
     "w4-1-3"
    ],
-   "id": "m4"
+   "id": "m4",
+   "gotowe": "studio/kroniki/media/portret-gamelin.jpg"
   },
   {
    "rodzaj": "portret",
@@ -71,7 +49,8 @@
    "kroki": [
     "w4-1-3a"
    ],
-   "id": "m5"
+   "id": "m5",
+   "gotowe": "studio/kroniki/media/portret-gort.jpg"
   },
   {
    "rodzaj": "portret",
@@ -81,7 +60,8 @@
    "kroki": [
     "w4-1-7b"
    ],
-   "id": "m6"
+   "id": "m6",
+   "gotowe": "studio/kroniki/media/portret-erwin-rommel.jpg"
   },
   {
    "rodzaj": "portret",
@@ -91,7 +71,8 @@
    "kroki": [
     "w4-1-10"
    ],
-   "id": "m7"
+   "id": "m7",
+   "gotowe": "studio/kroniki/media/portret-winkelman.jpg"
   },
   {
    "rodzaj": "portret",
@@ -99,10 +80,10 @@
    "tytul": "gen. Charles de Gaulle",
    "szukaj": "Charles de Gaulle 1940",
    "kroki": [
-    "w4-2-3",
-    "w4-3-11"
+    "w4-2-3"
    ],
-   "id": "m8"
+   "id": "m8",
+   "gotowe": "studio/kroniki/media/portret-degaulle.jpg"
   },
   {
    "rodzaj": "portret",
@@ -110,19 +91,10 @@
    "tytul": "feldm. Gerd von Rundstedt",
    "szukaj": "Gerd von Rundstedt",
    "kroki": [
-    "w4-2-1"
-   ],
-   "id": "m9"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "hitler",
-   "tytul": "Adolf Hitler",
-   "szukaj": "Adolf Hitler 1938 Bundesarchiv",
-   "kroki": [
     "w4-2-7"
    ],
-   "id": "m10"
+   "id": "m9",
+   "gotowe": "studio/kroniki/media/portret-rundstedt.jpg"
   },
   {
    "rodzaj": "zdjecie",
@@ -141,7 +113,8 @@
    "kroki": [
     "w4-2-9"
    ],
-   "id": "m12"
+   "id": "m12",
+   "gotowe": "studio/kroniki/media/portret-ramsay.jpg"
   },
   {
    "rodzaj": "portret",
@@ -151,7 +124,8 @@
    "kroki": [
     "w4-2-10"
    ],
-   "id": "m13"
+   "id": "m13",
+   "gotowe": "studio/kroniki/media/portret-leopold3.jpg"
   },
   {
    "rodzaj": "portret",
@@ -161,7 +135,8 @@
    "kroki": [
     "w4-3-1"
    ],
-   "id": "m14"
+   "id": "m14",
+   "gotowe": "studio/kroniki/media/portret-weygand.jpg"
   },
   {
    "rodzaj": "portret",
@@ -171,7 +146,8 @@
    "kroki": [
     "w4-3-2"
    ],
-   "id": "m15"
+   "id": "m15",
+   "gotowe": "studio/kroniki/media/portret-mussolini.jpg"
   },
   {
    "rodzaj": "zdjecie",
@@ -180,7 +156,8 @@
    "podpis": "Mussolini ogłasza z balkonu wypowiedzenie wojny. Zdjęcie propagandowe.",
    "po": "w4-3-2",
    "propaganda": true,
-   "id": "m16"
+   "id": "m16",
+   "gotowe": "studio/kroniki/media/mussolini-balkon-1940.jpg"
   },
   {
    "rodzaj": "portret",
@@ -190,7 +167,8 @@
    "kroki": [
     "w4-3-3"
    ],
-   "id": "m17"
+   "id": "m17",
+   "gotowe": "studio/kroniki/media/portret-reynaud.jpg"
   },
   {
    "rodzaj": "zdjecie",
@@ -199,7 +177,8 @@
    "podpis": "Zdjęcie propagandowe z krótkiej wizyty, 23 czerwca 1940 r.",
    "po": "w4-3-5",
    "propaganda": true,
-   "id": "m18"
+   "id": "m18",
+   "gotowe": "studio/kroniki/media/hitler-paryz-1940.jpg"
   },
   {
    "rodzaj": "portret",
@@ -207,10 +186,10 @@
    "tytul": "marsz. Philippe Pétain",
    "szukaj": "Philippe Pétain 1940",
    "kroki": [
-    "w4-3-9",
-    "w4-4-3"
+    "w4-3-9"
    ],
-   "id": "m19"
+   "id": "m19",
+   "gotowe": "studio/kroniki/media/portret-petain.jpg"
   },
   {
    "rodzaj": "portret",
@@ -226,9 +205,10 @@
    "rodzaj": "nagranie",
    "szukaj": "de Gaulle appel 22 juin 1940",
    "tytul": "Charles de Gaulle przez radio BBC",
-   "podpis": "Przemówienia z 18 czerwca nie nagrano. Zachowało się nagranie z 22 czerwca 1940 r.",
+   "podpis": "Nagranie z 18 czerwca się nie zachowało. Zachowało się nagranie z 22 czerwca 1940 r.",
    "po": "w4-3-11",
-   "id": "m21"
+   "id": "m21",
+   "gotowe": "studio/kroniki/media/degaulle-bbc-1941.jpg"
   },
   {
    "rodzaj": "portret",
@@ -238,7 +218,8 @@
    "kroki": [
     "w4-3-13"
    ],
-   "id": "m22"
+   "id": "m22",
+   "gotowe": "studio/kroniki/media/portret-prugar.jpg"
   },
   {
    "rodzaj": "zdjecie",
@@ -247,7 +228,8 @@
    "podpis": "Niemcy przed rozmowami o rozejmie, 21 czerwca 1940 r. Zdjęcie propagandowe.",
    "po": "w4-3-15",
    "propaganda": true,
-   "id": "m23"
+   "id": "m23",
+   "gotowe": "studio/kroniki/media/compiegne-1940.png"
   },
   {
    "rodzaj": "portret",
@@ -257,7 +239,8 @@
    "kroki": [
     "w4-4-2"
    ],
-   "id": "m24"
+   "id": "m24",
+   "gotowe": "studio/kroniki/media/portret-somerville.jpg"
   },
   {
    "rodzaj": "zdjecie",
@@ -266,8 +249,18 @@
    "podpis": "24 października 1940 r. Zdjęcie, którego użyła niemiecka propaganda.",
    "po": "w4-5-8",
    "propaganda": true,
-   "id": "m25"
+   "id": "m25",
+   "gotowe": "studio/kroniki/media/montoire-1940.jpg"
   }
+ ],
+ "slownik": [
+  "rozejm, rozejmu, rozejmem | umowa o przerwaniu walk",
+  "odwody, odwodów | wojska trzymane z tyłu na trudną chwilę",
+  "przyczółek, przyczółka | zajęty kawałek terenu za rzeką albo na brzegu morza",
+  "miasto otwarte, miastem otwartym | miasto, którego wojsko nie będzie bronić, żeby nie zostało zniszczone",
+  "kapitulacja, składają broń, składa broń | złożenie broni przez pokonane wojsko",
+  "okupacja, okupacją, okupowanej | rządy obcego wojska na zajętej ziemi",
+  "internowana | zatrzymana przez państwo neutralne, bez prawa do dalszej walki"
  ],
  "wlasne": [
   {
@@ -2381,6 +2374,40 @@
    "muzyka": "bitwa"
   },
   {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Armie i dowódcy",
+   "podtytul": "10 maja 1940 r.",
+   "kolumny": [
+    {
+     "nazwa": "Alianci",
+     "flaga": "fr",
+     "wiersze": [
+      "Wódz naczelny | gen. Maurice Gamelin",
+      "1. Grupa Armii | gen. Gaston Billotte",
+      "Brytyjski Korpus Ekspedycyjny | gen. John Gort",
+      "7. Armia francuska | gen. Henri Giraud",
+      "Armia belgijska | król Leopold III",
+      "Armia holenderska | gen. Henri Winkelman"
+     ]
+    },
+    {
+     "nazwa": "Niemcy",
+     "flaga": "de_nazi",
+     "wiersze": [
+      "Grupa Armii „A” | Gerd von Rundstedt",
+      "Grupa Armii „B” | Fedor von Bock",
+      "Grupa Armii „C” | Wilhelm von Leeb",
+      "Grupa Pancerna | Ewald von Kleist",
+      "6. Armia | Walter von Reichenau",
+      "18. Armia | Georg von Küchler"
+     ]
+    }
+   ],
+   "zrodlo": "opisy wydarzeń tego rozdziału (źródła przy każdym wydarzeniu)",
+   "kalendarz": false
+  },
+  {
    "typ": "kamera",
    "srodek": [
     50.6,
@@ -2394,19 +2421,33 @@
    "id": "w4-1-1",
    "tekst": "O świcie Niemcy uderzają na Francję oraz neutralne Holandię, Belgię i Luksemburg. Główny cios ma pójść przez Ardeny.",
    "kalendarz": "10 maja 1940",
-   "wazna": true
+   "wazna": true,
+   "efekt": "czolgi"
   },
   {
    "typ": "obiekt",
    "id": "w4-1-1a",
    "tekst": "18. i 6. Armia ruszają do Holandii i Belgii. Mają ściągnąć na północ najlepsze wojska aliantów.",
-   "kalendarz": "10 maja 1940"
+   "kalendarz": "10 maja 1940",
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "12 maja 1940",
+     "miejsce": "Moerdijk",
+     "gdzie": [
+      51.69,
+      4.6
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
    "id": "w4-1-1b",
    "tekst": "Spadochroniarze lądują na tyłach Holendrów. Zdobywają mosty, ale zamach na Hagę się nie udaje.",
-   "kalendarz": "10 maja 1940"
+   "kalendarz": "10 maja 1940",
+   "zeton": "samolot",
+   "efekt": "samoloty"
   },
   {
    "typ": "obiekt",
@@ -2422,7 +2463,8 @@
    "tekst": "Saperzy lądują szybowcami na dachu fortu, którego broni około 750 Belgów. Następnego dnia załoga się poddaje.",
    "kamera": true,
    "zoom": 7.2,
-   "kalendarz": "10 maja 1940"
+   "kalendarz": "10 maja 1940",
+   "efekt": "wybuch"
   },
   {
    "typ": "zdjecie",
@@ -2444,7 +2486,11 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "10 maja 1940",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-churchill.jpg",
+   "portretPodpis": "premier Winston Churchill",
+   "portretZrodlo": "brytyjskie Ministerstwo Informacji · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Winston_Churchill_C3519635.jpg"
   },
   {
    "typ": "obiekt",
@@ -2452,7 +2498,11 @@
    "tekst": "Wezwani po niemieckiej napaści Francuzi i Brytyjczycy wchodzą do Belgii, na linię Antwerpia – Namur.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "10 maja 1940"
+   "kalendarz": "10 maja 1940",
+   "portret": "studio/kroniki/media/portret-gamelin.jpg",
+   "portretPodpis": "gen. Maurice Gamelin",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Maurice_Gamelin.jpg"
   },
   {
    "typ": "obiekt",
@@ -2460,7 +2510,12 @@
    "tekst": "Brytyjczycy i francuska 1. Armia obsadzają linię rzeki Dyle i dalej do Namur.",
    "kamera": true,
    "zoom": 8,
-   "kalendarz": "10 maja 1940"
+   "kalendarz": "10 maja 1940",
+   "zeton": "ciezarowka",
+   "portret": "studio/kroniki/media/portret-gort.jpg",
+   "portretPodpis": "lord Gort",
+   "portretZrodlo": "Reginald Grenville Eves (obraz) · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:General_the_Viscount_Gort_Vc,_Gcb,_Cbe,_Dso,_Mvo,_Mc_Art.IWMARTLD730.jpg"
   },
   {
    "typ": "obiekt",
@@ -2474,7 +2529,10 @@
    "tekst": "Miliony cywilów uciekają na południe przed frontem i nalotami.",
    "kamera": true,
    "zoom": 6,
-   "kalendarz": "10 maja 1940"
+   "kalendarz": "10 maja 1940",
+   "zeton": "walizka",
+   "droga": true,
+   "odglosy": "tlum"
   },
   {
    "typ": "film",
@@ -2505,7 +2563,19 @@
    "portret": "studio/kroniki/media/portret-kleist.jpg",
    "portretPodpis": "gen. Ewald von Kleist",
    "portretZrodlo": "Hartmann, Fritz, Bundesarchiv Bild 183-1986-0210-503 · Wikimedia Commons, CC BY-SA 3.0 DE (kadr)",
-   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1986-0210-503,_General_Ewald_von_Kleist.jpg"
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1986-0210-503,_General_Ewald_von_Kleist.jpg",
+   "zeton": "czolg",
+   "efekt": "czolgi",
+   "daty": [
+    {
+     "data": "12 maja 1940",
+     "miejsce": "nad Mozą",
+     "gdzie": [
+      49.77,
+      4.95
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2513,13 +2583,16 @@
    "tekst": "Holendrzy trzy dni bronią wzgórza nad Renem. Po jego utracie cofają się w głąb kraju.",
    "kamera": true,
    "zoom": 7.2,
-   "kalendarz": "11 maja 1940"
+   "kalendarz": "11 maja 1940",
+   "ostrzal": "artyleria",
+   "efekt": "karabin"
   },
   {
    "typ": "obiekt",
    "id": "w4-1-6",
    "tekst": "Pierwsza wielka bitwa pancerna wojny. Francuzi walczą o czas na przygotowanie obrony pod Gembloux.",
-   "kalendarz": "12 maja 1940"
+   "kalendarz": "12 maja 1940",
+   "efekt": "czolgi"
   },
   {
    "typ": "obiekt",
@@ -2527,7 +2600,12 @@
    "tekst": "7. Dywizja Pancerna Rommla przeprawia się przez Mozę na północ od Dinant.",
    "kamera": true,
    "zoom": 8.6,
-   "kalendarz": "12 maja 1940"
+   "kalendarz": "12 maja 1940",
+   "zeton": "czolg",
+   "portret": "studio/kroniki/media/portret-erwin-rommel.jpg",
+   "portretPodpis": "gen. Erwin Rommel",
+   "portretZrodlo": "Winkelmann · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-J16362,_Erwin_Rommel.jpg"
   },
   {
    "typ": "obiekt",
@@ -2539,7 +2617,8 @@
    "portret": "studio/kroniki/media/portret-guderian.jpg",
    "portretPodpis": "gen. Heinz Guderian",
    "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
-   "portretLink": "https://commons.wikimedia.org/wiki/File:Heinz_Guderian_portrait.jpg"
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Heinz_Guderian_portrait.jpg",
+   "zeton": "helm"
   },
   {
    "typ": "obiekt",
@@ -2548,7 +2627,9 @@
    "kamera": true,
    "zoom": 7.2,
    "kalendarz": "13 maja 1940",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "efekt": "ostrzal"
   },
   {
    "typ": "zdjecie",
@@ -2570,7 +2651,20 @@
    "kamera": true,
    "zoom": 7.2,
    "kalendarz": "14 maja 1940",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     52.1,
+     6.3
+    ],
+    "ile": 3
+   },
+   "efekt": "syrena",
+   "licznik": {
+    "do": "800–1400",
+    "opis": "ofiar nalotu"
+   }
   },
   {
    "typ": "zdjecie",
@@ -2584,13 +2678,18 @@
    "typ": "obiekt",
    "id": "w4-1-9",
    "tekst": "Francuska 1. Armia odpiera dwie dywizje pancerne. Do odwrotu zmusza ją dopiero przełamanie nad Mozą.",
-   "kalendarz": "14 maja 1940"
+   "kalendarz": "14 maja 1940",
+   "ostrzal": "artyleria"
   },
   {
    "typ": "obiekt",
    "id": "w4-1-10",
    "tekst": "Gen. Winkelman składa broń po pięciu dniach walk. Królowa Wilhelmina i rząd są już w Anglii.",
-   "kalendarz": "14 maja 1940"
+   "kalendarz": "14 maja 1940",
+   "portret": "studio/kroniki/media/portret-winkelman.jpg",
+   "portretPodpis": "gen. Henri Winkelman",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Henri_Winkelman.jpg"
   },
   {
    "typ": "obiekt",
@@ -2598,7 +2697,8 @@
    "tekst": "Wieś, która osłania bok wyłomu pod Sedanem, w trzy dni przechodzi z rąk do rąk 17 razy.",
    "kamera": true,
    "zoom": 7.2,
-   "kalendarz": "15 maja 1940"
+   "kalendarz": "15 maja 1940",
+   "efekt": "czolgi"
   },
   {
    "typ": "plansza",
@@ -2643,7 +2743,17 @@
    "tekst": "Przełamanie nad Mozą zagraża ich skrzydłu, więc alianci cofają się trzema nocnymi marszami.",
    "kamera": true,
    "zoom": 8,
-   "kalendarz": "16 maja 1940"
+   "kalendarz": "16 maja 1940",
+   "daty": [
+    {
+     "data": "19 maja 1940",
+     "miejsce": "nad Skaldą",
+     "gdzie": [
+      50.9,
+      3.6
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2651,7 +2761,18 @@
    "tekst": "Siedem dywizji pancernych w pięć dni przejeżdża znad Mozy do ujścia Sommy.",
    "kalendarz": "16 maja 1940",
    "kamera": true,
-   "zoom": 7
+   "zoom": 7,
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "20 maja 1940",
+     "miejsce": "Abbeville",
+     "gdzie": [
+      50.1,
+      1.83
+     ]
+    }
+   ]
   },
   {
    "typ": "film",
@@ -2676,22 +2797,18 @@
    "typ": "obiekt",
    "id": "w4-2-3",
    "tekst": "Dywizja pancerna de Gaulle’a uderza w bok niemieckich kolumn, ale ich nie zatrzymuje.",
-   "kalendarz": "17 maja 1940"
+   "kalendarz": "17 maja 1940",
+   "efekt": "czolgi",
+   "portret": "studio/kroniki/media/portret-degaulle.jpg",
+   "portretPodpis": "płk Charles de Gaulle",
+   "portretZrodlo": "Archiwum Narodowe Wielkiej Brytanii · Wikimedia Commons, bez ograniczeń praw autorskich",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:General_Charles_de_Gaulle_in_1945.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w4-2-4",
    "tekst": "Niemcy wchodzą bez walki do największego portu Belgii.",
    "kalendarz": "18 maja 1940"
-  },
-  {
-   "typ": "obiekt",
-   "id": "w4-2-1",
-   "tekst": "Czołgi są nad kanałem La Manche. Wojska alianckie w Belgii i na północy Francji zostają odcięte.",
-   "kamera": true,
-   "zoom": 7,
-   "kalendarz": "20 maja 1940",
-   "wazna": true
   },
   {
    "typ": "nagranie",
@@ -2714,15 +2831,32 @@
   },
   {
    "typ": "obiekt",
+   "id": "w4-2-1",
+   "tekst": "Czołgi są nad kanałem La Manche. Wojska alianckie w Belgii i na północy Francji zostają odcięte.",
+   "kamera": true,
+   "zoom": 7,
+   "kalendarz": "20 maja 1940",
+   "wazna": true,
+   "odglosy": "morze"
+  },
+  {
+   "typ": "obiekt",
    "id": "w4-2-5",
    "tekst": "Brytyjskie czołgi uderzają na skrzydło klina. Niemiecki sztab uznaje atak za dzieło pięciu dywizji.",
-   "kalendarz": "21 maja 1940"
+   "kalendarz": "21 maja 1940",
+   "efekt": "czolgi"
   },
   {
    "typ": "obiekt",
    "id": "w4-2-6",
    "tekst": "Guderian zdobywa Boulogne i Calais. Do ewakuacji aliantom zostaje Dunkierka.",
-   "kalendarz": "22 maja 1940"
+   "kalendarz": "22 maja 1940",
+   "ostrzal": "artyleria",
+   "licznik": {
+    "do": 20000,
+    "przed": "ok.",
+    "opis": "jeńców w Calais"
+   }
   },
   {
    "typ": "zdjecie",
@@ -2744,7 +2878,12 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "24 maja 1940",
-   "wazna": true
+   "wazna": true,
+   "efekt": "telegraf",
+   "portret": "studio/kroniki/media/portret-rundstedt.jpg",
+   "portretPodpis": "gen. Gerd von Rundstedt",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-L08129,_Gerd_v._Rundstedt.jpg"
   },
   {
    "typ": "obiekt",
@@ -2759,7 +2898,21 @@
    "id": "w4-2-9",
    "tekst": "Okręty i małe statki wywożą do Anglii 338 tys. żołnierzy. Prawie cały ciężki sprzęt zostaje we Francji.",
    "kalendarz": "26 maja 1940",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "odglosy": "morze",
+   "okrazenie": {
+    "promien": 14
+   },
+   "licznik": {
+    "do": 40000,
+    "przed": "ok.",
+    "opis": "francuskich obrońców przyczółka idzie do niewoli"
+   },
+   "portret": "studio/kroniki/media/portret-ramsay.jpg",
+   "portretPodpis": "adm. Bertram Ramsay",
+   "portretZrodlo": "brytyjski fotograf urzędowy · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Admiral_Sir_Bertram_Ramsay_TR2626.jpg"
   },
   {
    "typ": "zdjecie",
@@ -2773,7 +2926,8 @@
    "typ": "obiekt",
    "id": "w4-5-3",
    "tekst": "Oddziały Waffen-SS mordują wziętych do niewoli żołnierzy brytyjskich straży tylnych.",
-   "kalendarz": "27 maja 1940"
+   "kalendarz": "27 maja 1940",
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
@@ -2787,19 +2941,28 @@
    "typ": "obiekt",
    "id": "w4-5-4",
    "tekst": "Francuzi i Brytyjczycy nacierają trzy razy, ale nie likwidują niemieckiego przyczółka za Sommą.",
-   "kalendarz": "27 maja 1940"
+   "kalendarz": "27 maja 1940",
+   "muzyka": "glowna"
   },
   {
    "typ": "obiekt",
    "id": "w4-2-10",
    "tekst": "O 4.00 armia belgijska przerywa walkę. Decyzję podjął król Leopold III, wbrew radom rządu.",
-   "kalendarz": "28 maja 1940"
+   "kalendarz": "28 maja 1940",
+   "portret": "studio/kroniki/media/portret-leopold3.jpg",
+   "portretPodpis": "król Leopold III",
+   "portretZrodlo": "Willem van de Poll · Wikimedia Commons, CC BY-SA 3.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Leopold_III_(1934).jpg"
   },
   {
    "typ": "obiekt",
    "id": "w4-2-11",
    "tekst": "Okrążona część francuskiej 1. Armii broni się cztery dni i wiąże siły, które mogły ruszyć na Dunkierkę.",
-   "kalendarz": "28 maja 1940"
+   "kalendarz": "28 maja 1940",
+   "okrazenie": {
+    "promien": 10
+   },
+   "efekt": "karabin"
   },
   {
    "typ": "plansza",
@@ -2845,7 +3008,13 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "5 czerwca 1940",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal",
+   "portret": "studio/kroniki/media/portret-weygand.jpg",
+   "portretPodpis": "gen. Maxime Weygand",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Maxime_Weygand.jpg"
   },
   {
    "typ": "obiekt",
@@ -2853,7 +3022,18 @@
    "tekst": "Grupa Armii „B” dochodzi w kilka dni do Rouen nad dolną Sekwaną.",
    "kamera": true,
    "zoom": 8,
-   "kalendarz": "5 czerwca 1940"
+   "kalendarz": "5 czerwca 1940",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "9 czerwca 1940",
+     "miejsce": "Rouen",
+     "gdzie": [
+      49.44,
+      1.1
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2861,7 +3041,13 @@
    "tekst": "Grupa Armii „A” przebija się przez Szampanię na wschód od Paryża.",
    "kamera": true,
    "zoom": 8,
-   "kalendarz": "9 czerwca 1940"
+   "kalendarz": "9 czerwca 1940",
+   "zeton": "czolg",
+   "licznik": {
+    "do": 35,
+    "przed": "po",
+    "opis": "minutach ostrzału rusza piechota"
+   }
   },
   {
    "typ": "obiekt",
@@ -2870,7 +3056,19 @@
    "kamera": true,
    "zoom": 6,
    "kalendarz": "10 czerwca 1940",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-mussolini.jpg",
+   "portretPodpis": "Benito Mussolini",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Mussolini_mezzobusto.jpg"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/mussolini-balkon-1940.jpg",
+   "tytul": "Rzym, 10 czerwca 1940 r.",
+   "podpis": "Mussolini ogłasza z balkonu wypowiedzenie wojny. Zdjęcie propagandowe.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Mussolini_DOW_10_June_1940.jpg"
   },
   {
    "typ": "obiekt",
@@ -2878,7 +3076,12 @@
    "tekst": "Rząd Paula Reynauda wyjeżdża nad Loarę, a po czterech dniach do Bordeaux.",
    "kamera": true,
    "zoom": 6.5,
-   "kalendarz": "10 czerwca 1940"
+   "kalendarz": "10 czerwca 1940",
+   "zeton": "walizka",
+   "portret": "studio/kroniki/media/portret-reynaud.jpg",
+   "portretPodpis": "premier Paul Reynaud",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Paul_Reynaud_1940.jpg"
   },
   {
    "typ": "obiekt",
@@ -2886,7 +3089,12 @@
    "tekst": "Odcięte nad morzem wojska francuskie i brytyjska 51. Dywizja składają broń przed Rommlem.",
    "kamera": true,
    "zoom": 7.2,
-   "kalendarz": "12 czerwca 1940"
+   "kalendarz": "12 czerwca 1940",
+   "licznik": {
+    "do": 40000,
+    "przed": "ponad",
+    "opis": "jeńców"
+   }
   },
   {
    "typ": "obiekt",
@@ -2909,7 +3117,8 @@
    "tekst": "Główne siły odeszły, w fortyfikacjach zostały załogi. Niemcy przebijają się nad Saarą i Renem.",
    "kamera": true,
    "zoom": 7.2,
-   "kalendarz": "14 czerwca 1940"
+   "kalendarz": "14 czerwca 1940",
+   "ostrzal": "artyleria"
   },
   {
    "typ": "linia",
@@ -2925,7 +3134,7 @@
    ],
    "czas": 4,
    "rysowanie": 2,
-   "tekst": "Francja zasłania granicę z Niemcami pasem fortów. Najsilniejszy odcinek ma ponad 300 km.",
+   "tekst": "Niemcy są już na tyłach fortów, ale większość załóg trzyma się w nich aż do rozejmu.",
    "pkt": [
     [
      49.455,
@@ -3053,7 +3262,26 @@
    "portret": "studio/kroniki/media/portret-guderian.jpg",
    "portretPodpis": "gen. Heinz Guderian",
    "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
-   "portretLink": "https://commons.wikimedia.org/wiki/File:Heinz_Guderian_portrait.jpg"
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Heinz_Guderian_portrait.jpg",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "15 czerwca 1940",
+     "miejsce": "Gray",
+     "gdzie": [
+      47.45,
+      5.59
+     ]
+    },
+    {
+     "data": "17 czerwca 1940",
+     "miejsce": "Pontarlier",
+     "gdzie": [
+      46.9,
+      6.35
+     ]
+    }
+   ]
   },
   {
    "typ": "kamera",
@@ -3069,7 +3297,18 @@
    "id": "w4-3-7",
    "tekst": "Szybkie oddziały zajmują porty wojenne, z których alianci dopiero co się ewakuowali.",
    "kamera": false,
-   "kalendarz": "15 czerwca 1940"
+   "kalendarz": "15 czerwca 1940",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "18 czerwca 1940",
+     "miejsce": "Cherbourg",
+     "gdzie": [
+      49.63,
+      -1.62
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -3083,7 +3322,12 @@
    "typ": "obiekt",
    "id": "w4-3-8",
    "tekst": "Z portów zachodniej Francji odpływają alianci, których nie było pod Dunkierką, w tym 24 tys. Polaków.",
-   "kalendarz": "15 czerwca 1940"
+   "kalendarz": "15 czerwca 1940",
+   "odglosy": "morze",
+   "licznik": {
+    "do": 558032,
+    "opis": "osób uratowanych razem z Dunkierką"
+   }
   },
   {
    "typ": "obiekt",
@@ -3099,7 +3343,11 @@
    "tekst": "Marszałek Pétain zastępuje Paula Reynauda i od razu pyta Niemców o warunki rozejmu.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "16 czerwca 1940"
+   "kalendarz": "16 czerwca 1940",
+   "portret": "studio/kroniki/media/portret-petain.jpg",
+   "portretPodpis": "marsz. Philippe Pétain",
+   "portretZrodlo": "Draeger · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:P%C3%A9tain_-_portrait_photographique.jpg"
   },
   {
    "typ": "obiekt",
@@ -3107,7 +3355,9 @@
    "tekst": "Bombowce zatapiają transportowiec, na którym jest ponad 5 tys. ludzi. Uratowano 2477.",
    "kamera": true,
    "zoom": 7.2,
-   "kalendarz": "17 czerwca 1940"
+   "kalendarz": "17 czerwca 1940",
+   "ostrzal": "bomby",
+   "odglosy": "morze"
   },
   {
    "typ": "zdjecie",
@@ -3128,7 +3378,12 @@
    "tekst": "1. Dywizja Grenadierów gen. Ducha broni kanału Marna – Ren i osłania francuski odwrót.",
    "kamera": true,
    "zoom": 7.2,
-   "kalendarz": "17 czerwca 1940"
+   "kalendarz": "17 czerwca 1940",
+   "licznik": {
+    "do": 900,
+    "przed": "blisko",
+    "opis": "poległych żołnierzy dywizji od 14 do 21 czerwca"
+   }
   },
   {
    "typ": "obiekt",
@@ -3138,6 +3393,50 @@
    "zoom": 7,
    "kalendarz": "18 czerwca 1940",
    "wazna": true
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/degaulle-bbc-1941.jpg",
+   "tytul": "Apel z 18 czerwca 1940 r.",
+   "podpis": "Nagranie się nie zachowało. To fragmenty opublikowanego tekstu, a zdjęcie jest z 1941 r.",
+   "zrodlo": "tekst: przemówienie w radiu BBC, 18 czerwca 1940 r. (tłumaczenie), zdjęcie: autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Charles_de_Gaulle_au_micro_de_la_BBC.jpg",
+   "cytat": "Czy padło już ostatnie słowo? Czy nadzieja ma zniknąć? Czy klęska jest ostateczna? Nie!",
+   "ruch": false,
+   "galeria": [
+    {
+     "plik": "studio/kroniki/media/degaulle-bbc-1941.jpg",
+     "link": "https://commons.wikimedia.org/wiki/File:Charles_de_Gaulle_au_micro_de_la_BBC.jpg",
+     "zrodlo": "tekst: przemówienie w radiu BBC, 18 czerwca 1940 r. (tłumaczenie), zdjęcie: autor nieznany · Wikimedia Commons, domena publiczna",
+     "tytul": "Apel z 18 czerwca 1940 r.",
+     "ruch": false,
+     "cytat": "Te same środki, które nas pokonały, mogą kiedyś przynieść zwycięstwo."
+    },
+    {
+     "plik": "studio/kroniki/media/degaulle-bbc-1941.jpg",
+     "link": "https://commons.wikimedia.org/wiki/File:Charles_de_Gaulle_au_micro_de_la_BBC.jpg",
+     "zrodlo": "tekst: przemówienie w radiu BBC, 18 czerwca 1940 r. (tłumaczenie), zdjęcie: autor nieznany · Wikimedia Commons, domena publiczna",
+     "tytul": "Apel z 18 czerwca 1940 r.",
+     "ruch": false,
+     "cytat": "Francja nie jest sama! Może połączyć siły z Imperium Brytyjskim, które panuje na morzu i walczy dalej."
+    },
+    {
+     "plik": "studio/kroniki/media/degaulle-bbc-1941.jpg",
+     "link": "https://commons.wikimedia.org/wiki/File:Charles_de_Gaulle_au_micro_de_la_BBC.jpg",
+     "zrodlo": "tekst: przemówienie w radiu BBC, 18 czerwca 1940 r. (tłumaczenie), zdjęcie: autor nieznany · Wikimedia Commons, domena publiczna",
+     "tytul": "Apel z 18 czerwca 1940 r.",
+     "ruch": false,
+     "cytat": "Ta wojna nie rozstrzygnęła się w bitwie o Francję. Ta wojna jest wojną światową."
+    },
+    {
+     "plik": "studio/kroniki/media/degaulle-bbc-1941.jpg",
+     "link": "https://commons.wikimedia.org/wiki/File:Charles_de_Gaulle_au_micro_de_la_BBC.jpg",
+     "zrodlo": "tekst: przemówienie w radiu BBC, 18 czerwca 1940 r. (tłumaczenie), zdjęcie: autor nieznany · Wikimedia Commons, domena publiczna",
+     "tytul": "Apel z 18 czerwca 1940 r.",
+     "ruch": false,
+     "cytat": "Ja, generał de Gaulle, wzywam francuskich oficerów i żołnierzy, którzy są na ziemi brytyjskiej, aby się ze mną skontaktowali."
+    }
+   ]
   },
   {
    "typ": "plansza",
@@ -3162,7 +3461,11 @@
    "tekst": "Bez amunicji i odcięta od swoich 2. Dywizja Strzelców Pieszych przechodzi granicę i zostaje internowana.",
    "kamera": true,
    "zoom": 8,
-   "kalendarz": "18 czerwca 1940"
+   "kalendarz": "18 czerwca 1940",
+   "portret": "studio/kroniki/media/portret-prugar.jpg",
+   "portretPodpis": "gen. Bronisław Prugar-Ketling",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bronis%C5%82aw_Prugar-Ketling.jpg"
   },
   {
    "typ": "obiekt",
@@ -3170,7 +3473,8 @@
    "tekst": "Uczniowie Szkoły Kawalerii bronią przepraw na Loarze, choć Pétain zapowiedział już prośbę o rozejm.",
    "kamera": true,
    "zoom": 7.2,
-   "kalendarz": "19 czerwca 1940"
+   "kalendarz": "19 czerwca 1940",
+   "efekt": "karabin"
   },
   {
    "typ": "obiekt",
@@ -3178,13 +3482,19 @@
    "tekst": "Po walce Niemcy oddzielają Afrykanów od białych oficerów i zabijają wziętych do niewoli strzelców.",
    "kamera": true,
    "zoom": 7.2,
-   "kalendarz": "19 czerwca 1940"
+   "kalendarz": "19 czerwca 1940",
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
    "id": "w4-3-14",
    "tekst": "Włosi atakują w Alpach na dzień przed podpisaniem niemiecko-francuskiego rozejmu.",
-   "kalendarz": "21 czerwca 1940"
+   "kalendarz": "21 czerwca 1940",
+   "muzyka": "marsz",
+   "licznik": {
+    "do": 2151,
+    "opis": "włoskich żołnierzy z odmrożeniami"
+   }
   },
   {
    "typ": "obiekt",
@@ -3193,7 +3503,16 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "22 czerwca 1940",
-   "wazna": true
+   "wazna": true,
+   "efekt": "telegraf"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/compiegne-1940.png",
+   "tytul": "Hitler w Compiègne",
+   "podpis": "Niemcy przed pomnikiem marszałka Focha, 21 czerwca 1940 r. Kadr z filmu propagandowego.",
+   "zrodlo": "kadr z filmu Franka Capry · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Hitler_and_german-nazi_officers_staring_at_french_marechal_foch_statue_21_June_1940.png"
   },
   {
    "typ": "zdjecie",
@@ -3209,12 +3528,24 @@
    ]
   },
   {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/hitler-paryz-1940.jpg",
+   "tytul": "Hitler w Paryżu",
+   "podpis": "Zdjęcie propagandowe z krótkiej wizyty, 23 czerwca 1940 r.",
+   "zrodlo": "Heinrich Hoffmann · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "link": "https://commons.wikimedia.org/wiki/File:Adolf_Hitler,_Eiffel_Tower,_Paris_23_June_1940.jpg"
+  },
+  {
    "typ": "obiekt",
    "id": "w4-3-16",
    "tekst": "Walki ustają. Północ i zachód Francji są pod okupacją, reszta zostaje pod rządem Pétaina.",
    "kamera": true,
    "zoom": 6,
-   "kalendarz": "25 czerwca 1940"
+   "kalendarz": "25 czerwca 1940",
+   "licznik": {
+    "do": "1500000–1900000",
+    "opis": "francuskich żołnierzy w niewoli"
+   }
   },
   {
    "typ": "obiekt",
@@ -3329,7 +3660,14 @@
    "kamera": true,
    "zoom": 6,
    "kalendarz": "3 lipca 1940",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal",
+   "odglosy": "morze",
+   "portret": "studio/kroniki/media/portret-somerville.jpg",
+   "portretPodpis": "adm. James Somerville",
+   "portretZrodlo": "William Timym · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:INF3-77_pt8_Admiral_Sir_James_Somerville.jpg"
   },
   {
    "typ": "zdjecie",
@@ -3390,6 +3728,99 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "24 października 1940"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/montoire-1940.jpg",
+   "tytul": "Uścisk dłoni w Montoire",
+   "podpis": "Pétain i Hitler, 24 października 1940 r. Tego zdjęcia użyła niemiecka propaganda.",
+   "zrodlo": "Heinrich Hoffmann, Bundesarchiv Bild 183-H25217 · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "link": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H25217,_Henry_Philippe_Petain_und_Adolf_Hitler.jpg"
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Francja czeka na wolność",
+   "punkty": [
+    "XI 1942 | Niemcy zajmują także południe Francji",
+    "VI 1944 | Alianci lądują w Normandii",
+    "25 VIII 1944 | Paryż jest wolny",
+    "V 1945 | Holandia odzyskuje wolność jako jedna z ostatnich"
+   ],
+   "tekst": "Wielka Brytania zostaje sama. Hitler szykuje się do lądowania w Anglii.",
+   "zrodlo": "opisy wydarzeń w tej i następnych kronikach serii",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
+   "wazna": true
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Którędy Niemcy wysłali czołgi, żeby ominąć Linię Maginota?",
+     "odpowiedzi": [
+      "Przez Szwajcarię",
+      "Przez Ardeny",
+      "Przez Alpy"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Francuzi uważali ten zalesiony teren za zaporę dla czołgów i zostawili tam słabe dywizje."
+    },
+    {
+     "pytanie": "Kto został premierem Wielkiej Brytanii 10 maja 1940 r.?",
+     "odpowiedzi": [
+      "Winston Churchill",
+      "Neville Chamberlain",
+      "Clement Attlee"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Zastąpił Chamberlaina w dniu, w którym Niemcy zaatakowali na zachodzie."
+    },
+    {
+     "pytanie": "Skąd wywieziono do Anglii 338 tysięcy żołnierzy?",
+     "odpowiedzi": [
+      "Z Cherbourga",
+      "Z Calais",
+      "Z Dunkierki"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Operacja „Dynamo” trwała od 26 maja do 4 czerwca. Prawie cały ciężki sprzęt został we Francji."
+    },
+    {
+     "pytanie": "Gdzie Francuzi podpisali rozejm z Niemcami?",
+     "odpowiedzi": [
+      "W wagonie w Compiègne",
+      "Na wieży Eiffla",
+      "W Vichy"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "W tym samym wagonie Niemcy podpisali swój rozejm w 1918 r."
+    },
+    {
+     "pytanie": "Kto wezwał Francuzów przez radio BBC do dalszej walki?",
+     "odpowiedzi": [
+      "Marszałek Pétain",
+      "Gen. de Gaulle",
+      "Paul Reynaud"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Zrobił to 18 czerwca 1940 r. Większość Francuzów nie słyszała tej audycji."
+    },
+    {
+     "pytanie": "Dlaczego Brytyjczycy ostrzelali francuskie okręty w Mers el-Kébir?",
+     "odpowiedzi": [
+      "Francja wypowiedziała im wojnę",
+      "Pomylili je z niemieckimi",
+      "Bali się, że przejmą je Niemcy albo Włosi"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Stało się to 3 lipca 1940 r., już po francuskim rozejmie."
+    }
+   ]
   },
   {
    "typ": "plansza",

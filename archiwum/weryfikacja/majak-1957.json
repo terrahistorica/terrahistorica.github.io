@@ -1,0 +1,660 @@
+{
+ "teczka": "majak-1957",
+ "zasada": "Każdy fakt: cytaty z co najmniej 3 niezależnych źródeł. „rozbieznosc” = źródła podają co innego.",
+ "zrodla": [
+  {
+   "nr": 1,
+   "opis": "„Pierwaja jadiernaja katastrofa SSSR”, magazyn „Chołod”, 2025.",
+   "link": "https://holod.media/2025/10/31/pervaya-yadernaya-katastrofa-sssr/"
+  },
+  {
+   "nr": 2,
+   "opis": "„Na bieriegu radioaktiwnoj rieki”, Biezopasnost’ RAO.",
+   "link": "https://bezrao.ru/n/2851"
+  },
+  {
+   "nr": 3,
+   "opis": "„The Russian Villagers Living In The Shadow Of A Nuclear Tragedy”, Radio Wolna Europa.",
+   "link": "https://rferl.org/a/28921944.html"
+  },
+  {
+   "nr": 4,
+   "opis": "„Chelyabinsk Region residents still being irradiated 50 years on”, Bellona, 2007.",
+   "link": "https://bellona.org/news/nuclear-issues/radwaste-storage-at-nuclear-fuel-cycle-plants-in-russia/2007-09-chelyabinsk-region-residents-still-being-irradiated-50-years-on"
+  },
+  {
+   "nr": 5,
+   "opis": "„Жертвы »Маяка«”, reportaż, „Nowaja Gazieta”, 2021.",
+   "link": "https://novayagazeta.ru/amp/articles/2021/02/03/89024-zhertvy-mayaka"
+  },
+  {
+   "nr": 6,
+   "opis": "„Inside the Zone”, „Freezerbox Magazine”, 2007.",
+   "link": "https://www.freezerbox.com/archive/print.php?id=523"
+  },
+  {
+   "nr": 7,
+   "opis": "„Kyshtym Nuclear Disaster (1957)”, Seventeen Moments in Soviet History, Michigan State University.",
+   "link": "https://soviethistory.msu.edu/1956/kyshtym-explosion/"
+  },
+  {
+   "nr": 8,
+   "opis": "T. Rabl, „The Nuclear Disaster of Kyshtym 1957 and the Politics of the Cold War”, Environment & Society Portal.",
+   "link": "https://www.environmentandsociety.org/arcadia/nuclear-disaster-kyshtym-1957-and-politics-cold-war"
+  },
+  {
+   "nr": 9,
+   "opis": "„Chelyabinsk nuclear waste explosion”, EBSCO Research Starters.",
+   "link": "https://www.ebsco.com/research-starters/science/chelyabinsk-nuclear-waste-explosion"
+  },
+  {
+   "nr": 10,
+   "opis": "„The Kyshtym disaster”, „Loss Prevention Bulletin” 289, Institution of Chemical Engineers (PDF).",
+   "link": "https://www.icheme.org/media/19545/lpb289_pg18.pdf"
+  },
+  {
+   "nr": 11,
+   "opis": "„The Kyshtym Disaster”, Mental Floss.",
+   "link": "https://www.mentalfloss.com/history/cold-war/kyshtym-disaster-largest-nuclear-disaster-youve-never-heard"
+  },
+  {
+   "nr": 12,
+   "opis": "D. Okuniew, artykuł o skażeniu Tieczy i Majaku, Lenta.ru, 2024.",
+   "link": "https://lenta.ru/articles/2024/03/03/mayak/"
+  },
+  {
+   "nr": 13,
+   "opis": "„Кыштымская авария: Пять тайн самой секретной ядерной катастрофы СССР”, Hi-Tech Mail.ru.",
+   "link": "https://hi-tech.mail.ru/news/55581-pyat-tajn-samoj-sekretnoj-yadernoj-katastrofy-sssr/"
+  },
+  {
+   "nr": 14,
+   "opis": "„Кыштымская катастрофа: страшная тайна СССР”, Rambler.",
+   "link": "https://weekend.rambler.ru/read/38914590-kyshtymskaya-katastrofa-strashnaya-tayna-sssr/"
+  },
+  {
+   "nr": 15,
+   "opis": "„Worst nuclear waste accident”, Guinness World Records.",
+   "link": "https://guinnessworldrecords.com/world-records/68495-worst-nuclear-waste-accident"
+  }
+ ],
+ "fakty": [
+  {
+   "gdzie": "wstęp",
+   "fakt": "29 września 1957 roku na Uralu wybucha podziemny zbiornik z odpadami promieniotwórczymi.",
+   "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "The source of the September 29 blast was an underground storage tank"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "On September 29, 1957, one underground waste tank at the facility exploded"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "In the late afternoon of 29 September 1957"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "A waste tank exploded, sending a cloud of radioactive material"
+    }
+   ]
+  },
+  {
+   "gdzie": "wstęp",
+   "fakt": "Betonowa pokrywa waży 160 ton. Wylatuje w powietrze.",
+   "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "belching up a 160-ton cement cap"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "The 160-ton concrete cover burst"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "Бетонная крышка весом 160 тонн"
+    }
+   ]
+  },
+  {
+   "gdzie": "wstęp",
+   "fakt": "Miasta, w którym się to stało, nie ma na mapach.",
+   "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "closed nuclear city called Cheliabinsk-40"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "was not marked on maps"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "this town, according to the Soviets, did not exist"
+    }
+   ]
+  },
+  {
+   "gdzie": "wstęp",
+   "fakt": "ZSRR przyzna się do wypadku dopiero po ponad trzydziestu latach.",
+   "dowody": [
+    {
+     "zrodlo": 10,
+     "cytat": "It took until 1989 for the Soviet authorities to finally acknowledge"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "a secret until 1989"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "The Soviets disclosed details to no one"
+    }
+   ]
+  },
+  {
+   "gdzie": "Pluton na wczoraj",
+   "fakt": "ZSRR buduje w pośpiechu i tajemnicy zakład, który wytwarza pluton do bomb atomowych.",
+   "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "made plutonium for Soviet nuclear weapons"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "this was done in a hurry and in the utmost secrecy"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "The facility was built in a hurry just after World War II"
+    }
+   ]
+  },
+  {
+   "gdzie": "Pluton na wczoraj",
+   "fakt": "W 1949 roku wybucha pierwsza radziecka bomba atomowa.",
+   "dowody": [
+    {
+     "zrodlo": 10,
+     "cytat": "the first nuclear weapon was detonated in 1949"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "by 1949 it had produced the first Soviet nuclear bomb"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "на 1949 год планировалось первое для СССР испытание ядерного оружия"
+    }
+   ]
+  },
+  {
+   "gdzie": "Pluton na wczoraj",
+   "fakt": "Promieniotwórcze ścieki trafiają do rzeki Tieczy. Ludzie z wiosek nad rzeką chorują.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "workers dumped the complex’s radioactive waste into the nearby Techa River"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "was initially discharged without any treatment back into Lake Kyzaltash and the Techa river"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "caused several breakouts of radiation sickness in villages downstream"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "Radioactive waste was disposed of by dumping it into the Techa River"
+    }
+   ]
+  },
+  {
+   "gdzie": "Zbiorniki pod ziemią",
+   "fakt": "Najgroźniejsze odpady zakład zaczyna trzymać w chłodzonych podziemnych zbiornikach.",
+   "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "buried twenty-four feet underground"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "A waste storage facility was constructed in 1953"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "stainless-steel tanks mounted on a concrete base, 8.2m underground"
+    }
+   ]
+  },
+  {
+   "gdzie": "Wybuch",
+   "fakt": "Zawodzi chłodzenie jednego zbiornika. Nikt tego nie zauważa.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "A cooling system failure in the tank"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "And nobody had noticed"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "No one noticed until it was too late"
+    }
+   ]
+  },
+  {
+   "gdzie": "Wybuch",
+   "fakt": "Odpady się rozgrzewają i wybuchają.",
+   "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "The tank held highly radioactive waste which overheated and blew"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "A cooling system failure in the tank caused the high-level nitrate-acetate waste to overheat, leading to the explosion"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "The cooling system of a cistern containing radioactive waste had failed"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "one of the Mayak plant’s cooling systems failed"
+    }
+   ]
+  },
+  {
+   "gdzie": "Wybuch",
+   "fakt": "Do powietrza trafia około 20 milionów kiurów substancji promieniotwórczych.",
+   "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "The blast issued into the earth’s atmosphere 20 million curies"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "released an estimated 20 million curies"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "flinging 20 million curies of radioactive material into the sky"
+    }
+   ]
+  },
+  {
+   "gdzie": "Wybuch",
+   "fakt": "Mieszkańcy widzą na niebie dziwne barwy. Lokalna prasa pisze o zorzy polarnej.",
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "The regional press speculated about polar lights"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "признаками полярного сияния"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "имело все признаки полярного сияния"
+    }
+   ]
+  },
+  {
+   "gdzie": "Zakopane plony",
+   "fakt": "Chłopom każe się zakopywać zbiory i wybijać zwierzęta. Nie słyszą, dlaczego.",
+   "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "instructed farmers to bury their crops in pits"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "Peasants were required to slaughter their livestock, bury their crops"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "by destroying contaminated crops and livestock"
+    }
+   ]
+  },
+  {
+   "gdzie": "Zakopane plony",
+   "fakt": "Do pracy na skażonych polach wysyła się też dzieci. Dawni mieszkańcy wspominali, że robiły to gołymi rękami.",
+   "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "undertook this task with bare hands"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "Нас погнали собирать овощи. Голыми руками"
+    },
+    {
+     "zrodlo": 1,
+     "cytat": "снова отправили на работу в поля. На этот раз их заставили закапывать уже выкопанную картошку"
+    },
+    {
+     "zrodlo": 2,
+     "cytat": "отправляли на колхозные поля закапывать урожай картошки"
+    }
+   ]
+  },
+  {
+   "gdzie": "Znikające wsie",
+   "fakt": "Ze skażonego pasa wysiedlono 10–11 tysięcy ludzi. Trwało to do dwóch lat.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "Some ten thousand people were evacuated from the area"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "comprising over 11,000 people, were evacuated and completely demolished"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "only 11,000 were evacuated (and that took up to two years to accomplish)"
+    }
+   ]
+  },
+  {
+   "gdzie": "Znikające wsie",
+   "fakt": "Domy zburzono, żeby nikt nie wrócił.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "demolished entire towns to ensure that the residents could not return"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "evacuated and completely demolished"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "Там дома снесли"
+    }
+   ]
+  },
+  {
+   "gdzie": "Prawda z zagranicy",
+   "fakt": "O wypadku pisze w 1976 roku na Zachodzie radziecki biolog i emigrant Żores Miedwiediew.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "Zhores Medvedev, a Soviet émigré, published the first account of the accident in 1976"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "came to hear about it only in 1976, when Soviet emigrant Zhores Medvedev"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "until 1976, when biologist and Soviet dissident Dr. Zhores Medvedev published an account"
+    }
+   ]
+  },
+  {
+   "gdzie": "Prawda z zagranicy",
+   "fakt": "ZSRR potwierdza katastrofę dopiero w 1989 roku.",
+   "dowody": [
+    {
+     "zrodlo": 10,
+     "cytat": "It took until 1989 for the Soviet authorities to finally acknowledge"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "a secret until 1989"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "The Soviets disclosed details to no one"
+    }
+   ]
+  },
+  {
+   "gdzie": "liczby",
+   "fakt": "Skażenie objęło ogromny teren, na którym mieszkało około 270 tysięcy ludzi.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "exposed 270,000 people"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "home to approximately 270,000 people"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "home to 270,000 people"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "Though 270,000 people lived there"
+    }
+   ]
+  },
+  {
+   "gdzie": "liczby",
+   "fakt": "Źródła podają różną powierzchnię: 20 tysięcy albo 2 tysiące kilometrów kwadratowych. Mniejsza liczba dotyczy terenu skażonego silnie.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "severely contaminating 2,000 square kilometers"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "around 20,000 km²"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "an area of 20,000 square kilometers"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "an area of 20,000 square kilometers"
+    },
+    {
+     "zrodlo": 3,
+     "cytat": "contaminated 20,000 square kilometers"
+    }
+   ]
+  },
+  {
+   "gdzie": "Żores Miedwiediew",
+   "fakt": "Jako pierwszy opisał katastrofę na Zachodzie. Część ekspertów mu nie wierzyła.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "published the first account of the accident in 1976"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "downplaying Medvedev’s accounts"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "As late as 1982, scientists in the West displayed doubt"
+    }
+   ]
+  },
+  {
+   "gdzie": "Mieszkańcy Korabolki",
+   "fakt": "Wieś podzielono. Rosyjską część wysiedlono i zburzono, a tatarską zostawiono.",
+   "dowody": [
+    {
+     "zrodlo": 11,
+     "cytat": "only ethnic Russians were relocated"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "в Русскую Караболку народ потихоньку потянулся обратно"
+    },
+    {
+     "zrodlo": 6,
+     "cytat": "Its Tatar and Russian halves were handed two separate futures"
+    }
+   ]
+  },
+  {
+   "gdzie": "Żołnierze i więźniowie",
+   "fakt": "Według projektu „Seventeen Moments in Soviet History” żołnierzy wysłano do usuwania skażenia, a więźniów z pobliskich baraków zostawiono na miejscu.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "Prisoners in barracks living nearby were left in place"
+    }
+   ]
+  },
+  {
+   "gdzie": "pewne",
+   "fakt": "Zbiornik wybuchł, bo zawiodło chłodzenie. Nie był to wybuch jądrowy, tylko chemiczny.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "Chemical explosion involving highly radioactive waste"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "The cooling system of a cistern containing radioactive waste had failed"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "one of the Mayak plant’s cooling systems failed"
+    }
+   ]
+  },
+  {
+   "gdzie": "pewne",
+   "fakt": "Do powietrza trafiło około 20 milionów kiurów.",
+   "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "The blast issued into the earth’s atmosphere 20 million curies"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "released an estimated 20 million curies"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "flinging 20 million curies of radioactive material into the sky"
+    }
+   ]
+  },
+  {
+   "gdzie": "pewne",
+   "fakt": "Władze ZSRR ukrywały katastrofę ponad 30 lat.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "The Chelyabinsk accident was kept secret"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "It took until 1989 for the Soviet authorities to finally acknowledge"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "a secret until 1989"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "The Soviets disclosed details to no one"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Nie wiadomo. „Mental Floss” podaje 300 zmarłych w samej Korabolce w ciągu kilku dni.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 11,
+     "cytat": "300 of the village’s 5000 residents died of radiation poisoning"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "CIA wiedziała o wypadku co najmniej od 1960 roku i nie podała tego do wiadomości. Thomas Rabl uważa, że chroniono w ten sposób własny przemysł jądrowy.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "learned of the incident but did not make the information public"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "by 1960 its network of informants and aerial spy photos"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Miasto przy zakładzie było tajne, więc użyto nazwy najbliższego miasta z mapy, Kysztymu.",
+   "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "named after a nearby village, the only population point on published maps"
+    },
+    {
+     "zrodlo": 15,
+     "cytat": "it was the closest known settlement"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "the disaster was named after Kyshtym, the nearest known town"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "it didn’t happen in Kyshtym"
+    }
+   ]
+  },
+  {
+   "gdzie": "dziś",
+   "fakt": "Zakład nadal działa i przerabia zużyte paliwo jądrowe.",
+   "dowody": [
+    {
+     "zrodlo": 11,
+     "cytat": "still operates in Chelyabinsk, reprocessing spent nuclear fuel"
+    },
+    {
+     "zrodlo": 3,
+     "cytat": "to reprocess spent nuclear fuel"
+    },
+    {
+     "zrodlo": 4,
+     "cytat": "reprocesses some 200 tons of spent nuclear fuel"
+    }
+   ]
+  },
+  {
+   "gdzie": "dziś",
+   "fakt": "W międzynarodowej skali wypadków ma szósty, przedostatni stopień. Wyżej są tylko Czarnobyl i Fukushima.",
+   "dowody": [
+    {
+     "zrodlo": 15,
+     "cytat": "6"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "it would be classed as level 6"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "after Fukushima and Chernobyl, the third biggest nuclear disaster is called Kyshtym"
+    }
+   ]
+  }
+ ]
+}

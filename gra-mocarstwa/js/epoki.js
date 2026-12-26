@@ -104,17 +104,25 @@
   });
 
   // ---- Technologie: te same skutki, nazwy z epoki ---------------------------------------------------------------------------------
-  const przerob = (baza, nazwy) => Object.fromEntries(Object.entries(Z.DRZEWKO[baza]).map(([g, G]) => [g, Object.assign({}, G, { l: G.l.map((T, i) => Object.assign({}, T, { id: nazwy[g][i][0], nazwa: nazwy[g][i][1] })) })]));
+  const przerob = (baza, nazwy) => Object.fromEntries(Object.entries(Z.DRZEWKO[baza]).map(([g, G]) => [g, Object.assign({}, G, nazwy[g].tytul || {}, { l: G.l.map((T, i) => Object.assign({}, T, { id: nazwy[g][i][0], nazwa: nazwy[g][i][1] }, nazwy[g][i][2] ? { mod: nazwy[g][i][2] } : {})) })]));
   Z.dodajDrzewko('1914', przerob('1936', {
     wojsko: [['karabiny', 'Karabiny maszynowe'], ['rotacyjne', 'Silniki rotacyjne'], ['piechotalot', 'Współpraca piechoty i lotnictwa'], ['turbiny', 'Okręty na turbiny parowe'], ['nasluchdzwiek', 'Nasłuch dźwiękowy'], ['czolgi', 'Czołgi']],
     gospodarka: [['tasma14', 'Ruchoma taśma w fabryce'], ['azot', 'Nawozy azotowe'], ['kotly', 'Oszczędne maszyny parowe'], ['prad14', 'Prąd w miastach'], ['swidry', 'Obrotowe świdry'], ['stal14', 'Stal szybkotnąca']],
     spoleczenstwo: [['kino', 'Kino i kroniki filmowe'], ['wodociagi', 'Wodociągi i higiena'], ['ubezp14', 'Kasy chorych'], ['uniw14', 'Szkoły wieczorowe'], ['transfuzja', 'Przetaczanie krwi'], ['radiofonia', 'Radiofonia']],
-    wywiad: [['fot14', 'Zdjęcia z balonów'], ['kody', 'Nowe szyfry wojskowe'], ['telegraf', 'Nasłuch radiotelegrafu'], ['kontr14', 'Kontrola listów'], ['plakaty', 'Plakaty i ulotki'], ['biuro', 'Biuro szyfrów']]
+    wywiad: [['fot14', 'Zdjęcia z balonów'], ['kody', 'Nowe szyfry wojskowe'], ['telegraf', 'Nasłuch radiotelegrafu'], ['kontr14', 'Kontrola listów'], ['plakaty', 'Plakaty i ulotki'], ['biuro', 'Biuro szyfrów']],
+    energia: [['wolfram', 'Żarówki wolframowe'], ['duraluminium', 'Duraluminium'], ['bakelit', 'Bakelit'], ['wodne14', 'Elektrownie wodne'], ['rad14', 'Badania promieniowania'], ['wysokienap', 'Linie wysokiego napięcia']],
+    ekspansja: [['sterowce', 'Sterowce'], ['polarne14', 'Statki polarne'], ['radiostatki', 'Radio na statkach'], ['skafandry', 'Skafandry nurkowe'], ['zyrokompas', 'Żyrokompas'], ['wodnoplaty', 'Wodnopłaty']],
+    medycyna: [['rentgen14', 'Rentgen w szpitalach'], ['salwarsan', 'Salwarsan'], ['szpitalepol', 'Szpitale polowe'], ['pasteryzacja', 'Pasteryzacja mleka'], ['chinina', 'Chinina dla wszystkich'], ['surowice', 'Surowice i szczepionki']],
+    informatyka: [['centrale', 'Centrale telefoniczne'], ['liczydla', 'Maszyny do liczenia'], ['kablemorskie', 'Kable podmorskie'], ['tabulatory', 'Tabulatory'], ['triody', 'Lampa wzmacniająca'], ['miedzymiastowe', 'Rozmowy międzymiastowe']]
   }));
   Z.dodajDrzewko('1962', przerob('2026', {
     wojsko: [['ppanc', 'Rakiety przeciwpancerne'], ['naddzwiek', 'Myśliwce naddźwiękowe'], ['smiglowce', 'Śmigłowce szturmowe'], ['okretyatom', 'Okręty o napędzie atomowym'], ['plot', 'Rakiety przeciwlotnicze'], ['samosterujace', 'Rakiety samosterujące']],
     gospodarka: [['automatyka', 'Automatyka w fabrykach'], ['zielona', 'Zielona rewolucja'], ['ogniwa', 'Ogniwa słoneczne'], ['seryjne', 'Seryjne elektrownie atomowe'], ['morskie', 'Wiercenia na morzu'], ['powielajace', 'Reaktory powielające']],
     spoleczenstwo: [['maszyny', 'Komputery w urzędach'], ['polio', 'Szczepionka na polio'], ['tvszkola', 'Telewizja edukacyjna'], ['elektryczne', 'Elektryczne koleje'], ['przeszczepy', 'Przeszczepy i nowe leki'], ['scalone', 'Układy scalone']],
-    wywiad: [['samszpieg', 'Samoloty szpiegowskie'], ['szyfrkomp', 'Szyfry komputerowe'], ['satszpieg', 'Pierwsze satelity szpiegowskie'], ['lacznosc62', 'Ochrona łączności'], ['tvsat', 'Telewizja na cały świat'], ['satlacz', 'Rozmowy przez satelitę']]
+    wywiad: [['samszpieg', 'Samoloty szpiegowskie'], ['szyfrkomp', 'Szyfry komputerowe'], ['satszpieg', 'Pierwsze satelity szpiegowskie'], ['lacznosc62', 'Ochrona łączności'], ['tvsat', 'Telewizja na cały świat'], ['satlacz', 'Rozmowy przez satelitę']],
+    energia: [['tytan', 'Stopy tytanu'], ['gazociagi', 'Gazociągi na wielkie odległości'], ['szczytowe', 'Elektrownie szczytowo-pompowe', { prad: 0.12 }], ['laser62', 'Pierwsze lasery'], ['wlokna', 'Włókna węglowe'], ['nadprzew62', 'Magnesy nadprzewodzące']],
+    ekspansja: [['nosne', 'Rakiety nośne'], ['stacjepol', 'Całoroczne stacje polarne'], ['batyskafy', 'Batyskafy'], ['sondy', 'Sondy kosmiczne'], ['orbitalne62', 'Stacje orbitalne'], ['jonowy', 'Silnik jonowy']],
+    medycyna: [['usg', 'Ultrasonografia'], ['odra', 'Szczepionka na odrę'], ['rehab', 'Nowoczesna rehabilitacja'], ['pszenica', 'Karłowa pszenica'], ['dializa', 'Sztuczna nerka'], ['kodgen', 'Kod genetyczny']],
+    informatyka: [['tranzystory', 'Tranzystory w urzędach'], ['szyfr62', 'Elektroniczne szyfry', { duchy: 0.1 }], ['mikrofale', 'Łączność mikrofalowa'], ['mikroproc', 'Mikroprocesory'], ['jezyki', 'Języki programowania', { podatki: 0.03, nauka: 0.05 }], ['siec62', 'Pierwsza sieć komputerów', { nauka: 0.15, pkb: 0.02 }]]
   }));
 })(typeof window !== 'undefined' ? window : globalThis);

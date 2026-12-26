@@ -171,19 +171,21 @@
    "id": "operacja-rolling-thunder-polnocny-wietnam-rejon-thanh-hoa-1965",
    "kat": "konflikty-1965",
    "typ": "znacznik",
-   "nazwa": "Operacja Rolling Thunder – Północny Wietnam (rejon Thanh Hóa)",
-   "data": "2 marca 1965 r. – 1 listopada 1968 r.",
+   "nazwa": "Operacja Rolling Thunder",
+   "data": "2 marca 1965 r. - 1 listopada 1968 r.",
    "miejsceRegion": "Demokratyczna Republika Wietnamu (Wietnam Północny)",
-   "lat": 19.81,
-   "lng": 105.78,
-   "kolor": "#ff5252",
+   "lat": 19.5,
+   "lng": 105.6,
+   "kolor": "#367ef2",
    "symbol": "nalot",
-   "opis": "Stany Zjednoczone rozpoczęły długotrwałą kampanię bombardowań Wietnamu Północnego w ramach eskalacji wojny wietnamskiej. Jej celem było wzmocnienie pozycji rządu Wietnamu Południowego, utrudnienie dostaw ludzi i zaopatrzenia dla sił walczących na południu oraz wywarcie stopniowo zwiększanego nacisku na władze w Hanoi. Kampania angażowała przede wszystkim amerykańskie lotnictwo i marynarkę wojenną. Pomimo wieloletnich bombardowań i zniszczeń infrastruktury transportowej nie doprowadziła do przerwania północnowietnamskiego wsparcia dla działań na południu ani do ustępstw politycznych na warunkach oczekiwanych przez USA. Wiosną 1968 r. ograniczono zakres bombardowań, a 31 października prezydent Lyndon B. Johnson ogłosił całkowite wstrzymanie bombardowania Wietnamu Północnego, obowiązujące od 1 listopada, w związku z rokowaniami pokojowymi. W opracowaniach występują także daty 31 października i 2 listopada 1968 r. jako zakończenie operacji. Wstrzymanie kampanii nie zakończyło wojny ani amerykańskich działań zbrojnych w Indochinach.",
+   "opis": "Od 2 marca 1965 r. do 1 listopada 1968 r. lotnictwo USA prowadziło operację „Rolling Thunder”, czyli stałe bombardowanie Wietnamu Północnego. Miała ona stopniowanym naciskiem skłonić Hanoi do zaprzestania wspierania wojny na Południu, a zarazem nie sprowokować Chin i ZSRR. O celach decydowali prezydent Lyndon Johnson i sekretarz obrony Robert McNamara, a wykonaniem kierował dowódca sił na Pacyfiku, adm. Ulysses Grant Sharp. Pierwszego dnia ponad sto samolotów zaatakowało skład amunicji w Xom Bang i bazę morską w Quang Khe, tracąc pięć maszyn. Naloty przesuwano stopniowo na północ, od dróg i mostów po przemysł, ale długo wyłączano z nich rejon Hanoi i Hajfongu oraz pas przy granicy chińskiej. Obrona, oparta na sprzęcie radzieckim, liczyła w 1965 r. około 5 tys. dział, a dwa lata później 10 tys. W lipcu 1965 r. radziecka obsługa po raz pierwszy zestrzeliła amerykański samolot rakietą. Wiosną 1968 r. prezydent ograniczył naloty do południowej części kraju, a jesienią wstrzymał je całkowicie. Amerykanie wykonali ponad 300 tys. lotów bojowych, zrzucili 864 tys. ton bomb i rakiet i stracili 922 samoloty, podczas gdy Hanoi ogłosiło zestrzelenie 3243. CIA oceniała w maju 1967 r., że zginęło dotąd około 21 tys. mieszkańców Północy, a operacja nie zatrzymała przerzutu na Południe.",
    "panstwa": [
-    "Wietnam",
     "Stany Zjednoczone"
    ],
-   "zrodloInformacji": "dokument-1965"
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "opisZrodla": "1) [J. Van Staaveren, Gradual Failure. The Air War over North Vietnam 1965-1966, Air Force History and Museums Program, Waszyngton 2002, s. 83-84](https://archive.org/details/DTIC_ADA440196); 2) A. Dmochowski, Wietnam 1962-1975, Bellona, Warszawa 2003, s. 102-104, 150-151; 3) [S. J. Cox, H-Gram 017, Naval History and Heritage Command, Waszyngton 2018](https://www.history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-017/h-017-2.html); 4) [J. T. Correll, Rolling Thunder, „Air & Space Forces Magazine”, 2017](https://www.airandspaceforces.com/article/rolling-thunder/); 5) [„Vietnam Courier”, Hanoi, 11.11.1968, s. 1, 4](https://archive.org/details/vietnam-courier.1968-11-11); 6) [Estimated Casualties in North Vietnam Resulting From the Rolling Thunder Program, CIA, 21 maja 1967](https://archive.org/details/cia-readingroom-document-cia-rdp78s02149r000200020003-4)",
+   "opisUwagi": "Straty lotnictwa: 922 samoloty według źródeł amerykańskich, 3243 według władz w Hanoi. Koniec operacji: rozkaz ogłoszono 31 października, w Wietnamie obowiązywał od 1 listopada.",
+   "kronika": "zw86-1-2"
   },
   {
    "rok": 1965,
@@ -474,20 +476,23 @@
    "id": "nawiazanie-stosunkow-dyplomatycznych-rfn-i-izraela-bonn-1965",
    "kat": "dyplomacja-1965",
    "typ": "znacznik",
-   "nazwa": "Nawiązanie stosunków dyplomatycznych RFN i Izraela – Bonn",
+   "nazwa": "Stosunki dyplomatyczne RFN z Izraelem",
    "data": "12 maja 1965 r.",
    "miejsceRegion": "Bonn (Republika Federalna Niemiec), Izrael",
-   "lat": 50.73,
-   "lng": 7.1,
+   "lat": 50.7344,
+   "lng": 7.0955,
    "kolor": "#ffd740",
-   "symbol": "dwie-flagi",
+   "symbol": "pioro",
    "rozmiar": 0.75,
-   "opis": "Republika Federalna Niemiec i Izrael uzgodniły nawiązanie pełnych stosunków dyplomatycznych poprzez wymianę pism pomiędzy kanclerzem Ludwigiem Erhardem a premierem Lewim Eszkolem. Porozumienie było kolejnym etapem kontaktów rozpoczętych po II wojnie światowej, w tym po układzie luksemburskim z 1952 r. dotyczącym świadczeń na rzecz Izraela i ofiar prześladowań nazistowskich. W sierpniu 1965 r. funkcje pierwszych ambasadorów objęli Rolf Friedemann Pauls ze strony RFN i Aszer Ben Natan ze strony izraelskiej. Decyzję poprzedziły spory związane z polityką RFN wobec państw arabskich, niemiecką pomocą dla Izraela i rywalizacją dyplomatyczną RFN z NRD. Formalizacja stosunków nie oznaczała zamknięcia sporów o odpowiedzialność za Zagładę i jej następstwa.",
+   "opis": "12 maja 1965 r. Republika Federalna Niemiec i Izrael nawiązały stosunki dyplomatyczne, 20 lat po zakończeniu wojny i zagłady europejskich Żydów. Od umowy luksemburskiej z 1952 r. Bonn wypłacało odszkodowania, a od końca lat pięćdziesiątych po cichu dostarczało Izraelowi broń. Zwlekało jednak z wymianą ambasadorów, bo obawiało się, że państwa arabskie uznają wtedy Niemiecką Republikę Demokratyczną (NRD). Jesienią 1964 r. prasa ujawniła dostawy uzbrojenia, a przywódca NRD Walter Ulbricht od 24 lutego do 2 marca 1965 r. gościł w Egipcie. 7 marca kanclerz Ludwig Erhard ogłosił zamiar nawiązania stosunków, a warunki uzgadniał w Izraelu poseł Kurt Birrenbach. W listach Erharda i premiera Izraela Lewiego Eszkola zapisano pomoc gospodarczą zamiast dalszych dostaw broni. Dziesięć państw arabskich zerwało stosunki z Bonn, a Libia, Maroko i Tunezja nie przyłączyły się do nich. Eszkol zarzucał wcześniej Bonn kapitulację przed prezydentem Egiptu Gamalem Abd an-Naserem, a władze NRD potępiły wymianę ambasadorów. Pierwszy ambasador RFN Rolf Pauls złożył 19 sierpnia listy uwierzytelniające prezydentowi Zalmanowi Szazarowi. RFN odnowiła stosunki z Jordanią w 1967 r., a z Egiptem w 1972 r.",
    "panstwa": [
     "Niemcy",
     "Izrael"
    ],
-   "zrodloInformacji": "dokument-1965"
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "opisZrodla": "1) [K. Wambach, Aufnahme diplomatischer Beziehungen zwischen der Bundesrepublik Deutschland und Israel, Fundacja Konrada Adenauera](https://www.kas.de/en/web/geschichte-der-cdu/calendar-detail/-/content/aufnahme-diplomatischer-beziehungen-zwischen-der-bundesrepublik-deutschland-und-israel); 2) [12. Mai 1965, Deutschland-Chronik, Bundeszentrale für politische Bildung](https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/131617/12-mai-1965/); 3) [L. De Vita, Annäherung im Schatten der Hallstein-Doktrin, „Aus Politik und Zeitgeschichte”, 30 stycznia 2015 r.](https://www.bpb.de/shop/zeitschriften/apuz/199902/annaeherung-im-schatten-der-hallstein-doktrin/); 4) [Establishment of Israel-German Diplomatic Relations Announced, Jewish Telegraphic Agency, 14 maja 1965 r.](https://www.jta.org/archive/establishment-of-israel-german-diplomatic-relations-announced)",
+   "opisUwagi": "Stanowisko arabskie znane jest tu z opracowań niemieckich i depesz agencyjnych.",
+   "kronika": "zw95-1-11"
   },
   {
    "rok": 1965,
@@ -741,19 +746,20 @@
    "id": "ogloszenie-zwiekszenia-amerykanskich-sil-w-wietnamie-1965",
    "kat": "konflikty-1965",
    "typ": "znacznik",
-   "nazwa": "Ogłoszenie zwiększenia amerykańskich sił w Wietnamie",
+   "nazwa": "Johnson zwiększa siły do 125 tysięcy",
    "data": "28 lipca 1965 r.",
    "miejsceRegion": "Waszyngton (Stany Zjednoczone); Republika Wietnamu (Wietnam Południowy)",
-   "lat": 38.9,
-   "lng": -77.04,
-   "kolor": "#ff5252",
+   "lat": 38.8977,
+   "lng": -77.0365,
+   "kolor": "#ffd740",
    "symbol": "mikrofon",
-   "opis": "Prezydent Lyndon B. Johnson podczas konferencji prasowej w Białym Domu ogłosił zwiększenie liczby żołnierzy amerykańskich w Wietnamie z około 75 tys. do 125 tys. oraz zamiar podniesienia miesięcznej liczby powołań do służby wojskowej z około 17 tys. do 35 tys. Zapowiedział skierowanie dywizji aeromobilnej i innych jednostek oraz możliwość dalszego zwiększania sił na wniosek dowództwa, kierowanego przez generała Williama C. Westmorelanda. Johnson nie zdecydował wówczas o powołaniu jednostek rezerwowych do czynnej służby. Decyzja była kolejnym etapem przechodzenia od ograniczonego zaangażowania do szerokiego udziału regularnych wojsk USA w wojnie. Wskazane liczby określały ogłoszone plany rozmieszczenia i poboru, a nie natychmiast osiągnięty stan osobowy.",
+   "opis": "28 lipca 1965 r. prezydent USA Lyndon Johnson ogłosił na konferencji prasowej w Białym Domu zwiększenie sił w Wietnamie z 75 do 125 tys. żołnierzy. Wiosenna ofensywa Viet Congu rozbiła wiele batalionów rządowych i groziła upadkiem Wietnamu Południowego. Gen. William Westmoreland prosił w czerwcu o łącznie 44 bataliony bojowe, a sekretarz obrony Robert McNamara poparł go po wizycie w Sajgonie. Przed wciągnięciem kraju w wojnę bez wyjścia ostrzegał podsekretarz stanu George Ball, lecz na naradzie nikt inny nie zgłosił sprzeciwu. Johnson zapowiedział natychmiastowe wysłanie 1. Dywizji Kawalerii Powietrznej i dodał, że później pojadą następni. Miesięczny pobór podniósł z 17 do 35 tys. ludzi, ale nie powołał rezerw i nie wystąpił do Kongresu o wypowiedzenie wojny. Zadeklarował zarazem gotowość przejścia „z pola bitwy do stołu konferencyjnego”. Pekin odpowiedział, że Stany Zjednoczone przechodzą od wojny prowadzonej rękami Sajgonu do własnej wojny lokalnej. W ciągu dwóch lat liczba żołnierzy USA zbliżyła się do pół miliona. Historycy uznają tę decyzję za właściwy początek wielkiej wojny lądowej, bo Johnson publicznie pomniejszył jej skalę i nie podał końcowej liczby wojsk.",
    "panstwa": [
-    "Stany Zjednoczone",
-    "Wietnam"
+    "Stany Zjednoczone"
    ],
-   "zrodloInformacji": "dokument-1965"
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "opisZrodla": "1) [The President’s News Conference, 28 lipca 1965, The American Presidency Project, University of California, Santa Barbara](https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-1038); 2) [G. A. Cosmas, The Joint Chiefs of Staff and the War in Vietnam 1960-1968, cz. 2, Office of Joint History, Waszyngton 2012, s. 306-310](https://archive.org/details/DTIC_ADA557393); 3) A. Dmochowski, Wietnam 1962-1975, Bellona, Warszawa 2003, s. 108-109; 4) [„Peking Review”, Pekin, nr 32/1965, s. 17-18](https://archive.org/details/peking-review-1965-32)",
+   "kronika": "zw86-1-7"
   },
   {
    "rok": 1965,
@@ -1167,19 +1173,22 @@
    "kat": "konflikty-1965",
    "typ": "znacznik",
    "nazwa": "Bitwa w dolinie Ia Drang",
-   "data": "14–18 listopada 1965 r.",
+   "data": "14-18 listopada 1965 r.",
    "miejsceRegion": "Dolina Ia Drang, okolice masywu Chu Pong, prowincja Gia Lai (Republika Wietnamu)",
-   "lat": 13.57,
-   "lng": 107.71,
+   "lat": 13.5667,
+   "lng": 107.7167,
    "kolor": "#ff5252",
    "symbol": "bitwa",
    "rozmiar": 1.35,
-   "opis": "W następstwie działań w rejonie Plei Me doszło do starcia regularnych wojsk amerykańskich z oddziałami Ludowej Armii Wietnamu w zachodniej części Wyżyny Centralnej. Po stronie amerykańskiej walczyły m.in. 1. i 2. batalion 7. pułku kawalerii, należącego do 1. Dywizji Kawalerii (Aeromobilnej), a także elementy 2. batalionu 5. pułku kawalerii, a po stronie północnowietnamskiej jednostki 32., 33. i 66. pułku. Pierwszą fazę walk, w rejonie lądowiska X-Ray, prowadził po stronie amerykańskiej 1. batalion pod dowództwem podpułkownika Harolda G. Moore'a. Kolejna faza, w rejonie lądowiska Albany, przyniosła szczególnie ciężkie straty 2. batalionowi. Walki wykazały możliwości i ograniczenia amerykańskiego transportu śmigłowcowego oraz wsparcia ogniowego w starciu z regularnymi formacjami przeciwnika. Obie strony przedstawiały rezultat jako sukces; starcie nie przyniosło rozstrzygnięcia całej kampanii ani trwałego zakończenia zagrożenia w regionie. Zakres 14–18 listopada dotyczy dwóch głównych starć, a nie całej, dłuższej kampanii w okolicach Plei Me.",
+   "opis": "Od 14 do 18 listopada 1965 r. w dolinie Ia Drang, u stóp masywu Chu Pong przy granicy kambodżańskiej, amerykańska 1. Dywizja Kawalerii stoczyła pierwszą dużą bitwę z regularną armią Wietnamu Północnego. Dywizja, przerzucana śmigłowcami, szukała pułków cofających się spod Plei Me. 14 listopada przed południem ppłk Harold Moore wylądował z 1. Batalionem 7. Pułku Kawalerii na polanie oznaczonej „X-Ray”. Nie wiedział, że w pobliżu stoją świeży 66. Pułk i część 33. Pułku, którymi na miejscu kierował Nguyen Huu An z dowództwa Frontu B3. Przez dwa dni Wietnamczycy szturmowali lądowisko, często z bardzo bliska, aby uniknąć ognia artylerii. Odrzuciły ich haubice, śmigłowce szturmowe i bombowce B-52, użyte po raz pierwszy do bezpośredniego wsparcia piechoty. 17 listopada 2. Batalion 7. Pułku ppłk. Roberta McDade’a, maszerujący do polany „Albany”, wpadł na 8. Batalion 66. Pułku i w walce wręcz stracił niemal 40% ludzi. Amerykanie stracili 79 zabitych na „X-Ray” i 151-155 pod „Albany”, a straty przeciwnika ocenili w całej kampanii na 3561 zabitych. Hanoi ogłosiło zniszczenie dwóch amerykańskich batalionów. Obie strony uznały bitwę za swój sukces: gen. William Westmoreland zobaczył w niej potwierdzenie wojny na wyniszczenie, a dowódcy Północy dowód, że walka na małą odległość odbiera USA przewagę ognia.",
    "panstwa": [
-    "Wietnam",
-    "Stany Zjednoczone"
+    "Stany Zjednoczone",
+    "Wietnam"
    ],
-   "zrodloInformacji": "dokument-1965"
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "opisZrodla": "1) [J. M. Carland, Stemming the Tide, May 1965 to October 1966, U.S. Army Center of Military History, Waszyngton 2000, s. 113-149](https://archive.org/details/CMHPub91-5); 2) [M. L. Pribbenow, The Fog of War. The Vietnamese View of the Ia Drang Battle, 2001](https://cherrieswriter.com/2017/01/17/the-fog-of-war-the-vietnamese-view-of-the-ia-drang-battle/); 3) [Ho Khang, Chien dich Plei Me, „Nhan Dan”, Hanoi 2005](https://special.nhandan.vn/chien-dich-plei-me/index.html); 4) [SIGINT and the Battle of the Ia Drang Valley, National Security Agency](https://archive.org/details/SIGINT_and_the_Battle_of_the_Ia_Drang_Valley-nsa)",
+   "opisUwagi": "Straty Północy (3561 zabitych) to szacunek armii USA; w raporcie Północy z 1966 r. mowa z kolei o 559 zabitych Amerykanach, gdy armia USA podała 305 w całej kampanii.",
+   "kronika": "zw86-1-10"
   },
   {
    "rok": 1965,
@@ -3032,27 +3041,35 @@
    "id": "ruch-transport-australijskiego-batalionu-do-wietnamu-poludniowego-1965",
    "kat": "indochiny-1965",
    "typ": "ruch",
-   "nazwa": "Transport australijskiego batalionu do Wietnamu Południowego",
-   "data": "27 maja–8 czerwca 1965 r.",
+   "nazwa": "Australijczycy i Nowozelandczycy → Bien Hoa",
+   "data": "27 maja - 21 lipca 1965 r.",
    "strona": "Australia",
    "pkt": [
     [
-     -33.87,
-     151.21
+     -33.868,
+     151.207
     ],
     [
-     10.35,
-     107.08
+     10.346,
+     107.084
+    ],
+    [
+     10.977,
+     106.818
     ]
    ],
    "kolor": "#00e5ff",
    "rodzajRuchu": "przerzut",
    "grubosc": 3,
-   "opis": "Transportowiec HMAS Sydney przewiózł żołnierzy oraz wyposażenie australijskiego 1 RAR.",
+   "opis": "Od 27 maja do lipca 1965 r. Australia i Nowa Zelandia przerzuciły do Bien Hoa pod Sajgonem swoje pierwsze oddziały bojowe w tej wojnie. Oba rządy uważały obecność USA w Azji za podstawę własnego bezpieczeństwa i odpowiedziały na prośbę Waszyngtonu. Trzonem sił był 1. Batalion Królewskiego Pułku Australijskiego, a całością kontyngentu dowodził płk Oliver Jackson. 27 maja z Sydney wypłynął dawny lotniskowiec HMAS „Sydney” z 347 żołnierzami, pojazdami i zapasami. Po czternastu dniach, 10 czerwca, statek dotarł do Vung Tau, gdzie wojsko przejęły amerykańskie barki. Resztę batalionu przewiozły w dwa tygodnie wynajęte odrzutowce linii Qantas z bazy Richmond do Sajgonu. W lipcu dołączyła nowozelandzka 161. Bateria Artylerii z haubicami 105 mm. Batalion wszedł w skład amerykańskiej 173. Brygady Powietrznodesantowej, ale do września rząd w Canberze pozwalał mu tylko na obronę bazy i jej okolic. W styczniu 1966 r., już bez tych ograniczeń, odkrył pod Cu Chi rozległy zespół tuneli z dowództwem Viet Congu, a przez rok stracił 23 żołnierzy. Doświadczenia ze współpracy z Amerykanami skłoniły Australijczyków do utworzenia w 1966 r. samodzielnej grupy zadaniowej w Nui Dat.",
    "panstwa": [
     "Australia",
-    "Wietnam"
-   ]
+    "Nowa Zelandia"
+   ],
+   "opisZrodla": "1) [50th Anniversary of the Deployment of the First Australian Combat Troops, Australian War Memorial, Canberra 2015](https://www.awm.gov.au/media/press-releases/1rar-02); 2) [1st Battalion, Royal Australian Regiment, Australian War Memorial](https://www.awm.gov.au/unit/U53496); 3) [Bien Hoa Province, Anzac Portal, Department of Veterans’ Affairs, Canberra](https://anzacportal.dva.gov.au/node/574); 4) [S. R. Larsen, J. L. Collins Jr., Allied Participation in Vietnam, Department of the Army, Waszyngton 1975, s. 89-93, 106](https://archive.org/details/CMHPub90-5)",
+   "opisUwagi": "Bateria nowozelandzka: 21 lipca jako data przybycia według armii USA, 16 lipca jako początek działań według komisji upamiętnienia wojny.",
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw86-1-12a"
   },
   {
    "rok": 1965,
@@ -3370,38 +3387,38 @@
    "id": "ruch-desant-amerykanskiej-piechoty-morskiej-w-da-nang-1965",
    "kat": "ruchy-indochiny-1965",
    "typ": "ruch",
-   "nazwa": "Desant amerykańskiej piechoty morskiej w Da Nang",
+   "nazwa": "Amerykańska piechota morska → Da Nang",
    "data": "8 marca 1965 r.",
-   "miejsceRegion": "Okinawa; Da Nang, Republika Wietnamu",
    "strona": "Stany Zjednoczone",
    "pkt": [
     [
-     26.2,
-     127.65
+     26.196,
+     127.646
     ],
     [
-     21,
-     121.5
+     16.118,
+     108.21
     ],
     [
-     17.5,
-     112
+     16.092,
+     108.145
     ],
     [
-     16.07,
-     108.22
+     16.044,
+     108.199
     ]
    ],
    "kolor": "#e040fb",
    "grubosc": 4,
-   "trasa": "Okinawa; Da Nang, Republika Wietnamu",
-   "opis": "W związku z zagrożeniem bazy lotniczej Da Nang gen. William Westmoreland wystąpił o wysłanie dwóch batalionów Marines. Przygotowania prowadziła 9. Brygada Ekspedycyjna Marines pod dowództwem gen. bryg. Fredericka Karcha. 1 marca przedstawiciele USA omówili rozmieszczenie z władzami wojskowymi Wietnamu Południowego. 7 marca czasu lokalnego wydano ostateczny rozkaz przerzutu. 8 marca od strony morza wylądował batalionowy zespół bojowy 3/9, utworzony z 3. Batalionu 9. Pułku Marines. Z Okinawy drogą powietrzną przybywał równocześnie zespół 1/3, oparty na 1. Batalionie 3. Pułku Marines. Dowódcą tego batalionu był ppłk Herbert Bain. Początkowo zadaniem obu jednostek była ochrona bazy. 9 marca brygada przejęła kontrolę nad obecnym już w Da Nang zgrupowaniem lotniczym Marines, przekształconym w MAG-16. Do końca marca siły brygady wzrosły do niemal 5 tys. osób. Nie jest to liczebność samego desantu z 8 marca. Rozmieszczenie stanowiło przejście od misji doradczej do udziału regularnych amerykańskich batalionów bojowych.",
+   "opis": "8 marca 1965 r. 9. Ekspedycyjna Brygada Piechoty Morskiej USA zaczęła lądować w Da Nang, jako pierwsza amerykańska jednostka bojowa wojsk lądowych w Wietnamie Południowym. O ochronę tamtejszej bazy lotniczej poprosił gen. William Westmoreland, który obawiał się ataków Viet Congu. Brygada, dowodzona przez gen. Fredericka Karcha, składała się z dwóch batalionów i oddziałów wsparcia, razem około 3500 ludzi. O 5.45 cztery okręty wiceadmirała Dona Wulzena stanęły na kotwicy cztery kilometry od brzegu. Wysoka fala zrywała liny i opóźniła desant o godzinę, więc pierwszy rzut 3. Batalionu 9. Pułku dotarł na plażę „Red Beach 2” dopiero po dziewiątej. Na piasku czekali dowódca I Korpusu gen. Nguyen Chanh Thi, burmistrz i dziewczęta z girlandami kwiatów. Kolumna ruszyła potem drogą nr 1 na lotnisko, a z Okinawy przyleciały pierwsze samoloty z 1. Batalionem 3. Pułku. Rozkaz zakazywał brygadzie działań przeciw partyzantom poza obroną bazy, a do walki tego dnia nie doszło. Rząd premiera Phan Huy Quata, który o wojska nie prosił, dał zgodę tydzień wcześniej, natomiast Chiny potępiły desant oświadczeniem z 12 marca. W ciągu kilku miesięcy obrona baz zmieniła się w działania zaczepne, które stopniowo wciągnęły do walki setki tysięcy żołnierzy.",
    "panstwa": [
-    "Stany Zjednoczone",
-    "Wietnam"
+    "Stany Zjednoczone"
    ],
-   "zrodloInformacji": "dokument-ruchy-1965",
-   "rodzajRuchu": "desant-morski"
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "rodzajRuchu": "desant-morski",
+   "opisZrodla": "1) [J. Shulimson, C. M. Johnson, U.S. Marines in Vietnam. The Landing and the Buildup 1965, U.S. Marine Corps, Waszyngton 1978, s. 10-15](https://archive.org/details/usmarinesinvietn00jack_1); 2) [G. A. Cosmas, MACV. The Joint Command in the Years of Escalation 1962-1967, U.S. Army Center of Military History, Waszyngton 2006, s. 177-179](https://archive.org/details/CMHPub91-6); 3) A. Dmochowski, Wietnam 1962-1975, Bellona, Warszawa 2003, s. 107; 4) [„Peking Review”, Pekin, nr 12/1965, s. 3-5](https://archive.org/details/peking-review-1965-12)",
+   "opisUwagi": "Prasa chińska podawała początek desantu na 7 marca, co wynika z różnicy czasu.",
+   "kronika": "zw86-1-3"
   },
   {
    "rok": 1965,
@@ -3680,6 +3697,329 @@
    ],
    "zrodloInformacji": "dokument-ruchy-1965",
    "rodzajRuchu": "natarcie"
+  },
+  {
+   "rok": 1965,
+   "rokDo": 1965,
+   "id": "zw86-1-1",
+   "kat": "konflikty-1965",
+   "typ": "znacznik",
+   "nazwa": "Atak na Pleiku i naloty odwetowe",
+   "data": "7 lutego 1965 r.",
+   "lat": 13.973,
+   "lng": 108.031,
+   "kolor": "#ff5252",
+   "symbol": "dynamit",
+   "rozmiar": 1.35,
+   "opis": "7 lutego 1965 r. oddziały Viet Congu zaatakowały dwa amerykańskie obiekty koło Pleiku na płaskowyżu centralnym. Uderzyły zaraz po świętach Tet, gdy czujność południowowietnamskiej ochrony była obniżona. Do ośrodka doradców wdarło się od sześciu do dziesięciu ludzi, a na lotnisko Camp Holloway, bazę 52. Batalionu Lotniczego armii USA, dwa zespoły z ładunkami i moździerzami. Zginęło ośmiu lub dziewięciu Amerykanów, 128 zostało rannych, a pięć śmigłowców spłonęło. W Sajgonie przebywał wtedy McGeorge Bundy, doradca prezydenta USA do spraw bezpieczeństwa, który wraz z gen. Williamem Westmorelandem zalecił natychmiastowy odwet. Prezydent Lyndon Johnson zgodził się na naloty mimo wizyty radzieckiego premiera Aleksieja Kosygina w Hanoi, a sprzeciwił się im tylko senator Mike Mansfield. Jeszcze tego samego dnia w operacji „Flaming Dart” 29 samolotów z lotniskowców „Coral Sea” i „Hancock” zbombardowało koszary w Dong Hoi, a jeden z nich został zestrzelony. 10 lutego Viet Cong wysadził kwatery amerykańskich żołnierzy w Qui Nhon, zabijając 23 żołnierzy USA i siedmiu Wietnamczyków. Następnego dnia lotnictwo marynarki USA i Wietnamu Południowego uderzyło na koszary w Chanh Hoa i Chap Le. Hanoi, Moskwa i Pekin potępiły naloty, a Waszyngton przeszedł w marcu od pojedynczych odwetów do stałego bombardowania Północy.",
+   "opisZrodla": "1) [J. Van Staaveren, Gradual Failure. The Air War over North Vietnam 1965-1966, Air Force History and Museums Program, Waszyngton 2002, s. 9-24](https://archive.org/details/DTIC_ADA440196); 2) [G. A. Cosmas, The Joint Chiefs of Staff and the War in Vietnam 1960-1968, cz. 2, Office of Joint History, Waszyngton 2012, s. 213-217](https://archive.org/details/DTIC_ADA557393); 3) [J. Shulimson, C. M. Johnson, U.S. Marines in Vietnam. The Landing and the Buildup 1965, U.S. Marine Corps, Waszyngton 1978, s. 5](https://archive.org/details/usmarinesinvietn00jack_1); 4) A. Dmochowski, Wietnam 1962-1975, Bellona, Warszawa 2003, s. 102-103; 5) [„Peking Review”, Pekin, nr 7/1965, s. 4-10](https://archive.org/details/peking-review-1965-07)",
+   "opisUwagi": "Zabici w Pleiku: ośmiu według historii lotnictwa USA, dziewięciu według historii piechoty morskiej i A. Dmochowskiego. Prasa chińska podawała 234 zabitych i rannych.",
+   "panstwa": [
+    "Wietnam"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw86-1-1"
+  },
+  {
+   "rok": 1965,
+   "rokDo": 1965,
+   "id": "zw86-1-11",
+   "kat": "ruchy-indochiny-1965",
+   "typ": "ruch",
+   "nazwa": "Pomoc ZSRR i Chin → Wietnam Północny",
+   "data": "1965-1973",
+   "strona": "ZSRR",
+   "pkt": [
+    [
+     22.817,
+     108.317
+    ],
+    [
+     21.976,
+     106.712
+    ],
+    [
+     21.853,
+     106.761
+    ],
+    [
+     21.025,
+     105.841
+    ]
+   ],
+   "kolor": "#ff1744",
+   "rodzajRuchu": "zaopatrzenie",
+   "grubosc": 5,
+   "opis": "W latach 1965-1973 ZSRR i Chiny przysyłały do Wietnamu Północnego broń, paliwo, żywność, sprzęt przemysłowy i ludzi do jego obsługi. Bez tej pomocy kraj o słabym przemyśle nie mógłby odpierać nalotów i zaopatrywać walczących na Południu. Impuls dała wizyta radzieckiego premiera Aleksieja Kosygina w Hanoi w lutym 1965 r., a wiosną układy podpisał w Moskwie przywódca partii Le Duan. Ładunki szły dwiema drogami: morzem do Hajfongu, przez który wpływało około 4300 ton dziennie, i koleją z Chin przez Lang Son, którą jechało do 1500 ton. Statki przywoziły głównie ropę, ciężarówki i żywność, a pociągi większość uzbrojenia. ZSRR dostarczył rakiety przeciwlotnicze, myśliwce, radary i czołgi oraz instruktorów. Chiny przysyłały broń strzelecką, amunicję i ryż, a od 1965 r. również saperów, kolejarzy i artylerię przeciwlotniczą, łącznie w kilku latach ponad 300 tys. żołnierzy. Lotnictwo USA niszczyło mosty i tory, lecz do 1972 r. nie wolno mu było zaminować portów, a chińskie oddziały stale naprawiały linie. Według historyków wietnamskich chińska pomoc gospodarcza do 1974 r. wyniosła 2872 mln rubli, a radziecka 1831 mln. Hanoi umiało korzystać z obu skłóconych mocarstw, ale przyjaźń z Pekinem osłabła po jego zbliżeniu z USA w 1972 r.",
+   "opisZrodla": "1) [Luong Thi Hong, Brotherly Support. Economic Aid to Vietnam during the American War 1954-1975, „Vestnik NSU” 22 (10), Nowosybirsk 2023, s. 113-121](https://vestnik.nsu.ru/historyphilology/files/a137193084195f59b1de6e2ef251ce56.pdf); 2) [Le Minh Nam, Su giup do cua Trung Quoc trong khang chien chong My cuu nuoc, „Nguoi Quan Sat”, Hanoi 2025](https://nguoiquansat.vn/su-giup-do-cua-trung-quoc-trong-khang-chien-chong-my-cuu-nuoc-212841.html); 3) [W. Thompson, To Hanoi and Back. The United States Air Force and North Vietnam 1966-1973, Air Force History and Museums Program, Waszyngton 2000, s. 33-35, 71](https://archive.org/details/DTIC_ADA439924); 4) A. Dmochowski, Wietnam 1962-1975, Bellona, Warszawa 2003, s. 105, 129, 151",
+   "opisUwagi": "Wartość pomocy zależy od przeliczników i od tego, czy liczyć broń. Wojska chińskie: 310 tys. do 1968 r. według historyka wietnamskiego, a nawet ponad 320 tys. w innych opracowaniach.",
+   "panstwa": [
+    "ZSRR",
+    "Chiny"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw86-1-11"
+  },
+  {
+   "rok": 1965,
+   "rokDo": 1965,
+   "id": "zw86-1-12",
+   "kat": "ruchy-indochiny-1965",
+   "typ": "ruch",
+   "nazwa": "Wojska sojuszników USA → Wietnam Południowy",
+   "data": "1965-1967",
+   "strona": "Korea Południowa",
+   "pkt": [
+    [
+     10.945,
+     106.824
+    ],
+    [
+     10.346,
+     107.084
+    ],
+    [
+     13.777,
+     109.224
+    ],
+    [
+     11.31,
+     106.098
+    ],
+    [
+     10.835,
+     106.96
+    ]
+   ],
+   "kolor": "#7986cb",
+   "rodzajRuchu": "przerzut",
+   "grubosc": 5,
+   "opis": "W latach 1965-1967 u boku armii USA stanęły w Wietnamie Południowym oddziały bojowe i pomocnicze z Korei Południowej, Australii, Nowej Zelandii, Tajlandii i Filipin. Już w kwietniu 1964 r. prezydent USA Lyndon Johnson wezwał inne państwa, by pokazały w tym kraju „więcej flag”. Waszyngton chciał dowieść, że nie prowadzi wojny sam, i w zamian za kontyngenty płacił, zbroił i dawał gwarancje. Pierwsi, w marcu 1965 r., rozlokowali się koło Bien Hoa południowokoreańscy saperzy i lekarze z jednostki „Dove”. W czerwcu do Vung Tau i Bien Hoa przybyli Australijczycy, a jesienią rejon Qui Nhon objęła pierwsza dywizja z Korei. Do października 1966 r. w Tay Ninh rozwinęła się filipińska grupa saperska i medyczna, a latem 1967 r. koło Long Thanh wylądował tajski pułk ochotniczy „Kobry Królowej”. Każdy rząd stawiał własne ograniczenia, więc nie powstało wspólne dowództwo, a jedynie rada uzgadniająca zadania. Viet Cong i Hanoi nazywały te wojska najemnikami i atakowały je tak samo jak Amerykanów. A. Dmochowski podaje około 50 tys. Koreańczyków, ponad 7 tys. Australijczyków, 6 tys. Tajów, 2 tys. Filipińczyków i kilkuset Nowozelandczyków. Poza koreańskimi były to siły raczej symboliczne, a europejscy sojusznicy USA nie przysłali wojsk bojowych.",
+   "opisZrodla": "1) [S. R. Larsen, J. L. Collins Jr., Allied Participation in Vietnam, Department of the Army, Waszyngton 1975, s. 2-5, 13-17, 22, 32-34, 60](https://archive.org/details/CMHPub90-5); 2) A. Dmochowski, Wietnam 1962-1975, Bellona, Warszawa 2003, s. 159-160; 3) [W. Stroock, South Koreans in Vietnam. A Force to Be Reckoned With, „Military Heritage”, 2012](https://warfarehistorynetwork.com/article/south-koreans-in-vietnam-a-force-to-be-reckoned-with/)",
+   "opisUwagi": "Liczebność kontyngentów zmieniała się co roku; podano wielkości z książki A. Dmochowskiego. Brak otwartego źródła wietnamskiego o całości.",
+   "panstwa": [
+    "Korea",
+    "Australia",
+    "Nowa Zelandia",
+    "Tajlandia",
+    "Filipiny"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw86-1-12"
+  },
+  {
+   "rok": 1965,
+   "rokDo": 1965,
+   "id": "zw86-1-12b",
+   "kat": "ruchy-indochiny-1965",
+   "typ": "ruch",
+   "nazwa": "Dywizje południowokoreańskie → Qui Nhon",
+   "data": "29 września 1965 r. - 8 października 1966 r.",
+   "strona": "Korea",
+   "pkt": [
+    [
+     35.102,
+     129.03
+    ],
+    [
+     11.921,
+     109.159
+    ],
+    [
+     13.777,
+     109.224
+    ],
+    [
+     13.096,
+     109.321
+    ],
+    [
+     12.492,
+     109.125
+    ]
+   ],
+   "kolor": "#7986cb",
+   "rodzajRuchu": "przerzut",
+   "grubosc": 5,
+   "opis": "Od września 1965 r. do października 1966 r. Korea Południowa przerzuciła do środkowego Wietnamu dwie dywizje piechoty i brygadę piechoty morskiej. Prezydent Park Chung-hee uzyskał w zamian opłacenie żołnierzy przez USA, nową broń i gwarancję pozostawienia wojsk amerykańskich w Korei. Zgromadzenie Narodowe w Seulu wyraziło zgodę 19 sierpnia 1965 r. Pierwsza ruszyła Stołeczna Dywizja Piechoty „Tygrys” gen. Chae Myung-shina, której główna część stanęła w listopadzie około 10 km na zachód od Qui Nhon. 2. Brygada Piechoty Morskiej „Błękitny Smok” wylądowała w Cam Ranh, a w grudniu przeszła pod Tuy Hoa, gdzie działał północnowietnamski 95. Pułk. Od 5 września do 8 października 1966 r. przybyła 9. Dywizja Piechoty „Biały Koń”, rozmieszczona wokół Ninh Hoa. Koreańczycy chronili drogi nr 1 i 19 oraz porty, a dowodzili sobą sami, współdziałając z Amerykanami na zasadzie próśb. W pierwszym roku Dywizja „Tygrys” ogłosiła zabicie ponad 3 tys. przeciwników przy 290 własnych poległych. Później ujawniono, że koreańskie oddziały zabijały też ludność wiosek, którą podejrzewały o sprzyjanie Viet Congowi. Kontyngent, liczący pod koniec 1966 r. około 45 tys. ludzi, był największy po amerykańskim, a do 1973 r. przez Wietnam przeszło ponad 300 tys. Koreańczyków, z których zginęło 5099.",
+   "opisZrodla": "1) [S. R. Larsen, J. L. Collins Jr., Allied Participation in Vietnam, Department of the Army, Waszyngton 1975, s. 125-143](https://archive.org/details/CMHPub90-5); 2) [W. Stroock, South Koreans in Vietnam. A Force to Be Reckoned With, „Military Heritage”, 2012](https://warfarehistorynetwork.com/article/south-koreans-in-vietnam-a-force-to-be-reckoned-with/); 3) [The Vietnam War and Dispatched Troops, Korea 100, Academy of Korean Studies, Seongnam](https://dh.aks.ac.kr/Korea100/wiki/index.php/The_Vietnam_War_and_Dispatched_Troops); 4) A. Dmochowski, Wietnam 1962-1975, Bellona, Warszawa 2003, s. 159-160",
+   "opisUwagi": "Na liście: X 1965 - 1966. Pierwszy rzut dywizji miał wyruszyć 29 września 1965 r.",
+   "panstwa": [
+    "Korea"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw86-1-12b"
+  },
+  {
+   "rok": 1965,
+   "rokDo": 1965,
+   "id": "zw86-1-2a",
+   "kat": "konflikty-1965",
+   "typ": "znacznik",
+   "nazwa": "Pierwsze naloty na most w Thanh Hoa",
+   "data": "3-4 kwietnia 1965 r.",
+   "lat": 19.8381,
+   "lng": 105.7942,
+   "kolor": "#367ef2",
+   "symbol": "nalot",
+   "rozmiar": 0.75,
+   "opis": "3 i 4 kwietnia 1965 r. samoloty Sił Powietrznych USA po raz pierwszy zaatakowały most kolejowo-drogowy Ham Rong („Smocza Paszcza”) pod Thanh Hoa, około 120 km na południe od Hanoi. Przeprawa na rzece Ma miała 165 m długości i leżała na głównej drodze zaopatrzenia na południe kraju. Zniszczoną w wojnie z Francuzami, odbudowano ją i oddano do użytku w 1964 r. w obecności Ho Chi Minha. Pierwszym uderzeniem 79 samolotów dowodził ppłk Robinson Risner. Zrzucono 254 bomby 340-kilogramowe i odpalono 266 rakiet, lecz przęsła się nie zawaliły. Następnego dnia Risner poprowadził 48 myśliwców bombardujących F-105, które wyrwały dziury w jezdni i przerwały ruch tylko na krótko. Północnowietnamskie MiG-i-17 zaskoczyły krążące przed atakiem maszyny i strąciły dwie z nich. Według historii lotnictwa USA w rejonie mostu stracono przez dwa dni pięć samolotów. Prowincja Thanh Hoa do dziś podaje, że jej obrońcy, w tym milicja, zniszczyli 47 maszyn. Most stał się w Wietnamie symbolem oporu i mimo wielu nalotów runął dopiero w 1972 r., trafiony bombami kierowanymi.",
+   "opisZrodla": "1) [J. Van Staaveren, Gradual Failure. The Air War over North Vietnam 1965-1966, Air Force History and Museums Program, Waszyngton 2002, s. 105-109](https://archive.org/details/DTIC_ADA440196); 2) [W. Thompson, To Hanoi and Back. The United States Air Force and North Vietnam 1966-1973, Air Force History and Museums Program, Waszyngton 2000, s. 27](https://archive.org/details/DTIC_ADA439924); 3) [Mai Luan, Ham Rong - ban hung ca chien thang, „Nhan Dan”, Hanoi 2025](https://nhandan.vn/ham-rong-ban-hung-ca-chien-thang-post868363.html); 4) A. Dmochowski, Wietnam 1962-1975, Bellona, Warszawa 2003, s. 254",
+   "opisUwagi": "Strona amerykańska podaje utratę 5 samolotów przy moście, wietnamska 47 w całej prowincji. Przęsła runęły 14 maja 1972 r. według historii lotnictwa USA.",
+   "panstwa": [
+    "Stany Zjednoczone"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw86-1-2a"
+  },
+  {
+   "rok": 1965,
+   "rokDo": 1965,
+   "id": "zw86-1-4",
+   "kat": "represje-1965",
+   "typ": "znacznik",
+   "nazwa": "Zamach na ambasadę USA w Sajgonie",
+   "data": "30 marca 1965 r.",
+   "lat": 10.7712,
+   "lng": 106.7051,
+   "kolor": "#69f0ae",
+   "symbol": "zamach",
+   "opis": "30 marca 1965 r. przed południem Viet Cong zdetonował samochód z materiałem wybuchowym przed ambasadą Stanów Zjednoczonych w Sajgonie. Celem był pięciopiętrowy budynek w śródmieściu, siedziba kierownictwa amerykańskiej misji. Ambasador Maxwell Taylor przebywał wtedy na naradach w Waszyngtonie, a placówką kierował jego zastępca U. Alexis Johnson. Kierowca zatrzymał wóz kilka metrów od gmachu, a gdy policjant kazał mu odjechać, doszło do strzelaniny. Eksplozja zburzyła wnętrze parteru, wybiła wszystkie okna i zniszczyła restaurację po drugiej stronie ulicy. Zginęło dwoje Amerykanów, sekretarka CIA Barbara Robbins i podoficer marynarki Manolito Castillo, oraz około 20 Wietnamczyków. Rannych zostało blisko 200 osób, przeważnie miejscowych przechodniów i pracowników, a wśród nich Johnson i szef placówki CIA Peer de Silva, który częściowo stracił wzrok. Prezydent USA Lyndon Johnson potępił zamach, ale nie zarządził osobnego nalotu odwetowego, bo stałe bombardowanie Północy już trwało. 1 kwietnia zwrócił się do Kongresu o milion dolarów na nowy gmach. Robbins uważa się za pierwszą kobietę z CIA, która zginęła na służbie, a zamach pokazał, że Amerykanie nie są bezpieczni nawet w stolicy.",
+   "opisZrodla": "1) [Foreign Relations of the United States 1964-1968, t. II, dok. 221, Departament Stanu USA](https://history.state.gov/historicaldocuments/frus1964-68v02/d221); 2) [Viet Cong Bombing of the U.S. Embassy in Saigon, The United States of America Vietnam War Commemoration](https://vietnamwar50th.com/1965_stemming_the_tide/Viet-Cong-Bombing-of-the-U-S-Embassy-in-Saigon); 3) [G. A. Cosmas, MACV. The Joint Command in the Years of Escalation 1962-1967, U.S. Army Center of Military History, Waszyngton 2006, s. 197](https://archive.org/details/CMHPub91-6); 4) [Foreign Relations. Outrages like This, „Time”, 9 kwietnia 1965](https://time.com/archive/6833564/foreign-relations-outrages-like-this/)",
+   "opisUwagi": "Wybuch nastąpił około 10.00 według Departamentu Stanu, o 10.46 według „Time”; oba źródła podają 22 zabitych. Źródła wietnamskiego nie udało się otworzyć.",
+   "panstwa": [
+    "Wietnam"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw86-1-4"
+  },
+  {
+   "rok": 1965,
+   "rokDo": 1965,
+   "id": "zw86-1-5",
+   "kat": "opor-1965",
+   "typ": "znacznik",
+   "nazwa": "Pierwszy wielki marsz antywojenny w Waszyngtonie",
+   "data": "17 kwietnia 1965 r.",
+   "lat": 38.8881,
+   "lng": -77.035,
+   "kolor": "#ffd740",
+   "symbol": "tlum",
+   "opis": "17 kwietnia 1965 r. w Waszyngtonie odbyła się pierwsza ogólnokrajowa demonstracja przeciw wojnie w Wietnamie, a zarazem największy dotąd marsz pokojowy w tym mieście. Zwołano ją kilka tygodni po rozpoczęciu stałych nalotów na Północ i lądowaniu piechoty morskiej w Da Nang. Organizatorem byli Studenci na rzecz Społeczeństwa Demokratycznego (SDS), na których czele stał 26-letni Paul Potter. Rano uczestnicy pikietowali Biały Dom, a około 13 zebrali się w amfiteatrze Sylvan przy pomniku Waszyngtona. Przemawiali tam senator Ernest Gruening, dziennikarz I. F. Stone i historyk Staughton Lynd, a śpiewały Joan Baez i Judy Collins. W ostatnim wystąpieniu Potter wezwał, by nazwać po imieniu ustrój, który prowadzi do takich wojen. Potem tłum przeszedł około dwóch kilometrów pod Kapitol. Liczbę uczestników oceniono na 15-25 tys., z czego trzy czwarte stanowili studenci, czyli było ich mniej więcej tylu, ilu żołnierzy USA w Wietnamie. Do października liczba kół SDS wzrosła z 41 do 89, a członków było już około 10 tys. Marsz uczynił z niewielkiej organizacji główną siłę studenckiego sprzeciwu i zapoczątkował serię coraz większych demonstracji.",
+   "opisZrodla": "1) [J. P. Drury, Paul Potter, „The Incredible War”, „Voices of Democracy” 4, University of Maryland, 2009, s. 23-40](https://voicesofdemocracy.umd.edu/wp-content/uploads/2010/08/drury-potter.pdf); 2) [1968. The Global Revolutions, Columbia University Libraries, Nowy Jork](https://exhibitions.library.columbia.edu/exhibits/show/global-revolutions/student_movement/1965_demonstration); 3) [April 17, 1965. Largest Anti-War Protest, Zinn Education Project](https://www.zinnedproject.org/news/tdih/largest-antiwar-protest/)",
+   "opisUwagi": "Liczba uczestników: od 15 tys. według prasy do 25 tys. według policji.",
+   "panstwa": [
+    "Stany Zjednoczone"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw86-1-5"
+  },
+  {
+   "rok": 1965,
+   "rokDo": 1965,
+   "id": "zw86-1-6",
+   "kat": "konflikty-1965",
+   "typ": "znacznik",
+   "nazwa": "Bitwa pod Dong Xoai",
+   "data": "9-13 czerwca 1965 r.",
+   "lat": 11.5372,
+   "lng": 106.8961,
+   "kolor": "#ff5252",
+   "symbol": "bitwa",
+   "opis": "Od 9 do 13 czerwca 1965 r. pod Dong Xoai, około 85 km na północ od Sajgonu, Viet Cong zadał armii Wietnamu Południowego jej najcięższą porażkę od początku roku. Bitwa była częścią ofensywy, która miała rozbijać główne siły rządowe i połączyć bazy wokół stolicy z płaskowyżem centralnym. Atakowały dwa pułki, 272. i 273., w sile co najmniej 1500 ludzi. Obozu sił specjalnych i siedziby dystryktu broniło około 400 żołnierzy miejscowych oddziałów z garstką Amerykanów, wśród nich por. Charlesem Williamsem i podoficerem marynarki Marvinem Shieldsem. Szturm zaczął się przed północą ostrzałem z moździerzy, a do południa 10 czerwca napastnicy zajęli większość obozu. Śmigłowce wywiozły ocalałych obrońców siedziby dystryktu, a obaj ranni Amerykanie dostali później Medal Honoru, Shields pośmiertnie. Lądujące na odsiecz bataliony piechoty i komandosów wpadały w przygotowane zasadzki, a 12 czerwca ten sam los spotkał spadochroniarzy. Potem Viet Cong odszedł, nie próbując utrzymać miasta, a wysłana w ten rejon amerykańska 173. Brygada Powietrznodesantowa nie zdążyła wejść do walki. Wojska rządowe straciły według danych amerykańskich 416 zabitych, 174 rannych i 233 zaginionych. Klęska wzmocniła żądania gen. Williama Westmorelanda, by przysłać wielkie jednostki USA i pozwolić im atakować.",
+   "opisZrodla": "1) [J. M. Carland, Stemming the Tide, May 1965 to October 1966, U.S. Army Center of Military History, Waszyngton 2000, s. 27-28, 45-47](https://archive.org/details/CMHPub91-5); 2) [G. A. Cosmas, MACV. The Joint Command in the Years of Escalation 1962-1967, U.S. Army Center of Military History, Waszyngton 2006, s. 228](https://archive.org/details/CMHPub91-6); 3) [Week of June 11. Battle of Dong Xoai, The United States of America Vietnam War Commemoration](https://vietnamwar50th.com/education/week_of_june_11); 4) [„Peking Review”, Pekin, nr 25/1965, s. 26-27](https://archive.org/details/peking-review-1965-25)",
+   "opisUwagi": "Amerykańska komisja upamiętnienia wojny podaje numery pułków 762. i 763. Prasa chińska twierdziła, że oddział sił specjalnych został zniszczony w całości.",
+   "panstwa": [
+    "Wietnam"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw86-1-6"
+  },
+  {
+   "rok": 1965,
+   "rokDo": 1965,
+   "id": "zw86-1-8",
+   "kat": "konflikty-1965",
+   "typ": "znacznik",
+   "nazwa": "Operacja Starlite",
+   "data": "18-24 sierpnia 1965 r.",
+   "lat": 15.299,
+   "lng": 108.84,
+   "kolor": "#ff5252",
+   "symbol": "desant",
+   "opis": "Od 18 do 24 sierpnia 1965 r. piechota morska USA przeprowadziła na półwyspie Van Tuong, na południe od bazy Chu Lai, operację „Starlite”. Było to jej pierwsze duże starcie z regularnym oddziałem Viet Congu, 1. Pułkiem, zwanym przez stronę wietnamską pułkiem Ba Gia. Rozpoznanie meldowało, że pułk zbliża się do Chu Lai, więc gen. Lewis Walt postanowił uderzyć pierwszy. Atakiem kierował płk Oscar Peatross: 3. Batalion 3. Pułku lądował z morza, a 2. Batalion 4. Pułku śmigłowcami w głębi lądu. O 6.30 pierwsze kompanie wyszły na plażę niemal bez oporu, lecz przy lądowisku „Blue” obrońcy, ukryci w wioskach i na wzgórzach, wzięli Amerykanów w krzyżowy ogień. Pod An Cuong wpadła w zasadzkę kolumna transporterów z zaopatrzeniem. Wsparcie zapewniały samoloty, artyleria i okręty, a w nocy większość oddziałów wietnamskich wymknęła się z okrążenia. Przeszukiwanie wiosek i tuneli trwało jeszcze pięć dni. Amerykanie stracili 45 zabitych i 203 rannych, a straty przeciwnika policzyli na 614 zabitych; strona wietnamska ogłosiła wyeliminowanie 919 Amerykanów. Obie uznały się za zwycięzców: marines uwierzyli w skuteczność desantów, a Hanoi w to, że wojska USA można pokonać.",
+   "opisZrodla": "1) [J. Shulimson, C. M. Johnson, U.S. Marines in Vietnam. The Landing and the Buildup 1965, U.S. Marine Corps, Waszyngton 1978, s. 69-83](https://archive.org/details/usmarinesinvietn00jack_1); 2) [G. A. Cosmas, MACV. The Joint Command in the Years of Escalation 1962-1967, U.S. Army Center of Military History, Waszyngton 2006, s. 249](https://archive.org/details/CMHPub91-6); 3) [Nguyen Trang, Ky niem 60 nam Chien thang Van Tuong, „Sai Gon Giai Phong”, Ho Chi Minh 2025](https://www.sggp.org.vn/ky-niem-60-nam-chien-thang-van-tuong-post808919.html)",
+   "opisUwagi": "Każda strona podaje tylko straty przeciwnika według własnych obliczeń. W późniejszym opracowaniu armii USA mowa o 700 zabitych i rannych Wietnamczykach.",
+   "panstwa": [
+    "Stany Zjednoczone"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw86-1-8"
+  },
+  {
+   "rok": 1965,
+   "rokDo": 1965,
+   "id": "zw86-1-9",
+   "kat": "konflikty-1965",
+   "typ": "znacznik",
+   "nazwa": "Oblężenie Plei Me",
+   "data": "19-25 października 1965 r.",
+   "lat": 13.6175,
+   "lng": 107.9175,
+   "kolor": "#ff5252",
+   "symbol": "oblezenie",
+   "opis": "Od 19 do 25 października 1965 r. wojska Wietnamu Północnego oblegały obóz sił specjalnych Plei Me, 45 km na południowy zachód od Pleiku. Gen. Chu Huy Man, dowódca Frontu B3, chciał zmusić przeciwnika do wysłania odsieczy i zniszczyć ją po drodze. 33. Pułk miał otoczyć obóz, a 320. Pułk, w dokumentach amerykańskich 32., zaczaić się przy jedynej szosie. Bazy bronili górale z miejscowych oddziałów, dowodzeni przez Wietnamczyków i wspierani przez amerykańskich doradców. Oblężonych ratowało lotnictwo, które w ciągu pierwszej doby wykonało ponad sto nalotów i zrzucało żywność oraz amunicję. 22 października do środka przebiło się około 175 komandosów mjr. Charlesa Beckwitha. Dzień później kolumna 1400 ludzi z czołgami, wysłana z Pleiku przez gen. Vinh Loca, wpadła w zasadzkę, ale odparła atak dzięki artylerii i samolotom, a po dwóch dniach dotarła do obozu. Nad ranem 26 października 33. Pułk, osłabiony stratami, wycofywał się już w stronę granicy kambodżańskiej. Według źródeł amerykańskich stracił dwóch dowódców batalionów, a jeden z jego batalionów około 250 ludzi; Hanoi podało natomiast, że zniszczono kolumnę odsieczy i kilkadziesiąt pojazdów. Pościg 1. Dywizji Kawalerii USA za odchodzącymi pułkami doprowadził trzy tygodnie później do bitwy w dolinie Ia Drang.",
+   "opisZrodla": "1) [J. M. Carland, Stemming the Tide, May 1965 to October 1966, U.S. Army Center of Military History, Waszyngton 2000, s. 99-106](https://archive.org/details/CMHPub91-5); 2) [Ho Khang, Chien dich Plei Me, „Nhan Dan”, Hanoi 2005](https://special.nhandan.vn/chien-dich-plei-me/index.html); 3) [M. L. Pribbenow, The Fog of War. The Vietnamese View of the Ia Drang Battle, 2001](https://cherrieswriter.com/2017/01/17/the-fog-of-war-the-vietnamese-view-of-the-ia-drang-battle/)",
+   "opisUwagi": "Straty kolumny odsieczy: strona wietnamska pisze o zniszczeniu 86-89 pojazdów, amerykańska o odparciu zasadzki.",
+   "panstwa": [
+    "Wietnam"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw86-1-9"
+  },
+  {
+   "rok": 1965,
+   "rokDo": 1965,
+   "id": "zw95-1-12",
+   "kat": "represje-1965",
+   "typ": "znacznik",
+   "nazwa": "Egzekucja szpiega Eliego Kohena w Damaszku",
+   "data": "18 maja 1965 r.",
+   "lat": 33.5128,
+   "lng": 36.298,
+   "kolor": "#ffd740",
+   "symbol": "waga",
+   "rozmiar": 0.75,
+   "opis": "18 maja 1965 r. na placu Mardża w Damaszku władze syryjskie publicznie wykonały wyrok śmierci na Eliem Kohenie, agencie izraelskiego wywiadu. Kohen miał zbierać wiadomości o syryjskiej armii i polityce w czasie sporów granicznych. Urodził się w Aleksandrii w rodzinie żydowskiej, w 1957 r. osiadł w Izraelu i wstąpił do służb wywiadowczych. W 1961 r. wysłano go do Buenos Aires, gdzie wcielił się w syryjskiego kupca Kamila Amina Sabita. W lutym 1962 r. zamieszkał w Damaszku i nawiązał znajomości wśród wojskowych, urzędników i dziennikarzy. Raporty przekazywał przez radio, aż 24 stycznia 1965 r. został aresztowany. Sąd wojskowy skazał go 8 maja za szpiegostwo, odmawiając mu obrońcy, a fragmenty procesu pokazała telewizja. O ułaskawienie apelowali bezskutecznie papież Paweł VI oraz rządy Francji, Belgii i Kanady. Skazano też kilku jego syryjskich znajomych, między innymi dziennikarza Dżurdża Sajfa na dziesięć lat ciężkich robót. Izrael czci Kohena jako bohatera, w Syrii uchodził za dowód wrogiej infiltracji, a miejsce jego pochówku pozostaje nieznane.",
+   "opisZrodla": "1) [S. Moubayed, This Day in History: Israeli Spy Eli Cohen Executed in Damascus, „Al Majalla”, 18 maja 2025 r.](https://en.majalla.com/node/325627/documents-memoirs/day-history-israeli-spy-eli-cohen-executed-damascus); 2) [Cohen, Eli, Encyclopaedia Judaica (Encyclopedia.com)](https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/cohen-eli); 3) [Jew Hanged in Public Square in Damascus; Charged with Spying for Israel, Jewish Telegraphic Agency, 19 maja 1965 r.](https://www.jta.org/archive/jew-hanged-in-public-square-in-damascus-charged-with-spying-for-israel)",
+   "opisUwagi": "Relacje o tym, jak go wykryto i jak blisko był władz, są sprzeczne; syryjski historyk S. Moubayed uważa opowieści o przyjaźni z prezydentem Aminem al-Hafizem za niepotwierdzone.",
+   "panstwa": [
+    "Syria"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw95-1-12"
+  },
+  {
+   "rok": 1965,
+   "rokDo": 1965,
+   "id": "zw98-2-6",
+   "kat": "konflikty-1965",
+   "typ": "znacznik",
+   "nazwa": "Wojna w Dhofarze",
+   "data": "1965-1976",
+   "lat": 17.0151,
+   "lng": 54.0924,
+   "kolor": "#69f0ae",
+   "symbol": "partyzanci",
+   "rozmiar": 1.35,
+   "opis": "Od czerwca 1965 r. do początku 1976 r. w Dhofarze, południowej prowincji Omanu, powstańcy walczyli z wojskiem sułtana. Sułtan Said ibn Tajmur zakazywał mieszkańcom wyjazdów, a w prowincji nie było szkół ani szpitali. Pierwszych bojowników zebrał Musallim ibn Nufal, a w 1965 r. powstał Front Wyzwolenia Dhofaru. Po odejściu Brytyjczyków z Adenu front dostał bazy w Jemenie Południowym i broń z Chin i ZSRR, a w 1968 r. przyjął program marksistowski. W 1970 r. panował nad około dwiema trzecimi Dhofaru i ostrzeliwał Salalę. Nowy sułtan Kabus ibn Said ogłosił w 1970 r. amnestię i budował drogi, studnie i przychodnie, a zbiegów z frontu przyjmowano do oddziałów rządowych. Sułtana wspierali brytyjscy oficerowie i żołnierze SAS, a także Jordania i Iran, który od 1973 r. przysłał kilka tysięcy ludzi. Linie zapór odcięły powstańców od granicy, a jesienią 1975 r. ostatnie oddziały wycofały się do Jemenu Południowego. W ostatnich dwóch i pół roku siły rządowe miały około 500 zabitych i rannych, a strat ludności dokładnie nie policzono. W marcu 1976 r. Aden wstrzymał działania przez granicę, choć drobne starcia trwały jeszcze kilka lat.",
+   "opisZrodla": "1) [R. C. Barrett, Oman. The Present in the Context of a Fractured Past, Joint Special Operations University, MacDill 2011, s. 46-60](https://archive.org/details/DTIC_ADA591975); 2) [C. A. Smith, Greece and Oman. Successful Anglo/American Counterinsurgencies, U.S. Army Command and General Staff College, Fort Leavenworth 2009](https://archive.org/details/DTIC_ADA513085); 3) [R. R. Sarnoski, The Fight for Oman 1963-1975, Air War College, Maxwell 1995](https://archive.org/details/DTIC_ADA328954); 4) [H. C. Metz (red.), Persian Gulf States. Country Studies, Biblioteka Kongresu USA, Waszyngton 1993, s. 303-305 i 367-370](https://archive.org/details/DTIC_ADA289144)",
+   "opisUwagi": "Początek powstania datuje się na 1963, 1964 albo 1965 r., a koniec na grudzień 1975 lub 1976 r. Źródła opierają się głównie na relacjach strony rządowej i brytyjskiej.",
+   "panstwa": [
+    "Oman"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw98-2-6"
   }
  ]
 }

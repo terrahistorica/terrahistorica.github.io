@@ -26,28 +26,8 @@
    "kroki": [
     "w17-5-1"
    ],
-   "id": "m1"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "michal",
-   "tytul": "król Michał I",
-   "szukaj": "Michael I of Romania 1944",
-   "kroki": [
-    "w17-1-2a",
-    "w17-4-4"
-   ],
-   "id": "m2"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "mao",
-   "tytul": "Mao Zedong",
-   "szukaj": "Mao Zedong 1937",
-   "kroki": [
-    "w17-5-2"
-   ],
-   "id": "m3"
+   "id": "m1",
+   "gotowe": "studio/kroniki/media/portret-czang.jpg"
   },
   {
    "rodzaj": "portret",
@@ -57,7 +37,8 @@
    "kroki": [
     "w17-5-3"
    ],
-   "id": "m4"
+   "id": "m4",
+   "gotowe": "studio/kroniki/media/portret-roosevelt.jpg"
   },
   {
    "rodzaj": "portret",
@@ -67,17 +48,8 @@
    "kroki": [
     "w17-5-6"
    ],
-   "id": "m5"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "pius12",
-   "tytul": "papież Pius XII",
-   "szukaj": "Pope Pius XII",
-   "kroki": [
-    "w17-2-4a"
-   ],
-   "id": "m6"
+   "id": "m5",
+   "gotowe": "studio/kroniki/media/portret-ciano.jpg"
   },
   {
    "rodzaj": "portret",
@@ -87,7 +59,8 @@
    "kroki": [
     "w17-5-8a"
    ],
-   "id": "m7"
+   "id": "m7",
+   "gotowe": "studio/kroniki/media/portret-konoe.jpg"
   },
   {
    "rodzaj": "portret",
@@ -97,8 +70,16 @@
    "kroki": [
     "w17-5-17"
    ],
-   "id": "m8"
+   "id": "m8",
+   "gotowe": "studio/kroniki/media/portret-wang.jpg"
   }
+ ],
+ "slownik": [
+  "korpus, korpusów | duża część armii, zwykle kilka dywizji",
+  "kanonierka | mały okręt z działami, dobry na rzeki",
+  "partyzanci | walczący poza regularnym wojskiem, często na tyłach wroga",
+  "kleszcze | dwa uderzenia, które mają się spotkać za plecami wroga",
+  "mediacja, pośredniczą | pomoc kogoś trzeciego w rozmowach o pokoju"
  ],
  "wlasne": [
   {
@@ -1997,7 +1978,8 @@
    "id": "w17-1-1",
    "tekst": "Nocą pod Pekinem padają strzały. Z małego starcia zrobi się ośmioletnia wojna.",
    "kalendarz": "7 lipca 1937",
-   "wazna": true
+   "wazna": true,
+   "efekt": "karabin"
   },
   {
    "typ": "zdjecie",
@@ -2014,7 +1996,11 @@
    "kamera": true,
    "zoom": 5.6,
    "kalendarz": "17 lipca 1937",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-czang.jpg",
+   "portretPodpis": "Czang Kaj-szek",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Chiang_Kai-shek%EF%BC%88%E8%94%A3%E4%B8%AD%E6%AD%A3%EF%BC%89.jpg"
   },
   {
    "typ": "obiekt",
@@ -2022,7 +2008,8 @@
    "tekst": "Japończycy rozbijają pod stolicą północy cały chiński korpus. Giną dwaj generałowie.",
    "kamera": true,
    "zoom": 7.2,
-   "kalendarz": "25 lipca 1937"
+   "kalendarz": "25 lipca 1937",
+   "ostrzal": "artyleria"
   },
   {
    "typ": "obiekt",
@@ -2042,7 +2029,9 @@
    "typ": "obiekt",
    "id": "w17-1-4",
    "tekst": "Prawie trzy tygodnie Chińczycy bronią górskiej przełęczy obok Wielkiego Muru.",
-   "kalendarz": "8 sierpnia 1937"
+   "kalendarz": "8 sierpnia 1937",
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal"
   },
   {
    "typ": "kamera",
@@ -2058,7 +2047,9 @@
    "id": "w17-1-2a",
    "tekst": "Wojsko idzie wzdłuż kolei. Tory niosą żywność i amunicję, a poza nimi rządzą partyzanci.",
    "kamera": false,
-   "kalendarz": "11 sierpnia 1937"
+   "kalendarz": "11 sierpnia 1937",
+   "zeton": "ciezarowka",
+   "efekt": "pociag"
   },
   {
    "typ": "obiekt",
@@ -2091,6 +2082,33 @@
    "muzyka": "bitwa"
   },
   {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Dowódcy bitwy o Szanghaj",
+   "podtytul": "jesień 1937 r.",
+   "kolumny": [
+    {
+     "nazwa": "Chiny",
+     "flaga": "cn_roc",
+     "wiersze": [
+      "Wódz naczelny | Czang Kaj-szek",
+      "9. Grupa Armii | Zhang Zhizhong",
+      "Obrona magazynu Sihang | Xie Jinyuan"
+     ]
+    },
+    {
+     "nazwa": "Japonia",
+     "flaga": "jp",
+     "wiersze": [
+      "Całość wojsk od listopada | Iwane Matsui",
+      "10. Armia | Heisuke Yanagawa"
+     ]
+    }
+   ],
+   "zrodlo": "opisy wydarzeń na mapie historycznej",
+   "kalendarz": false
+  },
+  {
    "typ": "kamera",
    "srodek": [
     31.3,
@@ -2112,7 +2130,23 @@
    "id": "w17-2-1",
    "tekst": "Trzy miesiące walk ulica po ulicy. Chiny tracą tu swoje najlepsze dywizje.",
    "kalendarz": "13 sierpnia 1937",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "karabin",
+   "odglosy": "morze",
+   "odglosyDalej": true,
+   "licznik": {
+    "do": "187000–300000",
+    "opis": "ludzi tracą Chiny"
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/szanghaj-dworzec-1937.jpg",
+   "tytul": "Dworzec w Szanghaju",
+   "podpis": "Dziecko po japońskim nalocie, 28 sierpnia 1937 r. To zdjęcie obiegło cały świat.",
+   "zrodlo": "H. S. Wong · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Bloody_Saturday,_Shanghai.jpg"
   },
   {
    "typ": "zdjecie",
@@ -2137,7 +2171,15 @@
    "typ": "obiekt",
    "id": "w17-4-3",
    "tekst": "Chińscy lotnicy pierwszy raz stają do walki. Dzień 14 sierpnia zostanie ich świętem.",
-   "kalendarz": "14 sierpnia 1937"
+   "kalendarz": "14 sierpnia 1937",
+   "nalot": {
+    "z": [
+     30.5,
+     122.5
+    ],
+    "ile": 3
+   },
+   "efekt": "samoloty"
   },
   {
    "typ": "kamera",
@@ -2153,7 +2195,9 @@
    "id": "w17-4-4",
    "tekst": "Bombowce z Tajwanu i z lotniskowców atakują miasta daleko od frontu.",
    "kamera": false,
-   "kalendarz": "15 sierpnia 1937"
+   "kalendarz": "15 sierpnia 1937",
+   "zeton": "samolot",
+   "efekt": "samoloty"
   },
   {
    "typ": "obiekt",
@@ -2195,7 +2239,9 @@
    "kalendarz": "23 sierpnia 1937",
    "przesuwaFront": "japonia",
    "przesuwaOd": 0.8,
-   "szerokoscFrontu": 26
+   "szerokoscFrontu": 26,
+   "zeton": "okret",
+   "odglosy": false
   },
   {
    "typ": "obiekt",
@@ -2203,7 +2249,12 @@
    "tekst": "Moskwa wysyła Chinom samoloty i pilotów. Latają z chińskimi znakami jako „ochotnicy”.",
    "kamera": true,
    "zoom": 4.2,
-   "kalendarz": "1 września 1937"
+   "kalendarz": "1 września 1937",
+   "zeton": "samolot",
+   "licznik": {
+    "do": 227,
+    "opis": "radzieckich doradców i lotników nie wróci z Chin"
+   }
   },
   {
    "typ": "kamera",
@@ -2220,7 +2271,8 @@
    "tekst": "Przed wojną uciekają dziesiątki milionów ludzi. To jedna z największych ucieczek w historii.",
    "kamera": false,
    "kalendarz": "1 września 1937",
-   "wazna": true
+   "wazna": true,
+   "zeton": "walizka"
   },
   {
    "typ": "obiekt",
@@ -2264,7 +2316,12 @@
    "kamera": true,
    "zoom": 7.2,
    "kalendarz": "27 października 1937",
-   "wazna": true
+   "wazna": true,
+   "efekt": "karabin",
+   "licznik": {
+    "do": "40–50",
+    "opis": "zabitych i rannych obrońców"
+   }
   },
   {
    "typ": "zdjecie",
@@ -2278,14 +2335,17 @@
    "typ": "obiekt",
    "id": "w17-2-1c",
    "tekst": "Cała armia ląduje na tyłach Chińczyków. Obrona miasta traci sens.",
-   "kalendarz": "5 listopada 1937"
+   "kalendarz": "5 listopada 1937",
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
    "id": "w17-2-1d",
    "tekst": "Szanghaj pada. Wolne pozostają tylko dzielnice zachodnich mocarstw.",
-   "kalendarz": "11 listopada 1937",
-   "wazna": true
+   "kalendarz": "11–12 listopada 1937",
+   "wazna": true,
+   "ostrzal": "artyleria"
   },
   {
    "typ": "plansza",
@@ -2332,7 +2392,7 @@
    "typ": "obiekt",
    "id": "w17-4-6",
    "tekst": "Umocnienia budowane latami padają w trzy dni.",
-   "kalendarz": "21 września 1937"
+   "kalendarz": "21–24 września 1937"
   },
   {
    "typ": "obiekt",
@@ -2341,7 +2401,8 @@
    "kamera": true,
    "zoom": 7.2,
    "kalendarz": "25 września 1937",
-   "wazna": true
+   "wazna": true,
+   "efekt": "karabin"
   },
   {
    "typ": "zdjecie",
@@ -2355,7 +2416,7 @@
    "typ": "obiekt",
    "id": "w17-4-7",
    "tekst": "Pada węzeł kolejowy, z którego jedzie się w góry Shanxi.",
-   "kalendarz": "6 października 1937"
+   "kalendarz": "6–10 października 1937"
   },
   {
    "typ": "obiekt",
@@ -2372,13 +2433,16 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "13 października 1937",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal"
   },
   {
    "typ": "obiekt",
    "id": "w17-4-8",
    "tekst": "Nocą partyzanci podchodzą pod lotnisko i niszczą stojące samoloty.",
-   "kalendarz": "19 października 1937"
+   "kalendarz": "19 października 1937",
+   "efekt": "wybuch"
   },
   {
    "typ": "obiekt",
@@ -2394,7 +2458,8 @@
    "tekst": "Trzy uniwersytety uciekają na drugi koniec kraju. Część studentów idzie pieszo ponad 1600 km.",
    "kamera": true,
    "zoom": 4.8,
-   "kalendarz": "8 listopada 1937"
+   "kalendarz": "8 listopada 1937",
+   "zeton": "walizka"
   },
   {
    "typ": "wyczysc",
@@ -2426,7 +2491,11 @@
    "kamera": true,
    "zoom": 4,
    "kalendarz": "5 października 1937",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-roosevelt.jpg",
+   "portretPodpis": "prezydent Franklin D. Roosevelt",
+   "portretZrodlo": "Leon Perskie · Wikimedia Commons, CC BY 2.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:FDR_1944_Color_Portrait.jpg"
   },
   {
    "typ": "obiekt",
@@ -2450,7 +2519,11 @@
    "tekst": "Włochy dołączają do Niemiec i Japonii. Rodzi się trójka przyszłych sojuszników.",
    "kamera": true,
    "zoom": 5,
-   "kalendarz": "6 listopada 1937"
+   "kalendarz": "6 listopada 1937",
+   "portret": "studio/kroniki/media/portret-ciano.jpg",
+   "portretPodpis": "minister Galeazzo Ciano",
+   "portretZrodlo": "Atelier Binder · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Galeazzo_Ciano_1936.jpg"
   },
   {
    "typ": "wyczysc",
@@ -2479,7 +2552,30 @@
    "id": "w17-2-4a",
    "tekst": "Dwie armie ścigają się do stolicy. Po drodze płoną wsie i giną cywile.",
    "kalendarz": "12 listopada 1937",
-   "wazna": true
+   "wazna": true,
+   "zeton": "ciezarowka",
+   "daty": [
+    {
+     "data": "19 listopada 1937",
+     "miejsce": "linia graniczna",
+     "gdzie": [
+      31.35,
+      120.6
+     ]
+    },
+    {
+     "data": "29 listopada 1937",
+     "miejsce": "Changzhou",
+     "gdzie": [
+      31.78,
+      119.95
+     ]
+    }
+   ],
+   "portret": "studio/kroniki/media/portret-matsui.png",
+   "portretPodpis": "gen. Iwane Matsui",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Iwane_Matsui_General_c1933.png"
   },
   {
    "typ": "obiekt",
@@ -2519,7 +2615,15 @@
    "kamera": true,
    "zoom": 7.2,
    "kalendarz": "12 grudnia 1937",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     31.4,
+     119.5
+    ],
+    "ile": 3
+   }
   },
   {
    "typ": "zdjecie",
@@ -2534,7 +2638,8 @@
    "id": "w17-2-4",
    "tekst": "Po zdobyciu miasta żołnierze przez wiele tygodni mordują jeńców i mieszkańców i gwałcą kobiety.",
    "kalendarz": "13 grudnia 1937",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna"
   },
   {
    "typ": "zdjecie",
@@ -2542,7 +2647,8 @@
    "tytul": "Kuchnia dla uchodźców",
    "podpis": "Obóz w strefie bezpieczeństwa w Nankinie.",
    "zrodlo": "Muzeum Masakry Nankińskiej · Wikimedia Commons, domena publiczna",
-   "link": "https://commons.wikimedia.org/wiki/File:Porridge_factories_in_a_refugee_shelter_in_1937.jpg"
+   "link": "https://commons.wikimedia.org/wiki/File:Porridge_factories_in_a_refugee_shelter_in_1937.jpg",
+   "muzyka": "napiecie"
   },
   {
    "typ": "plansza",
@@ -2575,7 +2681,7 @@
    "tekst": "Chiński gubernator ucieka bez walki. Czang każe go potem rozstrzelać.",
    "kamera": true,
    "zoom": 6.6,
-   "kalendarz": "25 grudnia 1937",
+   "kalendarz": "25–27 grudnia 1937",
    "przesuwaFront": "japonia",
    "szerokoscFrontu": 35
   },
@@ -2596,7 +2702,11 @@
    "kamera": true,
    "zoom": 5,
    "kalendarz": "16 stycznia 1938",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-konoe.jpg",
+   "portretPodpis": "premier Fumimaro Konoe",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Fumimaro_Konoe_suit.jpg"
   },
   {
    "typ": "wyczysc",
@@ -2880,7 +2990,8 @@
    "tekst": "Nad miastem walczą dziesiątki samolotów. Chińczykom pomagają radzieccy piloci.",
    "kamera": true,
    "zoom": 6.2,
-   "kalendarz": "18 lutego 1938"
+   "kalendarz": "18 lutego 1938",
+   "efekt": "samoloty"
   },
   {
    "typ": "obiekt",
@@ -2888,7 +2999,15 @@
    "tekst": "Bombowce uderzają w japońskie lotnisko na Tajwanie. Obrona jest całkiem zaskoczona.",
    "kamera": true,
    "zoom": 6,
-   "kalendarz": "23 lutego 1938"
+   "kalendarz": "23 lutego 1938",
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     26.5,
+     118.8
+    ],
+    "ile": 3
+   }
   },
   {
    "typ": "obiekt",
@@ -2903,7 +3022,9 @@
    "id": "w17-3-1",
    "tekst": "Chiny pierwszy raz wygrywają wielką bitwę. Armia Japonii nie jest niepokonana.",
    "kalendarz": "23 marca 1938",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "karabin"
   },
   {
    "typ": "obiekt",
@@ -2936,10 +3057,13 @@
    "tekst": "Japończycy zamykają kleszcze wokół węzła kolejowego. Większość Chińczyków wymyka się nocą.",
    "kamera": true,
    "zoom": 6.8,
-   "kalendarz": "5 maja 1938",
+   "kalendarz": "5–19 maja 1938",
    "wazna": true,
    "przesuwaFront": "japonia",
-   "szerokoscFrontu": 40
+   "szerokoscFrontu": 40,
+   "okrazenie": {
+    "promien": 55
+   }
   },
   {
    "typ": "obiekt",
@@ -2947,7 +3071,7 @@
    "tekst": "Marynarka zajmuje wyspę i zamyka kolejny port.",
    "kamera": true,
    "zoom": 6.4,
-   "kalendarz": "10 maja 1938"
+   "kalendarz": "10–13 maja 1938"
   },
   {
    "typ": "obiekt",
@@ -2956,7 +3080,15 @@
    "kamera": true,
    "zoom": 5.6,
    "kalendarz": "19 maja 1938",
-   "wazna": true
+   "wazna": true,
+   "nalot": {
+    "z": [
+     31.5,
+     129
+    ],
+    "ile": 1
+   },
+   "efekt": "samoloty"
   },
   {
    "typ": "obiekt",
@@ -2964,18 +3096,25 @@
    "tekst": "Kilka chińskich korpusów nie potrafi zniszczyć jednej japońskiej dywizji.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "20 maja 1938"
+   "kalendarz": "20 maja – 6 czerwca 1938"
   },
   {
    "typ": "obiekt",
    "id": "w17-3-3",
    "tekst": "Chińskie wojsko samo przerywa wały. Wróg staje, ale przez powódź i głód umierają setki tysięcy rolników.",
    "kalendarz": "4 czerwca 1938",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "morze",
+   "muzyka": "zalobna",
+   "licznik": {
+    "do": "500000–800000",
+    "opis": "ofiar powodzi, głodu i chorób (szacunki)"
+   }
   },
   {
    "typ": "wyczysc",
-   "zostawObszary": true
+   "zostawObszary": true,
+   "muzyka": "epicka"
   },
   {
    "typ": "plansza",
@@ -3009,13 +3148,15 @@
    "id": "w17-3-5",
    "tekst": "Ponad cztery miesiące walk w upale i malarii. Miasto pada, ale Chiny nie proszą o pokój.",
    "kalendarz": "12 czerwca 1938",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal"
   },
   {
    "typ": "obiekt",
    "id": "w17-4-21",
    "tekst": "Pada port nad Jangcy. Stąd okręty popłyną na Wuhan.",
-   "kalendarz": "23 lipca 1938",
+   "kalendarz": "23–26 lipca 1938",
    "przesuwaFront": "japonia",
    "szerokoscFrontu": 35
   },
@@ -3034,14 +3175,22 @@
    "tekst": "Po dwóch tygodniach padają forty, które zamykały rzekę.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "15 września 1938"
+   "kalendarz": "15–29 września 1938"
   },
   {
    "typ": "obiekt",
    "id": "w17-4-23",
    "tekst": "Chińczycy otaczają w górach japońską dywizję i prawie ją niszczą.",
    "kalendarz": "25 września 1938",
-   "wazna": true
+   "wazna": true,
+   "okrazenie": {
+    "promien": 18
+   },
+   "efekt": "karabin",
+   "licznik": {
+    "do": 3321,
+    "opis": "zabitych traci ta dywizja od sierpnia do listopada"
+   }
   },
   {
    "typ": "obiekt",
@@ -3049,7 +3198,27 @@
    "tekst": "Desant spada na miejsce, którego prawie nikt nie broni.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "12 października 1938"
+   "kalendarz": "12 października 1938",
+   "zeton": "okret",
+   "odglosy": "morze",
+   "daty": [
+    {
+     "data": "15 października 1938",
+     "miejsce": "Huizhou",
+     "gdzie": [
+      23.1,
+      114.42
+     ]
+    },
+    {
+     "data": "21 października 1938",
+     "miejsce": "Kanton",
+     "gdzie": [
+      23.13,
+      113.26
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -3096,7 +3265,8 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "13 listopada 1938",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
@@ -3105,7 +3275,13 @@
    "kamera": true,
    "zoom": 5.6,
    "kalendarz": "1 grudnia 1938",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "napiecie",
+   "licznik": {
+    "do": 3000,
+    "przed": "ponad",
+    "opis": "robotników ginie przy budowie"
+   }
   },
   {
    "typ": "linia",
@@ -3174,7 +3350,11 @@
    "kamera": true,
    "zoom": 5.4,
    "kalendarz": "18 grudnia 1938",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-wang.jpg",
+   "portretPodpis": "Wang Jingwei",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:%E6%B1%AA%E7%B2%BE%E8%A1%9B%E7%85%A7%E7%89%87.jpg"
   },
   {
    "typ": "obiekt",
@@ -3183,6 +3363,91 @@
    "kamera": true,
    "zoom": 5.6,
    "kalendarz": "29 grudnia 1938"
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Wojna bez końca",
+   "punkty": [
+    "1939 | Bombowce niszczą Chongqing, nową stolicę",
+    "III 1940 | Wang Jingwei staje na czele rządu posłusznego Japonii",
+    "XII 1941 | Chiny dostają sojuszników: USA i Wielką Brytanię",
+    "IX 1945 | Japonia składa broń także w Chinach"
+   ],
+   "tekst": "Chiny stracą w tej wojnie kilkanaście milionów ludzi, głównie cywilów.",
+   "zrodlo": "opisy wydarzeń na mapie; National WWII Museum, New Orleans",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
+   "wazna": true
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Od czego zaczęła się wojna Japonii z Chinami w lipcu 1937 r.?",
+     "odpowiedzi": [
+      "Od strzałów na moście Marco Polo",
+      "Od ataku na Tokio",
+      "Od powodzi"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Z nocnej strzelaniny pod Pekinem wyrosła wojna na osiem lat."
+    },
+    {
+     "pytanie": "Co zrobiły wojska japońskie po zdobyciu Nankinu?",
+     "odpowiedzi": [
+      "Odbudowały miasto",
+      "Mordowały jeńców i mieszkańców",
+      "Wróciły do domu"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Sąd w Tokio ustalił, że zginęło ponad 200 tysięcy ludzi."
+    },
+    {
+     "pytanie": "Jak chińskie wojsko zatrzymało Japończyków w czerwcu 1938 r.?",
+     "odpowiedzi": [
+      "Podpaliło step",
+      "Zbudowało mur",
+      "Przerwało wały Żółtej Rzeki"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Powódź zatrzymała wroga, ale zabiła też setki tysięcy chińskich rolników."
+    },
+    {
+     "pytanie": "Gdzie Chiny pierwszy raz wygrały wielką bitwę?",
+     "odpowiedzi": [
+      "Pod Taierzhuangiem",
+      "W Szanghaju",
+      "W Kantonie"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Świat zobaczył, że armię Japonii można pokonać."
+    },
+    {
+     "pytanie": "Co zrzuciły chińskie samoloty na Japonię w maju 1938 r.?",
+     "odpowiedzi": [
+      "Bomby zapalające",
+      "Ulotki",
+      "Żywność"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Był to pokaz, że Chiny też mogą dolecieć nad Japonię."
+    },
+    {
+     "pytanie": "Po co zbudowano Drogę Birmańską?",
+     "odpowiedzi": [
+      "Dla turystów",
+      "Do ucieczki rządu",
+      "Do dowożenia broni dla Chin"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Japonia zajęła porty, więc została droga przez góry."
+    }
+   ]
   },
   {
    "typ": "plansza",

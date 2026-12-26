@@ -1,0 +1,644 @@
+{
+  "id": "operacja-polska-nkwd",
+  "tytul": "Operacja polska NKWD",
+  "podtytul": "W ZSRR wystarczyło mieć polskie nazwisko, żeby zostać „szpiegiem”",
+  "data": "11 sierpnia 1937 – listopad 1938",
+  "miejsce": "ZSRR",
+  "minuty": 8,
+  "ostrzezenie": "Teczka opisuje masowe rozstrzeliwania.",
+  "obraz": {
+    "plik": "rozkaz.jpg",
+    "alt": "Pierwsza strona maszynopisu rozkazu NKWD nr 00485",
+    "podpis": "Rozkaz nr 00485, egzemplarz z Charkowa. Archiwum Służby Bezpieczeństwa Ukrainy.{21}"
+  },
+  "wstep": [
+    "11 sierpnia 1937 roku szef NKWD Nikołaj Jeżow podpisuje tajny rozkaz nr 00485.{4}{8}{9}{13} Celem są Polacy mieszkający w ZSRR.{4}{8}{9}{14}",
+    "Przez piętnaście miesięcy NKWD zabija ponad 111 tysięcy ludzi.{4}{7}{9}{14}"
+  ],
+  "przebieg": {
+    "tytul": "Jak działała operacja",
+    "plansze": [
+      {
+        "id": "zsrr",
+        "tytul": "Zachód ZSRR w 1937 roku",
+        "opis": "Mapa zachodniej części ZSRR z zaznaczoną Moskwą, Leningradem, Kijowem, Mińskiem oraz polskimi rejonami",
+        "uwaga": "Granice z końca 1937 r. Aresztowania trwały w całym ZSRR, także na Syberii.",
+        "obszar": [
+          20,
+          47,
+          43,
+          61.5
+        ],
+        "rok": 1937,
+        "kraj": 365,
+        "rzekiDo": 5,
+        "rzekiGlowne": [
+          "Dnipro",
+          "Dnieper",
+          "Dniepr"
+        ],
+        "trasy": [
+          {
+            "id": "albumy",
+            "pogladowa": true,
+            "punkty": [
+              [
+                50.45,
+                30.52
+              ],
+              [
+                55.75,
+                37.62
+              ]
+            ]
+          },
+          {
+            "id": "albumy2",
+            "pogladowa": true,
+            "punkty": [
+              [
+                53.9,
+                27.56
+              ],
+              [
+                55.75,
+                37.62
+              ]
+            ]
+          },
+          {
+            "id": "albumy3",
+            "pogladowa": true,
+            "punkty": [
+              [
+                59.94,
+                30.31
+              ],
+              [
+                55.75,
+                37.62
+              ]
+            ]
+          }
+        ],
+        "punkty": [
+          {
+            "nazwa": "Moskwa",
+            "lat": 55.75,
+            "lng": 37.62,
+            "podpis": "prawo",
+            "cel": true
+          },
+          {
+            "nazwa": "Leningrad",
+            "lat": 59.94,
+            "lng": 30.31,
+            "podpis": "prawo"
+          },
+          {
+            "nazwa": "Kijów",
+            "lat": 50.45,
+            "lng": 30.52,
+            "podpis": "prawo"
+          },
+          {
+            "nazwa": "Mińsk",
+            "lat": 53.9,
+            "lng": 27.56,
+            "podpis": "gora"
+          },
+          {
+            "nazwa": "Marchlewszczyzna",
+            "lat": 50.37,
+            "lng": 27.98,
+            "podpis": "lewo"
+          },
+          {
+            "nazwa": "Dzierżyńszczyzna",
+            "lat": 53.68,
+            "lng": 27.14,
+            "podpis": "dol"
+          }
+        ]
+      },
+      {
+        "id": "droga",
+        "tytul": "Droga do wyroku",
+        "opis": "Kolejne etapy: areszt, zeznanie, dwójka, album, podpis w Moskwie, rozstrzelanie albo łagier",
+        "uwaga": "Procedura albumowa, 1937–1938.{4}{5}{6}",
+        "schemat": [
+          {
+            "nazwa": "Areszt",
+            "opis": "NKWD zabiera podejrzanego"
+          },
+          {
+            "nazwa": "Zeznanie",
+            "opis": "wymuszone podczas śledztwa"
+          },
+          {
+            "nazwa": "Dwójka",
+            "opis": "szef NKWD i prokurator w regionie"
+          },
+          {
+            "nazwa": "Album",
+            "opis": "krótkie opisy jadą do Moskwy"
+          },
+          {
+            "nazwa": "Podpis",
+            "opis": "Jeżow i Wyszynski albo zastępcy"
+          },
+          {
+            "nazwa": "Kategoria 1",
+            "opis": "rozstrzelanie",
+            "cel": true
+          }
+        ]
+      },
+      {
+        "id": "syberia",
+        "tytul": "Białystok nad Obem",
+        "opis": "Mapa zachodniej Syberii: Białystok, Kołpaszewo, Tomsk i Nowosybirsk",
+        "uwaga": "Położenie wsi i linia są przybliżone.",
+        "obszar": [
+          76,
+          53.5,
+          91,
+          60
+        ],
+        "rok": 1937,
+        "kraj": 365,
+        "rzekiDo": 6,
+        "rzekiGlowne": [
+          "Ob",
+          "Ob’",
+          "Ob'"
+        ],
+        "trasy": [
+          {
+            "id": "wywoz",
+            "pogladowa": true,
+            "punkty": [
+              [
+                57.2,
+                83.6
+              ],
+              [
+                58.31,
+                82.9
+              ]
+            ]
+          }
+        ],
+        "punkty": [
+          {
+            "nazwa": "Białystok",
+            "lat": 57.2,
+            "lng": 83.6,
+            "podpis": "lewo"
+          },
+          {
+            "nazwa": "Kołpaszewo",
+            "lat": 58.31,
+            "lng": 82.9,
+            "podpis": "gora",
+            "cel": true
+          },
+          {
+            "nazwa": "Tomsk",
+            "lat": 56.49,
+            "lng": 84.95,
+            "podpis": "prawo"
+          },
+          {
+            "nazwa": "Nowosybirsk",
+            "lat": 55.03,
+            "lng": 82.92,
+            "podpis": "dol"
+          }
+        ]
+      }
+    ],
+    "kroki": [
+      {
+        "kiedy": "Lata 20. i 30.",
+        "tytul": "Polskie rejony",
+        "plansza": "zsrr",
+        "punkty": [
+          "Marchlewszczyzna",
+          "Dzierżyńszczyzna"
+        ],
+        "tekst": [
+          "Władza radziecka tworzy dwa polskie rejony: jeden na Ukrainie, drugi na Białorusi. Od nazwisk komunistów nazwano je Marchlewszczyzną i Dzierżyńszczyzną.{3}{7}{10}{11}{13} Do 1938 roku oba zostają zlikwidowane.{3}{7}{10}",
+          "Spis ze stycznia 1937 roku wykazuje 636 tysięcy Polaków. To prawie 150 tysięcy mniej niż w 1926 roku. Tomasz Sommer tłumaczy, że część ludzi ukrywała pochodzenie.{7}{8}",
+          "Z Marchlewszczyzny około 5 tysięcy osób deportowano w 1936 roku do Kazachstanu, podaje dodatek specjalny „Do Rzeczy”, przygotowany z udziałem IPN.{13}"
+        ]
+      },
+      {
+        "kiedy": "Od grudnia 1936",
+        "tytul": "Spisek, którego nie było",
+        "plansza": "zsrr",
+        "punkty": [
+          "Moskwa"
+        ],
+        "tekst": [
+          "NKWD aresztuje Tomasza Dąbala, polskiego komunistę. Śledczy wymuszają na nim zeznanie, że od 1933 roku kieruje w ZSRR Polską Organizacją Wojskową. Opisuje to „Polityka i Społeczeństwo”.{17}",
+          "W rzeczywistości ta organizacja od dawna nie istniała.{5}{8}{14} Nikita Pietrow pisze, że cały spisek wymyślono wewnątrz NKWD.{6}",
+          "Tomasz Sommer liczy, że NKWD próbowało sfabrykować co najmniej cztery polskie spiski. Jeden miał działać w Komunistycznej Partii Polski, którą Stalin kazał potem rozwiązać.{8}",
+          "Stalin sam pilnuje śledztw. We wrześniu 1937 roku każe bić komunistę Józefa Unszlichta za to, że nie wydał polskich agentów w terenie. Notatkę cytuje Pietrow.{6}"
+        ]
+      },
+      {
+        "kiedy": "9–11 sierpnia 1937",
+        "tytul": "Rozkaz",
+        "plansza": "zsrr",
+        "punkty": [
+          "Moskwa"
+        ],
+        "tekst": [
+          "Rozkaz zatwierdza Biuro Polityczne ze Stalinem na czele.{4}{6}{9} Razem z nim idzie w teren tajny list o tym, jak polski wywiad miał przez lata szpiegować, szkodzić i szykować powstanie. Opisują go AREI i Translating History.{4}{14}",
+          "Aresztowani mają trafiać do jednej z dwóch kategorii. Pierwsza oznacza rozstrzelanie, druga łagier albo więzienie.{4}{5}{6} Na wszystko przewidziano trzy miesiące. Meldunki mają przychodzić telegrafem co pięć dni, wynika z tłumaczenia rozkazu w AREI.{4}",
+          "Na pierwszy ogień idą pracownicy NKWD, żołnierze Armii Czerwonej, ludzie z fabryk zbrojeniowych i z transportu. Kto już siedzi za szpiegostwo, nie może wyjść na wolność, dodaje AREI.{4}{5}"
+        ]
+      },
+      {
+        "kiedy": "Od 20 sierpnia 1937",
+        "tytul": "Aresztowania",
+        "plansza": "zsrr",
+        "punkty": [
+          "Moskwa",
+          "Leningrad",
+          "Kijów",
+          "Mińsk"
+        ],
+        "tekst": [
+          "NKWD zabiera uciekinierów z Polski, dawnych jeńców i emigrantów politycznych.{6}{9}{11}{14} Potem podejrzany jest praktycznie każdy Polak.{8}{9}{11}{14}",
+          "Pierwszy meldunek obejmuje dziesięć dni: 15 218 aresztowanych, najwięcej na Ukrainie i Białorusi.{7}{14} Do 1 września 930 osób już rozstrzelano, wynika z tego meldunku.{7}{14}",
+          "W meldunku z 10 września Jeżow podaje już ponad 23 tysiące aresztowanych i 1251 rozstrzelanych.{14}",
+          "Stalin ma na to odpowiedzieć: „Bardzo dobrze! Wykopujcie dalej i usuwajcie ten polski brud”. Cytują to wydawnictwa IPN.{13}{16}"
+        ]
+      },
+      {
+        "kiedy": "1937–1938",
+        "tytul": "Szukanie po nazwisku",
+        "plansza": "zsrr",
+        "punkty": [
+          "Moskwa",
+          "Leningrad"
+        ],
+        "tekst": [
+          "Dodatek „Do Rzeczy” pisze, że Polaków szuka się w książkach telefonicznych, po końcówkach „-ski” i „-wicz”.{13} AREI wymienia biura adresowe i paszportowe, urzędy stanu cywilnego i spisy.{5}",
+          "Tomasz Sommer opisuje prostą zasadę: kto jest Słowianinem i katolikiem, ten jest Polakiem.{8}",
+          "W obwodzie moskiewskim polskimi sprawami zajmuje się Iwan Sorokin. Według zeznania, które cytuje AREI, mówił: „zawsze możecie zrobić z nich Niemców i Polaków”.{5}"
+        ]
+      },
+      {
+        "kiedy": "1937–1938",
+        "tytul": "Zeznania",
+        "plansza": "droga",
+        "tekst": [
+          "Tortury są oficjalnie dozwolone, a nawet zalecane, pisze Pietrow.{6} Śledczy używają pałek, kolb pistoletów, bagnetów, a nawet prądu, wylicza dodatek „Do Rzeczy”.{13}",
+          "W akcie oskarżenia z Żytomierza przy kolejnych nazwiskach powtarza się jedno zdanie: „Do winy się przyznał”. Pokazuje to dodatek „Do Rzeczy”.{13}",
+          "„Torturowali na przesłuchaniach, zmuszali do podpisania protokołu”, zeznawali więźniowie. AREI powołuje się na 78 takich oświadczeń z ponad trzydziestu regionów.{5} Ludzie przyznawali się nawet do trucia dzieci na polecenie Polskiej Organizacji Wojskowej, podaje dodatek „Do Rzeczy”.{13}"
+        ]
+      },
+      {
+        "kiedy": "1937–1938",
+        "tytul": "Śmierć z albumu",
+        "plansza": "droga",
+        "tekst": [
+          "Sądu nie ma. Krótkie opisy ludzi zszywa się w albumy i wysyła do Moskwy.{5}{6}{11}{13} Tam o życiu lub śmierci decyduje podpis Jeżowa, prokuratora Wyszynskiego albo ich zastępców.{5}{6}{11}",
+          "Takich decyzji zapada nawet dwa tysiące dziennie, pisze Jarosław Szarek z IPN.{16}"
+        ]
+      },
+      {
+        "kiedy": "Noc z 11 na 12 lutego 1938",
+        "tytul": "Białystok nad Obem",
+        "plansza": "syberia",
+        "trasy": [
+          "wywoz"
+        ],
+        "punkty": [
+          "Białystok",
+          "Kołpaszewo"
+        ],
+        "tekst": [
+          "Na Syberii jest wieś Białystok. Założyli ją polscy osadnicy, w 1916 roku miała 516 mieszkańców. Zbudowali kościół i nie chcieli oddać ziemi do kołchozu. Historię wsi opisuje Przystanek Historia IPN.{15}",
+          "Według tego tekstu pierwszych sześciu mężczyzn NKWD zabiera już 13 sierpnia 1937 roku, dwa dni po podpisaniu rozkazu.{15} W lutym wracają po resztę. Po zmroku pod radę wiejską podjeżdża około trzydziestu milicjantów na siedmiu wozach. Tej nocy zabierają 61 mężczyzn, cztery dni później jeszcze 15.{15}",
+          "Około dziewięćdziesięciu mieszkańców rozstrzelano w Kołpaszewie, podaje IPN. „Tatę zabrano i więcej go nie zobaczyliśmy”, wspominał Włodzimierz Czerwony. Miał wtedy dziewięć lat. Czternastoletnia Paulina Gruzdiewa została sama z piątką rodzeństwa.{15}"
+        ]
+      },
+      {
+        "kiedy": "Od sierpnia 1937",
+        "tytul": "Żony i dzieci",
+        "plansza": "zsrr",
+        "punkty": [
+          "Moskwa"
+        ],
+        "tekst": [
+          "Osobny rozkaz, nr 00486, uderza w rodziny skazanych.{5}{6}{9}{10} Żony mają iść do łagrów, najmniej na pięć lat.{4}{5}{13} Dzieci umieszcza się w domach dziecka.{4}{6}{13} Niemowlęta zostają z matką w obozie, dopóki nie skończą roku albo półtora, podaje AREI.{4}",
+          "W listopadzie 1937 roku karę dla żon w operacji polskiej ograniczono do zesłania, zaznacza Pietrow.{6}"
+        ]
+      },
+      {
+        "kiedy": "1938 i później",
+        "tytul": "„Bez prawa korespondencji”",
+        "plansza": "zsrr",
+        "punkty": [
+          "Kijów",
+          "Mińsk"
+        ],
+        "tekst": [
+          "Rodziny słyszą, że bliski dostał „dziesięć lat bez prawa korespondencji”. Nie wiedzą, że to oznacza wyrok śmierci, pisze Przystanek Historia.{15}",
+          "Dodatek „Do Rzeczy” przytacza świadków. Felczerka Matrina Gnienna musiała wypisywać fałszywe świadectwa zgonu. Kierowca Musogorski zeznał, że ludzi zabijano w podziemiach więzienia.{13}",
+          "Ciała trafiają do zbiorowych dołów, między innymi w Bykowni pod Kijowem i w Kuropatach pod Mińskiem, podają teksty IPN.{13}{18} Do dziś rozpoznano około stu takich miejsc, mniej więcej jedną trzecią, szacuje AREI.{4}{5}"
+        ]
+      },
+      {
+        "kiedy": "Lato i jesień 1938",
+        "tytul": "Tempo nie wystarcza",
+        "plansza": "zsrr",
+        "punkty": [
+          "Moskwa"
+        ],
+        "tekst": [
+          "Operacja miała trwać trzy miesiące, ale Moskwa przedłuża ją raz za razem, ostatnio do 1 sierpnia 1938 roku, wylicza Pietrow.{6} Moskwa nie nadąża z czytaniem albumów. W lecie 1938 roku czeka w nich ponad 100 tysięcy osób, licząc wszystkie operacje narodowe. Podają to Nikita Pietrow i badacz z Ukrainy.{2}{6}",
+          "We wrześniu 1938 roku albumy przejmują trójki w regionach: szef partii, szef NKWD i prokurator.{4}{5}{6} W listopadzie 1938 roku operacja zostaje zatrzymana.{5}{11}{14}"
+        ]
+      },
+      {
+        "kiedy": "1 maja 1979",
+        "tytul": "Rzeka odsłania grób",
+        "plansza": "syberia",
+        "punkty": [
+          "Kołpaszewo"
+        ],
+        "tekst": [
+          "Wiosenna woda podmywa w Kołpaszewie brzeg Obu i odsłania masowy grób. Ciała niszczy wezwany holownik, a resztę KGB obciąża i zatapia, opisuje Przystanek Historia.{15}"
+        ]
+      }
+    ]
+  },
+  "liczby": {
+    "tytul": "Ofiary",
+    "wstep": [
+      "Oficjalne raporty NKWD mówią o 139 835 skazanych. 111 091 z nich rozstrzelano, resztę wysłano do łagrów i więzień.{4}{7}{9}{12}"
+    ],
+    "wykres": {
+      "jednostka": 1000,
+      "podpis": "Jeden znak to 1000 osób. Skazani w operacji polskiej 1937–1938, dane NKWD",
+      "czesci": [
+        {
+          "ile": 111091,
+          "nazwa": "Rozstrzelani",
+          "wyrozniona": true
+        },
+        {
+          "ile": 28744,
+          "nazwa": "Łagry i więzienia"
+        }
+      ]
+    },
+    "poWykresie": [
+      "Zabito więc prawie osiemdziesiąt procent skazanych, liczy AREI.{4} Rosyjski historyk Nikołaj Iwanow mówił PAP, że uniewinniono zaledwie czterdziestu Polaków.{19}",
+      "Wśród ofiar byli też Ukraińcy, Rosjanie, Białorusini i Żydzi.{2}{4}{10} Wszystkie operacje narodowe objęły prawie 350 tysięcy ludzi. Wyrok śmierci dostało 247 157 z nich, podaje Pietrow.{6}"
+    ],
+    "tabela": {
+      "tytul": "Pierwsze trzy tygodnie według meldunków Jeżowa",
+      "naglowki": [
+        "Gdzie",
+        "Do kiedy",
+        "Aresztowani"
+      ],
+      "wiersze": [
+        [
+          "Cały ZSRR{14}",
+          "10 września 1937",
+          "23 216"
+        ],
+        [
+          "Ukraina{14}",
+          "10 września 1937",
+          "7651"
+        ],
+        [
+          "Białoruś{14}",
+          "10 września 1937",
+          "4124"
+        ],
+        [
+          "Kolej{14}",
+          "10 września 1937",
+          "2943"
+        ],
+        [
+          "Leningrad{7}",
+          "30 sierpnia 1937",
+          "1293"
+        ]
+      ]
+    }
+  },
+  "ludzie": {
+    "tytul": "Ludzie",
+    "wstep": "",
+    "osoby": [
+      {
+        "imie": "Nikołaj Jeżow",
+        "kto": "szef NKWD",
+        "tekst": "To on razem z prokuratorem zatwierdzał listy skazanych.{4}{6}{11} Zastąpił go Ławrientij Beria. Jeżowa i jego ludzi też zlikwidowano, pisze dodatek „Do Rzeczy”.{13}"
+      },
+      {
+        "imie": "Andriej Wyszynski",
+        "kto": "prokurator generalny ZSRR",
+        "tekst": "Zatwierdzał wyroki razem z Jeżowem.{4}{6}{11} AREI pisze, że to jego podpis widnieje na protokołach najczęściej.{5}"
+      },
+      {
+        "imie": "Michaił Frinowski",
+        "kto": "zastępca Jeżowa",
+        "tekst": "Też zatwierdzał wyroki. Sam został rozstrzelany 8 lutego 1940 roku, podaje AREI.{5}{6}"
+      },
+      {
+        "imie": "Tomasz Dąbal",
+        "kto": "polski komunista",
+        "tekst": "Skazano go i rozstrzelano jednego dnia, 21 sierpnia 1937 roku, podaje „Polityka i Społeczeństwo”. Operacja trwała wtedy drugi dzień.{4}{17}"
+      },
+      {
+        "imie": "Antoni Żukowski",
+        "kto": "ksiądz",
+        "tekst": "Zabito go 12 października 1937 roku w Nowosybirsku, pisze Sommer.{7}"
+      },
+      {
+        "imie": "Andrzej Lipiński",
+        "kto": "jeden z rozstrzelanych",
+        "tekst": "Aresztowano go 28 czerwca, a zabito 23 września 1937 roku, podaje Sommer.{7}"
+      },
+      {
+        "imie": "Wasyl Haniewicz",
+        "kto": "urodzony w syberyjskim Białymstoku",
+        "tekst": "Zebrał relacje świadków i ocalił historię wsi, pisze Przystanek Historia.{15}"
+      },
+      {
+        "imie": "Nikita Pietrow i Arsienij Rogiński",
+        "kto": "badacze z Memoriału",
+        "tekst": "Policzyli skazanych na podstawie dokumentów NKWD. Z ich ustaleń korzystają dziś historycy.{4}{7}{11}"
+      }
+    ]
+  },
+  "ocena": {
+    "tytul": "Co wiemy na pewno, a co jest sporne",
+    "pewne": [
+      "Rozkaz nr 00485 był wymierzony w Polaków.{4}{8}{9}{13}",
+      "Zabito co najmniej 111 tysięcy ludzi.{4}{7}{9}{14}",
+      "Wyroki zapadały bez sądu, na podstawie krótkich opisów.{5}{6}{11}{13}",
+      "Była to największa z narodowościowych operacji NKWD.{4}{8}{9}"
+    ],
+    "sporne": [
+      {
+        "pytanie": "Czy to było ludobójstwo?",
+        "odpowiedz": "Tak piszą polski IPN, Tomasz Sommer i inni polscy badacze.{1}{7}{8}{9} Inni autorzy piszą ostrożniej o „operacji narodowej” albo czystce etnicznej.{4}{6}{14}"
+      },
+      {
+        "pytanie": "Ilu było aresztowanych?",
+        "odpowiedz": "Jedne źródła podają prawie 140 tysięcy, inne prawie 144 tysiące. Pierwsza liczba to skazani, druga aresztowani.{1}{4}{7}"
+      },
+      {
+        "pytanie": "Czy to pełna liczba ofiar?",
+        "odpowiedz": "Nie wiadomo. AREI pisze, że bez dostępu do rosyjskich archiwów nie da się sprawdzić danych NKWD.{4}"
+      },
+      {
+        "pytanie": "Ilu Polaków mieszkało w ZSRR?",
+        "odpowiedz": "Spis z 1937 roku mówi o 636 tysiącach. Sommer ocenia, że było ich od 800 tysięcy do miliona.{7} Dodatek „Do Rzeczy” podaje 1,5 miliona.{13}"
+      },
+      {
+        "pytanie": "Kiedy operacja się skończyła?",
+        "odpowiedz": "Źródła podają 15, 17 albo 26 listopada 1938 roku. Ostatnia data to dzień rozkazu nr 00762, który formalnie zamknął sprawę.{5}{11}{13}"
+      },
+      {
+        "pytanie": "Co zrobiła Polska?",
+        "odpowiedz": "Ambasador Wacław Grzybowski interweniował w Moskwie, a Kreml wszystkiemu zaprzeczał. Tak podaje dodatek „Do Rzeczy”.{13}"
+      }
+    ]
+  },
+  "dzis": {
+    "tytul": "Dziś",
+    "tekst": [
+      "W Polsce rozkaz opisał w 1993 roku kwartalnik „Karta”.{4}{7}{10} Rosja blokuje dziś dostęp do dokumentów, pisze AREI.{5}",
+      "Bliscy długo bali się pytać. Dopiero po 1956 roku Polacy zaczęli nieśmiało zwracać się do KGB, pisze dodatek „Do Rzeczy”.{13}",
+      "Na cmentarzu Lewaszowo pod Petersburgiem stoi pomnik Polaków z napisem „Przebaczamy i prosimy o przebaczenie”. Zdjęcie pokazuje broszura IPN.{20}"
+    ]
+  },
+  "mapa": {
+    "adres": "../mapa-historyczna/index.html?rok=1937&widok=55.75,37.62,5&obiekt=teczka-operacja-polska-nkwd",
+    "tekst": "Pokaż na mapie"
+  },
+  "zrodla": {
+    "wstep": "Wszystkie liczby wywodzą się z raportów samego NKWD, które opracowali Nikita Pietrow i Arsienij Rogiński. Źródła podają je niezależnie, ale punkt wyjścia jest wspólny.",
+    "lista": [
+      {
+        "opis": "„The Polish Operation”, „Orientalia Christiana Cracoviensia” 5, 2013 (PDF).",
+        "link": "https://czasopisma.upjp2.edu.pl/orientalia/article/download/1033/954/1850",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Artykuł o operacji polskiej w obwodzie charkowskim, „Piwdennyj archiw”, nr 41 (PDF).",
+        "link": "https://pahs.journal.kspu.edu/index.php/pahs/article/download/76/72",
+        "jezyk": "ukr."
+      },
+      {
+        "opis": "H. Stroński, „Marchlewszczyzna. Rzecz o polskim rejonie narodowościowym na Ukrainie w latach 1925–1935”, „Echa Przeszłości”, Uniwersytet Warmińsko-Mazurski, 2017 (PDF).",
+        "link": "https://czasopisma.uwm.edu.pl/index.php/ep/article/download/2071/1556/2910",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„The NKVD’s »Polish Operation«”, AREI 1/2024, Centrum Dialogu im. J. Mieroszewskiego (PDF). Z tłumaczeniem rozkazu.",
+        "link": "https://arei-journal.pl/webroot/upload/files/AREI-1-2024%20NET-126-134.pdf",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "M. Wyrwa, „Introduction. The NKVD’s »Polish Operation« of 1937–1938”, AREI.",
+        "link": "https://www.arei-journal.pl/articles/display/82",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "N. Pietrow, „The Polish Operation of the NKVD”, tekst w portalu operacja-polska.pl (PDF).",
+        "link": "https://operacja-polska.pl/download/111/2422/operacjapolskaPetrovENgotowe.pdf",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "T. Sommer, „Execute the Poles”, „Sarmatian Review”, 2011 (PDF).",
+        "link": "https://www.ruf.rice.edu/~sarmatia/911/911sommer.pdf",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Fragment książki T. Sommera o operacji polskiej, „Rzeczpospolita”, 2014.",
+        "link": "https://www.rp.pl/plus-minus/art4921961-operacja-polska-nkwd",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„Archiwum IPN przypomina o sowieckim ludobójstwie na Polakach z lat 30. XX w.”, PAP, dzieje.pl, 2021.",
+        "link": "https://dzieje.pl/node/129517",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„Rozkaz nr 00485”, katalog wystawy Archiwum IPN (PDF).",
+        "link": "https://eng.ipn.gov.pl/download/2/33440/nr00485katalogPL-ENi.pdf",
+        "jezyk": "pol. i ang."
+      },
+      {
+        "opis": "M. Majewski, „»Operacja polska« 1937–1938 w Ukraińskiej SRS. Antypolski wymiar rozkazu NKWD nr 00485”, Przystanek Historia, IPN, 2023 (PDF).",
+        "link": "https://przystanekhistoria.pl/pa2/teksty/102676,Operacja-polska-19371938-w-Ukrainskiej-SRS-Antypolski-wymiar-rozkazu-NKWD-nr-004.pdf",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„»Operacja polska« NKWD 1937–1938, czyli preludium do Katynia?”, IPN Gdańsk, 2024 (PDF).",
+        "link": "https://ipn.gov.pl/pl/historia-z-ipn/archiwum/94881,Operacja-polska-NKWD-19371938-czyli-preludium-do-Katynia.pdf",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„(Anty)polska operacja NKWD”, dodatek specjalny „Do Rzeczy” przygotowany z udziałem IPN, 2017 (PDF).",
+        "link": "https://ipn.gov.pl/download/1/87888/dodatek.pdf",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„1937: NKVD’s Ethnic Cleansing of Soviet Poles Begins”, Translating History, 2026. Z tłumaczeniami meldunków.",
+        "link": "https://translatinghistory.org/2026/09/26/1937-nkvds-ethnic-cleansing-of-soviet-poles-begins/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Zagłada syberyjskiego Białegostoku”, Przystanek Historia, IPN.",
+        "link": "https://przystanekhistoria.pl/pa2/teksty/61065,Zaglada-syberyjskiego-Bialegostoku.html",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„Operacja antypolska 1937–1938”, IPN. Fragment wstępu Jarosława Szarka (PDF).",
+        "link": "https://ipn.gov.pl/pl/wydawnictwo/do-pobrania/publikacje-bezplatne/92637,Operacja-antypolska-19371938-do-pobrania-w-formacie-PDF.pdf",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "Artykuł o operacji polskiej, „Polityka i Społeczeństwo” 5/2008, s. 198–200 (PDF).",
+        "link": "https://bazhum.muzhp.pl/media/texts/polityka-i-spoeczenstwo/2008-numer-5/polityka_i_spoleczenstwo-r2008-t-n5-s198-200.pdf",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "M. Kupczewska, „Kuropaty – miejsce masowych egzekucji sowieckich”, IPN (PDF).",
+        "link": "https://ipn.gov.pl/pl/historia-z-ipn/198105,Marta-Kupczewska-Kuropaty-miejsce-masowych-egzekucji-sowieckich.pdf",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„Wystawa o operacji polskiej NKWD z lat 1937–1938”, PAP, dzieje.pl. Z wypowiedzią N. Iwanowa.",
+        "link": "https://dzieje.pl/wystawy/wystawa-o-operacji-polskiej-nkwd-z-lat-1937-1938",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„Operacja polska NKWD 1937–1938”, broszura IPN (PDF).",
+        "link": "https://archiwum.ipn.gov.pl/download/1/83823/Operacjapolska.pdf",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„NKVD Order No. 00485 – Kharkov copy (1)”, Wikimedia Commons, domena publiczna.",
+        "link": "https://commons.wikimedia.org/wiki/File:NKVD_Order_No._00485_-_Kharkov_copy_(1).jpg",
+        "jezyk": ""
+      }
+    ]
+  }
+}

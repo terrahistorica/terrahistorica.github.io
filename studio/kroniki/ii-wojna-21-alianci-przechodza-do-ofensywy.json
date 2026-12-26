@@ -27,7 +27,8 @@
    "kroki": [
     "w21-4-1"
    ],
-   "id": "m1"
+   "id": "m1",
+   "gotowe": "studio/kroniki/media/portret-wavell.jpg"
   },
   {
    "rodzaj": "portret",
@@ -37,7 +38,8 @@
    "kroki": [
     "w21-4-2"
    ],
-   "id": "m2"
+   "id": "m2",
+   "gotowe": "studio/kroniki/media/portret-wingate.jpg"
   },
   {
    "rodzaj": "portret",
@@ -47,7 +49,8 @@
    "kroki": [
     "w21-1-3"
    ],
-   "id": "m3"
+   "id": "m3",
+   "gotowe": "studio/kroniki/media/portret-yamamoto.jpg"
   },
   {
    "rodzaj": "portret",
@@ -57,7 +60,8 @@
    "kroki": [
     "w21-1-4"
    ],
-   "id": "m4"
+   "id": "m4",
+   "gotowe": "studio/kroniki/media/portret-macarthur.jpg"
   },
   {
    "rodzaj": "portret",
@@ -65,9 +69,10 @@
    "tytul": "adm. William Halsey",
    "szukaj": "William Halsey admiral",
    "kroki": [
-    "w21-1-4"
+    "w21-1-6"
    ],
-   "id": "m5"
+   "id": "m5",
+   "gotowe": "studio/kroniki/media/portret-halsey.jpg"
   },
   {
    "rodzaj": "portret",
@@ -75,10 +80,10 @@
    "tytul": "gen. Joseph Stilwell",
    "szukaj": "Joseph Stilwell general",
    "kroki": [
-    "w21-4-4",
     "w21-4-4"
    ],
-   "id": "m6"
+   "id": "m6",
+   "gotowe": "studio/kroniki/media/portret-stilwell.jpg"
   },
   {
    "rodzaj": "portret",
@@ -88,7 +93,8 @@
    "kroki": [
     "w21-5-2"
    ],
-   "id": "m7"
+   "id": "m7",
+   "gotowe": "studio/kroniki/media/portret-bose.jpg"
   },
   {
    "rodzaj": "portret",
@@ -98,7 +104,8 @@
    "kroki": [
     "w21-6-1"
    ],
-   "id": "m8"
+   "id": "m8",
+   "gotowe": "studio/kroniki/media/portret-wang.jpg"
   },
   {
    "rodzaj": "portret",
@@ -108,7 +115,8 @@
    "kroki": [
     "w21-6-5"
    ],
-   "id": "m9"
+   "id": "m9",
+   "gotowe": "studio/kroniki/media/portret-chennault.jpg"
   },
   {
    "rodzaj": "portret",
@@ -118,7 +126,8 @@
    "kroki": [
     "w21-6-7"
    ],
-   "id": "m10"
+   "id": "m10",
+   "gotowe": "studio/kroniki/media/portret-czang.jpg"
   },
   {
    "rodzaj": "portret",
@@ -128,7 +137,8 @@
    "kroki": [
     "w21-5-5"
    ],
-   "id": "m11"
+   "id": "m11",
+   "gotowe": "studio/kroniki/media/portret-churchill.jpg"
   },
   {
    "rodzaj": "portret",
@@ -138,18 +148,17 @@
    "kroki": [
     "w21-7-4"
    ],
-   "id": "m12"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "spruance",
-   "tytul": "adm. Raymond Spruance",
-   "szukaj": "Raymond Spruance",
-   "kroki": [
-    "w21-3-1"
-   ],
-   "id": "m13"
+   "id": "m12",
+   "gotowe": "studio/kroniki/media/portret-tojo.jpg"
   }
+ ],
+ "slownik": [
+  "marines | amerykańska piechota morska",
+  "atol | pierścień koralowych wysepek wokół laguny",
+  "eksterytorialność, chińskiemu prawu | przywilej cudzoziemców: nie podlegali chińskim sądom",
+  "kamikaze | piloci, którzy ginęli, uderzając samolotem w okręt",
+  "szyfr | tajny sposób zapisu wiadomości",
+  "koncesja, dzielnice cudzoziemców | część chińskiego miasta, którą rządziły obce państwa"
  ],
  "wlasne": [
   {
@@ -1521,7 +1530,13 @@
    "tekst": "Brytyjczycy pół roku atakują bunkry i wracają tam, skąd wyszli. Choruje prawie każdy.",
    "kamera": true,
    "zoom": 5.6,
-   "kalendarz": "16 grudnia 1942"
+   "kalendarz": "16 grudnia 1942",
+   "ostrzal": "artyleria",
+   "odglosy": "deszcz",
+   "portret": "studio/kroniki/media/portret-wavell.jpg",
+   "portretPodpis": "gen. Archibald Wavell",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Archibald_Wavell2.jpg"
   },
   {
    "typ": "obiekt",
@@ -1530,7 +1545,9 @@
    "kamera": true,
    "zoom": 4,
    "kalendarz": "1 stycznia 1943",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -1538,7 +1555,8 @@
    "tekst": "Australijczycy lądują na pochyłym lotnisku i z samolotu idą prosto do walki.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "28 stycznia 1943"
+   "kalendarz": "28 stycznia 1943",
+   "efekt": "karabin"
   },
   {
    "typ": "obiekt",
@@ -1547,7 +1565,20 @@
    "kamera": true,
    "zoom": 6,
    "kalendarz": "8 lutego 1943",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "deszcz",
+   "portret": "studio/kroniki/media/portret-wingate.jpg",
+   "portretPodpis": "Orde Wingate",
+   "portretZrodlo": "armia USA · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Ordecharleswingate.jpg"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/chindici-1943.jpg",
+   "tytul": "Kolumna Chinditów",
+   "podpis": "Przeprawa przez rzekę w Birmie, 1943 r.",
+   "zrodlo": "fotograf armii brytyjskiej · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Chindit_column,_Operation_Longcloth.jpg"
   },
   {
    "typ": "obiekt",
@@ -1556,7 +1587,22 @@
    "kamera": true,
    "zoom": 6.8,
    "kalendarz": "2 marca 1943",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     -8.5,
+     147.5
+    ],
+    "ile": 5
+   },
+   "efekt": "samoloty",
+   "odglosy": "morze",
+   "licznik": {
+    "do": 3000,
+    "przed": "ok.",
+    "opis": "zabitych Japończyków, aliantów 13"
+   }
   },
   {
    "typ": "obiekt",
@@ -1565,7 +1611,19 @@
    "kamera": true,
    "zoom": 6.8,
    "kalendarz": "18 kwietnia 1943",
-   "wazna": true
+   "wazna": true,
+   "nalot": {
+    "z": [
+     -8.8,
+     157
+    ],
+    "ile": 4
+   },
+   "efekt": "samoloty",
+   "portret": "studio/kroniki/media/portret-yamamoto.jpg",
+   "portretPodpis": "adm. Isoroku Yamamoto",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Portrait_of_Yamamoto_Isoroku.jpg"
   },
   {
    "typ": "wyczysc",
@@ -1595,7 +1653,14 @@
    "id": "w21-2-1",
    "tekst": "Ostatni Japończycy biegną nocą na bagnety. Z ponad 2,3 tysiąca obrońców do niewoli idzie 28.",
    "kalendarz": "11 maja 1943",
-   "wazna": true
+   "wazna": true,
+   "snieg": true,
+   "ostrzal": "artyleria",
+   "odglosy": "wiatr",
+   "licznik": {
+    "do": 549,
+    "opis": "zabitych Amerykanów"
+   }
   },
   {
    "typ": "zdjecie",
@@ -1611,7 +1676,9 @@
    "tekst": "We mgle okręty zabierają ponad 5 tysięcy ludzi w niecałą godzinę. Amerykanie niczego nie widzą.",
    "kamera": true,
    "zoom": 5.4,
-   "kalendarz": "22 lipca 1943"
+   "kalendarz": "22 lipca 1943",
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -1620,7 +1687,12 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "15 sierpnia 1943",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "wiatr",
+   "licznik": {
+    "do": 21,
+    "opis": "zabitych na wyspie, na której nie było wroga"
+   }
   },
   {
    "typ": "zdjecie",
@@ -1645,6 +1717,35 @@
    "muzyka": "epicka"
   },
   {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Dwie drogi aliantów",
+   "podtytul": "1943 r.",
+   "kolumny": [
+    {
+     "nazwa": "Alianci",
+     "flaga": "us48",
+     "wiersze": [
+      "Nowa Gwinea | gen. Douglas MacArthur",
+      "Wyspy Salomona | adm. William Halsey",
+      "Środkowy Pacyfik | adm. Chester Nimitz"
+     ]
+    },
+    {
+     "nazwa": "Japonia",
+     "flaga": "jp",
+     "wiersze": [
+      "Połączona Flota do kwietnia | Isoroku Yamamoto",
+      "Połączona Flota od kwietnia | Mineichi Koga",
+      "Wojska w Rabaulu | Hitoshi Imamura",
+      "18. Armia, Nowa Gwinea | Hatazo Adachi"
+     ]
+    }
+   ],
+   "zrodlo": "U.S. Army Center of Military History",
+   "kalendarz": false
+  },
+  {
    "typ": "kamera",
    "srodek": [
     -7,
@@ -1662,7 +1763,10 @@
    "kalendarz": "21 czerwca 1943",
    "przesuwaFront": "-japonia",
    "przesuwaOd": 0.8,
-   "szerokoscFrontu": 70
+   "szerokoscFrontu": 70,
+   "zeton": "okret",
+   "odglosy": "morze",
+   "snieg": false
   },
   {
    "typ": "obiekt",
@@ -1673,7 +1777,9 @@
    "kalendarz": "29 czerwca 1943",
    "przesuwaFront": "-japonia",
    "przesuwaOd": 0.8,
-   "szerokoscFrontu": 45
+   "szerokoscFrontu": 45,
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -1682,7 +1788,13 @@
    "kamera": true,
    "zoom": 5.8,
    "kalendarz": "30 czerwca 1943",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "odglosy": "morze",
+   "portret": "studio/kroniki/media/portret-macarthur.jpg",
+   "portretPodpis": "gen. Douglas MacArthur",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:MacArthur_Manila_(cropped2).jpg"
   },
   {
    "typ": "obiekt",
@@ -1690,14 +1802,24 @@
    "tekst": "Miesiąc walk w dżungli o jedno lotnisko. Więcej ludzi choruje, niż jest rannych.",
    "kamera": true,
    "zoom": 7.2,
-   "kalendarz": "5 sierpnia 1943"
+   "kalendarz": "5 sierpnia 1943",
+   "ostrzal": "artyleria",
+   "odglosy": "deszcz",
+   "licznik": {
+    "do": 1094,
+    "opis": "zabitych Amerykanów na Nowej Georgii i sąsiednich wysepkach"
+   }
   },
   {
    "typ": "obiekt",
    "id": "w21-1-6",
    "tekst": "Halsey omija silną wyspę i ląduje na słabszej. Odtąd tak będzie wyglądała cała wojna.",
    "kalendarz": "15 sierpnia 1943",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-halsey.jpg",
+   "portretPodpis": "adm. William Halsey",
+   "portretZrodlo": "Marynarka Wojenna USA · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:W_Halsey.jpg"
   },
   {
    "typ": "obiekt",
@@ -1705,13 +1827,17 @@
    "tekst": "Australijczycy pierwszy raz od Gallipoli lądują z morza.",
    "kamera": true,
    "zoom": 6.8,
-   "kalendarz": "1 września 1943"
+   "kalendarz": "1 września 1943",
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
    "id": "w21-1-7b",
    "tekst": "MacArthur ogląda z samolotu, jak spadochroniarze zajmują łąkę za plecami wroga.",
-   "kalendarz": "5 września 1943"
+   "kalendarz": "5 września 1943",
+   "zeton": "samolot",
+   "efekt": "samoloty"
   },
   {
    "typ": "obiekt",
@@ -1757,7 +1883,8 @@
    "tekst": "Japończycy zabierają statki i ryż, a potem wracają. Chiny ogłaszają zwycięstwo.",
    "kamera": true,
    "zoom": 5.8,
-   "kalendarz": "5 maja 1943"
+   "kalendarz": "5 maja 1943",
+   "ostrzal": "artyleria"
   },
   {
    "typ": "kamera",
@@ -1774,7 +1901,8 @@
    "tekst": "Birma i Filipiny dostają flagi i rządy. Wojska japońskie zostają na miejscu.",
    "kamera": false,
    "kalendarz": "1 sierpnia 1943",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum"
   },
   {
    "typ": "obiekt",
@@ -1790,7 +1918,23 @@
    "tekst": "Chińczycy wyszkoleni w Indiach torują drogę, którą popłynie pomoc.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "10 października 1943"
+   "kalendarz": "10 października 1943",
+   "zeton": "helm",
+   "odglosy": "deszcz",
+   "daty": [
+    {
+     "data": "29 października 1943",
+     "miejsce": "Shingbwiyang",
+     "gdzie": [
+      26.68,
+      96.21
+     ]
+    }
+   ],
+   "portret": "studio/kroniki/media/portret-stilwell.jpg",
+   "portretPodpis": "gen. Joseph Stilwell",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Stilwell001.jpg"
   },
   {
    "typ": "obiekt",
@@ -1799,7 +1943,13 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "17 października 1943",
-   "wazna": true
+   "wazna": true,
+   "efekt": "pociag",
+   "muzyka": "zalobna",
+   "licznik": {
+    "do": 16000,
+    "opis": "zmarłych jeńców według trybunału w Tokio; robotników nawet 75 tysięcy"
+   }
   },
   {
    "typ": "linia",
@@ -1847,7 +1997,8 @@
    "opis": "Przybliżony przebieg kolei z Ban Pong w Syjamie (Tajlandii) do Thanbyuzayat w Birmie, budowanej przez armię japońską.",
    "zrodlo": "1) P. N. Davies (red.), [Across the Three Pagodas Pass: The Story of the Thai-Burma Railway](https://www.cambridge.org/core/books/abs/across-the-three-pagodas-pass/opening-to-traffic/8EF76362E2B957D0410F566F6D307EEA), Amsterdam University Press, 2013, s. 174-178 (relacja z japońskich wojsk kolejowych; otwarto część dostępną bez opłat); 2) [Opening ceremony, Burma-Thailand railway](https://www.awm.gov.au/collection/C41398), Australian War Memorial; [Stolen Years](https://www.awm.gov.au/visit/exhibitions/stolenyears/ww2/japan/burmathai), tamże; 3) [Constructing the railway](https://anzacportal.dva.gov.au/node/986) i [The Japanese on the railway](https://anzacportal.dva.gov.au/node/1092), Department of Veterans’ Affairs, Australia",
    "kamera": false,
-   "kalendarz": false
+   "kalendarz": false,
+   "muzyka": "napiecie"
   },
   {
    "typ": "obiekt",
@@ -1856,7 +2007,11 @@
    "kamera": true,
    "zoom": 5.4,
    "kalendarz": "21 października 1943",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-bose.jpg",
+   "portretPodpis": "Subhas Bose",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Subhas_Chandra_Bose_NRB.jpg"
   },
   {
    "typ": "obiekt",
@@ -1865,7 +2020,13 @@
    "kamera": true,
    "zoom": 6,
    "kalendarz": "2 listopada 1943",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "karabin",
+   "licznik": {
+    "do": 1274,
+    "opis": "zabitych Japończyków według ich danych"
+   }
   },
   {
    "typ": "obiekt",
@@ -1873,7 +2034,16 @@
    "tekst": "Lecą tuż nad falami i w kilkanaście minut niszczą dziesiątki samolotów na ziemi.",
    "kamera": true,
    "zoom": 5.6,
-   "kalendarz": "25 listopada 1943"
+   "kalendarz": "25 listopada 1943",
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     23.5,
+     119.5
+    ],
+    "ile": 4
+   },
+   "efekt": "samoloty"
   },
   {
    "typ": "wyczysc",
@@ -1904,7 +2074,11 @@
    "tekst": "Rząd zależny od Japonii wypowiada wojnę aliantom. Liczy na więcej swobody.",
    "kamera": true,
    "zoom": 5,
-   "kalendarz": "9 stycznia 1943"
+   "kalendarz": "9 stycznia 1943",
+   "portret": "studio/kroniki/media/portret-wang.jpg",
+   "portretPodpis": "Wang Jingwei",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:%E6%B1%AA%E7%B2%BE%E8%A1%9B%E7%85%A7%E7%89%87.jpg"
   },
   {
    "typ": "obiekt",
@@ -1930,7 +2104,12 @@
    "kamera": true,
    "zoom": 4,
    "kalendarz": "18 lutego 1943",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum",
+   "portret": "studio/kroniki/media/portret-songmeiling.jpg",
+   "portretPodpis": "Song Meiling",
+   "portretZrodlo": "Los Angeles Times · Wikimedia Commons, CC BY 4.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Madame_Chiang_Kai-shek,_seated_portrait_(cropped).jpg"
   },
   {
    "typ": "obiekt",
@@ -1938,7 +2117,11 @@
    "tekst": "„Latające Tygrysy” zmieniają się w całą armię lotniczą. Dowodzi nią Chennault.",
    "kamera": true,
    "zoom": 5.4,
-   "kalendarz": "10 marca 1943"
+   "kalendarz": "10 marca 1943",
+   "portret": "studio/kroniki/media/portret-chennault.jpg",
+   "portretPodpis": "gen. Claire Chennault",
+   "portretZrodlo": "Harry Warnecke and Robert F. Cranston · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:General_Claire_Lee_Chennault_by_Harry_Warnecke_and_Robert_F._Cranston,_1943,_color_carbro_print,_from_the_National_Portrait_Gallery_-_NPG-NPG_95_399Chennault-000005.jpg"
   },
   {
    "typ": "obiekt",
@@ -1946,7 +2129,7 @@
    "tekst": "Znikają dzielnice cudzoziemców. W całym mieście i tak rządzi japońska armia.",
    "kamera": true,
    "zoom": 5.6,
-   "kalendarz": "30 lipca 1943"
+   "kalendarz": "30 lipca – 1 sierpnia 1943"
   },
   {
    "typ": "obiekt",
@@ -1954,7 +2137,11 @@
    "tekst": "Czang Kaj-szek zostaje prezydentem. Ma teraz władzę nad partią, wojskiem i państwem.",
    "kamera": true,
    "zoom": 5,
-   "kalendarz": "10 października 1943"
+   "kalendarz": "10 października 1943",
+   "portret": "studio/kroniki/media/portret-czang.jpg",
+   "portretPodpis": "Czang Kaj-szek",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Chiang_Kai-shek%EF%BC%88%E8%94%A3%E4%B8%AD%E6%AD%A3%EF%BC%89.jpg"
   },
   {
    "typ": "obiekt",
@@ -1971,7 +2158,19 @@
    "kamera": true,
    "zoom": 4.6,
    "kalendarz": "22 listopada 1943",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-churchill.jpg",
+   "portretPodpis": "premier Winston Churchill",
+   "portretZrodlo": "brytyjskie Ministerstwo Informacji · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Winston_Churchill_C3519635.jpg"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/kair-1943.jpg",
+   "tytul": "Konferencja w Kairze",
+   "podpis": "Siedzą od lewej: Czang Kaj-szek, Roosevelt i Churchill, 25 listopada 1943 r.",
+   "zrodlo": "Biblioteka F. D. Roosevelta · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Franklin_D._Roosevelt,_Chiang_Kai-shek,_and_Winston_Churchill_at_the_Cairo_Conference,_1943.jpg"
   },
   {
    "typ": "obiekt",
@@ -2014,15 +2213,22 @@
   {
    "typ": "obiekt",
    "id": "w21-7-3",
-   "tekst": "W deszczu maszerują tysiące studentów z karabinami. Wielu trafi do samolotów kamikadze.",
+   "tekst": "W deszczu maszerują tysiące studentów z karabinami. Wielu trafi do samolotów kamikaze.",
    "kalendarz": "21 października 1943",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "deszcz",
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
    "id": "w21-7-4",
    "tekst": "Jedno ministerstwo ma pilnować fabryk samolotów. Armia i marynarka i tak kłócą się o blachę.",
-   "kalendarz": "1 listopada 1943"
+   "kalendarz": "1 listopada 1943",
+   "muzyka": "napiecie",
+   "portret": "studio/kroniki/media/portret-tojo.jpg",
+   "portretPodpis": "Hideki Tojo",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Hideki_Tojo.jpg"
   },
   {
    "typ": "obiekt",
@@ -2061,7 +2267,8 @@
    "kamera": true,
    "zoom": 6.8,
    "kalendarz": "1 listopada 1943",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "morze"
   },
   {
    "typ": "zdjecie",
@@ -2078,7 +2285,16 @@
    "kamera": true,
    "zoom": 6,
    "kalendarz": "5 listopada 1943",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     -5.5,
+     154
+    ],
+    "ile": 5
+   },
+   "efekt": "syrena"
   },
   {
    "typ": "obiekt",
@@ -2089,7 +2305,9 @@
    "kalendarz": "5 listopada 1943",
    "przesuwaFront": "-japonia",
    "przesuwaOd": 0.96,
-   "szerokoscFrontu": 150
+   "szerokoscFrontu": 150,
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -2097,7 +2315,13 @@
    "tekst": "Druga grupa płynie z Hawajów.",
    "kamera": true,
    "zoom": 4,
-   "kalendarz": "10 listopada 1943"
+   "kalendarz": "10 listopada 1943",
+   "zeton": "okret",
+   "odglosy": "morze",
+   "licznik": {
+    "do": 66,
+    "opis": "zabitych Amerykanów"
+   }
   },
   {
    "typ": "obiekt",
@@ -2106,7 +2330,14 @@
    "kamera": true,
    "zoom": 6.2,
    "kalendarz": "20 listopada 1943",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal",
+   "odglosy": "morze",
+   "licznik": {
+    "do": 146,
+    "opis": "ludzi z japońskiej załogi przeżywa"
+   }
   },
   {
    "typ": "zdjecie",
@@ -2133,7 +2364,8 @@
    "tekst": "Marines walczą w deszczu, który nie ustaje tygodniami. Zabijają nie tylko kule, ale i spadające drzewa.",
    "kamera": true,
    "zoom": 6.6,
-   "kalendarz": "26 grudnia 1943"
+   "kalendarz": "26 grudnia 1943",
+   "odglosy": "deszcz"
   },
   {
    "typ": "plansza",
@@ -2147,6 +2379,91 @@
     "Tarawa | Zginęło około 1000 Amerykanów i 4,5 tys. obrońców"
    ],
    "kalendarz": false
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Wyspa za wyspą",
+   "punkty": [
+    "VI 1944 | Lądowanie na Saipanie",
+    "VII 1944 | Japończycy przegrywają pod Imphalem w Indiach",
+    "X 1944 | MacArthur wraca na Filipiny",
+    "IX 1945 | Rabaul poddaje się bez szturmu, po końcu wojny"
+   ],
+   "tekst": "Omijanie silnych wysp oszczędziło aliantom tysiące żołnierzy i wiele miesięcy.",
+   "zrodlo": "opisy wydarzeń w tej i następnych kronikach serii",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
+   "wazna": true
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Co alianci postanowili zrobić z bazą w Rabaulu?",
+     "odpowiedzi": [
+      "Okrążyć ją i ominąć",
+      "Kupić ją",
+      "Zdobyć od razu"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Odcięta baza przestała być groźna."
+    },
+    {
+     "pytanie": "Co zastali alianci na wyspie Kiska?",
+     "odpowiedzi": [
+      "Wielką armię",
+      "Pustą wyspę",
+      "Zaprzyjaźnioną flotę"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Japończycy odpłynęli we mgle ponad dwa tygodnie wcześniej."
+    },
+    {
+     "pytanie": "Skąd Amerykanie wiedzieli, którędy leci admirał Yamamoto?",
+     "odpowiedzi": [
+      "Z gazety",
+      "Od rybaków",
+      "Odczytali szyfr"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Myśliwce zestrzeliły jego samolot 18 kwietnia 1943 r."
+    },
+    {
+     "pytanie": "Kto budował Kolej Birmańską?",
+     "odpowiedzi": [
+      "Jeńcy i robotnicy przymusowi",
+      "Ochotnicy z Japonii",
+      "Wojsko chińskie"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Z głodu, chorób i bicia umarły dziesiątki tysięcy ludzi."
+    },
+    {
+     "pytanie": "Co obiecano Chinom w Kairze?",
+     "odpowiedzi": [
+      "Hawaje",
+      "Mandżurię i Tajwan",
+      "Birmę"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Rozmawiali Roosevelt, Churchill i Czang Kaj-szek."
+    },
+    {
+     "pytanie": "Dlaczego żołnierze szli do brzegu Tarawy przez wodę?",
+     "odpowiedzi": [
+      "Dla ćwiczeń",
+      "Zgubili łodzie",
+      "Barki utknęły na rafie"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Szli setki metrów pod ogniem. W trzy dni zginęło około tysiąca marines."
+    }
+   ]
   },
   {
    "typ": "plansza",

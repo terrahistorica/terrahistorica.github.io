@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mapa historyczno-gospodarcza</title>
+  <link rel="icon" type="image/png" href="../wspolne/ikona.png">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <link rel="stylesheet" href="../wspolne/styl.css?v=2026-12-17-nieuznane"><!-- ?v= wymusza pobranie nowej wersji (zmieniać po większych zmianach) -->
   <link rel="stylesheet" href="../wspolne/atlas.css?v=2026-12-19-bez-grup">
@@ -14,7 +15,7 @@
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="https://unpkg.com/@turf/turf@6.5.0/turf.min.js"></script>
   <script src="../wspolne/potencjal.js"></script>
-  <script src="../wspolne/silnik.js?v=2026-12-19-bez-grup"></script>
+  <script src="../wspolne/silnik.js?v=2026-12-25-teczki"></script>
   <script src="../wspolne/atlas.js?v=2026-12-19-bez-grup"></script>
   <script>
     // Mapa historyczno-gospodarcza: to samo co mapa historyczna (granice 1900–2026, kolonie i terytoria przejęte, podkłady,
@@ -24,7 +25,7 @@
     const DANE = '../mapa-historyczna/';
     MojaMapa.start({
       interfejsAtlasu: window.interfejsAtlasu,
-      punktyWarstwOdZoomu: 5,
+      punktyWarstwOdZoomu: 4,
       klucz: 'mapa-historyczno-gospodarcza',
       tytul: 'Mapa historyczno-gospodarcza',
       podtytul: 'granice państw i kolonie 1900–2026, gospodarka 1900–2019',
@@ -60,7 +61,7 @@
       koloryPanstw: DANE + 'dane/kolory-panstw.json',
       zestawy: true,
       ustawienia: true,
-      obiektyOdZoomu: 5,
+      obiektyOdZoomu: 4,
       podklady: true,              // brak / fizyczna / fizyczna szczegółowa – jak na mapie historycznej
       kopieSwiata: 'widoczne'
     });

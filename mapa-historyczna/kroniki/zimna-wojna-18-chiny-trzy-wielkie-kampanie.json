@@ -1,0 +1,3162 @@
+{
+ "tytul": "Przełom i trzy wielkie kampanie",
+ "mapa": "mapa-historyczna",
+ "seria": "zimna-wojna",
+ "rozdzialSerii": 18,
+ "rok": 1947,
+ "tlo": 1947,
+ "muzyka": "natarcie",
+ "czasAuto": true,
+ "rytm": true,
+ "dzwiekSymboli": true,
+ "kalendarz": true,
+ "os": true,
+ "autor": "Terra Historica",
+ "front": "chiny-1946",
+ "zrodla": [
+  "Opisy wydarzeń | Źródła są pod opisem każdego punktu i każdej strzałki."
+ ],
+ "slownik": [
+  "inflacja, hiperinflacja, hiperinflacji | spadek wartości pieniądza; hiperinflacja to spadek z dnia na dzień",
+  "garnizon, garnizony, garnizonu | załoga twierdzy lub miasta"
+ ],
+ "wlasne": [
+  {
+   "id": "zw65-1-6",
+   "typ": "znacznik",
+   "nr": "65.1.6",
+   "nazwa": "Przemoc podczas reformy rolnej na wsi",
+   "data": "1946-1948",
+   "lat": 36.697,
+   "lng": 114.191,
+   "symbol": "tlum",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Komuniści chińscy"
+   ],
+   "opis": "Od wiosny 1946 r. do początku 1948 r. na północy Chin rewolucji rolnej na terenach komunistów towarzyszyły pobicia, konfiskaty i zabójstwa ludzi uznanych za obszarników. Większość ziemi uprawiali tam drobni chłopi, a dzierżawcy płacili wysokie czynsze i odsetki od długów. Kierownictwo Komunistycznej Partii Chin w maju 1946 r. zastąpiło obniżanie czynszów odbieraniem ziemi, a jesienią 1947 r. wezwało do równego podziału gruntów. Do wsi wysyłano grupy partyjne, które dzieliły mieszkańców na klasy i zwoływały zebrania oskarżycielskie; wyroki wykonywali miejscowi aktywiści i tłum. Ofiarami padali właściciele ziemi, ich rodziny i dawni współpracownicy Japończyków, ale także zamożniejsi i średni chłopi, których błędnie zaliczono do wyzyskiwaczy. Amerykański dziennikarz Jack Belden opisał takie zebrania w górach Taihang i Taiyue, podając też przykłady zabójstw popełnianych przez ludzi obszarników. W styczniu 1948 r. Ren Bishi, członek kierownictwa partii, skrytykował masowe bicie i zabijanie, a w marcu Liu Shaoqi przyznał, że błędy były powszechne. Kierownictwo zaostrzyło kryteria podziału na klasy i wymagało zgody sądu na egzekucje, lecz większości sprawców nie ukarano. Liczby zabitych w tych latach nie ustalono; Frank Dikötter szacuje ofiary całej reformy rolnej z lat 1947-1952 na 1,5-2 mln. Podział ziemi związał z partią część chłopów i ułatwił werbunek, a przemoc uniemożliwiła wielu z nich powrót do neutralności.",
+   "opisZrodla": "1) J. Belden, China Shakes the World, Harper & Brothers, Nowy Jork, 1949, s. 159-201; 2) [Yang Xiaozhe, 1947 nian Zhonggong Zhongyang shieryue huiyi yu tugai jiupian (o poprawkach w reformie rolnej), 2020](https://www.sohu.com/a/368119966_425345); 3) [China: The People’s War of Liberation and CCP Consolidation, World Peace Foundation, Tufts University](https://sites.tufts.edu/atrocityendings/?p=286); 4) J. A. Javed, Righteous Revolutionaries. Morality, Mobilization, and Violence in the Making of the Chinese State, University of Michigan Press, 2022, s. 2, 27",
+   "opisUwagi": "Szacunek F. Diköttera obejmuje też lata 1949-1952 i południe kraju, więc nie jest liczbą ofiar z okresu 1946-1948. Punkt na mapie wskazuje umownie góry Taihang."
+  },
+  {
+   "id": "zw65-1-1",
+   "typ": "ruch",
+   "nr": "65.1.1",
+   "nazwa": "Większość amerykańskiej piechoty morskiej → opuszcza północne Chiny",
+   "data": "kwiecień - 21 czerwca 1947 r.",
+   "pkt": [
+    [
+     39.907,
+     116.397
+    ],
+    [
+     39.142,
+     117.177
+    ],
+    [
+     39.021,
+     117.647
+    ],
+    [
+     13.45,
+     144.65
+    ]
+   ],
+   "kolor": "#e040fb",
+   "rodzajRuchu": "ewakuacja-morska",
+   "grubosc": 5,
+   "panstwa": [
+    "Stany Zjednoczone"
+   ],
+   "opis": "Od kwietnia do 21 czerwca 1947 r. większość amerykańskiej piechoty morskiej opuściła Pekin, Tiencin i porty północnych Chin. Marynarze lądowi trafili tam jesienią 1945 r., aby rozbroić Japończyków i chronić linie kolejowe, a w styczniu 1947 r. Waszyngton zakończył mediację między rządem a komunistami. Wycofywana 1. Dywizja Piechoty Morskiej USA podlegała gen. Samuelowi Howardowi, a razem z nią odchodziło lotnictwo 1. Skrzydła. W nocy z 4 na 5 kwietnia oddział komunistów liczący około 350 ludzi zaatakował skład amunicji Xinhe pod Tanggu, zabił 5 Amerykanów i zranił 16. Dowództwo amerykańskie przekazało skład wojskom rządowym 21 kwietnia. W kwietniu i maju 5. Pułk Piechoty Morskiej odpłynął na Guam, a 1. Pułk przeszedł do portu Qingdao. Adm. Charles Cooke, dowódca amerykańskiej 7. Floty, ogłosił 7 maja, że wycofanie z rejonu Pekinu i Tiencinu skończy się przed 1 lipca. Dowództwo dywizji zamknęło kwaterę w Tiencinie 21 czerwca i przeniosło się na okręt „Renville”, a tylna straż odpłynęła 1 września. Na miejscu pozostało zgrupowanie gen. Omara Pfeiffera w Qingdao, które miało chronić tamtejszą misję szkoleniową marynarki. Z około 55 tys. żołnierzy, którzy wylądowali po klęsce Japonii, w Chinach pozostała niewielka załoga jednego portu.",
+   "opisZrodla": "1) [H. I. Shaw Jr., The United States Marines in North China 1945-1949, U.S. Marine Corps, Waszyngton, 1968, s. 21-24](https://archive.org/details/TheUnitedStatesMarinesInNorthChina1945-1949-nsia); 2) Departament Stanu USA, United States Relations with China (Biała Księga), Waszyngton, 1949, s. 312, 354; 3) [China Handbook 1950 (redakcja rządowa Republiki Chińskiej), Rockport Press, Nowy Jork, 1950, s. 125](https://archive.org/details/chinahandbook19500chin)",
+   "opisUwagi": "Lista podawała „do V 1947”. H. I. Shaw datuje odejście dowództwa dywizji na 21 czerwca, a ostatnich oddziałów tyłowych na 1 września 1947 r."
+  },
+  {
+   "id": "zw65-1-2",
+   "typ": "ruch",
+   "nr": "65.1.2",
+   "nazwa": "Armia Liu Bochenga i Deng Xiaopinga → przez Żółtą Rzekę w góry Dabie",
+   "data": "30 czerwca - 27 sierpnia 1947 r.",
+   "pkt": [
+    [
+     35.756,
+     115.6
+    ],
+    [
+     35.598,
+     115.935
+    ],
+    [
+     35.387,
+     116.072
+    ],
+    [
+     33,
+     114.346
+    ],
+    [
+     32.348,
+     114.745
+    ],
+    [
+     31.633,
+     114.874
+    ]
+   ],
+   "kolor": "#c51162",
+   "rodzajRuchu": "przelamanie",
+   "grubosc": 6,
+   "panstwa": [
+    "Komuniści chińscy"
+   ],
+   "opis": "W nocy na 1 lipca 1947 r. komunistyczna armia Liu Bochenga i Deng Xiaopinga zaczęła przeprawę przez Żółtą Rzekę, a 27 sierpnia przekroczyła Huai i weszła w góry Dabie. Marsz miał przenieść walki na tereny rządowe i odciążyć wojska komunistów w Shandongu oraz Shaanxi. Gen. Liu Bocheng dowodził czterema kolumnami, a jego komisarzem politycznym był Deng Xiaoping; źródła podają od 100 do 120 tys. żołnierzy. Oddziały przepłynęły rzekę w ośmiu miejscach na odcinku około 150 km, na wschód od Puyangu. W lipcu zdobyły Yuncheng i Dingtao, a 28 lipca po dwóch tygodniach walk opanowały Yangshanji, gdzie do niewoli trafił dowódca rządowej 66. Dywizji Song Ruike. Na początku sierpnia ruszyły na południe przez bagnisty dawny obszar zalewowy, pokonując w około 20 dni 500 km. Najtrudniejsza była przeprawa pod ostrzałem przez rzekę Ru, gdzie kolumna o mało nie została zamknięta. Czang Kaj-szek, przewodniczący Rządu Narodowego, rzucił do pościgu 33 dywizje, a rząd ogłosił, że przeciwnika wyparto z Shandongu. Komuniści ocenili straty rządowe w lipcu na 56 tys. ludzi, a J. Polit podaje niemal 80 tys. wobec 10 tys. po stronie atakujących. Armia zyskała w górach bazę między Nankinem a Wuhanem i zmusiła rząd do ściągania tam wojsk z innych frontów.",
+   "opisZrodla": "1) J. Polit, Chiny 1946-1949, Bellona, 2010, s. 158-164; 2) [Shi Guohua, Dong Ying, Luxinan zhanyi: Liu Deng dajun qianli yuejin de dianji zhi zhan (Kampania w południowo-zachodnim Shandongu), „Xuexi Shibao”, 18 IX 2023](http://cpc.people.com.cn/n1/2023/0918/c443712-40079792.html); 3) [China Handbook 1950 (redakcja rządowa Republiki Chińskiej), Rockport Press, Nowy Jork, 1950, s. 126, 275](https://archive.org/details/chinahandbook19500chin)",
+   "opisUwagi": "Komuniści przedstawiali marsz jako początek ogólnej ofensywy, a rząd jako ucieczkę armii odciętej od Żółtej Rzeki."
+  },
+  {
+   "id": "zw65-1-3",
+   "typ": "znacznik",
+   "nr": "65.1.3",
+   "nazwa": "Rząd ogłasza powszechną mobilizację przeciw „buntownikom”",
+   "data": "4-18 lipca 1947 r.",
+   "lat": 32.062,
+   "lng": 118.778,
+   "symbol": "rozkaz",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Republika Chińska"
+   ],
+   "opis": "4 lipca 1947 r. w Nankinie Rada Państwa Republiki Chińskiej uchwaliła powszechną mobilizację w celu stłumienia „komunistycznej rebelii”. Rok po wybuchu otwartych walk rząd nadal zapowiadał polityczne rozwiązanie sporu, ale 12 czerwca komuniści odrzucili pokojowe propozycje jego organu doradczego. Wniosek złożył przewodniczący Rządu Narodowego Czang Kaj-szek, a gabinetem kierował premier Zhang Qun. Uchwała uznawała komunistów za jawnych buntowników i żądała skierowania zasobów kraju na ich stłumienie. Zhang Qun zapowiedział dzień później ścisłe wykonywanie rozkazów oraz walkę z korupcją urzędników i wojskowych. 18 lipca Rada Państwa przyjęła 18 artykułów przepisów wykonawczych, które wiązały mobilizację ludzi i zaopatrzenia z obietnicą wprowadzenia konstytucji. Ambasador USA John Leighton Stuart przekazał Czangowi list sekretarza stanu George’a Marshalla, według którego trwałe rozwiązanie muszą znaleźć sami Chińczycy. Komuniści odpowiedzieli, że Czang prowadził taką mobilizację już wcześniej, a jego rozkaz dowodzi kryzysu rządu. Według danych gen. Chen Chenga, szefa sztabu generalnego, przeciwnik miał wówczas ponad 1,17 mln ludzi pod bronią. Decyzja zakończyła okres rozmów zapoczątkowany w 1937 r., a na jej przepisy władze powołały się w październiku, delegalizując Ligę Demokratyczną.",
+   "opisZrodla": "1) Departament Stanu USA, United States Relations with China (Biała Księga), Waszyngton, 1949, s. 250-252; 2) [China Handbook 1950 (redakcja rządowa Republiki Chińskiej), Rockport Press, Nowy Jork, 1950, s. 125-126, 257, 274](https://archive.org/details/chinahandbook19500chin); 3) [Mao Zedong, Manifesto of the Chinese People’s Liberation Army, w: Selected Works, t. 4 (z przypisami redakcji), Foreign Languages Press, Pekin](https://www.marxists.org/reference/archive/mao/selected-works/volume-4/mswv4_22.htm)"
+  },
+  {
+   "id": "zw65-1-4",
+   "typ": "znacznik",
+   "nr": "65.1.4",
+   "nazwa": "Misja gen. Wedemeyera",
+   "data": "22 lipca - 24 sierpnia 1947 r.",
+   "lat": 32.062,
+   "lng": 118.778,
+   "symbol": "rozmowy",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Stany Zjednoczone"
+   ],
+   "opis": "Od 22 lipca do 24 sierpnia 1947 r. amerykański gen. Albert Wedemeyer badał w Chinach położenie rządu i potrzeby armii. Wysłano go pół roku po niepowodzeniu mediacji George’a Marshalla, gdy wojska rządowe traciły inicjatywę, a pieniądz tracił wartość. Instrukcję z 9 lipca podpisał prezydent USA Harry Truman, a Wedemeyer znał kraj, bo w czasie wojny z Japonią był szefem sztabu Czang Kaj-szeka. Misja zatrzymała się w Nankinie, po czym odwiedziła Mukden, Pekin, Tiencin, Szanghaj, Kanton i Tajwan. 22 sierpnia generał przemówił do Rady Państwa i ministrów, zarzucając administracji korupcję i nieudolność. W oświadczeniu na odlot stwierdził, że sama siła zbrojna nie pokona komunistów, a rząd musi przeprowadzić głębokie reformy. Premier Zhang Qun odpowiedział 2 września, że polityka Chin się nie zmieni, a wielu urzędników uznało krytykę za publiczne upokorzenie. W raporcie z 19 września Wedemeyer zalecił pomoc wojskową i gospodarczą pod nadzorem doradców oraz międzynarodową opiekę nad Mandżurią. Marshall, teraz sekretarz stanu, za zgodą Trumana utajnił dokument, obawiając się reakcji na propozycję w sprawie Mandżurii. Raport ogłoszono dopiero w 1949 r. w amerykańskiej Białej Księdze, a spór o jego utajnienie stał się argumentem krytyków polityki Waszyngtonu.",
+   "opisZrodla": "1) J. Polit, Chiny 1946-1949, Bellona, 2010, s. 153-157; 2) Departament Stanu USA, United States Relations with China (Biała Księga), Waszyngton, 1949, s. 255-261; 3) [China Handbook 1950 (redakcja rządowa Republiki Chińskiej), Rockport Press, Nowy Jork, 1950, s. 125-126](https://archive.org/details/chinahandbook19500chin)"
+  },
+  {
+   "id": "zw65-1-5",
+   "typ": "ruch",
+   "nr": "65.1.5",
+   "nazwa": "Armia Chen Genga → zachodni Henan",
+   "data": "22 sierpnia - listopad 1947 r.",
+   "pkt": [
+    [
+     34.844,
+     111.191
+    ],
+    [
+     34.781,
+     111.193
+    ],
+    [
+     34.522,
+     110.885
+    ],
+    [
+     34.057,
+     111.054
+    ],
+    [
+     33.781,
+     111.613
+    ]
+   ],
+   "kolor": "#c51162",
+   "rodzajRuchu": "przelamanie",
+   "grubosc": 6,
+   "panstwa": [
+    "Komuniści chińscy"
+   ],
+   "opis": "W nocy z 22 na 23 sierpnia 1947 r. komunistyczne zgrupowanie gen. Chen Genga przeszło z południowego Shanxi przez Żółtą Rzekę do zachodniego Henanu. Początkowo miało bronić stolicy komunistów na północy, lecz w lipcu Mao Zedong polecił mu wejść między Tongguan, Luoyang i Zhengzhou i wspierać marsz armii Liu Bochenga. Siły tworzyły 4. i 9. Kolumna oraz 38. Armia, a komisarzem politycznym był Xie Fuzhi. Przeprawiano się w Maojin pod Pinglu i na promach w rejonie Jiyuanu. Wojska przecięły linię kolejową Longhai między Luoyangiem a Shanxianem, odcinając rządowe garnizony od Xi’anu. 17 września weszły do Shanxianu, a we wrześniu zajęły też Lingbao, kierując się ku Tongguanowi. Po około miesiącu dotarły w góry Funiu na południu prowincji. Marsz utrudniały brak żywności i nieufność mieszkańców, o czym pisał w dzienniku dowódca 9. Kolumny Qin Jiwei. Komuniści twierdzili, że do wiosny wyeliminowali ponad 40 tys. żołnierzy rządowych, a strona rządowa oceniała wszystkie siły przeciwnika na południe od Żółtej Rzeki na około 240 tys. ludzi. Zgrupowanie nie zdobyło jesienią Luoyangu, ale odcięło miasto i założyło bazy na pograniczu Henanu, Shaanxi i Hubei.",
+   "opisZrodla": "1) J. Polit, Chiny 1946-1949, Bellona, 2010, s. 162; 2) [Huang Daoxuan, Yan chao wei mu: Cai Mailun riji zhong de Shanxian suiyue (1947-1948), „Zhonggong dangshi yanjiu” 2024, nr 1](https://www.aisixiang.com/data/152202.html); 3) [China Handbook 1950 (redakcja rządowa Republiki Chińskiej), Rockport Press, Nowy Jork, 1950, s. 275](https://archive.org/details/chinahandbook19500chin); 4) [Mao Zedong, On the Great Victory in the Northwest and on the New Type of Ideological Education Movement in the Liberation Army, w: Selected Works, t. 4 (z przypisami redakcji), Foreign Languages Press, Pekin](https://www.marxists.org/reference/archive/mao/selected-works/volume-4/mswv4_33.htm), przypis 4",
+   "opisUwagi": "J. Polit ocenia siły Chen Genga na 20 tys. ludzi, a nota redakcji pism Mao na dwie kolumny i jedną armię, bez liczby żołnierzy."
+  },
+  {
+   "id": "zw65-1-7",
+   "typ": "znacznik",
+   "nr": "65.1.7",
+   "nazwa": "Jesienna ofensywa w Mandżurii",
+   "data": "15 września - 13 listopada 1947 r.",
+   "lat": 43.161,
+   "lng": 124.378,
+   "symbol": "ofensywa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Komuniści chińscy"
+   ],
+   "opis": "Od połowy września do początku listopada 1947 r. komunistyczna armia Lin Biao prowadziła w Mandżurii jesienną ofensywę przeciw liniom kolejowym i mniejszym miastom. Wojska rządowe utrzymywały wielkie ośrodki od Changchunu po wybrzeże, a pod koniec sierpnia dowództwo nad nimi objął gen. Chen Cheng. Gen. Lin Biao, dowódca komunistów w Mandżurii, chciał uprzedzić zapowiadane natarcie rządowe i zerwać połączenie z resztą kraju. Chen Cheng miał kilka doborowych armii, wśród nich Nową 1. i Nową 6., ale musiał rozdzielić je między garnizony. Najpierw 7. Kolumna komunistów rozbiła rządową 49. Armię w zachodnim Liaoningu i przerwała linię do Pekinu. W drugiej fazie, od 1 października, padły Gongzhuling, Changtu i Kaiyuan na trasie z Mukdenu do Changchunu, lecz pod Tielingiem marsz zatrzymał gen. Liao Yaoxiang. Od 20 października komuniści oblegali Jilin, ale garnizon się utrzymał, a oblężenie skończyło się w listopadzie. Wojska rządowe odzyskały Gongzhuling 1 listopada, jednak komuniści zachowali większość zajętego obszaru. Rząd przyznał się do 28 tys. strat i przypisał przeciwnikowi 90 tys., komuniści ogłosili zaś wyeliminowanie 69,8 tys. żołnierzy rządowych, z czego 49,9 tys. jeńców. Według konsula USA w Mukdenie komuniści panowali po ofensywie nad 95% Mandżurii, a miasta rządowe stały się wyspami zaopatrywanymi z trudem.",
+   "opisZrodla": "1) J. Polit, Chiny 1946-1949, Bellona, 2010, s. 167-169; 2) [Telegram konsula generalnego w Mukdenie Warda, Foreign Relations of the United States, 1947, dok. 296](https://history.state.gov/historicaldocuments/frus1947v07/d296); dok. 294, konsulat w Changchunie; 3) [Mantan Siping shoufu zhan ji chengshi jieguan he shehui gaizao (artykuł o odzyskaniu Sipingu i przejęciu miasta), Urząd Miasta Siping, 2020](http://www.siping.gov.cn/sp/lsrw/202009/t20200903_451625.html)",
+   "opisUwagi": "Źródła różnie wyznaczają ramy ofensywy: J. Polit podaje początek 15 września, a amerykański konsulat w Changchunie koniec września. Konsul Ward uważał rządową liczbę strat komunistów za zawyżoną, a rządowych za bardzo zaniżoną."
+  },
+  {
+   "id": "zw65-1-8",
+   "typ": "znacznik",
+   "nr": "65.1.8",
+   "nazwa": "Ustawa agrarna komunistów",
+   "data": "10 października 1947 r.",
+   "lat": 38.257,
+   "lng": 114.194,
+   "symbol": "zboze",
+   "kolor": "#ffab40",
+   "panstwa": [
+    "Komuniści chińscy"
+   ],
+   "opis": "10 października 1947 r. w bazie komunistów na północy Chin ogłoszono Zarys chińskiego prawa agrarnego, który odbierał ziemię obszarnikom i dzielił ją między mieszkańców wsi. Dokument zastąpił instrukcję partii z 4 maja 1946 r., uznaną za zbyt ostrożną wobec wielkich właścicieli. Projekt przyjęła 13 września krajowa konferencja rolna w Xibaipo w prowincji Hebei, kierowana przez Liu Shaoqi, a ogłosił go Komitet Centralny Komunistycznej Partii Chin. Prawo znosiło „feudalny i półfeudalny” system własności i wprowadzało zasadę ziemi dla tych, którzy ją uprawiają. Grunty obszarników i ziemie publiczne miały przejąć związki chłopskie i rozdzielić je po równo na każdego mieszkańca, bez względu na płeć i wiek. Nadwyżki zwierząt, narzędzi, budynków i zboża bogatszych gospodarzy przeznaczono dla uboższych, a majątek przemysłowców i kupców miał pozostać chroniony. Mao Zedong zastrzegł w grudniu, że nie wolno naruszać interesów średnich chłopów, bo w wielu wsiach zaliczano ich do bogaczy. Wobec skarg na dowolność partia w styczniu i lutym 1948 r. złagodziła podział i różnicowała zasady według regionów. W jednej z badanych wsi powiatu Pingshan za obszarników lub bogaczy uznano 53 ze 118 gospodarstw, choć kierownictwo zakładało około 8%. Zasada równego podziału stała się podstawą reformy na terenach zajmowanych przez komunistów i pomagała werbować żołnierzy.",
+   "opisZrodla": "1) [Mao Zedong, The Present Situation and Our Tasks, w: Selected Works, t. 4 (z przypisami redakcji), Foreign Languages Press, Pekin](https://www.marxists.org/reference/archive/mao/selected-works/volume-4/mswv4_24.htm), przypisy 4-5; 2) [Yang Xiaozhe, 1947 nian Zhonggong Zhongyang shieryue huiyi yu tugai jiupian (o poprawkach w reformie rolnej), 2020](https://www.sohu.com/a/368119966_425345); 3) J. A. Javed, Righteous Revolutionaries. Morality, Mobilization, and Violence in the Making of the Chinese State, University of Michigan Press, 2022, s. 27",
+   "opisUwagi": "Projekt uchwalono 13 września, a ogłoszono 10 października 1947 r. Punkt na mapie wskazuje powiat Pingshan, w którym leży Xibaipo."
+  },
+  {
+   "id": "zw65-1-20",
+   "typ": "znacznik",
+   "nr": "65.1.20",
+   "nazwa": "Delegalizacja Ligi Demokratycznej",
+   "data": "27 października - 6 listopada 1947 r.",
+   "lat": 32.062,
+   "lng": 118.778,
+   "symbol": "odrzucenie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Republika Chińska"
+   ],
+   "opis": "27 października 1947 r. rząd w Nankinie zdelegalizował Ligę Demokratyczną, partię, która wcześniej próbowała pośredniczyć między Kuomintangiem a komunistami. Liga w 1946 r. zbojkotowała, podobnie jak komuniści, Zgromadzenie Narodowe i nie uznała uchwalonej przez nie konstytucji. Decyzję podjęto w imieniu Rządu Narodowego Czang Kaj-szeka, a dzień później ogłoszono dekret. Władze zarzuciły partii współpracę z komunistami, udział w ich rebelii oraz podsycanie strajków i niepokojów studenckich. Podporządkowały Ligę przepisom o powszechnej mobilizacji z 4 lipca 1947 r. Kierownictwa nie aresztowano, lecz podjęto z nim rozmowy o zakończeniu działalności. Jej przewodniczący Zhang Lan ogłosił rozwiązanie organizacji na początku listopada, bez zgody części działaczy. Wielu z nich wyjechało do Hongkongu, gdzie pod kierunkiem Shen Junru wznowili działalność i wiosną 1948 r. odtworzyli władze partii. Ambasada USA zapisała, że rząd nie cofnął dekretu, a Czang chciał usunąć Ligę z życia publicznego. Zniknęła w ten sposób jedna z ostatnich sił między obu stronami, a jej emigracyjni przywódcy zbliżyli się do komunistów.",
+   "opisZrodla": "1) Departament Stanu USA, United States Relations with China (Biała Księga), Waszyngton, 1949, s. 265; 2) [China Handbook 1950 (redakcja rządowa Republiki Chińskiej), Rockport Press, Nowy Jork, 1950, s. 127, 257](https://archive.org/details/chinahandbook19500chin); 3) J. Polit, Chiny 1946-1949, Bellona, 2010, s. 187",
+   "opisUwagi": "China Handbook podaje datę 27 października, a Biała Księga i J. Polit 28 października 1947 r.; rozwiązanie Ligi datuje się na 5 lub 6 listopada."
+  },
+  {
+   "id": "zw65-1-9",
+   "typ": "znacznik",
+   "nr": "65.1.9",
+   "nazwa": "Zdobycie Shijiazhuangu",
+   "data": "5-12 listopada 1947 r.",
+   "lat": 38.041,
+   "lng": 114.479,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Komuniści chińscy"
+   ],
+   "opis": "W nocy na 6 listopada 1947 r. armia komunistów otoczyła Shijiazhuang, węzeł kolejowy w prowincji Hebei, i zdobyła go 12 listopada. Miasto było rządową wyspą między dwiema bazami komunistów i utrudniało im połączenie sił. Natarcie 3. i 4. Kolumny prowadził Yang Dezhi z komisarzem Luo Ruiqingiem, a przygotowania nadzorował naczelny dowódca Zhu De. Bronił go garnizon liczący ponad 24 tys. żołnierzy i milicji, z 32. Dywizją gen. Liu Yinga, trzema liniami umocnień i tysiącami bunkrów. 7 listopada atakujący zajęli lotnisko, przez które dowożono posiłki, a dzień później wzgórze Yunpan i elektrownię. Wieczorem 10 listopada oddziały weszły przez wewnętrzną fosę i odparły kontrataki wspierane czołgami. 12 listopada po walkach ulicznych padł dworzec i ostatni punkt dowodzenia, gdzie pojmano gen. Liu Yinga. Osobne siły komunistów stały pod Dingxianem, aby zatrzymać odsiecz z Baodingu. Komuniści podali, że wyeliminowali ponad 24 tys. ludzi i zdobyli 9 czołgów oraz ponad 100 dział, lecz własnych strat źródła nie ujawniają. Rządowe wydawnictwo z 1950 r. nazwało to pierwszą poważną klęską na północy, a komuniści po raz pierwszy przejęli tak duże umocnione miasto i połączyli swoje bazy.",
+   "opisZrodla": "1) [Shijiazhuang zhanyi: kaichuang da chengshi gongjianzhan xianhe (Bitwa o Shijiazhuang), Zhongguo Junwang, przedruk: Historia partii w Handanie, 2022](http://www.handandangshi.gov.cn/dianxingzhanyi/329.html); 2) [China Handbook 1950 (redakcja rządowa Republiki Chińskiej), Rockport Press, Nowy Jork, 1950, s. 127, 274](https://archive.org/details/chinahandbook19500chin); 3) [Greatly Outnumbered (Associated Press), „Otago Daily Times”, 15 XI 1947, s. 3](https://dynamic-rsnz.natlib.govt.nz/newspapers/ODT19471115.2.14); 4) [Mao Zedong, Carry the Revolution Through to the End, w: Selected Works, t. 4 (z przypisami redakcji), Foreign Languages Press, Pekin](https://www.marxists.org/reference/archive/mao/selected-works/volume-4/mswv4_48.htm), przypis 2",
+   "opisUwagi": "Strona rządowa podała upadek miasta z datą 14 listopada. Straty znane są tylko z danych komunistów."
+  },
+  {
+   "id": "zw65-1-10",
+   "typ": "znacznik",
+   "nr": "65.1.10",
+   "nazwa": "Zimowa ofensywa w Mandżurii",
+   "data": "15 grudnia 1947 - 15 marca 1948 r.",
+   "lat": 43.161,
+   "lng": 124.378,
+   "symbol": "ofensywa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Komuniści chińscy"
+   ],
+   "opis": "Od 15 grudnia 1947 r. do 15 marca 1948 r. armia Lin Biao prowadziła w Mandżurii zimową ofensywę, która zamknęła wojska rządowe w kilku miastach. Głęboki śnieg i niskie chmury ukrywały marsz jej kolumn i przeszkadzały rządowemu lotnictwu. Gen. Lin Biao użył 10 kolumn i 12 samodzielnych dywizji, około 420 tys. żołnierzy. Po stronie rządowej walczyło około 300 tys. ludzi, najpierw pod dowództwem chorego gen. Chen Chenga, a od stycznia gen. Wei Lihuanga. W pierwszych dniach stycznia komuniści zniszczyli pod Mukdenem Nową 5. Armię. W lutym zajęli Liaoyang i Anshan, a 26 lutego dywizja broniąca portu Yingkou przeszła na ich stronę wraz z około 10 tys. ludzi. Wojska rządowe opuściły Jilin na rzecz Changchunu, a 13 marca po blisko dobie szturmu padł Siping, o który walczono wcześniej trzykrotnie. Komuniści ogłosili zajęcie 18 miast i utrzymywali, że rząd zachował najwyżej kilka procent Mandżurii. Według ich danych strona rządowa straciła ponad 156 tys. ludzi, a sam Siping kosztował ją 19 tys. żołnierzy; późniejsze opracowanie chińskie podaje blisko 5 tys. strat komunistów w tym mieście. Mukden, Changchun i Jinzhou zależały odtąd głównie od transportu powietrznego, a Czang Kaj-szek odrzucił radę gen. Davida Barra, aby się z Mandżurii wycofać.",
+   "opisZrodla": "1) J. Polit, Chiny 1946-1949, Bellona, 2010, s. 169-174; 2) [Mao Zedong, On the Great Victory in the Northwest and on the New Type of Ideological Education Movement in the Liberation Army, w: Selected Works, t. 4 (z przypisami redakcji), Foreign Languages Press, Pekin](https://www.marxists.org/reference/archive/mao/selected-works/volume-4/mswv4_33.htm), przypis 6; 3) [Telegram konsula generalnego w Mukdenie Warda o utracie Yingkou, Foreign Relations of the United States, 1948, dok. 93](https://history.state.gov/historicaldocuments/frus1948v07/d93); 4) Departament Stanu USA, United States Relations with China (Biała Księga), Waszyngton, 1949, s. 318, 325-326; 5) [Mantan Siping shoufu zhan ji chengshi jieguan he shehui gaizao (artykuł o odzyskaniu Sipingu i przejęciu miasta), Urząd Miasta Siping, 2020](http://www.siping.gov.cn/sp/lsrw/202009/t20200903_451625.html)",
+   "opisUwagi": "Straty rządowe w całej ofensywie pochodzą tylko od komunistów. J. Polit nie podaje dla nich sumy."
+  },
+  {
+   "id": "zw65-1-11",
+   "typ": "znacznik",
+   "nr": "65.1.11",
+   "nazwa": "Bitwa pod Yichuanem",
+   "data": "24 lutego - 3 marca 1948 r.",
+   "lat": 36.05,
+   "lng": 110.17,
+   "symbol": "okrazenie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Komuniści chińscy"
+   ],
+   "opis": "Od 24 lutego do 3 marca 1948 r. komunistyczna Północno-Zachodnia Armia Polowa pobiła wojska rządowe pod Yichuanem na północy prowincji Shaanxi. Rok wcześniej rząd zajął w tej prowincji Yan’an, lecz przerzucił potem część sił na inne fronty. Gen. Peng Dehuai, dowódca armii, otoczył Yichuan dwiema kolumnami, licząc, że przeciwnik wyśle odsiecz. Miasta broniła brygada licząca około 5 tys. ludzi, a na pomoc ruszyła z Luochuanu 29. Armia gen. Liu Kana, jednego ze zdobywców Yan’anu. 28 lutego kolumna rządowa została zatrzymana na drodze pod Wazijie. Następnej nocy 1. Kolumna komunistów zajęła miejscowość i zamknęła drogę odwrotu. 1 marca otoczone cztery brygady uległy po całodziennym szturmie, a 3 marca padł sam Yichuan. Gen. Liu Kan i dowódca 90. Dywizji Yan Ming zginęli; według J. Polita Liu odebrał sobie życie. Komuniści ocenili straty rządowe na ponad 30 tys. ludzi, w tym około 24 tys. w siłach odsieczy, własnych nie podali; strona rządowa przyznała tylko utratę miasta. Porażka zmusiła gen. Hu Zongnana do skupienia sił wokół Xi’anu i odsłoniła Yan’an.",
+   "opisZrodla": "1) J. Polit, Chiny 1946-1949, Bellona, 2010, s. 184; 2) [Kang Xiaohuai, „Weicheng dayuan” junshi sixiang de dianxing zhanli (Bitwa pod Wazijie), „Xuexi Shibao”, 8 IX 2023](http://cpc.people.com.cn/n1/2023/0908/c443712-40073075.html); 3) [China Handbook 1950 (redakcja rządowa Republiki Chińskiej), Rockport Press, Nowy Jork, 1950, s. 129, 274](https://archive.org/details/chinahandbook19500chin)",
+   "opisUwagi": "Komuniści liczą bitwę od 22-24 lutego do 3 marca, a źródło rządowe mówi o pięciu dniach walk od 24 lutego. O okolicznościach śmierci Liu Kana źródła mówią różnie."
+  },
+  {
+   "id": "zw65-1-12",
+   "typ": "znacznik",
+   "nr": "65.1.12",
+   "nazwa": "Oblężenie Linfenu",
+   "data": "7 marca - 17 maja 1948 r.",
+   "lat": 36.089,
+   "lng": 111.519,
+   "symbol": "oblezenie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Komuniści chińscy"
+   ],
+   "opis": "Od 7 marca do 17 maja 1948 r. komuniści oblegali Linfen, ostatnie duże miasto wojsk rządowych na południu prowincji Shanxi. Po utracie Yunchengu w grudniu garnizon był odcięty od Xi’anu i Taiyuanu. Oblężeniem dowodził gen. Xu Xiangqian, mając 8. i 13. Kolumnę oraz oddziały okręgu Taiyue. Obroną kierował gen. Liang Peihuang, a siły rządowe liczyły około 25 tys. ludzi z jednostek Hu Zongnana i miejscowego gubernatora Yan Xishana. Komuniści najpierw zajęli lotnisko, a do połowy marca zamknęli pierścień wokół murów. Xu uznał, że najlepszym sposobem przełamania obrony są tunele z ładunkami, i 10 kwietnia wysadzono fragment obrony wschodniego przedmieścia. 17 maja wieczorem eksplozja w dwóch tunelach o długości około 110 m otworzyła wyłom w murze, a do północy opór ustał. Gen. Liang Peihuang wyszedł z miasta z około 2 tys. ludzi, lecz został pojmany. Komuniści podali 18 tys. jeńców i ponad 5 tys. zabitych i rannych po stronie rządowej, a własnych strat w tych źródłach nie ujawnili. Po 72 dniach walk zwycięzcy opanowali południe Shanxi i mogli ruszyć na Taiyuan.",
+   "opisZrodla": "1) J. Polit, Chiny 1946-1949, Bellona, 2010, s. 185-186; 2) [Guo Yuqin, Linfen zhanyi: yingxiong shou chuang gongjianzhan (Bitwa o Linfen), „Shanxi Ribao”, 12 IV 2021](https://m.thepaper.cn/baijiahao_12155881); 3) [A. D. Barnett, list ADB-12 z 22 III 1948, Institute of Current World Affairs](https://www.icwa.org/wp-content/uploads/2015/08/ADB-12.pdf); 4) [Mao Zedong, Carry the Revolution Through to the End, w: Selected Works, t. 4 (z przypisami redakcji), Foreign Languages Press, Pekin](https://www.marxists.org/reference/archive/mao/selected-works/volume-4/mswv4_48.htm), przypis 2",
+   "opisUwagi": "J. Polit ocenia garnizon na 25 tys., komuniści na ponad 23 tys., a A. D. Barnett w marcu 1948 r. pisał o około 20 tys. żołnierzy regularnych."
+  },
+  {
+   "id": "zw65-1-13",
+   "typ": "znacznik",
+   "nr": "65.1.13",
+   "nazwa": "Zdobycie Luoyangu",
+   "data": "11 marca - 5 kwietnia 1948 r.",
+   "lat": 34.673,
+   "lng": 112.437,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Komuniści chińscy"
+   ],
+   "opis": "Między 11 a 14 marca 1948 r. komuniści zdobyli Luoyang, dawną stolicę cesarską w zachodnim Henanie, a po utracie miasta zajęli je ponownie 5 kwietnia. Leży ono na linii kolejowej Longhai, która łączyła Xi’an z Zhengzhou i wybrzeżem. Do ataku skierowano zgrupowanie gen. Chen Genga oraz oddziały Wschodniochińskiej Armii Polowej. Obronę osłabił przerzut 23 tys. żołnierzy z rejonu Kaifengu i Luoyangu do Xi’anu, o który zabiegał gen. Hu Zongnan. 11 marca atakujący wdarli się do miasta, a do 14 marca zlikwidowali ostatni opór. Pod naciskiem odsieczy opuścili Luoyang i 18 marca wróciły tam wojska rządowe. Komuniści odczekali, aż przeciwnik się rozproszy, i 5 kwietnia zajęli miasto na stałe, co rząd potwierdził dwa dni później. Mao Zedong wysłał 8 kwietnia instrukcję dla zajmowanych miast: nakazał oszczędzać prywatny przemysł, ograniczać aresztowania i nie wpuszczać chłopów szukających zemsty na obszarnikach. Strat obu stron otwarte źródła nie podają, a amerykański raport mówi o słabym oporze i dużych zdobytych zapasach. Było to pierwsze większe miasto na południe od Żółtej Rzeki trwale zajęte przez komunistów, a w odległym o 120 km Zhengzhou wprowadzono godzinę policyjną.",
+   "opisZrodla": "1) J. Polit, Chiny 1946-1949, Bellona, 2010, s. 185; 2) [Mao Zedong, Telegram to the Headquarters of the Loyang Front after the Recapture of the City, w: Selected Works, t. 4 (z przypisami redakcji), Foreign Languages Press, Pekin](https://www.marxists.org/reference/archive/mao/selected-works/volume-4/mswv4_37.htm); 3) [M. Baker, Civil War on the Central Plains: Mobilization, Militarization, and the End of Nationalist Rule in Zhengzhou, 1947-1948, „Twentieth-Century China” 45/3, 2020, s. 27 maszynopisu](https://ora.ox.ac.uk/objects/uuid:6283f67e-470c-49ae-b65d-c1d4fabb0229/files/maf4a5b047ea3ffd992411e8e666ba911); 4) [China Handbook 1950 (redakcja rządowa Republiki Chińskiej), Rockport Press, Nowy Jork, 1950, s. 129](https://archive.org/details/chinahandbook19500chin); 5) Departament Stanu USA, United States Relations with China (Biała Księga), Waszyngton, 1949, s. 318, 327",
+   "opisUwagi": "Pierwsze zajęcie datowane jest na 12 marca (J. Polit) lub 14 marca (komuniści), a ostateczne na 5, 6 lub 7 kwietnia; brak danych o stratach."
+  },
+  {
+   "id": "zw65-1-19",
+   "typ": "znacznik",
+   "nr": "65.1.19",
+   "nazwa": "Zdobycie Weixianu",
+   "data": "2-27 kwietnia 1948 r.",
+   "lat": 36.71,
+   "lng": 119.102,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Komuniści chińscy"
+   ],
+   "opis": "27 kwietnia 1948 r., po blisko czterech tygodniach walk, komuniści zdobyli Weixian (dziś Weifang), umocnione miasto na linii kolejowej z Jinanu do Qingdao w Shandongu. W marcu opanowali już zachodni odcinek tej linii, a garnizon był zaopatrywany z powietrza. Nacierało Zgrupowanie Shandong Wschodniochińskiej Armii Polowej, którym dowodził gen. Xu Shiyou z komisarzem Tan Zhenlinem. Miasta bronił gen. Chen Jincheng z 45. Dywizją i oddziałami miejscowymi, razem około 47 tys. ludzi. Komuniści najpierw zajmowali przedpola, po czym 23 kwietnia ostrzelali mury z ponad 200 dział. W nocy saperzy wysadzili wyłom i do 24 kwietnia padła zachodnia część miasta. Chen Jincheng przeniósł się do wschodniej części, a po szturmie z 26 na 27 kwietnia został pojmany podczas próby wyjścia. Trzy dywizje wysłane z Jinanu i kolumna z Qingdao nie przebiły się do oblężonych; amerykański gen. David Barr uznał, że nie próbowały tego poważnie. Komuniści podali straty rządowe na około 46 tys. ludzi, a ambasada USA oceniała, że sami ponieśli bardzo duże. Rząd zachował odtąd w Shandongu tylko kilka odizolowanych miast, z Jinanem i Qingdao na czele.",
+   "opisZrodla": "1) [Wen Guipeng, Weixian zhanyi (Bitwa o Weixian), „Pengpai Xinwen”, 8 V 2021](https://www.thepaper.cn/newsDetail_forward_12593627); 2) Departament Stanu USA, United States Relations with China (Biała Księga), Waszyngton, 1949, s. 318-319; 3) J. Polit, Chiny 1946-1949, Bellona, 2010, s. 186; 4) [Telegram ambasadora Stuarta o upadku Weihsien, Foreign Relations of the United States, 1948, dok. 168](https://history.state.gov/historicaldocuments/frus1948v07/d168)",
+   "opisUwagi": "Początek walk o przedpola źródła podają różnie, między 31 marca a połową kwietnia. Straty komunistów znane są tylko z ogólnej oceny amerykańskiej."
+  },
+  {
+   "id": "zw65-1-14",
+   "typ": "znacznik",
+   "nr": "65.1.14",
+   "nazwa": "Amerykańska ustawa o pomocy dla Chin",
+   "data": "3 kwietnia 1948 r.",
+   "lat": 38.895,
+   "lng": -77.037,
+   "symbol": "moneta",
+   "kolor": "#d4e157",
+   "panstwa": [
+    "Stany Zjednoczone"
+   ],
+   "opis": "3 kwietnia 1948 r. w Waszyngtonie prezydent Harry Truman podpisał ustawę o pomocy dla Chin, włączoną do ustawy o pomocy zagranicznej razem z planem Marshalla. Rząd w Nankinie prosił o wsparcie od miesięcy, a republikanie w Kongresie grozili blokowaniem pomocy dla Europy, jeżeli pominie się Chiny. 18 lutego Truman wystąpił o 570 mln dolarów na 15 miesięcy, wyłącznie na cele gospodarcze. Izba Reprezentantów chciała dodać 150 mln dolarów na pomoc wojskową pod nadzorem amerykańskiej misji, jak w Grecji. Senat odrzucił taki nadzór, bo oznaczałby odpowiedzialność USA za chińskie operacje. Uchwalony 2 kwietnia tekst przewidywał na rok do 338 mln dolarów pomocy gospodarczej i 125 mln, które rząd chiński mógł wydać według uznania, także na broń. Ustawa zastrzegała, że Stany Zjednoczone nie biorą odpowiedzialności za politykę Chin ani za sytuację w tym kraju. Umowę wykonawczą podpisano w Nankinie 3 lipca, a większe dostawy broni nadeszły dopiero w listopadzie. Na część gospodarczą Kongres wyasygnował ostatecznie 275 mln, z czego do kwietnia 1949 r. dotarły towary za około 139 mln dolarów. Pomoc złagodziła braki żywności w miastach, lecz nie zatrzymała inflacji ani klęsk wojsk rządowych.",
+   "opisZrodla": "1) Departament Stanu USA, United States Relations with China (Biała Księga), Waszyngton, 1949, s. 387-391, 399; 2) J. Polit, Chiny 1946-1949, Bellona, 2010, s. 175; 3) [China Handbook 1950 (redakcja rządowa Republiki Chińskiej), Rockport Press, Nowy Jork, 1950, s. 128-130](https://archive.org/details/chinahandbook19500chin)",
+   "opisUwagi": "J. Polit podaje kwotę 400 mln dolarów, w tym 125 mln na cele wojskowe; odpowiada to sumie faktycznie wyasygnowanej."
+  },
+  {
+   "id": "zw65-1-15",
+   "typ": "znacznik",
+   "nr": "65.1.15",
+   "nazwa": "Czang Kaj-szek prezydentem",
+   "data": "19 kwietnia - 20 maja 1948 r.",
+   "lat": 32.062,
+   "lng": 118.778,
+   "symbol": "urna",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Republika Chińska"
+   ],
+   "opis": "19 kwietnia 1948 r. Zgromadzenie Narodowe w Nankinie wybrało Czang Kaj-szeka na prezydenta Republiki Chińskiej, a 20 maja złożył on przysięgę. Był to pierwszy wybór według konstytucji uchwalonej w 1946 r., a w poprzedzających go wyborach komuniści nie brali udziału. Zgromadzenie zebrało się 29 marca przy sporach o mandaty, bo Czang żądał od części wybranych członków Kuomintangu ustąpienia miejsc mniejszym partiom. Na początku kwietnia oświadczył, że nie będzie kandydował, i wskazał uczonego Hu Shi, lecz delegaci niemal jednogłośnie poprosili go o zmianę decyzji. 18 kwietnia zgromadzenie przyjęło tymczasowe przepisy, które na czas walki z komunistami dawały prezydentowi nadzwyczajne uprawnienia. Dzień później Czang dostał 2430 z 2704 głosów. Spór wybuchł o urząd wiceprezydenta: 29 kwietnia w czwartym głosowaniu gen. Li Zongren pokonał popieranego przez Czanga Sun Fo stosunkiem 1438 do 1295. Premierem został w maju Weng Wenhao, a szefem sztabu generalnego gen. Gu Zhutong. Amerykańska ambasada oceniała, że wybór Li rozbudził nadzieje na reformy, które szybko wygasły. Konflikt prezydenta z wiceprezydentem osłabiał władze w kolejnych miesiącach wojny i utrudniał rozmowy z Waszyngtonem.",
+   "opisZrodla": "1) J. Polit, Chiny 1946-1949, Bellona, 2010, s. 178-180, 186; 2) [China Handbook 1950 (redakcja rządowa Republiki Chińskiej), Rockport Press, Nowy Jork, 1950, s. 129-130](https://archive.org/details/chinahandbook19500chin); 3) Departament Stanu USA, United States Relations with China (Biała Księga), Waszyngton, 1949, s. 273-274; 4) [Raport o wyborze wiceprezydenta, Foreign Relations of the United States, 1948, dok. 169](https://history.state.gov/historicaldocuments/frus1948v07/d169)"
+  },
+  {
+   "id": "zw65-1-16",
+   "typ": "znacznik",
+   "nr": "65.1.16",
+   "nazwa": "Komuniści odzyskują Yan’an",
+   "data": "21-22 kwietnia 1948 r.",
+   "lat": 36.599,
+   "lng": 109.492,
+   "symbol": "zajecie-bez-walk",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Komuniści chińscy"
+   ],
+   "opis": "21 kwietnia 1948 r. wojska rządowe opuściły Yan’an w prowincji Shaanxi, a następnego dnia weszli tam komuniści, którzy stracili swoją siedzibę 13 miesięcy wcześniej. Po klęsce pod Yichuanem garnizon był odcięty, a pobliski Luochuan od marca blokowała jedna z komunistycznych kolumn. Północno-Zachodnią Armią Polową dowodził gen. Peng Dehuai, który 12 kwietnia skierował główne siły na południowy zachód, między rzeki Jing i Wei. Obawiając się o zaplecze, gen. Hu Zongnan, dowódca wojsk rządowych w Shaanxi, nakazał ewakuację miasta. Komuniści przejęli Yan’an bez szturmu, po czym w audycjach radiowych przedstawiali to jako dowód rozkładu rządu. W tym samym czasie Peng przeciął szosę z Xi’anu do Lanzhou i pod koniec kwietnia zajął Baoji z dużymi składami. Wojska Hu Zongnana i muzułmańska kawaleria rodziny Ma z Qinghaiu wkrótce uderzyły na niego z dwóch stron. Komuniści wycofali się na północ, tracąc według M. Chassina połowę sił, a Peng przyznał później, że zlekceważył przeciwnika. Rząd ogłosił, że w 22-dniowej bitwie odniósł duże zwycięstwo, a w rejonie Xianyangu zamknięto do 50 tys. ludzi. Powrót do Yan’anu miał znaczenie głównie symboliczne, bo kierownictwo partii opuściło już północne Shaanxi.",
+   "opisZrodla": "1) J. Polit, Chiny 1946-1949, Bellona, 2010, s. 184-185; 2) [China Handbook 1950 (redakcja rządowa Republiki Chińskiej), Rockport Press, Nowy Jork, 1950, s. 129-130, 274-275](https://archive.org/details/chinahandbook19500chin); 3) [Mao Zedong, On the Great Victory in the Northwest and on the New Type of Ideological Education Movement in the Liberation Army, w: Selected Works, t. 4 (z przypisami redakcji), Foreign Languages Press, Pekin](https://www.marxists.org/reference/archive/mao/selected-works/volume-4/mswv4_33.htm), przypis 9; 4) [Telegram ambasadora Stuarta z 19 maja 1948 r., Foreign Relations of the United States, 1948, dok. 192](https://history.state.gov/historicaldocuments/frus1948v07/d192)",
+   "opisUwagi": "Ewakuację źródła datują na 21, a wejście komunistów na 22 kwietnia. Straty Peng Dehuaia podaje tylko strona przeciwna i M. Chassin, cytowany przez J. Polita."
+  },
+  {
+   "id": "zw65-1-18",
+   "typ": "znacznik",
+   "nr": "65.1.18",
+   "nazwa": "Hiperinflacja",
+   "data": "1945-1949",
+   "lat": 31.222,
+   "lng": 121.458,
+   "symbol": "moneta",
+   "kolor": "#d4e157",
+   "panstwa": [
+    "Republika Chińska"
+   ],
+   "opis": "W latach 1945-1949 w Chinach rządzonych przez Kuomintang pieniądz stracił niemal całą wartość, a ceny rosły coraz szybciej. Już wojna z Japonią kosztowała państwo utratę dochodów z najbogatszych prowincji i była opłacana drukiem banknotów. Po 1945 r. wydatki na wojnę domową, zniszczone koleje i utrata kolejnych terenów powiększały deficyt, który pokrywał bank centralny. Według danych rządowych brak w budżecie wyniósł ponad 1 bln yuanów w 1945 r., ponad 4 bln w 1946 r. i ponad 27 bln w 1947 r. W 1947 r. ceny rosły przeciętnie o 26% miesięcznie. W pierwszych siedmiu miesiącach 1948 r. wzrosły w Szanghaju ponad 45 razy, a w sierpniu przekroczyły poziom sprzed wojny ponad 3 mln razy. Rząd próbował stałych cen, przydziałów żywności i zakazów handlu dewizami, a Stany Zjednoczone dostarczały zboże i paliwo. Najwięcej traciła klasa średnia żyjąca z pensji i oszczędności, a prywatny kapitał uciekał z produkcji w spekulację towarami i dewizami. Worek ryżu o wadze 77 kg kosztował w Szanghaju 6,7 mln yuanów na początku czerwca 1948 r. i 63 mln w sierpniu. Kolejne reformy walutowe w 1948 i 1949 r. zawiodły, a inflacja odebrała rządowi poparcie miast w tym samym czasie, gdy przegrywał on na froncie.",
+   "opisZrodla": "1) J. Polit, Chiny 1946-1949, Bellona, 2010, s. 180-181; 2) Departament Stanu USA, United States Relations with China (Biała Księga), Waszyngton, 1949, s. 399-401; 3) [China Handbook 1950 (redakcja rządowa Republiki Chińskiej), Rockport Press, Nowy Jork, 1950, s. 439-441, 449](https://archive.org/details/chinahandbook19500chin)"
+  },
+  {
+   "id": "zw65-1-17",
+   "typ": "znacznik",
+   "nr": "65.1.17",
+   "nazwa": "Bitwa pod Kaifengiem i w Suiqi",
+   "data": "17 czerwca - 6 lipca 1948 r.",
+   "lat": 34.55,
+   "lng": 114.6,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Komuniści chińscy"
+   ],
+   "opis": "Od 17 czerwca do 6 lipca 1948 r. komuniści i wojska rządowe walczyli o Kaifeng oraz o rejon Suixian i Qixian we wschodnim Henanie. Komuniści chcieli przełamać pat na równinach między Żółtą Rzeką a Jangcy i wykorzystali słaby garnizon stolicy prowincji. Atakowała Wschodniochińska Armia Polowa gen. Chen Yi i jego zastępcy Su Yu, wspierana przez część sił Liu Bochenga. Przeciw niej stały oprócz garnizonu trzy rozrzucone zgrupowania rządowe: Qiu Qingquana, Ou Shouniana i Huang Baitao. 22 czerwca miasto padło, dowódca obrony zginął, a prezydent Czang Kaj-szek przyleciał do Zhengzhou, aby osobiście kierować odsieczą. 25 czerwca komuniści opuścili Kaifeng ze zdobytymi zapasami, a wojska rządowe odzyskały miasto. Od 27 czerwca otaczali zgrupowanie Ou Shouniana między Suixian a Qixian i wzięli go do niewoli. Gdy z dwóch stron nadeszły posiłki rządowe, 6 lipca przerwali bitwę i się rozproszyli. Komuniści przypisali przeciwnikowi ponad 90 tys. strat, J. Polit około 19 tys., a rząd ocenił straty komunistów na ponad 40 tys. ludzi. Rząd odzyskał pole bitwy, lecz stracił część odwodów, a upadek stolicy prowincji podważył zaufanie do dowództwa.",
+   "opisZrodla": "1) J. Polit, Chiny 1946-1949, Bellona, 2010, s. 187-189; 2) [China Handbook 1950 (redakcja rządowa Republiki Chińskiej), Rockport Press, Nowy Jork, 1950, s. 130, 275](https://archive.org/details/chinahandbook19500chin); 3) [Mao Zedong, The Momentous Change in China’s Military Situation, w: Selected Works, t. 4 (z przypisami redakcji), Foreign Languages Press, Pekin](https://www.marxists.org/reference/archive/mao/selected-works/volume-4/mswv4_45.htm), przypis 1; 4) [Telegram ambasadora Stuarta o utracie Kaifengu, Foreign Relations of the United States, 1948, dok. 246](https://history.state.gov/historicaldocuments/frus1948v07/d246); 5) Departament Stanu USA, United States Relations with China (Biała Księga), Waszyngton, 1949, s. 330-331",
+   "opisUwagi": "Dowodzenie przypisuje się Chen Yi (J. Polit, źródła rządowe) albo Su Yu (źródła chińskie)."
+  },
+  {
+   "id": "zw65-1-18a",
+   "typ": "znacznik",
+   "nr": "65.1.18a",
+   "nazwa": "Złoty yuan i przymusowa wymiana oszczędności",
+   "data": "19 sierpnia - 1 listopada 1948 r.",
+   "lat": 32.062,
+   "lng": 118.778,
+   "symbol": "moneta",
+   "kolor": "#d4e157",
+   "panstwa": [
+    "Republika Chińska"
+   ],
+   "opis": "19 sierpnia 1948 r. rząd Republiki Chińskiej wprowadził w Nankinie złotego yuana i nakazał ludności sprzedać bankom złoto, srebro oraz obce waluty. Dotychczasowe banknoty miały tak małą wartość, że do zapłaty noszono je w koszach. Dekret podpisał prezydent Czang Kaj-szek, a wprowadzał go rząd premiera Weng Wenhao. Za jednego złotego yuana przyjmowano 3 mln dawnych yuanów, a dolar amerykański miał kosztować 4 yuany. Ceny, płace i opłaty zamrożono na poziomie z 19 sierpnia, a emisję banknotów ograniczono do 2 mld yuanów. W Szanghaju wykonania przepisów pilnował syn prezydenta Czang Czing-kuo, który kazał aresztować kupców i spekulantów, a jednego z nich stracono. Obywatele oddali kruszce i dewizy warte ponad 150 mln dolarów, lecz rząd nadal drukował pieniądze i do 1 października ich obieg wzrósł prawie pięciokrotnie. Chłopi i kupcy przestali dostarczać towary po urzędowych cenach, więc sklepy opustoszały i 1 listopada kontrolę cen zniesiono. Na przełomie kwietnia i maja 1949 r. za dolara żądano od 5 do 10 mln złotych yuanów. Ci, którzy wymienili oszczędności, stracili je niemal całkowicie, a reforma zniechęciła do Kuomintangu klasę średnią dużych miast.",
+   "opisZrodla": "1) Departament Stanu USA, United States Relations with China (Biała Księga), Waszyngton, 1949, s. 278, 400-401; 2) [China Handbook 1950 (redakcja rządowa Republiki Chińskiej), Rockport Press, Nowy Jork, 1950, s. 131, 439-441](https://archive.org/details/chinahandbook19500chin); 3) [E. Conrad, Hyper Inflated, „The World of Chinese”, 15 IX 2020](https://www.theworldofchinese.com/2020/09/hyper-inflated/)",
+   "opisUwagi": "E. Conrad podaje kurs wymiany 12 mln dawnych yuanów; Biała Księga i wydawnictwo rządu chińskiego zgodnie podają 3 mln."
+  },
+  {
+   "id": "zw65-2-1",
+   "typ": "znacznik",
+   "nr": "65.2.1",
+   "nazwa": "Kampania Liaoshen",
+   "data": "12 września - 2 listopada 1948 r.",
+   "lat": 41.792,
+   "lng": 123.433,
+   "symbol": "ofensywa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Komuniści chińscy"
+   ],
+   "opis": "Od 12 września do 2 listopada 1948 r. komuniści rozbili wojska rządowe w Mandżurii i zajęli cały region. Garnizony Republiki Chińskiej trzymały się w trzech oddzielonych od siebie rejonach: Changchunie, Mukdenie (dziś Shenyang) i Jinzhou, a dwa pierwsze zaopatrywało głównie lotnictwo. Północno-Wschodnia Armia Polowa gen. Lin Biao liczyła około 700 tys. ludzi. Rządowymi siłami, ocenianymi na 300 do 550 tys. żołnierzy, dowodził gen. Wei Lihuang. Mao Zedong naciskał, by najpierw przeciąć w Jinzhou połączenie z północnymi Chinami, choć Lin Biao wahał się i rozważał uderzenie na Changchun. Prezydent Czang Kaj-szek 2 października przyleciał do Mukdenu, nakazał marsz odsieczy z dwóch stron i sam kierował walkami, często z pominięciem sztabów. Jinzhou padło 15 października, kilka dni później skapitulował Changchun, a zgrupowanie wysłane z Mukdenu zostało okrążone w polu. Resztki garnizonów wypłynęły z portów Yingkou i Huludao. Komuniści ogłosili zniszczenie 472 tys. żołnierzy przeciwnika, wliczając jeńców i przechodzących na ich stronę, a własne straty ocenili na 69 tys.; polski historyk Jakub Polit podaje 400 tys. żołnierzy straconych przez rząd. Kampania dała komunistom przemysłowe zaplecze i po raz pierwszy przewagę liczebną w całej wojnie.",
+   "opisZrodla": "1) J. Polit, Chiny 1946-1949, Bellona, 2010, s. 191-200; 2) [Feng Bin, Liu Kui, Yao Chi, Liaoshen zhanyi: kaiqi jiefang zhanzheng zhanlüe juezhan xumu (Kampania Liaoshen), „Jiefangjun Bao”/portal historii KPCh, 2022](http://cpc.people.com.cn/n1/2022/0531/c443712-32434528.html); 3) Departament Stanu USA, United States Relations with China (Biała Księga), Waszyngton, 1949, s. 320-321; 4) [Mao Zedong, The Concept of Operations for the Liaohsi-Shenyang Campaign, w: Selected Works, t. 4 (z przypisami redakcji), Foreign Languages Press, Pekin](https://www.marxists.org/reference/archive/mao/selected-works/volume-4/mswv4_40.htm)",
+   "opisUwagi": "Siły rządowe: 300 tys. (Polit, Biała Księga) albo około 550 tys. razem z formacjami lokalnymi, jak wynika z danych komunistów. Straty własne komunistów (69 tys.) znane są tylko z ich danych, za „Shenyang Wanbao” z 1 listopada 2004 r."
+  },
+  {
+   "id": "zw65-2-1c",
+   "typ": "znacznik",
+   "nr": "65.2.1c",
+   "nazwa": "Oblężenie, głód i kapitulacja Changchunu",
+   "data": "koniec maja - 19 października 1948 r.",
+   "lat": 43.88,
+   "lng": 125.323,
+   "symbol": "okrazenie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Komuniści chińscy"
+   ],
+   "opis": "Od końca maja do 19 października 1948 r. komuniści blokowali Changchun w Mandżurii, a w mieście i na jego przedpolach zmarły z głodu dziesiątki tysięcy cywilów. Garnizon Republiki Chińskiej był odcięty od lądu, a transport lotniczy nie pokrywał potrzeb wojska. Gen. Lin Biao zarządził 30 maja przerwanie dostaw żywności i opału, a potem jego oddziały zawracały ludzi próbujących wyjść. Obrońcy pod dowództwem gen. Zheng Dongguo wypuszczali z kolei mieszkańców, lecz nie wpuszczali ich z powrotem. Uchodźcy, w tym rodziny z dziećmi, zostawali więc w pasie ziemi niczyjej, który miejscami miał 1000 metrów szerokości. W sierpniu amerykański konsul Angus Ward nazwał brak żywności wśród cywilów krytycznym. Dopiero po pewnym czasie komuniści przepuścili część uchodźców i otworzyli dla nich obozy pomocy. W połowie października gen. Zeng Zesheng przeszedł z 60. Armią na stronę komunistów, a 19 października skapitulowały główne siły garnizonu. Liczbę ofiar głodu szacuje się na 120-160 tys., choć pojawiają się też oceny sięgające 330 tys. zmarłych. W ChRL oficjalne opisy zdobycia miasta pomijały śmierć mieszkańców, a książka wojskowego Zhang Zhenglonga, która ją ujawniła, została zakazana.",
+   "opisZrodla": "1) J. Polit, Chiny 1946-1949, Bellona, 2010, s. 194-196; 2) [P. Worthing, rec.: H. M. Tanner, Where Chiang Kai-shek Lost China: The Liao-Shen Campaign, 1948, Michigan War Studies Review, 2016-060](https://www.miwsr.com/2016/downloads/2016-060.pdf); 3) [A. Jacobs, China Celebrates, Wordless on Traumas in Their Past, „The New York Times”, przedruk: „The Tech”, 2009](https://www.thetech.com/2009/10/02/long1-v129-n41); 4) [Konsul generalny w Mukdenie (Ward) do sekretarza stanu, 11 sierpnia 1948, Foreign Relations of the United States, 1948, dok. 314](https://history.state.gov/historicaldocuments/frus1948v07/d314)",
+   "opisUwagi": "Początek blokady podaje się na maj lub czerwiec, a koniec na 19, 21 (Polit) lub 23 października (rządowy China Handbook). Liczby ofiar: 120 tys. (Tanner, Polit), co najmniej 160 tys. („The New York Times”), 150-330 tys. (publicystyka tajwańska); żadna nie opiera się na pełnym spisie."
+  },
+  {
+   "id": "zw65-2-1b",
+   "typ": "znacznik",
+   "nr": "65.2.1b",
+   "nazwa": "Zdobycie Jinzhou",
+   "data": "9-15 października 1948 r.",
+   "lat": 41.108,
+   "lng": 121.142,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Komuniści chińscy"
+   ],
+   "opis": "Od 9 do 15 października 1948 r. komuniści zdobywali Jinzhou, węzeł kolejowy łączący Mandżurię z północnymi Chinami. Miasto było bazą zaopatrzenia wojsk rządowych, a od końca września pozostawało odcięte. Szturm prowadziła Północno-Wschodnia Armia Polowa gen. Lin Biao, która skupiła przeciw miastu sześć kolumn, artylerię i batalion czołgów. Obroną kierował zastępca dowódcy wojsk rządowych w Mandżurii, gen. Fan Hanjie, mający od 70 do 100 tys. żołnierzy. Do 13 października napastnicy zajęli umocnienia na przedpolach. 14 października rano zaczął się szturm poprzedzony zmasowanym ogniem dział, a we mgle lotnictwo rządowe nie mogło pomóc obrońcom. Po południu 15 października, według amerykańskiego konsula w Mukdenie Angusa Warda, obrońcy trzymali już tylko starą dzielnicę otoczoną murem. Wieczorem opór ustał, a gen. Fan Hanjie trafił do niewoli. Komuniści podali, że zabili lub wzięli do niewoli około 100 tys. żołnierzy, a sami stracili ponad 24 tys. ludzi; amerykańska Biała Księga odnotowała też przejście części rządowej 93. Armii na ich stronę. Upadek miasta oddał im wielkie składy zaopatrzenia i zamknął garnizonom w Mukdenie i Changchunie lądową drogę odwrotu.",
+   "opisZrodla": "1) J. Polit, Chiny 1946-1949, Bellona, 2010, s. 192-194; 2) [Han Yajie, Zhong Bo, Jueding zhanyi zouxiang de Jinzhou gongjianzhan (Szturm Jinzhou), „Xuexi Shibao”/portal historii KPCh, 2024](http://cpc.people.com.cn/n1/2024/1012/c443712-40337514.html); 3) [Konsul generalny w Mukdenie (Ward) do sekretarza stanu, 15 października 1948, Foreign Relations of the United States, 1948, dok. 390](https://history.state.gov/historicaldocuments/frus1948v07/d390); 4) Departament Stanu USA, United States Relations with China (Biała Księga), Waszyngton, 1949, s. 320",
+   "opisUwagi": "Polit datuje kapitulację gen. Fan Hanjie na 17 października; źródła chińskie i Biała Księga podają 15 października. Liczebność garnizonu: ponad 70 tys. (Biała Księga) lub około 100 tys. (dane komunistów)."
+  },
+  {
+   "id": "zw65-2-1a",
+   "typ": "znacznik",
+   "nr": "65.2.1a",
+   "nazwa": "Obrona Tashanu",
+   "data": "10-15 października 1948 r.",
+   "lat": 40.846,
+   "lng": 120.936,
+   "symbol": "tarcza",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Komuniści chińscy"
+   ],
+   "opis": "Od 10 do 15 października 1948 r. komuniści powstrzymali pod wsią Tashan w Mandżurii rządową odsiecz idącą z portu Huludao. Armia gen. Lin Biao przygotowywała szturm Jinzhou, od którego Tashan dzieliło około 30 km płaskiego terenu między wzgórzami a morzem. Atakowało zgrupowanie wojsk Republiki Chińskiej, do którego skierowano 11 dywizji z Huludao, północnych Chin i Shandongu; dowodził nim gen. Hou Jingru. Bronili się żołnierze 4. i 11. Kolumny komunistów, a najcięższe walki toczyła 4. Kolumna dowodzona przez Wu Kehua. 10 października piechota rządowa po ostrzale artylerii zajęła część wysuniętych pozycji i przybrzeżną wysepkę Dayushan, którą obrońcy odzyskali następnego dnia. 13 października cztery dywizje nacierały falami przy wsparciu okrętów i samolotów, a samodzielna 95. Dywizja poniosła ciężkie straty. Ostatni atak pięciu dywizji ruszył przed świtem 15 października i został odparty. Tego dnia około południa zgrupowanie się wycofało, a wieczorem padło Jinzhou. Według danych komunistów stracili oni ponad 3 tys. zabitych i rannych, a przeciwnik ponad 6 tys. ludzi. Utrzymanie Tashanu pozwoliło Lin Biao zdobyć Jinzhou, zanim nadeszła pomoc.",
+   "opisZrodla": "1) J. Polit, Chiny 1946-1949, Bellona, 2010, s. 193-195; 2) [„Jiefangjun Bao”, Tashan zujizhan (Bitwa obronna pod Tashanem), przedruk: Zhongguo Xinwenwang, 2009](https://www.chinanews.com.cn/cul/news/2009/03-30/1624473.shtml); 3) Departament Stanu USA, United States Relations with China (Biała Księga), Waszyngton, 1949, s. 320",
+   "opisUwagi": "Dokładny przebieg i straty pochodzą tylko z publikacji wojskowych ChRL, które podają od ponad 6 tys. do ponad 9 tys. strat rządowych. Polit pisze, że główna siła odsieczy szła z Mukdenu, a przełęcz przed bitwą opuścił garnizon rządowy."
+  },
+  {
+   "id": "zw65-2-1d",
+   "typ": "znacznik",
+   "nr": "65.2.1d",
+   "nazwa": "Zagłada zgrupowania Liao Yaoxianga",
+   "data": "20-28 października 1948 r.",
+   "lat": 41.689,
+   "lng": 122.113,
+   "symbol": "okrazenie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Komuniści chińscy"
+   ],
+   "opis": "Od 20 do 28 października 1948 r. komuniści otoczyli i zniszczyli w zachodniej części prowincji Liaoning rządowe zgrupowanie gen. Liao Yaoxianga. Zgrupowanie wyszło z Mukdenu na odsiecz Jinzhou, ale miasto padło, zanim pokonało połowę drogi. Prezydent Czang Kaj-szek nakazał mimo to iść dalej na południowy zachód i odbić utracony węzeł. Gen. Liao miał około 100 tys. żołnierzy, w tym Nową 1., Nową 3. i Nową 6. Armię, szkolone i uzbrojone przez Amerykanów. Gen. Lin Biao zawrócił spod Jinzhou główne siły swojej armii, a przejście pod Heishanem i Dahushanem kazał zamknąć 10. Kolumnie. Od 23 do 25 października oddziały rządowe bezskutecznie atakowały tamtejsze wzgórza przy wsparciu ciężkich dział i lotnictwa. 26 października komuniści przecięli też drogę powrotną do Mukdenu, zdobyli stanowisko dowodzenia gen. Liao i pozbawili jego oddziały łączności. Do świtu 28 października rozbili w mokradłach kolejne grupy, a gen. Liao dostał się do niewoli. Komuniści ogłosili ponad 100 tys. zabitych i jeńców; Jakub Polit ocenia straty rządowe na 25 tys. poległych. Republika Chińska straciła w tej bitwie najlepiej wyszkolone jednostki, a Mukden został niemal bez obrońców.",
+   "opisZrodla": "1) J. Polit, Chiny 1946-1949, Bellona, 2010, s. 193-199; 2) [Feng Bin, Liu Kui, Yao Chi, Liaoshen zhanyi: kaiqi jiefang zhanzheng zhanlüe juezhan xumu (Kampania Liaoshen), „Jiefangjun Bao”/portal historii KPCh, 2022](http://cpc.people.com.cn/n1/2022/0531/c443712-32434528.html); 3) [Lijia wopeng zujizhan (Walki pod Lijia Wopeng), portal historii KPCh, 2023](https://cpc.people.com.cn/n1/2023/0901/c443712-40068396.html); 4) Departament Stanu USA, United States Relations with China (Biała Księga), Waszyngton, 1949, s. 320-321",
+   "opisUwagi": "Polit podaje, że gen. Liao poległ; źródła chińskie zgodnie piszą o niewoli. Liczebność zgrupowania: poniżej 90 tys. (Polit) lub ponad 100 tys. (dane komunistów)."
+  },
+  {
+   "id": "zw65-2-1e",
+   "typ": "znacznik",
+   "nr": "65.2.1e",
+   "nazwa": "Zdobycie Mukdenu",
+   "data": "1-2 listopada 1948 r.",
+   "lat": 41.792,
+   "lng": 123.433,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Komuniści chińscy"
+   ],
+   "opis": "1 i 2 listopada 1948 r. komuniści zajęli Mukden (dziś Shenyang), największe miasto Mandżurii. Po klęsce zgrupowania gen. Liao Yaoxianga w mieście zostało około 130 tys. żołnierzy rządowych, wielu zdemoralizowanych, a mieszkańcy od dawna głodowali. Szturm prowadziła armia gen. Lin Biao: z zachodu 1. i 2. Kolumna, z południa 12. Kolumna, a od wschodu i północy samodzielne dywizje. Dowódca wojsk Republiki Chińskiej w Mandżurii gen. Wei Lihuang odleciał 30 października i przekazał obronę gen. Zhou Fuchengowi. 1 listopada o świcie napastnicy przełamali zewnętrzną linię i ruszyli przez fabryczną dzielnicę Tiexi, gdzie opór stawiała 207. Dywizja. O 15.10 amerykański konsul generalny Angus Ward depeszował, że miasto jest w ich rękach, a strzały ucichły. Gen. Zhou trafił do niewoli, a następnego dnia rozbrojono ostatnie oddziały. Wieczorem 1 listopada rządowe samoloty zbombardowały miasto, co według Warda nie miało wartości wojskowej i zraziło ludność. Komuniści podali, że wzięli do niewoli lub rozbili 134 tys. żołnierzy; równocześnie zdobyli Yingkou, skąd część wojsk uciekła morzem. Wraz z Mukdenem rząd stracił centrum najbardziej uprzemysłowionego regionu Chin.",
+   "opisZrodla": "1) J. Polit, Chiny 1946-1949, Bellona, 2010, s. 196-198; 2) [Dangnian aozhan ji, Shenyang de jiefang (Zajęcie Shenyangu), „Shenyang Wanbao”, przedruk: Sina, 2004](http://news.sina.com.cn/s/2004-11-01/12354104797s.shtml); 3) [Konsul generalny w Mukdenie (Ward) do sekretarza stanu, 8 listopada 1948, Foreign Relations of the United States, 1948, dok. 447](https://history.state.gov/historicaldocuments/frus1948v07/d447); 4) [Konsul generalny w Mukdenie (Ward) do sekretarza stanu, 1 listopada 1948, Foreign Relations of the United States, 1948, dok. 426](https://history.state.gov/historicaldocuments/frus1948v07/d426)",
+   "opisUwagi": "Źródła chińskie opisują walki uliczne, a Ward i Biała Księga piszą, że większość wojsk poddała się bez walki."
+  },
+  {
+   "id": "zw65-2-1f",
+   "typ": "ruch",
+   "nr": "65.2.1f",
+   "nazwa": "Armia Lin Biao → przez Wielki Mur pod Pekin",
+   "data": "23 listopada - połowa grudnia 1948 r.",
+   "pkt": [
+    [
+     41.792,
+     123.433
+    ],
+    [
+     41.108,
+     121.142
+    ],
+    [
+     40.42,
+     118.3
+    ],
+    [
+     39.644,
+     118.183
+    ],
+    [
+     39.75,
+     116.65
+    ]
+   ],
+   "kolor": "#c51162",
+   "rodzajRuchu": "wkroczenie",
+   "grubosc": 4,
+   "panstwa": [
+    "Komuniści chińscy"
+   ],
+   "opis": "23 listopada 1948 r. armia gen. Lin Biao ruszyła z Mandżurii przez Wielki Mur i do połowy grudnia odcięła Pekin od Tiencinu. Mao Zedong nakazał wymarsz 18 listopada, ponieważ obawiał się, że rządowe wojska gen. Fu Zuoyi odpłyną z północnych Chin na południe. Główne siły tworzyło dziesięć kolumn armii, która jesienią liczyła około 700 tys. ludzi. Główne szlaki prowadziły z rejonu Mukdenu i Jinzhou do przełęczy Lengkou i Xifengkou, a część oddziałów przeszła później przez Shanhaiguan. Oddziały wysłane przodem 5 grudnia zdobyły Miyun na północny wschód od Pekinu, tracąc 1143 zabitych i rannych. Następne zajęły 12 grudnia Tangshan i weszły między Pekin, Tiencin i morze. Oddziały maszerowały nocą, a komunistyczne radio podawało fałszywe wiadomości, że wypoczywają pod Mukdenem. Gen. Fu dowiedział się o pochodzie późno i zaczął ściągać garnizony do dużych miast. W połowie grudnia rządowy rocznik liczył w tym rejonie jedenaście kolumn z Mandżurii, a Pekin był otoczony. Szybki marsz zamknął około pół miliona żołnierzy rządowych w kilku oddzielonych od siebie miastach.",
+   "opisZrodla": "1) [Dai Qing, 1948: How Peaceful was the Liberation of Beiping?, Australian National University, 2007](https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/07af23da-48d6-4921-a64c-381450faf456/content); 2) [China Handbook 1950 (redakcja rządowa Republiki Chińskiej), Rockport Press, Nowy Jork, 1950, s. 274-275](https://archive.org/details/chinahandbook19500chin); 3) [Gukou zhanji (Walki o Tanggu), z cyklu o wystawie w 75. rocznicę, Sohu, 2024](https://www.sohu.com/a/806816366_121107011); 4) [Biuro Historii Partii dzielnicy Miyun, Dui Miyun Guomindang wuzhuang de zuihou yi zhan (Bitwa o Miyun), 2019](https://www.bjmy.gov.cn/stmy/zjmy/mygs/201907/t20190725_97242.html); 5) [Mao Zedong, The Concept of Operations for the Peiping-Tientsin Campaign, w: Selected Works, t. 4 (z przypisami redakcji), Foreign Languages Press, Pekin](https://www.marxists.org/reference/archive/mao/selected-works/volume-4/mswv4_46.htm)",
+   "opisUwagi": "Dai Qing wymienia dziesięć kolumn, a China Handbook jedenaście. Trasa jest uproszczona, bo kolumny szły kilkoma drogami."
+  },
+  {
+   "id": "zw65-2-2",
+   "typ": "znacznik",
+   "nr": "65.2.2",
+   "nazwa": "Bitwa o Jinan",
+   "data": "16-24 września 1948 r.",
+   "lat": 36.668,
+   "lng": 116.997,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Komuniści chińscy"
+   ],
+   "opis": "Od 16 do 24 września 1948 r. komuniści zdobywali Jinan, stolicę prowincji Shandong. Miasto miało około 700 tys. mieszkańców, a po utracie połączeń kolejowych od lipca zaopatrywano je tylko drogą lotniczą. Atakowała Wschodniochińska Armia Polowa, której operacyjnie przewodził gen. Su Yu; siedem kolumn szturmowało, a osiem czekało na odsiecz z Xuzhou. Garnizonem Republiki Chińskiej, szacowanym na 80 do 110 tys. ludzi, dowodził gen. Wang Yaowu. Napastnicy szybko zajęli lotnisko i ostrzałem przerwali przerzut posiłków samolotami. W czasie walk na zachodnich przedpolach gen. Wu Huawen przeszedł na ich stronę z większością swoich żołnierzy, choć jedna z brygad odmówiła. Komuniści wdarli się potem za zewnętrzny mur i 24 września zdobyli stare miasto. Gen. Wang Yaowu dostał się do niewoli, a wojska z Xuzhou nie zdążyły ruszyć z pomocą. Jakub Polit podaje 22 tys. poległych żołnierzy rządowych, a straty zwycięzców Nankin oceniał na 50 tys. ludzi, podczas gdy sześć ich kolumn zgłosiło do 23 września ponad 8 tys. zabitych i rannych. Amerykański konsul w Qingdao uznał za główną przyczynę klęski upadek ducha wojska, a rządowy rocznik nazwał ją punktem zwrotnym wojny.",
+   "opisZrodla": "1) J. Polit, Chiny 1946-1949, Bellona, 2010, s. 202-204; 2) Departament Stanu USA, United States Relations with China (Biała Księga), Waszyngton, 1949, s. 319-320; 3) [China Handbook 1950 (redakcja rządowa Republiki Chińskiej), Rockport Press, Nowy Jork, 1950, s. 275-276](https://archive.org/details/chinahandbook19500chin); 4) [G. J. Bjorge, Moving the Enemy: Operational Art in the Chinese PLA’s Huai Hai Campaign, Leavenworth Papers 22, Combat Studies Institute Press, Fort Leavenworth, 2003, s. 49-55](https://archive.org/details/DTIC_ADA468780)",
+   "opisUwagi": "Początek: noc na 15 września (Polit) lub 16 września (wydanie pism Mao, China Handbook); upadek: 24 września (Bjorge, wydanie pism Mao), 25 lub 26 września (źródła rządowe i Polit). Straty komunistów znane są tylko z szacunków stron."
+  },
+  {
+   "id": "zw65-2-3",
+   "typ": "znacznik",
+   "nr": "65.2.3",
+   "nazwa": "Komuniści zajmują Zhengzhou",
+   "data": "22 października 1948 r.",
+   "lat": 34.758,
+   "lng": 113.649,
+   "symbol": "zajecie-bez-walk",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Komuniści chińscy"
+   ],
+   "opis": "22 października 1948 r. komuniści zajęli Zhengzhou, skrzyżowanie dwóch głównych linii kolejowych w prowincji Henan. W mieście mieszkało około 200 tys. ludzi, a 11 października odeszła z niego na wschód większość wojsk, zgrupowanie gen. Sun Yuanlianga. Uderzenie przeprowadziła Armia Polowa Centralnych Równin, którą dowodził gen. Liu Bocheng, przy udziale jej komisarza Deng Xiaopinga; Mao Zedong zatwierdził plan 11 października. Na miejscu pozostała niepełna 40. Armia Republiki Chińskiej pod dowództwem gen. Li Zhenqinga. Do 21 października cztery kolumny komunistów stanęły na wyznaczonych pozycjach wokół miasta. Nazajutrz rano gen. Li porzucił Zhengzhou i próbował odejść na północ, w stronę Żółtej Rzeki. Oddziały komunistów weszły od północnego wschodu i niemal nie napotkały oporu, a wieczorem kontrolowały wszystkie dzielnice. Kolumnę uchodzącą ku rzece rozbiły, zanim zdołała się przeprawić. Dwa dni później wojska rządowe opuściły bez walki pobliski Kaifeng, stolicę prowincji. Zdobycie obu miast pozwoliło armii Liu Bochenga ruszyć na wschód i wesprzeć przygotowywaną bitwę o Xuzhou.",
+   "opisZrodla": "1) J. Polit, Chiny 1946-1949, Bellona, 2010, s. 206; 2) [M. Baker, Civil War on the Central Plains: Mobilization, Militarization, and the End of Nationalist Rule in Zhengzhou, 1947-1948, „Twentieth-Century China” 45/3, 2020, s. 30-32](https://ora.ox.ac.uk/objects/uuid:6283f67e-470c-49ae-b65d-c1d4fabb0229/files/maf4a5b047ea3ffd992411e8e666ba911); 3) [China Handbook 1950 (redakcja rządowa Republiki Chińskiej), Rockport Press, Nowy Jork, 1950, s. 131](https://archive.org/details/chinahandbook19500chin)",
+   "opisUwagi": "Według Polita atak zaczął się w południe i skończył o 22.00, a według Bakera komuniści weszli do miasta już wczesnym rankiem. Rządowy China Handbook odnotował ewakuację pod datą 23 października."
+  },
+  {
+   "id": "zw65-2-4",
+   "typ": "znacznik",
+   "nr": "65.2.4",
+   "nazwa": "Kampania Huaihai",
+   "data": "6 listopada 1948 r. - 10 stycznia 1949 r.",
+   "lat": 34.204,
+   "lng": 117.284,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Komuniści chińscy"
+   ],
+   "opis": "Od 6 listopada 1948 r. do 10 stycznia 1949 r. wokół Xuzhou, między rzeką Huai a morzem, trwała największa bitwa chińskiej wojny domowej. Miasto było węzłem dwóch linii kolejowych i osłaniało od północy stołeczny Nankin. Zamysł operacji przedstawił 24 września gen. Su Yu, a dowództwo komunistów rozszerzyło go, gdy bitwa już trwała. Wschodniochińską Armią Polową i Armią Polową Centralnych Równin kierował komitet, w którym zasiadali Liu Bocheng, Chen Yi, Deng Xiaoping, Su Yu i Tan Zhenlin. Wojskami Republiki Chińskiej w Xuzhou dowodził gen. Liu Zhi, a jego zastępcą był gen. Du Yuming. Każda ze stron użyła ponad pół miliona żołnierzy. W listopadzie komuniści zniszczyli na wschód od Xuzhou 7. Armię, a w połowie grudnia nadchodzącą z południa 12. Armię. Trzy armie wycofujące się z Xuzhou otoczyli w polu i po miesiącu rozbili. Komuniści ogłosili zniszczenie 555 tys. żołnierzy przeciwnika, w tym 327 tys. jeńców, oraz 134 tys. strat własnych, a rządowy rocznik przypisał im w samych listopadowych i grudniowych walkach ponad 350 tys. strat. Rząd stracił główną armię osłaniającą Nankin, a komuniści doszli do rzeki Huai i zaczęli przygotowania do przeprawy przez Jangcy.",
+   "opisZrodla": "1) J. Polit, Chiny 1946-1949, Bellona, 2010, s. 201-206, 217-218, 279-284; 2) [G. J. Bjorge, Moving the Enemy: Operational Art in the Chinese PLA’s Huai Hai Campaign, Leavenworth Papers 22, Combat Studies Institute Press, Fort Leavenworth, 2003, s. 54-60, 114-115, 247-262](https://archive.org/details/DTIC_ADA468780); 3) [Mao Zedong, The Concept of Operations for the Huai-Hai Campaign, w: Selected Works, t. 4 (z przypisami redakcji), Foreign Languages Press, Pekin](https://www.marxists.org/reference/archive/mao/selected-works/volume-4/mswv4_43.htm); 4) [China Handbook 1950 (redakcja rządowa Republiki Chińskiej), Rockport Press, Nowy Jork, 1950, s. 276](https://archive.org/details/chinahandbook19500chin)",
+   "opisUwagi": "Nazwy: kampania Huaihai (komuniści), bitwa pod Xuzhou lub Xubeng (Kuomintang). Liczby strat pochodzą od stron i są sprzeczne; „zniszczeni” obejmują jeńców i oddziały, które zmieniły stronę."
+  },
+  {
+   "id": "zw65-2-4e",
+   "typ": "ruch",
+   "nr": "65.2.4e",
+   "nazwa": "Chłopi z taczkami → zaopatrzenie dla armii pod Xuzhou",
+   "data": "listopad 1948 r. - styczeń 1949 r.",
+   "pkt": [
+    [
+     36.976,
+     120.714
+    ],
+    [
+     35.71,
+     117.93
+    ],
+    [
+     35.063,
+     118.343
+    ],
+    [
+     34.204,
+     117.284
+    ],
+    [
+     34.184,
+     116.951
+    ],
+    [
+     33.636,
+     116.979
+    ]
+   ],
+   "kolor": "#c51162",
+   "rodzajRuchu": "zaopatrzenie",
+   "grubosc": 5,
+   "panstwa": [
+    "Komuniści chińscy"
+   ],
+   "opis": "Od listopada 1948 r. do stycznia 1949 r. chłopi z Shandongu, Jiangsu, Henanu, Anhui i Hebei wozili taczkami zaopatrzenie dla armii komunistów walczących pod Xuzhou. Wojska te miały tylko kilkaset ciężarówek i z dala od własnych baz nie mogły wyżywić ponad pół miliona ludzi. Pracą kierował między innymi Komitet Wsparcia Frontu Wschodnich Chin, a sam Shandong wysłał ponad 2 mln ludzi. Ekipy z powiatu Laiyang we wschodnim Shandongu ruszały na południowy zachód przez Pingdu i Linzi. Ich szlak wiódł potem przez Mengyin oraz Linyi pod Xuzhou, a później za frontem aż do Suxian. Taczki, wozy i łodzie wiozły na front ziarno oraz pociski, a w drodze powrotnej ludzie nieśli rannych na noszach. Ładunki przewożono głównie nocą, by uniknąć rządowych samolotów, a zimą część tragarzy odmroziła nogi w śniegu. Jakub Polit podkreśla, że tragarze podlegali dyscyplinie wojskowej i za ucieczkę groził im sąd wojenny. Chińskie wydawnictwo partyjne z 1988 r. liczy 5,43 mln pracowników: 220 tys. szło stale z wojskiem, 1,3 mln opuściło dom na ponad miesiąc, a około 3,9 mln pomagało przeciętnie dziesięć dni. Dzięki temu armia walczyła ponad dwa miesiące z dala od kolei, podczas gdy otoczeni przeciwnicy zależeli od zrzutów lotniczych.",
+   "opisZrodla": "1) J. Polit, Chiny 1946-1949, Bellona, 2010, s. 217-218, 224-225; 2) [G. J. Bjorge, Moving the Enemy: Operational Art in the Chinese PLA’s Huai Hai Campaign, Leavenworth Papers 22, Combat Studies Institute Press, Fort Leavenworth, 2003, s. 114-115](https://archive.org/details/DTIC_ADA468780); 3) [Wang Jinhu, Xiaoche tuichu Huaihai zhanyi de shengli (Zwycięstwo Huaihai wywiezione taczkami), „Jingji Ribao”, przedruk: Guangxi Xinwenwang, 2021](http://www.gxnews.com.cn/staticpages/20210221/newgx6032083d-20124681.shtml); 4) [Lu Wei, reportaż o Muzeum Kampanii Huaihai w Xuzhou, Zhongguo Jiangsu Wang, 2022](https://jsnews.jschina.com.cn/zt2022/ztgk/202206/W020220602672534805603.pdf)",
+   "opisUwagi": "Liczba 5,43 mln pochodzi z partyjnego wydawnictwa „Huaihai zhanyi” (1988, t. 3, s. 359), cytowanego przez Bjorge’a, i sumuje osoby pracujące bardzo różnie długo. Trasa pokazuje jeden szlak, ekip z powiatu Laiyang."
+  },
+  {
+   "id": "zw65-2-4a",
+   "typ": "znacznik",
+   "nr": "65.2.4a",
+   "nazwa": "Zagłada 7. Armii pod Nianzhuangiem",
+   "data": "6-22 listopada 1948 r.",
+   "lat": 34.297,
+   "lng": 117.772,
+   "symbol": "okrazenie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Komuniści chińscy"
+   ],
+   "opis": "Od 6 do 22 listopada 1948 r. komuniści odcięli i zniszczyli na wschód od Xuzhou rządową 7. Armię. Miała ona cofnąć się znad wybrzeża ku miastu, lecz czekała na spóźniony korpus i przechodziła Wielki Kanał po jednym moście. Uderzenie zaplanował gen. Su Yu, a wykonały je główne siły Wschodniochińskiej Armii Polowej. 7. Armią, liczącą około 100 tys. ludzi, dowodził gen. Huang Baitao. 8 listopada generałowie He Jifeng i Zhang Kexia, od dawna związani z komunistami, przeszli z ponad 20 tys. żołnierzy na ich stronę i otworzyli przejście między Xuzhou a wojskami Huanga. Do 11 listopada pierścień zamknął się wokół wsi Nianzhuang. Pierwsze szturmy kosztowały atakujących tak wiele, że zaczęli kopać rowy podejściowe i zdobywać wieś po wsi, podczas gdy odsiecz gen. Qiu Qingquana i gen. Li Mi utknęła przed umocnioną linią komunistów. 22 listopada padły ostatnie stanowiska, a gen. Huang, ranny podczas próby ucieczki, odebrał sobie życie. Poległo około 25 tys. żołnierzy rządowych, przebiło się 2-3 tys., a około 80 tys. trafiło do niewoli; straty własne w walkach na wschód od Xuzhou Su Yu ocenił na blisko 40 tys. ludzi. Wielu jeńców komuniści od razu wcielili do swoich oddziałów, co zmieniło stosunek sił w bitwie.",
+   "opisZrodla": "1) J. Polit, Chiny 1946-1949, Bellona, 2010, s. 226-248; 2) [G. J. Bjorge, Moving the Enemy: Operational Art in the Chinese PLA’s Huai Hai Campaign, Leavenworth Papers 22, Combat Studies Institute Press, Fort Leavenworth, 2003, s. 129-145, 175-179, 205](https://archive.org/details/DTIC_ADA468780); 3) [Mao Zedong, Message Urging Tu Yu-ming and Others to Surrender, w: Selected Works, t. 4 (z przypisami redakcji), Foreign Languages Press, Pekin](https://www.marxists.org/reference/archive/mao/selected-works/volume-4/mswv4_47.htm); 4) [China Handbook 1950 (redakcja rządowa Republiki Chińskiej), Rockport Press, Nowy Jork, 1950, s. 276](https://archive.org/details/chinahandbook19500chin)",
+   "opisUwagi": "Liczby poległych i jeńców to szacunki Bjorge’a na podstawie wydawnictw ChRL. W polskiej literaturze (Polit) 7. Armia występuje jako 7. Grupa Armii."
+  },
+  {
+   "id": "zw65-2-4b",
+   "typ": "znacznik",
+   "nr": "65.2.4b",
+   "nazwa": "Okrążenie 12. Armii pod Shuangduiji",
+   "data": "23 listopada - 15 grudnia 1948 r.",
+   "lat": 33.4,
+   "lng": 116.9,
+   "symbol": "okrazenie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Komuniści chińscy"
+   ],
+   "opis": "Od 23 listopada do 15 grudnia 1948 r. komuniści otoczyli i zniszczyli rządową 12. Armię w okolicach wsi Shuangduiji w prowincji Anhui. Armia szła ze środkowych Chin na pomoc wojskom pod Xuzhou, ale rozmokłe drogi i cztery rzeki opóźniały jej ciężkie pojazdy. Bitwę prowadziła Armia Polowa Centralnych Równin gen. Liu Bochenga, wzmocniona kolumnami Su Yu i jego artylerią. Okrążonymi czterema korpusami dowodził gen. Huang Wei. Do 26 listopada zostały zamknięte, a nazajutrz w chwili próby przebicia gen. Liao Yunzhou przeszedł ze swoją 110. Dywizją, około 5,5 tys. ludzi, na drugą stronę. Obrońcy zbudowali umocnienia z ciężarówek, a zastępca dowódcy gen. Hu Lian przyleciał do kotła, by podnieść ich na duchu. Komuniści podchodzili rowami i od 6 grudnia szturmowali z trzech stron; odsiecz z Bengbu, w której jechały czołgi syna prezydenta, Czang Wei-kuo, nie doszła bliżej niż na 30 km. 15 grudnia wojska rządowe próbowały wydostać się małymi grupami i zostały rozbite. Do niewoli trafili gen. Huang Wei i trzej dowódcy korpusów, a Hu Lian zdołał uciec; rządowy rocznik ocenił straty komunistów w tych walkach na 159 tys. ludzi. Upadek 12. Armii odebrał otoczonym wojskom z Xuzhou nadzieję na pomoc z południa.",
+   "opisZrodla": "1) J. Polit, Chiny 1946-1949, Bellona, 2010, s. 250-271; 2) [G. J. Bjorge, Moving the Enemy: Operational Art in the Chinese PLA’s Huai Hai Campaign, Leavenworth Papers 22, Combat Studies Institute Press, Fort Leavenworth, 2003, s. 189-235](https://archive.org/details/DTIC_ADA468780); 3) [China Handbook 1950 (redakcja rządowa Republiki Chińskiej), Rockport Press, Nowy Jork, 1950, s. 276](https://archive.org/details/chinahandbook19500chin); 4) [Mao Zedong, Message Urging Tu Yu-ming and Others to Surrender, w: Selected Works, t. 4 (z przypisami redakcji), Foreign Languages Press, Pekin](https://www.marxists.org/reference/archive/mao/selected-works/volume-4/mswv4_47.htm)",
+   "opisUwagi": "Liczba 159 tys. to dane Kuomintangu, których inne źródła nie potwierdzają. Położenie wsi zaznaczono w przybliżeniu."
+  },
+  {
+   "id": "zw65-2-4c",
+   "typ": "ruch",
+   "nr": "65.2.4c",
+   "nazwa": "Zgrupowanie Du Yuminga → odwrót z Xuzhou",
+   "data": "30 listopada - 4 grudnia 1948 r.",
+   "pkt": [
+    [
+     34.204,
+     117.284
+    ],
+    [
+     34.184,
+     116.951
+    ],
+    [
+     34.08,
+     116.65
+    ],
+    [
+     34.02,
+     116.58
+    ]
+   ],
+   "kolor": "#aab6ff",
+   "rodzajRuchu": "odwrot",
+   "grubosc": 5,
+   "panstwa": [
+    "Republika Chińska"
+   ],
+   "opis": "Od 30 listopada do 4 grudnia 1948 r. trzy rządowe armie wycofywały się z Xuzhou na południowy zachód, aż zostały otoczone na pograniczu prowincji Henan i Anhui. Prezydent Czang Kaj-szek zgodził się 28 listopada porzucić miasto, aby ocalić wojsko i dojść za rzekę Huai. Gen. Du Yuming prowadził 2., 13. i 16. Armię, razem około 250 tys. żołnierzy, za którymi ruszyły tłumy urzędników, studentów i rodzin. Wieczorem 30 listopada oddziały po pozorowanych atakach na wschodzie zaczęły wychodzić drogą do Xiaoxian. Dowódca komunistów gen. Su Yu, przekonany, że przeciwnik ucieknie na południowy wschód, rozpoznał kierunek dopiero w południe 1 grudnia. Drogi zatkały czołgi, ciężarówki, wozy i piechurzy, dlatego 2 grudnia Du zarządził postój w okolicy Qinglongji. Nazajutrz samolot zrzucił mu rozkaz prezydenta, by zamiast maszerować do Yongcheng, zawrócił na południowy wschód i ratował 12. Armię. Straconą dobę wykorzystały kolumny komunistów, które wyprzedziły pochód i obsadziły drogi przed nim. 4 grudnia pierścień wokół wsi Chenguanzhuang był zamknięty, a dwa dni później 16. Armia rozpadła się podczas samodzielnej próby przebicia. Xuzhou przeszło bez walki w ręce komunistów, a główne siły rządu utknęły na otwartej równinie bez zapasów.",
+   "opisZrodla": "1) J. Polit, Chiny 1946-1949, Bellona, 2010, s. 258-268; 2) [G. J. Bjorge, Moving the Enemy: Operational Art in the Chinese PLA’s Huai Hai Campaign, Leavenworth Papers 22, Combat Studies Institute Press, Fort Leavenworth, 2003, s. 212-221](https://archive.org/details/DTIC_ADA468780); 3) [China Handbook 1950 (redakcja rządowa Republiki Chińskiej), Rockport Press, Nowy Jork, 1950, s. 276](https://archive.org/details/chinahandbook19500chin); 4) [Mao Zedong, Message Urging Tu Yu-ming and Others to Surrender, w: Selected Works, t. 4 (z przypisami redakcji), Foreign Languages Press, Pekin](https://www.marxists.org/reference/archive/mao/selected-works/volume-4/mswv4_47.htm)",
+   "opisUwagi": "China Handbook podaje opuszczenie Xuzhou pod datą 3 grudnia. Położenie Qinglongji i Chenguanzhuangu zaznaczono w przybliżeniu."
+  },
+  {
+   "id": "zw65-2-4d",
+   "typ": "znacznik",
+   "nr": "65.2.4d",
+   "nazwa": "Koniec zgrupowania Du Yuminga pod Chenguanzhuangiem",
+   "data": "6-10 stycznia 1949 r.",
+   "lat": 34.02,
+   "lng": 116.58,
+   "symbol": "okrazenie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Komuniści chińscy"
+   ],
+   "opis": "Od 6 do 10 stycznia 1949 r. komuniści zniszczyli pod wsią Chenguanzhuang ostatnie wojska rządowe spod Xuzhou, które prowadził gen. Du Yuming. Od początku grudnia 2. i 13. Armia tkwiły w kotle bez zapasów, a śnieżyce od 20 grudnia na ponad tydzień przerwały zrzuty z samolotów. Wschodniochińska Armia Polowa gen. Su Yu wstrzymała w tym czasie natarcia, wypoczęła i przez głośniki obiecywała jedzenie każdemu, kto się podda. Dowódcy okrążonych, Du Yuming, Qiu Qingquan i Li Mi, zostawili bez odpowiedzi wezwanie do kapitulacji z 17 grudnia, a chory Du nie przyjął propozycji wywiezienia go samolotem. 6 stycznia po południu, po długim ostrzale artylerii, ruszył ogólny szturm i pierwszej nocy zajął 13 wsi. Do 9 stycznia komuniści rozbili 13. Armię i podeszli pod kwaterę główną. Nocą resztki wojsk próbowały wyrwać się na zachód, lecz nad ranem napastnicy weszli do Chenguanzhuangu, a po południu 10 stycznia walki ustały. Gen. Qiu zginął, gen. Du dostał się do niewoli, a gen. Li Mi zdołał przedostać się na południe. Osobnych, zgodnych danych o stratach z tych pięciu dni źródła nie podają. Bitwa zakończyła kampanię pod Xuzhou i usunęła ostatnią dużą armię polową, która mogła bronić dostępu do Jangcy.",
+   "opisZrodla": "1) J. Polit, Chiny 1946-1949, Bellona, 2010, s. 272-279; 2) [G. J. Bjorge, Moving the Enemy: Operational Art in the Chinese PLA’s Huai Hai Campaign, Leavenworth Papers 22, Combat Studies Institute Press, Fort Leavenworth, 2003, s. 247-262](https://archive.org/details/DTIC_ADA468780); 3) [Mao Zedong, Message Urging Tu Yu-ming and Others to Surrender, w: Selected Works, t. 4 (z przypisami redakcji), Foreign Languages Press, Pekin](https://www.marxists.org/reference/archive/mao/selected-works/volume-4/mswv4_47.htm); 4) [China Handbook 1950 (redakcja rządowa Republiki Chińskiej), Rockport Press, Nowy Jork, 1950, s. 276](https://archive.org/details/chinahandbook19500chin)",
+   "opisUwagi": "Relacje o ujęciu Du Yuminga są sprzeczne: według jednej wersji przebrał się za szeregowca, według drugiej (Westad, Polit) oddał się w niewolę przy swoim namiocie."
+  },
+  {
+   "id": "zw65-2-5",
+   "typ": "znacznik",
+   "nr": "65.2.5",
+   "nazwa": "Kampania Pingjin",
+   "data": "29 listopada 1948 r. - 31 stycznia 1949 r.",
+   "lat": 39.907,
+   "lng": 116.397,
+   "symbol": "ofensywa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Komuniści chińscy"
+   ],
+   "opis": "Od 29 listopada 1948 r. do 31 stycznia 1949 r. komuniści rozdzielili i pokonali wojska rządowe w rejonie Pekinu, Tiencinu i Zhangjiakou. Po utracie Mandżurii garnizony Republiki Chińskiej rozciągały się wzdłuż linii kolejowej od morza po step i mogły uciekać okrętami na południe albo lądem na zachód. Działaniami komunistów kierowali generałowie Lin Biao, Luo Ronghuan i Nie Rongzhen, którzy połączyli armię z Mandżurii z wojskami północnych Chin. Siłami rządowymi, liczącymi 500-600 tys. ludzi, dowodził gen. Fu Zuoyi. Mao Zedong polecił 11 grudnia przez dwa tygodnie głównie otaczać miasta bez szturmu, aby przeciwnik nie zdecydował się na ewakuację. W drugiej połowie grudnia padły odcięte garnizony na zachodzie, wśród nich najlepsza armia gen. Fu. W połowie stycznia komuniści zdobyli szturmem Tiencin, a około 50 tys. żołnierzy odpłynęło z portu Tanggu. Pozbawiony dróg odwrotu gen. Fu oddał Pekin na podstawie układu. Komuniści podali, że zniszczyli lub wcielili do swoich szeregów 520 tys. żołnierzy; ta liczba obejmuje jeńców i pekiński garnizon. Poza Taiyuanem i kilkoma odciętymi punktami północne Chiny znalazły się pod ich władzą.",
+   "opisZrodla": "1) [Mao Zedong, The Concept of Operations for the Peiping-Tientsin Campaign, w: Selected Works, t. 4 (z przypisami redakcji), Foreign Languages Press, Pekin](https://www.marxists.org/reference/archive/mao/selected-works/volume-4/mswv4_46.htm); 2) [China Handbook 1950 (redakcja rządowa Republiki Chińskiej), Rockport Press, Nowy Jork, 1950, s. 274-275](https://archive.org/details/chinahandbook19500chin); 3) [Dai Qing, 1948: How Peaceful was the Liberation of Beiping?, Australian National University, 2007](https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/07af23da-48d6-4921-a64c-381450faf456/content); 4) Departament Stanu USA, United States Relations with China (Biała Księga), Waszyngton, 1949, s. 322-323",
+   "opisUwagi": "Początek kampanii: 29 listopada (dzisiejsze publikacje chińskie, od ataku pod Zhangjiakou) albo początek grudnia (wydanie pism Mao z lat 60.). Strat komunistów w całej kampanii otwarte źródła nie podają."
+  },
+  {
+   "id": "zw65-2-5a",
+   "typ": "znacznik",
+   "nr": "65.2.5a",
+   "nazwa": "Zniszczenie 35. Armii w Xinbao’anie",
+   "data": "21-22 grudnia 1948 r.",
+   "lat": 40.44,
+   "lng": 115.35,
+   "symbol": "okrazenie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Komuniści chińscy"
+   ],
+   "opis": "21 i 22 grudnia 1948 r. komuniści zdobyli miasteczko Xinbao’an na północny zachód od Pekinu i zniszczyli rządową 35. Armię. Była to doborowa jednostka gen. Fu Zuoyi, który pod koniec listopada wysłał ją na pomoc zaatakowanemu Zhangjiakou, a 6 grudnia wezwał z powrotem. Drogę odciął jej związek polowy wojsk północnych Chin, którym dowodził gen. Yang Dezhi, a komisarzem był Luo Ruiqing. Okrążonymi dwiema dywizjami kierował gen. Guo Jingyun. 8 grudnia pierścień się zamknął, ale Mao Zedong wstrzymał atak, żeby gen. Fu dalej liczył na ratunek i nie wycofał wojsk z Pekinu nad morze. Oddziały wysłane z odsieczą zostały odrzucone. 21 grudnia trzy kolumny, ponad 60 tys. ludzi, zajęły przedpola, a następnego ranka zaczęły szturm murów i w ciągu dnia opanowały całe miasteczko. Gen. Guo odebrał sobie życie, a jego zastępca Wang Leizhen trafił do niewoli. Według chińskich danych garnizon stracił od 16 do ponad 20 tys. zabitych i jeńców oraz ponad 370 pojazdów; o własnych stratach publikacje te milczą. Zagłada 35. Armii pozbawiła gen. Fu głównej siły, na której opierał swoją pozycję, i zamknęła mu drogę na zachód.",
+   "opisZrodla": "1) [Mao Zedong, The Concept of Operations for the Peiping-Tientsin Campaign, w: Selected Works, t. 4 (z przypisami redakcji), Foreign Languages Press, Pekin](https://www.marxists.org/reference/archive/mao/selected-works/volume-4/mswv4_46.htm); 2) [Li Ruyi i in., Xinbao’an zhanyi jinianguan (Muzeum bitwy o Xinbao’an), „Beijing Ribao”, 2023](https://xinwen.bjd.com.cn/content/s654b8cfbe4b0a9019c763e66.html); 3) [Xinbao’an dajie (Zwycięstwo pod Xinbao’anem), Zhangyuan Fangzhi, 2018](https://www.thepaper.cn/newsDetail_forward_2302987); 4) [Zhangjiakou di er ci jiefang (Drugie zajęcie Zhangjiakou), na podst. „Zhangjiakou wenshi ziliao”, urząd dzielnicy Xiahuayuan, 2021](https://www.thepaper.cn/newsDetail_forward_13246254)",
+   "opisUwagi": "Szczegóły pochodzą wyłącznie ze źródeł ChRL, a Dai Qing i Biała Księga potwierdzają tylko ogólny przebieg kampanii. Straty rządowe: 3 tys. zabitych i 12,6 tys. jeńców albo ponad 20 tys. łącznie."
+  },
+  {
+   "id": "zw65-2-5b",
+   "typ": "znacznik",
+   "nr": "65.2.5b",
+   "nazwa": "Zdobycie Zhangjiakou",
+   "data": "23-24 grudnia 1948 r.",
+   "lat": 40.783,
+   "lng": 114.871,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Komuniści chińscy"
+   ],
+   "opis": "23 i 24 grudnia 1948 r. komuniści zajęli Zhangjiakou (dawniej Kalgan), stolicę prowincji Chahar przy przejściu przez Wielki Mur. Miasto łączyło Pekin z prowincją Suiyuan, skąd pochodziły wojska gen. Fu Zuoyi, a od końca listopada było odcięte. Oblegał je związek polowy gen. Yang Chengwu, do którego dołączyła 4. Kolumna przybyła z Mandżurii. Garnizonem, złożonym głównie z rządowej 11. Grupy Armii, dowodził gen. Sun Lanfeng. Oblegający jeszcze w listopadzie zajęli okoliczne punkty oporu w Wanquan i Kongjiazhuang, a potem czekali na rozkaz. 23 grudnia o świcie, dzień po upadku Xinbao’anu, oba związki uderzyły razem. Walki trwały około 32 godzin i ustały 24 grudnia o 16.00 czasu miejscowego. Gen. Sun uciekł z niewielkim oddziałem kawalerii do Suiyuanu. Według danych komunistów rząd stracił tu 54 tys. ludzi, a własnych strat nie podali. W mieście powstał zarząd wojskowy, który przejął bank, kolej i zakłady, a wojska gen. Fu wokół Pekinu straciły ostatnie oparcie na zachodzie.",
+   "opisZrodla": "1) [Mao Zedong, The Concept of Operations for the Peiping-Tientsin Campaign, w: Selected Works, t. 4 (z przypisami redakcji), Foreign Languages Press, Pekin](https://www.marxists.org/reference/archive/mao/selected-works/volume-4/mswv4_46.htm); 2) [Zhangjiakou di er ci jiefang (Drugie zajęcie Zhangjiakou), na podst. „Zhangjiakou wenshi ziliao”, urząd dzielnicy Xiahuayuan, 2021](https://www.thepaper.cn/newsDetail_forward_13246254); 3) [China Handbook 1950 (redakcja rządowa Republiki Chińskiej), Rockport Press, Nowy Jork, 1950, s. 131, 274](https://archive.org/details/chinahandbook19500chin)",
+   "opisUwagi": "Rządowy China Handbook podaje ewakuację miasta pod datą 25 grudnia. Szczegóły walk opisują tylko źródła komunistyczne."
+  },
+  {
+   "id": "zw65-2-5c",
+   "typ": "znacznik",
+   "nr": "65.2.5c",
+   "nazwa": "Szturm Tiencinu",
+   "data": "14-15 stycznia 1949 r.",
+   "lat": 39.142,
+   "lng": 117.177,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Komuniści chińscy"
+   ],
+   "opis": "14 i 15 stycznia 1949 r. komuniści zdobyli szturmem Tiencin, największy port północnych Chin. Miasto, w którym mieszkało około 2 mln ludzi, było od grudnia oddzielone od Pekinu i morza. Szturmem dowodził gen. Liu Yalou z armii Lin Biao, mający do dyspozycji 340 tys. ludzi. Obroną kierował gen. Chen Changjie, który miał około 130 tys. żołnierzy, wodną fosę i pas betonowych bunkrów. Rozmowy o kapitulacji nie przyniosły skutku, a wyznaczony termin minął 13 stycznia w południe. Następnego dnia o godzinie 10 otworzyło ogień około 500 dział, a piechota przełamała obwarowania od zachodu i wschodu. O drugiej w nocy oba zgrupowania spotkały się na moście Jintang, rano gen. Chen został schwytany w swoim sztabie, a po 29 godzinach walk poddał się ostatni oddział. Amerykański konsulat generalny meldował o wielkich pożarach i pociskach padających w śródmieściu. Komuniści podali, że stracili 7030 zabitych i 19 214 rannych, a cały garnizon zniszczyli lub wzięli do niewoli; liczby ofiar cywilnych źródła nie podają. Szybki upadek miasta zamknął wojskom w Pekinie drogę do morza i przyspieszył ich rozmowy z komunistami.",
+   "opisZrodla": "1) [Liu Yalou tongjun sanshi wan jiefang Tianjin (Szturm Tiencinu), Sohu Xinwen, 2010](http://news.sohu.com/20100414/n271506155.shtml); 2) [Konsul generalny w Tiencinie (Smyth) do sekretarza stanu, 14 stycznia 1949, Foreign Relations of the United States, 1949, dok. 50](https://history.state.gov/historicaldocuments/frus1949v08/d50); 3) [Mao Zedong, The Concept of Operations for the Peiping-Tientsin Campaign, w: Selected Works, t. 4 (z przypisami redakcji), Foreign Languages Press, Pekin](https://www.marxists.org/reference/archive/mao/selected-works/volume-4/mswv4_46.htm); 4) Departament Stanu USA, United States Relations with China (Biała Księga), Waszyngton, 1949, s. 322; 5) [G. J. Bjorge, Moving the Enemy: Operational Art in the Chinese PLA’s Huai Hai Campaign, Leavenworth Papers 22, Combat Studies Institute Press, Fort Leavenworth, 2003, s. 267](https://archive.org/details/DTIC_ADA468780)",
+   "opisUwagi": "Biała Księga pisze o „krótkim oblężeniu” zakończonym 15 stycznia, a China Handbook podaje 14 stycznia. Straty obu stron pochodzą z danych komunistów."
+  },
+  {
+   "id": "zw65-2-5d",
+   "typ": "znacznik",
+   "nr": "65.2.5d",
+   "nazwa": "Fu Zuoyi oddaje Pekin bez walki",
+   "data": "21-31 stycznia 1949 r.",
+   "lat": 39.907,
+   "lng": 116.397,
+   "symbol": "kapitulacja",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Republika Chińska"
+   ],
+   "opis": "Między 21 a 31 stycznia 1949 r. gen. Fu Zuoyi oddał komunistom Pekin (wówczas Beiping) bez szturmu. W otoczonym mieście żyło ponad milion ludzi i stało ponad 200 tys. żołnierzy Republiki Chińskiej. Gen. Fu od listopada szukał porozumienia, a w tajnych kontaktach pomagała jego córka Fu Dongju, członkini partii komunistycznej, oraz profesor Zhang Dongsun. Po stratach na zachodzie i upadku Tiencinu wysłał na rozmowy zastępcę, gen. Deng Baoshana, który negocjował z dowództwem Lin Biao. Ogłoszona 22 stycznia ugoda zawierała 13 punktów i wprowadzała od godziny 10 zawieszenie broni. Wojska miały wyjść za mury, zachowując nazwy i dowódców, a po około miesiącu przejść reorganizację. Zapewniano ochronę banków, szkół, konsulatów i zabytków, a wspólny urząd obu stron miał przejąć administrację. 31 stycznia oddziały komunistów weszły do miasta. Gen. Fu przestał figurować wśród „zbrodniarzy wojennych” i został później ministrem gospodarki wodnej, a historycy na Tajwanie oceniają jego krok jako zdradę. Mao Zedong uznał „sposób pekiński” za wzór przejmowania innych garnizonów, a badaczka Dai Qing uważa pokojowe rozmowy za zręczną grę na czas.",
+   "opisZrodla": "1) [Konsul generalny w Pekinie (Clubb) do sekretarza stanu, 22 stycznia 1949, Foreign Relations of the United States, 1949, dok. 89](https://history.state.gov/historicaldocuments/frus1949v08/d89); 2) [Dai Qing, 1948: How Peaceful was the Liberation of Beiping?, Australian National University, 2007](https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/07af23da-48d6-4921-a64c-381450faf456/content); 3) [Beiping heping jiefang (Pokojowe przejęcie Pekinu 1949), Chronicles of Modern China](https://www.cmcarchive.org/zh/events/peaceful-liberation-of-beiping-1949); 4) [G. J. Bjorge, Moving the Enemy: Operational Art in the Chinese PLA’s Huai Hai Campaign, Leavenworth Papers 22, Combat Studies Institute Press, Fort Leavenworth, 2003, s. 267](https://archive.org/details/DTIC_ADA468780)",
+   "opisUwagi": "Datę porozumienia podaje się różnie: 19, 21 lub 22 stycznia. Garnizon: około 200 tys. (Bjorge, Dai Qing) lub ponad 200 tys. (wydanie pism Mao)."
+  },
+  {
+   "id": "zw65-2-7",
+   "typ": "ruch",
+   "nr": "65.2.7",
+   "nazwa": "Złoto i skarby Muzeum Pałacowego → Tajwan",
+   "data": "grudzień 1948 r. - maj 1949 r.",
+   "pkt": [
+    [
+     32.062,
+     118.778
+    ],
+    [
+     31.222,
+     121.458
+    ],
+    [
+     25.131,
+     121.741
+    ],
+    [
+     24.147,
+     120.684
+    ]
+   ],
+   "kolor": "#aab6ff",
+   "rodzajRuchu": "ewakuacja-morska",
+   "grubosc": 5,
+   "panstwa": [
+    "Republika Chińska"
+   ],
+   "opis": "Od grudnia 1948 r. do maja 1949 r. rząd Republiki Chińskiej wywoził z Szanghaju i Nankinu na Tajwan państwowe złoto oraz zbiory Muzeum Pałacowego. Po klęsce w Mandżurii i w czasie walk pod Xuzhou prezydent Czang Kaj-szek chciał uchronić rezerwy przed komunistami i przygotować zaplecze na wyspie. Złotem zajął się prezes banku centralnego Yu Hongjun, a zabytkami wiceminister oświaty Hang Liwu. W nocy z 1 na 2 grudnia statek celny „Haixing” zabrał z szanghajskiego nabrzeża 774 skrzynie, ponad 2 mln taeli złota. Kolejna partia, około 570 tys. taeli, odpłynęła w styczniu i przez Xiamen trafiła do Tajpej, a dalsze przewoziły także samoloty. Zabytki, przechowywane w Nankinie od czasu ewakuacji sprzed wojny z Japonią, popłynęły trzema rejsami między 22 grudnia a 22 lutego do portu Keelung. Pierwszy nocny załadunek złota opisała szanghajska prasa, co podsyciło nieufność do waluty, a w tłumie przed bankami zginęło 7 osób. Tuż przed upadkiem Szanghaju wojsko odebrało bankowi jeszcze 192 tys. taeli. Na wyspę dotarły 2972 skrzynie ze zbiorów Muzeum Pałacowego oraz, według szacunku badacza Wu Xingyonga, około 4 mln taeli złota. Kruszec opłacał głównie wydatki wojska, a zabytki stały się podstawą Narodowego Muzeum Pałacowego w Tajpej.",
+   "opisZrodla": "1) [Muzeum Pałacowe w Pekinie, Wenwu yun Tai (Przewóz zabytków na Tajwan)](https://www.dpm.org.cn/topic/move_south/transport_taiwan.html); 2) [Wu Xingyong, o przewozie złota na Tajwan, Drugie Archiwum Historyczne Chin, 2018](https://www.shac.net.cn/mgcq/mgmr/201812/t20181218_4069.html); 3) [1948 nian 12 yue, 200 duo wan liang huangjin bei mimi yun wang Taiwan (Tajny przewóz złota na Tajwan), „Beijing Ribao”/CCTV, 2025](https://news.bjd.com.cn/2025/08/05/11260026.shtml); 4) [Wenwu qian Tai (Zabytki przenoszone na Tajwan), „Zhonghua Yichan” 4/2023](http://www.dili360.com/ch/article/p64489c33d2f3403.htm)",
+   "opisUwagi": "Wu Xingyong szacuje złoto na około 4 mln taeli, ale całość z kruszcem i dewizami na równowartość 7 mln. Transportów po maju 1949 r. otwarte źródła nie opisują."
+  },
+  {
+   "id": "zw65-2-6",
+   "typ": "znacznik",
+   "nr": "65.2.6",
+   "nazwa": "Czang Kaj-szek ustępuje z urzędu",
+   "data": "21 stycznia 1949 r.",
+   "lat": 32.062,
+   "lng": 118.778,
+   "symbol": "zmiana-rzadu",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Republika Chińska"
+   ],
+   "opis": "21 stycznia 1949 r. w Nankinie prezydent Czang Kaj-szek ogłosił, że ustępuje z urzędu. Klęski w Mandżurii i pod Xuzhou podważyły jego pozycję, a część generałów, z Bai Chongxim na czele, domagała się rozmów z komunistami. W orędziu noworocznym Czang dopuścił pokój z nimi i zapewnił, że nie dba o własne stanowisko. Mao Zedong odpowiedział 14 stycznia ośmioma warunkami, a Stany Zjednoczone, Wielka Brytania, Francja i ZSRR odmówiły pośrednictwa. W oświadczeniu prezydent napisał, że odchodzi, by przerwać walki i ulżyć cierpieniom ludności. Powołał się na artykuł 49 konstytucji i przekazał obowiązki wiceprezydentowi Li Zongrenowi, który został pełniącym obowiązki prezydenta. O 16.00 rząd ogłosił, że Czang opuścił Nankin i jedzie do rodzinnej okolicy Fenghua w prowincji Zhejiang. Amerykańskiemu gen. Davidowi Barrowi powiedział wcześniej, że wycofuje się po raz trzeci i spodziewa się powrotu. Mimo odejścia nadal wydawał polecenia wojsku, co ambasador John Leighton Stuart uznał za osłabianie obrony Jangcy. Republika Chińska miała odtąd dwa ośrodki władzy, a rozmowy z komunistami przejął Li, który nie kontrolował większości armii ani finansów.",
+   "opisZrodla": "1) J. Polit, Chiny 1946-1949, Bellona, 2010, s. 276-280; 2) Departament Stanu USA, United States Relations with China (Biała Księga), Waszyngton, 1949, s. 288-296; 3) [China Handbook 1950 (redakcja rządowa Republiki Chińskiej), Rockport Press, Nowy Jork, 1950, s. 132, 276-277](https://archive.org/details/chinahandbook19500chin); 4) [Ambasador w Chinach (Stuart) do sekretarza stanu, 21 stycznia 1949, Foreign Relations of the United States, 1949, dok. 80](https://history.state.gov/historicaldocuments/frus1949v08/d80); 5) [1948 nian 12 yue, 200 duo wan liang huangjin bei mimi yun wang Taiwan (Tajny przewóz złota na Tajwan), „Beijing Ribao”/CCTV, 2025](https://news.bjd.com.cn/2025/08/05/11260026.shtml)"
+  },
+  {
+   "id": "zw65-2-8",
+   "typ": "znacznik",
+   "nr": "65.2.8",
+   "nazwa": "Zatonięcie parowca „Taiping”",
+   "data": "27 stycznia 1949 r.",
+   "lat": 30.4,
+   "lng": 122.4,
+   "symbol": "zatopienie",
+   "kolor": "#40c4ff",
+   "panstwa": [
+    "Republika Chińska"
+   ],
+   "opis": "Późnym wieczorem 27 stycznia 1949 r. koło wysp Zhoushan zatonął parowiec „Taiping”, płynący z Szanghaju do Keelung na Tajwanie. Był to ostatni rejs przed chińskim Nowym Rokiem, więc na statek wsiadło wielu ludzi uciekających przed wojną. Sprzedano 508 biletów, ale na pokładzie znalazło się od około tysiąca do 1500 osób oraz ciężki ładunek, w tym około 600 ton stali i dokumenty urzędowe. „Taiping” odpłynął o 16.17 i z powodu przepisów wojennych płynął bez świateł. Około 23.25 zderzył się z mniejszym frachtowcem „Jianyuan”, wiozącym węgiel i drewno. Frachtowiec poszedł na dno niemal od razu, a parowiec mniej więcej godzinę później. Rano 34 osoby podjął z morza australijski niszczyciel HMAS „Warramunga”, a kilkanaście innych uratowali miejscowi rybacy. Zginęły 932 osoby według danych podawanych w Keelung, a według innych szacunków ponad 1500 osób. Przyczyn upatrywano w przeładowaniu, żegludze bez świateł i błędach załóg; armator po roszczeniach rodzin upadł. W Keelung stanął pomnik ofiar, a katastrofa należy do symboli ucieczki na Tajwan, która objęła wtedy setki tysięcy ludzi.",
+   "opisZrodla": "1) [Taiping lun linan lüke jinianbei (Pomnik ofiar statku „Taiping”), Urząd Miasta Keelung](https://klgreat.klcg.gov.tw/History_Content.aspx?n=8106&s=8864); 2) [Wang Hsiao-wen, Historic sea tragedy revisited, „Taipei Times”, 2005](https://www.taipeitimes.com/News/taiwan/archives/2005/01/27/2003221111); 3) [C. Xie, J. Liu, P. Theodosiou, Old men in tears, SBS (Australia), 2021](https://www.sbs.com.au/chinese/english/audio/old-men-in-tears-how-a-son-incredibly-tracked-down-his-father-s-australian-rescuers-from-1949-disaster); 4) [J. Ross, E. M. Smith, „China’s Titanic” (1949), Formosa Files, S5-E11](https://www.formosafiles.com/s5-e11-chinas-titanic-1949-the-cruise-that-ended-in-cremation-1994/)",
+   "opisUwagi": "Liczba ofiar: 932 (Keelung), prawie 1000 lub ponad 1500 (prasa); ocalonych: od 37 do około 50. Miejsce zderzenia, okolice wyspy Baijie, zaznaczono w przybliżeniu."
+  }
+ ],
+ "kroki": [
+  {
+   "typ": "kamera",
+   "srodek": [
+    36.6,
+    116.9
+   ],
+   "zoom": 5.9,
+   "lot": 0,
+   "kalendarz": false
+  },
+  {
+   "typ": "plansza",
+   "styl": "czolowka",
+   "autor": "Zimna wojna · Chiny · rozdział 18",
+   "tytul": "Przełom i trzy wielkie kampanie",
+   "podtytul": "",
+   "tekst": "W cztery miesiące rząd traci Mandżurię, środkowe Chiny i Pekin. Wojna jest rozstrzygnięta.",
+   "rozdzial": "Wstęp",
+   "kalendarz": false,
+   "wazna": true,
+   "en": {
+    "autor": "Cold War · China · chapter 18",
+    "tytul": "The Turning Point and the Three Great Campaigns",
+    "podtytul": "",
+    "tekst": "In four months the government loses Manchuria, central China and Beijing. The war is decided.",
+    "rozdzial": "Introduction"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "niemcy-strefa-zsrr-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "niemcy-strefa-gb-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "niemcy-strefa-fr-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "berlin-sektor-us-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "berlin-sektor-gb-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "berlin-sektor-fr-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "austria-strefa-zsrr-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "austria-strefa-us-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "austria-strefa-gb-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "austria-strefa-fr-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "wieden-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "japonia-okupacja-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "riukiu-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "korea-zsrr-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "korea-us-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "saara-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "wtt-strefa-a-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "wtt-strefa-b-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "nieuznane-tybet-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "nieuznane-turkiestan-wschodni-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "libia-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "fezzan-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "erytrea-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "somali-wloskie-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-775-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-780-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-681-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-6812-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-521-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-694-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-696-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-kuwejt-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-665-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-625-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-352-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-338-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-475-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-472-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-452-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-462-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-451-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-420-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-31-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-51-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-52-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-53-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-80-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-110-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "jp-kraj-kwantuński-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "pt-404-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "pt-402-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "pt-makau-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "pt-indie-portugalskie-goa--1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "es-602-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "es-610-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "us-6-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "us-strefa-kanału-panamskiego-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "su-712-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "fa-615-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "fa-616-1947",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Komuniści przechodzą do ofensywy",
+   "podtytul": "lipiec 1947 – sierpień 1948",
+   "tekst": "Komuniści przenoszą walkę na tyły rządu. Pieniądz traci wartość z dnia na dzień.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "natarcie",
+   "en": {
+    "tytul": "The communists go over to the offensive",
+    "podtytul": "July 1947 – August 1948",
+    "tekst": "The communists carry the fight into the government's rear. Money loses its value from day to day."
+   }
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    35.5,
+    115.1
+   ],
+   "zoom": 6.3,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-1-6",
+   "tekst": "Aktywiści zwołują zebrania przeciw właścicielom ziemi. Część oskarżonych ginie, liczby ofiar nie ustalono.",
+   "kalendarz": false,
+   "zoom": 6.3,
+   "odglosy": "tlum",
+   "en": {
+    "tytul": "Violence during land reform in the countryside",
+    "tekst": "Activists call meetings against landowners. Some of the accused are killed; the number of victims is not known."
+   },
+   "muzyka": "zalobna"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-1-1",
+   "tekst": "Amerykańska piechota morska opuszcza Pekin i Tiencin. W Chinach zostaje jej załoga w Qingdao.",
+   "kalendarz": "kwiecień – 21 czerwca 1947",
+   "kamera": true,
+   "zoom": 4.4,
+   "zeton": "okret",
+   "daty": [
+    {
+     "data": "21 czerwca 1947",
+     "miejsce": "Tiencin",
+     "gdzie": [
+      39.142,
+      117.177
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "Most of the US Marines → leave northern China",
+    "tekst": "The US Marines leave Beijing and Tianjin. Their garrison in Qingdao stays in China.",
+    "daty": [
+     {
+      "miejsce": "Tianjin"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-1-2",
+   "tekst": "Armia Liu Bochenga przekracza Żółtą Rzekę i maszeruje w góry Dabie, na tyły wojsk rządowych.",
+   "kalendarz": "30 czerwca – 27 sierpnia 1947",
+   "kamera": "sledz",
+   "zoom": 7,
+   "wazna": true,
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "8 lipca 1947",
+     "miejsce": "Yuncheng",
+     "gdzie": [
+      35.598,
+      115.935
+     ]
+    },
+    {
+     "data": "28 lipca 1947",
+     "miejsce": "Yangshanji pod Juye",
+     "gdzie": [
+      35.387,
+      116.072
+     ]
+    },
+    {
+     "data": "27 sierpnia 1947",
+     "miejsce": "rzeka Huai pod Xi Xian",
+     "gdzie": [
+      32.348,
+      114.745
+     ]
+    }
+   ],
+   "portret": "media/portret-os-liu-bocheng.jpg",
+   "portretPodpis": "Liu Bocheng, gen., dowódca armii polowej komunistów (zdjęcie późniejsze, 1955 r.)",
+   "portretZrodlo": "《 解放军画报 》 记者 柳成行 · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Liu_Bocheng.jpg",
+   "en": {
+    "tytul": "Liu Bocheng and Deng Xiaoping's army → across the Yellow River into the Dabie Mountains",
+    "tekst": "Liu Bocheng's army crosses the Yellow River and marches into the Dabie Mountains, behind the government troops.",
+    "daty": [
+     {
+      "miejsce": "Yuncheng"
+     },
+     {
+      "miejsce": "Yangshanji near Juye"
+     },
+     {
+      "miejsce": "the Huai river near Xi County"
+     }
+    ],
+    "portretPodpis": "Liu Bocheng, general, commander of a Communist field army (later photograph, 1955)"
+   },
+   "rzeki": [
+    "Huang He"
+   ],
+   "odglosy": "front"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-1-3",
+   "tekst": "Rząd w Nankinie ogłasza powszechną mobilizację. Komunistów uznaje za jawnych buntowników.",
+   "kalendarz": "4–18 lipca 1947",
+   "zoom": 5.9,
+   "en": {
+    "tytul": "The government orders general mobilisation against the “rebels”",
+    "tekst": "The government in Nanjing orders general mobilisation. It declares the communists to be open rebels."
+   },
+   "kamera": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-1-4",
+   "tekst": "Gen. Wedemeyer bada sytuację w Chinach. Żąda od rządu reform, a Waszyngton utajnia jego raport.",
+   "kalendarz": "22 lipca – 24 sierpnia 1947",
+   "zoom": 5.9,
+   "portret": "media/portret-os-albert-wedemeyer.jpg",
+   "portretPodpis": "Albert Wedemeyer, gen., szef misji amerykańskiej",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Albert_Coady_Wedemeyer.gif",
+   "en": {
+    "tytul": "Gen. Wedemeyer's mission",
+    "tekst": "Gen. Wedemeyer examines the situation in China. He demands reforms, and Washington keeps his report secret.",
+    "portretPodpis": "Albert Wedemeyer, general, head of the American mission"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-1-5",
+   "tekst": "Wojska Chen Genga przekraczają Żółtą Rzekę i przecinają linię kolejową Longhai w zachodnim Henanie.",
+   "kalendarz": "22 sierpnia – listopad 1947",
+   "kamera": true,
+   "zoom": 9,
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "17 września 1947",
+     "miejsce": "Shanxian (dziś Sanmenxia)",
+     "gdzie": [
+      34.781,
+      111.193
+     ]
+    }
+   ],
+   "portret": "media/portret-os-chen-geng.jpg",
+   "portretPodpis": "Chen Geng, gen., dowódca zgrupowania komunistów",
+   "portretZrodlo": "已处于公有领域 · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Chengeng.jpg",
+   "en": {
+    "tytul": "Chen Geng's army → western Henan",
+    "tekst": "Chen Geng's troops cross the Yellow River and cut the Longhai railway in western Henan.",
+    "daty": [
+     {
+      "miejsce": "Shanxian (now Sanmenxia)"
+     }
+    ],
+    "portretPodpis": "Chen Geng, general, commander of a Communist group"
+   },
+   "efekt": "pociag"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-1-7",
+   "tekst": "Armia Lin Biao zrywa linie kolejowe w Mandżurii. Rządowe garnizony tracą łączność.",
+   "kalendarz": "15 września – 13 listopada 1947",
+   "kamera": true,
+   "zoom": 6.4,
+   "ostrzal": "artyleria",
+   "portret": "media/portret-os-chen-cheng.jpg",
+   "portretPodpis": "Chen Cheng, gen., dowódca wojsk rządowych w Mandżurii",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Chen_Cheng.jpg",
+   "en": {
+    "tytul": "The autumn offensive in Manchuria",
+    "tekst": "Lin Biao's army tears up railways in Manchuria. The government garrisons lose contact with one another.",
+    "portretPodpis": "Chen Cheng, general, commander of government troops in Manchuria"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-1-8",
+   "tekst": "Komuniści ogłaszają prawo agrarne: ziemia obszarników ma trafić po równo do mieszkańców wsi.",
+   "kalendarz": "10 października 1947",
+   "kamera": true,
+   "zoom": 5.1,
+   "en": {
+    "tytul": "The communists' land law",
+    "tekst": "The communists issue a land law: the landlords' land is to be divided equally among the villagers."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-1-20",
+   "tekst": "Rząd delegalizuje Ligę Demokratyczną, która chciała pośredniczyć między stronami.",
+   "kalendarz": "27 października – 6 listopada 1947",
+   "kamera": true,
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The Democratic League is outlawed",
+    "tekst": "The government outlaws the Democratic League, which wanted to mediate between the sides."
+   },
+   "odglosy": "front"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-1-9",
+   "tekst": "Komuniści zdobywają Shijiazhuang po walkach ulicznych i łączą swoje bazy na północy.",
+   "kalendarz": "5–12 listopada 1947",
+   "kamera": true,
+   "zoom": 6.4,
+   "wazna": true,
+   "portret": "media/portret-os-zhu-de.jpg",
+   "portretPodpis": "Zhu De, naczelny dowódca wojsk komunistów",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Zhu_De,_Commander_of_PLA.jpg",
+   "en": {
+    "tytul": "The capture of Shijiazhuang",
+    "tekst": "After street fighting the communists capture Shijiazhuang and join up their bases in the north.",
+    "portretPodpis": "Zhu De, commander-in-chief of the Communist forces"
+   },
+   "efekt": "ostrzal"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-1-10",
+   "tekst": "Zimowa ofensywa Lin Biao zdobywa Siping. Wojska rządowe zostają odcięte w kilku miastach Mandżurii.",
+   "kalendarz": "15 grudnia 1947 – 15 marca 1948",
+   "kamera": true,
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The winter offensive in Manchuria",
+    "tekst": "Lin Biao's winter offensive captures Siping. Government troops are cut off in a few Manchurian cities.",
+    "licznik": {
+     "przed": "about",
+     "opis": "soldiers under Lin Biao"
+    }
+   },
+   "snieg": true,
+   "odglosy": "wiatr",
+   "licznik": {
+    "przed": "ok.",
+    "do": 420000,
+    "opis": "żołnierzy Lin Biao"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-1-11",
+   "tekst": "Komuniści otaczają Yichuan i niszczą 29. Armię, która idzie miastu na odsiecz.",
+   "kalendarz": "24 lutego – 3 marca 1948",
+   "kamera": true,
+   "zoom": 6.4,
+   "portret": "media/portret-os-peng-dehuai.jpg",
+   "portretPodpis": "Peng Dehuai, gen., dowódca Północno-Zachodniej Armii Polowej",
+   "portretZrodlo": "《 新华社 》记者 郑景康 · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:General_Peng_Dehuai.jpg",
+   "en": {
+    "tytul": "The Battle of Yichuan",
+    "tekst": "The communists surround Yichuan and destroy the 29th Army, which is marching to its relief.",
+    "portretPodpis": "Peng Dehuai, general, commander of the Northwest Field Army"
+   },
+   "okrazenie": {
+    "promien": 15
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-1-12",
+   "tekst": "Po 72 dniach oblężenia komuniści wysadzają tunelami mur i zajmują Linfen.",
+   "kalendarz": "7 marca – 17 maja 1948",
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The siege of Linfen",
+    "tekst": "After a 72-day siege the communists blow up the wall from tunnels and take Linfen."
+   },
+   "snieg": false,
+   "efekt": "wybuch",
+   "okrazenie": {
+    "promien": 60
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-1-13",
+   "tekst": "Komuniści zdobywają Luoyang, tracą miasto po kilku dniach i wracają na stałe 5 kwietnia.",
+   "kalendarz": "11 marca – 5 kwietnia 1948",
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The capture of Luoyang",
+    "tekst": "The communists capture Luoyang, lose it after a few days and return for good on 5 April."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-1-19",
+   "tekst": "Komuniści po wysadzeniu muru zdobywają Weixian. Odsiecz z Jinanu i Qingdao nie dociera.",
+   "kalendarz": "2–27 kwietnia 1948",
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The capture of Weixian",
+    "tekst": "After blowing up the wall the communists capture Weixian. Relief from Jinan and Qingdao does not get through."
+   },
+   "odglosy": "front"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-1-14",
+   "tekst": "Kongres przyznaje Chinom do 338 mln dolarów pomocy i 125 mln, które można wydać na broń.",
+   "kalendarz": "3 kwietnia 1948",
+   "kamera": true,
+   "zoom": 5,
+   "en": {
+    "tytul": "The American China Aid Act",
+    "tekst": "Congress grants China up to 338 million dollars in aid and 125 million that can be spent on weapons."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-1-15",
+   "tekst": "Zgromadzenie wybiera Czang Kaj-szeka na prezydenta. Wiceprezydentem zostaje jego rywal Li Zongren.",
+   "kalendarz": "19 kwietnia – 20 maja 1948",
+   "kamera": true,
+   "zoom": 5,
+   "portret": "media/portret-os-czang-kaj-szek.jpg",
+   "portretPodpis": "Czang Kaj-szek, prezydent Republiki Chińskiej",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Chiang_Kai-shek%EF%BC%88%E8%94%A3%E4%B8%AD%E6%AD%A3%EF%BC%89.jpg",
+   "en": {
+    "tytul": "Chiang Kai-shek becomes president",
+    "tekst": "The assembly elects Chiang Kai-shek president. His rival Li Zongren becomes vice-president.",
+    "portretPodpis": "Chiang Kai-shek, president of the Republic of China"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-1-16",
+   "tekst": "Wojska rządowe opuszczają Yan’an. Komuniści wracają tam bez szturmu po 13 miesiącach.",
+   "kalendarz": "21–22 kwietnia 1948",
+   "kamera": true,
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The communists regain Yan'an",
+    "tekst": "Government troops leave Yan'an. The communists return there without a fight after 13 months."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-1-18",
+   "tekst": "Worek ryżu drożeje w Szanghaju od czerwca do sierpnia 1948 r. z 6,7 mln do 63 mln yuanów.",
+   "kalendarz": false,
+   "kamera": true,
+   "zoom": 5.5,
+   "en": {
+    "tytul": "Hyperinflation",
+    "tekst": "From June to August 1948 the price of a sack of rice in Shanghai rises from 6.7 million to 63 million yuan."
+   }
+  },
+  {
+   "typ": "pytanie",
+   "pytanie": "Ceny rosną co godzinę. Co robią ludzie z wypłatą?",
+   "odpowiedzi": [
+    "Odkładają ją do banku",
+    "Oddają rządowi",
+    "Od razu kupują ryż i towary"
+   ],
+   "poprawna": 2,
+   "wyjasnienie": "Pieniądz traci wartość, zanim się go wyda. Rząd traci zaufanie miast.",
+   "kalendarz": false,
+   "en": {
+    "pytanie": "Prices rise every hour. What do people do with their pay?",
+    "odpowiedzi": [
+     "They put it in the bank",
+     "They give it to the government",
+     "They buy rice and goods at once"
+    ],
+    "wyjasnienie": "Money loses value before it can be spent. The government loses the trust of the cities."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-1-17",
+   "tekst": "Komuniści na trzy dni zajmują Kaifeng, a potem okrążają zgrupowanie Ou Shouniana.",
+   "kalendarz": "17 czerwca – 6 lipca 1948",
+   "zoom": 6.4,
+   "ostrzal": "artyleria",
+   "en": {
+    "tytul": "The Battle of Kaifeng and Suiqi",
+    "tekst": "The communists hold Kaifeng for three days, then surround Ou Shounian's force."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-1-18a",
+   "tekst": "Rząd wprowadza złotego yuana i każe oddać złoto oraz dewizy. Oszczędności wkrótce przepadają.",
+   "kalendarz": "19 sierpnia – 1 listopada 1948",
+   "zoom": 5.5,
+   "en": {
+    "tytul": "The gold yuan and the forced exchange of savings",
+    "tekst": "The government introduces the gold yuan and orders people to hand in gold and foreign currency. The savings are soon lost."
+   }
+  },
+  {
+   "typ": "wyczysc",
+   "zostawObszary": true
+  },
+  {
+   "typ": "rok",
+   "rok": 1948,
+   "tlo": 1948
+  },
+  {
+   "typ": "obiekt",
+   "id": "nieuznane-tybet-1948",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "nieuznane-turkiestan-wschodni-1948",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "jp-kraj-kwantuński-1948",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "pt-makau-1948",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "su-712-1948",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "gb-hongkong-1948",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "su-731-1948",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Trzy kampanie",
+   "podtytul": "wrzesień 1948 – styczeń 1949",
+   "tekst": "Trzy bitwy, miliony żołnierzy i chłopi z taczkami.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "epicka",
+   "en": {
+    "tytul": "Three campaigns",
+    "podtytul": "September 1948 – January 1949",
+    "tekst": "Three battles, millions of soldiers and peasants with wheelbarrows."
+   }
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    36.9,
+    119.4
+   ],
+   "zoom": 5.8,
+   "lot": 2.2
+  },
+  {
+   "typ": "porownanie",
+   "zrodlo": "reczne",
+   "tytul": "Bitwa o Mandżurię",
+   "podtytul": "wrzesień – listopad 1948 r.",
+   "strony": [
+    {
+     "nazwa": "Kuomintang",
+     "kolor": "#4a90e2"
+    },
+    {
+     "nazwa": "Komuniści",
+     "kolor": "#e5534b"
+    }
+   ],
+   "wiersze": [
+    {
+     "nazwa": "Żołnierze",
+     "a": "580 000",
+     "b": "700 000",
+     "jednostka": ""
+    },
+    {
+     "nazwa": "Straty",
+     "a": "472 000",
+     "b": "69 000",
+     "jednostka": ""
+    }
+   ],
+   "zrodloOpis": "Wikipedia, „Liaoshen campaign”",
+   "czas": 10,
+   "kalendarz": false,
+   "en": {
+    "tytul": "The battle for Manchuria",
+    "strony": [
+     {
+      "nazwa": "Kuomintang"
+     },
+     {
+      "nazwa": "Communists"
+     }
+    ],
+    "wiersze": [
+     {
+      "nazwa": "Soldiers"
+     },
+     {
+      "nazwa": "Losses"
+     }
+    ],
+    "zrodloOpis": "Wikipedia, “Liaoshen campaign”",
+    "podtytul": "September – November 1948"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-2-1",
+   "tekst": "Lin Biao uderza na Jinzhou i odcina Mandżurię. Garnizony Republiki Chińskiej padają jeden po drugim.",
+   "kalendarz": "12 września – 2 listopada 1948",
+   "zoom": 6.4,
+   "wazna": true,
+   "portret": "media/portret-os-lin-biao.jpg",
+   "portretPodpis": "Lin Biao, gen., dowódca Północno-Wschodniej Armii Polowej",
+   "portretZrodlo": "《 解放军画报 》 记者 柳成行 · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Lin_Biao.jpg",
+   "en": {
+    "tytul": "The Liaoshen Campaign",
+    "tekst": "Lin Biao strikes at Jinzhou and cuts off Manchuria. The Republic of China's garrisons fall one after another.",
+    "portretPodpis": "Lin Biao, general, commander of the Northeast Field Army"
+   },
+   "odglosy": "front"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Final_Attack_on_Jinzhou.jpg?width=1280",
+   "tytul": "Szturm murów Jinzhou",
+   "podpis": "Żołnierze Armii Ludowo-Wyzwoleńczej, 1948 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Final_Attack_on_Jinzhou.jpg",
+   "en": {
+    "tytul": "The storming of Jinzhou's walls",
+    "podpis": "Soldiers of the People's Liberation Army, 1948."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-2-1c",
+   "tekst": "Blokada trwa prawie pięć miesięcy. Cywile giną z głodu między liniami obu armii.",
+   "kalendarz": "maj 1948",
+   "zoom": 6.4,
+   "wazna": true,
+   "en": {
+    "tytul": "The siege, starvation and surrender of Changchun",
+    "tekst": "The blockade lasts almost five months. Civilians starve to death between the lines of the two armies.",
+    "notatka": "A hard topic: hunger as a weapon. Ask who is responsible for the deaths of civilians."
+   },
+   "muzyka": "zalobna",
+   "okrazenie": {
+    "promien": 15
+   },
+   "notatka": "Trudny temat: głód jako broń. Zapytaj, kto odpowiada za śmierć cywilów."
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-2-1b",
+   "tekst": "Komuniści szturmują mury Jinzhou we mgle. Miasto pada nazajutrz, a gen. Fan Hanjie trafia do niewoli.",
+   "kalendarz": "9–15 października 1948",
+   "zoom": 6.4,
+   "portret": "media/portret-os-fan-hanjie.jpg",
+   "portretPodpis": "Fan Hanjie, gen., dowódca obrony Jinzhou",
+   "portretZrodlo": "Family photograph taken at a private studio · Wikimedia Commons, CC BY-SA 3.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:General_Fan_Hanjie.jpg",
+   "en": {
+    "tytul": "The capture of Jinzhou",
+    "tekst": "The communists storm the walls of Jinzhou in fog. The city falls the next day, and Gen. Fan Hanjie is captured.",
+    "portretPodpis": "Fan Hanjie, general, commander of the defence of Jinzhou"
+   },
+   "efekt": "ostrzal"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-2-1a",
+   "tekst": "Sześć dni ataków z morza, lądu i powietrza. Komuniści nie przepuszczają odsieczy do Jinzhou.",
+   "kalendarz": "10–15 października 1948",
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The defence of Tashan",
+    "tekst": "Six days of attacks from sea, land and air. The communists do not let the relief force through to Jinzhou."
+   },
+   "muzyka": "bitwa",
+   "odglosy": "morze"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-2-1d",
+   "tekst": "Zgrupowanie gen. Liao grzęźnie pod Heishanem. W dwa dni komuniści rozbijają najlepsze armie Czanga.",
+   "kalendarz": "20–28 października 1948",
+   "zoom": 6.6,
+   "portret": "media/portret-os-liao-yaoxiang.jpg",
+   "portretPodpis": "Liao Yaoxiang, gen., dowódca zgrupowania rządowego",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Liao_Yao-hsiang_at_command_post.jpg",
+   "en": {
+    "tytul": "The destruction of Liao Yaoxiang's force",
+    "tekst": "Gen. Liao's force gets bogged down at Heishan. In two days the communists shatter Chiang's best armies.",
+    "portretPodpis": "Liao Yaoxiang, general, commander of the government force"
+   },
+   "okrazenie": {
+    "promien": 60
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Battle_of_Heishan.png?width=1280",
+   "tytul": "Obrona Heishanu",
+   "podpis": "Komuniści odpierają ataki wojsk rządowych, październik 1948 r.",
+   "zrodlo": "未署名 · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Battle_of_Heishan.png",
+   "en": {
+    "tytul": "The defence of Heishan",
+    "podpis": "The Communists beat off attacks by government troops, October 1948."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-2-1e",
+   "tekst": "Dowódca odlatuje, garnizon się rozpada. Komuniści zajmują Mukden niemal w jeden dzień.",
+   "kalendarz": "1–2 listopada 1948",
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The capture of Mukden",
+    "tekst": "The commander flies out and the garrison falls apart. The communists take Mukden in almost a single day."
+   },
+   "odglosy": "front"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-2-1f",
+   "tekst": "Armia Lin Biao maszeruje nocami przez Wielki Mur. Radio komunistów twierdzi, że odpoczywa.",
+   "kalendarz": "23 listopada – połowa grudnia 1948",
+   "zoom": 6.8,
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "12 grudnia 1948",
+     "miejsce": "Tangshan",
+     "gdzie": [
+      39.644,
+      118.183
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "Lin Biao's army → across the Great Wall to Beijing",
+    "tekst": "Lin Biao's army marches by night across the Great Wall. Communist radio claims that it is resting.",
+    "daty": [
+     {
+      "miejsce": "Tangshan"
+     }
+    ],
+    "licznik": {
+     "przed": "about",
+     "opis": "men in the army"
+    }
+   },
+   "licznik": {
+    "przed": "ok.",
+    "do": 700000,
+    "opis": "ludzi liczy armia"
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "biogram",
+   "tytul": "Lin Biao",
+   "lata": "1907–1971",
+   "podtytul": "dowódca wojsk komunistycznych w Mandżurii",
+   "tekst": "Kierował kampaniami liaoszeńską i pingtińską i zajął Pekin. W 1955 r. został marszałkiem. Zginął w katastrofie samolotu w Mongolii.",
+   "plik": "media/portret-os-lin-biao.jpg",
+   "zrodlo": "《 解放军画报 》 记者 柳成行 · Wikimedia Commons, domena publiczna",
+   "kalendarz": false,
+   "en": {
+    "tytul": "Lin Biao",
+    "lata": "1907–1971",
+    "podtytul": "commander of the communist forces in Manchuria",
+    "tekst": "He led the Liaoshen and Pingjin campaigns and took Beijing. In 1955 he became a marshal. He died in a plane crash in Mongolia."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-2-2",
+   "tekst": "Część obrońców zmienia stronę, lotnisko jest pod ostrzałem. Po ośmiu dniach Jinan pada.",
+   "kalendarz": "16–24 września 1948",
+   "zoom": 6.4,
+   "wazna": true,
+   "en": {
+    "tytul": "The Battle of Jinan",
+    "tekst": "Some of the defenders change sides, and the airfield is under fire. After eight days Jinan falls."
+   },
+   "efekt": "samoloty"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-2-3",
+   "tekst": "Garnizon ucieka ku Żółtej Rzece. Komuniści wchodzą do Zhengzhou niemal bez oporu.",
+   "kalendarz": "22 października 1948",
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The communists take Zhengzhou",
+    "tekst": "The garrison flees towards the Yellow River. The communists enter Zhengzhou almost without resistance."
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Dowódcy",
+   "podtytul": "listopad 1948 – styczeń 1949 r.",
+   "kolumny": [
+    {
+     "nazwa": "Republika Chińska",
+     "flaga": "cn_roc",
+     "wiersze": [
+      "Dowódca grupy armii | Liu Zhi",
+      "Zastępca | Du Yuming",
+      "7. Armia | Huang Baitao",
+      "12. Armia | Huang Wei",
+      "13. Armia | Li Mi",
+      "2. Armia | Qiu Qingquan"
+     ]
+    },
+    {
+     "nazwa": "Komuniści",
+     "flaga": "",
+     "wiersze": [
+      "Armia Środkowych Równin | Liu Bocheng",
+      "Komisarz | Deng Xiaoping",
+      "Armia Wschodnich Chin | Su Yu",
+      "Mandżuria i Pekin | Lin Biao"
+     ]
+    }
+   ],
+   "zrodlo": "Wikipedia, składy dowództw w hasłach o bitwach i armiach",
+   "kalendarz": false,
+   "wazna": true,
+   "en": {
+    "tytul": "Commanders",
+    "podtytul": "November 1948 – January 1949",
+    "zrodlo": "Wikipedia, commanders listed in the articles on the battles and armies",
+    "kolumny": [
+     {
+      "nazwa": "Republic of China",
+      "wiersze": [
+       "Army group commander | Liu Zhi",
+       "Deputy | Du Yuming",
+       "7th Army | Huang Baitao",
+       "12th Army | Huang Wei",
+       "13th Army | Li Mi",
+       "2nd Army | Qiu Qingquan"
+      ]
+     },
+     {
+      "nazwa": "The Communists",
+      "wiersze": [
+       "Central Plains Army | Liu Bocheng",
+       "Commissar | Deng Xiaoping",
+       "East China Army | Su Yu",
+       "Manchuria and Beijing | Lin Biao"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-2-4",
+   "tekst": "Ponad milion żołnierzy walczy wokół Xuzhou. Armie rządowe są okrążane jedna po drugiej.",
+   "kalendarz": "6 listopada 1948 – 10 stycznia 1949",
+   "kamera": true,
+   "zoom": 7,
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "en": {
+    "tytul": "The Huaihai Campaign",
+    "tekst": "More than a million soldiers fight around Xuzhou. The government armies are surrounded one after another.",
+    "licznik": {
+     "opis": "enemy soldiers defeated (communist figures)"
+    }
+   },
+   "muzyka": "epicka",
+   "licznik": {
+    "do": 555000,
+    "opis": "rozbitych żołnierzy przeciwnika (dane komunistów)"
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/PLAHuaihai.jpg?width=1280",
+   "tytul": "Czołg i piechota komunistów w bitwie Huaihai",
+   "podpis": "Zdjęcie z przełomu 1948 i 1949 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:PLAHuaihai.jpg",
+   "en": {
+    "tytul": "A tank and Communist infantry in the Huaihai campaign",
+    "podpis": "Photograph from the turn of 1948 and 1949."
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Nationalist_troops_during_the_Huaihai_Campaign.jpg?width=1280",
+   "tytul": "Żołnierze Kuomintangu w okopie",
+   "podpis": "Bitwa Huaihai, 1948 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Nationalist_troops_during_the_Huaihai_Campaign.jpg",
+   "en": {
+    "tytul": "Kuomintang soldiers in a trench",
+    "podpis": "The Huaihai Campaign, 1948."
+   }
+  },
+  {
+   "typ": "komentarz",
+   "autor": "Gary Bjorge",
+   "funkcja": "historyk wojskowości",
+   "tekst": "Największa i najbardziej rozstrzygająca kampania chińskiej wojny domowej.",
+   "zrodlo": "za: Wikipedia, „Huaihai campaign”; tłumaczenie własne",
+   "kalendarz": false,
+   "en": {
+    "autor": "Gary Bjorge",
+    "funkcja": "military historian",
+    "tekst": "The largest and most decisive campaign of the Chinese civil war.",
+    "zrodlo": "quoted in Wikipedia, “Huaihai campaign”"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-2-4e",
+   "tekst": "Miliony chłopów pchają taczki z ziarnem i amunicją. Kolumny idą nocą, by uniknąć nalotów.",
+   "kalendarz": "listopad 1948 – styczeń 1949",
+   "zoom": 7.1,
+   "zeton": "ciezarowka",
+   "en": {
+    "tytul": "Peasants with wheelbarrows → supplies for the army at Xuzhou",
+    "tekst": "Millions of peasants push wheelbarrows of grain and ammunition. The columns move at night to avoid air raids.",
+    "notatka": "Compare the figures: there were several peasants carrying supplies for every soldier."
+   },
+   "notatka": "Porównaj liczby: na jednego żołnierza przypadało kilku chłopów z zaopatrzeniem."
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-2-4a",
+   "tekst": "Jeden most przez Wielki Kanał opóźnia odwrót. Pod Nianzhuangiem pierścień się zamyka.",
+   "kalendarz": "6–22 listopada 1948",
+   "zoom": 7,
+   "en": {
+    "tytul": "The destruction of the 7th Army at Nianzhuang",
+    "tekst": "A single bridge over the Grand Canal delays the retreat. At Nianzhuang the ring closes."
+   },
+   "okrazenie": {
+    "promien": 8
+   }
+  },
+  {
+   "typ": "tymczasem",
+   "tytul": "Tymczasem…",
+   "data": "6 listopada – 15 grudnia 1948",
+   "czas": 12,
+   "kalendarz": false,
+   "strony": [
+    {
+     "data": "6–22 listopada 1948",
+     "tytul": "Zagłada 7. Armii pod Nianzhuangiem",
+     "tekst": "Jeden most przez Wielki Kanał opóźnia odwrót. Pod Nianzhuangiem pierścień się zamyka.",
+     "srodek": [
+      34.3,
+      117.77
+     ],
+     "zoom": 7.6,
+     "obiekty": [
+      "zw65-2-4a"
+     ],
+     "front": "22 listopada 1948"
+    },
+    {
+     "data": "23 listopada – 15 grudnia 1948",
+     "tytul": "Armia Lin Biao → przez Wielki Mur pod Pekin",
+     "tekst": "Armia Lin Biao maszeruje nocami przez Wielki Mur. Radio komunistów twierdzi, że odpoczywa.",
+     "srodek": [
+      40.72,
+      120.04
+     ],
+     "zoom": 6.7,
+     "obiekty": [
+      "zw65-2-1f"
+     ],
+     "front": "15 grudnia 1948"
+    }
+   ],
+   "en": {
+    "tytul": "Meanwhile…",
+    "strony": [
+     {
+      "tytul": "The destruction of the 7th Army at Nianzhuang",
+      "tekst": "A single bridge over the Grand Canal delays the retreat. At Nianzhuang the ring closes."
+     },
+     {
+      "tytul": "Lin Biao's army → across the Great Wall to Beijing",
+      "tekst": "Lin Biao's army marches by night across the Great Wall. Communist radio claims that it is resting."
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-2-4b",
+   "tekst": "12. Armia szła na odsiecz, a sama wpada w kocioł. Broni się za wałem z ciężarówek.",
+   "kalendarz": "23 listopada – 15 grudnia 1948",
+   "zoom": 7,
+   "en": {
+    "tytul": "The 12th Army is surrounded at Shuangduiji",
+    "tekst": "The 12th Army was marching to the rescue and falls into a pocket itself. It defends itself behind a wall of lorries."
+   },
+   "okrazenie": {
+    "promien": 8
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-2-4c",
+   "tekst": "Ćwierć miliona żołnierzy opuszcza Xuzhou. Rozkaz zrzucony z samolotu zawraca ich w pułapkę.",
+   "kalendarz": "30 listopada – 4 grudnia 1948",
+   "kamera": true,
+   "zoom": 10,
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "1 grudnia 1948",
+     "miejsce": "Xiaoxian",
+     "gdzie": [
+      34.184,
+      116.951
+     ]
+    },
+    {
+     "data": "2 grudnia 1948",
+     "miejsce": "okolice Qinglongji",
+     "gdzie": [
+      34.08,
+      116.65
+     ]
+    }
+   ],
+   "portret": "media/portret-os-du-yuming.jpg",
+   "portretPodpis": "Du Yuming, gen., dowódca wycofujących się wojsk",
+   "portretZrodlo": "Original uploader was Derino at zh.wikipedia · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Du_Yuming.jpg",
+   "en": {
+    "tytul": "Du Yuming's force → retreat from Xuzhou",
+    "tekst": "A quarter of a million soldiers leave Xuzhou. An order dropped from an aircraft turns them back into a trap.",
+    "daty": [
+     {
+      "miejsce": "Xiaoxian"
+     },
+     {
+      "miejsce": "near Qinglongji"
+     }
+    ],
+    "portretPodpis": "Du Yuming, general, commander of the retreating troops"
+   },
+   "efekt": "samoloty"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%B7%AE%E6%B5%B7%E6%88%98%E5%BD%B9%E6%9C%9F%E9%97%B4%E6%9D%8E%E5%BC%A5%E4%B8%8E%E9%83%A8%E4%B8%8B%E4%B8%80%E8%B5%B7%E7%94%A8%E9%A4%90%E4%BB%A5%E7%A4%BA%E5%90%8C%E7%94%98%E5%85%B1%E8%8B%A6.jpg?width=1280",
+   "tytul": "Posiłek z żołnierzami",
+   "podpis": "Generał Li Mi je razem z podwładnymi, bitwa Huaihai, 1948 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:%E6%B7%AE%E6%B5%B7%E6%88%98%E5%BD%B9%E6%9C%9F%E9%97%B4%E6%9D%8E%E5%BC%A5%E4%B8%8E%E9%83%A8%E4%B8%8B%E4%B8%80%E8%B5%B7%E7%94%A8%E9%A4%90%E4%BB%A5%E7%A4%BA%E5%90%8C%E7%94%98%E5%85%B1%E8%8B%A6.jpg",
+   "en": {
+    "tytul": "A meal with the soldiers",
+    "podpis": "General Li Mi eats with his men, the Huaihai Campaign, 1948."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-2-4d",
+   "tekst": "Głód, śnieg i ostrzał. Po miesiącu okrążenia armie z Xuzhou przestają istnieć.",
+   "kalendarz": "6–10 stycznia 1949",
+   "kamera": true,
+   "zoom": 6.7,
+   "portret": "media/portret-os-su-yu.jpg",
+   "portretPodpis": "Su Yu, gen., dowódca Wschodniochińskiej Armii Polowej",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Su_Yu_1955_formal.jpg",
+   "en": {
+    "tytul": "The end of Du Yuming's force at Chenguanzhuang",
+    "tekst": "Hunger, snow and shelling. After a month of encirclement the armies from Xuzhou cease to exist.",
+    "portretPodpis": "Su Yu, general, commander of the East China Field Army"
+   },
+   "snieg": true,
+   "odglosy": "wiatr",
+   "okrazenie": {
+    "promien": 8
+   }
+  },
+  {
+   "typ": "porownanie",
+   "zrodlo": "reczne",
+   "tytul": "Bitwa Huaihai",
+   "podtytul": "listopad 1948 – styczeń 1949 r.",
+   "strony": [
+    {
+     "nazwa": "Kuomintang",
+     "kolor": "#4a90e2"
+    },
+    {
+     "nazwa": "Komuniści",
+     "kolor": "#e5534b"
+    }
+   ],
+   "wiersze": [
+    {
+     "nazwa": "Żołnierze",
+     "a": "800 000",
+     "b": "600 000",
+     "jednostka": ""
+    },
+    {
+     "nazwa": "Straty",
+     "a": "555 099",
+     "b": "134 000",
+     "jednostka": ""
+    }
+   ],
+   "zrodloOpis": "Wikipedia, „Huaihai campaign”",
+   "czas": 10,
+   "kalendarz": false,
+   "en": {
+    "tytul": "The Huaihai Campaign",
+    "strony": [
+     {
+      "nazwa": "Kuomintang"
+     },
+     {
+      "nazwa": "Communists"
+     }
+    ],
+    "wiersze": [
+     {
+      "nazwa": "Soldiers"
+     },
+     {
+      "nazwa": "Losses"
+     }
+    ],
+    "zrodloOpis": "Wikipedia, “Huaihai campaign”",
+    "podtytul": "November 1948 – January 1949"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-2-5",
+   "tekst": "Komuniści odcinają miasto od miasta i czekają. Gen. Fu Zuoyi traci drogę do morza i na zachód.",
+   "kalendarz": "29 listopada 1948 – 31 stycznia 1949",
+   "kamera": true,
+   "zoom": 6.4,
+   "wazna": true,
+   "efekt": "ostrzal",
+   "portret": "media/portret-os-fu-zuoyi.jpg",
+   "portretPodpis": "Fu Zuoyi, gen., dowódca wojsk rządowych w północnych Chinach",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Fu_Zuoyi3.jpg",
+   "en": {
+    "tytul": "The Pingjin Campaign",
+    "tekst": "The communists cut one city off from another and wait. Gen. Fu Zuoyi loses the way to the sea and to the west.",
+    "portretPodpis": "Fu Zuoyi, general, commander of government troops in northern China"
+   },
+   "snieg": true
+  },
+  {
+   "typ": "pytanie",
+   "pytanie": "Pekin jest otoczony, a w mieście są zabytki i dwa miliony ludzi. Co zrobi gen. Fu Zuoyi?",
+   "odpowiedzi": [
+    "Odda miasto bez walki",
+    "Podpali pałac",
+    "Ucieknie samolotem"
+   ],
+   "poprawna": 0,
+   "wyjasnienie": "W układzie pomaga jego córka, tajna członkini partii komunistycznej.",
+   "kalendarz": false,
+   "en": {
+    "pytanie": "Beijing is surrounded, with its monuments and two million people. What will Gen. Fu Zuoyi do?",
+    "odpowiedzi": [
+     "Hand over the city without a fight",
+     "Set fire to the palace",
+     "Escape by plane"
+    ],
+    "wyjasnienie": "His daughter, a secret member of the Communist Party, helps bring about the deal."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-2-5a",
+   "tekst": "Doborowa 35. Armia czeka na odsiecz dwa tygodnie. Szturm Xinbao’anu kończy się w jeden dzień.",
+   "kalendarz": "21–22 grudnia 1948",
+   "zoom": 6.7,
+   "en": {
+    "tytul": "The destruction of the 35th Army at Xinbao'an",
+    "tekst": "The elite 35th Army waits two weeks for relief. The assault on Xinbao'an is over in a day."
+   },
+   "okrazenie": {
+    "promien": 60
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-2-5b",
+   "tekst": "Po 32 godzinach walk Zhangjiakou pada. Gen. Sun ucieka z garstką jeźdźców.",
+   "kalendarz": "23–24 grudnia 1948",
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The capture of Zhangjiakou",
+    "tekst": "After 32 hours of fighting Zhangjiakou falls. Gen. Sun escapes with a handful of horsemen."
+   },
+   "odglosy": "front"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-2-5c",
+   "tekst": "500 dział otwiera ogień o dziesiątej rano. Po 29 godzinach garnizon Tiencinu składa broń.",
+   "kalendarz": "14–15 stycznia 1949",
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The assault on Tianjin",
+    "tekst": "500 guns open fire at ten in the morning. After 29 hours the Tianjin garrison lays down its arms."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-2-5d",
+   "tekst": "Gen. Fu Zuoyi wyprowadza wojska za mury. Komuniści wchodzą do Pekinu bez walki.",
+   "kalendarz": "21–31 stycznia 1949",
+   "zoom": 6.4,
+   "wazna": true,
+   "en": {
+    "tytul": "Fu Zuoyi hands over Beijing without a fight",
+    "tekst": "Gen. Fu Zuoyi leads his troops outside the walls. The communists enter Beijing without a fight.",
+    "licznik": {
+     "przed": "over",
+     "opis": "soldiers in the surrounded city"
+    }
+   },
+   "snieg": false,
+   "muzyka": "nadzieja",
+   "licznik": {
+    "przed": "ponad",
+    "do": 200000,
+    "opis": "żołnierzy w otoczonym mieście"
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/PLA_Enters_Peking.jpg?width=1280",
+   "tytul": "Wojska komunistów wkraczają do Pekinu",
+   "podpis": "Zdjęcie z 31 stycznia 1949 r.",
+   "zrodlo": "Aukingluntom · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:PLA_Enters_Peking.jpg",
+   "en": {
+    "tytul": "Communist troops enter Beijing",
+    "podpis": "Photograph of 31 January 1949."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-2-7",
+   "tekst": "Nocą statek celny zabiera z Szanghaju złoto. Do Keelung płyną też skrzynie z Muzeum Pałacowego.",
+   "kalendarz": "grudzień 1948",
+   "kamera": true,
+   "zoom": 6.2,
+   "zeton": "okret",
+   "daty": [
+    {
+     "data": "27 grudnia 1948",
+     "miejsce": "Keelung",
+     "gdzie": [
+      25.131,
+      121.741
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "Gold and treasures of the Palace Museum → Taiwan",
+    "tekst": "At night a customs ship takes gold from Shanghai. Crates from the Palace Museum also sail to Keelung.",
+    "daty": [
+     {
+      "miejsce": "Keelung"
+     }
+    ]
+   },
+   "odglosy": "morze"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-2-6",
+   "tekst": "„Postanowiłem ustąpić, aby zakończyć walki i ulżyć cierpieniom ludzi”.",
+   "kalendarz": "21 stycznia 1949",
+   "zoom": 6.2,
+   "en": {
+    "tytul": "Chiang Kai-shek steps down",
+    "tekst": "“I have decided to retire in order to end the fighting and relieve the people's suffering.”"
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "wykres",
+   "tytul": "Jak przesuwał się front",
+   "podtytul": "obszar Chin zajęty przez komunistów",
+   "wykres": {
+    "rodzaj": "linia",
+    "jednostka": "tys. km²",
+    "serie": [
+     {
+      "nazwa": "komuniści",
+      "kolor": "#ffd600",
+      "punkty": [
+       "1 lipca 1947 | 1272,9",
+       "12 września 1947 | 1304,6",
+       "23 listopada 1947 | 1311,8",
+       "4 lutego 1948 | 1340,3",
+       "16 kwietnia 1948 | 1523,7",
+       "28 czerwca 1948 | 1651,6",
+       "8 września 1948 | 1651,6",
+       "20 listopada 1948 | 1971,1",
+       "31 stycznia 1949 | 2327,3"
+      ]
+     }
+    ],
+    "uwaga": "Wartości są przybliżone, tak jak linia frontu na mapie."
+   },
+   "czas": 11,
+   "kalendarz": false,
+   "zrodlo": "wyliczone z linii frontu pokazanej w tej kronice",
+   "en": {
+    "tytul": "How the front moved",
+    "podtytul": "area of China held by the Communists",
+    "wykres": {
+     "jednostka": "thousand km²",
+     "serie": [
+      {
+       "nazwa": "the Communists"
+      }
+     ],
+     "uwaga": "The values are approximate, like the front line on the map."
+    },
+    "zrodlo": "calculated from the front line shown in this chronicle"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw65-2-8",
+   "tekst": "Przeładowany „Taiping” płynie nocą bez świateł. Po zderzeniu tonie, ratuje się około 50 osób.",
+   "kalendarz": "27 stycznia 1949",
+   "zoom": 6.4,
+   "odglosy": "morze",
+   "en": {
+    "tytul": "The sinking of the steamer “Taiping”",
+    "tekst": "The overloaded “Taiping” sails at night without lights. After a collision it sinks; about 50 people are saved."
+   },
+   "muzyka": "zalobna"
+  },
+  {
+   "typ": "plansza",
+   "styl": "bilans",
+   "tytul": "Trzy kampanie",
+   "podtytul": "wrzesień 1948 – styczeń 1949",
+   "punkty": [
+    "Liaoshen | Komuniści ogłaszają zniszczenie 472 tys. żołnierzy, tracą 69 tys.",
+    "Changchun | 120–160 tys. mieszkańców umiera z głodu",
+    "Huaihai | 555 tys. rozbitych żołnierzy, 134 tys. własnych strat",
+    "Pingjin | Pekin oddany bez walki"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "Three campaigns",
+    "podtytul": "September 1948 – January 1949",
+    "punkty": [
+     "Liaoshen | The communists claim 472,000 soldiers destroyed and lose 69,000",
+     "Changchun | 120,000–160,000 residents starve to death",
+     "Huaihai | 555,000 soldiers put out of action, 134,000 of their own losses",
+     "Pingjin | Beijing handed over without a fight"
+    ]
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Droga na południe",
+   "punkty": [
+    "IV 1949 | Komuniści przekraczają Jangcy",
+    "1 X 1949 | Powstaje Chińska Republika Ludowa",
+    "XII 1949 | Rząd na Tajwanie",
+    "X 1950 | Chińczycy wchodzą do Korei"
+   ],
+   "tekst": "Liczby pochodzą głównie od zwycięzców i historycy traktują je ostrożnie.",
+   "zrodlo": "opisy wydarzeń w tej i następnych kronikach serii",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
+   "wazna": true,
+   "en": {
+    "rozdzial": "What came later",
+    "podtytul": "What came later",
+    "tytul": "The road south",
+    "punkty": [
+     "Apr 1949 | The communists cross the Yangtze",
+     "1 Oct 1949 | The People's Republic of China is founded",
+     "Dec 1949 | The government is on Taiwan",
+     "Oct 1950 | The Chinese enter Korea"
+    ],
+    "tekst": "The figures come mainly from the victors, and historians treat them with caution.",
+    "zrodlo": "event descriptions in this and the following chronicles of the series"
+   }
+  },
+  {
+   "typ": "kolejnosc",
+   "tytul": "Co było pierwsze?",
+   "polecenie": "Ułóż wydarzenia od najwcześniejszego.",
+   "wydarzenia": [
+    "30 czerwca 1947 | Armia Liu Bochenga i Deng Xiaopinga → przez Żółtą Rzekę w góry Dabie",
+    "10 października 1947 | Ustawa agrarna komunistów",
+    "21 kwietnia 1948 | Komuniści odzyskują Yan’an",
+    "16 września 1948 | Bitwa o Jinan",
+    "9 października 1948 | Zdobycie Jinzhou",
+    "23 listopada 1948 | Okrążenie 12. Armii pod Shuangduiji",
+    "14 stycznia 1949 | Szturm Tiencinu",
+    "21 stycznia 1949 | Fu Zuoyi oddaje Pekin bez walki"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "What came first?",
+    "polecenie": "Arrange the events from the earliest.",
+    "wydarzenia": [
+     "30 June 1947 | Liu Bocheng and Deng Xiaoping's army → across the Yellow River into the Dabie Mountains",
+     "10 October 1947 | The communists' land law",
+     "21 April 1948 | The communists regain Yan'an",
+     "16 September 1948 | The Battle of Jinan",
+     "9 October 1948 | The capture of Jinzhou",
+     "23 November 1948 | The 12th Army is surrounded at Shuangduiji",
+     "14 January 1949 | The assault on Tianjin",
+     "21 January 1949 | Fu Zuoyi hands over Beijing without a fight"
+    ]
+   }
+  },
+  {
+   "typ": "gra",
+   "tytul": "Gra na mapie",
+   "polecenie": "Gdzie rozgrywają się trzy wielkie kampanie?",
+   "srodek": [
+    39.07,
+    120.86
+   ],
+   "zoom": 5.5,
+   "elementy": [
+    {
+     "nazwa": "Jinzhou (Liaoshen)",
+     "gdzie": [
+      41.1,
+      121.13
+     ]
+    },
+    {
+     "nazwa": "Oblężony Changchun",
+     "gdzie": [
+      43.88,
+      125.32
+     ]
+    },
+    {
+     "nazwa": "Xuzhou (Huaihai)",
+     "gdzie": [
+      34.26,
+      117.18
+     ]
+    },
+    {
+     "nazwa": "Tiencin (Pingjin)",
+     "gdzie": [
+      39.13,
+      117.2
+     ]
+    },
+    {
+     "nazwa": "Pekin, oddany bez walki",
+     "gdzie": [
+      39.9,
+      116.4
+     ]
+    }
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "Map game",
+    "polecenie": "Where do the three great campaigns take place?",
+    "elementy": [
+     {
+      "nazwa": "Jinzhou (Liaoshen)"
+     },
+     {
+      "nazwa": "Besieged Changchun"
+     },
+     {
+      "nazwa": "Xuzhou (Huaihai)"
+     },
+     {
+      "nazwa": "Tianjin (Pingjin)"
+     },
+     {
+      "nazwa": "Beijing, handed over without a fight"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Co osłabia rząd oprócz przegranych bitew?",
+     "odpowiedzi": [
+      "Brak żołnierzy",
+      "Atak ZSRR",
+      "Hiperinflacja"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Nowy złoty yuan też szybko traci wartość."
+    },
+    {
+     "pytanie": "Które miasto komuniści głodzą prawie pięć miesięcy?",
+     "odpowiedzi": [
+      "Kanton",
+      "Changchun",
+      "Szanghaj"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Cywile giną między liniami obu armii."
+    },
+    {
+     "pytanie": "Kto wozi zaopatrzenie pod Xuzhou?",
+     "odpowiedzi": [
+      "Chłopi z taczkami",
+      "Amerykańskie samoloty",
+      "Statki"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "To masowy wysiłek całych wsi."
+    },
+    {
+     "pytanie": "Jak komuniści zajmują Pekin?",
+     "odpowiedzi": [
+      "Po trzymiesięcznym szturmie",
+      "Desantem powietrznym",
+      "Bez walki, po układzie z Fu Zuoyim"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Generał wyprowadza wojska za mury."
+    },
+    {
+     "pytanie": "Co wywozi rząd na Tajwan?",
+     "odpowiedzi": [
+      "Fabryki samochodów",
+      "Złoto i skarby muzeum",
+      "Mury Pekinu"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Dziś są w muzeum w Tajpej."
+    }
+   ],
+   "en": {
+    "tytul": "Check yourself",
+    "pytania": [
+     {
+      "pytanie": "What weakens the government besides lost battles?",
+      "odpowiedzi": [
+       "A lack of soldiers",
+       "An attack by the USSR",
+       "Hyperinflation"
+      ],
+      "wyjasnienie": "The new gold yuan soon loses its value too."
+     },
+     {
+      "pytanie": "Which city do the communists starve for almost five months?",
+      "odpowiedzi": [
+       "Canton",
+       "Changchun",
+       "Shanghai"
+      ],
+      "wyjasnienie": "Civilians die between the lines of the two armies."
+     },
+     {
+      "pytanie": "Who carries supplies to Xuzhou?",
+      "odpowiedzi": [
+       "Peasants with wheelbarrows",
+       "American aircraft",
+       "Ships"
+      ],
+      "wyjasnienie": "It is a mass effort by whole villages."
+     },
+     {
+      "pytanie": "How do the communists take Beijing?",
+      "odpowiedzi": [
+       "After a three-month assault",
+       "By an airborne landing",
+       "Without a fight, after a deal with Fu Zuoyi"
+      ],
+      "wyjasnienie": "The general leads his troops outside the walls."
+     },
+     {
+      "pytanie": "What does the government take to Taiwan?",
+      "odpowiedzi": [
+       "Car factories",
+       "Gold and museum treasures",
+       "The walls of Beijing"
+      ],
+      "wyjasnienie": "Today they are in a museum in Taipei."
+     }
+    ]
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "napisy",
+   "kalendarz": false,
+   "wazna": true,
+   "czas": 20
+  }
+ ],
+ "pytaniaOtwarte": [
+  "Dlaczego lepiej uzbrojona armia rządowa przegrała?",
+  "Czy gen. Fu Zuoyi był zdrajcą, czy wybawcą miasta?"
+ ],
+ "en": {
+  "tytul": "The Turning Point and the Three Great Campaigns",
+  "slownik": [
+   "inflation, hyperinflation | a fall in the value of money; hyperinflation is a fall from day to day",
+   "garrison, garrisons | the troops holding a fortress or town"
+  ],
+  "pytaniaOtwarte": [
+   "Why did the better-armed government army lose?",
+   "Was Gen. Fu Zuoyi a traitor or the saviour of the city?"
+  ],
+  "wlasne": {
+   "zw65-1-6": {
+    "nazwa": "Violence during land reform in the countryside"
+   },
+   "zw65-1-1": {
+    "nazwa": "Most of the US Marines → leave northern China"
+   },
+   "zw65-1-2": {
+    "nazwa": "Liu Bocheng and Deng Xiaoping's army → across the Yellow River into the Dabie Mountains"
+   },
+   "zw65-1-3": {
+    "nazwa": "The government orders general mobilisation against the “rebels”"
+   },
+   "zw65-1-4": {
+    "nazwa": "Gen. Wedemeyer's mission"
+   },
+   "zw65-1-5": {
+    "nazwa": "Chen Geng's army → western Henan"
+   },
+   "zw65-1-7": {
+    "nazwa": "The autumn offensive in Manchuria"
+   },
+   "zw65-1-8": {
+    "nazwa": "The communists' land law"
+   },
+   "zw65-1-20": {
+    "nazwa": "The Democratic League is outlawed"
+   },
+   "zw65-1-9": {
+    "nazwa": "The capture of Shijiazhuang"
+   },
+   "zw65-1-10": {
+    "nazwa": "The winter offensive in Manchuria"
+   },
+   "zw65-1-11": {
+    "nazwa": "The Battle of Yichuan"
+   },
+   "zw65-1-12": {
+    "nazwa": "The siege of Linfen"
+   },
+   "zw65-1-13": {
+    "nazwa": "The capture of Luoyang"
+   },
+   "zw65-1-19": {
+    "nazwa": "The capture of Weixian"
+   },
+   "zw65-1-14": {
+    "nazwa": "The American China Aid Act"
+   },
+   "zw65-1-15": {
+    "nazwa": "Chiang Kai-shek becomes president"
+   },
+   "zw65-1-16": {
+    "nazwa": "The communists regain Yan'an"
+   },
+   "zw65-1-18": {
+    "nazwa": "Hyperinflation"
+   },
+   "zw65-1-17": {
+    "nazwa": "The Battle of Kaifeng and Suiqi"
+   },
+   "zw65-1-18a": {
+    "nazwa": "The gold yuan and the forced exchange of savings"
+   },
+   "zw65-2-1": {
+    "nazwa": "The Liaoshen Campaign"
+   },
+   "zw65-2-1c": {
+    "nazwa": "The siege, starvation and surrender of Changchun"
+   },
+   "zw65-2-1b": {
+    "nazwa": "The capture of Jinzhou"
+   },
+   "zw65-2-1a": {
+    "nazwa": "The defence of Tashan"
+   },
+   "zw65-2-1d": {
+    "nazwa": "The destruction of Liao Yaoxiang's force"
+   },
+   "zw65-2-1e": {
+    "nazwa": "The capture of Mukden"
+   },
+   "zw65-2-1f": {
+    "nazwa": "Lin Biao's army → across the Great Wall to Beijing"
+   },
+   "zw65-2-2": {
+    "nazwa": "The Battle of Jinan"
+   },
+   "zw65-2-3": {
+    "nazwa": "The communists take Zhengzhou"
+   },
+   "zw65-2-4": {
+    "nazwa": "The Huaihai Campaign"
+   },
+   "zw65-2-4e": {
+    "nazwa": "Peasants with wheelbarrows → supplies for the army at Xuzhou"
+   },
+   "zw65-2-4a": {
+    "nazwa": "The destruction of the 7th Army at Nianzhuang"
+   },
+   "zw65-2-4b": {
+    "nazwa": "The 12th Army is surrounded at Shuangduiji"
+   },
+   "zw65-2-4c": {
+    "nazwa": "Du Yuming's force → retreat from Xuzhou"
+   },
+   "zw65-2-4d": {
+    "nazwa": "The end of Du Yuming's force at Chenguanzhuang"
+   },
+   "zw65-2-5": {
+    "nazwa": "The Pingjin Campaign"
+   },
+   "zw65-2-5a": {
+    "nazwa": "The destruction of the 35th Army at Xinbao'an"
+   },
+   "zw65-2-5b": {
+    "nazwa": "The capture of Zhangjiakou"
+   },
+   "zw65-2-5c": {
+    "nazwa": "The assault on Tianjin"
+   },
+   "zw65-2-5d": {
+    "nazwa": "Fu Zuoyi hands over Beijing without a fight"
+   },
+   "zw65-2-7": {
+    "nazwa": "Gold and treasures of the Palace Museum → Taiwan"
+   },
+   "zw65-2-6": {
+    "nazwa": "Chiang Kai-shek steps down"
+   },
+   "zw65-2-8": {
+    "nazwa": "The sinking of the steamer “Taiping”"
+   }
+  }
+ }
+}

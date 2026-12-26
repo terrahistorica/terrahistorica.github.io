@@ -1,0 +1,314 @@
+{
+  "id": "castle-bravo-1954",
+  "tytul": "Castle Bravo",
+  "podtytul": "Bomba, która wybuchła mocniej, niż obliczono, i śnieg, który nie był śniegiem",
+  "data": "1 marca 1954",
+  "miejsce": "Atol Bikini, Wyspy Marshalla",
+  "minuty": 3,
+  "obraz": {
+    "plik": "wybuch.jpg",
+    "alt": "Ogromna chmura po wybuchu bomby wodorowej nad oceanem",
+    "podpis": "Wybuch Castle Bravo, 1 marca 1954 r.{13}"
+  },
+  "wstep": [
+    "Atol Bikini na Pacyfiku, 1 marca 1954 roku, 6.45 rano. Amerykanie odpalają bombę wodorową.{8}{9}{10}{11} Ma być potężna. Okazuje się dwa i pół raza potężniejsza.{8}{9}{10}{11}",
+    "Kilka godzin później na zamieszkany atol Rongelap zaczyna padać biały pył. Dzieci biorą go za śnieg.{8}{9}{10}{11}"
+  ],
+  "przebieg": {
+    "tytul": "Od błysku do protestów",
+    "plansze": [
+      {
+        "id": "pacyfik",
+        "tytul": "Bikini i okolice",
+        "opis": "Mapa zachodniego Pacyfiku: atole Bikini i Rongelap oraz port Yaizu w Japonii",
+        "uwaga": "Atole są za małe, żeby pokazać ich kształt w tej skali. Linia pokazuje kierunek rejsu, nie dokładny kurs.",
+        "obszar": [
+          130,
+          2,
+          180,
+          42
+        ],
+        "rok": 1954,
+        "kraj": 740,
+        "rzekiDo": 4,
+        "rzekiGlowne": [],
+        "trasy": [
+          {
+            "id": "opad",
+            "pogladowa": true,
+            "punkty": [
+              [
+                11.6,
+                165.4
+              ],
+              [
+                11.3,
+                166.8
+              ]
+            ]
+          },
+          {
+            "id": "statek",
+            "pogladowa": true,
+            "punkty": [
+              [
+                11.9,
+                166.6
+              ],
+              [
+                34.85,
+                138.4
+              ]
+            ]
+          }
+        ],
+        "punkty": [
+          {
+            "nazwa": "Bikini",
+            "lat": 11.6,
+            "lng": 165.4,
+            "podpis": "lewo",
+            "cel": true
+          },
+          {
+            "nazwa": "Rongelap",
+            "lat": 11.3,
+            "lng": 166.8,
+            "podpis": "prawo"
+          },
+          {
+            "nazwa": "Yaizu",
+            "lat": 34.87,
+            "lng": 138.32,
+            "podpis": "gora"
+          }
+        ]
+      }
+    ],
+    "kroki": [
+      {
+        "kiedy": "Przed 1 marca",
+        "tytul": "Próba i wiatr",
+        "plansza": "pacyfik",
+        "punkty": [
+          "Bikini"
+        ],
+        "tekst": [
+          "Bomba nazywa się „Shrimp”, czyli krewetka. Jej paliwem jest stały związek litu, dlatego nadaje się do przewożenia samolotem.{9}{10}{11}"
+        ]
+      },
+      {
+        "kiedy": "1 marca, 6.45",
+        "tytul": "Piętnaście megaton",
+        "plansza": "pacyfik",
+        "punkty": [
+          "Bikini"
+        ],
+        "tekst": [
+          "Wybuch ma moc 15 megaton, około tysiąca bomb z Hiroszimy.{8}{9}{10}{11} Naukowcy spodziewali się pięciu, sześciu megaton. Nie docenili jednej z odmian litu w paliwie.{8}{9}{10}{11}",
+          "To do dziś najsilniejszy wybuch jądrowy w historii USA.{9}{10}{12}"
+        ]
+      },
+      {
+        "kiedy": "1 marca, kutr rybacki",
+        "tytul": "Słońce na zachodzie",
+        "plansza": "pacyfik",
+        "punkty": [
+          "Bikini"
+        ],
+        "tekst": [
+          "Kuter „Szczęśliwy Smok” łowi tuńczyki kilkadziesiąt mil od Bikini. Rybacy widzą błysk, a potem spada na nich lepki pył.{10}{11}{12}"
+        ]
+      },
+      {
+        "kiedy": "1 marca, przed południem",
+        "tytul": "Biały pył",
+        "plansza": "pacyfik",
+        "trasy": [
+          "opad"
+        ],
+        "punkty": [
+          "Bikini",
+          "Rongelap"
+        ],
+        "tekst": [
+          "Około pięciu godzin po wybuchu pył zasypuje Rongelap. Dzieci się nim bawią, niektórzy go jedzą.{9}{10}{11} Nikt nie powiedział mieszkańcom, co to jest.{9}{10}{11}"
+        ],
+        "obraz": {
+          "plik": "mapa-opadu.jpg",
+          "alt": "Archiwalna mapa z zaznaczonym zasięgiem opadu od Bikini na wschód",
+          "podpis": "Mapa opadu po Castle Bravo.{14}"
+        }
+      },
+      {
+        "kiedy": "3 marca",
+        "tytul": "Ewakuacja po dwóch dniach",
+        "plansza": "pacyfik",
+        "punkty": [
+          "Rongelap"
+        ],
+        "tekst": [
+          "Mieszkańców Rongelapu zabrano dopiero po dwóch dniach.{8}{9}{11} Wielu miało już objawy choroby popromiennej.{9}{10}{11}"
+        ]
+      },
+      {
+        "kiedy": "14 marca",
+        "tytul": "Powrót kutra",
+        "plansza": "pacyfik",
+        "trasy": [
+          "statek"
+        ],
+        "punkty": [
+          "Yaizu"
+        ],
+        "tekst": [
+          "„Szczęśliwy Smok” wraca do Yaizu z całą chorą załogą.{8}{10}{12} Jeden z 23 rybaków umiera.{8}{10}{12}",
+          "Wybuchają protesty na całym świecie.{8}{9}{10}"
+        ]
+      }
+    ]
+  },
+  "liczby": {
+    "tytul": "Skala pomyłki",
+    "wstep": [],
+    "poWykresie": [
+      "Dwa opracowania podają, że skażony pył spadł na około 7000 mil kwadratowych, czyli ponad 18 tysięcy kilometrów kwadratowych. Trzecie pisze o ponad 11 tysiącach.{5}{9}{10}",
+      "W latach 1946–1958 USA przeprowadziły na Wyspach Marshalla 67 prób jądrowych.{6}{7}{9}{10}"
+    ]
+  },
+  "ludzie": {
+    "tytul": "Ludzie",
+    "wstep": "",
+    "osoby": [
+      {
+        "imie": "Matashichi Ōishi",
+        "kto": "dwudziestoletni rybak ze „Szczęśliwego Smoka”",
+        "tekst": "Po latach opisał błysk na zachodnim niebie i pył, w którym zostawały ślady stóp.{12}"
+      },
+      {
+        "imie": "Jeton Anjain",
+        "kto": "minister zdrowia i senator Wysp Marshalla",
+        "tekst": "Zeznał, że dzieci bawiły się w „śniegu” i go jadły. Tak samo opisują to inne opracowania.{7}{9}{10}"
+      },
+      {
+        "imie": "Lewis Strauss",
+        "kto": "szef amerykańskiej Komisji Energii Atomowej",
+        "tekst": "„Bulletin of the Atomic Scientists” cytuje jego słowa z konferencji prasowej: wyspiarze wydali mu się „zdrowi i szczęśliwi”.{11} Twierdził, że wyspiarzy ewakuowano „natychmiast”. Naprawdę zabrano ich dopiero po dwóch dniach.{5}{7}{8}{9}"
+      }
+    ]
+  },
+  "dokument": {
+    "tytul": "„Dzieci bawiły się w śniegu”",
+    "opis": "Zeznanie Jetona Anjaina, senatora Wysp Marshalla. Cytat za Atomic Heritage Foundation, tłumaczenie na potrzeby teczki.{9}",
+    "fragmenty": [
+      "Około pięciu godzin po wybuchu na Rongelap zaczął spadać radioaktywny pył. W ciągu kilku godzin atol pokryła drobna, biała, podobna do proszku substancja. Nikt nie wiedział, że to opad promieniotwórczy. Dzieci bawiły się w „śniegu”. Jadły go."
+    ]
+  },
+  "ocena": {
+    "tytul": "Co wiemy na pewno, a co jest sporne",
+    "pewne": [
+      "Bomba wybuchła dwa i pół raza mocniej, niż zakładano.{8}{9}{10}{11}",
+      "Mieszkańców Rongelapu ewakuowano dopiero po dwóch dniach.{8}{9}{11}"
+    ],
+    "sporne": [
+      {
+        "pytanie": "Co zabiło Aikichiego Kuboyamę?",
+        "odpowiedz": "Jedni piszą o chorobie popromiennej, inni o chorobie wątroby, być może pogłębionej napromieniowaniem. Strona amerykańska wskazywała na zakażenie po transfuzji krwi.{2}{3}{8}{10}"
+      },
+      {
+        "pytanie": "Czy badano ludzi bez ich zgody?",
+        "odpowiedz": "Zaraz po próbie ruszył program medyczny, Projekt 4.1. Autorzy trzech opracowań piszą, że wyspiarzy badano bez ich świadomej zgody.{5}{7}{9}"
+      },
+      {
+        "pytanie": "Czy odszkodowania wystarczyły?",
+        "odpowiedz": "W 2010 roku Sąd Najwyższy USA odrzucił wniosek wyspiarzy o dalsze pieniądze.{1}{4}{9}"
+      }
+    ]
+  },
+  "dzis": {
+    "tytul": "Dziś",
+    "tekst": [
+      "Mieszkańcy wrócili na Rongelap w 1957 roku.{7}{8}{9} W 1985 roku wywiózł ich stamtąd statek Greenpeace, bo bali się promieniowania.{8}{9}{11}",
+      "Od 1963 roku próby jądrowe w atmosferze są zakazane. Do zakazu przyczyniły się między innymi protesty po Castle Bravo.{8}{9}{10}{11}"
+    ]
+  },
+  "mapa": {
+    "adres": "../mapa-historyczna/index.html?rok=1954&widok=11.6,165.4,5&obiekt=teczka-castle-bravo-1954",
+    "tekst": "Pokaż na mapie"
+  },
+  "zrodla": {
+    "wstep": "Teczka korzysta z odtajnionych dokumentów omówionych przez National Security Archive, z opracowań muzeów i instytutów naukowych oraz z „Bulletin of the Atomic Scientists”.",
+    "lista": [
+      {
+        "opis": "„Supreme Court: No review of award for US nuclear weapons tests”, „The Christian Science Monitor”, 2010.",
+        "link": "https://features.csmonitor.com/USA/Justice/2010/0405/Supreme-Court-No-review-of-award-for-US-nuclear-weapons-tests",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Telegram ambasady USA w Tokio o śmierci Kuboyamy, 1954, Departament Stanu, FRUS.",
+        "link": "https://history.state.gov/historicaldocuments/frus1952-54v14p2/d807",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Tissue specimens of Aikichi Kuboyama show signs of deterioration”, Hiroshima Peace Media Center, 2009.",
+        "link": "https://www.hiroshimapeacemedia.jp/?p=14068",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„High Court Denies Islanders' Nuclear Testing Claims”, Law360, 2010.",
+        "link": "https://law360.com/articles/159857",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "N. Maclellan, „Grappling with the Bomb”, Australijski Uniwersytet Narodowy (ANU Press).",
+        "link": "https://press-files.anu.edu.au/downloads/press/n2626/html/ch02.xhtml",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„The Marshall Islands Program”, Lawrence Livermore National Laboratory.",
+        "link": "https://marshallislands.llnl.gov/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„No Promised Land: The Shared Legacy of the Castle Bravo Nuclear Test”, Arms Control Association, 2014.",
+        "link": "https://www.armscontrol.org/node/6176",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„60th Anniversary of Castle BRAVO Nuclear Test”, National Security Archive, George Washington University. Zbiór dokumentów.",
+        "link": "https://nsarchive2.gwu.edu/nukevault/ebb459/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Castle Bravo”, Atomic Heritage Foundation, National Museum of Nuclear Science & History.",
+        "link": "https://ahf.nuclearmuseum.org/ahf/history/castle-bravo/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Castle Bravo: The Largest U.S. Nuclear Explosion”, Brookings Institution.",
+        "link": "https://www.brookings.edu/articles/castle-bravo-the-largest-u-s-nuclear-explosion",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„The horrors of nuclear weapons testing”, „Bulletin of the Atomic Scientists”, 2024.",
+        "link": "https://thebulletin.org/premium/2024-03/the-horrors-of-nuclear-weapons-testing/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Atomic Tuna”, „Distillations”, Science History Institute.",
+        "link": "https://www.sciencehistory.org/stories/magazine/atomic-tuna/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Departament Energii USA, Wikimedia Commons, domena publiczna.",
+        "link": "https://commons.wikimedia.org/wiki/Category:Castle_Bravo",
+        "jezyk": ""
+      },
+      {
+        "opis": "Mapa z opracowania rządu USA, Wikimedia Commons, domena publiczna.",
+        "link": "https://commons.wikimedia.org/wiki/Category:Castle_Bravo",
+        "jezyk": ""
+      }
+    ]
+  }
+}

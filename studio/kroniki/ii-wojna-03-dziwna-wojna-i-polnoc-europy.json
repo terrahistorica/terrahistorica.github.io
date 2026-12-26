@@ -27,17 +27,8 @@
    "kroki": [
     "w3-1-1"
    ],
-   "id": "m1"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "pius12",
-   "tytul": "papież Pius XII",
-   "szukaj": "Pope Pius XII",
-   "kroki": [
-    "w3-5-3"
-   ],
-   "id": "m2"
+   "id": "m1",
+   "gotowe": "studio/kroniki/media/portret-gamelin.jpg"
   },
   {
    "rodzaj": "portret",
@@ -47,27 +38,8 @@
    "kroki": [
     "w3-2-6a"
    ],
-   "id": "m3"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "leopold3",
-   "tytul": "król Leopold III",
-   "szukaj": "Leopold III of Belgium",
-   "kroki": [
-    "w3-2-6b"
-   ],
-   "id": "m4"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "michal",
-   "tytul": "król Michał I",
-   "szukaj": "Michael I of Romania 1944",
-   "kroki": [
-    "w3-3-2a"
-   ],
-   "id": "m5"
+   "id": "m3",
+   "gotowe": "studio/kroniki/media/portret-timoszenko.jpg"
   },
   {
    "rodzaj": "portret",
@@ -77,7 +49,8 @@
    "kroki": [
     "w3-5-7"
    ],
-   "id": "m6"
+   "id": "m6",
+   "gotowe": "studio/kroniki/media/portret-quisling.jpg"
   },
   {
    "rodzaj": "portret",
@@ -87,7 +60,8 @@
    "kroki": [
     "w3-5-9"
    ],
-   "id": "m7"
+   "id": "m7",
+   "gotowe": "studio/kroniki/media/portret-chamberlain.jpg"
   },
   {
    "rodzaj": "portret",
@@ -97,8 +71,15 @@
    "kroki": [
     "w3-3-8"
    ],
-   "id": "m8"
+   "id": "m8",
+   "gotowe": "studio/kroniki/media/portret-bohusz.jpg"
   }
+ ],
+ "slownik": [
+  "przesmyk, przesmyku | wąski pas lądu między dwiema wodami",
+  "fiord, fiordach | wąska, głęboka zatoka między górami",
+  "niszczyciel, niszczyciele, niszczycieli | szybki okręt, który osłania większe",
+  "U-Boot, okręt podwodny, okręty podwodne | okręt, który atakuje spod wody"
  ],
  "wlasne": [
   {
@@ -1733,7 +1714,12 @@
    "tekst": "Francuzi wchodzą do Niemiec na kilka kilometrów i stają. Obiecywali Polsce wielką ofensywę po 15 dniach.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "7 września 1939"
+   "kalendarz": "7 września 1939",
+   "ostrzal": "artyleria",
+   "portret": "studio/kroniki/media/portret-gamelin.jpg",
+   "portretPodpis": "gen. Maurice Gamelin",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Maurice_Gamelin.jpg"
   },
   {
    "typ": "kamera",
@@ -2039,7 +2025,8 @@
    "tekst": "Stalin zmusza Estonię, Łotwę i Litwę do przyjęcia baz Armii Czerwonej.",
    "kamera": false,
    "kalendarz": "28 września 1939",
-   "wazna": true
+   "wazna": true,
+   "efekt": "telegraf"
   },
   {
    "typ": "obiekt",
@@ -2103,7 +2090,9 @@
    "id": "w3-5-3",
    "tekst": "Hitler ściąga Niemców znad Bałtyku i daje im domy wyrzuconych Polaków.",
    "kamera": false,
-   "kalendarz": "7 października 1939"
+   "kalendarz": "7 października 1939",
+   "zeton": "walizka",
+   "efekt": "pociag"
   },
   {
    "typ": "obiekt",
@@ -2119,7 +2108,8 @@
    "tekst": "Stolarz Georg Elser podkłada bombę. Hitler wychodzi 13 minut przed wybuchem.",
    "kamera": true,
    "zoom": 6.2,
-   "kalendarz": "8 listopada 1939"
+   "kalendarz": "8 listopada 1939",
+   "efekt": "wybuch"
   },
   {
    "typ": "obiekt",
@@ -2150,12 +2140,41 @@
   {
    "typ": "plansza",
    "tytul": "Wojna zimowa",
-   "podtytul": "26 listopada 1939 – 12 marca 1940 r.",
+   "podtytul": "26 listopada 1939 – 13 marca 1940 r.",
    "tekst": "Związek Radziecki napada na Finlandię. Mały kraj broni się w śniegu ponad trzy miesiące.",
    "rozdzial": true,
    "kalendarz": false,
    "wazna": true,
    "muzyka": "bitwa"
+  },
+  {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Dowódcy wojny zimowej",
+   "podtytul": "listopad 1939 – marzec 1940 r.",
+   "kolumny": [
+    {
+     "nazwa": "Finlandia",
+     "flaga": "fi",
+     "wiersze": [
+      "Wódz naczelny | marsz. Carl Gustaf Mannerheim",
+      "IV Korpus nad Ładogą | gen. Woldemar Hägglund",
+      "Armia na Przesmyku | gen. Erik Heinrichs"
+     ]
+    },
+    {
+     "nazwa": "ZSRR",
+     "flaga": "su",
+     "wiersze": [
+      "7. Armia | Kiriłł Mierieckow",
+      "8. Armia | Iwan Chabarow",
+      "9. Armia | Michaił Duchanow",
+      "Od stycznia całość | Siemion Timoszenko"
+     ]
+    }
+   ],
+   "zrodlo": "opisy wydarzeń tego rozdziału (źródła przy każdym wydarzeniu)",
+   "kalendarz": false
   },
   {
    "typ": "kamera",
@@ -2174,7 +2193,8 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "26 listopada 1939",
-   "wazna": true
+   "wazna": true,
+   "efekt": "ostrzal"
   },
   {
    "typ": "obiekt",
@@ -2187,7 +2207,22 @@
    "portret": "studio/kroniki/media/portret-mannerheim.jpg",
    "portretPodpis": "marsz. Carl Gustaf Mannerheim",
    "portretZrodlo": "Ulrich Romberg · Wikimedia Commons, domena publiczna",
-   "portretLink": "https://commons.wikimedia.org/wiki/File:Carl_Gustaf_Mannerheim_3.jpg"
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Carl_Gustaf_Mannerheim_3.jpg",
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     59.3,
+     26.8
+    ],
+    "ile": 3
+   },
+   "efekt": "syrena",
+   "snieg": true,
+   "licznik": {
+    "do": 70000,
+    "przed": "blisko",
+    "opis": "żołnierzy traci Armia Czerwona do końca 1939 r."
+   }
   },
   {
    "typ": "zdjecie",
@@ -2257,7 +2292,18 @@
    "tekst": "Główna siła idzie na Wyborg i zatrzymuje się na umocnionej Linii Mannerheima.",
    "kamera": true,
    "zoom": 7.6,
-   "kalendarz": "30 listopada 1939"
+   "kalendarz": "30 listopada 1939",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "12 grudnia 1939",
+     "miejsce": "Linia Mannerheima",
+     "gdzie": [
+      60.4,
+      29
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2265,7 +2311,9 @@
    "tekst": "Druga armia próbuje obejść jezioro Ładoga od północy.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "30 listopada 1939"
+   "kalendarz": "30 listopada 1939",
+   "zeton": "helm",
+   "odglosy": "wiatr"
   },
   {
    "typ": "obiekt",
@@ -2273,7 +2321,19 @@
    "tekst": "Trzecia ma przeciąć Finlandię na pół.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "30 listopada 1939"
+   "kalendarz": "30 listopada 1939",
+   "zeton": "helm",
+   "odglosy": "wiatr",
+   "daty": [
+    {
+     "data": "7 grudnia 1939",
+     "miejsce": "Suomussalmi",
+     "gdzie": [
+      64.89,
+      28.91
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2281,7 +2341,8 @@
    "tekst": "Czwarta zajmuje na dalekiej północy jedyny port Finlandii, który nie zamarza.",
    "kamera": true,
    "zoom": 6.8,
-   "kalendarz": "30 listopada 1939"
+   "kalendarz": "30 listopada 1939",
+   "zeton": "helm"
   },
   {
    "typ": "obiekt",
@@ -2307,7 +2368,11 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "14 grudnia 1939",
-   "wazna": true
+   "wazna": true,
+   "okrazenie": {
+    "promien": 22
+   },
+   "odglosy": "wiatr"
   },
   {
    "typ": "zdjecie",
@@ -2321,7 +2386,23 @@
    "typ": "obiekt",
    "id": "w3-2-5a",
    "tekst": "Cała radziecka dywizja ginie na jednej leśnej drodze. Sprzęt przejmują Finowie.",
-   "kalendarz": "1 stycznia 1940"
+   "kalendarz": "1 stycznia 1940",
+   "okrazenie": {
+    "promien": 14
+   },
+   "efekt": "karabin",
+   "licznik": {
+    "do": 43,
+    "opis": "czołgi zdobywają Finowie"
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/raate-1940.jpg",
+   "tytul": "Droga Raate",
+   "podpis": "Rozbita radziecka kolumna pod Suomussalmi, styczeń 1940 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Raate_road.jpg"
   },
   {
    "typ": "rok",
@@ -2414,7 +2495,22 @@
    "tekst": "Stalin wymienia dowódców i rzuca do walki dużo większe siły.",
    "kamera": true,
    "zoom": 7.6,
-   "kalendarz": "1 lutego 1940"
+   "kalendarz": "1 lutego 1940",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "11 lutego 1940",
+     "miejsce": "Summa",
+     "gdzie": [
+      60.42,
+      29
+     ]
+    }
+   ],
+   "portret": "studio/kroniki/media/portret-timoszenko.jpg",
+   "portretPodpis": "Siemion Timoszenko",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY 4.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Semyon_Timoshenko.jpg"
   },
   {
    "typ": "obiekt",
@@ -2430,8 +2526,10 @@
    "tekst": "Po wielkim ostrzale czołgi i piechota przebijają fińską linię obrony.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "11 lutego 1940",
-   "wazna": true
+   "kalendarz": "11–15 lutego 1940",
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal"
   },
   {
    "typ": "obiekt",
@@ -2449,7 +2547,9 @@
    "zoom": 8,
    "kalendarz": "2 marca 1940",
    "przesuwaFront": "zsrr",
-   "szerokoscFrontu": 20
+   "szerokoscFrontu": 20,
+   "zeton": "helm",
+   "odglosy": "wiatr"
   },
   {
    "typ": "obiekt",
@@ -2458,7 +2558,13 @@
    "kamera": true,
    "zoom": 5,
    "kalendarz": "12 marca 1940",
-   "wazna": true
+   "wazna": true,
+   "efekt": "telegraf",
+   "licznik": {
+    "do": 430000,
+    "przed": "blisko",
+    "opis": "mieszkańców Karelii musi opuścić domy"
+   }
   },
   {
    "typ": "obiekt",
@@ -2492,7 +2598,8 @@
    "tekst": "Niemcy uderzają na północ, bo potrzebują portów i szwedzkiego żelaza.",
    "rozdzial": true,
    "kalendarz": false,
-   "wazna": true
+   "wazna": true,
+   "snieg": false
   },
   {
    "typ": "kamera",
@@ -2510,7 +2617,9 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "8 kwietnia 1940",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch",
+   "odglosy": "morze"
   },
   {
    "typ": "zdjecie",
@@ -2526,7 +2635,8 @@
    "tekst": "Brytyjczycy stawiają miny, żeby zatrzymać statki z żelazem. Niemcy są już w drodze.",
    "kamera": true,
    "zoom": 5.6,
-   "kalendarz": "8 kwietnia 1940"
+   "kalendarz": "8 kwietnia 1940",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -2551,7 +2661,8 @@
    "id": "w3-3-2a",
    "tekst": "Dania zostaje zajęta w kilka godzin.",
    "kamera": false,
-   "kalendarz": "9 kwietnia 1940"
+   "kalendarz": "9 kwietnia 1940",
+   "zeton": "ciezarowka"
   },
   {
    "typ": "obiekt",
@@ -2575,7 +2686,9 @@
    "id": "w3-3-2b",
    "tekst": "Okręty wysadzają żołnierzy w sześciu portach naraz, od Oslo aż za koło podbiegunowe.",
    "kamera": false,
-   "kalendarz": "9 kwietnia 1940"
+   "kalendarz": "9 kwietnia 1940",
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -2616,7 +2729,14 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "9 kwietnia 1940",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal",
+   "licznik": {
+    "do": 350,
+    "przed": "ok.",
+    "opis": "ludzi ginie na okręcie (badania norweskie)"
+   }
   },
   {
    "typ": "obiekt",
@@ -2633,7 +2753,12 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "9 kwietnia 1940",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum",
+   "portret": "studio/kroniki/media/portret-quisling.jpg",
+   "portretPodpis": "Vidkun Quisling",
+   "portretZrodlo": "Archiwum Narodowe Norwegii · Wikimedia Commons, bez ograniczeń praw autorskich",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Portrett_av_Vidkun_Quisling_i_sivile_kl%C3%A6r,_ukjent_datering_(3x4_cropped).jpg"
   },
   {
    "typ": "nagranie",
@@ -2677,7 +2802,9 @@
    "tekst": "Brytyjskie okręty niszczą w fiordach dziesięć niemieckich niszczycieli.",
    "kamera": true,
    "zoom": 6.6,
-   "kalendarz": "10 kwietnia 1940"
+   "kalendarz": "10 kwietnia 1940",
+   "ostrzal": "artyleria",
+   "odglosy": "morze"
   },
   {
    "typ": "zdjecie",
@@ -2733,7 +2860,34 @@
    "tekst": "Niemcy idą dolinami na północ i łączą się z załogą Trondheim.",
    "kamera": true,
    "zoom": 6.8,
-   "kalendarz": "14 kwietnia 1940"
+   "kalendarz": "14 kwietnia 1940",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "21 kwietnia 1940",
+     "miejsce": "Lillehammer",
+     "gdzie": [
+      61.12,
+      10.47
+     ]
+    },
+    {
+     "data": "28 kwietnia 1940",
+     "miejsce": "Otta",
+     "gdzie": [
+      61.77,
+      9.53
+     ]
+    },
+    {
+     "data": "30 kwietnia 1940",
+     "miejsce": "Støren",
+     "gdzie": [
+      63.04,
+      10.29
+     ]
+    }
+   ]
   },
   {
    "typ": "kamera",
@@ -2749,7 +2903,9 @@
    "id": "w3-3-6",
    "tekst": "Po dwóch tygodniach alianci odpływają. Zostaje im tylko rejon Narwiku.",
    "kamera": false,
-   "kalendarz": "30 kwietnia 1940"
+   "kalendarz": "30 kwietnia 1940",
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -2762,11 +2918,15 @@
   {
    "typ": "obiekt",
    "id": "w3-5-9",
-   "tekst": "Posłowie winią premiera Chamberlaina za klęskę. Dwa dni później zastąpi go Churchill.",
+   "tekst": "Posłowie winią premiera Chamberlaina za klęskę. 10 maja zastąpi go Churchill.",
    "kamera": true,
    "zoom": 5.6,
    "kalendarz": "7 maja 1940",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-chamberlain.jpg",
+   "portretPodpis": "premier Neville Chamberlain",
+   "portretZrodlo": "Lafayette Ltd · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Right_Honourable_Neville_Chamberlain._Wellcome_M0003096.jpg"
   },
   {
    "typ": "obiekt",
@@ -2774,7 +2934,8 @@
    "tekst": "Brytyjczycy zajmują Islandię, żeby pilnować drogi przez Atlantyk.",
    "kamera": true,
    "zoom": 5,
-   "kalendarz": "10 maja 1940"
+   "kalendarz": "10 maja 1940",
+   "zeton": "okret"
   },
   {
    "typ": "obiekt",
@@ -2792,7 +2953,16 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "28 maja 1940",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "licznik": {
+    "do": 66,
+    "opis": "poległych polskich żołnierzy"
+   },
+   "portret": "studio/kroniki/media/portret-bohusz.jpg",
+   "portretPodpis": "gen. Zygmunt Bohusz-Szyszko",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Gen_Bohusz-Szyszko.jpg"
   },
   {
    "typ": "obiekt",
@@ -2800,7 +2970,14 @@
    "tekst": "Francja się załamuje, więc alianci oddają zdobyte miasto i odpływają.",
    "kamera": true,
    "zoom": 5.2,
-   "kalendarz": "4 czerwca 1940"
+   "kalendarz": "4 czerwca 1940",
+   "zeton": "okret",
+   "odglosy": "morze",
+   "licznik": {
+    "do": 10000,
+    "przed": "jeszcze",
+    "opis": "ludzi odpływa 7 i 8 czerwca"
+   }
   },
   {
    "typ": "obiekt",
@@ -2808,7 +2985,9 @@
    "tekst": "Niemieckie pancerniki zatapiają lotniskowiec i dwa niszczyciele. Ginie ponad 1500 marynarzy.",
    "kamera": true,
    "zoom": 5.4,
-   "kalendarz": "8 czerwca 1940"
+   "kalendarz": "8 czerwca 1940",
+   "ostrzal": "artyleria",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -2885,7 +3064,8 @@
    "id": "w3-4-1",
    "tekst": "Armia Czerwona zajmuje trzy niepodległe państwa. Moskwa narzuca im nowe rządy.",
    "kalendarz": "15 czerwca 1940",
-   "wazna": true
+   "wazna": true,
+   "efekt": "czolgi"
   },
   {
    "typ": "obiekt",
@@ -2981,6 +3161,91 @@
     "Rumunia | Besarabia i północna Bukowina"
    ],
    "kalendarz": false
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Pokój na północy nie wraca",
+   "punkty": [
+    "VI 1941 | Finlandia rusza przeciw ZSRR u boku Niemiec",
+    "VII 1941 | Niemcy zajmują kraje bałtyckie",
+    "II 1943 | Norwescy komandosi niszczą fabrykę ciężkiej wody",
+    "V 1945 | Dania i Norwegia są znów wolne"
+   ],
+   "tekst": "Litwa, Łotwa i Estonia odzyskają niepodległość dopiero w 1991 r.",
+   "zrodlo": "opisy wydarzeń w tej i następnych kronikach serii",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
+   "wazna": true
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Co zrobiła Francja, gdy Polska walczyła we wrześniu 1939 r.?",
+     "odpowiedzi": [
+      "Zdobyła Berlin",
+      "Weszła kilka kilometrów do Niemiec i stanęła",
+      "Wysłała armię do Warszawy"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Obiecywała wielką ofensywę po 15 dniach, ale do niej nie doszło."
+    },
+    {
+     "pytanie": "Jak nazywały się fińskie umocnienia na Przesmyku Karelskim?",
+     "odpowiedzi": [
+      "Linia Mannerheima",
+      "Linia Zygfryda",
+      "Linia Maginota"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Ciągnęły się od morza do jeziora Ładoga. Armia Czerwona przebiła je w lutym 1940 r."
+    },
+    {
+     "pytanie": "Jaki okręt zatopił „Rio de Janeiro” z niemieckim wojskiem?",
+     "odpowiedzi": [
+      "„Blücher”",
+      "„Glorious”",
+      "ORP „Orzeł”"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Stało się to 8 kwietnia 1940 r., dzień przed atakiem na Norwegię."
+    },
+    {
+     "pytanie": "Po co Niemcom była Norwegia?",
+     "odpowiedzi": [
+      "Dla portów i szwedzkiego żelaza",
+      "Dla złóż węgla",
+      "Żeby zaatakować Finlandię"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Zimą ruda ze Szwecji płynęła przez Narwik."
+    },
+    {
+     "pytanie": "Które miasto zdobyli razem Francuzi, Norwegowie i polscy podhalańczycy?",
+     "odpowiedzi": [
+      "Oslo",
+      "Bergen",
+      "Narwik"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "To było pierwsze miasto odebrane Niemcom w tej wojnie. Potem trzeba było je oddać."
+    },
+    {
+     "pytanie": "Co stało się z Litwą, Łotwą i Estonią latem 1940 r.?",
+     "odpowiedzi": [
+      "Zostały neutralne",
+      "ZSRR zajął je i przyłączył",
+      "Zajęły je Niemcy"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Wybory miały tylko jedną listę kandydatów."
+    }
+   ]
   },
   {
    "typ": "plansza",

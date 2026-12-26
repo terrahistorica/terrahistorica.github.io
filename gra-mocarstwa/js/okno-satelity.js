@@ -28,10 +28,11 @@
       </div>
       <h3 class="sekcja">Co ci oddaje</h3><div class="sat-suwaki">
         ${suwak('pod', `${ikona('skarb')} Podatki`, u.pod, `${kasa(M.zPodatkowSatelity(s, ja, k))} na turę`)}
-        ${Object.keys(moze).map(x => suwak(x, `${surowiec(x)} ${esc(M.SUROWCE[x].nazwa)} <small class="wyciszony">z ${ilosc(x, moze[x])}</small>`, u.sur[x] || 0, `${ilosc(x, dan[x] || 0)} na turę`)).join('') || '<div class="wyciszony">Ten kraj nie ma surowców do oddania.</div>'}</div>
+        ${Object.keys(moze).map(x => suwak(x, `${surowiec(x)} ${esc(M.SUROWCE[x].nazwa)} <small class="wyciszony">z ${ilosc(x, moze[x])}</small>${M.stanZloza(s, k, x) < 1 ? ` <small class="czerwony">złoże ${Math.round(M.stanZloza(s, k, x) * 100)}%</small>` : ''}${(u.sur[x] || 0) > F.zloze.od ? ' <small class="czerwony">niszczysz złoże</small>' : ''}`, u.sur[x] || 0, `${ilosc(x, dan[x] || 0)} na turę`)).join('') || '<div class="wyciszony">Ten kraj nie ma surowców do oddania.</div>'}</div>
       <h3 class="sekcja">Rozkazy</h3><div class="sat-rozkazy">
-        <button class="maly ${u.izol ? 'glowny' : ''}" data-wp='${json({ typ: 'nakaz', co: 'ustaw', cel: k, izol: u.izol ? 0 : 1 })}' ${u.izol ? '' : `data-pytaj="${esc(`Całkowita izolacja: ${narod(k).nazwa}?\n\nKraj zerwie umowy i kontrakty z innymi państwami, a obce placówki zostaną zamknięte.`)}" data-tak="Izoluj"`}>🚧 Izolacja: ${u.izol ? 'włączona' : 'wyłączona'}</button>
-        <button class="maly ${u.dykt ? 'glowny' : ''}" data-wp='${json({ typ: 'nakaz', co: 'ustaw', cel: k, dykt: u.dykt ? 0 : 1 })}'>👊 Dyktatura: ${u.dykt ? 'włączona' : 'wyłączona'}</button>
+        <button class="maly ${u.izol ? 'glowny' : ''}" data-wp='${json({ typ: 'nakaz', co: 'ustaw', cel: k, izol: u.izol ? 0 : 1 })}' ${u.dykt ? 'disabled title="Wynika z dyktatury"' : u.izol ? '' : `data-pytaj="${esc(`Całkowita izolacja: ${narod(k).nazwa}?\n\nKraj zerwie umowy i kontrakty z innymi państwami, a obce placówki zostaną zamknięte.`)}" data-tak="Izoluj"`}>🚧 Izolacja: ${u.izol ? 'włączona' : 'wyłączona'}</button>
+        <button class="maly ${u.dykt ? 'glowny' : ''}" data-wp='${json({ typ: 'nakaz', co: 'ustaw', cel: k, dykt: u.dykt ? 0 : 1 })}' ${u.dykt ? '' : `data-pytaj="${esc(`Dyktatura: ${narod(k).nazwa}?\n\nOpór rośnie dużo wolniej, a powstania i zamachy są niemożliwe. Kraj wydobywa o ${Math.round(100 - F.dyktatura.wydobycie * 100)}% mniej, co turę biednieje, jest odcięty od świata, a relacje ze światem spadają o ${M.liczba(F.gniew.dyktatura + F.gniew.izolacja, 1)} na turę.`)}" data-tak="Wprowadź"`}>👊 Dyktatura: ${u.dykt ? 'włączona' : 'wyłączona'}</button>
+        ${M.wymagaZalogi(s, ja, k) ? `<span class="sat-rozkaz"><span class="rzad">🛡️ ${M.ZASADY.rownowaga.zaloga.nazwy.map((n, i) => `<button class="maly ${M.zalogaSatelity(s, ja, k) === i ? 'glowny' : ''}" data-wp='${json({ typ: 'rownowaga', co: 'zaloga', cel: k, z: i })}' ${M.zalogaSatelity(s, ja, k) === i ? 'disabled' : ''}>${esc(n)} <small>${Math.round(M.pelnaZaloga(s, ja, k) * M.ZASADY.rownowaga.zaloga.czesc[i])} tys.</small></button>`).join('')}</span></span>` : ''}
         ${przycisk('opozycja', `🔥 Zniszcz opozycję <small>${kasa(M.kosztOpozycjiSatelity(s, ja))} · opór −${Math.abs(R.opor)}</small>`, k, 'wojna')}
         ${przycisk('wojsko', `🪖 Oddaj wojsko <small>opór +${F.wojsko.opor}</small>`, k, 'wojna', `${narod(k).nazwa} ma oddać swoje wojsko?\n\nDostaniesz jego piechotę i ${Math.round(F.wojsko.sprzet * 100)}% sprzętu na stałe. Kraj zostanie bez obrony.`, 'Zabierz wojsko')}
       </div>
@@ -40,7 +41,7 @@
     o.querySelectorAll('[data-sat]').forEach(b => b.onclick = () => WO.satelita(b.dataset.sat));
     o.querySelectorAll('[data-suwak]').forEach(r => {
       const id = r.dataset.suwak, w = r.parentNode, ilu = M.patroni(s, k).length || 1;
-      r.oninput = () => { w.querySelector('[data-proc]').textContent = r.value + '%'; if (id !== 'pod') w.querySelector('[data-wynik]').textContent = `${ilosc(id, Math.floor(moze[id] * r.value / 100 / ilu + 1e-9))} na turę`; };
+      r.oninput = () => { w.querySelector('[data-proc]').textContent = r.value + '%'; if (id !== 'pod') w.querySelector('[data-wynik]').textContent = `${ilosc(id, Math.round(moze[id] * r.value / ilu / 10) / 10)} na turę`; };
       r.onchange = () => { wykonaj(Object.assign({ typ: 'nakaz', co: 'ustaw', cel: k }, id === 'pod' ? { pod: +r.value } : { sur: { [id]: +r.value } }), true); WO.satelita(); const n = document.querySelector(`#okno [data-suwak="${id}"]`); if (n) n.focus(); };
     });
     o.querySelector('#sat-wolne').onclick = () => P.pytaj(`Uwolnić kraj: ${narod(k).nazwa}?\n\nPrzestanie ci cokolwiek oddawać, relacje +40.`, { tak: 'Uwolnij', ikona: '🕊️' }).then(ok => { if (ok) { wykonaj({ typ: 'uwolnij', cel: k }); WO.satelita(); } });
@@ -57,10 +58,11 @@
     const o = okno(`<h2>🏆 Zwycięstwo: ${NAZWA(k)}</h2><p style="text-align:center">${esc(C.nazwa)} kapituluje. Co dalej z tym krajem?</p>
       <div class="ry-wybory sat-wybor">
         <button data-po="wciel"><b>🏴 Wciel do mojego państwa</b><span class="kr-skutki"><span class="dobry">cała ziemia jest twoja (${ile})</span><span class="dobry">miasta, złoża i kopalnie</span><span class="zly">okupacja i opór ludności</span><span class="zly">relacje ze światem −${moc ? F.wcielenie.mocarstwo : F.wcielenie.relacje}</span></span></button>
-        <button data-po="zostaw"><b>⛓ Państwo satelickie</b><span class="kr-skutki"><span class="dobry">podatki i surowce według twoich rozkazów</span><span class="dobry">bez okupacji</span><span class="zly">przy dużym wyzysku opór i powstanie</span></span></button></div>
+        <button data-po="zostaw"><b>⛓ Państwo satelickie</b><span class="kr-skutki"><span class="dobry">podatki i surowce według twoich rozkazów</span><span class="dobry">bez okupacji</span><span class="zly">załoga wiąże część wojska</span><span class="zly">przy dużym wyzysku opór i powstanie</span></span></button>
+        <button data-po="traktat"><b>📜 Traktat pokojowy</b><span class="kr-skutki"><span class="dobry">reparacje przez ${M.ZASADY.przywilejTury} tur</span>${moc ? `<span class="dobry">zakaz dużej armii na ${M.ZASADY.rownowaga.zakaz.tury} tur</span>` : ''}<span class="dobry">gniew świata −${M.ZASADY.rownowaga.zakaz.ulga}</span><span class="zly">kraj zostaje wolny</span></span></button></div>
       <div class="stopka"><button id="po-pozniej">Zdecyduję później</button></div>`, { klasa: 'srednie', zamykalne: false });
     const koniec = () => { zamknijOkno(); renderuj(); if (!WO.poZwyciestwie(dalej) && dalej) dalej(); };
-    o.querySelectorAll('[data-po]').forEach(b => b.onclick = () => { const co = b.dataset.po; wykonaj({ typ: 'nakaz', co, cel: k }); if (co === 'zostaw' && !dalej) { zamknijOkno(); WO.satelita(k); } else koniec(); });
+    o.querySelectorAll('[data-po]').forEach(b => b.onclick = () => { const co = b.dataset.po; wykonaj(co === 'traktat' ? { typ: 'rownowaga', co, cel: k } : { typ: 'nakaz', co, cel: k }); if (co === 'zostaw' && !dalej) { zamknijOkno(); WO.satelita(k); } else koniec(); });
     o.querySelector('#po-pozniej').onclick = koniec;
     return true;
   };

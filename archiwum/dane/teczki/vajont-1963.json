@@ -1,0 +1,372 @@
+{
+  "id": "vajont-1963",
+  "tytul": "Vajont",
+  "podtytul": "Zapora wytrzymała. Zbocze nie",
+  "data": "9 października 1963",
+  "miejsce": "Dolina Vajont i Longarone, północne Włochy",
+  "minuty": 3,
+  "ostrzezenie": "Teczka mówi o śmierci prawie dwóch tysięcy osób.",
+  "obraz": {
+    "plik": "longarone.jpg",
+    "alt": "Zniszczone Longarone: puste, zasypane mułem miejsce po miasteczku",
+    "podpis": "Longarone po przejściu fali, październik 1963 r.{25}"
+  },
+  "wstep": [
+    "9 października 1963 roku, 22.39. Zbocze góry Toc zsuwa się do sztucznego jeziora za zaporą Vajont.{10}{14}{15}{21} Woda przelewa się nad koroną i spada na uśpione miasteczko Longarone.{9}{11}{12}{15}",
+    "Kilka minut później miasteczka nie ma.{11}{15}{21}{23} Zapora stoi do dziś prawie nietknięta.{12}{14}{15}{19}"
+  ],
+  "przebieg": {
+    "tytul": "Góra, która chodzi",
+    "plansze": [
+      {
+        "id": "dolina",
+        "tytul": "Dolina Vajont i dolina Piawy",
+        "opis": "Mapa północno-wschodnich Włoch z zaznaczonymi miejscami Longarone, zaporą Vajont i Wenecją",
+        "uwaga": "Granice z końca 1963 r.",
+        "obszar": [
+          11.2,
+          45.2,
+          13.9,
+          46.9
+        ],
+        "rok": 1963,
+        "kraj": 325,
+        "rzekiDo": 10,
+        "rzekiGlowne": [],
+        "trasy": [],
+        "punkty": [
+          {
+            "nazwa": "Zapora Vajont",
+            "lat": 46.267,
+            "lng": 12.33,
+            "podpis": "prawo",
+            "cel": true
+          },
+          {
+            "nazwa": "Longarone",
+            "lat": 46.267,
+            "lng": 12.3,
+            "podpis": "lewo"
+          },
+          {
+            "nazwa": "Belluno",
+            "lat": 46.14,
+            "lng": 12.22,
+            "podpis": "lewo"
+          },
+          {
+            "nazwa": "Wenecja",
+            "lat": 45.44,
+            "lng": 12.33,
+            "podpis": "gora"
+          }
+        ]
+      }
+    ],
+    "kroki": [
+      {
+        "kiedy": "1957–1960",
+        "tytul": "Jedna z najwyższych zapór świata",
+        "plansza": "dolina",
+        "punkty": [
+          "Zapora Vajont"
+        ],
+        "tekst": [
+          "Prywatna spółka elektryczna SADE buduje w wąskim wąwozie zaporę wysoką na ponad 260 metrów.{9}{11}{15}{18} Ma ona zbierać wodę dla elektrowni.{9}{11}{12}{23}",
+          "Mieszkańcy boją się góry Toc. Nazywają ją górą, która chodzi.{11}{14}{20}{23}"
+        ]
+      },
+      {
+        "kiedy": "1959–1960",
+        "tytul": "Dziennikarka przed sądem",
+        "plansza": "dolina",
+        "punkty": [
+          "Zapora Vajont",
+          "Belluno"
+        ],
+        "tekst": [
+          "Tina Merlin z dziennika „l’Unità” pisze, że zbocze zagraża ludziom.{15}{18}{19}{20} Zostaje oskarżona o szerzenie fałszywych wiadomości. Sąd ją uniewinnia.{2}{3}{4}{11}{19}{20}"
+        ]
+      },
+      {
+        "kiedy": "Listopad 1960",
+        "tytul": "Pierwsze ostrzeżenie",
+        "plansza": "dolina",
+        "punkty": [
+          "Zapora Vajont"
+        ],
+        "tekst": [
+          "Do jeziora spada pierwsza duża porcja zbocza, około 700 tysięcy metrów sześciennych.{11}{12}{20} Geolodzy odkrywają, że całe zbocze to stare osuwisko, które może znowu ruszyć.{12}{13}{24}"
+        ]
+      },
+      {
+        "kiedy": "1961–1963",
+        "tytul": "Woda w górę, woda w dół",
+        "plansza": "dolina",
+        "punkty": [
+          "Zapora Vajont"
+        ],
+        "tekst": [
+          "Inżynierowie podnoszą i obniżają poziom jeziora. Im wyżej stoi woda, tym szybciej sunie zbocze.{11}{12}{24} Napełnianie trwa mimo to.{10}{12}{14}{18}"
+        ]
+      },
+      {
+        "kiedy": "9 października, 22.39",
+        "tytul": "Osuwisko",
+        "plansza": "dolina",
+        "punkty": [
+          "Zapora Vajont",
+          "Longarone"
+        ],
+        "tekst": [
+          "Do jeziora wpada około 260–270 milionów metrów sześciennych skał.{10}{12}{14}{15}{21} Wypchnięta woda uderza w wioski nad jeziorem i przelewa się przez zaporę.{9}{11}{12}{21}",
+          "Przed falą idzie potężny podmuch powietrza.{11}{15}{20}{21} Po niej w dolinie zostaje żwir.{12}{21}{24}"
+        ],
+        "obraz": {
+          "plik": "osuwisko.jpg",
+          "alt": "Zdjęcie z powietrza: ogromna masa ziemi i skał wypełniająca wąską dolinę za zaporą",
+          "podpis": "Osuwisko za zaporą, 10 października 1963 r.{26}"
+        }
+      },
+      {
+        "kiedy": "1968–1971",
+        "tytul": "Proces",
+        "plansza": "dolina",
+        "punkty": [
+          "Belluno"
+        ],
+        "tekst": [
+          "Proces przeniesiono z Belluno do L’Aquili. Trwał do marca 1971 roku.{10}{17}{18}{22} Według włoskich mediów do więzienia trafił tylko jeden człowiek, inżynier Alberico Biadene ze spółki SADE.{1}{18}{21}{22}"
+        ]
+      }
+    ]
+  },
+  "liczby": {
+    "tytul": "Ofiary",
+    "wstep": [
+      "Oficjalne podsumowania mówią o 1910 albo 1917 zabitych. Wielu ciał nigdy nie znaleziono.{9}{10}{13}{15}{23}{24}",
+      "Najwięcej osób zginęło w Longarone.{11}{12}{21}{23}"
+    ],
+    "poWykresie": [],
+    "tabela": {
+      "tytul": "Rozbieżne liczby",
+      "naglowki": [
+        "Źródło",
+        "Zabici"
+      ],
+      "wiersze": [
+        [
+          "Włoska Obrona Cywilna i część opracowań",
+          "1917{6}{9}{24}"
+        ],
+        [
+          "Fundacja Stava 1985, AGI, „Il Post”",
+          "1910{10}{15}{17}"
+        ],
+        [
+          "Stowarzyszenie specjalistów od zapór w USA",
+          "co najmniej 2056{11}"
+        ],
+        [
+          "„Earth Magazine”",
+          "ponad 2500{12}"
+        ]
+      ]
+    }
+  },
+  "ludzie": {
+    "tytul": "Ludzie",
+    "wstep": "",
+    "osoby": [
+      {
+        "imie": "Tina Merlin",
+        "kto": "dziennikarka „l’Unità”",
+        "tekst": "Pisała o zagrożeniu na kilka lat przed katastrofą. Nikt jej nie posłuchał.{15}{18}{19}"
+      },
+      {
+        "imie": "Alberico Biadene",
+        "kto": "inżynier SADE",
+        "tekst": "Według agencji ANSA dzień przed katastrofą prosił o plan ewakuacji wiosek nad jeziorem.{21}{22} Mieszkańców Longarone nie ostrzeżono.{10}{11}{15}"
+      },
+      {
+        "imie": "Mario Pancini",
+        "kto": "kierownik budowy",
+        "tekst": "Był wśród oskarżonych. Odebrał sobie życie przed rozprawą.{18}{21}{23}"
+      },
+      {
+        "imie": "Micaela Coletti",
+        "kto": "dwunastolatka z Longarone",
+        "tekst": "Fala porwała ją razem z łóżkiem. Przeżyła i po latach kierowała komitetem ocalałych.{6}{7}{15}"
+      }
+    ]
+  },
+  "dokument": {
+    "tytul": "„Ani fałszywe, ani przesadzone”",
+    "opis": "Z uzasadnienia wyroku, którym w listopadzie 1960 r. sąd uniewinnił Tinę Merlin. Cytat za serwisem Filodiritto, tłumaczenie z włoskiego na potrzeby teczki.{20}",
+    "fragmenty": [
+      "W artykule nie ma wiadomości ani fałszywych, ani przesadzonych, ani tendencyjnych."
+    ]
+  },
+  "ocena": {
+    "tytul": "Co wiemy na pewno, a co jest sporne",
+    "pewne": [
+      "Zapora wytrzymała. Zabiła woda wypchnięta przez osuwisko.{12}{14}{15}{19}",
+      "O niebezpieczeństwie wiedziano i ostrzegano przed nim wcześniej.{12}{13}{15}{19}{24}"
+    ],
+    "sporne": [
+      {
+        "pytanie": "Ile osób zginęło?",
+        "odpowiedz": "Liczby różnią się, bo wielu ciał nigdy nie odnaleziono.{9}{13}{15}{24}"
+      },
+      {
+        "pytanie": "Czy to klęska żywiołowa?",
+        "odpowiedz": "Zaraz po katastrofie SADE i władze mówiły o sile natury, inni o ludzkich błędach.{12}{14}{15} Sąd uznał, że katastrofę można było przewidzieć.{5}{10}{18}"
+      }
+    ]
+  },
+  "dzis": {
+    "tytul": "Dziś",
+    "tekst": [
+      "Longarone odbudowano.{8}{22}{23} Akta procesu wpisano na listę UNESCO „Pamięć Świata”.{16}{17}{20}"
+    ]
+  },
+  "mapa": {
+    "adres": "../mapa-historyczna/index.html?rok=1963&widok=46.267,12.33,7&obiekt=teczka-vajont-1963",
+    "tekst": "Pokaż na mapie"
+  },
+  "zrodla": {
+    "wstep": "Teczka zestawia strony włoskiej Obrony Cywilnej i fundacji pamięci, opracowania geologów i inżynierów oraz włoską prasę.",
+    "lista": [
+      {
+        "opis": "G. Rinaldi, „Vajont”, „Corriere di Puglia e Lucania”, 2020.",
+        "link": "https://www.corrierepl.it/2020/10/09/vajont/",
+        "jezyk": "wł."
+      },
+      {
+        "opis": "„Vajont, i sessant’anni di una tragedia immane”, „L’Unione Sarda”.",
+        "link": "https://www.unionesarda.it/3-minuti-con/il-crollo-della-diga-del-vajont-i-sessantanni-di-una-tragedia-immane-uylhnpek",
+        "jezyk": "wł."
+      },
+      {
+        "opis": "„9 ottobre. Il disastro del Vajont”, Mondadori Education (PDF).",
+        "link": "https://mondadorieducation.it/content/uploads/2024/10/doc-1-9-ottobre.pdf",
+        "jezyk": "wł."
+      },
+      {
+        "opis": "„Sessanta anni fa la tragedia del Vajont”, Montagna.TV.",
+        "link": "https://www.montagna.tv/227329/sessanta-anni-fa-la-tragedia-del-vajont/amp/",
+        "jezyk": "wł."
+      },
+      {
+        "opis": "„Vajont, 9 ottobre 1963: la più grande carneficina italiana in tempo di pace”, „L’Indipendente”, 2022.",
+        "link": "https://www.lindipendente.online/2022/10/09/vajont-9-ottobre-1963-la-piu-grande-carneficina-italiana-in-tempo-di-pace/",
+        "jezyk": "wł."
+      },
+      {
+        "opis": "„Sopravvissuta al disastro del Vajont, »ancora macerie e ferite da sanare«”, agencja AGI, 2025.",
+        "link": "https://www.agi.it/cronaca/news/2025-10-09/vajont-longarone-sopravvissuta-33574927/",
+        "jezyk": "wł."
+      },
+      {
+        "opis": "„Nel cimitero del Vajont: »Io, sopravvissuta«”, „Avvenire”, 2023.",
+        "link": "https://www.avvenire.it/attualita/nel-cimitero-del-vajont-io-sopravvissuta-lomaggio-di-mattarella_70066",
+        "jezyk": "wł."
+      },
+      {
+        "opis": "„Don Pietro e il ricordo del Vajont”, Vatican News, 2023.",
+        "link": "https://www.vaticannews.va/it/chiesa/news/2023-10/disastro-vajont-diga-60-anni-longarone-don-pietro-bez-parroco.html",
+        "jezyk": "wł."
+      },
+      {
+        "opis": "„The Vajont landslide”, Dipartimento della Protezione Civile, rząd Włoch.",
+        "link": "https://servizio-nazionale.protezionecivile.gov.it/en/pagina-base/vajont-landslide/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„The Vaiont disaster, 1963”, Fondazione Stava 1985.",
+        "link": "https://stava1985.it/the-vajont-disaster/?lang=en",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Vajont Dam (Italy, 1963)”, Association of State Dam Safety Officials.",
+        "link": "https://damfailures.org/case-study/vajont-dam-italy-1963",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Benchmarks: October 9, 1963”, „Earth Magazine”.",
+        "link": "https://www.earthmagazine.org/article/benchmarks-october-9-1963-vajont-landslide-kills-2500-italy",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„October 9, 1963: Vajont”, „Scientific American”.",
+        "link": "https://www.scientificamerican.com/blog/history-of-geology/october-9-1963-vajont/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "W. Graf von Hardenberg, „Expecting Disaster”, Environment & Society Portal.",
+        "link": "https://environmentandsociety.org/arcadia/expecting-disaster-1963-landslide-vajont-dam",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Il disastro del Vajont non fu una calamità naturale”, „Il Post”, 2023.",
+        "link": "https://www.ilpost.it/2023/10/09/disastro-vajont/",
+        "jezyk": "wł."
+      },
+      {
+        "opis": "„La storia complicata dell’archivio del processo del Vajont”, „Il Post”, 2023.",
+        "link": "https://www.ilpost.it/2023/10/09/archivio-processo-vajont/",
+        "jezyk": "wł."
+      },
+      {
+        "opis": "„Vajont, le carte del processo nel registro Unesco”, agencja AGI, 2023.",
+        "link": "https://www.agi.it/cronaca/news/2023-10-09/vajont-atti-processo-registro-unesco-23395790/",
+        "jezyk": "wł."
+      },
+      {
+        "opis": "„La strage annunciata del Vajont”, „Focus”.",
+        "link": "https://www.focus.it/cultura/storia/strage-del-Vajont-tutti-numeri-e-colpevoli-catastrofe-annunciata",
+        "jezyk": "wł."
+      },
+      {
+        "opis": "„Il disastro della diga del Vajont a 60 anni dalla tragedia”, Fanpage.it, 2023.",
+        "link": "https://www.fanpage.it/attualita/il-disastro-del-vajont-nel-1963-la-storia-della-diga-e-le-cause-della-frana/",
+        "jezyk": "wł."
+      },
+      {
+        "opis": "„Tina Merlin. La voce scomoda del Vajont”, Filodiritto.",
+        "link": "https://www.filodiritto.com/tina-merlin-la-voce-scomoda-del-vajont",
+        "jezyk": "wł."
+      },
+      {
+        "opis": "„Vajont: 50 anni fa la frana del monte Toc”, „l’Adige”. Tekst agencyjny ANSA.",
+        "link": "https://www.ladige.it/attualita/vajont-50-anni-fa-la-frana-del-monte-toc-hhuhvjjb",
+        "jezyk": "wł."
+      },
+      {
+        "opis": "„Diga Vajont, il disastro del 9 ottobre 1963”, Sky TG24.",
+        "link": "https://tg24.sky.it/cronaca/approfondimenti/diga-vajont-disastro",
+        "jezyk": "wł."
+      },
+      {
+        "opis": "R. Domeneghetti, „When the levee broke”, „The New World”.",
+        "link": "https://theneweuropean.co.uk/when-the-levee-broke",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Vajont, 62 years ago the tragedy that destroyed an entire valley”, „L’Unione Sarda”.",
+        "link": "https://www.unionesarda.it/en/italy/vajont-62-years-ago-the-tragedy-that-destroyed-an-entire-valley-bgmusybp",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Vajont1963usarmy”, armia USA, zbiór zdjęć osuwisk USGS, Wikimedia Commons, domena publiczna.",
+        "link": "https://commons.wikimedia.org/wiki/File:Vajont1963usarmy.jpg",
+        "jezyk": ""
+      },
+      {
+        "opis": "„Vajont Dam 1963”, Biblioteka Miejska w Belluno, Wikimedia Commons, domena publiczna.",
+        "link": "https://commons.wikimedia.org/wiki/File:Vajont_Dam_1963.jpg",
+        "jezyk": ""
+      }
+    ]
+  }
+}

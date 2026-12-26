@@ -46,7 +46,7 @@
   Z.wywozSurowcow = function (stan, k, n) {
     const c = Z.kontrola(stan, k, n), w = {}; if (!c || !Object.keys(c.sur).length) return w;
     const o = Z.zlozaNarodu(stan, k), inni = Object.keys(D(stan, k).u).filter(x => x !== n).map(x => Z.kontrola(stan, k, x)).filter(Boolean);
-    for (const [s, q] of Object.entries(c.sur)) if (o[s]) { const razem = q + inni.reduce((a, x) => a + (x.sur[s] || 0), 0); w[s] = zaokr(o[s] * q / Math.max(100, razem), 100); }
+    for (const [s, q] of Object.entries(c.sur)) if (o[s]) { const razem = q + inni.reduce((a, x) => a + (x.sur[s] || 0), 0); w[s] = zaokr(Math.min(o[s], Z.limitDaniny ? Z.limitDaniny(s) : Infinity) * q / Math.max(100, razem), 100); }   // ten sam limit na kraj co u satelity (js/satelity.js)
     return w;
   };
   Z.wywozKraju = (stan, k, s) => { const K = stan.wp && stan.wp.k[k]; if (!K || !K.kg) return 0; return Object.keys(K.kg).reduce((a, n) => a + (Z.wywozSurowcow(stan, k, n)[s] || 0), 0); };
@@ -104,9 +104,9 @@
       const u = (stan.wp.k[k].kg || {})[n]; if (!u || !u.sur || !Object.keys(u.sur).length) continue;
       const w = Z.wywozSurowcow(stan, k, n); if (!Object.keys(w).length) continue;
       if (!Z.wywozMozliwy(stan, k, n)) { N.raport.push(`🌐 ${naz(stan, k)}: wywóz surowców wstrzymany – szlak morski jest zablokowany.`); continue; }
-      const koszt = Z.kosztWywozu(stan, k, n, w); if (N.skarb < koszt) continue;
+      const koszt = Z.kosztWywozu(stan, k, n, w); if (N.skarb < koszt) { N.raport.push(`🌐 ${naz(stan, k)}: brak ${Z.kasa(koszt)} na przewóz, surowce zostają w kraju.`); continue; }
       N.skarb = zaokr(N.skarb - koszt); N.wyw = N.wyw || {}; const jest = [];
-      for (const [s, q] of Object.entries(w)) { const x = zaokr((N.wyw[k + '|' + s] || 0) + q, 100), c = Math.floor(x + 1e-9); N.wyw[k + '|' + s] = zaokr(x - c, 100); if (c) { W.dodajSurowiec(stan, n, s, c); jest.push(`${Z.SUROWCE[s].nazwa.toLowerCase()} ${Z.ilosc(s, c)}`); } }
+      for (const [s, q] of Object.entries(w)) { const x = zaokr((N.wyw[k + '|' + s] || 0) + q, 100), c = Math.floor(x + 1e-9); N.wyw[k + '|' + s] = zaokr(x - c, 100); if (c) { W.dodajSurowiec(stan, n, s, c, Z.ZASADY.zaleznosc.nadwyzka); jest.push(`${Z.SUROWCE[s].nazwa.toLowerCase()} ${Z.ilosc(s, c)}`); } }
       if (jest.length) N.raport.push(`🌐 ${naz(stan, k)}, wywóz: ${jest.join(', ')}${koszt ? ` (przewóz ${Z.kasa(koszt)})` : ''}.`);
     }
   });
@@ -143,7 +143,7 @@
       const suwak = (id, nazwa, v, max, wynik) => `<label class="sat-suwak"><span>${nazwa}</span><input type="range" min="0" max="${max}" step="${F.krok}" value="${v}" data-kontrola="${id}" aria-label="Ile procent"><b data-proc>${v}%</b><span class="zielony" data-wynik>${wynik}</span></label>`;
       return `<h3 class="sekcja">🏦 ${c.P.nazwa} ${temat('kontrola')} <small class="${x ? 'czerwony' : 'zielony'}">${x ? `sprzeciw kraju: wpływy ${znak(-x)} na turę` : 'bez sprzeciwu kraju'}</small></h3><div class="sat-suwaki">
         ${suwak('pod', `${ikona('skarb')} Podatki <small class="wyciszony">do ${c.P.pod}%</small>`, c.pod, c.P.pod, `${kasa(Z.zPodatkowKraju(s, k, ja))} na turę`)}
-        ${Object.keys(zl).map(q => (c.P.sur ? suwak(q, `${surowiec(q)} ${esc(Z.SUROWCE[q].nazwa)} <small class="wyciszony">z ${ilosc(q, zl[q])}</small>`, c.sur[q] || 0, c.P.sur, `${ilosc(q, w[q] || 0)} na turę`) : `<div class="sat-suwak"><span>${surowiec(q)} ${esc(Z.SUROWCE[q].nazwa)}</span><small class="wyciszony">🔒 wywóz od ${F.poziomy[1].od}%</small></div>`)).join('')}</div>
+        ${Object.keys(zl).map(q => (c.P.sur ? suwak(q, `${surowiec(q)} ${esc(Z.SUROWCE[q].nazwa)} <small class="wyciszony">z ${ilosc(q, Math.min(zl[q], Z.limitDaniny(q)))}</small>`, c.sur[q] || 0, c.P.sur, `${ilosc(q, w[q] || 0)} na turę`) : `<div class="sat-suwak"><span>${surowiec(q)} ${esc(Z.SUROWCE[q].nazwa)}</span><small class="wyciszony">🔒 wywóz od ${F.poziomy[1].od}%</small></div>`)).join('')}</div>
         <div class="rzad" style="margin:8px 0">${wyprowadz(k)}${koszt ? `<small class="wyciszony">przewóz surowców ${kasa(koszt)} na turę</small>` : ''}</div>`;
     }, obsluga: (o, k) => o.querySelectorAll('[data-kontrola]').forEach(r => {
       const id = r.dataset.kontrola; r.oninput = () => { r.parentNode.querySelector('[data-proc]').textContent = r.value + '%'; };

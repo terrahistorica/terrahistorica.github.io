@@ -5,10 +5,12 @@
 // sceny nr 12 (numery od 0). Zasady:
 //   1. ziemia na trasie strzałki zmienia właściciela razem z jej grotem,
 //   2. gdy opowieść cofa się do wcześniejszej daty, każdy rejon ma swój czas: rusza się tylko front w pobliżu wydarzeń tych scen,
-//   3. reszta frontu idzie za datami scen, jak dawniej.
+//   3. reszta frontu idzie za datami scen, jak dawniej,
+//   4. na końcu porządki (kronika-porzadki-frontu.js): bez fałszywych dziur za frontem i wysp przed nim.
 // Kratka nigdy nie „oddaje” ziemi tylko dlatego, że cofnęła się data. Plan liczy się sam przy starcie kroniki, także po zmianach w edytorze.
 
 import { czytajDate } from './kronika-czas.js';
+import { porzadkujFront } from './kronika-porzadki-frontu.js';
 
 /** Rodzaje strzałek, które przesuwają front (loty, rejsy, ewakuacje, transporty i desanty powietrzne go nie ruszają). */
 export const RUCHY_FRONTU = new Set(['natarcie', 'natarcie-pomocnicze', 'wielkie-natarcie', 'inwazja-pelnoskalowa', 'przelamanie', 'poscig', 'okrazenie', 'oskrzydlenie',
@@ -50,7 +52,7 @@ function trasaKm(pkt) {
  * dane – daneFrontu (strony z T i U w dniach od dzien0); dni – dniFrontu; kroki[i] – [{ k, o, pkt, rok }] obiekty sceny i (pkt – pokazana trasa).
  * → { strony: [{ T, U, dalsze }] w czasie scen, strzalki: [{ i, nr, kratki, … }] }
  */
-export function planFrontu({ dane, dni, kroki }) {
+export function planFrontu({ dane, dni, kroki, porzadki = true }) {
   const n = dni.length, d0 = dane.dzien0, hi = new Float64Array(n), lo = new Float64Array(n), bieg = new Int32Array(n);
   // biegi: kawałki opowieści, w których data tylko rośnie; powrót do wcześniejszej daty zaczyna nowy bieg
   let nr = 0, ostatni = null;
@@ -102,6 +104,7 @@ export function planFrontu({ dane, dni, kroki }) {
   const starty = sceny.map(l => Math.min(...l.map(i => lo[i]).filter(Number.isFinite), Infinity)), konce = sceny.map(l => Math.max(...l.map(i => hi[i])));
   for (const s of strzalki) konce[bieg[s.i]] = Math.max(konce[bieg[s.i]], s.b);
 
+  const najdalej = Math.max(...konce) + DODATEK, spoznienie = dane.spoznienie ?? 0;                           // o tyle dni linia z map może być późniejsza niż koniec opowieści o rejonie
   const poczatki = new Array(n).fill(null);                                                                   // pierwszy dzień strzałek sceny
   for (const s of strzalki) poczatki[s.i] = Math.min(poczatki[s.i] ?? Infinity, s.a);
 
@@ -116,6 +119,7 @@ export function planFrontu({ dane, dni, kroki }) {
     return null;
   }
 
+  const daneStron = [];
   const strony = dane.strony.map(st => {
     const { nx, ny, lat1, lon0, dy, dx } = st.siatka, N = nx * ny;
     // zdarzenia kratki w kolejności: zajęcie, utrata, następne zajęcie…
@@ -128,6 +132,7 @@ export function planFrontu({ dane, dni, kroki }) {
       return ileM > N * 0.004 ? m - 0.5 : Infinity;
     });
     const wazne = (D, e) => D > -5000 && D < nigdy[e];
+    daneStron.push({ pola, wazne });
 
     // 1. rejony: który bieg opowiada o tej kratce w tym dniu (w blokach 4 × 4 kratki – wystarczy do podziału)
     const BL = 4, bx = Math.ceil(nx / BL), bieGi = new Map();
@@ -140,10 +145,11 @@ export function planFrontu({ dane, dni, kroki }) {
       let naj = Infinity;
       r = -1;
       for (let b = 0; b < ile; b++) {
-        if (konce[b] + DODATEK < D) continue;                                                                   // ten kawałek opowieści do tego dnia nie dochodzi
+        if (konce[b] + DODATEK < D && (D - konce[b] > spoznienie || D > najdalej)) continue;                    // ten kawałek opowieści do tego dnia nie dochodzi
         let m = 4000 + Math.max(0, Math.min(5000, starty[b]) - D);
+        const zaDzien = konce[b] + DODATEK < D ? 1 : 7;                                                        // km za każdy dzień różnicy
         for (const p of miejsca[b]) {
-          const dni_ = D < p.a ? p.a - D : D > p.b ? D - p.b : 0, w = Math.hypot((p.lat - lat) * KM, (p.lng - lng) * kx) + 7 * dni_ + p.kara;
+          const dni_ = D < p.a ? p.a - D : D > p.b ? D - p.b : 0, w = Math.hypot((p.lat - lat) * KM, (p.lng - lng) * kx) + zaDzien * dni_ + p.kara;
           if (w < m) m = w;
         }
         if (m + 25 < naj) { naj = m; r = b; }                                                                  // przy podobnej odległości – wcześniejsza opowieść
@@ -210,6 +216,7 @@ export function planFrontu({ dane, dni, kroki }) {
           let t = null;
           if (czyja[e][c] >= 0 && tauStrz[e][c] > po) { t = tauStrz[e][c]; strzalki[czyja[e][c]].kratki++; } else {
             const r0 = biegKratki(e, i, j, D);
+            if (r0 >= 0 && konce[r0] + DODATEK < D && sceny[r0].at(-1) + 0.9 > po) t = sceny[r0].at(-1) + 0.9;         // skraj rejonu: razem z końcem opowieści o nim
             if (r0 >= 0) for (let r = r0; r < ile && t == null; r++) t = scenaDnia(r, D, po);
           }
           if (t == null) break;
@@ -311,6 +318,11 @@ export function planFrontu({ dane, dni, kroki }) {
       }
     }
     delete s.zajete;
+  }
+  if (porzadki) {
+    const wydarzenia = kroki.map(l => l.filter(x => x.o?.typ === 'znacznik' && Number.isFinite(x.o.lat)).map(x => ({ lat: x.o.lat, lng: x.o.lng })));
+    const pierwsza = Math.max(0, dni.findIndex(s => s?.widac && s.do != null));
+    strony.forEach((strona, q) => porzadkujFront({ strona, ...daneStron[q], strzalki, wydarzenia, hi, bieg, pierwsza, NIGDY, OD_GROTU }));
   }
   return { strony, strzalki, bieg };
 }

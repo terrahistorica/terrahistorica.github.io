@@ -38,8 +38,10 @@
   };
 
   // ---- Przed końcem tury: sprawy, które czekają ----
+  // najwyżej 10 wierszy; ustawy, ministrowie i generałowie mają zawsze swoje miejsce
+  const ZAWSZE = ['ust', 'min', 'gen'], listaWaznych = l => { const st = l.filter(x => ZAWSZE.includes(x.id)); return l.filter(x => !ZAWSZE.includes(x.id)).slice(0, 10 - st.length).concat(st); };
   WO.listaKonca = function (dalej) {
-    const l = pam('lista') === false ? [] : M.porady(UI.stan, UI.ja).filter(x => x.wazne).slice(0, 6);
+    const l = pam('lista') === false ? [] : listaWaznych(M.porady(UI.stan, UI.ja).filter(x => x.wazne));
     if (!l.length) { dalej(); return; }
     const o = okno(`<h2>${ikona('zadania')} Przed końcem tury</h2>
       <div class="do-zrobienia">${l.map(x => `<button data-otworz="${esc(x.okno)}">${esc(x.t)} <span>→</span></button>`).join('')}</div>

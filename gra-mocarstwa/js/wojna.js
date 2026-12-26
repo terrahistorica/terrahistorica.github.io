@@ -145,7 +145,7 @@
     const k = Z.kosztCwiczen(stan, n, co);
     return N.skarb < k.pieniadze ? `Za mało pieniędzy (potrzeba ${Z.kasa(k.pieniadze)}).` : N.sur.ropa < k.sur.ropa ? 'Brakuje ropy.' : null;
   };
-  // szkoły i licea: żołnierze uczą się szybciej
+  // licea i uczelnie: żołnierze uczą się szybciej
   Z.zyskCwiczen = (stan, n, co) => Math.round(F.cwiczenia[co].ile * (1 + (Z.premiaSzkolWojska ? Z.premiaSzkolWojska(stan, n) : 0) + zeSztabu(stan, n, 'szkoleniowiec')) * 10) / 10;
   AKCJE.cwiczenia = function (stan, n, a, N) {
     const b = Z.bladCwiczen(stan, n, a.co, a.z); if (b) return zle(b);
@@ -418,7 +418,7 @@
     if (!Z.mocarstwo(stan, n)) return;
     const A = armia(stan, n), D = F.doswiadczenie, wr = Z.wrogowie(stan, n), G = F.generalowie;
     // nowi rekruci rozcieńczają doświadczenie
-    const zol = Z.zolnierze(N); if (A.zol > 0 && zol > A.zol * 1.02) A.dosw *= A.zol / zol; A.zol = Math.round(zol);
+    const zol = Z.zolnierze(N); if (A.zol > 0 && zol > A.zol * 1.02) A.dosw = (A.dosw * A.zol + Z.doswiadczenieRekrutow(stan, n) * (zol - A.zol)) / zol; A.zol = Math.round(zol);   // nowi żołnierze przychodzą z tym, czego nauczyły ich licea i uczelnie
     A.dosw = ogr(Math.round((A.dosw + (wr.length ? D.wojna * Math.min(D.wojny, wr.length) * (1 + perk(N, 'doswiadczenie') + zeSztabu(stan, n, 'szkoleniowiec')) : -D.spadek)) * 10) / 10, 0, 100);
     if (A.cwR !== stan.runda - 1 && !wr.length) A.wysz = Math.max(Math.min(A.wysz, Math.round((Z.premiaSzkolWojska ? Z.premiaSzkolWojska(stan, n) : 0) * F.wyszkolenie.dno)), Math.round((A.wysz - F.wyszkolenie.spadek) * 10) / 10, 0);
     for (const g of A.gen) {
@@ -439,7 +439,8 @@
     const wr = Z.wrogowie(stan, n), A = Z.armia(stan, n), k = Z.konferencjaNarodu(stan, n);
     if (k) dodaj({ id: 'konf', w: 96, t: `Konferencja pokojowa: wybierz warunki dla państwa ${naz(stan, k.prz)}.`, okno: 'dowodztwo:konferencja', wazne: true });
     for (const x of wr) { if (!Z.bladKonferencji(stan, n, x)) dodaj({ id: 'konfz' + x, w: 70, t: `Wygrywasz z państwem ${naz(stan, x)}. Możesz zażądać konferencji pokojowej.`, okno: 'dowodztwo:konferencja' }); const z = Z.zaopatrzenieFrontu(stan, n, x).v; if (z < 70) dodaj({ id: 'zaop' + x, w: 66, t: `Słabe zaopatrzenie frontu (${naz(stan, x)}): ${z}%. Wyślij konwoje.`, okno: 'dowodztwo:fronty' }); }
-    if (wr.length && !A.gen.length) dodaj({ id: 'gen', w: 62, t: 'Prowadzisz wojnę bez generała. Mianuj dowódcę.', okno: 'dowodztwo:generalowie' });
+    // generałowie: wolne miejsca i ktoś, na kogo stać skarbiec
+    if (Z.mocarstwo(stan, n) && A.gen.length < F.generalowie.max && (A.kand || []).some(g => Z.kosztGenerala(stan, n, g) <= N.skarb)) dodaj({ id: 'gen', w: wr.length && !A.gen.length ? 62 : 56, t: wr.length && !A.gen.length ? 'Prowadzisz wojnę bez generała. Mianuj dowódcę.' : `Generałowie: ${A.gen.length} z ${F.generalowie.max}. Możesz mianować następnego.`, okno: 'dowodztwo:generalowie', wazne: true });
     const op = Z.okupacje(stan, n).filter(x => Z.zmianaOporu(stan, n, x) > 0).length; if (op) dodaj({ id: 'okup', w: 60, t: 'Na zajętej ziemi rośnie opór. Zostaw tam załogę.', okno: 'dowodztwo:okupacja' });
     if (!wr.length && stan.runda > 5 && A.wysz < 20 && N.skarb > 40) dodaj({ id: 'cwicz', w: 24, t: 'Wojsko jest słabo wyszkolone. Zorganizuj ćwiczenia.', okno: 'dowodztwo:armia' });
   });

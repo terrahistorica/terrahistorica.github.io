@@ -109,7 +109,7 @@ export const napisyNagrania = k => (Array.isArray(k.napisy) ? k.napisy : []).fil
 export const MAKS_STRON = 7;
 const KOLOR_PLANU = '#c98bff';            // „co by było, gdyby” – kolor, którego nie ma żadna prawdziwa strzałka
 const PRZERWANE = Symbol('przerwane');
-const PREDKOSCI = [0.5, 0.75, 1, 1.5, 1.75, 2];
+const PREDKOSCI = [0.5, 0.75, 1, 1.25, 1.5, 1.75, 2, 2.25, 2.5, 2.75, 3];
 const predkoscTekst = p => `${String(p).replace('.', ',')}×`;
 const KLUCZ_PREDKOSCI = 'studio:kronika-predkosc';
 const KLUCZ_SEPII = 'studio:kronika-sepia';       // '1' = zdjęcia w sepii

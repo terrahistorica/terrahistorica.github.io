@@ -156,6 +156,51 @@ window.EKSPORT = {
       IRL: 2,        // Irlandia
       ECU: 1,        // Ekwador
       MMR: 1         // Mjanma
+    },
+    // materiały (26.12.2026): boksyt dla hut aluminium i cztery gotowe materiały – też przybliżone
+    boksyt: {
+      GIN: 8,        // Gwinea
+      JAM: 3,        // Jamajka
+      KAZ: 2,        // Kazachstan
+      GRC: 2,        // Grecja
+      GUY: 1,        // Gujana
+      SLE: 1,        // Sierra Leone
+      GHA: 1         // Ghana
+    },
+    aluminium: {
+      NOR: 4,        // Norwegia
+      ISL: 3,        // Islandia
+      MYS: 3,        // Malezja
+      MOZ: 2,        // Mozambik
+      NZL: 1,        // Nowa Zelandia
+      GRC: 1         // Grecja
+    },
+    elektronika: {
+      TWN: 6,        // Tajwan
+      MYS: 4,        // Malezja
+      NLD: 3,        // Holandia
+      THA: 2,        // Tajlandia
+      PHL: 2,        // Filipiny
+      IRL: 2,        // Irlandia
+      CZE: 1,        // Czechy
+      HUN: 1         // Węgry
+    },
+    chemikalia: {
+      BEL: 5,        // Belgia
+      NLD: 5,        // Holandia
+      IRL: 3,        // Irlandia
+      MAR: 2,        // Maroko
+      KWT: 2,        // Kuwejt
+      NOR: 1,        // Norwegia
+      JOR: 1         // Jordania
+    },
+    cement: {
+      GRC: 3,        // Grecja
+      PRT: 3,        // Portugalia
+      THA: 3,        // Tajlandia
+      DZA: 2,        // Algieria
+      BEL: 2,        // Belgia
+      BGD: 1         // Bangladesz
     }
   },
 
@@ -245,6 +290,39 @@ window.EKSPORT = {
       205: 3,        // Irlandia
       40: 2,         // Kuba
       368: 1         // Litwa
+    },
+    // materiały (26.12.2026): boksyt dla hut aluminium i cztery gotowe materiały – też przybliżone
+    boksyt: {
+      115: 6,        // Surinam
+      310: 5,        // Węgry
+      350: 3,        // Grecja
+      850: 1         // Holenderskie Indie Wschodnie
+    },
+    aluminium: {
+      310: 1,        // Węgry
+      315: 1,        // Czechosłowacja
+      380: 1,        // Szwecja
+      385: 5         // Norwegia
+    },
+    elektronika: {
+      210: 5,        // Holandia
+      211: 1,        // Belgia
+      315: 2,        // Czechosłowacja
+      380: 2         // Szwecja
+    },
+    chemikalia: {
+      155: 5,        // Chile (saletra)
+      210: 3,        // Holandia
+      211: 4,        // Belgia
+      315: 2,        // Czechosłowacja
+      385: 3         // Norwegia
+    },
+    cement: {
+      211: 5,        // Belgia
+      235: 1,        // Portugalia
+      315: 2,        // Czechosłowacja
+      380: 2,        // Szwecja
+      390: 4         // Dania
     }
   },
 
@@ -323,6 +401,33 @@ window.EKSPORT = {
       210: 3,        // Holandia
       350: 1,        // Grecja
       385: 1         // Norwegia
+    },
+    // materiały (26.12.2026): boksyt dla hut aluminium i cztery gotowe materiały – też przybliżone
+    boksyt: {
+      115: 2,        // Surinam
+      350: 1         // Grecja
+    },
+    aluminium: {
+      225: 5,        // Szwajcaria
+      385: 4         // Norwegia
+    },
+    elektronika: {
+      210: 2,        // Holandia
+      225: 3,        // Szwajcaria
+      380: 3,        // Szwecja
+      390: 1         // Dania
+    },
+    chemikalia: {
+      155: 8,        // Chile (saletra)
+      210: 2,        // Holandia
+      225: 3,        // Szwajcaria
+      385: 2         // Norwegia
+    },
+    cement: {
+      210: 1,        // Holandia
+      225: 1,        // Szwajcaria
+      380: 2,        // Szwecja
+      390: 5         // Dania
     }
   },
 
@@ -406,6 +511,34 @@ window.EKSPORT = {
       205: 3,        // Irlandia
       310: 3,        // Węgry
       355: 3         // Bułgaria
+    },
+    // materiały (26.12.2026): boksyt dla hut aluminium i cztery gotowe materiały – też przybliżone
+    boksyt: {
+      115: 6,        // Surinam
+      310: 4,        // Węgry
+      350: 2,        // Grecja
+      850: 2         // Holenderskie Indie Wschodnie
+    },
+    aluminium: {
+      305: 3,        // Austria
+      310: 2,        // Węgry
+      385: 4         // Norwegia
+    },
+    elektronika: {
+      210: 4,        // Holandia
+      211: 2,        // Belgia
+      315: 2         // Czechosłowacja
+    },
+    chemikalia: {
+      155: 4,        // Chile (saletra)
+      210: 2,        // Holandia
+      211: 3,        // Belgia
+      385: 3         // Norwegia
+    },
+    cement: {
+      211: 4,        // Belgia
+      235: 1,        // Portugalia
+      390: 3         // Dania
     }
   },
 
@@ -499,6 +632,45 @@ window.EKSPORT = {
       355: 3,        // Bułgaria
       775: 3,        // Birma
       360: 2         // Rumunia
+    },
+    // materiały (26.12.2026): boksyt dla hut aluminium i cztery gotowe materiały – też przybliżone
+    boksyt: {
+      51: 8,         // Jamajka
+      115: 5,        // Surinam
+      310: 3,        // Węgry
+      350: 3,        // Grecja
+      438: 4,        // Gwinea
+      452: 1         // Ghana
+    },
+    aluminium: {
+      225: 2,        // Szwajcaria
+      305: 3,        // Austria
+      315: 1,        // Czechosłowacja
+      385: 6,        // Norwegia
+      471: 2         // Kamerun
+    },
+    elektronika: {
+      210: 5,        // Holandia
+      211: 2,        // Belgia
+      225: 3,        // Szwajcaria
+      380: 3,        // Szwecja
+      390: 2         // Dania
+    },
+    chemikalia: {
+      155: 2,        // Chile
+      210: 4,        // Holandia
+      211: 4,        // Belgia
+      225: 3,        // Szwajcaria
+      315: 2,        // Czechosłowacja
+      385: 3         // Norwegia
+    },
+    cement: {
+      211: 4,        // Belgia
+      235: 2,        // Portugalia
+      315: 2,        // Czechosłowacja
+      350: 2,        // Grecja
+      360: 3,        // Rumunia
+      390: 3         // Dania
     }
   }
 };

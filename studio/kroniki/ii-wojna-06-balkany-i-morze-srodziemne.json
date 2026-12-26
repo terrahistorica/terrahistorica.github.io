@@ -21,23 +21,14 @@
  "materialy": [
   {
    "rodzaj": "portret",
-   "osoba": "mussolini",
-   "tytul": "Benito Mussolini",
-   "szukaj": "Benito Mussolini",
-   "kroki": [
-    "w6-4-1"
-   ],
-   "id": "m1"
-  },
-  {
-   "rodzaj": "portret",
    "osoba": "antonescu",
    "tytul": "gen. Ion Antonescu",
    "szukaj": "Ion Antonescu",
    "kroki": [
-    "w6-1-1"
+    "w6-1-4"
    ],
-   "id": "m2"
+   "id": "m2",
+   "gotowe": "studio/kroniki/media/portret-antonescu.jpg"
   },
   {
    "rodzaj": "portret",
@@ -47,21 +38,8 @@
    "kroki": [
     "w6-2-1"
    ],
-   "id": "m3"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "michal",
-   "tytul": "król Michał I",
-   "szukaj": "Michael I of Romania 1944",
-   "kroki": [
-    "w6-2-1a",
-    "w6-3-2b",
-    "w6-3-2c",
-    "w6-3-2d",
-    "w6-3-8"
-   ],
-   "id": "m4"
+   "id": "m3",
+   "gotowe": "studio/kroniki/media/portret-metaksas.jpg"
   },
   {
    "rodzaj": "portret",
@@ -69,10 +47,10 @@
    "tytul": "adm. Andrew Cunningham",
    "szukaj": "Andrew Cunningham admiral",
    "kroki": [
-    "w6-4-3",
-    "w6-4-4"
+    "w6-4-3"
    ],
-   "id": "m5"
+   "id": "m5",
+   "gotowe": "studio/kroniki/media/portret-cunningham.jpg"
   },
   {
    "rodzaj": "portret",
@@ -82,7 +60,8 @@
    "kroki": [
     "w6-2-3"
    ],
-   "id": "m6"
+   "id": "m6",
+   "gotowe": "studio/kroniki/media/portret-papagos.jpg"
   },
   {
    "rodzaj": "portret",
@@ -92,7 +71,8 @@
    "kroki": [
     "w6-6-2"
    ],
-   "id": "m7"
+   "id": "m7",
+   "gotowe": "studio/kroniki/media/portret-somerville.jpg"
   },
   {
    "rodzaj": "portret",
@@ -102,7 +82,8 @@
    "kroki": [
     "w6-3-2b"
    ],
-   "id": "m8"
+   "id": "m8",
+   "gotowe": "studio/kroniki/media/portret-list.jpg"
   },
   {
    "rodzaj": "portret",
@@ -112,7 +93,8 @@
    "kroki": [
     "w6-3-4"
    ],
-   "id": "m9"
+   "id": "m9",
+   "gotowe": "studio/kroniki/media/portret-pavelic.jpg"
   },
   {
    "rodzaj": "zdjecie",
@@ -121,7 +103,8 @@
    "podpis": "Niemieccy żołnierze w Atenach, 1941 r. Zdjęcie propagandowe.",
    "po": "w6-3-9",
    "propaganda": true,
-   "id": "m10"
+   "id": "m10",
+   "gotowe": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv_Bild_101I-164-0368-04%2C_Athen%2C_Hakenkreuzflagge_auf_der_Akropolis.jpg?width=1280"
   },
   {
    "rodzaj": "portret",
@@ -129,9 +112,10 @@
    "tytul": "gen. Kurt Student",
    "szukaj": "Kurt Student general",
    "kroki": [
-    "w6-3-10"
+    "w6-3-10a"
    ],
-   "id": "m11"
+   "id": "m11",
+   "gotowe": "studio/kroniki/media/portret-student.jpg"
   },
   {
    "rodzaj": "portret",
@@ -139,9 +123,10 @@
    "tytul": "gen. Bernard Freyberg",
    "szukaj": "Bernard Freyberg",
    "kroki": [
-    "w6-3-10a"
+    "w6-3-10"
    ],
-   "id": "m12"
+   "id": "m12",
+   "gotowe": "studio/kroniki/media/portret-freyberg.jpg"
   },
   {
    "rodzaj": "portret",
@@ -151,8 +136,18 @@
    "kroki": [
     "w6-6-10"
    ],
-   "id": "m13"
+   "id": "m13",
+   "gotowe": "studio/kroniki/media/portret-kesselring.jpg"
   }
+ ],
+ "slownik": [
+  "ultimatum | żądanie z groźbą: albo zgoda, albo wojna",
+  "ustasze | chorwaccy faszyści, którzy rządzili u boku Hitlera i Mussoliniego",
+  "partyzanci, partyzantów | walczący na tyłach wroga, poza regularnym wojskiem",
+  "lotniskowiec | wielki okręt, z którego startują samoloty",
+  "konwój | statki, które płyną razem pod osłoną okrętów",
+  "Oś, Osi | sojusz Niemiec, Włoch i Japonii oraz ich sprzymierzeńców",
+  "arbitraż, rozstrzyga | rozstrzygnięcie sporu przez kogoś trzeciego"
  ],
  "wlasne": [
   {
@@ -1938,13 +1933,24 @@
    "kamera": true,
    "zoom": 6,
    "kalendarz": "11 czerwca 1940",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     36.8,
+     15
+    ],
+    "ile": 3
+   },
+   "efekt": "syrena"
   },
   {
    "typ": "obiekt",
    "id": "w6-4-2",
    "tekst": "Pierwsza bitwa pancerników na Morzu Śródziemnym kończy się bez rozstrzygnięcia.",
-   "kalendarz": "9 lipca 1940"
+   "kalendarz": "9 lipca 1940",
+   "ostrzal": "artyleria",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -1969,7 +1975,26 @@
    "id": "w6-1-1a",
    "tekst": "Wojsko węgierskie zajmuje przyznane ziemie. Miejscami zabija rumuńskich mieszkańców.",
    "kamera": false,
-   "kalendarz": "5 września 1940"
+   "kalendarz": "5 września 1940",
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "6 września 1940",
+     "miejsce": "Nagyvárad",
+     "gdzie": [
+      47.06,
+      21.93
+     ]
+    },
+    {
+     "data": "11 września 1940",
+     "miejsce": "Koloszwar",
+     "gdzie": [
+      46.77,
+      23.6
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2019,7 +2044,13 @@
    "tekst": "Niemieckie wojsko wjeżdża do Rumunii, żeby pilnować pól naftowych.",
    "kamera": true,
    "zoom": 6,
-   "kalendarz": "7 października 1940"
+   "kalendarz": "7 października 1940",
+   "zeton": "helm",
+   "efekt": "pociag",
+   "portret": "studio/kroniki/media/portret-antonescu.jpg",
+   "portretPodpis": "gen. Ion Antonescu",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Ion_Antonescu_1941.jpg"
   },
   {
    "typ": "wyczysc",
@@ -2049,7 +2080,12 @@
    "id": "w6-2-1",
    "tekst": "O trzeciej w nocy Grecja odrzuca włoskie ultimatum. Dzień greckiego „nie” do dziś jest tam świętem.",
    "kalendarz": "28 października 1940",
-   "wazna": true
+   "wazna": true,
+   "efekt": "telegraf",
+   "portret": "studio/kroniki/media/portret-metaksas.jpg",
+   "portretPodpis": "Joanis Metaksas",
+   "portretZrodlo": "Towarzystwo Archeologiczne w Atenach · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Ioannis_Metaxas_1937_cropped.jpg"
   },
   {
    "typ": "kamera",
@@ -2065,7 +2101,9 @@
    "id": "w6-2-1a",
    "tekst": "Włosi idą przez góry w deszczu i błocie.",
    "kamera": false,
-   "kalendarz": "28 października 1940"
+   "kalendarz": "28 października 1940",
+   "zeton": "helm",
+   "odglosy": "deszcz"
   },
   {
    "typ": "obiekt",
@@ -2082,7 +2120,10 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "28 października 1940",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "odglosy": "wiatr",
+   "snieg": true
   },
   {
    "typ": "obiekt",
@@ -2090,7 +2131,9 @@
    "tekst": "Brytyjczycy zakładają na Krecie bazę dla floty.",
    "kamera": true,
    "zoom": 6.4,
-   "kalendarz": "29 października 1940"
+   "kalendarz": "29 października 1940",
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -2099,7 +2142,25 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "11 listopada 1940",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     39,
+     18.4
+    ],
+    "ile": 3
+   },
+   "efekt": "syrena",
+   "odglosy": "morze",
+   "licznik": {
+    "do": 58,
+    "opis": "ofiar po stronie włoskiej"
+   },
+   "portret": "studio/kroniki/media/portret-cunningham.jpg",
+   "portretPodpis": "adm. Andrew Cunningham",
+   "portretZrodlo": "Yousuf Karsh · Wikimedia Commons, CC BY-SA 3.0 NL",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Andrew_Cunningham_1947.jpg"
   },
   {
    "typ": "zdjecie",
@@ -2115,13 +2176,18 @@
    "tekst": "Greckie wojsko przechodzi do ataku i wchodzi do Albanii.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "14 listopada 1940"
+   "kalendarz": "14 listopada 1940",
+   "efekt": "ostrzal",
+   "portret": "studio/kroniki/media/portret-papagos.jpg",
+   "portretPodpis": "gen. Aleksandros Papagos",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 4.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Alexandros_Papagos,_1954.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w6-2-3b",
    "tekst": "Grecy zajmują pierwsze duże miasto w Albanii. Kraj świętuje.",
-   "kalendarz": "14 listopada 1940"
+   "kalendarz": "14–22 listopada 1940"
   },
   {
    "typ": "kamera",
@@ -2171,7 +2237,16 @@
    "tekst": "Niemieckie bombowce ciężko uszkadzają brytyjski lotniskowiec. Luftwaffe zaczyna panować nad morzem.",
    "kamera": true,
    "zoom": 6.4,
-   "kalendarz": "10 stycznia 1941"
+   "kalendarz": "10 stycznia 1941",
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     37.2,
+     14.6
+    ],
+    "ile": 4
+   },
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -2179,7 +2254,13 @@
    "tekst": "Brytyjskie okręty ostrzeliwują Genuę i odpływają bez strat.",
    "kamera": true,
    "zoom": 6,
-   "kalendarz": "9 lutego 1941"
+   "kalendarz": "9 lutego 1941",
+   "ostrzal": "artyleria",
+   "odglosy": "morze",
+   "portret": "studio/kroniki/media/portret-somerville.jpg",
+   "portretPodpis": "adm. James Somerville",
+   "portretZrodlo": "William Timym · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:INF3-77_pt8_Admiral_Sir_James_Somerville.jpg"
   },
   {
    "typ": "obiekt",
@@ -2195,7 +2276,13 @@
    "tekst": "Mussolini sam przyjeżdża zobaczyć ofensywę. Po tygodniu widzi klęskę.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "9 marca 1941"
+   "kalendarz": "9 marca 1941",
+   "ostrzal": "artyleria",
+   "licznik": {
+    "do": 12000,
+    "przed": "ok.",
+    "opis": "Włochów zabitych i rannych"
+   }
   },
   {
    "typ": "plansza",
@@ -2221,7 +2308,38 @@
    "tekst": "W niecałe dwa miesiące Niemcy podbijają Jugosławię, Grecję i Kretę.",
    "rozdzial": true,
    "kalendarz": false,
-   "wazna": true
+   "wazna": true,
+   "snieg": false
+  },
+  {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Dowódcy na Bałkanach",
+   "podtytul": "wiosna 1941 r.",
+   "kolumny": [
+    {
+     "nazwa": "Alianci",
+     "flaga": "gr",
+     "wiersze": [
+      "Wojsko greckie | gen. Aleksandros Papagos",
+      "Bliski Wschód | gen. Archibald Wavell",
+      "Obrona Krety | gen. Bernard Freyberg",
+      "Flota na Morzu Śródziemnym | adm. Andrew Cunningham"
+     ]
+    },
+    {
+     "nazwa": "Niemcy",
+     "flaga": "de_nazi",
+     "wiersze": [
+      "2. Armia | Maximilian von Weichs",
+      "12. Armia | Wilhelm List",
+      "Desant na Kretę | Kurt Student",
+      "4. Flota Powietrzna | Alexander Löhr"
+     ]
+    }
+   ],
+   "zrodlo": "opisy wydarzeń tego rozdziału (źródła przy każdym wydarzeniu)",
+   "kalendarz": false
   },
   {
    "typ": "kamera",
@@ -2330,7 +2448,8 @@
    "id": "w6-3-1",
    "tekst": "Wojsko obala rząd, który dołączył do Osi. Wściekły Hitler każe zniszczyć Jugosławię.",
    "kalendarz": "27 marca 1941",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum"
   },
   {
    "typ": "obiekt",
@@ -2339,7 +2458,10 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "28 marca 1941",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -2348,7 +2470,8 @@
    "kamera": true,
    "zoom": 5.6,
    "kalendarz": "6 kwietnia 1941",
-   "wazna": true
+   "wazna": true,
+   "efekt": "czolgi"
   },
   {
    "typ": "obiekt",
@@ -2357,7 +2480,20 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "6 kwietnia 1941",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     45.8,
+     21.6
+    ],
+    "ile": 5
+   },
+   "efekt": "syrena",
+   "licznik": {
+    "do": 2274,
+    "opis": "ofiary znane z nazwiska, część szacunków mówi o 4 tys."
+   }
   },
   {
    "typ": "kamera",
@@ -2373,7 +2509,30 @@
    "id": "w6-3-2b",
    "tekst": "Z Bułgarii Niemcy rozcinają Jugosławię i obchodzą greckie umocnienia.",
    "kamera": false,
-   "kalendarz": "6 kwietnia 1941"
+   "kalendarz": "6 kwietnia 1941",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "7 kwietnia 1941",
+     "miejsce": "Skopje",
+     "gdzie": [
+      42,
+      21.43
+     ]
+    },
+    {
+     "data": "9 kwietnia 1941",
+     "miejsce": "Bitola",
+     "gdzie": [
+      41.03,
+      21.33
+     ]
+    }
+   ],
+   "portret": "studio/kroniki/media/portret-list.jpg",
+   "portretPodpis": "feldm. Wilhelm List",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-S36487,_Wilhelm_List.jpg"
   },
   {
    "typ": "obiekt",
@@ -2397,7 +2556,18 @@
    "id": "w6-3-2c",
    "tekst": "Druga armia jedzie na Zagrzeb i Belgrad.",
    "kamera": false,
-   "kalendarz": "6 kwietnia 1941"
+   "kalendarz": "6 kwietnia 1941",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "10 kwietnia 1941",
+     "miejsce": "w głąb kraju",
+     "gdzie": [
+      45.95,
+      15.95
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2422,7 +2592,11 @@
    "kamera": true,
    "zoom": 6,
    "kalendarz": "10 kwietnia 1941",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-pavelic.jpg",
+   "portretPodpis": "Ante Pavelić",
+   "portretZrodlo": "Willy Pragher · Wikimedia Commons, CC BY 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Ante_Paveli%C4%87_StAF_(3x4_cropped).jpg"
   },
   {
    "typ": "obiekt",
@@ -2446,7 +2620,18 @@
    "id": "w6-3-2d",
    "tekst": "Włosi zajmują Lublanę i wybrzeże Adriatyku.",
    "kamera": false,
-   "kalendarz": "11 kwietnia 1941"
+   "kalendarz": "11 kwietnia 1941",
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "11 kwietnia 1941",
+     "miejsce": "Lublana",
+     "gdzie": [
+      46.05,
+      14.51
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2489,7 +2674,26 @@
    "tekst": "Węgrzy zabierają Baczkę. Premier Teleki wolał się zabić, niż złamać układ z sąsiadem.",
    "kamera": true,
    "zoom": 8,
-   "kalendarz": "11 kwietnia 1941"
+   "kalendarz": "11 kwietnia 1941",
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "12 kwietnia 1941",
+     "miejsce": "Subotica",
+     "gdzie": [
+      46.1,
+      19.67
+     ]
+    },
+    {
+     "data": "14 kwietnia 1941",
+     "miejsce": "Nowy Sad",
+     "gdzie": [
+      45.26,
+      19.83
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2513,7 +2717,11 @@
    "id": "w6-3-6",
    "tekst": "Jugosławia poddaje się po 11 dniach. Zwycięzcy dzielą kraj między siebie.",
    "kalendarz": "17 kwietnia 1941",
-   "wazna": true
+   "wazna": true,
+   "licznik": {
+    "do": "254000–344000",
+    "opis": "jugosłowiańskich żołnierzy w niemieckiej niewoli"
+   }
   },
   {
    "typ": "obiekt",
@@ -2553,7 +2761,9 @@
    "tekst": "Australijczycy i Nowozelandczycy zatrzymują Niemców tam, gdzie kiedyś bronił się Leonidas.",
    "kamera": true,
    "zoom": 7,
-   "kalendarz": "24 kwietnia 1941"
+   "kalendarz": "24 kwietnia 1941",
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal"
   },
   {
    "typ": "kamera",
@@ -2569,7 +2779,9 @@
    "id": "w6-3-8",
    "tekst": "Flota zabiera około 50 tysięcy żołnierzy z plaż Grecji.",
    "kamera": false,
-   "kalendarz": "24 kwietnia 1941"
+   "kalendarz": "24 kwietnia 1941",
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -2626,7 +2838,13 @@
    "tekst": "Spadochroniarze lądują w czterech miejscach. O wyniku decyduje lotnisko Maleme.",
    "kalendarz": "20 maja 1941",
    "kamera": true,
-   "zoom": 6.8
+   "zoom": 6.8,
+   "zeton": "samolot",
+   "efekt": "samoloty",
+   "portret": "studio/kroniki/media/portret-student.jpg",
+   "portretPodpis": "gen. Kurt Student",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1979-128-26,_Bernhard-Hermann_Ramcke,_Kurt_Student_crop.jpg"
   },
   {
    "typ": "obiekt",
@@ -2651,7 +2869,18 @@
    "kamera": true,
    "zoom": 6.8,
    "kalendarz": "20 maja 1941",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "efekt": "karabin",
+   "licznik": {
+    "do": 6100,
+    "przed": "co najmniej",
+    "opis": "zabitych, rannych i zaginionych Niemców"
+   },
+   "portret": "studio/kroniki/media/portret-freyberg.jpg",
+   "portretPodpis": "gen. Bernard Freyberg",
+   "portretZrodlo": "Archives New Zealand · Wikimedia Commons, CC BY-SA 2.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:General_Freyberg.jpg"
   },
   {
    "typ": "zdjecie",
@@ -2665,7 +2894,16 @@
    "typ": "obiekt",
    "id": "w6-6-3",
    "tekst": "Lotnictwo zatapia dwa krążowniki i cztery niszczyciele, które bronią wyspy.",
-   "kalendarz": "21 maja 1941"
+   "kalendarz": "21 maja 1941",
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     36.3,
+     24.5
+    ],
+    "ile": 3
+   },
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -2673,7 +2911,14 @@
    "tekst": "Obrońcy uciekają przez góry na południe wyspy. Flota wywozi około połowy z nich.",
    "kamera": true,
    "zoom": 6.6,
-   "kalendarz": "28 maja 1941"
+   "kalendarz": "28 maja 1941",
+   "zeton": "okret",
+   "odglosy": "morze",
+   "licznik": {
+    "do": 18000,
+    "przed": "ok.",
+    "opis": "żołnierzy dociera do Egiptu"
+   }
   },
   {
    "typ": "film",
@@ -2689,7 +2934,7 @@
   {
    "typ": "plansza",
    "styl": "bilans",
-   "tytul": "Bałkany w sześćdziesiąt dni",
+   "tytul": "Bałkany w 57 dni",
    "podtytul": "6 kwietnia – 1 czerwca 1941 r.",
    "punkty": [
     "17 IV | Jugosławia podpisuje kapitulację",
@@ -2729,20 +2974,23 @@
    "id": "w6-6-7",
    "tekst": "Zimą na ulicach Aten ludzie umierają z głodu. Ofiar jest co najmniej 200 tysięcy.",
    "kalendarz": "1 lipca 1941",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
    "id": "w6-6-4",
    "tekst": "Powstaje największa organizacja greckiego ruchu oporu. Jej oddziały nazywają się ELAS.",
-   "kalendarz": "27 września 1941"
+   "kalendarz": "27 września 1941",
+   "muzyka": "napiecie"
   },
   {
    "typ": "obiekt",
    "id": "w6-6-12",
    "tekst": "Greccy partyzanci z dwóch wrogich obozów razem z Brytyjczykami wysadzają most kolejowy.",
    "kalendarz": "25 listopada 1942",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch"
   },
   {
    "typ": "wyczysc",
@@ -3154,7 +3402,9 @@
    "tekst": "U-Boot zatapia słynny lotniskowiec. Ginie tylko jeden marynarz.",
    "kamera": true,
    "zoom": 6,
-   "kalendarz": "13 listopada 1941"
+   "kalendarz": "13 listopada 1941",
+   "efekt": "wybuch",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -3162,7 +3412,9 @@
    "tekst": "Pancernik wybucha kilka minut po trafieniu. Ginie ponad 800 ludzi.",
    "kamera": true,
    "zoom": 6,
-   "kalendarz": "25 listopada 1941"
+   "kalendarz": "25 listopada 1941",
+   "efekt": "wybuch",
+   "odglosy": "morze"
   },
   {
    "typ": "zdjecie",
@@ -3179,7 +3431,9 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "18 grudnia 1941",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -3188,7 +3442,25 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "1 marca 1942",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     36.8,
+     15
+    ],
+    "ile": 5
+   },
+   "efekt": "syrena",
+   "licznik": {
+    "do": 6700,
+    "przed": "ponad",
+    "opis": "ton bomb w samym kwietniu"
+   },
+   "portret": "studio/kroniki/media/portret-kesselring.jpg",
+   "portretPodpis": "feldm. Albert Kesselring",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R93434,_Albert_Kesselring.jpg"
   },
   {
    "typ": "zdjecie",
@@ -3202,7 +3474,9 @@
    "typ": "obiekt",
    "id": "w6-6-9",
    "tekst": "Krążowniki zasłaniają konwój dymem przed włoskim pancernikiem.",
-   "kalendarz": "22 marca 1942"
+   "kalendarz": "22 marca 1942",
+   "ostrzal": "artyleria",
+   "odglosy": "morze"
   },
   {
    "typ": "kamera",
@@ -3218,7 +3492,8 @@
    "id": "w6-6-11",
    "tekst": "Z siedemnastu statków z zapasami dopływają dwa.",
    "kamera": false,
-   "kalendarz": "12 czerwca 1942"
+   "kalendarz": "12 czerwca 1942",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -3233,7 +3508,21 @@
    "id": "w6-4-5",
    "tekst": "Zostaje pięć z czternastu statków. Tankowiec „Ohio” dopływa ledwie żywy i ratuje wyspę.",
    "kalendarz": "10 sierpnia 1942",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     37.5,
+     13.3
+    ],
+    "ile": 3
+   },
+   "odglosy": "morze",
+   "licznik": {
+    "do": 32000,
+    "przed": "ok.",
+    "opis": "ton ładunku dopływa na Maltę"
+   }
   },
   {
    "typ": "zdjecie",
@@ -3249,7 +3538,13 @@
    "tekst": "Po tygodniach bombardowań załoga włoskiej wyspy poddaje się bez walki.",
    "kamera": true,
    "zoom": 6.2,
-   "kalendarz": "11 czerwca 1943"
+   "kalendarz": "11 czerwca 1943",
+   "ostrzal": "bomby",
+   "licznik": {
+    "do": 11000,
+    "przed": "ponad",
+    "opis": "Włochów w niewoli"
+   }
   },
   {
    "typ": "wyczysc",
@@ -3661,7 +3956,9 @@
    "tekst": "Brytyjczycy zajmują wyspy przy Turcji, ale Niemcy je odbijają. To jedna z ich ostatnich wygranych.",
    "kamera": false,
    "kalendarz": "8 września 1943",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -3686,7 +3983,16 @@
    "kamera": true,
    "zoom": 6,
    "kalendarz": "9 września 1943",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     42.2,
+     7.4
+    ],
+    "ile": 2
+   },
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -3695,7 +4001,105 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "2 grudnia 1943",
+   "wazna": true,
+   "ostrzal": "bomby",
+   "nalot": {
+    "z": [
+     42.2,
+     17.6
+    ],
+    "ile": 4
+   },
+   "efekt": "syrena",
+   "licznik": {
+    "do": 17,
+    "opis": "zatopionych statków, w tym dwa polskie"
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Bałkany walczą dalej",
+   "punkty": [
+    "X 1944 | Brytyjczycy wchodzą do Aten, a Niemcy się wycofują",
+    "20 X 1944 | Belgrad jest wolny",
+    "XII 1944 | W Atenach Grecy walczą już z Grekami",
+    "V 1945 | Załoga Krety składa broń jako jedna z ostatnich"
+   ],
+   "tekst": "W Jugosławii władzę przejmą partyzanci Josipa Broza Tity.",
+   "zrodlo": "opisy wydarzeń w tej i następnych kronikach serii",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
    "wazna": true
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Co Grecja odpowiedziała na włoskie ultimatum 28 października 1940 r.?",
+     "odpowiedzi": [
+      "„Tak”",
+      "„Nie”",
+      "Poprosiła o tydzień"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Rocznica tego „nie” do dziś jest w Grecji świętem."
+    },
+    {
+     "pytanie": "Kto wygrywał z Włochami zimą 1940/1941 r. w Albanii?",
+     "odpowiedzi": [
+      "Jugosłowianie",
+      "Bułgarzy",
+      "Grecy"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Mussolini liczył na szybkie zwycięstwo, a stracił około jednej czwartej Albanii."
+    },
+    {
+     "pytanie": "Dlaczego Hitler zaatakował Jugosławię?",
+     "odpowiedzi": [
+      "Wojsko obaliło tam rząd, który dołączył do Osi",
+      "Jugosławia napadła na Niemcy",
+      "Szukał złota"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Zamach stanu był 27 marca 1941 r. Niemcy uderzyli 6 kwietnia."
+    },
+    {
+     "pytanie": "Jak Niemcy dostali się na Kretę?",
+     "odpowiedzi": [
+      "Tunelem",
+      "Desantem z powietrza",
+      "Po moście z promów"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Stracili tylu spadochroniarzy, że Hitler nie powtórzył już tak dużego desantu."
+    },
+    {
+     "pytanie": "Kto dostał od króla brytyjskiego Krzyż Jerzego?",
+     "odpowiedzi": [
+      "Miasto Ateny",
+      "Żołnierze z Krety",
+      "Cała wyspa Malta"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "W kwietniu 1942 r. na małą wyspę spadło więcej bomb niż na Londyn."
+    },
+    {
+     "pytanie": "Co zrobili Niemcy, gdy Włochy zmieniły stronę?",
+     "odpowiedzi": [
+      "Zatopili pancernik „Roma” i zajęli włoskie ziemie",
+      "Oddali Grecji wyspy",
+      "Wycofali się do Austrii"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "„Romę” zatopiła bomba kierowana. Zginęło około 1400 marynarzy."
+    }
+   ]
   },
   {
    "typ": "plansza",

@@ -176,8 +176,7 @@ button { transition: background-color .15s, border-color .15s, color .15s; }
 .okno.srednie { width: min(620px, 94vw); }
 .okno.szerokie { width: min(960px, 94vw); }
 .okno.okno-scenariusze { width: min(1080px, 94vw); max-width: 94vw; max-height: 92dvh; }
-.okno-scenariusze .karta[data-scen] { padding: 16px 20px; background-position: left 72%; }
-.okno-scenariusze .karta[data-scen]:last-child { background-position: right 72%; }
+.okno-scenariusze .karta[data-scen] { padding: 16px 20px; min-height: 190px; }
 @media (min-width: 1100px) { .okno { max-width: 68vw; } }
 @media (max-width: 700px) { .okno { max-height: 86dvh; } }
 .okno h2 { margin: 0 0 14px; font: bold 25px/1.26 var(--szeryf); }
@@ -230,12 +229,11 @@ table.tabela { width: 100%; border-collapse: collapse; font-size: 13px; }
 .menu-start a:hover { color: var(--text); }
 .karty { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px,100%), 1fr)); gap: 12px; }
 .karta { background: var(--panel-2); border: 1px solid var(--border); border-radius: 12px; padding: 14px; cursor: pointer; text-align: left; white-space: normal; }
-button.karta[data-scen]:hover { background-color: var(--panel-hover); border-color: var(--accent); background-image: linear-gradient(100deg,#15283bfa,#102134bb),url(grafika/menu.jpg); background-size: 230% auto; }
-button.karta[data-scen]:last-child:hover { background-position: right 54%; }
+button.karta[data-scen]:hover { background-color: var(--panel-hover); border-color: var(--accent); background-image: linear-gradient(100deg,#15283bd9,#10213466 70%,#10213433),var(--obraz, url(grafika/menu.jpg)); background-position: 80% center; background-size: cover; }
 .karta:hover, .karta.wybrana { border-color: var(--accent); background-color: var(--panel-hover); }
 .karta h3 { margin: 0 0 4px; font-size: 17px; }
-[data-scen] { background: linear-gradient(100deg,#081623eb,#102134cf),url(grafika/menu.jpg) left 54% / 230% auto; padding: 22px; }
-[data-scen]:last-child { background-position: right 54%; }
+/* obraz roku (--obraz) po całej karcie; z lewej ciemniej, żeby napisy były czytelne */
+[data-scen] { background: linear-gradient(100deg,#081623eb,#081623b8 45%,#08162355),var(--obraz, url(grafika/menu.jpg)) 80% center / cover; padding: 22px; text-shadow: 0 1px 4px #000c; }
 .karta[data-scen] .rok { font: 600 38px var(--szeryf); color: var(--zloty); }
 [data-scen] p:last-child { color: #efe3c9; margin-top: 16px; }
 .karta .rok { color: var(--zloty); font-weight: 700; font-size: 13px; }
@@ -1218,6 +1216,10 @@ kbd { display: inline-block; min-width: 24px; padding: 2px 6px; margin-right: 6p
 .na-tech { position: relative; display: flex; flex-direction: column; gap: 3px; align-items: flex-start; text-align: left; white-space: normal; padding: 8px 10px; font-size: 13px; min-height: 58px; }
 .na-tech small { color: var(--muted); font-weight: 400; } .na-tech + .na-tech::before { content: ''; position: absolute; left: 22px; top: -15px; width: 2px; height: 14px; background: #ffffff2e; }
 .na-tech.znana { border-color: #3d7a55; background: #3d7a5533; } .na-tech.znana + .na-tech::before { background: #5fb883; } .na-tech.badana { border-color: var(--zloty); background: #d9a85a22; } .na-tech.dalej { opacity: .55; } .na-tech.wybrany { outline: 2px solid var(--zloty); outline-offset: 1px; opacity: 1; }
+.ek-mat { display: block; color: var(--muted); } .ek-cyb { grid-row: span 2; } .ek-cyb button { justify-content: flex-start; text-align: left; white-space: normal; }
+.na-badanie:has(button) { grid-template-columns: minmax(130px, auto) minmax(60px, 1fr) auto auto auto; }
+.na-przydzial { display: grid; gap: 8px; } .na-przydzial label { display: grid; grid-template-columns: 110px minmax(90px, 220px) 48px minmax(0, 1fr); gap: 12px; align-items: center; font-size: 13px; } .na-przydzial input { width: 100%; accent-color: var(--zloty); }
+@media (max-width: 620px) { .na-przydzial label { grid-template-columns: 90px minmax(0, 1fr) 44px; } .na-przydzial label .kr-skutki { grid-column: 1 / -1; } }
 @media (max-width: 900px) { .na-drzewko { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 620px) { .na-drzewko { grid-template-columns: minmax(0, 1fr); } .na-tech { min-height: 0; } .na-badanie { grid-template-columns: minmax(0, 1fr) auto; } .na-badanie .kr-slup { grid-column: 1 / -1; order: 3; } }
 
@@ -1285,7 +1287,7 @@ kbd { display: inline-block; min-width: 24px; padding: 2px 6px; margin-right: 6p
 .ek-kto { display: grid; gap: 3px; } .ek-karta.wybrana { outline: 2px solid var(--zloty); }
 .ek-karta > b { display: flex; align-items: center; gap: 7px; }
 .ek-rywal { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; width: 100%; padding-top: 6px; border-top: 1px solid #ffffff14; } .ek-rywal button { max-width: 100%; white-space: normal; text-align: left; }
-.ek-obszar { cursor: pointer; text-align: left; color: inherit; } .ek-obszar:hover { border-color: var(--zloty); }
+.ek-obszar { cursor: pointer; height: auto; white-space: normal; text-align: left; color: inherit; } .ek-obszar:hover { border-color: var(--zloty); }
 .eks-znak > span { display: grid; place-items: center; width: 100%; height: 100%; border-radius: 50%; background: color-mix(in srgb, var(--k) 72%, #0b1830); border: 2px solid #0b1830; box-shadow: 0 0 0 1.5px var(--k), 0 2px 6px #0008; cursor: pointer; }
 .eks-znak.wolny > span { background: #1b2c44d9; border-style: dashed; border-color: #cfdbe8; box-shadow: 0 2px 6px #0006; }
 .eks-znak.moj > span { box-shadow: 0 0 0 2.5px #ffdb83, 0 2px 6px #0008; }
@@ -1383,3 +1385,17 @@ button, button * { user-select: none; -webkit-user-drag: none; }
 }
 .org-handel { display: grid; gap: 3px; font-size: 13px; } .org-handel > div { display: grid; grid-template-columns: minmax(0, 1fr) 76px minmax(120px, auto); gap: 6px; align-items: center; min-height: 28px; padding: 0 2px; border-bottom: 1px solid #ffffff0f; } .org-handel b { text-align: right; font-variant-numeric: tabular-nums; } #org .org-handel .drogo { color: var(--zloty); }
 .org-hp { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 3px; } .org-hp button { height: 26px; min-width: 32px; padding: 1px 6px; font-size: 12.5px; } .org-hp .kup { border-color: #3d8f6a; } .org-hp .sprz { border-color: #b98a3a; }
+
+/* ---- Sztab wojenny, traktaty, wielka ekspansja (js/okno-sztabu.js, js/okno-ekspansji-wielka.js) ---- */
+.sz-tytul { margin: 12px 0 6px; font-size: 13px; } .sz-plany { grid-template-columns: repeat(auto-fit, minmax(165px, 1fr)); }
+.sz-plany > button { padding: 8px 10px; font-size: 13px; } .sz-plany > button.wybrany { border-color: #ffdb83; opacity: 1; box-shadow: inset 0 0 0 1px #ffdb83; }
+.sz-kroki { display: flex; gap: 6px; } .sz-kroki i { display: grid; justify-items: center; padding: 4px 10px; border: 1px dashed var(--border); border-radius: 8px; font-style: normal; font-size: 12px; color: var(--muted); } .sz-kroki i.jest { border: 1px solid #3d7a55; color: inherit; }
+.sz-lista { display: grid; gap: 4px; width: 100%; max-height: 190px; overflow: auto; } .sz-lista label { display: flex; flex-wrap: wrap; gap: 3px 6px; align-items: center; }
+.sz-prosba { display: inline-flex; flex-direction: column; gap: 3px; align-items: flex-start; } .sz-strona { display: grid; gap: 4px; width: 100%; } .sz-dwie { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); margin-top: 8px; }
+.sz-zm { display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; margin-bottom: 6px; } .sz-zm > span:first-child { flex: 1 1 160px; max-width: 320px; }
+.ek-gora { margin-bottom: 10px; }
+
+/* ---- Złoto na czas kryzysu (Sklep → Surowce) ---- */
+.zl-grupa { margin: 12px 0 6px; font-size: 13px; color: var(--muted); }
+.kr-karta.zl-zamknieta { opacity: .55; }
+.kr-karta.zl-czynna { border-color: #b8892f; }

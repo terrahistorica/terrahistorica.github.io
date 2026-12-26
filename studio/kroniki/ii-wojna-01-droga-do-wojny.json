@@ -24,7 +24,8 @@
    "podpis": "Marzec 1938 r. Takie zdjęcia miały pokazać, że cała Austria się cieszy. Fotografia propagandowa.",
    "po": "w1-1-1",
    "propaganda": true,
-   "id": "m1"
+   "id": "m1",
+   "gotowe": "studio/kroniki/media/heldenplatz-1938.jpg"
   },
   {
    "rodzaj": "portret",
@@ -34,7 +35,8 @@
    "kroki": [
     "w1-3-5"
    ],
-   "id": "m2"
+   "id": "m2",
+   "gotowe": "studio/kroniki/media/portret-chamberlain.jpg"
   },
   {
    "rodzaj": "zdjecie",
@@ -42,7 +44,8 @@
    "tytul": "Konferencja w Monachium",
    "podpis": "Przywódcy czterech państw po podpisaniu układu, 29–30 września 1938 r.",
    "po": "w1-1-2",
-   "id": "m3"
+   "id": "m3",
+   "gotowe": "studio/kroniki/media/monachium-1938.jpg"
   },
   {
    "rodzaj": "zdjecie",
@@ -50,7 +53,8 @@
    "tytul": "„Pokój dla naszych czasów”",
    "podpis": "Premier Chamberlain pokazuje kartkę z podpisem Hitlera, Londyn, 30 września 1938 r.",
    "po": "w1-1-2",
-   "id": "m4"
+   "id": "m4",
+   "gotowe": "studio/kroniki/media/chamberlain-heston-1938.jpg"
   },
   {
    "rodzaj": "portret",
@@ -60,17 +64,8 @@
    "kroki": [
     "w1-3-6"
    ],
-   "id": "m5"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "pius12",
-   "tytul": "papież Pius XII",
-   "szukaj": "Pope Pius XII",
-   "kroki": [
-    "w1-3-9"
-   ],
-   "id": "m6"
+   "id": "m5",
+   "gotowe": "studio/kroniki/media/portret-ribbentrop.jpg"
   },
   {
    "rodzaj": "portret",
@@ -80,27 +75,8 @@
    "kroki": [
     "w1-1-4"
    ],
-   "id": "m7"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "michal",
-   "tytul": "król Michał I",
-   "szukaj": "Michael I of Romania 1944",
-   "kroki": [
-    "w1-1-5a"
-   ],
-   "id": "m8"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "leopold3",
-   "tytul": "król Leopold III",
-   "szukaj": "Leopold III of Belgium",
-   "kroki": [
-    "w1-1-5b"
-   ],
-   "id": "m9"
+   "id": "m7",
+   "gotowe": "studio/kroniki/media/portret-tiso.jpg"
   },
   {
    "rodzaj": "portret",
@@ -108,10 +84,10 @@
    "tytul": "Wiaczesław Mołotow",
    "szukaj": "Vyacheslav Molotov",
    "kroki": [
-    "w1-3-11",
-    "w1-2-4"
+    "w1-3-11"
    ],
-   "id": "m10"
+   "id": "m10",
+   "gotowe": "studio/kroniki/media/portret-molotow.jpg"
   },
   {
    "rodzaj": "portret",
@@ -121,7 +97,8 @@
    "kroki": [
     "w1-3-12"
    ],
-   "id": "m11"
+   "id": "m11",
+   "gotowe": "studio/kroniki/media/portret-beck.jpg"
   },
   {
    "rodzaj": "portret",
@@ -131,7 +108,8 @@
    "kroki": [
     "w1-2-3"
    ],
-   "id": "m12"
+   "id": "m12",
+   "gotowe": "studio/kroniki/media/portret-ciano.jpg"
   },
   {
    "rodzaj": "zdjecie",
@@ -139,8 +117,18 @@
    "tytul": "Podpisanie paktu na Kremlu",
    "podpis": "Mołotow, Ribbentrop i Stalin, noc z 23 na 24 sierpnia 1939 r.",
    "po": "w1-2-4",
-   "id": "m13"
+   "id": "m13",
+   "gotowe": "studio/kroniki/media/molotow-podpis-1939.jpg"
   }
+ ],
+ "slownik": [
+  "Wehrmacht, Wehrmachtu | siły zbrojne III Rzeszy",
+  "protektorat, protektoratem | kraj, którym rządzi silniejsze państwo",
+  "synagogi | miejsca modlitwy Żydów",
+  "mobilizacja, mobilizację | powołanie rezerwistów i przygotowanie wojska do wojny",
+  "protokół, protokole | tutaj: tajny dodatek do paktu, z podziałem ziem",
+  "gwarancje | obietnica pomocy, gdy ktoś zaatakuje",
+  "Rzesza, Rzeszy | państwo niemieckie; za rządów Hitlera nazywane III Rzeszą"
  ],
  "wlasne": [
   {
@@ -1113,7 +1101,8 @@
    "id": "w1-1-1",
    "tekst": "Wehrmacht wkracza do Austrii i nikt nie strzela. Następnego dnia kraj zostaje przyłączony do Rzeszy.",
    "kalendarz": "12 marca 1938",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum"
   },
   {
    "typ": "obiekt",
@@ -1124,12 +1113,21 @@
    "razem": true
   },
   {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/heldenplatz-1938.jpg",
+   "tytul": "Tłum na placu Bohaterów w Wiedniu",
+   "podpis": "15 marca 1938 r. Takie zdjęcia miały pokazać, że cała Austria się cieszy. Fotografia propagandowa.",
+   "zrodlo": "autor nieznany, Bundesarchiv Bild 183-1987-0922-500 · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "link": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1987-0922-500,_Wien,_Heldenplatz,_Rede_Adolf_Hitler.jpg"
+  },
+  {
    "typ": "obiekt",
    "id": "w1-3-2",
    "tekst": "Warszawa daje Litwie 48 godzin na nawiązanie stosunków dyplomatycznych. Kowno się zgadza.",
    "kamera": true,
    "zoom": 6,
-   "kalendarz": "17 marca 1938"
+   "kalendarz": "17 marca 1938",
+   "efekt": "telegraf"
   },
   {
    "typ": "obiekt",
@@ -1153,14 +1151,36 @@
    "tekst": "Brytyjski premier dwa razy leci do Hitlera, żeby ratować pokój. Za każdym razem słyszy większe żądania.",
    "kamera": true,
    "zoom": 6,
-   "kalendarz": "15 września 1938"
+   "kalendarz": "15 września 1938",
+   "efekt": "samoloty",
+   "portret": "studio/kroniki/media/portret-chamberlain.jpg",
+   "portretPodpis": "premier Neville Chamberlain",
+   "portretZrodlo": "Lafayette Ltd · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Right_Honourable_Neville_Chamberlain._Wellcome_M0003096.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w1-1-2",
    "tekst": "Niemcy, Włochy, Wielka Brytania i Francja oddają Rzeszy Sudety. Czechosłowacji nikt nie pyta o zdanie.",
    "kalendarz": "29 września 1938",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "dyplomacja"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/monachium-1938.jpg",
+   "tytul": "Konferencja w Monachium",
+   "podpis": "Od lewej: Chamberlain, Daladier, Hitler, Mussolini i włoski minister Ciano, 29 września 1938 r.",
+   "zrodlo": "autor nieznany, Bundesarchiv Bild 183-R69173 · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "link": "https://commons.wikimedia.org/wiki/File:Munich_Agreement_Bundesarchiv_Bild_183-R69173.jpg"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/chamberlain-heston-1938.jpg",
+   "tytul": "„Pokój dla naszych czasów”",
+   "podpis": "Premier Chamberlain pokazuje kartkę z podpisem Hitlera, Londyn, 30 września 1938 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 4.0",
+   "link": "https://commons.wikimedia.org/wiki/File:Munich_Agreement_(M%C3%BCnchener_Abkommen)_1938-09-30_Neville_Chamberlaine_showing_the_Anlo-German_declaration_(%22Peace_for_our_time%22)._Heston_Aerodrome,_west_of_London,_England._Narodowe_Archiwum_Cyfrowe_3_1_0_5_268_3_1_111334_No_known_cop.jpg"
   },
   {
    "typ": "plansza",
@@ -1173,7 +1193,8 @@
     "Złudzenie | Politycy wierzą, że Hitlerowi chodzi tylko o Niemców w Sudetach",
     "Skutek | Czechosłowacja traci umocnienia na granicy i nie może się bronić"
    ],
-   "kalendarz": false
+   "kalendarz": false,
+   "muzyka": "glowna"
   },
   {
    "typ": "wyczysc",
@@ -1213,7 +1234,7 @@
    "kamera": false,
    "kalendarz": "1 października 1938",
    "portret": "studio/kroniki/media/portret-leeb.jpg",
-   "portretPodpis": "feldm. Wilhelm von Leeb",
+   "portretPodpis": "gen. Wilhelm von Leeb",
    "portretZrodlo": "Schwz., Bundesarchiv Bild 183-L08126 · Wikimedia Commons, CC BY-SA 3.0 DE (kadr)",
    "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-L08126,_Wilhelm_Ritter_von_Leeb.jpg"
   },
@@ -1260,7 +1281,26 @@
    "portret": "studio/kroniki/media/portret-bortnowski.jpg",
    "portretPodpis": "gen. Władysław Bortnowski",
    "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
-   "portretLink": "https://commons.wikimedia.org/wiki/File:W%C5%82adys%C5%82aw_Bortnowski_(-1938).jpg"
+   "portretLink": "https://commons.wikimedia.org/wiki/File:W%C5%82adys%C5%82aw_Bortnowski_(-1938).jpg",
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "2 października 1938",
+     "miejsce": "Czeski Cieszyn",
+     "gdzie": [
+      49.745,
+      18.625
+     ]
+    },
+    {
+     "data": "4 października 1938",
+     "miejsce": "Mosty",
+     "gdzie": [
+      49.53,
+      18.75
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -1278,7 +1318,11 @@
    "kamera": true,
    "zoom": 6,
    "kalendarz": "24 października 1938",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-ribbentrop.jpg",
+   "portretPodpis": "minister Joachim von Ribbentrop",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-H04810,_Joachim_von_Ribbentrop_(cropped)_2.jpg"
   },
   {
    "typ": "obiekt",
@@ -1286,7 +1330,8 @@
    "tekst": "Niemcy wyrzucają za granicę około 17 tysięcy Żydów z polskim obywatelstwem. Wielu utyka w Zbąszyniu.",
    "kamera": true,
    "zoom": 6.4,
-   "kalendarz": "28 października 1938"
+   "kalendarz": "28 października 1938",
+   "efekt": "pociag"
   },
   {
    "typ": "obiekt",
@@ -1311,13 +1356,17 @@
    "kamera": true,
    "zoom": 6,
    "kalendarz": "9 listopada 1938",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
    "id": "w1-3-9",
    "tekst": "Wielka Brytania przyjmuje blisko 10 tysięcy dzieci. Rodzice muszą zostać i wielu z nich nie przeżyje wojny.",
-   "kalendarz": "1 grudnia 1938"
+   "kalendarz": "1 grudnia 1938",
+   "muzyka": "glowna",
+   "zeton": "walizka",
+   "efekt": "pociag"
   },
   {
    "typ": "obiekt",
@@ -1398,7 +1447,11 @@
    "typ": "obiekt",
    "id": "w1-1-4",
    "tekst": "Słowacja odłącza się od Pragi pod naciskiem Berlina i zostaje państwem zależnym od Niemiec.",
-   "kalendarz": "14 marca 1939"
+   "kalendarz": "14 marca 1939",
+   "portret": "studio/kroniki/media/portret-tiso.jpg",
+   "portretPodpis": "ks. Jozef Tiso",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-2010-0049,_Josef_Tiso.jpg"
   },
   {
    "typ": "obiekt",
@@ -1422,7 +1475,27 @@
    "id": "w1-1-5a",
    "tekst": "Niemieckie kolumny wjeżdżają do Czech i na Morawy. Wojsko czeskie ma rozkaz nie stawiać oporu.",
    "kamera": false,
-   "kalendarz": "14 marca 1939"
+   "kalendarz": "14 marca 1939",
+   "zeton": "ciezarowka",
+   "efekt": "czolgi",
+   "daty": [
+    {
+     "data": "14 marca 1939",
+     "miejsce": "Morawska Ostrawa",
+     "gdzie": [
+      49.83,
+      18.29
+     ]
+    },
+    {
+     "data": "15 marca 1939",
+     "miejsce": "Brno",
+     "gdzie": [
+      49.2,
+      16.61
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -1471,9 +1544,24 @@
   {
    "typ": "obiekt",
    "id": "w1-1-5b",
-   "tekst": "Węgrzy zajmują Ruś Zakarpacką, dzień po ogłoszeniu jej niepodległości.",
+   "tekst": "Węgrzy zajmują Ruś Zakarpacką, która właśnie ogłosiła niepodległość. 18 marca opór ustaje.",
    "kamera": false,
-   "kalendarz": "15 marca 1939"
+   "kalendarz": "15 marca 1939",
+   "licznik": {
+    "do": 180,
+    "przed": "ok.",
+    "opis": "km wspólnej granicy Polski i Węgier"
+   },
+   "daty": [
+    {
+     "data": "16 marca 1939",
+     "miejsce": "Chust",
+     "gdzie": [
+      48.17,
+      23.3
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -1498,7 +1586,8 @@
    "tekst": "Litwa oddaje port pod groźbą najazdu. Hitler przypływa do miasta na pancerniku.",
    "kamera": true,
    "zoom": 6.4,
-   "kalendarz": "20 marca 1939"
+   "kalendarz": "20 marca 1939",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -1532,7 +1621,9 @@
    "tekst": "Mussolini nie chce być gorszy od Hitlera i zajmuje Albanię.",
    "kamera": true,
    "zoom": 6,
-   "kalendarz": "7 kwietnia 1939"
+   "kalendarz": "7 kwietnia 1939",
+   "odglosy": "morze",
+   "ostrzal": "artyleria"
   },
   {
    "typ": "obiekt",
@@ -1590,7 +1681,11 @@
    "tekst": "Odchodzi minister, który chciał współpracy z Zachodem. Dla Berlina to znak, że można rozmawiać.",
    "kamera": true,
    "zoom": 5,
-   "kalendarz": "3 maja 1939"
+   "kalendarz": "3 maja 1939",
+   "portret": "studio/kroniki/media/portret-molotow.jpg",
+   "portretPodpis": "Wiaczesław Mołotow",
+   "portretZrodlo": "G. Weil, TASS · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:V.M._Molotov_TASS_Portrait_Trim_Edit.jpg"
   },
   {
    "typ": "obiekt",
@@ -1599,7 +1694,12 @@
    "kamera": true,
    "zoom": 6,
    "kalendarz": "5 maja 1939",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum",
+   "portret": "studio/kroniki/media/portret-beck.jpg",
+   "portretPodpis": "minister Józef Beck",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:J%C3%B3zef_beck_1.jpg"
   },
   {
    "typ": "nagranie",
@@ -1631,7 +1731,12 @@
    "tekst": "Kuba, USA i Kanada nie przyjmują 900 uciekinierów z Niemiec. Statek musi wrócić do Europy.",
    "kamera": true,
    "zoom": 4,
-   "kalendarz": "13 maja 1939"
+   "kalendarz": "13 maja 1939",
+   "odglosy": "morze",
+   "licznik": {
+    "do": 254,
+    "opis": "pasażerów zginie później w Zagładzie"
+   }
   },
   {
    "typ": "obiekt",
@@ -1639,7 +1744,11 @@
    "tekst": "Niemcy i Włochy obiecują sobie pomoc w każdej wojnie, nawet zaczętej przez jedno z nich.",
    "kamera": true,
    "zoom": 5.4,
-   "kalendarz": "22 maja 1939"
+   "kalendarz": "22 maja 1939",
+   "portret": "studio/kroniki/media/portret-ciano.jpg",
+   "portretPodpis": "minister Galeazzo Ciano",
+   "portretZrodlo": "Atelier Binder · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Galeazzo_Ciano_1936.jpg"
   },
   {
    "typ": "obiekt",
@@ -1648,7 +1757,8 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "25 lipca 1939",
-   "wazna": true
+   "wazna": true,
+   "efekt": "telegraf"
   },
   {
    "typ": "zdjecie",
@@ -1704,7 +1814,20 @@
    "kamera": true,
    "zoom": 5,
    "kalendarz": "23 sierpnia 1939",
-   "wazna": true
+   "wazna": true,
+   "efekt": "telegraf",
+   "portret": "studio/kroniki/media/portret-stalin.jpg",
+   "portretPodpis": "Józef Stalin",
+   "portretZrodlo": "zbiory Biblioteki F. D. Roosevelta · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:StalinCropped1943.jpg"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/molotow-podpis-1939.jpg",
+   "tytul": "Podpis na Kremlu",
+   "podpis": "Mołotow podpisuje układ z Niemcami. Za nim stoją Ribbentrop i Stalin, Moskwa 1939 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:MolotovRibbentropStalin.jpg"
   },
   {
    "typ": "obiekt",
@@ -1721,7 +1844,8 @@
    "tekst": "Niemiecki oddział nie wie, że atak odwołano, i zajmuje stację. Tunelu nie udaje mu się zdobyć.",
    "kamera": true,
    "zoom": 6.8,
-   "kalendarz": "25 sierpnia 1939"
+   "kalendarz": "25 sierpnia 1939",
+   "efekt": "karabin"
   },
   {
    "typ": "obiekt",
@@ -1729,13 +1853,15 @@
    "tekst": "Pod naciskiem sojuszników Polska odwołuje mobilizację, a po dniu ogłasza ją znowu. Wielu żołnierzy się spóźni.",
    "kamera": true,
    "zoom": 6,
-   "kalendarz": "29 sierpnia 1939"
+   "kalendarz": "29 sierpnia 1939",
+   "efekt": "dzwon"
   },
   {
    "typ": "obiekt",
    "id": "w1-2-7",
    "tekst": "Trzy polskie niszczyciele płyną do Wielkiej Brytanii, żeby nie zniszczyli ich Niemcy.",
-   "kalendarz": "30 sierpnia 1939"
+   "kalendarz": "30 sierpnia 1939",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -1744,7 +1870,8 @@
    "kamera": true,
    "zoom": 6.6,
    "kalendarz": "31 sierpnia 1939",
-   "wazna": true
+   "wazna": true,
+   "efekt": "karabin"
   },
   {
    "typ": "plansza",
@@ -1758,6 +1885,91 @@
     "Wielka Brytania i Francja | Obiecały pomoc"
    ],
    "kalendarz": false
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Rano zaczyna się wojna",
+   "punkty": [
+    "1 IX 1939 | Niemcy napadają na Polskę",
+    "3 IX 1939 | Wielka Brytania i Francja wypowiadają Niemcom wojnę",
+    "17 IX 1939 | Do Polski wkracza Armia Czerwona",
+    "6 X 1939 | Oddziały gen. Kleeberga składają broń pod Kockiem"
+   ],
+   "tekst": "Ustępstwa nie dały Europie pokoju. Dały Hitlerowi czas, ziemie i fabryki broni.",
+   "zrodlo": "opisy wydarzeń w tej i następnych kronikach serii",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
+   "wazna": true
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Które państwo Niemcy przyłączyły w marcu 1938 r.?",
+     "odpowiedzi": [
+      "Węgry",
+      "Austrię",
+      "Danię"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Wehrmacht wszedł do Austrii 12 marca 1938 r. Nikt nie strzelał."
+    },
+    {
+     "pytanie": "Kogo nie zapytano o zdanie w Monachium?",
+     "odpowiedzi": [
+      "Włoch",
+      "Francji",
+      "Czechosłowacji"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "O jej ziemiach zdecydowały Niemcy, Włochy, Wielka Brytania i Francja."
+    },
+    {
+     "pytanie": "Co zajęła Polska w październiku 1938 r.?",
+     "odpowiedzi": [
+      "Zaolzie",
+      "Kłajpedę",
+      "Ruś Zakarpacką"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "To sporna ziemia na granicy z Czechosłowacją. Kłajpedę zajęli Niemcy, a Ruś Zakarpacką Węgrzy."
+    },
+    {
+     "pytanie": "Po czym Londyn zmienił politykę i obiecał Polsce pomoc?",
+     "odpowiedzi": [
+      "Po Anschlussie Austrii",
+      "Po zajęciu Pragi",
+      "Po ataku na Albanię"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Hitler zajął ziemie, na których mieszkało mało Niemców. Nikt już nie wierzył w jego obietnice."
+    },
+    {
+     "pytanie": "Co Polacy przekazali sojusznikom w lipcu 1939 r.?",
+     "odpowiedzi": [
+      "Plany czołgów",
+      "Mapy Berlina",
+      "Kopie Enigmy i metody łamania jej szyfrów"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Polscy matematycy czytali niemiecki szyfr od końca 1932 r."
+    },
+    {
+     "pytanie": "Co było w tajnym protokole paktu Ribbentrop-Mołotow?",
+     "odpowiedzi": [
+      "Podział Polski i krajów bałtyckich",
+      "Zakaz budowy pancerników",
+      "Zgoda na pokój z Francją"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Niemcy i ZSRR podzieliły między siebie ziemie, które do nich nie należały."
+    }
+   ]
   },
   {
    "typ": "plansza",

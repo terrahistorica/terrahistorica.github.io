@@ -1,7 +1,7 @@
 ---
 tytul: CO NAPRAWIĆ
 utworzono: 2026-12-23 16:59
-zmieniono: 2026-12-24 15:46
+zmieniono: 2026-12-25 21:12
 ---
 - gospodarka poza europą (warstwa gospodarcza)
 - Karty państw przed 2000
@@ -27,5 +27,3 @@ zmieniono: 2026-12-24 15:46
 - Znikające miejsca: Morze Aralskie i lodowce kiedyś i dziś. Średnie
 
 - dane eksportu i importu przed 1962 rokiem
-
-naprawić studio i ułatwić edytora

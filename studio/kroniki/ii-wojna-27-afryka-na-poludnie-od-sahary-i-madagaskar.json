@@ -21,29 +21,14 @@
  "materialy": [
   {
    "rodzaj": "portret",
-   "osoba": "michal",
-   "tytul": "król Michał I",
-   "szukaj": "Michael I of Romania 1944",
-   "kroki": [
-    "w27-1-1",
-    "w27-2-1",
-    "w27-2-2a",
-    "w27-5-5",
-    "w27-3-6",
-    "w27-5-6"
-   ],
-   "id": "m1"
-  },
-  {
-   "rodzaj": "portret",
    "osoba": "aosta",
    "tytul": "książę Aosty Amadeusz",
    "szukaj": "Amedeo Duke of Aosta viceroy",
    "kroki": [
-    "w27-1-3a",
     "w27-2-8"
    ],
-   "id": "m2"
+   "id": "m2",
+   "gotowe": "studio/kroniki/media/portret-aosta.jpg"
   },
   {
    "rodzaj": "portret",
@@ -51,9 +36,10 @@
    "tytul": "gen. Charles de Gaulle",
    "szukaj": "Charles de Gaulle 1940",
    "kroki": [
-    "w27-3-1"
+    "w27-3-3"
    ],
-   "id": "m3"
+   "id": "m3",
+   "gotowe": "studio/kroniki/media/portret-degaulle.jpg"
   },
   {
    "rodzaj": "portret",
@@ -64,7 +50,8 @@
     "w27-3-5",
     "w27-3-6"
    ],
-   "id": "m4"
+   "id": "m4",
+   "gotowe": "studio/kroniki/media/portret-leclerc.png"
   },
   {
    "rodzaj": "portret",
@@ -74,7 +61,8 @@
    "kroki": [
     "w27-2-2"
    ],
-   "id": "m5"
+   "id": "m5",
+   "gotowe": "studio/kroniki/media/portret-selassie.jpg"
   },
   {
    "rodzaj": "portret",
@@ -84,27 +72,8 @@
    "kroki": [
     "w27-2-2a"
    ],
-   "id": "m6"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "leopold3",
-   "tytul": "król Leopold III",
-   "szukaj": "Leopold III of Belgium",
-   "kroki": [
-    "w27-2-4"
-   ],
-   "id": "m7"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "cunningham",
-   "tytul": "adm. Andrew Cunningham",
-   "szukaj": "Andrew Cunningham admiral",
-   "kroki": [
-    "w27-2-4"
-   ],
-   "id": "m8"
+   "id": "m6",
+   "gotowe": "studio/kroniki/media/portret-wingate.jpg"
   },
   {
    "rodzaj": "portret",
@@ -114,8 +83,18 @@
    "kroki": [
     "w27-3-7"
    ],
-   "id": "m9"
+   "id": "m9",
+   "gotowe": "studio/kroniki/media/portret-darlan.jpg"
   }
+ ],
+ "slownik": [
+  "Vichy | rząd Francji, który po klęsce w 1940 r. słuchał Niemiec",
+  "garnizon | wojsko, które stoi w mieście lub twierdzy",
+  "askarysi | afrykańscy żołnierze w służbie kolonialnej",
+  "kolonia, kolonie, kolonii | kraj, którym rządzi inne, dalekie państwo",
+  "oaza, oazę | miejsce na pustyni, gdzie jest woda",
+  "rozejm | umowa o przerwaniu walk",
+  "żołd, żołdu | zapłata dla żołnierza"
  ],
  "wlasne": [
   {
@@ -1922,7 +1901,8 @@
    "zoom": 6.8,
    "kalendarz": "1 lipca 1940",
    "przesuwaFront": "wlochy",
-   "szerokoscFrontu": 35
+   "szerokoscFrontu": 35,
+   "zeton": "ciezarowka"
   },
   {
    "typ": "kamera",
@@ -1940,7 +1920,8 @@
    "kamera": false,
    "kalendarz": "4 lipca 1940",
    "przesuwaFront": "wlochy",
-   "szerokoscFrontu": 30
+   "szerokoscFrontu": 30,
+   "zeton": "ciezarowka"
   },
   {
    "typ": "obiekt",
@@ -1967,7 +1948,9 @@
    "tekst": "Trzy kolumny przecinają półpustynię i idą ku morzu.",
    "kamera": false,
    "kalendarz": "3 sierpnia 1940",
-   "wazna": true
+   "wazna": true,
+   "zeton": "ciezarowka",
+   "odglosy": "wiatr"
   },
   {
    "typ": "obiekt",
@@ -1981,13 +1964,15 @@
    "typ": "obiekt",
    "id": "w27-1-3b",
    "tekst": "Pięć dni obrońcy trzymają przejście między wzgórzami. Potem kończy się amunicja.",
-   "kalendarz": "11 sierpnia 1940"
+   "kalendarz": "11–15 sierpnia 1940",
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal"
   },
   {
    "typ": "obiekt",
    "id": "w27-1-3",
    "tekst": "Jedyna kolonia, którą Włosi odebrali Brytyjczykom. Stracą ją po siedmiu miesiącach.",
-   "kalendarz": "11 sierpnia 1940"
+   "kalendarz": "19 sierpnia 1940"
   },
   {
    "typ": "obiekt",
@@ -1995,7 +1980,8 @@
    "tekst": "Brytyjczycy zdobywają fort i następnego dnia go tracą.",
    "kamera": true,
    "zoom": 6.6,
-   "kalendarz": "6 listopada 1940"
+   "kalendarz": "6 listopada 1940",
+   "ostrzal": "artyleria"
   },
   {
    "typ": "wyczysc",
@@ -2026,7 +2012,11 @@
    "id": "w27-3-1",
    "tekst": "W trzy dni trzy kolonie przechodzą do de Gaulle’a. Pierwszy jest Czad i jego czarnoskóry gubernator Éboué.",
    "kalendarz": "26 sierpnia 1940",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-eboue.jpg",
+   "portretPodpis": "gubernator Félix Éboué",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:F%C3%A9lix_%C3%89bou%C3%A9.jpg"
   },
   {
    "typ": "obiekt",
@@ -2045,11 +2035,25 @@
    "kamera": false
   },
   {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/eboue-degaulle-1940.jpg",
+   "tytul": "Powitanie w Czadzie",
+   "podpis": "Gubernator Félix Éboué wita gen. de Gaulle’a, październik 1940 r.",
+   "zrodlo": "Biuro Informacji Wojennej USA · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:F%C3%A9lix_%C3%89bou%C3%A9_and_Charles_DeGaulle.jpg"
+  },
+  {
    "typ": "obiekt",
    "id": "w27-5-2",
    "tekst": "Tysiące samolotów składa się w Ghanie i leci przez całą Afrykę na front w Egipcie.",
    "kalendarz": "5 września 1940",
-   "wazna": true
+   "wazna": true,
+   "zeton": "samolot",
+   "efekt": "samoloty",
+   "licznik": {
+    "do": 3602,
+    "opis": "samoloty przeprowadzili Polacy do maja 1945 r."
+   }
   },
   {
    "typ": "obiekt",
@@ -2058,7 +2062,13 @@
    "kamera": true,
    "zoom": 5.4,
    "kalendarz": "23 września 1940",
-   "wazna": true
+   "wazna": true,
+   "efekt": "ostrzal",
+   "odglosy": "morze",
+   "licznik": {
+    "do": 84,
+    "opis": "zabitych mieszkańców Dakaru"
+   }
   },
   {
    "typ": "obiekt",
@@ -2066,7 +2076,11 @@
    "tekst": "De Gaulle ogłasza, że mówi w imieniu Francji, bo rząd w Vichy nie jest wolny.",
    "kamera": true,
    "zoom": 5.4,
-   "kalendarz": "27 października 1940"
+   "kalendarz": "27 października 1940",
+   "portret": "studio/kroniki/media/portret-degaulle.jpg",
+   "portretPodpis": "gen. Charles de Gaulle",
+   "portretZrodlo": "Archiwum Narodowe Wielkiej Brytanii · Wikimedia Commons, bez ograniczeń praw autorskich",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:General_Charles_de_Gaulle_in_1945.jpg"
   },
   {
    "typ": "obiekt",
@@ -2074,7 +2088,7 @@
    "tekst": "Pada ostatnia kolonia Vichy w tej części Afryki.",
    "kamera": true,
    "zoom": 5.6,
-   "kalendarz": "27 października 1940"
+   "kalendarz": "27 października – 14 listopada 1940"
   },
   {
    "typ": "obiekt",
@@ -2082,8 +2096,14 @@
    "tekst": "Leclerc zdobywa oazę i przysięga walczyć, aż francuska flaga wróci do Strasburga.",
    "kamera": true,
    "zoom": 5.2,
-   "kalendarz": "26 stycznia 1941",
-   "wazna": true
+   "kalendarz": "26 stycznia – 1 marca 1941",
+   "wazna": true,
+   "odglosy": "wiatr",
+   "efekt": "karabin",
+   "portret": "studio/kroniki/media/portret-leclerc.png",
+   "portretPodpis": "płk Philippe Leclerc",
+   "portretZrodlo": "fotograf armii USA · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:G%C3%A9n%C3%A9ral_Leclerc.png"
   },
   {
    "typ": "obiekt",
@@ -2091,7 +2111,7 @@
    "tekst": "Setki tysięcy ludzi zmuszono do pracy przy kauczuku, w kopalniach i na drogach.",
    "kamera": true,
    "zoom": 4.6,
-   "kalendarz": "26 stycznia 1941",
+   "kalendarz": "1 marca 1941",
    "wazna": true
   },
   {
@@ -2101,12 +2121,41 @@
   {
    "typ": "plansza",
    "tytul": "Koniec włoskiego imperium",
-   "podtytul": "styczeń – listopad 1941 r.",
+   "podtytul": "styczeń 1941 – styczeń 1942 r.",
    "tekst": "Brytyjczycy uderzają z dwóch stron, a cesarz Etiopii wraca do kraju.",
    "rozdzial": true,
    "kalendarz": false,
    "wazna": true,
    "muzyka": "bitwa"
+  },
+  {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Kto walczy o Etiopię",
+   "podtytul": "styczeń 1941 r.",
+   "kolumny": [
+    {
+     "nazwa": "Alianci",
+     "flaga": "gb",
+     "wiersze": [
+      "Natarcie z Sudanu | gen. William Platt",
+      "Natarcie z Kenii | gen. Alan Cunningham",
+      "Oddział „Gideon” | Orde Wingate",
+      "Etiopczycy | cesarz Haile Selassie"
+     ]
+    },
+    {
+     "nazwa": "Włochy",
+     "flaga": "it_k",
+     "wiersze": [
+      "Wicekról i wódz naczelny | książę Amedeo d’Aosta",
+      "Erytrea | gen. Luigi Frusci",
+      "Gondar | gen. Guglielmo Nasi"
+     ]
+    }
+   ],
+   "zrodlo": "opisy wydarzeń na mapie; Imperial War Museums",
+   "kalendarz": false
   },
   {
    "typ": "kamera",
@@ -2665,7 +2714,8 @@
    "id": "w27-2-1",
    "tekst": "Hindusi i Brytyjczycy ruszają wcześniej, niż planowali, bo Włosi się cofają.",
    "kamera": false,
-   "kalendarz": "19 stycznia 1941"
+   "kalendarz": "19 stycznia 1941",
+   "zeton": "ciezarowka"
   },
   {
    "typ": "obiekt",
@@ -2682,13 +2732,25 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "20 stycznia 1941",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "nadzieja",
+   "portret": "studio/kroniki/media/portret-selassie.jpg",
+   "portretPodpis": "cesarz Haile Selassie",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Haile_Selassie_in_full_dress.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w27-2-2a",
    "tekst": "Mały oddział udaje dużą armię. Wingate wmawia Włochom, że są otoczeni.",
-   "kalendarz": "20 stycznia 1941"
+   "kalendarz": "20 stycznia 1941",
+   "muzyka": "glowna",
+   "zeton": "kon",
+   "efekt": "karabin",
+   "portret": "studio/kroniki/media/portret-wingate.jpg",
+   "portretPodpis": "Orde Wingate",
+   "portretZrodlo": "armia USA · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Ordecharleswingate.jpg"
   },
   {
    "typ": "zdjecie",
@@ -2705,7 +2767,13 @@
    "kamera": true,
    "zoom": 7,
    "kalendarz": "3 lutego 1941",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "ostrzal",
+   "licznik": {
+    "do": 536,
+    "opis": "zabitych Brytyjczyków i Hindusów"
+   }
   },
   {
    "typ": "zdjecie",
@@ -2722,7 +2790,26 @@
    "kamera": true,
    "zoom": 5.6,
    "kalendarz": "11 lutego 1941",
-   "wazna": true
+   "wazna": true,
+   "zeton": "ciezarowka",
+   "daty": [
+    {
+     "data": "14 lutego 1941",
+     "miejsce": "Kismaju",
+     "gdzie": [
+      -0.36,
+      42.55
+     ]
+    },
+    {
+     "data": "25 marca 1941",
+     "miejsce": "Harer",
+     "gdzie": [
+      9.31,
+      42.12
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2730,7 +2817,8 @@
    "tekst": "Brytyjczycy wracają do swojej kolonii od strony morza.",
    "kamera": true,
    "zoom": 6.4,
-   "kalendarz": "16 marca 1941"
+   "kalendarz": "16 marca 1941",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -2756,7 +2844,9 @@
    "kamera": true,
    "zoom": 6.2,
    "kalendarz": "5 maja 1941",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum",
+   "efekt": "dzwon"
   },
   {
    "typ": "zdjecie",
@@ -2772,16 +2862,26 @@
    "tekst": "Książę poddaje się w górskiej twierdzy. Zwycięzcy oddają jego żołnierzom honory.",
    "kamera": true,
    "zoom": 6.6,
-   "kalendarz": "5 maja 1941",
+   "kalendarz": "5–19 maja 1941",
    "wazna": true,
    "przesuwaFront": "alianci",
-   "szerokoscFrontu": 30
+   "szerokoscFrontu": 30,
+   "ostrzal": "artyleria",
+   "portret": "studio/kroniki/media/portret-aosta.jpg",
+   "portretPodpis": "książę Amedeo d’Aosta",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Amedeo_di_Savoia-Aosta_(1898-1942).jpg"
   },
   {
    "typ": "obiekt",
    "id": "w27-2-10",
    "tekst": "Poddaje się ostatni włoski garnizon w Etiopii. Partyzanci wytrwają jeszcze dłużej.",
-   "kalendarz": "27 listopada 1941"
+   "kalendarz": "27 listopada 1941",
+   "licznik": {
+    "do": 12000,
+    "przed": "ok.",
+    "opis": "żołnierzy kolonialnych idzie do niewoli, razem z 10 tysiącami Włochów"
+   }
   },
   {
    "typ": "obiekt",
@@ -3364,7 +3464,9 @@
    "tekst": "Brytyjczycy lądują po drugiej stronie półwyspu, za plecami obrońców.",
    "kamera": true,
    "zoom": 8,
-   "kalendarz": "5 maja 1942"
+   "kalendarz": "5 maja 1942",
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -3372,8 +3474,10 @@
    "tekst": "Pięćdziesięciu marines wpływa nocą prosto do portu i rozstrzyga bitwę.",
    "kamera": true,
    "zoom": 6.6,
-   "kalendarz": "5 maja 1942",
-   "wazna": true
+   "kalendarz": "5–7 maja 1942",
+   "wazna": true,
+   "efekt": "ostrzal",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -3381,13 +3485,14 @@
    "tekst": "Francuzi nie chcą się dogadać, więc walka zaczyna się od nowa.",
    "kamera": true,
    "zoom": 6.4,
-   "kalendarz": "10 września 1942"
+   "kalendarz": "10 września 1942",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
    "id": "w27-4-3",
    "tekst": "Pada stolica wyspy. Mieszkańcy wychodzą na ulice, żeby zobaczyć nowe wojsko.",
-   "kalendarz": "18 września 1942",
+   "kalendarz": "18–23 września 1942",
    "przesuwaFront": "alianci-madagaskar",
    "szerokoscFrontu": 45
   },
@@ -3415,7 +3520,19 @@
    "tekst": "Najwięcej trudu sprawiają zwalone drzewa i zniszczone mosty.",
    "kamera": true,
    "zoom": 6.6,
-   "kalendarz": "24 września 1942"
+   "kalendarz": "24 września 1942",
+   "zeton": "ciezarowka",
+   "odglosy": "deszcz",
+   "daty": [
+    {
+     "data": "2 października 1942",
+     "miejsce": "Antsirabe",
+     "gdzie": [
+      -19.87,
+      47.03
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -3470,7 +3587,9 @@
    "id": "w27-5-5",
    "tekst": "Polscy zesłańcy z ZSRR, głównie matki i sieroty, znajdują schronienie w afrykańskich osadach.",
    "kamera": false,
-   "kalendarz": "27 sierpnia 1942"
+   "kalendarz": "27 sierpnia 1942",
+   "zeton": "walizka",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -3487,7 +3606,12 @@
    "kamera": true,
    "zoom": 5.2,
    "kalendarz": "1 września 1942",
-   "wazna": true
+   "wazna": true,
+   "licznik": {
+    "do": 4000,
+    "przed": "ponad",
+    "opis": "ton rudy z Konga kupuje Ameryka"
+   }
   },
   {
    "typ": "obiekt",
@@ -3495,7 +3619,11 @@
    "tekst": "Po lądowaniu aliantów w Maroku cała Afryka Zachodnia zmienia stronę bez walki.",
    "kamera": true,
    "zoom": 5,
-   "kalendarz": "23 listopada 1942"
+   "kalendarz": "23 listopada 1942",
+   "portret": "studio/kroniki/media/portret-darlan.jpg",
+   "portretPodpis": "adm. François Darlan",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Darlan.jpg"
   },
   {
    "typ": "obiekt",
@@ -3503,7 +3631,23 @@
    "tekst": "Leclerc przechodzi Saharę i spotyka się z armią Montgomery’ego.",
    "kamera": true,
    "zoom": 5,
-   "kalendarz": "16 grudnia 1942"
+   "kalendarz": "16 grudnia 1942",
+   "zeton": "ciezarowka",
+   "odglosy": "wiatr",
+   "daty": [
+    {
+     "data": "26 stycznia 1943",
+     "miejsce": "Trypolis",
+     "gdzie": [
+      32.89,
+      13.19
+     ]
+    }
+   ],
+   "portret": "studio/kroniki/media/portret-leclerc.png",
+   "portretPodpis": "gen. Philippe Leclerc",
+   "portretZrodlo": "fotograf armii USA · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:G%C3%A9n%C3%A9ral_Leclerc.png"
   },
   {
    "typ": "obiekt",
@@ -3528,7 +3672,9 @@
    "tekst": "Żołnierze z Nigerii, Ghany i Kenii walczą z Japończykami w dżungli Birmy.",
    "kamera": false,
    "kalendarz": "1 czerwca 1943",
-   "wazna": true
+   "wazna": true,
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -3554,7 +3700,8 @@
    "kamera": true,
    "zoom": 5.6,
    "kalendarz": "1 grudnia 1944",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
@@ -3563,7 +3710,84 @@
    "kamera": true,
    "zoom": 4.8,
    "kalendarz": "15 października 1945",
+   "wazna": true,
+   "muzyka": "epicka",
+   "odglosy": "tlum"
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Droga Afryki do wolności",
+   "punkty": [
+    "1945 | Etiopia jest wśród krajów, które założyły ONZ",
+    "1957 | Niepodległość Ghany",
+    "1960 | Rok Afryki: niepodległość ogłasza 17 państw",
+    "1974 | Wojsko obala cesarza Haile Selassiego"
+   ],
+   "tekst": "Żołnierze z kolonii walczyli o cudzą wolność. Po powrocie upomnieli się o własną.",
+   "zrodlo": "wydarzenia z mapy historycznej, lata 1945–1974; ONZ",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
    "wazna": true
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Który cesarz wrócił do swojej stolicy w maju 1941 r.?",
+     "odpowiedzi": [
+      "Puyi",
+      "Haile Selassie",
+      "Hirohito"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Do Addis Abeby wjechał dokładnie pięć lat po wejściu Włochów."
+    },
+    {
+     "pytanie": "Co przysiągł Leclerc w oazie Kufra?",
+     "odpowiedzi": [
+      "Walczyć, aż flaga wróci do Strasburga",
+      "Nigdy nie wracać",
+      "Zdobyć Tokio"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Dotrzymał słowa w listopadzie 1944 r."
+    },
+    {
+     "pytanie": "Która kolonia pierwsza poparła gen. de Gaulle’a w tej części Afryki?",
+     "odpowiedzi": [
+      "Gabon",
+      "Senegal",
+      "Czad"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Rządził tam czarnoskóry gubernator Félix Éboué."
+    },
+    {
+     "pytanie": "Kogo przyjęły osady w Afryce Wschodniej od 1942 r.?",
+     "odpowiedzi": [
+      "Polskich uchodźców z ZSRR",
+      "Niemieckich lotników",
+      "Włoskich królów"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Były to głównie matki z dziećmi i sieroty."
+    },
+    {
+     "pytanie": "Co pochodziło z kopalni Shinkolobwe w Kongu?",
+     "odpowiedzi": [
+      "Diamenty do koron",
+      "Uran do bomb atomowych",
+      "Sól"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Amerykanie kupili tysiące ton tej rudy."
+    }
+   ]
   },
   {
    "typ": "plansza",

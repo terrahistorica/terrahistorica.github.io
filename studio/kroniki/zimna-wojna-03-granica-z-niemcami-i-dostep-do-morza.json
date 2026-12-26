@@ -1,0 +1,2598 @@
+{
+ "tytul": "Granica z Niemcami i dostęp do morza",
+ "opis": "Rozdział 3 kroniki „Zimna wojna”. Punkty i strzałki są zapisane w tej kronice (pole „wlasne”), nie ma ich na zwykłej mapie. Numer wpisu z projektu jest w polu „nr”.",
+ "mapa": "mapa-historyczna",
+ "seria": "zimna-wojna",
+ "rozdzialSerii": 3,
+ "rok": 1918,
+ "tlo": 1918,
+ "muzyka": "bitwa",
+ "czasAuto": true,
+ "rytm": true,
+ "dzwiekSymboli": true,
+ "kalendarz": true,
+ "os": true,
+ "autor": "Terra Historica",
+ "zrodla": [
+  "Opisy wydarzeń | Źródła są pod opisem każdego punktu i każdej strzałki."
+ ],
+ "slownik": [
+  "plebiscyt, plebiscyty, plebiscytu | głosowanie mieszkańców, do którego państwa chcą należeć",
+  "Wolne Miasto Gdańsk, Wolnego Miasta Gdańska | osobne państewko pod opieką Ligi Narodów",
+  "prowincja, prowincję, prowincji | duży okręg administracyjny"
+ ],
+ "wlasne": [
+  {
+   "id": "zw43-1-1",
+   "typ": "znacznik",
+   "nr": "43.1.1",
+   "nazwa": "Polski Sejm Dzielnicowy w Poznaniu",
+   "data": "3-5 grudnia 1918 r.",
+   "lat": 52.4085,
+   "lng": 16.929,
+   "symbol": "urna",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Polacy w Niemczech"
+   ],
+   "opis": "Od 3 do 5 grudnia 1918 r. obradował w Poznaniu Polski Sejm Dzielnicowy, zjazd przedstawicieli Polaków z Rzeszy Niemieckiej. Po wybuchu rewolucji w Niemczech polski komitet działający dotąd tajnie ujawnił się 11 listopada, a trzy dni później przyjął nazwę Naczelna Rada Ludowa. Zgodę na zjazd dał 29 listopada nadprezydent prowincji Hans von Eisenhart-Rothe, bo obawiał się wstrzymania dostaw żywności. Rząd w Berlinie zastrzegł, że uchwały nie mogą zapowiadać oderwania ziem od Niemiec. Głosować mogli mężczyźni i kobiety od 20 lat, a jeden delegat przypadał na 2500 Polaków. Wybrano około 1400 osób, w tym 129 kobiet, z Wielkopolski, Prus Królewskich i Książęcych, Śląska i wychodźstwa, ale przyjechało około 1100. Obrady zaczęły się mszą w farze i toczyły się w sali Apollo, a marszałkiem został Stanisław Nowicki. Kierownictwo oświadczyło, że granicę zachodnią ustali kongres pokojowy i że nie użyje siły, żądało jednak polskiego nadzoru nad urzędami i polskich szkół. Sejm wybrał Naczelną Radę Ludową, a wykonanie decyzji powierzono komisarzom Stanisławowi Adamskiemu, Wojciechowi Korfantemu i Adamowi Poszwińskiemu. Rada uznawała zwierzchność Komitetu Narodowego Polskiego w Paryżu, a 3 stycznia 1919 r. przejęła władzę w Poznańskiem.",
+   "opisZrodla": "1) [Dziennik Polskiego Sejmu Dzielnicowego w Poznaniu w grudniu 1918 r., red. A. Gulczyński, Wydawnictwo Poznańskiego Towarzystwa Przyjaciół Nauk, 2018](https://www.wbc.poznan.pl//Content/456084/PDF/Dziennik-Sejmu-Internet.pdf); 2) [M. Rezler, The Partition Parliament of Poznań, portal Powstanie Wielkopolskie 1918-1919, IPN](https://greaterpolanduprising.eu/pwe/history/behind-the-scenes-of-th/3261,The-Partition-Parliament-of-Poznan.html); 3) [Powstanie wielkopolskie, Zintegrowana Platforma Edukacyjna, Ministerstwo Edukacji Narodowej](https://zpe.gov.pl/a/powstanie-wielkopolskie/DC4MPN7AM)",
+   "opisUwagi": "Urzędowa liczba 1399 delegatów jest według prawnika Andrzeja Gulczyńskiego zawyżona, bo na liście powtarzają się nazwiska."
+  },
+  {
+   "id": "zw43-1-2",
+   "typ": "ruch",
+   "nr": "43.1.2",
+   "nazwa": "Ignacy Paderewski → przez Gdańsk do Poznania",
+   "data": "25-26 grudnia 1918 r.",
+   "pkt": [
+    [
+     54.352,
+     18.647
+    ],
+    [
+     52.752,
+     16.99
+    ],
+    [
+     52.408,
+     16.934
+    ]
+   ],
+   "kolor": "#ffffff",
+   "rodzajRuchu": "transport-kolejowy",
+   "grubosc": 5,
+   "panstwa": [
+    "Komitet Narodowy Polski"
+   ],
+   "opis": "25 i 26 grudnia 1918 r. Ignacy Paderewski, pianista i przedstawiciel Komitetu Narodowego Polskiego, przejechał z Gdańska do Poznania. Jechał do Warszawy w imieniu Komitetu, który zachodni sojusznicy uznawali dotąd za przedstawicielstwo Polski. Towarzyszyła mu brytyjska misja wojskowa płk. Harry’ego Wade’a, żona oraz mjr Zygmunt Iwanowski. Z portu Harwich wypłynęli 22 grudnia na krążowniku „Concord”, a dzień później zatrzymali się w Kopenhadze. Rano 25 grudnia w Gdańsku powitali ich Wojciech Korfanty, Stefan Łaszewski i Józef Wybicki z Naczelnej Rady Ludowej, a niemiecki urzędnik poprosił o rezygnację z demonstracji. Nazajutrz ruszyli koleją na południe, a Polacy witali pociąg na kolejnych stacjach. W Rogoźnie do wagonu wszedł niemiecki kpt. Andersch i zażądał, by podróżni ominęli Poznań i pojechali przez Toruń prosto do Warszawy. Wade odmówił, a wysłannik złożył protest i ustąpił. Wieczorem 26 grudnia w Poznaniu wyłączono latarnie uliczne, więc mieszkańcy odprowadzili gościa do hotelu „Bazar” z pochodniami. Paderewski przemówił z hotelu do tłumu, a następnego dnia niemiecka demonstracja i ostrzał budynku poprzedziły wybuch powstania.",
+   "opisZrodla": "1) [M. Rezler, Ignacy Jan Paderewski and Poznań in December 1918, portal Powstanie Wielkopolskie 1918-1919, IPN](https://greaterpolanduprising.eu/pwe/history/behind-the-scenes-of-th/3210,Ignacy-Jan-Paderewski-and-Poznan-in-december-1918.html); 2) [Memorandum by the Chargé in Denmark (Osborne), 1 stycznia 1919, z raportem płk. H.H. Wade’a, Foreign Relations of the United States, Paris Peace Conference 1919, vol. II, dok. 361](https://history.state.gov/historicaldocuments/frus1919Parisv02/d361); 3) [Powstanie wielkopolskie, Zintegrowana Platforma Edukacyjna, Ministerstwo Edukacji Narodowej](https://zpe.gov.pl/a/powstanie-wielkopolskie/DC4MPN7AM)",
+   "opisUwagi": "Rezler nazywa Anderscha wysłannikiem urzędu spraw zagranicznych, a raport Wade’a mówi o przedstawicielu Sztabu Generalnego."
+  },
+  {
+   "id": "zw43-1-3",
+   "typ": "znacznik",
+   "nr": "43.1.3",
+   "nazwa": "Powstanie wielkopolskie",
+   "data": "27 grudnia 1918 r. - 16 lutego 1919 r.",
+   "lat": 52.408,
+   "lng": 16.934,
+   "symbol": "powstanie",
+   "kolor": "#69f0ae",
+   "panstwa": [
+    "Powstańcy wielkopolscy"
+   ],
+   "opis": "Od 27 grudnia 1918 r. do 16 lutego 1919 r. trwało powstanie wielkopolskie, w którym Polacy przejęli od Niemiec większość prowincji poznańskiej. Rozejm z Compiègne zostawił ten obszar w granicach Rzeszy do decyzji konferencji pokojowej, a polskie i niemieckie straże działały obok siebie. Walki wybuchły w Poznaniu dzień po przyjeździe Ignacego Paderewskiego i nie miały z góry ustalonego planu. Politycznie kierowała nimi Naczelna Rada Ludowa, a wojskiem tymczasowo kpt. Stanisław Taczak, od połowy stycznia gen. Józef Dowbor-Muśnicki. Po stronie niemieckiej walczyły pułki garnizonowe i ochotnicza straż graniczna, Grenzschutz. Do 15 stycznia ochotnicy zajęli prawie całą prowincję oprócz pasa na północy, zachodzie i południu. Od końca stycznia Niemcy nacierali nad Notecią i na zachodzie, ale nie przełamali frontu. Siły polskie urosły z około 10 tys. ochotników do ponad 70 tys. żołnierzy wojska z poboru. Walki przerwał rozejm w Trewirze, a badania Łukasza Jastrzębia podają 2261 zmarłych po stronie polskiej i około 6 tys. rannych; straty niemieckie nie są znane. Wynik powstania uznał traktat wersalski, który przyznał Polsce niemal całe Poznańskie.",
+   "opisZrodla": "1) [M. Rezler, The Greater Poland Victory 1918/1919, portal Powstanie Wielkopolskie 1918-1919, IPN](https://greaterpolanduprising.eu/pwe/history/behind-the-scenes-of-th/3225%2CThe-Greater-Poland-victory-19181919.pdf); 2) [Ł. Jastrząb, Niezapomniany zryw. Powstanie Wielkopolskie 1918-1919, Przystanek Historia IPN, 2021](https://przystanekhistoria.pl/pa2/teksty/60780,Niezapomniany-zryw-Powstanie-Wielkopolskie-19181919.html); 3) [J. Boysen, Polish-German Border Conflict, 1914-1918-online, Freie Universität Berlin, 2014](https://encyclopedia.1914-1918-online.net/article/polish-german-border-conflict/); 4) [The Course of the Greater Poland Uprising, serwis „Walka o granice”, Instytut Pamięci Narodowej](https://walkaogranice.ipn.gov.pl/en/the-course-of-the-greater-poland-uprising.html)",
+   "opisUwagi": "Rezler ocenia straty do połowy lutego 1919 r. na około 1800 poległych, a Jastrząb liczy także zmarłych później. Źródła niemieckojęzyczne nazywają te walki także powstaniem poznańskim (Posener Aufstand)."
+  },
+  {
+   "id": "zw43-1-3a",
+   "typ": "znacznik",
+   "nr": "43.1.3a",
+   "nazwa": "Walki o centrum Poznania",
+   "data": "27-28 grudnia 1918 r.",
+   "lat": 52.4079,
+   "lng": 16.929,
+   "symbol": "powstanie",
+   "kolor": "#69f0ae",
+   "panstwa": [
+    "Powstańcy wielkopolscy"
+   ],
+   "opis": "27 grudnia 1918 r. około godziny 17 w centrum Poznania zaczęły się walki, które do wieczora następnego dnia oddały miasto Polakom. Wcześniej pochód niemieckich żołnierzy i cywilów zajął biura Naczelnej Rady Ludowej i zrywał flagi polskie oraz sprzymierzonych. Ostrzelano też hotel „Bazar”, w którym mieszkali Ignacy Paderewski i brytyjska misja płk. Harry’ego Wade’a. Do walki stanęła polska Straż Ludowa i Służba Straży i Bezpieczeństwa, licząca pierwszego dnia około 2000 ludzi. Polacy zajęli dworzec, pocztę, arsenał i most Chwaliszewski, a najdłużej strzelano się przy Prezydium Policji. Tam ciężko ranny został sierż. Franciszek Ratajczak, który zmarł podczas operacji. 28 grudnia poddały się Cytadela, fort Grolman i koszary 47. Pułku Piechoty. Wieczorem Niemcy trzymali już tylko koszary grenadierów na Jeżycach i lotnisko w Ławicy. Komisariat Naczelnej Rady Ludowej powierzył dowództwo kpt. Stanisławowi Taczakowi, po zasięgnięciu opinii Naczelnika Państwa Józefa Piłsudskiego. W Poznaniu zginęło około 8 Polaków, a Polska Agencja Prasowa szacuje ofiary obu stron na 30-40; o walkach szybko dowiedziała się prowincja.",
+   "opisZrodla": "1) [M. Rezler, The Greater Poland Victory 1918/1919, portal Powstanie Wielkopolskie 1918-1919, IPN](https://greaterpolanduprising.eu/pwe/history/behind-the-scenes-of-th/3225%2CThe-Greater-Poland-victory-19181919.pdf); 2) [100 lat temu wybuchło Powstanie Wielkopolskie, dzieje.pl, Polska Agencja Prasowa i Muzeum Historii Polski, 2018](https://dzieje.pl/node/99748); 3) [Memorandum by the Chargé in Denmark (Osborne), 1 stycznia 1919, z raportem płk. H.H. Wade’a, Foreign Relations of the United States, Paris Peace Conference 1919, vol. II, dok. 361](https://history.state.gov/historicaldocuments/frus1919Parisv02/d361); 4) [The Course of the Greater Poland Uprising, serwis „Walka o granice”, Instytut Pamięci Narodowej](https://walkaogranice.ipn.gov.pl/en/the-course-of-the-greater-poland-uprising.html)",
+   "opisUwagi": "Nie ustalono, kto strzelił pierwszy ani czy powodem był atak na hotel, a śmierć Ratajczaka nastąpiła już po wybuchu walk. Rezler zalicza Ławicę do punktów zajętych 28 grudnia, choć lotnisko zdobyto dopiero 6 stycznia."
+  },
+  {
+   "id": "zw43-1-3b",
+   "typ": "znacznik",
+   "nr": "43.1.3b",
+   "nazwa": "Walki o Gniezno i Zdziechowę",
+   "data": "28-31 grudnia 1918 r.",
+   "lat": 52.61,
+   "lng": 17.56,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Powstańcy wielkopolscy"
+   ],
+   "opis": "28 grudnia 1918 r. Polacy przejęli Gniezno, a do 31 grudnia zatrzymali pod Zdziechową niemiecki oddział wysłany, by je odzyskać. Rady ludowe, działające w mieście i okolicznych wsiach od listopada, wcześniej przygotowały ludzi do walki. Komendantem miasta został Zygmunt Kittel. 29 grudnia koleją z Bydgoszczy przyjechało około 400 żołnierzy z baterią dział i 30 karabinami maszynowymi pod dowódcą 54. Pułku Piechoty. Niemcy zajęli majątek w Zdziechowej na północ od miasta i zażądali przywrócenia swoich władz. Naczelna Rada Ludowa zakazała walki, więc posiłki z Wrześni zawróciły, a rokowania 30 grudnia w południe nie przyniosły skutku. Mimo zakazu kilkudziesięciu ochotników dr. Wojciecha Jedliny-Jacobsona zmusiło do poddania się 3 oficerów i około 50 żołnierzy, a stacja w Łopiennie znalazła się w polskich rękach. 31 grudnia zaatakowały oddziały z Wrześni, po czym uzgodniono, że Niemcy odejdą, zostawiając część broni. Zginął jeden powstaniec, strat niemieckich źródła nie podają, a powstańcy zdobyli około 500 karabinów i pistoletów oraz 12 ciężkich karabinów maszynowych. Gniezno pozostało polskie i już 1 stycznia wyruszył z niego oddział ppor. Pawła Cymsa na Kujawy.",
+   "opisZrodla": "1) [M. Rezler, The Fighting in the Vicinity of Zdziechowa, 29-31 December 1918, portal Powstanie Wielkopolskie 1918-1919, IPN](https://greaterpolanduprising.eu/pwe/history/the-course-of-insurgent/fighting-on-insurgent-f/3468,THE-FIGHTING-IN-THE-VICINITY-OF-ZDZIECHOWA-29-31-December-1918.html); 2) [J. Karwat, Wieś gnieźnieńska w Powstaniu Wielkopolskim 1918/1919, „Studia Europaea Gnesnensia” 24, 2022, s. 165-180](https://pressto.amu.edu.pl/index.php/seg/article/download/36447/31215/78741); 3) [P. Grzelczak, Niezapomniane zwycięstwo. Powstanie wielkopolskie 1918-1919, Towarzystwo Projektów Edukacyjnych, 2021, s. 3-32](https://www.wmn.poznan.pl/wp-content/uploads/2023/01/Ksiazeczka_Powstanie-Wlkp..pdf)",
+   "opisUwagi": "Rezler nazywa starcie chaotyczną potyczką, a Karwat i Grzelczak uważają je za ważną walkę o dalszy los powstania."
+  },
+  {
+   "id": "zw43-1-3c",
+   "typ": "znacznik",
+   "nr": "43.1.3c",
+   "nazwa": "Walki o Inowrocław",
+   "data": "5-6 stycznia 1919 r.",
+   "lat": 52.799,
+   "lng": 18.264,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Powstańcy wielkopolscy"
+   ],
+   "opis": "5 i 6 stycznia 1919 r. powstańcy wielkopolscy walczyli o Inowrocław, największe miasto Kujaw Zachodnich. Poprzedził to marsz ppor. Pawła Cymsa, który 1 stycznia wyszedł z Gniezna z około stu ludźmi i zajął Trzemeszno, Mogilno, Strzelno i Kruszwicę. Pod miastem miał już około 900 żołnierzy, w tym batalion kpt. Michała Zabdyra, który przyszedł z Włocławka, ale tylko po około 20 naboi na karabin. Miasta bronił niemiecki 140. Pułk Piechoty mjr. Grollmanna, a Naczelna Rada Ludowa próbowała powstrzymać atak. Rankiem 5 stycznia grupa Zabdyra zajęła śródmieście, lecz nie zdobyła koszar. Oddział Cymsa opanował dworzec, który Niemcy odbili w kontrataku. W południe walki przerwano, a powstańcom przybyło około 500 ludzi z Mogilna, Barcina i Pakości. Cyms odrzucił ugodę o podziale miasta, po czym w nocy uzgodniono, że garnizon wyjdzie z bronią, i 6 stycznia Niemcy odeszli. Zginęło 47 powstańców i 6 cywilów, około 120 osób było rannych, a straty niemieckie oceniono na 14 zabitych. Powstanie zyskało węzeł kolejowy i około 1550 karabinów, a Zabdyra ukarano za przekroczenie granicy bez rozkazu.",
+   "opisZrodla": "1) [M. Rezler, The Insurgent Raid of Paweł Cyms, 1-6 January 1919, portal Powstanie Wielkopolskie 1918-1919, IPN](https://greaterpolanduprising.eu/pwe/history/the-course-of-insurgent/fighting-on-insurgent-f/3483,THE-INSURGENT-RAID-OF-PAWEL-CYMS-1-6-January-1919.pdf); 2) [P. Grzelczak, Niezapomniane zwycięstwo. Powstanie wielkopolskie 1918-1919, Towarzystwo Projektów Edukacyjnych, 2021, s. 3-32](https://www.wmn.poznan.pl/wp-content/uploads/2023/01/Ksiazeczka_Powstanie-Wlkp..pdf); 3) [Wielki Jubileusz. 100 lat w wolnej Polsce, dodatek rocznicowy, Samorząd Województwa Kujawsko-Pomorskiego, 2020](https://kujawsko-pomorskie.pl/wp-content/uploads/pliki/rocznica/publikacje/100_lat_w_wolnej_polsce.pdf)"
+  },
+  {
+   "id": "zw43-1-3d",
+   "typ": "znacznik",
+   "nr": "43.1.3d",
+   "nazwa": "Zdobycie lotniska Ławica",
+   "data": "6 stycznia 1919 r.",
+   "lat": 52.421,
+   "lng": 16.826,
+   "symbol": "zdobycie",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Powstańcy wielkopolscy"
+   ],
+   "opis": "W nocy z 5 na 6 stycznia 1919 r. powstańcy wielkopolscy zdobyli lotnisko wojskowe w Ławicy pod Poznaniem. Po 28 grudnia był to ostatni ważny punkt pod miastem, który pozostał w rękach niemieckich. Plan przygotował ppor. Mieczysław Paluch, a oddziałami szturmowymi dowodził ppor. Andrzej Kopa. Tej dobrze wyposażonej niemieckiej stacji lotniczej bronił oddział liczący około 250 ludzi. Wśród Polaków służących tam w niemieckich mundurach działała tajna grupa sierż. Wiktora Pniewskiego z Polskiej Organizacji Wojskowej zaboru pruskiego. Natarcie ruszyło jeszcze przed świtem i trwało według Muzeum Lotnictwa Polskiego około 20 minut. Po krótkiej walce Niemcy złożyli broń. Powstańcy zdobyli 26-30 samolotów gotowych do lotu, a oprócz nich zapas bomb lotniczych, kilkadziesiąt silników i inny sprzęt. W hali sterowców pod Poznaniem znaleźli dalszych 200-300 płatowców, a całość wyceniono na 160-200 mln marek. Z tego sprzętu powstały cztery eskadry, część maszyn przekazano do Warszawy, a później użyto ich także w wojnie z Rosją Radziecką.",
+   "opisZrodla": "1) [The Course of the Greater Poland Uprising, serwis „Walka o granice”, Instytut Pamięci Narodowej](https://walkaogranice.ipn.gov.pl/en/the-course-of-the-greater-poland-uprising.html); 2) [Rocznica zdobycia lotniska Ławica, dzieje.pl, Polska Agencja Prasowa i Muzeum Historii Polski, 2013](https://dzieje.pl/node/12200); 3) [The Victorious Greater Poland Uprising and the Largest Aviation Spoil in Polish History, Muzeum Lotnictwa Polskiego w Krakowie, 2024](https://muzeumlotnictwa.pl/en/news/the-victorious-greater-poland-uprising-and-the-largest-aviation-spoil-in-polish-history/)",
+   "opisUwagi": "Dowodzenie natarciem portal IPN przypisuje Mieczysławowi Paluchowi, a Polska Agencja Prasowa Andrzejowi Kopie. Strat nie podaje żadne z trzech źródeł."
+  },
+  {
+   "id": "zw43-1-3e",
+   "typ": "znacznik",
+   "nr": "43.1.3e",
+   "nazwa": "Bitwa o Szubin i Żnin",
+   "data": "8-12 stycznia 1919 r.",
+   "lat": 53.01,
+   "lng": 17.74,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Powstańcy wielkopolscy"
+   ],
+   "opis": "Od 8 do 12 stycznia 1919 r. powstańcy wielkopolscy walczyli o Szubin i Żnin, na południe od Noteci. Niemiecka straż graniczna, Grenzschutz, odzyskała Szubin w nocy z 2 na 3 stycznia i stamtąd zagrażała Gnieznu, Wągrowcowi i Inowrocławiowi. 8 stycznia uderzyło na miasto około 600 powstańców z kilku stron pod ogólnym dowództwem ppor. Kazimierza Grudzielskiego. Broniło go około 380 Niemców ppor. Drosta z karabinami maszynowymi i dwoma działami. Oddział z Wrześni spóźnił się przez gołoledź trzy godziny, więc grupy atakowały osobno i zostały odparte. Zginęło 5 powstańców, a 14 zostało ciężko rannych, w tym Władysław Wiewiórowski, który zmarł w niewoli. Nowy plan opracował ppor. Mieczysław Paluch i 11 stycznia około 1400 ludzi natarło na Szubin, a inne grupy na Żnin, Łabiszyn i Złotniki Kujawskie. Szubin padł wieczorem po walce o dworzec, choć część załogi uciekła do Bydgoszczy pociągiem pancernym. Załoga Łabiszyna poddała się tego samego dnia, a Żnin Niemcy opuścili w nocy na 12 stycznia. Poległo 26 powstańców pod Szubinem i 42 pod Żninem, a niemiecki klin między Gnieznem a Inowrocławiem zniknął; strat niemieckich źródła nie podają.",
+   "opisZrodla": "1) [M. Rezler, The Battles for Żnin, Łabiszyn and Złotniki Kujawskie and the Second Battle of Szubin, 11-12 January 1919, portal Powstanie Wielkopolskie 1918-1919, IPN](https://greaterpolanduprising.eu/pwe/history/the-course-of-insurgent/fighting-on-insurgent-f/3456,THE-BATTLES-FOR-ZNIN-LABISZYN-AND-ZLOTNIKI-KUJAWSKIE-AND-THE-SECOND-BATTLE-OF-SZ.pdf); 2) [M. Rezler, The First Battle of Szubin, 2-8 January 1919, portal Powstanie Wielkopolskie 1918-1919, IPN](https://greaterpolanduprising.eu/pwe/history/the-course-of-insurgent/fighting-on-insurgent-f/3495,THE-FIRST-BATTLE-OF-SZUBIN-2-8-January-1919.html); 3) [S. Mazurkiewicz, Bitwa o Szubin, Powiat Wrzesiński, 2018, s. 12](https://www.wrzesnia.powiat.pl/plik,4464,6-bitwa-o-szubin-pdf.pdf)"
+  },
+  {
+   "id": "zw43-1-3f",
+   "typ": "znacznik",
+   "nr": "43.1.3f",
+   "nazwa": "Niemieckie natarcia pod Rynarzewem, Kargową i Trzcielem",
+   "data": "28 stycznia - 18 lutego 1919 r.",
+   "lat": 53.064,
+   "lng": 17.811,
+   "symbol": "tarcza",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Od 28 stycznia do połowy lutego 1919 r. wojska niemieckie próbowały przełamać front powstania wielkopolskiego na północy i zachodzie. Chciały zająć Kcynię, Szubin i Rynarzewo jako podstawę do marszu na Gniezno, a na zachodzie odzyskać utracone miasteczka. Na północy gen. von Below miał około 3000 żołnierzy, głównie z Grenzschutzu, czyli ochotniczej straży granicznej, w czterech grupach. Frontu nad Notecią bronił ppłk Kazimierz Grudzielski, a całością dowodził gen. Józef Dowbor-Muśnicki. 1 lutego Niemcy przeszli Noteć i zajęli Szubin oraz Rynarzewo, które potem kilka razy przechodziło z rąk do rąk. 3 lutego Polacy utrzymali Kcynię i zdobyli sześć dział, a niemieckie bataliony się cofnęły. Na zachodzie 11 i 12 lutego grupa płk. Burchardiego z dwoma pociągami pancernymi zajęła Babimost i część Kargowej, ale nie Kopanicę. Bronił ich batalion ppor. Stanisława Siudy, który z braku amunicji musiał się wycofać. Zginęło tam około 40 Polaków i 70 Niemców, a 17 lutego pod Nową Wsią Zbąską dalszych 20 powstańców. Front się utrzymał, a 18 lutego, już po rozejmie w Trewirze, powstańcy zdobyli pod Rynarzewem niemiecki pociąg pancerny.",
+   "opisZrodla": "1) [M. Rezler, The Battles on the Northern Front between Kcynia and Łabiszyn, 21 January - 17 February 1919, portal Powstanie Wielkopolskie 1918-1919, IPN](https://greaterpolanduprising.eu/pwe/history/the-course-of-insurgent/fighting-on-insurgent-f/3459,THE-BATTLES-ON-THE-NORTHERN-FRONT-BETWEEN-KCYNIA-AND-LABISZYN-21-January-17-Febr.pdf); 2) [M. Rezler, The Battles for Babimost and Kargowa, 11-12 February 1919, portal Powstanie Wielkopolskie 1918-1919, IPN](https://greaterpolanduprising.eu/pwe/history/the-course-of-insurgent/fighting-on-insurgent-f/3462,THE-BATTLES-FOR-BABIMOST-AND-KARGOWA-11-12-February-1919.pdf); 3) [P. Grzelczak, Niezapomniane zwycięstwo. Powstanie wielkopolskie 1918-1919, Towarzystwo Projektów Edukacyjnych, 2021, s. 3-32](https://www.wmn.poznan.pl/wp-content/uploads/2023/01/Ksiazeczka_Powstanie-Wlkp..pdf); 4) [Wielki Jubileusz. 100 lat w wolnej Polsce, dodatek rocznicowy, Samorząd Województwa Kujawsko-Pomorskiego, 2020](https://kujawsko-pomorskie.pl/wp-content/uploads/pliki/rocznica/publikacje/100_lat_w_wolnej_polsce.pdf)",
+   "opisUwagi": "Walk pod samym Trzcielem nie opisuje żadne z otwartych źródeł. Dane o stratach pochodzą z jednego polskiego opracowania (Rezler)."
+  },
+  {
+   "id": "zw43-1-4",
+   "typ": "znacznik",
+   "nr": "43.1.4",
+   "nazwa": "Gen. Józef Dowbor-Muśnicki obejmuje dowództwo",
+   "data": "16 stycznia 1919 r.",
+   "lat": 52.408,
+   "lng": 16.934,
+   "symbol": "rozkaz",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Powstańcy wielkopolscy"
+   ],
+   "opis": "16 stycznia 1919 r. gen. Józef Dowbor-Muśnicki przejął w Poznaniu od mjr. Stanisława Taczaka dowództwo powstania wielkopolskiego. Tymczasowy dowódca zebrał w trzy tygodnie kilkanaście tysięcy ochotników, którzy słuchali jednak głównie swoich lokalnych przywódców. Dowbor-Muśnicki służył wcześniej w armii rosyjskiej, a od sierpnia 1917 r. dowodził I Korpusem Polskim, liczącym około 30 tys. żołnierzy. Naczelna Rada Ludowa wezwała go 6 stycznia, a Naczelnik Państwa Józef Piłsudski potwierdził ten wybór w Warszawie. Generał przyjechał do Poznania 8 stycznia i trzy dni później podpisał z Komisariatem Rady umowę o swoich uprawnieniach. 18 stycznia podzielił front na cztery odcinki z własnymi dowódcami. Zastąpił ochotniczy zaciąg poborem, który objął 11 roczników. 26 stycznia na placu Wolności w Poznaniu żołnierze złożyli przysięgę. Armia Wielkopolska liczyła później 70-100 tys. ludzi i do maja 1919 r. nie podlegała dowództwu w Warszawie. Regularne wojsko odparło w lutym niemieckie natarcia, a w sierpniu 1919 r. zostało w pełni włączone do Wojska Polskiego.",
+   "opisZrodla": "1) [R. Sierchuła, Przeciw Niemcom i bolszewikom. Życie Generała Józefa Dowbora-Muśnickiego, Przystanek Historia IPN](https://przystanekhistoria.pl/pa2/tematy/polskie-wojsko/95991,Przeciw-Niemcom-i-bolszewikom-zycie-Generala-Jozefa-Dowbora-Musnickiego.html); 2) [P. Grzelczak, Niezapomniane zwycięstwo. Powstanie wielkopolskie 1918-1919, Towarzystwo Projektów Edukacyjnych, 2021, s. 3-32](https://www.wmn.poznan.pl/wp-content/uploads/2023/01/Ksiazeczka_Powstanie-Wlkp..pdf); 3) [The Course of Insurgent Fights, Instytut Pamięci Narodowej](https://eng.ipn.gov.pl/en/news/9134,The-Course-of-Insurgent-Fights.html); 4) [M. Rezler, The Victory of the Uprising and Its Significance for Poland and Greater Poland, portal Powstanie Wielkopolskie 1918-1919, IPN](https://greaterpolanduprising.eu/pwe/history/after-the-uprising/3330,The-victory-of-the-Uprising-and-its-significance-for-Poland-and-Greater-Poland.pdf)",
+   "opisUwagi": "Niektóre opracowania podają jako początek dowodzenia 8 stycznia 1919 r., czyli dzień przyjazdu; pierwszy rozkaz dzienny generał wydał 16 stycznia."
+  },
+  {
+   "id": "zw43-1-5",
+   "typ": "znacznik",
+   "nr": "43.1.5",
+   "nazwa": "Rozejm w Trewirze obejmuje front wielkopolski",
+   "data": "16 lutego 1919 r.",
+   "lat": 49.756,
+   "lng": 6.639,
+   "symbol": "pakt",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Mocarstwa sprzymierzone",
+    "Niemcy"
+   ],
+   "opis": "16 lutego 1919 r. w Trewirze przedłużono rozejm kończący I wojnę światową i objęto nim front wielkopolski. Rozejm z Compiègne odnawiano co miesiąc, ale nie dotyczył walk Polaków z Niemcami, które trwały od końca grudnia. Sprzymierzonych reprezentował marszałek Ferdinand Foch, a Niemcy polityk Matthias Erzberger. Foch chciał cofnąć Niemców za granicę Polski z 1772 r., lecz sprzeciwiła się temu Wielka Brytania. Dokument nakazał Niemcom natychmiast przerwać wszelkie działania zaczepne przeciw Polakom i zakazał przekraczania wyznaczonej linii. Biegła ona na północ od Szubina i Kcyni, na zachód od Międzychodu, Zbąszynia i Wolsztyna, na północ od Leszna i Rawicza, a dalej granicą śląską. Erzberger odpowiedział deklaracją na 23 stronach, ale Foch dał czas do godziny 18, grożąc wznowieniem wojny o 5 rano. Niemcy podpisali układ, protestując, że muszą oddać Międzychód i Zbąszyń z ludnością w większości niemiecką. Rozejm przedłużono bez terminu, a sprzymierzeni mogli go wypowiedzieć z trzydniowym wyprzedzeniem. Formalnie zakończyło to powstanie wielkopolskie, choć potyczki trwały dalej, a pozostałą część sporu rozstrzygnął w czerwcu traktat wersalski.",
+   "opisZrodla": "1) [P. Grzelczak, Rozejm w Trewirze. Wielkie zwycięstwo sprawy polskiej, Przystanek Historia IPN, 2023](https://przystanekhistoria.pl/pa2/tematy/niepodleglosc/98871,Rozejm-w-Trewirze-Wielkie-zwyciestwo-sprawy-polskiej.html); 2) [Minutes of the Meeting of the Supreme War Council, 17 lutego 1919, Foreign Relations of the United States, Paris Peace Conference 1919, vol. IV, Office of the Historian](https://history.state.gov/historicaldocuments/frus1919Parisv04/d2); 3) [Powstanie wielkopolskie, Zintegrowana Platforma Edukacyjna, Ministerstwo Edukacji Narodowej](https://zpe.gov.pl/a/powstanie-wielkopolskie/DC4MPN7AM)"
+  },
+  {
+   "id": "zw43-1-6",
+   "typ": "znacznik",
+   "nr": "43.1.6",
+   "nazwa": "Niemieckie plany uderzenia na Wielkopolskę",
+   "data": "7 maja - 28 czerwca 1919 r.",
+   "lat": 54.176,
+   "lng": 15.583,
+   "symbol": "rozkaz",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Od 7 maja do 28 czerwca 1919 r. dowództwo niemieckie przygotowywało uderzenie na Polskę, którego głównym celem była Wielkopolska. 7 maja mocarstwa ogłosiły projekt traktatu pokojowego, który oddawał Polsce Poznańskie i większość Pomorza. Wcześniejszy plan odbicia samej Wielkopolski, nazwany „Wojna Pozycyjna”, porzucono na początku kwietnia. Nowy plan, „Wiosenne Słońce”, marszałek Paul von Hindenburg rozszerzył na całe państwo polskie. Uderzenia z rejonu Torunia i z Dolnego Śląska miały odciąć Wielkopolskę, a działania na Górnym Śląsku związać pozostałe polskie siły. Niemcy ustawili przy granicy około 14 dywizji i trzy w odwodzie, a w kwietniu mieli na wschodzie około 209 tys. żołnierzy. Polska ściągnęła część Armii Hallera z Galicji i obsadziła granicę 11 dywizjami, w tym Armią Wielkopolską gen. Józefa Dowbora-Muśnickiego, liczącą około 70 tys. ludzi. 6 czerwca w Wielkopolsce ogłoszono stan wyjątkowy, 21 czerwca niemieckie dowództwo na południu zarządziło alarm, a w następnych dniach doszło do starć pod Bolesławcem i Wieruszowem. Gen. Wilhelm Groener uznał jednak, że wojna nie ma szans, a rząd Gustava Bauera zakazał samowolnych działań. 28 czerwca Niemcy podpisały traktat wersalski, a do ofensywy nie doszło.",
+   "opisZrodla": "1) [R. Kempa, Od „Wojny Pozycyjnej” po „Wiosenne Słońce”. Polska w niemieckich planach wojennych 1919 r., „Białostockie Teki Historyczne” 10, 2012, s. 190-209](https://repozytorium.uwb.edu.pl/jspui/bitstream/11320/878/1/BTH_10_2012_Kempa.pdf); 2) [M. Rezler, The Victory of the Uprising and Its Significance for Poland and Greater Poland, portal Powstanie Wielkopolskie 1918-1919, IPN](https://greaterpolanduprising.eu/pwe/history/after-the-uprising/3330,The-victory-of-the-Uprising-and-its-significance-for-Poland-and-Greater-Poland.pdf); 3) [K. Kaczmarski, W.J. Muszyński, R. Sierchuła, Błękitny Generał w wojnach o granice, Przystanek Historia IPN, 2020](https://przystanekhistoria.pl/pa2/tematy/niepodleglosc/57852,Blekitny-General-w-wojnach-o-granice.html); 4) [J. Legieć, Polsko-ukraińskie rokowania rozejmowe w czerwcu 1919 roku, „Acta Universitatis Lodziensis. Folia Historica” 65, 1999](https://czasopisma.uni.lodz.pl/historica/article/download/21639/21471/50716)",
+   "opisUwagi": "Liczebność wojsk niemieckich znana jest z dwóch różnych zestawień: niemieckiego (209 tys. w kwietniu) i polskiego wywiadu (około 200 tys. w czerwcu)."
+  },
+  {
+   "id": "zw43-2-1",
+   "typ": "znacznik",
+   "nr": "43.2.1",
+   "nazwa": "Traktat wersalski",
+   "data": "28 czerwca 1919 r.",
+   "lat": 48.8047,
+   "lng": 2.1203,
+   "symbol": "traktat",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Mocarstwa sprzymierzone",
+    "Niemcy"
+   ],
+   "opis": "28 czerwca 1919 r. w Sali Lustrzanej pałacu w Wersalu Niemcy podpisały traktat pokojowy z państwami, które pokonały je w I wojnie światowej. Warunki ustaliła konferencja otwarta w Paryżu 18 stycznia 1919 r., a Niemcy, niedopuszczone do rokowań, otrzymały gotowy projekt 7 maja. Najwięcej do powiedzenia mieli prezydent Stanów Zjednoczonych Woodrow Wilson, premier Wielkiej Brytanii David Lloyd George i premier Francji Georges Clemenceau. Niemcy oddały Francji Alzację i Lotaryngię, Polsce Wielkopolskę i część Pomorza, a także wszystkie posiadłości kolonialne. Gdańsk stał się wolnym miastem pod opieką Ligi Narodów, a o przyszłości Zagłębia Saary miał po 15 latach rozstrzygnąć plebiscyt. Armię niemiecką ograniczono do 100 tys. zawodowych żołnierzy, marynarkę do 15 tys. ludzi, a lotnictwa wojskowego i okrętów podwodnych zakazano. Artykuł 231 obciążył Niemcy i ich sojuszników odpowiedzialnością za szkody wojenne, co uzasadniało reparacje, określone w 1921 r. na 132 mld marek w złocie. Rząd Philippa Scheidemanna ustąpił, żeby nie brać za to odpowiedzialności, więc podpisy złożyli nowy minister spraw zagranicznych Hermann Müller i minister komunikacji Johannes Bell, a w imieniu Polski Roman Dmowski i Ignacy Jan Paderewski. Niemcy straciły w sumie około jednej ósmej obszaru i jednej dziesiątej ludności. Traktat obowiązywał od 10 stycznia 1920 r., Stany Zjednoczone go nie ratyfikowały, a w Niemczech odrzucały go niemal wszystkie partie i jego obalenie stało się głównym celem polityki zagranicznej.",
+   "opisZrodla": "1) [A. Scriba, Der Versailler Vertrag, LeMO, Deutsches Historisches Museum, 2014](https://www.dhm.de/lemo/kapitel/weimarer-republik/aussenpolitik/versailler-vertrag.html); 2) [S. Brandt, Versailles, Treaty of, 1914-1918-online, Freie Universität Berlin, 2021](https://encyclopedia.1914-1918-online.net/article/versailles-treaty-of/); 3) [The Paris Peace Conference and the Treaty of Versailles, Office of the Historian, Departament Stanu USA](https://history.state.gov/milestones/1914-1920/paris-peace); 4) Pomocniczo: [Versailles Peace Conference, wystawa „Walka o granice”, Instytut Pamięci Narodowej](https://walkaogranice.ipn.gov.pl/en/versailles-peace-conference.html)",
+   "opisUwagi": "Utracony obszar to jedna ósma (Brandt), jedna siódma (Scriba) lub około 10 procent ziem w samej Europie (Departament Stanu)."
+  },
+  {
+   "id": "zw43-2-2",
+   "typ": "znacznik",
+   "nr": "43.2.2",
+   "nazwa": "Traktat o ochronie mniejszości w Polsce",
+   "data": "28 czerwca 1919 r.",
+   "lat": 48.805,
+   "lng": 2.12,
+   "symbol": "traktat",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Polska",
+    "Mocarstwa sprzymierzone"
+   ],
+   "opis": "28 czerwca 1919 r. w Wersalu Polska zawarła z pięcioma głównymi mocarstwami traktat o ochronie mniejszości, zwany małym traktatem wersalskim. Zobowiązywał ją do tego artykuł 93 układu z Niemcami, podpisanego tego samego dnia. Polskę na konferencji reprezentowali premier Ignacy Paderewski i Roman Dmowski, a drugą stroną były Stany Zjednoczone, Imperium Brytyjskie, Francja, Włochy i Japonia. Paderewski w memoriale z połowy czerwca zakwestionował część zapisów, zwłaszcza o szkołach żydowskich, i brytyjski premier David Lloyd George przyznał mu częściowo rację. Traktat gwarantował mieszkańcom ochronę życia, wolność wyznania i równość wobec prawa bez względu na narodowość, język, rasę i religię. Tam, gdzie mniejszość była liczna, szkoły początkowe miały uczyć w jej języku, a Żydom przyznano własne komitety szkolne i ochronę szabasu. Nad wykonaniem czuwała Liga Narodów, a spory mógł rozstrzygać Stały Trybunał Sprawiedliwości Międzynarodowej. W Polsce oburzenie wywołało to, że mocarstwa i Niemcy nie przyjęły podobnych obowiązków, lecz 31 lipca Sejm po burzliwej debacie zgodził się na ratyfikację. Zbliżone klauzule objęły Czechosłowację, Austrię, Węgry i Bułgarię. 13 września 1934 r. minister spraw zagranicznych Józef Beck ogłosił na forum Ligi Narodów zawieszenie tych zobowiązań.",
+   "opisZrodla": "1) [M. Łysko, Ochrona praw mniejszości w II Rzeczypospolitej Polskiej w świetle postanowień tzw. małego traktatu wersalskiego z 1919 r., „Miscellanea Historico-Iuridica” XVIII, z. 1, 2019, s. 109-132](https://miscellanea.uwb.edu.pl/article/download/415/400/821); 2) [T.S. Woolsey, The Rights of Minorities Under the Treaty with Poland, „The American Journal of International Law”, 1920, s. 392-396](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C822BFE92469EF249C8DE24417DEE756/S000293000013386Xa.pdf/rights_of_minorities_under_the_treaty_with_poland.pdf); 3) [M. Jarosiński, 100 lat temu Sejm Ustawodawczy RP ratyfikował traktat pokojowy z Niemcami, dzieje.pl, Polska Agencja Prasowa i Muzeum Historii Polski, 2019](https://dzieje.pl/node/106780); 4) [Notes of a Meeting, 23 June 1919, Foreign Relations of the United States. The Paris Peace Conference, 1919, vol. VI, Office of the Historian](https://history.state.gov/historicaldocuments/frus1919Parisv06/d67)"
+  },
+  {
+   "id": "zw43-2-3",
+   "typ": "ruch",
+   "nr": "43.2.3",
+   "nazwa": "Front Pomorski gen. Józefa Hallera → Toruń, Bydgoszcz, Puck",
+   "data": "17 stycznia - 11 lutego 1920 r.",
+   "pkt": [
+    [
+     53.104,
+     19.055
+    ],
+    [
+     53.014,
+     18.598
+    ],
+    [
+     53.484,
+     18.754
+    ],
+    [
+     54.092,
+     18.778
+    ],
+    [
+     54.605,
+     18.235
+    ],
+    [
+     54.718,
+     18.408
+    ],
+    [
+     54.608,
+     18.801
+    ]
+   ],
+   "kolor": "#ffffff",
+   "rodzajRuchu": "wkroczenie",
+   "grubosc": 4,
+   "panstwa": [
+    "Polska"
+   ],
+   "opis": "Od 17 stycznia do 11 lutego 1920 r. polskie wojska Frontu Pomorskiego przeszły od Golubia po Hel i przejęły Pomorze przyznane Polsce w Wersalu. Traktat zaczął obowiązywać 10 stycznia, a oddziały niemieckie wycofywały się przed wkraczającymi Polakami. Frontem, utworzonym w październiku 1919 r. z siedzibą w Skierniewicach, dowodził gen. Józef Haller, a główną kolumną ponad 20 tys. ludzi płk Stanisław Skrzyński. 17 stycznia Polacy weszli do Golubia i Działdowa, a następnego dnia do Brodnicy i Torunia. 20 stycznia Bydgoszcz zajęły sąsiednie wojska Frontu Wielkopolskiego gen. Józefa Dowbora-Muśnickiego, a trzy dni później Front Pomorski był w Grudziądzu. Do końca miesiąca zajęto Chojnice, Starogard, Tczew i Kościerzynę, a 8 lutego Kartuzy i Wejherowo. Zajmowanie Pomorza przebiegało w większości bez walk, lecz pod Gniewkowem doszło do wymiany ognia z oddziałem niemieckim i zginął plutonowy Gerard Pająkowski. Niemiecka administracja wojskowa i przedsiębiorcy wywozili przed wyjazdem mienie, a polscy mieszkańcy Torunia uroczyście witali wojsko. 9 lutego oddziały dotarły do Pucka, Jastarni i Helu, a 11 lutego Haller wypłynął na Bałtyk kutrem rybackim. Polska objęła 147 km wybrzeża bez większego portu, a wojska z Pomorza skierowano później na wschód, głównie na Wołyń.",
+   "opisZrodla": "1) [M. Golon, Powrót Pomorza do Polski - ogromny sukces Niepodległej u progu roku 1920, Przystanek Historia IPN, 2020](https://przystanekhistoria.pl/pa2/tematy/niepodleglosc/62289,Powrot-Pomorza-do-Polski-ogromny-sukces-Niepodleglej-u-progu-roku-1920.html); 2) [K. Kaczmarski, W.J. Muszyński, R. Sierchuła, Błękitny Generał w wojnach o granice, Przystanek Historia IPN, 2020](https://przystanekhistoria.pl/pa2/tematy/niepodleglosc/57852,Blekitny-General-w-wojnach-o-granice.html); 3) [Wielki Jubileusz. 100 lat w wolnej Polsce, dodatek rocznicowy, Samorząd Województwa Kujawsko-Pomorskiego, 2020](https://kujawsko-pomorskie.pl/wp-content/uploads/pliki/rocznica/publikacje/100_lat_w_wolnej_polsce.pdf); 4) [A. Smoliński, Skład oraz przekrój społeczny oddziałów Frontu Pomorskiego wkraczających na Pomorze w styczniu i lutym 1920 r., „Rocznik Toruński” 46, 2019, s. 283-323](https://apcz.umk.pl/RTOR/article/download/RT.2019.007/24044/60274); 5) [Zaślubiny Polski z Bałtykiem, dzieje.pl, Polska Agencja Prasowa i Muzeum Historii Polski, 2010](https://dzieje.pl/node/43726)",
+   "opisUwagi": "Kaczmarski, Muszyński i Sierchuła piszą o niemieckim oporze w Lipiu pod Gniewkowem, a Golon o przypadkowej strzelaninie. Datę wjazdu gen. Hallera do Torunia podają odpowiednio jako 18 i 21 stycznia."
+  },
+  {
+   "id": "zw43-2-4",
+   "typ": "znacznik",
+   "nr": "43.2.4",
+   "nazwa": "Zaślubiny Polski z morzem w Pucku",
+   "data": "10 lutego 1920 r.",
+   "lat": 54.718,
+   "lng": 18.408,
+   "symbol": "flaga",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Polska"
+   ],
+   "opis": "10 lutego 1920 r. w Pucku gen. Józef Haller dokonał symbolicznych zaślubin Polski z morzem. Dzień wcześniej wojsko polskie objęło ostatni odcinek wybrzeża, które traktat wersalski przyznał Polsce, zostawiając Gdańsk poza jej granicami. Generał przyjechał pociągiem specjalnym z około dwudziestoma posłami, a towarzyszyli mu między innymi Stanisław Wojciechowski, Wincenty Witos oraz dyplomaci brytyjscy i amerykański attaché. Na dworcu w Gdańsku działacz Józef Wybicki wręczył mu dwa platynowe pierścienie ufundowane przez tamtejszych Polaków. Nad Zatoką Pucką stanęły batalion morski, ułani i artyleria, a wokół tysiące mieszkańców. Podczas mszy kazanie wygłosił ks. Józef Wrycza, po czym poświęcono banderę i wciągnięto ją na maszt przy salwach armatnich. Haller wjechał konno do wody, jeden pierścień wrzucił w fale, a drugi włożył na palec. Uczestnicy podpisali akt pamiątkowy, a na brzegu wbito słup z orłem. Następnego dnia generał popłynął z Wielkiej Wsi na kutrze rybackim „Gwiazda Morska”. Dla Polski uroczystość stała się znakiem powrotu nad Bałtyk, choć kraj nie miał jeszcze własnego portu handlowego.",
+   "opisZrodla": "1) [Zaślubiny Polski z Bałtykiem, dzieje.pl, Polska Agencja Prasowa i Muzeum Historii Polski, 2010](https://dzieje.pl/node/43726); 2) [M. Golon, Powrót Pomorza do Polski - ogromny sukces Niepodległej u progu roku 1920, Przystanek Historia IPN, 2020](https://przystanekhistoria.pl/pa2/tematy/niepodleglosc/62289,Powrot-Pomorza-do-Polski-ogromny-sukces-Niepodleglej-u-progu-roku-1920.html); 3) [K. Kaczmarski, W.J. Muszyński, R. Sierchuła, Błękitny Generał w wojnach o granice, Przystanek Historia IPN, 2020](https://przystanekhistoria.pl/pa2/tematy/niepodleglosc/57852,Blekitny-General-w-wojnach-o-granice.html)"
+  },
+  {
+   "id": "zw43-2-5",
+   "typ": "znacznik",
+   "nr": "43.2.5",
+   "nazwa": "Plebiscyt na Warmii, Mazurach i Powiślu",
+   "data": "11 lipca 1920 r.",
+   "lat": 53.784,
+   "lng": 20.493,
+   "symbol": "urna",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Polska",
+    "Niemcy"
+   ],
+   "opis": "11 lipca 1920 r. mieszkańcy Warmii, Mazur i Powiśla głosowali, czy ich ziemie mają należeć do Prus Wschodnich, czy do Polski. Głosowanie nakazał traktat wersalski, a od lutego obszarem zarządzały komisje międzysojusznicze: olsztyńska Brytyjczyka Ernesta Renniego i kwidzyńska Włocha Angela Pavii. Niemiecka administracja pozostała w większości na miejscu, a niemieckie gazety miały ponad dziesięciokrotnie wyższy nakład niż polskie. Polskie zebrania rozbijano, a działacz mazurski Bogumił Linka zmarł po pobiciu w Szczytnie 21 stycznia. Prawo głosu mieli też urodzeni na tym terenie, więc z głębi Niemiec przyjechało do okręgu olsztyńskiego około 157 tys. osób, a na Powiśle co najmniej 30 tys. W okręgu olsztyńskim za Prusami Wschodnimi oddano 363 209 głosów, a za Polską 7980. W okręgu kwidzyńskim stosunek głosów wyniósł 96 923 do 8018, choć w powiecie sztumskim Polska uzyskała około 19 procent. Wojna z bolszewikami była wtedy dla Polski w najgorszej fazie i zniechęcała do głosowania za nią. Niezależnie od niej badacze wskazują na długie rządy pruskie, zastraszanie, spory polskich działaczy i ich niejednolitą taktykę wobec bojkotu. W sierpniu Konferencja Ambasadorów przyznała Polsce trzy wsie okręgu olsztyńskiego i pięć kwidzyńskiego, a resztę obszaru zostawiła Niemcom.",
+   "opisZrodla": "1) [W. Brenda, Polska czy Prusy Wschodnie? Przegrany plebiscyt, „Biuletyn IPN” 5/2019, Przystanek Historia IPN](https://przystanekhistoria.pl/pa2/tematy/plebiscyty-terytorialne/75110,Polska-czy-Prusy-Wschodnie-Przegrany-plebiscyt.html); 2) [M. Motas, Przegrany plebiscyt, czyli jak upamiętnić klęskę, „Niepodległość i Pamięć” 28, nr 3 (75), 2021, s. 223-228](https://bazhum.muzhp.pl/media/texts/niepodlegosc-i-pamiec/2021-tom-28-numer-3-75/niepodleglosc-i-pamiec-2021-t28-nr3-motas-przegrany.pdf); 3) [The Treaty of Versailles and After. Annotations of the Text of the Treaty, art. 94-98, Foreign Relations of the United States. The Paris Peace Conference, 1919, vol. XIII, Office of the Historian](https://history.state.gov/historicaldocuments/frus1919Parisv13/ch12subch9)",
+   "opisUwagi": "Motas podaje dla okręgu olsztyńskiego 422 067 uprawnionych i 7924 głosy za Polską, a opracowanie amerykańskie 425 305 i 7980."
+  },
+  {
+   "id": "zw43-2-6",
+   "typ": "znacznik",
+   "nr": "43.2.6",
+   "nazwa": "Konwencja paryska między Polską a Gdańskiem",
+   "data": "9 listopada 1920 r.",
+   "lat": 48.861,
+   "lng": 2.317,
+   "symbol": "traktat",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Polska",
+    "Gdańsk"
+   ],
+   "opis": "9 listopada 1920 r. w Paryżu przyjęto konwencję, która ustaliła prawa Polski w Gdańsku i stosunki między nimi. Traktat wersalski zapowiadał taki układ, bo oddzielił miasto od Niemiec i przewidział korzystanie przez Polskę z jego portu. Stronę polską reprezentował Ignacy Paderewski, a gdańską burmistrz Heinrich Sahm i Wilhelm Schümmer. Gdańsk wszedł do polskiego obszaru celnego, w którym obowiązywała polska taryfa. Polska prowadziła sprawy zagraniczne miasta po porozumieniu z jego władzami i mogła mieć w porcie własną pocztę oraz telegraf. Portem, drogami wodnymi i częścią kolei miała zarządzać wspólna Rada Portu, złożona z równej liczby Polaków i gdańszczan. Jej przewodniczącego strony wybierały wspólnie, a przy braku zgody decydowała Liga Narodów. Miasto zobowiązało się chronić mniejszości, a w pierwszym rzędzie polską. Czterdzieści artykułów nie dawało Polsce uprawnień wojskowych, a spory rozstrzygał Wysoki Komisarz Ligi z odwołaniem do jej Rady. Konwencja weszła w życie 15 listopada, a jej zapisy rozwinęła umowa warszawska z 24 października 1921 r.",
+   "opisZrodla": "1) [Konwencja polsko-gdańska zawarta w Paryżu dnia 9 listopada 1920 r., Dz.U. 1922 nr 13 poz. 117](https://api.sejm.gov.pl/eli/acts/DU/1922/117/text.pdf); 2) [The Treaty of Versailles and After. Annotations of the Text of the Treaty, art. 100-108, Foreign Relations of the United States. The Paris Peace Conference, 1919, vol. XIII, Office of the Historian](https://history.state.gov/historicaldocuments/frus1919Parisv13/ch12subch11); 3) [A. Żeglińska, Władze i urzędy w Wolnym Mieście Gdańsku (1919-1945). Projekt przewodnika historyczno-ustrojowego, „Klio” 77 (4), 2025, s. 127-167](https://apcz.umk.pl/KLIO/article/download/58574/44319/213554); 4) [M. Szukała, 100 lat temu powstało Wolne Miasto Gdańsk, dzieje.pl, Polska Agencja Prasowa i Muzeum Historii Polski, 2020](https://dzieje.pl/node/120765)",
+   "opisUwagi": "Żeglińska podaje w jednym miejscu datę 9 stycznia 1920 r., w innym 9 listopada. Tekst urzędowy i pozostałe źródła mają 9 listopada."
+  },
+  {
+   "id": "zw43-2-7",
+   "typ": "znacznik",
+   "nr": "43.2.7",
+   "nazwa": "Ogłoszenie Wolnego Miasta Gdańska",
+   "data": "15 listopada 1920 r.",
+   "lat": 54.352,
+   "lng": 18.647,
+   "symbol": "flaga",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Wolne Miasto Gdańsk"
+   ],
+   "opis": "15 listopada 1920 r. zgromadzenie konstytucyjne w Gdańsku ogłosiło powstanie Wolnego Miasta Gdańska. Niemcy zrzekły się tego obszaru 10 stycznia, gdy zaczął obowiązywać traktat wersalski, a w imieniu mocarstw administrował nim Brytyjczyk Reginald Tower. 16 maja mieszkańcy wybrali 120 członków zgromadzenia, które 11 sierpnia przyjęło projekt konstytucji. Konferencja Ambasadorów zdecydowała o utworzeniu Wolnego Miasta 27 października, a gdańscy delegaci przyjęli tę decyzję 9 listopada. Państewko miało około 1900 km², a udział Polaków wśród ludności szacuje się na 3-11 procent. Jego konstytucję poręczyła Liga Narodów, reprezentowana na miejscu przez Wysokiego Komisarza. Bez zgody Ligi miasto nie mogło mieć baz wojskowych ani fortyfikacji i nie wolno mu było wytwarzać broni. 6 grudnia zgromadzenie przekształciło się w parlament, Volkstag, i wybrało pierwszy Senat, czyli rząd. Na czele dwudziestodwuosobowego Senatu stanął następnego dnia dotychczasowy burmistrz miasta Heinrich Sahm. Liga zatwierdziła poprawioną konstytucję w maju 1922 r., a odrębność miasta zakończyła aneksja przez Niemcy w 1939 r.",
+   "opisZrodla": "1) [A. Żeglińska, Władze i urzędy w Wolnym Mieście Gdańsku (1919-1945). Projekt przewodnika historyczno-ustrojowego, „Klio” 77 (4), 2025, s. 127-167](https://apcz.umk.pl/KLIO/article/download/58574/44319/213554); 2) [The Treaty of Versailles and After. Annotations of the Text of the Treaty, art. 100-108, Foreign Relations of the United States. The Paris Peace Conference, 1919, vol. XIII, Office of the Historian](https://history.state.gov/historicaldocuments/frus1919Parisv13/ch12subch11); 3) [Danzig: Polity, Archontology](https://www.archontology.org/nations/poland/danzig/01_polity2.php); 4) [M. Szukała, 100 lat temu powstało Wolne Miasto Gdańsk, dzieje.pl, Polska Agencja Prasowa i Muzeum Historii Polski, 2020](https://dzieje.pl/node/120765)"
+  },
+  {
+   "id": "zw43-2-8",
+   "typ": "znacznik",
+   "nr": "43.2.8",
+   "nazwa": "Ustawa o budowie portu w Gdyni",
+   "data": "23 września 1922 r.",
+   "lat": 54.519,
+   "lng": 18.532,
+   "symbol": "kotwica",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Polska"
+   ],
+   "opis": "23 września 1922 r. Sejm Ustawodawczy w Warszawie uchwalił ustawę o budowie portu morskiego w Gdyni. Polska miała krótkie wybrzeże i zależała od Gdańska, gdzie w 1920 r. wstrzymano przeładunek broni potrzebnej na wojnę z bolszewikami. Miejsce wskazał w 1920 r. inżynier Tadeusz Wenda, działający na zlecenie wiceadmirała Kazimierza Porębskiego, szefa spraw morskich w Ministerstwie Spraw Wojskowych. Ustawa upoważniła rząd do budowy etapami portu użyteczności publicznej i do wywłaszczenia potrzebnych gruntów. Pieniądze miał co roku zapewniać budżet, a pracami kierował minister przemysłu i handlu. 29 kwietnia 1923 r. prezydent Stanisław Wojciechowski i premier Władysław Sikorski otworzyli tymczasowy port wojenny i schronisko dla rybaków. Latem zawinął tam pierwszy zagraniczny statek morski, francuski parowiec „Kentucky”. Krytycy uważali inwestycję za zbyt kosztowną dla ubogiego państwa, a w 1924 r. budowę przejęło konsorcjum polsko-francuskie. 10 lutego 1926 r. dawna wieś, licząca już około 12 tys. mieszkańców, otrzymała prawa miejskie. Do 1937 r. powstało 12,5 km nabrzeży, a w 1938 r. Gdynia obsłużyła około 6,5 tys. statków.",
+   "opisZrodla": "1) [Ustawa z dnia 23 września 1922 r. o budowie portu w Gdyni, Dz.U. 1922 nr 90 poz. 824](https://eli.gov.pl/api/acts/DU/1922/824/text.html); 2) [M. Szukała, 100 lat temu Sejm Ustawodawczy podjął decyzję o budowie portu w Gdyni, dzieje.pl, Polska Agencja Prasowa i Muzeum Historii Polski, 2022](https://dzieje.pl/node/142184); 3) [M. Sokołowska, Burzliwe dzieje lokalizacji portu morskiego. Na stulecie portu w Gdyni, „Biuletyn IPN” 11/2022, Przystanek Historia IPN](https://przystanekhistoria.pl/pa2/tematy/statki-i-okrety/96865,Burzliwe-dzieje-lokalizacji-portu-morskiego-Na-stulecie-portu-w-Gdyni.html); 4) [M. Grzechnik, Gdynia 1920-1939: Poland’s Gateway to the World, „Studia Historica Gedanensia” XIII, 2022, s. 205-224](https://ejournals.eu/pliki_artykulu_czasopisma/pelny_tekst/018e9e3b-5aa0-7059-acfc-7b0926f6585a/pobierz)"
+  },
+  {
+   "id": "zw43-2-9",
+   "typ": "ruch",
+   "nr": "43.2.9",
+   "nazwa": "Niemcy z Wielkopolski i Pomorza → Niemcy",
+   "data": "1919-1926",
+   "pkt": [
+    [
+     53.484,
+     18.754
+    ],
+    [
+     53.123,
+     18.008
+    ],
+    [
+     53.151,
+     16.738
+    ]
+   ],
+   "kolor": "#ffd600",
+   "rodzajRuchu": "ewakuacja",
+   "grubosc": 4,
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "W latach 1919-1926 kilkaset tysięcy Niemców przeniosło się z przyznanych Polsce Wielkopolski i Pomorza do Niemiec. Przed zmianą granic Niemcy stanowili 38,4 procent ludności prowincji poznańskiej i ponad 42 procent mieszkańców przyszłego polskiego Pomorza. Wyjeżdżali z obawy przed polskimi rządami, z powodu zwolnień, likwidacji majątków, poboru do wojska i pogorszenia warunków gospodarczych. Rząd w Berlinie początkowo zniechęcał do wyjazdów, lecz w 1920 r. odwołał z Pomorza około 6 tys. urzędników. Według historyka Marka Stażewskiego z samego Pomorza wyjechało do stycznia 1920 r. około 126 tys. osób, a w latach 1921-1922 co najmniej 56 tys. Do 10 stycznia 1922 r. mieszkańcy mogli wybrać obywatelstwo, a deklaracje na rzecz Niemiec objęły około 211 tys. osób. Konwencja wiedeńska z 1924 r. wyznaczyła tym optantom terminy wyjazdu i latem 1925 r. obóz w Pile był przepełniony. W odwrotnym kierunku jechali Polacy z Niemiec, których do maja 1920 r. sprowadzono 70-80 tys., głównie do Wielkopolski i na Pomorze. Udział Niemców spadł w Poznańskiem do 16,5 procent w 1921 r., a na Pomorzu do 12,8 procent w 1925 r. 24 października 1925 r. Polska wstrzymała przymusowe wyjazdy, a Stażewski umieszcza tę migrację między dobrowolnością a naciskiem.",
+   "opisZrodla": "1) [M. Stażewski, Zwischen Freiwilligkeit und Abwanderungsdruck, „Nordost-Archiv” 14, 2005, s. 54-88](https://www.ikgn.de/_media/abhandlung3_stazewski_marek_noa_band_14_2005_zwischen_freiwilligkeit.pdf); 2) [M. Stażewski, Przymusowy wyjazd z Polski optantów niemieckich w 1925 roku, „Studia Historica Gedanensia” V, 2014, s. 95-112](https://ejournals.eu/en/journal_article_files/full_text/018ecec0-b15b-7359-ade8-913381fbe83d/download); 3) [M. Rezler, The Victory of the Uprising and Its Significance for Poland and Greater Poland, portal Powstanie Wielkopolskie 1918-1919, IPN](https://greaterpolanduprising.eu/pwe/history/after-the-uprising/3330,The-victory-of-the-Uprising-and-its-significance-for-Poland-and-Greater-Poland.pdf); 4) [M. Piotrowski, Polacy w Niemczech w okresie wojny bolszewickiej 1920 roku i ich reemigracja, „Roczniki Humanistyczne” XLVIII, z. 2, 2000, s. 225 i n.](https://ojs.tnkul.pl/index.php/rh/article/download/4371/4357); 5) [J. Boysen, Polish-German Border Conflict, 1914-1918-online, Freie Universität Berlin, 2014](https://encyclopedia.1914-1918-online.net/article/polish-german-border-conflict/)",
+   "opisUwagi": "Łączny odpływ z Pomorza w latach 1919-1925 Stażewski szacuje na 268-288 tys. osób, a dawniejsze obliczenia Lutmana na około 301 tys. Tytuł łączy ruch z wielu miejscowości, więc trasa jest umowna."
+  },
+  {
+   "id": "zw43-3-1",
+   "typ": "znacznik",
+   "nr": "43.3.1",
+   "nazwa": "Strzały do robotników w Mysłowicach",
+   "data": "15 sierpnia 1919 r.",
+   "lat": 50.207,
+   "lng": 19.167,
+   "symbol": "masakra",
+   "kolor": "#367ef2",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "15 sierpnia 1919 r. przed kopalnią „Mysłowice” w Mysłowicach oddział niemieckiego Grenzschutzu strzelał do tłumu robotników i ich rodzin. O przyszłości Górnego Śląska miał zdecydować plebiscyt, a region ogarnął strajk generalny, który zatrzymał około 40 kopalń. Strajkujący żądali między innymi usunięcia z zakładów członków niemieckich bojówek, zastraszających polskich robotników. Przed bramą zebrało się około 3 tys. górników z żonami i dziećmi, którzy domagali się zaległej wypłaty. Kopalnia należała do niemieckiego koncernu, a jej zarząd odkładał wydanie pieniędzy. Zniecierpliwieni ludzie weszli na podwórze i wtedy żołnierze otworzyli ogień. Zginęło siedmiu górników, dwie kobiety i trzynastoletni chłopiec, a wiele osób zostało rannych. Otto Hörsing, komisarz rządów Rzeszy i Prus dla tego regionu, zaostrzył wkrótce stan oblężenia, zakazał strajków i nakazał powrót do pracy. W tych samych dniach Niemcy aresztowali część dowódców Polskiej Organizacji Wojskowej Górnego Śląska, w tym jej szefa Józefa Grzegorzka. Wiadomość o zabitych zaostrzyła nastroje i przyspieszyła wybuch pierwszego powstania śląskiego w nocy z 16 na 17 sierpnia.",
+   "opisZrodla": "1) [W. Jaworski, Wystawy w Bibliotece Śląskiej (I powstanie śląskie), czasopismo Biblioteki Śląskiej (ISSN 0208-5798), t. 31, 2020, s. 237-242](https://bs.katowice.pl/wp-content/uploads/2023/01/12.-Jaworski.pdf); 2) [A. Gumułka, Premier w Mysłowicach oddał hołd powstańcom śląskim, dzieje.pl, Polska Agencja Prasowa i Muzeum Historii Polski, 2020](https://dzieje.pl/node/118793); 3) [Rok 1919 na Górnym Śląsku. Czas eskalacji konfliktów, red. K. Gwóźdź, S. Rosenbaum, IPN i Muzeum w Tarnowskich Górach, 2021](https://ipn.gov.pl/download/1/1298234/Rok1919naGornymSlasku.pdf); 4) [M. Węcki, I powstanie śląskie (1919 r.) - okoliczności wybuchu, Przystanek Historia IPN, 2020](https://przystanekhistoria.pl/pa2/tematy/powstania-slaskie/72213,I-powstanie-slaskie-1919-r-okolicznosci-wybuchu.html)",
+   "opisUwagi": "Otwarte źródła nie podają nazwiska dowódcy oddziału ani informacji o procesie sprawców. Szczegóły zajścia pochodzą z opracowań polskich."
+  },
+  {
+   "id": "zw43-3-2",
+   "typ": "znacznik",
+   "nr": "43.3.2",
+   "nazwa": "Pierwsze powstanie śląskie",
+   "data": "16-26 sierpnia 1919 r.",
+   "lat": 50.26,
+   "lng": 19.022,
+   "symbol": "powstanie",
+   "kolor": "#69f0ae",
+   "panstwa": [
+    "Powstańcy śląscy"
+   ],
+   "opis": "W nocy z 16 na 17 sierpnia 1919 r. na Górnym Śląsku wybuchło pierwsze powstanie śląskie, które trwało do 26 sierpnia. Poprzedziły je strajk generalny, śmierć dziesięciu osób w Mysłowicach i aresztowania w Polskiej Organizacji Wojskowej Górnego Śląska. Rozkaz wydał Maksymilian Iksal, kierujący obozem uchodźców w Piotrowicach, a dowództwo objął potem Alfons Zgrzebniok, komendant organizacji. Stacjonowało tam 70-80 tys. niemieckich żołnierzy, a operacją kierował gen. Karl Hoefer, dowódca 117. Dywizji Piechoty. Najpierw walczyły powiaty pszczyński i rybnicki, a od 18 sierpnia także przemysłowy powiat katowicki. Powstańcy zajęli między innymi Tychy, Mikołów i Bogucice, lecz mieli głównie broń ręczną i nie zdobyli żadnego większego miasta. Niemcy użyli artylerii i pociągów pancernych, a 18 sierpnia nakazali rozstrzeliwać bez sądu schwytanych z bronią. Rząd polski odmówił wsparcia, bo bał się podważenia ustaleń pokojowych, i 24 sierpnia Zgrzebniok polecił przerwać walkę. Według polskich danych w walkach zginęło około 500 osób, a około 22 tys. powstańców i ich bliskich uciekło do Polski. Porozumienie z 1 października pozwoliło uchodźcom wrócić, a o losie regionu nadal miał rozstrzygnąć plebiscyt.",
+   "opisZrodla": "1) [M. Węcki, I powstanie śląskie (1919 r.) - okoliczności wybuchu, Przystanek Historia IPN, 2020](https://przystanekhistoria.pl/pa2/tematy/powstania-slaskie/72213,I-powstanie-slaskie-1919-r-okolicznosci-wybuchu.html); 2) [W. Wysocki, 100 lat temu wybuchło I Powstanie Śląskie, dzieje.pl, Polska Agencja Prasowa i Muzeum Historii Polski, 2019](https://dzieje.pl/node/107199); 3) [W. Jaworski, Wystawy w Bibliotece Śląskiej (I powstanie śląskie), czasopismo Biblioteki Śląskiej (ISSN 0208-5798), t. 31, 2020, s. 237-242](https://bs.katowice.pl/wp-content/uploads/2023/01/12.-Jaworski.pdf); 4) [Rok 1919 na Górnym Śląsku. Czas eskalacji konfliktów, red. K. Gwóźdź, S. Rosenbaum, IPN i Muzeum w Tarnowskich Górach, 2021](https://ipn.gov.pl/download/1/1298234/Rok1919naGornymSlasku.pdf); 5) [G. Hitze, Oberschlesien als internationaler Streitfall, „Historie”, 2020, s. 47-63, DOI 10.24425/historie.2020.133249](https://journals.pan.pl//Content/116410/PDF/2020-01-HIST-03-Hitze.pdf)",
+   "opisUwagi": "Koniec powstania źródła datują na 24 sierpnia (rozkaz Zgrzebnioka) albo 26 sierpnia (ostatnie starcia). Strat niemieckich otwarte źródła nie podają."
+  },
+  {
+   "id": "zw43-3-3",
+   "typ": "znacznik",
+   "nr": "43.3.3",
+   "nazwa": "Komisja Międzysojusznicza i wojska alianckie na Górnym Śląsku",
+   "data": "11 lutego 1920 r.",
+   "lat": 50.671,
+   "lng": 17.926,
+   "symbol": "rzad",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Francja",
+    "Wielka Brytania",
+    "Włochy"
+   ],
+   "opis": "11 lutego 1920 r. Międzysojusznicza Komisja Rządząca i Plebiscytowa w Opolu przejęła władzę nad górnośląskim obszarem plebiscytowym. Przewidywał to artykuł 88 traktatu wersalskiego, który oddał rozstrzygnięcie o granicy mieszkańcom. Komisją kierował francuski gen. Henri Le Rond, a zasiadali w niej brytyjski płk Percival i włoski gen. de Marinis. Stany Zjednoczone nie wyznaczyły swojego przedstawiciela. Komisja miała własne wydziały, sądy i kontrolerów w powiatach, a rząd niemiecki zachował tylko sprawy ustaw i podatków. Pierwsze oddziały francuskie, liczące 9375 żołnierzy, dotarły do Opola 31 stycznia, a 4 lutego dowództwo objął gen. Jules Gratier. 14 lutego przybyli Włosi, których rozmieszczono w Koźlu i Raciborzu, a alianci zastąpili razem około 29 tys. żołnierzy Reichswehry. Niemcy przyjęli Francuzów wrogo, a Polacy przychylnie, choć wojsko miało być całkowicie neutralne. Brytyjczycy zarzucali Le Rondowi sprzyjanie Polsce, a Francuzi winą za niepokoje obarczali niemiecką propagandę. Alianci pozostali do lata 1922 r., gdy oddali podzielony region Polsce i Niemcom.",
+   "opisZrodla": "1) [F. Dessberg, Enjeux et rivalités politiques franco-britanniques: le plébiscite de haute Silésie (1921), „Revue historique des armées” 254, 2009, s. 53-66](https://core.ac.uk/download/224193589.pdf); 2) [S. Rosenbaum, Upper Silesia under the Allies’ control, Przystanek Historia IPN, 2023](https://przystanekhistoria.pl/pa2/tematy/english-content/102733,Upper-Silesia-under-the-Allies-control.html); 3) [The Treaty of Versailles and After. Annotations of the Text of the Treaty, art. 87-93, Foreign Relations of the United States. The Paris Peace Conference, 1919, vol. XIII, Office of the Historian](https://history.state.gov/historicaldocuments/frus1919Parisv13/ch12subch8); 4) [Upper Silesia, Encyclopædia Britannica (uzupełnienie do wydania z 1911 r.), StudyLight](https://www.studylight.org/encyclopedias/bri/u/upper-silesia.html?print=yes)",
+   "opisUwagi": "Liczbę Włochów źródła podają jako około 2 tys. (Dessberg) albo około 4 tys. (Rosenbaum). Encyclopædia Britannica datuje wejście wojsk na 1 lutego."
+  },
+  {
+   "id": "zw43-3-4",
+   "typ": "znacznik",
+   "nr": "43.3.4",
+   "nazwa": "Zajścia w Katowicach i śmierć dr. Andrzeja Mielęckiego",
+   "data": "17 sierpnia 1920 r.",
+   "lat": 50.26,
+   "lng": 19.022,
+   "symbol": "tlum",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Niemieccy demonstranci"
+   ],
+   "opis": "17 sierpnia 1920 r. w Katowicach niemiecka demonstracja przerodziła się w zamieszki, w których zginęli cywile, policjanci i polski lekarz Andrzej Mielęcki. Niemiecka gazeta z Gliwic podała nieprawdziwą wiadomość, że wojska bolszewickie zajęły Warszawę. W miastach regionu ogłoszono strajk protestacyjny, a uczestnicy wieców domagali się odwołania plebiscytu. W Katowicach tłum starł się z oddziałem francuskiej kawalerii, który użył karabinów maszynowych i granatów. Według niemieckiej prasy zginęło dziewięć osób, w tym dwóch policjantów, a 26 zostało rannych. Mielęcki, członek polskiego komitetu plebiscytowego, opatrywał rannych, gdy rozpoznali go uczestnicy zajść. Napastnicy pobili go, wyciągnęli z karetki wiozącej go do szpitala i zabili, a ciało wrzucili do rzeki Rawy. Zniszczono polskie sklepy, a policja niemiecka przestała pełnić służbę i oddała broń. Według tej samej gazety w Rybniku polska grupa rozbiła niemiecki wiec, na którym zginęła jedna osoba, a cztery zostały ranne. Wydarzenia w Katowicach stały się bezpośrednim powodem drugiego powstania śląskiego, które zaczęło się po dwóch dniach.",
+   "opisZrodla": "1) [M. Węcki, II Powstanie Śląskie, Historia z IPN, 2025](https://ipn.gov.pl/pl/historia-z-ipn/227759,II-Powstanie-Slaskie.html); 2) [M. Błoński, W Katowicach uczczono setną rocznicę wybuchu II Powstania Śląskiego, dzieje.pl, Polska Agencja Prasowa i Muzeum Historii Polski, 2020](https://dzieje.pl/node/118633); 3) [„Volksfreund” (Karlsruhe), nr 190, 18 sierpnia 1920, Badische Landesbibliothek](https://digital.blb-karlsruhe.de/download/pdf/3828915.pdf); 4) [M. Urbanik, „Hetzer Korfanty” oder „Meister der Reklame”?, „Zaranie Śląskie” 8, 2022, s. 24-44](https://zaranieslaskie.bs.katowice.pl/article/download/42/19/38)",
+   "opisUwagi": "Dziennik „Volksfreund” pisał o zabitym adwokacie Milewskim, wyciągniętym z mieszkania, a polskie opracowania o lekarzu Mielęckim zabranym z karetki. Liczby ofiar pochodzą tylko z tej gazety."
+  },
+  {
+   "id": "zw43-3-5",
+   "typ": "znacznik",
+   "nr": "43.3.5",
+   "nazwa": "Drugie powstanie śląskie",
+   "data": "19-28 sierpnia 1920 r.",
+   "lat": 50.273,
+   "lng": 19.05,
+   "symbol": "powstanie",
+   "kolor": "#69f0ae",
+   "panstwa": [
+    "Powstańcy śląscy"
+   ],
+   "opis": "W nocy z 19 na 20 sierpnia 1920 r. wybuchło drugie powstanie śląskie, które objęło dużą część okręgu przemysłowego i trwało do 28 sierpnia. Powodem były zajścia w Katowicach i napady na polskie lokale, a tłem wojna polsko-bolszewicka. Dowodził Alfons Zgrzebniok, komendant Polskiej Organizacji Wojskowej Górnego Śląska, a Wojciech Korfanty, polski komisarz plebiscytowy, ogłosił strajk. Wiosną organizacja miała 7815 zaprzysiężonych członków, a jej dowództwo mieściło się w Dąbrówce Małej. Naprzeciw stanęły niezbyt liczne oddziały niemieckiej policji bezpieczeństwa Sipo i samoobrony. Powstańcy opanowali powiaty katowicki i bytomski oraz większość tarnogórskiego, rybnickiego, zabrskiego i lublinieckiego. Miast obsadzonych przez aliantów lub Sipo nie szturmowali, lecz je blokowali. Żądali usunięcia Sipo, ukarania sprawców napadów i wydalenia osób przybyłych po 1 sierpnia 1919 r. 24 sierpnia Komisja Międzysojusznicza rozwiązała Sipo i zapowiedziała policję złożoną po równo z Polaków i Niemców. Zginęło od 77 do 180 powstańców, a Brytyjczycy domagali się po walkach odwołania gen. Henriego Le Ronda, którego uważali za stronniczego.",
+   "opisZrodla": "1) [M. Węcki, II Powstanie Śląskie, Historia z IPN, 2025](https://ipn.gov.pl/pl/historia-z-ipn/227759,II-Powstanie-Slaskie.html); 2) [M. Błoński, W Katowicach uczczono setną rocznicę wybuchu II Powstania Śląskiego, dzieje.pl, Polska Agencja Prasowa i Muzeum Historii Polski, 2020](https://dzieje.pl/node/118633); 3) [F. Dessberg, Enjeux et rivalités politiques franco-britanniques: le plébiscite de haute Silésie (1921), „Revue historique des armées” 254, 2009, s. 53-66](https://core.ac.uk/download/224193589.pdf); 4) [G. Hitze, Oberschlesien als internationaler Streitfall, „Historie”, 2020, s. 47-63, DOI 10.24425/historie.2020.133249](https://journals.pan.pl//Content/116410/PDF/2020-01-HIST-03-Hitze.pdf)",
+   "opisUwagi": "Węcki podaje jako początek 18 sierpnia i koniec 28 sierpnia, Błoński noc z 19 na 20 i rozkaz przerwania akcji 25 sierpnia. Strat niemieckich otwarte źródła nie podają."
+  },
+  {
+   "id": "zw43-3-6",
+   "typ": "znacznik",
+   "nr": "43.3.6",
+   "nazwa": "Zabójstwo Teofila Kupki",
+   "data": "20 listopada 1920 r.",
+   "lat": 50.348,
+   "lng": 18.933,
+   "symbol": "zamach",
+   "kolor": "#69f0ae",
+   "panstwa": [
+    "Nieustalona"
+   ],
+   "opis": "20 listopada 1920 r. w Bytomiu zastrzelono we własnym mieszkaniu Teofila Kupkę, działacza ruchu na rzecz samodzielności Górnego Śląska. W regionie trwała kampania przed plebiscytem, w której polskie i niemieckie bojówki zastraszały przeciwników. Kupka pracował wcześniej w polskim komisariacie plebiscytowym, lecz odszedł z obozu kierowanego przez Wojciecha Korfantego. W listopadzie zaczął wydawać dwujęzyczny tygodnik „Wola Ludu”, po niemiecku „Der Wille des Volkes”. Pismo krytykowało Korfantego, a w jego uruchomieniu brał udział niemiecki Oddział Prasowy w Opolu, kierowany przez dr. Spieckera. Do zabójstwa doszło w obecności żony ofiary, a w Niemczech odbyły się potem protesty. Zatrzymano ślusarza Henryka Myrcika, lecz dzień przed rozprawą w Bytomiu akta przejął sąd Komisji Międzysojuszniczej w Opolu. Proces odroczono i Myrcik nie został skazany, bo według Brunona Nieszporka uwolnili go francuscy żołnierze. Sprawę poruszono w Reichstagu, a gazeta „Berliner Tageblatt” szukała zleceniodawców w polskim komisariacie. Niemiecki biograf Korfantego Sigmund Karski przypisał mu zlecenie zabójstwa, ale żaden sąd tego nie ustalił.",
+   "opisZrodla": "1) [B. Nieszporek, Zabójstwo Teofila Kupki, SilesiaWeb.net, 2001 (na podstawie: S. Karski, Albert (Wojciech) Korfanty, Laumann-Verlag, Dülmen)](https://silesiaweb.net/zabojstwo-teofila-kupki/); 2) [T. Kowalak, Przyczynek do dziejów prasy na Górnym Śląsku w okresie walki o jego powrót do Polski, „Kwartalnik Historii Prasy Polskiej” 22/2, 1983, s. 21-26](https://bazhum.muzhp.pl/media/texts/kwartalnik-historii-prasy-polskiej/1983-tom-22-numer-2/kwartalnik_historii_prasy_polskiej-r1983-t22-n2-s21-26.pdf); 3) [M. Urbanik, „Hetzer Korfanty” oder „Meister der Reklame”?, „Zaranie Śląskie” 8, 2022, s. 24-44](https://zaranieslaskie.bs.katowice.pl/article/download/42/19/38)",
+   "opisUwagi": "Okoliczności zabójstwa i śledztwa znane są tu tylko z tekstu Nieszporka, opartego na książce Karskiego. Kowalak i Urbanik potwierdzają działalność Kupki, jego śmierć i rozgłos procesu, ale nie dokładną datę."
+  },
+  {
+   "id": "zw43-3-7",
+   "typ": "znacznik",
+   "nr": "43.3.7",
+   "nazwa": "Plebiscyt na Górnym Śląsku",
+   "data": "20 marca 1921 r.",
+   "lat": 50.671,
+   "lng": 17.926,
+   "symbol": "urna",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Polska",
+    "Niemcy"
+   ],
+   "opis": "20 marca 1921 r. mieszkańcy Górnego Śląska i osoby tam urodzone głosowali, czy obszar ma należeć do Niemiec, czy do Polski. Głosowanie nakazywał traktat wersalski, a przygotowała je Komisja Międzysojusznicza w Opolu z gen. Henrim Le Rondem na czele. Polską kampanią kierował Wojciech Korfanty, a w okresie przygotowań obie strony utrzymywały bojówki i zastraszały przeciwników. Traktat dawał prawo głosu także urodzonym na Górnym Śląsku, którzy mieszkali gdzie indziej. Wśród 1 220 514 uprawnionych było 191 154 takich emigrantów, z których większość przywiozła strona niemiecka i którzy głosowali głównie za Niemcami. Dzień przebiegł spokojnie, a frekwencja sięgnęła prawie 100 procent. Za Niemcami oddano 707 605 głosów, czyli około 59,6 procent, a za Polską 479 359, czyli około 40,3 procent. Niemcy wygrały w 844 gminach, a Polska w 678. 22 marca Korfanty ogłosił polskie zwycięstwo według własnego liczenia gmin i zaproponował granicę zwaną linią Korfantego. Komisja nie potrafiła uzgodnić jednej linii podziału, a po sześciu tygodniach wybuchło trzecie powstanie śląskie.",
+   "opisZrodla": "1) [The Treaty of Versailles and After. Annotations of the Text of the Treaty, art. 87-93, Foreign Relations of the United States. The Paris Peace Conference, 1919, vol. XIII, Office of the Historian](https://history.state.gov/historicaldocuments/frus1919Parisv13/ch12subch8); 2) [M. Węcki, Plebiscyt i III Powstanie Śląskie 1921 roku, Historia z IPN](https://ipn.gov.pl/pl/historia-z-ipn/184380,Miroslaw-Wecki-Plebiscyt-i-III-Powstanie-Slaskie-1921-roku.html); 3) [F. Dessberg, Enjeux et rivalités politiques franco-britanniques: le plébiscite de haute Silésie (1921), „Revue historique des armées” 254, 2009, s. 53-66](https://core.ac.uk/download/224193589.pdf); 4) [G.A. Finch, Upper Silesia, „The American Journal of International Law”, s. 75-80, DOI 10.2307/2187815](https://cambridge.org/core/services/aop-cambridge-core/content/view/552790D039395F708303952315E6A8DA/S0002930000064770a.pdf/upper-silesia.pdf); 5) [G. Hitze, Oberschlesien als internationaler Streitfall, „Historie”, 2020, s. 47-63, DOI 10.24425/historie.2020.133249](https://journals.pan.pl//Content/116410/PDF/2020-01-HIST-03-Hitze.pdf); 6) [G. Conway, The Arbitral Tribunal for Upper Silesia: An Early Success in International Adjudication, Brunel University London](https://bura.brunel.ac.uk/bitstream/2438/16533/1/FullText.pdf)",
+   "opisUwagi": "Encyclopædia Britannica podaje 717 122 głosy za Niemcami i 483 514 za Polską. Liczba gmin zależy od sposobu liczenia: Korfanty mówił o 903 za Polską."
+  },
+  {
+   "id": "zw43-3-8",
+   "typ": "znacznik",
+   "nr": "43.3.8",
+   "nazwa": "Trzecie powstanie śląskie",
+   "data": "2 maja - 5 lipca 1921 r.",
+   "lat": 50.348,
+   "lng": 18.933,
+   "symbol": "powstanie",
+   "kolor": "#69f0ae",
+   "panstwa": [
+    "Powstańcy śląscy"
+   ],
+   "opis": "W nocy z 2 na 3 maja 1921 r. na Górnym Śląsku rozpoczęło się trzecie powstanie śląskie, zakończone wycofaniem obu stron do 5 lipca. Wywołała je wiadomość, że Brytyjczycy i Włosi chcą dać Polsce tylko powiaty rybnicki i pszczyński oraz skrawki okręgu przemysłowego. Wojciech Korfanty ogłosił się dyktatorem powstania, a wojskiem dowodził ppłk Maciej Mielżyński, używający nazwiska Nowina-Doliwa. Powstańcy mieli około 40,7 tys. zaprzysiężonych ludzi, a wywiad Wojska Polskiego dostarczył im oficerów i broń. Niemiecki Selbstschutz, dowodzony od drugiej połowy maja przez gen. Karla Hoefera, liczył 30-40 tys. ochotników. W pierwszej fazie powstańcy zajęli obszar po Odrę, w drugiej Niemcy przeszli do natarcia, a do 20 czerwca oddziały brytyjskie przejęły większe miasta. Strona niemiecka zarzucała Francuzom pomoc dla powstańców, a Brytyjczycy tolerowali niemieckie oddziały ochotnicze. 25 czerwca podpisano umowę o ewakuacji, którą obie strony wykonały od 28 czerwca do 5 lipca. Liczbę poległych powstańców źródła podają jako 1218 albo około 2 tys., a pełnych danych niemieckich brakuje. Walki skłoniły mocarstwa do oddania sporu Lidze Narodów i do podziału korzystniejszego dla Polski niż plan brytyjsko-włoski.",
+   "opisZrodla": "1) [M. Wrzosek, Działania bojowe trzeciego powstania śląskiego 3 maja - 5 czerwca 1921 r., „Studia Podlaskie” XIII, 2003, s. 23-55](https://repozytorium.uwb.edu.pl/jspui/bitstream/11320/2549/1/Studia_Podlaskie_13_Wrzosek.pdf); 2) [K. Konopka, W nocy z 2 na 3 maja mija setna rocznica wybuchu III Powstania Śląskiego, dzieje.pl, Polska Agencja Prasowa i Muzeum Historii Polski, 2021](https://dzieje.pl/node/126145); 3) [M. Wenklar, Trzecie, zwycięskie powstanie śląskie, Historia z IPN, 2025](https://ipn.gov.pl/pl/historia-z-ipn/217865,Michal-Wenklar-Trzecie-zwycieskie-powstanie-slaskie.html); 4) [Selbstschutz Oberschlesien - German forces during the Third Uprising, Instytut Pamięci Narodowej, 2022](https://eng.ipn.gov.pl/en/digital-resources/articles/9182,Selbstschutz-Oberschlesien-German-forces-during-the-Third-Uprising.html); 5) [A. Scriba, Die Teilung Oberschlesiens, LeMO, Deutsches Historisches Museum, 2014](https://www.dhm.de/lemo/kapitel/weimarer-republik/aussenpolitik/teilung-oberschlesiens-1921.html); 6) [III Powstanie Śląskie, dzieje.pl, Polska Agencja Prasowa i Muzeum Historii Polski, 2011](https://dzieje.pl/node/44060); 7) [Upper Silesia, Encyclopædia Britannica (uzupełnienie do wydania z 1911 r.), StudyLight](https://www.studylight.org/encyclopedias/bri/u/upper-silesia.html?print=yes)",
+   "opisUwagi": "Wenklar nazywa 5 lipca datą rozejmu, a Konopka końcem ewakuacji po umowie z 25 czerwca. Objęcie dowództwa przez Hoefera datuje się na 19 albo 20 maja."
+  },
+  {
+   "id": "zw43-3-8a",
+   "typ": "znacznik",
+   "nr": "43.3.8a",
+   "nazwa": "Akcja „Mosty”",
+   "data": "2-3 maja 1921 r.",
+   "lat": 50.66,
+   "lng": 17.89,
+   "symbol": "dynamit",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Powstańcy śląscy"
+   ],
+   "opis": "W nocy z 2 na 3 maja 1921 r. polskie grupy dywersyjne zniszczyły na zachód od Odry i pod Opolem siedem mostów kolejowych. Akcja „Mosty” miała odciąć Górny Śląsk od Niemiec i opóźnić przyjazd posiłków w chwili wybuchu powstania. Dowodził nią kpt. Tadeusz Puszczyński, pseudonim „Konrad Wawelberg”, a oddziałami w terenie kierował ppor. Edmund Charaszkiewicz. Grupa istniała od grudnia 1920 r. jako komórka polskiego Dowództwa Obrony Plebiscytu, a w samej akcji wzięło udział 64 ludzi. Cele leżały na odcinku ponad 90 km, na liniach z Opola do Wrocławia i Nysy oraz z Gogolina do Prudnika. Najważniejszy był most w Szczepanowicach pod Opolem, gdzie runęło jedno przęsło. Zniszczono też przeprawy między innymi koło Popielowa i Racławic Śląskich oraz uszkodzono tory i łączność. Działania trwały około trzech godzin, a powstanie ruszyło tej samej nocy, między godz. 2 a 3. Nikt nie zginął, lecz Niemcy schwytali 24 uczestników, w tym trzech oficerów. Ruch pociągów z Wrocławia i Nysy został zakłócony, a Niemcy musieli wzmocnić ochronę linii kolejowych.",
+   "opisZrodla": "1) [A. Dobosz, Działania dywersyjne grupy Wawelberg w III powstaniu śląskim, „Roczniki Studenckie Akademii Wojsk Lądowych” 3, 2019, s. 25-38](https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-f8869d0b-7662-406c-aa23-951b20cd8c0d/c/Dobosz_Dzialania_RSAWL_3_2019.pdf); 2) [Wawelberg Destruction Group, Instytut Pamięci Narodowej, 2022](https://eng.ipn.gov.pl/en/digital-resources/articles/9179,Wawelberg-Destruction-Group.html); 3) [J. Chmielowska, Wybuch III powstania śląskiego - akcja Mosty, cykl „Z historii Powstań Śląskich”, Klub Inteligencji Katolickiej w Katowicach](https://www.kik.katowice.opoka.org.pl/images/pliki/Artykuly/Powstania-Sl_XVIII_Wybuch-III-Powst-Sl.pdf); 4) [M. Wenklar, Trzecie, zwycięskie powstanie śląskie, Historia z IPN, 2025](https://ipn.gov.pl/pl/historia-z-ipn/217865,Michal-Wenklar-Trzecie-zwycieskie-powstanie-slaskie.html)",
+   "opisUwagi": "IPN wymienia wśród zniszczonych most koło Wołczyna, a Dobosz pisze, że zrezygnowano z niego z powodu silnej ochrony. Wszystkie źródła są polskie."
+  },
+  {
+   "id": "zw43-3-8b",
+   "typ": "ruch",
+   "nr": "43.3.8b",
+   "nazwa": "Powstańcy → linia Odry",
+   "data": "3-10 maja 1921 r.",
+   "pkt": [
+    [
+     50.207,
+     19.167
+    ],
+    [
+     50.097,
+     18.542
+    ],
+    [
+     50.242,
+     18.286
+    ],
+    [
+     50.457,
+     18.169
+    ],
+    [
+     50.35,
+     18.226
+    ]
+   ],
+   "kolor": "#ffffff",
+   "rodzajRuchu": "natarcie",
+   "grubosc": 5,
+   "panstwa": [
+    "Powstańcy śląscy"
+   ],
+   "opis": "Od 3 do 10 maja 1921 r. powstańcy śląscy przeszli z okręgu przemysłowego nad Odrę i zajęli większość ziem na wschód od niej. Mieli opanować obszar po linię Korfantego, wyznaczoną w marcu jako proponowana granica Polski. Szły trzy grupy: „Północ” kpt. Alojzego Nowaka, „Wschód” kpt. Karola Grzesika i „Południe” ppłk. Bronisława Sikorskiego. W pierwszych dniach opanowano Mysłowice i Bytom, a 3 maja Rybnik, Żory i Tarnowskie Góry, lecz z tych ostatnich usunęli powstańców Francuzi. 6 maja grupa „Południe” walczyła o przeprawę w Dziergowicach, a oddziały północne zdobyły Olesno. 8 maja zajęto Górę św. Anny, a 10 maja Kędzierzyn i port w Koźlu. Na żądanie aliantów, mających ponad 20 tys. żołnierzy, powstańcy opuścili duże miasta i otoczyli je blokadą. Raciborza nie zdobyto, a amunicji wystarczało tylko na dwa lub trzy dni walki. Po tygodniu front miał około 150 km długości, a natarcie ustało. 9 maja Korfanty zawarł nieoficjalne porozumienie o przerwaniu ognia, którego Niemcy nie uznali.",
+   "opisZrodla": "1) [M. Wrzosek, Działania bojowe trzeciego powstania śląskiego 3 maja - 5 czerwca 1921 r., „Studia Podlaskie” XIII, 2003, s. 23-55](https://repozytorium.uwb.edu.pl/jspui/bitstream/11320/2549/1/Studia_Podlaskie_13_Wrzosek.pdf); 2) [Outbreak of the uprising - first fights victorious for the Polish side, Instytut Pamięci Narodowej, 2022](https://eng.ipn.gov.pl/en/digital-resources/articles/9178,Outbreak-of-the-uprising-first-fights-victorious-for-the-Polish-side.html); 3) [A. Kieloch, Z kroniki III powstania śląskiego (wspomnienia F. Michalskiego i P. Zielonki z „Powstańca Śląskiego” 1936, nr 5), Gminna Biblioteka Publiczna w Pawłowicach](https://www.pawlowice.pl/fileadmin/user_upload/bcyganek/Dokumenty_pdf/Z_kroniki_III_powstania_slaskiego.pdf); 4) [J. Szymański, A. Tuliński, Dziennik bojowy Podgrupy „Butrym” w okresie III powstania śląskiego autorstwa Feliksa Ankersteina, „Przegląd Historyczno-Wojskowy” 2023, nr 2, s. 235-271](https://bazhum.muzhp.pl/media/texts/przeglad-historyczno-wojskowy-1640-6281/2023-tom-24-75-numer-2-284/phw_2023_2_09-1.pdf); 5) [K. Konopka, W nocy z 2 na 3 maja mija setna rocznica wybuchu III Powstania Śląskiego, dzieje.pl, Polska Agencja Prasowa i Muzeum Historii Polski, 2021](https://dzieje.pl/node/126145); 6) [M. Węcki, Plebiscyt i III Powstanie Śląskie 1921 roku, Historia z IPN](https://ipn.gov.pl/pl/historia-z-ipn/184380,Miroslaw-Wecki-Plebiscyt-i-III-Powstanie-Slaskie-1921-roku.html)"
+  },
+  {
+   "id": "zw43-3-8c",
+   "typ": "znacznik",
+   "nr": "43.3.8c",
+   "nazwa": "Bitwa o Kędzierzyn",
+   "data": "7-10 maja 1921 r.",
+   "lat": 50.35,
+   "lng": 18.226,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Powstańcy śląscy"
+   ],
+   "opis": "Od 7 do 10 maja 1921 r. powstańcy śląscy walczyli z Niemcami o węzeł kolejowy w Kędzierzynie i port w Koźlu. Miasto leżało na głównej linii nad Odrą, a pierwsza próba zajęcia dworca w nocy z 2 na 3 maja się nie powiodła. Nacierało około 4 tys. ludzi z grupy „Wschód”, dowodzonej przez kpt. Karola Grzesika. Broniło się około 3 tys. ochotników Selbstschutzu z dwoma pociągami pancernymi, a dworca strzegł por. Hans von Matuschka. Obie strony użyły pociągów pancernych, które decydowały o walce wzdłuż torów. 9 maja powstańcy ponowili szturm mimo rozkazu przerwania ognia, wydanego po rozmowach Wojciecha Korfantego z aliantami. Dworzec i miasto padły w nocy z 9 na 10 maja, a o godz. 10 zajęto port w Koźlu. Zdobyto 49 lokomotyw i około 2300 wagonów towarowych. Według Mieczysława Wrzoska zginęło około 40 Polaków i 150 Niemców, a około 100 Polaków i kilkuset Niemców zostało rannych. Powstańcy oparli środek frontu o Odrę, a linia ustabilizowała się do niemieckiego natarcia z 21 maja.",
+   "opisZrodla": "1) [M. Wrzosek, Działania bojowe trzeciego powstania śląskiego 3 maja - 5 czerwca 1921 r., „Studia Podlaskie” XIII, 2003, s. 23-55](https://repozytorium.uwb.edu.pl/jspui/bitstream/11320/2549/1/Studia_Podlaskie_13_Wrzosek.pdf); 2) [Sankt Annaberg and Kandrzin - the largest battles, Instytut Pamięci Narodowej, 2022](https://eng.ipn.gov.pl/en/digital-resources/articles/9184,Sankt-Annaberg-and-Kandrzin-the-largest-battles.html); 3) [K. Konopka, W nocy z 2 na 3 maja mija setna rocznica wybuchu III Powstania Śląskiego, dzieje.pl, Polska Agencja Prasowa i Muzeum Historii Polski, 2021](https://dzieje.pl/node/126145)",
+   "opisUwagi": "IPN podaje dla walk o Kędzierzyn około 700 zabitych Polaków i dwa razy tyle Niemców, bez podziału na maj i czerwiec. Wrzosek liczy straty tylko z 7-10 maja."
+  },
+  {
+   "id": "zw43-3-8d",
+   "typ": "znacznik",
+   "nr": "43.3.8d",
+   "nazwa": "Bitwa o Górę św. Anny",
+   "data": "21-26 maja 1921 r.",
+   "lat": 50.457,
+   "lng": 18.169,
+   "symbol": "bitwa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Od 21 do 26 maja 1921 r. powstańcy śląscy i niemieckie oddziały ochotnicze walczyli o Górę św. Anny. Wzgórze nad prawym brzegiem Odry powstańcy trzymali od 8 maja. Nacierała grupa „Południe” gen. Bernharda von Hülsena, a główną rolę odegrały w niej trzy bataliony Freikorpsu Oberland, dowodzone przez Ernsta Horadama. Głównodowodzący Selbstschutzem gen. Karl Hoefer, według własnej relacji, zgodził się 20 maja tylko na ograniczone działanie. Szturm rozpoczął się 21 maja o godz. 2.30, a obrońcami dowodzili Rataj i Fojkis. Około południa wzgórze i teren na wschód od niego były w rękach niemieckich. Polskie przeciwnatarcia z 21-23 maja nie odebrały wzniesienia, a w okolicznych wsiach walczono do 26 maja. Niemcy utrzymali górę do końca powstania, lecz nie weszli do okręgu przemysłowego. IPN podaje około 500 zabitych Niemców w walkach o Lichynię, a pełnych danych o stratach obu stron w całej bitwie brakuje. Strona niemiecka podkreślała zdobycie wzgórza, a polska to, że front się nie załamał.",
+   "opisZrodla": "1) [R. Kaczmarek, Politycy i żołnierze. Spór Karla Hoefera i Bernharda Hülsena o znaczenie bitwy o Górę św. Anny, „Wieki Stare i Nowe” 16 (21), 2021, s. 133-161](https://journals.us.edu.pl/index.php/WSN/article/view/12926/10027); 2) [M. Wrzosek, Działania bojowe trzeciego powstania śląskiego 3 maja - 5 czerwca 1921 r., „Studia Podlaskie” XIII, 2003, s. 23-55](https://repozytorium.uwb.edu.pl/jspui/bitstream/11320/2549/1/Studia_Podlaskie_13_Wrzosek.pdf); 3) [Sankt Annaberg and Kandrzin - the largest battles, Instytut Pamięci Narodowej, 2022](https://eng.ipn.gov.pl/en/digital-resources/articles/9184,Sankt-Annaberg-and-Kandrzin-the-largest-battles.html); 4) [K. Konopka, W nocy z 2 na 3 maja mija setna rocznica wybuchu III Powstania Śląskiego, dzieje.pl, Polska Agencja Prasowa i Muzeum Historii Polski, 2021](https://dzieje.pl/node/126145); 5) [A. Kieloch, Z kroniki III powstania śląskiego (wspomnienia F. Michalskiego i P. Zielonki z „Powstańca Śląskiego” 1936, nr 5), Gminna Biblioteka Publiczna w Pawłowicach](https://www.pawlowice.pl/fileadmin/user_upload/bcyganek/Dokumenty_pdf/Z_kroniki_III_powstania_slaskiego.pdf); 6) [M. Wenklar, Trzecie, zwycięskie powstanie śląskie, Historia z IPN, 2025](https://ipn.gov.pl/pl/historia-z-ipn/217865,Michal-Wenklar-Trzecie-zwycieskie-powstanie-slaskie.html); 7) [A. Scriba, Die Teilung Oberschlesiens, LeMO, Deutsches Historisches Museum, 2014](https://www.dhm.de/lemo/kapitel/weimarer-republik/aussenpolitik/teilung-oberschlesiens-1921.html)",
+   "opisUwagi": "Deutsches Historisches Museum datuje zdobycie góry na 23 maja, pozostałe źródła na 21 maja. Kaczmarek liczy całą niemiecką ofensywę od 21 maja do 4 czerwca."
+  },
+  {
+   "id": "zw43-3-8e",
+   "typ": "znacznik",
+   "nr": "43.3.8e",
+   "nazwa": "Niemieckie natarcie na Kędzierzyn i Sławięcice",
+   "data": "4-6 czerwca 1921 r.",
+   "lat": 50.372,
+   "lng": 18.322,
+   "symbol": "ofensywa",
+   "kolor": "#ff5252",
+   "panstwa": [
+    "Niemcy"
+   ],
+   "opis": "Od 4 do 6 czerwca 1921 r. niemieckie oddziały ochotnicze nacierały doliną Kłodnicy na Sławięcice i Kędzierzyn. 30 maja głównodowodzący Selbstschutzem gen. Karl Hoefer zakazał dalszej ofensywy, której sprzeciwiali się alianci. 3 czerwca powstańcy uderzyli w okolicach Koźla, co gen. Bernhard von Hülsen wykorzystał do wznowienia działań. Hülsen chciał przez Sławięcice i Ujazd dojść do Gliwic. Atak zaczął się 4 czerwca o godz. 2.30, a do 4.15 Niemcy zajęli Zalesie Śląskie i Sławięcice. Cofający się powstańcy zniszczyli za sobą most na Kłodnicy. Niemcy, wśród nich Freikorps Oberland, zdobyli dworzec i miasto Kędzierzyn. 5 czerwca Freikorps Heydebreck odparł polskie natarcie wsparte trzema pociągami pancernymi, a następnego dnia nie powiodła się kolejna próba. Dalszy marsz na wschód zatrzymali Francuzi w rejonie Ujazdu, a Hülsen wstrzymał pochód, więc front powstańczy nie został przerwany. Rozmowy z udziałem aliantów, wznowione pod koniec maja, doprowadziły ostatecznie do umowy z 25 czerwca o wycofaniu wojsk z obszaru plebiscytowego.",
+   "opisZrodla": "1) [R. Kaczmarek, Politycy i żołnierze. Spór Karla Hoefera i Bernharda Hülsena o znaczenie bitwy o Górę św. Anny, „Wieki Stare i Nowe” 16 (21), 2021, s. 133-161](https://journals.us.edu.pl/index.php/WSN/article/view/12926/10027); 2) [M. Wrzosek, Działania bojowe trzeciego powstania śląskiego 3 maja - 5 czerwca 1921 r., „Studia Podlaskie” XIII, 2003, s. 23-55](https://repozytorium.uwb.edu.pl/jspui/bitstream/11320/2549/1/Studia_Podlaskie_13_Wrzosek.pdf); 3) [Sankt Annaberg and Kandrzin - the largest battles, Instytut Pamięci Narodowej, 2022](https://eng.ipn.gov.pl/en/digital-resources/articles/9184,Sankt-Annaberg-and-Kandrzin-the-largest-battles.html); 4) [K. Konopka, W nocy z 2 na 3 maja mija setna rocznica wybuchu III Powstania Śląskiego, dzieje.pl, Polska Agencja Prasowa i Muzeum Historii Polski, 2021](https://dzieje.pl/node/126145)",
+   "opisUwagi": "Wrzosek pisze o zatrzymaniu Niemców pod Kędzierzynem rano 5 czerwca, a IPN o zdobyciu przez nich miasta. Strat z tych trzech dni źródła osobno nie podają."
+  },
+  {
+   "id": "zw43-3-9",
+   "typ": "znacznik",
+   "nr": "43.3.9",
+   "nazwa": "Decyzja o podziale Górnego Śląska",
+   "data": "20 października 1921 r.",
+   "lat": 48.861,
+   "lng": 2.317,
+   "symbol": "podzial",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Mocarstwa sprzymierzone"
+   ],
+   "opis": "20 października 1921 r. Konferencja Ambasadorów w Paryżu zatwierdziła podział Górnego Śląska między Polskę i Niemcy. Mocarstwa nie umiały uzgodnić granicy, więc 12 sierpnia oddały sprawę Radzie Ligi Narodów i obiecały przyjąć jej zalecenie. Projekt przygotowała komisja, której przewodniczył Japończyk baron Ishii. Rada Ligi jednomyślnie przyjęła go 12 października. Polska dostała około 29 procent obszaru i 46 procent ludności, w tym Katowice, Chorzów, Rybnik i Pszczynę. Przypadły jej 53 z 67 kopalń węgla, 22 z 37 wielkich pieców i całe górnictwo cynku. W części przyznanej Polsce oddano w plebiscycie około 285 tys. głosów za nią i 225 tys. za Niemcami, a w części niemieckiej 195 tys. i 480 tys. Przez 15 lat miały obowiązywać wspólne przepisy gospodarcze, a mocarstwa zapowiedziały, że wymuszą wykonanie decyzji. W Niemczech decyzja wywołała oburzenie, a w Polsce nie spełniła żądania granicy na linii Korfantego. Podział zatrzymał część Polaków w Niemczech i część Niemców w Polsce, dlatego szczegóły oddano rokowaniom w Genewie.",
+   "opisZrodla": "1) [G.A. Finch, Upper Silesia, „The American Journal of International Law”, s. 75-80, DOI 10.2307/2187815](https://cambridge.org/core/services/aop-cambridge-core/content/view/552790D039395F708303952315E6A8DA/S0002930000064770a.pdf/upper-silesia.pdf); 2) [The Treaty of Versailles and After. Annotations of the Text of the Treaty, art. 87-93, Foreign Relations of the United States. The Paris Peace Conference, 1919, vol. XIII, Office of the Historian](https://history.state.gov/historicaldocuments/frus1919Parisv13/ch12subch8); 3) [III Powstanie Śląskie, dzieje.pl, Polska Agencja Prasowa i Muzeum Historii Polski, 2011](https://dzieje.pl/node/44060); 4) [A. Scriba, Die Teilung Oberschlesiens, LeMO, Deutsches Historisches Museum, 2014](https://www.dhm.de/lemo/kapitel/weimarer-republik/aussenpolitik/teilung-oberschlesiens-1921.html); 5) [M. Wenklar, Trzecie, zwycięskie powstanie śląskie, Historia z IPN, 2025](https://ipn.gov.pl/pl/historia-z-ipn/217865,Michal-Wenklar-Trzecie-zwycieskie-powstanie-slaskie.html); 6) [Upper Silesia, Encyclopædia Britannica (uzupełnienie do wydania z 1911 r.), StudyLight](https://www.studylight.org/encyclopedias/bri/u/upper-silesia.html?print=yes)",
+   "opisUwagi": "Opracowanie amerykańskie podaje 19 października jako dzień przyjęcia zaleceń, a Finch i pozostałe źródła 20 października. Finch szacuje polski udział w ludności na 47 procent."
+  },
+  {
+   "id": "zw43-3-10",
+   "typ": "znacznik",
+   "nr": "43.3.10",
+   "nazwa": "Konwencja genewska o Górnym Śląsku",
+   "data": "15 maja 1922 r.",
+   "lat": 46.202,
+   "lng": 6.146,
+   "symbol": "traktat",
+   "kolor": "#ffd740",
+   "panstwa": [
+    "Polska",
+    "Niemcy"
+   ],
+   "opis": "15 maja 1922 r. w Genewie Polska i Niemcy podpisały konwencję o Górnym Śląsku, która regulowała życie podzielonego obszaru przez 15 lat. Wymagała tego decyzja mocarstw z października 1921 r., ponieważ granica przecięła jeden okręg przemysłowy. Rokowaniami kierował Felix Calonder, były prezydent Szwajcarii, a delegacjom przewodniczyli Kazimierz Olszowski i Eugen Schiffer. Dokument miał 606 artykułów i wszedł w życie 3 czerwca. Obejmował przejściowe przepisy gospodarcze, zasady obywatelstwa i ochronę mniejszości po obu stronach granicy. Nad wykonaniem czuwała w Katowicach Komisja Mieszana, złożona z dwóch Polaków, dwóch Niemców i Calondera jako prezydenta. Spory rozstrzygał w Bytomiu Trybunał Rozjemczy pod przewodnictwem Belga Georges’a Kaeckenbeecka, do którego mogli się zwracać także zwykli mieszkańcy. Trybunał załatwił około 3726 spraw, głównie wniesionych przez osoby prywatne, i ogłosił wybór 127 orzeczeń. W latach trzydziestych konwencja pomogła zawiesić antyżydowskie ustawy w niemieckiej części regionu. Przestała obowiązywać 15 lipca 1937 r., a linia podziału stała się wtedy zwykłą granicą państwową.",
+   "opisZrodla": "1) [M. Erpelding, Local International Adjudication: The Groundbreaking „Experiment” of the Arbitral Tribunal for Upper Silesia, Nomos, 2019, s. 277 i n.](https://orbilu.uni.lu/bitstream/10993/48362/1/ERPELDING%202019%20Arbitral%20Tribunal%20Upper%20Silesia.pdf); 2) [The Treaty of Versailles and After. Annotations of the Text of the Treaty, art. 87-93, Foreign Relations of the United States. The Paris Peace Conference, 1919, vol. XIII, Office of the Historian](https://history.state.gov/historicaldocuments/frus1919Parisv13/ch12subch8); 3) [G. Conway, The Arbitral Tribunal for Upper Silesia: An Early Success in International Adjudication, Brunel University London](https://bura.brunel.ac.uk/bitstream/2438/16533/1/FullText.pdf); 4) [G.A. Finch, Upper Silesia, „The American Journal of International Law”, s. 75-80, DOI 10.2307/2187815](https://cambridge.org/core/services/aop-cambridge-core/content/view/552790D039395F708303952315E6A8DA/S0002930000064770a.pdf/upper-silesia.pdf)"
+  },
+  {
+   "id": "zw43-3-11",
+   "typ": "ruch",
+   "nr": "43.3.11",
+   "nazwa": "Wojsko Polskie → przyznana część Górnego Śląska",
+   "data": "20 czerwca - 16 lipca 1922 r.",
+   "pkt": [
+    [
+     50.258,
+     19.094
+    ],
+    [
+     50.26,
+     19.022
+    ],
+    [
+     50.306,
+     18.974
+    ],
+    [
+     50.445,
+     18.861
+    ],
+    [
+     49.98,
+     18.954
+    ],
+    [
+     50.097,
+     18.542
+    ]
+   ],
+   "kolor": "#ffffff",
+   "rodzajRuchu": "wkroczenie",
+   "grubosc": 4,
+   "panstwa": [
+    "Polska"
+   ],
+   "opis": "Od 20 czerwca do 4 lipca 1922 r. Wojsko Polskie obejmowało przyznaną Polsce część Górnego Śląska, a uroczystości trwały do 16 lipca. 15 czerwca Komisja Międzysojusznicza wezwała Polskę i Niemcy, by w ciągu miesiąca przejęły swoje tereny. Marszem kierował gen. Stanisław Szeptycki, inspektor armii z Krakowa, który miał między innymi 23. Dywizję Piechoty gen. Kazimierza Horoszkiewicza i 8. Pułk Ułanów. 20 czerwca rano kolumna przekroczyła dawną granicę w Szopienicach i po godzinie stanęła na rynku w Katowicach. 23 czerwca wojsko weszło do Królewskiej Huty (dziś Chorzów), a 26 czerwca do Tarnowskich Gór i Lublińca. 29 czerwca zajęło Pszczynę i Mikołów, a 4 lipca Rybnik, Żory i Wodzisław. Pochód był uroczysty, lecz 28 czerwca w Rudzie doszło do wymiany ognia z niemiecką organizacją Orgesz. Równolegle Reichswehra obejmowała część niemiecką i 10 lipca weszła do Opola. 16 lipca w Katowicach podpisano akt objęcia ziem przez Polskę, a Wojciech Korfanty w tej uroczystości nie uczestniczył. Regionem zarządzał odtąd polski wojewoda Józef Rymer, a wojska alianckie wyjechały.",
+   "opisZrodla": "1) [P. Rygus, B. Wesołowski, „Był to dzień niezapomniany…” Droga generała Stanisława Szeptyckiego na Górny Śląsk, Muzeum Śląskie w Katowicach, 2022](https://muzeumslaskie.pl/wp-content/uploads/2024/02/Byl-to-dzien-niezapomniany_Szeptycki_katalog.pdf); 2) [G. Bębnik, Jak władze polskie przejmowały województwo śląskie, Historia z IPN, 2022](https://ipn.gov.pl/pl/historia-z-ipn/167978,Grzegorz-Bebnik-Jak-wladze-polskie-przejmowaly-wojewodztwo-slaskie.html); 3) [Powrót Górnego Śląska do Polski w 1922 r., dzieje.pl, Polska Agencja Prasowa i Muzeum Historii Polski, 2011](https://dzieje.pl/node/43895)"
+  }
+ ],
+ "kroki": [
+  {
+   "typ": "kamera",
+   "srodek": [
+    52.1,
+    17.9
+   ],
+   "zoom": 6.7,
+   "lot": 0,
+   "kalendarz": false
+  },
+  {
+   "typ": "plansza",
+   "styl": "czolowka",
+   "autor": "Zimna wojna · Polska · rozdział 3",
+   "tytul": "Granica z Niemcami i dostęp do morza",
+   "podtytul": "",
+   "tekst": "Wielkopolska sama wywalcza sobie miejsce w Polsce. O Śląsk trzeba walczyć trzy razy, a dostęp do morza daje traktat.",
+   "rozdzial": "Wstęp",
+   "kalendarz": false,
+   "wazna": true,
+   "en": {
+    "autor": "Cold War · Poland · chapter 3",
+    "tytul": "The Border with Germany and Access to the Sea",
+    "podtytul": "",
+    "tekst": "Greater Poland fights its own way into Poland. Silesia has to be fought for three times, and access to the sea comes from a treaty.",
+    "rozdzial": "Introduction"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "wwi-belgia-1918",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "wwi-luksemburg-1918",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "wwi-rumunia-1918",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "wwi-ober-ost2-1918",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "wwi-adriatyk-1918",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "rosja-polnoc-1918",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "rosja-wschod-1918",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Powstanie wielkopolskie",
+   "podtytul": "grudzień 1918 – luty 1919",
+   "tekst": "Przyjazd Paderewskiego do Poznania budzi miasto. Wybucha powstanie.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "bitwa",
+   "en": {
+    "tytul": "The Greater Poland uprising",
+    "podtytul": "December 1918 – February 1919",
+    "tekst": "Paderewski's arrival in Poznań wakes the city. An uprising breaks out."
+   }
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    52.7,
+    17.3
+   ],
+   "zoom": 7.5,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw43-1-1",
+   "tekst": "1100 delegatów z całych Niemiec wybiera w Poznaniu Naczelną Radę Ludową.",
+   "kalendarz": "3–5 grudnia 1918",
+   "zoom": 6.7,
+   "en": {
+    "tytul": "The Polish provincial Sejm in Poznań",
+    "tekst": "In Poznań 1,100 delegates from all over Germany elect a Supreme People's Council."
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Poznan_1918_meeting.jpg?width=1280",
+   "tytul": "Wiec w Poznaniu",
+   "podpis": "Tłum na placu, 10 listopada 1918 r. Do powstania zostało siedem tygodni.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Poznan_1918_meeting.jpg",
+   "en": {
+    "tytul": "A rally in Poznań",
+    "podpis": "A crowd in the square, 10 November 1918. The uprising is seven weeks away."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw43-1-2",
+   "tekst": "Paderewski odmawia ominięcia Poznania. Na dworcu czekają tłumy z pochodniami.",
+   "kalendarz": "25–26 grudnia 1918",
+   "zoom": 7.6,
+   "efekt": "pociag",
+   "daty": [
+    {
+     "data": "26 grudnia 1918",
+     "miejsce": "Rogoźno",
+     "gdzie": [
+      52.752,
+      16.99
+     ]
+    }
+   ],
+   "portret": "studio/kroniki/media/portret-os-ignacy-jan-paderewski.png",
+   "portretPodpis": "Ignacy Jan Paderewski, przedstawiciel Komitetu Narodowego Polskiego (zdjęcie późniejsze, 1936 r.)",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Ignacy_Jan_Paderewski.PNG",
+   "en": {
+    "tytul": "Ignacy Paderewski → through Danzig to Poznań",
+    "tekst": "Paderewski refuses to bypass Poznań. Crowds with torches wait at the station.",
+    "daty": [
+     {
+      "miejsce": "Rogoźno"
+     }
+    ],
+    "portretPodpis": "Ignacy Jan Paderewski, representative of the Polish National Committee (later photograph, 1936)"
+   },
+   "kamera": "sledz"
+  },
+  {
+   "typ": "pytanie",
+   "pytanie": "Niemcy chcą, żeby pociąg Paderewskiego ominął Poznań. Co robi pianista?",
+   "odpowiedzi": [
+    "Wraca do Gdańska",
+    "Odmawia i jedzie do miasta",
+    "Jedzie prosto do Warszawy"
+   ],
+   "poprawna": 1,
+   "wyjasnienie": "Następnego dnia po jego przyjeździe wybuchają walki.",
+   "kalendarz": false,
+   "en": {
+    "pytanie": "The Germans want Paderewski's train to bypass Poznań. What does the pianist do?",
+    "odpowiedzi": [
+     "He returns to Danzig",
+     "He refuses and goes to the city",
+     "He goes straight to Warsaw"
+    ],
+    "wyjasnienie": "Fighting breaks out the day after he arrives."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw43-1-3",
+   "tekst": "Poznań chwyta za broń. W trzy tygodnie Polacy zajmują niemal całą prowincję.",
+   "kalendarz": "27 grudnia 1918 – 16 lutego 1919",
+   "zoom": 7.5,
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-os-stanislaw-taczak.jpg",
+   "portretPodpis": "Stanisław Taczak, tymczasowy dowódca powstania (zdjęcie późniejsze, 1929 r.)",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Stanis%C5%82aw_Taczak.jpg",
+   "en": {
+    "tytul": "The Greater Poland uprising",
+    "tekst": "Poznań takes up arms. In three weeks the Poles occupy almost the whole province.",
+    "notatka": "This is one of the few victorious uprisings in Polish history. Ask what helped.",
+    "portretPodpis": "Stanisław Taczak, temporary commander of the uprising (later photograph, 1929)"
+   },
+   "notatka": "To jedno z niewielu zwycięskich powstań w polskich dziejach. Zapytaj, co pomogło.",
+   "kamera": true
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Powstanie_wielkopolskie_1919.jpg?width=1280",
+   "tytul": "Powstańcy wielkopolscy w okopach",
+   "podpis": "Zdjęcie ze stycznia 1919 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Powstanie_wielkopolskie_1919.jpg",
+   "en": {
+    "tytul": "Greater Poland insurgents in the trenches",
+    "podpis": "Photograph of January 1919."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw43-1-3a",
+   "tekst": "O 17 w Poznaniu padają pierwsze strzały. Następnego wieczoru miasto jest w polskich rękach.",
+   "kalendarz": "27–28 grudnia 1918",
+   "zoom": 7.5,
+   "en": {
+    "tytul": "The fight for central Poznań",
+    "tekst": "At 5 p.m. the first shots are fired in Poznań. By the next evening the city is in Polish hands."
+   },
+   "efekt": "karabin"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw43-1-3b",
+   "tekst": "400 Niemców z działami chce odebrać Gniezno. Pod Zdziechową zatrzymują ich ochotnicy.",
+   "kalendarz": "28–31 grudnia 1918",
+   "zoom": 7.5,
+   "en": {
+    "tytul": "The fight for Gniezno and Zdziechowa",
+    "tekst": "400 Germans with guns want to take back Gniezno. Volunteers stop them at Zdziechowa."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw43-1-3c",
+   "tekst": "900 powstańców Cymsa uderza na Inowrocław. Następnego dnia niemiecki garnizon odchodzi z bronią.",
+   "kalendarz": "5–6 stycznia 1919",
+   "zoom": 7.5,
+   "portret": "studio/kroniki/media/portret-os-pawel-cyms.png",
+   "portretPodpis": "Paweł Cyms, dowódca oddziałów powstańczych (zdjęcie późniejsze, 1939 r.)",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Pawe%C5%82_Cyms.png",
+   "en": {
+    "tytul": "The fight for Inowrocław",
+    "tekst": "900 of Cyms's insurgents attack Inowrocław. The next day the German garrison leaves with its weapons.",
+    "portretPodpis": "Paweł Cyms, commander of insurgent units (later photograph, 1939)"
+   },
+   "ostrzal": "artyleria"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw43-1-3d",
+   "tekst": "W 20 minut powstańcy zdobywają lotnisko Ławica i samoloty dla polskiego lotnictwa.",
+   "kalendarz": "6 stycznia 1919",
+   "kamera": true,
+   "zoom": 9,
+   "en": {
+    "tytul": "The capture of Ławica airfield",
+    "tekst": "In 20 minutes the insurgents capture Ławica airfield and aircraft for the Polish air force."
+   },
+   "efekt": "samoloty"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw43-1-3e",
+   "tekst": "Pierwszy atak na Szubin się załamuje. Trzy dni później miasto zdobywa 1400 powstańców.",
+   "kalendarz": "8–12 stycznia 1919",
+   "zoom": 8.5,
+   "ostrzal": "artyleria",
+   "en": {
+    "tytul": "The battle for Szubin and Żnin",
+    "tekst": "The first attack on Szubin breaks down. Three days later 1,400 insurgents take the town."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw43-1-3f",
+   "tekst": "3000 Niemców przekracza Noteć i zajmuje Rynarzewo. Powstańcy je odbijają, a front się utrzymuje.",
+   "kalendarz": "28 stycznia – 18 lutego 1919",
+   "kamera": true,
+   "zoom": 7.4,
+   "en": {
+    "tytul": "German attacks at Rynarzewo, Kargowa and Trzciel",
+    "tekst": "3,000 Germans cross the Noteć and take Rynarzewo. The insurgents win it back, and the front holds."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw43-1-4",
+   "tekst": "Dowbor-Muśnicki zastępuje Taczaka i zarządza pobór. Z ochotników powstaje regularna armia.",
+   "kalendarz": "16 stycznia 1919",
+   "zoom": 6.7,
+   "portret": "studio/kroniki/media/portret-os-jozef-dowbor-musnicki.png",
+   "portretPodpis": "Józef Dowbor-Muśnicki, dowódca powstania (zdjęcie późniejsze, 1929 r.)",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:J%C3%B3zef_Dowbor-Mu%C5%9Bnicki.PNG",
+   "en": {
+    "tytul": "Gen. Józef Dowbor-Muśnicki takes command",
+    "tekst": "Dowbor-Muśnicki replaces Taczak and orders conscription. Volunteers turn into a regular army.",
+    "portretPodpis": "Józef Dowbor-Muśnicki, commander of the uprising (later photograph, 1929)"
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Dowódcy",
+   "podtytul": "grudzień 1918 – czerwiec 1919",
+   "kolumny": [
+    {
+     "nazwa": "Powstańcy wielkopolscy",
+     "flaga": "pl",
+     "wiersze": [
+      "Pierwszy dowódca | Stanisław Taczak",
+      "Od stycznia 1919 r. | Józef Dowbor-Muśnicki",
+      "Kujawy | Paweł Cyms"
+     ]
+    },
+    {
+     "nazwa": "Powstańcy śląscy",
+     "flaga": "pl",
+     "wiersze": [
+      "I i II powstanie | Alfons Zgrzebniok",
+      "Dyktator III powstania | Wojciech Korfanty",
+      "Naczelna Komenda | Maciej Mielżyński"
+     ]
+    },
+    {
+     "nazwa": "Niemcy na Górnym Śląsku",
+     "flaga": "de",
+     "wiersze": [
+      "Selbstschutz | Karl Hoefer",
+      "Atak na Górę św. Anny | Bernhard von Hülsen"
+     ]
+    }
+   ],
+   "zrodlo": "Wikipedia, składy dowództw w hasłach o bitwach i armiach",
+   "kalendarz": false,
+   "wazna": true,
+   "en": {
+    "tytul": "Commanders",
+    "podtytul": "December 1918 – June 1919",
+    "zrodlo": "Wikipedia, commanders listed in the articles on the battles and armies",
+    "kolumny": [
+     {
+      "nazwa": "Greater Poland insurgents",
+      "wiersze": [
+       "First commander | Stanisław Taczak",
+       "From January 1919 | Józef Dowbor-Muśnicki",
+       "Kuyavia | Paweł Cyms"
+      ]
+     },
+     {
+      "nazwa": "Silesian insurgents",
+      "wiersze": [
+       "1st and 2nd uprisings | Alfons Zgrzebniok",
+       "Dictator of the 3rd uprising | Wojciech Korfanty",
+       "Supreme Command | Maciej Mielżyński"
+      ]
+     },
+     {
+      "nazwa": "Germans in Upper Silesia",
+      "wiersze": [
+       "Selbstschutz | Karl Hoefer",
+       "Attack on Annaberg | Bernhard von Hülsen"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw43-1-5",
+   "tekst": "Foch grozi wznowieniem wojny. Niemcy podpisują rozejm i wstrzymują ataki na Polaków.",
+   "kalendarz": "16 lutego 1919",
+   "kamera": true,
+   "zoom": 5,
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-os-ferdinand-foch.png",
+   "portretPodpis": "Ferdinand Foch, naczelny dowódca wojsk sprzymierzonych",
+   "portretZrodlo": "R. Melcy · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Ferdinand_Foch_by_Melcy,_1921.png",
+   "en": {
+    "tytul": "The Trier armistice covers the Greater Poland front",
+    "tekst": "Foch threatens to resume the war. The Germans sign an armistice and halt their attacks on the Poles.",
+    "portretPodpis": "Ferdinand Foch, supreme commander of the Allied armies"
+   },
+   "muzyka": "dyplomacja",
+   "efekt": "telegraf"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw43-1-6",
+   "tekst": "Niemcy szykują 14 dywizji do uderzenia na Polskę. Rząd w Berlinie plan zatrzymuje.",
+   "kalendarz": "7 maja – 28 czerwca 1919",
+   "zoom": 5.3,
+   "portret": "studio/kroniki/media/portret-os-paul-von-hindenburg.jpg",
+   "portretPodpis": "Paul von Hindenburg, szef niemieckiego sztabu generalnego",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-C06886,_Paul_v._Hindenburg.jpg",
+   "en": {
+    "tytul": "German plans to strike at Greater Poland",
+    "tekst": "The Germans prepare 14 divisions for an attack on Poland. The government in Berlin stops the plan.",
+    "portretPodpis": "Paul von Hindenburg, chief of the German General Staff",
+    "licznik": {
+     "przed": "about",
+     "opis": "German soldiers in the east"
+    }
+   },
+   "licznik": {
+    "przed": "ok.",
+    "do": 209000,
+    "opis": "niemieckich żołnierzy na wschodzie"
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/PB29_%E2%80%93_Grenzschutz_%E2%80%93_Lissa_%E2%80%93_Bahnhof_%E2%80%93_1.jpg?width=1280",
+   "tytul": "Pociąg pancerny w Lesznie",
+   "podpis": "Skład niemieckiego Grenzschutzu na dworcu w Lesznie, 1919 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:PB29_%E2%80%93_Grenzschutz_%E2%80%93_Lissa_%E2%80%93_Bahnhof_%E2%80%93_1.jpg",
+   "en": {
+    "tytul": "An armoured train in Leszno",
+    "podpis": "A German Grenzschutz train at Leszno station, 1919."
+   }
+  },
+  {
+   "typ": "porownanie",
+   "zrodlo": "reczne",
+   "tytul": "Powstanie wielkopolskie w liczbach",
+   "podtytul": "grudzień 1918 – luty 1919",
+   "strony": [
+    {
+     "nazwa": "Polacy",
+     "kolor": "#4a90e2"
+    },
+    {
+     "nazwa": "Niemcy",
+     "kolor": "#e5534b"
+    }
+   ],
+   "wiersze": [
+    {
+     "nazwa": "Zabici",
+     "a": "2 261",
+     "b": "1 296",
+     "jednostka": ""
+    }
+   ],
+   "zrodloOpis": "Wikipedia, „Greater Poland uprising (1918–1919)”",
+   "czas": 10,
+   "kalendarz": false,
+   "en": {
+    "tytul": "The Greater Poland uprising in figures",
+    "strony": [
+     {
+      "nazwa": "Poles"
+     },
+     {
+      "nazwa": "Germans"
+     }
+    ],
+    "wiersze": [
+     {
+      "nazwa": "Killed"
+     }
+    ],
+    "zrodloOpis": "Wikipedia, “Greater Poland uprising (1918–1919)”",
+    "podtytul": "December 1918 – February 1919"
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "bilans",
+   "tytul": "Powstanie wielkopolskie",
+   "podtytul": "grudzień 1918 – luty 1919",
+   "punkty": [
+    "Czas | Od 27 grudnia 1918 do 16 lutego 1919 r.",
+    "Zmarli | 2261 osób po stronie polskiej",
+    "Ranni | Około 6 tys.",
+    "Wynik | Prawie cała prowincja w polskich rękach"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "The Greater Poland uprising",
+    "podtytul": "December 1918 – February 1919",
+    "punkty": [
+     "Time | From 27 December 1918 to 16 February 1919",
+     "Dead | 2,261 people on the Polish side",
+     "Wounded | About 6,000",
+     "Result | Almost the whole province in Polish hands"
+    ]
+   }
+  },
+  {
+   "typ": "wyczysc",
+   "zostawObszary": true
+  },
+  {
+   "typ": "rok",
+   "rok": 1919,
+   "tlo": 1919
+  },
+  {
+   "typ": "obiekt",
+   "id": "nadrenia-1919",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "fiume-1919",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "wwi-adriatyk-1919",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "rosja-polnoc-1919",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "rosja-wschod-1919",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Pomorze, Gdańsk i plebiscyty na północy",
+   "podtytul": "1919–1922",
+   "tekst": "Polska dostaje wąski pas wybrzeża, ale bez Gdańska.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "nadzieja",
+   "en": {
+    "tytul": "Pomerania, Danzig and the northern plebiscites",
+    "podtytul": "1919–1922",
+    "tekst": "Poland gets a narrow strip of coast, but without Danzig."
+   }
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    51.7,
+    10.6
+   ],
+   "zoom": 6.2,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw43-2-1",
+   "tekst": "Niemcy podpisują w Wersalu traktat pokojowy. Oddają Polsce Wielkopolskę i część Pomorza.",
+   "kalendarz": "28 czerwca 1919",
+   "zoom": 5.9,
+   "portret": "studio/kroniki/media/portret-os-woodrow-wilson.jpg",
+   "portretPodpis": "Woodrow Wilson, prezydent Stanów Zjednoczonych",
+   "portretZrodlo": "Harris & Ewing, photographer · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:President_Woodrow_Wilson_Harris_%26_Ewing_(3x4_cropped_b).jpg",
+   "en": {
+    "tytul": "The Treaty of Versailles",
+    "tekst": "At Versailles the Germans sign the peace treaty. They hand Greater Poland and part of Pomerania to Poland.",
+    "portretPodpis": "Woodrow Wilson, president of the United States"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw43-2-2",
+   "tekst": "Polska przyjmuje traktat o ochronie mniejszości. Czuwa nad nim Liga Narodów.",
+   "kalendarz": "28 czerwca 1919",
+   "zoom": 5.9,
+   "en": {
+    "tytul": "The treaty on the protection of minorities in Poland",
+    "tekst": "Poland accepts a treaty protecting its minorities. The League of Nations watches over it."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw43-2-3",
+   "tekst": "Wojsko Hallera idzie za wycofującymi się Niemcami: Toruń, Grudziądz, Puck.",
+   "kalendarz": "17 stycznia – 11 lutego 1920",
+   "kamera": true,
+   "zoom": 7.8,
+   "wazna": true,
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "18 stycznia 1920",
+     "miejsce": "Toruń",
+     "gdzie": [
+      53.014,
+      18.598
+     ]
+    },
+    {
+     "data": "23 stycznia 1920",
+     "miejsce": "Grudziądz",
+     "gdzie": [
+      53.484,
+      18.754
+     ]
+    },
+    {
+     "data": "8 lutego 1920",
+     "miejsce": "Wejherowo",
+     "gdzie": [
+      54.605,
+      18.235
+     ]
+    },
+    {
+     "data": "9 lutego 1920",
+     "miejsce": "Puck",
+     "gdzie": [
+      54.718,
+      18.408
+     ]
+    }
+   ],
+   "portret": "studio/kroniki/media/portret-os-jozef-haller.jpg",
+   "portretPodpis": "Józef Haller, dowódca Frontu Pomorskiego (zdjęcie późniejsze, 1939 r.)",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Jozef_Haller.jpg",
+   "en": {
+    "tytul": "Gen. Józef Haller's Pomeranian Front → Toruń, Bydgoszcz, Puck",
+    "tekst": "Haller's troops follow the withdrawing Germans: Toruń, Grudziądz, Puck.",
+    "daty": [
+     {
+      "miejsce": "Toruń"
+     },
+     {
+      "miejsce": "Grudziądz"
+     },
+     {
+      "miejsce": "Wejherowo"
+     },
+     {
+      "miejsce": "Puck"
+     }
+    ],
+    "portretPodpis": "Józef Haller, commander of the Pomeranian Front (later photograph, 1939)",
+    "licznik": {
+     "przed": "over",
+     "opis": "men in the main column"
+    }
+   },
+   "rzeki": [
+    "Wisła"
+   ],
+   "muzyka": "marsz",
+   "licznik": {
+    "przed": "ponad",
+    "do": 20000,
+    "opis": "ludzi w głównej kolumnie"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw43-2-4",
+   "tekst": "Haller wjeżdża konno do Bałtyku i wrzuca w fale pierścień.",
+   "kalendarz": "10 lutego 1920",
+   "zoom": 6.5,
+   "en": {
+    "tytul": "Poland's Wedding to the Sea at Puck",
+    "tekst": "Haller rides his horse into the Baltic and throws a ring into the waves."
+   },
+   "odglosy": "morze",
+   "muzyka": "hymn",
+   "snieg": true
+  },
+  {
+   "typ": "plansza",
+   "styl": "cytat",
+   "tekst": "Tak jak Wenecja symbolicznie poślubiła Adriatyk, tak my, Polacy, zaślubiamy nasze kochane Morze Bałtyckie.",
+   "autor": "Józef Haller",
+   "funkcja": "generał, dowódca Frontu Pomorskiego",
+   "data": "10 lutego 1920 r.",
+   "zrodlo": "„The New York Times”, za: Wikipedia, „Poland's Wedding to the Sea”; tłumaczenie z angielskiego",
+   "kalendarz": false,
+   "en": {
+    "tekst": "As Venice so symbolized its marriage with the Adriatic so we Poles symbolize our marriage with our dear Baltic Sea.",
+    "autor": "Józef Haller",
+    "funkcja": "general, commander of the Pomeranian Front",
+    "zrodlo": "“The New York Times”, quoted in Wikipedia, “Poland's Wedding to the Sea”"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw43-2-5",
+   "tekst": "Warmia, Mazury i Powiśle głosują. Ogromna większość wybiera Prusy Wschodnie.",
+   "kalendarz": "11 lipca 1920",
+   "zoom": 6.5,
+   "wazna": true,
+   "en": {
+    "tytul": "The plebiscite in Warmia, Masuria and Powiśle",
+    "tekst": "Warmia, Masuria and Powiśle vote. A huge majority chooses East Prussia.",
+    "notatka": "During the plebiscite the Red Army was marching on Warsaw. Ask how this could have affected the vote."
+   },
+   "snieg": false,
+   "notatka": "W czasie plebiscytu Armia Czerwona szła na Warszawę. Zapytaj, jak to mogło wpłynąć na głosy."
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw43-2-6",
+   "tekst": "Gdańsk wchodzi do polskiego obszaru celnego, a portem zarządzi wspólna rada.",
+   "kalendarz": "9 listopada 1920",
+   "kamera": true,
+   "zoom": 5,
+   "en": {
+    "tytul": "The Paris Convention between Poland and Danzig",
+    "tekst": "Danzig joins the Polish customs area, and a joint board will run the port."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw43-2-7",
+   "tekst": "Gdańsk staje się Wolnym Miastem pod opieką Ligi Narodów.",
+   "kalendarz": "15 listopada 1920",
+   "zoom": 5.8,
+   "en": {
+    "tytul": "The Free City of Danzig is proclaimed",
+    "tekst": "Danzig becomes a Free City under the protection of the League of Nations."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw43-2-8",
+   "tekst": "Sejm decyduje: w wiosce Gdynia powstanie polski port morski.",
+   "kalendarz": "23 września 1922",
+   "kamera": true,
+   "zoom": 6.4,
+   "en": {
+    "tytul": "The act on building a port at Gdynia",
+    "tekst": "The Sejm decides: a Polish seaport will be built in the village of Gdynia."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw43-2-9",
+   "tekst": "Kilkaset tysięcy Niemców opuszcza ziemie przyznane Polsce.",
+   "kalendarz": false,
+   "kamera": true,
+   "zoom": 8.6,
+   "zeton": "walizka",
+   "en": {
+    "tytul": "Germans from Greater Poland and Pomerania → Germany",
+    "tekst": "Several hundred thousand Germans leave the lands awarded to Poland."
+   }
+  },
+  {
+   "typ": "wyczysc",
+   "zostawObszary": true
+  },
+  {
+   "typ": "rok",
+   "rok": 1920,
+   "tlo": 1920
+  },
+  {
+   "typ": "obiekt",
+   "id": "memel-1920",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "saar-1920",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "nadrenia-1920",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "slask-1920",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "fiume-1920",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "litwa-srodkowa-1920",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "obiekt",
+   "id": "rosja-wschod-1920",
+   "kamera": false,
+   "dymek": false,
+   "kalendarz": false,
+   "razem": true
+  },
+  {
+   "typ": "plansza",
+   "tytul": "Górny Śląsk",
+   "podtytul": "1919–1922",
+   "tekst": "Plebiscyt i trzy powstania dzielą Górny Śląsk.",
+   "rozdzial": true,
+   "kalendarz": false,
+   "wazna": true,
+   "muzyka": "bitwa",
+   "en": {
+    "tytul": "Upper Silesia",
+    "podtytul": "1919–1922",
+    "tekst": "A plebiscite and three uprisings divide Upper Silesia."
+   }
+  },
+  {
+   "typ": "kamera",
+   "srodek": [
+    50.3,
+    18.5
+   ],
+   "zoom": 7.5,
+   "lot": 2.2
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw43-3-1",
+   "tekst": "Górnicy z rodzinami czekają na wypłatę. Grenzschutz strzela do tłumu.",
+   "kalendarz": "15 sierpnia 1919",
+   "kamera": true,
+   "zoom": 9,
+   "en": {
+    "tytul": "Shots fired at workers in Mysłowice",
+    "tekst": "Miners and their families are waiting for their pay. The Grenzschutz fires into the crowd."
+   },
+   "muzyka": "zalobna",
+   "efekt": "karabin"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw43-3-2",
+   "tekst": "Powstańcy walczą bez pomocy Warszawy. Po tygodniu Zgrzebniok przerywa walkę.",
+   "kalendarz": "16–26 sierpnia 1919",
+   "zoom": 9,
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-os-alfons-zgrzebniok.jpg",
+   "portretPodpis": "Alfons Zgrzebniok, komendant powstania (zdjęcie późniejsze, 1930 r.)",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Alfons_Zgrzebniok.jpg",
+   "en": {
+    "tytul": "The First Silesian Uprising",
+    "tekst": "The insurgents fight without help from Warsaw. After a week Zgrzebniok calls off the fight.",
+    "portretPodpis": "Alfons Zgrzebniok, commandant of the uprising (later photograph, 1930)"
+   },
+   "muzyka": "bitwa"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw43-3-3",
+   "tekst": "Alianci przejmują władzę w Opolu. O granicy zdecyduje głosowanie.",
+   "kalendarz": "11 lutego 1920",
+   "kamera": true,
+   "zoom": 5.8,
+   "en": {
+    "tytul": "The Inter-Allied Commission and Allied troops in Upper Silesia",
+    "tekst": "The Allies take power in Oppeln. A vote will decide the border."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw43-3-4",
+   "tekst": "Zamieszki w Katowicach. Ginie lekarz Andrzej Mielęcki, który opatrywał rannych.",
+   "kalendarz": "17 sierpnia 1920",
+   "zoom": 5.8,
+   "odglosy": "tlum",
+   "portret": "studio/kroniki/media/portret-os-andrzej-mielecki.jpg",
+   "portretPodpis": "Andrzej Mielęcki, lekarz i działacz plebiscytowy",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Mielecki.jpg",
+   "en": {
+    "tytul": "The Katowice riots and the death of Dr Andrzej Mielęcki",
+    "tekst": "Riots in Katowice. Andrzej Mielęcki, a doctor who was treating the wounded, is killed.",
+    "portretPodpis": "Andrzej Mielęcki, physician and plebiscite activist"
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw43-3-5",
+   "tekst": "Powstańcy blokują miasta. Alianci rozwiązują niemiecką policję Sipo.",
+   "kalendarz": "19–28 sierpnia 1920",
+   "kamera": true,
+   "zoom": 9,
+   "en": {
+    "tytul": "The Second Silesian Uprising",
+    "tekst": "The insurgents blockade the towns. The Allies disband the German Sipo police."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw43-3-6",
+   "tekst": "W Bytomiu ginie Teofil Kupka, wydawca „Woli Ludu”. Winnego nie skazano.",
+   "kalendarz": "20 listopada 1920",
+   "zoom": 9,
+   "en": {
+    "tytul": "The murder of Teofil Kupka",
+    "tekst": "Teofil Kupka, publisher of “Wola Ludu”, is killed in Bytom. No one is convicted."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw43-3-7",
+   "tekst": "Górny Śląsk głosuje: około 60 procent za Niemcami, 40 procent za Polską.",
+   "kalendarz": "20 marca 1921",
+   "kamera": true,
+   "zoom": 5.8,
+   "wazna": true,
+   "en": {
+    "tytul": "The Upper Silesia plebiscite",
+    "tekst": "Upper Silesia votes: about 60 per cent for Germany, 40 per cent for Poland."
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Bundesarchiv_Bild_146-1985-010-10%2C_Oppeln%2C_Erwartung_der_Wahlergebnisse.jpg?width=1280",
+   "tytul": "Czekanie na wyniki",
+   "podpis": "Ludzie w Opolu czekają na wynik plebiscytu, marzec 1921 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, CC BY-SA 3.0 DE",
+   "link": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1985-010-10,_Oppeln,_Erwartung_der_Wahlergebnisse.jpg",
+   "en": {
+    "tytul": "Waiting for the results",
+    "podpis": "People in Opole wait for the result of the plebiscite, March 1921."
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "biogram",
+   "tytul": "Wojciech Korfanty",
+   "lata": "1873–1939",
+   "podtytul": "dziennikarz i polityk ze Śląska",
+   "tekst": "Był posłem w Berlinie, gdzie bronił Polaków przed germanizacją. Kierował polską stroną w plebiscycie, a w 1921 r. stanął na czele trzeciego powstania śląskiego.",
+   "plik": "studio/kroniki/media/portret-os-wojciech-korfanty.jpg",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "kalendarz": false,
+   "en": {
+    "tytul": "Wojciech Korfanty",
+    "lata": "1873–1939",
+    "podtytul": "journalist and politician from Silesia",
+    "tekst": "As a member of parliament in Berlin he defended Poles against Germanisation. He ran the Polish side in the plebiscite and in 1921 led the Third Silesian Uprising."
+   }
+  },
+  {
+   "typ": "pytanie",
+   "pytanie": "Większość głosuje za Niemcami. Co stanie się z Górnym Śląskiem?",
+   "odpowiedzi": [
+    "Cały przypadnie Niemcom",
+    "Zostanie wolnym państwem",
+    "Mocarstwa go podzielą"
+   ],
+   "poprawna": 2,
+   "wyjasnienie": "O podziale rozstrzygnie dopiero trzecie powstanie i decyzja mocarstw.",
+   "kalendarz": false,
+   "en": {
+    "pytanie": "The majority votes for Germany. What will happen to Upper Silesia?",
+    "odpowiedzi": [
+     "All of it will go to Germany",
+     "It will become a free state",
+     "The great powers will divide it"
+    ],
+    "wyjasnienie": "Only the third uprising and the decision of the powers settle the division."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw43-3-8",
+   "tekst": "Korfanty staje na czele powstania. Powstańcy chcą zająć ziemie po Odrę.",
+   "kalendarz": "2 maja – 5 lipca 1921",
+   "kamera": true,
+   "zoom": 9,
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-os-wojciech-korfanty.jpg",
+   "portretPodpis": "Wojciech Korfanty, dyktator powstania (zdjęcie późniejsze, 1939 r.)",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Wojciech_Korfanty_in_color_(1).jpg",
+   "en": {
+    "tytul": "The Third Silesian Uprising",
+    "tekst": "Korfanty leads the uprising. The insurgents want to take the land up to the Oder.",
+    "portretPodpis": "Wojciech Korfanty, dictator of the uprising (later photograph, 1939)",
+    "licznik": {
+     "przed": "about",
+     "opis": "sworn-in insurgents"
+    }
+   },
+   "licznik": {
+    "przed": "ok.",
+    "do": 40700,
+    "opis": "zaprzysiężonych powstańców"
+   }
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Polish_Silesia_insurgents.PNG?width=1280",
+   "tytul": "Powstańcy śląscy",
+   "podpis": "Fotografia z lat powstań śląskich.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Polish_Silesia_insurgents.PNG",
+   "en": {
+    "tytul": "Silesian insurgents",
+    "podpis": "Photograph from the years of the Silesian uprisings."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw43-3-8a",
+   "tekst": "Siedem mostów kolejowych zniszczonych w jedną noc. Pociągi z posiłkami utknęły.",
+   "kalendarz": "2–3 maja 1921",
+   "zoom": 9,
+   "en": {
+    "tytul": "Operation “Bridges”",
+    "tekst": "Seven railway bridges are destroyed in one night. Trains with reinforcements are stuck."
+   },
+   "efekt": "wybuch"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/Wykolejony_pociag.jpg?width=1280",
+   "tytul": "Wykolejony pociąg",
+   "podpis": "Skład wykolejony przez powstańców pod Kędzierzynem, 1921 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Wykolejony_pociag.jpg",
+   "en": {
+    "tytul": "A derailed train",
+    "podpis": "A train derailed by the insurgents near Kędzierzyn, 1921."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw43-3-8b",
+   "tekst": "Powstańcy w tydzień dochodzą do Odry. Duże miasta omijają i blokują.",
+   "kalendarz": "3–10 maja 1921",
+   "zoom": 9.2,
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "3 maja 1921",
+     "miejsce": "Rybnik",
+     "gdzie": [
+      50.097,
+      18.542
+     ]
+    },
+    {
+     "data": "6 maja 1921",
+     "miejsce": "Dziergowice",
+     "gdzie": [
+      50.242,
+      18.286
+     ]
+    },
+    {
+     "data": "8 maja 1921",
+     "miejsce": "Góra św. Anny",
+     "gdzie": [
+      50.457,
+      18.169
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "The insurgents → the Oder line",
+    "tekst": "Within a week the insurgents reach the Oder. They go round the big cities and blockade them.",
+    "daty": [
+     {
+      "miejsce": "Rybnik"
+     },
+     {
+      "miejsce": "Dziergowice"
+     },
+     {
+      "miejsce": "Annaberg"
+     }
+    ]
+   },
+   "rzeki": [
+    "Odra"
+   ],
+   "muzyka": "natarcie"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "https://commons.wikimedia.org/wiki/Special:FilePath/III_powstanie_%C5%9Bl%C4%85skie_(1-H-446-2).jpg?width=1280",
+   "tytul": "Pociąg pancerny „Kabicz”",
+   "podpis": "Powstańcy budowali takie pociągi w śląskich hutach i kopalniach, 1921 r.",
+   "zrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:III_powstanie_%C5%9Bl%C4%85skie_(1-H-446-2).jpg",
+   "en": {
+    "tytul": "The armoured train “Kabicz”",
+    "podpis": "The insurgents built trains like this in Silesian steelworks and mines, 1921."
+   }
+  },
+  {
+   "typ": "tymczasem",
+   "tytul": "Tymczasem…",
+   "data": "20 marca – 10 maja 1921",
+   "czas": 12,
+   "kalendarz": false,
+   "strony": [
+    {
+     "data": "20 marca 1921",
+     "tytul": "Plebiscyt na Górnym Śląsku",
+     "tekst": "Górny Śląsk głosuje: około 60 procent za Niemcami, 40 procent za Polską.",
+     "srodek": [
+      50.67,
+      17.93
+     ],
+     "zoom": 7.6,
+     "obiekty": [
+      "zw43-3-7"
+     ]
+    },
+    {
+     "data": "3–10 maja 1921",
+     "tytul": "Powstańcy → linia Odry",
+     "tekst": "Powstańcy w tydzień dochodzą do Odry. Duże miasta omijają i blokują.",
+     "srodek": [
+      50.28,
+      18.67
+     ],
+     "zoom": 7.6,
+     "obiekty": [
+      "zw43-3-8b"
+     ]
+    }
+   ],
+   "en": {
+    "tytul": "Meanwhile…",
+    "strony": [
+     {
+      "tytul": "The Upper Silesia plebiscite",
+      "tekst": "Upper Silesia votes: about 60 per cent for Germany, 40 per cent for Poland."
+     },
+     {
+      "tytul": "The insurgents → the Oder line",
+      "tekst": "Within a week the insurgents reach the Oder. They go round the big cities and blockade them."
+     }
+    ]
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw43-3-8c",
+   "tekst": "Powstańcy zdobywają Kędzierzyn, a w nim 49 lokomotyw i 2300 wagonów.",
+   "kalendarz": "7–10 maja 1921",
+   "zoom": 8.7,
+   "ostrzal": "artyleria",
+   "en": {
+    "tytul": "The Battle of Kędzierzyn",
+    "tekst": "The insurgents capture Kędzierzyn, with 49 locomotives and 2,300 wagons."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw43-3-8d",
+   "tekst": "Niemcy zdobywają Górę św. Anny, ale do okręgu przemysłowego nie wchodzą.",
+   "kalendarz": "21–26 maja 1921",
+   "zoom": 9,
+   "en": {
+    "tytul": "The Battle of Annaberg",
+    "tekst": "The Germans capture the Annaberg, but do not enter the industrial district."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw43-3-8e",
+   "tekst": "Niemcy biorą Sławięcice i Kędzierzyn. Pod Ujazdem zatrzymują ich Francuzi.",
+   "kalendarz": "4–6 czerwca 1921",
+   "zoom": 8.6,
+   "en": {
+    "tytul": "The German attack on Kędzierzyn and Sławięcice",
+    "tekst": "The Germans take Sławięcice and Kędzierzyn. The French stop them at Ujazd."
+   },
+   "odglosy": "front"
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw43-3-9",
+   "tekst": "Mocarstwa dzielą Górny Śląsk. Polska dostaje 53 z 67 kopalń węgla.",
+   "kalendarz": "20 października 1921",
+   "kamera": true,
+   "zoom": 5,
+   "en": {
+    "tytul": "The decision to divide Upper Silesia",
+    "tekst": "The great powers divide Upper Silesia. Poland gets 53 of the 67 coal mines."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw43-3-10",
+   "tekst": "606 artykułów dla podzielonego Górnego Śląska. Konwencja potrwa 15 lat.",
+   "kalendarz": "15 maja 1922",
+   "zoom": 5,
+   "en": {
+    "tytul": "The Geneva Convention on Upper Silesia",
+    "tekst": "606 articles for a divided Upper Silesia. The convention will last 15 years."
+   }
+  },
+  {
+   "typ": "obiekt",
+   "id": "zw43-3-11",
+   "tekst": "Szeptycki prowadzi wojsko przez Szopienice do Katowic.",
+   "kalendarz": "20 czerwca – 16 lipca 1922",
+   "kamera": true,
+   "zoom": 9.1,
+   "zeton": "helm",
+   "daty": [
+    {
+     "data": "20 czerwca 1922",
+     "miejsce": "Katowice",
+     "gdzie": [
+      50.26,
+      19.022
+     ]
+    },
+    {
+     "data": "23 czerwca 1922",
+     "miejsce": "Królewska Huta (Chorzów)",
+     "gdzie": [
+      50.306,
+      18.974
+     ]
+    },
+    {
+     "data": "26 czerwca 1922",
+     "miejsce": "Tarnowskie Góry",
+     "gdzie": [
+      50.445,
+      18.861
+     ]
+    },
+    {
+     "data": "29 czerwca 1922",
+     "miejsce": "Pszczyna",
+     "gdzie": [
+      49.98,
+      18.954
+     ]
+    }
+   ],
+   "portret": "studio/kroniki/media/portret-os-stanislaw-szeptycki.jpg",
+   "portretPodpis": "Stanisław Szeptycki, dowódca wkraczających wojsk",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Szeptycki.jpg",
+   "en": {
+    "tytul": "The Polish Army → the awarded part of Upper Silesia",
+    "tekst": "Szeptycki leads the army through Szopienice to Katowice.",
+    "daty": [
+     {
+      "miejsce": "Katowice"
+     },
+     {
+      "miejsce": "Królewska Huta (Chorzów)"
+     },
+     {
+      "miejsce": "Tarnowskie Góry"
+     },
+     {
+      "miejsce": "Pszczyna"
+     }
+    ],
+    "portretPodpis": "Stanisław Szeptycki, commander of the troops marching in"
+   },
+   "odglosy": "tlum",
+   "muzyka": "triumf"
+  },
+  {
+   "typ": "plansza",
+   "styl": "bilans",
+   "tytul": "Górny Śląsk",
+   "podtytul": "1919–1922",
+   "punkty": [
+    "Pierwsze powstanie | Około 500 zabitych, 22 tys. uchodźców",
+    "Plebiscyt | Około 60 procent za Niemcami, 40 za Polską",
+    "Trzecie powstanie | Od 1218 do około 2 tys. poległych",
+    "Podział | Polska dostaje mniejszą część z większością przemysłu"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "Upper Silesia",
+    "podtytul": "1919–1922",
+    "punkty": [
+     "First uprising | About 500 killed, 22,000 refugees",
+     "Plebiscite | About 60 per cent for Germany, 40 for Poland",
+     "Third uprising | From 1,218 to about 2,000 killed",
+     "Division | Poland gets the smaller part with most of the industry"
+    ]
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Granica na siedemnaście lat",
+   "punkty": [
+    "1922 | Decyzja o budowie portu w Gdyni",
+    "1925 | Wojna celna z Niemcami",
+    "1933 | Hitler dochodzi do władzy",
+    "1 IX 1939 | Niemcy napadają na Polskę"
+   ],
+   "tekst": "Niemcy nigdy nie pogodziły się z tą granicą.",
+   "zrodlo": "opisy wydarzeń w tej i następnych kronikach serii",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
+   "wazna": true,
+   "en": {
+    "rozdzial": "What came later",
+    "podtytul": "What came later",
+    "tytul": "A border for seventeen years",
+    "punkty": [
+     "1922 | The decision to build a port at Gdynia",
+     "1925 | A customs war with Germany",
+     "1933 | Hitler comes to power",
+     "1 Sep 1939 | Germany attacks Poland"
+    ],
+    "tekst": "The Germans never accepted this border.",
+    "zrodlo": "event descriptions in this and the following chronicles of the series"
+   }
+  },
+  {
+   "typ": "kolejnosc",
+   "tytul": "Co było pierwsze?",
+   "polecenie": "Ułóż wydarzenia od najwcześniejszego.",
+   "wydarzenia": [
+    "25 grudnia 1918 | Ignacy Paderewski → przez Gdańsk do Poznania",
+    "16 lutego 1919 | Rozejm w Trewirze obejmuje front wielkopolski",
+    "28 czerwca 1919 | Traktat wersalski",
+    "10 lutego 1920 | Zaślubiny Polski z morzem w Pucku",
+    "11 lipca 1920 | Plebiscyt na Warmii, Mazurach i Powiślu",
+    "20 marca 1921 | Plebiscyt na Górnym Śląsku",
+    "20 października 1921 | Decyzja o podziale Górnego Śląska"
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "What came first?",
+    "polecenie": "Arrange the events from the earliest.",
+    "wydarzenia": [
+     "25 December 1918 | Ignacy Paderewski → through Danzig to Poznań",
+     "16 February 1919 | The Trier armistice covers the Greater Poland front",
+     "28 June 1919 | The Treaty of Versailles",
+     "10 February 1920 | Poland's Wedding to the Sea at Puck",
+     "11 July 1920 | The plebiscite in Warmia, Masuria and Powiśle",
+     "20 March 1921 | The Upper Silesia plebiscite",
+     "20 October 1921 | The decision to divide Upper Silesia"
+    ]
+   }
+  },
+  {
+   "typ": "gra",
+   "tytul": "Gra na mapie",
+   "polecenie": "Jak powstawała zachodnia granica Polski?",
+   "srodek": [
+    52.49,
+    18.7
+   ],
+   "zoom": 6.3,
+   "elementy": [
+    {
+     "nazwa": "Powstanie w Poznaniu",
+     "gdzie": [
+      52.41,
+      16.93
+     ]
+    },
+    {
+     "nazwa": "Zaślubiny z morzem w Pucku",
+     "gdzie": [
+      54.72,
+      18.41
+     ]
+    },
+    {
+     "nazwa": "Powstania śląskie",
+     "gdzie": [
+      50.26,
+      19.02
+     ]
+    },
+    {
+     "nazwa": "Plebiscyt na Warmii",
+     "gdzie": [
+      53.78,
+      20.48
+     ]
+    },
+    {
+     "nazwa": "Nowy port w Gdyni",
+     "gdzie": [
+      54.52,
+      18.53
+     ]
+    }
+   ],
+   "kalendarz": false,
+   "en": {
+    "tytul": "Map game",
+    "polecenie": "How was Poland's western border made?",
+    "elementy": [
+     {
+      "nazwa": "The uprising in Poznań"
+     },
+     {
+      "nazwa": "The Wedding to the Sea at Puck"
+     },
+     {
+      "nazwa": "The Silesian uprisings"
+     },
+     {
+      "nazwa": "The Warmia plebiscite"
+     },
+     {
+      "nazwa": "The new port at Gdynia"
+     }
+    ]
+   }
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Czyj przyjazd poprzedza powstanie w Poznaniu?",
+     "odpowiedzi": [
+      "Józefa Piłsudskiego",
+      "Ignacego Paderewskiego",
+      "Romana Dmowskiego"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Pianista i polityk przybywa przez Gdańsk 26 grudnia."
+    },
+    {
+     "pytanie": "Co zatrzymuje walki w Wielkopolsce?",
+     "odpowiedzi": [
+      "Rozejm w Trewirze",
+      "Traktat ryski",
+      "Zima"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Foch grozi Niemcom wznowieniem wojny."
+    },
+    {
+     "pytanie": "Co odbywa się w Pucku 10 lutego 1920 r.?",
+     "odpowiedzi": [
+      "Bitwa morska",
+      "Otwarcie portu w Gdyni",
+      "Zaślubiny Polski z morzem"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Uroczystość prowadzi gen. Józef Haller."
+    },
+    {
+     "pytanie": "Kto staje na czele trzeciego powstania śląskiego?",
+     "odpowiedzi": [
+      "Alfons Zgrzebniok",
+      "Wojciech Korfanty",
+      "Józef Dowbor-Muśnicki"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Powstańcy chcą zająć ziemie po Odrę."
+    },
+    {
+     "pytanie": "Jak głosuje Górny Śląsk w plebiscycie?",
+     "odpowiedzi": [
+      "Około 60 procent za Niemcami",
+      "Prawie wszyscy za Polską",
+      "Po równo"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Mimo to region podzielono między oba państwa."
+    }
+   ],
+   "en": {
+    "tytul": "Check yourself",
+    "pytania": [
+     {
+      "pytanie": "Whose arrival comes just before the uprising in Poznań?",
+      "odpowiedzi": [
+       "Józef Piłsudski's",
+       "Ignacy Paderewski's",
+       "Roman Dmowski's"
+      ],
+      "wyjasnienie": "The pianist and politician arrives through Danzig on 26 December."
+     },
+     {
+      "pytanie": "What stops the fighting in Greater Poland?",
+      "odpowiedzi": [
+       "The Trier armistice",
+       "The Treaty of Riga",
+       "Winter"
+      ],
+      "wyjasnienie": "Foch threatens the Germans with a new war."
+     },
+     {
+      "pytanie": "What takes place at Puck on 10 February 1920?",
+      "odpowiedzi": [
+       "A naval battle",
+       "The opening of the port of Gdynia",
+       "Poland's Wedding to the Sea"
+      ],
+      "wyjasnienie": "Gen. Józef Haller leads the ceremony."
+     },
+     {
+      "pytanie": "Who leads the Third Silesian Uprising?",
+      "odpowiedzi": [
+       "Alfons Zgrzebniok",
+       "Wojciech Korfanty",
+       "Józef Dowbor-Muśnicki"
+      ],
+      "wyjasnienie": "The insurgents want to take the land up to the Oder."
+     },
+     {
+      "pytanie": "How does Upper Silesia vote in the plebiscite?",
+      "odpowiedzi": [
+       "About 60 per cent for Germany",
+       "Almost everyone for Poland",
+       "Half and half"
+      ],
+      "wyjasnienie": "Even so, the region was divided between the two states."
+     }
+    ]
+   }
+  },
+  {
+   "typ": "plansza",
+   "styl": "napisy",
+   "kalendarz": false,
+   "wazna": true,
+   "czas": 20
+  }
+ ],
+ "pytaniaOtwarte": [
+  "Dlaczego powstanie wielkopolskie się udało, choć Niemcy mieli silniejszą armię?",
+  "Czy głosowanie mieszkańców to najlepszy sposób wyznaczania granic?"
+ ],
+ "en": {
+  "tytul": "The Border with Germany and Access to the Sea",
+  "slownik": [
+   "plebiscite, plebiscites | a vote by residents on which state they want to belong to",
+   "Free City of Danzig, Free City | a separate small state under the protection of the League of Nations",
+   "province | a large administrative district"
+  ],
+  "pytaniaOtwarte": [
+   "Why did the Greater Poland uprising succeed, although the Germans had a stronger army?",
+   "Is a vote by residents the best way to draw borders?"
+  ],
+  "wlasne": {
+   "zw43-1-1": {
+    "nazwa": "The Polish provincial Sejm in Poznań"
+   },
+   "zw43-1-2": {
+    "nazwa": "Ignacy Paderewski → through Danzig to Poznań"
+   },
+   "zw43-1-3": {
+    "nazwa": "The Greater Poland uprising"
+   },
+   "zw43-1-3a": {
+    "nazwa": "The fight for central Poznań"
+   },
+   "zw43-1-3b": {
+    "nazwa": "The fight for Gniezno and Zdziechowa"
+   },
+   "zw43-1-3c": {
+    "nazwa": "The fight for Inowrocław"
+   },
+   "zw43-1-3d": {
+    "nazwa": "The capture of Ławica airfield"
+   },
+   "zw43-1-3e": {
+    "nazwa": "The battle for Szubin and Żnin"
+   },
+   "zw43-1-3f": {
+    "nazwa": "German attacks at Rynarzewo, Kargowa and Trzciel"
+   },
+   "zw43-1-4": {
+    "nazwa": "Gen. Józef Dowbor-Muśnicki takes command"
+   },
+   "zw43-1-5": {
+    "nazwa": "The Trier armistice covers the Greater Poland front"
+   },
+   "zw43-1-6": {
+    "nazwa": "German plans to strike at Greater Poland"
+   },
+   "zw43-2-1": {
+    "nazwa": "The Treaty of Versailles"
+   },
+   "zw43-2-2": {
+    "nazwa": "The treaty on the protection of minorities in Poland"
+   },
+   "zw43-2-3": {
+    "nazwa": "Gen. Józef Haller's Pomeranian Front → Toruń, Bydgoszcz, Puck"
+   },
+   "zw43-2-4": {
+    "nazwa": "Poland's Wedding to the Sea at Puck"
+   },
+   "zw43-2-5": {
+    "nazwa": "The plebiscite in Warmia, Masuria and Powiśle"
+   },
+   "zw43-2-6": {
+    "nazwa": "The Paris Convention between Poland and Danzig"
+   },
+   "zw43-2-7": {
+    "nazwa": "The Free City of Danzig is proclaimed"
+   },
+   "zw43-2-8": {
+    "nazwa": "The act on building a port at Gdynia"
+   },
+   "zw43-2-9": {
+    "nazwa": "Germans from Greater Poland and Pomerania → Germany"
+   },
+   "zw43-3-1": {
+    "nazwa": "Shots fired at workers in Mysłowice"
+   },
+   "zw43-3-2": {
+    "nazwa": "The First Silesian Uprising"
+   },
+   "zw43-3-3": {
+    "nazwa": "The Inter-Allied Commission and Allied troops in Upper Silesia"
+   },
+   "zw43-3-4": {
+    "nazwa": "The Katowice riots and the death of Dr Andrzej Mielęcki"
+   },
+   "zw43-3-5": {
+    "nazwa": "The Second Silesian Uprising"
+   },
+   "zw43-3-6": {
+    "nazwa": "The murder of Teofil Kupka"
+   },
+   "zw43-3-7": {
+    "nazwa": "The Upper Silesia plebiscite"
+   },
+   "zw43-3-8": {
+    "nazwa": "The Third Silesian Uprising"
+   },
+   "zw43-3-8a": {
+    "nazwa": "Operation “Bridges”"
+   },
+   "zw43-3-8b": {
+    "nazwa": "The insurgents → the Oder line"
+   },
+   "zw43-3-8c": {
+    "nazwa": "The Battle of Kędzierzyn"
+   },
+   "zw43-3-8d": {
+    "nazwa": "The Battle of Annaberg"
+   },
+   "zw43-3-8e": {
+    "nazwa": "The German attack on Kędzierzyn and Sławięcice"
+   },
+   "zw43-3-9": {
+    "nazwa": "The decision to divide Upper Silesia"
+   },
+   "zw43-3-10": {
+    "nazwa": "The Geneva Convention on Upper Silesia"
+   },
+   "zw43-3-11": {
+    "nazwa": "The Polish Army → the awarded part of Upper Silesia"
+   }
+  }
+ },
+ "materialy": [
+  {
+   "rodzaj": "portret",
+   "osoba": "ignacy-jan-paderewski",
+   "tytul": "Ignacy Jan Paderewski, przedstawiciel Komitetu Narodowego Polskiego (zdjęcie późniejsze, 1936 r.)",
+   "szukaj": "Ignacy Jan Paderewski",
+   "kroki": [
+    "zw43-1-2"
+   ],
+   "id": "m1",
+   "gotowe": "studio/kroniki/media/portret-os-ignacy-jan-paderewski.png"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "stanislaw-taczak",
+   "tytul": "Stanisław Taczak, tymczasowy dowódca powstania (zdjęcie późniejsze, 1929 r.)",
+   "szukaj": "Stanisław Taczak",
+   "kroki": [
+    "zw43-1-3"
+   ],
+   "id": "m2",
+   "gotowe": "studio/kroniki/media/portret-os-stanislaw-taczak.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "pawel-cyms",
+   "tytul": "Paweł Cyms, dowódca oddziałów powstańczych (zdjęcie późniejsze, 1939 r.)",
+   "szukaj": "Paweł Cyms",
+   "kroki": [
+    "zw43-1-3c"
+   ],
+   "id": "m3",
+   "gotowe": "studio/kroniki/media/portret-os-pawel-cyms.png"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "jozef-dowbor-musnicki",
+   "tytul": "Józef Dowbor-Muśnicki, dowódca powstania (zdjęcie późniejsze, 1929 r.)",
+   "szukaj": "Józef Dowbor-Muśnicki",
+   "kroki": [
+    "zw43-1-4"
+   ],
+   "id": "m4",
+   "gotowe": "studio/kroniki/media/portret-os-jozef-dowbor-musnicki.png"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "ferdinand-foch",
+   "tytul": "Ferdinand Foch, naczelny dowódca wojsk sprzymierzonych",
+   "szukaj": "Ferdinand Foch",
+   "kroki": [
+    "zw43-1-5"
+   ],
+   "id": "m5",
+   "gotowe": "studio/kroniki/media/portret-os-ferdinand-foch.png"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "paul-von-hindenburg",
+   "tytul": "Paul von Hindenburg, szef niemieckiego sztabu generalnego",
+   "szukaj": "Paul von Hindenburg",
+   "kroki": [
+    "zw43-1-6"
+   ],
+   "id": "m6",
+   "gotowe": "studio/kroniki/media/portret-os-paul-von-hindenburg.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "woodrow-wilson",
+   "tytul": "Woodrow Wilson, prezydent Stanów Zjednoczonych",
+   "szukaj": "Woodrow Wilson",
+   "kroki": [
+    "zw43-2-1"
+   ],
+   "id": "m7",
+   "gotowe": "studio/kroniki/media/portret-os-woodrow-wilson.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "jozef-haller",
+   "tytul": "Józef Haller, dowódca Frontu Pomorskiego (zdjęcie późniejsze, 1939 r.)",
+   "szukaj": "Józef Haller",
+   "kroki": [
+    "zw43-2-3"
+   ],
+   "id": "m8",
+   "gotowe": "studio/kroniki/media/portret-os-jozef-haller.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "alfons-zgrzebniok",
+   "tytul": "Alfons Zgrzebniok, komendant powstania (zdjęcie późniejsze, 1930 r.)",
+   "szukaj": "Alfons Zgrzebniok",
+   "kroki": [
+    "zw43-3-2"
+   ],
+   "id": "m9",
+   "gotowe": "studio/kroniki/media/portret-os-alfons-zgrzebniok.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "andrzej-mielecki",
+   "tytul": "Andrzej Mielęcki, lekarz i działacz plebiscytowy",
+   "szukaj": "Andrzej Mielęcki",
+   "kroki": [
+    "zw43-3-4"
+   ],
+   "id": "m10",
+   "gotowe": "studio/kroniki/media/portret-os-andrzej-mielecki.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "wojciech-korfanty",
+   "tytul": "Wojciech Korfanty, dyktator powstania (zdjęcie późniejsze, 1939 r.)",
+   "szukaj": "Wojciech Korfanty",
+   "kroki": [
+    "zw43-3-8"
+   ],
+   "id": "m11",
+   "gotowe": "studio/kroniki/media/portret-os-wojciech-korfanty.jpg"
+  },
+  {
+   "rodzaj": "portret",
+   "osoba": "stanislaw-szeptycki",
+   "tytul": "Stanisław Szeptycki, dowódca wkraczających wojsk",
+   "szukaj": "Stanisław Szeptycki",
+   "kroki": [
+    "zw43-3-11"
+   ],
+   "id": "m12",
+   "gotowe": "studio/kroniki/media/portret-os-stanislaw-szeptycki.jpg"
+  }
+ ]
+}

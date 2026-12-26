@@ -23,7 +23,7 @@
   };
   // kor.kasa = stały dochód sektora (×10 mln $ na turę przy poziomie „baza”), rośnie razem z cenami placówek
   for (const S of Object.values(Z.SEKTORY)) {
-    const kor = S.kor = S.kor || {}, wart = Object.entries(kor.sur || {}).reduce((a, [s, q]) => a + q * Z.SUROWCE[s].cena, 0) + 60 * ((kor.mod || {}).podatki || 0);
+    const kor = S.kor = S.kor || {}, wart = Object.entries(kor.sur || {}).reduce((a, [s, q]) => a + (Z.SUROWCE[s].spec ? 0 : q * Z.SUROWCE[s].cena), 0) + 60 * ((kor.mod || {}).podatki || 0);
     const koszt = ((S.tylkoWyprawa ? 0 : E.koszt[1] + E.koszt[2]) + (S.wyprawa ? E.wyprawa.koszt : 0)) * (S.koszt || 1), brak = Math.round((koszt / E.zwrot - wart) * 10) / 10;
     if (brak > 0) kor.kasa = brak;
   }
@@ -138,7 +138,7 @@
   Z.cenaEkspansji = function (stan, n, id, co) {
     const S = Z.SEKTORY[id], poz = Z.poziomPlacowki(stan, n, id), odk = ((stan.narody[n].eks || {}).odk || {})[id];
     const b = co === 'wyprawa' ? E.wyprawa.koszt : E.koszt[Math.min(3, poz + 1)] * (odk === 2 && !poz ? E.wyprawa.rabat : 1) * (((stan.eks || {}).odkr || {})[id] === n ? 1 - E.wyprawa.odkrywca : 1);
-    return cena(stan, n, b * (S.koszt || 1) * (1 + E.wzrost * Z.placowkiEkspansji(stan, n).length) * X.ceny.reduce((a, f) => a * f(stan, n, id, S, co), 1));
+    return zaokr((Z.materialyPlacowki ? Z.materialyPlacowki(stan, n, id, co).doplata : 0) + cena(stan, n, b * (S.koszt || 1) * (1 + E.wzrost * Z.placowkiEkspansji(stan, n).length) * (1 - ogr(perk(stan.narody[n], 'eksCena'), -0.3, 0.45)) * X.ceny.reduce((a, f) => a * f(stan, n, id, S, co), 1)));   // + dopłata za brakujące materiały (js/ekspansja-swiat.js)
   };
   Z.turyEkspansji = (stan, n, id, co) => (co === 'wyprawa' ? E.wyprawa.tury : E.tury[Math.min(3, Z.poziomPlacowki(stan, n, id) + 1)]);
   Z.nastepneDzialanie = (stan, n, id) => (Z.odkryty(stan, n, id) ? 'placowka' : 'wyprawa');
@@ -163,7 +163,7 @@
     const c = Z.cenaEkspansji(stan, n, id, co);
     return N.skarb < c ? `Za mało pieniędzy (potrzeba ${Z.kasa(c)}).` : null;
   };
-  Z.ryzykoWyprawy = (stan, n, id) => Math.round(ogr(E.wyprawa.wypadek * (Z.SEKTORY[id].ryzyko || 1) * X.ryzyko.reduce((a, f) => a * f(stan, n, id, Z.SEKTORY[id]), 1), 0.02, 0.6) * 100) / 100;
+  Z.ryzykoWyprawy = (stan, n, id) => Math.round(ogr(E.wyprawa.wypadek * (Z.SEKTORY[id].ryzyko || 1) * (1 - ogr(perk(stan.narody[n], 'eksRyz'), 0, 0.7)) * X.ryzyko.reduce((a, f) => a * f(stan, n, id, Z.SEKTORY[id]), 1), 0.02, 0.6) * 100) / 100;
   Z.znakSektora = id => { const S = Z.SEKTORY[id], E0 = Z.ZNAKI.ekspansja; return E0[S.znak] || E0[S.bezludna ? 'bezludna' : S.o] || E0.wyspy; };
   Z.nazwaPoziomu = (id, poz) => (Z.SEKTORY[id].poziomy || Z.OBSZARY[Z.SEKTORY[id].o].poziomy || ['', 'stacja', 'baza', 'osada'])[poz];
 
@@ -226,7 +226,7 @@
     if (a.co === 'wyprawa' || a.co === 'placowka') {
       const b = Z.bladEkspansji(stan, n, id, a.co); if (b) return zle(b);
       const c = Z.cenaEkspansji(stan, n, id, a.co), t = Z.turyEkspansji(stan, n, id, a.co);
-      N.skarb = zaokr(N.skarb - c); ek(stan).wyp.push({ id: stan.nastepneId++, n, s: id, co: a.co, za: t });
+      N.skarb = zaokr(N.skarb - c); if (Z.zuzyjMaterialy) Z.zuzyjMaterialy(stan, n, id, a.co); ek(stan).wyp.push({ id: stan.nastepneId++, n, s: id, co: a.co, za: t });
       return { ok: true, tekst: `${S.nazwa}: ${a.co === 'wyprawa' ? 'wyprawa wyrusza, wróci' : `${Z.nazwaPoziomu(id, Z.poziomPlacowki(stan, n, id) + 1)} gotowa`} za ${tur(t)}.` };
     }
     if (a.co === 'desant') {

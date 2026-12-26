@@ -11,7 +11,7 @@
   const zle = blad => ({ ok: false, blad }), naz = (stan, n) => stan.narody[n].nazwa;
   const B = E.budowy = { wplywy: [0, 8, 16, 24], tama: { gospodarz: 0.3, dol: 0.4, relacje: 8, umowa: 12, relacjeU: 8, czesc: 0.85 } };
   const C = E.cyber = { siec: 0.1, atak: { koszt: 9, szansa: 0.6, wykrycie: 0.5, tury: 3, relacje: 15, przerwa: 3 } };
-  const O = E.odkrywca = { tury: 5, polowa: 0.5, satelita: 0.3, od: 30, min: { 2026: 3, 1936: 5 }, czesc: 0.5 };   // min = najmniejsza siła na pierwsze miejsce, ale nie więcej niż część liczby sektorów obszaru
+  const O = E.odkrywca = { tury: 5, obecny: 0.75, polowa: 0.4, satelita: 0.3, od: 30, min: { 2026: 3, 1936: 5 }, czesc: 0.5 };   // min = najmniejsza siła na pierwsze miejsce, ale nie więcej niż część liczby sektorów obszaru
 
   // ---- Budowy w mniejszych krajach: potrzebne wpływy u gospodarza ----------------------------------------------------------
   const kod = (stan, l) => (l || []).find(k => Z.scen(stan).narody[k]) || null;
@@ -78,9 +78,9 @@
   Z.minObszaru = (stan, o) => Math.round(Math.min(O.min[Z.epoka(stan)], Z.sektory(stan, o).length * O.czesc) * 10) / 10;
   Z.pierwszyWObszarze = (stan, o) => { const l = Z.silyObszaru(stan, o); return l.length && l[0].ile >= Z.minObszaru(stan, o) && (l.length < 2 || l[0].ile > l[1].ile) ? l[0].n : null; };   // remis = nikt
   Z.obecnyWObszarze = (stan, n, o) => Z.sektory(stan, o).some(id => Z.poziomPlacowki(stan, n, id) > 0 || (Z.SEKTORY[id].tylkoWyprawa && ((stan.narody[n].eks || {}).odk || {})[id])) || (o === 'kosmos' && Z.ileSatelitow(stan, n) > 0);
-  Z.DROGI.odkrywca = { nazwa: 'Odkrywca', ikona: '🧭', tury: O.tury, wagaAI: 0.9, wplywyAI: 0.8, opis: 'placówki w każdym obszarze ekspansji i pierwsze miejsce w połowie z nich', final: 'Na mapie nie ma już białych plam. Są tylko twoje flagi.',
-    stan: (stan, n) => { const l = stan.eks ? Z.obszary(stan) : [], cel = Math.max(1, l.length), p = Math.ceil(cel * O.polowa), jest = l.filter(o => Z.obecnyWObszarze(stan, n, o)).length, pr = l.filter(o => Z.pierwszyWObszarze(stan, o) === n).length;
-      return { ok: stan.runda >= O.od && jest >= cel && pr >= p, czesci: [{ opis: 'Obszary z placówką', jest, cel }, { opis: 'Pierwsze miejsce', jest: pr, cel: p }] }; } };
+  Z.DROGI.odkrywca = { nazwa: 'Odkrywca', ikona: '🧭', tury: O.tury, wagaAI: 0.9, wplywyAI: 0.8, opis: 'placówki w większości obszarów ekspansji i pierwsze miejsce w wielu z nich', final: 'Na mapie nie ma już białych plam. Są tylko twoje flagi.',
+    stan: (stan, n) => { const l = stan.eks ? Z.obszary(stan) : [], cel = Math.max(1, Math.ceil(l.length * O.obecny)), p = Math.max(1, Math.ceil(l.length * O.polowa)), jest = l.filter(o => Z.obecnyWObszarze(stan, n, o)).length, pr = l.filter(o => Z.pierwszyWObszarze(stan, o) === n).length;
+      return { ok: stan.runda >= O.od && jest >= cel && pr >= p, czesci: [{ opis: 'Obszary z placówką', jest: Math.min(jest, cel), cel }, { opis: 'Pierwsze miejsce', jest: pr, cel: p }] }; } };
 
   // ---- Komputer ----------------------------------------------------------------------------------------------------------------------
   { const zapal = Z.zapalKosmosu; Z.zapalKosmosu = (stan, n) => (Z.jestKosmos(stan) && Z.celKomputera(stan, n) === 'odkrywca' ? Math.max(3, zapal(stan, n)) : zapal(stan, n)); }
@@ -108,7 +108,7 @@
       let p = gospodarze.get(stan); if (!p || p.r !== stan.runda) gospodarze.set(stan, p = { r: stan.runda, m: {} }); if (p.m[n]) return p.m[n];
       const w = p.m[n] = new Map(), ob = Z.obszary(stan), dodaj = (k, prog) => { if (k && stan.narody[k] && stan.narody[k].zyje && Z.wplyw(stan, k, n) < prog + 4) w.set(k, 3); };
       if (ob.includes('grenlandia') && Z.grenlandia(stan)) dodaj(Z.grenlandia(stan), E.grenlandia.wplywy[Z.obecnyWObszarze(stan, n, 'grenlandia') ? 2 : 1]);
-      if (ob.includes('budowy') && !Z.obecnyWObszarze(stan, n, 'budowy')) { const l = Z.sektory(stan, 'budowy').filter(id => Z.placowkiSektora(stan, id).length < 2).map(id => Z.gospodarzSektora(stan, id)).filter(k => stan.narody[k] && stan.narody[k].zyje).sort((a, b) => Z.wplyw(stan, b, n) + 10 * A0.gust(stan, n, b) - Z.wplyw(stan, a, n) - 10 * A0.gust(stan, n, a)); dodaj(l[0], B.wplywy[1]); }
+      for (const q of ['budowy', 'dzungle', 'gory']) if (ob.includes(q) && !Z.obecnyWObszarze(stan, n, q)) { const l = Z.sektory(stan, q).filter(id => Z.placowkiSektora(stan, id).length < 2).map(id => Z.gospodarzSektora(stan, id)).filter(k => stan.narody[k] && stan.narody[k].zyje).sort((a, b) => Z.wplyw(stan, b, n) + 10 * A0.gust(stan, n, b) - Z.wplyw(stan, a, n) - 10 * A0.gust(stan, n, a)); dodaj(l[0], B.wplywy[1]); }
       return w;
     };
     A0.ocenyKraju.push((stan, n, k) => (stan.eks && Z.celKomputera(stan, n) === 'odkrywca' ? potrzebne(stan, n).get(k) || 0 : 0));

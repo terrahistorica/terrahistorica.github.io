@@ -27,17 +27,8 @@
    "kroki": [
     "w25-1-1"
    ],
-   "id": "m1"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "groves",
-   "tytul": "gen. Leslie Groves",
-   "szukaj": "Leslie Groves",
-   "kroki": [
-    "w25-1-1"
-   ],
-   "id": "m2"
+   "id": "m1",
+   "gotowe": "studio/kroniki/media/portret-oppenheimer.jpg"
   },
   {
    "rodzaj": "portret",
@@ -47,7 +38,8 @@
    "kroki": [
     "w25-1-2"
    ],
-   "id": "m3"
+   "id": "m3",
+   "gotowe": "studio/kroniki/media/portret-truman.jpg"
   },
   {
    "rodzaj": "portret",
@@ -57,21 +49,8 @@
    "kroki": [
     "w25-2-1"
    ],
-   "id": "m4"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "michal",
-   "tytul": "król Michał I",
-   "szukaj": "Michael I of Romania 1944",
-   "kroki": [
-    "w25-2-2a",
-    "w25-2-2b",
-    "w25-1-6a",
-    "w25-5-7",
-    "w25-4-10"
-   ],
-   "id": "m5"
+   "id": "m4",
+   "gotowe": "studio/kroniki/media/portret-stalin.jpg"
   },
   {
    "rodzaj": "portret",
@@ -81,7 +60,8 @@
    "kroki": [
     "w25-2-2a"
    ],
-   "id": "m6"
+   "id": "m6",
+   "gotowe": "studio/kroniki/media/portret-malinowski.jpg"
   },
   {
    "rodzaj": "portret",
@@ -91,7 +71,8 @@
    "kroki": [
     "w25-5-2"
    ],
-   "id": "m7"
+   "id": "m7",
+   "gotowe": "studio/kroniki/media/portret-puyi.jpg"
   },
   {
    "rodzaj": "portret",
@@ -100,19 +81,10 @@
    "szukaj": "Emperor Hirohito",
    "kroki": [
     "w25-4-1",
-    "w25-4-7"
+    "w25-4-9"
    ],
-   "id": "m8"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "suzuki",
-   "tytul": "premier Kantaro Suzuki",
-   "szukaj": "Kantaro Suzuki",
-   "kroki": [
-    "w25-4-1"
-   ],
-   "id": "m9"
+   "id": "m8",
+   "gotowe": "studio/kroniki/media/portret-hirohito.jpg"
   },
   {
    "rodzaj": "portret",
@@ -120,10 +92,10 @@
    "tytul": "gen. Douglas MacArthur",
    "szukaj": "Douglas MacArthur 1944",
    "kroki": [
-    "w25-4-5",
-    "w25-4-7"
+    "w25-4-5"
    ],
-   "id": "m10"
+   "id": "m10",
+   "gotowe": "studio/kroniki/media/portret-macarthur.jpg"
   },
   {
    "rodzaj": "portret",
@@ -133,7 +105,8 @@
    "kroki": [
     "w25-1-6"
    ],
-   "id": "m11"
+   "id": "m11",
+   "gotowe": "studio/kroniki/media/portret-shigemitsu.jpg"
   },
   {
    "rodzaj": "portret",
@@ -143,7 +116,8 @@
    "kroki": [
     "w25-3-1"
    ],
-   "id": "m12"
+   "id": "m12",
+   "gotowe": "studio/kroniki/media/portret-sukarno.jpg"
   },
   {
    "rodzaj": "portret",
@@ -153,17 +127,8 @@
    "kroki": [
     "w25-5-4"
    ],
-   "id": "m13"
-  },
-  {
-   "rodzaj": "portret",
-   "osoba": "czang",
-   "tytul": "Czang Kaj-szek",
-   "szukaj": "Chiang Kai-shek",
-   "kroki": [
-    "w25-5-4"
-   ],
-   "id": "m14"
+   "id": "m13",
+   "gotowe": "studio/kroniki/media/portret-mao.jpg"
   },
   {
    "rodzaj": "portret",
@@ -173,7 +138,8 @@
    "kroki": [
     "w25-3-3"
    ],
-   "id": "m15"
+   "id": "m15",
+   "gotowe": "studio/kroniki/media/portret-hochiminh.jpg"
   },
   {
    "rodzaj": "portret",
@@ -183,7 +149,8 @@
    "kroki": [
     "w25-3-5"
    ],
-   "id": "m16"
+   "id": "m16",
+   "gotowe": "studio/kroniki/media/portret-mountbatten.jpg"
   },
   {
    "rodzaj": "portret",
@@ -193,8 +160,17 @@
    "kroki": [
     "w25-4-6"
    ],
-   "id": "m17"
+   "id": "m17",
+   "gotowe": "studio/kroniki/media/portret-tojo.jpg"
   }
+ ],
+ "slownik": [
+  "kapitulacja, kapitulacji, kapitulację | złożenie broni przez pokonane państwo lub wojsko",
+  "pucz, zbuntowani oficerowie | próba przejęcia władzy siłą",
+  "rozejm, rozejmu | umowa o przerwaniu walk",
+  "marines | amerykańska piechota morska",
+  "flotylli | grupa mniejszych okrętów, tu na rzekach",
+  "kolonie | kraje, którymi rządzą inne, dalekie państwa"
  ],
  "wlasne": [
   {
@@ -347,7 +323,7 @@
    "data": "9–19 sierpnia 1945 r.",
    "pkt": [
     [
-     45.0,
+     45,
      118.5
     ],
     [
@@ -418,7 +394,7 @@
     ],
     [
      47.25,
-     132.0
+     132
     ],
     [
      46.8,
@@ -553,7 +529,7 @@
    "data": "18 sierpnia – 5 września 1945 r.",
    "pkt": [
     [
-     53.0,
+     53,
      158.7
     ],
     [
@@ -592,7 +568,7 @@
      152.9
     ],
     [
-     45.0,
+     45,
      147.8
     ]
    ],
@@ -742,7 +718,7 @@
      127.8
     ],
     [
-     31.0,
+     31,
      134.5
     ],
     [
@@ -769,11 +745,11 @@
    "pkt": [
     [
      32.5,
-     142.0
+     142
     ],
     [
      34.6,
-     140.0
+     140
     ],
     [
      35.3,
@@ -832,7 +808,7 @@
    "nr": "25.3.2",
    "nazwa": "Podział Korei na 38. równoleżniku",
    "data": "10/11 sierpnia – 9 września 1945 r.",
-   "lat": 38.0,
+   "lat": 38,
    "lng": 127.3,
    "symbol": "podzial",
    "kolor": "#ffd740",
@@ -1004,7 +980,7 @@
      127.8
     ],
     [
-     32.0,
+     32,
      124.3
     ],
     [
@@ -1094,7 +1070,7 @@
      127.8
     ],
     [
-     33.0,
+     33,
      123.5
     ],
     [
@@ -1185,7 +1161,7 @@
    "pkt": [
     [
      40.7,
-     121.0
+     121
     ],
     [
      37.5,
@@ -1218,11 +1194,11 @@
    "pkt": [
     [
      31.2,
-     122.0
+     122
     ],
     [
-     32.0,
-     126.0
+     32,
+     126
     ],
     [
      33.2,
@@ -1247,18 +1223,18 @@
    "pkt": [
     [
      1.3,
-     104.0
+     104
     ],
     [
-     12.0,
-     113.0
+     12,
+     113
     ],
     [
-     22.0,
-     124.0
+     22,
+     124
     ],
     [
-     33.0,
+     33,
      131.8
     ]
    ],
@@ -1283,8 +1259,8 @@
      151.8
     ],
     [
-     20.0,
-     146.0
+     20,
+     146
     ],
     [
      34.9,
@@ -1324,7 +1300,7 @@
      117.4
     ],
     [
-     52.0,
+     52,
      113.5
     ],
     [
@@ -1486,8 +1462,8 @@
   {
    "typ": "kamera",
    "srodek": [
-    36.0,
-    132.0
+    36,
+    132
    ],
    "zoom": 4.2,
    "lot": 0,
@@ -1877,10 +1853,10 @@
   {
    "typ": "kamera",
    "srodek": [
-    40.0,
-    -100.0
+    40,
+    -100
    ],
-   "zoom": 4.0,
+   "zoom": 4,
    "lot": 2.2
   },
   {
@@ -1890,7 +1866,16 @@
    "kamera": true,
    "zoom": 5.4,
    "kalendarz": "16 lipca 1945",
-   "wazna": true
+   "wazna": true,
+   "efekt": "wybuch",
+   "licznik": {
+    "do": 21,
+    "opis": "kiloton: taka była siła wybuchu"
+   },
+   "portret": "studio/kroniki/media/portret-oppenheimer.jpg",
+   "portretPodpis": "Robert Oppenheimer",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Oppenheimer_(cropped).jpg"
   },
   {
    "typ": "zdjecie",
@@ -1918,7 +1903,11 @@
    "kamera": true,
    "zoom": 4.4,
    "kalendarz": "26 lipca 1945",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-truman.jpg",
+   "portretPodpis": "prezydent Harry Truman",
+   "portretZrodlo": "Archiwum Narodowe USA · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:TRUMAN_58-766-06_(cropped).jpg"
   },
   {
    "typ": "zdjecie",
@@ -1955,7 +1944,8 @@
    "id": "w25-1-3",
    "tekst": "Jedna bomba niszczy miasto. Do końca roku umiera około 140 tysięcy ludzi.",
    "kalendarz": "6 sierpnia 1945",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "zalobna"
   },
   {
    "typ": "zdjecie",
@@ -1963,7 +1953,8 @@
    "tytul": "Chmura nad Hiroszimą",
    "podpis": "Zdjęcie z samolotu, 6 sierpnia 1945 r.",
    "zrodlo": "George R. Caron, USAAF · Wikimedia Commons, domena publiczna",
-   "link": "https://commons.wikimedia.org/wiki/File:Atomic_cloud_over_Hiroshima.jpg"
+   "link": "https://commons.wikimedia.org/wiki/File:Atomic_cloud_over_Hiroshima.jpg",
+   "muzyka": "glowna"
   },
   {
    "typ": "zdjecie",
@@ -2015,7 +2006,12 @@
    "kamera": true,
    "zoom": 3.8,
    "kalendarz": "8 sierpnia 1945",
-   "wazna": true
+   "wazna": true,
+   "efekt": "telegraf",
+   "portret": "studio/kroniki/media/portret-stalin.jpg",
+   "portretPodpis": "Józef Stalin",
+   "portretZrodlo": "zbiory Biblioteki F. D. Roosevelta · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:StalinCropped1943.jpg"
   },
   {
    "typ": "obiekt",
@@ -2024,7 +2020,8 @@
    "kamera": true,
    "zoom": 6.8,
    "kalendarz": "9 sierpnia 1945",
-   "wazna": true
+   "wazna": true,
+   "muzyka": false
   },
   {
    "typ": "zdjecie",
@@ -2032,7 +2029,8 @@
    "tytul": "Chmura nad Nagasaki",
    "podpis": "9 sierpnia 1945 r.",
    "zrodlo": "Charles Levy, USAAF · Wikimedia Commons, domena publiczna",
-   "link": "https://commons.wikimedia.org/wiki/File:Nagasakibomb.jpg"
+   "link": "https://commons.wikimedia.org/wiki/File:Nagasakibomb.jpg",
+   "muzyka": "glowna"
   },
   {
    "typ": "wyczysc",
@@ -2049,10 +2047,38 @@
    "muzyka": "bitwa"
   },
   {
+   "typ": "plansza",
+   "styl": "sily",
+   "tytul": "Trzy fronty przeciw jednej armii",
+   "podtytul": "9 sierpnia 1945 r.",
+   "kolumny": [
+    {
+     "nazwa": "ZSRR",
+     "flaga": "su",
+     "wiersze": [
+      "Całość wojsk | Aleksandr Wasilewski",
+      "Front Zabajkalski | Rodion Malinowski",
+      "1. Front Dalekowschodni | Kiriłł Mierieckow",
+      "2. Front Dalekowschodni | Maksim Purkajew"
+     ]
+    },
+    {
+     "nazwa": "Japonia",
+     "flaga": "jp",
+     "wiersze": [
+      "Armia Kwantuńska | Otozo Yamada",
+      "3. Armia Frontowa, zachód | Jun Ushiroku"
+     ]
+    }
+   ],
+   "zrodlo": "U.S. Army, Leavenworth Papers nr 7 (David Glantz)",
+   "kalendarz": false
+  },
+  {
    "typ": "kamera",
    "srodek": [
-    45.0,
-    124.0
+    45,
+    124
    ],
    "zoom": 5.2,
    "lot": 2.2
@@ -2062,13 +2088,25 @@
    "id": "w25-2-2",
    "tekst": "Armia Kwantuńska, kiedyś duma Japonii, rozpada się w dziesięć dni.",
    "kalendarz": "9 sierpnia 1945",
-   "wazna": true
+   "wazna": true,
+   "ostrzal": "artyleria",
+   "efekt": "czolgi",
+   "licznik": {
+    "do": 30000,
+    "przed": "ponad",
+    "opis": "zabitych japońskich cywilów"
+   }
   },
   {
    "typ": "obiekt",
    "id": "w25-2-2a",
    "tekst": "Czołgi przechodzą góry, które Japończycy uważali za nie do przebycia. Paliwo dowożą samoloty.",
-   "kalendarz": "9 sierpnia 1945"
+   "kalendarz": "9 sierpnia 1945",
+   "zeton": "czolg",
+   "portret": "studio/kroniki/media/portret-malinowski.jpg",
+   "portretPodpis": "Rodion Malinowski",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, CC BY 4.0",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Rodion_Malinovsky_1.jpg"
   },
   {
    "typ": "obiekt",
@@ -2083,22 +2121,56 @@
    "id": "w25-2-2b",
    "tekst": "Najcięższe walki toczą się o Mudanjiang. Japończycy rzucają się z minami pod czołgi.",
    "kamera": true,
-   "zoom": 6.0,
-   "kalendarz": "9 sierpnia 1945"
+   "zoom": 6,
+   "kalendarz": "9 sierpnia 1945",
+   "zeton": "czolg",
+   "daty": [
+    {
+     "data": "16 sierpnia 1945",
+     "miejsce": "Mudanjiang",
+     "gdzie": [
+      44.58,
+      129.6
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
    "id": "w25-2-2c",
    "tekst": "Trzecie uderzenie idzie rzeką, na okrętach flotylli.",
-   "kalendarz": "9 sierpnia 1945"
+   "kalendarz": "9 sierpnia 1945",
+   "zeton": "okret",
+   "daty": [
+    {
+     "data": "16 sierpnia 1945",
+     "miejsce": "Jiamusi",
+     "gdzie": [
+      46.8,
+      130.35
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
    "id": "w25-2-2d",
    "tekst": "Marynarze zajmują jeden po drugim porty Korei.",
    "kamera": true,
-   "zoom": 6.0,
-   "kalendarz": "9 sierpnia 1945"
+   "zoom": 6,
+   "kalendarz": "9 sierpnia 1945",
+   "zeton": "okret",
+   "odglosy": "morze",
+   "daty": [
+    {
+     "data": "13 sierpnia 1945",
+     "miejsce": "Chongjin",
+     "gdzie": [
+      41.78,
+      129.8
+     ]
+    }
+   ]
   },
   {
    "typ": "kamera",
@@ -2114,7 +2186,13 @@
    "id": "w25-2-3",
    "tekst": "ZSRR odbiera ziemię, którą Rosja straciła w wojnie z Japonią w 1905 roku.",
    "kamera": false,
-   "kalendarz": "11 sierpnia 1945"
+   "kalendarz": "11 sierpnia 1945",
+   "zeton": "czolg",
+   "licznik": {
+    "do": 18000,
+    "przed": "ponad",
+    "opis": "japońskich jeńców"
+   }
   },
   {
    "typ": "obiekt",
@@ -2127,7 +2205,7 @@
   {
    "typ": "kamera",
    "srodek": [
-    49.0,
+    49,
     153.25
    ],
    "zoom": 4.8,
@@ -2138,7 +2216,13 @@
    "id": "w25-2-4",
    "tekst": "Ostatnia bitwa tej wojny toczy się na małej wyspie, już po przemówieniu cesarza.",
    "kamera": false,
-   "kalendarz": "18 sierpnia 1945"
+   "kalendarz": "18 sierpnia 1945",
+   "zeton": "okret",
+   "odglosy": "morze",
+   "licznik": {
+    "do": 516,
+    "opis": "poległych żołnierzy radzieckich pierwszego dnia"
+   }
   },
   {
    "typ": "obiekt",
@@ -2155,7 +2239,11 @@
    "kamera": true,
    "zoom": 5.8,
    "kalendarz": "19 sierpnia 1945",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-puyi.jpg",
+   "portretPodpis": "cesarz Puyi",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:%E6%BA%A5%E4%BB%AA.jpg"
   },
   {
    "typ": "wyczysc",
@@ -2185,23 +2273,29 @@
    "id": "w25-4-1",
    "tekst": "Trzech ministrów chce pokoju, trzech walki. Cesarz mówi: trzeba znieść to, co nie do zniesienia.",
    "kalendarz": "9 sierpnia 1945",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-hirohito.jpg",
+   "portretPodpis": "cesarz Hirohito",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Hirohito_in_dress_uniform.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w25-4-2",
    "tekst": "Zbuntowani oficerowie szukają w pałacu płyty z nagraniem cesarza. Nie znajdują jej.",
    "kalendarz": "14 sierpnia 1945",
-   "wazna": true
+   "wazna": true,
+   "efekt": "karabin"
   },
   {
    "typ": "obiekt",
    "id": "w25-1-5",
    "tekst": "Japończycy pierwszy raz słyszą głos cesarza. Słowo „kapitulacja” w ogóle nie pada.",
    "kamera": true,
-   "zoom": 5.0,
+   "zoom": 5,
    "kalendarz": "15 sierpnia 1945",
-   "wazna": true
+   "wazna": true,
+   "efekt": "telegraf"
   },
   {
    "typ": "zdjecie",
@@ -2242,14 +2336,18 @@
    "typ": "obiekt",
    "id": "w25-4-3",
    "tekst": "Pierwszy raz rządem kieruje książę z rodziny cesarza. Ma sprawić, że wojsko posłucha.",
-   "kalendarz": "17 sierpnia 1945"
+   "kalendarz": "17 sierpnia 1945",
+   "portret": "studio/kroniki/media/portret-higashikuni.jpg",
+   "portretPodpis": "książę Naruhiko Higashikuni",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:HIGASHIKUNI_Naruhiko.jpg"
   },
   {
    "typ": "obiekt",
    "id": "w25-4-4",
    "tekst": "Japońscy wysłannicy lecą białymi samolotami po instrukcje, jak oddać kraj.",
    "kamera": true,
-   "zoom": 5.0,
+   "zoom": 5,
    "kalendarz": "19 sierpnia 1945"
   },
   {
@@ -2274,7 +2372,13 @@
    "id": "w25-1-6a",
    "tekst": "Amerykanie lądują w Japonii. Nie pada ani jeden strzał.",
    "kamera": false,
-   "kalendarz": "27 sierpnia 1945"
+   "kalendarz": "27 sierpnia 1945",
+   "zeton": "okret",
+   "odglosy": "morze",
+   "licznik": {
+    "do": 739,
+    "opis": "jeńców uwolnionych pierwszej nocy"
+   }
   },
   {
    "typ": "obiekt",
@@ -2291,14 +2395,32 @@
    "kamera": true,
    "zoom": 6.4,
    "kalendarz": "30 sierpnia 1945",
-   "wazna": true
+   "wazna": true,
+   "efekt": "samoloty",
+   "portret": "studio/kroniki/media/portret-macarthur.jpg",
+   "portretPodpis": "gen. Douglas MacArthur",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:MacArthur_Manila_(cropped2).jpg"
   },
   {
    "typ": "obiekt",
    "id": "w25-1-6",
    "tekst": "Po sześciu latach i jednym dniu kończy się druga wojna światowa.",
    "kalendarz": "2 września 1945",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "morze",
+   "portret": "studio/kroniki/media/portret-shigemitsu.jpg",
+   "portretPodpis": "minister Mamoru Shigemitsu",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Shigemitsu_Mamoru.jpg"
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/missouri-1945.jpg",
+   "tytul": "Podpis na „Missouri”",
+   "podpis": "Minister Shigemitsu podpisuje kapitulację Japonii, 2 września 1945 r.",
+   "zrodlo": "Stephen Korpanty, armia USA · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Mamoru_Shigemitsu_signs_the_Instrument_of_Surrender,_officially_ending_the_Second_World_War.jpg"
   },
   {
    "typ": "zdjecie",
@@ -2339,8 +2461,8 @@
   {
    "typ": "kamera",
    "srodek": [
-    22.0,
-    112.0
+    22,
+    112
    ],
    "zoom": 4.4,
    "lot": 2.2,
@@ -2572,7 +2694,7 @@
    "id": "w25-3-2",
    "tekst": "Dwaj amerykańscy oficerowie rysują linię na mapie w pół godziny. Korea jest podzielona do dziś.",
    "kamera": true,
-   "zoom": 6.0,
+   "zoom": 6,
    "kalendarz": "10 sierpnia 1945",
    "wazna": true
   },
@@ -2581,7 +2703,7 @@
    "id": "w25-5-1",
    "tekst": "Chiny dostają obietnicę pomocy, ale muszą uznać niepodległość Mongolii.",
    "kamera": true,
-   "zoom": 4.0,
+   "zoom": 4,
    "kalendarz": "14 sierpnia 1945"
   },
   {
@@ -2591,7 +2713,12 @@
    "kamera": true,
    "zoom": 5.4,
    "kalendarz": "17 sierpnia 1945",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum",
+   "portret": "studio/kroniki/media/portret-sukarno.jpg",
+   "portretPodpis": "Sukarno",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Presiden_Sukarno.jpg"
   },
   {
    "typ": "kamera",
@@ -2607,7 +2734,8 @@
    "id": "w25-5-5",
    "tekst": "Prawie 200 tysięcy chińskich żołnierzy wchodzi rozbroić Japończyków. Zjadają, co znajdą.",
    "kamera": false,
-   "kalendarz": "28 sierpnia 1945"
+   "kalendarz": "28 sierpnia 1945",
+   "zeton": "helm"
   },
   {
    "typ": "obiekt",
@@ -2624,7 +2752,11 @@
    "kamera": true,
    "zoom": 5.4,
    "kalendarz": "28 sierpnia 1945",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-mao.jpg",
+   "portretPodpis": "Mao Zedong",
+   "portretZrodlo": "Chen Zhengqing · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Mao_Tse_Tung.jpg"
   },
   {
    "typ": "obiekt",
@@ -2633,7 +2765,12 @@
    "kamera": true,
    "zoom": 5.6,
    "kalendarz": "2 września 1945",
-   "wazna": true
+   "wazna": true,
+   "odglosy": "tlum",
+   "portret": "studio/kroniki/media/portret-hochiminh.jpg",
+   "portretPodpis": "Ho Chi Minh",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_1946.jpg"
   },
   {
    "typ": "obiekt",
@@ -2641,7 +2778,9 @@
    "tekst": "Amerykanie przychodzą na południe Korei i zostawiają na razie japońskich urzędników.",
    "kamera": true,
    "zoom": 5.4,
-   "kalendarz": "8 września 1945"
+   "kalendarz": "8 września 1945",
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -2659,7 +2798,11 @@
    "kamera": true,
    "zoom": 5.8,
    "kalendarz": "12 września 1945",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-mountbatten.jpg",
+   "portretPodpis": "adm. Louis Mountbatten",
+   "portretZrodlo": "fotograf armii brytyjskiej · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:SE_000014_Mountbatten_as_SACSEA_during_Arakan_tour.jpg"
   },
   {
    "typ": "obiekt",
@@ -2675,7 +2818,19 @@
    "tekst": "Marines rozbrajają Japończyków i pilnują, żeby miast nie zajęli komuniści.",
    "kamera": true,
    "zoom": 5.4,
-   "kalendarz": "30 września 1945"
+   "kalendarz": "30 września 1945",
+   "zeton": "okret",
+   "odglosy": "morze",
+   "daty": [
+    {
+     "data": "6 października 1945",
+     "miejsce": "Tiencin",
+     "gdzie": [
+      39.1,
+      117.2
+     ]
+    }
+   ]
   },
   {
    "typ": "obiekt",
@@ -2691,7 +2846,11 @@
    "tekst": "Generał Marshall doprowadza do rozejmu. Utrzyma się tylko kilka miesięcy.",
    "kamera": true,
    "zoom": 5.2,
-   "kalendarz": "20 grudnia 1945"
+   "kalendarz": "20 grudnia 1945",
+   "portret": "studio/kroniki/media/portret-marshall.jpg",
+   "portretPodpis": "gen. George Marshall",
+   "portretZrodlo": "NASA on The Commons · Wikimedia Commons, bez ograniczeń praw autorskich",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:General_George_C._Marshall_(4616939916).jpg"
   },
   {
    "typ": "obiekt",
@@ -2700,7 +2859,8 @@
    "kamera": true,
    "zoom": 5.4,
    "kalendarz": "12 marca 1946",
-   "wazna": true
+   "wazna": true,
+   "efekt": "pociag"
   },
   {
    "typ": "wyczysc",
@@ -2719,8 +2879,8 @@
   {
    "typ": "kamera",
    "srodek": [
-    35.0,
-    133.0
+    35,
+    133
    ],
    "zoom": 4.6,
    "lot": 2.2
@@ -2730,7 +2890,9 @@
    "id": "w25-4-10",
    "tekst": "6,6 miliona Japończyków wraca statkami do kraju, który leży w gruzach.",
    "kalendarz": "1 września 1945",
-   "wazna": true
+   "wazna": true,
+   "zeton": "okret",
+   "odglosy": "morze"
   },
   {
    "typ": "obiekt",
@@ -2771,7 +2933,10 @@
    "tekst": "Około 600 tysięcy jeńców jedzie do obozów w ZSRR. Co dziesiąty nie wróci.",
    "kamera": false,
    "kalendarz": "1 września 1945",
-   "wazna": true
+   "wazna": true,
+   "zeton": "walizka",
+   "efekt": "pociag",
+   "muzyka": "zalobna"
   },
   {
    "typ": "obiekt",
@@ -2786,9 +2951,14 @@
    "id": "w25-4-6",
    "tekst": "Na widok żołnierzy Tojo strzela do siebie. Amerykańscy lekarze ratują go dla sądu.",
    "kamera": true,
-   "zoom": 6.0,
+   "zoom": 6,
    "kalendarz": "11 września 1945",
-   "wazna": true
+   "wazna": true,
+   "muzyka": "epicka",
+   "portret": "studio/kroniki/media/portret-tojo.jpg",
+   "portretPodpis": "Hideki Tojo",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Hideki_Tojo.jpg"
   },
   {
    "typ": "obiekt",
@@ -2796,6 +2966,14 @@
    "tekst": "Wysoki generał bez marynarki i mały cesarz w fraku. To zdjęcie mówi Japończykom, kto teraz rządzi.",
    "kalendarz": "27 września 1945",
    "wazna": true
+  },
+  {
+   "typ": "zdjecie",
+   "plik": "studio/kroniki/media/macarthur-hirohito-1945.jpg",
+   "tytul": "MacArthur i Hirohito",
+   "podpis": "Pierwsze spotkanie, Tokio, 27 września 1945 r.",
+   "zrodlo": "Gaetano Faillace, armia USA · Wikimedia Commons, domena publiczna",
+   "link": "https://commons.wikimedia.org/wiki/File:Emperor_Hirohito_and_General_MacArthur.jpg"
   },
   {
    "typ": "obiekt",
@@ -2809,7 +2987,11 @@
    "id": "w25-4-9",
    "tekst": "Cesarz ogłasza, że nie jest bogiem. Na tronie zostaje jeszcze 43 lata.",
    "kalendarz": "1 stycznia 1946",
-   "wazna": true
+   "wazna": true,
+   "portret": "studio/kroniki/media/portret-hirohito.jpg",
+   "portretPodpis": "cesarz Hirohito",
+   "portretZrodlo": "autor nieznany · Wikimedia Commons, domena publiczna",
+   "portretLink": "https://commons.wikimedia.org/wiki/File:Hirohito_in_dress_uniform.jpg"
   },
   {
    "typ": "obiekt",
@@ -2825,9 +3007,95 @@
    "id": "w25-3-6",
    "tekst": "Przed sądem staje 28 przywódców. Siedmiu z nich zostanie powieszonych. Cesarza nikt nie oskarża.",
    "kamera": true,
-   "zoom": 6.0,
+   "zoom": 6,
    "kalendarz": "3 maja 1946",
    "wazna": true
+  },
+  {
+   "typ": "plansza",
+   "styl": "epilog",
+   "rozdzial": "Co było później",
+   "podtytul": "Co było później",
+   "tytul": "Pokój, zimna wojna i nowe państwa",
+   "punkty": [
+    "VIII 1947 | Niepodległość Indii i Pakistanu",
+    "XI 1948 | Sąd w Tokio ogłasza wyroki",
+    "1949 | W Chinach wygrywają komuniści Mao",
+    "VI 1950 | Zaczyna się wojna w Korei",
+    "1952 | Japonia odzyskuje pełną niepodległość"
+   ],
+   "tekst": "W 1945 r. powstała ONZ. Miała pilnować, żeby taka wojna nigdy się nie powtórzyła.",
+   "zrodlo": "wydarzenia z mapy historycznej, lata 1945–1952",
+   "kalendarz": false,
+   "muzyka": "wbudowana",
+   "odglosy": false,
+   "wazna": true
+  },
+  {
+   "typ": "quiz",
+   "tytul": "Sprawdź się",
+   "pytania": [
+    {
+     "pytanie": "Na które miasto spadła pierwsza bomba atomowa?",
+     "odpowiedzi": [
+      "Na Hiroszimę",
+      "Na Tokio",
+      "Na Kioto"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Do końca 1945 r. zmarło tam około 140 tysięcy ludzi."
+    },
+    {
+     "pytanie": "Kto uderzył na Mandżurię 9 sierpnia 1945 r.?",
+     "odpowiedzi": [
+      "Chiny",
+      "ZSRR",
+      "Australia"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Półtora miliona żołnierzy uderzyło z trzech stron."
+    },
+    {
+     "pytanie": "Jak Japończycy dowiedzieli się o kapitulacji?",
+     "odpowiedzi": [
+      "Z telewizji",
+      "Od sąsiadów",
+      "Cesarz przemówił w radiu"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Pierwszy raz usłyszeli jego głos. Słowo „kapitulacja” nie padło."
+    },
+    {
+     "pytanie": "Gdzie podpisano kapitulację Japonii 2 września 1945 r.?",
+     "odpowiedzi": [
+      "Na pancerniku „Missouri”",
+      "W pałacu cesarza",
+      "W Waszyngtonie"
+     ],
+     "poprawna": 0,
+     "wyjasnienie": "Wojna trwała sześć lat i jeden dzień."
+    },
+    {
+     "pytanie": "Jak podzielono Koreę?",
+     "odpowiedzi": [
+      "Rzeką",
+      "Wzdłuż 38. równoleżnika",
+      "Losowaniem"
+     ],
+     "poprawna": 1,
+     "wyjasnienie": "Linię narysowali na mapie dwaj amerykańscy oficerowie. Korea jest podzielona do dziś."
+    },
+    {
+     "pytanie": "Kto ogłosił niepodległość Wietnamu?",
+     "odpowiedzi": [
+      "Sukarno",
+      "Gandhi",
+      "Ho Chi Minh"
+     ],
+     "poprawna": 2,
+     "wyjasnienie": "Zrobił to 2 września 1945 r. w Hanoi."
+    }
+   ]
   },
   {
    "typ": "plansza",

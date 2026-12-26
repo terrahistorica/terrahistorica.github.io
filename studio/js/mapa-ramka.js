@@ -117,8 +117,8 @@ function przygotujStart() {
     // silnik liczy część adresów od adresu strony (location.href), a nie od <base> – podajemy mu pełne adresy plików mapy
     const pelny = v => (typeof v === 'string' && v && !/^[a-z][a-z0-9+.-]*:|^\/\//i.test(v)
       ? new URL(v, ADRES_MAPY).href.replace(/%7B/gi, '{').replace(/%7D/gi, '}') : v);
-    for (const k of ['dane', 'szlaki', 'organizacjePlik', 'panstwa', 'handel', 'warstwyObiektow', 'potencjal', 'obiekty', 'koloryPanstw']) {
-      if (k in c) c[k] = pelny(c[k]);
+    for (const k of ['dane', 'szlaki', 'organizacjePlik', 'panstwa', 'handel', 'warstwyObiektow', 'teczki', 'potencjal', 'obiekty', 'koloryPanstw']) {
+      if (k in c) c[k] = Array.isArray(c[k]) ? c[k].map(pelny) : pelny(c[k]);
     }
     c.menu = pelny(c.menu ?? '../index.html');
     if (c.lata?.plik) c.lata = { ...c.lata, plik: pelny(c.lata.plik) };

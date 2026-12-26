@@ -1,0 +1,305 @@
+{
+  "id": "my-lai-1968",
+  "tytul": "Mỹ Lai",
+  "podtytul": "Poranek, w którym amerykańscy żołnierze zabili setki mieszkańców wietnamskiej wsi",
+  "data": "16 marca 1968",
+  "miejsce": "Sơn Mỹ, prowincja Quảng Ngãi, Wietnam Południowy",
+  "minuty": 3,
+  "ostrzezenie": "Teczka opisuje zabijanie cywilów, w tym dzieci, oraz przemoc seksualną.",
+  "obraz": {
+    "plik": "wies.jpg",
+    "alt": "Pojazd opancerzony na polnej drodze, wokół żołnierze i mieszkańcy",
+    "podpis": "Droga z Sơn Mỹ do Mỹ Lai. Zdjęcie z akt śledztwa armii USA, nie z dnia zbrodni.{16}"
+  },
+  "wstep": [
+    "16 marca 1968 roku rano kompania amerykańskich żołnierzy wchodzi do wsi Mỹ Lai. Spodziewa się oddziału Wietkongu.{6}{7}{9} Zastaje kobiety, dzieci i starców.{5}{6}{7}{9}",
+    "Przed południem setki z nich nie żyją.{6}{9}{11} Przez ponad rok armia ukrywa prawdę.{6}{10}{11}{13}"
+  ],
+  "przebieg": {
+    "tytul": "Jedno przedpołudnie",
+    "plansze": [
+      {
+        "id": "wietnam",
+        "tytul": "Wietnam w 1968 roku",
+        "opis": "Mapa Wietnamu z zaznaczoną wsią Mỹ Lai w prowincji Quảng Ngãi",
+        "uwaga": "Granice z końca 1968 r.",
+        "obszar": [
+          103.5,
+          8.2,
+          110.9,
+          18.4
+        ],
+        "rok": 1968,
+        "kraj": 817,
+        "rzekiDo": 6,
+        "rzekiGlowne": [],
+        "trasy": [],
+        "punkty": [
+          {
+            "nazwa": "Mỹ Lai",
+            "lat": 15.18,
+            "lng": 108.87,
+            "podpis": "dol",
+            "cel": true
+          },
+          {
+            "nazwa": "Da Nang",
+            "lat": 16.06,
+            "lng": 108.21,
+            "podpis": "gora"
+          },
+          {
+            "nazwa": "Sajgon",
+            "lat": 10.78,
+            "lng": 106.7,
+            "podpis": "prawo"
+          }
+        ]
+      }
+    ],
+    "kroki": [
+      {
+        "kiedy": "Zima 1968",
+        "tytul": "Kompania, która traci ludzi",
+        "plansza": "wietnam",
+        "punkty": [
+          "Mỹ Lai"
+        ],
+        "tekst": [
+          "Kompania C przyjechała do Wietnamu kilka miesięcy wcześniej. Od min i pułapek straciła wielu ludzi, choć wroga prawie nie widziała.{4}{6}{7} Dwa dni przed akcją ginie lubiany sierżant.{6}{7}{13}"
+        ]
+      },
+      {
+        "kiedy": "15 marca",
+        "tytul": "Rozkaz",
+        "plansza": "wietnam",
+        "punkty": [
+          "Mỹ Lai"
+        ],
+        "tekst": [
+          "Kapitan Ernest Medina każe palić domy i zabijać zwierzęta.{4}{7}{9} Czy kazał też zabijać ludzi? Część żołnierzy zeznała, że tak. Medina zaprzeczał.{1}{2}{9}{13}"
+        ]
+      },
+      {
+        "kiedy": "16 marca, rano",
+        "tytul": "Nikt nie strzela",
+        "plansza": "wietnam",
+        "punkty": [
+          "Mỹ Lai"
+        ],
+        "tekst": [
+          "Po ostrzale artylerii śmigłowce wysadzają żołnierzy pod wsią. Oddziału Wietkongu tam nie ma.{6}{7}{9} Mimo to żołnierze zabijają ludzi i wrzucają granaty do domów i schronów.{6}{7}{9}",
+          "Gwałcą kobiety.{6}{7}{9}{10}"
+        ]
+      },
+      {
+        "kiedy": "16 marca, przed południem",
+        "tytul": "Rów",
+        "plansza": "wietnam",
+        "punkty": [
+          "Mỹ Lai"
+        ],
+        "tekst": [
+          "Dziesiątki mieszkańców zapędzono do rowu i zastrzelono.{6}{7}{9}{13} Rozkaz wydał porucznik William Calley. Strzelał też sam.{7}{9}{13}",
+          "Nie wszyscy posłuchali. Kilku żołnierzy odmówiło strzelania.{6}{13}{15}"
+        ]
+      },
+      {
+        "kiedy": "16 marca, nad wsią",
+        "tytul": "Pilot",
+        "plansza": "wietnam",
+        "punkty": [
+          "Mỹ Lai"
+        ],
+        "tekst": [
+          "Hugh Thompson widzi z góry stosy ciał. Ląduje między żołnierzami a grupą cywilów.{5}{7}{9} Swojej załodze każe strzelać do Amerykanów, jeśli zaatakują tych ludzi.{6}{7}{9}",
+          "Kilkunastu cywilów odlatuje w bezpieczne miejsce.{6}{7}{9}"
+        ]
+      },
+      {
+        "kiedy": "1968–1969",
+        "tytul": "Raport o zwycięstwie",
+        "plansza": "wietnam",
+        "punkty": [
+          "Mỹ Lai",
+          "Sajgon"
+        ],
+        "tekst": [
+          "Dowództwo ogłasza, że zabito 128 żołnierzy Wietkongu.{6}{12}{13} Broni zdobyto przy tym zaskakująco mało: trzy sztuki.{6}{12}{13}",
+          "Rok później weteran Ron Ridenhour opisuje masakrę w listach do polityków i wojskowych.{6}{8}{9}{10} W listopadzie 1969 roku nagłaśnia ją dziennikarz Seymour Hersh.{8}{9}{10}{11} Do gazet trafiają zdjęcia wojskowego fotografa Rona Haeberle’a.{7}{10}{15}"
+        ]
+      }
+    ]
+  },
+  "liczby": {
+    "tytul": "Ofiary",
+    "wstep": [
+      "Armia nie policzyła zabitych na miejscu. Podaje się dwie główne liczby.{4}{9}{11}"
+    ],
+    "poWykresie": [],
+    "tabela": {
+      "tytul": "Dwie liczby",
+      "naglowki": [
+        "Kto podaje",
+        "Zabici"
+      ],
+      "wiersze": [
+        [
+          "Armia USA",
+          "347{8}{9}{11}"
+        ],
+        [
+          "Strona wietnamska",
+          "504{6}{9}{11}"
+        ]
+      ],
+      "uwaga": "Większa liczba obejmuje też zabitych w sąsiednim przysiółku.{9}{11}{14}"
+    }
+  },
+  "ludzie": {
+    "tytul": "Ludzie",
+    "wstep": "",
+    "osoby": [
+      {
+        "imie": "William Calley",
+        "kto": "dowódca plutonu",
+        "tekst": "Skazany w 1971 roku za zabicie co najmniej 22 osób na dożywocie.{11}{13}{15} Prezydent Nixon przeniósł go do aresztu domowego, a karę skracano. W 1974 roku wyszedł na wolność.{8}{11}{13}{15}"
+      },
+      {
+        "imie": "Ernest Medina",
+        "kto": "dowódca kompanii",
+        "tekst": "Sąd wojskowy go uniewinnił.{8}{13}{14}{15}"
+      },
+      {
+        "imie": "Hugh Thompson",
+        "kto": "pilot śmigłowca",
+        "tekst": "Zgłosił zabijanie dowódcom. Po latach dostał Medal Żołnierza.{6}{8}{9}{13}"
+      },
+      {
+        "imie": "Ron Ridenhour",
+        "kto": "weteran",
+        "tekst": "Nie był w Mỹ Lai. O masakrze opowiedzieli mu koledzy, a on napisał o niej do Waszyngtonu.{6}{8}{10}"
+      }
+    ]
+  },
+  "dokument": {
+    "tytul": "„Zobaczyliśmy ciała”",
+    "opis": "Hugh Thompson o tym, co widział z powietrza. Wystąpienie publiczne zapisane przez Digital History, tłumaczenie na potrzeby teczki.{5}",
+    "fragmenty": [
+      "Gdziekolwiek spojrzeliśmy, widzieliśmy ciała. To były niemowlęta, dwu-, trzy-, cztero- i pięciolatki, kobiety, bardzo starzy mężczyźni i nikogo w wieku poborowym."
+    ]
+  },
+  "ocena": {
+    "tytul": "Co wiemy na pewno, a co jest sporne",
+    "pewne": [
+      "Zabici byli cywilami i nie stawiali oporu.{5}{6}{7}{9}",
+      "Zbrodnię zatajono, a ujawniły ją dopiero listy weterana i prasa.{6}{10}{11}",
+      "Za zabijanie skazano tylko jednego człowieka.{11}{13}{15}"
+    ],
+    "sporne": [
+      {
+        "pytanie": "Kto wydał rozkaz zabijania cywilów?",
+        "odpowiedz": "Calley mówił, że wykonywał rozkazy. Medina temu zaprzeczył, a świadkowie zeznawali różnie.{2}{13}{14}"
+      },
+      {
+        "pytanie": "Dlaczego żołnierze to zrobili?",
+        "odpowiedz": "Źródła wymieniają gniew po stracie kolegów, złe rozpoznanie i rozkazy zachęcające do agresji.{7}{9}{11} Żadna z tych przyczyn nie tłumaczy strzelania do dzieci. Byli tam też żołnierze, którzy odmówili."
+      }
+    ]
+  },
+  "dzis": {
+    "tytul": "Dziś",
+    "tekst": [
+      "W miejscu masakry jest muzeum i tablica z nazwiskami 504 osób.{3}{9}{13} Calley publicznie przeprosił w 2009 roku. Zmarł w 2024.{11}{13}{14}"
+    ]
+  },
+  "mapa": {
+    "adres": "../mapa-historyczna/index.html?rok=1968&widok=15.18,108.87,6&obiekt=teczka-my-lai-1968",
+    "tekst": "Pokaż na mapie"
+  },
+  "zrodla": {
+    "wstep": "Teczka korzysta z podsumowania śledztwa generała Peersa, z relacji pilota, z opracowań historycznych i z prasy. Zdjęcia zabitych opisano słowami.",
+    "lista": [
+      {
+        "opis": "„The Untold Story of My Lai”, „The Nation”.",
+        "link": "https://www.thenation.com/article/archive/the-untold-story-of-my-lai-how-and-why-the-official-investigation-covered-up-general-westmorelands-responsibility/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„War Criminal or Scapegoat: William Calley and the Enduring Memory of the My Lai Massacre”, Military.com.",
+        "link": "https://military.com/history/war-criminal-or-scapegoat-william-calley-and-enduring-memory-of-my-lai-massacre.html",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„50 Years On, My Lai Massacre Remains A Gaping Wound”, NPR, 2018.",
+        "link": "https://www.npr.org/2018/03/16/594364462/my-lai-massacre-of-1968-continues-to-resonate-in-america",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Podsumowanie raportu Peersa, Digital History, University of Houston.",
+        "link": "https://www.digitalhistory.uh.edu/active_learning/explorations/vietnam/peers_report.cfm",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Wystąpienie Hugh Thompsona, Digital History, University of Houston.",
+        "link": "https://www.digitalhistory.uh.edu/active_learning/explorations/vietnam/h_thompson.cfm",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„My Lai Massacre”, Digital History, University of Houston.",
+        "link": "https://www.digitalhistory.uh.edu/active_learning/explorations/vietnam/vietnam_mylai.cfm",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Charlie Company and the Massacre”, PBS American Experience.",
+        "link": "https://www.pbs.org/wgbh/americanexperience/features/my-lai-charlie-company-and-massacre",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Meet the Participants”, PBS American Experience.",
+        "link": "https://www.pbs.org/wgbh/americanexperience/features/my-lai-selected-men-involved-my-lai",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„American Massacre of Vietnamese Civilians at My Lai Is Revealed”, EBSCO Research Starters.",
+        "link": "https://www.ebsco.com/research-starters/history/american-massacre-vietnamese-civilians-my-lai-revealed",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Calley Is Court-Martialed for My Lai Massacre”, EBSCO Research Starters.",
+        "link": "https://www.ebsco.com/research-starters/history/calley-court-martialed-my-lai-massacre",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„William Calley Jr. and the My Lai Massacre”, New Georgia Encyclopedia.",
+        "link": "https://www.georgiaencyclopedia.org/articles/history-archaeology/william-calley-jr-and-my-lai-massacre",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Rights Breached, Responsibilities Neglected”, praca z fragmentami raportu Peersa, National History Day.",
+        "link": "https://site.nhd.org/40399153/Army_Cover_Up",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„William Calley, convicted in My Lai massacre, dies”, „Los Angeles Times” za AOL, 2024.",
+        "link": "https://www.aol.com/news/william-calley-convicted-lai-massacre-164923005.html",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„William Calley, who led My Lai massacre in Vietnam, has died”, NPR, 2024.",
+        "link": "https://www.npr.org/2024/07/30/g-s1-14339/william-calley-lai-massacre-vietnam-death-obituary",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„William Calley Court-Martial: 1970”, Encyclopedia.com.",
+        "link": "https://www.encyclopedia.com/law/law-magazines/william-calley-court-martial-1970",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Raport Peersa, tom III, zdjęcia, Wikimedia Commons, domena publiczna.",
+        "link": "https://commons.wikimedia.org/wiki/Category:Photographs_of_My_Lai_massacre",
+        "jezyk": ""
+      }
+    ]
+  }
+}

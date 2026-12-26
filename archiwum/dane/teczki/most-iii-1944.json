@@ -1,0 +1,689 @@
+{
+  "id": "most-iii-1944",
+  "tytul": "Most III",
+  "podtytul": "Samolot ugrzązł w błocie, a w środku były części tajnej rakiety Hitlera",
+  "data": "25–26 lipca 1944",
+  "miejsce": "Wał-Ruda koło Tarnowa",
+  "minuty": 8,
+  "obraz": {
+    "plik": "v2.jpg",
+    "alt": "Rakieta V-2 podczas startu",
+    "podpis": "Niemiecka próba rakiety V-2 w Peenemünde, lato 1943 r. To nie jest rakieta znaleziona nad Bugiem.{20}"
+  },
+  "wstep": [
+    "Noc z 25 na 26 lipca 1944 roku. Na łące koło Tarnowa ląduje aliancki samolot. Ma zabrać do Anglii części niemieckiej rakiety V-2.{10}{11}{12}{13}",
+    "Wszyscy już siedzą w środku, ale samolot nie rusza. Koła ugrzęzły w błocie.{10}{12}{13}{16} Półtora kilometra dalej stoi około stu Niemców.{10}{11}{12}"
+  ],
+  "przebieg": {
+    "tytul": "Od rakiety w bagnie do Londynu",
+    "plansze": [
+      {
+        "id": "europa",
+        "tytul": "Od Peenemünde do Londynu",
+        "opis": "Mapa Europy: Peenemünde, Blizna, Warszawa, Londyn i Antwerpia",
+        "uwaga": "Granice z końca 1944 r. Linia tylko łączy miejsca.",
+        "obszar": [
+          -4,
+          46.5,
+          26,
+          57
+        ],
+        "rok": 1944,
+        "kraj": 290,
+        "rzekiDo": 4,
+        "rzekiGlowne": [],
+        "trasy": [
+          {
+            "id": "przeniesienie",
+            "pogladowa": true,
+            "punkty": [
+              [
+                54.14,
+                13.79
+              ],
+              [
+                50.18,
+                21.6
+              ]
+            ]
+          }
+        ],
+        "punkty": [
+          {
+            "nazwa": "Peenemünde",
+            "lat": 54.14,
+            "lng": 13.79,
+            "podpis": "gora"
+          },
+          {
+            "nazwa": "Blizna",
+            "lat": 50.18,
+            "lng": 21.6,
+            "podpis": "dol"
+          },
+          {
+            "nazwa": "Warszawa",
+            "lat": 52.23,
+            "lng": 21.01,
+            "podpis": "gora"
+          },
+          {
+            "nazwa": "Londyn",
+            "lat": 51.5,
+            "lng": -0.12,
+            "podpis": "gora",
+            "cel": true
+          },
+          {
+            "nazwa": "Antwerpia",
+            "lat": 51.22,
+            "lng": 4.4,
+            "podpis": "prawo"
+          }
+        ]
+      },
+      {
+        "id": "polska",
+        "tytul": "Droga rakiety przez okupowaną Polskę",
+        "opis": "Mapa Polski z zaznaczonym poligonem w Bliźnie, wsią Klimczyce nad Bugiem, Warszawą i lądowiskiem Motyl",
+        "uwaga": "Trasy pokazano poglądowo.",
+        "obszar": [
+          17.5,
+          49.2,
+          25.2,
+          53.2
+        ],
+        "rok": 1944,
+        "kraj": 290,
+        "rzekiDo": 7,
+        "rzekiGlowne": [
+          "Vistula",
+          "Wisła",
+          "Bug",
+          "Dunajec"
+        ],
+        "trasy": [
+          {
+            "id": "proba",
+            "pogladowa": true,
+            "punkty": [
+              [
+                50.18,
+                21.6
+              ],
+              [
+                52.3,
+                22.75
+              ]
+            ]
+          },
+          {
+            "id": "doWarszawy",
+            "pogladowa": true,
+            "punkty": [
+              [
+                52.3,
+                22.75
+              ],
+              [
+                52.23,
+                21.01
+              ]
+            ]
+          },
+          {
+            "id": "doTarnowa",
+            "pogladowa": true,
+            "punkty": [
+              [
+                52.23,
+                21.01
+              ],
+              [
+                50.14,
+                20.8
+              ]
+            ]
+          }
+        ],
+        "punkty": [
+          {
+            "nazwa": "Poligon Blizna",
+            "lat": 50.18,
+            "lng": 21.6,
+            "podpis": "prawo"
+          },
+          {
+            "nazwa": "Klimczyce",
+            "lat": 52.3,
+            "lng": 22.75,
+            "podpis": "prawo"
+          },
+          {
+            "nazwa": "Warszawa",
+            "lat": 52.23,
+            "lng": 21.01,
+            "podpis": "lewo"
+          },
+          {
+            "nazwa": "Lądowisko „Motyl”",
+            "lat": 50.14,
+            "lng": 20.8,
+            "podpis": "dol",
+            "cel": true
+          }
+        ]
+      },
+      {
+        "id": "mosty",
+        "tytul": "Pięć planowanych mostów",
+        "opis": "Lista pięciu operacji: trzy udane w 1944 roku i dwie odwołane",
+        "uwaga": "Według serwisów Dlapilota.pl i dzieje.pl.{10}{12}",
+        "schemat": [
+          {
+            "nazwa": "Most I",
+            "opis": "kwiecień 1944, pod Bełżycami"
+          },
+          {
+            "nazwa": "Most II",
+            "opis": "29 maja 1944"
+          },
+          {
+            "nazwa": "Most III",
+            "opis": "26 lipca 1944, części V-2",
+            "cel": true
+          },
+          {
+            "nazwa": "Most IV",
+            "opis": "odwołany przez pogodę"
+          },
+          {
+            "nazwa": "Most V",
+            "opis": "odwołany w styczniu 1945"
+          }
+        ]
+      },
+      {
+        "id": "lot",
+        "tytul": "Lot z Brindisi",
+        "opis": "Mapa Europy z trasą lotu z Brindisi we Włoszech na lądowisko koło Tarnowa",
+        "uwaga": "Linia prosta, a nie dokładna trasa lotu.",
+        "obszar": [
+          8,
+          39,
+          27,
+          53
+        ],
+        "rok": 1944,
+        "kraj": 325,
+        "rzekiDo": 4,
+        "rzekiGlowne": [],
+        "trasy": [
+          {
+            "id": "tam",
+            "pogladowa": true,
+            "punkty": [
+              [
+                40.66,
+                17.95
+              ],
+              [
+                50.14,
+                20.8
+              ]
+            ]
+          }
+        ],
+        "punkty": [
+          {
+            "nazwa": "Brindisi",
+            "lat": 40.66,
+            "lng": 17.95,
+            "podpis": "dol"
+          },
+          {
+            "nazwa": "Lądowisko „Motyl”",
+            "lat": 50.14,
+            "lng": 20.8,
+            "podpis": "gora",
+            "cel": true
+          }
+        ]
+      }
+    ],
+    "kroki": [
+      {
+        "kiedy": "1937–1943",
+        "tytul": "Rakieta A-4",
+        "plansza": "europa",
+        "trasy": [
+          "przeniesienie"
+        ],
+        "punkty": [
+          "Peenemünde",
+          "Blizna"
+        ],
+        "tekst": [
+          "W Peenemünde nad Bałtykiem zespół Wernhera von Brauna buduje rakietę A-4, znaną później jako V-2. Ośrodek działa od 1937 roku, podaje dzieje.pl.{12} „Encyklopedia broni” nazywa ją pierwszą rakietą balistyczną użytą w walce. Napędzają ją alkohol i ciekły tlen. Na starcie waży prawie 13 ton, a jej głowica tonę.{17}",
+          "Niemcy zaczynają przegrywać wojnę. Propaganda Goebbelsa obiecuje, że jej los odwróci „cudowna broń”, pisze Zdzisław Stąpor w książce „Berlin 1945”.{19}",
+          "W sierpniu 1943 roku alianci bombardują Peenemünde.{10}{12}{18} Niemcy przenoszą próby na poligon w Bliźnie koło Dębicy.{11}{12}{16}"
+        ]
+      },
+      {
+        "kiedy": "Od listopada 1943",
+        "tytul": "Cel: Podlasie",
+        "plansza": "polska",
+        "trasy": [
+          "proba"
+        ],
+        "punkty": [
+          "Poligon Blizna"
+        ],
+        "tekst": [
+          "Pierwsza V-2 startuje z Blizny 5 listopada 1943 roku, podaje dzieje.pl.{12}",
+          "Niemcy celują w małe wioski na Podlasiu, pisze Nasz Tarnów. Rakiety najczęściej wybuchają w powietrzu albo spadają w bagna, lasy i rzeki.{16} Bywa, że wybuchają już na starcie. Dlatego obsługa siedzi w opancerzonym wozie, podaje „Encyklopedia uzbrojenia”.{18}"
+        ]
+      },
+      {
+        "kiedy": "Kwiecień – maj 1944",
+        "tytul": "Dwa pierwsze mosty",
+        "plansza": "mosty",
+        "tekst": [
+          "Alianckie samoloty już dwa razy lądowały potajemnie w okupowanej Polsce. AK nazywa te operacje „Mostami”, Brytyjczycy „Wildhorn”.{1}{12}{14} Pierwszy samolot siada w kwietniu pod Bełżycami. Strona Poland in Exile pisze, że AK broniła potem okolicy przez czterdzieści godzin i straciła 42 żołnierzy.{12}{14} Tym samolotem, podaje dzieje.pl, przyleciało 60 tysięcy dolarów, a odleciały pierwsze polskie materiały o V-1 i V-2.{12}",
+          "Drugi ląduje 29 maja. Przywozi do kraju generała Tadeusza Kossakowskiego, a zabiera szefa wywiadu lotniczego AK Romana Rudkowskiego, podaje Poland in Exile.{12}{14}"
+        ]
+      },
+      {
+        "kiedy": "20 maja 1944",
+        "tytul": "Rakieta, która nie wybuchła",
+        "plansza": "polska",
+        "trasy": [
+          "proba"
+        ],
+        "punkty": [
+          "Poligon Blizna",
+          "Klimczyce"
+        ],
+        "tekst": [
+          "Jedna z rakiet spada w bagna nad Bugiem koło Sarnak i nie wybucha. Armia Krajowa ukrywa ją przed Niemcami.{12}{15}{16}",
+          "Najpierw przykrywają ją trzciny, a potem jedzie na wozie, pod ziemniakami. Tak opisuje to dom aukcyjny Spink, który sprzedawał odznaczenia jednego z lotników.{15}"
+        ]
+      },
+      {
+        "kiedy": "Czerwiec – lipiec 1944",
+        "tytul": "Rozebrać i zrozumieć",
+        "plansza": "polska",
+        "trasy": [
+          "doWarszawy"
+        ],
+        "punkty": [
+          "Klimczyce",
+          "Warszawa"
+        ],
+        "tekst": [
+          "Rakieta trafia do stodoły, gdzie zostaje rozebrana. Naukowcy opisują jej części.{10}{14}{15}{16} Pracują nad tym między innymi Antoni Kocjan i Jerzy Chmielewski.{13}{14}{15}",
+          "Powstaje raport z rysunkami, zdjęciami i analizą chemiczną paliwa, pisze Poland in Exile.{14}",
+          "Kocjan nie doczeka końca tej sprawy. Trafia w ręce gestapo.{7}{8}{9}"
+        ]
+      },
+      {
+        "kiedy": "Lipiec 1944",
+        "tytul": "Deszcz i niemieckie samoloty",
+        "plansza": "polska",
+        "trasy": [
+          "doTarnowa"
+        ],
+        "punkty": [
+          "Warszawa",
+          "Lądowisko „Motyl”"
+        ],
+        "tekst": [
+          "Lądowisko „Motyl” leży na łąkach koło wsi Wał-Ruda.{10}{11}{13}{16} Od poligonu w Bliźnie dzieli je tylko trzydzieści kilometrów, pisze Nasz Tarnów.{16} Samolot ma przylecieć 15 lipca, podaje Dlapilota.pl.{10} Przez kilka dni leje i ziemia rozmięka.{10}{11}{12}",
+          "Drogami wycofują się niemieckie transporty, a ze wschodu zbliża się Armia Czerwona, opisuje dzieje.pl. Nad okolicą krążą niemieckie samoloty obserwacyjne.{12} Na samym lądowisku też zaczynają siadać niemieckie maszyny.{10}{11}{15} Odlatują dopiero 24 lipca wieczorem, na dobę przed operacją, podaje Dlapilota.pl.{10}",
+          "Niemiecki oddział z Wał-Rudy nie odchodzi. Dowódca osłony Władysław Kabat „Brzechwa” decyduje, że akcja się odbędzie, w razie potrzeby z użyciem siły. Tak opisuje to Dlapilota.pl.{10}"
+        ]
+      },
+      {
+        "kiedy": "25 lipca, wieczór",
+        "tytul": "Start z Włoch",
+        "plansza": "lot",
+        "trasy": [
+          "tam"
+        ],
+        "punkty": [
+          "Brindisi",
+          "Lądowisko „Motyl”"
+        ],
+        "tekst": [
+          "Dakota wylatuje z Brindisi. Pilotuje Nowozelandczyk Stanley Culliford, a w załodze jest Polak Kazimierz Szrajer.{10}{11}{12}{14} Nawigatorem jest J. Pemberton-Williams, a radiooperatorem J. Appleby, podaje Spink.{15}",
+          "Wiadomość z bazy zapowiada, że samolot będzie nad łąką o północy, pisze Dlapilota.pl.{10}",
+          "Do Polski leci czterech ludzi: Kazimierz Bilski, Leszek Starzyński, Bogusław Wolniak i kurier Jan Nowak-Jeziorański. Wymieniają ich Dlapilota.pl i dzieje.pl.{10}{12} Nowak spieszy się do Warszawy. Za kilka dni wybuchnie tam powstanie.{10}{12}{13}"
+        ]
+      },
+      {
+        "kiedy": "26 lipca, 0.23",
+        "tytul": "Drugie podejście",
+        "plansza": "lot",
+        "punkty": [
+          "Lądowisko „Motyl”"
+        ],
+        "tekst": [
+          "Za pierwszym razem Dakota leci za wysoko. Siada dopiero za drugim, podaje Spink.{15}",
+          "Załadunek trwa kilka minut.{4}{10}{11} Części rakiety leżą w dwóch stalowych butlach tlenowych, pisze Dlapilota.pl. Ważą około dwudziestu kilogramów, dodaje dzieje.pl.{10}{12}",
+          "Do środka wsiada pięciu ludzi: Jerzy Chmielewski z wywiadu AK, Tomasz Arciszewski, Józef Retinger, Tadeusz Chciuk i Czesław Miciński. Wymieniają ich dzieje.pl i Poland in Exile.{12}{14}"
+        ]
+      },
+      {
+        "kiedy": "26 lipca, po północy",
+        "tytul": "Trzy nieudane próby",
+        "plansza": "lot",
+        "punkty": [
+          "Lądowisko „Motyl”"
+        ],
+        "tekst": [
+          "Dakota próbuje ruszyć i nie może.{4}{11}{15} Załoga podejrzewa zablokowane hamulce. Przecina przewody, ale to nic nie daje, piszą Poland in Exile i Spink.{14}{15}",
+          "Zapada decyzja, żeby spalić maszynę.{1}{2}{11}{15} Radiooperator Appleby drze dokumenty i układa je tak, żeby szybko podłożyć ogień, opisuje Spink.{15}",
+          "Ostatni pomysł ma porucznik Zdzisław Baszak „Pirat”, podaje Dlapilota.pl.{10} Ludzie z AK podkładają pod koła deski z wozów. Dakota odrywa się od ziemi.{10}{12}{13}"
+        ]
+      },
+      {
+        "kiedy": "26 lipca, świt",
+        "tytul": "Lądowanie bez hamulców",
+        "plansza": "lot",
+        "trasy": [
+          "tam"
+        ],
+        "punkty": [
+          "Brindisi"
+        ],
+        "tekst": [
+          "Samolot mija granicę Jugosławii jeszcze przed świtem. Pod Brindisi siada bez hamulców, na pasie, który dopiero budują. Tak podaje Spink.{15} Jest 5.43. Cała wyprawa trwała ponad dziesięć godzin, liczy Dlapilota.pl.{10}"
+        ]
+      },
+      {
+        "kiedy": "28 lipca 1944",
+        "tytul": "Londyn",
+        "plansza": "europa",
+        "punkty": [
+          "Londyn",
+          "Warszawa"
+        ],
+        "tekst": [
+          "Części rakiety i dokumenty docierają do Anglii.{10}{12}{13}{14}{15} Razem z nimi jedzie ponad osiemdziesiąt zdjęć, podaje Poland in Exile.{14}",
+          "Politycy lecą inną drogą. Retinger, Arciszewski i Chciuk najpierw zatrzymują się w Rabacie, żeby spotkać się z premierem Stanisławem Mikołajczykiem, pisze ta sama strona.{14}",
+          "Nowak-Jeziorański już 29 lipca zdaje w Warszawie raport i przestrzega przed powstaniem, podaje dzieje.pl.{12}"
+        ]
+      },
+      {
+        "kiedy": "Wrzesień 1944",
+        "tytul": "Rakiety spadają na miasta",
+        "plansza": "europa",
+        "punkty": [
+          "Londyn",
+          "Antwerpia"
+        ],
+        "tekst": [
+          "We wrześniu pierwsza V-2 spada na Londyn.{5}{6}{14} „Encyklopedia broni” podaje, że Niemcy odpalili ponad cztery tysiące takich rakiet, głównie na Londyn i Antwerpię.{17}",
+          "V-2 w locie nie da się zatrzymać. Dlatego lotnicy atakują wyrzutnie. W Wigilię 1944 roku 33 Spitfire’y lecą nad Holandię, podaje „Encyklopedia uzbrojenia”.{12}{18}"
+        ]
+      },
+      {
+        "kiedy": "Grudzień 1944 – styczeń 1945",
+        "tytul": "Mosty, których nie było",
+        "plansza": "mosty",
+        "tekst": [
+          "AK szykuje jeszcze dwa lądowania. Przeszkadza pogoda, a w styczniu 1945 roku rusza radziecka ofensywa. Most III jest ostatnim, który się udał.{10}{12}{14}"
+        ]
+      }
+    ]
+  },
+  "ludzie": {
+    "tytul": "Ludzie",
+    "wstep": "",
+    "osoby": [
+      {
+        "imie": "Jerzy Chmielewski „Rafał”",
+        "kto": "kapitan, wywiad AK",
+        "tekst": "Leciał razem z częściami rakiety, żeby objaśnić je Anglikom.{10}{12}{14}"
+      },
+      {
+        "imie": "Antoni Kocjan „Korona”",
+        "kto": "konstruktor szybowców",
+        "tekst": "Badał rakietę dla wywiadu AK.{13}{14}{15} Przed końcem operacji aresztowało go gestapo. Rozstrzelano go w sierpniu 1944 roku.{7}{8}{9}"
+      },
+      {
+        "imie": "Stanley Culliford",
+        "kto": "pilot Dakoty",
+        "tekst": "Nowozelandczyk z 267. Dywizjonu RAF, podają Dlapilota.pl i Poland in Exile.{10}{14} Dowódca, cytowany przez Spink, nazwał jego lot jednym z najbardziej niezwykłych i epickich w tej wojnie.{15}"
+      },
+      {
+        "imie": "Kazimierz Szrajer",
+        "kto": "drugi pilot Dakoty",
+        "tekst": "Polak w brytyjskiej załodze. Podczas tego lotu był też tłumaczem, podaje Spink.{15}"
+      },
+      {
+        "imie": "Władysław Kabat „Brzechwa”",
+        "kto": "podpułkownik AK, dowódca osłony",
+        "tekst": "Według Dlapilota.pl to on zdecydował, że samolot można przyjąć mimo Niemców w sąsiedztwie. Zostawił relację z tamtej nocy.{10}"
+      },
+      {
+        "imie": "Zdzisław Baszak „Pirat”",
+        "kto": "porucznik AK, dowodził na lądowisku",
+        "tekst": "To jemu Dlapilota.pl przypisuje pomysł z deskami. Jego wspomnienia są jednym z głównych źródeł wiedzy o tej nocy.{10}{11}"
+      },
+      {
+        "imie": "Jan Nowak-Jeziorański",
+        "kto": "kurier, przyleciał do Polski",
+        "tekst": "Dzieje.pl nazywa go ostatnim emisariuszem, który dotarł do Warszawy przed powstaniem.{12}"
+      },
+      {
+        "imie": "Tomasz Arciszewski",
+        "kto": "polityk, pasażer do Londynu",
+        "tekst": "Został później premierem polskiego rządu na emigracji.{10}{11}{12}"
+      },
+      {
+        "imie": "Józef Retinger",
+        "kto": "polityk, pasażer do Londynu",
+        "tekst": "Do Polski zrzucono go w kwietniu 1944 roku. Próbowano go otruć i wracał częściowo sparaliżowany, pisze dzieje.pl. W Londynie spotkał się z ministrem Anthonym Edenem.{12} Poland in Exile twierdzi, że jego powrót uważano za prawie tak ważny jak sekrety V-2. Zmarł w Londynie w 1960 roku.{14}"
+      },
+      {
+        "imie": "J. Appleby",
+        "kto": "radiooperator Dakoty",
+        "tekst": "Dostał brytyjski medal lotniczy i polski Krzyż Walecznych. Takich krzyży przyznano Brytyjczykom tylko 189. Oba odznaczenia sprzedał po latach dom aukcyjny Spink, którego opis jest jednym ze źródeł tej teczki.{15}"
+      }
+    ]
+  },
+  "ocena": {
+    "tytul": "Co wiemy na pewno, a co jest sporne",
+    "pewne": [
+      "Samolot wylądował koło Wał-Rudy w nocy z 25 na 26 lipca 1944 roku.{10}{11}{12}{13}",
+      "Wywiózł części V-2 i dokumenty.{10}{12}{13}{14}{15}",
+      "Ugrzązł i ruszył dopiero wtedy, gdy podłożono coś twardego pod koła.{10}{12}{13}",
+      "Do Londynu lecieli też politycy, między innymi Arciszewski i Retinger.{10}{11}{12}{14}",
+      "Pierwsza V-2 spadła na Londyn dopiero po tej operacji, we wrześniu 1944 roku.{5}{6}{14}"
+    ],
+    "sporne": [
+      {
+        "pytanie": "Czy części V-2 uratowały Londyn?",
+        "odpowiedz": "Popularne teksty piszą, że tak.{11} Dzieje.pl przypomina jednak, że alianci nie mieli jak zestrzelić V-2. Mogli tylko bombardować wyrzutnie.{12}"
+      },
+      {
+        "pytanie": "Kto badał te części w Anglii?",
+        "odpowiedz": "Nasz Tarnów pisze, że zwłaszcza Amerykanie. Inne źródła tej teczki tego nie podają.{16}"
+      },
+      {
+        "pytanie": "Ile było prób startu?",
+        "odpowiedz": "Według jednych Dakota wystartowała za trzecim razem, według innych po trzech nieudanych próbach.{3}{10}{11}{12}"
+      },
+      {
+        "pytanie": "Co trzymało samolot, błoto czy hamulce?",
+        "odpowiedz": "Poland in Exile pisze o zablokowanych hamulcach.{14} Według opisu Spink przecięcie przewodów nic nie dało, a maszyna tkwiła w bagnistej ziemi.{15} O błocie piszą też polskie źródła.{10}{12}{13}"
+      },
+      {
+        "pytanie": "Kto pilotował samolot w operacji Most I?",
+        "odpowiedz": "Dzieje.pl podaje Bolesława Korpowskiego, a Poland in Exile E.J. Harroda.{12}{14}"
+      },
+      {
+        "pytanie": "Ilu Niemców stało obok?",
+        "odpowiedz": "Polskie źródła piszą o oddziale około stu ludzi.{10}{11}{12} Spink podaje czterystu ludzi Luftwaffe o milę od lądowiska.{15}"
+      }
+    ]
+  },
+  "dzis": {
+    "tytul": "Dziś",
+    "tekst": [
+      "Muzeum Lotnictwa w Krakowie i muzeum operacji Most III w Zabawie przygotowały w 2024 roku wspólną wystawę o V-2 i o lądowaniach w Polsce.{13}",
+      "Londyńskie Science Museum nazywa V-2 rakietą, od której zaczęła się epoka kosmiczna.{5}"
+    ]
+  },
+  "mapa": {
+    "adres": "../mapa-historyczna/index.html?rok=1944&widok=50.14,20.8,6&obiekt=teczka-most-iii-1944",
+    "tekst": "Pokaż na mapie"
+  },
+  "liczby": {
+    "tytul": "Jedna noc w liczbach",
+    "wstep": [
+      "Tę noc znamy głównie ze wspomnień uczestników, dlatego każda liczba ma podane źródło.{10}{11}{15}"
+    ],
+    "tabela": {
+      "tytul": "Co podają źródła",
+      "naglowki": [
+        "Kto podaje",
+        "Czego dotyczy",
+        "Liczba"
+      ],
+      "wiersze": [
+        [
+          "Dlapilota.pl{10}",
+          "lądowanie pod Wał-Rudą",
+          "0.23"
+        ],
+        [
+          "Tarnowskie Centrum Informacji{11}",
+          "załadunek",
+          "3–5 minut"
+        ],
+        [
+          "Spink{15}",
+          "odkopywanie kół",
+          "około 30 minut"
+        ],
+        [
+          "Dzieje.pl{12}",
+          "części rakiety na pokładzie",
+          "około 20 kg"
+        ],
+        [
+          "Dlapilota.pl{10}",
+          "powrót pod Brindisi",
+          "5.43"
+        ]
+      ]
+    }
+  },
+  "zrodla": {
+    "wstep": "Najwięcej szczegółów pochodzi ze wspomnień Zdzisława Baszaka i Władysława Kabata, którzy dowodzili na lądowisku, oraz z opisu odznaczeń radiooperatora Appleby’ego. Źródła 17, 18 i 19 to książki drukowane. Numery stron są w pliku z dowodami.",
+    "lista": [
+      {
+        "opis": "„Stealing the V2 Secret and Operations »Most«”, Muzeum Lotnictwa Polskiego w Krakowie.",
+        "link": "https://muzeumlotnictwa.pl/en/exhibitions/stealing-the-v2-secret-and-operations-most/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„79. rocznica akcji »III Most«”, Karpacki Oddział Straży Granicznej (PDF).",
+        "link": "https://www.karpacki.strazgraniczna.pl/ko/aktualnosci/51691,79-rocznica-akcji-quotIII-Mostquot.pdf",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„That time Polish partisans stole a Nazi V2 rocket”, Gizmodo.",
+        "link": "https://gizmodo.com/that-time-polish-partisans-stole-a-nazi-v2-rocket-476929367",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Most III, czyli lot z V2”, „Polska Zbrojna”.",
+        "link": "https://polska-zbrojna.pl/home/articleshow/42139?t=Most-III-czyli-lot-z-V2",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„V-2: The Rocket That Launched The Space Age”, Science Museum, Londyn, 2014.",
+        "link": "https://blog.sciencemuseum.org.uk/v-2-the-rocket-that-launched-the-space-age/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„The 80th anniversary of the first V-2 rocket to hit London”, ianVisits, 2024.",
+        "link": "https://www.ianvisits.co.uk/articles/the-80th-anniversary-of-the-first-v-2-rocket-to-hit-london-75182/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Naukowcy i inżynierowie polscy w walce z Niemcami 1939–1945: Antoni Kocjan”, Muzeum Powstania Warszawskiego.",
+        "link": "https://www.1944.pl/artykul/naukowcy-i-inzynierowie-polscy-w-walce-z-niemca,5125.html",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„Antoni Kocjan: Człowiek, który zatrzymał rakiety”, Focus.pl.",
+        "link": "https://www.focus.pl/artykul/antoni-kocjan-czlowiek-ktory-zatrzymal-rakiety",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„Antoni Kocjan”, Wielcy z Małopolski.",
+        "link": "https://wielcyzmalopolski.pl/portfolio/antoni-kocjan/",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "Artykuł o operacji Most III z wypowiedziami dr. M. Jankowskiego i relacją W. Kabata, Dlapilota.pl.",
+        "link": "https://dlapilota.pl/wiadomosci/polska/v-2-leci-z-okupowanej-polski-do-aliantow",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„Oni ocalili Londyn – Akcja III Most”, Tarnowskie Centrum Informacji. Z relacją Z. Baszaka.",
+        "link": "https://www.it.tarnow.pl/atrakcje/tarnow/ciekawostki/taka-jest-historia/oni-ocalili-londyn-akcja-iii-most/",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„80 lat temu na Zachód dotarły tajemnice niemieckiej »cudownej broni« – rakiet V-2”, dzieje.pl, 2024.",
+        "link": "https://dzieje.pl/node/158856",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„Anniversary of Operation »Most III«”, Muzeum Lotnictwa Polskiego w Krakowie.",
+        "link": "https://muzeumlotnictwa.pl/en/news/anniversary-of-operation-most-iii-one-of-the-most-daring-aviation-operations-of-the-polish-underground-state/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Operation WILDHORN (Mosty Or Bridges)”, Poland in Exile. Korzysta z prac J.B. Cynka i J. Nowaka.",
+        "link": "http://www.polandinexile.com/exile13.htm",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Opis odznaczeń radiooperatora Dakoty J. Appleby’ego, dom aukcyjny Spink.",
+        "link": "https://www.spink.com/lot/19002000410",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Zapomniana akcja – Operacja Most III”, Nasz Tarnów.",
+        "link": "https://nasz-tarnow.pl/zapomniana-akcja-operacja-most-iii/",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„Encyklopedia broni. 7000 lat historii uzbrojenia”, red. D. Harding, Penta, Warszawa 1995. Książka drukowana, bez wersji w sieci.",
+        "link": "",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "„II wojna światowa. Encyklopedia uzbrojenia”, tłum. T. Blechman i in., Muza SA. Książka drukowana, bez wersji w sieci.",
+        "link": "",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "Z. Stąpor, „Berlin 1945”, seria „Historyczne Bitwy”, Bellona, Warszawa 2005. Książka drukowana, bez wersji w sieci.",
+        "link": "",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "Bundesarchiv, Bild 141-1880, Wikimedia Commons, CC BY-SA 3.0 de.",
+        "link": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_141-1880,_Peenemünde,_Start_einer_V2.jpg",
+        "jezyk": ""
+      }
+    ]
+  }
+}

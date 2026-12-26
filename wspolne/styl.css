@@ -34,6 +34,15 @@ body {
 #map.obiekty-ukryte .leaflet-odnosniki-pane,
 #map.obiekty-ukryte .strzalka-glowa { visibility: hidden; }
 #map.obiekty-ukryte .obiekt-wyrozniony { visibility: visible; }
+/* obiekt z linku (?obiekt=, np. z archiwum): nad innymi znacznikami, w złotym pierścieniu, który na początku trzy razy się zaciska */
+#map .symbol-znacznika.obiekt-z-adresu { z-index: 100000 !important; }
+#map .symbol-znacznika.obiekt-z-adresu::after {
+  content: ""; position: absolute; inset: -9px; border: 3px solid #ffd98a; border-radius: 50%; box-shadow: 0 0 0 2px #0c0f1f, inset 0 0 0 2px #0c0f1f;
+  pointer-events: none; animation: obiekt-z-adresu .7s ease-out 3;
+}
+#map path.obiekt-z-adresu { stroke: #ffd98a; stroke-width: 5; }      /* znacznik bez symbolu (kółko) */
+@keyframes obiekt-z-adresu { from { transform: scale(2.4); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { #map .symbol-znacznika.obiekt-z-adresu::after { animation: none; } }
 /* obiekty warstw z menu „Warstwy” (np. gospodarka) – włączone świadomie, więc widoczne przy każdym przybliżeniu */
 #map.obiekty-ukryte .obiekt-warstwy { visibility: visible; }
 
@@ -627,10 +636,16 @@ body:has(.tytul.tylko-link) #panel-obiektow { top: 66px; }
 .oo-kraj { font-size: 14.5px; gap: 8px 20px; grid-template-columns: minmax(8em, 16em) 1fr; }
 .oo-kraj dd { overflow-wrap: anywhere; }
 .oo-zrodlo { margin: 18px 0 0; padding-top: 12px; border-top: 1px solid var(--border); color: var(--muted); font-size: 12.5px; line-height: 1.55; max-width: 70ch; }
+.oo-zrodla { margin: 18px 0 0; padding-top: 12px; border-top: 1px solid var(--border); color: var(--muted); font-size: 12.5px; line-height: 1.55; max-width: 70ch; overflow-wrap: anywhere; }
+.oo-zrodla summary { cursor: pointer; font-weight: 600; }
+.oo-zrodla p { margin: 8px 0 0; }
+.oo-zrodla a { color: inherit; }
 .oo-opis { font-size: 15.5px; line-height: 1.7; max-width: 70ch; }
 .oo-opis p { margin: 0 0 14px; }
 .oo-brak { color: var(--muted); }
 .oo-akcje { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 18px; }
+.oo-teczka { display: inline-block; margin: 0 0 18px; padding: 11px 20px; border-radius: 8px; background: #efc686; color: #14202f; font-size: 15px; font-weight: 600; text-decoration: none; }
+.oo-teczka:hover { background: #f8d9a6; }
 .oo-edycja { margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--border); display: grid; gap: 12px; max-width: 70ch; }
 .oo-edycja label { display: grid; gap: 5px; color: var(--muted); font-size: 12px; }
 .oo-edycja input, .oo-edycja textarea {

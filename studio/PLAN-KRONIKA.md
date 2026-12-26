@@ -41,3 +41,4 @@ Po każdym etapie: testy, aktualizacja instrukcji i czekanie na „dalej”. Pyt
 - **Wygląd września 1939:** za zgodą autora poprawione symbole, kolory i położenia 14 obiektów. Lista „było → jest”: `studio/kroniki/WYGLAD-WRZESIEN.md`.
 - **Myszka:** widz może włączyć, żeby jej ruch nie zatrzymywał kroniki (na początku wyłączone). Prędkości 0,5–2×.
 - **Angielski:** tłumaczy Claude w rozmowie, zapis w pliku kroniki, w studiu pola do poprawek.
+- **Ulepszenie 34 rozdziałów (25.12.2026):** każdy ma epilog, quiz, słowniczek, bilans, liczniki, efekty i odgłosy, portrety i zdjęcia; wszystkie są opublikowane na mapie, stare wersje kampanii wrześniowej i Barbarossy zastąpione (kopia w `studio/_kopie/`). Lista: `studio/kroniki/ULEPSZENIA-II-WOJNA.md`.

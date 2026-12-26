@@ -438,20 +438,22 @@
    "id": "bitwa-pod-ien-bien-phu-1954",
    "kat": "konflikty-1954",
    "typ": "znacznik",
-   "nazwa": "Bitwa pod Điện Biên Phủ",
-   "data": "13 marca 1954 r. – 7 maja 1954 r.",
+   "nazwa": "Bitwa pod Dien Bien Phu",
+   "data": "13 marca - 7 maja 1954 r.",
    "miejsceRegion": "Điện Biên Phủ, północno-zachodni Wietnam, Indochiny",
-   "lat": 21.39,
-   "lng": 103.02,
+   "lat": 21.38602,
+   "lng": 103.02301,
    "kolor": "#ff5252",
    "symbol": "oblezenie",
    "rozmiar": 1.75,
-   "opis": "Siły Việt Minhu dowodzone przez generała Võ Nguyên Giápa rozpoczęły oblężenie francuskiej bazy założonej w listopadzie 1953 r. Francuskim garnizonem dowodził Christian de Castries, początkowo w stopniu pułkownika, a całymi siłami francuskimi w Indochinach generał Henri Navarre. Francuzi zamierzali powstrzymać działania przeciwnika w kierunku Laosu i wymusić walkę w wybranym przez siebie miejscu, licząc na przewagę artylerii i lotnictwa. Dowództwo francuskie nie doceniło zdolności przeciwnika do zgromadzenia artylerii i zorganizowania dostaw w trudno dostępnym terenie. Việt Minh stopniowo zdobywał umocnienia, ograniczał możliwość zaopatrywania garnizonu drogą powietrzną i zmusił obrońców do kapitulacji 7 maja. Klęska podważyła możliwość dalszego prowadzenia wojny kolonialnej przez Francję i wpłynęła na negocjacje genewskie, których część dotycząca Indochin rozpoczęła się 8 maja. Nie zakończyła jednak automatycznie walk w całych Indochinach.",
+   "opis": "Od 13 marca do 7 maja 1954 r., przez 55 dni, Viet Minh oblegał i ostatecznie zdobył francuski obóz warowny Dien Bien Phu w północno-zachodnim Wietnamie. Gen. Henri Navarre liczył, że przeciwnik wykrwawi się tam pod ogniem dział i samolotów, daleko od gęsto zaludnionej delty. Gen. Vo Nguyen Giap miał ponad 47 tys. żołnierzy z czterech dywizji piechoty i dywizji artylerii, którą szkolili chińscy doradcy. Garnizon płk. Christiana de Castriesa liczył na początku 10 814 ludzi, głównie legionistów, Algierczyków, Marokańczyków, Wietnamczyków i Tajów, a podczas walk zrzucono mu jeszcze 4291. Giap zaplanował trzy fazy: zdobycie północnych punktów oporu, zdławienie środka obozu i szturm ogólny. Ukryta w schronach artyleria zamknęła lotnisko, a ostatni samolot z rannymi odleciał pod koniec marca. Faktyczne dowodzenie w obozie przejął wtedy ppłk Pierre Langlais, natomiast oblegający podchodzili okopami, których wykopali ponad 100 km. Garnizon potrzebował co najmniej 150 ton zaopatrzenia dziennie, otrzymywał około 100, a część zrzutów trafiała do przeciwnika. Francuzi stracili całe zgrupowanie, około 16 tys. ludzi razem z jeńcami, a zachodnie oceny strat Viet Minhu mówią o 8 tys. zabitych i 12-15 tys. rannych. Klęska nastąpiła w przeddzień rokowań o Indochinach w Genewie i odebrała Paryżowi nadzieję na korzystny rozejm wojskowy.",
    "panstwa": [
-    "Wietnam",
-    "Francja"
+    "Wietnam"
    ],
-   "zrodloInformacji": "dokument-1954"
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "opisZrodla": "1) M. Windrow, Francuskie Indochiny 1946-54 (The French Indochina War 1946-54), Osprey, s. 39-40; 2) [J. D. Plating, Failure in the Margins: Aerial Resupply at Dien Bien Phu, praca, Ohio State University 2000, s. 80-123](https://archive.org/details/DTIC_ADA384883); 3) [Vo Nguyen Giap, People’s War, People’s Army, Foreign Languages Publishing House, Hanoi 1961 (przedruk 1962), s. 206-217](https://archive.org/details/DTIC_AD0292744); 4) [P. W. Shull, The Battle of Dien Bien Phu: Strategic, Operational and Tactical Failure, Army War College 1999, s. 15-22](https://archive.org/details/DTIC_ADA363910); 5) [Current Intelligence Bulletin, CIA, 8 maja 1954](https://archive.org/details/cia-readingroom-document-03006381)",
+   "opisUwagi": "Viet Minh podał, że wyeliminował 16 200 żołnierzy, i nie ogłosił w tych źródłach własnych strat. Liczbę jego dział i armat przeciwlotniczych autorzy oceniają różnie.",
+   "kronika": "zw84-1-6"
   },
   {
    "rok": 1954,
@@ -639,27 +641,23 @@
    "id": "konferencja-genewska-i-porozumienia-konczace-pierwsza-wojne-indochinska-1954",
    "kat": "dyplomacja-1954",
    "typ": "znacznik",
-   "nazwa": "Konferencja genewska i porozumienia kończące pierwszą wojnę indochińską",
-   "data": "26 kwietnia 1954 r. – 21 lipca 1954 r.",
+   "nazwa": "Konferencja genewska i podział na 17. równoleżniku",
+   "data": "26 kwietnia-21 lipca 1954 r.",
    "miejsceRegion": "Genewa, Szwajcaria; Wietnam, Laos i Kambodża",
-   "lat": 46.2,
-   "lng": 6.15,
+   "lat": 46.20222,
+   "lng": 6.14569,
    "kolor": "#ffd740",
-   "symbol": "galazka",
+   "symbol": "podzial",
    "rozmiar": 1.75,
-   "opis": "Konferencję zwołano na mocy ustaleń berlińskiego spotkania ministrów spraw zagranicznych. Część koreańska, trwająca od 26 kwietnia do 15 czerwca, nie przyniosła porozumienia politycznego. W rozmowach dotyczących Indochin, rozpoczętych 8 maja po klęsce Francji pod Điện Biên Phủ, uczestniczyli przedstawiciele Francji, Wielkiej Brytanii, USA, ZSRR, ChRL, Demokratycznej Republiki Wietnamu, Państwa Wietnamu, Laosu i Kambodży. Negocjacje doprowadziły do zawarcia układów rozejmowych z 20–21 lipca. W Wietnamie ustanowiono tymczasową linię rozgraniczenia wojsk w pobliżu 17. równoleżnika, a nie stałą granicę państwową. Siły Demokratycznej Republiki Wietnamu miały przegrupować się na północ, a wojska Unii Francuskiej na południe od tej linii. Nadzór nad wykonaniem porozumień powierzono komisjom międzynarodowym z udziałem Indii, Kanady i Polski. Deklaracja końcowa przewidywała wybory ogólnowietnamskie w lipcu 1956 r.; nie przyłączyły się do niej Stany Zjednoczone i Państwo Wietnamu. Zawarto również porozumienia dotyczące Laosu i Kambodży. Podział stref kontroli, migracje i niezrealizowanie wyborów przyczyniły się do dalszej rywalizacji o przyszłość Wietnamu.",
+   "opis": "Od 26 kwietnia do 21 lipca 1954 r. w Genewie obradowała konferencja mocarstw, która zakończyła wojnę indochińską i podzieliła Wietnam. Zwołano ją w sprawie Korei, a rozmowy o Indochinach ruszyły 8 maja, dzień po upadku Dien Bien Phu. Układali się głównie premier Francji Pierre Mendès-France i Pham Van Dong z Demokratycznej Republiki Wietnamu, a pośredniczyli ministrowie Anthony Eden, Wiaczesław Mołotow i Zhou Enlai. Viet Minh żądał granicy na 13. równoleżniku, a Francja na 18.; ustąpił pod naciskiem Moskwy i Pekinu. Rozejm wyznaczył tymczasową linię wzdłuż rzeki Ben Hai, blisko 17. równoleżnika, z pięciokilometrową strefą zdemilitaryzowaną po każdej stronie. Podpisali go wiceminister obrony DRW Ta Quang Buu i francuski gen. Delteil, a niepodpisana deklaracja końcowa zapowiadała wybory w całym kraju w lipcu 1956 r. Minister Państwa Wietnamu Tran Van Do zaprotestował przeciw podziałowi, a USA tylko przyjęły układ do wiadomości. Wojska miały opuścić strefy przeciwnika w 300 dni. Północ liczyła około 15 mln mieszkańców, a południe 13 mln. Linię uznano za wojskową, nie polityczną, lecz wyborów nie przeprowadzono i oddzieliła dwa państwa.",
    "panstwa": [
-    "Szwajcaria",
-    "Wietnam",
-    "Laos",
-    "Kambodża",
     "Francja",
-    "Wielka Brytania",
-    "ZSRR",
-    "Chiny",
-    "Stany Zjednoczone"
+    "Wietnam"
    ],
-   "zrodloInformacji": "dokument-1954"
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "opisZrodla": "1) [The Pentagon Papers, cz. III: The Geneva Accords, 1954, Departament Obrony USA, 1969, s. C-10-C-21, D-7-D-8, D-20](https://archive.org/details/204271-pentagon-papers-part-iii); 2) A. Dmochowski, Wietnam 1962-1975, Bellona, Warszawa 2003, s. 42-50; 3) [First Interim Report of the International Commission for Supervision and Control in Viet-Nam, Government of India, 1955, s. 1, 9-12](https://archive.org/details/dli.csl.58); 4) [Chen Jian, Shen Zhihua, The Geneva Conference of 1954. New Evidence from the Archives of the Ministry of Foreign Affairs of the PRC, „CWIHP Bulletin” 16, s. 7-9](https://www.wilsoncenter.org/sites/default/files/media/documents/publication/CWIHPBulletin16_p1.pdf)",
+   "opisUwagi": "Układ nosi datę 20 lipca 1954 r., ale Pentagon Papers podają, że podpisano go 21 lipca.",
+   "kronika": "zw84-2-1"
   },
   {
    "rok": 1954,
@@ -761,7 +759,7 @@
    "kolor": "#d4e157",
    "symbol": "tlum",
    "rozmiar": 0.75,
-   "opis": "Robotnicy plantacji i przedsiębiorstw związanych z eksportem bananów rozpoczęli masowe wystąpienia w obronie płac, warunków pracy i prawa do organizowania się. Protest poprzedziły kwietniowe spory o wynagrodzenia pracowników portowych. Strajk rozszerzył się na zakłady United Fruit Company i Standard Fruit Company oraz inne grupy zawodowe, paraliżując istotną część gospodarki północnego wybrzeża Hondurasu. Amerykański raport z 11 maja szacował liczbę pracowników United Fruit Company uczestniczących w strajku generalnym rozpoczętym 5 maja na około 14 tys.; odnotował również żądanie podwyżki płac o 50%. Liczba ta nie obejmuje wszystkich uczestników protestu. W organizacji strajku i utrzymaniu społeczności robotniczych uczestniczyły również kobiety. 9 lipca podpisano w Tegucigalpie porozumienie zbiorowe kończące główną fazę strajku. Nie zrealizowano wszystkich postulatów, jednak protest przyczynił się do rozwoju związków zawodowych i późniejszego ustawodawstwa pracy.",
+   "opis": "Robotnicy plantacji i przedsiębiorstw związanych z eksportem bananów rozpoczęli masowe wystąpienia w obronie płac, warunków pracy i prawa do organizowania się. Protest poprzedziły kwietniowe spory o wynagrodzenia pracowników portowych. Strajk rozszerzył się na zakłady United Fruit Company i Standard Fruit Company oraz inne grupy zawodowe, paraliżując istotną część gospodarki północnego wybrzeża Hondurasu. Początek strajku źródła podają różnie, od 30 kwietnia do 5 maja, a jego koniec na 8 lub 9 lipca. Amerykański raport z 11 maja szacował liczbę pracowników United Fruit Company uczestniczących w strajku generalnym rozpoczętym 5 maja na około 14 tys.; odnotował również żądanie podwyżki płac o 50%. Liczba ta nie obejmuje wszystkich uczestników protestu. W organizacji strajku i utrzymaniu społeczności robotniczych uczestniczyły również kobiety. 9 lipca podpisano w Tegucigalpie porozumienie zbiorowe kończące główną fazę strajku. Nie zrealizowano wszystkich postulatów, jednak protest przyczynił się do rozwoju związków zawodowych i późniejszego ustawodawstwa pracy.",
    "panstwa": [
     "Honduras"
    ],
@@ -781,7 +779,7 @@
    "kolor": "#d4e157",
    "symbol": "tlum",
    "rozmiar": 0.75,
-   "opis": "Robotnicy plantacji i przedsiębiorstw związanych z eksportem bananów rozpoczęli masowe wystąpienia w obronie płac, warunków pracy i prawa do organizowania się. Protest poprzedziły kwietniowe spory o wynagrodzenia pracowników portowych. Strajk rozszerzył się na zakłady United Fruit Company i Standard Fruit Company oraz inne grupy zawodowe, paraliżując istotną część gospodarki północnego wybrzeża Hondurasu. Amerykański raport z 11 maja szacował liczbę pracowników United Fruit Company uczestniczących w strajku generalnym rozpoczętym 5 maja na około 14 tys.; odnotował również żądanie podwyżki płac o 50%. Liczba ta nie obejmuje wszystkich uczestników protestu. W organizacji strajku i utrzymaniu społeczności robotniczych uczestniczyły również kobiety. 9 lipca podpisano w Tegucigalpie porozumienie zbiorowe kończące główną fazę strajku. Nie zrealizowano wszystkich postulatów, jednak protest przyczynił się do rozwoju związków zawodowych i późniejszego ustawodawstwa pracy.",
+   "opis": "Robotnicy plantacji i przedsiębiorstw związanych z eksportem bananów rozpoczęli masowe wystąpienia w obronie płac, warunków pracy i prawa do organizowania się. Protest poprzedziły kwietniowe spory o wynagrodzenia pracowników portowych. Strajk rozszerzył się na zakłady United Fruit Company i Standard Fruit Company oraz inne grupy zawodowe, paraliżując istotną część gospodarki północnego wybrzeża Hondurasu. Początek strajku źródła podają różnie, od 30 kwietnia do 5 maja, a jego koniec na 8 lub 9 lipca. Amerykański raport z 11 maja szacował liczbę pracowników United Fruit Company uczestniczących w strajku generalnym rozpoczętym 5 maja na około 14 tys.; odnotował również żądanie podwyżki płac o 50%. Liczba ta nie obejmuje wszystkich uczestników protestu. W organizacji strajku i utrzymaniu społeczności robotniczych uczestniczyły również kobiety. 9 lipca podpisano w Tegucigalpie porozumienie zbiorowe kończące główną fazę strajku. Nie zrealizowano wszystkich postulatów, jednak protest przyczynił się do rozwoju związków zawodowych i późniejszego ustawodawstwa pracy.",
    "panstwa": [
     "Honduras"
    ],
@@ -801,7 +799,7 @@
    "kolor": "#d4e157",
    "symbol": "tlum",
    "rozmiar": 0.75,
-   "opis": "Robotnicy plantacji i przedsiębiorstw związanych z eksportem bananów rozpoczęli masowe wystąpienia w obronie płac, warunków pracy i prawa do organizowania się. Protest poprzedziły kwietniowe spory o wynagrodzenia pracowników portowych. Strajk rozszerzył się na zakłady United Fruit Company i Standard Fruit Company oraz inne grupy zawodowe, paraliżując istotną część gospodarki północnego wybrzeża Hondurasu. Amerykański raport z 11 maja szacował liczbę pracowników United Fruit Company uczestniczących w strajku generalnym rozpoczętym 5 maja na około 14 tys.; odnotował również żądanie podwyżki płac o 50%. Liczba ta nie obejmuje wszystkich uczestników protestu. W organizacji strajku i utrzymaniu społeczności robotniczych uczestniczyły również kobiety. 9 lipca podpisano w Tegucigalpie porozumienie zbiorowe kończące główną fazę strajku. Nie zrealizowano wszystkich postulatów, jednak protest przyczynił się do rozwoju związków zawodowych i późniejszego ustawodawstwa pracy.",
+   "opis": "Robotnicy plantacji i przedsiębiorstw związanych z eksportem bananów rozpoczęli masowe wystąpienia w obronie płac, warunków pracy i prawa do organizowania się. Protest poprzedziły kwietniowe spory o wynagrodzenia pracowników portowych. Strajk rozszerzył się na zakłady United Fruit Company i Standard Fruit Company oraz inne grupy zawodowe, paraliżując istotną część gospodarki północnego wybrzeża Hondurasu. Początek strajku źródła podają różnie, od 30 kwietnia do 5 maja, a jego koniec na 8 lub 9 lipca. Amerykański raport z 11 maja szacował liczbę pracowników United Fruit Company uczestniczących w strajku generalnym rozpoczętym 5 maja na około 14 tys.; odnotował również żądanie podwyżki płac o 50%. Liczba ta nie obejmuje wszystkich uczestników protestu. W organizacji strajku i utrzymaniu społeczności robotniczych uczestniczyły również kobiety. 9 lipca podpisano w Tegucigalpie porozumienie zbiorowe kończące główną fazę strajku. Nie zrealizowano wszystkich postulatów, jednak protest przyczynił się do rozwoju związków zawodowych i późniejszego ustawodawstwa pracy.",
    "panstwa": [
     "Honduras"
    ],
@@ -821,7 +819,7 @@
    "kolor": "#d4e157",
    "symbol": "tlum",
    "rozmiar": 0.75,
-   "opis": "Robotnicy plantacji i przedsiębiorstw związanych z eksportem bananów rozpoczęli masowe wystąpienia w obronie płac, warunków pracy i prawa do organizowania się. Protest poprzedziły kwietniowe spory o wynagrodzenia pracowników portowych. Strajk rozszerzył się na zakłady United Fruit Company i Standard Fruit Company oraz inne grupy zawodowe, paraliżując istotną część gospodarki północnego wybrzeża Hondurasu. Amerykański raport z 11 maja szacował liczbę pracowników United Fruit Company uczestniczących w strajku generalnym rozpoczętym 5 maja na około 14 tys.; odnotował również żądanie podwyżki płac o 50%. Liczba ta nie obejmuje wszystkich uczestników protestu. W organizacji strajku i utrzymaniu społeczności robotniczych uczestniczyły również kobiety. 9 lipca podpisano w Tegucigalpie porozumienie zbiorowe kończące główną fazę strajku. Nie zrealizowano wszystkich postulatów, jednak protest przyczynił się do rozwoju związków zawodowych i późniejszego ustawodawstwa pracy.",
+   "opis": "Robotnicy plantacji i przedsiębiorstw związanych z eksportem bananów rozpoczęli masowe wystąpienia w obronie płac, warunków pracy i prawa do organizowania się. Protest poprzedziły kwietniowe spory o wynagrodzenia pracowników portowych. Strajk rozszerzył się na zakłady United Fruit Company i Standard Fruit Company oraz inne grupy zawodowe, paraliżując istotną część gospodarki północnego wybrzeża Hondurasu. Początek strajku źródła podają różnie, od 30 kwietnia do 5 maja, a jego koniec na 8 lub 9 lipca. Amerykański raport z 11 maja szacował liczbę pracowników United Fruit Company uczestniczących w strajku generalnym rozpoczętym 5 maja na około 14 tys.; odnotował również żądanie podwyżki płac o 50%. Liczba ta nie obejmuje wszystkich uczestników protestu. W organizacji strajku i utrzymaniu społeczności robotniczych uczestniczyły również kobiety. 9 lipca podpisano w Tegucigalpie porozumienie zbiorowe kończące główną fazę strajku. Nie zrealizowano wszystkich postulatów, jednak protest przyczynił się do rozwoju związków zawodowych i późniejszego ustawodawstwa pracy.",
    "panstwa": [
     "Honduras"
    ],
@@ -1183,21 +1181,22 @@
    "id": "pierwszy-kryzys-w-ciesninie-tajwanskiej-jinmen-1954",
    "kat": "konflikty-1954",
    "typ": "znacznik",
-   "nazwa": "Pierwszy kryzys w Cieśninie Tajwańskiej – Jinmen",
-   "data": "3 września 1954 r. – 1 maja 1955 r.",
+   "nazwa": "Pierwszy kryzys w Cieśninie Tajwańskiej",
+   "data": "3 września 1954 - 1 maja 1955 r.",
    "miejsceRegion": "Cieśnina Tajwańska i wyspy przybrzeżne Jinmen, Mazu, Dachen oraz Yijiangshan",
-   "lat": 24.44,
-   "lng": 118.33,
-   "kolor": "#ff5252",
-   "symbol": "bitwa",
+   "lat": 24.434,
+   "lng": 118.317,
+   "kolor": "#ffd740",
+   "symbol": "alarm",
    "rozmiar": 1.35,
-   "opis": "Chińska Republika Ludowa rozpoczęła ostrzał wysp Jinmen (Quemoy), pozostających pod kontrolą Republiki Chińskiej. Napięcie objęło także Mazu oraz wyspy u wybrzeży prowincji Zhejiang. Konflikt wynikał z utrzymującej się po 1949 r. rywalizacji władz komunistycznych w Pekinie i rządu Republiki Chińskiej, który przeniósł swoją siedzibę na Tajwan. 2 grudnia 1954 r. Stany Zjednoczone podpisały z Republiką Chińską traktat o wzajemnej obronie, którego zakres nie obejmował automatycznie wszystkich wysp przybrzeżnych. W styczniu 1955 r. ChRL zdobyła wyspy Yijiangshan, a Kongres USA przyjął rezolucję upoważniającą prezydenta do działań na rzecz obrony Tajwanu i Peskadorów. W lutym wojska Republiki Chińskiej i ludność cywilną ewakuowano z archipelagu Dachen przy wsparciu amerykańskim. Republika Chińska zachowała Jinmen i Mazu. Podczas konferencji w Bandungu premier Zhou Enlai wyraził gotowość rozmów z USA, a 1 maja ustał ostrzał głównych spornych wysp. Kryzys nie zakończył konfliktu politycznego między Pekinem a Tajpej i ujawnił ryzyko bezpośredniej konfrontacji amerykańsko-chińskiej.",
+   "opis": "Od 3 września 1954 do 1 maja 1955 r. wojska Chińskiej Republiki Ludowej atakowały wyspy przybrzeżne zajęte przez wojska Republiki Chińskiej w Cieśninie Tajwańskiej i u brzegów Zhejiangu. Po rozejmie w Korei Pekin przesunął wojska na południe, a 11 sierpnia premier Zhou Enlai zapowiedział zajęcie Tajwanu. Rząd Czang Kaj-szeka używał tych wysp do blokady portów i wypadów na kontynent. W sierpniu wysłał dodatkowe wojska na Kinmen, 58 tys. ludzi, oraz na Mazu, 15 tys. żołnierzy. Pierwszego dnia ostrzału Kinmenu zginęło dwóch amerykańskich doradców, podpułkownicy Alfred Mendendorp i Frank Lynn. Od listopada chińskie lotnictwo bombardowało wyspy Dachen, a w styczniu walki objęły ich sąsiedztwo. 29 stycznia amerykański Kongres upoważnił prezydenta Dwighta Eisenhowera do użycia wojska w obronie Tajwanu. Wielka Brytania ostrzegała, że nie poprze wojny o wyspy tuż przy chińskim brzegu, a Moskwa nie zachęcała Pekinu do dalszej walki. 23 kwietnia Zhou zaproponował rozmowy, 1 maja ustał ostrzał Kinmenu, a w sierpniu ambasadorowie obu państw spotkali się w Genewie. Pekin zyskał kilka wysp na północy, lecz Tajwan otrzymał trwalsze gwarancje amerykańskie, a spór o Kinmen i Mazu pozostał otwarty.",
    "panstwa": [
-    "Chiny",
-    "Tajwan",
-    "Stany Zjednoczone"
+    "Chiny"
    ],
-   "zrodloInformacji": "dokument-1954"
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "opisZrodla": "1) [B. A. Elleman, High Seas Buffer: The Taiwan Patrol Force, 1950-1979, Newport Papers 38, Naval War College Press, Newport, 2012, s. 60-71](https://archive.org/details/DTIC_ADA565881); 2) [Xie Zhiyuan, Zeng Shijie, „Yijiangshan zhanyi” de lishi yiyi, „Lujun Xueshu Shuangyuekan” 51/544, Ministerstwo Obrony Republiki Chińskiej, 2015, s. 131-150](https://www.mnd.gov.tw/File/22028); 3) [komentarz o sytuacji wokół Tajwanu, „The Economist”, Londyn, 5 lutego 1955](https://archive.org/details/sim_economist_1955-02-05_174)",
+   "opisUwagi": "Pisownia nazwiska ppłk. Mendendorpa według Ellemana. Punkt oznacza Kinmen, choć walki objęły też wyspy koło Zhejiangu.",
+   "kronika": "zw66-3-1"
   },
   {
    "rok": 1954,
@@ -1268,26 +1267,21 @@
    "id": "podpisanie-paktu-manilskiego-ustanawiajacego-seato-1954",
    "kat": "dyplomacja-1954",
    "typ": "znacznik",
-   "nazwa": "Podpisanie paktu manilskiego ustanawiającego SEATO",
+   "nazwa": "Powstanie SEATO",
    "data": "8 września 1954 r.",
    "miejsceRegion": "Manila, Filipiny",
-   "lat": 14.6,
-   "lng": 120.98,
+   "lat": 14.6042,
+   "lng": 120.9822,
    "kolor": "#ffd740",
-   "symbol": "sojusz",
+   "symbol": "pakt",
    "rozmiar": 1.35,
-   "opis": "Australia, Francja, Nowa Zelandia, Pakistan, Filipiny, Tajlandia, Wielka Brytania i Stany Zjednoczone podpisały traktat o zbiorowej obronie Azji Południowo-Wschodniej, znany jako pakt manilski. Stanowił odpowiedź na zmianę sytuacji strategicznej w Azji po zakończeniu pierwszej wojny indochińskiej i miał przeciwdziałać rozszerzaniu wpływów komunistycznych. Artykuł IV przewidywał działania przeciwko wspólnemu zagrożeniu w razie agresji, zgodnie z procedurami konstytucyjnymi państw członkowskich, oraz konsultacje w innych sytuacjach zagrażających bezpieczeństwu. Oddzielny protokół rozszerzał zakres ochrony na Kambodżę, Laos i obszar Państwa Wietnamu pozostający poza kontrolą Việt Minhu, nie czyniąc tych państw członkami sojuszu. Traktat wszedł w życie 19 lutego 1955 r. Organizacja SEATO miała siedzibę w Bangkoku, nie dysponowała jednak stałymi zintegrowanymi siłami zbrojnymi na wzór NATO. Jej skuteczność ograniczały rozbieżne interesy członków, w tym odmienna ocena zagrożeń przez Pakistan i państwa zachodnie.",
+   "opis": "8 września 1954 r. w Manili osiem państw podpisało Traktat o zbiorowej obronie Azji Południowo-Wschodniej, z którego powstała organizacja SEATO. Waszyngton uznał, że po rozejmie genewskim musi zatrzymać wpływy komunistów w regionie, a Londyn zgodził się na rozmowy dopiero po zamknięciu konferencji. Podpisy złożyli przedstawiciele USA, Wielkiej Brytanii, Francji, Australii, Nowej Zelandii, Pakistanu, Filipin i Tajlandii. Strony uznały napaść na jedną z nich za zagrożenie dla wszystkich i miały działać według własnych procedur konstytucyjnych. Osobny protokół objął ochroną Kambodżę, Laos i „wolne terytorium” Państwa Wietnamu, które nie przystąpiły do traktatu. Północną granicę obszaru ustalono na 21°30′ szerokości, więc Tajwan i Hongkong zostały poza nim. Sekretarz stanu John Foster Dulles chciał wpisać do tekstu walkę z komunizmem, ale po sprzeciwie delegacji brytyjskiej lorda Readinga USA dodały tylko własne zastrzeżenie. Indie, Birma i Indonezja nie wzięły udziału. Tylko dwa z ośmiu państw, Filipiny i Tajlandia, leżały w Azji Południowo-Wschodniej. SEATO z siedzibą w Bangkoku nie miało własnych wojsk, a rozwiązano je w 1977 r.",
    "panstwa": [
-    "Filipiny",
-    "Stany Zjednoczone",
-    "Wielka Brytania",
-    "Francja",
-    "Australia",
-    "Nowa Zelandia",
-    "Pakistan",
-    "Tajlandia"
+    "Stany Zjednoczone"
    ],
-   "zrodloInformacji": "dokument-1954"
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "opisZrodla": "1) [W. J. Webb, The Joint Chiefs of Staff and the Prelude to the War in Vietnam, 1954-1959, Office of Joint History, Waszyngton 2007, s. 13](https://archive.org/details/jointchiefsofsta00webb); 2) [Curtain at Manila, The Economist, 11 września 1954, s. 793-794](https://archive.org/details/sim_economist_1954-09-11_172); 3) [Southeast Asia Treaty Organization (SEATO), 1954, Office of the Historian, Departament Stanu USA](https://history.state.gov/milestones/1953-1960/seato)",
+   "kronika": "zw84-2-5"
   },
   {
    "rok": 1954,
@@ -1523,19 +1517,21 @@
    "id": "brytyjsko-egipski-uklad-o-ewakuacji-wojsk-ze-strefy-kanalu-sueskiego-kair-1954",
    "kat": "dyplomacja-1954",
    "typ": "znacznik",
-   "nazwa": "Brytyjsko-egipski układ o ewakuacji wojsk ze strefy Kanału Sueskiego – Kair",
+   "nazwa": "Układ o wyjściu Brytyjczyków ze strefy Kanału",
    "data": "19 października 1954 r.",
    "miejsceRegion": "Kair; strefa Kanału Sueskiego, Egipt",
-   "lat": 30.04,
-   "lng": 31.24,
+   "lat": 30.0444,
+   "lng": 31.2358,
    "kolor": "#ffd740",
-   "symbol": "traktat",
-   "opis": "Egipt i Wielka Brytania zawarły porozumienie dotyczące bazy wojskowej w strefie Kanału Sueskiego, zastępujące traktat sojuszniczy z 1936 r. Układ poprzedziło porozumienie wstępne z 27 lipca 1954 r. Wielka Brytania zobowiązała się wycofać swoje wojska ze strefy kanału w ciągu 20 miesięcy od podpisania umowy. Część infrastruktury bazy miała pozostać sprawna, a układ przewidywał możliwość jej ponownego wykorzystania w określonych okolicznościach, między innymi w razie zewnętrznej agresji na państwo związane arabskim traktatem o wspólnej obronie lub na Turcję. Potwierdzono znaczenie kanału jako integralnej części Egiptu i międzynarodowej drogi wodnej. Wycofywanie żołnierzy zakończono w czerwcu 1956 r. Porozumienie stanowiło ważny etap ograniczania brytyjskiej obecności wojskowej w Egipcie i wzmacniania suwerenności państwa. Było wydarzeniem odrębnym od nacjonalizacji Towarzystwa Kanału Sueskiego w lipcu 1956 r. oraz późniejszego kryzysu sueskiego.",
+   "symbol": "pioro",
+   "opis": "19 października 1954 r. Egipt i Wielka Brytania podpisały w Kairze układ o wycofaniu brytyjskich wojsk ze strefy Kanału Sueskiego. W bazach stało jeszcze około 83 000 żołnierzy, a egipscy ochotnicy od lat atakowali patrole i magazyny. Ze strony brytyjskiej negocjacje kończył wiceminister Anthony Nutting, z egipskiej premier ppłk Gamal Abd an-Naser. Garnizon miał odejść w ciągu 20 miesięcy, czyli do 18 czerwca 1956 r., a traktat z 1936 r. przestał obowiązywać. Magazyny i warsztaty przejmowały cywilne firmy, które mogły zatrudnić najwyżej 1200 brytyjskich techników. Przez siedem lat Londyn miał prawo wrócić do baz, gdyby obce państwo napadło na kraj arabski lub Turcję. Bractwo Muzułmańskie ostro krytykowało te ustępstwa, a 26 października jeden z jego członków strzelał w Aleksandrii do Nasera. Władze aresztowały wtedy setki członków Bractwa. Izrael odmówił gratulacji, bo układ wzmacniał wrogi mu Egipt i nie dawał izraelskim statkom prawa przepływu przez kanał. Ostatni żołnierze wyjechali w czerwcu 1956 r. i po 74 latach skończyła się brytyjska obecność wojskowa w Egipcie.",
    "panstwa": [
-    "Wielka Brytania",
-    "Egipt"
+    "Egipt",
+    "Wielka Brytania"
    ],
-   "zrodloInformacji": "dokument-1954"
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "opisZrodla": "1) [Developments of the Quarter: Comment and Chronology, „The Middle East Journal”, t. 8, nr 4, 1954, s. 449](https://archive.org/details/sim_middle-east-journal_autumn-1954_8_4); 2) [Developments of the Quarter: Comment and Chronology, „The Middle East Journal”, t. 9, nr 1, 1955, s. 58](https://archive.org/details/sim_middle-east-journal_winter-1955_9_1); 3) [Suez Canal Zone Base (Agreement), Izba Gmin, 25 października 1954 r., Hansard, kol. 1607-1613](https://api.parliament.uk/historic-hansard/commons/1954/oct/25/suez-canal-zone-base-agreement); 4) [The Economist, Londyn, 23 października 1954 r., s. 288](https://archive.org/details/sim_economist_1954-10-23_173); 5) [The Jewish Chronicle, Londyn, 22 października 1954 r.](https://archive.org/details/sim_jewish-chronicle_the-jewish-chronicle_1954-10-22_4461); 6) [Hikajat taukia ittifakijat al-dżala al-baritani (po arabsku), „Al-Jaum as-Sabi”, 19 października 2024 r.](https://www.youm7.com/story/2024/10/19/%D8%AD%D9%83%D8%A7%D9%8A%D8%A9-%D8%AA%D9%88%D9%82%D9%8A%D8%B9-%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D9%84%D8%A7%D8%A1-%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A-%D8%A8%D8%B9%D8%AF-70-%D8%B3%D9%86%D8%A9-%D8%A7%D8%AD%D8%AA%D9%84%D8%A7%D9%84-%D9%85%D8%A7%D8%B0%D8%A7/6746619)",
+   "kronika": "zw93-2-5"
   },
   {
    "rok": 1954,
@@ -1670,21 +1666,22 @@
    "id": "podpisanie-ukladu-obronnego-usa-i-republiki-chinskiej-waszyngton-1954",
    "kat": "dyplomacja-1954",
    "typ": "znacznik",
-   "nazwa": "Podpisanie układu obronnego USA i Republiki Chińskiej – Waszyngton",
+   "nazwa": "Układ obronny USA z Republiką Chińską",
    "data": "2 grudnia 1954 r.",
    "miejsceRegion": "Waszyngton, Stany Zjednoczone; Tajwan i Peskadory",
-   "lat": 38.9,
-   "lng": -77.04,
+   "lat": 38.895,
+   "lng": -77.037,
    "kolor": "#ffd740",
-   "symbol": "sojusz",
+   "symbol": "pakt",
    "rozmiar": 0.75,
-   "opis": "Sekretarz stanu USA John Foster Dulles i minister spraw zagranicznych Republiki Chińskiej George Yeh podpisali traktat o wzajemnej obronie w warunkach pierwszego kryzysu w Cieśninie Tajwańskiej. Strony uznawały zewnętrzną agresję zbrojną na obszar określony w traktacie za zagrożenie dla własnego bezpieczeństwa i deklarowały reakcję zgodnie ze swoimi procedurami konstytucyjnymi. W odniesieniu do Republiki Chińskiej zakres terytorialny zasadniczo obejmował Tajwan i Peskadory (Penghu), a w odniesieniu do USA wyspiarskie terytoria pod ich jurysdykcją na zachodnim Pacyfiku. Rozszerzenie stosowania odpowiednich postanowień traktatu na inne terytoria wymagało wspólnego porozumienia; nie obejmował on automatycznie Jinmen ani Mazu. Układ regulował także możliwość stacjonowania sił amerykańskich na Tajwanie i w jego pobliżu na podstawie wzajemnych uzgodnień. Wszedł w życie 3 marca 1955 r. i obowiązywał do 1 stycznia 1980 r., stanowiąc podstawę formalnego amerykańskiego wsparcia obronnego dla Republiki Chińskiej.",
+   "opis": "2 grudnia 1954 r. w Waszyngtonie Stany Zjednoczone i Republika Chińska podpisały układ o wzajemnej obronie. Od września artyleria Pekinu ostrzeliwała Kinmen, a wcześniejsze rozmowy o takim układzie kończyły się niczym. Podpisy złożyli sekretarz stanu John Foster Dulles i minister spraw zagranicznych George Yeh. W artykule piątym każda strona uznała zbrojny atak na terytorium drugiej za zagrożenie dla siebie i obiecała działać zgodnie z własną konstytucją. Układ wymieniał tylko Tajwan i Peskadory (Penghu), a inne terytoria mógł objąć za wspólną zgodą, więc los Kinmenu i Mazu pozostał niejasny. Amerykanie dostali prawo rozmieszczenia na Tajwanie wojsk lądowych, morskich i lotniczych. 8 grudnia premier Zhou Enlai nazwał dokument układem jawnej agresji bez żadnej podstawy prawnej. Brytyjski „The Economist” zauważył, że układ krępuje także Czang Kaj-szeka, który bez zgody Waszyngtonu nie mógł już atakować kontynentu. Senat zgodził się na ratyfikację 9 lutego 1955 r., a 3 marca wymieniono dokumenty i układ wszedł w życie bezterminowo, z rocznym okresem wypowiedzenia. Tymczasowa ochrona wyspy przez 7. Flotę zamieniła się w pisemne zobowiązanie sojusznicze.",
    "panstwa": [
     "Stany Zjednoczone",
-    "Tajwan",
-    "Chiny"
+    "Tajwan"
    ],
-   "zrodloInformacji": "dokument-1954"
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "opisZrodla": "1) [U.S. and Republic of China Sign Mutual Defense Treaty, tekst układu, „Department of State Bulletin”, Waszyngton, 13 grudnia 1954](https://archive.org/details/sim_department-of-state-bulletin_1954-12-13_31_807); 2) [B. A. Elleman, High Seas Buffer: The Taiwan Patrol Force, 1950-1979, Newport Papers 38, Naval War College Press, Newport, 2012, s. 66-67](https://archive.org/details/DTIC_ADA565881); 3) [artykuł o układzie z Tajwanem, „The Economist”, Londyn, 11 grudnia 1954](https://archive.org/details/sim_economist_1954-12-11_173); 4) [Peking’s Orgy of Hate, „The Economist”, Londyn, 25 grudnia 1954](https://archive.org/details/sim_economist_1954-12-25_173)",
+   "kronika": "zw66-3-2"
   },
   {
    "rok": 1954,
@@ -4993,27 +4990,38 @@
    "id": "ruch-wycofanie-z-poludnia-delty-rzeki-czerwonej-1954",
    "kat": "indochiny-1954",
    "typ": "ruch",
-   "nazwa": "Wycofanie z południa delty Rzeki Czerwonej",
-   "data": "przełom czerwca i lipca 1954 r.",
+   "nazwa": "Francuzi → opuszczają południową deltę (Auvergne)",
+   "data": "28 czerwca-4 lipca 1954 r.",
    "strona": "Francja",
    "pkt": [
     [
-     20.43,
-     106.17
+     20.091,
+     106.083
     ],
     [
-     21.03,
-     105.85
+     20.434,
+     106.177
+    ],
+    [
+     20.545,
+     105.912
+    ],
+    [
+     21.025,
+     105.841
     ]
    ],
    "kolor": "#00e5ff",
    "rodzajRuchu": "odwrot",
    "grubosc": 3,
-   "opis": "Wojska Unii Francuskiej opuściły część południowej delty w ramach skracania frontu. Strzałka przedstawia kierunek przegrupowania ku zachowanym pozycjom.",
+   "opis": "Od 28 czerwca do 4 lipca 1954 r. wojska francuskie w operacji „Auvergne” wycofały się z południowej części delty Rzeki Czerwonej w stronę Hanoi. Po utracie Dien Bien Phu skracano front, aby zebrać ruchome odwody na wypadek natarcia całego korpusu Viet Minhu. Plan przygotował gen. René Cogny, dowódca w Tonkinie, a gubernatorowi Nguyen Huu Tri przedstawił go dopiero 26 czerwca, kiedy ewakuacja już trwała. Najpierw wywieziono ciężki sprzęt z Thai Binh, Phat Diem, Bui Chu i Nam Dinh. Marokańskie bataliony 1. i 2. grupy ruchomej osłaniały w okręgach biskupich miejscowe oddziały i katolickich cywilów, którzy chcieli odejść. Kolumny szły na północ drogami, które wywiad amerykański uznawał wtedy za bezpieczne. Viet Minh nie zatrzymał odwrotu, a Francuzi ponieśli niewielkie straty i nie wysadzili mostów. Część żołnierzy wietnamskich odmówiła wymarszu, a nowy premier Ngo Dinh Diem zaprotestował przeciw oddaniu terenu. Pod władzę Viet Minhu przeszła mniej więcej jedna trzecia delty, zamieszkana przez dwa lub trzy miliony ludzi. Francuzi trzymali odtąd głównie Hanoi, Hajfong i łączącą je drogę, a w Trung Gia zaczęły się rozmowy wojskowych o rozejmie.",
    "panstwa": [
-    "Francja",
-    "Wietnam"
-   ]
+    "Francja"
+   ],
+   "opisZrodla": "1) [É. de Fleurian, 1er régiment de tirailleurs marocains. Indochine 1947-1956, les-tirailleurs.fr, 2023](https://www.les-tirailleurs.fr/documents/d85fc4fc-f447-4c4f-8462-89d8b585b481/afficher); 2) [Telegram konsula w Hanoi P. M. Camerona, 30 czerwca 1954, FRUS 1952-1954, t. XIII, cz. 2, dok. 1006](https://history.state.gov/historicaldocuments/frus1952-54v13p2/d1006); 3) [Current Intelligence Bulletin, CIA, 26 czerwca 1954](https://archive.org/details/cia-readingroom-document-03001370); 4) [Current Intelligence Bulletin, CIA, 29 czerwca 1954](https://archive.org/details/cia-readingroom-document-03001372); 5) [Withdrawal in the Delta, The Economist, 10 lipca 1954, s. 102-103](https://archive.org/details/sim_economist_1954-07-10_172); 6) [INDO-CHINA, Time, 12 lipca 1954](https://content.time.com/time/subscriber/article/0,33009,860958-2,00.html)",
+   "opisUwagi": "Według CIA odwrót zaczął się już około 21 czerwca i miał się skończyć 1 lipca; daty 28 czerwca-4 lipca podaje historia pułku marokańskiego. Ludność: 2 mln (The Economist) lub 3 mln (Time).",
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw84-1-8"
   },
   {
    "rok": 1954,
@@ -5021,36 +5029,38 @@
    "id": "ruch-transport-morski-z-hajfongu-do-sajgonu-w-ramach-passage-to-freedom-1954",
    "kat": "indochiny-1954",
    "typ": "ruch",
-   "nazwa": "Transport morski z Hajfongu do Sajgonu w ramach Passage to Freedom",
-   "data": "sierpień – grudzień 1954 r.",
-   "strona": "Stany Zjednoczone",
+   "nazwa": "Uchodźcy z Północy → na Południe",
+   "data": "sierpień 1954 r.-18 maja 1955 r.",
+   "strona": "ludność cywilna",
    "pkt": [
     [
-     20.86,
-     106.68
+     20.434,
+     106.177
     ],
     [
-     17.6,
-     108.45
+     20.865,
+     106.683
     ],
     [
-     10.1,
-     107.25
+     10.346,
+     107.084
     ],
     [
-     10.78,
-     106.7
+     10.823,
+     106.63
     ]
    ],
-   "kolor": "#e040fb",
+   "kolor": "#ffab40",
    "rodzajRuchu": "ewakuacja-morska",
    "grubosc": 6,
-   "opis": "Marynarka USA rozpoczęła w sierpniu przewóz uchodźców, żołnierzy i sprzętu na południe. Operacja trwała również w 1955 r.",
+   "opis": "Od sierpnia 1954 r. do 18 maja 1955 r. blisko 900 tys. mieszkańców Północy, głównie katolików z delty Rzeki Czerwonej, przeniosło się do Wietnamu Południowego. Układ genewski dawał cywilom 300 dni na wybór strefy, a wielu obawiało się władzy komunistów. Francja użyła całej floty w Indochinach i 30 samolotów C-47, a na jej prośbę USA przysłały zespół kontradm. Lorenza S. Sabina z 41 transportowcami. Ludzie schodzili się do przepełnionych obozów w Hanoi, Hai Duong i Hajfongu, skąd 16 sierpnia ruszył pierwszy okręt amerykański. Statki szły do Cap Saint-Jacques i Sajgonu, a w samym sierpniu przewieziono 177 tys. osób. Zespół CIA płk. Edwarda Lansdale’a rozpuszczał ulotki i hasła o Matce Boskiej idącej na Południe, choć on sam przyznał, że większość katolików nie potrzebowała zachęty. Na Północy władze utrudniały wydawanie zezwoleń, więc w Phat Diem utknęło 10 tys. ludzi, z których 8268 komisja międzynarodowa pomogła wywieźć do strefy francuskiej. DRW oskarżała z kolei Francuzów i duchownych o nakłanianie do wyjazdu. Sajgon zarejestrował przyjazd 550 824 osób morzem i 213 635 drogą lotniczą. Uchodźcy miesiącami czekali na ziemię w obozach, a katolicy stali się oparciem premiera Ngo Dinh Diema.",
    "panstwa": [
-    "Stany Zjednoczone",
-    "Wietnam",
-    "Francja"
-   ]
+    "Wietnam"
+   ],
+   "opisZrodla": "1) [W. J. Webb, The Joint Chiefs of Staff and the Prelude to the War in Vietnam, 1954-1959, Office of Joint History, Waszyngton 2007, s. 98-100](https://archive.org/details/jointchiefsofsta00webb); 2) [First Interim Report of the International Commission for Supervision and Control in Viet-Nam, Government of India, 1955, s. 24-26](https://archive.org/details/dli.csl.58); 3) [Fourth Interim Report of the International Commission for Supervision and Control in Viet-Nam, Government of India, 1955, s. 40](https://archive.org/details/dli.csl.549); 4) [T. L. Ahern Jr., CIA and the House of Ngo. Covert Action in South Vietnam, 1954-1963, Center for the Study of Intelligence, CIA, s. 38-40](https://archive.org/details/CIAAndTheHouseOfNgoCovertActionInSouthVietnam1954-1963); 5) A. Dmochowski, Wietnam 1962-1975, Bellona, Warszawa 2003, s. 50; 6) [R. H. Whitlow, U.S. Marines in Vietnam. The Advisory and Combat Assistance Era, 1954-1964, USMC, Waszyngton 1977, s. 16](https://archive.org/details/TheAdvisoryAndCombatAssistanceEra)",
+   "opisUwagi": "Liczba przybyłych do 20 lipca 1955 r.: 892 876 według danych Sajgonu i Hanoi zebranych przez komisję, około 900 tys. według Departamentu Stanu USA; amerykańska marynarka podaje 807 tys. ewakuowanych. Strony obwiniały się o przymus.",
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw84-2-3"
   },
   {
    "rok": 1954,
@@ -5499,6 +5509,387 @@
    ],
    "zrodloInformacji": "dokument-ruchy-1954",
    "rodzajRuchu": "odwrot"
+  },
+  {
+   "rok": 1954,
+   "rokDo": 1954,
+   "id": "zw75-1-3",
+   "kat": "dyplomacja-1954",
+   "typ": "znacznik",
+   "nazwa": "Rozmowy o Korei w Genewie",
+   "data": "26 kwietnia - 15 czerwca 1954 r.",
+   "lat": 46.2266,
+   "lng": 6.1404,
+   "kolor": "#ffd740",
+   "symbol": "rozmowy",
+   "rozmiar": 0.75,
+   "opis": "Od 26 kwietnia do 15 czerwca 1954 r. w Genewie bezskutecznie rozmawiano o pokojowym zjednoczeniu Korei. Konferencję polityczną zapowiadał rozejm, a jej zwołanie uzgodnili w lutym w Berlinie ministrowie czterech mocarstw. Po jednej stronie zasiadły Republika Korei i 15 państw, które wysłały jej wojska, po drugiej Korea Północna, Chiny i Związek Radziecki. Minister Południa Pyun Yung-tai chciał wolnych wyborów tylko na Północy i nie zgadzał się na równoczesne odejście wojsk ONZ i chińskich. Minister Północy gen. Nam Il proponował wybory przygotowane przez wspólną komisję i wycofanie obcych wojsk w pół roku. Amerykański sekretarz stanu John Foster Dulles odrzucił ten plan i żądał nadzoru ONZ. Premier Chin Zhou Enlai zgodził się 22 maja na nadzór państw neutralnych, ale nie ONZ, którą uważał za stronę wojny. 15 czerwca szesnaście państw ogłosiło, że bez uznania roli ONZ i naprawdę wolnych wyborów dalsze rozmowy nie mają sensu. Ostatnią propozycję Zhou, by po prostu obiecać powrót do rozmów, zablokował amerykański delegat Walter Bedell Smith. Rozejm pozostał jedyną podstawą spokoju na półwyspie, a obie strony obwiniały się o zerwanie obrad.",
+   "opisZrodla": "1) [„The Department of State Bulletin” 30, nr 783, 28 czerwca 1954; 31, nr 784, 5 lipca 1954, s. 973-974, 15-16](https://archive.org/details/sim_department-of-state-bulletin_1954-06-28_30_783); 2) [Li Chuang, Tu Po, How the U.S. Wrecked the Korean Discussions, „People’s China”, Pekin, 1954, nr 13 (lipiec), s. 11-13](https://www.marxists.org/subject/china/peoples-china/1954/PC1954-13-OCR-sm.pdf); 3) [„The Economist”, 1 maja 1954, s. 359, 386](https://archive.org/details/sim_economist_1954-05-01_171)",
+   "opisUwagi": "Przebieg ostatniego posiedzenia opisano tu według „People’s China”; amerykański biuletyn podaje tylko wspólną deklarację szesnastu państw.",
+   "panstwa": [
+    "Korea",
+    "Stany Zjednoczone",
+    "Chiny",
+    "ZSRR"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw75-1-3"
+  },
+  {
+   "rok": 1954,
+   "rokDo": 1954,
+   "id": "zw84-1-5",
+   "kat": "konflikty-1954",
+   "typ": "znacznik",
+   "nazwa": "Operacja Atlante w Annamie",
+   "data": "20 stycznia - marzec 1954 r.",
+   "lat": 13.09546,
+   "lng": 109.32094,
+   "kolor": "#ff5252",
+   "symbol": "ofensywa",
+   "opis": "Od 20 stycznia do końca marca 1954 r. wojska francuskie i wietnamska armia cesarza Bao Daia prowadziły w nadmorskim Annamie operację „Atlante”. Viet Minh rządził tam od ośmiu lat Strefą V, pasem wybrzeża długości 400 km z ponad 3 mln mieszkańców. Gen. Henri Navarre uznawał to natarcie za główne zadanie kampanii i powierzył je gen. Groutowi de Beaufort. Pierwszy etap przewidywał użycie 14 batalionów, drugi 24, a obrońcy mieli około 30 tys. ludzi, w większości z oddziałów miejscowych. Na początku około 2000 komandosów zajęło z morza port Tuy Hoa, a od południa nadeszły trzy grupy ruchome. 27 stycznia pułki 108 i 803 Viet Minhu, zamiast bronić wybrzeża, uderzyły w głębi kraju na północ od Kontum i Francuzi opuścili to miasto w lutym. Drugi etap rozpoczęło 12 marca lądowanie w Qui Nhon, a w następnych dniach zbuntowały się dwa nowe bataliony wietnamskie. Zajęto około 200 km wybrzeża, jednak trzeci etap, obliczony na 33 bataliony, odwołano po klęsce pod Dien Bien Phu. Administracji gubernatora Pham Van Giao wypłacono 50 z potrzebnych 240 mln piastrów i zarzucano jej korupcję. Operacja związała odwody, których brakowało w Tonkinie, a już w czerwcu Francuzi wycofywali się z An Khe i Song Cau.",
+   "opisZrodla": "1) [M. Grintchenko, La Pacification à travers l’exemple de l’opération ATLANTE (Indochine 1954), streszczenie pracy, CDEM, 1998](https://bibliotheques-numeriques.defense.gouv.fr/koha/documents/cdem/D617.pdf); 2) M. Windrow, Francuskie Indochiny 1946-54 (The French Indochina War 1946-54), Osprey, s. 40; 3) [Current Intelligence Bulletin, CIA, 24 stycznia 1954](https://archive.org/details/cia-readingroom-document-02993965); 4) [Vo Nguyen Giap, People’s War, People’s Army, Foreign Languages Publishing House, Hanoi 1961 (przedruk 1962), s. 202-205](https://archive.org/details/DTIC_AD0292744); 5) [Current Intelligence Bulletin, CIA, 29 czerwca 1954](https://archive.org/details/cia-readingroom-document-03001372)",
+   "opisUwagi": "Opuszczenie Kontum: 7 lutego (M. Grintchenko) lub 17 lutego (Vo Nguyen Giap). Łącznych strat w operacji źródła nie podają.",
+   "panstwa": [
+    "Francja"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw84-1-5"
+  },
+  {
+   "rok": 1954,
+   "rokDo": 1954,
+   "id": "zw84-1-9",
+   "kat": "ruchy-indochiny-1954",
+   "typ": "ruch",
+   "nazwa": "308. Dywizja Viet Minhu idzie na Luang Prabang",
+   "data": "26 stycznia-18 lutego 1954 r.",
+   "strona": "Wietnam",
+   "pkt": [
+    [
+     21.386,
+     103.023
+    ],
+    [
+     21.078,
+     102.506
+    ],
+    [
+     20.692,
+     101.984
+    ],
+    [
+     20.05,
+     102.25
+    ]
+   ],
+   "kolor": "#f48fb1",
+   "rodzajRuchu": "natarcie",
+   "grubosc": 5,
+   "opis": "Od 26 stycznia do 18 lutego 1954 r. 308. Dywizja Viet Minhu przeszła spod Dien Bien Phu do północnego Laosu i zagroziła królewskiej stolicy, Luang Prabang. Gen. Vo Nguyen Giap wydał rozkaz tego samego dnia, w którym odłożył szturm na Dien Bien Phu, a jego wojska miały odciągnąć francuskie odwody. Dywizja wyruszyła mniej więcej dwie godziny po otrzymaniu rozkazu i działała razem z oddziałami Pathet Lao. Pod Muong Khoa rozbiła batalion Legii Cudzoziemskiej, który pilnował linii posterunków wzdłuż rzeki Nam Hu. Na początku lutego jej czołówki były niecałe 100 km od Luang Prabang. Inne oddziały zajęły na północy Phong Saly. Marsz spowalniał brak ryżu, a Francuzi opóźniali go na drogach do miasta. Gen. Henri Navarre uznał obronę stolicy za konieczną z powodów politycznych i przerzucił tam sześć batalionów z delty Tonkinu, tak że miasta i podejść broniło 14 batalionów. Do szturmu nie doszło i 18 lutego dywizja ruszyła z powrotem pod Dien Bien Phu, ogłaszając wzięcie 300 jeńców. W delcie zostało Francuzom tylko 12 batalionów odwodu, a tamtejsza partyzantka nasiliła ataki na posterunki.",
+   "opisZrodla": "1) [Đại đoàn 308 trong Đông Xuân 1953-1954 và chiến dịch Điện Biên Phủ, Nhan Dan](https://special.nhandan.vn/Dai-doan-308-trong-chien-dich-Dien-Bien-Phu/index.html); 2) [Vo Nguyen Giap, People’s War, People’s Army, Foreign Languages Publishing House, Hanoi 1961 (przedruk 1962), s. 203-204](https://archive.org/details/DTIC_AD0292744); 3) [Current Intelligence Bulletin, CIA, 3 lutego 1954](https://archive.org/details/cia-readingroom-document-02993970); 4) [Current Intelligence Bulletin, CIA, 10 lutego 1954](https://archive.org/details/cia-readingroom-document-02993975); 5) [Current Intelligence Bulletin, CIA, 22 lutego 1954](https://archive.org/details/cia-readingroom-document-02993985); 6) [NSC Briefing: Indochina Military Situation, CIA, 4 lutego 1954](https://archive.org/details/cia-readingroom-document-cia-rdp79r00890a000200040009-2); 7) [NSC Briefing: Indochina Military Situation, CIA, 11 lutego 1954](https://archive.org/details/cia-readingroom-document-cia-rdp79r00890a000200040014-6); 8) [New Threat in Indo-China, The Economist, 13 lutego 1954, s. 449](https://archive.org/details/sim_economist_1954-02-13_170)",
+   "opisUwagi": "Straty francuskie znane są tylko z danych Viet Minhu: Nhan Dan pisze o batalionie, a Vo Nguyen Giap o całym pułku. Według CIA oddziały dywizji były w Laosie jeszcze 22 lutego.",
+   "panstwa": [
+    "Wietnam"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw84-1-9"
+  },
+  {
+   "rok": 1954,
+   "rokDo": 1954,
+   "id": "zw84-1-6a",
+   "kat": "konflikty-1954",
+   "typ": "znacznik",
+   "nazwa": "Dien Bien Phu: upadek Béatrice, Gabrielle i Anne-Marie",
+   "data": "13-17 marca 1954 r.",
+   "lat": 21.38602,
+   "lng": 103.02301,
+   "kolor": "#ff5252",
+   "symbol": "zdobycie",
+   "rozmiar": 0.75,
+   "opis": "Od 13 do 17 marca 1954 r. Viet Minh zdobył trzy wysunięte punkty obrony Dien Bien Phu: Béatrice (Him Lam), Gabrielle (Doc Lap) i północną część Anne-Marie (Ban Keo). Osłaniały one lotnisko od północy i wschodu, ale leżały za daleko od środka obozu, aby łatwo im pomóc. 13 marca o 17.00 działa ukryte na zboczach otworzyły ogień, a potem na Béatrice ruszyły dwa pułki 312. dywizji Le Trong Tana. Bronił jej III batalion 13. półbrygady Legii Cudzoziemskiej, a jego dowódca, mjr Paul Pégot, zginął od pocisku na początku walki. Ostatnia kompania zamilkła po północy, a z 750 obrońców ocalało niespełna dwustu. Następnego wieczoru dwa pułki 308. dywizji zaatakowały Gabrielle, bronioną przez V batalion 7. pułku strzelców algierskich. O świcie 15 marca kontratak czołgów i spadochroniarzy ugrzązł pod ostrzałem, więc ocalali Algierczycy wycofali się. Dowódca artylerii płk Charles Piroth, który zapewniał, że uciszy działa przeciwnika, odebrał sobie życie. Pod Gabrielle Francuzi stracili około 1000 ludzi, a Viet Minh, według zachodnich ocen, od 1000 do 2000 zabitych. Żołnierze 3. batalionu tajskiego opuścili 17 marca Anne-Marie i samoloty odtąd lądowały tylko nocą.",
+   "opisZrodla": "1) [J. D. Plating, Failure in the Margins: Aerial Resupply at Dien Bien Phu, praca, Ohio State University 2000, s. 93-100](https://archive.org/details/DTIC_ADA384883); 2) [B. H. Hupe, The Generalship of General Henri E. Navarre during the Battle of Dien Bien Phu, praca, CGSC, Fort Leavenworth 1994, s. 62-66](https://archive.org/details/DTIC_ADA284497); 3) [Vo Nguyen Giap, People’s War, People’s Army, Foreign Languages Publishing House, Hanoi 1961 (przedruk 1962), s. 210-211](https://archive.org/details/DTIC_AD0292744); 4) M. Windrow, Francuskie Indochiny 1946-54 (The French Indochina War 1946-54), Osprey, s. 40",
+   "opisUwagi": "Szturm Gabrielle: wieczorem 14 marca (źródła zachodnie) lub dopiero o 2.00 w nocy (Vo Nguyen Giap). Strat Viet Minhu nie potwierdzają jego własne dane.",
+   "panstwa": [
+    "Wietnam"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw84-1-6a"
+  },
+  {
+   "rok": 1954,
+   "rokDo": 1954,
+   "id": "zw84-1-6c",
+   "kat": "konflikty-1954",
+   "typ": "znacznik",
+   "nazwa": "Plan amerykańskich nalotów pod Dien Bien Phu (Vulture)",
+   "data": "20 marca - koniec kwietnia 1954 r.",
+   "lat": 38.8951,
+   "lng": -77.0364,
+   "kolor": "#ff5252",
+   "symbol": "odrzucenie",
+   "rozmiar": 0.75,
+   "opis": "Od 20 marca do końca kwietnia 1954 r. Francja i Stany Zjednoczone rozważały w Waszyngtonie i Paryżu operację „Vautour” (Sęp, ang. „Vulture”), czyli amerykańskie naloty wokół oblężonego Dien Bien Phu. Rozmowy zaczęła wizyta szefa francuskiego sztabu gen. Paula Ely’ego, który przyjechał po upadku północnych punktów obrony. Przewodniczący Kolegium Połączonych Szefów Sztabów adm. Arthur Radford przedstawił mu, według relacji Ely’ego, uderzenie około 60 bombowców B-29 z Filipin i 150 samolotów z lotniskowców. Pozostali szefowie sztabów byli przeciwni, a gen. Matthew Ridgway ostrzegał przed większą wojną. 3 kwietnia przywódcy Kongresu zażądali udziału sojuszników, przede wszystkim Brytyjczyków, i pełnej niepodległości państw Indochin. W nocy z 4 na 5 kwietnia premier Joseph Laniel poprosił o naloty, ale prezydent Dwight Eisenhower odmówił działania bez spełnienia tych warunków. Komisja wojskowa zaproponowała także użycie trzech bomb jądrowych, lecz sekretarz stanu John Foster Dulles nie okazał zainteresowania. Minister Georges Bidault twierdził później, że Dulles oferował mu dwie takie bomby, czemu ten zaprzeczył. Amerykanie wypożyczyli za to samoloty transportowe C-47, 25 bombowców B-26 i 25 myśliwców Corsair. Londyn nie poparł interwencji, więc ponowną prośbę z końca kwietnia także odrzucono.",
+   "opisZrodla": "1) [The Joint Chiefs of Staff and the First Indochina War, 1947-1954, Office of Joint History, Waszyngton 2004, s. 154-164](https://archive.org/details/DTIC_ADA434590); 2) [R. F. Futrell, The Advisory Years to 1965, Office of Air Force History, Waszyngton 1981, s. 19-25](https://archive.org/details/DTIC_ADA100569); 3) [J. E. Fair, From Colonialism to Containment: Why American Forces Did Not Intervene at Dien Bien Phu, praca, North Carolina State University 1996, s. 112-113, 140-143](https://archive.org/details/DTIC_ADA309028)",
+   "opisUwagi": "Relacje Ely’ego i Radforda o tym, co obiecano, są sprzeczne. Rzekoma oferta bomb jądrowych znana jest tylko z relacji Bidaulta.",
+   "panstwa": [
+    "Stany Zjednoczone",
+    "Francja"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw84-1-6c"
+  },
+  {
+   "rok": 1954,
+   "rokDo": 1954,
+   "id": "zw84-1-6b",
+   "kat": "konflikty-1954",
+   "typ": "znacznik",
+   "nazwa": "Dien Bien Phu: bitwa o pięć wzgórz",
+   "data": "30 marca - 5 kwietnia 1954 r.",
+   "lat": 21.38602,
+   "lng": 103.02301,
+   "kolor": "#ff5252",
+   "symbol": "bitwa",
+   "rozmiar": 0.75,
+   "opis": "Od 30 marca do 5 kwietnia 1954 r. Viet Minh walczył z Francuzami o pięć wzgórz osłaniających od wschodu środek obozu Dien Bien Phu. Były to pozycje Dominique i Eliane nad rzeką Nam Yum, które przeciwnik oznaczał literami i cyframi. Gen. Vo Nguyen Giap chciał z nich ostrzeliwać z bliska schron dowództwa i mosty. Obroną kierował ppłk Pierre Langlais, który rankiem 30 marca obszedł wzgórza i wzmocnił ich załogi. O 18.00 po ostrzale artylerii ruszyła 312. dywizja i w pół godziny zajęła Dominique 1, a potem Dominique 2 oraz Eliane 1 po drugiej stronie drogi. Natarcie zatrzymał ogień na wprost baterii haubic z Dominique 3, a po sześciu godzinach kontratak odzyskał połowę Eliane 2 (wzgórze A1 na mapach wietnamskich). Na zachodzie 308. dywizja szturmowała pozycje Huguette przy pasie startowym i zdobyła jedną z nich 2 kwietnia rano. W nocy na 5 kwietnia mjr Marcel Bigeard odparł atak na Huguette 6, a rano lotnictwo zadało cofającym się ciężkie straty. Francuzi stracili w pięć dni 2093 ludzi, a zrzucany po kawałku II batalion 1. pułku strzelców spadochronowych nie wyrównał ubytku. Giap utrzymał trzy wzgórza, przerwał jednak szturmy i przeszedł do powolnego zacieśniania okopów.",
+   "opisZrodla": "1) [J. D. Plating, Failure in the Margins: Aerial Resupply at Dien Bien Phu, praca, Ohio State University 2000, s. 101-111](https://archive.org/details/DTIC_ADA384883); 2) [B. H. Hupe, The Generalship of General Henri E. Navarre during the Battle of Dien Bien Phu, praca, CGSC, Fort Leavenworth 1994, s. 69-72](https://archive.org/details/DTIC_ADA284497); 3) [Vo Nguyen Giap, People’s War, People’s Army, Foreign Languages Publishing House, Hanoi 1961 (przedruk 1962), s. 212-213](https://archive.org/details/DTIC_AD0292744); 4) M. Windrow, Francuskie Indochiny 1946-54 (The French Indochina War 1946-54), Osprey, s. 40",
+   "opisUwagi": "Strat Viet Minhu w tych dniach źródła nie rozdzielają od całego kwietnia, za który zachodni autorzy podają około 6 tys. zabitych. O zdobyciu Eliane 2 w całości Vo Nguyen Giap nie pisze.",
+   "panstwa": [
+    "Wietnam"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw84-1-6b"
+  },
+  {
+   "rok": 1954,
+   "rokDo": 1954,
+   "id": "zw84-1-6d",
+   "kat": "konflikty-1954",
+   "typ": "znacznik",
+   "nazwa": "Ostatni szturm i upadek Dien Bien Phu",
+   "data": "1-7 maja 1954 r.",
+   "lat": 21.38602,
+   "lng": 103.02301,
+   "kolor": "#ff5252",
+   "symbol": "kapitulacja",
+   "rozmiar": 1.35,
+   "opis": "Od 1 do 7 maja 1954 r. Viet Minh przeprowadził ostatni szturm na Dien Bien Phu, zakończony wzięciem do niewoli dowództwa i ocalałej załogi. Pod koniec kwietnia obrońcy zajmowali już tylko obszar o boku około 2 km, żyli na połowie racji i mieli 3250 piechurów zdolnych do walki. Monsunowe deszcze zalewały okopy i schrony, a około 3 tys. rannych czekało na pomoc 19 lekarzy. Wieczorem pierwszego dnia natarcie objęło jednocześnie pozycje Eliane, Dominique i Huguette, bronione przez legionistów i spadochroniarzy. Oddziały Le Quang Ba zdobyły najpierw wzgórze C1, a o Eliane 2, czyli A1, walczyły kilka dni. Od 3 do 5 maja zrzucono jeszcze część 1. kolonialnego batalionu spadochronowego. W nocy z 6 na 7 maja pod Eliane 2 wybuchł podziemny ładunek, po czym wzgórze padło. Gen. René Cogny polecił przez radio nie wywieszać białej flagi, więc gen. Christian de Castries kazał niszczyć broń i przerwać ogień po południu. O 17.30 Wietnamczycy zajęli schron dowództwa, a odcięty na południu punkt Isabelle z ponad 2 tys. żołnierzy uległ w nocy. Następnego dnia minister Georges Bidault przedstawił w Genewie francuskie warunki rozejmu, już bez głównego atutu wojskowego.",
+   "opisZrodla": "1) [B. H. Hupe, The Generalship of General Henri E. Navarre during the Battle of Dien Bien Phu, praca, CGSC, Fort Leavenworth 1994, s. 73-75](https://archive.org/details/DTIC_ADA284497); 2) [Vo Nguyen Giap, People’s War, People’s Army, Foreign Languages Publishing House, Hanoi 1961 (przedruk 1962), s. 215-216](https://archive.org/details/DTIC_AD0292744); 3) [Le Quang Ba (oprac. Mai Vui), Nhung tran danh phia dong (Walki na wschodzie), Nhan Dan, z tomu Dien Bien Phu – Tran thang the ky, wyd. Chinh tri Quoc gia Su that, 2004](https://special.nhandan.vn/nhungtrandanhphiadong/index.html); 4) [P. W. Shull, The Battle of Dien Bien Phu: Strategic, Operational and Tactical Failure, Army War College 1999, s. 19-22](https://archive.org/details/DTIC_ADA363910); 5) [Current Intelligence Bulletin, CIA, 9 maja 1954](https://archive.org/details/cia-readingroom-document-02058867); 6) M. Windrow, Francuskie Indochiny 1946-54 (The French Indochina War 1946-54), Osprey, s. 40",
+   "opisUwagi": "Początek ostatniej fazy: 1 maja (większość źródeł) lub 30 kwietnia o 17.00 (wspomnienia Le Quang Ba). Isabelle padła w nocy na 8 maja.",
+   "panstwa": [
+    "Wietnam"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw84-1-6d"
+  },
+  {
+   "rok": 1954,
+   "rokDo": 1954,
+   "id": "zw84-1-6e",
+   "kat": "ruchy-indochiny-1954",
+   "typ": "ruch",
+   "nazwa": "Jeńcy z Dien Bien Phu → marsz do obozów i powrót ocalałych",
+   "data": "maj - wrzesień 1954 r.",
+   "strona": "Wietnam",
+   "pkt": [
+    [
+     21.386,
+     103.023
+    ],
+    [
+     21.326,
+     103.919
+    ],
+    [
+     21.723,
+     104.911
+    ],
+    [
+     21.323,
+     105.402
+    ]
+   ],
+   "kolor": "#f48fb1",
+   "rodzajRuchu": "jency",
+   "grubosc": 5,
+   "opis": "Od 8 maja do początku września 1954 r. jeńcy z Dien Bien Phu przeszli do obozów Viet Minhu, a ocalali zostali wydani Francuzom. Do niewoli trafiło ponad 10 tys. żołnierzy Unii Francuskiej, wśród nich dowódca twierdzy gen. Christian de Castries. Kilka tysięcy z nich było rannych, wielu z długiego oblężenia wyszło wyczerpanych. Po rokowaniach Viet Minh zgodził się wydać ciężko rannych Europejczyków i Afrykanów, lecz nie Wietnamczyków, dzięki czemu samolotami wywieziono 858 osób. 24 maja zwolniono pielęgniarkę Geneviève de Galard. Resztę podzielono według stopni i narodowości, a potem poprowadzono pieszo na odległość do 700 km. Marsz w porze deszczowej trwał od 30 do 50 dni, a około 30 ludzi uciekło po drodze i dotarło do swoich. Oficerów trzymano osobno, a zwalnianie rozpoczęło się po zawarciu układu genewskiego, między innymi w Viet Tri nad Rzeką Czerwoną. Według danych francuskich z 10 542 jeńców wróciło 3290, przy czym oficerów 94%, a najmniej szeregowych. Strona wietnamska twierdziła, że jeńców traktowano dobrze, a historycy wskazują, że część z około 3300 zaginionych Indochińczyków mogła zostać wcielona do Wietnamskiej Armii Ludowej.",
+   "opisZrodla": "1) [Diên Biên Phu, les prisonniers et les blessés, Theatrum Belli](https://theatrum-belli.com/dien-bien-phu-les-prisonniers-et-les-blesses/?pdf=352153); 2) [B. H. Hupe, The Generalship of General Henri E. Navarre during the Battle of Dien Bien Phu, praca, CGSC, Fort Leavenworth 1994, s. 75](https://archive.org/details/DTIC_ADA284497); 3) M. Windrow, Francuskie Indochiny 1946-54 (The French Indochina War 1946-54), Osprey, s. 40; 4) [Current Intelligence Bulletin, CIA, 15 maja 1954](https://archive.org/details/cia-readingroom-document-03006386); 5) [Vo Nguyen Giap, People’s War, People’s Army, Foreign Languages Publishing House, Hanoi 1961 (przedruk 1962), s. 216](https://archive.org/details/DTIC_AD0292744)",
+   "opisUwagi": "Liczba jeńców: od ponad 9500 do 10 863; zaginionych nie można w całości liczyć jako zmarłych. Trasa marszu jest umowna, bo kolumny szły do różnych obozów.",
+   "panstwa": [
+    "Wietnam",
+    "Francja"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw84-1-6e"
+  },
+  {
+   "rok": 1954,
+   "rokDo": 1954,
+   "id": "zw84-1-7",
+   "kat": "konflikty-1954",
+   "typ": "znacznik",
+   "nazwa": "Zagłada grupy GM 100 pod An Khe",
+   "data": "24-29 czerwca 1954 r.",
+   "lat": 13.95,
+   "lng": 108.5,
+   "kolor": "#ff5252",
+   "symbol": "okrazenie",
+   "opis": "Od 24 do 29 czerwca 1954 r. Viet Minh rozbił francuską 100. grupę ruchomą (GM 100) podczas odwrotu z An Khe do Pleiku na Wyżynie Centralnej. Oddział utworzono wokół dwóch batalionów, które wcześniej walczyły w Korei, a od stycznia przerzucano go między zagrożonymi miastami. Po upadku Dien Bien Phu dowództwo nakazało 19 czerwca porzucić An Khe, żeby skrócić front. Kolumna płk. Barrou, licząca kilka tysięcy żołnierzy z dywizjonem haubic, wyszła o trzeciej nad ranem drogą nr 19, a za nią szło około 300 cywilów. Na 15. kilometrze, przy moście Dak Po, czekał od rana 96. pułk Nguyen Minh Chau, ukryty w wysokiej trawie. Około 14.20 zniszczył radiostację i kompanię sztabową, zabijając jej dowódcę, a ranny płk Barrou trafił do niewoli. Mimo nalotów B-26 kończyła się amunicja, dlatego wieczorem ocalali porzucili wozy i przedarli się lasem do spadochroniarzy na 22. kilometrze. Stamtąd razem z 42. grupą ruchomą doszli do Pleiku 29 czerwca, wciąż nękani ogniem. Francuzi stracili co najmniej 500-1000 ludzi, wszystkie działa i ponad 200 pojazdów; Viet Minh ogłosił wyeliminowanie 1900 żołnierzy. Droga nr 19 i An Khe przeszły pod kontrolę Viet Minhu na trzy tygodnie przed zawieszeniem broni.",
+   "opisZrodla": "1) [K. A. Luedeke, artykuł o zagładzie Groupement Mobile 100, „Armor”, styczeń-luty 2001, s. 29 n. (przedruk za zgodą)](https://a70thvets.com/file/Savage/G100/G100.htm); 2) [Le Van Thanh (Instytut Historii Wojskowości), Tran Dakpo (6/1954), Nhan Dan, 2024](https://special.nhandan.vn/tran-dakpo/index.html); 3) [M. Grintchenko, La Pacification à travers l’exemple de l’opération ATLANTE (Indochine 1954), streszczenie pracy, CDEM, 1998](https://bibliotheques-numeriques.defense.gouv.fr/koha/documents/cdem/D617.pdf); 4) [Current Intelligence Bulletin, CIA, 29 czerwca 1954](https://archive.org/details/cia-readingroom-document-03001372); 5) M. Windrow, Francuskie Indochiny 1946-54 (The French Indochina War 1946-54), Osprey, s. 40",
+   "opisUwagi": "Straty: ponad 500 (attaché USA), około 1000 (M. Grintchenko), 1900 (Viet Minh). Nazwisko dowódcy zapisuje się także „Barroux”.",
+   "panstwa": [
+    "Wietnam"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw84-1-7"
+  },
+  {
+   "rok": 1954,
+   "rokDo": 1954,
+   "id": "zw84-2-2",
+   "kat": "dyplomacja-1954",
+   "typ": "znacznik",
+   "nazwa": "Komisja Nadzoru i Kontroli: Indie, Polska, Kanada",
+   "data": "11 sierpnia 1954 r.",
+   "lat": 21.0245,
+   "lng": 105.84117,
+   "kolor": "#ffd740",
+   "symbol": "waga",
+   "rozmiar": 0.75,
+   "opis": "11 sierpnia 1954 r. w Hanoi rozpoczęła pracę Międzynarodowa Komisja Nadzoru i Kontroli w Wietnamie, złożona z przedstawicieli Indii, Polski i Kanady. Powołał ją układ genewski, chociaż Viet Minh proponował wcześniej nadzór samych walczących stron. Przewodniczył ambasador Indii M. J. Desai, delegacją polską kierował ambasador Przemysław Ogrodziński, a kanadyjską Sherwood Lett. Komisja nadzorowała przegrupowanie wojsk, wymianę jeńców, linię demarkacyjną oraz przywóz broni przez porty i lotniska. Już 13 sierpnia skłoniła obie strony do rozpoczęcia wymiany więźniów, którą spór o listy nazwisk wstrzymywał. Od września rozmieszczała 14 stałych zespołów inspekcyjnych, po siedem na północ i południe od linii, a do grudnia wysłała też 28 ruchomych. Pierwsza grupa polska liczyła 154 osoby, w większości wojskowych, a wojsko z trudem znajdowało oficerów mówiących po angielsku i francusku. Komisja mogła badać skargi i wydawać zalecenia, lecz za wykonanie układu odpowiadały same strony. W latach 1954-1975 w komisjach dla Wietnamu, Laosu i Kambodży służyło 1948 Polaków. Dla Polski Ludowej była to, po Korei, druga duża misja rozjemcza w Azji.",
+   "opisZrodla": "1) [First Interim Report of the International Commission for Supervision and Control in Viet-Nam, Government of India, 1955, s. 1-9, 17-19](https://archive.org/details/dli.csl.58); 2) [The Pentagon Papers, cz. III: The Geneva Accords, 1954, Departament Obrony USA, 1969, s. D-1](https://archive.org/details/204271-pentagon-papers-part-iii); 3) [J. Słowiak, Rekrutacja oficerów Wojska Polskiego do Międzynarodowej Komisji Nadzoru i Kontroli w Wietnamie, „Prace Historyczne” 2025, t. 152, z. 3, s. 645-659](https://ejournals.eu/en/journal_article_files/full_text/019b31c1-e2e1-7295-ba4c-7ebb803da3ad/download); 4) [K. Gaj, J. Zuziak, Wojsko polskie w międzynarodowych misjach pokojowych, „Przegląd Historyczno-Wojskowy” 2011, nr 5, s. 21-89](https://bazhum.muzhp.pl/media/texts/przeglad-historyczno-wojskowy/2011-tom-12-63-numer-5-238/przeglad_historyczno_wojskowy-r2011-t12_63-n5_238-s21-89.pdf)",
+   "opisUwagi": "Pierwszą polską grupę szacuje się na 154 osoby (J. Słowiak) lub około 160 (K. Gaj i J. Zuziak).",
+   "panstwa": [
+    "Indie",
+    "Polska",
+    "Kanada"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw84-2-2"
+  },
+  {
+   "rok": 1954,
+   "rokDo": 1954,
+   "id": "zw84-2-4",
+   "kat": "ruchy-indochiny-1954",
+   "typ": "ruch",
+   "nazwa": "Żołnierze i działacze Viet Minhu → na Północ",
+   "data": "26 sierpnia 1954 r.-16 maja 1955 r.",
+   "strona": "Wietnam",
+   "pkt": [
+    [
+     9.177,
+     105.152
+    ],
+    [
+     10.346,
+     107.084
+    ],
+    [
+     13.776,
+     109.224
+    ],
+    [
+     19.733,
+     105.9
+    ]
+   ],
+   "kolor": "#f48fb1",
+   "rodzajRuchu": "ewakuacja-morska",
+   "grubosc": 5,
+   "opis": "Od 26 sierpnia 1954 r. do 16 maja 1955 r. oddziały i działacze Viet Minhu przepłynęli z Wietnamu Południowego na Północ. Układ genewski nakazywał im zebrać się w czterech rejonach i opuścić je w ciągu 80, 100, 200 lub 300 dni. Przewóz objął głównie żołnierzy, ale także kadry, rannych, uczniów i rodziny. Jako pierwszy opróżniono rejon Ham Tan i Xuyen Moc, a stamtąd 25 września dotarła grupa do Sam Son w prowincji Thanh Hoa. Do końca października odpłynęli ludzie z Równiny Trzcin, a ostatni statek z półwyspu Ca Mau przybił 8 lutego 1955 r. Ostatnie jednostki opuściły środkowy Wietnam 16 maja, trzy dni przed terminem. DRW nie miała własnych dużych statków, więc woziły ich radzieckie i polskie; „Jan Kiliński” odbył 27 rejsów i według polskich autorów zabrał około 85 tys. osób. Żołnierzy dowoziła do burty francuska marynarka, a na północy schodzili na redzie do szalup i łodzi rybackich. Gen. Vo Nguyen Giap mówił o ponad 70 tys. przewiezionych wojskowych, a historycy szacują całość na blisko 100 tys. Na Południu zostały ukryte magazyny broni i około 10 tys. uzbrojonych ludzi.",
+   "opisZrodla": "1) [A. Makowski, K. Kubiak, Transport of Vietminh Units to the North by Polish Ship „Jan Kilinski”, Vietnam Center, Texas Tech University, 2002](https://www.vietnam.ttu.edu/events/2002_Symposium/2002Papers_files/kilinski.php); 2) [70 năm tập kết ra Bắc: Bước chuẩn bị cho sự nghiệp thống nhất đất nước, Wietnamska Unia Organizacji Przyjaźni (VUFO), 2024](https://vufo.org.vn/70-nam-tap-ket-ra-Bac-Buoc-chuan-bi-cho-su-nghiep-thong-nhat-dat-nuoc-25-109283.html); 3) [First Interim Report of the International Commission for Supervision and Control in Viet-Nam, Government of India, 1955, s. 11, 15-16](https://archive.org/details/dli.csl.58); 4) [Fourth Interim Report of the International Commission for Supervision and Control in Viet-Nam, Government of India, 1955, s. 3-4](https://archive.org/details/dli.csl.549); 5) A. Dmochowski, Wietnam 1962-1975, Bellona, Warszawa 2003, s. 50, 58",
+   "opisUwagi": "Liczby różnią się: ponad 70 tys. żołnierzy (Vo Nguyen Giap), około 85 tys. na samym „Kilińskim” (A. Makowski, K. Kubiak), około 100 tys. ogółem (A. Dmochowski).",
+   "panstwa": [
+    "Wietnam"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw84-2-4"
+  },
+  {
+   "rok": 1954,
+   "rokDo": 1954,
+   "id": "zw84-2-6",
+   "kat": "konflikty-1954",
+   "typ": "znacznik",
+   "nazwa": "Viet Minh wkracza do Hanoi",
+   "data": "10 października 1954 r.",
+   "lat": 21.0245,
+   "lng": 105.84117,
+   "kolor": "#ff5252",
+   "symbol": "zajecie-bez-walk",
+   "opis": "10 października 1954 r. 308. Dywizja Viet Minhu wkroczyła bez walki do Hanoi, które dzień wcześniej opuścili Francuzi. Układ genewski dawał im na oddanie miasta 80 dni, a obie strony podpisały protokół o przekazaniu go dzielnicami. Od 2 października do Hanoi przybywali urzędnicy i policjanci z Północy, żeby przejąć pocztę, wodociągi i elektrownię bez przerwy w pracy. Między 6 a 10 października przekazanie nadzorowało pięć ruchomych zespołów komisji międzynarodowej, które nie odnotowały żadnego incydentu. 9 października Francuzi opuścili flagę i ostatnie ciężarówki Legii przejechały mostem Doumera w stronę Hajfongu. W nocy saperzy podnieśli flagę DRW na Wieży Flagowej, a rano piechota wjechała radzieckimi ciężarówkami między tłumy mieszkańców. O 15.00 gen. mjr Vuong Thua Vu, dowódca dywizji i szef komitetu wojskowo-administracyjnego, odczytał apel Ho Chi Minha. Do miasta weszło według „Time” około 30 tys. żołnierzy. Wcześniej Hanoi, liczące 400 tys. mieszkańców, opuściło około 40 tys. osób, w tym prawie wszyscy francuscy kupcy. Miasto stało się stolicą Północy, a Francuzom na północy pozostał rejon Hajfongu.",
+   "opisZrodla": "1) [First Interim Report of the International Commission for Supervision and Control in Viet-Nam, Government of India, 1955, s. 13-15](https://archive.org/details/dli.csl.58); 2) [W. J. Webb, The Joint Chiefs of Staff and the Prelude to the War in Vietnam, 1954-1959, Office of Joint History, Waszyngton 2007, s. 32](https://archive.org/details/jointchiefsofsta00webb); 3) [The Last Days of Hanoi, The Economist, 9 października 1954, s. 112-113](https://archive.org/details/sim_economist_1954-10-09_173); 4) [INDO-CHINA: The Fall of Hanoi, Time, 18 października 1954](https://content.time.com/time/subscriber/article/0,33009,936509,00.html); 5) [Giờ phút lịch sử quốc kỳ Việt Nam tung bay trên Cột cờ Hà Nội, Nhan Dan](https://special.nhandan.vn/gio-phut-lich-su-quoc-ky-Viet-Nam/index.html)",
+   "panstwa": [
+    "Wietnam"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw84-2-6"
+  },
+  {
+   "rok": 1954,
+   "rokDo": 1954,
+   "id": "zw85-1-1",
+   "kat": "dyplomacja-1954",
+   "typ": "znacznik",
+   "nazwa": "Ngo Dinh Diem premierem",
+   "data": "7 lipca 1954 r.",
+   "lat": 10.82302,
+   "lng": 106.62965,
+   "kolor": "#ffd740",
+   "symbol": "zmiana-rzadu",
+   "rozmiar": 0.75,
+   "opis": "7 lipca 1954 r. w Sajgonie Ngo Dinh Diem utworzył rząd Państwa Wietnamu, dwa tygodnie przed końcem konferencji genewskiej. Jego poprzednik, książę Buu Loc, podał się do dymisji w połowie czerwca, po klęsce pod Dien Bien Phu. Nowego premiera wybrał przebywający we Francji szef państwa Bao Dai, dawny cesarz. Diem, katolik z rodziny mandaryńskiej, nie sprawował urzędu od 1933 r., a wcześniej odrzucał propozycje Bao Daia i Ho Chi Minha. Gabinet miał dziewięć ministerstw, z których premier zachował dla siebie obronę i sprawy wewnętrzne. Ważne stanowiska objęli krewni, a głównym doradcą został brat, Ngo Dinh Nhu. Rząd sprzeciwił się podziałowi kraju i nie podpisał układów genewskich. Diem nie miał własnej partii masowej, a policję stolicy kontrolowała organizacja Binh Xuyen, zaś w kraju działało co najmniej sześć odrębnych sił zbrojnych. Prezydent USA Dwight Eisenhower obiecał mu w październiku bezpośrednią pomoc, która w pierwszym roku sięgnęła około 400 mln dolarów. Dzień 7 lipca ogłoszono potem świętem państwowym, a Diem rządził do listopada 1963 r.",
+   "opisZrodla": "1) [W. J. Webb, The Joint Chiefs of Staff and the Prelude to the War in Vietnam, 1954-1959, Office of Joint History, Waszyngton 2007, s. 3-5](https://archive.org/details/jointchiefsofsta00webb); 2) A. Dmochowski, Wietnam 1962-1975, Bellona, Warszawa 2003, s. 54-56; 3) [T. L. Ahern Jr., CIA and the House of Ngo. Covert Action in South Vietnam, 1954-1963, Center for the Study of Intelligence, CIA, s. 22-33](https://archive.org/details/CIAAndTheHouseOfNgoCovertActionInSouthVietnam1954-1963)",
+   "panstwa": [
+    "Wietnam"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw85-1-1"
+  },
+  {
+   "rok": 1954,
+   "rokDo": 1954,
+   "id": "zw93-2-3",
+   "kat": "represje-1954",
+   "typ": "znacznik",
+   "nazwa": "Atak na autobus w Ma’ale Akrabim",
+   "data": "17 marca 1954 r.",
+   "lat": 30.9072,
+   "lng": 35.1306,
+   "kolor": "#69f0ae",
+   "symbol": "zamach",
+   "opis": "17 marca 1954 r. około południa napastnicy ostrzelali izraelski autobus na przełęczy Ma’ale Akrabim (Przełęczy Skorpionów) na pustyni Negew. Wóz firmy Egged wracał nieregularnym kursem z Ejlatu do Beer Szewy i wiózł kilkanaście osób. Kto zlecił napad, nigdy nie ustalono. Rząd Izraela obwinił grupę z Jordanii i podał, że zna nazwiska trzech jej członków. Zginęło 11 osób, dziewięciu mężczyzn i dwie kobiety, wśród nich kierowca. Strzelano z zasadzki, a uratowały się cztery osoby, w tym ranna dziewczyna w mundurze i małe dziecko. Tropiciele z obserwatorami ONZ szli za śladami na wschód, lecz zgubili je ponad 11 km przed granicą. W Mieszanej Komisji Rozejmowej przewodniczący, Amerykanin Elmo Hutchison, wstrzymał się od głosu, bo uznał dowody za niewystarczające. Izrael wycofał się wtedy z komisji, a Jordania odrzuciła oskarżenie i twierdziła, że sprawcy nie opuścili Izraela. Premier Mosze Szaret nie zgodził się na wielki odwet, ale 28 marca wojsko izraelskie zaatakowało jordańską wieś Nahalin, gdzie zginęło od ośmiu do jedenastu osób.",
+   "opisZrodla": "1) [S/3252, raport szefa obserwatorów ONZ, 19 czerwca 1954 r.](https://www.un.org/unispal/document/auto-insert-179328/); 2) [Statement to the Knesset by Prime Minister Sharett on the Ma’aleh Akrabim incident, 24 marca 1954 r., Jewish Virtual Library](https://jewishvirtuallibrary.org/statement-to-the-knesset-by-prime-minister-sharett-on-the-ma-aleh-akrabim-incident); 3) [L. Rokach, Israeli State Terrorism: An Analysis of the Sharett Diaries, „Journal of Palestine Studies”, t. 9, nr 3, 1980](https://digitalprojects.palestine-studies.org/jps/fulltext/38620); 4) [Israel’s Aggression Prior to the 1956 Attack on Egypt, League of Arab States, Secretariat General, Palestine Department, Kair 1957, s. 70-72](https://archive.org/details/israels-aggression-prior-to-the-1956-attack-on-egypt); 5) [The Jewish Chronicle, Londyn, 26 marca 1954 r.](https://archive.org/details/sim_jewish-chronicle_the-jewish-chronicle_1954-03-26_4431)",
+   "opisUwagi": "Livia Rokach podaje, że Hutchison podejrzewał napastników z samego Izraela, a szef sztabu Mosze Dajan nie był pewien, czy była to zorganizowana arabska grupa.",
+   "panstwa": [
+    "Izrael"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw93-2-3"
+  },
+  {
+   "rok": 1954,
+   "rokDo": 1954,
+   "id": "zw93-2-4",
+   "kat": "konflikty-1954",
+   "typ": "znacznik",
+   "nazwa": "Sprawa Lawona",
+   "data": "lipiec 1954 r.",
+   "lat": 31.2001,
+   "lng": 29.9187,
+   "kolor": "#ff5252",
+   "symbol": "dynamit",
+   "opis": "W lipcu 1954 r. siatka izraelskiego wywiadu wojskowego podkładała w Kairze i Aleksandrii ładunki pod egipskie i zachodnie budynki. Sprawcy chcieli, by winę przypisano Egipcjanom, a Brytyjczycy odłożyli wyjście ze strefy Kanału. Grupę zwerbował wśród egipskich Żydów Awraham Dar, a na początku roku przejął ją Awraham Seidenberg. Rozkaz przyszedł z wywiadu wojskowego, którym kierował Binjamin Gibli, a premier Mosze Szaret dowiedział się o wszystkim dopiero po wpadce. 2 lipca trzy małe ładunki uszkodziły pocztę w Aleksandrii, a 14 lipca bomby w amerykańskich ośrodkach kultury w obu miastach. 23 lipca pod aleksandryjskim kinem Rio ładunek zapalił się w kieszeni Philipa Natansona, którego policja złapała, a potem wykryła resztę siatki. Dar i Seidenberg uniknęli aresztowania, a dwaj zatrzymani odebrali sobie życie w więzieniu. Sąd wojskowy w Kairze skazał na śmierć Moszego Marzuka i Szmuela Azara, których powieszono 31 stycznia 1955 r. Minister obrony Pinchas Lawon zaprzeczał, że wydał polecenie, ale odszedł, a dopiero komisja z 1960 r. uznała go za niewinnego. Dawid Ben Gurion nie przyjął tego orzeczenia i spór o rozkaz latami dzielił izraelskich polityków.",
+   "opisZrodla": "1) [The Lavon Affair, Jewish Virtual Library](https://jewishvirtuallibrary.org/the-lavon-affair); 2) [L. Rokach, Israeli State Terrorism: An Analysis of the Sharett Diaries, „Journal of Palestine Studies”, t. 9, nr 3, 1980](https://digitalprojects.palestine-studies.org/jps/fulltext/38620); 3) [Developments of the Quarter: Comment and Chronology, „The Middle East Journal”, t. 9, nr 2, 1955, s. 168](https://archive.org/details/sim_middle-east-journal_spring-1955_9_2); 4) [Tafasil akbar amalijjat tadżassus (po arabsku), ośrodek badań dziennika „Al-Dżumhurijja”, Kair, 12 października 2022 r.](https://www.gomhuriaonline.com/Gomhuria/1142173.html)",
+   "opisUwagi": "Nie ma zgody, kto wydał rozkaz: komisja z 1960 r. oczyściła Lawona, a ogłoszony w 2015 r. dziennik sekretarza Ben Guriona go obciąża. Rokach podaje, że sabotaż trwał do 27 lipca.",
+   "panstwa": [
+    "Izrael"
+   ],
+   "zrodloInformacji": "kronika-zimna-wojna",
+   "kronika": "zw93-2-4"
   }
  ]
 }
