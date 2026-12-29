@@ -2,7 +2,7 @@
 //   node minigry/narzedzia/mapki-pieczeci.js        Mapka: [rok, [zachód, południe, wschód, północ], dokładność w px]   (odwzorowanie Mercatora)
 'use strict';
 const fs = require('fs'), path = require('path'), { graniceRoku } = require('../../mapa-historyczna/narzedzia/granice.js');
-const MAPKI = { swiat: [2026, [-92, -43, 96, 67], .9], okolica: [2026, [12.2, 46.7, 20.4, 50.2], .7], kotlina: [2026, [15.36, 50.63, 16.2, 50.96], .7] };
+const MAPKI = { swiat: [2026, [-92, -43, 96, 67], .9], glob: [2026, [-130, -45, 152, 71], .8], australia: [2026, [128.5, -38.2, 144.5, -26.5], .7], okolica: [2026, [12.2, 46.7, 20.4, 50.2], .7], kotlina: [2026, [15.36, 50.63, 16.2, 50.96], .7] };
 const RAD = Math.PI / 180, W = 1000, z1 = v => Math.round(v * 10) / 10, merc = f => Math.log(Math.tan(Math.PI / 4 + f * RAD / 2)) / RAD;
 const tnij = (p, wew, prz) => { const w = []; for (let i = 0; i < p.length; i++) { const a = p[(i + p.length - 1) % p.length], b = p[i]; if (wew(b)) { if (!wew(a)) w.push(prz(a, b)); w.push(b); } else if (wew(a)) w.push(prz(a, b)); } return w; };
 const os = (k, v) => (a, b) => { const t = (v - a[k]) / (b[k] - a[k]); return [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t]; };

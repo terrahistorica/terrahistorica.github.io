@@ -15,7 +15,7 @@
     const hasla = p.odp.map(o => rdzen(o) || prosto(o));
     if (hasla.includes(r)) return 'tak';
     for (const [wz, k] of p.blisko || []) if (new RegExp(wz).test(t)) return { blisko: k };
-    return hasla.some(h => h.length > 5 && odl(h, r) <= (h.length > 9 ? 2 : 1)) ? 'tak' : 'nie';
+    return !p.scisle && hasla.some(h => h.length > 5 && odl(h, r) <= (h.length > 9 ? 2 : 1)) ? 'tak' : 'nie';
   }
   const RAD = Math.PI / 180, merc = f => Math.log(Math.tan(Math.PI / 4 + f * RAD / 2)) / RAD;
   const xy = (m, lat, lng) => { const s = m.w / (m.b[2] - m.b[0]); return [(lng - m.b[0]) * s, (merc(m.b[3]) - merc(lat)) * s]; };

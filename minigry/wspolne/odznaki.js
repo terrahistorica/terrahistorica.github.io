@@ -85,7 +85,10 @@
     odznaka: '<path d="M24 3l17 6v13c0 11-7 18-17 23C14 40 7 33 7 22V9z"/><path class="w" d="M24 13l3 7 7 1-5 5 1 7-6-4-6 4 1-7-5-5 7-1z"/>',
     siodemka: '<path d="M24 3l6 4 7-1 2 7 6 4-3 7 3 7-6 4-2 7-7-1-6 4-6-4-7 1-2-7-6-4 3-7-3-7 6-4 2-7 7 1z"/><path class="w" d="M17 16h14L22 33"/>',
     busola: '<circle cx="24" cy="24" r="21"/><path class="w" d="M31 17l-4 10-10 4 4-10zM24 6v4M24 38v4M6 24h4M38 24h4"/>',
-    klucz2: '<path d="M15 12a12 12 0 1 0 0 24 12 12 0 0 0 11-8h5v6h6v-6h7v-8H26a12 12 0 0 0-11-8z"/><circle class="w" cx="14" cy="24" r="4"/>'
+    klucz2: '<path d="M15 12a12 12 0 1 0 0 24 12 12 0 0 0 11-8h5v6h6v-6h7v-8H26a12 12 0 0 0-11-8z"/><circle class="w" cx="14" cy="24" r="4"/>',
+    maska: '<path d="M4 14c7-4 13-3 20 1 7-4 13-5 20-1 1 12-4 20-12 20-4 0-6-3-8-6-2 3-4 6-8 6-8 0-13-8-12-20z"/><path class="w" d="M11 21c3-3 7-2 8 2-3 2-6 2-8-2zM37 21c-3-3-7-2-8 2 3 2 6 2 8-2z"/>',
+    orbita: '<circle cx="24" cy="24" r="12"/><path class="w" d="M17 20c4 2 9 0 12-3M15 27c6 2 12 2 17-2"/><circle cx="41" cy="11" r="4"/><circle cx="7" cy="37" r="3"/>',
+    laki3: '<circle cx="24" cy="13" r="10"/><circle cx="12" cy="33" r="10"/><circle cx="36" cy="33" r="10"/><path class="w" d="M20 9h8l-5 9M8 29h8l-5 9M32 29h8l-5 9"/>'
   };
   const EMALIA = ['#7c1c22', '#1f3d78', '#175045', '#5a2a60', '#8a5410', '#23506b'];
   O.osiagniecie = (znak, jest) => {

@@ -54,7 +54,10 @@
     { id: 'osiem-warsztatow', gra: S, nazwa: 'Główny śledczy', opis: 'Rozwiąż wszystkie 32 zagadki z ośmiu rodzajów.', znak: 'odznaka', ile: w => [ma(w, ...Object.values(RODZ).flat()), 32] },
     { id: 'siodma-pieczec', gra: Q, nazwa: 'Siódma pieczęć', opis: 'Złam wszystkie pieczęcie w jednym poszukiwaniu.', znak: 'siodemka', ile: w => [Math.min(1, L(w).filter(x => x.medal > 0).length), 1] },
     { id: 'bez-przewodnika', gra: Q, nazwa: 'Bez przewodnika', opis: 'Ukończ poszukiwanie bez ani jednej podpowiedzi.', znak: 'busola', ile: w => [Math.min(1, L(w).filter(x => x.medal > 0 && !x.podp).length), 1] },
-    { id: 'pewne-haslo', gra: Q, nazwa: 'Pewne hasło', opis: 'Ukończ poszukiwanie bez ani jednego błędnego hasła.', znak: 'klucz2', ile: w => [Math.min(1, L(w).filter(x => x.medal > 0 && x.zle === 0).length), 1] }
+    { id: 'pewne-haslo', gra: Q, nazwa: 'Pewne hasło', opis: 'Ukończ poszukiwanie bez ani jednego błędnego hasła.', znak: 'klucz2', ile: w => [Math.min(1, L(w).filter(x => x.medal > 0 && x.zle === 0).length), 1] },
+    { id: 'lowca-zdrajcow', gra: Q, nazwa: 'Łowca zdrajców', opis: 'Znajdź fałszywy meldunek w poszukiwaniu „Meldunek zdrajcy”.', znak: 'maska', ile: w => [ma(w, 'meldunek'), 1] },
+    { id: 'kontrola-lotu', gra: Q, nazwa: 'Kontrola lotu', opis: 'Doprowadź do końca „Sześć odliczań”.', znak: 'orbita', ile: w => [ma(w, 'odliczanie'), 1] },
+    { id: 'trzy-siodemki', gra: Q, nazwa: 'Trzy siódemki', opis: 'Ukończ trzy różne poszukiwania.', znak: 'laki3', ile: w => [Math.min(3, L(w).filter(x => x.medal > 0).length), 3] }
   ];
   /** lista z postępem: [{ …, mam, potrzeba, jest }] */
   g.TH_OSIAGNIECIA = { LISTA, stan: () => LISTA.map(o => { const [mam, potrzeba] = o.ile(TH.kartoteka.gra(o.gra)); return Object.assign({}, o, { mam, potrzeba, jest: mam >= potrzeba }); }) };

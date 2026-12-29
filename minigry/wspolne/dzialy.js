@@ -5,7 +5,7 @@
   const DZIALY = [
     { id: 'czarny-gabinet', kolor: '#86dccd', tlo: '#081a1c', gr: 'L', nazwa: 'Czarny gabinet', opis: 'Łam przechwycone wiadomości: od szyfru Cezara po Enigmę.', przycisk: 'Złam szyfr', adres: 'czarny-gabinet/index.html', spraw: 20 },
     { id: 'kto-gdzie-kiedy', kolor: '#a8cdf0', tlo: '#0b1624', gr: 'L', nazwa: 'Kto, gdzie, kiedy', opis: 'Połącz wskazówki, wyklucz niemożliwe i znajdź jedyną odpowiedź.', przycisk: 'Rozwiąż zagadkę', adres: 'kto-gdzie-kiedy/index.html', spraw: 56 },
-    { id: 'siedem-pieczeci', kolor: '#f0a294', tlo: '#1f0f10', gr: 'L', nazwa: 'Siedem pieczęci', opis: 'Siedem podpowiedzi ukrytych na mapach i w aktach. Złóż je w jedno hasło.', przycisk: 'Złam pieczęć', adres: 'siedem-pieczeci/index.html', spraw: 1 },
+    { id: 'siedem-pieczeci', kolor: '#f0a294', tlo: '#1f0f10', gr: 'L', nazwa: 'Siedem pieczęci', opis: 'Siedem podpowiedzi ukrytych na mapach i w aktach. Złóż je w jedno hasło.', przycisk: 'Złam pieczęć', adres: 'siedem-pieczeci/index.html', spraw: 3 },
     { id: 'sprawa-otwarta', kolor: '#cdb2ea', tlo: '#16111f', gr: 'L', nazwa: 'Sprawa otwarta', opis: 'Przejrzyj akta, porównaj zeznania i ustal, co naprawdę się stało.', przycisk: 'Otwórz akta' },
     { id: 'pilna-depesza', kolor: '#f2c26c', tlo: '#1b140b', gr: 'S', nazwa: 'Pilna depesza', opis: 'Na biurko trafia wiadomość. Masz kilka minut, niepełne dane i jeden podpis.', przycisk: 'Otwórz depeszę', adres: 'pilna-depesza/index.html', spraw: 12 },
     { id: 'gabinet-kryzysowy', kolor: '#9dbfdb', tlo: '#0c1520', gr: 'S', nazwa: 'Gabinet kryzysowy', opis: 'Doradcy się kłócą, czas ucieka, a ostatnie słowo należy do Ciebie.', przycisk: 'Wejdź do gabinetu' },

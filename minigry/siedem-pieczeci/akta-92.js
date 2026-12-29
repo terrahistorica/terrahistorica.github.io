@@ -8,7 +8,7 @@
   'use strict';
   const H = 'mapa-historyczna/index.html', E = 'mapa-historyczno-gospodarcza/index.html';
   (window.POLOWANIA = window.POLOWANIA || []).push({
-    id: 'akta92', tytul: 'Akta numer 92', podtytul: 'Sześć miejsc, trzy linie, jedno miasto',
+    id: 'akta92', tytul: 'Akta numer 92', podtytul: 'Sześć miejsc, trzy linie, jedno miasto', trudnosc: 2,
     wstep: 'Teczka ma siedem pieczęci. Pod sześcioma kryją się nazwy miejsc rozrzuconych po świecie. Siódma pyta, co je łączy i kto nad nimi czuwa.',
     pieczecie: [
       {
