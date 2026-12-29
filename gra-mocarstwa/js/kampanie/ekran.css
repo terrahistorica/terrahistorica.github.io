@@ -1,0 +1,25 @@
+/* Kampanie: tylko wspólne okna i lista. Wygląd każdej kampanii: js/kampanie/<id>.css (wszystko pod #kampania.kg-<id>). */
+#kampania { position: fixed; inset: 0; z-index: 3000; background: #0b1016; color: #f3f2ea; font: 14px/1.45 "DM Sans", system-ui, sans-serif; }
+.kg-scena { position: absolute; inset: 0; overflow: hidden; }
+.kg-warstwa { position: absolute; inset: 0; z-index: 50; display: grid; place-items: center; padding: 14px; background: #05080cb8; overflow: auto; }
+.kg-okno { position: relative; width: min(640px, 100%); max-height: calc(100dvh - 28px); overflow: auto; padding: 22px 24px; border: 1px solid color-mix(in srgb, var(--kg) 45%, #28343f); border-top: 4px solid var(--kg); border-radius: 14px; background: #111a23; color: #f3f2ea; box-shadow: 0 24px 60px #000a; }
+.kg-okno.waskie { width: min(430px, 100%); } .kg-okno.szerokie { width: min(920px, 100%); }
+.kg-okno h2 { margin: 0 0 8px; font: 700 24px/1.2 Georgia, serif; } .kg-okno h3 { margin: 16px 0 6px; font-size: 15px; } .kg-okno p { margin: 0 0 10px; }
+.kg-x { position: absolute; top: 10px; right: 10px; width: 34px; height: 34px; padding: 0; border-radius: 50%; }
+.kg-stopka { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; margin-top: 16px; } .kg-stopka > :first-child:not(:last-child) { margin-right: auto; }
+.kg-stopka button, .kg-menu button { min-height: 40px; padding: 8px 16px; }
+.kg-menu { display: grid; gap: 8px; } .kg-pytanie { font-size: 16px; white-space: pre-line; } .kg-drobne { color: #a9bdcc; font-size: 13px; } .kg-nr { color: var(--kg); }
+.kg-cele { display: grid; gap: 6px; margin: 8px 0 12px; padding: 0; list-style: none; } .kg-cele li { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; padding: 8px 12px; border-radius: 8px; background: #ffffff0d; }
+.kg-cele li > i { grid-column: 1 / -1; height: 5px; border-radius: 9px; background: #ffffff1c; overflow: hidden; } .kg-cele li > i > i { display: block; height: 100%; background: var(--kg); } .kg-cele .dobrze { color: #9fe3b8; } .kg-cele .zle > i > i { background: #ff8a7a; } .kg-cele b { font-variant-numeric: tabular-nums; }
+.kg-wynik { text-align: center; } .kg-duzy { font-size: 58px; line-height: 1.2; } .kg-epilog { font: italic 17px/1.55 Georgia, serif; } .kg-nowy { color: #f3cc87; font-weight: 700; } .kg-kropki { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; font-size: 20px; }
+.kg-zasady table { width: 100%; border-collapse: collapse; } .kg-zasady td, .kg-zasady th { padding: 5px 8px; border-bottom: 1px solid #ffffff1a; text-align: left; vertical-align: top; } .kg-zasady ul { margin: 0 0 10px; padding-left: 20px; }
+.kg-wiesci { position: absolute; left: 50%; bottom: 22px; z-index: 60; display: grid; justify-items: center; gap: 6px; width: min(560px, 92vw); transform: translateX(-50%); pointer-events: none; }
+.kg-wiesc { padding: 9px 16px; border-radius: 10px; background: #17232e; border: 1px solid #ffffff2b; color: #fff; box-shadow: 0 8px 24px #0008; transition: opacity .4s; } .kg-wiesc.dobry { border-color: #58b98b; } .kg-wiesc.blad { border-color: #e4776a; } .kg-wiesc.znika { opacity: 0; }
+/* Lista i wybór poziomu (okno gry głównej) */
+.kg-karty { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(270px, 100%), 1fr)); gap: 12px; }
+.kg-karta { display: grid; grid-template-columns: 44px 1fr; gap: 0 12px; align-content: start; height: auto; padding: 14px; text-align: left; white-space: normal; border-left: 5px solid var(--kg); }
+.kg-karta .kg-ik { grid-row: span 2; font-size: 32px; line-height: 44px; } .kg-karta b { font: 700 17px/1.2 Georgia, serif; } .kg-karta em { color: color-mix(in srgb, var(--kg) 70%, #fff); font-style: normal; font-size: 12.5px; } .kg-karta p { grid-column: 1 / -1; margin: 8px 0; color: #cdd8e0; } .kg-karta small { grid-column: 1 / -1; color: #a9bdcc; } .kg-karta strong { color: #f3cc87; }
+.kg-wybor h2 em { font: 400 14px "DM Sans", sans-serif; color: #a9bdcc; } .kg-opcje { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 6px; } .kg-opcje .wybrany { border-color: #f3cc87; background: #d9a85a2e; }
+.kg-rozdzialy { display: grid; gap: 4px; margin: 0; padding: 0; list-style: none; counter-reset: r; } .kg-rozdzialy li { display: grid; grid-template-columns: 22px minmax(110px, .8fr) 2fr 24px; gap: 8px; padding: 6px 10px; border-radius: 8px; background: #ffffff0a; counter-increment: r; } .kg-rozdzialy li::before { content: counter(r) "."; color: #a9bdcc; } .kg-rozdzialy span { color: #a9bdcc; font-size: 13px; } .kg-rozdzialy i { font-style: normal; }
+@media (max-width: 640px) { .kg-okno { padding: 18px 14px; } .kg-rozdzialy li { grid-template-columns: 22px 1fr 24px; } .kg-rozdzialy span { grid-column: 2 / -1; } .kg-stopka button { flex: 1 1 auto; } }
+@media (prefers-reduced-motion: reduce) { #kampania * { animation-duration: .01ms !important; transition-duration: .01ms !important; } }

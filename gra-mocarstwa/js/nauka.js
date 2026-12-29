@@ -10,7 +10,7 @@
   const Z = global.Mocarstwa, W = Z.wew, WP = Z.WPLYWY, { AKCJE, zaokr, ogr, wpis, doplata, perk } = W;
   const F = Z.ZASADY.badania = {
     // punkty na turę = podstawa + za każde 10 tys. naukowców (× premia do nauki × doświadczenie, js/naukowcy.js); koszt technologii na kolejnych szczeblach gałęzi
-    podstawa: 4, za10: 1, koszt: [40, 56, 76, 100, 130, 165], zapas: 40,
+    tempo: 1.3, podstawa: 4, za10: 1, koszt: [40, 56, 76, 100, 130, 165], zapas: 40,
     // kilka badań naraz: 1 miejsce, po jednym za laboratorium (najwyżej „miejsc”); zespoły dzielą punkty, ale razem pracują trochę sprawniej (razem)
     miejsc: 3, razem: [0, 1, 1.25, 1.45],
     // start badania: pieniądze (×10 mln $) i surowce (RECEPTY) według szczebla; brakujący surowiec zastępuje zamiennik: droższy i dłuższe badanie
@@ -75,7 +75,7 @@
   const cecha = (stan, n, k) => { const B = stan.narody[n].bad; return !!B && B.zn.some(id => { const x = Z.technologia(stan, id); return x && x.T[k]; }); };
   Z.punktyNauki = function (stan, n) {
     const N = stan.narody[n], tys = Z.wartoscDzialu('technologia', N.d.technologia + ((N.ul || {}).technologia || 0));
-    return Math.round((F.podstawa + F.za10 * Math.max(0, tys) / 10 * (Z.udzialBadan ? Z.udzialBadan(N) : 1)) * (1 + ogr(perk(N, 'nauka'), -0.3, 0.8)) * (Z.tempoDoswiadczenia ? Z.tempoDoswiadczenia(N) : 1) * 10) / 10;
+    return Math.round(F.tempo * (F.podstawa + F.za10 * Math.max(0, tys) / 10 * (Z.udzialBadan ? Z.udzialBadan(N) : 1)) * (1 + ogr(perk(N, 'nauka'), -0.3, 0.8)) * (Z.tempoDoswiadczenia ? Z.tempoDoswiadczenia(N) : 1) * 10) / 10;
   };
   // js/naukowcy.js: część naukowców w badaniach (1 = zwykły przydział), tempo z doświadczenia, tempo wybitnego uczonego w jego dziedzinie
   Z.miejscaBadan = (stan, n) => Math.min(F.miejsc, 1 + (stan.narody[n].bud.laboratorium || 0));
@@ -141,12 +141,14 @@
   };
   // kradzież technologii daje też punkty badań (js/logika.js)
   Z.kradziezBadan = (stan, n, cel) => { const N = stan.narody[n], C = stan.narody[cel]; if (!N.bad || !C.bad || !C.bad.zn.some(id => !N.bad.zn.includes(id))) return ''; N.bad.p += F.kradziez; return `; +${F.kradziez} punktów badań`; };
-  // licencja: technologia za pieniądze od państwa, które ją zna
+  // licencja: technologia za pieniądze od państwa, które samo ją zbadało; kupionej nie wolno sprzedać dalej (N.bad.lic = kupione)
+  Z.naLicencji = (stan, n, id) => ((stan.narody[n].bad || {}).lic || []).includes(id);
+  Z.sprzedawcyLicencji = (stan, n, id) => Z.ktoZna(stan, id).filter(k => k !== n && !Z.naLicencji(stan, k, id));
   Z.cenaLicencji = (stan, n, id) => zaokr(F.koszt[Z.technologia(stan, id).i] * F.licencja.cena * doplata(stan.narody[n]));
   W.NAZWY_PROP.licencja = 'licencji na technologię';
   Z.haki.propozycja.licencja = {
-    blad: (stan, n, cel, d) => { const N = stan.narody[n], b = !N.bad || !stan.narody[cel].bad ? 'Licencje sprzedają tylko mocarstwa.' : Z.bladTech(stan, n, d.tech); return b || (!Z.znaTech(stan, cel, d.tech) ? 'To państwo jej nie zna.' : N.skarb < Z.cenaLicencji(stan, n, d.tech) ? `Za mało pieniędzy (potrzeba ${Z.kasa(Z.cenaLicencji(stan, n, d.tech))}).` : null); },
-    przyjmij: (stan, p) => { if (Z.bladTech(stan, p.od, p.tech)) return; const c = Z.cenaLicencji(stan, p.od, p.tech), O = stan.narody[p.od], D = stan.narody[p.do]; O.skarb = zaokr(O.skarb - c); D.skarb = zaokr(D.skarb + c); poznaj(stan, p.od, p.tech, `Licencja (${D.nazwa})`); Z.zmienRelacje(stan, p.od, p.do, F.licencja.zysk); },
+    blad: (stan, n, cel, d) => { const N = stan.narody[n], b = !N.bad || !stan.narody[cel].bad ? 'Licencje sprzedają tylko mocarstwa.' : Z.bladTech(stan, n, d.tech); return b || (!Z.znaTech(stan, cel, d.tech) ? 'To państwo jej nie zna.' : Z.naLicencji(stan, cel, d.tech) ? 'To państwo samo ma ją tylko na licencji.' : N.skarb < Z.cenaLicencji(stan, n, d.tech) ? `Za mało pieniędzy (potrzeba ${Z.kasa(Z.cenaLicencji(stan, n, d.tech))}).` : null); },
+    przyjmij: (stan, p) => { if (Z.bladTech(stan, p.od, p.tech)) return; const c = Z.cenaLicencji(stan, p.od, p.tech), O = stan.narody[p.od], D = stan.narody[p.do]; O.skarb = zaokr(O.skarb - c); D.skarb = zaokr(D.skarb + c); poznaj(stan, p.od, p.tech, `Licencja (${D.nazwa})`); O.bad.lic = (O.bad.lic || []).concat(p.tech); Z.zmienRelacje(stan, p.od, p.do, F.licencja.zysk); },
     ocen: (stan, p) => (Z.jestPatronem(stan, p.od, p.do) || Z.chec(stan, p.do, p.od, 'licencja') >= F.licencja.relacje ? true : { zgoda: false, powod: `za słabe relacje (potrzeba ${F.licencja.relacje - Z.sympatia(stan, p.do, p.od, 'licencja')})` }),
     opis: (stan, p) => `chce kupić <b>licencję: ${Z.technologia(stan, p.tech) ? Z.technologia(stan, p.tech).T.nazwa : '?'}</b> za ${Z.kasa(Z.cenaLicencji(stan, p.od, p.tech))}`
   };
@@ -299,7 +301,7 @@
         if (!Z.akcja(stan, n, { typ: 'badania', co: 'wybierz', id, zamiennik: k.zamiennik > 0 }).ok) break; B.odR = stan.runda; delete B.chce;
       }
       // licencja od przyjaciela, gdy zostają pieniądze
-      if (N.skarb > 90 && (stan.runda + Math.floor(gust(stan, n, 'li') * 20)) % 5 === 0) for (const id of Z.dostepneTech(stan, n)) { if (N.skarb < Z.cenaLicencji(stan, n, id) * 3) continue; const x = Z.ktoZna(stan, id).filter(k => k !== n && Z.relacja(stan, n, k) >= F.licencja.relacje).sort((a, b) => Z.relacja(stan, n, b) - Z.relacja(stan, n, a))[0]; if (x) { Z.akcja(stan, n, { typ: 'badania', co: 'licencja', cel: x, id }); break; } }
+      if (N.skarb > 90 && (stan.runda + Math.floor(gust(stan, n, 'li') * 20)) % 5 === 0) for (const id of Z.dostepneTech(stan, n)) { if (N.skarb < Z.cenaLicencji(stan, n, id) * 3) continue; const x = Z.sprzedawcyLicencji(stan, n, id).filter(k => Z.relacja(stan, n, k) >= F.licencja.relacje).sort((a, b) => Z.relacja(stan, n, b) - Z.relacja(stan, n, a))[0]; if (x) { Z.akcja(stan, n, { typ: 'badania', co: 'licencja', cel: x, id }); break; } }
       if (Z.oczyMax(stan, n) > Z.oczy(stan, n).length && N.skarb > Z.kosztOczu(stan, n).pieniadze * 2) { const x = Z.wrogowie(stan, n).concat(Z.sasiedniNarody(stan, n)).find(k => Z.mocarstwo(stan, k) && !Z.wSojuszu(stan, n, k) && !Z.bladOczu(stan, n, k)); if (x) Z.akcja(stan, n, { typ: 'oczy', co: 'wyslij', cel: x }); }
       if (N.skarb > 80 && Z.mozeZaklocac(stan, n)) { const x = Z.obceOczy(stan, n).find(k => Z.relacja(stan, n, k) < 10); if (x) Z.akcja(stan, n, { typ: 'oczy', co: 'zakloc', cel: x }); }
       const K = stan.kl; if (K && stan.runda > 3 && (stan.runda + Math.floor(gust(stan, n, 'kr') * 12)) % 6 === 0) {

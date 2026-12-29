@@ -1,0 +1,619 @@
+/* ============================================================================
+   Kampania „Tajna służba”: wygląd. Trzy światy: rysunek techniczny (akcja), piwnica i maszyna do szyfrów (narada), stołówka (kret).
+   Czcionki systemowe: Bahnschrift (rysunek), Courier New (piwnica). Telefon w pionie: na końcu pliku, plan jest wtedy obrócony (robi to ekran).
+   ============================================================================ */
+/* AKCJA: rysunek techniczny */
+#kampania.kg-sluzba { background: #0a3355; color: #eaf6ff; }
+#kampania.kg-sluzba .sl { position: absolute; inset: 0; display: grid; overflow: hidden; font: 500 14px/1.35 Bahnschrift, "DIN Alternate", "Arial Narrow", "DM Sans", sans-serif; color: #eaf6ff; }
+#kampania.kg-sluzba button { white-space: normal; font: inherit; color: inherit; background: none; border: 1px solid currentColor; border-radius: 0; padding: 6px 10px; }
+#kampania.kg-sluzba button:hover:not(:disabled) { background: #ffffff1f; border-color: currentColor; }
+#kampania.kg-sluzba button:focus-visible { outline: 3px solid #ffd166; outline-offset: 1px; }
+#kampania.kg-sluzba .sl-ik { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+#kampania.kg-sluzba .sl-akcja { grid-template: "gora gora" 44px "os os" 40px "tab plan" auto "ludzie plan" 1fr "czyny czyny" auto / 292px 1fr; background: linear-gradient(#ffffff0b 1px, transparent 1px) 0 0/50px 50px, linear-gradient(90deg, #ffffff0b 1px, transparent 1px) 0 0/50px 50px, linear-gradient(#ffffff05 1px, transparent 1px) 0 0/10px 10px, linear-gradient(90deg, #ffffff05 1px, transparent 1px) 0 0/10px 10px, radial-gradient(ellipse at 60% 45%, #11507f, #0a3355 75%); }
+#kampania.kg-sluzba .sl-akcja .sl-gora { grid-area: gora; }
+#kampania.kg-sluzba .sl-gora { display: flex; align-items: center; gap: 10px; padding: 0 10px; }
+#kampania.kg-sluzba .sl-akcja .sl-gora { background: #06223a; border-bottom: 1px solid #9fd4f5; }
+#kampania.kg-sluzba .sl-guz { display: flex; gap: 4px; flex: none; }
+#kampania.kg-sluzba .sl-guz button { display: flex; align-items: center; gap: 6px; min-width: 40px; height: 36px; justify-content: center; border-color: transparent; padding: 0 8px; }
+#kampania.kg-sluzba .sl-guz button:hover:not(:disabled) { border-color: #9fd4f5; }
+#kampania.kg-sluzba .sl-tasma { flex: 1; min-width: 0; display: flex; gap: 12px; align-items: center; height: 30px; padding: 0 12px; overflow: hidden; white-space: nowrap; background: #f3e9c9; color: #2a2418; font: 600 14px/30px "Courier New", monospace; box-shadow: inset 0 0 0 1px #c9b98a; border-left: 6px dotted #0a3355; border-right: 6px dotted #0a3355; }
+#kampania.kg-sluzba .sl-tasma span { opacity: .62; }
+#kampania.kg-sluzba .sl-tasma .nowy { opacity: 1; animation: kg-sluzba-tasma .35s ease-out; }
+#kampania.kg-sluzba .sl-tasma b { color: #8a2b1c; }
+#kampania.kg-sluzba .sl-tasma i { font-style: normal; opacity: .4; }
+@keyframes kg-sluzba-tasma { from { transform: translateX(-40px); opacity: 0; } to { transform: none; opacity: 1; } }
+#kampania.kg-sluzba .sl-os { grid-area: os; display: flex; align-items: center; gap: 14px; padding: 4px 14px 2px; }
+#kampania.kg-sluzba .sl-os p { margin: 0; flex: none; width: 262px; font-size: 13.5px; line-height: 1.2; }
+#kampania.kg-sluzba .sl-os p b { color: #ffd166; }
+#kampania.kg-sluzba .sl-os { flex-direction: row-reverse; justify-content: flex-end; }
+#kampania.kg-sluzba .sl-os-p { flex: 1; display: grid; grid-template-columns: repeat(var(--n), 1fr); height: 24px; border: 1px solid #9fd4f5; }
+#kampania.kg-sluzba .sl-os-p i { font: 700 13px/22px "Segoe UI Symbol", sans-serif; text-align: center; border-right: 1px solid #9fd4f53d; color: #fff; overflow: hidden; }
+#kampania.kg-sluzba .sl-os-p .min { background: #9fd4f538; }
+#kampania.kg-sluzba .sl-os-p .ter { background: #ffd166; color: #06223a; box-shadow: 0 0 0 2px #ffd166; position: relative; z-index: 1; }
+#kampania.kg-sluzba .sl-os-p .o-tunel:not(.ter) { background: #03101c; }
+#kampania.kg-sluzba .sl-os-p .o-stacja:not(.ter) { background: #2f8f6b; }
+#kampania.kg-sluzba .sl-os-p .o-kolacja:not(.ter):not(.o-tunel):not(.o-stacja) { box-shadow: inset 0 -5px #d78a4a; }
+#kampania.kg-sluzba .sl-os-p .o-zmiana:not(.ter), #kampania.kg-sluzba .sl-os-p .o-powrot:not(.ter) { background: #a8434a; }
+#kampania.kg-sluzba .sl-os-p .o-odjazd:not(.ter) { background: #7a55b5; }
+#kampania.kg-sluzba .sl-tab { grid-area: tab; margin: 8px 0 0 14px; border: 2px solid #eaf6ff; background: #0a335599; }
+#kampania.kg-sluzba .sl-tab-n { padding: 6px 10px; border-bottom: 1px solid #eaf6ff; }
+#kampania.kg-sluzba .sl-tab-n small { display: block; font-size: 12px; color: #b9dcf2; }
+#kampania.kg-sluzba .sl-tab-n b { font-size: 18px; line-height: 1.15; font-weight: 600; }
+#kampania.kg-sluzba .sl-licz { display: grid; grid-template-columns: auto 1fr; }
+#kampania.kg-sluzba .sl-licz > div { padding: 5px 10px; }
+#kampania.kg-sluzba .sl-licz small { display: block; font-size: 12px; color: #b9dcf2; }
+#kampania.kg-sluzba .sl-l-tura { border-right: 1px solid #eaf6ff; white-space: nowrap; }
+#kampania.kg-sluzba .sl-l-tura b { font-size: 28px; line-height: 1; }
+#kampania.kg-sluzba .sl-l-tura i { font-style: normal; margin-left: 4px; color: #b9dcf2; }
+#kampania.kg-sluzba .sl-l-al span { display: flex; gap: 6px; padding-top: 6px; }
+#kampania.kg-sluzba .sl-l-al i { width: 18px; height: 18px; border: 2px solid #ff9a8f; border-radius: 50%; }
+#kampania.kg-sluzba .sl-l-al .on { background: #ff4d4d; box-shadow: 0 0 10px #ff4d4d; }
+#kampania.kg-sluzba .sl-torba { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 4px 12px; border-top: 1px solid #eaf6ff; }
+#kampania.kg-sluzba .sl-torba:empty { display: none; }
+#kampania.kg-sluzba .sl-torba span { display: flex; align-items: center; gap: 3px; }
+#kampania.kg-sluzba .sl-torba .kl { color: #ffd166; }
+#kampania.kg-sluzba .sl-torba .sl-ik { width: 17px; height: 17px; }
+#kampania.kg-sluzba .sl-cele { margin: 0; padding: 0; list-style: none; }
+#kampania.kg-sluzba .sl-akcja .sl-cele { border-top: 1px solid #eaf6ff; }
+#kampania.kg-sluzba .sl-cele li { display: flex; align-items: baseline; gap: 8px; padding: 5px 10px; }
+#kampania.kg-sluzba .sl-cele li + li { border-top: 1px solid #ffffff2b; }
+#kampania.kg-sluzba .sl-cele span { flex: 1; }
+#kampania.kg-sluzba .sl-cele i { width: 14px; height: 14px; flex: none; border: 1.5px solid currentColor; font: 700 12px/11px sans-serif; text-align: center; align-self: center; }
+#kampania.kg-sluzba .sl-cele .ok { color: #9df2c0; }
+#kampania.kg-sluzba .sl-cele .zle { color: #ffaea6; }
+#kampania.kg-sluzba .sl-ludzie { grid-area: ludzie; display: grid; align-content: start; gap: 6px; margin: 8px 0 0 14px; overflow: auto; }
+#kampania.kg-sluzba .sl-leg { display: grid; grid-template: "t n" auto "t k" auto "t z" auto / 54px 1fr; gap: 1px 10px; align-items: center; padding: 0 8px 0 0; text-align: left; border: 1.5px solid #9fd4f5; background: #06223a; min-height: 62px; }
+#kampania.kg-sluzba .sl-leg .sl-twarz { grid-area: t; width: 54px; height: 100%; min-height: 60px; object-fit: cover; border-right: 5px solid var(--b); }
+#kampania.kg-sluzba .sl-leg-n { grid-area: n; line-height: 1.15; }
+#kampania.kg-sluzba .sl-leg-n b { font-size: 15px; font-weight: 600; }
+#kampania.kg-sluzba .sl-leg-n small { color: #b9dcf2; font-size: 12.5px; margin-left: 6px; }
+#kampania.kg-sluzba .sl-leg.on { background: #eaf6ff; color: #06223a; border-color: #eaf6ff; box-shadow: 5px 0 0 var(--b); }
+#kampania.kg-sluzba .sl-leg.on small { color: #28526f; }
+#kampania.kg-sluzba .sl-leg.on:hover:not(:disabled) { background: #fff; }
+#kampania.kg-sluzba .sl-leg:disabled { opacity: .62; }
+#kampania.kg-sluzba .sl-krok { grid-area: k; display: flex; gap: 4px; }
+#kampania.kg-sluzba .sl-krok i { width: 13px; height: 7px; border: 1.5px solid currentColor; }
+#kampania.kg-sluzba .sl-krok .on { background: currentColor; }
+#kampania.kg-sluzba .sl-zn { grid-area: z; display: flex; align-items: center; gap: 4px; min-height: 18px; font-size: 13px; }
+#kampania.kg-sluzba .sl-zn .sl-ik { width: 16px; height: 16px; }
+#kampania.kg-sluzba .sl-zn em { margin-left: auto; padding: 0 6px; font-style: normal; font-size: 12.5px; color: #06223a; background: #ffd166; }
+#kampania.kg-sluzba .sl-zn .z2 { background: #ff8379; }
+#kampania.kg-sluzba .sl-zn .z3 { background: #e3b0ff; }
+#kampania.kg-sluzba .sl-plan { grid-area: plan; position: relative; min-width: 0; min-height: 0; margin: 8px 14px; }
+#kampania.kg-sluzba .sl-okno { position: absolute; inset: 0; overflow: auto; display: grid; place-items: safe center; touch-action: pan-x pan-y; outline-offset: -3px; }
+#kampania.kg-sluzba .sl-svg { display: block; cursor: pointer; flex: none; user-select: none; }
+#kampania.kg-sluzba .sl-siatka text { fill: #b9dcf2; font: 12px Bahnschrift, sans-serif; text-anchor: middle; }
+#kampania.kg-sluzba .sl-p { fill: #185b8a; stroke: #ffffff14; stroke-width: 1; }
+#kampania.kg-sluzba .sl-p.cien { fill: #0c3355; }
+#kampania.kg-sluzba .sl-p.goscie { fill: #2a7a9c; }
+#kampania.kg-sluzba .sl-p.dach { fill: #234a63; }
+#kampania.kg-sluzba .sl-p.woda { fill: #0d6f9e; }
+#kampania.kg-sluzba .sl-hacz { fill: url(#slh); }
+#kampania.kg-sluzba .sl-meb { fill: #0f4a73; }
+#kampania.kg-sluzba .sl-reg { fill: url(#slr) #0b3a5d; }
+#kampania.kg-sluzba .sl-mebkr { fill: none; stroke: #bfe4fa; stroke-width: 1.6; }
+#kampania.kg-sluzba .sl-sciana { fill: none; stroke: #f2fbff; stroke-width: 3.6; stroke-linecap: square; }
+#kampania.kg-sluzba .sl-prog { stroke: #f2fbff; stroke-width: 6; }
+#kampania.kg-sluzba .sl-drzwi { stroke: #f2fbff; stroke-width: 2.6; fill: none; }
+#kampania.kg-sluzba .sl-drzwi.zam { stroke-width: 6; stroke: #ffd166; }
+#kampania.kg-sluzba .sl-luk { stroke: #cfeafa; stroke-width: 1.2; fill: none; stroke-dasharray: 3 3; }
+#kampania.kg-sluzba .sl-klodka rect { fill: #ffd166; stroke: #06223a; stroke-width: 1.5; }
+#kampania.kg-sluzba .sl-klodka.stal rect { fill: #dfe9f0; }
+#kampania.kg-sluzba .sl-klodka.kod rect { fill: #9df2c0; }
+#kampania.kg-sluzba .sl-klodka text { font: 700 15px Bahnschrift, sans-serif; text-anchor: middle; fill: #06223a; }
+#kampania.kg-sluzba .sl-szafa rect { fill: #06223a; stroke: #f2fbff; stroke-width: 2; }
+#kampania.kg-sluzba .sl-szafa path { stroke: #f2fbff; stroke-width: 1.5; fill: none; }
+#kampania.kg-sluzba .sl-wyj rect { fill: #9df2c033; stroke: #9df2c0; stroke-width: 2; stroke-dasharray: 5 4; }
+#kampania.kg-sluzba .sl-wyj text { fill: #d4ffe5; font: 700 20px Bahnschrift, sans-serif; text-anchor: middle; }
+#kampania.kg-sluzba .sl-schody { stroke: #dff3ff; stroke-width: 1.6; fill: none; }
+#kampania.kg-sluzba .sl-dachk { stroke: #ffffff24; fill: none; }
+#kampania.kg-sluzba .sl-fala { stroke: #a9e4ff; stroke-width: 1.6; fill: none; }
+#kampania.kg-sluzba .miasto .sl-p { fill: #2a6f98; }
+#kampania.kg-sluzba .miasto .sl-p.cien { fill: #0b2f4e; }
+#kampania.kg-sluzba .miasto .sl-hacz { fill: url(#slh) #0a2843; }
+#kampania.kg-sluzba .miasto .sl-sciana { stroke-width: 2.4; }
+#kampania.kg-sluzba .w-wzrok .g1 { fill: #ffc857; opacity: .36; }
+#kampania.kg-sluzba .w-wzrok .g2 { fill: #ff4a4a; opacity: .46; }
+#kampania.kg-sluzba .w-potem .j1 { fill: url(#slp1); opacity: .62; }
+#kampania.kg-sluzba .w-potem .j2 { fill: url(#slp2); opacity: .7; }
+#kampania.kg-sluzba .w-potem .j3 { fill: url(#slp3); opacity: .8; }
+#kampania.kg-sluzba .w-wzrok, #kampania.kg-sluzba .w-potem, #kampania.kg-sluzba .w-trasy, #kampania.kg-sluzba .w-para, #kampania.kg-sluzba .w-efekty, #kampania.kg-sluzba .w-zasieg, #kampania.kg-sluzba .w-sciezka, #kampania.kg-sluzba .w-lampy, #kampania.kg-sluzba .sl-siatka { pointer-events: none; }
+#kampania.kg-sluzba .w-trasy path { fill: none; stroke: #ffd9d4; stroke-width: 1.8; stroke-dasharray: 2 7; stroke-linecap: round; opacity: .75; }
+#kampania.kg-sluzba .w-trasy .ofi { stroke: #ffd166; }
+#kampania.kg-sluzba .w-trasy .on { stroke: #fff; stroke-width: 4; opacity: 1; stroke-dasharray: 8 6; }
+#kampania.kg-sluzba .w-trasy .sl-duch circle, #kampania.kg-sluzba .w-trasy .sl-duch path { stroke: #ffb3ab; stroke-width: 2; stroke-dasharray: 4 3; opacity: .9; }
+#kampania.kg-sluzba .sl-duch circle, #kampania.kg-sluzba .sl-duch path { fill: none; }
+#kampania.kg-sluzba .sl-z circle { fill: #eafff3; stroke: #06223a; stroke-width: 1.5; }
+#kampania.kg-sluzba .sl-z.r1 path { fill: #ffd166; stroke: #06223a; stroke-width: 1.5; }
+#kampania.kg-sluzba .sl-z.r2 path { stroke: #06223a; stroke-width: 6; }
+#kampania.kg-sluzba .sl-z.r2 path, #kampania.kg-sluzba .sl-z.r3 path { stroke: #ffe3e0; stroke-width: 3.4; stroke-linecap: round; }
+#kampania.kg-sluzba .sl-z.r3 path { stroke: #e3b0ff; }
+#kampania.kg-sluzba .sl-cel { fill: #ffd16640; stroke: #ffd166; stroke-width: 2; }
+#kampania.kg-sluzba .w-sciezka path { fill: none; stroke: #eafff3; stroke-width: 5; stroke-linejoin: round; stroke-linecap: round; }
+#kampania.kg-sluzba .w-sciezka circle { fill: #eafff3; stroke: #06223a; stroke-width: 2; }
+#kampania.kg-sluzba .w-sciezka .r1 { stroke: #ffd166; }
+#kampania.kg-sluzba .w-sciezka circle.r1 { fill: #ffd166; stroke: #06223a; }
+#kampania.kg-sluzba .w-sciezka .r2 { stroke: #ff8379; }
+#kampania.kg-sluzba .w-sciezka circle.r2 { fill: #ff8379; stroke: #06223a; }
+#kampania.kg-sluzba .w-sciezka .r3 { stroke: #e3b0ff; }
+#kampania.kg-sluzba .w-sciezka circle.r3 { fill: #e3b0ff; stroke: #06223a; }
+#kampania.kg-sluzba .w-sciezka text { font: 700 15px Bahnschrift, sans-serif; text-anchor: middle; fill: #06223a; }
+#kampania.kg-sluzba .sl-rz rect { fill: #06223a; stroke: #cfeafa; stroke-width: 1.6; }
+#kampania.kg-sluzba .sl-rz path { fill: none; stroke: #eaf6ff; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+#kampania.kg-sluzba .sl-rz.wazna rect { fill: #ffd166; stroke: #fff; stroke-width: 2.4; animation: kg-sluzba-puls 1.6s ease-in-out infinite; }
+#kampania.kg-sluzba .sl-rz.wazna path { stroke: #06223a; }
+#kampania.kg-sluzba .sl-rz circle { fill: #06223a; stroke: #ffd166; stroke-width: 2; }
+#kampania.kg-sluzba .sl-rz text { font: 700 12px Bahnschrift, sans-serif; fill: #ffd166; text-anchor: middle; }
+#kampania.kg-sluzba .sl-rz .sl-prac { stroke: #9df2c0; stroke-width: 4; }
+@keyframes kg-sluzba-puls { 50% { stroke: #ff9f1c; } }
+#kampania.kg-sluzba .sl-kam path { fill: #ff6b6b; stroke: #fff; stroke-width: 1.6; }
+#kampania.kg-sluzba .sl-kam.wyl path { fill: #45606f; stroke: #9db4c2; }
+#kampania.kg-sluzba .sl-uj rect { fill: #5a3f94d9; stroke: #e7d9ff; stroke-width: 2.4; }
+#kampania.kg-sluzba .sl-uj text { fill: #fff; text-anchor: middle; font: 700 15px Bahnschrift, sans-serif; }
+#kampania.kg-sluzba .sl-uj .sl-uj-n { font-size: 12px; }
+#kampania.kg-sluzba .sl-uj.po { opacity: .35; }
+#kampania.kg-sluzba .w-ludzie > g { transition: transform .17s linear; }
+#kampania.kg-sluzba .sl-lud .sl-pier { fill: #06223ab0; stroke: transparent; stroke-width: 3; }
+#kampania.kg-sluzba .on > .sl-lud .sl-pier { stroke: #fff; fill: #06223a; }
+#kampania.kg-sluzba .sl-ram { stroke: #06223a; stroke-width: 1.5; opacity: .8; }
+#kampania.kg-sluzba .sl-kap { stroke: #06223a; stroke-width: 1.8; }
+#kampania.kg-sluzba .sl-lud text { font: 700 11.5px Bahnschrift, sans-serif; text-anchor: middle; fill: #06223a; }
+#kampania.kg-sluzba .sl-os-l.ukr { opacity: .6; }
+#kampania.kg-sluzba .sl-mun { fill: #27435c; stroke: #ffd166; stroke-width: 1.5; }
+#kampania.kg-sluzba .sl-str ellipse { fill: #f6f9fb; stroke: #7a1a1a; stroke-width: 1.6; }
+#kampania.kg-sluzba .sl-str circle { fill: #c22f2f; stroke: #fff; stroke-width: 1.5; }
+#kampania.kg-sluzba .sl-str .sl-das { fill: #5c0f0f; }
+#kampania.kg-sluzba .sl-str .sl-nos { fill: #ffd9d4; }
+#kampania.kg-sluzba .sl-str.ofi circle { fill: #e0a92e; }
+#kampania.kg-sluzba .sl-str.ofi .sl-das { fill: #6b4a05; }
+#kampania.kg-sluzba .sl-pies * { fill: #e8b27d; stroke: #4a2a10; stroke-width: 1.6; }
+#kampania.kg-sluzba .sl-cien * { fill: #000; }
+#kampania.kg-sluzba .sl-cien ellipse, #kampania.kg-sluzba .sl-cien circle { stroke: #d6b3ff; stroke-width: 1.8; }
+#kampania.kg-sluzba .str.spi > g:first-child { opacity: .5; }
+#kampania.kg-sluzba .sl-krokislychac circle { fill: none; stroke: #ffd9d4; stroke-width: 2; opacity: .9; }
+#kampania.kg-sluzba .sl-krokislychac circle + circle { opacity: .55; }
+#kampania.kg-sluzba .sl-krokislychac circle + circle + circle { opacity: .28; }
+#kampania.kg-sluzba .sl-dym circle { fill: #ffd166; stroke: #06223a; stroke-width: 1.5; }
+#kampania.kg-sluzba .sl-dym.cze circle { fill: #ff4d4d; }
+#kampania.kg-sluzba .sl-dym.sen circle { fill: #cfe3f1; }
+#kampania.kg-sluzba .sl-dym.zie circle { fill: #9df2c0; }
+#kampania.kg-sluzba .sl-dym text { font: 700 14px Bahnschrift, sans-serif; text-anchor: middle; fill: #06223a; }
+#kampania.kg-sluzba .sl-dym.cze text { fill: #fff; }
+#kampania.kg-sluzba .sl-cyw circle { fill: #f3e9d2; stroke: #06223a; stroke-width: 1.6; }
+#kampania.kg-sluzba .sl-cyw text { font: 700 12px Bahnschrift, sans-serif; text-anchor: middle; fill: #06223a; }
+#kampania.kg-sluzba path.sl-czeka { fill: #fff; stroke: #06223a; animation: kg-sluzba-hop 1s ease-in-out infinite; }
+@keyframes kg-sluzba-hop { 50% { transform: translateY(-4px); } }
+#kampania.kg-sluzba .sl-para { transition: transform .4s; }
+#kampania.kg-sluzba .sl-ef text { font: 700 17px Bahnschrift, sans-serif; text-anchor: middle; fill: #fff; stroke: #06223a; stroke-width: 4; paint-order: stroke; }
+#kampania.kg-sluzba .sl-ef { animation: kg-sluzba-ef 1.5s ease-out forwards; }
+#kampania.kg-sluzba .sl-ef circle { fill: none; stroke: #ffd166; stroke-width: 2.5; opacity: .7; }
+#kampania.kg-sluzba .e-alarm text, #kampania.kg-sluzba .e-ujety text, #kampania.kg-sluzba .e-wykryty text, #kampania.kg-sluzba .e-kamera text { fill: #ff8379; font-size: 22px; }
+@keyframes kg-sluzba-ef { from { transform: translateY(8px); } to { transform: translateY(-14px); opacity: 0; } }
+#kampania.kg-sluzba .sl-info { position: absolute; left: 50%; bottom: 6px; transform: translateX(-50%); max-width: 94%; padding: 7px 14px; background: #06223af2; border: 1.5px solid #ffd166; font-size: 14px; pointer-events: none; z-index: 3; }
+#kampania.kg-sluzba .sl-info em { color: #ffaea6; font-style: normal; }
+#kampania.kg-sluzba .sl-pietra { position: absolute; top: 0; right: 0; display: flex; gap: 0; z-index: 2; }
+#kampania.kg-sluzba .sl-pietra > button { background: #06223a; min-height: 40px; padding: 4px 14px; border-color: #9fd4f5; }
+#kampania.kg-sluzba .sl-pietra > .on { background: #eaf6ff; color: #06223a; }
+#kampania.kg-sluzba .sl-pietra i > b { display: inline-block; width: 11px; height: 11px; border-radius: 50%; margin-left: 4px; border: 1px solid #06223a; }
+#kampania.kg-sluzba .sl-czyny { grid-area: czyny; min-height: 76px; display: flex; gap: 10px; align-items: stretch; padding: 8px 14px 12px; border-top: 1px solid #9fd4f5; background: #06223a; }
+#kampania.kg-sluzba .sl-lista { flex: 1; min-width: 0; display: flex; flex-wrap: wrap; gap: 6px; align-content: center; }
+#kampania.kg-sluzba .sl-czyn { position: relative; display: grid; grid-template: "i n" "i k" / 34px 1fr; gap: 0 8px; align-items: center; min-height: 50px; padding: 5px 12px 5px 8px; text-align: left; border: 1.5px solid #9fd4f5; max-width: 250px; }
+#kampania.kg-sluzba .sl-czyn .sl-ci { grid-area: i; }
+#kampania.kg-sluzba .sl-ci { display: grid; place-items: center; }
+#kampania.kg-sluzba .sl-ci .sl-ik { width: 26px; height: 26px; }
+#kampania.kg-sluzba .sl-czyn b { grid-area: n; font-weight: 600; line-height: 1.15; align-self: end; }
+#kampania.kg-sluzba .sl-czyn small { grid-area: k; font-size: 12.5px; color: #b9dcf2; align-self: start; }
+#kampania.kg-sluzba .sl-czyn > i { position: absolute; top: 1px; right: 4px; font: 11px sans-serif; color: #8fb6cf; }
+#kampania.kg-sluzba .sl-czyn.mocny:not(:disabled) { background: #ffd166; color: #06223a; border-color: #ffd166; }
+#kampania.kg-sluzba .sl-czyn.mocny:not(:disabled) small, #kampania.kg-sluzba .sl-czyn.mocny:not(:disabled) > i { color: #3b3216; }
+#kampania.kg-sluzba .sl-czyn.mocny:hover:not(:disabled) { background: #ffe09a; }
+#kampania.kg-sluzba .sl-wskaz { margin: 0; display: flex; align-items: center; gap: 8px; font-size: 15px; }
+#kampania.kg-sluzba .sl-tura { flex: none; width: 210px; display: grid; align-content: center; border: 2px solid #eaf6ff; background: #eaf6ff; color: #06223a; }
+#kampania.kg-sluzba .sl-tura:hover:not(:disabled) { background: #fff; }
+#kampania.kg-sluzba .sl-tura b { font-size: 19px; font-weight: 700; }
+#kampania.kg-sluzba .sl-tura small { font-size: 13px; }
+#kampania.kg-sluzba .sl-tura .z2 { background: #c22f2f; color: #fff; }
+#kampania.kg-sluzba .sl-tura .z1 { background: #ffd166; }
+#kampania.kg-sluzba .wrog .sl-tura { opacity: .5; }
+#kampania.kg-sluzba .wrog .sl-okno { box-shadow: inset 0 0 0 2px #ff8379; }
+#kampania.kg-sluzba .blysk::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: #ff2d2d; opacity: 0; animation: kg-sluzba-blysk .7s; z-index: 9; }
+@keyframes kg-sluzba-blysk { 0% { opacity: .42; } 35% { opacity: .05; } 60% { opacity: .25; } 100% { opacity: 0; } }
+
+/* Pociąg */
+#kampania.kg-sluzba .pociag .sl-plan { display: grid; grid-template-rows: 1fr; }
+#kampania.kg-sluzba .pociag .sl-okno { place-items: safe center start; inset: 56px 0 0; overflow-y: hidden; background: repeating-linear-gradient(90deg, #5d3f22 0 12px, transparent 12px 44px) 0 50%/44px 78% repeat-x, linear-gradient(#07263f, #0c4366 48%, #0a3355); animation: kg-sluzba-tor .5s linear infinite; }
+@keyframes kg-sluzba-tor { to { background-position: -44px 50%, 0 0; } }
+#kampania.kg-sluzba .pociag.stacja .sl-okno { animation: none; box-shadow: inset 0 -26px #2f8f6b, inset 0 26px #2f8f6b; }
+#kampania.kg-sluzba .pociag.tunel .sl-okno { background-color: #000; filter: brightness(.68) contrast(1.15); }
+#kampania.kg-sluzba .pociag .sl-pietra { left: 0; right: 0; }
+#kampania.kg-sluzba .sl-sklad { display: flex; align-items: center; width: 100%; gap: 4px; }
+#kampania.kg-sluzba .sl-sklad button, #kampania.kg-sluzba .sl-sklad > span:not(.sl-loko) { flex: 1; min-width: 0; min-height: 42px; padding: 3px 8px; display: flex; align-items: center; gap: 6px; background: #06223a; border: 1.5px solid #9fd4f5; border-radius: 7px 7px 2px 2px; overflow: hidden; font-size: 13px; }
+#kampania.kg-sluzba .sl-sklad .odcz { opacity: .35; text-decoration: line-through; }
+#kampania.kg-sluzba .sl-sklad i { margin-left: auto; white-space: nowrap; }
+#kampania.kg-sluzba .sl-sklad i b { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-left: 2px; }
+#kampania.kg-sluzba .sl-loko { flex: none; width: 44px; height: 42px; display: grid; place-items: center; background: #c22f2f; border-radius: 4px 20px 4px 4px; }
+
+/* PIWNICA i STOŁÓWKA */
+#kampania.kg-sluzba .sl-biuro, #kampania.kg-sluzba .sl-kret, #kampania.kg-sluzba .sl-decyzja { grid-template: auto minmax(0, 1fr) auto / 1fr; color: #ece3cc; font-family: "Courier New", Courier, monospace; font-weight: 600; background: radial-gradient(ellipse 60% 62% at 34% -6%, #ffdf9a5c, #e9b85a1f 45%, transparent 72%), repeating-linear-gradient(0deg, transparent 0 27px, #00000059 27px 30px), repeating-linear-gradient(90deg, transparent 0 74px, #0000003d 74px 77px), #1d2521; }
+#kampania.kg-sluzba .sl-kret { background: radial-gradient(ellipse 70% 60% at 30% 10%, #ffe9b047, transparent 70%), repeating-conic-gradient(#26302c 0 25%, #1f2824 0 50%) 0 0/64px 64px; }
+#kampania.kg-sluzba .sl-biuro .sl-gora, #kampania.kg-sluzba .sl-kret .sl-gora, #kampania.kg-sluzba .sl-decyzja .sl-gora { min-height: 62px; padding: 6px 16px; background: #0c110f; border-bottom: 3px solid #6d5426; }
+#kampania.kg-sluzba .sl-szyld { flex: 1; line-height: 1.15; }
+#kampania.kg-sluzba .sl-szyld b { display: block; font-size: 21px; color: #ffd98a; }
+#kampania.kg-sluzba .sl-szyld small { font-size: 14px; color: #d3c8a8; }
+#kampania.kg-sluzba .sl-godz { display: flex; align-items: center; gap: 8px; font-size: 13px; line-height: 1.15; }
+#kampania.kg-sluzba .sl-godz b { min-width: 46px; padding: 2px 8px; font: 700 32px/1.1 "Courier New", monospace; text-align: center; color: #ffb84d; background: #000; border: 2px solid #6d5426; border-radius: 4px; }
+#kampania.kg-sluzba .sl-stol { min-height: 0; display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: 18px; max-width: 1560px; width: 100%; margin: 0 auto; padding: 14px 18px 0; }
+#kampania.kg-sluzba .sl-lewa, #kampania.kg-sluzba .sl-prawa { min-height: 0; overflow: auto; padding: 0 6px 16px 0; display: grid; align-content: start; gap: 14px; }
+#kampania.kg-sluzba .sl-stol h3 { margin: 0 0 8px; font: 700 17px/1.2 "Courier New", monospace; color: #ffd98a; }
+#kampania.kg-sluzba .sl-meldunek { margin: 0; padding: 12px 16px; background: #f3e9c9; color: #2a2418; border-left: 8px solid #a5391f; font-size: 15.5px; }
+#kampania.kg-sluzba .sl-pod { margin: 6px 0 0; font-size: 14px; color: #d3c8a8; }
+#kampania.kg-sluzba .sl-maszyna { background: linear-gradient(#3d4743, #2b3330); border: 2px solid #11150f; border-radius: 12px; box-shadow: 0 14px 30px #000a, inset 0 2px #ffffff24; padding: 12px; }
+#kampania.kg-sluzba .sl-karty { display: flex; gap: 6px; }
+#kampania.kg-sluzba .sl-karty button { flex: 1; text-align: left; background: #d8caa0; color: #2a2418; border: 0; border-radius: 4px 14px 0 0; padding: 8px 12px; opacity: .7; }
+#kampania.kg-sluzba .sl-karty button.on, #kampania.kg-sluzba .sl-karty button.on:hover { background: #f3e9c9; opacity: 1; }
+#kampania.kg-sluzba .sl-karty button:hover:not(:disabled) { background: #e6dab4; opacity: 1; }
+#kampania.kg-sluzba .sl-karty b { display: block; font-size: 15px; }
+#kampania.kg-sluzba .sl-karty small { font-size: 13px; }
+#kampania.kg-sluzba .sl-karty .rozw small { color: #146238; font-weight: 700; }
+#kampania.kg-sluzba .sl-dep { background: #f3e9c9; color: #2a2418; padding: 14px 16px; border-radius: 0 0 4px 4px; }
+#kampania.kg-sluzba .sl-wstep { margin: 0 0 12px; font-size: 14.5px; line-height: 1.4; }
+#kampania.kg-sluzba .sl-dep .sl-pod { color: #5b4e33; }
+#kampania.kg-sluzba .sl-dol { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 12px; padding-top: 10px; border-top: 2px dashed #a99a6e; font-size: 14px; }
+#kampania.kg-sluzba .sl-dol button { flex: none; min-height: 40px; background: #2b3330; color: #ffd98a; border: 0; border-radius: 4px; }
+#kampania.kg-sluzba .sl-dol button:hover:not(:disabled) { background: #46524d; }
+#kampania.kg-sluzba .sl-odczyt { padding: 16px; background: #fffaf0; border: 3px solid #146238; }
+#kampania.kg-sluzba .sl-odczyt small { color: #146238; font-size: 14px; }
+#kampania.kg-sluzba .sl-odczyt p { margin: 6px 0; font-size: 20px; line-height: 1.35; letter-spacing: .04em; overflow-wrap: anywhere; }
+#kampania.kg-sluzba .sl-odczyt em { font-style: normal; font-size: 14px; }
+#kampania.kg-sluzba .sl-tekst, #kampania.kg-sluzba .sl-szyf { margin: 10px 0 0; font-size: 22px; line-height: 1.35; font-weight: 700; }
+#kampania.kg-sluzba .sl-tekst i, #kampania.kg-sluzba .sl-szyf i { font-style: normal; }
+#kampania.kg-sluzba .sl-szyf { font-size: 15px; color: #6d5f41; }
+#kampania.kg-sluzba .sl-sl { display: inline-block; margin-right: .55em; white-space: nowrap; }
+#kampania.kg-sluzba .sl-tekst.ciag .sl-sl { white-space: normal; overflow-wrap: anywhere; }
+#kampania.kg-sluzba .sl-tekst.pary i { display: inline-block; min-width: 19px; text-align: center; margin: 0 1px 6px; }
+#kampania.kg-sluzba .sl-tekst.pary small { display: block; font: 600 12px/1.1 "Courier New", monospace; color: #6d5f41; }
+#kampania.kg-sluzba .sl-tekst .nie { color: #a5391f; }
+#kampania.kg-sluzba .sl-alf { display: grid; gap: 2px; overflow: hidden; background: #2b3330; color: #f3e9c9; padding: 6px; border-radius: 5px; }
+#kampania.kg-sluzba .sl-alf > div { display: grid; grid-template-columns: 46px repeat(26, 1fr); align-items: center; }
+#kampania.kg-sluzba .sl-alf small { font-size: 12px; }
+#kampania.kg-sluzba .sl-alf i, #kampania.kg-sluzba .sl-alf button { font: 700 15px/1.5 "Courier New", monospace; text-align: center; }
+#kampania.kg-sluzba .sl-alf .b { background: #ffb84d; color: #1c1405; }
+#kampania.kg-sluzba .sl-alf button { padding: 6px 0; border: 0; min-width: 0; }
+#kampania.kg-sluzba .sl-alf button:hover:not(:disabled) { background: #fff; }
+#kampania.kg-sluzba .sl-alf.klik { grid-template-columns: repeat(13, 1fr); gap: 3px; }
+#kampania.kg-sluzba .sl-alf.klik button { display: grid; padding: 0 0 2px; min-height: 42px; background: #ffb84d; color: #1c1405; }
+#kampania.kg-sluzba .sl-alf.klik i { background: #f3e9c9; font: 700 13px/1.35 "Courier New", monospace; }
+#kampania.kg-sluzba .sl-alf.klik b { font-size: 19px; line-height: 1.2; }
+#kampania.kg-sluzba .sl-suw { display: flex; align-items: center; gap: 8px; margin-top: 8px; }
+#kampania.kg-sluzba .sl-suw button { width: 44px; height: 40px; padding: 0; display: grid; place-items: center; background: #2b3330; color: #ffd98a; border: 0; border-radius: 4px; }
+#kampania.kg-sluzba .sl-suw button:hover:not(:disabled) { background: #46524d; }
+#kampania.kg-sluzba .sl-suw input { flex: 1; min-width: 0; accent-color: #a5391f; height: 40px; }
+#kampania.kg-sluzba .sl-suw > b { min-width: 34px; font-size: 20px; text-align: right; }
+#kampania.kg-sluzba .sl-kola { display: flex; justify-content: center; gap: 8px; padding: 8px; background: #2b3330; border-radius: 6px; }
+#kampania.kg-sluzba .kolo { display: grid; justify-items: center; width: 58px; background: linear-gradient(#0d100f, #59645f 30%, #59645f 70%, #0d100f); color: #f3e9c9; border-radius: 6px; border-top: 5px solid var(--kk); }
+#kampania.kg-sluzba .kolo button { width: 100%; min-height: 40px; border: 0; display: grid; place-items: center; }
+#kampania.kg-sluzba .kolo b { font-size: 27px; line-height: 1.2; width: 100%; text-align: center; background: #f3e9c9; color: #1c1405; }
+#kampania.kg-sluzba .kolo small { opacity: .75; line-height: 1.3; }
+#kampania.kg-sluzba .k0 { --kk: #d9822b; }
+#kampania.kg-sluzba .k1 { --kk: #2f8fb8; }
+#kampania.kg-sluzba .k2 { --kk: #8d57b8; }
+#kampania.kg-sluzba .k3 { --kk: #3f9a5a; }
+#kampania.kg-sluzba .k4 { --kk: #c2415c; }
+#kampania.kg-sluzba .k5 { --kk: #6b6b6b; }
+#kampania.kg-sluzba .sl-tekst i.k0, #kampania.kg-sluzba .sl-tekst i.k1, #kampania.kg-sluzba .sl-tekst i.k2, #kampania.kg-sluzba .sl-tekst i.k3, #kampania.kg-sluzba .sl-tekst i.k4, #kampania.kg-sluzba .sl-tekst i.k5 { border-bottom: 3px solid var(--kk); }
+#kampania.kg-sluzba .sl-kol { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 56px)); justify-content: center; gap: 5px; margin-top: 10px; }
+#kampania.kg-sluzba .sl-kol button { display: grid; padding: 4px 0; background: #fffaf0; border: 2px solid #8a7a4f; color: #2a2418; border-radius: 3px; }
+#kampania.kg-sluzba .sl-kol button:hover:not(:disabled) { background: #ffe9b8; }
+#kampania.kg-sluzba .sl-kol button.on { background: #ffb84d; border-color: #a5391f; transform: translateY(-5px); }
+#kampania.kg-sluzba .sl-kol i { font: 700 19px/1.35 "Courier New", monospace; }
+#kampania.kg-sluzba .sl-szach { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: center; }
+#kampania.kg-sluzba .sl-szach table { border-collapse: collapse; }
+#kampania.kg-sluzba .sl-szach th { width: 30px; font-size: 14px; color: #6d5f41; }
+#kampania.kg-sluzba .sl-szach td { width: 46px; height: 44px; border: 2px solid #8a7a4f; text-align: center; font-size: 19px; font-weight: 700; padding: 0; background: #fffaf0; }
+#kampania.kg-sluzba .sl-szach td button { width: 100%; height: 42px; border: 0; padding: 0; background: #ffe0a3; font-size: 20px; font-weight: 700; color: #a5391f; }
+#kampania.kg-sluzba .sl-szach td button.on { box-shadow: inset 0 0 0 3px #a5391f; }
+#kampania.kg-sluzba .sl-bank { display: flex; flex-wrap: wrap; gap: 6px; max-width: 230px; }
+#kampania.kg-sluzba .sl-bank small { width: 100%; }
+#kampania.kg-sluzba .sl-bank button { width: 44px; height: 44px; padding: 0; background: #2b3330; color: #ffd98a; border: 0; border-radius: 4px; font-size: 20px; }
+#kampania.kg-sluzba .sl-bank button:hover:not(:disabled) { background: #46524d; }
+#kampania.kg-sluzba .sl-bank .uz { opacity: .42; }
+#kampania.kg-sluzba .sl-bank .maly { width: auto; padding: 0 10px; font-size: 14px; }
+#kampania.kg-sluzba .sl-krata { display: grid; grid-template-columns: repeat(6, 44px); }
+#kampania.kg-sluzba .sl-krata button { height: 44px; padding: 0; font-size: 20px; font-weight: 700; border: 1px solid #5b4e33; background: #a8996d; color: #4a3f27; }
+#kampania.kg-sluzba .sl-krata button:hover:not(:disabled) { background: #cbbd90; }
+#kampania.kg-sluzba .sl-krata .on, #kampania.kg-sluzba .sl-krata .on:hover:not(:disabled) { background: #fffdf4; color: #a5391f; box-shadow: inset 0 0 0 3px #ffb84d; }
+#kampania.kg-sluzba .sl-krata .pew, #kampania.kg-sluzba .sl-krata .pew:hover:not(:disabled) { color: #1c1405; box-shadow: none; }
+#kampania.kg-sluzba .sl-obroty p { margin: 4px 0; font-size: 20px; }
+#kampania.kg-sluzba .sl-obroty small { display: inline-block; width: 52px; font-size: 13px; }
+#kampania.kg-sluzba .sl-obroty i { font-style: normal; margin-right: 4px; }
+#kampania.kg-sluzba .sl-obroty .nie { color: #a5391f; }
+#kampania.kg-sluzba .sl-nad { display: flex; justify-content: center; gap: 5px; margin-bottom: 10px; }
+#kampania.kg-sluzba .sl-nad button { width: 48px; padding: 4px 0; display: grid; background: #fffaf0; color: #2a2418; border: 2px solid #8a7a4f; }
+#kampania.kg-sluzba .sl-nad .on { border-color: #a5391f; background: #ffe0a3; }
+#kampania.kg-sluzba .sl-nad small { font-size: 16px; }
+#kampania.kg-sluzba .sl-nad .h { color: #a5391f; }
+#kampania.kg-sluzba .sl-nad b { font-size: 22px; }
+#kampania.kg-sluzba .sl-twarz { width: 60px; height: 60px; flex: none; display: block; }
+#kampania.kg-sluzba .sl-ekipa > div { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 8px; }
+#kampania.kg-sluzba .sl-os-k { background: #11171499; border: 2px solid #4b5a53; border-radius: 6px; overflow: hidden; }
+#kampania.kg-sluzba .sl-os-k.on { border-color: var(--b); background: #0a0e0c; box-shadow: 0 0 0 1px var(--b); }
+#kampania.kg-sluzba .sl-os-k > button { width: 100%; display: flex; gap: 10px; border: 0; padding: 7px; text-align: left; align-items: flex-start; }
+#kampania.kg-sluzba .sl-os-k > button:disabled { opacity: 1; }
+#kampania.kg-sluzba .sl-os-k span { display: grid; gap: 1px; line-height: 1.25; }
+#kampania.kg-sluzba .sl-os-k b { font-size: 16px; }
+#kampania.kg-sluzba .sl-os-k.on b { color: var(--b); }
+#kampania.kg-sluzba .sl-os-k em { font-style: normal; font-size: 13px; color: #ffd98a; }
+#kampania.kg-sluzba .sl-os-k small { font-size: 13px; }
+#kampania.kg-sluzba .sl-os-k q { font-size: 12.5px; color: #c4b991; }
+#kampania.kg-sluzba .sl-wej { display: flex; align-items: center; gap: 6px; padding: 0 8px 8px 78px; }
+#kampania.kg-sluzba .sl-wej small { font-size: 13px; margin-right: 4px; }
+#kampania.kg-sluzba .sl-wej button { width: 44px; min-height: 38px; padding: 0; border-radius: 4px; }
+#kampania.kg-sluzba .sl-wej .on { background: var(--b); color: #10140f; }
+#kampania.kg-sluzba .sl-kand { padding: 12px; background: #5b2a1c; border-radius: 6px; }
+#kampania.kg-sluzba .sl-kand > div { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+#kampania.kg-sluzba .sl-kand button { display: flex; gap: 10px; text-align: left; background: #1b100c; border-color: #ffb84d; border-radius: 4px; padding: 8px; }
+#kampania.kg-sluzba .sl-kand button:hover:not(:disabled) { background: #351e16; }
+#kampania.kg-sluzba .sl-kand span { display: grid; line-height: 1.25; }
+#kampania.kg-sluzba .sl-kand em { font-style: normal; font-size: 13px; color: #ffd98a; }
+#kampania.kg-sluzba .sl-kand small { font-size: 13px; }
+#kampania.kg-sluzba .sl-rzut .sl-rzuty { background: #0a3355; padding: 6px; border: 3px solid #0c110f; }
+#kampania.kg-sluzba .sl-mapka { display: block; width: 100%; max-height: 330px; }
+#kampania.kg-sluzba .sl-rzut .sl-wyj text { font-size: 27px; }
+#kampania.kg-sluzba .stoi { flex-wrap: wrap; }
+#kampania.kg-sluzba .sl-sklad.stoi > span:not(.sl-loko) { flex: 1 1 100px; }
+#kampania.kg-sluzba .sl-polka > div { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 6px; }
+#kampania.kg-sluzba .sl-rz-k { display: grid; grid-template-columns: 34px 1fr auto; align-items: center; gap: 8px; padding: 6px 8px; background: #11171499; border-bottom: 4px solid #6d5426; }
+#kampania.kg-sluzba .sl-rz-k.on { background: #3a2f16; }
+#kampania.kg-sluzba .sl-rz-k > span { line-height: 1.2; }
+#kampania.kg-sluzba .sl-rz-k b { font-size: 14.5px; }
+#kampania.kg-sluzba .sl-rz-k small { display: block; font-size: 12.5px; color: #d3c8a8; }
+#kampania.kg-sluzba .sl-rz-k > div { display: grid; grid-template-columns: 40px 20px 40px; align-items: center; text-align: center; }
+#kampania.kg-sluzba .sl-rz-k > div button { min-height: 38px; padding: 0; font-size: 20px; border-radius: 4px; }
+#kampania.kg-sluzba .sl-rz-k > div i { grid-column: 1 / -1; font-style: normal; font-size: 12.5px; color: #ffd98a; }
+#kampania.kg-sluzba .sl-wyjazd { display: flex; gap: 14px; align-items: center; padding: 8px 18px 12px; background: #0c110f; border-top: 3px solid #6d5426; }
+#kampania.kg-sluzba .sl-wyjazd .sl-cele { flex: 1; display: flex; flex-wrap: wrap; gap: 0 18px; }
+#kampania.kg-sluzba .sl-wyjazd .sl-cele li { padding: 3px 0; border: 0; }
+#kampania.kg-sluzba .sl-jedz { flex: none; min-width: 230px; min-height: 52px; display: grid; background: #a5391f; color: #fff; border: 0; border-radius: 5px; box-shadow: inset 0 -5px #0004; }
+#kampania.kg-sluzba .sl-jedz:hover:not(:disabled) { background: #c04627; }
+#kampania.kg-sluzba .sl-jedz b { font-size: 18px; }
+#kampania.kg-sluzba .sl-jedz small { font-size: 13px; }
+#kampania.kg-sluzba .sl-kart1 { background: #f3e9c9; color: #2a2418; padding: 16px 20px; font-size: 16px; }
+#kampania.kg-sluzba .sl-stol .sl-kart1 h3 { color: #a5391f; }
+#kampania.kg-sluzba .sl-kart1 ol { margin: 0; padding-left: 26px; display: grid; gap: 8px; }
+#kampania.kg-sluzba .sl-kart1 i { display: inline-block; width: 20px; height: 20px; vertical-align: -4px; }
+#kampania.kg-sluzba .p1 { background: #ffc857; }
+#kampania.kg-sluzba .p2 { background: #ff4a4a; }
+#kampania.kg-sluzba .sl-fal, #kampania.kg-sluzba .sl-czeka { background: #f3e9c9; color: #2a2418; padding: 14px 16px; }
+#kampania.kg-sluzba .sl-stol .sl-fal h3, #kampania.kg-sluzba .sl-stol .sl-czeka h3 { color: #a5391f; }
+#kampania.kg-sluzba .sl-fal button { background: #fffaf0; color: #2a2418; border: 2px solid #8a7a4f; border-radius: 3px; text-align: left; }
+#kampania.kg-sluzba .sl-fal button:hover:not(:disabled) { background: #ffe9b8; }
+#kampania.kg-sluzba .sl-fal button.on { background: #2b3330; color: #ffd98a; border-color: #2b3330; }
+#kampania.kg-sluzba .sl-fal-co { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+#kampania.kg-sluzba .sl-fal-co.trzy { grid-template-columns: repeat(3, 1fr); }
+#kampania.kg-sluzba .sl-fal-co b, #kampania.kg-sluzba .sl-fal-co small { display: block; }
+#kampania.kg-sluzba .sl-fal-co small { font-size: 13px; }
+#kampania.kg-sluzba .sl-fal-sz { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 10px 0; }
+#kampania.kg-sluzba .sl-fal-sz div { display: grid; gap: 4px; align-content: start; }
+#kampania.kg-sluzba .sl-fal-sz button { min-height: 40px; }
+#kampania.kg-sluzba .sl-fakty { margin: 8px 0 0; padding-left: 20px; font-size: 14.5px; line-height: 1.35; display: grid; gap: 4px; }
+#kampania.kg-sluzba .sl-fakty .ukr { color: #a5391f; }
+#kampania.kg-sluzba .sl-czeka > div { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+#kampania.kg-sluzba .sl-czeka span { display: grid; grid-template: "i n" "i s" / 14px 1fr; gap: 0 8px; line-height: 1.2; padding: 4px; }
+#kampania.kg-sluzba .sl-czeka span i { grid-area: i; border: 1.5px solid #2a2418; }
+#kampania.kg-sluzba .sl-czeka .zly { background: #ffd0c4; text-decoration: line-through; }
+#kampania.kg-sluzba .sl-czeka small { font-size: 13px; }
+#kampania.kg-sluzba .sl-czeka .sl-pod { color: #5b4e33; }
+
+/* Stołówka */
+#kampania.kg-sluzba .v0 { --v: #ff9f43; }
+#kampania.kg-sluzba .v1 { --v: #59c3e8; }
+#kampania.kg-sluzba .v2 { --v: #9be15d; }
+#kampania.kg-sluzba .vx { --v: #ff6b6b; }
+#kampania.kg-sluzba .sl-pytanie { background: #f3e9c9; color: #2a2418; padding: 10px 16px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; }
+#kampania.kg-sluzba .sl-stol .sl-pytanie h3 { color: #2a2418; margin: 0; }
+#kampania.kg-sluzba .sl-pytanie div { display: flex; flex-wrap: wrap; gap: 6px; }
+#kampania.kg-sluzba .sl-pytanie span { padding: 3px 10px; background: #1c2320; color: #fff; border-left: 6px solid var(--v); }
+#kampania.kg-sluzba .sl-pytanie span b { color: var(--v); }
+#kampania.kg-sluzba .sl-stoly { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+#kampania.kg-sluzba .sl-stolik { position: relative; background: radial-gradient(ellipse at 50% 45%, #7a4b28, #4e2e17); border: 5px solid var(--v); border-radius: 26px; padding: 10px; box-shadow: 0 10px 22px #0009; }
+#kampania.kg-sluzba .sl-stolik > div:first-child { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+#kampania.kg-sluzba .sl-stolik em { display: block; margin-top: 6px; font-style: normal; font-size: 13.5px; text-align: center; color: #ffd0c4; }
+#kampania.kg-sluzba .sl-gosc { position: relative; display: grid; justify-items: center; gap: 2px; padding: 6px 4px; background: #14100cd9; border: 2px solid transparent; border-radius: 12px; line-height: 1.15; align-content: start; }
+#kampania.kg-sluzba .sl-gosc.on { border-color: #fff; }
+#kampania.kg-sluzba .sl-gosc b { font-size: 14px; }
+#kampania.kg-sluzba .sl-gosc small { font-size: 13px; color: var(--v); }
+#kampania.kg-sluzba .sl-gosc.chory { opacity: .55; }
+#kampania.kg-sluzba .sl-gosc.skr { opacity: .4; text-decoration: line-through; }
+#kampania.kg-sluzba .sl-gosc .sl-twarz { width: 54px; height: 54px; border-radius: 50%; }
+#kampania.kg-sluzba .sl-gosc > i { position: absolute; top: 2px; right: 8px; font: 700 20px sans-serif; }
+#kampania.kg-sluzba .sl-gosc .pod { color: #ffd166; }
+#kampania.kg-sluzba .sl-gosc .ok { color: #9be15d; }
+#kampania.kg-sluzba .sl-daj { display: flex; justify-content: center; gap: 6px; margin-top: 8px; }
+#kampania.kg-sluzba .sl-daj button { width: 54px; min-height: 40px; padding: 0; background: #14100c; color: var(--v); font-size: 17px; border-radius: 6px; border-color: var(--v); }
+#kampania.kg-sluzba .sl-daj .on, #kampania.kg-sluzba .sl-daj .on:hover:not(:disabled) { background: var(--v); color: #14100c; }
+#kampania.kg-sluzba .sl-wyb { background: #0c110f; padding: 10px; border: 2px solid #6d5426; display: grid; gap: 8px; }
+#kampania.kg-sluzba .sl-wyb > div:first-child { display: flex; gap: 10px; align-items: center; }
+#kampania.kg-sluzba .sl-wyb small { display: block; font-size: 13.5px; }
+#kampania.kg-sluzba .sl-wyb-g { display: flex; flex-wrap: wrap; gap: 6px; }
+#kampania.kg-sluzba .sl-wyb-g button { min-height: 40px; border-radius: 4px; }
+#kampania.kg-sluzba .sl-wyb-g .on { background: #ffb84d; color: #14100c; }
+#kampania.kg-sluzba .sl-wyb-g .zly { background: #a5391f; border-color: #a5391f; }
+#kampania.kg-sluzba .sl-hist { background: #11171499; padding: 12px; }
+#kampania.kg-sluzba .sl-hist table { width: 100%; border-collapse: collapse; }
+#kampania.kg-sluzba .sl-hist th { text-align: left; font-size: 14px; font-weight: 600; }
+#kampania.kg-sluzba .sl-hist th:first-child { width: 36%; }
+#kampania.kg-sluzba .sl-hist td, #kampania.kg-sluzba .sl-hist tr:first-child th { text-align: center; }
+#kampania.kg-sluzba .sl-hist td, #kampania.kg-sluzba .sl-hist th { padding: 3px 6px; border-bottom: 1px solid #ffffff24; }
+#kampania.kg-sluzba .sl-hist td b { color: var(--v); font-size: 17px; }
+#kampania.kg-sluzba .sl-hist i { font-style: normal; }
+#kampania.kg-sluzba .sl-hist .wyn { background: #000; }
+#kampania.kg-sluzba .sl-hist .n1 th { color: #ffd166; }
+#kampania.kg-sluzba .sl-hist .n2 th { color: #9be15d; }
+#kampania.kg-sluzba .sl-hist .skr { opacity: .45; text-decoration: line-through; }
+#kampania.kg-sluzba .sl-akta { display: grid; gap: 8px; }
+#kampania.kg-sluzba .sl-akta div { background: #f3e9c9; color: #2a2418; padding: 8px 12px; border-left: 8px solid #8a7a4f; }
+#kampania.kg-sluzba .sl-akta p { margin: 0 0 4px; font-size: 16px; font-weight: 700; overflow-wrap: anywhere; }
+#kampania.kg-sluzba .sl-akta .szyf { color: #6d5f41; }
+#kampania.kg-sluzba .sl-akta small { font-size: 13.5px; }
+#kampania.kg-sluzba .sl-decyzja { grid-template-rows: auto 1fr 1.2fr; }
+#kampania.kg-sluzba .sl-trzy button { align-content: start; align-self: stretch; }
+#kampania.kg-sluzba .sl-kto { text-align: center; padding: 20px; align-self: end; }
+#kampania.kg-sluzba .sl-kto .sl-twarz { width: 170px; height: 170px; margin: 0 auto 12px; border: 6px solid #f3e9c9; }
+#kampania.kg-sluzba .sl-kto h2 { margin: 0; font-size: 30px; color: #ffd98a; }
+#kampania.kg-sluzba .sl-kto p { font-size: 18px; margin: 8px auto; max-width: 560px; }
+#kampania.kg-sluzba .sl-trzy { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; max-width: 1100px; margin: 0 auto; padding: 20px; width: 100%; align-self: start; }
+#kampania.kg-sluzba .sl-trzy button { background: #f3e9c9; color: #2a2418; border: 0; padding: 18px; text-align: left; }
+#kampania.kg-sluzba .sl-trzy button:hover:not(:disabled) { background: #fffaf0; }
+#kampania.kg-sluzba .sl-trzy b, #kampania.kg-sluzba .sl-trzy small { display: block; }
+#kampania.kg-sluzba .sl-trzy b { font-size: 18px; margin-bottom: 6px; }
+#kampania.kg-sluzba .sl-trzy small { font-size: 14.5px; }
+
+/* Okna */
+#kampania.kg-sluzba .kg-okno { border-radius: 0; border: 2px solid #eaf6ff; background: #0a3355; color: #eaf6ff; font-family: Bahnschrift, "DIN Alternate", "Arial Narrow", "DM Sans", sans-serif; }
+#kampania.kg-sluzba .kg-okno h2 { font-family: inherit; font-weight: 600; }
+#kampania.kg-sluzba .kg-okno .glowny { background: #ffd166; color: #06223a; border-color: #ffd166; box-shadow: none; }
+#kampania.kg-sluzba .kg-okno .glowny:hover:not(:disabled) { background: #ffe09a; }
+#kampania.kg-sluzba .kg-x { border-radius: 0; }
+#kampania.kg-sluzba .kg-nr { color: #ffd166; }
+#kampania.kg-sluzba .kg-drobne { color: #b9dcf2; }
+#kampania.kg-sluzba .kg-zasady { font-size: 15px; line-height: 1.5; }
+#kampania.kg-sluzba .kg-zasady h3 { color: #ffd166; font-size: 17px; }
+#kampania.kg-sluzba .kg-cele li { border-radius: 0; background: #06223a; }
+#kampania.kg-sluzba .sl-tel { margin-bottom: 14px; padding: 16px 20px; background: #f3e9c9; color: #2a2418; font: 600 16px/1.45 "Courier New", monospace; }
+#kampania.kg-sluzba .sl-tel-g { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px 12px; padding-bottom: 8px; border-bottom: 3px double #2a2418; font-size: 13.5px; }
+#kampania.kg-sluzba .sl-tel h2 { margin: 12px 0 8px; font: 700 24px/1.15 "Courier New", monospace; }
+#kampania.kg-sluzba .sl-tel p { margin: 0 0 9px; }
+#kampania.kg-sluzba .sl-tel .sl-stop { margin: 12px 0 0; padding-top: 8px; border-top: 2px dashed #a99a6e; color: #8a2b1c; }
+#kampania.kg-sluzba .sl-stempel { display: inline-block; margin: 4px 0 14px; padding: 8px 20px; border: 5px double #ffd166; color: #ffd166; font: 700 26px "Courier New", monospace; transform: rotate(-3deg); }
+#kampania.kg-sluzba .kg-epilog { white-space: pre-line; font: 500 16px/1.6 "Courier New", monospace; text-align: left; }
+#kampania.kg-sluzba .sl-rap { display: flex; flex-wrap: wrap; justify-content: center; border: 1.5px solid #eaf6ff; margin-bottom: 12px; }
+#kampania.kg-sluzba .sl-rap span { flex: 1; min-width: 110px; padding: 6px 10px; border-right: 1px solid #ffffff55; }
+#kampania.kg-sluzba .sl-rap span:last-child { border: 0; }
+#kampania.kg-sluzba .sl-rap small { display: block; color: #b9dcf2; }
+#kampania.kg-sluzba .sl-rap b { font-size: 18px; }
+@media (max-width: 1100px) {
+  #kampania.kg-sluzba .sl-akcja { grid-template-columns: 236px 1fr; }
+  #kampania.kg-sluzba .sl-os p { width: 206px; }
+  #kampania.kg-sluzba .sl-guz span { display: none; }
+}
+@media (max-width: 759px) {
+  #kampania.kg-sluzba .sl-guz span { display: none; }
+  #kampania.kg-sluzba .sl-guz { gap: 0; }
+  #kampania.kg-sluzba .sl-gora { padding: 0 4px; gap: 4px; }
+  #kampania.kg-sluzba .sl-akcja { grid-template: "gora" 42px "tab" auto "os" auto "plan" minmax(0, 1fr) "ludzie" auto "czyny" auto / minmax(0, 1fr); }
+  #kampania.kg-sluzba .sl-tasma { font-size: 13px; padding: 0 6px; }
+  #kampania.kg-sluzba .sl-tab { margin: 0; border-width: 0 0 1px; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; }
+  #kampania.kg-sluzba .sl-tab-n { display: none; }
+  #kampania.kg-sluzba .sl-licz { order: 2; grid-template-columns: auto auto; align-items: center; }
+  #kampania.kg-sluzba .sl-licz > div { padding: 2px 8px; }
+  #kampania.kg-sluzba .sl-licz small { font-size: 12px; }
+  #kampania.kg-sluzba .sl-l-tura b { font-size: 21px; }
+  #kampania.kg-sluzba .sl-l-tura { border: 0; }
+  #kampania.kg-sluzba .sl-l-al span { padding-top: 3px; gap: 4px; }
+  #kampania.kg-sluzba .sl-l-al i { width: 14px; height: 14px; }
+  #kampania.kg-sluzba .sl-torba { padding: 1px 8px 3px !important; border: 0; justify-content: flex-end; font-size: 13px; gap: 0 8px; }
+  #kampania.kg-sluzba .sl-torba .sl-ik { width: 15px; height: 15px; }
+  #kampania.kg-sluzba .sl-akcja .sl-cele { border: 0; font-size: 13px; line-height: 1.15; }
+  #kampania.kg-sluzba .sl-akcja .sl-cele li { padding: 2px 6px; border: 0; gap: 5px; }
+  #kampania.kg-sluzba .sl-akcja .sl-cele i { width: 11px; height: 11px; font-size: 9px; line-height: 9px; }
+  #kampania.kg-sluzba .sl-os { display: block; padding: 2px 6px; }
+  #kampania.kg-sluzba .sl-os-p { height: 16px; }
+  #kampania.kg-sluzba .sl-os-p i { font-size: 10px; line-height: 14px; border-right-color: #9fd4f526; }
+  #kampania.kg-sluzba .sl-os p { width: auto; font-size: 13px; }
+  #kampania.kg-sluzba .sl-plan { margin: 0; }
+  #kampania.kg-sluzba .sl-ludzie { display: flex; gap: 0; margin: 0; overflow: visible; }
+  #kampania.kg-sluzba .sl-leg { flex: 1; min-width: 0; min-height: 52px; grid-template: "t n" auto "t k" auto "t z" auto / 34px 1fr; gap: 0 6px; padding: 0 3px 0 0; }
+  #kampania.kg-sluzba .sl-leg .sl-twarz { width: 34px; min-height: 50px; border-right-width: 3px; }
+  #kampania.kg-sluzba .sl-leg-n b { display: block; font-size: 13px; overflow: hidden; }
+  #kampania.kg-sluzba .sl-leg-n small { display: none; }
+  #kampania.kg-sluzba .sl-leg:disabled .sl-leg-n small { display: block; margin: 0; font-size: 12px; }
+  #kampania.kg-sluzba .sl-krok { gap: 2px; }
+  #kampania.kg-sluzba .sl-krok i { width: 8px; height: 7px; }
+  #kampania.kg-sluzba .sl-zn { font-size: 12px; min-height: 14px; gap: 2px; }
+  #kampania.kg-sluzba .sl-zn .sl-ik { width: 13px; height: 13px; }
+  #kampania.kg-sluzba .sl-zn em { font-size: 12px; padding: 0 3px; margin: 0; white-space: nowrap; }
+  #kampania.kg-sluzba .sl-czyny { min-height: 70px; padding: 5px; gap: 5px; }
+  #kampania.kg-sluzba .sl-lista { flex-wrap: nowrap; overflow-x: auto; align-items: stretch; }
+  #kampania.kg-sluzba .sl-czyn { flex: none; width: 128px; min-height: 58px; grid-template-columns: 24px 1fr; padding: 3px 6px; gap: 0 5px; }
+  #kampania.kg-sluzba .sl-czyn b { font-size: 13px; }
+  #kampania.kg-sluzba .sl-czyn small { font-size: 12px; line-height: 1.1; }
+  #kampania.kg-sluzba .sl-czyn > i { display: none; }
+  #kampania.kg-sluzba .sl-ci .sl-ik { width: 22px; height: 22px; }
+  #kampania.kg-sluzba .sl-tura { width: 96px; padding: 4px; }
+  #kampania.kg-sluzba .sl-tura b { font-size: 15px; line-height: 1.1; }
+  #kampania.kg-sluzba .sl-tura small { font-size: 12px; line-height: 1.1; }
+  #kampania.kg-sluzba .sl-info { font-size: 13px; padding: 5px 9px; width: max-content; }
+  #kampania.kg-sluzba .pociag .sl-okno { inset: 44px 0 0; overflow: auto; place-items: start center; background: repeating-linear-gradient(0deg, #5d3f22 0 12px, transparent 12px 44px) 50% 0/86% 44px repeat-y, #0a3355; animation-name: kg-sluzba-tor2; }
+  #kampania.kg-sluzba .sl-sklad { gap: 2px; }
+  #kampania.kg-sluzba .sl-sklad button { min-height: 40px; padding: 2px 4px; justify-content: center; flex-wrap: wrap; }
+  #kampania.kg-sluzba .sl-sklad button span { display: none; }
+  #kampania.kg-sluzba .sl-sklad i { margin: 0; }
+  #kampania.kg-sluzba .sl-sklad i b { width: 9px; height: 9px; }
+  #kampania.kg-sluzba .sl-loko { width: 30px; height: 40px; }
+  #kampania.kg-sluzba .sl-stol { display: block; overflow: auto; padding: 8px 8px 0; }
+  #kampania.kg-sluzba .sl-lewa, #kampania.kg-sluzba .sl-prawa { overflow: visible; padding: 0 0 12px; }
+  #kampania.kg-sluzba .sl-biuro .sl-gora, #kampania.kg-sluzba .sl-kret .sl-gora { padding: 4px 6px; min-height: 54px; }
+  #kampania.kg-sluzba .sl-szyld b { font-size: 16px; }
+  #kampania.kg-sluzba .sl-szyld small { font-size: 13px; }
+  #kampania.kg-sluzba .sl-godz b { font-size: 25px; min-width: 38px; padding: 2px 5px; }
+  #kampania.kg-sluzba .sl-godz span { font-size: 12px; }
+  #kampania.kg-sluzba .sl-dep { padding: 10px 8px; }
+  #kampania.kg-sluzba .sl-maszyna { padding: 6px; border-radius: 8px; }
+  #kampania.kg-sluzba .sl-alf > div { grid-template-columns: repeat(26, 1fr); }
+  #kampania.kg-sluzba .sl-alf small { display: none; }
+  #kampania.kg-sluzba .sl-alf i, #kampania.kg-sluzba .sl-alf button { font-size: 13px; }
+  #kampania.kg-sluzba .sl-tekst { font-size: 19px; }
+  #kampania.kg-sluzba .sl-tekst.pary i { min-width: 16px; }
+  #kampania.kg-sluzba .sl-odczyt p { font-size: 17px; }
+  #kampania.kg-sluzba .sl-dol { font-size: 13px; }
+  #kampania.kg-sluzba .kolo { width: 52px; }
+  #kampania.kg-sluzba .sl-szach td { width: 44px; }
+  #kampania.kg-sluzba .sl-bank { max-width: none; justify-content: center; }
+  #kampania.kg-sluzba .sl-nad { gap: 3px; }
+  #kampania.kg-sluzba .sl-nad button { flex: 1; width: auto; min-width: 0; }
+  #kampania.kg-sluzba .sl-krata { grid-template-columns: repeat(6, 44px); }
+  #kampania.kg-sluzba .sl-ekipa > div, #kampania.kg-sluzba .sl-polka > div, #kampania.kg-sluzba .sl-kand > div, #kampania.kg-sluzba .sl-fal-co, #kampania.kg-sluzba .sl-fal-co.trzy, #kampania.kg-sluzba .sl-fal-sz { grid-template-columns: 1fr; }
+  #kampania.kg-sluzba .sl-czeka > div { grid-template-columns: 1fr; }
+  #kampania.kg-sluzba .sl-wyjazd { padding: 6px 8px 8px; gap: 8px; }
+  #kampania.kg-sluzba .sl-wyjazd .sl-cele { display: block; font-size: 13px; line-height: 1.2; }
+  #kampania.kg-sluzba .sl-jedz { min-width: 150px; max-width: 52%; padding: 4px 8px; }
+  #kampania.kg-sluzba .sl-jedz b { font-size: 15px; line-height: 1.1; }
+  #kampania.kg-sluzba .sl-jedz small { font-size: 12px; }
+  #kampania.kg-sluzba .sl-stoly { grid-template-columns: 1fr 1fr; gap: 8px; }
+  #kampania.kg-sluzba .sl-stolik { padding: 5px; border-width: 4px; border-radius: 16px; }
+  #kampania.kg-sluzba .sl-stolik > div:first-child { gap: 4px; }
+  #kampania.kg-sluzba .sl-gosc { padding: 4px 1px; }
+  #kampania.kg-sluzba .sl-gosc b { font-size: 12.5px; overflow-wrap: anywhere; }
+  #kampania.kg-sluzba .sl-gosc small { font-size: 12px; }
+  #kampania.kg-sluzba .sl-gosc .sl-twarz { width: 40px; height: 40px; }
+  #kampania.kg-sluzba .sl-daj button { width: 48px; }
+  #kampania.kg-sluzba .sl-trzy { grid-template-columns: 1fr; padding: 10px; }
+  #kampania.kg-sluzba .sl-kto .sl-twarz { width: 120px; height: 120px; }
+  #kampania.kg-sluzba .sl-tel { padding: 12px; font-size: 15px; }
+}
+@keyframes kg-sluzba-tor2 { to { background-position: 50% 44px, 0 0; } }
+@media (max-width: 759px) {
+  #kampania.kg-sluzba .sl-gosc b, #kampania.kg-sluzba .sl-gosc small { font: 600 13px/1.1 Bahnschrift, "Arial Narrow", sans-serif; text-align: center; }
+  #kampania.kg-sluzba .kg-wiesci { bottom: 92px; }
+}
+@media (max-width: 759px) {
+  #kampania.kg-sluzba .sl-alf.klik { grid-template-columns: repeat(7, 1fr); }
+}
+@media (max-height: 520px) and (min-width: 760px) {
+  #kampania.kg-sluzba .sl-akcja { grid-template: "gora gora" 40px "tab plan" auto "ludzie plan" 1fr "czyny czyny" auto / 210px 1fr; }
+  #kampania.kg-sluzba .sl-os, #kampania.kg-sluzba .sl-tab-n { display: none; }
+  #kampania.kg-sluzba .sl-tab, #kampania.kg-sluzba .sl-ludzie { margin: 4px 0 0 4px; font-size: 13px; }
+  #kampania.kg-sluzba .sl-cele li { padding: 2px 8px; }
+  #kampania.kg-sluzba .sl-leg { min-height: 40px; }
+  #kampania.kg-sluzba .sl-leg .sl-twarz { min-height: 40px; }
+  #kampania.kg-sluzba .sl-plan { margin: 2px 4px; }
+  #kampania.kg-sluzba .sl-czyny { min-height: 56px; padding: 3px 4px; }
+  #kampania.kg-sluzba .sl-lista { flex-wrap: nowrap; overflow-x: auto; justify-content: flex-start; }
+  #kampania.kg-sluzba .sl-czyn { flex: none; min-height: 44px; }
+  #kampania.kg-sluzba .sl-tura { width: 150px; }
+  #kampania.kg-sluzba .sl-biuro .sl-gora, #kampania.kg-sluzba .sl-kret .sl-gora { min-height: 44px; padding: 2px 8px; }
+  #kampania.kg-sluzba .sl-godz b { font-size: 24px; }
+  #kampania.kg-sluzba .sl-wyjazd { padding: 3px 8px; }
+  #kampania.kg-sluzba .sl-jedz { min-height: 42px; }
+}
+#kampania.kg-sluzba .sl-sklad.stoi { font-family: Bahnschrift, "Arial Narrow", sans-serif; }

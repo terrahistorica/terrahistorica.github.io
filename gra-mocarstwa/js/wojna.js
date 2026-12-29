@@ -22,8 +22,9 @@
     // zaopatrzenie frontu w %: każdy brakujący punkt zabiera 0,4 punktu siły
     zaopatrzenie: { sila: 0.4, min: 40, morze: -10, daleko: -25, ziemia: -6, ziemiaMax: -24, opor: -0.15, kolej: 3, ciezarowki: 10, baza: 10, konwoj: 20, konwojTury: 3, konwojKoszt: 12, konwojPaliwo: 2, nalot: -15, nalotTury: 2 },
     // okupacja: opór na start i zmiana na turę; produkcja budynków spada o opór × praca; zaloga = opór i jaka część wojska jest związana (na jedno terytorium)
-    okupacja: { start: 60, rzady: [{ nazwa: 'Łagodne rządy', opor: -4 }, { nazwa: 'Twarde rządy', opor: -9, relacje: -1, poparcie: -0.15 }], zaloga: [{ nazwa: 'Bez załogi', opor: 5, sila: 0 }, { nazwa: 'Mała załoga', opor: -3, sila: 0.02 }, { nazwa: 'Duża załoga', opor: -7, sila: 0.05 }], silaMax: 0.3,
-      praca: 0.6, partyzanci: 0.3, straty: 0.05, kasa: 0.04, powstanie: 85, powstanieSzansa: 0.2 },
+    // rzady: zysk = mnożnik tego, co dają budynki na tej ziemi; podatki i surowce osobno dla kraju: js/okupacja.js
+    okupacja: { start: 45, rzady: [{ nazwa: 'Łagodne', opor: -6, zysk: 0.8 }, { nazwa: 'Zwykłe', opor: -3, zysk: 1 }, { nazwa: 'Wyzysk', opor: 3, zysk: 1.3, relacje: -1, poparcie: -0.1 }], zaloga: [{ nazwa: 'Bez załogi', opor: 3, sila: 0 }, { nazwa: 'Mała załoga', opor: -3, sila: 0.015 }, { nazwa: 'Duża załoga', opor: -6, sila: 0.04 }], silaMax: 0.3,
+      praca: 0.55, partyzanci: 0.12, straty: 0.05, kasa: 0.02, powstanie: 92, powstanieSzansa: 0.1 },
     // bazy: premia do siły na froncie za każdą bazę obok wroga (najwyżej „max”); u mocarstw najwyżej „uMocarstw”; ultimatum = po ilu turach gospodarz może ją usunąć
     bazy: { sila: 0.06, max: 3, uMocarstw: 3, koszt: 24, relacje: 40, wplywy: 4, usun: 8, uraz: 25 },
     // konferencja: warunek żądania, czas na wybór, cena warunków w punktach wkładu (1 punkt = 1 punkt frontu, zdobyta ziemia = „ziemia”)
@@ -211,13 +212,13 @@
   // ---- Zaopatrzenie frontu ------------------------------------------------------------------------------------------------------
   Z.zaopatrzenieFrontu = function (stan, n, x) {
     const Q = F.zaopatrzenie, N = stan.narody[n], A = N.woj, w = Z.wojna(stan, n, x), sk = [], dodaj = (opis, v) => { if (Math.abs(v) >= 0.5) sk.push({ opis, v: Math.round(v) }); }, g = Z.zasieg(stan, n, x);
-    if (g !== 'lad') dodaj(g === 'daleko' ? 'daleki front' : 'front za morzem', Q[g]);
+    if (g !== 'lad' && !(Z.przezBrame && Z.przezBrame(stan, n, x))) dodaj(g === 'daleko' ? 'daleki front' : 'front za morzem', Q[g]);
     let ile = 0, op = 0; if (stan.okL) for (const t of stan.okL) { const T = stan.t[t]; if (T.w === n && T.r === x && T.ok) { ile++; op += T.ok.op; } }
     if (ile) { dodaj('daleko od własnego kraju', Math.max(Q.ziemiaMax, Q.ziemia * ile)); dodaj('partyzanci', op / ile * Q.opor); }
     const P = w && w.pg && Z.POGODA[w.pg].zaop; if (P) dodaj(Z.POGODA[w.pg].nazwa, P);
     if (w && w['n' + str(w, n)] >= stan.runda) dodaj('naloty wroga', Q.nalot);
     if (sk.length) {   // to, co pomaga, tylko wyrównuje braki
-      dodaj('kolej', Q.kolej * Z.poziomKolei(N)); const sp = N.sprzet || {}; dodaj('ciężarówki i transport', Math.min(Q.ciezarowki, ((sp.hemtt || 0) + 10 * (sp.c130 || 0)) / 20));
+      dodaj('kolej', Q.kolej * Z.poziomKolei(N)); dodaj('stacje wojskowe', Z.zaopatrzenieStacji(N)); const sp = N.sprzet || {}; dodaj('ciężarówki i transport', Math.min(Q.ciezarowki, ((sp.hemtt || 0) + 10 * (sp.c130 || 0)) / 20));
       if (Z.bazyObok(stan, n, x).length) dodaj('baza w pobliżu', Q.baza);
       if (A && A.konw && A.konw[x] >= stan.runda) dodaj('konwoje', Q.konwoj);
       dodaj('technologie i ministrowie', perk(N, 'zaop') * 100);
@@ -303,33 +304,34 @@
   // ---- Okupacja i partyzanci -----------------------------------------------------------------------------------------------------
   const odswiezOkupacje = stan => { for (const T of Object.values(stan.t)) if (T.ok && T.w === T.r) delete T.ok;   // ziemia wróciła do właściciela (także w starych zapisach)
     const l = Object.keys(stan.t).filter(t => stan.t[t].ok); if (l.length) stan.okL = l; else delete stan.okL; };
-  const pracaOkupacji = (stan, n) => { for (const o of stan.narody[n].obiekty) { const T = stan.t[o.t]; if (T && T.ok && T.w === n) o.op = Math.round((1 - F.okupacja.praca * T.ok.op / 100) * 100) / 100; else if (o.op !== undefined) delete o.op; } };
+  const pracaOkupacji = (stan, n) => { for (const o of stan.narody[n].obiekty) { const T = stan.t[o.t]; if (T && T.ok && T.w === n) o.op = Math.round((1 - F.okupacja.praca * T.ok.op / 100) * (Z.zyskOkupacji ? Z.zyskOkupacji(stan, n, T, o) : 1) * 100) / 100; else if (T && T.r !== n && T.w === n && Z.zyskOkupacji && Z.zyskOkupacji(stan, n, T, o) !== 1) o.op = Z.zyskOkupacji(stan, n, T, o); else if (o.op !== undefined) delete o.op; } };
+  Z.pracaOkupacji = pracaOkupacji; Z.odswiezOkupacje = odswiezOkupacje;
   Z.okupacje = (stan, n) => (stan.okL || []).filter(t => stan.t[t].w === n).map(t => Object.assign({ t }, stan.t[t].ok));
-  Z.zmianaOporu = (stan, n, ok) => F.okupacja.rzady[ok.rz].opor + F.okupacja.zaloga[ok.z].opor;
+  Z.zmianaOporu = (stan, n, ok) => F.okupacja.rzady[ok.rz].opor + F.okupacja.zaloga[ok.z].opor + (Z.oporZPodatkow ? Z.oporZPodatkow(stan, n, ok) : 0);
   Z.haki.ziemia.push((stan, t, stary, nowy) => {
     const T = stan.t[t], w = Z.wojna(stan, stary, nowy); if (w) { delete w.o; w['w' + str(w, nowy)] = (w['w' + str(w, nowy)] || 0) + F.konferencja.ziemia; }
-    delete T.ok; if (T.r !== nowy && Z.mocarstwo(stan, nowy)) { T.ok = { op: F.okupacja.start, rz: 0, z: 1, od: stan.runda }; armia(stan, nowy); }
+    delete T.ok; delete T.wc; delete T.wz; if (T.r !== nowy && Z.mocarstwo(stan, nowy)) { const u = ((stan.narody[nowy].okK || {})[T.r]) || {}; T.ok = { op: F.okupacja.start, rz: u.rz === undefined ? 1 : u.rz, z: u.z === undefined ? 1 : u.z, od: stan.runda }; armia(stan, nowy); }
     odswiezOkupacje(stan); pracaOkupacji(stan, nowy);
   });
   AKCJE.okupacja = function (stan, n, a) {
     const T = stan.t[a.t]; if (!T || T.w !== n || !T.ok) return zle('To nie jest okupowana ziemia.');
-    if (a.rz !== undefined) { if (![0, 1].includes(+a.rz)) return zle('Wybierz łagodne albo twarde rządy.'); T.ok.rz = +a.rz; }
+    if (a.rz !== undefined) { if (![0, 1, 2].includes(+a.rz)) return zle('Wybierz sposób rządzenia.'); T.ok.rz = +a.rz; }
     if (a.z !== undefined) { if (![0, 1, 2].includes(+a.z)) return zle('Wybierz załogę.'); T.ok.z = +a.z; }
     W.synchronizuj(stan, n);
-    return { ok: true, tekst: `${Z.nazwaT(stan, a.t)}: ${F.okupacja.rzady[T.ok.rz].nazwa.toLowerCase()}, ${F.okupacja.zaloga[T.ok.z].nazwa.toLowerCase()}.` };
+    return { ok: true, tekst: `${Z.nazwaT(stan, a.t)}: rządy: ${F.okupacja.rzady[T.ok.rz].nazwa.toLowerCase()}, ${F.okupacja.zaloga[T.ok.z].nazwa.toLowerCase()}.` };
   };
-  Z.haki.poparcie.push((stan, n, N, dodaj) => { if (stan.okL) { const l = Z.okupacje(stan, n).filter(x => x.rz === 1).length; if (l) dodaj('twarde rządy na zajętych ziemiach', F.okupacja.rzady[1].poparcie * l); } });
+  Z.haki.poparcie.push((stan, n, N, dodaj) => { if (stan.okL) { const l = Z.okupacje(stan, n).filter(x => x.rz === 2).length; if (l) dodaj('wyzysk na zajętych ziemiach', Math.max(-1, F.okupacja.rzady[2].poparcie * l)); } });
   function okupacjaTura(stan, n, N) {
     const O = F.okupacja, l = Z.okupacje(stan, n); if (!l.length) return;
     const teren = Z.armia(stan, n).gen.some(g => g.s === 'teren' && zdrowy(stan, g)) ? -2 - zeSztabu(stan, n, 'namiestnik') : -zeSztabu(stan, n, 'namiestnik'); let twarde = 0;
     for (const { t } of l) {
-      const T = stan.t[t], ok = T.ok, op = ok.op; if (stan.runda > ok.od) ok.op = ogr(Math.round(op + Z.zmianaOporu(stan, n, ok) + teren), 0, 100); if (ok.rz) twarde++;
+      const T = stan.t[t], ok = T.ok, op = ok.op; if (stan.runda > ok.od) ok.op = ogr(Math.round(op + Z.zmianaOporu(stan, n, ok) + teren), 0, 100); if (ok.rz === 2) twarde++;
       if (ok.op <= 0) { delete T.ok; raport(N, `🏳️ ${Z.nazwaT(stan, t)}: opór wygasł.`); continue; }
       if (ok.op >= O.powstanie && ok.z === 0 && stan.narody[T.r].zyje && !Z.zalezne(stan, n, T.r) && los(stan) < O.powstanieSzansa) {
         wpis(stan, `✊ Powstanie: ${Z.nazwaT(stan, t)} wraca do państwa ${naz(stan, T.r)}.`, 'wazne', [n, T.r]); W.zmienWlasciciela(stan, t, T.r); continue; }
       if (los(stan) < O.partyzanci * ok.op / 100) { const kw = zaokr(Math.max(0, N.skarb) * O.kasa); polegli(N, O.straty); N.skarb = zaokr(N.skarb - kw); raport(N, `💣 Partyzanci (${Z.nazwaT(stan, t)}): −2,5 tys. żołnierzy${kw >= 0.1 ? `, −${Z.kasa(kw)}` : ''}.`); }
     }
-    if (twarde) for (const x of Z.scen(stan).grywalne) if (x !== n && stan.narody[x].zyje) Z.zmienRelacje(stan, n, x, O.rzady[1].relacje);
+    if (twarde) for (const x of Z.scen(stan).grywalne) if (x !== n && stan.narody[x].zyje) Z.urazPodboju(stan, n, x, -O.rzady[2].relacje, stan.t[l[0].t].r);
     odswiezOkupacje(stan); pracaOkupacji(stan, n);
   }
 
@@ -344,7 +346,7 @@
     wplywy: { nazwa: 'Strefa wpływów', ikona: '🌐', cena: 30, wspolny: true, opis: 'połowa jego wpływów w trzech krajach', blad: (stan, n, x) => (Z.krajeZWplywem(stan, x).length ? null : 'Nie ma wpływów w innych krajach.'),
       zrob: (stan, n, x) => { const l = Z.krajeZWplywem(stan, x).sort((a, b) => Z.wplyw(stan, b, x) - Z.wplyw(stan, a, x)).slice(0, 3); for (const k of l) { const v = Z.wplyw(stan, k, x) / 2; WP.zmien(stan, k, x, -v); WP.zmien(stan, k, n, v); } return l.map(k => naz(stan, k)).join(', '); } },
     ziemia: { nazwa: 'Ziemia przy granicy', ikona: '🗺️', cena: 70, wiele: true, opis: 'jedno jego terytorium obok twojej ziemi (nie stolica)', blad: (stan, n, x) => (ziemieDoWziecia(stan, n, x).length ? null : 'Nie ma takiej ziemi.'), zrob: (stan, n, x, a) => { const l = ziemieDoWziecia(stan, n, x), t = l.includes(a.t) ? a.t : l[0]; W.zmienWlasciciela(stan, t, n); return Z.nazwaT(stan, t); } },
-    satelita: { nazwa: 'Państwo zależne', ikona: '⛓️', cena: 140, wspolny: true, opis: 'zostaje twoim państwem satelickim', blad: (stan, n, x) => (Z.nietykalny(stan, x) ? 'Chronią go głowice jądrowe.' : Z.patron(stan, x) ? 'Ma już patrona.' : Z.patron(stan, n) ? 'Sam masz patrona.' : null), zrob: (stan, n, x) => { W.ustanowSatelite(stan, x, n); return 'nowy satelita'; } }
+    satelita: { nazwa: 'Państwo zależne', ikona: '⛓️', cena: 140, wspolny: true, opis: 'zostaje twoim państwem satelickim', blad: (stan, n, x) => (Z.nietykalny(stan, x) ? 'Chronią go głowice jądrowe.' : Z.patron(stan, x) ? 'Ma już patrona.' : Z.patron(stan, n) ? 'Sam masz patrona.' : null), zrob: (stan, n, x) => { W.ustanowSatelite(stan, x, n); if (czlowiek(stan.narody[n]) && Z.poKapitulacji) Z.poKapitulacji(stan, n, x); return 'nowy satelita'; } }
   };
   Z.opisWarunku = W0 => (typeof W0.opis === 'function' ? W0.opis() : W0.opis);
   Z.ziemieDoWziecia = ziemieDoWziecia;
@@ -466,7 +468,7 @@
         const z = Z.zaopatrzenieFrontu(stan, n, x), k = Z.kosztKonwoju(stan, n); if (z.v <= 78 && stac(k.pieniadze, 2) && N.sur.paliwo >= k.sur.paliwo) Z.akcja(stan, n, { typ: 'konwojFrontu', cel: x });
       }
       // załogi na zajętych ziemiach
-      for (const o of Z.okupacje(stan, n)) { const z = o.op > 70 ? 2 : 1, rz = o.op > 50 && gust(stan, n, 'rz') < 0.35 ? 1 : 0; if (z !== o.z || rz !== o.rz) Z.akcja(stan, n, { typ: 'okupacja', t: o.t, z, rz }); }
+      for (const o of Z.okupacje(stan, n)) { const z = o.op > 70 ? 2 : 1, rz = o.op > 60 ? 0 : o.op < 25 && gust(stan, n, 'rz') < 0.3 ? 2 : 1; if (z !== o.z || rz !== o.rz) Z.akcja(stan, n, { typ: 'okupacja', t: o.t, z, rz }); }
       // baza u sojuszniczego mocarstwa i usuwanie narzuconych baz
       if (stan.runda > 6 && N.skarb > 90 && los(stan) < 0.05) { const x = Z.sojusznicyTraktatowi(stan, n).find(y => !Z.haki.propozycja.bazaSoj.blad(stan, n, y) && Z.relacja(stan, n, y) >= F.bazy.relacje); if (x) Z.akcja(stan, n, { typ: 'baza', co: 'popros', cel: x }); }
       for (const b of (stan.bazyL || []).filter(q => q.k === n && q.z !== 'sojusz' && stan.runda - q.od >= F.bazy.usun)) if (!wr.length && Z.silaWojska(stan, n) > Z.silaWojska(stan, b.n) * 0.9 && los(stan) < 0.15) { Z.akcja(stan, n, { typ: 'baza', co: 'usun', cel: b.n }); break; }

@@ -1,7 +1,7 @@
 // ============================================================================
 //  MOCARSTWA – mapy i scenariusze 1914, 1945, 1962
 //  Uruchomienie (w folderze gra-mocarstwa):   node narzedzia/scenariusze-dawne.js [rok …]
-//  Czyta narzedzia/dane-dawne.js, narzedzia/dane1936.txt (nazwy, właściciele) i ../mapa-historyczna/lata/<rok>.geojson,
+//  Czyta narzedzia/dane-dawne.js, narzedzia/dane1936.txt (nazwy, właściciele) i ../mapa-historyczna/granice/<rok>.json,
 //  a zapisuje mapy/<rok>.geojson i scenariusze/<rok>.js. Potem uruchom:  node narzedzia/ksztalty.js  i  node narzedzia/miasta.js
 //  Biblioteki bierze z ../mapa-historyczna/narzedzia/node_modules (polygon-clipping, topojson).
 //  Sprawdzian:  node narzedzia/scenariusze-dawne.js proba   – liczy sąsiedztwa z mapy 1936 i porównuje z gotowym scenariuszem.
@@ -76,7 +76,7 @@ function koloruj(narody, sasN, stale) {
   const kol = Object.assign({}, stale); for (const n of narody.slice().sort((a, b) => (sasN[b] || new Set()).size - (sasN[a] || new Set()).size || (a < b ? -1 : 1))) { if (kol[n]) continue; const zaj = new Set([...(sasN[n] || [])].map(s => kol[s])), h = [...n].reduce((a, c, i) => a + c.charCodeAt(0) * (i + 3), 0); let c; for (let k = 0; k < PALETA.length; k++) { c = PALETA[(h + k) % PALETA.length]; if (!zaj.has(c)) break; } kol[n] = c; } return kol;
 }
 const wiersze = Object.fromEntries(fs.readFileSync(path.join(__dirname, 'dane1936.txt'), 'utf8').split(/\r?\n/).filter(l => l && !l.startsWith('#')).map(l => l.split('|')).map(w => [w[0], w]));
-const wczytaj = rok => JSON.parse(fs.readFileSync(G('..', 'mapa-historyczna', 'lata', rok + '.geojson'), 'utf8')).features.map(f => ({ tid: String(f.properties.gwcode), nazwa: f.properties.name, wiel: poly(f.geometry) }));
+const wczytaj = rok => require('../../mapa-historyczna/narzedzia/granice').graniceRoku(rok).features.map(f => ({ tid: String(f.properties.gwcode), nazwa: f.properties.name, wiel: poly(f.geometry) }));
 
 function zbuduj(rok) {
   const D = DANE[rok], t0 = Date.now(); let teryt = [];

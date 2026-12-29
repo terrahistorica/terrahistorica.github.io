@@ -1,0 +1,796 @@
+/* Kampania „Pogromca karteli”: biurko pod jarzeniówką, papiery i pieczątki (1–2, 5), drewniana sala (3, 7), nocna szosa (4), ciemnia (6), plan miasta z porą dnia (8).
+   Budowa ekranu: js/kampanie/pogromca-ekran.js. Każda reguła zaczyna się od #kampania.kg-pogromca. */
+@font-face { font-family: "Cormorant P"; font-weight: 400 700; font-display: swap; src: url(../../../strona-glowna/czcionki/cormorant-garamond-latin-ext.woff2) format("woff2"); unicode-range: U+0100-02BA, U+1E00-1E9F, U+20A0-20AB; }
+@font-face { font-family: "Cormorant P"; font-weight: 400 700; font-display: swap; src: url(../../../strona-glowna/czcionki/cormorant-garamond-latin.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+2000-206F, U+2212; }
+#kampania.kg-pogromca { --papier: #faf7ec; --papier2: #efead9; --tusz: #1b2530; --szary: #4d5862; --linia: #b9b49f; --stempel: #a3211a; --nieb: #274a8f; --ziel: #1f6b41; --maszyna: "Courier New", Courier, monospace; --waska: "Franklin Gothic Medium", "Arial Narrow", "Roboto Condensed", Arial, sans-serif; background: #8f9b94; color: var(--tusz); }
+#kampania.kg-pogromca button { font: inherit; color: inherit; background: none; border: 1px solid transparent; border-radius: 2px; padding: 0; white-space: normal; cursor: pointer; }
+#kampania.kg-pogromca button:hover:not(:disabled) { background: none; border-color: currentColor; }
+#kampania.kg-pogromca button:disabled { opacity: .5; cursor: default; }
+#kampania.kg-pogromca :focus-visible { outline: 3px solid #1d63d8; outline-offset: 1px; }
+#kampania.kg-pogromca h3 { margin: 0 0 8px; font: 16px/1.2 var(--waska); letter-spacing: .01em; }
+#kampania.kg-pogromca h3 small { margin-left: 8px; font: 12px/1.2 "DM Sans", sans-serif; opacity: .85; }
+#kampania.kg-pogromca ul, #kampania.kg-pogromca ol { margin: 0; padding: 0; list-style: none; }
+#kampania.kg-pogromca p { margin: 0; }
+#kampania.kg-pogromca .twarz { display: block; width: 40px; height: 40px; border-radius: 2px; flex: none; }
+#kampania.kg-pogromca .zn { width: 18px; height: 18px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round; }
+#kampania.kg-pogromca .miara { display: block; height: 5px; background: #0002; border-radius: 1px; overflow: hidden; }
+#kampania.kg-pogromca .miara i { display: block; height: 100%; background: var(--nieb); transition: width .4s; }
+#kampania.kg-pogromca .miara.zle i { background: var(--stempel); }
+#kampania.kg-pogromca .kg-wiesci { bottom: 86px; }
+#kampania.kg-pogromca .kg-wiesc { background: #1b2530; border-radius: 2px; border-left: 5px solid #8fa3b8; font-size: 14px; }
+#kampania.kg-pogromca .kg-wiesc.dobry { border-left-color: #58b98b; }
+#kampania.kg-pogromca .kg-wiesc.blad { border-left-color: #e4776a; }
+
+/* Rama */
+#kampania.kg-pogromca .plansza { position: absolute; inset: 0; display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
+#kampania.kg-pogromca .plansza.tel { grid-template-rows: auto auto minmax(0, 1fr) auto; }
+#kampania.kg-pogromca .gora { display: flex; align-items: center; gap: 14px; min-height: 58px; padding: 7px 14px; background: #26323b; color: #f0f2ea; border-bottom: 3px solid #e8f3ee; box-shadow: 0 3px 22px 4px #f2fffa99; position: relative; z-index: 3; }
+#kampania.kg-pogromca .tytul { display: flex; align-items: center; gap: 10px; font: 20px/1.1 var(--waska); }
+#kampania.kg-pogromca .tytul b { display: grid; place-items: center; width: 34px; height: 34px; border: 2px solid currentColor; border-radius: 50%; font-weight: 400; }
+#kampania.kg-pogromca .cele { display: flex; flex: 1; flex-wrap: wrap; justify-content: center; gap: 4px 8px; }
+#kampania.kg-pogromca .cele li { display: flex; gap: 7px; align-items: baseline; padding: 4px 9px; background: #ffffff14; border-left: 3px solid #9db0bd; font-size: 13px; }
+#kampania.kg-pogromca .cele b { font-variant-numeric: tabular-nums; }
+#kampania.kg-pogromca .cele .ok { border-color: #6fd39c; color: #b9f0d0; }
+#kampania.kg-pogromca .cele .zle { border-color: #ff9285; color: #ffc9c2; }
+#kampania.kg-pogromca .gora nav { display: flex; gap: 6px; }
+#kampania.kg-pogromca .gora nav button { display: grid; place-items: center; width: 40px; height: 40px; border-color: #ffffff3d; }
+#kampania.kg-pogromca .gora nav .zn { width: 21px; height: 21px; }
+#kampania.kg-pogromca .dol { display: flex; align-items: center; gap: 14px; justify-content: space-between; min-height: 60px; padding: 8px 16px; background: #26323b; color: #f0f2ea; z-index: 3; font-size: 14px; }
+#kampania.kg-pogromca button.wazny { min-height: 44px; padding: 8px 22px; background: var(--stempel); color: #fff; border: 2px solid #ffffff55; outline: 2px solid var(--stempel); border-radius: 3px; font: 17px/1.15 var(--waska); letter-spacing: .02em; }
+#kampania.kg-pogromca button.wazny:hover:not(:disabled) { background: #bf2c23; }
+#kampania.kg-pogromca button.wazny:disabled { background: #5b6266; outline-color: #5b6266; opacity: .8; }
+#kampania.kg-pogromca .kartki { display: flex; gap: 2px; padding: 5px 8px 0; background: #77847d; }
+#kampania.kg-pogromca .kartki button { flex: 1; min-height: 40px; background: var(--papier2); border-radius: 7px 7px 0 0; font: 15px var(--waska); opacity: .82; }
+#kampania.kg-pogromca .kartki .on { background: var(--papier); opacity: 1; box-shadow: inset 0 3px var(--stempel); }
+
+/* Biurko */
+#kampania.kg-pogromca .biurko { background: linear-gradient(#e6f2ec 0, #b9c6bf 9%, #97a49d 45%, #87938d); }
+#kampania.kg-pogromca .blat { display: grid; grid-template-columns: 262px minmax(0, 1fr); gap: 14px; padding: 14px; overflow: hidden; }
+#kampania.kg-pogromca .zsch .blat { grid-template-columns: 246px minmax(0, 1fr) 372px; }
+#kampania.kg-pogromca .lewa, #kampania.kg-pogromca .srodek, #kampania.kg-pogromca .prawa { min-height: 0; overflow: auto; }
+#kampania.kg-pogromca .srodek, #kampania.kg-pogromca .prawa { display: grid; align-content: start; gap: 14px; padding: 0 4px 6px 0; }
+#kampania.kg-pogromca .pap { padding: 12px 14px; background: var(--papier); box-shadow: 0 1px 0 #fff inset, 0 3px 9px #0003; }
+#kampania.kg-pogromca .zaloga { display: grid; gap: 7px; }
+#kampania.kg-pogromca .legit { display: grid; grid-template-columns: 46px 1fr auto; gap: 9px; align-items: center; width: 100%; padding: 7px 9px !important; text-align: left; background: #fdfdf8 !important; border-left: 7px solid #8fa3b8 !important; box-shadow: 0 2px 5px #0003; }
+#kampania.kg-pogromca .legit .twarz { width: 46px; height: 46px; }
+#kampania.kg-pogromca .legit b { display: block; font: 15px/1.15 var(--waska); }
+#kampania.kg-pogromca .legit small { display: block; font-size: 11.5px; line-height: 1.25; color: var(--szary); }
+#kampania.kg-pogromca .legit .zm { display: block; margin-top: 3px; font-size: 11.5px; color: var(--szary); }
+#kampania.kg-pogromca .legit.on { border-left-color: var(--stempel) !important; box-shadow: 0 0 0 3px var(--stempel), 0 5px 12px #0004; }
+#kampania.kg-pogromca .dyzury { display: grid; gap: 3px; }
+#kampania.kg-pogromca .dyzury i { width: 11px; height: 11px; border: 2px solid var(--nieb); }
+#kampania.kg-pogromca .dyzury .on { background: var(--nieb); }
+#kampania.kg-pogromca .narzedzia { display: grid; gap: 6px; margin-top: 12px; }
+#kampania.kg-pogromca .narzedzia button { display: flex; gap: 10px; align-items: center; min-height: 44px; padding: 5px 10px; text-align: left; background: #d9dfd6; border: 1px solid #6f7b74; }
+#kampania.kg-pogromca .narzedzia .on { background: #fff6cf !important; box-shadow: 0 0 0 3px #b98a10; }
+#kampania.kg-pogromca .narzedzia span { font: 15px/1.15 var(--waska); }
+#kampania.kg-pogromca .narzedzia small { display: block; font: 11.5px "DM Sans", sans-serif; color: #3f4a52; }
+#kampania.kg-pogromca .dzis { margin-bottom: 9px; font: 600 14.5px/1.35 var(--maszyna); }
+#kampania.kg-pogromca .dzis i { font-style: normal; color: var(--nieb); }
+#kampania.kg-pogromca .podp { margin-top: 8px; color: var(--nieb); font-weight: 600; font-size: 13.5px; }
+/* Siatka doby */
+#kampania.kg-pogromca .os24 { display: grid; grid-template-columns: 104px repeat(8, minmax(0, 1fr)); grid-template-rows: auto repeat(var(--w), minmax(50px, auto)); position: relative; border: 2px solid var(--tusz); background: var(--tusz); gap: 1px; }
+#kampania.kg-pogromca .rog, #kampania.kg-pogromca .pora, #kampania.kg-pogromca .miejsce { background: #e3e4d6; }
+#kampania.kg-pogromca .rog { display: grid; place-items: center; font-size: 11px; color: var(--szary); }
+#kampania.kg-pogromca .pora { display: grid; justify-items: center; padding: 5px 0; font-variant-numeric: tabular-nums; font-size: 13px; background: #fdf0bf; }
+#kampania.kg-pogromca .pora .zn { width: 15px; height: 15px; }
+#kampania.kg-pogromca .pora.wieczor { background: #cdd3e6; }
+#kampania.kg-pogromca .pora.noc { background: #2f3c5e; color: #fff; }
+#kampania.kg-pogromca .miejsce { display: flex; flex-wrap: wrap; align-items: center; align-content: center; gap: 2px 5px; padding: 4px 8px !important; text-align: left; border-radius: 0 !important; }
+#kampania.kg-pogromca .miejsce b { font: 14.5px/1.1 var(--waska); }
+#kampania.kg-pogromca .miejsce small { flex-basis: 100%; font-size: 11px; color: var(--stempel); }
+#kampania.kg-pogromca .miejsce.tasma { background: #ffe9a8; }
+#kampania.kg-pogromca .miejsce.mozna { box-shadow: inset 0 0 0 2px #b98a10; }
+#kampania.kg-pogromca .kom { position: relative; display: flex; flex-wrap: wrap; align-items: center; align-content: center; justify-content: center; gap: 3px; min-width: 0; padding: 3px !important; background: var(--papier) !important; border: 0 !important; border-radius: 0 !important; }
+#kampania.kg-pogromca .kom.noc { background: #e1e5ef !important; }
+#kampania.kg-pogromca .kom:hover { box-shadow: inset 0 0 0 2px var(--nieb); }
+#kampania.kg-pogromca .kom.moj { background: #d5e2fb !important; }
+#kampania.kg-pogromca .kom.zas { background: #ffd9d2 !important; box-shadow: inset 0 0 0 3px var(--stempel); }
+#kampania.kg-pogromca .zetony { display: contents; }
+#kampania.kg-pogromca .zeton { display: inline-grid; place-items: center; width: 21px; height: 21px; border-radius: 50%; background: var(--z); color: #fff; border: 2px solid var(--z); font: 700 10px/1 "DM Sans", sans-serif; font-style: normal; }
+#kampania.kg-pogromca .zeton.inna { background: #fff; color: var(--z); }
+#kampania.kg-pogromca .zeton.trop { border-style: dashed; border-color: #fff; outline: 1px dashed var(--z); }
+#kampania.kg-pogromca .zeton.inna.trop { border-color: var(--z); outline: 0; }
+#kampania.kg-pogromca .kop { display: inline-flex; align-items: center; gap: 2px; padding: 0 3px; background: var(--stempel); color: #fff; font-size: 10px; }
+#kampania.kg-pogromca .kop .zn { width: 13px; height: 13px; }
+#kampania.kg-pogromca .kop em { font-style: normal; }
+#kampania.kg-pogromca .dyz { display: inline-flex; align-items: center; gap: 3px; background: var(--nieb); color: #fff; padding-right: 4px; font-size: 11.5px; }
+#kampania.kg-pogromca .dyz .twarz { width: 25px; height: 25px; }
+#kampania.kg-pogromca .dyz.slabo { background: #8a5a00; }
+#kampania.kg-pogromca .dyz u { padding: 0 2px; background: var(--stempel); text-decoration: none; }
+#kampania.kg-pogromca .celow { position: absolute; right: 2px; top: 1px; color: var(--stempel); }
+#kampania.kg-pogromca .wozik { color: var(--ziel); }
+#kampania.kg-pogromca .wpl { position: absolute; left: 4px; top: 1px; font-size: 10.5px; color: #5d666e; }
+#kampania.kg-pogromca .blysk { animation: kgp-blysk .5s var(--op) both; }
+@keyframes kgp-blysk { from { filter: brightness(.45); } 40% { filter: brightness(1.5); } to { filter: none; } }
+#kampania.kg-pogromca .pod { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 14px; align-items: start; }
+#kampania.kg-pogromca .zsch .pod { grid-template-columns: 1fr; }
+/* Ludzie na osi */
+#kampania.kg-pogromca .osoba { display: grid; grid-template-columns: 38px minmax(94px, 150px) minmax(0, 1fr); gap: 8px; align-items: center; padding: 5px 0; border-bottom: 1px solid var(--linia); }
+#kampania.kg-pogromca .osoba .twarz, #kampania.kg-pogromca .znakz { width: 38px; height: 38px; }
+#kampania.kg-pogromca .osoba .im b { display: block; font: 14.5px/1.1 var(--waska); color: var(--z, inherit); }
+#kampania.kg-pogromca .osoba .im small { display: block; font-size: 11.5px; line-height: 1.2; color: var(--szary); }
+#kampania.kg-pogromca .doby { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 1px; }
+#kampania.kg-pogromca .doby i { display: grid; place-items: center; height: 18px; background: #e8e5d5; font: 600 11px/1 "DM Sans", sans-serif; font-style: normal; overflow: hidden; }
+#kampania.kg-pogromca .doby .noc { background: #d6dae6; }
+#kampania.kg-pogromca .doby .pewne { background: #20303f; color: #fff; }
+#kampania.kg-pogromca .doby .trop { background: #fff; color: var(--tusz); outline: 1px dashed #55606a; outline-offset: -1px; }
+#kampania.kg-pogromca .doby .dzis { box-shadow: inset 0 -2px var(--stempel); }
+#kampania.kg-pogromca .koperty li { display: flex; gap: 8px; padding: 5px 0; }
+#kampania.kg-pogromca .koperty .zn { color: var(--stempel); }
+#kampania.kg-pogromca .koperty small { display: block; color: var(--szary); }
+#kampania.kg-pogromca .koperty b { font-weight: 600; }
+#kampania.kg-pogromca .ludzie h3:not(:first-child) { margin-top: 12px; }
+#kampania.kg-pogromca .rapo { background: repeating-linear-gradient(var(--papier) 0 23px, #e4e0cd 23px 24px); }
+#kampania.kg-pogromca .rapo p, #kampania.kg-pogromca .rapo li { font: 600 13px/1.4 var(--maszyna); }
+#kampania.kg-pogromca .rapo li { padding: 5px 0; border-bottom: 1px dashed var(--linia); }
+#kampania.kg-pogromca .rapo li > span { display: block; margin-top: 3px; }
+#kampania.kg-pogromca .rapo li small { font: 12px "DM Sans", sans-serif; color: var(--szary); }
+#kampania.kg-pogromca .rapo .brak1 { color: var(--szary); }
+#kampania.kg-pogromca .rapo strong { display: flex; gap: 6px; margin-top: 3px; color: var(--stempel); }
+#kampania.kg-pogromca .rapo em { display: block; color: var(--stempel); font-style: normal; }
+#kampania.kg-pogromca .rapo h3 { display: flex; gap: 6px; align-items: center; }
+#kampania.kg-pogromca .rapo ul + h3 { margin-top: 12px; }
+/* Schemat */
+#kampania.kg-pogromca .drzewo { position: relative; height: 350px; margin-bottom: 10px; background: #2c3f38; box-shadow: inset 0 0 0 5px #8a6a42; }
+#kampania.kg-pogromca .drzewo > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+#kampania.kg-pogromca .drzewo path { fill: none; stroke: #f3f1e4; stroke-width: 2; vector-effect: non-scaling-stroke; stroke-dasharray: 6 3; opacity: .8; }
+#kampania.kg-pogromca .drzewo button { position: absolute; display: grid; justify-items: center; width: 82px; transform: translate(-50%, -50%); color: #fff; font-size: 11px; line-height: 1.15; }
+#kampania.kg-pogromca .drzewo button .twarz { width: 46px; height: 46px; border: 2px solid #fff; }
+#kampania.kg-pogromca .drzewo b { margin-top: 2px; padding: 0 5px; background: #f3f1e4; color: #1b2530; font: 13.5px/1.25 var(--waska); }
+#kampania.kg-pogromca .drzewo small { padding: 1px 3px; background: #2c3f38; }
+#kampania.kg-pogromca .drzewo .ok .twarz { border-color: #7fe0a8; box-shadow: 0 0 0 2px #7fe0a8; }
+#kampania.kg-pogromca .drzewo .ok b { background: #7fe0a8; }
+#kampania.kg-pogromca .znakz { display: grid; place-items: center; background: #dfe3da; color: #4d5862; font: 24px var(--waska); }
+#kampania.kg-pogromca .drzewo .znakz { width: 46px; height: 46px; background: #ffffff22; color: #fff; border: 2px dashed #fff; }
+#kampania.kg-pogromca .schemat .wazny { width: 100%; }
+#kampania.kg-pogromca .oceny { margin-top: 8px; font-size: 13px; }
+#kampania.kg-pogromca .okno-porown .porown { overflow: hidden; }
+#kampania.kg-pogromca .okno-porown button.osoba { width: 100%; text-align: left; }
+#kampania.kg-pogromca .okno-porown button.osoba.on { background: #fff1b8; }
+#kampania.kg-pogromca .okno-porown .doby i { height: 20px; }
+#kampania.kg-pogromca .okno-porown .godz i { background: none; font-size: 10.5px; }
+#kampania.kg-pogromca .okno-porown .wzor { background: #e7ecdf; }
+#kampania.kg-pogromca .doby .zgoda { background: #1f6b41; color: #fff; }
+#kampania.kg-pogromca .doby .spor { background: #a3211a; color: #fff; }
+#kampania.kg-pogromca .kto { color: var(--stempel) !important; }
+#kampania.kg-pogromca .osoba.naglowek .im b { font-size: 13px; }
+/* Druk do wypełnienia */
+#kampania.kg-pogromca .biurko .blat:has(.druk) { display: grid; grid-template-columns: 1fr; place-items: center; overflow: auto; }
+#kampania.kg-pogromca .druk { width: min(620px, 100%); padding: 26px 30px; background: var(--papier); box-shadow: 0 12px 30px #0005; transform: rotate(-.6deg); font: 600 15px/1.5 var(--maszyna); }
+#kampania.kg-pogromca .nrdr { padding-bottom: 6px; margin-bottom: 14px !important; border-bottom: 3px double var(--tusz); font: 19px var(--waska); }
+#kampania.kg-pogromca .kratki { display: grid; gap: 9px; margin: 18px 0; }
+#kampania.kg-pogromca .kratki button { display: flex; gap: 14px; align-items: center; min-height: 56px; padding: 8px 12px; text-align: left; border: 1px solid var(--tusz); background: #fffef7; }
+#kampania.kg-pogromca .kratki button:hover { background: #fff1b8 !important; }
+#kampania.kg-pogromca .kratki b { display: block; font: 16.5px/1.2 var(--waska); }
+#kampania.kg-pogromca .kratki em { font: 13.5px/1.35 "DM Sans", sans-serif; color: var(--szary); }
+#kampania.kg-pogromca .kratka { width: 24px; height: 24px; border: 2px solid var(--tusz); flex: none; }
+#kampania.kg-pogromca .kratki button:hover .kratka { background: linear-gradient(45deg, transparent 45%, var(--stempel) 45% 55%, transparent 55%), linear-gradient(-45deg, transparent 45%, var(--stempel) 45% 55%, transparent 55%); }
+#kampania.kg-pogromca .podpis { font-size: 13px; color: var(--szary); }
+
+/* Sala sądowa */
+#kampania.kg-pogromca .sala { --sz: "Cormorant P", Georgia, serif; background: linear-gradient(90deg, #0003 0 1px, transparent 1px 120px) 0 0/120px, linear-gradient(#5b3f29, #3b2718); color: #f7ecd9; }
+#kampania.kg-pogromca .sala.nocna { background: linear-gradient(#1c2236, #2a2226); }
+#kampania.kg-pogromca .sala .gora, #kampania.kg-pogromca .sala .dol, #kampania.kg-pogromca .reka { background: #2a1a10; border-color: #b08a4e; box-shadow: none; }
+#kampania.kg-pogromca .sala .gora { border-bottom: 3px solid #b08a4e; }
+#kampania.kg-pogromca .sala .tytul { font: 700 24px/1 var(--sz); }
+#kampania.kg-pogromca .sala h3 { font: 700 22px/1.15 var(--sz); }
+#kampania.kg-pogromca .sala .wazny { background: #8c2a1f; outline-color: #b08a4e; font: 700 19px/1.1 var(--sz); }
+#kampania.kg-pogromca .sad-m { display: grid; align-content: start; gap: 12px; width: min(1180px, 100%); margin: 0 auto; padding: 12px 16px; overflow: auto; }
+#kampania.kg-pogromca .sad-m.gra { grid-template-columns: minmax(0, 1fr); }
+#kampania.kg-pogromca .oskarzony { display: flex; gap: 10px; align-items: center; }
+#kampania.kg-pogromca .oskarzony small { display: block; font-size: 12px; }
+#kampania.kg-pogromca .oskarzony b { font: 700 18px/1.1 var(--sz); }
+#kampania.kg-pogromca .lawa { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 7px 8px; padding: 11px 13px 13px; background: linear-gradient(#7a5535, #60412a); border: 1px solid #b08a4e; border-bottom: 10px solid #3a2416; }
+#kampania.kg-pogromca .lawa button { position: relative; display: grid; grid-template-columns: auto 9px 1fr; gap: 5px; align-items: center; min-height: 58px; padding: 4px; background: #3b2718; border: 2px solid #0000; }
+#kampania.kg-pogromca .lawa .twarz { width: 50px; height: 50px; }
+#kampania.kg-pogromca .lawa .pp { position: relative; width: 9px; height: 50px; background: #1b110a; }
+#kampania.kg-pogromca .lawa .pp i { position: absolute; inset: auto 0 0; background: #b9a488; transition: height .5s; }
+#kampania.kg-pogromca .lawa .winny .pp i { background: #6fd39c; }
+#kampania.kg-pogromca .lawa .waha .pp i { background: #f2c14e; }
+#kampania.kg-pogromca .lawa .pl { font: 700 24px/1 var(--sz); }
+#kampania.kg-pogromca .lawa .winny { border-color: #6fd39c; }
+#kampania.kg-pogromca .lawa .on { box-shadow: 0 0 0 3px #f7ecd9; }
+#kampania.kg-pogromca .lawa .lu, #kampania.kg-pogromca .lawa .se { position: absolute; right: 4px; top: 4px; }
+#kampania.kg-pogromca .lawa .se { top: auto; bottom: 3px; color: #ff9d92; }
+#kampania.kg-pogromca .lawa .lu .zn, #kampania.kg-pogromca .lawa .se .zn { width: 16px; height: 16px; }
+#kampania.kg-pogromca .lawa .wykrz { position: absolute; left: -5px; top: -7px; display: grid; place-items: center; width: 21px; height: 21px; background: #f2c14e; color: #1b110a; border-radius: 50%; font-weight: 800; }
+#kampania.kg-pogromca .lawa .cel, #kampania.kg-pogromca .cel.zn1, #kampania.kg-pogromca .dow.cel { outline: 3px dashed #f2c14e; outline-offset: 1px; }
+#kampania.kg-pogromca .podg { position: absolute; left: 34px; bottom: 1px; padding: 1px 5px; background: #6fd39c; color: #0f2418; font-weight: 800; font-size: 13px; }
+#kampania.kg-pogromca .podg.nw { background: #d8cbb6; }
+#kampania.kg-pogromca .zmi { position: absolute; left: 14px; top: 8px; padding: 2px 8px; font: 800 19px/1.2 "DM Sans", sans-serif; animation: kgp-zmi 1.4s both; }
+#kampania.kg-pogromca .zmi.plus { background: #6fd39c; color: #0f2418; }
+#kampania.kg-pogromca .zmi.ujem { background: #d8463a; color: #fff; }
+@keyframes kgp-zmi { from { transform: translateY(16px) scale(.6); opacity: 0; } 20% { transform: none; opacity: 1; } 80% { opacity: 1; } to { transform: translateY(-12px); opacity: 0; } }
+#kampania.kg-pogromca .olaw { padding: 7px 12px; background: #f7ecd9; color: #2a1a10; font: 600 17px/1.25 var(--sz); }
+#kampania.kg-pogromca .olaw b { color: #8c2a1f; }
+#kampania.kg-pogromca .obrona { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 16px; align-items: center; min-height: 66px; }
+#kampania.kg-pogromca .obrona .kto { display: flex; gap: 10px; align-items: center; }
+#kampania.kg-pogromca .obrona .twarz { width: 56px; height: 56px; border: 2px solid #b08a4e; }
+#kampania.kg-pogromca .obrona .kto b { display: block; font: 700 20px/1 var(--sz); }
+#kampania.kg-pogromca .obrona .kto small { display: block; max-width: 190px; font-size: 12px; line-height: 1.25; }
+#kampania.kg-pogromca .zamiar { padding: 7px 14px; background: #f7ecd9; color: #2a1a10; border-left: 6px solid #8c2a1f; }
+#kampania.kg-pogromca .zamiar small { font-size: 12px; }
+#kampania.kg-pogromca .zamiar b { font: 700 19px/1.15 var(--sz); color: #7d2118; }
+#kampania.kg-pogromca .zamiar .skresl { text-decoration: line-through; }
+#kampania.kg-pogromca .dymek { position: relative; padding: 13px 18px; background: #f7ecd9; color: #2a1a10; font: 700 21px/1.25 var(--sz); animation: kgp-wejdz .3s both; }
+@keyframes kgp-wejdz { from { transform: translateX(-14px); opacity: 0; } }
+#kampania.kg-pogromca .zarzuty { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+#kampania.kg-pogromca .zarzuty.z4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+#kampania.kg-pogromca .zarzut { padding: 8px 10px; background: #2f1e12; border-top: 3px solid #b08a4e; }
+#kampania.kg-pogromca .zarzut.ud { border-color: #6fd39c; }
+#kampania.kg-pogromca .zn1 { display: grid; grid-template-columns: 1fr auto; gap: 3px 8px; width: 100%; min-height: 40px; text-align: left; }
+#kampania.kg-pogromca .zn1 b { font: 700 19px/1.1 var(--sz); }
+#kampania.kg-pogromca .zn1 .miara { grid-column: 1 / -1; background: #ffffff26; }
+#kampania.kg-pogromca .zn1 .miara i { background: #f2c14e; }
+#kampania.kg-pogromca .ud .miara i { background: #6fd39c; }
+#kampania.kg-pogromca .stol { display: grid; gap: 4px; margin-top: 7px; }
+#kampania.kg-pogromca .dow { display: grid; grid-template-columns: 18px 1fr auto auto; gap: 7px; align-items: center; min-height: 32px; padding: 3px 8px; text-align: left; background: #f7ecd9; color: #2a1a10; font-size: 12.5px; line-height: 1.2; }
+#kampania.kg-pogromca .dow em { font-style: normal; font-size: 12px; }
+#kampania.kg-pogromca .dow.grozi { box-shadow: inset 5px 0 #d8463a; }
+#kampania.kg-pogromca .dow:hover:not(:disabled) { background: #fff; }
+#kampania.kg-pogromca .alibi { margin-top: 5px; padding: 3px 8px; background: #d8463a; color: #fff; font-size: 12.5px; }
+#kampania.kg-pogromca .stol .brak1 { font-size: 12.5px; color: #d9c6a8; }
+#kampania.kg-pogromca .kd { position: relative; display: flex; flex-direction: column; gap: 5px; min-height: 104px; padding: 8px 10px !important; text-align: left; background: #f9f1e0; color: #2a1a10; border: 1px solid #b08a4e; box-shadow: 0 3px 8px #0006; }
+#kampania.kg-pogromca .kd:hover:not(:disabled) { background: #fffaf0; }
+#kampania.kg-pogromca .kd .kdt b { display: block; font: 700 17px/1.1 var(--sz); }
+#kampania.kg-pogromca .kd small { font-size: 12px; line-height: 1.25; display: block; color: #57432f; }
+#kampania.kg-pogromca .kro { display: flex; gap: 5px; align-items: center; font-size: 12px; font-weight: 700; }
+#kampania.kg-pogromca .kro .zn { width: 16px; height: 16px; }
+#kampania.kg-pogromca .r-obraz { color: #1f4f86; }
+#kampania.kg-pogromca .r-papier { color: #6d4a00; }
+#kampania.kg-pogromca .r-glos { color: #8c2a1f; }
+#kampania.kg-pogromca .r-tasma { color: #56397d; }
+#kampania.kg-pogromca .kli { display: flex; gap: 10px; margin-top: auto; font-size: 12px; }
+#kampania.kg-pogromca .kli i { font-style: normal; }
+#kampania.kg-pogromca .kli .slabe { color: #a3211a; }
+#kampania.kg-pogromca .pieczec { position: absolute; right: 4px; bottom: 26px; padding: 0 5px; border: 2px solid #a3211a; color: #a3211a; font: 700 11px/1.4 var(--maszyna); transform: rotate(-9deg); background: #f9f1e0cc; }
+#kampania.kg-pogromca .kd.tech { background: #dfe7ea; }
+#kampania.kg-pogromca .kd.on { box-shadow: 0 0 0 4px #f2c14e, 0 8px 16px #0008; }
+#kampania.kg-pogromca .kko { position: absolute; right: 5px; top: 5px; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: #2a1a10; color: #f7ecd9; font: 700 14px/1 "DM Sans", sans-serif; }
+#kampania.kg-pogromca .kd .kdt { padding-right: 16px; }
+#kampania.kg-pogromca .kd .kro + .kdt { padding-right: 0; }
+#kampania.kg-pogromca .graj { display: block; margin: auto -10px -8px; padding: 6px; background: #f2c14e; text-align: center; font-weight: 800; font-size: 13px; }
+#kampania.kg-pogromca .reka { display: grid; grid-template-columns: 82px minmax(0, 1fr) 170px; gap: 14px; align-items: center; padding: 10px 16px; border-top: 3px solid #b08a4e; z-index: 3; }
+#kampania.kg-pogromca .czas { text-align: center; }
+#kampania.kg-pogromca .kwadranse { display: flex; flex-wrap: wrap; justify-content: center; gap: 5px; }
+#kampania.kg-pogromca .kwadranse i { width: 20px; height: 20px; border-radius: 50%; border: 2px solid #f2c14e; }
+#kampania.kg-pogromca .kwadranse .on { background: conic-gradient(#f2c14e 25%, #7a5b22 0); }
+#kampania.kg-pogromca .czas small { font-size: 12px; }
+#kampania.kg-pogromca .karty5 { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(132px, 1fr); gap: 9px; overflow-x: auto; padding: 5px; }
+#kampania.kg-pogromca .kon { display: grid; gap: 7px; }
+#kampania.kg-pogromca .kon button:not(.wazny) { min-height: 40px; border: 1px solid #f7ecd9; }
+#kampania.kg-pogromca .talia { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; }
+#kampania.kg-pogromca .skala { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-bottom: 10px; font-size: 14px; }
+#kampania.kg-pogromca .kandl { display: grid; grid-template-columns: repeat(auto-fill, minmax(350px, 1fr)); gap: 8px; }
+#kampania.kg-pogromca .kand { display: grid; grid-template-columns: 52px 1fr 92px; gap: 10px; align-items: center; padding: 8px; background: #f9f1e0; color: #2a1a10; }
+#kampania.kg-pogromca .kand .twarz { width: 52px; height: 52px; }
+#kampania.kg-pogromca .kand b { font: 700 18px/1 var(--sz); }
+#kampania.kg-pogromca .kand small { display: block; font-size: 12.5px; }
+#kampania.kg-pogromca .kand p { font: italic 600 15px/1.2 var(--sz); }
+#kampania.kg-pogromca .kand .wie { display: flex; gap: 5px; font: 600 12.5px/1.3 "DM Sans", sans-serif; color: #1f6b41; }
+#kampania.kg-pogromca .kand.skr { opacity: .55; text-decoration: line-through; }
+#kampania.kg-pogromca .kprz { display: grid; gap: 5px; }
+#kampania.kg-pogromca .kprz button { min-height: 38px; border: 1px solid #2a1a10; font-size: 13px; }
+#kampania.kg-pogromca .pyt { display: grid; justify-items: center; gap: 8px; max-width: 860px; margin: 8px auto; padding: 18px; text-align: center; background: #f7ecd9; color: #2a1a10; border-bottom: 8px solid #b08a4e; }
+#kampania.kg-pogromca .pyt .twarz { width: 74px; height: 74px; }
+#kampania.kg-pogromca .wpyt { font: 700 30px/1.2 var(--sz); }
+#kampania.kg-pogromca .powody { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; width: 100%; margin-top: 8px; }
+#kampania.kg-pogromca .powody button { min-height: 62px; padding: 6px; background: #8c2a1f; color: #fff; }
+#kampania.kg-pogromca .powody button:hover { background: #a83528 !important; }
+#kampania.kg-pogromca .powody small { display: block; font-size: 12px; }
+#kampania.kg-pogromca .powody .cicho { background: #1f5a3a; }
+#kampania.kg-pogromca .powody .cicho:hover { background: #27704a !important; }
+#kampania.kg-pogromca .nocl, #kampania.kg-pogromca .tony { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 9px; }
+#kampania.kg-pogromca .nocl button, #kampania.kg-pogromca .tony button { min-height: 74px; padding: 10px 13px; text-align: left; background: #f9f1e0; color: #2a1a10; }
+#kampania.kg-pogromca .nocl button:hover:not(:disabled), #kampania.kg-pogromca .tony button:hover { background: #fff !important; }
+#kampania.kg-pogromca .nocl b, #kampania.kg-pogromca .tony b { display: block; font: 700 19px/1.1 var(--sz); }
+#kampania.kg-pogromca .nocl small, #kampania.kg-pogromca .tony small { font-size: 13px; }
+#kampania.kg-pogromca .nocl .on, #kampania.kg-pogromca .tony .on, #kampania.kg-pogromca .nocl .zrob { box-shadow: 0 0 0 4px #f2c14e; }
+#kampania.kg-pogromca .noc .talia { margin-top: 12px; }
+#kampania.kg-pogromca .sala .podp { color: #f2c14e; }
+#kampania.kg-pogromca .noc h3 { display: flex; align-items: center; gap: 8px; }
+#kampania.kg-pogromca .mowa .zarzuty { margin-top: 14px; }
+#kampania.kg-pogromca .zdania { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 3px; margin-bottom: 14px; }
+#kampania.kg-pogromca .zdania button { display: grid; gap: 4px; align-content: center; min-height: 74px; padding: 6px 4px; background: #f9e6a6; color: #2a1a10; font-size: 13px; line-height: 1.15; }
+#kampania.kg-pogromca .zdania button:hover { background: #fff3c4 !important; }
+#kampania.kg-pogromca .zdania .noc { background: #34406a; color: #fff; }
+#kampania.kg-pogromca .zdania .noc:hover { background: #46548a !important; }
+#kampania.kg-pogromca .zdania .on { box-shadow: 0 0 0 4px #fff, 0 0 0 7px #8c2a1f; z-index: 1; }
+#kampania.kg-pogromca .zdania .klamie { background: #8c2a1f; color: #fff; text-decoration: line-through; }
+#kampania.kg-pogromca .notatki { display: grid; grid-template-columns: repeat(auto-fill, minmax(196px, 1fr)); gap: 8px; }
+#kampania.kg-pogromca .notatki button { display: grid; gap: 2px; min-height: 62px; padding: 7px 11px; text-align: left; background: #faf7ec; color: #1b2530; }
+#kampania.kg-pogromca .notatki button:disabled { opacity: .82; }
+#kampania.kg-pogromca .notatki .uz { opacity: .45 !important; }
+#kampania.kg-pogromca .notatki small { font: 700 13px var(--maszyna); }
+#kampania.kg-pogromca .notatki em { font-size: 12px; font-style: normal; }
+#kampania.kg-pogromca .narada { padding: 24px; text-align: center; }
+#kampania.kg-pogromca .narada h3 { font-size: 36px; }
+#kampania.kg-pogromca .narada p { font-size: 18px; }
+#kampania.kg-pogromca .narada b { font-size: 32px; }
+#kampania.kg-pogromca .wyn-lawa { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; margin: 12px 0; }
+#kampania.kg-pogromca .wyn-lawa span { display: grid; justify-items: center; padding: 3px; border: 2px solid var(--linia); color: var(--szary); }
+#kampania.kg-pogromca .wyn-lawa .winny { border-color: #1f6b41; color: #1f6b41; font-weight: 700; }
+#kampania.kg-pogromca .wyn-lawa .twarz { width: 38px; height: 38px; }
+
+/* Nocna szosa */
+#kampania.kg-pogromca .szosa { background: #c9b78f; color: #2a2417; }
+#kampania.kg-pogromca .szosa.noc { background: #131a2a; color: #e8e6da; }
+#kampania.kg-pogromca .szosa .gora, #kampania.kg-pogromca .szosa .dol { background: #10141d; border-color: #ffd98a; box-shadow: none; }
+#kampania.kg-pogromca .szosa .wazny { background: #ffd98a; color: #1b1508; outline-color: #ffd98a; border-color: #1b150855; }
+#kampania.kg-pogromca .szosa .wazny:hover:not(:disabled) { background: #ffe7b5; }
+#kampania.kg-pogromca .szosa .wazny:disabled { background: #6a6352; color: #e8e6da; outline-color: #6a6352; }
+#kampania.kg-pogromca .mapa4 { display: grid; grid-template-columns: minmax(0, 1fr) 310px; min-height: 0; }
+#kampania.kg-pogromca .mapa { display: block; width: 100%; height: 100%; min-height: 0; }
+#kampania.kg-pogromca .mapa4 > .mapa { background: radial-gradient(circle at 70% 20%, #0000 0 12%, #0000000d 12.5% 13%, #0000 13.5% 22%, #0000000d 22.5% 23%, #0000 23.5%), radial-gradient(circle at 25% 70%, #0000 0 9%, #0000000d 9.5% 10%, #0000 10.5% 18%, #0000000d 18.5% 19%, #0000 19.5%); }
+#kampania.kg-pogromca .noc .mapa4 > .mapa { background: radial-gradient(circle at 70% 20%, #0000 0 12%, #ffffff0b 12.5% 13%, #0000 13.5% 22%, #ffffff0b 22.5% 23%, #0000 23.5%), radial-gradient(circle at 25% 70%, #0000 0 9%, #ffffff0b 9.5% 10%, #0000 10.5% 18%, #ffffff0b 18.5% 19%, #0000 19.5%); }
+#kampania.kg-pogromca .dr { fill: none; stroke-linecap: round; }
+#kampania.kg-pogromca .dr.droga { stroke: #6e5a35; stroke-width: 6; }
+#kampania.kg-pogromca .dr.szlak { stroke: #6e5a35; stroke-width: 3; stroke-dasharray: 1 9; }
+#kampania.kg-pogromca .dr.rzeka { stroke: #2b7394; stroke-width: 5; stroke-dasharray: 14 6; }
+#kampania.kg-pogromca .noc .dr.droga { stroke: #7d8496; }
+#kampania.kg-pogromca .noc .dr.szlak { stroke: #a7aec0; }
+#kampania.kg-pogromca .noc .dr.rzeka { stroke: #4fa3cc; }
+#kampania.kg-pogromca .slad { fill: none; stroke: #f07f3c; stroke-width: 3; opacity: .65; stroke-dasharray: 5 5; }
+#kampania.kg-pogromca .wezel .pole, #kampania.kg-pogromca .wz8 .pole { fill: transparent; }
+#kampania.kg-pogromca .wezel .kr { fill: #f6efdc; stroke: #2a2417; stroke-width: 2.5; }
+#kampania.kg-pogromca .wezel text { text-anchor: middle; font: 15px var(--waska); fill: #2a2417; paint-order: stroke; stroke: #c9b78f; stroke-width: 4px; }
+#kampania.kg-pogromca .noc .wezel text { fill: #e8e6da; stroke: #131a2a; }
+#kampania.kg-pogromca .wezel .zn { stroke: #2a2417; stroke-width: 2.4; }
+#kampania.kg-pogromca .wezel.kryj .kr { fill: #a8dcb5; }
+#kampania.kg-pogromca .wezel.stacja .kr { fill: #ffd98a; }
+#kampania.kg-pogromca .wezel.fin .kr { fill: #fff; stroke: #a3211a; stroke-width: 4; }
+#kampania.kg-pogromca .wezel.mozna { cursor: pointer; }
+#kampania.kg-pogromca .wezel.mozna .pole { fill: #ffd98a4d; stroke: #b06a00; stroke-width: 2.5; }
+#kampania.kg-pogromca .noc .wezel.mozna .pole { stroke: #ffd98a; }
+#kampania.kg-pogromca .wezel.on .pole { fill: #ffd98ab0; stroke-width: 5; }
+#kampania.kg-pogromca .wezel.cel { cursor: crosshair; }
+#kampania.kg-pogromca .szuk { fill: #d8302433; stroke: #d83024; stroke-width: 2; stroke-dasharray: 4 5; animation: kgp-puls 1.8s infinite alternate; }
+@keyframes kgp-puls { from { opacity: .4; } }
+#kampania.kg-pogromca .my circle:first-child { fill: none; stroke: #1d63d8; stroke-width: 5; }
+#kampania.kg-pogromca .my circle:last-child { fill: #1d63d8; }
+#kampania.kg-pogromca .noc .my circle:first-child { stroke: #7fb2ff; }
+#kampania.kg-pogromca .noc .my circle:last-child { fill: #7fb2ff; }
+#kampania.kg-pogromca .my { pointer-events: none; }
+#kampania.kg-pogromca .pogon path { fill: #a3211a; stroke: #fff; stroke-width: 1.5; }
+#kampania.kg-pogromca .pogon .sw { fill: none; }
+#kampania.kg-pogromca .noc .pogon .sw { fill: url(#kgp-sw); r: 46px; }
+#kampania.kg-pogromca .pogon.stoi path { fill: #777; }
+#kampania.kg-pogromca .pogon text { text-anchor: middle; font: 700 13px "DM Sans", sans-serif; fill: currentColor; transform: translateY(-20px); }
+#kampania.kg-pogromca .pogon { animation: kgp-jedz .6s both; }
+#kampania.kg-pogromca .pogon.cel { cursor: crosshair; }
+#kampania.kg-pogromca .pogon.cel path { stroke: #ffd98a; stroke-width: 4; }
+@keyframes kgp-jedz { from { transform: translate(var(--dx, 0), var(--dy, 0)); } }
+#kampania.kg-pogromca .bok4 { display: grid; align-content: start; gap: 12px; padding: 14px; overflow: auto; background: #f1e8d0; color: #2a2417; }
+#kampania.kg-pogromca .noc .bok4 { background: #1c2438; color: #e8e6da; }
+#kampania.kg-pogromca .kraw { display: grid; grid-template-columns: 62px 1fr; gap: 10px; align-items: center; }
+#kampania.kg-pogromca .kraw .twarz { width: 62px; height: 62px; }
+#kampania.kg-pogromca .kraw b { display: block; font: 18px/1.1 var(--waska); }
+#kampania.kg-pogromca .noc .miara { background: #ffffff2b; }
+#kampania.kg-pogromca .noc .miara i { background: #7fb2ff; }
+#kampania.kg-pogromca .noc .miara.zle i { background: #ff7d6e; }
+#kampania.kg-pogromca .zapas { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 10px; font-size: 13.5px; }
+#kampania.kg-pogromca .zapas li { display: flex; gap: 6px; align-items: center; }
+#kampania.kg-pogromca .zapas li:last-child { grid-column: 1 / -1; }
+#kampania.kg-pogromca .narz4 { display: grid; gap: 7px; }
+#kampania.kg-pogromca .narz4 button { display: flex; gap: 9px; align-items: center; min-height: 42px; padding: 4px 11px; text-align: left; border: 1px solid currentColor; }
+#kampania.kg-pogromca .narz4 .on { background: #ffd98a !important; color: #1b1508; }
+#kampania.kg-pogromca .wiesci4 li { padding: 5px 0; border-top: 1px solid #8886; font-size: 13px; line-height: 1.35; }
+#kampania.kg-pogromca .wiesci4 .zle { color: #9d2018; }
+#kampania.kg-pogromca .noc .wiesci4 .zle { color: #ff9c90; }
+#kampania.kg-pogromca .wiesci4 .dobre { color: #1f5a38; }
+#kampania.kg-pogromca .noc .wiesci4 .dobre { color: #93e0b1; }
+#kampania.kg-pogromca .wybor4 { flex: 1; }
+#kampania.kg-pogromca .wybor4 b { display: block; font: 18px/1.15 var(--waska); }
+#kampania.kg-pogromca .wybor4 em { color: #ff9c90; font-style: normal; }
+#kampania.kg-pogromca .szosa .dol > button:not(.wazny) { min-height: 44px; padding: 0 16px; border: 1px solid #e8e6da; }
+
+/* Arkusz wersji */
+#kampania.kg-pogromca .arkusz { background: linear-gradient(#e6f2ec 0, #b8c4d2 9%, #93a1b3 60%); }
+#kampania.kg-pogromca .blat5 { display: grid; align-content: start; gap: 12px; width: min(1240px, 100%); margin: 0 auto; padding: 14px; overflow: auto; }
+#kampania.kg-pogromca .wersje { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+#kampania.kg-pogromca .wersja { display: grid; grid-template-columns: 46px 1fr auto; gap: 2px 11px; align-items: center; padding: 11px 14px; background: #fdfdf8; box-shadow: 0 3px 8px #0003; }
+#kampania.kg-pogromca .wersja .lit { grid-row: span 2; display: grid; place-items: center; width: 46px; height: 46px; background: var(--w); color: #fff; font: 28px var(--waska); }
+#kampania.kg-pogromca .v-akcja { --w: #1f4f86; }
+#kampania.kg-pogromca .v-b { --w: #7a4a9c; }
+#kampania.kg-pogromca .v-c { --w: #8a5a00; }
+#kampania.kg-pogromca .wersja span b { font: 18px/1.1 var(--waska); }
+#kampania.kg-pogromca .wersja small { display: block; font-size: 12px; color: var(--szary); }
+#kampania.kg-pogromca .wersja em { grid-column: 2 / -1; font: 700 13.5px/1.25 var(--maszyna); }
+#kampania.kg-pogromca .wersja i { font-style: normal; font-size: 13px; }
+#kampania.kg-pogromca .wersja u { grid-column: 1 / -1; text-decoration: none; font-size: 13px; font-weight: 700; }
+#kampania.kg-pogromca .wersja .wyc { color: #a3211a; }
+#kampania.kg-pogromca .wersja .cis { color: #1f6b41; }
+#kampania.kg-pogromca .lista5 { padding: 11px 15px; background: var(--papier); box-shadow: 0 3px 9px #0003; }
+#kampania.kg-pogromca .lista5 header { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; margin-bottom: 4px; }
+#kampania.kg-pogromca .lista5 header b { font: 17px var(--waska); }
+#kampania.kg-pogromca .lista5 header span { display: none; }
+#kampania.kg-pogromca .lista5 header small { grid-column: 1; font-size: 12.5px; color: var(--szary); }
+#kampania.kg-pogromca .wr { display: grid; grid-template-columns: 44px minmax(150px, 1.1fr) minmax(150px, 1fr) auto auto; gap: 12px; align-items: center; padding: 5px 0; border-top: 1px solid var(--linia); }
+#kampania.kg-pogromca .wr .twarz { width: 44px; height: 44px; }
+#kampania.kg-pogromca .wr .im b { display: block; font: 16px/1.1 var(--waska); }
+#kampania.kg-pogromca .wr .im small { display: block; font-size: 12px; line-height: 1.25; color: var(--szary); }
+#kampania.kg-pogromca .wr .kzle { color: #a3211a; font-weight: 700; }
+#kampania.kg-pogromca .wr .kok { color: #1f6b41; }
+#kampania.kg-pogromca .hist { display: flex; gap: 3px; }
+#kampania.kg-pogromca .hist i { display: grid; place-items: center; width: 25px; height: 29px; background: #e4e0cd; font: 700 13px "DM Sans", sans-serif; font-style: normal; }
+#kampania.kg-pogromca .hist .wyc { background: #a3211a; color: #fff; }
+#kampania.kg-pogromca .hist .cis { background: #cbe6d4; color: #14502f; }
+#kampania.kg-pogromca .hist .pat { border-radius: 50%; }
+#kampania.kg-pogromca .wer { display: flex; }
+#kampania.kg-pogromca .wer button { min-width: 42px; min-height: 40px; padding: 0 9px; border: 1px solid #6f7b74; margin-left: -1px; border-radius: 0; background: #fffef7; font: 15px var(--waska); }
+#kampania.kg-pogromca .wer .on { color: #fff; background: var(--w, #4d5862) !important; }
+#kampania.kg-pogromca .wer .w-akcja { --w: #1f4f86; }
+#kampania.kg-pogromca .wer .w-b { --w: #7a4a9c; }
+#kampania.kg-pogromca .wer .w-c, #kampania.kg-pogromca .wer .w-obs { --w: #8a5a00; }
+#kampania.kg-pogromca .oso { display: flex; gap: 6px; }
+#kampania.kg-pogromca .oso button { display: grid; place-items: center; min-width: 42px; min-height: 40px; padding: 0 10px; border: 1px solid #6f7b74; font: 14px var(--waska); }
+#kampania.kg-pogromca .oso .palec { color: #a3211a; border-color: #a3211a; }
+#kampania.kg-pogromca .oso .palec:hover { background: #a3211a !important; color: #fff; }
+#kampania.kg-pogromca .wskazani { display: flex; flex-wrap: wrap; gap: 9px; }
+#kampania.kg-pogromca .wskazani li { display: flex; gap: 9px; align-items: center; padding: 6px 13px 6px 6px; background: #fdfdf8; border-left: 6px solid #a3211a; }
+#kampania.kg-pogromca .wskazani .ok { border-color: #1f6b41; }
+#kampania.kg-pogromca .wskazani small { display: block; font-size: 12.5px; }
+#kampania.kg-pogromca .wskazok { text-align: center; }
+#kampania.kg-pogromca .wskazok .twarz { width: 88px; height: 88px; margin: 0 auto 8px; }
+#kampania.kg-pogromca .spos { display: grid; gap: 8px; }
+#kampania.kg-pogromca .spos button { min-height: 54px; padding: 8px 12px; text-align: left; border: 1px solid var(--tusz); }
+#kampania.kg-pogromca .spos button:hover { background: #fff1b8 !important; }
+#kampania.kg-pogromca .spos b { display: block; font: 17px var(--waska); }
+#kampania.kg-pogromca .spos small { font-size: 13px; color: var(--szary); }
+
+/* Ciemnia */
+#kampania.kg-pogromca .cien { background: radial-gradient(ellipse at 50% -10%, #6e1d1a, #2a1113 45%, #170b0d); color: #f8e4dc; }
+#kampania.kg-pogromca .cien .gora, #kampania.kg-pogromca .cien .dol { background: #140809; border-color: #d8463a; box-shadow: 0 0 30px #d8463a66; }
+#kampania.kg-pogromca .cien .kartki { background: #1d0d0f; }
+#kampania.kg-pogromca .cien .kartki button { background: #40201f; }
+#kampania.kg-pogromca .cien .kartki .on { background: #6e2a27; }
+#kampania.kg-pogromca .blat6 { display: grid; grid-template-columns: 318px minmax(0, 1fr); gap: 16px; padding: 14px; min-height: 0; overflow: hidden; }
+#kampania.kg-pogromca .lew6, #kampania.kg-pogromca .pra6 { display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; gap: 14px; overflow: hidden auto; min-height: 0; }
+#kampania.kg-pogromca .pocztowka { margin-bottom: 7px !important; padding: 9px 13px; background: #f3e9d4; color: #2a1512; font: 600 13.5px/1.4 var(--maszyna); border-right: 26px solid #d9c7a2; box-shadow: 0 3px 8px #0008; }
+#kampania.kg-pogromca .pocztowka:nth-of-type(odd) { transform: rotate(-.8deg); }
+#kampania.kg-pogromca .brakp { font-size: 13.5px; color: #f0bfb3; }
+#kampania.kg-pogromca .zad6 li { display: grid; grid-template-columns: 40px 1fr; gap: 10px; align-items: center; padding: 6px 0; border-top: 1px solid #ffffff24; font-size: 13.5px; line-height: 1.3; }
+#kampania.kg-pogromca .zad6 li > b { display: grid; place-items: center; height: 32px; background: var(--c); color: #1b0d0e; font-size: 16px; }
+#kampania.kg-pogromca .zad6 small { display: block; color: #eec9bd; font-size: 12.5px; }
+#kampania.kg-pogromca .zad6 .w { background: #ffffff1c; }
+#kampania.kg-pogromca .cos { border-color: #d8463a; background: #5a2523; }
+#kampania.kg-pogromca .cos .rog, #kampania.kg-pogromca .cos .miejsce { background: #38191a; color: #f8e4dc; }
+#kampania.kg-pogromca .cos .miejsce small { display: flex; align-items: center; gap: 4px; color: #f0bfb3; }
+#kampania.kg-pogromca .cos .miejsce .zn { width: 14px; height: 14px; }
+#kampania.kg-pogromca .cos .pora { background: #7b4a2a; color: #fff; }
+#kampania.kg-pogromca .cos .pora.wieczor { background: #4a2f4f; }
+#kampania.kg-pogromca .cos .pora.noc { background: #221c3a; }
+#kampania.kg-pogromca .cos .kom { background: color-mix(in srgb, #ff4a38 var(--r), #26100f) !important; }
+#kampania.kg-pogromca .cos .kom.jest { box-shadow: inset 0 0 0 3px #ffe3a3; }
+#kampania.kg-pogromca .cos .kom:hover { box-shadow: inset 0 0 0 3px #fff; }
+#kampania.kg-pogromca .zad { position: absolute; left: 3px; top: 3px; padding: 1px 6px; background: var(--c); color: #1b0d0e; font-size: 13px; }
+#kampania.kg-pogromca .stopa { position: relative; z-index: 2; display: grid; place-items: center; width: 27px; height: 27px; border-radius: 50%; background: #ffe3a3; color: #1b0d0e; }
+#kampania.kg-pogromca .ryz { position: absolute; right: 4px; bottom: 2px; font-size: 11px; color: #f8d5ca; }
+#kampania.kg-pogromca .ryz.duze { font-weight: 800; color: #fff; }
+#kampania.kg-pogromca .cel6 { position: absolute; right: 3px; top: 3px; color: #fff; }
+#kampania.kg-pogromca .zasadzka { outline: 3px solid #ff5a47; outline-offset: -3px; }
+#kampania.kg-pogromca .wyn6 { position: absolute; bottom: 2px; left: 2px; z-index: 3; padding: 0 5px; background: #6fd39c; color: #0f2418; font-size: 11px; font-weight: 800; animation: kgp-wejdz .3s var(--op) both; }
+#kampania.kg-pogromca .wyn6.rana { background: #fff; color: #a3211a; }
+#kampania.kg-pogromca .linia6 { position: absolute; inset: 0; grid-column: 2 / -1; grid-row: 2 / span var(--w); width: 100%; height: 100%; pointer-events: none; z-index: 1; }
+#kampania.kg-pogromca .linia6 polyline { fill: none; stroke: #ffe3a3; stroke-width: 3; vector-effect: non-scaling-stroke; stroke-dasharray: 7 5; }
+#kampania.kg-pogromca .warta { display: grid; place-items: center; min-height: 46px; background: #1c2a24 !important; border: 0 !important; border-radius: 0 !important; color: #bfe8d0; font-size: 20px; }
+#kampania.kg-pogromca .warta .twarz { width: 38px; height: 38px; }
+#kampania.kg-pogromca .cos .wart { background: #1c2a24; }
+#kampania.kg-pogromca .straze { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+#kampania.kg-pogromca .straze button { display: flex; gap: 8px; align-items: center; min-height: 48px; padding: 4px 11px 4px 4px; text-align: left; background: #1c2a24; border-left: 5px solid #6fd39c; }
+#kampania.kg-pogromca .straze button:hover:not(:disabled) { background: #28402f; }
+#kampania.kg-pogromca .straze b { display: block; font: 14.5px/1.1 var(--waska); }
+#kampania.kg-pogromca .straze small { font-size: 12px; color: #bfe8d0; }
+#kampania.kg-pogromca .straze .on { box-shadow: 0 0 0 3px #ffe3a3; }
+#kampania.kg-pogromca .rap6 li { padding: 3px 0; font-size: 14px; }
+#kampania.kg-pogromca .rap6 .rana { color: #ffb0a4; font-weight: 700; }
+#kampania.kg-pogromca .rap6 .udar { color: #93e0b1; }
+
+/* Plan miasta */
+#kampania.kg-pogromca .grod { --zi: #d9dccd; --ul: #ffffff; --na: #1b2530; --mo: #8fb8c9; background: var(--zi); color: var(--na); transition: background 1s; }
+#kampania.kg-pogromca .grod.swit { --zi: #e6d3c4; --mo: #a3b6c9; }
+#kampania.kg-pogromca .grod.zmierzch { --zi: #a98a86; --ul: #f3dcc6; --mo: #6a7f9c; --na: #1b1420; }
+#kampania.kg-pogromca .grod.noc { --zi: #1e2840; --ul: #55648a; --na: #eef1f8; --mo: #101728; }
+#kampania.kg-pogromca .grod .gora, #kampania.kg-pogromca .grod .dol { background: #17202e; box-shadow: none; border-color: #7fb2ff; color: #eef1f8; }
+#kampania.kg-pogromca .grod .wazny { background: #2456b8; outline-color: #7fb2ff; }
+#kampania.kg-pogromca .grod .wazny:hover:not(:disabled) { background: #2f68d6; }
+#kampania.kg-pogromca .mapa8 { display: grid; grid-template-columns: minmax(0, 1fr) 340px; min-height: 0; }
+#kampania.kg-pogromca .mapb { position: relative; min-height: 0; overflow: hidden; }
+#kampania.kg-pogromca .mapb .mapa { position: absolute; inset: 0; overflow: visible; }
+#kampania.kg-pogromca .zegar8 { position: absolute; left: 14px; top: 12px; z-index: 2; padding: 6px 13px; background: #17202e; color: #ffd98a; }
+#kampania.kg-pogromca .zegar8 b { display: block; font: 700 30px/1 var(--maszyna); }
+#kampania.kg-pogromca .zegar8 small { color: #eef1f8; font-size: 12px; }
+#kampania.kg-pogromca .morze { fill: var(--mo); }
+#kampania.kg-pogromca .ul { stroke: var(--ul); stroke-width: 11; stroke-linecap: round; }
+#kampania.kg-pogromca .ul.zamk { stroke-width: 4; stroke-dasharray: 3 9; opacity: .6; }
+#kampania.kg-pogromca .plan8 { stroke: #2456b8; stroke-width: 4; stroke-dasharray: 9 6; }
+#kampania.kg-pogromca .noc .plan8 { stroke: #7fb2ff; }
+#kampania.kg-pogromca .wz8 { cursor: pointer; }
+#kampania.kg-pogromca .wz8 rect { fill: var(--zi); stroke: var(--na); stroke-width: 2.5; }
+#kampania.kg-pogromca .wz8 text { text-anchor: middle; font: 15px var(--waska); fill: var(--na); paint-order: stroke; stroke: var(--zi); stroke-width: 4px; }
+#kampania.kg-pogromca .wz8.wyj rect { fill: #ffd98a; stroke: #1b2530; }
+#kampania.kg-pogromca .wz8 .zn { stroke: #fff; stroke-width: 2.4; }
+#kampania.kg-pogromca .wz8.blok rect { fill: #a3211a; }
+#kampania.kg-pogromca .wz8.grozba rect { fill: #a3211a; animation: kgp-puls .7s infinite alternate; }
+#kampania.kg-pogromca .wz8.cel:hover .pole { fill: #2456b84d; }
+#kampania.kg-pogromca .puls { fill: #d8302455; stroke: #d83024; stroke-width: 2.5; animation: kgp-puls 1.1s infinite alternate; }
+#kampania.kg-pogromca .patrol { cursor: pointer; animation: kgp-jedz .42s both; }
+#kampania.kg-pogromca .patrol circle { fill: #2456b8; stroke: #fff; stroke-width: 2.5; }
+#kampania.kg-pogromca .patrol text { text-anchor: middle; font: 700 13px "DM Sans", sans-serif; fill: #fff; }
+#kampania.kg-pogromca .patrol.on circle { fill: #ffd98a; }
+#kampania.kg-pogromca .patrol.on text { fill: #1b1508; }
+#kampania.kg-pogromca .bok8 { display: grid; align-content: start; gap: 12px; padding: 12px; overflow: auto; background: #f4f3ea; color: #1b2530; }
+#kampania.kg-pogromca .patrole { display: grid; gap: 5px; }
+#kampania.kg-pogromca .patrole button { display: flex; gap: 10px; align-items: center; min-height: 46px; padding: 3px 10px 3px 3px; text-align: left; background: #fff; border-left: 5px solid #2456b8; }
+#kampania.kg-pogromca .patrole button > .zn { width: 26px; height: 26px; margin: 0 7px; color: #a3211a; }
+#kampania.kg-pogromca .patrole b { display: block; font: 15px/1.1 var(--waska); }
+#kampania.kg-pogromca .patrole small { font-size: 12px; color: var(--szary); }
+#kampania.kg-pogromca .patrole .on { background: #ffe9b5 !important; box-shadow: 0 0 0 2px #1b2530; }
+#kampania.kg-pogromca .zew { display: grid; grid-template-columns: 48px 1fr; gap: 9px; padding: 9px; background: #a3211a; color: #fff; }
+#kampania.kg-pogromca .zew .twarz { width: 48px; height: 48px; }
+#kampania.kg-pogromca .zew b { display: block; font: 17px/1.1 var(--waska); }
+#kampania.kg-pogromca .zew small { display: block; font-size: 12.5px; }
+#kampania.kg-pogromca .zew p { font-size: 13px; }
+#kampania.kg-pogromca .zew button { grid-column: 1 / -1; min-height: 44px; border: 1px solid #fff; }
+#kampania.kg-pogromca .wiesci8 li { padding: 4px 0; border-top: 1px solid var(--linia); font-size: 13px; line-height: 1.35; }
+#kampania.kg-pogromca .wiesci8 .wazne { color: #1f4f86; font-weight: 700; }
+#kampania.kg-pogromca .wiesci8 .zle { color: #a3211a; font-weight: 700; }
+#kampania.kg-pogromca .wiesci8 .dobre { color: #1f6b41; font-weight: 700; }
+#kampania.kg-pogromca .finalm { display: grid; align-content: start; gap: 11px; width: min(900px, 100%); margin: 0 auto; padding: 18px; overflow: auto; }
+#kampania.kg-pogromca .rozmowa { display: grid; grid-template-columns: 110px 1fr; gap: 18px; padding: 18px; background: #fdfdf8; font: 600 15px/1.5 var(--maszyna); }
+#kampania.kg-pogromca .rozmowa .twarz { width: 110px; height: 110px; }
+#kampania.kg-pogromca .rozmowa p + p { margin-top: 8px; }
+#kampania.kg-pogromca .losy { display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; }
+#kampania.kg-pogromca .losy button { min-height: 90px; padding: 11px 14px; text-align: left; background: #fdfdf8; border: 1px solid #1b2530; }
+#kampania.kg-pogromca .losy b { display: block; margin-bottom: 4px; font: 18px/1.15 var(--waska); }
+#kampania.kg-pogromca .losy small { font-size: 13px; }
+#kampania.kg-pogromca .chronieni { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 8px; }
+#kampania.kg-pogromca .chronieni button { display: flex; gap: 10px; align-items: center; min-height: 54px; padding: 4px; text-align: left; background: #fdfdf8; border: 1px solid #1b2530; }
+#kampania.kg-pogromca .chronieni small { display: block; font-size: 12.5px; }
+#kampania.kg-pogromca .losy .on, #kampania.kg-pogromca .chronieni .on { background: #ffe9b5 !important; box-shadow: 0 0 0 3px #2456b8; }
+
+/* Okna szkieletu jako papiery */
+#kampania.kg-pogromca .kg-okno { background: var(--papier); color: var(--tusz); border: 0; border-top: 9px solid var(--nieb); border-radius: 2px; }
+#kampania.kg-pogromca .kg-okno h2 { font: 26px/1.15 var(--waska); }
+#kampania.kg-pogromca .kg-okno .kg-nr, #kampania.kg-pogromca .kg-okno h3 { font: 17px/1.25 var(--waska); color: var(--nieb); }
+#kampania.kg-pogromca .kg-okno .kg-drobne { color: var(--szary); }
+#kampania.kg-pogromca .kg-okno .kg-x { border: 1px solid var(--tusz); min-width: 38px; height: 38px; }
+#kampania.kg-pogromca .kg-stopka button, #kampania.kg-pogromca .kg-menu button { padding: 8px 18px; border: 1px solid var(--tusz); border-radius: 2px; background: #fffef7; }
+#kampania.kg-pogromca .kg-stopka button:hover, #kampania.kg-pogromca .kg-menu button:hover { background: #fff1b8 !important; }
+#kampania.kg-pogromca .kg-stopka .glowny, #kampania.kg-pogromca .kg-menu .glowny { background: var(--stempel); border-color: var(--stempel); color: #fff; box-shadow: none; }
+#kampania.kg-pogromca .kg-stopka .glowny:hover, #kampania.kg-pogromca .kg-menu .glowny:hover { background: #bf2c23 !important; }
+#kampania.kg-pogromca .kg-cele li { background: #e6e2cf; border-radius: 0; }
+#kampania.kg-pogromca .kg-cele li > i { background: #0002; }
+#kampania.kg-pogromca .kg-cele li > i > i { background: var(--nieb); }
+#kampania.kg-pogromca .kg-cele .dobrze { color: #14502f; }
+#kampania.kg-pogromca .kg-cele .zle > i > i { background: var(--stempel); }
+#kampania.kg-pogromca .kg-epilog { text-align: left; font: 600 15px/1.6 var(--maszyna); }
+#kampania.kg-pogromca .kg-nowy { color: #7a4d00; }
+#kampania.kg-pogromca .kg-zasady p, #kampania.kg-pogromca .kg-zasady li { line-height: 1.5; }
+#kampania.kg-pogromca .kg-zasady li { margin-bottom: 5px; }
+#kampania.kg-pogromca .kg-zasady ul { list-style: square; }
+#kampania.kg-pogromca .kg-zasady td, #kampania.kg-pogromca .kg-zasady th { border-color: var(--linia); }
+#kampania.kg-pogromca .kg-zasady summary { min-height: 40px; padding: 9px 0; cursor: pointer; font: 16px var(--waska); color: var(--nieb); }
+#kampania.kg-pogromca .dok { margin-bottom: 14px; font: 600 14.5px/1.5 var(--maszyna); }
+#kampania.kg-pogromca .dok p { margin-bottom: 9px; }
+#kampania.kg-pogromca .nagl { padding-bottom: 6px; border-bottom: 3px double var(--tusz); font: 19px/1.2 var(--waska); }
+#kampania.kg-pogromca .sygn { font-size: 13px; color: var(--szary); }
+#kampania.kg-pogromca .kreda { padding: 16px 18px; background: #2c3f38; color: #f3f1e4; box-shadow: inset 0 0 0 5px #8a6a42; }
+#kampania.kg-pogromca .kreda .nagl { border-color: #f3f1e4; }
+#kampania.kg-pogromca .kreda .sygn { color: #cfd8cd; }
+#kampania.kg-pogromca .wokanda { padding: 16px 20px; background: #f9f1e0; border: 6px double #8c6a3a; font: 600 18px/1.35 "Cormorant P", Georgia, serif; }
+#kampania.kg-pogromca .wokanda .nagl { font: 700 25px/1.1 "Cormorant P", Georgia, serif; }
+#kampania.kg-pogromca .kopia { padding: 14px 18px; background: #dfe6f3; color: #1c2f66; }
+#kampania.kg-pogromca .kopia .sygn { color: #3d4d7a; }
+#kampania.kg-pogromca .kg-okno .pocztowka { display: grid; grid-template-columns: 210px 1fr; gap: 6px 16px; padding: 0; border: 0; box-shadow: none; background: none; transform: none; font-size: 14.5px; }
+#kampania.kg-pogromca .obrazek { grid-row: span 2; }
+#kampania.kg-pogromca .obrazek svg { width: 100%; border: 7px solid #fff; box-shadow: 0 2px 8px #0005; }
+
+@media (max-width: 1100px) and (min-width: 760px) { #kampania.kg-pogromca .zsch .blat { grid-template-columns: 220px minmax(0, 1fr); overflow: auto; }
+#kampania.kg-pogromca .zsch .prawa { grid-column: 1 / -1; }
+#kampania.kg-pogromca .pod { grid-template-columns: 1fr; } }
+@media (max-width: 759px) {
+  #kampania.kg-pogromca .gora { display: grid; grid-template-columns: 1fr auto; gap: 5px 8px; min-height: 0; padding: 6px 8px; }
+#kampania.kg-pogromca .tytul { font-size: 18px; }
+#kampania.kg-pogromca .sala .tytul { font-size: 21px; }
+#kampania.kg-pogromca .tytul b { width: 30px; height: 30px; }
+#kampania.kg-pogromca .cele { grid-column: 1 / -1; grid-row: 2; display: grid; grid-template-columns: 1fr 1fr; gap: 3px; }
+#kampania.kg-pogromca .cele li { justify-content: space-between; gap: 5px; padding: 2px 6px; font-size: 11.5px; line-height: 1.25; }
+#kampania.kg-pogromca .cele li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+#kampania.kg-pogromca .cele b { white-space: nowrap; }
+  #kampania.kg-pogromca .dol { gap: 8px; min-height: 58px; padding: 7px 9px; font-size: 12.5px; line-height: 1.25; }
+#kampania.kg-pogromca button.wazny { padding: 6px 14px; font-size: 16px; }
+#kampania.kg-pogromca .kg-wiesci { bottom: 74px; }
+  #kampania.kg-pogromca .blat, #kampania.kg-pogromca .zsch .blat { display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; gap: 8px; padding: 8px; overflow: auto; background: var(--papier); }
+#kampania.kg-pogromca .biurko .blat:has(.druk) { background: none; align-content: center; }
+#kampania.kg-pogromca .pap { padding: 4px 2px; box-shadow: none; background: none; }
+  #kampania.kg-pogromca .zaloga { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 5px; }
+#kampania.kg-pogromca .legit { grid-template-columns: 30px 1fr; gap: 3px 6px; padding: 4px 5px !important; border-left-width: 4px !important; }
+#kampania.kg-pogromca .legit .twarz { width: 30px; height: 30px; }
+#kampania.kg-pogromca .legit small { display: none; }
+#kampania.kg-pogromca .legit b { font-size: 13px; }
+#kampania.kg-pogromca .legit .zm { margin: 0; font-size: 10.5px; }
+#kampania.kg-pogromca .dyzury { grid-column: 1 / -1; display: flex; }
+#kampania.kg-pogromca .dyzury i { flex: 1; height: 7px; width: auto; border-width: 1px; }
+  #kampania.kg-pogromca .os24 { grid-template-columns: 62px repeat(8, minmax(0, 1fr)); grid-template-rows: auto repeat(var(--w), minmax(46px, auto)); }
+#kampania.kg-pogromca .pora { font-size: 11px; padding: 3px 0; }
+#kampania.kg-pogromca .miejsce { padding: 2px 4px !important; }
+#kampania.kg-pogromca .miejsce b { font-size: 12px; }
+#kampania.kg-pogromca .miejsce small { font-size: 10px; line-height: 1.1; }
+#kampania.kg-pogromca .rog { font-size: 0; }
+#kampania.kg-pogromca .kom { gap: 1px; padding: 1px !important; }
+#kampania.kg-pogromca .zeton { width: 16px; height: 16px; border-width: 1.5px; font-size: 8px; }
+#kampania.kg-pogromca .dyz { flex-direction: column; gap: 0; padding: 0; font-size: 10px; }
+#kampania.kg-pogromca .dyz .twarz { width: 21px; height: 21px; }
+#kampania.kg-pogromca .dyz u { font-size: 9px; }
+#kampania.kg-pogromca .kop em { display: none; }
+#kampania.kg-pogromca .wpl { font-size: 9px; left: 2px; }
+#kampania.kg-pogromca .celow .zn { width: 14px; height: 14px; }
+#kampania.kg-pogromca .dzis { font-size: 13px; }
+  #kampania.kg-pogromca .narzedzia { grid-template-columns: 1fr 1fr; margin: 0; }
+#kampania.kg-pogromca .narzedzia button { min-height: 42px; padding: 3px 7px; gap: 7px; }
+#kampania.kg-pogromca .narzedzia span { font-size: 13.5px; }
+#kampania.kg-pogromca .narzedzia small { font-size: 11px; }
+#kampania.kg-pogromca .osoba { grid-template-columns: 34px 82px minmax(0, 1fr); gap: 5px; }
+#kampania.kg-pogromca .osoba .twarz, #kampania.kg-pogromca .znakz { width: 34px; height: 34px; }
+#kampania.kg-pogromca .osoba .im b { font-size: 13px; }
+#kampania.kg-pogromca .osoba .im small { font-size: 10.5px; }
+#kampania.kg-pogromca .doby i { font-size: 9px; }
+#kampania.kg-pogromca .drzewo { height: 360px; }
+#kampania.kg-pogromca .drzewo button { width: 78px; }
+#kampania.kg-pogromca .druk { padding: 18px 16px; font-size: 14px; transform: none; }
+  #kampania.kg-pogromca .sad-m { gap: 8px; padding: 8px; }
+#kampania.kg-pogromca .lawa { gap: 4px; padding: 5px; border-bottom-width: 5px; }
+#kampania.kg-pogromca .lawa button { grid-template-columns: 1fr; justify-items: center; gap: 0; min-height: 64px; padding: 2px; }
+#kampania.kg-pogromca .lawa .twarz { width: 40px; height: 40px; }
+#kampania.kg-pogromca .lawa .pp { position: absolute; left: 2px; top: 2px; width: 5px; height: 40px; }
+#kampania.kg-pogromca .lawa .pl { font-size: 18px; }
+#kampania.kg-pogromca .lawa .lu { right: 1px; top: auto; bottom: 1px; }
+#kampania.kg-pogromca .lawa .se { left: 1px; right: auto; bottom: 1px; }
+#kampania.kg-pogromca .podg { left: auto; right: 0; top: 0; bottom: auto; font-size: 11px; }
+#kampania.kg-pogromca .zmi { left: 6px; font-size: 16px; }
+  #kampania.kg-pogromca .obrona { grid-template-columns: 44px 1fr; gap: 8px; min-height: 58px; }
+#kampania.kg-pogromca .obrona .twarz { width: 44px; height: 44px; }
+#kampania.kg-pogromca .obrona .kto span { display: none; }
+#kampania.kg-pogromca .zamiar { padding: 4px 9px; font-size: 12.5px; line-height: 1.25; }
+#kampania.kg-pogromca .zamiar b { font-size: 16px; }
+#kampania.kg-pogromca .dymek { padding: 8px 11px; font-size: 17px; }
+#kampania.kg-pogromca .olaw { font-size: 15px; }
+  #kampania.kg-pogromca .zarzuty { gap: 5px; }
+#kampania.kg-pogromca .zarzuty.z4 { grid-template-columns: 1fr 1fr; }
+#kampania.kg-pogromca .zarzut { padding: 5px; }
+#kampania.kg-pogromca .zn1 { grid-template-columns: 1fr; gap: 1px; font-size: 12px; }
+#kampania.kg-pogromca .zn1 b { font-size: 15px; }
+#kampania.kg-pogromca .dow { grid-template-columns: 1fr auto auto; gap: 2px 5px; padding: 2px 5px; font-size: 11px; min-height: 40px; }
+#kampania.kg-pogromca .dow .zn { display: none; }
+#kampania.kg-pogromca .dow span { grid-column: 1 / -1; }
+#kampania.kg-pogromca .dow em { font-size: 11px; }
+#kampania.kg-pogromca .stol .brak1 { font-size: 11px; }
+  #kampania.kg-pogromca .reka { grid-template-columns: 1fr auto; gap: 5px 8px; padding: 6px 8px; }
+#kampania.kg-pogromca .karty5 { grid-column: 1 / -1; grid-row: 1; grid-auto-columns: 128px; padding: 5px 5px 7px; }
+#kampania.kg-pogromca .kd { min-height: 112px; }
+#kampania.kg-pogromca .kd .kdt b { font-size: 16px; }
+#kampania.kg-pogromca .czas { display: flex; align-items: center; gap: 8px; }
+#kampania.kg-pogromca .kwadranse { flex-wrap: nowrap; }
+#kampania.kg-pogromca .kon { display: flex; }
+#kampania.kg-pogromca .kon button:not(.wazny) { padding: 0 8px; font-size: 12.5px; }
+#kampania.kg-pogromca .talia { grid-template-columns: 1fr 1fr; gap: 6px; }
+#kampania.kg-pogromca .kandl { grid-template-columns: 1fr; }
+#kampania.kg-pogromca .kand { grid-template-columns: 46px 1fr 78px; }
+#kampania.kg-pogromca .kand .twarz { width: 46px; height: 46px; }
+#kampania.kg-pogromca .kprz button { min-height: 40px; }
+  #kampania.kg-pogromca .wpyt { font-size: 23px; }
+#kampania.kg-pogromca .powody { grid-template-columns: 1fr 1fr; }
+#kampania.kg-pogromca .powody .cicho { grid-column: 1 / -1; min-height: 46px; }
+#kampania.kg-pogromca .pyt { margin: 0; padding: 10px; }
+#kampania.kg-pogromca .nocl, #kampania.kg-pogromca .tony { grid-template-columns: 1fr 1fr; gap: 6px; }
+#kampania.kg-pogromca .nocl button, #kampania.kg-pogromca .tony button { padding: 7px 9px; }
+#kampania.kg-pogromca .nocl b, #kampania.kg-pogromca .tony b { font-size: 17px; }
+#kampania.kg-pogromca .nocl small, #kampania.kg-pogromca .tony small { font-size: 12px; }
+#kampania.kg-pogromca .zdania { grid-template-columns: repeat(4, 1fr); }
+#kampania.kg-pogromca .zdania button { min-height: 58px; }
+#kampania.kg-pogromca .notatki { grid-template-columns: 1fr 1fr; gap: 6px; }
+  #kampania.kg-pogromca .mapa4, #kampania.kg-pogromca .mapa8 { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) auto; }
+#kampania.kg-pogromca .bok4 { grid-template-columns: 1fr 1fr; gap: 6px 10px; max-height: 190px; padding: 7px 9px; }
+#kampania.kg-pogromca .kraw { grid-template-columns: 40px 1fr; gap: 7px; }
+#kampania.kg-pogromca .kraw .twarz { width: 40px; height: 40px; }
+#kampania.kg-pogromca .kraw b { font-size: 14px; }
+#kampania.kg-pogromca .zapas { gap: 2px 6px; font-size: 12px; }
+#kampania.kg-pogromca .zapas .zn { width: 15px; height: 15px; }
+#kampania.kg-pogromca .narz4 { grid-column: 1 / -1; grid-template-columns: 1fr 1fr; }
+#kampania.kg-pogromca .narz4 button { min-height: 40px; padding: 2px 7px; font-size: 12.5px; }
+#kampania.kg-pogromca .wiesci4 { grid-column: 1 / -1; }
+#kampania.kg-pogromca .wiesci4 li { font-size: 12px; padding: 3px 0; }
+#kampania.kg-pogromca .wezel text, #kampania.kg-pogromca .wz8 text { font-size: 19px; }
+#kampania.kg-pogromca .wybor4 b { font-size: 15px; }
+#kampania.kg-pogromca .szosa .dol > button:not(.wazny) { padding: 0 9px; }
+#kampania.kg-pogromca .pogon text { font-size: 17px; }
+  #kampania.kg-pogromca .bok8 { max-height: 224px; gap: 6px; padding: 6px 8px; }
+#kampania.kg-pogromca .patrole { grid-template-columns: 1fr 1fr 1fr; }
+#kampania.kg-pogromca .patrole button { gap: 5px; min-height: 42px; padding: 2px 4px 2px 2px; }
+#kampania.kg-pogromca .patrole .twarz { width: 30px; height: 30px; }
+#kampania.kg-pogromca .patrole b { font-size: 12px; }
+#kampania.kg-pogromca .patrole small { display: block; font-size: 10.5px; line-height: 1.1; }
+#kampania.kg-pogromca .patrole button > .zn { width: 20px; height: 20px; margin: 0 3px; }
+#kampania.kg-pogromca .zegar8 { left: 6px; top: 6px; padding: 4px 8px; }
+#kampania.kg-pogromca .zegar8 b { font-size: 22px; }
+#kampania.kg-pogromca .wiesci8 li { font-size: 12px; }
+#kampania.kg-pogromca .zew { padding: 6px; gap: 5px 8px; }
+#kampania.kg-pogromca .zew p { display: none; }
+  #kampania.kg-pogromca .blat5 { padding: 8px; gap: 8px; }
+#kampania.kg-pogromca .wersje { gap: 5px; }
+#kampania.kg-pogromca .wersja { grid-template-columns: 26px 1fr; gap: 2px 6px; padding: 5px 6px; }
+#kampania.kg-pogromca .wersja .lit { grid-row: auto; width: 26px; height: 26px; font-size: 18px; }
+#kampania.kg-pogromca .wersja small { display: none; }
+#kampania.kg-pogromca .wersja span b { font-size: 14px; }
+#kampania.kg-pogromca .wersja em { grid-column: 1 / -1; font-size: 11.5px; }
+#kampania.kg-pogromca .wersja i, #kampania.kg-pogromca .wersja u { grid-column: 1 / -1; font-size: 11.5px; }
+#kampania.kg-pogromca .lista5 { padding: 7px 8px; }
+#kampania.kg-pogromca .wr { grid-template-columns: 40px 1fr auto; gap: 4px 8px; padding: 7px 0; }
+#kampania.kg-pogromca .wr .twarz { width: 40px; height: 40px; }
+#kampania.kg-pogromca .wr .hist { grid-column: 3; gap: 2px; }
+#kampania.kg-pogromca .hist i { width: 17px; height: 24px; font-size: 11px; }
+#kampania.kg-pogromca .wr .im b { font-size: 14.5px; }
+#kampania.kg-pogromca .wer { grid-column: 1 / 3; }
+#kampania.kg-pogromca .wer button { min-width: 38px; padding: 0 6px; font-size: 14px; }
+#kampania.kg-pogromca .oso { justify-content: end; }
+#kampania.kg-pogromca .oso button { min-width: 38px; padding: 0 7px; }
+  #kampania.kg-pogromca .blat6 { display: block; padding: 8px; overflow: auto; }
+#kampania.kg-pogromca .poczta { margin-bottom: 8px; }
+#kampania.kg-pogromca .poczta h3 { margin-bottom: 4px; }
+#kampania.kg-pogromca .pocztowka { margin-bottom: 4px !important; padding: 5px 8px; font-size: 12px; line-height: 1.3; border-right-width: 10px; }
+#kampania.kg-pogromca .cos .kom { min-height: 44px; }
+#kampania.kg-pogromca .zad { left: 1px; top: 1px; padding: 0 3px; font-size: 11.5px; }
+#kampania.kg-pogromca .ryz { right: 2px; bottom: 0; font-size: 9.5px; }
+#kampania.kg-pogromca .stopa { width: 23px; height: 23px; }
+#kampania.kg-pogromca .stopa .zn { width: 15px; height: 15px; }
+#kampania.kg-pogromca .wyn6 { font-size: 9px; padding: 0 2px; }
+#kampania.kg-pogromca .straze { gap: 5px; }
+#kampania.kg-pogromca .straze button { flex: 1 1 46%; }
+#kampania.kg-pogromca .warta { min-height: 42px; }
+#kampania.kg-pogromca .warta .twarz { width: 32px; height: 32px; }
+  #kampania.kg-pogromca .losy { grid-template-columns: 1fr; }
+#kampania.kg-pogromca .losy button { min-height: 58px; }
+#kampania.kg-pogromca .rozmowa { grid-template-columns: 62px 1fr; gap: 10px; padding: 11px; font-size: 13px; }
+#kampania.kg-pogromca .rozmowa .twarz { width: 62px; height: 62px; }
+#kampania.kg-pogromca .finalm { padding: 9px; }
+#kampania.kg-pogromca .chronieni { grid-template-columns: 1fr 1fr; }
+#kampania.kg-pogromca .chronieni .twarz { width: 34px; height: 34px; }
+#kampania.kg-pogromca .kg-okno .pocztowka { grid-template-columns: 1fr; }
+#kampania.kg-pogromca .obrazek { grid-row: auto; }
+#kampania.kg-pogromca .dok { font-size: 13.5px; }
+#kampania.kg-pogromca .okno-porown { padding: 14px 8px; }
+}
+#kampania.kg-pogromca .sala .pl, #kampania.kg-pogromca .sala .tytul, #kampania.kg-pogromca .sala .zn1, #kampania.kg-pogromca .sala .kosz { font-variant-numeric: lining-nums; }
+#kampania.kg-pogromca .ime { display: none; }
+#kampania.kg-pogromca .obrona .kto b, #kampania.kg-pogromca .obrona .kto small { color: #f7ecd9; }
+#kampania.kg-pogromca .alibi { background: #a3211a; }
+@media (max-width: 759px) { #kampania.kg-pogromca .karty5 .tech .kdt b { padding-right: 14px; }
+#kampania.kg-pogromca .kli { font-size: 11.5px; } }
+#kampania.kg-pogromca:has(.reka) .kg-wiesci { bottom: 158px; }
+@media (max-width: 759px) { #kampania.kg-pogromca:has(.reka) .kg-wiesci { bottom: 250px; } }
+@media (min-width: 1100px) and (min-height: 760px) { #kampania.kg-pogromca .lawa button { grid-template-columns: 68px 9px 1fr; grid-template-rows: auto auto; row-gap: 3px; }
+#kampania.kg-pogromca .lawa .twarz { width: 68px; height: 68px; }
+#kampania.kg-pogromca .lawa .pp { height: 68px; }
+#kampania.kg-pogromca .lawa .pl { font-size: 30px; }
+#kampania.kg-pogromca .lawa .ime { display: block; grid-column: 1 / -1; font-size: 12.5px; line-height: 1.2; color: #e9d8bd; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+#kampania.kg-pogromca .lawa .se { top: 4px; bottom: auto; right: 24px; }
+#kampania.kg-pogromca .podg { left: auto; right: 5px; top: 50px; bottom: auto; } }
+@media (min-width: 1500px) and (min-height: 940px) { #kampania.kg-pogromca .sad-m { width: min(1340px, 100%); }
+#kampania.kg-pogromca .lawa button { grid-template-columns: 88px 9px 1fr; }
+#kampania.kg-pogromca .lawa .twarz { width: 88px; height: 88px; }
+#kampania.kg-pogromca .lawa .pp { height: 88px; }
+#kampania.kg-pogromca .podg { top: 70px; } }
+#kampania.kg-pogromca .sala h3, #kampania.kg-pogromca .sala p { font-variant-numeric: lining-nums; }
+#kampania.kg-pogromca .wersja i { grid-column: 1 / -1; }
+#kampania.kg-pogromca .wersja { align-content: start; }
+#kampania.kg-pogromca .wskazok p { margin-bottom: 10px; }
+@media (max-width: 759px) { #kampania.kg-pogromca .zegar8 { left: 0; top: 0; padding: 4px 9px; }
+#kampania.kg-pogromca .zegar8 b { font-size: 21px; }
+#kampania.kg-pogromca .zegar8 small { display: none; } }
+#kampania.kg-pogromca .kg-epilog { margin: 10px 0 14px; }
+#kampania.kg-pogromca .kg-wynik .kg-nowy { margin-bottom: 6px; }
+@media (max-width: 1000px) and (max-height: 500px) { #kampania.kg-pogromca .zegar8 { left: 0; top: 0; padding: 4px 9px; }
+#kampania.kg-pogromca .zegar8 b { font-size: 21px; }
+#kampania.kg-pogromca .zegar8 small { display: none; } }

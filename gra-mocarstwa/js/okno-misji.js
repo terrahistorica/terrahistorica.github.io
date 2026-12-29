@@ -1,6 +1,6 @@
 // ============================================================================
-//  MOCARSTWA – okna trybu wyzwań i kampanii: lista misji, wybór kraju i poziomu, cel w trakcie gry, decyzje, wynik z medalem
-//  Zasady: js/misje.js, wyzwania: js/wyzwania.js, kampanie: js/kampanie.js. Medale pamięta przeglądarka (WO.medale).
+//  MOCARSTWA – okna trybu wyzwań: lista misji, wybór kraju i poziomu, cel w trakcie gry, decyzje, wynik z medalem
+//  Zasady: js/misje.js, wyzwania: js/wyzwania.js. Medale pamięta przeglądarka (WO.medale).
 // ============================================================================
 (window.OknoWplywowDodatki = window.OknoWplywowDodatki || []).push(WO => {
   'use strict';
@@ -54,7 +54,6 @@
       <div class="mi-cel"><div><small>Cel</small><b>${esc(M.celMisji(D, m.poz))}</b></div><div><small>Zostało</small><b>${z} ${tury(z)}</b></div><div><small>Poziom</small><b>${esc(R.poziomy[m.poz].nazwa)}</b></div>${med ? `<div><small>Teraz masz</small><b>${ZNAK[med]} ${R.medale[med]}</b></div>` : ''}</div>
       ${S ? `<button class="mi-scena-przycisk" id="mi-scena"><span>${S.ikona || '❗'}</span><b>${esc(S.t)}</b><small>Czeka na decyzję</small></button>` : ''}
       <div class="mi-czesci">${M.czesciMisji(s).map(czescHtml).join('')}</div>
-      ${WO.misjaDodatki.map(f => f(s, D, m) || '').join('')}
       ${dz.length ? `<h3 class="sekcja">Działania</h3><div class="mi-dzialania">${dz.map(([id, X]) => { const b = M.bladDzialania(s, id), k = M.kosztDzialania(s, id); return `<button class="wp-akcja" data-wp='${json({ typ: 'misja', co: 'dzialanie', id })}' ${b ? 'disabled' : ''} title="${esc(b || '')}"><span class="wp-ikona">${X.ikona}</span><b>${esc(M.tekstMisji(s, X.nazwa))}</b><small>${esc(M.tekstMisji(s, X.opis))}</small><small>${k ? kasa(k) : 'za darmo'}${b ? ` · <span class="czerwony">${esc(b)}</span>` : ''}</small></button>`; }).join('')}</div>` : ''}
       ${m.h.length ? `<details class="sekcja-zwijana"><summary>Historia (${m.h.length})</summary><div class="mi-historia">${m.h.slice().reverse().map(x => `<div><small>tura ${x.r - m.od + 1}</small> ${esc(x.t)}</div>`).join('')}</div></details>` : ''}
       <div class="stopka"><button id="mi-zad">🎯 Zadania i nagrody${nag ? ` <b class="wp-ile">${nag}</b>` : ''}</button>${med && D.typ === 'wyzwanie' && !D.odRazu ? '<button id="mi-koniec">🏁 Zakończ teraz</button>' : ''}<button class="glowny" data-zamknij>Zamknij</button></div>`, { klasa: 'srednie' });
@@ -66,7 +65,6 @@
   };
   { const f = WO.pasekZwyciestwa; WO.pasekZwyciestwa = () => (M.jestMisja(UI.stan) ? WO.pasekMisji() : f()); }
   WO.okna.misja = () => { if (!WO.scenaMisji(() => WO.misja())) WO.misja(); };
-  WO.misjaDodatki = [];   // kampanie i gra organizacją dopisują tu swoje części okna
   // ---- Decyzja: scena z wyborem; dalej() po ostatniej ----
   WO.scenaMisji = function (dalej) {
     const s = UI.stan, S = UI.ja && M.jestMisja(s) && UI.ja === s.misja.n && !s.koniec ? M.scenaMisji(s) : null; if (!S) return false;
@@ -87,6 +85,6 @@
     return { tytul: m.wynik.wygrana ? `${ZNAK[m.wynik.medal]} ${esc(D.nazwa)}` : `🏳️ ${esc(D.nazwa)}`, droga: m.wynik.wygrana ? `${R.medale[m.wynik.medal]} · poziom ${R.poziomy[m.poz].nazwa.toLowerCase()}${m.wynik.nowy ? ' · nowy najlepszy wynik' : ''}` : '', tekst: m.wynik.tekst, razem: '',
       dodatek: `<div class="mi-czesci">${M.czesciMisji(s).map(czescHtml).join('')}</div>`, przyciski: WO.przyciskiKonca(s, D, m) };
   }; }
-  // przyciski pod wynikiem: [{ id, t, glowny, f }] – kampanie dodają „Następny rozdział”
+  // przyciski pod wynikiem: [{ id, t, glowny, f }]
   WO.przyciskiKonca = (s, D, m) => [{ id: 'k-jeszcze', t: '🔁 Jeszcze raz', glowny: !m.wynik.wygrana, f: () => WO.P.rozpocznijMisje({ misja: D.id, n: m.n, poz: m.poz }) }, { id: 'k-wyzwania', t: '🏅 Wyzwania', glowny: m.wynik.wygrana, f: () => { WO.P.usunZapis(); UI.ja = null; WO.wyzwania(WO.P.menuStart); } }];
 });

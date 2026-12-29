@@ -1,9 +1,9 @@
 // ============================================================================
-//  MOCARSTWA – misje: wspólna podstawa trybu wyzwań (js/wyzwania.js) i trybu kampanii (js/kampanie.js):
+//  MOCARSTWA – misje: podstawa trybu wyzwań (js/wyzwania.js; kampanie to osobne gry: js/kampanie/):
 //  cel, limit tur, poziom trudności, sceny z wyborem, działania specjalne, wydarzenia w wybranych turach, medale
 //  Okna: js/okno-misji.js. Objaśnienia: js/opisy.js.
 //  Definicja misji (Z.MISJE[id]) – pola:
-//    typ 'wyzwanie' | 'rozdzial', nazwa, ikona, scenariusz, kraje [kody do wyboru], limit (tury na poziomie średnim), opis, cel, trudne (co przeszkadza)
+//    typ 'wyzwanie', nazwa, ikona, scenariusz, kraje [kody do wyboru], limit (tury na poziomie średnim), opis, cel, trudne (co przeszkadza)
 //    start(s, n, m)            ustawienia na początku; m = stan.misja, m.d = dane własne misji
 //    wyd: [[tura, f(s, n, m)]] wydarzenia o stałej porze (tura liczona od początku misji)
 //    runda(s, n, m)            po każdej turze świata
@@ -27,7 +27,7 @@
       trudny:  { nazwa: 'Trudny', opis: 'mniej czasu i pieniędzy, sprytniejsi rywale', obrona: 'dużo silniejszy wróg, mniej pieniędzy', limit: 0.9, poziom: 'trudny', rywale: 'agresywny', skarb: 1, sila: 1.15 },
       legenda: { nazwa: 'Legenda', opis: 'najmniej czasu i pieniędzy, świat jest przeciw tobie', obrona: 'najsilniejszy wróg, najmniej pieniędzy, świat jest przeciw tobie', limit: 0.8, poziom: 'trudny', rywale: 'agresywny', skarb: 0.6, sila: 1.3, relacje: -15, zmowa: 1 }
     },
-    medale: ['', 'Brąz', 'Srebro', 'Złoto'], historia: 40, kosztRozdzialu: 0.03
+    medale: ['', 'Brąz', 'Srebro', 'Złoto'], historia: 40
   };
   Z.MISJE = {};
   const naz = (s, n) => s.narody[n].nazwa, zyje = (s, n) => !!(s.narody[n] && s.narody[n].zyje);
@@ -73,14 +73,13 @@
   }
 
   // ---- Początek ---------------------------------------------------------------------------------------------------------------------------
-  // ust: { misja, n, poz, ziarno } + w kampanii { scenariusz, kamp }; reszta ustawień wynika z misji
+  // ust: { misja, n, poz, ziarno }; reszta ustawień wynika z misji
   Z.nowaMisja = function (ust) {
     const D = Z.MISJE[ust.misja], poz = R.poziomy[ust.poz] ? ust.poz : 'sredni', P = R.poziomy[poz], n = String(ust.n || D.kraje[0]);
-    const stan = Z.nowaGra({ scenariusz: ust.scenariusz || D.scenariusz, gracze: [n], ziarno: ust.ziarno, poziom: P.poziom, trudnosc: D.rywale || P.rywale });
+    const stan = Z.nowaGra({ scenariusz: D.scenariusz, gracze: [n], ziarno: ust.ziarno, poziom: P.poziom, trudnosc: D.rywale || P.rywale });
     const N = stan.narody[n];
     N.zestawy = [{ b: {}, typ: 'mieszana' }]; AKCJE.wybierzZestaw(stan, n, { i: 0 }, N); delete N.odkryte;   // w misjach nie losuje się kart
     stan.zw = stan.zw || Z.zw(stan); stan.zw.wyl.apokalipsa = 1;
-    if (ust.kamp) stan.kamp = ust.kamp;
     stan.misja = { id: D.id, typ: D.typ, n, poz, limit: Z.limitMisji(D, poz), od: stan.runda, d: {}, kol: [], byly: [], h: [] };
     if (P.skarb !== 1) N.skarb = zaokr(N.skarb * P.skarb);
     if (P.relacje) for (const x of Z.scen(stan).grywalne) if (x !== n && zyje(stan, x) && !Z.wSojuszu(stan, n, x)) Z.zmienRelacje(stan, n, x, P.relacje);
@@ -90,7 +89,7 @@
     if (Z.swiatOdNowa) Z.swiatOdNowa(stan);
     return stan;
   };
-  // wydarzenia pierwszej tury (także pierwszej tury następnego rozdziału kampanii)
+  // wydarzenia pierwszej tury
   Z.zacznijMisje = stan => { const D = def(stan); if (D.sceny && D.sceny.start) Z.pokazScene(stan, 'start'); wydarzenia(stan, 1); };
   function wydarzenia(stan, t) {
     const D = def(stan), m = stan.misja;
@@ -117,8 +116,8 @@
     const D = def(stan), m = stan.misja, X = D && D.dzialania && D.dzialania[id]; if (!X) return 'Nie ma takiego działania.';
     const k = Z.kosztDzialania(stan, id); return (X.blad && X.blad(stan, m.n, m)) || (k > stan.narody[m.n].skarb ? `Za mało pieniędzy (potrzeba ${Z.kasa(k)}).` : null);
   };
-  // koszt działania: liczba w ×10 mln $, rośnie razem z dochodem tak jak ceny broni; w kampanii 1 = 3% dochodu na turę
-  Z.kosztDzialania = (stan, id) => { const m = stan.misja, X = def(stan).dzialania[id], k = txt(X.koszt, stan, m.n, m) || 0; return !k ? 0 : m.typ === 'rozdzial' ? zaokr(k * R.kosztRozdzialu * Math.max(40, Z.podatki(stan, m.n).netto)) : zaokr(k * Z.mnoznikCenBroni(stan, m.n) * (stan.narody[m.n].trud || 1)); };
+  // koszt działania: liczba w ×10 mln $, rośnie razem z dochodem tak jak ceny broni
+  Z.kosztDzialania = (stan, id) => { const m = stan.misja, X = def(stan).dzialania[id], k = txt(X.koszt, stan, m.n, m) || 0; return !k ? 0 : zaokr(k * Z.mnoznikCenBroni(stan, m.n) * (stan.narody[m.n].trud || 1)); };
   AKCJE.misja = function (stan, n, a, N) {
     const D = def(stan), m = stan.misja; if (!D || m.n !== n) return zle('To nie jest misja.');
     if (a.co === 'scena') {

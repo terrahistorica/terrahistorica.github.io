@@ -21,23 +21,10 @@
       <div class="kr-karty">${dzialanie(`${znak('lodolamacz')} Lodołamacze`, [`Poziom ${X.kropki(lod)}`, `Dostęp do lodu <b>${M.dostepLodu(s, ja)}</b>`], c && eks('lodolamacz'), c && `Zbuduj poziom ${lod + 1} <small>${kasa(c.pieniadze)} · stal ${M.ilosc('stal', c.stal)}</small>`, b)}
       ${dzialanie('🚢 Szlak Północny', [S.otwarty ? '<b class="zielony">Otwarty</b>' : '<b class="czerwony">Zamknięty przez lód</b>', `Rządzi: ${S.gosp ? kto(S.gosp) : 'nikt'}`, `Zysk rządzącego: podatki <b>+${proc(S.zysk)}</b>`, S.sily.length ? `Placówki przy szlaku: ${S.sily.slice(0, 4).map(x => `${kto(x.n)} <b>${x.ile}</b>`).join(', ')}` : `Twoje placówki przy szlaku: <b>${moj ? moj.ile : 0}</b> z ${A.szlak.suma} potrzebnych`])}</div>`;
   };
-  X.karta.push((id, S, poz) => {
-    const s = UI.stan, ja = UI.ja, w = M.wyciek(s, id), lod = S.lod && S.lod > M.dostepLodu(s, ja), st = S.radar && poz ? M.stacjeOstrzegania(s, ja).includes(id) : null, b = st === false && M.bladRadaru(s, ja, id);
-    return `${w ? `<small class="czerwony">🛢️ Wyciek: sektor stoi jeszcze ${t(w)}</small>` : ''}${lod ? '<small class="niebieski">❄️ Pod lodem</small>' : ''}${S.szlakN ? '<small class="wyciszony">Przy Szlaku Północnym</small>' : ''}
-      ${st ? '<small class="zielony">📡 Stacja ostrzegania działa</small>' : st === false ? akcja(eks('radar', { s: id }), `Stacja ostrzegania <small>${kasa(M.EKS.cena(s, ja, E.arktyka.radar.koszt))}</small>`, b) + powod(b) : ''}`;
+  X.karta.push((id, S) => {
+    const s = UI.stan, ja = UI.ja, w = M.wyciek(s, id), lod = S.lod && S.lod > M.dostepLodu(s, ja);
+    return `${w ? `<small class="czerwony">🛢️ Wyciek: sektor stoi jeszcze ${t(w)}</small>` : ''}${lod ? '<small class="niebieski">❄️ Pod lodem</small>' : ''}${S.szlakN ? '<small class="wyciszony">Przy Szlaku Północnym</small>' : ''}`;
   });
-
-  // ---- Grenlandia ----
-  X.gora.grenlandia = () => {
-    const s = UI.stan, ja = UI.ja, G = E.grenlandia, x = M.stanGrenlandii(s); if (!x) return '<p class="wyciszony">Grenlandia nie jest już osobnym krajem.</p>';
-    const w = M.wplyw(s, x.kraj, ja), l = M.wplywyKraju(s, x.kraj).slice(0, 4), cena = r => kasa(M.cenaGrenlandii(s, ja, r)), blad = r => M.bladGrenlandii(s, ja, r), sz = p => Math.round(p * 100) + '%';
-    return `<div class="wp-cechy"><span>${x.st === 'aut' ? `Autonomia, opiekun: ${x.opiekun ? kto(x.opiekun) : 'brak'}` : x.pat ? `Stowarzyszona z: ${kto(x.pat)}` : '<b>Niepodległa</b>'}</span><span>Twoje wpływy <b class="${w >= 8 ? 'zielony' : ''}">${M.liczba(w, 1)}%</b></span>${l.filter(y => y.n !== ja).map(y => `<span>${kto(y.n)} <b>${M.liczba(y.ile, 0)}%</b></span>`).join('')}</div>
-      <div class="kr-sondaz"><div><span>Zadowolenie mieszkańców</span>${pasek(x.nas, x.protest ? 'go-zly' : 'go-dobry')}<b>${M.liczba(x.nas, 0)}</b></div></div>${x.protest ? '<p class="czerwony">✊ Protesty: wpływy wszystkich spadają, sektory dają połowę.</p>' : ''}
-      <div class="kr-karty">${dzialanie('🏫 Szkoły i mieszkania', [`Wpływy <b class="zielony">+${G.inwestycja.wplywy}%</b>`, `Zadowolenie <b class="zielony">+${G.inwestycja.nas}</b>`], eks('grl', { r: 'inwestycja' }), `Zapłać <small>${cena('inwestycja')}</small>`, blad('inwestycja'))}
-      ${x.st === 'aut' ? dzialanie('🗳️ Referendum niepodległości', [`Szansa <b>${sz(M.szansaNiepodleglosci(s, ja))}</b>`, `Wpływy od ${G.referendum.wplywy}%, zadowolenie od ${G.referendum.nas}`], eks('grl', { r: 'referendum' }), `Poprzyj <small>${cena('referendum')}</small>`, blad('referendum')) + (x.opiekun ? dzialanie('💰 Oferta kupna dla Danii', [`Szansa <b>${sz(M.szansaKupna(s, ja))}</b>`, `Wpływy od ${G.kupno.wplywy}%`, `Zadowolenie <b class="czerwony">${G.kupno.nas}</b>`], eks('grl', { r: 'kupno' }), `Złóż ofertę <small>${cena('kupno')}</small>`, blad('kupno')) : '') : ''}
-      ${x.st === 'nie' ? dzialanie('🤝 Umowa o stowarzyszeniu', [`Wpływy od ${G.stow.wplywy}%, zadowolenie od ${G.stow.nas}`, 'Skutek: państwo satelickie'], eks('grl', { r: 'stow' }), `Podpisz <small>${cena('stow')}</small>`, blad('stow')) : ''}
-      <div class="kr-karta"><b>🌐 Inne sposoby</b><span>Wpływy i baza wojskowa</span><button class="maly" data-kraj-wp="${x.kraj}">Otwórz kraj</button></div></div>`;
-  };
 
   // ---- traktaty: stan i przełącznik „po cichu” (pokazuje się w obszarach, których dotyczą) ----
   const traktaty = X.traktaty = o => { const s = UI.stan, ja = UI.ja; return Object.entries(M.TRAKTATY).filter(([, T]) => M.sektory(s, o).some(id => T.obejmuje(M.SEKTORY[id], id)) && T.trwa(s)).map(([k, T]) => { const c = M.lamieCicho(s, ja, k); return dzialanie(`📜 ${esc(T.nazwa)}`, ['Traktat <b>obowiązuje</b>', c ? `<span class="czerwony">Łamiesz po cichu, ryzyko wykrycia na turę: ${proc(E.oceany.traktat.wykrycie)} za placówkę</span>` : 'Przestrzegasz'], eks('cicho', { t: k }), c ? 'Przestań łamać' : 'Łam po cichu', null, c ? '' : 'grozny'); }).join(''); };
@@ -49,17 +36,15 @@
       ${pir.map(a => dzialanie(`🏴‍☠️ Piraci: ${esc(M.AKWENY[a].nazwa)}`, [`Dostawy szlakiem droższe o ${proc(O.piraci.drozej)}`, `Łup <b class="zielony">${kasa(M.EKS.cena(s, ja, O.piraci.nagroda))}</b>`], eks('piraci', { akw: a }), `Rozbij piratów <small>${cena(kp)}</small>`, M.bladPiratow(s, ja, a))).join('')}${traktaty('oceany')}</div>
       <h3 class="sekcja">Dokąd wysłać flotę</h3><div class="rzad ek-filtr">${Object.entries(M.AKWENY).map(([a, A]) => { const g = M.kontrolaAkwenu(s, a), b = M.bladPatrolu(s, ja, a); return akcja(eks('patrol', { akw: a }), `${esc(A.nazwa)} <small>${g ? NAZWA(g) : 'nikt'}</small>`, b, pat === a ? 'glowny' : ''); }).join('')}</div>`;
   };
-  X.grupy.oceany = (l, karty) => [...new Set(l.map(id => M.SEKTORY[id].grupa))].map(g => { const w = l.filter(id => M.SEKTORY[id].grupa === g && X.pasuje(id)); return w.length ? `<h3 class="sekcja">${esc(g)}</h3><div class="kr-karty">${w.map(X.kartaSektora).join('')}</div>` : ''; }).join('') || '<p class="wyciszony">Nic tu nie pasuje do filtra.</p>';
   X.karta.push((id, S, poz) => {
     const s = UI.stan, ja = UI.ja; let w = '';
     if (S.lowisko) { const z = M.zasobLowiska(s, id), zm = E.oceany.lowisko.odnowa - M.presjaLowiska(s, id), o = M.oszczednePolowy(s, ja, id); w += `<small>Ryby <b class="${z < 40 ? 'czerwony' : z < 70 ? 'zloty' : 'zielony'}">${M.liczba(z, 0)}%</b> · co turę ${zm >= 0 ? '+' : '−'}${M.liczba(Math.abs(zm), 1)}</small>${poz ? akcja(eks('polow', { s: id }), o ? 'Połowy: oszczędne' : 'Połowy: zwykłe', null) : ''}`; }
     if (S.kabel) { const c = M.przeciety(s, id), g = M.prowadzi(s, id); w += `${c ? `<small class="czerwony">🔌 Przecięty, jeszcze ${t(c)}</small>` : ''}${g && g !== ja && !c ? akcja(eks('przetnij', { s: id }), `Przetnij kabel <small>${kasa(M.EKS.cena(s, ja, E.oceany.kabel.koszt))} · szansa ${Math.round(E.oceany.kabel.szansa * 100)}%</small>`, M.bladPrzeciecia(s, ja, id), 'grozny') + powod(M.bladPrzeciecia(s, ja, id)) : ''}`; }
-    if (S.sztuczna) { const l = M.sasiedziWyspy(s, id).filter(k => k !== ja).length; if (l) w += `<small class="wyciszony">Protest ${l} sąsiadów: relacje −${E.oceany.sztuczna.relacje}</small>`; }
+    if (S.sztuczna && M.scen(s).rok >= S.sztuczna) { const l = M.sasiedziWyspy(s, id).filter(k => k !== ja).length; if (l) w += `<small class="wyciszony">Usypana wyspa, protest sąsiadów (${l}): relacje −${E.oceany.sztuczna.relacje}</small>`; }
     return w;
   });
 
   // ---- Kosmos: schemat orbity, program, satelity, śmieci ----
-  X.grupy.kosmos = X.grupy.oceany;
   const orbita = () => {   // Ziemia, miejsca na orbicie w kolorach właścicieli, Księżyc z bazami
     const s = UI.stan, ile = M.miejscaNaOrbicie(s), zaj = []; for (const [n, x] of Object.entries(s.eks.orb || {})) for (const [r, q] of Object.entries(x)) for (let i = 0; i < q; i++) zaj.push([n, r]);
     const punkt = (i, r) => { const a = i / ile * 2 * Math.PI - Math.PI / 2; return [110 + Math.cos(a) * r, 75 + Math.sin(a) * r * 0.82]; };
@@ -82,19 +67,18 @@
   // ---- Antarktyda: siła traktatu, surowce pod lodem ----
   X.gora.antarktyda = () => {
     const s = UI.stan, ja = UI.ja, A = E.antarktyda, sila = M.silaTraktatu(s), trwa = M.trwaTraktat(s), st = M.stacjeAntarktydy(s), top = M.topnienie(s), nauka = st.length >= A.nauka.od, cena = r => kasa(M.cenaTraktatu(s, ja, r));
-    return `<div class="wp-cechy">${trwa ? `<span>Traktat antarktyczny <b class="${sila < 30 ? 'czerwony' : sila < 60 ? 'zloty' : 'zielony'}">${M.liczba(sila, 0)}%</b></span>${top ? `<span>Topnienie lodu <b class="czerwony">−${M.liczba(A.topnienie * top, 1)}</b> na turę</span>` : ''}<span>Państwa ze stacjami <b>${st.length}</b>${nauka ? ` <b class="zielony">+${M.liczba(A.nauka.ile, 1)}</b> na turę` : ''}</span>` : `<span class="czerwony">Traktat upadł w turze ${s.eks.ant.upadl}</span><span>Surowce spod lodu <b class="zielony">dostępne</b></span><span>Państwa ze stacjami <b>${st.length}</b></span>`}</div>
+    return `<div class="wp-cechy">${trwa ? `<span>Traktat antarktyczny <b class="${sila < 30 ? 'czerwony' : sila < 60 ? 'zloty' : 'zielony'}">${M.liczba(sila, 0)}%</b></span>${top ? `<span>Topnienie lodu <b class="czerwony">−${M.liczba(A.topnienie * top, 1)}</b> na turę</span>` : ''}<span>Państwa ze stacjami <b>${st.length}</b>${nauka ? ` <b class="zielony">+${M.liczba(A.nauka.ile, 1)}</b> na turę` : ''}</span>` : `<span class="czerwony">Traktat upadł w turze ${s.eks.ant.upadl}</span><span>Surowce spod lodu <b class="zielony">dostępne</b></span><span>Państwa ze stacjami <b>${st.length}</b></span>`}<span>Twoje bazy <b>${M.bazyAntarktydy(s, ja).length} z ${A.bazy}</b></span></div>
       ${trwa ? `<div class="kr-sondaz"><div><span>Siła traktatu</span>${pasek(sila, sila < 30 ? 'go-zly' : 'go-dobry')}<b>${M.liczba(sila, 0)}</b></div></div>
       <div class="kr-karty">${dzialanie('🕊️ Obrona traktatu', [`Siła traktatu <b class="zielony">+${A.wzmocnij.ile}</b>`, `Relacje z państwami ze stacjami <b class="zielony">+${A.wzmocnij.relacje}</b>`], eks('traktat', { r: 'wzmocnij' }), `Wzmocnij <small>${cena('wzmocnij')}</small>`, M.bladTraktatu(s, ja, 'wzmocnij'))}${dzialanie('⛏️ Nacisk na zniesienie', [`Siła traktatu <b class="czerwony">−${A.podwaz.ile}</b>`, `Relacje z państwami ze stacjami <b class="czerwony">−${A.podwaz.relacje}</b>`], eks('traktat', { r: 'podwaz' }), `Podważ <small>${cena('podwaz')}</small>`, M.bladTraktatu(s, ja, 'podwaz'), 'grozny')}${traktaty('antarktyda')}</div>` : ''}
       ${st.length ? `<div class="wp-cechy">${st.slice(0, 8).map(x => `<span>${kto(x.n)} <b>${x.ile}</b></span>`).join('')}</div>` : ''}`;
   };
+  X.karta.push((id, S) => { if (!S.stala) return ''; const s = UI.stan, ja = UI.ja, b = M.bladWyprawyAnt(s, ja, id), do_ = M.wyprawaAnt(s, ja, id), wolne = M.EKS.wolneMiejsca(s, id); return `<small>Wolne miejsca na bazy: <b class="${wolne ? 'zielony' : 'czerwony'}">${wolne} z ${S.miejsc || E.miejsc}</b></small>${do_ ? `<small class="zielony">🧭 Wyprawa pracuje${do_ > s.runda ? `, jeszcze ${t(do_ - s.runda)}` : ' ostatnią turę'}</small>` : ''}${akcja(eks('wyprawaAnt', { s: id }), `🧭 Wyprawa badawcza <small>${kasa(M.cenaWyprawyAnt(s, ja, id))} · ${t(E.antarktyda.wyprawa.tury)}</small>`, b)}<small class="wyciszony">Wyprawa daje na turę:</small><span class="kr-skutki">${X.korzysc(S.kor, E.moc[1])}</span>`; });
   X.karta.push((id, S, poz) => { if (!S.korSur) return ''; const s = UI.stan, ja = UI.ja, m = M.wydobycieAntarktydy(s, ja), k = E.moc[Math.max(1, poz)]; return m ? `<small>Spod lodu${m < 1 ? ' (po cichu)' : ''}</small><span class="kr-skutki">${X.korzysc({ sur: S.korSur }, k * m)}</span>` : `<small class="wyciszony">Pod lodem: ${Object.keys(S.korSur).map(x => esc(M.SUROWCE[x].nazwa.toLowerCase())).join(', ')}</small>`; });
 
   // ---- Tamy i pustynie: gospodarz, wpływy, kraje w dole rzeki ----
-  X.grupy.budowy = X.grupy.cyber = X.grupy.oceany;
-  X.gora.budowy = () => `<div class="wp-cechy"><span>Potrzebne wpływy u gospodarza: ${E.budowy.wplywy.slice(1).map((x, i) => `poziom ${i + 1} <b>${x}%</b>`).join(', ')}</span></div>`;
   X.karta.push((id, S) => {
-    if (!S.kraj) return ''; const s = UI.stan, ja = UI.ja, g = M.gospodarzSektora(s, id), zyje = narod(g).zyje, dol = M.krajeWDole(s, id), p = M.prowadzi(s, id), um = M.umowaOWodzie(s, id), T = E.budowy.tama;
-    return `<small>Gospodarz: <button class="maly" data-kraj-wp="${g}">${kto(g)}${zyje && g !== ja ? ` <b>${M.liczba(M.wplyw(s, g, ja), 0)}%</b>` : ''}</button></small>${dol.length ? `<small class="${dol.includes(ja) ? 'czerwony' : 'wyciszony'}">W dole rzeki: ${dol.map(kto).join(', ')}</small>` : ''}
+    if (!S.kraj || S.las || S.gora) return ''; const s = UI.stan, ja = UI.ja, g = M.gospodarzSektora(s, id), zyje = narod(g).zyje, dol = M.krajeWDole(s, id), p = M.prowadzi(s, id), um = M.umowaOWodzie(s, id), T = E.budowy.tama;
+    return `<small>Gospodarz: <button class="maly" data-kraj-wp="${g}">${kto(g)}${zyje && g !== ja ? ` <b>${M.liczba(M.wplyw(s, g, ja), 0)}%</b>` : ''}</button></small>${zyje && g !== ja && M.poziomPlacowki(s, ja, id) < 3 ? `<small class="wyciszony">Potrzebne wpływy: ${E.budowy.wplywy[M.poziomPlacowki(s, ja, id) + 1]}%</small>` : ''}${dol.length ? `<small class="${dol.includes(ja) ? 'czerwony' : 'wyciszony'}">W dole rzeki: ${dol.map(kto).join(', ')}</small>` : ''}
       ${S.tama && p ? (um ? '<small class="zielony">💧 Umowa o wodzie obowiązuje</small>' : p === ja && dol.length ? `<small class="czerwony">Spór o wodę: wpływy −${M.liczba(T.dol, 1)}% na turę</small>` + akcja(eks('woda', { s: id }), `Umowa o wodzie <small>${kasa(M.EKS.cena(s, ja, T.umowa))}</small>`, M.bladUmowyWody(s, ja, id)) + powod(M.bladUmowyWody(s, ja, id)) : '') : ''}`;
   });
 

@@ -127,7 +127,7 @@
     { id: 'koalicja', i: '🎯', t: 'Wszyscy na jednego', o: 'Bądź liderem, przeciw któremu powstała koalicja', ok: (s, n) => !!s.koal && s.koal.l === n },
     { id: 'zbawca', i: '🌟', t: 'Zbawca świata', o: 'Zostań głównym obrońcą świata przed apokalipsą', ok: (s, n) => ((s.zw || {}).hist || []).some(h => h.t.includes(`zbawca: ${naz(s, n)}`)) },
     { id: 'wygrana', i: '🏆', t: 'Zwycięstwo', o: 'Wygraj partię', ok: wygral },
-    { id: 'trudny', i: '🔥', t: 'Pod górkę', o: 'Wygraj na poziomie trudnym', ok: (s, n, N) => wygral(s, n) && s.poziom === 'trudny' },
+    { id: 'trudny', i: '🔥', t: 'Pod górkę', o: 'Wygraj na poziomie trudnym', ok: (s, n, N) => wygral(s, n) && ['trudny', 'bardzoTrudny'].includes(s.poziom) },
     { id: 'szybki', i: '⚡', t: 'Błyskawica', o: 'Wygraj przed 40. turą', ok: (s, n) => wygral(s, n) && s.runda < 40 }
   ];
   Z.noweOsiagniecia = function (stan, n, zdobyte) {

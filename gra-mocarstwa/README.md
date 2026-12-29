@@ -3,6 +3,66 @@
 Turowa gra o potęgę na mapie świata: działy państwa, surowce, sklep, wywiad i dyplomacja. Jedna tura = jeden kwartał.
 
 
+## Opłacalna wojna, zajęte kraje, przelosowanie bonusów, nowe zdolności (1.01)
+Decyzje użytkownika i liczby do oceny: `POMYSLY-01-01.md`. Działa we wszystkich latach i trybach, także w starych zapisach.
+- **Łup** (`js/zdobycze.js`, `ZASADY.zdobycze`): `Z.podgladLupu(stan, zwyciezca, przegrany)`; wypłata przy upadku, zajęciu ziemi i satelicie. Podbite ziemie wnoszą własny prąd (`T.siec`, `stan.siecT` w `js/gospodarka.js`).
+- **Zajęty kraj** (`js/okupacja.js`, `ZASADY.okupowane`, okno `js/okno-okupacji.js`): akcja `zajety` (`ustaw`, `odbuduj`, `werbuj`, `wciel`, `satelita`, `wolnosc`, `sprzedaj`), stan `N.okK`; ziemia wcielona na stałe ma `T.wc`. Rządy i załogi: `ZASADY.dowodzenie.okupacja`.
+- **Nastawienie i rozwój zajętego kraju** (`js/nastawienie.js`, `ZASADY.nastawienie`): `N.okK[kraj].na` od −100 do 100, składniki `Z.powodyNastawienia`; akcja `zajety` z `szkoly`, `praca`, `samorzad`, `dolacz`; darmowe poziomy budynków i miast (`Z.tempoRozwoju`); ziemia, która dołączyła sama, ma `T.wz` (mnożnik zysków).
+- **Rozbudowa miast** o 40% tańsza (pieniądze, cement, stal): `ZASADY.miasta`.
+- **Ustrój celu**: `Z.ustroj`, `Z.USTROJ_KRAJU` (listy małych krajów w `js/kraj.js`), `Z.urazPodboju(…, ofiara)` i `ZASADY.dyktator`.
+- **Mniej wrogów naraz**: `Z.moznaDolaczyc`, `ZASADY.dolacza`; łagodniejszy gniew w `ZASADY.rownowaga`.
+- **Szybsza armia**: `ZASADY.startArmii`, `ZASADY.gospodarkaWojenna` (od 1. tury).
+- **Zdolności**: `bronNaftowa` (akcja `ropa`, stan `stan.brN`, okno `js/okno-zdolnosci.js`), `brama`, `ataki`, `kopalnie`, `zaUmowe` w `Z.ZDOLNOSCI`.
+- **Przelosowanie bonusów**: akcja `przelosuj`, `ZASADY.zetony.rzuty`; stałe premie pakietu: `Z.PAKIETY[id].premie`.
+- **Lista budowy** `N.lista` nic nie kupuje sama; pokazuje ją `#lista-panel` (`js/okno-tempa.js`).
+- **Usunięte**: budynek „skład surowców” (stare zapisy przelicza `Z.dostosujZapis`), Grenlandia jako kraj w ekspansji.
+
+## Władza nad podbitymi krajami, tajna policja, późna gra i sojusze (31.12)
+Decyzje użytkownika i liczby do oceny: `POMYSLY-31-12.md`. Działa we wszystkich latach i trybach, także w starych zapisach.
+- **Władza** (`js/wladza.js`, `ZASADY.wladza`, okno `js/okno-policji.js`): tajna policja `N.tp` (akcja `policja`: budżet i rozkazy), kierunek rozwoju satelity (`Z.KIERUNKI_SAT`, akcja `kierunekSat`, `satelita.u.kier`), wywłaszczanie placówek (`ekspansja`/`wywlaszcz`). Wkroczenie do satelity: nakaz `wkrocz` w `js/satelity.js`.
+- **Niezależność** (`js/niezaleznosc.js`, `ZASADY.samodzielnosc`, okno `js/okno-niezaleznosci.js`): opłacane rządy `stan.kup` (akcja `rzad`, `Z.kupiony`), pośrednicy (`posrednik`), fabryki zastępcze `N.zsyn` (`zastepcza`), odwilż `N.odw`, blok handlowy `stan.bloki` (`blokHandlowy`, `Z.wBloku`). `ZASADY.niezaleznosc` to co innego: wykup niepodległości. Bloki z `js/wplywy-swiat.js` (`blok`) też działają osobno.
+- **Więzi i sojusze** (`js/wiezi.js`, `ZASADY.wiezi`, okno `js/okno-wiezi.js`): `Z.zlamSojusz`, `Z.oslabSojusz`, akcja `wiez`, stan `stan.wiezi['n>k']`.
+- **Mniejsze kraje** (`js/ai-male.js`, `ZASADY.maleKraje`): `AI.male` wydaje oszczędności, `AI.naWojskoMale` odkłada na broń, `AI.dokupMale` dokupuje materiały.
+- **Zajęte ziemie** (`ZASADY.zajete`): więcej fabryk broni (`Z.limitBudynku`) i większa ich moc (`Z.premiaZajetych`).
+- **Satelita**: relacje z patronem nie spadają i rosną do `ZASADY.satelita.relacjeCel`.
+- **Antarktyda** (`js/ekspansja-antarktyda.js`): limit baz, ustalone korzyści każdej bazy, wyprawy `wyprawaAnt` na 2 tury.
+- **Okna**: miasta, ludność i stacje kolei w grupach według kraju (`grupyKrajow` w `js/interfejs.js`, zwinięte pamięta przeglądarka).
+
+## Bonusy Niemiec i Włoch, eksport surowców specjalnych, kopalnie za granicą, sojusznicy (30.12)
+Działa we wszystkich latach i trybach, także w starych zapisach.
+- **Zdolności** (`scenariusze/bonusy-stale.js`): Niemcy `inzynieria` (zakłady przerobowe +40% towaru, budowa i rozbudowa −20%), Włochy `srodziemne` (flota +20%, wpływy nad Morzem Śródziemnym −30%, lista krajów `NAD_MORZEM` w `js/umiejetnosci.js`). Dawne nazwy zamienia `DAWNE_ZDOLNOSCI`.
+- **Zakłady przerobowe** nie mają limitu (rośnie tylko cena).
+- **Kopalnie za granicą**: rozbudowa do poziomu 4 (`Z.poziomKopalniZag`, `Z.kosztRozbudowyZag`, akcja `ulepszKopalnieZag`). Kupiona kopalnia ma poziom 2.
+- **Surowce specjalne** można wystawiać w Kontrakty → Eksport; pasek pokazuje wszystkie z danej partii (`Z.jestSurowiec`).
+- **Podbój a sojusznicy**: spadki relacji za podbój idą przez `Z.urazPodboju`, który pomija sojuszników.
+- **Wcielenie**: kraj podbity siłą można wcielić bez wspólnej granicy, także po pokoju z zapisem o zależności, po konferencji i później w Rozkazach (`Z.mozeWcielic`).
+- **Okna** pamiętają przewinięcie wewnętrznych tabel (`PRZEWIJANE` w `js/interfejs.js`).
+
+## Szybsza gra, zbrojący się komputer, trudniejszy podbój i ważniejsza ekspansja (29.12)
+Decyzje użytkownika i liczby do oceny: `POMYSLY-29-12.md`.
+- **Tempo** (`js/tempo.js`, okna `js/okno-tempa.js`, liczby `ZASADY.tempo`): kilka rozbudów w turze (`Z.doplataTury`, +10% za każdą kolejną), lista budowy `N.lista`, powtórka zakupów `N.zkp`/`N.zkpP`, stały zapas `N.auto.min`, kierunek państwa `N.kier`. Akcje: `lista`, `powtorz`, `kierunekPanstwa`, `automat` z `co: 'minimum'`. Limity rosną z PKB (`Z.rozmiar`, `ZASADY.rozmiar`).
+- **Podbój** (`js/podboj.js`, `ZASADY.podboj`): trzy etapy wojny z mocarstwem (`Z.etapWojny`, `Z.limitFrontu`), mobilizacja, zmęczenie, koszt imperium, bunty, kontrofensywa, kapitulacja i pokój na warunkach (akcja `warunki`). W wyzwaniach i kampaniach te zasady nie działają.
+- **Zbrojenia komputera** (`js/zbrojenia-swiat.js`, `ZASADY.wyscig`): miarą jest najgroźniejszy sąsiad (`Z.najgrozniejszy`), historia zbrojeń w `stan.zbrH`, charaktery `Z.STYL_CHARAKTERU`. Poziomy trudności: `js/ai-rozwoj.js`.
+- **Ekspansja** (`js/ekspansja-strategia.js`, `ZASADY.ekspansja.strategia`): otwieranie obszarów według tury, 5 działań naraz, przyczółek, łańcuch placówek, premia pierwszego, broń z surowców specjalnych (droższy zamiennik).
+
+## Pakiety z budynkami, ukryty bonus i pozytywne wydarzenia (28.12.2026)
+Decyzje użytkownika i liczby do oceny: `POMYSLY-28-12.md`.
+- **Pakiety** (`Z.PAKIETY`): każdy ma też budynki na start (`bud`, podgląd: `Z.budynkiPakietu`) i jeden ukryty dodatek jednorazowy (`Z.JEDNORAZOWE`, wynik w `N.odkryte.dod`). Karty mocarstw losują jeden z tych samych zestawów budynków (`ZASADY.karty.budynki`).
+- **Dodatki** (`Z.DODATKI_KART`): 21 jednorazowych wartych 200–350 mln $ i 8 stałych (z polem `perk`, tylko w kartach).
+- **Kopalnie na start** (`Z.zestawKopalni`): tylko u siebie, wydobycie wyrównane do ogromnego złoża (małe: kopalnia i mała kopalnia, ubogie: dwie kopalnie).
+- **Pracownicy kopalń** zależą od złoża (`ZASADY.pracownicyKopalni`, `Z.pracownicyBudowy`). `Z.pracownicyObiektu` przyjmuje teraz `(stan, miasto, obiekt)`.
+- **Francja** (`Z.dajReaktor`): elektrownia atomowa od początku w 1962 i 2026, a w dawnych latach razem z epoką atomu (js/atom.js).
+- **Licencje** (`O.bad.lic`, `Z.naLicencji`): technologii kupionej na licencji nie można sprzedać dalej.
+- **Pozytywne wydarzenia** (`js/wydarzenia-dobre.js`): światowe i regionowe, stan `stan.wd`, własny ciąg losowy. Okno: Dyplomacja → Wydarzenia.
+- **Okna**: własny kraj na górze listy Kontrakty → Złoża państw, z budową kopalni. Firmy i kopalnie za granicą są na dole Sklep → Buduj.
+
+## Początek gry, budynki, ekspansja od nowa i nowe zadania (27.12.2026)
+Decyzje użytkownika i liczby do oceny: `POMYSLY-27-12.md`.
+- **Ekspansja od nowa** (`js/ekspansja-dane.js`): 45 miejsc w 8 obszarach w 2026 roku. Każdy obszar ma w `eko` własny koszt, czas zwrotu i udział surowców. Liczby poziomów w `js/ekspansja.js`; nieprowadzący dostają część `inni`.
+- **Budynki na polach** (`js/ekspansja-pola.js`): `Z.POLA_EKS`, stan `stan.eks.s[id].bud`, akcje `pole` i `zburz`. Baza wojskowa wzmacnia wojsko w zasięgu (`Z.premiaBazy`), radar wzmacnia tarczę.
+- **Koalicje o obszar** (`js/ekspansja-koalicje.js`): `stan.eks.kol`, `stan.eks.wl`, akcje `koalicja`, `odejdz`, `zasady`. Kto rządzi: `Z.wladcyObszaru`.
+- **Nowe zadania** (`js/zadania-swiata.js`): 4 główne i 16 małych z ekspansji, nauki, cyberprzestrzeni, atomu, kolei i igrzysk.
+
 ## Wojna, równowaga sił i wielka ekspansja (25.12.2026)
 Decyzje użytkownika, liczby do oceny i wyniki prób: `POMYSLY-WOJNA-EKSPANSJA.md`. Liczby: `ZASADY.sztab`, `ZASADY.rownowaga`, `ZASADY.ekspansja.wielka`.
 - **Sztab** (`js/sztab.js`, okno: Dowództwo → „Sztab”): przygotowanie ataku, wspólny atak z terminem, plany operacji, cele wojny, odwody, kotły i jeńcy, naloty na gospodarkę, zmęczenie wojną, pomoc i rozejmy. Akcja `{ typ: 'sztab', co }`, stan `N.fr`, `stan.term`.
@@ -15,13 +75,13 @@ Decyzje użytkownika, liczby do oceny i wyniki prób: `POMYSLY-WOJNA-EKSPANSJA.m
 ## Paczka 24.12.2026
 Gdy starsza sekcja mówi co innego, obowiązuje ta. Testy: część „6b” w `narzedzia/testy.js`.
 - **Satelita na rozkaz** (`js/satelity.js`, okno `js/okno-satelity.js`, liczby `ZASADY.zaleznosc`): podatki i każdy surowiec 0–100%, izolacja, dyktatura, zniszczenie opozycji, oddanie wojska. Koszt: opór (powstanie od 70), gniew świata, sankcje, biednienie kraju. Pod dyktaturą albo izolacją satelita nie wykupi niezależności. Rozkazy są w `stan.satelity[].u`.
-- **Wybór po wojnie:** gdy wróg kapituluje (bez wspólnej granicy albo przy ostatnim terytorium), człowiek wybiera w oknie: wcielić kraj czy zostawić satelitą (`stan.poZw`, 2 tury na decyzję). Okno wojny mówi, dlaczego front stoi (bronione miasta albo głowice).
+- **Wybór po wojnie:** gdy wróg kapituluje (bez wspólnej granicy albo przy ostatnim terytorium), człowiek wybiera w oknie: wcielić kraj czy zostawić satelitą (`stan.poZw`, okno czeka 2 tury; później to samo w Rozkazach satelity). Okno wojny mówi, dlaczego front stoi (bronione miasta albo głowice).
 - **Rynek:** podaż ×1,35, komputer zostawia innym 30% podaży i sam bierze najwyżej 40% (`Z.wolneDla`). Mocarstwo sprzedaje za 80–110% ceny świata, mniejsze kraje kupują część wystawionego towaru, sprzedaż od ręki daje 48% (złoto 70%).
 - **Bonusy:** żetony mają 4 wyniki, wszystkie na plus, a niewydane zamieniają się na pieniądze; 1 krok gospodarki = 1 firma; słabsze działy i premie wzmocnione.
 - **Ustawy, ministrowie, generałowie:** 30 ustaw (naraz 5), 6 resortów po 6 zawodów, 14 specjalności generałów (naraz 5, na jednym froncie 3). Strateg, opiekun żołnierzy, szkoleniowiec i namiestnik działają też ze sztabu (`Z.zeSztabu`).
 - **Licznik czasu** (`js/okno-czasu.js`): `stan.czas = { a, t, r }` – cała partia i bieżąca tura; staje po 10 s bez ruchu i w ukrytej karcie.
 - **Ekspansja:** ceny o około 30% niższe; `kor.kasa` = stały dochód sektora, liczony tak, żeby placówka poziomu 2 zwróciła się po `ZASADY.ekspansja.zwrot` turach działania.
-- **Limity:** huty i rafinerie po 8 (każda następna droższa), kopalnie za granicą 8 (ubogie kraje 10), najwyżej 3 w jednym kraju.
+- **Limity:** huty, rafinerie i inne zakłady bez limitu (każdy następny droższy), kopalnie za granicą 8 (ubogie kraje 10), najwyżej 3 w jednym kraju.
 - **Front na 99:** gdy front stoi przez miasta, każda udana operacja na froncie zajmuje jedno (najsłabiej bronione), a po ostatnim ziemia pada od razu (`poOperacji` w `js/logika.js`); tak samo dla komputera. Nadwyżka ataku na jeden kierunek przechodzi na pozostałe.
 - **Kliknięcia:** odmowa w `Z.haki.cenaKontraktu` nie dodaje pustego opisu (wywracało okno kontraktów); przyciski nie dają się przeciągać, a kliknięcie nie ginie, gdy okno odświeży się w jego trakcie.
 - **Okna:** to samo okno po kliknięciu nie wraca na górę; port i stocznia wojenna stają same, bez wybierania miejsca.
@@ -36,17 +96,17 @@ Pomysły, decyzje i podział na 8 partii: `POMYSLY-ROZWOJ.md`. Gdy starsza sekcj
 - **Partia 6 – rywale i wydarzenia** (`js/rywale.js`, okno `js/okno-rywali.js`, klawisz L albo przyciski w „Dyplomacji”, liczby `ZASADY.rywale`): charaktery przywódców (`N.os`, `Z.OSOBOWOSCI`), pamięć krzywd (`stan.krz['ofiara>sprawca']`, od 50 odwieczny wróg, akcja `zgoda`), koalicja przeciw liderowi (`stan.koal`, `Z.koalicjaLidera`, akcja `koalicja`), wiadomości od rywali (`N.wiad`, `Z.WIADOMOSCI`), trudne decyzje (`N.dyl`, `Z.DYLEMATY`, akcja `decyzja`), wydarzenia z epoki (`Z.WYDARZENIA_EPOKI[scenariusz]`, z datą `rok`/`kw` albo losowe). `Z.sympatia` to poprawka do relacji przy ocenie propozycji przez komputer. Test pilnuje, żeby dwa pliki logiki nie definiowały tej samej funkcji `Z.*`.
 - **Partia 7 – oprawa** (dane: `js/kronika-partii.js`, dźwięki: `js/dzwieki.js`, ruch: `js/mapa-ruch.js`, okna: `js/okno-oprawy.js`): dźwięki i muzyka tworzone programowo (menu → „Dźwięk i ruch”, klawisz V), ruch na mapie na jednym płótnie `canvas.ruch-mapy` (statki, towar z kontraktów, pociągi, samoloty, fronty), gazeta świata (`Z.gazeta(stan, ja)`, klawisz B), 32 osiągnięcia (`Z.OSIAGNIECIA`, pamięć przeglądarki `gra-mocarstwa-osiagniecia`), film z partii (`stan.film` – tylko zmiany na mapie w każdej turze, `Z.filmStan(stan, r)`). `kronika-partii.js` musi być ostatnim plikiem zasad przed `ai.js`.
 - **Partia 8 – scenariusze** (dane: `narzedzia/dane-dawne.js`, `scenariusze/1936h.js`, wydarzenia, nazwy sprzętu i technologie z epoki: `js/epoki.js`): 1914 (22 mocarstwa), 1945 (22), 1962 (28) z równym startem oraz „Historyczny 1936” z prawdziwymi sojuszami, relacjami, siłami i wojną. Zwykły 1936 i 2026 bez zmian. Pola scenariusza: `epoka` ('1936' albo '2026' – z której epoki brać zasady), `dane` (tabele miast, złóż, eksportu z innego scenariusza), `drzewko`, `sprzet`, `atom` (poziom technologii wojska, od którego jest broń atomowa; brak = od razu), `ocieplenie`, `progi` (inne progi dróg do zwycięstwa), `historyczny` i `sily`. Wydarzenia z datami: `Z.WYDARZENIA_EPOKI[scenariusz]`, wpis w dzienniku ma pole `ep`. `epoki.js` wczytuje się po `rywale.js`, a przed `kronika-partii.js`. Nową mapę robi `node narzedzia/scenariusze-dawne.js [rok]`, potem `node narzedzia/ksztalty.js` i `node narzedzia/miasta.js`.
-- **Fabryki poza miastem i nowe symbole:** fabryki broni, huty, rafinerie i składy stoją tylko poza miastem, stocznia wojenna na wybrzeżu (niebieskie punkty na mapie); w starszych zapisach przenoszą się same. Każdy z 27 rodzajów sprzętu, rodzaje wojsk, generałowie, broń masowego rażenia, osłony, nasłuch, satelita i baza mają własny symbol (`js/symbole-gry.js`, przydział i kolory: `Z.ZNAKI`, w oknach `GM.znak(grupa, id, px)`). Bazy za granicą widać na mapie: złota – twoja, czerwona – wroga, szara – innego państwa.
+- **Fabryki poza miastem i nowe symbole:** fabryki broni, huty i rafinerie stoją tylko poza miastem, stocznia wojenna na wybrzeżu (niebieskie punkty na mapie); w starszych zapisach przenoszą się same. Każdy z 27 rodzajów sprzętu, rodzaje wojsk, generałowie, broń masowego rażenia, osłony, nasłuch, satelita i baza mają własny symbol (`js/symbole-gry.js`, przydział i kolory: `Z.ZNAKI`, w oknach `GM.znak(grupa, id, px)`). Bazy za granicą widać na mapie: złota – twoja, czerwona – wroga, szara – innego państwa.
 
 ## Ekspansja (23.12.2026)
 
 Lista pomysłów, partii i decyzji: `POMYSLY-EKSPANSJA.md`. Silnik: `js/ekspansja.js`, spis obszarów, akwenów i sektorów: `js/ekspansja-dane.js` (nowy sektor = jeden wiersz), okno (przycisk „Ekspansja”, klawisz X): `js/okno-ekspansji.js`, mapa (przycisk „Ekspansja” pod mapą): `js/mapa-ekspansja.js`.
 
 - **Partie 1–2 – podstawy, wyspy i akweny**: akcja `{ typ: 'ekspansja', co: 'wyprawa' | 'placowka' | 'desant' | 'zadaj' | 'ruch' | 'odkup', s: sektor }`, stan `stan.eks` i `N.eks` (opis na początku pliku). Korzyści zbiera prowadzący w sektorze (`Z.korzysciEkspansji(stan, n)`), akwen kontroluje mocarstwo z największą sumą poziomów baz (`Z.kontrolaAkwenu(stan, akwen)`). Kolejne części dopisują się do list `Z.EKS` (dostęp, ceny, moc, korzyści, tury, ocena komputera).
-- **Partie 3–4 – Arktyka i Grenlandia** (`js/ekspansja-polnoc.js`, zakładki: `js/okno-ekspansji-obszary.js`): wyprawy polarne w 1914 i 1936 (sektory `tylkoWyprawa`), lód (`Z.topnienie(stan)` z ocieplenia + lodołamacze `N.eks.lod`), Szlak Północny (`Z.szlakPolnocny(stan)`), wycieki ropy, stacje ostrzegania, Grenlandia jako osobny kraj (`scenariusze/grenlandia.js`, `Z.stanGrenlandii(stan)`). Stary zapis dostaje Grenlandię ze świeżej gry w `Z.dostosujZapis`.
-- **Partia 5 – oceany i traktaty** (`js/ekspansja-oceany.js`): łowiska z zasobem ryb (`Z.zasobLowiska`), platformy, wiatraki, kable (`przetnij`), kopalnie dna, sztuczne wyspy, patrol floty (`N.eks.pat`), piraci (`stan.eks.pir`), losowe incydenty. Traktaty: `Z.TRAKTATY` (co obejmują i kiedy trwają), łamanie po cichu: `N.eks.cicho`; tematy głosowań mogą mieć warunek `gdy(stan)`.
+- **Partie 3–4 – Arktyka i Grenlandia** (`js/ekspansja-polnoc.js`, zakładki: `js/okno-ekspansji-obszary.js`): wyprawy polarne w 1914 i 1936 (sektory `tylkoWyprawa`), lód (`Z.topnienie(stan)` z ocieplenia + lodołamacze `N.eks.lod`), Szlak Północny (`Z.szlakPolnocny(stan)`), wycieki ropy, Grenlandia jako osobny kraj (`scenariusze/grenlandia.js`, `Z.stanGrenlandii(stan)`). Stary zapis dostaje Grenlandię ze świeżej gry w `Z.dostosujZapis`.
+- **Partia 5 – oceany i traktaty** (`js/ekspansja-oceany.js`): łowiska z zasobem ryb (`Z.zasobLowiska`), platformy, kable (`przetnij`), kopalnie dna, sztuczne wyspy, patrol floty (`N.eks.pat`), piraci (`stan.eks.pir`), losowe incydenty. Traktaty: `Z.TRAKTATY` (co obejmują i kiedy trwają), łamanie po cichu: `N.eks.cicho`; tematy głosowań mogą mieć warunek `gdy(stan)`.
 - **Partia 6 – kosmos** (`js/ekspansja-kosmos.js`, tylko 1962 i 2026): etapy „Wielkiego programu” otwierają satelity, stacje i Księżyc (działa też przy wyłączonej drodze). Satelity: `stan.eks.orb`, śmieci: `stan.eks.smi`, akcje `satelita`, `zestrzel`, `stacja` (dołączenie do cudzej), nagrody dla pierwszych: `stan.eks.pier`.
-- **Partia 7 – Antarktyda** (`js/ekspansja-antarktyda.js`, tylko 1962 i 2026): stacje badawcze w 8 sektorach, traktat z siłą 0–100 (`stan.eks.ant`, akcja `traktat`, `r: 'wzmocnij' | 'podwaz'`), surowce `korSur` po upadku traktatu albo po cichu. Kształt lądu na mapie: `scenariusze/antarktyda.js`, tworzy go `narzedzia/antarktyda.js`.
+- **Partia 7 – Antarktyda** (`js/ekspansja-antarktyda.js`, tylko 1962 i 2026): stacje badawcze w 4 miejscach, traktat z siłą 0–100 (`stan.eks.ant`, akcja `traktat`, `r: 'wzmocnij' | 'podwaz'`), surowce `korSur` po upadku traktatu albo po cichu. Kształt lądu na mapie: `scenariusze/antarktyda.js`, tworzy go `narzedzia/antarktyda.js`.
 - **Partia 8 – tamy, pustynie, cyberprzestrzeń, „Odkrywca”** (`js/ekspansja-lad.js`): tamy na wielkich rzekach od 1945, elektrownie słoneczne i sieci tylko w 2026. Pole `kraj` sektora = gospodarz (potrzebne wpływy), `dol` = kraje w dole rzeki, `siec` = region świata. Akcje `woda` (umowa o wodzie) i `cyberatak`. Droga `Z.DROGI.odkrywca`: `Z.obecnyWObszarze`, `Z.pierwszyWObszarze`, progi w `ZASADY.ekspansja.odkrywca` (`od` = pierwsza tura, od której się liczy; `min` = siła na pierwsze miejsce według epoki).
 - **Strojenie**: `Z.SILA_EKSPANSJI` w `js/ekspansja-dane.js` podnosi albo obniża korzyści ze wszystkich sektorów naraz.
 
@@ -77,7 +137,9 @@ Plan i decyzje: `POMYSLY-ZWYCIESTWA.md`. Testy: części od „5m” w `narzedzi
 ## Zasady w skrócie (wersja 18 – etapy 1–4: miasta, atom i nauka, wywiad i dyplomacja, sojusze w wojnie; zapis gry v18)
 ### Nowe w wersji 18 – surowce dla każdego, złoto, ręce do pracy i żetony od nowa (22.12.2026, druga paczka)
 
-- **Żetony przed grą** (`ZASADY.karty`/`zetony`): gra losuje zestaw 5 bonusów ze wspólnej puli (działy i premie razem), gracz rozdziela na nie 100 żetonów; szanse rosną płynnie ze stawką (`Z.szanseZetonow`, progi 0/20/40/60/100). Inny zestaw kosztuje 20 żetonów. Akcje: `zestawZetonow`, `obstaw`.
+- **Pakiety przed grą** (`Z.PAKIETY`, `ZASADY.zetony`): gracz wybiera jeden z 8 pakietów po 5 stałych bonusów; wysokość każdego losuje się tak, jakby leżało na nim 20 żetonów (`Z.szanseZetonow`). Akcja: `wybierzPakiet { id }`.
+- **Kopalnia na start** (`kopalnieStartowe`): największe złoże z czterech głównych (`Z.GLOWNE_ZLOZA`) (od 28.12 zawsze u siebie, patrz wyżej).
+- **Eksport mniejszych krajów** (`ZASADY.kontrakty.rozwoj`, `Z.rozwojEksportu`): 0 w 1. turze, pełny od tury 12.
 - **Karty „same plusy”** też mają dodatki: 0 (35%), 1 (45%), 2 (20%). Doszło 5 słabszych wersji bonusów specjalnych jako dodatki.
 - **Kraj bez złóż** (`ZASADY.zloza.wyrownanie`, `recykling`): +1 kontrakt za każde 2 ubogie złoża z czterech (węgiel, gaz, ropa, żelazo), zakład recyklingu (co turę ruda, węgiel, gaz, ropa i trochę metali rzadkich).
 - **Kopalnie za granicą** (`ZASADY.zloza.zagranica`, `stan.kopZag`): tylko w krajach spoza mocarstw; limit 3 (5 przy ubogich złożach), 2 w jednym kraju; wojna z krajem zabiera kopalnię, po podboju przejmuje ją zdobywca. Akcje: `kopalniaZag`, `sprzedajKopalnieZag`.
@@ -90,7 +152,7 @@ Plan i decyzje: `POMYSLY-ZWYCIESTWA.md`. Testy: części od „5m” w `narzedzi
 ### Nowe w wersji 18 – ludność, fuzje firm i prostszy Sklep (22.12.2026)
 Gdy starsza sekcja mówi co innego, obowiązuje ta. Liczby: `ZASADY.miasta`, `ZASADY.fuzja` i `Z.POLITYKI` w `js/logika.js`. Testy: część „4d-2”.
 - **Limit ludności miasta** na poziomach 1–9: 250 / 400 / 550 / 750 / 950 tys. / 1,2 / 1,45 / 1,75 / 2,1 mln. Start: stolica 700 tys., inne miasta 480 tys. (równo dla wszystkich).
-- **Rozbudowa miasta:** 120 / 240 / 420 / 660 / 960 mln / 1,35 / 1,8 / 2,4 mld $ (poziomy 2–9). Nowe miasto: 300 mln $.
+- **Rozbudowa miasta:** 70 / 140 / 250 / 400 / 580 / 810 mln / 1,08 / 1,44 mld $ (poziomy 2–9, od 1.01 o 40% taniej). Nowe miasto: 300 mln $.
 - **Premie z poziomów:** PKB budynków w mieście 0 / 2 / 4 / 6 / 9 / 12 / 15 / 18 / 22%, a do tego: poziom 5 – dzielnica uniwersytecka (+500 naukowców na turę), 6 – metro (przyrost i poparcie), 7 – centrum logistyczne (+1 kontrakt), 8 – lotnisko (+1 umowa), 9 – metropolia (podatki +3%).
 - **Po co ludzie:** praca w budynkach, zakupy (każde 100 tys. mieszkańców = +0,4 mld $ PKB), rekruci. Bezrobocie powyżej 45% obniża poparcie, a pełne miasto przestaje rosnąć.
 - **Budynki:** osiedle mieszkaniowe (+80 tys. miejsc, najwyżej 2 w mieście) i centrum automatyzacji (miasto od poziomu 5, budynki potrzebują mniej ludzi).
@@ -154,7 +216,7 @@ Starsze zapisy (v16/v17) się nie wczytują. Wszystkie liczby są w `ZASADY.mias
 - **Miasta z prawdziwymi nazwami**, równy start: mocarstwo ma 3 miasta (stolica – poziom 4, 1,6 mln mieszkańców; dwa – poziom 3, 0,8 mln), inne państwa 2 (1936 tak samo). Listę miast (nazwa, położenie, czy nad morzem) edytujesz w `narzedzia/miasta-dane.js`, a potem uruchamiasz `node narzedzia/miasta.js` – powstaje `scenariusze/miasta.js` (miasta i wybrzeża terytoriów).
 - **Poziomy miast 1–9** (od 20.12.2026): ludność do 0,2 / 0,5 / 1 / 2 / 3,5 / 5,5 / 8 / 11 / 15 mln, budynków w mieście 6 / 7 / 8 / 9 / 10 / 11 / 12 / 13 / 15; rozbudowa (od razu, raz na turę) 200 mln – 4 mld $ i ruda żelaza. **Nowe miasto:** 400 mln $ + 6 tys. t rudy, 3 tury, najwyżej 5 miast, co najmniej 1° od innych (Sklep → Buduj → „Wskaż miejsce na mapie”).
 - **Ludność i pracownicy:** ludność rośnie o 1,2% na turę (0,5–2%; szpital +0,3%), tylko do granicy poziomu. Budynki zatrudniają mieszkańców (firma 100 tys., fabryka 80 tys., kopalnia 50 tys. …) – bez ludzi ostatnie budynki stoją. Rekruci z koszar i polegli żołnierze ubywają z ludności.
-- **Gdzie stoi budynek** (`Z.GDZIE`): w mieście – firmy, warsztaty, szpitale i uczelnie (po jednym w mieście), centra, akademie, magazyny, osiedla, recykling, port (tylko nad morzem); poza miastem (do 3° od swojego miasta) – kopalnie i szyby, farmy, wiatraki, panele, elektrownie atomowe, a od 23.12.2026 także fabryki broni, huty, rafinerie i składy (na mapie mają tylko symbol, bez grafik); stocznia wojenna na wybrzeżu (`Z.miejscaNadMorzem`, pole `brzeg`); do wyboru tylko elektrownia; koszary to obozy. Starsze zapisy: `wyniesZMiast` przenosi te budynki za miasto. Budynek w mieście staje sam; poza miastem wskazujesz miejsce (albo „Wybierz miejsce sam”). Na mapie budynki z miasta pokazuje kropka miasta – szczegóły w **widoku miasta** (kliknij miasto → „Widok miasta”, na cały ekran): cała grafika miasta jego poziomu (1–9) z placami w żółtych narożnikach, na placach grafiki budynków – w każdym państwie miasta na zmianę nocą i za dnia (1. noc, 2. dzień…); budynek bez własnej grafiki pokazuje swój symbol. Kliknięcie budynku otwiera kartę budynku (poziom, stan, pracownicy, miejsce, wartość, efekt teraz i po rozbudowie, rozbudowa / odbudowa / sprzedaż), „📋 Miasto” – panel z podsumowaniem miasta, kliknięcie wolnego placu – budowę; budynki spoza miasta w pasku pod grafiką. Oryginały grafik leżą w folderze `miasto cale` obok gry (`mapy/<dzien|noc>/01–09.png`, `budynki/<dzien|noc>/<nazwa>.png`); `node narzedzia/grafiki-miast.js` robi z nich lżejsze kopie WebP w `grafika/miasta/` i plik `js/grafiki-miast.js` z położeniem placów (szuka żółtych narożników i sprawdza, czy liczba placów zgadza się z miejscami poziomu). Miasta nad morzem od poziomu 4 mają mapy portowe (`miasto cale/portowe miasta/mapy/…`): największy plac nad wodą to plac portu; grafika portu (`portowe miasta/budynki/Port_<dzien|noc>.png`) jest dzielona przez narzędzie na ląd (stoi na placu portu) i statek bez tła (pływa w pasie wody pod molem – narzędzie odczytuje go z mapy). Nowe grafiki – dołóż do folderu i uruchom narzędzie ponownie.
+- **Gdzie stoi budynek** (`Z.GDZIE`): w mieście – firmy, warsztaty, szpitale i uczelnie (po jednym w mieście), centra, akademie, magazyny, osiedla, recykling, port (tylko nad morzem); poza miastem (do 3° od swojego miasta) – kopalnie i szyby, farmy, wiatraki, panele, elektrownie atomowe, a od 23.12.2026 także fabryki broni, huty i rafinerie (na mapie mają tylko symbol, bez grafik); stocznia wojenna na wybrzeżu (`Z.miejscaNadMorzem`, pole `brzeg`); do wyboru tylko elektrownia; koszary to obozy. Starsze zapisy: `wyniesZMiast` przenosi te budynki za miasto. Budynek w mieście staje sam; poza miastem wskazujesz miejsce (albo „Wybierz miejsce sam”). Na mapie budynki z miasta pokazuje kropka miasta – szczegóły w **widoku miasta** (kliknij miasto → „Widok miasta”, na cały ekran): cała grafika miasta jego poziomu (1–9) z placami w żółtych narożnikach, na placach grafiki budynków – w każdym państwie miasta na zmianę nocą i za dnia (1. noc, 2. dzień…); budynek bez własnej grafiki pokazuje swój symbol. Kliknięcie budynku otwiera kartę budynku (poziom, stan, pracownicy, miejsce, wartość, efekt teraz i po rozbudowie, rozbudowa / odbudowa / sprzedaż), „📋 Miasto” – panel z podsumowaniem miasta, kliknięcie wolnego placu – budowę; budynki spoza miasta w pasku pod grafiką. Oryginały grafik leżą w folderze `miasto cale` obok gry (`mapy/<dzien|noc>/01–09.png`, `budynki/<dzien|noc>/<nazwa>.png`); `node narzedzia/grafiki-miast.js` robi z nich lżejsze kopie WebP w `grafika/miasta/` i plik `js/grafiki-miast.js` z położeniem placów (szuka żółtych narożników i sprawdza, czy liczba placów zgadza się z miejscami poziomu). Miasta nad morzem od poziomu 4 mają mapy portowe (`miasto cale/portowe miasta/mapy/…`): największy plac nad wodą to plac portu; grafika portu (`portowe miasta/budynki/Port_<dzien|noc>.png`) jest dzielona przez narzędzie na ląd (stoi na placu portu) i statek bez tła (pływa w pasie wody pod molem – narzędzie odczytuje go z mapy). Nowe grafiki – dołóż do folderu i uruchom narzędzie ponownie.
 - **Kolej** (jedna sieć, poziom 1 na start, rozbudowa jak budynek): mobilizacja ×1,15 / 1,25 / 1,3 / 1,4 (bez kolei nie ma mobilizacji – przycisk jest teraz w Sklep → Zbrojenia → Koszary), PKB z budynków +1 / 2 / 3 / 5%, szansa na podwójną dostawę od sąsiada 4 / 8 / 12 / 18%. **Port** (najwyżej 3, w mieście nad morzem od poziomu 4 – nowy port, ten ze startu zostaje; każde państwo nad morzem ma 1 na start): szansa na podwójną dostawę morską 5 / 10 / 15 / 20% (relacje z dostawcą +3); bez portu nie ma stoczni ani okrętów.
 - **Oblężenia:** terytorium pada dopiero, gdy padną wszystkie jego miasta (front zatrzymuje się na ±99). Miasto za linią frontu jest okrążone: dostaje część zapasów paliwa kraju (według magazynów) i zużywa 0,5 tys. t na 1 mln mieszkańców na turę; bez zapasów traci 5% ludności i 20% obrony co turę, a po utracie 30% kapituluje. **Szturm** (okno wojny albo kliknięcie miasta): 1 mld $, co najmniej 30 tys. piechoty i 6 haubic; szansa = siła ÷ (siła + obrona × umocnienia); porażka – 20 tys. poległych. **Umocnienia miasta** 1–5 (+20% obrony każde, 60–450 mln $). Zdobyte miasto wraca do właściciela, gdy front się cofnie albo nastanie pokój.
 
@@ -234,7 +296,7 @@ Starsze zapisy (v16/v17) się nie wczytują. Wszystkie liczby są w `ZASADY.mias
 - **Surowce:** masowe liczone w tonach (1 jednostka = 1000 t), cenne w kilogramach (1 jednostka = 10 kg). Źródła: kontrakty, własne kopalnie, czarny rynek, pomoc i negocjacje.
 - **Sklep:** działów się nie kupuje (nie ma już kroków rozwoju ani tanich programów). Operacje tajne ponad limit są droższe o 50% każda. W oknie wojny i wojska przy działaniu bez potrzebnego sprzętu jest przycisk 🛒 **Zamów** (małe okno zamówienia: własna fabryka albo import). Gdzie wybiera się państwo z listy, jest też pole wyszukiwania.
 - **Bank złota:** złoto odłożone w banku drożeje o 10% co turę i podnosi podatki (rezerwa złota); premia liczy się tylko przy sprzedaży z banku.
-- **Małe budynki** (6 typów, gotowe w 1 turę, bez odkupu; liczby niżej to pełna wartość, nowy budynek daje 60%): mała kopalnia (połowa wydobycia dużej, do 4 sztuk), warsztat (+2 mld $ PKB, do 6), skład surowców (+5 000 t pojemności); uczelnia techniczna, szpital – po jednym. Duże centra szkoleń: akademia wywiadu, szkoła kontrwywiadu, centrum badawcze – do 2 każdego. Mały budynek to ćwierć punktu potęgi. Lista: `Z.BUDYNKI` (wpisy z `maly: true`).
+- **Małe budynki** (5 typów, gotowe w 1 turę, bez odkupu; liczby niżej to pełna wartość, nowy budynek daje 60%): mała kopalnia (połowa wydobycia dużej, do 4 sztuk), warsztat (+2 mld $ PKB, do 6); uczelnia techniczna, szpital – po jednym. Duże centra szkoleń: akademia wywiadu, szkoła kontrwywiadu, centrum badawcze – do 2 każdego. Mały budynek to ćwierć punktu potęgi. Lista: `Z.BUDYNKI` (wpisy z `maly: true`).
 - **Wydobycie:** duża kopalnia daje co turę 4 000 t węgla albo 3 000 t ropy, gazu lub rudy, albo 15 kg uranu, kobaltu lub metali rzadkich (złoto: 10 kg); mała – połowę tego.
 - **Dobre relacje:** każde państwo z relacjami +40 lub lepszymi daje +2% podatków (liczy się najwyżej 6) i nie nęka operacjami wojskowymi; umowa handlowa przy relacjach +60 jest warta półtorej. Liczby: `ZASADY.przyjazn`.
 - **Sojusz z warunkami:** przycisk „Sojusz” otwiera negocjacje – do sojuszu można dołożyć zapłatę (pieniądze, surowce, przywileje handlowe, czyli stały dochód z podatków) albo zażądać jej od drugiej strony. Komputer przy słabych relacjach chce ok. 25 mln $ za każdy brakujący punkt relacji.
@@ -267,10 +329,9 @@ Scenariusze 1914, 1936, 1945, 1962 i 2026 dają mapę i epokę. Każde państwo 
 ### Gra na jednym kontynencie (24.12.2026)
 W oknie „Wybierz scenariusz” u góry wybiera się cały świat albo kontynent: Europa, Afryka, Ameryki, Azja i Australia (każdy z lat 1914, 1936, 1945, 1962, 2026). Można grać dowolnym państwem kontynentu, także kolonią (jest tu osobnym krajem). Gra 8–12 państw z równymi siłami; różnią się złożami, położeniem i jednym małym bonusem. Reszta kontynentu jest neutralna, a świat poza nim to tylko rynek światowy (Kontrakty → Rynek światowy). Progi zwycięstwa liczą się z kontynentu. Kod: `js/kontynent.js`, miasta małych krajów: `scenariusze/kontynenty.js`.
 
-### Wyzwania i kampanie (24.12.2026)
+### Wyzwania i kampanie (kampanie przebudowane 27.12.2026)
 - **Wyzwania** – 8 zadań z historii (Wyścig zbrojeń, Kto pierwszy na Księżycu, Trzynaście dni, Wrzesień, Mały wśród wielkich, Imperium na krawędzi, Cud gospodarczy, Żelazna kurtyna): państwo, cel, limit tur i medal.
-- **Kampanie państwem** – 4 wymyślone historie po 6 rozdziałów: Państwo z niczego, Wielka ciemność, Czerwony zegar, Korona i popiół.
-- **Kampanie organizacją** – 9 historii po 6 rozdziałów na osobnym ekranie: firma, kartel, koncern medialny, prywatna armia, bank, tajna służba, rewolucja, handlarz bronią, pogromca karteli.
+- **Kampanie** – 13 osobnych gier po 8 rozdziałów, każda innego gatunku, z własną planszą i ekranem: budowa miasta (Państwo z niczego), dyspozytor sieci (Wielka ciemność), śledztwo (Czerwony zegar), intrygi dworskie (Korona i popiół), produkt i fabryka (Międzynarodowa firma), trasy przemytu (Kartel), składanie gazety (Koncern medialny), kredyty i bilans (Prywatny bank), infiltracja i szyfry (Tajna służba), bitwy na heksach (Prywatna armia), konspiracja–ulica–parlament (Rewolucja), targowanie i ładownia (Handlarz bronią), obserwacja i proces (Pogromca karteli). Opis i wymagania: `js/kampanie/OPIS.md`.
 - Poziomy: Łatwy, Średni, Trudny, Legenda (jedna porażka kończy kampanię). Pomysły i decyzje: `POMYSLY-WYZWANIA.md`.
 
 ## Pliki
@@ -302,16 +363,31 @@ W oknie „Wybierz scenariusz” u góry wybiera się cały świat albo kontynen
 | `js/ekspansja-lad.js` | tamy, elektrownie na pustyniach, cyberprzestrzeń, droga „Odkrywca” |
 | `js/materialy.js`, `js/okno-materialow.js` | **aluminium, elektronika, chemikalia, cement i surowce specjalne z regionów świata: zastosowania, amunicja, handel** |
 | `js/nauka.js`, `js/naukowcy.js`, `js/okno-nauki.js` | badania i drzewko (8 ścieżek), przydział i doświadczenie naukowców, uczeni, patenty |
+| `js/budynki.js`, `js/okno-budynkow.js` | zatrzymywanie zakładów (`o.wyl`), kierunki liceów i specjalizacje uczelni (`o.kier`, `ZASADY.szkoly`) |
+| `js/atom.js`, `js/okno-atomu.js` | elektrownia atomowa: reaktory, tryby pracy, ciepło, odpady, budowa za granicą |
+| `js/kolej.js`, `js/okno-kolei.js` | linie kolejowe i stacje w miastach |
+| `js/igrzyska.js`, `js/okno-igrzysk.js` | igrzyska: zgłoszenia, przygotowania, medale, skutki |
+| `js/zadania-swiata.js` | zadania z ekspansji, nauki, cyberprzestrzeni, atomu, kolei i igrzysk |
+| `js/wydarzenia-dobre.js` | pozytywne wydarzenia: światowe i regionowe |
+| `js/ekspansja-pola.js`, `js/okno-ekspansji-pola.js` | budynki na polach, bazy wojskowe, radary |
+| `js/ekspansja-koalicje.js`, `js/okno-ekspansji-koalicje.js` | władza nad obszarem, koalicje, opłaty |
+| `js/umiejetnosci.js` | zdolności państw związane z regionami (Meksyk, Iran, Pakistan, RPA) |
 | `js/zloto.js`, `js/okno-zlota.js` | złoto na czas kryzysu, waluta na złocie |
 | `js/cyber.js`, `js/ekspansja-swiat.js`, `js/okno-ekspansji-swiat.js` | wojna w sieci; dżungle, góry, korytarze, kanały i materiały na placówki |
 | `js/ekspansja-wielka.js`, `js/okno-ekspansji-wielka.js` | wielkie projekty, panowanie, osady, broń na orbicie, protektoraty |
+| `js/tempo.js`, `js/okno-tempa.js` | lista budowy, powtórka zakupów, stały zapas, kierunek państwa, podgląd zbrojeń |
+| `js/podboj.js` | etapy wojny z mocarstwem, mobilizacja, kapitulacja, koszt imperium, bunty |
+| `js/zbrojenia-swiat.js` | jak komputer zbroi się i odpowiada na zbrojenia innych |
+| `js/ekspansja-strategia.js` | terminy otwarcia obszarów, przyczółek, łańcuch placówek, broń z surowców specjalnych |
 | `js/sztab.js`, `js/rownowaga.js`, `js/okno-sztabu.js` | przygotowanie i wspólny atak, plany i cele wojny; koalicja przeciw agresorowi, załogi, traktaty; zakładki „Sztab” i „Traktaty” |
 | `js/ekspansja-polnoc.js`, `scenariusze/grenlandia.js` | wyprawy polarne, Arktyka, Grenlandia jako osobny kraj |
 | `js/satelity.js`, `js/okno-satelity.js` | rozkazy dla satelity i wybór po wygranej wojnie |
 | `js/okno-czasu.js` | licznik czasu gry |
 | `scenariusze/wyzwania.js`, `js/misje.js`, `js/wyzwania.js` | wyzwania: scenariusze, wspólna podstawa (cele, sceny, medale) i 8 zadań |
-| `scenariusze/kampanie.js`, `js/kampanie*.js`, `js/okno-kampanii.js` | kampanie państwem i okno wyboru |
-| `js/organizacja.js`, `js/org-*.js`, `js/okno-organizacji.js`, `scenariusze/organizacje.js` | kampanie organizacją: wspólne zasady, dziewięć historii, ekran i mapy regionów |
+| `js/kampanie/rdzen.js`, `spis.js`, `ekran.js`, `ekran.css` | kampanie: wspólny szkielet (losowanie, rozdziały, medale), lista, okna i zapis |
+| `js/kampanie/<id>.js`, `<id>-ekran.js`, `<id>.css` | jedna kampania: zasady, ekran, wygląd; wczytują się dopiero przy wejściu |
+| `js/okno-kampanii.js` | wejście do kampanii z menu gry |
+| `narzedzia/testy-kampanii.js`, `narzedzia/podglad-kampanii.js` | testy z botem i trudność; zrzuty ekranu z prawdziwej przeglądarki |
 | `js/kontynent.js`, `scenariusze/kontynenty.js` | gra na jednym kontynencie |
 | `js/ai-rozwoj.js` | plan inwestycji i zbrojeń komputera – liczby według poziomu trudności |
 | `js/okno-ekspansji.js`, `js/okno-ekspansji-obszary.js`, `js/mapa-ekspansja.js` | okno „Ekspansja” i sektory na mapie |

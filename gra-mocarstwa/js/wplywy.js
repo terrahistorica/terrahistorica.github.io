@@ -273,9 +273,9 @@
     if (stan.wp && stan.wp.k[k] && stan.wp.k[k].kul) delete stan.wp.k[k].kul[p];
     if (!mocA) return;   // to mniejszy kraj zaczął
     const Rw = R.wojna, A = stan.narody[a], S = Z.strefaKraju(stan, k), sas = maleSasiednie(stan, k);
-    for (const x of sas) { if (Z.wplyw(stan, x, a)) zmien(stan, x, a, -Rw.sasiedzi); Z.zmienRelacje(stan, a, x, -Rw.relacje); }
+    for (const x of sas) { if (Z.wplyw(stan, x, a)) zmien(stan, x, a, -Rw.sasiedzi); Z.urazPodboju(stan, a, x, Rw.relacje, k); }
     W.dodajUlamek(A, 'stabilnosc', -Rw.poparcie);
-    if (S && S !== a) { Z.zmienRelacje(stan, a, S, -Rw.strefa); stan.narody[S].casus[a] = stan.runda + Z.ZASADY.koncesje.casus; }
+    if (S && S !== a && !Z.wSojuszu(stan, a, S)) { Z.zmienRelacje(stan, a, S, -Rw.strefa); stan.narody[S].casus[a] = stan.runda + Z.ZASADY.koncesje.casus; }
     wpis(stan, `🌐 Napaść na: ${stan.narody[k].nazwa}. ${A.nazwa} traci wpływy w tym kraju${sas.length ? ' i u jego sąsiadów' : ''}.`, 'wojna', [a, k].concat(S ? [S] : []));
   });
   Z.haki.upadek.push((stan, n) => {

@@ -9,8 +9,8 @@
   const zak = WO.zakladkiKraju = [];
   let teraz = 'przeglad';
   const skutki = mod => M.opisSkutkow(mod).map(x => `<span class="${x.dobry ? 'dobry' : 'zly'}">${esc(x.t)}</span>`).join('');
-  const nastroje = gr => Object.entries(gr || {}).filter(([, v]) => v).map(([g, v]) => `<span class="${v > 0 ? 'dobry' : 'zly'}" title="${esc(M.GRUPY[g].nazwa)}">${M.GRUPY[g].ikona} ${v > 0 ? '+' : '−'}${Math.abs(v)}</span>`).join('');
-  const zmiany = x => `<span class="kr-skutki">${skutki(x.mod)}${nastroje(x.gr)}</span>`;
+  const nastroje = (gr, zNazwa) => Object.entries(gr || {}).filter(([, v]) => v).map(([g, v]) => `<span class="${v > 0 ? 'dobry' : 'zly'}" title="${esc(M.GRUPY[g].nazwa)}">${M.GRUPY[g].ikona} ${zNazwa ? M.GRUPY[g].nazwa.toLowerCase() + ' ' : ''}${v > 0 ? '+' : '−'}${Math.abs(v)}</span>`).join('');
+  const zmiany = (x, zNazwa) => `<span class="kr-skutki">${skutki(x.mod)}${nastroje(x.gr, zNazwa)}</span>`;
   WO.skutkiKraju = skutki;
   const partia = p => `<i class="kr-partia" style="background:${M.PARTIE[p].kolor}"></i>${esc(M.PARTIE[p].nazwa)}`;
   const przycisk = (a, tresc, blad, klasa = '') => `<button class="maly ${klasa}" data-wp='${json(Object.assign({ typ: 'kraj' }, a))}' ${blad ? 'disabled' : ''} title="${esc(blad || '')}">${tresc}</button>`;
@@ -28,7 +28,7 @@
     return `<div class="wp-cechy"><span>${M.USTROJE[kr.u].ikona} <b>${esc(M.USTROJE[kr.u].nazwa)}</b></span>
         ${kr.wyb ? `<span>Rządzi: <b>${partia(kr.rz ? kr.rz.p : 'kons')}</b></span><span>🗳️ Wybory za <b>${t(kr.wyb - s.runda)}</b></span>` : `<span class="${r > 0 ? 'czerwony' : ''}">💥 Ryzyko przewrotu <b>${Math.round(r * 100)}%</b> na turę</span>`}
         <span>Poparcie <b>${pr(Math.round(M.poparcieProc(N) * 10) / 10)}</b> → <b class="${cel >= M.poparcieProc(N) ? 'zielony' : 'czerwony'}">${pr(Math.round(cel * 10) / 10)}</b></span>
-        ${N.wyk ? `<span title="Rośnie dzięki liceom">🎓 Wykształcenie: PKB <b class="zielony">+${M.liczba(N.wyk * 100, 1)}%</b></span>` : ''}</div>
+        ${N.wyk ? `<span>🎓 Wykształcenie: PKB <b class="zielony">+${M.liczba(N.wyk * 100, 1)}%</b></span>` : ''}</div>
       ${zad}
       <h3 class="sekcja">Grupy społeczne</h3><div class="kr-grupy">${Object.keys(M.GRUPY).map(grupa).join('')}</div>
       <h3 class="sekcja">Skąd biorą się zmiany</h3><div class="kr-skladniki">${M.skladnikiKraju(s, ja).filter(x => Object.keys(x.mod).length).map(x => `<div><span>${esc(x.co)}</span><span class="kr-skutki">${skutki(x.mod)}</span></div>`).join('') || '<span class="wyciszony">Brak.</span>'}
@@ -42,15 +42,17 @@
       return `<div class="kr-karta ${dz ? 'dziala' : ''} ${b && !dz ? 'slaba' : ''}"><b>${U.ikona} ${esc(U.nazwa)}${zada.has(id) ? ' <span class="znacznik wojna">żądanie</span>' : ''}</b>${zmiany(U)}
         ${(U.nie || []).length ? `<small class="wyciszony">Wyklucza się z: ${U.nie.map(x => esc(M.USTAWY[x].nazwa)).join(', ')}</small>` : ''}
         ${dz ? przycisk({ co: 'uchyl', id }, `Uchyl <small>${kasa(M.cenaUstawy(s, ja, true))}</small>`, b) : przycisk({ co: 'ustawa', id }, `Uchwal <small>${kasa(M.cenaUstawy(s, ja))}</small>`, b, 'glowny')}${b ? `<small class="wp-powod">${esc(b)}</small>` : ''}</div>`; };
-    const moje = kr.ust.map(u => u.id), reszta = Object.keys(M.USTAWY).filter(id => !moje.includes(id)).sort((a, b) => zada.has(b) - zada.has(a));
-    return `<h3 class="sekcja">Działające ${moje.length} z ${K.ustawy.max} <small class="wyciszony">w tej turze zmian: ${K.ustawy.naTure - M.zostaloUstaw(s, ja)} z ${K.ustawy.naTure}</small></h3><div class="kr-karty">${moje.map(karta).join('')}${Array.from({ length: K.ustawy.max - moje.length }, () => '<div class="kr-karta pusta">Wolne miejsce</div>').join('')}</div>
-      <h3 class="sekcja">Do uchwalenia</h3><div class="kr-karty">${reszta.map(karta).join('')}</div>`;
+    const moje = kr.ust.map(u => u.id), waga = id => (zada.has(id) ? 0 : (M.USTAWY[id].ustroj && !M.USTAWY[id].ustroj.includes(kr.u)) ? 3 : (M.USTAWY[id].nie || []).some(x => moje.includes(x)) ? 2 : 1), poKolei = l => l.map(id => [waga(id), id]).sort((a, b) => a[0] - b[0]).map(x => x[1]);   // najpierw żądane, na końcu te, których teraz nie można mieć
+    return `<h3 class="sekcja">Działające ${moje.length} z ${M.limitUstaw(s, ja)} <small class="wyciszony">w tej turze zmian: ${M.limitZmianUstaw(s, ja) - M.zostaloUstaw(s, ja)} z ${M.limitZmianUstaw(s, ja)}</small></h3><div class="kr-karty">${moje.map(karta).join('')}${Array.from({ length: K.ustawy.max - moje.length }, () => '<div class="kr-karta pusta">Wolne miejsce</div>').join('')}</div>
+      ${M.GRUPY_USTAW.map(([nazwa, l]) => { const w = poKolei(l.filter(id => !moje.includes(id))); return w.length ? `<h3 class="sekcja">${nazwa}</h3><div class="kr-karty">${w.map(karta).join('')}</div>` : ''; }).join('')}`;
   } });
 
   // ---- Ministrowie ----
   zak.push({ id: 'ministrowie', nazwa: 'Ministrowie', html: () => {
     const s = UI.stan, ja = UI.ja, N = narod(ja), kr = N.kr;
-    return Object.entries(M.RESORTY).map(([r, R]) => { const m = kr.min[r];
+    const zestawy = `<h3 class="sekcja">🎁 Gotowe zestawy</h3><div class="kr-karty">${Object.entries(M.PAKIETY_MINISTROW).map(([id, X]) => { const P = M.pakietMinistrow(s, ja, id), gotowy = !P.nowi.length;
+      return `<div class="kr-karta ${gotowy ? 'dziala' : ''}"><b>${X.ikona} ${esc(X.nazwa)}</b>${zmiany(P, true)}${przycisk({ co: 'pakietMin', id }, gotowy ? 'Ten rząd już pracuje' : `Powołaj ${P.nowi.length} z 6 <small>${kasa(P.cena)}</small>`, gotowy ? 'Ten rząd już pracuje' : N.skarb < P.cena ? 'Za mało pieniędzy' : '', 'glowny')}</div>`; }).join('')}</div>`;
+    return zestawy + Object.entries(M.RESORTY).map(([r, R]) => { const m = kr.min[r];
       return `<h3 class="sekcja">${R.ikona} ${esc(R.nazwa)}</h3><div class="kr-karty">
         <div class="kr-karta ${m ? 'dziala' : 'pusta'}">${m ? `<b>${esc(M.nazwaMinistra(r, m))}</b>${zmiany({ mod: M.skutkiMinistra(r, m), gr: R.zawody[m.z].gr })}${przycisk({ co: 'dymisja', r }, 'Odwołaj')}` : 'Wolne stanowisko'}</div>
         ${(kr.kand[r] || []).map((k, i) => { const c = M.cenaMinistra(s, ja, r, k); return `<div class="kr-karta"><b>${esc(M.nazwaMinistra(r, k))}</b>${zmiany({ mod: M.skutkiMinistra(r, k), gr: R.zawody[k.z].gr })}${przycisk({ co: 'minister', r, i }, `Powołaj <small>${kasa(c)}</small>`, N.skarb < c ? 'Za mało pieniędzy' : '', 'glowny')}</div>`; }).join('')}</div>`; }).join('')
@@ -85,10 +87,11 @@
     if (z) teraz = z;
     if (!narod(UI.ja).kr) return;
     const widoczne = zak.filter(x => !(x.ukryta && x.ukryta())), Zk = widoczne.find(x => x.id === teraz) || widoczne[0];
-    const o = okno(`<h2>${ikona('kraj')} Kraj ${temat({ ustawy: 'ustawy', ministrowie: 'ustawy', budzet: 'budzet', wybory: 'wyboryKraj' }[Zk.id] || 'kraj')}</h2>
-      <div class="zakladki wp-zakladki">${widoczne.map(x => { const l = x.licznik ? x.licznik() : 0; return `<button data-krzak="${x.id}" class="${x === Zk ? 'aktywna' : ''}">${x.nazwa}${l ? ` <b class="wp-ile">${l}</b>` : ''}</button>`; }).join('')}</div>
+    const o = okno(`<h2>${ikona('kraj')} Kraj ${temat({ ustawy: 'ustawy', ministrowie: 'ustawy', budzet: 'budzet', wybory: 'wyboryKraj', policja: 'tajnaPolicja' }[Zk.id] || 'kraj')}</h2>
+      <div class="zakladki wp-zakladki">${widoczne.map(x => { const l = x.licznik ? x.licznik() : 0; return `<button data-krzak="${x.id}" class="${x === Zk ? 'aktywna' : ''}">${x.nazwa}${l ? ` <b class="wp-ile">${l}</b>` : ''}</button>`; }).join('')}${M.KIERUNKI && !UI.stan.misja && !UI.stan.org ? `<button data-kierunek>🧭 Kierunek${M.kierunekDoWyboru(UI.stan, UI.ja) !== null ? ' <b class="wp-ile">!</b>' : ''}</button>` : ''}</div>
       ${Zk.html()}`, { klasa: 'szerokie wp-okno kr-okno' });
-    WO.obsluz(o, () => WO.krajOkno());
+    if (Zk.po) Zk.po(o);
+    WO.obsluz(o, () => WO.krajOkno()); { const kp = o.querySelector('[data-kierunek]'); if (kp) kp.onclick = () => WO.kierunekPanstwa(); }
     o.querySelectorAll('[data-krzak]').forEach(b => b.onclick = () => WO.krajOkno(b.dataset.krzak));
   };
   // liczba na przycisku: żądanie rządu

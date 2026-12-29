@@ -13,7 +13,7 @@
     blok: { koszt: 40, max: 3, swoi: 1.15, obcy: 0.75, relacje: 15 },
     podzial: { czas: 12, relacje: 40, opinia: 8, strata: 20 },
     konferencja: { co: 10, kraje: 3, wplywy: 15 },
-    prestiz: { co: 8, wystawa: { koszt: 22, kraje: 5, zysk: 2 }, igrzyska: { koszt: 45, kraje: 8, zysk: 3 }, kosmos: { koszt: 85, kraje: 12, zysk: 4, technologia: 3 } },
+    prestiz: { co: 8, wystawa: { koszt: 22, kraje: 5, zysk: 2 }, kosmos: { koszt: 85, kraje: 12, zysk: 4, technologia: 3 } },
     napiecie: { spada: 2, czesc: 0.08, wrogie: 0.4, wojna: 9, wojnaMaly: 4, prog: [50, 75], ceny: [1.15, 1.3], kontrakty: [1.08, 1.15], poparcie: 0.5 }
   };
   const naz = (stan, n) => stan.narody[n].nazwa, wp = stan => stan.wp || (stan.wp = { k: {} }), proc = x => Math.round(x * 100) + '%';
@@ -128,7 +128,7 @@
   WP.akcje.doBloku = { nazwa: 'Przyjmij do bloku', ikona: '🧩', grupa: 'polityka', prog: 50, koszt: 12, zysk: 2, przerwa: 4, opis: `wpływy członków bloku ×${W.lb(S.blok.swoi)}, obcych ×${W.lb(S.blok.obcy)}`,
     ukryta: (stan, n) => !Z.blokMocarstwa(stan, n), blad: (stan, n, k) => (!Z.blokMocarstwa(stan, n) ? 'Nie jesteś w żadnym bloku.' : Z.blokKraju(stan, k) ? 'Kraj należy już do bloku.' : null), zrob: (stan, n, k) => { WP.kraj(stan, k).blok = Z.blokMocarstwa(stan, n).id; } };
   WP.mnozniki.push((stan, n, k) => { const b = Z.blokKraju(stan, k); return b ? (b.moc.includes(n) ? ['kraj twojego bloku', S.blok.swoi] : ['kraj obcego bloku', S.blok.obcy]) : null; });
-  Z.haki.wojna.push((stan, a, k) => { const b = Z.malyKraj(stan, k) && Z.blokKraju(stan, k); if (b) for (const n of b.moc) if (n !== a) { Z.zmienRelacje(stan, a, n, -S.blok.relacje); stan.narody[n].casus[a] = Math.max(stan.narody[n].casus[a] || 0, stan.runda + Z.ZASADY.koncesje.casus); } });
+  Z.haki.wojna.push((stan, a, k) => { const b = Z.malyKraj(stan, k) && Z.blokKraju(stan, k); if (b) for (const n of b.moc) if (n !== a && !Z.wSojuszu(stan, a, n)) { Z.zmienRelacje(stan, a, n, -S.blok.relacje); stan.narody[n].casus[a] = Math.max(stan.narody[n].casus[a] || 0, stan.runda + Z.ZASADY.koncesje.casus); } });
 
   // ---- Tajne umowy o podziale ---------------------------------------------------------------------------------
   Z.podzialy = (stan, n) => ((stan.wp || {}).podzialy || []).filter(p => p.do > stan.runda && (!n || p.a === n || p.b === n));
@@ -147,14 +147,14 @@
     if (!p) return;
     const r = p.a === n ? p.b : p.a, swoj = p.a === n ? p.ka : p.kb;
     stan.wp.podzialy = stan.wp.podzialy.filter(x => x !== p);
-    Z.zmienRelacje(stan, n, r, -S.podzial.relacje); for (const x of mocarstwa(stan)) if (x !== n && x !== r) Z.zmienRelacje(stan, n, x, -S.podzial.opinia);
+    Z.zmienRelacje(stan, n, r, -S.podzial.relacje); for (const x of mocarstwa(stan)) if (x !== n && x !== r) Z.urazPodboju(stan, n, x, S.podzial.opinia);
     WP.zmien(stan, swoj, n, -S.podzial.strata); WP.zapamietaj(stan, swoj, n, -3);
     wpis(stan, `🌐 ⚠ ${naz(stan, n)} łamie tajną umowę o podziale z państwem ${naz(stan, r)} (${naz(stan, k)}). Sprawa wychodzi na jaw: ${naz(stan, swoj)} −${S.podzial.strata}%.`, 'wazne', mocarstwa(stan));
   });
   WP.ostrzezenie = (stan, n, k) => { const p = Z.obietnicaPodzialu(stan, n, k); return p ? `Złamiesz tajną umowę z państwem ${naz(stan, p.a === n ? p.b : p.a)}: relacje −${S.podzial.relacje}, −${S.podzial.strata}% w kraju ${naz(stan, p.a === n ? p.ka : p.kb)}.` : null; };
 
   // ---- Prestiż -----------------------------------------------------------------------------------------------------
-  Z.PRESTIZ = { wystawa: { nazwa: 'Wystawa światowa', ikona: '🎪' }, igrzyska: { nazwa: 'Igrzyska', ikona: '🏅' }, kosmos: { nazwa: 'Lot w kosmos', ikona: '🚀' } };
+  Z.PRESTIZ = { wystawa: { nazwa: 'Wystawa światowa', ikona: '🎪' }, kosmos: { nazwa: 'Lot w kosmos', ikona: '🚀' } };
   Z.nazwaPrestizu = (stan, co) => (co === 'kosmos' && Z.epoka(stan) === '1936' ? 'Lot dookoła świata' : Z.PRESTIZ[co].nazwa);
   Z.cenaPrestizu = (stan, n, co) => zaokr(S.prestiz[co].koszt * Z.mnoznikCenWplywow(stan, n) * (stan.narody[n].trud || 1));
   Z.bladPrestizu = function (stan, n, co) {
@@ -214,7 +214,7 @@
     A.dodatkowe.push((stan, n, N, kasa, cele) => {
       let wydane = 0; const g = x => A.gust(stan, n, x + stan.runda), blok = Z.blokMocarstwa(stan, n);
       if (stan.wp && stan.wp.glos && !stan.wp.glos.g[n]) Z.akcja(stan, n, { typ: 'glosuj', g: zdanie(stan, n, stan.wp.glos) });
-      for (const co of ['kosmos', 'igrzyska', 'wystawa']) { const c = Z.cenaPrestizu(stan, n, co); if (wydane + c <= N.skarb * 0.4 && g(co) < 0.12 && Z.akcja(stan, n, { typ: 'prestiz', co }).ok) { wydane += c; break; } }
+      for (const co of ['kosmos', 'wystawa']) { const c = Z.cenaPrestizu(stan, n, co); if (wydane + c <= N.skarb * 0.4 && g(co) < 0.12 && Z.akcja(stan, n, { typ: 'prestiz', co }).ok) { wydane += c; break; } }
       if (!blok && stan.runda >= 6 && Z.strefa(stan, n).length >= 2 && g('blok') < 0.12) { const c = S.blok.koszt * Z.mnoznikCenWplywow(stan, n) * (stan.narody[n].trud || 1); if (wydane + c <= N.skarb * 0.5 && Z.akcja(stan, n, { typ: 'blok', co: 'zaloz' }).ok) wydane += c; }
       else if (blok && blok.moc.length < 6 && g('zapr') < 0.25) { const c = mocarstwa(stan).filter(x => !Z.blokMocarstwa(stan, x) && Z.relacja(stan, n, x) >= 15).sort((a, b) => Z.relacja(stan, n, b) - Z.relacja(stan, n, a))[0]; if (c) Z.akcja(stan, n, { typ: 'blok', co: 'zapros', cel: c }); }
       if (g('podz') < 0.06 && Z.podzialy(stan, n).length < 2) {

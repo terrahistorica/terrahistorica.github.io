@@ -134,7 +134,12 @@
       // zapas materiałów na budowy, badania i sprzęt; amunicja na wojnę
       const chc = (s, q) => { chce[s] = Math.max(chce[s] || 0, q); }, zz = Z.zuzycieZastosowan(stan, n);
       const am = Z.potrzebaAmunicji(stan, n); if (am) chc('chemikalia', 3 * am);
-      if (stan.runda > 7) { chc('cement', 3); chc('elektronika', 2); chc('aluminium', N.bud.zaklLotnicze ? 4 : 2); }
+      if (stan.runda > 2) chc('cement', 6); if (stan.runda > 7) { chc('elektronika', 2); chc('aluminium', N.bud.zaklLotnicze ? 4 : 2); }
+      // surowce specjalne: spokojne i zamożne mocarstwo chce uruchomić jedno, a bogate dwa nowe zastosowania – kupuje je w kontraktach
+      if (stan.runda > 5 && N.kr && !Z.wrogowie(stan, n).length && N.skarb > 150) {
+        const l = Z.zastosowania(stan).filter(z => Z.SUROWCE[Z.ZASTOSOWANIA[z].s].spec), ma = l.filter(z => (N.zast || {})[z]).length, ile = N.skarb > 350 ? 2 : 1;
+        l.sort((a, b) => A0.gust(stan, n, 'zas' + a) - A0.gust(stan, n, 'zas' + b)); for (const z of l.slice(0, Math.max(ile, ma))) chc(Z.ZASTOSOWANIA[z].s, 10);
+      }
       for (const [s, q] of Object.entries(zz)) if (!Z.SUROWCE[s].spec && WLASNY[s] && !(N.bud[WLASNY[s]] > 0) && N.skarb > 120) chc(s, q * 3);
     };
     const WLASNY = { cement: 'cementownia', elektronika: 'fabElek', chemikalia: 'chemia', aluminium: 'hutaAl' };   // materiał z własnego zakładu komputer zużywa bez oglądania się na cenę
@@ -142,10 +147,10 @@
       if (!N.kr) return;
       for (const z of Z.zastosowania(stan)) { const T = Z.ZASTOSOWANIA[z], q = N.sur[T.s], wl = !!(N.zast || {})[z]; if (!wl && q >= (Z.SUROWCE[T.s].spec ? 9 : N.bud[WLASNY[T.s]] > 0 ? 5 : 12)) Z.akcja(stan, n, { typ: 'zastosowanie', z, wl: true }); else if (wl && q < 3) Z.akcja(stan, n, { typ: 'zastosowanie', z, wl: false }); }
       // własne zakłady: najpierw te, do których kraj ma surowiec
-      if (stan.runda < 6 || Z.wrogowie(stan, n).length || N.budowy.length >= 3) return;
+      if (stan.runda < 3 || Z.wrogowie(stan, n).length || N.budowy.length >= 3) return;
       const l = ['cementownia', 'fabElek', 'chemia', 'hutaAl'].filter(t => !N.bud[t] && !N.budowy.some(b => b.typ === t) && !N.czeka.some(b => b.typ === t));
       if (!l.length || Z.rynekPracy(stan, n).wolni < 80) return;
-      const z = s => Z.stopienZloza(stan, n, s), waga = { cementownia: z('wegiel'), fabElek: z('rzadkie'), chemia: (z('gaz') + z('ropa')) / 2, hutaAl: z('boksyt') + (N.bud.zaklLotnicze ? 1 : 0) };
+      const z = s => Z.stopienZloza(stan, n, s), waga = { cementownia: z('wegiel') + (N.brakRozwoju && N.brakRozwoju.sur.cement ? 3 : 0), fabElek: z('rzadkie'), chemia: (z('gaz') + z('ropa')) / 2, hutaAl: z('boksyt') + (N.bud.zaklLotnicze ? 1 : 0) };
       const t = l.sort((a, b) => waga[b] + A0.gust(stan, n, 'mat' + b) - waga[a] - A0.gust(stan, n, 'mat' + a))[0], k = Z.kosztBudowy(stan, n, t, 'budowa');
       if (N.skarb >= k.pieniadze * 2.2 + 15 && Object.entries(k.sur).every(([s, q]) => N.sur[s] >= q + 1)) Z.akcja(stan, n, { typ: 'buduj', budynek: t, tryb: 'budowa' });
     };

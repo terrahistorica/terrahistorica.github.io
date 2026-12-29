@@ -74,7 +74,7 @@
     o.querySelectorAll('[data-sz-za]').forEach(b => b.onclick = () => { za = +b.dataset.szZa; WO.dowodztwo(); });
     o.querySelectorAll('[data-sz-soj]').forEach(b => b.onchange = () => { if (b.checked) zKim.add(b.dataset.szSoj); else zKim.delete(b.dataset.szSoj); WO.dowodztwo(); });
     o.querySelectorAll('[data-sz-ziemia]').forEach(b => b.onchange = () => { ziemia[b.dataset.szZiemia] = b.value; WO.dowodztwo(); });
-    o.querySelectorAll('[data-sz-wojna]').forEach(b => b.onclick = async () => { const x = b.dataset.szWojna, dol = M.sojusznicy(UI.stan, x).filter(y => y !== UI.ja && !M.wSojuszu(UI.stan, y, UI.ja)); if (await P.pytaj(`Wypowiedzieć wojnę: ${narod(x).nazwa}?\n\nPrzygotowanie: siła ${pr(M.premiaPrzygotowan(UI.stan, UI.ja))} przez ${t(F.przygotowanie.trwa)}.${dol.length ? `\n\nPo jego stronie staną: ${dol.map(y => narod(y).nazwa).join(', ')}.` : ''}`, { tak: 'Wypowiedz wojnę', grozne: true, ikona: '⚔️' })) { P.wykonaj({ typ: 'wojna', cel: x }); WO.dowodztwo('sztab'); } });
+    o.querySelectorAll('[data-sz-wojna]').forEach(b => b.onclick = async () => { const x = b.dataset.szWojna, dol = M.sojusznicy(UI.stan, x).filter(y => y !== UI.ja && !M.wSojuszu(UI.stan, y, UI.ja)); if (await P.pytaj(`Wypowiedzieć wojnę: ${narod(x).nazwa}?${WO.lupTekst(x)}\n\nPrzygotowanie: siła ${pr(M.premiaPrzygotowan(UI.stan, UI.ja))} przez ${t(F.przygotowanie.trwa)}.${dol.length ? `\n\nPo jego stronie staną: ${dol.map(y => narod(y).nazwa).join(', ')}.` : ''}`, { tak: 'Wypowiedz wojnę', grozne: true, ikona: '⚔️' })) { P.wykonaj({ typ: 'wojna', cel: x }); WO.dowodztwo('sztab'); } });
   } });
 
   // ---- Zakładka „Traktaty” ----

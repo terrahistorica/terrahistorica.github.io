@@ -10,28 +10,33 @@
   'use strict';
   const Z = global.Mocarstwa, W = Z.wew, WP = Z.WPLYWY, { AKCJE, zaokr, ogr, wpis, los, doplata, perk } = W;
   const E = Z.ZASADY.ekspansja = {
-    od: 2, naraz: 2, miejsc: 4,
+    od: 5, naraz: 5, miejsc: 4,
     // placówka: moc korzyści i ceny (×10 mln $) kolejnych poziomów, czas budowy w turach
-    moc: [0, 0.6, 1, 1.5], koszt: [0, 10, 14, 24], tury: [0, 2, 2, 3], wzrost: 0.03,
-    zwrot: 7,   // po tylu turach działania ma się zwrócić placówka poziomu 2 razem z wyprawą; czego nie dają surowce i podatki, to dopłaca stały dochód (kor.kasa)
+    moc: [0, 0.5, 1, 1.8], koszt: [0, 10, 14, 22], tury: [0, 2, 2, 3], wzrost: 0.015,
+    inni: 0.4,   // kto jest w sektorze, ale w nim nie prowadzi, dostaje taką część korzyści
     wyprawa: { koszt: 6, tury: 2, wypadek: 0.18, zloze: 0.3, rabat: 0.5, odkrywca: 0.15 },
     // akwen: prowadzący płaci mniej za dostawy morskie, inni trochę więcej; cło od każdego obcego mocarstwa na szlakach akwenu
-    akwen: { taniej: 0.06, drozej: 0.03, clo: 0.005, cloMax: 0.04, front: 0.08, wplywy: 0.2, zwiad: 0.08, szlak: 0.12, bezludna: 0.5 },
+    akwen: { taniej: 0.12, drozej: 0.03, clo: 0.005, cloMax: 0.04, front: 0.16, wplywy: 0.2, zwiad: 0.08, szlak: 0.12 },
     odkup: { mnoznik: 2.2, relacje: 5 },
     desant: { koszt: 9, paliwo: 2, obrona: [0, 0.8, 1.05, 1.4], straty: 0.35 },
     zadanie: { od: 4, koszt: 6, podbicie: 9, podbicia: 3, czas: 2, przerwa: 8, relacje: 8, wojna: 12, impas: 5, casus: 4, poparcie: 0.4 }
   };
-  // kor.kasa = stały dochód sektora (×10 mln $ na turę przy poziomie „baza”), rośnie razem z cenami placówek
+  // Każdy obszar ma własną cenę i tempo zwrotu (Z.OBSZARY[o].eko). S.cel = ile sektor ma dawać na turę na poziomie 2 (×10 mln $).
+  // Zwykłe surowce są skalowane do części „sur” tej kwoty, resztę po odjęciu podatków wypłaca stały dochód kor.kasa (rośnie z cenami placówek). Surowce specjalne są ponad to.
   for (const S of Object.values(Z.SEKTORY)) {
-    const kor = S.kor = S.kor || {}, wart = Object.entries(kor.sur || {}).reduce((a, [s, q]) => a + (Z.SUROWCE[s].spec ? 0 : q * Z.SUROWCE[s].cena), 0) + 60 * ((kor.mod || {}).podatki || 0);
-    const koszt = ((S.tylkoWyprawa ? 0 : E.koszt[1] + E.koszt[2]) + (S.wyprawa ? E.wyprawa.koszt : 0)) * (S.koszt || 1), brak = Math.round((koszt / E.zwrot - wart) * 10) / 10;
-    if (brak > 0) kor.kasa = brak;
+    const kor = S.kor, eko = Z.OBSZARY[S.o].eko, zwykle = Object.keys(kor.sur || {}).filter(s => !Z.SUROWCE[s].spec), wart = () => zwykle.reduce((a, s) => a + kor.sur[s] * Z.SUROWCE[s].cena, 0);
+    S.cel = Math.round(((S.tylkoWyprawa ? 0 : E.koszt[1] + E.koszt[2]) + (S.wyprawa ? E.wyprawa.koszt : 0)) * S.koszt / eko.zwrot * 100) / 100;
+    if (zwykle.length && eko.sur) { const m = S.cel * eko.sur / wart(); for (const s of zwykle) kor.sur[s] = Math.max(0.05, Math.round(kor.sur[s] * m * 100) / 100); }
+    const brak = Math.round((S.cel - wart() - 60 * ((kor.mod || {}).podatki || 0)) * 10) / 10; if (brak > 0) kor.kasa = brak;
   }
   const zle = blad => ({ ok: false, blad }), naz = (stan, n) => stan.narody[n].nazwa, czlowiek = N => N.gracz === 'czlowiek', raport = (N, t) => { if (czlowiek(N)) N.raport.push(t); };
   const tur = t => `${t} ${t === 1 ? 'turę' : t % 10 >= 2 && t % 10 <= 4 && (t < 10 || t > 20) ? 'tury' : 'tur'}`;
   // dostep(stan, n, id, S, co) → powód odmowy; ceny(stan, n, id, S, co) → mnożnik; moc(stan, n, id, S) → mnożnik korzyści; korzysci(stan, n, dodaj);
-  // obok(stan, n, id) → true, gdy państwo może żądać wycofania z sektora bez własnej placówki; spokoj(stan, id, S) → true, gdy traktat wyklucza tu spory i desanty; akcje[co](stan, n, a, N) → dodatkowe działania; limit(stan, n) → dodatkowe działania naraz; koniecWyprawy / nowaPlacowka(stan, n, id, S); runda(stan, mocarstwa); ryzyko(stan, n, id, S) → mnożnik ryzyka wypadku
-  const X = Z.EKS = { dostep: [], ceny: [], moc: [], korzysci: [], limit: [], akcje: {}, koniecWyprawy: [], nowaPlacowka: [], runda: [], ryzyko: [], ocena: [], silaAkwenu: [], spokoj: [], obok: [] };
+  // obok(stan, n, id) → true, gdy państwo może żądać wycofania z sektora bez własnej placówki; spokoj(stan, id, S) → true, gdy traktat wyklucza tu spory i desanty; akcje[co](stan, n, a, N) → dodatkowe działania; limit(stan, n) → dodatkowe działania naraz; koniecWyprawy / nowaPlacowka(stan, n, id, S); runda(stan, mocarstwa); ryzyko(stan, n, id, S) → mnożnik ryzyka wypadku; poZmianie(stan, id, S) po każdej zmianie placówek
+  const X = Z.EKS = { dostep: [], ceny: [], moc: [], korzysci: [], limit: [], akcje: {}, koniecWyprawy: [], nowaPlacowka: [], runda: [], ryzyko: [], ocena: [], silaAkwenu: [], spokoj: [], obok: [], poZmianie: [] };
+  // zdolność państwa działająca w tym sektorze (Kanada, Indonezja, Pakistan): { cena, sur, bud } albo pusty obiekt
+  X.zdolnosc = (stan, n, S) => { const F = Z.zd(stan, n).eks; return F && ((F.obszary || []).includes(S.o) || (F.znak && S[F.znak])) ? F : {}; };
+  X.ceny.push((stan, n, id, S) => X.zdolnosc(stan, n, S).cena || 1);
   const mocarstwa = stan => Object.keys(stan.narody).filter(n => stan.narody[n].zyje && Z.mocarstwo(stan, n));
   const ek = stan => stan.eks || (stan.eks = { v: 0, s: {}, wyp: [], inc: [], odkr: {} });
   const moje = N => N.eks || (N.eks = { odk: {} });
@@ -63,10 +68,10 @@
     if (!p || p.v !== v || p.r !== stan.runda) pamiec.set(stan, p = { v, r: stan.runda, akw: null, kor: {} });
     return p;
   }
-  // siła mocarstw w akwenie: poziomy baz na wyspach (bezludna wyspa liczy się za pół) i patrole floty
+  // siła mocarstw w akwenie: poziomy baz na wyspach, porty (js/ekspansja-pola.js) i patrole floty
   Z.silaWAkwenie = function (stan, akw) {
     const w = {};
-    for (const id of spis(stan).l) { const S = Z.SEKTORY[id]; if (S.akw !== akw || !(S.jeden || S.bezludna)) continue; for (const x of Z.placowkiSektora(stan, id)) w[x.n] = (w[x.n] || 0) + x.poz * (S.bezludna ? E.akwen.bezludna : 1); }
+    for (const id of spis(stan).l) { const S = Z.SEKTORY[id]; if (S.akw !== akw || !S.jeden) continue; for (const x of Z.placowkiSektora(stan, id)) w[x.n] = (w[x.n] || 0) + x.poz; }
     for (const f of X.silaAkwenu) f(stan, akw, (n, ile) => { w[n] = (w[n] || 0) + ile; });
     return Object.entries(w).map(([n, ile]) => ({ n, ile: Math.round(ile * 100) / 100 })).sort((a, b) => b.ile - a.ile || (a.n < b.n ? -1 : 1));
   };
@@ -91,25 +96,37 @@
   Z.kontrolujeOkolice = (stan, n, cel) => !!stan.eks && Z.akwenyKraju(stan, cel).some(a => Z.kontrolaAkwenu(stan, a) === n);
 
   // ---- Korzyści -------------------------------------------------------------------------------------------------------------------
-  Z.mocSektora = function (stan, n, id) { const S = Z.SEKTORY[id]; return Z.impas(stan, id) ? 0 : E.moc[Z.poziomPlacowki(stan, n, id)] * X.moc.reduce((a, f) => a * f(stan, n, id, S), 1); };
+  Z.mocPoziomu = (stan, n, id, p) => E.moc[p] * X.moc.reduce((a, f) => a * f(stan, n, id, Z.SEKTORY[id]), 1);   // korzyści na podanym poziomie, razem z premiami
+  Z.mocSektora = (stan, n, id) => (Z.impas(stan, id) ? 0 : Z.mocPoziomu(stan, n, id, Z.poziomPlacowki(stan, n, id)));
+  // po ilu turach zwróci się następny poziom placówki: pieniądze, podatki i wszystkie surowce razem (null = nie przynosi dochodu)
+  Z.turZwrotu = function (stan, n, id) {
+    const S = Z.SEKTORY[id], p = Z.poziomPlacowki(stan, n, id); if (S.tylkoWyprawa || p >= 3) return null; const l = Z.placowkiSektora(stan, id), pierwszy = !l.length || l[0].n === n || p + 1 > l[0].poz;
+    const m = (Z.mocPoziomu(stan, n, id, p + 1) - Z.mocPoziomu(stan, n, id, p)) * (pierwszy ? 1 : Z.czescInnych(S)), ms = m * (X.zdolnosc(stan, n, S).sur || 1), sur = Object.fromEntries(Object.entries((S.kor || {}).sur || {}).map(([s, q]) => [s, q * ms]));
+    const zysk = Z.kasaEkspansji((S.kor.kasa || 0) * m, Z.wartoscZwyklych(sur), Z.mnoznikCenBroni(stan, n)) + Object.entries(sur).reduce((a, [s, q]) => a + q * Z.SUROWCE[s].cena, 0) + ((S.kor.mod || {}).podatki || 0) * m * Math.max(0, Z.podatki(stan, n).netto);
+    return zysk > 0 ? Math.max(1, Math.round(Z.cenaEkspansji(stan, n, id, 'placowka') / zysk)) : null;
+  };
+  Z.czescInnych = S => (S.stala ? 1 : S.lowisko && E.oceany ? E.oceany.lowisko.inni : E.inni);
   // { mod: skutki w kraju, sur: surowce na turę, sek: [prowadzone sektory] }
   Z.korzysciEkspansji = function (stan, n) {
     if (!stan.eks) return { mod: {}, sur: {}, sek: [], kasa: 0 };
     const p = pam(stan);
     if (!p.kor[n]) {
-      const w = p.kor[n] = { mod: {}, sur: {}, sek: [], kasa: 0 }, dod = (o, k, v) => { o[k] = (o[k] || 0) + v; };
-      const dodaj = (kor, m = 1) => { for (const [k, v] of Object.entries(kor.mod || {})) dod(w.mod, k, v * m); for (const [s, q] of Object.entries(kor.sur || {})) dod(w.sur, s, q * m); w.kasa += (kor.kasa || 0) * m; };
-      for (const id of spis(stan).l) if (Z.poziomPlacowki(stan, n, id) && Z.prowadzi(stan, id) === n) { w.sek.push(id); const m = Z.mocSektora(stan, n, id); if (m) dodaj(Z.SEKTORY[id].kor || {}, m); }
+      const w = p.kor[n] = { mod: {}, sur: {}, sek: [], kasa: 0, zw: 0 }, dod = (o, k, v) => { o[k] = (o[k] || 0) + v; };
+      const dodaj = (kor, m = 1, ms = m) => { for (const [k, v] of Object.entries(kor.mod || {})) dod(w.mod, k, v * m); for (const [s, q] of Object.entries(kor.sur || {})) { dod(w.sur, s, q * ms); if (!Z.SUROWCE[s].spec) w.zw += q * ms * Z.SUROWCE[s].cena; } w.kasa += (kor.kasa || 0) * m; };
+      for (const id of spis(stan).l) if (Z.poziomPlacowki(stan, n, id)) { const S = Z.SEKTORY[id], pierwszy = Z.prowadzi(stan, id) === n, m = Z.mocSektora(stan, n, id) * (pierwszy ? 1 : Z.czescInnych(S)); if (pierwszy) w.sek.push(id); if (m) dodaj(S.kor || {}, m, m * (X.zdolnosc(stan, n, S).sur || 1)); }
       for (const f of X.korzysci) f(stan, n, dodaj);
       for (const o of [w.mod, w.sur]) for (const k of Object.keys(o)) { o[k] = Math.round(o[k] * 10000) / 10000; if (!o[k]) delete o[k]; }
     }
     return p.kor[n];
   };
+  // Ceny placówek rosną z dochodami państwa, a ilość surowców nie: różnicę dopłaca dochód, żeby każde miejsce zwracało się tak samo szybko przez całą grę
+  Z.kasaEkspansji = (kasa, zwykle, mn) => kasa * mn + zwykle * (mn - 1);
+  Z.wartoscZwyklych = sur => Object.entries(sur || {}).reduce((a, [s, q]) => a + (Z.SUROWCE[s].spec ? 0 : q * Z.SUROWCE[s].cena), 0);
   let licze = false;   // mnożnik cen sam pyta o podatki: przy tym zagnieżdżonym pytaniu dochód z ekspansji nie jest potrzebny
   Z.dochodEkspansji = function (stan, n) {
     if (licze || !stan.eks || !Z.mocarstwo(stan, n)) return 0;
-    const k = Z.korzysciEkspansji(stan, n).kasa; if (!k) return 0;
-    licze = true; try { return zaokr(k * Z.mnoznikCenBroni(stan, n)); } finally { licze = false; }
+    const k = Z.korzysciEkspansji(stan, n); if (!k.kasa && !k.zw) return 0;
+    licze = true; try { return zaokr(Z.kasaEkspansji(k.kasa, k.zw, Z.mnoznikCenBroni(stan, n))); } finally { licze = false; }
   };
   Z.haki.dochod.push(Z.dochodEkspansji);
   Z.haki.kraj.push((stan, n, dodaj) => { const k = Z.korzysciEkspansji(stan, n); if (Object.keys(k.mod).length) dodaj('ekspansja', {}, k.mod); });
@@ -120,6 +137,7 @@
     const S = Z.SEKTORY[id], byl = Z.prowadzi(stan, id), kto = Z.placowkiSektora(stan, id).map(x => x.n), ab = S.akw ? Z.kontrolaAkwenu(stan, S.akw) : null;
     fn(ek(stan).s[id] = ek(stan).s[id] || { p: {} });
     if (!Object.keys(stan.eks.s[id].p).length && !stan.eks.s[id].blok) delete stan.eks.s[id];
+    for (const f of X.poZmianie) f(stan, id, S);
     stan.eks.v++;
     const ap = S.akw ? Z.kontrolaAkwenu(stan, S.akw) : null, jest = Z.prowadzi(stan, id);
     if (ab !== ap && ap) wpis(stan, `⚓ ${naz(stan, ap)} przejmuje kontrolę: ${Z.AKWENY[S.akw].nazwa}.`, 'wazne', [ab, ap].filter(Boolean).concat(Z.silaWAkwenie(stan, S.akw).map(x => x.n)));
@@ -132,8 +150,9 @@
   Z.techEkspansji = stan => Z.drzewko(stan).gospodarka.l[4];   // ta technologia daje trzecie działanie naraz
   Z.limitEkspansji = (stan, n) => E.naraz + (Z.znaTech(stan, n, Z.techEkspansji(stan).id) || Z.placowkiEkspansji(stan, n).some(id => Z.SEKTORY[id].badania && Z.poziomPlacowki(stan, n, id) >= 2) ? 1 : 0) + X.limit.reduce((a, f) => a + f(stan, n), 0);
   Z.trwaEkspansja = (stan, n) => (stan.eks ? stan.eks.wyp.filter(w => w.n === n) : []);
+  X.wolneMiejsca = (stan, id) => Math.max(0, (Z.SEKTORY[id].miejsc || E.miejsc) - Z.placowkiSektora(stan, id).length);
   Z.odkryty = (stan, n, id) => !Z.SEKTORY[id].wyprawa || !!((stan.narody[n].eks || {}).odk || {})[id] || Z.poziomPlacowki(stan, n, id) > 0;
-  const cena = (stan, n, k) => zaokr(k * Z.mnoznikCenBroni(stan, n) * doplata(stan.narody[n]) * (stan.narody[n].trud || 1));
+  const cena = (stan, n, k) => zaokr(k * Z.mnoznikCenBroni(stan, n) * doplata(stan.narody[n]));   // doplata zawiera już poziom trudności
   X.cena = cena;
   Z.cenaEkspansji = function (stan, n, id, co) {
     const S = Z.SEKTORY[id], poz = Z.poziomPlacowki(stan, n, id), odk = ((stan.narody[n].eks || {}).odk || {})[id];
@@ -147,10 +166,11 @@
     const S = Z.SEKTORY[id], N = stan.narody[n];
     if (!S || !Z.jestSektor(stan, id)) return 'Nie ma takiego sektora.';
     if (!Z.mocarstwo(stan, n)) return 'Tylko dla mocarstw.';
-    if (stan.runda < E.od) return `Od tury ${E.od}.`;
+    if (stan.runda < (stan.misja ? 2 : E.od)) return `Od tury ${E.od}.`;
     const l = Z.placowkiSektora(stan, id), poz = Z.poziomPlacowki(stan, n, id);
     if (co !== 'wyprawa' && co !== 'placowka') return 'Nieznane polecenie.';
     if (Z.trwaEkspansja(stan, n).some(w => w.s === id)) return 'Prace już trwają.';
+    if (co === 'wyprawa' && S.stala) return 'Tu wysyła się wyprawę badawczą.';
     if (co === 'wyprawa' && Z.odkryty(stan, n, id)) return 'Sektor jest już zbadany.';
     if (co === 'placowka' && !Z.odkryty(stan, n, id)) return 'Najpierw wyprawa.';
     if (poz >= 3) return 'Najwyższy poziom.';
@@ -164,7 +184,7 @@
     return N.skarb < c ? `Za mało pieniędzy (potrzeba ${Z.kasa(c)}).` : null;
   };
   Z.ryzykoWyprawy = (stan, n, id) => Math.round(ogr(E.wyprawa.wypadek * (Z.SEKTORY[id].ryzyko || 1) * (1 - ogr(perk(stan.narody[n], 'eksRyz'), 0, 0.7)) * X.ryzyko.reduce((a, f) => a * f(stan, n, id, Z.SEKTORY[id]), 1), 0.02, 0.6) * 100) / 100;
-  Z.znakSektora = id => { const S = Z.SEKTORY[id], E0 = Z.ZNAKI.ekspansja; return E0[S.znak] || E0[S.bezludna ? 'bezludna' : S.o] || E0.wyspy; };
+  Z.znakSektora = id => { const S = Z.SEKTORY[id], E0 = Z.ZNAKI.ekspansja; return E0[S.znak] || E0[S.o] || E0.wyspy; };
   Z.nazwaPoziomu = (id, poz) => (Z.SEKTORY[id].poziomy || Z.OBSZARY[Z.SEKTORY[id].o].poziomy || ['', 'stacja', 'baza', 'osada'])[poz];
 
   // ---- Zdobywanie cudzych placówek ------------------------------------------------------------------------------------------------------
@@ -197,7 +217,7 @@
     if (stan.runda < Q.od) return `Od tury ${Q.od}.`;
     if (!obecnyObok(stan, n, id) && !X.obok.some(f => f(stan, n, id))) return S.akw ? 'Potrzebna twoja placówka w tym akwenie.' : 'Potrzebna twoja placówka w tym obszarze.';
     if (Z.spokojnySektor(stan, id)) return S.bezSporu ? 'O to miejsce nie można się spierać.' : 'Traktat zabrania tu sporów.';
-    if (!wolneRece(stan, n, cel)) return Z.wWojnie(stan, n, cel) ? 'Trwa wojna. Wyślij desant.' : 'Łączy was sojusz, pakt albo zależność.';
+    if (!wolneRece(stan, n, cel) && !(Z.traktat(stan, n, cel) && !Z.zalezne(stan, n, cel) && !Z.pakt(stan, n, cel))) return Z.wWojnie(stan, n, cel) ? 'Trwa wojna. Wyślij desant.' : 'Łączy was sojusz, pakt albo zależność.';
     if (Z.incydenty(stan).some(x => x.s === id || (x.a === n && x.b === cel) || (x.a === cel && x.b === n))) return 'Spór już trwa.';
     if (Z.impas(stan, id)) return `Impas, jeszcze ${tur(Z.impas(stan, id))}.`;
     const p = ((N.eks || {}).zad || {})[id]; if (p !== undefined && p + Q.przerwa > stan.runda) return `Znów za ${tur(p + Q.przerwa - stan.runda)}.`;
@@ -240,6 +260,7 @@
     }
     if (a.co === 'zadaj') {
       const b = Z.bladZadania(stan, n, id, a.cel); if (b) return zle(b);
+      if (Z.traktat(stan, n, a.cel) && Z.zlamSojusz) Z.zlamSojusz(stan, n, a.cel, 'żądanie placówki');   // zajęcie placówki sojusznika łamie sojusz
       N.skarb = zaokr(N.skarb - Z.cenaZadania(stan, n)); const M0 = moje(N); (M0.zad = M0.zad || {})[id] = stan.runda;
       nowySpor(stan, n, a.cel, id); return { ok: true, tekst: `Żądanie wysłane. ${naz(stan, a.cel)} ma ${tur(E.zadanie.czas)} na odpowiedź.` };
     }
@@ -340,19 +361,31 @@
     if (!stan.eks) return;
     const l = Z.placowkiEkspansji(stan, n), bierze = zw && stan.narody[zw] && stan.narody[zw].zyje && Z.mocarstwo(stan, zw);
     stan.eks.wyp = stan.eks.wyp.filter(w => w.n !== n); stan.eks.inc = stan.eks.inc.filter(x => x.a !== n && x.b !== n);
-    for (const id of l) zmien(stan, id, s => { const poz = s.p[n][0]; delete s.p[n]; if (bierze && Z.SEKTORY[id].jeden) s.p[zw] = [poz, stan.runda]; });
+    for (const id of l) zmien(stan, id, s => { const poz = s.p[n][0]; delete s.p[n]; if (bierze) s.p[zw] = s.p[zw] ? [Math.max(s.p[zw][0], poz), s.p[zw][1]] : [poz, stan.runda]; });   // zdobywca całego kraju przejmuje wszystkie jego placówki
     delete stan.narody[n].eks;
   });
 
   // ---- Start i stare zapisy --------------------------------------------------------------------------------------------------------------------
+  // miejsca, których już nie ma na liście (od 27.12.2026 jest ich mniej): państwo odzyskuje pieniądze za placówki i trwające prace
+  function sprzatnij(stan) {
+    const e = stan.eks, zwrot = {}, oddaj = (n, k) => { if (stan.narody[n] && stan.narody[n].zyje) zwrot[n] = (zwrot[n] || 0) + k; };
+    for (const id of Object.keys(e.s)) if (!Z.jestSektor(stan, id)) { for (const [n, [poz]] of Object.entries(e.s[id].p || {})) oddaj(n, E.koszt.slice(1, poz + 1).reduce((a, x) => a + x, 0)); delete e.s[id]; }
+    e.wyp = e.wyp.filter(w => { if (Z.jestSektor(stan, w.s)) return true; oddaj(w.n, w.co === 'wyprawa' ? E.wyprawa.koszt : E.koszt[1]); return false; });
+    e.inc = e.inc.filter(x => Z.jestSektor(stan, x.s) && Z.poziomPlacowki(stan, x.b, x.s));
+    for (const o of [e.odkr, e.low, e.pie]) if (o) for (const id of Object.keys(o)) if (!Z.jestSektor(stan, id)) delete o[id];
+    if (Z.WIELKIE) for (const [id, n] of Object.entries(e.wlk || {})) if (!Z.WIELKIE[id]) { oddaj(n, E.wielka.projekt.rata * E.wielka.projekt.tury); delete e.wlk[id]; }
+    for (const [n, N] of Object.entries(stan.narody)) { const x = N.eks; if (!x) continue; if (x.bud && Z.WIELKIE && !Z.WIELKIE[x.bud.id]) { N.skarb = zaokr(N.skarb + (x.bud.wst || 0)); delete x.bud; } for (const k of ['odk', 'zad']) if (x[k]) for (const id of Object.keys(x[k])) if (!Z.SEKTORY[id]) delete x[k][id]; if (x.osz) x.osz = x.osz.filter(id => Z.SEKTORY[id]); }
+    const kto = Object.keys(zwrot); if (!kto.length) return; e.v++;
+    for (const n of kto) { const N = stan.narody[n], c = cena(stan, n, zwrot[n]); N.skarb = zaokr(N.skarb + c); raport(N, `🧭 Nowy układ ekspansji: miejsc jest mniej. Za usunięte placówki wraca ${Z.kasa(c)}.`); }
+    odswiez(stan, kto);
+  }
   function uzupelnij(stan, nowa) {
     if (!stan.eks) {
       ek(stan);
       const H = nowa && (Z.BAZY_HISTORYCZNE || {})[stan.scenariusz];   // scenariusz historyczny: prawdziwe bazy
       if (H) for (const [n, w] of Object.entries(H)) if (stan.narody[n] && stan.narody[n].zyje) for (const [id, poz] of Object.entries(w)) if (Z.jestSektor(stan, id)) zmien(stan, id, s => { s.p[n] = [poz, 1]; });
     }
-    for (const id of Object.keys(stan.eks.s)) if (!Z.jestSektor(stan, id)) delete stan.eks.s[id];
-    return stan;
+    sprzatnij(stan); return stan;
   }
   { const nowa = Z.nowaGra, dostosuj = Z.dostosujZapis; Z.nowaGra = ust => uzupelnij(nowa(ust), true); Z.dostosujZapis = stan => { const s = dostosuj(stan); return s && s.narody ? uzupelnij(s) : s; }; }
 
@@ -369,7 +402,7 @@
     // ile wart jest sektor dla mocarstwa: stałe upodobanie, bliskość, szansa na prowadzenie
     X.wartosc = function (stan, n, id) {
       const S = Z.SEKTORY[id], l = Z.placowkiSektora(stan, id), poz = Z.poziomPlacowki(stan, n, id), pierwszy = l[0], T = Z.scen(stan).terytoria[stan.narody[n].stolica];
-      let o = 1 + 1.1 * g(stan, n, id) + (S.wart || 0);
+      let o = 1 + 1.1 * g(stan, n, id) + (S.wart || 0) + 0.5 * (7 / Z.OBSZARY[S.o].eko.zwrot - 1);
       if (S.p && T) o += Math.max(0, 1 - odl(T.s, S.p) / 70);
       if (S.akw) { const k = Z.kontrolaAkwenu(stan, S.akw), moja = Z.akwenSzlaku(Z.szlakNarodu(stan, n)) === S.akw; o += (moja ? 0.6 : 0) + (k === n ? 0.25 : k ? 0.1 : 0.45); }
       if (pierwszy && pierwszy.n !== n) o -= pierwszy.poz - poz >= 2 ? 1 : pierwszy.poz >= 3 ? 1.4 : 0.35; else if (poz) o -= 0.25 * poz;
@@ -383,7 +416,7 @@
         const sz = ogr(0.3 + 0.3 * (st - 1) + (N.agresja || 0) + 0.25 * (g(stan, n, 'u' + x.id) - 0.5) - 0.12 * x.st, 0.05, 0.85);
         Z.akcja(stan, n, { typ: 'ekspansja', co: 'ruch', id: x.id, r: los(stan) < sz && c < N.skarb * 0.5 ? 'podbij' : 'ustap' });
       }
-      const od = E.od + 1 + Math.floor(4 * g(stan, n, 'od')); if (stan.runda < od) return;
+      const od = E.od + Math.floor(3 * g(stan, n, 'od')); if (stan.runda < od) return;
       if (X.ai) for (const f of X.ai) f(stan, n, N, budzet);
       const cel = Z.celKomputera(stan, n) === 'odkrywca';
       if (Z.trwaEkspansja(stan, n).length < Z.limitEkspansji(stan, n) && los(stan) < (cel ? 0.95 : 0.65)) {
@@ -401,7 +434,7 @@
       const lid = X.lider ? X.lider(stan) : null, przeciw = lid && lid !== n && los(stan) < 0.12;   // lider drogi „Odkrywca”: więcej żądań
       if (!wojna.length && (przeciw || los(stan) < 0.03 + (N.agresja || 0) * 0.1)) for (const id of spis(stan).l) {
         const x = Z.placowkiSektora(stan, id)[0]; if (!x || x.n === n || (przeciw ? x.n !== lid || Z.relacja(stan, n, lid) > 25 : Z.relacja(stan, n, x.n) > -10) || Z.ochronaStartu(stan, x.n) || Z.silaWojska(stan, n) < Z.silaWojska(stan, x.n) * 1.1) continue;
-        if (!Z.bladZadania(stan, n, id, x.n) && Z.cenaZadania(stan, n) < N.skarb * 0.2) { Z.akcja(stan, n, { typ: 'ekspansja', co: 'zadaj', s: id, cel: x.n }); break; }
+        if (!Z.traktat(stan, n, x.n) && !Z.bladZadania(stan, n, id, x.n) && Z.cenaZadania(stan, n) < N.skarb * 0.2) { Z.akcja(stan, n, { typ: 'ekspansja', co: 'zadaj', s: id, cel: x.n }); break; }
       }
     };
   });

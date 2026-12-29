@@ -18,24 +18,24 @@
 //  ZDOLNOŚCI – nazwy do wpisania (co robią i ich liczby: js/logika.js, lista ZDOLNOSCI):
 //    dolar            kontrakty surowcowe tańsze o 10%
 //    dyscyplina       korupcja zawsze 0%
-//    hybryda          operacje tajne tańsze o 25% i z szansą większą o 10 punktów procentowych
+//    hybryda          operacje tajne, ataki i operacje wojskowe tańsze o 25% i z szansą większą o 10 punktów procentowych
 //    obrona           jako obrońca +50% siły zamiast +20%
 //    mosad            co turę +15 agentów wywiadu zagranicznego i +30 funkcjonariuszy kontrwywiadu
 //    opor             obce blokady cieśnin nie działają
 //    rezerwisci       mobilizacja nie kosztuje surowców
 //    najludniejszy    ludność miast rośnie 2 razy szybciej, w każdym mieście mieści się 1 budynek więcej
 //    gielda           sprzedaż surowców od ręki za 70% ceny (inni 48%)
-//    atom             start z gotową elektrownią
-//    przemysl         budowa o 1 turę krócej
+//    atom             start z elektrownią atomową (przed epoką atomu: ze zwykłą, atomowa przychodzi później)
+//    inzynieria       huty, rafinerie i inne zakłady przerobowe: +40% towaru, budowa i rozbudowa −20% ceny
 //    armia            rekrutacja i sprzęt lądowy tańsze o 30%
-//    madeinitaly      firma daje 7 mld $ PKB zamiast 5
+//    srodziemne       flota +20% siły, działania wpływów w krajach nad Morzem Śródziemnym −30% ceny
 //    kaizen           uczelnie i centra badawcze kształcą o 30% więcej naukowców
 //    most             umowy handlowe +12% podatków zamiast +8%
-//    biopaliwa        obywatele i wojsko zużywają o 30% mniej ropy
+//    biopaliwa        Skarby Amazonii: kopalnie +25%, dżungle, góry i pustynie −40% ceny i +40% surowców
 //    czebole          odkup budynków tańszy o 30%
 //    nikiel           co turę +10 kg kobaltu
-//    opec             2% wartości wszystkich kontraktów na ropę na świecie (30–100 mln $ na turę)
-//    kanal            5% wartości kontraktów płynących przez Kanał Sueski (50–150 mln $ na turę), dopóki go kontroluje
+//    opec             Broń naftowa: steruje ceną ropy, odcina ropę wybranym państwom, 2% wartości kontraktów na ropę (30–100 mln $ na turę)
+//    kanal            Brama między kontynentami: 2 umowy więcej, kontrakty −15%, wojsko w Europie, Azji i Afryce bez kary za odległość
 //    oczy             zawsze poznaje sprawcę operacji tajnej przeciw sobie
 //    odporni          kryzysy światowe nie działają, a chaos przy niskim poparciu nie niszczy działów
 //    platyna          co turę +10 kg złota
@@ -43,8 +43,15 @@
 //    maquiladora      każdy warsztat daje 4 mld $ PKB zamiast 2
 //    turystyka        podatki +10%, gdy państwo nie toczy wojny
 //    banki            złoto w banku drożeje o 20% na turę zamiast 10%, a pełna rezerwa złota daje +18% podatków zamiast +12%
-//    fundusz          firmy zagraniczne tańsze o 30%
-//    wieden           ambasady i konsulaty tańsze o 30%
+//    fundusz          firmy zagraniczne tańsze o 30%, własne (budowa i rozbudowa) o 25%
+//    wieden           ambasady i konsulaty tańsze o 30%, każda umowa +15 mln $ na turę, relacje spadają o 25% wolniej
+//    mostAmeryk       każda umowa handlowa z państwem z Ameryki: firmy +4% PKB (do +20%), kontrakty z sąsiadami −15%
+//    polnoc           Arktyka, Grenlandia i wyprawy polarne −35% ceny, +25% surowców
+//    siec             działania wpływów na Bliskim Wschodzie −30%, w czasie wojny ochotnicy z krajów pod wpływem
+//    gorskie          +25% siły w obronie i w wojnie z krajami górskimi, miejsca w górach −30%
+//    eksportBroni     sprzęt sprzedany za granicę +30% pieniędzy, fabryki broni o 20% szybsze
+//    tysiacWysp       wyspy −35% ceny, plantacje i bazy na wyspach +25%
+//    glosAfryki       działania wpływów w Afryce −30%, każdy zaprzyjaźniony kraj afrykański +1% podatków (do +15%)
 //    praca            firmy, warsztaty i fabryki tańsze o 25%
 // ============================================================================
 (function () {
@@ -54,26 +61,26 @@
     'Rosja':             { bonusy: { wojsko: 1, wywiadZ: 1 },          zdolnosc: 'hybryda' },
     'Ukraina':           { bonusy: { wojsko: 1, wywiadZ: 1 },          zdolnosc: 'obrona' },
     'Izrael':            { bonusy: { wywiadZ: 1, technologia: 1 },     zdolnosc: 'mosad' },
-    'Iran':              { bonusy: { stabilnosc: 1, wojsko: 1 },       zdolnosc: 'opor' },
-    'Pakistan':          { bonusy: { wojsko: 1, wywiadW: 1 },          zdolnosc: 'rezerwisci' },
+    'Iran':              { bonusy: { stabilnosc: 1, wojsko: 1 },       zdolnosc: 'siec' },
+    'Pakistan':          { bonusy: { wojsko: 1, wywiadW: 1 },          zdolnosc: 'gorskie' },
     'Indie':             { bonusy: { gospodarka: 0.5, dyplomacja: 1 },   zdolnosc: 'najludniejszy' },
     'Wielka Brytania':   { bonusy: { wywiadZ: 1, dyplomacja: 1 },      zdolnosc: 'gielda' },
     'Francja':           { bonusy: { dyplomacja: 1, technologia: 1 },  zdolnosc: 'atom' },
-    'Niemcy':            { bonusy: { gospodarka: 0.5, stabilnosc: 1 },   zdolnosc: 'przemysl' },
+    'Niemcy':            { bonusy: { gospodarka: 0.5, stabilnosc: 1 },   zdolnosc: 'inzynieria' },
     'Polska':            { bonusy: { wojsko: 1, gospodarka: 0.5 },       zdolnosc: 'armia' },
-    'Włochy':            { bonusy: { gospodarka: 0.5, wywiadW: 1 },      zdolnosc: 'madeinitaly' },
+    'Włochy':            { bonusy: { gospodarka: 0.5, wywiadW: 1 },      zdolnosc: 'srodziemne' },
     'Japonia':           { bonusy: { technologia: 1, stabilnosc: 1 },  zdolnosc: 'kaizen' },
     'Turcja':            { bonusy: { wojsko: 1, dyplomacja: 1 },       zdolnosc: 'most' },
     'Brazylia':          { bonusy: { dyplomacja: 1, stabilnosc: 1 },   zdolnosc: 'biopaliwa' },
-    'Korea Południowa':  { bonusy: { technologia: 1, wywiadW: 1 },     zdolnosc: 'czebole' },
-    'Indonezja':         { bonusy: { gospodarka: 0.5, stabilnosc: 1 },   zdolnosc: 'nikiel' },
+    'Korea Południowa':  { bonusy: { technologia: 1, wywiadW: 1 },     zdolnosc: 'eksportBroni' },
+    'Indonezja':         { bonusy: { gospodarka: 0.5, stabilnosc: 1 },   zdolnosc: 'tysiacWysp' },
     'Arabia Saudyjska':  { bonusy: { gospodarka: 0.5, dyplomacja: 1 },   zdolnosc: 'opec' },
     'Egipt':             { bonusy: { wywiadW: 1, dyplomacja: 1 },      zdolnosc: 'kanal' },
     'Australia':         { bonusy: { wywiadZ: 1, stabilnosc: 1 },      zdolnosc: 'oczy' },
     'Argentyna':         { bonusy: { gospodarka: 0.5, technologia: 1 },  zdolnosc: 'odporni' },
-    'Republika Południowej Afryki': { bonusy: { gospodarka: 0.5, wojsko: 1 }, zdolnosc: 'platyna' },
-    'Kanada':            { bonusy: { dyplomacja: 1, technologia: 1 },  zdolnosc: 'saskatchewan' },
-    'Meksyk':            { bonusy: { gospodarka: 0.5, wywiadW: 1 },      zdolnosc: 'maquiladora' },
+    'Republika Południowej Afryki': { bonusy: { gospodarka: 0.5, wojsko: 1 }, zdolnosc: 'glosAfryki' },
+    'Kanada':            { bonusy: { dyplomacja: 1, technologia: 1 },  zdolnosc: 'polnoc' },
+    'Meksyk':            { bonusy: { gospodarka: 0.5, wywiadW: 1 },      zdolnosc: 'mostAmeryk' },
     'Hiszpania':         { bonusy: { dyplomacja: 1, stabilnosc: 1 },   zdolnosc: 'turystyka' },
     'Szwajcaria':        { bonusy: { stabilnosc: 1, technologia: 1 },  zdolnosc: 'banki' },
     'Zjednoczone Emiraty Arabskie': { bonusy: { gospodarka: 0.5, dyplomacja: 1 }, zdolnosc: 'fundusz' },

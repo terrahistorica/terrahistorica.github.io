@@ -79,14 +79,14 @@
   // ---- Okupacja ----
   zak.push({ id: 'okupacja', nazwa: 'Okupacja', temat: 'okupacja', html: () => {
     const s = UI.stan, ja = UI.ja, O = F.okupacja, l = M.okupacje(s, ja), zal = M.zaloga(s, ja);
-    if (!l.length) return '<p class="wyciszony">Nie masz zajętych ziem, na których trwa opór.</p>';
+    if (!l.length) return '<p class="wyciszony">Nie masz zajętych ziem, na których trwa opór.</p>' + (WO.okupacjaWiecej ? WO.okupacjaWiecej() : '');
     return `<div class="wp-cechy"><span>Zajęte ziemie z oporem <b>${l.length}</b></span><span>Załogi wiążą <b class="${zal ? 'czerwony' : ''}">${Math.round(zal * 100)}%</b> siły wojska</span></div><div class="kr-karty wo-ziemie">${l.map(x => { const z = M.zmianaOporu(s, ja, x), R = narod(s.t[x.t].r);
       return `<div class="kr-karta ${x.op >= O.powstanie ? 'slaba' : ''}"><b>${esc(M.nazwaT(s, x.t))}</b><small class="wyciszony">dawniej ${R ? esc(R.nazwa) : '–'}</small><div class="wo-opor"><span>Opór</span>${pasek(x.op, x.op > 50 ? 'go-zly' : 'go-zwykly')}<b>${x.op} <small class="${z > 0 ? 'czerwony' : 'zielony'}">${zn(z)}</small></b></div><small>Budynki pracują z mocą <b>${Math.round((1 - O.praca * x.op / 100) * 100)}%</b></small>
-        <span class="rzad">${O.rzady.map((r, i) => akcja({ typ: 'okupacja', t: x.t, rz: i }, `${esc(r.nazwa)} <small>opór ${zn(r.opor)}</small>`, x.rz === i ? 'Wybrane' : '', x.rz === i ? 'glowny' : '')).join('')}</span><span class="rzad">${O.zaloga.map((r, i) => akcja({ typ: 'okupacja', t: x.t, z: i }, `${esc(r.nazwa)} <small>opór ${zn(r.opor)}${r.sila ? `, siła −${Math.round(r.sila * 100)}%` : ''}</small>`, x.z === i ? 'Wybrane' : '', x.z === i ? 'glowny' : '')).join('')}</span></div>`; }).join('')}</div>`;
+        <span class="rzad">${O.rzady.map((r, i) => akcja({ typ: 'okupacja', t: x.t, rz: i }, `${esc(r.nazwa)} <small>opór ${zn(r.opor)}</small>`, x.rz === i ? 'Wybrane' : '', x.rz === i ? 'glowny' : '')).join('')}</span><span class="rzad">${O.zaloga.map((r, i) => akcja({ typ: 'okupacja', t: x.t, z: i }, `${esc(r.nazwa)} <small>opór ${zn(r.opor)}${r.sila ? `, siła −${Math.round(r.sila * 100)}%` : ''}</small>`, x.z === i ? 'Wybrane' : '', x.z === i ? 'glowny' : '')).join('')}</span></div>`; }).join('')}</div>${WO.okupacjaWiecej ? WO.okupacjaWiecej() : ''}`;
   } });
 
   // ---- Bazy ----
-  const SKAD = { wplyw: 'dzięki wpływom', sojusz: 'u sojusznika', ultimatum: 'po ultimatum', traktat: 'po konferencji' };
+  const SKAD = { wplyw: 'dzięki wpływom', sojusz: 'u sojusznika', ultimatum: 'po ultimatum', traktat: 'po konferencji', kupiony: 'u opłacanego rządu' };
   zak.push({ id: 'bazy', nazwa: 'Bazy', temat: 'bazy', html: () => {
     const s = UI.stan, ja = UI.ja, moje = M.bazyNarodu(s, ja), obce = (s.bazyL || []).filter(b => b.k === ja && narod(b.n).zyje), wr = M.wrogowie(s, ja);
     const soj = M.sojusznicyTraktatowi(s, ja).filter(x => M.mocarstwo(s, x) && !moje.some(b => b.k === x));
@@ -115,20 +115,16 @@
 
   WO.dowodztwo = function (z) {
     if (z && zak.some(x => x.id === z)) teraz = z;
-    const Zk = zak.find(x => x.id === teraz) || zak[0], s = UI.stan, ja = UI.ja, ile = { fronty: M.wrogowie(s, ja).length, okupacja: M.okupacje(s, ja).length, bazy: M.bazyNarodu(s, ja).length, generalowie: M.armia(s, ja).gen.length, konferencja: M.konferencjaNarodu(s, ja) ? '!' : 0 };
-    const o = okno(`<h2>🎖️ Dowództwo ${temat(Zk.temat)}</h2>
-      <div class="zakladki wp-zakladki">${zak.map(x => `<button data-dozak="${x.id}" class="${x === Zk ? 'aktywna' : ''}">${x.nazwa}${ile[x.id] ? ` <small>${ile[x.id]}</small>` : ''}</button>`).join('')}</div>
-      ${Zk.html()}
-      <div class="stopka"><button data-otworz="wojsko">← Wojsko</button></div>`, { klasa: 'szerokie wp-okno kr-okno' });
-    WO.obsluz(o, () => WO.dowodztwo());
-    o.querySelectorAll('[data-dozak]').forEach(b => b.onclick = () => WO.dowodztwo(b.dataset.dozak));
+    const Zk = zak.find(x => x.id === teraz) || zak[0];
+    const o = okno(`<h2>${ikona('wojsko')} Wojsko ${temat(Zk.temat)}</h2>${WO.zakladkiWojska(Zk.id)}${Zk.html()}`, { klasa: 'szerokie wp-okno kr-okno' });
+    WO.obsluz(o, () => WO.dowodztwo()); WO.obsluzWojska(o);
     o.querySelectorAll('[data-otworz]').forEach(b => b.onclick = () => WO.otworz(b.dataset.otworz));
     if (Zk.po) Zk.po(o);
   };
-  // pasek w oknie „Wojsko”
-  WO.dowodztwoPasek = function () {
-    const s = UI.stan, ja = UI.ja, A = M.armia(s, ja), k = M.konferencjaNarodu(s, ja), op = M.okupacje(s, ja).length;
-    return `<div class="wp-cechy"><span>🎯 Wyszkolenie <b>${Math.round(A.wysz)}</b></span><span>🎖️ Doświadczenie <b>${Math.round(A.dosw)}</b> <small class="wyciszony">${esc(M.stopienWojska(A.dosw))}</small></span><span>Generałowie <b>${A.gen.length}</b></span><span>${GM.znak('baza')} Bazy <b>${M.bazyNarodu(s, ja).length}</b></span>${op ? `<span>Okupacja <b>${op}</b></span>` : ''}
-      <button class="maly glowny" data-dow="armia">Dowództwo</button><button class="maly" data-dow="generalowie">Generałowie</button><button class="maly" data-dow="bazy">Bazy</button>${op ? '<button class="maly" data-dow="okupacja">Okupacja</button>' : ''}${k ? '<button class="maly glowny" data-dow="konferencja">Konferencja pokojowa</button>' : ''}</div>`;
+  // jeden rząd zakładek dla całego okna „Wojsko”: operacje (js/interfejs.js) i wszystkie części dowództwa
+  WO.zakladkiWojska = function (wybrana) {
+    const s = UI.stan, ja = UI.ja, ile = { fronty: M.wrogowie(s, ja).length, okupacja: M.okupacje(s, ja).length, bazy: M.bazyNarodu(s, ja).length, generalowie: M.armia(s, ja).gen.length, konferencja: M.konferencjaNarodu(s, ja) ? '!' : 0 };
+    return `<div class="zakladki wp-zakladki">${[{ id: 'operacje', nazwa: 'Operacje' }].concat(zak).map(x => `<button data-dozak="${x.id}" class="${x.id === wybrana ? 'aktywna' : ''}">${x.nazwa}${ile[x.id] ? ` <b class="wp-ile spokojne">${ile[x.id]}</b>` : ''}</button>`).join('')}</div>`;
   };
+  WO.obsluzWojska = o => o.querySelectorAll('[data-dozak]').forEach(b => b.onclick = () => (b.dataset.dozak === 'operacje' ? P.wojska() : WO.dowodztwo(b.dataset.dozak)));
 });

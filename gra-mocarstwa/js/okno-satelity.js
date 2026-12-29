@@ -19,7 +19,7 @@
     const suwak = (id, nazwa, v, wynik) => `<label class="sat-suwak"><span>${nazwa}</span><input type="range" min="0" max="100" step="${F.krok}" value="${v}" data-suwak="${id}" aria-label="Ile procent"><b data-proc>${v}%</b><span class="zielony" data-wynik>${wynik}</span></label>`;
     const o = okno(`<h2>⛓ Państwo satelickie: ${NAZWA(k)} ${temat('satelity')}</h2>
       ${moi.length > 1 ? `<div class="zakladki">${moi.map(x => `<button data-sat="${x}" class="${x === k ? 'aktywna' : ''}">${NAZWA(x)}${M.nakazy(s, ja, x).op >= F.powstanie.od ? ' ⚠' : ''}</button>`).join('')}</div>` : ''}
-      ${M.mozeWcielic(s, ja, k) ? `<div class="szansa">🏴 Wygrana wojna: możesz jeszcze wcielić ten kraj do swojego państwa. ${przycisk('wciel', 'Wciel do mojego państwa', k, 'glowny', `Wcielić kraj: ${narod(k).nazwa}?\n\nCała jego ziemia będzie twoja, ale pod okupacją i z oporem ludności. Relacje ze światem spadną o ${M.mocarstwo(s, k) ? F.wcielenie.mocarstwo : F.wcielenie.relacje}.`, 'Wciel')}</div>` : ''}
+      ${M.mozeWcielic(s, ja, k) ? `<div class="szansa">🏴 Kraj podbity w wojnie. ${przycisk('wciel', 'Wciel do mojego państwa', k, 'glowny', `Wcielić kraj: ${narod(k).nazwa}?\n\nCała jego ziemia będzie twoja, ale pod okupacją i z oporem ludności. Relacje ze światem spadną o ${M.mocarstwo(s, k) ? F.wcielenie.mocarstwo : F.wcielenie.relacje}.`, 'Wciel')}</div>` : ''}
       <div class="sat-stan">
         <div><span>Opór</span><b class="${u.op >= F.powstanie.od ? 'czerwony' : ''}">${Math.round(u.op)} / 100</b>${pasek(u.op, F.powstanie.od)}<small class="${zm > 0 ? 'czerwony' : 'zielony'}">${zn(zm)} na turę</small></div>
         <div><span>Szansa powstania</span><b class="${sz ? 'czerwony' : 'zielony'}">${Math.round(sz * 100)}%</b><small class="wyciszony">na turę</small></div>
@@ -36,7 +36,8 @@
         ${przycisk('opozycja', `🔥 Zniszcz opozycję <small>${kasa(M.kosztOpozycjiSatelity(s, ja))} · opór −${Math.abs(R.opor)}</small>`, k, 'wojna')}
         ${przycisk('wojsko', `🪖 Oddaj wojsko <small>opór +${F.wojsko.opor}</small>`, k, 'wojna', `${narod(k).nazwa} ma oddać swoje wojsko?\n\nDostaniesz jego piechotę i ${Math.round(F.wojsko.sprzet * 100)}% sprzętu na stałe. Kraj zostanie bez obrony.`, 'Zabierz wojsko')}
       </div>
-      <div class="stopka"><button id="sat-wolne">🕊 Uwolnij</button><button id="sat-dyp">${ikona('dyplomacja')} Dyplomacja</button><button class="glowny" data-zamknij>Gotowe</button></div>`, { klasa: 'srednie wp-okno sat-okno' });
+      ${WO.satelitaWiecej ? WO.satelitaWiecej(k) : ''}
+      <div class="stopka"><button id="sat-wolne">🕊 Uwolnij</button><button id="sat-dyp">${ikona('dyplomacja')} Dyplomacja</button><button class="glowny" data-zamknij>Gotowe</button></div>`, { klasa: 'szerokie wp-okno sat-okno' });
     WO.obsluz(o, () => WO.satelita());
     o.querySelectorAll('[data-sat]').forEach(b => b.onclick = () => WO.satelita(b.dataset.sat));
     o.querySelectorAll('[data-suwak]').forEach(r => {

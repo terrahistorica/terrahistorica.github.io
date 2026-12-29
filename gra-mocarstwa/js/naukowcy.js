@@ -55,7 +55,7 @@
   Z.uczony = (stan, id) => lista(stan).find(u => u.id === id) || null;
   Z.uczeniPanstwa = (stan, n) => (stan.ucz ? Object.keys(stan.ucz.w).filter(id => stan.ucz.w[id][0] === n) : []);
   Z.wolniUczeni = stan => (stan.ucz ? stan.ucz.r : []);
-  Z.tempoGalezi = (stan, n, gal) => 1 + F.uczeni.tempo * Z.uczeniPanstwa(stan, n).filter(id => Z.uczony(stan, id) && Z.uczony(stan, id).gal === gal).length;
+  Z.tempoGalezi = (stan, n, gal) => 1 + F.uczeni.tempo * Z.uczeniPanstwa(stan, n).filter(id => Z.uczony(stan, id) && Z.uczony(stan, id).gal === gal).length + (Z.premiaUczelni ? Z.premiaUczelni(stan, n, gal) : 0);   // uczeni i uczelnie z tą specjalizacją
   Z.cenaUczonego = (stan, n, podkup) => zaokr((podkup ? F.uczeni.podkup.koszt : F.uczeni.koszt) * (1 + 0.25 * Z.uczeniPanstwa(stan, n).length) * doplata(stan.narody[n]));
   // państwo przyciąga ludzi nauki albo ich wypycha: około −1…+1
   Z.warunkiNauki = function (stan, n) {
@@ -118,7 +118,7 @@
     const P = Z.patentAktywny(stan, id);
     if (P) { if (!obca && P.n !== n && !P.pl.includes(n)) P.pl.push(n); return; }
     if (obca || (stan.pat || {})[id] || Z.ktoZna(stan, id).some(k => k !== n)) return;
-    (stan.pat = stan.pat || {})[id] = { n, do: stan.runda + F.patent.tury - 1, pl: [] };
+    (stan.pat = stan.pat || {})[id] = { n, do: stan.runda + F.patent.tury - 1, pl: [] }; N.licz.patenty = (N.licz.patenty || 0) + 1;
     raport(N, `📜 Przełom: „${x.T.nazwa}” to twój patent na ${tur(F.patent.tury)}. Następni będą płacić co turę.`);
     if (x.i >= 2) wpis(stan, `📜 Pierwsze na świecie: ${x.T.nazwa} (${N.nazwa}).`, 'wazne', [n]);
   };

@@ -1,5 +1,5 @@
 // ============================================================================
-//  MOCARSTWA – wielka ekspansja: wielkie projekty (jeden na obszar), panowanie nad obszarem, osady, zasięg wojsk z baz, surowce strategiczne i hel-3,
+//  MOCARSTWA – wielka ekspansja: wielkie projekty (jeden na obszar), osady, zasięg wojsk z baz, surowce strategiczne i hel-3,
 //  broń w kosmosie, premia dla pierwszego, protektoraty. Podstawa: js/ekspansja.js. Okno: js/okno-ekspansji-wielka.js. Objaśnienia: js/opisy.js.
 //  Stan: stan.eks.wlk = { projekt: właściciel }, stan.eks.pie = { sektor: kto był pierwszy }, stan.eks.s[sektor].os = { p: poziom osady, l: tys. mieszkańców },
 //    stan.eks.pros = [{ k, n, do }] (prośby o ochronę), stan.eks.prot = [{ k, n, od }], stan.eks.pom = [{ k, n, a }] (napadnięty protektorat),
@@ -10,40 +10,27 @@
   const Z = global.Mocarstwa, W = Z.wew, WP = Z.WPLYWY, X = Z.EKS, E = Z.ZASADY.ekspansja, { zaokr, ogr, wpis } = W;
   const F = E.wielka = {
     projekt: { od: 7, rata: 75, tury: 4, placowki: 2, poziom: 2, zwrot: 0.5 },
-    panowanie: { min: 3, czesc: 0.35 }, osada: { koszt: [0, 30, 55, 90], kasa: [0, 4, 9, 16], ludzie: [0, 5, 15, 40], moc: 0.12, wzrost: 0.25 },
+    osada: { koszt: [0, 30, 55, 90], kasa: [0, 4, 9, 16], ludzie: [0, 5, 15, 40], moc: 0.12, wzrost: 0.25 },
     zasieg: { bez: 0.65, z: 0.06 }, pierwszy: 0.15, hel: { reaktor: 10, koszt: 60, max: 3, mod: { podatki: 0.04, prad: 0.2 } },
     orbita: { rok: 2000, koszt: { cel: 35, tarcza: 55 }, max: 2, tarcza: 0.12, oslep: { koszt: 28, trwa: 2, co: 4, sila: 0.1, relacje: 18 } },
     protektorat: { max: 4, szansa: 0.07, czas: 2, surowce: 3, podatki: 0.01, relacje: 20, zdrada: 40, okolica: 8, sily: 0.8 }
   };
   Z.WIELKIE = {
     wyspy: { nazwa: 'Pływający port wojenny', ikona: '⚓', kor: { mod: { sila_flota: 0.2, podatki: 0.03 } }, zasieg: true, opis: 'twoje wojsko dociera wszędzie bez kary za odległość' },
-    arktyka: { nazwa: 'Wielki szlak północny', ikona: '🧊', kor: { mod: { podatki: 0.08, kontrakty: 0.1 } } },
-    grenlandia: { nazwa: 'Kopalnia pod lądolodem', ikona: '⛏️', kor: { sur: { rzadkie: 5, uran: 3, zelazo: 4 } } },
+    dzungle: { nazwa: 'Wielki bank roślin', ikona: '🌴', kor: { mod: { ludnosc: 0.2, poparcie: 0.8, wplywy: 0.05 }, sur: { rosliny: 2, zywnosc: 4 } } },
     oceany: { nazwa: 'Miasto na oceanie', ikona: '🌊', kor: { mod: { podatki: 0.05, ludnosc: 0.1 }, sur: { zywnosc: 5 }, kasa: 10 } },
-    kosmos: { nazwa: 'Elektrownia na orbicie', ikona: '🛰️', kor: { mod: { prad: 0.5, podatki: 0.06, sila: 0.04 } } },
-    antarktyda: { nazwa: 'Miasto nauki pod lodem', ikona: '🐧', kor: { mod: { nauka: 0.4 }, sur: { uran: 2, rzadkie: 2 } } },
-    budowy: { nazwa: 'Zielona pustynia', ikona: '🌴', kor: { mod: { ludnosc: 0.15, podatki: 0.05 }, sur: { zywnosc: 8 } } },
+    kanaly: { nazwa: 'Nowy wielki kanał', ikona: '🚢', kor: { mod: { podatki: 0.06, sila_flota: 0.08, kontrakty: 0.06 }, kasa: 12 } },
+    arktyka: { nazwa: 'Kopalnia pod lądolodem', ikona: '⛏️', kor: { mod: { podatki: 0.04 }, sur: { rzadkie: 5, uran: 3, ropa: 4 } } },
     cyber: { nazwa: 'Superkomputer świata', ikona: '💻', kor: { mod: { nauka: 0.3, zwiad: 0.05, kontrakty: 0.05, sila: 0.05 } } },
-    dzungle: { nazwa: 'Wielki bank roślin', ikona: '🌴', kor: { mod: { ludnosc: 0.2, poparcie: 0.8 }, sur: { rosliny: 2, zywnosc: 3 } } },
-    gory: { nazwa: 'Twierdza w chmurach', ikona: '⛰️', kor: { mod: { sila_wojsko: 0.12, nauka: 0.15 }, sur: { beryl: 1.5 } } },
-    korytarze: { nazwa: 'Kolej przez kontynenty', ikona: '🚄', kor: { mod: { kontrakty: 0.15, podatki: 0.05, zaop: 0.1 } } },
-    kanaly: { nazwa: 'Nowy wielki kanał', ikona: '🚢', kor: { mod: { podatki: 0.06, sila_flota: 0.08 }, kasa: 8 } }
-  };
-  // stała premia dla państwa, które prowadzi w większości zajętych sektorów obszaru
-  Z.PANOWANIE = {
-    wyspy: { sila_flota: 0.08, podatki: 0.02 }, bieguny: { nauka: 0.08 }, arktyka: { podatki: 0.04, kontrakty: 0.04 }, grenlandia: { zloza: 0.08 }, oceany: { podatki: 0.04, kontrakty: 0.05 },
-    kosmos: { zwiad: 0.05, sila: 0.05 }, antarktyda: { nauka: 0.12 }, budowy: { prad: 0.15, podatki: 0.02 }, cyber: { nauka: 0.1, podatki: 0.03 },
-    dzungle: { ludnosc: 0.1, wplywy: 0.04 }, gory: { zloza: 0.06, sila_lotnictwo: 0.04 }, korytarze: { kontrakty: 0.06, podatki: 0.02 }, kanaly: { podatki: 0.03, sila_flota: 0.05 }
+    antarktyda: { nazwa: 'Miasto nauki pod lodem', ikona: '🐧', kor: { mod: { nauka: 0.45 }, sur: { uran: 2, rzadkie: 2, iryd: 0.8 } } },
+    kosmos: { nazwa: 'Elektrownia na orbicie', ikona: '🛰️', kor: { mod: { prad: 0.5, podatki: 0.07, sila: 0.04 } } }
   };
   const zle = blad => ({ ok: false, blad }), naz = (stan, n) => stan.narody[n].nazwa, czlowiek = N => N.gracz === 'czlowiek', raport = (N, t) => { if (czlowiek(N)) N.raport.push(t); }, tur = X.tur, moje = X.moje, ek = X.ek;
   const NIC = {}, eks = (stan, n) => stan.narody[n].eks || NIC, rok = stan => Z.scen(stan).rok, plac = (stan, n, k) => { const N = stan.narody[n], c = X.cena(stan, n, k); if (N.skarb < c) return `Za mało pieniędzy (potrzeba ${Z.kasa(c)}).`; N.skarb = zaokr(N.skarb - c); return null; };
   const los = stan => { let t = (stan.losEw = ((stan.losEw === undefined ? (stan.ziarno || 1) ^ 0x1F83D9AB : stan.losEw) + 0x6D2B79F5) | 0); t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
   const zmiana = (stan, kto) => { stan.eks.v++; X.odswiez(stan, kto); };
 
-  // ---- Surowce strategiczne: dużo ich w Arktyce, na dnie, na Grenlandii i w kosmosie; najlepszy sprzęt bez nich nie powstanie -------------------------
-  { const duzo = new Set(['arktyka', 'grenlandia', 'oceany', 'kosmos', 'antarktyda']), dod = { laptiew: { uran: 1 }, basen: { uran: 1.2 }, grlPd: { uran: 1 }, antEnderby: { uran: 1 } };
-    for (const [id, S] of Object.entries(Z.SEKTORY)) { if (!duzo.has(S.o)) continue; for (const l of [(S.kor || {}).sur, S.korSur]) if (l) for (const k of ['rzadkie', 'uran', 'kobalt']) if (l[k]) l[k] = Math.round(l[k] * 1.8 * 100) / 100; if (dod[id]) { const c = S.korSur || (S.kor.sur = S.kor.sur || {}); Object.assign(c, dod[id]); } }
-    for (const [id, h] of Object.entries({ ksBiegun: 0.8, ksSpokoj: 1.4, ksBurze: 1.2, ksTyl: 0.8 })) if (Z.SEKTORY[id]) { const S = Z.SEKTORY[id]; S.hel = h; S.kor.sur = Object.assign({}, S.kor.sur, { hel3: h }); } }
+  // ---- Surowce strategiczne: dużo ich w Arktyce, na dnie oceanu i w kosmosie; najlepszy sprzęt bez nich nie powstanie -------------------------
   Z.STRATEGICZNE = { f35: { rzadkie: 0.08 }, f22: { rzadkie: 0.3 }, b2: { rzadkie: 1 }, patriot: { rzadkie: 0.5 }, virginia: { uran: 1.5, rzadkie: 1 }, columbia: { uran: 3, rzadkie: 2 }, ford: { uran: 3, rzadkie: 4 } };
   { const koszt = Z.kosztZamowienia; Z.kosztZamowienia = function (stan, n, typ, ile, od) { const k = koszt(stan, n, typ, ile, od), S = Z.STRATEGICZNE[typ]; if (!k || !S || rok(stan) < 2000 || !Z.mocarstwo(stan, n)) return k; const sur = Object.assign({}, k.sur); for (const [s, q] of Object.entries(S)) sur[s] = Math.ceil((sur[s] || 0) + q * ile - 1e-9); return Object.assign({}, k, { sur }); }; }
 
@@ -52,16 +39,13 @@
   X.nowaPlacowka.push((stan, n, id) => { const p = stan.eks.pie = stan.eks.pie || {}; if (!p[id]) { p[id] = n; zmiana(stan, [n]); } });
   X.moc.push((stan, n, id) => (Z.pierwszyWSektorze(stan, id) === n ? 1 + F.pierwszy : 1));
 
-  // ---- Panowanie nad obszarem ----------------------------------------------------------------------------------------------------------------
+  // ---- Projekty, reaktory, osady i protektoraty w dochodzie (władza nad obszarem: js/ekspansja-koalicje.js) ----
   Z.udzialWObszarze = function (stan, o) { const w = {}, l = Z.sektory(stan, o); let zajete = 0; for (const id of l) { const n = Z.prowadzi(stan, id); if (n) { zajete++; w[n] = (w[n] || 0) + 1; } } return { w, zajete, razem: l.length }; };
-  Z.potrzebaPanowania = (stan, o) => { const u = Z.udzialWObszarze(stan, o); return Math.max(Math.min(F.panowanie.min, u.razem), Math.ceil(u.razem * F.panowanie.czesc), Math.floor(u.zajete / 2) + 1); };
-  Z.panujeNad = function (stan, o) { if (!stan.eks) return null; const u = Z.udzialWObszarze(stan, o), n = Object.keys(u.w).sort((a, b) => u.w[b] - u.w[a] || (a < b ? -1 : 1))[0]; return n && u.w[n] >= Z.potrzebaPanowania(stan, o) ? n : null; };
   X.korzysci.push((stan, n, dodaj) => {
-    if (Z.placowkiEkspansji(stan, n).length) for (const o of Z.obszary(stan)) if (Z.PANOWANIE[o] && Z.panujeNad(stan, o) === n) dodaj({ mod: Z.PANOWANIE[o] });
     for (const [id, w] of Object.entries((stan.eks || {}).wlk || {})) if (w === n) dodaj(Z.WIELKIE[id].kor);
     const e = eks(stan, n); if (e.reak) dodaj({ mod: F.hel.mod }, e.reak);
     if (e.orb2 && e.orb2.cel && !(e.slep >= stan.runda)) dodaj({ mod: { sila_lotnictwo: 0.05, sila_wojsko: 0.03 } }, e.orb2.cel);
-    for (const id of Object.keys((stan.eks || {}).s || {})) { const os = stan.eks.s[id].os; if (os && Z.prowadzi(stan, id) === n && !Z.impas(stan, id)) dodaj({ kasa: F.osada.kasa[os.p] * Math.min(1, os.l / F.osada.ludzie[os.p]) }); }
+    for (const id of Object.keys((stan.eks || {}).s || {})) { const os = stan.eks.s[id].os; if (os && Z.prowadzi(stan, id) === n && !Z.impas(stan, id)) dodaj({ kasa: Z.dochodOsady(id, os.p) * Math.min(1, os.l / F.osada.ludzie[os.p]) }); }
     const pr = Z.protektoraty(stan, n).length; if (pr) dodaj({ mod: { podatki: F.protektorat.podatki } }, pr);
   });
 
@@ -70,9 +54,11 @@
   Z.wlascicielProjektu = (stan, id) => ((stan.eks || {}).wlk || {})[id] || null;
   Z.budowaProjektu = (stan, n) => eks(stan, n).bud || null;
   Z.rataProjektu = (stan, n, id) => zaokr(X.cena(stan, n, F.projekt.rata) + (Z.materialyRaty ? Z.materialyRaty(stan, n, id || (Z.budowaProjektu(stan, n) || {}).id).doplata : 0));   // rata + dopłata za brakujące materiały (js/ekspansja-swiat.js)
+  // od której tury można zacząć (nie wcześniej, niż otworzy się obszar) i co już jest: { od, ile: [masz, trzeba] placówek, poz: [najwyższy, trzeba] }
+  Z.wymogiProjektu = function (stan, n, id) { const P = F.projekt, l = Z.sektory(stan, id).map(x => Z.poziomPlacowki(stan, n, x)).filter(Boolean); return { od: Math.max(P.od, stan.misja || !Z.otwarcieObszaru ? 0 : Z.otwarcieObszaru(id)), ile: [l.length, P.placowki], poz: [Math.max(0, ...l), P.poziom] }; };
   Z.bladProjektu = function (stan, n, id) {
-    const P = F.projekt, W0 = Z.wlascicielProjektu(stan, id); if (!Z.wielkieProjekty(stan).includes(id)) return 'Nie ma takiego projektu.'; if (!Z.mocarstwo(stan, n)) return 'Tylko dla mocarstw.'; if (W0) return W0 === n ? 'Projekt jest już twój.' : `Pierwszy skończył: ${naz(stan, W0)}.`; if (stan.runda < P.od) return `Od tury ${P.od}.`;
-    const b = Z.budowaProjektu(stan, n); if (b) return b.id === id ? 'Budowa trwa.' : 'Budujesz już inny wielki projekt.'; const l = Z.sektory(stan, id).filter(x => Z.poziomPlacowki(stan, n, x)); if (l.length < P.placowki || !l.some(x => Z.poziomPlacowki(stan, n, x) >= P.poziom)) return `Potrzebne ${P.placowki} placówki w tym obszarze, w tym jedna na poziomie ${P.poziom}.`;
+    const P = F.projekt, W0 = Z.wlascicielProjektu(stan, id); if (!Z.wielkieProjekty(stan).includes(id)) return 'Nie ma takiego projektu.'; if (!Z.mocarstwo(stan, n)) return 'Tylko dla mocarstw.'; if (W0) return W0 === n ? 'Projekt jest już twój.' : `Pierwszy skończył: ${naz(stan, W0)}.`; const Q = Z.wymogiProjektu(stan, n, id); if (stan.runda < Q.od) return `Od tury ${Q.od}.`;
+    const b = Z.budowaProjektu(stan, n); if (b) return b.id === id ? 'Budowa trwa.' : 'Budujesz już inny wielki projekt.'; if (Q.ile[0] < Q.ile[1] || Q.poz[0] < Q.poz[1]) return `Potrzebne ${P.placowki} placówki w tym obszarze, w tym jedna na poziomie ${P.poziom}.`;
     const c = Z.rataProjektu(stan, n, id); return stan.narody[n].skarb < c ? `Za mało pieniędzy (potrzeba ${Z.kasa(c)}).` : null;
   };
   X.akcje.projekt = function (stan, n, a, N) { const b = Z.bladProjektu(stan, n, a.p); if (b) return zle(b); const c = Z.rataProjektu(stan, n, a.p); N.skarb = zaokr(N.skarb - c); Z.zuzyjRate(stan, n, a.p); ek(stan); moje(N).bud = { id: a.p, za: F.projekt.tury - 1, wst: c }; wpis(stan, `🏗️ ${N.nazwa} zaczyna wielki projekt: ${Z.WIELKIE[a.p].nazwa}.`, 'wazne', X.mocarstwa(stan)); return { ok: true, tekst: `${Z.WIELKIE[a.p].nazwa}: budowa zaczęta. Co turę ${Z.kasa(c)}, jeszcze ${tur(F.projekt.tury - 1)}.` }; };
@@ -85,7 +71,8 @@
   }
 
   // ---- Osady ----------------------------------------------------------------------------------------------------------------------------------------
-  const bezOsad = S => S.o === 'cyber' || S.o === 'budowy' || S.o === 'bieguny' || S.o === 'korytarze' || S.o === 'kanaly' || S.mars || S.kabel || S.lowisko || S.tylkoWyprawa;
+  const bezOsad = S => ['cyber', 'bieguny', 'kanaly', 'oceany'].includes(S.o) || S.tama || S.tylkoWyprawa;
+  Z.dochodOsady = (id, p) => Math.round(F.osada.kasa[p] * Z.SEKTORY[id].koszt * 10) / 10;   // droższe miejsce, bogatsza osada
   Z.osada = (stan, id) => (((stan.eks || {}).s || {})[id] || {}).os || null;
   Z.bladOsady = function (stan, n, id) { const S = Z.SEKTORY[id], o = Z.osada(stan, id); if (!S || !Z.jestSektor(stan, id) || bezOsad(S)) return 'Tu nie powstanie osada.'; if (Z.prowadzi(stan, id) !== n) return 'Musisz prowadzić w tym sektorze.'; if (Z.poziomPlacowki(stan, n, id) < 3) return 'Potrzebna placówka poziomu 3.'; if (o && o.p >= 3) return 'Najwyższy poziom.'; if (o && o.r === stan.runda) return 'Raz na turę.'; const c = Z.cenaOsady(stan, n, id); return stan.narody[n].skarb < c ? `Za mało pieniędzy (potrzeba ${Z.kasa(c)}).` : null; };
   Z.mozeBycOsada = id => !!Z.SEKTORY[id] && !bezOsad(Z.SEKTORY[id]);
@@ -104,7 +91,7 @@
   { const front = Z.mnoznikFrontu; Z.mnoznikFrontu = (stan, n, x) => { const v = front(stan, n, x); return !stan.eks || !Z.wWojnie(stan, n, x) ? v : v * Z.karaZasiegu(stan, n, x) * (eks(stan, n).slep >= stan.runda ? 1 - F.orbita.oslep.sila : 1); }; }
 
   // ---- Hel-3 i reaktory ------------------------------------------------------------------------------------------------------------------------------------
-  Z.helNaTure = (stan, n) => (stan.eks && Z.jestKosmos && Z.jestKosmos(stan) ? Math.round(Z.sektory(stan, 'kosmos').reduce((a, id) => a + (Z.SEKTORY[id].hel && Z.prowadzi(stan, id) === n ? Z.SEKTORY[id].hel * Z.mocSektora(stan, n, id) : 0), 0) * 10) / 10 : 0);
+  Z.helNaTure = (stan, n) => (stan.eks ? Math.round((Z.korzysciEkspansji(stan, n).sur.hel3 || 0) * 10) / 10 : 0);
   Z.bladReaktora = (stan, n) => { const e = eks(stan, n), H = F.hel; return !Z.mocarstwo(stan, n) ? 'Tylko dla mocarstw.' : (e.reak || 0) >= H.max ? `Najwyżej ${H.max} reaktory.` : stan.narody[n].sur.hel3 < H.reaktor ? `Potrzeba ${Z.ilosc('hel3', H.reaktor)} helu-3 (masz ${Z.ilosc('hel3', stan.narody[n].sur.hel3 || 0)}).` : stan.narody[n].skarb < X.cena(stan, n, H.koszt) ? `Za mało pieniędzy (potrzeba ${Z.kasa(X.cena(stan, n, H.koszt))}).` : null; };
   X.akcje.reaktor = function (stan, n, a, N) { const b = Z.bladReaktora(stan, n); if (b) return zle(b); plac(stan, n, F.hel.koszt); N.sur.hel3 -= F.hel.reaktor; moje(N).reak = (N.eks.reak || 0) + 1; zmiana(stan, [n]); return { ok: true, tekst: `Reaktor na hel-3 działa (${N.eks.reak} z ${F.hel.max}).` }; };
 

@@ -32,9 +32,9 @@
     wybory: { co: 10, pierwsze: 10, baza: 35, poparcie: 0.7, grupy: 0.15, opozycja: 4, zmeczenie: 6, zmeczenieMax: 18, blad: 8, min: 12, max: 70, kampania: { koszt: 5, wzrost: 0.5, ile: 3, max: 3, tury: 4 } },
     zadania: { po: 2, co: 3, czas: 4, budynki: 0.3, strajk: 2, poparcie: -1, nagroda: 0.6, max: 3 },   // żądania partii rządzącej
     przewrot: { dyktatura: 0.4, od: 6, poparcie: -2, szansa: 0.04, zaKrok: 0.03, wojsko: 0.05, spokoj: 10, skarb: 0.25, ministrowie: 2, ustroj: 0.5 },
-    // liceum i uczelnia (liczby przy pełnej wartości budynku, poziom 2): rekrut = z jakim doświadczeniem (0–100) przychodzą nowi żołnierze, badacze = doświadczenie naukowców na turę (js/nauka.js),
-    // uczelnia = uczelnie w kraju pracują lepiej, wojsko = lepsze ćwiczenia
-    szkoly: { uczelnia: { liceum: 0.2 }, uczelniaMax: 1, poparcie: { liceum: 0.16 }, poparcieMax: 1, pkb: { liceum: 0.0014 }, pkbMax: 0.15, wojsko: { liceum: 0.06, uczelnia: 0.04 }, wojskoMax: 0.5, rekrut: { liceum: 6, uczelnia: 4 }, rekrutMax: 60, badacze: { liceum: 0.15, uczelnia: 0.5, centrum: 0.7, laboratorium: 0.5 } }
+    // szkoły (liczby przy pełnej wartości budynku, poziom 2): poparcie z liceów i doświadczenie, którego co turę nabierają naukowcy (js/nauka.js);
+    // kierunki liceów i specjalizacje uczelni: ZASADY.szkoly w js/budynki.js; pkbMax = najwyższe „wykształcenie” ze starych zapisów
+    szkoly: { poparcie: { liceum: 0.16 }, poparcieMax: 1, pkbMax: 0.15, badacze: { uczelnia: 0.5, centrum: 0.7, laboratorium: 0.5 } }
   };
   Z.haki.poparcie = Z.haki.poparcie || [];
 
@@ -67,8 +67,26 @@
     1962: { 365: 'dyktatura', 710: 'dyktatura', 265: 'dyktatura', 290: 'dyktatura', 345: 'dyktatura', 40: 'dyktatura', 651: 'dyktatura', 230: 'dyktatura', 770: 'dyktatura', 850: 'dyktatura', 732: 'dyktatura', 630: 'monarchia', 670: 'monarchia' }
   };
 
+  // mniejsze kraje: tylko dyktatury (kto podbija dyktaturę, ten mniej złości demokracje – Z.urazPodboju)
+  const DYKTATURY = {
+    2026: 'BLR PRK CUB VEN NIC AFG MMR LAO KHM TKM TJK UZB KAZ AZE DZA LBY SDN SSD ERI ETH DJI UGA RWA BDI COD COG CMR TCD CAF GNQ GAB GIN MLI BFA NER TGO ZWE AGO YEM SYR',
+    1936: '350 235 310 345 355 366 367 368 712 42 90 92 91 93 101 135 145 150', 1914: '101 90',
+    1945: '235 339 712 42 93 91 150 145 355 360', 1962: '235 310 315 355 360 339 712 731 816 817 800 775 713 41 93 150 652 645 625 452 438 432'
+  };
+  for (const [r, l] of Object.entries(DYKTATURY)) for (const k of l.split(' ')) Z.USTROJ_KRAJU[r][k] = Z.USTROJ_KRAJU[r][k] || 'dyktatura';
+
   // ---- Grupy społeczne ----
   Z.GRUPY = { woj: { nazwa: 'Wojsko', ikona: '🎖️' }, biz: { nazwa: 'Biznes', ikona: '💼' }, rob: { nazwa: 'Robotnicy', ikona: '🔧' }, wie: { nazwa: 'Wieś', ikona: '🌾' } };
+
+  // grupy ustaw w oknie: kolejność grup i ustaw w grupie (przeciwne ustawy obok siebie)
+  Z.GRUPY_USTAW = [
+    ['💰 Gospodarka i podatki', ['rynek', 'nacjonalizacja', 'prywatyzacja', 'ulgi', 'antykor']],
+    ['🚢 Handel i granice', ['handel', 'cla', 'inwestorzy', 'imigracja', 'granice']],
+    ['🧰 Praca i edukacja', ['placa', 'dzien', 'nadgodziny', 'zawody', 'studia']],
+    ['🏥 Pomoc społeczna i media', ['zdrowie', 'emerytury', 'prasa', 'cenzura', 'propaganda']],
+    ['🌾 Wieś, energia i surowce', ['wies', 'rolna', 'gornicza', 'oze', 'kartki']],
+    ['🪖 Wojsko i służby', ['pobor', 'zawodowa', 'zbrojenia', 'rozbrojenie', 'sluzby']]
+  ];
 
   // ---- Ustawy: 30 do wyboru, naraz 8, dwie zmiany na turę; nie = wykluczają się; ustroj = tylko w tych ustrojach ----
   Z.USTAWY = {
@@ -146,6 +164,36 @@
   Z.skutkiMinistra = (r, m) => dodajMod(dodajMod({}, Z.RESORTY[r].zawody[m.z].mod), Z.CHARAKTERY_MINISTROW[m.c].mod);
   Z.cenaMinistra = (stan, n, r, m) => zaokr(K.ministrowie.koszt * Z.CHARAKTERY_MINISTROW[m.c].cena * doplata(stan.narody[n]));
 
+  // Gotowe zestawy ministrów: z obecnych kandydatów (i z tych, którzy już pracują) gra wybiera na każde stanowisko najlepszego według wag zestawu.
+  // Waga liczy się od „jednostki” skutku (JEDN), żeby 5% podatków i 0,3 nauki dało się porównać; reszta = waga skutków spoza listy, cena = kara za drogich
+  const JEDN = { podatki: 0.05, pkb: 0.05, koszty: 0.04, budowa: 0.07, kontrakty: 0.08, zagranica: 0.2, fabryki: 0.14, prad: 0.08, zuzycie: 0.08, zloza: 0.08, farmy: 0.25, ludnosc: 0.25, korupcja: 0.025, poparcie: 0.5, sila: 0.05, rekrut: 0.15, sprzet: 0.06, doswiadczenie: 0.4,
+    zaop: 0.1, sila_wojsko: 0.08, sila_lotnictwo: 0.09, sila_flota: 0.11, nauka: 0.3, wplywy: 0.1, dyplo: 0.06, wywiad: 0.12, straz: 0.06, duchy: 0.12, zwiad: 0.05 };
+  Z.PAKIETY_MINISTROW = {
+    gospodarka: { nazwa: 'Rząd progospodarczy', ikona: '🏭', wagi: { podatki: 10, pkb: 10, koszty: 9, budowa: 6, kontrakty: 5, zagranica: 5, zloza: 5, prad: 4, zuzycie: 3, farmy: 2, ludnosc: 3, korupcja: 4, fabryki: 1, nauka: 2 }, reszta: 0.3 },
+    rownowaga:  { nazwa: 'Rząd zrównoważony', ikona: '⚖️', wagi: { podatki: 5, pkb: 5, koszty: 5, poparcie: 4.5, korupcja: 4.5, sila: 4, nauka: 4, wplywy: 4, dyplo: 4, budowa: 4 }, reszta: 2.5, gr: 0.06 },
+    wojsko:     { nazwa: 'Rząd wojskowy', ikona: '⚔️', wagi: { sila: 10, sila_lotnictwo: 6, sila_flota: 6, sila_wojsko: 6, sprzet: 7, fabryki: 8, rekrut: 6, doswiadczenie: 6, zaop: 5, straz: 5, wywiad: 4, duchy: 3, zwiad: 3, koszty: 3, podatki: 3 }, reszta: 0.4 },
+    nauka:      { nazwa: 'Rząd naukowy', ikona: '🔬', wagi: { nauka: 12, pkb: 4, koszty: 5, podatki: 4, korupcja: 3, zwiad: 3, wywiad: 2, budowa: 4, prad: 3, ludnosc: 2 }, reszta: 0.6 },
+    dyplomacja: { nazwa: 'Rząd dyplomatyczny', ikona: '🤝', wagi: { wplywy: 11, dyplo: 11, zagranica: 5, kontrakty: 6, zwiad: 4, poparcie: 4, podatki: 3, koszty: 3, duchy: 3 }, reszta: 0.5 }
+  };
+  const ocenaMinistra = (P, r, m) => {
+    let w = -(Z.CHARAKTERY_MINISTROW[m.c].cena - 1) * 0.5;
+    for (const [k, v] of Object.entries(Z.skutkiMinistra(r, m))) w += (P.wagi[k] || P.reszta) * v / (JEDN[k] || 0.1) * (Z.SKUTKI[k][2]);
+    for (const v of Object.values(Z.RESORTY[r].zawody[m.z].gr || {})) w += v * (P.gr || 0.02);
+    return w;
+  };
+  // { sklad: { resort: minister }, nowi: [{ r, m, cena }], mod, gr (łączne skutki całego rządu), cena }
+  Z.pakietMinistrow = function (stan, n, id) {
+    const P = Object.prototype.hasOwnProperty.call(Z.PAKIETY_MINISTROW, id) ? Z.PAKIETY_MINISTROW[id] : null, kr = Z.kraj(stan, n); if (!P || !kr) return null;
+    const w = { sklad: {}, nowi: [], mod: {}, gr: {}, cena: 0 };
+    for (const r of Object.keys(Z.RESORTY)) {
+      const jest = kr.min[r], l = (kr.kand[r] || []).map(m => [m, ocenaMinistra(P, r, m)]).sort((a, b) => b[1] - a[1])[0];
+      const m = jest && (!l || ocenaMinistra(P, r, jest) >= l[1] - 0.5) ? jest : l && l[0]; if (!m) continue;
+      w.sklad[r] = m; dodajMod(w.mod, Z.skutkiMinistra(r, m)); dodajMod(w.gr, Z.RESORTY[r].zawody[m.z].gr);
+      if (m !== jest) { const c = Z.cenaMinistra(stan, n, r, m); w.nowi.push({ r, m, cena: c }); w.cena = zaokr(w.cena + c); }
+    }
+    return w;
+  };
+
   // ---- Partie (tylko demokracje). Gracz prowadzi konserwatystów; inna partia u władzy ma skutki i stawia żądania ----
   Z.PARTIE = {
     kons: { nazwa: 'Partia konserwatywna', kolor: '#5b8def', mod: {}, gr: {} },
@@ -168,6 +216,7 @@
 
   // ---- Stan kraju -----------------------------------------------------------------------------------------------------------
   Z.kraj = (stan, n) => { const N = stan.narody[n]; return (N && N.kr) || null; };
+  Z.ustroj = (stan, n) => (stan.narody[n] && stan.narody[n].kr && stan.narody[n].kr.u) || Z.ustrojKraju(stan, n);   // ustrój teraz (mocarstwo mogło go zmienić)
   Z.ustrojKraju = (stan, n) => ((Z.USTROJ_KRAJU[Z.daneScen(stan)] || {})[n]) || 'demokracja';
   function kandydaci(stan, kr, r) {
     const z = Object.keys(Z.RESORTY[r].zawody), c = Object.keys(Z.CHARAKTERY_MINISTROW), l = [];
@@ -221,14 +270,9 @@
   });
   WP.mnozniki.push((stan, n) => { const v = (stan.narody[n].mod || {}).wplywy; return v ? ['polityka w twoim kraju', 1 + v] : null; });
 
-  // ---- Licea i uczelnie: lepsi rekruci i ćwiczenia, bardziej doświadczeni naukowcy, PKB powoli rośnie (N.wyk) ----
+  // ---- Szkoły: doświadczenie, którego co turę nabierają naukowcy ----
   const zSzkol = (stan, n, S, max) => Math.min(max, Object.entries(S).reduce((a, [typ, v]) => a + (stan.narody[n].bud[typ] ? v * Z.mocBudynkow(stan, n, typ) : 0), 0));
-  Z.premiaSzkol = (stan, n) => zSzkol(stan, n, K.szkoly.uczelnia, K.szkoly.uczelniaMax);
-  Z.premiaSzkolWojska = (stan, n) => zSzkol(stan, n, K.szkoly.wojsko, K.szkoly.wojskoMax);
-  // doświadczenie (0–100), z jakim przychodzą nowi żołnierze (js/wojna.js), i doświadczenie, którego co turę nabierają naukowcy (js/nauka.js)
-  Z.doswiadczenieRekrutow = (stan, n) => zSzkol(stan, n, K.szkoly.rekrut, K.szkoly.rekrutMax);
   Z.naukaBadaczy = (stan, n) => zSzkol(stan, n, K.szkoly.badacze, 100);
-  Z.wyksztalcenieTura = (stan, n) => zSzkol(stan, n, K.szkoly.pkb, 1);
 
   // ---- Grupy: zadowolenie, do którego dążą -------------------------------------------------------------------------------
   // [{ opis, v }] dla jednej grupy; suma + start = cel
@@ -381,8 +425,6 @@
 
   // ---- Tura --------------------------------------------------------------------------------------------------------------------------
   Z.haki.tura.push((stan, n, N) => {
-    const S = K.szkoly, w = Z.wyksztalcenieTura(stan, n);
-    if (w > 0) N.wyk = Math.min(S.pkbMax, Math.round(((N.wyk || 0) + w) * 1e5) / 1e5);
     if (!N.kr) { if (Z.mocarstwo(stan, n)) nowyKraj(stan, n); else return; }
     const kr = N.kr, m = N.mod || {};
     if (m.dyplo) dodajUlamek(N, 'dyplomacja', m.dyplo);
@@ -405,7 +447,9 @@
   Z.haki.upadek.push((stan, n) => { const N = stan.narody[n]; delete N.kr; delete N.mod; });
 
   // ile zmian ustaw zostało w tej turze
-  Z.zostaloUstaw = (stan, n) => { const kr = stan.narody[n].kr; return !kr ? 0 : Math.max(0, K.ustawy.naTure - (kr.ustR === stan.runda ? kr.ustN || 1 : 0)); };
+  Z.limitZmianUstaw = (stan, n) => K.ustawy.naTure + Z.zRozmiaru(stan, n, 'ustawy');
+  Z.limitUstaw = (stan, n) => K.ustawy.max + Z.zRozmiaru(stan, n, 'ustawyMax');
+  Z.zostaloUstaw = (stan, n) => { const kr = stan.narody[n].kr; return !kr ? 0 : Math.max(0, Z.limitZmianUstaw(stan, n) - (kr.ustR === stan.runda ? kr.ustN || 1 : 0)); };
   const zmianaUstaw = (stan, kr) => { kr.ustN = kr.ustR === stan.runda ? (kr.ustN || 1) + 1 : 1; kr.ustR = stan.runda; };
 
   // ---- Akcje -------------------------------------------------------------------------------------------------------------------------
@@ -417,7 +461,7 @@
     if (U.ustroj && !U.ustroj.includes(kr.u)) return `Ustrój: ${Z.USTROJE[kr.u].nazwa.toLowerCase()} – tej ustawy nie ma.`;
     const x = kr.ust.find(u => (U.nie || []).includes(u.id));
     if (x) return `Wyklucza się z ustawą „${Z.USTAWY[x.id].nazwa}”.`;
-    if (kr.ust.length >= K.ustawy.max) return `Działa już ${K.ustawy.max} ustaw.`;
+    if (kr.ust.length >= Z.limitUstaw(stan, n)) return `Działa już ${Z.limitUstaw(stan, n)} ustaw.`;
     if (!Z.zostaloUstaw(stan, n)) return `Najwyżej ${K.ustawy.naTure} zmiany ustaw na turę.`;
     return N.skarb < Z.cenaUstawy(stan, n) ? 'Za mało pieniędzy.' : null;
   };
@@ -463,6 +507,13 @@
       plac(N, c); kr.min[a.r] = { z: m.z, c: m.c, od: stan.runda }; kr.kand[a.r] = kr.kand[a.r].filter(x => x !== m);
       return ok(`Nowy minister – ${Z.RESORTY[a.r].nazwa.toLowerCase()}: ${Z.nazwaMinistra(a.r, m)}.`);
     }
+    if (a.co === 'pakietMin') {   // cały zestaw ministrów naraz
+      const P = Z.pakietMinistrow(stan, n, a.id); if (!P) return zle('Nie ma takiego zestawu.');
+      if (!P.nowi.length) return zle('Ten rząd już pracuje.');
+      if (N.skarb < P.cena) return zle(`Za mało pieniędzy (potrzeba ${Z.kasa(P.cena)}).`);
+      plac(N, P.cena); for (const x of P.nowi) { kr.min[x.r] = { z: x.m.z, c: x.m.c, od: stan.runda }; kr.kand[x.r] = kr.kand[x.r].filter(q => q !== x.m); }
+      return ok(`${Z.PAKIETY_MINISTROW[a.id].nazwa}: ${P.nowi.length} ${P.nowi.length === 1 ? 'nowy minister' : P.nowi.length < 5 ? 'nowi ministrowie' : 'nowych ministrów'}.`);
+    }
     if (a.co === 'dymisja') {
       if (!Z.RESORTY[a.r] || !kr.min[a.r]) return zle('To stanowisko jest wolne.');
       delete kr.min[a.r]; return ok(`Minister odwołany: ${Z.RESORTY[a.r].nazwa.toLowerCase()}.`);
@@ -494,8 +545,8 @@
     // ustawy i ministrowie: także na liście przed końcem tury (tylko gdy da się to teraz zrobić)
     const stacM = wolne && Object.keys(Z.RESORTY).some(r => !kr.min[r] && (kr.kand[r] || []).some(m => Z.cenaMinistra(stan, n, r, m) <= N.skarb));
     if (stacM && stan.runda > 1) dodaj({ id: 'min', w: 58, t: `Wolne stanowiska ministrów: ${wolne}. Kandydaci czekają.`, okno: 'kraj:ministrowie', wazne: true });
-    const zostalo = Math.min(Z.zostaloUstaw(stan, n), K.ustawy.max - kr.ust.length);
-    if (zostalo > 0 && stan.runda > 1 && Object.keys(Z.USTAWY).some(id => !Z.bladUstawy(stan, n, id))) dodaj({ id: 'ust', w: 57, t: `Ustawy: ${kr.ust.length} z ${K.ustawy.max}. W tej turze możesz jeszcze uchwalić ${zostalo === 1 ? 'jedną' : 'dwie'}.`, okno: 'kraj:ustawy', wazne: true });
+    const zostalo = Math.min(Z.zostaloUstaw(stan, n), Z.limitUstaw(stan, n) - kr.ust.length);
+    if (zostalo > 0 && stan.runda > 1 && Object.keys(Z.USTAWY).some(id => !Z.bladUstawy(stan, n, id))) dodaj({ id: 'ust', w: 57, t: `Ustawy: ${kr.ust.length} z ${Z.limitUstaw(stan, n)}. W tej turze możesz jeszcze uchwalić ${zostalo === 1 ? 'jedną' : 'dwie'}.`, okno: 'kraj:ustawy', wazne: true });
     for (const g of Object.keys(kr.gr)) if (kr.gr[g] < K.grupy.nisko) dodaj({ id: 'gr:' + g, w: 55, t: `${Z.GRUPY[g].nazwa}: niezadowolenie rośnie. Sprawdź powody.`, okno: 'kraj' });
     const r = Z.ryzykoPrzewrotu(stan, n);
     if (r > 0) dodaj({ id: 'przewrot', w: 87, t: `Grozi ci przewrót: ${Math.round(r * 100)}% na turę. Popraw poparcie albo nastroje w wojsku.`, okno: 'kraj' });
@@ -521,7 +572,7 @@
       const zad = kr.zad ? kr.zad.w.filter(x => !Z.spelnione(stan, n, x)) : [], chroni = new Set(kr.zad ? kr.zad.w.filter(x => x.t === 'ustawa').map(x => x.id) : []);
       const zwolnij = nowa => {   // miejsce na ustawę: uchyl wykluczającą się albo najmniej wartą
         const l = kr.ust.filter(u => !chroni.has(u.id) && !Z.bladUchylenia(stan, n, u.id)), kol = l.find(u => (Z.USTAWY[nowa].nie || []).includes(u.id));
-        const naj = kol || (kr.ust.length >= K.ustawy.max ? l.sort((a, b) => wartosc(stan, n, N, Z.USTAWY[a.id]) - wartosc(stan, n, N, Z.USTAWY[b.id]))[0] : null);
+        const naj = kol || (kr.ust.length >= Z.limitUstaw(stan, n) ? l.sort((a, b) => wartosc(stan, n, N, Z.USTAWY[a.id]) - wartosc(stan, n, N, Z.USTAWY[b.id]))[0] : null);
         return !!naj && zrob(stan, n, { co: 'uchyl', id: naj.id });
       };
       for (const x of zad) {
@@ -539,7 +590,7 @@
         if (cp !== kr.p && !Z.czekaBudzet(stan, n, 'p') && gust(stan, n, 'p' + stan.runda) < 0.4) zrob(stan, n, { co: 'podatki', p: cp });
         const cel = { woj: wojna || kr.gr.woj < 35 ? 2 : 1, nau: gust(stan, n, 'nauka') < 0.4 && p > -1 && !wojna ? 2 : 1, lud: p <= -1 ? 2 : 1 };
         for (const [dz, q] of Object.entries(cel)) if (kr.b[dz] !== q && !Z.czekaBudzet(stan, n, dz) && gust(stan, n, dz + stan.runda) < 0.5) zrob(stan, n, { co: 'budzet', dz, p: q });
-        for (let i = 0; i < K.ustawy.naTure && kr.ust.length < K.ustawy.max && stac(Z.cenaUstawy(stan, n) * (i ? 4 : 1.5)) && gust(stan, n, 'u' + stan.runda) < 0.5; i++) {
+        for (let i = 0; i < Z.limitZmianUstaw(stan, n) && kr.ust.length < Z.limitUstaw(stan, n) && stac(Z.cenaUstawy(stan, n) * (i ? 4 : 1.5)) && gust(stan, n, 'u' + stan.runda) < 0.5; i++) {
           const u = Object.keys(Z.USTAWY).filter(id => !Z.bladUstawy(stan, n, id)).map(id => [id, wartosc(stan, n, N, Z.USTAWY[id]) + gust(stan, n, id) * 1.1]).sort((a, b) => b[1] - a[1])[0];
           if (!u || !(u[1] > 0.5) || !zrob(stan, n, { co: 'ustawa', id: u[0] })) break;
         }

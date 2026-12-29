@@ -7,6 +7,7 @@
   <link rel="icon" type="image/png" href="../wspolne/ikona.png">
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
   <link rel="stylesheet" href="gra.css">
+  <link rel="stylesheet" href="js/kampanie/ekran.css">
 </head>
 <body>
   <div id="map"></div>
@@ -28,6 +29,7 @@
     <div class="baner" id="baner" hidden></div>
     <div class="panel panel-teren" id="panel-teren" hidden></div>
     <div class="panel wojny-panel" id="wojny-panel" hidden></div>   <!-- lista wszystkich wojen (prawa strona) -->
+    <div class="panel lista-panel" id="lista-panel" hidden></div>   <!-- lista budowy gracza (js/okno-tempa.js) -->
     <div class="panel doradca" id="doradca" hidden></div>   <!-- podpowiedzi, samouczek, cofanie (js/okno-wygody.js) -->
     <button id="raport-tury" title="Raport tury i wcześniejsze wydarzenia" hidden></button>
   </div>
@@ -58,8 +60,6 @@
   <script src="scenariusze/antarktyda.js"></script>     <!-- kształt Antarktydy na dole mapy -->
   <script src="scenariusze/grenlandia.js"></script>     <!-- Grenlandia jako osobny kraj w 1945, 1962 i 2026 -->
   <script src="scenariusze/wyzwania.js"></script>       <!-- ukryte scenariusze wyzwań: prawdziwe siły 1914, 1945 i 1962 – można poprawiać ręcznie -->
-  <script src="scenariusze/organizacje.js"></script>    <!-- mapy regionów gry organizacją -->
-  <script src="scenariusze/kampanie.js"></script>       <!-- ukryte scenariusze kampanii: wolne miasta, rok 2041, królestwo Valdorii – można poprawiać ręcznie -->
   <!-- Zasady gry, sztuczna inteligencja, mapa, interfejs -->
   <script src="js/logika.js"></script>
   <script src="js/wplywy.js"></script>       <!-- walka o wpływy w mniejszych krajach: podstawa -->
@@ -89,32 +89,42 @@
   <script src="js/ekspansja-antarktyda.js"></script>  <!-- Antarktyda: stacje badawcze i traktat -->
   <script src="js/ekspansja-lad.js"></script>         <!-- tamy, elektrownie na pustyniach, cyberprzestrzeń, droga „Odkrywca” -->
   <script src="js/ekspansja-wielka.js"></script>   <!-- wielkie projekty, panowanie nad obszarem, osady, protektoraty, broń w kosmosie -->
-  <script src="js/ekspansja-swiat.js"></script>    <!-- ekspansja: dżungle, góry, korytarze lądowe, kanały, materiały do budów -->
+  <script src="js/ekspansja-swiat.js"></script>    <!-- ekspansja: lasy, góry, droga lądowa, zamykanie cieśnin, materiały do budów -->
+  <script src="js/ekspansja-pola.js"></script>     <!-- ekspansja: budynki na wolnych polach (plantacja, port, baza wojskowa, radar…) -->
+  <script src="js/ekspansja-koalicje.js"></script> <!-- ekspansja: władza nad obszarem, opłaty, koalicje o obszar -->
   <script src="js/cyber.js"></script>              <!-- wojna w sieci: cyberataki, obrona sieci, kampanie opinii -->
   <script src="js/materialy.js"></script>          <!-- materiały i surowce specjalne: zastosowania, amunicja, handel -->
   <script src="js/naukowcy.js"></script>          <!-- naukowcy: przydział, doświadczenie, wybitni uczeni, patenty, wyjazdy -->
   <script src="js/sztab.js"></script>              <!-- sztab wojenny: przygotowania, plany, cele, odwody, jeńcy, naloty, rozejmy -->
   <script src="js/zloto.js"></script>              <!-- złoto na czas kryzysu, waluta na złocie -->
+  <script src="js/budynki.js"></script>            <!-- zatrzymywanie zakładów, kierunki liceów, specjalizacje uczelni -->
+  <script src="js/atom.js"></script>               <!-- elektrownie atomowe: reaktory, tryby, ciepło, odpady -->
+  <script src="js/kolej.js"></script>              <!-- linie i stacje kolejowe -->
+  <script src="js/igrzyska.js"></script>           <!-- igrzyska -->
+  <script src="js/umiejetnosci.js"></script>       <!-- zdolności państw związane z regionami świata -->
+  <script src="js/zadania-swiata.js"></script>     <!-- zadania: ekspansja, nauka, cyber, atom, kolej, igrzyska -->
+  <script src="js/wydarzenia-dobre.js"></script>   <!-- pozytywne wydarzenia: światowe i regionowe -->
   <script src="js/rownowaga.js"></script>          <!-- świat się broni, załogi u satelitów, traktaty wojskowe -->
+  <script src="js/ekspansja-strategia.js"></script> <!-- ekspansja: tury otwarcia, przyczółki, łańcuch placówek, broń z surowców specjalnych -->
+  <script src="js/zbrojenia-swiat.js"></script>    <!-- wyścig zbrojeń: komputer patrzy na sąsiadów, podgląd zbrojeń, charaktery w wydatkach -->
+  <script src="js/tempo.js"></script>              <!-- kierunek państwa, lista budowy, powtórka zakupów, stały zapas -->
+  <script src="js/wladza.js"></script>             <!-- tajna policja, kierunek rozwoju satelity, wywłaszczanie placówek -->
+  <script src="js/niezaleznosc.js"></script>       <!-- przekupione rządy, pośrednicy, fabryki zastępcze, odwilż, własny blok -->
+  <script src="js/wiezi.js"></script>              <!-- co łamie i osłabia sojusz, więzi z sojusznikami i satelitami -->
+  <script src="js/podboj.js"></script>             <!-- etapy wojny, mobilizacja, kapitulacja, bunty, koszt imperium -->
+  <script src="js/zdobycze.js"></script>           <!-- łupy wojenne, zdobyta technologia, wojsko po zwycięstwie -->
+  <script src="js/okupacja.js"></script>           <!-- zarządzanie krajem okupowanym -->
+  <script src="js/nastawienie.js"></script>        <!-- nastawienie ludzi i rozwój zajętego kraju -->
   <script src="js/kontynent.js"></script>        <!-- tryb kontynentu: mniejsze scenariusze, rynek światowy -->
   <script src="js/misje.js"></script>              <!-- wspólna podstawa wyzwań i kampanii: cel, limit, sceny, medale -->
   <script src="js/wyzwania.js"></script>           <!-- wyzwania historyczne -->
-  <script src="js/kampanie.js"></script>           <!-- kampanie: rozdziały, powtórki, „Państwo z niczego” -->
-  <script src="js/kampanie-swiat.js"></script>     <!-- „Wielka ciemność” i „Czerwony zegar” -->
-  <script src="js/kampanie-korona.js"></script>    <!-- „Korona i popiół” -->
-  <script src="js/organizacja.js"></script>        <!-- gra organizacją: wspólna podstawa -->
-  <script src="js/org-firma.js"></script>          <!-- „Międzynarodowa firma” -->
-  <script src="js/org-kartel.js"></script>         <!-- „Kartel” -->
-  <script src="js/org-media.js"></script>          <!-- „Koncern medialny” -->
-  <script src="js/org-armia.js"></script>          <!-- „Prywatna armia” -->
-  <script src="js/org-bank.js"></script>           <!-- „Prywatny bank” -->
-  <script src="js/org-sluzba.js"></script>         <!-- „Tajna służba” -->
-  <script src="js/org-rewolucja.js"></script>      <!-- „Rewolucja” -->
-  <script src="js/org-bron.js"></script>           <!-- „Handlarz bronią” -->
-  <script src="js/org-pogromca.js"></script>       <!-- „Pogromca karteli” -->
+  <script src="js/kampanie/rdzen.js"></script>     <!-- kampanie: 13 osobnych gier, wspólny szkielet (js/kampanie/OPIS.md) -->
+  <script src="js/kampanie/spis.js"></script>      <!-- spis kampanii; pliki każdej z nich wczytują się przy wejściu -->
+  <script src="js/kampanie/ekran.js"></script>
   <script src="js/kronika-partii.js"></script>     <!-- zapis przebiegu do filmu, gazeta świata, osiągnięcia -->
   <script src="js/ai.js"></script>
   <script src="js/ai-rozwoj.js"></script>    <!-- plan inwestycji komputera -->
+  <script src="js/ai-male.js"></script>      <!-- rozwój mniejszych krajów -->
   <script src="js/ai-wplywy.js"></script>    <!-- komputer walczy o wpływy -->
   <script src="js/ikony.js"></script>
   <script src="js/mapa.js"></script>
@@ -129,22 +139,33 @@
   <script src="js/okno-wygody.js"></script>       <!-- doradca, prognoza, automaty, porównanie, zapisy, skróty -->
   <script src="js/okno-kraju.js"></script>         <!-- okno „Kraj” -->
   <script src="js/okno-gospodarki.js"></script>    <!-- okno „Gospodarka” -->
+  <script src="js/okno-atomu.js"></script>         <!-- Gospodarka → Atom -->
+  <script src="js/okno-kolei.js"></script>         <!-- Sklep → Kolej -->
+  <script src="js/okno-igrzysk.js"></script>       <!-- Wpływy → Igrzyska -->
   <script src="js/okno-zlota.js"></script>         <!-- Sklep → Surowce: złoto na czas kryzysu -->
   <script src="js/okno-materialow.js"></script>    <!-- okno „Gospodarka”: materiały i surowce specjalne -->
   <script src="js/okno-nauki.js"></script>        <!-- okno „Nauka” -->
+  <script src="js/okno-budynkow.js"></script>     <!-- praca zakładów, kierunki liceów i uczelni -->
   <script src="js/okno-rywali.js"></script>       <!-- okno „Rywale i wydarzenia” -->
   <script src="js/okno-oprawy.js"></script>       <!-- gazeta, osiągnięcia, film z partii, ustawienia dźwięku -->
   <script src="js/okno-wojny.js"></script>         <!-- okno „Dowództwo” i kierunki frontu w oknie wojny -->
+  <script src="js/okno-tempa.js"></script>         <!-- lista budowy, kierunek państwa, zbrojenia sąsiadów, etap wojny -->
   <script src="js/okno-sztabu.js"></script>        <!-- Dowództwo: sztab, równowaga świata, traktaty -->
   <script src="js/okno-satelity.js"></script>      <!-- okno państwa satelickiego i wybór po zwycięstwie -->
+  <script src="js/okno-policji.js"></script>       <!-- tajna policja, rozkazy dla satelitów i okupacji, wywłaszczanie -->
+  <script src="js/okno-okupacji.js"></script>      <!-- okno „Okupowane kraje” -->
+  <script src="js/okno-zdolnosci.js"></script>     <!-- broń naftowa -->
+  <script src="js/okno-niezaleznosci.js"></script> <!-- Gospodarka → Niezależność, opłacane rządy -->
+  <script src="js/okno-wiezi.js"></script>         <!-- Dyplomacja → Sojusznicy -->
   <script src="js/okno-czasu.js"></script>        <!-- licznik czasu gry na górnym pasku -->
   <script src="js/okno-ekspansji.js"></script>     <!-- okno „Ekspansja” -->
   <script src="js/okno-ekspansji-obszary.js"></script>   <!-- okno „Ekspansja”: Arktyka, Grenlandia i dalsze obszary -->
   <script src="js/okno-ekspansji-wielka.js"></script>   <!-- okno „Ekspansja”: wielkie projekty, osady, protektoraty -->
-  <script src="js/okno-ekspansji-swiat.js"></script>    <!-- okno „Ekspansja”: dżungle, góry, korytarze, kanały, wojna w sieci, materiały -->
+  <script src="js/okno-ekspansji-swiat.js"></script>    <!-- okno „Ekspansja”: lasy, góry, droga lądowa, cieśniny, wojna w sieci, materiały -->
+  <script src="js/okno-ekspansji-pola.js"></script>     <!-- okno „Ekspansja”: budynki na wolnych polach -->
+  <script src="js/okno-ekspansji-koalicje.js"></script> <!-- okno „Ekspansja”: władza nad obszarem i koalicje -->
   <script src="js/okno-misji.js"></script>         <!-- okna wyzwań i kampanii -->
-  <script src="js/okno-kampanii.js"></script>      <!-- kampanie: lista, rozdziały, powtórki -->
-  <script src="js/okno-organizacji.js"></script>   <!-- ekran gry organizacją -->
+  <script src="js/okno-kampanii.js"></script>      <!-- kampanie: wejście z menu -->
   <script src="js/interfejs.js"></script>
 </body>
 </html>

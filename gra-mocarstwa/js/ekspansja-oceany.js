@@ -1,5 +1,5 @@
 // ============================================================================
-//  MOCARSTWA – ekspansja na oceanach: łowiska, platformy, wiatraki, kable, kopalnie dna, patrole floty, piraci, incydenty, traktaty
+//  MOCARSTWA – ekspansja na oceanach: łowiska, platformy, kabel, kopalnia dna, patrole floty, piraci, incydenty, traktaty
 //  Sektory: js/ekspansja-dane.js, wspólne zasady: js/ekspansja.js, okno: js/okno-ekspansji-obszary.js. Objaśnienia: js/opisy.js.
 //  Stan: stan.eks.low = { łowisko: zasób 0–100 }, stan.eks.pir = { akwen: tura pojawienia się piratów }, stan.eks.s[sektor].prz = do której tury kabel jest przecięty,
 //        N.eks.pat = akwen patrolowany przez flotę, N.eks.osz = [łowiska z oszczędnymi połowami], N.eks.cicho = [traktaty łamane po cichu], N.eks.sabK = tura przecięcia kabla
@@ -53,7 +53,6 @@
   Z.oszczednePolowy = (stan, n, id) => (((stan.narody[n] || {}).eks || {}).osz || []).includes(id);
   const polow = (stan, n, id) => (Z.zasobLowiska(stan, id) / 100) * (Z.oszczednePolowy(stan, n, id) ? O.lowisko.oszMoc : 1) * (Z.uchwala(stan, 'lowiska') ? 2 / 3 : 1);
   X.moc.push((stan, n, id, S) => (S.lowisko ? polow(stan, n, id) : 1));
-  X.korzysci.push((stan, n, dodaj) => { for (const id of Z.sektory(stan, 'oceany')) { const S = Z.SEKTORY[id]; if (S.lowisko && Z.poziomPlacowki(stan, n, id) && Z.prowadzi(stan, id) !== n) { const m = Z.mocSektora(stan, n, id); if (m) dodaj(S.kor, m * O.lowisko.inni); } } });
   Z.presjaLowiska = (stan, id) => Z.placowkiSektora(stan, id).reduce((a, x) => a + x.poz * (Z.oszczednePolowy(stan, x.n, id) ? O.lowisko.oszPresja : 1), 0) * O.lowisko.presja * (Z.uchwala(stan, 'lowiska') ? O.traktat.lowisko : 1);
   X.akcje.polow = function (stan, n, a, N) {
     const S = Z.SEKTORY[a.s]; if (!S || !S.lowisko || !Z.poziomPlacowki(stan, n, a.s)) return zle('Nie masz tu floty rybackiej.');
@@ -88,7 +87,7 @@
 
   // ---- Sztuczne wyspy: sąsiedzi protestują przy każdej rozbudowie ----------------------------------------------------------------------
   Z.sasiedziWyspy = (stan, id) => { const S = Z.SEKTORY[id], sc = Z.scen(stan); return S.akw ? Z.krajeAkwenu(stan, S.akw).filter(k => stan.narody[k].zyje && Z.odlegloscSt(sc.terytoria[sc.narody[k].stolica].s, S.p) <= O.sztuczna.zasieg) : []; };
-  X.nowaPlacowka.push((stan, n, id, S) => { if (!S.sztuczna) return; const l = Z.sasiedziWyspy(stan, id).filter(k => k !== n); for (const k of l) Z.zmienRelacje(stan, n, k, -O.sztuczna.relacje); if (l.length) wpis(stan, `🏗️ ⚠ Protest sąsiadów: ${S.nazwa}. Buduje ${naz(stan, n)}.`, 'wazne', [n].concat(l)); });
+  X.nowaPlacowka.push((stan, n, id, S) => { if (!S.sztuczna || rok(stan) < S.sztuczna) return; const l = Z.sasiedziWyspy(stan, id).filter(k => k !== n); for (const k of l) Z.zmienRelacje(stan, n, k, -O.sztuczna.relacje); if (l.length) wpis(stan, `🏗️ ⚠ Protest sąsiadów: ${S.nazwa}. Buduje ${naz(stan, n)}.`, 'wazne', [n].concat(l)); });
 
   // ---- Patrole floty: okręty dodają siły w wybranym akwenie ----------------------------------------------------------------------------------
   Z.okrety = (stan, n) => Object.keys(Z.SPRZET).reduce((a, t) => a + (Z.SPRZET[t].kat === 'flota' ? Z.ileSprzetu(stan.narody[n], t) : 0), 0);
@@ -138,7 +137,7 @@
   // ---- Komputer ------------------------------------------------------------------------------------------------------------------------------------
   WP.gdyAI.push((AI, A0) => {
     const g = (stan, n, k) => A0.gust(stan, n, 'ek' + k), ma = (N, k) => N.skarb > k.pieniadze * 6 && (N.sur.paliwo || 0) > k.paliwo + 3;
-    X.ocena.push((stan, n, id, S) => (S.lowisko ? (Z.zasobLowiska(stan, id) - 80) / 100 + (Z.placowkiSektora(stan, id).length > 2 ? -0.4 : 0) : S.sztuczna ? -0.3 : 0) + (Z.zakazTraktatu(stan, id) ? -1.5 : 0));
+    X.ocena.push((stan, n, id, S) => (S.lowisko ? (Z.zasobLowiska(stan, id) - 80) / 100 + (Z.placowkiSektora(stan, id).length > 2 ? -0.4 : 0) : 0) + (Z.zakazTraktatu(stan, id) ? -1.5 : 0));
     (X.ai = X.ai || []).push((stan, n, N) => {
       const moj = Z.akwenSzlaku(Z.szlakNarodu(stan, n)), pat = Z.patrol(stan, n);
       if (pat ? N.skarb < 0 || (Z.wrogowie(stan, n).length && (N.sur.paliwo || 0) < 4) : false) Z.akcja(stan, n, { typ: 'ekspansja', co: 'patrol', akw: null });

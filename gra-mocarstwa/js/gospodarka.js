@@ -54,7 +54,8 @@
       if (!(m > 0)) continue;
       let cz = 1;
       for (const [s, q] of Object.entries(P.z)) { w.z[s] = (w.z[s] || 0) + q * m; if (wyd) cz = Math.min(cz, (N.sur[s] + (wyd[s] || 0) + Z.zKontraktow(stan, n, s)) / (q * m)); }
-      for (const [s, q] of Object.entries(P.na)) w.na[s] = (w.na[s] || 0) + q * m * Math.max(0, cz);
+      const pt = 1 + Z.premiaTowaru(stan, n, typ);   // ciepło z atomu, stacja towarowa
+      for (const [s, q] of Object.entries(P.na)) w.na[s] = (w.na[s] || 0) + q * m * Math.max(0, cz) * pt;
     }
     return w;
   };
@@ -71,8 +72,9 @@
       if (cz < 0.5) brak.push(Z.BUDYNKI[typ].nazwa.toLowerCase());
       if (!(cz > 0)) continue;
       for (const [s, q] of Object.entries(P.z)) Z.pobierz(N, s, q * m * cz);
+      const pt = 1 + Z.premiaTowaru(stan, n, typ);
       for (const [s, q] of Object.entries(P.na)) {
-        const razem = Math.round(((N.urobek[s] || 0) + q * m * cz) * 10000) / 10000, pelne = Math.floor(razem + 1e-9);
+        const razem = Math.round(((N.urobek[s] || 0) + q * m * cz * pt) * 10000) / 10000, pelne = Math.floor(razem + 1e-9);
         N.urobek[s] = Math.max(0, Math.round((razem - pelne) * 10000) / 10000);
         if (pelne > 0) dodajSurowiec(stan, n, s, pelne);
       }
@@ -93,6 +95,15 @@
   for (const O of Object.values(Z.ATAKI).concat(Object.values(Z.SPECJALNE))) if (O.sur && O.sur.ropa) { O.sur = Object.assign({}, O.sur, { paliwo: O.sur.ropa }); delete O.sur.ropa; }
 
   // ---- Prąd -------------------------------------------------------------------------------------------------------------------
+  // podbity kraj wnosi własną sieć: T.siec = tyle prądu, ile brały zdobyte tam budynki i miasta (bez zdobytych elektrowni); stan.siecT = lista takich ziem
+  const siecPodbita = (stan, n) => (stan.siecT || []).reduce((a, t) => a + (stan.t[t].w === n ? stan.t[t].siec || 0 : 0), 0);
+  function zapiszSiec(stan, t, n) {
+    const T = stan.t[t], N = stan.narody[n], P = F.prad; let v = 0;
+    if (T.r !== n && Z.mocarstwo(stan, n)) { for (const o of N.obiekty) if (o.t === t) { if (P.bierze[o.typ]) v += P.bierze[o.typ] * P.poziom[o.poz || 1] * (o.fuz ? 2 : 1); else if (P.daje[o.typ]) v -= P.daje[o.typ] * (Z.ZASADY.rozbudowa.zyski[o.poz || 1] || 1); } for (const m of Z.miasta(stan, n)) if (m.t === t) v += m.lud / 1000 * P.miasto; }
+    v = Math.round(v * 100) / 100; const l = (stan.siecT || []).filter(x => x !== t); if (v > 0) { T.siec = v; l.push(t); } else delete T.siec; if (l.length) stan.siecT = l; else delete stan.siecT;
+  }
+  Z.haki.ziemia.push((stan, t, stary, nowy) => zapiszSiec(stan, t, nowy));
+  { const dostosuj = Z.dostosujZapis; Z.dostosujZapis = stan => { const s = dostosuj(stan); if (s && s.t && s.narody && s.siecT === undefined) for (const [t, T] of Object.entries(s.t)) if (T.w !== T.r && s.narody[T.w] && Z.mocarstwo(s, T.w)) zapiszSiec(s, t, T.w); return s; }; }
   // { bierze, daje, wsk (0–1), kto: [{ co, v }] zużycie, skad: [{ co, v }] źródła }
   Z.pradKraju = function (stan, n) {
     const N = stan.narody[n], P = F.prad, kto = {}, skad = [];
@@ -101,6 +112,7 @@
     const lud = Z.miasta(stan, n).reduce((a, m) => a + (m.okr ? 0 : m.lud), 0) / 1000 * P.miasto;
     bierze += lud;
     if (N.go) skad.push({ co: 'dawna sieć', v: N.go.siec });
+    const zp = siecPodbita(stan, n); if (zp) { skad.push({ co: 'sieć podbitych ziem', v: zp }); daje += zp; }
     for (const [typ, q] of Object.entries(P.daje)) {
       if (!N.bud[typ]) continue;
       const v = (typ === 'atomowa' ? Z.mocAtomu(N) : Z.mocBudynkow(stan, n, typ)) * q * (typ === 'wiatrak' || typ === 'panele' ? 1 + perk(N, 'oze') : 1) * (1 + perk(N, 'prad'));
@@ -111,9 +123,10 @@
   };
   // sprzedaż nadwyżki prądu z własnych elektrowni (dawna sieć się nie liczy): { gw, ile (pieniądze na turę) }
   Z.eksportPradu = function (stan, n) {
-    const N = stan.narody[n], E = F.prad.eksport; if (!N.go || !Z.mocarstwo(stan, n)) return { gw: 0, ile: 0 };
-    const p = Z.pradKraju(stan, n), gw = Math.max(0, Math.min(p.daje - p.bierze, p.daje - N.go.siec, p.bierze * E.max));
-    return { gw, ile: Math.round(gw * E.cena * 100) / 100 };
+    const N = stan.narody[n], E = F.prad.eksport; if (!N.go || !Z.mocarstwo(stan, n)) return { gw: 0, ile: 0, atom: 0 };
+    const p = Z.pradKraju(stan, n), gw = Math.max(0, Math.min(p.daje - p.bierze, p.daje - N.go.siec - siecPodbita(stan, n), p.bierze * E.max));
+    const at = Z.eksportAtomu(N);   // elektrownie atomowe pracujące na eksport (js/atom.js)
+    return { gw: gw + at.gw, ile: Math.round((gw * E.cena + at.ile) * 100) / 100, atom: at.ile };
   };
   Z.haki.dochod.push((stan, n) => (stan.narody[n].go || {}).eksp || 0);
   Z.przeliczPrad = function (stan, n) {
@@ -248,8 +261,10 @@
       if (O[s] === undefined) O[s] = { p: (podaz[s] || 0) + 5 };   // p = podaż na początku gry, o = zwykły stosunek popytu do podaży
       const r = ((popyt[s] || 0) + O[s].p) / ((podaz[s] || 0) + O[s].p);
       O[s].o = Math.round((O[s].o === undefined ? r : O[s].o + (r - O[s].o) * C.odniesienie) * 10000) / 10000;
-      const w = stan.wstrz.filter(x => x.s === s).reduce((a, x) => a + x.v, 0), cel = ogr(1 + C.sila * (r / O[s].o - 1) + w, C.min, C.max), teraz = ceny[s] || 1, krok = C.krok * (w ? 2 : 1);
-      ceny[s] = ogr(Math.round((teraz + ogr(cel - teraz, -krok, krok) + (los(stan) - 0.5) * C.szum) * 1000) / 1000, C.min, C.max);
+      const w = stan.wstrz.filter(x => x.s === s).reduce((a, x) => a + x.v, 0), nac = Z.naciskCeny ? Z.naciskCeny(stan, s) : 0;
+      // broń naftowa działa ponad zwykłymi granicami ceny: bez tego przy cenie leżącej na dolnej granicy nie byłoby jej widać
+      const min = C.min + Math.min(0, nac), max = C.max + Math.max(0, nac), cel = ogr(ogr(1 + C.sila * (r / O[s].o - 1) + w, C.min, C.max) + nac, min, max), teraz = ceny[s] || 1, krok = C.krok * (w || nac ? 2 : 1);
+      ceny[s] = ogr(Math.round((teraz + ogr(cel - teraz, -krok, krok) + (los(stan) - 0.5) * C.szum) * 1000) / 1000, Math.min(min, teraz), Math.max(max, teraz));
       H[s] = (H[s] || [1]).concat(ceny[s]).slice(-C.historia);
     }
   }

@@ -12,8 +12,8 @@
   const F = Z.ZASADY.zaleznosc = {
     krok: 5, bezOporu: 0.2,                                    // suwaki co 5%; podatki do 20% nie budzą oporu
     // zmiana oporu na turę: spokój, pełne podatki, wszystkie surowce, izolacja, dyktatura (i jej mnożnik na wzrost)
-    opor: { spokoj: -3, podatki: 12, surowce: 12, izolacja: 2, dyktatura: 0, dlawi: 0.4 },
-    powstanie: { od: 70, baza: 60, piechota: 2 },              // szansa na turę = (opór − baza)%, od progu „od”; powstańcy dostają kroki piechoty
+    opor: { spokoj: -4, podatki: 10, surowce: 10, izolacja: 2, dyktatura: 0, dlawi: 0.4 },
+    powstanie: { od: 85, baza: 75, piechota: 2 },              // szansa na turę = (opór − baza)%, od progu „od”; powstańcy dostają kroki piechoty
     opozycja: { koszt: 18, opor: -25, co: 4, relacje: 6 }, wojsko: { sprzet: 0.8, opor: 12, co: 6 },
     // gniew świata w punktach na turę: za wyzysk powyżej „od”, izolację i dyktaturę; przy „sankcje” i więcej skłócone mocarstwa mogą nałożyć sankcje
     gniew: { od: 0.4, wyzysk: 3, izolacja: 1, dyktatura: 2.5, dno: -60, sankcje: 3, szansa: 0.06 },
@@ -22,7 +22,9 @@
     limit: { t: 9, kg: 4 }, zloze: { od: 50, tempo: 0.05, powrot: 0.02, min: 0.4 }, nadwyzka: 0.1,   // nadwyzka = za ile (część ceny) sprzedaje się danina, która nie mieści się w magazynie
     // dyktatura w kraju satelickim: mniejsze wydobycie, opór o połowę wolniejszy, bieda na turę, izolacja, brak powstań i zamachów
     dyktatura: { wydobycie: 0.7, bieda: 0.03 },
-    wcielenie: { relacje: 6, mocarstwo: 15, tury: 2 }
+    wcielenie: { relacje: 3, mocarstwo: 10, tury: 2 },
+    // wkroczenie wojsk do satelity (kraj staje się okupowany): protest świata, mniejszy, gdy tłumisz bunt (opór ponad „bunt”); opór na start, straty i potrzebna przewaga siły
+    wkroczenie: { relacje: 6, bunt: 50, przyBuncie: 3, opor: 60, dodatek: 10, oporMax: 90, straty: 0.2, stratyMax: 1.5, przewaga: 1.2 }
   };
   const zle = blad => ({ ok: false, blad }), naz = (stan, n) => stan.narody[n].nazwa, los = W.los;
   const proc = x => ogr(Math.round((+x || 0) / F.krok) * F.krok, 0, 100);
@@ -61,15 +63,19 @@
   Z.gniewSwiata = (stan, p) => Math.round(Z.satelityNarodu(stan, p).reduce((a, s) => a + Z.gniewSatelity(stan, p, s), 0) * 10) / 10;
   Z.zPodatkowSatelity = (stan, p, s) => { const d = Z.daniny(stan, s).find(x => x.dla === p && x.co === 'trybut'); return d ? zaokr(d.ile) : 0; };
 
-  // ---- Rozkazy patrona: { typ: 'nakaz', cel, co: 'ustaw' | 'opozycja' | 'wojsko' | 'wciel' | 'zostaw' } ----
+  // ---- Rozkazy patrona: { typ: 'nakaz', cel, co: 'ustaw' | 'opozycja' | 'wojsko' | 'wciel' | 'zostaw' | 'wkrocz' } ----
   Z.bladNakazu = function (stan, n, s, co) {
     const x = wpisSat(stan, n, s); if (!x) return 'To nie jest twoje państwo satelickie.';
     const u = x.u || {}, N = stan.narody[n];
     if (co === 'opozycja') { if (u.opo !== undefined && stan.runda - u.opo < F.opozycja.co) return `Znów za ${F.opozycja.co - (stan.runda - u.opo)} ${F.opozycja.co - (stan.runda - u.opo) === 1 ? 'turę' : 'tury'}.`; if (!(u.op > 0)) return 'Nikt się nie buntuje.'; if (N.skarb < Z.kosztOpozycjiSatelity(stan, n)) return 'Za mało pieniędzy.'; }
     if (co === 'wojsko') { if (u.woj !== undefined && stan.runda - u.woj < F.wojsko.co) return `Znów za ${F.wojsko.co - (stan.runda - u.woj)} t.`; const k = Z.mozliwyKontyngent(stan, s, { kroki: 99, sprzet: F.wojsko.sprzet }); if (!k.wojsko && !k.sprzet) return 'Ten kraj nie ma już wojska.'; }
-    if (co === 'wciel' && !Z.mozeWcielic(stan, n, s)) return 'Kraj można wcielić tylko zaraz po wygranej wojnie.';
+    if (co === 'wciel' && !Z.mozeWcielic(stan, n, s)) return Z.patroni(stan, s).length > 1 ? 'Ten kraj ma też drugiego patrona.' : 'Wcielić można tylko kraj podbity w wojnie.';
+    if (co === 'wkrocz') { const S = stan.narody[s]; if (Z.patroni(stan, s).length > 1) return 'Ten kraj ma też drugiego patrona.'; if (S.gracz === 'czlowiek') return 'Tym krajem rządzi gracz.'; if (Z.nietykalny(stan, s)) return 'Chronią go głowice jądrowe.'; if (Z.silaWojska(stan, n) < Z.silaWojska(stan, s) * F.wkroczenie.przewaga) return 'Za słabe wojsko.'; }
     return null;
   };
+  // wkroczenie: ile relacji ze światem kosztuje i ilu żołnierzy zginie (w krokach piechoty)
+  Z.protestWkroczenia = (stan, n, s) => Math.round((Z.nakazy(stan, n, s).op > F.wkroczenie.bunt ? F.wkroczenie.przyBuncie : F.wkroczenie.relacje) * (Z.mocarstwo(stan, s) ? 1.5 : 1));
+  Z.stratyWkroczenia = (stan, s) => Math.round(Math.min(F.wkroczenie.stratyMax, Z.zolnierze(stan.narody[s]) / Z.DZIALY.wojsko.jedn.krok * F.wkroczenie.straty) * 100) / 100;
   Z.kosztOpozycjiSatelity = (stan, n) => zaokr(F.opozycja.koszt * W.doplata(stan.narody[n]));
   AKCJE.nakaz = function (stan, n, a, N) {
     const s = a.cel, x = wpisSat(stan, n, s), bl = Z.bladNakazu(stan, n, s, a.co); if (bl) return zle(bl);
@@ -99,6 +105,13 @@
     }
     if (a.co === 'zostaw') { stan.poZw = (stan.poZw || []).filter(d => !(d.zw === n && d.prz === s)); return { ok: true, tekst: `${S.nazwa} zostaje twoim państwem satelickim.` }; }
     if (a.co === 'wciel') { wciel(stan, n, s); return { ok: true, tekst: `${S.nazwa} jest teraz częścią twojego państwa.` }; }
+    if (a.co === 'wkrocz') {
+      const V = F.wkroczenie, opor = u.op, pr = Z.protestWkroczenia(stan, n, s), str = Z.stratyWkroczenia(stan, s), ziemie = Z.terytoriaNarodu(stan, s);
+      W.polegli(N, str); wciel(stan, n, s, { protest: pr }); const op = Math.min(V.oporMax, Math.max(V.opor, Math.round(opor + V.dodatek)));
+      for (const t of ziemie) if (stan.t[t].ok) stan.t[t].ok.op = op;
+      W.synchronizuj(stan, n);
+      return { ok: true, tekst: `${S.nazwa} jest pod okupacją: opór ${op}, poległo ${Z.liczba(str * Z.DZIALY.wojsko.jedn.krok, 1)} tys. żołnierzy, relacje ze światem −${pr}.` };
+    }
     return zle('Nieznany rozkaz.');
   };
   // izolacja: koniec umów i kontraktów z innymi państwami, obce placówki zamknięte
@@ -110,7 +123,7 @@
   const izolowany = (stan, s) => (stan.satelity || []).find(x => x.s === s && x.u && (x.u.izol || x.u.dykt)) || null;
   Z.haki.cenaKontraktu.push((stan, n, od) => { for (const [a, b] of [[od, n], [n, od]]) { const x = izolowany(stan, a); if (x && x.p !== b) return { m: 1, odmowa: 'kraj izolowany przez patrona' }; } return null; });
   WP.blokady.push((stan, n, k) => { const x = izolowany(stan, k); return x && !Z.jestPatronem(stan, n, k) ? `Kraj izolowany – patron: ${naz(stan, x.p)}.` : null; });
-  function swiat(stan, n, s, ile) { for (const x of Object.keys(stan.narody)) if (x !== n && x !== s && stan.narody[x].zyje && !Z.jestPatronem(stan, n, x) && Z.relacja(stan, n, x) > F.gniew.dno) Z.zmienRelacje(stan, n, x, -(Z.mocarstwo(stan, x) ? ile : ile / 2)); }
+  function swiat(stan, n, s, ile) { for (const x of Object.keys(stan.narody)) if (x !== n && x !== s && stan.narody[x].zyje && Z.relacja(stan, n, x) > F.gniew.dno) Z.urazPodboju(stan, n, x, Z.mocarstwo(stan, x) ? ile : ile / 2, s); }
 
   // ---- Podbite mocarstwo zużywa surowce w swojej turze, zanim przyjdzie kolej patrona. Dlatego danina schodzi z jego wydobycia
   //      od razu, przed hutą i zużyciem (js/logika.js), i czeka na patrona w x.u.mag. towary = drugi krok: stal i paliwo z przerobu
@@ -188,20 +201,25 @@
 
   // ---- Wybór po wygranej wojnie ----
   Z.decyzjePoWojnie = (stan, n) => (stan.poZw || []).filter(d => d.zw === n && stan.narody[d.prz].zyje && wpisSat(stan, n, d.prz));
-  Z.mozeWcielic = (stan, n, s) => Z.decyzjePoWojnie(stan, n).some(d => d.prz === s);
+  Z.swiezoPokonany = (stan, n, s) => Z.decyzjePoWojnie(stan, n).some(d => d.prz === s);
+  // wcielić można zaraz po wygranej, a kraj podbity siłą (x.sila, js/rownowaga.js) także później, dopóki jest twoim satelitą i nie ma drugiego patrona
+  Z.mozeWcielic = (stan, n, s) => { if (Z.patroni(stan, s).length > 1) return false; const x = wpisSat(stan, n, s); return !!x && (!!x.sila || Z.swiezoPokonany(stan, n, s)); };
   // po kapitulacji: człowiek wybiera w oknie, komputer od razu (mocarstw nie wciela)
   Z.poKapitulacji = function (stan, zw, prz) {
     if (stan.narody[zw].gracz === 'czlowiek') { (stan.poZw = stan.poZw || []).push({ zw, prz, r: stan.runda }); return; }
     if (Z.mocarstwo(stan, zw) && !Z.mocarstwo(stan, prz) && (stan.narody[zw].agresja || 0) >= 0.12 && Z.terytoriaNarodu(stan, prz).length <= 3 && Z.styk(stan, zw, prz)) wciel(stan, zw, prz);
   };
-  function wciel(stan, zw, prz) {
+  Z.wcielKraj = (stan, zw, prz) => wciel(stan, zw, prz);
+  function wciel(stan, zw, prz, wkr) {   // wkr = { protest }: wkroczenie wojsk do satelity
     const A = stan.narody[zw], P = stan.narody[prz], moc = Z.mocarstwo(stan, prz);
     if (stan.poZw) stan.poZw = stan.poZw.filter(d => !(d.zw === zw && d.prz === prz));
     A.licz.satelity = Math.max(0, (A.licz.satelity || 0) - 1);   // liczy się jako podbój, nie jako satelita
     A.skarb = zaokr(A.skarb + P.skarb); P.skarb = 0;             // skarbiec raz, zamiast kontrybucji za każdą prowincję
-    wpis(stan, `🏴 ${A.nazwa} wciela pokonany kraj: ${P.nazwa}.`, 'wazne', [zw, prz]);
+    wpis(stan, wkr ? `🏴 Wojska państwa ${A.nazwa} wkraczają do kraju satelickiego: ${P.nazwa}. Zaczyna się okupacja.` : `🏴 ${A.nazwa} wciela pokonany kraj: ${P.nazwa}.`, 'wazne', [zw, prz]);
+    const gniew = (stan.agr || {})[zw];
     for (const t of Z.terytoriaNarodu(stan, prz)) W.zmienWlasciciela(stan, t, zw);
+    if (wkr && stan.agr) { if (gniew) stan.agr[zw] = gniew; else delete stan.agr[zw]; }   // kraj był już twój: świat protestuje tylko relacjami
     W.przeliczFronty(stan); W.synchronizuj(stan, zw);
-    swiat(stan, zw, prz, moc ? F.wcielenie.mocarstwo : F.wcielenie.relacje);
+    swiat(stan, zw, prz, wkr ? wkr.protest : moc ? F.wcielenie.mocarstwo : F.wcielenie.relacje);
   }
 })(typeof window !== 'undefined' ? window : globalThis);

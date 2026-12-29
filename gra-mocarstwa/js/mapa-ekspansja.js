@@ -28,6 +28,9 @@
       }
       for (const f of GM.warstwyEkspansji) f(stan, ja, T);
     }
+    if (T.tryb || M.wrogowie(stan, ja).length) for (const n of Object.keys(stan.narody)) if (stan.narody[n].zyje && M.mocarstwo(stan, n)) for (const b of M.bazyEkspansji(stan, n)) {   // zasięg baz wojskowych
+      const moja = n === ja, kol = T.kolor(stan.narody[n].kolor); L.circle(M.SEKTORY[b.id].p, { radius: b.km * 1000, color: moja ? '#ffdb83' : kol, weight: moja ? 2 : 1.3, opacity: moja ? 0.9 : 0.6, fillColor: kol, fillOpacity: moja ? 0.08 : 0.04, dashArray: '6 6', interactive: false }).addTo(T.grupa);
+    }
     for (const id of M.sektory(stan)) sektor(stan, ja, id, T, T.tryb);
   };
 })(window);

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pl">
+<!-- Podgląd jednej kampanii bez całej gry: kampania-podglad.html?id=bank&poz=sredni&nr=3 (używa go narzedzia/podglad-kampanii.js) -->
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Podgląd kampanii</title>
+  <link rel="stylesheet" href="../gra.css"><link rel="stylesheet" href="../js/kampanie/ekran.css">
+</head>
+<body>
+  <script src="../js/dzwieki.js"></script>
+  <script src="../js/kampanie/rdzen.js"></script>
+  <script src="../js/kampanie/spis.js"></script>
+  <script src="../js/kampanie/ekran.js"></script>
+  <script>
+    (async () => {
+      const KG = Mocarstwa.KG, q = new URLSearchParams(location.search), id = q.get('id');
+      KG.ustaw({ medale: { zapisz: () => true, dla: () => ({}) }, wyjscie: () => { document.title = 'wyjście'; } });
+      if (!id) { const o = document.createElement('div'); o.style.cssText = 'position:absolute;inset:0;overflow:auto;padding:20px'; document.body.appendChild(o); const ot = h => { o.innerHTML = h; return o; }; KG.lista(ot, () => {}); window.gotowe = true; return; }
+      await KG.wczytajPliki(id);
+      const k = KG.nowa(id, { poz: q.get('poz') || 'sredni', wybor: q.get('wybor') || undefined, ziarno: Number(q.get('ziarno') || 7) }), cel = Number(q.get('nr') || 1);
+      // wcześniejsze rozdziały gra bot; gdy przegra, próbuje z innym losem
+      while (k.nr < cel) { const kop = JSON.stringify(k); for (let p = 0; p < 12; p++) { const x = JSON.parse(kop); x.los = (x.los + p * 7919) % 2147483646 + 1; KG.GRY[id].bot(x); if (x.wynik && x.wynik.wygrana) { Object.assign(k, x); break; } } if (!k.wynik) KG.wygrana(k, 1, 'pominięty'); KG.nastepny(k); }
+      KG.wejdzZ(k, true); window.gotowe = true;
+    })().catch(e => { console.error(e); window.gotowe = true; });
+  </script>
+</body>
+</html>

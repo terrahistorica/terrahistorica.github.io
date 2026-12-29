@@ -1,5 +1,5 @@
 // ============================================================================
-//  MOCARSTWA – ekspansja: dżungle i lasy, wysokie góry, korytarze lądowe, kanały i cieśniny, materiały potrzebne do placówek i wielkich projektów
+//  MOCARSTWA – ekspansja: dżungle, góry, droga lądowa, zamykanie cieśnin, materiały potrzebne do placówek i wielkich projektów
 //  Sektory: js/ekspansja-dane.js (las, gora, trasa, przejscie), wspólne zasady: js/ekspansja.js, okno: js/okno-ekspansji-swiat.js. Objaśnienia: js/opisy.js.
 //  Stan: stan.eks.s[las].och = 1 (ochrona), .ochR = tura zmiany; stan.eks.s[przejście].zam = { n, cel, do }, .zamR = tura ostatniego zamknięcia
 // ============================================================================
@@ -19,12 +19,11 @@
   const sek = (stan, id) => ((stan.eks || {}).s || {})[id] || null;
 
   // ---- Materiały: ile czego na wyprawę i kolejny poziom placówki -----------------------------------------------------------------------
-  const NA_POZIOM = { wyspy: { cement: 1.5 }, arktyka: { stal: 1.5, paliwo: 0.5 }, grenlandia: { stal: 1.5, paliwo: 0.5 }, oceany: { stal: 1.5 }, kosmos: { aluminium: 2, elektronika: 1.5 }, antarktyda: { aluminium: 1, paliwo: 1 }, budowy: { cement: 1.5 }, cyber: { elektronika: 1.5 },
-    dzungle: { stal: 0.5, paliwo: 0.5 }, gory: { cement: 1, stal: 0.5 }, korytarze: { stal: 2.5 }, kanaly: { cement: 2, stal: 0.5 } };
+  const NA_POZIOM = { wyspy: { cement: 1 }, arktyka: { stal: 2, paliwo: 0.5 }, oceany: { stal: 1.5 }, kosmos: { aluminium: 2, elektronika: 1.5 }, antarktyda: { aluminium: 1, paliwo: 1 }, cyber: { elektronika: 1.5 }, dzungle: { stal: 0.5, paliwo: 0.5 }, kanaly: { cement: 2, stal: 0.5 } };
   Z.surowcePlacowki = function (stan, n, id, co) {
     const S = Z.SEKTORY[id], poz = Z.poziomPlacowki(stan, n, id) + 1;
     if (co === 'wyprawa') return S.o === 'kosmos' ? { aluminium: 1, paliwo: 1 } : { paliwo: 1 };
-    const b = S.bezludna || S.lowisko ? { stal: 0.5 } : S.tama ? { cement: 3, stal: 0.5 } : S.znak === 'slonce' ? { aluminium: 1.5, elektronika: 0.5 } : S.kabel ? { elektronika: 1, stal: 0.5 } : NA_POZIOM[S.o] || {};
+    const b = S.lowisko ? { stal: 0.5 } : S.trasa ? { stal: 2.5 } : S.gora ? { cement: 1, stal: 0.5 } : S.tama ? { cement: 3, stal: 0.5 } : S.znak === 'slonce' ? { aluminium: 1.5, elektronika: 0.5 } : S.kabel ? { elektronika: 1, stal: 0.5 } : NA_POZIOM[S.o] || {};
     return Object.fromEntries(Object.entries(b).map(([s, q]) => [s, Math.round(q * poz * 2) / 2]));
   };
   const licz = (N, sur) => { const brak = {}; let c = 0; for (const [s, q] of Object.entries(sur)) if ((N.sur[s] || 0) < q) { brak[s] = Math.round((q - (N.sur[s] || 0)) * 100) / 100; c += brak[s] * Z.SUROWCE[s].cena * F.brak; } return { sur, brak, doplata: zaokr(c * doplata(N)) }; };
@@ -32,7 +31,8 @@
   // { sur, brak, doplata: pieniądze za brakujące materiały (wliczone w cenę) }
   Z.materialyPlacowki = (stan, n, id, co) => licz(stan.narody[n], Z.surowcePlacowki(stan, n, id, co));
   Z.zuzyjMaterialy = (stan, n, id, co) => zabierz(stan.narody[n], Z.surowcePlacowki(stan, n, id, co));
-  const SPEC = { wyspy: 'kauczuk', arktyka: 'nikiel', grenlandia: 'neodym', oceany: 'mangan', kosmos: 'hel3', antarktyda: 'iryd', budowy: 'lit', cyber: 'dane', dzungle: 'rosliny', gory: 'beryl', korytarze: 'nikiel', kanaly: 'mangan' };
+  Object.assign(X, { licz, zabierz });   // materiały na budynki na wolnych polach (js/ekspansja-pola.js)
+  const SPEC = { wyspy: 'kauczuk', arktyka: 'nikiel', oceany: 'mangan', kosmos: 'hel3', antarktyda: 'iryd', cyber: 'dane', dzungle: 'rosliny', kanaly: 'mangan' };
   Z.surowceRaty = (stan, id) => { if (!Z.WIELKIE[id]) return {}; const w = { cement: F.raty.cement, stal: F.raty.stal }, s = SPEC[id]; if (s && (!Z.jestSurowiec || Z.jestSurowiec(stan, s))) w[s] = F.raty.spec; return w; };
   Z.materialyRaty = (stan, n, id) => licz(stan.narody[n], Z.surowceRaty(stan, id));
   Z.zuzyjRate = (stan, n, id) => zabierz(stan.narody[n], Z.surowceRaty(stan, id));
@@ -65,7 +65,7 @@
   WP.stale.push((stan, k, n) => { const v = wplywSwiata(stan, k, n, 'trasa'); return v ? ['Korytarz lądowy', v] : null; });
   WP.stale.push((stan, k, n) => { const v = wplywSwiata(stan, k, n, 'gora'); return v ? ['Źródła rzek w górach', v] : null; });
   WP.stale.push((stan, k, n) => { const v = wplywSwiata(stan, k, n, 'las'); return v ? ['Chroniony las', v] : null; });
-  Z.mojeKorytarze = (stan, n) => (stan.eks ? Z.sektory(stan, 'korytarze').filter(id => Z.prowadzi(stan, id) === n && !Z.impas(stan, id)).length : 0);
+  Z.mojeKorytarze = (stan, n) => (stan.eks ? Z.sektory(stan, 'kanaly').filter(id => Z.SEKTORY[id].trasa && Z.prowadzi(stan, id) === n && !Z.impas(stan, id)).length : 0);
 
   // ---- Kanały i cieśniny: zamknięcie przejścia -----------------------------------------------------------------------------------------------
   Z.zamknietePrzejscie = (stan, id) => { const s = sek(stan, id), z = s && s.zam; return z && z.do >= stan.runda && Z.prowadzi(stan, id) === z.n && stan.narody[z.cel].zyje ? z : null; };

@@ -50,7 +50,7 @@
   };
   const zle = blad => ({ ok: false, blad }), naz = (stan, n) => stan.narody[n].nazwa, czlowiek = N => N.gracz === 'czlowiek', raport = (N, t) => { if (czlowiek(N)) N.raport.push(t); };
   const tur = t => `${t} ${t === 1 ? 'turę' : t % 10 >= 2 && t % 10 <= 4 && (t < 10 || t > 20) ? 'tury' : 'tur'}`, rok = stan => Z.scen(stan).rok, moce = stan => Object.keys(stan.narody).filter(n => stan.narody[n].zyje && Z.mocarstwo(stan, n));
-  const cena = Z.cenaSztabu = (stan, n, k) => zaokr(k * Z.mnoznikCenBroni(stan, n) * doplata(stan.narody[n]) * (stan.narody[n].trud || 1));
+  const cena = Z.cenaSztabu = (stan, n, k) => zaokr(k * Z.mnoznikCenBroni(stan, n) * doplata(stan.narody[n]));
   const plac = (stan, n, k) => { const N = stan.narody[n], c = cena(stan, n, k); if (N.skarb < c) return `Za mało pieniędzy (potrzeba ${Z.kasa(c)}).`; N.skarb = zaokr(N.skarb - c); return null; };
   // własny ciąg losowań – nie zmienia reszty gry
   const los = Z.losSztabu = function (stan) {
@@ -171,7 +171,7 @@
       stan.term = stan.term.filter(x => x !== t); if (!zyje) continue;
       if (t.cz.length < 2) { raport(stan.narody[t.a], `🤝 Nikt nie dołączył do wspólnego ataku na państwo ${naz(stan, t.cel)}. Plan odwołany.`); continue; }
       wpis(stan, `⚔ Wspólny atak na: ${naz(stan, t.cel)}. Uderzają razem: ${t.cz.map(x => naz(stan, x)).join(', ')}.`, 'wazne', t.cz.concat(t.cel));
-      for (const x of t.cz) { if (!stan.narody[t.cel].zyje) break; if (!Z.wWojnie(stan, x, t.cel)) { if (Z.patron(stan, x)) W.wypowiedzWojne(stan, x, t.cel); else AKCJE.wojna(stan, x, { cel: t.cel }); } if (Z.wWojnie(stan, x, t.cel)) premia(stan, x, t.cel, T0.premia, T0.trwa + 1, 'wspólne uderzenie'); }
+      for (const x of t.cz) { if (!stan.narody[t.cel].zyje) break; if (!Z.wWojnie(stan, x, t.cel)) { if (!Z.moznaDolaczyc(stan, x, t.cel)) continue; if (Z.patron(stan, x)) W.wypowiedzWojne(stan, x, t.cel); else AKCJE.wojna(stan, x, { cel: t.cel }); } if (Z.wWojnie(stan, x, t.cel)) premia(stan, x, t.cel, T0.premia, T0.trwa + 1, 'wspólne uderzenie'); }
       for (const w of stan.wojny) if (w.od === stan.runda && ((w.b === t.cel && t.cz.includes(w.a)) || (w.a === t.cel && t.cz.includes(w.b)))) w.od = teraz;
       for (const x of t.cz) if (x !== t.a) stan.wspolne = (stan.wspolne || []).concat({ a: t.a, b: x, cel: t.cel, od: stan.runda, r: 1 });
       if (t.wie) for (const x of t.cz) premia(stan, t.cel, x, Q.obrona, Q.trwa + 1, 'ostrzeżona obrona');
@@ -181,6 +181,7 @@
 
   // ---- Koniec wojny z warunkiem --------------------------------------------------------------------------------------------------------
   function koniecWojny(stan, a, b) { stan.wojny = stan.wojny.filter(w => !((w.a === a && w.b === b) || (w.a === b && w.b === a))); stan.relacje[W.klucz(a, b)] = F.pokoj.relacje; }
+  Z.koniecWojny = koniecWojny;
   const wynik = {
     kasa: (stan, n, x) => { const X = stan.narody[x], c = zaokr(Math.max(0, X.skarb) * F.pokoj.kasa); X.skarb = zaokr(X.skarb - c); stan.narody[n].skarb = zaokr(stan.narody[n].skarb + c); stan.przywileje.push({ od: x, dla: n, do: stan.runda + Z.ZASADY.przywilejTury }); return `+${Z.kasa(c)} i reparacje`; },
     zloza: (stan, n, x) => { stan.zlP = (stan.zlP || []).filter(z => !(z.od === x && z.dla === n)).concat({ od: x, dla: n, do: stan.runda + F.pokoj.zloza }); return `połowa wydobycia przez ${tur(F.pokoj.zloza)}`; },
@@ -275,7 +276,7 @@
       const X = stan.narody[x], f = fr(stan, n, x), sz = Z.szansaBombardowania(stan, n, x); plac(stan, n, B0.koszt); N.sur.paliwo -= B0.paliwo; f.bomR = stan.runda; const ok = los(stan) < sz; W.stracSprzet(stan, n, 'lotnictwo', B0.straty * (ok ? 0.4 : 1));
       if (!ok) return { ok: true, udana: false, tekst: `Naloty (${C.nazwa.toLowerCase()}): obrona przeciwlotnicza odparła samoloty.` };
       const B = X.bomb = X.bomb || {}, st = Math.min(B0.max, (B[a.c] && B[a.c].do >= stan.runda ? B[a.c].st : 0) + 1); B[a.c] = { st, do: stan.runda + B0.trwa }; przelicz(stan, x);
-      const cyw = los(stan) < B0.cywile * (rok(stan) >= 2000 ? 0.7 : 1); if (cyw) { X.zm = Math.max(0, (X.zm || 0) - 4); for (const y of moce(stan)) if (y !== n && y !== x && !Z.wWojnie(stan, y, x)) Z.zmienRelacje(stan, n, y, -B0.relacje); }
+      const cyw = los(stan) < B0.cywile * (rok(stan) >= 2000 ? 0.7 : 1); if (cyw) { X.zm = Math.max(0, (X.zm || 0) - 4); for (const y of moce(stan)) if (y !== n && y !== x && !Z.wWojnie(stan, y, x)) Z.urazPodboju(stan, n, y, B0.relacje, x); }
       wpis(stan, `💣 ${N.nazwa} bombarduje: ${C.nazwa.toLowerCase()} (${X.nazwa}).${cyw ? ' Giną cywile, świat protestuje.' : ''}`, 'wojna', [n, x]); return { ok: true, udana: true, tekst: `${C.nazwa}: zniszczenia na poziomie ${st} z ${B0.max} przez ${tur(B0.trwa)}.${cyw ? ` Ofiary cywilne: relacje z mocarstwami −${B0.relacje}.` : ''}` };
     },
     oredzie(stan, n, a, N) { const O = F.zmeczenie.oredzie; if (!N.zm) return zle('Ludzie nie są zmęczeni wojną.'); if (N.orR !== undefined && N.orR + O.co > stan.runda) return zle(`Znów za ${tur(N.orR + O.co - stan.runda)}.`); const b = plac(stan, n, O.koszt); if (b) return zle(b); N.orR = stan.runda; N.zm = Math.max(0, N.zm - O.ile); return { ok: true, tekst: `Orędzie do narodu: zmęczenie wojną −${O.ile}.` }; },
@@ -292,7 +293,7 @@
   AKCJE.sztab = (stan, n, a, N) => (Object.hasOwn(CO, a.co || '') ? CO[a.co](stan, n, a, N) : zle('Nieznane polecenie.'));
   Z.szansaKradziezy = (stan, n, x) => Math.round(ogr(F.plany.kradziez.szansa + 0.06 * ((stan.narody[n].d.wywiadZ || 0) - (stan.narody[x].d.wywiadW || 0)), 0.1, 0.85) * 100) / 100;
   Z.bladPomocy = function (stan, n, x, y) {
-    if (!Z.mocarstwo(stan, n)) return 'Tylko dla mocarstw.'; if (!x || !y || !stan.narody[x] || !stan.narody[y] || x === n || y === n || !Z.wWojnie(stan, x, y)) return 'To państwo nie prowadzi tej wojny.'; if (Z.wWojnie(stan, n, x)) return 'Prowadzisz z nim wojnę.'; if (Z.wSojuszu(stan, n, y)) return 'Jego wróg to twój sojusznik.';
+    if (!Z.mocarstwo(stan, n)) return 'Tylko dla mocarstw.'; if (!x || !y || !stan.narody[x] || !stan.narody[y] || x === n || y === n || !Z.wWojnie(stan, x, y)) return 'To państwo nie prowadzi tej wojny.'; if (Z.wWojnie(stan, n, x)) return 'Prowadzisz z nim wojnę.'; if (Z.zalezne(stan, n, y)) return 'Jego wróg to twój sojusznik.';
     const p = (stan.narody[n].pomR || {})[x]; return p !== undefined && p + F.pomoc.co > stan.runda ? `Znów za ${tur(p + F.pomoc.co - stan.runda)}.` : null;
   };
 
@@ -373,7 +374,7 @@
     // zamiast od razu wypowiadać wojnę silnemu: przygotowania albo wspólny atak. true = wojny jeszcze nie ma
     AI.szykuj = function (stan, n, x) {
       const N = stan.narody[n]; if (!Z.mocarstwo(stan, n) || !Z.mocarstwo(stan, x)) return false; if (N.przyg) return N.przyg.cel === x && N.przyg.t < 2; if (Z.terminy(stan, n).length) return true;
-      if (!Z.bladTerminu(stan, n, x, 2) && los(stan) < 0.6) { const z = chetniDoTerminu(stan, n, x).filter(y => czlowiek(stan.narody[y]) || Z.mocarstwo(stan, y)).slice(0, 3); if (z.length) { Z.akcja(stan, n, { typ: 'sztab', co: 'termin', cel: x, z, za: 2 }); if (Z.terminy(stan, n).length) return true; } }
+      if (!Z.bladTerminu(stan, n, x, 2) && los(stan) < 0.85) { const z = chetniDoTerminu(stan, n, x).filter(y => czlowiek(stan.narody[y]) || Z.mocarstwo(stan, y)).slice(0, 3); if (z.length) { Z.akcja(stan, n, { typ: 'sztab', co: 'termin', cel: x, z, za: 2 }); if (Z.terminy(stan, n).length) return true; } }
       return los(stan) < 0.6 && !Z.bladPrzygotowan(stan, n, x) && Z.akcja(stan, n, { typ: 'sztab', co: 'przygotuj', cel: x }).ok;
     };
     function przedWojna(stan, n, N) {

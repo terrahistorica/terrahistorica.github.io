@@ -51,7 +51,7 @@
     return `<h3 class="sekcja">Prąd</h3><div class="kr-sondaz">${wiersz('Produkcja', p.daje, mx, 'go-dobry', l1(p.daje) + ' GW')}${wiersz('Zużycie', p.bierze, mx, p.wsk < 1 ? 'go-zly' : 'go-zwykly', l1(p.bierze) + ' GW')}</div>
       <div class="wp-cechy" style="margin-top:8px"><span>Budynki pracują z mocą <b class="${p.wsk < 1 ? 'czerwony' : 'zielony'}">${Math.round(p.wsk * 100)}%</b></span><span>Sprzedaż nadwyżki ${l1(M.eksportPradu(s, ja).gw)} GW <b class="zielony">+${kasa(M.eksportPradu(s, ja).ile)}</b></span></div>
       <div class="go-dwie"><div class="go-lista"><small>Skąd jest</small>${lista(p.skad)}</div><div class="go-lista"><small>Kto zużywa</small>${lista(p.kto.slice(0, 8))}</div></div>
-      <div class="kr-karty" style="margin-top:8px">${['elektrownia', 'atomowa', 'wiatrak', 'panele'].filter(x => !(M.BUDYNKI[x].odRoku > s.rok)).map(postaw).join('')}</div>
+      <div class="kr-karty" style="margin-top:8px">${['elektrownia', 'wiatrak', 'panele'].filter(x => !(M.BUDYNKI[x].odRoku > s.rok)).map(postaw).join('')}</div>
       <h3 class="sekcja">Żywność</h3><div class="kr-sondaz">${wiersz('Rolnictwo', pl.rola, mz, 'go-dobry', ilosc('zywnosc', Math.round(pl.rola * 10) / 10))}${wiersz('Farmy', pl.farmy, mz, 'go-dobry', ilosc('zywnosc', Math.round(pl.farmy * 10) / 10))}${wiersz('Kontrakty', kon, mz, 'go-dobry', ilosc('zywnosc', kon))}${wiersz('Zużycie', je, mz, pl.razem + kon < je ? 'go-zly' : 'go-zwykly', ilosc('zywnosc', Math.round(je * 10) / 10))}</div>
       <div class="wp-cechy" style="margin-top:8px"><span>Ziemia <b>${F.rola.nazwy[ziem]}</b> <small>plony farm ×${M.liczba(F.rola.zyznosc[ziem], 1)}</small></span><span>W magazynie <b>${ilosc('zywnosc', narod(ja).sur.zywnosc)}</b></span>${su ? `<span class="czerwony">☀️ Susza: jeszcze <b>${t(su)}</b></span>` : ''}</div>
       <div class="kr-karty" style="margin-top:8px">${postaw('farma')}</div>
@@ -61,11 +61,11 @@
   // ---- Ceny świata ----
   zak.push({ id: 'ceny', nazwa: 'Ceny świata', html: () => {
     const s = UI.stan, ja = UI.ja, N = narod(ja), zuz = M.zuzycie(s, ja).razem, wyd = M.wydobycie(s, ja);
-    return `<div class="tabela-przewin"><table class="tabela go-ceny"><thead><tr><th>Surowiec</th><th>Cena świata</th><th>Ostatnie tury</th><th>Masz</th><th>Twój bilans na turę</th><th></th></tr></thead><tbody>${Object.entries(M.SUROWCE).filter(([, S]) => !S.spec).map(([x, S]) => {
+    return `<div class="tabela-przewin"><table class="tabela go-ceny"><thead><tr><th>Surowiec</th><th>Cena świata</th><th>Ostatnie tury</th><th>Masz</th><th>Twój bilans na turę</th><th></th></tr></thead><tbody>${M.GRUPY_SUROWCOW.filter(([, l]) => !M.SUROWCE[l[0]].spec).map(([gr, l]) => `<tr class="grupa"><td colspan="6">${gr}</td></tr>` + l.map(x => { const S = M.SUROWCE[x];
       const c = cenaS(x), h = (s.cenyH || {})[x], pop = h && h.length > 1 ? c - h[h.length - 2] : 0, w = (s.wstrz || []).find(q => q.s === x), bil = (wyd[x] || 0) + M.zKontraktow(s, ja, x) - (zuz[x] || 0) - M.sprzedane(s, ja, x);
       return `<tr><td>${surowiec(x)} <b>${esc(S.nazwa)}</b></td><td><b class="${klCeny(c)}">${Math.round(c * 100)}%</b> ${Math.abs(pop) >= 0.01 ? `<span class="${pop > 0 ? 'czerwony' : 'zielony'}">${pop > 0 ? '▲' : '▼'} ${Math.round(Math.abs(pop) * 100)}</span>` : ''}<div class="opis">zwykła ${kasa(S.cena)} za ${ilosc(x, 1)}</div>${w ? `<div class="opis">${w.v > 0 ? 'drożeje' : 'tanieje'} jeszcze ${t(Math.max(1, w.do - s.runda + 1))}</div>` : ''}</td>
         <td>${wykres(h, `${S.nazwa}: ${(h || []).map(v => Math.round(v * 100) + '%').join(', ')}`)}</td><td>${ilosc(x, N.sur[x])}</td><td>${bilans(x, bil)}</td>
-        <td class="akcje"><button class="maly" data-otworz="karty:${x}">Kup</button><button class="maly" data-otworz="sklep:surowce" ${N.sur[x] < 1 ? 'disabled' : ''}>Sprzedaj</button></td></tr>`; }).join('')}</tbody></table></div>`;
+        <td class="akcje"><button class="maly" data-otworz="karty:${x}">Kup</button><button class="maly" data-otworz="sklep:surowce" ${N.sur[x] < 1 ? 'disabled' : ''}>Sprzedaj</button></td></tr>`; }).join('')).join('')}</tbody></table></div>`;
   } });
 
   // ---- Giełda ----
@@ -86,7 +86,7 @@
     if (z && zak.some(x => x.id === z)) teraz = z;
     if (!narod(UI.ja).go) return;
     const Zk = zak.find(x => x.id === teraz) || zak[0];
-    const o = okno(`<h2>${ikona('gielda')} Gospodarka ${temat({ przeglad: 'inflacja', prad: 'prad', ceny: 'cenySwiata', gielda: 'gielda' }[Zk.id] || 'inflacja')}${Zk.id === 'przeglad' ? temat('towary', 'Stal i paliwo') : Zk.id === 'prad' ? temat('zywnosc', 'Żywność') : ''}</h2>
+    const o = okno(`<h2>${ikona('gielda')} Gospodarka ${temat({ przeglad: 'inflacja', prad: 'prad', atom: 'atom', ceny: 'cenySwiata', gielda: 'gielda', niezaleznosc: 'posrednicy' }[Zk.id] || 'inflacja')}${Zk.id === 'przeglad' ? temat('towary', 'Stal i paliwo') : Zk.id === 'prad' ? temat('zywnosc', 'Żywność') : ''}</h2>
       <div class="zakladki wp-zakladki">${zak.map(x => `<button data-gozak="${x.id}" class="${x === Zk ? 'aktywna' : ''}">${x.nazwa}</button>`).join('')}</div>
       ${Zk.html()}`, { klasa: 'szerokie wp-okno kr-okno' });
     WO.obsluz(o, () => WO.gospodarka());

@@ -10,7 +10,7 @@
   const powod = b => (b ? `<small class="wp-powod">${esc(b)}</small>` : ''), pasek = (v, kl) => `<span class="kr-slup"><span class="${kl}" style="width:${Math.max(1, Math.min(100, v))}%"></span></span>`;
   const relacje = v => `<b class="${v > 20 ? 'zielony' : v < -20 ? 'czerwony' : ''}">${zn(v)}</b>`;
   const nowe = () => M.wiadomosci(UI.stan, UI.ja).filter(w => !w.odp && UI.stan.runda - w.r <= 1);
-  const zak = [];
+  const zak = WO.zakladkiRywali = [];
   let teraz = null;
 
   // ---- Decyzja z trudnym wyborem (także w raporcie tury) ----
@@ -30,7 +30,7 @@
     return `<div class="ry-list ${w.odp ? 'stary' : ''}"><div><b>${NAZWA(w.od)}</b> <small class="wyciszony">${w.r === s.runda ? 'teraz' : `${t(s.runda - w.r)} temu`} · relacje ${zn(M.relacja(s, UI.ja, w.od))}</small></div><p>${X.ikona} „${esc(w.t)}”</p>
       ${w.odp ? `<small class="wyciszony">Odpowiedź: ${w.odp === 'mila' ? 'uprzejma' : 'stanowcza'}</small>` : zyje ? `<span class="rzad">${akcja({ typ: 'wiadomosc', id: w.id, co: 'mila' }, `Uprzejmie <small>relacje +${F.wiadomosci.mila}</small>`)}${akcja({ typ: 'wiadomosc', id: w.id, co: 'ostra' }, `Stanowczo <small>relacje −${-F.wiadomosci.ostra}, poparcie +${M.liczba(F.wiadomosci.poparcie * 5, 1)}%</small>`)}${X.okno ? `<button class="maly" data-otworz="${X.okno === 'dyplomacja' ? `dyplomacja:${w.od}` : X.okno}">Przejdź</button>` : ''}</span>` : ''}</div>`;
   };
-  zak.push({ id: 'listy', nazwa: () => `Wiadomości${nowe().length ? ` (${nowe().length})` : ''}`, temat: 'wiadomosci', html: () => { const l = M.wiadomosci(UI.stan, UI.ja).slice().reverse(); return l.length ? `<div class="ry-listy">${l.map(list).join('')}</div>` : '<p class="wyciszony">Brak wiadomości.</p>'; } });
+  zak.push({ id: 'listy', nazwa: () => `Wiadomości${nowe().length ? ` (${nowe().length})` : ''}`, temat: 'wiadomosci', html: () => { const l = M.wiadomosci(UI.stan, UI.ja).slice().reverse(), auto = !!narod(UI.ja).autoList; return `<label class="ry-auto"><input type="checkbox" data-auto-list ${auto ? 'checked' : ''}> <span>Zawsze odpowiadaj uprzejmie <b class="zielony">relacje +${F.wiadomosci.mila}</b></span></label>` + (l.length ? `<div class="ry-listy">${l.map(list).join('')}</div>` : '<p class="wyciszony">Brak wiadomości.</p>'); }, po: o => { const x = o.querySelector('[data-auto-list]'); if (x) x.onchange = () => { P.wykonaj({ typ: 'autoList', wl: x.checked }); WO.rywale('listy'); }; } });
 
   // ---- Rywale: charaktery i krzywdy ----
   zak.push({ id: 'rywale', nazwa: 'Przywódcy', temat: 'charaktery', html: () => {
@@ -59,29 +59,34 @@
   } });
 
   // ---- Wydarzenia z epoki ----
-  zak.push({ id: 'swiat', nazwa: 'Wydarzenia', temat: 'wydarzeniaEpoki', jest: () => M.wydarzeniaEpoki(UI.stan).length > 0, html: () => {
-    const s = UI.stan, l = M.wydarzeniaEpoki(s), byly = ((s.ep || {}).byly || []).slice().reverse().map(id => l.find(x => x.id === id)).filter(Boolean);
-    return byly.length ? `<div class="kr-karty">${byly.map(x => `<div class="kr-karta"><b>${x.ikona || '📰'} ${esc(x.t)}</b><span>${esc(x.o)}</span>${x.rok ? `<small class="wyciszony">${['I', 'II', 'III', 'IV'][x.kw - 1]} kwartał ${x.rok}</small>` : ''}</div>`).join('')}</div>` : '<p class="wyciszony">Na razie spokojnie.</p>';
+  zak.push({ id: 'swiat', nazwa: 'Wydarzenia', temat: 'wydarzeniaDobre', html: () => {
+    const s = UI.stan, ja = UI.ja, trwa = M.trwajaceDobre(s), H = ((s.wd || {}).h || []).filter(h => !trwa.some(x => x.id === h.id && x.od === h.r));
+    const dobre = (x, dod) => { const X = M.dobreWydarzenie(x); return X ? `<div class="kr-karta ${dod ? 'dziala' : ''}"><b>${X.ikona} ${esc(X.t)}</b><small class="wyciszony">${esc(x.gdzie || 'cały świat')}${dod}</small><span>${dod ? M.opisDobrego(s, ja, X).map(y => esc(y.t)).join(', ') : esc(M.opisDobregoOgolny(s, X))}</span></div>` : ''; };
+    const epoka = epokaHtml();
+    return (trwa.length ? `<h3 class="sekcja">Trwa teraz</h3><div class="kr-karty">${trwa.map(x => dobre(x, ` · do tury ${x.do}${x.kto.includes(ja) ? '' : ' · bez ciebie'}`)).join('')}</div>` : '') + (H.length ? `<h3 class="sekcja">Ostatnio</h3><div class="kr-karty">${H.map(x => dobre(x, '')).join('')}</div>` : '')
+      + (epoka ? `<h3 class="sekcja">Z epoki ${temat('wydarzeniaEpoki')}</h3>${epoka}` : '') || '<p class="wyciszony">Na razie spokojnie.</p>';
   } });
+  const epokaHtml = () => {
+    const s = UI.stan, l = M.wydarzeniaEpoki(s), byly = ((s.ep || {}).byly || []).slice().reverse().map(id => l.find(x => x.id === id)).filter(Boolean);
+    return byly.length ? `<div class="kr-karty">${byly.map(x => `<div class="kr-karta"><b>${x.ikona || '📰'} ${esc(x.t)}</b><span>${esc(x.o)}</span>${x.rok ? `<small class="wyciszony">${['I', 'II', 'III', 'IV'][x.kw - 1]} kwartał ${x.rok}</small>` : ''}</div>`).join('')}</div>` : '';
+  };
 
   WO.rywale = function (z) {
     const s = UI.stan, ja = UI.ja, l = zak.filter(x => !x.jest || x.jest()); if (!M.mocarstwo(s, ja) && !M.dylemat(s, ja) && !M.wiadomosci(s, ja).length && z !== 'rywale') z = z || 'rywale';
     if (z && l.some(x => x.id === z)) teraz = z; if (!teraz) teraz = M.dylemat(s, ja) ? 'decyzje' : nowe().length ? 'listy' : 'rywale';
-    const Zk = l.find(x => x.id === teraz) || l[0], naz = x => (typeof x.nazwa === 'function' ? x.nazwa() : x.nazwa);
-    const o = okno(`<h2>${ikona('rywale')} Rywale i wydarzenia ${temat(Zk.temat)}</h2>
-      <div class="zakladki wp-zakladki">${l.map(x => `<button data-ryzak="${x.id}" class="${x === Zk ? 'aktywna' : ''}">${naz(x)}</button>`).join('')}</div>
-      ${Zk.html()}<div class="stopka"><button data-otworz="dyplomacja">${ikona('dyplomacja')} Dyplomacja</button><button class="glowny" data-zamknij>Zamknij</button></div>`, { klasa: 'szerokie wp-okno kr-okno' });
-    WO.obsluz(o, () => WO.rywale(teraz));
-    o.querySelectorAll('[data-ryzak]').forEach(b => b.onclick = () => WO.rywale(b.dataset.ryzak));
+    const Zk = l.find(x => x.id === teraz) || l[0];
+    const o = okno(`<h2>${ikona('dyplomacja')} Dyplomacja ${temat(Zk.temat)}</h2>${WO.zakladkiDyplomacji(Zk.id)}${Zk.html()}`, { klasa: 'szerokie wp-okno kr-okno' });
+    WO.obsluz(o, () => WO.rywale(teraz)); WO.obsluzRywali(o);
     o.querySelectorAll('[data-otworz]').forEach(b => b.onclick = () => WO.otworz(b.dataset.otworz));
+    if (Zk.po) Zk.po(o);
   };
   // ile spraw czeka (przycisk „Dyplomacja”)
   WO.licznikRywali = () => (M.dylemat(UI.stan, UI.ja) ? 1 : 0) + nowe().length;
   // raport tury: decyzja i nowe wiadomości
   WO.raportRywale = () => { const l = nowe().filter(w => w.r === UI.stan.runda); return `${WO.decyzjaHtml()}${l.length ? `<h3 class="sekcja">✉️ Wiadomości od rywali</h3><div class="ry-listy">${l.map(list).join('')}</div>` : ''}`; };
-  // okno „Dyplomacja”: przyciski do zakładek
-  WO.rywaleSkrot = () => { const s = UI.stan, ja = UI.ja, C = M.koalicjaLidera(s), n = nowe().length; return `<div class="rzad ry-skrot">${M.dylemat(s, ja) ? '<button class="maly glowny" data-rywale="decyzje">⚖️ Decyzja czeka</button>' : ''}<button class="maly" data-rywale="listy">✉️ Wiadomości${n ? ` (${n})` : ''}</button><button class="maly" data-rywale="rywale">🎭 Przywódcy i krzywdy</button><button class="maly ${C && C.l === ja ? 'wojna' : ''}" data-rywale="koalicja">🤝 Koalicja${C ? `: przeciw ${C.l === ja ? 'tobie' : esc(narod(C.l).nazwa)}` : ''}</button>${M.wydarzeniaEpoki(s).length ? '<button class="maly" data-rywale="swiat">📰 Wydarzenia</button>' : ''}</div>`; };
-  WO.obsluzRywali = o => o.querySelectorAll('[data-rywale]').forEach(b => b.onclick = () => WO.rywale(b.dataset.rywale));
+  // okno „Dyplomacja”: ten sam rząd zakładek nad listą państw (js/interfejs.js) i nad każdą częścią tego okna
+  WO.zakladkiDyplomacji = wybrana => `<div class="zakladki wp-zakladki">${[['panstwa', 'Dyplomacja']].concat(zak.filter(x => !x.jest || x.jest()).map(x => [x.id, typeof x.nazwa === 'function' ? x.nazwa() : x.nazwa])).map(([id, n]) => `<button data-ryzak="${id}" class="${id === wybrana ? 'aktywna' : ''}">${n}</button>`).join('')}</div>`;
+  WO.obsluzRywali = o => o.querySelectorAll('[data-ryzak]').forEach(b => b.onclick = () => (b.dataset.ryzak === 'panstwa' ? P.dyplomacja() : WO.rywale(b.dataset.ryzak)));
   // znaczki przy nazwie państwa na liście i wiersze w panelu państwa
   WO.znakRywala = x => { const s = UI.stan, O = M.znanaOsobowosc(s, UI.ja, x); return `${O ? ` <span title="${esc(O.nazwa)}: ${esc(O.opis)}">${O.ikona}</span>` : ''}${M.odwiecznyWrog(s, UI.ja, x) ? ' <span title="Odwieczny wróg">🔥</span>' : ''}${M.koalicjaLidera(s) && M.koalicjaLidera(s).l === UI.ja && M.koalicjaLidera(s).cz.includes(x) ? ' <span title="Koalicja przeciw tobie">🤝</span>' : ''}`; };
   WO.rywalPanel = kto => { const s = UI.stan, ja = UI.ja; if (kto === ja || !M.mocarstwo(s, kto) && !M.osobowosc(s, kto)) return ''; const O = M.znanaOsobowosc(s, ja, kto); return `${O ? `<span>Przywódca</span><span title="${esc(O.opis)}">${O.ikona} ${esc(O.nazwa)}</span>` : ''}${M.odwiecznyWrog(s, ja, kto) ? '<span>Krzywdy</span><span class="czerwony">🔥 odwieczny wróg</span>' : ''}`; };

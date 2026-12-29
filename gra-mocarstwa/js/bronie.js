@@ -55,7 +55,7 @@
   // co: chem | bio | rakiety | maski | szczep | schrony | tarcza; ceny rosną z dochodem (wolniej niż on sam)
   Z.mnoznikCenBroni = (stan, n) => zaokr(Math.pow(Z.mnoznikDochodu(stan, n), 0.8), 100);
   Z.kosztBroni = function (stan, n, co) {
-    const d = (1 + Z.ZASADY.doplataKorupcja * stan.narody[n].d.korupcja) * (stan.narody[n].trud || 1) * Z.mnoznikCenBroni(stan, n), A = Z.arsenal(stan, n);
+    const d = Z.doplata(stan.narody[n]) * Z.mnoznikCenBroni(stan, n), A = Z.arsenal(stan, n);
     if (R[co] && co !== 'rakiety' && co !== 'obrona') return { pieniadze: zaokr(R[co].koszt * d), sur: R[co].sur, tury: R[co].tury };
     if (co === 'rakiety') { const p = Math.min(3, A.rak + 1); return { pieniadze: zaokr(R.rakiety.koszt[p] * d), sur: { zelazo: R.rakiety.zelazo * p }, tury: R.rakiety.tury }; }
     const p = Math.min(R.obrona.max, Z.obrona(stan, n, co) + 1);

@@ -11,11 +11,12 @@
   const Z = global.Mocarstwa, W = Z.wew, WP = Z.WPLYWY, { AKCJE, zaokr, ogr, wpis } = W;
   const F = Z.ZASADY.rownowaga = {
     // punkty gniewu: wypowiedzenie wojny, zrobienie satelity siłą, zniknięcie kraju; mocarstwo jako ofiara; wojna z powodem
-    agresja: { wojna: 16, satelita: 14, upadek: 10, mocarstwo: 1.6, powod: 0.6, spadek: 1.5, max: 140 },
+    // spokoj = po tylu turach bez nowej wojny zaczętej przez to państwo gniew mija „szybko” razy szybciej; dyktatura jako ofiara: demokracje przymykają oko (ZASADY.dyktator)
+    agresja: { wojna: 5, satelita: 6, upadek: 5, mocarstwo: 2.5, powod: 0.6, spadek: 2, spokoj: 3, szybko: 2, max: 140 },
     // koalicja: od „prog” wspólna obrona (sankcje, broń dla ofiar), od „wojna” po ostrzeżeniu sama wypowiada wojnę; kończy się poniżej „koniec”
-    obrona: { prog: 40, wojna: 78, koniec: 22, min: 2, max: 7, sankcje: 4, relacje: 2, bron: 0.1, ostrzezenie: 2, sily: 1, ilu: 3, broni: 3, przerwa: 5, zmiana: 20, wyrzuty: { uwolnij: 22, odszkodowanie: 15, koszt: 45, co: 3 } },
+    obrona: { prog: 40, wojna: 75, koniec: 22, min: 2, max: 7, sankcje: 3, relacje: 2, bron: 0.1, ostrzezenie: 2, sily: 1, ilu: 3, broni: 2, przerwa: 5, zmiana: 20, wyrzuty: { uwolnij: 22, odszkodowanie: 15, koszt: 45, co: 3 } },
     // załoga: tys. żołnierzy w małym kraju i w mocarstwie, część przy każdym ustawieniu, zmiana oporu na turę, najwyżej tyle wojska można związać; po „spokoj” turach wystarcza połowa
-    zaloga: { maly: 9, zaZiemie: 2, malyMax: 22, mocarstwo: 45, czesc: [0, 0.5, 1], opor: [7, 2, -2], mocOpor: 2, max: 0.6, brak: 9, dyktatura: 1.3, spokoj: 15, nazwy: ['Bez załogi', 'Mała załoga', 'Pełna załoga'] },
+    zaloga: { maly: 9, zaZiemie: 2, malyMax: 22, mocarstwo: 45, czesc: [0, 0.5, 1], opor: [3, 0, -3], mocOpor: 2, max: 0.6, brak: 9, dyktatura: 1.3, spokoj: 15, nazwy: ['Bez załogi', 'Mała załoga', 'Pełna załoga'] },
     limit: { prog: 1.5, laska: 2, podatki: 0.08, relacje: 3, gniew: 2, od: 8, wniosek: 18, komputer: 1.35 },
     umowa: { tury: 8, luz: 1.1, podatki: 0.015, max: 3, relacje: 8, inspekcja: 8, szansa: 0.6, kara: 30, opinia: 6, oszust: 0.22 },
     zakaz: { tury: 12, sila: 0.5, ulga: 14 }, demobilizacja: { czesc: 0.1, zwrot: 0.3 }
@@ -33,31 +34,37 @@
   Z.agresorSwiata = stan => (stan.obr ? stan.obr.l : null);
   function gniew(stan, n, ile) { if (!dziala(stan) || !Z.mocarstwo(stan, n)) return; stan.agr = stan.agr || {}; const v = Math.round(ogr((stan.agr[n] || 0) + ile, 0, A0.max) * 10) / 10; if (v > 0) stan.agr[n] = v; else delete stan.agr[n]; }
   Z.dodajGniew = gniew;
+  // udział demokracji wśród mocarstw: tyle świata przymyka oko na podbój dyktatury
+  const oko = (stan, x) => { if (!Z.ustroj || !stan.narody[x] || Z.ustroj(stan, x) !== 'dyktatura') return 1; const l = moce(stan); return 1 - (1 - Z.ZASADY.dyktator) * l.filter(n => Z.ustroj(stan, n) === 'demokracja').length / Math.max(1, l.length); };
+  Z.lagodniejszyGniew = oko;
   const mnGniewu = (stan, n, x) => (Z.CELE_WOJNY[Z.celWojny(stan, n, x)] || { gniew: 1 }).gniew;
   Z.haki.wojna.push((stan, a, b) => {
     if (!dziala(stan)) return; const A = stan.narody[a], K = stan.obr;
     if (Z.zalezne(stan, a, b) || (K && K.l === b)) return;   // bunt satelity i walka z agresorem nie są napaścią
     if (Z.gniewPodboju(stan, b) >= O.prog) return;
-    gniew(stan, a, A0.wojna * (Z.mocarstwo(stan, b) ? A0.mocarstwo : 1) * ((A.casus || {})[b] >= stan.runda ? A0.powod : 1) * mnGniewu(stan, a, b));
+    A.wojR = stan.runda;
+    gniew(stan, a, A0.wojna * oko(stan, b) * (Z.mocarstwo(stan, b) ? A0.mocarstwo : 1) * ((A.casus || {})[b] >= stan.runda ? A0.powod : 1) * mnGniewu(stan, a, b));
     if (K && K.l === a && K.cz.includes(b)) K.odR = (K.odR || []).concat(b);
   });
   Z.haki.satelita.push((stan, s, pat, dobrowolnie) => {
     const x = (stan.satelity || []).find(q => q.s === s && q.p === pat); if (!x || dobrowolnie || !Z.mocarstwo(stan, pat) || stan.misja) return;   // wyzwania i kampanie mają własną równowagę
-    x.sila = 1; x.u = x.u || { pod: null, sur: {}, op: 10 }; gniew(stan, pat, A0.satelita * (Z.mocarstwo(stan, s) ? A0.mocarstwo : 1)); przeliczZalogi(stan, pat);
+    x.sila = 1; x.u = x.u || { pod: null, sur: {}, op: 10 }; gniew(stan, pat, A0.satelita * oko(stan, s) * (Z.mocarstwo(stan, s) ? A0.mocarstwo : 1)); przeliczZalogi(stan, pat);
   });
-  Z.haki.upadek.push((stan, n, zw) => { if (zw && stan.narody[zw]) gniew(stan, zw, A0.upadek); if (stan.agr) delete stan.agr[n]; if (stan.obr) { if (stan.obr.l === n) delete stan.obr; else stan.obr.cz = stan.obr.cz.filter(x => x !== n); } if (stan.umZb) { stan.umZb = stan.umZb.filter(u => u.a !== n && u.b !== n); if (!stan.umZb.length) delete stan.umZb; } for (const k of ['zak', 'limP', 'zalS', 'zalB']) delete stan.narody[n][k]; });
+  Z.haki.upadek.push((stan, n, zw) => { if (zw && stan.narody[zw]) gniew(stan, zw, A0.upadek * oko(stan, n)); if (stan.agr) delete stan.agr[n]; if (stan.obr) { if (stan.obr.l === n) delete stan.obr; else stan.obr.cz = stan.obr.cz.filter(x => x !== n); } if (stan.umZb) { stan.umZb = stan.umZb.filter(u => u.a !== n && u.b !== n); if (!stan.umZb.length) delete stan.umZb; } for (const k of ['zak', 'limP', 'zalS', 'zalB']) delete stan.narody[n][k]; });
   // zmiana celu w trakcie wojny: większy cel to większy gniew, mniejszy trochę go zmniejsza
-  Z.zmianaCelu = (stan, n, x, byl, jest) => { const w = Z.wojna(stan, n, x); if (w && w.a === n) gniew(stan, n, A0.wojna * (Z.mocarstwo(stan, x) ? A0.mocarstwo : 1) * (jest - byl) * (jest > byl ? 1.2 : 0.6)); };
+  Z.zmianaCelu = (stan, n, x, byl, jest) => { const w = Z.wojna(stan, n, x); if (w && w.a === n) gniew(stan, n, A0.wojna * oko(stan, x) * (Z.mocarstwo(stan, x) ? A0.mocarstwo : 1) * (jest - byl) * (jest > byl ? 1.2 : 0.6)); };
 
   // ---- Koalicja obronna -----------------------------------------------------------------------------------------------------------------
-  const chetni = (stan, l) => moce(stan).filter(n => n !== l && !Z.wSojuszu(stan, n, l) && !Z.zalezne(stan, n, l) && !Z.patron(stan, n) && !Z.pakt(stan, n, l) && Z.gniewPodboju(stan, n) < O.prog && Z.relacja(stan, n, l) < 45);
+  const chetni = (stan, l) => moce(stan).filter(n => n !== l && !Z.kupiony(stan, l, n) && !Z.wSojuszu(stan, n, l) && !Z.zalezne(stan, n, l) && !Z.patron(stan, n) && !Z.pakt(stan, n, l) && Z.gniewPodboju(stan, n) < O.prog && Z.relacja(stan, n, l) < 45);
   const moze = (stan, n, l) => !Z.wrogowie(stan, n).length && !Z.wSojuszu(stan, n, l) && !Z.pakt(stan, n, l) && !Z.patron(stan, n) && stan.narody[n].d.stabilnosc > -3 && Z.dojdzie(stan, n, l, stan.obr ? stan.obr.cz : []);
   // kogo koalicja chce najbardziej: sąsiad agresora, potem ten, kto dopłynie, silny i niechętny agresorowi
   const przydatny = (stan, n, l) => (Z.styk(stan, n, l) ? 60 : 50 * Z.przerzut(stan, n, l)) + 25 * Math.min(2, Z.silaWojska(stan, n) / Math.max(0.01, Z.sredniaSilaMocarstw(stan))) - 0.4 * Z.relacja(stan, n, l);
-  const wojnaKoalicji = (stan, n, l) => { if (!stan.narody[n].zyje || !stan.narody[l].zyje || Z.wWojnie(stan, n, l)) return false; W.wypowiedzWojne(stan, n, l); return Z.wWojnie(stan, n, l); };
+  const wojnaKoalicji = (stan, n, l) => { if (!stan.narody[n].zyje || !stan.narody[l].zyje || Z.wWojnie(stan, n, l) || !Z.moznaDolaczyc(stan, n, l)) return false; W.wypowiedzWojne(stan, n, l); return Z.wWojnie(stan, n, l); };
+  // o tyle gniew maleje co turę; kto od kilku tur nikogo nie napada, temu świat wybacza szybciej
+  Z.spadekGniewu = (stan, n) => A0.spadek * (stan.narody[n].wojR === undefined || stan.runda - stan.narody[n].wojR >= A0.spokoj ? A0.szybko : 1);
   function koalicja(stan) {
     if (!dziala(stan)) { delete stan.obr; delete stan.agr; return; }
-    if (stan.agr) for (const n of Object.keys(stan.agr)) { const v = Math.round((stan.agr[n] - A0.spadek) * 10) / 10; if (v > 0 && stan.narody[n].zyje) stan.agr[n] = v; else delete stan.agr[n]; } if (stan.agr && !Object.keys(stan.agr).length) delete stan.agr;
+    if (stan.agr) for (const n of Object.keys(stan.agr)) { const v = Math.round((stan.agr[n] - Z.spadekGniewu(stan, n)) * 10) / 10; if (v > 0 && stan.narody[n].zyje) stan.agr[n] = v; else delete stan.agr[n]; } if (stan.agr && !Object.keys(stan.agr).length) delete stan.agr;
     let K = stan.obr;
     // ktoś inny podbija dużo więcej: koalicja, która jeszcze nie walczy, zajmuje się groźniejszym
     if (K && !K.cz.some(n => Z.wWojnie(stan, n, K.l))) { const g = Math.max(O.prog, Z.gniewPodboju(stan, K.l) + O.zmiana); if (Object.entries(stan.agr || {}).some(([n, v]) => n !== K.l && v >= g && stan.narody[n].zyje && !Z.patron(stan, n))) { wpis(stan, `🛡️ Sojusz obronny przeciw państwu ${naz(stan, K.l)} kończy działalność.`, 'dyplomacja', K.cz.concat(K.l)); delete stan.obr; delete stan.obrPo; K = undefined; } }
@@ -79,8 +86,8 @@
     if (pkt >= O.wojna && !walczy.length) {
       if (K.ult === undefined) { K.ult = stan.runda + O.ostrzezenie; wpis(stan, `🛡️ ⚠ Koalicja ostrzega państwo ${L.nazwa}: za ${tur(O.ostrzezenie)} wojna. Uspokoi ją uwolnienie satelity albo odszkodowanie.`, 'wazne', moce(stan)); }
       else if (K.ult <= stan.runda && !Z.ochronaStartu(stan, K.l)) {
-        const sila = Z.silaWojska(stan, K.l) * O.sily, ilu = O.ilu + (stan.poziom === 'trudny' ? 1 : stan.poziom === 'latwy' ? -1 : 0), l = K.cz.filter(n => !czlowiek(stan.narody[n]) && moze(stan, n, K.l)).sort((a, b) => Z.styk(stan, b, K.l) - Z.styk(stan, a, K.l) || Z.silaWojska(stan, b) - Z.silaWojska(stan, a)), ida = []; let s = 0;
-        for (const n of l) { if (ida.length >= ilu || (s >= sila && ida.length >= 2)) break; ida.push(n); s += Z.silaWojska(stan, n); }
+        const sila = Z.silaWojska(stan, K.l) * O.sily, ilu = O.ilu + (stan.poziom === 'bardzoTrudny' ? 2 : stan.poziom === 'trudny' ? 1 : stan.poziom === 'latwy' ? -1 : 0), l = K.cz.filter(n => !czlowiek(stan.narody[n]) && moze(stan, n, K.l) && Z.moznaDolaczyc(stan, n, K.l)).sort((a, b) => Z.styk(stan, b, K.l) - Z.styk(stan, a, K.l) || Z.silaWojska(stan, b) - Z.silaWojska(stan, a)), ida = [], limit = czlowiek(L) ? Math.min(ilu, Z.ZASADY.dolacza.ilu) : ilu; let s = 0;
+        for (const n of l) { if (ida.length >= limit || (s >= sila && ida.length >= 2)) break; ida.push(n); s += Z.silaWojska(stan, n); }
         if (ida.length && s >= sila * 0.45) { K.st = 2; delete K.ult; wpis(stan, `🛡️ ⚔ Koalicja uderza na państwo ${L.nazwa}: ${ida.map(n => naz(stan, n)).join(', ')}.`, 'wazne', moce(stan)); for (const n of ida) if (wojnaKoalicji(stan, n, K.l)) Z.premiaFrontu(stan, n, K.l, 0.1, 4, 'wspólne uderzenie'); for (let i = 1; i < ida.length; i++) stan.wspolne = (stan.wspolne || []).concat({ a: ida[0], b: ida[i], cel: K.l, od: stan.runda, r: 1 }); }
         else K.ult = stan.runda + O.ostrzezenie;
       }
@@ -163,7 +170,7 @@
     },
     // zamiast satelity: pokonany zostaje wolny, płaci i nie może mieć dużej armii
     traktat(stan, n, a, N) {
-      const s = a.cel, S = stan.narody[s]; if (!Z.mozeWcielic(stan, n, s)) return zle('Traktat można narzucić tylko zaraz po wygranej wojnie.'); stan.satelity = stan.satelity.filter(x => !(x.s === s && x.p === n)); if (stan.poZw) stan.poZw = stan.poZw.filter(d => !(d.zw === n && d.prz === s));
+      const s = a.cel, S = stan.narody[s]; if (!Z.swiezoPokonany(stan, n, s)) return zle('Traktat można narzucić tylko zaraz po wygranej wojnie.'); stan.satelity = stan.satelity.filter(x => !(x.s === s && x.p === n)); if (stan.poZw) stan.poZw = stan.poZw.filter(d => !(d.zw === n && d.prz === s));
       if (Z.mocarstwo(stan, s)) nalozZakaz(stan, s, n); stan.przywileje.push({ od: s, dla: n, do: stan.runda + Z.ZASADY.przywilejTury }); gniew(stan, n, -F.zakaz.ulga); stan.relacje[W.klucz(n, s)] = -20; for (const x of moce(stan)) if (x !== n && x !== s) Z.zmienRelacje(stan, n, x, 3); przeliczZalogi(stan, n); W.synchronizuj(stan, s);
       wpis(stan, `📜 Traktat pokojowy: ${S.nazwa} zostaje wolne, płaci reparacje${Z.mocarstwo(stan, s) ? ` i przez ${tur(F.zakaz.tury)} nie może mieć dużej armii` : ''}. Zwycięzca: ${N.nazwa}.`, 'wazne', [n, s]); return { ok: true, tekst: `${S.nazwa} jest wolne i płaci reparacje. Gniew świata −${F.zakaz.ulga}.` };
     },

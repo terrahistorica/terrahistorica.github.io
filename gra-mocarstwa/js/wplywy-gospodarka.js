@@ -25,8 +25,8 @@
   const urazRywala = WP.urazRywala = (stan, n, r, ile) => { Z.zmienRelacje(stan, n, r, -ile); };
   const nowaFirma = (stan, n, k, wl) => { const t = stan.narody[k].stolica, s = Z.scen(stan).terytoria[t].s; stan.inwestycje.push({ id: stan.nastepneId++, poz: 1, wl, od: n, w: k, t, p: [zaokr(s[0] + (los(stan) - 0.5) * 1.2, 100), zaokr(s[1] + (los(stan) - 0.5) * 1.8, 100)], za: 0 }); };
   // nagrody też trzymają się limitów: firm (razem i w jednym kraju) oraz kopalni za granicą
-  const miejsceNaFirme = (stan, n, k) => { const Ri = Z.ZASADY.inwestycje, l = (stan.inwestycje || []).filter(i => i.od === n); return l.length < Ri.max && l.filter(i => i.w === k).length < Ri.naPanstwo; };
-  const miejsceNaKopalnie = (stan, n, k) => { const l = Z.kopalnieZag(stan, n).filter(x => x.od !== x.w); return l.length < Z.limitKopalniZag(stan, n) && l.filter(x => x.w === k).length < Z.ZASADY.zloza.zagranica.naPanstwo; };
+  const miejsceNaFirme = (stan, n, k) => { const Ri = Z.ZASADY.inwestycje, l = (stan.inwestycje || []).filter(i => i.od === n); return l.length < Z.limitFirmZag(stan, n) && l.filter(i => i.w === k).length < Z.naPanstwo(stan, n, k, Ri); };
+  const miejsceNaKopalnie = (stan, n, k) => { const l = Z.kopalnieZag(stan, n).filter(x => x.od !== x.w); return l.length < Z.limitKopalniZag(stan, n) && l.filter(x => x.w === k).length < Z.naPanstwo(stan, n, k, Z.ZASADY.zloza.zagranica); };
   // zabiera firmy i kopalnie mocarstwa w kraju; zwraca oddane pieniądze
   function zabierz(stan, n, k, zwrot, ile = 99) {
     let kasa = 0;

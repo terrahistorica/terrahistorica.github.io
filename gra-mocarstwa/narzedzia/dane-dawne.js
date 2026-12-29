@@ -2,7 +2,7 @@
 //  Dane scenariuszy 1914, 1945 i 1962 dla narzedzia/scenariusze-dawne.js
 //  (wynik: mapy/<rok>.geojson i scenariusze/<rok>.js – tych plików nie edytuj ręcznie, tylko ten i uruchom generator)
 //
-//  Punkt wyjścia: nazwy i właściciele z dane1936.txt (kody terytoriów z mapa-historyczna/lata/<rok>.geojson).
+//  Punkt wyjścia: nazwy i właściciele z dane1936.txt (kody terytoriów z mapa-historyczna/granice/<rok>.json).
 //  Tu są tylko różnice:
 //    panstwa      kod → nazwa państwa, które wtedy istniało (jego stolica leży na terytorium o tym samym kodzie)
 //    wlasciciele  terytorium → państwo, gdy inne niż w 1936

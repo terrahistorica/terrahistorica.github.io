@@ -102,13 +102,12 @@
       }
       return o;
     });
-    // cel „Odkrywca”: wpływy u gospodarza, gdy w obszarze nie ma jeszcze placówki (Grenlandia i jeden kraj z tamą albo pustynią)
+    // cel „Odkrywca”: wpływy u gospodarza, gdy w obszarze nie ma jeszcze placówki (jeden kraj z tamą albo pustynią)
     const gospodarze = new WeakMap();
     const potrzebne = (stan, n) => {
       let p = gospodarze.get(stan); if (!p || p.r !== stan.runda) gospodarze.set(stan, p = { r: stan.runda, m: {} }); if (p.m[n]) return p.m[n];
       const w = p.m[n] = new Map(), ob = Z.obszary(stan), dodaj = (k, prog) => { if (k && stan.narody[k] && stan.narody[k].zyje && Z.wplyw(stan, k, n) < prog + 4) w.set(k, 3); };
-      if (ob.includes('grenlandia') && Z.grenlandia(stan)) dodaj(Z.grenlandia(stan), E.grenlandia.wplywy[Z.obecnyWObszarze(stan, n, 'grenlandia') ? 2 : 1]);
-      for (const q of ['budowy', 'dzungle', 'gory']) if (ob.includes(q) && !Z.obecnyWObszarze(stan, n, q)) { const l = Z.sektory(stan, q).filter(id => Z.placowkiSektora(stan, id).length < 2).map(id => Z.gospodarzSektora(stan, id)).filter(k => stan.narody[k] && stan.narody[k].zyje).sort((a, b) => Z.wplyw(stan, b, n) + 10 * A0.gust(stan, n, b) - Z.wplyw(stan, a, n) - 10 * A0.gust(stan, n, a)); dodaj(l[0], B.wplywy[1]); }
+      for (const q of ['dzungle']) if (ob.includes(q) && !Z.obecnyWObszarze(stan, n, q)) { const l = Z.sektory(stan, q).filter(id => Z.placowkiSektora(stan, id).length < 3).map(id => Z.gospodarzSektora(stan, id)).filter(k => stan.narody[k] && stan.narody[k].zyje).sort((a, b) => Z.wplyw(stan, b, n) + 10 * A0.gust(stan, n, b) - Z.wplyw(stan, a, n) - 10 * A0.gust(stan, n, a)); dodaj(l[0], B.wplywy[1]); }
       return w;
     };
     A0.ocenyKraju.push((stan, n, k) => (stan.eks && Z.celKomputera(stan, n) === 'odkrywca' ? potrzebne(stan, n).get(k) || 0 : 0));

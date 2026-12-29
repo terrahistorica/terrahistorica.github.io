@@ -9,11 +9,11 @@
   'use strict';
   const Z = global.Mocarstwa, W = Z.wew, WP = Z.WPLYWY, { zaokr, ogr, wpis, los } = W;
   const R = Z.ZASADY.drogi = {
-    imperium: { 2026: 10, 1936: 12, mocarstwo: 3, ziemia: 0.5, tury: 3 },
-    monopol: { prog: 0.5, surowce: { 2026: 3, 1936: 4 }, tury: 5 },
-    bankier: { prog: 0.5, tury: 5, od: 6, co: 2, kwota: 0.8, odsetki: 0.25, czas: 30, max: 2, relacje: 5, minRel: -15 },
-    cien: { od: 10, ile: 5, tury: 3, koszt: 14, szansa: 0.6, wpadka: 0.35, slady: 3, proby: 1, relacje: 20, rozpad: 0.03, czystka: { koszt: 18, przerwa: 4 } },
-    blok: { min: 3, dodatek: 0.35, tury: 5 }
+    imperium: { 2026: 20, 1936: 20, mocarstwo: 3, minMoc: 4, ziemia: 0.5, tury: 6 },
+    monopol: { prog: 0.5, surowce: { 2026: 3, 1936: 4 }, tury: 6 },
+    bankier: { prog: 0.5, tury: 6, od: 6, co: 2, kwota: 0.8, odsetki: 0.25, czas: 30, max: 2, relacje: 5, minRel: -15 },
+    cien: { od: 12, ile: 6, tury: 5, koszt: 14, szansa: 0.6, wpadka: 0.35, slady: 3, proby: 1, relacje: 20, rozpad: 0.03, czystka: { koszt: 18, przerwa: 4 } },
+    blok: { min: 3, dodatek: 0.35, tury: 6 }
   };
   const naz = (stan, n) => stan.narody[n].nazwa, prog = Z.progDrogi;
   const mocarstwa = stan => Object.keys(stan.narody).filter(n => stan.narody[n].zyje && Z.mocarstwo(stan, n));
@@ -35,7 +35,7 @@
     return { moc, male: l.filter(x => !moc.includes(x)), pkt: moc.length * R.imperium.mocarstwo + l.length - moc.length };
   };
   Z.DROGI.imperium = { nazwa: 'Imperium', ikona: '🏛️', tury: R.imperium.tury, wplywyAI: 1.6, opis: 'podbite państwa i satelity', final: 'Od morza do morza powiewa jedna flaga.',
-    stan: (stan, n) => { const jest = Z.imperium(stan, n).pkt, cel = prog(stan, R.imperium, 'imperium'); return { ok: jest >= cel, czesci: [{ opis: 'Punkty imperium', jest, cel }] }; } };
+    stan: (stan, n) => { const I = Z.imperium(stan, n), jest = I.pkt, cel = prog(stan, R.imperium, 'imperium'), celM = Math.min(R.imperium.minMoc, Math.max(1, Math.floor(cel / R.imperium.mocarstwo / 1.5))); return { ok: jest >= cel && I.moc.length >= celM, czesci: [{ opis: 'Punkty imperium', jest, cel }, { opis: 'Podbite mocarstwa', jest: I.moc.length, cel: celM }] }; } };
 
   // ---- Monopol: wydobycie własne, satelitów i krajów ze strefy ---------------------------------------------------------
   Z.udzialyWydobycia = function (stan, n) {

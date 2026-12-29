@@ -40,6 +40,7 @@
     const b = Z.bladAtakuSieci(stan, n, a.cel, a.r); if (b) return zle(b); const A = Z.CYBERATAKI[a.r], K = stan.narody[a.cel], sz = Z.szansaCyberataku(stan, n, a.cel), wy = Z.wykrycieCyberataku(stan, n, a.cel);
     N.skarb = zaokr(N.skarb - X.cena(stan, n, A.koszt)); N.sur.dane = Math.round((N.sur.dane - C.dane) * 100) / 100; moj(N).r = stan.runda; const udana = los(stan) < sz, wykryta = los(stan) < wy; let zysk = '';
     if (udana) {
+      N.licz.cyber = (N.licz.cyber || 0) + 1;
       if (A.mod) { const q = moj(K); (q.sk = q.sk || {})[a.r] = stan.runda + A.tury; X.odswiez(stan, [a.cel]); }
       if (a.r === 'bank') { const ile = zaokr(Math.max(0, Math.min(K.skarb * A.czesc, Z.podatki(stan, a.cel).netto * A.podatki))); K.skarb = zaokr(K.skarb - ile); N.skarb = zaokr(N.skarb + ile); zysk = ` +${Z.kasa(ile)}.`; }
       if (a.r === 'badania') { const w = K.bad.w.slice().sort((x, y) => y.p - x.p)[0], ile = Math.min(w.p, A.punkty); w.p = Math.round((w.p - ile) * 10) / 10; if (N.bad) N.bad.p = Math.round((N.bad.p + ile * A.zysk) * 10) / 10; zysk = ` +${Z.liczba(ile * A.zysk, 0)} punktów badań.`; }

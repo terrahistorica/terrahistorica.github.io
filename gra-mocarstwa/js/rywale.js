@@ -27,12 +27,12 @@
 
   // ---- Charaktery przywódców: agresja = mnożnik skłonności do wojny, chec = poprawka do relacji przy propozycjach, uraza = jak długo pamięta krzywdy ----
   Z.OSOBOWOSCI = {
-    zdobywca: { nazwa: 'Zdobywca', ikona: '⚔️', opis: 'chętniej zaczyna wojny, niechętnie podpisuje pakty', agresja: 1.25, chec: { pakt: -12, sojusz: -4 }, uraza: 1 },
-    kupiec: { nazwa: 'Kupiec', ikona: '💰', opis: 'chętnie handluje i sprzedaje licencje, unika wojen', agresja: 0.6, chec: { umowa: 12, licencja: 15, uklad: 8 }, uraza: 0.8 },
-    dyplomata: { nazwa: 'Dyplomata', ikona: '🤝', opis: 'łatwiej zgadza się na sojusze i pakty', agresja: 0.6, chec: { sojusz: 10, pakt: 15, umowa: 5, bazaSoj: 5 }, uraza: 0.7 },
+    zdobywca: { nazwa: 'Zdobywca', ikona: '⚔️', opis: 'dużo wydaje na armię, chętnie zaczyna wojny, niechętnie podpisuje pakty', agresja: 1.6, chec: { pakt: -12, sojusz: -4 }, uraza: 1 },
+    kupiec: { nazwa: 'Kupiec', ikona: '💰', opis: 'chętnie handluje, stawia placówki i firmy, unika wojen', agresja: 0.5, chec: { umowa: 12, licencja: 15, uklad: 8 }, uraza: 0.8 },
+    dyplomata: { nazwa: 'Dyplomata', ikona: '🤝', opis: 'wydaje na wpływy, łatwiej zgadza się na sojusze i pakty', agresja: 0.5, chec: { sojusz: 10, pakt: 15, umowa: 5, bazaSoj: 5 }, uraza: 0.7 },
     strateg: { nazwa: 'Strateg', ikona: '♟️', opis: 'pilnuje równowagi sił, pierwszy wchodzi do koalicji', agresja: 1, chec: { sojusz: 4 }, uraza: 1, koalicja: 0.3 },
     msciwy: { nazwa: 'Pamiętliwy', ikona: '🔥', opis: 'każdą krzywdę pamięta dwa razy mocniej', agresja: 1.05, chec: {}, uraza: 2 },
-    samotnik: { nazwa: 'Samotnik', ikona: '🏔️', opis: 'nie lubi sojuszy ani obcych baz', agresja: 0.8, chec: { sojusz: -20, bazaSoj: -30, pakt: 5 }, uraza: 1, koalicja: -0.3 },
+    samotnik: { nazwa: 'Samotnik', ikona: '🏔️', opis: 'zbroi się i rozwija sam, nie lubi sojuszy ani obcych baz', agresja: 0.8, chec: { sojusz: -20, bazaSoj: -30, pakt: 5 }, uraza: 1, koalicja: -0.3 },
     honorowy: { nazwa: 'Honorowy', ikona: '🛡️', opis: 'ceni pakty i sojusze, szybko wybacza', agresja: 0.85, chec: { pakt: 10, sojusz: 5 }, uraza: 0.6 },
     kaprysny: { nazwa: 'Kapryśny', ikona: '🎲', opis: 'raz łatwo się zgadza, raz odmawia', agresja: 1, chec: {}, uraza: 1.1, kaprys: 16 }
   };
@@ -101,7 +101,7 @@
     stan.koal = { l: l.n, cz, od: stan.runda }; for (const n of cz) skrzywdz(stan, l.n, n, K.koalicja);
     wpis(stan, `🤝 Koalicja przeciw liderowi (${naz(stan, l.n)}): ${cz.map(x => naz(stan, x)).join(', ')}.`, 'wazne', moc(stan)); if (Z.notuj) Z.notuj(stan, `🤝 Koalicja przeciw państwu ${naz(stan, l.n)}`);
   }
-  const kandydaci = (stan, l) => moc(stan).filter(n => n !== l && !zLiderem(stan, n, l) && !Z.patron(stan, n) && Z.relacja(stan, n, l) < 30).sort((a, b) => Z.relacja(stan, a, l) - Z.relacja(stan, b, l) || (a < b ? -1 : 1));
+  const kandydaci = (stan, l) => moc(stan).filter(n => n !== l && !Z.kupiony(stan, l, n) && !zLiderem(stan, n, l) && !Z.patron(stan, n) && Z.relacja(stan, n, l) < 30).sort((a, b) => Z.relacja(stan, a, l) - Z.relacja(stan, b, l) || (a < b ? -1 : 1));
   Z.kosztPrzekupienia = (stan, n) => zaokr(Q.przekup * doplata(stan.narody[n]));
   AKCJE.koalicja = function (stan, n, a, N) {
     const C = stan.koal; if (!C) return zle('Nie ma teraz żadnej koalicji.'); if (!Z.mocarstwo(stan, n)) return zle('Do koalicji należą tylko mocarstwa.');
@@ -143,6 +143,7 @@
   function wyslij(stan, od, h, rodz) {
     const X = Z.WIADOMOSCI[rodz], os = stan.narody[od].os, l = (X.os && X.os[os] && los(stan) < 0.7 ? X.os[os] : X.t), N = stan.narody[h];
     N.wiad = (N.wiad || []).concat({ id: stan.nastepneId++, od, rodz, t: wez(stan, l), r: stan.runda }).slice(-F.wiadomosci.ile);
+    if (N.autoList) AKCJE.wiadomosc(stan, h, { id: N.wiad[N.wiad.length - 1].id, co: 'mila' }, N);   // gracz włączył „zawsze odpowiadaj uprzejmie”
   }
   function noweWiadomosci(stan, h) {
     const N = stan.narody[h], R = F.wiadomosci, mial = N.wiad || []; let ile = 0;
@@ -158,6 +159,13 @@
     const w = (N.wiad || []).find(x => x.id === +a.id), R = F.wiadomosci; if (!w) return zle('Nie ma takiej wiadomości.'); if (w.odp) return zle('Odpowiedź już poszła.'); if (!['mila', 'ostra'].includes(a.co)) return zle('Nieznane polecenie.');
     w.odp = a.co; if (stan.narody[w.od].zyje) Z.zmienRelacje(stan, n, w.od, R[a.co]); if (a.co === 'ostra') W.dodajUlamek(N, 'stabilnosc', R.poparcie);
     return { ok: true, tekst: a.co === 'mila' ? `Uprzejma odpowiedź: relacje +${R.mila}.` : `Stanowcza odpowiedź: relacje −${-R.ostra}, poparcie +${Z.liczba(R.poparcie * 5, 1)}%.` };
+  };
+
+  // { wl }: na każdą nową wiadomość gra sama odpowiada uprzejmie; włączenie odpowiada też na te, które jeszcze czekają
+  AKCJE.autoList = function (stan, n, a, N) {
+    if (!a.wl) { delete N.autoList; return { ok: true, tekst: 'Na wiadomości odpowiadasz znowu samodzielnie.' }; }
+    N.autoList = 1; const l = (N.wiad || []).filter(w => !w.odp && stan.runda - w.r <= 1); for (const w of l) AKCJE.wiadomosc(stan, n, { id: w.id, co: 'mila' }, N);
+    return { ok: true, tekst: `Gra odpowiada uprzejmie na każdą wiadomość: relacje +${F.wiadomosci.mila}.` };
   };
 
   // ---- Decyzje z trudnym wyborem ------------------------------------------------------------------------------------------------------
@@ -240,7 +248,6 @@
       { id: 'szczyt', ikona: '🕊️', t: 'Światowy szczyt pokojowy', o: 'relacje mocarstw, które nie walczą, +4', zrob: s => { const l = moc(s); l.forEach((a, i) => l.slice(i + 1).forEach(b => { if (!Z.wWojnie(s, a, b)) Z.zmienRelacje(s, a, b, 4); })); } },
       { id: 'wyciek', ikona: '📂', t: 'Wyciek tajnych dokumentów', o: 'relacje ze wszystkimi −6', zrob: s => zPkt(s, 1, (N, n) => { for (const x of moc(s)) if (x !== n) Z.zmienRelacje(s, n, x, -6); }) },
       { id: 'ai', ikona: '🤖', t: 'Przełom w sztucznej inteligencji', o: 'każde mocarstwo dostaje 12 punktów badań', zrob: s => wszyscy(s, N => { if (N.bad) N.bad.p += 12; }) },
-      { id: 'igrzyska', ikona: '🏅', t: 'Igrzyska', o: 'gospodarz: poparcie +3%, wpływy +1,5% w pięciu krajach', zrob: s => zPkt(s, 1, (N, n) => skutkiDecyzji(s, n, { pop: 0.6, wpl: 1.5 })) },
       { id: 'ropa', ikona: '🛢️', t: 'Umowa państw naftowych', o: 'ropa i paliwo drożeją', zrob: s => { cena(s, 'ropa', 0.3); cena(s, 'paliwo', 0.3); } },
       { id: 'atom', ikona: '⚛️', t: 'Moda na atom', o: 'uran drożeje', zrob: s => cena(s, 'uran', 0.4, 6) },
       { id: 'stal', ikona: '🏗️', t: 'Nadmiar stali na rynku', o: 'stal i ruda żelaza tanieją', zrob: s => { cena(s, 'stal', -0.25); cena(s, 'zelazo', -0.2); } },

@@ -1,5 +1,5 @@
 // ============================================================================
-//  MOCARSTWA – okno „Ekspansja”: dżungle, góry, korytarze, kanały, wojna w sieci, materiały do budów; trasy korytarzy na mapie
+//  MOCARSTWA – okno „Ekspansja”: dżungle, góry, cieśniny, wojna w sieci, materiały do budów; trasa drogi lądowej na mapie
 //  Zasady: js/ekspansja-swiat.js i js/cyber.js. Objaśnienia: js/opisy.js.
 // ============================================================================
 (window.OknoWplywowDodatki = window.OknoWplywowDodatki || []).push(WO => {
@@ -28,8 +28,7 @@
   // ---- nad sektorami ----
   const gora = (o, f) => { const g = X.gora[o]; X.gora[o] = () => f() + (g ? g() : ''); };
   gora('dzungle', () => `<div class="wp-cechy"><span>Potrzebne wpływy u gospodarza: ${E.budowy.wplywy.slice(1).map((x, i) => `poziom ${i + 1} <b>${x}%</b>`).join(', ')}</span></div>`);
-  gora('gory', () => `<div class="wp-cechy"><span>Potrzebne wpływy u gospodarza: ${E.budowy.wplywy.slice(1).map((x, i) => `poziom ${i + 1} <b>${x}%</b>`).join(', ')}</span></div>`);
-  gora('korytarze', () => { const H = M.ZASADY.materialy.handel, ile = M.mojeKorytarze(UI.stan, UI.ja); return `<div class="wp-cechy"><span>Prowadzisz korytarze <b>${ile}</b></span><span class="${ile ? 'zielony' : 'wyciszony'}">Surowce specjalne −${Math.round((1 - H.korytarzCena) * 100)}%, zakupy na turę +${H.korytarz}</span></div>`; });
+  gora('kanaly', () => { const H = M.ZASADY.materialy.handel, ile = M.mojeKorytarze(UI.stan, UI.ja); return `<div class="wp-cechy"><span>Droga lądowa: <b>${ile ? 'prowadzisz' : 'nie prowadzisz'}</b></span><span class="${ile ? 'zielony' : 'wyciszony'}">Surowce specjalne −${Math.round((1 - H.korytarzCena) * 100)}%, zakupy na turę +${H.korytarz}</span></div>`; });
   gora('kanaly', () => { const l = M.zamknietePrzed(UI.stan, UI.ja); return l.length ? `<div class="wp-cechy"><span class="czerwony">⛔ Zamknięte przed tobą: ${l.map(id => esc(M.SEKTORY[id].nazwa)).join(', ')}</span></div>${skutki(F.kanal.mod)}` : ''; });
 
   // ---- wojna w sieci ----
@@ -49,6 +48,6 @@
 
   // ---- trasy korytarzy na mapie ----
   GM.warstwyEkspansji.push((stan, ja, T) => {
-    for (const id of M.sektory(stan, 'korytarze')) { const S = M.SEKTORY[id], k = M.prowadzi(stan, id), kol = k ? T.kolor(stan.narody[k].kolor) : '#9fb3c8'; L.polyline(S.trasa, { color: kol, weight: k ? 3 : 1.6, opacity: k ? 0.9 : 0.5, dashArray: k ? null : '4 6', interactive: false }).addTo(T.grupa); }
+    for (const id of M.sektory(stan, 'kanaly')) { const S = M.SEKTORY[id]; if (!S.trasa) continue; const k = M.prowadzi(stan, id), kol = k ? T.kolor(stan.narody[k].kolor) : '#9fb3c8'; L.polyline(S.trasa, { color: kol, weight: k ? 3 : 1.6, opacity: k ? 0.9 : 0.5, dashArray: k ? null : '4 6', interactive: false }).addTo(T.grupa); }
   });
 });

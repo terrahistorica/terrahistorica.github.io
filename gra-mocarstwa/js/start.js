@@ -17,7 +17,9 @@
         rywale: { agresja: 0.85, czlowiek: -0.3, przewaga: 0.1, koalicja: -0.1 } },
       sredni: { nazwa: 'Średni', opis: 'zwykłe ceny i zwykły start, 8 tur ochrony', ceny: 1, skarb: 1, poparcie: 0, katastrofy: 1, kryzysy: 1, ochrona: 8, rywaleCeny: 1, rywale: null },
       trudny: { nazwa: 'Trudny', opis: 'wszystko 15% drożej, gorszy start, więcej katastrof i kryzysów, sprytniejsi rywale z kosztami niższymi o 15%, 4 tury ochrony', ceny: 1.15, skarb: 0.6, poparcie: -2, katastrofy: 1.6, kryzysy: 1.5, ochrona: 4, rywaleCeny: 0.85,
-        rywale: { agresja: 1.15, czlowiek: 0.2, przewaga: -0.05, koalicja: 0.1 } }
+        rywale: { agresja: 1.15, czlowiek: 0.2, przewaga: -0.05, koalicja: 0.1 } },
+      bardzoTrudny: { nazwa: 'Bardzo trudny', opis: 'wszystko 20% drożej, najgorszy start, dużo katastrof i kryzysów, rywale z kosztami niższymi o 30% i wielką armią, 2 tury ochrony', ceny: 1.2, skarb: 0.5, poparcie: -2, katastrofy: 1.8, kryzysy: 1.7, ochrona: 2, rywaleCeny: 0.7,
+        rywale: { agresja: 1.3, czlowiek: 0.35, przewaga: -0.1, koalicja: 0.2 } }
     },
     // tryb prosty: tura, od której widać przycisk (reszta od początku); samouczek: nagroda za krok (×10 mln $)
     prosty: { kraj: 2, dyplomacja: 3, gospodarka: 4, nauka: 5, wplywy: 6, wojsko: 6, ekspansja: 8, ranking: 10, arsenal: 15 },
@@ -125,7 +127,7 @@
   // ---- Rozbudowa hurtem: najtańsze budynki danego typu (albo wszystkie), po jednym poziomie na turę ----
   Z.planHurtu = function (stan, n, typ, ile = Infinity) {
     const N = stan.narody[n], mam = { skarb: N.skarb, sur: Object.assign({}, N.sur) }, plan = [], koszt = { pieniadze: 0, sur: {} };
-    const kand = N.obiekty.map((o, i) => ({ o, i })).filter(({ o }) => !o.wl && !o.sab && !o.fuz && o.rozb !== stan.runda && (typ === 'wszystko' || o.typ === typ)).map(x => Object.assign(x, { k: Z.kosztRozbudowy(stan, n, x.i) })).filter(x => x.k)
+    const kand = N.obiekty.map((o, i) => ({ o, i })).filter(({ o }) => !o.wl && !o.sab && !o.fuz && (typ === 'wszystko' || o.typ === typ)).map(x => Object.assign(x, { k: Z.kosztRozbudowy(stan, n, x.i) })).filter(x => x.k)
       .sort((a, b) => a.k.pieniadze - b.k.pieniadze);
     for (const { i, k } of kand) {
       if (plan.length >= ile || mam.skarb < k.pieniadze) break;

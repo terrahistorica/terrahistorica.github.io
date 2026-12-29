@@ -238,7 +238,7 @@
   const STYL_KRAJU = () => ({ weight: 0.8, color: GRANICA, fillOpacity: krycie(), fillColor: '#333' });
   GM.wczytaj = async function (scen) {
     if (scenId === scen.id) return;
-    if (plikMapy === scen.mapa) { scenId = scen.id; widok = null; podpisy.clearLayers(); dodatki(scen); return; }   // te same granice (np. kontynent z tego samego roku)
+    if (plikMapy === scen.mapa) { scenId = scen.id; widok = null; podpisy.clearLayers(); return; }   // te same granice (np. kontynent z tego samego roku)
     const odp = await fetch(scen.mapa);
     if (!odp.ok) throw new Error('Nie udało się wczytać mapy: ' + scen.mapa);
     const geo = await odp.json();
@@ -253,14 +253,8 @@
         lyr.bindTooltip(() => (pozaGra(f.id) ? '<span class="wyciszony">Poza grą: rynek światowy</span>' : GM.opisTooltip ? GM.opisTooltip(f.id) : f.id), { sticky: true, className: 'podpowiedz', direction: 'top', offset: [0, -8] });
       }
     }).addTo(mapa);
-    scenId = scen.id; plikMapy = scen.mapa; dodatki(scen);
+    scenId = scen.id; plikMapy = scen.mapa;
   };
-  // nowe państwa kampanii rysowane na granicach zwykłej mapy (scenariusze/kampanie.js: dodatki)
-  let nowe = [];
-  function dodatki(scen) {
-    for (const [id, l] of nowe) { warstwa.removeLayer(l); delete warstwyT[id]; } nowe = [];
-    for (const x of scen.dodatki || []) { warstwa.addData({ type: 'Feature', id: x.id, properties: {}, geometry: { type: 'MultiPolygon', coordinates: x.g } }); nowe.push([x.id, warstwyT[x.id]]); if (warstwyT[x.id]) warstwyT[x.id].bringToFront(); }
-  }
   // terytorium poza grą: w trybie kontynentu reszta świata jest szara
   const pozaGra = id => !!widok && !widok.stan.t[id];
 
@@ -495,7 +489,7 @@
       lyr.setStyle(styl);
       lyr.getElement()?.classList.toggle('moj-kraj', T.w === ja);
     }
-    naWierzch.concat(nowe.map(x => x[1])).forEach(l => l.bringToFront());
+    naWierzch.forEach(l => l.bringToFront());
     if (opcje.wybrane && warstwyT[opcje.wybrane]) warstwyT[opcje.wybrane].bringToFront();
 
     znaczniki.clearLayers();
@@ -656,7 +650,7 @@
            ${o.wl ? `<div class="czerwony">Zajęty na okupowanej ziemi – prawowity właściciel: ${nazwa(o.wl)}. Wróci do niego, gdy front się cofnie albo nastanie pokój bez zdobycia terytorium.</div>` : ''}
            <div>${o.s ? 'Wydobycie: <b>' + M.ilosc(o.s, wyd) + '</b> na turę.' : esc(efekt.charAt(0).toUpperCase() + efekt.slice(1)) + '.'}</div>
            <div class="wyciszony">${esc(M.nazwaT(stan, o.t))}</div>
-           ${k ? `<div class="oz-przyciski"><button class="maly" data-mapa="rozbuduj:${i}" ${o.rozb === stan.runda ? 'disabled' : ''}>⬆ Rozbuduj do poziomu ${k.poziom}</button></div><div class="wyciszony">Koszt: ${cena}. Da: ${esc(M.efektBudynku(o.typ, k.poziom))}.</div>` : n === ja && !o.wl ? '<div class="wyciszony">Najwyższy poziom.</div>' : ''}${sab}${sprawy}${sledz}${sprzedaj}`,
+           ${k ? `<div class="oz-przyciski"><button class="maly" data-mapa="rozbuduj:${i}">⬆ Rozbuduj do poziomu ${k.poziom}</button></div><div class="wyciszony">Koszt: ${cena}. Da: ${esc(M.efektBudynku(o.typ, k.poziom))}.</div>` : n === ja && !o.wl ? '<div class="wyciszony">Najwyższy poziom.</div>' : ''}${sab}${sprawy}${sledz}${sprzedaj}`,
           { podtytul: esc(N.nazwa) + (o.wl ? ' · zajęty' : '') + ' · poz. ' + poz + (sprawy ? ' · <span class="czerwony">sprawa w śledztwie</span>' : ''), z: 50, klasa: 'budynek' + (o.wl ? ' zajety' : '') });
         // mały znak sprawy obok budynku
         if (n === ja && (o.korW || o.siatkaW)) znacznik(o.p, o.korW ? Zn.korupcja : Zn.siatka, 16, o.korW ? 'Afera korupcyjna' : 'Obca siatka agentów', `<div>${esc(B.nazwa)} · ${esc(M.nazwaT(stan, o.t))}</div>${sprawy}`, { przesun: [14, -14], z: 60, podtytul: 'wykryte w śledztwie' });
