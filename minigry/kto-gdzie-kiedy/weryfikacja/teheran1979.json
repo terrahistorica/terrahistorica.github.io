@@ -1,0 +1,28 @@
+{
+ "id": "teheran1979",
+ "fakty": [
+  {"f":"4 listopada 1979 irańscy studenci zajęli ambasadę USA w Teheranie.","stan":"potwierdzone","zr":[0,4]},
+  {"f":"Pracownicy ambasady niszczyli dokumenty, ale wiele z nich trafiło do rąk studentów jako stosy wąskich pasków; główne urządzenie („dezintegrator”) zawodziło i użyto też małej zwykłej niszczarki.","stan":"potwierdzone","zr":[0,1]},
+  {"f":"Studenci ręcznie, mozolnie, przez wiele tygodni składali paski w dokumenty.","stan":"potwierdzone","zr":[0,1,2]},
+  {"f":"Odtworzone i zdobyte papiery wydano w serii książek „Documents from the US Espionage Den”.","stan":"potwierdzone","zr":[1,2,3,4]},
+  {"f":"Liczba tomów: podawane są 73 (lata 1979–1991), 77 albo 70–80.","stan":"sporne","zr":[2,3,5]},
+  {"f":"Dokumenty składali irańscy tkacze dywanów (popularna opowieść).","stan":"niepotwierdzone","zr":[]},
+  {"f":"Dokładna szerokość pasków i model małej niszczarki.","stan":"niepotwierdzone","zr":[]}
+ ],
+ "realia": [
+  {"co":"4 listopada 1979","ok":true,"uwaga":"Potwierdzone."},
+  {"co":"Ręczne składanie pasków","ok":true,"uwaga":"Robili to studenci; nie pisać o tkaczach dywanów jako fakcie."},
+  {"co":"Czas składania","ok":true,"uwaga":"Tygodnie, a wydawanie tomów trwało lata."},
+  {"co":"Liczba tomów","ok":true,"uwaga":"Pisać 'kilkadziesiąt tomów' (ponad 70)."},
+  {"co":"Typ niszczarki","ok":true,"uwaga":"Pisać ogólnie o paskach; bez szerokości w milimetrach."}
+ ],
+ "notka": "4 listopada 1979 roku studenci zajęli ambasadę USA w Teheranie. Pracownicy zdążyli pociąć wiele dokumentów. Studenci przez wiele tygodni ręcznie składali paski papieru. Odzyskane materiały wydali potem w kilkudziesięciu tomach.",
+ "zrodla": [
+  {"t":"Frozen in time, US embassy a monument to Iran hostage crisis","w":"The Times of Israel (AP)","u":"https://www.timesofisrael.com/frozen-in-time-us-embassy-a-monument-to-iran-hostage-crisis/"},
+  {"t":"In pictures: Iran marks 1979 hostage crisis","w":"Al Jazeera","u":"https://www.aljazeera.com/gallery/2014/2/9/in-pictures-iran-marks-1979-hostage-crisis/"},
+  {"t":"Artykuł o byłej ambasadzie i tomach dokumentów","w":"Dawn (AFP)","u":"https://dawn.com/news/1293881"},
+  {"t":"US Covert Operations toward Iran (artykuł naukowy, Middle Eastern Studies)","w":"Tulane University","u":"https://liberalarts.tulane.edu/sites/default/files/sites/default/files/US%20Covert%20Ops%20Toward%20Iran.pdf"},
+  {"t":"What became of the former U.S. Embassy in Tehran?","w":"PBS NewsHour","u":"https://www.pbs.org/newshour/world/what-became-of-the-former-u-s-embassy-in-tehran"},
+  {"t":"Dokumenty z ambasady USA","w":"Iran International","u":"https://www.iranintl.com/en/202301220039"}
+ ]
+}

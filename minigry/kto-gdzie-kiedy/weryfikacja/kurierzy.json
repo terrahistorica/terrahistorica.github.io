@@ -1,0 +1,191 @@
+{
+ "id": "kurierzy",
+ "fakty": [
+  {
+   "f": "Szlak z Zakopanego przez Tatry i Słowację do Budapesztu był jedną z ważnych dróg łączności podziemia w okupowanej Polsce z rządem RP na uchodźstwie.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1,
+    5
+   ]
+  },
+  {
+   "f": "Ruch kurierski zaczął się jesienią 1939 r. (część źródeł podaje październik 1939), a na początku 1940 r. działał już stały system.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1
+   ]
+  },
+  {
+   "f": "Kurierzy przenosili meldunki i dokumenty, pocztę oraz pieniądze, a także przeprowadzali ludzi przez granice.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1,
+    2,
+    5
+   ]
+  },
+  {
+   "f": "Część dokumentów miała postać mikrofilmów; ukrywano je w przedmiotach codziennego użytku i zaszywano w ubraniach.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1,
+    5
+   ]
+  },
+  {
+   "f": "Pieniądze szły głównie z Budapesztu do Polski, a uciekinierzy w drugą stronę, na Węgry i dalej na Zachód.",
+   "stan": "potwierdzone",
+   "zr": [
+    1,
+    3
+   ]
+  },
+  {
+   "f": "Trasa prowadziła głównie przez Tatry Zachodnie, m.in. przez Tomanową Przełęcz; używano też przejścia przez przełęcze Pyszniańską i Kondracką. (Oba serwisy opierają się na ustaleniach Muzeum Tatrzańskiego; niezależnie sprawdzone jest tylko to, że szlak wiódł przez góry do Kościeliska i Zakopanego).",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    3
+   ]
+  },
+  {
+   "f": "Opis jednej z dróg: z Budapesztu pociągiem do Rożniawy (wtedy stacja graniczna na Węgrzech), nocą pieszo przez granicę, na Słowacji pociągiem lub taksówką do Szczyrby albo Szczyrbskiego Jeziora, a potem przez góry do Kościeliska i Zakopanego. Sam odcinek Rożniawa–Zakopane potwierdzają dwa źródła, szczegóły (pociąg, taksówka) – jedno.",
+   "stan": "potwierdzone",
+   "zr": [
+    3,
+    4
+   ]
+  },
+  {
+   "f": "Do maja 1940 r. jeden kurier pokonywał całą trasę Budapeszt–Zakopane; dopiero wtedy podzielono ją na trzy odcinki (Budapeszt–Poloma–Szczyrbskie Jezioro–Zakopane).",
+   "stan": "niepotwierdzone",
+   "zr": [
+    3
+   ]
+  },
+  {
+   "f": "Znanych jest co najmniej 37 kurierów tatrzańskich, w tym 5 kobiet; inne opracowania mówią o ok. 40 osobach.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1,
+    5
+   ]
+  },
+  {
+   "f": "Józefa Krzeptowskiego nazywano „królem kurierów tatrzańskich”.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1,
+    5
+   ]
+  },
+  {
+   "f": "Liczba przejść Krzeptowskiego jest różna w źródłach: 48 albo ponad 50 (tekst na stronie Muzeum Tatrzańskiego podaje 58).",
+   "stan": "sporne",
+   "zr": [
+    1,
+    5
+   ]
+  },
+  {
+   "f": "Helena Marusarzówna, siedmiokrotna mistrzyni Polski w narciarstwie alpejskim, była kurierką. W marcu 1940 r. zatrzymała ją słowacka straż graniczna i przekazała Niemcom. Mimo tortur nikogo nie wydała; rozstrzelano ją w 1941 r. (IPN: 12 września 1941).",
+   "stan": "potwierdzone",
+   "zr": [
+    2,
+    5
+   ]
+  },
+  {
+   "f": "Schroniska tatrzańskie jako miejsca noclegu lub skrytki kurierów zimą 1940 r.",
+   "stan": "niepotwierdzone",
+   "zr": []
+  }
+ ],
+ "realia": [
+  {
+   "co": "pieniądze",
+   "ok": true,
+   "uwaga": "Tak, ale głównie w kierunku Budapeszt → Polska."
+  },
+  {
+   "co": "poczta i meldunki",
+   "ok": true,
+   "uwaga": "Tak, w obie strony."
+  },
+  {
+   "co": "mikrofilmy",
+   "ok": true,
+   "uwaga": "Tak. Chowano je w drobnych przedmiotach i w ubraniu."
+  },
+  {
+   "co": "ludzie",
+   "ok": true,
+   "uwaga": "Tak: oficerowie, politycy, emisariusze; w stronę Węgier uciekinierzy."
+  },
+  {
+   "co": "baza w Budapeszcie",
+   "ok": true,
+   "uwaga": "Tak."
+  },
+  {
+   "co": "schroniska po drodze",
+   "ok": false,
+   "uwaga": "Nie znalazłem źródła, które łączy konkretne schronisko z kurierami w 1940 r. Lepiej użyć przełęczy i miejscowości: Kościelisko, Tomanowa Przełęcz, Szczyrbskie Jezioro (Szczyrba), Rożniawa, Budapeszt."
+  },
+  {
+   "co": "wsie po drodze",
+   "ok": true,
+   "uwaga": "Potwierdzone: Kościelisko, Szczyrba, Rożniawa (miasteczko). Punkty wyjścia na Podhalu poza Zakopanem: Chochołów i Waksmund."
+  },
+  {
+   "co": "zima 1940, kilka osób na różnych odcinkach sztafety",
+   "ok": false,
+   "uwaga": "Według jednego źródła sztafetę wprowadzono dopiero w maju 1940. Zimą 1940 r. kurier szedł całą trasą. Bezpieczniej: „każdy kurier niesie co innego / idzie inną przełęczą / wraca w inny dzień”."
+  },
+  {
+   "co": "narty i strój narciarski",
+   "ok": true,
+   "uwaga": "Kurierami byli m.in. czołowi narciarze i przewodnicy. Samej jazdy na nartach w czasie przejść źródła wprost nie opisują."
+  }
+ ],
+ "notka": "Zimą 1940 roku kurierzy naprawdę chodzili z Zakopanego przez Tatry i Słowację do Budapesztu. Nieśli meldunki i pocztę, a z powrotem także pieniądze dla podziemia. Tajne papiery zaszywali w ubraniach albo chowali w zwykłych przedmiotach. Byli wśród nich przewodnicy i znani narciarze. Józefa Krzeptowskiego nazywano „królem kurierów tatrzańskich”. Helenę Marusarzównę, mistrzynię Polski w narciarstwie, zatrzymano w marcu 1940 roku; nikogo nie wydała i została rozstrzelana w 1941 roku.",
+ "zrodla": [
+  {
+   "t": "Kurierzy tatrzańscy – symbol polsko-węgierskiej przyjaźni w czasie II wojny światowej",
+   "w": "dzieje.pl (Muzeum Historii Polski / PAP), wypowiedzi historyka Muzeum Tatrzańskiego",
+   "u": "https://dzieje.pl/node/168062"
+  },
+  {
+   "t": "W Zakopanem upamiętniono Kurierów Tatrzańskich",
+   "w": "dzieje.pl (Muzeum Historii Polski / PAP)",
+   "u": "https://dzieje.pl/node/67290"
+  },
+  {
+   "t": "Helena Marusarzówna – bohaterska kurierka zamordowana przez Niemców",
+   "w": "Instytut Pamięci Narodowej",
+   "u": "https://ipn.gov.pl/pl/historia-z-ipn/229605,Helena-Marusarzowna-bohaterska-kurierka-zamordowana-przez-Niemcow.pdf"
+  },
+  {
+   "t": "Podziemni kurierzy (opracowanie po francusku, rozdział o trasach z Zakopanego)",
+   "w": "maszynopis bez ustalonego autora, repozytorium pbc.uw.edu.pl (Uniwersytet Warszawski)",
+   "u": "https://pbc.uw.edu.pl/24994/1/Podziemni_kurierzy.pdf"
+  },
+  {
+   "t": "Historyk, który sam tworzył historię – 110 lat od urodzin Wacława Felczaka",
+   "w": "dzieje.pl (Muzeum Historii Polski / PAP)",
+   "u": "https://dzieje.pl/node/168713"
+  },
+  {
+   "t": "W Zakopanem odsłonięto tablicę Szlaku Polsko-Węgierskiego poświęconą kurierom tatrzańskim",
+   "w": "dzieje.pl (Muzeum Historii Polski / PAP), wypowiedź historyka IPN",
+   "u": "https://dzieje.pl/node/168970"
+  }
+ ]
+}

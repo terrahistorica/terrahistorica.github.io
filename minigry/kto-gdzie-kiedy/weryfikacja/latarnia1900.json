@@ -1,0 +1,27 @@
+{"id":"latarnia1900",
+"fakty":[
+{"f":"Z latarni na Eilean Mòr (Wyspy Flannana) w grudniu 1900 roku zniknęli trzej latarnicy: James Ducat, Thomas Marshall i Donald McArthur.","stan":"potwierdzone","zr":[0,1]},
+{"f":"Zniknięcie odkryto 26 grudnia 1900 roku, gdy przypłynął statek Hesperus i nikt nie odpowiedział na sygnały.","stan":"potwierdzone","zr":[0,1,3]},
+{"f":"Ostatnie wpisy w dzienniku były z 13 grudnia; dane do 15 grudnia zapisano na tabliczce, żeby przenieść je później.","stan":"potwierdzone","zr":[0,1,2]},
+{"f":"Zegar w latarni był zatrzymany.","stan":"potwierdzone","zr":[0,2,3]},
+{"f":"Zachodnie nabrzeże było mocno uszkodzone przez sztorm: powyginane barierki, przesunięty wielki głaz, zerwane koło ratunkowe.","stan":"potwierdzone","zr":[0,1,2]},
+{"f":"Inspektor Robert Muirhead w raporcie z 8 stycznia 1901 uznał, że ludzi najpewniej porwała niezwykle duża fala przy zachodnim nabrzeżu.","stan":"potwierdzone","zr":[0,1,2]},
+{"f":"Nietknięty posiłek i przewrócone krzesło nie występują w raportach z tamtych dni; to późniejsze opowieści (m.in. wiersz Gibsona), a dramatyczne wpisy o sztormie i modlitwie uważa się za zmyślone.","stan":"potwierdzone","zr":[1,2,3]}
+],
+"realia":[
+{"co":"daty","ok":true,"uwaga":"Ostatnie zapiski 15.12.1900 rano, odkrycie 26.12.1900."},
+{"co":"statek Hesperus","ok":true,"uwaga":"Statek zaopatrzeniowy latarń; kapitan Harvie/Harvey."},
+{"co":"stan latarni","ok":true,"uwaga":"Pusto, kuchnia posprzątana, lampa oczyszczona, zegar stał."},
+{"co":"dziennik do 13 grudnia i zapiski na tabliczce do 15 grudnia","ok":true,"uwaga":"Zgadza się."},
+{"co":"zatrzymany zegar","ok":true,"uwaga":"Prawdziwy szczegół (telegram z Hesperusa mówi o zegarach)."},
+{"co":"uszkodzenia zachodniego nabrzeża","ok":true,"uwaga":"Zgadza się; spór, czy powstały 15, czy 20 grudnia."},
+{"co":"raport Muirheada","ok":true,"uwaga":"8.01.1901."},
+{"co":"nieruszony posiłek, przewrócone krzesło, dziwne wpisy w dzienniku","ok":true,"uwaga":"To zmyślenia lub niepewne doniesienia prasowe – w grze nie wolno podawać ich jako faktów. Niektóre gazety pisały o niedokończonym śniadaniu już w 1900/1901."}
+],
+"notka":"W grudniu 1900 roku trzej latarnicy zniknęli z samotnej wyspy u wybrzeży Szkocji. Statek Hesperus przypłynął 26 grudnia i zastał latarnię pustą. Ostatnie zapiski pochodziły z 15 grudnia, a zachodnie nabrzeże było zniszczone przez sztorm. Inspektor uznał, że ludzi porwała wielka fala, choć ciał nigdy nie znaleziono. Opowieści o nietkniętym posiłku i przewróconym krześle dodano później.",
+"zrodla":[
+{"t":"Flannan Isles","w":"Northern Lighthouse Board","u":"https://www.nlb.org.uk/history/flannan-isles/"},
+{"t":"Flannan Isles Lighthouse Keepers: The disappearance","w":"National Records of Scotland","u":"https://blog.nrscotland.gov.uk/2023/12/12/flannan-isles-lighthouse-keepers-the-disappearance/"},
+{"t":"Flannan Isles lighthouse (1900): what the records say","w":"mysterypage.org","u":"https://mysterypage.org/unexplained/flannan-isles-1900/"},
+{"t":"The Flannan Isle Mystery","w":"History Hit","u":"https://www.historyhit.com/the-flannan-isle-mystery-when-three-lighthouse-keepers-vanished-overnight/"}
+]}

@@ -1,0 +1,28 @@
+{
+  "id": "bertillon1903",
+  "fakty": [
+    { "f": "Alphonse Bertillon pracował w paryskiej prefekturze policji; opracował system rozpoznawania recydywistów na podstawie pomiarów ciała i zdjęć, przyjęty przez policję paryską w 1883 r.", "stan": "potwierdzone", "zr": [0, 2, 4] },
+    { "f": "Na kartach obok pomiarów były zdjęcia twarzy z przodu i z profilu.", "stan": "potwierdzone", "zr": [0, 4] },
+    { "f": "W „portrecie słownym” twarz dzielono na części i opisywano ustalonymi określeniami: czoło, nos (bardzo szczegółowo), prawe ucho, brwi, powieki, usta, kształt głowy, kolor oczu i włosów, znaki szczególne (blizny, tatuaże).", "stan": "potwierdzone", "zr": [3, 0, 4] },
+    { "f": "Kurs portretu słownego dla paryskich policjantów wprowadzono w marcu 1895 r. (tylko jedno otwarte źródło).", "stan": "niepotwierdzone", "zr": [3] },
+    { "f": "16 października 1902 r. w mieszkaniu przy 157 rue du Faubourg Saint-Honoré znaleziono ciało Josepha Reibela, służącego dentysty Alaux.", "stan": "potwierdzone", "zr": [1, 5] },
+    { "f": "24 października 1902 r. Bertillon w raporcie wskazał, że ślady palców z rozbitej szyby należą do Henriego-Léona Scheffera, który był już w kartotece.", "stan": "potwierdzone", "zr": [1, 5, 2] },
+    { "f": "Była to pierwsza we Francji identyfikacja mordercy na podstawie śladów palców; Bertillon był wobec tej metody nieufny.", "stan": "potwierdzone", "zr": [1, 2, 4] }
+  ],
+  "realia": [
+    { "co": "Portret słowny (portrait parlé) w Paryżu około 1903", "ok": true, "uwaga": "Pasuje; był już nauczany paryskich policjantów." },
+    { "co": "Zdjęcia z przodu i z profilu w kartotece", "ok": true, "uwaga": "Pasuje." },
+    { "co": "Opis nosa, ucha, czoła, brwi, ust, koloru oczu, blizn i tatuaży", "ok": true, "uwaga": "Pasuje." },
+    { "co": "Odciski palców w 1903", "ok": true, "uwaga": "Możliwe, ale jako nowość i dodatek do pomiarów. Według jednego źródła karta z odciskami dziesięciu palców weszła w Paryżu dopiero w 1904, więc w 1903 nie powinno być sprawnego przeszukiwania kartoteki po odciskach." },
+    { "co": "Pierwsza sprawa z odciskiem w 1902", "ok": true, "uwaga": "Pierwsza we Francji (Scheffer), nie pierwsza na świecie." }
+  ],
+  "notka": "Alphonse Bertillon z paryskiej policji mierzył zatrzymanych i fotografował ich z przodu i z boku. Policjanci uczyli się też opisywać twarz słowami: czoło, nos, ucho, oczy, blizny. W październiku 1902 roku Bertillon rozpoznał mordercę po śladach palców na rozbitej szybie. Była to pierwsza taka identyfikacja we Francji, choć sam Bertillon nie ufał bardzo odciskom.",
+  "zrodla": [
+    { "t": "Alphonse Bertillon (Visible Proofs)", "w": "U.S. National Library of Medicine", "u": "https://www.nlm.nih.gov/exhibition/visibleproofs/galleries/biographies/bertillon.html" },
+    { "t": "Dossier Scheffer", "w": "police-scientifique.com", "u": "https://www.police-scientifique.com/dossier-scheffer/" },
+    { "t": "24 octobre 1902", "w": "Herodote.net", "u": "https://www.herodote.net/24_octobre_1902-evenement-19021024.php" },
+    { "t": "Artykuł w „Crime, Histoire & Sociétés” o kursie portretu słownego", "w": "Laurent López, OpenEdition Journals", "u": "https://journals.openedition.org/chs/197" },
+    { "t": "Alphonse Bertillon's Synoptic Table of Physiognomic Traits", "w": "The Public Domain Review", "u": "https://publicdomainreview.org/collection/alphonse-bertillon-s-synoptic-table-of-physiognomic-traits-ca-1909/" },
+    { "t": "On October 24 in Paris: a first fingerprint helps identify a murderer", "w": "Sortiraparis", "u": "https://www.sortiraparis.com/en/what-to-visit-in-paris/history-heritage/articles/352632-on-october-24-in-paris-the-first-fingerprint-used-to-identify-a-murderer" }
+  ]
+}

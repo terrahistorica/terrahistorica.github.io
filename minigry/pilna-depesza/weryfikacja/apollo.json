@@ -1,0 +1,273 @@
+{
+ "id": "apollo",
+ "fakty": [
+  {
+   "f": "Czas lotu przeliczony na zegar: silnik lądowania ruszył 20 lipca 1969 o 20:05 UTC (15:05 w Houston), pierwszy alarm wystąpił o 20:10:22 UTC (15:10:22), lądowanie o 20:17:40 UTC (15:17:40).",
+   "stan": "potwierdzone",
+   "wtedy": "tak",
+   "cytat": "",
+   "zr": [
+    1
+   ],
+   "uwaga": "Przeliczenie własne: czas lotu z raportu misji liczony od startu 16 lipca 1969 o 13:32:00 UTC (też z raportu)."
+  },
+  {
+   "f": "Było pięć alarmów, a nie dwa: 1202 (102:38:22), 1202 (102:39:02), 1201 (102:42:18), 1202 (102:42:43) i 1202 (102:42:58 czasu lotu). Trzy ostatnie w 40 sekund.",
+   "stan": "potwierdzone",
+   "wtedy": "tak",
+   "cytat": "",
+   "zr": [
+    1,
+    2
+   ],
+   "uwaga": "W wersji tekstowej PDF kolumny tabeli 5-I są przesunięte o wiersz; przypisanie sprawdzone z opisem w tekście raportu i z dziennikiem ALSJ."
+  },
+  {
+   "f": "Wysokości: pierwszy alarm ok. 33 500 stóp (10,2 km), alarm 1201 ok. 3000 stóp (900 m), ostatni ok. 700–750 stóp (ok. 220 m).",
+   "stan": "potwierdzone",
+   "wtedy": "tak",
+   "cytat": "",
+   "zr": [
+    0,
+    3
+   ]
+  },
+  {
+   "f": "Znaczenie: „Executive overflow” – komputer nie zdążył z wszystkimi zadaniami w jednym cyklu. 1202: brak wolnych podstawowych bloków pamięci (core sets), 1201: brak wolnych bloków VAC. Komputer restartował się i wracał do najważniejszych zadań, porzucając resztę.",
+   "stan": "potwierdzone",
+   "wtedy": "tak",
+   "cytat": "",
+   "zr": [
+    1,
+    2
+   ]
+  },
+  {
+   "f": "Przebieg pierwszego alarmu: 102:38:26 Armstrong zgłasza alarm, 102:38:30 podaje numer 1202, 102:38:42 prosi o odczyt, 102:38:53 Duke odpowiada załodze. Od alarmu w komputerze minęło ok. 30 sekund.",
+   "stan": "potwierdzone",
+   "wtedy": "tak",
+   "cytat": "Armstrong: “Give us a reading on the 1202 Program Alarm.” Duke: “We’re Go on that alarm.” – „Podajcie, co znaczy alarm 1202.” / „Przy tym alarmie lecimy dalej.”",
+   "zr": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "f": "Czas namysłu Balesa: 15–18 sekund według niego samego, 19 sekund według książki Murraya i Cox.",
+   "stan": "sporne",
+   "wtedy": "tak",
+   "cytat": "“it took us 15 to 18 seconds to make up our mind, because it really was a shock” – „decyzja zajęła nam 15–18 sekund, bo to był szok”",
+   "zr": [
+    5,
+    3
+   ]
+  },
+  {
+   "f": "Podpowiedź dał z zaplecza 24-letni Jack Garman; poparł go Russ Larson z MIT, unosząc kciuk. Decyzję przekazał Bales (26 lat), zatwierdził Kranz, a załodze podał Duke.",
+   "stan": "potwierdzone",
+   "wtedy": "tak",
+   "cytat": "Garman: “it’s executive overflow. If it does not occur again, we’re fine.” – „To przeciążenie programu. Jeśli się nie powtórzy, wszystko w porządku.”",
+   "zr": [
+    2,
+    3
+   ]
+  },
+  {
+   "f": "Przy alarmie 1201 decyzja zapadła w kilka sekund: 102:42:19 zgłoszenie, 102:42:25 odpowiedź.",
+   "stan": "potwierdzone",
+   "wtedy": "tak",
+   "cytat": "Duke: “We’re Go. Same type. We’re Go.” – „Lecimy dalej. Ten sam rodzaj. Lecimy dalej.”",
+   "zr": [
+    0,
+    3
+   ]
+  },
+  {
+   "f": "POSZLAKA, KTÓRA MYLI: na ćwiczeniach tuż przed lotem pojawił się alarm 1201, Bales nie znał go i kazał przerwać lądowanie. To był błąd – można było lądować.",
+   "stan": "potwierdzone",
+   "wtedy": "tak",
+   "cytat": "Garman: “he called an abort of the [simulated] lunar landing and should not have” – „przerwał ćwiczebne lądowanie, a nie powinien”",
+   "zr": [
+    4,
+    0,
+    6,
+    3
+   ]
+  },
+  {
+   "f": "Data ćwiczeń: 5 lipca 1969, 11 dni przed startem, prowadził je Richard Koos („Case Number 26”). Garman wspominał jednak o „paru miesiącach przed lotem”, CBS o „paru tygodniach”.",
+   "stan": "sporne",
+   "wtedy": "tak",
+   "cytat": "",
+   "zr": [
+    4,
+    6,
+    3
+   ]
+  },
+  {
+   "f": "Kranz kazał potem opisać wszystkie alarmy. Garman spisał je ręcznie i trzymał ściągę pod szybą pulpitu; Bales miał kartkę z tą samą regułą pod ręką.",
+   "stan": "potwierdzone",
+   "wtedy": "tak",
+   "cytat": "“It’s handwritten, under a piece of plastic” – „Jest napisana ręcznie, pod kawałkiem plastiku”",
+   "zr": [
+    6,
+    4,
+    3
+   ]
+  },
+  {
+   "f": "POSZLAKA, KTÓRA ROZSTRZYGA: reguła ustalona przed lotem – alarmy tego rodzaju nie przerywają lądowania, dopóki nie pojawiają się bez przerwy, a nawigacja działa.",
+   "stan": "potwierdzone",
+   "wtedy": "tak",
+   "cytat": "“such as these would not prevent continuing the flight” (raport misji) – „takie jak te nie przeszkodzą w kontynuowaniu lotu”",
+   "zr": [
+    1,
+    2,
+    3,
+    5
+   ]
+  },
+  {
+   "f": "Na początku zejścia Bales widział błąd prędkości pionowej ok. 20 stóp/s (6 m/s). Granica przerwania wynosiła 35 stóp/s (ok. 11 m/s). Ważne było, że błąd nie rósł.",
+   "stan": "potwierdzone",
+   "wtedy": "tak",
+   "cytat": "“If that deviation would have grown to about 35 feet per second, we’d have had to stop the landing.”",
+   "zr": [
+    3,
+    1
+   ]
+  },
+  {
+   "f": "Źródłem błędu było położenie: statek był ok. 20–21 tysięcy stóp (ponad 6 km) dalej na trasie, niż sądził komputer. Powstał z drobnych popchnięć, m.in. przy odłączaniu od Columbii.",
+   "stan": "potwierdzone",
+   "wtedy": "później",
+   "cytat": "",
+   "zr": [
+    1
+   ],
+   "uwaga": "Sam błąd było widać od razu; pełną listę przyczyn podał raport misji."
+  },
+  {
+   "f": "Radar lądowania i Delta H: radar pokazał wysokość o ok. 2800–2900 stóp (ok. 870 m) mniejszą niż komputer. Po włączeniu poprawek (102:38:45) różnica zniknęła w ok. 30 sekund.",
+   "stan": "potwierdzone",
+   "wtedy": "tak",
+   "cytat": "Aldrin: “Delta-H is minus 2,900.” Duke: “Delta-H is looking good to us.”",
+   "zr": [
+    1,
+    0,
+    2
+   ]
+  },
+  {
+   "f": "Aldrin sam zauważył, że alarm pojawia się, gdy wywołuje na ekran Delta H (16/68). Houston zaproponowało, że będzie pilnować tej liczby za niego.",
+   "stan": "potwierdzone",
+   "wtedy": "tak",
+   "cytat": "“Same alarm, and it appears to come up when we have a 16/68 up.” – „Ten sam alarm, pojawia się chyba, gdy mamy włączone 16/68.”",
+   "zr": [
+    0,
+    2
+   ]
+  },
+  {
+   "f": "Paliwo: czujnik niskiego poziomu zapalił się o 102:44:28–102:44:31, dając ok. 116 sekund pracy silnika. Wezwanie „60 seconds” padło o 102:45:02, „30 seconds” o 102:45:31.",
+   "stan": "potwierdzone",
+   "wtedy": "tak",
+   "cytat": "",
+   "zr": [
+    0,
+    1
+   ],
+   "uwaga": "To sekundy do progu „bingo” (wtedy: ląduj w 20 s albo przerwij), a nie do pustego zbiornika."
+  },
+  {
+   "f": "Zapas paliwa po lądowaniu: Houston oceniało na żywo 7–12 sekund (Kranz), ale raport misji wyliczył 45–50 sekund do całkowitego wyczerpania.",
+   "stan": "sporne",
+   "wtedy": "później",
+   "cytat": "",
+   "zr": [
+    1,
+    3
+   ]
+  },
+  {
+   "f": "Przyczyna alarmów: przełącznik radaru spotkaniowego nie był w położeniu LGC, a jego sygnały nie były zgrane w fazie z komputerem. Lawina fałszywych impulsów zabierała 13–15% mocy obliczeniowej.",
+   "stan": "potwierdzone",
+   "wtedy": "później",
+   "cytat": "",
+   "zr": [
+    1,
+    2
+   ]
+  },
+  {
+   "f": "Przyczynę odgadł George Silver z MIT, który oglądał lądowanie w telewizji. Wiadomość dotarła do Houston rano 21 lipca, niecałą godzinę przed startem z Księżyca.",
+   "stan": "potwierdzone",
+   "wtedy": "później",
+   "cytat": "",
+   "zr": [
+    2
+   ]
+  },
+  {
+   "f": "Załoga nie znała tych ustaleń. Aldrin wspominał, że gdy alarm się pojawił, zupełnie nie wiedział, o co chodzi.",
+   "stan": "potwierdzone",
+   "wtedy": "później",
+   "cytat": "“I was very much in the dark when this came up.” – „Zupełnie nie wiedziałem, o co chodzi, gdy to się pojawiło.”",
+   "zr": [
+    0
+   ]
+  }
+ ],
+ "naprawde": "Bales po kilkunastu sekundach, z podpowiedzią Garmana, powiedział „Go” i Eagle leciał dalej. Wiedział, że alarm oznacza przeciążenie komputera, a reguła spisana po nieudanych ćwiczeniach pozwala lądować, jeśli alarm nie trwa bez przerwy. Sprawdził też, że błąd prędkości nie rośnie i że wysokość z radaru zgadza się coraz lepiej. Alarm wrócił jeszcze cztery razy, a odpowiedź była ta sama. Armstrong ominął ręcznie krater z głazami i wylądował o 20:17:40 UTC, gdy do progu przerwania z powodu paliwa zostało ok. 20–25 sekund. Rano 21 lipca Houston dowiedziało się, że komputer obciążał niepotrzebny radar spotkaniowy.",
+ "wtedy_wiedziano": [
+  "Alarm 1202 i 1201 to ten sam rodzaj: komputer ma za dużo pracy, ale robi rzeczy najważniejsze",
+  "Na ćwiczeniach przerwano lądowanie z powodu takiego alarmu i to był błąd",
+  "Reguła i ściąga: lądować, jeśli alarm nie trwa bez przerwy",
+  "Błąd prędkości ok. 20 stóp/s nie rośnie (granica to 35)",
+  "Radar lądowania działa, a różnica wysokości maleje"
+ ],
+ "dopiero_pozniej": [
+  "Co przeciążało komputer (radar spotkaniowy) – rano 21 lipca",
+  "Dokładne przyczyny błędu położenia o ponad 6 km",
+  "Że paliwa było więcej, niż sądzono: ok. 45–50 sekund"
+ ],
+ "zrodla": [
+  {
+   "t": "Apollo 11 Lunar Surface Journal: The First Lunar Landing",
+   "w": "NASA, red. Eric M. Jones",
+   "u": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.landing.html"
+  },
+  {
+   "t": "Apollo 11 Mission Report (MSC-00171), listopad 1969",
+   "w": "NASA",
+   "u": "https://www.nasa.gov/wp-content/uploads/static/apollo50th/pdf/A11_MissionReport.pdf"
+  },
+  {
+   "t": "Tales from the Lunar Module Guidance Computer (2004)",
+   "w": "Don Eyles, programista MIT",
+   "u": "https://klabs.org/history/apollo_11_alarms/eyles_2004/eyles_2004_z.htm"
+  },
+  {
+   "t": "45 years later, Apollo 11 landing still riveting",
+   "w": "William Harwood, CBS News",
+   "u": "https://www.cbsnews.com/network/news/space/home/spacenews/files/071814_apollo11_45th.html"
+  },
+  {
+   "t": "Koos control: The man who made the Apollo 11 Moon landing possible",
+   "w": "Monash University",
+   "u": "https://lens.monash.edu/2019/07/17/1375837/koos-control-the-man-who-made-the-apollo-11-moon-landing-possible"
+  },
+  {
+   "t": "Mission controller Steve Bales: the decision that made history (wywiad)",
+   "w": "Radio New Zealand, 2019",
+   "u": "https://www.rnz.co.nz/national/programmes/afternoons/audio/2018703530/mission-controller-steve-bales-the-decision-that-made-history"
+  },
+  {
+   "t": "Jack Garman (nekrolog z cytatami z wywiadu dla NASA z 2001)",
+   "w": "collectSPACE",
+   "u": "https://www.collectspace.com/news/news-092016b-obituary-jack-garman-apollo11.html"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "bordereau1894",
+ "fakty": [
+  {"f":"Latem lub we wrześniu 1894 francuski kontrwywiad zdobył „bordereau”, niepodpisane pismo z ofertą tajemnic wojskowych, skierowane do niemieckiego attaché wojskowego Schwartzkoppena.","stan":"potwierdzone","zr":[0,1,2,3]},
+  {"f":"Według wersji oficjalnej wyjęła je z kosza w ambasadzie Niemiec sprzątaczka Marie Bastian, pracująca dla francuskiego wywiadu.","stan":"potwierdzone","zr":[0,1,3]},
+  {"f":"Sama ta droga jest sporna: pismo było tylko lekko naddarte i według innych relacji inny agent (Brucker) zabrał je całe z portierni ambasady.","stan":"sporne","zr":[1,3]},
+  {"f":"Liczba kawałków: podawane jest „sześć dużych części” albo tylko dwa naddarcia przy całej kartce.","stan":"sporne","zr":[2,3]},
+  {"f":"Kartkę przyjął i poskładał w biurze wywiadu major Henry; skrawki od Bastian pracownicy biura sortowali i sklejali.","stan":"potwierdzone","zr":[1,3,4]},
+  {"f":"Prawdziwym autorem był major Esterhazy; w styczniu 1898 sąd wojskowy go uniewinnił.","stan":"potwierdzone","zr":[0,2,5]},
+  {"f":"Dreyfusa ułaskawiono 19 września 1899.","stan":"potwierdzone","zr":[0,1,6]},
+  {"f":"12 lipca 1906 Sąd Kasacyjny uchylił wyrok i oczyścił Dreyfusa; wrócił do wojska.","stan":"potwierdzone","zr":[0,6,7]}
+ ],
+ "realia": [
+  {"co":"Sprzątaczka Marie Bastian i kosz w ambasadzie","ok":true,"uwaga":"To wersja oficjalna; historycy zgłaszają wątpliwości co do drogi tego konkretnego pisma."},
+  {"co":"Podarta lista","ok":true,"uwaga":"Nie podawać na pewno liczby kawałków. Kartka mogła być tylko naddarta."},
+  {"co":"Kto skleił","ok":true,"uwaga":"Biuro wywiadu, z udziałem majora Henry'ego."},
+  {"co":"Daty 1899 i 1906","ok":true,"uwaga":"19.09.1899 ułaskawienie, 12.07.1906 uniewinnienie."}
+ ],
+ "notka": "W 1894 roku francuski wywiad zdobył pismo z ofertą tajemnic wojskowych dla Niemiec. Według oficjalnej wersji sprzątaczka Marie Bastian wyjęła je z kosza w niemieckiej ambasadzie. O zdradę niesłusznie oskarżono kapitana Alfreda Dreyfusa. Prawdziwym autorem był major Esterhazy. Dreyfusa ułaskawiono w 1899 roku, a w pełni oczyszczono w 1906.",
+ "zrodla": [
+  {"t":"French Court Declares Alfred Dreyfus Innocent of Treason","w":"EBSCO Research Starters","u":"https://www.ebsco.com/research-starters/history/french-court-declares-alfred-dreyfus-innocent-treason"},
+  {"t":"Dreyfus Case (L'Affaire Dreyfus)","w":"Jewish Encyclopedia","u":"https://www.jewishencyclopedia.com/articles/5322-dreyfus-case-laffaire-dreyfus"},
+  {"t":"Crime of the Century: The Dreyfus Affair","w":"HeinOnline Blog","u":"https://heinonline.com/blog/2025/12/crime-of-the-century-the-dreyfus-affair/"},
+  {"t":"Théodore Reinach: A Summary History of the Dreyfus Affair","w":"Marxists Internet Archive","u":"https://www.marxists.org/history/france/dreyfus-affair/reinach.htm"},
+  {"t":"Zeznania wdowy po pułkowniku Henrym","w":"Marxists Internet Archive","u":"https://www.marxists.org/history/france/dreyfus-affair/widow-henry.htm"},
+  {"t":"Le Bordereau, 1894","w":"Uniwersytet w Trewirze (EGO)","u":"https://ego-ploneui.uni-trier.de/en/mediainfo/le-bordereau-1894"},
+  {"t":"12 juillet 1906 – Réhabilitation de Dreyfus","w":"Herodote.net","u":"https://www.herodote.net/12_juillet_1906-evenement-19060712.php"},
+  {"t":"Commémoration de l'arrêt du 12 juillet 2006","w":"Ministère de la Justice","u":"https://www.justice.gouv.fr/actualites/espace-presse/archives-commemoration-larret-du-12-juillet-2006"}
+ ]
+}

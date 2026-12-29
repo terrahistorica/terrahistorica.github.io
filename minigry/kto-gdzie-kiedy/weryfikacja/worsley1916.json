@@ -1,0 +1,26 @@
+{
+ "id": "worsley1916",
+ "fakty": [
+  {"f": "24 kwietnia 1916 r. Shackleton, Worsley i czterech innych wypłynęli z Wyspy Słoniowej szalupą „James Caird” po pomoc na Georgię Południową.", "stan": "potwierdzone", "zr": [0, 1, 2]},
+  {"f": "Trasa miała ok. 800 mil (mil morskich, ok. 1500 km).", "stan": "potwierdzone", "zr": [1, 2]},
+  {"f": "Brzeg Georgii Południowej zobaczyli 8 maja, po 14 dniach; rejs do lądowania trwał ok. 16 dni (do 10 maja).", "stan": "potwierdzone", "zr": [0, 2]},
+  {"f": "Słońce pokazywało się bardzo rzadko; Worsley musiał łapać je sekstantem w przerwach między chmurami, stojąc lub klęcząc w rozkołysanej łodzi, przytrzymywany.", "stan": "potwierdzone", "zr": [0, 2, 3]},
+  {"f": "Podczas całego rejsu udały mu się tylko cztery pewne pomiary położenia; resztę trasy szacował (nawigacja zliczeniowa).", "stan": "niepotwierdzone", "zr": [3, 0]},
+  {"f": "Worsley miał chronometr i sekstanty; przy pomiarze Shackleton notował czas, a Worsley liczył pozycję z tablic.", "stan": "potwierdzone", "zr": [0, 1]},
+  {"f": "Trafili w Georgię Południową; gdyby ją minęli, przed nimi był otwarty ocean.", "stan": "potwierdzone", "zr": [0, 2]}
+ ],
+ "realia": [
+  {"co": "Daty 24 kwietnia – 10 maja 1916", "ok": true, "uwaga": "Ląd widziany 8 maja, lądowanie 10 maja."},
+  {"co": "Długość rejsu ok. 800 mil", "ok": true, "uwaga": "To mile morskie (ok. 1500 km), nie lądowe."},
+  {"co": "Słońce widziane cztery razy", "ok": false, "uwaga": "Liczbę „cztery” otwarte źródła podają tylko za jednym artykułem (Fortune / phys.org to ten sam tekst). Bezpieczniej: „zaledwie kilka razy”."},
+  {"co": "Chronometr i sekstant", "ok": true, "uwaga": "Źródło muzealne/artykuł mówi o dwóch sekstantach."},
+  {"co": "Dokładność", "ok": true, "uwaga": "Nie podawać błędu w milach ani kilometrach – niepotwierdzone."}
+ ],
+ "notka": "W kwietniu 1916 roku sześciu ludzi wypłynęło małą łodzią z Wyspy Słoniowej po ratunek dla reszty wyprawy. Mieli do przebycia około 800 mil morskich do Georgii Południowej. Słońce pokazywało się rzadko, a Frank Worsley łapał je sekstantem w rozkołysanej łodzi i porównywał z chronometrem. Po dwóch tygodniach zobaczyli ląd i wkrótce zeszli na brzeg.",
+ "zrodla": [
+  {"t": "Captain Frank Worsley, Shackleton's gifted navigator (PDF)", "w": "The Conversation / Phys.org", "u": "https://phys.org/news/2022-03-captain-frank-worsley-shackleton-gifted.pdf"},
+  {"t": "Navigation on Shackleton's voyage to Antarctica (PDF)", "w": "Canterbury Museum", "u": "https://cms.canterburymuseum.com/assets/Navigation-on-Shackletons-voyage-to-Antarctica.pdf"},
+  {"t": "South, rozdz. 9: The Boat Journey", "w": "Ernest Shackleton (Standard Ebooks)", "u": "https://standardebooks.org/ebooks/ernest-shackleton/south/text/chapter-9"},
+  {"t": "Ernest Shackleton's navigator Frank Worsley", "w": "Fortune", "u": "https://fortune.com/2023/03/02/ernest-shackleton-navigator-leadership-saving-lives-frank-worsley/"}
+ ]
+}

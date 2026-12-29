@@ -1,0 +1,124 @@
+{
+ "id": "stasi1990",
+ "fakty": [
+  {
+   "f": "15 stycznia 1990 obywatele zajęli centralę Stasi w Berlinie-Lichtenbergu, żeby powstrzymać niszczenie akt.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    2
+   ]
+  },
+  {
+   "f": "Uratowano około 16 000 worków z podartymi dokumentami (gdy niszczarki nie nadążały lub się psuły, papiery darto ręcznie).",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "f": "Ręczne składanie zaczęło się w 1995 roku w Zirndorfie w Bawarii (start 24 lutego 1995).",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    3
+   ]
+  },
+  {
+   "f": "Ręcznie złożono ponad 1,5 miliona stron z około 500–600 worków (Archiwum Federalne podaje 1,7 mln stron z 600 worków).",
+   "stan": "potwierdzone",
+   "zr": [
+    1,
+    2
+   ]
+  },
+  {
+   "f": "Do komputerowego składania Fraunhofer IPK stworzył program ePuzzler, który dobiera skrawki m.in. po kształcie, kolorze i piśmie.",
+   "stan": "potwierdzone",
+   "zr": [
+    1,
+    4
+   ]
+  },
+  {
+   "f": "Próba komputerowa dała około 91 000 stron z 23 worków i nie osiągnęła zakładanej skuteczności (tylko Archiwum Federalne).",
+   "stan": "niepotwierdzone",
+   "zr": [
+    1
+   ]
+  },
+  {
+   "f": "Wśród złożonych akt znaleziono m.in. dowody państwowego dopingu sportowców NRD i materiały o ukrywającej się w NRD terrorystce RAF Silke Maier-Witt.",
+   "stan": "potwierdzone",
+   "zr": [
+    1,
+    2
+   ]
+  },
+  {
+   "f": "Złożone akta dotyczą też inwigilacji opozycjonistów (np. Jürgena Fuchsa, Roberta Havemanna) i potwierdzają współpracę tajnych informatorów.",
+   "stan": "niepotwierdzone",
+   "zr": [
+    1
+   ]
+  }
+ ],
+ "realia": [
+  {
+   "co": "15 stycznia 1990",
+   "ok": true,
+   "uwaga": "Potwierdzone."
+  },
+  {
+   "co": "Ręczne składanie od 1995 w Zirndorfie",
+   "ok": true,
+   "uwaga": "Potwierdzone."
+  },
+  {
+   "co": "Worki",
+   "ok": true,
+   "uwaga": "Około 16 000 (nowsze doniesienia: ok. 15 500)."
+  },
+  {
+   "co": "Liczba stron",
+   "ok": true,
+   "uwaga": "Pisać 'ponad półtora miliona stron'."
+  },
+  {
+   "co": "Komputerowe składanie",
+   "ok": true,
+   "uwaga": "Komputerowe składanie pozostało na etapie próby (projekt od 2007)."
+  }
+ ],
+ "notka": "Gdy upadała NRD, funkcjonariusze Stasi niszczyli akta, także drąc je ręcznie. 15 stycznia 1990 roku ludzie zajęli centralę w Berlinie, by to zatrzymać. Ocalały tysiące worków ze strzępami. Od 1995 roku w Zirndorfie składano je ręcznie, kartka po kartce. Odtworzono już ponad półtora miliona stron.",
+ "zrodla": [
+  {
+   "t": "Puzzeln gegen die Lügen der Vergangenheit",
+   "w": "Abendzeitung München",
+   "u": "https://www.abendzeitung-muenchen.de/inhalt.lokales-puzzeln-gegen-die-luegen-der-vergangenheit.9000322a-1abb-4902-a754-f538b9e5681d.html"
+  },
+  {
+   "t": "The reconstruction of torn documents",
+   "w": "Bundesarchiv (Stasi Records Archive)",
+   "u": "https://www.bundesarchiv.de/en/stasi-records-archive/the-reconstruction-of-torn-documents/"
+  },
+  {
+   "t": "German puzzlers reconstruct Stasi files from millions of fragments",
+   "w": "The Local (AFP)",
+   "u": "https://www.thelocal.de/20191105/german-puzzlers-reconstruct-stasi-files-from-millions-of-fragments"
+  },
+  {
+   "t": "Vor 30 Jahren: Die Besetzung der Stasi-Zentrale",
+   "w": "Bundeszentrale für politische Bildung",
+   "u": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/198665/vor-30-jahren-die-besetzung-der-stasi-zentrale/"
+  },
+  {
+   "t": "Europejska nagroda za innowacje dla Fraunhofera (ePuzzler)",
+   "w": "CORDIS, Komisja Europejska",
+   "u": "https://cordis.europa.eu/article/id/135631-european-innovation-prize-for-fraunhofer/pl"
+  }
+ ]
+}

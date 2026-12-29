@@ -1,0 +1,41 @@
+/* Kartoteka: mapa w tle i granatowe karty jak na stronie głównej (tło, pasek i .th-karta są w wspolne/minigra.css). Papierowa jest tylko legitymacja. */
+main { width:min(1376px, 100% - 48px); margin:0 auto; padding:44px 0 80px; }
+.odznaka { display:block; overflow:visible; } .godlo { stroke:#1d1206; stroke-opacity:.55; stroke-width:1; } .godlo .ry { fill:none; stroke:var(--c); stroke-opacity:1; stroke-width:2.6; stroke-linecap:round; stroke-linejoin:round; } .godlo .gw { stroke-width:2.500; stroke:var(--c); stroke-opacity:1; }
+
+/* ── legitymacja ── */
+.legitymacja { display:grid; grid-template-columns:minmax(260px, 36%) 1fr; max-width:1060px; margin:0 auto; border:1px solid rgba(239,198,134,.55); border-radius:18px; overflow:hidden; box-shadow:0 24px 54px -18px rgba(0,0,0,.85); }
+.okladka { position:relative; display:grid; place-items:center; align-content:center; gap:16px; padding:34px 24px; background:radial-gradient(90% 70% at 50% 35%, #1b3350, transparent), #0c1828; }
+.okladka::before { content:""; position:absolute; inset:14px; border:1px solid rgba(224,184,116,.4); border-radius:9px; pointer-events:none; } .okladka .odznaka { width:min(230px, 100%); filter:drop-shadow(0 10px 12px rgba(0,0,0,.55)); } .okladka span { font:400 21px var(--szeryf); color:var(--zloto); }
+.strona { position:relative; overflow:hidden; padding:30px 36px 30px 40px; color:#1b2433; background:linear-gradient(rgba(243,235,217,.6), rgba(243,235,217,.6)), url(../wspolne/tekstury/papier.jpg) 0 0 / cover, #f1e8d3; background-blend-mode:normal, multiply, normal; }
+.strona > * { position:relative; } .strona .gilosz { position:absolute; right:-90px; bottom:-150px; width:460px; } .gilosz path { fill:none; stroke:#22406a; stroke-opacity:.17; stroke-width:.6; }
+.nad { font-size:16px; color:#54482f; } .strona h1 { font-family:var(--szeryf); font-weight:400; font-size:clamp(42px, 5.4vw, 66px); line-height:1.1; margin-bottom:20px; }
+.strona dl { display:grid; grid-template-columns:repeat(4, auto); justify-content:start; gap:10px 34px; margin-bottom:24px; } .strona dt { font-size:14px; color:#54482f; } .strona dd { font:500 22px/1.4 var(--szeryf); border-bottom:1px dotted #7d6a45; }
+.stempel { position:absolute !important; right:26px; top:22px; width:128px; transform:rotate(-13deg); opacity:.75; } .stempel circle { fill:none; stroke:#22406a; stroke-width:2; } .stempel text { fill:#22406a; font:700 11.500px var(--prosta); } .stempel .th { font:500 27px var(--szeryf); text-anchor:middle; }
+.postep { height:8px; border-radius:4px; background:rgba(255,255,255,.14); overflow:hidden; } .postep i { display:block; height:100%; background:var(--akcent, var(--zloto)); } .postep.duzy { height:14px; border-radius:7px; background:rgba(27,36,51,.18); } .postep.duzy i { border-radius:7px; background:linear-gradient(90deg, #22406a, #3d6ba6); }
+.dalej { margin-top:10px; color:#3b3422; max-width:52ch; }
+
+/* ── droga po stopniach ── */
+.stopnie { display:grid; grid-template-columns:repeat(7, minmax(0, 1fr)); max-width:1060px; margin:26px auto 0; padding:18px 12px 16px; } .stopnie li { position:relative; display:grid; justify-items:center; text-align:center; font-size:15px; } .stopnie li + li::before { content:""; position:absolute; top:37px; right:calc(50% + 40px); width:calc(100% - 80px); height:2px; background:#33455a; } .stopnie .byl + li::before { background:var(--zloto-2); }
+.stopnie .odznaka { width:74px; height:74px; margin-bottom:6px; } .stopnie b { font-weight:500; } .stopnie span { font-size:14px; color:var(--tekst-3); } .stopnie .jest .odznaka { filter:drop-shadow(0 0 13px rgba(239,198,134,.7)); } .stopnie .jest b { color:var(--zloto); font-weight:700; } .stopnie .przed .odznaka { filter:grayscale(1) brightness(.5); }
+
+/* ── gablota ── */
+h2 { font-family:var(--szeryf); font-weight:400; font-size:clamp(30px, 3vw, 44px); line-height:1.2; letter-spacing:-.015em; }
+.gablota { margin-top:64px; padding:34px 36px 38px; } .gablota header { text-align:center; } .gablota header p { margin-top:6px; color:var(--tekst-2); font-size:17px; }
+.medale { display:flex; flex-wrap:wrap; justify-content:center; gap:20px clamp(30px, 8vw, 110px); margin:26px 0 32px; } .medale li { display:grid; justify-items:center; } .medal-duzy { width:112px; filter:drop-shadow(0 12px 10px rgba(0,0,0,.55)); } .medale b { margin-top:8px; font:400 30px/1.1 var(--szeryf); } .medale span { color:var(--tekst-2); } .medale .pusty .medal-duzy { filter:grayscale(.85) brightness(.55); }
+.os-dzial { margin:26px 0 12px; font-family:var(--szeryf); font-weight:400; font-size:22px; color:var(--zloto); }
+.osiagniecia { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:14px; } .osiagniecia li { display:grid; grid-template-columns:78px 1fr; gap:14px; align-items:center; padding:12px 14px; border:1px solid rgba(255,255,255,.1); border-radius:12px; background:#0a111b; } .osiagniecia li.jest { border-color:rgba(239,198,134,.5); background:#122034; }
+.przypinka { width:78px; } .przypinka.jest { filter:drop-shadow(0 5px 5px rgba(0,0,0,.6)); } .przypinka .zn { stroke-linejoin:round; } .przypinka .w, .przypinka .s { fill:none; stroke:var(--e); stroke-width:3; stroke-linecap:round; } .przypinka .s { stroke:var(--l); }
+.osiagniecia h3 { font-family:var(--szeryf); font-weight:400; font-size:19px; line-height:1.2; } .osiagniecia .brak h3 { color:var(--tekst-2); } .osiagniecia p { margin:3px 0; font-size:14.500px; line-height:1.4; color:var(--tekst-2); } .ile { font-size:14px; font-weight:700; color:var(--zloto); }
+
+/* ── działy ── */
+.szafka { margin-top:64px; } .szafka > h2, .szafka > .op { text-align:center; } .op { margin:8px auto 28px; color:var(--tekst-2); font-size:17px; max-width:70ch; }
+.dzialy { display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:24px; } .dzial { display:flex; flex-direction:column; gap:10px; padding:0 22px 22px; overflow:hidden; } .obraz { position:relative; margin:0 -22px; } .obraz img { display:block; width:100%; height:auto; aspect-ratio:1.4; object-fit:cover; } .obraz::after { content:""; position:absolute; inset:0; background:linear-gradient(to bottom, transparent 55%, var(--tlo-karty) 98%); }
+.dzial h3 { font-family:var(--szeryf); font-weight:400; font-size:25px; line-height:1.2; } .dzial p { flex:1; color:var(--tekst-2); font-size:15.500px; } .stan { color:var(--tekst-2); font-size:14.500px; } .dzial .th-przycisk { background:var(--akcent); } .dzial.brak { border-color:rgb(from var(--akcent) r g b / .22); } .dzial.brak .obraz img { filter:saturate(.75) brightness(.8); } .dzial.brak .stan { color:var(--akcent); }
+.zapis { padding:32px 36px 34px; } .guziki { display:flex; flex-wrap:wrap; justify-content:center; gap:12px; } .guziki label { cursor:pointer; } .guziki label:focus-within { outline:2px solid var(--zloto); outline-offset:2px; } #info { margin-top:14px; min-height:24px; text-align:center; color:var(--zloto); }
+
+@media (max-width:1100px) { .dzialy, .osiagniecia { grid-template-columns:repeat(2, minmax(0, 1fr)); } .strona dl { grid-template-columns:repeat(2, auto); } }
+@media (max-width:720px) {
+  main { width:calc(100% - 32px); padding-top:22px; } .legitymacja { grid-template-columns:1fr; } .okladka { padding:28px 20px 24px; gap:8px; } .okladka .odznaka { width:170px; } .strona { padding:24px 20px; } .stempel { width:96px; right:12px; top:14px; }
+  .stopnie { grid-template-columns:1fr; gap:4px; padding:12px 16px; } .stopnie li { grid-template-columns:52px 1fr auto; justify-items:start; align-items:center; gap:12px; } .stopnie li + li::before { display:none; } .stopnie .odznaka { width:52px; height:52px; margin:0; }
+  .gablota, .zapis { padding:26px 16px; } .gablota, .szafka { margin-top:48px; } .medale { gap:16px 22px; } .medal-duzy { width:84px; } .osiagniecia { grid-template-columns:1fr; gap:10px; } .osiagniecia li { grid-template-columns:62px 1fr; padding:10px; } .przypinka { width:62px; } .dzialy { grid-template-columns:minmax(0, 437px); justify-content:center; }
+}

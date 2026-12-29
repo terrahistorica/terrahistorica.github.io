@@ -54,8 +54,7 @@
       background:rgba(6,15,27,.78); border-bottom:1px solid var(--linia);
       -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px);
     }
-    .marka { display:flex; align-items:center; gap:9px; color:#f8f3ea; text-decoration:none; font-family:var(--szeryf-2); font-weight:400; font-size:28.3px; letter-spacing:-.01em; white-space:nowrap; }
-    .marka svg { width:44px; height:44px; flex:none; margin-left:-2px; }
+    .marka img { display:block; width:auto; height:48px; margin-left:-4px; }
     .menu { display:flex; align-items:center; font-size:15px; color:#f1f3f6; }
     .menu-pozycja { display:flex; align-items:center; gap:9px; padding:8px 0; color:inherit; text-decoration:none; white-space:nowrap; }
     .menu-pozycja .ikona { color:var(--zloto-2); font-size:17px; }
@@ -99,6 +98,7 @@
     .karta--gospodarcza { --akcent:#8dd6dd; --akcent-rgb:141,214,221; --tlo-karty:#091722; }
     .karta--geograficzna { --akcent:#f0b5ad; --akcent-rgb:226,190,205; --tlo-karty:#171520; }
     .karta--geograficzna .znaczek { color:#ead5d8; }
+    .karta--archiwum { --akcent:#a9c2ff; --akcent-rgb:169,194,255; --tlo-karty:#0c1325; }
     .karta--gra { --akcent:#a9bbfb; --akcent-rgb:150,172,240; --tlo-karty:#0b1426; }
     .karta--quizy { --akcent:#9fdcb4; --akcent-rgb:150,214,178; --tlo-karty:#0a1a1b; }
     .karta--quizy .znaczek { background:rgba(8,22,22,.45); box-shadow:none; }   /* w projekcie: sam pierścień, ilustracja prześwituje */
@@ -123,7 +123,7 @@
     }
     .znaczek .ikona { stroke-width:1.6; }
     /* rozmiary w cqw (procent szerokości karty) – tekst rośnie i maleje razem z kartą */
-    .karta h2 {
+    .karta h2, .karta h3 {
       position:absolute; z-index:1; left:7.4cqw; right:7.4cqw; bottom:0; margin:0;
       font-family:var(--szeryf-2); font-weight:400; font-size:clamp(20px, 8.45cqw, 30px); line-height:1.17; letter-spacing:-.012em; color:#fff;
       text-shadow:0 2px 16px rgba(4,9,18,.75);
@@ -131,8 +131,8 @@
     .tresc { flex:1; display:flex; flex-direction:column; padding:3.6cqw 7.4cqw 7.4cqw; }
     .tresc p { margin:0 0 19px; font-size:clamp(14.5px, 4.95cqw, 18px); line-height:1.55; color:var(--tekst-2); }
     .przycisk {
-      margin-top:auto; height:50px; display:flex; align-items:center; justify-content:center; gap:10px; border-radius:9px;
-      background:var(--akcent); color:#17202c; font-size:15.5px; font-weight:700; letter-spacing:.005em;
+      margin-top:auto; height:50px; display:flex; align-items:center; justify-content:center; gap:clamp(6px, 3.1cqw, 10px); border-radius:9px;
+      background:var(--akcent); color:#17202c; font-size:clamp(13px, 7.2cqw, 15.5px); font-weight:700; letter-spacing:.005em; white-space:nowrap;
       transition:filter .2s ease;
     }
     .przycisk .ikona { font-size:16.5px; stroke-width:1.9; }
@@ -161,9 +161,9 @@
     @media (max-width:680px) {
       .srodek { width:min(1376px, 100% - 32px); }
       .pasek { height:64px; }
-      .marka { font-size:23px; gap:10px; } .marka svg { width:38px; height:38px; }
+      .marka img { height:38px; }
       .menu { font-size:14.5px; } .menu-kreska { margin:0 14px; }
-      .menu-pozycja--projekt span { display:none; }
+      .menu .nieczynne, .menu-kreska { display:none; } /* na telefonie zostaje tylko to, co działa */
       .wstep { padding:30px 0 30px; }
       .nadtytul { font-size:11px; letter-spacing:.2em; gap:14px; }
       .nadtytul::before, .nadtytul::after { width:34px; }
@@ -174,28 +174,74 @@
       .karty { --w-rzedzie:1; }
       .stopka-dol { flex-direction:column; gap:8px; }
     }
-    /* ── bez przewijania (20.12.2026): od 900 px szerokości strona mieści się na ekranie – karty zawsze w jednym rzędzie,
-       ich szerokość ogranicza też wysokość ekranu (karta jest ok. 1,5 raza wyższa niż szeroka – jak w grafice z 21.12.2026); telefony przewijają jak dawniej */
+    /* ── pierwszy ekran i reszta strony (28.12.2026) ───────────────
+       Od 900 px szerokości tytuł i 5 kart zajmują dokładnie jeden ekran, a dalsze działy widać po przewinięciu.
+       Szerokość kart ogranicza też wysokość ekranu (karta jest ok. 1,5 raza wyższa niż szeroka). */
+    html { scroll-behavior:smooth; }
+    .dalej { display:flex; flex-direction:column; align-items:center; gap:4px; margin:34px 0 0; color:#c3c9d4; text-decoration:none; font-size:15px; }
+    .dalej .ozdoba { align-self:stretch; }
+    .dalej .napis { display:flex; align-items:center; gap:8px; }
+    .dalej .ikona { font-size:15px; color:var(--zloto-2); }
+    .dalej:hover { color:var(--zloto); }
     @media (min-width:900px) {
-      html, body { height:100%; overflow:hidden; }
-      body { height:100dvh; min-height:0; }
-      main.srodek { flex:1; min-height:0; display:flex; flex-direction:column; }
+      .ekran { height:calc(100vh - 78px); height:calc(100dvh - 78px); min-height:560px; display:flex; flex-direction:column; }
       .karty-pole { flex:1; min-height:0; container-type:size; }
       .karty { display:grid; grid-auto-flow:column; justify-content:center; align-content:start;
         grid-auto-columns:min(437px, (100cqw - 4 * var(--odstep)) / 5, 100cqh / 1.5); }
       .karta { max-width:none; }   /* w siatce wszystkie karty mają wysokość najwyższej */
+      .dalej { margin:0; padding:22px 0 20px; }
     }
     @media (min-width:900px) and (max-height:760px) {
-      .wstep { padding:8px 0 16px; }
-      h1 { font-size:clamp(44px, 5vw, 84px); }
-      .podtytul { margin-top:6px; }
-      .stopka { padding:14px 0 10px; }
+      .wstep { padding:4px 0 12px; }
+      h1 { font-size:clamp(42px, 4.3vw, 72px); }
+      .nadtytul { margin-top:8px; }
+      .podtytul { margin-top:4px; }
+      .tresc p { margin-bottom:12px; }
+      /* na niskim ekranie karty mają naturalną wysokość, a strona w razie potrzeby przewija się o kilka pikseli */
+      .ekran { height:auto; min-height:calc(100vh - 78px); min-height:calc(100dvh - 78px); }
+      .karty-pole { flex:1 0 auto; container-type:inline-size; padding-bottom:14px; }
+      .karty { grid-auto-columns:min(256px, (100cqw - 4 * var(--odstep)) / 5); }
+      .dalej { padding:0 0 6px; gap:0; }
     }
-    @media (prefers-reduced-motion:reduce) { .karta, .przycisk { transition:none; } a.karta:hover, a.karta:focus-visible { transform:none; } }
+
+    /* ── działy pod pierwszym ekranem ──────────────────────────── */
+    .dzial { padding:64px 0 24px; scroll-margin-top:0; }
+    .dzial > h2 { margin:0; text-align:center; font-family:var(--szeryf-2); font-weight:400; font-size:clamp(32px, 3vw, 48px); line-height:1.2; letter-spacing:-.015em; }
+    .dzial > p { margin:10px 0 32px; text-align:center; color:var(--tekst-2); font-size:clamp(16px, 1.3vw, 18px); }
+    /* szeroka karta: ilustracja po lewej, tekst po prawej */
+    .karta--szeroka { max-width:1040px; margin-inline:auto; }
+    @media (min-width:681px) {
+      .karta--szeroka { display:grid; grid-template-columns:minmax(0, 435fr) minmax(0, 605fr); --znaczek:46px; }
+      .karta--szeroka .obraz { aspect-ratio:435 / 334; }
+      .karta--szeroka .obraz img { height:100%; object-fit:cover; }
+      .karta--szeroka .obraz::after { background:linear-gradient(to right, rgba(0,0,0,0) 62%, var(--tlo-karty) 100%); }
+      .karta--szeroka .znaczki { left:16px; top:16px; }
+      .karta--szeroka .znaczek { font-size:20px; }
+      .karta--szeroka .tresc { justify-content:center; padding:28px 40px 28px 24px; }
+      .karta--szeroka .tresc h2 { position:static; font-size:clamp(28px, 3.6cqw, 38px); margin:0 0 12px; }
+      .karta--szeroka .tresc p { font-size:18px; margin:0 0 26px; }
+      .karta--szeroka .przycisk { margin-top:0; width:min(278px, 100%); }
+    }
+    @media (max-width:680px) {
+      .karta--szeroka { max-width:437px; }
+      .karta--szeroka .obraz { aspect-ratio:326 / 262; }
+      .karta--szeroka .tresc h2 { position:static; margin:0 0 8px; }
+    }
+    /* rząd czterech kart w dziale (na węższych ekranach po dwie i jedna) */
+    .karty.karty--dzial { display:grid; grid-auto-flow:row; grid-template-columns:repeat(4, minmax(0, 1fr)); grid-auto-columns:auto; justify-content:stretch; }
+    .karty--dzial .karta { max-width:none; }
+    .karty--dzial .obraz { aspect-ratio:326 / 290; }
+    .karty--dzial .obraz img { aspect-ratio:1.3; object-fit:cover; }
+    .karta--wkrotce { border-color:rgba(var(--akcent-rgb), .22); }
+    .karta--wkrotce .obraz img { filter:saturate(.75) brightness(.8); }
+    .karta--wkrotce .przycisk { background:none; border:1px solid rgba(var(--akcent-rgb), .4); color:var(--akcent); font-weight:500; }
+    @media (max-width:1100px) { .karty.karty--dzial { grid-template-columns:repeat(2, minmax(0, 1fr)); } }
+    @media (max-width:680px) { .karty.karty--dzial { grid-template-columns:minmax(0, 437px); justify-content:center; } .dzial { padding-top:48px; } }
+    @media (prefers-reduced-motion:reduce) { .karta, .przycisk { transition:none; } a.karta:hover, a.karta:focus-visible { transform:none; } html { scroll-behavior:auto; } }
   </style>
 </head>
 <body>
-  <!-- wspólne rysunki: monogram „TH” (logo w pasku) i róża wiatrów (stopka) -->
+  <!-- wspólny rysunek: róża wiatrów (stopka); logo w pasku to wspolne/logo.svg -->
   <svg class="schowek" aria-hidden="true">
     <symbol id="roza" viewBox="-24 -24 48 48">
       <circle r="13.5" fill="none" stroke="#e0b874" stroke-opacity=".75" stroke-width="1"/>
@@ -205,20 +251,11 @@
       <path fill="#b98a4c" d="M0-23 3.5-3.5 0 0zM23 0 3.5 3.5 0 0zM0 23-3.5 3.5 0 0zM-23 0-3.5-3.5 0 0z"/>
       <circle r="1.7" fill="#101827"/>
     </symbol>
-    <symbol id="monogram" viewBox="-24 -24 48 48">
-      <g fill="none" stroke="#e0b874" stroke-width="1.5"><circle r="16.2"/><path d="M0-22.5v8.5M0 14v8.5M-22.5 0h8.5M14 0h8.5"/></g>
-      <g fill="#ecc88f">
-        <path d="M-10.6-10.8h21.2v2.5h-21.2zM-10.6-10.8h1.5v4h-1.5zM9.1-10.8h1.5v4h-1.5z"/>
-        <path d="M-1.35-8.4h2.7v17.6h-2.7zM-2.7 9h5.4L0 13.4z"/>
-        <path d="M-9.4-6h2.3v13h-2.3zM7.1-6h2.3v13h-2.3zM-10.8-6.4h5.1v1.2h-5.1zM5.7-6.4h5.1v1.2h-5.1zM-10.8 6.2h5.1v1.2h-5.1zM5.7 6.2h5.1v1.2h-5.1zM-7.2-.8h14.3v1.8h-14.3z"/>
-      </g>
-    </symbol>
   </svg>
 
   <header class="pasek">
     <a class="marka" href="index.html" aria-label="Terra Historica – strona główna">
-      <svg aria-hidden="true"><use href="#monogram"/></svg>
-      Terra Historica
+      <img src="wspolne/logo.svg" width="1780" height="320" alt="">
     </a>
     <!-- Pozycje menu są na razie tylko wyglądem (nie ma jeszcze podstron).
          Żeby włączyć: zamień <span class="menu-pozycja … nieczynne"> na <a class="menu-pozycja …" href="adres.html"> i usuń title. -->
@@ -227,6 +264,11 @@
         <svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg>
         <span>O projekcie</span>
       </span>
+      <i class="menu-kreska" aria-hidden="true"></i>
+      <a class="menu-pozycja" href="minigry/kartoteka/index.html">
+        <svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v13H3z"/><path d="M5 7V4h6l1.500 3"/><path d="M9.500 13.500h5"/></svg>
+        <span>Kartoteka</span>
+      </a>
       <i class="menu-kreska" aria-hidden="true"></i>
       <span class="menu-pozycja nieczynne" title="Inne języki – wkrótce">
         <svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/></svg>
@@ -237,6 +279,7 @@
   </header>
 
   <main class="srodek">
+    <div class="ekran">   <!-- pierwszy ekran: tytuł i 5 kart -->
     <section class="wstep">
       <h1>Terra Historica</h1>
       <p class="nadtytul"><span>Interaktywny atlas świata</span></p>
@@ -244,33 +287,37 @@
     </section>
 
     <div class="karty-pole"><div class="karty">   <!-- karty-pole: pole na karty – według niego liczy się wielkość kart (bez przewijania) -->
-      <a class="karta karta--gra" href="gra-mocarstwa/index.html">
+      <a class="karta karta--archiwum" href="archiwum/index.html">
         <div class="obraz">
-          <img src="strona-glowna/karta-gra.jpg" width="435" height="334" alt="">
+          <img src="strona-glowna/ilustracje-hd/karta-archiwum-520.jpg"
+               srcset="strona-glowna/ilustracje-hd/karta-archiwum.jpg 2x"
+               width="520" height="400" alt="">
           <div class="znaczki"><span class="znaczek">
-            <svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l4.5 4L12 4l4.5 7L21 7l-2 11H5z"/><path d="M5 21h14"/></svg>
+            <svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><path d="m16 6 4 14M12 6v14M8 8v12M4 4v16"/></svg>
           </span></div>
-          <h2>Gra mocarstw</h2>
+          <h2>Archiwum</h2>
         </div>
         <div class="tresc">
-          <p>Kieruj mocarstwem i&nbsp;rywalizuj o&nbsp;wpływy w&nbsp;strategicznych regionach świata.</p>
+          <p>Przeglądaj dawne mapy, fotografie i&nbsp;dokumenty ze zbiorów Terra&nbsp;Historica.</p>
           <span class="przycisk">
-            <svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>
-            Rozpocznij grę
+            <svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="5" rx="1"/><path d="M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8M10 12h4"/></svg>
+            Otwórz archiwum
           </span>
         </div>
       </a>
 
       <a class="karta karta--historyczna" href="mapa-historyczna/index.html">
         <div class="obraz">
-          <img src="strona-glowna/karta-historyczna.jpg" width="325" height="250" alt="">
+          <img src="strona-glowna/ilustracje-hd/karta-historyczna-520.jpg"
+               srcset="strona-glowna/ilustracje-hd/karta-historyczna.jpg 2x"
+               width="520" height="400" alt="">
           <div class="znaczki"><span class="znaczek">
             <svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 3.5 8h17z"/><path d="M6 11v6M10 11v6M14 11v6M18 11v6"/><path d="M4.5 19h15M3 21.5h18"/></svg>
           </span></div>
           <h2>Mapa historyczna</h2>
         </div>
         <div class="tresc">
-          <p>Prześledź, jak wojny i traktaty zmieniały granice państw.</p>
+          <p>Prześledź, jak przebiegały wojny i&nbsp;jaki to miało wpływ na współczesny świat.</p>
           <span class="przycisk">
             <svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/></svg>
             Otwórz mapę
@@ -280,7 +327,9 @@
 
       <a class="karta karta--gospodarcza" href="mapa-historyczno-gospodarcza/index.html">
         <div class="obraz">
-          <img src="strona-glowna/karta-gospodarcza.jpg" width="325" height="250" alt="">
+          <img src="strona-glowna/ilustracje-hd/karta-gospodarcza-520.jpg"
+               srcset="strona-glowna/ilustracje-hd/karta-gospodarcza.jpg 2x"
+               width="520" height="400" alt="">
           <div class="znaczki"><span class="znaczek">
             <svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V10l5 3.5V10l5 3.5V4h4l1 6h3v11z"/><path d="M7 17h1.5M11.250 17h1.5M15.5 17h1.5"/></svg>
           </span></div>
@@ -297,7 +346,9 @@
 
       <a class="karta karta--geograficzna" href="mapa-geograficzna/index.html">
         <div class="obraz">
-          <img src="strona-glowna/karta-geograficzna.jpg" width="435" height="334" alt="">
+          <img src="strona-glowna/ilustracje-hd/karta-geograficzna-520.jpg"
+               srcset="strona-glowna/ilustracje-hd/karta-geograficzna.jpg 2x"
+               width="520" height="400" alt="">
           <div class="znaczki"><span class="znaczek">
             <svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/></svg>
           </span></div>
@@ -314,14 +365,16 @@
 
       <a class="karta karta--quizy" href="quizy/index.html">
         <div class="obraz">
-          <img src="strona-glowna/karta-quizy.jpg" width="325" height="250" alt="">
+          <img src="strona-glowna/ilustracje-hd/karta-quizy-520.jpg"
+               srcset="strona-glowna/ilustracje-hd/karta-quizy.jpg 2x"
+               width="520" height="400" alt="">
           <div class="znaczki"><span class="znaczek">
             <svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
           </span></div>
           <h2>Quizy</h2>
         </div>
         <div class="tresc">
-          <p>Sprawdź swoją wiedzę w quizach i krzyżówkach panoramicznych.</p>
+          <p>Sprawdź swoją wiedzę z&nbsp;historii, geografii i&nbsp;gospodarki świata.</p>
           <span class="przycisk">
             <svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/></svg>
             Wybierz quiz
@@ -333,6 +386,190 @@
            (ilustracja 435×334 px w folderze strona-glowna). Kolor karty ustawia klasa karta--… w stylach na górze pliku.
            Mapy ukryte (nadal działają pod swoim adresem): mapa-glowna/index.html, mapa-szczegolowa/index.html, mapa-szablon/index.html -->
     </div></div>
+
+    <a class="dalej" href="#gry">
+      <span class="ozdoba" aria-hidden="true"><i></i><svg><use href="#roza"/></svg><i></i></span>
+      <span class="napis">Gry, łamigłówki, symulacje i&nbsp;pracownie <svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span>
+    </a>
+    </div>
+
+    <!-- Działy pod pierwszym ekranem. Teksty 12 nowych kart są też w minigry/wspolne/dzialy.js (Kartoteka).
+         Gdy dział jest gotowy: zmień jego <div class="karta karta--wkrotce" …> na <a class="karta" href="minigry/adres/index.html" …>, zamykające </div> na </a> i „W przygotowaniu” na napis przycisku. -->
+    <section class="dzial" id="gry" aria-labelledby="gry-tytul">
+      <h2 id="gry-tytul">Gry</h2>
+      <p>Przejmij stery i&nbsp;sprawdź, dokąd zaprowadzą Twoje decyzje.</p>
+      <a class="karta karta--gra karta--szeroka" href="gra-mocarstwa/index.html">
+        <div class="obraz">
+          <img src="strona-glowna/ilustracje-hd/karta-gra-520.jpg"
+               srcset="strona-glowna/ilustracje-hd/karta-gra.jpg 2x"
+               width="520" height="400" alt="">
+          <div class="znaczki"><span class="znaczek">
+            <svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l4.5 4L12 4l4.5 7L21 7l-2 11H5z"/><path d="M5 21h14"/></svg>
+          </span></div>
+        </div>
+        <div class="tresc">
+          <h2>Gra mocarstw</h2>
+          <p>Kieruj mocarstwem i&nbsp;rywalizuj o&nbsp;wpływy w&nbsp;strategicznych regionach świata.</p>
+          <span class="przycisk">
+            <svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>
+            Rozpocznij grę
+          </span>
+        </div>
+      </a>
+    </section>
+
+    <section class="dzial" id="lamiglowki" aria-labelledby="lamiglowki-tytul">
+      <h2 id="lamiglowki-tytul">Łamigłówki i&nbsp;śledztwa</h2>
+      <p>Szukaj, łącz, wykluczaj.</p>
+      <div class="karty karty--dzial">
+        <a class="karta" href="minigry/czarny-gabinet/index.html" style="--akcent:#86dccd; --akcent-rgb:134,220,205; --tlo-karty:#081a1c">
+          <div class="obraz">
+            <img src="strona-glowna/ilustracje-hd/karta-czarny-gabinet-520.jpg" srcset="strona-glowna/ilustracje-hd/karta-czarny-gabinet.jpg 2x" width="520" height="400" alt="" loading="lazy">
+            <div class="znaczki"><span class="znaczek"><svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 3v4M12 17v4M3 12h4M17 12h4M12 10v4"/></svg></span></div>
+            <h3>Czarny gabinet</h3>
+          </div>
+          <div class="tresc">
+            <p>Łam przechwycone wiadomości: od szyfru Cezara po Enigmę.</p>
+            <span class="przycisk">Złam szyfr</span>
+          </div>
+        </a>
+        <a class="karta" href="minigry/kto-gdzie-kiedy/index.html" style="--akcent:#a8cdf0; --akcent-rgb:168,205,240; --tlo-karty:#0b1624">
+          <div class="obraz">
+            <img src="strona-glowna/ilustracje-hd/karta-kto-gdzie-kiedy-520.jpg" srcset="strona-glowna/ilustracje-hd/karta-kto-gdzie-kiedy.jpg 2x" width="520" height="400" alt="" loading="lazy">
+            <div class="znaczki"><span class="znaczek"><svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6.500"/><path d="m15.500 15.500 5.500 5.500M8 10.500h5"/></svg></span></div>
+            <h3>Kto, gdzie, kiedy</h3>
+          </div>
+          <div class="tresc">
+            <p>Połącz wskazówki, wyklucz niemożliwe i&nbsp;znajdź jedyną odpowiedź.</p>
+            <span class="przycisk">Rozwiąż zagadkę</span>
+          </div>
+        </a>
+        <a class="karta" href="minigry/siedem-pieczeci/index.html" style="--akcent:#f0a294; --akcent-rgb:240,162,148; --tlo-karty:#1f0f10">
+          <div class="obraz">
+            <img src="strona-glowna/ilustracje-hd/karta-siedem-pieczeci-520.jpg" srcset="strona-glowna/ilustracje-hd/karta-siedem-pieczeci.jpg 2x" width="520" height="400" alt="" loading="lazy">
+            <div class="znaczki"><span class="znaczek"><svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M9 14.500 7.500 21l4.500-2.500 4.500 2.500L15 14.500M10 9l1.500 1.500L14.500 7.500"/></svg></span></div>
+            <h3>Siedem pieczęci</h3>
+          </div>
+          <div class="tresc">
+            <p>Siedem podpowiedzi ukrytych na mapach i&nbsp;w aktach. Złóż je w&nbsp;jedno hasło.</p>
+            <span class="przycisk">Złam pieczęć</span>
+          </div>
+        </a>
+        <div class="karta karta--wkrotce" style="--akcent:#cdb2ea; --akcent-rgb:205,178,234; --tlo-karty:#16111f">
+          <div class="obraz">
+            <img src="strona-glowna/ilustracje-hd/karta-sprawa-otwarta-520.jpg" srcset="strona-glowna/ilustracje-hd/karta-sprawa-otwarta.jpg 2x" width="520" height="400" alt="" loading="lazy">
+            <div class="znaczki"><span class="znaczek"><svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6a1 1 0 0 1 1-1h5l2 2.500h9a1 1 0 0 1 1 1V19H3z"/><path d="M8 12h8M8 15.500h5"/></svg></span></div>
+            <h3>Sprawa otwarta</h3>
+          </div>
+          <div class="tresc">
+            <p>Przejrzyj akta, porównaj zeznania i&nbsp;ustal, co naprawdę się stało.</p>
+            <span class="przycisk">W przygotowaniu</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dzial" id="symulacje" aria-labelledby="symulacje-tytul">
+      <h2 id="symulacje-tytul">Symulacje historyczne</h2>
+      <p>Wejdź w&nbsp;rolę i&nbsp;zobacz skutki.</p>
+      <div class="karty karty--dzial">
+        <a class="karta" href="minigry/pilna-depesza/index.html" style="--akcent:#f2c26c; --akcent-rgb:242,194,108; --tlo-karty:#1b140b">
+          <div class="obraz">
+            <img src="strona-glowna/ilustracje-hd/karta-pilna-depesza-520.jpg" srcset="strona-glowna/ilustracje-hd/karta-pilna-depesza.jpg 2x" width="520" height="400" alt="" loading="lazy">
+            <div class="znaczki"><span class="znaczek"><svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z"/><path d="m3 6 9 7 9-7"/></svg></span></div>
+            <h3>Pilna depesza</h3>
+          </div>
+          <div class="tresc">
+            <p>Na biurko trafia wiadomość. Masz kilka minut, niepełne dane i&nbsp;jeden podpis.</p>
+            <span class="przycisk">Otwórz depeszę</span>
+          </div>
+        </a>
+        <div class="karta karta--wkrotce" style="--akcent:#9dbfdb; --akcent-rgb:157,191,219; --tlo-karty:#0c1520">
+          <div class="obraz">
+            <img src="strona-glowna/ilustracje-hd/karta-gabinet-kryzysowy-520.jpg" srcset="strona-glowna/ilustracje-hd/karta-gabinet-kryzysowy.jpg 2x" width="520" height="400" alt="" loading="lazy">
+            <div class="znaczki"><span class="znaczek"><svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11a10 10 0 0 1 14 0l-2.500 2.500-3-1.500v-2h-3v2l-3 1.500z"/><path d="M7 20c0-4 2-6 5-6s5 2 5 6z"/></svg></span></div>
+            <h3>Gabinet kryzysowy</h3>
+          </div>
+          <div class="tresc">
+            <p>Doradcy się kłócą, czas ucieka, a&nbsp;ostatnie słowo należy do Ciebie.</p>
+            <span class="przycisk">W przygotowaniu</span>
+          </div>
+        </div>
+        <div class="karta karta--wkrotce" style="--akcent:#eaad86; --akcent-rgb:234,173,134; --tlo-karty:#1c120c">
+          <div class="obraz">
+            <img src="strona-glowna/ilustracje-hd/karta-stol-rokowan-520.jpg" srcset="strona-glowna/ilustracje-hd/karta-stol-rokowan.jpg 2x" width="520" height="400" alt="" loading="lazy">
+            <div class="znaczki"><span class="znaczek"><svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="13" rx="9" ry="4"/><path d="M6 16.500V21M18 16.500V21M7 5.500v2M12 4v3M17 5.500v2"/></svg></span></div>
+            <h3>Stół rokowań</h3>
+          </div>
+          <div class="tresc">
+            <p>Wynegocjuj traktat. Każde ustępstwo ma cenę, a&nbsp;każda strona ma sekret.</p>
+            <span class="przycisk">W przygotowaniu</span>
+          </div>
+        </div>
+        <div class="karta karta--wkrotce" style="--akcent:#dcc37c; --akcent-rgb:220,195,124; --tlo-karty:#18130a">
+          <div class="obraz">
+            <img src="strona-glowna/ilustracje-hd/karta-wysoki-sadzie-520.jpg" srcset="strona-glowna/ilustracje-hd/karta-wysoki-sadzie.jpg 2x" width="520" height="400" alt="" loading="lazy">
+            <div class="znaczki"><span class="znaczek"><svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M7 21h10M5 6h14M5 6l-3 7h6zM19 6l-3 7h6z"/></svg></span></div>
+            <h3>Wysoki Sądzie</h3>
+          </div>
+          <div class="tresc">
+            <p>Zbadaj dowody, przesłuchaj świadków i&nbsp;wydaj wyrok w&nbsp;głośnym procesie.</p>
+            <span class="przycisk">W przygotowaniu</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dzial" id="pracownie" aria-labelledby="pracownie-tytul">
+      <h2 id="pracownie-tytul">Pracownie</h2>
+      <p>Rozbierz historię na części.</p>
+      <div class="karty karty--dzial">
+        <div class="karta karta--wkrotce" style="--akcent:#b6d4b0; --akcent-rgb:182,212,176; --tlo-karty:#0f1812">
+          <div class="obraz">
+            <img src="strona-glowna/ilustracje-hd/karta-mit-pod-lupa-520.jpg" srcset="strona-glowna/ilustracje-hd/karta-mit-pod-lupa.jpg 2x" width="520" height="400" alt="" loading="lazy">
+            <div class="znaczki"><span class="znaczek"><svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M8.500 15A6 6 0 1 1 15.500 15c-.7.700-1 1.500-1 3h-5c0-1.500-.3-2.300-1-3z"/></svg></span></div>
+            <h3>Mit pod lupą</h3>
+          </div>
+          <div class="tresc">
+            <p>Skąd wziął się mit, kto na nim zyskał i&nbsp;co mówią źródła.</p>
+            <span class="przycisk">W przygotowaniu</span>
+          </div>
+        </div>
+        <div class="karta karta--wkrotce" style="--akcent:#ec9a9a; --akcent-rgb:236,154,154; --tlo-karty:#1d0f11">
+          <div class="obraz">
+            <img src="strona-glowna/ilustracje-hd/karta-anatomia-propagandy-520.jpg" srcset="strona-glowna/ilustracje-hd/karta-anatomia-propagandy.jpg 2x" width="520" height="400" alt="" loading="lazy">
+            <div class="znaczki"><span class="znaczek"><svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h3l8 5V5l-8 5z"/><path d="M18 9a4 4 0 0 1 0 6M8 14l1.500 6"/></svg></span></div>
+            <h3>Anatomia propagandy</h3>
+          </div>
+          <div class="tresc">
+            <p>Rozłóż plakat i&nbsp;hasło na części. Zobacz, jak miały działać na ludzi.</p>
+            <span class="przycisk">W przygotowaniu</span>
+          </div>
+        </div>
+        <div class="karta karta--wkrotce" style="--akcent:#ced18f; --akcent-rgb:206,209,143; --tlo-karty:#15160c">
+          <div class="obraz">
+            <img src="strona-glowna/ilustracje-hd/karta-zaplecze-frontu-520.jpg" srcset="strona-glowna/ilustracje-hd/karta-zaplecze-frontu.jpg 2x" width="520" height="400" alt="" loading="lazy">
+            <div class="znaczki"><span class="znaczek"><svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h12v10H2zM14 9h4l4 4v3h-8z"/><circle cx="7" cy="18" r="2"/><circle cx="17.500" cy="18" r="2"/></svg></span></div>
+            <h3>Zaplecze frontu</h3>
+          </div>
+          <div class="tresc">
+            <p>Policz wagony, paliwo i&nbsp;chleb. Zobacz, dlaczego stawały ofensywy.</p>
+            <span class="przycisk">W przygotowaniu</span>
+          </div>
+        </div>
+        <div class="karta karta--wkrotce" style="--akcent:#cdd4de; --akcent-rgb:205,212,222; --tlo-karty:#11151b">
+          <div class="obraz">
+            <img src="strona-glowna/ilustracje-hd/karta-zbrojownia-3d-520.jpg" srcset="strona-glowna/ilustracje-hd/karta-zbrojownia-3d.jpg 2x" width="520" height="400" alt="" loading="lazy">
+            <div class="znaczki"><span class="znaczek"><svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.500 8.500 4.700v9.600L12 21.500l-8.500-4.700V7.200z"/><path d="M3.500 7.200 12 12l8.500-4.800M12 12v9.500"/></svg></span></div>
+            <h3>Zbrojownia 3D</h3>
+          </div>
+          <div class="tresc">
+            <p>Obejrzyj z&nbsp;każdej strony sprzęt, który zmienił przebieg wojen.</p>
+            <span class="przycisk">W przygotowaniu</span>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="stopka srodek">

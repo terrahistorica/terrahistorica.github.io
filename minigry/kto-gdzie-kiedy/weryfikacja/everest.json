@@ -1,0 +1,172 @@
+{
+ "id": "everest",
+ "fakty": [
+  {
+   "f": "Edmund Hillary i Tenzing Norgay stanęli na szczycie Everestu 29 maja 1953 o 11.30.",
+   "stan": "potwierdzone",
+   "zr": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "f": "Z okolic Katmandu ruszyło około 350 tragarzy, podzielonych na dwie grupy. Wyszły 10 i 11 marca, a marsz do Thyangboche trwał 17 dni.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "f": "Do bazy trafiło około 13 ton sprzętu i zapasów. W Wielkiej Brytanii zapakowano 7,5 tony w 473 paczkach (inna karta RGS podaje 443, a uczestnik wyprawy „około 480”).",
+   "stan": "sporne",
+   "zr": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "f": "Baza stanęła pod lodospadem Khumbu 12 kwietnia, na wysokości około 17 900 stóp (5456 m).",
+   "stan": "niepotwierdzone",
+   "zr": [
+    2
+   ]
+  },
+  {
+   "f": "Obozy na trasie: II w połowie lodospadu, III na jego szczycie (20 200 stóp), IV w Kotle Zachodnim jako wysunięta baza (21 200 stóp, około 6460 m), V u stóp ściany Lhotse, VI i VII na tej ścianie (około 23 000 i 24 000 stóp), potem Przełęcz Południowa.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    2
+   ]
+  },
+  {
+   "f": "Ostatni obóz (IX) stał na około 27 900 stóp (8504 m). Hillary i Tenzing spędzili tam noc 28 maja i wyszli o 6.30.",
+   "stan": "potwierdzone",
+   "zr": [
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "f": "Do wysuniętej bazy trzeba było wnieść około 4 ton zapasów. Szerpowie nosili je w stałych zespołach, z obozu do obozu.",
+   "stan": "niepotwierdzone",
+   "zr": [
+    0
+   ]
+  },
+  {
+   "f": "Na Przełęcz Południową wniesiono żywność, sprzęt i tlen. Tragarze przynieśli też z Katmandu 70 ładunków butli z tlenem.",
+   "stan": "niepotwierdzone",
+   "zr": [
+    0
+   ]
+  },
+  {
+   "f": "James Morris, dziennikarz „The Times”, wysłał gońcem do radiostacji w Namche szyfr: „Snow conditions bad stop advanced base abandoned may twentynine stop awaiting improvement stop all well”. „Złe warunki śniegowe” znaczyło „Everest zdobyty”, „wysunięta baza opuszczona” – Hillary, a „czekamy na poprawę” – Tenzing.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1
+   ]
+  },
+  {
+   "f": "Wiadomość dotarła do Londynu w przeddzień koronacji Elżbiety II, a „The Times” wydrukował ją rano 2 czerwca 1953.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1,
+    5
+   ]
+  }
+ ],
+ "realia": [
+  {
+   "co": "29 maja 1953, Hillary i Tenzing",
+   "ok": true,
+   "uwaga": "Potwierdzone, godzina 11.30."
+  },
+  {
+   "co": "około 350 tragarzy",
+   "ok": true,
+   "uwaga": "Potwierdzone. Tragarze z doliny Katmandu doszli tylko do Thyangboche i tam ich opłacono. Wyżej nosili Szerpowie."
+  },
+  {
+   "co": "obóz bazowy, obóz IV w Kotle Zachodnim, Przełęcz Południowa",
+   "ok": true,
+   "uwaga": "Potwierdzone. Obóz IV był wysuniętą bazą."
+  },
+  {
+   "co": "ładunek: tlen",
+   "ok": true,
+   "uwaga": "Potwierdzone."
+  },
+  {
+   "co": "ładunek: liny",
+   "ok": true,
+   "uwaga": "Potwierdzone (400 stóp linki, haki i młotki do obozu V)."
+  },
+  {
+   "co": "ładunek: żywność, namioty",
+   "ok": true,
+   "uwaga": "Potwierdzone."
+  },
+  {
+   "co": "ładunek: nafta",
+   "ok": true,
+   "uwaga": "Źródło mówi o kuchenkach primus i „paliwie”. Najbezpieczniej pisać „paliwo do kuchenek”."
+  },
+  {
+   "co": "ładunek: drabina",
+   "ok": true,
+   "uwaga": "Dodatkowa propozycja: składana drabina do przejścia szczeliny i drabinka linowa są potwierdzone."
+  },
+  {
+   "co": "zaszyfrowana wiadomość Morrisa",
+   "ok": true,
+   "uwaga": "Potwierdzona przez samego autora."
+  },
+  {
+   "co": "wiadomość 2 czerwca",
+   "ok": true,
+   "uwaga": "W gazecie 2 czerwca. Królowa dowiedziała się wieczorem 1 czerwca."
+  }
+ ],
+ "notka": "Wyprawa z 1953 roku miała około 350 tragarzy, którzy nieśli sprzęt przez 17 dni. Wyżej ładunki wnosili Szerpowie, z obozu do obozu. Obóz IV w Kotle Zachodnim był wysuniętą bazą. Hillary i Tenzing stanęli na szczycie 29 maja o 11.30. Dziennikarz James Morris wysłał szyfr: „Złe warunki śniegowe” znaczyło „Everest zdobyty”. „The Times” podał tę wiadomość 2 czerwca, w dniu koronacji Elżbiety II.",
+ "zrodla": [
+  {
+   "t": "Everest – 1953 (relacje uczestników, w tym Wylie, Hillary i James Morris)",
+   "w": "Himalayan Journal, The Himalayan Club",
+   "u": "https://himalayanclub.org/hj/18/1/everest-1953-1"
+  },
+  {
+   "t": "Mount Everest and its ascent – opisy zdjęć",
+   "w": "Royal Geographical Society",
+   "u": "https://www.rgs.org/media/wdxg4c43/findoutmoreabouttheimages.doc"
+  },
+  {
+   "t": "Factsheet: Reaching the top",
+   "w": "Royal Geographical Society",
+   "u": "https://www.rgs.org/media/e5jf3ej2/factsheetreachingthetop.doc"
+  },
+  {
+   "t": "Sir Edmund Hillary and Tenzing Norgay, 1953",
+   "w": "National Geographic",
+   "u": "https://www.nationalgeographic.com/adventure/article/sir-edmund-hillary-tenzing-norgay-1953"
+  },
+  {
+   "t": "List Edmunda Hillary’ego z 1953 roku",
+   "w": "Alpine Journal 1993, Alpine Club",
+   "u": "https://www.alpinejournal.org.uk/Contents/Contents_1993_files/AJ%201993%2022-24%20Hillary%20Letter.pdf"
+  },
+  {
+   "t": "First to Summit",
+   "w": "NOVA Online, PBS",
+   "u": "https://www.pbs.org/wgbh/nova/everest/history/firstsummit.html"
+  }
+ ]
+}

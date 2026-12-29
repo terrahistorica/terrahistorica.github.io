@@ -1,0 +1,147 @@
+{
+ "id": "orient",
+ "fakty": [
+  {
+   "f": "Simplon-Orient-Express ruszył w kwietniu 1919 r. (jedno źródło podaje dokładnie 11 kwietnia); pozostałe źródła potwierdzają rok 1919.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "f": "Pociąg jechał przez Szwajcarię i Włochy tunelem Simplon, dzięki czemu omijał Niemcy.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "f": "Tunel Simplon, łączący Szwajcarię z Włochami, otwarto w 1906 r.",
+   "stan": "potwierdzone",
+   "zr": [
+    2,
+    3
+   ]
+  },
+  {
+   "f": "Kolejność stacji: Paryż (Gare de Lyon) – Lozanna – Mediolan – Wenecja – Triest – Zagrzeb – Belgrad – Sofia – Stambuł.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "f": "Między Mediolanem a Wenecją pociąg stawał też w Weronie, a między Triestem a Zagrzebiem w Lublanie.",
+   "stan": "niepotwierdzone",
+   "zr": [
+    1
+   ]
+  },
+  {
+   "f": "Bezpośrednio do Stambułu pociąg jeździł od 1920 r.",
+   "stan": "niepotwierdzone",
+   "zr": [
+    0
+   ]
+  },
+  {
+   "f": "W latach 20. i 30. pociąg kursował codziennie.",
+   "stan": "niepotwierdzone",
+   "zr": [
+    0
+   ]
+  },
+  {
+   "f": "W latach 30. podróż Paryż–Stambuł trwała trzy noce. Rozkład z lata 1939 (skan u tego samego autora): odjazd z Paryża wieczorem, następnego dnia około południa Mediolan i po południu Wenecja, trzeciego dnia rano Belgrad, czwartego dnia rano Stambuł. Czasu przejazdu dla lat 20. nie udało się potwierdzić.",
+   "stan": "niepotwierdzone",
+   "zr": [
+    0
+   ]
+  },
+  {
+   "f": "Zimą 1929 r. pociąg utknął w śniegu przed Stambułem; ta przygoda natchnęła Agathę Christie do „Morderstwa w Orient Expressie” (1934).",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    2,
+    4
+   ]
+  },
+  {
+   "f": "Jak długo stał w śniegu: 5 dni (Seat61) albo 10 dni (Belmond).",
+   "stan": "sporne",
+   "zr": [
+    0,
+    4
+   ]
+  },
+  {
+   "f": "Od 1922 r. drewniane wagony sypialne zastępowano stalowymi, malowanymi na granatowo ze złotymi napisami.",
+   "stan": "niepotwierdzone",
+   "zr": [
+    0
+   ]
+  }
+ ],
+ "realia": [
+  {
+   "co": "Paryż, Lozanna, Mediolan, Wenecja, Triest, Zagrzeb, Belgrad, Sofia, Stambuł",
+   "ok": true,
+   "uwaga": "Kolejność poprawna. Po polsku lepiej „Zagrzeb” niż „Zagreb”."
+  },
+  {
+   "co": "nazwa „Stambuł” w latach 20.",
+   "ok": true,
+   "uwaga": "Po polsku można pisać „Stambuł”; na ówczesnych rozkładach był Konstantynopol. Według National Geographic nazwa Istanbul weszła w 1930 r."
+  },
+  {
+   "co": "od kiedy jeździł",
+   "ok": true,
+   "uwaga": "Od kwietnia 1919 r. Dla bezpieczeństwa zagadkę ustawić w połowie lat 20."
+  },
+  {
+   "co": "czas podróży",
+   "ok": true,
+   "uwaga": "Bezpiecznie: „trzy noce w pociągu”, ale źródło mówi to o latach 30. W notce nie podawać liczby godzin."
+  },
+  {
+   "co": "dworzec w Paryżu",
+   "ok": true,
+   "uwaga": "Gare de Lyon (nie Gare de l’Est – stamtąd odjeżdżał zwykły Orient Express)."
+  }
+ ],
+ "notka": "Simplon-Orient-Express zaczął jeździć w 1919 roku. Z Paryża jechał przez Szwajcarię i tunel Simplon do Włoch, a potem przez Bałkany aż do Stambułu. Dzięki tej trasie omijał Niemcy. Mijał po kolei Lozannę, Mediolan, Wenecję, Triest, Zagrzeb, Belgrad i Sofię. Zimą 1929 roku utknął w śniegu przed Stambułem. Ta przygoda podsunęła Agacie Christie pomysł na „Morderstwo w Orient Expressie”.",
+ "zrodla": [
+  {
+   "t": "A history of the Orient Express",
+   "w": "Mark Smith, The Man in Seat 61 (serwis o historii i rozkładach kolei)",
+   "u": "https://www.seat61.com/history-of-the-orient-express.htm"
+  },
+  {
+   "t": "The Orient Express (artykuł przedwojenny)",
+   "w": "Railway Wonders of the World",
+   "u": "https://railwaywondersoftheworld.com/orient-express.html"
+  },
+  {
+   "t": "More than just a ‘mystery’ train, the Orient Express whisked the elite across Europe",
+   "w": "National Geographic History",
+   "u": "https://www.nationalgeographic.com/history/history-magazine/article/more-than-just-a-mystery-train-the-orient-express-whisked-the-elite-across-europe-in-luxury-and-style"
+  },
+  {
+   "t": "The History of the Orient Express",
+   "w": "Luxury Trains",
+   "u": "https://www.luxury-trains.co.uk/venice-simplon-orient-express/orient-express-history.htm"
+  },
+  {
+   "t": "Venice Simplon-Orient-Express: Our History",
+   "w": "Belmond (właściciel zabytkowych wagonów)",
+   "u": "https://www.belmond.com/stories/history-of-the-venice-simplon-orient-express"
+  }
+ ]
+}

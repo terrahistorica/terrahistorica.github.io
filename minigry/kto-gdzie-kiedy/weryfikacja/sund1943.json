@@ -1,0 +1,27 @@
+{
+ "id": "sund1943",
+ "fakty": [
+  {"f":"W październiku 1943 do neutralnej Szwecji przedostało się ponad 7000 Żydów z Danii oraz około 700 ich nieżydowskich krewnych.","stan":"potwierdzone","zr":[0,1,2]},
+  {"f":"Przeprawiano ich głównie kutrami rybackimi; używano też małych łodzi wiosłowych.","stan":"potwierdzone","zr":[1,2]},
+  {"f":"Uciekinierzy czekali w kryjówkach nad brzegiem (domy, strychy, lasy), a przeprawy często odbywały się nocą.","stan":"potwierdzone","zr":[1,3]},
+  {"f":"Ważnymi miejscami odpływu były Gilleleje i Snekkersten na północ od Kopenhagi.","stan":"potwierdzone","zr":[1,2,3]},
+  {"f":"Wybrzeża i miasta patrolowali Niemcy (Gestapo); niemiecka marynarka bywała mało czujna.","stan":"potwierdzone","zr":[3,4]},
+  {"f":"W nocy z 6 na 7 października Gestapo znalazło na strychu kościoła w Gilleleje grupę ukrywających się Żydów (podawane liczby: około 60 lub 80).","stan":"sporne","zr":[1]},
+  {"f":"Około 500 Żydów z Danii Niemcy wywieźli do getta Theresienstadt.","stan":"potwierdzone","zr":[0,2]},
+  {"f":"Najwęższe miejsce Sundu jest przy Helsingør; szerokość około 4 km nie została potwierdzona w przyjętych źródłach.","stan":"niepotwierdzone","zr":[3]}
+ ],
+ "realia": [
+  {"co":"Kutry rybackie i łodzie wiosłowe","ok":true,"uwaga":"Kutry były podstawą, łodzie wiosłowe zdarzały się."},
+  {"co":"Gilleleje, Snekkersten","ok":true,"uwaga":"Dobre miejsca akcji."},
+  {"co":"Niemieckie patrole","ok":true,"uwaga":"Były na brzegu i w Sundzie, ale nie zawsze skuteczne."},
+  {"co":"Odległość przez Sund","ok":true,"uwaga":"Zależy od miejsca; nie podawać jednej liczby dla wszystkich przepraw."}
+ ],
+ "notka": "W październiku 1943 roku Niemcy chcieli wywieźć Żydów z okupowanej Danii. Wielu Duńczyków pomogło im się ukryć nad morzem. Rybacy przewozili ich przez Sund do neutralnej Szwecji, często nocą. Ocalało w ten sposób ponad 7000 Żydów i kilkuset ich bliskich. Część ludzi Niemcy jednak schwytali.",
+ "zrodla": [
+  {"t":"Rescue of Danish Jews, fall 1943 (mapa)","w":"United States Holocaust Memorial Museum","u":"https://encyclopedia.ushmm.org/content/en/map/rescue-of-danish-jews-fall-1943"},
+  {"t":"The flight across Øresund","w":"VisitNordsjælland","u":"https://www.visitnorthzealand.com/north-zealand/cities/gilleleje/the-flight-across-oresund-the-rescue-of-the-danish-jews-october-1943"},
+  {"t":"Danish Jews recall desperate escape from Nazis, 75 years on","w":"The Times of Israel","u":"https://www.timesofisrael.com/danish-jews-recall-desperate-escape-from-nazis-75-years-on/"},
+  {"t":"Die Fischer vom Öresund","w":"taz","u":"https://taz.de/!3200980"},
+  {"t":"Anniversary honour for the tiny boat that saved Danish Jews","w":"Jewish News","u":"https://www.jewishnews.co.uk/anniversary-honour-for-the-tiny-boat-that-saved-danish-jews/"}
+ ]
+}

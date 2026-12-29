@@ -1,0 +1,29 @@
+{"id":"walizka1943",
+"fakty":[
+{"f":"Przed wylotem agenta przeszukiwano mu ubranie i rzeczy, żeby nie zostało nic brytyjskiego, np. bilety autobusowe, monety czy zapałki.","stan":"potwierdzone","zr":[0,2]},
+{"f":"Ubrania musiały wyglądać na kontynentalne: krój i materiały nie mogły zdradzać brytyjskiego pochodzenia, a niewłaściwe metki usuwano.","stan":"potwierdzone","zr":[0,1,4]},
+{"f":"Agent dostawał fałszywe (lub bardzo dobrze podrobione) dokumenty i uczył się na pamięć historii-przykrywki.","stan":"potwierdzone","zr":[0,1]},
+{"f":"Vera Atkins z sekcji francuskiej robiła ostatnią kontrolę kieszeni i papierów i odprowadzała agentów na lotnisko.","stan":"potwierdzone","zr":[2,3]},
+{"f":"Radiostacje dla agentów mieściły się w walizce; typ B2 zaprojektowano w 1942 roku.","stan":"potwierdzone","zr":[5,6]},
+{"f":"Agentów szkolono w specjalnych ośrodkach SOE o numerach STS; były też osobne stacje robiące sprzęt.","stan":"potwierdzone","zr":[0,1]}
+],
+"realia":[
+{"co":"usuwanie angielskich metek i monogramów","ok":true,"uwaga":"Metki i znaki pralni potwierdzone w podręczniku SOE; o monogramach nie znaleziono wzmianki (niepotwierdzone)."},
+{"co":"ubrania szyte po francusku","ok":true,"uwaga":"Kopiowano kontynentalny krój; wykorzystywano też prawdziwe ubrania od uchodźców."},
+{"co":"przeglądanie kieszeni (bilety londyńskie, angielskie papierosy, zapałki)","ok":true,"uwaga":"Bilety autobusowe, monety, zapałki i okruchy tytoniu są w podręczniku. Atkins miała też dawać francuskie paczki papierosów."},
+{"co":"fałszywe papiery","ok":true,"uwaga":"Zgadza się."},
+{"co":"radiostacja w walizce","ok":true,"uwaga":"Zgadza się; w 1943 używano m.in. B2."},
+{"co":"historia-przykrywka","ok":true,"uwaga":"Zgadza się."},
+{"co":"ośrodki","ok":true,"uwaga":"Numerowane szkoły STS (ocena, szkolenie bojowe, spadochronowe, radiowe). Konkretnych miejsc z nazwy (np. Beaulieu) nie sprawdzono."},
+{"co":"oficer odprowadzająca Vera Atkins","ok":true,"uwaga":"Zgadza się. Pracowała w sekcji francuskiej (F); nie przypisywać jej w 1943 stopnia bez sprawdzenia."}
+],
+"notka":"Brytyjska tajna organizacja SOE wysyłała agentów do okupowanej Francji. Przed lotem sprawdzano ich kieszenie i ubrania, bo jeden angielski bilet albo metka mogły ich zdradzić. Agent dostawał fałszywe dokumenty i musiał znać na pamięć swoją wymyśloną historię. Ostatnią kontrolę często robiła Vera Atkins, która odprowadzała ludzi na lotnisko. Radiostacje chowano w walizkach.",
+"zrodla":[
+{"t":"SOE training manual (How to be a spy) – skan z archive.org","w":"SOE / The National Archives (wydanie Rigden)","u":"https://ia800706.us.archive.org/34/items/the-wwii-soe-training-manual-rigden/the-wwii-soe-training-manual-rigden_text.pdf"},
+{"t":"Major Herbert R. Brucker, Part III: SOE Training & Team HERMIT","w":"US Army Special Operations History (arsof-history.org)","u":"https://arsof-history.org/articles/v3n1_brucker_pt3_page_1.html"},
+{"t":"Vera Atkins","w":"Lucretia Grindle (Substack)","u":"https://lucretiagrindlelutyens.substack.com/p/vera-atkins"},
+{"t":"Vera Atkins","w":"Spartacus Educational","u":"https://spartacus-educational.com/SOEatkins.htm"},
+{"t":"Glorious Amateurs: The watch worn by the OSS and SOE","w":"Watches of Espionage","u":"https://www.watchesofespionage.com/blogs/woe-dispatch/glorious-amateurs-the-watch-worn-by-the-oss-and-soe"},
+{"t":"Type 3 Mk. II (B2) spy set","w":"Crypto Museum","u":"https://www.cryptomuseum.com/spy/b2/"},
+{"t":"A life on the line: SOE radio operators","w":"Dorinda Balchin","u":"https://dorindabalchin.com/2017/08/07/a-life-on-the-line-soe-radio-operators-in-the-second-world-war/"}
+]}

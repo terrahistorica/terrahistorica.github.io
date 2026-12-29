@@ -1,0 +1,185 @@
+{
+ "id": "gdynia",
+ "fakty": [
+  {
+   "f": "Ustawę o budowie portu w Gdyni Sejm uchwalił 23 września 1922 r. Port zaprojektował inżynier Tadeusz Wenda.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    4
+   ]
+  },
+  {
+   "f": "29 kwietnia 1923 r. otwarto Tymczasowy Port Wojenny i Schronisko dla Rybaków, z udziałem prezydenta Stanisława Wojciechowskiego i premiera Władysława Sikorskiego. (Forsal potwierdza kwiecień 1923).",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    4
+   ]
+  },
+  {
+   "f": "W sierpniu 1923 r. (według Muzeum Emigracji 13 sierpnia) przypłynął pierwszy statek pełnomorski, francuski „Kentucky”.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1
+   ]
+  },
+  {
+   "f": "Dlaczego „Kentucky” tu trafił: z powodu strajku dokerów w Gdańsku. Zabrał ok. 1500 emigrantów do Stanów Zjednoczonych. Każde z tych zdań ma jedno źródło; nie był to statek z ładunkiem.",
+   "stan": "niepotwierdzone",
+   "zr": [
+    0,
+    1
+   ]
+  },
+  {
+   "f": "Pierwszy statek towarowy zawinął do Gdyni latem 1924 r., a pierwszym wysłanym ładunkiem było drewno.",
+   "stan": "niepotwierdzone",
+   "zr": [
+    2
+   ]
+  },
+  {
+   "f": "Obroty portu: ok. 10 tys. ton w 1924 r., 2,8 mln ton w 1929 r.",
+   "stan": "potwierdzone",
+   "zr": [
+    2,
+    4
+   ]
+  },
+  {
+   "f": "Obroty rok po roku według Urzędu Morskiego: 1924 – 10 167 t; 1925 – 55 571 t; 1926 – 404 561 t; 1927 – 898 094 t; 1928 – 1 957 769 t; 1929 – 2 822 502 t; 1930 – 3 625 748 t.",
+   "stan": "niepotwierdzone",
+   "zr": [
+    2
+   ]
+  },
+  {
+   "f": "Węgiel był głównym ładunkiem: węgiel i koks to ok. 85% wywozu. W 1930 r. wywieziono ok. 2,8 mln ton węgla (liczba Urzędu Morskiego).",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    2,
+    4
+   ]
+  },
+  {
+   "f": "Rozwojowi portu pomogła wojna celna z Niemcami: polski węgiel zaczęto wysyłać do Skandynawii. (Jedno źródło dodaje strajk górników w Wielkiej Brytanii).",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    4
+   ]
+  },
+  {
+   "f": "Łuszczarnię ryżu zbudowano przy Nabrzeżu Indyjskim w latach 1927–1928. W 1928 r. przywieziono już 57 tys. ton surowego ryżu.",
+   "stan": "potwierdzone",
+   "zr": [
+    2,
+    5
+   ]
+  },
+  {
+   "f": "Odcinek magistrali węglowej Bydgoszcz–Gdynia oddano 9 listopada 1930 r., a cała linia ruszyła 1 marca 1933 r.",
+   "stan": "niepotwierdzone",
+   "zr": [
+    3
+   ]
+  },
+  {
+   "f": "Śledzie: jeszcze w 1931 r. przywóz do Gdyni (1503 t) nazywano próbnym; większość szła przez Gdańsk.",
+   "stan": "niepotwierdzone",
+   "zr": [
+    2
+   ]
+  },
+  {
+   "f": "Bawełna: w 1931 r. 6063 t; Urząd Morski pisał, że to dla portu nowy towar.",
+   "stan": "niepotwierdzone",
+   "zr": [
+    2
+   ]
+  }
+ ],
+ "realia": [
+  {
+   "co": "Tymczasowy Port Wojenny i Schronisko dla Rybaków 1923",
+   "ok": true,
+   "uwaga": "Tak, 29 kwietnia 1923."
+  },
+  {
+   "co": "statek „Kentucky”, sierpień 1923",
+   "ok": true,
+   "uwaga": "Tak, ale to parowiec, który zabrał emigrantów, a nie towar."
+  },
+  {
+   "co": "wywóz węgla",
+   "ok": true,
+   "uwaga": "Tak, na dużą skalę od 1926 r."
+  },
+  {
+   "co": "magistrala węglowa",
+   "ok": true,
+   "uwaga": "Dopiero od listopada 1930 (odcinek Bydgoszcz–Gdynia), całość 1933. Przed 1930 r. węgiel jechał innymi liniami."
+  },
+  {
+   "co": "drewno",
+   "ok": true,
+   "uwaga": "Tak, ale ilości małe; stały wywóz dopiero od 1931 r."
+  },
+  {
+   "co": "ryż",
+   "ok": true,
+   "uwaga": "Tak, od 1928 r."
+  },
+  {
+   "co": "śledzie",
+   "ok": false,
+   "uwaga": "W latach 1923–1930 w Gdyni tylko próbne ilości, śledzie szły przez Gdańsk. Lepiej: cukier (wywóz od 1929 r.) albo złom żelazny (przywóz)."
+  },
+  {
+   "co": "bawełna",
+   "ok": false,
+   "uwaga": "Na większą skalę dopiero od 1931 r. Lepiej: tomasyna, czyli nawóz sztuczny (przywóz 101 855 t w 1928 r.), albo bekony (wywóz od połowy 1930 r.)."
+  },
+  {
+   "co": "rok zagadki",
+   "ok": true,
+   "uwaga": "Najlepszy 1929 lub 1930: pewne ładunki to węgiel, ryż, cukier, złom, tomasyna, drewno (mało)."
+  }
+ ],
+ "notka": "Port w Gdyni naprawdę wyrósł w kilka lat. W kwietniu 1923 roku otwarto tu Tymczasowy Port Wojenny i Schronisko dla Rybaków. W sierpniu przypłynął pierwszy duży statek, francuski „Kentucky”. W 1924 roku port przeładował około 10 tysięcy ton towarów, a w 1929 roku już 2,8 miliona ton. Najwięcej było węgla, który płynął głównie do Skandynawii. Przywożono też surowy ryż, bo przy nabrzeżu zbudowano łuszczarnię ryżu.",
+ "zrodla": [
+  {
+   "t": "100 lat temu Sejm podjął decyzję o budowie portu w Gdyni",
+   "w": "dzieje.pl (Muzeum Historii Polski / PAP)",
+   "u": "https://dzieje.pl/node/142184"
+  },
+  {
+   "t": "„Kentucky” in Gdynia",
+   "w": "Muzeum Emigracji w Gdyni",
+   "u": "https://polska1.pl/?p=2241"
+  },
+  {
+   "t": "Obroty towarowe portu gdyńskiego w 1931 r.",
+   "w": "Urząd Morski w Gdyni (skan: Rocznik Gdyński)",
+   "u": "https://rocznikgdynski.pl/baza/portgdynia/Port_Gdynia_5.pdf"
+  },
+  {
+   "t": "Magistrala węglowa w regionie szadkowskim",
+   "w": "India Pecyna, „Biuletyn Szadkowski”, Uniwersytet Łódzki",
+   "u": "https://czasopisma.uni.lodz.pl/biuletynszadkowski/article/download/1064/743/6105"
+  },
+  {
+   "t": "Miasto, które wybudowano bez względu na koszty. Oto fascynująca historia Gdyni",
+   "w": "Forsal.pl",
+   "u": "https://forsal.pl/artykuly/921990,historia-powstania-gdyni-budowa-portu-w-gdyni-koszty-inwestycji.html"
+  },
+  {
+   "t": "Modernist Industrial Architecture and its Protection – the Port of Gdynia",
+   "w": "A. Orchowska-Smolińska, A. Jaśkiewicz-Sojak, publikacja Urzędu Miasta Gdyni",
+   "u": "https://www.gdynia.pl/g2/2012_10/59204_fileot.pdf"
+  }
+ ]
+}

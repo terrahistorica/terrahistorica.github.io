@@ -1,0 +1,30 @@
+{
+  "id": "ellis1907",
+  "fakty": [
+    { "f": "1907 r. był rekordowy na Ellis Island: ponad milion przybyłych (źródła podają od „ponad miliona” do ponad 1,2 miliona).", "stan": "potwierdzone", "zr": [0, 3, 4] },
+    { "f": "17 kwietnia 1907 r. przez Ellis Island przeszło 11 747 osób (tylko jedno otwarte źródło).", "stan": "niepotwierdzone", "zr": [3] },
+    { "f": "Lekarze znaczyli kredą na ubraniu literę przy podejrzeniu choroby (np. H – serce, E – oczy, B – plecy) i kierowali na dokładniejsze badanie.", "stan": "potwierdzone", "zr": [2, 3] },
+    { "f": "Inspektorzy pytali m.in. o nazwisko, pochodzenie, zawód, cel podróży i ile ktoś ma pieniędzy; pomagali tłumacze.", "stan": "potwierdzone", "zr": [1, 5] },
+    { "f": "Przy zdrowiu i dobrych papierach kontrola trwała kilka godzin: podawane są ok. 2 godziny albo 3–5 godzin.", "stan": "sporne", "zr": [0, 3] },
+    { "f": "Nie wpuszczano niewielkiego odsetka przybyłych: około 1–2%.", "stan": "potwierdzone", "zr": [0, 1, 3] },
+    { "f": "Po zejściu z promu imigranci przechodzili przez bagażownię, gdzie mogli zostawić bagaż; część wolała nosić go przy sobie.", "stan": "potwierdzone", "zr": [6] }
+  ],
+  "realia": [
+    { "co": "1907 jako rekordowy rok", "ok": true, "uwaga": "Pasuje; lepiej pisać „ponad milion”, bez dokładnej liczby." },
+    { "co": "Znaki kredą na ubraniach", "ok": true, "uwaga": "Pasuje; litery stawiali lekarze, nie urzędnicy od pytań." },
+    { "co": "Pytania inspektorów (nazwisko, zawód, pieniądze, dokąd)", "ok": true, "uwaga": "Pasuje. Liczby „29 pytań” nie potwierdziłem na otwartej stronie." },
+    { "co": "Czas kontroli", "ok": true, "uwaga": "Pisać „kilka godzin”." },
+    { "co": "Bagaże w bagażowni na parterze", "ok": true, "uwaga": "Pasuje." },
+    { "co": "Odsetek zawracanych", "ok": true, "uwaga": "Około 1–2%, czyli mniej więcej jedna-dwie osoby na sto." }
+  ],
+  "notka": "W 1907 roku przez Ellis Island przeszło ponad milion ludzi, najwięcej w historii stacji. Lekarze oglądali przybyłych i kredą znaczyli na ubraniach tych, których chcieli zbadać dokładniej. Inspektorzy pytali o nazwisko, zawód, cel podróży i pieniądze. Zdrowa osoba z dobrymi papierami mogła wyjść po kilku godzinach. Nie wpuszczano tylko około jednej lub dwóch osób na sto.",
+  "zrodla": [
+    { "t": "Overview + History", "w": "The Statue of Liberty – Ellis Island Foundation", "u": "https://www.ellisisland.org/ellis-island/overview-history/" },
+    { "t": "Historic Legal Inspection, 2nd Floor", "w": "U.S. National Park Service", "u": "https://www.nps.gov/places/000/historic-legal-inspection-2nd-floor.htm" },
+    { "t": "People: Doctors", "w": "U.S. National Park Service", "u": "https://www.nps.gov/elis/learn/historyculture/people_doctor.htm" },
+    { "t": "Ellis Island's busiest day", "w": "TIME", "u": "https://time.com/4740248/ellis-island-busiest-day/" },
+    { "t": "Ellis Island Chronology", "w": "U.S. National Park Service", "u": "https://www.nps.gov/elis/learn/historyculture/ellis-island-chronology.htm" },
+    { "t": "Registry Room / Great Hall, 2nd Floor", "w": "U.S. National Park Service", "u": "https://www.nps.gov/places/000/registry-room-great-hall-2nd-floor.htm" },
+    { "t": "Ground Floor", "w": "U.S. National Park Service", "u": "https://www.nps.gov/elis/planyourvisit/ground-floor.htm" }
+  ]
+}

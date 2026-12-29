@@ -1,0 +1,188 @@
+{
+ "id": "panama",
+ "fakty": [
+  {
+   "f": "Kanał Panamski otwarto oficjalnie 15 sierpnia 1914 roku. Pierwszy oficjalny rejs odbył parowiec „Ancon”.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "f": "„Ancon” ruszył około 7 rano. Pilot John Constantine liczył na 11 godzin, a za zwykły czas uważano wtedy 12 godzin.",
+   "stan": "sporne",
+   "zr": [
+    2,
+    3
+   ]
+  },
+  {
+   "f": "Uroczystość była skromna z powodu wybuchu wojny w Europie.",
+   "stan": "niepotwierdzone",
+   "zr": [
+    1
+   ]
+  },
+  {
+   "f": "Śluzy Gatún mają trzy stopnie, Pedro Miguel jeden, a Miraflores dwa. Statek płynący z Atlantyku na Pacyfik mija je w tej kolejności.",
+   "stan": "potwierdzone",
+   "zr": [
+    4,
+    5
+   ]
+  },
+  {
+   "f": "Jezioro Gatún leży 85 stóp (około 26 metrów) nad poziomem morza.",
+   "stan": "niepotwierdzone",
+   "zr": [
+    6
+   ]
+  },
+  {
+   "f": "W śluzach statki prowadziły elektryczne lokomotywy, zwane mułami, z prędkością około 2 mil na godzinę. W 1914 roku General Electric dostarczyła ich 40 (liczba z jednego źródła).",
+   "stan": "potwierdzone",
+   "zr": [
+    4,
+    6
+   ]
+  },
+  {
+   "f": "Przez pierwszych dziesięć i pół miesiąca (do końca czerwca 1915) kanałem przepłynęło ponad tysiąc statków: jedno źródło podaje 1058 przejść, a z gazety kanału wychodzi średnio 103 statki na miesiąc.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    7
+   ]
+  },
+  {
+   "f": "Najwięcej przewożono saletry z zachodniego wybrzeża Ameryki Południowej: 651 948 ton w roku do 30 czerwca 1915. Dużo było też: cukru (298 864 t), węgla (286 564 t), rafinowanych produktów naftowych (252 428 t), jęczmienia (204 751 t), wyrobów z żelaza i stali (202 202 t) i drewna (181 666 t).",
+   "stan": "niepotwierdzone",
+   "zr": [
+    0
+   ]
+  },
+  {
+   "f": "W sierpniu 1915 cały węgiel płynął z Atlantyku na Pacyfik, a cukier w lipcu 1915 prawie w całości z Honolulu do Nowego Jorku i Filadelfii.",
+   "stan": "niepotwierdzone",
+   "zr": [
+    0
+   ]
+  },
+  {
+   "f": "18 września 1915 osuwiska w przekopie Culebra zamknęły kanał na prawie siedem miesięcy. Ruch wrócił w połowie kwietnia 1916 (w zimie przepuszczono tylko pojedyncze statki).",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    8
+   ]
+  }
+ ],
+ "realia": [
+  {
+   "co": "otwarcie 15 sierpnia 1914, SS „Ancon”",
+   "ok": true,
+   "uwaga": "Potwierdzone."
+  },
+  {
+   "co": "śluzy Gatún (3 stopnie), Pedro Miguel (1), Miraflores (2)",
+   "ok": true,
+   "uwaga": "Potwierdzone. Kolejność z Atlantyku: Gatún, Pedro Miguel, Miraflores; z Pacyfiku odwrotnie."
+  },
+  {
+   "co": "elektryczne lokomotywy „muły”",
+   "ok": true,
+   "uwaga": "Są od otwarcia. Ciągną i ustawiają statek w śluzie."
+  },
+  {
+   "co": "czas przejścia",
+   "ok": true,
+   "uwaga": "Przyjąć około 9–12 godzin. Gazeta z 15.08.1914 podaje 11–12 godzin."
+  },
+  {
+   "co": "saletra (nitraty)",
+   "ok": true,
+   "uwaga": "Najważniejszy ładunek. Kierunek: z Pacyfiku na Atlantyk (z Chile)."
+  },
+  {
+   "co": "cukier",
+   "ok": true,
+   "uwaga": "Z Hawajów na wschodnie wybrzeże USA, czyli z Pacyfiku na Atlantyk."
+  },
+  {
+   "co": "drewno",
+   "ok": true,
+   "uwaga": "Tak, m.in. z zachodniego wybrzeża Ameryki Północnej (San Francisco, Bellingham, Vancouver) na wschód."
+  },
+  {
+   "co": "węgiel",
+   "ok": true,
+   "uwaga": "Z Atlantyku na Pacyfik."
+  },
+  {
+   "co": "ananasy",
+   "ok": false,
+   "uwaga": "Nie potwierdziłem świeżych ani puszkowanych ananasów. Lepiej: konserwy (owoce i ryby w puszkach, 46 998 t w roku do 30.06.1915) albo jęczmień lub nafta."
+  },
+  {
+   "co": "liczba statków w pierwszym roku",
+   "ok": true,
+   "uwaga": "Pisać „ponad tysiąc”."
+  },
+  {
+   "co": "osuwisko w 1915",
+   "ok": true,
+   "uwaga": "18 września 1915. W zagadce z jesieni 1915 kanał jest zamknięty, więc akcję najlepiej umieścić między sierpniem 1914 a sierpniem 1915."
+  }
+ ],
+ "notka": "Kanał Panamski otwarto 15 sierpnia 1914 roku. Pierwszy oficjalny rejs odbył parowiec „Ancon”. Po drodze statek mijał sześć stopni śluz: trzy w Gatún, jeden w Pedro Miguel i dwa w Miraflores. W śluzach prowadziły je elektryczne lokomotywy, które nazywano mułami. Do końca czerwca 1915 przepłynęło ponad tysiąc statków. We wrześniu 1915 osuwiska ziemi zamknęły kanał na prawie siedem miesięcy.",
+ "zrodla": [
+  {
+   "t": "The Panama Canal Record, tom IX (25 sierpnia 1915 – 16 sierpnia 1916)",
+   "w": "The Panama Canal / U.S. Government Publishing Office",
+   "u": "https://www.govinfo.gov/content/pkg/GOVPUB-W79-f5110dad0ce0327ec48054eff5cbfbe1/pdf/GOVPUB-W79-f5110dad0ce0327ec48054eff5cbfbe1.pdf"
+  },
+  {
+   "t": "End of the Construction",
+   "w": "Autoridad del Canal de Panamá",
+   "u": "https://pancanal.com/en/end-of-the-construction/"
+  },
+  {
+   "t": "August 15, 1914 Marked the Realization of a Dream Held for Four Centuries",
+   "w": "Autoridad del Canal de Panamá",
+   "u": "https://pancanal.com/en/panama-canal-turns-90/"
+  },
+  {
+   "t": "Great canal at Panama is opened (depesza z 15.08.1914)",
+   "w": "UPI Archives",
+   "u": "https://www.upi.com/Archives/1914/08/15/Great-canal-at-Panama-is-opened/9831731120304/"
+  },
+  {
+   "t": "Design of the Locks",
+   "w": "Autoridad del Canal de Panamá",
+   "u": "https://pancanal.com/en/design-of-the-locks/"
+  },
+  {
+   "t": "Interesting Facts (Panama Canal Museum Collection)",
+   "w": "University of Florida Libraries",
+   "u": "https://www.uflib.ufl.edu/spec/pcm/InterestingFacts.pdf"
+  },
+  {
+   "t": "The Land Divided, the World United: Locks",
+   "w": "Linda Hall Library",
+   "u": "https://www.lindahall.org/experience/digital-exhibitions/the-land-divided-the-world-united/08-locks"
+  },
+  {
+   "t": "Maritime Reporter, grudzień 1999, s. 18",
+   "w": "Maritime Reporter and Engineering News",
+   "u": "https://magazines.marinelink.com/Magazines/MaritimeReporter/199912/page/20"
+  },
+  {
+   "t": "The Land Divided, the World United: A Century of Progress",
+   "w": "Linda Hall Library",
+   "u": "https://www.lindahall.org/experience/digital-exhibitions/the-land-divided-the-world-united/10-a-century-of-progress/"
+  }
+ ]
+}

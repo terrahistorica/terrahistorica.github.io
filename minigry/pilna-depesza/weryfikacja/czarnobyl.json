@@ -1,0 +1,302 @@
+{
+  "id": "czarnobyl",
+  "fakty": [
+    {
+      "f": "Stacja pomiarowa w Mikołajkach zmierzyła 550 000 razy więcej radioaktywności w powietrzu niż dzień wcześniej. Teleks o tym przyszedł do Centralnego Laboratorium Ochrony Radiologicznej (CLOR) w Warszawie o 7:00 w poniedziałek 28 kwietnia 1986 r.",
+      "stan": "potwierdzone",
+      "wtedy": "tak",
+      "cytat": "“…the radioactivity of air is there 550 000 times higher than a day before” – „radioaktywność powietrza jest tam 550 000 razy wyższa niż dzień wcześniej”",
+      "zr": [
+        1,
+        3
+      ]
+    },
+    {
+      "f": "Około 9:00 prof. Zbigniew Jaworowski usłyszał o teleksie od swojej asystentki przed wejściem do CLOR. To godzina rozmowy, a nie skoku w Mikołajkach.",
+      "stan": "poprawione",
+      "wtedy": "tak",
+      "cytat": "“About 9 a.m. on Monday 28 April 1986 at the entrance of CLOR in Warsaw I was greeted by my assistant…” – „Około 9 rano w poniedziałek 28 kwietnia przywitała mnie przed CLOR asystentka…”",
+      "zr": [
+        1
+      ]
+    },
+    {
+      "f": "Skażone powietrze dotarło do Polski wcześniej, niż je odczytano: stacja w Mikołajkach zarejestrowała je najpewniej 27 kwietnia wieczorem, a artykuł naukowy podaje noc z 27 na 28 kwietnia. W Warszawie wynik odczytano dopiero rano. Późniejsze badania gleby koło Sejn wskazują, że chmura przeszła tamtędy już 26 kwietnia po południu.",
+      "stan": "sporne",
+      "wtedy": "później",
+      "cytat": "„…zostało odnotowane przez stację pomiarową w Mikołajkach 27 kwietnia wieczorem”",
+      "zr": [
+        0,
+        2
+      ]
+    },
+    {
+      "f": "W Warszawie filtr powietrza ze stacji na podwórzu CLOR pokazał podobny skok, a chodnik i parking przed instytutem były silnie skażone.",
+      "stan": "potwierdzone",
+      "wtedy": "tak",
+      "cytat": "„Nasz parking jest silnie skażony!”",
+      "zr": [
+        1,
+        3
+      ]
+    },
+    {
+      "f": "Do 10:00 28 kwietnia wszystkie polskie stacje zgłosiły skażenie powietrza, gleby i wody i przeszły na całodobowy dyżur alarmowy. Stacji było około 140.",
+      "stan": "potwierdzone",
+      "wtedy": "tak",
+      "cytat": "“By 10 AM on the 28th, all Polish monitoring stations reported air, soil, and water contamination” – „Do 10 rano 28 kwietnia wszystkie polskie stacje zgłosiły skażenie”",
+      "zr": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "f": "Pierwsza myśl Jaworowskiego: wojna atomowa, zamach albo wybuch reaktora. Pracownik stacji w Mikołajkach Stanisław Leszczyński podejrzewał zgubioną bombę atomową albo eksplozję w elektrowni. POSZLAKA, KTÓRA MOGŁA ZMYLIĆ.",
+      "stan": "potwierdzone",
+      "wtedy": "tak",
+      "cytat": "„Pierwsza myśl – wojna atomowa. Albo atak terrorystyczny. Może wybuch reaktora”",
+      "zr": [
+        3,
+        6
+      ]
+    },
+    {
+      "f": "Skład izotopów pyłu wskazał na reaktor jądrowy, a nie na wybuch bomby. POSZLAKA, KTÓRA NAPRAWDĘ ROZSTRZYGA: wynik był w CLOR jeszcze tego samego dnia.",
+      "stan": "potwierdzone",
+      "wtedy": "tak",
+      "cytat": "“…the isotopic composition of radioactive dust was not from a nuclear explosion, but rather from a nuclear reactor” – „skład izotopowy pyłu nie pochodził z wybuchu jądrowego, lecz raczej z reaktora”",
+      "zr": [
+        0,
+        1
+      ]
+    },
+    {
+      "f": "Pierwsze próbki powietrza zawierały około 80% izotopów jodu; w Warszawie 28 kwietnia około 28% radioaktywności powietrza stanowiły krótko żyjące izotopy jodu.",
+      "stan": "potwierdzone",
+      "wtedy": "tak",
+      "cytat": "“Spectra showed that the early air samples were approximately 80% iodine isotopes.” – „Widma pokazały, że wczesne próbki to w około 80% izotopy jodu.”",
+      "zr": [
+        0
+      ]
+    },
+    {
+      "f": "Rutenu w warszawskich próbkach z 28 kwietnia nie potwierdziłem. Ruten (Ru-103, Ru-106) obok cezu, jodu, telluru, baru i molibdenu wykryto w filtrze ze Sztokholmu z 28–30 kwietnia.",
+      "stan": "niepotwierdzone",
+      "wtedy": "nie",
+      "cytat": "",
+      "zr": [
+        4
+      ]
+    },
+    {
+      "f": "Reaktory badawcze w Polsce wykluczono jako źródło; meldunki stacji wskazywały, że chmura przyszła ze wschodu, z ZSRR.",
+      "stan": "potwierdzone",
+      "wtedy": "tak",
+      "cytat": "“…a serious accident to the east was suspected” – „podejrzewano poważną awarię na wschodzie”",
+      "zr": [
+        0,
+        1
+      ]
+    },
+    {
+      "f": "Moskwa nic nie potwierdziła: próby połączenia się z ZSRR nie dały konkretów. O tym, że to Czarnobyl, Jaworowski dowiedział się dopiero około 18:00 z radia BBC.",
+      "stan": "potwierdzone",
+      "wtedy": "później",
+      "cytat": "“…it was only about 6 p.m. that we learned from BBC radio that its source was in Chernobyl” – „dopiero około 18 dowiedzieliśmy się z radia BBC, że źródłem jest Czarnobyl”",
+      "zr": [
+        1,
+        3
+      ]
+    },
+    {
+      "f": "O 19:00 radio warszawskie podało, że to wyciek z reaktora w Szwecji. Informacja była fałszywa. DRUGA POSZLAKA, KTÓRA MOGŁA ZMYLIĆ. Leszczyński wspominał, że do 20:00 nie znał przyczyny skażenia.",
+      "stan": "potwierdzone",
+      "wtedy": "tak",
+      "cytat": "„o godz. 19 radio z Warszawy podało, że nastąpił wyciek z reaktora w Szwecji”",
+      "zr": [
+        6
+      ]
+    },
+    {
+      "f": "W Szwecji alarm zaczął się w elektrowni Forsmark rano 28 kwietnia: bramki kontrolne włączyły się przy pracownikach, którzy szli po terenie. Urząd ochrony radiologicznej SSI dowiedział się o tym około 10:00 (czas szwedzki). Najpierw podejrzewano samą elektrownię, ale wewnątrz reaktorów niczego nie wykryto.",
+      "stan": "potwierdzone",
+      "wtedy": "nie",
+      "cytat": "“Gate monitors had sounded the alarm as employees were leaving the plant” – „Bramki włączyły alarm przy wychodzących pracownikach”",
+      "zr": [
+        4,
+        5
+      ]
+    },
+    {
+      "f": "Szwedzki instytut wojskowy FOA dostał zawiadomienie o 12:15, zbadał próbkę ze Sztokholmu i około 13:00 wiedział, że to awaria reaktora, a trasy wiatru prowadzą do ZSRR. Wśród możliwych miejsc wymienił Czarnobyl (obok Ignaliny, Równego, Kurska i Nowoworoneża). Warszawa raczej nie znała tego wyniku.",
+      "stan": "potwierdzone",
+      "wtedy": "nie",
+      "cytat": "“From several radionuclide ratios it was evident that a reactor accident had occured somewhere.” – „Z proporcji izotopów było jasne, że gdzieś doszło do awarii reaktora.”",
+      "zr": [
+        4
+      ]
+    },
+    {
+      "f": "Wieczorem 28 kwietnia Moskwa ogłosiła krótki komunikat Rady Ministrów ZSRR (agencja TASS, dziennik telewizyjny „Wremia”). Nie podał rozmiarów awarii ani poziomu promieniowania. Dokładnej minuty nie potwierdziłem; w prasie pojawia się 21:00–21:02 czasu moskiewskiego.",
+      "stan": "poprawione",
+      "wtedy": "później",
+      "cytat": "“An accident has occurred at the Chernobyl atomic power plant as one of the atomic reactors was damaged.” – „W elektrowni atomowej w Czarnobylu doszło do awarii, uszkodzony został jeden z reaktorów.”",
+      "zr": [
+        0,
+        3,
+        5
+      ]
+    },
+    {
+      "f": "Droga alarmu: Jaworowski zawiadomił prezesa Państwowej Agencji Atomistyki Mieczysława Sowińskiego, ale ten kazał tylko dalej mierzyć. Potem przez żonę i prof. Zdzisława Kaczmarka dotarł do premiera Zbigniewa Messnera.",
+      "stan": "potwierdzone",
+      "wtedy": "tak",
+      "cytat": "„…alarmował prezesa Państwowej Agencji Atomistyki Mieczysława Sowińskiego, ale ten nie podjął działań”",
+      "zr": [
+        2
+      ]
+    },
+    {
+      "f": "Messner nic nie zrobił, bo uznał, że to próba atomowa w Związku Radzieckim.",
+      "stan": "potwierdzone",
+      "wtedy": "tak",
+      "cytat": "„…sądził bowiem, że to próba atomowa w Związku Sowieckim”",
+      "zr": [
+        2
+      ]
+    },
+    {
+      "f": "Około 3:00 w nocy 28/29 kwietnia telefon obudził Jaworowskiego i samochód zabrał go na naradę w KC PZPR. Ostrzegł, że groźny jest jod-131, który przez trawę trafi do mleka, i zaproponował podanie dzieciom zwykłego jodu.",
+      "stan": "potwierdzone",
+      "wtedy": "tak",
+      "cytat": "„…niebezpieczny jest radioaktywny jod 131, który może powodować raka tarczycy”",
+      "zr": [
+        2,
+        3
+      ]
+    },
+    {
+      "f": "29 kwietnia rano powołano Komisję Rządową. Przyjęła dla dzieci próg 50 mSv na tarczycę. Dawki w północno-wschodniej Polsce mogły go przekroczyć, a pewnych danych z ZSRR nie było, więc liczono najgorszy przypadek.",
+      "stan": "potwierdzone",
+      "wtedy": "tak",
+      "cytat": "“…decisions had to be based on a worst case scenario” – „decyzje trzeba było opierać na najgorszym scenariuszu”",
+      "zr": [
+        0,
+        2
+      ]
+    },
+    {
+      "f": "29 kwietnia około 11:00 zmierzono tarczyce 18 dzieci: 500–1300 Bq, czyli poniżej przyjętego progu 5700 Bq. Własna poszlaka: zmierzone dawki były jeszcze małe, ale chmura wciąż napływała.",
+      "stan": "potwierdzone",
+      "wtedy": "tak",
+      "cytat": "“Thyroid counts amounted to 500 to 1,300 Bq by 11 AM, April 29.” – „Wynik pomiaru tarczycy: 500–1300 Bq do 11 rano 29 kwietnia.”",
+      "zr": [
+        0
+      ]
+    },
+    {
+      "f": "Płyn: o 12:00 29 kwietnia minister zdrowia kazał przygotować roztwór jodku potasu dla 11 najbardziej skażonych województw, około 15:00 komisja zarządziła rozdawanie. Potem akcję rozszerzono na cały kraj. Najwięcej podano od 29 kwietnia do 2 maja.",
+      "stan": "potwierdzone",
+      "wtedy": "tak",
+      "cytat": "“…at 12 noon on April 29, the Minister of Health gave orders to prepare KI solution” – „o 12 w południe 29 kwietnia minister zdrowia polecił przygotować roztwór jodku potasu”",
+      "zr": [
+        0
+      ]
+    },
+    {
+      "f": "Liczby: 10,5 mln dawek dla dzieci i 7 mln dla dorosłych, razem około 17,5–18 mln. Liczba 18,5 mln pochodzi od Jaworowskiego i z prasy; to wszyscy, nie same dzieci. Jod dostało ponad 90% dzieci do 16 lat i mniej więcej co czwarty dorosły, choć dorosłym go nie zalecano.",
+      "stan": "poprawione",
+      "wtedy": "później",
+      "cytat": "“A total of 10.5 million doses of KI were given to children and 7 million doses were given to adults.” – „Dzieciom podano 10,5 mln dawek, dorosłym 7 mln.”",
+      "zr": [
+        0,
+        1,
+        3
+      ]
+    },
+    {
+      "f": "Skuteczność oceniona później: jod podany 29 kwietnia zmniejszył dawkę na tarczycę o około 40%, 30 kwietnia o 25%, 1 maja o 12%. Wywiad IPN podaje dla pierwszych dwóch dni 60% i 35%.",
+      "stan": "sporne",
+      "wtedy": "później",
+      "cytat": "“KI prophylaxis amounted to 40%, 25%, and 12% on April 29 and 30, and May 1” – „Jod dał 40%, 25% i 12% dla 29 i 30 kwietnia oraz 1 maja”",
+      "zr": [
+        0,
+        2
+      ]
+    },
+    {
+      "f": "Ocena samego Jaworowskiego jest dwoista. W 2004 r. nazwał akcję niedorzeczną, bo chroniła przed małą dawką. W innym wspomnieniu mówił, że z danymi, jakie miał wtedy, zrobiłby to samo.",
+      "stan": "potwierdzone",
+      "wtedy": "później",
+      "cytat": "“However, now I see this action as nonsensical.” – „Dziś uważam jednak tę akcję za niedorzeczną.”; „Gdybym dzisiaj miał tyle samo danych, co wtedy – postąpiłbym identycznie”",
+      "zr": [
+        1,
+        3
+      ]
+    },
+    {
+      "f": "Poważnych skutków ubocznych prawie nie było: na około 18 mln dawek dwa ciężkie przypadki u dorosłych uczulonych na jod.",
+      "stan": "potwierdzone",
+      "wtedy": "później",
+      "cytat": "“There were no serious adverse reactions among the approximately 18 million doses of KI given except for the two adults with known iodide sensitivity” – „Poza dwojgiem dorosłych uczulonych na jod nie było ciężkich reakcji”",
+      "zr": [
+        0
+      ]
+    }
+  ],
+  "naprawde": "Rano 28 kwietnia 1986 r. do CLOR w Warszawie przyszedł teleks z Mikołajek: radioaktywność powietrza 550 000 razy większa niż dzień wcześniej. Pierwsza myśl była o wojnie albo bombie, ale skład izotopów pokazał awarię reaktora gdzieś na wschodzie. Moskwa milczała, a premier Messner uznał sprawę za próbę jądrową i nic nie zrobił. Około 18:00 Jaworowski usłyszał w BBC, że to Czarnobyl, a wieczorem potwierdził to krótki komunikat TASS. W nocy ściągnięto go na naradę w KC, a rano 29 kwietnia powstała Komisja Rządowa. O 12:00 kazano przygotować roztwór jodu dla 11 województw, a po południu zaczęto go rozdawać. W kilka dni jod dostało około 10,5 mln dzieci i 7 mln dorosłych. Dawki na tarczycę spadły, a rozmiar zagrożenia okazał się potem mniejszy, niż się obawiano.",
+  "wtedy_wiedziano": [
+    "Radioaktywność powietrza wzrosła setki tysięcy razy, a do 10:00 skażenie zgłosiły wszystkie stacje w kraju.",
+    "Izotopy w pyle wskazują na reaktor, nie na bombę.",
+    "Chmura przyszła ze wschodu; polskie reaktory badawcze nie są źródłem.",
+    "W powietrzu jest dużo jodu-131, który przez trawę i mleko trafia do tarczycy, najgroźniej u dzieci.",
+    "Jod podany szybko działa dużo lepiej niż podany po kilku dniach.",
+    "Moskwa niczego nie wyjaśnia."
+  ],
+  "dopiero_pozniej": [
+    "Że to Czarnobyl (BBC około 18:00, komunikat radziecki wieczorem 28 kwietnia).",
+    "Ile jodu i cezu reaktor jeszcze wyrzuci i jak długo; uwalnianie trwało wiele dni.",
+    "Że chmura dotarła do Polski już 27 kwietnia wieczorem albo wcześniej.",
+    "Że dawki w Polsce okażą się mniejsze, niż liczono w najgorszym scenariuszu.",
+    "O ile dokładnie jod zmniejszył dawki (25–60% przy podaniu w dwóch pierwszych dniach, zależnie od obliczeń).",
+    "Że sam Jaworowski nazwie po latach akcję niedorzeczną, choć przy ówczesnej wiedzy zrobiłby to samo."
+  ],
+  "zrodla": [
+    {
+      "t": "Iodide Prophylaxis in Poland After the Chernobyl Reactor Accident: Benefits and Risks (American Journal of Medicine, 1993)",
+      "w": "Janusz Nauman, Jan Wolff",
+      "u": "https://zenodo.org/record/1253782/files/article.pdf"
+    },
+    {
+      "t": "Lessons of Chernobyl, with particular reference to thyroid cancer (Newsletter nr 30, Australasian Radiation Protection Society, kwiecień 2004)",
+      "w": "Zbigniew Jaworowski, CLOR",
+      "u": "https://www.ecolo.org/documents/documents_in_english/Tchern-Jaworow-Austral-4-04.doc"
+    },
+    {
+      "t": "Eksperci domagali się lockdownu – rozmowa z dr. Kamilem Dworaczkiem, autorem książki „W cieniu radioaktywnej chmury”",
+      "w": "Instytut Pamięci Narodowej",
+      "u": "https://ipn.gov.pl/pl/wydawnictwo/o-ksiazkach/poczytaj/nie-tylko-o-ksiazkach/175980,Eksperci-domagali-sie-lockdownu.pdf"
+    },
+    {
+      "t": "Lugola to radziecka coca-cola (Jakub Kowalski), dodatek „Najnowsza historia Polaków. Oblicza PRL”",
+      "w": "Rzeczpospolita / Instytut Pamięci Narodowej",
+      "u": "https://ipn.gov.pl/download/1/18559/1-15848.pdf"
+    },
+    {
+      "t": "Chernobyl – its impact on Sweden, SSI-rapport 86-12 (1.08.1986)",
+      "w": "Szwedzki Instytut Ochrony Radiologicznej (SSI)",
+      "u": "https://www.stralsakerhetsmyndigheten.se/contentassets/66f4f029351d4baea989543f24414795/198612-chernobyl---its-impact-on-sweden"
+    },
+    {
+      "t": "Soviets say reactor damaged in Ukraine nuclear accident (28.04.1986)",
+      "w": "United Press International",
+      "u": "https://www.upi.com/amp/Archives/1986/04/28/Soviets-say-reactor-damaged-in-Ukraine-nuclear-accident/6828141957128/"
+    },
+    {
+      "t": "Mikołajki były pierwszym miejscem w Polsce, w którym wykryto radioaktywną chmurę (28.04.2026)",
+      "w": "dzieje.pl, portal PAP i Muzeum Historii Polski",
+      "u": "https://dzieje.pl/node/168240"
+    }
+  ]
+}

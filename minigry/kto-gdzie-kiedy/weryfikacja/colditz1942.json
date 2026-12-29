@@ -1,0 +1,26 @@
+{
+ "id": "colditz1942",
+ "fakty": [
+  {"f":"Zamek Colditz (Oflag IV-C) był obozem dla alianckich oficerów, zwłaszcza tych skłonnych do ucieczek; siedzieli tam m.in. Brytyjczycy, Francuzi, Polacy, Belgowie i Holendrzy.","stan":"potwierdzone","zr":[0,3]},
+  {"f":"Polscy oficerowie brali udział w próbach ucieczek (np. z Brytyjczykami w tunelu przy kantynie).","stan":"potwierdzone","zr":[0,2,3]},
+  {"f":"Zamku pilnowały uzbrojone posterunki, drut kolczasty i nocne reflektory.","stan":"potwierdzone","zr":[1,2,3]},
+  {"f":"W nocy z 14 na 15 października 1942 czterej oficerowie, wśród nich Pat Reid, przeszli przez kuchnię jeńców i niemiecki dziedziniec pod reflektorami, pilnowany przez wartownika.","stan":"potwierdzone","zr":[1,4]},
+  {"f":"Wszyscy czterej dotarli do Szwajcarii; Reid i Kanadyjczyk Wardle przekroczyli granicę 18 października.","stan":"potwierdzone","zr":[1,4,5]},
+  {"f":"W latach 1939–1945 było ponad 300 prób ucieczki, z czego około 31 udanych (tę liczbę podaje tylko jedno otwarte źródło).","stan":"niepotwierdzone","zr":[3]}
+ ],
+ "realia": [
+  {"co":"Reflektory, wartownicy, dziedziniec","ok":true,"uwaga":"Zgodne ze źródłami."},
+  {"co":"Ucieczka Pata Reida w październiku 1942","ok":true,"uwaga":"Noc 14/15.10.1942."},
+  {"co":"Polscy jeńcy","ok":true,"uwaga":"Polacy byli w obozie; nie pisać, że w 1942 stanowili większość."},
+  {"co":"Liczba udanych ucieczek","ok":true,"uwaga":"Pisać ostrożnie 'około trzydziestu' albo pominąć."}
+ ],
+ "notka": "Colditz to zamek w Niemczech, w którym w czasie wojny trzymano alianckich oficerów, często tych, którzy już próbowali uciekać. Byli wśród nich także Polacy. Pilnowały ich straże, drut kolczasty i reflektory. W październiku 1942 roku Pat Reid i trzej towarzysze wydostali się z zamku. Wszyscy dotarli do Szwajcarii.",
+ "zrodla": [
+  {"t":"Australia's link to Colditz","w":"Australian War Memorial","u":"https://www.awm.gov.au/articles/blog/australias-link-colditz"},
+  {"t":"Nazi Prison: Escaping Colditz (ucieczka 1942)","w":"PBS NOVA","u":"https://www.pbs.org/wgbh/nova/naziprison/cold_18.html"},
+  {"t":"Nazi Prison: tunel przy kantynie","w":"PBS NOVA","u":"https://www.pbs.org/wgbh/nova/naziprison/story2.html"},
+  {"t":"Colditz – Schloss Colditz und Fluchtmuseum","w":"Leipzig Tourismus und Marketing","u":"https://www.leipzig.travel/fileadmin/Mediendatenbank/4_B2B/2_Medien/1_Recherchetexte/Colditz-Schloss-Colditz-und-Fluchtmuseum-leipzig-travel.pdf"},
+  {"t":"The 75th anniversary of Pat Reid's escape from Colditz","w":"Osprey Publishing","u":"https://www.ospreypublishing.com/uk/osprey-blog/2017/the-75th-anniversary-of-pat-reids-escape-from-colditz"},
+  {"t":"Greatest ever escapes of British prisoners of war","w":"Forces News","u":"https://www.forcesnews.com/heritage/history/are-these-greatest-ever-escapes-british-prisoners-war"}
+ ]
+}

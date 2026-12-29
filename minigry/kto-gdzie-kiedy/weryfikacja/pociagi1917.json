@@ -1,0 +1,24 @@
+{"id":"pociagi1917",
+"fakty":[
+{"f":"„La Dame Blanche” (Biała Dama) to belgijska siatka wywiadowcza z I wojny światowej, pracująca dla Brytyjczyków.","stan":"potwierdzone","zr":[0,1,2]},
+{"f":"Jej głównym zadaniem było obserwowanie niemieckich pociągów wojskowych i zapisywanie ich składu; meldunki przemycano do Brytyjczyków w neutralnej Holandii.","stan":"potwierdzone","zr":[0,2]},
+{"f":"Bywało, że obserwowała cała rodzina: w Fourmies (okupowana Francja) w dzień dwie młodsze siostry, w nocy były kolejarz z żoną.","stan":"potwierdzone","zr":[0]},
+{"f":"Do liczenia wagonów używano szyfru z żywności: w Fourmies fasola oznaczała żołnierzy, cykoria konie, a kawa działa.","stan":"potwierdzone","zr":[0,3]},
+{"f":"Część kobiet obserwujących pociągi z okien zapisywała je w robótkach na drutach, różnymi ściegami.","stan":"potwierdzone","zr":[1,4]},
+{"f":"Siatka miała około tysiąca członków (podawane liczby: ponad 800, 1084, ponad 1500), w tym wiele kobiet.","stan":"sporne","zr":[0,1,2]}
+],
+"realia":[
+{"co":"co zapisywano (wagony osobowe, z końmi, platformy z działami)","ok":true,"uwaga":"Żołnierze, konie, działa – skład każdego pociągu wojskowego."},
+{"co":"kto obserwował (całe rodziny)","ok":true,"uwaga":"Przykład rodziny z Fourmies."},
+{"co":"jak notowano (fasola, kawa, robótki ręczne)","ok":true,"uwaga":"Fasola = żołnierze, cykoria = konie, kawa = działa. Jeśli zagadka przypisuje coś innego, poprawić. Fourmies leży we Francji, nie w Belgii. Jedno ze źródeł podaje inny kod (ziemniaki = wagony)."},
+{"co":"dla kogo","ok":true,"uwaga":"Dla brytyjskiego wywiadu (przez Holandię)."},
+{"co":"ilu członków","ok":true,"uwaga":"Pisać „około tysiąca” albo „ponad tysiąc”."}
+],
+"notka":"W okupowanej Belgii działała siatka o nazwie Biała Dama. Jej ludzie liczyli niemieckie pociągi i przekazywali meldunki Brytyjczykom. Czasem pilnowała torów cała rodzina, na zmianę w dzień i w nocy. Żołnierzy oznaczano na przykład fasolą, konie cykorią, a działa kawą. Niektóre kobiety zapisywały pociągi w robótkach na drutach.",
+"zrodla":[
+{"t":"The Secret History of MI6 – Operations in the West (rozdział)","w":"Keith Jeffery (kopia erenow.org)","u":"https://erenow.org/modern/the-secret-history-of-mi6/4.php"},
+{"t":"The Belgian resistance finally gets its due","w":"The Spectator","u":"https://spectator.com/article/the-belgian-resistance-finally-gets-its-due/"},
+{"t":"Networks behind German Lines","w":"Aspects of History","u":"https://aspectsofhistory.substack.com/p/networks-behind-german-lines-880"},
+{"t":"The White Lady","w":"John Fenzel (Substack)","u":"https://heroespath.substack.com/p/the-white-lady"},
+{"t":"Did spies really hide codes in knitting?","w":"Knotions","u":"https://knotions.com/knitting-spies-true-or-legend/"}
+]}

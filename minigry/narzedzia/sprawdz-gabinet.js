@@ -1,0 +1,41 @@
+// Sprawdza wszystkie wiadomości Czarnego gabinetu: czy da się je rozwiązać, czy rozwiązanie jest jedno,
+// czy da się je wywnioskować z poszlak i czy podpowiedzi nie zdradzają odpowiedzi.
+//   node minigry/narzedzia/sprawdz-gabinet.js
+'use strict';
+const S = require('../czarny-gabinet/szyfry.js'), { SPRAWY, EPOKI } = require('../czarny-gabinet/sprawy.js');
+const R = S.RODZAJE; let bledy = 0; const zle = (s, t) => { bledy++; console.log(`BŁĄD ${s.id}: ${t}`); }, info = (s, t) => console.log(`  ${s.id.padEnd(12)} ${t}`);
+for (const s of SPRAWY) {
+  try {
+    const r = R[s.typ]; r.przygotuj(s);
+    if (/[^A-Z0-9 .,|]/.test(s.jawny)) zle(s, 'niedozwolony znak w tekście');
+    const roz = JSON.parse(JSON.stringify(r.rozwiazanie(s))), st = r.start(s);
+    if (!S.trafione(s, roz)) zle(s, 'rozwiązanie nie daje tekstu: ' + r.odczyt(s, roz));
+    if (S.trafione(s, st)) zle(s, 'rozwiązane od razu na starcie');
+    if (s.podpowiedzi.length !== 3) zle(s, 'mają być 3 podpowiedzi');
+    // podpowiedzi mówią JAK, a nie CO: bez hasła, ustawienia i słów z tekstu, których gracz nie zna
+    const zna = S.litery([s.wstep, s.dopisek, s.poczatek, s.wzor, s.ksiazka, s.zasada, ...(s.slowa || []), ...Object.entries(s.ksiega || {}).filter(([k]) => !s.spalone.includes(k)).map(x => x[1])].filter(Boolean).join(' ').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ł/gi, 'l'));
+    const tajne = [...s.jawny.split(/[^A-Z]+/).filter(x => x.length >= 4), ...(typeof s.klucz === 'string' ? [s.klucz] : []), ...(s.spalone || []).map(k => s.ksiega[k])].filter(x => !zna.includes(S.litery(x)) && !['LITERY', 'LISCIE'].includes(x));   // te dwa słowa są w każdej instrukcji
+    s.podpowiedzi.forEach((p, i) => { const t = p.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ł/g, 'l').replace(/Ł/g, 'L'); for (const x of tajne) if (new RegExp(`(^|[^A-Za-z])${x}($|[^A-Za-z])`, 'i').test(t)) zle(s, `podpowiedź ${i + 1} zdradza „${x}”`); if (s.typ !== 'laska' && Array.isArray(s.klucz) && s.typ === 'tarcza' && s.klucz.some(k => k > 1 && new RegExp(`(^|\\D)${k}(\\D|$)`).test(t) && !/część|części|czesci/.test(t))) zle(s, `podpowiedź ${i + 1} podaje przesunięcie`); });
+    // ile różnych ustawień daje właściwy tekst
+    let ile = 0, opis = '';
+    if (s.typ === 'tarcza') { for (const l of [false, true]) for (let p = 0; p < 26; p++) if (s.d.czesci.length > 1 ? !l && S.czysty(R.tarcza.odczytCzesc(s, { p: [p, p], l }, 1)) === S.czysty(s.jawny.split('|')[1]) : S.trafione(s, { p: [p], l })) ile++; }
+    else if (s.typ === 'laska') { for (let n = 2; n <= 12; n++) if (S.trafione(s, { n })) ile++; const p = s.d.pasek, im = 'LIZANDER', m = []; for (let n = 2; n <= 12; n++) if ([...im].slice(0, Math.min(4, n)).every((z, i) => p[i * n] === z)) m.push(n); opis = 'odstępy pasujące do imienia: ' + m; if (m.length !== 1) zle(s, 'imię nie wyznacza obwodu'); }
+    else if (s.typ === 'kratownica') { const T = S.litery(s.poczatek).slice(0, 9), p = s.d.bloki[0]; let dobre = 0; const g = (i, od, u) => { if (i === 9) { ile++; if (S.trafione(s, { d: u })) dobre++; return; } for (let n = od; n < 36; n++) if (p[n] === T[i] && !u.some(x => S.grupaPol(x) === S.grupaPol(n))) g(i + 1, n + 1, [...u, n]); }; g(0, 0, []); opis = `układy okienek pasujące do początku: ${ile}`; if (dobre !== 1) zle(s, 'żaden układ nie daje tekstu'); }
+    else if (s.typ === 'przeplot') { for (let k = 2; k <= 9; k++) for (let o = 0; o < k; o++) if (S.trafione(s, { k, o })) ile++; }
+    else if (s.typ === 'namierzanie') { for (const p of Object.keys(s.porty)) if (S.trafione(s, { port: p })) ile++; const zM = s.stacje.map(x => +x.meldunek.match(/(\d+)°/)[1] + (/cisza/i.test(x.meldunek) ? 90 : 0)); opis = `kąty ${roz.kat.map(k => k.toFixed(1)).join(', ')}, z meldunków ${zM.join(', ')}`; const odch = p => Math.max(...s.stacje.map((x, i) => Math.abs(S.namiar(x.m, s.porty[p]) - zM[i]))), r = Object.keys(s.porty).sort((a, b) => odch(a) - odch(b)); opis += `, najbliżej ${r[0]} (${odch(r[0]).toFixed(1)}°), potem ${r[1]} (${odch(r[1]).toFixed(1)}°)`; if (r[0] !== s.klucz || odch(r[1]) < 1.5) zle(s, 'meldunki nie wskazują jednego portu'); }
+    else if (s.typ === 'enigma' && s.wariant === 'slowo') { const m = S.miejsca(s.d.szyfr, s.slowa[0]); ile = m.reduce((n, od) => n + S.katalog({ w: s.dane.w, poz: [...s.dane.poz].map(S.nr) }, s.nieznany, s.slowa[0], od).filter(([l, x]) => x === s.d.szyfr.slice(od, od + 4)).length, 0); opis = `szyfr ${s.d.szyfr}, możliwe miejsca słowa: ${m} (właściwe ${S.litery(s.jawny).indexOf(s.slowa[0])})`; if (m.length > 3) zle(s, 'za dużo możliwych miejsc: ' + m.length); }
+    else if (s.typ === 'enigma' && s.wariant === 'bomba') { const m = s.slowa.map(w => [w, S.miejsca(s.d.szyfr, w).includes(0)]); const st = S.bomba(s.d.szyfr, s.slowa.find(w => S.litery(s.jawny).startsWith(w)), 0); ile = st.length; const pt = w => { const n = [], r = (u, od) => { if (u.length >= 3 && S.petla(w, s.d.szyfr, u)) n.push(u.map(x => x + 1).join('-')); if (u.length < 6) for (let i = od; i < w.length; i++) r([...u, i], i + 1); }; r([], 0); return n; }; opis = m.filter(x => x[1]).map(x => `${x[0]} (pętle: ${pt(x[0]).join(' ') || 'brak'})`).join(', '); if (!pt(s.slowa.find(w => S.litery(s.jawny).startsWith(w))).length) zle(s, 'brak pętli liter'); for (const [w, ok] of m) if (ok && !S.litery(s.jawny).startsWith(w) && S.bomba(s.d.szyfr, w, 0).length) zle(s, 'fałszywe ustawienie dla ' + w); }
+    else if (s.typ === 'enigma' && s.wariant === 'klucz') { const K = S.KOLEJNOSCI, i = s.tabela.findIndex(r => !r[1]), sas = [s.tabela[i - 1], s.tabela[i + 1]].map(r => r[1].split(', ')), ok = K.filter(k => sas.every(q => k.every((x, j) => x !== q[j]))); ile = ok.length; opis = 'kolejność z zasady: ' + ok.map(x => x.join(' ')); if (ok[0].join() !== s.klucz.w.join() || s.tabela[i][2].split(' ').map(x => S.AL[x - 1]).join('') !== s.klucz.poz) zle(s, 'tabela nie zgadza się z kluczem'); for (let j = 1; j < s.tabela.length; j++) { const a = (s.tabela[j - 1][1] || s.klucz.w.join(', ')).split(', '), b = (s.tabela[j][1] || s.klucz.w.join(', ')).split(', '); if (a.some((x, q) => x === b[q])) zle(s, 'tabela łamie własną zasadę: ' + s.tabela[j][0]); } }
+    else if (s.typ === 'enigma' && s.wariant === 'kable') { const o = R.enigma.odczyt(s, st), j = S.litery(s.jawny), m = {}; ile = 1; [...j].forEach((c, i) => { if (c !== o[i]) { const k = [o[i], c].sort().join(''); m[k] = (m[k] || 0) + 1; } }); const top = Object.entries(m).sort((a, b) => b[1] - a[1]); const brak = s.klucz.kable.filter(k => !s.dane.kable.includes(k)); opis = `powtarzające się pomyłki: ${top.slice(0, 5).map(x => x.join('×')).join(' ')}; odczyt ${o}`; if (!brak.every(k => top.slice(0, brak.length).some(x => x[0] === k))) zle(s, 'pomyłki nie wskazują brakujących kabli'); }
+    else if (s.typ === 'przeplot') { }
+    else ile = 1;
+    if (ile !== 1) zle(s, 'liczba rozwiązań: ' + ile);
+    if (s.wzor) { const z = s.d.znaki.map(x => x.z), m = []; for (let i = 0; i + s.wzor.length <= z.length; i++) if (S.pasujeWzor(z, s.wzor, i)) m.push(i); opis = 'miejsca wzoru: ' + m; if (m.length !== 1) zle(s, 'wzór pasuje w kilku miejscach: ' + m); }
+    if (s.szukajDlugosci) { const p = R.haslo.powtorzenia(s.d.szyfr), d = p.filter(x => x.odl % s.klucz.length === 0).length; opis = `powtórzenia ${p.map(x => x.t + ':' + x.odl).join(' ')}`; if (d < 3 || d / p.length < .6) zle(s, `powtórzenia nie wskazują długości (${d} z ${p.length})`); }
+    if (s.typ === 'podstawianie') { const l = {}; for (const z of S.litery(s.jawny)) l[z] = (l[z] || 0) + 1; opis += ' najczęstsze: ' + Object.entries(l).sort((a, b) => b[1] - a[1]).slice(0, 5).map(x => x.join('')).join(' '); }
+    if (s.typ === 'ksiega') { for (const k of s.grupy) if (!s.ksiega[k]) zle(s, 'brak w księdze: ' + k); if (!s.grupy.length) zle(s, 'pusta księga'); }
+    if (!s.naprawde && typeof process.env.BEZ_HISTORII === 'undefined') { const h = (() => { try { return require('../czarny-gabinet/historia.js')[s.id]; } catch { return null; } })(); if (!h) zle(s, 'brak opisu „Naprawdę”'); else if (h.zrodla.length < 3) zle(s, 'mniej niż 3 źródła'); }
+    info(s, `${EPOKI[s.epoka].nazwa} · ${S.czysty(s.jawny).length} liter · ${opis}`);
+  } catch (e) { zle(s, e.message); }
+}
+console.log(bledy ? `\nBłędów: ${bledy}` : `\nWszystkie ${SPRAWY.length} wiadomości mają dokładnie jedno rozwiązanie.`); process.exit(bledy ? 1 : 0);

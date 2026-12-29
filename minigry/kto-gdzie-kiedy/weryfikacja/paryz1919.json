@@ -1,0 +1,171 @@
+{
+ "id": "paryz1919",
+ "fakty": [
+  {
+   "f": "Konferencja zaczęła się 18 stycznia 1919 r.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1
+   ]
+  },
+  {
+   "f": "Traktat z Niemcami podpisano 28 czerwca 1919 r. w Wersalu, w Sali Lustrzanej (miejsce w źródle nr 5).",
+   "stan": "potwierdzone",
+   "zr": [
+    1,
+    5
+   ]
+  },
+  {
+   "f": "Brytyjczycy mieszkali głównie w hotelu Majestic, a biura mieli w hotelu Astoria.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "f": "Główną siedzibą Amerykanów był Hôtel de Crillon.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1
+   ]
+  },
+  {
+   "f": "W hotelu Lutetia mieszkała delegacja chińska; oficjalny spis umieszcza tam także Czechosłowaków (Czechosłowacja tylko w źródle nr 0).",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    4
+   ]
+  },
+  {
+   "f": "Delegacja polska miała siedzibę w Hôtel des Champs-Élysées przy rue Balzac 3 i 5.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    2
+   ]
+  },
+  {
+   "f": "Eugeniusz Romer był w polskiej delegacji ekspertem od spraw geograficznych.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    2
+   ]
+  },
+  {
+   "f": "Oficjalnym tłumaczem był Paul Mantoux; od wiosny 1919 tłumaczył też na spotkaniach Wielkiej Czwórki (to drugie tylko w źródle nr 1).",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1
+   ]
+  },
+  {
+   "f": "Delegacja brytyjska liczyła kilkaset osób, w tym wielu urzędników biurowych i maszynistki.",
+   "stan": "potwierdzone",
+   "zr": [
+    1,
+    3
+   ]
+  },
+  {
+   "f": "Do delegacji należeli geografowie i kartografowie, a przed konferencją przygotowywano dla nich mapy.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1
+   ]
+  }
+ ],
+ "realia": [
+  {
+   "co": "Hôtel Majestic – Brytyjczycy",
+   "ok": true,
+   "uwaga": "Mieszkania i życie towarzyskie; dokumenty trzymano w Astorii."
+  },
+  {
+   "co": "Hôtel de Crillon – Amerykanie",
+   "ok": true,
+   "uwaga": "W spisie delegacji to oficjalny adres Amerykanów."
+  },
+  {
+   "co": "Hôtel Lutetia – kto?",
+   "ok": true,
+   "uwaga": "Chińczycy; w spisie także Czechosłowacy. W styczniu 1919 r. z tego hotelu pisała raporty wysłana z Warszawy delegacja Dłuskiego (źródło nr 2), ale nie była to siedziba polskiej delegacji."
+  },
+  {
+   "co": "Hôtel Wagram – Polacy",
+   "ok": false,
+   "uwaga": "Zmienić na „Hôtel des Champs-Élysées, rue Balzac”. Z hotelu Wagram pochodzi tylko notatka sekretarza premiera Paderewskiego z 30 maja 1919 (źródło nr 2)."
+  },
+  {
+   "co": "inne pewne siedziby do wyboru",
+   "ok": true,
+   "uwaga": "Według oficjalnego spisu (źródło nr 0): Japonia – Hotel Bristol, Belgia – Hotel Lotti, Serbia – Hotel Beau-Site, Grecja – Hotel Mercédès, Portugalia – Hotel Campbell, Brazylia – Plaza Athénée."
+  },
+  {
+   "co": "tłumacz Paul Mantoux",
+   "ok": true,
+   "uwaga": "W spisie jest wśród tłumaczy konferencji (źródło nr 0)."
+  },
+  {
+   "co": "18 stycznia – otwarcie",
+   "ok": true,
+   "uwaga": ""
+  },
+  {
+   "co": "28 czerwca – traktat",
+   "ok": true,
+   "uwaga": "Podpisanie odbyło się w Wersalu, nie w Paryżu."
+  },
+  {
+   "co": "maszynistki i tłumacze",
+   "ok": true,
+   "uwaga": "Maszynistki potwierdzone dla delegacji brytyjskiej."
+  },
+  {
+   "co": "mapy i geografowie, E. Romer w delegacji polskiej",
+   "ok": true,
+   "uwaga": "W polskiej delegacji byli też geograf Antoni Sujkowski i Jan Czekanowski (sprawy geograficzne i etnograficzne)."
+  }
+ ],
+ "notka": "Konferencja pokojowa zaczęła się w Paryżu 18 stycznia 1919 roku. Delegacje zajęły paryskie hotele. Brytyjczycy mieszkali w Majesticu, Amerykanie w Crillonie, a Polacy mieli siedzibę przy rue Balzac. Przyjechali nie tylko politycy, ale też geografowie, tłumacze i maszynistki. W polskiej delegacji sprawami geograficznymi zajmował się Eugeniusz Romer. Traktat z Niemcami podpisano 28 czerwca w Wersalu.",
+ "zrodla": [
+  {
+   "t": "Spis delegacji na konferencję pokojową (FRUS, Paris Peace Conference 1919, t. III, dok. 1)",
+   "w": "Office of the Historian, Departament Stanu USA",
+   "u": "https://history.state.gov/historicaldocuments/frus1919Parisv03/d1"
+  },
+  {
+   "t": "A History of the Peace Conference of Paris, t. 1 (1920)",
+   "w": "red. H. W. V. Temperley, Internet Archive",
+   "u": "https://archive.org/stream/historyofpeaceco01tempuoft/historyofpeaceco01tempuoft_djvu.txt"
+  },
+  {
+   "t": "Polskie Dokumenty Dyplomatyczne 1919, styczeń–maj",
+   "w": "Polski Instytut Spraw Międzynarodowych",
+   "u": "https://digit.pism.pl/Content/1538/Polskie%20Dokumenty%20Dyplomatyczne%201919%20stycze%C5%84-maj.pdf"
+  },
+  {
+   "t": "Paris 1919: Six Months That Changed the World (fragment książki)",
+   "w": "Margaret MacMillan, Policy Options",
+   "u": "https://policyoptions.irpp.org/2003/04/paris-1919-six-months-that-changed-the-world-book-excerpt/"
+  },
+  {
+   "t": "“When we spoke at Versailles”: Lou Tseng-Tsiang and the Chinese Delegation",
+   "w": "Julian Theseira, „Global Histories” 2015 (Deutsche Nationalbibliothek)",
+   "u": "https://d-nb.info/1164198882/34"
+  },
+  {
+   "t": "Konferencja pokojowa w Paryżu",
+   "w": "Archiwum Akt Nowych, wystawa o I. J. Paderewskim",
+   "u": "https://www.aan.gov.pl/paderewski/page20.html"
+  }
+ ]
+}

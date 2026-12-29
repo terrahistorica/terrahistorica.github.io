@@ -1,0 +1,173 @@
+{
+ "id": "fortitude",
+ "fakty": [
+  {
+   "f": "Operacja Fortitude miała przekonać Niemców, że główne lądowanie nastąpi w Pas-de-Calais, a nie w Normandii.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "f": "Hiszpan Juan Pujol, pseudonim Garbo, pracował dla brytyjskiego kontrwywiadu MI5, a Niemcy uważali go za swojego szpiega.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "f": "Garbo i jego opiekun Tomás Harris wymyślili 27 nieistniejących agentów z własnymi życiorysami.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1
+   ]
+  },
+  {
+   "f": "Stworzono fikcyjną Pierwszą Grupę Armii USA (FUSAG) pod dowództwem generała Pattona, rzekomo stacjonującą w południowo-wschodniej Anglii.",
+   "stan": "potwierdzone",
+   "zr": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "f": "Złudzenie wspierały makiety barek desantowych i czołgów oraz fałszywe rozmowy radiowe.",
+   "stan": "potwierdzone",
+   "zr": [
+    2,
+    3
+   ]
+  },
+  {
+   "f": "W nocy z 5 na 6 czerwca 1944 r. Garbo wysłał ostrzeżenie o lądowaniu, celowo za późno, by mogło Niemcom pomóc. Dzięki temu bardziej mu ufali.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    3
+   ]
+  },
+  {
+   "f": "9 czerwca 1944 r. Garbo nadał długi meldunek: Normandia to tylko odwrócenie uwagi, a główny atak dopiero nastąpi. Meldunek dotarł do Hitlera, a wysłanie odwodów do Normandii wstrzymano.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    3
+   ]
+  },
+  {
+   "f": "29 lipca 1944 r. Garbo dostał wiadomość o przyznaniu mu niemieckiego Krzyża Żelaznego.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1
+   ]
+  },
+  {
+   "f": "Pod koniec 1944 r. dostał też brytyjskie odznaczenie MBE, w tajemnicy. English Heritage podaje grudzień, inne źródło (https://d-dayinfo.org/en/preparation/garbo-double-agent/) 25 listopada.",
+   "stan": "sporne",
+   "zr": [
+    1
+   ]
+  },
+  {
+   "f": "Fortitude North udawała przygotowania do ataku na Norwegię ze Szkocji. Brytyjska 4. Armia istniała tam głównie w fałszywych rozmowach radiowych.",
+   "stan": "potwierdzone",
+   "zr": [
+    3,
+    4
+   ]
+  }
+ ],
+ "realia": [
+  {
+   "co": "Garbo i 27 wymyślonych agentów",
+   "ok": true,
+   "uwaga": "Tyle było ich w 1944 r. Niektóre artykuły podają inne liczby, ale 27 mają English Heritage i autor z The National Archives."
+  },
+  {
+   "co": "Komitet XX (Twenty Committee)",
+   "ok": true,
+   "uwaga": "Rzymskie XX to po angielsku także „double cross”, czyli podwójny krzyż lub oszustwo. Przewodniczył John Masterman. Źródła: https://hockeymuseum.org/sir-john-masterman-and-mi5s-twenty-committee/ oraz https://warfarehistorynetwork.com/article/how-juan-pujol-garcia-garbo-made-d-day-invasion-happen/"
+  },
+  {
+   "co": "fałszywa armia FUSAG Pattona w Kent",
+   "ok": true,
+   "uwaga": "Wokół Dover i w całej południowo-wschodniej Anglii. W FUSAG wpisano też prawdziwe jednostki, więc nie pisać, że wszystko było zmyślone."
+  },
+  {
+   "co": "meldunek w nocy 5/6 czerwca",
+   "ok": true,
+   "uwaga": "Godzina jest sporna: około północy (HistoryNet) albo próba o 3.00, przy czym radiooperator po drugiej stronie odezwał się dopiero rano (https://d-dayinfo.org/en/preparation/garbo-double-agent/)."
+  },
+  {
+   "co": "meldunek z 9 czerwca",
+   "ok": true,
+   "uwaga": "Długi meldunek nadany we wczesnych godzinach rannych. Według jednego źródła nadawanie trwało około dwóch godzin."
+  },
+  {
+   "co": "odznaczenia od obu stron",
+   "ok": true,
+   "uwaga": "Krzyż Żelazny ogłoszono mu przez radio. Klasa jest sporna (źródła podają drugą albo pierwszą), więc pisać po prostu „Krzyż Żelazny”."
+  },
+  {
+   "co": "gumowe czołgi",
+   "ok": true,
+   "uwaga": "Były, ale nie tylko gumowe: także z drewna, płótna i papier-mâché. Najwięcej było makiet barek desantowych. O gumowych: https://warfarehistorynetwork.com/article/operation-fortitude-the-great-deception/"
+  },
+  {
+   "co": "Dover",
+   "ok": true,
+   "uwaga": "Najlepsze miejsce dla fałszywej armii: makiety barek, udawany port paliwowy, fałszywe nadawanie z tuneli zamku."
+  },
+  {
+   "co": "Harwich",
+   "ok": true,
+   "uwaga": "Należy do obszaru oszustwa na wschodnim wybrzeżu, ale potwierdza to tylko jedno opracowanie (https://www.plus-equals.net/docs/Operation%20Fortitude%20South.pdf). Pewniejsze zamienniki z makietami barek: Ramsgate i Hastings."
+  },
+  {
+   "co": "Southampton i Portsmouth",
+   "ok": true,
+   "uwaga": "To porty prawdziwej inwazji, nie fałszywej armii. W zagadce mogą być miejscem prawdziwych wojsk albo tym, co trzeba ukryć. Nie umieszczać tam makiet."
+  },
+  {
+   "co": "Edynburg (Fortitude North)",
+   "ok": true,
+   "uwaga": "Operacją kierowano z zamku w Edynburgu. Celem miała być Norwegia, nie Pas-de-Calais."
+  }
+ ],
+ "notka": "Przed lądowaniem w Normandii alianci chcieli przekonać Niemców, że zaatakują w Pas-de-Calais. Pomagał im Hiszpan Juan Pujol, pseudonim Garbo, który tylko udawał niemieckiego szpiega. Razem z opiekunem z MI5 wymyślił 27 agentów, którzy nigdy nie istnieli. W okolicach Dover stały makiety barek i czołgów rzekomej armii generała Pattona. 9 czerwca 1944 roku Garbo zameldował, że Normandia to tylko podstęp, i Niemcy wstrzymali wysłanie odwodów. Dostał odznaczenia od obu stron.",
+ "zrodla": [
+  {
+   "t": "GARBO: MI5’s Most Extraordinary Double Agent (fragment książki „MI5 Archive: Official Secrets”)",
+   "w": "Mark Dunton, The National Archives / Thames & Hudson",
+   "u": "https://www.thamesandhudson.com/blogs/all-news-features/garbo-mi5-s-most-extraordinary-double-agent"
+  },
+  {
+   "t": "Juan Pujol Garcia, Secret Agent (Blue Plaques)",
+   "w": "English Heritage",
+   "u": "https://www.english-heritage.org.uk/visit/blue-plaques/juan-pujol-garcia/"
+  },
+  {
+   "t": "D-Day Deception: Operation Fortitude South",
+   "w": "Paul Pattison, English Heritage (Dover Castle)",
+   "u": "https://www.english-heritage.org.uk/visit/places/dover-castle/history-and-stories/d-day-deception/"
+  },
+  {
+   "t": "How D-Day’s Operation Overlord Relied on a Two-Pronged Double-Cross",
+   "w": "HistoryNet (Military History Quarterly)",
+   "u": "https://historynet.com/the-secrets-of-overlord/"
+  },
+  {
+   "t": "Deception Plans: Operations Fortitude South and Fortitude North",
+   "w": "East Lothian at War",
+   "u": "https://eastlothianatwar.co.uk/Deception%20Plans.html"
+  }
+ ]
+}

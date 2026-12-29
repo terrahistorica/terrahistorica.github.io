@@ -1,0 +1,185 @@
+{
+ "id": "berlin61",
+ "fakty": [
+  {
+   "f": "Martwa skrzynka kontaktowa (niem. „toter Briefkasten”, ang. „dead drop”) to dobrze ukryta skrytka, przez którą przekazywano wiadomości, materiały, pieniądze i sprzęt. Agent i kurier nie musieli się spotykać.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "f": "Umówiony znak pokazywał, że skrytka jest zapełniona, a inny znak, że ją opróżniono. Stasi wymagała też zabezpieczenia, które zdradzało, czy przy skrytce był ktoś obcy.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    2
+   ]
+  },
+  {
+   "f": "Typowe miejsca na skrytkę: pod kamieniem albo ławką, za obluzowaną cegłą, w dziuplastym drzewie. Znakiem mogła być kreska kredą na murze.",
+   "stan": "niepotwierdzone",
+   "zr": [
+    2
+   ]
+  },
+  {
+   "f": "Stasi używała też skrytek w pociągach.",
+   "stan": "niepotwierdzone",
+   "zr": [
+    0
+   ]
+  },
+  {
+   "f": "Do 13 sierpnia 1961 agenci zachodnich wywiadów z NRD mogli spotykać się ze swoimi oficerami osobiście w Berlinie Zachodnim. Jeden z agentów CIA spotykał się z nimi do budowy muru w zachodnioberlińskich lokalach, głównie przy Sonnenallee, a później używał martwych skrzynek, szyfrowanych listów i radia.",
+   "stan": "potwierdzone",
+   "zr": [
+    3,
+    4
+   ]
+  },
+  {
+   "f": "Zachodnie wywiady przygotowywały martwe skrzynki jeszcze przed murem, na wypadek zamknięcia granicy. Po zamknięciu granicy służyły im głównie do dostarczania agentom pieniędzy i sprzętu. Według Stasi takiej skrytki używano tylko raz, a jej położenie podawano agentowi przez radio.",
+   "stan": "potwierdzone",
+   "zr": [
+    3,
+    4
+   ]
+  },
+  {
+   "f": "W latach 1949–1961 z NRD wyjechało na Zachód około 2,7 mln ludzi (bpb podaje 2,7–3 mln).",
+   "stan": "potwierdzone",
+   "zr": [
+    5,
+    6,
+    9
+   ]
+  },
+  {
+   "f": "W samym lipcu 1961 uciekło około 30 tysięcy ludzi. Od 12 sierpnia godz. 8 do 13 sierpnia godz. 8 w ośrodku Marienfelde zapisano około 2400 uciekinierów (tę drugą liczbę podaje jedno źródło).",
+   "stan": "potwierdzone",
+   "zr": [
+    6,
+    7
+   ]
+  },
+  {
+   "f": "W nocy z 12 na 13 sierpnia 1961 NRD zamknęła granicę z Berlinem Zachodnim: najpierw drut kolczasty i betonowe słupy, potem mur.",
+   "stan": "potwierdzone",
+   "zr": [
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  {
+   "f": "13 sierpnia zostawiono 13 przejść między sektorami. Przerwano też połączenia S-Bahn i U-Bahn. W Berlinie Wschodnim metro zatrzymywało się tylko na stacji Friedrichstraße, a pociągi S-Bahn kończyły tam bieg.",
+   "stan": "potwierdzone",
+   "zr": [
+    8,
+    10
+   ]
+  },
+  {
+   "f": "Od 23 sierpnia 1961 było otwartych już tylko siedem przejść.",
+   "stan": "potwierdzone",
+   "zr": [
+    6,
+    8
+   ]
+  }
+ ],
+ "realia": [
+  {
+   "co": "martwa skrzynka kontaktowa",
+   "ok": true,
+   "uwaga": "Pasuje. W zagadce najlepiej dać jesień 1961, po zamknięciu granicy: wtedy skrytki stały się dla zachodnich wywiadów ważniejsze. Przed 13 sierpnia łatwiej było się po prostu spotkać w Berlinie Zachodnim."
+  },
+  {
+   "co": "przejście / dworzec Friedrichstraße",
+   "ok": true,
+   "uwaga": "Pasuje. Po 13 sierpnia to jedyna stacja w Berlinie Wschodnim, na której zatrzymywały się pociągi zachodniego metra i S-Bahn."
+  },
+  {
+   "co": "park Tiergarten jako miejsce skrytki",
+   "ok": true,
+   "uwaga": "Prawdopodobne (skrytki pod ławką lub w drzewie są typowe), ale nie znalazłem źródła na konkretną skrytkę w Tiergarten. W notce nie pisać, że tam była."
+  },
+  {
+   "co": "metro i S-Bahn",
+   "ok": true,
+   "uwaga": "Pasuje: archiwum Stasi wymienia skrytki w pociągach. Po 13 sierpnia linie są przerwane, więc agent nie przejedzie już metrem między sektorami tak jak wcześniej."
+  },
+  {
+   "co": "mur",
+   "ok": true,
+   "uwaga": "Przed 13 sierpnia 1961 muru nie ma. Tuż po tej dacie to głównie drut kolczasty i zapory."
+  },
+  {
+   "co": "kreda na murze jako znak",
+   "ok": true,
+   "uwaga": "Typowy znak według Crypto Museum (jedno źródło)."
+  }
+ ],
+ "notka": "Martwa skrzynka to ukryta skrytka, w której szpieg zostawiał wiadomość, a kurier zabierał ją później. Dzięki temu nigdy się nie spotykali. Umówiony znak mówił, że skrytka jest pełna albo już pusta. Do sierpnia 1961 agenci z NRD mogli po prostu pojechać do Berlina Zachodniego i spotkać się tam ze swoim oficerem. W nocy z 12 na 13 sierpnia 1961 NRD zamknęła granicę i zaczęła budować mur. Od tej pory szpiedzy częściej korzystali ze skrytek, szyfrowanych listów i radia.",
+ "zrodla": [
+  {
+   "t": "Toter Briefkasten (TBK) – MfS-Lexikon",
+   "w": "Bundesarchiv, Stasi-Unterlagen-Archiv (H. Müller-Enbergs)",
+   "u": "https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/toter-briefkandreas-schmidten-tbk/"
+  },
+  {
+   "t": "Kurier – MfS-Lexikon",
+   "w": "Bundesarchiv, Stasi-Unterlagen-Archiv (G. Herbstritt)",
+   "u": "https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/kurier/"
+  },
+  {
+   "t": "Dead drop",
+   "w": "Crypto Museum",
+   "u": "https://www.cryptomuseum.com/covert/deaddrop/"
+  },
+  {
+   "t": "Exploiting and Securing the Open Border in Berlin: the Western Secret Services, the Stasi, and the Second Berlin Crisis, 1958–1961",
+   "w": "Paul Maddrell, Wilson Center (CWIHP Working Paper 58)",
+   "u": "https://www.wilsoncenter.org/sites/default/files/media/documents/publication/CWIHPWP58_maddrell.pdf"
+  },
+  {
+   "t": "Spione im ZK. Der Fall Arno Heine (ZdF 14/2003)",
+   "w": "Zeitschrift des Forschungsverbundes SED-Staat, Freie Universität Berlin",
+   "u": "https://zeitschrift-fsed.fu-berlin.de/index.php/zfsed/article/download/149/690"
+  },
+  {
+   "t": "Vor 60 Jahren: Bau der Berliner Mauer",
+   "w": "Bundeszentrale für politische Bildung",
+   "u": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/337560/vor-60-jahren-bau-der-berliner-mauer/"
+  },
+  {
+   "t": "Bau der Berliner Mauer",
+   "w": "Landeszentrale für politische Bildung Baden-Württemberg",
+   "u": "https://www.lpb-bw.de/mauerbau"
+  },
+  {
+   "t": "Chronicle: 13 August 1961",
+   "w": "Chronik der Mauer (bpb, Deutschlandradio, ZZF)",
+   "u": "https://www.chronik-der-mauer.de/en/chronicle/182142/13-august-1961"
+  },
+  {
+   "t": "Tätigkeitsbericht der West-Berliner Schutzpolizei, August 1961",
+   "w": "Chronik der Mauer (dokument)",
+   "u": "https://www.chronik-der-mauer.de/system/files/dokument_pdf/62573_mauchro61-08-00_Taetigkeitsbericht_W_Bln_Schutzpolizei_.pdf"
+  },
+  {
+   "t": "Das geteilte Berlin (Dokumentenheft 20)",
+   "w": "Bundesarchiv, Stasi-Unterlagen-Archiv",
+   "u": "https://www.bundesarchiv.de/assets/bundesarchiv/de/Publikationen/dh_20_das-geteilte-berlin_barrierefrei_reduziert.pdf"
+  },
+  {
+   "t": "Kalenderblatt: Mauerbau, 13. August 1961",
+   "w": "Deutscher Bundestag",
+   "u": "https://www.bundestag.de/dokumente/textarchiv/2021/kw32-kalenderblatt-mauerbau-436214"
+  }
+ ]
+}

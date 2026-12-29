@@ -1,0 +1,198 @@
+{
+ "id": "poczta",
+ "fakty": [
+  {
+   "f": "Pierwszą pocztę harcerską zorganizował 2 sierpnia 1944 r. harcmistrz Kazimierz Grenda w Śródmieściu-Południu.",
+   "stan": "niepotwierdzone",
+   "zr": [
+    0
+   ]
+  },
+  {
+   "f": "Poczta harcerska dla powstańczej Warszawy działała od 6 sierpnia 1944 r.; tego dnia pojawiły się pierwsze stemple „Poczta Harcerska” z lilijką.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "f": "Główny urząd mieścił się przy ul. Świętokrzyskiej 28.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1
+   ]
+  },
+  {
+   "f": "Inne urzędy wymieniane w obu wykazach: Szpitalna, Wilcza, plac Napoleona, Okólnik, Czerniakowska. Resztę listy źródła podają różnie (Krasickiego i Żelazna albo Złota i Tyniecka).",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1
+   ]
+  },
+  {
+   "f": "Skrzynki na listy ustawiono w 40 punktach miasta. Istnienie specjalnych skrzynek potwierdza też wystawa z zachowaną skrzynką; sama liczba 40 pochodzi z jednego źródła.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    3
+   ]
+  },
+  {
+   "f": "List mógł mieć najwyżej 25 słów (Poczta Polska zaznacza, że tak było na początku).",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "f": "Listy cenzurowano, żeby nie zdradzić wrogowi wiadomości wojskowych.",
+   "stan": "niepotwierdzone",
+   "zr": [
+    0
+   ]
+  },
+  {
+   "f": "Listonoszami byli głównie zawiszacy, najmłodsi harcerze Szarych Szeregów (12–14 lat).",
+   "stan": "potwierdzone",
+   "zr": [
+    1,
+    2
+   ]
+  },
+  {
+   "f": "Listy wędrowały przez barykady i kanałami.",
+   "stan": "potwierdzone",
+   "zr": [
+    3,
+    4
+   ]
+  },
+  {
+   "f": "Liczba przesyłek w całym powstaniu: szacunki mówią o ok. 200 tys. (Poczta Polska) albo prawie 150 tys. (reżyser filmu dokumentalnego). Dokładnych danych brak.",
+   "stan": "sporne",
+   "zr": [
+    1,
+    4
+   ]
+  },
+  {
+   "f": "Dziennie przenoszono 3–6 tys. przesyłek (dzieje.pl) lub ok. 6 tys. (Poczta Polska); 13 sierpnia miało wpłynąć 10 tys. listów.",
+   "stan": "sporne",
+   "zr": [
+    0,
+    1
+   ]
+  },
+  {
+   "f": "Pocztę harcerską włączono potem do Poczty Polowej AK – pod koniec sierpnia lub we wrześniu.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1
+   ]
+  },
+  {
+   "f": "Doręczanie było zasadniczo bezpłatne; chętnie przyjmowano książki, opatrunki i żywność dla rannych.",
+   "stan": "niepotwierdzone",
+   "zr": [
+    0
+   ]
+  },
+  {
+   "f": "Listy dawały ludziom odciętym od rodzin wiadomość, że bliscy żyją.",
+   "stan": "potwierdzone",
+   "zr": [
+    2,
+    5
+   ]
+  },
+  {
+   "f": "Pierwszy stempel wycięto z przekrojonego ziemniaka.",
+   "stan": "niepotwierdzone",
+   "zr": [
+    0
+   ]
+  }
+ ],
+ "realia": [
+  {
+   "co": "skrzynki pocztowe w dzielnicach Śródmieścia",
+   "ok": true,
+   "uwaga": "Tak. Urzędy na pewno przy: Świętokrzyskiej 28, Szpitalnej, Wilczej, placu Napoleona, Okólniku, Czerniakowskiej. Uwaga: Czerniakowska i Okólnik to raczej Czerniaków i Powiśle."
+  },
+  {
+   "co": "listonosze-harcerze",
+   "ok": true,
+   "uwaga": "Tak, zawiszacy, zwykle 12–14 lat."
+  },
+  {
+   "co": "listy do 25 słów",
+   "ok": true,
+   "uwaga": "Tak."
+  },
+  {
+   "co": "cenzura",
+   "ok": true,
+   "uwaga": "Tak, opisana wprost w jednym z użytych źródeł. W notce pominięta."
+  },
+  {
+   "co": "przejścia przez barykady",
+   "ok": true,
+   "uwaga": "Tak."
+  },
+  {
+   "co": "przejścia przez piwnice",
+   "ok": false,
+   "uwaga": "Dla listonoszy nie potwierdzone wprost. Lepiej: barykady i kanały."
+  },
+  {
+   "co": "poczta główna, Świętokrzyska 28",
+   "ok": true,
+   "uwaga": "Tak, w dwóch źródłach."
+  },
+  {
+   "co": "sierpień–wrzesień 1944",
+   "ok": true,
+   "uwaga": "Najlepiej po 6 sierpnia. Od końca sierpnia nazwa zmienia się na Pocztę Polową."
+  }
+ ],
+ "notka": "W czasie powstania warszawskiego naprawdę działała poczta harcerska. Od 6 sierpnia 1944 roku listy nosili głównie zawiszacy, czyli harcerze w wieku około 12–14 lat. Główny urząd był przy ulicy Świętokrzyskiej 28, a w mieście ustawiono specjalne skrzynki. List miał mieć najwyżej 25 słów. Przesyłki wędrowały przez barykady, a nawet kanałami. Dzięki nim rodziny rozdzielone przez walki dowiadywały się, że bliscy żyją.",
+ "zrodla": [
+  {
+   "t": "Bokiewicz: Harcerska Poczta w powstaniu – kluczowa dla utrzymania łączności",
+   "w": "dzieje.pl (Muzeum Historii Polski / PAP)",
+   "u": "https://dzieje.pl/node/17048"
+  },
+  {
+   "t": "Postal heroes in the Warsaw Uprising",
+   "w": "Poczta Polska",
+   "u": "https://www.poczta-polska.pl/en/news/pocztowi-bohaterowie-w-powstaniu-warszawskim/"
+  },
+  {
+   "t": "Zawiszacy – najmłodsi harcerze Powstania Warszawskiego (pakiet edukacyjny)",
+   "w": "Muzeum Powstania Warszawskiego",
+   "u": "https://f.1944.pl/UserFiles/0/8/a/08a2dd84b852c713c4e3347db05b309f.pdf"
+  },
+  {
+   "t": "Listy z Powstania 44 w Muzeum Poczty",
+   "w": "Urząd Miejski Wrocławia, o wystawie Muzeum Poczty i Telekomunikacji",
+   "u": "https://www.wroclaw.pl/kultura/listy-z-powstania-44-w-muzeum-poczty"
+  },
+  {
+   "t": "Losy z torby",
+   "w": "Rzeczpospolita",
+   "u": "https://www.rp.pl/film/art6887601-losy-z-torby"
+  },
+  {
+   "t": "We commemorated more postmen who fought in the Warsaw Uprising",
+   "w": "Poczta Polska",
+   "u": "https://www.poczta-polska.pl/en/news/upamietnilismy-kolejnych-pocztowcow-ktorzy-walczyli-w-powstaniu-warszawskim/"
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "id": "banknoty",
+ "fakty": [
+  {
+   "f": "Artur Alves dos Reis podrobił umowy i upoważnienia Banku Portugalii. Na ich podstawie londyńska drukarnia Waterlow & Sons wydrukowała prawdziwym sprzętem banknoty 500 escudo z Vasco da Gamą.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "f": "Oszuści twierdzili, że pieniądze są na tajną pożyczkę dla portugalskiej Angoli i dlatego sprawa musi być poufna.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "f": "Rozmowy z drukarnią zaczął 4 grudnia 1924 Holender Karel Marang. Pierwszą partię odebrano w lutym 1925.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1,
+    4
+   ]
+  },
+  {
+   "f": "Wydrukowano 580 tysięcy banknotów: około 200 tysięcy w lutym i marcu 1925 oraz około 380 tysięcy od sierpnia do listopada 1925. Wiele opracowań podaje tylko 200 tysięcy z pierwszego zamówienia.",
+   "stan": "sporne",
+   "zr": [
+    0,
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "f": "490 tysięcy z nich miało numery takie same jak prawdziwe banknoty.",
+   "stan": "niepotwierdzone",
+   "zr": [
+    1
+   ]
+  },
+  {
+   "f": "Reis założył bank Angola e Metrópole (LSE: czerwiec 1925), żeby wprowadzać banknoty do obiegu, i skupował akcje Banku Portugalii.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1
+   ]
+  },
+  {
+   "f": "Na początku grudnia 1925 podejrzenia padły na interesy banku Angola e Metrópole w Porto. W nocy z 5 na 6 grudnia w oddziale Banku Portugalii w Porto znaleziono cztery pary banknotów o tych samych numerach.",
+   "stan": "potwierdzone",
+   "zr": [
+    1,
+    4
+   ]
+  },
+  {
+   "f": "Reisa aresztowano na początku grudnia 1925 na statku lub zaraz po powrocie z Angoli do Lizbony. 6 grudnia bank postanowił wycofać wszystkie banknoty 500 escudo tego wzoru.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1,
+    4
+   ]
+  },
+  {
+   "f": "W maju 1930 Reisa skazano na 20 lat. Wyszedł w maju 1945, zmarł w 1955.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "f": "Bank Portugalii pozwał drukarnię w Londynie. W kwietniu 1932 Izba Lordów przyznała mu 610 392 funty.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1
+   ]
+  }
+ ],
+ "realia": [
+  {
+   "co": "rok 1925",
+   "ok": true,
+   "uwaga": "Pasuje: druk i puszczanie w obieg luty–listopad 1925, wykrycie 4–6 grudnia 1925."
+  },
+  {
+   "co": "banknoty 500 escudo z Vasco da Gamą, drukarnia Waterlow & Sons",
+   "ok": true,
+   "uwaga": "Potwierdzone. Drukowano je z prawdziwych płyt, więc były nie do odróżnienia."
+  },
+  {
+   "co": "Banco Angola e Metrópole",
+   "ok": true,
+   "uwaga": "Działa dopiero od połowy 1925. W zagadce z wiosny 1925 jeszcze go nie ma."
+  },
+  {
+   "co": "wykrycie w Porto po podwójnych numerach",
+   "ok": true,
+   "uwaga": "Potwierdzone. Dobra wskazówka do zagadki: dwa banknoty o tym samym numerze."
+  },
+  {
+   "co": "liczba banknotów",
+   "ok": true,
+   "uwaga": "Pisać 580 tysięcy (wyrok Izby Lordów). Liczba 200 tysięcy to tylko pierwsza partia."
+  },
+  {
+   "co": "wyrok",
+   "ok": true,
+   "uwaga": "20 lat, maj 1930. Miejsce procesu pominąć, bo źródła nie są zgodne."
+  },
+  {
+   "co": "proces w Londynie",
+   "ok": true,
+   "uwaga": "Zakończony w kwietniu 1932 w Izbie Lordów. To sprawa cywilna banku przeciw drukarni, a nie proces Reisa."
+  }
+ ],
+ "notka": "Alves dos Reis nie fałszował banknotów, tylko dokumenty. Podrobił umowy Banku Portugalii i zamówił pieniądze w londyńskiej drukarni, która drukowała dla banku naprawdę. Dostał kilkaset tysięcy banknotów po 500 escudo. W grudniu 1925 w Porto znaleziono pary banknotów o tych samych numerach i oszustwo się wydało. Reis dostał w 1930 roku 20 lat więzienia. Bank Portugalii wygrał też proces z drukarnią w Londynie.",
+ "zrodla": [
+  {
+   "t": "The Effects of the 1925 Portuguese Bank Note Crisis (Working Paper 82/04)",
+   "w": "Henry Wigan, London School of Economics",
+   "u": "https://www.lse.ac.uk/asset-library/information/wp8204.pdf"
+  },
+  {
+   "t": "Waterlow & Sons Ltd v Banco de Portugal [1932] UKHL 1 (tekst wyroku)",
+   "w": "Izba Lordów, przedruk LawCare Nigeria",
+   "u": "https://lawcarenigeria.com/waterlow-sons-ltd-v-banco-de-portugal-1932-ukhl-1-28-april-1932/"
+  },
+  {
+   "t": "Stranger than Fiction: The Portuguese Bank Note Crisis of 1925",
+   "w": "Paper Money Guaranty (PMG)",
+   "u": "https://www.pmgnotes.com/news/article/7138/The-Portuguese-Bank-Note-Crisis-of-1925/"
+  },
+  {
+   "t": "Portugal, 500 escudos 1922 – opis aukcyjny",
+   "w": "Spink",
+   "u": "https://www.spink.com/lot/24300000485"
+  },
+  {
+   "t": "Artur Alves dos Reis – the man who almost broke the Bank of Portugal",
+   "w": "Essential Business (Portugalia)",
+   "u": "https://www.essential-business.pt/2025/12/31/artur-alves-dos-reis-the-man-who-almost-broke-the-bank-of-portugal/"
+  }
+ ]
+}

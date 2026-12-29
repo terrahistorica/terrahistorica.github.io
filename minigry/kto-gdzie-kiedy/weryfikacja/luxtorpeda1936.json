@@ -1,0 +1,30 @@
+{
+  "id": "luxtorpeda1936",
+  "fakty": [
+    { "f": "W 1936 r. Luxtorpeda przejechała z Krakowa do Zakopanego w 2 godziny 18 minut.", "stan": "potwierdzone", "zr": [0, 1, 2, 3] },
+    { "f": "Był to przejazd pokazowy, nie zwykły kurs; według jednego źródła odbył się bez pasażerów i bez postojów.", "stan": "niepotwierdzone", "zr": [0, 1] },
+    { "f": "W zwykłym kursie przejazd trwał około 2 godzin 43 minut (jedno otwarte źródło).", "stan": "niepotwierdzone", "zr": [0] },
+    { "f": "Luxtorpeda to opływowy wagon spalinowy, którego pasażerowie jechali w jednym pojeździe, bez parowozu.", "stan": "potwierdzone", "zr": [0, 2, 4] },
+    { "f": "PKP miały sześć takich wagonów: jeden austriacki (Austro-Daimler-Puch) i pięć zbudowanych w Fabloku w Chrzanowie.", "stan": "potwierdzone", "zr": [0, 4] },
+    { "f": "Żaden wagon się nie zachował; część zniszczono w czasie wojny, ostatnie zezłomowano w latach 50.", "stan": "potwierdzone", "zr": [0, 4] },
+    { "f": "Trasa do Zakopanego prowadzi przez Skawinę, Kalwarię, Suchą, Chabówkę i Nowy Targ; odcinki powstały w latach 1884 i 1899.", "stan": "potwierdzone", "zr": [5, 6, 7] }
+  ],
+  "realia": [
+    { "co": "Rekord 1936, 2 godz. 18 min", "ok": true, "uwaga": "Pasuje. Dokładnej daty dziennej nie potwierdziłem; nie podawać jej." },
+    { "co": "Zwykły czas przejazdu", "ok": true, "uwaga": "Pisać „prawie trzy godziny” lub „ok. 2 godz. 45 min”. Zwykłego rozkładu z 1936 r. nie widziałem. Zagadka nie powinna mieszać zwykłego kursu z rekordowym." },
+    { "co": "Stacje Skawina, Kalwaria, Sucha, Chabówka, Nowy Targ", "ok": true, "uwaga": "Kolejność zgodna z linią. W 1936 pociąg zmieniał kierunek w Suchej i w Chabówce (łącznice są dopiero z XXI w.). Nazwy stacji: „Sucha” (dziś Sucha Beskidzka), „Kalwaria” (dzisiejsza nazwa Kalwaria Zebrzydowska Lanckorona jest powojenna/późniejsza). Godzin przejazdu przez stacje nie potwierdziłem." },
+    { "co": "Pojazd i liczba sztuk", "ok": true, "uwaga": "Sześć wagonów (1 + 5). Pojemność ok. 56 miejsc to jedno źródło." },
+    { "co": "Linia elektryczna", "ok": false, "uwaga": "Jeśli w zagadce są druty nad torami, usunąć: elektryfikacja dopiero w 1975 r. Luxtorpeda była spalinowa." }
+  ],
+  "notka": "Luxtorpeda to opływowy wagon spalinowy, który woził pasażerów po Polsce w latach trzydziestych. W 1936 roku przejechał z Krakowa do Zakopanego w 2 godziny i 18 minut. Droga prowadzi między innymi przez Skawinę, Suchą, Chabówkę i Nowy Targ. PKP miały sześć takich wagonów, w tym pięć zbudowanych w Chrzanowie. Żaden nie przetrwał do naszych czasów.",
+  "zrodla": [
+    { "t": "Luxtorpeda znów na polskich torach w cyfrowej rekonstrukcji", "w": "Auto Świat", "u": "https://www.auto-swiat.pl/wiadomosci/aktualnosci/luxtorpeda-znow-na-polskich-torach-w-cyfrowej-rekonstrukcji/t97fxew" },
+    { "t": "Z Krakowa do Zakopanego szybciej niż Luxtorpeda?", "w": "Radio Kraków", "u": "https://www.radiokrakow.pl/aktualnosci/nowy-sacz/podhale/krakowa-do-zakopanego-szybciej-niz-luxtorpeda" },
+    { "t": "40 lat temu do Zakopanego wjechał ostatni kursowy parowóz", "w": "Radio Kraków", "u": "https://www.radiokrakow.pl/aktualnosci/zakopane/40-lat-temu-do-zakopanego-wjechal-ostatni-kursowy-parowoz-archiwalne-zdjecia" },
+    { "t": "Historia linii kolejowej Kraków–Zakopane i rekord Luxtorpedy", "w": "Onet Podróże", "u": "https://podroze.onet.pl/ciekawe/historia-linii-kolejowej-krakow-zakopane-i-rekord-predkosci-pociagu-luxtorpeda/1v93sn4" },
+    { "t": "Luxtorpeda (w 1936 r.)", "w": "dzieje.pl (PAP)", "u": "https://dzieje.pl/node/166877" },
+    { "t": "Pociągiem do Zakopanego. To nie takie proste", "w": "Raport CSR", "u": "https://raportcsr.pl/pociagiem-do-zakopanego-nie-takie-to-proste/" },
+    { "t": "Modernizacja linii kolejowej Skawina–Sucha Beskidzka", "w": "Inżynier Budownictwa", "u": "https://inzynierbudownictwa.pl/modernizacja-linii-kolejowej-skawina-sucha-beskidzka/" },
+    { "t": "Wielka Transwersalna", "w": "Małopolska To Go", "u": "https://malopolskatogo.pl/archiwum/artykuly/162/wielka-transwersalna" }
+  ]
+}

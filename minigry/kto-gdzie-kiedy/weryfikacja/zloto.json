@@ -1,0 +1,187 @@
+{
+ "id": "zloto",
+ "fakty": [
+  {
+   "f": "W pierwszych dniach września 1939 r. zaczęto wywozić złoto z Warszawy autobusami i samochodami (dokładne daty, 4 i 5 września, podaje źródło nr 0).",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    4
+   ]
+  },
+  {
+   "f": "Ile złota wywieziono: źródła podają od 70 do ok. 80 ton (70 t – nr 2; 75 t załadowane w Śniatynie i ponad 79 t ogółem – nr 1; prawie 80 t – nr 3).",
+   "stan": "sporne",
+   "zr": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "f": "Część złota była już przed ewakuacją w oddziałach banku w Brześciu, Lublinie, Siedlcach i Zamościu.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1
+   ]
+  },
+  {
+   "f": "Transport szedł przez Lublin i Łuck do Śniatynia przy granicy z Rumunią.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "f": "W nocy z 13 na 14 września w Śniatyniu złoto ruszyło pociągiem do Konstancy (dziewięć wagonów).",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "f": "W Konstancy załadowano je na niewielki tankowiec „Eocene”, który popłynął do Stambułu.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "f": "Ze Stambułu złoto pojechało koleją przez Turcję i Syrię do Bejrutu, a stamtąd francuskimi okrętami do Tulonu; potem trafiło do Nevers.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "f": "W czerwcu 1940 r. Francuzi wywieźli złoto do Dakaru, a potem w głąb Afryki, do Kayes (dziś Mali). Bank Polski odzyskał je w 1944 r.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1
+   ]
+  },
+  {
+   "f": "Transportem kierowali Henryk Floyar-Rajchman (do Śniatynia) i Ignacy Matuszewski (dalej do Francji); organizował też Adam Koc.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    2,
+    4
+   ]
+  },
+  {
+   "f": "Halina Konopacka, mistrzyni olimpijska z 1928 r. i żona Matuszewskiego, sama prowadziła jeden z pojazdów konwoju. Jedno źródło mówi o autobusie, drugie o ostatnim pojeździe kolumny.",
+   "stan": "potwierdzone",
+   "zr": [
+    3,
+    4
+   ]
+  }
+ ],
+ "realia": [
+  {
+   "co": "ile ton",
+   "ok": false,
+   "uwaga": "Nie podawać jednej liczby. Bezpiecznie: „od 70 do 80 ton”."
+  },
+  {
+   "co": "autobusy i ciężarówki z Warszawy",
+   "ok": false,
+   "uwaga": "Lepiej „autobusy i samochody osobowe”. Według źródła nr 4 ciężarówki zarezerwowało wojsko; ciężarówki wymienia tylko ogólnie źródło nr 1."
+  },
+  {
+   "co": "Brześć",
+   "ok": true,
+   "uwaga": "Jeden z magazynów złota, ale nie przystanek głównej kolumny Warszawa–Lublin–Łuck. 4 września pojechało tam z Warszawy 15 ton (źródło nr 0)."
+  },
+  {
+   "co": "Łuck",
+   "ok": true,
+   "uwaga": "Postój od nocy 7/8 września."
+  },
+  {
+   "co": "Śniatyn",
+   "ok": true,
+   "uwaga": "Przeładunek na pociąg 13 września. W źródłach także pisownia „Śniatyń”."
+  },
+  {
+   "co": "Konstanca",
+   "ok": true,
+   "uwaga": "Pociąg dotarł 15 września."
+  },
+  {
+   "co": "statek „Eocene”",
+   "ok": true,
+   "uwaga": "Mały tankowiec, dowodził kapitan Brett (nazwisko tylko w źródle nr 0)."
+  },
+  {
+   "co": "Stambuł",
+   "ok": true,
+   "uwaga": "Statek dotarł 16 września (data w źródle nr 0)."
+  },
+  {
+   "co": "dalej pociągiem do Bejrutu",
+   "ok": true,
+   "uwaga": "Przez Turcję i Syrię; źródło nr 2 podaje, że pociąg kończył bieg w Rayak, skąd złoto trafiło do Bejrutu."
+  },
+  {
+   "co": "Francja",
+   "ok": true,
+   "uwaga": "Port w Tulonie, potem Nevers."
+  },
+  {
+   "co": "Dakar",
+   "ok": true,
+   "uwaga": "Dopiero w 1940 r. Nie pasuje do zagadki z września 1939."
+  },
+  {
+   "co": "Halina Konopacka za kierownicą autobusu",
+   "ok": true,
+   "uwaga": "Potwierdzone; szczegóły różnią się między źródłami."
+  },
+  {
+   "co": "Matuszewski, Floyar-Rajchman",
+   "ok": true,
+   "uwaga": "Kierowali transportem na kolejnych odcinkach."
+  }
+ ],
+ "notka": "We wrześniu 1939 roku Bank Polski wywiózł z kraju od 70 do 80 ton złota. Najpierw jechało autobusami i samochodami przez Lublin i Łuck. W Śniatynie przeładowano je do pociągu, a w Konstancy na mały tankowiec „Eocene”. Ze Stambułu złoto pojechało koleją do Bejrutu, a stamtąd popłynęło do Francji. Jeden z pojazdów konwoju prowadziła Halina Konopacka, mistrzyni olimpijska w rzucie dyskiem. Później złoto trafiło aż do Afryki, a bank odzyskał je w 1944 roku.",
+ "zrodla": [
+  {
+   "t": "Wojenne losy polskiego złota",
+   "w": "Janusz Wróbel, „Biuletyn IPN” 2002, nr 8–9 (portal IPN)",
+   "u": "https://1wrzesnia39.pl/39p/artykuly/43519,Wojenne-losy-polskiego-zlota.html"
+  },
+  {
+   "t": "Jak ocalono 80 ton polskiego złota",
+   "w": "Jan Lande, historia.org.pl (przy okazji wystawy NBP)",
+   "u": "https://historia.org.pl/2015/03/01/jak-ocalono-80-ton-polskiego-zlota/"
+  },
+  {
+   "t": "Ignacy Matuszewski. Oficer, który uratował przed Niemcami polskie rezerwy złota",
+   "w": "Wojtek Duch, historia.org.pl",
+   "u": "https://historia.org.pl/2019/10/07/pulkownik-ignacy-matuszewski-oficer-ktory-uratowal-przed-niemcami-polskie-rezerwy-zlota/"
+  },
+  {
+   "t": "Halina Konopacka",
+   "w": "Polska na Ukrainie, gov.pl",
+   "u": "https://www.gov.pl/web/ukraina/halina-konopacka"
+  },
+  {
+   "t": "Halina Konopacka. Niezwykła kobieta i jej bohaterska misja",
+   "w": "Historia Do Rzeczy",
+   "u": "https://historia.dorzeczy.pl/dwudziestolecie-miedzywojenne/543147/halina-konopacka-niezwykla-kobieta-i-jej-bohaterska-misja.html"
+  }
+ ]
+}

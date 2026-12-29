@@ -1,0 +1,32 @@
+{
+ "id": "wagon1918",
+ "fakty": [
+  {"f": "Rozejm podpisano w wagonie marszałka Focha – przerobionym wagonie restauracyjnym nr 2419D – na leśnej polanie w Rethondes w lesie Compiègne.", "stan": "potwierdzone", "zr": [0, 1, 3]},
+  {"f": "Podpis padł nad ranem 11 listopada 1918: muzeum w Rethondes podaje godz. 5:15, inne źródła ok. 5:00.", "stan": "sporne", "zr": [0, 2, 3]},
+  {"f": "Rozejm wszedł w życie o godz. 11:00 tego samego dnia.", "stan": "potwierdzone", "zr": [0, 2, 3]},
+  {"f": "Delegacji niemieckiej przewodził Matthias Erzberger; byli w niej też Oberndorff, Winterfeldt i Vanselow. Po stronie aliantów m.in. Foch, Weygand i brytyjski admirał Wemyss.", "stan": "potwierdzone", "zr": [1, 3]},
+  {"f": "Niemcy dostali warunki w pierwszych dniach rozmów (8 listopada) i mieli 72 godziny na odpowiedź.", "stan": "potwierdzone", "zr": [2, 4]},
+  {"f": "Wagon Focha służył mu za biuro, ze stołami i mapami.", "stan": "potwierdzone", "zr": [4, 3]},
+  {"f": "Wygląd stołu i dokładne rozsadzenie osób przy nim.", "stan": "niepotwierdzone", "zr": []},
+  {"f": "W 1940 r. Hitler kazał w tym samym wagonie przyjąć kapitulację Francji, a potem wywieźć go do Niemiec; wagon spłonął w 1945 r. w Turyngii.", "stan": "potwierdzone", "zr": [0, 5]},
+  {"f": "Jak spłonął: muzeum w Compiègne pisze o przypadkowym pożarze na stacji Crawinkel, inne źródło – że podpalili go esesmani.", "stan": "sporne", "zr": [6, 5]}
+ ],
+ "realia": [
+  {"co": "Godzina podpisu ok. 5:10–5:20", "ok": true, "uwaga": "Lepiej pisać „po piątej” lub „ok. 5:15”; część źródeł podaje 5:00."},
+  {"co": "Wejście w życie 11:00", "ok": true, "uwaga": ""},
+  {"co": "Wagon", "ok": true, "uwaga": "Nr 2419D. Obecny wagon w muzeum to inny egzemplarz z tej samej serii."},
+  {"co": "Kto siedział, wygląd stołu", "ok": false, "uwaga": "Układ miejsc i wygląd stołu niepotwierdzone – nie opierać na nich zagadki jako na fakcie."},
+  {"co": "Ile trwały rozmowy", "ok": true, "uwaga": "Od 8 do 11 listopada (ok. trzech dni, limit 72 godzin). Długości ostatniej sesji nie potwierdzono."},
+  {"co": "Los wagonu", "ok": true, "uwaga": "Zniszczony w 1945; okoliczności sporne."}
+ ],
+ "notka": "Rozejm podpisano nad ranem 11 listopada 1918 roku w wagonie marszałka Focha, stojącym w lesie pod Compiègne. Niemieckiej delegacji przewodził Matthias Erzberger. Ogień miał ustać o jedenastej tego samego dnia. W 1940 roku Hitler kazał w tym samym wagonie przyjąć kapitulację Francji. Oryginał spłonął w Niemczech w 1945 roku.",
+ "zrodla": [
+  {"t": "Le wagon de l'Armistice", "w": "Mémorial de l'Armistice (Rethondes)", "u": "https://www.musee-armistice-14-18.fr/visiter-le-memorial/le-museum/le-wagon-de-larmistice/"},
+  {"t": "1918 armistices, episode 11", "w": "Musée de l'Armée (Paryż)", "u": "https://actualites.musee-armee.fr/expositions-en/1918-armistices-episode-11/?lang=en"},
+  {"t": "Armistice", "w": "National WWI Museum and Memorial", "u": "https://www.theworldwar.org/learn/about-wwi/armistice"},
+  {"t": "L'Armistice 1918", "w": "Mémorial de l'Armistice", "u": "https://www.musee-armistice-14-18.fr/comprendre-lhistoire/larmistice-1918/"},
+  {"t": "Relacja niemieckiego delegata z rokowań 5–11 listopada 1918", "w": "FirstWorldWar.com (kopia w Library and Archives Canada)", "u": "https://bac-lac.wayback.archive-it.org/web/20171107155602/http://firstworldwar.com/source/armistice_germandelegate.htm"},
+  {"t": "Pytanie o los wagonu z rozejmu", "w": "Guichet du Savoir (Biblioteka miejska w Lyonie)", "u": "https://www.guichetdusavoir.org/question/voir/59324"},
+  {"t": "Historique du Mémorial", "w": "Mémorial de l'Armistice", "u": "https://www.musee-armistice-14-18.fr/comprendre-lhistoire/historique-du-memorial/"}
+ ]
+}

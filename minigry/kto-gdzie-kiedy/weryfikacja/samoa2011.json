@@ -1,0 +1,26 @@
+{
+ "id": "samoa2011",
+ "fakty": [
+  {"f": "Samoa przeskoczyła z czwartku 29 grudnia prosto na sobotę 31 grudnia 2011 r.; piątku 30 grudnia tam nie było.", "stan": "potwierdzone", "zr": [0, 1]},
+  {"f": "Powodem był handel i kontakty z Australią i Nową Zelandią: premier mówił, że kraj traci w tygodniu dwa dni robocze.", "stan": "potwierdzone", "zr": [0, 1]},
+  {"f": "Czas Samoa zmienił się z UTC−11 na UTC+13, czyli o pełną dobę.", "stan": "potwierdzone", "zr": [0, 1]},
+  {"f": "Razem z Samoa dzień przeskoczyło Tokelau.", "stan": "potwierdzone", "zr": [2, 0]},
+  {"f": "W 1892 r. Samoa zrobiła odwrotną zmianę, pod wpływem handlu z Amerykanami: poniedziałek 4 lipca obchodzono dwa razy.", "stan": "potwierdzone", "zr": [1, 4]},
+  {"f": "Linia zmiany daty biegnie w pobliżu południka 180°, ale z załamaniami ze względów lokalnych; po jej obu stronach obowiązują dwie kolejne daty.", "stan": "potwierdzone", "zr": [3, 4]},
+  {"f": "Po 2011 r. Samoa jest po stronie, na której kolejny dzień zaczyna się wcześniej (UTC+13).", "stan": "potwierdzone", "zr": [0, 1]}
+ ],
+ "realia": [
+  {"co": "30 grudnia 2011 jako dzień, którego nie było", "ok": true, "uwaga": "Skok nastąpił o północy z 29 grudnia."},
+  {"co": "Zmiana z 1892", "ok": true, "uwaga": "Powtórzony dzień: poniedziałek 4 lipca 1892."},
+  {"co": "Tokelau", "ok": true, "uwaga": "Terytorium Nowej Zelandii, zmieniło datę razem z Samoa."},
+  {"co": "Południk 180° i „po jednej stronie jest już jutro”", "ok": true, "uwaga": "„Jutro” jest po zachodniej stronie linii (Azja, Australia, Samoa po 2011). Strona USNO w wersji streszczonej myli nazwy półkul – nie cytować jej w tej sprawie. Linia nie pokrywa się dokładnie z południkiem 180°."}
+ ],
+ "notka": "Samoa przeskoczyła z 29 grudnia 2011 roku od razu na 31 grudnia. Chodziło o to, żeby mieć te same dni robocze co Australia i Nowa Zelandia, z którymi dużo handluje. Tak samo zrobiło Tokelau. W 1892 roku Samoa zmieniła stronę w przeciwnym kierunku i przeżyła 4 lipca dwa razy. Linia zmiany daty biegnie w pobliżu południka 180 stopni, ale w kilku miejscach się wygina.",
+ "zrodla": [
+  {"t": "Samoa to Move the International Dateline", "w": "timeanddate.com", "u": "https://www.timeanddate.com/news/time/samoa-dateline.html"},
+  {"t": "Samoa sacrifices 24 hours to boost trade with its neighbours", "w": "The Irish Times", "u": "https://www.irishtimes.com/news/samoa-sacrifices-24-hours-to-boost-trade-with-its-neighbours-1.16576"},
+  {"t": "Tokelau to switch side of the dateline", "w": "timeanddate.com", "u": "https://www.timeanddate.com/news/time/tokelau-dateline.html"},
+  {"t": "The International Date Line (FAQ)", "w": "U.S. Naval Observatory", "u": "https://aa.usno.navy.mil/faq/international_date"},
+  {"t": "The date line in Alaska and Samoa", "w": "Uniwersytet w Utrechcie (R.H. van Gent)", "u": "https://webspace.science.uu.nl/~gent0113/idl/idl_alaska_samoa.htm"}
+ ]
+}

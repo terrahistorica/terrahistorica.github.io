@@ -1,0 +1,28 @@
+{
+  "id": "szwajcaria1944",
+  "fakty": [
+    { "f": "Szwajcarski zegar kolejowy zaprojektował w 1944 r. Hans Hilfiker, inżynier kolei SBB.", "stan": "potwierdzone", "zr": [0, 1] },
+    { "f": "Czerwoną wskazówkę sekundową w kształcie lizaka zawiadowcy dodano później: najczęściej podaje się 1953 r. (spotyka się też inne daty).", "stan": "sporne", "zr": [1, 0] },
+    { "f": "Wskazówka sekundowa obiega tarczę w 58,5 s i czeka 1,5 s na górze; wtedy przychodzi z zegara głównego impuls, który przesuwa wskazówkę minutową i wyrównuje wszystkie zegary.", "stan": "potwierdzone", "zr": [2, 1] },
+    { "f": "Allen Dulles przyjechał do Berna w listopadzie 1942 r. i kierował tam placówką amerykańskiego wywiadu OSS.", "stan": "potwierdzone", "zr": [3, 4] },
+    { "f": "Do Berna trafiały raporty od Niemców, dyplomatów i uchodźców; wśród źródeł Dullesa był Hans Bernd Gisevius z Abwehry.", "stan": "potwierdzone", "zr": [3, 4] },
+    { "f": "Już przed wojną szwajcarskie koleje były w większości zelektryfikowane: w 1939 r. ok. 74% sieci SBB, na którą przypadało 93% przewozów.", "stan": "potwierdzone", "zr": [5, 6] }
+  ],
+  "realia": [
+    { "co": "Zegar kolejowy Hilfikera w 1944", "ok": true, "uwaga": "Możliwy, ale dopiero jako nowość. W ilu miejscach wisiał w 1944 r., nie potwierdziłem." },
+    { "co": "Czerwona wskazówka sekundowa w 1944", "ok": false, "uwaga": "Usunąć: dodana później (zwykle 1953). W zagadce z 1944 zegar ma mieć tylko wskazówki godzinową i minutową." },
+    { "co": "Zatrzymywanie się sekundnika na pełnej minucie w 1944", "ok": false, "uwaga": "Usunąć z fabuły; można wspomnieć w notce jako późniejszą cechę." },
+    { "co": "Dulles w Bernie od listopada 1942", "ok": true, "uwaga": "Pasuje. Dzień przyjazdu różni się w źródłach (archiwum: 9 listopada); pisać „od listopada 1942”." },
+    { "co": "Zelektryfikowane linie Zurych–Berno–Genewa–Bazylea–Lucerna", "ok": true, "uwaga": "Pasuje: to główne linie, więc pociągi elektryczne są właściwe. Daty elektryfikacji każdego odcinka osobno nie sprawdziłem w otwartym źródle." }
+  ],
+  "notka": "W czasie wojny neutralna Szwajcaria była miejscem pracy wielu wywiadów. Od listopada 1942 roku w Bernie działał Amerykanin Allen Dulles. Szwajcarskie koleje jeździły już wtedy głównie na prąd. W 1944 roku inżynier Hans Hilfiker zaprojektował słynny zegar dworcowy. Czerwoną wskazówkę sekundową, która czeka na pełną minutę, dodano do niego dopiero później.",
+  "zrodla": [
+    { "t": "Time flies: iconic Swiss railway clock turns 75", "w": "SWI swissinfo.ch", "u": "https://www.swissinfo.ch/eng/design-anniversary_time-flies--iconic-swiss-railway-clock-turns-75" },
+    { "t": "Design Moment: Swiss railway clock, 1944", "w": "The Irish Times", "u": "https://www.irishtimes.com/life-and-style/homes-and-property/interiors/design-moment-swiss-railway-clock-1944-1.3097738" },
+    { "t": "Swiss Railway Clock", "w": "Newly Swissed", "u": "https://www.newlyswissed.com/swiss-railway-clock" },
+    { "t": "Allen Dulles and No. 23 Herrengasse, Bern", "w": "U.S. National Archives (blog The Text Message)", "u": "https://text-message.blogs.archives.gov/2012/11/09/allen-dulles-and-no-23-herrengasse-bern-switzerland-1942-1945" },
+    { "t": "The Exploits of Agent 110", "w": "CIA, Center for the Study of Intelligence", "u": "https://cia.gov/resources/csi/static/Exploits-of-Agent-110.pdf" },
+    { "t": "Elektrifizierung", "w": "Historisches Lexikon der Schweiz", "u": "https://hls-dhs-dss.ch/de/articles/013845/2010-09-09/" },
+    { "t": "Electrifying the SBB", "w": "Swiss National Museum (blog)", "u": "https://blog.nationalmuseum.ch/en/2020/05/electrifying-the-sbb/" }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+ "id": "eiffel1912",
+ "fakty": [
+  {"f": "23 maja 1910 r. z Wieży Eiffla zaczęto regularnie nadawać radiowe sygnały czasu.", "stan": "potwierdzone", "zr": [0, 1]},
+  {"f": "Sygnały służyły marynarzom i do wyznaczania długości geograficznej: porównywano czas lokalny z czasem z sygnału.", "stan": "potwierdzone", "zr": [0, 1]},
+  {"f": "Na początku sygnał nadawano w nocy (o północy), wkrótce także w ciągu dnia; jedno źródło podaje południe i północ, drugie północ i od niedługiego czasu godz. 11.", "stan": "sporne", "zr": [0, 1]},
+  {"f": "Prawo z 9 marca 1911 r. ustaliło czas we Francji jako średni czas paryski opóźniony o 9 minut 21 sekund, czyli w praktyce czas Greenwich (bez wymieniania nazwy Greenwich).", "stan": "potwierdzone", "zr": [3, 5]},
+  {"f": "Dzień wejścia zmiany w życie: noc z 10 na 11 marca 1911 (artykuł naukowy mówi o 11 marca); serwis Herodote podaje noc z 18 na 19 marca.", "stan": "sporne", "zr": [3, 5]},
+  {"f": "W październiku 1912 r. (15–23) w Paryżu odbyła się międzynarodowa konferencja o ujednoliceniu czasu; uzgodniono na niej utworzenie Międzynarodowego Biura Godziny (BIH) przy Obserwatorium Paryskim.", "stan": "potwierdzone", "zr": [1, 2]},
+  {"f": "Ziemia obraca się o 15 stopni na godzinę, więc godzina różnicy czasu to 15 stopni długości; na wschodzie południe słoneczne wypada wcześniej.", "stan": "potwierdzone", "zr": [0, 4]},
+  {"f": "Wysokość Gwiazdy Polarnej nad horyzontem jest w przybliżeniu równa szerokości geograficznej (na półkuli północnej).", "stan": "potwierdzone", "zr": [4, 6]}
+ ],
+ "realia": [
+  {"co": "Radiowe sygnały czasu z Wieży Eiffla od 1910", "ok": true, "uwaga": "Od 23 maja 1910. W 1912 r. już działały."},
+  {"co": "Konferencja czasu w Paryżu 1912", "ok": true, "uwaga": "15–23 października 1912. Zagadka rozgrywająca się wcześniej w 1912 r. nie może mówić o niej w czasie przeszłym."},
+  {"co": "Południe słoneczne wcześniej na wschodzie, 15° = 1 godzina", "ok": true, "uwaga": "Dotyczy czasu słonecznego (lokalnego), nie urzędowego."},
+  {"co": "Wysokość Gwiazdy Polarnej = szerokość geograficzna", "ok": true, "uwaga": "To przybliżenie (około); tylko na półkuli północnej."},
+  {"co": "Francja przyjmuje czas Greenwich w 1911", "ok": true, "uwaga": "Formalnie: czas paryski minus 9 min 21 s. Jedno źródło (SAF) mówi, że sygnały z wieży podawały czas paryski — nie twierdzić w zagadce, że sygnał w 1912 r. na pewno podawał czas Greenwich."}
+ ],
+ "notka": "Od 1910 roku Wieża Eiffla nadawała przez radio sygnały czasu. Kto znał swój czas słoneczny i porównał go z sygnałem, mógł obliczyć długość geograficzną, bo godzina różnicy to 15 stopni. W 1911 roku Francja przesunęła swój czas urzędowy o 9 minut i 21 sekund, czyli w praktyce na czas Greenwich. W październiku 1912 roku w Paryżu spotkała się międzynarodowa konferencja, która postanowiła utworzyć biuro pilnujące dokładnej godziny.",
+ "zrodla": [
+  {"t": "La Tour Eiffel et le temps", "w": "Société Astronomique de France", "u": "https://saf-astronomie.fr/la-tour-eiffel-et-le-temps/"},
+  {"t": "Artykuł o Bureau International de l'Heure (PDF)", "w": "International Hydrographic Review, University of New Brunswick", "u": "https://journals.lib.unb.ca/index.php/ihr/article/download/27056/1882519811/1882520057"},
+  {"t": "History of the Bureau International de l'Heure", "w": "Cambridge University Press (IAU Colloquium)", "u": "https://cambridge.org/core/services/aop-cambridge-core/content/view/761207FA02C41364629388A161A34E2E/S0252921100061315a.pdf/history-of-the-bureau-international-de-lheure.pdf"},
+  {"t": "Artykuł o czasie kolejowym i prawie z 1911 r.", "w": "Revue d'histoire des chemins de fer (OpenEdition)", "u": "https://journals.openedition.org/rhcf/416"},
+  {"t": "Navigation (From Stargazers to Starships)", "w": "NASA Goddard Space Flight Center", "u": "https://pwg.gsfc.nasa.gov/stargaze/Snavigat.htm"},
+  {"t": "9 mars 1911 – La France adopte le méridien de Greenwich", "w": "Herodote.net", "u": "https://www.herodote.net/9_mars_1911-evenement-19110309.php"},
+  {"t": "Celestial navigation", "w": "Astronomy magazine", "u": "https://www.astronomy.com/science/celestial-navigation/"}
+ ]
+}

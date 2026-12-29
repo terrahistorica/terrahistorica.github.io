@@ -1,0 +1,29 @@
+{"id":"mapa1961",
+"fakty":[
+{"f":"W 1960 roku, zwanym rokiem Afryki, niepodległość zdobyło 17 państw afrykańskich.","stan":"potwierdzone","zr":[0,1]},
+{"f":"Federacja Mali rozpadła się w 1960 roku: Senegal wystąpił z niej 20 sierpnia, a Mali przyjęło swoją nazwę 22 września.","stan":"potwierdzone","zr":[1,2]},
+{"f":"Somalia powstała w 1960 roku z połączenia dawnych terytoriów brytyjskiego i włoskiego.","stan":"potwierdzone","zr":[0,3]},
+{"f":"W 1961 roku w Kamerunie Brytyjskim odbył się plebiscyt: północ wybrała Nigerię, południe Kamerun.","stan":"potwierdzone","zr":[4,6]},
+{"f":"Północ Kamerunu Brytyjskiego weszła do Nigerii 1 czerwca 1961 roku.","stan":"potwierdzone","zr":[4,5]},
+{"f":"Południe Kamerunu Brytyjskiego połączyło się z Kamerunem 1 października 1961 roku.","stan":"potwierdzone","zr":[4,6]}
+],
+"realia":[
+{"co":"1960 rok Afryki","ok":true,"uwaga":"17 państw."},
+{"co":"Senegal i Mali rozchodzą się 1960","ok":true,"uwaga":"Sierpień–wrzesień 1960."},
+{"co":"Somalia z dwóch kolonii 1960","ok":true,"uwaga":"Dokładniej: z brytyjskiego protektoratu i włoskiego terytorium powierniczego ONZ."},
+{"co":"Kamerun Brytyjski: referendum 1961, północ do Nigerii, południe do Kamerunu 1.10.1961","ok":false,"uwaga":"Dwie daty: północ weszła do Nigerii 1 czerwca 1961, południe do Kamerunu 1 października 1961. Nie pisać, że obie części 1.10."},
+{"co":"Rwanda i Burundi osobno 1.07.1962","ok":true,"uwaga":"Wcześniej razem jako Ruanda-Urundi pod zarządem Belgii (history.state.gov/countries/rwanda)."},
+{"co":"Rozpad Federacji Rodezji i Niasy 31.12.1963","ok":true,"uwaga":"Potwierdza debata w Izbie Lordów 17.12.1963 (api.parliament.uk)."},
+{"co":"Erytrea 1993","ok":true,"uwaga":"Rok 1993 zgodny; źródła podają 27 kwietnia albo 24 maja."},
+{"co":"Sudan Południowy 2011","ok":true,"uwaga":"9 lipca 2011."}
+],
+"notka":"W 1960 roku niepodległość zdobyło aż 17 państw Afryki. W tym samym roku Somalia powstała z dwóch dawnych terytoriów, a Senegal i Mali rozeszły się po krótkim życiu we wspólnej federacji. W 1961 roku mieszkańcy Kamerunu Brytyjskiego zagłosowali: północ przyłączyła się do Nigerii, a południe do Kamerunu. Mapa zmieniała się więc z miesiąca na miesiąc.",
+"zrodla":[
+{"t":"Mapping the Year of Africa","w":"Library of Congress","u":"https://blogs.loc.gov/maps/2023/10/mapping-the-year-of-africa/"},
+{"t":"17 African countries become independent","w":"AfricaMuseum (Tervuren, Belgia)","u":"https://independance.africamuseum.be/en/node/168"},
+{"t":"Mali","w":"Office of the Historian, Departament Stanu USA","u":"https://history.state.gov/countries/mali"},
+{"t":"Somalia","w":"Office of the Historian, Departament Stanu USA","u":"https://history.state.gov/countries/somalia"},
+{"t":"Northern Cameroons – Counter-Memorial of the United Kingdom","w":"Międzynarodowy Trybunał Sprawiedliwości","u":"http://www.icj-cij.org/node/104688"},
+{"t":"June 1 in Nigerian History: Sardauna Province Created","w":"Within Nigeria","u":"https://www.withinnigeria.com/2026/06/01/june-1-in-nigerian-history-sardauna-province-created-mubi-bomb-blast-niger-delta-session-threat/"},
+{"t":"Insecurity and the Southern Cameroons reunification debate","w":"Leeds University Centre for African Studies (Joseph Nfi)","u":"https://lucas.leeds.ac.uk/article/insecurity-southern-cameroons-reunification-debate-joseph-nfi/"}
+]}

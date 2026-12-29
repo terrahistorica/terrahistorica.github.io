@@ -1,0 +1,196 @@
+{
+ "id": "most",
+ "fakty": [
+  {
+   "f": "Pod koniec czerwca 1948 r. ZSRR odciął drogi, tory i kanały do zachodnich sektorów Berlina",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1
+   ]
+  },
+  {
+   "f": "Pierwsze loty: muzeum w Berlinie podaje 28 czerwca 1948 r. (towary dla ludności), a siły powietrzne USA liczą most od 26 czerwca.",
+   "stan": "sporne",
+   "zr": [
+    1,
+    2
+   ]
+  },
+  {
+   "f": "Blokadę zniesiono 12 maja 1949 r., ale loty trwały do końca września 1949 r., żeby zapełnić magazyny.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "f": "Łącznie dostarczono ok. 2,3 mln ton amerykańskich (krótkich), czyli ok. 2,1 mln ton metrycznych; ok. 278 tys. lotów podaje tylko źródło nr 2.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    2
+   ]
+  },
+  {
+   "f": "Mniej więcej dwie trzecie ładunku (ok. 68%) stanowił węgiel, drugą pozycją była żywność.",
+   "stan": "potwierdzone",
+   "zr": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "f": "Żywność wożono w miarę możliwości suszoną, bo jest lżejsza; berlińczycy jedli m.in. suszone ziemniaki.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "f": "Brytyjskie wodnosamoloty Sunderland lądowały na Haweli koło Gatow i woziły m.in. sól; zakończyły loty w połowie grudnia 1948 r. z powodu lodu.",
+   "stan": "potwierdzone",
+   "zr": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "f": "Samoloty lądowały na lotniskach Tempelhof, Gatow i Tegel.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "f": "Lotnisko Tegel zbudowano w ok. trzy miesiące, pracowało przy tym 17–19 tys. ludzi (źródła podają różne liczby), z czego ok. połowę stanowiły kobiety (to ostatnie tylko w źródle nr 2). Pierwszy samolot wylądował tam 5 listopada 1948 r. (data tylko w źródle nr 1).",
+   "stan": "potwierdzone",
+   "zr": [
+    1,
+    2
+   ]
+  },
+  {
+   "f": "Samoloty w jednej grupie leciały w odstępach trzech minut.",
+   "stan": "potwierdzone",
+   "zr": [
+    2,
+    3
+   ]
+  },
+  {
+   "f": "Rekord padł 16 kwietnia 1949 r. (Wielkanoc): 1398 lotów i ok. 12 940 ton w ciągu doby, średnio jedno lądowanie co 62 sekundy.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "f": "Amerykański pilot Gail Halvorsen zrzucał dzieciom słodycze na spadochronikach z chusteczek, podchodząc do lądowania na Tempelhof.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    4
+   ]
+  },
+  {
+   "f": "W wypadkach zginęło 39 osób po stronie brytyjskiej i 31 Amerykanów; muzeum podaje też co najmniej 8 Niemców, razem co najmniej 78 osób (podział na Amerykanów i Niemców tylko w źródle nr 0).",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1,
+    3
+   ]
+  }
+ ],
+ "realia": [
+  {
+   "co": "ładunek: węgiel",
+   "ok": true,
+   "uwaga": "Główny ładunek, ok. dwie trzecie całości."
+  },
+  {
+   "co": "ładunek: mąka",
+   "ok": true,
+   "uwaga": "Wożono mąkę zamiast gotowego chleba; RAF podaje 641 ton mąki w dziennym zapotrzebowaniu."
+  },
+  {
+   "co": "ładunek: suszone ziemniaki",
+   "ok": true,
+   "uwaga": "Były w przydziałach kartkowych."
+  },
+  {
+   "co": "ładunek: sól (wodnosamoloty na Haweli/Wannsee)",
+   "ok": true,
+   "uwaga": "Pasuje do lipca–połowy grudnia 1948. Potem sól woziły zwykłe samoloty Halton w koszach pod kadłubem. Najpewniejsza nazwa miejsca to Hawela koło Gatow; Wannsee podaje tylko źródło nr 4. Jeśli zagadka dzieje się w 1949 r., wodnosamolotów już nie ma."
+  },
+  {
+   "co": "ładunek: mleko w proszku",
+   "ok": true,
+   "uwaga": "Wymienia je wprost muzeum w Berlinie (źródło nr 0); w innych otwartych źródłach nie znalazłem."
+  },
+  {
+   "co": "lotnisko Tempelhof",
+   "ok": true,
+   "uwaga": "Od początku mostu."
+  },
+  {
+   "co": "lotnisko Gatow",
+   "ok": true,
+   "uwaga": "Od początku mostu."
+  },
+  {
+   "co": "lotnisko Tegel",
+   "ok": true,
+   "uwaga": "Dopiero od listopada 1948. W zagadce z lata 1948 nie może go być."
+  },
+  {
+   "co": "rytm lądowań",
+   "ok": true,
+   "uwaga": "Trzy minuty między samolotami w grupie; „co minutę” dotyczy tylko rekordowej doby 16 kwietnia 1949."
+  },
+  {
+   "co": "Gail Halvorsen i cukierki",
+   "ok": true,
+   "uwaga": "Zrzuty na podejściu do Tempelhof, nie do Gatow."
+  }
+ ],
+ "notka": "Latem 1948 roku Związek Radziecki zamknął drogi, tory i kanały do Berlina Zachodniego. Amerykanie i Brytyjczycy zaczęli więc dowozić wszystko samolotami. Najwięcej było węgla, a żywność wożono często suszoną, bo ważyła mniej. Sól trafiała do miasta wodnosamolotami, które siadały na Haweli. Pilot Gail Halvorsen zrzucał dzieciom słodycze na małych spadochronach z chusteczek. Blokadę zniesiono 12 maja 1949 roku.",
+ "zrodla": [
+  {
+   "t": "Airlift in a Box. The Berlin Airlift 1948/49 – text for presentation lecture",
+   "w": "AlliiertenMuseum, Berlin",
+   "u": "https://www.alliiertenmuseum.de/wp-content/uploads/2021/06/03-Lecture-Text.pdf"
+  },
+  {
+   "t": "The Berlin Airlift 1948/49",
+   "w": "AlliiertenMuseum, Berlin",
+   "u": "https://www.alliiertenmuseum.de/en/thema/the-berlin-airlift/"
+  },
+  {
+   "t": "“The Air Force Can Deliver Anything”. A History of the Berlin Airlift",
+   "w": "Daniel F. Harrington, Siły Powietrzne USA (2008)",
+   "u": "https://www.amc.af.mil/Portals/12/documents/The%20AF%20Can%20Deliver%20Anything,%20The%20Berlin%20Airlift%20(Harrington%202008).pdf"
+  },
+  {
+   "t": "Britain and the Berlin Airlift, 1948–49",
+   "w": "Air Historical Branch (RAF)",
+   "u": "https://www.raf100schools.org.uk/files/download/66/1516115971/Britain_and_the_Berlin_Airlift_194849.pdf"
+  },
+  {
+   "t": "The Berlin Airlift 70 Years On",
+   "w": "Radio Free Europe / Radio Liberty",
+   "u": "https://www.rferl.org/a/berlin-airlift/30185134.html"
+  }
+ ]
+}

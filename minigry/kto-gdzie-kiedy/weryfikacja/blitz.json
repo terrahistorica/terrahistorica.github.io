@@ -1,0 +1,211 @@
+{
+ "id": "blitz",
+ "fakty": [
+  {
+   "f": "Wielkie naloty na Londyn zaczęły się 7 września 1940. Zarządzenie z 1924 roku wykluczało stacje metra jako schrony, ale ludzie kupowali bilety i zostawali na peronach.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1,
+    4,
+    5
+   ]
+  },
+  {
+   "f": "Jeszcze we wrześniu 1940 władze ustąpiły. 8 października minister Herbert Morrison potwierdził w parlamencie, że wolno nocować na stacjach, jeśli nie przeszkadza to w ruchu pociągów.",
+   "stan": "potwierdzone",
+   "zr": [
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "f": "21 września 1940 na stacjach schroniło się około 120 tysięcy ludzi, w październiku 124 tysiące. Najwięcej było 27 września: 177 tysięcy, czyli około 5% mieszkańców.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    4,
+    5
+   ]
+  },
+  {
+   "f": "Według spisu z listopada 1940 w metrze i podobnych dużych schronach spało 4% londyńczyków, w schronach publicznych 9%, w domowych 27%. Około 60% zostawało w domach.",
+   "stan": "niepotwierdzone",
+   "zr": [
+    5
+   ]
+  },
+  {
+   "f": "Schronami było 79 stacji.",
+   "stan": "niepotwierdzone",
+   "zr": [
+    6
+   ]
+  },
+  {
+   "f": "Z czasem na stacjach stanęły prycze (archiwum TfL podaje 24 tysiące, tę liczbę ma tylko ono).",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    4,
+    9
+   ]
+  },
+  {
+   "f": "Stałych bywalców wpuszczano na bilety do schronu. Pierwsza wydała je rada Westminsteru 30 listopada 1940.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1
+   ]
+  },
+  {
+   "f": "Zasady: wejście po 18.30, wyjście do 7.00, bilet do okazania, nie podchodzić do krawędzi peronu, zabrać śmieci.",
+   "stan": "niepotwierdzone",
+   "zr": [
+    0
+   ]
+  },
+  {
+   "f": "Pierwszy punkt z jedzeniem otwarto 29 października 1940. Do 7 grudnia były 124 punkty na 71 stacjach dla około 112 tysięcy ludzi. Od grudnia jeździły specjalne pociągi z jedzeniem „Tube Refreshments”, które zostawiały na stacjach bułki, paszteciki, herbatę i kakao.",
+   "stan": "potwierdzone",
+   "zr": [
+    1,
+    7
+   ]
+  },
+  {
+   "f": "Odnogę do stacji Aldwych zamknięto 22 września 1940 i zrobiono tam schron.",
+   "stan": "potwierdzone",
+   "zr": [
+    8,
+    9
+   ]
+  },
+  {
+   "f": "Stacje też bywały trafiane. W Balham 14 października 1940 zginęły według archiwum TfL 64 osoby. 11 stycznia 1941 bomba uderzyła w stację Bank: 53 zabitych według tego samego archiwum, a inny dokument TfL mówi o 111 ofiarach („casualties”, zapewne razem z rannymi).",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    3,
+    11
+   ]
+  }
+ ],
+ "realia": [
+  {
+   "co": "stacja Aldwych",
+   "ok": true,
+   "uwaga": "Schron od 22 września 1940, pociągi tam wtedy nie jeździły. Jeśli w zagadce kursuje pociąg z jedzeniem, nie powinien stawać w Aldwych."
+  },
+  {
+   "co": "stacja Holborn",
+   "ok": true,
+   "uwaga": "Schron potwierdzony w archiwum TfL (miejsce dla 4600 osób)."
+  },
+  {
+   "co": "stacja Liverpool Street",
+   "ok": true,
+   "uwaga": "Potwierdzona. To tu we wrześniu 1940 tłum domagał się wpuszczenia."
+  },
+  {
+   "co": "stacja Bank",
+   "ok": true,
+   "uwaga": "Potwierdzona. Trafiona dopiero 11 stycznia 1941, więc jesienią 1940 działa normalnie."
+  },
+  {
+   "co": "stacja Piccadilly Circus",
+   "ok": true,
+   "uwaga": "London Transport Museum ma w katalogu zdjęcia śpiących tu ludzi z 1940 roku, ale samych stron nie udało mi się otworzyć (blokada). Traktować jako prawdopodobne."
+  },
+  {
+   "co": "stacja Elephant & Castle",
+   "ok": true,
+   "uwaga": "Potwierdzona zdjęciem Billa Brandta z 1940 roku w zbiorach V&A."
+  },
+  {
+   "co": "stacja Balham",
+   "ok": true,
+   "uwaga": "Schron, ale 14 października 1940 trafiła ją bomba i zginęli ludzie. Do lekkiej zagadki lepiej jej nie brać; zamiast niej King’s Cross (2750 osób w październiku 1940)."
+  },
+  {
+   "co": "prycze i bilety na miejsca",
+   "ok": true,
+   "uwaga": "Dopiero od późnej jesieni 1940 (bilety od 30 listopada). We wrześniu i październiku ludzie spali na peronach i schodach."
+  },
+  {
+   "co": "pociągi z jedzeniem „Tube Refreshments”",
+   "ok": true,
+   "uwaga": "Punkty z jedzeniem od 29 października, pociągi według TfL od grudnia 1940. Zagadkę najlepiej umieścić na początku grudnia 1940."
+  },
+  {
+   "co": "zakaz i jego zniesienie",
+   "ok": true,
+   "uwaga": "Zakaz padł już we wrześniu 1940."
+  }
+ ],
+ "notka": "Na początku nalotów władze nie chciały, żeby ludzie chowali się w metrze. Londyńczycy kupowali więc bilety i zostawali na peronach, aż zakaz zniesiono. W najtłoczniejszą noc, 27 września 1940, schroniło się tam 177 tysięcy osób. Później pojawiły się prycze i bilety na miejsca. Specjalne pociągi rozwoziły bułki, herbatę i kakao. Metro nie było jednak całkiem bezpieczne: bomby trafiły między innymi w stacje Balham i Bank.",
+ "zrodla": [
+  {
+   "t": "The Experience of Sheltering in the Tube during WWII",
+   "w": "TfL Corporate Archives, Google Arts & Culture",
+   "u": "https://artsandculture.google.com/story/the-experience-of-sheltering-in-the-tube-during-wwii-tfl-archives/2AVhSixP3wekxg?hl=en"
+  },
+  {
+   "t": "How were the Tube Shelters in WWII Set Up?",
+   "w": "TfL Corporate Archives, Google Arts & Culture",
+   "u": "https://artsandculture.google.com/story/bgWxiO5cB4IgGg"
+  },
+  {
+   "t": "Public Shelters, HC Deb 8 October 1940, vol. 365, cc. 264–265W",
+   "w": "Hansard, UK Parliament",
+   "u": "https://api.parliament.uk/historic-hansard/written-answers/1940/oct/08/public-shelters"
+  },
+  {
+   "t": "Research Guide No 38: Bank Station",
+   "w": "TfL Corporate Archives",
+   "u": "https://foi.tfl.gov.uk/FOI-1947-2021/1947-2021-Research-Guide-Number-38-Bank-Station.pdf"
+  },
+  {
+   "t": "Wartime rebellion",
+   "w": "Tes Magazine",
+   "u": "https://tes.com/magazine/archive/wartime-rebellion"
+  },
+  {
+   "t": "Blitz underground: how war artists saw Tube shelters",
+   "w": "London Museum",
+   "u": "https://www.londonmuseum.org.uk/blog/blitz-underground-how-war-artists-saw-tube-shelters/"
+  },
+  {
+   "t": "Deep Level Shelters in London",
+   "w": "Subterranea Britannica (Robin Clay, za A. A. Jacksonem)",
+   "u": "https://www.subbrit.org.uk/features/deep-level-shelters-in-london/"
+  },
+  {
+   "t": "Activities of London Transport Tube Refreshments Committee, styczeń 1941",
+   "w": "TfL Corporate Archives, Google Arts & Culture",
+   "u": "https://artsandculture.google.com/asset/activities-of-london-transport-tube-refreshments-committee/wAHU8Cicj5Behg"
+  },
+  {
+   "t": "Aldwych: a not so abandoned station just below us",
+   "w": "Strandlines, King’s College London",
+   "u": "https://www.strandlines.london/?p=3911"
+  },
+  {
+   "t": "The Tube and the Blitz: a historical legacy",
+   "w": "History Matters, University of Sheffield",
+   "u": "https://historymatters.sites.sheffield.ac.uk/blog-archive/2014/the-tube-and-the-blitz-a-historical-legacy"
+  },
+  {
+   "t": "People sheltering in the Tube, Elephant and Castle (Bill Brandt, 1940)",
+   "w": "Victoria and Albert Museum",
+   "u": "https://collections.vam.ac.uk/item/O128897/people-sheltering-in-the-tube-photograph-brandt-bill"
+  },
+  {
+   "t": "The London Underground stations used as bomb shelters",
+   "w": "Sky HISTORY",
+   "u": "https://www.history.co.uk/articles/london-underground-stations-wwii-bomb-shelters"
+  }
+ ]
+}

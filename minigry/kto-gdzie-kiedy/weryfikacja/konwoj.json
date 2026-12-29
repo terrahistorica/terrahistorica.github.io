@@ -1,0 +1,198 @@
+{
+ "id": "konwoj",
+ "fakty": [
+  {
+   "f": "Statki w konwoju płynęły w kilku–kilkunastu równoległych kolumnach. Konwój z Halifaksu z września 1940 miał 42 statki w 9 kolumnach po 3–6 statków, a konwój ONS 5 z 1943 roku – 12 krótkich kolumn.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "f": "Każdy statek miał numer miejsca: pierwsza cyfra (lub dwie) to kolumna, ostatnia to miejsce w kolumnie. Numer 43 oznacza kolumnę czwartą, trzeci statek. Kolumny liczono od lewej do prawej, patrząc w kierunku marszu.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "f": "Odległości się zmieniały. W 1940–1941 brytyjski wzór to 600 jardów między kolumnami i 400 jardów między statkami, w innych konwojach 1000 i 600 jardów (nocą często 1000 jardów między kolumnami). W ONS 5 statki płynęły 4 kable za poprzednikiem.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    2
+   ]
+  },
+  {
+   "f": "Szyk ustalał komodor konwoju. Płynął na statku handlowym na czele jednej ze środkowych kolumn. W konwoju z września 1940 miał numer 51, czyli środkową z dziewięciu kolumn.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "f": "Komodorem bywał emerytowany wyższy oficer marynarki.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    5
+   ]
+  },
+  {
+   "f": "Tankowce miały według zasad płynąć w środku konwoju. Zapisano to w dokumencie Admiralicji (ADM 219/23), a w ONS 5 oba tankowce miały numery 52 i 62, czyli środkowe kolumny.",
+   "stan": "potwierdzone",
+   "zr": [
+    2,
+    5,
+    6
+   ]
+  },
+  {
+   "f": "Amunicję też stawiano w środku, a mniej niebezpieczne ładunki na zewnątrz – tak wspomina steward kanadyjskiej marynarki handlowej.",
+   "stan": "niepotwierdzone",
+   "zr": [
+    6
+   ]
+  },
+  {
+   "f": "Nie była to zasada bez wyjątków: amerykański obserwator zapisał, że w konwoju z września 1940 statki ustawiono według portu docelowego, a nie według ładunku.",
+   "stan": "sporne",
+   "zr": [
+    0,
+    5,
+    6
+   ]
+  },
+  {
+   "f": "Na początku ratować rozbitków miał ostatni statek kolumny. Potem wprowadzono osobne statki ratownicze, które szły z tyłu konwoju.",
+   "stan": "potwierdzone",
+   "zr": [
+    4,
+    7
+   ]
+  },
+  {
+   "f": "Do służby wzięto 29 statków ratowniczych. Uratowały prawie 4200 ludzi.",
+   "stan": "niepotwierdzone",
+   "zr": [
+    7
+   ]
+  },
+  {
+   "f": "Do konwojów HX i ON przyjmowano statki o prędkości co najmniej 10 węzłów, a do wolnych SC i ONS co najmniej 8 węzłów.",
+   "stan": "niepotwierdzone",
+   "zr": [
+    3
+   ]
+  },
+  {
+   "f": "Zygzakowanie uważano za przydatne głównie w szybkich lub wąskich konwojach. Wolne konwoje o szerokim froncie nie zygzakowały; nocą robiły zamiast tego łagodne zmiany kursu.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    8
+   ]
+  }
+ ],
+ "realia": [
+  {
+   "co": "szyk w kolumnach",
+   "ok": true,
+   "uwaga": "Kolumny są krótkie, a front szeroki. Układ np. 5 kolumn po 4 statki jest wiarygodny jako mały konwój."
+  },
+  {
+   "co": "numer miejsca, np. 43 = kolumna 4, rząd 3",
+   "ok": true,
+   "uwaga": "Potwierdzone. Kolumny od lewej do prawej, rzędy od przodu."
+  },
+  {
+   "co": "komodor na czele środkowej kolumny",
+   "ok": true,
+   "uwaga": "Potwierdzone."
+  },
+  {
+   "co": "cysterny w środku",
+   "ok": true,
+   "uwaga": "Zasada potwierdzona. W zagadce można jej użyć jako reguły."
+  },
+  {
+   "co": "amunicja w środku",
+   "ok": true,
+   "uwaga": "Tylko jedno wspomnienie. W zagadce może być, ale w notce lepiej pisać o tankowcach."
+  },
+  {
+   "co": "odległości między statkami",
+   "ok": true,
+   "uwaga": "Podawać „kilkaset metrów”. Dokładne liczby zmieniały się zależnie od konwoju."
+  },
+  {
+   "co": "zygzakowanie",
+   "ok": true,
+   "uwaga": "Dla wolnego konwoju nocą lepiej „zmiany kursu”."
+  },
+  {
+   "co": "statek ratowniczy na końcu",
+   "ok": true,
+   "uwaga": "Od 1941 roku pasuje. Nie każdy konwój go miał."
+  },
+  {
+   "co": "wolne i szybkie konwoje",
+   "ok": true,
+   "uwaga": "SC i ONS – wolne, HX i ON – szybsze."
+  }
+ ],
+ "notka": "Statki w konwoju płynęły obok siebie w wielu krótkich kolumnach. Każdy miał numer: numer 43 to trzeci statek w czwartej kolumnie od lewej. Komodor płynął na czele środkowej kolumny i dawał sygnały całemu konwojowi. Tankowce starano się stawiać w środku konwoju. Z tyłu płynął często osobny statek ratowniczy, który wyławiał rozbitków.",
+ "zrodla": [
+  {
+   "t": "On His Majesty’s Service: Observations of the British Home Fleet (dziennik J. H. Wellingsa, 1940–1941)",
+   "w": "Naval War College Press / American Naval Records Society",
+   "u": "https://www.ibiblio.org/anrs/docs/1002wellings_onhismajestysservice.pdf"
+  },
+  {
+   "t": "Notes on OS & OS/KMS Convoys",
+   "w": "Convoyweb",
+   "u": "https://www.convoyweb.org.uk/oskms/notes.htm"
+  },
+  {
+   "t": "Merchant Vessels of Convoy ONS 5",
+   "w": "U-boat Archive",
+   "u": "https://test.uboatarchive.net/Convoy/ConvoyONS5-%20Merchants.htm"
+  },
+  {
+   "t": "History of Convoy and Routing, rozdział III",
+   "w": "U.S. Navy / HyperWar",
+   "u": "https://ibiblio.org/hyperwar/USN/Admin-Hist/011-Convoy/011-Convoy-3.html"
+  },
+  {
+   "t": "Convoys at Sea (Hough Nordlund)",
+   "w": "Veterans Affairs Canada",
+   "u": "https://veterans.gc.ca/en/video-gallery/video/5839"
+  },
+  {
+   "t": "Tactics and Operational Research in the Battle of the Atlantic in WWII (cytuje ADM 219/23)",
+   "w": "Peter G. Lloyd, University of York",
+   "u": "https://etheses.whiterose.ac.uk/30541/1/Lloyd_205061735_Thesis.pdf"
+  },
+  {
+   "t": "Convoy Structure (Allen Tanner)",
+   "w": "Veterans Affairs Canada",
+   "u": "https://veterans.gc.ca/en/video-gallery/video/8588"
+  },
+  {
+   "t": "Convoy Rescue Ships Service",
+   "w": "Historical RFA (James R. Smith)",
+   "u": "https://historicalrfa.uk/convoy-rescue-ships-service/"
+  },
+  {
+   "t": "Anti-Submarine and Escort of Convoy, część IV",
+   "w": "U.S. Navy / HyperWar",
+   "u": "https://www.ibiblio.org/hyperwar/USN/ref/ASW-Convoy/ASW-Convoy-4.html"
+  }
+ ]
+}

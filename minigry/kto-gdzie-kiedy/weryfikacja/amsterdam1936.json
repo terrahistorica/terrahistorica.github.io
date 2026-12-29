@@ -1,0 +1,33 @@
+{
+  "id": "amsterdam1936",
+  "fakty": [
+    { "f": "Od 1 maja 1909 r. Holandia miała własny czas urzędowy, „amsterdamski”: ok. 19 i pół minuty przed Greenwich (dokładnie 19 min 32 s).", "stan": "potwierdzone", "zr": [0, 1, 2] },
+    { "f": "Od 1 lipca 1937 r. różnicę zaokrąglono do równych 20 minut (jedno otwarte źródło).", "stan": "niepotwierdzone", "zr": [0] },
+    { "f": "Czas amsterdamski skończył się w maju 1940 r.: 16 maja okupanci wprowadzili czas niemiecki.", "stan": "potwierdzone", "zr": [0, 1] },
+    { "f": "W 1936 r. w Niemczech obowiązywał czas środkowoeuropejski (GMT+1) przez cały rok, bez czasu letniego.", "stan": "potwierdzone", "zr": [3, 4] },
+    { "f": "Zimą Holandia była ok. 40 minut za Niemcami.", "stan": "potwierdzone", "zr": [1, 3] },
+    { "f": "W 1936 r. Holandia miała czas letni od 15 maja do 4 października, a Belgia od 19 kwietnia do 4 października (po jednym źródle na daty).", "stan": "niepotwierdzone", "zr": [5, 6] },
+    { "f": "Belgia trzymała się czasu Greenwich (latem z czasem letnim).", "stan": "potwierdzone", "zr": [6, 7] },
+    { "f": "Główne pociągi z Niemiec do Holandii jechały m.in. przez Bentheim i Oldenzaal; na stacji Oldenzaal zatrzymywał się pociąg międzynarodowy z Berlina.", "stan": "potwierdzone", "zr": [8] }
+  ],
+  "realia": [
+    { "co": "Czas amsterdamski w 1936: +19 min 32 s", "ok": true, "uwaga": "Pasuje (od 1937 już +20 min)." },
+    { "co": "40 minut różnicy z Niemcami", "ok": true, "uwaga": "Tylko zimą (w 1936: przed 15 maja i po 4 października). Latem Holandia miała +1 h 19 min 32 s i była ok. 20 minut PRZED Niemcami (wyliczenie z powyższych danych). Zagadka musi mieć porę roku." },
+    { "co": "20 minut różnicy z Belgią", "ok": true, "uwaga": "Ok. 20 minut (19,5), Holandia do przodu: zimą oraz latem od 15 maja do 4 października. Między 19 kwietnia a 15 maja 1936 Belgia miała już czas letni, a Holandia nie: wtedy Belgia była ok. 40 minut przed Holandią (wyliczenie)." },
+    { "co": "Przestawianie zegarków na granicy", "ok": true, "uwaga": "Wynika logicznie z różnicy czasu; relacji z epoki o tym zwyczaju nie znalazłem. Nie pisać w notce jako faktu." },
+    { "co": "Stacje Bentheim/Oldenzaal", "ok": true, "uwaga": "Pasuje." },
+    { "co": "Stacje Roosendaal/Essen", "ok": true, "uwaga": "Essen to ostatnia belgijska stacja przed Holandią, dawno pełniła rolę stacji granicznej; szczegółów kontroli w 1936 nie potwierdziłem." }
+  ],
+  "notka": "Przed 1940 rokiem Holandia miała własny czas, liczony od Amsterdamu. W 1936 roku wyprzedzał on Greenwich o 19 minut i 32 sekundy. Zimą było to około 40 minut za Niemcami i około 20 minut przed Belgią. Latem te różnice wyglądały inaczej, bo nie wszyscy przestawiali zegary. W maju 1940 roku niemieccy okupanci wprowadzili w Holandii swój czas.",
+  "zrodla": [
+    { "t": "Geschiedenis van zomertijd in Nederland", "w": "zomertijd.com", "u": "https://zomertijd.com/geschiedenis-zomertijd-nederland/" },
+    { "t": "Ruim 30 jaar lang tikte de tijd in Amsterdam net iets anders", "w": "Headliner Amsterdam", "u": "https://amsterdam.headliner.nl/item/ruim-30-jaar-lang-tikte-de-tijd-in-amsterdam-net-iets-anders-amsterdam-3295" },
+    { "t": "Wettelijke tijd in Nederland", "w": "R.H. van Gent, Universiteit Utrecht", "u": "https://webspace.science.uu.nl/~gent0113/wettijd/wt_main.htm" },
+    { "t": "Time changes in Berlin, 1936", "w": "timeanddate.com", "u": "https://www.timeanddate.com/time/change/germany/berlin?year=1936" },
+    { "t": "9a Weltkrieg1: Sommerzeit 1916", "w": "Museum Vilsbiburg", "u": "https://www.museum-vilsbiburg.de/fileadmin/user_upload/dateien/Texte/9a_Weltkrieg1_Sommerzeit_1916.pdf" },
+    { "t": "Time changes in Amsterdam, 1936", "w": "timeanddate.com", "u": "https://www.timeanddate.com/time/change/netherlands/amsterdam?year=1936" },
+    { "t": "Time changes in Brussels, 1936", "w": "timeanddate.com", "u": "https://www.timeanddate.com/time/change/belgium/brussels?year=1936" },
+    { "t": "The Belgian timezone and the daylight time saving system", "w": "Królewskie Obserwatorium Belgii", "u": "https://robinfo.oma.be/en/astro-info/time/the-belgian-timezone-and-the-daylight-time-saving-system/" },
+    { "t": "Rozprawa o granicy holendersko-niemieckiej, rozdział 3", "w": "Universiteit van Amsterdam", "u": "https://pure.uva.nl/ws/files/67198471/Hoofdstuk_3.pdf" }
+  ]
+}

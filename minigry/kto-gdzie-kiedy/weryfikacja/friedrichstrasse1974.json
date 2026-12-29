@@ -1,0 +1,28 @@
+{
+  "id": "friedrichstrasse1974",
+  "fakty": [
+    { "f": "Na dworcu Friedrichstraße w Berlinie Wschodnim działało przejście graniczne; w 1962 r. otwarto osobną halę odpraw dla wyjeżdżających na Zachód, nazywaną „Tränenpalast” (Pałac Łez).", "stan": "potwierdzone", "zr": [0, 2, 3] },
+    { "f": "Paszporty sprawdzali funkcjonariusze Stasi (MfS), którzy dla niepoznaki nosili mundury wojsk granicznych.", "stan": "potwierdzone", "zr": [1, 2] },
+    { "f": "Kontroler porównywał twarz podróżnego ze zdjęciem w paszporcie; miał na to mniej niż minutę.", "stan": "potwierdzone", "zr": [3, 4] },
+    { "f": "Szkolono ich, by patrzyli na poszczególne części twarzy, zwłaszcza uszy i nos.", "stan": "potwierdzone", "zr": [3, 4] },
+    { "f": "Podróżny wchodził pojedynczo do wąskiej kabiny, kontroler siedział za szybą nieco wyżej; drzwi wyjściowe otwierały się dopiero po naciśnięciu przez niego przycisku.", "stan": "potwierdzone", "zr": [2, 0] },
+    { "f": "Lustra pod sufitem pozwalały oglądać podróżnego z góry i z tyłu (opis kabiny z lat 80.).", "stan": "niepotwierdzone", "zr": [2] },
+    { "f": "Jednodniowa wizyta mieszkańców Berlina Zachodniego według przepisów z 1972 r. trwała od 6:00 do 24:00. Czy tak samo było w 1974 r., nie potwierdziłem w drugim źródle.", "stan": "niepotwierdzone", "zr": [5] }
+  ],
+  "realia": [
+    { "co": "Hala odpraw „Tränenpalast” w 1974", "ok": true, "uwaga": "Pasuje (od 1962)." },
+    { "co": "Porównywanie twarzy, patrzenie na uszy", "ok": true, "uwaga": "Pasuje." },
+    { "co": "Funkcjonariusze Stasi w mundurach straży granicznej", "ok": true, "uwaga": "Pasuje. Celnicy mieli osobne, niebieskie mundury (źródło 3)." },
+    { "co": "Lustra w kabinie", "ok": true, "uwaga": "Pasuje jako element kabiny; opisane pewnie dla lat 80. (jedno źródło)." },
+    { "co": "Powrót z dziennej wizyty", "ok": true, "uwaga": "Bezpiecznie pisać „przed północą”; nie pisać o 2:00 w nocy w 1974. Turyści z innych krajów i RFN mogli mieć inne zasady, których nie sprawdzałem." }
+  ],
+  "notka": "Na dworcu Friedrichstraße we wschodnim Berlinie od 1962 roku stała hala odpraw dla jadących na Zachód. Ludzie nazwali ją Pałacem Łez, bo tu się żegnano. Paszporty sprawdzali funkcjonariusze Stasi przebrani w mundury wojsk granicznych. Kontroler porównywał twarz ze zdjęciem i przyglądał się nawet uszom. Dopiero gdy nacisnął przycisk, podróżny mógł przejść przez drzwi.",
+  "zrodla": [
+    { "t": "Die Festung – Bahnhof Friedrichstraße", "w": "Bundesarchiv (Stasi-Unterlagen-Archiv)", "u": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/themenbeitraege/die-festung-bahnhof-friedrichstrasse/" },
+    { "t": "MfS-Lexikon: Hauptabteilung VI", "w": "Bundesarchiv (Stasi-Unterlagen-Archiv)", "u": "https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/hauptabteilung-vi-passkontrolle-tourismus-interhotelha-vi/" },
+    { "t": "LeMO: Grenz-Kontrollkabine Tränenpalast", "w": "Haus der Geschichte / LeMO", "u": "https://www.hdg.de/lemo/bestand/objekt/alltagskultur-grenz-kontrollkabine-traenenpalast.html" },
+    { "t": "Working the Passage (Journal of Contemporary History 2015)", "w": "Alf Lüdtke, repozytorium db-thueringen", "u": "https://www.db-thueringen.de/servlets/MCRFileNodeServlet/dbt_derivate_00060538/Luedtke_Alf_(2015)_Working_the_Passage.pdf" },
+    { "t": "Nose matching at Checkpoint Charlie", "w": "Iron Curtain Project", "u": "https://ironcurtainproject.eu/en/stories/nose-matching-at-checkpoint-charlie/" },
+    { "t": "Verordnung über die zeitweilige Einreise von Personen mit ständigem Wohnsitz in Berlin (West) (1972)", "w": "verfassungen.de", "u": "https://www.verfassungen.de/ddr/einreiseverordnungberlin72.htm" }
+  ]
+}

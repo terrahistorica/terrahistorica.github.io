@@ -1,0 +1,178 @@
+{
+ "id": "kontiki",
+ "fakty": [
+  {
+   "f": "Tratwa Kon-Tiki z drewna balsa wypłynęła z Callao w Peru 28 kwietnia 1947 r.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "f": "Po 101 dniach, 7 sierpnia 1947 r., tratwa rozbiła się na rafie atolu Raroia w Polinezji.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "f": "Załoga liczyła sześć osób: Thor Heyerdahl, Erik Hesselberg, Herman Watzinger, Knut Haugland, Torstein Raaby i Bengt Danielsson. Wszyscy przeżyli.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "f": "Radiem zajmowali się Knut Haugland i Torstein Raaby, którzy w czasie wojny byli radiotelegrafistami norweskiego ruchu oporu.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1,
+    4
+   ]
+  },
+  {
+   "f": "Stacja na tratwie miała znak wywoławczy LI2B.",
+   "stan": "potwierdzone",
+   "zr": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "f": "Przez około trzy pierwsze tygodnie jedynym rozmówcą tratwy była stacja OBE peruwiańskiej szkoły morskiej.",
+   "stan": "potwierdzone",
+   "zr": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "f": "20 maja 1947 r. pierwszą łączność z Ameryką Północną nawiązał krótkofalowiec Harold Kempel (znak W6EVM) z Los Angeles.",
+   "stan": "potwierdzone",
+   "zr": [
+    2,
+    3
+   ]
+  },
+  {
+   "f": "Nadajniki miały bardzo małą moc: 10 W mocy doprowadzonej, a w antenie, zależnie od źródła, około 6–7 W.",
+   "stan": "sporne",
+   "zr": [
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "f": "Po rozbiciu tratwy załoga umówiła się z krótkofalowcem z Rarotongi (ZK1AB), że zaalarmuje on ambasadę Norwegii w Waszyngtonie, jeśli tratwa zamilknie na 36 godzin.",
+   "stan": "potwierdzone",
+   "zr": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "f": "Tuż przed upływem 36 godzin wiadomość o ocaleniu odebrał amator ze znakiem W0MNU, według rewii Radioamateurs France Paul z Kolorado. Akcja ratunkowa nie była potrzebna.",
+   "stan": "potwierdzone",
+   "zr": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "f": "Pod koniec rejsu tratwa miała łączność ze Skandynawią. Źródła różnią się co do miejsca: Norwegia albo Sztokholm (Christian Amundsen, 2 sierpnia 1947 r.).",
+   "stan": "sporne",
+   "zr": [
+    3,
+    4
+   ]
+  }
+ ],
+ "realia": [
+  {
+   "co": "28 kwietnia Callao, 7 sierpnia rafa Raroia, 101 dni",
+   "ok": true,
+   "uwaga": "Zgodne."
+  },
+  {
+   "co": "6 osób załogi",
+   "ok": true,
+   "uwaga": "Bez kobiet. W składzie był m.in. Bengt Danielsson z uniwersytetu w Uppsali, jedyny, który mówił po hiszpańsku."
+  },
+  {
+   "co": "radio LI2B",
+   "ok": true,
+   "uwaga": "Odbiornik National NC-173, trzy nadajniki, baterie i prądnica na korbę."
+  },
+  {
+   "co": "Harold Kempel w Los Angeles",
+   "ok": true,
+   "uwaga": "Znak W6EVM. Drugim znajomym z Los Angeles był Frank Cuevas. Heyerdahl pisał o nich „Hal i Frank”."
+  },
+  {
+   "co": "krótkofalowcy w innych krajach i stanach",
+   "ok": true,
+   "uwaga": "Potwierdzone miejsca: Los Angeles (Kalifornia), Waszyngton (W3FNG, przekazywał depesze ambasadzie Norwegii), Pensylwania (W3YA, klub uczelni Penn State), Kolorado (W0MNU), strefa Kanału Panamskiego, Rarotonga na Wyspach Cooka (ZK1AB), Norwegia. Szkoła morska w Peru to nie amator, tylko stacja OBE."
+  },
+  {
+   "co": "krótkofalowiec z Oslo",
+   "ok": false,
+   "uwaga": "Miasta nie potwierdziłem, a źródła są sprzeczne (Norwegia albo Sztokholm). Lepiej napisać „Norwegia” albo użyć Rarotongi lub Kolorado."
+  },
+  {
+   "co": "łączność z amatorami od pierwszych dni",
+   "ok": false,
+   "uwaga": "Przez około trzy tygodnie odpowiadała tylko stacja w Peru. Jeśli zagadka ma daty, amatorzy z USA dopiero od 20 maja 1947 r."
+  },
+  {
+   "co": "papuga",
+   "ok": true,
+   "uwaga": "Muzeum Kon-Tiki: wypłynęło sześciu ludzi i papuga. Imienia i losu papugi nie potwierdziłem w dobrych źródłach, więc ich nie podawać."
+  },
+  {
+   "co": "moc nadajnika",
+   "ok": true,
+   "uwaga": "Pisać „około 6–10 watów”. Podawanie jednej dokładnej liczby jest ryzykowne."
+  }
+ ],
+ "notka": "Tratwa Kon-Tiki wypłynęła z Peru 28 kwietnia 1947 roku. Na pokładzie było sześciu ludzi i papuga. Mieli słabe radio o znaku LI2B, a przez pierwsze trzy tygodnie odpowiadała im tylko szkoła morska w Peru. 20 maja usłyszał ich Harold Kempel, krótkofalowiec z Los Angeles. Po 101 dniach tratwa rozbiła się na rafie Raroia. Załoga wysuszyła radio i w ostatniej chwili dała znać, że wszyscy żyją.",
+ "zrodla": [
+  {
+   "t": "Kon-Tiki, 1947",
+   "w": "Kon-Tiki Museet, Oslo",
+   "u": "https://www.kon-tiki.no/en/heyerdahls-expeditions/kon-tiki"
+  },
+  {
+   "t": "“Most Unusual Expedition” Ever to Rely on Amateur Radio Ended 67 Years Ago",
+   "w": "ARRL, amerykański związek krótkofalowców",
+   "u": "https://www.arrl.org/news/most-unusual-expedition-ever-to-rely-on-amateur-radio-ended-67-years-ago"
+  },
+  {
+   "t": "Last Surviving Crew Member of Kon-Tiki Expedition Passes Away",
+   "w": "ARRL, amerykański związek krótkofalowców",
+   "u": "https://www.arrl.org/news/last-surviving-crew-member-of-i-kon-tiki-i-expedition-passes-away"
+  },
+  {
+   "t": "L’expédition du Kon-Tiki (revue, 14 avril 2016)",
+   "w": "Radioamateurs France",
+   "u": "https://www.radioamateurs-france.fr/wp-content/uploads/REVUE-s-14-1-2016.pdf"
+  },
+  {
+   "t": "The Kon-Tiki Expedition and the Heroes of Telemark",
+   "w": "PA7MDJ Amateur Radio Blog",
+   "u": "http://pa7mdj.blogspot.com/2016/10/the-kon-tiki-expedition-and-heroes-of.html"
+  }
+ ]
+}

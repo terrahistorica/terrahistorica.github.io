@@ -1,0 +1,31 @@
+{
+  "id": "transsib1965",
+  "fakty": [
+    { "f": "Na rosyjskich (dawniej radzieckich) kolejach zegary dworcowe, tablice i zapowiedzi podawały czas moskiewski nawet daleko od Moskwy; zwyczaj pochodzi z czasów ZSRR i skończył się w 2018 r. (od 1 sierpnia).", "stan": "potwierdzone", "zr": [0, 1] },
+    { "f": "W 1968 r. pociąg z Moskwy na wschód przez całą drogę żył czasem moskiewskim, więc posiłki wypadały coraz później (relacja podróżnego).", "stan": "potwierdzone", "zr": [1, 0] },
+    { "f": "W 1965 r. różnice względem Moskwy wynosiły: Omsk +3, Nowosybirsk +4, Irkuck +5, Władywostok +7 godzin.", "stan": "potwierdzone", "zr": [2, 3, 4] },
+    { "f": "Nowosybirsk przeszedł w całości na czas „Moskwa +4” w 1957 r., ale jeszcze na początku lat 60. mieszkańcy wspominali różnicę godziny między brzegami Obu.", "stan": "niepotwierdzone", "zr": [3] },
+    { "f": "Trasa Moskwa–Władywostok ma około 9,3 tys. km (podawane 9259–9290 km).", "stan": "potwierdzone", "zr": [5, 6, 7] },
+    { "f": "Współcześnie przejazd trwa około 7 dni; czasu przejazdu w 1965 r. nie potwierdziłem.", "stan": "niepotwierdzone", "zr": [5, 6] },
+    { "f": "Władywostok był w latach 1958–1992 zamknięty dla cudzoziemców; podróżni z zagranicy przesiadali się w Chabarowsku na pociąg do portu Nachodka.", "stan": "potwierdzone", "zr": [6, 8] }
+  ],
+  "realia": [
+    { "co": "Czas moskiewski na wszystkich dworcach w 1965", "ok": true, "uwaga": "Pasuje." },
+    { "co": "Różnice: Omsk +3, Nowosybirsk +4, Irkuck +5, Władywostok +7", "ok": true, "uwaga": "Pasują." },
+    { "co": "Cudzoziemiec jadący do Władywostoku w 1965", "ok": false, "uwaga": "Nie mógł: miasto zamknięte. Bohater ma być obywatelem ZSRR z przepustką albo cudzoziemiec ma jechać do Chabarowska i dalej do Nachodki, albo np. do Irkucka." },
+    { "co": "Długość trasy i czas podróży", "ok": true, "uwaga": "Pisać „ponad 9 tysięcy kilometrów” i „około tygodnia”; czas dla 1965 r. niepotwierdzony." },
+    { "co": "Elektrowóz na całej trasie", "ok": false, "uwaga": "Jeśli występuje: cała trasa została zelektryfikowana dopiero w 2002 r. (informacja tylko z wyników wyszukiwania); w 1965 na wschodzie nie należy zakładać elektrowozu." }
+  ],
+  "notka": "Na radzieckich kolejach obowiązywał czas moskiewski, także tysiące kilometrów od Moskwy. Irkuck był o 5 godzin, a Władywostok o 7 godzin przed Moskwą, ale zegary dworcowe tego nie pokazywały. Cała trasa do Władywostoku ma ponad 9 tysięcy kilometrów. Cudzoziemcy nie mogli wtedy wjechać do Władywostoku. Czas lokalny zaczęto pokazywać na kolei dopiero w 2018 roku.",
+  "zrodla": [
+    { "t": "All change: Russia's odd train time custom finally hits the buffers", "w": "Euronews", "u": "https://www.euronews.com/2018/07/26/all-change-russia-s-odd-train-time-custom-finally-hits-the-buffers" },
+    { "t": "Chapter 7 – Mongolia (1968)", "w": "Yorkshire Diplomat (wspomnienia)", "u": "https://www.yorkshirediplomat.com/chapter-7-mongolia-1968" },
+    { "t": "Mapa stref czasowych RSFSR z 1956 r.", "w": "worldtimezone.com (A. Krivenyshev)", "u": "https://www.worldtimezone.com/dst_news/dst_news_russia-map-1956.html" },
+    { "t": "Часовые пояса (Nowosybirsk)", "w": "Biblioteki Nowosybirska (lencbsnsk.ru)", "u": "https://www.lencbsnsk.ru/nsk_azbuka/tpost/flsymiera1-chasovie-poyasa" },
+    { "t": "IANA Time Zone Database, plik europe", "w": "tz database (P. Eggert)", "u": "https://raw.githubusercontent.com/eggert/tz/main/europe" },
+    { "t": "Trans-Siberian Railway travel guide", "w": "The Man in Seat 61", "u": "https://www.seat61.com/Trans-Siberian.htm" },
+    { "t": "A window to the east", "w": "The Moscow Times", "u": "https://www.themoscowtimes.com/archive/a-window-to-the-east" },
+    { "t": "Completion of the Trans-Siberian Railroad", "w": "EBSCO Research Starters", "u": "https://www.ebsco.com/research-starters/history/completion-trans-siberian-railroad" },
+    { "t": "Vladivostok", "w": "Facts and Details", "u": "https://factsanddetails.com/russia/Places/sub9_9e/entry-7100.html" }
+  ]
+}

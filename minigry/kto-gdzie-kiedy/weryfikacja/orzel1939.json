@@ -1,0 +1,141 @@
+{
+ "id": "orzel1939",
+ "fakty": [
+  {
+   "f": "ORP „Orzeł” zawinął do Tallina w połowie września 1939; pod naciskiem Niemiec Estończycy internowali okręt i zaczęli go rozbrajać.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "f": "Estończycy zabrali z okrętu mapy, zdejmowali też torpedy i amunicję.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "f": "W nocy z 17 na 18 września 1939 Polacy obezwładnili estońskich wartowników, uruchomili silniki i wyszli z portu.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "f": "Godzina ucieczki: relacje podają około 2 albo około 3 w nocy.",
+   "stan": "sporne",
+   "zr": [
+    3,
+    5
+   ]
+  },
+  {
+   "f": "Estończycy oświetlali okręt reflektorami i strzelali do niego.",
+   "stan": "potwierdzone",
+   "zr": [
+    3,
+    5
+   ]
+  },
+  {
+   "f": "Dowództwo po chorym kmdr. ppor. Henryku Kłoczkowskim przejął kpt. mar. Jan Grudziński i to on poprowadził ucieczkę.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1,
+    4
+   ]
+  },
+  {
+   "f": "Okręt płynął bez map: trasę odtwarzano z pamięci, korzystając ze spisu latarni morskich i charakterystyki ich świateł.",
+   "stan": "potwierdzone",
+   "zr": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "f": "14 października 1939 okręt dotarł do brytyjskiej bazy Rosyth.",
+   "stan": "potwierdzone",
+   "zr": [
+    2,
+    6
+   ]
+  }
+ ],
+ "realia": [
+  {
+   "co": "Noc 17/18 września 1939",
+   "ok": true,
+   "uwaga": "Godzina około 2–3 w nocy."
+  },
+  {
+   "co": "Estońscy wartownicy i reflektory",
+   "ok": true,
+   "uwaga": "Zgodne z relacjami."
+  },
+  {
+   "co": "Mapy rysowane z pamięci i spis latarni",
+   "ok": true,
+   "uwaga": "Zgodne ze źródłami."
+  },
+  {
+   "co": "Dowódca Grudziński",
+   "ok": true,
+   "uwaga": "Przejął dowodzenie po zejściu Kłoczkowskiego na ląd."
+  },
+  {
+   "co": "Rosyth",
+   "ok": true,
+   "uwaga": "Data zawinięcia: 14.10.1939."
+  }
+ ],
+ "notka": "We wrześniu 1939 roku polski okręt podwodny „Orzeł” został zatrzymany w Tallinie. Estończycy zabrali mapy i zaczęli go rozbrajać. W nocy z 17 na 18 września załoga obezwładniła wartowników i uciekła mimo reflektorów i strzałów. Dowodził Jan Grudziński, a trasę odtwarzano z pamięci i spisu latarni morskich. Okręt dotarł do Wielkiej Brytanii.",
+ "zrodla": [
+  {
+   "t": "Magdalena Bałdyga: ORP „Orzeł”",
+   "w": "Instytut Pamięci Narodowej",
+   "u": "https://ipn.gov.pl/pl/historia-z-ipn/172074,Magdalena-Baldyga-ORP-Orzel.pdf"
+  },
+  {
+   "t": "ORP „Orzeł”",
+   "w": "IPN, Przystanek Historia",
+   "u": "https://przystanekhistoria.pl/pa2/teksty/90994,ORP-Orzel.html"
+  },
+  {
+   "t": "Ucieczka ORP „Orzeł” z Tallina",
+   "w": "dzieje.pl (PAP / Muzeum Historii Polski)",
+   "u": "https://dzieje.pl/node/2026"
+  },
+  {
+   "t": "Spektakularna akcja polskich marynarzy. Wielka ucieczka „Orła”",
+   "w": "Interia Wydarzenia",
+   "u": "https://wydarzenia.interia.pl/historia-w-interii/news-spektakularna-akcja-polskich-marynarzy-wielka-ucieczka-orla,nId,7011545"
+  },
+  {
+   "t": "Plaque commemorating the submarine ORP Orzeł",
+   "w": "Ambasada RP w Tallinie (gov.pl)",
+   "u": "https://www.gov.pl/web/estonia-en/plaque-commemorating-the-submarine-orp-orzel"
+  },
+  {
+   "t": "The Polish submarine Orzel",
+   "w": "HistoryNet",
+   "u": "https://www.historynet.com/the-polish-submarine-orzel-july-96-world-war-ii-feature.htm"
+  },
+  {
+   "t": "HMS / ORP Orzel (85 A)",
+   "w": "uboat.net",
+   "u": "https://uboat.net/allies/warships/ship/5425.html"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "ulam1976",
+  "fakty": [
+    { "f": "Stanisław Ulam urodził się w 1909 r. we Lwowie i tam w 1933 r. zrobił doktorat na politechnice.", "stan": "potwierdzone", "zr": [0, 1] },
+    { "f": "Lwowscy matematycy spotykali się w Kawiarni Szkockiej i godzinami rozwiązywali tam zadania (jedno otwarte źródło).", "stan": "niepotwierdzone", "zr": [0] },
+    { "f": "Od 1943 r. Ulam pracował w Los Alamos.", "stan": "potwierdzone", "zr": [0, 1] },
+    { "f": "W 1976 r. we wspomnieniach „Adventures of a Mathematician” Ulam postawił pytanie: ktoś myśli o liczbie od 1 do miliona, odpowiada tak/nie i może raz skłamać; ile pytań trzeba?", "stan": "potwierdzone", "zr": [2, 3, 4] },
+    { "f": "Bez kłamstwa wystarcza 20 pytań, bo milion to trochę mniej niż 2 do potęgi 20.", "stan": "potwierdzone", "zr": [4, 2] },
+    { "f": "Przy jednym możliwym kłamstwie odpowiedź brzmi 25; pokazał to Andrzej Pelc. Oba otwarte teksty są tych samych autorów (Osthus i Watkinson).", "stan": "potwierdzone", "zr": [2, 3] },
+    { "f": "Taką grę opisał wcześniej Alfréd Rényi (ok. 1961), stąd nazwa gra Rényiego–Ulama.", "stan": "potwierdzone", "zr": [5, 4] },
+    { "f": "Zadanie łączy się z teorią kodów korygujących błędy.", "stan": "potwierdzone", "zr": [3, 6] }
+  ],
+  "realia": [
+    { "co": "Zagadka z książki z 1976 r.: milion, jedno kłamstwo, 25 pytań", "ok": true, "uwaga": "Pasuje. Sama książka podaje pytanie; wynik 25 udowodniono później (Pelc, publikacja 1987 według wyszukiwarki, na otwartej stronie streszczenie niemieckie podaje 1990). W fabule sprzed lat 80. nie można mówić, że odpowiedź 25 jest już udowodniona." },
+    { "co": "Lwów, Kawiarnia Szkocka, Los Alamos", "ok": true, "uwaga": "Pasuje. Zagadki z kłamstwem nie należy przypisywać Kawiarni Szkockiej ani Los Alamos, bo tego nie potwierdziłem." },
+    { "co": "Kody korekcyjne", "ok": true, "uwaga": "Pasuje jako ogólne powiązanie." }
+  ],
+  "notka": "Stanisław Ulam był matematykiem ze Lwowa, a potem pracował w Los Alamos. W 1976 roku opisał zagadkę: zgadnij liczbę do miliona, pytając na „tak” lub „nie”, gdy raz możesz usłyszeć kłamstwo. Bez kłamstwa wystarcza 20 pytań. Z jednym kłamstwem potrzeba ich 25. Takie zadania pomagają rozumieć, jak wykrywać i naprawiać błędy w przesyłanych wiadomościach.",
+  "zrodla": [
+    { "t": "Stanisław Marcin Ulam (biografia)", "w": "MacTutor, University of St Andrews", "u": "https://mathshistory.st-andrews.ac.uk/Biographies/Ulam/" },
+    { "t": "Stanislaw Ulam", "w": "Atomic Heritage Foundation / National Museum of Nuclear Science & History", "u": "https://ahf.nuclearmuseum.org/ahf/profile/stanislaw-ulam/" },
+    { "t": "A simple solution to Ulam's liar game with one lie", "w": "D. Osthus, R. Watkinson, arXiv", "u": "https://arxiv.org/pdf/0705.1220" },
+    { "t": "To samo w czasopiśmie Elemente der Mathematik 63 (2008)", "w": "EMS Press", "u": "https://ems.press/content/serial-article-files/45347?nt=1" },
+    { "t": "Artykuł o grze Rényiego–Ulama w TASK Quarterly", "w": "Politechnika Gdańska (MOST Wiedzy)", "u": "https://journal.mostwiedzy.pl/TASKQuarterly/article/download/2133/2047/2130" },
+    { "t": "Renyi-Ulam Games and Forbidden Substrings", "w": "Nikolai Beluhov, arXiv", "u": "https://arxiv.org/pdf/1609.07367" },
+    { "t": "Artykuł o 20 pytaniach z kłamstwami", "w": "University of California, Santa Barbara (materiały kursu)", "u": "https://sites.cs.ucsb.edu/~suri/cs231/Rlist/20qLies.pdf" }
+  ]
+}

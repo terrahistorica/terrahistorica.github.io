@@ -1,0 +1,25 @@
+{
+ "id": "krasin1928",
+ "fakty": [
+  {"f": "25 maja 1928 r. sterowiec „Italia” Umberta Nobilego, wracający znad bieguna północnego, rozbił się na lodzie (ok. godz. 10:30).", "stan": "potwierdzone", "zr": [0, 1]},
+  {"f": "Część rozbitków schroniła się na lodzie pod namiotem, który dla widoczności pomalowano na czerwono.", "stan": "potwierdzone", "zr": [0, 1]},
+  {"f": "Radiotelegrafista Giuseppe Biagi nadawał z lodu sygnały SOS.", "stan": "potwierdzone", "zr": [0, 1]},
+  {"f": "3 czerwca 1928 r. radziecki radioamator Nikołaj Schmidt odebrał SOS na samodzielnie zbudowanym odbiorniku i przekazał wiadomość do Moskwy.", "stan": "potwierdzone", "zr": [0, 1, 2]},
+  {"f": "Schmidt mieszkał we wsi Wozniesienje-Wochma (wówczas gubernia północnodwińska, dziś obwód kostromski); źródła anglojęzyczne piszą tylko o małej wiosce ok. 1900 km od obozu.", "stan": "niepotwierdzone", "zr": [1, 0]},
+  {"f": "Lodołamacz „Krasin” wypłynął z Leningradu w połowie czerwca i 12 lipca 1928 r. zabrał rozbitków z obozu z czerwonym namiotem.", "stan": "potwierdzone", "zr": [0, 1, 2]},
+  {"f": "W Longyearbyen na Spitsbergenie słońce nie zachodzi od ok. 19 kwietnia do 23 sierpnia; miejsce katastrofy leżało jeszcze dalej na północ, więc trwał tam dzień polarny.", "stan": "potwierdzone", "zr": [3, 0]}
+ ],
+ "realia": [
+  {"co": "Katastrofa 25 maja, SOS odebrany 3 czerwca, ratunek 12 lipca 1928", "ok": true, "uwaga": ""},
+  {"co": "Czerwony namiot i radiostacja", "ok": true, "uwaga": "Namiot był pomalowany czerwoną farbą, nie uszyty z czerwonej tkaniny."},
+  {"co": "Schmidt z Wozniesienje-Wochmy", "ok": true, "uwaga": "Nazwa wsi otwarta tylko w jednym rosyjskim źródle (AiF). To nie Arktyka: nie pisać, że u Schmidta trwał dzień polarny."},
+  {"co": "Dzień polarny przy obozie rozbitków", "ok": true, "uwaga": "Od końca maja do 12 lipca słońce tam nie zachodziło (wniosek z położenia na północ od Spitsbergenu). Nie może być ciemnej nocy ani gwiazd."}
+ ],
+ "notka": "25 maja 1928 roku sterowiec „Italia” rozbił się na lodzie w drodze powrotnej znad bieguna. Rozbitkowie mieli namiot pomalowany na czerwono i radio, przez które wzywali pomocy. 3 czerwca ich sygnał SOS odebrał radziecki radioamator Nikołaj Schmidt na odbiorniku własnej roboty. 12 lipca do obozu dotarł lodołamacz „Krasin”.",
+ "zrodla": [
+  {"t": "Solar Storms, SOS, and the Red Tent Expedition", "w": "IEEE Spectrum", "u": "https://spectrum.ieee.org/tech-talk/tech-history/dawn-of-electronics/solar-storms-sos-red-tent-expedition"},
+  {"t": "Artykuł o lodołamaczu „Krasin” i wyprawie Nobilego (ros.)", "w": "Argumenty i Fakty", "u": "https://aif.ru/society/45111"},
+  {"t": "Exhibition dedicated to 95th anniversary of Umberto Nobile's expedition opens in St Petersburg", "w": "Rosyjskie Towarzystwo Geograficzne", "u": "https://rgo.ru/en/activity/redaction/news/exhibition-dedicated-to-95th-anniversary-of-umberto-nobile-s-expedition-opens-in-st-petersburg"},
+  {"t": "Midnight sun", "w": "Visit Svalbard", "u": "https://www.visitsvalbard.com/en/practical-information/weather-and-conditions/midnight-sun"}
+ ]
+}
