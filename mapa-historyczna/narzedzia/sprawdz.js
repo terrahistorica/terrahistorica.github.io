@@ -3,6 +3,7 @@
 // Kod wyjścia 1 = są błędy (BŁĄD); ostrzeżenia (UWAGA) nie blokują. --geometria liczy też obrysy obszarów (wolniej).
 const fs = require('fs');
 const path = require('path');
+const { graniceRoku, jestRok } = require('./granice');
 const { KORZEN, plikRoku, plikiKwartalow, wczytajIndeks, wczytajRok, czytajJson, rozbierzArgumenty } = require('./wspolne');
 
 const { poz, opcje } = rozbierzArgumenty(process.argv.slice(2));
@@ -49,11 +50,10 @@ function granicePanstw(odwolanie) {
   if (!Number.isInteger(rokGranic) && !(typeof rokGranic === 'string' && /^\d{4}$/.test(rokGranic))) {
     throw new Error(`niepoprawny rok granic: ${rokGranic}`);
   }
-  const plik = `lata/${rokGranic}.geojson`;
+  const plik = `granice/${rokGranic}.json`;
   if (!graniceLat.has(plik)) {
-    const sciezka = path.join(KORZEN, plik);
-    if (!fs.existsSync(sciezka)) throw new Error(`brak pliku granic ${plik}`);
-    const { features } = czytajJson(sciezka);
+    if (!jestRok(rokGranic)) throw new Error(`brak pliku granic ${plik}`);
+    const { features } = graniceRoku(rokGranic);
     graniceLat.set(plik, new Map(features.map(f => [String(f.id ?? f.properties.gwcode), f])));
   }
   const kraje = graniceLat.get(plik);

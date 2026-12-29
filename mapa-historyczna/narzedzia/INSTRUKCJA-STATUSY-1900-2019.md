@@ -8,7 +8,7 @@ Ten plik uzupełnia [INSTRUKCJA-CHATGPT.md](INSTRUKCJA-CHATGPT.md) (jeden rok od
 
 ## Stan wyjściowy (sprawdzony 9.12.2026)
 
-| Lata | Mapa bazowa `lata/<rok>.geojson` | Obszary `dane/obiekty/<rok>.json` | Etap |
+| Lata | Mapa bazowa `granice/<rok>.json` | Obszary `dane/obiekty/<rok>.json` | Etap |
 |---|---|---|---|
 | 1900–1938 | jest | brak plików | **C** – od zera |
 | 1939–1950 | jest | gotowe (130–170 obszarów) | nic, to punkt wyjścia |

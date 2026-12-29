@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Poprawki map bazowych lata/<rok>.geojson: dziury w lądzie, brakujące terytoria
+// Poprawki map bazowych granice/<rok>.json (zapis: granice.js): dziury w lądzie, brakujące terytoria
 // i zmiany granic pokazane rok za późno (mapa bazowa to stan z połowy roku, obiekty – stan na 31 grudnia).
 //
 // Zawsze liczy od oryginałów z gita (commit ORYGINAL), więc można go uruchamiać wielokrotnie
@@ -17,6 +17,7 @@ const path = require('path');
 const { execFileSync } = require('child_process');
 const turf = require('@turf/turf');
 
+const { graniceRoku, otworzZapis } = require('./granice');
 const KORZEN = path.join(__dirname, '..');
 const ORYGINAL = 'c83faa2';                       // commit z nietkniętymi mapami bazowymi
 const WOJNA = [1914, 1918];                       // lata bez przesuwania granic
@@ -336,13 +337,14 @@ function wykonaj(op, mapa, rok) {
 (async () => {
   const { doprecyzujGranice } = DOPRECYZUJ ? require('./doprecyzuj-granice') : {};
   let zmienione = 0;
-  let ostatnia = null;               // tekst gotowej mapy roku OSTATNI_ORYGINAL (z tego przebiegu albo z pliku)
+  const zapis = PROBA ? null : otworzZapis();
+  let ostatnia = null;               // gotowa mapa roku OSTATNI_ORYGINAL (z tego przebiegu albo z pliku)
   for (let rok = OD; rok <= DO; rok++) {
     if (rok > OSTATNI_ORYGINAL) {     // lata bez własnej mapy bazowej: kopia ostatniej
-      ostatnia ??= fs.readFileSync(path.join(KORZEN, 'lata', `${OSTATNI_ORYGINAL}.geojson`), 'utf8');
+      ostatnia ??= graniceRoku(OSTATNI_ORYGINAL);
       zmienione++;
       console.log(`${rok}: kopia mapy ${OSTATNI_ORYGINAL}`);
-      if (!PROBA) fs.writeFileSync(path.join(KORZEN, 'lata', `${rok}.geojson`), ostatnia);
+      zapis?.ustaw(rok, ostatnia);
       continue;
     }
     let mapa = JSON.parse(JSON.stringify(oryginal(rok)));
@@ -366,9 +368,9 @@ function wykonaj(op, mapa, rok) {
     }
     zmienione++;
     console.log(`${rok}: ${log.join('; ')}`);
-    const tekst = JSON.stringify(mapa);
-    if (rok === OSTATNI_ORYGINAL) ostatnia = tekst;
-    if (!PROBA) fs.writeFileSync(path.join(KORZEN, 'lata', `${rok}.geojson`), tekst);
+    if (rok === OSTATNI_ORYGINAL) ostatnia = mapa;
+    zapis?.ustaw(rok, mapa);
   }
+  zapis?.zapisz();
   console.log(PROBA ? `Próba: zmieniłoby się ${zmienione} map.` : `Zapisano ${zmienione} map.`);
 })().catch(e => { console.error(e); process.exit(1); });

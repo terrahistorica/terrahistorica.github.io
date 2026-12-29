@@ -4,6 +4,7 @@
 //        mapa-historyczna/narzedzia/robocze/chatgpt/miejsca.txt   (słownik miejsc; wgrać raz, odświeżać co kilka lat)
 const fs = require('fs');
 const path = require('path');
+const { graniceRoku, jestRok } = require('./granice');
 const { KORZEN, wczytajIndeks, wczytajRok, rozbierzArgumenty } = require('./wspolne');
 
 const { poz } = rozbierzArgumenty(process.argv.slice(2));
@@ -28,7 +29,7 @@ for (const o of obszary) {
 
 // 2. Zmiany mapy bazowej
 sekcja(`2. MAPA BAZOWA: ZMIANY ${poprz} → ${rok} (kody Gleditsch-Warda)`);
-const wczytajGeo = r => { const p = path.join(KORZEN, 'lata', `${r}.geojson`); return fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, 'utf8')).features : null; };
+const wczytajGeo = r => (jestRok(r) ? graniceRoku(r).features : null);
 const fa = wczytajGeo(poprz), fb = wczytajGeo(rok);
 const nazwaF = f => f.properties?.name || f.properties?.NAME || f.properties?.cntry_name || '?';
 if (fa && fb) {
@@ -38,7 +39,7 @@ if (fa && fb) {
   const zm = [...mb].filter(([k, f]) => ma.has(k) && JSON.stringify(ma.get(k).geometry) !== JSON.stringify(f.geometry)).map(([k, f]) => `${k}:${nazwaF(f)}`);
   out.push('Zmieniona geometria granic: ' + (zm.join(', ') || 'brak'));
   out.push('UWAGA: mapa bazowa ignoruje okupacje i zależności – pokazuje tylko granice państw. Obiekty z kodem, którego nie ma w mapie roku, trzeba usunąć albo przestawić.');
-} else out.push(`Brak pliku mapy bazowej lata/${fa ? rok : poprz}.geojson.`);
+} else out.push(`Brak pliku mapy bazowej granice/${fa ? rok : poprz}.json.`);
 
 // 3. Wszystkie państwa mapy bazowej roku
 if (fb) {
