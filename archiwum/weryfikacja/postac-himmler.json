@@ -1,0 +1,869 @@
+{
+ "postac": "himmler",
+ "zasada": "Każdy fakt: co najmniej 3 niezależne źródła albo nazwa źródła w tekście. Wpisy to streszczenia, nie dosłowne cytaty. Źródło „z opisu na mapie” jest podane w danych mapy i nie było otwierane ponownie.",
+ "zrodla": [
+  {
+   "nr": 1,
+   "opis": "M. Wichmann, „Heinrich Himmler 1900–1945”, LeMO, Deutsches Historisches Museum, 2014.",
+   "link": "https://www.dhm.de/lemo/biografie/heinrich-himmler",
+   "stan": "otwarte",
+   "grupa": "DHM"
+  },
+  {
+   "nr": 2,
+   "opis": "W. Scheffler, „Himmler, Heinrich”, „Neue Deutsche Biographie”, t. 9, 1972.",
+   "link": "https://www.deutsche-biographie.de/sfz32421.html",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 3,
+   "opis": "„Heinrich Himmler”, Holocaust Encyclopedia, USHMM.",
+   "link": "https://encyclopedia.ushmm.org/content/en/article/heinrich-himmler",
+   "stan": "otwarte",
+   "grupa": "USHMM"
+  },
+  {
+   "nr": 4,
+   "opis": "„SS”, Holocaust Encyclopedia, USHMM.",
+   "link": "https://encyclopedia.ushmm.org/content/en/article/ss",
+   "stan": "tylko fragment",
+   "grupa": "USHMM"
+  },
+  {
+   "nr": 5,
+   "opis": "„SS und Polizei”, dossier o narodowym socjalizmie, Bundeszentrale für politische Bildung.",
+   "link": "https://www.bpb.de/themen/nationalsozialismus-zweiter-weltkrieg/dossier-nationalsozialismus/39550/ss-und-polizei/",
+   "stan": "tylko fragment"
+  },
+  {
+   "nr": 6,
+   "opis": "R. Gerwarth, „Himmler: Hitler’s murderous henchman”, recenzja książki P. Longericha, „The Irish Times”, 2011.",
+   "link": "https://www.irishtimes.com/culture/books/himmler-hitler-s-murderous-henchman-1.11011",
+   "stan": "otwarte",
+   "grupa": "Longerich"
+  },
+  {
+   "nr": 7,
+   "opis": "Przemówienie Himmlera do dowódców SS w Poznaniu, 4 października 1943, fragment, Yad Vashem (PDF).",
+   "link": "https://yadvashem.org/odot_pdf/Microsoft%20Word%20-%204029.pdf",
+   "stan": "otwarte",
+   "grupa": "Yad Vashem"
+  },
+  {
+   "nr": 8,
+   "opis": "„70 lat temu Himmler poinformował publicznie o eksterminacji Żydów”, dzieje.pl (PAP), 2013.",
+   "link": "https://dzieje.pl/node/13966",
+   "stan": "otwarte",
+   "grupa": "PAP"
+  },
+  {
+   "nr": 9,
+   "opis": "P. Longerich, „Policy of Destruction. Nazi Anti-Jewish Policy and the Genesis of the »Final Solution«”, wykład, USHMM, 2001 (PDF).",
+   "link": "https://www.ushmm.org/m/pdfs/20050726-longerich.pdf",
+   "stan": "tylko fragment",
+   "grupa": "Longerich"
+  },
+  {
+   "nr": 10,
+   "opis": "„Einsatzgruppen and other SS and Police Units in the Soviet Union”, Holocaust Encyclopedia, USHMM.",
+   "link": "https://encyclopedia.ushmm.org/content/en/article/einsatzgruppen-and-other-ss-and-police-units-in-the-soviet-union",
+   "stan": "tylko fragment",
+   "grupa": "USHMM"
+  },
+  {
+   "nr": 11,
+   "opis": "„What Was The Holocaust?”, Imperial War Museums.",
+   "link": "https://www.iwm.org.uk/history/what-was-the-holocaust",
+   "stan": "tylko fragment"
+  },
+  {
+   "nr": 12,
+   "opis": "A. Scriba, tekst o zagładzie Żydów, LeMO, Deutsches Historisches Museum.",
+   "link": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/voelkermord",
+   "stan": "otwarte",
+   "grupa": "DHM"
+  },
+  {
+   "nr": 13,
+   "opis": "A. Żbikowski, „Extermination of Polish Jews. The genesis and course of Operation Reinhard”, Żydowski Instytut Historyczny.",
+   "link": "https://www.jhi.pl/en/articles/extermination-of-polish-jews-the-genesis-and-course-of-operation-reinhard,5033",
+   "stan": "tylko fragment"
+  },
+  {
+   "nr": 14,
+   "opis": "B. Musial, „The Origins of »Operation Reinhard«”, Yad Vashem (PDF).",
+   "link": "https://wwv.yadvashem.org/odot_pdf/microsoft%20word%20-%203222.pdf",
+   "stan": "tylko fragment",
+   "grupa": "Yad Vashem"
+  },
+  {
+   "nr": 15,
+   "opis": "„Introduction to the Holocaust”, Holocaust Encyclopedia, USHMM.",
+   "link": "https://encyclopedia.ushmm.org/content/en/article/introduction-to-the-holocaust",
+   "stan": "otwarte",
+   "grupa": "USHMM"
+  },
+  {
+   "nr": 16,
+   "opis": "Ch. Clark, „Theorist of Cosmic Ice”, recenzja książki P. Longericha, „London Review of Books”, 2012.",
+   "link": "https://lrb.co.uk/the-paper/v34/n19/christopher-clark/theorist-of-cosmic-ice",
+   "stan": "tylko fragment",
+   "grupa": "Longerich"
+  },
+  {
+   "nr": 17,
+   "opis": "L. Apel, „Der »Generalplan Ost«”, LeMO, Deutsches Historisches Museum.",
+   "link": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/voelkermord/generalplan-ost",
+   "stan": "otwarte",
+   "grupa": "DHM"
+  },
+  {
+   "nr": 18,
+   "opis": "„Pacyfikacja Zamojszczyzny”, Przystanek Historia (IPN).",
+   "link": "https://przystanekhistoria.pl/pa2/teksty/104379,Pacyfikacja-Zamojszczyzny.html",
+   "stan": "tylko fragment",
+   "grupa": "IPN"
+  },
+  {
+   "nr": 19,
+   "opis": "„80. rocznica wyznaczenia przez Himmlera pierwszego obszaru osadniczego na Zamojszczyźnie”, dzieje.pl (PAP), 2022.",
+   "link": "https://dzieje.pl/node/143735",
+   "stan": "tylko fragment",
+   "grupa": "PAP"
+  },
+  {
+   "nr": 20,
+   "opis": "J. H. Waller, „Reichsführer Himmler Pitches Washington”, „Studies in Intelligence”, t. 46, nr 1, 2002 (PDF).",
+   "link": "https://www.cia.gov/resources/csi/static/Himmler-Pitches-Washington.pdf",
+   "stan": "tylko fragment"
+  },
+  {
+   "nr": 21,
+   "opis": "Telegram posła USA w Sztokholmie H. Johnsona, 25 kwietnia 1945, „Foreign Relations of the United States”, 1945, t. III, s. 759–761.",
+   "link": "https://history.state.gov/historicaldocuments/frus1945v03/d548",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 22,
+   "opis": "„Himmlers Handel mit Menschenleben”, materiały o Dachau, Haus der Bayerischen Geschichte (PDF).",
+   "link": "https://hdbg.de/dachau/pdfs/12/12_01/12_01_01.PDF",
+   "stan": "tylko fragment"
+  },
+  {
+   "nr": 23,
+   "opis": "„Arrest and suicide of Heinrich Himmler”, Anne Frank House.",
+   "link": "https://annefrank.org/en/timeline/173/arrest-and-suicide-of-heinrich-himmler",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 24,
+   "opis": "G. Bradsher, „Hitler’s Final Words”, „Prologue”, National Archives, 2015 (PDF).",
+   "link": "https://www.archives.gov/publications/prologue/2015/spring/hitler-will.pdf",
+   "stan": "tylko fragment"
+  },
+  {
+   "nr": 25,
+   "opis": "„Dachau Concentration Camp 1933–1945”, KZ-Gedenkstätte Dachau.",
+   "link": "https://www.kz-gedenkstaette-dachau.de/en/historical-site/dachau-concentration-camp-1933-1945/",
+   "stan": "tylko fragment"
+  },
+  {
+   "nr": 26,
+   "opis": "„Auschwitz Calendar: Year 1941”, Państwowe Muzeum Auschwitz-Birkenau.",
+   "link": "https://www.auschwitz.org/en/history/auschwitz-calendar/year-1941",
+   "stan": "tylko fragment"
+  },
+  {
+   "nr": 27,
+   "opis": "„Auschwitz: Key Dates”, Holocaust Encyclopedia, USHMM.",
+   "link": "https://encyclopedia.ushmm.org/content/en/article/auschwitz-key-dates",
+   "stan": "tylko fragment",
+   "grupa": "USHMM"
+  },
+  {
+   "nr": 28,
+   "opis": "„Genocide of European Roma (Gypsies), 1939–1945”, Holocaust Encyclopedia, USHMM.",
+   "link": "https://encyclopedia.ushmm.org/content/en/article/genocide-of-european-roma-gypsies-1939-1945",
+   "stan": "tylko fragment",
+   "grupa": "USHMM"
+  },
+  {
+   "nr": 29,
+   "opis": "„The Liquidation of the Zigeunerlager”, European Holocaust Memorial Day for Sinti and Roma.",
+   "link": "https://www.roma-sinti-holocaust-memorial-day.eu/history/the-liquidation-of-the-zigeunerlager/",
+   "stan": "tylko fragment"
+  },
+  {
+   "nr": 30,
+   "opis": "„Operation Reinhard (Einsatz Reinhard)”, Holocaust Encyclopedia, USHMM.",
+   "link": "https://encyclopedia.ushmm.org/content/en/article/operation-reinhard-einsatz-reinhard",
+   "stan": "tylko fragment",
+   "grupa": "USHMM"
+  },
+  {
+   "nr": 31,
+   "opis": "I. Siwińska, „Akcja »Erntefest« w obozie na Majdanku”, IPN.",
+   "link": "https://ipn.gov.pl/pl/historia-z-ipn/208872,Irena-Siwinska-Akcja-Erntefest-w-obozie-na-Majdanku.html",
+   "stan": "tylko fragment",
+   "grupa": "IPN"
+  },
+  {
+   "nr": 32,
+   "opis": "Artykuł w rocznicę akcji „Erntefest”, dzieje.pl (PAP).",
+   "link": "https://dzieje.pl/node/161170",
+   "stan": "tylko fragment",
+   "grupa": "PAP"
+  },
+  {
+   "nr": 33,
+   "opis": "M. Żuczkowski, „Rzeź Woli”, IPN, 2018.",
+   "link": "https://ipn.gov.pl/pl/aktualnosci/55879,Maciej-Zuczkowski-Rzez-Woli.html",
+   "stan": "tylko fragment",
+   "grupa": "IPN"
+  },
+  {
+   "nr": 34,
+   "opis": "M. Szukała, „80 lat temu na warszawskiej Woli Niemcy rozpoczęli rzeź jej mieszkańców”, dzieje.pl (PAP), 2024.",
+   "link": "https://dzieje.pl/wiadomosci/80-lat-na-warszawskiej-woli-niemcy-rozpoczeli-rzez-jej-mieszkancow",
+   "stan": "tylko fragment",
+   "grupa": "PAP"
+  },
+  {
+   "nr": 35,
+   "opis": "P. Rozwadowski, „Warszawa 1944–1945”, Bellona, seria „Historyczne Bitwy”, s. 101–108, 112, 166–167.",
+   "link": "",
+   "stan": "z opisu na mapie"
+  },
+  {
+   "nr": 36,
+   "opis": "A. Wygoda, „Kamień na kamieniu. Zniszczenie Warszawy po Powstaniu Warszawskim”, Przystanek Historia (IPN), 2022.",
+   "link": "https://przystanekhistoria.pl/pa2/teksty/95629,Kamien-na-kamieniu-Zniszczenie-Warszawy-po-Powstaniu-Warszawskim.html",
+   "stan": "tylko fragment",
+   "grupa": "IPN"
+  },
+  {
+   "nr": 37,
+   "opis": "P. Longerich, „Heinrich Himmler. Biographie”, fragment książki, prolog (PDF).",
+   "link": "https://prestelpublishing.penguinrandomhouse.de/leseprobe/Heinrich-Himmler/leseprobe_9783570551226.pdf",
+   "stan": "tylko fragment",
+   "grupa": "Longerich"
+  },
+  {
+   "nr": 38,
+   "opis": "„Documenting Numbers of Victims of the Holocaust and Nazi Persecution”, Holocaust Encyclopedia, USHMM.",
+   "link": "https://encyclopedia.ushmm.org/content/en/article/documenting-numbers-of-victims-of-the-holocaust-and-nazi-persecution",
+   "stan": "otwarte",
+   "grupa": "USHMM"
+  },
+  {
+   "nr": 39,
+   "opis": "„Rewriting History in Great Britain”, „Smithsonian Magazine”, 2008.",
+   "link": "https://www.smithsonianmag.com/history/rewriting-history-in-great-britain-95760265/",
+   "stan": "tylko fragment"
+  },
+  {
+   "nr": 40,
+   "opis": "„UK police find Himmler/Churchill archive forgeries”, History News Network (Reuters).",
+   "link": "https://www.historynewsnetwork.org/article/50101",
+   "stan": "tylko fragment"
+  }
+ ],
+ "fakty": [
+  {
+   "gdzie": "metryczka",
+   "fakt": "Narodziny, śmierć, rodzina, urzędy.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) 7 X 1900 Monachium; 23 V 1945 Lüneburg; żona Margarethe Boden, dwoje dzieci z Hedwig Potthast; daty urzędów"
+    },
+    {
+     "zrodlo": 2,
+     "cytat": "(streszczenie) 7 X 1900, 23 V 1945 pod Lüneburgiem; żona, córka, dwoje dzieci z „drugiego małżeństwa”; daty urzędów"
+    },
+    {
+     "zrodlo": 3,
+     "cytat": "(streszczenie) 7 X 1900; 23 V 1945; żona 1928, córka Gudrun 1929; urzędy"
+    }
+   ]
+  },
+  {
+   "gdzie": "wstęp",
+   "fakt": "Bez frontu, SS z 280 ludźmi.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) nie trafił na front; SS 280 członków w 1929"
+    },
+    {
+     "zrodlo": 2,
+     "cytat": "(streszczenie) nie wyszedł poza podstawowe szkolenie; 280 ludzi"
+    },
+    {
+     "zrodlo": 3,
+     "cytat": "(streszczenie) rozejm przed końcem szkolenia; 280 ludzi"
+    },
+    {
+     "zrodlo": 4,
+     "cytat": "(streszczenie) 280 ludzi w styczniu 1929"
+    }
+   ]
+  },
+  {
+   "gdzie": "wstęp",
+   "fakt": "Policja poza sądami, zbrodnie SS.",
+   "dowody": [
+    {
+     "zrodlo": 2,
+     "cytat": "(streszczenie) „państwo SS”, wymordowanie milionów"
+    },
+    {
+     "zrodlo": 3,
+     "cytat": "(streszczenie) policja wyjęta spod kontroli sądów i urzędów"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "(streszczenie) ustawa o Gestapo z 1936 wyłączyła kontrolę sądów"
+    },
+    {
+     "zrodlo": 6,
+     "cytat": "(streszczenie) mord na Żydach i innych, zabijanie polskich elit"
+    }
+   ]
+  },
+  {
+   "gdzie": "1933–1936",
+   "fakt": "Słaby początek i rywalizacja.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) III 1933 Monachium; IV 1934 inspektor Gestapo; VII 1934 bezpośrednio pod Hitlerem"
+    },
+    {
+     "zrodlo": 2,
+     "cytat": "(streszczenie) początkowo skromna pozycja; 20 VII 1934 wyłączenie z SA"
+    },
+    {
+     "zrodlo": 3,
+     "cytat": "(streszczenie) nagroda za udział w zabójstwach z 1934"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "(streszczenie) tylko komisaryczny prezydent policji w Monachium; Prusy zajął Göring"
+    }
+   ]
+  },
+  {
+   "gdzie": "1933–1936",
+   "fakt": "Cel: policja poza prawem i elita rasowa.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) zakon wodzów według kryteriów rasistowskich"
+    },
+    {
+     "zrodlo": 2,
+     "cytat": "(streszczenie) SS jako „czysty rasowo” zakon"
+    },
+    {
+     "zrodlo": 3,
+     "cytat": "(streszczenie) przekonał Hitlera, że połączenie SS i policji da narzędzie do celów reżimu; „rozkaz małżeński” z 1931"
+    },
+    {
+     "zrodlo": 6,
+     "cytat": "(streszczenie) kryteria fizycznego doboru"
+    }
+   ]
+  },
+  {
+   "gdzie": "1933–1936",
+   "fakt": "Skutki.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) 17 VI 1936 szef policji; Gestapo zamyka w obozach bez sądów"
+    },
+    {
+     "zrodlo": 2,
+     "cytat": "(streszczenie) 17 VI 1936"
+    },
+    {
+     "zrodlo": 3,
+     "cytat": "(streszczenie) 17 VI 1936; około dwóch milionów zabitych w systemie obozów"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "(streszczenie) działania Gestapo bez kontroli sądów"
+    }
+   ]
+  },
+  {
+   "gdzie": "1941",
+   "fakt": "Uprawnienia i motywy.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) władza policyjna w ZSRR, odpowiedzialność za „ostateczne rozwiązanie”"
+    },
+    {
+     "zrodlo": 2,
+     "cytat": "(streszczenie) w 1941 Hitler zlecił jemu i jego organizacjom wymordowanie ludności żydowskiej"
+    },
+    {
+     "zrodlo": 3,
+     "cytat": "(streszczenie) VII 1941 bezpieczeństwo i osadnictwo w ZSRR; mowa z 4 X 1943"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "(streszczenie) „mieliśmy obowiązek zniszczyć ten naród, który chciał zniszczyć nas”"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "(streszczenie) konieczność mordowania kobiet i dzieci"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "(streszczenie) inicjatywa Himmlera: brutalnością chciał zdobyć władzę nad „nową przestrzenią”; przebudowa rasowa już w czasie wojny"
+    }
+   ]
+  },
+  {
+   "gdzie": "1941",
+   "fakt": "Przebieg i skala.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "(streszczenie) rozkaz z 19 VII 1942 z terminem 31 XII 1942"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "(streszczenie) działania oddziałów SS i policji na wschodzie"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "(streszczenie) po sześciu tygodniach także kobiety i dzieci; sześć milionów ofiar"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "(streszczenie) rozstrzeliwano mężczyzn, kobiety i dzieci; około 5,6 mln ofiar"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "(streszczenie) 13 X 1941 zlecił Globocnikowi budowę w Bełżcu"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "(streszczenie) 13 X 1941 prawdopodobne zlecenie budowy; pomysł Globocnika przedstawiony Hitlerowi"
+    },
+    {
+     "zrodlo": 15,
+     "cytat": "(streszczenie) sześć milionów"
+    }
+   ]
+  },
+  {
+   "gdzie": "1941",
+   "fakt": "Objazdy a fale mordów.",
+   "dowody": [
+    {
+     "zrodlo": 16,
+     "cytat": "(streszczenie) bezpośrednie rozkazy rzadkie; po wizytach następowały mordy"
+    }
+   ]
+  },
+  {
+   "gdzie": "1942",
+   "fakt": "Osadnictwo i plan.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) 7 X 1939"
+    },
+    {
+     "zrodlo": 2,
+     "cytat": "(streszczenie) 7 X 1939"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "(streszczenie) 7 X 1939 komisarz Rzeszy"
+    },
+    {
+     "zrodlo": 17,
+     "cytat": "(streszczenie) zlecenie Himmlera; ponad 30 mln ludzi na Syberię; mało chętnych osadników"
+    }
+   ]
+  },
+  {
+   "gdzie": "1942",
+   "fakt": "Zamojszczyzna.",
+   "dowody": [
+    {
+     "zrodlo": 18,
+     "cytat": "(streszczenie) około 300 wsi, 110 tys. osób, 30 tys. dzieci, 10 tys. zginęło lub zaginęło, 4,5 tys. do germanizacji, 12 tys. kolonistów; walki z partyzantami od VI 1943"
+    },
+    {
+     "zrodlo": 19,
+     "cytat": "(streszczenie) 12 XI 1942 pierwszy obszar osadniczy; „wyspy osadnicze”; ponad 100 tys. wysiedlonych"
+    }
+   ]
+  },
+  {
+   "gdzie": "1945",
+   "fakt": "Powody i cele rozmów.",
+   "dowody": [
+    {
+     "zrodlo": 2,
+     "cytat": "(streszczenie) przecenianie własnego znaczenia i ślepota na zbrodnie"
+    },
+    {
+     "zrodlo": 3,
+     "cytat": "(streszczenie) więźniowie jako karta przetargowa; oferta przez Bernadotte’a"
+    },
+    {
+     "zrodlo": 16,
+     "cytat": "(streszczenie) oferta zwolnienia dziesięciu tysięcy żydowskich więźniów"
+    },
+    {
+     "zrodlo": 20,
+     "cytat": "(streszczenie) przekonany o klęsce, bał się odpowiedzialności; wojna tylko na wschodzie"
+    },
+    {
+     "zrodlo": 21,
+     "cytat": "(streszczenie) kapitulacja na zachodzie, dalsza walka na wschodzie; spotkanie w Lubece 24 IV o 1 w nocy"
+    },
+    {
+     "zrodlo": 22,
+     "cytat": "(streszczenie) obietnice wydania więźniów, by uznano go za partnera; w kwietniu ustalił trasy ewakuacji; uratowani więźniowie"
+    }
+   ]
+  },
+  {
+   "gdzie": "1945",
+   "fakt": "Odmowa i odwołanie.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) 28 IV odwołanie i nakaz aresztowania"
+    },
+    {
+     "zrodlo": 2,
+     "cytat": "(streszczenie) pozbawiony urzędów i usunięty z partii"
+    },
+    {
+     "zrodlo": 3,
+     "cytat": "(streszczenie) alianci nie chcieli z nim rozmawiać; Hitler odebrał mu urzędy"
+    },
+    {
+     "zrodlo": 23,
+     "cytat": "(streszczenie) alianci odmówili i wpisali go na listę zbrodniarzy"
+    },
+    {
+     "zrodlo": 24,
+     "cytat": "(streszczenie) testament Hitlera: wykluczenie Himmlera"
+    }
+   ]
+  },
+  {
+   "gdzie": "daty",
+   "fakt": "Pucz i SS.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) chorąży u boku Röhma; hodowla kur bez powodzenia"
+    },
+    {
+     "zrodlo": 2,
+     "cytat": "(streszczenie) udział w puczu; nieudana hodowla kur; 6 I 1929"
+    },
+    {
+     "zrodlo": 3,
+     "cytat": "(streszczenie) dyplom w 1922, fabryka nawozów, pucz"
+    },
+    {
+     "zrodlo": 4,
+     "cytat": "(streszczenie) styczeń 1929"
+    }
+   ]
+  },
+  {
+   "gdzie": "daty",
+   "fakt": "Dachau.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) III 1933 budowa i kierowanie obozem w Dachau"
+    },
+    {
+     "zrodlo": 3,
+     "cytat": "(streszczenie) obóz SS w Dachau z marca 1933 jako wzór"
+    },
+    {
+     "zrodlo": 25,
+     "cytat": "(streszczenie) pierwszy obóz, wzór dla innych"
+    }
+   ]
+  },
+  {
+   "gdzie": "daty",
+   "fakt": "30 czerwca 1934.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) udział w zatrzymaniu i zabójstwach dowódców SA"
+    },
+    {
+     "zrodlo": 2,
+     "cytat": "(streszczenie) udział SS w sprawie Röhma"
+    },
+    {
+     "zrodlo": 3,
+     "cytat": "(streszczenie) nagroda za udział w zabójstwie Röhma"
+    }
+   ]
+  },
+  {
+   "gdzie": "daty",
+   "fakt": "Polska 1939.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) wypędzenia i mordy setek tysięcy Polaków i Żydów"
+    },
+    {
+     "zrodlo": 2,
+     "cytat": "(streszczenie) pierwsze wielkie wypędzenie obywateli polskich"
+    },
+    {
+     "zrodlo": 6,
+     "cytat": "(streszczenie) zabijanie nauczycieli, duchownych i polityków"
+    }
+   ]
+  },
+  {
+   "gdzie": "daty",
+   "fakt": "Auschwitz.",
+   "dowody": [
+    {
+     "zrodlo": 26,
+     "cytat": "(streszczenie) 1 III 1941: pierwsza inspekcja, rozbudowa, więźniowie dla IG Farben"
+    },
+    {
+     "zrodlo": 27,
+     "cytat": "(streszczenie) 1 III 1941: wizyta i rozbudowa"
+    }
+   ]
+  },
+  {
+   "gdzie": "daty",
+   "fakt": "Romowie i Sinti.",
+   "dowody": [
+    {
+     "zrodlo": 12,
+     "cytat": "(streszczenie) Sinti i Romowie zabijani w Birkenau"
+    },
+    {
+     "zrodlo": 28,
+     "cytat": "(streszczenie) XII 1942 rozkaz deportacji; 23 tys. wywiezionych, około 21 tys. zmarłych"
+    },
+    {
+     "zrodlo": 29,
+     "cytat": "(streszczenie) obóz dla Romów w Birkenau i jego likwidacja"
+    }
+   ]
+  },
+  {
+   "gdzie": "daty",
+   "fakt": "Poznań.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) 4 X 1943 mowa o „wytępieniu Żydów”"
+    },
+    {
+     "zrodlo": 2,
+     "cytat": "(streszczenie) cytat o „karcie chwały”"
+    },
+    {
+     "zrodlo": 3,
+     "cytat": "(streszczenie) 4 X 1943"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "(streszczenie) ten sam cytat"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "(streszczenie) 4 X dowódcy SS, 6 X dostojnicy partii; hipotezy B. Górczyńskiej-Przybyłowicz"
+    }
+   ]
+  },
+  {
+   "gdzie": "daty",
+   "fakt": "Erntefest.",
+   "dowody": [
+    {
+     "zrodlo": 30,
+     "cytat": "(streszczenie) rozkaz Himmlera po powstaniach, około 42 tys. ofiar"
+    },
+    {
+     "zrodlo": 31,
+     "cytat": "(streszczenie) około 42 tys. ofiar"
+    },
+    {
+     "zrodlo": 32,
+     "cytat": "(streszczenie) około 42 tys. ofiar"
+    }
+   ]
+  },
+  {
+   "gdzie": "daty",
+   "fakt": "Warszawa.",
+   "dowody": [
+    {
+     "zrodlo": 33,
+     "cytat": "(streszczenie) rozkaz zabicia każdego mieszkańca, 38–65 tys. ofiar na Woli"
+    },
+    {
+     "zrodlo": 34,
+     "cytat": "(streszczenie) rozkaz po rozmowie z Hitlerem 1 VIII"
+    },
+    {
+     "zrodlo": 35,
+     "cytat": "(streszczenie) za opisem na mapie"
+    },
+    {
+     "zrodlo": 36,
+     "cytat": "(streszczenie) 9 X 1944 rozkaz zburzenia"
+    }
+   ]
+  },
+  {
+   "gdzie": "daty",
+   "fakt": "Dowódca frontowy i koniec.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) brak zdolności wojskowych; fałszywe nazwisko; kapsułka"
+    },
+    {
+     "zrodlo": 2,
+     "cytat": "(streszczenie) nie sprostał; uciekł przed odpowiedzialnością"
+    },
+    {
+     "zrodlo": 3,
+     "cytat": "(streszczenie) papiery na nazwisko Hitzinger; obiecywał wziąć odpowiedzialność"
+    },
+    {
+     "zrodlo": 16,
+     "cytat": "(streszczenie) zawiódł, odwołany po dwóch miesiącach"
+    },
+    {
+     "zrodlo": 23,
+     "cytat": "(streszczenie) zatrzymany 22 V, zgryzł kapsułkę 23 V"
+    },
+    {
+     "zrodlo": 37,
+     "cytat": "(streszczenie) papiery na nazwisko Hitzinger; cyjanek; zawiódł esesmanów, uchylając się od odpowiedzialności"
+    }
+   ]
+  },
+  {
+   "gdzie": "bilans",
+   "fakt": "Oceny.",
+   "dowody": [
+    {
+     "zrodlo": 2,
+     "cytat": "(streszczenie) przecenianie wpływu albo niedocenianie osoby"
+    },
+    {
+     "zrodlo": 3,
+     "cytat": "(streszczenie) najważniejszy urzędnik odpowiedzialny za obmyślenie i nadzór Zagłady"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "(streszczenie) droga do „państwa SS”"
+    },
+    {
+     "zrodlo": 6,
+     "cytat": "(streszczenie) wyraźny talent strategiczny, dobór ludzi, własna radykalna wykładnia idei Hitlera"
+    },
+    {
+     "zrodlo": 38,
+     "cytat": "(streszczenie) od 250 do 500 tys. Romów"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Kto był motorem.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "(streszczenie) inicjatywa Himmlera, zgoda Hitlera"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "(streszczenie) inicjatywa Globocnika, decyzja Hitlera"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Mit o mdłościach i mit o zabójstwie.",
+   "dowody": [
+    {
+     "zrodlo": 16,
+     "cytat": "(streszczenie) zeznanie policjanta z Mińska"
+    },
+    {
+     "zrodlo": 37,
+     "cytat": "(streszczenie) badanie wykazało cyjanek"
+    },
+    {
+     "zrodlo": 39,
+     "cytat": "(streszczenie) 29 fałszywych dokumentów w trzech książkach Allena; brak zarzutów"
+    },
+    {
+     "zrodlo": 40,
+     "cytat": "(streszczenie) 29 fałszerstw w 12 teczkach"
+    }
+   ]
+  },
+  {
+   "gdzie": "ludzie",
+   "fakt": "Współpracownicy.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) Röhm wprowadził go do NSDAP; Göring; Heydrich"
+    },
+    {
+     "zrodlo": 2,
+     "cytat": "(streszczenie) Röhm, Göring, Heydrich"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "(streszczenie) projekt Globocnika"
+    },
+    {
+     "zrodlo": 21,
+     "cytat": "(streszczenie) Bernadotte przekazał ofertę"
+    },
+    {
+     "zrodlo": 22,
+     "cytat": "(streszczenie) rozmowy Bernadotte’a"
+    },
+    {
+     "zrodlo": 30,
+     "cytat": "(streszczenie) Globocnik; śmierć Heydricha w czerwcu 1942"
+    }
+   ]
+  }
+ ],
+ "rozbieznosci": [
+  "Zatrzymanie Himmlera: USHMM podaje 20 maja 1945 i radzieckich żołnierzy, Dom Anny Frank 22 maja i Brytyjczyków, „Time” z 1945 roku brytyjski posterunek w Bremervörde. Karta podaje tylko dzień śmierci.",
+  "Wysiedlenia Zamojszczyzny: IPN podaje około 110 tys. osób, PAP ponad 100 tys.",
+  "Dzieci Zamojszczyzny: IPN podaje 30 tys. wywiezionych, w tym 4,5 tys. do germanizacji, tekst PAP mówi o 30 tys. dzieci skierowanych do germanizacji. Karta przyjmuje liczby IPN.",
+  "Ofiary rzezi Woli: IPN podaje 38–65 tys., opis na mapie 40–60 tys. Karta mówi o dziesiątkach tysięcy."
+ ]
+}

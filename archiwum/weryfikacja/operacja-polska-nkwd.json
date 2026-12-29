@@ -101,6 +101,16 @@
    "nr": 20,
    "opis": "„Operacja polska NKWD 1937–1938”, broszura IPN (PDF).",
    "link": "https://archiwum.ipn.gov.pl/download/1/83823/Operacjapolska.pdf"
+  },
+  {
+   "nr": 21,
+   "opis": "„NKVD Order No. 00485 – Kharkov copy (1)”, Wikimedia Commons, domena publiczna.",
+   "link": "https://commons.wikimedia.org/wiki/File:NKVD_Order_No._00485_-_Kharkov_copy_(1).jpg"
+  },
+  {
+   "nr": 22,
+   "opis": "N. Pietlanowa, „Tam niczego nie ostałoś”, „Nowaja Gazieta”, 2023. O pomniku w Lewaszowie.",
+   "link": "https://novayagazeta.ru/articles/2023/07/25/tam-nichego-ne-ostalos"
   }
  ],
  "fakty": [
@@ -1403,6 +1413,15 @@
     }
    ],
    "rozbieznosc": "Napis znany z podpisu zdjęcia w broszurze IPN."
+  },
+  {
+   "fakt": "Pomnik Polaków w Lewaszowie zniknął; pisała o tym „Nowaja Gazieta” w lipcu 2023 r.",
+   "dowody": [
+    {
+     "zrodlo": 22,
+     "cytat": "я от них получил фотографию пустого места вместо польского памятника"
+    }
+   ]
   }
  ]
 }

@@ -1,0 +1,979 @@
+{
+ "id": "cuszima-1905",
+ "tytul": "Cuszima 1905",
+ "podtytul": "Jak wielka flota opłynęła pół świata i zginęła w dwa dni",
+ "data": "październik 1904 – maj 1905",
+ "miejsce": "z Bałtyku do Cieśniny Koreańskiej",
+ "minuty": 53,
+ "ostrzezenie": "W rozdziale „Na pokładzie »Suworowa«” są opisy rannych i zabitych.",
+ "obraz": {
+  "plik": "oriol.jpg",
+  "alt": "Zniszczony pancernik z dwoma kominami, z podziurawioną burtą i połamanym masztem",
+  "podpis": "Pancernik „Orioł” po bitwie, w japońskim porcie Maizuru, 1905 r.{8}{47}"
+ },
+ "wstep": [
+  "Jesienią 1904 roku z Bałtyku wypłynęła rosyjska flota. Miała opłynąć pół świata, dotrzeć na Pacyfik i odwrócić losy przegrywanej wojny z Japonią.{1}{8}{35} Nie miała po drodze ani jednej własnej bazy, a wielu jej marynarzy nie umiało strzelać.{2}{8}{35}",
+  "Po siedmiu miesiącach, 27 maja 1905 roku, w cieśninie koło wysp Cuszima czekali na nią Japończycy. Do następnego wieczora przestała istnieć.{1}{8}{10}{35}",
+  "To opowieść o tej podróży, o bitwie i o ludziach, którzy od początku domyślali się, jak to się skończy. Daty podajemy według dzisiejszego kalendarza. W Rosji obowiązywał wtedy inny, spóźniony o trzynaście dni. Godziny podczas bitwy są rosyjskie. Japońskie zegary pokazywały o dwadzieścia minut więcej.{8}{35}"
+ ],
+ "rozdzialy": [
+  {
+   "id": "dlaczego",
+   "tytul": "O co poszło",
+   "tresc": [
+    "Pod koniec XIX wieku słabły Chiny, a o ich północno-wschodni skraj zaczęły się spierać dwa państwa. Rosja budowała przez Mandżurię kolej do Władywostoku i szukała portu, który nie zamarza. Japonia od niedawna miała nowoczesną armię i uważała Koreę za swoją strefę wpływów.{13}{35}",
+    "W latach 1894–1895 Japonia pobiła Chiny i dostała półwysep Liaotung z Port Arturem. Cieszyła się nim krótko. Rosja, Niemcy i Francja wspólnie zażądały, żeby go oddała.{13}{31}{32} Trzy lata później Rosja sama wydzierżawiła Port Artur od Chin i zrobiła z niego główną bazę swojej floty na Pacyfiku.{13}{17}{35} W Japonii odebrano to jak policzek.",
+    "W 1900 roku rosyjskie wojska weszły do Mandżurii, żeby tłumić powstanie bokserów, i już tam zostały.{13}{17}{35} Tokio szukało sojusznika. W styczniu 1902 roku zawarło przymierze z Wielką Brytanią.{4}{17}{35} Umowa mówiła, że jeśli jeden sojusznik walczy z jednym państwem, drugi pozostaje neutralny. Jeśli wrogów jest więcej, przychodzi z pomocą.{35} Francja, sojuszniczka Rosji, musiała się teraz liczyć z największą flotą świata.",
+    "Rozmowy o podziale wpływów w Korei i Mandżurii ciągnęły się przez cały 1903 rok i nic nie dały.{16}{17} W nocy z 8 na 9 lutego 1904 roku japońskie torpedowce zaatakowały rosyjskie okręty w Port Arturze. Wojny nikt jeszcze nie wypowiedział.{10}{14}{19}",
+    {
+     "h": "Wojna, która zależała od morza"
+    },
+    "Japońska armia walczyła na kontynencie. Każdy żołnierz, każdy nabój i każdy worek ryżu musiał przepłynąć morze. Dopóki Rosjanie mieli na Pacyfiku silną flotę, ta droga była zagrożona. Dlatego obie strony patrzyły na Port Artur.{8}{35}",
+    "W kwietniu 1904 roku na minie zginął admirał Stiepan Makarow, najbardziej doświadczony dowódca, jakiego Rosja miała na Dalekim Wschodzie.{1}{8}{10}{36} W sierpniu flota z Port Artura spróbowała się przebić do Władywostoku. Admirał Heihachirō Tōgō ją zatrzymał.{8}{10}{17} Większość okrętów wróciła do portu, który Japończycy oblegali już od strony lądu.",
+    "Rosja miała jeszcze jedną dużą flotę. Stała na Bałtyku, po drugiej stronie świata."
+   ]
+  },
+  {
+   "id": "floty",
+   "tytul": "Dwie floty",
+   "tresc": [
+    "Japonia zbudowała swoją flotę w dziesięć lat i w dużej części za chińskie pieniądze. Po wojnie z 1895 roku Chiny zapłaciły jej wielką kontrybucję. Pożyczki na jej spłatę udzieliła im między innymi Rosja.{35} Dyskant zwraca uwagę na tę ironię: Petersburg pomógł sfinansować okręty, które potem strzelały do Rosjan.",
+    "Sześć nowych pancerników i cztery krążowniki pancerne zamówiono w brytyjskich stoczniach. W 1894 roku japońska flota miała 61 tysięcy ton wyporności, w 1901 już 258 tysięcy.{35} Marynarze służyli osiem lat, więc zdążyli poznać swoje okręty. Oficerowie uczyli się w Wielkiej Brytanii i w Niemczech.{35}",
+    "Rosjanie też budowali, tylko wolniej. „Aurora” powstawała w Petersburgu sześć lat. Podobny krążownik „Bogatyr” niemiecka stocznia w Szczecinie skończyła w dwa.{35} Okręty zamawiano w różnych miejscach i według różnych planów, więc każdy był trochę inny. Aleksiej Kryłow, wybitny inżynier okrętowy, mówił o zbiorowisku oddzielnych okrętów, które nie jest flotą.{35}",
+    "Tuż przed wojną przepadła jeszcze jedna szansa. Włoska stocznia kończyła dwa krążowniki pancerne dla Argentyny i szukała na nie nowego kupca. Dyskant pisze, że najpierw zaproponowano je Rosji. Petersburg odmówił. 30 grudnia 1903 roku kupiła je Japonia.{35} Jako „Nisshin” i „Kasuga” popłynęły pod Cuszimę w głównej linii admirała Tōgō.{8}{35}",
+    {
+     "ramka": "Słowniczek okrętów",
+     "tekst": [
+      "Pancernik – największy i najmocniej opancerzony okręt tamtych czasów, z czterema bardzo ciężkimi działami. Krążownik – mniejszy i szybszy, do zwiadu i pościgów. Krążownik pancerny – coś pośrodku.",
+      "Torpedowiec – mały, szybki okręt, który podpływał blisko i odpalał torpedę. Kontrtorpedowiec – trochę większy; miał zwalczać torpedowce, a sam też nosił torpedy. Dziś powiedzielibyśmy: niszczyciel.",
+      "Węzeł – jedna mila morska na godzinę, czyli 1,85 km/h. Dziesięć węzłów to tempo spokojnej jazdy na rowerze."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eskadra",
+   "tytul": "Eskadra zbierana w pośpiechu",
+   "tresc": [
+    "30 kwietnia 1904 roku car Mikołaj II rozkazał utworzyć na Bałtyku nową flotę. Dostała nazwę II Eskadry Oceanu Spokojnego, bo pierwsza stała w Port Arturze.{35} Dowództwo objął dwa dni później kontradmirał Zinowij Rożestwienski, pięćdziesięciosześcioletni szef sztabu marynarki.{35}",
+    "Podwładni zapamiętali go jako człowieka pracowitego, twardego i wybuchowego. Krzyczał na oficerów, zdarzało mu się uderzyć marynarza. Nie lubił narad i rzadko tłumaczył swoje decyzje.{35}",
+    {
+     "h": "Narada w Peterhofie"
+    },
+    "23 sierpnia car zebrał ministrów i admirałów w Peterhofie pod Petersburgiem. Przyszły właśnie wieści o porażkach dwóch rosyjskich zespołów na Pacyfiku. Kilka osób mówiło otwarcie, że eskadra jest za słaba, że Port Artur może jej nie doczekać i że lepiej zaczekać do wiosny.{35}",
+    "Rożestwienski chciał płynąć szybko. Według Dyskanta przekonywał, że załogi wyćwiczą się po drodze, a zwlekanie rozbije umowy z dostawcami węgla.{35} Obiecywano też posiłki: sześć lub siedem krążowników, które Rosja miała kupić w Argentynie i Chile. Wyznaczono już dla nich ludzi.{35} Do zakupu nigdy nie doszło.",
+    "Brytyjska historia oficjalna ocenia tę decyzję surowo. Jej autorzy piszą, że wyprawę ze zbyt małymi siłami powierzono dowódcy, który sam w nią nie wierzył, i że „niemal musiała się nie udać”.{8} Kiedy admirał przestał wierzyć, trudno ustalić. W Peterhofie, jeśli zaufać Dyskantowi, jeszcze nalegał.",
+    {
+     "h": "Okręty prosto ze stoczni"
+    },
+    "Trzonem eskadry miały być cztery nowe pancerniki: „Kniaź Suworow”, „Imperator Aleksandr III”, „Borodino” i „Orioł”. Kończono je w biegu.{3}{8}{35} W maju „Orioł” nabrał wody i osiadł na dnie przy nabrzeżu w Kronsztadzie. Potem pracowało na nim po półtora tysiąca robotników dziennie. We wrześniu w łożyskach maszyn znaleziono stalowe opiłki, które ktoś tam wsypał.{35} Kiedy pancernik wreszcie ruszył, ugrzązł na mieliźnie i trzy pogłębiarki musiały mu przekopać drogę.{35}",
+    {
+     "obraz": {
+      "plik": "suworow.jpg",
+      "alt": "Pancernik z dwoma kominami i dwoma masztami, od masztów zwisają odświętne flagi",
+      "podpis": "Okręt flagowy „Kniaź Suworow” w Rewlu (dziś Tallinn), jesień 1904 r. Niecałe osiem miesięcy później leżał na dnie.{48}"
+     }
+    },
+    "Nowe pancerniki były cięższe, niż zaplanowano. „Orioł” z pełnym ładunkiem zanurzał się prawie o metr za głęboko. Gruby pas pancerza, który miał chronić burtę na linii wody, znikał pod powierzchnią.{35} W ten sposób okręt tracił najlepszą osłonę dokładnie tam, gdzie była najbardziej potrzebna. Marynarze mówili o takich okrętach „samotopy”.{7}{35}",
+    {
+     "h": "Ludzie"
+    },
+    "Trzecia część załóg przyszła z poboru albo z rezerwy.{35} O jednych mówiono, że niczego jeszcze nie umieją, o drugich, że wszystko już zapomnieli.{35} Dyskant podaje, że co szósty lub siódmy marynarz był wcześniej karany sądownie, bo inne jednostki chętnie pozbywały się kłopotliwych ludzi.{35} Rosja wrzała, a do floty trafiało wielu robotników z wielkich miast, którzy wojny nie chcieli.",
+    "9 października car obejrzał flotę w Rewlu. Życzył oficerom „zwycięskiego pochodu i szczęśliwego powrotu do Ojczyzny”.{35} Niemiecki attaché, który zwiedzał okręt flagowy, przeraził się drewnianych ścianek, mebli, dywanów i zasłon. Powiedział kapitanowi, że w jego marynarce poszedłby za to pod sąd: w bitwie wszystko to będzie płonąć.{35}",
+    "Nikołaj Buchwostow, kapitan „Aleksandra III”, miał na pożegnalnym bankiecie powiedzieć głośno to, o czym inni szeptali.",
+    {
+     "cytat": "Życzycie nam zwycięstwa. Nie ma co mówić, jak my go pragniemy sami. Lecz zwycięstwa nie będzie! (…) Za jedno jednak mogę zaręczyć – wszyscy umrzemy, ale się nie poddamy.",
+     "kto": "Nikołaj Buchwostow, według powieści Nowikowa-Priboja; cytuje ją Dyskant{35}"
+    },
+    "15 października 1904 roku eskadra wyszła z Lipawy, dziś portu na Łotwie.{6}{8}{35} Miała do przepłynięcia około 18 tysięcy mil morskich, czyli 33 tysiące kilometrów. To więcej niż trzy czwarte równika.{8}{35} Po drodze nie czekał na nią ani jeden rosyjski port.{2}{8}{35}",
+    "Na „Suworowie” płynął trzydziestoletni inżynier Eugeniusz Politowski. Miał przez całą drogę naprawiać okręty, a wieczorami pisał do żony. „Zdaje mi się, że nie wrócę”, zwierzył się jej już we wrześniu. Jego poprzednik z tej samej kabiny postradał zmysły. „Może to przesąd, ale nieprzyjemny”, dodał.{6}"
+   ]
+  },
+  {
+   "id": "dogger",
+   "tytul": "Noc na ławicy Dogger",
+   "tresc": [
+    "Zanim jeszcze flota ruszyła, Rosjanie bali się zasadzki tuż za progiem. W Kopenhadze działał rosyjski agent Harting. Miał wypatrywać japońskich torpedowców w duńskich cieśninach i u wybrzeży Norwegii. Opłacał ponad stu ludzi i, jak sądzi Dyskant, przesadzał w meldunkach, żeby uzasadnić wydatki.{35}",
+    "Skąd miałyby się wziąć torpedowce? Z Japonii takie małe okręty nie dopłynęłyby niezauważone. Podejrzewano, że czekają w portach państwa sprzymierzonego z Japonią, czyli w Wielkiej Brytanii.{35} Do admirała docierały kolejne plotki.{1}{6}{8} Na jego rozkaz przy naładowanych działach czuwała dzień i noc połowa obsługi.{6}",
+    {
+     "mapa": "polnocne",
+     "podpis": "Granice z końca 1905 r. Linia łączy miejsca i nie pokazuje dokładnej trasy. Położenie kutrów jest przybliżone."
+    },
+    {
+     "h": "„Goni mnie osiem torpedowców”"
+    },
+    "Wieczorem 21 października okręt warsztatowy „Kamczatka” został w tyle za resztą. Po dwudziestej pierwszej zaczął nadawać, że atakują go torpedowce.{6}{8}{9}{35} W meldunku było ich osiem. Dyskant dodaje, że „Kamczatka” ostrzelała wtedy kilka napotkanych statków.{6}{35} Żadnych torpedowców tam nie było. Ale na „Suworowie” nikt o tym nie wiedział. Jeśli „Kamczatka” mówiła prawdę, atak na pancerniki mógł nastąpić około pierwszej w nocy.{9}",
+    "Mniej więcej o tej porze pancerniki admirała weszły na ławicę Dogger, płytkie łowisko na środku Morza Północnego. Stały tam kutry z Hull, które łowiły z sieciami na dnie. Ktoś zobaczył zarys małej jednostki bez świateł, potem drugi. Zapaliły się reflektory i zagrzmiały działa.{8}{9}{35}",
+    "Strzelano około dziesięciu, dwunastu minut.{9}{35} Kuter „Crane” zatonął, pięć innych było uszkodzonych. Zginęło dwóch ludzi, sześciu zostało rannych.{8}{9}{35} W zamieszaniu pancerniki ostrzelały też własne krążowniki. „Aurora” dostała kilka pocisków, a jej kapelan zmarł z ran.{6}{8}{35}",
+    "Rano eskadra popłynęła dalej. Nikt nie zatrzymał się, żeby sprawdzić, czy ktoś potrzebuje pomocy.{8}{9}{35}",
+    {
+     "obraz": {
+      "plik": "hull.jpg",
+      "alt": "Tłum mężczyzn w czapkach na nabrzeżu ogląda kuter z dziurami po pociskach",
+      "podpis": "Ostrzelane kutry wróciły do Hull. Na pocztówce z 1904 r. zaznaczono dziury po pociskach („shot holes”).{49}"
+     }
+    },
+    {
+     "h": "O krok od drugiej wojny"
+    },
+    "Kiedy pokiereszowane kutry wróciły do portu, Wielka Brytania wybuchła gniewem. Admiralicja postawiła w gotowość swoje floty, a krążowniki poszły za Rosjanami aż na Atlantyk.{1}{6}{35} W hiszpańskim Vigo Rożestwienski czekał od 26 października do 1 listopada, aż dyplomaci dogadają się w sprawie śledztwa. Hiszpanie pozwolili mu załadować tylko 400 ton węgla na okręt. Według Dyskanta wziął dwa razy tyle.{35}",
+    "Sprawę zbadała międzynarodowa komisja w Paryżu. Zasiadło w niej pięciu admirałów. Większość uznała, że żadnych torpedowców tam nie było, że nic nie usprawiedliwiało otwarcia ognia i że strzelano dłużej, niż było trzeba. Jednogłośnie stwierdzono, że rybacy nie zrobili niczego wrogiego.{9}",
+    "Raport bronił jednak samego admirała. Komisarze byli zgodni, że osobiście robił, co mógł, żeby nie strzelano do kutrów, które rozpoznano. Większość żałowała jednak, że w Cieśninie Kaletańskiej nie zawiadomił sąsiednich państw o rybakach potrzebujących pomocy.{9} Rosja wypłaciła odszkodowanie. Dyskant podaje sumę 65 tysięcy funtów.{35}",
+    "Eskadra nie straciła tej nocy żadnego okrętu, ale pokazała, jak jest przygotowana. Nie umiała odróżnić kutra od torpedowca ani wroga od własnego krążownika.{8}{9}{35}"
+   ]
+  },
+  {
+   "id": "wegiel",
+   "tytul": "Dookoła Afryki, od węgla do węgla",
+   "tresc": [
+    "W Tangerze, na początku listopada, flota się rozdzieliła. Nowe pancerniki miały za duże zanurzenie na Kanał Sueski, więc poszły dookoła Afryki. Mniejsze i starsze okręty kontradmirała Dmitrija Felkerzama popłynęły krótszą drogą, przez Morze Śródziemne i Suez. Miały się spotkać na Madagaskarze.{2}{6}{8}{35}",
+    {
+     "mapa": "swiat",
+     "podpis": "Granice z końca 1905 r. Linie łączą miejsca i nie pokazują dokładnej trasy."
+    },
+    "Okręty parowe żyły węglem, a Rosja nie miała po drodze ani jednej bazy. Umowę na dostawy podpisano z niemiecką linią żeglugową HAPAG z Hamburga. Jej węglowce miały czekać w umówionych miejscach.{2}{8}{35} Francja była sojuszniczką Rosji, ale bała się Brytyjczyków i Japończyków. Wpuszczała eskadrę do kolonialnych zatok niechętnie i na krótko.{1}{8}{35}",
+    {
+     "h": "Dakar: węgiel na pokładach"
+    },
+    "W Dakarze czekało dziesięć niemieckich statków z trzydziestoma tysiącami ton paliwa.{35} Admirał kazał brać go dużo więcej, niż mieściły magazyny. Worki ustawiano na pokładach, w korytarzach, w łaźniach.{6}{8}{10}{35} Ładowali wszyscy, także oficerowie, w tropikalnym upale i w chmurze czarnego pyłu. Porucznik Nelidow, syn rosyjskiego ambasadora w Paryżu, zmarł od udaru.{6}",
+    "„Pył węglowy wciska się wszędzie: do kabin, do szaf i na stoły”, pisał Politowski.{6} Załogi ścigały się, kto skończy szybciej. Najlepsza dostawała premię. „Aleksandr III” wygrał raz 1200 rubli.{6}",
+    "Dlaczego admirał tak się bał, że zabraknie paliwa? Nigdy nie wiedział, czy następny port go wpuści. Skutki były jednak poważne. Przeciążony okręt siedział głębiej w wodzie, płynął wolniej i gorzej znosił fale. Ludzie nie mieli gdzie spać. Zamiast ćwiczyć strzelanie, przerzucali worki.{8}{35}",
+    {
+     "h": "Gabon, Angola, Lüderitz"
+    },
+    "Pod koniec listopada okręty stanęły u brzegów Gabonu, a na początku grudnia w portugalskiej Angoli. Tam z zatoki próbowała je wyprosić jedna mała kanonierka. Rożestwienski, jak pisze Dyskant, odpowiedział, że z ciekawością obejrzy jej atak na pancerniki.{6}{8}{35} Załadował, co miał załadować, i odpłynął.",
+    "W Lüderitz, w niemieckiej Afryce Południowo-Zachodniej, wichura rozrzucała węglowce, a nikt eskadry nie wyganiał. Tu dotarła wiadomość, że Japończycy zdobyli wzgórze nad Port Arturem, oznaczone na mapach liczbą 203. Stamtąd mogli ostrzeliwać okręty w porcie.{8}{35}",
+    "19 grudnia eskadra minęła Przylądek Dobrej Nadziei. Przez trzy następne dni szła przez sztorm. Fale miały, według Dyskanta, od dwunastu do czternastu metrów.{35} Okręty, w które mało kto wierzył, wytrzymały.",
+    {
+     "h": "Wiadomość na Boże Narodzenie"
+    },
+    "29 grudnia eskadra stanęła przy wyspie Sainte-Marie obok Madagaskaru.{35} 2 stycznia 1905 roku Port Artur skapitulował.{1}{4}{10}{35} Rosyjskie okręty w porcie były już zatopione albo zniszczone.{6}{8}{35}",
+    {
+     "cytat": "Port Artur się poddał. Cóż więcej można powiedzieć?",
+     "kto": "Eugeniusz Politowski do żony, 6 stycznia 1905 r., w wigilię prawosławnego Bożego Narodzenia; tłumaczenie z wydania angielskiego{6}"
+    },
+    "Eskadra płynęła na pomoc flocie, której już nie było. Wysłano ją, żeby połączyła się z okrętami z Port Artura i razem z nimi pobiła Tōgō. Teraz musiałaby zrobić to sama.{8}{35}"
+   ]
+  },
+  {
+   "id": "madagaskar",
+   "tytul": "Dwa miesiące na Madagaskarze",
+   "tresc": [
+    "9 stycznia obie części eskadry spotkały się w zatoce przy wyspie Nossi Bé, na północno-zachodnim brzegu Madagaskaru.{35} Rożestwienski chciał ruszać od razu, póki japońskie okręty stały w naprawie po walkach o Port Artur.{8}{35} Został ponad dwa miesiące.{1}{6}{8}{35}",
+    {
+     "h": "Spór z Petersburgiem i z dostawcą"
+    },
+    "Zatrzymały go dwie rzeczy. Pierwszą był węgiel. Niemiecka firma nie chciała ładować go na pełnym oceanie. Bała się, że Japonia uzna to za złamanie neutralności i zacznie zatrzymywać jej statki. Spór ciągnął się od połowy stycznia do początku marca, a car pisał w tej sprawie do cesarza Wilhelma II.{35} Brytyjska historia oficjalna uważa właśnie ten spór za główny powód długiego postoju.{8}",
+    "Drugą były posiłki. Oficer Nikołaj Kłado ogłosił w gazecie „Nowoje Wriemia” serię artykułów. Dowodził, że eskadra jest za słaba, i żądał, żeby posłać za nią wszystko, co pływa. Trafił za to na piętnaście dni do aresztu, ale jego pomysł przyjęto.{35} W ślad za eskadrą miały ruszyć stare pancerniki, które dotąd uważano za zbyt słabe. Rożestwienski ich nie chciał. Uważał, że tylko go spowolnią.{8}{35}",
+    "W styczniu przyszedł z Petersburga telegram: zadaniem eskadry jest odzyskanie panowania na morzu. Admirał odpisał, że z siłami, które ma, nie ma na to nadziei, a stare okręty będą mu tylko ciężarem. Widział jedno wyjście: przedrzeć się do Władywostoku i stamtąd nękać japońskie transporty.{8}{35} Prosił też, żeby go zastąpiono. Dymisji nie dostał.{35}",
+    {
+     "h": "Życie w zatoce"
+    },
+    "Tymczasem kilkanaście tysięcy ludzi stało na kotwicy w porze deszczów. „Upał jest straszny. »Dusisz się we własnym sosie«, jak tu mówią, i pijesz bez przerwy”, pisał Politowski.{6} Na statku chłodni zepsuło się siedemset ton mięsa.{35} Szerzyły się malaria, czerwonka i tyfus.{6}{35} Politowski opisał kondukt pogrzebowy, w którym orkiestra spłoszyła woły ciągnące wóz.{6}",
+    "Buty rozpadły się od węgla. W kotłowniach jedna para przechodziła z wachty na wachtę, a marynarze pletli łapcie z lin. Władze w Petersburgu odpowiedziały, że nowe mundury już wysłano. Koleją, do Władywostoku.{35}",
+    "W miasteczku Hellville szybko wyrosły szynki i jaskinie gry.{6}{35} Marynarze przywozili na okręty małpy, papugi, kameleony, psy. „Mamy skądś małego krokodyla. »Suworow« stanowczo zamienia się w pływającą menażerię”, donosił Politowski na początku marca.{6} Najgorzej mieszkało się na kontrtorpedowcach: „ciasno, brudno, gorąco i wiecznie kołysze”.{6}",
+    {
+     "h": "Wieści z kraju"
+    },
+    "22 stycznia w Petersburgu wojsko strzelało do robotników, którzy szli z petycją do cara. Ten dzień przeszedł do historii jako krwawa niedziela.{4}{13}{35} Na Madagaskarze potwierdziły ją załogi okrętów, które dołączyły w połowie lutego.{35} Według powieści Nowikowa-Priboja, podoficera z „Orła”, część marynarzy zaczęła wtedy potajemnie mówić o powstaniu.{35}",
+    "Na krążowniku „Admirał Nachimow” załoga, karmiona od miesięcy stęchłymi sucharami, zażądała świeżego chleba. Dowódcy udało się ludzi uspokoić, ale czterech z nich sąd eskadry skazał na ciężkie roboty.{35} Transportowiec „Małaja” zamieniono na więzienie i odesłano do Rosji z aresztantami i chorymi.{35}",
+    {
+     "h": "Czterysta pocisków"
+    },
+    "Pod koniec stycznia okręty wyszły wreszcie na ćwiczenia. Dziesięć z nich strzelało do pływających tarcz z odległości od jednego do pięciu i pół kilometra. Dyskant podaje, że wystrzeliły około czterystu pocisków i nie trafiły ani razu.{35} W innym ćwiczeniu „Suworow” trafił za to krążownik „Dmitrij Donskoj”, na szczęście pociskiem ćwiczebnym i bez ofiar.{35}",
+    "Z czasem szło trochę lepiej, ale pociski ćwiczebne się skończyły. Nowe miał przywieźć transportowiec „Irtysz”. Przybył 11 marca z węglem. Pociski ministerstwo też wysłało koleją do Władywostoku.{35} Próbowano jeszcze nocnej obrony przed torpedowcami. Kutry, które udawały napastników, wykrywano często dopiero ze stu metrów albo wcale.{35}",
+    "Dwa dni po „Irtyszu” gazety przyniosły wiadomość o klęsce armii rosyjskiej pod Mukdenem, największej bitwie lądowej tej wojny.{13}{16}{17}{35} Eskadra była teraz ostatnim atutem cara. 16 marca wyszła w morze, choć posiłki wciąż płynęły przez Morze Śródziemne.{8}{35}"
+   ]
+  },
+  {
+   "id": "ocean",
+   "tytul": "Znikają na oceanie",
+   "tresc": [
+    "Rożestwienski nie powiedział nikomu, dokąd płynie. Nie zawiadomił nawet ministerstwa w Petersburgu.{11}{35} Świat zgadywał. Czterdzieści pięć okrętów i statków przepadło gdzieś na Oceanie Indyjskim.{35}",
+    "Mniejsze kontrtorpedowce ciągnięto na linach za transportowcami, żeby oszczędzać ich maszyny. Liny pękały, stery się psuły, silniki stawały. Dyskant liczy, że cała eskadra zatrzymywała się z tego powodu 120 razy.{35} Kiedy nurkowie naprawiali stery, z pokładu odganiano rekiny strzałami z karabinów.{6}{35}",
+    "Pięć razy ładowano węgiel na pełnym morzu, w workach przewożonych łodziami.{35} Tego nikt wcześniej na taką skalę nie robił. Autorzy brytyjskiej historii oficjalnej, na ogół oszczędni w pochwałach, nazywają tę podróż niezwykłą.{8} „Nawarin” poprosił o zwolnienie z kolejnego ładowania, bo bał się, że się wywróci. Usłyszał, że lepiej wywrócić się z węglem niż bez węgla.{35}",
+    "8 kwietnia mieszkańcy Singapuru zobaczyli z brzegu długą kolumnę czarnych okrętów z żółtymi kominami. Rosyjski konsul wypłynął na spotkanie i przekazał, że Tōgō był tu niedawno z dwudziestoma dwoma okrętami. Pomylił się. Trzy tygodnie wcześniej zaglądał tam mały zespół zwiadowczy admirała Dewy.{8}{35}",
+    {
+     "h": "Niechciani goście"
+    },
+    "14 kwietnia, po czterech tygodniach bez postoju w porcie, eskadra weszła do zatoki Cam Ranh w dzisiejszym Wietnamie, wówczas kolonii francuskiej.{6}{8}{35} „Wszystko ma swoje granice”, pisał Politowski o zajeżdżonych kotłach.{6} Japonia natychmiast zaprotestowała w Paryżu. Francuski admirał de Jonquières, osobiście życzliwy Rosjanom, przywiózł rozkaz: mają odejść w ciągu doby.{8}{35}",
+    "Rosjanie wyszli, pokrążyli po morzu i po kilku dniach stanęli w sąsiedniej zatoce Van Fong. Potem powtórzyli to jeszcze raz.{8}{35} Tak minął prawie miesiąc. Czekali na okręty, których admirał nie chciał, bo Petersburg kazał mu czekać.{35}",
+    "Nerwy puszczały. W prawosławną Wielkanoc na „Orle” wybuchł bunt, kiedy na obiad chciano podać mięso padłej krowy. Admirał przyjechał, nakrzyczał na ludzi i uderzył jednego z marynarzy.{6}{35} W kwietniu znów poprosił Petersburg o następcę. Odpowiedziano, że zastąpi go admirał Birilow, ale dopiero we Władywostoku.{35} Politowski pisał już bez złudzeń.",
+    {
+     "cytat": "Nie, nasza walka nie ma sensu. Sprawy zaszły tak daleko, że mogę tylko załamywać ręce i mieć pewność, że nikt nie ucieknie przed swoim losem.",
+     "kto": "Eugeniusz Politowski do żony, kwiecień 1905 r.; tłumaczenie z wydania angielskiego{6}"
+    },
+    {
+     "h": "Niebogatow"
+    },
+    "Kontradmirał Nikołaj Niebogatow wyszedł z Lipawy 15 lutego. Miał jeden stary pancernik, trzy małe pancerniki przeznaczone do obrony wybrzeży i stary krążownik.{11}{35} Przeszedł przez Suez, po drodze ćwiczył strzelanie i pływanie nocą bez świateł.{11}{35} Nikt nie potrafił mu powiedzieć, gdzie jest Rożestwienski.{11}{35}",
+    {
+     "obraz": {
+      "plik": "port-said.jpg",
+      "alt": "Trzy niewielkie pancerniki stoją jeden za drugim na kotwicy, na brzegu widać budynek z kopułami",
+      "podpis": "Okręty Niebogatowa w drodze do Rożestwienskiego. Port Said, marzec 1905 r.{50}"
+     }
+    },
+    "Odnalazł go 9 maja, po osiemdziesięciu trzech dniach drogi i bez poważnej awarii.{3}{7}{8}{10}{35} Na okrętach krzyczano „hura”. Rożestwienski przyjął Niebogatowa uprzejmie, porozmawiali krótko i więcej się już nie zobaczyli. O planie bitwy nie wspomniał.{8}{11}{26}{35}",
+    "Tego samego dnia wydał rozkaz do całej eskadry. Ostrzegał przed torpedami i minami, prosił o spokojne strzelanie. Kończył tak:",
+    {
+     "cytat": "Oddanie Japończyków tronowi i ojczyźnie jest bezgraniczne. Nie znoszą hańby i umierają jak bohaterowie. Ale i my złożyliśmy przysięgę (…). Bóg wzmocni naszą prawicę (…), abyśmy spełnili wolę naszego Władcy i własną krwią zmyli gorzką hańbę naszej ojczyzny.",
+     "kto": "Rozkaz Zinowija Rożestwienskiego, 9 maja 1905 r., za brytyjską historią oficjalną{8}"
+    }
+   ]
+  },
+  {
+   "id": "japonczycy",
+   "tytul": "Tymczasem Japończycy",
+   "tresc": [
+    "Kiedy Rosjanie ładowali węgiel, japońskie okręty jeden po drugim schodziły do doków. Po upadku Port Artura Tōgō dostał czas, którego Rożestwienski tak się obawiał. Naprawiono maszyny i działa, zamontowano przyrządy do wspólnego kierowania ogniem, oczyszczono dna.{8}{35} Czyste dno to dodatkowe węzły prędkości. Kadłuby Rosjan po miesiącach w ciepłych morzach porosły wodorostami i muszlami.{8}{10}{35}",
+    "Od lutego flota ćwiczyła w pobliżu zatoki Chinkai na południu Korei. Ćwiczono głównie strzelanie na dużą odległość i pływanie zespołami.{8}{10}{35} Większość załóg miała za sobą rok wojny i jedną dużą bitwę. Tōgō wiedział już, co zawiodło 10 sierpnia, kiedy rosyjska flota z Port Artura o mało mu się nie wymknęła.{8}",
+    "Czego nie wiedział, to którędy Rosjanie popłyną na północ. Pod Władywostokiem postawiono 715 min.{8} W cieśninie między Koreą a Japonią ustawiono dwie linie okrętów patrolowych, a morze podzielono na ponumerowane kwadraty. Wystarczyło podać przez radio numer.{8}{35}",
+    "Potem przyszło najgorsze: czekanie. 19 maja rosyjskie krążowniki zatrzymały statek handlowy, a po nim wszelki ślad po eskadrze zaginął. Mijały dni. W sztabie Tōgō zaczęto się zastanawiać, czy Rosjanie nie opływają Japonii od wschodu i czy nie trzeba przenieść floty na północ. Brytyjscy autorzy piszą, że był o krok od tej decyzji.{8}",
+    "26 maja nadeszła wiadomość z Szanghaju. Do portu weszło sześć rosyjskich transportowców. Skoro Rożestwienski odesłał węglowce, nie zamierzał płynąć daleko.{1}{8}{35} Tōgō został na miejscu."
+   ]
+  },
+  {
+   "id": "droga",
+   "tytul": "Którędy do Władywostoku",
+   "tresc": [
+    "14 maja pięćdziesiąt okrętów i statków opuściło wybrzeże Indochin i skręciło na północ.{35} Do Władywostoku prowadziły trzy drogi. Dwie wiodły dookoła Japonii, przez wąskie cieśniny Tsugaru i La Pérouse’a. Trzecia, najkrótsza, przez Cieśninę Koreańską, obok wysp Cuszima.{8}{35}",
+    {
+     "mapa": "ciesnina",
+     "podpis": "Granice z końca 1905 r. Trasy i miejsca na morzu są przybliżone."
+    },
+    "Najkrótsza była też najniebezpieczniejsza, bo leżała tuż obok głównych baz Tōgō. Rożestwienski mimo to ją wybrał. Drogi północne miały własne wady: są tam gęste mgły, silne prądy i ciasne przejścia, a po drodze trzeba by jeszcze raz ładować węgiel na otwartym oceanie. Władimir Siemionow, oficer sztabu, uważał, że paliwa po prostu by nie starczyło.{2}{3}{7}{8}",
+    "Cieśnina Koreańska dawała jedną nadzieję: mgłę. W maju często zalega tam na wiele godzin.{35} Przy odrobinie szczęścia można było się przemknąć.",
+    {
+     "h": "Czego nie zrobiono"
+    },
+    "Dyskant długo wylicza, co admirał mógł zrobić inaczej: podzielić flotę na szybką i wolną, odesłać najwolniejsze okręty okrężną drogą, zawczasu niepokoić japońskie porty.{35} Wysłał tylko cztery krążowniki pomocnicze, czyli uzbrojone statki pasażerskie. Miały odciągnąć uwagę Tōgō. Zatopiły cztery statki handlowe i nikogo nie zmyliły.{8}{35}",
+    "Za to do Szanghaju popłynęło 25 maja sześć pustych transportowców. Weszły do pełnego obserwatorów portu i, jak już wiemy, zdradziły Japończykom, że eskadra nie wybiera się daleko.{1}{8}{35}",
+    "Cztery wolne statki admirał zatrzymał przy sobie. Dlatego cała flota szła dziewięć węzłów, choć jej najlepsze pancerniki mogły płynąć znacznie szybciej.{8}{35}",
+    {
+     "h": "Trumna na „Oslabii”"
+    },
+    "23 maja na pancerniku „Oslabia” zmarł po długiej chorobie kontradmirał Felkerzam, zastępca dowódcy.{8}{11}{35} Rożestwienski zakazał o tym mówić. Zalutowaną trumnę ustawiono w okrętowej kaplicy, a na maszcie dalej powiewała flaga zmarłego.{35} Nie dowiedział się nawet Niebogatow, choć to on był teraz pierwszy w kolejce do dowodzenia.{8}{11}{26}{35}",
+    "26 maja, dzień drogi od cieśniny, eskadra ćwiczyła wspólne zwroty. Szło źle. Potem sprawdzono dalmierze. Ten sam krążownik jedne okręty widziały w odległości o kilka kilometrów innej niż drugie.{35} Bez dobrego pomiaru nie da się trafić, a Rosjanie zobaczyli to dzień przed bitwą.",
+    "Ćwiczenia opóźniły marsz o dobę. Marynarze domyślali się przyczyny. Według rosyjskiego kalendarza był piątek, trzynastego. Następny dzień wydawał się lepszy: rocznica koronacji cara.{35}"
+   ]
+  },
+  {
+   "id": "poranek",
+   "tytul": "Noc i poranek 27 maja",
+   "tresc": [
+    "W nocy z 26 na 27 maja wiało, a widoczność spadła do kilku kilometrów. Eskadra szła w trzech kolumnach z przygaszonymi światłami. Załogi spały przy działach, w ubraniach.{7}{35} Radiostacje odbierały obce, zaszyfrowane znaki. Japończycy byli blisko i rozmawiali ze sobą.{7}{35}",
+    "Siemionow chodził po pokładzie „Suworowa”. Admirał spał na mostku, w fotelu. Kapitan Wasilij Ignacjus był w dobrym humorze. Mówił, że w taką pogodę szansa na przypadkowe spotkanie to jeden do dwustu tysięcy. Martwił go tylko wiatr, który mógł rozwiać mgłę.{7}",
+    {
+     "cytat": "Jeśli jutro będzie tak samo, wymkniemy się im!",
+     "kto": "Kapitan Wasilij Ignacjus w nocy przed bitwą; zapamiętał Władimir Siemionow, tłumaczenie z wydania angielskiego{7}"
+    },
+    {
+     "h": "Światła statku szpitalnego"
+    },
+    "Kilka kilometrów za flotą płynęły dwa statki szpitalne. Miały zapalone wszystkie światła, bo tak nakazywała konwencja: chroniło je to przed ostrzałem.{35} Około wpół do trzeciej zauważył je „Shinano Maru”, dawny statek pasażerski w służbie patrolowej.{2}{7}{8}{35}",
+    "Jego dowódca Narukawa okrążył nieznajomego i podszedł bliżej. Dopiero o świcie zorientował się, gdzie jest. Z mgły, półtora kilometra dalej, wyłaniały się kolejne ciemne sylwetki. Płynął w środku rosyjskiej floty.{8}{35} Zawrócił i nadał przez radio wiadomość z numerem kwadratu: 203. Tak samo nazywało się wzgórze, które przesądziło o losie Port Artura. Japończycy uznali to za dobry znak.{35}",
+    "Tōgō dostał meldunek przed piątą rano. Po szóstej jego flota wychodziła z zatoki.{8}{35} Rosjanie dopiero zrywali się na pobudkę, a przeciwnik znał już ich miejsce, kurs i prędkość.{35}",
+    {
+     "h": "„Nie przeszkadzać Japończykom”"
+    },
+    "Rankiem Rosjanie zobaczyli obok siebie krążownik „Izumi”. Przez kilka godzin płynął równolegle i meldował Tōgō, ile okrętów widzi, jak są ustawione i dokąd zmierzają.{8}{35} Kapitan krążownika „Urał”, który miał najsilniejszą radiostację w eskadrze, poprosił o zgodę na zagłuszanie. Usłyszał, że ma „nie przeszkadzać telegrafować Japończykom”.{35} Do odpędzenia „Izumi” też nikogo nie wysłano.{8}{35}",
+    "Po jedenastej z mgły wyszły kolejne japońskie krążowniki. Komuś na „Orle” puściły nerwy i padł przypadkowy strzał. Inni wzięli go za rozkaz i strzelali przez kilka minut. „Nie marnować amunicji”, zasygnalizował admirał, po czym kazał podać obiad.{7}{8}{35}",
+    "W mesie „Suworowa” oficerowie wypili na stojąco szampana za zdrowie cara i cesarzowej. Była rocznica koronacji. „Niech Bóg pomoże nam z honorem służyć ukochanej ojczyźnie”, powiedział najstarszy z nich. Zanim umilkło „hura”, na pokładzie ogłoszono alarm.{7}",
+    {
+     "h": "Dwie kolumny zamiast jednej"
+    },
+    "Około południa Rożestwienski zaczął przestawiać okręty. Chciał ustawić pancerniki w szereg, jeden obok drugiego. W połowie manewru z mgły wyjrzały znów japońskie krążowniki. Admirał przerwał, żeby nie zdradzić zamiarów. W rezultacie cztery najlepsze pancerniki płynęły osobno, z prawej strony, a cała reszta z lewej.{7}{8}{35} W takim nieporządku miały za chwilę spotkać Tōgō."
+   ]
+  },
+  {
+   "id": "zwrot",
+   "tytul": "Zwrot Tōgō",
+   "tresc": [
+    "Około 13.20 z mgły wyszła główna flota japońska: cztery pancerniki i osiem krążowników pancernych, wszystkie szaro-oliwkowe, ledwie widoczne na tle wody.{8}{35} Tōgō był zaskoczony. Chciał najpierw uderzyć na lewą, słabszą kolumnę, a ta okazała się dłuższa i silniejsza, niż wynikało z meldunków.{35}",
+    "Rożestwienski rzucił swoje cztery pancerniki na czoło lewej kolumny. Zrobił to za ciasno. „Suworow” zwolnił za wcześnie i dla dwóch ostatnich okrętów zabrakło miejsca. „Oslabia”, żeby nie wpaść na „Orła”, zatrzymała maszyny. Za nią zrobił się zator.{7}{8}{35} „Leżeliśmy naprzeciw nieprzyjaciela jak tłum”, zeznał później przed sądem Niebogatow. „Innego słowa na nasz szyk nie ma”.{8}",
+    "Na maszcie „Mikasy” pojawiła się czterobarwna flaga, umówiony znak: „Od tej bitwy zależy los cesarstwa. Niech każdy da z siebie wszystko”.{8}{10}{35}{39} Potem Tōgō zrobił rzecz, o której do dziś spierają się znawcy.",
+    {
+     "obraz": {
+      "plik": "mostek.jpg",
+      "alt": "Obraz: siwy admirał z lornetką stoi na mostku okrętu wśród oficerów, nad nimi powiewa czterobarwna flaga",
+      "podpis": "Tōgō na mostku „Mikasy”. Obraz powstał rok po bitwie. Flaga po lewej to ten sygnał.{51}"
+     }
+    },
+    {
+     "h": "Piętnaście minut"
+    },
+    "Obie floty płynęły w przeciwne strony. Gdyby tak zostało, minęłyby się po krótkiej wymianie strzałów i Rosjanie mieliby otwartą drogę na północ. Tōgō kazał więc zawrócić. Nie wszystkim naraz, tylko po kolei, w tym samym punkcie morza. „Mikasa” zakręcił pierwszy, za nim następne.{7}{8}{35}",
+    "To było ryzykowne. Przez kwadrans okręty po zwrocie zasłaniały te, które dopiero zawracały. Połowa floty nie mogła strzelać. A miejsce zwrotu było zawsze to samo, więc wystarczyło w nie celować.{7}{8}{35} Na mostku „Suworowa” porucznik Rejdkin nie wytrzymał.",
+    {
+     "cytat": "Co za zuchwałość! Przecież za chwilę zwiniemy im czołowe okręty!",
+     "kto": "Porucznik Rejdkin; zapamiętał Władimir Siemionow, tłumaczenie z wydania angielskiego{7}"
+    },
+    "O 13.49 „Suworow” otworzył ogień z odległości około sześciu, siedmiu kilometrów.{1}{7}{8}{35} W ciągu pierwszych minut Rosjanie wystrzelili ponad trzysta pocisków i kilka razy trafili „Mikasę”.{35} Nie wykorzystali jednak okazji. Połowa ich własnych okrętów wciąż tkwiła w zatorze i nie widziała celu.{8}{35} Dyskant uważa, że Rożestwienski powinien był ruszyć pięcioma najszybszymi pancernikami prosto na zawracającego przeciwnika.{35} Popłynął dalej prosto.",
+    {
+     "obraz": {
+      "plik": "kreska-nad-t.svg",
+      "alt": "Rysunek z lotu ptaka: japońskie okręty płyną w poprzek drogi rosyjskiej kolumny i strzelają całą burtą do jej pierwszego okrętu",
+      "podpis": "Rysunek pokazuje zasadę manewru, nie dokładne położenie okrętów."
+     }
+    },
+    {
+     "h": "Kreska nad T"
+    },
+    "Po zwrocie obie floty płynęły w tę samą stronę, a japońska była szybsza o pięć do siedmiu węzłów.{8}{35} Wysuwała się do przodu i zakręcała przed dziobem Rosjan. Marynarze nazywali to „kreską nad T”: jedna flota jest pionową nóżką litery, druga poziomą kreską. Okręty z kreski strzelają całą burtą. Z nóżki może odpowiedzieć właściwie tylko pierwszy okręt, i to przednimi działami.{2}{8}{10}{35}",
+    "W książkach wygląda to jak jeden elegancki ruch. W rzeczywistości Rosjanie za każdym razem uchylali się w prawo, a Tōgō i dowódca krążowników pancernych, wiceadmirał Hikonojo Kamimura, próbowali od nowa.{35} Ich przewaga prędkości wystarczała, żeby próbować do skutku. Cztery pancerniki strzelały do „Suworowa”, a sześć krążowników pancernych do „Oslabii”, bo na obu powiewały flagi admirałów.{35} Na jednym z nich admirał od czterech dni nie żył."
+   ]
+  },
+  {
+   "id": "suworow",
+   "tytul": "Na pokładzie „Suworowa”",
+   "tresc": [
+    {
+     "ramka": "Uwaga",
+     "tekst": [
+      "Ten rozdział opisuje rannych i zabitych tak, jak zapamiętał ich świadek."
+     ]
+    },
+    "Władimir Siemionow przeżył już jedną wielką bitwę, 10 sierpnia, na okręcie z Port Artura. W eskadrze Rożestwienskiego był oficerem sztabu i, jak pisze Dyskant, kimś w rodzaju nadwornego kronikarza.{7}{35} Pod Cuszimą wziął notes i zegarek i postanowił zapisywać, gdzie i kiedy trafiają pociski.",
+    {
+     "cytat": "Jak miałem robić dokładne notatki, skoro nie dawało się nawet policzyć trafień? Nigdy takiego ognia nie widziałem, nawet go sobie nie wyobrażałem. Pociski sypały się bez przerwy, jeden za drugim.",
+     "kto": "Władimir Siemionow; tłumaczenie z wydania angielskiego{7}"
+    },
+    "Japońskie pociski nie przebijały pancerza. Wybuchały, gdy tylko dotknęły czegokolwiek, choćby liny albo poręczy. Długie, ciężkie i powolne, koziołkowały w powietrzu tak, że było je widać. Marynarze przezwali je „walizkami”.{7} Wypełniał je materiał wybuchowy zwany shimose, silniejszy i gorętszy od rosyjskiego.{7}{10}{33}{35}",
+    "Stalowe drabinki zwijały się w pierścienie. Na blachach płonęła farba. Mokre hamaki, które miały chronić przed odłamkami, zapalały się od razu. Rozgrzane powietrze drżało tak, że przez lornetkę nie dało się nic zobaczyć.{7} Wszystko, przed czym ostrzegał w październiku niemiecki attaché, teraz się paliło.",
+    {
+     "h": "W wieży dowodzenia"
+    },
+    "Siemionow wyjął zegarek, żeby zapisać godzinę pierwszego pożaru, i wybuch rzucił nim o pokład. Zegarek chodził dalej, tylko szkiełko znikło.{7} Poszedł na mostek. Poślizgnął się na krwi. W pancernej wieży dowodzenia admirał i kapitan patrzyli na bitwę przez szczelinę, pochyleni. Przy sterze leżało dwóch zabitych oficerów.{7}",
+    "Kapitan Ignacjus nalegał, żeby zmniejszyć odległość. Japończycy też giną, mówił, też się palą. „Niech pan poczeka”, odparł Rożestwienski. „A nas nie zabijają?”.{7}",
+    "Niedługo potem, około wpół do trzeciej, odłamki wpadły przez szczelinę do środka. Zabiły kilku ludzi, admirała raniły w głowę i zablokowały ster.{7}{8}{35} „Suworow” skręcił w prawo i zatoczył koło. Stracił komin i maszt, spłonęła skrzynia z flagami i nie dało się już nadawać sygnałów. Bitwa trwała od czterdziestu minut, a rosyjska flota właściwie nie miała już dowódcy.{1}{8}{10}{35}",
+    {
+     "h": "Świece"
+    },
+    "Pod pokładem, przy okrętowych ikonach, urządzono punkt opatrunkowy. Miejsce uważano za bezpieczne. Kiedy Siemionow tam zajrzał, było już po trafieniu.",
+    {
+     "cytat": "Szkło wielkiej gabloty z ikonami nawet nie pękło, a przed nią, na wiszących świecznikach, spokojnie paliły się świece. Nie było żywej duszy.",
+     "kto": "Władimir Siemionow; tłumaczenie z wydania angielskiego{7}"
+    },
+    "Dalej, między połamanymi stołami, leżeli zabici. Siemionow sam był już ranny i z trudem chodził.{7} Okręt bez steru, komina i masztu nadal płynął i strzelał. Japończycy podchodzili do niego kilka razy, wysyłali torpedowce i odchodzili, przekonani, że zaraz zatonie.{7}{8}{35}",
+    "Rożestwienski, znów trafiony, siedział na skrzyni w bocznej wieży działowej. Chwilami tracił przytomność. Czasem podnosił głowę i pytał, jak idzie bitwa.{7} O tym, jak ciężko jest ranny, nikt nie wiedział, bo pytających odpędzał."
+   ]
+  },
+  {
+   "id": "popoludnie",
+   "tytul": "Popołudnie bez dowódcy",
+   "tresc": [
+    "Pierwsza zginęła „Oslabia”. Zatrzymana w zatorze, stała nieruchomo pod ogniem sześciu krążowników. Kilka pocisków trafiło niemal w to samo miejsce na dziobie, tuż przy wodzie. Zaraz po wpół do trzeciej pancernik położył się na lewą burtę, wywrócił i zatonął.{7}{8}{10}{35} Kontrtorpedowce pod ostrzałem wyłowiły około 380 ludzi. W maszynowni nie ocalał nikt.{8}{35}",
+    {
+     "cytat": "Zwykły pech, i tyle! Trzy pociski, jeden po drugim, niemal w to samo miejsce. (…) To nie była dziura, tylko brama!",
+     "kto": "Oficer z „Oslabii”, wyłowiony z wody; zapamiętał Władimir Siemionow, tłumaczenie z wydania angielskiego{7}"
+    },
+    "Rozkaz na taki wypadek był prosty: kiedy okręt flagowy wypada z szyku, prowadzi następny. Prowadził więc „Aleksandr III” kapitana Buchwostowa, a po nim „Borodino”.{8}{35} Nikt nie wydawał poleceń całości. Obaj kapitanowie robili to, co wiedzieli na pewno: próbowali skręcić na północ, do Władywostoku. Za każdym razem Japończycy zachodzili im drogę i spychali na południe.{8}{35}",
+    {
+     "h": "Zgubieni we mgle"
+    },
+    "Dwa razy uratował ich dym. Około trzeciej i znów po czwartej obie floty straciły się z oczu.{7}{8}{35} Tōgō szukał przeciwnika po omacku, bo wszystkie lekkie krążowniki posłał na rosyjskie transportowce.{35} Tam toczyła się osobna bitwa. Zatonęły w niej krążownik pomocniczy „Urał” i holownik „Ruś”, a statki szpitalne Japończycy odprowadzili do swojego portu.{8}{35}",
+    "Mgła dawała szansę na ucieczkę, ale nie było komu z niej skorzystać. Niebogatow czekał na rozkaz. Nie wiedział, że Felkerzam nie żyje i że to on powinien teraz dowodzić.{8}{11}{26}{35}",
+    "Tymczasem na „Aurorze” lekarze robili rzecz niezwykłą. Mieli na pokładzie przenośny aparat rentgenowski i prześwietlali rannych, żeby znaleźć odłamki. Dyskant pisze, że nikt wcześniej nie zrobił tego w czasie walki.{35}",
+    {
+     "h": "Skok na „Bujnego”"
+    },
+    "O wpół do szóstej do wraku „Suworowa” podpłynął mały kontrtorpedowiec „Bujnyj”. Kapitan Nikołaj Kołomiejcow sam zauważył, że okręt flagowy potrzebuje pomocy. Fala podnosiła go i opuszczała tuż przy poszarpanej burcie, z której sterczały lufy i wygięte belki.{7}{35}",
+    "Admirał nie chciał zejść. „Nie chcę. Nie”, powtarzał. Oficerowie stali bezradnie, aż jeden z nich krzyknął, że przecież trzeba go nieść. Kiedy go podnieśli, zemdlał z bólu. Przeciągnęli go przez zablokowane drzwi, rozdzierając mundur, i w chwili gdy fala uniosła „Bujnego”, właściwie zrzucili na jego pokład.{7}",
+    "Zabrano jeszcze część sztabu. Reszta załogi została. Marynarze machali czapkami i wołali, żeby odpływać, zanim trafi pocisk.{7} Lekarz znalazł u admirała pękniętą czaszkę. O dowodzeniu nie było mowy. Na masztach podniesiono sygnał, że dowództwo przejmuje Niebogatow. Dotarł do niego dopiero wieczorem.{7}{8}{35}",
+    {
+     "h": "Zachód słońca"
+    },
+    "Około szóstej Tōgō odnalazł rosyjskie pancerniki po raz ostatni tego dnia.{8}{35} „Aleksandr III”, od kilku godzin mocno przechylony, wyszedł z szyku i przewrócił się w kilka minut. Kilkunastu ludzi wdrapało się na jego dno. Brytyjczycy piszą, że uratowano czterech, Dyskant, że nikogo.{8}{35} Z kapitanem Buchwostowem zginęło ponad ośmiuset ludzi. Tak jak zapowiedział, nie poddał się.",
+    "Po dziewiętnastej pancernik „Fuji” oddał jedną z ostatnich salw przed przerwaniem ognia. Pocisk trafił „Borodino” w pobliżu komory z amunicją. Rozległy się wybuchy, okręt przechylił się, nie przestając strzelać, i przewrócił do góry dnem. Trzy godziny później Japończycy wyłowili z wody jednego człowieka.{8}{35}",
+    "Mniej więcej w tym samym czasie torpedowce dopadły wreszcie „Suworowa”. Strzelał do nich z ostatnich małych dział, jakie mu zostały. Zatonął ze wszystkimi, którzy na nim zostali. Dyskant liczy, że zginęło 928 ludzi, a wśród nich inżynier Politowski.{6}{8}{35} Pięć dni wcześniej pisał do żony, że za tydzień cały świat będzie mówił o ich flocie.{6} Do zmroku poszły na dno trzy z czterech najnowszych rosyjskich pancerników.{5}{8}{12}{33}{35}"
+   ]
+  },
+  {
+   "id": "noc",
+   "tytul": "Noc torpedowców",
+   "tresc": [
+    "O zachodzie słońca Tōgō wycofał duże okręty i wyznaczył im spotkanie rano, dalej na północy. Morze zostawił małym. Dyskant naliczył ich 58: kontrtorpedowców i torpedowców, nadpływających z północy, wschodu i południa.{8}{10}{35}",
+    "Fala była wysoka, a okręciki tak małe, że woda przelewała się przez pokłady. Podchodziły po ciemku na kilkaset metrów, niektóre na trzysta. Zderzały się ze sobą. Trzy zatonęły. To były jedyne okręty, które Tōgō stracił w całej bitwie.{4}{8}{10}{35}",
+    {
+     "h": "Światło, które zabija"
+    },
+    "Rosjanie mieli dwie szkoły obrony. Rożestwienski na Madagaskarze uczył ich oświetlać napastnika reflektorami i strzelać. Niebogatow przez całą drogę ćwiczył pływanie w ciemności.{8}{11}{35} Tej nocy jego okręty zgasiły światła i nie trafiła ich ani jedna torpeda.{8}{35}",
+    "Okręty z tyłu świeciły, a każdy promień pokazywał Japończykom, gdzie są.{8}{10}{35} „Nawarin”, stary pancernik z działami na czarny proch, po każdym strzale znikał we własnym dymie. Około wpół do jedenastej dostał torpedę w rufę, po drugiej w nocy dwie następne. Przewrócił się na szalupy, które właśnie spuszczano. Z ponad sześciuset ludzi po kilkunastu godzinach znaleziono trzech.{8}{35}",
+    "„Sisoj Wielikij”, „Admirał Nachimow” i „Władimir Monomach” dotrwały do świtu, ale z wyrwami w kadłubie. Rano załogi same otworzyły zawory i zatopiły okręty w pobliżu wysp Cuszima.{8}{35} Na „Nachimowie” zostali tylko kapitan Rodionow i nawigator Wacław Kłoczkowski, Polak. Kiedy Japończycy podnieśli na okręcie swoją flagę i odpłynęli, obaj ją zerwali. Wieczorem wyłowili ich z morza rybacy. Kłoczkowski został później kontradmirałem polskiej Marynarki Wojennej.{35}",
+    {
+     "h": "Ci, którzy zawrócili"
+    },
+    "Kontradmirał Oskar Enkwist dowodził krążownikami. W ciemności stracił pancerniki z oczu, kilka razy próbował przebić się na północ, za każdym razem trafiał na torpedowce i w końcu popłynął na południe z „Olegiem”, „Aurorą” i „Żemczugiem”.{8}{35} 3 czerwca wszedł do Manili na Filipinach, które należały wtedy do Stanów Zjednoczonych. Okręty rozbrojono i zatrzymano do końca wojny.{1}{8}{30}{35}",
+    {
+     "obraz": {
+      "plik": "aurora.jpg",
+      "alt": "Krążownik z trzema kominami na spokojnym morzu, w burcie widać dziury po pociskach",
+      "podpis": "„Aurora” w Manili, czerwiec 1905 r. W burcie widać ślady pocisków.{52}"
+     }
+    },
+    "Czy to była ucieczka? Rosyjskie opracowanie urzędowe zarzucało mu panikę.{35} Dyskant dodaje, że sam Enkwist mocno to przeżywał i chciał po naprawie ruszyć do Władywostoku, tym razem dookoła Japonii. Rozkaz z Petersburga, żeby się rozbroić, przyszedł w przeddzień wyjścia.{35}"
+   ]
+  },
+  {
+   "id": "kapitulacja",
+   "tytul": "28 maja: cztery pancerniki",
+   "tresc": [
+    "O świcie Niebogatow miał przy sobie pięć okrętów: stary „Imperator Nikołaj I”, ciężko uszkodzonego „Orła”, małe „Sieniawin” i „Apraksin” oraz szybki krążownik „Izumrud”.{8}{35} Wiatr osłabł, mgła się rozchodziła. Na horyzoncie pokazał się dym, potem następny.",
+    "Załogom wydano wcześniejszy obiad i pochowano w morzu zabitych.{35} Po dziesiątej nie było już wątpliwości. Dookoła stało dwadzieścia sześć dużych japońskich okrętów. Rosjanie zobaczyli z bliska flotę, do której strzelali przez cały poprzedni dzień, i nie dostrzegli na niej śladów walki.{8}{35}",
+    "Japończycy trzymali się w odległości, na którą większość rosyjskich dział nie sięgała. Sami mogli strzelać bez przeszkód.{8}{11}{26}{35} Niebogatow wezwał oficerów na naradę. Zwyczaj nakazywał, żeby najpierw odezwali się najniżsi stopniem.{22}{23}{25}",
+    {
+     "h": "„Walczyć do końca”"
+    },
+    "Według jednej z relacji zaczął chorąży Chamier, prawnik powołany do floty tylko na czas wojny: jeśli nie można się bić, trzeba zatopić okręt.{25} Potem miczman, czyli najmłodszy stopniem oficer zawodowy, Polak Jerzy Wołkowicki. Powiedział, że trzeba walczyć do końca, a potem wysadzić pancernik i ratować się.{20}{22}{23}{24}{25}{35} Większość uważała jednak, że bitwa nie ma sensu.{25} Admirał wydał rozkaz poddania się.",
+    "Sygnały wywołały na okrętach zamęt. Na „Orle” zdążono już ogłosić alarm i zacząć strzelać. Japończycy albo nie zrozumieli flag, albo im nie uwierzyli, bo otworzyli ogień do „Nikołaja”. Biała flaga nie pomogła. Dopiero po kilku minutach Tōgō przerwał ostrzał. Miał go o to poprosić oficer sztabu, komandor Masayuki Akiyama.{35}",
+    "„Izumrud” podniósł już japońską banderę, gdy nagle ją zerwał i pełną parą ruszył w lukę między wrogami. Rozwinął około dwudziestu pięciu węzłów i uciekł.{8}{10}{35} Dotarł aż do rosyjskiego wybrzeża. Tam w nocy, we mgle, wszedł na skały, a kapitan, przekonany, że Japończycy są tuż za nim, wysadził okręt w powietrze. Nikt go nie ścigał.{8}{35}",
+    "Niebogatow zebrał załogę i powiedział, że bierze odpowiedzialność na siebie. Chciał ocalić młodych, którzy kiedyś przywrócą marynarce honor.{35} Na czterech okrętach było około 2300 ludzi.{35}",
+    {
+     "obraz": {
+      "plik": "oriol.jpg",
+      "alt": "Zniszczony pancernik z dwoma kominami, z podziurawioną burtą i połamanym masztem",
+      "podpis": "Pancernik „Orioł” po bitwie, w japońskim porcie Maizuru, 1905 r. Jeden z czterech, które się poddały.{8}{47}"
+     }
+    },
+    "„Orioł”, który dostał podczas bitwy ponad sto czterdzieści trafień, z trudem dowleczono do portu. Po drodze jeden z podoficerów próbował go jeszcze zatopić.{8}{35} Tōgō pozwolił oficerom zachować szable i wrócić do domu, jeśli przyrzekną, że nie będą już walczyć. Car się na to nie zgodził. Poszli do niewoli razem z marynarzami.{35}"
+   ]
+  },
+  {
+   "id": "inni",
+   "tytul": "Każdy na własną rękę",
+   "tresc": [
+    "Kiedy Niebogatow się poddawał, na Morzu Japońskim było jeszcze kilkanaście rosyjskich okrętów. Płynęły w pojedynkę albo parami i nie wiedziały, co się dzieje z resztą.{8}{35} Dalszy ciąg bitwy to właściwie zbiór osobnych historii.",
+    {
+     "h": "„Admirał Uszakow”"
+    },
+    "Mały pancernik przeznaczony do obrony wybrzeży został w nocy w tyle. Po południu dogoniły go dwa krążowniki pancerne i sygnałem zaproponowały poddanie się. Kapitan Władimir Mikłucha odczytał początek depeszy i kazał strzelać, nie czekając na resztę.{8}{35} Jego pociski nie dolatywały do celu. Po czterdziestu minutach załoga otworzyła zawory. Uratowano 339 ludzi, kapitan zginął.{8}{35}",
+    {
+     "h": "„Swietłana” i „Gromkij”"
+    },
+    "Krążownik „Swietłana” walczył, aż zabrakło amunicji, a potem strzelał ślepymi nabojami, żeby Japończycy się nie zorientowali. Kiedy tonął, krążownik „Otowa” przepłynął całą parą przez miejsce, gdzie pływali rozbitkowie. Dyskant pisze o zabitych i rannych w wodzie. Podaje też tłumaczenie obrońców japońskiego dowódcy: miał rozkaz ścigać inne okręty.{35}",
+    "Na kontrtorpedowcu „Gromkij” kapitan Gieorgij Kern kazał przybić banderę gwoździami do masztu. Marynarze nurkowali po pociski do zalanych komór. Kern zginął na mostku pod sam koniec.{35}",
+    {
+     "h": "„Dmitrij Donskoj”"
+    },
+    "Ten stary krążownik miał na pokładzie prawie dwustu ludzi wyłowionych z „Oslabii”. Wieczorem 28 maja dogoniło go sześć japońskich krążowników. Bił się do zmroku, schronił się w cieniu skalistej wyspy, a w nocy odparł torpedowce. Rankiem rozbitków wysadzono na brzeg, a okręt zatopiono na głębokiej wodzie. Kapitan Iwan Lebiediew był ciężko ranny.{8}{35}",
+    {
+     "h": "Admirał w niewoli"
+    },
+    "„Bujnyj”, który uratował Rożestwienskiego, miał uszkodzone maszyny. Rannego przeniesiono więc na sprawny „Biedowyj”. Po południu 28 maja jego i płynący obok „Groznyj” dogoniły dwa japońskie kontrtorpedowce.{8}{35}{37}",
+    "Komandor Konstanty Andrzejewski, dowódca „Groznego”, zapytał o rozkazy, bo widział, że sąsiad nie szykuje się do walki. Kazano mu płynąć do Władywostoku. „Biedowyj” wywiesił tymczasem białą flagę i flagę Czerwonego Krzyża. Sztab postanowił o tym już wcześniej, żeby ratować życie admirała.{8}{35}{37}",
+    "Andrzejewski rozpędził okręt, stoczył z pościgiem pojedynek i go odparł. Został ranny w ręce, nogi i głowę. Kiedy skończył się węgiel, palono wszystkim, co dało się spalić. 30 maja „Groznyj” był we Władywostoku.{8}{35}{37}",
+    {
+     "h": "Trzy okręty u celu"
+    },
+    "Pierwszy dopłynął lekki krążownik „Ałmaz”, rankiem 29 maja. Potem „Groznyj”, a wieczorem 30 maja „Brawyj”, z ponad 170 rozbitkami z „Oslabii” na pokładzie. Jego dowódca przemalował kominy, żeby z daleka wyglądać na Japończyka.{8}{35} We Władywostoku czekano na całą flotę. Więcej okrętów nie przypłynęło.{1}{4}{8}{35}",
+    "Najdziwniejszą drogę miał „Bodryj”. Szukał schronienia w Szanghaju, spalił cały węgiel i drewno, a potem załoga uszyła żagle z hamaków i płócien. Płynął kilka mil dziennie. Brakowało wody, ranni umierali. Po kilku dniach znalazł go i odholował brytyjski parowiec.{8}{35}"
+   ]
+  },
+  {
+   "id": "bilans",
+   "tytul": "Dlaczego skończyło się tak źle",
+   "tresc": [
+    "„Rzadko bitwa morska była tak całkowicie jednostronna”, piszą autorzy brytyjskiej historii oficjalnej.{8} Z trzydziestu ośmiu rosyjskich okrętów i statków zatonęło dwadzieścia jeden, pięć się poddało, jeden statek szpitalny Japończycy zatrzymali. Sześć rozbrojono w neutralnych portach, dwa wróciły na Bałtyk, trzy dotarły do celu.{35}",
+    {
+     "tabela": {
+      "tytul": "Straty w ludziach według różnych źródeł",
+      "naglowki": [
+       "Źródło",
+       "Zabici Rosjanie",
+       "Rosjanie w niewoli",
+       "Zabici Japończycy"
+      ],
+      "wiersze": [
+       [
+        "Brytyjska historia oficjalna, 1920{8}",
+        "4830",
+        "5917",
+        "110"
+       ],
+       [
+        "Józef Dyskant, 1989{35}",
+        "5045",
+        "5982",
+        "116"
+       ],
+       [
+        "Graham Scarbro, 2022{2}",
+        "5045",
+        "–",
+        "117"
+       ]
+      ],
+      "uwaga": "Dyskant zaznacza, że oficjalne dane japońskie różnią się między sobą i są raczej zaniżone.{35}"
+     }
+    },
+    {
+     "h": "Prędkość"
+    },
+    "Najlepsze rosyjskie pancerniki mogły na papierze płynąć osiemnaście węzłów. Płynęły dziewięć, bo admirał nie chciał zostawić transportowców i starych okrętów.{8}{35} Japończycy mieli piętnaście. To oni decydowali, z jakiej odległości się walczy i kto do kogo może strzelać.{2}{8}{10}{35}",
+    {
+     "h": "Ogień"
+    },
+    "Według obliczeń Dyskanta japońska flota mogła wystrzelić w ciągu minuty 360 pocisków, rosyjska 139. W japońskich było piętnaście razy więcej materiału wybuchowego.{35} Różniły się też pomysłem. Rosyjski pocisk miał przebić pancerz i wybuchnąć w środku. Japoński wybuchał od razu i niszczył wszystko, czego pancerz nie osłaniał: kominy, maszty, mostki, przewody, ludzi.{7}{35}",
+    "Sam pocisk jednak nie wystarczy, trzeba trafić. Brytyjscy autorzy uważają, że to celność i tempo ognia dały Japończykom zwycięstwo: rosyjscy artylerzyści, zasypywani trafieniami, nie mieli jak celować ani gasić pożarów.{8} Większość Japończyków miała za sobą rok wojny. Większość Rosjan strzelała na ostro kilka razy w życiu.{8}{10}{35}",
+    {
+     "h": "Budowa okrętów"
+    },
+    "Cztery z rosyjskich pancerników nie tyle zatonęły, ile się wywróciły. Woda wlewała się przez wyrwy tuż nad pancerzem, okręt się przechylał i nagle przewracał, zamykając załogę w środku. Dlatego ocalało tak niewielu.{8}{35} Dyskant wini przeładowanie.{35} Brytyjczycy sprawdzili, że rano w dniu bitwy zapas węgla nie był już większy niż zwykle, i szukają przyczyny w samych projektach.{8}",
+    {
+     "h": "Dowodzenie"
+    },
+    "Rożestwienski nie wysłał zwiadu, nie zagłuszał japońskich radiostacji, zaczął bitwę w połowie manewru i nikomu nie przekazał planu. Śmierć zastępcy zataił. Kiedy został ranny, flota przez kilka godzin szła za pierwszym okrętem w szeregu, ktokolwiek akurat na nim dowodził.{8}{26}{35}",
+    "Tōgō też się mylił. Zwrot pod ogniem był hazardem, a dwa razy zgubił przeciwnika. Miał jednak obok siebie Kamimurę, któremu ufał i zostawiał wolną rękę. Kamimura sam poprawiał błędy dowódcy.{7}{8}{35}",
+    {
+     "ramka": "Czy inny admirał by wygrał?",
+     "tekst": [
+      "Brytyjscy autorzy w to wątpią. Piszą, że nawet geniusz na czele takiej floty mógłby przegrać z przeciwnikiem wyszkolonym w najlepszej ze szkół, czyli na wojnie. Prawdziwej przyczyny szukają w Rosji: w zaniedbaniach z czasu pokoju i w chwiejnych decyzjach.{8}",
+      "Dyskant jest dla admirała surowszy. Uważa, że Rożestwienski sam wszedł w pułapkę: obiecał carowi za dużo i nie umiał się wycofać.{35}"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pokoj",
+   "tytul": "Pokój, który nikogo nie ucieszył",
+   "tresc": [
+    "Wiadomość dotarła do Rosji w ostatnich dniach maja. Cenzura nie zdołała jej ukryć. „Ukoronowanie katastrof”, napisano kilka lat później w „Cambridge Modern History”. Słowo „biurokrata” stało się wyzwiskiem, a liberałowie zebrali się w Moskwie i zwrócili wprost do cara.{13} Brytyjczycy notują przygnębienie, jakiego nie wywołały wcześniejsze klęski na lądzie. I drobiazg: rosyjskie obligacje podrożały. Giełda uznała, że teraz musi być pokój.{8}",
+    "Pod koniec czerwca zbuntowała się załoga pancernika „Potiomkin” na Morzu Czarnym.{13}{35} Rewolucja, która zaczęła się w styczniu, ogarniała kraj.",
+    {
+     "h": "Portsmouth"
+    },
+    "Japonia wygrywała, ale była u kresu sił. Brakowało jej pieniędzy i żołnierzy, podczas gdy Rosja wciąż ściągała na wschód nowe pułki.{16}{17}{35} Obie strony przyjęły pośrednictwo prezydenta Stanów Zjednoczonych Theodore’a Roosevelta.{14}{16}{17}{35} Żeby mieć w ręku lepsze karty, Japończycy w lipcu zajęli jeszcze Sachalin.{8}{35}",
+    {
+     "mapa": "sachalin",
+     "podpis": "Sachalin i okolice. Traktat z Portsmouth podzielił wyspę: południe dostała Japonia, północ została przy Rosji.{15}{16}{35}"
+    },
+    "Rozmowy zaczęły się 9 sierpnia w Portsmouth w stanie New Hampshire. Rosję reprezentował Siergiej Witte, Japonię minister Jutarō Komura.{16}{35} Utknęły na dwóch sprawach: Sachalinie i pieniądzach. Witte oświadczył, że Rosja nie zapłaci ani rubla odszkodowania.{16}{17}",
+    "Traktat podpisano 5 września 1905 roku. Rosja uznała przewagę Japonii w Korei, oddała jej dzierżawę Port Artura, południową odnogę kolei w Mandżurii i południową połowę Sachalinu. Wojska obu stron miały opuścić Mandżurię.{14}{15}{16}{17}{18}{35} Kontrybucji nie było. Roosevelt dostał za mediację Pokojową Nagrodę Nobla.{16}{17}",
+    "W Tokio ludzie, którym gazety od roku opowiadały o samych zwycięstwach, poczuli się oszukani. Wybuchły zamieszki, wprowadzono stan wojenny.{16}{17}{35} Koreańczyków nikt o zdanie nie pytał. Ich kraj stał się japońskim protektoratem, a w 1910 roku Japonia po prostu go przyłączyła.{17}",
+    {
+     "h": "Co widział świat"
+    },
+    "Rosyjska flota spadła z trzeciego miejsca na świecie na szóste. Japonia wcieliła do swojej kilkanaście zdobycznych okrętów.{35} W Azji i w koloniach zapamiętano co innego: że państwo azjatyckie pobiło europejskie mocarstwo. Dla ruchów narodowych był to znak, że to możliwe.{17}",
+    "W Rosji strajk generalny zmusił cara do ustępstw. 30 października 1905 roku (17 października według kalendarza rosyjskiego) Mikołaj II ogłosił manifest, w którym obiecał swobody obywatelskie i parlament, Dumę.{13}{35}"
+   ]
+  },
+  {
+   "id": "sad",
+   "tytul": "Przed sądem",
+   "tresc": [
+    "Jeńcy wrócili do Rosji i musieli się tłumaczyć. W 1906 roku odbyły się w Kronsztadzie dwa procesy. Nie sądzono klęski, tylko poddanie okrętów.{11}{26}{27}{28}{35}",
+    {
+     "h": "Rożestwienski"
+    },
+    "W pierwszym chodziło o „Biedowego”. Admirał stawił się w cywilnym ubraniu. „Po prostu nie byliśmy dość silni, a Bóg nie dał nam szczęścia”, powiedział. Upierał się, że to on zdecydował o kapitulacji i że tylko on powinien odpowiadać. Sąd mu nie uwierzył. Uznał, że z taką raną nie mógł świadomie podejmować decyzji, i go uniewinnił.{26}{27}{28}{35}",
+    "Na śmierć skazano dowódcę „Biedowego”, Nikołaja Baranowa, i trzech oficerów sztabu. Car złagodził wyroki.{26}{35}",
+    {
+     "h": "Niebogatow"
+    },
+    "W grudniu stanął przed sądem Niebogatow, a z nim kilkudziesięciu oficerów.{11} Admirał nie przepraszał. Mówił o starych okrętach, złych pociskach i załogach, których nikt nie wyszkolił. Prokurator odpowiadał, że sądzi się jego decyzję, a nie stan floty, i sąd przyznał mu rację.{11}",
+    {
+     "cytat": "Nie zawahałbym się poświęcić pięćdziesięciu tysięcy ludzi, gdyby miało to jakiś cel. (…) Ale jakie miałem prawo poświęcać ich na próżno?",
+     "kto": "Nikołaj Niebogatow przed sądem w Kronsztadzie, 1906 r.; tłumaczenie z angielskiego{11}"
+    },
+    "Zapadły cztery wyroki śmierci: na admirała i trzech kapitanów. Car zamienił je na dziesięć lat twierdzy.{11}{26}{29}{35} Dowódcę „Orła” uniewinniono, bo jego okręt naprawdę nie mógł już walczyć.{35} Niebogatow wyszedł na wolność w 1909 roku. Przed więzieniem wsiadł do tramwaju i odjechał.{11}{35}",
+    {
+     "h": "Ci, których nie sądzono"
+    },
+    "Osobna komisja badała przyczyny klęski i obciążyła Rożestwienskiego.{35} O tych, którzy go wysłali, milczała. Zauważają to autorzy tak różni, jak polski historyk wojskowy Dyskant i Brytyjczyk Richard Connaughton: nikt z ministerstwa ani z dworu nie odpowiedział za nic.{26}{35}",
+    "Rożestwienski odszedł ze służby i zmarł kilka lat później.{35}"
+   ]
+  },
+  {
+   "id": "polacy",
+   "tytul": "Polacy pod Cuszimą",
+   "tresc": [
+    "Polska była pod zaborami, więc młodych ludzi z Warszawy, Łodzi czy Wilna wcielano do rosyjskiego wojska. Ilu z nich trafiło do eskadry, dokładnie nie wiadomo, bo dokumenty nie podają narodowości. Dyskant szacuje ostrożnie, że około 350 na ponad szesnaście tysięcy. Rozpoznaje ich po imionach i nazwiskach, więc zastrzega, że część mogła być tylko polskiego pochodzenia.{35}",
+    "Oficerów kierowano chętnie do maszynowni i do służby lekarskiej, marynarze byli często palaczami i mechanikami.{35} Kilku Polaków dowodziło jednak okrętami. Paweł Lewicki na „Żemczugu” wyszedł z bitwy razem z Enkwistem. Józef Matusewicz zginął na „Biezupriocznym”, kontrtorpedowcu, z którego nie ocalał nikt.{8}{35} Andrzejewski doprowadził „Groznego” do Władywostoku.{35}{37}",
+    {
+     "h": "Jeden sprzeciw i jego skutki"
+    },
+    "Najsłynniejszy jest dziś Jerzy Wołkowicki, ten, który na „Nikołaju” chciał walczyć. Po latach został generałem Wojska Polskiego. We wrześniu 1939 roku dostał się do sowieckiej niewoli i trafił do obozu w Kozielsku.{20}{21}{22} Prawie wszystkich tamtejszych oficerów Sowieci zamordowali wiosną 1940 roku w Katyniu.{21}{23}",
+    "Wołkowicki przeżył. W ZSRR znano jego nazwisko z popularnej powieści „Cuszima”. Jej autor, Aleksiej Nowikow-Priboj, służył na „Orle” i opisał naradę u Niebogatowa.{20}{21}{22}{23} Biografowie generała uważają, że uratowała go ta książka. Dokumentu, który by to potwierdzał, nie przytaczają, więc trzeba to traktować jako bardzo prawdopodobne przypuszczenie.{20}{21}{23} Wołkowicki zmarł w 1983 roku, w wieku stu lat.{21}"
+   ]
+  },
+  {
+   "id": "slady",
+   "tytul": "Co zostało po Cuszimie",
+   "tresc": [
+    {
+     "h": "Nowe okręty"
+    },
+    "Admiralicje całego świata czytały raporty z bitwy. Wniosek wydawał się oczywisty: decydują największe działa i prędkość. Pięć miesięcy później w Portsmouth w Anglii zaczęto budować „Dreadnought”, pancernik z dziesięcioma ciężkimi działami i nowym napędem.{33}{35} Zwolennicy takich okrętów powoływali się na Cuszimę w sporach z przeciwnikami.{33} Wielkie mocarstwa zaczęły budować własne „drednoty”.{35}",
+    "Druga nauka okazała się gorsza. Marynarze uwierzyli, że wojnę na morzu rozstrzyga jedna wielka bitwa. Dyskant uważa, że ta wiara na lata zahamowała myślenie o okrętach podwodnych i lotnictwie.{35} W Japonii trzymano się jej do drugiej wojny światowej.{33}",
+    {
+     "h": "Ta sama flaga"
+    },
+    "Na japońskim krążowniku „Nisshin” wybuch oderwał dwa palce młodemu oficerowi. Nazywał się Isoroku Yamamoto. Trzydzieści sześć lat później zaplanował atak na Pearl Harbor.{35}{38}{39} Zanim samoloty wystartowały z lotniskowca „Akagi”, na jego maszcie podniesiono tę samą flagę sygnałową, którą Tōgō wywiesił pod Cuszimą.{35} Yamamoto powtórzył w rozkazie i jej słowa: od tej bitwy zależy los cesarstwa.{39}",
+    {
+     "h": "„Mikasa” i „Aurora”"
+    },
+    "Okręt Tōgō zatonął we własnym porcie. 11 września 1905 roku, sześć dni po podpisaniu pokoju, wybuchła na nim amunicja. Zabitych i rannych było, jak podaje Dyskant, więcej niż w bitwie.{35}{43}{44} Podniesiono go z dna i dziś stoi jako pomnik w Yokosuce.{34}{35}{44}",
+    {
+     "obraz": {
+      "plik": "mikasa-dzis.jpg",
+      "alt": "Pomnik admirała na cokole, za nim szary okręt z dwoma kominami i dwoma masztami",
+      "podpis": "Pomnik Tōgō przed okrętem „Mikasa” w Yokosuce, 2025 r.{53}"
+     }
+    },
+    "„Aurora”, którą ostrzelali swoi na Morzu Północnym, a Japończycy pod Cuszimą, wróciła na Bałtyk. W 1917 roku jej ślepy strzał miał być znakiem do szturmu na Pałac Zimowy. Jest muzeum w Petersburgu.{40}{41}{42}",
+    {
+     "h": "Trzy nazwy"
+    },
+    "W Japonii ta bitwa nazywa się Bitwą na Morzu Japońskim. Do 1945 roku jej rocznica, 27 maja, była świętem marynarki.{35} W Rosji słowo „Cuszima” zaczęło oznaczać całkowitą klęskę. Ministerstwo marynarki przezywano „urzędem cuszimskim”.{35}",
+    "A listy Politowskiego? Ostatnie zabrał transportowiec, który 25 maja odpłynął do Szanghaju. Wdowa pisze, że dostała je już po bitwie.{6} Rok później ukazały się w książce. Dzięki nim wiemy, jak żyło się na „Suworowie” i że główny inżynier eskadry od początku nie wierzył w jej sukces.{6}"
+   ]
+  }
+ ],
+ "ludzie": {
+  "tytul": "Najważniejsi ludzie",
+  "osoby": [
+   {
+    "imie": "Zinowij Rożestwienski",
+    "kto": "dowódca eskadry, wiceadmirał",
+    "tekst": "Przeprowadził flotę przez pół świata bez straty okrętu i przegrał bitwę w pół godziny. Ciężko ranny, trafił do niewoli. Sąd go uniewinnił.{26}{27}{28}{35}"
+   },
+   {
+    "imie": "Heihachirō Tōgō",
+    "kto": "dowódca floty japońskiej, admirał",
+    "tekst": "Uczył się marynarki w Wielkiej Brytanii.{35} Po bitwie odwiedził rannego Rożestwienskiego w szpitalu.{45}{46} Został hrabią i wychowawcą przyszłego cesarza Hirohito.{35}"
+   },
+   {
+    "imie": "Nikołaj Niebogatow",
+    "kto": "dowódca ostatnich posiłków, kontradmirał",
+    "tekst": "Dogonił eskadrę przez Suez bez poważnej awarii. Poddał cztery pancerniki, żeby ocalić ludzi. Wyrok śmierci zamieniono mu na twierdzę.{11}{26}{35}"
+   },
+   {
+    "imie": "Hikonojo Kamimura",
+    "kto": "dowódca krążowników pancernych, wiceadmirał",
+    "tekst": "Działał samodzielnie i według Dyskanta naprawiał błędy Tōgō. Jego okręty zatopiły „Oslabię”.{8}{35}"
+   },
+   {
+    "imie": "Władimir Siemionow",
+    "kto": "oficer sztabu, kronikarz bitwy",
+    "tekst": "Z notesem w ręku przeżył kilka godzin na płonącym „Suworowie”. Jego relacja to jedno z najcenniejszych źródeł, choć Siemionow służył w sztabie admirała i patrzy na niego przychylnie.{7}"
+   },
+   {
+    "imie": "Eugeniusz Politowski",
+    "kto": "główny inżynier eskadry",
+    "tekst": "Polak z pochodzenia, jak pisze Dyskant.{35} Listy do żony wydano po jego śmierci. Zginął na „Suworowie”, miał trzydzieści lat.{6}"
+   },
+   {
+    "imie": "Jerzy Wołkowicki",
+    "kto": "miczman na „Nikołaju I”, później polski generał",
+    "tekst": "Sprzeciwił się kapitulacji. Jako jeden z nielicznych jeńców Kozielska uniknął śmierci w Katyniu.{20}{21}{23}"
+   },
+   {
+    "imie": "Konstanty Andrzejewski",
+    "kto": "dowódca kontrtorpedowca „Groznyj”",
+    "tekst": "Polak. Ranny, odparł pościg i dopłynął do Władywostoku.{35}{37}"
+   }
+  ]
+ },
+ "ocena": {
+  "tytul": "Co wiemy na pewno, a co jest sporne",
+  "pewne": [
+   "Na ławicy Dogger Rosjanie strzelali do rybaków, a nie do Japończyków.{1}{2}{3}{9}",
+   "Rosyjska flota została rozbita, a Japończycy stracili tylko trzy torpedowce.{4}{8}{10}{35}",
+   "Rożestwienski zataił śmierć Felkerzama także przed Niebogatowem.{8}{11}{26}{35}",
+   "Do Władywostoku dotarły trzy okręty.{1}{4}{8}{35}"
+  ],
+  "sporne": [
+   {
+    "pytanie": "Czy admirał miał plan bitwy?",
+    "odpowiedz": "Siemionow twierdził, że znał go każdy oficer.{7} Niebogatow zeznał, że nikt mu nic nie powiedział.{8} Dyskant cytuje zeznanie Rożestwienskiego: takiego planu nie było.{35}"
+   },
+   {
+    "pytanie": "Czy Tōgō naprawdę „postawił kreskę nad T”?",
+    "odpowiedz": "Tak opisuje to większość autorów.{2}{8}{10} Dyskant śledzi ruchy obu flot minuta po minucie i pokazuje, że udawało się to tylko na krótko, bo Rosjanie uchylali się w bok.{35}"
+   },
+   {
+    "pytanie": "Czy okręty zatonęły od nadmiaru węgla?",
+    "odpowiedz": "Dyskant uważa przeładowanie za jedną z głównych przyczyn.{35} Brytyjska historia oficjalna odpowiada, że w dniu bitwy węgla było już tyle co zwykle.{8}"
+   },
+   {
+    "pytanie": "Czy na „Nachimowie” zatonęło złoto?",
+    "odpowiedz": "W 1980 roku japoński przedsiębiorca ogłosił, że szuka skarbu, i pokazał sztaby metalu. Dyskant opisuje tę historię, ale zaznacza, że oficjalne dokumenty o żadnym skarbie nie wspominają.{35}"
+   },
+   {
+    "pytanie": "Czy kapitulacja Niebogatowa była hańbą?",
+    "odpowiedz": "Sąd uznał, że tak.{11}{26}{35} Connaughton pisze, że admirała należało uniewinnić.{26} Brytyjscy autorzy proszą o wyrozumiałość: miał za sobą dobę walki, a przed sobą sytuację bez wyjścia.{8}"
+   }
+  ]
+ },
+ "zrodla": {
+  "wstep": "Najwięcej szczegółów pochodzi z dwóch dużych opracowań: brytyjskiej historii oficjalnej (8) i książki Józefa Dyskanta (35), oraz z relacji uczestników: Politowskiego (6) i Siemionowa (7). Cytaty z książek angielskich przetłumaczono na potrzeby opracowania. Najważniejsze daty, liczby i sprawy sporne sprawdzono w co najmniej trzech źródłach albo podano, kto tak twierdzi. Szczegóły tła mają często jeden przypis. Książka Dyskanta wyszła w 1989 roku w wydawnictwie wojskowym. Korzystamy z jego ustaleń, a ocen politycznych z tamtej epoki nie powtarzamy.",
+  "lista": [
+   {
+    "opis": "S. R. Butler, „Voyage to Tsushima”, „Naval History”, U.S. Naval Institute, 2012.",
+    "link": "https://www.usni.org/magazines/naval-history/2012/may/voyage-tsushima",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "G. Scarbro, „Drifting Toward Tsushima”, „Naval History”, U.S. Naval Institute, 2022.",
+    "link": "https://www.usni.org/magazines/naval-history-magazine/2022/february/drifting-toward-tsushima",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "S. Wills, „Learning from the ‘Voyage of the Damned’”, War on the Rocks, 2026.",
+    "link": "https://warontherocks.com/learning-from-the-voyage-of-the-damned-the-making-of-a-russian-naval-disaster/",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "M. Wegner, „Działania wojenne oraz reakcje mocarstw na bitwę pod Cuszimą”, „Studia z Dziejów Rosji i Europy Środkowo-Wschodniej”, 2023.",
+    "link": "https://www.sdr-ihpan.edu.pl/images/2023-tom-58-1/03_Wegner.pdf",
+    "jezyk": "pol."
+   },
+   {
+    "opis": "M. Janczurewicz, „Straty po bitwie pod Cuszimą na łamach »Kuriera Warszawskiego«”, „Rocznik Historii Prasy Polskiej”, 2022.",
+    "link": "https://journals.pan.pl//Content/122936/PDF/2022-01-RHPP-05-Janczurewicz.pdf",
+    "jezyk": "pol."
+   },
+   {
+    "opis": "E. S. Politovsky, „From Libau to Tsushima”, Londyn 1906. Listy głównego inżyniera eskadry do żony.",
+    "link": "https://www.gutenberg.org/ebooks/49735",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "V. Semenoff, „The Battle of Tsu-shima”, Londyn 1906. Relacja oficera ze sztabu, z pokładu „Suworowa”.",
+    "link": "https://www.gutenberg.org/ebooks/57324",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "„Official History (Naval and Military) of the Russo-Japanese War”, t. 3, Londyn 1920.",
+    "link": "https://archive.org/details/officialhistoryn03grea",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "Raport międzynarodowej komisji śledczej w sprawie wypadku na Morzu Północnym, 1905, w zbiorach Departamentu Stanu USA.",
+    "link": "https://history.state.gov/historicaldocuments/frus1905/d400",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "„The Battle of Tsushima, 1905”, Naval Historical Society of Australia.",
+    "link": "https://navyhistory.au/the-battle-of-tsushima-1905/",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "„Rear Admiral Nikolai Ivanovich Nebogatov”, Russo-Japanese War Research Society.",
+    "link": "https://losthistory.net/russojapanesewar/nebo.html",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "„Battle of Tsushima: When Japan and Russia’s Most Fearsome Battleships Squared Off”, „The National Interest”.",
+    "link": "https://nationalinterest.org/blog/buzz/battle-tsushima-when-japan-russias-most-fearsome-battleships-20896",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "„The Cambridge Modern History”, t. 12, „The Latest Age”, Cambridge 1910.",
+    "link": "https://archive.org/details/in.gov.ignca.34692",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "„Russo-Japanese War”, 1914-1918-online. International Encyclopedia of the First World War.",
+    "link": "https://encyclopedia.1914-1918-online.net/pdf/1914-1918-Online-russo-japanese_war-2021-01-07-V2.0.pdf",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "Tekst traktatu pokojowego z Portsmouth, 5 września 1905, Brigham Young University.",
+    "link": "https://net.lib.byu.edu/~rdh7/wwi/1914m/portsmouth.html",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "„The Treaty of Portsmouth and the Russo-Japanese War”, Office of the Historian, Departament Stanu USA.",
+    "link": "https://history.state.gov/milestones/1899-1913/portsmouth-treaty",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "„Russo-Japanese War”, Encyclopedia of Russian History, za Encyclopedia.com.",
+    "link": "https://www.encyclopedia.com/history/modern-europe/russian-soviet-and-cis-history/russo-japanese-war",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "„Portsmouth peace treaty with Japan signed”, Biblioteka Prezydencka w Petersburgu.",
+    "link": "https://prlib.ru/en/node/619512",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "„A Fleeting Moment: An Imperial Visit to a Doomed Ship”, New York Public Library, 2011.",
+    "link": "https://live-legacy-admin.nypl.org/blog/2011/09/29/fleeting-moment-imperial-visit-doomed-ship",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "M. Herma, „Na odsiecz Serbii. Nieznany epizod z kariery wojskowej gen. Jerzego Wołkowickiego”, „Studia z Dziejów Rosji i Europy Środkowo-Wschodniej”, 2023.",
+    "link": "https://cejsh.icm.edu.pl/cejsh/element/bwmeta1.element.ojs-doi-10_12775_SDR_2023_1_04/c/articles-29520865.pdf.pdf",
+    "jezyk": "pol."
+   },
+   {
+    "opis": "B. Janczak, „Generał bryg. Jerzy Wołkowicki (1883–1983) – jenieckie losy bohatera bitwy pod Cuszimą”, „Łambinowicki Rocznik Muzealny”, t. 41.",
+    "link": "https://www.cmjw.pl/gfx/cmjw/userfiles/_public/pobieranie/rocznik/lambinowicki_rocznik_muzealny_t.41.pdf",
+    "jezyk": "pol."
+   },
+   {
+    "opis": "„Bohater rosyjskiej historii”, „Polska Zbrojna”.",
+    "link": "https://polska-zbrojna.pl/home/articleinmagazineshow/7067?t=BOHATER-ROSYJSKIEJ-HISTORII",
+    "jezyk": "pol."
+   },
+   {
+    "opis": "R. Jurszo, „Generał Jerzy Wołkowicki – ocalony z Katynia”, WP Wiadomości.",
+    "link": "https://wiadomosci.wp.pl/general-jerzy-wolkowicki-ocalony-z-katynia-6126037788924033a",
+    "jezyk": "pol."
+   },
+   {
+    "opis": "„Kilka słów wypowiedzianych 35 lat wcześniej… uratowało go przed śmiercią w Katyniu!”, CiekawostkiHistoryczne.pl, 2011.",
+    "link": "https://ciekawostkihistoryczne.pl/2011/11/22/kilka-slow-wypowiedzianych-35-lat-wczesniej-uratowalo-go-przed-smiercia-w-katyniu/",
+    "jezyk": "pol."
+   },
+   {
+    "opis": "„Cuszima. Największa klęska rosyjskiej floty”, Onet Wiadomości.",
+    "link": "https://wiadomosci.onet.pl/tylko-w-onecie/cuszima-najwieksza-kleska-rosyjskiej-floty/71vv5dw",
+    "jezyk": "pol."
+   },
+   {
+    "opis": "R. M. Connaughton, „Rising Sun and Tumbling Bear”, wyd. 2020. Fragment o procesach, za blogiem Far Outliers.",
+    "link": "https://faroutliers.com/2021/02/24",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "„The Court-Martial on Admiral Rozhdestvensky”, „The Times”, 19 października 1906.",
+    "link": "https://www.russianbattleships.com/home/newsclips-1/newspaper-clips-190/1906-10-19-the-court-martial-on-admiral-rozhdestvensky",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "„Trial of Naval Officers”, „Wairarapa Age”, 12 lipca 1906, Biblioteka Narodowa Nowej Zelandii.",
+    "link": "https://dynamic-rsnz.natlib.govt.nz/newspapers/WAG19060712.2.18.1",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "Depesza o wyroku na Niebogatowa, „Taranaki Herald”, 27 grudnia 1906, Biblioteka Narodowa Nowej Zelandii.",
+    "link": "https://paperspast.natlib.govt.nz/newspapers/TH19061227.2.41",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "Depesza o okrętach Enkwista w Manili, „Gisborne Times”, 5 czerwca 1905, Biblioteka Narodowa Nowej Zelandii.",
+    "link": "https://dynamic-rsnz.natlib.govt.nz/newspapers/GIST19050605.2.18.6",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "„Treaty of Shimonoseki and Triple Intervention”, dokumenty japońskich archiwów państwowych (JACAR).",
+    "link": "https://www.jacar.go.jp/english/exhibition/jacarbl-fsjwar-e/about/p004.html",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "„Russo-Japanese War”, GlobalSecurity.org.",
+    "link": "https://www.globalsecurity.org/military/world/war/russo-japanese-war.htm",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "„Battle of Tsushima, 1905: Togo destroys a fleet”, Echoes of Battle. Opracowanie na podstawie brytyjskiej historii oficjalnej i relacji z epoki.",
+    "link": "https://echoesofbattle.com/blog/battle-of-tsushima",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "„Mikasa, Historic Memorial Warship”, strona stowarzyszenia opiekującego się okrętem.",
+    "link": "https://www.kinenkan-mikasa.or.jp/en/",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "J. W. Dyskant, „Cuszima 1905”, seria „Historyczne Bitwy”, Wydawnictwo MON, Warszawa 1989. Książka drukowana, bez wersji w sieci.",
+    "link": "",
+    "jezyk": "pol."
+   },
+   {
+    "opis": "J. W. Dyskant, „Port Artur 1904”, seria „Historyczne Bitwy”, Bellona, Warszawa 1996. Książka drukowana; link prowadzi do opisu w katalogu Biblioteki Kórnickiej PAN.",
+    "link": "https://platforma.bk.pan.pl/en/search_results/914722",
+    "jezyk": "pol."
+   },
+   {
+    "opis": "„Сказ о «Грозном»: как опаленный Цусимой русский миноносец во Владивосток прорвался”, „Вокруг света”.",
+    "link": "https://www.vokrugsveta.ru/history/skaz-o-groznom-kak-opalennyi-cusimoi-russkii-minonosec-vo-vladivostok-prorvalsya-id6350693/",
+    "jezyk": "ros."
+   },
+   {
+    "opis": "„Isoroku Yamamoto”, Encyclopedia.com.",
+    "link": "https://www.encyclopedia.com/people/history/japanese-history-biographies/isoroku-yamamoto",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "M. D. Hull, „Admiral Isoroku Yamamoto: Japan’s Naval War Leader”, Warfare History Network.",
+    "link": "https://warfarehistorynetwork.com/article/admiral-isoroku-yamamoto-japans-naval-war-leader/",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "„Aurora – The Ship That Started a Revolution”, Naval Historical Society of Australia.",
+    "link": "https://navyhistory.au/aurora-the-ship-that-started-a-revolution/",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "„Russia’s Unsinkable Ship Fired the Shots That Started the Revolution”, „The National Interest”, 2021.",
+    "link": "https://nationalinterest.org/node/190907",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "„End of the line for Aurora”, openDemocracy.",
+    "link": "https://www.opendemocracy.net/en/odr/end-of-line-for-aurora/",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "Depesza o pożarze „Mikasy”, „Wanganui Chronicle”, 14 września 1905, Biblioteka Narodowa Nowej Zelandii.",
+    "link": "https://paperspast.natlib.govt.nz/newspapers/WC19050914.2.20",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "A. Dean, artykuł o okręcie „Mikasa”, „Tokyo Weekender”.",
+    "link": "https://www.tokyoweekender.com/?p=57291",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "„Victor and Vanquished”, depesza z Londynu, „Evening Star”, 6 czerwca 1905, Biblioteka Narodowa Nowej Zelandii.",
+    "link": "https://paperspast.natlib.govt.nz/newspapers/ESD19050606.2.55",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "Japoński zeszyt ilustrowany o wojnie z 1905 r., spis rycin, Jagiellońska Biblioteka Cyfrowa.",
+    "link": "https://jbc.bj.uj.edu.pl/Content/945977",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "Zdjęcie pancernika „Orioł” w Maizuru, 1905 r. Wikimedia Commons, domena publiczna.",
+    "link": "https://commons.wikimedia.org/wiki/File:Orel1905Maizuru.jpg",
+    "jezyk": ""
+   },
+   {
+    "opis": "Zdjęcie pancernika „Kniaź Suworow” w Rewlu, 1904 r. Wikimedia Commons, domena publiczna.",
+    "link": "https://commons.wikimedia.org/wiki/File:Knyaz%27Suvorov1904Reval.jpg",
+    "jezyk": ""
+   },
+   {
+    "opis": "Pocztówka z portu w Hull, 1904 r. Wikimedia Commons, domena publiczna.",
+    "link": "https://commons.wikimedia.org/wiki/File:Dogger_Bank_Russian_Outrage_incident_1904_St_Andrews_Dock,_Hull_postcard.jpg",
+    "jezyk": ""
+   },
+   {
+    "opis": "Zdjęcie okrętów Niebogatowa w Port Saidzie, 1905 r. Wikimedia Commons, domena publiczna.",
+    "link": "https://commons.wikimedia.org/wiki/File:AdmiralUshakov%26AdmiralSenyavin%26General-AdmiralApraksin1905PortSaid.jpg",
+    "jezyk": ""
+   },
+   {
+    "opis": "Tōjō Shōtarō, admirał Tōgō na mostku „Mikasy”, obraz z 1906 r. Wikimedia Commons, domena publiczna.",
+    "link": "https://commons.wikimedia.org/wiki/File:Mikasa-Bridge-Painting-by-Tojo-Shotaro.png",
+    "jezyk": ""
+   },
+   {
+    "opis": "Zdjęcie krążownika „Aurora” w Manili, 1905 r. Wikimedia Commons, domena publiczna.",
+    "link": "https://commons.wikimedia.org/wiki/File:Avrora1905Manila.jpg",
+    "jezyk": ""
+   },
+   {
+    "opis": "Bellona74, okręt pomnik „Mikasa”, 2025 r. Wikimedia Commons, licencja CC BY 4.0, zdjęcie zmniejszone.",
+    "link": "https://commons.wikimedia.org/wiki/File:Memorial_Ship_Mikasa,_August_2025.jpg",
+    "jezyk": ""
+   }
+  ]
+ }
+}

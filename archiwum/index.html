@@ -8,24 +8,18 @@
   <link rel="icon" type="image/png" href="../wspolne/ikona.png">
   <link rel="stylesheet" href="archiwum.css">
   <link rel="stylesheet" href="teczka.css">
+  <link rel="stylesheet" href="postac.css">
+  <script src="../minigry/siedem-pieczeci/trop.js"></script><!-- pasek z zagadką z gry „Siedem pieczęci”; bez gry nic nie robi -->
   <script src="../wspolne/symbole.js" defer></script>
   <script type="module" src="js/strona.js"></script>
 </head>
 <body>
   <svg class="schowek" aria-hidden="true">
-    <symbol id="monogram" viewBox="-24 -24 48 48">
-      <g fill="none" stroke="#e0b874" stroke-width="1.5"><circle r="16.2"/><path d="M0-22.5v8.5M0 14v8.5M-22.5 0h8.5M14 0h8.5"/></g>
-      <g fill="#ecc88f">
-        <path d="M-10.6-10.8h21.2v2.5h-21.2zM-10.6-10.8h1.5v4h-1.5zM9.1-10.8h1.5v4h-1.5z"/>
-        <path d="M-1.35-8.4h2.7v17.6h-2.7zM-2.7 9h5.4L0 13.4z"/>
-        <path d="M-9.4-6h2.3v13h-2.3zM7.1-6h2.3v13h-2.3zM-10.8-6.4h5.1v1.2h-5.1zM5.7-6.4h5.1v1.2h-5.1zM-10.8 6.2h5.1v1.2h-5.1zM5.7 6.2h5.1v1.2h-5.1zM-7.2-.8h14.3v1.8h-14.3z"/>
-      </g>
-    </symbol>
   </svg>
-  <svg class="schowek" id="symbole" aria-hidden="true"></svg>   <!-- rysunki symboli wstawia js/strona.js -->
+  <svg class="schowek" id="symbole" aria-hidden="true"></svg>   <!-- rysunki symboli wstawia js/dane.js -->
 
   <header class="pasek">
-    <a class="marka" href="../index.html" aria-label="Terra Historica – strona główna"><svg aria-hidden="true"><use href="#monogram"/></svg>Terra Historica</a>
+    <a class="marka" href="../index.html" aria-label="Terra Historica – strona główna"><img src="../wspolne/logo.svg" width="1780" height="320" alt=""></a>
     <nav aria-label="Menu"><a href="../index.html">Strona główna</a></nav>
   </header>
 
@@ -34,12 +28,15 @@
       <h1>Archiwum</h1>
       <div class="zakladki" role="tablist" aria-label="Części archiwum">
         <button type="button" role="tab" id="z-teczki" data-zakladka="teczki" aria-controls="p-teczki" aria-selected="false" tabindex="-1">Teczki</button>
-        <button type="button" role="tab" id="z-wydarzenia" data-zakladka="wydarzenia" aria-controls="p-wydarzenia" aria-selected="true">Wszystkie wydarzenia</button>
+        <button type="button" role="tab" id="z-wydarzenia" data-zakladka="wydarzenia" aria-controls="p-wydarzenia" aria-selected="true">Wydarzenia</button>
+        <button type="button" role="tab" id="z-os" data-zakladka="os" aria-controls="p-os" aria-selected="false" tabindex="-1">Oś czasu</button>
+        <button type="button" role="tab" id="z-osoby" data-zakladka="osoby" aria-controls="p-osoby" aria-selected="false" tabindex="-1">Osoby</button>
+        <button type="button" role="tab" id="z-polka" data-zakladka="polka" aria-controls="p-polka" aria-selected="false" tabindex="-1">Moja półka</button>
       </div>
     </div>
 
     <section id="p-teczki" role="tabpanel" aria-labelledby="z-teczki" hidden>
-      <p class="teczki-wstep">Historie wybranych wydarzeń, opowiedziane krok po kroku i oparte na dokumentach.</p>
+      <p class="teczki-wstep">Historie wybranych wydarzeń, oparte na dokumentach. Krótkie teczki czyta się w kilka minut, pełne opracowania opisują temat szczegółowo.</p>
       <div id="spis-teczek"></div>
     </section>
     <article id="teczka" hidden></article>
@@ -54,14 +51,31 @@
           </label>
           <label class="pole-panstwo"><span class="ukryte">Państwo</span><select id="panstwo"><option value="">Wszystkie państwa</option></select></label>
         </form>
+        <div id="opcje">
+          <label>Od <select id="rok-od" aria-label="Od roku"></select></label>
+          <label>do <select id="rok-do" aria-label="Do roku"></select></label>
+          <label>Kolejność <select id="sort"><option value="">od najstarszych</option><option value="najnowsze">od najnowszych</option><option value="wazne">od najważniejszych</option></select></label>
+          <button type="button" id="tego-dnia" aria-pressed="false">Tego dnia w historii</button>
+        </div>
+        <div id="wiersz-dnia" hidden>
+          <button type="button" data-przesun="-1" aria-label="Poprzedni dzień">‹</button>
+          <select id="dzien" aria-label="Dzień"></select><select id="miesiac" aria-label="Miesiąc"></select>
+          <button type="button" data-przesun="1" aria-label="Następny dzień">›</button>
+          <button type="button" class="tekstowy" data-dzis>Dzisiaj</button>
+        </div>
         <div id="tematy" role="group" aria-label="Tematy"></div>
-        <div class="wynik-wiersz"><p id="wynik" role="status">Wczytywanie…</p><button type="button" id="czysc" hidden>Wyczyść filtry</button></div>
+        <div class="wynik-wiersz"><p id="wynik" role="status">Wczytywanie…</p><button type="button" id="czysc" class="tekstowy" hidden>Wyczyść filtry</button>
+          <div class="wynik-narzedzia"><button type="button" id="losuj" class="tekstowy">Losowe wydarzenie</button><div id="uklad" role="group" aria-label="Widok wyników"><button type="button" data-widok="" aria-pressed="true">Lista</button><button type="button" data-widok="mapa" aria-pressed="false">Mapa</button></div></div></div>
       </div>
-      <nav id="pasek-lat" aria-label="Skok do dekady i roku"></nav>
+      <nav id="pasek-lat" aria-label="Wybór dekady i roku" hidden></nav>
       <div id="lista"></div>
+      <div id="mapa-wynikow" hidden></div>
       <div id="pusto" hidden><p>Nic nie pasuje do tych filtrów.</p><button type="button" class="przycisk przycisk--cichy">Wyczyść filtry</button></div>
-      <noscript><p>Ta strona potrzebuje włączonej obsługi JavaScript.</p></noscript>
     </section>
+    <section id="p-os" role="tabpanel" aria-labelledby="z-os" hidden><p class="tt-pusto">Wczytywanie…</p></section>
+    <section id="p-osoby" role="tabpanel" aria-labelledby="z-osoby" hidden></section>
+    <section id="p-polka" role="tabpanel" aria-labelledby="z-polka" hidden></section>
+    <noscript><p>Ta strona potrzebuje włączonej obsługi JavaScript.</p></noscript>
   </main>
 
   <dialog id="karta" aria-labelledby="karta-tytul"></dialog>

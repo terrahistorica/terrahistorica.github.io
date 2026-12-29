@@ -91,6 +91,31 @@
    "nr": 18,
    "opis": "L. Kania, „Wilno 1944”, seria „Historyczne Bitwy”, Bellona, Warszawa. Książka drukowana, bez wersji w sieci.",
    "link": ""
+  },
+  {
+   "nr": 19,
+   "opis": "Witia, „Augustów Roundup Memorial in Giby 01”, Wikimedia Commons, CC BY-SA 4.0.",
+   "link": "https://commons.wikimedia.org/wiki/File:Augustów_Roundup_Memorial_in_Giby_01.jpg"
+  },
+  {
+   "nr": 20,
+   "opis": "B. Bojaryn-Kazberuk, „»Wykonując waszą dyrektywę…«”, wydanie i omówienie radzieckiego raportu z obławy, „Przegląd Archiwalny Instytutu Pamięci Narodowej” 10, 2017.",
+   "link": "https://czasopisma.ipn.gov.pl/index.php/pa/article/download/2096/1892/2776"
+  },
+  {
+   "nr": 21,
+   "opis": "„Obława augustowska – nowe szczegóły dot. taktyki i skali operacji”, PAP, dzieje.pl, 2016.",
+   "link": "https://dzieje.pl/node/21233"
+  },
+  {
+   "nr": 22,
+   "opis": "„Oprawcy”, plansze wystawy o sprawcach i pomocnikach obławy, oprac. W. Tyszuk, IPN Białystok.",
+   "link": "https://bialystok.ipn.gov.pl/download/79/887802/Oprawcy1000x1600mini.pdf"
+  },
+  {
+   "nr": 23,
+   "opis": "„Dom Pamięci Obławy Augustowskiej”, folder na otwarcie wystawy, Instytut Pileckiego, 2025.",
+   "link": "https://instytutpileckiego.pl/public/upload/articles_files/DOM%20PAMI%C4%98CI%20OB%C5%81AWY%20AUGUSTOWSKIEJ%20-%20otwarcie%2012%20lipca%202025.pdf"
   }
  ],
  "fakty": [
@@ -560,7 +585,7 @@
   },
   {
    "gdzie": "„Zlikwidować”",
-   "fakt": "Drugi meldunek, z 24 lipca, wylicza zdobycz: 11 moździerzy, 31 karabinów maszynowych, 123 pistolety automatyczne i dwie radiostacje. Żołnierze znaleźli też 439 ziemianek, podaje IPN.",
+   "fakt": "Meldunek z 21 lipca wylicza też zdobycz: 11 moździerzy, 31 karabinów maszynowych, 123 pistolety automatyczne i dwie radiostacje. W lasach znaleziono 439 ziemianek, podaje IPN.",
    "dowody": [
     {
      "zrodlo": 17,
@@ -718,7 +743,7 @@
   },
   {
    "gdzie": "Meldunek z archiwum",
-   "fakt": "Śledztwo zaczyna w 1992 roku prokuratura w Suwałkach, a potem przejmuje je IPN.",
+   "fakt": "W 1992 roku prowadzi je prokuratura w Suwałkach, a potem przejmuje je IPN.",
    "dowody": [
     {
      "zrodlo": 14,
@@ -1207,7 +1232,7 @@
   },
   {
    "gdzie": "sporne",
-   "fakt": "Nie ma zgody. „Kuryer Polski” podaje 12 lipca, Historykon 15 lipca, a Warsaw Institute pisze o pięciu dniach walk.",
+   "fakt": "Długo nie było zgody. „Kuryer Polski” podaje 12 lipca, a Warsaw Institute pisze o pięciu dniach walk. Historykon podaje 15 lipca.",
    "dowody": [
     {
      "zrodlo": 14,
@@ -1387,6 +1412,53 @@
     }
    ],
    "rozbieznosc": "Nazwa i strona samej instytucji."
+  },
+  {
+   "fakt": "Radzieckie dokumenty: walka nad Brożanem 15 lipca trwała kilka godzin, zginęło trzech partyzantów.",
+   "dowody": [
+    {
+     "zrodlo": 20,
+     "cytat": "zabito 3 partyzantów, a do niewoli wzięto – według danych z różnych dokumentów – od 48 do 57 osób"
+    },
+    {
+     "zrodlo": 21,
+     "cytat": "bój miał miejsce 15 lipca 1945 roku (a nie 12 lipca, jak dotąd przypuszczano) i trwał kilka godzin"
+    },
+    {
+     "zrodlo": 22,
+     "cytat": "Według dokumentów sowieckich zginęło 3 partyzantów, a pojmano wówczas co najmniej 48"
+    }
+   ]
+  },
+  {
+   "fakt": "Raport dla Stalina z 23 lipca podaje nazwisko „Groma”: Stefanowski.",
+   "dowody": [
+    {
+     "zrodlo": 20,
+     "cytat": "Jednak dopiero omawiany dokument potwierdza, iż w istocie chodziło o Stefanowskiego"
+    }
+   ],
+   "uwaga": "Mniej niż 3 źródła: w tekście teczki podano, kto tak twierdzi."
+  },
+  {
+   "fakt": "Śledztwo wszczęto w styczniu 1990 roku w Białymstoku.",
+   "dowody": [
+    {
+     "zrodlo": 20,
+     "cytat": "zostało wszczęte w styczniu 1990 r. przez byłą Okręgową Komisję Badania Zbrodni przeciwko Narodowi Polskiemu w Białymstoku"
+    }
+   ],
+   "uwaga": "Mniej niż 3 źródła: w tekście teczki podano, kto tak twierdzi."
+  },
+  {
+   "fakt": "Instytut Pileckiego datuje odsłonięcie pomnika w Gibach na 1992 rok.",
+   "dowody": [
+    {
+     "zrodlo": 23,
+     "cytat": "W 1992 r. w Gibach odsłonięto pierwszy pomnik upamiętniający ofiary"
+    }
+   ],
+   "uwaga": "Mniej niż 3 źródła: w tekście teczki podano, kto tak twierdzi."
   }
  ]
 }

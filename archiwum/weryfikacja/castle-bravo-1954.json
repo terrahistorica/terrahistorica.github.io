@@ -61,6 +61,71 @@
    "nr": 12,
    "opis": "„Atomic Tuna”, „Distillations”, Science History Institute.",
    "link": "https://www.sciencehistory.org/stories/magazine/atomic-tuna/"
+  },
+  {
+   "nr": 13,
+   "opis": "Zdjęcie wybuchu, Departament Energii USA, Wikimedia Commons, domena publiczna.",
+   "link": "https://commons.wikimedia.org/wiki/File:Castle_Bravo_Blast.jpg"
+  },
+  {
+   "nr": 14,
+   "opis": "Mapa opadu z podręcznika S. Glasstone’a i P. Dolana „The Effects of Nuclear Weapons”, rząd USA, 1977, Wikimedia Commons, domena publiczna.",
+   "link": "https://commons.wikimedia.org/wiki/File:Bravo_fallout2.png"
+  },
+  {
+   "nr": 15,
+   "opis": "Raport prezydenckiego komitetu, który badał doświadczenia z promieniowaniem na ludziach (ACHRE), rozdział 12 o mieszkańcach Wysp Marshalla, 1995, Departament Energii USA.",
+   "link": "https://ehss.energy.gov/ohre/roadmap/achre/chap12_3.html"
+  },
+  {
+   "nr": 16,
+   "opis": "T. Kunkle, B. Ristvet, „Castle Bravo: Fifty Years of Legend and Lore”, raport agencji Pentagonu DTRA, 2013.",
+   "link": "https://nsarchive.gwu.edu/document/31290-document-44-thomas-kunkle-and-bryon-ristvet-castle-bravo-fifty-years-legend-and-lore"
+  },
+  {
+   "nr": 17,
+   "opis": "„Castle BRAVO at 70: The Worst Nuclear Test in U.S. History”, National Security Archive, 2024. Nowsza wersja zbioru numer 8.",
+   "link": "https://nsarchive.gwu.edu/briefing-book/nuclear-vault/2024-02-29/castle-bravo-70-worst-nuclear-test-us-history"
+  },
+  {
+   "nr": 18,
+   "opis": "S. L. Simon i inni, artykuł o dawkach promieniowania i ryzyku raka na Wyspach Marshalla, „Health Physics”, 2010.",
+   "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4042840/"
+  },
+  {
+   "nr": 19,
+   "opis": "T. Lum i inni, raport o roszczeniach Wysp Marshalla, Biuro Badań Kongresu USA (CRS), 2005.",
+   "link": "https://www.everycrsreport.com/files/20050314_RL32811_f6faace66f68c8d2216d32f52efa1261291bf1ac.html"
+  },
+  {
+   "nr": 20,
+   "opis": "Artykuł o umowie między USA a Wyspami Marshalla, „Arms Control Today”, 2023.",
+   "link": "https://www.armscontrol.org/index%2Ephp/node/13477"
+  },
+  {
+   "nr": 21,
+   "opis": "Wiadomość o pustym funduszu odszkodowań, radio RNZ, 18 kwietnia 2007.",
+   "link": "https://www.rnz.co.nz/international/pacific-news/169268/disappointment-in-marshalls-over-us-nuke-compo-fund"
+  },
+  {
+   "nr": 22,
+   "opis": "Zdjęcie bomby „Shrimp” z archiwum rządu USA, 1954, Wikimedia Commons, domena publiczna.",
+   "link": "https://commons.wikimedia.org/wiki/File:Castle_Bravo_Shrimp_Device_002.jpg"
+  },
+  {
+   "nr": 23,
+   "opis": "Zdjęcie z tygodnika „Asahi Graph”, 31 marca 1954, Wikimedia Commons, domena publiczna.",
+   "link": "https://commons.wikimedia.org/wiki/File:Inspection_of_Atomic_tunas.JPG"
+  },
+  {
+   "nr": 24,
+   "opis": "J. Niedenthal, „A Short History of the People of Bikini Atoll”, strona społeczności Bikini.",
+   "link": "https://www.bikiniatoll.com/history.html"
+  },
+  {
+   "nr": 25,
+   "opis": "C. E. W. Topping i inni, pomiary skażenia owoców na północnych Wyspach Marshalla, „PNAS”, 2019.",
+   "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6681726/"
   }
  ],
  "fakty": [
@@ -73,16 +138,12 @@
      "cytat": "The explosion occurred at 6:45am local time"
     },
     {
-     "zrodlo": 8,
-     "cytat": "thermonuclear test"
+     "zrodlo": 15,
+     "cytat": "detonated on Bikini at 6:45 a.m. on March 1, 1954"
     },
     {
-     "zrodlo": 10,
-     "cytat": "March 1 marks the 60th anniversary of Castle Bravo"
-    },
-    {
-     "zrodlo": 11,
-     "cytat": "on March 1, 1954 when the United States detonated Test Bravo"
+     "zrodlo": 16,
+     "cytat": "6:45 a.m. local time"
     }
    ]
   },
@@ -91,12 +152,12 @@
    "fakt": "Ma być potężna. Okazuje się dwa i pół raza potężniejsza.",
    "dowody": [
     {
-     "zrodlo": 9,
-     "cytat": "more than two and a half times greater than expected"
-    },
-    {
      "zrodlo": 8,
      "cytat": "nearly three times the 6 megatons that its planners expected"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "more than two and a half times greater than expected"
     },
     {
      "zrodlo": 10,
@@ -104,7 +165,7 @@
     },
     {
      "zrodlo": 11,
-     "cytat": "was expected to have a six-megaton yield"
+     "cytat": "expected to have a six-megaton yield"
     }
    ]
   },
@@ -113,12 +174,12 @@
    "fakt": "Kilka godzin później na zamieszkany atol Rongelap zaczyna padać biały pył. Dzieci biorą go za śnieg.",
    "dowody": [
     {
-     "zrodlo": 9,
-     "cytat": "The children played in the ‘snow.’ They ate it"
+     "zrodlo": 7,
+     "cytat": "the falling “snow” and how unsuspecting children played in the fallout"
     },
     {
-     "zrodlo": 8,
-     "cytat": "fallout that quickly reached"
+     "zrodlo": 9,
+     "cytat": "The children played in the ‘snow.’ They ate it"
     },
     {
      "zrodlo": 10,
@@ -131,9 +192,91 @@
    ]
   },
   {
+   "gdzie": "schemat",
+   "fakt": "Godziny za raportem agencji DTRA.",
+   "dowody": [
+    {
+     "zrodlo": 16,
+     "cytat": "at 01-14:50M, the pen on the HASL instrument was offscale high"
+    },
+    {
+     "zrodlo": 16,
+     "cytat": "received at 01-15:43M"
+    },
+    {
+     "zrodlo": 16,
+     "cytat": "about 12 hours. The NYOO ABLE survey flight"
+    },
+    {
+     "zrodlo": 16,
+     "cytat": "started evacuation of the island at 02-11:30M"
+    }
+   ]
+  },
+  {
+   "gdzie": "Wyspa „dla dobra ludzkości”",
+   "fakt": "Po wojnie USA wybierają Bikini na poligon atomowy. Wywożą stamtąd 167 mieszkańców.",
+   "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "the military began preparations to relocate the 167 Bikinian people to another island"
+    },
+    {
+     "zrodlo": 19,
+     "cytat": "On March 7, 1946, 167 Bikini islanders"
+    },
+    {
+     "zrodlo": 24,
+     "cytat": "While the 167 Bikinians were getting ready for their exodus"
+    }
+   ]
+  },
+  {
+   "gdzie": "Wyspa „dla dobra ludzkości”",
+   "fakt": "Według „Arms Control Today” komodor Ben Wyatt przychodzi do nich w niedzielę po nabożeństwie. Przed kamerami prosi o atol „dla dobra ludzkości”. Słyszy, że „wszystko jest w rękach Boga”.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "“for the good of mankind.”"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "“everything is in God’s hands,”"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "with cameras rolling, met with Bikini Atoll inhabitants"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "Wyatt came to the island on a Sunday after church services"
+    }
+   ]
+  },
+  {
+   "gdzie": "Wyspa „dla dobra ludzkości”",
+   "fakt": "Według tego samego pisma prezydent Truman wybrał Bikini już miesiąc wcześniej. Wyspiarze trafiają na Rongerik, gdzie brakuje jedzenia i wody.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "A month prior to the filmed exchange, U.S. President Harry Truman had already approved Bikini Atoll as the test site"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "relocated to Rongerik Atoll, an uninhabited island 125 miles to the east where they lacked sustainable food and potable water supplies"
+    }
+   ]
+  },
+  {
    "gdzie": "Próba i wiatr",
    "fakt": "Bomba nazywa się „Shrimp”, czyli krewetka. Jej paliwem jest stały związek litu, dlatego nadaje się do przewożenia samolotem.",
    "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "The Bravo test used a device called “Shrimp,”"
+    },
     {
      "zrodlo": 9,
      "cytat": "relied on lithium deuteride as its fuel"
@@ -149,16 +292,118 @@
    ]
   },
   {
+   "gdzie": "Próba i wiatr",
+   "fakt": "Waży ponad 10 ton.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "weighed approximately 23,500 pounds"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "weighed approximately 23,500 pounds"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "23,500-pound device, codenamed Shrimp"
+    }
+   ]
+  },
+  {
+   "gdzie": "Próba i wiatr",
+   "fakt": "Według National Security Archive tym razem wojsko nie przygotowuje ewakuacji sąsiednich atoli. Prośba o taką gotowość zostaje odrzucona jako zbędna.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 17,
+     "cytat": "the U.S. military made no arrangements to evacuate nearby people during Castle Bravo"
+    },
+    {
+     "zrodlo": 17,
+     "cytat": "on the basis that it wasn’t necessary"
+    }
+   ]
+  },
+  {
+   "gdzie": "Ostatnia prognoza",
+   "fakt": "Prognozy wiatru się pogarszają.",
+   "dowody": [
+    {
+     "zrodlo": 5,
+     "cytat": "atmospheric conditions were getting less favourable"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "were deemed unfavorable six hours before the test"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "augmented by unfavorable weather conditions and changes in wind patterns"
+    }
+   ]
+  },
+  {
+   "gdzie": "Ostatnia prognoza",
+   "fakt": "Na wysokości 6 kilometrów wieje w stronę Rongelapu, pisze Nic Maclellan.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 5,
+     "cytat": "Winds at 20,000 feet were headed towards Rongelap and other atolls to the east"
+    }
+   ]
+  },
+  {
+   "gdzie": "Ostatnia prognoza",
+   "fakt": "Dowódca operacji, generał Percy Clarkson, nie odwołuje próby.",
+   "dowody": [
+    {
+     "zrodlo": 5,
+     "cytat": "the test went ahead on the order of Major General Percy W. Clarkson"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "ordered the detonation to proceed as planned"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "ordered the test to continue as planned"
+    }
+   ]
+  },
+  {
+   "gdzie": "Ostatnia prognoza",
+   "fakt": "Według raportu agencji Pentagonu DTRA na odprawie zapewniono, że na zamieszkane atole nic nie spadnie.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 16,
+     "cytat": "no fall-out should reach those atolls"
+    }
+   ]
+  },
+  {
+   "gdzie": "Ostatnia prognoza",
+   "fakt": "Naukowy szef operacji Alvin Graves napisał potem, że wolałby odpalać bomby przy dobrej pogodzie, niż „planować wybuch na przykład na 1 marca”.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 16,
+     "cytat": "fire when the weather is suitable rather than schedule a shot for 1 March for instance"
+    }
+   ]
+  },
+  {
    "gdzie": "Piętnaście megaton",
    "fakt": "Wybuch ma moc 15 megaton, około tysiąca bomb z Hiroszimy.",
    "dowody": [
     {
-     "zrodlo": 9,
-     "cytat": "The explosion yielded 15 megatons of TNT"
-    },
-    {
      "zrodlo": 8,
      "cytat": "had an explosive yield of 15 megatons, 1000 times that of the weapon that destroyed Hiroshima"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "The explosion yielded 15 megatons of TNT"
     },
     {
      "zrodlo": 10,
@@ -172,12 +417,8 @@
   },
   {
    "gdzie": "Piętnaście megaton",
-   "fakt": "Naukowcy spodziewali się pięciu, sześciu megaton. Nie docenili jednej z odmian litu w paliwie.",
+   "fakt": "Naukowcy spodziewali się pięciu, sześciu megaton.",
    "dowody": [
-    {
-     "zrodlo": 9,
-     "cytat": "more than two and a half times greater than expected"
-    },
     {
      "zrodlo": 8,
      "cytat": "nearly three times the 6 megatons that its planners expected"
@@ -188,7 +429,58 @@
     },
     {
      "zrodlo": 11,
-     "cytat": "was expected to have a six-megaton yield"
+     "cytat": "expected to have a six-megaton yield"
+    }
+   ]
+  },
+  {
+   "gdzie": "Piętnaście megaton",
+   "fakt": "Według National Security Archive uznali jedną z odmian litu w paliwie za bierną. Ona też zasiliła wybuch.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 17,
+     "cytat": "the lithium-7 was not inert, as the designers had assumed"
+    },
+    {
+     "zrodlo": 17,
+     "cytat": "this greatly increased the explosive yield"
+    }
+   ]
+  },
+  {
+   "gdzie": "Piętnaście megaton",
+   "fakt": "Chmura sięga około 40 kilometrów.",
+   "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "rose as high as 130,000 feet"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "It ultimately reached a height of 130,000 feet"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "reached a height of 130,000 feet"
+    }
+   ]
+  },
+  {
+   "gdzie": "Piętnaście megaton",
+   "fakt": "W rafie zostaje krater szeroki na blisko 2 kilometry.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "with a diameter of 6,500 feet"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "has a diameter of 6,510 feet"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "creating a crater about one mile in diameter"
     }
    ]
   },
@@ -196,6 +488,10 @@
    "gdzie": "Piętnaście megaton",
    "fakt": "To do dziś najsilniejszy wybuch jądrowy w historii USA.",
    "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "remains the largest nuclear test ever conducted by the United States"
+    },
     {
      "zrodlo": 9,
      "cytat": "its largest nuclear detonation"
@@ -212,11 +508,44 @@
   },
   {
    "gdzie": "Słońce na zachodzie",
-   "fakt": "Kuter „Szczęśliwy Smok” łowi tuńczyki kilkadziesiąt mil od Bikini. Rybacy widzą błysk, a potem spada na nich lepki pył.",
+   "fakt": "Kuter „Szczęśliwy Smok” łowi tuńczyki około 130 kilometrów na wschód od Bikini.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "located 80 miles east of the test site"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "which was around 80 miles east"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "90 miles east-northeast"
+    },
+    {
+     "zrodlo": 16,
+     "cytat": "some 85 mi east of GZ"
+    }
+   ]
+  },
+  {
+   "gdzie": "Słońce na zachodzie",
+   "fakt": "„Słońce wschodzi na zachodzie!”, krzyczy jeden z rybaków. Tak opisuje to pismo „Distillations”.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 12,
+     "cytat": "The sun rises in the west!"
+    }
+   ]
+  },
+  {
+   "gdzie": "Słońce na zachodzie",
+   "fakt": "Po kilku godzinach na pokład spada lepki, biały pył.",
    "dowody": [
     {
      "zrodlo": 10,
-     "cytat": "nuclear fallout reached a Japanese fishing vessel, the “Lucky Dragon No. 5,” which was around 80 miles east"
+     "cytat": "nuclear fallout reached a Japanese fishing vessel"
     },
     {
      "zrodlo": 11,
@@ -229,20 +558,53 @@
    ]
   },
   {
-   "gdzie": "Biały pył",
-   "fakt": "Około pięciu godzin po wybuchu pył zasypuje Rongelap. Dzieci się nim bawią, niektórzy go jedzą.",
+   "gdzie": "Słońce na zachodzie",
+   "fakt": "„Stopy załogi zostawiały ślady na pokładzie”, czytamy w „Distillations”. Rybacy wyciągają liny i ruszają do domu.",
+   "rozbieznosc": true,
    "dowody": [
+    {
+     "zrodlo": 11,
+     "cytat": "They quickly decided to haul in their fishing nets and head back to Japan"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "the crew’s feet made tracks across the deck"
+    }
+   ]
+  },
+  {
+   "gdzie": "Biały pył",
+   "fakt": "Około pięciu godzin po wybuchu pył zasypuje Rongelap.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "Approximately five hours after the detonation, it began to rain radioactive fallout at Rongelap"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "at about 11:30 a.m., a similar powdery, radioactive ash began falling"
+    },
+    {
+     "zrodlo": 16,
+     "cytat": "At 11:30 the classes were dismissed and the students and I went out and were greeted by the powder-like particle"
+    }
+   ]
+  },
+  {
+   "gdzie": "Biały pył",
+   "fakt": "Dzieci się nim bawią, niektórzy go jedzą.",
+   "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "unsuspecting children played in the fallout"
+    },
     {
      "zrodlo": 9,
      "cytat": "The children played in the ‘snow.’ They ate it"
     },
     {
      "zrodlo": 10,
-     "cytat": "Believing that this powder was snow, many inhabitants played in and ate the powder"
-    },
-    {
-     "zrodlo": 11,
-     "cytat": "it looked like patches of snow on the ground"
+     "cytat": "many inhabitants played in and ate the powder"
     }
    ]
   },
@@ -251,16 +613,120 @@
    "fakt": "Nikt nie powiedział mieszkańcom, co to jest.",
    "dowody": [
     {
+     "zrodlo": 7,
+     "cytat": "Marshallese residents received no such warnings"
+    },
+    {
      "zrodlo": 9,
      "cytat": "No one knew it was radioactive fallout"
     },
     {
      "zrodlo": 10,
      "cytat": "inhabitants did not know about the nuclear test or the consequences of nuclear fallout"
+    }
+   ]
+  },
+  {
+   "gdzie": "Biały pył",
+   "fakt": "Nauczyciel Billiet Edmond wspominał, że o 11.30 skończył lekcje i wyszedł z uczniami prosto w sypiący się proszek. Zielone liście palm robiły się białe.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 16,
+     "cytat": "At 11:30 the classes were dismissed and the students and I went out and were greeted by the powder-like particle"
     },
     {
-     "zrodlo": 11,
-     "cytat": "some had experienced skin lesions"
+     "zrodlo": 16,
+     "cytat": "gradually took on the white colour of the falling stuff"
+    }
+   ]
+  },
+  {
+   "gdzie": "Biały pył",
+   "fakt": "Według raportu DTRA miejscowy uzdrowiciel Jabwe sam z siebie zabronił pić skażoną wodę.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 16,
+     "cytat": "acted on his own initiative to prevent drinking of contaminated water"
+    }
+   ]
+  },
+  {
+   "gdzie": "Miernik poza skalą",
+   "fakt": "Na atolu Rongerik siedzi 28 amerykańskich żołnierzy, głównie obserwatorów pogody.",
+   "dowody": [
+    {
+     "zrodlo": 5,
+     "cytat": "28 US Army and Air Force weathermen on Rongerik Atoll"
+    },
+    {
+     "zrodlo": 15,
+     "cytat": "28 U.S. servicemen were airlifted from a weather station on Rongerik"
+    },
+    {
+     "zrodlo": 17,
+     "cytat": "28 U.S. military personnel on Rongerik"
+    }
+   ]
+  },
+  {
+   "gdzie": "Miernik poza skalą",
+   "fakt": "Mają miernik promieniowania. Osiem godzin po wybuchu wskazówka wychodzi poza skalę, podaje raport DTRA. Sierżant nazywa urządzenie „jednym zwariowanym rejestratorem”.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 16,
+     "cytat": "the pen on the HASL instrument was offscale high"
+    },
+    {
+     "zrodlo": 16,
+     "cytat": "“one screwy recorder”"
+    }
+   ]
+  },
+  {
+   "gdzie": "Miernik poza skalą",
+   "fakt": "Komitet ACHRE, który w latach 90. badał amerykańskie doświadczenia z promieniowaniem na ludziach, pytał, dlaczego po takim sygnale nikt nie zareagował od razu.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 15,
+     "cytat": "why there was not immediate action to evaluate the matter when the task force learned (seven hours after the explosion)"
+    }
+   ]
+  },
+  {
+   "gdzie": "Miernik poza skalą",
+   "fakt": "Amerykanów zabrano z Rongeriku 2 marca. Kazano im wcześniej siedzieć w metalowych budynkach, podają raport DTRA i „Arms Control Today”.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "instructed on March 2 to stay inside their metal-lined bunkers until they could be evacuated later that day"
+    },
+    {
+     "zrodlo": 16,
+     "cytat": "remain inside metal buildings until further notice"
+    },
+    {
+     "zrodlo": 16,
+     "cytat": "on his own initiative, started evacuation"
+    }
+   ]
+  },
+  {
+   "gdzie": "Ewakuacja po dwóch dniach",
+   "fakt": "Przełożony Rongelapu John Anjain opowiadał, że 2 marca przyleciało dwóch Amerykanów. Obejrzeli atol i odlecieli bez ostrzeżenia.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "According to Rongelapese magistrate John Anjain, two Americans arrived on the island by plane"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "left without warning anyone of the danger"
     }
    ]
   },
@@ -269,12 +735,12 @@
    "fakt": "Mieszkańców Rongelapu zabrano dopiero po dwóch dniach.",
    "dowody": [
     {
-     "zrodlo": 9,
-     "cytat": "The U.S. evacuated the inhabitants of Rongelap two days after the test"
-    },
-    {
      "zrodlo": 8,
      "cytat": "that did not occur until two days later"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "The U.S. evacuated the inhabitants of Rongelap two days after the test"
     },
     {
      "zrodlo": 11,
@@ -287,16 +753,90 @@
    "fakt": "Wielu miało już objawy choroby popromiennej.",
    "dowody": [
     {
-     "zrodlo": 9,
-     "cytat": "provided medical care to people who had been exposed"
-    },
-    {
-     "zrodlo": 10,
-     "cytat": "Evacuations organized by the United States were too slow to limit the lethal doses of radiation"
+     "zrodlo": 7,
+     "cytat": "who were already suffering from radiation poisoning"
     },
     {
      "zrodlo": 11,
      "cytat": "most of the Rongelapese people had suffered from acute radiation exposure and nausea"
+    },
+    {
+     "zrodlo": 18,
+     "cytat": "to receive immediate medical care for conditions of acute exposures"
+    }
+   ]
+  },
+  {
+   "gdzie": "Ewakuacja po dwóch dniach",
+   "fakt": "Każdy mógł wziąć tylko małą torbę, bo maty i kosze były skażone, wynika z meldunku wojska.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 17,
+     "cytat": "each person … asked to bring a small handbag as the only baggage since the monitors readings indicated a high dosage on sleeping mats, palm baskets, and other personal belongings"
+    }
+   ]
+  },
+  {
+   "gdzie": "Ewakuacja po dwóch dniach",
+   "fakt": "Mieszkańców atolu Ailuk zostawiono na miejscu. Według komitetu ACHRE wojsko uznało, że wywiezienie 400 ludzi to za duży wysiłek wobec ryzyka.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 15,
+     "cytat": "the effort required to move the 400 inhabitants"
+    },
+    {
+     "zrodlo": 15,
+     "cytat": "it was decided not to evacuate the atoll"
+    },
+    {
+     "zrodlo": 16,
+     "cytat": "the decision was made not to evacuate Ailuk"
+    }
+   ]
+  },
+  {
+   "gdzie": "Projekt 4.1",
+   "fakt": "Ewakuowani trafiają do bazy na Kwajalein. Lekarze leczą ich i zarazem badają, jak promieniowanie działa na ludzi. To Projekt 4.1.",
+   "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "The Rongelapese quickly became test subjects of a U.S. government-sponsored program, Project 4.1"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "the U.S. launched a medical study on the effects of radiation on island inhabitants and provided medical care"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "the effort was called Project 4.1"
+    },
+    {
+     "zrodlo": 17,
+     "cytat": "Study of Response of Human Beings Exposed to Significant Beta and Gamma Radiation"
+    }
+   ]
+  },
+  {
+   "gdzie": "Projekt 4.1",
+   "fakt": "Komitet ACHRE cytuje rozkaz: „z powodu możliwej niekorzystnej reakcji opinii publicznej” personel ma o badaniu milczeć.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 15,
+     "cytat": "Due to possible adverse public reaction, you will specifically instruct all personnel"
+    }
+   ]
+  },
+  {
+   "gdzie": "Projekt 4.1",
+   "fakt": "Według komitetu włosy straciło około 90 procent napromieniowanych dzieci i 30 procent dorosłych.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 15,
+     "cytat": "about 90 percent of the children and 30 percent of the adults lost hair"
     }
    ]
   },
@@ -305,52 +845,227 @@
    "fakt": "„Szczęśliwy Smok” wraca do Yaizu z całą chorą załogą.",
    "dowody": [
     {
-     "zrodlo": 8,
-     "cytat": "Contaminated the Marshall Islands and Japanese Fishermen on the Fortunate Dragon"
-    },
-    {
-     "zrodlo": 10,
-     "cytat": "many others faced serious health effects"
-    },
-    {
      "zrodlo": 12,
      "cytat": "the Lucky Dragon arrived back at its home port of Yaizu"
-    }
-   ]
-  },
-  {
-   "gdzie": "Powrót kutra",
-   "fakt": "Jeden z 23 rybaków umiera.",
-   "dowody": [
-    {
-     "zrodlo": 8,
-     "cytat": "Aikichi Kuboyama, died in September from liver ailments possibly aggravated by the radioactive exposure"
-    },
-    {
-     "zrodlo": 10,
-     "cytat": "one of the 23 crew members died of acute radiation poisoning"
     },
     {
      "zrodlo": 12,
-     "cytat": "In late September, the ship’s radioman, Aikichi Kuboyama, died"
+     "cytat": "The men’s hair fell out in clumps"
+    },
+    {
+     "zrodlo": 16,
+     "cytat": "returned to its homeport of Yaizu, Japan, on 14 March 1954"
+    },
+    {
+     "zrodlo": 17,
+     "cytat": "returned to port at Yaizu on 14 March"
     }
    ]
   },
   {
    "gdzie": "Powrót kutra",
-   "fakt": "Wybuchają protesty na całym świecie.",
+   "fakt": "Właściciel statku od razu wysyła rybaków do szpitala, podaje „Distillations”. Biofizyk Yasushi Nishiwaki przykłada licznik do ludzi i do ryb.",
+   "rozbieznosc": true,
    "dowody": [
     {
-     "zrodlo": 9,
-     "cytat": "generated worldwide backlash against atmospheric nuclear testing"
+     "zrodlo": 12,
+     "cytat": "he hastily sent them to the hospital"
     },
+    {
+     "zrodlo": 12,
+     "cytat": "ran the counter over the fishermen"
+    }
+   ]
+  },
+  {
+   "gdzie": "Powrót kutra",
+   "fakt": "Część tuńczyków trafiła już do sklepów. „Distillations” pisze, że do końca czerwca Japończycy zniszczyli ponad 180 ton skażonych ryb.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 12,
+     "cytat": "hundreds of pounds had already been sold"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "more than 400,000 pounds of tuna had been destroyed"
+    }
+   ]
+  },
+  {
+   "gdzie": "„Zdrowi i szczęśliwi”",
+   "fakt": "Lewis Strauss, szef Komisji Energii Atomowej, staje przed dziennikarzami. O wyspiarzach mówi, że wydali mu się „zdrowi i szczęśliwi”. Przytaczają to „Bulletin of the Atomic Scientists” i National Security Archive.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 11,
+     "cytat": "appeared to me to be well and happy"
+    },
+    {
+     "zrodlo": 17,
+     "cytat": "were “well and happy” on Kwajalein"
+    }
+   ]
+  },
+  {
+   "gdzie": "„Zdrowi i szczęśliwi”",
+   "fakt": "Według tych samych źródeł na pytanie o bombę wodorową odpowiada, że może zniszczyć każde miasto, także Nowy Jork.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "saying that the H-bomb could \"take out a city\""
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "“Any city,” Strauss replied"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "The metropolitan area, yes"
+    }
+   ]
+  },
+  {
+   "gdzie": "„Zdrowi i szczęśliwi”",
+   "fakt": "Wybuchają protesty na całym świecie.",
+   "dowody": [
     {
      "zrodlo": 8,
      "cytat": "Consequences of BRAVO Created Outrage around the World"
     },
     {
+     "zrodlo": 9,
+     "cytat": "Castle Bravo triggered a backlash around the world against atmospheric nuclear testing"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "fear and outrage echoed around the globe"
+    }
+   ]
+  },
+  {
+   "gdzie": "„Zdrowi i szczęśliwi”",
+   "fakt": "Premier Indii Jawaharlal Nehru wzywa do wstrzymania prób.",
+   "dowody": [
+    {
+     "zrodlo": 5,
+     "cytat": "Jawaharlal Nehru called for a ‘standstill agreement’ on nuclear testing"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "Jawaharlal Nehru called for a moratorium on testing"
+    },
+    {
      "zrodlo": 10,
-     "cytat": "drew negative attention to atmospheric thermonuclear testing"
+     "cytat": "called for a “standstill agreement” on nuclear tests"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "Jawaharlal Nehru demanded a “standstill agreement” on testing"
+    }
+   ]
+  },
+  {
+   "gdzie": "Petycja i pogrzeb",
+   "fakt": "20 kwietnia nauczyciele i wodzowie z Wysp Marshalla proszą ONZ o natychmiastowe przerwanie prób. O ziemi piszą, że jest „samym życiem ludzi”. Przytaczają to Maclellan i National Security Archive.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 5,
+     "cytat": "all experiments with lethal weapons in this area be immediately ceased"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "It is the very life of the people"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "On 20 April, representatives of the Congress of the Marshall Islands filed a petition with the United Nations"
+    }
+   ]
+  },
+  {
+   "gdzie": "Petycja i pogrzeb",
+   "fakt": "We wrześniu umiera Aikichi Kuboyama, jeden z 23 rybaków.",
+   "dowody": [
+    {
+     "zrodlo": 2,
+     "cytat": "Tokyo, September 24, 1954 … who observed Kuboyama autopsy and examined case record last night"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "In late September, the ship’s radioman, Aikichi Kuboyama, died"
+    },
+    {
+     "zrodlo": 16,
+     "cytat": "On 23 September 1954, Aikichi Kuboyama, radio operator of the Fukuryu Maru, died"
+    }
+   ]
+  },
+  {
+   "gdzie": "Powrót i druga ucieczka",
+   "fakt": "W 1957 roku Komisja Energii Atomowej uznaje Rongelap za bezpieczny. Mieszkańcy wracają.",
+   "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "In 1957 the AEC returned the Rongelapese to their atoll"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "Residents returned home in 1957"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "Rongelap Atoll was safe for the exposed Marshallese to return to"
+    },
+    {
+     "zrodlo": 15,
+     "cytat": "the AEC informed the commander of the Pacific Fleet that resettlement was approved"
+    }
+   ]
+  },
+  {
+   "gdzie": "Powrót i druga ucieczka",
+   "fakt": "Komitet ACHRE cytuje raport z tego roku: ich pobyt na wyspie „dostarczy najcenniejszych danych o promieniowaniu u ludzi”.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 15,
+     "cytat": "The habitation of these people on this island will afford most valuable ecological radiation data on human beings"
+    }
+   ]
+  },
+  {
+   "gdzie": "Powrót i druga ucieczka",
+   "fakt": "Z czasem pojawiają się choroby tarczycy. „Bulletin of the Atomic Scientists” podaje, że do 1981 roku guzki wycięto 18 z 19 osób napromieniowanych jako dzieci i nastolatki.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 11,
+     "cytat": "18 of the 19 children who were teenage or less at the time of exposure"
+    }
+   ]
+  },
+  {
+   "gdzie": "Powrót i druga ucieczka",
+   "fakt": "W 1985 roku mieszkańców wywozi statek Greenpeace „Rainbow Warrior”, bo boją się promieniowania.",
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "In 1985 Greenpeace's Rainbow Warrior transferred over 300 people from Rongelap"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "Rainbow Warrior in 1985 due to concerns about lingering levels of radiation"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "they sought assistance from Greenpeace"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "ferrying the Rongelapese and 100 tons of their personal belongings"
     }
    ]
   },
@@ -359,16 +1074,16 @@
    "fakt": "Dwa opracowania podają, że skażony pył spadł na około 7000 mil kwadratowych, czyli ponad 18 tysięcy kilometrów kwadratowych. Trzecie pisze o ponad 11 tysiącach.",
    "dowody": [
     {
+     "zrodlo": 5,
+     "cytat": "had spread over more than 11,000 square kilometres"
+    },
+    {
      "zrodlo": 9,
      "cytat": "fell over 7,000 square miles"
     },
     {
      "zrodlo": 10,
      "cytat": "spread over roughly 7,000 square miles"
-    },
-    {
-     "zrodlo": 5,
-     "cytat": "had spread over more than 11,000 square kilometres"
     }
    ]
   },
@@ -377,38 +1092,208 @@
    "fakt": "W latach 1946–1958 USA przeprowadziły na Wyspach Marshalla 67 prób jądrowych.",
    "dowody": [
     {
-     "zrodlo": 9,
-     "cytat": "the other 66 nuclear tests carried out by the U.S. in the Marshall Islands between 1946 and 1958"
-    },
-    {
-     "zrodlo": 10,
-     "cytat": "between 1946 and 1958, the United States conducted 67 nuclear weapons"
-    },
-    {
      "zrodlo": 6,
      "cytat": "67 U.S. nuclear weapons tests from 1946 to 1958"
     },
     {
      "zrodlo": 7,
      "cytat": "conducted 67 nuclear tests in the Pacific Proving Grounds from 1946 to 1958"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "the other 66 nuclear tests carried out by the U.S. in the Marshall Islands between 1946 and 1958"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "between 1946 and 1958, the United States conducted 67 nuclear weapons"
+    }
+   ]
+  },
+  {
+   "gdzie": "liczby",
+   "fakt": "Amerykańscy naukowcy oszacowali w 2010 roku, że wszystkie te próby wywołają wśród wyspiarzy około 170 dodatkowych zachorowań na raka.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "[approximately 170 cases]"
+    },
+    {
+     "zrodlo": 18,
+     "cytat": "About 170 excess cancers (radiation-related cases) are projected to occur"
+    }
+   ]
+  },
+  {
+   "gdzie": "liczby",
+   "fakt": "64",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 18,
+     "cytat": "64 persons evacuated from Rongelap Atoll"
+    }
+   ]
+  },
+  {
+   "gdzie": "liczby",
+   "fakt": "18",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 18,
+     "cytat": "18 persons from Rongelap evacuated from Ailinginae Atoll"
+    }
+   ]
+  },
+  {
+   "gdzie": "liczby",
+   "fakt": "28",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 15,
+     "cytat": "28 U.S. servicemen"
+    }
+   ]
+  },
+  {
+   "gdzie": "liczby",
+   "fakt": "157",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 18,
+     "cytat": "157 persons from Utrik Atoll evacuated after the Bravo test"
+    }
+   ]
+  },
+  {
+   "gdzie": "liczby",
+   "fakt": "4 marca",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 16,
+     "cytat": "the destroyer was ordered to commence evacuation the following morning"
+    }
+   ]
+  },
+  {
+   "gdzie": "liczby",
+   "fakt": "około 400",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 15,
+     "cytat": "the 400 or so people on Ailuk"
+    }
+   ]
+  },
+  {
+   "gdzie": "liczby",
+   "fakt": "23",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 15,
+     "cytat": "with a crew of twenty-three"
+    }
+   ]
+  },
+  {
+   "gdzie": "liczby",
+   "fakt": "Raport DTRA podaje dla Utiriku 154 osoby.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 16,
+     "cytat": "154"
     }
    ]
   },
   {
    "gdzie": "Matashichi Ōishi",
-   "fakt": "Po latach opisał błysk na zachodnim niebie i pył, w którym zostawały ślady stóp.",
+   "fakt": "Po latach opisał żółty błysk w bulaju i niebo w barwach zachodu słońca.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "A yellow flash poured through the porthole"
+    }
+   ]
+  },
+  {
+   "gdzie": "Matashichi Ōishi",
+   "fakt": "Według „Distillations” zachorował na raka wątroby, a jego pierwsze dziecko urodziło się martwe. Wykładał przeciw broni jądrowej aż do śmierci w 2021 roku.",
    "rozbieznosc": true,
    "dowody": [
     {
      "zrodlo": 12,
-     "cytat": "wrote Ōishi Matashichi, one of the 23 fishermen aboard"
+     "cytat": "would develop liver cancer and whose first child was stillborn"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "became a nuclear disarmament advocate"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "until his death in 2021"
+    }
+   ]
+  },
+  {
+   "gdzie": "Aikichi Kuboyama",
+   "fakt": "Raport DTRA podaje, że dostał co najmniej 73 transfuzje krwi i osocza.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 16,
+     "cytat": "no fewer than 73 blood and plasma transfusions"
+    }
+   ]
+  },
+  {
+   "gdzie": "Aikichi Kuboyama",
+   "fakt": "„The New York Times” nazwał go pierwszą ofiarą bomby wodorowej, pisze „Distillations”.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 12,
+     "cytat": "world’s first hydrogen-bomb casualty"
+    }
+   ]
+  },
+  {
+   "gdzie": "Aikichi Kuboyama",
+   "fakt": "Wdowa dostała od rządu USA czek na milion jenów, czyli 2800 dolarów, podaje National Security Archive.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "The U.S. government gave his widow a check for 1 million yen ($2,800)"
+    }
+   ]
+  },
+  {
+   "gdzie": "Lemeyo Abon",
+   "fakt": "Opowiadała Maclellanowi, że następnego dnia dziewczynkom wypadły włosy. Śmiały się z siebie: „Wyglądasz jak łysy staruszek!”. „Ale w sercach było nam smutno”, dodała.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 5,
+     "cytat": "The next day our hair fell out. We looked at each other and laughed, saying ‘you look like a bald old man!’ But in our hearts we were sad"
     }
    ]
   },
   {
    "gdzie": "Jeton Anjain",
-   "fakt": "Zeznał, że dzieci bawiły się w „śniegu” i go jadły. Tak samo opisują to inne opracowania.",
+   "fakt": "Zeznał, że dzieci bawiły się w „śniegu” i go jadły. Potwierdzają to inne opracowania.",
    "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "unsuspecting children played in the fallout"
+    },
     {
      "zrodlo": 9,
      "cytat": "The children played in the"
@@ -416,21 +1301,6 @@
     {
      "zrodlo": 10,
      "cytat": "many inhabitants played in and ate the powder"
-    },
-    {
-     "zrodlo": 7,
-     "cytat": "unsuspecting children played in the fallout"
-    }
-   ]
-  },
-  {
-   "gdzie": "Lewis Strauss",
-   "fakt": "„Bulletin of the Atomic Scientists” cytuje jego słowa z konferencji prasowej: wyspiarze wydali mu się „zdrowi i szczęśliwi”.",
-   "rozbieznosc": true,
-   "dowody": [
-    {
-     "zrodlo": 11,
-     "cytat": "appeared to me to be well and happy"
     }
    ]
   },
@@ -439,20 +1309,35 @@
    "fakt": "Twierdził, że wyspiarzy ewakuowano „natychmiast”. Naprawdę zabrano ich dopiero po dwóch dniach.",
    "dowody": [
     {
-     "zrodlo": 9,
-     "cytat": "two days after the test"
-    },
-    {
-     "zrodlo": 8,
-     "cytat": "Strauss misleadingly claimed that people on Rongelap and Uterik had been evacuated \"immediately\" after the test"
-    },
-    {
      "zrodlo": 5,
      "cytat": "waited two days to evacuate islanders"
     },
     {
      "zrodlo": 7,
      "cytat": "arrived on the morning of March 3 to evacuate"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "Strauss misleadingly claimed that people on Rongelap and Uterik had been evacuated \"immediately\" after the test"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "two days after the test"
+    }
+   ]
+  },
+  {
+   "gdzie": "Lewis Strauss",
+   "fakt": "Lekarz Eugene Cronkite skarżył mu się na kłamstwa w prasie o skutkach opadu. Wspominał, że usłyszał: „Młody człowieku, nikt nie czyta wczorajszych gazet”.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 15,
+     "cytat": "reported a \"downright lie\""
+    },
+    {
+     "zrodlo": 15,
+     "cytat": "Young man, you have to remember that nobody reads yesterday's newspapers"
     }
    ]
   },
@@ -472,12 +1357,12 @@
    "fakt": "Bomba wybuchła dwa i pół raza mocniej, niż zakładano.",
    "dowody": [
     {
-     "zrodlo": 9,
-     "cytat": "more than two and a half times greater than expected"
-    },
-    {
      "zrodlo": 8,
      "cytat": "nearly three times the 6 megatons that its planners expected"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "more than two and a half times greater than expected"
     },
     {
      "zrodlo": 10,
@@ -485,7 +1370,7 @@
     },
     {
      "zrodlo": 11,
-     "cytat": "was expected to have a six-megaton yield"
+     "cytat": "expected to have a six-megaton yield"
     }
    ]
   },
@@ -494,12 +1379,12 @@
    "fakt": "Mieszkańców Rongelapu ewakuowano dopiero po dwóch dniach.",
    "dowody": [
     {
-     "zrodlo": 9,
-     "cytat": "The U.S. evacuated the inhabitants of Rongelap two days after the test"
-    },
-    {
      "zrodlo": 8,
      "cytat": "that did not occur until two days later"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "The U.S. evacuated the inhabitants of Rongelap two days after the test"
     },
     {
      "zrodlo": 11,
@@ -509,16 +1394,63 @@
   },
   {
    "gdzie": "sporne",
-   "fakt": "Jedni piszą o chorobie popromiennej, inni o chorobie wątroby, być może pogłębionej napromieniowaniem. Strona amerykańska wskazywała na zakażenie po transfuzji krwi.",
+   "fakt": "Strauss tłumaczył, że wiatr zboczył z prognozowanego kierunku. Raport DTRA przytacza notatkę Clarksona i Gravesa: prognoza wiatru była „w zasadzie trafna”, błędne było założenie, że pył z górnej części chmury nie spadnie w pobliżu.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 16,
+     "cytat": "the wind failed to follow the predictions"
+    },
+    {
+     "zrodlo": 16,
+     "cytat": "essentially correct"
+    },
+    {
+     "zrodlo": 16,
+     "cytat": "the theory that a significant fallout does not come from the stratosphere is not substantiated by the facts of BRAVO"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Trzy opracowania zarzucają dowódcom, że mimo gorszych prognoz odpalili bombę.",
+   "dowody": [
+    {
+     "zrodlo": 5,
+     "cytat": "In spite of these warnings, the test went ahead"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "despite the likelihood that winds would carry the fallout over inhabited atolls"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "Despite the increased risk of spreading fallout to nearby inhabited islands"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Strauss twierdził, że tak. National Security Archive, „Distillations” i raport DTRA umieszczają kuter poza strefą.",
    "dowody": [
     {
      "zrodlo": 8,
-     "cytat": "died in September from liver ailments possibly aggravated by the radioactive exposure"
+     "cytat": "the Fukuryu Maru was operating 14 miles outside the 57,000 square mile \"Danger Area\""
     },
     {
-     "zrodlo": 10,
-     "cytat": "died of acute radiation poisoning"
+     "zrodlo": 12,
+     "cytat": "the ship had been 14 miles outside the zone’s border"
     },
+    {
+     "zrodlo": 16,
+     "cytat": "roughly 25 mi outside of the Danger Area"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Jedni piszą o chorobie popromiennej, inni o chorobie wątroby, być może pogłębionej napromieniowaniem. Strona amerykańska wskazywała na zakażenie po transfuzji krwi.",
+   "dowody": [
     {
      "zrodlo": 2,
      "cytat": "characteristic of serum hepatitis"
@@ -526,17 +1458,21 @@
     {
      "zrodlo": 3,
      "cytat": "due to a blood transfusion"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "died in September from liver ailments possibly aggravated by the radioactive exposure"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "died of acute radiation poisoning"
     }
    ]
   },
   {
    "gdzie": "sporne",
-   "fakt": "Zaraz po próbie ruszył program medyczny, Projekt 4.1. Autorzy trzech opracowań piszą, że wyspiarzy badano bez ich świadomej zgody.",
+   "fakt": "Autorzy trzech opracowań piszą, że wyspiarzy badano bez ich świadomej zgody.",
    "dowody": [
-    {
-     "zrodlo": 9,
-     "cytat": "for not obtaining informed consent from the Marshallese"
-    },
     {
      "zrodlo": 5,
      "cytat": "often without informed consent"
@@ -544,6 +1480,65 @@
     {
      "zrodlo": 7,
      "cytat": "did not ask the Marshallese for their consent"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "for not obtaining informed consent from the Marshallese"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Komitet ACHRE też widział kłopoty z wyjaśnieniem badań i zgodą. Nie znalazł jednak dowodów, że wyspiarzy napromieniowano po to, żeby ich badać.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 15,
+     "cytat": "in obtaining their consent for both research-related interventions"
+    },
+    {
+     "zrodlo": 15,
+     "cytat": "we found no evidence to support the claim that the exposures of the Marshallese, either initially or after resettlement, were motivated by research purposes"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "USA wpłaciły 150 milionów dolarów na fundusz.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "the US paid $150 million into an investment fund"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "a $150 million trust fund set up by the U.S. government"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "The U.S. established a $150 million compensation trust fund"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Trybunał przyznał ludziom z Bikini 563 miliony, a wypłacił 2,3 miliona, podaje „The Christian Science Monitor”.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "Residents of Bikini received $2.3 million of the $563 million award"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Radio RNZ pisało w 2007 roku, że z funduszu został jeden milion.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 21,
+     "cytat": "dropped from 150 million dollars in 1986 to just one million"
     }
    ]
   },
@@ -552,52 +1547,16 @@
    "fakt": "W 2010 roku Sąd Najwyższy USA odrzucił wniosek wyspiarzy o dalsze pieniądze.",
    "dowody": [
     {
-     "zrodlo": 9,
-     "cytat": "the U.S. Supreme Court rejected a petition by the Marshallese in 2010"
-    },
-    {
      "zrodlo": 1,
      "cytat": "No review of award for US nuclear weapons tests"
     },
     {
      "zrodlo": 4,
      "cytat": "will not review a federal appeals court decision denying residents"
-    }
-   ]
-  },
-  {
-   "gdzie": "dziś",
-   "fakt": "Mieszkańcy wrócili na Rongelap w 1957 roku.",
-   "dowody": [
+    },
     {
      "zrodlo": 9,
-     "cytat": "Residents returned home in 1957"
-    },
-    {
-     "zrodlo": 8,
-     "cytat": "In 1957, people returned to Rongelap"
-    },
-    {
-     "zrodlo": 7,
-     "cytat": "In 1957 the AEC returned the Rongelapese to their atoll"
-    }
-   ]
-  },
-  {
-   "gdzie": "dziś",
-   "fakt": "W 1985 roku wywiózł ich stamtąd statek Greenpeace, bo bali się promieniowania.",
-   "dowody": [
-    {
-     "zrodlo": 9,
-     "cytat": "Rainbow Warrior in 1985 due to concerns about lingering levels of radiation"
-    },
-    {
-     "zrodlo": 8,
-     "cytat": "In 1985 Greenpeace's Rainbow Warrior transferred over 300 people from Rongelap"
-    },
-    {
-     "zrodlo": 11,
-     "cytat": "they sought assistance from Greenpeace"
+     "cytat": "the U.S. Supreme Court rejected a petition by the Marshallese in 2010"
     }
    ]
   },
@@ -606,12 +1565,12 @@
    "fakt": "Od 1963 roku próby jądrowe w atmosferze są zakazane. Do zakazu przyczyniły się między innymi protesty po Castle Bravo.",
    "dowody": [
     {
-     "zrodlo": 9,
-     "cytat": "generated worldwide backlash against atmospheric nuclear testing"
-    },
-    {
      "zrodlo": 8,
      "cytat": "ultimately led to the 1963 Limited Test Ban Treaty"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "Castle Bravo also proved to be an impetus for the 1963 Limited Test Ban Treaty"
     },
     {
      "zrodlo": 10,
@@ -622,6 +1581,62 @@
      "cytat": "since 1963, atmospheric tests of nuclear weapons have been banned"
     }
    ]
+  },
+  {
+   "gdzie": "dziś",
+   "fakt": "„Bulletin of the Atomic Scientists” podaje, że na Rongelapie mieszka dziś niewielu ludzi, a wielu wysiedlonych żyje na wyspie Mejatto.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 11,
+     "cytat": "there are few in residence"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "Many from Rongelap still live on Majetto today"
+    }
+   ]
+  },
+  {
+   "gdzie": "dziś",
+   "fakt": "„Szczęśliwy Smok” stoi w muzeum w Tokio, podają „Distillations” i National Security Archive.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 12,
+     "cytat": "made into a Tokyo museum in 1976"
+    },
+    {
+     "zrodlo": 17,
+     "cytat": "on display at the Tokyo Metropolitan Daigo Fukuryū Maru Exhibition Hall"
+    }
+   ]
+  },
+  {
+   "gdzie": "dziś",
+   "fakt": "W 2023 roku USA i Wyspy Marshalla podpisały wstępną umowę o nowym funduszu. „Arms Control Today” pisze o 700 milionach dolarów.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 20,
+     "cytat": "signed a memorandum of understanding (MOU) on a new Compact of Free Association agreement"
+    },
+    {
+     "zrodlo": 20,
+     "cytat": "$700 million for a “repurposed trust fund"
+    }
+   ]
+  },
+  {
+   "gdzie": "dziś",
+   "fakt": "Badacze w „PNAS” (2019): atol Rongelap nadal nie jest zasiedlony na nowo.",
+   "dowody": [
+    {
+     "zrodlo": 25,
+     "cytat": "Bikini and Rongelap Atolls are yet to be resettled"
+    }
+   ],
+   "uwaga": "Mniej niż 3 źródła: w tekście teczki podano, kto tak twierdzi."
   }
  ]
 }

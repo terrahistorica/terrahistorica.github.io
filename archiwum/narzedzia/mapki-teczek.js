@@ -1,6 +1,7 @@
 // Mapki tras do teczek: czyta plansze z dane/teczki/<id>.json i zapisuje gotowe rysunki teczki/<id>/mapa-<plansza>.svg
 //   node archiwum/narzedzia/mapki-teczek.js [id teczki]      (bez id – wszystkie ze spisu)
-// Granice: mapa-historyczna/lata/<rok>.geojson; jeziora: mapa-historyczna/narzedzia/dane-ne; rzeki: dane-ne/rzeki.json (Natural Earth, domena publiczna).
+// Pełne opracowanie może mieć własne mapki w polu „mapki” (dane/opracowania/<id>.json), w tym samym zapisie co plansze.
+// Granice: mapa-historyczna/granice/<rok>.json; jeziora: mapa-historyczna/narzedzia/dane-ne; rzeki: dane-ne/rzeki.json (Natural Earth, domena publiczna).
 // Plansza z polem "obraz" (gotowe zdjęcie mapy) albo "schemat" (kto komu podlega) nie potrzebuje rysunku i jest pomijana.
 // Trasa ma "punkty" [[lat, lng], …] albo "rzeki" ["Tom’", "Ob"] z "od" i "do" – wtedy idzie biegiem rzek, a skrypt podaje jej długość.
 const fs = require('fs'), path = require('path');
@@ -80,7 +81,7 @@ function rysuj(pl, rzeki) {
   };
   const wKadrze = l => { let a = 999, b = -999, c = 999, e = -999; for (const [x, y] of l) { if (x < a) a = x; if (x > b) b = x; if (y < c) c = y; if (y > e) e = y; } return b > z - zapas && a < w + zapas && e > s - zapas / 2 && c < n + zapas / 2; };
   const wielokaty = g => g.type === 'Polygon' ? [g.coordinates] : g.type === 'MultiPolygon' ? g.coordinates : [];
-  const kraje = json(path.join(M, 'lata', pl.rok + '.geojson')).features.map(f => {
+  const kraje = require('../../mapa-historyczna/narzedzia/granice').graniceRoku(pl.rok).features.map(f => {
     const d = wielokaty(f.geometry).filter(p => wKadrze(p[0])).map(p => p.map(r => linia(r, true)).filter(d => d.length > 24).join('')).join('');
     return d ? `<path class="m-kraj${f.properties.gwcode === pl.kraj ? ' m-glowny' : ''}" d="${d}"/>` : '';
   }).join('');
@@ -103,7 +104,8 @@ const wybrane = process.argv[2] ? [process.argv[2]] : json(path.join(A, 'dane/te
 const rzeki = json(path.join(__dirname, 'dane-ne/rzeki.json'));
 for (const id of wybrane) {
   console.log(id);
-  for (const pl of json(path.join(A, 'dane/teczki', id + '.json')).przebieg.plansze.filter(p => !p.obraz && !p.schemat)) {
+  const opr = path.join(A, 'dane/opracowania', id + '.json');
+  for (const pl of [...json(path.join(A, 'dane/teczki', id + '.json')).przebieg.plansze, ...(fs.existsSync(opr) ? json(opr).mapki ?? [] : [])].filter(p => !p.obraz && !p.schemat)) {
     const svg = rysuj(pl, rzeki), plik = path.join(A, 'teczki', id, `mapa-${pl.id}.svg`);
     fs.mkdirSync(path.dirname(plik), { recursive: true });
     fs.writeFileSync(plik, svg);

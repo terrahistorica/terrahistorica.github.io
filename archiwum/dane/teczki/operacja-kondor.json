@@ -4,7 +4,7 @@
   "podtytul": "Dyktatury Ameryki Południowej łączą siły, żeby ścigać przeciwników za granicą",
   "data": "1975 – początek lat 80.",
   "miejsce": "Ameryka Południowa",
-  "minuty": 3,
+  "minuty": 9,
   "ostrzezenie": "Teczka opisuje porwania, tortury i zabójstwa.",
   "obraz": {
     "plik": "pomnik.jpg",
@@ -21,7 +21,7 @@
       {
         "id": "ameryka",
         "tytul": "Państwa Kondora",
-        "opis": "Mapa Ameryki Południowej z zaznaczonymi Santiago, Buenos Aires, Montevideo, Asunción, La Paz i Brasílią",
+        "opis": "Mapa Ameryki Południowej z zaznaczonymi Santiago, Valparaíso, Buenos Aires, Montevideo, Porto Alegre, Asunción, La Paz i Brasílią",
         "uwaga": "Granice z końca 1975 r.",
         "obszar": [
           -82,
@@ -82,20 +82,20 @@
             "nazwa": "Santiago",
             "lat": -33.45,
             "lng": -70.67,
-            "podpis": "lewo",
+            "podpis": "dol",
             "cel": true
           },
           {
             "nazwa": "Buenos Aires",
             "lat": -34.6,
             "lng": -58.38,
-            "podpis": "dol"
+            "podpis": "gora"
           },
           {
             "nazwa": "Montevideo",
             "lat": -34.9,
             "lng": -56.16,
-            "podpis": "gora"
+            "podpis": "prawo"
           },
           {
             "nazwa": "Asunción",
@@ -113,6 +113,18 @@
             "nazwa": "Brasília",
             "lat": -15.79,
             "lng": -47.88,
+            "podpis": "gora"
+          },
+          {
+            "nazwa": "Valparaíso",
+            "lat": -33.05,
+            "lng": -71.62,
+            "podpis": "gora"
+          },
+          {
+            "nazwa": "Porto Alegre",
+            "lat": -30.03,
+            "lng": -51.23,
             "podpis": "gora"
           }
         ]
@@ -163,11 +175,36 @@
             "podpis": "lewo"
           }
         ]
+      },
+      {
+        "id": "uklad",
+        "tytul": "Z czego składał się Kondor",
+        "opis": "Lista części systemu: baza danych w Santiago, szyfrowana łączność, wspólne dowództwo i oddział Teseo",
+        "uwaga": "Według Franceski Lessy i Petera Kornbluha.{10}{14}",
+        "schemat": [
+          {
+            "nazwa": "Baza danych",
+            "opis": "Kartoteka podejrzanych w Santiago."
+          },
+          {
+            "nazwa": "Condortel",
+            "opis": "Szyfrowana łączność między służbami."
+          },
+          {
+            "nazwa": "Condoreje",
+            "opis": "Dowództwo wspólnych akcji w Buenos Aires."
+          },
+          {
+            "nazwa": "Teseo",
+            "opis": "Oddział do zabijania za granicą.",
+            "cel": true
+          }
+        ]
       }
     ],
     "kroki": [
       {
-        "kiedy": "Przed 1975",
+        "kiedy": "przed 1975",
         "tytul": "Wojskowi u władzy",
         "plansza": "ameryka",
         "punkty": [
@@ -177,7 +214,21 @@
           "Asunción"
         ],
         "tekst": [
-          "W kolejnych krajach władzę przejmuje wojsko. W Chile w 1973 roku generał Augusto Pinochet obala prezydenta Salvadora Allende.{10}{11}{18}{19} Przeciwnicy uciekają do sąsiadów.{10}{11}{12}"
+          "W kolejnych krajach władzę przejmuje wojsko. W Chile w 1973 roku generał Augusto Pinochet obala prezydenta Salvadora Allende.{10}{11}{18}{19} Przeciwnicy uciekają do sąsiadów.{10}{11}{12}",
+          "Tam też nie są bezpieczni. We wrześniu 1974 roku bomba w samochodzie zabija w Buenos Aires chilijskiego generała Carlosa Pratsa i jego żonę.{4}{12}{37}"
+        ]
+      },
+      {
+        "kiedy": "25 września 1975",
+        "tytul": "List z podziękowaniem",
+        "plansza": "ameryka",
+        "punkty": [
+          "Asunción",
+          "Santiago"
+        ],
+        "tekst": [
+          "W maju paragwajska policja zatrzymuje na granicy Jorge Fuentesa, działacza chilijskiej lewicowej partyzantki. We wrześniu oddaje go Chile. Tam Fuentes znika, pisze amerykański dziennikarz John Dinges.{11}{12}",
+          "Dwa dni później szef chilijskiej tajnej policji DINA, Manuel Contreras, pisze do paragwajskiego kolegi. Przesyła mu „najszczersze podziękowania za współpracę”.{11}"
         ]
       },
       {
@@ -197,33 +248,70 @@
           "La Paz"
         ],
         "tekst": [
-          "Zaprasza szef chilijskiej tajnej policji DINA, Manuel Contreras.{11}{12}{13}{14}{19} W Santiago powstaje wspólna baza danych o podejrzanych.{10}{12}{13}{14}"
+          "Na naradę zaprasza Contreras.{11}{12}{13}{14}{19} Zaproszenie jest „ściśle tajne”, a koszty pokrywa Chile, pisze Dinges.{11}",
+          "Porządek obrad mówi o czymś „podobnym do Interpolu, ale do walki z wywrotowcami”, podaje National Security Archive. To amerykańska organizacja, która zdobywa i ogłasza tajne dokumenty.{13}{14}"
         ]
       },
       {
-        "kiedy": "Od 1976",
+        "kiedy": "od 1976",
         "tytul": "Polowanie na uchodźców",
+        "plansza": "uklad",
+        "tekst": [
+          "W Santiago powstaje wspólna baza danych o podejrzanych.{10}{12}{13}{14} Do systemu dołącza Brazylia, później Peru i Ekwador.{12}{14}{16}{17}",
+          "Służby jednego kraju porywają ludzi w drugim. Więźniów torturują, a wielu znika bez śladu.{10}{11}{12}{17}"
+        ]
+      },
+      {
+        "kiedy": "18 maja 1976",
+        "tytul": "Dwaj politycy z Urugwaju",
         "plansza": "ameryka",
         "punkty": [
           "Buenos Aires",
-          "Montevideo",
-          "Brasília"
+          "Montevideo"
         ],
         "tekst": [
-          "Służby jednego kraju porywają ludzi w drugim. Więźniów torturują, a wielu znika bez śladu.{10}{11}{12}{17}",
-          "W Buenos Aires działa tajne więzienie w warsztacie Automotores Orletti.{8}{9}{12}{17} Do systemu dołącza Brazylia, później Peru i Ekwador.{12}{14}{16}{17}"
+          "W Buenos Aires mieszka Zelmar Michelini, urugwajski senator. Uciekł z kraju po zamachu stanu i mówi światu o represjach, pisze „Tiempo Argentino”.{26} 18 maja porywacze zabierają go z hotelu, a Héctora Gutiérreza Ruiza, dawnego przewodniczącego urugwajskiej izby deputowanych, z mieszkania.{25}{26}{27}",
+          "Ich ciała znaleziono w porzuconym samochodzie. „Tiempo Argentino” podaje datę 21 maja, „Página/12” dzień później.{26}{27}"
         ]
       },
       {
-        "kiedy": "Lato 1976",
-        "tytul": "Oddział do zabijania",
+        "kiedy": "14 lipca 1976",
+        "tytul": "Ojciec szuka syna",
         "plansza": "ameryka",
         "punkty": [
           "Buenos Aires",
+          "Montevideo"
+        ],
+        "tekst": [
+          "Urugwajski dziennikarz Enrique Rodríguez Larreta przyjeżdża do Buenos Aires szukać porwanego syna.{8}{9}{10} Trafia do tajnego więzienia w warsztacie Automotores Orletti.{8}{9}{12}{17}",
+          "Syn tam jest. „Było mi ciężko, ale byłem tam, gdzie chciałem. Znalazłem syna”, powie po latach gazecie „Página/12”.{9} Według tej gazety grupę więźniów przewieziono samolotem do Urugwaju i pokazano jako uczestników zmyślonej inwazji. To ocaliło im życie.{9}"
+        ],
+        "obraz": {
+          "plik": "orletti.jpg",
+          "alt": "Stary piętrowy budynek z żaluzją pokrytą napisami i tablicą „Automotores Orletti”",
+          "podpis": "Dawny warsztat Automotores Orletti, dziś miejsce pamięci. Zdjęcie z 2014 r.{42}"
+        }
+      },
+      {
+        "kiedy": "lato 1976",
+        "tytul": "Oddział do zabijania",
+        "plansza": "uklad",
+        "tekst": [
+          "Powstaje osobny oddział o nazwie Teseo. Ma zabijać przeciwników poza krajami Kondora.{1}{10}{12}{13}",
+          "Szczegóły znamy z odtajnionych dokumentów CIA, amerykańskiego wywiadu. Służby mają wybierać cele w głosowaniu, zwykłą większością.{2}{14} Zamachowiec ma dostać 3500 dolarów diety na dziesięć dni i 1000 dolarów na ubranie.{1}{13}{14}"
+        ]
+      },
+      {
+        "kiedy": "23 sierpnia – 20 września 1976",
+        "tytul": "Ostrzeżenie, którego nie przekazano",
+        "plansza": "waszyngton",
+        "punkty": [
+          "Waszyngton",
           "Santiago"
         ],
         "tekst": [
-          "Powstaje osobny oddział. Ma zabijać przeciwników poza krajami Kondora.{10}{12}{13} Szczegóły znamy z odtajnionych dokumentów CIA. Zamachowiec miał dostać 3500 dolarów diety, według dokumentu na dziesięć dni.{1}{2}{13}{14}"
+          "Waszyngton wie już, że Kondor planuje zabójstwa za granicą.{13}{14}{15} Szef dyplomacji Henry Kissinger każe ambasadorom przekazać dyktaturom „głębokie zaniepokojenie”.{15}{16}{22}",
+          "Ambasador w Chile zwleka, bo boi się zepsuć stosunki z Pinochetem, pisze Dinges.{5} 16 września Kissinger wycofuje polecenie i zakazuje „dalszych działań w tej sprawie”.{14}{16}{18} Cztery dni później jego zastępca powtarza to ambasadorom. Wyjaśnia, że od kilku tygodni nie ma wiadomości, by Kondor szykował się do działania.{14}{15}{22}"
         ]
       },
       {
@@ -238,18 +326,49 @@
           "Santiago"
         ],
         "tekst": [
-          "W centrum stolicy USA wybucha samochód. Ginie Orlando Letelier, dawny chilijski minister.{11}{15}{17}{18}{19} Razem z nim ginie jego współpracowniczka, 25-letnia Ronni Moffitt.{12}{15}{18}{19}"
+          "Pięć dni po decyzji Kissingera w centrum stolicy USA wybucha samochód. Ginie Orlando Letelier, dawny chilijski minister.{11}{15}{16}{17}{18}{19} Razem z nim ginie jego współpracowniczka, 25-letnia Ronni Moffitt.{12}{15}{18}{19} W aucie jest też jej mąż Michael. Jako jedyny przeżywa, podaje chilijski portal CIPER.{5}{38}{40}",
+          "Agenci DINA starali się wcześniej w Paragwaju o fałszywe paszporty.{5}{38}{41} Ambasador USA wspominał, że na wszelki wypadek skopiował ich zdjęcia i wysłał do Waszyngtonu.{39} Gdy trafiły na pierwszą stronę gazety, rozpoznano na nich Michaela Townleya z DINA, podaje CIPER.{38}"
         ]
       },
       {
-        "kiedy": "1992",
+        "kiedy": "22 grudnia 1976",
+        "tytul": "Dzieci na placu",
+        "plansza": "ameryka",
+        "punkty": [
+          "Buenos Aires",
+          "Montevideo",
+          "Valparaíso"
+        ],
+        "tekst": [
+          "Na placu w chilijskim Valparaíso ktoś zostawia dwoje dobrze ubranych dzieci. Anatole Larrabeiti ma cztery lata i trzyma za rękę młodszą siostrę. Ich historię opisał „The Guardian”.{21}",
+          "We wrześniu w Buenos Aires zabrano im rodziców, uchodźców z Urugwaju. Dzieci trzymano w Orletti, potem w siedzibie wywiadu w Montevideo.{21} Adoptował je chirurg stomatolog z żoną. Babcia odnalazła wnuki po latach i rozpoznała je na zdjęciach.{21}"
+        ]
+      },
+      {
+        "kiedy": "12 listopada 1978",
+        "tytul": "Dziennikarze pukają do drzwi",
+        "plansza": "ameryka",
+        "punkty": [
+          "Porto Alegre",
+          "Montevideo"
+        ],
+        "tekst": [
+          "W brazylijskim Porto Alegre służby Urugwaju i Brazylii porywają Lilián Celiberti, Universinda Rodrígueza i dwoje jej dzieci.{10}{23}{24}",
+          "Kobieta mówi porywaczom, że umówiła się u siebie z towarzyszami. Przy telefonie do Paryża podaje umówione hasło, opisuje „Buenos Aires Herald”. Ktoś zawiadamia redakcję tygodnika „Veja”.{23}",
+          "Kilka dni później do drzwi dzwonią reporter Luiz Cláudio Cunha i fotograf. Według „Heralda” widzą wymierzone w siebie pistolety.{23}{24} Celiberti spędzi pięć lat w więzieniu, ale według niej i dziennikarzy ta wizyta mogła ją uratować przed zniknięciem.{23}"
+        ]
+      },
+      {
+        "kiedy": "22 grudnia 1992",
         "tytul": "Archiwum terroru",
         "plansza": "ameryka",
         "punkty": [
           "Asunción"
         ],
         "tekst": [
-          "W Paragwaju wychodzi na jaw ogromne archiwum tajnej policji.{11}{12}{16} John Dinges ocenia je na 500–700 tysięcy stron.{11}"
+          "Paragwaj jest już wolny od dyktatury. Prawnik Martín Almada od lat szuka papierów o swoim aresztowaniu i śmierci żony.{28}{29}{30} Według gazety „La Nación” plan miejsca wręczyła mu nieznajoma kobieta. Wniosek UNESCO mówi o żonie policjanta.{28}{29}",
+          "Almada prowadzi sędziego na komisariat w Lambaré pod Asunción.{28}{29}{30} Papiery sięgają tam dwóch metrów, część zakopano na podwórzu, pisze „La Nación”.{29} Ludzie ustawiają się w łańcuch i podają je do ciężarówek. Trwa to dwanaście godzin, podaje „Última Hora”.{30}{31}",
+          "John Dinges ocenia archiwum tajnej policji na 500–700 tysięcy stron.{11} UNESCO dostało liczbę około 800 tysięcy.{28}"
         ]
       },
       {
@@ -260,7 +379,8 @@
           "Buenos Aires"
         ],
         "tekst": [
-          "Sąd w Buenos Aires skazuje ostatniego dyktatora Argentyny Reynaldo Bignone na 20 lat więzienia. Wyroki słyszy też 14 innych wojskowych.{6}{7}{17}"
+          "Sąd w Buenos Aires skazuje ostatniego dyktatora Argentyny Reynaldo Bignone na 20 lat więzienia. Wyroki słyszy też 14 innych oskarżonych.{3}{6}{7}{17} Urugwajczyk Manuel Cordero dostaje 25 lat, podaje BBC.{17} Sędziowie po raz pierwszy uznają Kondora za ponadgraniczny spisek, pisze „The Guardian”.{21}",
+          "W Rzymie sprawę zaczęło w 1999 roku sześć kobiet, bliskich ofiar, przypomina Lessa.{33}{34} W 2019 roku sąd apelacyjny skazał 24 osoby na dożywocie.{21}{34}{35} Dwa lata później włoski sąd najwyższy ostatecznie utrzymał dożywocie dla czternastu.{32}{33}{36}"
         ]
       }
     ]
@@ -268,9 +388,11 @@
   "liczby": {
     "tytul": "Ile było ofiar Kondora",
     "wstep": [
-      "Francesca Lessa pisze, że urzędowej listy ofiar nie ma, bo wszystko było tajne.{10}"
+      "Francesca Lessa, badaczka procesów Kondora, pisze, że urzędowej listy ofiar nie ma, bo wszystko było tajne.{10}"
     ],
-    "poWykresie": [],
+    "poWykresie": [
+      "Na liście UNESCO najwięcej jest Urugwajczyków: 177. Dalej są Argentyńczycy (72) i Chilijczycy (64).{3}{17} Dinges doliczył się 384 zabitych i 270 ocalałych. Wśród ofiar było 38 dzieci.{5}"
+    ],
     "tabela": {
       "tytul": "Co podają źródła",
       "naglowki": [
@@ -286,8 +408,8 @@
         ],
         [
           "John Dinges",
-          "654{14}",
-          "lata 1976–1980{14}"
+          "654{5}{14}",
+          "lata 1973–1981{5}"
         ],
         [
           "Francesca Lessa",
@@ -305,7 +427,7 @@
       {
         "imie": "Manuel Contreras",
         "kto": "szef chilijskiej DINA",
-        "tekst": "Wymyślił Kondora. Został za to skazany.{10}{14}{19}"
+        "tekst": "Wymyślił Kondora i słuchał tylko Pinocheta.{4}{14}{37} Po powrocie demokracji chilijski sąd skazał go za zabójstwo Leteliera.{4}{14}{37} W 1975 roku był krótko na liście płac CIA, a w 2015 roku zmarł w więzieniu, podaje National Security Archive.{37}"
       },
       {
         "imie": "Orlando Letelier",
@@ -315,32 +437,69 @@
       {
         "imie": "Enrique Rodríguez Larreta",
         "kto": "urugwajski dziennikarz",
-        "tekst": "Pojechał do Buenos Aires szukać porwanego syna. Sam trafił do Automotores Orletti. Przeżył i zeznawał.{8}{9}{10}"
+        "tekst": "Przeżył trzy tajne więzienia. W 1977 roku zeznawał w Londynie przed Amnesty International, organizacją broniącą praw człowieka, pisze Lessa.{10} Według „Página/12” sam odnalazł potem budynek warsztatu.{9}"
+      },
+      {
+        "imie": "Martín Almada",
+        "kto": "paragwajski prawnik i nauczyciel",
+        "tekst": "W 1974 roku policja puszczała jego żonie przez telefon odgłosy tortur. Potem skłamała, że mąż nie żyje. Celestina Pérez zmarła na zawał, miała 33 lata, podaje „La Nación”.{29} Almada zmarł w 2024 roku.{29}{30}"
+      },
+      {
+        "imie": "Lilián Celiberti",
+        "kto": "działaczka z Urugwaju",
+        "tekst": "Wyszła z więzienia w listopadzie 1983 roku. W 1984 roku złożyła z Rodríguezem pierwszy w Urugwaju pozew o zbrodnie Kondora, pisze Lessa.{10}{23} We wrześniu 2025 roku dwaj oficerowie dostali za to porwanie po 12 lat.{10}"
+      },
+      {
+        "imie": "Michael Townley",
+        "kto": "Amerykanin w służbie DINA",
+        "tekst": "Według WSWS to on zbudował bombę, która zabiła Leteliera. W 1978 roku Chile wydało go Amerykanom.{4}{38} Odsiedział pięć lat i dostał ochronę dla świadków, piszą WSWS i Truthout.{4}{19}"
       }
+    ]
+  },
+  "dokument": {
+    "tytul": "„Ta organizacja nazywa się KONDOR”",
+    "opis": "Protokół narady w Santiago z 28 listopada 1975 r. i dwa zdania z umowy o oddziale Teseo. Tłumaczenie z angielskiego przekładu na potrzeby teczki.{13}{14}{22}",
+    "fragmenty": [
+      "Ta organizacja będzie się nazywać KONDOR. Zatwierdzono jednogłośnie wniosek delegacji Urugwaju, dla uczczenia kraju gospodarza.",
+      "Ostateczny wybór celu nastąpi przez głosowanie, zwykłą większością.",
+      "To zadanie zespołu operacyjnego, który (A) przechwyci cel, (B) wykona operację i (C) ucieknie."
     ]
   },
   "ocena": {
     "tytul": "Co wiemy na pewno, a co jest sporne",
     "pewne": [
       "Kondora założyły służby pięciu państw w listopadzie 1975 roku w Santiago.{10}{14}{17}{18}",
-      "Letelier i Moffitt zginęli od bomby w Waszyngtonie.{11}{15}{17}{18}{19}",
-      "CIA wiedziała o Kondorze już w 1976 roku.{11}{12}{14}{15}"
+      "Letelier i Moffitt zginęli od bomby w Waszyngtonie.{15}{18}{19}",
+      "CIA wiedziała o Kondorze już w 1976 roku.{12}{14}{15}"
     ],
     "sporne": [
       {
         "pytanie": "Jaka była rola USA?",
-        "odpowiedz": "Peter Kornbluh pisze, że USA nie stworzyły Kondora, ale o nim wiedziały.{14} Inni autorzy mówią o zachęcie i pomocy.{12}{18}{19}"
+        "odpowiedz": "Peter Kornbluh z National Security Archive pisze, że USA nie stworzyły Kondora, ale o nim wiedziały.{14} Badaczka J. Patrice McSherry widzi zachętę i pomoc amerykańskiego wojska i wywiadu.{12} Są też słowa samego Kissingera. W czerwcu 1976 roku powiedział szefowi dyplomacji Argentyny: „Jeśli są rzeczy, które trzeba zrobić, zróbcie je szybko”. Dodał, że trzeba też szybko wrócić do normalnych procedur.{16}{22}"
       },
       {
         "pytanie": "Dlaczego nie ostrzeżono na czas?",
-        "odpowiedz": "Amerykańscy dyplomaci mieli przestrzec dyktatury przed zamachami za granicą. 16 września 1976 roku Henry Kissinger to odwołał. Pięć dni później zginął Letelier.{4}{5}{16}{18}"
+        "odpowiedz": "Dinges wskazuje opór ambasadora i raporty, że plan zabójstw w Europie słabnie. Uważa, że zamachowi można było zapobiec.{5} CIA ostrzegła za to Francję i Portugalię, podaje Kornbluh.{14}"
+      },
+      {
+        "pytanie": "Czy zamach zlecił Pinochet?",
+        "odpowiedz": "CIA uznała w 1987 roku, że „osobiście wydał rozkaz”.{14}{38} Pinochet zmarł w 2006 roku. Stawiano mu zarzuty łamania praw człowieka, ale wyroku nie było, podaje National Security Archive.{37}"
+      },
+      {
+        "pytanie": "Kiedy skończył się Kondor?",
+        "odpowiedz": "Lessa podaje koniec 1978 roku i dodaje, że Argentyna współpracowała z sąsiadami do początku 1981 roku.{10} Według „Guardiana” sieć rozbił spór Chile i Argentyny o granicę na morzu.{21}"
+      },
+      {
+        "pytanie": "Kiedy znaleziono archiwum?",
+        "odpowiedz": "Gazety z Paragwaju piszą o 22 grudnia 1992 roku.{29}{30} We wniosku do UNESCO są dni 23 i 24 grudnia, a Dinges podaje rok 1993.{11}{28}"
       }
     ]
   },
   "dzis": {
     "tytul": "Dziś",
     "tekst": [
-      "Procesy trwają nadal. Według Franceski Lessy skazano już ponad 100 osób.{10}"
+      "Procesy trwają nadal. Według Franceski Lessy było ich 50 i skazano już ponad 100 osób.{10}",
+      "Archiwum terroru leży w Pałacu Sprawiedliwości w Asunción.{11}{28}{31}"
     ]
   },
   "mapa": {
@@ -449,6 +608,116 @@
         "opis": "Institute for Policy Studies, „Memorial Letelier Moffitt”, 2005, Wikimedia Commons, CC BY 2.0.",
         "link": "https://commons.wikimedia.org/wiki/File:Memorial_Letelier_Moffitt.jpg",
         "jezyk": ""
+      },
+      {
+        "opis": "„Operation Condor: the cold war conspiracy that terrorised South America”, „The Guardian”, 2020.",
+        "link": "https://www.theguardian.com/news/2020/sep/03/operation-condor-the-illegal-state-network-that-terrorised-south-america",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Operation Condor Verdict: GUILTY!”, National Security Archive, 2016.",
+        "link": "https://nsarchive.gwu.edu/briefing-book/southern-cone/2016-05-27/operation-condor-verdict-guilty",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„The Operation Condor files: Brazilian journalists exposed a black op”, „Buenos Aires Herald”.",
+        "link": "https://buenosairesherald.com/human-rights/the-operation-condor-files-brazilian-journalists-exposed-a-black-op-that-changed-a-dissidents-fate",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Militares uruguaios são presos por participarem de sequestros em Porto Alegre após 44 anos”, „Brasil de Fato”, 2022.",
+        "link": "https://www.brasildefato.com.br/2022/12/12/militares-uruguaios-sao-presos-por-participarem-de-sequestros-em-porto-alegre-apos-44-anos/",
+        "jezyk": "port."
+      },
+      {
+        "opis": "„Reluctant Partner”, Human Rights Watch, 2001, rozdział o Kondorze.",
+        "link": "https://www.hrw.org/reports/2001/argentina/argen1201-09.htm",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Se cumplen 50 años del asesinato de Zelmar Michelini”, „Tiempo Argentino”, 2026.",
+        "link": "https://www.tiempoar.com.ar/ta_article/asesinato-zelmar-michelini/",
+        "jezyk": "hiszp."
+      },
+      {
+        "opis": "Artykuł o śledztwie w sprawie Micheliniego i Gutiérreza Ruiza, „Página/12”, 2002.",
+        "link": "https://www.pagina12.com.ar/diario/elpais/1-13215-2002-11-21.html",
+        "jezyk": "hiszp."
+      },
+      {
+        "opis": "„Archives of Terror”, wniosek Paragwaju do rejestru UNESCO „Pamięć Świata” (PDF).",
+        "link": "https://media.unesco.org/sites/default/files/webform/mow001/paraguay_terror.pdf",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Se cumplen 32 años del hallazgo del »Archivo del Terror«”, „La Nación” (Paragwaj), 2024.",
+        "link": "https://www.lanacion.com.py/pais/2024/12/22/paraguay-en-la-historia-se-cumplen-32-anos-del-hallazgo-del-archivo-del-terror/",
+        "jezyk": "hiszp."
+      },
+      {
+        "opis": "Artykuł o odkryciu Archiwum terroru, „ABC Color”.",
+        "link": "https://www.abc.com.py/nacionales/2025/12/22/se-cumplen-33-anos-de-la-llamada-que-desenterro-los-archivos-del-terror-en-paraguay/",
+        "jezyk": "hiszp."
+      },
+      {
+        "opis": "„30 años del hallazgo del Archivo del Terror”, „Última Hora”, 2022.",
+        "link": "https://www.ultimahora.com/30-anos-del-hallazgo-del-archivo-del-terror-n3039120",
+        "jezyk": "hiszp."
+      },
+      {
+        "opis": "„Italian court orders life sentences for Operation Condor torturers”, „il manifesto”, 2021.",
+        "link": "https://global.ilmanifesto.it/in-a-historic-sentence-italian-court-orders-life-sentences-for-operation-condor-torturers",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Cadena perpetua en Italia para 14 torturadores del plan Cóndor”, „Ara”, 2021.",
+        "link": "https://es.ara.cat/internacional/cadena-perpetua-italia-14-torturadores-plan-condor_1_4049773.html",
+        "jezyk": "hiszp."
+      },
+      {
+        "opis": "F. Lessa o wyroku w Rzymie, JusticeInfo.net, 2020.",
+        "link": "https://www.justiceinfo.net/en/43584-operation-condor-responsibility-middle-rank.html",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Italy Court Sentences 24 People to Life for Operation Condor”, Voice of America za agencją AP, 2019.",
+        "link": "https://www.voanews.com/americas/italy-court-sentences-24-people-life-operation-condor",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Artykuł o końcu procesu w Rzymie, „Jacobin”, 2021.",
+        "link": "https://jacobin.com/2021/07/operation-condor-us-intervention-juntas-military-dictatorships-jorge-nestor-troccoli-trial-italy",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Dokumenty o DINA, National Security Archive, 2024.",
+        "link": "https://nsarchive.gwu.edu/briefing-book/chile/2024-06-18/pinochet-regime-declassified",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "P. Kornbluh, „El caso Letelier-Moffitt cumple 50 años”, CIPER, 2026.",
+        "link": "https://www.ciperchile.cl/2026/09/21/el-caso-letelier-moffitt-cumple-50-anos-el-veredicto-de-la-historia-sobre-el-papel-de-pinochet/",
+        "jezyk": "hiszp."
+      },
+      {
+        "opis": "Wspomnienie ambasadora George’a Landaua, Association for Diplomatic Studies and Training.",
+        "link": "https://adst.org/?p=6136",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "J. Dinges, „Ghosts of Sheridan Circle”, recenzja, „ReVista”, Uniwersytet Harvarda, 2020.",
+        "link": "https://revista.drclas.harvard.edu/ghosts-of-sheridan-circle",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Dokumenty o Armandzie Fernándezie Lariosie, National Security Archive.",
+        "link": "https://nsarchive.gwu.edu/node/4882",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Zdjęcie: Ginés90, „Automotores Orletti”, 2014, Wikimedia Commons, CC BY-SA 3.0.",
+        "link": "https://commons.wikimedia.org/wiki/File:Automotores_Orletti.jpg",
+        "jezyk": "hiszp."
       }
     ]
   }

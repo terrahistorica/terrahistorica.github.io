@@ -4,15 +4,15 @@
   "podtytul": "Bomba, która wybuchła mocniej, niż obliczono, i śnieg, który nie był śniegiem",
   "data": "1 marca 1954",
   "miejsce": "Atol Bikini, Wyspy Marshalla",
-  "minuty": 3,
+  "minuty": 9,
   "obraz": {
     "plik": "wybuch.jpg",
     "alt": "Ogromna chmura po wybuchu bomby wodorowej nad oceanem",
     "podpis": "Wybuch Castle Bravo, 1 marca 1954 r.{13}"
   },
   "wstep": [
-    "Atol Bikini na Pacyfiku, 1 marca 1954 roku, 6.45 rano. Amerykanie odpalają bombę wodorową.{8}{9}{10}{11} Ma być potężna. Okazuje się dwa i pół raza potężniejsza.{8}{9}{10}{11}",
-    "Kilka godzin później na zamieszkany atol Rongelap zaczyna padać biały pył. Dzieci biorą go za śnieg.{8}{9}{10}{11}"
+    "Atol Bikini na Pacyfiku, 1 marca 1954 roku, 6.45 rano. Amerykanie odpalają bombę wodorową.{9}{15}{16} Ma być potężna. Okazuje się dwa i pół raza potężniejsza.{8}{9}{10}{11}",
+    "Kilka godzin później na zamieszkany atol Rongelap zaczyna padać biały pył. Dzieci biorą go za śnieg.{7}{9}{10}{11}"
   ],
   "przebieg": {
     "tytul": "Od błysku do protestów",
@@ -83,47 +83,226 @@
             "podpis": "gora"
           }
         ]
+      },
+      {
+        "id": "atole",
+        "tytul": "Atole na wschód od Bikini",
+        "opis": "Mapa północnych Wysp Marshalla: atole Bikini, Ailinginae, Rongelap, Rongerik, Ailuk i Utirik oraz baza na atolu Kwajalein",
+        "uwaga": "Atole są za małe, żeby pokazać ich kształt w tej skali. Linie pokazują kierunek, nie dokładny kurs.",
+        "obszar": [
+          163.5,
+          7.6,
+          171.5,
+          13.2
+        ],
+        "rok": 1954,
+        "kraj": 740,
+        "rzekiDo": 4,
+        "rzekiGlowne": [],
+        "trasy": [
+          {
+            "id": "opad",
+            "pogladowa": true,
+            "punkty": [
+              [
+                11.6,
+                165.4
+              ],
+              [
+                11.3,
+                166.8
+              ],
+              [
+                11.35,
+                167.45
+              ],
+              [
+                11.23,
+                169.85
+              ]
+            ]
+          },
+          {
+            "id": "przesiedlenie",
+            "pogladowa": true,
+            "punkty": [
+              [
+                11.6,
+                165.4
+              ],
+              [
+                11.9,
+                166.5
+              ],
+              [
+                11.4,
+                167.45
+              ]
+            ]
+          },
+          {
+            "id": "ewakuacja",
+            "pogladowa": true,
+            "punkty": [
+              [
+                11.2,
+                166.8
+              ],
+              [
+                8.72,
+                167.73
+              ]
+            ]
+          }
+        ],
+        "punkty": [
+          {
+            "nazwa": "Bikini",
+            "lat": 11.6,
+            "lng": 165.4,
+            "podpis": "gora",
+            "cel": true
+          },
+          {
+            "nazwa": "Ailinginae",
+            "lat": 11.13,
+            "lng": 166.4,
+            "podpis": "dol"
+          },
+          {
+            "nazwa": "Rongelap",
+            "lat": 11.3,
+            "lng": 166.8,
+            "podpis": "gora"
+          },
+          {
+            "nazwa": "Rongerik",
+            "lat": 11.35,
+            "lng": 167.45,
+            "podpis": "prawo"
+          },
+          {
+            "nazwa": "Utirik",
+            "lat": 11.23,
+            "lng": 169.85,
+            "podpis": "gora"
+          },
+          {
+            "nazwa": "Ailuk",
+            "lat": 10.3,
+            "lng": 169.97,
+            "podpis": "lewo"
+          },
+          {
+            "nazwa": "Kwajalein",
+            "lat": 8.72,
+            "lng": 167.73,
+            "podpis": "prawo"
+          }
+        ]
+      },
+      {
+        "id": "lancuch",
+        "tytul": "Droga jednej wiadomości",
+        "opis": "Schemat drogi wiadomości z atolu Rongerik do ewakuacji Amerykanów",
+        "uwaga": "Godziny za raportem agencji DTRA.{16}",
+        "schemat": [
+          {
+            "nazwa": "Rongerik, 14.50",
+            "opis": "Wskazówka miernika wychodzi poza skalę."
+          },
+          {
+            "nazwa": "Eniwetok, 15.43",
+            "opis": "Baza odbiera meldunek."
+          },
+          {
+            "nazwa": "Dowództwo",
+            "opis": "Dalsze wiadomości utykają na około 12 godzin."
+          },
+          {
+            "nazwa": "Rongerik, 2 marca",
+            "opis": "Samolot zabiera Amerykanów.",
+            "cel": true
+          }
+        ]
       }
     ],
     "kroki": [
       {
-        "kiedy": "Przed 1 marca",
-        "tytul": "Próba i wiatr",
-        "plansza": "pacyfik",
+        "kiedy": "marzec 1946",
+        "tytul": "Wyspa „dla dobra ludzkości”",
+        "plansza": "atole",
+        "trasy": [
+          "przesiedlenie"
+        ],
+        "punkty": [
+          "Bikini",
+          "Rongerik"
+        ],
+        "tekst": [
+          "Po wojnie USA wybierają Bikini na poligon atomowy. Wywożą stamtąd 167 mieszkańców.{7}{19}{24}",
+          "Według „Arms Control Today” komodor Ben Wyatt przychodzi do nich w niedzielę po nabożeństwie. Przed kamerami prosi o atol „dla dobra ludzkości”. Słyszy, że „wszystko jest w rękach Boga”.{7}",
+          "Według tego samego pisma prezydent Truman wybrał Bikini już miesiąc wcześniej. Wyspiarze trafiają na Rongerik, gdzie brakuje jedzenia i wody.{7}"
+        ]
+      },
+      {
+        "kiedy": "przed 1 marca 1954",
+        "tytul": "Bomba o nazwie „Krewetka”",
+        "plansza": "atole",
         "punkty": [
           "Bikini"
         ],
         "tekst": [
-          "Bomba nazywa się „Shrimp”, czyli krewetka. Jej paliwem jest stały związek litu, dlatego nadaje się do przewożenia samolotem.{9}{10}{11}"
+          "Bomba nazywa się „Shrimp”, czyli krewetka. Jej paliwem jest stały związek litu, dlatego nadaje się do przewożenia samolotem.{9}{10}{11} Waży ponad 10 ton.{9}{10}{12}",
+          "Według National Security Archive tym razem wojsko nie przygotowuje ewakuacji sąsiednich atoli. Prośba o taką gotowość zostaje odrzucona jako zbędna.{17}"
+        ],
+        "obraz": {
+          "plik": "bomba-shrimp.jpg",
+          "alt": "Metalowy walec bomby na stojaku w betonowym pomieszczeniu",
+          "podpis": "Bomba „Shrimp” przed próbą, 1954 r.{22}"
+        }
+      },
+      {
+        "kiedy": "noc przed próbą",
+        "tytul": "Ostatnia prognoza",
+        "plansza": "atole",
+        "punkty": [
+          "Bikini",
+          "Rongelap"
+        ],
+        "tekst": [
+          "Prognozy wiatru się pogarszają.{5}{7}{9} Na wysokości 6 kilometrów wieje w stronę Rongelapu, pisze Nic Maclellan.{5} Dowódca operacji, generał Percy Clarkson, nie odwołuje próby.{5}{7}{9}",
+          "Według raportu agencji Pentagonu DTRA na odprawie zapewniono, że na zamieszkane atole nic nie spadnie.{16} Naukowy szef operacji Alvin Graves napisał potem, że wolałby odpalać bomby przy dobrej pogodzie, niż „planować wybuch na przykład na 1 marca”.{16}"
         ]
       },
       {
         "kiedy": "1 marca, 6.45",
         "tytul": "Piętnaście megaton",
-        "plansza": "pacyfik",
+        "plansza": "atole",
         "punkty": [
           "Bikini"
         ],
         "tekst": [
-          "Wybuch ma moc 15 megaton, około tysiąca bomb z Hiroszimy.{8}{9}{10}{11} Naukowcy spodziewali się pięciu, sześciu megaton. Nie docenili jednej z odmian litu w paliwie.{8}{9}{10}{11}",
-          "To do dziś najsilniejszy wybuch jądrowy w historii USA.{9}{10}{12}"
+          "Wybuch ma moc 15 megaton, około tysiąca bomb z Hiroszimy.{8}{9}{10}{11} Naukowcy spodziewali się pięciu, sześciu megaton.{8}{10}{11} Według National Security Archive uznali jedną z odmian litu w paliwie za bierną. Ona też zasiliła wybuch.{17}",
+          "Chmura sięga około 40 kilometrów.{7}{9}{10} W rafie zostaje krater szeroki na blisko 2 kilometry.{9}{10}{11} To do dziś najsilniejszy wybuch jądrowy w historii USA.{7}{9}{10}{12}"
         ]
       },
       {
-        "kiedy": "1 marca, kutr rybacki",
+        "kiedy": "1 marca, kuter rybacki",
         "tytul": "Słońce na zachodzie",
         "plansza": "pacyfik",
         "punkty": [
           "Bikini"
         ],
         "tekst": [
-          "Kuter „Szczęśliwy Smok” łowi tuńczyki kilkadziesiąt mil od Bikini. Rybacy widzą błysk, a potem spada na nich lepki pył.{10}{11}{12}"
+          "Kuter „Szczęśliwy Smok” łowi tuńczyki około 130 kilometrów na wschód od Bikini.{9}{10}{11}{16} „Słońce wschodzi na zachodzie!”, krzyczy jeden z rybaków. Tak opisuje to pismo „Distillations”.{12}",
+          "Po kilku godzinach na pokład spada lepki, biały pył.{10}{11}{12} „Stopy załogi zostawiały ślady na pokładzie”, czytamy w „Distillations”. Rybacy wyciągają liny i ruszają do domu.{11}{12}"
         ]
       },
       {
         "kiedy": "1 marca, przed południem",
         "tytul": "Biały pył",
-        "plansza": "pacyfik",
+        "plansza": "atole",
         "trasy": [
           "opad"
         ],
@@ -132,23 +311,53 @@
           "Rongelap"
         ],
         "tekst": [
-          "Około pięciu godzin po wybuchu pył zasypuje Rongelap. Dzieci się nim bawią, niektórzy go jedzą.{9}{10}{11} Nikt nie powiedział mieszkańcom, co to jest.{9}{10}{11}"
+          "Około pięciu godzin po wybuchu pył zasypuje Rongelap.{9}{11}{16} Dzieci się nim bawią, niektórzy go jedzą.{7}{9}{10} Nikt nie powiedział mieszkańcom, co to jest.{7}{9}{10}",
+          "Nauczyciel Billiet Edmond wspominał, że o 11.30 skończył lekcje i wyszedł z uczniami prosto w sypiący się proszek. Zielone liście palm robiły się białe.{16}",
+          "Według raportu DTRA miejscowy uzdrowiciel Jabwe sam z siebie zabronił pić skażoną wodę.{16}"
         ],
         "obraz": {
           "plik": "mapa-opadu.jpg",
           "alt": "Archiwalna mapa z zaznaczonym zasięgiem opadu od Bikini na wschód",
-          "podpis": "Mapa opadu po Castle Bravo.{14}"
+          "podpis": "Mapa opadu po Castle Bravo. Opad ciągnie się od Bikini na wschód. Linie łączą miejsca o tej samej sile promieniowania.{14}"
         }
+      },
+      {
+        "kiedy": "1 marca, 14.50",
+        "tytul": "Miernik poza skalą",
+        "plansza": "lancuch",
+        "tekst": [
+          "Na atolu Rongerik siedzi 28 amerykańskich żołnierzy, głównie obserwatorów pogody.{5}{15}{17} Mają miernik promieniowania. Osiem godzin po wybuchu wskazówka wychodzi poza skalę, podaje raport DTRA. Sierżant nazywa urządzenie „jednym zwariowanym rejestratorem”.{16}",
+          "Komitet ACHRE, który w latach 90. badał amerykańskie doświadczenia z promieniowaniem na ludziach, pytał, dlaczego po takim sygnale nikt nie zareagował od razu.{15} Amerykanów zabrano z Rongeriku 2 marca. Kazano im wcześniej siedzieć w metalowych budynkach, podają raport DTRA i „Arms Control Today”.{7}{16}"
+        ]
       },
       {
         "kiedy": "3 marca",
         "tytul": "Ewakuacja po dwóch dniach",
-        "plansza": "pacyfik",
+        "plansza": "atole",
+        "trasy": [
+          "ewakuacja"
+        ],
         "punkty": [
-          "Rongelap"
+          "Rongelap",
+          "Kwajalein"
         ],
         "tekst": [
-          "Mieszkańców Rongelapu zabrano dopiero po dwóch dniach.{8}{9}{11} Wielu miało już objawy choroby popromiennej.{9}{10}{11}"
+          "Przełożony Rongelapu John Anjain opowiadał, że 2 marca przyleciało dwóch Amerykanów. Obejrzeli atol i odlecieli bez ostrzeżenia.{7}",
+          "Mieszkańców Rongelapu zabrano dopiero po dwóch dniach.{8}{9}{11} Wielu miało już objawy choroby popromiennej.{7}{11}{18} Każdy mógł wziąć tylko małą torbę, bo maty i kosze były skażone, wynika z meldunku wojska.{17}",
+          "Mieszkańców atolu Ailuk zostawiono na miejscu. Według komitetu ACHRE wojsko uznało, że wywiezienie 400 ludzi to za duży wysiłek wobec ryzyka.{15}{16}"
+        ]
+      },
+      {
+        "kiedy": "8 marca",
+        "tytul": "Projekt 4.1",
+        "plansza": "atole",
+        "punkty": [
+          "Kwajalein"
+        ],
+        "tekst": [
+          "Ewakuowani trafiają do bazy na Kwajalein. Lekarze leczą ich i zarazem badają, jak promieniowanie działa na ludzi. To Projekt 4.1.{7}{9}{17}",
+          "Komitet ACHRE cytuje rozkaz: „z powodu możliwej niekorzystnej reakcji opinii publicznej” personel ma o badaniu milczeć.{15}",
+          "Według komitetu włosy straciło około 90 procent napromieniowanych dzieci i 30 procent dorosłych.{15}"
         ]
       },
       {
@@ -162,8 +371,53 @@
           "Yaizu"
         ],
         "tekst": [
-          "„Szczęśliwy Smok” wraca do Yaizu z całą chorą załogą.{8}{10}{12} Jeden z 23 rybaków umiera.{8}{10}{12}",
-          "Wybuchają protesty na całym świecie.{8}{9}{10}"
+          "„Szczęśliwy Smok” wraca do Yaizu z całą chorą załogą.{12}{16}{17} Właściciel statku od razu wysyła rybaków do szpitala, podaje „Distillations”. Biofizyk Yasushi Nishiwaki przykłada licznik do ludzi i do ryb.{12}",
+          "Część tuńczyków trafiła już do sklepów. „Distillations” pisze, że do końca czerwca Japończycy zniszczyli ponad 180 ton skażonych ryb.{12}"
+        ],
+        "obraz": {
+          "plik": "badanie-tunczykow.jpg",
+          "alt": "Ludzie w fartuchach pochylają się nad dużymi rybami w drewnianych skrzyniach",
+          "podpis": "Zespół Yasushiego Nishiwakiego bada tuńczyki w Yaizu, marzec 1954 r.{23}"
+        }
+      },
+      {
+        "kiedy": "31 marca",
+        "tytul": "„Zdrowi i szczęśliwi”",
+        "plansza": "pacyfik",
+        "punkty": [
+          "Bikini",
+          "Yaizu"
+        ],
+        "tekst": [
+          "Lewis Strauss, szef Komisji Energii Atomowej, staje przed dziennikarzami. O wyspiarzach mówi, że wydali mu się „zdrowi i szczęśliwi”. Przytaczają to „Bulletin of the Atomic Scientists” i National Security Archive.{11}{17} Według tych samych źródeł na pytanie o bombę wodorową odpowiada, że może zniszczyć każde miasto, także Nowy Jork.{8}{11}",
+          "Wybuchają protesty na całym świecie.{8}{9}{12} Premier Indii Jawaharlal Nehru wzywa do wstrzymania prób.{5}{9}{10}{12}"
+        ]
+      },
+      {
+        "kiedy": "kwiecień–wrzesień 1954",
+        "tytul": "Prośba do ONZ i śmierć radiotelegrafisty",
+        "plansza": "pacyfik",
+        "punkty": [
+          "Bikini",
+          "Yaizu"
+        ],
+        "tekst": [
+          "20 kwietnia nauczyciele i wodzowie z Wysp Marshalla proszą ONZ o natychmiastowe przerwanie prób. O ziemi piszą, że jest „samym życiem ludzi”. Przytaczają to Maclellan i National Security Archive.{5}{8}",
+          "We wrześniu umiera Aikichi Kuboyama, jeden z 23 rybaków.{2}{12}{16}"
+        ]
+      },
+      {
+        "kiedy": "1957–1985",
+        "tytul": "Powrót i druga ucieczka",
+        "plansza": "atole",
+        "punkty": [
+          "Rongelap",
+          "Kwajalein"
+        ],
+        "tekst": [
+          "W 1957 roku Komisja Energii Atomowej uznaje Rongelap za bezpieczny. Mieszkańcy wracają.{7}{9}{11}{15} Komitet ACHRE cytuje raport z tego roku: ich pobyt na wyspie „dostarczy najcenniejszych danych o promieniowaniu u ludzi”.{15}",
+          "Z czasem pojawiają się choroby tarczycy. „Bulletin of the Atomic Scientists” podaje, że do 1981 roku guzki wycięto 18 z 19 osób napromieniowanych jako dzieci i nastolatki.{11}",
+          "W 1985 roku mieszkańców wywozi statek Greenpeace „Rainbow Warrior”, bo boją się promieniowania.{8}{9}{11}"
         ]
       }
     ]
@@ -173,8 +427,49 @@
     "wstep": [],
     "poWykresie": [
       "Dwa opracowania podają, że skażony pył spadł na około 7000 mil kwadratowych, czyli ponad 18 tysięcy kilometrów kwadratowych. Trzecie pisze o ponad 11 tysiącach.{5}{9}{10}",
-      "W latach 1946–1958 USA przeprowadziły na Wyspach Marshalla 67 prób jądrowych.{6}{7}{9}{10}"
-    ]
+      "W latach 1946–1958 USA przeprowadziły na Wyspach Marshalla 67 prób jądrowych.{6}{7}{9}{10} Amerykańscy naukowcy oszacowali w 2010 roku, że wszystkie te próby wywołają wśród wyspiarzy około 170 dodatkowych zachorowań na raka.{9}{18}"
+    ],
+    "tabela": {
+      "tytul": "Kto znalazł się pod opadem",
+      "naglowki": [
+        "Miejsce",
+        "Ludzie",
+        "Kiedy ich zabrano"
+      ],
+      "wiersze": [
+        [
+          "Rongelap",
+          "64{18}",
+          "3 marca"
+        ],
+        [
+          "Ailinginae",
+          "18{18}",
+          "3 marca"
+        ],
+        [
+          "Rongerik (Amerykanie)",
+          "28{15}",
+          "2 marca"
+        ],
+        [
+          "Utirik",
+          "157{18}",
+          "4 marca{16}"
+        ],
+        [
+          "Ailuk",
+          "około 400{15}",
+          "wcale"
+        ],
+        [
+          "Kuter „Szczęśliwy Smok”",
+          "23{15}",
+          "wrócili sami 14 marca"
+        ]
+      ],
+      "uwaga": "Raport DTRA podaje dla Utiriku 154 osoby.{16}"
+    }
   },
   "ludzie": {
     "tytul": "Ludzie",
@@ -183,17 +478,27 @@
       {
         "imie": "Matashichi Ōishi",
         "kto": "dwudziestoletni rybak ze „Szczęśliwego Smoka”",
-        "tekst": "Po latach opisał błysk na zachodnim niebie i pył, w którym zostawały ślady stóp.{12}"
+        "tekst": "Po latach opisał żółty błysk w bulaju i niebo w barwach zachodu słońca.{9} Według „Distillations” zachorował na raka wątroby, a jego pierwsze dziecko urodziło się martwe. Wykładał przeciw broni jądrowej aż do śmierci w 2021 roku.{12}"
+      },
+      {
+        "imie": "Aikichi Kuboyama",
+        "kto": "radiotelegrafista kutra, 40 lat",
+        "tekst": "Raport DTRA podaje, że dostał co najmniej 73 transfuzje krwi i osocza.{16} „The New York Times” nazwał go pierwszą ofiarą bomby wodorowej, pisze „Distillations”.{12} Wdowa dostała od rządu USA czek na milion jenów, czyli 2800 dolarów, podaje National Security Archive.{8}"
+      },
+      {
+        "imie": "Lemeyo Abon",
+        "kto": "czternastolatka z Rongelapu",
+        "tekst": "Opowiadała Maclellanowi, że następnego dnia dziewczynkom wypadły włosy. Śmiały się z siebie: „Wyglądasz jak łysy staruszek!”. „Ale w sercach było nam smutno”, dodała.{5}"
       },
       {
         "imie": "Jeton Anjain",
         "kto": "minister zdrowia i senator Wysp Marshalla",
-        "tekst": "Zeznał, że dzieci bawiły się w „śniegu” i go jadły. Tak samo opisują to inne opracowania.{7}{9}{10}"
+        "tekst": "Zeznał, że dzieci bawiły się w „śniegu” i go jadły. Potwierdzają to inne opracowania.{7}{9}{10}"
       },
       {
         "imie": "Lewis Strauss",
         "kto": "szef amerykańskiej Komisji Energii Atomowej",
-        "tekst": "„Bulletin of the Atomic Scientists” cytuje jego słowa z konferencji prasowej: wyspiarze wydali mu się „zdrowi i szczęśliwi”.{11} Twierdził, że wyspiarzy ewakuowano „natychmiast”. Naprawdę zabrano ich dopiero po dwóch dniach.{5}{7}{8}{9}"
+        "tekst": "Twierdził, że wyspiarzy ewakuowano „natychmiast”. Naprawdę zabrano ich dopiero po dwóch dniach.{5}{7}{8}{9} Lekarz Eugene Cronkite skarżył mu się na kłamstwa w prasie o skutkach opadu. Wspominał, że usłyszał: „Młody człowieku, nikt nie czyta wczorajszych gazet”.{15}"
       }
     ]
   },
@@ -201,7 +506,7 @@
     "tytul": "„Dzieci bawiły się w śniegu”",
     "opis": "Zeznanie Jetona Anjaina, senatora Wysp Marshalla. Cytat za Atomic Heritage Foundation, tłumaczenie na potrzeby teczki.{9}",
     "fragmenty": [
-      "Około pięciu godzin po wybuchu na Rongelap zaczął spadać radioaktywny pył. W ciągu kilku godzin atol pokryła drobna, biała, podobna do proszku substancja. Nikt nie wiedział, że to opad promieniotwórczy. Dzieci bawiły się w „śniegu”. Jadły go."
+      "Około pięciu godzin po wybuchu na Rongelap zaczął spadać radioaktywny pył. W ciągu kilku godzin atol pokryła drobna, biała, podobna do proszku substancja. Nikt nie wiedział, że to opad promieniotwórczy. Dzieci bawiły się w »śniegu«. Jadły go."
     ]
   },
   "ocena": {
@@ -212,24 +517,33 @@
     ],
     "sporne": [
       {
+        "pytanie": "Czy zawinił wiatr?",
+        "odpowiedz": "Strauss tłumaczył, że wiatr zboczył z prognozowanego kierunku. Raport DTRA przytacza notatkę Clarksona i Gravesa: prognoza wiatru była „w zasadzie trafna”, błędne było założenie, że pył z górnej części chmury nie spadnie w pobliżu.{16} Trzy opracowania zarzucają dowódcom, że mimo gorszych prognoz odpalili bombę.{5}{7}{9}"
+      },
+      {
+        "pytanie": "Czy kuter wpłynął do zakazanej strefy?",
+        "odpowiedz": "Strauss twierdził, że tak. National Security Archive, „Distillations” i raport DTRA umieszczają kuter poza strefą.{8}{12}{16}"
+      },
+      {
         "pytanie": "Co zabiło Aikichiego Kuboyamę?",
         "odpowiedz": "Jedni piszą o chorobie popromiennej, inni o chorobie wątroby, być może pogłębionej napromieniowaniem. Strona amerykańska wskazywała na zakażenie po transfuzji krwi.{2}{3}{8}{10}"
       },
       {
         "pytanie": "Czy badano ludzi bez ich zgody?",
-        "odpowiedz": "Zaraz po próbie ruszył program medyczny, Projekt 4.1. Autorzy trzech opracowań piszą, że wyspiarzy badano bez ich świadomej zgody.{5}{7}{9}"
+        "odpowiedz": "Autorzy trzech opracowań piszą, że wyspiarzy badano bez ich świadomej zgody.{5}{7}{9} Komitet ACHRE też widział kłopoty z wyjaśnieniem badań i zgodą. Nie znalazł jednak dowodów, że wyspiarzy napromieniowano po to, żeby ich badać.{15}"
       },
       {
         "pytanie": "Czy odszkodowania wystarczyły?",
-        "odpowiedz": "W 2010 roku Sąd Najwyższy USA odrzucił wniosek wyspiarzy o dalsze pieniądze.{1}{4}{9}"
+        "odpowiedz": "USA wpłaciły 150 milionów dolarów na fundusz.{1}{7}{9} Trybunał przyznał ludziom z Bikini 563 miliony, a wypłacił 2,3 miliona, podaje „The Christian Science Monitor”.{1} Radio RNZ pisało w 2007 roku, że z funduszu został jeden milion.{21} W 2010 roku Sąd Najwyższy USA odrzucił wniosek wyspiarzy o dalsze pieniądze.{1}{4}{9}"
       }
     ]
   },
   "dzis": {
     "tytul": "Dziś",
     "tekst": [
-      "Mieszkańcy wrócili na Rongelap w 1957 roku.{7}{8}{9} W 1985 roku wywiózł ich stamtąd statek Greenpeace, bo bali się promieniowania.{8}{9}{11}",
-      "Od 1963 roku próby jądrowe w atmosferze są zakazane. Do zakazu przyczyniły się między innymi protesty po Castle Bravo.{8}{9}{10}{11}"
+      "Od 1963 roku próby jądrowe w atmosferze są zakazane. Do zakazu przyczyniły się między innymi protesty po Castle Bravo.{8}{9}{10}{11}",
+      "„Bulletin of the Atomic Scientists” podaje, że na Rongelapie mieszka dziś niewielu ludzi, a wielu wysiedlonych żyje na wyspie Mejatto.{11} Według badaczy piszących w „PNAS” w 2019 roku atol nadal nie był zasiedlony na nowo.{25} „Szczęśliwy Smok” stoi w muzeum w Tokio, podają „Distillations” i National Security Archive.{12}{17}",
+      "W 2023 roku USA i Wyspy Marshalla podpisały wstępną umowę o nowym funduszu. „Arms Control Today” pisze o 700 milionach dolarów.{20}"
     ]
   },
   "mapa": {
@@ -237,7 +551,7 @@
     "tekst": "Pokaż na mapie"
   },
   "zrodla": {
-    "wstep": "Teczka korzysta z odtajnionych dokumentów omówionych przez National Security Archive, z opracowań muzeów i instytutów naukowych oraz z „Bulletin of the Atomic Scientists”.",
+    "wstep": "Teczka korzysta z odtajnionych dokumentów omówionych przez National Security Archive, z raportów dla władz USA, z opracowań muzeów i instytutów naukowych oraz z „Bulletin of the Atomic Scientists”.",
     "lista": [
       {
         "opis": "„Supreme Court: No review of award for US nuclear weapons tests”, „The Christian Science Monitor”, 2010.",
@@ -300,15 +614,63 @@
         "jezyk": "ang."
       },
       {
-        "opis": "Departament Energii USA, Wikimedia Commons, domena publiczna.",
-        "link": "https://commons.wikimedia.org/wiki/Category:Castle_Bravo",
+        "opis": "Zdjęcie wybuchu, Departament Energii USA, Wikimedia Commons, domena publiczna.",
+        "link": "https://commons.wikimedia.org/wiki/File:Castle_Bravo_Blast.jpg",
         "jezyk": ""
       },
       {
-        "opis": "Mapa z opracowania rządu USA, Wikimedia Commons, domena publiczna.",
-        "link": "https://commons.wikimedia.org/wiki/Category:Castle_Bravo",
+        "opis": "Mapa opadu z podręcznika S. Glasstone’a i P. Dolana „The Effects of Nuclear Weapons”, rząd USA, 1977, Wikimedia Commons, domena publiczna.",
+        "link": "https://commons.wikimedia.org/wiki/File:Bravo_fallout2.png",
         "jezyk": ""
-      }
+      },
+      {
+        "opis": "Raport prezydenckiego komitetu, który badał doświadczenia z promieniowaniem na ludziach (ACHRE), rozdział 12 o mieszkańcach Wysp Marshalla, 1995, Departament Energii USA.",
+        "link": "https://ehss.energy.gov/ohre/roadmap/achre/chap12_3.html",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "T. Kunkle, B. Ristvet, „Castle Bravo: Fifty Years of Legend and Lore”, raport agencji Pentagonu DTRA, 2013.",
+        "link": "https://nsarchive.gwu.edu/document/31290-document-44-thomas-kunkle-and-bryon-ristvet-castle-bravo-fifty-years-legend-and-lore",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Castle BRAVO at 70: The Worst Nuclear Test in U.S. History”, National Security Archive, 2024. Nowsza wersja zbioru numer 8.",
+        "link": "https://nsarchive.gwu.edu/briefing-book/nuclear-vault/2024-02-29/castle-bravo-70-worst-nuclear-test-us-history",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "S. L. Simon i inni, artykuł o dawkach promieniowania i ryzyku raka na Wyspach Marshalla, „Health Physics”, 2010.",
+        "link": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4042840/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "T. Lum i inni, raport o roszczeniach Wysp Marshalla, Biuro Badań Kongresu USA (CRS), 2005.",
+        "link": "https://www.everycrsreport.com/files/20050314_RL32811_f6faace66f68c8d2216d32f52efa1261291bf1ac.html",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Artykuł o umowie między USA a Wyspami Marshalla, „Arms Control Today”, 2023.",
+        "link": "https://www.armscontrol.org/index%2Ephp/node/13477",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Wiadomość o pustym funduszu odszkodowań, radio RNZ, 18 kwietnia 2007.",
+        "link": "https://www.rnz.co.nz/international/pacific-news/169268/disappointment-in-marshalls-over-us-nuke-compo-fund",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Zdjęcie bomby „Shrimp” z archiwum rządu USA, 1954, Wikimedia Commons, domena publiczna.",
+        "link": "https://commons.wikimedia.org/wiki/File:Castle_Bravo_Shrimp_Device_002.jpg",
+        "jezyk": ""
+      },
+      {
+        "opis": "Zdjęcie z tygodnika „Asahi Graph”, 31 marca 1954, Wikimedia Commons, domena publiczna.",
+        "link": "https://commons.wikimedia.org/wiki/File:Inspection_of_Atomic_tunas.JPG",
+        "jezyk": ""
+      },
+      {"opis":"J. Niedenthal, „A Short History of the People of Bikini Atoll”, strona społeczności Bikini.","link":"https://www.bikiniatoll.com/history.html","jezyk":"ang."},
+      {"opis":"C. E. W. Topping i inni, pomiary skażenia owoców na północnych Wyspach Marshalla, „PNAS”, 2019.","link":"https://pmc.ncbi.nlm.nih.gov/articles/PMC6681726/","jezyk":"ang."}
     ]
-  }
+  },
+  "ostrzezenie": "Teczka opisuje chorobę popromienną, także u dzieci."
 }

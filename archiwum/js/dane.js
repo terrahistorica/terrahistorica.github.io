@@ -1,5 +1,5 @@
-// Dane archiwum: spis wydarzeń (dane/wydarzenia.json), opisy doczytywane w tle (dane/opisy.json) i wyszukiwanie.
-// Oba pliki tworzy skrypt archiwum/narzedzia/spis-wydarzen.js.
+// Dane archiwum: spis wydarzeń (dane/wydarzenia.json), opisy po dekadach (dane/opisy/<dekada>.json) i wyszukiwanie.
+// Pliki tworzy skrypt archiwum/narzedzia/spis-wydarzen.js.
 const baza = new URL('../dane/', import.meta.url);
 
 async function pobierz(plik) {
@@ -39,13 +39,16 @@ export const caleWOpisie = slowo => slowo.length <= 3;
 let caleWNazwie = new Set();
 export function slowaZapytania(q, wydarzenia) {
   const slowa = rozbij(q);
-  caleWNazwie = new Set(slowa.filter(s => caleWOpisie(s) && wydarzenia.some(w => znajdz(w.tytulProsty, s, true) >= 0 || znajdz(w.dodatkiProste, s, true) >= 0 || (opisy && znajdz(prosty(w), s, true) >= 0))));
+  caleWNazwie = new Set(slowa.filter(s => caleWOpisie(s) && wydarzenia.some(w => znajdz(w.tytulProsty, s, true) >= 0 || znajdz(w.dodatkiProste, s, true) >= 0 || znajdz(prosty(w), s, true) >= 0)));
   return slowa;
 }
 const wNazwie = (w, s) => znajdz(w.tytulProsty, s, caleWNazwie.has(s)) >= 0;
 
 // ── spis ────────────────────────────────────────────────────────────────────────────────────────────────────────────
-export async function wczytajSpis() {
+let obietnicaSpisu = null;
+/** Spis wydarzeń, wczytywany raz – dopiero gdy któraś część strony go potrzebuje. */
+export function spis() { return (obietnicaSpisu ??= wczytajSpis().catch(e => { obietnicaSpisu = null; throw e; })); }
+async function wczytajSpis() {
   const d = await pobierz('wydarzenia.json');
   const pierwsze = d.tematy.map(([, opis]) => uprosc(opis).split(/[^a-z]/)[0]);
   const tematy = d.tematy.map(([kolor, opis], i) => ({
@@ -65,40 +68,49 @@ export async function wczytajSpis() {
     for (const x of w.miejsca) wgId.set(x.id, w);
     return w;
   });
-  return { wydarzenia, wgId, tematy, symbole: d.symbole };
+  // Rysunki symboli (wspolne/symbole.js) trafiają na stronę razem ze spisem
+  const S = window.MojaMapaSymbole?.symbole ?? {};
+  document.querySelector('#symbole').innerHTML = d.symbole.map((k, i) => `<symbol id="s${i}" viewBox="0 0 24 24" overflow="visible"><g class="sz-rys">${S[k]?.rysunek ?? '<circle cx="12" cy="12" r="6.5"/>'}</g></symbol>`).join('');
+  return { wydarzenia, wgId, tematy, panstwa: [...new Set(wydarzenia.flatMap(w => w.panstwa))].sort((a, b) => a.localeCompare(b, 'pl')) };
 }
 
 // ── opisy ───────────────────────────────────────────────────────────────────────────────────────────────────────────
-let opisy = null, obietnica = null;
-export const opisyGotowe = () => !!opisy;
-export function wczytajOpisy() {
-  obietnica ??= pobierz('opisy.json').then(o => (opisy = o), e => { obietnica = null; throw e; });
-  return obietnica;
+const opisy = {}, dekady = new Map();                    // dekada → obietnica; gotowe dekady są w zbiorze poniżej
+const gotoweDekady = new Set();
+const dekada = rok => Math.floor(rok / 10) * 10;
+export const opisyGotowe = rok => gotoweDekady.has(dekada(rok));
+/** Opisy z dekady podanego roku (karta wydarzenia czeka tylko na swoją). */
+export function wczytajOpisy(rok) {
+  const d = dekada(rok);
+  if (!dekady.has(d)) dekady.set(d, pobierz(`opisy/${d}.json`).then(o => { Object.assign(opisy, o); gotoweDekady.add(d); }, e => { dekady.delete(d); throw e; }));
+  return dekady.get(d);
 }
-/** Opis miejsca: { opis, uwagi, zrodla }. */
-export function opisMiejsca(id) {
-  const o = opisy?.[id] ?? '';
-  return Array.isArray(o) ? { opis: o[0], uwagi: o[1], zrodla: o[2] } : { opis: o, uwagi: '', zrodla: '' };
-}
-export const opisWydarzenia = w => [...new Set(w.miejsca.map(m => opisMiejsca(m.id).opis))].join('\n\n');
-const prosty = w => (w.opisProsty ??= uprosc(opisWydarzenia(w)));
-
-/** Uproszczenie opisów (9 MB) małymi porcjami, żeby strona się nie zacinała. */
-export async function przygotujOpisy(wydarzenia) {
+/** Wszystkie opisy – potrzebne dopiero wyszukiwarce. */
+export async function wczytajWszystkieOpisy(wydarzenia) {
+  const lata = [...new Set(wydarzenia.map(w => dekada(w.rok)))];
+  await Promise.all(lata.map(wczytajOpisy));
+  // uproszczenie opisów (16 MB) małymi porcjami, żeby strona się nie zacinała
   for (let i = 0; i < wydarzenia.length; i += 250) {
     for (const w of wydarzenia.slice(i, i + 250)) prosty(w);
     await new Promise(r => setTimeout(r));
   }
 }
+/** Opis miejsca: { opis, uwagi, zrodla }. */
+export function opisMiejsca(id) {
+  const o = opisy[id] ?? '';
+  return Array.isArray(o) ? { opis: o[0], uwagi: o[1], zrodla: o[2] } : { opis: o, uwagi: '', zrodla: '' };
+}
+export const opisWydarzenia = w => [...new Set(w.miejsca.map(m => opisMiejsca(m.id).opis))].join('\n\n');
+const prosty = w => w.opisProsty ?? (opisyGotowe(w.rok) ? (w.opisProsty = uprosc(opisWydarzenia(w))) : '');
 
-export const pasuje = (w, slowa) => slowa.every(s => wNazwie(w, s) || znajdz(w.dodatkiProste, s, caleWOpisie(s)) >= 0 || (opisy && znajdz(prosty(w), s, caleWOpisie(s)) >= 0));
+export const pasuje = (w, slowa) => slowa.every(s => wNazwie(w, s) || znajdz(w.dodatkiProste, s, caleWOpisie(s)) >= 0 || znajdz(prosty(w), s, caleWOpisie(s)) >= 0);
 
 /** Fragment stron, regionu albo opisu z pierwszym słowem, którego nie widać w wierszu (żeby było wiadomo, dlaczego wydarzenie jest na liście). */
 export function fragmentOpisu(w, slowa) {
   const s = slowa.find(x => !wNazwie(w, x));
   if (!s) return '';
   let t = w.dodatki, i = znajdz(w.dodatkiProste, s, caleWOpisie(s));
-  if (i < 0 && opisy) { t = opisWydarzenia(w); i = znajdz(prosty(w), s, caleWOpisie(s)); }
+  if (i < 0) { t = opisWydarzenia(w); i = znajdz(prosty(w), s, caleWOpisie(s)); }
   if (i < 0) return '';
   let a = Math.max(0, i - 60), b = Math.min(t.length, i + s.length + 90);
   if (a > 0) a = t.indexOf(' ', a) + 1;
@@ -126,3 +138,13 @@ export function odmiana(n, jeden, kilka, wiele) {
   return n === 1 ? jeden : r >= 2 && r <= 4 && (s < 12 || s > 14) ? kilka : wiele;
 }
 export const liczba = n => n.toLocaleString('pl-PL', { useGrouping: 'always' });
+
+export const MIESIACE = ['stycznia', 'lutego', 'marca', 'kwietnia', 'maja', 'czerwca', 'lipca', 'sierpnia', 'września', 'października', 'listopada', 'grudnia'];
+export const DNI = [31, 29, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+/** Adres strony do cytowania: przy pracy na komputerze (Live Server) – adres publiczny. */
+export const adresPubliczny = pytanie => (/^(localhost|127\.|\[::1\]|192\.168\.)/.test(location.hostname) || location.protocol === 'file:' ? 'https://terrahistorica.github.io/archiwum/' : location.origin + location.pathname.replace(/index\.html$/, '')) + '?' + pytanie;
+/** Gotowy przypis do pracy: tytuł, dział, adres i data dostępu. */
+export function przypisDoPracy(tytul, pytanie) {
+  const d = new Date();
+  return `„${tytul.replace(/[„”]/g, z => (z === '„' ? '«' : '»'))}”, Terra Historica, Archiwum, ${adresPubliczny(pytanie)} (dostęp: ${d.getDate()} ${MIESIACE[d.getMonth()]} ${d.getFullYear()} r.).`;
+}

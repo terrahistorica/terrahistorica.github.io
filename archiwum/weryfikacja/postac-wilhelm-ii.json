@@ -1,0 +1,794 @@
+{
+ "postac": "wilhelm-ii",
+ "zasada": "Każdy fakt: co najmniej 3 niezależne źródła albo nazwa źródła w tekście. Wpisy to streszczenia, nie dosłowne cytaty. Źródło „z opisu na mapie” jest podane w danych mapy i nie było otwierane ponownie.",
+ "zrodla": [
+  {
+   "nr": 1,
+   "opis": "G. Eikenberg, R. Platz, „Wilhelm II. 1859–1941”, LeMO, Deutsches Historisches Museum (DHM), 2021.",
+   "link": "https://www.dhm.de/lemo/biografie/wilhelm-ii",
+   "stan": "otwarte",
+   "grupa": "DHM"
+  },
+  {
+   "nr": 2,
+   "opis": "F.-L. Kroll, „Der letzte Kaiser des Deutschen Reiches”, Konrad-Adenauer-Stiftung, 2021.",
+   "link": "https://www.kas.de/de/web/geschichtsbewusst/essay/-/content/wilhelm-2-der-letzte-kaiser-des-deutschen-reiches",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 3,
+   "opis": "„Wilhelm II.”, Deutsche Biographie.",
+   "link": "https://www.deutsche-biographie.de/sfz3235.html",
+   "stan": "tylko fragment"
+  },
+  {
+   "nr": 4,
+   "opis": "L. Devoldere, „When the Last German Kaiser Turned Woodcutter in the Netherlands”, The Low Countries, 2020.",
+   "link": "https://the-low-countries.com/article/kaiser-turned-woodcutter-hundred-years-ago-the-last-german-emperor-moved-into-a-dutch-country-house",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 5,
+   "opis": "„Judenfeindschaft und Antisemitismus bei Kaiser Wilhelm II.”, Wissenschaftliche Dienste des Deutschen Bundestages, WD 1-172/07, 2007 (PDF).",
+   "link": "https://www.bundestag.de/resource/blob/413384/3c88becac46c9ce290f4567d00a96e8a/WD-1-172-07-pdf.pdf",
+   "stan": "otwarte",
+   "grupa": "Bundestag"
+  },
+  {
+   "nr": 6,
+   "opis": "H. Basting, „Kaiser Wilhelm II.: Die kaiserliche Flotte”, Planet Wissen (SWR), 2017.",
+   "link": "https://www.planet-wissen.de/geschichte/persoenlichkeiten/kaiser_wilhelm_der_zweite/pwiediekaiserlicheflotte100.html",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 7,
+   "opis": "G. P. Gooch, „History of Modern Europe 1878–1919”, Henry Holt, Nowy Jork 1922.",
+   "link": "https://archive.org/details/historyofmoderne00goocuoft",
+   "stan": "tylko fragment"
+  },
+  {
+   "nr": 8,
+   "opis": "Ch. Clark, „How powerful was the Kaiser?”, „London Review of Books”, t. 37, nr 8, 2015.",
+   "link": "https://www.lrb.co.uk/v37/n08/christopher-clark/how-powerful-was-the-kaiser",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 9,
+   "opis": "J. C. G. Röhl, „Goodbye to all that (again)? The Fischer thesis, the new revisionism and the meaning of the First World War”, „International Affairs” 91/1, 2015 (PDF).",
+   "link": "https://www.chathamhouse.org/sites/default/files/field/field_publication_docs/INTA91_1_09_Roehl.pdf",
+   "stan": "tylko fragment",
+   "grupa": "Röhl"
+  },
+  {
+   "nr": 10,
+   "opis": "S. B. Fay, „The Origins of the World War”, t. 2, Macmillan, Nowy Jork 1928.",
+   "link": "https://archive.org/details/originsofworldwa02sidn",
+   "stan": "tylko fragment",
+   "grupa": "Fay"
+  },
+  {
+   "nr": 11,
+   "opis": "G. Altmann, „Die Abdankung Wilhelms II.”, LeMO, Deutsches Historisches Museum, 2014.",
+   "link": "https://www.dhm.de/lemo/kapitel/weimarer-republik/revolution-191819/abdankung-wilhelms-ii",
+   "stan": "otwarte",
+   "grupa": "DHM"
+  },
+  {
+   "nr": 12,
+   "opis": "W. Weege, „9. November 1918: Ende der Monarchie”, Deutscher Bundestag, 2018.",
+   "link": "https://www.bundestag.de/dokumente/textarchiv/1918-11-09-revolutionskalender-38-091118-574088",
+   "stan": "otwarte",
+   "grupa": "Bundestag"
+  },
+  {
+   "nr": 13,
+   "opis": "R. H. Lutz, „The German Revolution 1918–1919”, Stanford University Press, 1922.",
+   "link": "https://archive.org/details/germanrevolution00lutz",
+   "stan": "tylko fragment"
+  },
+  {
+   "nr": 14,
+   "opis": "S. B. Fay, „The Origins of the World War”, t. 1, Macmillan, Nowy Jork 1928.",
+   "link": "https://archive.org/details/originsofworldwa01sidn",
+   "stan": "tylko fragment",
+   "grupa": "Fay"
+  },
+  {
+   "nr": 15,
+   "opis": "E. Brandenburg, „From Bismarck to the World War”, Oxford University Press, Londyn 1927.",
+   "link": "https://archive.org/details/from-bismarck-to-the-world-war",
+   "stan": "z opisu na mapie"
+  },
+  {
+   "nr": 16,
+   "opis": "Z. Flisowski, „Bitwa Jutlandzka 1916”, Bellona, seria „Historyczne Bitwy”, s. 18–20.",
+   "link": "",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 17,
+   "opis": "M. Klimecki, „Gorlice 1915”, Bellona, seria „Historyczne Bitwy”, s. 12.",
+   "link": "",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 18,
+   "opis": "A. Mombauer, „July Crisis 1914”, „1914-1918-online”, 2017.",
+   "link": "https://encyclopedia.1914-1918-online.net/article/july-crisis-1914-1-1/",
+   "stan": "z opisu na mapie"
+  },
+  {
+   "nr": 19,
+   "opis": "R. Scheer, „Germany’s High Sea Fleet in the World War”, Cassell, Londyn 1920.",
+   "link": "https://archive.org/details/germanyshighsea00schegoog",
+   "stan": "tylko fragment"
+  },
+  {
+   "nr": 20,
+   "opis": "„U.S. Entry into World War I, 1917”, Office of the Historian, Departament Stanu USA.",
+   "link": "https://history.state.gov/milestones/1914-1920/wwi",
+   "stan": "otwarte",
+   "grupa": "Departament Stanu"
+  },
+  {
+   "nr": 21,
+   "opis": "„German Discussions Concerning Unrestricted Submarine Warfare”, protokół narady w Pszczynie, World War I Document Archive.",
+   "link": "https://net.lib.byu.edu/~rdh/wwi/1917/uboot.html",
+   "stan": "z opisu na mapie"
+  },
+  {
+   "nr": 22,
+   "opis": "H. Newbolt, „Naval Operations”, t. 4, Longmans, Londyn 1928.",
+   "link": "https://archive.org/details/navaloperations04corb",
+   "stan": "tylko fragment"
+  },
+  {
+   "nr": 23,
+   "opis": "Memoriał H. von Holtzendorffa z 22 grudnia 1916, Naval History and Heritage Command.",
+   "link": "https://history.navy.mil/research/publications/documentary-histories/wwi/1916/chief-of-the-admiral.html",
+   "stan": "z opisu na mapie"
+  },
+  {
+   "nr": 24,
+   "opis": "J. C. G. Röhl, „Wilhelm II, German Emperor”, „1914-1918-online”.",
+   "link": "https://encyclopedia.1914-1918-online.net/article/wilhelm-ii-german-emperor/",
+   "stan": "tylko fragment",
+   "grupa": "Röhl"
+  },
+  {
+   "nr": 25,
+   "opis": "„Kaiser Wilhelm II on his Abdication”, fragment wspomnień z 1922 roku, German History in Documents and Images.",
+   "link": "https://germanhistorydocs.org/en/weimar-germany-1918-1933/kaiser-wilhelm-ii-on-his-abdication-retrospective-account-1922",
+   "stan": "otwarte",
+   "grupa": "GHDI"
+  },
+  {
+   "nr": 26,
+   "opis": "Max von Baden, „The Memoirs of Prince Max of Baden”, t. 2, Constable, Londyn 1928.",
+   "link": "https://archive.org/details/memoirsofprincem0002wmca",
+   "stan": "z opisu na mapie"
+  },
+  {
+   "nr": 27,
+   "opis": "„The German emperor flees to the Netherlands”, Anne Frank House.",
+   "link": "https://www.annefrank.org/en/timeline/141/the-german-emperor-flees-to-the-netherlands/",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 28,
+   "opis": "„Penalties (Art. 227 to 230)”, Foreign Relations of the United States, 1919, t. 13, Departament Stanu USA.",
+   "link": "https://history.state.gov/historicaldocuments/frus1919Parisv13/ch16subch1",
+   "stan": "tylko fragment",
+   "grupa": "Departament Stanu"
+  },
+  {
+   "nr": 29,
+   "opis": "H. Afflerbach, „Wilhelm II as supreme warlord in the First World War”, Cambridge University Press, streszczenie rozdziału.",
+   "link": "https://www.cambridge.org/core/product/identifier/CBO9780511496790A018/type/BOOK_PART",
+   "stan": "tylko fragment"
+  },
+  {
+   "nr": 30,
+   "opis": "„Hunnenrede”, tekst przemówienia z 27 lipca 1900, Zentrum für Militärgeschichte und Sozialwissenschaften der Bundeswehr (PDF).",
+   "link": "https://www.zms.bundeswehr.de/resource/blob/5324970/24162b7241353261dcb999f70b02d4e0/hunnenrede-kaiser-wilhelms-ii--data.pdf",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 31,
+   "opis": "„Wilhelm II: Hun Speech (1900)”, German History in Documents and Images (GHDI).",
+   "link": "https://germanhistorydocs.org/en/wilhelmine-germany-and-the-first-world-war-1890-1918/ghdi:document-755",
+   "stan": "otwarte",
+   "grupa": "GHDI"
+  },
+  {
+   "nr": 32,
+   "opis": "„The Daily Telegraph Affair (October 28, 1908)”, German History in Documents and Images.",
+   "link": "https://germanhistorydocs.org/en/wilhelmine-germany-and-the-first-world-war-1890-1918/the-daily-telegraph-affair-october-28-1908",
+   "stan": "otwarte",
+   "grupa": "GHDI"
+  },
+  {
+   "nr": 33,
+   "opis": "„The War Council (December 1912)”, dziennik G. A. von Müllera, German History in Documents and Images.",
+   "link": "https://germanhistorydocs.org/en/wilhelmine-germany-and-the-first-world-war-1890-1918/the-war-council-december-1912",
+   "stan": "otwarte",
+   "grupa": "GHDI"
+  },
+  {
+   "nr": 34,
+   "opis": "J. Centek, „Verdun 1916”, Bellona, seria „Historyczne Bitwy”, s. 178.",
+   "link": "",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 35,
+   "opis": "J. C. G. Röhl, „Kaiser Wilhelm II. A Concise Life”, Cambridge University Press, 2014, streszczenie rozdziału o wojnie.",
+   "link": "https://cambridge.org/core/product/identifier/CBO9781139680394A041/type/BOOK_PART",
+   "stan": "tylko fragment",
+   "grupa": "Röhl"
+  },
+  {
+   "nr": 36,
+   "opis": "P. von Hindenburg, „Out of My Life”, Cassell, 1920.",
+   "link": "https://archive.org/details/outofmylife00hinduoft",
+   "stan": "z opisu na mapie"
+  },
+  {
+   "nr": 37,
+   "opis": "W. Roszkowski, „The Act of 5 November 1916 and its Consequences”, Muzeum Historii Polski, 2021.",
+   "link": "https://polishhistory.pl/the-act-of-5-november-1916-and-its-consequences/",
+   "stan": "tylko fragment"
+  },
+  {
+   "nr": 38,
+   "opis": "P. Szlanta, „Poland”, „1914-1918-online”, 2014.",
+   "link": "https://encyclopedia.1914-1918-online.net/article/poland/",
+   "stan": "z opisu na mapie"
+  },
+  {
+   "nr": 39,
+   "opis": "„Kaiser-Wilhelm-Gesellschaft”, Max-Planck-Gesellschaft.",
+   "link": "https://www.mpg.de/geschichte/kaiser-wilhelm-gesellschaft",
+   "stan": "tylko fragment"
+  },
+  {
+   "nr": 40,
+   "opis": "L. Stroo, „Keizer Wilhelm II vestigde zijn hoop op Hitler”, Duitsland Instituut, 2020.",
+   "link": "https://duitslandinstituut.nl/artikel/pdf/40237",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 41,
+   "opis": "„The Willy-Nicky Telegrams”, tekst depesz, firstworldwar.com.",
+   "link": "https://firstworldwar.com/source/willynicky.htm",
+   "stan": "z opisu na mapie"
+  }
+ ],
+ "fakty": [
+  {
+   "gdzie": "metryczka",
+   "fakt": "Urodził się 27 stycznia 1859 w Berlinie.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) 27 stycznia 1859, Kronprinzenpalais w Berlinie"
+    },
+    {
+     "zrodlo": 2,
+     "cytat": "(streszczenie) narodziny 27 stycznia 1859"
+    },
+    {
+     "zrodlo": 3,
+     "cytat": "(streszczenie) rok 1859, miejsce: Berlin"
+    }
+   ]
+  },
+  {
+   "gdzie": "metryczka",
+   "fakt": "Zmarł 4 czerwca 1941 w Doorn.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) 4 czerwca 1941, Doorn"
+    },
+    {
+     "zrodlo": 2,
+     "cytat": "(streszczenie) zmarł 4 czerwca 1941 na wygnaniu w Holandii"
+    },
+    {
+     "zrodlo": 4,
+     "cytat": "(streszczenie) zmarł 4 czerwca 1941 w Huis Doorn"
+    }
+   ]
+  },
+  {
+   "gdzie": "metryczka",
+   "fakt": "Żony i dzieci.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) 1881 ślub z Augustą Wiktorią, siedmioro dzieci; 1922 ślub z Herminą von Reuss"
+    },
+    {
+     "zrodlo": 2,
+     "cytat": "(streszczenie) sześciu synów i córka z Augustą Wiktorią"
+    },
+    {
+     "zrodlo": 4,
+     "cytat": "(streszczenie) siedmioro dzieci; druga żona Hermina"
+    }
+   ]
+  },
+  {
+   "gdzie": "metryczka i wstęp",
+   "fakt": "Panował 1888–1918, wnuk królowej Wiktorii.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) cesarz od 15 czerwca 1888; matka Wiktoria, Princess Royal"
+    },
+    {
+     "zrodlo": 2,
+     "cytat": "(streszczenie) objęcie rządów 15 czerwca 1888; matka córką królowej Wiktorii"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "(streszczenie) cesarz i król Prus od 1888 do 1918"
+    },
+    {
+     "zrodlo": 6,
+     "cytat": "(streszczenie) królowa Wiktoria była jego babcią"
+    }
+   ]
+  },
+  {
+   "gdzie": "wstęp",
+   "fakt": "Potęga gospodarcza i ambicje morskie.",
+   "dowody": [
+    {
+     "zrodlo": 2,
+     "cytat": "(streszczenie) Rzesza u szczytu potęgi"
+    },
+    {
+     "zrodlo": 6,
+     "cytat": "(streszczenie) największy producent stali; chciał uczynić z Niemiec mocarstwo światowe"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "(streszczenie) cesarz uważał, że bogate cesarstwo potrzebuje floty"
+    }
+   ]
+  },
+  {
+   "gdzie": "wstęp i sporne",
+   "fakt": "Spór o winę i o realną władzę.",
+   "dowody": [
+    {
+     "zrodlo": 2,
+     "cytat": "(streszczenie) nie chciał katastrofy, ale nie umiał jej zapobiec"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "(streszczenie) Clark o tezach Röhla: ogromna władza kontra brak stałego celu; brak dowodu na decyzję o wojnie z 1912; ostrożność w działaniu"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "(streszczenie) Röhl: wojna jako wynik świadomej polityki, ślad w dzienniku Müllera z 8 grudnia 1912"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "(streszczenie) Fay: błędy Niemiec, ale nie plan wojny europejskiej"
+    }
+   ]
+  },
+  {
+   "gdzie": "1900",
+   "fakt": "Motywy budowy floty.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) flota jako narzędzie polityki kolonialnej, pogorszyła stosunki z Wielką Brytanią"
+    },
+    {
+     "zrodlo": 6,
+     "cytat": "(streszczenie) zachwyt brytyjskimi okrętami w dzieciństwie; kolonie i wpływy; handel"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "(streszczenie) zatrzymanie statków w styczniu 1900; druga ustawa i zasada ryzyka; toast za flotę brytyjską z pamiętników cesarza"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "(streszczenie) uwagi cesarza: inni lekceważą Niemcy, bo brak im siły; „flota ryzyka”"
+    }
+   ]
+  },
+  {
+   "gdzie": "1900",
+   "fakt": "Podwojenie programu i odpowiedź brytyjska.",
+   "dowody": [
+    {
+     "zrodlo": 6,
+     "cytat": "(streszczenie) wzrost Niemiec połączył Rosję, Francję i Wielką Brytanię"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "(streszczenie) program podwajał flotę"
+    },
+    {
+     "zrodlo": 15,
+     "cytat": "(streszczenie) za opisem na mapie"
+    },
+    {
+     "zrodlo": 16,
+     "cytat": "(streszczenie) s. 18: 1906–1914 Wielka Brytania 32 okręty liniowe, Niemcy 19; s. 20: powstanie dwóch bloków"
+    },
+    {
+     "zrodlo": 17,
+     "cytat": "(streszczenie) s. 12: polityka cesarza przekonała sąsiadów, że Niemcy szykują się do wojny"
+    }
+   ]
+  },
+  {
+   "gdzie": "1914",
+   "fakt": "Obietnica z 5 lipca.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) zapewnienie wierności sojuszniczej (DHM podaje 6/7 lipca)"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "(streszczenie) dopisek na raporcie z Wiednia; zapewnienie z 5 lipca także na wypadek wojny z Rosją; rejs na życzenie kanclerza"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "(streszczenie) s. 203–223: wolna ręka dla Austrii; dopisek „teraz albo nigdy”; nadzieja na wojnę lokalną; nieprzygotowana Rosja; rejs"
+    },
+    {
+     "zrodlo": 18,
+     "cytat": "(streszczenie) za opisem na mapie"
+    }
+   ]
+  },
+  {
+   "gdzie": "1914",
+   "fakt": "28 lipca i mobilizacja.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "(streszczenie) propozycja „halt in Belgrade”; cesarz miał podpisać rozkaz mobilizacji"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "(streszczenie) s. 348, 420–425: znikł powód do wojny, plan zatrzymania w Belgradzie; mobilizacja 1 sierpnia"
+    }
+   ]
+  },
+  {
+   "gdzie": "1917",
+   "fakt": "Narada w Pszczynie i jej cel.",
+   "dowody": [
+    {
+     "zrodlo": 19,
+     "cytat": "(streszczenie) s. 246–254: okręty podwodne jako jedyny środek; narada 9 stycznia; treść rozkazu cesarza"
+    },
+    {
+     "zrodlo": 20,
+     "cytat": "(streszczenie) marynarka przekonała cesarza; pięć miesięcy; sprzeciw kanclerza"
+    },
+    {
+     "zrodlo": 21,
+     "cytat": "(streszczenie) za opisem na mapie"
+    },
+    {
+     "zrodlo": 22,
+     "cytat": "(streszczenie) kanclerz i doradcy przewidywali, że Ameryka stanie się wrogiem"
+    },
+    {
+     "zrodlo": 23,
+     "cytat": "(streszczenie) za opisem na mapie"
+    }
+   ]
+  },
+  {
+   "gdzie": "1917",
+   "fakt": "Wejście USA do wojny.",
+   "dowody": [
+    {
+     "zrodlo": 20,
+     "cytat": "(streszczenie) ataki okrętów podwodnych głównym motywem Wilsona; głosowania 4 i 6 kwietnia"
+    },
+    {
+     "zrodlo": 22,
+     "cytat": "(streszczenie) Ameryka wypowiedziała wojnę 6 kwietnia 1917"
+    },
+    {
+     "zrodlo": 24,
+     "cytat": "(streszczenie) decyzja ze stycznia 1917 sprowokowała USA"
+    }
+   ]
+  },
+  {
+   "gdzie": "1918",
+   "fakt": "Abdykacja i wyjazd.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) 9 listopada kanclerz samowolnie ogłasza abdykację, 10 listopada ucieczka, 28 listopada podpis"
+    },
+    {
+     "zrodlo": 4,
+     "cytat": "(streszczenie) sceny na peronie w Eijsden; 28 listopada podpis"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "(streszczenie) 10 listopada ucieczka, 28 listopada akt abdykacji"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "(streszczenie) USA dały do zrozumienia, że potrzebne jest zrzeczenie się tronu; koniec monarchii"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "(streszczenie) oficerowie wykluczyli użycie wojska; ogłoszenie około 12; koniec monarchii"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "(streszczenie) s. 41–44: Groener i Hindenburg; Wilson; krytyka ucieczki; wojna domowa jako uzasadnienie"
+    },
+    {
+     "zrodlo": 25,
+     "cytat": "(streszczenie) wspomnienia cesarza: chciał uniknąć wojny domowej, Hindenburg radził wyjazd"
+    },
+    {
+     "zrodlo": 26,
+     "cytat": "(streszczenie) za opisem na mapie"
+    },
+    {
+     "zrodlo": 27,
+     "cytat": "(streszczenie) 10 listopada Eijsden; bał się rewolucjonistów"
+    }
+   ]
+  },
+  {
+   "gdzie": "1918",
+   "fakt": "Nieudana próba osądzenia.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) 1920: Holandia odrzuca żądanie wydania"
+    },
+    {
+     "zrodlo": 28,
+     "cytat": "(streszczenie) art. 227; noty ze stycznia, lutego i marca 1920; odmowa Holandii"
+    },
+    {
+     "zrodlo": 29,
+     "cytat": "(streszczenie) nie stanął przed sądem, bo Holandia odmówiła"
+    }
+   ]
+  },
+  {
+   "gdzie": "daty",
+   "fakt": "Tron 1888 i odejście Bismarcka 1890.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) śmierć ojca 15 czerwca 1888; 18 marca 1890 żądanie dymisji"
+    },
+    {
+     "zrodlo": 2,
+     "cytat": "(streszczenie) spór o ustawy chroniące robotników"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "(streszczenie) odejście Bismarcka w marcu 1890"
+    },
+    {
+     "zrodlo": 17,
+     "cytat": "(streszczenie) s. 12: odprawił Bismarcka"
+    }
+   ]
+  },
+  {
+   "gdzie": "daty",
+   "fakt": "Mowa z 27 lipca 1900.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) „mowa huńska” do wojsk wysyłanych do Chin"
+    },
+    {
+     "zrodlo": 30,
+     "cytat": "(streszczenie) tekst: jeńców się nie bierze; Bremerhaven, 27 lipca 1900"
+    },
+    {
+     "zrodlo": 31,
+     "cytat": "(streszczenie) wersja oficjalna i nieoficjalna z Hunami"
+    }
+   ]
+  },
+  {
+   "gdzie": "daty",
+   "fakt": "Tanger i Björkö 1905.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) na konferencji w Algeciras Niemcy bez sprzymierzeńców"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "(streszczenie) Tanger; Björkö: podpis 24 lipca"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "(streszczenie) pomysł Bülowa i wahania cesarza; Björkö s. 171–177"
+    },
+    {
+     "zrodlo": 15,
+     "cytat": "(streszczenie) za opisem na mapie"
+    }
+   ]
+  },
+  {
+   "gdzie": "daty i sporne",
+   "fakt": "„Daily Telegraph” 1908.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) krytyka w kraju i za granicą"
+    },
+    {
+     "zrodlo": 2,
+     "cytat": "(streszczenie) cesarz postąpił zgodnie z konstytucją, Bülow nie przeczytał tekstu"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "(streszczenie) s. 439–442: rękopis u kanclerza, nieprzeczytany"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "(streszczenie) s. 293–295: to samo; burza w obu krajach"
+    },
+    {
+     "zrodlo": 32,
+     "cytat": "(streszczenie) tekst i omówienie; osłabienie pozycji cesarza"
+    }
+   ]
+  },
+  {
+   "gdzie": "daty",
+   "fakt": "Narada 8 grudnia 1912.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "(streszczenie) omówienie wpisu Müllera"
+    },
+    {
+     "zrodlo": 33,
+     "cytat": "(streszczenie) dziennik Müllera: Moltke „im szybciej, tym lepiej”, Tirpitz za zwłoką"
+    }
+   ]
+  },
+  {
+   "gdzie": "daty",
+   "fakt": "Zmiana dowództwa 1916.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) po 1916 traci wpływ na wojnę"
+    },
+    {
+     "zrodlo": 34,
+     "cytat": "(streszczenie) s. 178: wezwanie Hindenburga i Ludendorffa do Pszczyny"
+    },
+    {
+     "zrodlo": 35,
+     "cytat": "(streszczenie) do sierpnia 1916 decydujący wpływ na kadry i wojnę morską; nie dowodził operacjami; formalnie ostatnie słowo"
+    },
+    {
+     "zrodlo": 36,
+     "cytat": "(streszczenie) za opisem na mapie"
+    }
+   ]
+  },
+  {
+   "gdzie": "daty",
+   "fakt": "Akt 5 listopada 1916.",
+   "dowody": [
+    {
+     "zrodlo": 37,
+     "cytat": "(streszczenie) mgliste obietnice; Ludendorff liczył na 350 tys. żołnierzy, zgłosiło się kilka tysięcy"
+    },
+    {
+     "zrodlo": 38,
+     "cytat": "(streszczenie) za opisem na mapie"
+    }
+   ]
+  },
+  {
+   "gdzie": "daty",
+   "fakt": "Doorn, telegram z 1940, pogrzeb.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) 1940 telegram do Hitlera po zajęciu Paryża"
+    },
+    {
+     "zrodlo": 4,
+     "cytat": "(streszczenie) od 15 maja 1920 w Doorn; ścinanie drzew; telegram po zajęciu Paryża; warunek powrotu ciała"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "(streszczenie) od maja 1920 w Doorn do śmierci"
+    },
+    {
+     "zrodlo": 27,
+     "cytat": "(streszczenie) od 1920 w Doorn"
+    }
+   ]
+  },
+  {
+   "gdzie": "zasługi",
+   "fakt": "Nauka i robotnicy.",
+   "dowody": [
+    {
+     "zrodlo": 2,
+     "cytat": "(streszczenie) towarzystwo z 1911; doktoraty politechnik 1899; górnicy z Ruhry 1889; program z 1890"
+    },
+    {
+     "zrodlo": 39,
+     "cytat": "(streszczenie) zebranie założycielskie 11 stycznia 1911"
+    }
+   ]
+  },
+  {
+   "gdzie": "zarzuty i sporne",
+   "fakt": "Antysemityzm i naziści.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) przyjął Göringa 1931/32, liczył na powrót monarchii"
+    },
+    {
+     "zrodlo": 4,
+     "cytat": "(streszczenie) Göring był kilka razy; nadzieja na tron"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "(streszczenie) list do Mackensena z 2 grudnia 1919; list z 1927 z uwagą o gazie; hańba po pogromach 1938; dwie wizyty Göringa"
+    },
+    {
+     "zrodlo": 40,
+     "cytat": "(streszczenie) liczył, że Hitler przywróci monarchię"
+    }
+   ]
+  },
+  {
+   "gdzie": "ludzie",
+   "fakt": "Role osób.",
+   "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "(streszczenie) Tirpitz wezwany w 1897 do budowy floty; Bülow"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "(streszczenie) telegramy „Willy–Nicky”"
+    },
+    {
+     "zrodlo": 41,
+     "cytat": "(streszczenie) za opisem na mapie"
+    }
+   ]
+  }
+ ],
+ "rozbieznosci": [
+  "Obietnica dla Austro-Węgier: DHM podaje 6/7 lipca 1914, Fay, Röhl i mapa 5 lipca (kanclerz potwierdził ją 6 lipca). Karta podaje 5 lipca.",
+  "Wyjazd do Holandii: tekst DHM o abdykacji podaje 11 listopada 1918, a biogram DHM, Bundestag, Muzeum Anny Frank i L. Devoldere 10 listopada. Karta podaje 10 listopada.",
+  "Pierwsza nota do Holandii w sprawie wydania cesarza: 15 albo 16 stycznia 1920. Karta nie podaje dnia.",
+  "Björkö: Gooch pisze, że układ podpisano na jachcie „Hohenzollern”, Fay, że na rosyjskiej „Gwieździe Polarnej”. Karta pisze tylko o jachcie.",
+  "Miejsce urodzenia: niektóre popularne strony podają Poczdam, DHM i Deutsche Biographie Berlin."
+ ]
+}

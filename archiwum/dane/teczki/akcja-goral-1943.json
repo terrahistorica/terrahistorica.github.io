@@ -119,7 +119,7 @@
     ],
     "kroki": [
       {
-        "kiedy": "Wiosna 1942",
+        "kiedy": "wiosna 1942",
         "tytul": "Brakuje pieniędzy",
         "plansza": "miasto",
         "punkty": [
@@ -165,13 +165,13 @@
         ],
         "tekst": [
           "Napad ma wykonać oddział „Osa”, od wiosny „Kosa 30”. To doświadczeni dywersanci, pisze dzieje.pl.{5}{9}",
-          "Gestapo aresztuje jednak prawie cały oddział na ślubie kolegi.{8}{9}{11}{13} Dzieje się to 5 czerwca w kościele świętego Aleksandra. Wpada około 25 ludzi.{4}{5}{8}",
+          "Gestapo aresztuje jednak prawie cały oddział na ślubie kolegi.{8}{9}{11}{13} Dzieje się to 5 czerwca w kościele świętego Aleksandra. Wpada około 25 ludzi oddziału.{4}{5}{8} Razem z gośćmi policja zabiera 89 osób, podaje historyczka Daria Czarnecka.{17}",
           "Jerzy Kleczkowski „Jurek”, który planował napad, spóźnia się na ślub. To go ratuje, podaje PAP.{8}",
           "Pod koniec miesiąca Niemcy łapią też generała Roweckiego. Jego następca, Tadeusz Komorowski „Bór”, nie odwołuje akcji.{4}{5}{6}{9} Zadanie przejmuje grupa porucznika Romana Kiźnego „Poli”.{7}{8}{11}{14} Jego ludzie należą do jednego z najstarszych oddziałów Kedywu, czyli dywersji AK. Pisze o tym „Polska Zbrojna”.{4} Całość nadzoruje major Jan Kiwerski „Dyrektor”, podaje to samo pismo.{4}"
         ]
       },
       {
-        "kiedy": "Lipiec 1943",
+        "kiedy": "lipiec 1943",
         "tytul": "Trzy trasy",
         "plansza": "trasy",
         "tekst": [
@@ -244,7 +244,7 @@
         ]
       },
       {
-        "kiedy": "Sierpień 1943",
+        "kiedy": "sierpień 1943",
         "tytul": "Liczenie",
         "plansza": "miasto",
         "punkty": [
@@ -259,7 +259,7 @@
         ]
       },
       {
-        "kiedy": "Po akcji",
+        "kiedy": "po akcji",
         "tytul": "Nagroda i żarty",
         "plansza": "miasto",
         "punkty": [
@@ -272,14 +272,14 @@
         ]
       },
       {
-        "kiedy": "Jesień 1943",
+        "kiedy": "jesień 1943",
         "tytul": "Bez odwetu",
         "plansza": "miasto",
         "punkty": [
           "Senatorska"
         ],
         "tekst": [
-          "Tym razem Niemcy nie mszczą się na mieszkańcach.{5}{11}{14} Za to konwoje z pieniędzmi jeżdżą odtąd w asyście wozów pancernych, pisze „Polska Zbrojna”.{4}",
+          "Tym razem Niemcy nie mszczą się masowo na mieszkańcach.{5}{11}{14} Kilka osób trafia jednak na Pawiak, piszą „Do Rzeczy” i Polskie Radio.{13}{18} Za to konwoje z pieniędzmi jeżdżą odtąd w asyście wozów pancernych, pisze „Polska Zbrojna”.{4}",
           "Sprawców i pieniędzy nigdy nie znajdują.{8}{10}{12}{14}",
           "Zdobyte miliony idą na broń i dalsze akcje, podaje PAP.{8}"
         ]
@@ -329,7 +329,7 @@
       {
         "imie": "Jerzy Kleczkowski „Jurek”",
         "kto": "zastępca dowódcy",
-        "tekst": "Rozpoznał trasę i opracował plan, podaje PAP. Po aresztowaniach został zastępcą „Poli”. Onet pisze, że formalnie dowodził „Pola”, a faktycznie „Jurek”.{5}{8}"
+        "tekst": "Rozpoznał trasę i opracował plan, podaje PAP. Po nieudanej próbie z 5 sierpnia stracił dowództwo i został zastępcą „Poli”. Onet pisze, że formalnie dowodził „Pola”, a faktycznie „Jurek”.{5}{8}"
       },
       {
         "imie": "Emil Kumor „Krzyś”",
@@ -494,7 +494,9 @@
         "opis": "A. Jeżewski, „Warszawa na starej fotografii”, 1960, Wikimedia Commons, domena publiczna.",
         "link": "https://commons.wikimedia.org/wiki/File:Ulica_Senatorska_w_kierunku_placu_Teatralnego_przed_1939.jpg",
         "jezyk": ""
-      }
+      },
+      {"opis":"D. Czarnecka, „Sprawa Stanisława Gustawa Jastera ps. »Hel« w historiografii”, Instytut Pamięci Narodowej.","link":"https://ipn.gov.pl/download/1/1243381/JasterHel.pdf","jezyk":"pol."},
+      {"opis":"„Akcja »Góral«, czyli jak uprowadzić 100 milionów złotych”, Polskie Radio.","link":"http://www.polskieradio.pl/39/156/Artykul/1487462,Akcja-Goral-jak-uprowadzic-100-milionow","jezyk":"pol."}
     ]
   }
 }

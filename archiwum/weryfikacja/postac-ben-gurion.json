@@ -1,0 +1,857 @@
+{
+ "postac": "ben-gurion",
+ "zasada": "Każdy fakt: co najmniej 3 niezależne źródła albo nazwa źródła w tekście. Wpisy to streszczenia, nie dosłowne cytaty. Źródło „z opisu na mapie” jest podane w danych mapy i nie było otwierane ponownie.",
+ "zrodla": [
+  {
+   "nr": 1,
+   "opis": "„David Ben-Gurion”, Jewish Virtual Library (JVL).",
+   "link": "https://jewishvirtuallibrary.org/david-ben-gurion",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 2,
+   "opis": "„Ben-Gurion, David”, „Leksikon fun der nayer yidisher literatur”, Congress for Jewish Culture.",
+   "link": "https://congressforjewishculture.org/people/6477/Ben-Gurion-David",
+   "stan": "tylko fragment"
+  },
+  {
+   "nr": 3,
+   "opis": "M. Nowik, „Premier z Płońska”, „Newsweek Polska”, 2018, nr 22.",
+   "link": "https://www.newsweek.pl/historia/premier-z-plonska/034tfqh",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 4,
+   "opis": "„Israel Mourns the Death of David Ben Gurion”, Jewish Telegraphic Agency (JTA), 3 grudnia 1973.",
+   "link": "https://jta.org/1973/12/03/archive/israel-mourns-the-death-of-david-ben-gurion-memorial-ceremony-at-knesset",
+   "stan": "otwarte",
+   "grupa": "JTA"
+  },
+  {
+   "nr": 5,
+   "opis": "„Ben-Gurion (Gruen), David”, Encyclopaedia Judaica (Encyclopedia.com).",
+   "link": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ben-gurion-gruen-david",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 6,
+   "opis": "J. Rosenblum, „David Ben-Gurion”, EBSCO Research Starters, 2024.",
+   "link": "https://www.ebsco.com/research-starters/history/david-ben-gurion/",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 7,
+   "opis": "A. Shatz, „We Are Conquerors”, omówienie biografii T. Segeva „A State at Any Cost”, „London Review of Books”, 2019 (przedruk: Portside).",
+   "link": "https://portside.org/2019-10-24/we-are-conquerors-biographing-ben-gurion",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 8,
+   "opis": "„Palestine War”, Interactive Encyclopedia of the Palestine Question, Institute for Palestine Studies.",
+   "link": "https://palquest.palestine-studies.org/en/highlight/31109/iv-palestine-war-and-nakba",
+   "stan": "z opisu na mapie",
+   "grupa": "Institute for Palestine Studies"
+  },
+  {
+   "nr": 9,
+   "opis": "M. Kramer, „The May 1948 Vote that Made the State of Israel”, „Mosaic”, 2018.",
+   "link": "https://martinkramer.org/the-may-1948-vote-that-made-the-state-of-israel/",
+   "stan": "otwarte",
+   "grupa": "Kramer"
+  },
+  {
+   "nr": 10,
+   "opis": "B. Morris, „The New Historiography: Israel Confronts Its Past”, w: „Making Israel”, University of Michigan Press, 2007 (PDF).",
+   "link": "https://www.press.umich.edu/pdf/9780472115419-ch1.pdf",
+   "stan": "otwarte",
+   "grupa": "Morris"
+  },
+  {
+   "nr": 11,
+   "opis": "E. Karsh, „Benny Morris and the Reign of Error”, „Middle East Quarterly”.",
+   "link": "https://www.meforum.org/middle-east-quarterly/benny-morris-and-the-reign-of-error",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 12,
+   "opis": "„The Palestinian Exodus 1948”, rozmowa D. Rubinsteina z B. Morrisem, „Palestine-Israel Journal”, 1995, nr 4.",
+   "link": "https://www.pij.org/articles/597/the-palestinian-exodus-1948",
+   "stan": "otwarte",
+   "grupa": "Morris"
+  },
+  {
+   "nr": 13,
+   "opis": "„United Nations Bulletin”, 1 stycznia 1949, s. 10–11.",
+   "link": "https://archive.org/details/sim_united-nations-bulletin_1949-01-01_6_1",
+   "stan": "z opisu na mapie"
+  },
+  {
+   "nr": 14,
+   "opis": "A. Manna, „Nakba and Survival”, University of California Press, 2022.",
+   "link": "https://archive.org/details/oapen-20.500.12657-57873",
+   "stan": "z opisu na mapie"
+  },
+  {
+   "nr": 15,
+   "opis": "Rezolucja nr 194 Zgromadzenia Ogólnego ONZ, 11 grudnia 1948, Avalon Project, Yale Law School.",
+   "link": "https://avalon.law.yale.edu/20th_century/decad171.asp",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 16,
+   "opis": "W. Eytan, „The First Ten Years: A Diplomatic History of Israel”, Simon and Schuster, 1958.",
+   "link": "https://archive.org/details/firsttenyearsadi001996mbp",
+   "stan": "z opisu na mapie"
+  },
+  {
+   "nr": 17,
+   "opis": "„Developments of the Quarter”, „The Middle East Journal”, 1949, nr 4.",
+   "link": "https://archive.org/details/sim_middle-east-journal_1949-10_3_4",
+   "stan": "z opisu na mapie"
+  },
+  {
+   "nr": 18,
+   "opis": "„Operation Kadesh – the Suez Crisis 1956”, Archiwum Izraelskich Sił Obronnych.",
+   "link": "https://archives.mod.gov.il/sites/English/Exhibitions/Pages/Operation-Kadesh.aspx",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 19,
+   "opis": "A. Shlaim, „The Protocol of Sèvres, 1956: Anatomy of a War Plot”, „International Affairs”, 1997, nr 3 (kopia tekstu w internecie).",
+   "link": "https://thesevresprotocol.blogspot.com/",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 20,
+   "opis": "J. Wallach, „Sinai Campaign”, Encyclopaedia Judaica (Encyclopedia.com).",
+   "link": "https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/sinai-campaign",
+   "stan": "z opisu na mapie"
+  },
+  {
+   "nr": 21,
+   "opis": "Foreign Relations of the United States 1955–1957, t. XVI, dok. 373, Office of the Historian.",
+   "link": "https://history.state.gov/historicaldocuments/frus1955-57v16/d373",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 22,
+   "opis": "Y. Galai, „Remembering the Palestinians Murdered at Kafr Qasim”, „The Conversation”, 2016.",
+   "link": "https://theconversation.com/remembering-the-palestinians-murdered-at-kafr-qasim-six-decades-ago-67880",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 23,
+   "opis": "„Sealed Court Transcripts of Kafr Qasim Massacre Trial Revealed”, „Asharq Al-Awsat”, 2022.",
+   "link": "https://english.aawsat.com/home/article/3788226/sealed-court-transcripts-kafr-qasim-massacre-trial-revealed-after-66-years?page=1",
+   "stan": "z opisu na mapie"
+  },
+  {
+   "nr": 24,
+   "opis": "A. Cohen, „Israel and the Bomb”, Columbia University Press, 1998 (kopia PDF).",
+   "link": "https://www.rahs-open-lid.com/wp-content/uploads/2024/01/Cohen-Avner-Israel-and-the-Bomb-Columbia-University-Press-1998.pdf",
+   "stan": "otwarte",
+   "grupa": "Cohen"
+  },
+  {
+   "nr": 25,
+   "opis": "A. Cohen, W. Burr, „The Eisenhower Administration and the Discovery of Dimona”, National Security Archive, 2015.",
+   "link": "https://nsarchive2.gwu.edu/nukevault/ebb510/",
+   "stan": "otwarte",
+   "grupa": "Cohen"
+  },
+  {
+   "nr": 26,
+   "opis": "„Wrestling With Nuclear Opacity”, omówienie książki A. Cohena, „Arms Control Today”, 2010.",
+   "link": "https://www.armscontrol.org/act/2010-11/wrestling-nuclear-opacity",
+   "stan": "tylko fragment"
+  },
+  {
+   "nr": 27,
+   "opis": "A. Cohen, „Crossing the Threshold”, „Arms Control Today”, 2007.",
+   "link": "https://www.armscontrol.org/node/2377",
+   "stan": "z opisu na mapie",
+   "grupa": "Cohen"
+  },
+  {
+   "nr": 28,
+   "opis": "M.Z. Frank, „Biltmore Program”, Encyclopaedia Judaica (Encyclopedia.com).",
+   "link": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/biltmore-program",
+   "stan": "z opisu na mapie"
+  },
+  {
+   "nr": 29,
+   "opis": "Y. Lapidot, „The Altalena Affair”, Jewish Virtual Library.",
+   "link": "https://jewishvirtuallibrary.org/history-wing/israeli-history/miscellaneous-2/the-altalena-affair",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 30,
+   "opis": "H. Sacher, „Israel: The Establishment of a State”, Weidenfeld and Nicolson, 1952.",
+   "link": "https://archive.org/details/israeltheestabli006528mbp",
+   "stan": "z opisu na mapie"
+  },
+  {
+   "nr": 31,
+   "opis": "Przemówienie Ben Guriona w Knesecie o Jerozolimie, 5 grudnia 1949, Boston University.",
+   "link": "https://www.bu.edu/mzank/Jerusalem/tx/b-g-speech1949.htm",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 32,
+   "opis": "„1952 Reparation Agreement with Germany”, HistoryCentral.",
+   "link": "https://www.historycentral.com/Israel/Reperations.html",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 33,
+   "opis": "C. Shindler, „Storming the Capitol; Storming the Knesset”, „The Jewish Chronicle”, 2021.",
+   "link": "http://www.colinshindler.com/storming-the-capitol-storming-the-knesset/",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 34,
+   "opis": "„The Jewish Chronicle”, 11 stycznia 1952.",
+   "link": "https://archive.org/details/sim_jewish-chronicle_the-jewish-chronicle_1952-01-11_4316",
+   "stan": "z opisu na mapie"
+  },
+  {
+   "nr": 35,
+   "opis": "L. Rokach, „Israeli State Terrorism: An Analysis of the Sharett Diaries”, „Journal of Palestine Studies”, 1980, nr 3.",
+   "link": "https://digitalprojects.palestine-studies.org/jps/fulltext/38620",
+   "stan": "z opisu na mapie"
+  },
+  {
+   "nr": 36,
+   "opis": "Protokół S/PV.630 Rady Bezpieczeństwa ONZ, raport gen. V. Bennikego, 27 października 1953.",
+   "link": "https://www.un.org/unispal/document/auto-insert-176158/",
+   "stan": "z opisu na mapie"
+  },
+  {
+   "nr": 37,
+   "opis": "Raport S/3373 gen. E.L.M. Burnsa dla ONZ, 17 marca 1955 (PDF).",
+   "link": "https://unispal.un.org/pdfs/9B6D54ABDDB2D37E8525682C0054DD4B.pdf",
+   "stan": "tylko fragment"
+  },
+  {
+   "nr": 38,
+   "opis": "G. Laron, „Cutting the Gordian Knot”, Wilson Center, 2007 (PDF).",
+   "link": "https://www.wilsoncenter.org/sites/default/files/media/documents/publication/WP55_WebFinal.pdf",
+   "stan": "z opisu na mapie"
+  },
+  {
+   "nr": 39,
+   "opis": "„Operation Eichmann”, wystawa Yad Vashem.",
+   "link": "https://wwv.yadvashem.org/yv/en/exhibitions/eichmann/operation-eichmann.asp",
+   "stan": "z opisu na mapie"
+  },
+  {
+   "nr": 40,
+   "opis": "K. Delorme, „The Mossad Mission to Capture Adolf Eichmann”, AFP, „The Times of Israel”, 2020.",
+   "link": "https://www.timesofisrael.com/the-mossad-mission-to-capture-adolf-eichmann/",
+   "stan": "z opisu na mapie"
+  },
+  {
+   "nr": 41,
+   "opis": "O. Kenig, „Sprawa Lawona: po pięćdziesięciu latach”, Israel Democracy Institute, 2011.",
+   "link": "https://www.idi.org.il/articles/7998",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 42,
+   "opis": "„Palestinians Under Military Rule in Israel, 1948–1966”, Institute for Palestine Studies.",
+   "link": "https://www.palquest.org/en/highlight/14340/palestinians-under-military-rule-israel-1948-1966",
+   "stan": "z opisu na mapie",
+   "grupa": "Institute for Palestine Studies"
+  },
+  {
+   "nr": 43,
+   "opis": "S. Munayyer, „The Fall of Lydda”, „Journal of Palestine Studies”, 1998, nr 4 (PDF).",
+   "link": "https://www.palquest.org/sites/default/files/The_Fall_of_Lydda.pdf",
+   "stan": "z opisu na mapie"
+  },
+  {
+   "nr": 44,
+   "opis": "„Allon Brands As Totally False Account of Expulsion of Arabs in 1948 War”, JTA, 1979.",
+   "link": "https://www.jta.org/archive/allon-brands-as-totally-false-account-of-expulsion-of-arabs-in-1948-war",
+   "stan": "otwarte",
+   "grupa": "JTA"
+  },
+  {
+   "nr": 45,
+   "opis": "J. Beinin, „No More Tears: Benny Morris and the Road Back from Liberal Zionism”, „Middle East Report”, 2004.",
+   "link": "https://www.merip.org/2004/03/no-more-tears/",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 46,
+   "opis": "„Journal of Palestine Studies Compounds its Ben-Gurion Error”, CAMERA.",
+   "link": "https://www.camera.org/article/journal-of-palestine-studies-compounds-its-ben-gurion-error/",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 47,
+   "opis": "Y. Weitz, „Dialectical versus Unequivocal”, w: „Making Israel”, University of Michigan Press, 2007 (PDF).",
+   "link": "https://press.umich.edu/pdf/9780472115419-ch10.pdf",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 48,
+   "opis": "M. Kramer, „The New York Times stands by its error”, 2018.",
+   "link": "https://martinkramer.org/2018/08/06/the-new-york-times-stands-by-its-error/",
+   "stan": "otwarte",
+   "grupa": "Kramer"
+  },
+  {
+   "nr": 49,
+   "opis": "„Ben Gurion Favors Return of All Territories Except Golan Heights, East Jerusalem”, JTA, 27 października 1969.",
+   "link": "https://www.jta.org/archive/ben-gurion-favors-return-of-all-territories-except-golan-heights-east-jerusalem",
+   "stan": "otwarte",
+   "grupa": "JTA"
+  }
+ ],
+ "fakty": [
+  {
+   "gdzie": "metryczka",
+   "fakt": "urodzony 16 października 1886 w Płońsku, zmarł 1 grudnia 1973",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) obie daty, Płońsk"
+    },
+    {
+     "zrodlo": 2,
+     "cytat": "(streszczenie) 16 października 1886 – 1 grudnia 1973, Płońsk"
+    },
+    {
+     "zrodlo": 3,
+     "cytat": "(streszczenie) zmarł 1 grudnia 1973 po wylewie, pochowany w Sede Boker"
+    },
+    {
+     "zrodlo": 4,
+     "cytat": "(streszczenie) zmarł w sobotę po 11 w Tel ha-Szomer, w wieku 87 lat; przy łóżku Amos, Geula i Renana"
+    }
+   ]
+  },
+  {
+   "gdzie": "metryczka, oś 1906–1935",
+   "fakt": "droga do przywództwa",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) Jafa 7 września 1906, Histadrut 1921–1935, przewodniczący Agencji od 1935"
+    },
+    {
+     "zrodlo": 3,
+     "cytat": "(streszczenie) praca na roli, Histadrut 1921, aresztowany i wydalony z Turcji, dzieci Amos, Geula, Renana"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "(streszczenie) wyjazd we wrześniu 1906, sady w Petach Tikwie, wydalenie w marcu 1915, ślub z Paulą Munweis z Mińska, Legion Żydowski, sekretarz Histadrutu przez 14 lat, od 1935 szef Agencji Żydowskiej"
+    },
+    {
+     "zrodlo": 6,
+     "cytat": "(streszczenie) wyjazd 1906, deportacja 1915, ślub 5 grudnia 1917, bank, gazeta Davar i firma budowlana Histadrutu, szef Agencji od 1935"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "(streszczenie) praca w sadzie pomarańczowym"
+    }
+   ]
+  },
+  {
+   "gdzie": "wstęp",
+   "fakt": "dwa spojrzenia na rok 1948",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) powszechnie uznawany za głównego założyciela państwa"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "(streszczenie) Nakba, około 700 tysięcy wygnanych"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "(streszczenie) dla Palestyńczyków wojna 1948 to Nakba"
+    }
+   ]
+  },
+  {
+   "gdzie": "decyzja maj 1948",
+   "fakt": "okoliczności proklamacji",
+   "dowody": [
+    {
+     "zrodlo": 3,
+     "cytat": "(streszczenie) dzień po proklamacji atak Egiptu, Syrii, Transjordanii, Iraku i Libanu"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "(streszczenie) decyzja mimo wątpliwości kolegów i nacisku rządu USA"
+    },
+    {
+     "zrodlo": 6,
+     "cytat": "(streszczenie) Marshall radził nie ogłaszać niepodległości; 14 maja proklamacja; atak pięciu państw arabskich"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "(streszczenie) Arabowie odrzucili podział; Izrael zdobył 40 procent więcej ziemi niż w planie; 6 tysięcy zabitych; w deklaracji pominięto granice"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "(streszczenie) utrata kraju przez Palestyńczyków"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "(streszczenie) rozmowa Marshalla z Szertokiem 8 maja, posiedzenie 12 maja, głosowanie 5:4 o granicach, brak w protokole głosowania 6:4, list Ben Guriona do Naora z 1968"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "(streszczenie) inwazja 15 maja; 600–760 tysięcy uchodźców; państwo palestyńskie nie powstało"
+    }
+   ]
+  },
+  {
+   "gdzie": "decyzja czerwiec 1948",
+   "fakt": "sprzeciw wobec powrotu uchodźców",
+   "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "(streszczenie) w rządzie przyznał, że wrogość wynika z wypędzenia setek tysięcy uchodźców; ataki przy granicy"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "(streszczenie) większość przywódców chciała państwa z jak najmniejszą mniejszością arabską; konferencja w Lozannie bez wyniku"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "(streszczenie) cytuje protokół z 16 czerwca 1948: zapobiec powrotom za wszelką cenę w czasie wojny, sprzeciw także po wojnie; twierdzi, że decyzji formalnej nie było, a mówiło o tym trzech ministrów"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "(streszczenie) 16 czerwca polityka niewpuszczania uchodźców została ustalona, Ben Gurion dodał: także po wojnie"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "(streszczenie) tekst uchwały nr 194 z 11 grudnia 1948"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "(streszczenie) uchwała nr 194 i polityka Izraela wobec uchodźców, s. 121, 127–128"
+    },
+    {
+     "zrodlo": 15,
+     "cytat": "(streszczenie) punkt 11: pozwolić na powrót chętnym do życia w pokoju"
+    },
+    {
+     "zrodlo": 16,
+     "cytat": "(streszczenie) rozmowy w Lozannie, s. 53–58"
+    },
+    {
+     "zrodlo": 17,
+     "cytat": "(streszczenie) oferta przyjęcia 100 tysięcy osób, s. 451–453"
+    }
+   ]
+  },
+  {
+   "gdzie": "decyzja 1956",
+   "fakt": "zmowa w Sèvres i wojna",
+   "dowody": [
+    {
+     "zrodlo": 5,
+     "cytat": "(streszczenie) rozmowy we Francji, atak 29 października, wycofanie do marca 1957, droga do Ejlatu otwarta"
+    },
+    {
+     "zrodlo": 6,
+     "cytat": "(streszczenie) nacisk USA i swoboda żeglugi do Ejlatu"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "(streszczenie) cel: usunąć Nasera; zajęcie Synaju w cztery dni; nacisk USA; prawie 50 zabitych w Kafr Kasim"
+    },
+    {
+     "zrodlo": 18,
+     "cytat": "(streszczenie) blokada cieśniny Tiran, zakup broni w Czechosłowacji, fedaini, cele operacji Kadesz"
+    },
+    {
+     "zrodlo": 19,
+     "cytat": "(streszczenie) przebieg rozmów 22–24 października, plan przebudowy Bliskiego Wschodu, dziennik Ben Guriona, propozycja spisania protokołu, brak bezpośredniej groźby ze strony Egiptu"
+    },
+    {
+     "zrodlo": 20,
+     "cytat": "(streszczenie) przebieg kampanii synajskiej i ataki fedainów"
+    },
+    {
+     "zrodlo": 21,
+     "cytat": "(streszczenie) nota o protokole podpisanym 24 października przez Ben Guriona, Pineau i Deana"
+    },
+    {
+     "zrodlo": 22,
+     "cytat": "(streszczenie) 49 zabitych w Kafr Kasim"
+    },
+    {
+     "zrodlo": 23,
+     "cytat": "(streszczenie) 49 zabitych, akta procesu"
+    }
+   ]
+  },
+  {
+   "gdzie": "decyzja 1957",
+   "fakt": "Dimona",
+   "dowody": [
+    {
+     "zrodlo": 6,
+     "cytat": "(streszczenie) Francja zgodziła się zbudować reaktor w Dimonie"
+    },
+    {
+     "zrodlo": 19,
+     "cytat": "(streszczenie) ostatecznym celem była broń jądrowa; rozmowa o reaktorze w Sèvres i toast"
+    },
+    {
+     "zrodlo": 24,
+     "cytat": "(streszczenie) rozdział o Ben Gurionie: lęk przed koalicją arabską i nową Zagładą, broń na ostateczność; korespondencja z Kennedym w 1963; brak formalnych gwarancji USA; powody dymisji"
+    },
+    {
+     "zrodlo": 25,
+     "cytat": "(streszczenie) Francja jako dostawca; oświadczenie w Knesecie 21 grudnia 1960; strategia ukrywania"
+    },
+    {
+     "zrodlo": 26,
+     "cytat": "(streszczenie) izraelska polityka niejasności w sprawie broni jądrowej"
+    },
+    {
+     "zrodlo": 27,
+     "cytat": "(streszczenie) program jądrowy i pierwsze ładunki w 1967"
+    }
+   ]
+  },
+  {
+   "gdzie": "oś 1935–1942",
+   "fakt": "plan podziału i program biltmorski",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) plan Peela jako stopień do celu; poparcie programu biltmorskiego"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "(streszczenie) poparcie podziału w 1937; program biltmorski wbrew Weizmannowi"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "(streszczenie) plan Peela jako bodziec do zdobywania kraju krok po kroku"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "(streszczenie) list do syna i słowa z 1938: częściowe państwo to początek"
+    },
+    {
+     "zrodlo": 28,
+     "cytat": "(streszczenie) przebieg konferencji w maju 1942"
+    }
+   ]
+  },
+  {
+   "gdzie": "oś 22 czerwca 1948",
+   "fakt": "„Altalena”",
+   "dowody": [
+    {
+     "zrodlo": 5,
+     "cytat": "(streszczenie) kontrowersyjny rozkaz zatopienia statku, jedna armia"
+    },
+    {
+     "zrodlo": 29,
+     "cytat": "(streszczenie) Ben Gurion kazał ostrzelać statek; 16 zabitych z Irgunu i trzech żołnierzy"
+    },
+    {
+     "zrodlo": 30,
+     "cytat": "(streszczenie) opis sprawy, s. 274–275"
+    }
+   ]
+  },
+  {
+   "gdzie": "oś 1949",
+   "fakt": "wybory i Jerozolima",
+   "dowody": [
+    {
+     "zrodlo": 3,
+     "cytat": "(streszczenie) 46 posłów Mapai, rządy koalicyjne"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "(streszczenie) rządy koalicyjne; w grudniu 1949 Jerozolima stolicą"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "(streszczenie) nie zdobyto Starego Miasta"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "(streszczenie) wybory 1949, s. 235–239"
+    },
+    {
+     "zrodlo": 16,
+     "cytat": "(streszczenie) spór o Jerozolimę, s. 69–76"
+    },
+    {
+     "zrodlo": 17,
+     "cytat": "(streszczenie) stan miasta w 1949"
+    },
+    {
+     "zrodlo": 30,
+     "cytat": "(streszczenie) wyniki wyborów, s. 310"
+    },
+    {
+     "zrodlo": 31,
+     "cytat": "(streszczenie) żydowska Jerozolima nieodłączną częścią Izraela"
+    }
+   ]
+  },
+  {
+   "gdzie": "oś 1952",
+   "fakt": "odszkodowania",
+   "dowody": [
+    {
+     "zrodlo": 5,
+     "cytat": "(streszczenie) poparł układ głównie z powodu braku dewiz"
+    },
+    {
+     "zrodlo": 32,
+     "cytat": "(streszczenie) spór, zamieszki, wynik 61:50, znaczenie dla gospodarki, podwojenie ludności"
+    },
+    {
+     "zrodlo": 33,
+     "cytat": "(streszczenie) debata od 7 stycznia, tłum pod Knesetem, 61:50"
+    },
+    {
+     "zrodlo": 34,
+     "cytat": "(streszczenie) relacja z zamieszek"
+    }
+   ]
+  },
+  {
+   "gdzie": "oś 1953–1955",
+   "fakt": "Kibja, odejście i powrót",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) Sde Boker, powrót w 1955"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "(streszczenie) dymisja w grudniu 1953, Sde Boker, powrót w lutym 1955, premier od listopada, polityka odwetu; Szaret premierem"
+    },
+    {
+     "zrodlo": 6,
+     "cytat": "(streszczenie) Sde Boker i powrót po skandalu w ministerstwie"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "(streszczenie) odwet za zabicie matki i dwojga dzieci, twierdzenie, że zrobili to cywile; powrót po roku"
+    },
+    {
+     "zrodlo": 35,
+     "cytat": "(streszczenie) dzienniki Szareta o Kibji i Gazie; Szaret sprzeciwiał się odwetom"
+    },
+    {
+     "zrodlo": 36,
+     "cytat": "(streszczenie) 53 zabitych, udział 250–300 żołnierzy"
+    },
+    {
+     "zrodlo": 37,
+     "cytat": "(streszczenie) zabici Egipcjanie w Gazie"
+    },
+    {
+     "zrodlo": 38,
+     "cytat": "(streszczenie) rajd na Gazę i jego skutki, s. 1–2"
+    }
+   ]
+  },
+  {
+   "gdzie": "oś 1960",
+   "fakt": "Eichmann",
+   "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "(streszczenie) proces miał zjednoczyć Izraelczyków wokół pamięci o Zagładzie"
+    },
+    {
+     "zrodlo": 39,
+     "cytat": "(streszczenie) przebieg porwania i ogłoszenie w Knesecie"
+    },
+    {
+     "zrodlo": 40,
+     "cytat": "(streszczenie) przebieg porwania"
+    }
+   ]
+  },
+  {
+   "gdzie": "oś 1963",
+   "fakt": "dymisja, Lawon, Rafi",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) 16 czerwca 1963, powody osobiste; Rafi 10 miejsc; pochowany obok żony"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "(streszczenie) spór o Lawona, dymisja, Rafi 10 miejsc"
+    },
+    {
+     "zrodlo": 6,
+     "cytat": "(streszczenie) odmowa uznania dowodów na korzyść Lawona; 10 miejsc"
+    },
+    {
+     "zrodlo": 41,
+     "cytat": "(streszczenie) spór o Lawona zaszkodził mu; konflikt z Eszkolem i powstanie Rafi"
+    }
+   ]
+  },
+  {
+   "gdzie": "bilans",
+   "fakt": "zasługi i zarzuty",
+   "dowody": [
+    {
+     "zrodlo": 5,
+     "cytat": "(streszczenie) rozwiązanie sztabu Palmachu, jedna armia, szkoła państwowa, nauka"
+    },
+    {
+     "zrodlo": 6,
+     "cytat": "(streszczenie) cywilna kontrola nad wojskiem; podwojenie liczby Żydów 1949–1953"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "(streszczenie) uczciwość w sprawach pieniędzy, sztuka budowania państwa; rządy wojskowe nad Arabami; pogardliwe słowa o ocalałych i Żydach z krajów arabskich"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "(streszczenie) wojnę zaczęli Arabowie"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "(streszczenie) rządy wojskowe, s. 199–201"
+    },
+    {
+     "zrodlo": 30,
+     "cytat": "(streszczenie) jednolita armia, s. 270–276"
+    },
+    {
+     "zrodlo": 42,
+     "cytat": "(streszczenie) rządy wojskowe 1948–1966, przepustki"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne: Lod i Ramla",
+   "fakt": "czy był rozkaz",
+   "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "(streszczenie) dziesiątki tysięcy wypędzonych, gest ręką"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "(streszczenie) wypędzenia z Lod i Ramli za zgodą części władz, brak ogólnego planu"
+    },
+    {
+     "zrodlo": 43,
+     "cytat": "(streszczenie) relacja mieszkańca Lod"
+    },
+    {
+     "zrodlo": 44,
+     "cytat": "(streszczenie) streszcza relację Rabina i zaprzeczenie Allona"
+    },
+    {
+     "zrodlo": 45,
+     "cytat": "(streszczenie) ucieczka i wypędzenia z wiosny 1948 zbiegają się z Planem D, a Morris nie wyciąga z tego wniosku"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne: list z 1937",
+   "fakt": "zamazane słowa",
+   "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "(streszczenie) poparcie przymusowego przesiedlenia w dzienniku z 1937"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "(streszczenie) od połowy lat trzydziestych poparcie dla przesiedlenia"
+    },
+    {
+     "zrodlo": 46,
+     "cytat": "(streszczenie) opis rękopisu listu z 5 października 1937; zmiana cytatu przez Morrisa w wydaniu hebrajskim z 1991"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne: Zagłada",
+   "fakt": "spór badaczy",
+   "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "(streszczenie) Segev: chłód był przede wszystkim bezradnością"
+    },
+    {
+     "zrodlo": 47,
+     "cytat": "(streszczenie) stanowiska Segeva, Beit-Zviego i Frilinga, s. 290–293"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne: 1967",
+   "fakt": "mit o oddaniu ziem",
+   "dowody": [
+    {
+     "zrodlo": 48,
+     "cytat": "(streszczenie) tłumaczenie oświadczenia z 19 czerwca 1967; brak potwierdzenia relacji Hertzberga"
+    },
+    {
+     "zrodlo": 49,
+     "cytat": "(streszczenie) wypowiedź z października 1969"
+    }
+   ]
+  },
+  {
+   "gdzie": "ludzie",
+   "fakt": "związki z bohaterem",
+   "dowody": [
+    {
+     "zrodlo": 5,
+     "cytat": "(streszczenie) spory z Weizmannem, Szaret premierem, Eszkol następcą"
+    },
+    {
+     "zrodlo": 6,
+     "cytat": "(streszczenie) spór z Weizmannem o politykę wobec Londynu"
+    },
+    {
+     "zrodlo": 18,
+     "cytat": "(streszczenie) Dajan proponował atak już w listopadzie 1955, Peres kupował broń"
+    },
+    {
+     "zrodlo": 19,
+     "cytat": "(streszczenie) Dajan za wojną prewencyjną, Peres i reaktor"
+    },
+    {
+     "zrodlo": 25,
+     "cytat": "(streszczenie) Peres prowadził program jądrowy"
+    },
+    {
+     "zrodlo": 29,
+     "cytat": "(streszczenie) Begin na pokładzie statku"
+    },
+    {
+     "zrodlo": 33,
+     "cytat": "(streszczenie) Begin przeciw odszkodowaniom"
+    }
+   ]
+  }
+ ],
+ "rozbieznosci": [
+  "Data wylewu przed śmiercią: JTA podaje 18 października 1973, inne opracowania 18 listopada; karta nie podaje dnia.",
+  "Liczba zabitych w Kibji: 53 według ONZ, około 70 u Segeva, 75 u S. Hadawiego.",
+  "Pierwszy okres urzędu: odszedł w grudniu 1953, a Mosze Szaret formalnie objął rząd w styczniu 1954, dlatego część źródeł podaje 1948–1954.",
+  "Nazwisko panieńskie żony: Munweis (Encyclopaedia Judaica, EBSCO) albo Monbesz, Munbaz (JVL, „Newsweek”).",
+  "Liczba uchodźców z 1948 roku: 600–760 tysięcy u Morrisa, około 700 tysięcy u Segeva."
+ ]
+}

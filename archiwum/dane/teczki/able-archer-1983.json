@@ -2,9 +2,9 @@
   "id": "able-archer-1983",
   "tytul": "Able Archer 83",
   "podtytul": "Ćwiczenia NATO, które Moskwa mogła wziąć za początek wojny",
-  "data": "Listopad 1983",
+  "data": "listopad 1983",
   "miejsce": "Europa Zachodnia i Środkowa",
-  "minuty": 3,
+  "minuty": 9,
   "obraz": {
     "plik": "raport.jpg",
     "alt": "Pierwsza strona odtajnionego raportu wojskowego",
@@ -66,6 +66,79 @@
             "podpis": "gora"
           }
         ]
+      },
+      {
+        "id": "niemcy",
+        "tytul": "Dwie strony granicy",
+        "opis": "Mapa podzielonych Niemiec i krajów sąsiednich: Ramstein, Bruksela, Berlin i Neuruppin",
+        "uwaga": "Granice z końca 1983 r.",
+        "obszar": [
+          2,
+          47.4,
+          17,
+          54.6
+        ],
+        "rok": 1983,
+        "kraj": 260,
+        "rzekiDo": 4,
+        "rzekiGlowne": [],
+        "trasy": [],
+        "punkty": [
+          {
+            "nazwa": "Ramstein",
+            "lat": 49.44,
+            "lng": 7.6,
+            "podpis": "dol",
+            "cel": true
+          },
+          {
+            "nazwa": "Bruksela",
+            "lat": 50.85,
+            "lng": 4.35,
+            "podpis": "gora"
+          },
+          {
+            "nazwa": "Neuruppin",
+            "lat": 52.93,
+            "lng": 12.8,
+            "podpis": "lewo"
+          },
+          {
+            "nazwa": "Berlin",
+            "lat": 52.52,
+            "lng": 13.4,
+            "podpis": "dol"
+          }
+        ]
+      },
+      {
+        "id": "scenariusz",
+        "tytul": "Wojna według scenariusza",
+        "opis": "Kolejne dni wymyślonej wojny w scenariuszu Able Archer 83",
+        "uwaga": "To wydarzenia zmyślone na potrzeby ćwiczeń. Streszczenie historyka dowództwa NATO.{22}",
+        "schemat": [
+          {
+            "nazwa": "4 listopada",
+            "opis": "„Pomarańczowi” atakują NATO"
+          },
+          {
+            "nazwa": "6 listopada",
+            "opis": "używają broni chemicznej"
+          },
+          {
+            "nazwa": "7 listopada",
+            "opis": "NATO rozważa użycie broni jądrowej"
+          },
+          {
+            "nazwa": "9 listopada",
+            "opis": "pierwsze uderzenie jądrowe nie pomogło"
+          },
+          {
+            "nazwa": "11 listopada",
+            "opis": "drugie uderzenie i koniec ćwiczeń",
+            "cel": true
+          }
+        ]
       }
     ],
     "kroki": [
@@ -79,11 +152,26 @@
         ],
         "tekst": [
           "KGB rozpoczyna operację RYaN. Agenci na Zachodzie mają wypatrywać oznak ataku jądrowego.{8}{11}{12}",
-          "Liczą na przykład światła, które palą się nocą w ważnych urzędach.{6}{7}{12}"
+          "Najważniejsze to „nie przegapić” przygotowań wroga do uderzenia, mówi szef KGB Jurij Andropow. Jego tajne przemówienie odnaleziono w Kijowie, podaje National Security Archive, amerykańskie archiwum odtajnionych dokumentów.{20}",
+          "Radzieccy przywódcy pamiętają rok 1941, gdy Niemcy zaatakowały ich z zaskoczenia.{14}{16}{23}"
         ]
       },
       {
-        "kiedy": "Marzec–wrzesień 1983",
+        "kiedy": "luty 1983",
+        "tytul": "Światła i krew",
+        "plansza": "europa",
+        "punkty": [
+          "Londyn",
+          "Moskwa"
+        ],
+        "tekst": [
+          "Ludzie KGB w Londynie dostają listę oznak wojny. Liczą na przykład światła, które palą się nocą w ważnych urzędach.{6}{7}{12} Mają też pilnować zapasów krwi.{6}{7}{20}",
+          "Moskwa pyta nawet o cenę krwi, choć Brytyjczycy oddają ją za darmo, piszą CrimeReads i Atomic Heritage Foundation.{6}{12}",
+          "Oficerowie na placówkach nie bardzo wierzą w atak, ale nie chcą sprzeciwiać się centrali. Ślą więc niepokojące wieści. Tak wspominał Oleg Gordijewski, oficer KGB, który pracował dla Brytyjczyków.{2}{6}{12}"
+        ]
+      },
+      {
+        "kiedy": "styczeń–marzec 1983",
         "tytul": "Coraz gorzej",
         "plansza": "europa",
         "punkty": [
@@ -91,56 +179,150 @@
         ],
         "tekst": [
           "Prezydent USA Ronald Reagan nazywa ZSRR „imperium zła”. Zapowiada też kosmiczną tarczę przeciwrakietową.{12}{14}{16}",
-          "1 września radziecki myśliwiec zestrzeliwuje koreański samolot pasażerski.{12}{13}{14}"
+          "Moskwa boi się również amerykańskich rakiet Pershing II, które mają stanąć w RFN. Mogłyby dolecieć w kilka minut.{12}{16}{20}",
+          "Przy guziku może przecież siedzieć „pijany amerykański sierżant albo narkoman”, mówi w styczniu Andropow, od niedawna przywódca ZSRR. Jego słowa z rozmowy z politykiem z RFN przytacza National Security Archive.{20}"
         ]
       },
       {
-        "kiedy": "Listopad 1983",
-        "tytul": "Wojna na papierze",
+        "kiedy": "wrzesień 1983",
+        "tytul": "Samolot i fałszywy alarm",
         "plansza": "europa",
+        "punkty": [
+          "Moskwa"
+        ],
+        "tekst": [
+          "1 września radziecki myśliwiec zestrzeliwuje koreański samolot pasażerski.{12}{13}{14} Ginie 269 osób.{12}{16}{24}",
+          "26 września radzieckie satelity zgłaszają pięć amerykańskich rakiet w locie. Dyżurny oficer Stanisław Pietrow uznaje to za błąd.{15}{16}{24}{25} Ma rację. Satelitę zmyliło słońce odbite od chmur, wyjaśniają Radio Wolna Europa i pismo amerykańskich fizyków „APS News”.{24}{25}"
+        ]
+      },
+      {
+        "kiedy": "jesień 1983",
+        "tytul": "Wielkie manewry",
+        "plansza": "niemcy",
         "punkty": [
           "Bruksela",
           "Ramstein"
         ],
         "tekst": [
-          "Zaczynają się ćwiczenia Able Archer. Odbywają się co roku.{10}{14}{15} Tym razem są w nich nowe procedury, a część samolotów ćwiczy z atrapami głowic.{8}{10}{14}"
+          "NATO prowadzi w Europie jesienne manewry Autumn Forge. Bierze w nich udział około stu tysięcy żołnierzy.{2}{12}{16} Tysiące z nich przylatują z USA.{8}{12}{16}",
+          "Na końcu są ćwiczenia Able Archer, w których pracują już tylko sztaby. Uczą się, jak przejść od zwykłej wojny do jądrowej.{10}{12}{2}{22}"
+        ],
+        "obraz": {
+          "plik": "manewry.jpg",
+          "alt": "Pojazd z długim działem jedzie ulicą niemieckiego miasteczka, z włazu wygląda żołnierz",
+          "podpis": "Amerykańska haubica w miasteczku Schlitz-Willofs podczas manewrów „Reforger”, 21 września 1983 r.{29}"
+        }
+      },
+      {
+        "kiedy": "listopad 1983",
+        "tytul": "Wojna na papierze",
+        "plansza": "scenariusz",
+        "tekst": [
+          "Zaczynają się ćwiczenia Able Archer. Odbywają się co roku.{10}{14}{15}",
+          "W scenariuszu wojska „Pomarańczowych”, czyli Układu Warszawskiego, wchodzą na Zachód i używają gazów bojowych. NATO odpowiada bronią jądrową, a gdy to nie pomaga, uderza drugi raz. Tak streszczają go historyk Simon Miles i dowództwo NATO.{11}{22}",
+          "Tym razem wprowadzono nowe procedury, a część samolotów ćwiczy z atrapami głowic.{8}{10}{14}"
         ]
       },
       {
-        "kiedy": "8–9 listopada",
+        "kiedy": "2–4 listopada",
         "tytul": "Alarm po drugiej stronie",
-        "plansza": "europa",
+        "plansza": "niemcy",
         "punkty": [
-          "Berlin",
-          "Moskwa"
+          "Neuruppin",
+          "Berlin"
         ],
         "tekst": [
-          "Radzieckie samoloty w Niemczech Wschodnich przechodzą w stan gotowości.{8}{11}{13}{15} KGB wysyła do swoich placówek pilne depesze.{10}{11}{12}"
+          "Radzieckie samoloty w Niemczech Wschodnich przechodzą w stan gotowości.{8}{11}{13}{15}",
+          "Rozkaz obowiązuje od wieczora 2 listopada, napisze później generał Leonard Perroots z wywiadu amerykańskich sił powietrznych. Tę samą datę podaje tajny biuletyn dla rządu USA.{1}{19}",
+          "W każdym pułku jedna eskadra ma być uzbrojona i gotowa do startu w pół godziny.{1}{10}{15}{18}",
+          "Eskadra z Neuruppin dostaje zgodę, żeby nie zabierać urządzeń zakłócających radary, bo samoloty są źle wyważone. Ludzie Perrootsa podejrzewają, że wzięła ładunek, którego nigdy wcześniej nie nosiła.{1}{15}"
         ]
       },
       {
-        "kiedy": "Ramstein",
+        "kiedy": "5 listopada",
         "tytul": "Decyzja generała",
-        "plansza": "europa",
+        "plansza": "niemcy",
         "punkty": [
           "Ramstein"
         ],
         "tekst": [
-          "Generał Leonard Perroots z wywiadu amerykańskich sił powietrznych widzi ruch u przeciwnika. Radzi czekać i obserwować, a nie odpowiadać własnym alarmem.{8}{11}{15}",
-          "11 listopada ćwiczenia się kończą. Radzieckie jednostki wracają do normalnej służby.{10}{13}{16}"
+          "W bazie Ramstein Perroots czyta meldunek o ruchu u przeciwnika. Jego dowódca, generał Billy Minter, pyta, czy postawić w gotowość więcej samolotów.{1}{2}{15}{18}",
+          "Perroots radzi czekać i obserwować, a nie odpowiadać własnym alarmem.{8}{11}{15}"
         ]
       },
       {
-        "kiedy": "1984–2015",
+        "kiedy": "8–9 listopada",
+        "tytul": "Pilne depesze",
+        "plansza": "europa",
+        "punkty": [
+          "Moskwa",
+          "Londyn"
+        ],
+        "tekst": [
+          "KGB wysyła do swoich placówek pilne depesze.{10}{11}{12}",
+          "Każe sprawdzać, czy amerykańskie bazy w Europie są w stanie alarmu, i szukać oznak bliskiego ataku, podaje raport amerykańskiej rady wywiadowczej z 1990 roku.{10}{21}",
+          "W kwaterze głównej NATO pracuje agent wywiadu NRD Rainer Rupp. Po latach powie gazecie „The Berliner”, że zameldował wtedy: żaden atak nie jest planowany. To jego własna relacja.{26}"
+        ]
+      },
+      {
+        "kiedy": "11 listopada",
+        "tytul": "Koniec ćwiczeń",
+        "plansza": "niemcy",
+        "punkty": [
+          "Neuruppin",
+          "Berlin"
+        ],
+        "tekst": [
+          "11 listopada ćwiczenia się kończą. Radzieckie jednostki wracają do normalnej służby.{10}{13}{16}",
+          "Dzień wcześniej biuletyn dla rządu USA oceniał, że alarm jest niezwykle szeroki, ale służy szkoleniu, a nie obronie przed atakiem.{18}{19}",
+          "Radziecki minister obrony Dmitrij Ustinow zapewnia w Moskwie, że „żadne knowania wroga nas nie zaskoczą”. Cytuje go raport rady wywiadowczej.{10}",
+          "Dopiero w grudniu Perroots dowiaduje się więcej. Meldunek NSA, czyli amerykańskiego wywiadu elektronicznego, mówi, że radziecka 4. Armia Lotnicza szykowała się też do „natychmiastowego użycia broni jądrowej”.{1}{15}{18}"
+        ]
+      },
+      {
+        "kiedy": "listopad 1983 – czerwiec 1984",
+        "tytul": "Co myśli Reagan",
+        "plansza": "europa",
+        "punkty": [
+          "Londyn"
+        ],
+        "tekst": [
+          "Tydzień po ćwiczeniach Reagan zapisuje w dzienniku, że trzeba uspokoić Rosjan.{3}{8}{10}",
+          "Brytyjczycy znają relacje Gordijewskiego. Premier Margaret Thatcher każe pilnie ustalić, jak rozmawiać z Amerykanami o radzieckich obawach, podają Atomic Heritage Foundation i Live Science.{12}{16}",
+          "W czerwcu 1984 roku Reagan czyta notatkę szefa CIA Williama Caseya i mówi, że to „naprawdę przerażające”. Tak podaje National Security Archive.{8}"
+        ],
+        "obraz": {
+          "plik": "reagan-gordijewski.jpg",
+          "alt": "Dwóch uśmiechniętych mężczyzn ściska sobie dłonie w gabinecie, trzeci stoi za nimi",
+          "podpis": "Ronald Reagan (z lewej) i Oleg Gordijewski w Białym Domu, 21 lipca 1987 r.{30}"
+        }
+      },
+      {
+        "kiedy": "1984–1990",
         "tytul": "Spór w tajnych raportach",
+        "plansza": "europa",
+        "punkty": [
+          "Moskwa"
+        ],
+        "tekst": [
+          "CIA uznaje w 1984 roku, że ZSRR nie bał się naprawdę.{8}{9}{11}{15}",
+          "W 1989 roku Perroots skarży się w liście, że wywiad nie zbadał sprawy do końca. „Co mogłoby się stać tamtego listopadowego dnia, gdybyśmy zaczęli stawiać siły w gotowość, zamiast czekać?”, pyta.{1}{2}{15}{18}",
+          "Doradcy wywiadowczy prezydenta USA badają sprawę od nowa. W 1990 roku dochodzą do innego wniosku niż CIA: strach był prawdziwy.{8}{13}{14}{15}",
+          "Piszą, że Stany mogły nieświadomie postawić stosunki z ZSRR na ostrzu noża.{8}{12}{14}{15}{16}"
+        ]
+      },
+      {
+        "kiedy": "2015–2021",
+        "tytul": "Otwarte teczki",
         "plansza": "europa",
         "punkty": [
           "Ramstein",
           "Moskwa"
         ],
         "tekst": [
-          "CIA uznaje w 1984 roku, że ZSRR nie bał się naprawdę.{8}{11}{15} Doradcy prezydenta USA dochodzą w 1990 roku do odwrotnego wniosku.{8}{13}{14}{15}",
-          "Ich raport odtajniono w 2015 roku, po 12 latach starań.{8}{14}{15}"
+          "Raport doradców prezydenta odtajniono w 2015 roku, po 12 latach starań.{8}{14}{15}",
+          "List Perrootsa ukazuje się w lutym 2021 roku.{2}{15}{18}",
+          "Simon Miles odpowiada artykułem „Mityczny strach przed wojną w 1983 roku”. Twierdzi, że zagrożenie wyolbrzymiono. Powołuje się na archiwa NRD i Czechosłowacji, w których ćwiczenia opisano bez niepokoju.{11}"
         ]
       }
     ]
@@ -152,17 +334,27 @@
       {
         "imie": "Leonard Perroots",
         "kto": "generał, wywiad sił powietrznych USA w Europie",
-        "tekst": "W 1989 roku napisał, że gdyby wiedział wszystko, nie jest pewien, co by doradził.{1}{2}{15}"
+        "tekst": "W 1989 roku napisał, że gdyby wiedział wszystko, nie jest pewien, co by doradził.{1}{2}{15} Zmarł w 2017 roku, podaje Task & Purpose.{2}"
       },
       {
         "imie": "Oleg Gordijewski",
         "kto": "oficer KGB w Londynie, szpieg brytyjski",
-        "tekst": "To on powiadomił Brytyjczyków o strachu w Moskwie.{8}{9}{11}{12}"
+        "tekst": "To on powiadomił Brytyjczyków o strachu w Moskwie.{8}{9}{11}{12} O alarmie wojskowym sam nic nie wiedział, zaznacza Perroots.{1} W 1985 roku Brytyjczycy wywieźli go przez Finlandię w bagażniku auta, pisze „The Irish News”.{7}"
       },
       {
         "imie": "Ronald Reagan",
         "kto": "prezydent USA",
-        "tekst": "National Security Archive podaje, że po lekturze raportu nazwał te wydarzenia „naprawdę przerażającymi”.{8} Tydzień po ćwiczeniach zapisał w dzienniku, że trzeba uspokoić Rosjan.{3}{8}{10}"
+        "tekst": "W czerwcu 1984 roku zanotował, że Rosjanie „może się nas boją i widzą w nas zagrożenie”. Chciał porozmawiać z nimi osobiście, podaje National Security Archive.{9}"
+      },
+      {
+        "imie": "Jurij Andropow",
+        "kto": "szef KGB, od 1982 roku przywódca ZSRR",
+        "tekst": "Według radzieckiego ambasadora Anatolija Dobrynina najbardziej ze wszystkich przywódców wierzył w amerykański atak.{5}{20}{28} Jesienią 1983 roku leżał już w szpitalu, a w lutym 1984 roku zmarł, pisze Foreign Policy Research Institute.{28}"
+      },
+      {
+        "imie": "Stanisław Pietrow",
+        "kto": "podpułkownik radzieckiej obrony przeciwlotniczej",
+        "tekst": "Za wrześniową noc nie dostał nagrody, tylko naganę za braki w papierach. „To była moja praca”, mówił po latach. Piszą o tym Radio Wolna Europa i „APS News”.{24}{25} Rosyjski badacz Paweł Podvig ceni jego decyzję, ale uważa, że fałszywy alarm i tak odrzucono by na wyższym szczeblu.{31}"
       }
     ]
   },
@@ -183,22 +375,30 @@
     "sporne": [
       {
         "pytanie": "Czy w Moskwie naprawdę spodziewano się ataku?",
-        "odpowiedz": "Doradcy wywiadowczy prezydenta USA potraktowali to poważnie. Napisali, że Stany mogły nieświadomie postawić stosunki z ZSRR na ostrzu noża.{8}{12}{14}{15}{16} Historyk Simon Miles uważa to za mit. Podobnie ostrożni są recenzenci w H-Diplo i w piśmie CIA.{4}{5}{11} Miles zauważa, że w gotowości była tylko mała część wojsk.{11}"
+        "odpowiedz": "Doradcy wywiadowczy prezydenta USA potraktowali to poważnie. Wskazali na loty zwiadowcze, wstrzymanie zwykłych lotów i broń jądrową wożoną śmigłowcami do jednostek.{8}{10}{16}{21} Przyznali jednak, że trudno zmierzyć, jak głęboki był ten strach.{10}{21} Nie mieli też dostępu do radzieckich dokumentów, zaznacza The World.{14} Historyk Simon Miles uważa to za mit. Podobnie ostrożni są recenzenci w H-Diplo i w piśmie CIA.{4}{5}{11} Według Milesa Moskwa sama podsycała strach, żeby zniechęcić Europę do amerykańskich rakiet.{11}"
+      },
+      {
+        "pytanie": "Co pamiętają radzieccy wojskowi?",
+        "odpowiedz": "Różne rzeczy. Generał Andrian Danilewicz mówił, że nikt nie wierzył w bezpośrednią groźbę ataku.{11}{20} Marszałek Siergiej Achromiejew nie pamiętał nawet nazwy Able Archer, ale za najgroźniejsze uważał jesienne manewry NATO, podaje National Security Archive.{20} Generał Wiktor Jesin z wojsk rakietowych wspominał, że uderzenia nie dało się całkiem wykluczyć.{16}{20}"
+      },
+      {
+        "pytanie": "Czy jest stanowisko pośrednie?",
+        "odpowiedz": "Tak. Historyczka Beatrice Heuser uważa, że radzieccy dowódcy szczerze bali się zaskoczenia. Dodaje, że wywiad wojskowy NRD opisywał same ćwiczenia spokojnie.{23}"
       },
       {
         "pytanie": "Czy na radzieckich samolotach była broń jądrowa?",
-        "odpowiedz": "Perroots napisał o przygotowaniach do jej natychmiastowego użycia. Miles odpowiada, że nie ma na to dowodu.{11}{15}"
+        "odpowiedz": "Perroots napisał o przygotowaniach do jej natychmiastowego użycia. Miles odpowiada, że nie ma na to dowodu.{1}{11}{15}"
       },
       {
         "pytanie": "Kiedy zaczęły się ćwiczenia?",
-        "odpowiedz": "Źródła podają 2 albo 7 listopada. Koniec jest ten sam: 11 listopada.{1}{10}{12}{16}"
+        "odpowiedz": "Źródła podają 2, 3 albo 7 listopada. Koniec jest ten sam: 11 listopada.{1}{10}{12}{16}{22}"
       }
     ]
   },
   "dzis": {
     "tytul": "Dziś",
     "tekst": [
-      "National Security Archive przypomina, że rosyjskie archiwa są dziś zamknięte. Simon Miles odpowiada, że wiele mówią otwarte archiwa innych państw Układu Warszawskiego.{9}{11}{12}"
+      "Nie wiadomo, czy przywódcy ZSRR w ogóle podjęli wtedy jakąś decyzję, przypomina recenzent w piśmie CIA.{5} National Security Archive dodaje, że rosyjskie archiwa są dziś zamknięte. Simon Miles odpowiada, że wiele mówią otwarte archiwa innych państw Układu Warszawskiego.{9}{11}"
     ]
   },
   "mapa": {
@@ -206,7 +406,7 @@
     "tekst": "Pokaż na mapie"
   },
   "zrodla": {
-    "wstep": "Teczka zestawia odtajnione dokumenty USA z artykułami, które oceniają je różnie. Część tekstów korzysta z tego samego raportu z 1990 roku, dlatego pokazano też głos historyka, który się z nim nie zgadza.",
+    "wstep": "Teczka zestawia odtajnione dokumenty USA z artykułami, które oceniają je różnie. Źródła 8, 9, 18, 20 i 22 to publikacje jednej instytucji, National Security Archive, a wiele innych korzysta z raportu z 1990 roku (21). Dlatego pokazano też głos historyka, który się z nim nie zgadza (11).",
     "lista": [
       {
         "opis": "List generała Leonarda Perrootsa z 1989 roku (PDF), National Security Archive.",
@@ -292,7 +492,115 @@
         "opis": "Siły Powietrzne USA, Wikimedia Commons, domena publiczna.",
         "link": "https://commons.wikimedia.org/wiki/File:Able_Archer_83_After_Action_Report.jpg",
         "jezyk": ""
-      }
+      },
+      {
+        "opis": "„Able Archer War Scare »Potentially Disastrous«”, National Security Archive, 2021. O liście generała Perrootsa.",
+        "link": "https://nsarchive.gwu.edu/briefing-book/aa83/2021-02-17/able-archer-war-scare-potentially-disastrous",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„National Intelligence Daily”, 10 listopada 1983 r., „Foreign Relations of the United States, 1981–1988”, t. IV, dok. 134.",
+        "link": "https://history.state.gov/historicaldocuments/frus1981-88v04/d134",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„The Soviet Side of the 1983 War Scare”, National Security Archive, 2018. Dokumenty KGB i rozmowy z radzieckimi wojskowymi.",
+        "link": "https://nsarchive.gwu.edu/briefing-book/aa83/2018-11-05/soviet-side-1983-war-scare",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„The Soviet »War Scare«”, raport rady wywiadowczej prezydenta USA (PFIAB), 15 lutego 1990 r. (PDF).",
+        "link": "https://nsarchive2.gwu.edu/nukevault/ebb533-The-Able-Archer-War-Scare-Declassified-PFIAB-Report-Released/2012-0238-MR.pdf",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„The 1983 War Scare”, cz. II, National Security Archive, 2013. Zawiera streszczenie scenariusza przygotowane w dowództwie NATO.",
+        "link": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB427/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "B. Heuser, „Military Exercises and the Dangers of Misunderstandings”, University of Reading, 2016 (PDF).",
+        "link": "https://centaur.reading.ac.uk/67103/6/Signals%20Misunderstood%20Moscow%20%283%29.pdf",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Did Stanislav Petrov save the world from nuclear war in 1983?”, Radio Wolna Europa (RFE/RL).",
+        "link": "https://www.rferl.org/a/soviet-colonel-averted-nuclear-war/25118749.html",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„September 1983: Soviet officer defies military protocol, averting potential nuclear war”, „APS News”, American Physical Society, 2026.",
+        "link": "https://www.aps.org/apsnews/2026/09/1983-averting-potential-nuclear-war",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„The Spy Who Saved the World”, rozmowa z Rainerem Ruppem, „The Berliner”, 2013.",
+        "link": "https://www.the-berliner.com/politics/the-spy-who-saved-the-world/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "B. Schaefer, N. Jones, B. Fischer, „Forecasting Nuclear War”, Wilson Center. Dokumenty Stasi o operacji RYaN.",
+        "link": "https://www.wilsoncenter.org/publication/forecasting-nuclear-war",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "R. E. Hamilton, „Able Archer at 35: Lessons of the 1983 War Scare”, Foreign Policy Research Institute, 2018.",
+        "link": "https://www.fpri.org/article/2018/12/able-archer-at-35-lessons-of-the-1983-war-scare/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Fotografia wojsk USA, sygn. DF-ST-85-05063, National Archives, Wikimedia Commons, domena publiczna.",
+        "link": "https://commons.wikimedia.org/wiki/File:DF-ST-85-05063_An_M109A1_155_mm_self-propelled_Howitzer_passes_through_the_town_of_Schlitz-Willofs_during_Exercise_REFORGER_'83.jpeg",
+        "jezyk": ""
+      },
+      {
+        "opis": "Fotografia Białego Domu, 21 lipca 1987 r., Wikimedia Commons, domena publiczna.",
+        "link": "https://commons.wikimedia.org/wiki/File:Reagan%E2%80%99s_meeting_with_Oleg_Gordievsky_in_the_Oval_Office_(05).jpg",
+        "jezyk": ""
+      },
+      {"opis":"P. Podvig, „Did Stanislav Petrov save the world in 1983? It’s complicated”, Russian Strategic Nuclear Forces, 2022.","link":"https://russianforces.org/blog/2022/10/did_stanislav_petrov_save_the_.shtml","jezyk":"ang."}
     ]
+  },
+  "liczby": {
+    "tytul": "Co podają źródła",
+    "wstep": [
+      "Źródła liczą różnie, a część danych nadal jest utajniona.{8}{10}{19}"
+    ],
+    "poWykresie": [],
+    "tabela": {
+      "tytul": "Able Archer 83 w liczbach",
+      "naglowki": [
+        "Czego dotyczy",
+        "Kto podaje",
+        "Liczba"
+      ],
+      "wiersze": [
+        [
+          "żołnierze w jesiennych manewrach NATO",
+          "Atomic Heritage Foundation{12}",
+          "około 100 tysięcy"
+        ],
+        [
+          "żołnierze w jesiennych manewrach NATO",
+          "radziecki minister obrony Dmitrij Ustinow{20}",
+          "300 tysięcy"
+        ],
+        [
+          "radzieckie samoloty w gotowości w NRD",
+          "generał Perroots, szacunek{1}",
+          "co najmniej 108"
+        ],
+        [
+          "radzieckie loty zwiadowcze",
+          "rada wywiadowcza prezydenta USA{10}",
+          "ponad 36"
+        ],
+        [
+          "oznaki ataku w katalogu KGB z lat 1984–1985",
+          "Wilson Center{27}",
+          "292"
+        ]
+      ]
+    }
   }
 }

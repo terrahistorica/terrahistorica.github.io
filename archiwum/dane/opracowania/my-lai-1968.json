@@ -1,0 +1,1085 @@
+{
+  "id": "my-lai-1968",
+  "tytul": "Mỹ Lai",
+  "podtytul": "Jeden poranek, rok milczenia i jeden skazany",
+  "data": "16 marca 1968",
+  "miejsce": "Sơn Mỹ, prowincja Quảng Ngãi, Wietnam Południowy",
+  "minuty": 49,
+  "ostrzezenie": "Tekst opisuje zabijanie cywilów, w tym dzieci, oraz gwałty.",
+  "obraz": {
+    "plik": "mylai-z-gory.jpg",
+    "alt": "Widok ze śmigłowca na pola ryżowe i wieś wśród drzew, nad którą unosi się biały dym",
+    "podpis": "Mỹ Lai z powietrza, 16 marca 1968 roku. Zdjęcie z akt komisji Peersa.{65}"
+  },
+  "wstep": [
+    "Rankiem 16 marca 1968 roku kompania amerykańskiej piechoty weszła do wietnamskiego przysiółka, który na wojskowych mapach nazywał się My Lai 4. Żołnierze spodziewali się bitwy z batalionem Wietkongu. Zastali rodziny przy śniadaniu. Do południa zabili setki ludzi, głównie kobiety, dzieci i starców.{6}{17}{18}",
+    "Tego samego dnia armia ogłosiła zwycięstwo. Prawda czekała ponad rok, aż opisał ją w liście młody weteran, którego na miejscu nie było.{13}{17}{31} Potem przyszły śledztwa, zdjęcia w gazetach i procesy. Skazano jednego człowieka.{13}{15}{18}",
+    "To opracowanie idzie za wydarzeniami po kolei: od wsi i żołnierzy, przez cztery godziny zabijania i pilota, który się sprzeciwił, po sądy, spory historyków i dzisiejszą pamięć. Osobno pokazujemy, gdzie dowody są mocne, a gdzie świadkowie sobie przeczą."
+  ],
+  "rozdzialy": [
+    {
+      "id": "wies",
+      "tytul": "Wieś o wielu nazwach",
+      "tresc": [
+        "Sơn Mỹ leży nad Morzem Południowochińskim, około 9 kilometrów na północny wschód od miasta Quảng Ngãi.{17}{31} W 1968 roku nie była to jedna wieś, tylko gmina. Miała cztery części, a każda składała się z kilku przysiółków. Ludzie uprawiali żyzną ziemię przy rzekach albo wypływali na połów.{17}",
+        "Prowincja miała opinię buntowniczej. W XIX wieku opierała się Francuzom, a w latach trzydziestych XX wieku wybuchały tu powstania chłopskie. Po drugiej wojnie światowej stała się twierdzą Viet Minhu, komunistycznego ruchu niepodległościowego. „Całe pokolenie młodych ludzi” dorosło pod jego władzą, a potem pod władzą Narodowego Frontu Wyzwolenia. Tak opisała to komisja generała Williama Peersa, która w latach 1969–1970 badała zbrodnię.{17} Zbrojne ramię Frontu Amerykanie nazywali Wietkongiem.",
+        {
+          "h": "Przesiedlenia"
+        },
+        "W 1962 roku rząd Wietnamu Południowego zaczął przenosić chłopów do ufortyfikowanych osad. Miało to odciąć ich od partyzantów. Opuszczone domy i pola często palono, żeby nie służyły drugiej stronie. Według komisji Peersa program budził głównie niechęć.{17}",
+        "Dotyczyło to także Sơn Mỹ. Wojsko południowowietnamskie spaliło niektóre przysiółki, zanim jeszcze przyszli Amerykanie. Mieszkańców zabrano do miasta jako uchodźców. Życie w obozach było przygnębiające, więc wielu wróciło na swoje. Dla władz w Quảng Ngãi człowiek, który wrócił, był członkiem Wietkongu albo jego sympatykiem.{17}",
+        "Amerykańskie patrole zaglądały do Mỹ Lai już wcześniej. Ha Thi Quy pamiętała, że żołnierze rozdawali cukierki i papierosy i prosili o wodę.{20} Dlatego widok śmigłowców nie musiał oznaczać najgorszego.",
+        {
+          "obraz": {
+            "plik": "wies.jpg",
+            "alt": "Pojazd opancerzony na polnej drodze, wokół żołnierze i mieszkańcy",
+            "podpis": "Droga z Sơn Mỹ do Mỹ Lai. Zdjęcie z akt śledztwa armii USA, nie z dnia zbrodni.{16}"
+          }
+        },
+        {
+          "ramka": "Skąd nazwa Mỹ Lai?",
+          "tekst": [
+            "Przysiółek, w którym zginęło najwięcej ludzi, nazywał się naprawdę Thuận Yên i należał do części gminy zwanej Tư Cung. Na wojskowej mapie USA opisano go jako „My Lai (4)”.{17} Pod tą nazwą trafił do akt i do gazet.",
+            "Żołnierze mówili też „Pinkville”, „różowa wioska”, bo na mapie gęściej zaludniony teren zaznaczono różowym kolorem. Nazwa dotyczyła przysiółka My Lai (1), ale używano jej dla całej okolicy.{23}{31}",
+            "Podobnie było nad morzem. Miejsce oznaczone jako „My Khe (4)” mieszkańcy nazywali Mỹ Hội.{17} W tym opracowaniu zostajemy przy nazwach, które znają czytelnicy: Mỹ Lai i Mỹ Khê. Cała gmina to Sơn Mỹ i tak mówi się o zbrodni w Wietnamie."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "strefa",
+      "tytul": "Strefa, w której wolno strzelać",
+      "tresc": [
+        {
+          "mapa": "sonmy",
+          "podpis": "Okolice Sơn Mỹ. Granice z końca 1968 r., położenie przysiółków przybliżone.{17}"
+        },
+        "Na początku 1968 roku siły przeciwnika w całej prowincji oceniano na 10 do 14 tysięcy ludzi. Mniejszość służyła w regularnym wojsku, resztę stanowili partyzanci i administracja. Liczby podają zgodnie raport Peersa i pierwszy śledczy, pułkownik William Wilson.{17}{31}",
+        "W okolicy Sơn Mỹ działał 48. batalion Wietkongu. Jego ludzie mieszkali u miejscowych rodzin, żeby nie rzucać się w oczy. Pod koniec stycznia, w czasie wielkiej ofensywy Tet, batalion stracił około 150 żołnierzy. Według komisji Peersa liczył zwykle 200 do 250 ludzi.{17} Amerykanie chcieli go dobić, zanim się odbuduje.",
+        {
+          "h": "Dwa rodzaje zasad"
+        },
+        "Każdy amerykański żołnierz dostawał kieszonkową kartę z dziewięcioma zasadami. Kazała pamiętać, że „jesteśmy tu gośćmi”, i traktować kobiety „grzecznie i z szacunkiem”.{59} Na papierze ludność była chroniona także na terenach partyzantów. Dyrektywa dowództwa mówiła, że samo mieszkanie w takiej okolicy nie czyni nikogo Wietkongiem.{17}",
+        "Istniały jednak „strefy wolnego ognia”. Był to wyznaczony teren, zwykle bez znanej ludności, na którym można było strzelać i bombardować bez dodatkowych zgód. Komisja Peersa zapisała, że południowowietnamscy urzędnicy traktowali Sơn Mỹ jak taką strefę, choć mieszkały tam tysiące osób. Na ostrzał zgadzali się odruchowo.{17}{20}",
+        "Dziennikarz Gareth Porter uważa, że komisja pokazała te zasady w zbyt dobrym świetle. Odnalazł pełny tekst dyrektywy 525-3. Zaludnione miejsca miały leżeć poza strefami ostrzału, „z wyjątkiem tych w uznanych bazach Wietkongu”. Tego zastrzeżenia raport nie przytoczył.{1} Porter cytuje też słowa głównodowodzącego, generała Williama Westmorelanda, do innego oddziału z tej prowincji. O ludziach, którzy nie przenieśli się do obozów, generał miał powiedzieć: „dla nas są różowi. To sympatycy komunistów”.{1}",
+        {
+          "h": "Liczenie ciał"
+        },
+        "W wojnie bez linii frontu trudno było pokazać postępy, więc mierzono je liczbą zabitych wrogów. W lutym oddział, który potem poszedł na Mỹ Lai, przeprowadził w okolicy dwie akcje. Zameldował o ponad 150 zabitych żołnierzach Wietkongu, a zdobył tylko sześć sztuk broni.{17} Podaje to raport Peersa."
+      ]
+    },
+    {
+      "id": "kompania",
+      "tytul": "Kompania C",
+      "tresc": [
+        "Kompania C, po angielsku Charlie Company, szkoliła się w koszarach Schofield na Hawajach. Należała do 11. Brygady Piechoty. Do Wietnamu ruszyła w grudniu 1967 roku.{7}{8}{21}",
+        "Wyjazd przyspieszono i brygada nie dokończyła przygotowań. Przed drogą kompania dostała wielu nowych ludzi, a część starych odeszła. Szkolenie o prawach cywilów i jeńców było pobieżne. Mimo to komisja Peersa napisała, że „niewiele różniło ją od innych kompanii strzelców”.{17} Autorzy raportu sprawdzili wykształcenie i wyniki testów żołnierzy i nie znaleźli w nich nic nadzwyczajnego. Średnia wieku wynosiła około 20 lat, podaje „Time”.{25}",
+        {
+          "h": "Kapitan"
+        },
+        "Dowodził nią Ernest Medina, syn meksykańsko-amerykańskiej rodziny z Nowego Meksyku. Miał 16 lat, gdy skłamał co do wieku, żeby wstąpić do Gwardii Narodowej, podaje PBS. Szkołę oficerską ukończył z wyróżnieniem.{8} Żołnierze nazywali go Wściekłym Psem, bo dużo wymagał i łatwo wybuchał. Był przy tym szanowany.{7}{8} Pułkownik Wilson, który przesłuchał go rok później, zobaczył „całkiem bystrego oficera”, dalekiego od obrazu potwora.{31}",
+        {
+          "h": "Porucznik"
+        },
+        "Pierwszym z trzech plutonów strzelców dowodził podporucznik William Calley z Miami. Rzucił dwuletnią szkołę wyższą, do której poszedł po maturze. W 1964 roku armia odrzuciła go z powodu wady słuchu, a dwa lata później wezwała, bo potrzebowała ludzi, pisze „Smithsonian”.{18}",
+        "Szkołę oficerską ukończył, choć nie nauczył się dobrze czytać mapy. „Mapy nie umiał odczytać, a kompas by go ogłupił”, mówił Wilsonowi strzelec z jego plutonu.{31} Medina zwracał się do niego przy ludziach „kochasiu” i często go beształ.{7} Sierżant plutonu kłócił się z nim o taktykę, ale uważał, że musi słuchać. „Trzeba iść za swoimi oficerami”, zeznał Isaiah Cowan.{31}",
+        "Drugim plutonem dowodził porucznik Stephen Brooks, a trzecim porucznik Jeffrey LaCross.{17} Żaden z dowódców plutonów nie miał wcześniej doświadczenia w większej walce. Dla całej kompanii Sơn Mỹ miało być pierwszym dużym natarciem.{17}"
+      ]
+    },
+    {
+      "id": "miny",
+      "tytul": "Osiem tygodni min i pułapek",
+      "tresc": [
+        "W styczniu 1968 roku z trzech kompanii utworzono Grupę Zadaniową Barker. Nazwę wzięła od dowódcy, podpułkownika Franka Barkera. Bazą było lądowisko Dottie przy głównej drodze kraju.{17}{21} Grupa miała oczyścić z partyzantów wybrzeże, z którego właśnie wycofali się żołnierze południowokoreańscy.{17}",
+        "Wroga prawie nie było widać. Były za to miny, druty i strzelcy ukryci w zaroślach. Do połowy marca kompania C miała czterech zabitych i 38 rannych. Tylko trzej z tych ludzi, jeden zabity i dwaj ranni, ucierpieli w bezpośrednim starciu. Taki rachunek przedstawiła komisja Peersa.{17} Inne źródła podają nieco inne liczby, ale obraz jest ten sam.{7}{18}",
+        "Najgorszy dzień przyszedł 25 lutego. Dwa plutony weszły na pole minowe. Zginęło dwóch albo trzech ludzi, a kilkunastu zostało rannych.{7}{17} „Miny nie da się zastrzelić. Jej jest wszystko jedno”, tłumaczył po latach Lawrence La Croix, który miał wtedy 18 lat. „Nie ma na czym wyładować gniewu”.{18}",
+        {
+          "h": "Coraz dalej"
+        },
+        "Gniew znajdował ujście gdzie indziej. Ronald Grzesik, dowódca małej grupy w plutonie Calleya, opisał Wilsonowi kolejne kroki.{31}",
+        {
+          "cytat": "Najpierw zatrzymywało się ludzi, przesłuchiwało i puszczało. Potem zatrzymywało się ludzi, biło starca i puszczało. Później zatrzymywało się ludzi, biło starca, a na koniec do niego strzelało. A potem wchodziło się i niszczyło całą wieś.",
+          "kto": "Ronald Grzesik, zeznanie z czerwca 1969 roku, tłumaczenie z angielskiego.{31}"
+        },
+        "14 marca bomba-pułapka zabiła sierżanta George’a Coxa, jednego z najbardziej lubianych ludzi w kompanii, a dwóm innym odebrała zdrowie. Wracając do bazy, żołnierze zastrzelili kobietę pracującą na polu. PBS wymienia to wśród pierwszych udokumentowanych aktów takiej przemocy.{7}",
+        "O winnych śmierci kolegów mówiono jak o jednej masie. Wietnamczyków nazywano pogardliwie „dinks” i „gooks”. Komisja Peersa uznała to nastawienie za jedną z przyczyn zbrodni. Zwróciła jednak uwagę, że inne oddziały też wchodziły na miny, a nie zabijały setek ludzi.{17}"
+      ]
+    },
+    {
+      "id": "odprawa",
+      "tytul": "Co powiedział kapitan",
+      "tresc": [
+        "15 marca, dzień przed akcją, brygadę objął nowy dowódca, pułkownik Oran Henderson. Przyleciał na lądowisko Dottie i zachęcał oficerów do większej ostrości.{7}{17} Barker nie wydał rozkazu na piśmie, tylko ustnie.{17}",
+        "Oficer wywiadu, kapitan Eugene Kotouc, zapowiedział, że w okolicy jest cały 48. batalion.{7}{17} Dodał, że ludność o siódmej rano wyjdzie na targ. Żaden z tych meldunków się nie potwierdził. Komisja Peersa nie znalazła też dowodu, żeby mieszkańców uprzedzono ulotkami albo przez głośniki.{17}",
+        "Komisja sprawdzała, czy śmierci cywilów chciał dowódca grupy. Raport odpowiada, że nie ma „istotnych dowodów”, by Barker kazał ich zabijać. Kazał jednak zniszczyć wieś i nie powiedział, co robić z ludźmi, którzy w niej zostaną.{17}",
+        {
+          "h": "Wieczór przed akcją"
+        },
+        "Żołnierze zapamiętali, że odprawa kompanii C odbyła się po nabożeństwie za poległego kolegę.{17} Medina wyjaśnił plan i powiedział, że nazajutrz wreszcie staną do walki z tymi, którzy ich dziesiątkowali.{17}{18}",
+        "Co do części jego słów nie ma sporu. Kazał spalić domy, zabić zwierzęta i zniszczyć żywność.{9}{17}{31} Według prokuratora także zatruć studnie.{32} Spór dotyczy ludzi. W aktach są obok siebie takie zeznania:",
+        {
+          "tabela": {
+            "tytul": "Ta sama odprawa w pamięci słuchaczy",
+            "naglowki": [
+              "Kto",
+              "Co zapamiętał"
+            ],
+            "wiersze": [
+              [
+                "Dennis Bunning, drugi pluton",
+                "„Zabijamy wszystko, co żyje”. Rozmowa z magazynem „Smithsonian” po prawie pięćdziesięciu latach.{18}"
+              ],
+              [
+                "James Bergthold, pierwszy pluton",
+                "Kapitan „nie powiedział, żeby zabić wszystkich we wsi”, ale koledzy tak to rozumieli.{17}"
+              ],
+              [
+                "Ronald Grzesik, pierwszy pluton",
+                "Kapitan kazał zniszczyć wieś i „uczynić ją niezdatną do życia”. Rozkazu zabicia mieszkańców nie pamiętał.{31}"
+              ],
+              [
+                "Michael Bernhardt, drugi pluton",
+                "Kompania miała „wywrzeć na kimś zemstę”.{17}"
+              ],
+              [
+                "Ernest Medina",
+                "Ktoś zapytał o kobiety i dzieci, a on odparł: „Nie, nie zabija się kobiet i dzieci. Musicie używać rozumu”.{61}"
+              ]
+            ],
+            "uwaga": "Wypowiedzi w tłumaczeniu z angielskiego."
+          }
+        },
+        "Komisja Peersa wyciągnęła ostrożny wniosek. Za bezsporne uznała rozkaz niszczenia domów i zwierząt. O reszcie napisała, że po odprawie wielu żołnierzy „prawie albo wcale nie wątpiło”, iż każdy napotkany człowiek będzie wrogiem.{17}",
+        "Główny prokurator w sprawach o Mỹ Lai, William Eckhardt, zwrócił później uwagę na inny szczegół. O rozkazie zabijania mówili tylko ci, którzy sami zabijali. Kapitan popełnił jednak jego zdaniem poważny błąd: nie dał żadnych wskazówek, co robić z cywilami.{32}"
+      ]
+    },
+    {
+      "id": "ladowanie",
+      "tytul": "Wpół do ósmej",
+      "tresc": [
+        {
+          "ramka": "Uwaga",
+          "tekst": [
+            "Ten rozdział i pięć następnych opisują zabijanie bezbronnych ludzi, w tym dzieci, oraz gwałty. Szczegóły podajemy krótko, tylko tam, gdzie bez nich nie da się zrozumieć zbrodni."
+          ]
+        },
+        "16 marca to była sobota. Mieszkańcy jedli śniadanie albo szli na pola. Zbliżały się żniwa.{17}{20}{33}",
+        "O 7.24 zaczął się ostrzał artylerii i trwał około pięciu minut. Pociski spadały na lądowisko i na część wsi. Ludzie robili to, co zawsze w takiej chwili: chowali się w ziemnych schronach przy domach, w studniach i za groblami. O 7.30 wylądowały pierwsze śmigłowce. Ten rozkład minut ustaliła komisja Peersa z dzienników i nagrań radiowych.{17}",
+        "Nikt nie strzelał do lądujących. Medina twierdził potem, że jakiś pilot zameldował przez radio: „Lądowisko jest gorące. Strzelają do was”. Dziennik grupy zapisał co innego. Z góry widziano kilku uzbrojonych ludzi, którzy uciekali ze wsi. Załogi śmigłowców zabiły trzech lub czterech.{17} Według komisji byli to jedyni potwierdzeni żołnierze Wietkongu tego ranka.",
+        "Partyzantów rzeczywiście tu nocowało trzydziestu, czterdziestu. Odeszli przed świtem. Powiedział to Medinie stary mieszkaniec, przesłuchany kilka godzin później.{17}",
+        {
+          "h": "Pierwsze strzały"
+        },
+        "Żołnierze zaczęli strzelać, zanim weszli do wsi. Zabijali ludzi, którzy podnosili się z pól ryżowych.{17}{22} Około ósmej grupy starców, kobiet i dzieci ruszyły drogą numer 521 w stronę miasta, jak w każdy dzień targowy. Oddział trzeciego plutonu otworzył do nich ogień.{17} Fotograf Ron Haeberle, który szedł z tym oddziałem, zobaczył starca z dwojgiem dzieci i koszykiem. Mężczyzna wołał, że nie jest z Wietkongu. „Żołnierz zastrzelił całą trójkę”, opowiadał.{25}",
+        "Pierwszy pluton Calleya wszedł do wsi od południa, drugi od północy. Drugi nie brał jeńców. Żołnierze wołali do ludzi w schronach „lai day”, czyli „chodź tu”. Jeśli nikt nie wychodził, wrzucali granat. Kto wyszedł, często też ginął.{17} Raport ocenia, że sam drugi pluton zabił w Mỹ Lai od 50 do 100 osób.{17}",
+        "Wtedy zginęła rodzina Pham Thanh Conga. Matka kazała pięciorgu dzieciom przesunąć się w głąb schronu. Granat zabił ją, trzy córki i syna. Jedenastoletni Cong przeżył z odłamkiem przy oku.{18}{19}{22}"
+      ]
+    },
+    {
+      "id": "sciezka",
+      "tytul": "Ścieżka i rów",
+      "tresc": [
+        "Pluton Calleya zachowywał się początkowo inaczej. Zbierał ludzi, jak robiono to w poprzednich akcjach, żeby ich przesłuchać. Jedną grupę, liczącą od 20 do 50 osób, zatrzymano na polnej drodze na południe od wsi. Większą, 60–70 osób, odprowadzono do rowu nawadniającego po wschodniej stronie. Liczby podaje raport Peersa.{17} Prawie same kobiety, dzieci i starcy.{15}{17}{23}",
+        "Grupy na drodze pilnowali szeregowi Paul Meadlo i Dennis Conti. Bawili się z dziećmi i rozdawali im cukierki, zeznał jeden z żołnierzy.{19} Calley powiedział, żeby się „zajęli” tymi ludźmi, i odszedł. Meadlo uznał, że ma ich pilnować. Porucznik wrócił po kilku minutach.{15}{23}{31}",
+        {
+          "cytat": "Powiedział: »Jak to, jeszcze żyją?«. Odparłem: »Nie wiedziałem, że mamy ich zabić«. Powiedział: »Chcę, żeby byli martwi«. Cofnął się na dwadzieścia, trzydzieści stóp i zaczął strzelać do ludzi.",
+          "kto": "Paul Meadlo na procesie Calleya, tłumaczenie z angielskiego.{15}"
+        },
+        "Meadlo strzelał razem z nim i płakał.{15}{23}{31} Było między 8.45 a 9.00, ustaliła komisja Peersa.{17}",
+        {
+          "h": "Rów"
+        },
+        "Przed samą dziewiątą Calley doszedł do rowu. Według Contiego i innych świadków kazał spychać ludzi na dno, a potem strzelać. Sam strzelał też. Trwało to kilkanaście minut.{15}{17}{23} Zginął tam mnich i małe dziecko, które próbowało wydostać się na górę.{15}{18}{23}",
+        "Liczba zabitych w rowie jest niepewna. Żołnierze mówili o kilkudziesięciu, a Hugh Thompson szacował, że od 75 do 100.{31} Wietnamskie muzeum mówi o 170 osobach.{20}{22} Amerykańscy śledczy nie potrafili tej różnicy wyjaśnić. Część mieszkańców mogła dojść z sąsiednich przysiółków albo ukryć się w rowie z własnej woli.{17}",
+        {
+          "h": "Pod ciałami"
+        },
+        "Kto przeżył, zawdzięczał to zwykle innym zabitym. Ha Thi Quy, wcześniej postrzelona w udo, dostała drugą kulę i zemdlała. Ocknęła się, gdy żołnierzy już nie było. W rowie leżały jej matka i najstarsza córka. Poszła do domu, ale dom był spalony.{20}",
+        "Truong Thi Le przeleżała na ścieżce kilka godzin, przykrywając sobą sześcioletniego syna. „Kazałam mu nie płakać, bo przyjdą nas zabić”, opowiadała.{18}{20} Pham Thi Thuan czekała w rowie z dwojgiem dzieci. „Odpoczywali na brzegu i czekali, a my uciekliśmy, gdy poszli gdzie indziej”, mówiła o żołnierzach.{22}",
+        "W samej wsi trzeci pluton, idący na końcu, palił domy i dobijał ciężko rannych. Mówiono, że to z litości, bo i tak nikt nie da im lekarza.{17}{21}"
+      ]
+    },
+    {
+      "id": "odmowa",
+      "tytul": "Ci, którzy nie strzelali",
+      "tresc": [
+        "Nie cała kompania zabijała. Prokurator Eckhardt napisał, że większość po prostu nie wzięła w tym udziału.{32} Otwarcie odmówili nieliczni. Znamy ich głównie z procesu Calleya.",
+        {
+          "h": "Przy rowie"
+        },
+        "Dennis Conti miał odebrać karabin od roztrzęsionego Meadlo. Nie wziął go. „Jeśli mają zginąć, ja tego nie zrobię. Niech to zrobi porucznik Calley”, powtórzył w sądzie własne słowa.{23}",
+        "James Dursi dostał rozkaz wprost i nie strzelił. „Bo nie byłem w stanie tego zrobić”, odpowiedział prokuratorowi.{15} Robert Maples nosił karabin maszynowy. Calley poprosił go, żeby go użył. „Odmówiłem”, zeznał Maples.{15}{23} Ronald Grzesik usłyszał, że ma dobić tych, którzy jeszcze żyją. Odmówił dwa razy. „Naprawdę wierzę, że on się tego po mnie spodziewał”, mówił śledczemu.{31}",
+        "Dla prawników był to ważny ślad. Skoro prości szeregowcy uznali rozkaz za bezprawny, mógł to zrobić także oficer.{23} Granica nie zawsze była jednak ostra. Omówienie zeznań w serwisie EBSCO pokazuje, że ten sam człowiek mógł raz odmówić, a za chwilę ulec.{63}",
+        {
+          "h": "Bernhardt"
+        },
+        "Michael Bernhardt wszedł do wsi później, bo kapitan wysłał go obejrzeć podejrzaną skrzynkę. „To było morderstwo z bliska, a ja tam stałem i patrzyłem”, zeznał. Mężczyzny w wieku poborowym nie widział ani jednego.{31} Sam nie strzelał. Wieczorem Medina powiedział mu, żeby nie robił nic głupiego, na przykład nie pisał do swojego kongresmena.{17}{21} Bernhardt twierdził, że potem wysyłano go na najgorsze miejsca i odrzucano prośby o przeniesienie.{8}",
+        {
+          "h": "Ten, który strzelił sobie w stopę"
+        },
+        "Jedynym rannym Amerykaninem w Mỹ Lai był szeregowy Herbert Carter. Przestrzelił sobie stopę.{7}{17}{22} Koledzy mówili potem, że zrobił to celowo, żeby go stamtąd zabrano.{21} Komisja Peersa zapisała inną wersję. Pistolet, którym wcześniej dobijano rannych, zaciął się, a Carter próbował go naprawić.{17} Prawdziwego powodu nie udało się ustalić.",
+        {
+          "ramka": "Czy żołnierz mógł odmówić?",
+          "tekst": [
+            "Prawo wojskowe USA już wtedy mówiło, że nie wolno wykonać rozkazu, który „człowiek o zwykłym rozsądku i rozumie” uznałby za bezprawny.{23}",
+            "W praktyce uczono tego mało. Komisja Peersa stwierdziła, że żołnierze słabo znali swoje obowiązki i nie wiedzieli, komu zgłosić zbrodnię, jeśli popełnia ją dowódca.{17}"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zaloga",
+      "tytul": "Załoga śmigłowca",
+      "tresc": [
+        "Nad wsią krążył mały śmigłowiec zwiadowczy OH-23. Prowadził go Hugh Thompson, 24-letni chorąży z Georgii. Z boków siedzieli strzelec Lawrence Colburn i szef załogi Glenn Andreotta.{8}{26}{33} Mieli latać nisko i ściągać na siebie ogień, żeby odkryć wroga. Colburn zapamiętał jednego uzbrojonego mężczyznę, PBS pisze o kilku. Uciekli. Więcej wrogów załoga tego dnia nie widziała.{8}{33}",
+        {
+          "obraz": {
+            "plik": "oh-23.jpg",
+            "alt": "Mały śmigłowiec z przeszkloną kabiną, w środku załoga",
+            "podpis": "Śmigłowiec OH-23, taki jak maszyna Thompsona. Zdjęcie innej załogi.{64}"
+          }
+        },
+        "Zaczęli oznaczać rannych cywilów dymem, żeby żołnierze im pomogli. Gdy wracali, oznaczeni ludzie byli martwi.{8}{31}{33} Potem na ich oczach oficer podszedł do leżącej kobiety, trącił ją butem i zastrzelił. Był to kapitan Medina. Tłumaczył, że zobaczył ruch jej ręki i bał się granatu.{31}{33}",
+        {
+          "h": "Dwa lądowania"
+        },
+        "Po dziewiątej Andreotta zauważył rów pełen ludzi, z których część żyła. Thompson wylądował i poprosił sierżanta o pomoc dla rannych. Usłyszał, że pomóc można im tylko w jeden sposób. Wziął to za żart. Gdy wystartowali, za ich plecami padły strzały.{8}{17}{33}",
+        "Później załoga dostrzegła ludzi w schronie i idących ku nim żołnierzy. Pilot wylądował między jednymi a drugimi. Poprosił porucznika, żeby wyprowadził cywilów. „Jedyny sposób to granat”, usłyszał.{5}{17}{31} „Po prostu niech pana ludzie zostaną tam, gdzie są, a ja wyciągnę dzieciaki”, odpowiedział według swojego zeznania.{17}",
+        "Ze schronu wyszło kilkanaście osób. Tyle nie mieściło się do jego maszyny. Wezwał więc kolegę, Dana Milliansa, który wylądował większym, uzbrojonym śmigłowcem i wywiózł wszystkich w dwóch albo trzech lotach.{17}{33}",
+        {
+          "ramka": "Czy celowali do swoich?",
+          "tekst": [
+            "W wielu tekstach można przeczytać, że Colburn wycelował karabin maszynowy w amerykańskich żołnierzy.{8}{22}{26} Sam Colburn temu zaprzeczył: „Żeby było jasne, nikt nie celował w nikogo z broni”.{33}",
+            "Rozkaz był warunkowy. Według strzelca Thompson powiedział: „Jeśli ci ludzie zaczną do nich strzelać, kiedy będę to robił, strzelajcie”. Colburn i Andreotta stanęli z lufami skierowanymi w ziemię i patrzyli na pluton. Colburn pomachał do jednego z żołnierzy, a ten mu odmachał.{33}",
+            "Po latach przyznał, że pewnie nie umiałby strzelić do Amerykanina.{33} Raport Peersa podaje treść rozkazu tak samo.{17}"
+          ]
+        },
+        {
+          "h": "Chłopiec"
+        },
+        "Wracając, raz jeszcze przelecieli nad rowem. Andreotta zobaczył ruch. Zszedł między ciała i wyniósł chłopca, prawie bez obrażeń. Thompson zawiózł go do szpitala w Quảng Ngãi i oddał zakonnicy.{17}{31}{33} „Pewnie nie ma już rodziny”, powiedział jej, płacząc. Tak zapamiętał to Colburn.{33}"
+      ]
+    },
+    {
+      "id": "mykhe",
+      "tytul": "Drugi oddział, druga wieś",
+      "tresc": [
+        "Tego samego ranka jakieś dwa kilometry dalej lądowała kompania B. Miała zająć My Lai (1), czyli właściwą „Pinkville”. Od razu weszła na miny. Zginął porucznik Roy Cochran, a siedmiu żołnierzy zostało rannych.{17} Po kolejnym wybuchu z wchodzenia do tej wsi zrezygnowano.{17}",
+        "Osobno działał jego pierwszy pluton pod dowództwem porucznika Thomasa Willinghama. Przeszedł mostem na wąski pas lądu między rzeką a morzem. Stał tam przysiółek Mỹ Khê. Przez około pięć minut żołnierze ostrzeliwali domy z karabinu maszynowego, a potem weszli do środka.{17}",
+        {
+          "h": "Ładunki wybuchowe"
+        },
+        "Grupa idąca na czele wrzucała do schronów ładunki trotylu. Według części świadków nikt nie sprawdzał, czy ktoś w nich jest. Do ludzi, którzy wybiegali, strzelano. Zapas trotylu skończył się i śmigłowiec dowiózł nową skrzynkę.{17}{30}",
+        "Willingham trzykrotnie meldował przez radio o zabitych partyzantach. Razem naliczył ich 38. Nie stracił ani jednego człowieka i nie zdobył żadnej broni, zauważyła komisja Peersa.{17} Jego własny radiotelegrafista, idąc ścieżką przez wieś, widział około dwudziestu ciał. Były to same kobiety i dzieci.{17}",
+        {
+          "h": "Milczenie"
+        },
+        "Komisja dowiedziała się o Mỹ Khê przypadkiem, badając Mỹ Lai. Odtworzyć wydarzeń w pełni nie zdołała. W zabijaniu uczestniczyło jej zdaniem tylko około dziesięciu ludzi. Dwaj już nie żyli, pozostali odmawiali zeznań albo zasłaniali się niepamięcią.{17} Wybrzeże zrównano tymczasem z ziemią, a mieszkańców wysiedlono.{17}",
+        "Zostały relacje Wietnamczyków. Vo Cao Loi miał piętnaście lat. „Nie było tak, że Amerykanie pojawili się nagle”, tłumaczył Seymourowi Hershowi. Przedtem okolicę często ostrzeliwano i bombardowano. Matka miała złe przeczucia i kazała mu iść nad rzekę. Tam doczekał końca.{19}",
+        "O liczbie zabitych komisja napisała ostrożnie, że „mogło to być nawet 90”.{17} Muzeum w Sơn Mỹ ma na liście 97 nazwisk z tej części gminy.{19}{20}{31} Willingham mówił śledczym, że jego ludzie byli pod ostrzałem i że o żadnym „niepotrzebnym zabijaniu” nie wie. Zarzuty wobec niego wycofano.{30}"
+      ]
+    },
+    {
+      "id": "popoludnie",
+      "tytul": "Od przerwy na obiad do nocy",
+      "tresc": [
+        "Zabijanie nie ustało od razu. Około 9.15–9.30 Medina kazał drugiemu plutonowi wstrzymać ogień. Pluton był wtedy w Bình Tây, małym przysiółku za północnym skrajem wsi, gdzie zgwałcił co najmniej kilka kobiet i zabił kilkanaście osób. Pięćdziesiąt czy sześćdziesiąt pozostałych puszczono wolno. Tak odtworzyła to komisja Peersa.{17} Nie wyjaśniła, czemu inne plutony nie dostały tego rozkazu.",
+        "Drugie polecenie przyszło po 10.30 z grupy Barkera: „przerwać zabijanie”.{17} Wywołały je meldunki z powietrza. Ktoś na pokładzie śmigłowca zapytał przez radio, co się tam na dole dzieje, bo z góry „wygląda to na krwawą łaźnię”.{17}{31} Przed południem było po wszystkim. Żołnierze usiedli na skraju wsi i zjedli obiad.{7}{17}{23}",
+        {
+          "obraz": {
+            "plik": "pozar.jpg",
+            "alt": "Kryta strzechą chata w płomieniach, nad nią gęsty dym",
+            "podpis": "Płonący dom w Mỹ Lai, 16 marca 1968 roku. Zdjęcie jednego z żołnierzy kompanii C, z akt komisji Peersa.{66}"
+          }
+        },
+        {
+          "h": "Rozkaz, którego nie wykonano"
+        },
+        "Po południu pułkownik Henderson polecił, żeby kompania wróciła, przeszła przez Mỹ Lai jeszcze raz i sprawdziła, ilu cywilów zginęło i od czego. Medina nie miał na to ochoty. Rozmowę usłyszał w radiu generał Samuel Koster, dowódca dywizji. Zapytał o liczbę zabitych cywilów. Medina odpowiedział, że 20 do 28. Generał uznał, że to wystarczy, i odwołał rozkaz.{4}{7}{17}",
+        "Tamtego dnia nikt więcej nie szukał prawdy na miejscu. Komisja Peersa uznała to za jeden z najważniejszych momentów całej sprawy.{17}",
+        {
+          "h": "Jeńcy"
+        },
+        "W drodze na nocleg kompania zabrała z kolejnego przysiółka 8–10 mężczyzn. Wieczorem przesłuchiwała ich południowowietnamska policja, a przy tym był oficer wywiadu Kotouc. Jednego z zatrzymanych okaleczono. Jego i kilku innych policjanci zastrzelili na oczach amerykańskich żołnierzy.{17}",
+        "Nazajutrz, 17 marca, szeregowy Meadlo nastąpił na minę i stracił stopę. „Bóg cię ukarze za to, do czego mnie zmusiłeś!”, krzyczał do Calleya z noszy.{7}{18}{31} Kompania poszła dalej wzdłuż wybrzeża i spaliła kolejne puste przysiółki.{7}{17}",
+        {
+          "h": "Ci, którzy wrócili"
+        },
+        "Gdy żołnierze odeszli, z kryjówek wyszli ocaleni. Ojciec Pham Thanh Conga i kilku sąsiadów przyszli pochować zmarłych. Pod ciałami rodziny znaleźli żywego chłopca.{19} Ha Thi Quy poszła zakrwawiona do sąsiedniej wsi, gdzie dano jej wodę i ubranie.{20} Zwierzęta zabito, zapasy ryżu spalono. W okolicy walczono jeszcze przez trzy lata i mało kto odważył się wrócić na stałe.{20}"
+      ]
+    },
+    {
+      "id": "zwyciestwo",
+      "tytul": "128 zabitych, trzy karabiny",
+      "tresc": [
+        "Wieczorem 16 marca grupa Barkera miała gotowy wynik: 128 zabitych żołnierzy Wietkongu i trzy zdobyte sztuki broni.{6}{12}{17} Z tej liczby 90 przypisano kompanii C, a 38 kompanii B. Własne straty wyniosły dwóch zabitych i jedenastu rannych, prawie wszystkich od min i pułapek. Tak podsumował to raport Peersa.{17}",
+        "Wynik układano od rana. O 8.40 w dzienniku pojawił się wpis o 69 zabitych. Miała ich zabić artyleria.{17} Pułkownik Wilson, który walczył w Normandii, zauważył później, że to niezwykle dużo jak na kilkuminutowy ostrzał.{31} Miejsce też się nie zgadzało. Jeden dziennik umieszczał ciała w środku wsi, drugi ponad pół kilometra dalej.{17}",
+        "Nikt w brygadzie ani w dywizji nie zapytał, czemu na ponad stu zabitych przypadają trzy karabiny. Komisja Peersa uznała to pytanie za pierwsze, które powinien zadać każdy oficer.{17} Generał Westmoreland przysłał gratulacje.{1}{17}",
+        {
+          "h": "Dwóch świadków z aparatem i notesem"
+        },
+        "Z kompanią C szło dwóch ludzi z biura prasowego brygady: fotograf Ron Haeberle i dziennikarz Jay Roberts. Mieli przygotować budujący materiał dla gazet z rodzinnych stron żołnierzy.{17}{24}{58} Widzieli zabijanie z bliska.",
+        "Jeszcze tego samego dnia Roberts napisał tekst, w którym chwalił grupę Barkera. O zabitych cywilach nie wspomniał.{17} Zeznał, że zapytał podpułkownika o wielką liczbę ciał i małą liczbę broni. Barker odparł, że na pewno napisze dobry artykuł, i dodał: „Proszę się o to nie martwić”.{12}",
+        "Haeberle miał przy sobie dwa aparaty. Czarno-białe zdjęcia ze służbowego oddał. Były na nich palone chaty i przesłuchania. Kolorowe z prywatnego zatrzymał.{8}{24}{58} Po drodze zastanawiał się na głos, „co zrobiłaby prasa z takimi zdjęciami”.{17} W 2009 roku przyznał, że część najgorszych zniszczył.{7}{58} Komisja miała mu za złe, że przez ponad rok nie pokazał ich żadnemu dowódcy.{17}",
+        {
+          "h": "Raport z 28 marca"
+        },
+        "Dwanaście dni po akcji Barker przedstawił oficjalne sprawozdanie. Opisał w nim walkę z dwiema kompaniami wroga, która miała trwać do 16.30, i pomoc dla rannych cywilów. Komisja Peersa nazwała ten opis czystym zmyśleniem.{17}"
+      ]
+    },
+    {
+      "id": "meldunek",
+      "tytul": "Śledztwo, którego nie było",
+      "tresc": [
+        "Hugh Thompson wrócił do bazy wściekły. Rzucił hełmem o ziemię, a dowódcy powiedział, że jeśli tak ma wyglądać ta wojna, mogą mu odebrać pilotowi skrzydełka.{5}{33} Jego skarga nazywa się dziś w aktach „raportem Thompsona”, choć nikt jej nie spisał.{17}",
+        "Meldunek szedł w górę ustnie, od majora do podpułkownika, a stamtąd do dwóch generałów. Na każdym szczeblu tracił na wadze. Do dowódcy dywizji Samuela Kostera dotarła informacja o niepotrzebnym strzelaniu do cywilów i o pilocie, który pokłócił się z piechotą. Koster kazał sprawdzić to pułkownikowi Hendersonowi, czyli temu, którego brygada przeprowadziła akcję.{4}{17}",
+        {
+          "h": "Pytanie na lądowisku"
+        },
+        "18 marca Henderson wysłuchał Thompsona i dwóch innych lotników. Potem spotkał grupę żołnierzy wracających z akcji. Zapytał, czy ktoś wie coś o zabijaniu cywilów. Najpierw zapadła cisza. Wtedy wskazywał kolejnych ludzi. Odpowiadali „głośno i wyraźnie: nie, panie pułkowniku”.{17} Komisja Peersa uznała tę scenę za pozbawioną znaczenia. Pułkownik nie zapytał nikogo na osobności, a jednego sierżanta, który odparł „bez komentarza”, zostawił w spokoju.{17}",
+        "Po miesiącu, 24 kwietnia, oddał dwie strony maszynopisu. Napisał, że 20 cywilów zginęło przypadkiem w ogniu krzyżowym, a wieści o masakrze to „oczywiście propaganda Wietkongu”.{17} O Thompsonie nie wspomniał.{17} Przed komisją sam przyznał, że to, co nazwał raportem ze śledztwa, „głośno i wyraźnie nie jest raportem ze śledztwa”.{17} Zachowała się tylko kopia przez kalkę, w teczce sierżanta. Henderson odpowiadał za to przed sądem i został uniewinniony.{7}{17}",
+        {
+          "h": "Co robił pilot"
+        },
+        "Thompson poszedł też do kapelana, u którego uczył się przed bierzmowaniem. Był „okropnie poruszony”, zapamiętał duchowny. Kapelan przekazał sprawę wyżej, swojemu przełożonemu. Tam utknęła.{17}",
+        "Pilot dalej latał na misje. Zestrzelono go pięć razy, a za piątym złamał kręgosłup.{7}{8}{48} Andreotta zginął w śmigłowcu trzy tygodnie po Mỹ Lai.{26}{28}{62} Całą trójkę odznaczono, ale w uzasadnieniu mowa była o ogniu wroga, którego nie było.{26}{27} Swój krzyż Thompson wyrzucił.{8}"
+      ]
+    },
+    {
+      "id": "wietnamskie",
+      "tytul": "Listy z drugiej strony",
+      "tresc": [
+        "Najszybciej prawdę zapisali Wietnamczycy. Nie dlatego, że mogli wejść do wsi. Władze gminy Sơn Mỹ od lat mieszkały dziesięć kilometrów dalej, w miasteczku Sơn Tịnh, bo na miejscu rządził Wietkong. Wiadomości przynosili ludzie, którzy przychodzili na targ.{17}{41}",
+        "18 marca, dwa dni po akcji, pracownik urzędu zbierającego skargi ludności podał liczbę 427 zabitych.{1}{17} Wójt Do Dinh Luyen napisał 22 marca o 570 cywilach. Dodał, że 90 procent domów, zwierząt i dobytku zniszczono.{17}",
+        {
+          "h": "Dwa pisma porucznika Tana"
+        },
+        "Naczelnik powiatu, porucznik Tran Ngoc Tan, miał kłopot. Od władz gminy słyszał o masakrze, ale sojusznik mówił co innego. W pierwszym piśmie, z 28 marca, napisał o zaciętej walce i „nieuniknionych” stratach. Ostrzegł, że wróg wykorzysta sprawę w propagandzie.{41}",
+        "Dwa tygodnie później zmienił ton. Amerykanie „zebrali ludzi i zastrzelili ponad 400 osób w Tu Cung i jeszcze 90 w Co Luy”. Prosił zwierzchników, żeby ujęli się za mieszkańcami.{42} Skończył zdaniem, które potem cytowała komisja Peersa:",
+        {
+          "cytat": "Naprawdę okrutna postawa, jeśli nie można tego nazwać aktem obłąkanej przemocy.",
+          "kto": "Tran Ngoc Tan, pismo z 11 kwietnia 1968 roku, tłumaczenie z angielskiego.{42}"
+        },
+        "Dowódca południowowietnamskiej dywizji dopisał na marginesie, żeby sprawdzić. Jeśli to prawda, trzeba porozumieć się z Amerykanami i „to przerwać”.{17} W czerwcu wysłano oddział, ale do wsi nie dotarł. W tym samym czasie w pobliżu zderzyły się dwa statki powietrzne. W śmigłowcu zginęli Barker i kapitan Michles, dowódcy, którzy mogli powiedzieć najwięcej.{17}",
+        "O zbrodni mówiła też druga strona. W kwietniu Amerykanie mieli w rękach tekst audycji Wietkongu o 500 zabitych w Sơn Mỹ. Henderson dołączył go do raportu jako dowód propagandy.{17} Rzecznik Wietnamu Północnego w Paryżu opisał masakrę publicznie kilka tygodni po niej. Nikt go nie słuchał, wspominała po latach Nguyen Thi Binh, która później prowadziła rozmowy pokojowe z ramienia Frontu.{19}",
+        {
+          "tabela": {
+            "tytul": "Ilu cywilów zabito? Liczby z różnych lat",
+            "naglowki": [
+              "Kto i kiedy",
+              "Liczba",
+              "Skąd"
+            ],
+            "wiersze": [
+              [
+                "Kapitan Medina, 16 marca 1968",
+                "20–28{17}",
+                "Meldunek przez radio. Śmierć miały spowodować artyleria i śmigłowce."
+              ],
+              [
+                "Pracownik urzędu skarg, 18 marca 1968",
+                "427{1}{17}",
+                "Relacje mieszkańców, obie części gminy."
+              ],
+              [
+                "Wójt Do Dinh Luyen, 22 marca 1968",
+                "570{17}",
+                "Relacje mieszkańców, obie części gminy."
+              ],
+              [
+                "Pułkownik Henderson, 24 kwietnia 1968",
+                "20{17}{31}",
+                "Rozmowy z oficerami."
+              ],
+              [
+                "Komisja Peersa, 1970",
+                "od 175 do ponad 400{17}{20}",
+                "Tylko zabójstwa potwierdzone przez amerykańskich świadków w Mỹ Lai. Górna granica obejmuje całą gminę."
+              ],
+              [
+                "Wojskowa policja kryminalna (CID), 1970",
+                "347{8}{17}{58}",
+                "Porównanie spisu mieszkańców sprzed akcji i po niej, tylko przysiółek Mỹ Lai."
+              ],
+              [
+                "Muzeum w Sơn Mỹ",
+                "504{18}{19}{26}",
+                "Lista nazwisk: 407 z Mỹ Lai i 97 z Mỹ Khê.{19}"
+              ]
+            ],
+            "uwaga": "Liczby 347 i 504 nie są sprzeczne. Pierwsza dotyczy jednego przysiółka, druga całej gminy.{17}{19}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ridenhour",
+      "tytul": "Człowiek, który pytał",
+      "tresc": [
+        "W kwietniu 1968 roku Ron Ridenhour, strzelec pokładowy z innej jednostki, spotkał kolegę z hawajskich koszar. Charles „Butch” Gruver zapytał, czy słyszał, co zrobili w „Pinkville”.{7}{21} Ridenhour nie uwierzył. Zaczął szukać innych ludzi z kompanii C, żeby sprawdzić tę historię, i dostawał kolejne potwierdzenia.{8}{21}",
+        "Zbierał je przez pół roku, sam, po cichu i jeszcze w mundurze. Rozmawiał z pięcioma żołnierzami.{21}{31} Ostatni był Bernhardt. Leżał w szpitalu z chorobą skóry, a wieść o tym, że nie strzelał, krążyła po brygadzie.{8}",
+        {
+          "h": "List"
+        },
+        "Po powrocie do Arizony napisał list i wysłał go do około trzydziestu osób w Waszyngtonie. Dostali go prezydent, ministrowie i kongresmeni.{6}{7}{8} Nie udawał, że był świadkiem. Podał, kto mu co powiedział, i dodał, że wierzy w sprawiedliwość dla każdego człowieka, „jakkolwiek skromnego”.{21} Pierwszy zareagował kongresmen Morris Udall z jego stanu.{7}{8} List nosi datę 29 marca 1969 roku.{21}{23}{31}",
+        {
+          "h": "Pułkownik z walizką"
+        },
+        "Sprawdzenie listu powierzono Williamowi Wilsonowi z biura generalnego inspektora armii. Sam o to poprosił. Był weteranem lądowania w Normandii i chciał udowodnić, że to nieprawda.{31}",
+        "Od końca kwietnia jeździł po kraju z protokolantem, którego nazywał Smitty. Przesłuchiwał ludzi w hotelach, zwykle wieczorem, bo w dzień pracowali albo się uczyli. Zakładał mundur z odznaczeniami, żeby widzieli, że rozmawiają z żołnierzem. Smitty tracił apetyt.{31}",
+        "16 lipca w motelu w Terre Haute w stanie Indiana usiadł przed nim Paul Meadlo. Przyszedł o protezie. Od razu powiedział, że strzelał do ludzi zebranych na ścieżce i zużył cztery albo pięć magazynków. Wilson przerwał mu, zadzwonił do przełożonych i pouczył go o prawach. „Wszystko mi jedno”, odparł Meadlo i powtórzył wszystko jeszcze raz.{31}",
+        "Modliłem się, żeby to była fikcja, „a teraz wiedziałem, że to fakt”, napisał Wilson po latach. Zaraz potem sprawę przejęła wojskowa policja kryminalna.{7}{31} We wrześniu, na dzień przed zwolnieniem z wojska, Calley usłyszał zarzut morderstwa.{7}{18}{23}"
+      ]
+    },
+    {
+      "id": "prasa",
+      "tytul": "Listopad 1969",
+      "tresc": [
+        "Armia ogłosiła oskarżenie Calleya krótkim komunikatem, bez szczegółów. Gazety wydrukowały małe notatki i nikt się nimi nie zajął.{7}{19}",
+        "Seymour Hersh, 32-letni dziennikarz bez etatu, dostał cynk od młodego prawnika. Jakiś żołnierz miał oszaleć i zabić wielu cywilów. Nazwisko podsunął mu znajomy pułkownik, nie wiedząc chyba, co robi. „Ten chłopak Calley nie strzelał do nikogo wyższego niż tyle”, powiedział i uderzył się w kolano.{19} Hersh przegadał z Calleyem noc w bazie Fort Benning. Porucznik opowiadał o ciężkiej walce, a w łazience wymiotował krwią.{19}",
+        "Wielkie magazyny nie chciały tekstu. Wzięła go mała agencja Dispatch News Service. 13 listopada wydrukowało go około trzydziestu gazet.{7}{17}{25}",
+        {
+          "h": "Zdjęcia"
+        },
+        "Haeberle po powrocie do Ohio pokazywał slajdy w klubach i szkołach. Najpierw szły dzieci uśmiechnięte do żołnierzy, potem zabici. „Nie, nie, to się nie mogło zdarzyć”, mówili widzowie.{25} Obejrzało je ponad 600 osób, podaje PBS.{8} Po tekście Hersha zaniósł je do gazety „Plain Dealer” w Cleveland. Ukazały się 20 listopada, a wkrótce potem w magazynie „Life”.{17}{24}{25}",
+        "Cztery dni później, w telewizji CBS, wystąpił Meadlo. Hersh namówił go na rozmowę i przywiózł do Nowego Jorku.{17}{19} Widzowie usłyszeli, jak spokojnie potwierdza, że strzelał także do niemowląt.{22} Przeciwnicy wojny zrobili z jego słów „I niemowlęta” plakat ze zdjęciem zabitych.{18}",
+        {
+          "h": "Biały Dom"
+        },
+        "8 grudnia prezydent Richard Nixon odpowiedział na pytanie o Mỹ Lai na konferencji prasowej. „To, co się tam zdarzyło, wygląda z pewnością na masakrę i w żadnym razie nie było usprawiedliwione”. Dodał, że był to jego zdaniem „odosobniony wypadek”.{36}",
+        "Tydzień wcześniej jego szef sztabu, H. R. Haldeman, robił notatki ze spotkania z prezydentem. Pod hasłem Mỹ Lai zapisał „brudne sztuczki”, z zastrzeżeniem, że na niezbyt wysokim szczeblu, i „podważyć jednego świadka”.{19}{49} Trent Angers, biograf Thompsona, uważa, że chodziło o załogę śmigłowca. Historyk James Rife, który odnalazł notatkę, ocenia ostrożniej, że nie jest to dowód ostateczny, choć „dość mocny”.{49}"
+      ]
+    },
+    {
+      "id": "peers",
+      "tytul": "Komisja generała Peersa",
+      "tresc": [
+        "Pod koniec listopada 1969 roku armia zleciła osobne badanie. Kierował nim generał William Peers. Nie miał ścigać zabójców, bo tym zajmowała się policja wojskowa. Miał ustalić, dlaczego przez ponad rok nikt w Waszyngtonie nie wiedział o zbrodni.{7}{17}{31}",
+        "Peers dowodził wcześniej dywizją w Wietnamie. Nie należał do zamkniętego grona absolwentów West Point. Część osób spodziewała się, że będzie posłuszny, podaje PBS.{8} Colburn zapamiętał go jako siwego pana, który zdjął mundur, włożył sweter i chciał dojść do sedna. Pytania zadawał cierpliwie.{33}",
+        "W niecałe cztery miesiące komisja przesłuchała około 400 osób. Digital History podaje 403 świadków i 26 tysięcy stron zeznań, a PBS 399 rozmów.{6}{7} Na przełomie 1969 i 1970 roku generał spędził w Wietnamie półtora tygodnia i oglądał gminę, częściowo na miejscu, a częściowo z nisko lecącego śmigłowca.{7}{17} Raport oddał 14 marca.{7}{17}",
+        {
+          "h": "Co ustalono"
+        },
+        "Komisja uznała, że amerykańscy żołnierze „zmasakrowali dużą liczbę” cywilów w dwóch miejscach gminy. Wymieniła zabójstwa, gwałty, okaleczenia i podpalenia.{17} Potem zajęła się milczeniem. Na każdym szczeblu, od kompanii do dywizji, robiono coś albo czegoś zaniechano tak, że prawda nie wyszła na zewnątrz.{4}{17}",
+        "Po nazwisku wskazano 30 osób, w tym 28 oficerów. Podają to raport Peersa i Digital History.{6}{17} Zarzuty tuszowania postawiono czternastu.{6}{8}{56}",
+        {
+          "h": "Dlaczego do tego doszło"
+        },
+        "Raport nie znalazł jednej przyczyny. Wymienił rozkazy, które mieszały mieszkańców z wrogiem, i pogardę dla Wietnamczyków. Dodał złość po stratach od min, słabe szkolenie i niedoświadczonych dowódców plutonów. Na wpływ narkotyków nie znalazł dowodów.{17}",
+        {
+          "cytat": "Gdyby dzień przed akcją choć jeden z dowódców plutonu, kompanii, grupy zadaniowej albo brygady przewidział zabijanie cywilów i głośno się temu sprzeciwił, tragedii w Son My można było w ogóle uniknąć.",
+          "kto": "Raport komisji Peersa, rozdział 8, skrót i tłumaczenie z angielskiego.{17}"
+        },
+        "Na szczeblu dywizji komisja się zatrzymała. Gareth Porter zarzuca jej, że oszczędziła generała Westmorelanda. To jego zasady rządziły w strefach wolnego ognia, a w 1969 roku był szefem sztabu armii i to on odbierał raport.{1} Peers uważał, że dowództwo w Sajgonie zostało oszukane przez podwładnych.{17}"
+      ]
+    },
+    {
+      "id": "proces",
+      "tytul": "Sprawa porucznika Calleya",
+      "tresc": [
+        "Proces ruszył 17 listopada 1970 roku w Fort Benning.{15}{23}{56} Oskarżał kapitan Aubrey Daniel, prawnik przed trzydziestką. Bronił go między innymi George Latimer, dawny sędzia najwyższego sądu wojskowego USA.{15}{23} O winie decydowało sześciu oficerów. Pięciu z nich służyło w Wietnamie.{15}{18}",
+        "Akt oskarżenia mówił o 109 „orientalnych istotach ludzkich”.{15}{19}{56} Hersh zwrócił uwagę na to sformułowanie, które znalazł w tajnym jeszcze dokumencie.{19}",
+        {
+          "h": "Świadkowie"
+        },
+        "Wielu żołnierzy odmówiło zeznań, żeby się nie obciążyć. Meadlo też milczał, mimo że wcześniej opowiedział wszystko w telewizji. Zaczął mówić, gdy sędzia Reid Kennedy zagroził mu aresztem i dał gwarancję, że sam nie będzie sądzony.{15}",
+        "Obrona twierdziła najpierw, że ludzie zginęli od bomb i ostrzału. Gdy zeznania to wykluczyły, Calley powołał się na rozkaz Mediny.{15} „Kazano mi tam wejść i zniszczyć wroga. Nie siadłem i nie myślałem w kategoriach mężczyzn, kobiet i dzieci. Wszyscy byli zaklasyfikowani tak samo”, mówił. Dwudziestu jeden żołnierzy potwierdziło, że tak zrozumieli odprawę. Inni zaprzeczyli. Podaje to Encyclopedia.com.{15}",
+        "Medina zeznał, że żadnego takiego rozkazu nie wydał. Dodał, że dwa dni po akcji porucznik powiedział mu: „Wciąż słyszę, jak krzyczą”.{18}",
+        {
+          "h": "Wyrok"
+        },
+        "Oficerowie naradzali się prawie 80 godzin.{8}{15} 29 marca 1971 roku uznali Calleya za winnego zabicia co najmniej 22 osób.{15}{18}{56} Groziła mu śmierć. Oskarżony poprosił, żeby nie odbierać honoru przyszłym żołnierzom. Daniel odpowiedział od razu:",
+        {
+          "cytat": "Nie odebraliście mu honoru. Honoru pozbawiło go to, co zrobił. Zabijanie mężczyzn, kobiet i dzieci nie jest honorem i nigdy nie może być za honor uznane.",
+          "kto": "Aubrey Daniel, mowa przed ogłoszeniem kary, tłumaczenie z angielskiego.{15}"
+        },
+        "Dwa dni później zapadła kara: dożywocie i ciężkie roboty.{15}{23}{56}",
+        "Merle Wilberding, który potem bronił tego wyroku w apelacji, przeczytał cały stenogram. Zajmował szafę z czterema szufladami. Wyłaniał się z niego jego zdaniem obraz inny niż w gazetach. Calley nie strzelał w zamęcie bitwy, tylko kazał zabić ludzi, którzy od dawna siedzieli pod strażą.{23}"
+      ]
+    },
+    {
+      "id": "nixon",
+      "tytul": "Telefon z Białego Domu",
+      "tresc": [
+        "Wyrok oburzył Amerykę, ale nie tak, jak spodziewał się oskarżyciel. Do Białego Domu przyszły setki tysięcy listów, prawie wszystkie w obronie skazanego.{13}{18} Piosenka „The Battle Hymn of Lt. Calley” rozeszła się w wielkim nakładzie. W Indianie opuszczono flagi do połowy masztu.{7}{18}",
+        "Jedni uważali, że porucznik spełnił obowiązek. Drudzy, przeciwnicy wojny, że odpowiada za winy generałów i polityków.{13}{18} Dwa sondaże pokazują, jak mocno te głosy się zeszły.",
+        {
+          "tabela": {
+            "tytul": "Co Amerykanie sądzili o wyroku w kwietniu 1971 roku",
+            "naglowki": [
+              "Pytanie",
+              "Wynik"
+            ],
+            "wiersze": [
+              [
+                "Czy zgadza się Pan/Pani z wyrokiem skazującym i dożywociem?",
+                "Tak 7%, nie 78%{43}"
+              ],
+              [
+                "Czy pochwala Pan/Pani uznanie Calleya za winnego?",
+                "Tak 11%, nie, bo winę ponosi też wielu innych 56%{44}"
+              ],
+              [
+                "Czy Calley jest kozłem ofiarnym za czyny przełożonych?",
+                "Tak 70%, nie 12%{44}"
+              ],
+              [
+                "Jaka jest kara dożywocia?",
+                "Zbyt surowa 79%, sprawiedliwa 13%{44}"
+              ]
+            ],
+            "uwaga": "Pierwszy wiersz to sondaż telefoniczny dla prezydenta Nixona (1090 osób), pozostałe to badanie Gallupa dla „Newsweeka” (522 osoby).{43}{44}"
+          }
+        },
+        {
+          "h": "Po stronie ludzi"
+        },
+        "1 kwietnia prezydent polecił wypuścić Calleya z aresztu garnizonowego i trzymać go w jego własnym mieszkaniu do końca apelacji.{7}{8}{34} Haldeman zapisał w dzienniku, czym się kierowano. Względy polityczne miały być najważniejsze. „Zobaczmy, czy tym razem nie da się stanąć po stronie ludzi”, streszczał słowa szefa.{34}",
+        "Kapitan Daniel napisał wtedy do prezydenta list. Żołnierz, który służył pod jego rozkazami, zarzucił mu ingerencję w sąd. Najbardziej przerażali go politycy, którzy „nie dostrzegli moralnej istoty sprawy albo ją dostrzegli i poświęcili z pobudek politycznych”. Pobłażanie takim czynom sprawia, że „nie jesteśmy lepsi od naszych wrogów”, dodał.{32}",
+        "List trafił do gazet. W Białym Domu wywołał „spore zamieszanie”, zanotował Haldeman. Nixon podejrzewał, że za kapitanem stoi minister armii, i chciał jego dymisji.{35}",
+        {
+          "h": "Jak topniała kara"
+        },
+        "W sierpniu 1971 roku dowódca okręgu skrócił karę do 20 lat, a w 1974 minister armii do dziesięciu.{7}{13}{23} Sądy wojskowe utrzymały wyrok. Sędzia federalny Robert Elliott we wrześniu 1974 roku go uchylił, między innymi dlatego, że rozgłos w prasie odebrał jego zdaniem Calleyowi szansę na uczciwy proces.{32}{56} Sąd wyższej instancji przywrócił potem skazanie.{32}",
+        "Calley był już wtedy wolny. W listopadzie 1974 roku zwolniono go warunkowo.{7}{8}{15} W samym więzieniu spędził kilka miesięcy, resztę czasu w mieszkaniu, gdzie odwiedzała go dziewczyna.{8}{18}{23}"
+      ]
+    },
+    {
+      "id": "inni",
+      "tytul": "Dlaczego skazano tylko jednego",
+      "tresc": [
+        "Śledczy uznali, że w zabijaniu mogło uczestniczyć ponad trzydziestu żołnierzy kompanii C.{6} Przed sądem stanęło w całej sprawie sześciu ludzi.{13} Skazano jednego.{13}{15}{18}",
+        {
+          "tabela": {
+            "tytul": "Procesy w sprawie Mỹ Lai",
+            "naglowki": [
+              "Oskarżony",
+              "Zarzut",
+              "Wynik"
+            ],
+            "wiersze": [
+              [
+                "Sierżant David Mitchell",
+                "napaść z zamiarem zabójstwa",
+                "Uniewinniony w listopadzie 1970 roku. Sędzia nie dopuścił części świadków oskarżenia.{17}{32}"
+              ],
+              [
+                "Sierżant Charles Hutto",
+                "napaść z zamiarem zabójstwa",
+                "Uniewinniony w styczniu 1971 roku. Przyznał, że strzelał, i powołał się na rozkaz.{7}"
+              ],
+              [
+                "Porucznik William Calley",
+                "morderstwo z premedytacją",
+                "Skazany 29 marca 1971 roku.{15}{23}{56}"
+              ],
+              [
+                "Kapitan Eugene Kotouc",
+                "napaść i zabójstwo",
+                "Uniewinniony w kwietniu 1971 roku.{7}"
+              ],
+              [
+                "Kapitan Ernest Medina",
+                "zabójstwo kobiety, śmierć co najmniej stu cywilów, dwie napaści na jeńca",
+                "Uniewinniony 22 września 1971 roku.{8}{17}{45}"
+              ],
+              [
+                "Pułkownik Oran Henderson",
+                "tuszowanie i fałszywe zeznania",
+                "Uniewinniony w grudniu 1971 roku po przesłuchaniu 106 świadków.{7}{17}"
+              ]
+            ],
+            "uwaga": "Zarzuty wobec pozostałych oskarżonych wycofano przed procesem.{32}{45}"
+          }
+        },
+        {
+          "h": "Luka w prawie"
+        },
+        "Najważniejszy powód był prosty. Gdy sprawa wyszła na jaw, około 90 procent kompanii opuściło już wojsko. Podaje to prokurator Eckhardt. Wśród nich było jakichś piętnastu podejrzanych.{32} Sąd wojskowy nie mógł sądzić cywila, a zwykłe sądy nie miały prawa zajmować się zbrodnią popełnioną za granicą.{23}{32}",
+        "Lukę zamknięto dopiero w 1996 roku ustawą o zbrodniach wojennych.{32}",
+        {
+          "h": "Tajne protokoły"
+        },
+        "Drugą przeszkodę postawił Kongres. Politycy z komisji sił zbrojnych Izby Reprezentantów, F. Edward Hébert i L. Mendel Rivers, przesłuchali świadków, a potem utajnili zeznania. Bez nich sędzia nie pozwolił tym ludziom wystąpić na procesie Mitchella. Eckhardt uważa, że był to świadomy sabotaż.{32}",
+        {
+          "h": "Kapitan i kłamstwo"
+        },
+        "Medina miał odpowiadać za śmierć co najmniej stu osób, bo nie powstrzymał swoich ludzi.{45} Spośród pierwszych pięćdziesięciu świadków oskarżenia tylko jeden umieścił go w miejscu zabójstwa, relacjonował „New York Times”.{46} Zgodził się na badanie wariografem. Według jego wyniku mówił prawdę, gdy zaprzeczał, że kazał zabijać cywilów. Kłamał, gdy twierdził, że o zabijaniu nie wiedział. Sąd nie mógł wziąć tego pod uwagę, bo wariograf nie jest dowodem.{32}",
+        "Bronił go sławny adwokat F. Lee Bailey. Pięciu oficerów naradzało się godzinę.{45}{47}{61} Po procesie Medina odszedł z wojska. Przyznał potem, że nie był całkiem szczery, bo nie chciał przynieść wstydu armii.{8}",
+        "Generał Koster nie stanął przed sądem. Zdegradowano go o jeden stopień i odebrano mu odznaczenie.{7}{17} Peers nazwał to wybielaniem.{7} „Epicka porażka wojskowego wymiaru sprawiedliwości”, ocenił po pół wieku były sędzia wojskowy Gary Solis.{13}"
+      ]
+    },
+    {
+      "id": "wyjatek",
+      "tytul": "Wypadek czy reguła",
+      "tresc": [
+        "Nixon mówił o odosobnionym wypadku. Weterani, którzy wystąpili przeciw wojnie, opowiadali o podobnych zbrodniach w innych miejscach.{40} Przez lata nikt nie miał akt, żeby to rozstrzygnąć.",
+        "Akta istniały. Po Mỹ Lai w Pentagonie powstał zespół, który zbierał zgłoszenia o zbrodniach. Dziewięć tysięcy stron odtajniono w 1994 roku. Dotarł do nich doktorant Nick Turse, a w 2006 roku opisał je z Deborah Nelson w „Los Angeles Times”.{39}{40}",
+        "Śledczy armii uznali za potwierdzone 320 zdarzeń. Było wśród nich siedem innych masakr z lat 1967–1971, w których zginęło co najmniej 137 cywilów.{39}{40}{30} Oskarżenie dało się postawić 203 żołnierzom, a skazano 23.{39}{40}",
+        {
+          "h": "Dwie odpowiedzi historyków"
+        },
+        "Turse poszedł dalej. W książce z 2013 roku dowodził, że zabijanie cywilów nie było wybrykiem kilku złych oddziałów. Wynikało z rozkazów, stref wolnego ognia i nacisku na liczbę ciał.{38} Mỹ Lai wyróżniała w tym ujęciu głównie skala. Podobnie mówią Nguyen Thi Binh i część wietnamskich historyków.{19}",
+        "Peter Zinoman i Gary Kulik odpowiedzieli ostro. Zbrodni było dużo, ale „zbrodnie wojenne zdarzają się pojedynczo”, a znaczenie mają miejsce, czas i dowódca. Z 254 spraw w tych samych aktach armia odrzuciła 177. Blisko połowa spraw, które trafiły przed sąd, pochodziła z lat 1968–1969, a ponad połowa z trzech prowincji, w tym Quảng Ngãi. Twierdzenie, że wszędzie było tak samo, nazwali fałszywym.{37}",
+        "Mỹ Lai nie była więc jedyną zbrodnią. Prawnicy, którzy opatrzyli wstępem książkowe wydanie raportu Peersa, zaznaczyli jednak, że nie ma twardych dowodów na inną o porównywalnej skali.{17}",
+        {
+          "h": "Czego nauczyła się armia"
+        },
+        "W 1974 roku Pentagon wydał dyrektywę o prawie wojennym, w bezpośredniej reakcji na zbrodnie takie jak Mỹ Lai.{57} Kazała szkolić, zgłaszać i badać. Dwa lata później wyszedł podręcznik z przykładami, a potem krótkie „zasady żołnierza”.{32}",
+        "Mỹ Lai omawia się do dziś w akademii West Point, a historię Thompsona także na szkoleniu podstawowym rekrutów.{55} Podczas wojny w Zatoce Perskiej jeden z generałów powiedział dowódcom brygad: „Żadnych My Lai w tej dywizji, słyszycie mnie?”.{18}"
+      ]
+    },
+    {
+      "id": "pamiec",
+      "tytul": "Powroty",
+      "tresc": [
+        "Thompson długo płacił za swój lot. Dostawał telefony z groźbami, a na ganku znajdował martwe zwierzęta. Kiedy wchodził do klubu oficerskiego, sala pustoszała.{33}{48} Armia uhonorowała go dopiero w marcu 1998 roku, po wieloletniej kampanii profesora Davida Egana. Pilot postawił warunek: medal dostanie cała załoga, publicznie, przy pomniku weteranów Wietnamu.{26}{27}{33}",
+        "Kilka dni później pojechał z Colburnem do Sơn Mỹ. Spotkali dwie kobiety, które wyprowadzili ze schronu.{26}{48} W 2001 roku stanął przed nimi mężczyzna nazwiskiem Do Ba. Był chłopcem z rowu. Miał wtedy osiem lat i wszystko pamiętał, opowiadał Colburn. Ze szpitala uciekł, żeby pochować matkę i rodzeństwo. Do pilota i strzelca mówił „tato”.{33}",
+        {
+          "h": "Muzeum"
+        },
+        "We wsi stoi pomnik i małe muzeum. Na czarnej tablicy zapisano 504 nazwiska.{18}{20}{24} Hersh podaje za muzeum, że zabici pochodzili z 247 rodzin, a 24 z nich zginęły w całości.{19} W betonie alejek odciśnięto ślady wojskowych butów i bosych stóp.{18}",
+        "Pham Thanh Cong, chłopiec ze schronu, przez lata kierował tym miejscem. Mówił gościom, że Wietnamczycy przebaczają, ale nie zapominają. Zdenerwował się jednak, gdy odwiedził go były żołnierz kompanii C, który nie chciał powiedzieć wprost, czy strzelał.{19} Tran Thi Oanh, ranna jako ośmiolatka, na pytanie o przebaczenie odparła krótko: „Przykro mi, nie mogę ich znieść”.{52}",
+        {
+          "h": "Spór o zdjęcie"
+        },
+        "Jedno z kolorowych zdjęć pokazuje dwoje dzieci na drodze. Podpisywano je jako fotografię zabitych. W 2011 roku Haeberle poznał mieszkającego w Niemczech Tran Van Duca, który rozpoznał na nim siebie i małą siostrę. Oboje przeżyli.{24}{25}{53} Fotograf poprosił dwa muzea o zmianę podpisu. Muzeum w Sơn Mỹ odmówiło, a muzeum w Ho Chi Minh, które się zgodziło, musiało nowy podpis zdjąć. Tak opisuje to Ron Carver, który popiera Haeberle’a.{54} Racji władz prowincji nie udało nam się znaleźć.",
+        {
+          "h": "Skrzypce i róże"
+        },
+        "Mike Boehm, amerykański weteran, przyjechał do Mỹ Lai w 1992 roku i zagrał na skrzypcach sygnał żałobny. Potem zbierał pieniądze na pożyczki dla ubogich kobiet, szkołę i park pokoju, który otwarto w 2001 roku.{51}{52} Inny weteran, Billy Kelly, co roku w rocznicę przysyła 504 róże. Pisze o tym „Smithsonian”.{18}",
+        {
+          "h": "Calley"
+        },
+        "William Calley prowadził spokojne życie w Columbus w Georgii i pracował w sklepie jubilerskim teścia.{11}{18}{23} W sierpniu 2009 roku stanął przed członkami miejscowego klubu. „Nie ma dnia, żebym nie czuł wyrzutów sumienia z powodu tego, co się tamtego dnia stało w My Lai”, powiedział. Dodał, że wykonywał rozkazy, „chyba głupio”.{13}{18}{22} Zaproszenia do podróży do Wietnamu nie przyjął.{18} Umarł w kwietniu 2024 roku. Świat dowiedział się o tym po trzech miesiącach.{13}{14}{55}"
+      ]
+    }
+  ],
+  "ludzie": {
+    "tytul": "Najważniejsi ludzie",
+    "osoby": [
+      {
+        "imie": "William Calley",
+        "kto": "dowódca pierwszego plutonu",
+        "tekst": "Urodził się w 1943 roku w Miami.{13}{56} Jedyny skazany w sprawie Mỹ Lai. Do końca utrzymywał, że wykonywał rozkazy.{13}{18}{22} Historyk Howard Jones nie uwierzył w szczerość jego przeprosin. „Nie było w nim wewnętrznej przemiany”, mówił.{18}"
+      },
+      {
+        "imie": "Ernest Medina",
+        "kto": "dowódca kompanii C",
+        "tekst": "Po odejściu z wojska był sprzedawcą w firmie śmigłowcowej.{8}{61} „Żałuję tego, ale nie czuję się winny, bo to nie ja to spowodowałem”, powiedział w 1988 roku agencji AP. Zmarł w 2018 roku.{47}{61}"
+      },
+      {
+        "imie": "Hugh Thompson",
+        "kto": "pilot śmigłowca",
+        "tekst": "Wychował się w Stone Mountain w Georgii.{33} Przez resztę życia wyrzucał sobie, że nie wylądował wcześniej, wspominał Colburn.{33} „Przysięgam na Boga, nie potrafię”, odpowiedział na pytanie, czy przebaczył sprawcom.{48} Zmarł w 2006 roku.{8}{29}"
+      },
+      {
+        "imie": "Lawrence Colburn",
+        "kto": "strzelec pokładowy Thompsona",
+        "tekst": "W dniu masakry miał 18 lat.{33} Pozostał bliskim przyjacielem pilota aż do jego śmierci.{33} O sprawcach mówił bez łagodzenia: „Ja też ich nienawidzę”.{33} Zmarł w 2016 roku.{50}{62}"
+      },
+      {
+        "imie": "Ron Ridenhour",
+        "kto": "weteran, autor listu",
+        "tekst": "Po wojsku został dziennikarzem. W 1988 roku dostał nagrodę George’a Polka za teksty o korupcji w Nowym Orleanie, podaje pułkownik Wilson.{31} Zmarł nagle w 1998 roku, dwa miesiące po uroczystości z medalami dla Thompsona i Colburna.{8}"
+      },
+      {
+        "imie": "Paul Meadlo",
+        "kto": "szeregowy z plutonu Calleya",
+        "tekst": "Miał 21 lat.{18} Przyznał się śledczemu, telewizji i sądowi.{15}{22}{31} „Kiedy śpię, naprawdę widzę te twarze”, powiedział po prawie pół wieku.{18}"
+      },
+      {
+        "imie": "Ron Haeberle",
+        "kto": "fotograf wojskowy",
+        "tekst": "Służbowe zdjęcia oddał, prywatne pokazał światu.{8}{25} Nikon, którym je zrobił, podarował Tran Van Ducowi do domowej kapliczki pamięci rodziny.{25} W 2018 roku prosił w Sơn Mỹ o przyjęcie przeprosin.{60}"
+      },
+      {
+        "imie": "Aubrey Daniel",
+        "kto": "oskarżyciel w procesie Calleya",
+        "tekst": "Kapitan z wojskowej służby prawnej.{15}{23} Zakończył oskarżenie zdaniem, że obrona prosi sąd o zalegalizowanie morderstwa.{15} Dwa tygodnie później napisał do prezydenta list, który obiegł prasę.{32}{35}"
+      },
+      {
+        "imie": "William Peers",
+        "kto": "przewodniczący komisji",
+        "tekst": "W czasie drugiej wojny światowej i później zajmował się działaniami specjalnymi, a w Wietnamie dowodził dywizją.{17} Gdy w 1973 roku ogłoszono jego przejście w stan spoczynku, jeden z prawników komisji uznał, że armia nie traktuje poważnie karania winnych.{17}"
+      },
+      {
+        "imie": "Pham Thanh Cong",
+        "kto": "ocalony, dyrektor muzeum",
+        "tekst": "Stracił matkę, trzy siostry i brata. Dwa lata później zginął też jego ojciec.{18}{19}{22} O Calleyu mówił, że gdyby przyjechał i poprosił o wybaczenie, 504 duchy by mu wybaczyły.{18}"
+      }
+    ]
+  },
+  "ocena": {
+    "tytul": "Co wiemy na pewno, a co jest sporne",
+    "pewne": [
+      "Żołnierze USA zabili 16 marca 1968 roku setki nieuzbrojonych mieszkańców dwóch części gminy Sơn Mỹ.{17}{18}{19}",
+      "We wsi nie było oddziału Wietkongu, a kompania C nie napotkała oporu.{6}{7}{17}",
+      "Kapitan Medina kazał zniszczyć wieś i nie powiedział, jak postępować z cywilami.{17}{31}{32}",
+      "O masakrze wiedziały wtedy wszystkie szczeble dywizji, a na zewnątrz poszedł meldunek o zwycięstwie.{4}{12}{17}",
+      "Thompson, Colburn i Andreotta przerwali zabijanie przy schronie i uratowali kilkanaście osób.{17}{26}{33}",
+      "Skazano tylko Williama Calleya.{13}{15}{56}"
+    ],
+    "sporne": [
+      {
+        "pytanie": "Czy Medina kazał zabijać kobiety i dzieci?",
+        "odpowiedz": "Dwudziestu jeden żołnierzy zeznało, że tak zrozumieli odprawę, inni temu zaprzeczyli.{15} Wariograf i sąd przemawiają na korzyść kapitana, jeśli chodzi o sam rozkaz.{32}{45} Komisja Peersa napisała tylko, że jego słowa zostawiły ludzi w przekonaniu, że wszyscy we wsi to wrogowie.{17}"
+      },
+      {
+        "pytanie": "Ile osób zginęło?",
+        "odpowiedz": "Wietnam podaje 504 nazwiska.{19}{24}{26} Policja wojskowa doliczyła się 347 w samym przysiółku Mỹ Lai.{17} Komisja Peersa pisała o liczbie od 175 do ponad 400, bo opierała się na zeznaniach żołnierzy.{17}"
+      },
+      {
+        "pytanie": "Czy żołnierze wpadli w szał?",
+        "odpowiedz": "Część świadków mówiła o zemście i utracie panowania.{6}{17}{18} Historyk Marshall Poe twierdzi, że w większości robili to, co uważali za rozkaz.{2} Porucznik Calley kazał strzelać do ludzi, których wcześniej spokojnie zebrano i pilnowano.{15}{23}"
+      },
+      {
+        "pytanie": "Z kim Thompson rozmawiał przy schronie?",
+        "odpowiedz": "W 1969 roku wskazał Calleya.{7}{17}{31} Komisja uznała, że przy schronie stał raczej porucznik Brooks, a z Calleyem pilot rozmawiał wcześniej, przy rowie.{17} Brooks w czasie śledztwa już nie żył i nie mógł tego wyjaśnić.{17}"
+      },
+      {
+        "pytanie": "Czy dowództwo w Sajgonie ponosi winę?",
+        "odpowiedz": "Według Peersa wprowadzono je w błąd.{17} Gareth Porter uważa, że zasady generała Westmorelanda dopuszczały taki los dla mieszkańców stref wolnego ognia, a komisja to przemilczała.{1}"
+      },
+      {
+        "pytanie": "Czy Mỹ Lai była wyjątkiem?",
+        "odpowiedz": "Turse widzi w niej największy przykład zwykłej praktyki.{38} Zinoman i Kulik uważają to za uogólnienie bez dowodów.{37} Akta armii potwierdzają siedem innych masakr, ale znacznie mniejszych.{30}{40}"
+      }
+    ]
+  },
+  "zrodla": {
+    "wstep": "Najwięcej wiemy z raportu komisji generała Peersa. Powstał z rozmów z żołnierzami i z dokumentów, ale wiele zeznań było niepełnych, a część papierów zniknęła.{17} Świadkowie mówili po półtora roku i później, wielu z nich groził sąd. Głos ocalonych jest słabszy, bo znamy go głównie z rozmów z zagranicznymi dziennikarzami i z tłumaczeń. Akta wietnamskie znamy tylko z angielskich przekładów. Gdy źródła się różnią, piszemy, kto co podaje. Cytaty przetłumaczyliśmy z angielskiego. Zdjęć zabitych nie pokazujemy. Dwóch źródeł użyto tylko w krótkiej teczce.{3}{10}",
+    "lista": [
+      {
+        "opis": "„The Untold Story of My Lai”, „The Nation”.",
+        "link": "https://www.thenation.com/article/archive/the-untold-story-of-my-lai-how-and-why-the-official-investigation-covered-up-general-westmorelands-responsibility/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„War Criminal or Scapegoat: William Calley and the Enduring Memory of the My Lai Massacre”, Military.com.",
+        "link": "https://military.com/history/war-criminal-or-scapegoat-william-calley-and-enduring-memory-of-my-lai-massacre.html",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„50 Years On, My Lai Massacre Remains A Gaping Wound”, NPR, 2018.",
+        "link": "https://www.npr.org/2018/03/16/594364462/my-lai-massacre-of-1968-continues-to-resonate-in-america",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Podsumowanie raportu Peersa, Digital History, University of Houston.",
+        "link": "https://www.digitalhistory.uh.edu/active_learning/explorations/vietnam/peers_report.cfm",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Wystąpienie Hugh Thompsona, Digital History, University of Houston.",
+        "link": "https://www.digitalhistory.uh.edu/active_learning/explorations/vietnam/h_thompson.cfm",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„My Lai Massacre”, Digital History, University of Houston.",
+        "link": "https://www.digitalhistory.uh.edu/active_learning/explorations/vietnam/vietnam_mylai.cfm",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Charlie Company and the Massacre”, PBS American Experience.",
+        "link": "https://www.pbs.org/wgbh/americanexperience/features/my-lai-charlie-company-and-massacre",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Meet the Participants”, PBS American Experience.",
+        "link": "https://www.pbs.org/wgbh/americanexperience/features/my-lai-selected-men-involved-my-lai",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„American Massacre of Vietnamese Civilians at My Lai Is Revealed”, EBSCO Research Starters.",
+        "link": "https://www.ebsco.com/research-starters/history/american-massacre-vietnamese-civilians-my-lai-revealed",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Calley Is Court-Martialed for My Lai Massacre”, EBSCO Research Starters.",
+        "link": "https://www.ebsco.com/research-starters/history/calley-court-martialed-my-lai-massacre",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„William Calley Jr. and the My Lai Massacre”, New Georgia Encyclopedia.",
+        "link": "https://www.georgiaencyclopedia.org/articles/history-archaeology/william-calley-jr-and-my-lai-massacre",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Rights Breached, Responsibilities Neglected”, praca z fragmentami raportu Peersa, National History Day.",
+        "link": "https://site.nhd.org/40399153/Army_Cover_Up",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„William Calley, convicted in My Lai massacre, dies”, „Los Angeles Times” za AOL, 2024.",
+        "link": "https://www.aol.com/news/william-calley-convicted-lai-massacre-164923005.html",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„William Calley, who led My Lai massacre in Vietnam, has died”, NPR, 2024.",
+        "link": "https://www.npr.org/2024/07/30/g-s1-14339/william-calley-lai-massacre-vietnam-death-obituary",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„William Calley Court-Martial: 1970”, Encyclopedia.com.",
+        "link": "https://www.encyclopedia.com/law/law-magazines/william-calley-court-martial-1970",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Raport Peersa, tom III, zdjęcia, Wikimedia Commons, domena publiczna.",
+        "link": "https://commons.wikimedia.org/wiki/Category:Photographs_of_My_Lai_massacre",
+        "jezyk": ""
+      },
+      {
+        "opis": "J. Goldstein, B. Marshall, J. Schwartz, „The My Lai Massacre and Its Cover-up”, Free Press, 1976. Pełny tekst raportu komisji Peersa.",
+        "link": "https://archive.org/details/mylaimassacreits0000unit",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "S. Raviv, „The Ghosts of My Lai”, „Smithsonian Magazine”, 2018.",
+        "link": "https://www.smithsonianmag.com/history/ghosts-my-lai-180967497/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "S. Hersh, „The Scene of the Crime”, tekst z „The New Yorkera” z 2015 r., przedruk Transcend Media Service.",
+        "link": "https://www.transcend.org/tms/2024/12/the-scene-of-the-crime/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "P. Alexander, relacje ocalonych, Associated Press, 1998, za Digital History, University of Houston.",
+        "link": "https://www.digitalhistory.uh.edu/active_learning/explorations/vietnam/mylai_survivor.cfm",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "List Rona Ridenhoura z 29 marca 1969 r., Digital History, University of Houston.",
+        "link": "https://www.digitalhistory.uh.edu/active_learning/explorations/vietnam/ridenhour_letter.cfm",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Survivors recall US massacre in My Lai”, DPA i Al Jazeera, 2018.",
+        "link": "https://www.aljazeera.com/news/2018/3/12/survivors-recall-us-massacre-in-my-lai",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "M. Wilberding, „What Really Happened at Pinkville”, HistoryNet.",
+        "link": "https://historynet.com/really-happened-pinkville/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Relacja z obchodów 50. rocznicy, Associated Press za KSL, 2018.",
+        "link": "https://www.ksl.com/article/46281892",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "E. Theiss, „My Lai at 50: Ron Haeberle Recalls Photographing a Massacre”, „Time”, 2018.",
+        "link": "https://partners.time.com/longform/my-lai-massacre-ron-haeberle-photographs",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Heroes of My Lai”, „The Boston Globe” za „The Spokesman-Review”, 1998.",
+        "link": "https://www.spokesman.com/stories/1998/mar/07/heroes-of-my-lai/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„U.S. To Honor Hero Of Vietnamese”, CBS News, 1998.",
+        "link": "https://www.cbsnews.com/news/us-to-honor-hero-of-vietnamese/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Wystąpienie o medalach dla Thompsona, Colburna i Andreotty, „Congressional Record”, 10 marca 1998 r.",
+        "link": "https://congress.gov/105/crec/1998/03/10/144/24/modified/CREC-1998-03-10-pt1-PgS1709-2.htm",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„My Lai Pilot Hugh Thompson”, NPR za NHPR, 2006.",
+        "link": "https://www.nhpr.org/2006-01-06/my-lai-pilot-hugh-thompson",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Trzy sprawy z archiwum zbrodni wojennych armii USA, „Los Angeles Times” za „The Seattle Times”, 2006.",
+        "link": "https://archive.seattletimes.com/archive/20060807/vietside07/from-an-archive-of-vietnam-war-abuses-three-cases",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "W. Wilson, „I Had Prayed to God That This Thing Was Fiction…”, „American Heritage”, 1990.",
+        "link": "https://www.americanheritage.com/i-had-prayed-god-thing-was-fiction",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "W. G. Eckhardt, główny oskarżyciel, „My Lai: An American Tragedy”, 2000.",
+        "link": "https://www.armfor.uscourts.gov/newcaaf/ConfHandout/2016ConfHandout/2016WilliamEckhardtMyLaiAnAmericanTragedy.pdf",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Rozmowa z Larrym Colburnem, PBS, American Experience, 2009.",
+        "link": "https://www.pbs.org/wgbh/americanexperience/features/my-lai-interview-larry-colburn",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Dziennik H. R. Haldemana, 1 kwietnia 1971 r., Biblioteka Nixona.",
+        "link": "https://www.nixonlibrary.gov/research/almanac/april-1-1971",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Dziennik H. R. Haldemana, 7 kwietnia 1971 r., Biblioteka Nixona.",
+        "link": "https://www.nixonlibrary.gov/research/almanac/april-7-1971",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Konferencja prasowa R. Nixona, 8 grudnia 1969 r., The American Presidency Project.",
+        "link": "https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-147",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "P. Zinoman, G. Kulik, „Misrepresenting Atrocities…”, „Cross-Currents” 12, 2014.",
+        "link": "https://escholarship.org/uc/item/55f6d1k8",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Rozmowa z Nickiem Turse’em, NPR, Fresh Air, 2013.",
+        "link": "https://www.npr.org/transcripts/169076259",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Rozmowa z Deborah Nelson, NPR, 2006.",
+        "link": "https://www.npr.org/transcripts/5630367",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Beyond My Lai: New Revelations of Vietnam Atrocities”, „The Nation”, 2006.",
+        "link": "https://www.thenation.com/article/archive/beyond-my-lai-new-revelations-vietnam-atrocities",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Pismo naczelnika dystryktu Tran Ngoc Tana, 28 marca 1968 r., Digital History.",
+        "link": "https://www.digitalhistory.uh.edu/active_learning/explorations/vietnam/letter_tan3_28-68.cfm",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Pismo Tran Ngoc Tana, 11 kwietnia 1968 r., Digital History.",
+        "link": "https://www.digitalhistory.uh.edu/active_learning/explorations/vietnam/letter_tan4_11_68.cfm",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Sondaż dla prezydenta Nixona, 1 kwietnia 1971 r., Digital History.",
+        "link": "https://www.digitalhistory.uh.edu/active_learning/explorations/vietnam/survey_q1.cfm",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Sondaż Gallupa dla „Newsweeka”, kwiecień 1971 r., Digital History.",
+        "link": "https://www.digitalhistory.uh.edu/active_learning/explorations/vietnam/survey_q3.cfm",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "H. Bigart, „Medina Found Not Guilty…”, „The New York Times”, 23 września 1971 r., Digital History.",
+        "link": "https://www.digitalhistory.uh.edu/active_learning/explorations/vietnam/medina_notguilty.cfm",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "H. Bigart, „Medina Is Placed at Slaying Scene”, „The New York Times”, 19 sierpnia 1971 r., Digital History.",
+        "link": "https://www.digitalhistory.uh.edu/active_learning/explorations/vietnam/slaying_scene.cfm",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Wspomnienie o Ernescie Medinie, AP, „Military Times”, 2018.",
+        "link": "https://www.militarytimes.com/news/your-army/2018/05/14/ernest-medina-key-figure-in-my-lai-massacre-dies-at-81/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„An American Hero”, CBS News, 2004.",
+        "link": "https://www.cbsnews.com/news/an-american-hero",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Document points to Nixon in My Lai cover-up attempt”, CBS News, 2014.",
+        "link": "https://www.cbsnews.com/news/document-points-to-nixon-in-my-lai-cover-up-attempt/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Wspomnienie o Lawrensie Colburnie, AP, „Military Times”, 2016.",
+        "link": "https://www.militarytimes.com/veterans/2016/12/16/lawrence-colburn-dies-helped-end-vietnam-s-my-lai-massacre/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "M. Westfall o Mike’u Boehmie, „The Humanist”, 2009.",
+        "link": "https://thehumanist.com/magazine/march-april-2009/features/the-humanitarian-impulse-not-gods-work-for-this-veteran",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Hope Rises From Ashes of My Lai”, Głos Ameryki (VOA), 2008.",
+        "link": "https://www.voanews.com/a/a-13-2008-03-14-voa47/334523.html",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Mỹ Lai Massacre survivors remember horrific tragedy”, Viet Nam News, 2019.",
+        "link": "https://vietnamnews.vn/sunday/features/535740/my-lai-massacre-survivors-remember-horrific-tragedy.html",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "R. Carver, „My Lai Photograph at Center of Contention…”, Waging Peace in Vietnam, 2020.",
+        "link": "https://wagingpeaceinvietnam.com/blog/my-lai-photograph-at-center-of-contention-for-historical-truth",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "J. Schogol, „The war crimes of William Calley…”, Task & Purpose, 2024.",
+        "link": "https://taskandpurpose.com/news/army-my-lai-lessons/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„United States v. William L. Calley Jr.”, International Crimes Database, Asser Institute.",
+        "link": "https://www.internationalcrimesdatabase.org/Case/1131/Calley-Jr/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Dyrektywa 2311.01 o prawie wojennym, „International Legal Materials”, 2022.",
+        "link": "https://www.cambridge.org/core/journals/international-legal-materials/article/directive-231101-on-the-law-of-war-program-us-dept-defense/29D969B3CB274F8D5BA64FC03738A916",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Evidence of the Massacre at My Lai”, PBS, American Experience.",
+        "link": "https://www.pbs.org/wgbh/americanexperience/features/mylai-massacre-evidence",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Karta „Nine Rules” dla żołnierzy w Wietnamie, Digital History.",
+        "link": "https://www.digitalhistory.uh.edu/active_learning/explorations/vietnam/nine_rules.cfm",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Ron Haeberle po 50 latach, AFP, Yahoo News, 2018.",
+        "link": "https://sg.news.yahoo.com/lai-massacre-photographer-laments-us-carnage-fifty-years-094311113.html",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "R. Goldstein, wspomnienie o Ernescie Medinie, „The New York Times”, WRAL, 2018.",
+        "link": "https://www.wral.com/archive/17551805/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Wspomnienie o Lawrensie Colburnie, „The Washington Post”, HeraldNet, 2016.",
+        "link": "https://www.heraldnet.com/news/soldier-honored-for-intervening-in-my-lai-massacre-dies-at-67",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Analysis: Testimony regarding the My Lai Massacre”, EBSCO.",
+        "link": "https://www.ebsco.com/research-starters/military-history-and-science/analysis-testimony-regarding-my-lai-massacre",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Śmigłowiec OH-23, zdjęcie armii USA, domena publiczna, Wikimedia Commons.",
+        "link": "https://commons.wikimedia.org/wiki/File:OH-23_inflight_colour_photo.jpg",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Mỹ Lai 4 z powietrza, 16 marca 1968 r., zdjęcie R. L. Alaux z akt komisji Peersa, domena publiczna, Wikimedia Commons.",
+        "link": "https://commons.wikimedia.org/wiki/File:Report_of_the_Department_of_the_Army_Review_of_the_Preliminary_Investigations_Into_the_My_Lai_Incident_-_Volume_III_-_Exhibits_-_Book_6_-_Photographs_(page_141_crop).jpg",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Płonący dom w Mỹ Lai 4, 16 marca 1968 r., zdjęcie J. H. Smaila z akt komisji Peersa, domena publiczna, Wikimedia Commons.",
+        "link": "https://commons.wikimedia.org/wiki/File:Report_of_the_Department_of_the_Army_Review_of_the_Preliminary_Investigations_Into_the_My_Lai_Incident_-_Volume_III_-_Exhibits_-_Book_6_-_Photographs_(page_128_crop).jpg",
+        "jezyk": "ang."
+      }
+    ]
+  }
+}

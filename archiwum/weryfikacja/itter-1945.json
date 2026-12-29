@@ -1,6 +1,6 @@
 {
  "teczka": "itter-1945",
- "zasada": "Każdy fakt: cytaty z co najmniej 3 niezależnych źródeł. „rozbieznosc” = źródła podają co innego.",
+ "zasada": "Każdy fakt: cytaty z co najmniej 3 niezależnych źródeł. „rozbieznosc” = źródła podają co innego albo fakt ma mniej niż 3 źródła i zdanie mówi, kto go podaje.",
  "zrodla": [
   {
    "nr": 1,
@@ -51,6 +51,36 @@
    "nr": 10,
    "opis": "„A csata, amiben a szövetségesek és a németek együtt harcoltak a nácik ellen”, Telex, 2025.",
    "link": "https://telex.hu/eszkombajn/2025/08/24/itter-kastely-csata-szovetsegesek-wehrmacht-ss"
+  },
+  {
+   "nr": 11,
+   "opis": "S. J. Morgan, „Schloss Itter in 1979”, Wikimedia Commons, CC BY-SA 3.0. Zdjęcie przycięto.",
+   "link": "https://commons.wikimedia.org/wiki/File:Schloss_Itter_in_1979.jpg"
+  },
+  {
+   "nr": 12,
+   "opis": "S. J. Morgan, „Schloss Itter and entrance pathway in 1979”, Wikimedia Commons, CC BY-SA 3.0. Zdjęcie przycięto.",
+   "link": "https://commons.wikimedia.org/wiki/File:Schloss_Itter_and_entrance_pathway_in_1979.jpg"
+  },
+  {
+   "nr": 13,
+   "opis": "K. Munholland, „The Gravediggers of France at the Château d’Itter, 1943–1945”, „Journal of Opinions, Ideas & Essays”, Uniwersytet Minnesoty, 2013.",
+   "link": "https://conservancy.umn.edu/server/api/core/bitstreams/7c1b94d9-29c8-41b5-8105-60b977fa06eb/content"
+  },
+  {
+   "nr": 14,
+   "opis": "J.-M. Pottier, „Le jour le plus dingue: comment des GIs se sont alliés à des soldats de la Wehrmacht pour libérer des Français en mai 1945”, Slate.fr.",
+   "link": "https://www.slate.fr/story/73693/chateau-itter-nazis-liberation"
+  },
+  {
+   "nr": 15,
+   "opis": "„Les grandes figures du syndicalisme féminin français”, Force Ouvrière. Biogram Augusty Bruchlen-Jouhaux.",
+   "link": "https://www.force-ouvriere.fr/les-grandes-figures-du-syndicalisme-feminin-francais"
+  },
+  {
+   "nr": 16,
+   "opis": "D. Fourie, „The Austrian Castle where Nazis Lost to a US-German Coalition”, „Military History Journal”, South African Military History Society, 2023.",
+   "link": "https://www.samilitaryhistory.org/jnl2/vol201df.html"
   }
  ],
  "fakty": [
@@ -99,16 +129,70 @@
      "cytat": "two former prime ministers of France, Edouard Daladier and Paul Reynaud"
     },
     {
-     "zrodlo": 7,
-     "cytat": "two former French Prime Ministers, Paul Reynaud and Édouard Daladier"
-    },
-    {
      "zrodlo": 6,
      "cytat": "unter ihnen der ehemalige Ministerpräsident Daladier"
     },
     {
+     "zrodlo": 7,
+     "cytat": "two former French Prime Ministers, Paul Reynaud and Édouard Daladier"
+    },
+    {
      "zrodlo": 9,
      "cytat": "ex-French prime ministers Paul Reynaud and Édouard Daladier"
+    }
+   ]
+  },
+  {
+   "gdzie": "wstęp",
+   "fakt": "Przez dwa lata niewoli kłócili się z generałami o to, kto zawinił klęsce z 1940 roku.",
+   "dowody": [
+    {
+     "zrodlo": 3,
+     "cytat": "One can only imagine the heated exchanges that must have occurred among these once-powerful, still resentful personages"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "the Itter prisoners could be quite critical of one another in their assessments of responsibility for the defeat"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "un symbole des divisions de leur pays et de ses haines recuites"
+    }
+   ]
+  },
+  {
+   "gdzie": "Więzienie dla sławnych",
+   "fakt": "W 1943 roku zamek przejmuje SS.",
+   "dowody": [
+    {
+     "zrodlo": 3,
+     "cytat": "On February 7, 1943, it fell into new hands yet again"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "it was seized by the SS in February 1943"
+    },
+    {
+     "zrodlo": 16,
+     "cytat": "until its seizure by the SS in 1943"
+    }
+   ]
+  },
+  {
+   "gdzie": "Więzienie dla sławnych",
+   "fakt": "Wcześniej działał tu nazistowski związek do walki z paleniem tytoniu.",
+   "dowody": [
+    {
+     "zrodlo": 3,
+     "cytat": "German Association for Combating the Dangers of Tobacco"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "administrative headquarters of a Nazi anti-smoking ad campaign"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "siège d’une éphémère alliance de lutte contre les dangers du tabac mise en place par les nazis"
     }
    ]
   },
@@ -121,18 +205,44 @@
      "cytat": "was a sub-unit of the Dachau concentration camp"
     },
     {
-     "zrodlo": 7,
-     "cytat": "In 1943, it was converted by the Nazis into a prison"
-    },
-    {
      "zrodlo": 6,
      "cytat": "Das Schloss Itter in Tirol wurde 1943 von 27 Dachauer Häftlingen zum Gefängnis für prominente Geiseln umgebaut"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "In 1943, it was converted by the Nazis into a prison"
     }
    ]
   },
   {
    "gdzie": "Więzienie dla sławnych",
-   "fakt": "Trafiają tu politycy, generałowie i mistrz tenisa Jean Borotra, a także siostra generała de Gaulle’a.",
+   "fakt": "Przebudowuje go 27 więźniów tego obozu, podaje Miejsce Pamięci Dachau.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 6,
+     "cytat": "In 1943 twenty-seven Dachau prisoners worked to convert the Itter castle"
+    }
+   ]
+  },
+  {
+   "gdzie": "Więzienie dla sławnych",
+   "fakt": "Hans Fuchs widzi to z okna wiejskiej szkoły. „Podwójny płot z drutu kolczastego i reflektory, od których całą noc było jasno jak w dzień”, opowie po latach BBC.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 5,
+     "cytat": "a double barbed-wire fence… and floodlights so that the whole night was lit up like day"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "Láttuk a dupla szögesdrótot és a reflektorokat"
+    }
+   ]
+  },
+  {
+   "gdzie": "„To jest raj”",
+   "fakt": "Trafiają tu politycy, generałowie i mistrz tenisa Jean Borotra. Pod koniec wojny dołącza siostra generała de Gaulle’a.",
    "dowody": [
     {
      "zrodlo": 4,
@@ -149,12 +259,256 @@
     {
      "zrodlo": 8,
      "cytat": "Marie-Agnès Cailliau, the elder sister of Free French leader Charles de Gaulle"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "the arrival of General de Gaulle’s sister and her husband in April 1945"
+    }
+   ]
+  },
+  {
+   "gdzie": "„To jest raj”",
+   "fakt": "Nad wejściem wisi cytat z Dantego o porzuceniu wszelkiej nadziei. Paul Reynaud przyjeżdża z obozu Sachsenhausen i mimo to woła: „To jest raj”. Opisują to Slate i historyk Kim Munholland.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 13,
+     "cytat": "he feared he had scandalized them by exclaiming: “This is paradise.”"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "his five months in the grim Sachsenhausen-Oranienburg camp near Berlin"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "Mais ici, c’est le paradis !"
+    }
+   ]
+  },
+  {
+   "gdzie": "„To jest raj”",
+   "fakt": "Więźniowie mają bibliotekę, dziedziniec do spacerów i ukryte radio, w którym słuchają BBC.",
+   "dowody": [
+    {
+     "zrodlo": 3,
+     "cytat": "had free access to the castle’s substantial library, and took their daily exercise in a courtyard"
+    },
+    {
+     "zrodlo": 3,
+     "cytat": "a clandestine radio in his room on which he listened to BBC broadcasts"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "They also managed to hide a radio with which they could listen to the BBC"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "were granted access to the castle library and the courtyard"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "After evening meals they would listen to the … BBC news"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "a daily routine of exercise in the small courtyard"
+    }
+   ]
+  },
+  {
+   "gdzie": "„To jest raj”",
+   "fakt": "Obsługują ich więźniowie z Dachau i Ravensbrück, podaje Miejsce Pamięci Dachau.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 6,
+     "cytat": "Für ihre Bedienung waren Häftlinge aus den KZ Dachau und Ravensbrück eingesetzt"
+    }
+   ]
+  },
+  {
+   "gdzie": "Trzy stoły",
+   "fakt": "Potem przyjeżdża generał Maxime Weygand, który w 1940 roku nalegał na rozejm z Niemcami. Reynaud oświadcza, że nie poda mu ręki, bo generał „tak bardzo przyczynił się do kapitulacji Francji, żeby zdusić republikę”. Cytuje go Munholland.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 13,
+     "cytat": "Meals were taken in a dining room with a single table"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "who has contributed so much to the capitulation of France in order to strangle the republic"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "Weygand argued that further resistance was futile and the government should seek an armistice"
+    }
+   ]
+  },
+  {
+   "gdzie": "Trzy stoły",
+   "fakt": "Augusta Bruchlen, towarzyszka związkowca Léona Jouhaux, prosi komendanta o trzy osobne stoły, pisze ten sam historyk.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 13,
+     "cytat": "She went to the commandant and asked that instead of a single table for meals that three tables be provided"
+    }
+   ]
+  },
+  {
+   "gdzie": "Trzy stoły",
+   "fakt": "Odtąd więźniowie siadają według poglądów, piszą Munholland i Stephen Harding.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 3,
+     "cytat": "They even took to eating at separate tables in the small dining room"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "Henceforth three compatible clusters were created"
+    }
+   ]
+  },
+  {
+   "gdzie": "Trzy stoły",
+   "fakt": "Padają też wyzwiska. Weygand nazywa Reynauda łobuzem, a ten jego kolaborantem, podaje Slate.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 14,
+     "cytat": "Weygand qualifie Reynaud de «voyou», quand ce dernier lui donne du «collabo»"
+    }
+   ]
+  },
+  {
+   "gdzie": "Goście z Dachau",
+   "fakt": "W zamku zatrzymuje się Eduard Weiter, ostatni komendant Dachau. Drugiego maja odbiera sobie życie.",
+   "dowody": [
+    {
+     "zrodlo": 3,
+     "cytat": "Early on the morning of May 2 he shot himself in the heart"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "Weiter committed suicide on May 2 to avoid capture"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "le commandant en fuite de Dachau, imite lui le Führer de deux balles dans une des chambres d’Itter"
+    }
+   ]
+  },
+  {
+   "gdzie": "Goście z Dachau",
+   "fakt": "Francuzi boją się, że SS zabije ich przed końcem wojny.",
+   "dowody": [
+    {
+     "zrodlo": 3,
+     "cytat": "were concerned that Weiter’s arrival foreshadowed their own deaths"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "they grew afraid that the many Waffen-SS units roaming the countryside might kill them"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "They all expected to be murdered by the SS"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "their fear that the SS fanatics might kill them"
+    }
+   ]
+  },
+  {
+   "gdzie": "Goście z Dachau",
+   "fakt": "Komendant zamku Sebastian Wimmer prosi ich o zaświadczenie, że dobrze ich traktował. Kiedyś mówił: „Żadna z tych świń nie wyjdzie stąd żywa”. Oba szczegóły podaje Munholland.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 13,
+     "cytat": "provide him with a letter that would attest that he had treated the prisoners correctly"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "None of these pigs will emerge from here alive"
+    }
+   ]
+  },
+  {
+   "gdzie": "List po angielsku",
+   "fakt": "Rano z zamku wychodzi po pomoc Zvonimir Čučković, jugosłowiański więzień Dachau.",
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "Čučković left the castle on the morning of May 3"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "Május 3-án reggel a foglyok elküldték az egyik rabot, a jugoszláv ellenállás egyik tagját, hogy hívjon segítséget"
+    },
+    {
+     "zrodlo": 16,
+     "cytat": "On 3 May 1945, a Yugoslav communist resistance member from Croatia smuggled a broken English letter out of the castle"
+    }
+   ]
+  },
+  {
+   "gdzie": "List po angielsku",
+   "fakt": "Niesie list po angielsku, a strażnikom mówi, że załatwia sprawę dla komendanta. Tak piszą Beaches of Normandy i południowoafrykańskie pismo „Military History Journal”.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "under the pretense of running an errand for Wimmer"
+    },
+    {
+     "zrodlo": 16,
+     "cytat": "running an errand for prison commander Sebastian Wimmer"
+    }
+   ]
+  },
+  {
+   "gdzie": "List po angielsku",
+   "fakt": "Pod Innsbruckiem spotyka żołnierzy amerykańskiej 103. Dywizji Piechoty.",
+   "dowody": [
+    {
+     "zrodlo": 3,
+     "cytat": "Cuckovic encountered elements of the 103rd Infantry Division"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "encountering soldiers from the U.S. 103rd Infantry Division"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "az amerikai 103. gyalogsági hadosztály egyik előőrsébe"
+    }
+   ]
+  },
+  {
+   "gdzie": "List po angielsku",
+   "fakt": "Major John Kramers rusza z odsieczą, ale musi stanąć. Zamek leży już na terenie innej dywizji.",
+   "dowody": [
+    {
+     "zrodlo": 2,
+     "cytat": "was ordered to stop because the castle location was outside of his area of responsibility"
+    },
+    {
+     "zrodlo": 3,
+     "cytat": "he’d been ordered to halt the advance of his M10s and infantry"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "they were entering territory assigned to a different unit"
     }
    ]
   },
   {
    "gdzie": "Strażnicy uciekają",
-   "fakt": "Komendant Sebastian Wimmer i jego ludzie porzucają zamek. Więźniowie są wolni, ale nie mogą wyjść, bo w okolicy krążą oddziały SS.",
+   "fakt": "Komendant Wimmer i jego ludzie porzucają zamek. Więźniowie są wolni, ale nie mogą wyjść, bo w okolicy krążą oddziały SS.",
    "dowody": [
     {
      "zrodlo": 3,
@@ -183,12 +537,34 @@
      "cytat": "the former prisoners broke into the weapons room and armed themselves"
     },
     {
-     "zrodlo": 7,
-     "cytat": "choosing to grab some small arms and join the others on the front line"
+     "zrodlo": 4,
+     "cytat": "armed themselves with rifles and submachine guns from the abandoned armory"
     },
     {
      "zrodlo": 8,
      "cytat": "using guns found in the castle’s abandoned armory"
+    }
+   ]
+  },
+  {
+   "gdzie": "Strażnicy uciekają",
+   "fakt": "Opiekować się nimi ma teraz kapitan Waffen-SS Kurt-Siegfried Schrader, który stracił wiarę w zwycięstwo Niemiec.",
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "he agreed to go up to the castle with his wife and two daughters"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "après avoir confié la protection des prisonniers d’Itter à Kurt-Siegfried Schrader"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "qui a compris que l’effort de guerre allemand est voué à l’échec"
+    },
+    {
+     "zrodlo": 16,
+     "cytat": "he broke all ties with the Nazis"
     }
    ]
   },
@@ -201,44 +577,38 @@
      "cytat": "Andreas Krobot, a Czech prisoner who served as a cook, was sent out via bicycle"
     },
     {
-     "zrodlo": 7,
-     "cytat": "they sent out the castle cook, a man named Andreas Krobot"
-    },
-    {
      "zrodlo": 8,
      "cytat": "Czech cook Andreas Krobot agreed to take with him while he left on a bicycle"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "was given a bicycle by the local grocer in Itter village"
     }
    ]
   },
   {
    "gdzie": "Major z białą flagą",
-   "fakt": "W Wörgl kucharz trafia na majora Wehrmachtu Josefa Gangla. Major stracił wiarę w nazizm i pomaga austriackiemu ruchowi oporu.",
+   "fakt": "W Wörgl kucharz trafia na majora Wehrmachtu Josefa Gangla. Major stracił wiarę w nazizm i pomaga austriackiemu ruchowi oporu. Ma za mało ludzi, żeby bronić zamku.",
    "dowody": [
     {
      "zrodlo": 5,
      "cytat": "Gangl had become opposed to the Nazis and was collaborating with the Austrian resistance"
     },
     {
-     "zrodlo": 7,
-     "cytat": "He had become disillusioned with Nazi ideology"
-    },
-    {
-     "zrodlo": 8,
-     "cytat": "who grew disillusioned with the Nazis"
-    }
-   ]
-  },
-  {
-   "gdzie": "Major z białą flagą",
-   "fakt": "Ma za mało ludzi, żeby bronić zamku.",
-   "dowody": [
-    {
      "zrodlo": 5,
      "cytat": "he only had about 20 soldiers who were loyal to him"
     },
     {
      "zrodlo": 7,
+     "cytat": "He had become disillusioned with Nazi ideology"
+    },
+    {
+     "zrodlo": 7,
      "cytat": "his 10-20 loyal troops wouldn’t be enough to adequately protect the prisoners"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "who grew disillusioned with the Nazis"
     },
     {
      "zrodlo": 8,
@@ -265,8 +635,26 @@
    ]
   },
   {
+   "gdzie": "Major z białą flagą",
+   "fakt": "W Kufstein trafia na dowódcę kompanii czołgów Jacka Lee. Amerykanin ma 27 lat.",
+   "dowody": [
+    {
+     "zrodlo": 3,
+     "cytat": "a stocky twenty-seven-year-old from Norwich, New York"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "vezetőjük a 27 éves John C. Lee százados volt"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "un jeune officier du Nebraska âgé de 27 ans, John C. «Jack» Lee Jr."
+    }
+   ]
+  },
+  {
    "gdzie": "Jeden czołg",
-   "fakt": "Dowódca kompanii czołgów Jack Lee zgadza się pomóc.",
+   "fakt": "Lee zgadza się pomóc.",
    "dowody": [
     {
      "zrodlo": 5,
@@ -288,6 +676,24 @@
   },
   {
    "gdzie": "Jeden czołg",
+   "fakt": "Większość czołgów zostawia po drodze, żeby strzegły Wörgl i mostu.",
+   "dowody": [
+    {
+     "zrodlo": 3,
+     "cytat": "Lee agreed to leave the five 36th Infantry Division tanks on the northern edge of Wörgl"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "Lee had two of his tanks stay behind"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "Lee deployed the five Shermans from his detachment to protect the northern approaches to Wörgl"
+    }
+   ]
+  },
+  {
+   "gdzie": "Jeden czołg",
    "fakt": "Do zamku dociera z jednym Shermanem, garstką swoich żołnierzy i ludźmi Gangla.",
    "dowody": [
     {
@@ -296,7 +702,7 @@
     },
     {
      "zrodlo": 8,
-     "cytat": "Besotten Jenny , and a less than 20 American and German soldiers, who moved on to the castle"
+     "cytat": "Besotten Jenny, and a less than 20 American and German soldiers, who moved on to the castle"
     },
     {
      "zrodlo": 9,
@@ -305,8 +711,66 @@
    ]
   },
   {
+   "gdzie": "Jeden czołg",
+   "fakt": "Więźniowie liczyli na większą odsiecz.",
+   "dowody": [
+    {
+     "zrodlo": 3,
+     "cytat": "The former prisoners had been expecting a column of armor"
+    },
+    {
+     "zrodlo": 4,
+     "cytat": "To many of the prisoners’ shock and horror, their rescue party was small"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "A kastély foglyai örültek, de kicsit csalódottak is voltak a felmentő sereg létszáma miatt"
+    }
+   ]
+  },
+  {
+   "gdzie": "Jeden czołg",
+   "fakt": "Reynaud zapamięta Lee jako człowieka „prostackiego z wyglądu i z manier”, cytuje Harding.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 3,
+     "cytat": "crude in both looks and manners"
+    }
+   ]
+  },
+  {
+   "gdzie": "Jeden czołg",
+   "fakt": "Niemcy z oddziału Gangla zakładają czarne opaski, żeby nikt nie wziął ich za napastników, podaje Beaches of Normandy.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "Gangl’s soldiers were given black armbands so they could be distinguished from the attackers"
+    }
+   ]
+  },
+  {
    "gdzie": "Szturm",
-   "fakt": "Atakuje od 100 do 150 esesmanów.",
+   "fakt": "Pierwsze strzały padają w nocy.",
+   "dowody": [
+    {
+     "zrodlo": 3,
+     "cytat": "Just after eleven o’clock that evening, Waffen-SS troops in the hills opened fire on the castle"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "Machine guns barked up in the darkness"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "At 11:00 that evening the SS fanatics began firing on the castle"
+    }
+   ]
+  },
+  {
+   "gdzie": "Szturm",
+   "fakt": "Rano atakuje od 100 do 150 esesmanów.",
    "dowody": [
     {
      "zrodlo": 4,
@@ -346,7 +810,25 @@
   },
   {
    "gdzie": "Szturm",
-   "fakt": "Francuzi strzelają razem z żołnierzami.",
+   "fakt": "Lee kazał Francuzom się schować, ale część z nich nie słucha.",
+   "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "the prisoners refused to hunker down within the safety of the castle walls"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "some of the prisoners disobeyed Lee’s request and came up to the courtyard to join the fight"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "Ugyan Lee azt parancsolta a foglyoknak, hogy maradjanak fedezékben, többen csatlakoztak a harchoz"
+    }
+   ]
+  },
+  {
+   "gdzie": "Szturm",
+   "fakt": "Strzelają razem z żołnierzami.",
    "dowody": [
     {
      "zrodlo": 4,
@@ -364,19 +846,82 @@
   },
   {
    "gdzie": "Szturm",
-   "fakt": "Major Gangl ginie.",
+   "fakt": "W zamku działa telefon. Gangl dzwoni do ruchu oporu w Wörgl, a stamtąd przedziera się dwóch żołnierzy i nastoletni chłopak, podaje Beaches of Normandy.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "the resistance could only send two of Gangl’s men who have been left behind, and a teenage boy"
+    }
+   ]
+  },
+  {
+   "gdzie": "Śmierć majora",
+   "fakt": "Major Gangl ginie od kuli snajpera SS.",
    "dowody": [
     {
      "zrodlo": 4,
      "cytat": "killed by an SS sniper"
     },
     {
+     "zrodlo": 5,
+     "cytat": "Josef Gangl was killed by a sniper"
+    },
+    {
      "zrodlo": 8,
      "cytat": "a German sniper killed him"
     },
     {
-     "zrodlo": 9,
-     "cytat": "Major Gangl and two of his men were killed"
+     "zrodlo": 13,
+     "cytat": "Suddenly he slumped, killed by an SS sniper’s bullet"
+    }
+   ]
+  },
+  {
+   "gdzie": "Śmierć majora",
+   "fakt": "Według kilku opisów próbował odciągnąć Reynauda z odsłoniętego miejsca.",
+   "dowody": [
+    {
+     "zrodlo": 2,
+     "cytat": "Gangl was killed by a sniper while protecting former French Prime Minister Paul Reynaud"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "As the German Major attempted to move Paul Reynaud out of harm’s way, he was shot and killed"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "Gangl was crossing the courtyard to get him to safety"
+    },
+    {
+     "zrodlo": 16,
+     "cytat": "Gangl ran over and pulled him to the ground as he was dangerously exposed"
+    }
+   ]
+  },
+  {
+   "gdzie": "Śmierć majora",
+   "fakt": "Harding pisał w artykule dla HistoryNet, że major wypatrywał wtedy z Lee armaty SS.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 3,
+     "cytat": "killed by a sniper as he and Lee attempted to spot the 88’s position from a rooftop observation post"
+    }
+   ]
+  },
+  {
+   "gdzie": "Śmierć majora",
+   "fakt": "Daladier zapisze: „Jakże szlachetny był ten człowiek, Niemiec, dla którego wojna już się skończyła! Ryzykował życie, żeby pomóc francuskim więźniom, swoim wrogom”. Słowa te przytacza Munholland.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 13,
+     "cytat": "The nobility of this man"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "this German for whom the war was over! He had risked his life to help French prisoners, his enemies."
     }
    ]
   },
@@ -400,7 +945,69 @@
   },
   {
    "gdzie": "Tenisista biegnie przez las",
-   "fakt": "Około szesnastej nadjeżdża amerykańska odsiecz i esesmani się wycofują.",
+   "fakt": "Jean Borotra, dawny mistrz tenisa, wymyka się z zamku. Przechodzi między stanowiskami SS, żeby sprowadzić pomoc.",
+   "dowody": [
+    {
+     "zrodlo": 2,
+     "cytat": "Borotra voluntarily jumped the castle walls"
+    },
+    {
+     "zrodlo": 4,
+     "cytat": "Borotra took off and somehow, against all odds, did not get shot by the SS"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "volunteered to cross the SS lines and bring information"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "Borotra önként jelentkezett a veszélyes küldetésre"
+    }
+   ]
+  },
+  {
+   "gdzie": "Tenisista biegnie przez las",
+   "fakt": "Idzie w chłopskim ubraniu i udaje, że szuka w lesie jedzenia.",
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "He put on French peasant’s clothes"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "Pretending to be a forager"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "Having disguised himself as a peasant who was out foraging for herbs"
+    },
+    {
+     "zrodlo": 16,
+     "cytat": "Borotra found some Austrian peasant clothes in the castle"
+    }
+   ]
+  },
+  {
+   "gdzie": "Tenisista biegnie przez las",
+   "fakt": "Lee chce tymczasem cofnąć wszystkich do głównej wieży i bronić się tam choćby bagnetami i pięściami.",
+   "dowody": [
+    {
+     "zrodlo": 3,
+     "cytat": "the defenders and the French notables would withdraw into the castle’s massive keep"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "holding each staircase landing with bayonets and fists as long as they could"
+    },
+    {
+     "zrodlo": 16,
+     "cytat": "Lee ordered the coalition to withdraw into the castle’s massive keep"
+    }
+   ]
+  },
+  {
+   "gdzie": "„Co was zatrzymało?”",
+   "fakt": "Nadjeżdża amerykańska odsiecz i esesmani się wycofują.",
    "dowody": [
     {
      "zrodlo": 7,
@@ -408,33 +1015,133 @@
     },
     {
      "zrodlo": 8,
-     "cytat": "just after 4 p.m."
+     "cytat": "The attackers fled into the forest"
     },
     {
      "zrodlo": 9,
      "cytat": "at 4 pm when a large American relief column of Sherman tanks and infantry rolled up to the main gate"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "The fanatic SS troops had ceased their shelling and disappeared into the woods"
     }
    ]
   },
   {
-   "gdzie": "Tenisista biegnie przez las",
-   "fakt": "Jean Borotra, dawny mistrz tenisa, wymyka się z zamku. Przechodzi między stanowiskami SS, żeby sprowadzić pomoc.",
+   "gdzie": "„Co was zatrzymało?”",
+   "fakt": "Lee udaje złość i pyta kolegów: „Co was zatrzymało?”. Scenę opisują Harding i Slate.",
+   "rozbieznosc": true,
    "dowody": [
     {
-     "zrodlo": 4,
-     "cytat": "Borotra took off and somehow, against all odds, did not get shot by the SS"
+     "zrodlo": 3,
+     "cytat": "What kept you?"
     },
     {
-     "zrodlo": 10,
-     "cytat": "Borotra önként jelentkezett a veszélyes küldetésre"
+     "zrodlo": 14,
+     "cytat": "Qu’est-ce qui vous a pris aussi longtemps?"
+    }
+   ]
+  },
+  {
+   "gdzie": "„Co was zatrzymało?”",
+   "fakt": "Do niewoli trafia około stu esesmanów.",
+   "dowody": [
+    {
+     "zrodlo": 2,
+     "cytat": "taking about 100 of them prisoner"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "I saw how around 100 SS men were taken prisoner"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "taking around 100 of them prisoner"
     },
     {
      "zrodlo": 8,
-     "cytat": "volunteered to cross the SS lines and bring information"
+     "cytat": "only for about 100 of them to be recaptured"
+    }
+   ]
+  },
+  {
+   "gdzie": "„Co was zatrzymało?”",
+   "fakt": "Niemieccy obrońcy zamku też idą do obozu jenieckiego.",
+   "dowody": [
+    {
+     "zrodlo": 3,
+     "cytat": "the Germans were marched off to a POW cage"
     },
     {
-     "zrodlo": 2,
-     "cytat": "Borotra voluntarily jumped the castle walls"
+     "zrodlo": 8,
+     "cytat": "His men were taken to a prisoner-of-war camp but released soon after"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "They were taken prisoner but eventually released by the Americans"
+    }
+   ]
+  },
+  {
+   "gdzie": "„Co was zatrzymało?”",
+   "fakt": "Potem odzyskują wolność, piszą Munholland i Beaches of Normandy.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "released soon after"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "eventually released by the Americans"
+    }
+   ]
+  },
+  {
+   "gdzie": "Znów osobne stoły",
+   "fakt": "W Innsbrucku Francuzów przyjmuje amerykański generał Anthony McAuliffe.",
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "General Anthony McAuliffe (second from left) posing with"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "General Anthony McAuliffe, commander of the 103rd Infantry Division"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "Cinq prisonniers d’Itter entourent le général McAuliffe"
+    }
+   ]
+  },
+  {
+   "gdzie": "Znów osobne stoły",
+   "fakt": "Potem jadą przez Augsburg do Lindau, do francuskiego sztabu. Na kolacji znów siadają osobno. Nie wiedzą jeszcze, że de Gaulle kazał aresztować Weyganda i Borotrę. Tak opisuje to Munholland.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 13,
+     "cytat": "They sat down to dinner at separate tables, as they had at Itter"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "General de Gaulle had issued orders to have Weygand and Jean Borotra arrested"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "whose headquarters was at Lindau on Lake Constance"
+    }
+   ]
+  },
+  {
+   "gdzie": "Znów osobne stoły",
+   "fakt": "Jeszcze w tym samym roku ich spór wybucha na nowo w Paryżu, na procesie marszałka Pétaina, dawnego szefa państwa Vichy, dodaje Munholland.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 13,
+     "cytat": "finally gave full vent to their hostility at the trial of Marshal Pétain after their return to Paris in 1945"
     }
    ]
   },
@@ -457,7 +1164,73 @@
    ]
   },
   {
-   "gdzie": "Josef Gangl",
+   "gdzie": "liczby",
+   "fakt": "„Stars and Stripes”",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 2,
+     "cytat": "along with 10 of his men"
+    }
+   ]
+  },
+  {
+   "gdzie": "liczby",
+   "fakt": "Towarzystwo Historyczne Hrabstwa Chenango",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "the twenty German and seven American soldiers"
+    }
+   ]
+  },
+  {
+   "gdzie": "liczby",
+   "fakt": "Sky History",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "between 100-150 men"
+    }
+   ]
+  },
+  {
+   "gdzie": "liczby",
+   "fakt": "Kim Munholland",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 13,
+     "cytat": "Approximately two hundred SS soldiers were involved in the assault"
+    }
+   ]
+  },
+  {
+   "gdzie": "liczby",
+   "fakt": "Stephen Harding",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 3,
+     "cytat": "Just before three in the afternoon"
+    }
+   ]
+  },
+  {
+   "gdzie": "liczby",
+   "fakt": "Beaches of Normandy",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "just after 4 p.m."
+    }
+   ]
+  },
+  {
+   "gdzie": "ludzie",
    "fakt": "Walczył na froncie wschodnim, miał wysokie odznaczenia. Pod koniec wojny przeszedł do austriackiego ruchu oporu.",
    "dowody": [
     {
@@ -465,21 +1238,32 @@
      "cytat": "A highly decorated Wehrmacht officer"
     },
     {
-     "zrodlo": 10,
-     "cytat": "keleti és nyugati frontot is megjárt veterán"
-    },
-    {
      "zrodlo": 7,
-     "cytat": "A highly decorated Wehrmacht Major"
+     "cytat": "Josef had already thrown his hat into the ring with the local Austrian resistance"
     },
     {
      "zrodlo": 8,
      "cytat": "Gangl was a veteran of the Eastern Front"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "keleti és nyugati frontot is megjárt veterán"
     }
    ]
   },
   {
-   "gdzie": "Jack Lee",
+   "gdzie": "ludzie",
+   "fakt": "W 1935 roku przełożeni pisali o nim „oddany narodowy socjalista”, podaje Slate.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 14,
+     "cytat": "était qualifié en 1935 par ses supérieurs de la Wehrmacht de «national-socialiste dévoué»"
+    }
+   ]
+  },
+  {
+   "gdzie": "ludzie",
    "fakt": "Za obronę zamku dostał Krzyż za Wybitną Służbę.",
    "dowody": [
     {
@@ -497,7 +1281,40 @@
    ]
   },
   {
-   "gdzie": "Édouard Daladier i Paul Reynaud",
+   "gdzie": "ludzie",
+   "fakt": "Po wojnie przegrał wybory na szeryfa i stracił hotel, podaje towarzystwo historyczne z jego stron.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "Jack lost the November general election to incumbent Sheriff Lelan Brookins"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "was evicted in July 1953 after failing to pay taxes"
+    }
+   ]
+  },
+  {
+   "gdzie": "ludzie",
+   "fakt": "Zmarł w 1973 roku.",
+   "dowody": [
+    {
+     "zrodlo": 3,
+     "cytat": "A few months before his death in January 1973"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "On January 15, 1973, Jack Lee was rushed by ambulance"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "il est mort en 1973 à seulement 54 ans"
+    }
+   ]
+  },
+  {
+   "gdzie": "ludzie",
    "fakt": "Kierowali rządem przed klęską 1940 roku i w jej trakcie. Obaj wrócili z zamku żywi.",
    "dowody": [
     {
@@ -505,30 +1322,85 @@
      "cytat": "the VIPs were repatriated to their home countries"
     },
     {
-     "zrodlo": 5,
-     "cytat": "Edouard Daladier and Paul Reynaud"
+     "zrodlo": 8,
+     "cytat": "posing with (from left to right) Paul Reynaud, Marie-Renée-Joséphine Weygand, Maurice Gamelin, Édouard Daladier and Maxime Weygand at his headquarters"
     },
     {
      "zrodlo": 10,
      "cytat": "Paul Reynaud – Franciaország miniszterelnöke 1940-ben"
     },
     {
-     "zrodlo": 8,
-     "cytat": "posing with (from left to right) Paul Reynaud, Marie-Renée-Joséphine Weygand, Maurice Gamelin, Édouard Daladier and Maxime Weygand at his headquarters"
+     "zrodlo": 13,
+     "cytat": "the next to last two Prime Ministers of the Third Republic"
     }
    ]
   },
   {
-   "gdzie": "Zvonimir Čučković",
+   "gdzie": "ludzie",
+   "fakt": "Byli politycznymi wrogami.",
+   "dowody": [
+    {
+     "zrodlo": 3,
+     "cytat": "Reynaud and Daladier were bitter political enemies"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "whose rivalry is often cited as evidence of a political system that had become dysfunctional"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "Edouard Daladier, signataire sans illusions des accords de Munich, et son ennemi Paul Reynaud"
+    }
+   ]
+  },
+  {
+   "gdzie": "ludzie",
+   "fakt": "Rząd Vichy współpracował z Niemcami. Borotra odszedł ze stanowiska, a potem aresztowano go, gdy chciał uciec z kraju. Tak piszą Harding i Munholland.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 3,
+     "cytat": "he was later caught attempting to flee the country to join Allied forces"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "who had been arrested in November 1942 while trying to leave France"
+    }
+   ]
+  },
+  {
+   "gdzie": "ludzie",
+   "fakt": "Mimo to nadal bronił szefa Vichy, marszałka Pétaina, dodaje Munholland.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 13,
+     "cytat": "Borotra persisted in his loyalty to Marshal Pétain"
+    }
+   ]
+  },
+  {
+   "gdzie": "ludzie",
+   "fakt": "Sama postarała się o zgodę, żeby dzielić niewolę z Léonem Jouhaux. Później tłumaczyła przy zakładaniu ONZ. Przypomina ją związek Force Ouvrière.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 15,
+     "cytat": "elle obtient l’autorisation de rejoindre son compagnon en captivité"
+    },
+    {
+     "zrodlo": 15,
+     "cytat": "On la retrouve comme interprète à San Francisco lors de la fondation de l’ONU"
+    }
+   ]
+  },
+  {
+   "gdzie": "ludzie",
    "fakt": "Aresztowany w Belgradzie za opór. Przed bitwą wymknął się po pomoc i dotarł do Amerykanów pod Innsbruckiem.",
    "dowody": [
     {
      "zrodlo": 3,
      "cytat": "Cuckovic encountered elements of the 103rd Infantry Division"
-    },
-    {
-     "zrodlo": 10,
-     "cytat": "ezért a 60 kilométerre levő Innsbruck felé indult"
     },
     {
      "zrodlo": 6,
@@ -537,6 +1409,10 @@
     {
      "zrodlo": 8,
      "cytat": "encountering soldiers from the U.S. 103rd Infantry Division"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "ezért a 60 kilométerre levő Innsbruck felé indult"
     }
    ]
   },
@@ -548,6 +1424,14 @@
     {
      "zrodlo": 6,
      "cytat": "schlägt er mir mit seiner Faust ins Gesicht"
+    },
+    {
+     "zrodlo": 6,
+     "cytat": "Sie dürfen einen Gefangenen nicht schlagen"
+    },
+    {
+     "zrodlo": 6,
+     "cytat": "Wimmer ist verschwunden und ich habe ihn zwei Tage nicht gesehen"
     }
    ]
   },
@@ -578,12 +1462,12 @@
      "cytat": "was a sub-unit of the Dachau concentration camp"
     },
     {
-     "zrodlo": 7,
-     "cytat": "In 1943, it was converted by the Nazis into a prison"
-    },
-    {
      "zrodlo": 6,
      "cytat": "Das Schloss Itter in Tirol wurde 1943 von 27 Dachauer Häftlingen zum Gefängnis für prominente Geiseln umgebaut"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "was considered a sub-unit of the Dachau concentration camp"
     }
    ]
   },
@@ -602,6 +1486,24 @@
     {
      "zrodlo": 9,
      "cytat": "Major Gangl and two of his men were killed"
+    }
+   ]
+  },
+  {
+   "gdzie": "pewne",
+   "fakt": "Żaden z francuskich więźniów nie zginął.",
+   "dowody": [
+    {
+     "zrodlo": 4,
+     "cytat": "Only one of the defenders had died — Gangl"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "There was only one casualty"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "No Americans or French became casualties"
     }
    ]
   },
@@ -625,15 +1527,15 @@
   },
   {
    "gdzie": "sporne",
-   "fakt": "Najpewniej tak. Nie znamy innego starcia tej wojny, w którym amerykańscy i niemieccy żołnierze walczyli po jednej stronie. BBC zastrzega, że tak się uważa.",
+   "fakt": "Wielu autorów tak uważa.",
    "dowody": [
-    {
-     "zrodlo": 5,
-     "cytat": "It is believed to be the only battle in the war in which Americans and Germans fought as allies"
-    },
     {
      "zrodlo": 1,
      "cytat": "For one time only, Germans and Allies fought together"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "It is believed to be the only battle in the war in which Americans and Germans fought as allies"
     },
     {
      "zrodlo": 7,
@@ -643,29 +1545,55 @@
   },
   {
    "gdzie": "sporne",
-   "fakt": "Więźniowie się tego spodziewali.",
+   "fakt": "Węgierski Telex opisuje jednak drugi przypadek. Pod koniec kwietnia 1945 roku Amerykanie i Niemcy razem bronili przed SS stadniny w czeskim Hostouniu.",
+   "rozbieznosc": true,
    "dowody": [
     {
-     "zrodlo": 3,
-     "cytat": "the lives of all the French prisoners were in the SS officer’s hands"
+     "zrodlo": 10,
+     "cytat": "nem ez volt az egyetlen alkalom, hogy a Wehrmacht és az amerikaiak együtt harcoltak az SS ellen"
     },
     {
-     "zrodlo": 8,
-     "cytat": "they grew afraid that the many Waffen-SS units roaming the countryside might kill them"
-    },
-    {
-     "zrodlo": 9,
-     "cytat": "They all expected to be murdered by the SS"
+     "zrodlo": 10,
+     "cytat": "1945. április 28-án ez be is következett"
     }
    ]
   },
   {
    "gdzie": "sporne",
-   "fakt": "Współpracował z austriackim ruchem oporu. Stephen Harding dodaje, że major chciał też poddać się na dobrych warunkach. Jedno nie wyklucza drugiego.",
+   "fakt": "Kilku autorów pisze, że tak.",
+   "dowody": [
+    {
+     "zrodlo": 2,
+     "cytat": "who were soon to be executed by the SS forces of the 17th SS Panzergrenadier-Division"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "had been ordered to descend on the nearby castle and execute all prisoners who remained there"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "Az SS-parancsnokságtól utasítás jött a foglyok kivégzésére"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Harding uważa za niejasne, czy esesmani przyszli po Francuzów, czy chcieli tylko rozbić mały oddział.",
+   "rozbieznosc": true,
    "dowody": [
     {
      "zrodlo": 3,
-     "cytat": "no doubt realizing that aiding in their rescue would reflect well on him and his men"
+     "cytat": "Whether they had come specifically to eliminate the French VIPs or had just decided to wipe out the small Allied force in their midst remains unclear"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Współpracował z austriackim ruchem oporu.",
+   "dowody": [
+    {
+     "zrodlo": 2,
+     "cytat": "actively been working with the local Austrian resistance"
     },
     {
      "zrodlo": 5,
@@ -674,10 +1602,32 @@
     {
      "zrodlo": 8,
      "cytat": "started supplying them with information and weapons"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Harding dodaje, że major chciał też poddać się na dobrych warunkach.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 3,
+     "cytat": "no doubt realizing that aiding in their rescue would reflect well on him and his men"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Francuski dziennikarz André Géraud nazwał kilku z nich „grabarzami Francji”. Munholland uznaje ten sąd za zbyt surowy i widzi w nim gniew po przegranej.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 13,
+     "cytat": "The article concludes that the severe condemnation of these individuals as “gravediggers” is excessive"
     },
     {
-     "zrodlo": 2,
-     "cytat": "actively been working with the local Austrian resistance"
+     "zrodlo": 13,
+     "cytat": "The Gravediggers of France: Gamelin, Daladier, Reynaud, Pétain and Laval"
     }
    ]
   },
@@ -696,8 +1646,73 @@
     {
      "zrodlo": 9,
      "cytat": "Stephen Harding’s 2013 book, The Last Battle"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "Une alliance unique dont l’histoire n’avait jusqu’ici jamais été racontée dans tous ses détails"
     }
    ]
+  },
+  {
+   "gdzie": "dziś",
+   "fakt": "Dwa lata wcześniej pisał o niej we Francji Benoît Luc, przypomina Slate.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 14,
+     "cytat": "un historien français, Benoît Luc, y avait consacré quelques dizaines de pages éclairantes en 2011"
+    }
+   ]
+  },
+  {
+   "gdzie": "dziś",
+   "fakt": "Imię Gangla nosi ulica w Wörgl.",
+   "dowody": [
+    {
+     "zrodlo": 5,
+     "cytat": "Josef Gangl was buried in the nearby town of Woergl. Today a street is named after him"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "a street in Wörgl was named after him"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "ma utca viseli a nevét Wörglben"
+    }
+   ]
+  },
+  {
+   "gdzie": "dziś",
+   "fakt": "Komendant Wimmer był więziony do 1949 roku, a trzy lata później odebrał sobie życie, podaje Slate.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 14,
+     "cytat": "libéré dès 1949, malgré sa participation au système concentrationnaire, et s’est suicidé trois ans plus tard"
+    }
+   ]
+  },
+  {
+   "gdzie": "dziś",
+   "fakt": "Zamek jest dziś prywatny i nie można go zwiedzać, pisze Telex.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 10,
+     "cytat": "maga az épület ma magánkézben van, nem látogatható"
+    }
+   ]
+  },
+  {
+   "fakt": "Trzy stoły wprowadzono po przyjeździe de La Rocque’a i Clemenceau w styczniu 1944 r.",
+   "dowody": [
+    {
+     "zrodlo": 13,
+     "cytat": "asked that instead of a single table for meals that three tables be provided"
+    }
+   ],
+   "uwaga": "Mniej niż 3 źródła: w tekście teczki podano, kto tak twierdzi."
   }
  ]
 }

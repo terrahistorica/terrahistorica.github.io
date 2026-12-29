@@ -4,8 +4,8 @@
   "podtytul": "Japońscy lekarze robili doświadczenia na ludziach. USA dały im bezkarność w zamian za wyniki",
   "data": "1936–1945",
   "miejsce": "Pingfang koło Harbinu, Mandżuria (Chiny)",
-  "minuty": 3,
-  "ostrzezenie": "Teczka opisuje doświadczenia na ludziach.",
+  "minuty": 9,
+  "ostrzezenie": "Teczka opisuje śmiertelne doświadczenia na ludziach.",
   "obraz": {
     "plik": "kompleks.jpg",
     "alt": "Zdjęcie lotnicze zabudowań Jednostki 731",
@@ -13,7 +13,7 @@
   },
   "wstep": [
     "Pod Harbinem, w okupowanej przez Japonię Mandżurii, stoi wielki ośrodek wojskowy. Oficjalnie zajmuje się oczyszczaniem wody.{12}{13}{18}",
-    "Naprawdę lekarze zarażają tam więźniów dżumą i cholerą.{11}{13}{17}{18} O więźniach mówią „kłody”.{17}{18}{19}"
+    "Naprawdę lekarze zarażają tam więźniów dżumą i cholerą.{11}{18}{22} O więźniach mówią „kłody”.{17}{18}{21}"
   ],
   "przebieg": {
     "tytul": "Od filtra do wymiany",
@@ -90,6 +90,149 @@
             "podpis": "prawo"
           }
         ]
+      },
+      {
+        "id": "mandzuria",
+        "tytul": "Okolice Harbinu",
+        "opis": "Mapa okolic Harbinu z obozem Beiyinhe, ośrodkiem w Pingfangu i poligonem pod Andą",
+        "uwaga": "Położenie Beiyinhe jest przybliżone. Linia pokazuje kierunek, nie dokładną drogę.",
+        "obszar": [
+          122.5,
+          44,
+          130.5,
+          48
+        ],
+        "rok": 1940,
+        "kraj": 740,
+        "rzekiDo": 9,
+        "rzekiGlowne": [],
+        "trasy": [
+          {
+            "id": "doAndy",
+            "pogladowa": true,
+            "punkty": [
+              [
+                45.6,
+                126.63
+              ],
+              [
+                46.4,
+                125.32
+              ]
+            ]
+          }
+        ],
+        "punkty": [
+          {
+            "nazwa": "Harbin",
+            "lat": 45.77,
+            "lng": 126.64,
+            "podpis": "prawo"
+          },
+          {
+            "nazwa": "Pingfang",
+            "lat": 45.6,
+            "lng": 126.63,
+            "podpis": "lewo",
+            "cel": true
+          },
+          {
+            "nazwa": "Beiyinhe",
+            "lat": 44.95,
+            "lng": 127.1,
+            "podpis": "prawo"
+          },
+          {
+            "nazwa": "Anda",
+            "lat": 46.4,
+            "lng": 125.32,
+            "podpis": "lewo"
+          }
+        ]
+      },
+      {
+        "id": "droga",
+        "tytul": "Droga więźnia",
+        "opis": "Schemat drogi więźnia: aresztowanie, dworzec w Harbinie, brama w Pingfangu, więzienie wewnętrzne",
+        "uwaga": "Według zeznań złożonych w Chabarowsku.{21}",
+        "schemat": [
+          {
+            "nazwa": "Aresztowanie",
+            "opis": "Żandarmeria wybiera ludzi. Sądu nie ma."
+          },
+          {
+            "nazwa": "Dworzec w Harbinie",
+            "opis": "Przejęcie więźniów, zwykle nocą."
+          },
+          {
+            "nazwa": "Brama w Pingfangu",
+            "opis": "Wartownik dzwoni po strażników."
+          },
+          {
+            "nazwa": "Więzienie wewnętrzne",
+            "opis": "Laboratoria i cele na każdym piętrze.",
+            "cel": true
+          }
+        ]
+      },
+      {
+        "id": "chiny",
+        "tytul": "Ataki w Chinach",
+        "opis": "Mapa wschodnich Chin z miastami Ningbo, Quzhou i Changde oraz Nankinem",
+        "uwaga": "Nankin był bazą wysuniętą dla ataków, pisze Tsuneishi.{11} Sąd w Tokio wymienił trzy zaatakowane miasta: Ningbo, Quzhou i Changde.{24}",
+        "obszar": [
+          108,
+          25.5,
+          125,
+          34.5
+        ],
+        "rok": 1940,
+        "kraj": 740,
+        "rzekiDo": 4,
+        "rzekiGlowne": [],
+        "trasy": [
+          {
+            "id": "zNankinu",
+            "pogladowa": true,
+            "punkty": [
+              [
+                32.06,
+                118.78
+              ],
+              [
+                29.87,
+                121.55
+              ]
+            ]
+          }
+        ],
+        "punkty": [
+          {
+            "nazwa": "Nankin",
+            "lat": 32.06,
+            "lng": 118.78,
+            "podpis": "gora"
+          },
+          {
+            "nazwa": "Ningbo",
+            "lat": 29.87,
+            "lng": 121.55,
+            "podpis": "prawo",
+            "cel": true
+          },
+          {
+            "nazwa": "Quzhou",
+            "lat": 28.97,
+            "lng": 118.87,
+            "podpis": "dol"
+          },
+          {
+            "nazwa": "Changde",
+            "lat": 29.03,
+            "lng": 111.69,
+            "podpis": "dol"
+          }
+        ]
       }
     ],
     "kroki": [
@@ -101,60 +244,144 @@
           "Tokio"
         ],
         "tekst": [
-          "Świat zakazuje używania broni biologicznej. Japoński lekarz wojskowy Shirō Ishii wyciąga z tego własny wniosek: skoro jest zakazana, to musi działać.{13}{16}{19}"
+          "Świat zakazuje używania broni biologicznej. Japoński lekarz wojskowy Shirō Ishii wyciąga z tego własny wniosek: skoro jest zakazana, to musi działać.{13}{16}{19}",
+          "Przez dwa lata jeździ po zagranicznych laboratoriach.{4}{8}{11} W 1932 roku armia zgadza się na jego program.{1}{13}{16}"
         ]
       },
       {
-        "kiedy": "Lata 30.",
-        "tytul": "Budowa w Pingfang",
-        "plansza": "azja",
+        "kiedy": "1933–1936",
+        "tytul": "Obóz pod fałszywymi nazwiskami",
+        "plansza": "mandzuria",
+        "punkty": [
+          "Harbin",
+          "Beiyinhe"
+        ],
+        "tekst": [
+          "Pierwszy tajny ośrodek powstaje około 100 kilometrów od Harbinu, we wsi Beiyinhe.{4}{11}{13} Doświadczenia na ludziach zaczynają się jesienią 1933 roku, pisze japoński historyk Keiichi Tsuneishi. Lekarze używają fałszywych nazwisk.{11}",
+          "Więźniowie próbują uciec. Źródła opisują to różnie. Portal All That’s Interesting podaje, że w święto, kiedy strażnicy byli pijani, wydostało się 16 osób.{4} Warfare History Network pisze o 40 uciekinierach, których złapano i zabito.{19}"
+        ]
+      },
+      {
+        "kiedy": "1936–1940",
+        "tytul": "Miasteczko za murem",
+        "plansza": "mandzuria",
+        "punkty": [
+          "Harbin",
+          "Pingfang"
+        ],
+        "tekst": [
+          "Jednostka powstaje oficjalnie w 1936 roku.{11}{16}{18} Wojsko wysiedla osiem wsi, podaje „New York Times”.{22} W Pingfangu wyrasta ośrodek z laboratoriami, więzieniem i własnym lotniskiem.{1}{4}{21} Pracuje tam kilka tysięcy osób.{1}{13}{16}",
+          "Miejscowym mówi się, że to tartak. Jeden z badaczy żartuje potem, że kłodami są ludzie. Tak pisze Warfare History Network.{19}",
+          "Powołaniem lekarza jest walka z chorobami, mówi Ishii podwładnym, ale ta praca będzie „całkowitym przeciwieństwem tych zasad”. Jego słowa cytują PBS i Warfare History Network.{13}{19}"
+        ]
+      },
+      {
+        "kiedy": "od 1939",
+        "tytul": "Specjalne transporty",
+        "plansza": "droga",
+        "tekst": [
+          "Więźniów dostarcza japońska żandarmeria wojskowa, Kempeitai.{1}{19}{21} W jej dokumentach nazywa się to „specjalnym transportem”. Jeden z rozkazów z 1939 roku dotyczy trzydziestu osób, czytamy w aktach procesu z Chabarowska.{21}",
+          "Żandarm Kurakazu zeznał tam, że odbierał więźniów na dworcu w Harbinie, przeważnie nocą, i wiózł do Pingfangu.{21}",
+          "Ofiary to głównie Chińczycy, ale też Rosjanie.{13}{16}{17} Nie jest znany nikt, kto przeżył ten ośrodek.{8}{9}{21}{25}"
+        ]
+      },
+      {
+        "kiedy": "1939–1945",
+        "tytul": "Choroba i skalpel",
+        "plansza": "mandzuria",
+        "punkty": [
+          "Pingfang"
+        ],
+        "tekst": [
+          "Lekarze zarażają więźniów, a potem kroją niektórych żywcem, żeby zobaczyć chorobę w środku ciała.{16}{18}{22} Robią to bez znieczulenia.{16}{18}{28}",
+          "Dawny sanitariusz, w 1995 roku już 72-letni rolnik, opowiedział o tym „New York Timesowi”. Więzień dał się przywiązać bez oporu. „Ale kiedy wziąłem do ręki skalpel, zaczął krzyczeć”. Nazwiska rozmówca nie chciał podać.{22}"
+        ]
+      },
+      {
+        "kiedy": "co roku zimą",
+        "tytul": "Ręce na mrozie",
+        "plansza": "mandzuria",
+        "punkty": [
+          "Pingfang"
+        ],
+        "tekst": [
+          "Doświadczenia z odmrożeniami prowadzi fizjolog Hisato Yoshimura.{3}{4}{21} Więźniów wyprowadza się w nocy na mróz i każe im zanurzać ręce w beczce z zimną wodą, czytamy w zeznaniach z Chabarowska.{21}",
+          "Kurakazu widział w grudniu 1940 roku pięciu Chińczyków siedzących na ławce. Dwóch nie miało palców, trzem było widać kości.{21}",
+          "Odmrożenia najlepiej leczyć ciepłą wodą. Taki wniosek wyciągnięto z tych prób, pisze „New York Times”.{22} Yoshimura został po wojnie rektorem uczelni medycznej w Kioto, podaje CovertAction Magazine.{3}"
+        ]
+      },
+      {
+        "kiedy": "1943–1945",
+        "tytul": "Pale na poligonie",
+        "plansza": "mandzuria",
         "trasy": [
-          "zTokio"
+          "doAndy"
         ],
         "punkty": [
-          "Pingfang (Harbin)",
-          "Tokio"
+          "Pingfang",
+          "Anda"
         ],
         "tekst": [
-          "Japonia zajmuje Mandżurię. Ishii buduje tam ośrodek, z dala od świadków.{11}{13}{18}{19} Pracuje tam kilka tysięcy osób.{8}{13}{16}"
+          "Pod stacją Anda jednostka ma poligon.{8}{21}{22} Ludzi przywiązuje się tam do pali i wypróbowuje na nich bomby.{19}{21}{22}",
+          "Toshihide Nishi, szef szkolenia, opisał sądowi próbę ze stycznia 1945 roku. Bomba z zarazkami zgorzeli gazowej zraniła dziesięciu chińskich jeńców. W ciągu tygodnia wszyscy umarli „w strasznych męczarniach”.{21}"
         ]
       },
       {
-        "kiedy": "Do 1945",
-        "tytul": "Doświadczenia",
-        "plansza": "azja",
-        "punkty": [
-          "Pingfang (Harbin)"
-        ],
-        "tekst": [
-          "Lekarze zarażają więźniów, a potem kroją niektórych żywcem, żeby zobaczyć chorobę w środku ciała.{16}{17}{18}{19}",
-          "Zamrażają też ludziom ręce i nogi.{16}{18}{19} Ofiary to głównie Chińczycy, ale też Rosjanie.{13}{16}{17}"
-        ]
-      },
-      {
-        "kiedy": "Od 1940",
+        "kiedy": "27 października 1940",
         "tytul": "Dżuma z samolotu",
-        "plansza": "azja",
+        "plansza": "chiny",
         "trasy": [
-          "doNingbo"
+          "zNankinu"
         ],
         "punkty": [
-          "Pingfang (Harbin)",
+          "Nankin",
           "Ningbo"
         ],
         "tekst": [
-          "Japończycy używają zarazków przeciw chińskim miastom i wsiom.{12}{13}{16}{19} W mieście Ningbo wybucha epidemia.{8}{11}{19} Źródła podają 99 albo ponad 100 zmarłych.{8}{19}"
+          "Japończycy używają zarazków przeciw chińskim miastom i wsiom.{12}{13}{22} Na Ningbo o siódmej rano spadają zarażone dżumą pchły, ziarno i strzępy bawełny, pisze Tsuneishi.{11} Wybucha epidemia.{8}{11}{22} Źródła podają 99, 106 albo ponad 100 zmarłych.{8}{11}{19}",
+          "Wyprawę sfilmowano. Nishi pamiętał ostatnie ujęcia: Ishii wysiada z samolotu, potem napis „Wyniki” i chińska gazeta z wiadomością o dżumie.{21}"
+        ],
+        "obraz": {
+          "plik": "ningbo-pozar.jpg",
+          "alt": "Dym nad niskimi domami, obok stoją ludzie",
+          "podpis": "Ningbo, koniec 1940 r. Władze palą domy, żeby zatrzymać dżumę.{29}"
+        }
+      },
+      {
+        "kiedy": "1942",
+        "tytul": "Broń przeciw swoim",
+        "plansza": "chiny",
+        "punkty": [
+          "Nankin",
+          "Quzhou"
+        ],
+        "tekst": [
+          "W prowincji Zhejiang ludzie Ishiiego rozsiewają cholerę i czerwonkę. Zarażają się japońscy żołnierze.{11}{16}{22}",
+          "Wzięty do niewoli japoński sanitariusz powiedział Amerykanom, że w Nankinie widział statystyki: ponad 1700 zmarłych. Uważał je za zaniżone, bo przykre liczby zwykle „przycinano”. Przesłuchanie cytuje Tsuneishi.{11}"
         ]
       },
       {
-        "kiedy": "Sierpień 1945",
+        "kiedy": "sierpień 1945",
         "tytul": "Dowody w ogniu",
-        "plansza": "azja",
+        "plansza": "mandzuria",
         "punkty": [
-          "Pingfang (Harbin)"
+          "Pingfang"
         ],
         "tekst": [
-          "Japonia przegrywa. Jednostka pali dokumenty i niszczy budynki.{11}{13}{17}{18} Zabija też ostatnich więźniów.{4}{10}{18}"
+          "Japonia przegrywa. Jednostka pali dokumenty i niszczy budynki.{17}{18}{22}{25} Zabija też ostatnich więźniów.{4}{10}{18}",
+          "„Nie widziałem żadnego z nich żywego. Zbierałem tylko ich kości i wkładałem do worka”, wspominał w 2025 roku w radiu NPR Hideo Shimizu. Do jednostki trafił jako czternastolatek.{5}"
+        ]
+      },
+      {
+        "kiedy": "1945–1946",
+        "tytul": "Tłumacz, który wiedział więcej",
+        "plansza": "azja",
+        "punkty": [
+          "Tokio"
+        ],
+        "tekst": [
+          "Broń biologiczną bada w Japonii amerykański podpułkownik Murray Sanders.{1}{3}{12} Na miejscu wita go tłumacz Ryoichi Naito. Sanders nie wie, że to wysoki oficer Jednostki 731, pisze recenzent serwisu H-Diplo.{1}",
+          "Ishii pod koniec 1945 roku pozoruje własną śmierć i pogrzeb.{3}{12}{13} W dwóch pierwszych raportach amerykańskich nie ma słowa o doświadczeniach na ludziach, zauważa Tsuneishi.{11}"
         ]
       },
       {
@@ -165,28 +392,66 @@
           "Tokio"
         ],
         "tekst": [
-          "Ishii proponuje Amerykanom układ. Odda wyniki badań, jeśli nie stanie przed sądem.{13}{15}{16} Amerykanie się zgadzają.{13}{15}{16}{17}"
+          "Ishii proponuje Amerykanom układ. Odda wyniki badań, jeśli nie stanie przed sądem.{13}{15}{16} Amerykanie się zgadzają.{13}{15}{16}{17}",
+          "Departament Stanu był przeciw. Ostrzegał przed „poważnym wstydem dla Stanów Zjednoczonych”, wynika z dokumentów Archiwum Narodowego USA.{12} Przeważył argument, że wyniki są dla bezpieczeństwa kraju ważniejsze niż ukaranie winnych.{1}{6}{18}",
+          "Badacz Edwin Hill pisze w grudniu, że takich danych nie dałoby się zdobyć w amerykańskich laboratoriach „z powodu skrupułów związanych z doświadczeniami na ludziach”.{1}{6}{11}"
         ]
       },
       {
-        "kiedy": "Grudzień 1949",
+        "kiedy": "25–30 grudnia 1949",
         "tytul": "Proces w Chabarowsku",
         "plansza": "azja",
         "punkty": [
           "Chabarowsk"
         ],
         "tekst": [
-          "ZSRR sądzi dwunastu Japończyków związanych z bronią biologiczną i ogłasza to światu.{14}{15}{18} Ishiiego wśród nich nie ma.{13}{15}{18}"
-        ]
+          "ZSRR sądzi dwunastu Japończyków związanych z bronią biologiczną i ogłasza to światu.{2}{11}{18} Ishiiego wśród nich nie ma.{15}{18}{22}",
+          "Wyroki wynoszą od dwóch do 25 lat.{2}{3}{11} Do 1956 roku skazani wracają do Japonii.{2}{6}{19} Jeden odbiera sobie życie tuż przed powrotem, pisze Tsuneishi.{11}"
+        ],
+        "obraz": {
+          "plik": "proces-chabarowsk.jpg",
+          "alt": "Oskarżony stoi przy mikrofonie w sali sądowej, wokół siedzą ludzie i stoją strażnicy",
+          "podpis": "Sala sądowa w Chabarowsku, 1949 r.{30}"
+        }
       }
     ]
   },
   "liczby": {
     "tytul": "Ile było ofiar",
     "wstep": [
-      "Dokładnej liczby nie ma, bo dokumenty zniszczono.{11}{13}{17}"
+      "Dokładnej liczby nie ma, bo dokumenty zniszczono.{11}{13}{17}",
+      "Zachował się spis próbek z 850 ciał, które patolog jednostki przywiózł do Japonii w lipcu 1943 roku. Omawia go Tsuneishi.{11}"
     ],
-    "poWykresie": [],
+    "wykres": {
+      "jednostka": 10,
+      "podpis": "Jeden znak to około 10 osób. Spis z 1943 roku: 850 osób według przyczyny śmierci",
+      "czesci": [
+        {
+          "ile": 180,
+          "nazwa": "dżuma",
+          "wyrozniona": true
+        },
+        {
+          "ile": 135,
+          "nazwa": "cholera"
+        },
+        {
+          "ile": 101,
+          "nazwa": "gorączka krwotoczna"
+        },
+        {
+          "ile": 82,
+          "nazwa": "gruźlica"
+        },
+        {
+          "ile": 352,
+          "nazwa": "inne przyczyny"
+        }
+      ]
+    },
+    "poWykresie": [
+      "W „innych przyczynach” są też samobójstwa oraz ofiary zwykłej epidemii dżumy w mieście Changchun.{11}"
+    ],
     "tabela": {
       "tytul": "Szacunki",
       "naglowki": [
@@ -196,9 +461,9 @@
       ],
       "wiersze": [
         [
-          "Keiichi Tsuneishi",
-          "około 3000{11}",
-          "zabici w ośrodku"
+          "Kiyoshi Kawashima, zeznanie w 1949 roku",
+          "co najmniej 3000{21}",
+          "zabici w ośrodku, 1940–1945"
         ],
         [
           "Pacific Atrocities Education",
@@ -209,6 +474,16 @@
           "EBSCO",
           "dziesiątki tysięcy{16}",
           "ofiary zarazków użytych w terenie"
+        ],
+        [
+          "Sheldon Harris, historyk",
+          "ponad 200 000{22}",
+          "ofiary zarazków użytych w terenie"
+        ],
+        [
+          "Daniel Barenblatt, autor książki",
+          "580 000{19}",
+          "ofiary łącznie"
         ]
       ],
       "uwaga": "Liczbę około 3000 zabitych w ośrodku podaje większość badaczy.{5}{7}{11}"
@@ -221,17 +496,32 @@
       {
         "imie": "Shirō Ishii",
         "kto": "generał, lekarz, dowódca jednostki",
-        "tekst": "Nigdy nie stanął przed sądem. Umarł na wolności w 1959 roku.{13}{16}{19} Pod koniec 1945 roku upozorował własną śmierć i pogrzeb.{3}{12}{13}"
+        "tekst": "Według PBS kolegów traktował bezwzględnie, a przełożonym nadskakiwał.{13} Nigdy nie stanął przed sądem. Umarł na wolności w 1959 roku.{13}{16}{19}"
       },
       {
         "imie": "Masaji Kitano",
         "kto": "drugi dowódca",
-        "tekst": "Po wojnie kierował firmą farmaceutyczną Green Cross.{3}{9}{18}"
+        "tekst": "Powiedział Tsuneishiemu, że w 1946 roku szef japońskiego wywiadu zabronił mu mówić Amerykanom o doświadczeniach na ludziach.{11} Po wojnie kierował firmą farmaceutyczną Green Cross.{3}{18}{26}"
+      },
+      {
+        "imie": "Kiyoshi Kawashima",
+        "kto": "generał, szef działu produkującego bakterie",
+        "tekst": "Zeznał, że dział mógł wytwarzać do 300 kilogramów bakterii dżumy miesięcznie.{21} W Chabarowsku przyznał się do winy i dostał 25 lat, wynika z akt i z opracowania o procesie.{2}{21}"
+      },
+      {
+        "imie": "Hideo Shimizu",
+        "kto": "członek korpusu młodzieżowego jednostki",
+        "tekst": "W sierpniu 2024 roku wrócił do Harbinu i przeprosił przed pomnikiem na terenie dawnego ośrodka. W Japonii spotkała go za to krytyka, podaje NPR.{5}"
+      },
+      {
+        "imie": "Wang Xuan",
+        "kto": "przewodnicząca grupy 180 powodów z Chin",
+        "tekst": "Po wyroku w 2002 roku powiedziała o sędzim, który uznał winę wojska, ale odmówił odszkodowań: „Zrobił to, co mógł zrobić jako człowiek”. Cytuje ją „The Japan Times”.{23}"
       },
       {
         "imie": "Keiichi Tsuneishi",
         "kto": "japoński historyk",
-        "tekst": "Autor opracowania, z którego pochodzi szacunek około 3000 zabitych w ośrodku.{11}"
+        "tekst": "Od lat bada archiwa i rozmawia z dawnymi członkami jednostki. Najwyższym szacunkom nie wierzy. Uważa, że próby w terenie nie wywołały wielkich epidemii, pisze „New York Times”.{22}"
       }
     ]
   },
@@ -239,29 +529,38 @@
     "tytul": "Co wiemy na pewno, a co jest sporne",
     "pewne": [
       "Jednostka 731 robiła śmiertelne doświadczenia na ludziach.{13}{16}{17}{18}",
-      "Kroiła ludzi żywcem.{16}{17}{18}{19}",
-      "USA nie osądziły jej lekarzy, bo chciały ich wyników.{13}{15}{16}{17}",
-      "Pod koniec wojny zniszczono dokumenty.{11}{13}{17}{18}"
+      "Japońska armia użyła zarazków przeciw ludności Chin. Potwierdził to sąd w Tokio.{16}{23}{24}",
+      "USA nie osądziły lekarzy jednostki, bo chciały ich wyników.{13}{16}{17}"
     ],
     "sporne": [
       {
         "pytanie": "Czy ofiarami byli też jeńcy alianccy?",
-        "odpowiedz": "Prawdopodobnie tak. Piszą o tym PBS i BioEdge, a na procesie w Chabarowsku był taki zarzut. Pewnego dowodu nie podają.{6}{12}{13}"
+        "odpowiedz": "BioEdge wymienia Australijczyków i Amerykanów. PBS pisze ostrożniej o zarzutach.{6}{13} „New York Times” dowodów na Amerykanów w Pingfangu nie znalazł.{22} Oskarżony Tomio Karasawa zeznał, że badacz z jednostki sprawdzał krew amerykańskich jeńców w obozie w Mukdenie.{21}"
+      },
+      {
+        "pytanie": "Dlaczego USA nie postawiły ich przed sądem?",
+        "odpowiedz": "Valerie Cranmer uważa, że prokuratorom brakowało jasnych rozkazów, na których oparto proces lekarzy niemieckich.{14} Recenzent H-Diplo odpowiada, że dowody były, a zdecydowała chęć zdobycia wyników.{1}"
       },
       {
         "pytanie": "Czy wyniki były coś warte?",
-        "odpowiedz": "PBS pisze, że okazały się mało przydatne. Amerykańskie dowództwo uważało je jednak w 1947 roku za ważniejsze dla bezpieczeństwa kraju niż ukaranie winnych.{6}{13}{18}"
+        "odpowiedz": "PBS i Warfare History Network piszą, że prawie nic.{13}{19} Kishor Johnson twierdzi w piśmie naukowym, że od strony metody były rzetelne i spełniły oczekiwania Amerykanów.{8}"
       },
       {
         "pytanie": "Czy proces w Chabarowsku był uczciwy?",
-        "odpowiedz": "ZSRR użył go w zimnej wojnie przeciw USA, a Zachód uznał go za propagandę. Sądzeni przyznali jednak, że doświadczenia były.{1}{2}{14}{18}"
+        "odpowiedz": "Zachód uznał go za propagandę.{1}{2}{6} Badaczka procesu Valentyna Polunina przypuszcza, że łagodne wyroki były zapłatą za dane o broni.{2} Sądzeni przyznali jednak, że doświadczenia były.{1}{18}{21}"
+      },
+      {
+        "pytanie": "Co wiedział cesarz?",
+        "odpowiedz": "Utworzenie jednostki Hirohito zatwierdził.{11}{19}{21} Ishii zapewniał Amerykanów, że o doświadczeniach cesarz nie wiedział, podaje CovertAction Magazine.{3}"
       }
     ]
   },
   "dzis": {
     "tytul": "Dziś",
     "tekst": [
-      "Japonia przez dziesięciolecia zaprzeczała.{16}{17}{18} Na miejscu ośrodka działa muzeum.{11}{17}{19}"
+      "Japonia przez dziesięciolecia zaprzeczała.{16}{24}{25} W 2002 roku sąd w Tokio pierwszy raz uznał, że armia prowadziła wojnę biologiczną. Odszkodowań Chińczykom odmówił.{23}{24}{25} Trzy lata później tak samo orzekł sąd wyższej instancji, podał Głos Ameryki.{27}",
+      "W 2018 roku japońskie archiwum narodowe ujawniło 3607 nazwisk ludzi z jednostki.{7}{16}{28} Rząd nadal twierdzi, że nie ma dowodów na doświadczenia, pisze NPR.{5}",
+      "Na miejscu ośrodka działa muzeum.{11}{17}{19} Nowy budynek z 2015 roku ma przypominać czarną skrzynkę samolotu, wyjaśnił jego dyrektor pismu „The Asia-Pacific Journal”.{26}"
     ]
   },
   "mapa": {
@@ -277,7 +576,7 @@
         "jezyk": "ang."
       },
       {
-        "opis": "„Soviet War Crimes Policy in the Far East: The Bacteriological Warfare Trial at Khabarovsk, 1949”, ICC Legal Tools (PDF).",
+        "opis": "V. Polunina, „Soviet War Crimes Policy in the Far East: The Bacteriological Warfare Trial at Khabarovsk, 1949”, ICC Legal Tools (PDF).",
         "link": "https://www.legal-tools.org/doc/47da2b/pdf/",
         "jezyk": "ang."
       },
@@ -307,7 +606,7 @@
         "jezyk": "ang."
       },
       {
-        "opis": "J. Johnson, artykuł o Jednostce 731 i etyce doświadczeń na ludziach, „Journal of the History of Medicine and Allied Sciences”, 2022 (PDF).",
+        "opis": "K. Johnson, artykuł o Jednostce 731 i etyce doświadczeń na ludziach, „Journal of the History of Medicine and Allied Sciences”, 2022 (PDF).",
         "link": "https://www.schulich.uwo.ca/historymedicine/docs/Johnson_2021_JHMAS_Unit-731_Human-Experimentation.pdf",
         "jezyk": "ang."
       },
@@ -337,7 +636,7 @@
         "jezyk": "ang."
       },
       {
-        "opis": "C. Cranmer, artykuł o sądzeniu Jednostki 731, Uniwersytet St Andrews, 2023 (PDF).",
+        "opis": "V. J. Cranmer, artykuł o tym, dlaczego USA nie osądziły Jednostki 731, Uniwersytet St Andrews, 2023 (PDF).",
         "link": "https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/27422/Cranmer_2023_JAER_In_judgement_Unit_731_CC.pdf?sequence=1",
         "jezyk": "ang."
       },
@@ -370,7 +669,67 @@
         "opis": "„Unit 731 Complex”, Biuletyn Jednostki 731, Wikimedia Commons, domena publiczna.",
         "link": "https://commons.wikimedia.org/wiki/File:Unit_731_Complex.jpg",
         "jezyk": ""
+      },
+      {
+        "opis": "Materiały procesu w Chabarowsku: akt oskarżenia, zeznania, przesłuchania i wyrok. Wydanie angielskie, Moskwa 1950, Internet Archive.",
+        "link": "https://archive.org/details/MaterialsOnTheTrialOfFormerServicemen",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "N. D. Kristof, „Unmasking Horror”, „The New York Times”, 17 marca 1995.",
+        "link": "https://www.nytimes.com/1995/03/17/world/unmasking-horror-a-special-report-japan-confronting-gruesome-war-atrocity.html",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Ruling recognizes Unit 731 used germ warfare in China”, „The Japan Times”, 28 sierpnia 2002.",
+        "link": "https://www.japantimes.co.jp/news/2002/08/28/national/ruling-recognizes-unit-731-used-germ-warfare-in-china/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "J. Watts, artykuł o wyroku sądu w Tokio, „The Christian Science Monitor”, 28 sierpnia 2002.",
+        "link": "https://csmonitor.com/2002/0828/p07s01-woap.html",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Black Death”, „Time”, 2 września 2002.",
+        "link": "https://content.time.com/time/subscriber/article/0,33009,346284,00.html",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "D. K. Tatlow, „A New Look at Japan’s Unit 731 Wartime Atrocities and a U.S. Cover-Up”, „The Asia-Pacific Journal”, 2015.",
+        "link": "https://doi.org/10.1017/S1557466015024237",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Wiadomość o wyroku drugiej instancji w Tokio, Głos Ameryki (VOA), 19 lipca 2005.",
+        "link": "https://www.voanews.com/a/a-13-2005-07-19-voa107-66390367/548271.html",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Artykuł o ujawnieniu nazwisk członków Jednostki 731, „The Guardian”, 17 kwietnia 2018.",
+        "link": "https://www.theguardian.com/world/2018/apr/17/japan-unit-731-imperial-army-second-world-war",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Zdjęcie pożaru w Ningbo z 1940 roku, władze powiatu Yin, Wikimedia Commons, domena publiczna.",
+        "link": "https://commons.wikimedia.org/wiki/File:Kaimingjie_fire_of_1940.png",
+        "jezyk": ""
+      },
+      {
+        "opis": "Zdjęcie z procesu w Chabarowsku z 1949 roku, autor nieznany, Wikimedia Commons, domena publiczna.",
+        "link": "https://commons.wikimedia.org/wiki/File:Otozo.Yamada.1949.jpg",
+        "jezyk": ""
       }
+    ]
+  },
+  "dokument": {
+    "tytul": "„Dostawali numery”",
+    "opis": "Wieczorne posiedzenie sądu w Chabarowsku, 25 grudnia 1949 roku. Prokurator pyta, Kiyoshi Kawashima odpowiada. Fragmenty z angielskiego wydania akt, tłumaczenie na potrzeby teczki.{21}",
+    "fragmenty": [
+      "Czy więźniów nazywano ich nazwiskami? Nie, dostawali numery.",
+      "I wszyscy ci ludzie mieli zostać zabici? Tak.",
+      "Czy były wśród nich kobiety z dziećmi? Jedna trzymała na rękach niemowlę. (…) Słyszałem, że urodziła je w więzieniu.",
+      "Jako lekarz rozumiał pan, że doświadczenia na żywych ludziach są nieludzkie? Tak."
     ]
   }
 }

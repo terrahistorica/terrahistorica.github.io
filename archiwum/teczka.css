@@ -1,12 +1,33 @@
 /* Teczki – spis i strona jednej teczki (js/teczka.js). Kolory i czcionki z archiwum.css */
 .teczki-wstep { padding:30px 0 22px; font-size:18px; color:var(--tekst-2); max-width:60ch; }
 .teczka-wpis { display:grid; grid-template-columns:minmax(0, 5fr) minmax(0, 6fr); gap:32px; align-items:center; padding:22px 0; border-top:1px solid var(--linia); color:inherit; text-decoration:none; }
+.teczka-wpis { position:relative; } .teczka-wpis-tytul a { color:inherit; text-decoration:none; } .teczka-wpis-tytul a::after { content:""; position:absolute; inset:0; }
 .teczka-wpis img { display:block; width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:6px; }
 .teczka-wpis-tresc { display:grid; gap:10px; }
-.teczka-wpis-tytul { font-family:var(--szeryf); font-size:clamp(28px, 4vw, 40px); line-height:1.15; letter-spacing:-.015em; }
+.teczka-wpis-tytul { font-weight:400; font-family:var(--szeryf); font-size:clamp(28px, 4vw, 40px); line-height:1.15; letter-spacing:-.015em; }
 .teczka-wpis:hover .teczka-wpis-tytul { color:var(--zloto); }
 .teczka-wpis-opis { font-size:18px; line-height:1.5; color:var(--tekst-2); max-width:44ch; }
 .teczka-wpis-meta { color:var(--tekst-3); font-size:15px; }
+.teczka-wpis-rodzaj, .t-rodzaj { color:var(--zloto); font-size:15px; }
+.teczka-wpis-para a { position:relative; z-index:1; color:var(--zloto); text-underline-offset:3px; }
+.teczka-wpis-stan { color:var(--tekst-2); font-size:15px; } .teczka-wpis-stan::before { content:"◐"; margin-right:7px; color:var(--zloto); } .teczka-wpis-stan.przeczytane::before { content:"✓"; }
+.teczka-wpis.maly { grid-template-columns:150px minmax(0, 1fr); gap:18px; padding:14px 0; } .maly .teczka-wpis-tytul { font-size:22px; } .maly .teczka-wpis-opis { font-size:16px; line-height:1.4; } .maly .teczka-wpis-tresc { gap:5px; } #teczka .teczka-wpis p { margin:0; } #teczka .teczka-wpis { line-height:1.45; }
+
+/* siatka: cztery w rzędzie, obraz nad tekstem */
+.teczki-siatka { display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:38px 22px; padding-top:22px; border-top:1px solid var(--linia); }
+.teczka-wpis.kafel { display:block; padding:0; border:0; } .kafel img { margin-bottom:14px; } .kafel .teczka-wpis-tresc { gap:6px; }
+.kafel .teczka-wpis-tytul { font-size:25px; } .kafel .teczka-wpis-opis { font-size:16px; line-height:1.45; } .kafel .teczka-wpis-meta, .kafel .teczka-wpis-para { font-size:14.5px; line-height:1.45; }
+@media (max-width:1200px) { .teczki-siatka { grid-template-columns:repeat(3, minmax(0, 1fr)); } } @media (max-width:900px) { .teczki-siatka { grid-template-columns:repeat(2, minmax(0, 1fr)); gap:30px 16px; } } @media (max-width:560px) { .teczki-siatka { grid-template-columns:1fr; } }
+
+/* filtry spisu */
+.tt-filtry { padding-bottom:18px; }
+.tt-rodzaje, .tt-czasy, .tt-wybory { display:flex; flex-wrap:wrap; align-items:center; }
+.tt-rodzaje { gap:26px; border-bottom:1px solid var(--linia); }
+.tt-filtry button[data-pole] { display:inline-flex; align-items:center; gap:7px; border:0; background:none; color:var(--tekst-2); white-space:nowrap; } .tt-filtry button.zero { opacity:.55; }
+.tt-rodzaje button { height:46px; margin-bottom:-1px; padding:0; border-bottom:2px solid transparent !important; font-size:17px; } .tt-rodzaje [aria-pressed=true] { color:var(--zloto) !important; border-bottom-color:var(--zloto-2) !important; }
+.tt-czasy { gap:8px; margin-top:16px; } .tt-czasy > span:first-child { margin-right:6px; color:var(--tekst-3); font-size:15px; }
+.tt-czasy button { height:36px; padding:0 13px; border:1px solid rgba(255,255,255,.16) !important; border-radius:18px; font-size:14.5px; } .tt-czasy button:hover { border-color:var(--linia-zlota) !important; } .tt-czasy [aria-pressed=true] { background:#2a2618 !important; border-color:var(--zloto-2) !important; color:var(--tekst) !important; }
+.tt-wybory { gap:12px; margin-top:14px; } .tt-wybory label { flex:0 1 250px; } .tt-wybory select { width:100%; height:44px; padding:0 10px; border:1px solid rgba(255,255,255,.18); border-radius:9px; background:var(--panel); }
 
 /* ── strona teczki ─────────────────────────────────────────── */
 #teczka { --lam:66ch; font-size:18px; line-height:1.7; }
@@ -97,13 +118,17 @@ sup { line-height:0; white-space:nowrap; font-size:12px; color:var(--tekst-3); }
 .t-tabela thead th { border-top:0; padding-block:4px 8px; color:var(--tekst-3); font-size:15px; }
 .t-tabela td:last-child, .t-tabela th:last-child { padding-right:0; text-align:right; white-space:nowrap; }
 .t-tabela tbody td:last-child { font-weight:600; font-variant-numeric:tabular-nums; }
+.t-tabela.t-slowna td:last-child, .t-tabela.t-slowna th:last-child { text-align:left; white-space:normal; font-weight:400; }
 #teczka .t-uwaga { margin-top:12px; font-size:15px; color:var(--tekst-3); max-width:74ch; }
 
 /* ── ludzie, dokument, ocena, źródła ───────────────────────── */
-.t-ludzie ul { display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:0 56px; margin:34px 0 46px; }
-.t-ludzie li { padding:22px 0 26px; border-top:1px solid var(--linia); }
-#teczka .t-ludzie .t-kto { margin:2px 0 8px; font-size:16px; color:var(--zloto); }
-.t-ludzie li p { line-height:1.6; }
+.t-ludzie ul { display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:34px 22px; margin:34px 0 46px; }
+.t-ludzie li { position:relative; } .t-ludzie li .osoba-foto { margin-bottom:12px; }
+#teczka .t-ludzie h3 { margin:0; font-size:21px; } .t-ludzie h3 button { padding:0; border:0; background:none; text-align:left; font:inherit; } .t-ludzie h3 button::after { content:""; position:absolute; inset:0; } .t-ludzie li:hover h3 { color:var(--zloto); }
+#teczka .t-ludzie .t-kto, #teczka .osoba-okno .t-kto { margin:4px 0 0; font-size:15.5px; line-height:1.4; color:var(--zloto); } #teczka .osoba-tekst { display:none; }
+.osoba-okno { width:min(860px, 100% - 32px); } .osoba-okno-srodek { position:relative; display:grid; grid-template-columns:minmax(0, 300px) minmax(0, 1fr); gap:32px; padding:32px 40px 38px 32px; } .osoba-okno .karta-zamknij { right:6px; top:6px; z-index:1; }
+#teczka .osoba-okno .osoba-foto { aspect-ratio:auto; overflow:visible; border-radius:0; background:none; } .osoba-okno .osoba-foto svg, .osoba-okno .osoba-foto img { height:auto; border-radius:6px; background:#142136; } #teczka .osoba-okno figcaption { font-size:13.5px; line-height:1.45; } #teczka .osoba-okno figcaption a { color:var(--zloto, #e9c46a); white-space:nowrap; }
+.osoba-okno h2 { padding-right:30px; font-family:var(--szeryf); font-weight:400; font-size:31px; line-height:1.2; } #teczka .osoba-okno .t-kto + p { margin-top:16px; font-size:17px; line-height:1.65; }
 .t-srednia { max-width:620px; }
 .t-kartka { max-width:820px; margin-bottom:46px; padding:clamp(26px, 5vw, 60px); background:#e9dfc8; color:#231d14; border-radius:3px; box-shadow:0 18px 50px rgba(0,0,0,.45); }
 #teczka .t-kartka-opis { font-size:16px; line-height:1.5; color:#5a4b34; padding-bottom:20px; margin-bottom:24px; border-bottom:1px solid #b9a884; }
@@ -139,13 +164,67 @@ sup { line-height:0; white-space:nowrap; font-size:12px; color:var(--tekst-3); }
   .t-schemat { gap:2%; padding:3% 16px; } .t-schemat li { font-size:14.5px; gap:10px; }
   .t-znak b { font-size:13px; line-height:19px; } .t-znak.cel i { left:-34px; top:-34px; width:68px; height:68px; } .t-znak.cel b { top:42px; }
   .ludziki { gap:6px 7px; } .ludzik { width:12.5px; height:27px; }
-  .t-ludzie ul, .t-ocena-siatka { grid-template-columns:1fr; gap:0; } .t-ocena-siatka > div + div { margin-top:44px; }
+  .t-ludzie ul { grid-template-columns:repeat(2, minmax(0, 1fr)); gap:26px 14px; } #teczka .t-ludzie h3 { font-size:19px; } .osoba-okno { width:100%; } .osoba-okno-srodek { grid-template-columns:1fr; gap:20px; padding:22px 18px 40px; } .osoba-okno figure { max-width:260px; } .t-ocena-siatka { grid-template-columns:1fr; gap:0; } .t-ocena-siatka > div + div { margin-top:44px; }
   /* tabela: każdy wiersz jako osobny wpis, liczba na końcu */
   .t-tabela thead { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
   .t-tabela table, .t-tabela tbody, .t-tabela tr, .t-tabela caption, .t-tabela th, .t-tabela td { display:block; width:auto; }
   .t-tabela tr { padding:14px 0; border-top:1px solid var(--linia); }
   .t-tabela tbody th, .t-tabela tbody td { border:0; padding:0; text-align:left !important; white-space:normal !important; }
+  /* od czterech kolumn środkowe liczby też mają podpis */ .t-tabela tbody th:first-child:nth-last-child(n+4) ~ td:not(:last-child)::before { content:attr(data-kol) ': '; color:var(--tekst-3); font-size:15px; }
   .t-tabela tbody th { font-weight:600; } .t-tabela tbody td:last-child { margin-top:4px; font-size:20px; } .t-tabela tbody td:last-child::before { content:var(--ostatnia); font-size:15px; font-weight:400; color:var(--tekst-3); }
+  .t-tabela.t-slowna tbody td:last-child { font-size:17px; }
 }
 @media (max-width:760px) { .t-zrodla li a, .t-dymek a { white-space:normal; } }
 @media (prefers-reduced-motion:reduce) { .m-trasa.przebyta, .t-plansza, .t-kroki > li::after { transition:none; } }
+
+/* ── akcje, powrót do miejsca, koniec tekstu ───────────────── */
+.t-akcje { display:flex; flex-wrap:wrap; gap:10px; margin-top:24px; line-height:1.3; }
+#teczka .t-wznow { margin-top:18px; font-size:16px; color:var(--tekst-2); }
+.t-para:not(:empty) { margin-top:80px; padding-top:30px; border-top:1px solid var(--linia-zlota); }
+.t-para h2, .t-quiz h2, .t-dalej h2 { margin:0 0 14px !important; }
+#teczka .t-para p + p, .t-quiz p + p { margin-top:18px; }
+.t-quiz, .t-dalej { margin-top:76px; }
+#teczka .t-quiz h3:focus, .quiz-punkty:focus { outline:none; }
+.quiz-nr { color:var(--tekst-3); font-size:16px; } #teczka .t-quiz h3 { margin:4px 0 18px; max-width:34ch; }
+.quiz-odpowiedzi { display:grid; gap:9px; max-width:680px; }
+.quiz-odpowiedzi button { min-height:50px; padding:11px 18px; border:1px solid rgba(255,255,255,.18); border-radius:9px; background:var(--panel); text-align:left; line-height:1.4; } .quiz-odpowiedzi button:hover:not(:disabled) { border-color:var(--zloto-2); }
+.quiz-odpowiedzi button:disabled { cursor:default; color:var(--tekst-3); } .quiz-odpowiedzi .dobra { border-color:#69c98f; color:var(--tekst) !important; } .quiz-odpowiedzi .dobra::after { content:" ✓"; color:#8be0ac; } .quiz-odpowiedzi .zla { border-color:#d9705f; color:var(--tekst) !important; } .quiz-odpowiedzi .zla::after { content:" ✗"; color:#f0988a; }
+.quiz-wynik { min-height:120px; padding-top:18px; } .quiz-punkty strong { font-family:var(--szeryf); font-weight:400; font-size:44px; }
+.t-dalej h3 { margin:34px 0 10px; } .t-kroniki { display:flex; flex-wrap:wrap; gap:10px; } .t-kroniki .przycisk { white-space:normal; line-height:1.35; padding-block:9px; }
+.t-czas { line-height:1.5; }
+
+/* ── pełne opracowanie ─────────────────────────────────────── */
+.o-uklad { display:grid; grid-template-columns:230px minmax(0, 1fr); gap:44px; align-items:start; } #teczka:has(.o-uklad) { --lam:82ch; }
+#teczka .o-uklad ~ *, .o-tekst > * { min-width:0; } .o-tekst .t-wstep { --lam:none; } #teczka .o-tekst .t-wstep p { max-width:40em; }
+.o-spis { position:sticky; top:0; max-height:100vh; overflow:auto; padding:48px 0 24px; font-size:15px; line-height:1.4; scrollbar-width:thin; }
+.o-spis summary { color:var(--tekst-3); list-style:none; } .o-spis summary::-webkit-details-marker { display:none; }
+.o-spis li { margin-top:2px; } .o-spis a { display:block; padding:6px 0 6px 14px; border-left:2px solid var(--linia); color:var(--tekst-2); text-decoration:none; } .o-spis a:hover { color:var(--tekst); } .o-spis [aria-current] { border-left-color:var(--zloto); color:var(--zloto); }
+.o-tekst figure, .o-tekst .t-tabela, .o-cytat, .o-ramka { margin:34px 0 !important; max-width:82ch; }
+@media screen { #teczka .o-tekst figure:not(.o-mapa) img { width:auto; max-width:100%; max-height:min(82vh, 760px); } }   /* wysokie i małe zdjęcia nie są rozciągane na całą szerokość */
+#teczka .o-rozdzial h2 { margin-top:84px; } #teczka .o-rozdzial h2:focus { outline:none; } #teczka .o-rozdzial h3 { margin:44px 0 12px; }
+.o-mapa .t-ramka svg { display:block; width:100%; height:100%; }
+.o-cytat { padding-left:24px; border-left:2px solid var(--zloto-2); } .o-cytat p { font-family:var(--szeryf); font-size:22px; line-height:1.55; } .o-cytat footer { margin-top:8px; font-size:16px; color:var(--tekst-3); }
+.o-ramka { padding:22px 26px 24px; border-radius:8px; background:var(--panel); font-size:17px; line-height:1.6; } #teczka .o-ramka h3 { margin:0 0 10px; font-size:21px; }
+@media (max-width:1000px) {
+  .o-uklad { display:block; } .o-spis { z-index:4; max-height:none; margin-inline:-16px; padding:0 16px; background:#070e1a; border-block:1px solid var(--linia); }
+  .o-spis summary { padding:12px 0; color:var(--zloto); cursor:pointer; } .o-spis summary::after { content:" ▾"; } .o-spis ol { max-height:60vh; overflow:auto; padding-bottom:14px; } .o-spis a { padding-block:10px; }
+  #teczka .o-rozdzial, .t-ludzie, .t-ocena, .t-zrodla { scroll-margin-top:0; }
+}
+@media (max-width:900px) { .teczka-wpis.maly { grid-template-columns:104px minmax(0, 1fr); gap:14px; } .tt-rodzaje { gap:20px; flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none; } .tt-rodzaje button { font-size:16px; } .tt-czasy { flex-wrap:nowrap; overflow-x:auto; margin-inline:-16px; padding-inline:16px; scrollbar-width:none; } .tt-czasy button { height:40px; flex:none; } .tt-czasy > span:first-child { white-space:nowrap; } .tt-wybory label { flex:1 1 100%; } }
+
+/* ── druk i zapis do PDF ───────────────────────────────────── */
+@media print {
+  :root { color-scheme:light; --tekst:#111; --tekst-2:#222; --tekst-3:#555; --zloto:#6b4a12; --zloto-2:#6b4a12; --linia:#ccc; --linia-zlota:#b9a884; --panel:#fff; }
+  @page { margin:18mm 16mm; }
+  html, body { background:#fff !important; color:#111; } body::before, .pasek, .wstep, .t-powrot, .t-akcje, .t-wznow, .t-para, .t-quiz, .t-dalej, .t-dymek, .o-spis, dialog, .t-dzis .przycisk { display:none !important; }
+  .srodek { width:auto; padding:0; } #teczka { font-size:11pt; line-height:1.5; } #teczka p, #teczka figcaption { max-width:none; }
+  .t-glowa { padding:0 0 14pt; } .t-glowa h1 { font-size:34pt; } #teczka section > h2 { margin:24pt 0 8pt; font-size:19pt; break-after:avoid; } #teczka h3, .t-kiedy { break-after:avoid; } #teczka .t-kroki h3 { font-size:14pt; }
+  .t-wstep { padding:14pt 0 0; font-size:13pt; } .t-droga, .o-uklad, .t-ocena-siatka { display:block; } .t-kroki { padding:0; } .t-kroki > li { padding:0 0 12pt; } .t-kroki > li::before, .t-kroki > li::after { display:none; }
+  .t-otwarcie, .t-plansze { position:static; margin-inline:0 !important; background:none; border:0; } #teczka .t-otwarcie figcaption { padding:0; } .t-ramka { aspect-ratio:auto; height:auto; overflow:visible; border:0; background:none; } .t-plansze figcaption { display:none; }
+  .t-ludzie ul { grid-template-columns:repeat(2, minmax(0, 1fr)); gap:12pt 16pt; } #teczka .osoba-tekst { display:block; } #teczka .t-ludzie li .osoba-foto { width:32mm; } .osoba-foto svg { fill:#bbb; } .osoba-foto { background:#eee; }
+  .t-plansza { position:relative; inset:auto; opacity:1; max-width:110mm; margin-bottom:10pt; break-inside:avoid; } #teczka .t-plansza img { height:auto; } .t-schemat { height:auto; }
+  #teczka figure img { max-height:95mm; width:auto; max-width:100%; } figure, .t-tabela tr, .t-ludzie li, .t-zrodla li { break-inside:avoid; }
+  .m-kraj { fill:#f2efe8; stroke:#999; } .m-glowny { fill:#ddd6c6; stroke:#666; } .m-jezioro, .m-rzeka { stroke:#8aa9c4; } .m-jezioro { fill:#dbe7f0; } .t-plansza svg, .o-mapa svg { background:#dbe7f0; }
+  .m-punkt circle { fill:#111; stroke:#fff; } .m-punkt text, .m-napis { fill:#111; stroke:#fff; } .m-cel circle, .m-cel text { fill:#a3121f; } .m-trasa { stroke:#a3121f; stroke-dashoffset:0; }
+  .t-kartka { padding:12pt; background:#fff; border:1px solid #b9a884; box-shadow:none; } .o-ramka { border:1px solid #ccc; } .ludziki { color:#666; print-color-adjust:exact; } .t-zrodla ol { font-size:9pt; } .t-zrodla li { padding-block:4pt; } .t-zrodla a::after { content:" " attr(href); word-break:break-all; }
+}

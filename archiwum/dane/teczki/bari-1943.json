@@ -4,7 +4,7 @@
   "podtytul": "Gaz bojowy, o którym nikt nie powiedział lekarzom",
   "data": "2 grudnia 1943",
   "miejsce": "Bari, południowe Włochy",
-  "minuty": 3,
+  "minuty": 9,
   "ostrzezenie": "Teczka opisuje śmierć i obrażenia po kontakcie z gazem bojowym.",
   "obraz": {
     "plik": "port.jpg",
@@ -13,16 +13,16 @@
   },
   "wstep": [
     "Port w Bari, wieczór 2 grudnia 1943 roku. Statki stoją burta przy burcie, a nabrzeża są jasno oświetlone.{7}{8}{9}{10} Nadlatują niemieckie bombowce.{8}{9}{11}{12}",
-    "Jeden z amerykańskich statków, „John Harvey”, wiezie tajny ładunek: dwa tysiące bomb z gazem musztardowym.{7}{8}{10}{11}{12} Wylatuje w powietrze, a gaz trafia do wody i dymu nad portem.{7}{8}{12}"
+    "Jeden z amerykańskich statków, „John Harvey”, wiezie tajny ładunek: dwa tysiące bomb z gazem musztardowym.{7}{8}{10}{11}{12} Wylatuje w powietrze, a gaz trafia do wody i dymu nad portem.{7}{8}{12}{18}"
   ],
   "przebieg": {
-    "tytul": "Noc i kilka następnych dni",
+    "tytul": "Od tajnego ładunku do cenzury",
     "plansze": [
       {
         "id": "wlochy",
-        "tytul": "Droga statku „John Harvey”",
-        "opis": "Mapa Morza Śródziemnego: Oran, Augusta na Sycylii i Bari",
-        "uwaga": "Linia pokazuje kolejność portów, nie dokładny kurs. Granice z końca 1943 r.",
+        "tytul": "Droga do Bari",
+        "opis": "Mapa Morza Śródziemnego: Oran, Algier, Augusta na Sycylii i Bari",
+        "uwaga": "Linie pokazują kolejność miejsc, nie dokładny kurs. Granice z końca 1943 r.",
         "obszar": [
           -3,
           33.5,
@@ -75,6 +75,24 @@
                 16.88
               ]
             ]
+          },
+          {
+            "id": "lekarz",
+            "pogladowa": true,
+            "punkty": [
+              [
+                36.75,
+                3.06
+              ],
+              [
+                39.2,
+                9.5
+              ],
+              [
+                41.13,
+                16.87
+              ]
+            ]
           }
         ],
         "punkty": [
@@ -102,13 +120,207 @@
             "lat": 41.46,
             "lng": 15.54,
             "podpis": "lewo"
+          },
+          {
+            "nazwa": "Algier",
+            "lat": 36.75,
+            "lng": 3.06,
+            "podpis": "dol"
+          }
+        ]
+      },
+      {
+        "id": "nalot",
+        "tytul": "Nadlot od strony morza",
+        "opis": "Mapa Włoch i Adriatyku: niemieckie lotniska Ghedi i Aviano na północy, Foggia i Bari na południu",
+        "uwaga": "Linia jest poglądowa. Zaznaczono dwa z kilku lotnisk, z których startowały bombowce.{11} Granice z końca 1943 r.",
+        "obszar": [
+          8.5,
+          40.2,
+          19,
+          46.6
+        ],
+        "rok": 1943,
+        "kraj": 325,
+        "rzekiDo": 4,
+        "rzekiGlowne": [],
+        "trasy": [
+          {
+            "id": "bombowce",
+            "pogladowa": true,
+            "punkty": [
+              [
+                45.43,
+                10.27
+              ],
+              [
+                44.9,
+                13.2
+              ],
+              [
+                43.4,
+                15.3
+              ],
+              [
+                42,
+                17.9
+              ],
+              [
+                41.3,
+                17.9
+              ],
+              [
+                41.13,
+                16.95
+              ]
+            ]
+          }
+        ],
+        "punkty": [
+          {
+            "nazwa": "Ghedi",
+            "lat": 45.43,
+            "lng": 10.27,
+            "podpis": "dol"
+          },
+          {
+            "nazwa": "Aviano",
+            "lat": 46.03,
+            "lng": 12.6,
+            "podpis": "dol"
+          },
+          {
+            "nazwa": "Foggia",
+            "lat": 41.46,
+            "lng": 15.54,
+            "podpis": "lewo"
+          },
+          {
+            "nazwa": "Bari",
+            "lat": 41.13,
+            "lng": 16.87,
+            "podpis": "dol",
+            "cel": true
+          }
+        ]
+      },
+      {
+        "id": "port",
+        "tytul": "Statki w porcie, 2 grudnia 1943",
+        "opis": "Odręczny szkic portu z epoki: statki stojące w rzędzie przy długim molo, obok siebie, część z numerami",
+        "uwaga": "Szkic z raportu Stewarta Alexandra, archiwum NARA, domena publiczna. „John Harvey” ma numer 1.{9}{15}",
+        "obraz": "szkic.jpg",
+        "znaki": [
+          {
+            "nazwa": "„John Harvey”",
+            "x": 41.8,
+            "y": 23.2,
+            "cel": true
+          },
+          {
+            "nazwa": "koniec mola",
+            "x": 23.4,
+            "y": 15.2,
+            "podpis": "dol"
+          }
+        ]
+      },
+      {
+        "id": "apulia",
+        "tytul": "Wybrzeże Apulii",
+        "opis": "Mapa południowo-wschodnich Włoch: Bari, Molfetta, Foggia i Tarent",
+        "uwaga": "Granice z końca 1943 r.",
+        "obszar": [
+          15,
+          39.4,
+          19.2,
+          42.1
+        ],
+        "rok": 1943,
+        "kraj": 325,
+        "rzekiDo": 6,
+        "rzekiGlowne": [],
+        "trasy": [
+          {
+            "id": "tarent",
+            "pogladowa": true,
+            "punkty": [
+              [
+                41.14,
+                16.88
+              ],
+              [
+                41,
+                17.6
+              ],
+              [
+                40.6,
+                18.4
+              ],
+              [
+                39.95,
+                18.6
+              ],
+              [
+                39.65,
+                18.3
+              ],
+              [
+                39.9,
+                17.7
+              ],
+              [
+                40.44,
+                17.2
+              ]
+            ]
+          }
+        ],
+        "punkty": [
+          {
+            "nazwa": "Bari",
+            "lat": 41.13,
+            "lng": 16.87,
+            "podpis": "dol",
+            "cel": true
+          },
+          {
+            "nazwa": "Molfetta",
+            "lat": 41.2,
+            "lng": 16.6,
+            "podpis": "gora"
+          },
+          {
+            "nazwa": "Foggia",
+            "lat": 41.46,
+            "lng": 15.54,
+            "podpis": "lewo"
+          },
+          {
+            "nazwa": "Tarent",
+            "lat": 40.47,
+            "lng": 17.23,
+            "podpis": "gora"
           }
         ]
       }
     ],
     "kroki": [
       {
-        "kiedy": "Listopad 1943",
+        "kiedy": "czerwiec–październik 1943",
+        "tytul": "Zapas na wszelki wypadek",
+        "plansza": "wlochy",
+        "punkty": [
+          "Bari"
+        ],
+        "tekst": [
+          "Alianci boją się, że Hitler użyje gazu. Prezydent USA Franklin Delano Roosevelt zapowiada, że Ameryka nie zrobi tego pierwsza, ale odpowie tym samym.{7}{10}{15}",
+          "W Baltimore na statek „John Harvey” trafiają bomby z gazem musztardowym, czyli iperytem.{7}{11}{18} Mają czekać na wypadek, gdyby Niemcy pierwsi użyli gazu.{7}{10}{11}",
+          "Iperyt parzy skórę, oczy i płuca.{1}{7}{10} W zwykłej temperaturze jest cieczą, wyjaśnia „Smithsonian”.{20}"
+        ]
+      },
+      {
+        "kiedy": "listopad 1943",
         "tytul": "Tajny ładunek",
         "plansza": "wlochy",
         "trasy": [
@@ -120,32 +332,47 @@
           "Bari"
         ],
         "tekst": [
-          "„John Harvey” płynie z Oranu przez Augustę na Sycylii do Bari.{7}{10}{12} Bomby mają czekać na wypadek, gdyby Niemcy pierwsi użyli gazu.{7}{10}{11}",
-          "W Bari statek stoi w kolejce do rozładunku. O tym, co wiezie, prawie nikt nie wie.{7}{10}{11}"
+          "„John Harvey” płynie z Oranu przez Augustę na Sycylii do Bari.{7}{10}{12} Bomb pilnuje kilku żołnierzy z jednostki chemicznej.{8}{10}{11}",
+          "W Bari statek stoi w kolejce do rozładunku. O tym, co wiezie, prawie nikt nie wie.{7}{10}{11}",
+          "Kapitan Elwin Knowles próbuje przyspieszyć rozładunek, ale nie może powiedzieć dlaczego. O gazie nie powiadomiono go oficjalnie, pisze HistoryNet.{10}"
         ]
       },
       {
         "kiedy": "2 grudnia, po południu",
         "tytul": "„Osobista zniewaga”",
-        "plansza": "wlochy",
+        "plansza": "port",
+        "tekst": [
+          "Niemiecki samolot zwiadowczy liczy statki w porcie.{8}{9}{10}{11} Jest ich co najmniej trzydzieści.{4}{10}{20} W raporcie okrętu „Aroostook” podano nawet 38–40.{16}",
+          "Tego samego dnia brytyjski marszałek lotnictwa Arthur Coningham zapewnił dziennikarzy, że Luftwaffe nie jest już groźna. Atak uznałby za osobistą zniewagę.{1}{3}{9}{10}",
+          "Obrona portu jest słaba.{3}{4}{8} Główny radar nie działa, a w mieście jest tylko jeden lekki oddział przeciwlotniczy, podaje Warfare History Network.{11}"
+        ]
+      },
+      {
+        "kiedy": "2 grudnia, wieczór",
+        "tytul": "Bombowce nad Adriatykiem",
+        "plansza": "nalot",
+        "trasy": [
+          "bombowce"
+        ],
         "punkty": [
+          "Ghedi",
+          "Aviano",
+          "Foggia",
           "Bari"
         ],
         "tekst": [
-          "Niemiecki samolot zwiadowczy liczy statki w porcie.{8}{9}{10}{11}",
-          "Tego samego dnia brytyjski marszałek lotnictwa Arthur Coningham zapewnił dziennikarzy, że Luftwaffe nie jest już groźna. Atak uznałby za osobistą zniewagę.{1}{3}{9}{10}"
+          "Atak na Bari podsunął feldmarszałek Wolfram von Richthofen. Chciał opóźnić marsz brytyjskiej 8. Armii i naloty amerykańskich bombowców z Foggii, pisze HistoryNet.{10}",
+          "Startuje 105 samolotów Ju 88.{8}{9}{10}{11} Nad Bari dolatuje 88, podają Warfare History Network i agencja AGI.{11}{12} Lecą nad Adriatyk i nadlatują nisko od strony morza.{8}{9}{10} Zrzucają paski folii, żeby zmylić radary.{10}{11}{12}"
         ]
       },
       {
         "kiedy": "2 grudnia, około 19.30",
         "tytul": "Dwadzieścia minut",
-        "plansza": "wlochy",
-        "punkty": [
-          "Bari"
-        ],
+        "plansza": "port",
         "tekst": [
-          "Bombowce nadlatują nisko od strony morza.{7}{8}{9} Statki zapalają się jeden od drugiego.{7}{8}{11}{12}",
-          "„John Harvey” eksploduje. Ginie cała załoga i żołnierze, którzy znali ładunek.{7}{8}{11}"
+          "Nad portem rozbłyskują flary.{8}{10}{11}{17} Lampy na nabrzeżu palą się jeszcze 13 minut po pierwszej bombie, zgłosił oficer ze statku „Louis Hennepin”.{19}",
+          "Pierwsze bomby spadają na miasto, następne na port.{9}{10}{11} Statki zapalają się jeden od drugiego.{7}{8}{11}{12} Po około dwudziestu minutach jest po nalocie.{10}{15}{20}",
+          "Antonio Virno, pracownik wojskowej stołówki, skacze do morza i chowa się za skałami. „Widziałem piekło, gdy miałem 17 lat”, cytuje go agencja AGI.{12}"
         ],
         "obraz": {
           "plik": "harvey.jpg",
@@ -154,26 +381,77 @@
         }
       },
       {
-        "kiedy": "Noc i następne dni",
+        "kiedy": "ten sam wieczór",
+        "tytul": "„Nikt nie wiedział”",
+        "plansza": "port",
+        "tekst": [
+          "„John Harvey” nie zostaje trafiony bombą. Zapala się od pożarów w porcie i eksploduje.{1}{7}{10}{15} Alexander zapisał w raporcie godzinę 22.10, ponad dwie godziny po nalocie.{15} Ginie każdy, kto był na pokładzie, także żołnierze, którzy znali ładunek.{7}{8}{11}",
+          "Mieszkańcy starego miasta uciekali przed ogniem w stronę portu. Wielu stało na brzegu w chwili wybuchu, podaje „American Heritage”.{9}",
+          "James Cahill z załogi „John Harvey” był wtedy na lądzie. Według tego samego pisma brytyjski major spytał go o ładunek. „Nikt nie wiedział. To była wielka tajemnica”, odpowiedział.{9}"
+        ]
+      },
+      {
+        "kiedy": "noc z 2 na 3 grudnia",
+        "tytul": "Na końcu mola",
+        "plansza": "port",
+        "tekst": [
+          "Marynarze z „John Bascom” docierają na koniec mola i wzywają pomocy.{10}{11}{19} Jeden z nich, chorąży Kay Vesole, mówi: „Czuję czosnek”. Nie wie, że tak pachnie iperyt, pisze HistoryNet.{10}",
+          "Drogę do miasta odcina im ogień. Zabiera ich dopiero łódź z amerykańskiego tankowca „Pumper”, podają HistoryNet i Warfare History Network.{10}{11}",
+          "Dwaj ludzie z brytyjskiego kutra torpedowego wchodzą na płonący statek. Piłką do metalu tną rurę, która uwięziła nogę marynarza, i uwalniają go. Opisuje to Warfare History Network.{11}"
+        ]
+      },
+      {
+        "kiedy": "noc w szpitalach",
         "tytul": "Zapach czosnku",
-        "plansza": "wlochy",
+        "plansza": "apulia",
         "punkty": [
           "Bari"
         ],
         "tekst": [
-          "Rozbitkowie są pokryci ropą. Lekarze zajmują się ranami i nie wiedzą, że w ropie jest gaz.{7}{8}{9}{11} Potem pojawiają się pęcherze, ból oczu i kłopoty z oddychaniem.{7}{8}{11}{12}"
+          "Rozbitkowie są pokryci ropą. Lekarze zajmują się ranami i nie wiedzą, że w ropie jest gaz.{7}{8}{9}{11}",
+          "Ci bez widocznych ran dostają koce i gorącą herbatę.{1}{11}{15}{19} W mokrych ubraniach czekają na pomoc 12, a nawet 24 godziny, zapisał potem lekarz Stewart Alexander.{15}{19}{20} Kto sam zmył z siebie ropę, wychodzi z tego niemal bez szwanku.{9}{15}{20}"
         ]
       },
       {
-        "kiedy": "Grudzień 1943",
+        "kiedy": "3–6 grudnia",
+        "tytul": "Choroba bez nazwy",
+        "plansza": "apulia",
+        "trasy": [
+          "tarent"
+        ],
+        "punkty": [
+          "Bari",
+          "Tarent"
+        ],
+        "tekst": [
+          "Stopniowo pojawiają się pęcherze, ból oczu i kłopoty z oddychaniem.{7}{8}{11}{12} Pierwszy chory umiera 18 godzin po nalocie.{15}{19}{20}",
+          "Niszczyciel „Bicester” płynie z rozbitkami do Tarentu. Część załogi, która ich ratowała, traci wzrok. Piszą o tym Warfare History Network i amerykański Instytut Medycyny.{11}{18}",
+          "W jednym ze szpitali krąży pogłoska o gazie. Zaprzecza jej nieznany oficer marynarki, podaje raport Alexandra.{15}"
+        ]
+      },
+      {
+        "kiedy": "7 grudnia 1943",
         "tytul": "Lekarz pyta o statki",
         "plansza": "wlochy",
+        "trasy": [
+          "lekarz"
+        ],
         "punkty": [
+          "Algier",
           "Bari"
         ],
         "tekst": [
           "Do Bari przyjeżdża podpułkownik Stewart Alexander, znawca broni chemicznej. Rozpoznaje gaz musztardowy.{7}{9}{11}",
-          "Potwierdza to kawałek amerykańskiej bomby wydobyty z dna portu.{8}{9}{10}"
+          "Pyta chorych, na którym statku byli i skąd ich wyłowiono.{1}{10}{20} Władze portu najpierw zaprzeczają, że był tam iperyt.{1}{11}{20}"
+        ]
+      },
+      {
+        "kiedy": "grudzień 1943",
+        "tytul": "Szkic i łuska bomby",
+        "plansza": "port",
+        "tekst": [
+          "Alexander zaznacza na szkicu portu, gdzie stały statki. Najwięcej zmarłych było blisko „John Harvey”.{1}{9}{10} Potwierdza to kawałek amerykańskiej bomby wydobyty z dna portu.{8}{9}{10}",
+          "Churchill nie wierzy w iperyt. „Lekarz powinien jeszcze raz zbadać swoich pacjentów”, przekazuje. Tak opisuje to Jennet Conant w „Smithsonian”.{20}"
         ]
       },
       {
@@ -181,10 +459,13 @@
         "tytul": "„Oparzenia wskutek działań wroga”",
         "plansza": "wlochy",
         "punkty": [
+          "Algier",
           "Bari"
         ],
         "tekst": [
-          "Churchill każe usunąć gaz z brytyjskich dokumentów medycznych.{7}{8}{9}{10}{11} O nalocie prasa pisze. O gazie nie.{7}{10}{12}"
+          "27 grudnia Alexander oddaje raport. Od razu zostaje utajniony, podaje „Smithsonian”.{20}",
+          "Churchill każe usunąć gaz z brytyjskich dokumentów medycznych.{7}{8}{9}{10}{11} Zgony przypisuje się „oparzeniom wskutek działań wroga”.{8}{10}{11}{12} O nalocie prasa pisze. O gazie nie.{7}{10}{12}",
+          "Z aliantów szydzi za to niemiecka propaganda. „Widzę, chłopcy, że truje was wasz własny gaz”, mówi w radiu spikerka znana jako Axis Sally. Cytuje ją HistoryNet.{10}"
         ]
       }
     ]
@@ -192,8 +473,9 @@
   "liczby": {
     "tytul": "Ile ofiar",
     "wstep": [
-      "Wśród żołnierzy i marynarzy naliczono ponad 600 zatrutych gazem. Zmarło od kilkudziesięciu do około stu.{7}{8}{10}",
-      "Mieszkańców Bari zatrutych gazem nikt nie policzył.{7}{8}{9}{11}"
+      "Wśród żołnierzy i marynarzy naliczono ponad 600 zatrutych gazem. Zmarło od kilkudziesięciu do około stu.{7}{8}{10} Raport końcowy Alexandra podaje 83 zgony, większość w ciągu dwóch tygodni.{15}",
+      "Mieszkańców Bari zatrutych gazem nikt nie policzył.{7}{8}{9}{11}",
+      "W pierwszej wojnie światowej umierało około 2 procent zatrutych gazem, piszą „American Heritage” i „Smithsonian”.{9}{20} W Bari ten odsetek był ponad sześć razy wyższy, dodaje drugie z pism.{20}"
     ],
     "poWykresie": [],
     "tabela": {
@@ -205,15 +487,23 @@
       "wiersze": [
         [
           "Zatruci żołnierze i marynarze",
-          "617 albo 628{7}{8}{9}{11}"
+          "617 albo 628{7}{8}{9}{11}{15}"
+        ],
+        [
+          "Zmarli od gazu do 17 grudnia",
+          "69{7}{10}{15}"
+        ],
+        [
+          "Wszyscy zmarli od gazu",
+          "83, 84 albo około 100{4}{8}{9}{15}{18}"
         ],
         [
           "Zatopione statki",
-          "17, 18 albo 28{8}{9}{10}{11}{12}"
+          "16, 17, 18, 27 albo 28{4}{8}{11}{12}{15}"
         ],
         [
-          "Wszystkie ofiary nalotu",
-          "około 2000{7}{8}{12}"
+          "Wszyscy zabici w nalocie",
+          "około 2000{1}{4}{12}"
         ]
       ]
     }
@@ -225,17 +515,32 @@
       {
         "imie": "Stewart Alexander",
         "kto": "lekarz ze sztabu Eisenhowera",
-        "tekst": "Znał się na broni chemicznej, dlatego wysłano go do Bari. To on ustalił, że ludzi poparzył gaz musztardowy.{7}{10}{11} Dwa opisy podają też, jak znalazł źródło gazu: porównał liczbę zmarłych z miejscami, w których stały statki.{9}{10}"
+        "tekst": "Znał się na broni chemicznej, dlatego wysłano go do Bari. To on ustalił, że ludzi poparzył gaz musztardowy.{7}{10}{11} Miał 29 lat. Po wojnie leczył w rodzinnym Park Ridge, a armia pochwaliła go za Bari dopiero w 1988 roku, podaje „Smithsonian”.{20}"
+      },
+      {
+        "imie": "Arthur Coningham",
+        "kto": "brytyjski marszałek lotnictwa",
+        "tekst": "Dowodził brytyjskim lotnictwem w tym rejonie. W dniu nalotu zapewniał, że Luftwaffe nie ma sił na atak. Przypomina o tym „American Heritage”.{9}"
       },
       {
         "imie": "Kay Vesole",
         "kto": "oficer marynarki USA na statku „John Bascom”",
-        "tekst": "Według Warfare History Network ranny kierował ogniem dział i ratował ludzi spod pokładu, a do szalupy wsadzono go siłą.{11}"
+        "tekst": "Według Warfare History Network i archiwum marynarki USA ranny kierował ogniem dział i ratował ludzi spod pokładu, a do szalupy wsadzono go siłą. Zmarł z ran, a pośmiertnie dostał Krzyż Marynarki.{11}{19} Jego imię nosił później okręt, dodaje archiwum.{19}"
       },
       {
         "imie": "Otto Heitmann",
         "kto": "kapitan „John Bascom”",
-        "tekst": "„American Heritage” pisze, że przed nalotem w porcie czekało co najmniej 29 statków, a on próbował przyspieszyć rozładunek swojego.{9}"
+        "tekst": "Przed nalotem próbował przyspieszyć rozładunek swojego statku. Wybuch rzucił nim o drzwi, ale przeżył zatrucie i wyzdrowiał, pisze HistoryNet.{10}"
+      },
+      {
+        "imie": "Gwladys Rees",
+        "kto": "pielęgniarka brytyjskiego szpitala",
+        "tekst": "Wspominała, że podłączała kroplówkę przy świetle zapałki. „Robiliśmy wszystko, co w ludzkiej mocy, ale na nic”, cytuje ją „Smithsonian”.{20}"
+      },
+      {
+        "imie": "Bert Stevens",
+        "kto": "ocalały",
+        "tekst": "Jako pierwszy dostał rentę za zatrucie w Bari. Zmarł w 1995 roku. Pisze o nim George Southern, który sam przeżył nalot na niszczycielu „Zetland”.{17}"
       }
     ]
   },
@@ -243,7 +548,7 @@
     "tytul": "Co wiemy na pewno, a co jest sporne",
     "pewne": [
       "Na „John Harvey” były amerykańskie bomby z gazem musztardowym.{7}{8}{10}{11}{12}",
-      "Wśród załogi nie ocalał nikt, kto mógł ostrzec lekarzy.{7}{8}{11}{12}",
+      "Z ludzi na pokładzie nie ocalał nikt, kto mógł ostrzec lekarzy.{7}{8}{11}{12}",
       "Brytyjskie władze usunęły gaz z dokumentów medycznych.{7}{8}{9}{10}{11}"
     ],
     "sporne": [
@@ -253,18 +558,27 @@
       },
       {
         "pytanie": "Ilu mieszkańców zatruł gaz?",
-        "odpowiedz": "Szacunki mówią o około 1000 osób. Nikt jednak tych ludzi nie policzył.{2}{7}{8}"
+        "odpowiedz": "Nie wiadomo. „Naval Historical Review” ocenia, że około 1000.{8} Wojskowa służba zdrowia USA podaje podobną liczbę, ale dla wszystkich cywilnych ofiar nalotu.{7} Instytut Medycyny pisze o blisko 1000 zmarłych.{18}"
+      },
+      {
+        "pytanie": "Skąd pochodzili zatruci marynarze?",
+        "odpowiedz": "Archiwum marynarki USA, za oficjalną historią medyczną armii, podaje, że około 90 procent stanowili Amerykanie.{19} „Smithsonian” twierdzi, że zdecydowana większość to Brytyjczycy.{20}"
+      },
+      {
+        "pytanie": "Kiedy ujawniono prawdę?",
+        "odpowiedz": "USA przyznały się w lutym 1944 roku, piszą WarHistory.org i Warfare History Network.{2}{11} Akta amerykańskie odtajniono w 1959 roku, a Brytyjczycy potwierdzili obecność gazu dopiero w 1986, dodaje to drugie.{11} Według Southerna brytyjskie raporty wyszły na jaw już w latach siedemdziesiątych.{17}"
       },
       {
         "pytanie": "Czy Bari dało początek chemioterapii?",
-        "odpowiedz": "Tak pisze część autorów, na przykład agencja AGI. Pierwszego chorego leczono jednak kroplówką z pochodnej iperytu na uniwersytecie Yale już w sierpniu 1942 roku, ponad rok przed nalotem.{4}{5}{6}{12}"
+        "odpowiedz": "Tak pisze część autorów, na przykład agencja AGI.{12} Pierwszego chorego leczono jednak kroplówką z pochodnej iperytu na uniwersytecie Yale już w sierpniu 1942 roku, ponad rok przed nalotem.{4}{5}{6} Raport z Bari zachęcił za to do dalszych badań pułkownika Corneliusa Rhoadsa, szefa medycyny w służbie chemicznej armii USA, pisze „Smithsonian”.{20}"
       }
     ]
   },
   "dzis": {
     "tytul": "Dziś",
     "tekst": [
-      "Nalot nazywano „drugim Pearl Harbor”.{9}{10}{12}"
+      "Nalot nazywano „drugim Pearl Harbor”.{10}{11}{12}",
+      "Po wojnie w morzu koło Bari zatopiono resztki broni chemicznej.{2}{17}{21} W latach 1946–1996 ponad dwustu rybaków z Apulii trafiło przez nią do szpitali, podają włoscy badacze i Komisja Europejska.{21}{22}"
     ]
   },
   "mapa": {
@@ -272,7 +586,7 @@
     "tekst": "Pokaż na mapie"
   },
   "zrodla": {
-    "wstep": "Teczka zestawia opracowanie amerykańskiej wojskowej służby zdrowia, pisma historyczne z USA i Australii oraz włoską agencję prasową.",
+    "wstep": "Źródła 1 i 20 opierają się na pracy Jennet Conant, 7 i 10 są do siebie bardzo podobne, a 19 powtarza liczby z raportu Alexandra (15). Dlatego obok nich podano zwykle inne. Źródła 15–18 pochodzą z jednego pakietu dokumentów.",
     "lista": [
       {
         "opis": "„Wartime Weapon Turned…”, transkrypcja podcastu History This Week.",
@@ -343,7 +657,56 @@
         "opis": "Narodowe Archiwum Cyfrowe, sygn. 2-2442, Wikimedia Commons, domena publiczna.",
         "link": "https://commons.wikimedia.org/wiki/File:Atak_lotniczy_na_flot%C4%99_w_Bari_(2-2442).jpg",
         "jezyk": ""
+      },
+      {
+        "opis": "S. Alexander, raporty z 1943 i 1944 r., depesza sztabu alianckiego i oświadczenie F. D. Roosevelta z 8 czerwca 1943 r., skany i odpisy w pakiecie „The Bari Incident”, National History Day i American Battle Monuments Commission (PDF).",
+        "link": "https://nhd.org/sites/default/files/The%20Bari%20Incident%20-%20Lesson%20Plan.pdf",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Raport okrętu USS „Aroostook”, 5 grudnia 1943 r., skan z archiwum NARA w tym samym pakiecie (PDF).",
+        "link": "https://nhd.org/sites/default/files/The%20Bari%20Incident%20-%20Lesson%20Plan.pdf",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "G. Southern, „Poisonous Inferno”, 2002, fragmenty w tym samym pakiecie (PDF).",
+        "link": "https://nhd.org/sites/default/files/The%20Bari%20Incident%20-%20Lesson%20Plan.pdf",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Veterans at Risk”, amerykański Instytut Medycyny, 1993, fragment w tym samym pakiecie (PDF).",
+        "link": "https://nhd.org/sites/default/files/The%20Bari%20Incident%20-%20Lesson%20Plan.pdf",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Naval Armed Guard at Bari, Italy”, Naval History and Heritage Command; opis z 1946 r. i wyciąg z oficjalnej historii medycznej armii USA (C. M. Wiltse).",
+        "link": "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/n/naval-armed-guard-service-in-world-war-ii/naval-armed-guard-at-bari-italy.html",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "J. Conant, „The Bombing and the Breakthrough”, „Smithsonian Magazine”, 2020.",
+        "link": "https://www.smithsonianmag.com/history/bombing-and-breakthrough-180975505/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Komunikat o broni chemicznej w południowym Adriatyku, kongres CIESM, Monako 2001.",
+        "link": "https://ciesm.org/online/archives/abstracts/pdf/36/CIESM_Congress_2001_Monaco_article_0105.htm",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Projekt R.E.D.C.O.D., Komisja Europejska.",
+        "link": "https://civil-protection-humanitarian-aid.ec.europa.eu/funding-evaluations/financing-civil-protection/prevention-and-preparedness-projects-civil-protection/overview-past-track-i-and-track-ii-projects/redcod-research-environmental-damage-caused-chemical-ordnance-dumped-sea-ongoing-project_en",
+        "jezyk": "ang."
       }
+    ]
+  },
+  "dokument": {
+    "tytul": "„Ani słowa o gazie”",
+    "opis": "Depesza sztabu alianckiego do cenzorów z 5 stycznia 1944 r. i dwa zdania z raportu Stewarta Alexandra z 27 grudnia 1943 r. Tłumaczenie z angielskiego na potrzeby teczki.{15}",
+    "fragmenty": [
+      "Ani słowa o gazie ani o ofiarach gazu. O nalocie na BARI pisać wolno.",
+      "Ekipy ratunkowe w porcie i personel szpitala nie miały pojęcia ani informacji, że ranni zetknęli się z iperytem.",
+      "Ubrań zanieczyszczonych ropą nie zdejmowano."
     ]
   }
 }

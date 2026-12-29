@@ -1,0 +1,1325 @@
+{
+ "id": "stasi",
+ "tytul": "Stasi",
+ "podtytul": "Jak pilnowano całego kraju i jak ludzie zajęli jego archiwum",
+ "data": "1950–1990",
+ "miejsce": "Niemiecka Republika Demokratyczna",
+ "minuty": 58,
+ "ostrzezenie": "Tekst mówi o porwaniach, śmierci na granicy i w areszcie, próbach zabójstwa i celowym niszczeniu psychiki. Rozdziały z takimi opisami zaczynają się od ramki „Uwaga”.",
+ "obraz": {
+  "plik": "biuro.jpg",
+  "alt": "Gabinet Ericha Mielkego z biurkiem i telefonami",
+  "podpis": "Gabinet, z którego Erich Mielke kierował ministerstwem. Dziś zwiedzają go turyści. Zdjęcie z 2012 r.{15}"
+ },
+ "wstep": [
+  "Tajna policja NRD miała jednego ministra przez trzydzieści dwa lata, jednego zleceniodawcę i coraz więcej ludzi. Gdy się rozpadała, próbowała zniszczyć swoje papiery. Obywatele przeszkodzili jej i zachowali większość. Dlatego o Stasi wiemy więcej niż o niemal każdej podobnej służbie.{36}{111}",
+  "Z tych akt wyłaniają się dwie historie. Pierwsza jest o urzędzie: skąd się wziął, kto go wymyślił, jak werbował, otwierał listy i szpiegował kanclerza. Druga jest o ludziach, którym złamał życie, i o tych, którzy powiedzieli mu „nie”.",
+  "Tam, gdzie historycy się spierają, podajemy obie strony. Dotyczy to liczby donosicieli, śmierci Matthiasa Domaschka i otwarcia bramy centrali."
+ ],
+ "rozdzialy": [
+  {
+   "id": "dwaj",
+   "tytul": "Zastępca z przeszłością",
+   "tresc": [
+    "9 sierpnia 1931 roku przed berlińskim kinem Babylon ktoś strzelił w plecy dwóm oficerom policji. Paul Anlauf i Franz Lenck zginęli niedaleko siedziby partii komunistycznej. Świadkowie wskazali dwóch młodych ludzi z partyjnej bojówki. Jednym był dwudziestotrzyletni Erich Mielke, bezrobotny syn stelmacha z robotniczej dzielnicy Wedding.{3}{5}{6}",
+    "Partia wywiozła obu z Niemiec z fałszywymi papierami. Mielke uczył się rzemiosła w Moskwie, był w Hiszpanii podczas wojny domowej, a kolejną wojnę przeczekał we Francji pod cudzymi nazwiskami. Udawał między innymi Łotysza. Historyk Klaus Bästlein, który opisał jego życie, wylicza te przebrania i dodaje, że Mielke pracował wtedy także na budowach niemieckiej organizacji wojskowej.{3} Do tych lat wolał później nie wracać.",
+    {
+     "h": "Referat bez nazwy"
+    },
+    "Latem 1945 roku znów był w Berlinie. Wschodnią częścią Niemiec rządziła radziecka administracja wojskowa. Alianci zakazali Niemcom śledzenia czyichkolwiek poglądów, a mimo to w policji kryminalnej radzieckiej strefy szybko powstały komórki od „elementów antydemokratycznych”.{48} W 1947 roku połączono je w referat K 5. Leksykon Archiwum Akt Stasi uważa go od tej chwili za policję polityczną. Pilnowano tylko, żeby nikt nie użył tej nazwy.{47}",
+    "K 5 ścigała dawnych nazistów, ale szybko zajęła się też ludźmi, którzy przeszkadzali komunistom. Jedna z grup dostała zadanie śledzić „ludzi Schumachera i trockistów”, czyli socjaldemokratów i komunistów spoza linii partii.{47} Mielke, wtedy wiceprezes zarządu policji, budował tę strukturę osobiście.{3}{47}{48}",
+    "Rządząca partia, Socjalistyczna Partia Jedności Niemiec, w skrócie SED, chciała więcej: własnej tajnej policji. Sprzeciwił się Wiktor Abakumow, radziecki minister bezpieczeństwa. Tłumaczył, że Anglicy i Amerykanie już teraz nazywają K 5 gestapo. Roger Engelmann, autor hasła w leksykonie archiwum, sądzi, że ważniejszy był inny powód. Abakumow nie chciał oddawać Niemcom swoich uprawnień. W grudniu 1948 roku Stalin rozstrzygnął spór po myśli SED.{48}",
+    "Do nowego aparatu przeszedł zaledwie co dziesiąty człowiek z K 5. Moskwa przysłała stu piętnastu dodatkowych oficerów, żeby prześwietlić kandydatów. Odpadał każdy, kto miał krewnych na Zachodzie albo siedział w brytyjskiej czy amerykańskiej niewoli.{48}",
+    {
+     "h": "Ustawa w trybie nagłym"
+    },
+    "Niemiecka Republika Demokratyczna, NRD, istniała od czterech miesięcy, gdy 8 lutego 1950 roku jej parlament przyjął ustawę o Ministerstwie Bezpieczeństwa Państwowego.{9}{48}{51} Ustawa mówiła tylko, że urząd powstaje. Nie było w niej słowa o tym, co mu wolno, a czego nie.{3} Potoczna nazwa Stasi to skrót od niemieckiego słowa Staatssicherheit, bezpieczeństwo państwa.",
+    "Mielke uchodził za pewnego kandydata na ministra. Radzieccy opiekunowie uznali jednak, że w jego życiorysie jest za dużo niejasności, i na kilka dni przed głosowaniem przeforsowali swojego człowieka. Mielke został zastępcą.{48} Umiał czekać. Na gabinet ministra przyszło mu poczekać siedem lat.",
+    {
+     "ramka": "Skróty, które będą wracać",
+     "tekst": [
+      "SED: partia rządząca w NRD, wydawała Stasi polecenia.",
+      "IM: nieoficjalny współpracownik, czyli donosiciel.",
+      "HV A: wywiad zagraniczny, część Stasi.",
+      "Bpb: Federalna Centrala Kształcenia Obywatelskiego, niemiecka instytucja państwowa. Często cytujemy jej artykuły, pisane przez historyków i świadków."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "czerwiec",
+   "tytul": "Czerwiec, którego nikt nie zapowiedział",
+   "tresc": [
+    "Pierwszym ministrem został Wilhelm Zaisser, przed pierwszą wojną światową nauczyciel w Essen. Pracował dla radzieckiego wywiadu wojskowego w Maroku, Syrii i Chinach, a w Hiszpanii dowodził brygadą jako „generał Gómez”. Od 1940 roku miał radzieckie obywatelstwo.{53}",
+    "Naprawdę rządził nie tylko on. W ważniejszych wydziałach siedzieli radzieccy instruktorzy, których w protokołach nie wymieniano z nazwiska. Pisano o nich „odpowiedzialni towarzysze doradcy”.{50} Mogli wydawać polecenia i wstrzymywać decyzje niemieckich oficerów.{49}{50} Archiwum podaje, że gdy ten aparat doradców rozwiązywano w 1958 roku, liczył jeszcze 76 oficerów.{49}",
+    {
+     "h": "Siedemset miejscowości"
+    },
+    "W czerwcu 1953 roku robotnicy zastrajkowali przeciw podwyżce norm, która oznaczała niższe płace. W kilka dni zrobiło się z tego powstanie. Bästlein liczy 373 miejscowości z protestami, nowsze zestawienie archiwum ponad 700.{3}{52} Ludzie żądali wolnych wyborów i zjednoczenia Niemiec. Tłum zdobył pięć powiatowych urzędów Stasi, w tym w Jenie i Görlitz.{52}",
+    "Rankiem 18 czerwca, gdy na ulicach stały już radzieckie czołgi, Mielke wysłał do wszystkich urzędów błyskawiczny telegram:{52}",
+    {
+     "cytat": "Szczególna sytuacja wymaga energicznego działania. Podżegaczy, prowokatorów, sabotażystów, prowodyrów i inne elementy, które się przy tym szczególnie wyróżniły, należy natychmiast zatrzymać.",
+     "kto": "Erich Mielke, 18 czerwca 1953 r. Tłumaczenie z niemieckiego{52}"
+    },
+    "Zatrzymano około 15 tysięcy ludzi, podaje to samo archiwum. Część sędziów nie chciała podpisywać nakazów aresztowania, bo nie widziała dowodów. SED kazała Stasi znaleźć zachodnich organizatorów buntu. W 1954 roku czterem ludziom urządzono proces pokazowy i skazano ich na długie więzienie, chociaż dowodów zabrakło i tam. „Takich »mocodawców« i »organizatorów« nie było”, piszą historycy archiwum Christian Halbrock i Ilko-Sascha Kowalczuk.{52}",
+    "Partia ukarała też własnego ministra. Zaisser stracił stanowisko, a potem legitymację partyjną. Ostatnie lata życia pracował jako tłumacz.{3}{52}{53} Ministerstwo na dwa lata obniżono do rangi sekretariatu stanu.{52}",
+    {
+     "h": "Uderzenia Wollwebera"
+    },
+    "Następca, Ernst Wollweber, też miał za sobą konspirację. Jako marynarz brał udział w buncie floty w Kilonii w 1918 roku, a w latach trzydziestych kierował siatką, która dla Moskwy podkładała ładunki na statkach.{54} W Stasi wprowadził „skoncentrowane uderzenia”: fale aresztowań zaplanowane jak operacja wojskowa i ogłaszane w gazetach. Zbiegłych pracowników kazał sprowadzać z Zachodu. Co najmniej siedmiu z nich stracono.{54}",
+    "Wollweber popadł w konflikt z szefem partii Walterem Ulbrichtem. Zabronił swoim zastępcom chodzić do kierownictwa SED za jego plecami. Chodziło o Mielkego. Jesienią 1957 roku wysłano go na emeryturę, a gabinet zajął człowiek Ulbrichta.{3}{50}{54} Zaisser zapłacił za to, że nie przewidział buntu. Mielke zapamiętał tę lekcję. Jeszcze 31 sierpnia 1989 roku spytał generałów, czy jutro nie wybuchnie „17 czerwca”.{52}"
+   ]
+  },
+  {
+   "id": "porwani",
+   "tytul": "Taksówka na Gerichtsstrasse",
+   "tresc": [
+    "8 lipca 1952 roku, dwadzieścia po siódmej rano, prawnik Walter Linse wyszedł do pracy z domu w zachodnioberlińskim Lichterfelde.{21}{55}{57} Przed bramą stała taksówka. Ktoś poprosił go o ogień. Linse, nałogowy palacz, sięgnął do torby, wtedy jeden mężczyzna chwycił go z tyłu, a drugi uderzył. Próbował uciec w stronę taksówki, w której siedziała reszta napastników.{55}",
+    "Samochód był przemalowanym oplem z fałszywym znakiem taksówki. Tablice zdjęto z prawdziwego wozu, którego kierowca siedział w tym czasie w celi w Berlinie Wschodnim. Porywacze strzelili w powietrze, żeby przepędzić ludzi z przystanku. Kierowca małej furgonetki ruszył za nimi i trąbił bez przerwy, aż zaczęli strzelać. Benno Kirsch, autor biografii Linsego, odtworzył to z akt Stasi i wyroku sądu. Sprawcami byli zawodowi przestępcy, wynajęci i uzbrojeni przez Stasi.{55}",
+    {
+     "h": "Dwie twarze ofiary"
+    },
+    "Linse pracował w organizacji prawników, która zbierała informacje o bezprawiu w NRD i miała tam informatorów.{55}{57} W Berlinie Zachodnim protestowały tłumy. Stasi przekazała go radzieckim śledczym. Sąd wojskowy w Moskwie skazał go na śmierć za szpiegostwo i 15 grudnia 1953 roku wyrok wykonano.{3}{21}{57} W 1996 roku Rosja go zrehabilitowała, podaje dziennik „taz”.{57}",
+    "W 2007 roku stowarzyszenie wspierające muzeum w dawnym areszcie Stasi chciało nazwać jego imieniem nagrodę. Wtedy Kirsch ogłosił, co znalazł w archiwach z Chemnitz. W czasach nazizmu Linse pracował tam w izbie przemysłowej przy „aryzacji”, czyli odbieraniu firm Żydom.{3}{57} Według Kirscha sam się przy tym nie wzbogacił i działał z rezerwą, ale stał się „częścią aparatu prześladowań”.{57} Człowiek zgładzony przez jedną dyktaturę służył wcześniej innej.",
+    {
+     "h": "Czekoladki i zmyślone listy"
+    },
+    "Linse nie był pierwszy ani ostatni. Tydzień po napadzie zachodnioniemiecki minister Jakob Kaiser mówił o 83 ludziach zwabionych podstępem i 86 porwanych siłą od 1948 roku.{56} Dzisiejsze szacunki się różnią, bo różnie się liczy. Susanne Muhle, autorka książki o porwaniach, podaje około 400 osób do połowy lat sześćdziesiątych, Kirsch pisze o 600–700 próbach, także nieudanych.{19}{55}",
+    "Najczęściej nie potrzeba było przemocy. Co najmniej połowa ofiar przyjechała sama, bo dostała sfałszowany telegram albo zaproszenie od znajomego. Innych upijano i „odprowadzano do domu” przez granicę sektora. W około stu akcjach użyto siły lub środków odurzających, podawanych w pralinkach, papierosach i napojach, pisze Muhle.{19}",
+    "W 1958 roku w zachodnioberlińskim lesie zniknął Friedrich Böhm, współpracownik francuskiego wywiadu. Policja znalazła jego psa, stłuczone okulary i krew. W lesie Böhm spotkał się ze znajomym, który donosił Stasi jako „Tell”. Böhm dostał dożywocie i wrócił dopiero w 1972 roku, wykupiony przez rząd w Bonn.{19}",
+    "Decyzję o każdym porwaniu podejmował minister. Najwięcej było ich za Wollwebera, w pierwszej połowie lat pięćdziesiątych.{18}{19} Do dziennikarza, którego odurzono wódką w kwietniu 1955 roku, wrócimy w następnym rozdziale.{20}"
+   ]
+  },
+  {
+   "id": "cela",
+   "tytul": "Człowiek, który odpowiadał za wszystko",
+   "tresc": [
+    {
+     "ramka": "Uwaga",
+     "tekst": [
+      "Ten rozdział opisuje bicie więźnia i znęcanie się psychiczne w areszcie."
+     ]
+    },
+    "Karl Wilhelm Fricke miał powody, żeby nie jeździć do Berlina Wschodniego. Uciekł z NRD jako młody asystent nauczyciela rosyjskiego, gdy koleżanka doniosła na niego za kpiącą uwagę. Na Zachodzie skończył studia, został dziennikarzem i pisał przeciw rządom SED.{20} Gdy obudził się w Hohenschönhausen, bito go i nie dawano mu spać. Miał się przyznać, że jest zachodnim agentem, ale nie przyznał się.{20}",
+    {
+     "obraz": {
+      "plik": "korytarz.jpg",
+      "alt": "Krata z drzwiami, a za nią długi korytarz z rzędem drzwi do cel",
+      "podpis": "Korytarz z celami w dawnym areszcie Stasi w Berlinie-Hohenschönhausen, dziś muzeum. Zdjęcie z 2005 r.{118}"
+     }
+    },
+    "W 1951 roku Stasi przejęła tam piwnice po radzieckim więzieniu. Z powodu ciasnych, pozbawionych okien cel nazywano je „U-Bootem”, okrętem podwodnym. Pod koniec lat pięćdziesiątych więźniowie wybudowali obok nowy gmach, a z nim zmieniły się metody.{16}{58}",
+    {
+     "h": "Numer zamiast nazwiska"
+    },
+    "Piętnaście aresztów działało w okręgach, dwa w Berlinie. Żadna ustawa na nie nie pozwalała.{25}{58} Aresztowany przyjeżdżał w zamkniętej furgonetce i nie wiedział, w jakim jest mieście. Zabierano mu zegarek. Strażnicy zwracali się do niego numerem i pilnowali, żeby na korytarzu nikogo nie spotkał.{58} List, papieros, spacer czy książka były nagrodą, o której decydował oficer śledczy.{58} Przez tygodnie bywał on jedyną osobą, z którą więzień w ogóle rozmawiał. Po okresie surowości stawał się więc czasem kimś w rodzaju powiernika, i o to chodziło.{25}",
+    "Jeśli w celi siedział ktoś drugi, mógł być donosicielem. Najdokładniej policzono to w Rostocku. Na około 4900 więźniów z lat 1960–1989 przypadało tam 292 takich informatorów, podaje bpb.{25}",
+    "Vera Lengsfeld, więziona w 1988 roku, mówiła, że zniszczona dusza nie zostawia śladów na ciele i na tym polegała przewaga nowej metody. Pamiętała strażników w miękkich butach, których kroków nie było słychać. Recytowała z pamięci wiersze i śpiewała wszystkie piosenki, jakie znała.{7}",
+    {
+     "h": "Opisywanie blatu"
+    },
+    "Pisarz Jürgen Fuchs trafił do Hohenschönhausen w listopadzie 1976 roku. Wyciągnięto go z samochodu Roberta Havemanna, najbardziej znanego krytyka partii.{24} Z wykształcenia był psychologiem, choć uczelnia wyrzuciła go kilka tygodni przed dyplomem. Rozumiał, co z nim robią. Po kilku miesiącach przestał odpowiadać. W aktach zostały protokoły złożone z samych pytań. Śledczy zanotowali, że wpatruje się w stół. Fuchs nazywał to „opisywaniem blatu”: ćwiczył w ten sposób pamięć, żeby zatrzymać każde zdanie z pokoju przesłuchań.{24}",
+    "Współwięzień, którego mu przydzielono, donosił i dręczył. Chodził godzinami w tę i z powrotem, uderzał rytmicznie w stół, a w nocy odkręcał kapiący kran. Po wydaleniu na Zachód Fuchs opisał to w „Spieglu”. Stasi przygotowała wewnętrzną odpowiedź. Zaprzeczyła, że go dręczono, ale potwierdziła podsłuch i donosiciela w celi.{24}",
+    "Większość więźniów nie była znana nikomu. Od początku lat sześćdziesiątych najczęściej trafiali do aresztu za to, że chcieli wyjechać z kraju.{16}{58}"
+   ]
+  },
+  {
+   "id": "mur",
+   "tytul": "Mur i zmyślone wypadki",
+   "tresc": [
+    {
+     "ramka": "Uwaga",
+     "tekst": [
+      "W tym rozdziale jest mowa o zabitych na granicy i o ukrywaniu ich śmierci."
+     ]
+    },
+    "Murarz Gerald Thiem z Berlina Zachodniego dostał 7 sierpnia 1970 roku wypłatę i poszedł z kolegami na piwo. W nocy zabłądził między ogrodzeniami na granicy, akurat przebudowywanymi. Strażnicy NRD wzięli go za uciekiniera i oddali 180 strzałów. Kilka pocisków trafiło w dom starców po zachodniej stronie.{61}",
+    "Kilka dni później w gazetach ukazało się ogłoszenie o zaginionym. Nikt nie połączył go ze strzałami. Stasi postanowiła to wykorzystać. Ciało spalono, prochy rozsypano na bezimiennym polu, a żonie prokuratura odpisała, że o mężu nic nie wie. Prawdę poznano dopiero po 1990 roku.{61}",
+    {
+     "h": "Instrukcja na wypadek śmierci"
+    },
+    "Od powstania NRD do lata 1961 roku wyjechało z niej około trzech milionów ludzi. Mur zatrzymał ten odpływ, a Stasi dostała na granicy główną rolę.{59}{60} Jeśli ktoś zginął lub został ranny przy ucieczce, tylko jej wolno było prowadzić śledztwo i tylko ona decydowała, co usłyszy rodzina.{59}",
+    "Berliński zarząd miał na to osobną instrukcję. Rannych i zabitych zabierano na skrzyniach wojskowych ciężarówek, żeby nie było ich widać z Zachodu. W zakładzie medycyny sądowej usuwano pociski. Na cmentarzu Baumschulenweg notowano potem, kto pyta o grób.{61} W jednej teczce bpb znalazła opisy około trzydziestu takich oszustw.{61}",
+    "Matce Leo Lisa, zastrzelonego w 1969 roku, powiedziano, że syn wpadł po pijanemu do dołu. O tym samym dowiedziała się dopiero po upadku NRD. Stasi bała się wtedy rozgłosu. Na początku lat siedemdziesiątych NRD starała się o uznanie na świecie, a strzały przy murze psuły tę grę.{61}",
+    {
+     "h": "Cztery „grupy krwi”"
+    },
+    "Najpilniej Stasi patrzyła na samych żołnierzy. Każdego poborowego sprawdzano, zanim trafił na granicę. Na miejscu dzielono ich według lojalności na cztery kategorie, nazywane „grupami krwi”. Na patrol szło dwóch i nigdy nie mogli to być krewni, koledzy ze szkoły ani dwaj ludzie, którzy niedawno służyli razem. Kto z kim pójdzie, dowiadywali się tuż przed służbą. Do służby na zapleczu mogło wysłać nawet rozstanie z dziewczyną, bo taki żołnierz uchodził za skłonnego do ucieczki. Paszporty na przejściu też sprawdzali zwykle ludzie Stasi, tylko w mundurach straży granicznej.{60}",
+    {
+     "h": "Trzecia noc Gartenschlägera"
+    },
+    "Na granicy z Niemcami Zachodnimi NRD zamontowała SM-70, urządzenia, które same strzelały do człowieka przy płocie. Rząd temu zaprzeczał. 30 marca 1976 roku Michael Gartenschläger, dawny więzień polityczny, zdemontował jedno z nich od zachodniej strony i oddał „Spieglowi”. Trzy tygodnie później zabrał drugie.{62}{63}",
+    "Siedział wcześniej w NRD od siedemnastego roku życia. Dostał dożywocie za protesty przeciw murowi i podpalenie, a po latach wykupiły go Niemcy Zachodnie.{62}{63} Na przełomie kwietnia i maja poszedł po trzecie urządzenie. Czekał na niego specjalny oddział Stasi. Zginął na miejscu.{60}{62}{63}",
+    "Po zjednoczeniu trzej członkowie oddziału stanęli przed sądem w Schwerinie. Mówili, że chcieli go pojmać i że strzelił pierwszy. Jego przyjaciele, którzy czekali po drugiej stronie, zeznali, że zabito go bez ostrzeżenia. W aktach był dokument ze słowami „zatrzymać albo zniszczyć”. Dziennik „taz” pisał w dniu wyroku, że przebiegu tamtej nocy nie da się już w pełni ustalić.{63}"
+   ]
+  },
+  {
+   "id": "cena",
+   "tytul": "Trzy wagony potażu",
+   "tresc": [
+    "W 1962 roku Kościół ewangelicki z Berlina Zachodniego próbował wydobyć z więzień NRD swoich ludzi. Zapłacił solą potasową, nawozem dla rolnictwa. Za piętnastu więźniów poszły trzy wagony.{64} Rok później rozmowy przejął rząd w Bonn.{64}{67}",
+    "Do 1989 roku Niemcy Zachodnie wykupiły 33 755 więźniów politycznych.{64}{65}{66} Kosztowało to około 3,4–3,5 miliarda marek.{64}{65}{67} Płacono głównie towarem: ropą, miedzią, kauczukiem, kawą. Rząd podaje, że początkowo NRD liczyła 40 tysięcy marek za osobę, a od 1977 roku 95 847 marek.{64} Dokładność tej kwoty brzmi dziwnie, ale tak ją zapisano w rachunkach.",
+    {
+     "h": "Adwokat od spraw szarych"
+    },
+    "Po stronie wschodniej pośredniczył Wolfgang Vogel, elegancki prawnik w złotym mercedesie. Wymieniał też szpiegów na moście Glienicke.{66} Rząd niemiecki nazywa go dziś dawnym „tajnym współpracownikiem” Stasi.{64} On sam widział siebie między frontami:",
+    {
+     "cytat": "Moje drogi nie były białe i nie były czarne. Musiały być szare, inaczej się nie dało.",
+     "kto": "Wolfgang Vogel w cytacie „Tagesspiegla”. Tłumaczenie z niemieckiego{66}"
+    },
+    "Po zjednoczeniu dawni klienci zarzucali mu szantaż, bo przed wyjazdem musieli oddać swoje domy i działki. Prawomocnie skazano go tylko za krzywoprzysięstwo i fałszowanie dokumentów.{66}",
+    "Historyk Jan Philipp Wölbern zwraca uwagę, że z czasem role się odwróciły. W latach sześćdziesiątych wykupywano co ósmego więźnia politycznego, w osiemdziesiątych już co drugiego. Coraz częściej zaczynało się od pytania, ile da się zarobić.{67} Autobusy z wykupionymi odjeżdżały z aresztu Stasi w Karl-Marx-Stadt.{58} Andreas Truckenbrodt, były żołnierz, który próbował uciec przez mur, odbył tę drogę w lutym 1984 roku. Wspominał ciszę, która skończyła się dopiero za granicą.{67}",
+    {
+     "h": "Podanie o wyjazd"
+    },
+    "Był też inny sposób: złożyć podanie. Prawo nie przewidywało go aż do końca 1988 roku, więc samo podanie traktowano jako nielegalne i można było za nie trafić do więzienia. A jednak w 1980 roku leżało ich w urzędach 21 500, w 1987 już ponad 105 tysięcy, a na początku lata 1989 około 160 tysięcy, wylicza archiwum.{59}{68} Zachętą był dokument z Helsinek z 1975 roku, w którym NRD sama zobowiązała się szanować prawa człowieka.{51}{68}",
+    "Lekarz Karl-Heinz Nitschke z Riesy zebrał w 1976 roku 79 podpisów pod petycją o prawo do wyjazdu. W Jenie ludzie z podaniami ubierali się na biało i stawali w kręgu na placu. Stasi ich aresztowała, a w urzędach kazała przekonywać innych obietnicą lepszego mieszkania. Do lata 1989 roku wszczęto około 20 tysięcy śledztw przeciw osobom, które chciały po prostu wyjechać.{68}"
+   ]
+  },
+  {
+   "id": "aparat",
+   "tytul": "Towarzysze pierwszej kategorii",
+   "tresc": [
+    "Do Stasi nie można było się zgłosić. Kto sam przyszedł z podaniem, był podejrzany, że przysłał go obcy wywiad. Kandydatów wybierano: najpierw z policji i organizacji młodzieżowej, później przede wszystkim z rodzin funkcjonariuszy. Pracownik i jego bliscy musieli zerwać kontakty z krewnymi na Zachodzie.{11}{69} W zamian dostawał pensję znacznie wyższą od przeciętnej, dostęp do lepszych sklepów i poczucie, że należy do elity. Zaisser mówił o swoich ludziach „towarzysze pierwszej kategorii”.{11}{69}",
+    {
+     "tabela": {
+      "tytul": "Ilu ludzi zatrudniała Stasi",
+      "naglowki": [
+       "Rok",
+       "Etatowi pracownicy"
+      ],
+      "wiersze": [
+       [
+        "1950",
+        "około 2700{4}"
+       ],
+       [
+        "1952",
+        "około 10 700{3}"
+       ],
+       [
+        "1956",
+        "około 16 tysięcy{69}"
+       ],
+       [
+        "1975",
+        "prawie 60 tysięcy{51}"
+       ],
+       [
+        "31 października 1989",
+        "91 015{69}"
+       ]
+      ],
+      "uwaga": "Źródła liczą nieco inaczej, więc liczby pokazują przede wszystkim tempo wzrostu."
+     }
+    },
+    "Najszybciej aparat rósł w czasie, gdy NRD poprawiała stosunki z Zachodem. Do kraju przyjeżdżało więcej gości, dzwoniło więcej telefonów, a każdy taki kontakt uważano za zagrożenie.{69} Pod koniec jeden etatowy pracownik przypadał na mniej więcej 180 mieszkańców. Gieseke zestawia to ze Związkiem Radzieckim, gdzie na jednego człowieka z KGB przypadało blisko 600.{11} Około 2200 oficerów pracowało pod przykryciem: w fabrykach, policji, cle i ambasadach.{11}",
+    "Kobiety stanowiły od 16 do 19 procent załogi i zwykle pisały na maszynie albo otwierały listy, podaje leksykon archiwum. Żadna nie została generałem.{69} Ministerstwo miało nawet własne wojsko. Pułk nazwany imieniem Feliksa Dzierżyńskiego, założyciela radzieckiej bezpieki, liczył 11 tysięcy ludzi i ponad 400 transporterów. Ćwiczył walkę w mieście, na wypadek gdyby powtórzył się czerwiec 1953 roku.{70}",
+    {
+     "h": "Pamięć z papieru"
+    },
+    "Sercem urzędu była kartoteka. Karta F 16 zawierała prawdziwe nazwisko, a zamiast wyjaśnienia tylko numer. Dopiero druga kartoteka, F 22, pozwalała po tym numerze trafić do właściwej teczki. Nazwiska układano według brzmienia, żeby Meyer i Maier stali obok siebie.{71} Zwykły oficer widział tylko swój kawałek. Dziś w archiwum jest 41 milionów kart.{12}",
+    "Zaczęto też przygotowywać się na najgorsze. Od 1967 roku Stasi układała listy ludzi, których należałoby zamknąć w obozach, gdyby wybuchł kryzys. Plany dotyczyły nawet 86 tysięcy osób i uaktualniano je do końca, pisze Bästlein.{3}",
+    {
+     "h": "Minister prywatnie"
+    },
+    "Mielke mieszkał w Wandlitz, zamkniętym osiedlu dla kierownictwa partii, z basenem i osobnym zaopatrzeniem. Pod Angermünde miał pałacyk myśliwski.{3} Bywał brutalny w słowach. Na nagraniu z 1984 roku żałuje, że nie żyje w Związku Radzieckim, bo wtedy kazałby kilka osób rozstrzelać bez procesu.{11}",
+    "Nie działał jednak sam. Rozkazy wydawała partia. W okręgach i powiatach szefowie SED decydowali, kogo ścigać, i czytali raporty. Dbali przy tym, żeby ich nazwisk nikt z tym nie łączył.{11}"
+   ]
+  },
+  {
+   "id": "donosiciele",
+   "tytul": "„Ja nic nie podpiszę”",
+   "tresc": [
+    "W 1985 roku do Dolores Schwarz, kierowniczki poczty w nadmorskiej wsi Markgrafenheide, przyszło dwóch panów. Wypytali ją o sąsiada, który chciał wyjechać na Zachód. Wkrótce oficer położył przed nią zobowiązanie do współpracy. Schwarz się roześmiała. Powiedziała, że niczego nie podpisze i nie będzie węszyć za ludźmi. Trzy lata później Stasi zamknęła jej teczkę. Nic złego jej nie spotkało.{72}",
+    "Dieter Veit z Lipska, kelner w hotelu dla cudzoziemców, też w końcu odmówił. Miał podsłuchiwać zachodnich gości i obiecywano mu za to samochód. W 1973 roku aresztowano go pod zarzutem ułatwiania prostytucji. Przesiedział lata, próbował uciec, wreszcie wykupił go rząd w Bonn. Nigdy nie wrócił do zdrowia.{72}",
+    "Obie historie zebrał dziennikarz Gerald Praschl. Razem pokazują, że nikt nie wiedział z góry, co go czeka za odmowę, i że ta niepewność sama działała jak groźba.{72}",
+    {
+     "h": "Kim byli"
+    },
+    "Nazywano ich nieoficjalnymi współpracownikami, po niemiecku w skrócie IM. Mężczyzn było pięć razy więcej niż kobiet, a ponad połowa należała do partii. Współpraca trwała przeciętnie od sześciu do dziesięciu lat. Najgęściej było ich w okręgu Cottbus, wylicza leksykon archiwum.{10} Jeden dostarczał opinii o nastrojach w fabryce. Inny przyjaźnił się z opozycjonistą tylko po to, żeby na niego donosić. Jeszcze inny użyczał mieszkania na tajne spotkania.{10}{75}",
+    "Większość podpisywała, bo wierzyła w ten ustrój. Pieniądze liczyły się rzadziej, a szantaż najrzadziej.{10} Zdarzali się jednak ludzie przymuszeni, na przykład po nieudanej ucieczce kogoś z rodziny.{12}{59}",
+    "Aktor Andreas Schmidt-Schaller, w całych Niemczech znany z roli komisarza, pierwsze zobowiązanie podpisał w wieku osiemnastu lat. Pracował jako „Jochen”. Opowiadał później, że wierzył, iż broni młodego państwa przed powrotem nazistów. Skończył z tym, gdy nowy oficer zażądał intymnych szczegółów o kolegach z teatru. Na jego karcie z 1971 roku napisano: „odmawia współpracy”. Prawdę ujawnił dziennikarz w 2013 roku. „Cholernie się bałem”, przyznał Schmidt-Schaller, pytany, dlaczego przez dwadzieścia lat nic nie powiedział.{73}",
+    {
+     "tabela": {
+      "tytul": "Ilu donosicieli miała Stasi pod koniec",
+      "naglowki": [
+       "Kto liczy",
+       "Ilu"
+      ],
+      "wiersze": [
+       [
+        "Leksykon archiwum",
+        "około 189 tysięcy{10}"
+       ],
+       [
+        "Dział badań tego samego archiwum",
+        "około 180 tysięcy{75}"
+       ],
+       [
+        "Rząd niemiecki",
+        "około 174 tysięcy{105}"
+       ],
+       [
+        "Nowsze badania przytaczane przez bpb",
+        "około 110 tysięcy{72}"
+       ]
+      ],
+      "uwaga": "Różnica zależy głównie od tego, czy liczy się właścicieli tajnych mieszkań i działaczy, którzy pomagali niejako z urzędu."
+     }
+    },
+    {
+     "h": "Młodzi"
+    },
+    "Od 1966 roku obowiązywał osobny rozkaz w sprawie młodzieży. Podejrzani byli ci, którzy ulegali zachodnim modom, później autostopowicze, a jeszcze później punki. Stasi próbowała zjednywać sobie młodych ludzi, ale szło jej słabo. Skarżyła się, że nie przychodzą na spotkania i opowiadają o nich kolegom. W 1982 roku nastolatki i młodzi dorośli stanowili zaledwie dziesiątą część donosicieli w okręgach. Młodzieży nigdy nie objęto pełnym nadzorem, stwierdza archiwum.{74}",
+    "Odmawiano częściej, niż się dziś sądzi. W trzech oddziałach archiwum w Meklemburgii sprawdzono, ilu kandydatów powiedziało „nie” od razu albo po jakimś czasie. Wyszło mniej więcej trzech na pięciu.{72} W koszarach plan przewidywał jednego donosiciela na każdą izbę. Nie udało się go wykonać, bo żołnierze nie chcieli być „świniami”, które sypią kolegów.{72}"
+   ]
+  },
+  {
+   "id": "para",
+   "tytul": "Para, taśma i słoiki",
+   "tresc": [
+    "W piętnastu dużych urzędach pocztowych Stasi miała własne pomieszczenia. Nazywały się „Stelle 12”, stanowisko dwanaście. Ich pracownicy siadali w stołówce osobno, przy jednym stole, żeby nie wdawać się w rozmowy z prawdziwymi pocztowcami.{76}",
+    "Jeden człowiek przeglądał na zmianie od 4 do 6 tysięcy kopert. Szukał nazwisk z listy, dziwnego pisma, zbyt grubego papieru. W całym kraju przeglądano około 90 tysięcy przesyłek dziennie, podaje archiwum.{4} Podejrzane kurier zawoził do Stasi. Tam otwierano je nad parą i fotografowano, a potem zaklejano. Koperty ze zdjęciami, którym szkodziło gorąco, otwierano zimną parą. Gdy koperta ucierpiała, przygotowywano nową, ze znaczkiem z własnej, międzynarodowej kolekcji.{76} List miał wrócić na pocztę w ciągu dwunastu godzin.{4}{76}",
+    "Jeśli w środku były zachodnie banknoty, znikały razem z listem. Według bpb od 1984 roku zebrano tak 32,8 miliona marek. Konstytucja NRD gwarantowała tajemnicę korespondencji.{76} Pod koniec plany były jeszcze śmielsze. Dzięki automatom Stasi chciała otwierać 90 procent listów wysyłanych w kraju. Nie zdążyła.{76}",
+    {
+     "h": "Telefon sąsiada"
+    },
+    "Prywatny telefon był w NRD rzadkością. Dzwoniono z pracy, z budki albo od znajomych, więc na podsłuch trafiali przy okazji także przypadkowi ludzie.{4} Osobny wydział, od 1960 roku pod numerem 26, podsłuchiwał linie, zakładał mikrofony w ścianach i kamery w hotelach. Miał też kontrolować własnych donosicieli i pracowników Stasi, podejrzewanych o nieuczciwość.{77}",
+    "W samym 1986 roku z podsłuchów telefonicznych powstało około 170 tysięcy raportów. Ktoś musiał przesłuchać każdą taśmę i ją przepisać.{4} Nagrywano między innymi na kasetach z muzyką, skonfiskowanych z paczek od rodziny z Zachodu.{76}",
+    {
+     "obraz": {
+      "plik": "zapach.jpg",
+      "alt": "Zamknięty słoik z etykietą, w środku zwinięty kawałek żółtej tkaniny",
+      "podpis": "Próbka zapachu w Muzeum Stasi w Berlinie. Dane człowieka na etykiecie zamazaliśmy. Zdjęcie z 2018 r.{120}"
+     }
+    },
+    {
+     "h": "Człowiek jako zapach"
+    },
+    "Pomysł z zapachami wzięto z policji. Zwykła ściereczka, przyłożona do rzeczy podejrzanego, chłonęła jego woń i trafiała do szczelnego słoika. Próbkę pobierano w tajemnicy, podczas włamania do mieszkania albo samochodu. Podejrzanego sadzano czasem na krześle z wymienną tkaniną pod siedzeniem.{4}{42} Na etykiecie był numer sprawy, godzina i dwunastocyfrowy numer osobisty człowieka.{42}",
+    "Sąd nie uznałby takiego dowodu. Stasi używała słoików, żeby ustalić, kto napisał anonimowy list albo rozrzucił ulotki. Muzeum Szpiegostwa w Berlinie przypomina przy tym, że podobnie pracowały też policje innych krajów, również zachodnioniemiecka.{42} Na słoiku ze zdjęcia, w rubryce „przestępstwo”, wpisano „publiczne poniżanie”.{120} Tak prawo NRD nazywało lekceważące słowa o państwie."
+   ]
+  },
+  {
+   "id": "sport",
+   "tytul": "Plan numer 14.25",
+   "tresc": [
+    "NRD zdobyła w swojej historii 755 medali olimpijskich. Władze tłumaczyły je dobrym szkoleniem i zaletami socjalizmu. Od 1974 roku obowiązywał jednak „Plan państwowy 14.25”. Pod tym numerem krył się system dopingu, który objął blisko 15 tysięcy zawodników. Liczby podaje pisarka Ines Geipel, dawna lekkoatletka z NRD.{78}",
+    "Stasi miała pilnować, żeby nikt się o tym nie dowiedział, a najlepsi nie uciekli. Do ekip olimpijskich wprowadzała coraz więcej swoich ludzi. W 1972 roku donosił mniej więcej co dziesiąty olimpijczyk, w 1984 roku co czwarty. Geipel ocenia, że w latach osiemdziesiątych w sporcie wyczynowym pracowało dla Stasi blisko 3 tysiące osób.{78}",
+    {
+     "h": "Lekarz z pseudonimem"
+    },
+    "Jednym z nich był Manfred Höppner, lekarz sportowy i jeden z głównych twórców programu. W aktach nazywa się „Technik”. Opowiadał oficerowi o każdym nowym środku. W maju 1985 roku zameldował, że w badaniach uczestniczy około stu czynnych sportowców, którzy nie wiedzą, co naprawdę dostają. Powiedziano im, że chodzi o pracę naukową, i kazano co tydzień opisywać samopoczucie.{78}",
+    "Mielke traktował sport osobiście. Gdy w NRD postanowiono wspierać tylko dyscypliny, które przynoszą medale, i skreślono hokej, on się nie zgodził. Zachował dwie drużyny swojego klubu Dynamo, z Berlina i Weisswasser. Grały przeciw sobie w najmniejszej lidze świata.{78}",
+    "Kibice piłkarscy mieli własne zdanie o klubie ministra. Drużynę BFC Dynamo nazywali „mistrzem kombinatorów”, a gwizdanie na nią należało do nielicznych form sprzeciwu, które uchodziły bezkarnie. Tak opisuje to serwis Berlin Wall Map.{13}"
+   ]
+  },
+  {
+   "id": "rozklad",
+   "tytul": "Cichy terror",
+   "tresc": [
+    {
+     "ramka": "Uwaga",
+     "tekst": [
+      "Ten rozdział opisuje celowe niszczenie psychiki ludzi."
+     ]
+    },
+    "W listopadzie 1976 roku pieśniarz Wolf Biermann pojechał na koncerty do Niemiec Zachodnich. NRD wykorzystała to i odebrała mu obywatelstwo. Za młodu sam przeniósł się na wschód, bo uważał ją za lepsze Niemcy. Zaprotestowało tylu znanych artystów, że władza straciła panowanie nad sytuacją.{24}{122} Wśród nich był Fuchs.",
+    {
+     "obraz": {
+      "plik": "biermann.jpg",
+      "alt": "Mężczyzna z gitarą gra na scenie przed wielkim tłumem w hali",
+      "podpis": "Wolf Biermann na pierwszym koncercie w NRD po trzynastu latach. Lipsk, 1 grudnia 1989 r.{122}"
+     }
+    },
+    "Za aresztowanie pisarza płaciło się jednak artykułami w zachodniej prasie, a NRD bardzo dbała o swoje miejsce wśród innych państw. Kilka miesięcy przed sprawą Biermanna Stasi dostała na to gotową instrukcję: dyrektywę 1/76. Metodę nazwano „rozkładem” (Zersetzung). Mogła zastąpić proces i wyrok.{22}{23}{51}",
+    {
+     "h": "Plan na jednego człowieka"
+    },
+    "Oficer zaczynał od poznania słabości. Potem pisał szczegółowy plan, który zatwierdzał przełożony, a w przypadku znanych osób sam minister lub jego zastępca.{22} Dyrektywa zalecała mieszać informacje prawdziwe i sprawdzalne z fałszywymi, ale wiarygodnymi. Grupę należało skłócić, budząc w niej zazdrość i podejrzenia. Pomagały urzędy: jednego powoływano do wojska, innego nie wypuszczano z zakładu pracy.{22} O wyrzuconym z pracy mówiono, że sam jest sobie winien. O kłótni małżeńskiej nikt nie pomyślałby, że wymyślono ją przy biurku.{9}{23}",
+    "W jednym z worków z podartymi papierami znalazł się plan dla męża, który miał wypytywać własną żonę.{23} Berliński psychoterapeuta Stefan Trobisch-Lütge pisze, że wielu jego pacjentów do dziś nie poradziło sobie ze skutkami.{23}",
+    {
+     "h": "Teczka „Opponent”"
+    },
+    "Fuchsa Stasi ścigała także za granicą. W 1982 roku założyła w Berlinie nową sprawę pod kryptonimem „Opponent”, a rok później podniosła ją do najwyższej kategorii.{24} Pisarz pomagał opozycji w kraju. Przez dyplomatów i dziennikarzy szmuglował zakazane książki i sprzęt rozłożony na części.{26} We wrześniu tego samego roku wydział XX/5 podsumował, jak mu się odpłaca: nocne telefony, blokada linii, stosy niezamówionych prospektów, ekipy do przeprowadzki i holowania, wezwane na jego nazwisko.{24}",
+    "Na tym się nie skończyło. Jesienią 1986 roku przed domem pisarza wybuchł samochód, w miejscu, gdzie chwilę wcześniej stał z dziećmi. Innym razem uszkodzono przewody hamulcowe w jego aucie. Tak relacjonował to Fuchs. Archiwum i rząd niemiecki powtarzają jego opis, ale nie podają nazwisk sprawców ani wyroku.{24}{26}",
+    "Sam nazwał tę metodę „cichym terrorem”.{22} Znał ją z obu stron: jako cel i jako psycholog."
+   ]
+  },
+  {
+   "id": "koscioly",
+   "tytul": "Adwokat z Biblią w teczce",
+   "tresc": [
+    "W Stasi nikt nie mógł należeć do Kościoła. Jeżeli kadry odkryły, że teściowa funkcjonariusza chodzi na nabożeństwa, dostawał polecenie, żeby coś z tym zrobił. Przez to urząd słabo rozumiał ludzi, których miał śledzić.{79}",
+    "Tymczasem parafie ewangelickie były jedynym miejscem w kraju, gdzie rady wybierano w tajnym głosowaniu i otwarcie się spierano. W marcu 1978 roku Honecker przyjął ich przywódców i obie strony ułożyły sobie życie obok siebie. Władza przestała szykanować wierzących tak otwarcie jak dawniej, a Stasi zaczęła wprowadzać do kancelarii i synodów coraz więcej swoich ludzi.{79}",
+    "Wobec duchownych stosowała delikatniejsze reguły. Zamiast podpisu często wystarczał uścisk dłoni. Kusiło ich obiecane miejsce na studiach dla dziecka, zgoda na wyjazd albo wrażenie, że mają na coś wpływ.{79}",
+    {
+     "h": "Obrońca, który donosił"
+    },
+    "Najdalej zaszedł adwokat Wolfgang Schnur z Rostocku. Bronił ludzi, którzy odmawiali służby wojskowej, zasiadał w synodzie, a do aresztowanych przychodził z Biblią i modlił się z nimi. Dla Stasi pracował od 1965 roku i przekazywał jej to, co od nich usłyszał.{79} Wyszło to na jaw dopiero w marcu 1990 roku, tuż przed wolnymi wyborami. Schnur prowadził wtedy listę jednej z nowych partii.{107}{112}",
+    "Mimo takich ludzi kościoły pozostały schronieniem. Berliński pastor Rainer Eppelmann organizował „msze bluesowe”, na które przychodziło nawet 7 tysięcy osób. W styczniu 1982 roku ogłosił z Robertem Havemannem „Apel Berliński” przeciw broni atomowej, pod hasłem „Tworzyć pokój bez broni”.{24}{79}",
+    {
+     "h": "Kobiety i wojsko"
+    },
+    "W tym samym roku nowe prawo pozwoliło powołać do wojska także kobiety, gdyby ogłoszono mobilizację. Około 200 z nich podpisało protest i wysłało go do Honeckera. Tak powstała grupa Kobiety dla Pokoju. Należały do niej między innymi Ulrike Poppe, Bärbel Bohley i Katja Havemann, wdowa po Robercie.{80}{81}",
+    "Poppe miała już wtedy grubą teczkę. Od 1976 roku śledzono ją i jej męża w sprawie „Zirkel”, czyli „Krąg”. Serwis dissidenten.eu zalicza ją do najobszerniejszych, jakie Stasi zaplanowała. Składały się na nią lata „rozkładu”, zatrzymania i grzywny.{80}",
+    "12 grudnia 1983 roku Poppe i Bohley aresztowano. Zarzut brzmiał: zdradzieckie przekazywanie informacji. Protestowano w kraju i za granicą. Po sześciu tygodniach Stasi ustąpiła i wypuściła obie.{80} Dla opozycji była to ważna wiadomość: rozgłos mógł otworzyć celę. Poppe współtworzyła później kolejną grupę, Inicjatywę na rzecz Pokoju i Praw Człowieka.{80}"
+   ]
+  },
+  {
+   "id": "domaschk",
+   "tytul": "Pociąg do Berlina",
+   "tresc": [
+    {
+     "ramka": "Uwaga",
+     "tekst": [
+      "Ten rozdział opisuje śmierć w areszcie, którą oficjalnie uznano za samobójstwo."
+     ]
+    },
+    "W piątek 10 kwietnia 1981 roku dwaj przyjaciele z Jeny, Matthias Domaschk i Peter Rösch, wsiedli do pociągu. Jechali do Berlina Wschodniego na urodziny kolegi.{82}{83} Domaschk miał 23 lata i naprawiał wentylację w instytucie mikrobiologii.{82}",
+    "Stasi znała go od dawna. W 1976 roku zbierał podpisy w obronie Biermanna. Zatrzymano go wtedy razem z ciężarną dziewczyną. Przez dwadzieścia godzin milczał, aż w sąsiednim pokoju usłyszał krzyki kobiety. Pomyślał, że to ona, i zaczął mówić. Krzyki puszczono z taśmy. Pół roku później, tuż przed maturą, wyrzucono go ze szkoły.{82}",
+    {
+     "h": "Zjazd partii"
+    },
+    "Tamtego kwietnia w Berlinie obradował zjazd SED i Stasi miała nie dopuścić do żadnego protestu. Donosiciel podsunął oficerowi domysł, że dwaj koledzy jadą właśnie w tym celu.{82} W Jüterbogu, godzinę przed Berlinem, policja kolejowa wyprowadziła ich z wagonu.{82}{83} W bagażach nie znaleziono niczego podejrzanego, a jednak postanowiono odstawić ich z powrotem.{83}",
+    "Następnego wieczoru Stasi przewiozła obu do Gery i przesłuchiwała dalej, prawie trzynaście godzin bez przerwy, pisze Henning Pietzsch, który badał tę sprawę. W południe 12 kwietnia powiedziano im, że wracają do domu. Rösch wyszedł. Domaschka znaleziono martwego krótko po drugiej.{83}",
+    "Oficjalnie powiesił się na własnej koszuli w pokoju widzeń.{83} W aktach leżało też zobowiązanie do współpracy z datą tego samego dnia. Zespół badaczy ma wątpliwości, czy jest prawdziwe.{83}",
+    {
+     "h": "Pokój, który był klatką schodową"
+    },
+    "Prokuratura zakończyła sprawę w 1994 roku. Stwierdziła, że nic nie wskazuje, by to nie było samobójstwo.{83} Ponad dwadzieścia lat później rząd Turyngii powołał niezależną grupę, która przejrzała akta od nowa. Według dokumentów Stasi wszystko stało się w „pokoju 121”. Na planach budynku pod tym numerem była klatka schodowa. Protokół techników sporządzono tydzień po fakcie i opatrzono wcześniejszą datą, a ślady na rurze pod sufitem nie pasowały do koszuli.{83}",
+    {
+     "cytat": "Przecież ci, którzy przy tym byli, wiedzą. Czterech różnych ludzi zeznało w prokuraturze: to ja pierwszy go zdjąłem.",
+     "kto": "Renate Ellmenreich, dawna partnerka Domaschka, 2019 r. Tłumaczenie z niemieckiego, skrócone{83}"
+    },
+    "Roland Jahn, przyjaciel zmarłego, który potem kierował urzędem do spraw akt, był ostrożniejszy. Mówił, że wolno powiedzieć tylko tyle: ktoś stracił życie w niewyjaśnionych okolicznościach. Tezy bez dowodów uważał za przedwczesne.{83}",
+    "Ukarano funkcjonariuszy za co innego. W 2000 roku dostali grzywny za bezprawne pozbawienie wolności.{82}{83} Pastor Walter Schilling radził, żeby nie pytać najpierw, jak Domaschk zginął, tylko gdzie. Umarł w areszcie Stasi, i odpowiadali za to jej ludzie.{83}"
+   ]
+  },
+  {
+   "id": "zima",
+   "tytul": "Ręce do góry, maszyny stop",
+   "tresc": [
+    "Czternastoletni Tim Eisenlohr przywiózł do piwnicy przy berlińskim kościele Zionskirche lampki z rodzinnego składziku. Znalazł tam Bibliotekę Ekologiczną, prowadzoną przez młodych ludzi na własną rękę. Od 1986 roku pastor Hans Simon użyczał im tego miejsca. Można było pożyczyć książki, których nie dawano w państwowych bibliotekach. W zamkniętym pokoju stały maszyny drukarskie.{84}{85}",
+    "Drukowano tam „Umweltblätter”, gazetkę „tylko do użytku kościelnego”, więc formalnie legalną. Stasi polowała jednak na inne pismo, „Grenzfall”, które żadnej ochrony nie miało. Donosiciel zapowiedział, że właśnie tej nocy będzie się je odbijać. Według dawnych funkcjonariuszy akcję zarządził osobiście Mielke. Nazwano ją „Pułapką”.{84}",
+    "Plan zepsuł Tim. Nie poszedł do domu, a dorośli nie chcieli zaczynać nielegalnego druku przy dziecku. Odkładali go z godziny na godzinę. W nocy z 24 na 25 listopada 1987 roku do piwnicy wbiegło ze dwudziestu uzbrojonych ludzi. Krzyczeli: „Ręce do góry! Maszyny stop!”.{84}{85} Z magnetofonu leciała piosenka „Żadnej władzy dla nikogo”. Matryce „Grenzfallu” leżały obok, ale z maszyny wychodziły „Umweltblätter”. Maszyna, która cały wieczór się zacinała, wydrukowała je do końca i zatrzymała się sama.{85}",
+    {
+     "h": "Świece i telewizja"
+    },
+    "Zatrzymano siedem osób, razem z Timem. Przesłuchiwano go od drugiej w nocy do wpół do dziesiątej rano. Oświadczył, że na resztę pytań odpowie, gdy porozmawia z ojcem, który jest prawnikiem.{85}",
+    "O wpół do piątej mówiło już o tym zachodnie radio. W kościele zaczęły się czuwania ze świecami, a z dachu spuszczono transparent. Gdy zatrzymano uczestników, ktoś zadzwonił do Berlina Zachodniego. Dwie minuty później mówił o tym dziennik telewizyjny.{85} 28 listopada zwolniono ostatnich więźniów.{84} Stasi chciała zniszczyć bibliotekę, a rozsławiła ją w całym kraju.",
+    {
+     "h": "Artykuł 27"
+    },
+    "Dwa miesiące później Vera Lengsfeld wzięła transparent z cytatem z konstytucji i poszła na państwową demonstrację. Celowo szła sama, żeby nie zarzucono jej udziału w zbiegowisku. I tak ją o to oskarżono, bo rozważała, czy nie wciągnąć innych. Tak opisywała to po latach.{7}",
+    "Miała za sobą niezwykłą drogę. Jej ojciec był oficerem Stasi i stracił stanowisko, choć próbował ją powstrzymać. Ona sama w 1983 roku straciła pracę w Akademii Nauk.{7}{8} Po miesiącu w Hohenschönhausen wypchnięto ją z kraju. Później wyrzucono ze szkoły jej najstarszego syna. Al Jazeera pisze, że władze liczyły, iż chłopiec wyjedzie wtedy do matki.{8}",
+    "W 1991 roku zadzwonił znajomy redaktor. Uprzedził, że nazajutrz jego tygodnik ujawni jeszcze jednego donosiciela. Był nim jej mąż, Knud Wollenberger. Przez lata opowiadał oficerom nawet o rozmowach przy rodzinnym stole. Dziesięć lat po rozwodzie napisał do niej z prośbą o przebaczenie. Przebaczyła mu.{7}"
+   ]
+  },
+  {
+   "id": "wywiad",
+   "tytul": "Człowiek bez twarzy",
+   "tresc": [
+    "Wywiad zagraniczny Stasi nazywał się Główny Zarząd A, w skrócie HV A. Zaczynał w 1951 roku od dwunastu ludzi. W 1989 roku miał ich 4778, razem z tymi, którzy działali pod przykryciem, podaje leksykon archiwum.{87}",
+    "Od 1953 roku kierował nim Markus Wolf. Był synem pisarza Friedricha Wolfa, który w 1933 roku wyjechał z rodziną z Niemiec. Markus dorastał w Moskwie, pracował w radiu i jako reporter relacjonował proces norymberski.{86} Zachodnie służby przez dziesięciolecia nie wiedziały, jak wygląda. Nazywały go „człowiekiem bez twarzy”.{88}",
+    {
+     "h": "Mężczyzna na przystanku"
+    },
+    "Wolfa rozsławili „Romeo”. Pomysł był czysto praktyczny. Po wojnie w zachodnioniemieckich urzędach pracowało wiele samotnych kobiet. Wolf uważał, że jedna z nich, na właściwym miejscu, dostarczy więcej niż dziesięciu dyplomatów. CIA, która opisała tę metodę na swojej stronie, podaje, że odrzucano 99 procent kandydatów. Zostawali mężczyźni uprzejmi, wykształceni i między 25. a 35. rokiem życia. Dostawali papiery zmarłych albo emigrantów. Mieli też zakaz ożenku, bo narzeczonego urzędniczki sprawdzałby kontrwywiad.{88}",
+    "Pierwszy, kryptonim „Felix”, wystawał na przystanku autobusowym przy urzędzie kanclerskim, aż poznał sekretarkę nazwaną „Normą”. Zamieszkali razem i naprawdę się w niej zakochał. Po kilku latach centrala odwołała go z dnia na dzień, bo groziła mu wpadka. Norma wróciła z pracy do pustego mieszkania i nigdy się nie dowiedziała, z kim żyła. Innej kobiecie, gorliwej katoliczce, dokuczały wyrzuty sumienia. Podstawiono jej więc fałszywego księdza, który ją rozgrzeszył i zachęcił do dalszej pracy.{88}",
+    "Do 1987 roku w Niemczech Zachodnich wykryto 58 sekretarek pracujących dla wschodu.{90} Nie wszystkie uwiódł mężczyzna. Johanna Olbrich podszyła się pod inną kobietę, Sonję Lüneburg, i zatrudniła się w partii FDP.{90} Miłosne historie przesłaniają zresztą codzienność wywiadu. Najwięcej agentów, 39 procent, wykradało wiedzę z przemysłu i laboratoriów. Dwie trzecie pracowało z przekonania, twierdzi bpb.{90}",
+    {
+     "h": "Ucieczka Stillera i strach"
+    },
+    "W 1979 roku oficer Werner Stiller, fizyk z wydziału nauki i techniki, uciekł na Zachód. Od trzech lat miał kontakt z zachodnioniemieckim wywiadem. To, co opowiedział o budowie HV A, poważnie uszkodziło jej sieć.{94} Po jego ucieczce podejrzewano wszystkich. Padło na Wernera Teskego, doktora ekonomii, który od 1971 roku służył w HV A. Trzymał w domu tajne papiery, bo kiedyś zastanawiał się, czy nie sprzedać ich Zachodowi. Zrezygnował i nikomu niczego nie przekazał. Aresztowano go we wrześniu 1980 roku.{93}",
+    "Skazano go na tajnej rozprawie za szpiegostwo, którego nie popełnił. 26 czerwca 1981 roku zabito go strzałem w kark. Była to ostatnia kara śmierci, jaką orzeczono i wykonano w NRD. W 1998 roku sędziego i prokuratora skazano za zabójstwo i nagięcie prawa, podaje leksykon archiwum.{93}",
+    "Wolf odszedł na emeryturę w 1986 roku. Po zjednoczeniu uciekł do Związku Radzieckiego, ale po roku wrócił. Sąd skazał go za zdradę, lecz wyrok uchylono. W 1997 roku dostał dwa lata w zawieszeniu za pozbawienie wolności, przymus i uszkodzenie ciała.{86}"
+   ]
+  },
+  {
+   "id": "kanclerz",
+   "tytul": "Szpieg obok kanclerza",
+   "tresc": [
+    "Günter i Christel Guillaume przeprowadzili się w 1956 roku do Frankfurtu nad Menem jako rzekomi uciekinierzy z NRD. Oboje wstąpili do partii socjaldemokratycznej, SPD. On piął się wytrwale: działacz, organizator kampanii ministra, wreszcie urzędnik. W 1970 roku dostał pracę w urzędzie kanclerskim, a dwa lata później odpowiadał tam za kontakty kanclerza Willy’ego Brandta z partią.{91}",
+    {
+     "obraz": {
+      "plik": "guillaume.jpg",
+      "alt": "Brandt siedzi przy stole, nad nim nachyla się mężczyzna w okularach",
+      "podpis": "Günter Guillaume (z prawej, pochylony) i kanclerz Willy Brandt na zjeździe SPD w Düsseldorfie, pierwsza połowa lat siedemdziesiątych.{119}"
+     }
+    },
+    "Kontrwywiad zaczął go obserwować w maju 1973 roku, ale nie odsunął od tajemnic.{92} Aresztowano go w Bonn 24 kwietnia 1974 roku. Brandt ustąpił 6 maja.{90}{91}{92} Guillaume dostał trzynaście lat, jego żona osiem. Wrócili w 1981 roku, a Stasi nakręciła o nich dwugodzinny film „Zadanie wykonane”.{91}",
+    "Zadanie poszło jednak znacznie gorzej, niż mówił film. Brandt prowadził politykę zbliżenia ze Wschodem i jego upadek zaszkodził samej NRD.{91} Archiwum przejrzało ocalałe zapisy i oceniło, że Guillaume nie był źródłem najwyższej klasy. W ciągu prawie pięciu lat przekazał niewiele ponad czterdzieści informacji. Sama Stasi doszła do wniosku, że sprawa szpiega była „tylko zewnętrznym powodem” dymisji, bo kanclerz i tak tracił poparcie.{91}",
+    {
+     "h": "Kupiony głos"
+    },
+    "Dwa lata wcześniej ta sama Stasi Brandta uratowała. W 1972 roku opozycja próbowała go odwołać, ale przegrała głosowanie. Bpb uważa za dowiedziony jeden przypadek przekupstwa: poseł Julius Steiner wstrzymał się od głosu za 50 tysięcy marek z kasy Stasi. O drugim głosie krążą domysły.{90} Archiwum Akt Stasi pisze bez zastrzeżeń o dwóch kupionych posłach.{91}",
+    {
+     "h": "Puszka po piwie"
+    },
+    "Cenniejszy był ktoś, o kim gazety nie wiedziały. Student ekonomii Rainer Rupp zgodził się na współpracę w 1969 roku. Początkowo powiedziano mu, że chodzi o tropienie nazistów. Ożenił się z Brytyjką, która pracowała w NATO. Od 1977 roku pracował tam sam.{89}",
+    "Jako „Topas” fotografował dokumenty miniaturowym aparatem. Mikrofilmy przekazywał kurierom w odkręcanej puszce po piwie. Do NRD trafiły od niego 1064 informacje, które niemal tego samego dnia oglądało KGB. Były wśród nich papiery z najwyższą klauzulą tajności w NATO i coroczna analiza sił Układu Warszawskiego. Wylicza je Helmut Müller-Enbergs, badacz dziejów HV A.{89}",
+    "Czasem można przeczytać, że Rupp uspokoił Moskwę jesienią 1983 roku, gdy wzięła ona manewry NATO za przygotowania do ataku. Müller-Enbergs pisze, że wpływu tych meldunków nie da się jeszcze ostatecznie ocenić.{89} Agenta odkryto dopiero w 1993 roku, po analizie kartoteki wywiadu, i skazano na dwanaście lat.{90}"
+   ]
+  },
+  {
+   "id": "terror",
+   "tytul": "Goście z cudzym życiorysem",
+   "tresc": [
+    {
+     "ramka": "Uwaga",
+     "tekst": [
+      "W tym rozdziale jest mowa o zamachach i próbie otrucia człowieka."
+     ]
+    },
+    "W Berlinie-Marzahn, w dzielnicy bloków, mieszkała z mężem i synkiem Ingrid Becker. Mąż wiedział o niej tylko tyle, ile sama powiedziała. 6 czerwca 1990 roku przyszła policja. Ingrid Becker okazała się Susanne Albrecht, poszukiwaną za udział w zabójstwie bankiera Jürgena Ponto.{96}{97}",
+    "Albrecht należała do Frakcji Czerwonej Armii, RAF, zachodnioniemieckiej grupy terrorystycznej, która zabiła ponad trzydzieści osób.{96} W 1980 roku dziesięcioro zmęczonych członków RAF chciało zniknąć. Stasi dała im w NRD schronienie, dokumenty, pracę i mieszkania. Musieli wymyślić sobie życiorysy. Podawali zagraniczne miejsca urodzenia i martwych rodziców, żeby nikt nie mógł niczego sprawdzić.{96}{97}",
+    "W zamian byli pilnowani jak wszyscy, a nawet dokładniej. Czytano ich listy, zakładano podsłuch, a doniesienia składało do dwudziestu informatorów. Niektórzy sami zaczęli donosić na sąsiadów. Gdy zachodnia telewizja pokazała list gończy i zrobiło się niebezpiecznie, Silke Maier-Witt, pielęgniarka w Erfurcie, dostała drugi zmyślony życiorys.{97}",
+    {
+     "h": "Wydział do spraw terroru"
+    },
+    "Od 1975 roku zajmował się tym osobny wydział, numer XXII. Miał obserwować terrorystów, a zarazem dopilnować, żeby nie zwrócili się przeciw NRD. Pozwalano im więc przejeżdżać przez kraj. Zdaniem archiwum RAF i grupę terrorysty o pseudonimie „Carlos” Stasi przez jakiś czas wręcz ochraniała.{95} Na początku lat osiemdziesiątych czynni członkowie RAF ćwiczyli w NRD strzelanie z granatnika. Czy to miało przygotować konkretny zamach, pozostaje niejasne, pisze Harald Bergsdorf.{97}",
+    "W sprawie zamachu na francuskie centrum Maison de France w Berlinie Zachodnim w 1983 roku sąd zajął jednak stanowisko. Oficera Stasi skazano za pomoc w morderstwie. Trafił za to do więzienia, co wśród jej funkcjonariuszy było wyjątkiem.{98}",
+    {
+     "h": "Kotlety w Izraelu"
+    },
+    "Wolfgang Welsch pomagał ludziom uciekać z NRD. W 1981 roku pojechał na urlop do Izraela z przyjacielem. Ten dosypał do mielonych kotletów związku talu, silnej trucizny. Działał na polecenie Stasi. Nie była to jedyna próba. Welsch przeżył wszystkie, a niedoszły zabójca trafił do więzienia za potrójne usiłowanie morderstwa.{90}{98}"
+   ]
+  },
+  {
+   "id": "polska",
+   "tytul": "Sąsiad, któremu nie ufano",
+   "tresc": [
+    "Oficjalnie Stasi i polska Służba Bezpieczeństwa były sojusznikami. W 1975 roku podpisały umowę o współpracy. Polacy wyłapywali na swoich granicach mniej więcej dwudziestu uciekinierów z NRD rocznie i ich oddawali.{99} Razem śledzili zachodnie ambasady i Kościoły. Zarazem obie służby szpiegowały siebie nawzajem i zakładały podsłuch w swoich placówkach. Gdy Polacy przyłapali Stasi na werbowaniu obywatela PRL, musiała oficjalnie przepraszać.{99}",
+    {
+     "h": "Mielke pisze o Polsce"
+    },
+    "Strajki z sierpnia 1980 roku wywołały w Berlinie Wschodnim alarm. Już we wrześniu Stasi otworzyła w Polsce stałą placówkę, Grupę Operacyjną Warszawa. 9 października Mielke rozesłał list, w którym nakazał sprawdzić, kto z donosicieli ma w Polsce znajomych.{100} Szukano ich wszędzie. Pewien człowiek dostał polecenie, żeby odnowić znajomości z obozu koncentracyjnego.{101}",
+    "Wschodnioniemiecki dziennikarz przeprowadził już 4 października krótki wywiad z Lechem Wałęsą, z własnej inicjatywy. Dopiero potem dał jego zapis i zdjęcia Stasi, a w maju 1981 roku podpisał zobowiązanie jako „Josef”. Bywał gościem na posiedzeniach gdańskiej „Solidarności” i miał się dowiedzieć, jak związek zachowa się w razie aresztowań. We Wrocławiu działał fizyk z NRD, sam członek „Solidarności”, w aktach „Detlef Schröder”. Opisał ich Filip Gańczak z Instytutu Pamięci Narodowej.{100}",
+    {
+     "h": "Ilu ich było"
+    },
+    "O tej siatce krążyły przesadzone opowieści. Pisano o ponad pięciuset ludziach w Polsce. Tytus Jaskułowski, który zbadał te akta, ostrzega przed takimi rachunkami. Większość stanowili obywatele NRD, którzy przyjeżdżali na przykład na wakacje. Na stałe mieszkało w Polsce kilkudziesięciu.{100} Bpb szacuje całą siatkę na 50–100 osób, leksykon archiwum na 150. Ten drugi podaje też dwudziestu oficerów w kilku miastach.{99}{102}",
+    "Nawet na poczcie w NRD zmieniły się wymagania. Od 1980 roku wśród języków potrzebnych przy czytaniu listów był polski, bo wyłapywano wiadomości o „Solidarności”.{76}",
+    {
+     "h": "Raporty na zamówienie"
+    },
+    "Meldunki roiły się od szczegółów i omijały najważniejsze. Jaskułowski, współwydawca raportów Stasi o Polsce, zauważa, że podawano liczby zatrzymanych i opisywano zamieszki, ale nikt nie próbował zastanowić się, dlaczego „Solidarność” w ogóle powstała. Takie pytanie szybko doprowadziłoby do samego ustroju.{101} Autorzy pisali to, co kierownictwo chciało przeczytać.{99}{101}",
+    "Polski wywiad oceniał sytuację trzeźwiej. W marcu 1987 roku jego człowiek w Berlinie Wschodnim przesłał szyfrogram z rozmowy z ważnym oficerem HV A. Rozmówca twierdził, że ekipa Honeckera kurczowo trzyma się starych metod. Bez zmian odgórnych, ostrzegał, nacisk przyjdzie z dołu.{99}"
+   ]
+  },
+  {
+   "id": "jesien",
+   "tytul": "Wczesne pukanie do drzwi",
+   "tresc": [
+    "Jesienią 1989 roku tysiące ludzi uciekały z NRD przez Węgry i Czechosłowację, a władza szykowała obchody czterdziestolecia państwa. Dzień po uroczystościach, 8 października, Mielke postawił cały aparat w gotowości. Kazał przygotować listy osób, które w razie potrzeby można szybko aresztować.{103}",
+    "Nazajutrz w Lipsku wyszło na ulice około 70 tysięcy ludzi. Demonstrację zamierzano rozbić. Miejscowi szefowie przestraszyli się jednak tłumu i czekali na rozkaz z Berlina. Stamtąd nic nie przychodziło, bo w kierownictwie partii szykowano właśnie odsunięcie Honeckera. Przełomem, pisze archiwum, stał się właśnie ten wieczór bez strzałów.{103}",
+    {
+     "h": "Koniec Mielkego"
+    },
+    "7 listopada ustąpił cały rząd, a z nim Mielke.{41}{104}{105} Sześć dni później po raz jedyny przemówił przed parlamentem. Zapewnił posłów, że kocha wszystkich ludzi, a oni wybuchnęli śmiechem.{105} Podwładni byli przerażeni. W powiatowym Gardelegen funkcjonariusze zapisali: „Nie jestem już gotów dawać sobą dowodzić towarzyszowi Mielkemu”. Ministerstwo dostało nową nazwę, Urząd Bezpieczeństwa Narodowego, i podlegało odtąd rządowi, a nie partii.{104}",
+    "Zanim odszedł, kazał ograniczyć zasoby akt w powiatach, bo spodziewał się szturmu. Zaczęło się masowe niszczenie.{104} Niszczarki się przegrzewały, więc papier darto rękami, pisze Bästlein.{31} 4 grudnia oficer Frank Lomtscher opowiedział w radiu, co widział: akta wnoszone do kotłowni.{106}",
+    {
+     "h": "Trabantem po Erfurcie"
+    },
+    {
+     "mapa": "nrd",
+     "podpis": "Miasta, w których 4 grudnia 1989 r. zajęto urzędy Stasi, i centrala w Berlinie. Granice z końca 1989 r.{28}{106}"
+    },
+    "Tego samego dnia, tuż po szóstej rano, do drzwi Gabriele Stötzer w Erfurcie zadzwoniły dwie znajome, Kerstin Schön i Sabine Fabian. Poprzedniego wieczoru usłyszały w telewizji, że w Berlinie palą akta. Zaproponowały, żeby zająć miejscowy urząd Stasi. Plan był grzeczny: najpierw burmistrz, potem partia, prasa i prokurator, żeby nikt nie nazwał ich przestępcami.{27}",
+    "Fabian objeżdżała trabantem zakłady i wszędzie powtarzała to samo: „Zajmujemy dziś Stasi i byłoby miło, gdybyście się przyłączyli”. O ósmej kilka kobiet weszło na posiedzenie rady miasta. Osiemnastu radnych milczało. Gdy urzędnik zadzwonił do Stasi, usłyszał, że każdy, kto przyjdzie, zostanie aresztowany. Stötzer spędziła już w tym budynku pięć miesięcy. Odpowiedziała, że w takim razie dadzą się aresztować.{27}",
+    "Około dziesiątej wpuszczono dziesięć osób na rozmowę i słuch o nich zaginął. Wtedy Schön i Tely Büchner, która była w ciąży, przeszły tylnym wejściem obok dwóch żołnierzy z pistoletami maszynowymi. Za nimi ruszyli inni. Büchner widziała w oczach wartowników, że sami nie wiedzą, co robić.{27} Szef urzędu Josef Schwarz zameldował potem Berlinowi o „gwałtownym” wtargnięciu. Archiwum zaznacza, że przesadził i że nikt nie użył siły.{106} W Lipsku negocjowano całe popołudnie, a wieczorem do urzędu weszło około trzydziestu osób. Czekający na ulicy demonstranci przyjęli to z radością.{108}",
+    "W Erfurcie wśród wpuszczonych był donosiciel. Stötzer rozpoznała go później w aktach. Stasi najpewniej zadzwoniła po niego do apteki, w której pracował. Nazajutrz gazeta wydrukowała jego zdjęcie z podpisem „krytyczne oko ruchu obywatelskiego”.{27} Marianne Birthler, która później kierowała urzędem do spraw akt, przypomina o mniej znanym mieście. W Rathenow mieszkańcy zablokowali urząd Stasi kilka minut wcześniej niż w Erfurcie.{109}"
+   ]
+  },
+  {
+   "id": "styczen",
+   "tytul": "Kto otworzył bramę",
+   "tresc": [
+    "8 stycznia 1990 roku dwaj wysłannicy rządu tłumaczyli się przed Okrągłym Stołem, przy którym zasiadały stare władze i opozycja. O centralnym komputerze Stasi potrafili powiedzieć tylko tyle, że stoi w Berlinie. Opozycja wyszła z sali.{107} W powiatach i okręgach urzędy były już zajęte, a w centrali nadal pracowano. Nowe Forum wezwało więc na 15 stycznia na demonstrację i poprosiło, żeby przynieść wapno i cegły.{107}",
+    "Tego dnia w południe do bramy zadzwoniła grupa z komitetów obywatelskich z całego kraju. Wpuszczono ją od razu. Pracownikom kazano wcześniej wyjść do domu, a zostali tylko ci, którzy mieli udzielać wyjaśnień. W środku spokojnie rozmawiano o przekazaniu budynków. Na zewnątrz zebrały się tysiące ludzi, którzy nic o tym nie wiedzieli.{107}",
+    "Około siedemnastej tłum napierał na bramę tak mocno, że mogło dojść do nieszczęścia. Archiwum Akt Stasi podaje, że katolicki ksiądz Martin Montag z Suhl, jeden z negocjatorów, powiedział policjantowi, żeby otworzył.{107} Bästlein pisze, że po rozmowie z Montagiem polecenie wydał major policji Rögner. Bpb uważa rzecz za niewyjaśnioną.{31}{32} Porządkowi Nowego Forum byli zaskoczeni nie mniej niż reszta.{107}",
+    {
+     "obraz": {
+      "plik": "szturm.jpg",
+      "alt": "Tłum ludzi pod dachem budynku, nad nimi transparent po niemiecku",
+      "podpis": "Mieszkańcy Berlina w centrali Stasi, styczeń 1990 r.{46}"
+     }
+    },
+    {
+     "h": "Czyj to był sukces"
+    },
+    "Trzy dni później premier Hans Modrow kazał rozwiązać Stasi całkowicie, bez następców.{107} Bästlein ocenia ten dzień chłodno. Tłum poszedł za światłem do budynku zaopatrzenia, a drzwi wywiadu z napisem „Wstęp wzbroniony” uszanował. Potem wielkiego terenu pilnowało na jednej zmianie siedmiu policjantów. Ciężarówki sprawdzano od czasu do czasu, a dawni pracownicy wchodzili, jak chcieli.{31}",
+    "Część strat spowodowali ludzie dobrej woli. Okrągły Stół kazał zniszczyć taśmy magnetyczne z danymi milionów osób, żeby nikt już ich nie użył. Zrobiono to na oczach kamer.{107}{112} Grupa robocza Okrągłego Stołu pozwoliła też wywiadowi rozwiązać się samemu. Jego oficerowie zniszczyli niemal wszystkie swoje akta.{91}{107}",
+    {
+     "h": "Kuchenny plan"
+    },
+    "Latem 1990 roku politycy z obu państw niemieckich woleli akta zamknąć. Premier Lothar de Maizière ostrzegał, że po ich otwarciu dojdzie do „mordu i zabójstwa”.{33}{112} W sierpniu dwaj działacze, Christian Halbrock i Stephan Konopatzky, uradzili przy kuchennym stole, że trzeba zająć archiwum. Konopatzky pracował już w dawnej centrali, przy jej likwidacji.{34}",
+    "Poszli tam 4 września. Jeden z uczestników przytrzymał drzwi drewnianym klinem i wszedł cały tłumek. Okazało się, że przejście do archiwum jest zamknięte. Utknęli w zwykłych biurach, co rozzłościło Bärbel Bohley.{34} Z okien wywiesili hasło: „Akta należą do nas”.{33} Wystarczyło. Po tygodniu ogłosili głodówkę, a po dwudziestu czterech dniach do traktatu zjednoczeniowego dopisano to, czego chcieli.{33}{35}",
+    "Tego samego 28 września parlament NRD kłócił się o listę 56 osób spośród posłów i ministrów, które Stasi prowadziła jako donosicieli. Wyłączono kamery i mikrofony. Marianne Birthler, która siedziała na sali, zapamiętała, że jeden z posłów próbował wyrwać kartkę drugiemu, gdy ten zaczął czytać. Nazwiska i tak padły.{109}"
+   ]
+  },
+  {
+   "id": "akta",
+   "tytul": "Czytelnia",
+   "tresc": [
+    "2 stycznia 1992 roku pierwsi ludzie usiedli nad własnymi teczkami. Prawo do tego dawała ustawa, która weszła w życie cztery dni wcześniej.{111} Urzędem do spraw akt kierował Joachim Gauck, pastor z Rostocku. Zaczynał w październiku 1990 roku z pięćdziesięcioma dwoma pracownikami. W samym 1992 roku wpłynęło ponad 520 tysięcy wniosków. W szczytowym okresie zatrudniał prawie 3200 osób, podaje archiwum.{111}",
+    {
+     "obraz": {
+      "plik": "jahn-akta.jpg",
+      "alt": "Wąskie przejście między wysokimi regałami pełnymi pomarańczowych teczek, w głębi stoi mężczyzna",
+      "podpis": "Roland Jahn, trzeci i ostatni szef urzędu, między teczkami donosicieli, 2016 r.{121}"
+     }
+    },
+    {
+     "h": "Co było w środku"
+    },
+    "Petra Riemann, córka znanego aktora, przeczytała, jak ojciec streszczał rozmowy z rodzicami jej koleżanek. Opisał też krewnego żony z Zachodu, Peera Steinbrücka, późniejszego ministra finansów. Robił to przez trzydzieści lat. O swojej przeszłości nie chciał z córką rozmawiać i zerwali kontakt.{12}",
+    "Teczka mogła jednak także oczyścić. Bpb wymienia dwa pytania, z którymi ludzie przychodzili do czytelni: kto mnie zdradził i kto mnie nie zawiódł. Nikt nie wiedział z góry, którą odpowiedź znajdzie.{112}",
+    {
+     "h": "Praca i przeszłość"
+    },
+    "Teczki służyły też do sprawdzania urzędników, posłów i sędziów. Złożono ponad 1,7 miliona takich zapytań. Wynik zależał od pracodawcy. W latach dziewięćdziesiątych w policji nadal służyło około 1500 dawnych ludzi Stasi. Kilkudziesięciu pilnowało nawet samego urzędu Gaucka, o czym opinia publiczna dowiedziała się dopiero w 2006 roku.{112}",
+    {
+     "h": "Worki"
+    },
+    "Po niszczeniu zostało około 16 tysięcy worków podartego papieru. Od lat dziewięćdziesiątych archiwiści składają te strzępy ręcznie.{37} Program komputerowy, który miał ich wyręczyć, poradził sobie z dwudziestoma trzema workami. Potem jego twórcy i państwo spotkali się w sądzie. Instytut żądał 1,23 miliona euro, a w 2024 roku zgodził się na 470 tysięcy.{37}",
+    "Najdziwniejszą drogę przebyła kartoteka wywiadu. Jej kopia na mikrofilmach znalazła się w rękach CIA. Amerykanie oddali Niemcom dane w latach 1999–2003, na 381 płytach. Zbiór nazwano „Rosenholz”. Obejmuje 280 tysięcy osób, ale sam wpis nikogo nie obciąża. Wywiad notował każdego, kto był dla niego ważny, a powodu na karcie z nazwiskiem nie podawał.{110}",
+    "W 2021 roku akta przejęło Archiwum Federalne, a osobny urząd przestał istnieć. Prawo czytania pozostało.{37}{111} Do końca 2025 roku obywatele złożyli prawie 3,5 miliona wniosków.{36}"
+   ]
+  },
+  {
+   "id": "pamiec",
+   "tytul": "Wyroki, legendy i jeden film",
+   "tresc": [
+    "W październiku 1993 roku berliński sąd skazał Mielkego na sześć lat za zabójstwo dwóch policjantów w 1931 roku.{3}{5}{41} Nie przesądziło to wszystkich wątpliwości. Bästlein zaznacza, że nie wiadomo na pewno, czy sam strzelał, czy tylko pomagał.{3} Zwolniono go przed czasem, w 1995 roku.{3}{41} Oskarżono go też o czyny popełnione na czele Stasi, ale te procesy nie doszły do skutku, bo lekarze uznali go za zbyt chorego. Ostatecznie umorzono je w 1998 roku.{3}{98} Zmarł dwa lata później w domu opieki. Na pogrzebie ostatni szef uczelni Stasi zapewniał, że towarzysze zawsze będą czcić jego życie i walkę.{3}",
+    {
+     "h": "Osiemdziesięciu siedmiu skazanych"
+    },
+    "W latach dziewięćdziesiątych za przestępstwa popełnione dla Stasi oskarżono 251 osób, w tym 182 funkcjonariuszy. Skazano 87, prawie zawsze na karę w zawieszeniu albo grzywnę. Do więzienia poszły trzy osoby. Tak zestawia to Georg Herbstritt w leksykonie archiwum.{98}",
+    "Tłumaczy to kilkoma powodami. Karać można było tylko za to, co i w NRD uchodziło za przestępstwo. Wiele spraw się przedawniło. Otwieranie listów było według tamtego prawa karalne tylko dla pocztowców. Mała liczba wyroków, zaznacza Herbstritt, nie oznacza więc małej liczby krzywd. Ponad 100 tysięcy ludzi uzyskało w tym czasie rehabilitację.{98}",
+    {
+     "h": "Trucizna, której szukano"
+    },
+    "Trzej znani opozycjoniści, wśród nich Fuchs, zmarli na raka w odstępie dwóch lat. Podejrzewano, że w areszcie celowo ich napromieniowano. Badacze z urzędu Gaucka nie znaleźli na to dowodu.{113}{114} Natrafili jednak na akcję „Chmura”. Stasi znakowała substancjami promieniotwórczymi dokumenty, pieniądze i samochody, żeby potem śledzić, gdzie trafiają. Godziła się na to, że komuś to zaszkodzi. Policzono około stu takich przypadków w latach siedemdziesiątych i 30–50 w następnej dekadzie, pisze „Deutsches Ärzteblatt”.{113}{114}",
+    {
+     "h": "Dobry kapitan z filmu"
+    },
+    "W 2006 roku do kin trafiło „Życie na podsłuchu”. Kapitan Stasi podsłuchuje dramatopisarza, wzrusza się i zaczyna go chronić. Film dostał Oscara, a wniosków o wgląd do teczek zaczęło znów przybywać.{112}{116}{117} Brytyjski historyk Timothy Garton Ash miał w Stasi własną teczkę, liczącą 325 stron.{116} W kinie miał ochotę zawołać:",
+    {
+     "cytat": "Nie! Tak naprawdę nie było. To wszystko jest zbyt barwne, romantyczne, nawet melodramatyczne. W rzeczywistości było dużo bardziej szare, tandetne i banalne.",
+     "kto": "Timothy Garton Ash, „The New York Review of Books”, 2007 r. Tłumaczenie z angielskiego{116}"
+    },
+    "Dodał jednak, że film ma prawo być filmem. Przekazuje część prawdy ludziom, którzy inaczej by jej nie poznali.{116} Ostrzej ocenił go Hubertus Knabe, wtedy szef muzeum w Hohenschönhausen. Bał się, że młodzi uznają Stasi za schronienie dla cichych buntowników.{117} Krytyk na stronie bpb nazwał fabułę baśnią, która słucha raczej Hollywoodu niż historii.{115}",
+    "Władza NRD wiedziała zresztą, co potrafi ekran. W latach siedemdziesiątych telewizja nadawała z inicjatywy Stasi serial „Das unsichtbare Visier” o dzielnym wywiadowcy. Oglądała go połowa widowni. Aktor Armin Mueller-Stahl, który grał główną rolę, podpisał list w obronie Biermanna. Serial został bez gwiazdy, a Stasi zainteresowała się odtwórcą własnego bohatera.{115}"
+   ]
+  }
+ ],
+ "ludzie": {
+  "tytul": "Najważniejsi ludzie",
+  "osoby": [
+   {
+    "imie": "Erich Mielke",
+    "kto": "minister bezpieczeństwa państwowego 1957–1989",
+    "tekst": "Budował tajną policję od 1945 roku.{41}{48} W urzędzie ministra spędził trzydzieści dwa lata, dłużej niż obaj poprzednicy razem.{3}{41} 3 grudnia 1989 roku partia go wykluczyła, a cztery dni później trafił do aresztu.{41} Ostatnie lata spędził w bloku w dzielnicy Hohenschönhausen.{3}"
+   },
+   {
+    "imie": "Markus Wolf",
+    "kto": "szef wywiadu zagranicznego HV A 1953–1986",
+    "tekst": "Dorastał w Moskwie i miał radzieckie obywatelstwo. Po odejściu ze służby pisał książki.{86} W grudniu 1989 roku oficer Stasi, który ujawnił w radiu niszczenie akt, powołał się na jego żądanie, by odciąć dawnych szefów od dokumentów.{106} Zmarł w 2006 roku.{86}"
+   },
+   {
+    "imie": "Walter Linse",
+    "kto": "prawnik porwany z Berlina Zachodniego",
+    "tekst": "Pomagał uciekinierom ze Wschodu i zbierał informacje o bezprawiu w NRD.{55} Stracony w Moskwie w 1953 roku.{21}{57} Spór o jego pracę w czasach nazizmu wybuchł pół wieku później.{57}"
+   },
+   {
+    "imie": "Karl Wilhelm Fricke",
+    "kto": "dziennikarz",
+    "tekst": "Porwany w 1955 roku. Na jego nakazie aresztowania widnieje podpis Mielkego.{45} Po czterech latach więzienia wrócił do zawodu i opisywał represje w NRD.{20}"
+   },
+   {
+    "imie": "Jürgen Fuchs",
+    "kto": "pisarz i psycholog",
+    "tekst": "Po 1990 roku pracował w urzędzie do spraw akt. Zaprotestował, gdy okazało się, że zatrudniono tam dawnych ludzi Stasi.{24} Swoje przesłuchania opisał w książce.{7}"
+   },
+   {
+    "imie": "Ulrike Poppe",
+    "kto": "działaczka opozycji",
+    "tekst": "Współzałożycielka grupy Kobiety dla Pokoju. Zasiadała przy Okrągłym Stole. W latach 2009–2017 zajmowała się w Brandenburgii skutkami dyktatury i pomocą dla poszkodowanych.{80}"
+   },
+   {
+    "imie": "Matthias Domaschk",
+    "kto": "robotnik z Jeny",
+    "tekst": "Działał w grupach młodzieżowych przy Kościele. Latem 1980 roku pojechał autostopem do Gdańska, żeby zobaczyć strajk.{82} Zginął w areszcie w Gerze, gdy miał 23 lata.{82}{83}"
+   },
+   {
+    "imie": "Vera Lengsfeld",
+    "kto": "działaczka praw obywatelskich",
+    "tekst": "W 1990 roku weszła do parlamentu. Oprowadzała później wycieczki po areszcie, w którym siedziała.{7} Al Jazeera cytuje jej zdanie, że nie ma przebaczenia bez skruchy.{8}"
+   },
+   {
+    "imie": "Gabriele Stötzer",
+    "kto": "pisarka i artystka z Erfurtu",
+    "tekst": "Od 1984 roku należała do niezależnej grupy artystek. Z jej relacji pochodzi większość tego, co tu piszemy o zajęciu urzędu w Erfurcie.{27}"
+   },
+   {
+    "imie": "Petra Riemann",
+    "kto": "córka donosiciela",
+    "tekst": "O drugim życiu ojca dowiedziała się po latach i napisała o tym książkę. Poznała przy tym ludzi, których Stasi skrzywdziła.{12}"
+   }
+  ]
+ },
+ "ocena": {
+  "tytul": "Co wiemy na pewno, a co jest sporne",
+  "pewne": [
+   "Tajna policja powstała pod okiem Moskwy, a w pierwszych latach radzieccy doradcy mogli jej wydawać polecenia.{48}{49}{50}",
+   "Stasi porywała ludzi z Zachodu, a część z nich zapłaciła za to życiem.{3}{19}{54}",
+   "Fałszowała okoliczności śmierci na granicy i okłamywała rodziny.{59}{60}{61}",
+   "„Rozkład” był metodą zapisaną w dyrektywie, a nie samowolą pojedynczych oficerów.{22}{23}{51}",
+   "Bez zajęcia urzędów przez obywateli przepadłoby znacznie więcej akt.{106}{109}{111}"
+  ],
+  "sporne": [
+   {
+    "pytanie": "Czy Matthias Domaschk popełnił samobójstwo?",
+    "odpowiedz": "Tak uznała Stasi, a prokuratura w 1994 roku nie znalazła dowodów na nic innego. Badacze powołani w 2015 roku wykazali fałszerstwa w aktach, ale nie ustalili, co się stało.{83} Archiwum uważa sprawę za niewyjaśnioną.{82}"
+   },
+   {
+    "pytanie": "Czy współpracował prawie każdy?",
+    "odpowiedz": "Nie. Według bpb etatowi pracownicy i donosiciele stanowili razem mniej niż 2 procent mieszkańców, nawet przy najwyższych szacunkach.{72} Leksykon archiwum liczy jednego donosiciela na 89 osób.{10}"
+   },
+   {
+    "pytanie": "Czy szpieg Guillaume obalił kanclerza Brandta?",
+    "odpowiedz": "Był powodem dymisji, ale nie jedynym. Brandt tracił już poparcie. W tym punkcie zgadzają się bpb, archiwum i sama Stasi.{91}{92}"
+   },
+   {
+    "pytanie": "Ilu posłów kupiono w 1972 roku?",
+    "odpowiedz": "Archiwum pisze o dwóch.{91} Bpb uważa za udowodniony tylko jeden przypadek.{90}"
+   },
+   {
+    "pytanie": "Czy Stasi celowo napromieniowywała więźniów?",
+    "odpowiedz": "Zespół badawczy nie znalazł na to dowodów. Potwierdził natomiast, że znakowała ludzi i rzeczy substancjami promieniotwórczymi i nie dbała o ich zdrowie.{113}{114} Fuchs do końca miał podejrzenia.{24}"
+   },
+   {
+    "pytanie": "Czy 15 stycznia 1990 roku był zwycięstwem ulicy?",
+    "odpowiedz": "Archiwum widzi w nim polityczny koniec Stasi.{107} Bästlein uważa, że na zamieszaniu zyskała ona sama i dalej niszczyła papiery.{31}"
+   }
+  ]
+ },
+ "zrodla": {
+  "wstep": "Najwięcej szczegółów pochodzi z leksykonu i stron Archiwum Akt Stasi, części niemieckiego Archiwum Federalnego (4, 9, 10, 18, 22, 24, 36, 37, 41, 47–49, 52–54, 58, 59, 68–71, 74, 75, 77, 82, 84, 86, 87, 89, 91, 93–95, 98, 102–104, 106, 107, 110, 111, 114). To jedna instytucja, więc jej teksty nie potwierdzają się nawzajem. Druga duża grupa to artykuły historyków, dziennikarzy i świadków ogłoszone przez bpb, niemiecką Federalną Centralę Kształcenia Obywatelskiego. Ich autorzy oceniają Stasi surowo, a część z nich sama była przez nią prześladowana. Źródła 3 i 31 napisał ten sam autor, Klaus Bästlein, a 87, 89, 90 i 110 Helmut Müller-Enbergs, dlatego liczymy je razem. Opis wydarzeń w Erfurcie opiera się głównie na relacji Gabriele Stötzer (27). O metodzie „Romeo” pisze CIA (88), dawny przeciwnik tego wywiadu. Akta Stasi zapisywali jej funkcjonariusze: mylili się, upiększali wyniki, a czasem kłamali. Akt wywiadu prawie nie ma, bo je zniszczono. Szczegóły tła mają często jeden przypis. Cytaty z niemieckiego i angielskiego przetłumaczono na potrzeby opracowania. Źródła 1, 2, 14, 17, 29, 30, 38–40, 43 i 44 dotyczą tylko krótkiej teczki.",
+  "lista": [
+   {
+    "opis": "„The Stasi at Home and Abroad”, German Historical Institute, 2014 (PDF).",
+    "link": "https://www.ghi-dc.org/fileadmin/publications/Bulletin_Supplement/Supplement_9/supp9.pdf",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "H. Müller-Enbergs, „Inoffizielle Mitarbeiter des MfS. Statistiken”, 2008 (PDF).",
+    "link": "https://mueller-enbergs.de/files/115/2008-01-buch.pdf",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Wer war Erich Mielke?”, Bundeszentrale für politische Bildung.",
+    "link": "https://www.bpb.de/themen/deutsche-teilung/stasi/258235/wer-war-erich-mielke/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "Teksty do zestawu ilustracji o Stasi, Archiwum Akt Stasi, Bundesarchiv, 2026 (PDF).",
+    "link": "https://www.bundesarchiv.de/assets/bundesarchiv/de/Bildungsmaterialien/bildung_foliensatz_begleittexte_2026.pdf",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Ex-Stasi chief sentenced in 1931 killings”, „Deseret News”, za UPI, 1993.",
+    "link": "https://www.deseret.com/1993/10/26/19072846/ex-stasi-chief-sentenced-in-1931-killings/",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "„Feared East German spy-master who controlled the hated Stasi”, „The Irish Times”, 2000.",
+    "link": "https://www.irishtimes.com/news/feared-east-german-spy-master-who-controlled-the-hated-stasi-1.285631",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "„From Stasi prison to parliament and back again”, „The Berliner”.",
+    "link": "https://www.the-berliner.com/politics/from-stasi-prison-to-parliament-and-back-again/",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "„»No forgiveness without repentance«”, Al Jazeera, 2009.",
+    "link": "https://www.aljazeera.com/news/2009/11/13/no-forgiveness-without-repentance",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "„Was war die Stasi?”, Archiwum Akt Stasi, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/staatssicherheit/was-war-die-stasi/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Inoffizieller Mitarbeiter (IM)”, MfS-Lexikon, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/inoffizieller-mitarbeiter-im/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "Artykuł o funkcjonariuszach Stasi, Bundeszentrale für politische Bildung.",
+    "link": "https://www.bpb.de/geschichte/deutsche-geschichte/stasi/219122/auftraggeber-sed",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Stasi files catalogue tragedy and trauma of four toxic decades”, „The Irish Times”, 2019.",
+    "link": "https://www.irishtimes.com/news/world/europe/stasi-files-catalogue-tragedy-and-trauma-of-four-toxic-decades-1.4073507",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "„The Stasi: East Germany’s Secret Police”, Berlin Wall Map.",
+    "link": "https://berlinwallmap.info/stasi-secret-police",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "„The Stasi (1950–1990)”, Keep the Tale. Korzysta z prac J. Giesekego i H. Müllera-Enbergsa.",
+    "link": "https://keepthetale.com/events/stasi",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "Anagoria, Wikimedia Commons, CC BY 3.0.",
+    "link": "https://commons.wikimedia.org/wiki/File:2012-06-Stasimuseum_Berlin_Buero_Erich_Mielke_01_anagoria.JPG",
+    "jezyk": ""
+   },
+   {
+    "opis": "„Stasi prison”, Miejsce Pamięci Berlin-Hohenschönhausen.",
+    "link": "https://www.stiftung-hsh.de/en/topics/history/stasi-prison",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "Miejsce Pamięci Berlin-Hohenschönhausen, opis na portalu miasta Berlin.",
+    "link": "https://www.berlin.de/museum/3109402-2926344-gedenkstaette-berlin-hohenschoenhausen.html",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Entführung”, MfS-Lexikon, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/entfuehrung/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "S. Muhle, „Wie das MfS Menschen entführen ließ”, Bundeszentrale für politische Bildung, 2016.",
+    "link": "https://www.bpb.de/geschichte/deutsche-geschichte/stasi/223062/entfuehrungen",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Les retours forcés en Allemagne de l’Est, l’autre arme de la Stasi”, Slate.fr, za tygodnikiem „Der Spiegel”.",
+    "link": "https://www.slate.fr/story/136004/retours-forces-allemagne-stasi",
+    "jezyk": "fr."
+   },
+   {
+    "opis": "„Kidnapped in Berlin”, „hidden europe”, 2007.",
+    "link": "https://hiddeneurope.eu/kidnapped-in-berlin",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "„Zersetzung”, MfS-Lexikon, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/zersetzung/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Psychofolgen bis heute: »Zersetzungs«-Opfer der DDR-Geheimpolizei”, Bundeszentrale für politische Bildung.",
+    "link": "https://www.bpb.de/geschichte/deutsche-geschichte/stasi/218417/psychofolgen-bis-heute",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Der Schriftsteller, Dissident und »Staatsfeind« Jürgen Fuchs”, Archiwum Akt Stasi, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/storys/juergen-fuchs/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Repression durch Stasi-Haft”, Bundeszentrale für politische Bildung.",
+    "link": "https://www.bpb.de/geschichte/deutsche-geschichte/stasi/225089/haft",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "Kronika zjednoczenia Niemiec: Jürgen Fuchs, rząd federalny Niemiec.",
+    "link": "https://www.bundesregierung.de/breg-de/themen/deutsche-einheit/-staatsfeind-juergen-fuchs-in-leipzig-425956",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "G. Stötzer, „Für Angst blieb keine Zeit”, Bundeszentrale für politische Bildung.",
+    "link": "https://www.bpb.de/themen/deutsche-teilung/stasi/261039/fuer-angst-blieb-keine-zeit/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "Kronika zjednoczenia Niemiec: 4 grudnia 1989, rząd federalny Niemiec.",
+    "link": "https://www.bundesregierung.de/breg-de/schwerpunkte/deutsche-einheit/die-erste-stasi-besetzung-418484",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "Historia miejsca, Miejsce Pamięci Andreasstrasse w Erfurcie, Stiftung Ettersberg.",
+    "link": "https://stiftung-ettersberg.de/en/gedenkstaette-andreasstrasse/geschichte-des-ortes/ort-des-aufbruchs/",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "„How ordinary people smashed the Stasi”, The Local, 2014.",
+    "link": "https://www.thelocal.de/20141204/how-ordinary-people-smashed-the-stasi",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "K. Bästlein, „Der 15. Januar 1990 – ein Stasi-Erfolg?”, Bundeszentrale für politische Bildung, 2017.",
+    "link": "https://www.bpb.de/themen/deutsche-teilung/stasi/219937/der-15-januar-1990-ein-stasi-erfolg/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Vor 30 Jahren: Die Besetzung der Stasi-Zentrale”, Bundeszentrale für politische Bildung, 2020.",
+    "link": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/198665/vor-30-jahren-die-besetzung-der-stasi-zentrale/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "Kronika zjednoczenia Niemiec: 4 września 1990, rząd federalny Niemiec.",
+    "link": "https://www.bundesregierung.de/breg-de/schwerpunkte/deutsche-einheit/buergerrechtler-kaempfen-um-die-stasi-akten-456052",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "S. Konopatzky, „Besetzung mit Folgen”, Bundeszentrale für politische Bildung, 2016.",
+    "link": "https://www.bpb.de/themen/deutsche-teilung/stasi/224447/besetzung-mit-folgen/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Kampf um die Stasi-Archive”, „Das Parlament”, 2015.",
+    "link": "https://www.das-parlament.de/2015/36-37/themenausgaben/kampf-um-die-stasi-archive",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Das Stasi-Unterlagen-Archiv in Zahlen”, Bundesarchiv, stan z końca 2025 r.",
+    "link": "https://bundesarchiv.de/stasi-unterlagen-archiv/das-stasi-unterlagen-archiv-in-zahlen",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Rekonstruktion zerrissener Stasi-Unterlagen”, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/stasi-unterlagen-archiv/rekonstruktion/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Rekonstruktion von Stasi-Akten gescheitert”, ORF, 2023.",
+    "link": "https://orf.at/stories/3313462/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„6,5 Millionen Euro für 23 Schnipsel-Säcke”, „Nordkurier”.",
+    "link": "https://www.nordkurier.de/politik/65-millionen-euro-fur-23-schnipsel-sacke-ddr-projekt-gestoppt-1396241",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "Muzeum Stasi w Berlinie, strona główna.",
+    "link": "https://www.stasimuseum.de/en/enindex.htm",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "„Mielke, Erich”, MfS-Lexikon, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/mielke-erich/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Odour capture”, Deutsches Spionagemuseum.",
+    "link": "https://www.deutsches-spionagemuseum.de/en/sammlung/odour-capture",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "„Postkontrolle”, MfS-Lexikon, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/postkontrolle/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Dezember 1989”, Archiwum Akt Stasi, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/storys/die-stasi-im-jahr-1989/dezember-1989/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "Zdjęcie: nakaz aresztowania Karla Wilhelma Frickego, Wikimedia Commons, domena publiczna.",
+    "link": "https://commons.wikimedia.org/wiki/File:Karl_Wilhelm_Fricke_-_Haftbeschluss_1955.jpg",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "Zdjęcie: demonstracja w centrali Stasi, Bundesarchiv, Bild 183-1990-0116-013, Wikimedia Commons, CC BY-SA 3.0 de.",
+    "link": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1990-0116-013,_Berlin,_Stürmung_Stasi-Zentrale.jpg",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„K 5”, MfS-Lexikon, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/k-5/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "R. Engelmann, „Gründung und Vorgeschichte des MfS”, MfS-Lexikon, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/gruendung-und-vorgeschichte-des-mfs/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Berater, sowjetische”, MfS-Lexikon, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/berater-sowjetische/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "W. Süß, „Kopien für die »Freunde«”, o związkach Stasi z KGB, Bundeszentrale für politische Bildung.",
+    "link": "https://www.bpb.de/themen/deutsche-teilung/stasi/218423/kopien-fuer-die-freunde-die-verzahnung-der-stasi-mit-dem-kgb/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "J. Gieseke, „Von der Gründung bis zum Untergang”, Bundeszentrale für politische Bildung.",
+    "link": "https://www.bpb.de/themen/deutsche-teilung/stasi/218940/von-der-gruendung-bis-zum-untergang/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "Ch. Halbrock, I.-S. Kowalczuk, „Volksaufstand im Juni 1953 und das MfS”, MfS-Lexikon, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/volksaufstand-im-juni-1953-und-das-mfs/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Zaisser, Wilhelm”, MfS-Lexikon, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/zaisser-wilhelm/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Wollweber, Ernst”, MfS-Lexikon, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/wollweber-ernst/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "B. Kirsch, „Walter Linse 1903–1953–1996”, Stiftung Sächsische Gedenkstätten, 2007 (PDF).",
+    "link": "https://www.stsg.de/cms/sites/default/files/upload/dokumente/pdf/ll_heft_19.pdf",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "Wystąpienie ministra Jakoba Kaisera o porwaniach, 16 lipca 1952 r., German History in Documents and Images.",
+    "link": "https://germanhistorydocs.org/en/occupation-and-the-emergence-of-two-states-1945-1961/following-several-kidnappings-minister-jakob-kaiser-demands-stricter-border-security-july-16-1952",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "Artykuł o przeszłości Waltera Linsego, „taz”, 2007.",
+    "link": "https://taz.de/!254330",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Haft im MfS”, MfS-Lexikon, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/haft-im-mfs/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Republikflucht, Bekämpfung der”, MfS-Lexikon, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/republikflucht-bekaempfung-der/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "P. J. Lapp, „Hauptaufgabe Fluchtverhinderung”, Bundeszentrale für politische Bildung.",
+    "link": "https://www.bpb.de/themen/deutsche-teilung/stasi/223732/hauptaufgabe-fluchtverhinderung/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "Ch. Booß, „Verschwiegene Opfer. Wie Mauertote zu »Leichenvorgängen« wurden”, Bundeszentrale für politische Bildung.",
+    "link": "https://www.bpb.de/themen/deutsche-teilung/stasi/218458/verschwiegene-opfer-wie-mauertote-zu-leichenvorgaengen-wurden/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "Kronika muru: 1 maja 1976 i sprawa Michaela Gartenschlägera, chronik-der-mauer.de.",
+    "link": "https://www.chronik-der-mauer.de/en/chronicle/177437/18-22-may?openNavi=1",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "Relacja z procesu w sprawie śmierci Michaela Gartenschlägera, „taz”, 2000.",
+    "link": "https://taz.de/!1241882",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Häftlingsfreikauf: Letztes Kapitel”, rząd federalny Niemiec.",
+    "link": "https://www.bundesregierung.de/breg-de/schwerpunkte/deutsche-einheit/haeftlingsfreikauf-letztes-kapitel-422280",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "J. P. Wölbern, o wykupie więźniów politycznych, „Zeithistorische Forschung Potsdam Bulletin” 42, 2008 (PDF).",
+    "link": "https://zzf-potsdam.de/sites/default/files/publikation/Bulletin/bulletin_42_woelbern_freikauf_pol_haeftlinge.pdf",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„DDR-Unterhändler Wolfgang Vogel tot”, „Der Tagesspiegel”, 2008.",
+    "link": "https://www.tagesspiegel.de/berlin/ddr-unterhandler-wolfgang-vogel-tot-6840043.html",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Wie der Westen 33.755 DDR-Häftlinge freikaufte”, evangelisch.de, 2026.",
+    "link": "https://www.evangelisch.de/inhalte/257753/03-08-2026/wie-der-westen-33755-ddr-haftlinge-freikaufte",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Ausreisebewegung, Bekämpfung der”, MfS-Lexikon, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/ausreisebewegung-bekaempfung-der/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Hauptamtlicher Mitarbeiter”, MfS-Lexikon, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/hauptamtlicher-mitarbeiter/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Wachregiment des MfS »Feliks Dzierzynski«”, MfS-Lexikon, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/wachregiment-des-mfs-feliks-dzierzynski/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„F 16”, kartoteka osobowa, MfS-Lexikon, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/f-16-personenkartei/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "G. Praschl, „Verweigern war möglich”, Bundeszentrale für politische Bildung.",
+    "link": "https://www.bpb.de/themen/deutsche-teilung/stasi/218881/verweigern-war-moeglich/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„»Ich hatte Scheißangst«. Ein spätes IM-Bekenntnis”, Bundeszentrale für politische Bildung.",
+    "link": "https://www.bpb.de/themen/deutsche-teilung/stasi/218943/ich-hatte-scheissangst-ein-spaetes-im-bekenntnis/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Jugend”, MfS-Lexikon, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/jugend/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Debatte um IM-Zahlen”, Archiwum Akt Stasi, Bundesarchiv, 2013.",
+    "link": "https://www.bundesarchiv.de/nachricht/debatte-um-im-zahlen/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "H. Labrenz-Weiß, „Allwissenheit als Ziel”, o kontroli poczty, Bundeszentrale für politische Bildung.",
+    "link": "https://www.bpb.de/themen/deutsche-teilung/stasi/223937/allwissenheit-als-ziel-die-postkontrolle-der-ddr-geheimpolizei/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Abteilung 26”, podsłuch i obserwacja kamerami, MfS-Lexikon, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/abteilung-26-telefonkontrolle-abhoermassnahmen-videoueberwachung/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "I. Geipel, „Staatsplan »Sieg«. Die Stasi im Leistungssport”, Bundeszentrale für politische Bildung.",
+    "link": "https://www.bpb.de/themen/deutsche-teilung/stasi/219625/staatsplan-sieg-die-stasi-im-leistungssport/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Der verhasste Freiraum Kirche”, Bundeszentrale für politische Bildung.",
+    "link": "https://www.bpb.de/themen/deutsche-teilung/stasi/224371/der-verhasste-freiraum-kirche/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Ulrike Poppe”, część 2, dissidenten.eu, Bundesstiftung Aufarbeitung.",
+    "link": "https://www.dissidenten.eu/laender/deutschland-ddr/biografien-englisch/ulrike-poppe/ulrike-poppe-teil-2",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "„»Women for Peace«, East Berlin (July 3, 1983)”, German History in Documents and Images.",
+    "link": "https://germanhistorydocs.org/en/two-germanies-1961-1989/women-for-peace-east-berlin-july-3-1983",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "„Tod in Stasi-U-Haft”, o Matthiasie Domaschku, Archiwum Akt Stasi, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/themenbeitraege/tod-in-stasi-u-haft/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "H. Pietzsch, „Matthias Domaschk. Das abrupte Ende eines ungelebten Lebens”, „Deutschland Archiv”.",
+    "link": "https://www.bpb.de/themen/deutschlandarchiv/330728/matthias-domaschk-das-abrupte-ende-eines-ungelebten-lebens/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Die Umweltbibliothek”, Archiwum Akt Stasi, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/themenbeitraege/die-umweltbibliothek/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "S. Kettelhake, „Stasi-Razzia in der Umweltbibliothek”, „Deutschland Archiv”, 2018.",
+    "link": "https://www.bpb.de/geschichte/zeitgeschichte/deutschlandarchiv/281016/stasi-razzia-in-der-umweltbibliothek",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "H. Müller-Enbergs, „Wolf, Markus”, MfS-Lexikon, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/wolf-markus/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "H. Müller-Enbergs, „Hauptverwaltung A (HV A)”, MfS-Lexikon, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/hauptverwaltung-a-hv-a/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Romeo Spies”, CIA.",
+    "link": "https://www.cia.gov/stories/story/romeo-spies/",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "H. Müller-Enbergs, „Hauptverwaltung A (HV A)”, wyd. 2, Bundesarchiv (PDF).",
+    "link": "https://www.bundesarchiv.de/assets/bundesarchiv/de/Publikationen/BFi_44_Mueller-Enbergs_HV-A_Auflage-02_barrierefrei.pdf",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Spione beim Klassenfeind”, Bundeszentrale für politische Bildung.",
+    "link": "https://www.bpb.de/themen/deutsche-teilung/stasi/222253/spione-beim-klassenfeind/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Die Affäre Guillaume”, Archiwum Akt Stasi, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/themenbeitraege/die-affaere-guillaume/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Guillaume-Affäre”, Bundeszentrale für politische Bildung.",
+    "link": "https://www.bpb.de/kurz-knapp/taegliche-dosis-politik/547677/guillaume-affaere/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "B. Florath, „Teske, Werner”, MfS-Lexikon, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/teske-werner/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "J. Gieseke, „Stiller, Werner”, MfS-Lexikon, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/stiller-werner/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "T. Wunschik, „Hauptabteilung XXII”, MfS-Lexikon, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/hauptabteilung-xxii-terrorabwehrha-xxii/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Verhaftung von ehemaligen RAF-Mitgliedern in der DDR”, Bundeszentrale für politische Bildung, 2025.",
+    "link": "https://www.bpb.de/kurz-knapp/taegliche-dosis-politik/562863/verhaftung-von-ehemaligen-raf-mitgliedern-in-der-ddr/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "H. Bergsdorf, „Die RAF in der DDR”, „Deutschland Archiv”, 2024.",
+    "link": "https://www.bpb.de/themen/deutschlandarchiv/546478/die-raf-in-der-ddr-komplizen-gegen-den-kapitalismus/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "G. Herbstritt, „Strafverfolgung wegen MfS-Unrechts”, MfS-Lexikon, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/strafverfolgung-wegen-mfs-unrechts/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "T. Jaskułowski, „Nicht nur Freunde. Die Stasi und Polens Geheimdienst MSW”, Bundeszentrale für politische Bildung.",
+    "link": "https://www.bpb.de/themen/deutsche-teilung/stasi/219615/nicht-nur-freunde-die-stasi-und-polens-geheimdienst-msw/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "F. Gańczak, „Agentura Stasi w PRL w czasach pierwszej »Solidarności«”, „Pamięć i Sprawiedliwość” 30, 2017 (PDF).",
+    "link": "https://czasopisma.ipn.gov.pl/index.php/pis/article/download/130/127/131",
+    "jezyk": ""
+   },
+   {
+    "opis": "Rozmowa z Tytusem Jaskułowskim o raportach Stasi, Instytut Pamięci Narodowej, 2021 (PDF).",
+    "link": "https://ipn.gov.pl/pl/wydawnictwo/o-ksiazkach/poczytaj/nie-tylko-o-ksiazkach/156029,Lupa-Stasi-znieksztalcala-obraz-rzeczywistosci-PRL.pdf",
+    "jezyk": ""
+   },
+   {
+    "opis": "G. Herbstritt, „Operativgruppe (OG)”, MfS-Lexikon, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/operativgruppe-og/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Oktober 1989”, Archiwum Akt Stasi, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/storys/die-stasi-im-jahr-1989/oktober-1989/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„November 1989”, Archiwum Akt Stasi, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/storys/die-stasi-im-jahr-1989/november-1989/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "Kronika zjednoczenia Niemiec: przemówienie Mielkego, 13 listopada 1989, rząd federalny Niemiec.",
+    "link": "https://www.bundesregierung.de/breg-de/schwerpunkte/deutsche-einheit/stasi-chef-wird-zur-lachnummer-403822",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Dezember 1989”, pełny tekst, Archiwum Akt Stasi, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/storys/die-stasi-im-jahr-1989/dezember-1989/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Januar 1990”, Archiwum Akt Stasi, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/storys/die-stasi-im-jahr-1989/januar-1990/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "Tablica przy dawnym urzędzie Stasi w Lipsku, Historical Marker Database.",
+    "link": "https://www.hmdb.org/m.asp?m=303114",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "M. Birthler, „Das Ringen um Auflösung und Akten”, Bundeszentrale für politische Bildung.",
+    "link": "https://www.bpb.de/themen/deutsche-teilung/stasi/218878/das-ringen-um-aufloesung-akten/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "H. Müller-Enbergs, „Rosenholz”, MfS-Lexikon, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/rosenholz/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Geschichte des Stasi-Unterlagen-Archivs”, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/stasi-unterlagen-archiv/geschichte-des-stasi-unterlagen-archivs/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„20 Jahre Stasi-Aufarbeitung”, Bundeszentrale für politische Bildung, 2009.",
+    "link": "https://www.bpb.de/themen/deutsche-einheit/deutsche-teilung-deutsche-einheit/43839/20-jahre-stasi-aufarbeitung/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Radioaktive Substanzen: Stasi nahm Gefährdung von Menschen in Kauf”, „Deutsches Ärzteblatt”, 2000.",
+    "link": "https://www.aerzteblatt.de/archiv/22270/Radioaktive-Substanzen-Stasi-nahm-Gefaehrdung-von-Menschen-in-Kauf",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "B. Eisenfeld, T. Auerbach i in., „Projektbericht »Strahlen«”, omówienie, Bundesarchiv.",
+    "link": "https://www.bundesarchiv.de/publikationen/publikation/projektbericht-strahlen/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "„Im Visier des Unsichtbaren. Stasi im Film”, Bundeszentrale für politische Bildung.",
+    "link": "https://www.bpb.de/themen/deutsche-teilung/stasi/229280/im-visier-des-unsichtbaren-stasi-im-film/",
+    "jezyk": "niem."
+   },
+   {
+    "opis": "T. Garton Ash, „The Stasi on Our Minds”, „The New York Review of Books”, 2007.",
+    "link": "https://www.nybooks.com/articles/2007/05/31/the-stasi-on-our-minds/",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "Hubertus Knabe o filmie „Życie na podsłuchu”, History News Network, za agencją prasową, 2007.",
+    "link": "https://www.hnn.us/article/35905",
+    "jezyk": "ang."
+   },
+   {
+    "opis": "Zdjęcie: korytarz aresztu w Hohenschönhausen, fot. Denis Apel, 2005, Wikimedia Commons, CC BY-SA 2.0 de.",
+    "link": "https://commons.wikimedia.org/wiki/File:Cells_course_Berlin-Hohenschönhausen_apel.JPG",
+    "jezyk": ""
+   },
+   {
+    "opis": "Zdjęcie: Willy Brandt i Günter Guillaume, fot. Pelz, Wikimedia Commons, CC BY-SA 3.0.",
+    "link": "https://commons.wikimedia.org/wiki/File:Willy_Brandt_Guillaume.jpg",
+    "jezyk": ""
+   },
+   {
+    "opis": "Zdjęcie: słoik z próbką zapachu, fot. Thilo Parg, 2018, Wikimedia Commons, CC BY-SA 4.0. Dane osobowe na etykiecie zamazane.",
+    "link": "https://commons.wikimedia.org/wiki/File:Geruchsprobe_odour_sample.jpg",
+    "jezyk": ""
+   },
+   {
+    "opis": "Zdjęcie: Roland Jahn w archiwum, fot. Hubertus Knabe, 2016, Wikimedia Commons, CC BY-SA 4.0.",
+    "link": "https://commons.wikimedia.org/wiki/File:Roland_Jahn_mit_IM-Akten_20160429.jpg",
+    "jezyk": ""
+   },
+   {
+    "opis": "Zdjęcie: koncert Wolfa Biermanna w Lipsku, fot. Waltraud Grubitzsch, Bundesarchiv, Bild 183-1989-1201-047, Wikimedia Commons, CC BY-SA 3.0 de.",
+    "link": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-1201-047,_Wolf_Biermann_Konzert_in_Leipzig.jpg",
+    "jezyk": ""
+   }
+  ]
+ }
+}

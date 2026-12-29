@@ -71,6 +71,61 @@
    "nr": 14,
    "opis": "„Holocaust survivors who witnessed the Cap Arcona bombing share their stories”, CBS News „60 Minutes”.",
    "link": "https://cbsnews.com/news/surviving-cap-arcona-world-war-2-bombing-60-minutes"
+  },
+  {
+   "nr": 15,
+   "opis": "„Cap Arcona 1”, czasopismo „Werft Reederei Hafen”, 1927, Wikimedia Commons, domena publiczna.",
+   "link": "https://commons.wikimedia.org/wiki/File:Cap_Arcona_1.JPG"
+  },
+  {
+   "nr": 16,
+   "opis": "„»Cap Arcona« – Die Schiffe”, raporty kapitanów i relacje załóg, Miejsce Pamięci Neuengamme (PDF).",
+   "link": "https://www.lernwerkstatt-neuengamme.de/medien/pdf/ha7_4_6_3_thm_2460.pdf"
+  },
+  {
+   "nr": 17,
+   "opis": "D. Long, „A Controversial History? An Analysis of British Attitudes and Responsibility in the Bombing of the Cap Arcona”, Uniwersytet w Southampton (PDF).",
+   "link": "https://cdn.southampton.ac.uk/assets/imported/transforms/content-block/UsefulDownloads_Download/0ED7F6B10A8C48A99441F1705EF8E383/Daniel%20Long%20-%20A%20Controversial%20History,%20An%20Analysis%20of%20British%20Attitudes%20....pdf"
+  },
+  {
+   "nr": 18,
+   "opis": "„Bogdan Suchowiak”, biografia z fragmentami wspomnień, Europe Remembers.",
+   "link": "https://www.europeremembers.com/stories/458/bogdan-suchowiak"
+  },
+  {
+   "nr": 19,
+   "opis": "Przemówienia z uroczystości w Neustadt, 3 maja 2022 r., i historia cmentarza, związki byłych więźniów Neuengamme (PDF).",
+   "link": "https://poppenbuettel.gedenkstaetten-hamburg.de/fileadmin/user_upload/aktuelles/2022/2022.05.03_Reden_Neustadt_eng.pdf"
+  },
+  {
+   "nr": 20,
+   "opis": "S. Nies, J. Werner, M. Schlippes, „Erinnern an Kriegsendphasenverbrechen an der Ostseeküste”, „Gedenkstättenrundbrief” 216 (PDF).",
+   "link": "https://www.gedenkstaettenforum.de/fileadmin/user_upload/Aktivitaeten/Rundbrief/Rundbriefe_PDF/einzelne_Artikel/211-240/216/01_Nies-Werner-Schlippes_Erinnern.pdf"
+  },
+  {
+   "nr": 21,
+   "opis": "„Bay of Lübeck: Neustadt in Holstein (Sinking of prisoner ships)”, Miejsce Pamięci Neuengamme.",
+   "link": "https://www.kz-gedenkstaette-neuengamme.de/en/history/satellite-camps/satellite-camps/bay-of-luebeck-neustadt-in-holstein-sinking-of-prisoner-ships/"
+  },
+  {
+   "nr": 22,
+   "opis": "W. Viehs, relacja świadka nalotu, Niemieckie Muzeum Historyczne (LeMO).",
+   "link": "https://www.dhm.de/lemo/zeitzeugen/werner-viehs-untergang-der-cap-arcona-und-kriegsende-1945"
+  },
+  {
+   "nr": 23,
+   "opis": "„New information on survivors of the Cap Arcona?”, Arolsen Archives, 2024.",
+   "link": "https://arolsen-archives.org/en/news/everynamecounts-new-information-on-survivors-of-the-cap-arconaap-arcona/"
+  },
+  {
+   "nr": 24,
+   "opis": "Podpisy zdjęć o losach statków, grobach i pomnikach, wystawa „Traces of History”, Miejsce Pamięci Neuengamme (PDF).",
+   "link": "https://www.lernwerkstatt-neuengamme.de/medien/pdf/zeitspuren_sam_caparcona_west_engl.pdf"
+  },
+  {
+   "nr": 25,
+   "opis": "„Neustadt Holstein Cap Arcona”, fot. Waterproof947, 2005, Wikimedia Commons, CC BY-SA 3.0.",
+   "link": "https://commons.wikimedia.org/wiki/File:Neustadt_Holstein_Cap_Arcona.jpg"
   }
  ],
  "fakty": [
@@ -97,6 +152,10 @@
    "fakt": "Piloci myślą, że na pokładzie jest niemieckie wojsko.",
    "dowody": [
     {
+     "zrodlo": 8,
+     "cytat": "in the mistaken belief that they were carrying German troops"
+    },
+    {
      "zrodlo": 9,
      "cytat": "the Typhoons from the Second Tactical Air Force, launched their assault"
     },
@@ -111,10 +170,6 @@
     {
      "zrodlo": 14,
      "cytat": "the attackers were British Typhoons"
-    },
-    {
-     "zrodlo": 8,
-     "cytat": "in the mistaken belief that they were carrying German troops"
     }
    ]
   },
@@ -122,6 +177,10 @@
    "gdzie": "wstęp",
    "fakt": "Na pokładzie są tysiące więźniów obozów koncentracyjnych. Do końca wojny w Europie zostało pięć dni.",
    "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "carrying more than 4,500 prisoners"
+    },
     {
      "zrodlo": 9,
      "cytat": "laden with over 4,500 concentration camp prisoners"
@@ -133,10 +192,6 @@
     {
      "zrodlo": 14,
      "cytat": "crammed with thousands of concentration camp prisoners"
-    },
-    {
-     "zrodlo": 7,
-     "cytat": "carrying more than 4,500 prisoners"
     }
    ]
   },
@@ -155,6 +210,28 @@
     {
      "zrodlo": 14,
      "cytat": "after its 1927 launch, the ocean liner transported well-heeled passengers from Europe to South America"
+    },
+    {
+     "zrodlo": 16,
+     "cytat": "war 1927 in Hamburg vom Stapel gelaufen und verkehrte im Linienverkehr zwischen Hamburg und Südamerika"
+    }
+   ]
+  },
+  {
+   "gdzie": "Luksusowy liniowiec",
+   "fakt": "Ma nawet kort tenisowy.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "It had its own tennis court"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "With a tennis court and other amenities, she was considered one of the most luxurious ocean liners"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "The ship had many luxuries, including a tennis court"
     }
    ]
   },
@@ -163,34 +240,92 @@
    "fakt": "Po wybuchu wojny zabiera ją marynarka i robi z niej pływającą kwaterę na Bałtyku.",
    "dowody": [
     {
-     "zrodlo": 10,
-     "cytat": "das requirierte Passagierschiff"
-    },
-    {
      "zrodlo": 13,
      "cytat": "the ship was requisitioned for the Kriegsmarine"
     },
     {
      "zrodlo": 14,
      "cytat": "It was repurposed into a floating barracks in the Baltic"
+    },
+    {
+     "zrodlo": 16,
+     "cytat": "1939 wurde das Schiff der Kriegsmarine zur Verfügung gestellt"
+    }
+   ]
+  },
+  {
+   "gdzie": "Luksusowy liniowiec",
+   "fakt": "Stoi w Gdyni, podaje holenderska baza wraków.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 13,
+     "cytat": "stationed in Gotenhafen (Gdynia, Poland) as an accommodation ship in 1940"
+    }
+   ]
+  },
+  {
+   "gdzie": "Luksusowy liniowiec",
+   "fakt": "Na początku 1945 roku wywozi z Prus Wschodnich rannych i uchodźców, podaje Miejsce Pamięci Neuengamme.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 16,
+     "cytat": "beförderte die „Cap Arcona“ Verwundete und Flüchtlinge aus Ostpreußen nach Westen"
+    }
+   ]
+  },
+  {
+   "gdzie": "Luksusowy liniowiec",
+   "fakt": "Od 14 kwietnia stoi z niesprawnym silnikiem w Zatoce Lubeckiej.",
+   "dowody": [
+    {
+     "zrodlo": 10,
+     "cytat": "Seit dem 14. April 1945 lag sie wegen eines Maschinenschadens manövrierunfähig vor Anker"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "The Cap Arcona arrived on April 14, 1945 … With its engines barely running"
+    },
+    {
+     "zrodlo": 20,
+     "cytat": "das seit dem 14. April 1945 manövrierunfähig in der Lübecker Bucht vor Neustadt auf Reede lag"
     }
    ]
   },
   {
    "gdzie": "Opróżniony obóz",
-   "fakt": "Do Hamburga zbliżają się Brytyjczycy. SS wywozi więźniów z obozu Neuengamme do Lubeki, koleją i pieszo.",
+   "fakt": "Do Hamburga zbliżają się Brytyjczycy. Szef SS Heinrich Himmler rozkazał, by żaden więzień nie wpadł żywy w ręce wroga.",
    "dowody": [
     {
-     "zrodlo": 10,
-     "cytat": "Tausende KZ-Häftlinge aus Neuengamme, aus Außenlagern und von Todesmärschen waren Ende April 1945 vor den heranrückenden britischen Truppen fortgebracht worden"
+     "zrodlo": 1,
+     "cytat": "There is an order by Himmler that no prisoner is to be delivered into the hands of the enemy alive"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "No concentration camp prisoner must fall alive into enemy hands"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "SS-Chef Heinrich Himmler hatte befohlen, kein KZ-Häftling dürfe den Alliierten in die Hände fallen"
+    }
+   ]
+  },
+  {
+   "gdzie": "Opróżniony obóz",
+   "fakt": "SS wywozi więźniów z obozu Neuengamme pod Hamburgiem do Lubeki, koleją i pieszo.",
+   "dowody": [
+    {
+     "zrodlo": 6,
+     "cytat": "More than 9,000 prisoners were then taken to Lübeck"
     },
     {
      "zrodlo": 8,
      "cytat": "forced around 9,000 people onto freight trains or marched them on foot to Lübeck"
     },
     {
-     "zrodlo": 6,
-     "cytat": "More than 9,000 prisoners were then taken to Lübeck"
+     "zrodlo": 10,
+     "cytat": "transportierte die SS etwa 10.000 Häftlinge aus dem KZ Neuengamme nach Lübeck"
     },
     {
      "zrodlo": 12,
@@ -199,20 +334,53 @@
    ]
   },
   {
-   "gdzie": "Statki zamiast baraków",
-   "fakt": "W Lubece ludzi upycha się na statkach: „Cap Arcona”, „Thielbek” i „Athen”.",
+   "gdzie": "Opróżniony obóz",
+   "fakt": "Jest ich 9–10 tysięcy.",
    "dowody": [
     {
-     "zrodlo": 10,
-     "cytat": "die Frachter Thielbek und Athen wurden ebenfalls einbezogen"
+     "zrodlo": 6,
+     "cytat": "More than 9,000 prisoners were then taken to Lübeck"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "the SS loaded some 9,000–10,000 prisoners"
     },
     {
      "zrodlo": 8,
-     "cytat": "the “Cap Arcona” and two freighters which bore the names “Thielbek” and “Athen.”"
+     "cytat": "around 9,000 people"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "etwa 10.000 Häftlinge aus dem KZ Neuengamme nach Lübeck"
+    }
+   ]
+  },
+  {
+   "gdzie": "Opróżniony obóz",
+   "fakt": "Polak Bogdan Suchowiak leży w obozowym szpitalu i udaje chorego. Liczy, że doczeka aliantów. 21 kwietnia SS opróżnia także szpital, a chorych, którzy nie mogą iść, zabija. Opisuje to projekt Europe Remembers.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 18,
+     "cytat": "Bogdan Suchowiak, der vorgab, krank zu sein, blieb im Lagerkrankenhaus … Am 21. April 1945 beschlossen die Deutschen jedoch, auch dieses Gebäude zu evakuieren. Die Kranken, die sich nicht selbständig bewegen konnten, wurden getötet"
+    }
+   ]
+  },
+  {
+   "gdzie": "Statki zamiast baraków",
+   "fakt": "W porcie w Lubece ludzi upycha się na frachtowcach „Thielbek” i „Athen”. „Athen” dowozi ich na „Cap Arconę”, która stoi w zatoce.",
+   "dowody": [
+    {
+     "zrodlo": 10,
+     "cytat": "Die Athen diente zunächst als Zubringer und pendelte mehrfach zwischen Lübeck und der vor Anker liegenden Cap Arcona"
     },
     {
      "zrodlo": 12,
-     "cytat": "Die \"Athen\" entging dem Untergang"
+     "cytat": "unternahm die Zubringerfahrten vom Lübecker und Neustädter Hafen"
+    },
+    {
+     "zrodlo": 16,
+     "cytat": "wurde am 19. April 1945 beschlagnahmt, um KZ-Häftlinge aufzunehmen und sie zur „Cap Arcona“ zu bringen … Ab 20. April wurden KZ-Häftlinge auf das Schiff gebracht"
     }
    ]
   },
@@ -222,30 +390,352 @@
    "rozbieznosc": true,
    "dowody": [
     {
-     "zrodlo": 9,
-     "cytat": "Kaufmann made arrangements in March 1945 to requisition a passenger liner"
-    },
-    {
      "zrodlo": 6,
      "cytat": "Karl Kaufmann, requisitioned ships berthed in Lübeck"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "Kaufmann made arrangements in March 1945 to requisition a passenger liner"
     }
    ]
   },
   {
    "gdzie": "Statki zamiast baraków",
-   "fakt": "Brakuje jedzenia i wody. Ludzie umierają jeszcze przed nalotem.",
+   "fakt": "20 kwietnia na „Athen” wchodzi około 2300 więźniów i 280 strażników, zanotował kapitan statku Dietrich Nobmann.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 16,
+     "cytat": "Am 20. April 6 Uhr begann die Einschiffung von ca. 2300 Häftlingen und ca. 280 Wachmannschaften"
+    }
+   ]
+  },
+  {
+   "gdzie": "Statki zamiast baraków",
+   "fakt": "„Na swoim statku nie mam już nic do powiedzenia”, mówi kapitan „Thielbeka” John Jacobsen. Zapamiętał to oficer Walter Felgner.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 16,
+     "cytat": "Jetzt hab’ ich über mein Schiff nichts mehr zu"
+    }
+   ]
+  },
+  {
+   "gdzie": "Kapitan odmawia",
+   "fakt": "Kapitan „Cap Arcony” Heinrich Bertram nie wpuszcza więźniów na pokład.",
+   "dowody": [
+    {
+     "zrodlo": 4,
+     "cytat": "weigert sich zunächst, sein Schiff zur Verfügung zu stellen"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "Kapitän Heinrich Bertram weigerte sich zunächst, Gefangene an Bord zu nehmen"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "Der Widerstand des Kapitäns Bertram wurde durch die SS unter Waffenandrohung gebrochen"
+    },
+    {
+     "zrodlo": 16,
+     "cytat": "weigerte sich zunächst, KZ-Häftlinge an Bord zu nehmen"
+    }
+   ]
+  },
+  {
+   "gdzie": "Kapitan odmawia",
+   "fakt": "26 kwietnia oficer SS pokazuje mu pisemny rozkaz: rozstrzelać kapitana, jeśli dalej będzie odmawiał. „Zrozumiałem, że nawet moja śmierć nie powstrzyma załadunku więźniów”, napisał Bertram w raporcie z 1947 roku.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 16,
+     "cytat": "brachte mir den schriftlichen Befehl zur Kenntnis, mich sofort zu erschießen, falls ich mich noch weiter weigern würde … daß auch mein Tod nicht die Einschiffung der Häftlinge würde verhindern können"
+    }
+   ]
+  },
+  {
+   "gdzie": "Kapitan odmawia",
+   "fakt": "Statek zbudowano dla 850 pasażerów, podaje Archiwum Arolsen.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "originally a luxury liner built to accommodate 850 passengers"
+    }
+   ]
+  },
+  {
+   "gdzie": "Kapitan odmawia",
+   "fakt": "Teraz jest na nim chwilami ponad 7000 ludzi, piszą „Nordkurier” i Miejsce Pamięci Neuengamme.",
+   "rozbieznosc": true,
    "dowody": [
     {
      "zrodlo": 10,
-     "cytat": "Viele starben schon vor dem Angriff"
+     "cytat": "Zeitweise befanden sich auf der Cap Arcona über 7000 Menschen"
+    },
+    {
+     "zrodlo": 16,
+     "cytat": "Zeitweise waren über 7000 Häftlinge auf dem Schiff untergebracht"
+    }
+   ]
+  },
+  {
+   "gdzie": "Pod pokładem",
+   "fakt": "Brakuje jedzenia i wody. Ludzie umierają jeszcze przed nalotem.",
+   "dowody": [
+    {
+     "zrodlo": 6,
+     "cytat": "they suffered from hunger, thirst, and disease. Many of them died"
     },
     {
      "zrodlo": 8,
      "cytat": "The prisoners had neither food to eat nor water to drink"
     },
     {
+     "zrodlo": 10,
+     "cytat": "Viele starben schon vor dem Angriff"
+    }
+   ]
+  },
+  {
+   "gdzie": "Pod pokładem",
+   "fakt": "„Nie było wody ani toalet, wszystko było potwornie brudne”, wspominał Holender Freek Lode.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
      "zrodlo": 6,
-     "cytat": "they suffered from hunger, thirst, and disease. Many of them died"
+     "cytat": "There was no water, no toilets, everything was completely filthy"
+    }
+   ]
+  },
+  {
+   "gdzie": "Pod pokładem",
+   "fakt": "Suchowiak trafia do ładowni „Thielbeka”, co najmniej dziesięć metrów pod pokładem. Zamiast toalet stoją beczki. Dźwig wyciąga je nad głowami ludzi, a zawartość się wylewa, wspominał.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 18,
+     "cytat": "Die Ladeluken, die sich mindestens 10 Meter unter dem Deck befinden, werden zu unserem Raum … anstelle von Toiletten werden Fässer verwendet, die von Schiffskränen über die Köpfe der Gefangenen gezogen werden, und ihr Inhalt wird den Menschen beim Herausziehen auf den Kopf geschüttet"
+    }
+   ]
+  },
+  {
+   "gdzie": "List w pudełku zapałek",
+   "fakt": "W porcie w Lubece obok Szwajcara Paula de Blonaya z Czerwonego Krzyża spada pudełko zapałek. W środku jest list o około 7000 więźniów na statkach, zeznał po wojnie.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 17,
+     "cytat": "a box of matches dropped beside me … box contained a letter…telling me about the state of some deportees – about 7,000"
+    }
+   ]
+  },
+  {
+   "gdzie": "List w pudełku zapałek",
+   "fakt": "2 maja Brytyjczycy zajmują Lubekę.",
+   "dowody": [
+    {
+     "zrodlo": 12,
+     "cytat": "am 2. Mai 1945 noch am Tage der Befreiung Lübecks"
+    },
+    {
+     "zrodlo": 20,
+     "cytat": "am Abend des 2. Mai nach der Eroberung Lübecks"
+    },
+    {
+     "zrodlo": 21,
+     "cytat": "Shortly before the British army liberated Lübeck on 2 May 1945"
+    }
+   ]
+  },
+  {
+   "gdzie": "List w pudełku zapałek",
+   "fakt": "De Blonay ostrzega brytyjskiego generała, pisze Daniel Long.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 17,
+     "cytat": "on the 2 May he passed this information to the Brigadier who captured Lübeck"
+    }
+   ]
+  },
+  {
+   "gdzie": "List w pudełku zapałek",
+   "fakt": "Wiadomość nie dociera do pilotów.",
+   "dowody": [
+    {
+     "zrodlo": 4,
+     "cytat": "wird nicht an die Royal Air Force weitergereicht"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "the latest intelligence on the ships in Neustadt Bay never reached the pilots who attacked them"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "Diese Nachricht erreichte die beteiligten Fliegerverbände jedoch nicht"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "Unglücklicherweise erreichte die an die Royal Air Force (RAF) weitergeleitete Information"
+    },
+    {
+     "zrodlo": 20,
+     "cytat": "Diese Information war jedoch nicht schnell genug weitergegeben worden"
+    }
+   ]
+  },
+  {
+   "gdzie": "Barki ze Stutthofu",
+   "fakt": "Do zatoki docierają dwie barki z więźniami obozu Stutthof koło Gdańska.",
+   "dowody": [
+    {
+     "zrodlo": 10,
+     "cytat": "mit Gefangenen aus dem KZ Stutthof die Küste bei Neustadt"
+    },
+    {
+     "zrodlo": 19,
+     "cytat": "The prisoners of the Stutthof concentration camp had been stranded at this location on two barges during the night of May 3, 1945"
+    },
+    {
+     "zrodlo": 20,
+     "cytat": "zwei einfachen, eigentlich nur für Binnengewässer geeigneten Lastkähnen"
+    }
+   ]
+  },
+  {
+   "gdzie": "Barki ze Stutthofu",
+   "fakt": "Na każdej było 900–1000 osób, głównie Żydów. Rejs przeżyło około 730 na każdej z nich. Kapitanowie statków ich nie przyjęli. Tak piszą historycy, którzy przygotowują centrum dokumentacji w Neustadt.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 20,
+     "cytat": "etwa 900 bis 1.000 Menschen der brutalen Willkür ihrer Bewacher ausgesetzt – nur etwa 730 je Lastkahn überlebten die Zeit auf See … scheiterte jedoch unter anderem an der Weigerung der Kapitäne"
+    }
+   ]
+  },
+  {
+   "gdzie": "Barki ze Stutthofu",
+   "fakt": "Nocą barki, zostawione bez straży, osiadają na brzegu.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "we were left on the high seas, in the barges, alone … Shortly before dawn the barge run aground"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "ließ die Fahrzeuge treiben. Sie strandeten zwischen Neustadt und Pelzerhaken"
+    },
+    {
+     "zrodlo": 20,
+     "cytat": "Unbewacht lösten die Häftlinge die Leinen und die manövrierunfähigen Schuten trieben über Nacht an das Ufer"
+    }
+   ]
+  },
+  {
+   "gdzie": "Barki ze Stutthofu",
+   "fakt": "Norwescy więźniowie zrobili żagle z koców, opowiadał ocalały George Schwab.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 14,
+     "cytat": "Norwegian prisoners aboard Schwab's barge used blankets to make sails"
+    }
+   ]
+  },
+  {
+   "gdzie": "Strzały na plaży",
+   "fakt": "Esesmani, marynarze i inni uzbrojeni Niemcy strzelają do więźniów na barkach, na plaży i w drodze do Neustadt.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "one part of them clambered onto the barge and we'd hear a lot of shooting"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "Bereits auf den Fahrzeugen wurden Menschen erschossen, andere nach der Landung"
+    },
+    {
+     "zrodlo": 19,
+     "cytat": "SS, marines and other uniformed Germans shot at least 257 defenseless prisoners on the barges, here on the beach and on the march to Neustadt"
+    },
+    {
+     "zrodlo": 20,
+     "cytat": "Einige wurden auf den Schuten erschossen, andere während eines mehrstündigen Todesmarsches vom Strand"
+    }
+   ]
+  },
+  {
+   "gdzie": "Strzały na plaży",
+   "fakt": "Ginie od 257 do prawie 300 osób.",
+   "dowody": [
+    {
+     "zrodlo": 10,
+     "cytat": "Fast 300 von ihnen wurden erschossen"
+    },
+    {
+     "zrodlo": 19,
+     "cytat": "at least 257 defenseless prisoners"
+    },
+    {
+     "zrodlo": 20,
+     "cytat": "Etwa 270 Personen wurden auf diese Weise noch ermordet"
+    }
+   ]
+  },
+  {
+   "gdzie": "Strzały na plaży",
+   "fakt": "Piętnastoletni Manfred Goldberg stoi z matką w kolumnie. „Byliśmy prawie pewni, że teraz rozstrzelają nas”, wspominał.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 14,
+     "cytat": "And we felt practically certain that we would be shot next … But instead they lined us up into a column"
+    },
+    {
+     "zrodlo": 20,
+     "cytat": "Der 15-jährige Manfred Goldberg und seine Mutter Rosa"
+    }
+   ]
+  },
+  {
+   "gdzie": "Trzeci statek",
+   "fakt": "Kapitan „Athen” dostaje rozkaz, żeby wpłynąć do Neustadt po kolejnych więźniów. O 13.45 cumuje przy nabrzeżu, zapisał w raporcie.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 16,
+     "cytat": "ca. 12.30 Uhr erhielt ich vom Stadtkommandanten Neustadt den Befehl, in den Hafen einzulaufen und dort noch Häftlinge zu übernehmen … 13.45 Uhr am Kai fest"
+    }
+   ]
+  },
+  {
+   "gdzie": "Trzeci statek",
+   "fakt": "Gdy zaczyna się nalot, „Athen” stoi w porcie. Nie zostaje zatopiony, więc wielu ludzi na pokładzie przeżywa.",
+   "dowody": [
+    {
+     "zrodlo": 4,
+     "cytat": "dass das Boot rechtzeitig in den Hafen von Neustadt eingelaufen ist"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "weil die Athen dadurch dem Hauptangriff auf die draußen liegenden Schiffe entging"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "entging dem Untergang, da sie im Neustädter Marinehafen lag"
+    }
+   ]
+  },
+  {
+   "gdzie": "Trzeci statek",
+   "fakt": "Ocalało wszystkich 1998 więźniów, podają historycy z Neustadt.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 20,
+     "cytat": "Alle 1.998 KZ-Häftlinge an Bord überlebten"
     }
    ]
   },
@@ -253,6 +743,10 @@
    "gdzie": "Atak z powietrza",
    "fakt": "Myśliwce bombardujące Typhoon atakują statki w zatoce. Brytyjczycy chcą zatrzymać Niemców uciekających przez Bałtyk.",
    "dowody": [
+    {
+     "zrodlo": 6,
+     "cytat": "intended to stop German forces from retreating across the Baltic Sea"
+    },
     {
      "zrodlo": 10,
      "cytat": "Ziel war es, eine vermutete Absetzbewegung deutscher Truppen"
@@ -262,8 +756,8 @@
      "cytat": "there was going to be an attempt to flee by certain Nazi elements across the Baltic"
     },
     {
-     "zrodlo": 6,
-     "cytat": "intended to stop German forces from retreating across the Baltic Sea"
+     "zrodlo": 20,
+     "cytat": "um eine angenommene Absatzbewegung von Teilen der Wehrmacht nach Norwegen zu verhindern … Jagdbomber die Angriffe auf die Schiffe"
     }
    ]
   },
@@ -272,38 +766,60 @@
    "fakt": "„Cap Arcona” staje w ogniu i przewraca się na bok.",
    "dowody": [
     {
-     "zrodlo": 10,
-     "cytat": "brannte in kurzer Zeit aus"
+     "zrodlo": 7,
+     "cytat": "burned and capsized during the attack"
     },
     {
-     "zrodlo": 13,
-     "cytat": "the ship was set ablaze and it capsized"
+     "zrodlo": 10,
+     "cytat": "brannte in kurzer Zeit aus"
     },
     {
      "zrodlo": 11,
      "cytat": "kippte auf die Seite und brannte aus"
     },
     {
-     "zrodlo": 7,
-     "cytat": "burned and capsized during the attack"
+     "zrodlo": 13,
+     "cytat": "the ship was set ablaze and it capsized"
     }
    ]
   },
   {
    "gdzie": "Atak z powietrza",
-   "fakt": "„Thielbek” szybko tonie.",
+   "fakt": "Trafiły ją 64 rakiety, podaje Szlezwik-Holsztyn.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 11,
+     "cytat": "Die Briten trafen die \"Cap Arcona\" mit 64 Raketen"
+    }
+   ]
+  },
+  {
+   "gdzie": "Atak z powietrza",
+   "fakt": "„Thielbek” tonie w około 15 minut.",
    "dowody": [
     {
      "zrodlo": 10,
      "cytat": "sank nach etwa 15 Minuten"
     },
     {
-     "zrodlo": 11,
-     "cytat": "Die \"Thielbek\" sank"
+     "zrodlo": 20,
+     "cytat": "sank innerhalb von 15 Minuten"
     },
     {
-     "zrodlo": 7,
-     "cytat": "carrying about 2,000 prisoners, sank quickly"
+     "zrodlo": 22,
+     "cytat": "ging innerhalb von 15 Minuten unter"
+    }
+   ]
+  },
+  {
+   "gdzie": "Atak z powietrza",
+   "fakt": "Samoloty ostrzeliwują też ludzi na nabrzeżu, wspominał ranny żołnierz Werner Viehs, który patrzył z pociągu szpitalnego.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 22,
+     "cytat": "KZ-Gefangene am Kai , die auf die \"Athen\" eingeschifft werden sollten … Mein Lazarettzug stand an diesem 3. Mai nördlich Sierksdorf"
     }
    ]
   },
@@ -311,6 +827,10 @@
    "gdzie": "Woda i ogień",
    "fakt": "Wielu więźniów jest zamkniętych pod pokładem i nie może uciec przed ogniem.",
    "dowody": [
+    {
+     "zrodlo": 6,
+     "cytat": "drowned, were burned alive, or shot dead while trying to save themselves"
+    },
     {
      "zrodlo": 10,
      "cytat": "viele Gefangene unter Deck eingeschlossen"
@@ -320,26 +840,37 @@
      "cytat": "they were unable to get up-- to the top because of the flames"
     },
     {
-     "zrodlo": 6,
-     "cytat": "drowned, were burned alive, or shot dead while trying to save themselves"
+     "zrodlo": 20,
+     "cytat": "Für die meisten Häftlinge, die in den Laderäumen auf den unteren Decks eingepfercht waren, gab es kein Entkommen"
     }
    ]
   },
   {
    "gdzie": "Woda i ogień",
-   "fakt": "Inni skaczą do lodowatej wody, z dala od brzegu.",
+   "fakt": "Inni skaczą do wody, która ma najwyżej osiem stopni.",
    "dowody": [
     {
-     "zrodlo": 9,
-     "cytat": "struggling for survival in the icy Baltic waters"
+     "zrodlo": 4,
+     "cytat": "Im acht Grad kaltem Wasser"
     },
     {
      "zrodlo": 10,
-     "cytat": "Die Ostsee war nur etwa acht Grad kalt, das Ufer mehrere Kilometer entfernt"
+     "cytat": "Die Ostsee war nur etwa acht Grad kalt"
     },
     {
-     "zrodlo": 8,
-     "cytat": "many jumped into the ice-cold Baltic Sea and tried to swim ashore"
+     "zrodlo": 20,
+     "cytat": "in kurzer Zeit im 7 bis 8 Grad kalten Wasser"
+    }
+   ]
+  },
+  {
+   "gdzie": "Woda i ogień",
+   "fakt": "Na „Thielbeku” tysiące ludzi pchają się do czterech drabin. Suchowiakowi udaje się wydostać. Płynie około dwóch godzin i dociera na brzeg. „Wygrałem, ocaliłem życie”, wspominał.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 18,
+     "cytat": "Nur vier Leitern geben Tausenden von Menschen kaum eine Chance … So bin ich etwa 2 Stunden lang geschwommen … Ich habe gewonnen, mein Leben gerettet"
     }
    ]
   },
@@ -348,38 +879,119 @@
    "fakt": "Do ludzi w wodzie i na brzegu strzelano.",
    "dowody": [
     {
-     "zrodlo": 10,
-     "cytat": "dass Überlebende im Wasser beschossen wurden"
-    },
-    {
-     "zrodlo": 13,
-     "cytat": "on the beach, where they were shot by the SS"
+     "zrodlo": 6,
+     "cytat": "shot dead while trying to save themselves"
     },
     {
      "zrodlo": 8,
      "cytat": "continued to shoot at the prisoners who were trying to escape"
     },
     {
-     "zrodlo": 6,
-     "cytat": "shot dead while trying to save themselves"
+     "zrodlo": 10,
+     "cytat": "dass Überlebende im Wasser beschossen wurden"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "on the beach, where they were shot by the SS"
     }
    ]
   },
   {
-   "gdzie": "Trzeci statek",
-   "fakt": "„Athen” stoi w tym czasie w porcie w Neustadt. Nie zostaje zatopiony, więc wielu ludzi na pokładzie przeżywa.",
+   "gdzie": "Woda i ogień",
+   "fakt": "Załogi łodzi biły po rękach więźniów, którzy chwytali się burty, piszą historycy z Neustadt.",
+   "rozbieznosc": true,
    "dowody": [
     {
-     "zrodlo": 10,
-     "cytat": "rette vielen Menschen an Bord das Leben"
-    },
+     "zrodlo": 20,
+     "cytat": "schlugen die Bootsbesatzungen auf die Hände, bis sie zurück ins Wasser fielen, oder erschossen sie"
+    }
+   ]
+  },
+  {
+   "gdzie": "Woda i ogień",
+   "fakt": "Francuski lekarz Eugène Jeune pomagał na pokładzie poparzonym. Zginął w wieku 27 lat, opowiadał jego syn.",
+   "rozbieznosc": true,
+   "dowody": [
     {
-     "zrodlo": 12,
-     "cytat": "Die \"Athen\" entging dem Untergang, da sie im Neustädter Marinehafen lag"
-    },
+     "zrodlo": 19,
+     "cytat": "as a young 27-year-old doctor died on Cap Arcona on May 3, 1945 … had seen my father helping burned coprisoners"
+    }
+   ]
+  },
+  {
+   "gdzie": "Brytyjczycy w Neustadt",
+   "fakt": "Jeszcze tego samego dnia do miasta wjeżdżają brytyjskie czołgi.",
+   "dowody": [
     {
      "zrodlo": 4,
-     "cytat": "Boot rechtzeitig in den Hafen von Neustadt eingelaufen ist"
+     "cytat": "Erst eine Stunde vor dem Eintreffen der ersten britischen Panzer"
+    },
+    {
+     "zrodlo": 20,
+     "cytat": "am Ortsausgang von Neustadt die ersten britischen Panzer entgegenrollten"
+    },
+    {
+     "zrodlo": 22,
+     "cytat": "überfuhren die Panzer die nicht gesprengte Hafenbrücke und erreichten den Marktplatz von Neustadt"
+    }
+   ]
+  },
+  {
+   "gdzie": "Brytyjczycy w Neustadt",
+   "fakt": "Willi Neurath nie umie pływać, więc zostaje na płonącym statku. Zabierają go z niego Brytyjczycy. Na brzegu spotyka swoją żonę Evę, która go nie poznaje.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "he survived be-- because he couldn't swim … She didn't recognize the one person she wanted to see"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "Because he had never learned to swim, Willi Neurath stayed on board the ship when it capsized in flames … she did not recognize him at first"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "plucked Neurath and others from the listing deck of the Cap Arcona and took them to shore … Eva didn't recognize her husband"
+    }
+   ]
+  },
+  {
+   "gdzie": "Brytyjczycy w Neustadt",
+   "fakt": "7 maja przy pierwszych grobach stają ocaleni i brytyjscy żołnierze, podają Miejsce Pamięci Neuengamme i związki byłych więźniów.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 19,
+     "cytat": "representatives of the British Army and hundreds of former prisoners held a memorial service for the dead at the graves"
+    },
+    {
+     "zrodlo": 24,
+     "cytat": "British soldiers firing a salute at the mass graves in Neustadt-Pelzerhaken, 7 May 1945"
+    }
+   ]
+  },
+  {
+   "gdzie": "Raport majora Tilla",
+   "fakt": "Brytyjski śledczy, major Till, rozmawia z oficerem wywiadu lotnictwa. Ten dwa razy przyznaje, że 2 maja dostał wiadomość o więźniach. Był czas ostrzec pilotów, ale „przez jakieś przeoczenie wiadomości nigdy nie przekazano”. Raport cytuje Daniel Long.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 17,
+     "cytat": "has admitted on two occasions … that a message was received on 2nd May 1945 that these ships were loaded with KZ prisoners but that, although there was ample time to warn the pilots … by some oversight the message was never passed on"
+    }
+   ]
+  },
+  {
+   "gdzie": "Raport majora Tilla",
+   "fakt": "Till zaleca dalsze śledztwo. Według CBS News nic nie wiadomo o tym, żeby się odbyło.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "The report strongly urged that there be a follow-up investigation. That has never happened, has it? … Not to my knowledge"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "Cox said he is not aware of any follow-up investigation ever taking place"
     }
    ]
   },
@@ -388,22 +1000,37 @@
    "fakt": "Dokładnej liczby nikt nie zna. Najczęściej podaje się około 7000 ofiar na „Cap Arconie” i „Thielbeku” łącznie.",
    "dowody": [
     {
+     "zrodlo": 6,
+     "cytat": "Almost 7,000 prisoners drowned, were burned alive, or shot dead"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "Some 7,000 lost their lives when the British attacked two of the ships"
+    },
+    {
      "zrodlo": 10,
      "cytat": "häufig von rund 7000 Toten die Rede"
     },
     {
      "zrodlo": 11,
      "cytat": "Über 7.000 Menschen starben"
-    },
+    }
+   ]
+  },
+  {
+   "gdzie": "liczby",
+   "fakt": "Miejsce Pamięci Neuengamme szacuje, że pochowano około 4000 ofiar, a około 3000 ciał nigdy nie znaleziono.",
+   "rozbieznosc": true,
+   "dowody": [
     {
-     "zrodlo": 6,
-     "cytat": "Almost 7,000 prisoners drowned, were burned alive, or shot dead"
+     "zrodlo": 24,
+     "cytat": "around 4,000 victims of the shipping disaster are buried. Around 3,000 bodies were never recovered from the Baltic Sea"
     }
    ]
   },
   {
    "gdzie": "tabela",
-   "fakt": "prawie 7000",
+   "fakt": "Miejsce Pamięci Neuengamme: prawie 7000",
    "rozbieznosc": true,
    "dowody": [
     {
@@ -414,7 +1041,7 @@
   },
   {
    "gdzie": "tabela",
-   "fakt": "450",
+   "fakt": "Miejsce Pamięci Neuengamme: 450",
    "rozbieznosc": true,
    "dowody": [
     {
@@ -425,7 +1052,7 @@
   },
   {
    "gdzie": "tabela",
-   "fakt": "ponad 6000",
+   "fakt": "Archiwum Arolsen: ponad 6000",
    "rozbieznosc": true,
    "dowody": [
     {
@@ -436,7 +1063,7 @@
   },
   {
    "gdzie": "tabela",
-   "fakt": "około 600",
+   "fakt": "Archiwum Arolsen: około 600",
    "rozbieznosc": true,
    "dowody": [
     {
@@ -447,7 +1074,18 @@
   },
   {
    "gdzie": "tabela",
-   "fakt": "nie podaje",
+   "fakt": "Muzeum Holokaustu w Waszyngtonie: około 7000",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "Some 7,000 lost their lives"
+    }
+   ]
+  },
+  {
+   "gdzie": "tabela",
+   "fakt": "Muzeum Holokaustu w Waszyngtonie: około 600",
    "rozbieznosc": true,
    "dowody": [
     {
@@ -458,18 +1096,7 @@
   },
   {
    "gdzie": "tabela",
-   "fakt": "około 600",
-   "rozbieznosc": true,
-   "dowody": [
-    {
-     "zrodlo": 7,
-     "cytat": "Only about 600 prisoners from both ships survived"
-    }
-   ]
-  },
-  {
-   "gdzie": "tabela",
-   "fakt": "ponad 7000",
+   "fakt": "Kraj związkowy Szlezwik-Holsztyn: ponad 7000",
    "rozbieznosc": true,
    "dowody": [
     {
@@ -480,12 +1107,34 @@
   },
   {
    "gdzie": "tabela",
-   "fakt": "500",
+   "fakt": "Kraj związkowy Szlezwik-Holsztyn: 500",
    "rozbieznosc": true,
    "dowody": [
     {
      "zrodlo": 11,
      "cytat": "nur 500 überlebten die Katastrophe"
+    }
+   ]
+  },
+  {
+   "gdzie": "tabela",
+   "fakt": "„Nordkurier”: około 6400",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 10,
+     "cytat": "Rund 6400 der etwa 7000 Menschen auf Cap Arcona und Thielbek starben"
+    }
+   ]
+  },
+  {
+   "gdzie": "tabela",
+   "fakt": "„Nordkurier”: około 400",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 10,
+     "cytat": "Insgesamt überlebten nur etwa 400 Menschen"
     }
    ]
   },
@@ -505,16 +1154,38 @@
    "fakt": "Najpierw odmówił przyjęcia więźniów. Ustąpił dopiero pod groźbami SS.",
    "dowody": [
     {
+     "zrodlo": 4,
+     "cytat": "weigert sich zunächst, sein Schiff zur Verfügung zu stellen"
+    },
+    {
      "zrodlo": 10,
      "cytat": "weigerte sich zunächst"
     },
     {
      "zrodlo": 12,
      "cytat": "Der Widerstand des Kapitäns Bertram wurde durch die SS unter Waffenandrohung gebrochen"
-    },
+    }
+   ]
+  },
+  {
+   "gdzie": "Heinrich Bertram",
+   "fakt": "„Mam żonę i dwoje dzieci”, tłumaczył. Cytuje to „Nordkurier”.",
+   "rozbieznosc": true,
+   "dowody": [
     {
-     "zrodlo": 4,
-     "cytat": "weigert sich zunächst, sein Schiff zur Verfügung zu stellen"
+     "zrodlo": 10,
+     "cytat": "Ich habe eine Frau und zwei Kinder, und aus diesem Grunde werde ich den Befehlen des Wahnsinns Folge leisten"
+    }
+   ]
+  },
+  {
+   "gdzie": "Bogdan Suchowiak",
+   "fakt": "Inżynier z Poznania. Walczył we wrześniu 1939 roku i uciekł z niewoli. W więzieniach i obozach spędził 57 miesięcy, podaje Europe Remembers.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 18,
+     "cytat": "Bogdan wurde in der Stadt Posen (Polnisch: Poznań) geboren … dass Suchowiak Maschinenbauingenieur war … aus der er im Oktober 1939 fliehen konnte … siebenundfünfzig Monate, die ich in Gefängnissen und Konzentrationslagern"
     }
    ]
   },
@@ -523,16 +1194,27 @@
    "fakt": "Przeżył zatopienie statku.",
    "dowody": [
     {
-     "zrodlo": 10,
-     "cytat": "der Schauspieler Erwin Geschonneck"
-    },
-    {
      "zrodlo": 2,
      "cytat": "Er war einer von ihnen"
     },
     {
      "zrodlo": 3,
      "cytat": "overlevede han det allierede luftangreb på fangeskibet Cap Arcona"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "der Schauspieler Erwin Geschonneck"
+    }
+   ]
+  },
+  {
+   "gdzie": "Erwin Geschonneck",
+   "fakt": "Grał potem u Bertolta Brechta i w filmach NRD, podaje duńska encyklopedia Lex.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 3,
+     "cytat": "blev i 1949 engageret af Bertolt Brecht til Berliner Ensemble … blev DDR's mest populære filmskuespiller"
     }
    ]
   },
@@ -542,23 +1224,45 @@
    "rozbieznosc": true,
    "dowody": [
     {
-     "zrodlo": 14,
-     "cytat": "Goldberg was at a nearby German naval base, lined up under SS guard with other prisoners"
-    },
-    {
      "zrodlo": 5,
      "cytat": "herded onto barges"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "Goldberg was at a nearby German naval base, lined up under SS guard with other prisoners"
+    }
+   ]
+  },
+  {
+   "gdzie": "Manfred Goldberg",
+   "fakt": "Zmarł w listopadzie 2025 roku, podaje CBS News.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "This past November, Manfred Goldberg passed away at the age of 95"
+    }
+   ]
+  },
+  {
+   "gdzie": "Kazimierz Wajsen",
+   "fakt": "Był na „Athen”, potem na „Cap Arconie” i znów na „Athen”. Dzięki temu przeżył. Latami nie mógł udowodnić, że był w obozie. Opowiedziała o tym w Neustadt w 2022 roku jego wnuczka Magdalena.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 19,
+     "cytat": "taken aboard the Athen, after a few days he was moved with other prisoners to the Cap Arcona and then back to the Athen … years my grandfather could not prove that he had been imprisoned in Neuengamme"
     }
    ]
   },
   {
    "gdzie": "Walery Bronicki",
-   "fakt": "Według Archiwum Arolsen policja w Neustadt zapisała w czerwcu 1945 roku numer obozowy z jego ubrania. Dzięki temu po latach ustalono, kim był.",
+   "fakt": "Według Archiwum Arolsen policja w Neustadt zapisała w czerwcu 1945 roku numer obozowy znaleziony przy jego ciele. Dzięki temu po latach ustalono, kim był.",
    "rozbieznosc": true,
    "dowody": [
     {
      "zrodlo": 8,
-     "cytat": "recorded his prisoner number and arranged for him to be buried nearby"
+     "cytat": "during one of the daily salvage operations on the beaches of the Bay of Lübeck, the municipal police in Neustadt recorded his prisoner number"
     }
    ]
   },
@@ -578,6 +1282,10 @@
    "fakt": "Brytyjskie samoloty zaatakowały statki pełne więźniów, bo wzięto je za transport wojska.",
    "dowody": [
     {
+     "zrodlo": 8,
+     "cytat": "in the mistaken belief that they were carrying German troops"
+    },
+    {
      "zrodlo": 9,
      "cytat": "the Typhoons from the Second Tactical Air Force, launched their assault"
     },
@@ -592,10 +1300,6 @@
     {
      "zrodlo": 14,
      "cytat": "the attackers were British Typhoons"
-    },
-    {
-     "zrodlo": 8,
-     "cytat": "in the mistaken belief that they were carrying German troops"
     }
    ]
   },
@@ -604,16 +1308,16 @@
    "fakt": "Na dwóch zatopionych statkach byli głównie więźniowie z obozu Neuengamme.",
    "dowody": [
     {
-     "zrodlo": 13,
-     "cytat": "evacuated from the concentration camp of Neuengamme"
+     "zrodlo": 8,
+     "cytat": "to hold the prisoners from the Neuengamme concentration camp"
     },
     {
      "zrodlo": 11,
      "cytat": "Die Häftlinge aus dem Hamburger KZ Neuengamme mussten evakuiert werden"
     },
     {
-     "zrodlo": 8,
-     "cytat": "to hold the prisoners from the Neuengamme concentration camp"
+     "zrodlo": 13,
+     "cytat": "evacuated from the concentration camp of Neuengamme"
     }
    ]
   },
@@ -622,20 +1326,20 @@
    "fakt": "Przeżyło najwyżej kilkaset osób.",
    "dowody": [
     {
-     "zrodlo": 13,
-     "cytat": "Only about 400 people survived"
-    },
-    {
-     "zrodlo": 11,
-     "cytat": "nur 500 überlebten die Katastrophe"
-    },
-    {
      "zrodlo": 6,
      "cytat": "Only 450 prisoners survived"
     },
     {
      "zrodlo": 7,
      "cytat": "Only about 600 prisoners from both ships survived"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "nur 500 überlebten die Katastrophe"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "Only about 400 people survived"
     }
    ]
   },
@@ -644,12 +1348,12 @@
    "fakt": "Tak przypuszczają Archiwum Arolsen, władze Szlezwika-Holsztyna i niemiecka centrala edukacji obywatelskiej.",
    "dowody": [
     {
-     "zrodlo": 11,
-     "cytat": "dass die Nazis planten, das Schiff mit seiner \"Fracht\" auf Hoher See zu sprengen"
-    },
-    {
      "zrodlo": 8,
      "cytat": "the Nazis deliberately set the stage for the catastrophe"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "dass die Nazis planten, das Schiff mit seiner \"Fracht\" auf Hoher See zu sprengen"
     },
     {
      "zrodlo": 12,
@@ -670,30 +1374,23 @@
   },
   {
    "gdzie": "sporne",
-   "fakt": "Inne opracowania piszą o pływającym obozie koncentracyjnym.",
+   "fakt": "Kapitanowi Bertramowi powiedziano, że po więźniów płyną statki ze Szwecji, wynika z jego raportu.",
+   "rozbieznosc": true,
    "dowody": [
     {
-     "zrodlo": 12,
-     "cytat": "schwimmendes KZ"
-    },
-    {
-     "zrodlo": 4,
-     "cytat": "schwimmende KZs"
-    },
-    {
-     "zrodlo": 1,
-     "cytat": "floating concentration camp"
+     "zrodlo": 16,
+     "cytat": "Es seien bereits schwedische Schiffe unterwegs"
     }
    ]
   },
   {
    "gdzie": "sporne",
-   "fakt": "„Nordkurier” pisze, że sprawa nie jest wyjaśniona.",
+   "fakt": "Historycy z Neustadt oceniają, że źródła nie pozwalają tego rozstrzygnąć.",
    "rozbieznosc": true,
    "dowody": [
     {
-     "zrodlo": 10,
-     "cytat": "ist bis heute nicht eindeutig geklärt"
+     "zrodlo": 20,
+     "cytat": "Die vorliegenden Quellen lassen keine eindeutigen Aussagen darüber zu"
     }
    ]
   },
@@ -701,6 +1398,10 @@
    "gdzie": "sporne",
    "fakt": "Czerwony Krzyż ich ostrzegł. Wiadomość nie dotarła na czas do pilotów.",
    "dowody": [
+    {
+     "zrodlo": 4,
+     "cytat": "Zwar hat das Internationale Rote Kreuz die Briten am 2. Mai über das Vorgehen der SS informiert"
+    },
     {
      "zrodlo": 9,
      "cytat": "the warning arrived too late"
@@ -710,8 +1411,85 @@
      "cytat": "erhielten am selben Tag durch das Schweizer Rote Kreuz Nachricht"
     },
     {
+     "zrodlo": 20,
+     "cytat": "von einem Repräsentanten des Schweizer Roten Kreuzes erfahren, dass sich KZ-Häftlinge auf den Schiffen befanden"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Long uważa, że Wielka Brytania ponosi część odpowiedzialności.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 17,
+     "cytat": "Britain’s responsibility in the Cap Arcona tragedy cannot be ignored, nor can all the blame be attributed to the German elite"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Archiwista z Neustadt Wilhelm Lange główną winę przypisuje Niemcom.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
      "zrodlo": 4,
-     "cytat": "Zwar hat das Internationale Rote Kreuz die Briten am 2. Mai über das Vorgehen der SS informiert"
+     "cytat": "Die Hauptverantwortlichkeit für eine der schwersten Schiffskatastrophen der Geschichte liegt auf deutscher Seite"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Strzelali esesmani.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "prisoners who jumped into the water were shot by the SS"
+    },
+    {
+     "zrodlo": 4,
+     "cytat": "Ich habe die SS unterhalb von unserem Lazarettzug auf Häftlinge im Wasser schießen sehen"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "both the SS guards and, tragically, the British pilots continued to shoot at the prisoners"
+    },
+    {
+     "zrodlo": 23,
+     "cytat": "Many of them were shot in the water by the SS"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Ogień z samolotów też trafiał w rozbitków.",
+   "dowody": [
+    {
+     "zrodlo": 4,
+     "cytat": "Die Flugzeuge kamen immer wieder zurück und schossen auf die Flüchtlinge"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "the British pilots continued to shoot at the prisoners who were trying to escape"
+    },
+    {
+     "zrodlo": 19,
+     "cytat": "The British planes shot at the drowning prisoners"
+    },
+    {
+     "zrodlo": 20,
+     "cytat": "Auch britische Tiefflieger nahmen in Unkenntnis der Situation die Überlebenden im Wasser und die Rettungsboote unter Beschuss"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Nie. Śledztwo w sprawie więźniów ze Stutthofu umorzono, podaje „Nordkurier”.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 10,
+     "cytat": "Ermittlungen zu den Morden an den Stutthof-Häftlingen wurden später eingestellt. Eine gerichtliche Aufarbeitung fand nicht statt"
     }
    ]
   },
@@ -727,9 +1505,24 @@
    ]
   },
   {
+   "gdzie": "sporne",
+   "fakt": "Zeznania oficera wywiadu Long jednak w archiwach nie znalazł.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 17,
+     "cytat": "I have scoured archives in the UK and abroad and am certain that if it did exist it has since been removed from public consultation"
+    }
+   ]
+  },
+  {
    "gdzie": "dziś",
    "fakt": "Morze jeszcze długo wyrzucało na brzeg szczątki ofiar.",
    "dowody": [
+    {
+     "zrodlo": 6,
+     "cytat": "numerous bodies were washed ashore"
+    },
     {
      "zrodlo": 10,
      "cytat": "Viele Tote wurden an Küsten in Schleswig-Holstein und Mecklenburg-Vorpommern angespült"
@@ -737,10 +1530,6 @@
     {
      "zrodlo": 13,
      "cytat": "Skeletal remains washed ashore on the beaches in three consecutive decades"
-    },
-    {
-     "zrodlo": 6,
-     "cytat": "numerous bodies were washed ashore"
     }
    ]
   },
@@ -749,16 +1538,74 @@
    "fakt": "Pochowano je w kilku miejscach nad zatoką. Główny cmentarz jest w Neustadt.",
    "dowody": [
     {
-     "zrodlo": 13,
-     "cytat": "interred in mass graves at Neustadt in Holstein, Scharbeutz, and Timmendorfer Strand"
+     "zrodlo": 8,
+     "cytat": "the Cap Arcona cemetery of honor in Neustadt"
     },
     {
      "zrodlo": 11,
      "cytat": "Direkt an der Bucht liegt die zentrale Gedenkstätte - der Ehrenfriedhof in Neustadt"
     },
     {
-     "zrodlo": 8,
-     "cytat": "the Cap Arcona cemetery of honor in Neustadt"
+     "zrodlo": 13,
+     "cytat": "interred in mass graves at Neustadt in Holstein, Scharbeutz, and Timmendorfer Strand"
+    }
+   ]
+  },
+  {
+   "gdzie": "dziś",
+   "fakt": "Wrak „Cap Arcony” rozebrano w 1949 roku.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "lay half-sunken in Lübeck Bay for four years before being dismantled"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "later drifted ashore and was broken up in 1949"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "lay half-sunken in Lübeck Bay for four years before being dismantled"
+    }
+   ]
+  },
+  {
+   "gdzie": "dziś",
+   "fakt": "„Thielbeka” podniesiono z dna i od 1950 roku pływał jako „Reinbek”, podaje Miejsce Pamięci Neuengamme.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 24,
+     "cytat": "the ship went back into operation under its new name in July 1950"
+    }
+   ]
+  },
+  {
+   "gdzie": "dziś",
+   "fakt": "W Neustadt od 1990 roku działało małe muzeum.",
+   "dowody": [
+    {
+     "zrodlo": 12,
+     "cytat": "Am 3. Mai 1990 wurde das Museum Cap Arcona"
+    },
+    {
+     "zrodlo": 20,
+     "cytat": "in Neustadt seit 1990 bestehenden Cap-Arcona-Museums"
+    },
+    {
+     "zrodlo": 21,
+     "cytat": "The Cap Arcona Museum opened on 3 May 1990 in Neustadt"
+    }
+   ]
+  },
+  {
+   "gdzie": "dziś",
+   "fakt": "Ma je zastąpić centrum dokumentacji. Twórcy liczą na otwarcie w 2028 roku.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 20,
+     "cytat": "2028 wird das Dokumentationszentrum hoffentlich eröffnet werden können"
     }
    ]
   },
@@ -770,6 +1617,10 @@
     {
      "zrodlo": 8,
      "cytat": "still being used today to help give the victims their names back"
+    },
+    {
+     "zrodlo": 23,
+     "cytat": "we are appealing for volunteers to help digitize the index cards in this file"
     }
    ]
   }

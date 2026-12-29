@@ -4,7 +4,7 @@
   "podtytul": "Statki pełne więźniów obozów, zatopione przez tych, którzy szli ich wyzwolić",
   "data": "3 maja 1945",
   "miejsce": "Zatoka Lubecka, Niemcy",
-  "minuty": 3,
+  "minuty": 9,
   "ostrzezenie": "Teczka mówi o śmierci tysięcy ludzi w ogniu i w wodzie.",
   "obraz": {
     "plik": "przed.jpg",
@@ -100,22 +100,169 @@
             "cel": true
           }
         ]
+      },
+      {
+        "id": "baltyk",
+        "tytul": "Rejs barek ze Stutthofu",
+        "opis": "Mapa południowego Bałtyku: Hamburg, Neustadt, Gdynia, Hel i obóz Stutthof",
+        "uwaga": "Linia jest poglądowa. Hel jako miejsce wypłynięcia podaje CBS News.{1} Granice z końca 1945 r.",
+        "obszar": [
+          9,
+          52.6,
+          20.2,
+          56.2
+        ],
+        "rok": 1945,
+        "kraj": 260,
+        "rzekiDo": 5,
+        "rzekiGlowne": [],
+        "trasy": [
+          {
+            "id": "barki",
+            "pogladowa": true,
+            "punkty": [
+              [
+                54.6,
+                18.85
+              ],
+              [
+                54.95,
+                18
+              ],
+              [
+                54.85,
+                16.3
+              ],
+              [
+                54.5,
+                14.6
+              ],
+              [
+                54.8,
+                13.2
+              ],
+              [
+                54.5,
+                12
+              ],
+              [
+                54.15,
+                11.2
+              ],
+              [
+                54.08,
+                10.85
+              ]
+            ]
+          }
+        ],
+        "punkty": [
+          {
+            "nazwa": "Hamburg",
+            "lat": 53.55,
+            "lng": 9.99,
+            "podpis": "dol"
+          },
+          {
+            "nazwa": "Neustadt",
+            "lat": 54.1,
+            "lng": 10.81,
+            "podpis": "gora",
+            "cel": true
+          },
+          {
+            "nazwa": "Gdynia",
+            "lat": 54.52,
+            "lng": 18.53,
+            "podpis": "lewo"
+          },
+          {
+            "nazwa": "Hel",
+            "lat": 54.61,
+            "lng": 18.8,
+            "podpis": "prawo"
+          },
+          {
+            "nazwa": "Stutthof",
+            "lat": 54.33,
+            "lng": 19.15,
+            "podpis": "dol"
+          }
+        ]
+      },
+      {
+        "id": "statki",
+        "tytul": "Statki w zatoce, 3 maja 1945",
+        "opis": "Lista statków z liczbą więźniów na pokładzie",
+        "uwaga": "Źródła podają różne liczby.{4}{7}{8}{10}{16}{20}",
+        "schemat": [
+          {
+            "nazwa": "„Cap Arcona”",
+            "opis": "na kotwicy, 4200–4600 więźniów",
+            "cel": true
+          },
+          {
+            "nazwa": "„Thielbek”",
+            "opis": "na kotwicy, 2000–2800 więźniów",
+            "cel": true
+          },
+          {
+            "nazwa": "„Athen”",
+            "opis": "w porcie w Neustadt, około 2000 więźniów"
+          },
+          {
+            "nazwa": "„Deutschland”",
+            "opis": "na kotwicy, bez więźniów"
+          }
+        ]
+      },
+      {
+        "id": "wiadomosc",
+        "tytul": "Droga ostrzeżenia",
+        "opis": "Kolejne osoby, które wiedziały o więźniach na statkach",
+        "uwaga": "Nie wiadomo, komu dokładnie generał przekazał wiadomość.{17}",
+        "schemat": [
+          {
+            "nazwa": "Więzień",
+            "opis": "rzuca z „Thielbeka” pudełko z listem"
+          },
+          {
+            "nazwa": "Paul de Blonay",
+            "opis": "delegat Czerwonego Krzyża w Lubece"
+          },
+          {
+            "nazwa": "Generał Roberts",
+            "opis": "dowódca brytyjskiej dywizji pancernej"
+          },
+          {
+            "nazwa": "Oficer wywiadu",
+            "opis": "lotnictwo, dostaje wiadomość 2 maja"
+          },
+          {
+            "nazwa": "Piloci",
+            "opis": "nie dowiadują się niczego",
+            "cel": true
+          }
+        ]
       }
     ],
     "kroki": [
       {
-        "kiedy": "1927–1939",
+        "kiedy": "1927–1945",
         "tytul": "Luksusowy liniowiec",
-        "plansza": "zatoka",
+        "plansza": "baltyk",
         "punkty": [
-          "Hamburg"
+          "Hamburg",
+          "Gdynia"
         ],
         "tekst": [
-          "„Cap Arcona” to jeden z najbardziej znanych niemieckich liniowców. Od 1927 roku wozi pasażerów między Hamburgiem a Ameryką Południową.{10}{13}{14} Po wybuchu wojny zabiera ją marynarka i robi z niej pływającą kwaterę na Bałtyku.{10}{13}{14}"
+          "„Cap Arcona” to jeden z najbardziej znanych niemieckich liniowców. Od 1927 roku wozi pasażerów między Hamburgiem a Ameryką Południową.{10}{13}{14}{16}",
+          "Po wybuchu wojny zabiera ją marynarka i robi z niej pływającą kwaterę na Bałtyku.{13}{14}{16} Stoi w Gdyni, podaje holenderska baza wraków.{13}",
+          "Na początku 1945 roku wywozi z Prus Wschodnich rannych i uchodźców, podaje Miejsce Pamięci Neuengamme.{16} Od 14 kwietnia stoi z niesprawnym silnikiem w Zatoce Lubeckiej.{10}{14}{20}"
         ]
       },
       {
-        "kiedy": "Kwiecień 1945",
+        "kiedy": "kwiecień 1945",
         "tytul": "Opróżniony obóz",
         "plansza": "zatoka",
         "trasy": [
@@ -126,11 +273,13 @@
           "Lubeka"
         ],
         "tekst": [
-          "Do Hamburga zbliżają się Brytyjczycy. SS wywozi więźniów z obozu Neuengamme do Lubeki, koleją i pieszo.{6}{8}{10}{12}"
+          "Do Hamburga zbliżają się Brytyjczycy. Szef SS Heinrich Himmler rozkazał, by żaden więzień nie wpadł żywy w ręce wroga.{1}{9}{11}",
+          "SS wywozi więźniów z obozu Neuengamme pod Hamburgiem do Lubeki, koleją i pieszo.{6}{8}{10}{12} Jest ich 9–10 tysięcy.{6}{7}{8}{10}",
+          "Polak Bogdan Suchowiak leży w obozowym szpitalu i udaje chorego. Liczy, że doczeka aliantów. 21 kwietnia SS opróżnia także szpital, a chorych, którzy nie mogą iść, zabija. Opisuje to projekt Europe Remembers.{18}"
         ]
       },
       {
-        "kiedy": "Koniec kwietnia",
+        "kiedy": "od 20 kwietnia",
         "tytul": "Statki zamiast baraków",
         "plansza": "zatoka",
         "trasy": [
@@ -141,12 +290,81 @@
           "„Cap Arcona”"
         ],
         "tekst": [
-          "W Lubece ludzi upycha się na statkach: „Cap Arcona”, „Thielbek” i „Athen”.{8}{10}{12} Przejęcie statków zarządził hamburski dowódca partii nazistowskiej, Karl Kaufmann. Tak piszą historyk Daniel Long i Miejsce Pamięci Neuengamme.{6}{9}",
-          "Brakuje jedzenia i wody. Ludzie umierają jeszcze przed nalotem.{6}{8}{10}"
+          "W porcie w Lubece ludzi upycha się na frachtowcach „Thielbek” i „Athen”. „Athen” dowozi ich na „Cap Arconę”, która stoi w zatoce.{10}{12}{16} Przejęcie statków zarządził hamburski dowódca partii nazistowskiej, Karl Kaufmann. Tak piszą historyk Daniel Long i Miejsce Pamięci Neuengamme.{6}{9}",
+          "20 kwietnia na „Athen” wchodzi około 2300 więźniów i 280 strażników, zanotował kapitan statku Dietrich Nobmann.{16}",
+          "„Na swoim statku nie mam już nic do powiedzenia”, mówi kapitan „Thielbeka” John Jacobsen. Zapamiętał to oficer Walter Felgner.{16}"
         ]
       },
       {
-        "kiedy": "3 maja, po południu",
+        "kiedy": "26 kwietnia",
+        "tytul": "Kapitan odmawia",
+        "plansza": "zatoka",
+        "punkty": [
+          "„Cap Arcona”"
+        ],
+        "tekst": [
+          "Kapitan „Cap Arcony” Heinrich Bertram nie wpuszcza więźniów na pokład.{4}{10}{12}{16} 26 kwietnia oficer SS pokazuje mu pisemny rozkaz: rozstrzelać kapitana, jeśli dalej będzie odmawiał. „Zrozumiałem, że nawet moja śmierć nie powstrzyma załadunku więźniów”, napisał Bertram w raporcie z 1947 roku.{16}",
+          "Statek zbudowano dla 850 pasażerów, podaje Archiwum Arolsen.{8} Teraz jest na nim chwilami ponad 7000 ludzi, piszą „Nordkurier” i Miejsce Pamięci Neuengamme.{10}{16}"
+        ]
+      },
+      {
+        "kiedy": "koniec kwietnia",
+        "tytul": "Pod pokładem",
+        "plansza": "statki",
+        "tekst": [
+          "Brakuje jedzenia i wody. Ludzie umierają jeszcze przed nalotem.{6}{8}{10} „Nie było wody ani toalet, wszystko było potwornie brudne”, wspominał Holender Freek Lode.{6}",
+          "Suchowiak trafia do ładowni „Thielbeka”, co najmniej dziesięć metrów pod pokładem. Zamiast toalet stoją beczki. Dźwig wyciąga je nad głowami ludzi, a zawartość się wylewa, wspominał.{18}"
+        ]
+      },
+      {
+        "kiedy": "do 2 maja",
+        "tytul": "List w pudełku zapałek",
+        "plansza": "wiadomosc",
+        "tekst": [
+          "W porcie w Lubece obok Szwajcara Paula de Blonaya z Czerwonego Krzyża spada pudełko zapałek. W środku jest list o około 7000 więźniów na statkach, zeznał po wojnie.{17}",
+          "2 maja Brytyjczycy zajmują Lubekę.{12}{20}{21} De Blonay ostrzega brytyjskiego generała, pisze Daniel Long.{17} Wiadomość nie dociera do pilotów.{4}{9}{10}{12}{20}"
+        ]
+      },
+      {
+        "kiedy": "noc z 2 na 3 maja",
+        "tytul": "Barki ze Stutthofu",
+        "plansza": "baltyk",
+        "trasy": [
+          "barki"
+        ],
+        "punkty": [
+          "Stutthof",
+          "Hel",
+          "Neustadt"
+        ],
+        "tekst": [
+          "Do zatoki docierają dwie barki z więźniami obozu Stutthof koło Gdańska.{10}{19}{20} Na każdej było 900–1000 osób, głównie Żydów. Rejs przeżyło około 730 na każdej z nich. Kapitanowie statków ich nie przyjęli. Tak piszą historycy, którzy przygotowują centrum dokumentacji w Neustadt.{20}",
+          "Nocą barki, zostawione bez straży, osiadają na brzegu.{1}{10}{20} Norwescy więźniowie zrobili żagle z koców, opowiadał ocalały George Schwab.{14}"
+        ]
+      },
+      {
+        "kiedy": "3 maja, rano",
+        "tytul": "Strzały na plaży",
+        "plansza": "zatoka",
+        "punkty": [
+          "Neustadt"
+        ],
+        "tekst": [
+          "Esesmani, marynarze i inni uzbrojeni Niemcy strzelają do więźniów na barkach, na plaży i w drodze do Neustadt.{1}{10}{19}{20} Ginie od 257 do prawie 300 osób.{10}{19}{20}",
+          "Piętnastoletni Manfred Goldberg stoi z matką w kolumnie. „Byliśmy prawie pewni, że teraz rozstrzelają nas”, wspominał.{14}{20}"
+        ]
+      },
+      {
+        "kiedy": "3 maja, 12.30",
+        "tytul": "Trzeci statek",
+        "plansza": "statki",
+        "tekst": [
+          "Kapitan „Athen” dostaje rozkaz, żeby wpłynąć do Neustadt po kolejnych więźniów. O 13.45 cumuje przy nabrzeżu, zapisał w raporcie.{16}",
+          "Gdy zaczyna się nalot, „Athen” stoi w porcie. Nie zostaje zatopiony, więc wielu ludzi na pokładzie przeżywa.{4}{10}{12} Ocalało wszystkich 1998 więźniów, podają historycy z Neustadt.{20}"
+        ]
+      },
+      {
+        "kiedy": "3 maja, około 15.00",
         "tytul": "Atak z powietrza",
         "plansza": "zatoka",
         "punkty": [
@@ -154,7 +372,9 @@
           "Neustadt"
         ],
         "tekst": [
-          "Myśliwce bombardujące Typhoon atakują statki w zatoce. Brytyjczycy chcą zatrzymać Niemców uciekających przez Bałtyk.{6}{10}{14} „Cap Arcona” staje w ogniu i przewraca się na bok.{7}{10}{11}{13} „Thielbek” szybko tonie.{7}{10}{11}"
+          "Myśliwce bombardujące Typhoon atakują statki w zatoce. Brytyjczycy chcą zatrzymać Niemców uciekających przez Bałtyk.{6}{10}{14}{20}",
+          "„Cap Arcona” staje w ogniu i przewraca się na bok.{7}{10}{11}{13} Trafiły ją 64 rakiety, podaje Szlezwik-Holsztyn.{11} „Thielbek” tonie w około 15 minut.{10}{20}{22}",
+          "Samoloty ostrzeliwują też ludzi na nabrzeżu, wspominał ranny żołnierz Werner Viehs, który patrzył z pociągu szpitalnego.{22}"
         ]
       },
       {
@@ -166,19 +386,37 @@
           "Neustadt"
         ],
         "tekst": [
-          "Wielu więźniów jest zamkniętych pod pokładem i nie może uciec przed ogniem.{6}{10}{14} Inni skaczą do lodowatej wody, z dala od brzegu.{8}{9}{10}",
-          "Do ludzi w wodzie i na brzegu strzelano.{6}{8}{10}{13}"
+          "Wielu więźniów jest zamkniętych pod pokładem i nie może uciec przed ogniem.{6}{10}{14}{20} Inni skaczą do wody, która ma najwyżej osiem stopni.{4}{10}{20}",
+          "Na „Thielbeku” tysiące ludzi pchają się do czterech drabin. Suchowiakowi udaje się wydostać. Płynie około dwóch godzin i dociera na brzeg. „Wygrałem, ocaliłem życie”, wspominał.{18}",
+          "Do ludzi w wodzie i na brzegu strzelano.{6}{8}{10}{13} Załogi łodzi biły po rękach więźniów, którzy chwytali się burty, piszą historycy z Neustadt.{20}",
+          "Francuski lekarz Eugène Jeune pomagał na pokładzie poparzonym. Zginął w wieku 27 lat, opowiadał jego syn.{19}"
         ]
       },
       {
-        "kiedy": "3 maja, port w Neustadt",
-        "tytul": "Trzeci statek",
+        "kiedy": "3 maja, wieczór",
+        "tytul": "Brytyjczycy w Neustadt",
         "plansza": "zatoka",
         "punkty": [
           "Neustadt"
         ],
         "tekst": [
-          "„Athen” stoi w tym czasie w porcie w Neustadt. Nie zostaje zatopiony, więc wielu ludzi na pokładzie przeżywa.{4}{10}{12}"
+          "Jeszcze tego samego dnia do miasta wjeżdżają brytyjskie czołgi.{4}{20}{22}",
+          "Willi Neurath nie umie pływać, więc zostaje na płonącym statku. Zabierają go z niego Brytyjczycy. Na brzegu spotyka swoją żonę Evę, która go nie poznaje.{1}{8}{14}",
+          "7 maja przy pierwszych grobach stają ocaleni i brytyjscy żołnierze, podają Miejsce Pamięci Neuengamme i związki byłych więźniów.{19}{24}"
+        ],
+        "obraz": {
+          "plik": "pomnik.jpg",
+          "alt": "Kamienny pomnik na cmentarzu ofiar w Neustadt",
+          "podpis": "Cmentarz ofiar w Neustadt, 2005 r. Fot. Waterproof947, CC BY-SA 3.0.{25}"
+        }
+      },
+      {
+        "kiedy": "1945",
+        "tytul": "Raport majora Tilla",
+        "plansza": "wiadomosc",
+        "tekst": [
+          "Brytyjski śledczy, major Till, rozmawia z oficerem wywiadu lotnictwa. Ten dwa razy przyznaje, że 2 maja dostał wiadomość o więźniach. Był czas ostrzec pilotów, ale „przez jakieś przeoczenie wiadomości nigdy nie przekazano”. Raport cytuje Daniel Long.{17}",
+          "Till zaleca dalsze śledztwo. Według CBS News nic nie wiadomo o tym, żeby się odbyło.{1}{14}"
         ]
       }
     ]
@@ -186,7 +424,8 @@
   "liczby": {
     "tytul": "Ilu zginęło",
     "wstep": [
-      "Dokładnej liczby nikt nie zna. Najczęściej podaje się około 7000 ofiar na „Cap Arconie” i „Thielbeku” łącznie.{6}{10}{11}"
+      "Dokładnej liczby nikt nie zna. Najczęściej podaje się około 7000 ofiar na „Cap Arconie” i „Thielbeku” łącznie.{6}{7}{10}{11}",
+      "Miejsce Pamięci Neuengamme szacuje, że pochowano około 4000 ofiar, a około 3000 ciał nigdy nie znaleziono.{24}"
     ],
     "poWykresie": [],
     "tabela": {
@@ -209,13 +448,18 @@
         ],
         [
           "Muzeum Holokaustu w Waszyngtonie",
-          "nie podaje{7}",
+          "około 7000{7}",
           "około 600{7}"
         ],
         [
           "Kraj związkowy Szlezwik-Holsztyn",
           "ponad 7000{11}",
           "500{11}"
+        ],
+        [
+          "„Nordkurier”",
+          "około 6400{10}",
+          "około 400{10}"
         ]
       ],
       "uwaga": "„Nordkurier” wyjaśnia, że liczba 7000 bywa podawana dla wszystkich ofiar tego dnia, a nie tylko dla jednego statku.{10}"
@@ -228,22 +472,32 @@
       {
         "imie": "Heinrich Bertram",
         "kto": "kapitan „Cap Arcony”",
-        "tekst": "Najpierw odmówił przyjęcia więźniów. Ustąpił dopiero pod groźbami SS.{4}{10}{12}"
+        "tekst": "Najpierw odmówił przyjęcia więźniów. Ustąpił dopiero pod groźbami SS.{4}{10}{12} „Mam żonę i dwoje dzieci”, tłumaczył. Cytuje to „Nordkurier”.{10}"
+      },
+      {
+        "imie": "Bogdan Suchowiak",
+        "kto": "polski oficer rezerwy, więzień Neuengamme",
+        "tekst": "Inżynier z Poznania. Walczył we wrześniu 1939 roku i uciekł z niewoli. W więzieniach i obozach spędził 57 miesięcy, podaje Europe Remembers.{18}"
       },
       {
         "imie": "Erwin Geschonneck",
         "kto": "więzień, po wojnie aktor",
-        "tekst": "Przeżył zatopienie statku.{2}{3}{10}"
+        "tekst": "Przeżył zatopienie statku.{2}{3}{10} Grał potem u Bertolta Brechta i w filmach NRD, podaje duńska encyklopedia Lex.{3}"
       },
       {
         "imie": "Manfred Goldberg",
         "kto": "więzień obozu Stutthof",
-        "tekst": "Opowiadał, że do zatoki przywieziono go na barce. Nalot widział z brzegu, stojąc w kolumnie pilnowanej przez SS.{5}{14}"
+        "tekst": "Opowiadał, że do zatoki przywieziono go na barce. Nalot widział z brzegu, stojąc w kolumnie pilnowanej przez SS.{5}{14} Zmarł w listopadzie 2025 roku, podaje CBS News.{1}"
+      },
+      {
+        "imie": "Kazimierz Wajsen",
+        "kto": "polski robotnik przymusowy, więzień Neuengamme",
+        "tekst": "Był na „Athen”, potem na „Cap Arconie” i znów na „Athen”. Dzięki temu przeżył. Latami nie mógł udowodnić, że był w obozie. Opowiedziała o tym w Neustadt w 2022 roku jego wnuczka Magdalena.{19}"
       },
       {
         "imie": "Walery Bronicki",
         "kto": "polski jeniec, więzień podobozu Neuengamme",
-        "tekst": "Według Archiwum Arolsen policja w Neustadt zapisała w czerwcu 1945 roku numer obozowy z jego ubrania. Dzięki temu po latach ustalono, kim był.{8}"
+        "tekst": "Według Archiwum Arolsen policja w Neustadt zapisała w czerwcu 1945 roku numer obozowy znaleziony przy jego ciele. Dzięki temu po latach ustalono, kim był.{8}"
       }
     ]
   },
@@ -252,7 +506,7 @@
     "opis": "Dwa głosy z „Thielbeka” na planszy Miejsca Pamięci Neuengamme: kapitan John Jacobsen w liście do armatora z 23 kwietnia 1945 r. i drugi oficer Walter Felgner w wywiadzie z 1983 r. Tłumaczenie z angielskiego na potrzeby teczki.{6}",
     "fragmenty": [
       "Po zakończeniu tej operacji statek trzeba będzie prawdopodobnie odkazić.",
-      "A potem przyszli ci ludzie. Wiedzieliśmy, że w Niemczech są obozy koncentracyjne, powiedziałbym, że wiedzieli o nich prawie wszyscy. Ale nie wiedzieliśmy, jak ci ludzie wyglądają. To był dla nas wstrząs."
+      "A potem przyszli ci ludzie. Wiedzieliśmy, że w Niemczech są obozy koncentracyjne, powiedziałbym, że wiedzieli o nich prawie wszyscy. Wiedzieliśmy też, że to nie domy wypoczynkowe. Ale nie wiedzieliśmy, jak ci ludzie wyglądają. To był dla nas wstrząs."
     ]
   },
   "ocena": {
@@ -265,15 +519,23 @@
     "sporne": [
       {
         "pytanie": "Czy naziści chcieli zatopić statki razem z ludźmi?",
-        "odpowiedz": "Tak przypuszczają Archiwum Arolsen, władze Szlezwika-Holsztyna i niemiecka centrala edukacji obywatelskiej.{8}{11}{12} Historyk Daniel Long widzi w statkach raczej prowizoryczne przedłużenie obozu.{9} Inne opracowania piszą o pływającym obozie koncentracyjnym.{1}{4}{12} „Nordkurier” pisze, że sprawa nie jest wyjaśniona.{10}"
+        "odpowiedz": "Tak przypuszczają Archiwum Arolsen, władze Szlezwika-Holsztyna i niemiecka centrala edukacji obywatelskiej.{8}{11}{12} Historyk Daniel Long widzi w statkach raczej prowizoryczne przedłużenie obozu.{9} Kapitanowi Bertramowi powiedziano, że po więźniów płyną statki ze Szwecji, wynika z jego raportu.{16} Historycy z Neustadt oceniają, że źródła nie pozwalają tego rozstrzygnąć.{20}"
       },
       {
         "pytanie": "Czy Brytyjczycy wiedzieli o więźniach?",
-        "odpowiedz": "Czerwony Krzyż ich ostrzegł. Wiadomość nie dotarła na czas do pilotów.{4}{9}{12}"
+        "odpowiedz": "Czerwony Krzyż ich ostrzegł. Wiadomość nie dotarła na czas do pilotów.{4}{9}{12}{20} Long uważa, że Wielka Brytania ponosi część odpowiedzialności.{17} Archiwista z Neustadt Wilhelm Lange główną winę przypisuje Niemcom.{4}"
+      },
+      {
+        "pytanie": "Kto strzelał do ludzi w wodzie?",
+        "odpowiedz": "Strzelali esesmani.{1}{4}{8}{23} Ogień z samolotów też trafiał w rozbitków.{4}{8}{19}{20}"
+      },
+      {
+        "pytanie": "Czy ktoś stanął przed sądem za strzały na plaży?",
+        "odpowiedz": "Nie. Śledztwo w sprawie więźniów ze Stutthofu umorzono, podaje „Nordkurier”.{10}"
       },
       {
         "pytanie": "Czy akta są utajnione do 2045 roku?",
-        "odpowiedz": "Tak pisano w prasie. Według Daniela Longa, który z tych akt korzystał, udostępniono je już w 1972 roku.{9}"
+        "odpowiedz": "Tak pisano w prasie. Według Daniela Longa, który z tych akt korzystał, udostępniono je już w 1972 roku.{9} Zeznania oficera wywiadu Long jednak w archiwach nie znalazł.{17}"
       }
     ]
   },
@@ -281,7 +543,9 @@
     "tytul": "Dziś",
     "tekst": [
       "Morze jeszcze długo wyrzucało na brzeg szczątki ofiar.{6}{10}{13} Pochowano je w kilku miejscach nad zatoką. Główny cmentarz jest w Neustadt.{8}{11}{13}",
-      "Archiwum Arolsen wciąż ustala nazwiska i szuka rodzin.{8}"
+      "Wrak „Cap Arcony” rozebrano w 1949 roku.{1}{13}{14} „Thielbeka” podniesiono z dna i od 1950 roku pływał jako „Reinbek”, podaje Miejsce Pamięci Neuengamme.{24}",
+      "W Neustadt od 1990 roku działało małe muzeum.{12}{20}{21} Ma je zastąpić centrum dokumentacji. Twórcy liczą na otwarcie w 2028 roku.{20}",
+      "Archiwum Arolsen wciąż ustala nazwiska i szuka rodzin.{8}{23}"
     ]
   },
   "mapa": {
@@ -289,7 +553,7 @@
     "tekst": "Pokaż na mapie"
   },
   "zrodla": {
-    "wstep": "Teczka opiera się na opracowaniach miejsc pamięci i archiwów oraz na artykułach historyków. Przy liczbach pokazuje rozbieżności.",
+    "wstep": "Teczka opiera się na opracowaniach miejsc pamięci i archiwów, relacjach świadków oraz artykułach historyków. Przy liczbach pokazuje rozbieżności. Źródła 1 i 14 to jeden program, 9 i 17 napisał ten sam autor, 8 i 23 wydało jedno archiwum, a 6, 16, 21 i 24 jedno miejsce pamięci. Dlatego obok nich podano zwykle inne.",
     "lista": [
       {
         "opis": "„Victims' families remember Nazi ship sunk with prisoners on board”, 60 Minutes, CBS News.",
@@ -364,6 +628,56 @@
       {
         "opis": "„Cap Arcona 1”, czasopismo „Werft Reederei Hafen”, 1927, Wikimedia Commons, domena publiczna.",
         "link": "https://commons.wikimedia.org/wiki/File:Cap_Arcona_1.JPG",
+        "jezyk": ""
+      },
+      {
+        "opis": "„»Cap Arcona« – Die Schiffe”, raporty kapitanów i relacje załóg, Miejsce Pamięci Neuengamme (PDF).",
+        "link": "https://www.lernwerkstatt-neuengamme.de/medien/pdf/ha7_4_6_3_thm_2460.pdf",
+        "jezyk": "niem."
+      },
+      {
+        "opis": "D. Long, „A Controversial History? An Analysis of British Attitudes and Responsibility in the Bombing of the Cap Arcona”, Uniwersytet w Southampton (PDF).",
+        "link": "https://cdn.southampton.ac.uk/assets/imported/transforms/content-block/UsefulDownloads_Download/0ED7F6B10A8C48A99441F1705EF8E383/Daniel%20Long%20-%20A%20Controversial%20History,%20An%20Analysis%20of%20British%20Attitudes%20....pdf",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Bogdan Suchowiak”, biografia z fragmentami wspomnień, Europe Remembers.",
+        "link": "https://www.europeremembers.com/stories/458/bogdan-suchowiak",
+        "jezyk": "niem."
+      },
+      {
+        "opis": "Przemówienia z uroczystości w Neustadt, 3 maja 2022 r., i historia cmentarza, związki byłych więźniów Neuengamme (PDF).",
+        "link": "https://poppenbuettel.gedenkstaetten-hamburg.de/fileadmin/user_upload/aktuelles/2022/2022.05.03_Reden_Neustadt_eng.pdf",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "S. Nies, J. Werner, M. Schlippes, „Erinnern an Kriegsendphasenverbrechen an der Ostseeküste”, „Gedenkstättenrundbrief” 216 (PDF).",
+        "link": "https://www.gedenkstaettenforum.de/fileadmin/user_upload/Aktivitaeten/Rundbrief/Rundbriefe_PDF/einzelne_Artikel/211-240/216/01_Nies-Werner-Schlippes_Erinnern.pdf",
+        "jezyk": "niem."
+      },
+      {
+        "opis": "„Bay of Lübeck: Neustadt in Holstein (Sinking of prisoner ships)”, Miejsce Pamięci Neuengamme.",
+        "link": "https://www.kz-gedenkstaette-neuengamme.de/en/history/satellite-camps/satellite-camps/bay-of-luebeck-neustadt-in-holstein-sinking-of-prisoner-ships/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "W. Viehs, relacja świadka nalotu, Niemieckie Muzeum Historyczne (LeMO).",
+        "link": "https://www.dhm.de/lemo/zeitzeugen/werner-viehs-untergang-der-cap-arcona-und-kriegsende-1945",
+        "jezyk": "niem."
+      },
+      {
+        "opis": "„New information on survivors of the Cap Arcona?”, Arolsen Archives, 2024.",
+        "link": "https://arolsen-archives.org/en/news/everynamecounts-new-information-on-survivors-of-the-cap-arconaap-arcona/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Podpisy zdjęć o losach statków, grobach i pomnikach, wystawa „Traces of History”, Miejsce Pamięci Neuengamme (PDF).",
+        "link": "https://www.lernwerkstatt-neuengamme.de/medien/pdf/zeitspuren_sam_caparcona_west_engl.pdf",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Neustadt Holstein Cap Arcona”, fot. Waterproof947, 2005, Wikimedia Commons, CC BY-SA 3.0.",
+        "link": "https://commons.wikimedia.org/wiki/File:Neustadt_Holstein_Cap_Arcona.jpg",
         "jezyk": ""
       }
     ]

@@ -1,191 +1,51 @@
 {
-  "opis": "Spis teczek w kolejności na stronie (chronologicznie). „lata” to data na karcie, gdy nie ma jej w tytule ani w miejscu. Treść każdej teczki jest w <id>.json, obrazy w ../../teczki/<id>/. Zasady: archiwum/PLAN.md.",
-  "teczki": [
-    {
-      "id": "cuszima-1905",
-      "tytul": "Cuszima 1905",
-      "podtytul": "Flota, która płynęła siedem miesięcy przez pół świata, żeby zginąć w dwa dni",
-      "miejsce": "z Bałtyku do Cieśniny Koreańskiej",
-      "minuty": 10,
-      "obraz": "oriol.jpg"
-    },
-    {
-      "id": "nazino-1933",
-      "tytul": "Nazino 1933",
-      "podtytul": "Sześć tysięcy ludzi na bezludnej wyspie, bez dachu, narzędzi i chleba",
-      "miejsce": "Syberia Zachodnia, ZSRR",
-      "minuty": 8,
-      "obraz": "barka.jpg"
-    },
-    {
-      "id": "operacja-polska-nkwd",
-      "tytul": "Operacja polska NKWD",
-      "podtytul": "W ZSRR wystarczyło mieć polskie nazwisko, żeby zostać „szpiegiem”",
-      "lata": "1937–1938",
-      "miejsce": "ZSRR",
-      "minuty": 8,
-      "obraz": "rozkaz.jpg"
-    },
-    {
-      "id": "jednostka-731",
-      "tytul": "Jednostka 731",
-      "podtytul": "Japońscy lekarze robili doświadczenia na ludziach. USA dały im bezkarność w zamian za wyniki",
-      "lata": "1936–1945",
-      "miejsce": "Harbin, Chiny",
-      "minuty": 3,
-      "obraz": "kompleks.jpg"
-    },
-    {
-      "id": "struma-1942",
-      "tytul": "„Struma”",
-      "podtytul": "Prawie 800 uchodźców na statku, którego nikt nie chciał przyjąć",
-      "lata": "1942",
-      "miejsce": "Konstanca, Stambuł, Morze Czarne",
-      "minuty": 8,
-      "obraz": "struma.jpg"
-    },
-    {
-      "id": "smiersz",
-      "tytul": "Smiersz",
-      "podtytul": "„Śmierć szpiegom”: służba, która podlegała tylko Stalinowi",
-      "miejsce": "ZSRR i Europa Środkowa, 1943–1946",
-      "minuty": 8,
-      "obraz": "okladka-spis.jpg"
-    },
-    {
-      "id": "mincemeat-1943",
-      "tytul": "Mincemeat",
-      "podtytul": "Martwy bezdomny z fałszywymi listami, który oszukał Hitlera",
-      "lata": "1943",
-      "miejsce": "Londyn, Huelva w Hiszpanii i Sycylia",
-      "minuty": 8,
-      "obraz": "ciezarowka.jpg"
-    },
-    {
-      "id": "akcja-goral-1943",
-      "tytul": "Akcja „Góral”",
-      "podtytul": "Armia Krajowa zabiera Niemcom ponad 100 milionów złotych w dwie i pół minuty",
-      "lata": "1943",
-      "miejsce": "Warszawa",
-      "minuty": 8,
-      "obraz": "senatorska.jpg"
-    },
-    {
-      "id": "bari-1943",
-      "tytul": "Nalot na Bari",
-      "podtytul": "Gaz bojowy, o którym nikt nie powiedział lekarzom",
-      "lata": "1943",
-      "miejsce": "Bari, południowe Włochy",
-      "minuty": 3,
-      "obraz": "port.jpg"
-    },
-    {
-      "id": "most-iii-1944",
-      "tytul": "Most III",
-      "podtytul": "Samolot ugrzązł w błocie, a w środku były części tajnej rakiety Hitlera",
-      "lata": "1944",
-      "miejsce": "Wał-Ruda koło Tarnowa",
-      "minuty": 8,
-      "obraz": "v2.jpg"
-    },
-    {
-      "id": "cap-arcona-1945",
-      "tytul": "Cap Arcona",
-      "podtytul": "Statki pełne więźniów obozów, zatopione przez tych, którzy szli ich wyzwolić",
-      "lata": "3 maja 1945",
-      "miejsce": "Zatoka Lubecka, Niemcy",
-      "minuty": 3,
-      "obraz": "przed.jpg"
-    },
-    {
-      "id": "itter-1945",
-      "tytul": "Zamek Itter",
-      "podtytul": "Bitwa, w której Amerykanie i Niemcy razem bronili Francuzów przed SS",
-      "lata": "5 maja 1945",
-      "miejsce": "Itter w Tyrolu, Austria",
-      "minuty": 3,
-      "obraz": "zamek.jpg"
-    },
-    {
-      "id": "oblawa-augustowska-1945",
-      "tytul": "Obława augustowska",
-      "podtytul": "Wojna już się skończyła, a setki ludzi zabrano z domów i nikt ich więcej nie zobaczył",
-      "lata": "lipiec 1945",
-      "miejsce": "Suwalszczyzna, Polska",
-      "minuty": 8,
-      "obraz": "pomnik.jpg"
-    },
-    {
-      "id": "stasi",
-      "tytul": "Stasi",
-      "podtytul": "Tajna policja NRD zbierała nawet zapachy ludzi",
-      "lata": "1950–1990",
-      "miejsce": "NRD",
-      "minuty": 3,
-      "obraz": "biuro.jpg"
-    },
-    {
-      "id": "castle-bravo-1954",
-      "tytul": "Castle Bravo",
-      "podtytul": "Bomba, która wybuchła mocniej, niż obliczono, i śnieg, który nie był śniegiem",
-      "lata": "1954",
-      "miejsce": "Atol Bikini, Wyspy Marshalla",
-      "minuty": 3,
-      "obraz": "wybuch.jpg"
-    },
-    {
-      "id": "majak-1957",
-      "tytul": "Majak",
-      "podtytul": "Katastrofa jądrowa w mieście, którego nie było na mapie",
-      "lata": "1957",
-      "miejsce": "Ural, ZSRR",
-      "minuty": 3,
-      "obraz": "rzeka.jpg"
-    },
-    {
-      "id": "nowoczerkask-1962",
-      "tytul": "Nowoczerkask",
-      "podtytul": "Robotnicy szli z portretem Lenina. Wojsko otworzyło ogień",
-      "lata": "1962",
-      "miejsce": "Nowoczerkask, ZSRR",
-      "minuty": 3,
-      "obraz": "fabryka.jpg"
-    },
-    {
-      "id": "vajont-1963",
-      "tytul": "Vajont",
-      "podtytul": "Zapora wytrzymała. Zbocze nie",
-      "lata": "1963",
-      "miejsce": "Longarone, Włochy",
-      "minuty": 3,
-      "obraz": "longarone.jpg"
-    },
-    {
-      "id": "my-lai-1968",
-      "tytul": "Mỹ Lai",
-      "podtytul": "Poranek, w którym amerykańscy żołnierze zabili setki mieszkańców wietnamskiej wsi",
-      "lata": "1968",
-      "miejsce": "Sơn Mỹ, Wietnam",
-      "minuty": 3,
-      "obraz": "wies.jpg"
-    },
-    {
-      "id": "operacja-kondor",
-      "tytul": "Operacja Kondor",
-      "podtytul": "Dyktatury Ameryki Południowej łączą siły, żeby ścigać przeciwników za granicą",
-      "lata": "od 1975",
-      "miejsce": "Ameryka Południowa",
-      "minuty": 3,
-      "obraz": "pomnik.jpg"
-    },
-    {
-      "id": "able-archer-1983",
-      "tytul": "Able Archer 83",
-      "podtytul": "Ćwiczenia NATO, które Moskwa mogła wziąć za początek wojny",
-      "lata": "1983",
-      "miejsce": "Europa Zachodnia i Środkowa",
-      "minuty": 3,
-      "obraz": "raport.jpg"
-    }
-  ]
+ "opis": "Spis teczek w kolejności na stronie (chronologicznie). „lata” to data na karcie, gdy nie ma jej w tytule ani w miejscu. Treść każdej teczki jest w <id>.json, obrazy w ../../teczki/<id>/. Zasady: archiwum/PLAN.md. „epoka”, „watki” i „kraje” to filtry (nazwy epok i wątków niżej), „wydarzenia” – znaczniki, na których karcie jest odnośnik do teczki, „kroniki” i „dalej” – część „Czytaj dalej”. Pełne opracowania: lista „opracowania”, treść w ../opracowania/<id>.json.",
+ "epoki": {"przed-1918":"1900–1918","miedzywojnie":"1919–1939","ii-wojna":"II wojna światowa i 1945 rok","zimna-wojna":"Zimna wojna"},
+ "watki": {"wojna":"Wojna","represje":"Zbrodnie i represje","sluzby":"Wywiad i tajne służby","opor":"Ruch oporu","katastrofy":"Katastrofy","atom":"Broń jądrowa"},
+ "teczki": [
+  {"id":"cuszima-1905","tytul":"Cuszima 1905","podtytul":"Flota, która płynęła siedem miesięcy przez pół świata, żeby zginąć w dwa dni","miejsce":"z Bałtyku do Cieśniny Koreańskiej","minuty":9,"obraz":"oriol.jpg","epoka":"przed-1918","watki":["wojna"],"kraje":["Rosja","Japonia"],"wydarzenia":["bitwa-morska-pod-cuszima-1905","incydent-na-dogger-bank-i-kryzys-brytyjsko-rosyjski-1904"],"kroniki":[{"nazwa":"i-wojna-01-sojusze-zbrojenia-i-kryzysy","tytul":"Sojusze, zbrojenia i kryzysy"}],"dalej":["mincemeat-1943","cap-arcona-1945","struma-1942"]},
+  {"id":"nazino-1933","tytul":"Nazino 1933","podtytul":"Sześć tysięcy ludzi na bezludnej wyspie, bez dachu, narzędzi i chleba","miejsce":"Syberia Zachodnia, ZSRR","minuty":9,"obraz":"barka.jpg","epoka":"miedzywojnie","watki":["represje"],"kraje":["ZSRR"],"wydarzenia":[],"kroniki":[{"nazwa":"zimna-wojna-13-zsrr-emigracja-i-swiat","tytul":"Skutki: ZSRR, emigracja i świat"}],"dalej":["operacja-polska-nkwd","majak-1957","nowoczerkask-1962"]},
+  {"id":"operacja-polska-nkwd","tytul":"Operacja polska NKWD","podtytul":"W ZSRR wystarczyło mieć polskie nazwisko, żeby zostać „szpiegiem”","lata":"1937–1938","miejsce":"ZSRR","minuty":9,"obraz":"rozkaz.jpg","epoka":"miedzywojnie","watki":["represje","sluzby"],"kraje":["ZSRR","Polska"],"wydarzenia":["w0-2-23"],"kroniki":[{"nazwa":"ii-wojna-00-swiat-w-drodze-do-wojny","tytul":"Świat w drodze do wojny"}],"dalej":["smiersz","oblawa-augustowska-1945","nazino-1933"]},
+  {"id":"jednostka-731","tytul":"Jednostka 731","podtytul":"Japońscy lekarze robili doświadczenia na ludziach. USA dały im bezkarność w zamian za wyniki","lata":"1936–1945","miejsce":"Harbin, Chiny","minuty":9,"obraz":"kompleks.jpg","epoka":"ii-wojna","watki":["represje"],"kraje":["Japonia","Chiny"],"wydarzenia":["w26-1-2","bron-biologiczna-zhejiang-1942"],"kroniki":[{"nazwa":"ii-wojna-26-okupacja-zbrodnie-i-opor-w-azji","tytul":"Okupacja, zbrodnie i opór w Azji"}],"dalej":["my-lai-1968","bari-1943","castle-bravo-1954"]},
+  {"id":"struma-1942","tytul":"„Struma”","podtytul":"Prawie 800 uchodźców na statku, którego nikt nie chciał przyjąć","lata":"1942","miejsce":"Konstanca, Stambuł, Morze Czarne","minuty":9,"obraz":"struma.jpg","epoka":"ii-wojna","watki":["katastrofy","wojna"],"kraje":["Rumunia","Turcja","Wielka Brytania","ZSRR"],"wydarzenia":["zatoniecie-strumy-1942"],"kroniki":[{"nazwa":"ii-wojna-15-okupacja-zaglada-i-opor","tytul":"Okupacja, Zagłada i opór"},{"nazwa":"zimna-wojna-33-droga-do-powstania-izraela","tytul":"Droga do powstania Izraela"}],"dalej":["cap-arcona-1945","bari-1943","cuszima-1905"]},
+  {"id":"smiersz","tytul":"Smiersz","podtytul":"„Śmierć szpiegom”: służba, która podlegała tylko Stalinowi","miejsce":"ZSRR i Europa Środkowa, 1943–1946","minuty":9,"obraz":"okladka-spis.jpg","epoka":"ii-wojna","watki":["sluzby","represje"],"kraje":["ZSRR","Polska"],"wydarzenia":["smiersz-1943"],"kroniki":[{"nazwa":"ii-wojna-12-front-wschodni-1944","tytul":"Front wschodni 1944"}],"dalej":["oblawa-augustowska-1945","operacja-polska-nkwd","stasi"]},
+  {"id":"mincemeat-1943","tytul":"Mincemeat","podtytul":"Martwy bezdomny z fałszywymi listami, który oszukał Hitlera","lata":"1943","miejsce":"Londyn, Huelva w Hiszpanii i Sycylia","minuty":9,"obraz":"ciezarowka.jpg","epoka":"ii-wojna","watki":["sluzby","wojna"],"kraje":["Wielka Brytania","Hiszpania","Niemcy","Włochy"],"wydarzenia":["operacja-mincemeat-1943","inwazja-na-sycylie-gela-1943"],"kroniki":[{"nazwa":"ii-wojna-11-wlochy","tytul":"Włochy"}],"dalej":["most-iii-1944","bari-1943","able-archer-1983"]},
+  {"id":"akcja-goral-1943","tytul":"Akcja „Góral”","podtytul":"Armia Krajowa zabiera Niemcom ponad 100 milionów złotych w dwie i pół minuty","lata":"1943","miejsce":"Warszawa","minuty":8,"obraz":"senatorska.jpg","epoka":"ii-wojna","watki":["opor"],"kraje":["Polska","Niemcy"],"wydarzenia":["akcja-goral-1943"],"kroniki":[{"nazwa":"ii-wojna-15-okupacja-zaglada-i-opor","tytul":"Okupacja, Zagłada i opór"}],"dalej":["most-iii-1944","mincemeat-1943","oblawa-augustowska-1945"]},
+  {"id":"bari-1943","tytul":"Nalot na Bari","podtytul":"Gaz bojowy, o którym nikt nie powiedział lekarzom","lata":"1943","miejsce":"Bari, południowe Włochy","minuty":9,"obraz":"port.jpg","epoka":"ii-wojna","watki":["wojna","katastrofy"],"kraje":["Włochy","Stany Zjednoczone","Niemcy","Wielka Brytania"],"wydarzenia":["nalot-na-bari-1943"],"kroniki":[{"nazwa":"ii-wojna-11-wlochy","tytul":"Włochy"}],"dalej":["cap-arcona-1945","castle-bravo-1954","mincemeat-1943"]},
+  {"id":"most-iii-1944","tytul":"Most III","podtytul":"Samolot ugrzązł w błocie, a w środku były części tajnej rakiety Hitlera","lata":"1944","miejsce":"Wał-Ruda koło Tarnowa","minuty":9,"obraz":"v2.jpg","epoka":"ii-wojna","watki":["opor","sluzby"],"kraje":["Polska","Wielka Brytania","Niemcy"],"wydarzenia":["akcja-most-iii-1944","pierwsze-v-2-londyn-1944"],"kroniki":[{"nazwa":"ii-wojna-12-front-wschodni-1944","tytul":"Front wschodni 1944"}],"dalej":["akcja-goral-1943","mincemeat-1943","oblawa-augustowska-1945"]},
+  {"id":"cap-arcona-1945","tytul":"Cap Arcona","podtytul":"Statki pełne więźniów obozów, zatopione przez tych, którzy szli ich wyzwolić","lata":"3 maja 1945","miejsce":"Zatoka Lubecka, Niemcy","minuty":9,"obraz":"przed.jpg","epoka":"ii-wojna","watki":["wojna","katastrofy"],"kraje":["Niemcy","Wielka Brytania"],"wydarzenia":[],"kroniki":[{"nazwa":"ii-wojna-14-upadek-iii-rzeszy","tytul":"Upadek III Rzeszy"}],"dalej":["struma-1942","itter-1945","bari-1943"]},
+  {"id":"itter-1945","tytul":"Zamek Itter","podtytul":"Bitwa, w której Amerykanie i Niemcy razem bronili Francuzów przed SS","lata":"5 maja 1945","miejsce":"Itter w Tyrolu, Austria","minuty":9,"obraz":"zamek.jpg","epoka":"ii-wojna","watki":["wojna"],"kraje":["Austria","Niemcy","Stany Zjednoczone","Francja"],"wydarzenia":["bitwa-o-zamek-itter-1945"],"kroniki":[{"nazwa":"ii-wojna-14-upadek-iii-rzeszy","tytul":"Upadek III Rzeszy"}],"dalej":["cap-arcona-1945","akcja-goral-1943","smiersz"]},
+  {"id":"oblawa-augustowska-1945","tytul":"Obława augustowska","podtytul":"Wojna już się skończyła, a setki ludzi zabrano z domów i nikt ich więcej nie zobaczył","lata":"lipiec 1945","miejsce":"Suwalszczyzna, Polska","minuty":9,"obraz":"pomnik.jpg","epoka":"ii-wojna","watki":["represje","sluzby"],"kraje":["Polska","ZSRR"],"wydarzenia":["oblawa-augustowska-1945"],"kroniki":[{"nazwa":"ii-wojna-12-front-wschodni-1944","tytul":"Front wschodni 1944"}],"dalej":["smiersz","operacja-polska-nkwd","most-iii-1944"]},
+  {"id":"stasi","tytul":"Stasi","podtytul":"Tajna policja NRD zbierała nawet zapachy ludzi","lata":"1950–1990","miejsce":"NRD","minuty":9,"obraz":"biuro.jpg","epoka":"zimna-wojna","watki":["sluzby","represje"],"kraje":["Niemcy"],"wydarzenia":["utworzenie-ministerstwa-bezpieczenstwa-panstwowego-nrd-stasi-1950"],"kroniki":[],"dalej":["smiersz","operacja-kondor","able-archer-1983"]},
+  {"id":"castle-bravo-1954","tytul":"Castle Bravo","podtytul":"Bomba, która wybuchła mocniej, niż obliczono, i śnieg, który nie był śniegiem","lata":"1954","miejsce":"Atol Bikini, Wyspy Marshalla","minuty":9,"obraz":"wybuch.jpg","epoka":"zimna-wojna","watki":["atom","katastrofy"],"kraje":["Stany Zjednoczone","Wyspy Marshalla","Japonia"],"wydarzenia":["proba-termojadrowa-castle-bravo-bikini-1954","operacja-crossroads-1946"],"kroniki":[],"dalej":["majak-1957","able-archer-1983","bari-1943"]},
+  {"id":"majak-1957","tytul":"Majak","podtytul":"Katastrofa jądrowa w mieście, którego nie było na mapie","lata":"1957","miejsce":"Ural, ZSRR","minuty":9,"obraz":"rzeka.jpg","epoka":"zimna-wojna","watki":["atom","katastrofy"],"kraje":["ZSRR"],"wydarzenia":["katastrofa-radiacyjna-w-kombinacie-majak-1957"],"kroniki":[],"dalej":["castle-bravo-1954","vajont-1963","nowoczerkask-1962"]},
+  {"id":"nowoczerkask-1962","tytul":"Nowoczerkask","podtytul":"Robotnicy szli z portretem Lenina. Wojsko otworzyło ogień","lata":"1962","miejsce":"Nowoczerkask, ZSRR","minuty":9,"obraz":"fabryka.jpg","epoka":"zimna-wojna","watki":["represje"],"kraje":["ZSRR"],"wydarzenia":["strajk-i-represje-wobec-robotnikow-w-nowoczerkasku-1962"],"kroniki":[],"dalej":["majak-1957","nazino-1933","my-lai-1968"]},
+  {"id":"vajont-1963","tytul":"Vajont","podtytul":"Zapora wytrzymała. Zbocze nie","lata":"1963","miejsce":"Longarone, Włochy","minuty":9,"obraz":"longarone.jpg","epoka":"zimna-wojna","watki":["katastrofy"],"kraje":["Włochy"],"wydarzenia":["katastrofa-zapory-vajont-zapora-vajont-1963"],"kroniki":[],"dalej":["majak-1957","bari-1943","castle-bravo-1954"]},
+  {"id":"my-lai-1968","tytul":"Mỹ Lai","podtytul":"Poranek, w którym amerykańscy żołnierze zabili setki mieszkańców wietnamskiej wsi","lata":"1968","miejsce":"Sơn Mỹ, Wietnam","minuty":9,"obraz":"wies.jpg","epoka":"zimna-wojna","watki":["represje","wojna"],"kraje":["Wietnam","Stany Zjednoczone"],"wydarzenia":["my-lai-1968","zw87-2-7"],"kroniki":[{"nazwa":"zimna-wojna-31-tet-i-wietnamizacja","tytul":"Tet, wietnamizacja i wojna w sąsiednich krajach"}],"dalej":["jednostka-731","nowoczerkask-1962","operacja-kondor"]},
+  {"id":"operacja-kondor","tytul":"Operacja Kondor","podtytul":"Dyktatury Ameryki Południowej łączą siły, żeby ścigać przeciwników za granicą","lata":"od 1975","miejsce":"Ameryka Południowa","minuty":9,"obraz":"pomnik.jpg","epoka":"zimna-wojna","watki":["sluzby","represje"],"kraje":["Argentyna","Chile","Boliwia","Paragwaj","Urugwaj","Stany Zjednoczone"],"wydarzenia":["kondor-1975","kondor-1976"],"kroniki":[],"dalej":["stasi","my-lai-1968","smiersz"]},
+  {"id":"able-archer-1983","tytul":"Able Archer 83","podtytul":"Ćwiczenia NATO, które Moskwa mogła wziąć za początek wojny","lata":"1983","miejsce":"Europa Zachodnia i Środkowa","minuty":9,"obraz":"raport.jpg","epoka":"zimna-wojna","watki":["atom","sluzby"],"kraje":["Stany Zjednoczone","ZSRR","Niemcy"],"wydarzenia":["cwiczenia-nato-able-archer-83-i-radziecki-alarm-wojenny-1983"],"kroniki":[],"dalej":["castle-bravo-1954","mincemeat-1943","stasi"]}
+ ],
+ "opracowania": [
+  {"id":"cuszima-1905","minuty":53,"podtytul":"Jak wielka flota opłynęła pół świata i zginęła w dwa dni","obraz":"oriol.jpg","zacheta":"Cała historia eskadry: od pośpiesznej budowy, przez strzały do rybaków i miesiące na Madagaskarze, po bitwę, kapitulację i procesy."},
+  {"id":"nazino-1933","minuty":43,"podtytul":"Jak plan wielkiej zsyłki skończył się na wyspie bez domu i co zrobiono, żeby o tym zapomnieć","obraz":"tajga.jpg","zacheta":"Cała historia wyspy: od planu na dwa miliony ludzi, przez łapanki w Moskwie i barki na Obie, po list Wieliczki, śledztwo, wyroki i krzyż, który zabrał lód."},
+  {"id":"operacja-polska-nkwd","minuty":56,"podtytul":"Piętnaście miesięcy, w których polski krewny, różaniec albo list z kraju wystarczał na wyrok śmierci","obraz":"lewaszowo-pomnik.jpg","zacheta":"Cała historia operacji: od polskiego rejonu pod Żytomierzem i wywózek do Kazachstanu, przez albumy śmierci i zeznania śledczych, po listy wdów i pomnik, który zniknął z Lewaszowa."},
+  {"id":"jednostka-731","minuty":52,"podtytul":"Lekarze, którzy zabijali w imię nauki, ich ofiary i milczenie, na którym zyskały dwa państwa","obraz":"siedziba.jpg","zacheta":"Pełna historia jednostki: od obozu w Beiyinhe i ucieczki więźniów, przez los fotografa z Dalian i zarazę w chińskich miastach, po układ z Amerykanami, proces w Chabarowsku i wyrok w Tokio."},
+  {"id":"struma-1942","minuty":47,"podtytul":"Rejs do Palestyny, który utknął w Stambule i skończył się na dnie Morza Czarnego","obraz":"ankara-1941.jpg","zacheta":"Cała historia rejsu: od handlu biletami w Bukareszcie, przez dziesięć tygodni w Stambule i depesze ministrów, po torpedę, areszt jedynego ocalonego, zamach w Kairze i poszukiwania wraku."},
+  {"id":"smiersz","minuty":51,"podtytul":"Kontrwywiad Stalina: ludzie, metody i legenda","obraz":"lubianka.jpg","zacheta":"Cała historia Smiersza: od narady w gabinecie Stalina, przez gry radiowe, dziennik tłumacza i aresztowania w Pradze, po upadek Abakumowa i legendę u Jamesa Bonda."},
+  {"id":"mincemeat-1943","minuty":47,"podtytul":"Jak brytyjski wywiad wymyślił majora i co z tego naprawdę wynikło","obraz":"seraph.jpg","zacheta":"Cała historia majora Martina: od notatki o pstrągach i londyńskiej kostnicy, przez plażę pod Huelvą, po niemiecki dziennik wojenny, w którym widać, kto uwierzył w list i na jak długo."},
+  {"id":"akcja-goral-1943","minuty":41,"podtytul":"Jak podziemie przez czternaście miesięcy szykowało napad na konwój okupacyjnego banku","obraz":"banknot-500.jpg","zacheta":"Cała historia skoku na konwój: od pustej kasy podziemia i ludzi w banku, przez feralny ślub i nieudaną próbę, po ucieczkę przez Żoliborz, śledztwo i dalsze losy uczestników."},
+  {"id":"bari-1943","minuty":47,"podtytul":"Port pod bombami, trucizna w ropie i raport, który od razu utajniono","obraz":"port.jpg","zacheta":"Cała historia nalotu na Bari: od zapewnień marszałka i statku z tajnym ładunkiem, przez śledztwo wojskowego lekarza, po spory o renty, lek na raka i bomby w Adriatyku."},
+  {"id":"most-iii-1944","minuty":47,"podtytul":"Jak podziemie rozebrało na części najnowszą broń Rzeszy i wysłało ją samolotem do Londynu","obraz":"dakota-267.jpg","zacheta":"Cała historia akcji: od meldunków z Peenemünde i rakiety w Bugu, przez godzinę zmagań z błotem pod Tarnowem, po spory w Londynie i pytanie, co części naprawdę dały."},
+  {"id":"cap-arcona-1945","minuty":48,"podtytul":"Pięć dni przed końcem wojny: liniowiec, rozkaz i wiadomość, która nie dotarła","obraz":"przed.jpg","zacheta":"Kapitan nie chciał przyjąć więźniów, Szwajcar ostrzegł Brytyjczyków, a piloci polecieli bez tej wiadomości: historia luksusowego liniowca, który pięć dni przed końcem wojny stał się pułapką dla tysięcy ludzi."},
+  {"id":"itter-1945","minuty":45,"podtytul":"Pokłóceni zakładnicy, niemiecki major i jeden amerykański czołg","obraz":"zamek.jpg","zacheta":"Dwa lata kłótni dawnych premierów i generałów przy osobnych stołach, a potem jedna bitwa, w której Amerykanie i żołnierze Wehrmachtu razem bronili ich przed SS."},
+  {"id":"oblawa-augustowska-1945","minuty":51,"podtytul":"Tydzień, w którym armia przeczesała puszczę, i osiemdziesiąt lat szukania ludzi, których zabrała","obraz":"pomnik.jpg","zacheta":"W lipcu 1945 roku armia przeczesała puszczę i zabrała z domów tysiące ludzi. Setki nie wróciły. Jak przez osiemdziesiąt lat szukano ich śladów i dlaczego odnaleziono tylko jeden grób?"},
+  {"id":"stasi","minuty":58,"podtytul":"Jak pilnowano całego kraju i jak ludzie zajęli jego archiwum","obraz":"biuro.jpg","zacheta":"Cała historia Stasi: od radzieckich doradców i porwań w Berlinie, przez otwieranie listów, donosicieli i szpiega u kanclerza, po dzień, w którym ludzie zajęli jej archiwum."},
+  {"id":"castle-bravo-1954","minuty":58,"podtytul":"Atol oddany na próbę, pył nad Rongelapem i siedemdziesiąt lat sporu o prawdę, zdrowie i pieniądze","obraz":"wybuch.jpg","zacheta":"Cała historia Bravo: od wysiedlenia ludzi z Bikini, przez noc złych prognoz i pył nad Rongelapem, po chorych rybaków, ucieczkę statkiem Greenpeace i spór o odszkodowania."},
+  {"id":"majak-1957","minuty":49,"podtytul":"Miasto bez nazwy, skażona rzeka i wybuch, o którym nie wolno było mówić","obraz":"ogrodzenie.jpg","zacheta":"Od więźniów budujących tajne miasto i zatrutej rzeki, przez wybuch i zakopane ziemniaki, po biologa, który wytropił katastrofę w bibliotece, procesy mieszkańców i chmurę rutenu z 2017 roku."},
+  {"id":"nowoczerkask-1962","minuty":51,"podtytul":"Trzy dni strajku i trzydzieści lat milczenia","obraz":"palac.jpg","zacheta":"Od żartu dyrektora o pasztecikach do dwudziestu trumien na placu: jak robotnicy z portretami Lenina trafili pod kule i kto przez trzydzieści lat szukał ich ukrytych grobów."},
+  {"id":"vajont-1963","minuty":46,"podtytul":"Osuwisko, ostrzeżenia i długi spór o winę","obraz":"longarone.jpg","zacheta":"Cała historia zapory Vajont: od wywłaszczonych pól i raportów schowanych w szufladach, przez noc 9 października, po proces daleko od domu, spór o pieniądze i powroty do zakazanej wsi."},
+  {"id":"my-lai-1968","minuty":49,"podtytul":"Jeden poranek, rok milczenia i jeden skazany","obraz":"mylai-z-gory.jpg","zacheta":"Jak w jeden poranek amerykańska kompania zabiła setki mieszkańców wsi, kto próbował ją zatrzymać i dlaczego po latach śledztw i procesów skazano tylko jednego człowieka."},
+  {"id":"operacja-kondor","minuty":53,"podtytul":"Jak tajne służby kilku państw założyły wspólną sieć porwań i zabójstw i jak po latach odtworzono jej działanie","obraz":"orletti.jpg","zacheta":"Cała historia Kondora: od bomby pod samochodem generała Pratsa i narady w Santiago, przez tajny warsztat, nocne loty i odebrane dzieci, po archiwum w Lambaré i procesy w Buenos Aires i Rzymie."},
+  {"id":"able-archer-1983","minuty": 52,"podtytul":"Jesień, w której obie strony źle odczytały przeciwnika","obraz":"augusta.jpg","zacheta":"Szpiedzy liczyli samochody na parkingach, sztabowcy grali w wojnę na papierze, a radzieckie samoloty stały uzbrojone. Dlaczego jesienią 1983 roku obie strony tak źle się rozumiały?"}
+ ]
 }

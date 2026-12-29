@@ -4,11 +4,11 @@
   "podtytul": "Prawie 800 uchodźców na statku, którego nikt nie chciał przyjąć",
   "data": "grudzień 1941 – luty 1942",
   "miejsce": "Konstanca, Stambuł, Morze Czarne",
-  "minuty": 8,
+  "minuty": 9,
   "ostrzezenie": "Ta teczka opowiada o śmierci setek osób, w tym dzieci.",
   "obraz": {
     "plik": "struma.jpg",
-    "alt": "Stary, niski statek z wysokim kominem, zdjęcie czarno-białe",
+    "alt": "Obraz przedstawiający stary, niski jacht z wysokim kominem, reprodukcja czarno-biała",
     "podpis": "„Struma” w dawnych latach, gdy była jeszcze jachtem.{21}"
   },
   "wstep": [
@@ -191,7 +191,7 @@
           "Turcy nie pozwalają pasażerom zejść na ląd.{11}{12}{13} Brytyjczycy nie chcą ich wpuścić do Palestyny.{12}{13}{15} Na liście wyjątków jest zaledwie kilka osób.{9}{12}{15}",
           "Wśród wypuszczonych jest ciężarna kobieta, która trafia do szpitala, piszą Yad Vashem i Bianet.{10}{15}",
           "Brytyjczycy tłumaczą, że wśród uchodźców mogą być niemieccy agenci. Rumunia jest już przecież w stanie wojny z Wielką Brytanią, przypomina ŻIH.{12}",
-          "Turcja nie może być schronieniem dla ludzi, których nikt inny nie chce, mówi premier Refik Saydam. Cytuje go ŻIH.{12}"
+          "Turcja nie może być schronieniem dla ludzi, których nikt inny nie chce, mówi premier Refik Saydam. Cytuje go ŻIH.{12} Według badaczki Corry Guttstadt powiedział to dopiero w kwietniu 1942 roku, już po katastrofie.{22}"
         ]
       },
       {
@@ -367,7 +367,7 @@
       {
         "imie": "Harold MacMichael",
         "kto": "brytyjski Wysoki Komisarz w Palestynie",
-        "tekst": "Sprzeciwiał się wpuszczeniu uchodźców.{7}{12}{15} W 1944 roku żydowskie podziemie, Irgun, próbowało go zabić, podaje Jewish Virtual Library.{7}"
+        "tekst": "Sprzeciwiał się wpuszczeniu uchodźców.{7}{12}{15} W 1944 roku żydowskie podziemie, Irgun, próbowało go zabić, podaje Jewish Virtual Library.{7} Turecki historyk Çağatay Sarı przypisuje zamach organizacji Lehi.{23}"
       },
       {
         "imie": "Simon Brod",
@@ -543,10 +543,12 @@
         "jezyk": "ang."
       },
       {
-        "opis": "Zdjęcie statku „Struma”, przed 1940 r. Wikimedia Commons, domena publiczna.",
+        "opis": "Obraz przedstawiający jacht, z którego powstała „Struma”, reprodukcja. Wikimedia Commons, domena publiczna.",
         "link": "https://commons.wikimedia.org/wiki/File:The_Ship_Struma.jpg",
         "jezyk": ""
-      }
+      },
+      {"opis":"U. Bulut, artykuł o „Strumie”, JNS. Zawiera cytaty z książki C. Guttstadt.","link":"https://www.jns.org/opinion/uzay-bulut/turkey-how-nearly-800-jewish-refugees-perished-during-the-holocaust","jezyk":"ang."},
+      {"opis":"Ç. Sarı, artykuł o „Strumie” w czasopiśmie naukowym „Bellek” 3(2), 2021.","link":"https://dergipark.org.tr/en/download/article-file/2060221","jezyk":"tur."}
     ]
   }
 }

@@ -1,48 +1,39 @@
-// Teczki: spis teczek i strona jednej teczki. Treść: dane/teczki/<id>.json, obrazy i mapki: teczki/<id>/ (mapki rysuje narzedzia/mapki-teczek.js).
-import { esc, liczba } from './dane.js';
-
-const pamiec = new Map();
-const pobierz = (adres, jak) => {
-  if (!pamiec.has(adres)) pamiec.set(adres, fetch(adres).then(r => { if (!r.ok) throw Error(`${adres}: ${r.status}`); return r[jak](); }).catch(e => { pamiec.delete(adres); throw e; }));
-  return pamiec.get(adres);
-};
-const folder = id => `teczki/${encodeURIComponent(id)}/`;
-
-// Spójniki i przyimki z jednej litery nie zostają na końcu wiersza
-const sklej = t => t.replace(/(^|[\s(„])([aiouwzAIOUWZ]) /g, '$1$2\u00a0').replace(/(\d) (r\.|lat|tysi|osób|osoby)/g, '$1\u00a0$2');
-/** Tekst z pliku teczki jako HTML; {2} to przypis do drugiego źródła z listy (trzyma się słowa, po którym stoi). */
-const zPrzypisami = t => esc(sklej(t)).replace(/(\S*?)((?:\{\d+\})+)/g, (_, slowo, m) => `<span class="razem">${slowo}<sup>` + m.match(/\d+/g).map(n => `<button type="button" class="przypis" data-zrodlo="${n}" aria-label="Źródło ${n}">${n}</button>`).join(', ') + '</sup></span>');
-const akapity = l => (l ?? []).map(t => `<p>${zPrzypisami(t)}</p>`).join('');
-const rycina = (id, o, klasa = '', leniwie = true) => o ? `<figure class="${klasa}"><img src="${folder(id)}${o.plik}" alt="${esc(o.alt)}"${leniwie ? ' loading="lazy"' : ''} decoding="async"><figcaption>${zPrzypisami(o.podpis)}</figcaption></figure>` : '';
-
-export async function pokazSpisTeczek(pole) {
-  if (pole.dataset.gotowe) return;
-  try {
-    const { teczki } = await pobierz('dane/teczki/spis.json', 'json');
-    pole.dataset.gotowe = '1';
-    pole.innerHTML = teczki.map(t => `<a class="teczka-wpis" href="?teczka=${encodeURIComponent(t.id)}" data-teczka="${esc(t.id)}">
-      <img src="${folder(t.id)}${t.obraz}" alt="" decoding="async">
-      <span class="teczka-wpis-tresc"><span class="teczka-wpis-tytul">${esc(t.tytul)}</span><span class="teczka-wpis-opis">${esc(sklej(t.podtytul))}</span><span class="teczka-wpis-meta">${t.lata ? esc(t.lata) + ", " : ""}${esc(t.miejsce)}, ${t.minuty} min czytania</span></span></a>`).join('');
-  } catch (e) { console.warn(e); pole.innerHTML = '<p>Nie udało się wczytać teczek. Odśwież stronę.</p>'; }
-}
+// Czytnik: strona jednej teczki albo pełnego opracowania, postęp czytania, druk, przypis i część „Czytaj dalej”.
+// Treść teczki: dane/teczki/<id>.json, obrazy i mapki: teczki/<id>/ (mapki rysuje narzedzia/mapki-teczek.js).
+import { esc, liczba, spis, przypisDoPracy } from './dane.js';
+import { pobierz, folder, sklej, zPrzypisami, akapity, rycina, tabela, sekcja, ludzie, ocena, zrodla, zrodloHtml, oknoOsoby, wczytajZdjecia } from './tekst.js';
+import { metryczki, wpisTekstu, czasTekstu } from './spis-teczek.js';
+import { htmlOpracowania, ozywOpracowanie } from './opracowanie.js';
+import { htmlPostaci } from './postac.js';
+import { wstawQuiz } from './quiz.js';
+import { gwiazdka, kopiuj, postep, zapiszPostep } from './pamiec.js';
+import { zCzasuTeczki } from './powiazane.js';
+import { wiersz } from './lista.js';
 
 const znakLudzik = '<svg class="ludzik" viewBox="0 0 10 22" aria-hidden="true"><circle cx="5" cy="3.2" r="2.9"/><path d="M1 8.6C1 7.5 1.9 7 3 7h4c1.100 0 2 .5 2 1.600V14H7.700v8H2.300v-8H1z"/></svg>';
 const wykres = w => `<figure class="t-wykres"><figcaption>${esc(w.podpis)}</figcaption>${w.czesci.map(c => `<div class="t-wykres-czesc${c.wyrozniona ? ' wyrozniona' : ''}"><p><strong>${c.ile < 10000 ? c.ile : liczba(c.ile)}</strong> ${esc(c.nazwa)}</p><div class="ludziki" aria-hidden="true">${znakLudzik.repeat(Math.round(c.ile / w.jednostka))}</div></div>`).join('')}</figure>`;
-const tabela = t => `<div class="t-tabela" style="--ostatnia:'${esc(t.naglowki.at(-1))}: '"><table><caption>${esc(t.tytul)}</caption><thead><tr>${t.naglowki.map(n => `<th scope="col">${esc(n)}</th>`).join('')}</tr></thead><tbody>${t.wiersze.map(w => `<tr>${w.map((k, i) => i ? `<td data-kol="${esc(t.naglowki[i])}">${zPrzypisami(k)}</td>` : `<th scope="row">${zPrzypisami(k)}</th>`).join('')}</tr>`).join('')}</tbody></table></div>${t.uwaga ? `<p class="t-uwaga">${zPrzypisami(t.uwaga)}</p>` : ''}`;
 
 // Kto komu podlega: od góry do dołu (plansza z polem "schemat")
 const schemat = x => `<ol class="t-schemat" aria-label="${esc(x.opis)}">${x.schemat.map(s => `<li${s.cel ? ' class="cel"' : ''}><b>${esc(s.nazwa)}</b><span>${esc(s.opis)}</span></li>`).join('')}</ol>`;
 
-// Rozdziały „liczby” i „dokument” są nieobowiązkowe
-function html(t) {
-  const p = t.przebieg, d = t.dokument, l = t.liczby, sekcja = (klasa, tytul, tresc) => `<section class="${klasa}"><h2>${esc(tytul)}</h2>${tresc}</section>`;
-  return `<a class="t-powrot" href="?zakladka=teczki" data-do-teczek>← Teczki</a>
+const powrot = '<a class="t-powrot" href="?zakladka=teczki" data-do-teczek>← Teczki</a>';
+const glowa = (t, opr) => `${powrot}
   <header class="t-glowa">
+    ${opr ? '<p class="t-rodzaj">Pełne opracowanie</p>' : ''}
     <h1 tabindex="-1">${esc(t.tytul)}</h1>
     <p class="t-podtytul">${esc(sklej(t.podtytul))}</p>
-    <p class="t-meta"><span>${esc(t.data)}</span><span>${esc(t.miejsce)}</span><span>${t.minuty} min czytania</span></p>
+    <p class="t-meta"><span>${esc(t.data)}</span><span>${esc(t.miejsce)}</span><span>${czasTekstu(t.minuty)}</span></p>
     ${t.ostrzezenie ? `<p class="t-ostrzezenie">${esc(sklej(t.ostrzezenie))}</p>` : ''}
-  </header>
+    <div class="t-akcje">${gwiazdka((opr ? 'o:' : 't:') + t.id)}<button type="button" class="przycisk przycisk--cichy" data-drukuj>Drukuj lub zapisz PDF</button><button type="button" class="przycisk przycisk--cichy" data-przypis-teczki><span>Kopiuj przypis</span></button></div>
+    <p class="t-wznow" hidden></p>
+  </header>`;
+// Koniec tekstu: przejście do pełnego opracowania (albo do krótkiej teczki), quiz i „Czytaj dalej”; wypełnia go wstawKoniec()
+const koniec = opr => `<div class="t-para"></div>${opr ? '' : '<section class="t-quiz" hidden></section>'}<section class="t-dalej" hidden></section>`;
+
+// Rozdziały „liczby” i „dokument” są nieobowiązkowe
+function html(t) {
+  const p = t.przebieg, d = t.dokument, l = t.liczby;
+  return `${glowa(t, false)}
   ${rycina(t.id, t.obraz, 't-otwarcie', false)}
   <div class="t-wstep">${akapity(t.wstep)}</div>
   ${sekcja('t-przebieg', p.tytul, `<div class="t-droga">
@@ -50,15 +41,13 @@ function html(t) {
       <figcaption aria-live="off"></figcaption></figure>
     <ol class="t-kroki">${p.kroki.map((k, i) => `<li data-krok="${i}"><p class="t-kiedy">${esc(k.kiedy)}</p><h3>${esc(k.tytul)}</h3>${akapity(k.tekst)}${rycina(t.id, k.obraz)}</li>`).join('')}</ol></div>`)}
   ${l ? sekcja('t-liczby', l.tytul, akapity(l.wstep) + (l.wykres ? wykres(l.wykres) : '') + akapity(l.poWykresie) + (l.tabela ? tabela(l.tabela) : '')) : ''}
-  ${sekcja('t-ludzie', t.ludzie.tytul, `${t.ludzie.wstep ? `<p>${zPrzypisami(t.ludzie.wstep)}</p>` : ''}<ul>${t.ludzie.osoby.map(o => `<li><h3>${esc(o.imie)}</h3><p class="t-kto">${esc(o.kto)}</p><p>${zPrzypisami(o.tekst)}</p></li>`).join('')}</ul>${rycina(t.id, t.ludzie.obraz, 't-srednia')}`)}
+  ${ludzie(t.id, t.ludzie)}
   ${d ? sekcja('t-dokument', d.tytul, `<div class="t-kartka"><p class="t-kartka-opis">${zPrzypisami(d.opis)}</p><blockquote>${d.fragmenty.map(f => `<p>${esc(sklej(f))}</p>`).join('')}</blockquote></div>${rycina(t.id, d.obraz)}`) : ''}
-  ${sekcja('t-ocena', t.ocena.tytul, `<div class="t-ocena-siatka"><div><h3>Pewne</h3><ul>${t.ocena.pewne.map(x => `<li>${zPrzypisami(x)}</li>`).join('')}</ul></div><div><h3>Sporne albo niepewne</h3><dl>${t.ocena.sporne.map(x => `<dt>${esc(x.pytanie)}</dt><dd>${zPrzypisami(x.odpowiedz)}</dd>`).join('')}</dl></div></div>`)}
+  ${ocena(t.ocena)}
   ${sekcja('t-dzis', t.dzis.tytul, akapity(t.dzis.tekst) + (t.mapa ? `<p><a class="przycisk" href="${esc(t.mapa.adres)}">${esc(t.mapa.tekst)}</a></p>` : ''))}
-  ${sekcja('t-zrodla', 'Źródła', `<p>${zPrzypisami(t.zrodla.wstep)}</p><ol>${t.zrodla.lista.map(z => `<li>${zrodloHtml(z)}</li>`).join('')}</ol>`)}
-  <a class="t-powrot" href="?zakladka=teczki" data-do-teczek>← Teczki</a>
-  <div class="t-dymek" popover role="note" aria-label="Źródło"></div>`;
+  ${koniec(false)}
+  ${zrodla(t.zrodla)}`;
 }
-const zrodloHtml = z => esc(z.opis) + (z.link ? ` <a href="${esc(z.link)}" target="_blank" rel="noopener">Otwórz źródło${z.jezyk ? ` (${esc(z.jezyk)})` : ''}</a>` : '');      // książka drukowana nie ma linku
 
 /** Mapa obok kroków: plansza, trasa i podpis zmieniają się z krokiem, który jest na środku ekranu. */
 function ozywDroge(pole, t) {
@@ -94,46 +83,103 @@ function ozywDroge(pole, t) {
   return () => obs.disconnect();
 }
 
-/** Czytnik teczki w podanym elemencie; otworz(id) zwraca dane teczki, a gdy jej nie ma – null. */
+async function wstawKoniec(pole, t, opr, aktualna) {
+  const d = await metryczki();
+  if (!aktualna()) return;
+  const wpis = d.wszystkie.find(x => x.id === t.id && x.rodzaj === (opr ? 'opracowanie' : 'teczka')), para = d.wszystkie.find(x => x.id === t.id && x.rodzaj !== wpis?.rodzaj);
+  if (para) pole.querySelector('.t-para').innerHTML = opr
+    ? `<p><a class="przycisk przycisk--cichy" href="?teczka=${t.id}" data-teczka="${t.id}">Krótka teczka na ten temat, ${czasTekstu(para.minuty)}</a></p>`
+    : `<h2>Chcesz wiedzieć więcej?</h2><p>${esc(para.zacheta ?? 'Pełne opracowanie opisuje ten temat dużo dokładniej.')}</p><p><a class="przycisk" href="?opracowanie=${t.id}" data-opracowanie="${t.id}">Przeczytaj pełne opracowanie, ${czasTekstu(para.minuty)}</a></p>`;
+  if (!opr) wstawQuiz(pole.querySelector('.t-quiz'), t.id).catch(e => console.warn('Quiz:', e.message));
+  if (!wpis) return;
+  const dalej = pole.querySelector('.t-dalej');
+  dalej.hidden = false;
+  dalej.innerHTML = `<h2>Czytaj dalej</h2><div class="t-dalej-teczki">${(wpis.dalej ?? []).map(id => d.teczki.find(x => x.id === id)).filter(Boolean).map(x => wpisTekstu({ ...x, rodzaj: 'teczka' }, d, 'maly')).join('')}</div>
+    ${wpis.kroniki?.length ? `<h3>Kronika na mapie</h3><ul class="t-kroniki">${wpis.kroniki.map(k => `<li><a class="przycisk przycisk--cichy" href="../mapa-historyczna/index.html?kronika=${encodeURIComponent(k.nazwa)}">▶ ${esc(k.tytul)}</a></li>`).join('')}</ul>` : ''}
+    <div class="t-czas"></div>`;
+  // Wydarzenia z tego samego czasu wymagają dużego spisu – dopiero gdy czytelnik dojdzie do końca
+  const obs = new IntersectionObserver(async x => {
+    if (!x.some(y => y.isIntersecting)) return;
+    obs.disconnect();
+    const D = await spis().catch(() => null);
+    if (!D || !aktualna()) return;
+    const wlasne = [...new Set(wpis.wydarzenia.map(id => D.wgId.get(id)).filter(Boolean))], obok = zCzasuTeczki(wlasne, D.wydarzenia);
+    const lista = l => `<ol>${l.map(w => wiersz(w)).join('')}</ol>`;
+    pole.querySelector('.t-czas').innerHTML = (wlasne.length ? `<h3>To wydarzenie w spisie</h3>${lista(wlasne)}` : '') + (obok.length ? `<h3>W tym samym czasie</h3>${lista(obok.map(y => y.w))}` : '');
+  }, { rootMargin: '900px 0px' });
+  obs.observe(dalej);
+}
+
+async function drukuj(pole) {
+  await Promise.race([Promise.all([...pole.querySelectorAll('img')].map(i => { i.loading = 'eager'; return i.decode().catch(() => {}); })), new Promise(r => setTimeout(r, 6000))]);
+  print();
+}
+
+/** Czytnik w podanym elemencie; otworz(rodzaj, id) zwraca dane tekstu, a gdy go nie ma – null. */
 export function utworzCzytnik(pole) {
-  let otwarta = null, sprzataj = null;
-  const klucz = id => 'archiwum-teczka-' + id;
-  let zapis = 0;
-  addEventListener('scroll', () => { if (!otwarta) return; clearTimeout(zapis); const id = otwarta; zapis = setTimeout(() => { if (otwarta === id) try { sessionStorage.setItem(klucz(id), Math.round(scrollY)); } catch { /* bez pamięci miejsca */ } }, 200); }, { passive: true });
+  let otwarta = null, sprzataj = null, zapis = 0;                                  // otwarta = „t:<id>”, „o:<id>” albo „p:<id>” (karta postaci)
+  const klucz = k => 'archiwum-tekst-' + k;
+  /** Od góry tekstu (0) do „Źródeł” na ekranie (1) */
+  const zakres = () => { const g = pole.getBoundingClientRect().top + scrollY, z = pole.querySelector('.t-para'); return z ? [g, z.getBoundingClientRect().top + scrollY - innerHeight * 0.8] : null; };
+  addEventListener('scroll', () => {
+    if (!otwarta || !pole.teczka) return;
+    clearTimeout(zapis);
+    const k = otwarta;
+    zapis = setTimeout(() => {
+      if (otwarta !== k || !pole.teczka) return;
+      try { sessionStorage.setItem(klucz(k), Math.round(scrollY)); } catch { /* bez pamięci miejsca */ }
+      const z = zakres(), p = z && Math.min(1, Math.max(0, (scrollY - z[0]) / Math.max(1, z[1] - z[0])));
+      if (p > (postep(k)?.p ?? 0)) zapiszPostep(k, p >= 1 ? { p, przeczytane: true } : { p });
+    }, 200);
+  }, { passive: true });
   pole.addEventListener('click', e => {
+    if (e.target.closest('[data-drukuj]')) return drukuj(pole);
+    if (e.target.closest('[data-przypis-teczki]')) return kopiuj(przypisDoPracy((pole.teczka.tytul ?? pole.teczka.imie) + (otwarta[0] === 'o' ? ' (pełne opracowanie)' : ''), `${{ o: 'opracowanie', p: 'postac' }[otwarta[0]] ?? 'teczka'}=${pole.teczka.id}`), e.target.closest('[data-przypis-teczki]'));
+    if (e.target.closest('[data-wznow]')) { const z = zakres(); e.target.closest('.t-wznow').hidden = true; doObrazow().then(() => { const y = zakres() ?? z; scrollTo({ top: y[0] + (y[1] - y[0]) * postep(otwarta).p, behavior: 'instant' }); }); return; }
+    const osoba = e.target.closest('[data-osoba]'), okno = pole.querySelector('.osoba-okno');
+    if (osoba) { okno.innerHTML = oknoOsoby(pole.teczka.ludzie.osoby[osoba.dataset.osoba]); okno.showModal(); okno.scrollTop = 0; return; }
+    if (e.target === okno || (okno?.open && e.target.closest('.karta-zamknij'))) { okno.close(); return; }
     const b = e.target.closest('.przypis');
     if (!b) return;
     const dymek = pole.querySelector('.t-dymek'), z = pole.teczka.zrodla.lista[b.dataset.zrodlo - 1];
     dymek.innerHTML = `<p>${zrodloHtml(z)}</p><button type="button" class="t-dymek-zamknij" aria-label="Zamknij"><svg class="ikona" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>`;
     dymek.querySelector('button').onclick = () => { dymek.hidePopover(); b.focus({ preventScroll: true }); };
+    (b.closest('dialog') ?? pole).append(dymek);                                   // nad oknem osoby działa tylko to, co jest w środku okna
     dymek.showPopover();
   });
+  // Położenie zależy od czcionek i obrazów nad nim
+  const doObrazow = () => Promise.race([Promise.all([document.fonts.ready, ...[...pole.querySelectorAll('img')].map(i => { i.loading = 'eager'; return i.decode().catch(() => {}); })]), new Promise(r => setTimeout(r, 2500))]);
   return {
     /** wroc = otwarcie z historii albo odświeżenie: wróć do miejsca, w którym przerwano czytanie */
-    async otworz(id, wroc) {
-      if (otwarta === id) return pole.teczka ?? null;
+    async otworz(rodzaj, id, wroc) {
+      const opr = rodzaj === 'opracowanie', post = rodzaj === 'postac', k = (opr ? 'o:' : post ? 'p:' : 't:') + id;
+      if (otwarta === k) return pole.teczka ?? null;
       this.zamknij();
-      otwarta = id;
-      pole.innerHTML = '<p class="cichy t-czekaj">Wczytywanie teczki…</p>';
+      otwarta = k;
+      pole.innerHTML = '<p class="cichy t-czekaj">Wczytywanie…</p>';
       let t;
       try {
-        if (!/^[a-z0-9-]+$/.test(id)) throw Error('zły adres teczki');
-        t = await pobierz(`dane/teczki/${id}.json`, 'json');
+        if (!/^[a-z0-9-]+$/.test(id)) throw Error('zły adres');
+        [t] = await Promise.all([pobierz(`dane/${opr ? 'opracowania' : post ? 'postacie' : 'teczki'}/${id}.json`), wczytajZdjecia()]);
       } catch (e) {
         console.warn('Teczka:', e.message);
-        if (otwarta === id) pole.innerHTML = '<div class="t-czekaj"><p>Nie udało się otworzyć tej teczki.</p><p><a class="przycisk" href="?zakladka=teczki" data-do-teczek>Zobacz wszystkie teczki</a></p></div>';
+        if (otwarta === k) pole.innerHTML = '<div class="t-czekaj"><p>Nie udało się otworzyć tego tekstu.</p><p>' + (post ? '<a class="przycisk" href="?zakladka=osoby" data-do-osob>Zobacz wszystkie osoby</a>' : '<a class="przycisk" href="?zakladka=teczki" data-do-teczek>Zobacz wszystkie teczki</a>') + '</p></div>';
         return null;
       }
-      if (otwarta !== id) return null;
+      if (otwarta !== k) return null;
       pole.teczka = t;
-      pole.innerHTML = html(t);
-      sprzataj = ozywDroge(pole, t);
+      pole.innerHTML = (post ? htmlPostaci(t) : (opr ? htmlOpracowania(t, glowa(t, true), koniec(true)) : html(t)) + powrot) + '<dialog class="osoba-okno" aria-labelledby="osoba-tytul"></dialog><div class="t-dymek" popover role="note" aria-label="Źródło"></div>';
+      sprzataj = post ? null : opr ? ozywOpracowanie(pole, t) : ozywDroge(pole, t);
+      if (!post) wstawKoniec(pole, t, opr, () => otwarta === k).catch(e => console.warn('Czytaj dalej:', e.message));
       let y = 0;
-      if (wroc) try { y = +sessionStorage.getItem(klucz(id)) || 0; } catch { /* od początku */ }
-      if (y) {                                                                    // położenie zależy od czcionek i obrazów nad nim
-        await Promise.race([Promise.all([document.fonts.ready, ...[...pole.querySelectorAll('img')].map(i => { i.loading = 'eager'; return i.decode().catch(() => {}); })]), new Promise(r => setTimeout(r, 2500))]);
-        if (otwarta !== id) return t;
+      if (wroc) try { y = +sessionStorage.getItem(klucz(k)) || 0; } catch { /* od początku */ }
+      const dawniej = postep(k);
+      if (!y && dawniej && !dawniej.przeczytane && dawniej.p >= 0.03) {
+        const w = pole.querySelector('.t-wznow');
+        w.hidden = false;
+        w.innerHTML = `Ostatnio przerwano czytanie w ${Math.round(dawniej.p * 100)}% tekstu. <button type="button" class="tekstowy" data-wznow>Wróć do tego miejsca</button>`;
       }
+      if (y) { await doObrazow(); if (otwarta !== k) return t; }
       scrollTo({ top: y, behavior: 'instant' });
       if (!wroc) pole.querySelector('h1').focus({ preventScroll: true });
       return t;

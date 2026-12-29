@@ -4,7 +4,7 @@
   "podtytul": "Martwy bezdomny z fałszywymi listami, który oszukał Hitlera",
   "data": "styczeń – lipiec 1943",
   "miejsce": "Londyn, Huelva w Hiszpanii i Sycylia",
-  "minuty": 8,
+  "minuty": 9,
   "obraz": {
     "plik": "ciezarowka.jpg",
     "alt": "Dwaj mężczyźni w mundurach stoją przy ciemnej furgonetce",
@@ -125,7 +125,7 @@
         ],
         "tekst": [
           "Brytyjska łódź latająca Catalina rozbija się u wybrzeży Hiszpanii. Giną wszyscy, także kurier. Wiózł papiery o planowanym lądowaniu aliantów w Afryce, opisuje The Past.{8}",
-          "Hiszpanie oddają ciała. Londyn nie wie, czy ktoś przeczytał listy. Lądowanie i tak się udaje.{8}"
+          "Hiszpanie oddają ciała. Londyn bada list kuriera i uznaje, że nikt go nie czytał. Papiery innego pasażera trafiły jednak do Niemców, pisze Ben Macintyre.{19} Lądowanie i tak się udaje.{8}"
         ]
       },
       {
@@ -251,8 +251,8 @@
           "Sardynia"
         ],
         "tekst": [
-          "Niemcy ślą posiłki do Grecji i na Sardynię, a nie na Sycylię.{2}{7}{14} Doborowa 1. Dywizja Pancerna jedzie z Francji aż do Salonik, a garnizon Sardynii rośnie dwukrotnie, podaje Sky History.{4}",
-          "Do Grecji trafia też feldmarszałek Erwin Rommel, a kutry torpedowe płyną tam z Sycylii.{4}{5}{7}",
+          "Niemcy ślą posiłki przede wszystkim do Grecji i na Sardynię, a nie na Sycylię.{2}{7}{14} Dopiero w czerwcu na Sycylię przechodzi dywizja „Hermann Göring”, podaje oficjalna historia armii amerykańskiej.{20} Doborowa 1. Dywizja Pancerna jedzie z Francji aż do Salonik, a garnizon Sardynii rośnie dwukrotnie, podaje Sky History.{4}",
+          "Do Grecji płyną z Sycylii kutry torpedowe.{4}{5}{7} Dowództwo w Grecji ma objąć feldmarszałek Erwin Rommel.{4}{5}{7} Niemiecki dziennik wojenny zapisuje to jednak dopiero w lipcu, już po desancie.{21}",
           "Brytyjczycy czytają ich szyfry i widzą, że podstęp działa.{2}{7}{9} Do Churchilla idzie depesza: Mincemeat połknięty. Cytują ją Mental Floss i All That’s Interesting.{5}{10}"
         ]
       },
@@ -507,7 +507,10 @@
         "opis": "Zdjęcie „Pam”, The National Archives, WO 106/5921. Wikimedia Commons, domena publiczna.",
         "link": "https://commons.wikimedia.org/wiki/File:UK_National_Archives_-_WO_1065921.jpg",
         "jezyk": ""
-      }
+      },
+      {"opis":"B. Macintyre, „Operation Mincemeat”, bezpłatny fragment wydawcy: przedmowa i rozdziały 1–3, Harmony, 2010.","link":"https://excerpts.cdn.overdrive.com/FormatType-410/0111-1/975/4EA/BF/OperationMincemeatHowaDeadManandaBiza9780307453297.epub","jezyk":"ang."},
+      {"opis":"A. N. Garland, H. McGaw Smyth, „Sicily and the Surrender of Italy”, Waszyngton, 1965. Oficjalna historia armii amerykańskiej.","link":"https://archive.org/details/SicilyAndTheSurrenderOfItaly","jezyk":"ang."},
+      {"opis":"„War Diary of the German Naval Staff, Operations Division”, część A, tom 47, lipiec 1943. Przekład marynarki amerykańskiej.","link":"https://archive.org/details/wardiarygermann471943germ","jezyk":"ang."}
     ]
   }
 }

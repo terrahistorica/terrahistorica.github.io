@@ -4,7 +4,7 @@
   "podtytul": "Poranek, w którym amerykańscy żołnierze zabili setki mieszkańców wietnamskiej wsi",
   "data": "16 marca 1968",
   "miejsce": "Sơn Mỹ, prowincja Quảng Ngãi, Wietnam Południowy",
-  "minuty": 3,
+  "minuty": 9,
   "ostrzezenie": "Teczka opisuje zabijanie cywilów, w tym dzieci, oraz przemoc seksualną.",
   "obraz": {
     "plik": "wies.jpg",
@@ -55,78 +55,239 @@
             "podpis": "prawo"
           }
         ]
+      },
+      {
+        "id": "sonmy",
+        "tytul": "Okolice Sơn Mỹ",
+        "opis": "Mapa wybrzeża prowincji Quảng Ngãi z miejscami Mỹ Lai, Mỹ Khê, Quảng Ngãi i bazą Chu Lai",
+        "uwaga": "Granice z końca 1968 r. Położenie przysiółków przybliżone.",
+        "obszar": [
+          108.52,
+          14.98,
+          109.12,
+          15.46
+        ],
+        "rok": 1968,
+        "kraj": 817,
+        "rzekiDo": 10,
+        "rzekiGlowne": [],
+        "trasy": [],
+        "punkty": [
+          {
+            "nazwa": "Mỹ Lai",
+            "lat": 15.178,
+            "lng": 108.868,
+            "podpis": "gora",
+            "cel": true
+          },
+          {
+            "nazwa": "Mỹ Khê",
+            "lat": 15.172,
+            "lng": 108.897,
+            "podpis": "dol"
+          },
+          {
+            "nazwa": "Quảng Ngãi",
+            "lat": 15.12,
+            "lng": 108.8,
+            "podpis": "lewo"
+          },
+          {
+            "nazwa": "Chu Lai",
+            "lat": 15.41,
+            "lng": 108.7,
+            "podpis": "lewo"
+          }
+        ]
+      },
+      {
+        "id": "usa",
+        "tytul": "Stany Zjednoczone",
+        "opis": "Mapa Stanów Zjednoczonych z miastami Phoenix, Cleveland i Waszyngton oraz bazą Fort Benning",
+        "uwaga": "Granice z końca 1968 r.",
+        "obszar": [
+          -122,
+          22,
+          -68,
+          52
+        ],
+        "rok": 1968,
+        "kraj": 2,
+        "rzekiDo": 4,
+        "rzekiGlowne": [],
+        "trasy": [],
+        "punkty": [
+          {
+            "nazwa": "Waszyngton",
+            "lat": 38.9,
+            "lng": -77.04,
+            "podpis": "dol"
+          },
+          {
+            "nazwa": "Cleveland",
+            "lat": 41.5,
+            "lng": -81.69,
+            "podpis": "lewo"
+          },
+          {
+            "nazwa": "Fort Benning",
+            "lat": 32.36,
+            "lng": -84.97,
+            "podpis": "lewo",
+            "cel": true
+          },
+          {
+            "nazwa": "Phoenix",
+            "lat": 33.45,
+            "lng": -112.07,
+            "podpis": "gora"
+          }
+        ]
       }
     ],
     "kroki": [
       {
-        "kiedy": "Zima 1968",
+        "kiedy": "zima 1968",
         "tytul": "Kompania, która traci ludzi",
         "plansza": "wietnam",
         "punkty": [
           "Mỹ Lai"
         ],
         "tekst": [
-          "Kompania C przyjechała do Wietnamu kilka miesięcy wcześniej. Od min i pułapek straciła wielu ludzi, choć wroga prawie nie widziała.{4}{6}{7} Dwa dni przed akcją ginie lubiany sierżant.{6}{7}{13}"
+          "Kompania C przyjechała do Wietnamu kilka miesięcy wcześniej. Od min i pułapek straciła wielu ludzi, choć wroga prawie nie widziała.{4}{6}{7} Dwa dni przed akcją ginie lubiany sierżant.{6}{7}{13}",
+          "Dowództwo sądzi, że w okolicy Mỹ Lai ukrywa się 48. batalion Wietkongu, czyli komunistycznej partyzantki.{4}{7}{13}"
         ]
       },
       {
         "kiedy": "15 marca",
         "tytul": "Rozkaz",
-        "plansza": "wietnam",
+        "plansza": "sonmy",
         "punkty": [
           "Mỹ Lai"
         ],
         "tekst": [
-          "Kapitan Ernest Medina każe palić domy i zabijać zwierzęta.{4}{7}{9} Czy kazał też zabijać ludzi? Część żołnierzy zeznała, że tak. Medina zaprzeczał.{1}{2}{9}{13}"
+          "Oficerowie słyszą, że rano cywile pójdą na targ, więc we wsi zostanie tylko wróg.{4}{7}{13} Kapitan Ernest Medina każe palić domy i zabijać zwierzęta.{4}{7}{9}",
+          "Czy kazał też zabijać ludzi? Część żołnierzy zeznała, że tak. Medina zaprzeczał.{1}{2}{9}{13} „Zabijamy wszystko, co żyje”, tak zapamiętał jego słowa szeregowy Dennis Bunning. Podaje to magazyn „Smithsonian”.{18}"
         ]
       },
       {
         "kiedy": "16 marca, rano",
         "tytul": "Nikt nie strzela",
-        "plansza": "wietnam",
+        "plansza": "sonmy",
         "punkty": [
           "Mỹ Lai"
         ],
         "tekst": [
-          "Po ostrzale artylerii śmigłowce wysadzają żołnierzy pod wsią. Oddziału Wietkongu tam nie ma.{6}{7}{9} Mimo to żołnierze zabijają ludzi i wrzucają granaty do domów i schronów.{6}{7}{9}",
-          "Gwałcą kobiety.{6}{7}{9}{10}"
+          "Po ostrzale artylerii śmigłowce wysadzają żołnierzy pod wsią. Oddziału Wietkongu tam nie ma.{6}{7}{9} Mimo to żołnierze zabijają ludzi i wrzucają granaty do domów i schronów.{6}{7}{9} Gwałcą kobiety.{6}{7}{9}{10}",
+          "Sześcioletni Tran Nam je śniadanie z rodziną, razem czternaście osób. Amerykanie bywali już we wsi, więc nikt nie ucieka. Żołnierz staje w drzwiach i strzela. Chłopiec chowa się pod łóżkiem. Po latach opowiedział o tym magazynowi „Smithsonian”.{18}"
+        ]
+      },
+      {
+        "kiedy": "16 marca, rano",
+        "tytul": "Ścieżka",
+        "plansza": "sonmy",
+        "punkty": [
+          "Mỹ Lai"
+        ],
+        "tekst": [
+          "Żołnierze spędzają dziesiątki ludzi na polną drogę koło wsi.{7}{15}{23}{24} Pilnuje ich szeregowy Paul Meadlo. Przychodzi porucznik William Calley. „Dlaczego oni jeszcze żyją?”, pyta. Potem sam strzela, a Meadlo razem z nim. Tak zeznał Meadlo na procesie.{15}",
+          "Truong Thi Le ukrywa syna pod ryżem i ubraniami. Jej córka Thu ginie. „Mamo, mocno krwawię”, tak matka zapamiętała jej słowa. Relację zapisał „Smithsonian”.{18}",
+          "Sześcioletni Tran Van Duc ucieka z czternastomiesięczną siostrą do babci, bo tak każe ranna matka. Ona umiera. Jej ciało sfotografował potem wojskowy fotograf Ron Haeberle. Po latach Duc i Haeberle się poznali, podaje agencja AP.{24}"
         ]
       },
       {
         "kiedy": "16 marca, przed południem",
         "tytul": "Rów",
-        "plansza": "wietnam",
+        "plansza": "sonmy",
         "punkty": [
           "Mỹ Lai"
         ],
         "tekst": [
-          "Dziesiątki mieszkańców zapędzono do rowu i zastrzelono.{6}{7}{9}{13} Rozkaz wydał porucznik William Calley. Strzelał też sam.{7}{9}{13}",
-          "Nie wszyscy posłuchali. Kilku żołnierzy odmówiło strzelania.{6}{13}{15}"
+          "Dziesiątki mieszkańców zapędzono do rowu i zastrzelono.{6}{7}{9}{13} Rozkaz wydał porucznik Calley. Strzelał też sam.{7}{9}{13}",
+          "Nie wszyscy posłuchali. Kilku żołnierzy odmówiło strzelania.{6}{13}{15}{23} Robert Maples nie strzelił nawet wtedy, gdy dowódca wycelował broń w niego, podaje Digital History.{6}",
+          "„Ludzie nie śmieli się opierać”, mówiła Ha Thi Quy agencji AP. Ranna straciła przytomność.{20} Pham Thi Thuan osłoniła własnym ciałem dwoje dzieci. W rowie przeżyło sześć osób, w tym ich troje, podaje Al Jazeera za muzeum.{22}"
         ]
       },
       {
         "kiedy": "16 marca, nad wsią",
         "tytul": "Pilot",
-        "plansza": "wietnam",
+        "plansza": "sonmy",
         "punkty": [
           "Mỹ Lai"
         ],
         "tekst": [
           "Hugh Thompson widzi z góry stosy ciał. Ląduje między żołnierzami a grupą cywilów.{5}{7}{9} Swojej załodze każe strzelać do Amerykanów, jeśli zaatakują tych ludzi.{6}{7}{9}",
-          "Kilkunastu cywilów odlatuje w bezpieczne miejsce.{6}{7}{9}"
+          "Kilkunastu cywilów odlatuje w bezpieczne miejsce.{7}{9}{26}{27} Potem załoga wyciąga z rowu żywego chłopca. Śmigłowiec zabiera go do szpitala.{4}{5}{26}{27}",
+          "W bazie Thompson składa skargę.{5}{8}{26} Mówi, że mogą mu odebrać odznakę pilota, bo „trzyma się tylko na nitce”. Wspominał to w publicznym wystąpieniu.{5}"
         ]
       },
       {
-        "kiedy": "1968–1969",
-        "tytul": "Raport o zwycięstwie",
-        "plansza": "wietnam",
+        "kiedy": "16 marca, nad morzem",
+        "tytul": "Mỹ Khê",
+        "plansza": "sonmy",
         "punkty": [
-          "Mỹ Lai",
-          "Sajgon"
+          "Mỹ Khê"
         ],
         "tekst": [
-          "Dowództwo ogłasza, że zabito 128 żołnierzy Wietkongu.{6}{12}{13} Broni zdobyto przy tym zaskakująco mało: trzy sztuki.{6}{12}{13}",
-          "Rok później weteran Ron Ridenhour opisuje masakrę w listach do polityków i wojskowych.{6}{8}{9}{10} W listopadzie 1969 roku nagłaśnia ją dziennikarz Seymour Hersh.{8}{9}{10}{11} Do gazet trafiają zdjęcia wojskowego fotografa Rona Haeberle’a.{7}{10}{15}"
+          "Dalej na wschód, nad morzem, inna kompania, B, zabija mieszkańców przysiółka Mỹ Khê.{4}{10}{19}{30}",
+          "Pluton ogłasza, że zabił 38 żołnierzy Wietkongu. Nie zdobywa żadnej broni i nie ma strat. Podaje to raport komisji generała Williama Peersa, która badała masakrę.{17} Ten sam raport przytacza zeznanie Nguyen Thi Bay. Mówiła, że zginęło 90 osób, a ją zgwałciło dwóch żołnierzy.{17}",
+          "Piętnastoletniego Vo Cao Loi matka wysłała z domu tuż przed atakiem. Słyszał strzały znad rzeki. Wieczorem wrócił ją pochować. Rozmawiał z nim dziennikarz Seymour Hersh.{19}"
+        ]
+      },
+      {
+        "kiedy": "marzec – kwiecień 1968",
+        "tytul": "Raport o zwycięstwie",
+        "plansza": "sonmy",
+        "punkty": [
+          "Mỹ Lai",
+          "Chu Lai"
+        ],
+        "tekst": [
+          "Dowództwo ogłasza, że zabito 128 żołnierzy Wietkongu.{6}{12}{13} Broni zdobyto przy tym zaskakująco mało: trzy sztuki.{6}{12}{13} Raport podpułkownika Franka Barkera nazywa akcję „dobrze zaplanowaną, dobrze wykonaną i udaną”. Cytuje go praca dla National History Day.{12}",
+          "Jeszcze 16 marca pułkownik Oran Henderson chce, żeby kompania wróciła policzyć zabitych cywilów. Generał Samuel Koster, dowódca dywizji, odwołuje ten rozkaz. Podają to raport Peersa i telewizja PBS.{4}{7}",
+          "Wójt Sơn Mỹ, gminy, w której leży Mỹ Lai, pisze 22 marca o 570 zabitych cywilach. Zapisała to komisja Peersa. Według niej Henderson tylko udawał śledztwo.{4}{17}"
+        ]
+      },
+      {
+        "kiedy": "marzec 1969",
+        "tytul": "List weterana",
+        "plansza": "usa",
+        "punkty": [
+          "Phoenix",
+          "Waszyngton"
+        ],
+        "tekst": [
+          "Rok później weteran Ron Ridenhour opisuje masakrę w listach do polityków i wojskowych.{6}{7}{9}{10}",
+          "Najpierw nie wierzył kolegom. Potem usłyszał to samo od wielu ludzi. W Mỹ Lai wydarzyło się „coś naprawdę bardzo mrocznego”, pisze w liście. Żąda publicznego śledztwa.{21}",
+          "Wspomina też żołnierza, który odmówił udziału w zabijaniu. Medina miał mu powiedzieć, żeby nie pisał do swojego kongresmena.{21}"
+        ]
+      },
+      {
+        "kiedy": "listopad 1969",
+        "tytul": "Zdjęcia w gazecie",
+        "plansza": "usa",
+        "punkty": [
+          "Fort Benning",
+          "Cleveland"
+        ],
+        "tekst": [
+          "W listopadzie 1969 roku sprawę nagłaśnia dziennikarz Seymour Hersh.{8}{9}{10}{11} Calleya znalazł w bazie Fort Benning. Armia ukryła go tam w kwaterach starszych oficerów, wspominał.{19}",
+          "Do gazet trafiają zdjęcia wojskowego fotografa Rona Haeberle’a.{7}{10}{15}{17}{24} Zrobił je prywatnym aparatem, więc nie musiał ich oddać przełożonym.{8}{24}{25}",
+          "Meadlo przyznaje się w telewizji CBS. „Mężczyźni, kobiety i dzieci?”, pyta reporter. „Mężczyźni, kobiety i dzieci”. „I niemowlęta?” „I niemowlęta”. Rozmowę przytacza Al Jazeera.{22}"
+        ]
+      },
+      {
+        "kiedy": "1969–1971",
+        "tytul": "Komisja i proces",
+        "plansza": "usa",
+        "punkty": [
+          "Waszyngton",
+          "Fort Benning"
+        ],
+        "tekst": [
+          "Komisja Peersa przesłuchuje ponad 400 świadków, podaje Digital History.{6} Stwierdza, że zbrodnię ukrywano na każdym szczeblu dowodzenia, od kompanii do dywizji.{4}",
+          "Wielu sprawców odeszło już z armii i nie stanęło przed sądem.{6}{9}{30} Zarzuty postawiono 25 żołnierzom i oficerom, ale większość spraw umorzono, pisze „Los Angeles Times”.{13} Proces Calleya trwa od listopada 1970 do marca 1971 roku, podaje Encyclopedia.com.{15} Sąd wojskowy uznaje Calleya za winnego.{9}{11}{15}",
+          "Do Białego Domu przychodzi ponad 300 tysięcy listów i telegramów, prawie wszystkie w obronie Calleya. Tak piszą „Los Angeles Times” i „Smithsonian”.{13}{18}"
         ]
       }
     ]
@@ -134,18 +295,23 @@
   "liczby": {
     "tytul": "Ofiary",
     "wstep": [
-      "Armia nie policzyła zabitych na miejscu. Podaje się dwie główne liczby.{4}{9}{11}"
+      "Armia nie policzyła zabitych na miejscu. Podaje się dwie główne liczby.{4}{9}{11}",
+      "Na wietnamskiej liście jest 407 osób z Mỹ Lai i 97 z Mỹ Khê, pisze Hersh. Wśród zabitych było 50 dzieci do trzech lat, podają Digital History i „Los Angeles Times”.{6}{13}{19}"
     ],
     "poWykresie": [],
     "tabela": {
-      "tytul": "Dwie liczby",
+      "tytul": "Różne liczby",
       "naglowki": [
         "Kto podaje",
         "Zabici"
       ],
       "wiersze": [
         [
-          "Armia USA",
+          "Komisja Peersa, tylko Mỹ Lai",
+          "co najmniej 175–200{4}"
+        ],
+        [
+          "Śledczy armii USA, tylko Mỹ Lai",
           "347{8}{9}{11}"
         ],
         [
@@ -153,7 +319,7 @@
           "504{6}{9}{11}"
         ]
       ],
-      "uwaga": "Większa liczba obejmuje też zabitych w sąsiednim przysiółku.{9}{11}{14}"
+      "uwaga": "Największa liczba obejmuje też zabitych w sąsiednim przysiółku.{9}{11}{14}"
     }
   },
   "ludzie": {
@@ -168,25 +334,36 @@
       {
         "imie": "Ernest Medina",
         "kto": "dowódca kompanii",
-        "tekst": "Sąd wojskowy go uniewinnił.{8}{13}{14}{15}"
+        "tekst": "Sąd wojskowy go uniewinnił.{8}{13}{14}{15} Później przyznał, że nie był całkiem szczery, bo nie chciał kompromitować armii i kraju, podaje PBS.{8}"
       },
       {
         "imie": "Hugh Thompson",
         "kto": "pilot śmigłowca",
-        "tekst": "Zgłosił zabijanie dowódcom. Po latach dostał Medal Żołnierza.{6}{8}{9}{13}"
+        "tekst": "Zgłosił zabijanie dowódcom. Po latach dostał Medal Żołnierza.{6}{8}{9}{13} Wcześniej armia dała mu inne odznaczenie. „Tylko po to, żebym siedział cicho”, powiedział stacji CBS.{27}"
       },
       {
         "imie": "Ron Ridenhour",
         "kto": "weteran",
         "tekst": "Nie był w Mỹ Lai. O masakrze opowiedzieli mu koledzy, a on napisał o niej do Waszyngtonu.{6}{8}{10}"
+      },
+      {
+        "imie": "Paul Meadlo",
+        "kto": "szeregowy",
+        "tekst": "Dzień po masakrze mina urwała mu stopę.{7}{18}{19} „Posłałam im dobrego chłopca, a oni zrobili z niego mordercę”, powiedziała Hershowi jego matka.{19}"
+      },
+      {
+        "imie": "Pham Thanh Cong",
+        "kto": "jedenastolatek z Mỹ Lai",
+        "tekst": "Żołnierze wrzucili granat do schronu jego rodziny. Zginęli matka, trzy siostry i brat. On przeżył i po latach kierował muzeum.{18}{19}{22}"
       }
     ]
   },
   "dokument": {
     "tytul": "„Zobaczyliśmy ciała”",
-    "opis": "Hugh Thompson o tym, co widział z powietrza. Wystąpienie publiczne zapisane przez Digital History, tłumaczenie na potrzeby teczki.{5}",
+    "opis": "Hugh Thompson o tym, co widział z powietrza, i o rozmowie z żołnierzami przy schronie pełnym cywilów. Wystąpienie publiczne zapisane przez Digital History, tłumaczenie na potrzeby teczki.{5}",
     "fragmenty": [
-      "Gdziekolwiek spojrzeliśmy, widzieliśmy ciała. To były niemowlęta, dwu-, trzy-, cztero- i pięciolatki, kobiety, bardzo starzy mężczyźni i nikogo w wieku poborowym."
+      "Gdziekolwiek spojrzeliśmy, widzieliśmy ciała. To były niemowlęta, dwu-, trzy-, cztero- i pięciolatki, kobiety, bardzo starzy mężczyźni i nikogo w wieku poborowym.",
+      "Powiedziałem: »Hej, w tym schronie są cywile. Możecie ich wyciągnąć?«. Odpowiedzieli: »Tak, wyciągniemy ich granatem«."
     ]
   },
   "ocena": {
@@ -204,13 +381,27 @@
       {
         "pytanie": "Dlaczego żołnierze to zrobili?",
         "odpowiedz": "Źródła wymieniają gniew po stracie kolegów, złe rozpoznanie i rozkazy zachęcające do agresji.{7}{9}{11} Żadna z tych przyczyn nie tłumaczy strzelania do dzieci. Byli tam też żołnierze, którzy odmówili."
+      },
+      {
+        "pytanie": "Czy Calley był kozłem ofiarnym?",
+        "odpowiedz": "Tak uważało 70 procent Amerykanów w sondażu Gallupa z kwietnia 1971 roku. Jeszcze więcej, 79 procent, uznało dożywocie za zbyt surowe.{31} Merle Wilberding, prawnik armii w sprawie apelacji Calleya, odpowiada, że zwykli szeregowcy rozpoznali rozkaz jako bezprawny i go nie wykonali.{23}"
+      },
+      {
+        "pytanie": "Co stało się w Mỹ Khê?",
+        "odpowiedz": "Dowódca plutonu Thomas Willingham twierdził, że wróg do nich strzelał. Oskarżono go o morderstwo, ale zarzuty wycofano, podaje „Los Angeles Times” na podstawie akt armii.{30} Raport Peersa pisze, że zginęło tam nawet 90 osób.{4}"
+      },
+      {
+        "pytanie": "Jak wysoko sięga odpowiedzialność?",
+        "odpowiedz": "Komisja Peersa zatrzymała się na dowództwie dywizji. „The Nation” twierdzi, że chroniła generała Westmorelanda, dowódcę wojsk USA w Wietnamie.{1}{4}"
       }
     ]
   },
   "dzis": {
     "tytul": "Dziś",
     "tekst": [
-      "W miejscu masakry jest muzeum i tablica z nazwiskami 504 osób.{3}{9}{13} Calley publicznie przeprosił w 2009 roku. Zmarł w 2024.{11}{13}{14}"
+      "W miejscu masakry jest muzeum i tablica z nazwiskami 504 osób.{3}{9}{13} W ogrodzie zachowano ceglane podstawy 18 z 247 zniszczonych domów. Pracował tam jako ogrodnik Tran Nam, chłopiec spod łóżka. Pisze o tym „Smithsonian”.{18}",
+      "W marcu 1998 roku Thompson i jego strzelec Lawrence Colburn odebrali w Waszyngtonie Medale Żołnierza. Glenn Andreotta, trzeci członek załogi, zginął w Wietnamie trzy tygodnie po masakrze. Jego uhonorowano pośmiertnie.{7}{26}{28}{29}",
+      "Calley publicznie przeprosił w 2009 roku. Zmarł w 2024.{11}{13}{14} „Przebaczamy, ale nie zapominamy”, powiedział Hershowi Pham Thanh Cong.{19}"
     ]
   },
   "mapa": {
@@ -218,7 +409,7 @@
     "tekst": "Pokaż na mapie"
   },
   "zrodla": {
-    "wstep": "Teczka korzysta z podsumowania śledztwa generała Peersa, z relacji pilota, z opracowań historycznych i z prasy. Zdjęcia zabitych opisano słowami.",
+    "wstep": "Teczka korzysta z raportu komisji generała Peersa, z listu Ridenhoura, z relacji pilota i ocalonych, z opracowań historycznych i z prasy. Zdjęcia zabitych opisano słowami.",
     "lista": [
       {
         "opis": "„The Untold Story of My Lai”, „The Nation”.",
@@ -299,7 +490,78 @@
         "opis": "Raport Peersa, tom III, zdjęcia, Wikimedia Commons, domena publiczna.",
         "link": "https://commons.wikimedia.org/wiki/Category:Photographs_of_My_Lai_massacre",
         "jezyk": ""
-      }
+      },
+      {
+        "opis": "J. Goldstein, B. Marshall, J. Schwartz, „The My Lai Massacre and Its Cover-up”, Free Press, 1976. Pełny tekst raportu komisji Peersa.",
+        "link": "https://archive.org/details/mylaimassacreits0000unit",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "S. Raviv, „The Ghosts of My Lai”, „Smithsonian Magazine”, 2018.",
+        "link": "https://www.smithsonianmag.com/history/ghosts-my-lai-180967497/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "S. Hersh, „The Scene of the Crime”, tekst z „The New Yorkera” z 2015 r., przedruk Transcend Media Service.",
+        "link": "https://www.transcend.org/tms/2024/12/the-scene-of-the-crime/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "P. Alexander, relacje ocalonych, Associated Press, 1998, za Digital History, University of Houston.",
+        "link": "https://www.digitalhistory.uh.edu/active_learning/explorations/vietnam/mylai_survivor.cfm",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "List Rona Ridenhoura z 29 marca 1969 r., Digital History, University of Houston.",
+        "link": "https://www.digitalhistory.uh.edu/active_learning/explorations/vietnam/ridenhour_letter.cfm",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Survivors recall US massacre in My Lai”, DPA i Al Jazeera, 2018.",
+        "link": "https://www.aljazeera.com/news/2018/3/12/survivors-recall-us-massacre-in-my-lai",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "M. Wilberding, „What Really Happened at Pinkville”, HistoryNet.",
+        "link": "https://historynet.com/really-happened-pinkville/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Relacja z obchodów 50. rocznicy, Associated Press za KSL, 2018.",
+        "link": "https://www.ksl.com/article/46281892",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "E. Theiss, „My Lai at 50: Ron Haeberle Recalls Photographing a Massacre”, „Time”, 2018.",
+        "link": "https://partners.time.com/longform/my-lai-massacre-ron-haeberle-photographs",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Heroes of My Lai”, „The Boston Globe” za „The Spokesman-Review”, 1998.",
+        "link": "https://www.spokesman.com/stories/1998/mar/07/heroes-of-my-lai/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„U.S. To Honor Hero Of Vietnamese”, CBS News, 1998.",
+        "link": "https://www.cbsnews.com/news/us-to-honor-hero-of-vietnamese/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Wystąpienie o medalach dla Thompsona, Colburna i Andreotty, „Congressional Record”, 10 marca 1998 r.",
+        "link": "https://congress.gov/105/crec/1998/03/10/144/24/modified/CREC-1998-03-10-pt1-PgS1709-2.htm",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„My Lai Pilot Hugh Thompson”, NPR za NHPR, 2006.",
+        "link": "https://www.nhpr.org/2006-01-06/my-lai-pilot-hugh-thompson",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Trzy sprawy z archiwum zbrodni wojennych armii USA, „Los Angeles Times” za „The Seattle Times”, 2006.",
+        "link": "https://archive.seattletimes.com/archive/20060807/vietside07/from-an-archive-of-vietnam-war-abuses-three-cases",
+        "jezyk": "ang."
+      },
+      {"opis":"Sondaż Gallupa dla „Newsweeka”, kwiecień 1971 r., Digital History.","link":"https://www.digitalhistory.uh.edu/active_learning/explorations/vietnam/survey_q3.cfm","jezyk":"ang."}
     ]
   }
 }

@@ -1,0 +1,999 @@
+{
+  "id": "bari-1943",
+  "tytul": "Nalot na Bari",
+  "podtytul": "Port pod bombami, trucizna w ropie i raport, który od razu utajniono",
+  "data": "2 grudnia 1943",
+  "miejsce": "Bari, południowe Włochy",
+  "minuty": 47,
+  "ostrzezenie": "Ten tekst opowiada o śmierci setek ludzi i o skutkach zatrucia gazem bojowym. Objawy opisano krótko, głównie w rozdziale „Noc w Poliklinice”.",
+  "obraz": {
+    "plik": "port.jpg",
+    "alt": "Czarno-białe zdjęcie portu: nad wodą i statkami unosi się gęsty dym",
+    "podpis": "Port w Bari po nalocie, grudzień 1943 r.{13}"
+  },
+  "wstep": [
+    "Wieczorem 2 grudnia 1943 roku niemieckie bombowce zaskoczyły zatłoczony port w Bari. W dwadzieścia minut zniszczyły kilkanaście statków z zaopatrzeniem dla alianckich wojsk we Włoszech.{8}{10}{20}{30}",
+    "Na jednym z nich leżały amerykańskie bomby z iperytem. Kto o nich wiedział, zginął albo milczał. Lekarze dostali setki poparzonych ludzi i sami musieli dojść do tego, co im jest.{10}{15}{17}{20}",
+    "Opracowanie prowadzi od przygotowań do nalotu, przez śledztwo wojskowego lekarza, aż po spory o renty, lek na raka i bomby leżące w Adriatyku. Dokumenty przez lata były tajne, a część kart szpitalnych celowo zmieniono.{8}{10}{20} Dlatego źródła często podają inne liczby i godziny. Przy ważnych różnicach zaznaczono, skąd pochodzi dana wersja."
+  ],
+  "rozdzialy": [
+    {
+      "id": "port",
+      "tytul": "Miasto, w którym wojna wyglądała na skończoną",
+      "tresc": [
+        "Brytyjscy spadochroniarze zajęli Bari we wrześniu 1943 roku, bez walki.{3}{4}{11} Na początku grudnia front leżał już około 240 kilometrów dalej na północ.{20}{32} Alianci od początku upatrzyli sobie ten port na bazę zaopatrzenia, dlatego oszczędzali go podczas własnych bombardowań.{10}",
+        "Dziennikarz tygodnika „Time” opisał miasto kilka tygodni później:",
+        {
+          "cytat": "Plotkowało, targowało się, kłóciło. Bogaci robili interesy, biedni nędznie zdobywali czarnorynkową żywność. Młodzi spacerowali ulicami ze śpiewem.",
+          "kto": "„Time”, 27 grudnia 1943 r., tłumaczenie z angielskiego{32}"
+        },
+        "W sklepach leżały owoce i ciastka, a sprzedawcy lodów mieli klientów. Kilka kilometrów za miastem kobiety z dziećmi żebrały o jedzenie.{20} Wieczorami odbywały się koncerty, a na stadionie Amerykanie grali w baseball. Zbudował go Mussolini, żeby nagrodzić mieszkańców za największą liczbę urodzonych dzieci. Żołnierze nazywali go stadionem Bambino.{9}{10}",
+        "Miasto liczyło 200 albo 250 tysięcy mieszkańców, bo HistoryNet i portal Italia 1943 podają różne liczby.{3}{10} Najciaśniej było na starówce, wciśniętej na cypel tuż obok portu. Żyli tam głównie rybacy z rodzinami, w niskich domach przy krętych uliczkach. „American Heritage” zwraca uwagę, że miała ona mało dróg ucieczki.{9}",
+        {
+          "h": "Dwie armie z jednego portu"
+        },
+        "Portem zarządzali Brytyjczycy, ponieważ żywił ich 8. Armię, która szła na północ wzdłuż Adriatyku.{7}{10}{11} W listopadzie przybył drugi wielki odbiorca. W Bari urządzała się amerykańska 15. Flota Powietrzna, czyli związek ciężkich bombowców, które miały latać z lotnisk koło Foggii nad Niemcy i Bałkany.{7}{10}{11} Jej dowódca, generał James Doolittle, dotarł do miasta 1 grudnia, podaje HistoryNet.{10} Był już sławny, bo rok wcześniej poprowadził nalot na Tokio.{9}",
+        "Jedna i druga formacja potrzebowała paliwa, amunicji, części i żywności. Statków przypływało więcej, niż port mógł obsłużyć. Drugiego grudnia stało ich co najmniej trzydzieści, tak ciasno, że prawie się dotykały.{4}{10}{16}{20}",
+        {
+          "ramka": "Słowniczek",
+          "tekst": [
+            "Liberty – prosty statek towarowy budowany seryjnie w USA. Miał około siedmiu tysięcy ton pojemności.{11}{24}",
+            "Molo – długi nabrzeżny wał, który osłania port od morza. W Bari najważniejsze było molo wschodnie, zwane też Nowym.{7}{11}",
+            "Ju 88 – niemiecki dwusilnikowy bombowiec.{10}{11}",
+            "Iperyt – oleista trucizna nazywana gazem musztardowym. Parzy skórę, oczy i drogi oddechowe.{1}{10}{20}"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "obrona",
+      "tytul": "„Osobista zniewaga”",
+      "tresc": [
+        "Po południu 2 grudnia brytyjski marszałek lotnictwa Arthur Coningham zaprosił dziennikarzy. Chciał uspokoić tych, którzy narzekali na słabe zabezpieczenie miasta.{10} Powiedział im:",
+        {
+          "cytat": "Uznałbym to za osobistą zniewagę i obelgę, gdyby Luftwaffe spróbowała tu jakiejkolwiek poważniejszej akcji.",
+          "kto": "Arthur Coningham, słowa zapisane we wspomnieniach Dwighta Eisenhowera, tłumaczenie z angielskiego{29}"
+        },
+        "Eisenhower dowodził wtedy aliantami na Morzu Śródziemnym. Po wojnie przyznał, że następnego ranka Coningham był „zdecydowanie więcej niż zakłopotany”, a znajomi z prasy nie pozwolili mu o tym zdaniu zapomnieć.{29}",
+        {
+          "h": "Jedna bateria i zepsuty radar"
+        },
+        "Pewność siebie marszałka podzielało całe dowództwo. Luftwaffe we Włoszech uważano za zbyt słabą na duży nalot.{3}{4}{10} W poprzednim miesiącu te same niemieckie eskadry cztery razy trafiły jednak port w Neapolu.{3} Myśliwce w zasięgu Bari miały inne zadania, a osłony portu nie zapewniały.{3}{4}",
+        "Neil Taylor z Warfare History Network wylicza, czym dysponowała obrona. Był to jeden brytyjski oddział lekkich dział przeciwlotniczych, wspierany przez działka na statkach. Główna stacja radarowa nie działała.{11} Kapitan A. B. Jenks, który odpowiadał za bezpieczeństwo portu, wiedział, że to o wiele za mało. Zagłuszyli go spokojniejsi oficerowie, pisze HistoryNet.{10}",
+        "Niemieckie samoloty zwiadowcze pojawiały się regularnie. Z początku artylerzyści oddawali do nich parę strzałów, potem przestali, bo szkoda było amunicji.{10}",
+        {
+          "h": "Światło"
+        },
+        "Dostawy goniły terminy, więc statki rozładowywano także po zmroku, przy zapalonych lampach.{7}{8}{10} Dowódca amerykańskiego okrętu „Aroostook” napisał trzy dni po nalocie, że oświetlony był cały port, a przy żadnym reflektorze przeciwlotniczym nie było obsługi.{16}",
+        "Po wojnie wojskowi historycy szukali przyczyn w organizacji. Oficjalna historia amerykańskiego lotnictwa wymienia złą łączność, brak współpracy między rodzajami obrony oraz niedobór dział i reflektorów. Dodaje, że alianci „nierozsądnie stłoczyli statki” w porcie. W przypisie pada też słowo „samozadowolenie”.{30}"
+      ]
+    },
+    {
+      "id": "gaz",
+      "tytul": "Gaz na wszelki wypadek",
+      "tresc": [
+        "W pierwszej wojnie światowej gazy bojowe zabiły około 90 tysięcy ludzi.{1}{4}{38} W 1925 roku państwa podpisały w Genewie zakaz ich używania. Zakaz nie obejmował produkcji ani gromadzenia zapasów.{1}{4}{12} Stany Zjednoczone i tak dołączyły do protokołu dopiero w 1975 roku.{15}",
+        "W 1943 roku wywiad donosił, że Niemcy składują broń chemiczną, w tym nowy środek o nazwie tabun.{10} Prezydent Franklin Delano Roosevelt odpowiedział publicznie 8 czerwca. Zapewnił, że jego kraj „w żadnych okolicznościach” nie użyje gazu pierwszy.{10}{15} Dodał jednak ostrzeżenie:",
+        {
+          "cytat": "Sprawcom takich zbrodni obiecujemy pełny i szybki odwet tą samą bronią.",
+          "kto": "Franklin D. Roosevelt, 8 czerwca 1943 r., tłumaczenie z angielskiego{15}"
+        },
+        "Taka groźba wymagała zapasu blisko frontu.{10}{11}{38} Według agencji AGI Roosevelt w sierpniu po cichu cofnął swój sprzeciw wobec rozsyłania bomb do baz.{12} Bomby z iperytem popłynęły do Włoch za zgodą Białego Domu.{11}",
+        {
+          "h": "Za wcześnie"
+        },
+        "Oficjalna historia amerykańskiej służby chemicznej oceniła tę decyzję krytycznie. Oficerowie wywiadu bali się, że Niemcy użyją gazu podczas lądowania we Włoszech, i dlatego zapasy przywieziono „zbyt wcześnie”. Gdy wojska weszły w głąb kraju, wyraźnych śladów takiego zamiaru nie znalazły.{27}",
+        "Przywódcy traktowali jednak tę broń poważnie. W lipcu 1944 roku premier Winston Churchill kazał swoim sztabowcom policzyć „na zimno”, czy opłaca się użyć gazu przeciw Niemcom, a miał na myśli głównie iperyt. Rozważania moralne nazwał absurdalnymi. Uważał też, że Niemcy powstrzymują się tylko ze strachu przed odwetem.{47} Do ataku gazowego nie doszło, ale notatka pokazuje, że zapas nie był samym symbolem.",
+        {
+          "obraz": {
+            "plik": "plakat-iperyt.jpg",
+            "alt": "Kolorowy plakat: łysy, nieogolony mężczyzna wącha maskę przeciwgazową, pod nim napis o zapachu czosnku",
+            "podpis": "Amerykański plakat szkoleniowy z lat wojny: gaz musztardowy „pachnie jak czosnek”, chrzan albo musztarda.{49}"
+          }
+        }
+      ]
+    },
+    {
+      "id": "rejs",
+      "tytul": "Dwa tysiące bomb w ładowni",
+      "tresc": [
+        "„John Harvey” wyglądał jak każdy inny statek typu Liberty. W Baltimore załadowano na niego żywność, sprzęt, zwykłą amunicję oraz dwa tysiące bomb z iperytem, razem około stu ton.{7}{9}{10}{15}{18}",
+        "Tylko to ostatnie bywa liczone inaczej. George Southern, marynarz i autor książki o Bari, powołuje się na dokumenty mówiące o ponad 24 tysiącach bomb z ładowania w Oranie.{17} Włoska recenzja książki Francesca Morry podaje nawet 200 tysięcy.{43} Raport lekarza Stewarta Alexandra, pisany na miejscu, mówi o stu tonach, więc zgadza się z niższą liczbą.{15}",
+        {
+          "mapa": "wlochy",
+          "podpis": "Droga „Johna Harveya” z Oranu przez Augustę do Bari i lot Stewarta Alexandra z Algieru. Granice z końca 1943 r."
+        },
+        "Statek wypłynął z Norfolk 15 października, a 2 listopada był w Oranie w Algierii, podaje wojskowa służba zdrowia USA.{7} Potem ruszył na Sycylię. W Auguście bomby obejrzała amerykańska kompania chemiczna.{12} Do Bari dotarł 26 albo 28 listopada, bo źródła różnią się o dwa dni.{7}{10}{20}",
+        {
+          "h": "Kto wiedział"
+        },
+        "Na pokładzie płynął porucznik Howard Beckstrom z sześcioma żołnierzami 701. Kompanii Chemicznej. Sprawdzali, czy z bomb nic nie cieknie.{10}{11} O ładunku wiedział też porucznik Thomas Richardson, bo miał go w papierach.{10} Kapitana Elwina Knowlesa oficjalnie nie powiadomiono. Musiał się jednak domyślać, skoro wiózł ekipę od trucizn.{10}",
+        "Na lądzie wtajemniczonych było niewielu. Southern szacuje, że pełną wiedzę miało „prawdopodobnie aż dziesięciu” wojskowych. Nie należał do nich brytyjski komendant portu, kapitan Campbell.{17}",
+        {
+          "h": "Stanowisko 29"
+        },
+        "„Johna Harveya” ustawiono rufą do mola wschodniego, na stanowisku numer 29. Po jednej stronie stał amerykański „John L. Motley” z amunicją, po drugiej brytyjski „Testbank”.{7}{15}{17} Miał poczekać, aż zwolni się miejsce w wewnętrznym basenie.{7}",
+        "HistoryNet opisuje, jak Knowles przez pięć dni prosił Brytyjczyków o szybszy rozładunek i nie mógł im podać powodu.{10} Kurt Kohn z amerykańskiego Narodowego Instytutu Raka streszcza nowsze ustalenia Jennet Conant inaczej: władze portu wiedziały o bombach, lecz też musiały milczeć.{37} W obu wersjach skutek był ten sam. Statek z gazem nie dostał pierwszeństwa.{7}{10}"
+      ]
+    },
+    {
+      "id": "plan",
+      "tytul": "Cel zastępczy",
+      "tresc": [
+        "Pomysł nalotu na Bari powstał na naradzie u feldmarszałka Alberta Kesselringa, który dowodził Niemcami we Włoszech. Najpierw rozważano lotniska koło Foggii. Uznano jednak, że samolotów jest za mało, żeby zniszczyć cały rozległy zespół baz.{10}",
+        "Zamiast tego Wolfram von Richthofen, dowódca 2. Floty Powietrznej, zaproponował port. Liczył, że sparaliżowanie Bari spowolni brytyjską 8. Armię i opóźni start amerykańskich bombowców.{7}{10} Był kuzynem słynnego pilota z pierwszej wojny. Sam walczył w Polsce, nad Anglią i w Związku Radzieckim.{10}",
+        {
+          "obraz": {
+            "plik": "richthofen.jpg",
+            "alt": "Grupa niemieckich oficerów stoi w polu nad rozłożoną mapą",
+            "podpis": "Wolfram von Richthofen (trzeci od lewej, w czapce z daszkiem) nad mapą na froncie włoskim, maj 1944 r.{50}"
+          }
+        },
+        "Miał nadzieję zebrać 150 bombowców Ju 88. Udało się zgromadzić 105.{8}{10}{11} Większość startowała z północnych Włoch, między innymi z Ghedi, Bergamo i Aviano.{11} Kilka wysłano z Jugosławii, żeby alianci szukali winnych na Bałkanach.{10}",
+        {
+          "mapa": "nalot",
+          "podpis": "Poglądowa trasa bombowców z północnych Włoch nad Adriatyk. Granice z końca 1943 r."
+        },
+        "Załogi miały polecieć nad morze, skręcić na południe i uderzyć na port od wschodu, tuż nad falami. Pierwsze samoloty wiozły paski cynfolii, które na ekranach radarów wyglądały jak dziesiątki maszyn.{8}{10}{11}",
+        {
+          "h": "Ile samolotów naprawdę doleciało"
+        },
+        "Liczba 105 powtarza się niemal wszędzie, ale opisuje start, a nie atak. Część maszyn zawróciła z powodu usterek i nad cel dotarło 88, podaje Warfare History Network.{11} Tę samą liczbę podaje agencja AGI.{12}",
+        "Świadkowie i pierwsze raporty mówiły o znacznie mniejszej sile. Norwescy marynarze zapamiętali około dwudziestu samolotów.{24}{25}{26} „Time” i oficjalna historia amerykańskiego lotnictwa pisały o trzydziestu.{30}{32} Ta druga uznała skutek za „dziwaczny sukces”, jakiego nalot trzydziestu maszyn normalnie by nie przyniósł.{30} W nocy, wśród dymu i folii, nikt na dole nie mógł policzyć bombowców.",
+        {
+          "h": "Samolot nad portem"
+        },
+        "Ranek 2 grudnia był słoneczny. Do portu wchodził konwój w osłonie brytyjskich niszczycieli „Zetland” i „Bicester”. George Southern stał przy dziale „Zetlanda” i patrzył w górę. Wysoko nad portem przeleciał samotny niemiecki samolot zwiadowczy, a potem zawrócił na północ.{17}",
+        "Tadeusz Lewandowski, starszy marynarz z polskiego statku „Puck”, zanotował w pamięci trzy takie wizyty: o 7.40, 11.40 i 15.40.{23} Za pierwszym razem nikt nie wiedział, czy strzelać, bo z lądu nie było żadnej reakcji. Uznano więc, że to swój. Po południu część statków otworzyła już ogień, ale nie trafiła.{23}",
+        "Ostatni zwiad przypisuje się porucznikowi Wernerowi Hahnowi. Leciał na wysokości około siedmiu kilometrów, ciągnął za sobą białą smugę i przeszedł nad miastem dwa razy, podaje HistoryNet.{10} Jego meldunek uruchomił atak przygotowany wcześniej.{4}{9}{10}",
+        {
+          "h": "Wieczór"
+        },
+        "Kapitan Otto Heitmann z „Johna Bascoma” wrócił tego popołudnia na statek z dwoma tysiącami dolarów na wypłaty dla załogi. Wcześniej próbował przyspieszyć rozładunek, bez skutku.{9}{10} Podporucznik Kay Vesole, dowódca obsługi dział na tym samym statku, nie ufał zapewnieniom, że Luftwaffe nie lata tak daleko na południe. Kazał swoim ludziom jeszcze raz sprawdzić broń.{11}",
+        "Większość załóg traktowała ten wieczór zwyczajnie. Wielu marynarzy zeszło na ląd.{10}{19} W mieście szykował się koncert, a starsi mieszkańcy starówki szli na mszę do bazyliki świętego Mikołaja.{9} Na „Pucku” po kolacji rozdano karty do brydża.{23}",
+        "O 19.07 stacja radarowa na północ od Bari wykryła dwa samoloty. Po kilku sekundach ekran zasypały fałszywe echa. Kilka myśliwców wystartowało, lecz nikogo nie znalazło.{11}"
+      ]
+    },
+    {
+      "id": "nalot",
+      "tytul": "Dwadzieścia minut",
+      "tresc": [
+        "Pierwsze flary zawisły nad basenami portu między 19.20 a 19.30.{1}{7}{11} Zegarki świadków różnią się o kilkanaście minut. Lewandowski był pewien, że zaczęło się o 19.40, a Alexander wpisał do raportu 19.30.{15}{23} Na „Aroostooku” zapisano, że nikt przedtem nie ogłosił alarmu.{16}",
+        "Porucznik Gustav Teuber, który prowadził pierwszą falę, nie dowierzał własnym oczom. Widział oświetlone dźwigi i rząd statków przy wschodnim molo.{9}{10}",
+        "Pierwsze bomby spadły za blisko, na miasto. Potem ich ślad przesunął się w stronę wody.{9}{10}{11} „Time” opisał ludzi rozgrzebujących rękami gruzy i tłumy w nielicznych schronach, które wołały: „Madonna, Madonna mia”.{32}",
+        {
+          "h": "Rząd przy molo"
+        },
+        "„Joseph Wheeler” dostał bezpośrednie trafienie i stanął w ogniu. „John L. Motley” oberwał w piątą ładownię. Cztery bomby jedna po drugiej uderzyły w „Johna Bascoma”.{9}{10}{11} Rozładowywane statki nie mogły uciec, bo na odcięcie cum i rozgrzanie kotłów nie było czasu.{7}{10}",
+        "Dalej w szeregu stały mniejsze jednostki. Norweski „Vest” po trafieniu stracił komin i górę mostka, a rannych było piętnastu.{25} Na „Bollście” wybuchła skrzynia amunicji, pokrywy ładowni wyleciały w powietrze i statek zaczął tonąć dziobem.{24} „Lom” wiózł paliwo lotnicze. Bomby zniszczyły mu szalupy, więc załoga skakała do wody.{26}",
+        {
+          "obraz": {
+            "plik": "harvey.jpg",
+            "alt": "Statki w kłębach dymu przy długim molo",
+            "podpis": "Trafione statki przy molo w Bari, grudzień 1943 r. Fotografia prasowa z zasobu Narodowego Archiwum Cyfrowego.{14}"
+          }
+        },
+        "Lampy na nabrzeżu świeciły jeszcze trzynaście minut po pierwszej bombie. Zgłosił to oficer z „Louisa Hennepina”, który sam wystrzelił w tym czasie około sześciu tysięcy pocisków.{19} Ktoś na lądzie zapomniał też o reflektorze. Przez siedem minut jego snop oświetlał amerykańskiego „Samuela J. Tildena”, który czekał przed wejściem do portu.{11}{19}",
+        "Jedna z bomb przebiła rurociąg na nabrzeżu. Tysiące litrów paliwa wylały się do basenu i zapaliły. Ogień zaczął się przenosić ze statku na statek po samej wodzie.{4}{20}{32}",
+        "Około 19.50 niebo ucichło.{10}{15}{20} Luftwaffe straciła dwa samoloty.{8}{11}{12} Najgorsze miało się jednak wydarzyć dopiero po odlocie bombowców."
+      ]
+    },
+    {
+      "id": "wybuch",
+      "tytul": "Dziesięć po dziesiątej",
+      "tresc": [
+        "Na „Johna Harveya” nie spadła żadna bomba. Zapalił się od sąsiadów.{1}{7}{10}{15} Porucznik Beckstrom i jego ludzie zostali na pokładzie razem z kapitanem i próbowali gasić.{10}{11} Ogień przepalił cumy i statek zaczął dryfować w głąb portu.{11}",
+        "Popularne relacje opisują wybuch tak, jakby nastąpił zaraz po nalocie. Alexander zapisał inną godzinę: 22.10, czyli ponad dwie godziny później. Wspomniał też, że wydano rozkaz zatopienia „Harveya”, ale nie wiadomo, czy ktokolwiek na statku zdążył go odebrać.{15}",
+        "Wybuch wyrzucił w powietrze kawałki statku i chmurę dymu mieniącą się kolorami. Zginęli wszyscy na pokładzie.{7}{8}{9}{10} Tankowiec „Pumper” przechylił się o 35 stopni.{10} „Testbank”, który stał obok i przetrwał nalot bez szwanku, rozpadł się z całą załogą. Przez basen przeszła fala, która porwała kolejne cumy.{11} Donald Meissner z „Lymana Abbotta” tak zapamiętał chwilę wielkiego wybuchu:",
+        {
+          "cytat": "Nagle błysnęło tak oślepiająco, jakby noc zmieniła się w dzień, a potem potężny wybuch rzucił nas wszystkich na pokład. Stal pod nami drżała, jakby miała się rozerwać.",
+          "kto": "Donald Meissner, cytowany w książce George’a Southerna, tłumaczenie z angielskiego{17}"
+        },
+        "Generał Doolittle stał przy wybitym już oknie swojego biura i podmuch nim zachwiał.{9} Szyby pękały jeszcze jedenaście kilometrów od portu, podaje HistoryNet.{4}",
+        {
+          "h": "Pozostałe eksplozje"
+        },
+        "„Harvey” nie był jedyny. Przed nim wyleciał w powietrze „Motley”, po nim „Joseph Wheeler”.{11} Na brytyjskim „Forcie Athabaska” ogień dotarł do dwóch zdobycznych niemieckich bomb rakietowych, które wieziono do zbadania. Z załogi przeżyli dwaj ludzie, bo wcześniej zeszli na ląd.{11}",
+        {
+          "h": "Dokąd trafił iperyt"
+        },
+        "Alexander doszedł do wniosku, że większość trucizny spłonęła. Nazwał szczęściem to, że wokół szalały tak wielkie pożary.{15} Część uniosła się z dymem. Reszta spadła do wody i rozpuściła się w grubej warstwie ropy z rozbitych statków.{7}{9}{15}{18}",
+        "Na nabrzeżu kadet James Cahill z załogi „Harveya”, który był akurat na lądzie, dowiedział się, że jego statku już nie ma. Brytyjski major spytał go o ładunek. „Amunicja, chyba” – odpowiedział. Dodał, że była w tym jakaś tajemnica, ale nikt nie wiedział jaka, opisał Glenn Infield.{9}"
+      ]
+    },
+    {
+      "id": "polacy",
+      "tytul": "Szlemik bez atu",
+      "tresc": [
+        "W porcie stały dwa polskie statki. „Lwów” miał 1409 ton pojemności, „Puck” 1065.{24} „Puck” wiózł silniki, mundury, amunicję, czarny proch i dwieście ton butli z tlenem. Płynął do Brindisi, ale skierowano go do Bari, wspominał Tadeusz Lewandowski.{23} Dwudziestojednoletni marynarz miał już za sobą dwa zatopienia: niszczyciela „Grom” pod Narwikiem i „Kujawiaka” koło Malty.{23}",
+        {
+          "cytat": "Pamiętam jak dziś, wylicytowaliśmy z Maurycym szlemika w bez atu, kiedy jak w zegarku o godz. 19.40 rozpoczął się nalot.",
+          "kto": "Tadeusz Lewandowski, „Okólnik” 1993{23}"
+        },
+        "Koledzy wybiegli na pokład. Lewandowski i Maurycy Świtała wyłożyli jeszcze karty, żeby sprawdzić, czy by wygrali. Wygraliby.{23}",
+        "Na „Pucku” strzelano, dopóki działka się nie zacięły. Potem bomby zapalające obsypały cały statek. Trzeci oficer Jerzy Pluciński szedł na rufę sprawdzić, czemu nie słychać ognia. Zranił go śmiertelnie oderwany kawałek pancerza. Rączki urządzeń gaśniczych ani drgnęły, a węże pocięły odłamki, więc trzeba było uciekać.{23}",
+        "Bosman wołał ostatnich do szalupy. Lewandowski odpowiedział, że topi się już trzeci raz i tym razem ma zamiar zrobić to „w suchych spodniach i wygodnie”.{23} Poczekał na drugą łódź. Plucińskiego przywieziono na brzeg martwego i złożono w schronie.{23}",
+        {
+          "h": "Czterdzieści pięć dolarów za godzinę"
+        },
+        "„Lwów” też zatonął, trafiony bezpośrednio.{11}{23}{24} Jego załoga spotkała się na nabrzeżu z ludźmi z „Pucka”. Ktoś przyniósł wiadomość, że przy statku po drugiej stronie basenu płacą za rozładunek czterdzieści pięć dolarów za godzinę. Lewandowski odradził kolegom tę robotę.{23}",
+        "Uszli najwyżej dwieście metrów, gdy wybuch wrzucił ich w piasek. Na miejscu tamtego statku stał słup ognia wysoki na ponad pół kilometra, napisał po latach.{23} Nie wiadomo, który to był statek. Z okien koszar, bez szyb i futryn, zobaczyli potem koniec „Pucka”. „Żegnaliśmy go gromkim okrzykiem”, wspominał.{23}",
+        {
+          "h": "„Lublin” i ostatni Polak"
+        },
+        "Trzeci polski statek, „Lublin”, miał właśnie wchodzić do portu. Kapitan Czesław Maciejewski odesłał pilota, zgasił światła i uciekł pod brzeg Jugosławii. Okrężną drogą dopłynął do Tarentu.{11}{23} Tam przewieziono też rozbitków, na świeżej słomie, statkiem po transporcie owiec.{23}",
+        "Na liście zabitych jest jeszcze jeden Polak. Jan Sobzyk, chłopiec okrętowy z norweskiej „Bollsty”, zmarł tej samej nocy.{24}"
+      ]
+    },
+    {
+      "id": "ratunek",
+      "tytul": "Na końcu mola",
+      "tresc": [
+        "Ludzie z „Johna Bascoma” mieli jedną całą szalupę. Dopłynęli nią do mola, ale nie znaleźli schodów. Zdrowsi wspinali się po gładkim murze, chwytając palcami szczeliny, a rannych wciągali na prowizorycznych noszach.{11}{19}",
+        "Drogę do miasta odcięły im płonące statki. Około pięćdziesięciu ludzi kapitana Heitmanna skryło się pod latarnią na samym końcu mola.{10}{11} Kay Vesole był ranny w bark i klatkę piersiową. Do łodzi wsadzono go siłą, bo chciał płynąć wpław i zostawić miejsce ciężej rannym. Teraz wysłał sygnalistę, żeby wzywał pomocy.{11}{19}",
+        "Sygnały zobaczyła załoga łodzi z tankowca „Pumper”. Musiała opłynąć molo od strony morza, bo w porcie palił się każdy statek po drodze.{11} Czekając, Vesole powiedział, że czuje czosnek.{10} Był to zapach iperytu, ale nikt go nie rozpoznał.{10}",
+        {
+          "h": "Łodzie wśród ognia"
+        },
+        "Wielu ludzi wyciągnęły z wody kutry torpedowe, choć część z nich miała tylko pół załogi. Marynarze zdejmowali ubrania i skakali do ropy po rannych. Dwaj z kutra numer 243 piłką do metalu przecinali rurę, która przygniotła komuś nogę.{11}",
+        "Pięciu ludzi z „Zetlanda” krążyło łodzią po basenie.{11} Kanadyjski palacz McLeod wrócił z miasta pod płonącego „Loma”, wyciągnął z wody pierwszego oficera, a potem poszedł szukać następnych. Port opuścił dopiero o dziesiątej rano.{26}",
+        {
+          "obraz": {
+            "plik": "zetland.jpg",
+            "alt": "Niewielki szary niszczyciel przy brzegu",
+            "podpis": "Niszczyciel „Zetland”. Jego załoga ratowała ludzi w Bari, a potem sama trafiła do szpitala.{11}{51}"
+          }
+        },
+        {
+          "h": "Ucieczka z portu"
+        },
+        "Kto mógł, wychodził w morze. Holenderskiemu „Odysseusowi” bomba oderwała komin, więc załoga zbudowała nowy z pokryw ładowni i odpłynęła.{11} Zapalony i porzucony „Samuel J. Tilden” mógł zablokować wejście. Brytyjski kuter wystrzelił w niego dwie torpedy i zatopił go na głębokiej wodzie.{11}{19}",
+        "„Zetland” i „Bicester”, pełne rozbitków, popłynęły do Tarentu. Po drodze na skórze marynarzy wyszły pęcherze, a część ludzi przestała widzieć.{11}{18} Truciznę przynieśli na ubraniach ci, których uratowali.{18}"
+      ]
+    },
+    {
+      "id": "miasto",
+      "tytul": "Stare miasto",
+      "tresc": [
+        "Publiczność w operze wyszła cało, choć wybuchła panika. Gorzej było na starówce. Ludzie wybiegali z bazyliki świętego Mikołaja prosto pod następne bomby. Wąskie uliczki wypełnił dym, więc setki mieszkańców pobiegły tam, gdzie było więcej powietrza, czyli nad wodę.{9}",
+        "Wielu z nich stało na brzegu, kiedy wybuchł „John Harvey”. Podmuch rzucał ludźmi w powietrze albo z powrotem w głąb ulic, napisał Infield.{9} Lewandowski widział tłum pędzący bulwarem, w którym łatwo było zostać stratowanym.{23}",
+        "Antonio Virno miał siedemnaście lat i pracował w brytyjskiej stołówce. Zdążył skoczyć do morza i ukryć się ze swoim oficerem za skałami. „Morze i ziemia były nie do opisania” – opowiadał potem. „Wszędzie trupy, wybuchy bez przerwy”.{12}",
+        {
+          "h": "Rano"
+        },
+        "Następnego dnia nad miastem wisiał czarny dym, a duża część średniowiecznej zabudowy leżała w gruzach.{10} Mieszkańcy zaczęli masowo uciekać z miasta.{7}{10}",
+        "Do lekarzy zgłosiły się setki cywilów.{18} Skąd wzięło się ich zatrucie, źródła opisują rozbieżnie. Amerykański Instytut Medycyny napisał, że opary iperytu przeszły nad miastem.{18} Archiwum marynarki USA podaje, że wiatr wiał od lądu i wyniósł większość gazu w morze.{19} Te opisy nie muszą się wykluczać, bo ludzie na brzegu mogli zetknąć się także z zatrutą ropą.",
+        "Mieszkańcom nikt nie powiedział, że w porcie był gaz.{7}{10}{12} Nie mieli więc powodu, żeby zmienić ubranie, umyć się i szukać pomocy, zanim pojawiły się oparzenia. Część uciekinierów zmarła zapewne z dala od miasta, bez właściwego leczenia, i nie trafiła do żadnego spisu.{7}{10}"
+      ]
+    },
+    {
+      "id": "szpital",
+      "tytul": "Noc w Poliklinice",
+      "tresc": [
+        {
+          "ramka": "Uwaga",
+          "tekst": [
+            "Ten rozdział opisuje objawy zatrucia iperytem i śmierć rannych."
+          ]
+        },
+        "Rannych wożono do Polikliniki, wielkiego zespołu budynków z czasów Mussoliniego. Działały tam 98. szpital brytyjski i 3. nowozelandzki.{10}{11}{20} Zostały ogłuszone tym samym wybuchem co port. Nowozelandzka pielęgniarka E. M. Somers Cocks zapamiętała, że gmach „skrzypiał i dygotał, kołysząc się jak statek w sztormie”.{20} Zgasło światło.",
+        "Własnych szpitali Amerykanie jeszcze w Bari nie mieli. Ich wyposażenie płynęło „Samuelem J. Tildenem” i leżało teraz na dnie. Szpital numer 26 otworzył się dwa dni później ze stu pożyczonymi łóżkami, zapisała historia medyczna armii USA.{28}",
+        {
+          "cytat": "Pracowałyśmy przy słabym świetle lamp naftowych do późnej nocy i nad ranem. Kroplówki wisiały przy co trzecim łóżku, a na korytarzach tłoczyli się pacjenci, dla których nie mieliśmy miejsca.",
+          "kto": "Gwladys Rees, pielęgniarka, tłumaczenie z angielskiego{20}"
+        },
+        "Pielęgniarka Gay Trevithic zapisała w dzienniku, że pod ropą nie dało się rozpoznać, czy przywieziono Włocha, Hindusa czy Brytyjczyka.{17}",
+        {
+          "h": "Koc i gorąca herbata"
+        },
+        "Pierwszeństwo dostali ci, którzy wymagali operacji. Tych tylko ubrudzonych ropą uznano za przemarzniętych rozbitków. Owinięto ich w koce, podano ciepłą herbatę i zostawiono na dwanaście, a nawet dwadzieścia cztery godziny. Ubrań nikt nie zdejmował.{15}{19}{20} Lżej poszkodowanych odesłano, czasem w mokrych mundurach. Rano wielu wróciło.{20}",
+        "Po mniej więcej sześciu godzinach ranni zaczęli skarżyć się na piasek pod powiekami. Po dobie sale były pełne ludzi z zapuchniętymi oczami, przekonanych, że oślepli.{9}{19}{20} Wołali o wodę, zrywali z siebie bandaże i mówili, że płoną z gorąca.{17}{20} Na skórze wyrastały pęcherze „wielkie jak balony”.{17}{20}",
+        "Kilku ludzi zmyło ropę z ciała od razu, z własnej inicjatywy. Skończyło się u nich na lekkich oparzeniach.{9}{15}{19}",
+        {
+          "h": "Śmierć bez ostrzeżenia"
+        },
+        "Pierwszy pacjent zmarł z niewyjaśnionych powodów osiemnaście godzin po nalocie.{15}{19}{20} Lekarze widzieli coś, czego nie umieli nazwać. Ciśnienie było bardzo niskie, tętno ledwo wyczuwalne, a chory leżał spokojnie i mówił, że czuje się nieźle. Po kilku minutach umierał.{9}{20}",
+        {
+          "h": "Ostrzeżenie, które nie dotarło"
+        },
+        "Ktoś w mieście domyślał się prawdy jeszcze tej samej nocy. Na „Lymanie Abbotcie” padł okrzyk „Gaz!” i część załogi przez pół godziny siedziała w maskach. Zdjęła je sama, bo nikt niczego nie potwierdził.{15}",
+        "Do jednego ze szpitali dotarła plotka o iperycie. Zaprzeczył jej „autorytatywnie” nieznany oficer marynarki, odnotował Alexander.{15} Później brytyjskie dowództwo morskie samo przysłało zawiadomienie, że wśród rannych „możliwy jest kontakt z gazem parzącym”. Nie wyjaśniło, skąd miałby pochodzić.{20}",
+        "Pacjentów z dziwnymi oparzeniami kazano wpisywać jako „Dermatitis N.Y.D.”, czyli zapalenie skóry, którego jeszcze nie rozpoznano.{9}{20} Agencja AGI pisze o osobnym piśmie kwatery alianckiej w tej sprawie, z 8 grudnia.{12}",
+        "Lekarze dzwonili do ministerstwa w Londynie po radę i odtrutkę. Według Gwladys Rees nie dostali niczego.{17} Pielęgniarki same odgadły, że to może być iperyt. Zlecono badania, ale wyników im nie pokazano.{17}",
+        {
+          "h": "Dlaczego milczano"
+        },
+        "Ludzie z „Harveya”, którzy znali ładunek, zginęli.{2}{8}{11} Zostało jeszcze kilku wtajemniczonych na lądzie. Southern uważa, że żaden z nich nie potrafił złamać rozkazu i powiadomić szpitala. Pisze o „nieudolnej tajemnicy”, przez którą umierali ludzie.{17}",
+        "Jennet Conant, autorka najnowszej dużej książki o Bari, wskazuje, ile kosztowała ta zwłoka. Iperyt najbardziej szkodzi w pierwszych minutach. Gdyby rozbitków od razu spłukano wodą i przebrano, większość by przeżyła, twierdzi.{1} Infield pisał podobnie już w 1971 roku.{9}"
+      ]
+    },
+    {
+      "id": "lekarz",
+      "tytul": "Lekarz z Algieru",
+      "tresc": [
+        "Telefon zadzwonił w kwaterze Eisenhowera w Algierze. W Bari zbyt wielu ludzi umierało zbyt szybko i nikt nie wiedział na co.{9}{10}{20} Zastępca szefa służby medycznej, generał Fred Blesse, wysłał tam podpułkownika Stewarta Alexandra.{9}{10}{11}",
+        "Alexander miał 29 lat i był konsultantem do spraw medycyny wojny chemicznej.{20}{38} Pochodził z rodziny żydowskich imigrantów z Europy Wschodniej, a jego ojciec leczył w miasteczku Park Ridge w stanie New Jersey.{20} Krótkowzroczność omal nie zamknęła mu drogi do wojska. Gdy lekarz komisji odwrócił się do biurka, nauczył się na pamięć tablicy do badania wzroku i poprosił o drugą próbę, opowiada Conant.{1}",
+        "Okulary i tak go wyróżniły. Nie mieściły się pod maską przeciwgazową, więc zaprojektował własne oprawki, a patent oddał armii.{1}{20} Trafił dzięki temu do ośrodka broni chemicznej Edgewood w stanie Maryland. Badał tam na zwierzętach działanie gazów i metody leczenia, a potem uczył lekarzy wojskowych.{9}{11}{20}",
+        {
+          "h": "„Nic mi o tym nie wiadomo”"
+        },
+        "Do Bari przyleciał 7 grudnia około siedemnastej. Zawieziono go od razu na oddział.{20} Już przy wejściu poczuł znajomą woń. Skojarzył ją z laboratorium.{9}{11}{20}",
+        "Szedł od łóżka do łóżka. Ostrożnie podnosił koce i pytał każdego, na jakim statku był i jak trafił do wody.{20} Zauważył, że oparzenia powtarzają kształt zetknięcia z ropą. Kto w niej pływał, był poparzony cały. Kto tylko sięgał po rannych, miał ślady na rękach. Jeden z marynarzy nosił na piersi odcisk bryzgu.{9}{11}{20}",
+        "Zapytał komendanta 98. szpitala, pułkownika Lairda, czy ci ludzie mogli zetknąć się z iperytem. Laird odparł, że nic o tym nie wie, a port zapewnia go o tym samym.{20} W siedzibie brytyjskiej marynarki stanowczo zaprzeczono. „To niemożliwe. Tu nie ma iperytu” – usłyszał następnego dnia od jednego z oficerów.{20}"
+      ]
+    },
+    {
+      "id": "sledztwo",
+      "tytul": "Szkic portu",
+      "tresc": [
+        "Alexander miał przeczucie, a potrzebował dowodu. Kazał pobrać próbki wody, zlecił sekcje zwłok i zebrał ludzi do pracy w laboratorium.{9}{11}{20} Potem poprosił władze portu, żeby narysowały, gdzie stał który statek.{9}{10}",
+        "Na ten szkic nanosił dane z oddziałów. Przy każdym statku notował, ilu jego marynarzy umarło i jak ciężko byli poparzeni. Śmierć skupiała się wokół jednego miejsca oznaczonego numerem 1. Stał tam „John Harvey”.{9}{10}{37}",
+        {
+          "obraz": {
+            "plik": "szkic.jpg",
+            "alt": "Odręczny plan portu z ponumerowanymi statkami przy molach",
+            "podpis": "Szkic portu dołączony do raportu Alexandra. „John Harvey” ma numer 1.{15}"
+          }
+        },
+        {
+          "h": "Skorupa z dna"
+        },
+        "Brytyjczycy zmienili tymczasem wersję. Jeśli w porcie był iperyt, mówili, to musieli go zrzucić Niemcy.{20} Alexander obawiał się skutków takiego oskarżenia. Roosevelt obiecał przecież odwet, więc pomyłka co do sprawcy mogła rozpętać wojnę gazową.{20}",
+        "Wtedy nurek znalazł na dnie basenu rozbite łuski bomb. Badanie wykazało ślady iperytu. Niemieckie bomby gazowe oznaczano żółtym krzyżem, a ta była amerykańska, typu M47.{9}{11}{20}",
+        "Brytyjscy urzędnicy przyznali wreszcie, że w papierach „Harveya” figurowało sto ton bomb z iperytem.{9} Według HistoryNet zrobili to tylko nieoficjalnie.{10}",
+        {
+          "h": "Dziewięć dni"
+        },
+        "Dziewięć dni po nalocie Alexander zameldował do Algieru, że oparzenia oznaczane jako „N.Y.D.” powoduje iperyt.{20} W szpitalach zmieniono leczenie.{11}{20} Dla wielu było już za późno. Zgony, których liczba zaczęła spadać, znów się nasiliły, kiedy osłabieni chorzy dostali zapalenia płuc.{20}{37}",
+        {
+          "ramka": "Dlaczego w Bari umierało tylu ludzi",
+          "tekst": [
+            "W pierwszej wojnie światowej umierał mniej więcej co pięćdziesiąty zatruty gazem.{9}{20} W Bari odsetek był ponad sześć razy wyższy, pisze „Smithsonian”.{20}",
+            "Alexander tłumaczył to ropą. Trucizna się w niej rozpuściła, przylgnęła do skóry i ubrań, a koce zatrzymały ją przy ciele na wiele godzin.{15}{18}{20} Żołnierz w okopach miał z gazem zwykle krótszy kontakt.{37}{38}"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "premier",
+      "tytul": "Z premierem się nie dyskutuje",
+      "tresc": [
+        "Alexander wysłał pilne depesze do Roosevelta i Churchilla. Prezydent poprosił, żeby informować go na bieżąco. Premier odpowiedział krótko, że w Bari nie było gazu musztardowego.{20}{38}",
+        "Lekarz napisał drugi raz, dłużej i ze szczegółami. Usłyszał, że objawy nie przypominają premierowi iperytu, który znał z pierwszej wojny.{20}",
+        {
+          "cytat": "Lekarz powinien jeszcze raz zbadać swoich pacjentów.",
+          "kto": "polecenie Winstona Churchilla przekazane Alexandrowi, według Jennet Conant, tłumaczenie z angielskiego{20}"
+        },
+        "Oficer łącznikowy poradził mu, żeby odpuścił, bo z premierem się nie dyskutuje.{20}{38}",
+        "Tę wymianę depesz znamy przede wszystkim ze wspomnień Alexandra, które opracowała Conant. O sprzeciwie Churchilla piszą jednak także inni autorzy, od Infielda w 1971 roku po wojskową służbę zdrowia USA.{7}{9}{10}",
+        {
+          "h": "Czego bał się Londyn"
+        },
+        "Motywy opisuje się różnie. Alexander sądził, że premier bał się o własny kraj. Gdyby Niemcy dowiedzieli się o alianckim gazie, mogliby zrzucić swój na Anglię.{20}{38} Wojskowa służba zdrowia USA wskazuje na propagandę: przyznanie się byłoby prezentem dla Berlina.{7}{10} Dochodził wstyd, bo portem rządzili Brytyjczycy.{10}",
+        {
+          "h": "Poprawione karty"
+        },
+        "Alexander złożył raport 27 grudnia. Natychmiast go utajniono.{15}{20} W brytyjskich szpitalach kazano zmienić dokumenty chorych. Iperyt zniknął, a w jego miejsce wpisano „oparzenia wskutek działań nieprzyjaciela”.{7}{8}{10}{11}{20} Nie wszędzie się to udało. Kilka wczesnych raportów zachowało prawdziwą diagnozę, a amerykańskie akta nadal wspominały o gazie.{9}{10}",
+        "Infield uważał, że zakaz zabijał dalej. Pacjenci rozwiezieni po odległych szpitalach trafiali do lekarzy, którzy nie wiedzieli, z czym mają do czynienia.{9}",
+        "Przełożeni chwalili Alexandra nieoficjalnie. Wyróżnienia mu odmówili, żeby „nie urazić premiera”.{20} Osobna tajna komisja powołana przez Eisenhowera w marcu 1944 roku potwierdziła jego ustalenia, podaje agencja AGI.{12}"
+      ]
+    },
+    {
+      "id": "prasa",
+      "tytul": "„O nalocie na Bari pisać wolno”",
+      "tresc": [
+        "Pierwszy komunikat, z 4 grudnia, mieścił się w dwóch zdaniach: „Wyrządzono szkody. Były ofiary”.{31} Dopiero po niemal dwóch tygodniach „Washington Post” ujawnił rozmiary klęski. Sekretarz wojny Henry Stimson przyszedł na konferencję wyraźnie rozzłoszczony. Zapytany, czy aliantów przyłapano na drzemce, uciął: „Nie! Nie będę tego komentował!”.{31}",
+        "Redakcja „Time” zauważyła, że jest zły bardziej, niż uzasadniałby zwykły przeciek. Wysoki urzędnik rzucił tylko zagadkowo: „Zanim o tym nalocie ucichnie, jeszcze o nim usłyszycie”.{31}",
+        "Waszyngton przyznał się do siedemnastu statków i tysiąca ofiar. O gazie nie wspomniał.{32} Piątego stycznia 1944 roku sztab aliancki dał cenzorom jasną wskazówkę: „Ani słowa o gazie ani o ofiarach gazu. O nalocie na Bari pisać wolno”.{15}",
+        {
+          "h": "Co wiedzieli Niemcy"
+        },
+        "Nie jest jasne, czy tajemnicy udało się dochować przed wrogiem. Według Conant Niemcy podejrzewali alianckie zapasy i wysłali do portu włoskiego płetwonurka, który wyniósł kawałek amerykańskiej bomby.{20} HistoryNet przytacza audycję „Axis Sally”, niemieckiej spikerki nadającej dla żołnierzy. Miała szydzić: „Widzę, chłopcy, że trujecie się własnym gazem”.{10}",
+        "Francesco Morra, autor włoskiej książki i filmu dokumentalnego, twierdzi coś przeciwnego. Jego zdaniem niemal wszystko Niemcom umknęło.{43} Taylor także pisze, że nie wiedzieli o chemicznej katastrofie.{11} Oryginalnych niemieckich dokumentów żaden z tych tekstów nie pokazuje.",
+        "W lutym 1944 roku rząd USA wydał krótkie oświadczenie, że na „Harveyu” był iperyt.{2}{11} Nie przebiło się ono do opinii publicznej, skoro jeszcze po ćwierć wieku pisano o Bari jak o nieznanej historii.{9}"
+      ]
+    },
+    {
+      "id": "straty",
+      "tytul": "Rachunek za jedną noc",
+      "tresc": [
+        "Zależnie od źródła zatonęło 16, 17, 18 albo nawet 28 statków.{11}{12}{15}{19} Różnica wynika głównie z tego, co się liczy. Alexander zapisał szesnaście zatopionych i cztery częściowo zniszczone.{15} Taylor doliczył wszystkie, których nie opłacało się naprawiać.{11} Strona Warsailors, poświęcona norweskiej flocie, wymienia z nazwy dwadzieścia cztery:",
+        {
+          "tabela": {
+            "tytul": "Zatopione statki według Warsailors",
+            "naglowki": [
+              "Bandera",
+              "Statki",
+              "Liczba"
+            ],
+            "wiersze": [
+              [
+                "USA",
+                "„John Bascom”, „John Harvey”, „John L. Motley”, „Joseph Wheeler”, „Samuel J. Tilden”",
+                "5{24}"
+              ],
+              [
+                "Wielka Brytania",
+                "„Devon Coast”, „Fort Athabaska”, „Fort Lajoie”, „Testbank” oraz „Lars Kruse”, duński statek pod brytyjskim zarządem",
+                "5{24}"
+              ],
+              [
+                "Włochy",
+                "„Ardito”, „Barletta”, „Frosinone”, „Genepesca II”, „Luciano Orlando”, „Porto Pisano”, „Volodda” i jednostka MB 10",
+                "8{24}"
+              ],
+              [
+                "Norwegia",
+                "„Bollsta”, „Lom”, „Norlom”",
+                "3{24}"
+              ],
+              [
+                "Polska",
+                "„Lwów”, „Puck”",
+                "2{24}"
+              ],
+              [
+                "Francja",
+                "„Aube”",
+                "1{24}"
+              ]
+            ],
+            "uwaga": "Autorka zastrzega, że „Aube” to prawdopodobnie ten sam statek co ocalały „La Drôme”.{24} Taylor pisze z kolei, że „Fort Lajoie” przetrwał.{11}"
+          }
+        },
+        "Razem ze statkami przepadło ponad 30 tysięcy ton ładunku.{4}{11}{20}{30} Port nie odzyskał pełnej sprawności przez trzy tygodnie, a według części źródeł aż do lutego.{2}{10}{12}{30}",
+        {
+          "h": "Czy nalot zmienił wojnę"
+        },
+        "HistoryNet łączy brak zaopatrzenia z niepowodzeniem armii amerykańskiej nad rzeką Rapido w styczniu 1944 roku.{10} „Naval Historical Review” dodaje, że osłabione lotnictwo nie zatrzymało niemieckich posiłków pod Anzio.{8}",
+        "Oficjalne źródła są powściągliwsze. „Time” pisał o dwóch, trzech dniach kłopotów 8. Armii.{32} Historia marynarki USA uznała, że cios „nie opóźnił na długo” marszu aliantów.{19}",
+        "Niemcy wrócili nad Bari w nocy z 13 na 14 grudnia, tym razem z Grecji. Zrobili niewiele szkód.{30} Wkrótce wycofali z regionu większość bombowców. Z 214 sprawnych maszyn pod koniec listopada zostało im miesiąc później 29, podaje oficjalna historia amerykańskiego lotnictwa.{30} Eisenhower nazwał Bari ostatnim poważnym ciosem, jaki zadało mu niemieckie lotnictwo na Morzu Śródziemnym. Po nalocie uporządkowano łączność między flotą, armią i lotnictwem.{29}"
+      ]
+    },
+    {
+      "id": "ofiary",
+      "tytul": "Ilu ich było",
+      "tresc": [
+        "Wśród żołnierzy i marynarzy zabitych i zaginionych było ponad tysiąc, a około ośmiuset trafiło do szpitali.{10}{11}{15}{20} Ofiary gazu to tylko część tej liczby.",
+        {
+          "tabela": {
+            "tytul": "Zatruci iperytem: wojskowi i marynarze",
+            "naglowki": [
+              "Co liczono",
+              "Wynik",
+              "Kto podaje"
+            ],
+            "wiersze": [
+              [
+                "Zatruci",
+                "628",
+                "Alexander, raport z grudnia 1943 r.{15}"
+              ],
+              [
+                "Zatruci",
+                "617",
+                "Infield, 1971{9}"
+              ],
+              [
+                "Zmarli do 17 grudnia",
+                "69",
+                "Alexander{15}"
+              ],
+              [
+                "Wszyscy zmarli od iperytu",
+                "83",
+                "Alexander, raport końcowy{15}"
+              ],
+              [
+                "Wszyscy zmarli od iperytu",
+                "84",
+                "Infield{9}"
+              ],
+              [
+                "Wszyscy zmarli od iperytu",
+                "około 100",
+                "„Naval Historical Review”{8}"
+              ],
+              [
+                "Brytyjskie ofiary nalotu",
+                "693, w tym 161 zabitych i zaginionych",
+                "rząd brytyjski, 1991{34}"
+              ]
+            ],
+            "uwaga": "Alexander dopisał, że w części przypadków iperyt był tylko jedną z przyczyn śmierci.{15}"
+          }
+        },
+        "Prawie dziewięć na dziesięć zgonów nastąpiło w ciągu dwóch tygodni.{15} Pasują do tego losy norweskich marynarzy. Strzelec Arnesen z „Bollsty” zmarł 10 grudnia, a jego kolega Folkvord i palacz Larsen z „Loma” szesnastego.{24}{26}",
+        {
+          "h": "Pamięć i liczby"
+        },
+        "Gwladys Rees mówiła po latach, że w jedną noc umarło prawie tysiąc ludzi, a potem drugie tyle.{17} W szpitalach na pewno tak nie było, bo przeczy temu raport Alexandra. Pielęgniarka mogła pomyśleć o wszystkich zabitych w porcie. Taka relacja lepiej oddaje grozę nocy niż jej statystykę.",
+        "Niepewna jest nawet narodowość chorych. Oficjalna historia medyczna armii USA podaje, że około 90 procent zatrutych to Amerykanie, głównie z floty handlowej.{19}{28} Conant pisze, że ogromną większość stanowili Brytyjczycy.{20} Sam rząd w Londynie mówił w 1986 roku o mniej więcej sześciuset skażonych.{33}",
+        {
+          "h": "Mieszkańcy Bari"
+        },
+        "Cywilów nikt nie policzył.{7}{9}{11} W obiegu są bardzo różne szacunki. „Naval Historical Review” pisze o tysiącu mieszkańców zatrutych gazem.{8} Amerykańska wojskowa służba zdrowia podaje tę samą liczbę, ale dla wszystkich cywilnych ofiar.{7} Instytut Medycyny zapisał blisko tysiąc zmarłych, za książką Harrisa i Paxmana.{18} We włoskiej recenzji książki Morry jest mowa o około dwustu cywilach, których zabiły bomby.{43}",
+        "Różnią się więc nie tylko liczby, lecz także to, co oznaczają: ranni, zatruci albo zabici. Powtarzany tysiąc wygląda na zaokrąglenie, a nie na wynik liczenia."
+      ]
+    },
+    {
+      "id": "ksiazki",
+      "tytul": "Jak sekret wychodził na jaw",
+      "tresc": [
+        "O iperycie w Bari napisał publicznie sam Eisenhower. We wspomnieniach z 1948 roku przyznał, że jeden ze statków wiózł gaz musztardowy.{29} Dodał jednak zdanie, które przeczyło raportowi jego własnego lekarza:",
+        {
+          "cytat": "Na szczęście wiatr wiał od lądu i uchodzący gaz nie spowodował żadnych ofiar.",
+          "kto": "Dwight D. Eisenhower, „Crusade in Europe”, 1948, tłumaczenie z angielskiego{29}"
+        },
+        "Według HistoryNet to właśnie on zatwierdził ustalenia Alexandra, więc powinien był znać prawdę.{10} Kto poznał sprawę tylko z tej książki, musiał uznać, że gaz nikomu nie zaszkodził.",
+        {
+          "h": "Od akt do książek"
+        },
+        "Amerykanie odtajnili swoje akta w 1959 roku.{11}{12} Osiem lat później artykuł o Bari ukazał się w piśmie Instytutu Marynarki USA, a w 1971 roku wyszła książka Glenna Infielda.{12}{19} Kurt Kohn, badacz leków na raka, zauważa, że Infield miał kłopot z dotarciem do wiarygodnych danych i popełnił błędy, które poprawiła dopiero Conant.{37}",
+        "W Wielkiej Brytanii szło to wolniej. George Southern, działonowy z „Zetlanda”, dowiedział się o gazie na zjeździe weteranów w 1976 roku. Od tamtej nocy minęły trzydzieści trzy lata.{17} Według niego brytyjskie sprawozdania ujawniono już w latach siedemdziesiątych.{17} Warfare History Network podaje, że Londyn potwierdził sprawę dopiero w 1986 roku.{11} Pewne jest, że w styczniu tamtego roku posłanka McDonald pytała w parlamencie o tajne akta statku z bronią chemiczną. Minister odparł, że dokument jest już dostępny dla każdego.{48}",
+        {
+          "h": "Świadek i dziennikarka"
+        },
+        "Southern zbierał relacje towarzyszy i w 2002 roku wydał „Poisonous Inferno”, jedyną książkę o Bari napisaną przez ocalałego.{17} Skarżył się w niej, że dokumentacja medyczna ma pozostać zamknięta do 2018 roku, gdy świadkowie już umrą.{17}",
+        "Conant trafiła na sprawę przypadkiem. Pisząc biografię dziadka, chemika zatrudnionego przy broni gazowej, zobaczyła wzmiankę o utajnionych ofiarach iperytu z drugiej wojny. Nie znała żadnej bitwy, z której mogliby pochodzić.{1} Jej książka z 2020 roku skupia się na Alexandrze i narodzinach chemioterapii.{37}{38}"
+      ]
+    },
+    {
+      "id": "renta",
+      "tytul": "Renta dla Bertrama Stevensa",
+      "tresc": [
+        "Brytyjski marynarz Bertram Stevens, w książce Southerna nazywany Bertem, był w Bari tamtej nocy.{17}{33} O rentę wojenną wystąpił dopiero 24 listopada 1983 roku. Tłumaczył, że zrobiłby to dużo wcześniej, gdyby wiedział, czym się zatruł.{33}",
+        "Przyznano mu świadczenie, ale tylko od dnia złożenia wniosku. O zmianę zabiegała posłanka McDonald, ta sama, która pytała o tajne akta. Piątego marca 1986 roku minister Norman Fowler ogłosił w Izbie Gmin, że ze względu na „wyjątkowe okoliczności” renta zostanie naliczona od pojawienia się pierwszych objawów. Obiecał też sprawdzić losy około sześciuset innych poszkodowanych.{33}",
+        {
+          "h": "Sprawdzanie"
+        },
+        "Urzędnicy szukali tych ludzi w latach 1986 i 1987.{34} Wydali komunikat dla prasy i zebrali 87 nowych wniosków, z których uznali 33. Do 1991 roku złożono ich łącznie 185, a rentę dostało 106 osób.{35} Pięć lat później rząd podawał prawie te same liczby: 184 i 105.{36}",
+        "W odpowiedzi dla posłów padło zdanie kłopotliwe dla całej opowieści o tajemnicy. Według ministerstwa wszyscy odnalezieni, oprócz jednego, wiedzieli już w 1943 roku, że zetknęli się z iperytem.{35}{36} Pierwszy wniosek o rentę złożono zresztą jeszcze w roku nalotu.{35}",
+        "Nie da się tego łatwo pogodzić z relacją Southerna, który o niczym nie słyszał przez trzydzieści lat.{17} Możliwe, że poszkodowani wiedzieli, a reszta załóg nie. Możliwe też, że urzędnikom wygodnie było uznać sprawę za zamkniętą. Napisali przecież, że kolejne poszukiwania „nie miałyby większego sensu”.{35}",
+        {
+          "h": "Choroby bez dowodu"
+        },
+        "Kto prosił o pomoc, musiał wykazać związek choroby z tamtą nocą. W kartach szpitalnych wpisano jednak oparzenia od działań wroga.{17}{20} John Adams, który służył w Bari w łączności, poznał możliwą przyczynę zmiany w płucu dopiero wtedy, gdy jego lekarz sprawdził stare notatki o iperycie.{17}",
+        "Na pytanie, ilu ocalałych zmarło na raka, ministerstwo nie umiało odpowiedzieć.{53} W USA Alexander w 1961 roku próbował pomóc w badaniu weteranów. Projekt upadł, ponieważ z dokumentów nie dało się ustalić, kto był zatruty.{20} Stevens zmarł w lutym 1995 roku.{17}"
+      ]
+    },
+    {
+      "id": "yale",
+      "tytul": "Od iperytu do leku na raka",
+      "tresc": [
+        "Że iperyt niszczy białe krwinki, wiedziano już po pierwszej wojnie. Amerykański lekarz Edward Krumbhaar opisał to w 1919 roku u żołnierzy leczonych we Francji.{4}{38}{46} Dziesięć lat później Isaac Berenblum zauważył w Anglii, że iperyt hamuje u myszy rozwój nowotworów.{4} Mało kto chciał jednak badać truciznę kojarzoną z okopami.{1}{38}",
+        "Do tematu wrócono podczas następnej wojny. W Edgewood sprawdzano iperyt azotowy, nowy związek, którego próbki przemycono z Niemiec.{20} Alexander podawał go królikom wiosną 1942 roku. Białe krwinki znikały im niemal całkowicie. Najpierw pomyślał, że dostał chorą partię zwierząt.{1}{20}{37}",
+        "Zaproponował badania nad chorobami krwi. Odmówiono mu, ponieważ nie służyło to wojsku.{1}{20}{37}",
+        {
+          "h": "Uniwersytet Yale"
+        },
+        "Na własną rękę do podobnego wniosku doszli farmakolodzy Louis Goodman i Alfred Gilman z Yale.{1}{4}{46} Kohn uważa, że mogli korzystać z raportu Alexandra, bo rozesłano go do uczonych pracujących dla wojska. Zaznacza, że to tylko przypuszczenie.{37}",
+        "Pierwszym chorym był mężczyzna znany jako J.D., urodzony w Polsce robotnik z fabryki łożysk. Guz na szyi prawie nie pozwalał mu otworzyć ust.{4}{46} Lek podano mu 27 sierpnia 1942 roku, piętnaście miesięcy przed nalotem na Bari.{4}{46} Guzy zniknęły, a potem wróciły. Chory zmarł 1 grudnia.{46}",
+        "W jego karcie nie było nazwy leku. Cenzura pozwoliła wpisać tylko „substancję X”.{4}{46} Wyniki ukazały się drukiem dopiero w 1946 roku.{4}{37}{46}",
+        {
+          "h": "Raport z Bari trafia do Nowego Jorku"
+        },
+        "W kartach z Bari Alexander zobaczył to samo co u królików. Białe krwinki spadały, a chorzy z najniższym wynikiem umierali.{20}{37}{38} Pobrał próbki tkanek i wysłał je do Edgewood.{20}",
+        "Jego raport trafił do pułkownika Corneliusa Rhoadsa, szefa medycyny w służbie chemicznej, a w cywilu dyrektora szpitala onkologicznego w Nowym Jorku. Rhoads znał też tajne wyniki z Yale.{1}{20} Uznał, że trzeba szukać leku na raka wśród gazów bojowych, i namówił szefów General Motors na sfinansowanie instytutu Sloan Kettering. Ogłoszono to 7 sierpnia 1945 roku.{1}{20}",
+        "W 1948 roku Sidney Farber z Harvardu opisał poprawę u dzieci z białaczką po innym związku, pochodnej kwasu foliowego.{4} Rok później w USA dopuszczono do użytku pierwszy lek z iperytu azotowego.{1}{20}",
+        "Rhoads ma jeszcze inne miejsce w historii. W 1932 roku napisał rasistowski list o Portorykańczykach. Po dochodzeniu oczyszczono go z zarzutów.{1}",
+        {
+          "h": "Legenda i to, co z niej zostaje"
+        },
+        "W podręcznikach długo pisano, że chemioterapia zaczęła się od ofiar z Bari. Zrobiła to nawet Światowa Organizacja Zdrowia w 2003 roku.{4} Dziennikarz Daniel Moskowitz odpowiada krótko, że „nic z tego nie jest prawdą”, bo J.D. leczono wcześniej. Przyznaje jednak, że połączenie danych z Bari i z Yale zachęciło kilku badaczy do dalszej pracy.{4}",
+        "Inni oceniają udział Bari wyżej. Conant przypomina, że Amerykańskie Towarzystwo Onkologiczne uznaje tę katastrofę za początek nowoczesnej chemioterapii.{1} Kohn pisze, że raport i próbki dały zespołowi z Yale nowy impuls, a Alexandra uważa za pierwszego, który zaproponował takie leczenie.{37} Onkolog Vincent DeVita i jego współautor widzą w Bari wydarzenie, które skupiło uwagę badaczy na zjawisku znanym, lecz pomijanym od poprzedniej wojny.{39}",
+        "Te stanowiska dają się pogodzić. Pierwszego pacjenta leczono bez wiedzy z Bari. Nalot dostarczył za to dowodu na dużej grupie ludzi i przekonał człowieka, który umiał zdobyć pieniądze."
+      ]
+    },
+    {
+      "id": "dno",
+      "tytul": "Na dnie Adriatyku",
+      "tresc": [
+        "Po wojnie trzeba było oczyścić porty południowych Włoch z wraków i niewybuchów. Wtedy uznawano, że najprostszym rozwiązaniem jest morze.{22}{45} Bomby z Bari wieziono na głęboką wodę. Southern pisze, że właściciele barek nie znali zawartości skrzyń, oszczędzali paliwo i wyrzucali ładunek bliżej brzegu, niż im kazano.{17}",
+        "Trafiły tam nie tylko resztki z „Johna Harveya”. Amerykanie zatopili w tych wodach także fosgen i inne środki.{2} Naukowcy doliczyli się na dnie południowego Adriatyku dwudziestu czterech różnych trucizn.{21}",
+        {
+          "mapa": "apulia",
+          "podpis": "Wybrzeże Apulii. W okolicach Molfetty rybacy najczęściej mówili o oparzeniach. Granice z końca 1943 r."
+        },
+        {
+          "h": "Sieci"
+        },
+        "Łodzie wypłynęły na połowy zaraz po wojnie i wyciągały z dna żelastwo, którego nikt nie rozpoznawał.{17} Od 1946 do 1996 roku do szpitali trafiło ponad dwustu rybaków z Apulii.{21}{22}{45} Włoski instytut badań morza podał dokładną liczbę, 236, i pięć zgonów.{45}",
+        "Ludzie na kutrach płacili za to podwójnie. Kto zgłosił skażenie, musiał liczyć się z konfiskatą połowu, dlatego wiele przypadków ukrywano. Mówił o tym w 1994 roku epidemiolog Giorgio Assennato w dzienniku „l’Unità”. Zbadał sprawę razem z historykiem Vitem Antoniem Leuzzim, który zarzucał wojsku uparte milczenie.{40}",
+        "Dwadzieścia lat później bracia Giovanni i Michele de Candia z Molfetty opowiadali reporterom Euronews o piekących oczach, duszności i czerwonych bąblach na palcach. Zbadano ich, ale wyników nie dostali.{41}",
+        {
+          "h": "Wydobyć czy zostawić"
+        },
+        "W czerwcu 1999 roku podwodny robot sfilmował jedenaście bomb i pocisków. Trzy były przeżarte tak, że trucizna wyszła na wierzch. W tkankach ryb z tego miejsca znaleziono więcej arsenu niż gdzie indziej, a wiele osobników miało chore wątroby.{21}",
+        "Biolog Nicola Ungaro przestrzegał, że podnoszenie bomb grozi większym wyciekiem niż ich pozostawienie. Według Euronews w okolicy Bari leży około 90 tysięcy sztuk amunicji, w większości zwykłej.{41} Rybakom wydano instrukcję, jak się zachować, gdy coś takiego trafi do sieci.{41}{45}"
+      ]
+    },
+    {
+      "id": "pamiec",
+      "tytul": "Dwie katastrofy jednego miasta",
+      "tresc": [
+        "Szesnaście miesięcy po nalocie port znów wyleciał w powietrze. Dziewiątego kwietnia 1945 roku wybuchł amerykański statek „Charles Henderson” z ładunkiem bomb lotniczych. Dowództwo znów nie mówiło, co było na pokładzie. Uniwersytet w Bari przypomina, że na starówce zostały setki wdów i sierot oraz kolejne zniszczone domy.{44}",
+        {
+          "obraz": {
+            "plik": "henderson.jpg",
+            "alt": "Ogromny kłąb dymu nad drzewami i dachem namiotu",
+            "podpis": "Bari, 9 kwietnia 1945 r.: chmura po wybuchu statku „Charles Henderson”. Zdjęcie zrobił Hubert Platt Henderson, kapelmistrz amerykańskiej orkiestry wojskowej; CC BY-SA 4.0.{52}"
+          }
+        },
+        "Poza Włochami pisze się głównie o pierwszej z tych katastrof, często pod nazwą „drugie” albo „małe” Pearl Harbor.{2}{10}{11}{20}",
+        {
+          "h": "Spóźnione podziękowanie"
+        },
+        "Alexander wrócił z wojny z żoną, Bernice Wilbur, najwyższą stopniem amerykańską pielęgniarką na Morzu Śródziemnym. Podjął praktykę w gabinecie ojca. Posady u Rhoadsa nie przyjął.{1}{20}{37} Dopiero w 1988 roku armia oficjalnie go pochwaliła. W uzasadnieniu napisano, że bez jego szybkiej diagnozy zginęłoby znacznie więcej ludzi. Zmarł trzy lata później na raka skóry.{20}",
+        "Kay Vesole dostał pośmiertnie Krzyż Marynarki, a jego nazwiskiem nazwano okręt.{11}{19} Jerzego Plucińskiego z „Pucka” pochowano w zbiorowym grobie. Lewandowski napisał w 1993 roku, że nazwiska kolegi nie ma w Bari na żadnej liście poległych.{23}",
+        {
+          "h": "Pamięć w Bari"
+        },
+        "We Włoszech o iperycie przypomnieli przede wszystkim Leuzzi i Assennato, ponieważ skutki wciąż dotykały żywych ludzi.{40}{42} W 2014 roku publiczna telewizja pokazała film dokumentalny Morry, a on sam wydał książkę.{43}",
+        "Uniwersytet w Bari zorganizował spotkanie na osiemdziesiątą rocznicę, 21 listopada 2023 roku, pod patronatem miasta. Obok historyka i epidemiologa zaproszono pisarkę Amalię Mancini, autorkę powieści o tamtych dniach.{42} Dwa lata później wspominano w tym samym miejscu ofiary „Hendersona”.{44}"
+      ]
+    }
+  ],
+  "ludzie": {
+    "tytul": "Najważniejsi ludzie",
+    "osoby": [
+      {
+        "imie": "Stewart Alexander",
+        "kto": "amerykański lekarz wojskowy, który rozpoznał iperyt",
+        "tekst": "Zaczął studia w Dartmouth w wieku piętnastu lat.{20} W Bari nie poddał się ani zapewnieniom portu, ani odpowiedziom z Londynu.{9}{10}{20} Po wojnie był kardiologiem, przez osiemnaście lat kierował szpitalem okręgowym i uczył studentów.{20}"
+      },
+      {
+        "imie": "Arthur Coningham",
+        "kto": "dowódca brytyjskiego lotnictwa taktycznego",
+        "tekst": "Zapewniał dziennikarzy, że Luftwaffe nie zdoła uderzyć na Bari. Kilka godzin później port płonął.{9}{10} Jego słowa przetrwały dzięki wspomnieniom Eisenhowera, który opisał je z wyraźną ironią.{29}"
+      },
+      {
+        "imie": "Kay Vesole",
+        "kto": "dowódca obsługi dział na „Johnie Bascomie”",
+        "tekst": "Chodził od działa do działa mimo ran, a potem wynosił ludzi spod pokładu.{11}{19} Zmarł w wyniku ran.{11}{19} Marynarka nadała później jego nazwisko okrętowi.{19}"
+      },
+      {
+        "imie": "Otto Heitmann",
+        "kto": "kapitan „Johna Bascoma”",
+        "tekst": "Kazał opuścić statek dopiero wtedy, gdy nie dało się go uratować.{10}{11} Z grupą rozbitków czekał na ratunek na końcu mola. Przeżył.{10}"
+      },
+      {
+        "imie": "Gwladys Rees",
+        "kto": "pielęgniarka 98. szpitala brytyjskiego",
+        "tekst": "Jej relacje pokazują szpital od strony ludzi, którym niczego nie wyjaśniono.{17}{20} Liczby podawała z pamięci i nie zgadzają się one z raportem Alexandra.{15}{17}"
+      },
+      {
+        "imie": "Bert Stevens",
+        "kto": "brytyjski marynarz, który wywalczył rentę",
+        "tekst": "Jego sprawa skłoniła rząd do odszukania innych poszkodowanych.{33}{35} Southern opisał go jako człowieka, który do końca zmagał się ze skutkami zatrucia.{17}"
+      },
+      {
+        "imie": "Tadeusz Lewandowski",
+        "kto": "starszy marynarz z „Pucka”",
+        "tekst": "Wcześniej przeżył zatopienie „Gromu” i „Kujawiaka”. Swoje wspomnienie „Do trzech razy sztuka” ogłosił w 1993 roku.{23} To najdokładniejsza polska relacja o Bari, do której udało się dotrzeć. Autor nie wspomina w niej o gazie."
+      },
+      {
+        "imie": "Wolfram von Richthofen",
+        "kto": "dowódca 2. Floty Powietrznej",
+        "tekst": "To on zaproponował Bari jako cel, podaje HistoryNet.{10} Wcześniej dowodził lotnictwem w kilku kampaniach.{10} O iperycie w porcie wiedzieć nie mógł, bo był on tajemnicą także dla większości aliantów."
+      },
+      {
+        "imie": "Cornelius Rhoads",
+        "kto": "szef medycyny w amerykańskiej służbie chemicznej",
+        "tekst": "Uznał, że raport z Bari to niemal kamień milowy w historii zatruć iperytem.{20} Jego zasługi dla onkologii opisuje się dziś razem z rasistowskim listem z 1932 roku.{1}"
+      },
+      {
+        "imie": "George Southern",
+        "kto": "działonowy z „Zetlanda”, autor książki o Bari",
+        "tekst": "Widział nalot z pokładu niszczyciela. Zebrał wspomnienia brytyjskich marynarzy i pielęgniarek, dzięki czemu znamy ich głosy.{17}"
+      }
+    ]
+  },
+  "ocena": {
+    "tytul": "Co wiemy na pewno, a co jest sporne",
+    "pewne": [
+      "„John Harvey” wiózł amerykańskie bomby z iperytem, sprowadzone na wypadek niemieckiego ataku gazowego.{7}{11}{15}{29}",
+      "Szpitale nie dostały na czas jasnego ostrzeżenia, a rozbitków trzymano w skażonych ubraniach.{10}{15}{19}{20}",
+      "Większość ciężkich zatruć spowodował iperyt rozpuszczony w ropie, a nie chmura gazu.{15}{18}{20}",
+      "W brytyjskich kartach iperyt zastąpiono ogólnym wpisem o działaniach nieprzyjaciela.{8}{10}{11}",
+      "Pierwszego chorego na raka leczono iperytem azotowym przed nalotem na Bari.{4}{6}{46}",
+      "Bomby zatopione po wojnie raniły rybaków z Apulii jeszcze przez dziesięciolecia.{21}{40}{45}"
+    ],
+    "sporne": [
+      {
+        "pytanie": "Ile bombowców zaatakowało port?",
+        "odpowiedz": "Dwa teksty podają 88 nad celem.{11}{12} Oficjalna historia amerykańskiego lotnictwa pisze o trzydziestu.{30} Powtarzane często 105 to liczba maszyn wysłanych.{10}{11}"
+      },
+      {
+        "pytanie": "Czy władze portu wiedziały o gazie?",
+        "odpowiedz": "Southern uważa, że komendant nie wiedział.{17} Według streszczenia książki Conant wiedziano, lecz obowiązywała tajemnica.{37} Późniejsze przyznanie się do papierów „Harveya” wskazuje, że wiedza gdzieś w porcie była.{9}{10}"
+      },
+      {
+        "pytanie": "Ilu mieszkańców zginęło?",
+        "odpowiedz": "Nie wiadomo. Podaje się od dwustu do około tysiąca, ale nie ma listy, na której można by się oprzeć.{7}{18}{43}"
+      },
+      {
+        "pytanie": "Czy ocalali wiedzieli, czym się zatruli?",
+        "odpowiedz": "Brytyjskie ministerstwo twierdziło, że prawie wszyscy odnalezieni wiedzieli.{35}{36} Southern i Adams mówili, że dowiedzieli się po dziesiątkach lat.{17}"
+      },
+      {
+        "pytanie": "Czy Niemcy odkryli tajemnicę?",
+        "odpowiedz": "Conant i HistoryNet piszą, że tak.{10}{20} Taylor i Morra twierdzą, że nie.{11}{43} Bez niemieckich dokumentów sprawa pozostaje otwarta."
+      },
+      {
+        "pytanie": "Czy bez Bari byłaby chemioterapia?",
+        "odpowiedz": "Badania w Yale trwały już wcześniej.{4}{46} Spór dotyczy tego, jak mocno raport Alexandra je przyspieszył.{4}{37}{39}"
+      }
+    ]
+  },
+  "zrodla": {
+    "wstep": "Najważniejsze są raporty Stewarta Alexandra (15), dokumenty i relacje z tego samego pakietu (16, 17, 18 i 47), oficjalne historie armii i lotnictwa USA (27, 28, 30) oraz protokoły brytyjskiego parlamentu. Polski wątek opiera się prawie w całości na jednym wspomnieniu, spisanym po pięćdziesięciu latach (23). Źródła 1 i 20 pochodzą od Jennet Conant, a 37 i 38 w dużej mierze z niej korzystają. Podobne do siebie są też 7 i 10, a 19 i 28 zawierają ten sam tekst Charlesa Wiltsego i liczby z raportu Alexandra. Takich grup nie należy traktować jak kilku niezależnych świadków. Starcie Alexandra z Churchillem znamy głównie ze wspomnień samego lekarza. Książek Southerna, Conant i Morry nie czytaliśmy w całości, tylko we fragmentach, artykułach i recenzjach. Brakuje dokumentów niemieckich i spisu cywilnych ofiar. Cytaty obcojęzyczne przetłumaczono na potrzeby opracowania. Źródło 5 dotyczy tylko krótkiej teczki.",
+    "lista": [
+      {
+        "opis": "„Wartime Weapon Turned…”, transkrypcja podcastu History This Week.",
+        "link": "https://historythisweekpodcast.substack.com/p/transcript-wartime-weapon-turned",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Bari Incident”, WarHistory.org, 2015.",
+        "link": "https://warhistory.org/2015/10/07/bari-incident/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Bari. Foto di guerra 1943”, Italia 1943.",
+        "link": "https://italia1943.altervista.org/?p=11834",
+        "jezyk": "wł."
+      },
+      {
+        "opis": "„Mustard Gas Medical Myth”, HistoryNet.",
+        "link": "https://historynet.com/online-exclusive-mustard-gas-medical-myth/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„The history of chemotherapy”, Hektoen International.",
+        "link": "https://hekint.org/?p=48933",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„The Birth of Chemotherapy at Yale”, Yale School of Medicine, 2026.",
+        "link": "https://medicine.yale.edu/news-article/the-birth-of-chemotherapy-at-yale-from-wartime-secrecy-to-modern-cancer-care/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Mustard Disaster at Bari”, health.mil, wojskowa służba zdrowia USA.",
+        "link": "https://health.mil/Reference-Center/Reports/2015/05/08/Mustard-Disaster-at-Bari",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Disaster at Bari”, „Naval Historical Review”, Naval Historical Society of Australia.",
+        "link": "https://navyhistory.au/disaster-at-bari/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "G. Infield, „Disaster At Bari”, „American Heritage”, 1971.",
+        "link": "https://americanheritage.com/node/52792",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„World War II: German Raid on Bari”, HistoryNet.",
+        "link": "https://historynet.com/world-war-ii-german-raid-on-bari/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "N. Taylor, „The SS John Harvey’s Mustard Gas Disaster”, Warfare History Network.",
+        "link": "https://warfarehistorynetwork.com/article/the-ss-john-harveys-mustard-gas-disaster/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Bari 1943, il colpo di coda di Hitler e il segreto di Churchill”, agencja AGI, 2023.",
+        "link": "https://www.agi.it/cultura/news/2023-12-06/storia-bombardamento-bari-colpo-coda-hitler-segreto-churchill-24324341/",
+        "jezyk": "wł."
+      },
+      {
+        "opis": "Narodowe Archiwum Cyfrowe, sygn. 2-2443, Wikimedia Commons, domena publiczna.",
+        "link": "https://commons.wikimedia.org/wiki/File:Atak_lotniczy_na_flot%C4%99_w_Bari_(2-2443).jpg",
+        "jezyk": ""
+      },
+      {
+        "opis": "Narodowe Archiwum Cyfrowe, sygn. 2-2442, Wikimedia Commons, domena publiczna.",
+        "link": "https://commons.wikimedia.org/wiki/File:Atak_lotniczy_na_flot%C4%99_w_Bari_(2-2442).jpg",
+        "jezyk": ""
+      },
+      {
+        "opis": "S. Alexander, raporty z 1943 i 1944 r., depesza sztabu alianckiego i oświadczenie F. D. Roosevelta z 8 czerwca 1943 r., skany i odpisy w pakiecie „The Bari Incident”, National History Day i American Battle Monuments Commission (PDF).",
+        "link": "https://nhd.org/sites/default/files/The%20Bari%20Incident%20-%20Lesson%20Plan.pdf",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Raport okrętu USS „Aroostook”, 5 grudnia 1943 r., skan z archiwum NARA w tym samym pakiecie (PDF).",
+        "link": "https://nhd.org/sites/default/files/The%20Bari%20Incident%20-%20Lesson%20Plan.pdf",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "G. Southern, „Poisonous Inferno”, 2002, fragmenty w tym samym pakiecie (PDF).",
+        "link": "https://nhd.org/sites/default/files/The%20Bari%20Incident%20-%20Lesson%20Plan.pdf",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Veterans at Risk”, amerykański Instytut Medycyny, 1993, fragment w tym samym pakiecie (PDF).",
+        "link": "https://nhd.org/sites/default/files/The%20Bari%20Incident%20-%20Lesson%20Plan.pdf",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Naval Armed Guard at Bari, Italy”, Naval History and Heritage Command; opis z 1946 r. i wyciąg z oficjalnej historii medycznej armii USA (C. M. Wiltse).",
+        "link": "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/n/naval-armed-guard-service-in-world-war-ii/naval-armed-guard-at-bari-italy.html",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "J. Conant, „The Bombing and the Breakthrough”, „Smithsonian Magazine”, 2020.",
+        "link": "https://www.smithsonianmag.com/history/bombing-and-breakthrough-180975505/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Komunikat o broni chemicznej w południowym Adriatyku, kongres CIESM, Monako 2001.",
+        "link": "https://ciesm.org/online/archives/abstracts/pdf/36/CIESM_Congress_2001_Monaco_article_0105.htm",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Projekt R.E.D.C.O.D., Komisja Europejska.",
+        "link": "https://civil-protection-humanitarian-aid.ec.europa.eu/funding-evaluations/financing-civil-protection/prevention-and-preparedness-projects-civil-protection/overview-past-track-i-and-track-ii-projects/redcod-research-environmental-damage-caused-chemical-ordnance-dumped-sea-ongoing-project_en",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Tadeusz Lewandowski”, w: „Słownik biograficzny absolwentów Szkoły Morskiej na uchodźstwie w Londynie i Southampton 1940–1945”, Uniwersytet Morski w Gdyni; wspomnienie „Do trzech razy sztuka” z „Okólnika” 1993 (PDF).",
+        "link": "https://umg.edu.pl/files/absolwenci/southampton/Lewandowski_Tadeusz.pdf",
+        "jezyk": "pol."
+      },
+      {
+        "opis": "S. Lawson, „D/S Bollsta”, Warsailors.com, z listą statków zatopionych w Bari.",
+        "link": "https://www.warsailors.com/singleships/bollsta.html",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "S. Lawson, „D/S Vest”, Warsailors.com.",
+        "link": "https://www.warsailors.com/singleships/vest.html",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "S. Lawson, „D/S Lom”, Warsailors.com.",
+        "link": "https://www.warsailors.com/singleships/lom.html",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "B. E. Kleber, D. Birdsell, „The Chemical Warfare Service: Chemicals in Combat”, oficjalna historia armii USA.",
+        "link": "https://archive.org/details/CMHPub10-3",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "C. M. Wiltse, „Medical Service in the Mediterranean and Minor Theaters”, oficjalna historia armii USA.",
+        "link": "https://archive.org/details/MedicalServiceInTheMediterraneanAndMinorTheaters",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "D. D. Eisenhower, „Crusade in Europe”, 1948.",
+        "link": "https://archive.org/details/in.ernet.dli.2015.239673",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "W. F. Craven, J. L. Cate (red.), „The Army Air Forces in World War II”, t. 2.",
+        "link": "https://archive.org/details/Vol2EuropeTorchToPointblank-nsia",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Bari Facts”, „Time”, 27 grudnia 1943 r.",
+        "link": "https://time.com/archive/6789427/ban-facts",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„World Battlefronts: Disaster at Bari”, „Time”, 27 grudnia 1943 r.",
+        "link": "https://content.time.com/time/magazine/article/0,9171,851947,00.html",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„War Pensions”, protokół Izby Gmin, 5 marca 1986 r.",
+        "link": "https://api.parliament.uk/historic-hansard/written_answers/1986/mar/05/war-pensions",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„War Pensions”, protokół Izby Gmin, 4 lutego 1991 r.",
+        "link": "https://api.parliament.uk/historic-hansard/written-answers/1991/feb/04/war-pensions",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Bari Harbour”, protokół Izby Gmin, 14 lutego 1991 r.",
+        "link": "https://api.parliament.uk/historic-hansard/written-answers/1991/feb/14/bari-harbour",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„War Pensions (Mustard Gas)”, protokół Izby Gmin, 30 października 1996 r.",
+        "link": "https://api.parliament.uk/historic-hansard/written-answers/1996/oct/30/war-pensions-mustard-gas",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "K. W. Kohn, „Drugs Against Cancer”, rozdz. 1, National Cancer Institute (PDF).",
+        "link": "https://discover.nci.nih.gov/kohn/book/drugs_against_cancer_chapter1_v221022ej3.pdf",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "M. Wolverton, recenzja książki J. Conant „The Great Secret”, Undark i The Wire Science, 2020.",
+        "link": "https://science.thewire.in/society/history/world-war-ii-chemical-weapons-mustard-gas-cornelius-rhoads-chemotherapy/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "V. T. DeVita i in., „The Formative Years of Medical Oncology in the United States”, „The ASCO Post”, 2024.",
+        "link": "https://ascopost.com/issues/september-25-2024/the-formative-years-of-medical-oncology-in-the-united-states-a-rough-and-tumble-road-part-1",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "E. Altomare, „L’Adriatico dei veleni”, „l’Unità”, 29 maja 1994 r., s. 9 (PDF).",
+        "link": "https://archivio.unita.news/assets/main/1994/05/29/page_009.pdf",
+        "jezyk": "wł."
+      },
+      {
+        "opis": "„Troubled waters: the hidden legacy of chemical weapons dumping”, Euronews, 2014.",
+        "link": "https://www.euronews.com/2014/02/21/troubled-waters-the-hidden-legacy-of-chemical-weapons-dumping",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Bombardamento porto Bari 2 dicembre 1943”, Uniwersytet w Bari, 2023.",
+        "link": "https://www.uniba.it/it/eventi-alluniversita/anno-2023/bombardamento-porto-bari-2-dicembre-1943",
+        "jezyk": "wł."
+      },
+      {
+        "opis": "F. Laudadio, recenzja książki F. Morry „Top Secret Bari 2 dicembre 1943”, SoloLibri, 2016.",
+        "link": "https://www.sololibri.net/Top-Secret-Bari-2-dicembre-1943.html",
+        "jezyk": "wł."
+      },
+      {
+        "opis": "„Bari 9 Aprile 1945: La terrificante esplosione della nave Henderson”, Uniwersytet w Bari, 2025.",
+        "link": "https://www.uniba.it/it/centri/interdipartimentali-di-ricerca/peace/eventi-1/anno-2025/bari-9-aprile-1945-la-terrificante-esplosione-della-nave-henderson",
+        "jezyk": "wł."
+      },
+      {
+        "opis": "„Manuale illustrativo delle misure precauzionali” dla rybaków, ICRAM, włoski instytut badań morza (PDF).",
+        "link": "https://www.isprambiente.gov.it/files/pubblicazioni/manuali-lineeguida/ACABmanual.pdf",
+        "jezyk": "wł."
+      },
+      {
+        "opis": "P. Christakis, „The Birth of Chemotherapy at Yale”, „Yale Journal of Biology and Medicine”, 2011.",
+        "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3117414/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "W. Churchill, notatka dla szefów sztabu z 6 lipca 1944 r., Churchill Archives, w pakiecie „The Bari Incident” (PDF).",
+        "link": "https://nhd.org/sites/default/files/The%20Bari%20Incident%20-%20Lesson%20Plan.pdf",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Damage to Ship Containing Chemical Weapons”, protokół Izby Gmin, 31 stycznia 1986 r.",
+        "link": "https://api.parliament.uk/historic-hansard/written-answers/1986/jan/31/damage-to-ship-containing-chemical",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Plakat szkoleniowy armii USA, około 1941–1945, National Museum of Health and Medicine, Wikimedia Commons, domena publiczna.",
+        "link": "https://commons.wikimedia.org/wiki/File:Mustard_gas_ww2_poster.jpg",
+        "jezyk": ""
+      },
+      {
+        "opis": "Narodowe Archiwum Cyfrowe, sygn. 2-2094, fot. Rauchwetter, Wikimedia Commons, domena publiczna.",
+        "link": "https://commons.wikimedia.org/wiki/File:Feldmarsza%C5%82ek_Wolfram_Freiherr_von_Richthofen_podczas_narady_na_froncie_w%C5%82oskim_(2-2094).jpg",
+        "jezyk": ""
+      },
+      {
+        "opis": "Imperial War Museums, FL 21954, fotograf Royal Navy, Wikimedia Commons, domena publiczna.",
+        "link": "https://commons.wikimedia.org/wiki/File:HMS_Zetland_FL21954.jpg",
+        "jezyk": ""
+      },
+      {
+        "opis": "Fot. H. P. Henderson, 1945, Wikimedia Commons, CC BY-SA 4.0.",
+        "link": "https://commons.wikimedia.org/wiki/File:Bari_Explosion_1.jpg",
+        "jezyk": ""
+      },
+      {
+        "opis": "„Bari Mustard Gas Disaster”, protokół Izby Gmin, 2 maja 1991 r.",
+        "link": "https://api.parliament.uk/historic-hansard/written-answers/1991/may/02/bad-mustard-gas-disaster",
+        "jezyk": "ang."
+      }
+    ]
+  }
+}

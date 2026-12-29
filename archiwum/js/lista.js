@@ -1,5 +1,6 @@
-// Lista wydarzeń (rok → miesiąc → dzień) i pasek lat z szybkim skokiem.
-// Na raz istnieją tylko nagłówki lat; wiersze roku powstają, gdy rok zbliża się do ekranu, i znikają, gdy jest daleko – dzięki temu lista jest lekka także na telefonie.
+// Wydarzenia podzielone na dekady. Bez wybranej dekady widać tylko kafelki; po kliknięciu – wydarzenia tej dekady albo jednego roku.
+// Gdy filtry zostawiają mało wydarzeń (do 150), stoją od razu wszystkie, bez dzielenia na dekady.
+// Wiersze roku powstają, gdy rok zbliża się do ekranu, i znikają, gdy jest daleko – dzięki temu lista jest lekka także na telefonie.
 import { esc, podswietl, fragmentOpisu, liczba, odmiana } from './dane.js';
 
 const MIESIACE = ['Trwa od wcześniej', 'Styczeń', 'Luty', 'Marzec', 'Kwiecień', 'Maj', 'Czerwiec', 'Lipiec', 'Sierpień', 'Wrzesień', 'Październik', 'Listopad', 'Grudzień', 'W ciągu roku'];
@@ -9,16 +10,17 @@ const SZACUNEK = { w4: 92, w3: 70, w2: 60, w1: 54 };          // przybliżona wy
 
 export const symbol = (w, klasa = 'sym') => `<svg class="${klasa}" viewBox="0 0 24 24" aria-hidden="true" style="color:${w.temat.kolor}"><use href="#s${w.symbol}"/></svg>`;
 
-function wiersz(w, slowa) {
+export function wiersz(w, slowa = [], dopisek = '') {
   const f = slowa.length ? fragmentOpisu(w, slowa) : '';
   const n = w.miejsca.length;
   return `<li><a class="wyd ${klasaRozmiaru(w.rozmiar)}" href="?w=${encodeURIComponent(w.id)}" data-nr="${w.nr}">${symbol(w)}<span class="wyd-tresc">` +
     `<span class="wyd-nazwa">${podswietl(w.nazwa, slowa)}</span>` +
-    `<span class="wyd-meta"><span class="wyd-data">${esc(w.data)}</span><span>${podswietl(w.panstwa.join(', '), slowa)}</span>${n > 1 ? `<span>${n} ${odmiana(n, 'miejsce', 'miejsca', 'miejsc')}</span>` : ''}</span>` +
+    `<span class="wyd-meta"><span class="wyd-data">${esc(w.data)}</span><span>${podswietl(w.panstwa.join(', '), slowa)}</span>${n > 1 ? `<span>${n} ${odmiana(n, 'miejsce', 'miejsca', 'miejsc')}</span>` : ''}${dopisek ? `<span>${esc(dopisek)}</span>` : ''}</span>` +
     `${f ? `<span class="wyd-fragment">${podswietl(f, slowa, true)}</span>` : ''}</span></a></li>`;
 }
 
-function trescRoku(lista, slowa) {
+function trescRoku(lista, slowa, sort) {
+  if (sort === 'wazne') return `<ol>${lista.map(w => wiersz(w, slowa)).join('')}</ol>`;
   let html = '', m = -1, d = -1;
   const koniecDnia = () => (d >= 0 ? '</ol></div>' : '');
   for (const w of lista) {
@@ -34,59 +36,53 @@ function trescRoku(lista, slowa) {
   return html + koniecDnia();
 }
 
-/** kontener – miejsce na listę, pasek – pasek lat; zmianaRoku(rok) – wołane przy przewijaniu. */
-export function utworzListe({ kontener, pasek, zmianaRoku }) {
-  let sekcje = [], wgRoku = new Map(), slowa = [], biezacyRok = null, dekada = null;
+export const MALO = 150;
+const zakres = x => `${x}–${x + 9}`, ileWydarzen = n => `${liczba(n)} ${odmiana(n, 'wydarzenie', 'wydarzenia', 'wydarzeń')}`;
 
-  // ── pasek lat: dekady ze słupkami liczby wydarzeń, pod nimi lata wybranej dekady ──
+/** kontener – miejsce na listę, pasek – dekady i lata; wybierz({ dekada, rok }) – czytelnik wybrał dekadę lub rok (null = żaden). */
+export function utworzListe({ kontener, pasek, wybierz }) {
+  let sekcje = [], slowa = [], sort = '', lata = [];
+  const sekcjaEl = el => sekcje[+el.dataset.nrSekcji];
+  const dekadaRoku = r => Math.floor(r / 10) * 10;
+
+  // ── wybór dekady i roku ──
   pasek.innerHTML = '<div class="dekady"></div><div class="lata"></div>';
   const [poleDekad, poleLat] = pasek.children;
-  let lata = [];
-  function ustawLata(od, do_) {
-    lata = [];
-    for (let r = od; r <= do_; r++) lata.push(r);
-    const dekady = [...new Set(lata.map(r => Math.floor(r / 10) * 10))];
-    poleDekad.innerHTML = dekady.map(x => `<button type="button" data-dekada="${x}"><span class="slupki" aria-hidden="true">${lata.filter(r => r >= x && r < x + 10).map(r => `<i data-rok="${r}"></i>`).join('')}</span><span>${x}–${String(x + 9).slice(2)}</span></button>`).join('');
-  }
-  const ile = r => wgRoku.get(r)?.lista.length ?? 0;
-  function odswiezPasek() {
-    const max = Math.max(1, ...lata.map(ile));
-    for (const i of poleDekad.querySelectorAll('i')) i.style.height = ile(+i.dataset.rok) ? Math.max(10, ile(+i.dataset.rok) / max * 100) + '%' : '0';
-    for (const b of poleDekad.children) {
-      const x = +b.dataset.dekada, n = lata.filter(r => r >= x && r < x + 10).reduce((s, r) => s + ile(r), 0);
-      b.disabled = !n;
-      b.title = `${liczba(n)} ${odmiana(n, 'wydarzenie', 'wydarzenia', 'wydarzeń')}`;
-    }
-    dekada = null;
-    pokazRok(biezacyRok);
-  }
   function wSrodek(pole, el) { if (el && pole.scrollWidth > pole.clientWidth) pole.scrollLeft = el.offsetLeft - (pole.clientWidth - el.offsetWidth) / 2; }
-  function pokazRok(rok) {
-    const x = Math.floor((rok ?? lata[0]) / 10) * 10;
-    if (x !== dekada) {
-      dekada = x;
-      for (const b of poleDekad.children) b.toggleAttribute('data-biezaca', +b.dataset.dekada === x);
-      poleLat.innerHTML = lata.filter(r => r >= x && r < x + 10).map(r => `<button type="button" data-rok="${r}"${ile(r) ? '' : ' disabled'}>${r}</button>`).join('');
-      wSrodek(poleDekad, poleDekad.querySelector('[data-biezaca]'));
-    }
-    for (const b of poleLat.children) { if (+b.dataset.rok === rok) { b.setAttribute('aria-current', 'true'); wSrodek(poleLat, b); } else b.removeAttribute('aria-current'); }
-  }
-  pasek.addEventListener('click', e => {
-    const b = e.target.closest('button');
+  const klik = e => {
+    const b = e.target.closest('button[data-dekada], button[data-rok]');
     if (!b) return;
-    if (b.dataset.rok) skocz(+b.dataset.rok, { fokus: true });
-    else { const x = +b.dataset.dekada; skocz(lata.find(r => r >= x && r < x + 10 && ile(r)), { fokus: true }); }
-  });
+    wybierz(b.dataset.rok ? { dekada: dekadaRoku(+b.dataset.rok), rok: +b.dataset.rok } : { dekada: +b.dataset.dekada || null, rok: null });
+  };
+  pasek.addEventListener('click', klik);
+  kontener.addEventListener('click', klik);
+
+  function rysujPasek(wgRoku, dekady, dekada, rok) {
+    const ile = r => wgRoku.get(r)?.length ?? 0;
+    poleDekad.innerHTML = [...dekady].map(([x, l]) => `<button type="button" data-dekada="${x}"${x === dekada ? ' aria-current="true"' : ''}${l.length ? '' : ' disabled'} title="${ileWydarzen(l.length)}">${x}–${String(x + 9).slice(2)}</button>`).join('');
+    poleLat.innerHTML = `<button type="button" class="cala" data-dekada="${dekada}"${rok ? '' : ' aria-current="true"'}>Cała dekada</button>` + lata.filter(r => dekadaRoku(r) === dekada).map(r => `<button type="button" data-rok="${r}"${r === rok ? ' aria-current="true"' : ''}${ile(r) ? '' : ' disabled'} title="${ileWydarzen(ile(r))}">${r}</button>`).join('');
+    wSrodek(poleDekad, poleDekad.querySelector('[aria-current]'));
+    wSrodek(poleLat, poleLat.querySelector('[aria-current]'));
+  }
+  function rysujKafelki(wgRoku, dekady) {
+    const max = Math.max(1, ...[...wgRoku.values()].map(l => l.length));
+    kontener.innerHTML = `<h2 class="kafelki-tytul">Wybierz dekadę</h2><div class="kafelki">${[...dekady].map(([x, l]) => {
+      const nazwy = [...new Set([...l].sort((a, b) => b.rozmiar - a.rozmiar || a.nr - b.nr).map(w => w.nazwa))].slice(0, 3);
+      return `<button type="button" class="kafelek" data-dekada="${x}"${l.length ? '' : ' disabled'}><span class="kafelek-lata">${zakres(x)}</span><span class="kafelek-ile">${ileWydarzen(l.length)}</span>
+        <span class="slupki" aria-hidden="true">${lata.filter(r => dekadaRoku(r) === x).map(r => `<i style="height:${wgRoku.has(r) ? Math.max(6, wgRoku.get(r).length / max * 100) : 0}%"></i>`).join('')}</span>
+        <span class="kafelek-nazwy">${nazwy.map(n => `<span>${esc(n)}</span>`).join('')}</span></button>`;
+    }).join('')}</div>`;
+  }
 
   // ── sekcje lat ──
   function wypelnij(s) {
     if (s.gotowa) return;
     s.gotowa = true;
     const przed = s.el.getBoundingClientRect();
-    s.tresc.innerHTML = trescRoku(s.lista, slowa);
+    s.tresc.innerHTML = trescRoku(s.lista, slowa, sort);
     s.tresc.style.minHeight = '';
     // Rok nad ekranem zmienił wysokość z przybliżonej na prawdziwą – tekst pod palcem ma zostać w miejscu
-    if (przed.bottom <= dolPaska() + 1) window.scrollBy({ top: s.el.getBoundingClientRect().height - przed.height, behavior: 'instant' });
+    if (przed.bottom <= pasek.offsetHeight + 1) window.scrollBy({ top: s.el.getBoundingClientRect().height - przed.height, behavior: 'instant' });
   }
   // Rok daleko od ekranu: wiersze znikają, zostaje puste miejsce tej samej wysokości
   function oproznij(s) {
@@ -95,62 +91,58 @@ export function utworzListe({ kontener, pasek, zmianaRoku }) {
     s.tresc.replaceChildren();
     s.gotowa = false;
   }
-  const daleko = new IntersectionObserver(wpisy => { for (const w of wpisy) if (!w.isIntersecting) { const s = wgRoku.get(+w.target.dataset.rok); if (s?.el === w.target) oproznij(s); } }, { rootMargin: '6000px 0px' });
-  const obserwator = new IntersectionObserver(wpisy => { for (const w of wpisy) if (w.isIntersecting) { const s = wgRoku.get(+w.target.dataset.rok); if (s?.el === w.target) wypelnij(s); } }, { rootMargin: '1200px 0px' });
-  const dolPaska = () => pasek.offsetHeight;
+  const daleko = new IntersectionObserver(wpisy => { for (const w of wpisy) if (!w.isIntersecting) { const s = sekcjaEl(w.target); if (s?.el === w.target) oproznij(s); } }, { rootMargin: '6000px 0px' });
+  const obserwator = new IntersectionObserver(wpisy => { for (const w of wpisy) if (w.isIntersecting) { const s = sekcjaEl(w.target); if (s?.el === w.target) wypelnij(s); } }, { rootMargin: '1200px 0px' });
 
-  function pokaz(wyniki, noweSlowa) {
-    slowa = noweSlowa;
+  /** wyniki są już w kolejności, w jakiej mają stać; sort: '' od najstarszych, 'najnowsze', 'wazne' (bez podziału na lata, po 100) */
+  function pokaz(wyniki, noweSlowa, nowySort, { dekada, rok, zFiltrem }) {
+    slowa = noweSlowa; sort = nowySort;
     obserwator.disconnect();
     daleko.disconnect();
-    wgRoku = new Map();
-    for (const w of wyniki) { if (!wgRoku.has(w.rok)) wgRoku.set(w.rok, { rok: w.rok, lista: [] }); wgRoku.get(w.rok).lista.push(w); }
-    sekcje = [...wgRoku.values()];
+    sekcje = [];
+    const wgRoku = new Map(), dekady = new Map(lata.map(r => [dekadaRoku(r), []]));
+    for (const w of wyniki) { if (!wgRoku.has(w.rok)) wgRoku.set(w.rok, []); wgRoku.get(w.rok).push(w); dekady.get(dekadaRoku(w.rok)).push(w); }
+    const wszystkie = zFiltrem && wyniki.length <= MALO;
+    if (wszystkie || !dekady.get(dekada)?.length) dekada = rok = null;               // w tej dekadzie nic nie pasuje do filtrów – wracają kafelki
+    if (!wgRoku.has(rok)) rok = null;
+    pasek.hidden = !dekada;
+    if (dekada) rysujPasek(wgRoku, dekady, dekada, rok);
+    if (!wyniki.length) return kontener.replaceChildren();
+    if (!dekada && !wszystkie) return rysujKafelki(wgRoku, dekady);
+
+    const lista = rok ? wgRoku.get(rok) : dekada ? dekady.get(dekada) : wyniki;
+    if (sort === 'wazne') for (let i = 0; i < lista.length; i += 100) sekcje.push({ lista: lista.slice(i, i + 100), tytul: `${i + 1}–${Math.min(i + 100, lista.length)}` });
+    else for (const [r, l] of wgRoku) if (rok ? r === rok : !dekada || dekadaRoku(r) === dekada) sekcje.push({ lista: l, tytul: r });
     const nowe = document.createDocumentFragment();
-    for (const s of sekcje) {
+    for (const [i, s] of sekcje.entries()) {
       s.el = document.createElement('section');
+      s.el.dataset.nrSekcji = i;
       s.el.className = 'rok';
-      s.el.dataset.rok = s.rok;
-      s.el.innerHTML = `<h2 tabindex="-1">${s.rok}<small>${liczba(s.lista.length)} ${odmiana(s.lista.length, 'wydarzenie', 'wydarzenia', 'wydarzeń')}</small></h2><div class="rok-tresc"></div>`;
+      s.el.innerHTML = (sort === 'wazne' ? `<h2 class="rok-setka">${s.tytul}</h2>` : `<h2>${s.tytul}<small>${ileWydarzen(s.lista.length)}</small></h2>`) + '<div class="rok-tresc"></div>';
       s.tresc = s.el.lastElementChild;
       s.tresc.style.minHeight = s.lista.reduce((h, w) => h + SZACUNEK[klasaRozmiaru(w.rozmiar)] + (slowa.length ? 30 : 0), 0) + 'px';
       nowe.append(s.el);
     }
+    if (dekada) nowe.append(sasiednie(rok ? [...wgRoku.keys()].sort((a, b) => a - b) : [...dekady].filter(([, l]) => l.length).map(([x]) => x), rok ?? dekada, !!rok));
     kontener.replaceChildren(nowe);
     for (const s of sekcje) { obserwator.observe(s.el); daleko.observe(s.el); }
-    biezacyRok = sekcje[0]?.rok ?? null;
-    odswiezPasek();
   }
-
-  function skocz(rok, { fokus = false } = {}) {
-    const s = wgRoku.get(rok);
-    if (!s) return false;
-    wypelnij(s);
-    const i = sekcje.indexOf(s);
-    if (sekcje[i + 1]) wypelnij(sekcje[i + 1]);
-    window.scrollTo({ top: s.el.getBoundingClientRect().top + scrollY - dolPaska(), behavior: 'instant' });
-    if (fokus) s.el.firstElementChild.focus({ preventScroll: true });
-    sprawdzRok();
-    return true;
+  /** Na końcu listy: poprzednia i następna dekada albo rok */
+  function sasiednie(lista, teraz, lataNieDekady) {
+    const el = document.createElement('nav'), i = lista.indexOf(teraz);
+    el.className = 'lista-dalej';
+    el.setAttribute('aria-label', lataNieDekady ? 'Sąsiednie lata' : 'Sąsiednie dekady');
+    const p = (x, tekst) => (x ? `<button type="button" class="przycisk przycisk--cichy" data-${lataNieDekady ? 'rok' : 'dekada'}="${x}">${tekst(lataNieDekady ? x : zakres(x))}</button>` : '<span></span>');
+    el.innerHTML = p(lista[i - 1], x => '← ' + x) + '<button type="button" class="tekstowy" data-dekada="0">Wszystkie dekady</button>' + p(lista[i + 1], x => x + ' →');
+    return el;
   }
-  /** Przewinięcie do wiersza wydarzenia (np. po wejściu z linku). */
+  /** Przewinięcie do wiersza wydarzenia, jeśli jest na liście (np. po wejściu z linku). */
   function pokazWydarzenie(w) {
-    if (!wgRoku.get(w.rok)?.lista.includes(w)) return;
-    skocz(w.rok);
+    const s = sekcje.find(x => x.lista.includes(w));
+    if (!s) return;
+    wypelnij(s);
     const el = kontener.querySelector(`[data-nr="${w.nr}"]`);
     window.scrollTo({ top: el.getBoundingClientRect().top + scrollY - innerHeight / 3, behavior: 'instant' });
-    sprawdzRok();
   }
-
-  function sprawdzRok() {
-    if (!sekcje.length || !kontener.offsetParent) return;
-    const y = dolPaska() + 40;
-    let s = sekcje[0];
-    for (const x of sekcje) { if (x.el.getBoundingClientRect().top <= y) s = x; else break; }
-    if (s.rok !== biezacyRok) { biezacyRok = s.rok; pokazRok(s.rok); zmianaRoku(s.rok); }
-  }
-  let czeka = false;
-  addEventListener('scroll', () => { if (!czeka) { czeka = true; requestAnimationFrame(() => { czeka = false; sprawdzRok(); }); } }, { passive: true });
-
-  return { ustawLata, pokaz, skocz, pokazWydarzenie, rok: () => biezacyRok, pierwszyRok: () => sekcje[0]?.rok ?? null };
+  return { ustawLata(od, do_) { lata = Array.from({ length: do_ - od + 1 }, (_, i) => od + i); }, pokaz, pokazWydarzenie, dekadaRoku };
 }

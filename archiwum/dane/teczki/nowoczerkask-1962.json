@@ -4,7 +4,7 @@
   "podtytul": "Robotnicy szli z portretem Lenina. Wojsko otworzyło ogień",
   "data": "1–3 czerwca 1962",
   "miejsce": "Nowoczerkask koło Rostowa nad Donem, ZSRR",
-  "minuty": 3,
+  "minuty": 9,
   "ostrzezenie": "Teczka opisuje strzelanie do demonstrantów.",
   "obraz": {
     "plik": "fabryka.jpg",
@@ -72,11 +72,106 @@
             "podpis": "prawo"
           }
         ]
+      },
+      {
+        "id": "okolice",
+        "tytul": "Nowoczerkask i tajne groby",
+        "opis": "Mapa okolic Nowoczerkaska z zaznaczonymi miejscami, gdzie znaleziono ukryte groby",
+        "uwaga": "Linie łączą miasto z miejscami grobów. Nie pokazują dokładnej drogi.",
+        "obszar": [
+          38.2,
+          46.8,
+          41.8,
+          49.1
+        ],
+        "rok": 1962,
+        "kraj": 365,
+        "rzekiDo": 9,
+        "rzekiGlowne": [
+          "Don"
+        ],
+        "trasy": [
+          {
+            "id": "g1",
+            "pogladowa": true,
+            "punkty": [
+              [
+                47.42,
+                40.09
+              ],
+              [
+                48.73,
+                40.36
+              ]
+            ]
+          },
+          {
+            "id": "g2",
+            "pogladowa": true,
+            "punkty": [
+              [
+                47.42,
+                40.09
+              ],
+              [
+                47.76,
+                39.93
+              ]
+            ]
+          },
+          {
+            "id": "g3",
+            "pogladowa": true,
+            "punkty": [
+              [
+                47.42,
+                40.09
+              ],
+              [
+                47.26,
+                38.89
+              ]
+            ]
+          }
+        ],
+        "punkty": [
+          {
+            "nazwa": "Nowoczerkask",
+            "lat": 47.42,
+            "lng": 40.09,
+            "podpis": "prawo",
+            "cel": true
+          },
+          {
+            "nazwa": "Rostów nad Donem",
+            "lat": 47.23,
+            "lng": 39.7,
+            "podpis": "dol"
+          },
+          {
+            "nazwa": "Tarasowskij",
+            "lat": 48.73,
+            "lng": 40.36,
+            "podpis": "prawo"
+          },
+          {
+            "nazwa": "Nowoszachtinsk",
+            "lat": 47.76,
+            "lng": 39.93,
+            "podpis": "lewo"
+          },
+          {
+            "nazwa": "Marcewo",
+            "lat": 47.26,
+            "lng": 38.89,
+            "podpis": "gora"
+          }
+        ]
       }
     ],
     "kroki": [
       {
-        "kiedy": "Do 1 czerwca",
+        "kiedy": "do 1 czerwca",
         "tytul": "Droższe mięso, niższe płace",
         "plansza": "don",
         "punkty": [
@@ -84,7 +179,8 @@
           "Moskwa"
         ],
         "tekst": [
-          "1 czerwca władze ZSRR podnoszą ceny mięsa o około 30 procent. Drożeje też masło.{9}{11}{12} W fabryce lokomotyw w Nowoczerkasku dopiero co podniesiono normy, więc robotnicy zarabiają mniej.{5}{9}{10}{12}"
+          "1 czerwca władze ZSRR podnoszą ceny mięsa o około 30 procent. Drożeje też masło.{9}{11}{12} Gazety piszą, że to na prośbę ludzi pracy.{1}{10}{21}",
+          "W fabryce lokomotyw w Nowoczerkasku dopiero co podniesiono normy, czyli wymaganą ilość pracy. Robotnicy zarabiają więc mniej.{5}{9}{10}{12} Pracuje tam około 12 tysięcy ludzi.{5}{8}{11}{22} Wielu mieszka w barakach.{5}{10}{21}{22} Rodziny oddziela tam cienka zasłonka, mówi historyczka Tatiana Boczarowa.{10} W kolejce na mieszkanie czeka 1700 osób, podaje News.ru.{11}"
         ]
       },
       {
@@ -95,12 +191,36 @@
           "Nowoczerkask"
         ],
         "tekst": [
-          "Dyrektor Kuroczkin mówi robotnikom, że jak nie mają na mięso, to niech jedzą pierożki z podrobami.{5}{8}{9}{11}",
-          "Fabryka staje. Robotnicy zatrzymują pociąg i piszą na lokomotywie: „Chruszczowa na mięso!”.{8}{9}{10}"
+          "Około 200 robotników przerywa pracę.{6}{15}{22} Pytają, z czego mają teraz żyć.{13}{20}{21}{23}",
+          "Dyrektor Borys Kuroczkin odpowiada, że jak nie mają na mięso, to niech jedzą pierożki z podrobami.{5}{8}{9}{11} Oburzeni ludzie włączają fabryczną syrenę i zatrzymują zakład.{4}{9}{11}{18}"
         ]
       },
       {
-        "kiedy": "Noc z 1 na 2 czerwca",
+        "kiedy": "1 czerwca, południe",
+        "tytul": "Pociąg",
+        "plansza": "don",
+        "punkty": [
+          "Nowoczerkask"
+        ],
+        "tekst": [
+          "Strajkujący blokują tory obok fabryki i zatrzymują pociąg z Saratowa do Rostowa.{5}{9}{11}{15} Na lokomotywie piszą: „Chruszczowa na mięso!”.{4}{9}{10}{21} Na plakatach żądają mięsa, masła, wyższych płac i mieszkań.{4}{9}{18}",
+          "Ślusarz Piotr Siuda boi się, że tłum zajmie urzędy. Namawia, żeby rano spokojnie pójść do miasta ze wspólną listą żądań.{5}{9}{18}"
+        ]
+      },
+      {
+        "kiedy": "1 czerwca, po południu",
+        "tytul": "Kamienie",
+        "plansza": "don",
+        "punkty": [
+          "Nowoczerkask"
+        ],
+        "tekst": [
+          "Z fabrycznego balkonu przemawia Aleksandr Basow, szef partii w obwodzie rostowskim. W jego stronę lecą kamienie.{4}{5}{21} „Komunikat czytaliśmy, sami umiemy czytać. Powiedz nam, jak mamy dalej żyć!”, krzyczą robotnicy. Ich słowa przytacza serwis DTF.{4}",
+          "Około 200 milicjantów ucieka przed tłumem.{4}{11}{21} Wieczorem ludzie palą portrety Chruszczowa.{4}{5}{18} Między nimi chodzą agenci KGB, tajnej policji, i robią zdjęcia.{4}{5}{6}"
+        ]
+      },
+      {
+        "kiedy": "noc z 1 na 2 czerwca",
         "tytul": "Czołgi",
         "plansza": "don",
         "trasy": [
@@ -111,41 +231,130 @@
           "Nowoczerkask"
         ],
         "tekst": [
-          "Do miasta wjeżdża wojsko.{6}{8}{10} Z Moskwy przyjeżdżają najbliżsi ludzie Chruszczowa, między innymi Anastas Mikojan i Froł Kozłow.{5}{6}{9}"
+          "Do miasta wjeżdża wojsko.{6}{8}{10} Czołgi stają na moście między fabryką a centrum.{4}{5}{21}{23} „O Boże! Jadą spełniać prośby ludzi pracy!”, mówi na ich widok traktorzysta Grigorij Katkow. Słowa podaje DTF.{4}",
+          "Z Moskwy przyjeżdżają najbliżsi ludzie Chruszczowa, między innymi Anastas Mikojan i Froł Kozłow.{5}{6}{9} W nocy zatrzymano ponad 20 osób.{5}{13}{21}{23}"
         ]
       },
       {
-        "kiedy": "2 czerwca, przed południem",
+        "kiedy": "2 czerwca, rano",
         "tytul": "Pochód",
         "plansza": "don",
         "punkty": [
           "Nowoczerkask"
         ],
         "tekst": [
-          "Tysiące ludzi idą do centrum. Są wśród nich kobiety z dziećmi.{8}{10}{13} Nikt z władz nie wychodzi z nimi rozmawiać.{3}{9}{13} Część tłumu wdziera się do budynku.{4}{5}{8}"
+          "Tysiące ludzi ruszają do centrum, odległego o około 12 kilometrów.{6}{18}{20} Niosą czerwone flagi i portrety Lenina.{8}{10}{20} Idą też kobiety z dziećmi.{4}{10}{23}",
+          "Piętnastoletniej Walentinie Kobielewej przypomina to pochód pierwszomajowy. Dołącza z ciekawości, opowiadała w Radiu Swoboda.{6}"
         ]
       },
       {
-        "kiedy": "2 czerwca, południe",
+        "kiedy": "2 czerwca, około 10",
+        "tytul": "Generał na moście",
+        "plansza": "don",
+        "punkty": [
+          "Nowoczerkask"
+        ],
+        "tekst": [
+          "Wojskiem przy moście dowodzi generał Matwiej Szaposznikow. Każe żołnierzom rozładować broń i oddać amunicję.{4}{5}{18}{21} Pyta robotników, dokąd idą. „Jeśli góra nie idzie do Mahometa, to Mahomet idzie do góry”, słyszy. Tak wspominał to po latach.{18}{21}",
+          "Jego przełożony, generał Issa Plijew, każe atakować czołgami. Szaposznikow odpowiada, że nie widzi przed sobą wroga, którego należałoby atakować.{5}{10}{18}{21} Ludzie przechodzą po czołgach na drugi brzeg.{4}{5}{6}{21}"
+        ]
+      },
+      {
+        "kiedy": "2 czerwca, przed południem",
+        "tytul": "Pusty pałac",
+        "plansza": "don",
+        "obraz": {
+          "plik": "palac.jpg",
+          "alt": "Jasny, piętrowy pałac z długim balkonem",
+          "podpis": "Dawny pałac atamana w Nowoczerkasku, 2019 r. W 1962 roku siedziba władz partii.{27}"
+        },
+        "punkty": [
+          "Nowoczerkask"
+        ],
+        "tekst": [
+          "Miejskie władze partii urzędują w dawnym pałacu atamana, czyli dowódcy Kozaków.{5}{9}{20} Nikt nie wychodzi rozmawiać z tłumem.{8}{9}{13}{19} Urzędnicy uciekli.{5}{8}{9}",
+          "Część ludzi wdziera się do środka.{4}{5}{8} Ktoś pokazuje z balkonu znalezioną w gabinecie kiełbasę.{9}{10}{21} „Patrzcie, co oni jedzą, a my nie możemy!”, woła robotnik, według serwisu Zerkalo.{21}",
+          "Inna grupa atakuje komendę milicji, żeby uwolnić zatrzymanych. Próbuje odebrać żołnierzom broń. Padają strzały, są zabici.{4}{5}{9}{11}"
+        ]
+      },
+      {
+        "kiedy": "2 czerwca, około 12.30",
         "tytul": "Strzały",
         "plansza": "don",
         "punkty": [
           "Nowoczerkask"
         ],
         "tekst": [
-          "Pierwsze strzały idą w powietrze, następne w ludzi.{5}{9}{13} Potem z placu zmywa się krew.{5}{9}{13}",
-          "Ciał nie oddano rodzinom. Pochowano je potajemnie, poza miastem.{5}{6}{7}{8}"
+          "Generał Iwan Oleszko wychodzi na balkon i każe się rozejść.{4}{9}{10}{21} Pierwsze strzały idą w powietrze, następne w ludzi.{5}{9}{13} „Nie bójcie się, strzelają ślepakami!”, woła ktoś między salwami.{4}{9}{10}",
+          "Kobielewa pada na środku placu. „Poczułam, jakby urwało mi nogę”, wspominała.{6} Fryzjerka Antonina Gribowa ginie od kuli w swoim zakładzie.{4}{5}{22}",
+          "Kierowca Anatolij Żmurin tego samego dnia wyszedł ze szpitala. Wraca tam z przestrzelonym ramieniem.{1}{2}{5}"
         ]
       },
       {
-        "kiedy": "Lato 1962",
+        "kiedy": "2–3 czerwca",
+        "tytul": "Mycie placu",
+        "plansza": "don",
+        "punkty": [
+          "Nowoczerkask"
+        ],
+        "tekst": [
+          "Strażacy zmywają krew z placu.{2}{3}{5}{9}{13} Gdzie się nie da, następnego dnia kładą asfalt, podają „Meduza” i „Wokrug Swieta”.{5}{9}",
+          "Mimo to ludzie wracają na plac.{4}{9}{10}{23} Wieczorem władze zakazują wychodzić z domów.{4}{5}{9}{11}",
+          "Dzień później w domu kultury odbywa się koncert przyjaźni mieszkańców i żołnierzy. Artyści z Moskwy nie wiedzą, co się stało. Opisał to w „Nowej Gaziecie” urzędnik partii, który koncert organizował.{20}"
+        ]
+      },
+      {
+        "kiedy": "od nocy 4 czerwca",
+        "tytul": "Groby w lesie",
+        "plansza": "okolice",
+        "trasy": [
+          "g1",
+          "g2",
+          "g3"
+        ],
+        "punkty": [
+          "Nowoczerkask",
+          "Tarasowskij",
+          "Nowoszachtinsk",
+          "Marcewo"
+        ],
+        "tekst": [
+          "Ciał nie oddano rodzinom.{3}{5}{7}{9} Pochowano je potajemnie, poza miastem.{5}{7}{20}{21}",
+          "Nocą milicjanci zrzucają do dołu w lesie 20 zabitych. Fotograf robi im zdjęcia, a lekarz opisuje rany. Przy wielu nazwiskach pojawia się słowo „gap”. Potem ciała trafiają do starych grobów na odległych cmentarzach. Tak odtworzyła to „Meduza” na podstawie akt.{5}",
+          "Milicjanci podpisują, że za zdradzenie tajemnicy grozi im rozstrzelanie.{5}{19}{21}"
+        ]
+      },
+      {
+        "kiedy": "lato 1962",
         "tytul": "Wyroki",
         "plansza": "don",
         "punkty": [
           "Nowoczerkask"
         ],
         "tekst": [
-          "Milicja i KGB szukają przywódców. Siedem osób dostaje karę śmierci, ponad sto idzie do łagrów.{5}{8}{11}{12}"
+          "KGB szuka ludzi ze zdjęć.{5}{8}{21} Siedem osób dostaje karę śmierci, ponad sto idzie do łagrów.{5}{8}{11}{12}",
+          "Na każdej rozprawie siedzi 450–500 osób z miasta. Notatka partii chwali „wychowawczą” rolę procesu.{16} Dyrektor Kuroczkin traci stanowisko.{4}{16}{21}",
+          "Chruszczow uznaje, że postąpiono słusznie, podają DTF i „Wokrug Swieta”.{4}{9} Według tego drugiego pisma powiedział: „Za władzę radziecką zginęły miliony i słusznie użyliśmy broni”.{9}"
+        ]
+      },
+      {
+        "kiedy": "do 1994 roku",
+        "tytul": "Trumny na placu",
+        "plansza": "okolice",
+        "obraz": {
+          "plik": "kamien.jpg",
+          "alt": "Kamień pamiątkowy z krzyżem na placu",
+          "podpis": "„Kamień na krwi”, pomnik na placu, gdzie strzelano. Zdjęcie z 2006 r.{28}"
+        },
+        "punkty": [
+          "Nowoczerkask",
+          "Tarasowskij",
+          "Nowoszachtinsk",
+          "Marcewo"
+        ],
+        "tekst": [
+          "Za granicą wiedziano niewiele, dopóki masakry nie opisał w „Archipelagu GUŁag” Aleksandr Sołżenicyn, podaje historyk Samuel Baron.{24} Radzieckie gazety zaczynają pisać o masakrze dopiero pod koniec lat 80.{5}{12}{17}{21} W 1992 roku mieszkańcy i archeolog szukają grobów.{5}{8}{25} Drogę wskazuje im milicjant, który chował zabitych. Śledczym powiedział wcześniej: „Czekałem na was 28 lat”. Podaje to „Meduza”.{5}",
+          "W 1994 roku odnalezione szczątki pochowano na cmentarzu w Nowoczerkasku.{5}{22}{25}"
         ]
       }
     ]
@@ -153,34 +362,39 @@
   "liczby": {
     "tytul": "Ofiary i skazani",
     "wstep": [
-      "Najczęściej podaje się 26 zabitych i blisko 90 rannych.{8}{12}{13}"
+      "Najczęściej podaje się 26 zabitych i blisko 90 rannych.{5}{12}{19}{21}"
     ],
     "poWykresie": [],
     "tabela": {
-      "tytul": "Ilu ludzi skazano",
+      "tytul": "Ilu ludzi zginęło",
       "naglowki": [
         "Źródło",
-        "Kara śmierci",
-        "Więzienie i łagier"
+        "Zabici",
+        "Ranni"
       ],
       "wiersze": [
         [
-          "Pravo.ru",
-          "7{12}",
-          "107{12}"
+          "Szyfrogram generała Plijewa, 1962",
+          "22{10}",
+          "39{10}"
         ],
         [
-          "News.ru, „Meduza” i dwa inne serwisy",
-          "7{4}{10}{11}",
-          "103{4}{10}{11}"
+          "Historyk Lewis Siegelbaum",
+          "24{17}",
+          "dziesiątki{17}"
         ],
         [
-          "„Rossijskaja Gazieta”",
-          "7{8}",
-          "120{8}"
+          "Dane KGB z książki Boczarowej",
+          "26{5}",
+          "87{5}"
+        ],
+        [
+          "Sołżenicyn, na podstawie relacji",
+          "70–80{23}",
+          "wielu{23}"
         ]
       ],
-      "uwaga": "Pewnej listy zabitych nie ma, bo władze pochowały ciała potajemnie i przez lata milczały.{5}{9}{10}{12}"
+      "uwaga": "Pewnej listy zabitych nie ma, bo władze ukryły ciała i zaginęła część dokumentów.{5}{10}{12} Źródła różnie liczą też wysłanych do łagrów: od 103 do 122 osób.{11}{12}{19}"
     }
   },
   "ludzie": {
@@ -190,46 +404,79 @@
       {
         "imie": "Piotr Siuda",
         "kto": "ślusarz, 25 lat",
-        "tekst": "Namawiał do spokojnego strajku. Aresztowano go rano 2 czerwca, jeszcze zanim padły strzały.{3}{5}{9}"
+        "tekst": "Aresztowano go, zanim padły strzały.{3}{5}{9}{18} Dostał 12 lat łagru.{5}{8}{9}{18} Potem zbierał relacje świadków. W maju 1990 roku znaleziono go śmiertelnie pobitego. Zniknęła jego teczka z dokumentami, podają „Meduza” i „Rossijskaja Gazieta”.{5}{8}"
       },
       {
         "imie": "Walentina Wodianicka",
         "kto": "suwnicowa, 24 lata",
-        "tekst": "Dostała 10 lat łagru.{5}{6}{8} Odsiedziała pięć, a jej syn trafił do domu dziecka.{1}{2}{5}{8}"
+        "tekst": "Generał poprosił ją, żeby z balkonu namówiła ludzi do rozejścia się. Tłum odpowiedział „nie”.{2}{5} Ona sama wspominała, że było to przed strzałami. „Meduza” pisze, że już po nich.{2}{5} Trafiła na zdjęcia KGB. Dostała 10 lat łagru, odsiedziała pięć.{1}{2}{5}{8} Synek trafił do domu dziecka. Gdy się spotkali, nie poznała go.{2}{5}{8}"
       },
       {
-        "imie": "Anastas Mikojan i Froł Kozłow",
-        "kto": "wysłannicy Chruszczowa",
-        "tekst": "Robotnicy chcieli rozmawiać z Mikojanem. Nie doczekali się.{3}{8}{9}"
+        "imie": "Matwiej Szaposznikow",
+        "kto": "generał, bohater wojny z Niemcami",
+        "tekst": "Zapytany, co by było, gdyby zaatakował czołgami, odpowiedział: „Zginęłyby tysiące”.{5}{18}{21} Opisywał masakrę w listach do pisarzy, pod pseudonimem.{5}{18}{21} Wyrzucono go za to z partii.{18}{19}{22} Oczyszczono go z zarzutów w 1988 roku.{18}{19}{21} Śledczy Jurij Bagrajew uważa, że strzelaniu sprzeciwiał się też Plijew.{22}"
+      },
+      {
+        "imie": "Anastas Mikojan",
+        "kto": "wysłannik Chruszczowa",
+        "tekst": "Tłum domagał się, żeby wyszedł na plac. Nie wyszedł.{4}{9}{23} Przemówił przez radio.{3}{4}{23} We wspomnieniach obwinił Kozłowa, że siał panikę, podaje DTF.{4}"
+      },
+      {
+        "imie": "Froł Kozłow",
+        "kto": "wysłannik Chruszczowa",
+        "tekst": "Żądał użycia siły.{5}{6}{22} Według Radia Swoboda chciał pociągów towarowych, żeby wywozić ludzi na Syberię.{6} Zmarł w 1965 roku i śledztwa nie doczekał, pisze „Meduza”.{5}"
+      },
+      {
+        "imie": "Tatiana Boczarowa",
+        "kto": "historyczka z Nowoczerkaska",
+        "tekst": "Szukała grobów i świadków, kierowała fundacją pamięci o ofiarach.{5}{10}{25} W muzeum usłyszała, że KGB nazywało te wydarzenia „Festiwalem”.{8}"
       }
+    ]
+  },
+  "dokument": {
+    "tytul": "Raport KGB",
+    "opis": "Tak wiceszef KGB Piotr Iwaszutin pisał 1 czerwca 1962 roku do kierownictwa partii. Raport był ściśle tajny.{15}",
+    "fragmenty": [
+      "„Kraj na ogół właściwie zrozumiał tę decyzję”.",
+      "„W Moskwie, na ulicy Gorkiego, sprawca przykleił do domu ulotkę ze słowami: »Dziś podwyżka cen, a co czeka nas jutro«”.",
+      "„Robotnicy fabryki lokomotyw w Nowoczerkasku (około 200) przerwali pracę o 10 rano i zażądali podwyżek”."
     ]
   },
   "ocena": {
     "tytul": "Co wiemy na pewno, a co jest sporne",
     "pewne": [
-      "Wojsko strzelało do nieuzbrojonych ludzi, którzy chcieli wyższych płac i tańszego jedzenia.{5}{7}{8}",
+      "Strzelano do nieuzbrojonych ludzi, którzy chcieli wyższych płac i tańszego jedzenia.{5}{7}{8}",
       "Siedem osób skazano na śmierć.{5}{7}{8}{11}{12}",
-      "Zabitych pochowano w tajemnicy.{5}{6}{7}{8}"
+      "Zabitych pochowano w tajemnicy.{5}{7}{9}{20}"
     ],
     "sporne": [
       {
         "pytanie": "Kto strzelał?",
-        "odpowiedz": "Świadkowie mówili o żołnierzach na placu i o strzałach z dachów. Rola snajperów nie jest wyjaśniona.{5}{8}{9}{10}"
+        "odpowiedz": "Świadkowie mówili o żołnierzach na placu i o strzałach z dachów.{5}{8}{9}{10} Śledczy Bagrajew podejrzewa ochroniarzy z KGB, ale nie napisał tego w aktach.{22} „Wokrug Swieta” zaznacza, że udział snajperów potwierdzają tylko poszlaki.{9}"
       },
       {
         "pytanie": "Kto wydał rozkaz?",
-        "odpowiedz": "Według „Wokrug Swieta” Chruszczow pozwolił wezwać wojsko, ale nie pozwolił użyć broni.{9} Użyte źródła nie wskazują jednej osoby, która kazała strzelać."
+        "odpowiedz": "Śledztwo z lat 90. wskazało Kozłowa, pisze „Meduza”.{5} Pisemnych rozkazów nie znaleziono.{5}{12} Według „Wokrug Swieta” Chruszczow najpierw zakazał używać broni, a rano 2 czerwca pozwolił.{9}"
       },
       {
         "pytanie": "Co dokładnie powiedział dyrektor?",
-        "odpowiedz": "Przekazy różnią się nadzieniem. W aktach sprawy z lat 90. pierożki są z kapustą, u Sołżenicyna z dżemem.{5}"
+        "odpowiedz": "Przekazy różnią się nadzieniem. W aktach z lat 90. pierożki są z kapustą.{5} U Sołżenicyna są z powidłami.{23}"
+      },
+      {
+        "pytanie": "Czy ginęły dzieci siedzące na drzewach?",
+        "odpowiedz": "Tak twierdzą Siuda i „Rossijskaja Gazieta”.{3}{8} DTF i Lenta.ru odpowiadają, że najmłodszy znany zabity miał 16 lat.{4}{22}"
+      },
+      {
+        "pytanie": "Czy Mikojan i Kozłow rozmawiali z robotnikami?",
+        "odpowiedz": "Przyjęli delegację poza placem. Według DTF było to przed strzałami.{4} Siuda i Sołżenicyn piszą, że dopiero po nich.{3}{23}"
       }
     ]
   },
   "dzis": {
     "tytul": "Dziś",
     "tekst": [
-      "W latach 90. władze Rosji zrehabilitowały skazanych i przyznały odszkodowania rodzinom.{8}{12}{13}",
+      "W latach 90. władze Rosji zrehabilitowały skazanych, czyli uznały ich za niewinnych, i przyznały pieniądze rodzinom.{8}{12}{13} Grobów siedmiu rozstrzelanych nie znaleziono, podają „Meduza” i Radio Swoboda.{5}{26}",
+      "Władze ZSRR nigdy więcej nie odważyły się podnieść cen żywności, pisze Baron. Coraz droższe dopłaty do rolnictwa obciążały gospodarkę.{24}",
       "W 2020 roku Andriej Konczałowski nakręcił o tych dniach film „Drodzy towarzysze!”.{4}{10}{13}"
     ]
   },
@@ -238,7 +485,7 @@
     "tekst": "Pokaż na mapie"
   },
   "zrodla": {
-    "wstep": "Akta otwarto dopiero po upadku ZSRR. Teczka korzysta z rosyjskich reportaży i opracowań, które powołują się na te akta i na świadków.",
+    "wstep": "Akta otwarto dopiero po upadku ZSRR. Teczka korzysta z dokumentów KGB i partii, relacji świadków, reportaży i prac historyków. Kto podaje fakt znany z jednego źródła, jest napisane w zdaniu.",
     "lista": [
       {
         "opis": "Spotkanie ze świadkami wydarzeń z 1962 roku, „Błoknot Nowoczerkassk”.",
@@ -308,6 +555,76 @@
       {
         "opis": "„Новочеркасский электровозостроительный завод”, Wikimedia Commons.",
         "link": "https://commons.wikimedia.org/wiki/File:Новочеркасский_электровозостроительный_завод.JPG",
+        "jezyk": ""
+      },
+      {
+        "opis": "P. Iwaszutin, tajny raport KGB z 1 czerwca 1962 roku, Seventeen Moments in Soviet History, Michigan State University.",
+        "link": "https://soviethistory.msu.edu/1961/novocherkassk-massacre/novocherkassk-massacre-texts/top-secret-kgb-report/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "W. Stiepakow, notatka o procesie dla Komitetu Centralnego partii, 24 sierpnia 1962, Seventeen Moments in Soviet History.",
+        "link": "https://soviethistory.msu.edu/1961/novocherkassk-massacre/novocherkassk-massacre-texts/agitation-and-propaganda/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "L. Siegelbaum, „Novocherkassk Massacre”, Seventeen Moments in Soviet History.",
+        "link": "https://soviethistory.msu.edu/1961/novocherkassk-massacre/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "J. Szczekoczichin, „Рабы ГБ”, rozdział o generale Szaposznikowie, 2000. Rozmowy z generałem i P. Siudą z 1989 roku.",
+        "link": "https://www.yabloko.ru/Publ/Raby/17rab.html",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "R. Miedwiediew, W. Czebotariow, „Russia’s Forgotten Hero”, „The Moscow Times”, 6 lipca 1994.",
+        "link": "https://www.themoscowtimes.com/archive/russias-forgotten-hero",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Проблему решили залпом”, „Новая газета”, 2007. Wspomnienie urzędnika partii z Rostowa.",
+        "link": "https://novayagazeta.ru/amp/articles/2007/06/04/33233-problemu-reshili-zalpom",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "Artykuł o generale Szaposznikowie, Zerkalo, 2022.",
+        "link": "https://news.zerkalo.io/cellar/10854.html",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "„За что власти СССР приказали открыть огонь по рабочим”, Lenta.ru, 2022, przedruk w serwisie Rambler. Rozmowy ze śledczym J. Bagrajewem i historykiem A. Skorikiem.",
+        "link": "https://weekend.rambler.ru/read/48757644-za-chto-vlasti-sssr-prikazali-otkryt-ogon-po-rabochim",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "A. Sołżenicyn, „Архипелаг ГУЛАГ”, tom 3, część 7, rozdział 3, Lib.ru.",
+        "link": "http://lib.ru/PROZA/SOLZHENICYN/gulag3.txt",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "S. H. Baron, „Novocherkassk Uprising”, „Encyclopedia of Russian History”.",
+        "link": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/novocherkassk-uprising",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Relacja z obchodów 50. rocznicy z udziałem biegłego, który badał szczątki, partia Jabłoko, 2012.",
+        "link": "https://www.yabloko.ru/regnews/Rostov/2012/06/09",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "Relacja z obchodów rocznicy, Radio Swoboda, 2010.",
+        "link": "https://www.svoboda.org/a/2059761.html",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "DBerdasov, zdjęcie pałacu atamana, 2019, Wikimedia Commons, licencja CC BY-SA 4.0.",
+        "link": "https://commons.wikimedia.org/wiki/File:Атаманский_дворец_(Новочеркасск,_Россия,_2019).jpg",
+        "jezyk": ""
+      },
+      {
+        "opis": "Dennp, zdjęcie „Kamienia na krwi”, 2006, Wikimedia Commons, domena publiczna.",
+        "link": "https://commons.wikimedia.org/wiki/File:Камень-на-Крови_в_Новочеркасске.jpg",
         "jezyk": ""
       }
     ]

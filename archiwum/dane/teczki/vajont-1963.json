@@ -4,7 +4,7 @@
   "podtytul": "Zapora wytrzymała. Zbocze nie",
   "data": "9 października 1963",
   "miejsce": "Dolina Vajont i Longarone, północne Włochy",
-  "minuty": 3,
+  "minuty": 9,
   "ostrzezenie": "Teczka mówi o śmierci prawie dwóch tysięcy osób.",
   "obraz": {
     "plik": "longarone.jpg",
@@ -12,7 +12,7 @@
     "podpis": "Longarone po przejściu fali, październik 1963 r.{25}"
   },
   "wstep": [
-    "9 października 1963 roku, 22.39. Zbocze góry Toc zsuwa się do sztucznego jeziora za zaporą Vajont.{10}{14}{15}{21} Woda przelewa się nad koroną i spada na uśpione miasteczko Longarone.{9}{11}{12}{15}",
+    "9 października 1963 roku, 22.39. Zbocze góry Toc zsuwa się do sztucznego jeziora za zaporą Vajont.{10}{14}{15}{21} Woda przelewa się nad koroną i spada na miasteczko Longarone.{9}{12}{15}",
     "Kilka minut później miasteczka nie ma.{11}{15}{21}{23} Zapora stoi do dziś prawie nietknięta.{12}{14}{15}{19}"
   ],
   "przebieg": {
@@ -20,26 +20,45 @@
     "plansze": [
       {
         "id": "dolina",
-        "tytul": "Dolina Vajont i dolina Piawy",
-        "opis": "Mapa północno-wschodnich Włoch z zaznaczonymi miejscami Longarone, zaporą Vajont i Wenecją",
-        "uwaga": "Granice z końca 1963 r.",
+        "tytul": "Zapora i okolice",
+        "opis": "Mapa doliny Vajont i doliny Piawy z zaporą, górą Toc, Longarone, Erto, Pontesei i Belluno",
+        "uwaga": "Położenie góry i droga fali poglądowe.",
         "obszar": [
-          11.2,
-          45.2,
-          13.9,
-          46.9
+          12.09,
+          46.115,
+          12.48,
+          46.36
         ],
         "rok": 1963,
         "kraj": 325,
         "rzekiDo": 10,
         "rzekiGlowne": [],
-        "trasy": [],
+        "trasy": [
+          {
+            "id": "fala",
+            "pogladowa": true,
+            "punkty": [
+              [
+                46.262,
+                12.342
+              ],
+              [
+                46.267,
+                12.329
+              ],
+              [
+                46.267,
+                12.3
+              ]
+            ]
+          }
+        ],
         "punkty": [
           {
-            "nazwa": "Zapora Vajont",
+            "nazwa": "Zapora",
             "lat": 46.267,
-            "lng": 12.33,
-            "podpis": "prawo",
+            "lng": 12.329,
+            "podpis": "gora",
             "cel": true
           },
           {
@@ -49,16 +68,90 @@
             "podpis": "lewo"
           },
           {
+            "nazwa": "Góra Toc",
+            "lat": 46.245,
+            "lng": 12.343,
+            "podpis": "prawo"
+          },
+          {
+            "nazwa": "Erto",
+            "lat": 46.277,
+            "lng": 12.373,
+            "podpis": "prawo"
+          },
+          {
+            "nazwa": "Pontesei",
+            "lat": 46.337,
+            "lng": 12.225,
+            "podpis": "lewo"
+          },
+          {
             "nazwa": "Belluno",
             "lat": 46.14,
-            "lng": 12.22,
+            "lng": 12.217,
             "podpis": "lewo"
+          }
+        ]
+      },
+      {
+        "id": "wlochy",
+        "tytul": "Miejsca historii Vajont",
+        "opis": "Mapa północnych i środkowych Włoch z zaporą Vajont, Longarone, Belluno, Nove, Mediolanem, Wenecją, L’Aquilą i Rzymem",
+        "uwaga": "Granice z końca 1963 r.",
+        "obszar": [
+          7.6,
+          41.4,
+          15.4,
+          47
+        ],
+        "rok": 1963,
+        "kraj": 325,
+        "rzekiDo": 8,
+        "rzekiGlowne": [],
+        "trasy": [],
+        "punkty": [
+          {
+            "nazwa": "Longarone",
+            "lat": 46.267,
+            "lng": 12.3,
+            "podpis": "prawo",
+            "cel": true
+          },
+          {
+            "nazwa": "Belluno",
+            "lat": 46.14,
+            "lng": 12.217,
+            "podpis": "lewo"
+          },
+          {
+            "nazwa": "Nove",
+            "lat": 46.035,
+            "lng": 12.32,
+            "podpis": "prawo"
+          },
+          {
+            "nazwa": "Mediolan",
+            "lat": 45.46,
+            "lng": 9.19,
+            "podpis": "gora"
           },
           {
             "nazwa": "Wenecja",
             "lat": 45.44,
             "lng": 12.33,
-            "podpis": "gora"
+            "podpis": "dol"
+          },
+          {
+            "nazwa": "L’Aquila",
+            "lat": 42.35,
+            "lng": 13.4,
+            "podpis": "prawo"
+          },
+          {
+            "nazwa": "Rzym",
+            "lat": 41.9,
+            "lng": 12.48,
+            "podpis": "lewo"
           }
         ]
       }
@@ -69,45 +162,122 @@
         "tytul": "Jedna z najwyższych zapór świata",
         "plansza": "dolina",
         "punkty": [
-          "Zapora Vajont"
+          "Zapora",
+          "Góra Toc"
         ],
         "tekst": [
-          "Prywatna spółka elektryczna SADE buduje w wąskim wąwozie zaporę wysoką na ponad 260 metrów.{9}{11}{15}{18} Ma ona zbierać wodę dla elektrowni.{9}{11}{12}{23}",
-          "Mieszkańcy boją się góry Toc. Nazywają ją górą, która chodzi.{11}{14}{20}{23}"
+          "Prywatna spółka elektryczna SADE buduje w wąskim wąwozie zaporę wysoką na ponad 260 metrów.{9}{11}{13}{15} Ma ona zbierać wodę dla elektrowni.{9}{11}{12}{23}",
+          "Mieszkańcy boją się góry Toc. Nazywają ją górą, która chodzi.{11}{14}{20}{23} Rolnicy tracą ziemię pod przyszłe jezioro. W maju 1959 roku 126 głów rodzin zakłada w Erto konsorcjum dla obrony doliny. Tak pisze historyk Fabrizio Filioli Uranio.{32}"
         ]
       },
       {
         "kiedy": "1959–1960",
         "tytul": "Dziennikarka przed sądem",
-        "plansza": "dolina",
+        "plansza": "wlochy",
         "punkty": [
-          "Zapora Vajont",
+          "Mediolan",
           "Belluno"
         ],
         "tekst": [
-          "Tina Merlin z dziennika „l’Unità” pisze, że zbocze zagraża ludziom.{15}{18}{19}{20} Zostaje oskarżona o szerzenie fałszywych wiadomości. Sąd ją uniewinnia.{2}{3}{4}{11}{19}{20}"
+          "Tina Merlin z dziennika „l’Unità” pisze, że zbocze zagraża ludziom.{15}{18}{19}{20} Zostaje oskarżona o szerzenie fałszywych wiadomości. Sąd ją uniewinnia.{2}{3}{4}{19}{20}",
+          "Proces toczy się w Mediolanie.{3}{5}{20}{34} Mieszkaniec Erto Osvaldo Carrara zeznaje, że wyrzucono go z domu bez uprzedzenia. Przez dziewięć miesięcy mieszkał z rodziną w stajni i rozchorowało się czworo jego dzieci. Zeznanie przytacza serwis prawniczy Filodiritto.{20}",
+          "O uniewinnienie prosi sam prokurator, podaje to samo źródło. Sąd stwierdza, że w artykule „nie ma wiadomości ani fałszywych, ani przesadzonych, ani tendencyjnych”.{20}"
         ]
       },
       {
-        "kiedy": "Listopad 1960",
+        "kiedy": "1959–1960",
+        "tytul": "Stare osuwisko",
+        "plansza": "dolina",
+        "punkty": [
+          "Góra Toc",
+          "Pontesei"
+        ],
+        "tekst": [
+          "W marcu 1959 roku zbocze osuwa się do jeziora przy innej zaporze SADE, w pobliskim Pontesei. Fala zabija pracownika.{20}{37}{38} SADE zleca wtedy nowe badania nad Vajont.{15}{24}{31}",
+          "Zbocze ogląda austriacki geolog Leopold Müller. Mapę robi Edoardo Semenza, syn projektanta zapory.{7}{15}{24} Wychodzi na jaw, że to stare osuwisko, które może znowu ruszyć.{12}{13}{24}",
+          "Ojciec prosi syna, żeby złagodził ton raportu, pisze „Il Post”. Edoardo Semenza zaprzeczał później, że kazano mu kłamać.{15}"
+        ]
+      },
+      {
+        "kiedy": "listopad 1960 – kwiecień 1961",
         "tytul": "Pierwsze ostrzeżenie",
         "plansza": "dolina",
         "punkty": [
-          "Zapora Vajont"
+          "Zapora",
+          "Góra Toc"
         ],
         "tekst": [
-          "Do jeziora spada pierwsza duża porcja zbocza, około 700 tysięcy metrów sześciennych.{11}{12}{20} Geolodzy odkrywają, że całe zbocze to stare osuwisko, które może znowu ruszyć.{12}{13}{24}"
+          "4 listopada do jeziora spada pierwsza duża porcja zbocza, około 700 tysięcy metrów sześciennych.{11}{12}{15}{20} Wyżej na górze otwiera się pęknięcie długie na około dwa kilometry.{12}{23}{28}",
+          "Müller ocenia ruchomą masę na 200 milionów metrów sześciennych. Według niego nie da się jej zatrzymać. Tak streszczają to geolodzy Rinaldo Genevois i Pia Rosella Tecca.{28} Przytaczają też list projektanta, Carla Semenzy, z kwietnia 1961 roku. Semenza pisze, że sprawa wydaje się wymykać mu z rąk.{28}"
         ]
       },
       {
-        "kiedy": "1961–1963",
+        "kiedy": "1961–1962",
+        "tytul": "Góra ze żwiru",
+        "plansza": "wlochy",
+        "punkty": [
+          "Nove"
+        ],
+        "tekst": [
+          "SADE zamawia próbę na modelu. Naukowcy z Uniwersytetu w Padwie sprawdzają, jaką falę wywoła osuwisko.{20}{28}{31} Model stoi w Nove, podaje Filodiritto. Ma 29 metrów długości, piszą Genevois i Tecca.{20}{28}",
+          "Górę udaje żwir w konopnych siatkach. Traktor ciągnie go do wody. Prób jest 22, a badacze zakładają, że zbocze spadnie w dwóch częściach. Opisuje to opracowanie Uniwersytetu w Parmie.{31}",
+          "Wniosek brzmiał: przy wodzie do 700 metrów nad poziomem morza jest całkowicie bezpiecznie, nawet w razie najgorszego osuwiska. Podaje to samo opracowanie.{31}"
+        ]
+      },
+      {
+        "kiedy": "1961 – lato 1963",
         "tytul": "Woda w górę, woda w dół",
         "plansza": "dolina",
         "punkty": [
-          "Zapora Vajont"
+          "Zapora",
+          "Erto"
         ],
         "tekst": [
-          "Inżynierowie podnoszą i obniżają poziom jeziora. Im wyżej stoi woda, tym szybciej sunie zbocze.{11}{12}{24} Napełnianie trwa mimo to.{10}{12}{14}{18}"
+          "Inżynierowie podnoszą i obniżają poziom jeziora. Im wyżej stoi woda, tym szybciej sunie zbocze.{11}{12}{24} Napełnianie trwa mimo to.{10}{12}{14}{18}",
+          "Wiosną 1963 roku zaporę przejmuje państwowa spółka ENEL.{7}{11}{39} Zapada decyzja, żeby podnieść wodę aż do 715 metrów.{18}{29}{31}{39}",
+          "22 lipca wójt Erto zgłasza mętną wodę, ciągłe dudnienie i wstrząsy, piszą Genevois i Tecca.{28} We wrześniu zbocze przesuwa się już o ponad trzy centymetry na dobę. Inżynierowie znowu spuszczają wodę.{11}{13}{28}"
+        ]
+      },
+      {
+        "kiedy": "7–8 października 1963",
+        "tytul": "Domy na zboczu pustoszeją",
+        "plansza": "dolina",
+        "punkty": [
+          "Góra Toc",
+          "Erto"
+        ],
+        "tekst": [
+          "Zaczyna się wywożenie ludzi z góry Toc.{18}{27}{28}",
+          "Brygadzista Marco Corona zeznał, że jego ludzie zabierali mieszkańców i zwierzęta ciężarówkami, od gospodarstwa do gospodarstwa. Zeznanie przytacza książka o śledztwie.{27}",
+          "W dzień ludzie wracają kopać ziemniaki, pisze w liście inżynier SADE Alberico Biadene.{27} Longarone po drugiej stronie zapory nikt nie ostrzega.{10}{11}{15}{18}"
+        ]
+      },
+      {
+        "kiedy": "9 października, dzień",
+        "tytul": "„Dziś wieczorem Toc spadnie”",
+        "plansza": "dolina",
+        "punkty": [
+          "Zapora",
+          "Góra Toc"
+        ],
+        "tekst": [
+          "Zbocze przesuwa się już o około 20 centymetrów na dobę.{11}{13}{27}{28} Rano Biadene wzywa kierownika budowy Maria Panciniego, żeby wrócił z urlopu.{15}{27}{37}",
+          "W południe robotnicy na przerwie obiadowej widzą gołym okiem, że góra się rusza, podaje agencja ANSA.{21}",
+          "Anna Chercher zeznała, że spotkała pracownika SADE nazwiskiem Chiamulera. „Idźcie szybko do domu, bo dziś wieczorem Toc spadnie”, usłyszała. Pobiegła.{27}"
+        ]
+      },
+      {
+        "kiedy": "9 października, wieczór",
+        "tytul": "Telefony",
+        "plansza": "wlochy",
+        "punkty": [
+          "Longarone",
+          "Wenecja"
+        ],
+        "tekst": [
+          "W barach Longarone ludzie oglądają w telewizji mecz Pucharu Europy.{5}{23}{37}",
+          "Za kwadrans dziesiąta telefonistka Maria Capraro łączy rozmowę biura SADE. Słyszy, że woda może w nocy przelać się przez zaporę. Pyta, czy coś grozi Longarone, bo ma córeczkę. Rozmówca odpowiada, że nic. Tak zeznała w śledztwie.{27}",
+          "O 22.00 technik Giancarlo Rittmeyer dzwoni z zapory do Biadenego w Wenecji. Góra wyraźnie się osuwa.{21}{22}{37} Biadene radzi mu „spać z jednym okiem otwartym”, pisze „Il Post”.{37}"
         ]
       },
       {
@@ -115,28 +285,65 @@
         "tytul": "Osuwisko",
         "plansza": "dolina",
         "punkty": [
-          "Zapora Vajont",
-          "Longarone"
+          "Zapora",
+          "Longarone",
+          "Erto",
+          "Góra Toc"
         ],
         "tekst": [
           "Do jeziora wpada około 260–270 milionów metrów sześciennych skał.{10}{12}{14}{15}{21} Wypchnięta woda uderza w wioski nad jeziorem i przelewa się przez zaporę.{9}{11}{12}{21}",
-          "Przed falą idzie potężny podmuch powietrza.{11}{15}{20}{21} Po niej w dolinie zostaje żwir.{12}{21}{24}"
+          "Rittmeyer jest wśród zabitych, podaje ANSA. W budynku przy zaporze ginie około dwudziestu techników, piszą amerykańscy specjaliści od zapór.{11}{21}",
+          "Przed falą idzie potężny podmuch powietrza.{11}{15}{20}{21} Po niej na miejscu miasteczka zostaje pusta równina.{11}{12}{21}{24}{35}"
         ],
         "obraz": {
           "plik": "osuwisko.jpg",
           "alt": "Zdjęcie z powietrza: ogromna masa ziemi i skał wypełniająca wąską dolinę za zaporą",
           "podpis": "Osuwisko za zaporą, 10 października 1963 r.{26}"
-        }
+        },
+        "trasy": [
+          "fala"
+        ]
+      },
+      {
+        "kiedy": "noc i świt 10 października",
+        "tytul": "„Nie ma już nic”",
+        "plansza": "dolina",
+        "punkty": [
+          "Longarone",
+          "Belluno"
+        ],
+        "tekst": [
+          "Giuseppina De Nes zeznała, że objęła dwoje dzieci, trzynastoletnią Robertę i jedenastoletniego Riccarda. Woda wyrzuciła ją samą na sosnę za boiskiem. Dzieci nie przeżyły.{27}",
+          "Tina Merlin dzwoni w nocy do redakcji. „Nie ma już nic, nie ma już nikogo”, mówi. Cytuje ją Montagna.TV.{4} Większość gazet podaje najpierw, że runęła zapora, pisze „The New World”.{23}",
+          "Rano widać, że zapora stoi, a miasteczka nie ma.{11}{21}{23} Przez kolejne tygodnie szczątków i ocalałych rzeczy szukają żołnierze wojsk górskich, podaje Montagna.TV.{4}"
+        ]
+      },
+      {
+        "kiedy": "1964–1968",
+        "tytul": "Czy można było przewidzieć?",
+        "plansza": "wlochy",
+        "punkty": [
+          "Rzym",
+          "Belluno"
+        ],
+        "tekst": [
+          "Komisja rządowa stwierdza w styczniu 1964 roku poważną winę spółki i urzędów. Komisja parlamentarna w lipcu 1965 roku uznaje większością głosów, że katastrofy nie dało się przewidzieć. Komuniści i socjaliści piszą osobne raporty. Tak podaje wydawca książki Sandra Canestriniego, adwokata ofiar.{30}",
+          "W Belluno śledztwo prowadzi trzydziestojednoletni sędzia Mario Fabbri.{15}{21}{27}{38} Pierwsi biegli mówią, że osuwiska nie można było przewidzieć. Nowi, głównie z zagranicy, są innego zdania. Podaje to „Il Post”.{15}",
+          "„Nie zamierzamy urządzać »procesu góry«”, pisze Fabbri. Cytuje go książka o jego śledztwie.{27}"
+        ]
       },
       {
         "kiedy": "1968–1971",
         "tytul": "Proces",
-        "plansza": "dolina",
+        "plansza": "wlochy",
         "punkty": [
+          "L’Aquila",
           "Belluno"
         ],
         "tekst": [
-          "Proces przeniesiono z Belluno do L’Aquili. Trwał do marca 1971 roku.{10}{17}{18}{22} Według włoskich mediów do więzienia trafił tylko jeden człowiek, inżynier Alberico Biadene ze spółki SADE.{1}{18}{21}{22}"
+          "Proces przeniesiono z Belluno do L’Aquili. Trwał do marca 1971 roku.{10}{15}{17}{22} Ocaleni jeździli tam autokarem setki kilometrów, żeby zeznawać, podaje wydawca Canestriniego.{30}",
+          "Ostatecznie sąd skazał dwóch ludzi: Biadenego i Francesca Sensidoniego, urzędnika od zapór.{15}{18}{27}{37} Do przedawnienia zostały około dwa tygodnie.{4}{15}{27}{38}",
+          "Biadene dostał pięć lat, z czego trzy darowano.{1}{21}{27} Według włoskich mediów do więzienia trafił tylko on.{1}{21}{22}"
         ]
       }
     ]
@@ -144,8 +351,9 @@
   "liczby": {
     "tytul": "Ofiary",
     "wstep": [
-      "Oficjalne podsumowania mówią o 1910 albo 1917 zabitych. Wielu ciał nigdy nie znaleziono.{9}{10}{13}{15}{23}{24}",
-      "Najwięcej osób zginęło w Longarone.{11}{12}{21}{23}"
+      "Oficjalne podsumowania mówią o 1910 albo 1917 zabitych.{9}{10}{15}{23}{24}",
+      "Najwięcej osób zginęło w Longarone.{11}{12}{21}{23} Wśród zabitych było 487 dzieci poniżej 15 lat.{4}{6}{7}{36}",
+      "Na cmentarzu w Fortogna stały 1464 krzyże. Tylko 700 miało nazwiska, podaje region Wenecja Euganejska.{35}"
     ],
     "poWykresie": [],
     "tabela": {
@@ -162,6 +370,10 @@
         [
           "Fundacja Stava 1985, AGI, „Il Post”",
           "1910{10}{15}{17}"
+        ],
+        [
+          "„L’Indipendente”, starszy tekst „Il Post”",
+          "1918{36}{37}"
         ],
         [
           "Stowarzyszenie specjalistów od zapór w USA",
@@ -181,53 +393,80 @@
       {
         "imie": "Tina Merlin",
         "kto": "dziennikarka „l’Unità”",
-        "tekst": "Pisała o zagrożeniu na kilka lat przed katastrofą. Nikt jej nie posłuchał.{15}{18}{19}"
+        "tekst": "Pisała o zagrożeniu na kilka lat przed katastrofą. Nikt jej nie posłuchał.{2}{18}{19} Pochodziła z biednej rodziny górskich rolników. Po czterech klasach szkoły poszła na służbę, a w czasie wojny była w partyzantce, opowiada jej syn Toni Sirena.{33}"
       },
       {
         "imie": "Alberico Biadene",
         "kto": "inżynier SADE",
-        "tekst": "Według agencji ANSA dzień przed katastrofą prosił o plan ewakuacji wiosek nad jeziorem.{21}{22} Mieszkańców Longarone nie ostrzeżono.{10}{11}{15}"
+        "tekst": "Według agencji ANSA dzień przed katastrofą prosił o plan ewakuacji wiosek nad jeziorem.{21}{22} Sąd skazał go także za to, że nie zaalarmował ludzi na czas, podaje „Il Post”.{15}{37}"
       },
       {
         "imie": "Mario Pancini",
         "kto": "kierownik budowy",
-        "tekst": "Był wśród oskarżonych. Odebrał sobie życie przed rozprawą.{18}{21}{23}"
+        "tekst": "Był wśród oskarżonych. Odebrał sobie życie przed rozprawą.{15}{18}{21}{38}"
+      },
+      {
+        "imie": "Leopold Müller",
+        "kto": "austriacki geolog",
+        "tekst": "Początkowo zgadzał się, że Toc to stare osuwisko. Po katastrofie uznał, że zbocze osunęło się po raz pierwszy, a wielu rzeczy nie dało się przewidzieć. Podają to Genevois i Tecca.{28} Według Uniwersytetu w Parmie zmienił zdanie już w lutym 1961 roku.{31}"
+      },
+      {
+        "imie": "Mario Fabbri",
+        "kto": "sędzia śledczy z Belluno",
+        "tekst": "Nowych biegłych musiał szukać także za granicą. Zgodzili się dwaj Francuzi, Szwajcar i tylko jeden Włoch, Floriano Calvino. Uznali, że katastrofa była „przewidywalna, oczekiwana i bliska”. Podaje to książka o jego śledztwie.{27}"
       },
       {
         "imie": "Micaela Coletti",
         "kto": "dwunastolatka z Longarone",
-        "tekst": "Fala porwała ją razem z łóżkiem. Przeżyła i po latach kierowała komitetem ocalałych.{6}{7}{15}"
+        "tekst": "Fala porwała ją razem z łóżkiem. Przeżyła i po latach kierowała komitetem ocalałych.{6}{7}{15} Straciła rodziców, babcię i siostrę, podaje agencja AGI.{6}"
       }
     ]
   },
   "dokument": {
-    "tytul": "„Ani fałszywe, ani przesadzone”",
-    "opis": "Z uzasadnienia wyroku, którym w listopadzie 1960 r. sąd uniewinnił Tinę Merlin. Cytat za serwisem Filodiritto, tłumaczenie z włoskiego na potrzeby teczki.{20}",
+    "tytul": "List Biadenego",
+    "opis": "Alberico Biadene do Maria Panciniego, 9 października 1963 r., rano. Ostatnie zdania dopisał ręcznie. Za książką „Vajont. La prima sentenza”, tłumaczenie z włoskiego na potrzeby teczki.{27}",
     "fragmenty": [
-      "W artykule nie ma wiadomości ani fałszywych, ani przesadzonych, ani tendencyjnych."
+      "Wczoraj rano w niektórych punktach było to 20 centymetrów w ciągu doby, i na dole, i na górze.",
+      "Szczeliny w ziemi, zapadliska na drodze, wyraźne pochylenie drzew na stoku (…) każą myśleć o najgorszym.",
+      "Przykro mi, że przekazuję Panu tyle złych wiadomości i muszę ściągać Pana przed czasem.",
+      "Niech Bóg ma nas w opiece."
     ]
   },
   "ocena": {
     "tytul": "Co wiemy na pewno, a co jest sporne",
     "pewne": [
       "Zapora wytrzymała. Zabiła woda wypchnięta przez osuwisko.{12}{14}{15}{19}",
-      "O niebezpieczeństwie wiedziano i ostrzegano przed nim wcześniej.{12}{13}{15}{19}{24}"
+      "O niebezpieczeństwie wiedziano i ostrzegano przed nim wcześniej.{12}{13}{15}{19}"
     ],
     "sporne": [
       {
-        "pytanie": "Ile osób zginęło?",
-        "odpowiedz": "Liczby różnią się, bo wielu ciał nigdy nie odnaleziono.{9}{13}{15}{24}"
-      },
-      {
         "pytanie": "Czy to klęska żywiołowa?",
         "odpowiedz": "Zaraz po katastrofie SADE i władze mówiły o sile natury, inni o ludzkich błędach.{12}{14}{15} Sąd uznał, że katastrofę można było przewidzieć.{5}{10}{18}"
+      },
+      {
+        "pytanie": "Ile osób zginęło?",
+        "odpowiedz": "Podsumowania różnią się, bo wielu ciał nigdy nie odnaleziono.{9}{13}{15}{24}"
+      },
+      {
+        "pytanie": "Woda w jeziorze czy deszcz?",
+        "odpowiedz": "Jedni wskazują na napełnianie zbiornika, inni na ulewy z tamtych tygodni. „Il Post” pisze, że ostatecznej odpowiedzi nie ma.{15}{37}"
+      },
+      {
+        "pytanie": "Stare osuwisko czy nowe?",
+        "odpowiedz": "Genevois i Tecca piszą, że geolodzy wciąż nie rozstrzygnęli tego sporu.{28}"
+      },
+      {
+        "pytanie": "Czy próba na modelu uspokoiła SADE?",
+        "odpowiedz": "W Nove przyjęto, że zbocze spadnie w dwóch częściach, podaje Uniwersytet w Parmie. W rzeczywistości spadło jako jedna bryła, pisze ANSA.{21}{31} „Il Post” twierdzi jednak, że próby pokazały też zagrożenie dla doliny przy poziomie 700 metrów.{15}"
       }
     ]
   },
   "dzis": {
     "tytul": "Dziś",
     "tekst": [
-      "Longarone odbudowano.{8}{22}{23} Akta procesu wpisano na listę UNESCO „Pamięć Świata”.{16}{17}{20}"
+      "Longarone odbudowano.{8}{22}{23} Erto i Casso wysiedlono. Część mieszkańców wróciła po kryjomu do opuszczonych domów i wywalczyła prawo, żeby tam zostać, podaje wydawnictwo Cierre.{30}",
+      "W 2000 roku państwo, ENEL i Montedison, następca SADE, podzieliły się kosztami odszkodowań. To około 900 miliardów lirów.{15}{23}{31}",
+      "Akta procesu wpisano na listę UNESCO „Pamięć Świata”.{16}{17}{20} Zaporę ogląda co roku prawie sto tysięcy ludzi, podaje „Avvenire”.{7}"
     ]
   },
   "mapa": {
@@ -235,7 +474,7 @@
     "tekst": "Pokaż na mapie"
   },
   "zrodla": {
-    "wstep": "Teczka zestawia strony włoskiej Obrony Cywilnej i fundacji pamięci, opracowania geologów i inżynierów oraz włoską prasę.",
+    "wstep": "Teczka zestawia zeznania i akta śledztwa, prace geologów i inżynierów, strony włoskich instytucji i fundacji pamięci oraz włoską prasę.",
     "lista": [
       {
         "opis": "G. Rinaldi, „Vajont”, „Corriere di Puglia e Lucania”, 2020.",
@@ -366,6 +605,71 @@
         "opis": "„Vajont Dam 1963”, Biblioteka Miejska w Belluno, Wikimedia Commons, domena publiczna.",
         "link": "https://commons.wikimedia.org/wiki/File:Vajont_Dam_1963.jpg",
         "jezyk": ""
+      },
+      {
+        "opis": "M. Reberschak, S. Miscellaneo, E. Bacchetti, „Vajont. La prima sentenza”, Cierre, 2023, fragment (PDF).",
+        "link": "https://edizioni.cierrenet.it/wp-content/uploads/2023/09/vajont_sentenza_anteprima.pdf",
+        "jezyk": "wł."
+      },
+      {
+        "opis": "R. Genevois, P. R. Tecca, „The Vajont Landslide: State-of-the-Art”, „Italian Journal of Engineering Geology and Environment”, 2013.",
+        "link": "https://rosa.uniroma1.it/rosa02/engineering_geology_environment/article/download/1206/1070/3546",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Inwentarz akt parlamentarnej komisji śledczej w sprawie Vajont, Archivio storico del Senato (PDF).",
+        "link": "https://certifico.com/component/attachments/download/10611",
+        "jezyk": "wł."
+      },
+      {
+        "opis": "S. Canestrini, „Vajont: genocidio di poveri”, Cierre, fragment ze wstępem wydawcy (PDF).",
+        "link": "https://edizioni.cierrenet.it/wp-content/uploads/2018/06/Canestrini-Vajont-2019-preview.pdf",
+        "jezyk": "wł."
+      },
+      {
+        "opis": "R. G. Francese, Uniwersytet w Parmie, „La storia recente”, wykład o osuwisku w muzeum w Erto, 2016 (PDF).",
+        "link": "https://scvsa.unipr.it/sites/st22/files/vajont_-_storia_recente.pdf",
+        "jezyk": "wł."
+      },
+      {
+        "opis": "F. Filioli Uranio, „Il Vajont. Per una lettura della frana come processo”, „Geostorie”, 2010.",
+        "link": "https://www.cisge.it/ojs/index.php/geostorie/article/download/68/66/",
+        "jezyk": "wł."
+      },
+      {
+        "opis": "Rozmowa z Tonim Sireną, synem Tiny Merlin, „il Dolomiti”, 2024.",
+        "link": "https://www.ildolomiti.it/altra-montagna/cultura/2024/mia-madre-era-indignata-e-si-faceva-una-colpa-di-non-essere-riuscita-a-fare-di-piu-per-impedire-quel-massacro-toni-sirena-ricorda-la-madre-tina-merlin",
+        "jezyk": "wł."
+      },
+      {
+        "opis": "„Biographical notes of Tina Merlin”, Associazione Tina Merlin.",
+        "link": "https://tinamerlin.it/?p=2439",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Cmentarz ofiar Vajont w Fortogna, portal regionu Wenecja Euganejska.",
+        "link": "https://venetoaroundme.regione.veneto.it/en/node/96827",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Strage del Vajont: dopo 60 anni il Senato ha ammesso che ci furono delle responsabilità”, „L’Indipendente”, 2024.",
+        "link": "https://www.lindipendente.online/2024/07/22/strage-del-vajont-dopo-60-anni-il-senato-ha-ammesso-che-ci-furono-delle-responsabilita/",
+        "jezyk": "wł."
+      },
+      {
+        "opis": "„Il disastro del Vajont”, „Il Post”, 2013.",
+        "link": "https://www.ilpost.it/2013/10/09/il-disastro-del-vajont/",
+        "jezyk": "wł."
+      },
+      {
+        "opis": "„9 ottobre 1963: la tragedia della diga del Vajont”, Certifico, 2022.",
+        "link": "https://www.certifico.com/news/tragedia-della-diga-del-vajont-9-ottobre-1963",
+        "jezyk": "wł."
+      },
+      {
+        "opis": "„Vajont Dam”, Italia.it, oficjalny portal turystyczny Włoch.",
+        "link": "https://www.italia.it/en/friuli-venezia-giulia/things-to-do/la-diga-del-vajont",
+        "jezyk": "ang."
       }
     ]
   }

@@ -1,0 +1,39 @@
+/* Karta postaci (js/postac.js). Kolory, czcionki i klasy t-… pochodzą z archiwum.css i teczka.css */
+.p-glowa { display:grid; grid-template-columns:minmax(0, 260px) minmax(0, 1fr); gap:26px 44px; padding:14px 0 0; }
+.p-glowa .osoba-foto { grid-row:1 / 3; aspect-ratio:4/5; align-self:start; }
+.p-glowa h1 { font-size:clamp(42px, 7vw, 80px); line-height:1.02; letter-spacing:-.03em; padding-bottom:14px; }
+.p-foto { margin:6px 0 0; font-size:.78rem; } .p-foto a { color:inherit; opacity:.7; }
+.p-metryczka { align-self:end; border-top:1px solid var(--linia); font-size:16px; line-height:1.5; }
+.p-metryczka div { display:grid; grid-template-columns:96px minmax(0, 1fr); gap:16px; padding:10px 0; border-bottom:1px solid var(--linia); }
+.p-metryczka dt { color:var(--tekst-3); }
+.p-akcje { align-items:center; font-size:16px; color:var(--tekst-3); } .p-akcje > span { margin-right:8px; }
+.p-wstep { display:grid; grid-template-columns:minmax(0, 1.15fr) minmax(0, 1fr); gap:56px; align-items:center; padding-top:46px; }
+.p-wstep .t-wstep { padding:0; font-size:clamp(19px, 1.8vw, 21px); }
+#teczka .p-okresy h2 { margin:0 0 14px; font:500 16px/1.4 var(--prosta); color:var(--tekst-3); }
+.p-okresy li { display:grid; grid-template-columns:88px minmax(0, 1fr) 86px; gap:14px; align-items:center; min-height:32px; font-size:15px; line-height:1.3; }
+.p-okresy b { font-weight:500; } .p-lata { color:var(--tekst-3); font-variant-numeric:tabular-nums; text-align:right; }
+.p-tor { position:relative; height:12px; background:linear-gradient(var(--linia), var(--linia)) center/100% 1px no-repeat; }
+.p-tor i { position:absolute; top:0; bottom:0; min-width:4px; border-radius:2px; background:#6f87aa; }
+.p-tor .wladza { background:var(--zloto-2); } .p-tor .niewola { background:#d9705f; } .p-tor .przerwa { background:#3b4a63; }
+.p-decyzje li { display:grid; grid-template-columns:110px minmax(0, 1fr); gap:24px; padding:34px 0; border-top:1px solid var(--linia); }
+#teczka section[class^=p-] > h2, #teczka .p-sporne > h2 { margin-top:76px; }
+.p-rok { font-family:var(--szeryf); font-size:32px; line-height:1.1; color:var(--zloto); }
+.p-dwie { display:grid; grid-template-columns:minmax(0, 1fr) minmax(0, 1fr); gap:20px 48px; }
+.p-decyzje .p-dwie { margin-top:16px; font-size:17px; line-height:1.62; } #teczka .p-decyzje .p-dwie p + p { margin-top:.7em; }
+.p-decyzje h4 { margin-bottom:4px; font-weight:500; font-size:15px; color:var(--zloto); } .p-decyzje p + h4 { margin-top:18px; }
+#teczka .p-szczegol { max-width:none; margin-top:20px; padding:14px 18px; border-radius:8px; background:var(--panel); font-size:16.5px; line-height:1.6; color:var(--tekst-2); } .p-szczegol b { font-weight:600; color:var(--tekst); }
+#teczka .p-link { margin-top:12px; font-size:15.5px; } .p-link a, .p-ludzie a, .p-mapa a { padding:4px 0; color:var(--zloto); text-decoration-color:var(--linia-zlota); text-underline-offset:4px; } .p-link a:hover, .p-ludzie a:hover, .p-mapa a:hover { text-decoration-color:currentColor; }
+.p-os li { display:grid; grid-template-columns:170px minmax(0, 1fr); gap:24px; padding:18px 0; border-top:1px solid var(--linia); }
+.p-za { color:var(--tekst-3); font-size:15px; }
+.p-bilans h3 { padding-bottom:12px; border-bottom:1px solid var(--linia-zlota); } .p-bilans li { padding:14px 0; border-bottom:1px solid var(--linia); line-height:1.6; }
+#teczka .p-sporne dd p + p { margin-top:.6em; }
+.p-ludzie ul { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:30px 32px; } .p-ludzie li { display:grid; justify-items:start; align-content:start; gap:3px; line-height:1.5; } .p-ludzie b { font-family:var(--szeryf); font-weight:500; font-size:21px; } .p-ludzie li > span { color:var(--tekst-2); font-size:16px; } .p-ludzie a { font-size:15.5px; }
+.p-mapa summary { padding:12px 0; color:var(--zloto); cursor:pointer; } .p-mapa ol { columns:2; column-gap:48px; font-size:16px; line-height:1.4; } .p-mapa li { display:grid; grid-template-columns:52px minmax(0, 1fr); padding:3px 0; break-inside:avoid; } .p-mapa li span { padding:4px 0; color:var(--tekst-3); }
+/* zakładka „Osoby” */
+#tylko-karty { height:44px; padding:0 16px; border:1px solid rgba(255,255,255,.18); border-radius:22px; background:none; color:var(--tekst-2); white-space:nowrap; } #tylko-karty:hover { border-color:var(--linia-zlota); } #tylko-karty[aria-pressed=true] { background:#2a2618; border-color:var(--zloto-2); color:var(--tekst); }
+@media (max-width:900px) {
+  .p-glowa { grid-template-columns:120px minmax(0, 1fr); gap:22px 20px; } .p-glowa .osoba-foto { grid-row:1; } .p-glowa .t-podtytul { font-size:20px; } .p-metryczka { grid-column:1 / -1; }
+  .p-wstep, .p-dwie { grid-template-columns:1fr; } .p-wstep { gap:36px; padding-top:34px; } .p-decyzje li { grid-template-columns:1fr; gap:6px; } .p-os li { grid-template-columns:1fr; gap:2px; } .p-ludzie ul { grid-template-columns:repeat(2, minmax(0, 1fr)); gap:28px 20px; } .p-mapa ol { columns:1; }
+}
+@media (max-width:600px) { .p-glowa { grid-template-columns:84px minmax(0, 1fr); } .p-glowa h1 { font-size:36px; } .p-ludzie ul { grid-template-columns:1fr; } }
+@media print { .p-link, .p-mapa, .p-ludzie a, .p-akcje { display:none !important; } .p-glowa .osoba-foto { width:38mm; } .p-szczegol { padding:0; } .p-decyzje li, .p-os li { padding:8pt 0; break-inside:avoid; } }

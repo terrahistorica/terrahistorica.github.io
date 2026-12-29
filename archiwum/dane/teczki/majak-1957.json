@@ -4,29 +4,92 @@
   "podtytul": "Katastrofa jądrowa w mieście, którego nie było na mapie",
   "data": "29 września 1957",
   "miejsce": "Okolice Czelabińska, Ural, ZSRR",
-  "minuty": 3,
+  "minuty": 9,
   "obraz": {
     "plik": "rzeka.jpg",
     "alt": "Krowy przy rzece, obok znak ostrzegający przed promieniowaniem",
     "podpis": "Rzeka Tiecza i znak ostrzegający przed promieniowaniem. Zdjęcie z 2007 r.; pokazuje rzekę skażoną ściekami z Majaka, a nie ślad po wybuchu.{16}"
   },
   "wstep": [
-    "29 września 1957 roku na Uralu wybucha podziemny zbiornik z odpadami promieniotwórczymi.{7}{8}{9}{11} Betonowa pokrywa waży 160 ton. Wylatuje w powietrze.{7}{8}{13}",
-    "Miasta, w którym się to stało, nie ma na mapach.{7}{10}{11} ZSRR przyzna się do wypadku dopiero po ponad trzydziestu latach.{8}{10}{11}"
+    "29 września 1957 roku na Uralu wybucha podziemny zbiornik z odpadami promieniotwórczymi.{7}{8}{9}{17} Betonowa pokrywa waży 160 ton. Wylatuje w powietrze.{7}{8}{13}",
+    "Miasta, w którym się to stało, nie ma na mapach.{7}{10}{11} ZSRR przyzna się do wypadku dopiero po ponad trzydziestu latach.{8}{10}{19}{22}"
   ],
   "przebieg": {
     "tytul": "Pośpiech, awaria, milczenie",
     "plansze": [
       {
+        "id": "okolice",
+        "tytul": "Zakład, rzeka i wsie",
+        "opis": "Mapa okolic Majaka: Kysztym, Tatarska Karabołka i Muslumowo",
+        "uwaga": "Linia pokazuje początek pasa skażenia po wybuchu, w przybliżeniu.",
+        "obszar": [
+          60,
+          55.35,
+          62.3,
+          56.35
+        ],
+        "rok": 1957,
+        "kraj": 365,
+        "rzekiDo": 10,
+        "rzekiGlowne": [],
+        "trasy": [
+          {
+            "id": "pas",
+            "pogladowa": true,
+            "punkty": [
+              [
+                55.71,
+                60.85
+              ],
+              [
+                55.95,
+                61.12
+              ],
+              [
+                56.21,
+                61.53
+              ]
+            ]
+          }
+        ],
+        "punkty": [
+          {
+            "nazwa": "Majak",
+            "lat": 55.71,
+            "lng": 60.85,
+            "podpis": "dol",
+            "cel": true
+          },
+          {
+            "nazwa": "Kysztym",
+            "lat": 55.7,
+            "lng": 60.55,
+            "podpis": "lewo"
+          },
+          {
+            "nazwa": "Tatarska Karabołka",
+            "lat": 55.95,
+            "lng": 61.17,
+            "podpis": "prawo"
+          },
+          {
+            "nazwa": "Muslumowo",
+            "lat": 55.6,
+            "lng": 61.62,
+            "podpis": "gora"
+          }
+        ]
+      },
+      {
         "id": "ural",
-        "tytul": "Majak i okolice",
-        "opis": "Mapa południowego Uralu z zaznaczonymi Majakiem, Kysztymem, Czelabińskiem i Jekaterynburgiem",
+        "tytul": "Pas skażenia",
+        "opis": "Mapa Uralu z linią skażenia od Majaka na północny wschód, w stronę Tiumeni",
         "uwaga": "Linia pokazuje przybliżony kierunek, w którym wiatr zaniósł skażenie, a nie jego dokładny zasięg.",
         "obszar": [
-          56.5,
-          53.5,
-          66.5,
-          58.2
+          57.5,
+          54.3,
+          67.2,
+          58.6
         ],
         "rok": 1957,
         "kraj": 365,
@@ -42,12 +105,24 @@
                 60.85
               ],
               [
-                56.1,
-                61.3
+                56.21,
+                61.53
               ],
               [
-                56.7,
-                61.9
+                56.5,
+                61.8
+              ],
+              [
+                56.84,
+                62.71
+              ],
+              [
+                57.06,
+                63.6
+              ],
+              [
+                57.35,
+                64.8
               ]
             ]
           }
@@ -57,14 +132,8 @@
             "nazwa": "Majak",
             "lat": 55.71,
             "lng": 60.85,
-            "podpis": "prawo",
+            "podpis": "lewo",
             "cel": true
-          },
-          {
-            "nazwa": "Kysztym",
-            "lat": 55.7,
-            "lng": 60.55,
-            "podpis": "lewo"
           },
           {
             "nazwa": "Czelabińsk",
@@ -77,6 +146,12 @@
             "lat": 56.84,
             "lng": 60.6,
             "podpis": "gora"
+          },
+          {
+            "nazwa": "Tiumeń",
+            "lat": 57.15,
+            "lng": 65.53,
+            "podpis": "dol"
           }
         ]
       }
@@ -85,53 +160,136 @@
       {
         "kiedy": "1946–1949",
         "tytul": "Pluton na wczoraj",
-        "plansza": "ural",
+        "plansza": "okolice",
         "punkty": [
-          "Majak"
+          "Majak",
+          "Kysztym"
         ],
         "tekst": [
-          "ZSRR buduje w pośpiechu i tajemnicy zakład, który wytwarza pluton do bomb atomowych.{7}{10}{11} W 1949 roku wybucha pierwsza radziecka bomba atomowa.{8}{10}{12}",
-          "Promieniotwórcze ścieki trafiają do rzeki Tieczy. Ludzie z wiosek nad rzeką chorują.{8}{9}{10}{11}"
+          "ZSRR buduje w pośpiechu i tajemnicy zakład, który wytwarza pluton do bomb atomowych.{7}{10}{11} Miasto dla pracowników nazywa się tylko Czelabińsk-40.{1}{7}{10}",
+          "Na budowie pracuje przymusowo około 40 tysięcy więźniów łagrów i jeńców wojennych. Podaje to brytyjskie stowarzyszenie inżynierów chemików (IChemE).{10}",
+          "W 1949 roku wybucha pierwsza radziecka bomba atomowa.{8}{10}{12}"
+        ],
+        "obraz": {
+          "plik": "satelita.jpg",
+          "alt": "Zdjęcie satelitarne jezior i lasów z zaznaczonym terenem zakładu i miastem",
+          "podpis": "Majak (Mayak Site) i dawne tajne miasto, dziś Oziorsk (Ozersk). Współczesne zdjęcie satelitarne.{26}"
+        }
+      },
+      {
+        "kiedy": "1949–1956",
+        "tytul": "Trująca rzeka",
+        "plansza": "okolice",
+        "punkty": [
+          "Majak",
+          "Muslumowo"
+        ],
+        "tekst": [
+          "Promieniotwórcze ścieki trafiają do rzeki Tieczy.{8}{9}{10}{11} Napromieniowanych jest około 124 tysięcy ludzi z 41 miejscowości.{12}{19}{22}",
+          "Naukowcy zastanawiają się, jak odstraszyć ludzi od wody bez zdradzania tajemnicy. Komisja proponuje wmówić im, że w rzece jest zarazek brucelozy, choroby zwierząt. Pada też pomysł, żeby dodać do wody coś nieszkodliwego, ale obrzydliwego. Opisuje to na podstawie akt rosyjski historyk Wiktor Kuzniecow.{19}"
         ]
       },
       {
         "kiedy": "1953",
-        "tytul": "Zbiorniki pod ziemią",
-        "plansza": "ural",
+        "tytul": "„Banki wiecznego przechowywania”",
+        "plansza": "okolice",
         "punkty": [
           "Majak"
         ],
         "tekst": [
-          "Najgroźniejsze odpady zakład zaczyna trzymać w chłodzonych podziemnych zbiornikach.{7}{9}{10}"
+          "Najgroźniejsze odpady zakład zaczyna trzymać w chłodzonych podziemnych zbiornikach.{7}{9}{10} Leżą około ośmiu metrów pod ziemią.{7}{10}{13}",
+          "Rosyjskie serwisy podają, że nazywano je „bankami wiecznego przechowywania”.{2}{13} Odpady same się grzeją, więc trzeba je stale chłodzić wodą.{2}{10}{17}"
         ]
       },
       {
-        "kiedy": "29 września 1957",
+        "kiedy": "29 września 1957, po południu",
+        "tytul": "Żółty dym",
+        "plansza": "okolice",
+        "punkty": [
+          "Majak"
+        ],
+        "tekst": [
+          "Jest ciepła niedziela. Ludzie oglądają na stadionie mecz, opisuje Hi-Tech Mail.{13} Dyrekcji nie ma tego dnia w mieście, dodaje historyczka Kate Brown.{7}",
+          "Zawodzi chłodzenie zbiornika numer 14. Nikt tego nie zauważa.{8}{9}{11}{17} Woda wyparowuje, a odpady rozgrzewają się do około 330–350 stopni.{8}{13}{17}",
+          "Tuż przed wybuchem pracownicy widzą żółty dym. Według Hi-Tech Mail biorą to za zwarcie i odchodzą, bo nie mogą znaleźć usterki.{1}{13}"
+        ]
+      },
+      {
+        "kiedy": "29 września 1957, około 16.20",
         "tytul": "Wybuch",
-        "plansza": "ural",
+        "plansza": "okolice",
         "trasy": [
-          "slad"
+          "pas"
         ],
         "punkty": [
           "Majak"
         ],
         "tekst": [
-          "Zawodzi chłodzenie jednego zbiornika. Nikt tego nie zauważa.{8}{9}{11} Odpady się rozgrzewają i wybuchają.{7}{8}{9}{11} Do powietrza trafia około 20 milionów kiurów substancji promieniotwórczych.{7}{8}{9}",
-          "Mieszkańcy widzą na niebie dziwne barwy. Lokalna prasa pisze o zorzy polarnej.{8}{12}{14}"
+          "Zbiornik eksploduje.{17}{18}{19}{20} Technik Komarow jest na dyżurze w pobliżu. Podmuch rzuca go na podłogę. Gdy wychodzi na dwór, w miejscu kopca ze zbiornikami stoi słup białego pyłu. Jego relację przytacza Kuzniecow.{19}",
+          "Od samego wybuchu nikt nie ginie.{1}{5}{13}{20} Na stadionie nikt się nawet nie dziwi, bo w okolicy codziennie wysadza się skały, podaje Hi-Tech Mail.{13}"
         ]
       },
       {
-        "kiedy": "Jesień 1957",
-        "tytul": "Zakopane plony",
-        "plansza": "ural",
+        "kiedy": "29 września 1957, wieczór",
+        "tytul": "„Zaczęła się wojna?”",
+        "plansza": "okolice",
         "trasy": [
-          "slad"
+          "pas"
         ],
         "punkty": [
           "Majak"
         ],
         "tekst": [
-          "Chłopom każe się zakopywać zbiory i wybijać zwierzęta. Nie słyszą, dlaczego.{7}{8}{11} Do pracy na skażonych polach wysyła się też dzieci. Dawni mieszkańcy wspominali, że robiły to gołymi rękami.{1}{2}{5}{7}"
+          "Fala uderzeniowa wybija okna w koszarach. Część żołnierzy biegnie po broń, bo myśli, że wybuchła wojna. Wartownik chowa się w studzience, a potem pyta oficera: „Towarzyszu starszy lejtnancie, zaczęła się wojna?”. Zapamiętał to oficer Igor Sierow.{1}{19}",
+          "Pył trafia do miasta na kołach, butach i ubraniach.{1}{10}{20} Zakład zabiera mieszkańcom skażone jedzenie i odzież, a nawet banknoty i monety, podali jego przedstawiciele w 2013 roku.{20}",
+          "Na zwiad jedzie inżynier w pojeździe z kabiną obłożoną ołowiem. Produkcja nie staje ani na minutę, piszą Biezopasnost’ RAO i Hi-Tech Mail.{2}{13} W następnych miesiącach z tajnego zakładu odchodzi trzy tysiące pracowników, podaje Kate Brown.{7}"
+        ]
+      },
+      {
+        "kiedy": "29 września – 6 października 1957",
+        "tytul": "Zorza polarna",
+        "plansza": "ural",
+        "trasy": [
+          "slad"
+        ],
+        "punkty": [
+          "Majak",
+          "Tiumeń"
+        ],
+        "tekst": [
+          "Do powietrza trafia około 20 milionów kiurów substancji promieniotwórczych.{7}{8}{9} Kiur to dawna jednostka promieniotwórczości. Około 90 procent opada koło zakładu.{9}{10}{17}{18} Resztę wiatr niesie na północny wschód, na odległość 300–350 kilometrów.{1}{10}{18}",
+          "Wieczorem niebo świeci dziwnymi barwami. Gazeta „Czelabinskij raboczij” pisze 6 października o zorzy polarnej.{1}{12}{14}"
+        ]
+      },
+      {
+        "kiedy": "październik 1957",
+        "tytul": "Licznik na brzuchu",
+        "plansza": "okolice",
+        "trasy": [
+          "pas"
+        ],
+        "punkty": [
+          "Majak"
+        ],
+        "tekst": [
+          "Komisja ministra Jefima Sławskiego każe 2 października wysiedlić wieś Satłykowo w pięć dni. Dwie inne wsie mają na razie zostać, podaje Kuzniecow.{19}",
+          "Laborant S. Osotin przyjeżdża do jednej z nich tydzień po wybuchu. Dzieci biegają po wsi i się śmieją. Jego kolega przykłada im do brzuchów licznik i żartuje, że sprawdza, kto zjadł najwięcej kaszy. Przyrząd pokazuje silne skażenie. Relację Osotina cytuje Kuzniecow.{19}",
+          "Około 1100 osób z trzech najbliższych wsi wywieziono po 7–14 dniach, podają naukowcy z Czelabińska.{17} Musieli zmienić ubrania i zostawić dobytek.{17}{19}{20}"
+        ]
+      },
+      {
+        "kiedy": "jesień 1957",
+        "tytul": "Zakopane plony",
+        "plansza": "okolice",
+        "trasy": [
+          "pas"
+        ],
+        "punkty": [
+          "Tatarska Karabołka"
+        ],
+        "tekst": [
+          "Chłopom każe się zakopywać zbiory i wybijać zwierzęta. Nie słyszą, dlaczego.{7}{8}{11} Do pracy na skażonych polach wysyła się też dzieci.{1}{2}{5}{7} Robią to gołymi rękami, piszą „Nowaja Gazieta” i Kate Brown.{5}{7}",
+          "Do wsi Tatarska Karabołka przyjeżdżają ludzie w kombinezonach ochronnych. Obiecują przesiedlenie i już nie wracają, opisuje „Chołod”.{1}"
         ]
       },
       {
@@ -145,7 +303,24 @@
           "Majak"
         ],
         "tekst": [
-          "Ze skażonego pasa wysiedlono 10–11 tysięcy ludzi. Trwało to do dwóch lat.{8}{9}{11} Domy zburzono, żeby nikt nie wrócił.{5}{8}{9}"
+          "Ze skażonego pasa wysiedlono ponad 10 tysięcy ludzi.{8}{17}{18}{20} Trwało to około dwóch lat.{11}{17}{18} Domy zburzono, żeby nikt nie wrócił.{5}{8}{9}",
+          "W Rosyjskiej Karabołce żołnierze strzelali na oczach ludzi do psów i krów. Cerkiew musieli rozebrać ręcznie muzułmanie z sąsiedniej wsi. Mówiła o tym „Nowej Gaziecie” mieszkanka tej drugiej wsi.{5}"
+        ]
+      },
+      {
+        "kiedy": "1958–1960",
+        "tytul": "Martwa ziemia",
+        "plansza": "ural",
+        "trasy": [
+          "slad"
+        ],
+        "punkty": [
+          "Swierdłowsk",
+          "Czelabińsk"
+        ],
+        "tekst": [
+          "W kwietniu 1958 roku duńska gazeta pisze o wypadku jądrowym w ZSRR. Szczegółów nie zna.{1}{10}{21}",
+          "Dwa lata później naukowiec Lew Tumerman jedzie ze Swierdłowska do Czelabińska. Znaki każą nie stawać przez 30 kilometrów i jechać jak najszybciej. Opisze to potem w liście do gazety: „Ziemia była »martwa«: żadnych wsi, żadnych miast, tylko kominy zburzonych domów”.{21}{24}"
         ]
       },
       {
@@ -156,8 +331,8 @@
           "Majak"
         ],
         "tekst": [
-          "O wypadku pisze w 1976 roku na Zachodzie radziecki biolog i emigrant Żores Miedwiediew.{8}{9}{11}",
-          "ZSRR potwierdza katastrofę dopiero w 1989 roku.{8}{10}{11}"
+          "O wypadku pisze w 1976 roku na Zachodzie radziecki biolog i emigrant Żores Miedwiediew.{8}{9}{11}{23} Szef brytyjskiego urzędu energii atomowej, John Hill, nazywa to „czystą fantazją naukową”.{24} Jeszcze w 1982 roku dwoje badaczy z Los Alamos w USA twierdzi, że wybuchu odpadów nie było.{21}",
+          "ZSRR potwierdza katastrofę dopiero w 1989 roku, na sesji Rady Najwyższej.{1}{19}{22}"
         ]
       }
     ]
@@ -165,7 +340,7 @@
   "liczby": {
     "tytul": "Skala skażenia",
     "wstep": [
-      "Skażenie objęło ogromny teren, na którym mieszkało około 270 tysięcy ludzi.{8}{9}{10}{11}"
+      "Skażenie objęło ogromny teren, na którym mieszkało około 270 tysięcy ludzi.{8}{9}{10}{17}"
     ],
     "wykres": {
       "jednostka": 10000,
@@ -176,15 +351,46 @@
           "nazwa": "mieszkało na skażonym terenie"
         },
         {
-          "ile": 11000,
+          "ile": 12763,
           "nazwa": "najwyżej tylu wysiedlono",
           "wyrozniona": true
         }
       ]
     },
     "poWykresie": [
-      "Źródła podają różną powierzchnię: 20 tysięcy albo 2 tysiące kilometrów kwadratowych. Mniejsza liczba dotyczy terenu skażonego silnie.{3}{8}{9}{10}{11}"
-    ]
+      "Cały skażony teren miał około 20 tysięcy kilometrów kwadratowych.{3}{8}{10}{11} Za silnie skażone władze uznały około 1000 kilometrów kwadratowych.{10}{17}{18}"
+    ],
+    "tabela": {
+      "tytul": "Ilu ludzi wysiedlono",
+      "naglowki": [
+        "Źródło",
+        "Osoby",
+        "Miejscowości"
+      ],
+      "wiersze": [
+        [
+          "Naukowcy z Czelabińska, 2017",
+          "ponad 10 000{17}",
+          "22{17}"
+        ],
+        [
+          "Norweski urząd ochrony radiologicznej, 2007",
+          "10 700{18}",
+          "23{18}"
+        ],
+        [
+          "Przedstawiciele Majaka, 2013",
+          "12 763{20}",
+          "24{20}"
+        ],
+        [
+          "„Chołod”, 2025",
+          "do 12 000{1}",
+          "23{1}"
+        ]
+      ],
+      "uwaga": "Tabela nie obejmuje około 7500 osób wysiedlonych wcześniej znad Tieczy. Tę liczbę podaje inny norweski raport, z 2008 roku.{25}"
+    }
   },
   "ludzie": {
     "tytul": "Ludzie",
@@ -193,47 +399,65 @@
       {
         "imie": "Żores Miedwiediew",
         "kto": "biolog, emigrant z ZSRR",
-        "tekst": "Jako pierwszy opisał katastrofę na Zachodzie. Część ekspertów mu nie wierzyła.{8}{9}{11}"
+        "tekst": "W 1976 roku opisał katastrofę w tygodniku „New Scientist”.{1}{11}{23} Wcześniej na Zachodzie były tylko krótkie wzmianki w gazetach, między innymi w Danii w 1958 roku.{21} Wspominał, że redakcja prosiła go o tekst na dwudzieste urodziny pisma. Nie sądził, że wywoła sensację.{24}"
       },
       {
-        "imie": "Mieszkańcy Korabolki",
+        "imie": "Gulszara Ismagiłowa",
+        "kto": "uczennica z Tatarskiej Karabołki, 11 lat",
+        "tekst": "W dniu wybuchu kopała z klasą ziemniaki. Po kilku dniach kazano dzieciom je zakopać, potem wykopać i zakopać w innym miejscu. O katastrofie dowiedziała się w latach 90., podaje „Chołod”.{1} Kierowała potem wsią i sądziła się z władzami, żeby uznały dzieci z tamtych pól za likwidatorów, czyli ludzi usuwających skutki wypadku. Pisze o tym Current Time.{22}"
+      },
+      {
+        "imie": "Aleksandr Biezmyłow",
+        "kto": "żołnierz z poboru",
+        "tekst": "Wieziono go na Ural sześć dni, tylko nocami. Podpisał, że będzie milczał przez 25 lat. Oczyszczał zakład przez pół roku i nikt mu nie powiedział, jaką dostał dawkę. Za likwidatora uznano go w 1996 roku. Jego wspomnienie wydrukował Kuzniecow.{19}"
+      },
+      {
+        "imie": "Lew Tumerman",
+        "kto": "naukowiec, który widział martwą strefę",
+        "tekst": "Wyjechał do Izraela w 1972 roku, podają Miedwiediew i badacze z Los Alamos.{21}{24} Był zwolennikiem energii jądrowej. Napisał do gazety, żeby nikt nie obwiniał reaktorów, bo zawiniło złe przechowywanie odpadów. Tak przedstawia to Miedwiediew.{24}"
+      },
+      {
+        "imie": "Mieszkańcy Karabołki",
         "kto": "wieś w pasie skażenia",
-        "tekst": "Wieś podzielono. Rosyjską część wysiedlono i zburzono, a tatarską zostawiono.{5}{6}{11}"
-      },
-      {
-        "imie": "Żołnierze i więźniowie",
-        "kto": "sprzątający po wybuchu",
-        "tekst": "Według projektu „Seventeen Moments in Soviet History” żołnierzy wysłano do usuwania skażenia, a więźniów z pobliskich baraków zostawiono na miejscu.{7}"
+        "tekst": "Rosyjską część wysiedlono i zburzono, a tatarską zostawiono.{5}{6}{11} Władze obwodu zapisały jednak w 1959 roku, że przesiedliły także Tatarów. Wieś na kilkadziesiąt lat zniknęła z map, podaje Current Time.{22}"
       }
     ]
   },
   "ocena": {
     "tytul": "Co wiemy na pewno, a co jest sporne",
     "pewne": [
-      "Zbiornik wybuchł, bo zawiodło chłodzenie. Nie był to wybuch jądrowy, tylko chemiczny.{8}{9}{11}",
-      "Do powietrza trafiło około 20 milionów kiurów.{7}{8}{9}",
-      "Władze ZSRR ukrywały katastrofę ponad 30 lat.{8}{9}{10}{11}"
+      "Zbiornik wybuchł, bo zawiodło chłodzenie.{8}{9}{17} Nie był to wybuch jądrowy, tylko chemiczny.{9}{17}{18}",
+      "Władze ZSRR ukrywały katastrofę ponad 30 lat.{8}{10}{19}{22}"
     ],
     "sporne": [
       {
         "pytanie": "Ile osób zginęło?",
-        "odpowiedz": "Nie wiadomo. „Mental Floss” podaje 300 zmarłych w samej Korabolce w ciągu kilku dni.{11} Pozostałe źródła tego nie potwierdzają."
+        "odpowiedz": "Nie wiadomo. „Mental Floss” podaje 300 zmarłych w samej Karabołce w ciągu kilku dni.{11} Naukowcy z Czelabińska nie znaleźli wśród zbadanych mieszkańców ani jednej ostrej choroby popromiennej. Z napromieniowaniem wiążą 26 zgonów na raka w ciągu 50 lat.{17} IChemE przytacza badanie, według którego było 49–55 dodatkowych zgonów, licząc też mieszkańców znad Tieczy.{10}"
+      },
+      {
+        "pytanie": "Co zrobiono z więźniami?",
+        "odpowiedz": "Obok zakładu był łagier. Kate Brown pisze, że więźniów zostawiono na miejscu.{7} Kuzniecow podaje, że wyprowadzono ich pieszo, umyto wodą z węża strażackiego i rozesłano do innych obozów.{19}"
       },
       {
         "pytanie": "Dlaczego milczał też Zachód?",
-        "odpowiedz": "CIA wiedziała o wypadku co najmniej od 1960 roku i nie podała tego do wiadomości. Thomas Rabl uważa, że chroniono w ten sposób własny przemysł jądrowy.{8}{9}"
+        "odpowiedz": "CIA zapisała pogłoski o wypadku już w 1958 roku, podaje The Black Vault.{27} Thomas Rabl pisze, że w 1960 roku miała jasny obraz wydarzeń, ale milczała. Uważa, że chroniono w ten sposób własny przemysł jądrowy.{8}"
+      },
+      {
+        "pytanie": "Kiedy ZSRR się przyznał?",
+        "odpowiedz": "Najczęściej podaje się rok 1989.{10}{19}{22} Radio Wolna Europa twierdzi, że pierwsza wzmianka była już w 1986 roku, w raporcie dla ONZ o Czarnobylu.{3}"
       },
       {
         "pytanie": "Skąd nazwa „katastrofa kysztymska”?",
-        "odpowiedz": "Miasto przy zakładzie było tajne, więc użyto nazwy najbliższego miasta z mapy, Kysztymu.{7}{10}{11}{15}"
+        "odpowiedz": "Miasto przy zakładzie było tajne, więc użyto nazwy najbliższego miasta z mapy, Kysztymu.{7}{10}{15}"
       }
     ]
   },
   "dzis": {
     "tytul": "Dziś",
     "tekst": [
-      "Zakład nadal działa i przerabia zużyte paliwo jądrowe.{3}{4}{11}",
-      "W międzynarodowej skali wypadków ma szósty, przedostatni stopień. Wyżej są tylko Czarnobyl i Fukushima.{10}{11}{15}"
+      "Zakład nadal działa i przerabia zużyte paliwo jądrowe.{3}{4}{11} Najbardziej skażony teren jest rezerwatem przyrody.{13}{17}{20}",
+      "W 2005 roku dyrektorowi Majaka Witalijowi Sadownikowowi postawiono zarzuty za zlewanie odpadów do Tieczy. Rok później objęła go amnestia, podaje Current Time.{22} Wieś Muslumowo nad Tieczą zaczęto przesiedlać dopiero po pół wieku. Źródła podają różne daty: 2006, 2008 albo 2009 rok.{3}{5}{28} Część mieszkańców dostała domy dwa kilometry dalej, pisze Radio Wolna Europa.{3}",
+      "W międzynarodowej skali wypadków katastrofa ma szósty, przedostatni stopień, podają IChemE i „Księga rekordów Guinnessa”.{10}{15} Wyżej są tylko Czarnobyl i Fukushima.{5}{10}{11}"
     ]
   },
   "mapa": {
@@ -241,7 +465,7 @@
     "tekst": "Pokaż na mapie"
   },
   "zrodla": {
-    "wstep": "Najwięcej wiadomo dzięki archiwom otwartym po rozpadzie ZSRR. Teczka korzysta z opracowań historyków i inżynierów. Liczb, które podaje tylko jedno źródło, nie uznaje za pewne.",
+    "wstep": "Najwięcej wiadomo dzięki archiwom otwartym po rozpadzie ZSRR. Teczka korzysta z prac naukowców i historyków, raportów norweskich i samego zakładu oraz reportaży. Kto podaje fakt znany z jednego źródła, jest napisane w zdaniu.",
     "lista": [
       {
         "opis": "„Pierwaja jadiernaja katastrofa SSSR”, magazyn „Chołod”, 2025.",
@@ -274,7 +498,7 @@
         "jezyk": "ang."
       },
       {
-        "opis": "„Kyshtym Nuclear Disaster (1957)”, Seventeen Moments in Soviet History, Michigan State University.",
+        "opis": "K. Brown, „The Kyshtym Explosion”, Seventeen Moments in Soviet History, Michigan State University.",
         "link": "https://soviethistory.msu.edu/1956/kyshtym-explosion/",
         "jezyk": "ang."
       },
@@ -322,7 +546,66 @@
         "opis": "Ecodefense, Heinrich Böll Stiftung Russia, Ałła Slapowska i Alisa Nikulina, 2007, Wikimedia Commons, licencja z podaniem autora.",
         "link": "https://commons.wikimedia.org/wiki/File:Ecodefense_Mayak_Exhibition_37_Techa_Warning_Sign.jpg",
         "jezyk": ""
-      }
+      },
+      {
+        "opis": "A. Aklejew i in., „Consequences of the radiation accident at the Mayak production association in 1957”, „Journal of Radiological Protection” 37, 2017.",
+        "link": "https://dx.doi.org/10.1088/1361-6498/aa7f8d",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„The Kyshtym accident, 29th September 1957”, biuletyn 8/2007 norweskiego urzędu ochrony radiologicznej (PDF).",
+        "link": "https://dsa.no/publikasjoner/straleverninfo-8-2007-the-kyshtym-accident-29th-september-1957/StralevernInfo_8_2007.pdf",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "W. Kuzniecow, „Засекреченная болезнь и борьба за жизнь”, Jekaterynburg 2025 (PDF). Książka na podstawie akt zakładu i wspomnień.",
+        "link": "https://www.bibliongo.ru/images/%D0%BC%D0%BE%D1%8F-%D1%80%D0%BE%D0%B4%D0%B8%D0%BD%D0%B0/%D0%B0%D1%82%D0%BE%D0%BC%D0%B3%D1%80%D0%B0%D0%B4%D1%8B-%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B8/%D1%82%D0%B5%D1%80%D1%80%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D1%8F-%D1%80%D0%BE%D1%81%D0%B0%D1%82%D0%BE%D0%BC%D0%B0/%D0%B2.%D0%BD.-%D0%BA%D1%83%D0%B7%D0%BD%D0%B5%D1%86%D0%BE%D0%B2---%D0%BB%D0%B5%D1%82%D0%BE%D0%BF%D0%B8%D1%81%D0%B5%D1%86-%D1%8F%D0%B4%D0%B5%D1%80%D0%BD%D0%BE%D0%B3%D0%BE-%D1%83%D1%80%D0%B0%D0%BB%D0%B0/26_%D0%BA%D1%83%D0%B7%D0%BD%D0%B5%D1%86%D0%BE%D0%B2-%D0%B2.%D0%BD.-%D0%B7%D0%B0%D1%81%D0%B5%D0%BA%D1%80%D0%B5%D1%87%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F-%D0%B1%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D1%8C-%D0%B8-%D0%B1%D0%BE%D1%80%D1%8C%D0%B1%D0%B0-%D0%B7%D0%B0-%D0%B6%D0%B8%D0%B7%D0%BD%D1%8C_2025.pdf",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "S. Batorszyn, J. Mokrow (Majak), prezentacja na spotkaniu ekspertów Międzynarodowej Agencji Energii Atomowej, Wiedeń 2013 (PDF).",
+        "link": "https://www-pub.iaea.org/iaeameetings/IEM4/Session2/Mokrov.pdf",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "D. Soran, D. Stillman, „An Analysis of the Alleged Kyshtym Disaster”, Los Alamos National Laboratory, 1982 (PDF).",
+        "link": "https://digital.library.unt.edu/ark:/67531/metadc1066827/m2/1/high_res_d/5254763.pdf",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "R. Chisamowa, reportaż z Tatarskiej Karabołki, Current Time i Idel.Realii, 2017.",
+        "link": "https://www.currenttime.tv/a/28769685.html",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "Ż. Miedwiediew, „Two decades of dissidence”, „New Scientist”, 4 listopada 1976, przedruk w Seventeen Moments in Soviet History.",
+        "link": "https://soviethistory.msu.edu/1956/kyshtym-explosion/kyshtym-explosion-texts/medvedev-discloses-the-explosion/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Ż. Miedwiediew, „Атомная катастрофа на Урале”, Yandex Books. Książka z listami Tumermana i Hilla.",
+        "link": "https://books.yandex.ru/books/WN8F0NqO/read-online",
+        "jezyk": "ros."
+      },
+      {
+        "opis": "„Mayak health report”, raport 3/2008 norweskiego urzędu ochrony radiologicznej (PDF).",
+        "link": "https://dsa.no/publikasjoner/stralevernrapport-3-2008-mayak-health-report/StralevernRapport_3_2008.pdf",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "NASA i J. Rieke, zdjęcie satelitarne okolic Majaka z podpisami, Wikimedia Commons, domena publiczna.",
+        "link": "https://commons.wikimedia.org/wiki/File:Satellite_image_map_of_Mayak.jpg",
+        "jezyk": ""
+      },
+      {"opis":"J. Greenewald, omówienie odtajnionego dokumentu amerykańskiego dozoru jądrowego z raportami CIA, The Black Vault, 2024.","link":"https://www.theblackvault.com/documentarchive/declassified-nrc-document-sheds-light-on-kyshtym-nuclear-explosion/","jezyk":"ang."},
+      {"opis":"K. Jacobsen, „Russia's nuclear nightmare flows down radioactive river”, Associated Press w „Concord Monitor”, 29 kwietnia 2016.","link":"https://www.concordmonitor.com/Russia-s-nuclear-nightmare-flows-down-radioactive-river-1834751","jezyk":"ang."}
+    ]
+  },
+  "dokument": {
+    "tytul": "Zorza w gazecie",
+    "opis": "Tak „Czelabinskij raboczij” opisał niebo po wybuchu. Notatka ukazała się 6 października 1957 roku. Cytuje ją Rambler.{14}",
+    "fragmenty": [
+      "„W zeszłą niedzielę wieczorem (…) wielu mieszkańców Czelabińska obserwowało szczególne świecenie gwiaździstego nieba. To dość rzadkie w naszych szerokościach świecenie miało wszystkie cechy zorzy polarnej”."
     ]
   }
 }

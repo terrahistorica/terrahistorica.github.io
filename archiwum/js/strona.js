@@ -1,210 +1,150 @@
-// Archiwum – sterowanie stroną: zakładki, wyszukiwarka, filtry i ich zapis w adresie.
-//   ?q=…        szukane słowa            ?temat=represje,polityka   tematy (klucz = pierwsze słowo z legendy)
-//   ?panstwo=…  państwo                  ?rok=1953                  rok, przy którym jest lista
-//   ?w=<id>     otwarta karta (id dowolnego znacznika wydarzenia)   ?zakladka=teczki        ?teczka=<id>   otwarta teczka
-import { wczytajSpis, wczytajOpisy, opisyGotowe, przygotujOpisy, slowaZapytania, pasuje, esc, liczba, odmiana } from './dane.js';
-import { utworzListe } from './lista.js';
+// Archiwum – sterowanie stroną: zakładki, stan zapisany w adresie, karta wydarzenia i półka.
+// Adres (wszystko nieobowiązkowe):
+//   ?teczka=<id>  ?opracowanie=<id>  ?postac=<id>   otwarty tekst albo karta postaci
+//   ?zakladka=teczki | os | osoby | polka   (bez tego: „Wszystkie wydarzenia”)
+//   Wydarzenia: q, temat=a,b (klucz = pierwsze słowo z legendy), panstwo, od, do, dzien=MM-DD, sort=najnowsze|wazne, widok=mapa, dekada=1940 albo rok=1943 (bez nich: kafelki dekad)
+//   Teczki: rodzaj=teczki|opracowania, czas=do-10|10-25|25-40|40-60|od-60, epoka, watek, kraj
+//   Oś czasu: kraje=Polska,Niemcy  lata=1930-1945
+//   w=<id>  otwarta karta (id dowolnego znacznika wydarzenia)
+import { spis } from './dane.js';
 import { utworzKarte } from './karta.js';
-import { pokazSpisTeczek, utworzCzytnik } from './teczka.js';
+import { utworzSpisTeczek } from './spis-teczek.js';
+import { utworzCzytnik } from './teczka.js';
+import { utworzWydarzenia } from './wydarzenia.js';
+import { utworzOs } from './os.js';
+import { pokazOsoby } from './osoby.js';
+import { utworzPolke } from './polka.js';
+import { przelaczPolke, odswiezGwiazdki } from './pamiec.js';
 
 const $ = s => document.querySelector(s);
-const pole = $('#szukaj'), wyborPanstwa = $('#panstwo'), poleTematow = $('#tematy'), stanWynikow = $('#wynik'), czysc = $('#czysc'), pusto = $('#pusto');
-let D = null, slowa = [], filtrNaLiscie = null, stanOpisow = 'wczytywanie';
-let stan = zAdresu();
+const ZAKLADKI = ['teczki', 'wydarzenia', 'os', 'osoby', 'polka'];
+const TEKSTY = ['teczka', 'opracowanie', 'postac', 'q', 'panstwo', 'dzien', 'sort', 'widok', 'w', 'rodzaj', 'czas', 'epoka', 'watek', 'kraj', 'lata'], LISTY = ['temat', 'kraje'], LICZBY = ['od', 'do', 'dekada', 'rok'];
+let stan = zAdresu(), D = null, wydarzenia = null, os = null;
 
 // ── adres ───────────────────────────────────────────────────────────────────────────────────────────────────────────
 function zAdresu() {
-  const p = new URLSearchParams(location.search);
-  return { teczka: p.get('teczka'), zakladka: p.get('teczka') || p.get('zakladka') === 'teczki' ? 'teczki' : 'wydarzenia', q: p.get('q') ?? '', tematy: (p.get('temat') ?? '').split(',').filter(Boolean), panstwo: p.get('panstwo') ?? '', rok: +p.get('rok') || null, w: p.get('w') };
+  const p = new URLSearchParams(location.search), s = {};
+  for (const k of TEKSTY) s[k] = p.get(k) ?? '';
+  for (const k of LISTY) s[k] = (p.get(k) ?? '').split(',').filter(Boolean);
+  for (const k of LICZBY) s[k] = +p.get(k) || null;
+  s.zakladka = s.teczka || s.opracowanie ? 'teczki' : s.postac ? 'osoby' : ZAKLADKI.includes(p.get('zakladka')) ? p.get('zakladka') : 'wydarzenia';
+  return s;
 }
 function adres(s) {
   const p = new URLSearchParams();
-  if (s.teczka) p.set('teczka', s.teczka);
-  else if (s.zakladka === 'teczki') p.set('zakladka', 'teczki');
-  if (s.q.trim()) p.set('q', s.q.trim());
-  if (s.tematy.length) p.set('temat', s.tematy.join(','));
-  if (s.panstwo) p.set('panstwo', s.panstwo);
-  if (s.rok) p.set('rok', s.rok);
-  if (s.w) p.set('w', s.w);
+  if (!s.teczka && !s.opracowanie && !s.postac && s.zakladka !== 'wydarzenia') p.set('zakladka', s.zakladka);
+  for (const k of TEKSTY) if (s[k]?.trim()) p.set(k, s[k].trim());
+  for (const k of LISTY) if (s[k].length) p.set(k, s[k].join(','));
+  for (const k of LICZBY) if (s[k] && !(k === 'dekada' && s.rok)) p.set(k, s[k]);
   const t = p.toString().replace(/%2C/g, ',');
   return location.pathname + (t ? '?' + t : '');
 }
 /** Zmiana stanu strony; nowy = nowy krok historii (przycisk Wstecz do niego wraca). */
 function zmien(zmiana, { nowy = true, znacznik = null } = {}) {
   stan = { ...stan, ...zmiana };
-  clearTimeout(zapisRoku);
   if (nowy) history.pushState(znacznik, '', adres(stan)); else history.replaceState(history.state, '', adres(stan));
   pokazStan();
 }
 history.scrollRestoration = 'manual';
-addEventListener('popstate', () => { clearTimeout(zapisRoku); stan = zAdresu(); pole.value = stan.q; pokazStan({ doRoku: true, zHistorii: true }); });
+addEventListener('popstate', () => { stan = zAdresu(); pokazStan({ zHistorii: true }); });
 
 // ── zakładki ────────────────────────────────────────────────────────────────────────────────────────────────────────
 const zakladki = [...document.querySelectorAll('[role=tab]')];
-for (const z of zakladki) {
+for (const [i, z] of zakladki.entries()) {
   z.addEventListener('click', () => { if (z.dataset.zakladka !== stan.zakladka) zmien({ zakladka: z.dataset.zakladka }); });
   z.addEventListener('keydown', e => {
-    if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(e.key)) return;
+    const n = { ArrowLeft: i - 1, ArrowRight: i + 1, Home: 0, End: zakladki.length - 1 }[e.key];
+    if (n === undefined) return;
     e.preventDefault();
-    const inna = zakladki.find(x => x !== z);
+    const inna = zakladki.at(n % zakladki.length);
     inna.focus(); inna.click();
   });
 }
 
-// ── teczki ──────────────────────────────────────────────────────────────────────────────────────────────────────────
-const TYTUL = document.title, poleTeczki = $('#teczka'), czytnik = utworzCzytnik(poleTeczki);
-document.querySelector('main').addEventListener('click', e => {
-  const a = e.target.closest('a[data-teczka], a[data-do-teczek]');
+// ── karta wydarzenia ────────────────────────────────────────────────────────────────────────────────────────────────
+const glebokosc = () => history.state?.karta ?? 0;           // ile kart otwarto jedna z drugiej; zamknięcie cofa wszystkie naraz
+const otworz = w => zmien({ w: w.id }, { znacznik: { karta: glebokosc() + 1 } });
+const karta = utworzKarte($('#karta'), {
+  zamknij() { if (glebokosc()) history.go(-glebokosc()); else zmien({ w: '' }, { nowy: false }); },
+  sasiad(w, d) {
+    const lista = stan.zakladka === 'wydarzenia' && wydarzenia?.kolejnosc().includes(w) ? wydarzenia.kolejnosc() : D.wydarzenia;
+    return lista[lista.indexOf(w) + d] ?? null;
+  },
+  przejdz: w => zmien({ w: w.id }, { nowy: false })
+});
+
+// ── odnośniki i gwiazdki w całej stronie ────────────────────────────────────────────────────────────────────────────
+document.addEventListener('click', e => {
+  const g = e.target.closest('.gwiazdka');
+  if (g) { przelaczPolke(g.dataset.polka); odswiezGwiazdki(g.dataset.polka); return; }
+  const a = e.target.closest('a[data-nr], a[data-teczka], a[data-opracowanie], a[data-do-teczek], a[data-postac], a[data-do-osob], a[data-wydarzenie]');
   if (!a || e.ctrlKey || e.metaKey || e.shiftKey || e.button) return;
   e.preventDefault();
-  zmien({ teczka: a.dataset.teczka ?? null, zakladka: 'teczki' });
+  if (a.dataset.nr) otworz(D.wydarzenia[+a.dataset.nr]);
+  else if (a.dataset.wydarzenie) zmien({ w: a.dataset.wydarzenie }, { znacznik: { karta: glebokosc() + 1 } });      // z karty postaci; spis wydarzeń wczyta się dopiero teraz
+  else zmien({ teczka: a.dataset.teczka ?? '', opracowanie: a.dataset.opracowanie ?? '', postac: a.dataset.postac ?? '', zakladka: 'postac' in a.dataset || 'doOsob' in a.dataset ? 'osoby' : 'teczki', w: '' });
 });
-async function pokazTeczke(zHistorii) {
-  const id = stan.teczka;
-  $('.wstep').hidden = !!id; poleTeczki.hidden = !id;
+
+// ── pokazywanie ─────────────────────────────────────────────────────────────────────────────────────────────────────
+const TYTUL = document.title, poleTekstu = $('#teczka'), czytnik = utworzCzytnik(poleTekstu);
+const pokazTeczki = utworzSpisTeczek($('#spis-teczek'), zmiana => zmien(zmiana)), pokazPolke = utworzPolke($('#p-polka'));
+async function pokazTekst(zHistorii) {
+  const id = stan.opracowanie || stan.teczka || stan.postac, rodzaj = stan.opracowanie ? 'opracowanie' : stan.teczka ? 'teczka' : 'postac';
+  $('.wstep').hidden = !!id; poleTekstu.hidden = !id;
   if (id) {
-    const t = await czytnik.otworz(id, zHistorii);
-    if (stan.teczka === id) document.title = t ? `${t.tytul} – Archiwum – Terra Historica` : TYTUL;
-  } else if (document.title !== TYTUL || poleTeczki.firstChild) {
-    czytnik.zamknij(); document.title = TYTUL; scrollTo({ top: 0, behavior: 'instant' });
-  }
-  if (!id && stan.zakladka === 'teczki') pokazSpisTeczek($('#spis-teczek'));
+    const t = await czytnik.otworz(rodzaj, id, zHistorii);
+    if ((stan.opracowanie || stan.teczka || stan.postac) === id) document.title = t ? `${t.tytul ?? t.imie}${rodzaj === 'opracowanie' ? ' – pełne opracowanie' : ''} – Archiwum – Terra Historica` : TYTUL;
+  } else if (poleTekstu.firstChild) { czytnik.zamknij(); document.title = TYTUL; scrollTo({ top: 0, behavior: 'instant' }); }
 }
 
-// ── lista i karta ───────────────────────────────────────────────────────────────────────────────────────────────────
-let zapisRoku = 0;
-const lista = utworzListe({
-  kontener: $('#lista'), pasek: $('#pasek-lat'),
-  zmianaRoku(rok) {                                     // rok w adresie: odświeżenie strony i link wracają w to samo miejsce
-    clearTimeout(zapisRoku);
-    zapisRoku = setTimeout(() => { stan.rok = rok === lista.pierwszyRok() ? null : rok; history.replaceState(history.state, '', adres(stan)); }, 400);
-  }
-});
-const karta = utworzKarte($('#karta'), () => {
-  if (history.state?.karta) history.back();             // kartę otwarto z listy – Wstecz i Zamknij robią to samo
-  else zmien({ w: null }, { nowy: false });
-});
-$('#lista').addEventListener('click', e => {
-  const a = e.target.closest('a[data-nr]');
-  if (!a || e.ctrlKey || e.metaKey || e.shiftKey || e.button) return;
-  e.preventDefault();
-  zmien({ w: D.wydarzenia[+a.dataset.nr].id }, { znacznik: { karta: true } });
-});
-
-// ── filtry ──────────────────────────────────────────────────────────────────────────────────────────────────────────
-let pisanie = 0, noweSzukanie = true;
-pole.addEventListener('focus', () => { noweSzukanie = true; });
-pole.addEventListener('input', () => {
-  clearTimeout(pisanie);
-  pisanie = setTimeout(szukaj, 180);
-});
-function szukaj() {
-  clearTimeout(pisanie);
-  if (pole.value.trim() === stan.q.trim()) return;
-  zmien({ q: pole.value, rok: null }, { nowy: noweSzukanie });     // jedno pisanie = jeden krok historii
-  noweSzukanie = false;
-}
-$('#formularz').addEventListener('submit', e => { e.preventDefault(); szukaj(); });
-wyborPanstwa.addEventListener('change', () => zmien({ panstwo: wyborPanstwa.value, rok: null }));
-poleTematow.addEventListener('click', e => {
-  const k = e.target.closest('button')?.dataset.klucz;
-  if (k) zmien({ tematy: stan.tematy.includes(k) ? stan.tematy.filter(x => x !== k) : [...stan.tematy, k], rok: null });
-});
-function wyczysc() { pole.value = ''; zmien({ q: '', tematy: [], panstwo: '', rok: null }); pole.focus(); }
-czysc.addEventListener('click', wyczysc);
-$('#pusto button').addEventListener('click', wyczysc);
-
-function filtruj() {
-  slowa = slowaZapytania(stan.q, D.wydarzenia);
-  const wybrane = new Set(stan.tematy.map(k => D.tematy.findIndex(t => t.klucz === k)).filter(i => i >= 0));
-  const poSlowach = slowa.length ? D.wydarzenia.filter(w => pasuje(w, slowa)) : D.wydarzenia;
-  const maTemat = w => !wybrane.size || w.tematy.some(t => wybrane.has(t));
-  const maPanstwo = w => !stan.panstwo || w.panstwa.includes(stan.panstwo);
-  // Liczby przy filtrze mówią, ile wyników da jego wybranie razem z pozostałymi filtrami
-  const ileTematow = D.tematy.map(() => 0), ilePanstw = new Map(), wyniki = [];
-  for (const w of poSlowach) {
-    const t = maTemat(w), p = maPanstwo(w);
-    if (p) for (const x of w.tematy) ileTematow[x]++;
-    if (t) for (const x of w.panstwa) ilePanstw.set(x, (ilePanstw.get(x) ?? 0) + 1);
-    if (t && p) wyniki.push(w);
-  }
-  poleTematow.querySelectorAll('button').forEach((b, i) => { b.setAttribute('aria-pressed', wybrane.has(i)); b.lastElementChild.textContent = liczba(ileTematow[i]); b.classList.toggle('zero', !ileTematow[i]); });
-  const wybrany = poleTematow.querySelector('[aria-pressed=true]');                                       // telefon: tematy są w przewijanym rzędzie
-  if (wybrany && !poleTematow.contains(document.activeElement)) poleTematow.scrollLeft = wybrany.offsetLeft - poleTematow.offsetLeft - 16;
-  const nazwy = D.panstwa.filter(p => ilePanstw.has(p) || p === stan.panstwo);
-  if (stan.panstwo && !nazwy.includes(stan.panstwo)) nazwy.unshift(stan.panstwo);
-  wyborPanstwa.innerHTML = '<option value="">Wszystkie państwa</option>' + nazwy.map(p => `<option value="${esc(p)}">${esc(p)} (${liczba(ilePanstw.get(p) ?? 0)})</option>`).join('');
-  wyborPanstwa.value = stan.panstwo;
-  lista.pokaz(wyniki, slowa);
-  const n = wyniki.length;
-  const wTrakcie = !slowa.length || stanOpisow === 'gotowe' ? '' : stanOpisow === 'blad' ? ' (bez opisów – nie udało się ich wczytać)' : ' – opisy jeszcze się wczytują';
-  stanWynikow.textContent = `${liczba(n)} ${odmiana(n, 'wydarzenie', 'wydarzenia', 'wydarzeń')}${wTrakcie}`;
-  czysc.hidden = !(stan.q.trim() || stan.tematy.length || stan.panstwo);
-  pusto.hidden = n > 0 || !!wTrakcie;
-}
-
-function pokazStan({ doRoku = false, zHistorii = false } = {}) {
-  pokazTeczke(zHistorii);
-  if (stan.zakladka === 'wydarzenia') wczytajWydarzenia();
+let poprzednia = null;
+async function pokazStan({ zHistorii = false } = {}) {
+  const zTekstem = !!(stan.teczka || stan.opracowanie || stan.postac), zmianaZakladki = poprzednia !== null && poprzednia !== stan.zakladka;
+  pokazTekst(zHistorii);
   for (const z of zakladki) {
     const ta = z.dataset.zakladka === stan.zakladka;
     z.setAttribute('aria-selected', ta); z.tabIndex = ta ? 0 : -1;
-    $('#' + z.getAttribute('aria-controls')).hidden = !ta || !!stan.teczka;
+    $('#' + z.getAttribute('aria-controls')).hidden = !ta || zTekstem;
+    if (ta && zmianaZakladki && z.parentElement.scrollWidth > z.parentElement.clientWidth) z.scrollIntoView({ block: 'nearest', inline: 'center' });
   }
-  if (!D) return;
-  const filtr = JSON.stringify([stan.q.trim(), stan.tematy, stan.panstwo]), w = stan.w ? D.wgId.get(stan.w) : null;
-  if (filtr !== filtrNaLiscie) {
-    const pierwszyRaz = filtrNaLiscie === null;
-    filtrNaLiscie = filtr;
-    filtruj();
-    if (stan.zakladka === 'wydarzenia') {
-      if (w && pierwszyRaz) lista.pokazWydarzenie(w);
-      else if (stan.rok && (doRoku || pierwszyRaz)) lista.skocz(stan.rok);
-      else if (!pierwszyRaz) naPoczatekListy();
-    }
+  if (zmianaZakladki && !zTekstem) scrollTo({ top: 0, behavior: 'instant' });
+  if (stan.zakladka === 'teczki' && !zTekstem) pokazTeczki(stan);
+  if (stan.zakladka === 'osoby' && !zTekstem) pokazOsoby($('#p-osoby'));
+  if (stan.zakladka === 'polka' && poprzednia !== 'polka') pokazPolke();
+  poprzednia = stan.zakladka;
+
+  if (!stan.w) karta.zamknij();
+  if (!stan.w && !['wydarzenia', 'os'].includes(stan.zakladka)) return;
+  if (!D && !(await wczytaj())) return;                      // duży spis wydarzeń tylko wtedy, gdy jest potrzebny
+  const w = stan.w ? D.wgId.get(stan.w) : null;
+  if (stan.zakladka === 'wydarzenia') {
+    wydarzenia ??= utworzWydarzenia(D, { stan: () => stan, zmien, otworz });
+    wydarzenia.pokaz(!zTekstem, w);
   }
-  if (w) karta.otworz(w, slowa); else karta.zamknij();
-}
-// Po zmianie filtra: gdy lista jest przewinięta, wróć do jej początku (filtry i pierwszy wynik na ekranie)
-function naPoczatekListy() {
-  const y = $('#filtry').getBoundingClientRect().top + scrollY - 12;
-  if (scrollY > y) window.scrollTo({ top: y, behavior: 'instant' });
+  if (stan.zakladka === 'os') (os ??= utworzOs($('#p-os'), D, { zmien }))(stan);
+  if (w) karta.otworz(w, stan.zakladka === 'wydarzenia' ? wydarzenia.slowa() : [], D); else karta.zamknij();
 }
 
-// ── start ───────────────────────────────────────────────────────────────────────────────────────────────────────────
-let wczytano = false;
-async function wczytajWydarzenia() {                                     // dopiero gdy ta zakładka jest potrzebna (teczki nie czekają na spis)
-  if (wczytano) return;
-  wczytano = true;
-  try {
-    // Czcionki przed listą: doczytane później zmieniłyby wysokość wierszy i lista stanęłaby obok roku z adresu
+let wczytywanie = null;
+function wczytaj() {
+  return (wczytywanie ??= (async () => {
+    // Czcionki przed listą: doczytane później zmieniłyby wysokość wierszy
     const czcionki = Promise.all(['16px "DM Sans"', '16px "Lora"'].map(f => document.fonts.load(f, 'aąłó'))).catch(() => {});
-    D = await wczytajSpis();
-    await Promise.race([czcionki, new Promise(r => setTimeout(r, 1500))]);
-    const S = window.MojaMapaSymbole.symbole;
-    $('#symbole').innerHTML = D.symbole.map((k, i) => `<symbol id="s${i}" viewBox="0 0 24 24" overflow="visible"><g class="sz-rys">${S[k]?.rysunek ?? '<circle cx="12" cy="12" r="6.5"/>'}</g></symbol>`).join('');
-    D.panstwa = [...new Set(D.wydarzenia.flatMap(w => w.panstwa))].sort((a, b) => a.localeCompare(b, 'pl'));
-    poleTematow.innerHTML = D.tematy.map(t => `<button type="button" data-klucz="${t.klucz}" aria-pressed="false" title="${esc(t.opis)}"><i style="background:${t.kolor}"></i><span class="temat-nazwa">${esc(t.nazwa)}</span><span class="ile"></span></button>`).join('');
-    lista.ustawLata(D.wydarzenia[0].rok, D.wydarzenia.at(-1).rok);
-    document.body.classList.add('gotowe');
-    pokazStan();
-  } catch (e) {
-    console.error(e);
-    stanWynikow.textContent = location.protocol === 'file:' ? 'Strona działa tylko przez Live Server albo w internecie – otwarta wprost z dysku nie wczyta danych.' : 'Nie udało się wczytać spisu wydarzeń. Odśwież stronę.';
-  }
-  if (D) {
     try {
-      await wczytajOpisy();
-      await przygotujOpisy(D.wydarzenia);
-      stanOpisow = 'gotowe';
-    } catch (e) { console.warn('Opisy:', e.message); stanOpisow = 'blad'; }
-    if (stan.q.trim()) {                                                 // wyniki z opisów dochodzą do już widocznych
-      const rok = scrollY > $('#filtry').offsetTop ? lista.rok() : null;
-      filtruj();
-      if (rok) lista.skocz(rok);
+      const d = await spis();
+      await Promise.race([czcionki, new Promise(r => setTimeout(r, 1500))]);
+      D = d;
+      return true;
+    } catch (e) {
+      console.error(e);
+      wczytywanie = null;
+      const blad = location.protocol === 'file:' ? 'Strona działa tylko przez Live Server albo w internecie – otwarta wprost z dysku nie wczyta danych.' : 'Nie udało się wczytać spisu wydarzeń. Odśwież stronę.';
+      $('#wynik').textContent = blad;
+      if (stan.zakladka === 'os') $('#p-os').innerHTML = `<p class="tt-pusto">${blad}</p>`;
+      return false;
     }
-  }
+  })());
 }
 
-pole.value = stan.q;
+$('#szukaj').value = stan.q;
 pokazStan({ zHistorii: true });

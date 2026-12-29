@@ -76,6 +76,21 @@
    "nr": 15,
    "opis": "G. Cygonik, „2,5 minuty – historia operacji »Góral«”, „Rzeczpospolita”, 2026 (część dostępna bez opłat).",
    "link": "https://historia.rp.pl/historia-polski/art44371141-2-5-minuty-historia-operacji-goral"
+  },
+  {
+   "nr": 16,
+   "opis": "A. Jeżewski, „Warszawa na starej fotografii”, 1960, Wikimedia Commons, domena publiczna.",
+   "link": "https://commons.wikimedia.org/wiki/File:Ulica_Senatorska_w_kierunku_placu_Teatralnego_przed_1939.jpg"
+  },
+  {
+   "nr": 17,
+   "opis": "D. Czarnecka, „Sprawa Stanisława Gustawa Jastera ps. »Hel« w historiografii”, Instytut Pamięci Narodowej.",
+   "link": "https://ipn.gov.pl/download/1/1243381/JasterHel.pdf"
+  },
+  {
+   "nr": 18,
+   "opis": "„Akcja »Góral«, czyli jak uprowadzić 100 milionów złotych”, Polskie Radio.",
+   "link": "http://www.polskieradio.pl/39/156/Artykul/1487462,Akcja-Goral-jak-uprowadzic-100-milionow"
   }
  ],
  "fakty": [
@@ -1663,6 +1678,44 @@
     }
    ],
    "rozbieznosc": "Opis samej tablicy."
+  },
+  {
+   "fakt": "W kościele aresztowano łącznie 89 osób.",
+   "dowody": [
+    {
+     "zrodlo": 17,
+     "cytat": "Aresztowani w kościele, w sumie 89 osób, zostali przewiezieni bezpośrednio na Pawiak"
+    }
+   ],
+   "uwaga": "Mniej niż 3 źródła: w tekście teczki podano, kto tak twierdzi."
+  },
+  {
+   "fakt": "Po napadzie kilka osób trafiło na Pawiak.",
+   "dowody": [
+    {
+     "zrodlo": 13,
+     "cytat": "Kilka osób trafiło na Pawiak"
+    },
+    {
+     "zrodlo": 18,
+     "cytat": "Urządzono łapanki, kilka osób trafiło na Pawiak"
+    }
+   ],
+   "uwaga": "Mniej niż 3 źródła: w tekście teczki podano, kto tak twierdzi."
+  },
+  {
+   "fakt": "Kleczkowski został zastępcą po nieudanej próbie.",
+   "dowody": [
+    {
+     "zrodlo": 5,
+     "cytat": "dowództwo akcji przekazano Kiźnemu. Kleczkowski został jego zastępcą"
+    },
+    {
+     "zrodlo": 3,
+     "cytat": "„Jurek” został jego zastępcą"
+    }
+   ],
+   "uwaga": "Mniej niż 3 źródła: w tekście teczki podano, kto tak twierdzi."
   }
  ]
 }

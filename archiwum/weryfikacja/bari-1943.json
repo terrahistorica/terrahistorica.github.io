@@ -61,6 +61,56 @@
    "nr": 12,
    "opis": "„Bari 1943, il colpo di coda di Hitler e il segreto di Churchill”, agencja AGI, 2023.",
    "link": "https://www.agi.it/cultura/news/2023-12-06/storia-bombardamento-bari-colpo-coda-hitler-segreto-churchill-24324341/"
+  },
+  {
+   "nr": 13,
+   "opis": "Narodowe Archiwum Cyfrowe, sygn. 2-2443, Wikimedia Commons, domena publiczna.",
+   "link": "https://commons.wikimedia.org/wiki/File:Atak_lotniczy_na_flot%C4%99_w_Bari_(2-2443).jpg"
+  },
+  {
+   "nr": 14,
+   "opis": "Narodowe Archiwum Cyfrowe, sygn. 2-2442, Wikimedia Commons, domena publiczna.",
+   "link": "https://commons.wikimedia.org/wiki/File:Atak_lotniczy_na_flot%C4%99_w_Bari_(2-2442).jpg"
+  },
+  {
+   "nr": 15,
+   "opis": "S. Alexander, raporty z 1943 i 1944 r., depesza sztabu alianckiego i oświadczenie F. D. Roosevelta z 8 czerwca 1943 r., skany i odpisy w pakiecie „The Bari Incident”, National History Day i American Battle Monuments Commission (PDF).",
+   "link": "https://nhd.org/sites/default/files/The%20Bari%20Incident%20-%20Lesson%20Plan.pdf"
+  },
+  {
+   "nr": 16,
+   "opis": "Raport okrętu USS „Aroostook”, 5 grudnia 1943 r., skan z archiwum NARA w tym samym pakiecie (PDF).",
+   "link": "https://nhd.org/sites/default/files/The%20Bari%20Incident%20-%20Lesson%20Plan.pdf"
+  },
+  {
+   "nr": 17,
+   "opis": "G. Southern, „Poisonous Inferno”, 2002, fragmenty w tym samym pakiecie (PDF).",
+   "link": "https://nhd.org/sites/default/files/The%20Bari%20Incident%20-%20Lesson%20Plan.pdf"
+  },
+  {
+   "nr": 18,
+   "opis": "„Veterans at Risk”, amerykański Instytut Medycyny, 1993, fragment w tym samym pakiecie (PDF).",
+   "link": "https://nhd.org/sites/default/files/The%20Bari%20Incident%20-%20Lesson%20Plan.pdf"
+  },
+  {
+   "nr": 19,
+   "opis": "„Naval Armed Guard at Bari, Italy”, Naval History and Heritage Command; opis z 1946 r. i wyciąg z oficjalnej historii medycznej armii USA (C. M. Wiltse).",
+   "link": "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/n/naval-armed-guard-service-in-world-war-ii/naval-armed-guard-at-bari-italy.html"
+  },
+  {
+   "nr": 20,
+   "opis": "J. Conant, „The Bombing and the Breakthrough”, „Smithsonian Magazine”, 2020.",
+   "link": "https://www.smithsonianmag.com/history/bombing-and-breakthrough-180975505/"
+  },
+  {
+   "nr": 21,
+   "opis": "Komunikat o broni chemicznej w południowym Adriatyku, kongres CIESM, Monako 2001.",
+   "link": "https://ciesm.org/online/archives/abstracts/pdf/36/CIESM_Congress_2001_Monaco_article_0105.htm"
+  },
+  {
+   "nr": 22,
+   "opis": "Projekt R.E.D.C.O.D., Komisja Europejska.",
+   "link": "https://civil-protection-humanitarian-aid.ec.europa.eu/funding-evaluations/financing-civil-protection/prevention-and-preparedness-projects-civil-protection/overview-past-track-i-and-track-ii-projects/redcod-research-environmental-damage-caused-chemical-ordnance-dumped-sea-ongoing-project_en"
   }
  ],
  "fakty": [
@@ -95,16 +145,16 @@
      "cytat": "105 bombers take off with Bari as their target"
     },
     {
+     "zrodlo": 9,
+     "cytat": "105 Ju-88 bombers"
+    },
+    {
      "zrodlo": 11,
      "cytat": "surprised the port at Bari"
     },
     {
      "zrodlo": 12,
      "cytat": "88 bombardieri Junkers Ju-88 della Luftwaffe"
-    },
-    {
-     "zrodlo": 9,
-     "cytat": "105 Ju-88 bombers"
     }
    ]
   },
@@ -121,16 +171,16 @@
      "cytat": "loaded with 2000 100-1b mustard gas bombs"
     },
     {
+     "zrodlo": 10,
+     "cytat": "100 tons of mustard gas bombs"
+    },
+    {
      "zrodlo": 11,
      "cytat": "secretly carrying 2,000 lethal mustard gas bombs"
     },
     {
      "zrodlo": 12,
      "cytat": "nelle stive portava duemila bombe M47A1"
-    },
-    {
-     "zrodlo": 10,
-     "cytat": "100 tons of mustard gas bombs"
     }
    ]
   },
@@ -149,6 +199,93 @@
     {
      "zrodlo": 12,
      "cytat": "Parte del carico era fuoriuscito disperdendosi nell’aria"
+    },
+    {
+     "zrodlo": 18,
+     "cytat": "causing liquid mustard to spill out into water already heavily contaminated with an oily slick … poisoned by a cloud of sulfur mustard vapor that blew over the city"
+    }
+   ]
+  },
+  {
+   "gdzie": "Zapas na wszelki wypadek",
+   "fakt": "Alianci boją się, że Hitler użyje gazu. Prezydent USA Franklin Delano Roosevelt zapowiada, że Ameryka nie zrobi tego pierwsza, ale odpowie tym samym.",
+   "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "The allies feared that Hitler could use poison gas … President Roosevelt pledged that the US would reply in kind if the Germans used poison gas first"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "he pledged that the United States would reply in kind if the enemy dared to use such weapons first"
+    },
+    {
+     "zrodlo": 15,
+     "cytat": "we shall under no circumstances resort to the use of such weapons unless they are first used by our enemies … Any use of gas by any Axis power, therefore, will immediately be followed by the fullest possible retaliation"
+    }
+   ]
+  },
+  {
+   "gdzie": "Zapas na wszelki wypadek",
+   "fakt": "W Baltimore na statek „John Harvey” trafiają bomby z gazem musztardowym, czyli iperytem.",
+   "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "loaded with two thousand M41-A1 100 lb mustard bombs at the Baltimore cargo port"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "loaded in Baltimore with the express permission of the White House"
+    },
+    {
+     "zrodlo": 18,
+     "cytat": "had been loaded on the merchant marine ship S.S. John Harvey before it had sailed from Baltimore to Bari"
+    }
+   ]
+  },
+  {
+   "gdzie": "Zapas na wszelki wypadek",
+   "fakt": "Mają czekać na wypadek, gdyby Niemcy pierwsi użyli gazu.",
+   "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "to be held in reserve"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "to be used only if the Germans resorted to chemical warfare"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "for possible retaliatory action by the Allies"
+    }
+   ]
+  },
+  {
+   "gdzie": "Zapas na wszelki wypadek",
+   "fakt": "Iperyt parzy skórę, oczy i płuca.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "Mustard gas is a compound that can burn your eyes, blister your skin, and damage your lungs"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "burns and blisters, temporary blindness, swollen genitals and irritated respiratory systems"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "Mustard is a blister gas that irritates the respiratory system and produces burns and raw ulcers on the skin"
+    }
+   ]
+  },
+  {
+   "gdzie": "Zapas na wszelki wypadek",
+   "fakt": "W zwykłej temperaturze jest cieczą, wyjaśnia „Smithsonian”.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 20,
+     "cytat": "all three agents were liquids at room temperature"
     }
    ]
   },
@@ -161,30 +298,30 @@
      "cytat": "From Oran, it proceeded in convoy to Augusta, Sicily and then to Bari"
     },
     {
-     "zrodlo": 12,
-     "cytat": "aveva fatto tappa ad Augusta, in Sicilia"
-    },
-    {
      "zrodlo": 10,
      "cytat": "After a stop at Oran, Algeria, the ship sailed to Augusta, Sicily, before proceeding to Bari"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "aveva fatto tappa ad Augusta, in Sicilia"
     }
    ]
   },
   {
    "gdzie": "Tajny ładunek",
-   "fakt": "Bomby mają czekać na wypadek, gdyby Niemcy pierwsi użyli gazu.",
+   "fakt": "Bomb pilnuje kilku żołnierzy z jednostki chemicznej.",
    "dowody": [
     {
-     "zrodlo": 7,
-     "cytat": "to be held in reserve"
-    },
-    {
-     "zrodlo": 11,
-     "cytat": "for possible retaliatory action by the Allies"
+     "zrodlo": 8,
+     "cytat": "the men of the 701st Chemical Maintenance Company who were on board"
     },
     {
      "zrodlo": 10,
-     "cytat": "to be used only if the Germans resorted to chemical warfare"
+     "cytat": "1st Lt. Howard D. Beckstrom of the 701st Chemical Maintenance Company was on board, along with a detachment of six men"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "Beckstrom’s soldiers, who regularly checked for cracks in the bomb casings"
     }
    ]
   },
@@ -197,12 +334,23 @@
      "cytat": "few people knew of the mustard gas on board, the John Harvey was not given priority to unload"
     },
     {
-     "zrodlo": 11,
-     "cytat": "were among the few who knew of the John Harvey"
-    },
-    {
      "zrodlo": 10,
      "cytat": "The poison gas shipment was shrouded in official secrecy"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "were among the few who knew of the John Harvey"
+    }
+   ]
+  },
+  {
+   "gdzie": "Tajny ładunek",
+   "fakt": "Kapitan Elwin Knowles próbuje przyspieszyć rozładunek, ale nie może powiedzieć dlaczego. O gazie nie powiadomiono go oficjalnie, pisze HistoryNet.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 10,
+     "cytat": "Even Knowles was not formally informed about the lethal cargo … Captain Knowles tried vainly to get British port officials to speed things up … he was gagged by the secrecy"
     }
    ]
   },
@@ -215,16 +363,45 @@
      "cytat": "German reconnaissance had revealed that very little air raid precautions were taken at Bari"
     },
     {
-     "zrodlo": 11,
-     "cytat": "After a week of reconnaissance"
-    },
-    {
      "zrodlo": 9,
      "cytat": "counted the Allied ships in port"
     },
     {
      "zrodlo": 10,
      "cytat": "reconnaissance plane over the port of Bari"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "After a week of reconnaissance"
+    }
+   ]
+  },
+  {
+   "gdzie": "„Osobista zniewaga”",
+   "fakt": "Jest ich co najmniej trzydzieści.",
+   "dowody": [
+    {
+     "zrodlo": 4,
+     "cytat": "That night’s raid surprised 30 Allied transports"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "at least 30 Allied ships were crowded into the harbor"
+    },
+    {
+     "zrodlo": 20,
+     "cytat": "some 30 Allied ships were crammed into the harbor"
+    }
+   ]
+  },
+  {
+   "gdzie": "„Osobista zniewaga”",
+   "fakt": "W raporcie okrętu „Aroostook” podano nawet 38–40.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 16,
+     "cytat": "thirty-eight (38) to forty (40) ships"
     }
    ]
   },
@@ -233,38 +410,169 @@
    "fakt": "Tego samego dnia brytyjski marszałek lotnictwa Arthur Coningham zapewnił dziennikarzy, że Luftwaffe nie jest już groźna. Atak uznałby za osobistą zniewagę.",
    "dowody": [
     {
-     "zrodlo": 9,
-     "cytat": "I would regard it as a personal affront and insult"
-    },
-    {
-     "zrodlo": 10,
-     "cytat": "I would regard it as a pe"
+     "zrodlo": 1,
+     "cytat": "regard it as a personal affront"
     },
     {
      "zrodlo": 3,
      "cytat": "I would consider it as a personal insult"
     },
     {
-     "zrodlo": 1,
-     "cytat": "regard it as a personal affront"
+     "zrodlo": 9,
+     "cytat": "I would regard it as a personal affront and insult"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "I would regard it as a pe"
+    }
+   ]
+  },
+  {
+   "gdzie": "„Osobista zniewaga”",
+   "fakt": "Obrona portu jest słaba.",
+   "dowody": [
+    {
+     "zrodlo": 3,
+     "cytat": "Bari had inadequate air defences"
+    },
+    {
+     "zrodlo": 4,
+     "cytat": "which had only rudimentary anti-aircraft defenses"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "very little air raid precautions were taken at Bari"
+    }
+   ]
+  },
+  {
+   "gdzie": "„Osobista zniewaga”",
+   "fakt": "Główny radar nie działa, a w mieście jest tylko jeden lekki oddział przeciwlotniczy, podaje Warfare History Network.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 11,
+     "cytat": "The main radar station for Bari’s antiaircraft defenses, operated by the American 548th Mobile Signals Unit was out of service … only one light antiaircraft unit was located in Bari"
+    }
+   ]
+  },
+  {
+   "gdzie": "Bombowce nad Adriatykiem",
+   "fakt": "Atak na Bari podsunął feldmarszałek Wolfram von Richthofen. Chciał opóźnić marsz brytyjskiej 8. Armii i naloty amerykańskich bombowców z Foggii, pisze HistoryNet.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 10,
+     "cytat": "who suggested Bari as an alternative … the British Eighth Army’s advance might be slowed and the nascent Fifteenth Air Force’s bomber offensive delayed"
+    }
+   ]
+  },
+  {
+   "gdzie": "Bombowce nad Adriatykiem",
+   "fakt": "Startuje 105 samolotów Ju 88.",
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "105 bombers take off with Bari as their target"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "105 Ju-88 bombers led by Oberleutnant Gustav Teuber"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "there were only 105 Ju-88s available for the mission"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "a strike force of 105 twin-engine Junkers Ju-88 bombers"
+    }
+   ]
+  },
+  {
+   "gdzie": "Bombowce nad Adriatykiem",
+   "fakt": "Lecą nad Adriatyk i nadlatują nisko od strony morza.",
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "They flew east out to sea and then south until level with Bari, then headed west at an altitude of 50 feet"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "swung west far out over the Adriatic Sea and headed straight for Bari … nosed his plane down to wave-top level"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "fly their twin-engine bombers east to the Adriatic, then swing south and west … the Ju-88s would come in low"
+    }
+   ]
+  },
+  {
+   "gdzie": "Bombowce nad Adriatykiem",
+   "fakt": "Zrzucają paski folii, żeby zmylić radary.",
+   "dowody": [
+    {
+     "zrodlo": 10,
+     "cytat": "Duppel, thin strips of tinfoil cut to various lengths"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "had dropped Düppel, aluminum strips"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "l’accecamento dei radar con migliaia di striscioline di stagnola"
     }
    ]
   },
   {
    "gdzie": "Dwadzieścia minut",
-   "fakt": "Bombowce nadlatują nisko od strony morza.",
+   "fakt": "Nad portem rozbłyskują flary.",
    "dowody": [
     {
-     "zrodlo": 7,
-     "cytat": "The planes flew in from the east"
+     "zrodlo": 8,
+     "cytat": "illuminated the target area with parachute flares"
     },
     {
-     "zrodlo": 8,
-     "cytat": "They flew east out to sea and then south until level with Bari, then headed west"
+     "zrodlo": 10,
+     "cytat": "The German flares gave sailors the first inkling of the impending attack"
     },
+    {
+     "zrodlo": 11,
+     "cytat": "dropping parachute flares to illuminate targets"
+    },
+    {
+     "zrodlo": 17,
+     "cytat": "followed by a single flare which illuminated the harbor and then several more"
+    }
+   ]
+  },
+  {
+   "gdzie": "Dwadzieścia minut",
+   "fakt": "Lampy na nabrzeżu palą się jeszcze 13 minut po pierwszej bombie, zgłosił oficer ze statku „Louis Hennepin”.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 19,
+     "cytat": "lights along the dock stayed on for 13 minutes after the first bomb dropped"
+    }
+   ]
+  },
+  {
+   "gdzie": "Dwadzieścia minut",
+   "fakt": "Pierwsze bomby spadają na miasto, następne na port.",
+   "dowody": [
     {
      "zrodlo": 9,
-     "cytat": "far out over the Adriatic Sea and headed straight for Bari"
+     "cytat": "The first bomb explosions were off target and hit in the city"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "The first bombs hit the city proper"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "The first bombs hit the city, but soon Luftwaffe bombers swarmed over the harbor"
     }
    ]
   },
@@ -292,7 +600,58 @@
   },
   {
    "gdzie": "Dwadzieścia minut",
-   "fakt": "„John Harvey” eksploduje. Ginie cała załoga i żołnierze, którzy znali ładunek.",
+   "fakt": "Po około dwudziestu minutach jest po nalocie.",
+   "dowody": [
+    {
+     "zrodlo": 10,
+     "cytat": "The German raid began at 7:30 p.m. and ended 20 minutes later"
+    },
+    {
+     "zrodlo": 15,
+     "cytat": "The raid began at 1930 hours and was over by 1950"
+    },
+    {
+     "zrodlo": 20,
+     "cytat": "The raid lasted less than 20 minutes"
+    }
+   ]
+  },
+  {
+   "gdzie": "Dwadzieścia minut",
+   "fakt": "Antonio Virno, pracownik wojskowej stołówki, skacze do morza i chowa się za skałami. „Widziałem piekło, gdy miałem 17 lat”, cytuje go agencja AGI.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 12,
+     "cytat": "Antonio Virno era un giovane che lavorava per gli inglesi alla mensa militare. Aveva appena fatto in tempo a tuffarsi in mare e a mettersi al riparo degli scogli … Ho visto l'inferno a 17 anni"
+    }
+   ]
+  },
+  {
+   "gdzie": "„Nikt nie wiedział”",
+   "fakt": "„John Harvey” nie zostaje trafiony bombą. Zapala się od pożarów w porcie i eksploduje.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "which didn’t take a direct hit, caught fire and exploded"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "remained intact sustaining no direct bomb damage but caught fire when showered by flaming debris"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "had sustained no direct bomb damage. Nevertheless, she had caught fire"
+    },
+    {
+     "zrodlo": 15,
+     "cytat": "The John Harvey was not hit during the air raid … the second of which blew up the Harvey"
+    }
+   ]
+  },
+  {
+   "gdzie": "„Nikt nie wiedział”",
+   "fakt": "Ginie każdy, kto był na pokładzie, także żołnierze, którzy znali ładunek.",
    "dowody": [
     {
      "zrodlo": 7,
@@ -300,11 +659,88 @@
     },
     {
      "zrodlo": 8,
-     "cytat": "no one survived to warn about the cargo"
+     "cytat": "killed all the ship’s personnel, including the men of the 701st Chemical Maintenance Company"
     },
     {
      "zrodlo": 11,
      "cytat": "instantly killing everyone aboard"
+    }
+   ]
+  },
+  {
+   "gdzie": "„Nikt nie wiedział”",
+   "fakt": "Mieszkańcy starego miasta uciekali przed ogniem w stronę portu. Wielu stało na brzegu w chwili wybuchu, podaje „American Heritage”.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "Many of them reached the edge of the harbor moments before the flames on the John Harvey reached the cargo"
+    }
+   ]
+  },
+  {
+   "gdzie": "„Nikt nie wiedział”",
+   "fakt": "James Cahill z załogi „John Harvey” był wtedy na lądzie. Według tego samego pisma brytyjski major spytał go o ładunek. „Nikt nie wiedział. To była wielka tajemnica”, odpowiedział.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "a member of the ship’s crew who had been on shore leave … Nobody knew. It was a big secret."
+    }
+   ]
+  },
+  {
+   "gdzie": "Na końcu mola",
+   "fakt": "Marynarze z „John Bascom” docierają na koniec mola i wzywają pomocy.",
+   "dowody": [
+    {
+     "zrodlo": 10,
+     "cytat": "managed to reach the tip of the east jetty"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "retreat to the end of the pier"
+    },
+    {
+     "zrodlo": 19,
+     "cytat": "He dispatched a signalman to the end of the jetty to signal for help"
+    }
+   ]
+  },
+  {
+   "gdzie": "Na końcu mola",
+   "fakt": "Jeden z nich, chorąży Kay Vesole, mówi: „Czuję czosnek”. Nie wie, że tak pachnie iperyt, pisze HistoryNet.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 10,
+     "cytat": "I smell garlic,’ he said, without realizing the implications of his remark"
+    }
+   ]
+  },
+  {
+   "gdzie": "Na końcu mola",
+   "fakt": "Drogę do miasta odcina im ogień. Zabiera ich dopiero łódź z amerykańskiego tankowca „Pumper”, podają HistoryNet i Warfare History Network.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 10,
+     "cytat": "A sea of flames cut Heitmann and his men off … A launch dispatched from Pumper rescued Captain Heitmann and the other John Bascom survivors"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "Flames from the row of exploding ships lining the pier barred their only escape route … the USS Pumper, an American tanker moored near the Molo San Cataldo, had launched its whaleboat"
+    }
+   ]
+  },
+  {
+   "gdzie": "Na końcu mola",
+   "fakt": "Dwaj ludzie z brytyjskiego kutra torpedowego wchodzą na płonący statek. Piłką do metalu tną rurę, która uwięziła nogę marynarza, i uwalniają go. Opisuje to Warfare History Network.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 11,
+     "cytat": "Two crewmen aboard MTB 243 … boarded a cargo ship to attend to another sailor whose leg was trapped … used a hacksaw to slowly carve off pieces of the pipe to finally free the sailor"
     }
    ]
   },
@@ -321,18 +757,76 @@
      "cytat": "those covered with oil were not cleaned immediately"
     },
     {
-     "zrodlo": 11,
-     "cytat": "wrapped in blankets and given hot tea"
-    },
-    {
      "zrodlo": 9,
      "cytat": "mysterious malady"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "wrapped in blankets and given hot tea"
     }
    ]
   },
   {
    "gdzie": "Zapach czosnku",
-   "fakt": "Potem pojawiają się pęcherze, ból oczu i kłopoty z oddychaniem.",
+   "fakt": "Ci bez widocznych ran dostają koce i gorącą herbatę.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "blankets to keep them warm, a shot of morphine, and some hot, strong, sweet tea"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "were wrapped in blankets and given hot tea"
+    },
+    {
+     "zrodlo": 15,
+     "cytat": "the casualties were wrapped in blankets and given warm tea"
+    },
+    {
+     "zrodlo": 19,
+     "cytat": "casualties covered with oil but showing no physical damage"
+    }
+   ]
+  },
+  {
+   "gdzie": "Zapach czosnku",
+   "fakt": "W mokrych ubraniach czekają na pomoc 12, a nawet 24 godziny, zapisał potem lekarz Stewart Alexander.",
+   "dowody": [
+    {
+     "zrodlo": 15,
+     "cytat": "left wrapped up in blankets for as long as 12 or even 24 hours"
+    },
+    {
+     "zrodlo": 19,
+     "cytat": "left as they were for twelve to twenty-four hours"
+    },
+    {
+     "zrodlo": 20,
+     "cytat": "they had waited for as long as 12 and even 24 hours before receiving treatment"
+    }
+   ]
+  },
+  {
+   "gdzie": "Zapach czosnku",
+   "fakt": "Kto sam zmył z siebie ropę, wychodzi z tego niemal bez szwanku.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "those who had washed the slime from the harbor waters off their bodies and put on clean clothes had no burns at all"
+    },
+    {
+     "zrodlo": 15,
+     "cytat": "cleaned all the oil from themselves promptly that night. These individuals sustained only minor burns"
+    },
+    {
+     "zrodlo": 20,
+     "cytat": "wipe off the oily mixture that first night sustained only minor injuries"
+    }
+   ]
+  },
+  {
+   "gdzie": "Choroba bez nazwy",
+   "fakt": "Stopniowo pojawiają się pęcherze, ból oczu i kłopoty z oddychaniem.",
    "dowody": [
     {
      "zrodlo": 7,
@@ -340,15 +834,59 @@
     },
     {
      "zrodlo": 8,
-     "cytat": "Many developed blisters"
+     "cytat": "Many developed blisters … Some also suffered with respiratory trouble"
     },
     {
      "zrodlo": 11,
-     "cytat": "Men began to develop painful blisters"
+     "cytat": "patients began exhibiting skin blisters and mysterious burns. Many of them complained about burning eyes and vision loss"
     },
     {
      "zrodlo": 12,
      "cytat": "problemi respiratori e strane vescicole sulla pelle"
+    }
+   ]
+  },
+  {
+   "gdzie": "Choroba bez nazwy",
+   "fakt": "Pierwszy chory umiera 18 godzin po nalocie.",
+   "dowody": [
+    {
+     "zrodlo": 15,
+     "cytat": "The first death occurred 18 hours after exposure"
+    },
+    {
+     "zrodlo": 19,
+     "cytat": "The first deaths occurred without warning 18 hours after exposure"
+    },
+    {
+     "zrodlo": 20,
+     "cytat": "The first unexplained death occurred 18 hours after the attack"
+    }
+   ]
+  },
+  {
+   "gdzie": "Choroba bez nazwy",
+   "fakt": "Niszczyciel „Bicester” płynie z rozbitkami do Tarentu. Część załogi, która ich ratowała, traci wzrok. Piszą o tym Warfare History Network i amerykański Instytut Medycyny.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 11,
+     "cytat": "after taking many survivors aboard, were ordered to sail for Taranto … some went blind"
+    },
+    {
+     "zrodlo": 18,
+     "cytat": "had pulled 30 men from the water in a rescue effort. By the next day, the officers and crew of the Bistera were blinded"
+    }
+   ]
+  },
+  {
+   "gdzie": "Choroba bez nazwy",
+   "fakt": "W jednym ze szpitali krąży pogłoska o gazie. Zaprzecza jej nieznany oficer marynarki, podaje raport Alexandra.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 15,
+     "cytat": "A rumor had been heard at one hospital of this possibility, but it was authoritatively denied by an unknown naval officer"
     }
    ]
   },
@@ -361,17 +899,71 @@
      "cytat": "Lieutenant Colonel Stewart F. Alexander was finally able to confirm that the casualties were caused by mustard exposure"
     },
     {
-     "zrodlo": 11,
-     "cytat": "Lt. Col. Stewart Alexander led the investigation"
-    },
-    {
      "zrodlo": 9,
      "cytat": "I feel that these men may have been exposed to mustard in some manner"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "Lt. Col. Stewart Alexander led the investigation"
     }
    ]
   },
   {
    "gdzie": "Lekarz pyta o statki",
+   "fakt": "Pyta chorych, na którym statku byli i skąd ich wyłowiono.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "He asks them, what ship were you on? Where did you jump into the harbor?"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "Alexander examined the patients and interviewed them when appropriate"
+    },
+    {
+     "zrodlo": 20,
+     "cytat": "Which ship was he on? How did he come to be rescued?"
+    }
+   ]
+  },
+  {
+   "gdzie": "Lekarz pyta o statki",
+   "fakt": "Władze portu najpierw zaprzeczają, że był tam iperyt.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "There’s certainly no mustard gas in Bari, Italy, and you must be wrong"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "Initially, British port authorities denied that any of the Allied ships carried mustard"
+    },
+    {
+     "zrodlo": 20,
+     "cytat": "state categorically that there was no mustard in the area"
+    }
+   ]
+  },
+  {
+   "gdzie": "Szkic i łuska bomby",
+   "fakt": "Alexander zaznacza na szkicu portu, gdzie stały statki. Najwięcej zmarłych było blisko „John Harvey”.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "a chart of where all of the cargo ships had been lined up … most casualties were surrounding this area"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "indicated that most deaths occurred near ship No. 1, which was identified as the American merchant ship John Harvey"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "plotted the position of the ships in the harbor. Most of the victims came from ships anchored near John Harvey"
+    }
+   ]
+  },
+  {
+   "gdzie": "Szkic i łuska bomby",
    "fakt": "Potwierdza to kawałek amerykańskiej bomby wydobyty z dna portu.",
    "dowody": [
     {
@@ -389,6 +981,28 @@
    ]
   },
   {
+   "gdzie": "Szkic i łuska bomby",
+   "fakt": "Churchill nie wierzy w iperyt. „Lekarz powinien jeszcze raz zbadać swoich pacjentów”, przekazuje. Tak opisuje to Jennet Conant w „Smithsonian”.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 20,
+     "cytat": "He did not believe there was mustard gas in Bari … The doctor should reexamine his patients"
+    }
+   ]
+  },
+  {
+   "gdzie": "„Oparzenia wskutek działań wroga”",
+   "fakt": "27 grudnia Alexander oddaje raport. Od razu zostaje utajniony, podaje „Smithsonian”.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 20,
+     "cytat": "On December 27, 1943, Lt. Col. Stewart Alexander submitted his preliminary report on his ten-day investigation of the Bari Harbor catastrophe. It was immediately classified"
+    }
+   ]
+  },
+  {
    "gdzie": "„Oparzenia wskutek działań wroga”",
    "fakt": "Churchill każe usunąć gaz z brytyjskich dokumentów medycznych.",
    "dowody": [
@@ -401,16 +1015,38 @@
      "cytat": "Winston Churchill refused to allow the deaths to be publicised as due to mustard gas poisoning"
     },
     {
-     "zrodlo": 11,
-     "cytat": "struck all references to mustard gas from their official reports"
-    },
-    {
      "zrodlo": 9,
      "cytat": "refused to permit any British medical reports to mention the mustard"
     },
     {
      "zrodlo": 10,
      "cytat": "particularly adamant that this aspect of the tragedy remain a secret"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "struck all references to mustard gas from their official reports"
+    }
+   ]
+  },
+  {
+   "gdzie": "„Oparzenia wskutek działań wroga”",
+   "fakt": "Zgony przypisuje się „oparzeniom wskutek działań wroga”.",
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "burns due to enemy action"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "burns due to enemy action"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "burns as a result of enemy action"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "ustioni a causa di un’azione nemica"
     }
    ]
   },
@@ -423,12 +1059,23 @@
      "cytat": "the presence of mustard gas was not divulged"
     },
     {
-     "zrodlo": 12,
-     "cytat": "non venne fatta parola di quel problema collaterale"
-    },
-    {
      "zrodlo": 10,
      "cytat": "the part played by mustard gas was kept from them"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "non venne fatta parola di quel problema collaterale"
+    }
+   ]
+  },
+  {
+   "gdzie": "„Oparzenia wskutek działań wroga”",
+   "fakt": "Z aliantów szydzi za to niemiecka propaganda. „Widzę, chłopcy, że truje was wasz własny gaz”, mówi w radiu spikerka znana jako Axis Sally. Cytuje ją HistoryNet.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 10,
+     "cytat": "I see you boys are getting gassed by your own poison gas"
     }
    ]
   },
@@ -452,6 +1099,17 @@
   },
   {
    "gdzie": "liczby",
+   "fakt": "Raport końcowy Alexandra podaje 83 zgony, większość w ciągu dwóch tygodni.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 15,
+     "cytat": "There were 83 deaths that can be classified as due to mustard exposure … Eighty-eight percent of the deaths occured within the first two weeks"
+    }
+   ]
+  },
+  {
+   "gdzie": "liczby",
    "fakt": "Mieszkańców Bari zatrutych gazem nikt nie policzył.",
    "dowody": [
     {
@@ -463,18 +1121,44 @@
      "cytat": "no record is available of the number of deaths among them"
     },
     {
-     "zrodlo": 11,
-     "cytat": "Many Italian civilians died or suffered from mustard poisoning, their true numbers never to be known"
-    },
-    {
      "zrodlo": 9,
      "cytat": "nor will the number of civilians who died from the mustard ever be learned"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "Many Italian civilians died or suffered from mustard poisoning, their true numbers never to be known"
+    }
+   ]
+  },
+  {
+   "gdzie": "liczby",
+   "fakt": "W pierwszej wojnie światowej umierało około 2 procent zatrutych gazem, piszą „American Heritage” i „Smithsonian”.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "of the 70,752 men hospitalized for poison gas in World War I, only 2 per cent died"
+    },
+    {
+     "zrodlo": 20,
+     "cytat": "the fatality rate had been around 2 percent"
+    }
+   ]
+  },
+  {
+   "gdzie": "liczby",
+   "fakt": "W Bari ten odsetek był ponad sześć razy wyższy, dodaje drugie z pism.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 20,
+     "cytat": "The death rate in Bari was more than six times higher"
     }
    ]
   },
   {
    "gdzie": "tabela",
-   "fakt": "617 albo 628",
+   "fakt": "Zatruci żołnierze i marynarze: 617 albo 628",
    "dowody": [
     {
      "zrodlo": 7,
@@ -485,52 +1169,100 @@
      "cytat": "617 service personnel"
     },
     {
+     "zrodlo": 9,
+     "cytat": "617 recorded mustard-gas casualties"
+    },
+    {
      "zrodlo": 11,
      "cytat": "628 suffered from mustard exposure"
     },
     {
-     "zrodlo": 9,
-     "cytat": "617 recorded mustard-gas casualties"
+     "zrodlo": 15,
+     "cytat": "628 were suffering from mustard exposure"
     }
    ]
   },
   {
    "gdzie": "tabela",
-   "fakt": "17, 18 albo 28",
+   "fakt": "Zmarli od gazu do 17 grudnia: 69",
    "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "with 69 dying in the first two weeks"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "Of these, 69 died within two weeks"
+    },
+    {
+     "zrodlo": 15,
+     "cytat": "Sixty-nine deaths, wholly or partly caused by mustard, had occurred as of 17 December"
+    }
+   ]
+  },
+  {
+   "gdzie": "tabela",
+   "fakt": "Wszyscy zmarli od gazu: 83, 84 albo około 100",
+   "dowody": [
+    {
+     "zrodlo": 4,
+     "cytat": "83 military casualties of the gas had died"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "of whom about 100 died"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "eighty-four victims died"
+    },
+    {
+     "zrodlo": 15,
+     "cytat": "There were 83 deaths"
+    },
+    {
+     "zrodlo": 18,
+     "cytat": "of these, 83 died"
+    }
+   ]
+  },
+  {
+   "gdzie": "tabela",
+   "fakt": "Zatopione statki: 16, 17, 18, 27 albo 28",
+   "dowody": [
+    {
+     "zrodlo": 4,
+     "cytat": "sank 27 ships"
+    },
     {
      "zrodlo": 8,
      "cytat": "seventeen ships were sunk"
     },
     {
      "zrodlo": 11,
-     "cytat": "sinking 28 ships"
+     "cytat": "Twenty-eight merchant ships"
     },
     {
      "zrodlo": 12,
      "cytat": "l’affondamento di 18 navi"
     },
     {
-     "zrodlo": 9,
-     "cytat": "Seventeen ships were totally destroyed"
-    },
-    {
-     "zrodlo": 10,
-     "cytat": "Seventeen Allied ships were sunk"
+     "zrodlo": 15,
+     "cytat": "sixteen ships were sunk and 4 others partially destroyed"
     }
    ]
   },
   {
    "gdzie": "tabela",
-   "fakt": "około 2000",
+   "fakt": "Wszyscy zabici w nalocie: około 2000",
    "dowody": [
     {
-     "zrodlo": 7,
-     "cytat": "A conservative estimate places civilian casualties at around 1,000"
+     "zrodlo": 1,
+     "cytat": "Over a thousand servicemen are killed. And over a thousand civilians"
     },
     {
-     "zrodlo": 8,
-     "cytat": "Those killed or severely wounded numbered more than 1000 officers and men of all services"
+     "zrodlo": 4,
+     "cytat": "The attack killed 2,000 military personnel and civilians"
     },
     {
      "zrodlo": 12,
@@ -547,49 +1279,104 @@
      "cytat": "Lieutenant Colonel Stewart F. Alexander was finally able to confirm that the casualties were caused by mustard exposure"
     },
     {
-     "zrodlo": 11,
-     "cytat": "Lt. Col. Stewart Alexander led the investigation"
-    },
-    {
      "zrodlo": 10,
      "cytat": "an expert on chemical warfare medicine"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "Lt. Col. Stewart Alexander led the investigation"
     }
    ]
   },
   {
    "gdzie": "Stewart Alexander",
-   "fakt": "Dwa opisy podają też, jak znalazł źródło gazu: porównał liczbę zmarłych z miejscami, w których stały statki.",
+   "fakt": "Miał 29 lat. Po wojnie leczył w rodzinnym Park Ridge, a armia pochwaliła go za Bari dopiero w 1988 roku, podaje „Smithsonian”.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 20,
+     "cytat": "he was 29 … to continue their family practice in Park Ridge, New Jersey … not before the U.S. Army belatedly commended him, three years earlier"
+    }
+   ]
+  },
+  {
+   "gdzie": "Arthur Coningham",
+   "fakt": "Dowodził brytyjskim lotnictwem w tym rejonie. W dniu nalotu zapewniał, że Luftwaffe nie ma sił na atak. Przypomina o tym „American Heritage”.",
    "rozbieznosc": true,
    "dowody": [
     {
      "zrodlo": 9,
-     "cytat": "by correlating the deaths in the hospitals with the ship positions"
-    },
-    {
-     "zrodlo": 10,
-     "cytat": "then plotted the position of the ships in the harbor"
+     "cytat": "commanding officer of the British air forces in the area, assured everyone that very afternoon that the Luftwaffe did not have the resources to attack"
     }
    ]
   },
   {
    "gdzie": "Kay Vesole",
-   "fakt": "Według Warfare History Network ranny kierował ogniem dział i ratował ludzi spod pokładu, a do szalupy wsadzono go siłą.",
+   "fakt": "Według Warfare History Network i archiwum marynarki USA ranny kierował ogniem dział i ratował ludzi spod pokładu, a do szalupy wsadzono go siłą. Zmarł z ran, a pośmiertnie dostał Krzyż Marynarki.",
    "rozbieznosc": true,
    "dowody": [
     {
      "zrodlo": 11,
-     "cytat": "It was only when they physically forced him into the lifeboat"
+     "cytat": "It was only when they physically forced him into the lifeboat … Vesole was posthumously awarded the Navy Cross"
+    },
+    {
+     "zrodlo": 19,
+     "cytat": "His crew had to force him into the lifeboat … he lost his life in heroic service to his crew"
+    }
+   ]
+  },
+  {
+   "gdzie": "Kay Vesole",
+   "fakt": "Jego imię nosił później okręt, dodaje archiwum.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 19,
+     "cytat": "won the Navy Cross and later had a Navy ship named for him"
     }
    ]
   },
   {
    "gdzie": "Otto Heitmann",
-   "fakt": "„American Heritage” pisze, że przed nalotem w porcie czekało co najmniej 29 statków, a on próbował przyspieszyć rozładunek swojego.",
+   "fakt": "Przed nalotem próbował przyspieszyć rozładunek swojego statku. Wybuch rzucił nim o drzwi, ale przeżył zatrucie i wyzdrowiał, pisze HistoryNet.",
    "rozbieznosc": true,
    "dowody": [
     {
-     "zrodlo": 9,
-     "cytat": "at least twenty-nine ships at Bari waiting"
+     "zrodlo": 10,
+     "cytat": "went ashore to see if the process could be speeded up … slammed him against the wheelhouse door … like Captain Heitmann of John Bascom, fully recovered"
+    }
+   ]
+  },
+  {
+   "gdzie": "Gwladys Rees",
+   "fakt": "Wspominała, że podłączała kroplówkę przy świetle zapałki. „Robiliśmy wszystko, co w ludzkiej mocy, ale na nic”, cytuje ją „Smithsonian”.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 20,
+     "cytat": "trying to fix an intravenous line by the light of a match … We did everything humanly possible, but it was no good"
+    }
+   ]
+  },
+  {
+   "gdzie": "Bert Stevens",
+   "fakt": "Jako pierwszy dostał rentę za zatrucie w Bari. Zmarł w 1995 roku. Pisze o nim George Southern, który sam przeżył nalot na niszczycielu „Zetland”.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 17,
+     "cytat": "On 24 February 1995, Bert Stevens gave up the struggle … the first to be awarded a pension … he was a gunlayer on the destroyer HMS Zetland"
+    }
+   ]
+  },
+  {
+   "gdzie": "dokument",
+   "fakt": "Depesza sztabu alianckiego do cenzorów z 5 stycznia 1944 r. i dwa zdania z raportu Stewarta Alexandra z 27 grudnia 1943 r. Tłumaczenie z angielskiego na potrzeby teczki.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 15,
+     "cytat": "No mention whatsoever of gas or gas casualties. BARI raid to be permitted … had no idea or information that the casualties were, or had been, exposed to mustard … Oil contaminated clothing was not removed"
     }
    ]
   },
@@ -606,22 +1393,22 @@
      "cytat": "loaded with 2000 100-1b mustard gas bombs"
     },
     {
+     "zrodlo": 10,
+     "cytat": "100 tons of mustard gas bombs"
+    },
+    {
      "zrodlo": 11,
      "cytat": "secretly carrying 2,000 lethal mustard gas bombs"
     },
     {
      "zrodlo": 12,
      "cytat": "nelle stive portava duemila bombe M47A1"
-    },
-    {
-     "zrodlo": 10,
-     "cytat": "100 tons of mustard gas bombs"
     }
    ]
   },
   {
    "gdzie": "pewne",
-   "fakt": "Wśród załogi nie ocalał nikt, kto mógł ostrzec lekarzy.",
+   "fakt": "Z ludzi na pokładzie nie ocalał nikt, kto mógł ostrzec lekarzy.",
    "dowody": [
     {
      "zrodlo": 7,
@@ -629,7 +1416,7 @@
     },
     {
      "zrodlo": 8,
-     "cytat": "killed all the ship’s personnel"
+     "cytat": "Therefore no one survived to warn about the cargo"
     },
     {
      "zrodlo": 11,
@@ -654,16 +1441,16 @@
      "cytat": "Winston Churchill refused to allow the deaths to be publicised as due to mustard gas poisoning"
     },
     {
-     "zrodlo": 11,
-     "cytat": "struck all references to mustard gas from their official reports"
-    },
-    {
      "zrodlo": 9,
      "cytat": "refused to permit any British medical reports to mention the mustard"
     },
     {
      "zrodlo": 10,
      "cytat": "particularly adamant that this aspect of the tragedy remain a secret"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "struck all references to mustard gas from their official reports"
     }
    ]
   },
@@ -687,33 +1474,114 @@
   },
   {
    "gdzie": "sporne",
-   "fakt": "Szacunki mówią o około 1000 osób. Nikt jednak tych ludzi nie policzył.",
+   "fakt": "Nie wiadomo. „Naval Historical Review” ocenia, że około 1000.",
+   "rozbieznosc": true,
    "dowody": [
-    {
-     "zrodlo": 7,
-     "cytat": "A conservative estimate places civilian casualties at around 1,000 (…) There was no accounting for the civilians"
-    },
     {
      "zrodlo": 8,
      "cytat": "It is estimated that 1000 civilians also were gas casualties"
-    },
-    {
-     "zrodlo": 2,
-     "cytat": "estimates run as high as 1,000"
     }
    ]
   },
   {
    "gdzie": "sporne",
-   "fakt": "Tak pisze część autorów, na przykład agencja AGI. Pierwszego chorego leczono jednak kroplówką z pochodnej iperytu na uniwersytecie Yale już w sierpniu 1942 roku, ponad rok przed nalotem.",
+   "fakt": "Wojskowa służba zdrowia USA podaje podobną liczbę, ale dla wszystkich cywilnych ofiar nalotu.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 7,
+     "cytat": "A conservative estimate places civilian casualties at around 1,000"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Instytut Medycyny pisze o blisko 1000 zmarłych.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 18,
+     "cytat": "Close to 1,000 civilians from the town also died"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Archiwum marynarki USA, za oficjalną historią medyczną armii, podaje, że około 90 procent stanowili Amerykanie.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 19,
+     "cytat": "About 90 percent of the gas casualties were American"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "„Smithsonian” twierdzi, że zdecydowana większość to Brytyjczycy.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 20,
+     "cytat": "The vast majority of the victims were British"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "USA przyznały się w lutym 1944 roku, piszą WarHistory.org i Warfare History Network.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 2,
+     "cytat": "In February 1944, the U. S. government issued a statement acknowledging the presence of mustard"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "eventually admitted to the accident in February 1944"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Akta amerykańskie odtajniono w 1959 roku, a Brytyjczycy potwierdzili obecność gazu dopiero w 1986, dodaje to drugie.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 11,
+     "cytat": "only declassified in 1959. The British took even longer, only admitting to the presence of mustard gas at Bari in 1986"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Według Southerna brytyjskie raporty wyszły na jaw już w latach siedemdziesiątych.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 17,
+     "cytat": "In the 1970s, the British official accounts were released"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Tak pisze część autorów, na przykład agencja AGI.",
+   "rozbieznosc": true,
    "dowody": [
     {
      "zrodlo": 12,
-     "cytat": "Dagli studi sui campioni dei tessuti prese origine la chemioterapia"
-    },
+     "cytat": "sono state alla base della moderna chemioterapia"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Pierwszego chorego leczono jednak kroplówką z pochodnej iperytu na uniwersytecie Yale już w sierpniu 1942 roku, ponad rok przed nalotem.",
+   "dowody": [
     {
      "zrodlo": 4,
-     "cytat": "15 months before that pack of Ju 88 pilots raided Bari"
+     "cytat": "But those events took place 15 months before that pack of Ju 88 pilots raided Bari"
     },
     {
      "zrodlo": 5,
@@ -721,7 +1589,18 @@
     },
     {
      "zrodlo": 6,
-     "cytat": "On August 27, 1942"
+     "cytat": "On August 27, 1942, J.D. became the first person in the world to receive intravenous chemotherapy"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Raport z Bari zachęcił za to do dalszych badań pułkownika Corneliusa Rhoadsa, szefa medycyny w służbie chemicznej armii USA, pisze „Smithsonian”.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 20,
+     "cytat": "chief of the Medical Division of the Chemical Warfare Service … he believed the Bari data pointed the way toward a promising new chemical"
     }
    ]
   },
@@ -730,18 +1609,75 @@
    "fakt": "Nalot nazywano „drugim Pearl Harbor”.",
    "dowody": [
     {
-     "zrodlo": 12,
-     "cytat": "da Pearl Harbor"
-    },
-    {
-     "zrodlo": 9,
-     "cytat": "the most devastating enemy surprise attack since Pearl Harbor"
-    },
-    {
      "zrodlo": 10,
      "cytat": "Dubbed the 'second Pearl Harbor"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "the second Pearl Harbor"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "da Pearl Harbor"
     }
    ]
+  },
+  {
+   "gdzie": "dziś",
+   "fakt": "Po wojnie w morzu koło Bari zatopiono resztki broni chemicznej.",
+   "dowody": [
+    {
+     "zrodlo": 2,
+     "cytat": "additional quantities of mustard off the coast near Bari"
+    },
+    {
+     "zrodlo": 17,
+     "cytat": "a disposal point for a certain quantity of mustard gas still in Bari"
+    },
+    {
+     "zrodlo": 21,
+     "cytat": "chemical weapons were dumped in the southern Adriatic Sea during and after WW II"
+    }
+   ]
+  },
+  {
+   "gdzie": "dziś",
+   "fakt": "W latach 1946–1996 ponad dwustu rybaków z Apulii trafiło przez nią do szpitali, podają włoscy badacze i Komisja Europejska.",
+   "rozbieznosc": true,
+   "dowody": [
+    {
+     "zrodlo": 21,
+     "cytat": "from 1946 until 1996 more than two hundred Apulian fishermen have been hospitalised"
+    },
+    {
+     "zrodlo": 22,
+     "cytat": "from 1946 until 1996 more than two hundred fishermen have been hospitalised as a consequence of chemical warfare agents"
+    }
+   ]
+  },
+  {
+   "fakt": "Nad Bari doleciało 88 z 105 bombowców.",
+   "dowody": [
+    {
+     "zrodlo": 11,
+     "cytat": "leaving 88 aircraft to press home the attack as they neared Bari"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "le sagome di 88 bombardieri Junkers Ju-88"
+    }
+   ],
+   "uwaga": "Mniej niż 3 źródła: w tekście teczki podano, kto tak twierdzi."
+  },
+  {
+   "fakt": "„John Harvey” wybuchł o 22.10.",
+   "dowody": [
+    {
+     "zrodlo": 15,
+     "cytat": "the second of which blew up the Harvey and sunk her at 2210"
+    }
+   ],
+   "uwaga": "Mniej niż 3 źródła: w tekście teczki podano, kto tak twierdzi."
   }
  ]
 }

@@ -1,0 +1,813 @@
+{
+ "postac": "hirohito",
+ "zasada": "Każdy fakt: co najmniej 3 niezależne źródła albo nazwa źródła w tekście. Wpisy to streszczenia, nie dosłowne cytaty. Źródło „z opisu na mapie” jest podane w danych mapy i nie było otwierane ponownie.",
+ "zrodla": [
+  {
+   "nr": 1,
+   "opis": "„Hirohito Becomes Emperor of Japan”, EBSCO Research Starters",
+   "link": "https://www.ebsco.com/research-starters/history/hirohito-becomes-emperor-japan",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 2,
+   "opis": "„Emperor Hirohito: the marine biologist who ruled Japan”, Ocean Science History, 2015",
+   "link": "https://oceansciencehistory.com/2015/08/15/emperor-hirohito-the-marine-biologist-who-ruled-japan/",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 3,
+   "opis": "„Emperor Hirohito”, Atomic Heritage Foundation / National Museum of Nuclear Science & History",
+   "link": "https://ahf.nuclearmuseum.org/ahf/profile/emperor-hirohito/",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 4,
+   "opis": "S. Large, „Emperor Hirohito: From Myth to History”, wykład, Uniwersytet w Nottingham (kopia: Willamette University)",
+   "link": "https://people.willamette.edu/~rloftus/largelec.html",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 5,
+   "opis": "S. Adams, „Hirohito’s role”, „Legion Magazine”, 2021",
+   "link": "https://legionmagazine.com/hirohitos-role/",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 6,
+   "opis": "„Hirohito: The Late Japanese Emperor Was A Dedicated Marine Biologist”, „The Scientist”, 1989",
+   "link": "https://www.the-scientist.com/hirohito-the-late-japanese-emperor-was-a-dedicated-marine-biologist-62277",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 7,
+   "opis": "„Emperor Hirohito and PM Yoshida”, American Experience, PBS",
+   "link": "https://www.pbs.org/wgbh/americanexperience/features/macarthur-emperor-hirohito-and-pm-yoshida/",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 8,
+   "opis": "„Hirohito – cesarz, który nie wiedział o zbrodniach?”, „National Geographic Polska” (na podstawie biografii J. Polita)",
+   "link": "https://www.national-geographic.pl/ludzie/hirohito-cesarz-ktory-nie-wiedzial-o-zbrodniach-kontrowersje-wokol-wladcy-japonii/",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 9,
+   "opis": "H. P. Bix, „War Responsibility and Historical Memory: Hirohito’s Apparition”, „The Asia-Pacific Journal”",
+   "link": "https://apjjf.org/herbert-p-bix/2741/article",
+   "stan": "otwarte",
+   "grupa": "Bix"
+  },
+  {
+   "nr": 10,
+   "opis": "T. Furukawa, artykuł o odpowiedzialności wojennej cesarza Shōwa, „Toyo Keizai”, 2016 (początek tekstu)",
+   "link": "https://toyokeizai.net/articles/-/560727",
+   "stan": "tylko fragment"
+  },
+  {
+   "nr": 11,
+   "opis": "„Emperor Shōwa (Hirohito) 1901–1989”, Woods Hole Historical Museum",
+   "link": "https://woodsholemuseum.org/JapaneseWH/pages/hirohito.html",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 12,
+   "opis": "„Showa Memorial Institute”, National Museum of Nature and Science, Tokio",
+   "link": "https://www.kahaku.go.jp/english/kenkyu/kenkyubu/showa.html",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 13,
+   "opis": "A. Fujiwara, „The Nanking Atrocity: An Interpretive Overview”, „The Asia-Pacific Journal”, 2007",
+   "link": "https://apjjf.org/Fujiwara-Akira/2553/article",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 14,
+   "opis": "R. Tobe, referat o wojnie japońsko-chińskiej, National Institute for Defense Studies, Tokio, 2019",
+   "link": "https://www.nids.mod.go.jp/english/event/forum/pdf/2019/02_tobe.pdf",
+   "stan": "otwarte",
+   "grupa": "NIDS"
+  },
+  {
+   "nr": 15,
+   "opis": "Wyrok Międzynarodowego Trybunału Wojskowego dla Dalekiego Wschodu, 1948, rozdz. V, s. 706",
+   "link": "https://ibiblio.org/hyperwar/PTO/IMTFE/IMTFE-5a.html",
+   "stan": "otwarte",
+   "grupa": "Trybunał tokijski"
+  },
+  {
+   "nr": 16,
+   "opis": "Wyrok Międzynarodowego Trybunału Wojskowego dla Dalekiego Wschodu, 1948, rozdz. VIII, s. 1011–1019",
+   "link": "https://ibiblio.org/hyperwar/PTO/IMTFE/IMTFE-8.html",
+   "stan": "otwarte",
+   "grupa": "Trybunał tokijski"
+  },
+  {
+   "nr": 17,
+   "opis": "M. Klimecki, „Pekin – Szanghaj – Nankin 1937–1945”, Bellona, 2008, s. 94, 115–117, 219–221",
+   "link": "",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 18,
+   "opis": "Artykuł o zapiskach Michijiego Tajimy, „Shimbun Akahata”, 21 sierpnia 2019",
+   "link": "https://www.jcp.or.jp/akahata/aik19/2019-08-21/2019082101_02_1.html",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 19,
+   "opis": "L. Morton, „Strategy and Command”, US Army, 1962, rozdz. 4",
+   "link": "https://www.ibiblio.org/hyperwar/USA/USA-P-Strategy/Strategy-4.html",
+   "stan": "otwarte",
+   "grupa": "Morton"
+  },
+  {
+   "nr": 20,
+   "opis": "Japanese Monograph No. 147, „Political Strategy Prior to Outbreak of War”, cz. III, US Army Forces Far East",
+   "link": "https://www.ibiblio.org/pha/monos/147/147chap1.html",
+   "stan": "otwarte",
+   "grupa": "Monografie"
+  },
+  {
+   "nr": 21,
+   "opis": "Japanese Monograph No. 150, „Political Strategy Prior to Outbreak of War”, cz. IV, US Army Forces Far East",
+   "link": "https://www.ibiblio.org/pha/monos/150/150chap1.html",
+   "stan": "otwarte",
+   "grupa": "Monografie"
+  },
+  {
+   "nr": 22,
+   "opis": "Narada pięciu ministrów 12 października 1941, Japan Center for Asian Historical Records",
+   "link": "https://jacar.go.jp/english/nichibei/popup/pop_20.html",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 23,
+   "opis": "L. Morton, „Strategy and Command”, US Army, 1962, rozdz. 5",
+   "link": "https://www.ibiblio.org/hyperwar/USA/USA-P-Strategy/Strategy-5.html",
+   "stan": "otwarte",
+   "grupa": "Morton"
+  },
+  {
+   "nr": 24,
+   "opis": "Wyrok Międzynarodowego Trybunału Wojskowego dla Dalekiego Wschodu, 1948, rozdz. VII, s. 953, 975–977",
+   "link": "https://ibiblio.org/hyperwar/PTO/IMTFE/IMTFE-7.html",
+   "stan": "otwarte",
+   "grupa": "Trybunał tokijski"
+  },
+  {
+   "nr": 25,
+   "opis": "Artykuł o wierszu cesarza Meiji odczytanym 6 września 1941, „Bunron”, Uniwersytet w Heidelbergu",
+   "link": "https://hasp.ub.uni-heidelberg.de/journals/bunron/article/download/18878/20412/43127",
+   "stan": "tylko fragment"
+  },
+  {
+   "nr": 26,
+   "opis": "„Japan’s Struggle to End the War”, United States Strategic Bombing Survey, 1946",
+   "link": "https://ibiblio.org/hyperwar/AAF/USSBS/JapansStruggle/index.html",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 27,
+   "opis": "T. Hanada, „Suzuki Kantaro naikaku to shusen”, National Institute for Defense Studies",
+   "link": "https://www.nids.mod.go.jp/publication/militaryhistory_research/mh_tokushu/eastasia_military_history/pdf/emh01_15.pdf",
+   "stan": "z opisu na mapie",
+   "grupa": "NIDS"
+  },
+  {
+   "nr": 28,
+   "opis": "T. Hasegawa, „The Atomic Bombs and the Soviet Invasion: What Drove Japan’s Decision to Surrender?”, „The Asia-Pacific Journal”, 2007",
+   "link": "https://apjjf.org/?p=22204",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 29,
+   "opis": "„The Atomic Bomb and the End of World War II”, zbiór dokumentów, National Security Archive, 2020",
+   "link": "https://nsarchive.gwu.edu/briefing-book/nuclear-vault/2020-08-04/atomic-bomb-end-world-war-ii",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 30,
+   "opis": "Przemówienie cesarza Hirohito o kapitulacji, 14 sierpnia 1945, przekład „New York Times”, ibiblio",
+   "link": "https://www.ibiblio.org/pha/policy/1945/450814c.html",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 31,
+   "opis": "H. P. Bix, „Japan’s Surrender Decision and the Monarchy”, „The Asia-Pacific Journal”, 2005",
+   "link": "https://apjjf.org/Herbert-P-Bix/1787/article",
+   "stan": "otwarte",
+   "grupa": "Bix"
+  },
+  {
+   "nr": 32,
+   "opis": "Reskrypt cesarza do wojsk, 17 sierpnia 1945, przekład „New York Times”, ibiblio",
+   "link": "https://www.ibiblio.org/pha/policy/1945/450817a.html",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 33,
+   "opis": "„Birth of the Constitution of Japan”: reskrypt z 1 stycznia 1946 i telegram MacArthura, National Diet Library",
+   "link": "https://www.ndl.go.jp/constitution/e/shiryo/03/064shoshi.html",
+   "stan": "otwarte",
+   "grupa": "NDL"
+  },
+  {
+   "nr": 34,
+   "opis": "Y. Sugita, „The International Military Tribunal of the Far East and Emperor Hirohito: Justice Undone”, Uniwersytet w Osace, 1996, s. 87–106",
+   "link": "https://ir.library.osaka-u.ac.jp/repo/ouka/all/99199/jaas_021_087.pdf",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 35,
+   "opis": "Reskrypt o budowie nowej Japonii, Archiwum Narodowe Japonii",
+   "link": "https://www.archives.go.jp/exhibition/digital/tanjo_kenpo/contents/1_04.html",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 36,
+   "opis": "Reskrypt noworoczny z 1 stycznia 1946, baza „The World and Japan”",
+   "link": "https://worldjpn.net/documents/texts/docs/19460101.S1E.html",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 37,
+   "opis": "„Emperor, Imperial Rescript Denying His Divinity”, National Diet Library",
+   "link": "https://www.ndl.go.jp/constitution/e/shiryo/03/056shoshi.html",
+   "stan": "otwarte",
+   "grupa": "NDL"
+  },
+  {
+   "nr": 38,
+   "opis": "Konstytucja Japonii (przekład angielski), National Diet Library",
+   "link": "https://www.ndl.go.jp/constitution/e/etc/c01.html",
+   "stan": "otwarte",
+   "grupa": "NDL"
+  },
+  {
+   "nr": 39,
+   "opis": "Artykuł o zapiskach Michijiego Tajimy, The News Lens (za Kyodo i CNA), 2019",
+   "link": "https://www.thenewslens.com/article/123743",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 40,
+   "opis": "„2nd Movement to Protect the Constitution”, Modern Japan in Archives, National Diet Library",
+   "link": "https://ndl.go.jp/modern/e/cha3/description12.html",
+   "stan": "otwarte",
+   "grupa": "NDL"
+  },
+  {
+   "nr": 41,
+   "opis": "Biografia Kijūrō Shidehary „Japan at War and Peace”, rozdz. 3, Australian National University Press",
+   "link": "https://press-files.anu.edu.au/downloads/press/n9244/html/ch03.xhtml?referer=&page=6",
+   "stan": "otwarte",
+   "grupa": "ANU"
+  },
+  {
+   "nr": 42,
+   "opis": "„Japan: A Narrow Escape”, „Time”, 7 stycznia 1924",
+   "link": "https://content.time.com/time/magazine/article/0,9171,717358,00.html",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 43,
+   "opis": "„Formation of the Hamaguchi Cabinet”, Modern Japan in Archives, National Diet Library",
+   "link": "https://www.ndl.go.jp/modern/e/cha3/description16.html",
+   "stan": "otwarte",
+   "grupa": "NDL"
+  },
+  {
+   "nr": 44,
+   "opis": "Biografia Kijūrō Shidehary „Japan at War and Peace”, rozdz. 4, Australian National University Press",
+   "link": "https://press-files.anu.edu.au/downloads/press/n9244/html/ch04.xhtml?referer=&page=8",
+   "stan": "otwarte",
+   "grupa": "ANU"
+  },
+  {
+   "nr": 45,
+   "opis": "„27 września 1945”, Nippon.com, 2019",
+   "link": "https://www.nippon.com/ru/japan-topics/today0927/",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 46,
+   "opis": "Matsuo, studium pierwszego spotkania cesarza Shōwa z gen. MacArthurem, Uniwersytet w Kioto, 1990",
+   "link": "https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/2b9ea48a-f151-4589-8357-88221e517618/content",
+   "stan": "z opisu na mapie"
+  },
+  {
+   "nr": 47,
+   "opis": "„Hirohito visits to Yasukuni stopped over war criminals”, „The Japan Times”, 21 lipca 2006",
+   "link": "https://www.japantimes.co.jp/news/2006/07/21/national/hirohito-visits-to-yasukuni-stopped-over-war-criminals/",
+   "stan": "tylko fragment"
+  },
+  {
+   "nr": 48,
+   "opis": "„Hirohito memo stirs shrine row”, Al Jazeera, 20 lipca 2006",
+   "link": "https://www.aljazeera.com/news/2006/7/20/hirohito-memo-stirs-shrine-row",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 49,
+   "opis": "D. McNeill, „Memo shows why Hirohito refused to visit shrine”, „The Irish Times”, 21 lipca 2006",
+   "link": "https://www.irishtimes.com/news/memo-shows-why-hirohito-refused-to-visit-shrine-1.1262461",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 50,
+   "opis": "H. P. Bix, „Hirohito and History”, „The Asia-Pacific Journal”, t. 3, nr 7, 2005",
+   "link": "https://apjjf.org/?p=20329",
+   "stan": "otwarte",
+   "grupa": "Bix"
+  },
+  {
+   "nr": 51,
+   "opis": "Telegram D. MacArthura do D. Eisenhowera, 25 stycznia 1946, Foreign Relations of the United States 1946, t. VIII",
+   "link": "https://history.state.gov/historicaldocuments/frus1946v08/d308",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 52,
+   "opis": "K. Takahashi, artykuł o rozmowie cesarza z MacArthurem, Agora",
+   "link": "https://agora-web.jp/archives/2041681.html",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 53,
+   "opis": "„Dec. 23, 1948: Japan’s Wartime Leader Is Executed”, „ABA Journal”, 2017",
+   "link": "https://abajournal.com/magazine/article/tojo_military_tribunal_1948",
+   "stan": "otwarte"
+  }
+ ],
+ "fakty": [
+  {
+   "gdzie": "metryczka",
+   "fakt": "Narodziny i śmierć.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) 29 IV 1901 Tokio; 7 I 1989; żona Nagako, syn Akihito; regent 1921, cesarz 1926"
+    },
+    {
+     "zrodlo": 2,
+     "cytat": "(streszczenie) 29 IV 1901 – 7 I 1989; regent po podróży do Europy"
+    },
+    {
+     "zrodlo": 3,
+     "cytat": "(streszczenie) urodzony w Tokio; ślub 1924; cesarz od 1926"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "(streszczenie) ur. 1901; zm. 7 I 1989, najdłużej panujący cesarz"
+    },
+    {
+     "zrodlo": 6,
+     "cytat": "(streszczenie) zmarł w Tokio w wieku 87 lat"
+    }
+   ]
+  },
+  {
+   "gdzie": "metryczka",
+   "fakt": "Rodzina i urzędy.",
+   "dowody": [
+    {
+     "zrodlo": 4,
+     "cytat": "(streszczenie) regent chorego ojca, cesarz od 25 XII 1926 do 7 I 1989, wnuk cesarza Meiji, syn Akihito"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "(streszczenie) syn Yoshihito, 62 lata panowania"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "(streszczenie) wnuk cesarza Mutsuhito, władza od 1926"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "(streszczenie) regencja od XI 1921, tron 25 XII 1926, naczelny wódz"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "(streszczenie) konstytucja: głowa państwa i zwierzchnik armii oraz floty"
+    }
+   ]
+  },
+  {
+   "gdzie": "wstęp",
+   "fakt": "Biolog.",
+   "dowody": [
+    {
+     "zrodlo": 2,
+     "cytat": "(streszczenie) badania stułbiopławów"
+    },
+    {
+     "zrodlo": 6,
+     "cytat": "(streszczenie) znaczna część życia poświęcona biologii morza"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "(streszczenie) własne laboratorium, 32 książki z tablicami, stułbiopławy"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "(streszczenie) około 4000 okazów stułbiopławów, które sam badał"
+    }
+   ]
+  },
+  {
+   "gdzie": "1937",
+   "fakt": "Spór w sztabie i stanowisko cesarza.",
+   "dowody": [
+    {
+     "zrodlo": 4,
+     "cytat": "(streszczenie) nieudane zakulisowe próby zapobieżenia wojnie"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "(streszczenie) część sztabu za rozwiązaniem lokalnym, część za ekspansją; cesarz po stronie ekspansji, chciał szybkiego końca i posiłków"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "(streszczenie) jastrzębie wbrew ostrożnemu Ishiwarze; relacja cesarza z 1946"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "(streszczenie) frakcja nierozszerzania wojny w sztabie i ministerstwie"
+    }
+   ]
+  },
+  {
+   "gdzie": "1937",
+   "fakt": "Kwatera i Nankin.",
+   "dowody": [
+    {
+     "zrodlo": 13,
+     "cytat": "(streszczenie) Kwatera bez cywilów; rozkaz nr 8 z 1 XII 1937; masakra jeńców i cywilów"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "(streszczenie) Kwatera powstała pod koniec listopada; 1 XII rozkaz ataku"
+    },
+    {
+     "zrodlo": 15,
+     "cytat": "(streszczenie) cesarz na czele Kwatery, s. 706"
+    },
+    {
+     "zrodlo": 16,
+     "cytat": "(streszczenie) ponad 200 tysięcy zamordowanych"
+    },
+    {
+     "zrodlo": 17,
+     "cytat": "(streszczenie) szacunek 200–300 tysięcy, s. 115–117 (za opisem na mapie)"
+    },
+    {
+     "zrodlo": 18,
+     "cytat": "(streszczenie) zapis Tajimy: cesarz słyszał pogłoski i nie zwrócił uwagi"
+    }
+   ]
+  },
+  {
+   "gdzie": "1941",
+   "fakt": "Ropa i Chiny.",
+   "dowody": [
+    {
+     "zrodlo": 4,
+     "cytat": "(streszczenie) embargo; słowa cesarza o władcy konstytucyjnym i groźbie buntu; w listopadzie zgoda na wojnę"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "(streszczenie) 5 IX odrzucił możliwość zatrzymania przygotowań"
+    },
+    {
+     "zrodlo": 19,
+     "cytat": "(streszczenie) zamrożenie majątku i faktyczne embargo 26 VII; ropy na półtora roku walk"
+    },
+    {
+     "zrodlo": 20,
+     "cytat": "(streszczenie) spór o wojska w Chinach; polecenie ponownego zbadania sprawy przy powołaniu Tojo"
+    },
+    {
+     "zrodlo": 21,
+     "cytat": "(streszczenie) nota Hulla z 26 XI, konferencja 1 XII, milczenie i późniejsza sankcja cesarza"
+    },
+    {
+     "zrodlo": 22,
+     "cytat": "(streszczenie) 12 X Tojo przeciw wycofaniu wojsk z Chin"
+    }
+   ]
+  },
+  {
+   "gdzie": "1941",
+   "fakt": "Uchwała i wojna.",
+   "dowody": [
+    {
+     "zrodlo": 5,
+     "cytat": "(streszczenie) zgoda cesarza na wojnę, ataki w Azji Południowo-Wschodniej"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "(streszczenie) 2,3 miliona żołnierzy i 800 tysięcy cywilów"
+    },
+    {
+     "zrodlo": 23,
+     "cytat": "(streszczenie) 1 XII cesarz nie powiedział ani słowa; 8 XII czasu japońskiego; mandat dla Tojo; Kido go polecił"
+    },
+    {
+     "zrodlo": 24,
+     "cytat": "(streszczenie) konferencja 1 XII uchwaliła wojnę; dziennik Kido"
+    },
+    {
+     "zrodlo": 25,
+     "cytat": "(streszczenie) 6 IX wiersz cesarza Meiji jako pośrednia prośba o dyplomację"
+    }
+   ]
+  },
+  {
+   "gdzie": "1945",
+   "fakt": "Ostrzeżenie Konoe i zwłoka.",
+   "dowody": [
+    {
+     "zrodlo": 3,
+     "cytat": "(streszczenie) 14 II 1945 Konoe radził rozmowy, cesarz nie posłuchał"
+    },
+    {
+     "zrodlo": 4,
+     "cytat": "(streszczenie) popierał „ostatnią wielką bitwę” na Filipinach"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "(streszczenie) chciał najpierw sukcesu wojskowego"
+    },
+    {
+     "zrodlo": 18,
+     "cytat": "(streszczenie) zapis z 14 III 1952: chciał pokoju po jakimś zwycięstwie"
+    },
+    {
+     "zrodlo": 26,
+     "cytat": "(streszczenie) rozmowy z byłymi premierami w lutym; podział trzech na trzech; narada czerwcowa"
+    },
+    {
+     "zrodlo": 27,
+     "cytat": "(streszczenie) memoriał Konoe (za opisem na mapie)"
+    }
+   ]
+  },
+  {
+   "gdzie": "1945",
+   "fakt": "Decyzja i przemówienie.",
+   "dowody": [
+    {
+     "zrodlo": 5,
+     "cytat": "(streszczenie) próba zamachu stłumiona"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "(streszczenie) Japończycy pierwszy raz usłyszeli głos cesarza, bez słowa o kapitulacji"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "(streszczenie) szok słuchaczy, pierwszy raz w życiu"
+    },
+    {
+     "zrodlo": 17,
+     "cytat": "(streszczenie) słowa o cierpieniach ludu, prośba premiera o głos cesarza, nagranie, s. 219–221"
+    },
+    {
+     "zrodlo": 28,
+     "cytat": "(streszczenie) dwie „święte decyzje”; troska o dynastię; spór z Asadą i Frankiem"
+    },
+    {
+     "zrodlo": 29,
+     "cytat": "(streszczenie) narady 9–10 i 14 VIII; słowa o kraju w popiołach; próba zamachu stanu"
+    },
+    {
+     "zrodlo": 30,
+     "cytat": "(streszczenie) „nowa i okrutna bomba”, ratowanie poddanych"
+    },
+    {
+     "zrodlo": 31,
+     "cytat": "(streszczenie) chęć ocalenia monarchii i siebie na tronie"
+    },
+    {
+     "zrodlo": 32,
+     "cytat": "(streszczenie) wejście ZSRR do wojny, brak wzmianki o bombie"
+    }
+   ]
+  },
+  {
+   "gdzie": "1946",
+   "fakt": "Tron po wojnie.",
+   "dowody": [
+    {
+     "zrodlo": 4,
+     "cytat": "(streszczenie) zwolnienie z procesu utrudniło rozliczenie z przeszłością"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "(streszczenie) niepisana umowa z MacArthurem"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "(streszczenie) bracia namawiali do abdykacji"
+    },
+    {
+     "zrodlo": 33,
+     "cytat": "(streszczenie) telegram z 25 I 1946: brak dowodów, potrzeba większych sił"
+    },
+    {
+     "zrodlo": 34,
+     "cytat": "(streszczenie) żądania procesu w Kongresie i prasie USA; decyzja polityczna, nie prawna"
+    },
+    {
+     "zrodlo": 35,
+     "cytat": "(streszczenie) Shidehara pisał po angielsku, głównie z myślą o zagranicy"
+    },
+    {
+     "zrodlo": 36,
+     "cytat": "(streszczenie) więzi nie zależą od mitów ani od fałszywego poglądu o boskości"
+    },
+    {
+     "zrodlo": 37,
+     "cytat": "(streszczenie) cesarz ogłasza, że nie jest żywym bogiem"
+    },
+    {
+     "zrodlo": 38,
+     "cytat": "(streszczenie) art. 1: symbol państwa i jedności narodu"
+    },
+    {
+     "zrodlo": 39,
+     "cytat": "(streszczenie) wypowiedzi o ustąpieniu z 1949 i 1951"
+    }
+   ]
+  },
+  {
+   "gdzie": "oś czasu",
+   "fakt": "Zamach w 1923 roku.",
+   "dowody": [
+    {
+     "zrodlo": 40,
+     "cytat": "(streszczenie) po zamachu upadł drugi gabinet Yamamoto (podaje 23 XII)"
+    },
+    {
+     "zrodlo": 41,
+     "cytat": "(streszczenie) gabinet wziął odpowiedzialność za zamach"
+    },
+    {
+     "zrodlo": 42,
+     "cytat": "(streszczenie) strzał do samochodu, regent bez obrażeń, regent od XI 1921"
+    }
+   ]
+  },
+  {
+   "gdzie": "oś czasu",
+   "fakt": "Upadek rządu Tanaki.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "(streszczenie) spór o ukaranie zabójców Zhang Zuolina"
+    },
+    {
+     "zrodlo": 43,
+     "cytat": "(streszczenie) nagana cesarza, dymisja 2 VII 1929"
+    },
+    {
+     "zrodlo": 44,
+     "cytat": "(streszczenie) Komoto tylko zawieszony, nagana cesarza, dymisja w lipcu 1929"
+    }
+   ]
+  },
+  {
+   "gdzie": "oś czasu",
+   "fakt": "Mandżuria 1931 i bunt 1936.",
+   "dowody": [
+    {
+     "zrodlo": 4,
+     "cytat": "(streszczenie) skargi cesarza na samowolę wojska; stanowcze działanie w lutym 1936"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "(streszczenie) wojsko zajęło Mandżurię bez zgody rządu; cesarz żądał końca buntu"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "(streszczenie) przyjął fakty dokonane; stłumienie buntu 1936"
+    },
+    {
+     "zrodlo": 17,
+     "cytat": "(streszczenie) rozkaz powrotu do koszar, żadnych rozmów, s. 94"
+    }
+   ]
+  },
+  {
+   "gdzie": "oś czasu",
+   "fakt": "Spotkanie z MacArthurem.",
+   "dowody": [
+    {
+     "zrodlo": 4,
+     "cytat": "(streszczenie) MacArthur o przyjęciu odpowiedzialności"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "(streszczenie) 27 IX 1945, zdjęcie jako znak, kto rządzi"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "(streszczenie) cytat z relacji MacArthura"
+    },
+    {
+     "zrodlo": 45,
+     "cytat": "(streszczenie) zdjęcie generała bez krawata i cesarza w stroju oficjalnym"
+    },
+    {
+     "zrodlo": 46,
+     "cytat": "(streszczenie) studium spotkania i japońskiego zapisu (za opisem na mapie)"
+    },
+    {
+     "zrodlo": 52,
+     "cytat": "(streszczenie) słów o pełnej odpowiedzialności brak w zapisie rządowym, są u MacArthura i Fujity"
+    }
+   ]
+  },
+  {
+   "gdzie": "oś czasu",
+   "fakt": "Rok 1975 i Yasukuni.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "(streszczenie) ósma wizyta trzy lata przed 1978; niezadowolenie cesarza"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "(streszczenie) X 1975 wizyta w Woods Hole"
+    },
+    {
+     "zrodlo": 47,
+     "cytat": "(streszczenie) koniec wizyt po uczczeniu zbrodniarzy"
+    },
+    {
+     "zrodlo": 48,
+     "cytat": "(streszczenie) osiem wizyt po wojnie; notatka z 1988; Akihito tam nie bywał"
+    },
+    {
+     "zrodlo": 49,
+     "cytat": "(streszczenie) notatka szefa dworu ujawniona w 2006"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Telegram MacArthura.",
+   "dowody": [
+    {
+     "zrodlo": 33,
+     "cytat": "(streszczenie) streszczenie telegramu"
+    },
+    {
+     "zrodlo": 51,
+     "cytat": "(streszczenie) brak konkretnych dowodów; co najmniej milion żołnierzy"
+    }
+   ]
+  },
+  {
+   "gdzie": "sporne",
+   "fakt": "Obraz cesarza.",
+   "dowody": [
+    {
+     "zrodlo": 4,
+     "cytat": "(streszczenie) mit dobrego i mit złego cesarza"
+    },
+    {
+     "zrodlo": 50,
+     "cytat": "(streszczenie) cesarz jako aktywny wódz, krytyka powojennego wizerunku"
+    }
+   ]
+  },
+  {
+   "gdzie": "ludzie",
+   "fakt": "Tojo.",
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "(streszczenie) premier osądzony po wojnie"
+    },
+    {
+     "zrodlo": 9,
+     "cytat": "(streszczenie) wziął odpowiedzialność i poszedł na śmierć"
+    },
+    {
+     "zrodlo": 53,
+     "cytat": "(streszczenie) sądzony i stracony 23 XII 1948"
+    }
+   ]
+  }
+ ],
+ "rozbieznosci": [
+  "Druga narada z cesarzem w czerwcu 1945: raport amerykański podaje 20 czerwca, opracowania i mapa 22 czerwca.",
+  "Pierwsza narada o kapitulacji: Klimecki datuje ją na noc z 10 na 11 sierpnia, pozostałe źródła na noc z 9 na 10 sierpnia.",
+  "Zamach na regenta: jedna strona Narodowej Biblioteki Parlamentarnej podaje 23 grudnia 1923, w karcie jest 27 grudnia jak na mapie.",
+  "Liczba ofiar w Nankinie: trybunał ponad 200 tysięcy, Klimecki 200–300 tysięcy, strona chińska ponad 300 tysięcy.",
+  "Wizyta w Woods Hole: miejscowe muzeum podaje październik 1975, Ocean Science History rok 1974.",
+  "Początek regencji: większość źródeł podaje 1921, recenzja w „The New York Review of Books” 1922."
+ ]
+}

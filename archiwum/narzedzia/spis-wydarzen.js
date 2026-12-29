@@ -1,13 +1,13 @@
 // Spis wydarzeń do zakładki „Wszystkie wydarzenia” (archiwum/index.html).
 //
-//   node archiwum/narzedzia/spis-wydarzen.js              – zapisuje oba pliki danych i wypisuje podsumowanie
+//   node archiwum/narzedzia/spis-wydarzen.js              – zapisuje pliki danych i wypisuje podsumowanie
 //   node archiwum/narzedzia/spis-wydarzen.js --sucho      – samo podsumowanie, bez zapisu
 //   node archiwum/narzedzia/spis-wydarzen.js --polaczone  – dodatkowo wszystkie połączone wydarzenia
 //
 // Czyta (nigdy nie zmienia) mapa-historyczna/dane/obiekty/<rok>.json i bierze obiekty "typ": "znacznik".
 // Zapisuje:
 //   archiwum/dane/wydarzenia.json – lekki spis bez opisów (układ pól: patrz „pola” i „polaMiejsca” w pliku),
-//   archiwum/dane/opisy.json      – { id znacznika: opis } albo, gdy znacznik ma uwagi lub źródła, { id: [opis, uwagi, źródła] }.
+//   archiwum/dane/opisy/<dekada>.json – opisy znaczników z dziesięciu lat (1930.json = 1930–1939): { id znacznika: opis } albo, gdy znacznik ma uwagi lub źródła, { id: [opis, uwagi, źródła] }.
 // Skrypt można uruchamiać dowolnie wiele razy, zawsze po zmianach w plikach lat.
 const fs = require('fs');
 const path = require('path');
@@ -187,8 +187,13 @@ if (require.main === module) {
   }
   if (!opcje.sucho) {
     fs.mkdirSync(WYNIK, { recursive: true });
-    for (const [plik, dane] of [['wydarzenia.json', wynik.spis], ['opisy.json', wynik.opisy]]) {
-      const p = path.join(WYNIK, plik), t = plik === 'opisy.json' ? '{\n' + Object.entries(dane).map(([k, v]) => JSON.stringify(k) + ':' + JSON.stringify(v)).join(',\n') + '\n}\n' : tekstJson(dane);
+    // Opisy w plikach po dziesięć lat: karta wydarzenia wczytuje tylko swoją dekadę, wyszukiwarka wszystkie
+    const dekady = {};
+    for (const z of wynik.znaczniki) (dekady[Math.floor(z.rok / 10) * 10] ??= {})[z.id] = wynik.opisy[z.id];
+    fs.mkdirSync(path.join(WYNIK, 'opisy'), { recursive: true });
+    const pliki = [['wydarzenia.json', tekstJson(wynik.spis)], ...Object.entries(dekady).map(([d, o]) => [`opisy/${d}.json`, '{\n' + Object.entries(o).map(([k, v]) => JSON.stringify(k) + ':' + JSON.stringify(v)).join(',\n') + '\n}\n'])];
+    for (const [plik, t] of pliki) {
+      const p = path.join(WYNIK, plik);
       fs.writeFileSync(p, t, 'utf8');
       console.log(`Zapisano archiwum/dane/${plik}: ${(fs.statSync(p).size / 1e6).toFixed(2)} MB`);
     }

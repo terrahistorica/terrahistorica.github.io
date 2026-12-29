@@ -1,0 +1,702 @@
+{
+ "postac": "lenin",
+ "zasada": "Każdy fakt: co najmniej 3 niezależne źródła albo nazwa źródła w tekście. Wpisy to streszczenia, nie dosłowne cytaty. Źródło „z opisu na mapie” jest podane w danych mapy i nie było otwierane ponownie.",
+ "zrodla": [
+  {
+   "nr": 1,
+   "opis": "Ch. Read, „Lenin, Vladimir Ilich”, „Encyclopedia of Russian History”, Macmillan Reference USA.",
+   "link": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/lenin-vladimir-ilich",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 2,
+   "opis": "Å. Goplen, K. J. Mjør, „Vladimir Lenin”, Store norske leksikon, 2025.",
+   "link": "https://snl.no/Vladimir_Lenin",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 3,
+   "opis": "N. E. Rosenfeldt, „Vladimir Lenin”, Lex (Den Store Danske).",
+   "link": "https://lex.dk/Vladimir_Lenin",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 4,
+   "opis": "J. von Geldern, „Lenin’s Death and the Birth of the Lenin Cult”, Seventeen Moments in Soviet History, Michigan State University.",
+   "link": "https://soviethistory.msu.edu/1924/death-of-lenin/",
+   "stan": "otwarte",
+   "grupa": "MSU"
+  },
+  {
+   "nr": 5,
+   "opis": "J. M. Lauber, „Vladimir Ilich Lenin”, EBSCO Research Starters, 2024.",
+   "link": "https://ebsco.com/research-starters/history/vladimir-ilich-lenin",
+   "stan": "otwarte",
+   "grupa": "EBSCO"
+  },
+  {
+   "nr": 6,
+   "opis": "A. Rabinowitch, „October Revolution”, „Encyclopedia of Russian History”, Macmillan Reference USA.",
+   "link": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/october-revolution",
+   "stan": "tylko fragment"
+  },
+  {
+   "nr": 7,
+   "opis": "L. Siegelbaum, „The October Revolution”, Seventeen Moments in Soviet History, Michigan State University.",
+   "link": "https://soviethistory.msu.edu/1917/bolsheviks-seize-power/",
+   "stan": "otwarte",
+   "grupa": "MSU"
+  },
+  {
+   "nr": 8,
+   "opis": "M. Malia, „Lenin and the «Radiant Future»”, „The New York Review of Books”, 1 listopada 2001 (recenzja biografii Lenina pióra R. Service’a).",
+   "link": "https://www.nybooks.com/articles/2001/11/01/lenin-and-the-radiant-future/",
+   "stan": "tylko fragment"
+  },
+  {
+   "nr": 9,
+   "opis": "L. Siegelbaum, „Constituent Assembly”, Seventeen Moments in Soviet History, Michigan State University.",
+   "link": "https://soviethistory.msu.edu/1917/constituent-assembly/",
+   "stan": "tylko fragment",
+   "grupa": "MSU"
+  },
+  {
+   "nr": 10,
+   "opis": "„The History of the Civil War in the U.S.S.R.”, t. 2, Moskwa, rozdz. 5 (źródło strony radzieckiej).",
+   "link": "https://www.marxists.org/history/ussr/events/civilwar/history-civil-war/vol2/ch05-1.htm",
+   "stan": "z opisu na mapie"
+  },
+  {
+   "nr": 11,
+   "opis": "J. Varoli, „Russia: The First Time Democracy Died”, Radio Free Europe/Radio Liberty, 1998 (wypowiedź R. Service’a).",
+   "link": "https://www.rferl.org/a/1087769.html",
+   "stan": "tylko fragment",
+   "grupa": "RFE/RL"
+  },
+  {
+   "nr": 12,
+   "opis": "J. Gimpielson, „Wsierossijskoje Uczrieditielnoje sobranije”, encyklopedia „Krugoswiet”.",
+   "link": "https://www.krugosvet.ru/enc/istoriya/VSEROSSISKOE_UCHREDITELNOE_SOBRANIE.html",
+   "stan": "z opisu na mapie"
+  },
+  {
+   "nr": 13,
+   "opis": "S. A. Boniece, „Brest-Litovsk Peace”, „Encyclopedia of Russian History”, Macmillan Reference USA.",
+   "link": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/brest-litovsk-peace",
+   "stan": "otwarte",
+   "grupa": "Boniece"
+  },
+  {
+   "nr": 14,
+   "opis": "L. Siegelbaum, „Treaty of Brest Litovsk”, Seventeen Moments in Soviet History, Michigan State University.",
+   "link": "https://soviethistory.msu.edu/1917/treaty-of-brest-litovsk/",
+   "stan": "otwarte",
+   "grupa": "MSU"
+  },
+  {
+   "nr": 15,
+   "opis": "S. Schattenberg, „Brest-Litovsk, Treaty of”, 1914-1918-online, Freie Universität Berlin, 2014.",
+   "link": "https://encyclopedia.1914-1918-online.net/article/brest-litovsk-treaty-of/?format=pdf",
+   "stan": "z opisu na mapie"
+  },
+  {
+   "nr": 16,
+   "opis": "L. Wyszczelski, „Kijów 1920”, Bellona, Warszawa 1999, s. 34 (strona pliku PDF).",
+   "link": "",
+   "stan": "tylko fragment",
+   "grupa": "Wyszczelski"
+  },
+  {
+   "nr": 17,
+   "opis": "W. Dornik i in., „The Emergence of Ukraine: Self-Determination, Occupation, and War in Ukraine, 1917–1922”, CIUS Press, 2015, s. 14–16, 26, 60–63.",
+   "link": "https://library.oapen.org/handle/20.500.12657/32934",
+   "stan": "z opisu na mapie"
+  },
+  {
+   "nr": 18,
+   "opis": "W. Lenin, list do komunistów w Penzie, 11 sierpnia 1918, tekst źródłowy, Marxists Internet Archive (za Biblioteką Kongresu).",
+   "link": "https://www.marxists.org/archive/lenin/works/1918/aug/11c.htm",
+   "stan": "otwarte",
+   "grupa": "listy Lenina"
+  },
+  {
+   "nr": 19,
+   "opis": "L. Siegelbaum, „State-Building: State Security”, Seventeen Moments in Soviet History, Michigan State University.",
+   "link": "https://soviethistory.msu.edu/1917/state-security/",
+   "stan": "otwarte",
+   "grupa": "MSU"
+  },
+  {
+   "nr": 20,
+   "opis": "Tekst o czerwonym terrorze z wypowiedzią A. Margolisa z „Memoriału”, Radio Swoboda, 2013.",
+   "link": "https://www.svoboda.org/a/25093564.html",
+   "stan": "tylko fragment",
+   "grupa": "RFE/RL"
+  },
+  {
+   "nr": 21,
+   "opis": "S. A. Boniece, „Kaplan, Fanya”, „Encyclopedia of Russian History”, Macmillan Reference USA.",
+   "link": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/kaplan-fanya",
+   "stan": "otwarte",
+   "grupa": "Boniece"
+  },
+  {
+   "nr": 22,
+   "opis": "W. Lenin, list do G. Fiodorowa, 9 sierpnia 1918, w: „Collected Works”, t. 35, Progress Publishers, Moskwa 1976, s. 349.",
+   "link": "https://www.marxists.org/archive/lenin/works/1918/aug/09gff.htm",
+   "stan": "otwarte",
+   "grupa": "listy Lenina"
+  },
+  {
+   "nr": 23,
+   "opis": "V. Brovkin, „Red Terror”, „Encyclopedia of Russian History”, Macmillan Reference USA.",
+   "link": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/red-terror",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 24,
+   "opis": "L. Wyszczelski, „Warszawa 1920”, Bellona, Warszawa, s. 10–12, 75–76, 237–238 (strony pliku PDF).",
+   "link": "",
+   "stan": "tylko fragment",
+   "grupa": "Wyszczelski"
+  },
+  {
+   "nr": 25,
+   "opis": "M. Klimecki, „Pochód Tuchaczewskiego nad Wisłę”, Instytut Pamięci Narodowej, Warszawa, s. 3–6, 26.",
+   "link": "https://edukacja.ipn.gov.pl/download/87/449414/MichalKlimeckiPochodTuchaczewskiegonadWisle.pdf",
+   "stan": "tylko fragment",
+   "grupa": "IPN"
+  },
+  {
+   "nr": 26,
+   "opis": "R. C. Tucker, „Stalinism versus Bolshevism? A Reconsideration”, Kennan Institute, Wilson Center, 1984.",
+   "link": "https://www.wilsoncenter.org/sites/default/files/media/documents/publication/op169_stalinism_vs_bolshevism_tucker_1984.pdf",
+   "stan": "tylko fragment"
+  },
+  {
+   "nr": 27,
+   "opis": "Rozmowa z A. Chwalbą o Bitwie Warszawskiej, dzieje.pl (PAP).",
+   "link": "https://dzieje.pl/node/118439",
+   "stan": "tylko fragment",
+   "grupa": "PAP"
+  },
+  {
+   "nr": 28,
+   "opis": "M. Szumiło, „Bitwa warszawska 1920 r.”, Przystanek Historia, IPN.",
+   "link": "https://przystanekhistoria.pl/pa2/teksty/72782,Bitwa-warszawska-1920-r.html",
+   "stan": "tylko fragment",
+   "grupa": "IPN"
+  },
+  {
+   "nr": 29,
+   "opis": "L. Siegelbaum, „Lenin Introduces NEP”, Seventeen Moments in Soviet History, Michigan State University.",
+   "link": "https://soviethistory.msu.edu/1921/new-economic-policy/",
+   "stan": "tylko fragment",
+   "grupa": "MSU"
+  },
+  {
+   "nr": 30,
+   "opis": "M. C. Spechler, „New Economic Policy”, „Encyclopedia of Russian History”, Macmillan Reference USA.",
+   "link": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/new-economic-policy",
+   "stan": "tylko fragment"
+  },
+  {
+   "nr": 31,
+   "opis": "J. von Geldern, „Kronstadt Uprising”, Seventeen Moments in Soviet History, Michigan State University.",
+   "link": "https://soviethistory.msu.edu/1921/kronstadt-uprising/",
+   "stan": "tylko fragment",
+   "grupa": "MSU"
+  },
+  {
+   "nr": 32,
+   "opis": "A. Chapple, „«Shot Like Partridges»: The Crushing of the Kronstadt Uprising”, RFE/RL, 2021.",
+   "link": "https://www.rferl.org/amp/crushing-of-kronstadt-uprising-lenin/31102658.html",
+   "stan": "z opisu na mapie",
+   "grupa": "RFE/RL"
+  },
+  {
+   "nr": 33,
+   "opis": "L. Siegelbaum, „Tenth Party Congress”, Seventeen Moments in Soviet History, Michigan State University.",
+   "link": "https://soviethistory.msu.edu/1921/tenth-party-congress/",
+   "stan": "otwarte",
+   "grupa": "MSU"
+  },
+  {
+   "nr": 34,
+   "opis": "E. C. Landis, „Situating Peasant War, 1918–21”, w: „Military Affairs in Russia’s Great War and Revolution”, ks. 3, Slavica, Bloomington 2021, s. 19–21.",
+   "link": "https://radar.brookes.ac.uk/radar/file/3df64bf5-85b0-4898-aa81-d9a5f5690abf/1/Situating%20peasant%20war%20-%209780893574406%20-%202022%20-%20Landis.pdf",
+   "stan": "z opisu na mapie"
+  },
+  {
+   "nr": 35,
+   "opis": "„Famine of 1921–22”, Seventeen Moments in Soviet History, Michigan State University.",
+   "link": "https://soviethistory.msu.edu/1921/famine-of-1921-22/",
+   "stan": "tylko fragment",
+   "grupa": "MSU"
+  },
+  {
+   "nr": 36,
+   "opis": "B. Souvarine, „A Point of History”, „Dissent”, jesień 1958.",
+   "link": "https://dissentmagazine.org/article/a-point-of-history/",
+   "stan": "otwarte",
+   "grupa": "Souvarine"
+  },
+  {
+   "nr": 37,
+   "opis": "D. C. Watt, „From the Finland Station”, „The Spectator”, 16 maja 1958 (o badaniach W. Hahlwega).",
+   "link": "https://archive.spectator.co.uk/article/16th-may-1958/9/from-the-finland-station",
+   "stan": "tylko fragment"
+  },
+  {
+   "nr": 38,
+   "opis": "S. Lyandres, „The Bolsheviks’ «German Gold» Revisited: An Inquiry into the 1917 Accusations”, The Carl Beck Papers 1106, Pittsburgh 1995.",
+   "link": "https://carlbeckpapers.pitt.edu/ojs/cbp/article/view/63",
+   "stan": "tylko fragment"
+  },
+  {
+   "nr": 39,
+   "opis": "M. C. Hickey, „July Days of 1917”, „Encyclopedia of Russian History”, Macmillan Reference USA.",
+   "link": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/july-days-1917",
+   "stan": "z opisu na mapie"
+  },
+  {
+   "nr": 40,
+   "opis": "S. K. Wegren, „Decree on Land”, „Encyclopedia of Russian History”, Macmillan Reference USA.",
+   "link": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/decree-land",
+   "stan": "z opisu na mapie"
+  },
+  {
+   "nr": 41,
+   "opis": "V. Serge, „Year One of the Russian Revolution”, rozdz. 9 (autor był działaczem bolszewickim).",
+   "link": "https://www.marxists.org/archive/serge/1930/year-one/ch09.htm",
+   "stan": "z opisu na mapie"
+  },
+  {
+   "nr": 42,
+   "opis": "D. Hallas, „The Communist International”, „International Socialism”, 1974.",
+   "link": "https://www.marxists.org/archive/hallas/works/1974/02/comintern.htm",
+   "stan": "z opisu na mapie"
+  },
+  {
+   "nr": 43,
+   "opis": "A. Zolotov Jr., „Voyage of the Philosophers’ Ship”, „The Moscow Times”, 27 sierpnia 2002.",
+   "link": "https://www.themoscowtimes.com/archive/voyage-of-the-philosophers-ship",
+   "stan": "tylko fragment"
+  },
+  {
+   "nr": 44,
+   "opis": "A. Kwakin, „Istoriczeskije uroki wysyłki”, „Slavica Lundensia” 22, Lund 2005, s. 198, 202–214.",
+   "link": "https://journals.lub.lu.se/sl/article/download/10115/8533/",
+   "stan": "z opisu na mapie"
+  },
+  {
+   "nr": 45,
+   "opis": "D. Steila, „Russia Abroad: 100 Years After the «Philosophical Steamer»”, „RUDN Journal of Philosophy” 26, 2022, s. 7–9.",
+   "link": "https://iris.unito.it/retrieve/e27ce435-0802-2581-e053-d805fe0acbaa/2022_Steila_RUDN.pdf",
+   "stan": "z opisu na mapie"
+  },
+  {
+   "nr": 46,
+   "opis": "W. Lenin, „Letter to the Congress”, 23 grudnia 1922 – 4 stycznia 1923, tekst źródłowy, Marxists Internet Archive.",
+   "link": "https://www.marxists.org/archive/lenin/works/1922/dec/testamnt/congress.htm",
+   "stan": "otwarte",
+   "grupa": "listy Lenina"
+  },
+  {
+   "nr": 47,
+   "opis": "Ch. Williams, „Lenin’s Testament”, „Encyclopedia of Russian History”, Macmillan Reference USA.",
+   "link": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/lenins-testament",
+   "stan": "otwarte"
+  },
+  {
+   "nr": 48,
+   "opis": "„Fanya Kaplan”, EBSCO Research Starters.",
+   "link": "https://ebsco.com/research-starters/history/fanya-kaplan",
+   "stan": "z opisu na mapie",
+   "grupa": "EBSCO"
+  },
+  {
+   "nr": 49,
+   "opis": "L. Trocki, „On the Suppressed Testament of Lenin”, 1932.",
+   "link": "https://www.marxists.org/archive/trotsky/1932/12/lenin.htm",
+   "stan": "z opisu na mapie"
+  },
+  {
+   "nr": 50,
+   "opis": "B. Souvarine, „Stalin. A Critical Survey of Bolshevism”, Alliance Book Corporation, Nowy Jork 1939, s. 285–286.",
+   "link": "https://archive.org/details/stalinacriticals027965mbp",
+   "stan": "z opisu na mapie",
+   "grupa": "Souvarine"
+  },
+  {
+   "nr": 51,
+   "opis": "E. P. Keleher, R. D. King, „Bolsheviks Mount the October Revolution”, EBSCO Research Starters, 2021.",
+   "link": "https://www.ebsco.com/research-starters/history/bolsheviks-mount-october-revolution",
+   "stan": "z opisu na mapie",
+   "grupa": "EBSCO"
+  }
+ ],
+ "fakty": [
+  {
+   "gdzie": "metryczka",
+   "fakt": "Daty życia, pochodzenie i urząd.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) 22 kwietnia 1870, Symbirsk; 21 stycznia 1924; przewodniczący Rady Komisarzy Ludowych od przewrotu do śmierci"
+    },
+    {
+     "zrodlo": 2,
+     "cytat": "(streszczenie) te same daty; Symbirsk, Gorki pod Moskwą; szef rządu 1917–1924"
+    },
+    {
+     "zrodlo": 3,
+     "cytat": "(streszczenie) 10 (22) kwietnia 1870; 21 stycznia 1924; żona Krupska"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "(streszczenie) syn regionalnego inspektora szkolnego; ślub z Krupską na zesłaniu"
+    }
+   ]
+  },
+  {
+   "gdzie": "wstęp",
+   "fakt": "Państwo jednej partii.",
+   "dowody": [
+    {
+     "zrodlo": 2,
+     "cytat": "(streszczenie) niektóre państwa nadal rządzone według jego zasad"
+    },
+    {
+     "zrodlo": 3,
+     "cytat": "(streszczenie) szybki monopol partii na władzę, poparcie dla „czerwonego terroru”"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "(streszczenie) zakaz partii opozycyjnych, dyktatura partii, terror policji"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "(streszczenie) usunął wszystkie partie konkurencyjne, także socjalistyczne; państwo partyjne"
+    }
+   ]
+  },
+  {
+   "gdzie": "decyzja 1917",
+   "fakt": "Przyczyny i cel przewrotu.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) zyski bolszewików po sprawie Korniłowa; przewrót improwizowany, możliwy początek w Moskwie, Piotrogrodzie, Helsinkach"
+    },
+    {
+     "zrodlo": 6,
+     "cytat": "(streszczenie) dalsza wojna, zwlekanie z Konstytuantą; listy z Finlandii z żądaniem powstania; rewolucja jako sygnał dla Europy; cechy przewrotu i powstania ludowego"
+    },
+    {
+     "zrodlo": 7,
+     "cytat": "(streszczenie) większość w radach obu stolic; ukrywanie się w Finlandii; głosowanie 10 do 2; większość partii wolała rząd socjalistów"
+    },
+    {
+     "zrodlo": 10,
+     "cytat": "(streszczenie) przebieg przewrotu, za opisem na mapie"
+    },
+    {
+     "zrodlo": 51,
+     "cytat": "(streszczenie) obalenie rządu Kiereńskiego, za opisem na mapie"
+    }
+   ]
+  },
+  {
+   "gdzie": "decyzja 1917",
+   "fakt": "Wybory do Konstytuanty i jej rozwiązanie.",
+   "dowody": [
+    {
+     "zrodlo": 9,
+     "cytat": "(streszczenie) 24 procent głosów dla bolszewików, przełożone wybory, odmowa uznania wyniku"
+    },
+    {
+     "zrodlo": 11,
+     "cytat": "(streszczenie) mniej niż 25 procent; opinia R. Service’a o skutkach"
+    },
+    {
+     "zrodlo": 12,
+     "cytat": "(streszczenie) przebieg posiedzenia i rozwiązanie, za opisem na mapie"
+    }
+   ]
+  },
+  {
+   "gdzie": "decyzja 1918 (Brześć)",
+   "fakt": "Pokój brzeski.",
+   "dowody": [
+    {
+     "zrodlo": 2,
+     "cytat": "(streszczenie) wojna rewolucyjna niemożliwa według Lenina; podpis 3 marca 1918"
+    },
+    {
+     "zrodlo": 8,
+     "cytat": "(streszczenie) rewolucja światowa podporządkowana utrzymaniu władzy"
+    },
+    {
+     "zrodlo": 13,
+     "cytat": "(streszczenie) 780 tys. km², 56 mln ludzi, 89 procent węgla; groźba dymisji; odmowa przeczytania układu; odejście lewicowych eserowców; unieważnienie po klęsce Niemiec"
+    },
+    {
+     "zrodlo": 14,
+     "cytat": "(streszczenie) taktyka Trockiego, ofensywa z 18 lutego, zyskanie czasu kosztem ziemi"
+    },
+    {
+     "zrodlo": 15,
+     "cytat": "(streszczenie) przerwanie rozmów i ofensywa, za opisem na mapie"
+    },
+    {
+     "zrodlo": 16,
+     "cytat": "(streszczenie) s. 34: pokój z 3 marca 1918 podpisany dla spokoju wewnętrznego"
+    },
+    {
+     "zrodlo": 17,
+     "cytat": "(streszczenie) unieważnienie w listopadzie 1918, za opisem na mapie; Czeka, s. 26"
+    }
+   ]
+  },
+  {
+   "gdzie": "decyzja 1918 (terror)",
+   "fakt": "Czerwony terror i osobiste polecenia Lenina.",
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "(streszczenie) cytat z listu z 1918 roku za R. Service’em"
+    },
+    {
+     "zrodlo": 18,
+     "cytat": "(streszczenie) nakaz powieszenia co najmniej 100 kułaków na oczach ludzi, zakładnicy, dopisek o twardszych ludziach"
+    },
+    {
+     "zrodlo": 19,
+     "cytat": "(streszczenie) 6300 egzekucji w 20 guberniach według danych urzędowych, zapewne za mało; Dzierżyński na czele Czeki"
+    },
+    {
+     "zrodlo": 20,
+     "cytat": "(streszczenie) treść dekretu z 5 września; terror przed zamachami; zamach z 30 sierpnia"
+    },
+    {
+     "zrodlo": 21,
+     "cytat": "(streszczenie) aresztowanie, brak świadków strzału, kłopoty ze wzrokiem, szybka egzekucja, zaprzeczenia eserowców"
+    },
+    {
+     "zrodlo": 22,
+     "cytat": "(streszczenie) „natychmiast zorganizować masowy terror”, 9 sierpnia 1918"
+    },
+    {
+     "zrodlo": 23,
+     "cytat": "(streszczenie) około 15 tysięcy straconych w 1918 roku; decydowała grupa społeczna, nie wina"
+    },
+    {
+     "zrodlo": 41,
+     "cytat": "(streszczenie) przebieg zamachu, za opisem na mapie"
+    },
+    {
+     "zrodlo": 48,
+     "cytat": "(streszczenie) sprawa Kaplan, za opisem na mapie"
+    }
+   ]
+  },
+  {
+   "gdzie": "decyzja 1920",
+   "fakt": "Marsz na Warszawę.",
+   "dowody": [
+    {
+     "zrodlo": 8,
+     "cytat": "(streszczenie) atak na Polskę zakończony klęską"
+    },
+    {
+     "zrodlo": 24,
+     "cytat": "(streszczenie) s. 10–12: przygotowania obu stron; s. 75–76: plan sowietyzacji Polski; s. 237: niepokój Lenina 18 sierpnia"
+    },
+    {
+     "zrodlo": 25,
+     "cytat": "(streszczenie) telegram z 27 lutego 1920; sprawdzenie bagnetami gotowości do rewolucji; euforia po meldunkach"
+    },
+    {
+     "zrodlo": 26,
+     "cytat": "(streszczenie) marsz na Warszawę jako przykład niesienia rewolucji siłą, po polskim ataku na Ukrainę"
+    },
+    {
+     "zrodlo": 27,
+     "cytat": "(streszczenie) słowa o bagnetach; wątpliwość, czy planowano atak na Niemcy"
+    },
+    {
+     "zrodlo": 28,
+     "cytat": "(streszczenie) depesza do Stalina z 23 lipca; klęska pod Warszawą"
+    }
+   ]
+  },
+  {
+   "gdzie": "decyzja 1921",
+   "fakt": "Nowa Polityka Ekonomiczna.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) podatek w naturze, najważniejsze gałęzie w rękach państwa"
+    },
+    {
+     "zrodlo": 2,
+     "cytat": "(streszczenie) złagodzenie kursu, żeby nie stracić władzy"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "(streszczenie) potępienie frakcji w partii"
+    },
+    {
+     "zrodlo": 29,
+     "cytat": "(streszczenie) strajki, bunty, podatek niższy od kontyngentów, wolna sprzedaż nadwyżek"
+    },
+    {
+     "zrodlo": 30,
+     "cytat": "(streszczenie) odwrót na X Zjeździe, strajki, Kronsztad, handel prywatny, banki i handel zagraniczny w rękach państwa"
+    },
+    {
+     "zrodlo": 31,
+     "cytat": "(streszczenie) marynarze jako dawni sojusznicy bolszewików"
+    },
+    {
+     "zrodlo": 32,
+     "cytat": "(streszczenie) stłumienie powstania, za opisem na mapie"
+    },
+    {
+     "zrodlo": 33,
+     "cytat": "(streszczenie) notatka Lenina o zadowoleniu średnich chłopów; zakaz frakcji, użyty później przez Stalina"
+    },
+    {
+     "zrodlo": 34,
+     "cytat": "(streszczenie) przejście do NEP, za opisem na mapie"
+    },
+    {
+     "zrodlo": 35,
+     "cytat": "(streszczenie) około 5 milionów zmarłych; głód tuż po wprowadzeniu NEP"
+    }
+   ]
+  },
+  {
+   "gdzie": "oś 1887–1914",
+   "fakt": "Młodość i emigracja.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) zesłanie i ślub; wezwanie do wojny domowej we wrześniu 1914; Martow wśród krytyków"
+    },
+    {
+     "zrodlo": 2,
+     "cytat": "(streszczenie) aresztowanie w grudniu 1895, trzy lata zesłania; Kraków od 1912; areszt w 1914"
+    },
+    {
+     "zrodlo": 3,
+     "cytat": "(streszczenie) egzekucja 8 maja starego stylu; aresztowanie w 1895 roku; zjazd w Brukseli i Londynie"
+    },
+    {
+     "zrodlo": 5,
+     "cytat": "(streszczenie) brat stracony 20 maja 1887; usunięcie z uczelni; rozłam w 1903 roku"
+    },
+    {
+     "zrodlo": 6,
+     "cytat": "(streszczenie) tylko Lenin wzywał do rewolucji we wszystkich walczących krajach"
+    }
+   ]
+  },
+  {
+   "gdzie": "oś 1917",
+   "fakt": "Powrót i lipiec.",
+   "dowody": [
+    {
+     "zrodlo": 36,
+     "cytat": "(streszczenie) Niemcy nie „wysłali” Lenina, brak układu politycznego; cytat z Ludendorffa o osłabieniu Rosji"
+    },
+    {
+     "zrodlo": 37,
+     "cytat": "(streszczenie) przejazd przez Niemcy; W. Hahlweg: siłą napędową był Lenin; D. C. Watt: późniejsza tajna pomoc finansowa"
+    },
+    {
+     "zrodlo": 38,
+     "cytat": "(streszczenie) oskarżenie z lipca 1917 o służbę Niemcom; telegramy nie zostały uznane za rozstrzygający dowód (fragment tekstu z wyszukiwania)"
+    },
+    {
+     "zrodlo": 39,
+     "cytat": "(streszczenie) dni lipcowe, za opisem na mapie"
+    },
+    {
+     "zrodlo": 40,
+     "cytat": "(streszczenie) dekret o ziemi, za opisem na mapie"
+    }
+   ]
+  },
+  {
+   "gdzie": "oś 1919–1924",
+   "fakt": "Komintern, wygnanie uczonych, choroba i testament.",
+   "dowody": [
+    {
+     "zrodlo": 2,
+     "cytat": "(streszczenie) Komintern utworzony w 1919 roku"
+    },
+    {
+     "zrodlo": 3,
+     "cytat": "(streszczenie) udar w maju 1922"
+    },
+    {
+     "zrodlo": 4,
+     "cytat": "(streszczenie) trzy udary; balsamowanie wbrew woli Lenina i rodziny"
+    },
+    {
+     "zrodlo": 42,
+     "cytat": "(streszczenie) powstanie Kominternu, za opisem na mapie"
+    },
+    {
+     "zrodlo": 43,
+     "cytat": "(streszczenie) wygnanie Bierdiajewa i innych, statek z 28 września 1922"
+    },
+    {
+     "zrodlo": 44,
+     "cytat": "(streszczenie) wysyłka uczonych, za opisem na mapie"
+    },
+    {
+     "zrodlo": 45,
+     "cytat": "(streszczenie) wysyłka uczonych, za opisem na mapie"
+    },
+    {
+     "zrodlo": 46,
+     "cytat": "(streszczenie) dopisek z 4 stycznia 1923: usunąć Stalina; ocena Trockiego"
+    },
+    {
+     "zrodlo": 47,
+     "cytat": "(streszczenie) okoliczności powstania i ukrycia listu"
+    }
+   ]
+  },
+  {
+   "gdzie": "ludzie",
+   "fakt": "Związki z najbliższymi współpracownikami.",
+   "dowody": [
+    {
+     "zrodlo": 1,
+     "cytat": "(streszczenie) Lenin sam wyniósł Stalina na urząd w 1922 roku"
+    },
+    {
+     "zrodlo": 49,
+     "cytat": "(streszczenie) losy testamentu, za opisem na mapie"
+    },
+    {
+     "zrodlo": 50,
+     "cytat": "(streszczenie) mianowanie Stalina w 1922 roku, za opisem na mapie"
+    }
+   ]
+  }
+ ],
+ "rozbieznosci": [
+  "Aresztowanie: SNL i Rosenfeldt podają rok 1895, a Read grudzień 1896. Przyjęto 1895.",
+  "Egzekucja brata: 8 maja 1887 (kalendarz juliański) to 20 maja według kalendarza używanego dziś.",
+  "Pierwszy udar: Read i Rosenfeldt podają maj 1922, Lauber początek 1922 roku.",
+  "Liczba rozstrzelanych w 1918 roku: dane Czeki 6300 (Siegelbaum), około 15 tysięcy (Brovkin). Za cały rok 1918 i siedem miesięcy 1919 Czeka podała 8389.",
+  "Rany z 1918 roku: SNL pisze o obrażeniach głowy, opis na mapie o szyi i ramieniu. W karcie podano tylko, że został postrzelony.",
+  "Ofiary głodu 1921–1922: szacunki od około miliona do ponad 5 milionów. W karcie podano liczbę Siegelbauma.",
+  "Straty po pokoju brzeskim: Boniece pisze o 56 milionach ludzi, Leidinger o 34 procentach ludności."
+ ]
+}

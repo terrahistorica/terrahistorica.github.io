@@ -4,15 +4,15 @@
   "podtytul": "Tajna policja NRD zbierała nawet zapachy ludzi",
   "data": "1950–1990",
   "miejsce": "Niemiecka Republika Demokratyczna",
-  "minuty": 3,
+  "minuty": 9,
   "obraz": {
     "plik": "biuro.jpg",
     "alt": "Gabinet Ericha Mielkego z biurkiem i telefonami",
     "podpis": "Gabinet Ericha Mielkego w dawnej centrali Stasi, dziś muzeum. Zdjęcie z 2012 r.{15}"
   },
   "wstep": [
-    "Berlin Wschodni, 15 stycznia 1990 roku. Tysiące ludzi wchodzą do centrali tajnej policji przy Normannenstrasse.{12}{13}{14}",
-    "Znajdują akta milionów osób.{12}{13}{14} Wielu dowie się z nich, że donosił na nich kolega z pracy, sąsiad albo mąż.{12}{13}{14}"
+    "Berlin Wschodni, 15 stycznia 1990 roku. Tysiące ludzi wchodzą do centrali tajnej policji przy Normannenstrasse.{13}{14}{32}",
+    "Stasi zostawiła akta nawet sześciu milionów osób, podają Al Jazeera i Berlin Wall Map.{8}{13} Wielu ludzi dowie się z nich, że donosił na nich kolega z pracy, sąsiad albo mąż.{12}{13}{14}"
   ],
   "przebieg": {
     "tytul": "Od założenia do końca",
@@ -105,37 +105,96 @@
         ]
       },
       {
-        "kiedy": "Od 1957",
+        "kiedy": "17 czerwca 1953",
+        "tytul": "Zaskoczona policja",
+        "plansza": "nrd",
+        "punkty": [
+          "Berlin",
+          "Lipsk"
+        ],
+        "tekst": [
+          "W całej NRD wybucha powstanie. Stasi się go nie spodziewa.{3}{4}{9} Historyk Klaus Bästlein pisze, że protesty objęły co najmniej 373 miejscowości, a stłumić je pomogły wojska radzieckie. Szukano kozła ofiarnego i stanowisko stracił minister Wilhelm Zaisser.{3}",
+          "Stasi wyciąga wniosek: potrzebuje więcej donosicieli. Archiwum Akt Stasi szacuje, że przed powstaniem było ich 10–15 tysięcy, a w 1962 roku około 108 tysięcy.{4}"
+        ]
+      },
+      {
+        "kiedy": "1 kwietnia 1955",
+        "tytul": "Trzy kieliszki",
+        "plansza": "nrd",
+        "punkty": [
+          "Berlin"
+        ],
+        "tekst": [
+          "Stasi porywa też ludzi z Berlina Zachodniego.{3}{9}{19}{20} Jeden z nich to dziennikarz Karl Wilhelm Fricke, krytyk partii SED.{16}{19}{20} Po latach opowiedział tygodnikowi „Der Spiegel”, że poszedł do znajomych na kolację. Wypił trzy kieliszki wódki, która smakowała trochę mydłem, i stracił przytomność. Obudził się w areszcie Stasi.{20}",
+          "Przesłuchiwano go piętnaście miesięcy, a potem tajny sąd skazał go na cztery lata, podaje Miejsce Pamięci Hohenschönhausen.{16} Prawnika Waltera Linsego porwano w 1952 roku przed domem i zabito w Moskwie.{3}{19}{21} Archiwum Akt Stasi przytacza liczbę historyczki Susanne Muhle: 400–500 porwanych do połowy lat 60.{18}"
+        ],
+        "obraz": {
+          "plik": "nakaz.jpg",
+          "alt": "Formularz po niemiecku z nagłówkiem „Haftbeschluß”, wypełniony ręcznie i podpisany",
+          "podpis": "Nakaz aresztowania Frickego z 13 kwietnia 1955 r. Powód: „działalność agenturalna przeciw NRD”. Na dole podpis Mielkego.{45}"
+        }
+      },
+      {
+        "kiedy": "od 1957",
         "tytul": "Era Mielkego",
         "plansza": "uklad",
         "tekst": [
-          "Szefem zostaje Erich Mielke. Rządzi 32 lata.{11}{13}{14}"
+          "Szefem zostaje Erich Mielke. Rządzi 32 lata.{13}{14}{41} W latach 70. i 80. w każdy wtorek spotyka się z szefem partii Erichem Honeckerem. We dwóch ustalają na przykład, co zrobić z ważnym przeciwnikiem, pisze historyk Jens Gieseke.{11}",
+          "Mielke prowadzi też klub sportowy Dynamo. Berlin Wall Map podaje, że piłkarze BFC Dynamo mieli przychylnych sędziów i pierwszeństwo w wyborze talentów. Zdobyli dziesięć tytułów mistrza NRD z rzędu.{13}"
         ]
       },
       {
-        "kiedy": "Lata 50. i 60.",
-        "tytul": "Przemoc",
-        "plansza": "uklad",
-        "tekst": [
-          "Na początku Stasi używa przemocy: aresztuje ludzi i wymusza zeznania.{9}{11}{13}"
-        ]
-      },
-      {
-        "kiedy": "Lata 70. i 80.",
+        "kiedy": "styczeń 1976",
         "tytul": "Rozkład",
         "plansza": "uklad",
         "tekst": [
-          "Potem przychodzi cichsza metoda, nazwana „rozkładem”. W 1976 roku opisuje ją dyrektywa 1/76.{9}{13}{14}",
-          "Stasi rozsiewa plotki, psuje kariery i rozbija małżeństwa. Ofiara nie wie, kto za tym stoi.{9}{13}{14}",
-          "Agenci wchodzą też do mieszkań i przestawiają rzeczy.{4}{13}{14}"
+          "W latach 50. Stasi biła, aresztowała i wymuszała zeznania.{9}{11}{13}{16} Masowe aresztowania psuły jednak opinię NRD za granicą.{9}{13}{22} Cichszą metodę, nazwaną „rozkładem”, opisuje dyrektywa 1/76.{13}{14}{22}",
+          "Dokument zaleca „systematyczne organizowanie niepowodzeń zawodowych i społecznych, żeby podkopać wiarę w siebie”.{22} Oficerowie uczą się potrzebnych do tego metod w szkole Stasi w Poczdamie, w katedrze „psychologii operacyjnej”, podaje bpb, niemiecka państwowa instytucja edukacyjna.{23} Stasi rozsiewa więc plotki, psuje kariery i rozbija małżeństwa. Ofiara nie wie, kto za tym stoi.{9}{13}{14}{23}",
+          "Agenci wchodzą też do mieszkań i przestawiają rzeczy. Właściciel ma pomyśleć, że traci rozum.{4}{13}{14}{23}"
         ]
       },
       {
-        "kiedy": "Na co dzień",
+        "kiedy": "19 listopada 1976",
+        "tytul": "Więzienie, którego nie ma na mapie",
+        "plansza": "nrd",
+        "punkty": [
+          "Berlin"
+        ],
+        "tekst": [
+          "Pisarz Jürgen Fuchs protestuje, bo NRD odebrała obywatelstwo bardowi Wolfowi Biermannowi. Trafia na 281 dni do aresztu Stasi w berlińskiej dzielnicy Hohenschönhausen.{24}{25}{26}",
+          "Przez to miejsce przeszło do 1989 roku około 11 tysięcy ludzi, podaje tamtejsze Miejsce Pamięci.{16} Więźniom nie mówiono, gdzie są, i nie pozwalano im spotkać innych więźniów.{7}{16}{25} Nie było go też na planach miasta, wspomina późniejsza więźniarka Vera Lengsfeld.{7}",
+          "Fuchs uczy się swoich przesłuchań na pamięć i spisuje je po wydaleniu na Zachód.{7}{24}{25} Śledczy ostrzega go na koniec: „Niech pan z nami potem nie zadziera. Znajdziemy pana wszędzie. Także na Zachodzie. Wypadki samochodowe zdarzają się wszędzie”.{25}{26}"
+        ]
+      },
+      {
+        "kiedy": "10 marca 1981",
+        "tytul": "Podpis i pseudonim",
+        "plansza": "nrd",
+        "punkty": [
+          "Rostock"
+        ],
+        "tekst": [
+          "Szesnastolatka z okolic Rostocku podpisuje zobowiązanie. Archiwum, które ogłosiło ten dokument, nazywa ją Ute Beden, bo prawdziwe nazwisko dziecka jest chronione. „Zobowiązuję się dobrowolnie”, pisze dziewczyna, i obiecuje „najściślejsze milczenie”. Wybiera pseudonim „Shenja”.{4}",
+          "Jako dziewięciolatkę zabrano ją do domu dziecka. Jej matka chciała wyjechać z NRD i dostała za to dziesięć miesięcy więzienia. Później, już na studiach, „Shenja” donosi na innych.{4}"
+        ]
+      },
+      {
+        "kiedy": "na co dzień",
         "tytul": "Zapach w słoiku",
         "plansza": "uklad",
         "tekst": [
-          "Stasi otwiera listy i podsłuchuje telefony.{4}{13}{14} Zbiera nawet zapachy. Materiał z krzesła, na którym siedział przesłuchiwany, trafia do słoika.{4}{13}{14}"
+          "Stasi otwiera listy i podsłuchuje telefony.{4}{13}{14} Zbiera nawet zapachy. Materiał z krzesła, na którym siedział przesłuchiwany, trafia do słoika.{4}{13}{14}{42} Pies tropiący może potem sprawdzić, czy ten człowiek dotykał ulotki.{13}{14}{42}"
+        ]
+      },
+      {
+        "kiedy": "13 listopada 1989",
+        "tytul": "„Kocham przecież wszystkich”",
+        "plansza": "nrd",
+        "punkty": [
+          "Berlin"
+        ],
+        "tekst": [
+          "Mur berliński upadł cztery dni wcześniej. Mielke, który złożył już dymisję, przemawia w parlamencie NRD i jąka: „Kocham przecież wszystkich… wszystkich ludzi”.{3}{13}{41} Berlin Wall Map pisze, że sala się śmiała, a w ministerstwie pracowały już niszczarki.{13}"
         ]
       },
       {
@@ -148,7 +207,8 @@
           "Rostock"
         ],
         "tekst": [
-          "Mur berliński już upadł. Stasi niszczy akta.{9}{12}{13}{14} 4 grudnia 1989 roku ludzie zajmują jej urzędy, żeby to przerwać.{9}{13}{14}"
+          "Stasi niszczy akta.{9}{13}{28}{30} W Erfurcie pierwsze ruszają kobiety z grupy „Kobiety na rzecz Zmiany”.{27}{28}{44} To pierwsze zajęcie urzędu Stasi w kraju.{28}{29}{30} Kilka minut wcześniej mieszkańcy Rathenow zablokowali swój urząd, przypomina Marianne Birthler.{47} Bramę blokuje ciężarówka miejskich zakładów.{27}{28}{30}",
+          "„Nie mamy pieców, mamy centralne ogrzewanie”, słyszą od funkcjonariuszy. Niedługo potem znajdują w kotłowni duży piec do palenia papieru, wspomina uczestniczka Gabriele Stötzer. Worki z aktami trafiają do pustych cel i pilnują ich mieszkańcy.{27} Tego samego dnia ludzie zajmują urzędy w Lipsku i Rostocku.{14}{27}{28}"
         ]
       },
       {
@@ -159,7 +219,25 @@
           "Berlin"
         ],
         "tekst": [
-          "Ludzie wchodzą do siedziby Stasi w Berlinie.{12}{13}{14} Większość akt przetrwała. Ich półki mają dziś 111 kilometrów.{12}{13}{14}"
+          "Ruch obywatelski Nowe Forum wzywa ludzi pod centralę „z fantazją i bez przemocy”. Bramy mają zostać symbolicznie zamurowane, podaje bpb.{32} Po piątej po południu, czytamy dalej, brama nagle się otwiera. Tłum trafia głównie do części z zaopatrzeniem i znajduje tam zachodnie przysmaki. Lecą szyby, z okien wypadają papiery i krzesła.{31}{32}",
+          "Większość akt przetrwała. Ich półki mają dziś 111 kilometrów.{12}{13}{14}{36}"
+        ],
+        "obraz": {
+          "plik": "szturm.jpg",
+          "alt": "Tłum ludzi pod dachem budynku, nad nimi transparent po niemiecku",
+          "podpis": "Demonstranci w centrali Stasi. Na transparencie: „Koniec z dyktaturą Stasi i SED oraz nazizmem”. Fot. Thomas Uhlemann, agencja ADN.{46}"
+        }
+      },
+      {
+        "kiedy": "4–28 września 1990",
+        "tytul": "Drugie zajęcie",
+        "plansza": "nrd",
+        "punkty": [
+          "Berlin"
+        ],
+        "tekst": [
+          "Za miesiąc Niemcy się zjednoczą. Rząd w Bonn chce oddać akta archiwum w Koblencji.{33}{34}{35} Około dwudziestu działaczy zajmuje więc archiwum w dawnej centrali i zaczyna głodówkę. Dołącza do nich Wolf Biermann.{33}{34}{35}",
+          "Wychodzą, gdy do traktatu zjednoczeniowego trafia dopisek o aktach.{33}{34}{35} Od stycznia 1992 roku ludzie czytają swoje teczki.{13}{14}{24}"
         ]
       }
     ]
@@ -187,7 +265,36 @@
     },
     "poWykresie": [
       "NRD miała niecałe 17 milionów mieszkańców. Jeden pracownik Stasi przypadał na około 180 osób.{11}{13}{14}"
-    ]
+    ],
+    "tabela": {
+      "tytul": "Kontrola na co dzień",
+      "naglowki": [
+        "Co",
+        "Ile"
+      ],
+      "wiersze": [
+        [
+          "Pracownicy w 1950 roku",
+          "około 2700{4}"
+        ],
+        [
+          "Przesyłki przeglądane jednego dnia",
+          "około 90 tysięcy{4}"
+        ],
+        [
+          "Pieniądze wyjęte z przesyłek, 1984–1989",
+          "około 32 milionów marek zachodnich{43}"
+        ],
+        [
+          "Podsłuchane rozmowy telefoniczne, 1986",
+          "prawie 2,6 miliona{4}"
+        ],
+        [
+          "Własne areszty śledcze",
+          "17{9}{25}"
+        ]
+      ]
+    }
   },
   "ludzie": {
     "tytul": "Ludzie",
@@ -196,17 +303,32 @@
       {
         "imie": "Erich Mielke",
         "kto": "minister, szef Stasi",
-        "tekst": "Trafił do więzienia, ale nie za Stasi. Skazano go w 1993 roku za zabicie dwóch policjantów w 1931 roku.{5}{6}{13}"
+        "tekst": "Trafił do więzienia, ale nie za Stasi. Skazano go w 1993 roku za zabicie dwóch policjantów w 1931 roku.{3}{5}{6}{13}{41} Dostał sześć lat, wyszedł wcześniej, w 1995 roku. Tak podaje Archiwum Akt Stasi.{41}"
+      },
+      {
+        "imie": "Jürgen Fuchs",
+        "kto": "pisarz",
+        "tekst": "Stasi nękała go także w Berlinie Zachodnim. Według jej własnego raportu dzwoniła do niego nocami i zamawiała na jego nazwisko przeprowadzki i odszczurzanie.{24} Zmarł w 1999 roku na białaczkę. Podejrzewał, że w areszcie go napromieniowano. Zespół badawczy archiwum celowego użycia promieniowania nie potwierdził.{24}"
       },
       {
         "imie": "Vera Lengsfeld",
         "kto": "działaczka praw obywatelskich",
-        "tekst": "Z akt dowiedziała się, że latami donosił na nią mąż, pseudonim „Donald”. Rozwiodła się z nim w 1992 roku.{7}{8}{14}"
+        "tekst": "W styczniu 1988 roku poszła na oficjalną demonstrację z cytatem z konstytucji NRD na transparencie. Trafiła do aresztu, opowiedziała „The Berliner”.{7} Na pierwszym przesłuchaniu nie chciała podać nazwiska. Przez godzinę oboje ze śledczym milczeli, aż ustąpił. Wyjechała z dziećmi do Anglii, a do Berlina Wschodniego wróciła 9 listopada 1989 roku. Kilka godzin później padł mur. Tak sama to wspomina.{7} Później odkryła, że latami donosił na nią mąż, pseudonim „Donald”. Rozwiodła się z nim w 1992 roku.{7}{8}{14}"
+      },
+      {
+        "imie": "Gabriele Stötzer",
+        "kto": "artystka z Erfurtu",
+        "tekst": "W 1976 roku zbierała podpisy w obronie Biermanna. Przesiedziała pięć miesięcy w areszcie Stasi, potem była w więzieniu dla kobiet Hoheneck. Trzynaście lat później sama zajmowała ten urząd. Opisała to dla bpb.{27}"
+      },
+      {
+        "imie": "Karl Wilhelm Fricke",
+        "kto": "dziennikarz",
+        "tekst": "Po wyjściu z więzienia wrócił na Zachód i dalej pisał o NRD. Porywacze nigdy nie stanęli przed sądem, podaje Slate za „Spieglem”.{20}"
       },
       {
         "imie": "Petra Riemann",
         "kto": "córka aktora",
-        "tekst": "Opowiedziała „The Irish Times”, że po latach odkryła drugie życie ojca. Był donosicielem „Richardem Königiem”.{12}"
+        "tekst": "Opowiedziała „The Irish Times”, że po latach odkryła drugie życie ojca. Był donosicielem „Richardem Königiem”. Opisywał nawet rozmowy z dziecięcych urodzin.{12}"
       }
     ]
   },
@@ -214,28 +336,38 @@
     "tytul": "Co wiemy na pewno, a co jest sporne",
     "pewne": [
       "Stasi działała od 1950 roku i słuchała tylko partii SED.{9}{11}{13}",
-      "W 1989 roku miała około 91 tysięcy pracowników.{9}{11}{12}{13}{14}",
-      "Niszczyła ludziom życie skrycie, bez wyroków.{9}{13}{14}"
+      "Niszczyła ludziom życie skrycie, bez wyroków.{9}{13}{14}",
+      "Zwykli ludzie zajęli jej urzędy i uratowali większość akt.{9}{12}{14}"
     ],
     "sporne": [
       {
         "pytanie": "Ilu było donosicieli?",
-        "odpowiedz": "Najczęściej podaje się około 189 tysięcy w 1989 roku. Inne opracowania piszą ostrożniej: co najmniej 170 tysięcy.{3}{10}{11}{13}"
+        "odpowiedz": "Najczęściej podaje się około 189 tysięcy w 1989 roku.{3}{10}{11}{14} To samo archiwum w innym materiale pisze o około 180 tysiącach, a Berlin Wall Map o co najmniej 170 tysiącach.{4}{13}"
       },
       {
         "pytanie": "Czy donosił „co drugi”?",
         "odpowiedz": "Nie. Krąży liczba ponad 620 tysięcy, ale to suma z czterdziestu lat, a nie z jednej chwili.{1}{2}{10}{14}"
       },
       {
+        "pytanie": "Dlaczego ludzie donosili?",
+        "odpowiedz": "Archiwum Akt Stasi pisze, że najczęściej z przekonania, rzadziej dla korzyści, a najrzadziej z powodu szantażu.{10} „The Irish Times” twierdzi, że zaszantażowano wielu.{12}"
+      },
+      {
+        "pytanie": "Kto otworzył bramę centrali?",
+        "odpowiedz": "Nie wiadomo na pewno, podaje bpb.{32} Archiwum Akt Stasi pisze, że policjantowi kazał to zrobić ksiądz Martin Montag, jeden z negocjatorów.{48} Historyk Klaus Bästlein pisze, że od środka kazał ją otworzyć major policji. Uważa ten dzień za sukces Stasi. Odtąd mogła mówić, że budynków pilnują też obywatele, a tysiące jej ludzi nadal tam wchodziły.{31}"
+      },
+      {
         "pytanie": "Ile akt zniszczono?",
-        "odpowiedz": "Dokładnie nie wiadomo. Zostało ponad 15 tysięcy worków podartych kartek, które archiwum skleja.{12}{13}{14}"
+        "odpowiedz": "Dokładnie nie wiadomo. Zostało ponad 15 tysięcy worków podartych kartek.{12}{13}{14}{36}"
       }
     ]
   },
   "dzis": {
     "tytul": "Dziś",
     "tekst": [
-      "Każdy, kogo Stasi śledziła, może przeczytać swoją teczkę.{12}{13}{14} Od 2021 roku aktami opiekuje się niemieckie Archiwum Federalne.{9}{12}{14}"
+      "Każdy, kogo Stasi śledziła, może przeczytać swoją teczkę.{12}{13}{14} Od 2021 roku aktami opiekuje się niemieckie Archiwum Federalne.{9}{13}{14} Archiwum podaje, że w samym 2025 roku o swoje teczki poprosiło ponad 31 tysięcy osób.{36}",
+      "Podarte kartki skleja się ręcznie. Z około 600 worków odzyskano 1,7 miliona kartek.{36}{37}{39} Program komputerowy złożył strony z 23 worków i projekt przerwano.{37}{38}{39}",
+      "Gabinet Mielkego i cele w Hohenschönhausen można zwiedzać.{7}{13}{17}{40}"
     ]
   },
   "mapa": {
@@ -319,7 +451,165 @@
         "opis": "Anagoria, Wikimedia Commons, CC BY 3.0.",
         "link": "https://commons.wikimedia.org/wiki/File:2012-06-Stasimuseum_Berlin_Buero_Erich_Mielke_01_anagoria.JPG",
         "jezyk": ""
-      }
+      },
+      {
+        "opis": "„Stasi prison”, Miejsce Pamięci Berlin-Hohenschönhausen.",
+        "link": "https://www.stiftung-hsh.de/en/topics/history/stasi-prison",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Miejsce Pamięci Berlin-Hohenschönhausen, opis na portalu miasta Berlin.",
+        "link": "https://www.berlin.de/museum/3109402-2926344-gedenkstaette-berlin-hohenschoenhausen.html",
+        "jezyk": "niem."
+      },
+      {
+        "opis": "„Entführung”, MfS-Lexikon, Bundesarchiv.",
+        "link": "https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/entfuehrung/",
+        "jezyk": "niem."
+      },
+      {
+        "opis": "S. Muhle, „Wie das MfS Menschen entführen ließ”, Bundeszentrale für politische Bildung, 2016.",
+        "link": "https://www.bpb.de/geschichte/deutsche-geschichte/stasi/223062/entfuehrungen",
+        "jezyk": "niem."
+      },
+      {
+        "opis": "„Les retours forcés en Allemagne de l’Est, l’autre arme de la Stasi”, Slate.fr, za tygodnikiem „Der Spiegel”.",
+        "link": "https://www.slate.fr/story/136004/retours-forces-allemagne-stasi",
+        "jezyk": "fr."
+      },
+      {
+        "opis": "„Kidnapped in Berlin”, „hidden europe”, 2007.",
+        "link": "https://hiddeneurope.eu/kidnapped-in-berlin",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Zersetzung”, MfS-Lexikon, Bundesarchiv.",
+        "link": "https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/zersetzung/",
+        "jezyk": "niem."
+      },
+      {
+        "opis": "„Psychofolgen bis heute: »Zersetzungs«-Opfer der DDR-Geheimpolizei”, Bundeszentrale für politische Bildung.",
+        "link": "https://www.bpb.de/geschichte/deutsche-geschichte/stasi/218417/psychofolgen-bis-heute",
+        "jezyk": "niem."
+      },
+      {
+        "opis": "„Der Schriftsteller, Dissident und »Staatsfeind« Jürgen Fuchs”, Archiwum Akt Stasi, Bundesarchiv.",
+        "link": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/storys/juergen-fuchs/",
+        "jezyk": "niem."
+      },
+      {
+        "opis": "„Repression durch Stasi-Haft”, Bundeszentrale für politische Bildung.",
+        "link": "https://www.bpb.de/geschichte/deutsche-geschichte/stasi/225089/haft",
+        "jezyk": "niem."
+      },
+      {
+        "opis": "Kronika zjednoczenia Niemiec: Jürgen Fuchs, rząd federalny Niemiec.",
+        "link": "https://www.bundesregierung.de/breg-de/themen/deutsche-einheit/-staatsfeind-juergen-fuchs-in-leipzig-425956",
+        "jezyk": "niem."
+      },
+      {
+        "opis": "G. Stötzer, „Für Angst blieb keine Zeit”, Bundeszentrale für politische Bildung.",
+        "link": "https://www.bpb.de/themen/deutsche-teilung/stasi/261039/fuer-angst-blieb-keine-zeit/",
+        "jezyk": "niem."
+      },
+      {
+        "opis": "Kronika zjednoczenia Niemiec: 4 grudnia 1989, rząd federalny Niemiec.",
+        "link": "https://www.bundesregierung.de/breg-de/schwerpunkte/deutsche-einheit/die-erste-stasi-besetzung-418484",
+        "jezyk": "niem."
+      },
+      {
+        "opis": "Historia miejsca, Miejsce Pamięci Andreasstrasse w Erfurcie, Stiftung Ettersberg.",
+        "link": "https://stiftung-ettersberg.de/en/gedenkstaette-andreasstrasse/geschichte-des-ortes/ort-des-aufbruchs/",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„How ordinary people smashed the Stasi”, The Local, 2014.",
+        "link": "https://www.thelocal.de/20141204/how-ordinary-people-smashed-the-stasi",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "K. Bästlein, „Der 15. Januar 1990 – ein Stasi-Erfolg?”, Bundeszentrale für politische Bildung, 2017.",
+        "link": "https://www.bpb.de/themen/deutsche-teilung/stasi/219937/der-15-januar-1990-ein-stasi-erfolg/",
+        "jezyk": "niem."
+      },
+      {
+        "opis": "„Vor 30 Jahren: Die Besetzung der Stasi-Zentrale”, Bundeszentrale für politische Bildung, 2020.",
+        "link": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/198665/vor-30-jahren-die-besetzung-der-stasi-zentrale/",
+        "jezyk": "niem."
+      },
+      {
+        "opis": "Kronika zjednoczenia Niemiec: 4 września 1990, rząd federalny Niemiec.",
+        "link": "https://www.bundesregierung.de/breg-de/schwerpunkte/deutsche-einheit/buergerrechtler-kaempfen-um-die-stasi-akten-456052",
+        "jezyk": "niem."
+      },
+      {
+        "opis": "S. Konopatzky, „Besetzung mit Folgen”, Bundeszentrale für politische Bildung, 2016.",
+        "link": "https://www.bpb.de/themen/deutsche-teilung/stasi/224447/besetzung-mit-folgen/",
+        "jezyk": "niem."
+      },
+      {
+        "opis": "„Kampf um die Stasi-Archive”, „Das Parlament”, 2015.",
+        "link": "https://www.das-parlament.de/2015/36-37/themenausgaben/kampf-um-die-stasi-archive",
+        "jezyk": "niem."
+      },
+      {
+        "opis": "„Das Stasi-Unterlagen-Archiv in Zahlen”, Bundesarchiv, stan z końca 2025 r.",
+        "link": "https://bundesarchiv.de/stasi-unterlagen-archiv/das-stasi-unterlagen-archiv-in-zahlen",
+        "jezyk": "niem."
+      },
+      {
+        "opis": "„Rekonstruktion zerrissener Stasi-Unterlagen”, Bundesarchiv.",
+        "link": "https://www.bundesarchiv.de/stasi-unterlagen-archiv/rekonstruktion/",
+        "jezyk": "niem."
+      },
+      {
+        "opis": "„Rekonstruktion von Stasi-Akten gescheitert”, ORF, 2023.",
+        "link": "https://orf.at/stories/3313462/",
+        "jezyk": "niem."
+      },
+      {
+        "opis": "„6,5 Millionen Euro für 23 Schnipsel-Säcke”, „Nordkurier”.",
+        "link": "https://www.nordkurier.de/politik/65-millionen-euro-fur-23-schnipsel-sacke-ddr-projekt-gestoppt-1396241",
+        "jezyk": "niem."
+      },
+      {
+        "opis": "Muzeum Stasi w Berlinie, strona główna.",
+        "link": "https://www.stasimuseum.de/en/enindex.htm",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Mielke, Erich”, MfS-Lexikon, Bundesarchiv.",
+        "link": "https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/mielke-erich/",
+        "jezyk": "niem."
+      },
+      {
+        "opis": "„Odour capture”, Deutsches Spionagemuseum.",
+        "link": "https://www.deutsches-spionagemuseum.de/en/sammlung/odour-capture",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "„Postkontrolle”, MfS-Lexikon, Bundesarchiv.",
+        "link": "https://www.bundesarchiv.de/im-archiv-recherchieren/stasi-unterlagen-einsehen/hinweise-zum-mfs/mfs-lexikon/detail/postkontrolle/",
+        "jezyk": "niem."
+      },
+      {
+        "opis": "„Dezember 1989”, Archiwum Akt Stasi, Bundesarchiv.",
+        "link": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/storys/die-stasi-im-jahr-1989/dezember-1989/",
+        "jezyk": "niem."
+      },
+      {
+        "opis": "Zdjęcie: nakaz aresztowania Karla Wilhelma Frickego, Wikimedia Commons, domena publiczna.",
+        "link": "https://commons.wikimedia.org/wiki/File:Karl_Wilhelm_Fricke_-_Haftbeschluss_1955.jpg",
+        "jezyk": "ang."
+      },
+      {
+        "opis": "Zdjęcie: demonstracja w centrali Stasi, Bundesarchiv, Bild 183-1990-0116-013, Wikimedia Commons, CC BY-SA 3.0 de.",
+        "link": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1990-0116-013,_Berlin,_Stürmung_Stasi-Zentrale.jpg",
+        "jezyk": "niem."
+      },
+      {"opis":"M. Birthler, „Das Ringen um Auflösung und Akten”, Bundeszentrale für politische Bildung.","link":"https://www.bpb.de/themen/deutsche-teilung/stasi/218878/das-ringen-um-aufloesung-akten/","jezyk":"niem."},
+      {"opis":"„Januar 1990”, Archiwum Akt Stasi, Bundesarchiv.","link":"https://www.bundesarchiv.de/themen-entdecken/online-entdecken/storys/die-stasi-im-jahr-1989/januar-1990/","jezyk":"niem."}
     ]
-  }
+  },
+  "ostrzezenie": "Teczka mówi o porwaniach, więzieniu i nękaniu ludzi."
 }
