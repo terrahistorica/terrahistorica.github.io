@@ -65,7 +65,7 @@ Wpisy wkleja się w pliku `panstwa.json` między klamry pola `"panstwa"`:
 
 | Pole | Co oznacza |
 |---|---|
-| klucz (np. `"290"`) | Kod państwa na mapie: pole `id` w plikach `mapa-historyczna/lata/<rok>.geojson` (kod Gleditscha-Warda, np. 290 = Polska, 255 = Niemcy, 365 = Rosja / ZSRR, 2 = USA). |
+| klucz (np. `"290"`) | Kod państwa na mapie: pole `id` w plikach `mapa-historyczna/granice/<rok>.json` (kod Gleditscha-Warda, np. 290 = Polska, 255 = Niemcy, 365 = Rosja / ZSRR, 2 = USA). |
 | `od`, `do` | Lata, w których wpis obowiązuje (włącznie). Bez `od` – od początku, bez `do` – do końca. |
 | `nazwa` | Nagłówek okna. Bez tego pola nagłówkiem jest nazwa z mapy (angielska, ta sama co w dymku nad państwem). |
 | `dane` | Lista par `["etykieta", wartość]` pokazywana jako tabelka pod nagłówkiem. Wartość to tekst, liczba (zapisywana po polsku: `34 800 000`) albo lista (łączona przecinkami). Para z pustą wartością jest pomijana. |

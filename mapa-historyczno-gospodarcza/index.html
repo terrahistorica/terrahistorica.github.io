@@ -7,16 +7,17 @@
   <link rel="icon" type="image/png" href="../wspolne/ikona.png">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <link rel="stylesheet" href="../wspolne/styl.css?v=2026-12-17-nieuznane"><!-- ?v= wymusza pobranie nowej wersji (zmieniać po większych zmianach) -->
-  <link rel="stylesheet" href="../wspolne/atlas.css?v=2026-12-19-bez-grup">
+  <link rel="stylesheet" href="../wspolne/atlas.css?v=2026-12-29-logo">
 </head>
 <body>
   <div id="map"></div>
 
+  <script src="../minigry/siedem-pieczeci/trop.js"></script><!-- pasek z zagadką z gry „Siedem pieczęci”; bez gry nic nie robi -->
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="https://unpkg.com/@turf/turf@6.5.0/turf.min.js"></script>
   <script src="../wspolne/potencjal.js"></script>
-  <script src="../wspolne/silnik.js?v=2026-12-25-teczki"></script>
-  <script src="../wspolne/atlas.js?v=2026-12-19-bez-grup"></script>
+  <script src="../wspolne/silnik.js?v=2026-12-27-granice"></script>
+  <script src="../wspolne/atlas.js?v=2026-12-29-logo"></script>
   <script>
     // Mapa historyczno-gospodarcza: to samo co mapa historyczna (granice 1900–2026, kolonie i terytoria przejęte, podkłady,
     // warstwy, organizacje gospodarcze, potencjał państw), ale bez wydarzeń, ruchów wojsk i deportacji. Dane bierze z folderu
@@ -50,7 +51,7 @@
       potencjal: DANE + 'dane/potencjal.json',           // przycisk „📊 Potencjał” obok „Warstwy” (lata z pliku)
       zakladki: ['malowanie', 'konflikt', 'punkty'],     // „konflikt” bez ruchów wojsk = zakładka „🏴 Aneksje i okupacje”
       lata: {
-        od: 1900, do: 2026, start: 1900, plik: DANE + 'lata/{rok}.geojson',   // warstwa „Gospodarka” ma dane do 2019 r.
+        od: 1900, do: 2026, start: 1900, plik: DANE + 'granice/{rok}.json',   // warstwa „Gospodarka” ma dane do 2019 r.
         znaczniki: [1914, 1918, 1929, 1939, 1945, 1950, 1973, 1991, 2008]   // ważne lata gospodarcze na osi czasu
       },
       flagi: { folder: DANE + 'flagi/', indeks: DANE + 'flagi/flagi.json' },

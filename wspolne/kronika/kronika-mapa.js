@@ -23,7 +23,7 @@ const IKONY = {
 const znak = k => `<svg class="atlas-ikona" aria-hidden="true" viewBox="0 0 24 24"><path d="${IKONY[k]}"/></svg>`;
 const esc = t => String(t ?? '').replace(/[&<>"']/g, z => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[z]));
 const $ = id => document.getElementById(id);
-const LIMIT_LAT = 4;                       // ile plików granic (lata/<rok>.geojson) trzymać w pamięci
+const LIMIT_LAT = 4;                       // ile lat granic (granice/<rok>.json z kształtami) trzymać w pamięci
 
 let mapa = null, cfg = null, kronika = null, przycisk = null, okno = null;
 let spis = [];                             // [{ nazwa, plik, tytul, rok, zestaw, sceny, czas }]
@@ -67,10 +67,7 @@ async function obiektMapy(id, r) {
 const granice = new Map();
 function graniceRoku(r) {
   if (granice.has(r)) { const g = granice.get(r); granice.delete(r); granice.set(r, g); return g; }
-  const g = fetch(adres(String(cfg.lata.plik).replace('{rok}', r))).then(o => {
-    if (!o.ok) throw new Error(`granice ${r}: HTTP ${o.status}`);
-    return o.json();
-  });
+  const g = window.MojaMapa.pobierzGranice(adres(String(cfg.lata.plik).replace('{rok}', r)));   // wspolne/silnik.js
   g.catch(() => granice.delete(r));
   granice.set(r, g);
   while (granice.size > LIMIT_LAT) granice.delete(granice.keys().next().value);

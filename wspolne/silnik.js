@@ -46,6 +46,50 @@
     return odp.json();
   }
 
+  // Granice państw roku (mapa-historyczna/granice/<rok>.json). Ten sam kształt powtarza się w wielu latach, więc plik roku
+  // ma tylko listę państw z kluczami kształtów, a kształty są w paczkach granice/ksztalty/<nazwa>.json (zapisuje je
+  // mapa-historyczna/narzedzia/granice.js). Raz pobrana paczka zostaje w pamięci jako tekst – wszystkie razem mają ok. 30 MB.
+  // Wynik to zwykły GeoJSON, przy każdym wywołaniu świeży obiekt. Zwykły plik GeoJSON (bez pola „paczki”) też działa.
+  const paczkiGranic = new Map();     // pełny adres -> obietnica z tekstem paczki
+  function pobierzPaczke(adres, opcje) {
+    if (opcje || !paczkiGranic.has(adres)) {
+      const obietnica = fetch(adres, opcje).then(odp => {
+        if (!odp.ok) throw new Error(`HTTP ${odp.status}: ${adres}`);
+        return odp.text();
+      });
+      paczkiGranic.set(adres, obietnica);
+      obietnica.catch(() => { if (paczkiGranic.get(adres) === obietnica) paczkiGranic.delete(adres); });
+    }
+    return paczkiGranic.get(adres);
+  }
+  const adresyPaczek = (adres, rok) => rok.paczki.map(n => new URL(`ksztalty/${n}.json`, kluczAdresu(adres)).href);
+  async function pobierzGranice(adres) {
+    const zloz = async opcje => {
+      const rok = opcje ? await fetch(adres, opcje).then(odp => {
+        if (!odp.ok) throw new Error(`HTTP ${odp.status}: ${adres}`);
+        return odp.json();
+      }) : await pobierzJson(adres);
+      if (!rok.paczki) return rok;
+      const teksty = await Promise.all(adresyPaczek(adres, rok).map(a => pobierzPaczke(a, opcje)));
+      const ksztalty = Object.assign({}, ...teksty.map(t => JSON.parse(t)));
+      for (const f of rok.features) {
+        if (f.geometry == null) continue;
+        if (!ksztalty[f.geometry]) throw new Error(`brak kształtu ${f.geometry}: ${adres}`);
+        f.geometry = ksztalty[f.geometry];
+      }
+      return { type: 'FeatureCollection', features: rok.features };
+    };
+    // Druga próba omija pamięć podręczną przeglądarki: po publikacji nowych granic mogła mieć pliki z dwóch wersji
+    try { return await zloz(); } catch { return zloz({ cache: 'reload' }); }
+  }
+  async function wyprzedzGranice(adres) {
+    await wyprzedz(adres);
+    try {
+      const rok = JSON.parse(await wyprzedzone.get(kluczAdresu(adres)));
+      if (rok.paczki) await Promise.all(adresyPaczek(adres, rok).map(a => pobierzPaczke(a)));
+    } catch { /* nie wyszło – pliki pobiorą się przy zmianie roku */ }
+  }
+
   // Tworzy element DOM, np. el('button', { className: 'btn', onclick: f }, 'Tekst')
   function el(tag, wlasciwosci = {}, ...dzieci) {
     const e = document.createElement(tag);
@@ -131,7 +175,7 @@
     koloryPanstw: null,            // plik z domyślnymi wypełnieniami państw ({ kraje: { kod: styl } }), wczytywany raz,
                                    // gdy mapa w tej przeglądarce nie ma jeszcze żadnych wypełnień państw
     widok: { srodek: [25, 10], zoom: 2 },
-    lata: null,                    // { od, do, start, plik: 'lata/{rok}.geojson' } = oś czasu; od = do (jeden rok, np. mapa geograficzna)
+    lata: null,                    // { od, do, start, plik: 'granice/{rok}.json' } = oś czasu; od = do (jeden rok, np. mapa geograficzna)
                                    // = granice tego roku bez widocznej osi czasu
     flagi: null,                   // { folder: 'flagi/', indeks: 'flagi/flagi.json' } = wypełnianie flagami
     obiekty: null,                 // indeks gotowych obiektów: kategorie, kształty pomocnicze i pliki z obiektami
@@ -1533,7 +1577,7 @@
     }
     async function wczytajGraniceRoku(rok) {
       if (granicePozostalychLat.has(rok)) return;
-      const kraje = await pobierzJson(cfg.lata.plik.replace('{rok}', rok));
+      const kraje = await pobierzGranice(cfg.lata.plik.replace('{rok}', rok));
       const mapa = {};
       for (const f of kraje.features) {
         f.bbox = turf.bbox(f);
@@ -1820,10 +1864,11 @@
           cfg.lata.plik.replace('{rok}', r),
           ...(indeks?.pliki ?? []).filter(p => p.od <= r && r <= p.do).map(p => new URL(p.plik, adresIndeksu).href)
         ];
-        const zachowaj = new Set(), kolejka = [];
+        const zachowaj = new Set(), kolejka = [], granice = new Set();
         for (let d = 0; d <= PROMIEN_WYPRZEDZENIA; d++) {
           for (const r of d ? [rok + d, rok - d] : [rok]) {
             if (r < cfg.lata.od || r > cfg.lata.do) continue;
+            granice.add(cfg.lata.plik.replace('{rok}', r));
             for (const a of adresyRoku(r)) {
               zachowaj.add(kluczAdresu(a));
               if (d && !plikiGotowych.has(a)) kolejka.push(a);   // bieżący rok jest już wczytany
@@ -1833,7 +1878,7 @@
         zwolnijWyprzedzone(zachowaj);
         for (const a of kolejka) {
           if (biezacyRok !== rok) return;
-          await wyprzedz(a);
+          await (granice.has(a) ? wyprzedzGranice(a) : wyprzedz(a));
         }
       }, 400);
     }
@@ -1850,7 +1895,7 @@
       let kraje;
       try {
         // granice roku i obiekty roku równolegle, potem granice innych lat potrzebne obszarom
-        [kraje] = await Promise.all([pobierzJson(adres), wczytajObiektyRoku(rok)]);
+        [kraje] = await Promise.all([pobierzGranice(adres), wczytajObiektyRoku(rok)]);
         if (typeof turf !== 'undefined') {
           await Promise.all(lataGranicObszarow(rok).map(r => wczytajGraniceRoku(r)
             .catch(e => console.warn(`Nie wczytano granic ${r} r. dla obszarów:`, e.message))));
@@ -2678,6 +2723,59 @@
       return w || null;
     }
 
+    // Obrazy w oknie gotowego obiektu: pole "obrazy" obiektu (pierwszy = duże zdjęcie pod tytułem) i kart z pola "zakladki".
+    // Wpis: { plik, tytul, podpis, autor, licencja, link } – plik względem strony mapy; kliknięcie powiększa.
+    let obrazyOkna = [];                 // wszystkie obrazy otwartego okna (numer = data-nr miniatury)
+    const listaObrazow = l => (Array.isArray(l) ? l : []).filter(o => o && typeof o === 'object' && String(o.plik ?? '').trim());
+    function htmlObrazow(lista, klasa = '') {
+      if (!lista.length) return '';
+      return `<div class="oo-obrazy${klasa ? ` ${klasa}` : ''}">${lista.map(o => {
+        const nr = obrazyOkna.push(o) - 1;
+        return `<button type="button" class="oo-obraz" data-akcja="obraz" data-nr="${nr}" title="Powiększ">
+          <img src="${esc(o.plik)}" alt="${esc(o.tytul ?? '')}" loading="lazy"><span>${esc(o.tytul ?? '')}</span></button>`;
+      }).join('')}</div>`;
+    }
+    // przycisk = kliknięta miniatura; strzałki przechodzą po obrazach tej samej karty okna
+    function powiekszObraz(przycisk) {
+      const miniatury = [...(przycisk.closest('.oo-panel') ?? okno).querySelectorAll('.oo-obraz')];
+      const lista = miniatury.map(b => obrazyOkna[+b.dataset.nr]).filter(Boolean);
+      const start = miniatury.indexOf(przycisk);
+      if (!lista[start]) return;
+      const poprzedniFokus = document.activeElement;
+      const tlo = document.createElement('div');
+      tlo.className = 'modal-tlo obraz-tlo';
+      let nr = start;
+      const rysuj = () => {
+        const o = lista[nr];
+        const zrodlo = [o.autor, o.licencja].filter(Boolean).map(esc).join(' · ');
+        tlo.innerHTML = `<figure class="obraz-duzy" role="dialog" aria-modal="true" aria-label="${esc(o.tytul ?? 'Obraz')}">
+          <img src="${esc(o.plik)}" alt="${esc(o.tytul ?? '')}">
+          <figcaption><b>${esc(o.tytul ?? '')}</b>${gdy(o.podpis, `<p>${esc(o.podpis)}</p>`)}
+            <small>${zrodlo}${gdy(/^https:\/\//.test(o.link ?? ''), ` · <a href="${esc(o.link)}" target="_blank" rel="noopener">źródło obrazu</a>`)}${gdy(lista.length > 1, ` · ${nr + 1} z ${lista.length}`)}</small></figcaption>
+          <button type="button" class="btn obraz-x" data-ruch="0" title="Zamknij (Esc)" aria-label="Zamknij">✕</button>
+          ${gdy(lista.length > 1, `<button type="button" class="btn obraz-lewo" data-ruch="-1" title="Poprzedni (←)" aria-label="Poprzedni obraz">‹</button>
+          <button type="button" class="btn obraz-prawo" data-ruch="1" title="Następny (→)" aria-label="Następny obraz">›</button>`)}</figure>`;
+      };
+      const przejdz = o => { nr = (nr + o + lista.length) % lista.length; rysuj(); tlo.querySelector(o < 0 ? '.obraz-lewo' : '.obraz-prawo')?.focus(); };
+      const zamknij = () => { window.removeEventListener('keydown', klawisz, true); tlo.remove(); poprzedniFokus?.focus?.(); };
+      // faza przechwytywania na window: Esc zamyka tylko powiększenie (okno obiektu zostaje), strzałki nie ruszają mapy
+      const klawisz = e => {
+        if (!['Escape', 'ArrowLeft', 'ArrowRight'].includes(e.key)) return;
+        e.preventDefault();
+        e.stopPropagation();
+        if (e.key === 'Escape') zamknij();
+        else if (lista.length > 1) przejdz(e.key === 'ArrowLeft' ? -1 : 1);
+      };
+      tlo.addEventListener('click', e => {
+        const b = e.target.closest('[data-ruch]');
+        if (b) { if (+b.dataset.ruch) przejdz(+b.dataset.ruch); else zamknij(); } else if (e.target === tlo) zamknij();
+      });
+      window.addEventListener('keydown', klawisz, true);
+      rysuj();
+      document.body.append(tlo);
+      tlo.querySelector('.obraz-x').focus();
+    }
+
     function otworzOkno(obiekt) {
       const s = aktualnyObiekt(obiekt);
       if (!s) { zamknijOkno(); return; }
@@ -2724,8 +2822,11 @@
         .map((k, i) => ({
           klucz: `z${i}`, nazwa: String(k.nazwa).trim(), opis: String(k.opis ?? '').trim(), zrodlo: wartoscSzczegolu(k.zrodlo),
           dane: (Array.isArray(k.dane) ? k.dane : []).map(p => (Array.isArray(p) ? [String(p[0] ?? '').trim(), wartoscSzczegolu(p[1])] : []))
-            .filter(([n, w]) => n && w)
+            .filter(([n, w]) => n && w),
+          obrazy: listaObrazow(k.obrazy), linki: k.linki === true   // linki: true = [tytuł](https://adres) w opisie staje się linkiem
         })) : [];
+      const obrazy = s.staly ? listaObrazow(z.obrazy) : [];
+      obrazyOkna = [];
       const kartaWlasna = karty.find(k => k.klucz === zakladkaOkna) ? zakladkaOkna : 'opis';
       const naOpisie = !naSzczegolach && kartaWlasna === 'opis';
 
@@ -2751,11 +2852,14 @@
           ${gdy(edytorOtwarty && s.typ === 'strzalka', blokWygladuRuchu(s))}
           ${gdy(s.warstwa && okresDanych(s), `<div class="dg dg-okno">${s.warstwa ? htmlDanychWarstwy(s) : ''}</div>`)}
           ${gdy(cfg.teczki && z.teczka, `<p><a class="oo-teczka" href="${esc(cfg.teczki ?? '')}?teczka=${encodeURIComponent(z.teczka ?? '')}">Otwórz teczkę</a></p>`)}
+          ${htmlObrazow(obrazy.slice(0, 1), 'oo-obraz-glowny')}
           <div class="oo-opis">
             ${opis ? akapity(opis) : ''}
             ${opisDokumentu ? `${akapity(opisDokumentu)}<p><small>${esc(dokument.plik)}, s. ${esc(dokument.strona)}</small></p>` : ''}
             ${opis || opisDokumentu ? '' : `<p class="oo-brak">Brak opisu.${s.staly ? '' : ' Otwórz edytor, aby go dodać.'}</p>`}
           </div>
+          ${gdy(s.staly && /^https?:\/\//.test(z.www?.adres ?? ''), `<p><a class="oo-teczka" href="${esc(z.www?.adres ?? '')}" target="_blank" rel="noopener">🔗 ${esc(z.www?.nazwa ?? 'Strona internetowa')}</a></p>`)}
+          ${htmlObrazow(obrazy.slice(1))}
           ${gdy(z.opisZrodla || z.opisUwagi, `<details class="oo-zrodla"><summary>Źródła${z.opisUwagi ? ' i rozbieżności' : ''}</summary>
             ${gdy(z.opisZrodla, `<p>${zLinkami(z.opisZrodla)}</p>`)}
             ${gdy(z.opisUwagi, `<p><b>Rozbieżności:</b> ${zLinkami(z.opisUwagi)}</p>`)}</details>`)}
@@ -2766,7 +2870,8 @@
         </div>`)}
         ${karty.map(k => `<div class="oo-panel" data-panel="${k.klucz}"${k.klucz === kartaWlasna ? '' : ' hidden'}>
           ${gdy(k.dane.length, `<dl class="oo-meta oo-kraj">${k.dane.map(([n, w]) => `<dt>${esc(n)}</dt><dd>${esc(w)}</dd>`).join('')}</dl>`)}
-          ${gdy(k.opis, `<div class="oo-opis">${akapity(k.opis)}</div>`)}
+          ${gdy(k.opis, `<div class="oo-opis">${k.linki ? k.opis.split(/\n\s*\n/).map(a => `<p>${zLinkami(a.trim()).replace(/\n/g, '<br>')}</p>`).join('') : akapity(k.opis)}</div>`)}
+          ${htmlObrazow(k.obrazy)}
           ${gdy(k.zrodlo, `<p class="oo-zrodlo">Źródła: ${esc(k.zrodlo)}</p>`)}
         </div>`).join('')}
         ${gdy(cfg.zestawy, blokZestawowOkna(s))}
@@ -3334,6 +3439,7 @@
       const cel = e.target.closest('[data-akcja]');
       const akcja = cel?.dataset.akcja;
       if (akcja === 'zamknij') zamknijOkno();
+      else if (akcja === 'obraz') powiekszObraz(cel);
       else if (akcja === 'karta') {
         const karta = cel.dataset.karta;
         if (krajWOknie) zakladkaKraju = cel.textContent.trim();   // okno państwa pamięta kartę po nazwie
@@ -5699,5 +5805,5 @@
     if (cfg.dane) wczytanieSymboli.then(wczytajPunktyMapy);    // stałe punkty mogą mieć symbole
   }
 
-  window.MojaMapa = { start };
+  window.MojaMapa = { start, pobierzGranice };     // pobierzGranice: też dla wspolne/kronika/kronika-mapa.js
 })();

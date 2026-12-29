@@ -7,18 +7,19 @@
   <link rel="icon" type="image/png" href="../wspolne/ikona.png">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <link rel="stylesheet" href="../wspolne/styl.css?v=2026-12-25-zrodla">
-  <link rel="stylesheet" href="../wspolne/atlas.css?v=2026-12-19-bez-grup">
+  <link rel="stylesheet" href="../wspolne/atlas.css?v=2026-12-29-logo">
   <link rel="stylesheet" href="../wspolne/kronika/kronika.css?v=2026-12-24-serie">
 </head>
 <body>
   <div id="map"></div>
 
+  <script src="../minigry/siedem-pieczeci/trop.js"></script><!-- pasek z zagadką z gry „Siedem pieczęci”; bez gry nic nie robi -->
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="https://unpkg.com/@turf/turf@6.5.0/turf.min.js"></script>
   <script src="../wspolne/potencjal.js"></script>
-  <script src="../wspolne/silnik.js?v=2026-12-25-zrodla"></script>
-  <script src="../wspolne/atlas.js?v=2026-12-19-bez-grup"></script>
-  <script src="../wspolne/kronika/start.js?v=2026-12-24-serie"></script>
+  <script src="../wspolne/silnik.js?v=2026-12-27-granice"></script>
+  <script src="../wspolne/atlas.js?v=2026-12-29-logo"></script>
+  <script src="../wspolne/kronika/start.js?v=2026-12-27-granice"></script>
   <script>
     MojaMapa.start({
       interfejsAtlasu: window.interfejsAtlasu,
@@ -43,7 +44,7 @@
                                                  // plik generuje narzedzia/robocze/potencjal.js z arkusza xlsx
       zakladki: ['malowanie', 'konflikt', 'punkty'],
       lata: {
-        od: 1900, do: 2026, start: 1900, plik: 'lata/{rok}.geojson',   // 2020–2026: mapa bazowa = kopia 2019 (narzedzia/popraw-mapy-bazowe.js)
+        od: 1900, do: 2026, start: 1900, plik: 'granice/{rok}.json',   // 2020–2026: mapa bazowa = kopia 2019 (narzedzia/popraw-mapy-bazowe.js)
         znaczniki: [1914, 1918, 1939, 1945, 1948, 1950, 1968, 1973, 1991]   // ważne lata zaznaczone na osi czasu
       },
       flagi: { folder: 'flagi/', indeks: 'flagi/flagi.json' },

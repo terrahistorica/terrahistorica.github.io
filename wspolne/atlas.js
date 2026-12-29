@@ -1,5 +1,6 @@
 'use strict';
 // Interfejs trzech atlasów. Silnik nadal zarządza danymi i obsługą narzędzi.
+const LOGO_ATLASU = document.currentScript.src.replace(/atlas\.js.*$/, '');   // folder wspolne/ – stąd logo.svg i logo-znak.svg
 window.interfejsAtlasu = function ({ map, cfg, widokDomyslny }) {
   const $ = id => document.getElementById(id);
   const rysunki = {
@@ -28,12 +29,6 @@ window.interfejsAtlasu = function ({ map, cfg, widokDomyslny }) {
     b.innerHTML = znak(ikona);
     return b;
   };
-  const kompas = `<svg class="atlas-roza" viewBox="-36 -36 72 72" aria-hidden="true">
-    <circle r="26"/><circle r="23" stroke-dasharray="1 3.014"/>
-    <path d="M-21-21 0-6 21-21 6 0 21 21 0 6-21 21-6 0Z"/>
-    <path d="M0-34 6-6 34 0 6 6 0 34-6 6-34 0-6-6Z"/>
-    <path fill="currentColor" d="M0 0V-34L6-6ZM0 0H34L6 6ZM0 0V34L-6 6ZM0 0H-34L-6-6Z"/>
-    <circle r="4"/></svg>`;
   const belka = document.createElement('header');
   belka.className = 'atlas-bar';
   const marka = document.createElement('a');
@@ -41,7 +36,7 @@ window.interfejsAtlasu = function ({ map, cfg, widokDomyslny }) {
   marka.href = cfg.menu;
   marka.title = 'Wszystkie mapy';
   marka.setAttribute('aria-label', 'Terra Historica – wszystkie mapy');
-  marka.innerHTML = kompas + `<span>Terra Historica<small>Atlas świata · ${cfg.lata.od === cfg.lata.do ? cfg.lata.od : cfg.lata.od + '–' + cfg.lata.do}</small></span>`;
+  marka.innerHTML = `<img class="atlas-logo" src="${LOGO_ATLASU}logo.svg" width="1780" height="320" alt=""><img class="atlas-znak" src="${LOGO_ATLASU}logo-znak.svg" width="512" height="512" alt="">`;
   const wyborMapy = $('zmiana-mapy');
   wyborMapy.querySelectorAll('.zm-mapa').forEach((el, i) => {
     el.querySelector('.zm-ikona').innerHTML = znak(cfg.mapy[i].klucz);

@@ -31,6 +31,7 @@
     { id: 'polityka', nazwa: 'Polityka i dyplomacja' },
     { id: 'represje', nazwa: 'Zbrodnie i represje' },
     { id: 'gospodarka', nazwa: 'Gospodarka i zasoby' },
+    { id: 'ludy', nazwa: 'Ludy i kultura' },
     { id: 'inne', nazwa: 'Inne' }
   ],
 
@@ -1266,12 +1267,92 @@
         <circle class="c" cx="17.3" cy="8.4" r="1.2"/>`
     },
     'dom-dlugi': {
-      nazwa: 'Dom długi / lud', grupa: 'inne', opis: 'długi dom na palach z rzędem drzwi: dom długi, wspólnota, rdzenny lud, osada tradycyjna',
+      nazwa: 'Dom długi / lud', grupa: 'ludy', opis: 'długi dom na palach z rzędem drzwi: dom długi, wspólnota, rdzenny lud, osada tradycyjna',
       rysunek: `
         <path d="M1.2 10.2 L4.6 5.4 H19.4 L22.8 10.2 Z"/>
         <path d="M2.8 11 H21.2 V15.6 H2.8 Z"/>
         <path class="c" d="M5.2 12 H6.6 V15.6 H5.2 Z M9.3 12 H10.7 V15.6 H9.3 Z M13.3 12 H14.7 V15.6 H13.3 Z M17.4 12 H18.8 V15.6 H17.4 Z"/>
         <path class="l1" d="M4 15.6 V20.6 M8 15.6 V20.6 M12 15.6 V20.6 M16 15.6 V20.6 M20 15.6 V20.6 M2.4 18.4 H21.6"/>`
+    },
+    'maska': {
+      nazwa: 'Maska / taniec obrzędowy', grupa: 'ludy', opis: 'maska z rogami i zębami: taniec w maskach, teatr obrzędowy, hudoq',
+      rysunek: `
+        <path d="M5.2 7 C3.4 5.6 2.6 3.8 3 1.6 C5 2.4 6.8 3.6 8 5 H16 C17.2 3.6 19 2.4 21 1.6 C21.4 3.8 20.6 5.6 18.8 7 V13 C18.8 18 15.6 22.2 12 22.2 C8.4 22.2 5.2 18 5.2 13 Z"/>
+        <path class="c" d="M7 9.4 L11 11 C10.4 12.8 7.8 12.6 7 9.4 Z M17 9.4 L13 11 C13.6 12.8 16.2 12.6 17 9.4 Z M8.4 15.6 H15.6 C15.2 18.2 13.8 19.4 12 19.4 C10.2 19.4 8.8 18.2 8.4 15.6 Z"/>
+        <path class="b" d="M9.6 15.6 L10.4 17.4 L11.2 15.6 Z M12.8 15.6 L13.6 17.4 L14.4 15.6 Z"/>`
+    },
+    'tkanina': {
+      nazwa: 'Tkactwo / tkanina', grupa: 'ludy', opis: 'tkanina we wzór rombów z frędzlami: ośrodek tkacki, ikat, pua kumbu',
+      rysunek: `
+        <path d="M4.4 2.4 H19.6 V18 H4.4 Z"/>
+        <path class="c" d="M12 4 L15 7.2 L12 10.4 L9 7.2 Z M12 10.8 L15 14 L12 17.2 L9 14 Z M5.6 7.2 L7.4 5.2 V9.2 Z M18.4 7.2 L16.6 5.2 V9.2 Z M5.6 14 L7.4 12 V16 Z M18.4 14 L16.6 12 V16 Z"/>
+        <path class="l1" d="M5.4 18 V21.8 M8.1 18 V21.8 M10.7 18 V21.8 M13.3 18 V21.8 M15.9 18 V21.8 M18.6 18 V21.8"/>`
+    },
+    'rzezba': {
+      nazwa: 'Rzeźba / słup obrzędowy', grupa: 'ludy', opis: 'rzeźbiony słup z twarzą i skrzydłami: rzeźba, totem, słup nagrobny',
+      rysunek: `
+        <path d="M8.6 1.8 H15.4 V22.2 H8.6 Z"/>
+        <path d="M8.6 9.4 L1.8 7.4 L3.6 11.4 L8.6 12.8 Z M15.4 9.4 L22.2 7.4 L20.4 11.4 L15.4 12.8 Z"/>
+        <path class="c" d="M9.8 4 H11.3 V5.6 H9.8 Z M12.7 4 H14.2 V5.6 H12.7 Z M10.2 7 H13.8 V8.2 H10.2 Z M9.8 14.2 H11.3 V15.8 H9.8 Z M12.7 14.2 H14.2 V15.8 H12.7 Z M10.2 17.4 H13.8 V18.8 H10.2 Z"/>`
+    },
+    'malowidlo': {
+      nazwa: 'Malowidło / sztuka naskalna', grupa: 'ludy', opis: 'odcisk dłoni: malowidła naskalne i ścienne',
+      rysunek: `
+        <path d="M7.4 21.8 C5.6 19 3.6 16.6 1.9 14.6 C1.3 13 3.1 12.2 4.3 13.3 L6.9 15.4 L5.7 6.2 C5.7 4.4 7.9 4.3 8.3 6 L9.6 11.4 L10.1 3.4 C10.3 1.7 12.6 1.7 12.8 3.4 L13.1 11.3 L15.2 4.5 C15.8 2.9 17.9 3.4 17.7 5.2 L16.4 12.3 L19.3 8.3 C20.4 7 22.1 8.1 21.4 9.7 C19.9 13.4 18.6 18 16.8 21.8 Z"/>`
+    },
+    'jaskinia': {
+      nazwa: 'Jaskinia / stanowisko archeologiczne', grupa: 'ludy', opis: 'skała z wejściem do jaskini: jaskinia, prehistoria, wykopaliska',
+      rysunek: `
+        <path d="M1.6 21 L4.6 10.6 L9 7.2 L11.4 3 L16.2 5.4 L19.4 11.4 L22.4 21 Z"/>
+        <path class="c" d="M7 21 C7 14.8 9.2 11.8 12.2 11.8 C15.2 11.8 17.2 14.8 17.2 21 Z"/>
+        <path d="M10.4 11.6 L11.3 15.4 L12.1 11.6 Z M13 11.6 L13.8 14.2 L14.6 12 Z"/>`
+    },
+    'lutnia': {
+      nazwa: 'Muzyka tradycyjna', grupa: 'ludy', opis: 'lutnia sape: muzyka, instrumenty, pieśni',
+      rysunek: `
+        <g transform="rotate(38 12 12)"><path d="M9 11 H15 V20 C15 22 13.6 23 12 23 C10.4 23 9 22 9 20 Z"/><path d="M10.9 3 H13.1 V11 H10.9 Z M9.4 0.6 H14.6 L13.4 3.4 H10.6 Z"/>
+        <path class="c" d="M10.6 18.6 H13.4 V20 H10.6 Z M11.4 12 H11.9 V18.6 H11.4 Z M12.3 12 H12.8 V18.6 H12.3 Z"/></g>`
+    },
+    'tatuaz': {
+      nazwa: 'Tatuaż / ozdoby ciała', grupa: 'ludy', opis: 'rozeta ze spiralą (bunga terung): tatuaż, ozdoby ciała',
+      rysunek: `
+        <path d="M12 1.6 L14.6 5.6 L19.4 4.6 L18.4 9.4 L22.4 12 L18.4 14.6 L19.4 19.4 L14.6 18.4 L12 22.4 L9.4 18.4 L4.6 19.4 L5.6 14.6 L1.6 12 L5.6 9.4 L4.6 4.6 L9.4 5.6 Z"/>
+        <circle class="c" cx="12" cy="12" r="4.8"/><path class="l1" d="M12 12 C12.6 11 14 11.6 13.6 13 C13 14.8 10 14.6 9.6 12.4 C9.3 10 11.6 8.6 13.6 9.2"/>`
+    },
+    'obrzed': {
+      nazwa: 'Obrzęd / święto', grupa: 'ludy', opis: 'misa ofiarna z ogniem: rytuał, święto, miejsce kultu',
+      rysunek: `
+        <path d="M12 1.4 C14.8 4.6 16.4 6.6 16.4 9 C16.4 11.4 14.6 12.8 12 12.8 C9.4 12.8 7.6 11.4 7.6 9 C7.6 7.4 8.6 6.4 9.4 5.2 C10 6.2 10.6 6.6 11.2 6.6 C11.6 5 11.4 3.2 12 1.4 Z"/>
+        <path d="M2.6 13.6 H21.4 C20.8 17 18 19 15 19.4 V20.4 H17.4 V22.4 H6.6 V20.4 H9 V19.4 C6 19 3.2 17 2.6 13.6 Z"/>`
+    },
+    'lodz': {
+      nazwa: 'Łódź tradycyjna', grupa: 'ludy', opis: 'długa łódź z wiosłami: podróże rzeczne i morskie, regaty, kajak, kanu',
+      rysunek: `
+        <path d="M0.8 11.4 C3 12.8 5.4 13.2 7.6 13.2 H16.4 C18.6 13.2 21 12.8 23.2 11.4 C22 15.8 19 18 15.4 18 H8.6 C5 18 2 15.8 0.8 11.4 Z"/>
+        <circle cx="8" cy="7.2" r="2"/><circle cx="15" cy="7.2" r="2"/><path d="M6 12.4 C6 10.4 6.8 9.6 8 9.6 C9.2 9.6 10 10.4 10 12.4 Z M13 12.4 C13 10.4 13.8 9.6 15 9.6 C16.2 9.6 17 10.4 17 12.4 Z"/>
+        <path class="l1" d="M11 7.4 L5.4 21 M18 7.4 L12.4 21"/>`
+    },
+    'tipi': {
+      nazwa: 'Namiot / obozowisko koczowników', grupa: 'ludy', opis: 'namiot z żerdzi: koczownicy, tipi, jurta, obozowisko',
+      rysunek: `
+        <path d="M12 5 L21.4 21.4 H2.6 Z"/><path class="l1" d="M12 5 L9.6 1.4 M12 5 L14.4 1.4"/><path class="c" d="M12 12.4 L15 21.4 H9 Z"/>`
+    },
+    'ryz': {
+      nazwa: 'Uprawa ryżu / pole', grupa: 'ludy', opis: 'tarasy z kiełkującym ryżem: rolnictwo tradycyjne, pola, żniwa',
+      rysunek: `
+        <path d="M1.6 22 V18.4 C5 17 8.4 17 12 18.2 C15.6 19.4 19 19.4 22.4 18 V22 Z"/>
+        <path class="l1" d="M6 16.4 V6 M12 17 V4 M18 17.6 V6"/><path d="M6 6 C4 6.4 3 8 3.2 10 C5.2 9.6 6 8.2 6 6 Z M6 9 C8 9.4 9 11 8.8 13 C6.8 12.6 6 11.2 6 9 Z M12 3.6 C10 4 9 5.6 9.2 7.6 C11.2 7.2 12 5.8 12 3.6 Z M12 7.6 C14 8 15 9.6 14.8 11.6 C12.8 11.2 12 9.8 12 7.6 Z M18 6 C16 6.4 15 8 15.2 10 C17.2 9.6 18 8.2 18 6 Z M18 9 C20 9.4 21 11 20.8 13 C18.8 12.6 18 11.2 18 9 Z"/>`
+    },
+    'muzeum': {
+      nazwa: 'Muzeum / skansen', grupa: 'ludy', opis: 'waza pod daszkiem: muzeum, zbiory sztuki, skansen',
+      rysunek: `
+        <path d="M12 1.4 L22.4 7 V8.8 H1.6 V7 Z M2.4 20.2 H21.6 V22.4 H2.4 Z M3 9.6 H5.4 V19.4 H3 Z M18.6 9.6 H21 V19.4 H18.6 Z"/>
+        <path d="M9.6 10 H14.4 V11.4 L13.6 12 C15.6 12.8 16.2 14.4 15.6 16.2 C15.2 17.4 14.4 18.4 13.8 19.4 H10.2 C9.6 18.4 8.8 17.4 8.4 16.2 C7.8 14.4 8.4 12.8 10.4 12 L9.6 11.4 Z"/>`
+    },
+    'megalit': {
+      nazwa: 'Megalit / kamień rzeźbiony', grupa: 'ludy', opis: 'głaz z rytem spirali: megality, kamienne kręgi, ryty naskalne',
+      rysunek: `
+        <path d="M4.4 21.6 L5.2 8.4 L9 3 L15 2 L19.2 7 L20 21.6 Z"/><path class="l1" style="stroke:#1b1b1b" d="M12.2 11.4 C13 10.4 14.6 11.2 14.2 12.8 C13.6 15 10 14.8 9.6 12 C9.2 8.8 12 7 14.6 8 C17 9 17.4 12 16.4 14.4"/>`
     }
   }
 });

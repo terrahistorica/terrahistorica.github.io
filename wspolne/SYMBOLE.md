@@ -282,13 +282,31 @@ Symbole warstwy **Gospodarka** (menu **Warstwy**): złoża i kopalnie, zakłady 
 | `metale-rzadkie` | Metale ziem rzadkich | trzy kryształy na skale: złoża metali ziem rzadkich i innych rzadkich pierwiastków |
 | `firma-zagraniczna` | Firma zagraniczna / kapitał obcy | fabryka pod globusem: inwestycja zagraniczna, filia obcego koncernu, kapitał zagraniczny, koncesja |
 
+### Ludy i kultura
+
+| Klucz | Nazwa | Rysunek |
+|---|---|---|
+| `dom-dlugi` | Dom długi / lud | długi dom na palach z rzędem drzwi: dom długi, wspólnota, rdzenny lud, osada tradycyjna |
+| `maska` | Maska / taniec obrzędowy | maska z rogami i zębami: taniec w maskach, teatr obrzędowy, hudoq |
+| `tkanina` | Tkactwo / tkanina | tkanina we wzór rombów z frędzlami: ośrodek tkacki, ikat, pua kumbu |
+| `rzezba` | Rzeźba / słup obrzędowy | rzeźbiony słup z twarzą i skrzydłami: rzeźba, totem, słup nagrobny |
+| `malowidlo` | Malowidło / sztuka naskalna | odcisk dłoni: malowidła naskalne i ścienne |
+| `jaskinia` | Jaskinia / stanowisko archeologiczne | skała z wejściem do jaskini: jaskinia, prehistoria, wykopaliska |
+| `lutnia` | Muzyka tradycyjna | lutnia sape: muzyka, instrumenty, pieśni |
+| `tatuaz` | Tatuaż / ozdoby ciała | rozeta ze spiralą (bunga terung): tatuaż, ozdoby ciała |
+| `obrzed` | Obrzęd / święto | misa ofiarna z ogniem: rytuał, święto, miejsce kultu |
+| `lodz` | Łódź tradycyjna | długa łódź z wiosłami: podróże rzeczne i morskie, regaty, kajak, kanu |
+| `tipi` | Namiot / obozowisko koczowników | namiot z żerdzi: koczownicy, tipi, jurta, obozowisko |
+| `ryz` | Uprawa ryżu / pole | tarasy z kiełkującym ryżem: rolnictwo tradycyjne, pola, żniwa |
+| `muzeum` | Muzeum / skansen | waza pod daszkiem: muzeum, zbiory sztuki, skansen |
+| `megalit` | Megalit / kamień rzeźbiony | głaz z rytem spirali: megality, kamienne kręgi, ryty naskalne |
+
 ### Inne
 
 | Klucz | Nazwa | Rysunek |
 |---|---|---|
 | `katastrofa` | Katastrofa / klęska | trójkąt ostrzegawczy: katastrofa, klęska żywiołowa, epidemia |
 | `nauka` | Nauka / odkrycie | kolba laboratoryjna |
-| `dom-dlugi` | Dom długi / lud | długi dom na palach z rzędem drzwi: dom długi, wspólnota, rdzenny lud, osada tradycyjna |
 | `kultura` | Kultura / oświata | otwarta książka |
 | `przemysl` | Przemysł / gospodarka | fabryka z kominem |
 | `gwiazda` | Ważne wydarzenie | gwiazda |
