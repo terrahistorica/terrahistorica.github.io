@@ -6,7 +6,7 @@ const norm = s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').rep
 const R = Math.PI / 180;
 const km = (a, b, c, d) => { const x = Math.sin((c - a) * R / 2) ** 2 + Math.cos(a * R) * Math.cos(c * R) * Math.sin((d - b) * R / 2) ** 2; return 12742 * Math.asin(Math.sqrt(x)); };
 function mapa(rok) {
-  return json(path.join(GLOWNY, 'mapa-historyczna', 'lata', rok + '.geojson')).features.filter(f => f.geometry).map(f => {
+  return require('../../mapa-historyczna/narzedzia/granice').graniceRoku(rok).features.filter(f => f.geometry).map(f => {
     const polys = f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates;
     return { gw: f.properties.gwcode, name: f.properties.name, polys: polys.map(p => { let b = [181, 91, -181, -91]; for (const [x, y] of p[0]) { if (x < b[0]) b[0] = x; if (y < b[1]) b[1] = y; if (x > b[2]) b[2] = x; if (y > b[3]) b[3] = y; } return { p, b }; }) };
   });
