@@ -2,7 +2,7 @@
 
 Cel: dla każdego roku 1900–2019 ustawić warstwę terytorialną: kolonie, terytoria zamorskie, protektoraty, mandaty, dominia, państwa satelickie, okupacje i aneksje (bez stref wpływów, sojuszy i terytoriów spornych – decyzja z 2026-12-10). Pracuje ChatGPT, skrypty wczytują i sprawdzają. Ruchów wojsk i znaczników tu nie robisz. Opisy są wstępne i krótkie, bo później zastąpisz je zweryfikowanymi.
 
-Ten plik uzupełnia [INSTRUKCJA-CHATGPT.md](INSTRUKCJA-CHATGPT.md) (jeden rok od początku do końca, w tym poprawki po błędach). Prompt dla ChatGPT: [chatgpt-prompt-statusy.txt](chatgpt-prompt-statusy.txt). Polecenia uruchamiaj w terminalu w głównym folderze repozytorium (`moja-mapa`).
+Ten plik uzupełnia [INSTRUKCJA-CHATGPT.md](INSTRUKCJA-CHATGPT.md) (jeden rok od początku do końca, w tym poprawki po błędach). Prompt dla ChatGPT: [chatgpt-prompt-statusy.txt](chatgpt-prompt-statusy.txt). Polecenia uruchamiaj w terminalu w głównym folderze repozytorium (`Terra Historica`).
 
 ---
 
